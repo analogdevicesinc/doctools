@@ -77,8 +77,8 @@ A portable MAX3510x API library is available at: https:// github.com/maxim-ic-fl
 
 #Denotes RoHS compliant.
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX35104EVKIT2# | EV Kit |
 
 Figure 3. Configuration Example
@@ -111,32 +111,32 @@ In Figure 3, the crystal is selected as the source for the 4MHz clock.
 
 ## MAX35104EV2 Kit Bill of Materials
 
-| DESIGNATION                       | MANUFACTURER                      | PART NUMBER            | DESCRIPTION                       |
-|-----------------------------------|-----------------------------------|------------------------|-----------------------------------|
-| C1, C7, C8, C14                   | Samsung Electro-Mechanics America | CL10C120JB8NNNC        | CAP CER 12PF 50V C0G/NP0 0603     |
-| C2, C3, C4, C5, C11, C13          | Samsung Electro-Mechanics America | CL10B104KO8NNNC        | CAP CER 0.1µF 16V 10% X7R 0603    |
-| C6                                | Yageo                             | CC0603KRX5R5BB225      | CAP CER 2.2µF 6.3V 10% X5R 0603   |
-| C9                                | Samsung Electro-Mechanics America | CL10C471JB8NNNC        | CAP CER 470PF 50V C0G/NP0 0603    |
-| C10                               | Samsung Electro-Mechanics America | CL10B103KB8NCNC        | CAP CER 10000PF 50V 10% X7R 0603  |
-| C12, C17                          | Taiyo Yuden                       | LMK107B7105KA-T        | CAP CER 1µF 10V 10% X7R 0603      |
-| C15, C18                          | Samsung Electro-Mechanics America | CL31B106KBHNNNE        | CAP CER 10µF 50V X7R 1206         |
-| C16                               | Samsung Electro-Mechanics America | CL10C101JB8NNWC        | CAP CER 100PF 50V C0G/NP0 0603    |
-| D1                                | Micro Commercial Co               | SMD18PL-TP             | DIODE SCHOTTKY 80V 1A SOD123FL    |
-| J1, J7, J8, J9, J11               | Harwin Inc.                       | M20-8760342            | 2X3POS DIL VERTICAL SMT HEADER    |
-| J2                                | Phoenix Contact                   | 1814676                | TERM BLOCK 6POS                   |
-| J3, J6                            | Global Connector Technology       | SP-140520-08-001       | Stackable Header 8-pin connector  |
-| J4                                | Global Connector Technology       | SP-140520-06-001       | Stackable Header 6-pin connector  |
-| J5                                | Global Connector Technology       | SP-140520-10-001       | Stackable Header 10-pin connector |
-| J10, J12, J13, J14, J15, J16, J17 | Harwin Inc.                       | M22-2510205            | 2-pin Connector 2mm vertical      |
-| L1                                | Laird-Signal Integrity Products   | TYS5040470M-10         | FIXED IND 47µH 1A 272 MOHM SMD    |
-| Q1                                | Infineon Technologies             | IRLML0060TRPBF         | MOSFET N-CH 60V 2.7A SOT-23-3     |
-| R1, R3                            | Samsung Electro-Mechanics America | RC1608F101CS           | RES SMD 100Ω 1% 1/10W 0603        |
-| R2                                | Yageo                             | RC0603FR-0722KL        | RES SMD 22KΩ 1% 1/10W 0603        |
-| R4                                | Stackpole Electronics Inc.        | CSR0603FKR500          | RES SMD 0.5Ω 1% 1/8W 0603         |
-| R5                                | Yageo                             | RC0603FR-071KL         | RES SMD 1KΩ 1% 1/10W 0603         |
-| U1                                | Maxim Integrated                  | MAX35104ETL+           | MAX35104 Gas Flow Meter SoC       |
-| X1                                | ECS Inc.                          | ECS-.327-12.5-17X-C-TR | CRYSTAL 32.7680KHZ 12.5PF SMD     |
-| X2                                | Abracon LLC                       | ABLS-4.000MHZ-B2-T     | CRYSTAL 4.0000MHZ 18PF SMD        |
+| DESIGNATION | MANUFACTURER | PART NUMBER | DESCRIPTION |
+| - | - | - | - |
+| C1, C7, C8, C14 | Samsung Electro-Mechanics America | CL10C120JB8NNNC | CAP CER 12PF 50V C0G/NP0 0603 |
+| C2, C3, C4, C5, C11, C13 | Samsung Electro-Mechanics America | CL10B104KO8NNNC | CAP CER 0.1µF 16V 10% X7R 0603 |
+| C6 | Yageo | CC0603KRX5R5BB225 | CAP CER 2.2µF 6.3V 10% X5R 0603 |
+| C9 | Samsung Electro-Mechanics America | CL10C471JB8NNNC | CAP CER 470PF 50V C0G/NP0 0603 |
+| C10 | Samsung Electro-Mechanics America | CL10B103KB8NCNC | CAP CER 10000PF 50V 10% X7R 0603 |
+| C12, C17 | Taiyo Yuden | LMK107B7105KA-T | CAP CER 1µF 10V 10% X7R 0603 |
+| C15, C18 | Samsung Electro-Mechanics America | CL31B106KBHNNNE | CAP CER 10µF 50V X7R 1206 |
+| C16 | Samsung Electro-Mechanics America | CL10C101JB8NNWC | CAP CER 100PF 50V C0G/NP0 0603 |
+| D1 | Micro Commercial Co | SMD18PL-TP | DIODE SCHOTTKY 80V 1A SOD123FL |
+| J1, J7, J8, J9, J11 | Harwin Inc. | M20-8760342 | 2X3POS DIL VERTICAL SMT HEADER |
+| J2 | Phoenix Contact | 1814676 | TERM BLOCK 6POS |
+| J3, J6 | Global Connector Technology | SP-140520-08-001 | Stackable Header 8-pin connector |
+| J4 | Global Connector Technology | SP-140520-06-001 | Stackable Header 6-pin connector |
+| J5 | Global Connector Technology | SP-140520-10-001 | Stackable Header 10-pin connector |
+| J10, J12, J13, J14, J15, J16, J17 | Harwin Inc. | M22-2510205 | 2-pin Connector 2mm vertical |
+| L1 | Laird-Signal Integrity Products | TYS5040470M-10 | FIXED IND 47µH 1A 272 MOHM SMD |
+| Q1 | Infineon Technologies | IRLML0060TRPBF | MOSFET N-CH 60V 2.7A SOT-23-3 |
+| R1, R3 | Samsung Electro-Mechanics America | RC1608F101CS | RES SMD 100Ω 1% 1/10W 0603 |
+| R2 | Yageo | RC0603FR-0722KL | RES SMD 22KΩ 1% 1/10W 0603 |
+| R4 | Stackpole Electronics Inc. | CSR0603FKR500 | RES SMD 0.5Ω 1% 1/8W 0603 |
+| R5 | Yageo | RC0603FR-071KL | RES SMD 1KΩ 1% 1/10W 0603 |
+| U1 | Maxim Integrated | MAX35104ETL+ | MAX35104 Gas Flow Meter SoC |
+| X1 | ECS Inc. | ECS-.327-12.5-17X-C-TR | CRYSTAL 32.7680KHZ 12.5PF SMD |
+| X2 | Abracon LLC | ABLS-4.000MHZ-B2-T | CRYSTAL 4.0000MHZ 18PF SMD |
 
 │
 
@@ -162,9 +162,9 @@ PCB Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

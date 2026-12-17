@@ -15,21 +15,21 @@ These anomalies represent the currently known differences between revisions of t
 
 A silicon revision number with the form "-x.x" is branded on all parts. The REVID bits &lt;31:28&gt; of the TAPC0\_IDCODE register can be used to differentiate the revisions as shown below.
 
-|   Silicon REVISION | TAPC0_IDCODE.REVID   |
-|--------------------|----------------------|
-|                0.0 | b#0000               |
+| Silicon REVISION | TAPC0_IDCODE.REVID |
+| - | - |
+| 0.0 | b#0000 |
 
 ## ANOMALY LIST REVISION HISTORY
 
 The following revision history lists the anomaly list revisions and major changes for each anomaly list revision.
 
-| Date       | Anomaly List Revision   | Data Sheet Revision   | Additions and Changes                                                      |
-|------------|-------------------------|-----------------------|----------------------------------------------------------------------------|
-| 05/25/2024 | E                       | A                     | Added Anomaly 20000128                                                     |
-| 11/14/2022 | D                       | PrE                   | Added Anomalies 20000126, Revised 20000119                                 |
-| 08/01/2022 | C                       | PrE                   | Added Datasheet Revision PrE                                               |
-| 04/25/2022 | B                       | PrD                   | Added Anomalies 20000103, 20000119, 20000120, 20000121, 20000123, 20000124 |
-| 08/27/2021 | A                       | PrC                   | Initial Version                                                            |
+| Date | Anomaly List Revision | Data Sheet Revision | Additions and Changes |
+| - | - | - | - |
+| 05/25/2024 | E | A | Added Anomaly 20000128 |
+| 11/14/2022 | D | PrE | Added Anomalies 20000126, Revised 20000119 |
+| 08/01/2022 | C | PrE | Added Datasheet Revision PrE |
+| 04/25/2022 | B | PrD | Added Anomalies 20000103, 20000119, 20000120, 20000121, 20000123, 20000124 |
+| 08/27/2021 | A | PrC | Initial Version |
 
 SHARC+ and SHARC are registered trademarks of Analog Devices, Inc.
 
@@ -41,26 +41,26 @@ Information furnished by Analog Devices is believed to be accurate and reliable.
 
 The following table provides a summary of ADSP-SC595/SC596/SC598 anomalies and the applicable silicon revision(s) for each anomaly.
 
-|   No. |       ID | Description                                                                                                                            | Rev 0.0   |
-|-------|----------|----------------------------------------------------------------------------------------------------------------------------------------|-----------|
-|     1 | 20000002 | Data Forwarding from Rn/Sn to DAG Register May Fail in Presence of Stalls                                                              | x         |
-|     2 | 20000003 | Transactions on SPU and SMPU MMR Regions May Cause Errors                                                                              | x         |
-|     3 | 20000031 | GP Timer Generates First Interrupt/Trigger One Edge Late in EXTCLK Mode                                                                | x         |
-|     4 | 20000062 | Writes to the SPI_SLVSEL Register Do Not Take Effect                                                                                   | x         |
-|     5 | 20000069 | PCSTK and MODE1STK Loads Do Not Occur If Next Instruction Is L2 or L3 Access                                                           | x         |
-|     6 | 20000072 | Floating-Point Computes Targeting F0 Register Can Cause Pipeline Stalls                                                                | x         |
-|     7 | 20000096 | Type 18a USTAT Instructions Fail When Following Specific Code Sequence                                                                 | x         |
-|     8 | 20000103 | Unreliable SPDIF Receiver Clock Output Pulse Width at Sample Rates Above 96KHz                                                         | x         |
-|     9 | 20000114 | Circular Buffering in FIR Accelerator may not work properly in "burst access of length 16 words" mode                                  | x         |
-|    10 | 20000117 | DMC PHY Calibration issue                                                                                                              | x         |
-|    11 | 20000118 | FIR accelerator may produce wrong output for tap length greater than 1024 (multi-iteration mode) with prefetch buffer feature enabled. | x         |
-|    12 | 20000119 | END bit error may occur during eMSI data transfers due to clock gating                                                                 | x         |
-|    13 | 20000120 | eMMC boot may fail for specific boot streams which cause clock gating scenario                                                         | x         |
-|    14 | 20000121 | eMMC device identification may fail during eMMC boot                                                                                   | x         |
-|    15 | 20000123 | Boot failure with Ignore Block in Page Mode                                                                                            | x         |
-|    16 | 20000124 | DMC Init routine not usable in Boot ROM                                                                                                | x         |
-|    17 | 20000126 | Incorrect bit field values in EMSI_CAP2 register                                                                                       | x         |
-|    18 | 20000128 | Explicit core write to IRPTL register can cause pending FIRx/IIRx accelerator channel completion interrupt to be cleared               | x         |
+| No. | ID | Description | Rev 0.0 |
+| - | - | - | - |
+| 1 | 20000002 | Data Forwarding from Rn/Sn to DAG Register May Fail in Presence of Stalls | x |
+| 2 | 20000003 | Transactions on SPU and SMPU MMR Regions May Cause Errors | x |
+| 3 | 20000031 | GP Timer Generates First Interrupt/Trigger One Edge Late in EXTCLK Mode | x |
+| 4 | 20000062 | Writes to the SPI_SLVSEL Register Do Not Take Effect | x |
+| 5 | 20000069 | PCSTK and MODE1STK Loads Do Not Occur If Next Instruction Is L2 or L3 Access | x |
+| 6 | 20000072 | Floating-Point Computes Targeting F0 Register Can Cause Pipeline Stalls | x |
+| 7 | 20000096 | Type 18a USTAT Instructions Fail When Following Specific Code Sequence | x |
+| 8 | 20000103 | Unreliable SPDIF Receiver Clock Output Pulse Width at Sample Rates Above 96KHz | x |
+| 9 | 20000114 | Circular Buffering in FIR Accelerator may not work properly in "burst access of length 16 words" mode | x |
+| 10 | 20000117 | DMC PHY Calibration issue | x |
+| 11 | 20000118 | FIR accelerator may produce wrong output for tap length greater than 1024 (multi-iteration mode) with prefetch buffer feature enabled. | x |
+| 12 | 20000119 | END bit error may occur during eMSI data transfers due to clock gating | x |
+| 13 | 20000120 | eMMC boot may fail for specific boot streams which cause clock gating scenario | x |
+| 14 | 20000121 | eMMC device identification may fail during eMMC boot | x |
+| 15 | 20000123 | Boot failure with Ignore Block in Page Mode | x |
+| 16 | 20000124 | DMC Init routine not usable in Boot ROM | x |
+| 17 | 20000126 | Incorrect bit field values in EMSI_CAP2 register | x |
+| 18 | 20000128 | Explicit core write to IRPTL register can cause pending FIRx/IIRx accelerator channel completion interrupt to be cleared | x |
 
 Key: x = anomaly exists in revision
 

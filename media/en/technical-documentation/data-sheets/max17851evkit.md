@@ -17,11 +17,11 @@ The MAX17851 EV kit design provides a convenient platform for evaluating the fea
 
 ## MAX17851 EV Kit Files
 
-| FILE                                             | DESCRIPTION                              |
-|--------------------------------------------------|------------------------------------------|
-| MAX1785X_EV kit_Installer.exe                    | Software: Graphical User Interface (GUI) |
-| MAX17851_DUAL_SAFEMON_ EVKIT_C_MARKETING_SCH.pdf | Schematic File pdf                       |
-| MAX17851_DUAL_SAFEMON_ EVKIT_C_MARKETING_PCB.pdf | PCB Layout File pdf                      |
+| FILE | DESCRIPTION |
+| - | - |
+| MAX1785X_EV kit_Installer.exe | Software: Graphical User Interface (GUI) |
+| MAX17851_DUAL_SAFEMON_ EVKIT_C_MARKETING_SCH.pdf | Schematic File pdf |
+| MAX17851_DUAL_SAFEMON_ EVKIT_C_MARKETING_PCB.pdf | PCB Layout File pdf |
 
 Ordering Information appears at end of data sheet.
 
@@ -519,33 +519,33 @@ Sleep  Mode  is  entered  by  asserting  the Sleep  Enable check  box. A  pop-up
 
 ## Table 1. Auto Cell Balancing (Default Configuration)
 
-| ADDRESS   | NAME         | DATA   |
-|-----------|--------------|--------|
-| 0x64      | MEASUREEN1   | 0x3FFF |
-| 0x65      | MEASUREEN2   | 0x0000 |
-| 0x5F      | POLARITYCTRL | 0x0000 |
-| 0x66      | SCANCTRL     | 0x0028 |
-| 0x70      | BALEXP1      | 0x03FF |
-| 0x71      | BALEXP2      | 0x03FF |
-| 0x72      | BALEXP3      | 0x03FF |
-| 0x73      | BALEXP4      | 0x03FF |
-| 0x74      | BALEXP5      | 0x03FF |
-| 0x75      | BALEXP6      | 0x03FF |
-| 0x76      | BALEXP7      | 0x03FF |
+| ADDRESS | NAME | DATA |
+| - | - | - |
+| 0x64 | MEASUREEN1 | 0x3FFF |
+| 0x65 | MEASUREEN2 | 0x0000 |
+| 0x5F | POLARITYCTRL | 0x0000 |
+| 0x66 | SCANCTRL | 0x0028 |
+| 0x70 | BALEXP1 | 0x03FF |
+| 0x71 | BALEXP2 | 0x03FF |
+| 0x72 | BALEXP3 | 0x03FF |
+| 0x73 | BALEXP4 | 0x03FF |
+| 0x74 | BALEXP5 | 0x03FF |
+| 0x75 | BALEXP6 | 0x03FF |
+| 0x76 | BALEXP7 | 0x03FF |
 
-| ADDRESS   | NAME        | DATA   |
-|-----------|-------------|--------|
-| 0x77      | BALEXP8     | 0x03FF |
-| 0x78      | BALEXP9     | 0x03FF |
-| 0x79      | BALEXP10    | 0x03FF |
-| 0x7A      | BALEXP11    | 0x03FF |
-| 0x7B      | BALEXP12    | 0x03FF |
-| 0x7C      | BALEXP13    | 0x03FF |
-| 0x7D      | BALEXP14    | 0x03FF |
-| 0x6F      | BALSWCTRL   | 0x0000 |
-| 0x7E      | BALAUTOVTHR | 0x0001 |
-| 0x7F      | BALDYCTRL   | 0x0000 |
-| 0x80      | BALCTRL     | 0x3BF0 |
+| ADDRESS | NAME | DATA |
+| - | - | - |
+| 0x77 | BALEXP8 | 0x03FF |
+| 0x78 | BALEXP9 | 0x03FF |
+| 0x79 | BALEXP10 | 0x03FF |
+| 0x7A | BALEXP11 | 0x03FF |
+| 0x7B | BALEXP12 | 0x03FF |
+| 0x7C | BALEXP13 | 0x03FF |
+| 0x7D | BALEXP14 | 0x03FF |
+| 0x6F | BALSWCTRL | 0x0000 |
+| 0x7E | BALAUTOVTHR | 0x0001 |
+| 0x7F | BALDYCTRL | 0x0000 |
+| 0x80 | BALCTRL | 0x3BF0 |
 
 │
 
@@ -631,22 +631,22 @@ In addition, the user may delete, move up, move down, or  run  a  selected  comm
 
 ## Table 2. Preconfigured Test Cases
 
-| TEST NAME                | UART COMMAND   | SIMULATED UART COMMAND                           | DESCRIPTION                 |
-|--------------------------|----------------|--------------------------------------------------|-----------------------------|
-| No Preamble              | 06,03,00,00,58 | C0,06,03,00,25,85,00,70                          | Transmit No Preamble Mode   |
-| No Stop                  | 06,03,00,00,58 | C0,06,03,00,25,85,00,70                          | Transmit No Stop Mode       |
-| No Message               | 06,03,00,00,58 | C0                                               | Transmit No Message         |
-| Corrupt CB               | 06,03,00,00,58 | C0,06,03,00,25,85,FF,65                          | Check Byte 0xFF             |
-| Corrupt Register Address | 06,03,00,00,58 | C0,06,03,FF,25,85,00,94                          | Register Address Error 0xFF |
-| Corrupt Data             | 06,03,00,00,58 | C0,06,03,00,FF,FF,00,58                          | Corrupt Data 0xFF 0xFF      |
-| Corrupt PEC              | 06,03,00,00,58 | C0,06,03,00,25,85,00,FF                          | Corrupted PEC 0xFF          |
-| Inserted Message         | 06,03,00,00,58 | C0,08,03,00,25,85,25,85,00,A7                    | Inserted Message 0x25 0x85  |
-| Inserted Byte            | 06,03,00,00,58 | C0,07,03,00,25,85,00,00,88                       | Inserted Byte 0x00          |
-| Deleted Message          | 06,03,00,00,58 | C0,04,03,00,00,58                                | Deleted Message             |
-| Deleted Byte             | 06,03,00,00,58 | C0,06,03,00,25,85,74                             | Deleted Byte                |
-| Manchester Error         | 06,03,00,00,58 | C0,14,15,A5,AA,00,AA,AA,AA,6A,99,AA, AA,AA,AA,54 | Manchester Error 0x00       |
-| Parity Error             | 06,03,00,00,58 | C0,06,03,00,25,85,00,70                          | Transmit Odd Parity Mode    |
-| Data Check Error         | 06,03,00,00,58 | C0,06,03,00,25,85,20,EE                          | Check Byte Error 0x20       |
+| TEST NAME | UART COMMAND | SIMULATED UART COMMAND | DESCRIPTION |
+| - | - | - | - |
+| No Preamble | 06,03,00,00,58 | C0,06,03,00,25,85,00,70 | Transmit No Preamble Mode |
+| No Stop | 06,03,00,00,58 | C0,06,03,00,25,85,00,70 | Transmit No Stop Mode |
+| No Message | 06,03,00,00,58 | C0 | Transmit No Message |
+| Corrupt CB | 06,03,00,00,58 | C0,06,03,00,25,85,FF,65 | Check Byte 0xFF |
+| Corrupt Register Address | 06,03,00,00,58 | C0,06,03,FF,25,85,00,94 | Register Address Error 0xFF |
+| Corrupt Data | 06,03,00,00,58 | C0,06,03,00,FF,FF,00,58 | Corrupt Data 0xFF 0xFF |
+| Corrupt PEC | 06,03,00,00,58 | C0,06,03,00,25,85,00,FF | Corrupted PEC 0xFF |
+| Inserted Message | 06,03,00,00,58 | C0,08,03,00,25,85,25,85,00,A7 | Inserted Message 0x25 0x85 |
+| Inserted Byte | 06,03,00,00,58 | C0,07,03,00,25,85,00,00,88 | Inserted Byte 0x00 |
+| Deleted Message | 06,03,00,00,58 | C0,04,03,00,00,58 | Deleted Message |
+| Deleted Byte | 06,03,00,00,58 | C0,06,03,00,25,85,74 | Deleted Byte |
+| Manchester Error | 06,03,00,00,58 | C0,14,15,A5,AA,00,AA,AA,AA,6A,99,AA, AA,AA,AA,54 | Manchester Error 0x00 |
+| Parity Error | 06,03,00,00,58 | C0,06,03,00,25,85,00,70 | Transmit Odd Parity Mode |
+| Data Check Error | 06,03,00,00,58 | C0,06,03,00,25,85,20,EE | Check Byte Error 0x20 |
 
 │
 
@@ -774,75 +774,75 @@ Figure 45. MAX17851 IC pin header
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17851EVKIT# | EV kit |
 
 │
 
 ## MAX17851 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                                                                                                                   | DNI/DNP   |   QTY | MFG PART #                                                                                                  | MANUFACTURER                                    | VALUE             | DESCRIPTION                                                                                                         | COMMENTS   |
-|--------|---------------------------------------------------------------------------------------------------------------------------|-----------|-------|-------------------------------------------------------------------------------------------------------------|-------------------------------------------------|-------------------|---------------------------------------------------------------------------------------------------------------------|------------|
-|      1 | +12V                                                                                                                      | -         |     1 | 5010 KEYSTONE                                                                                               | 5010 KEYSTONE                                   | N/A               | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;               |            |
-|      2 | BUMPER1-BUMPER6                                                                                                           | -         |     6 | SJ-5003(BLACK)                                                                                              | 3M ELECTRONIC SOLUTIONS DIVISION                | SJ-5003(BLACK)    | BUMPER; BLACK-HEMISPHERICAL SHAPE EVKIT EH0231; 0.44D/0.2BH; RESILIENT ELASTOMER POLYURETHANE                       |            |
-|      3 | C1-C3, C15-C17, C29-C33, C36                                                                                              | -         |    12 | C0603C104J4RAC; X7R0603CTTD104J; GRM188R71C104JA01                                                          | KEMET;KOA SPEER ELECTRONICS INC;MURATA          | 0.1UF             | CAP; SMT (0603); 0.1UF; 5%; 16V; X7R; CERAMIC;                                                                      |            |
-|      4 | C4, C18                                                                                                                   | -         |     2 | C0603C105K4RAC; GRM188R71C105KA12; C1608X7R1C105K080AC; EMK107B7105KA; CGA3E1X7R1C105K080AC; 0603YC105KAT2A | KEMET;MURATA;TDK; TAIYO YUDEN;TDK;AVX           | 1UF               | CAP; SMT (0603); 1UF; 10%; 16V; X7R; CERAMIC                                                                        |            |
-|      5 | C5, C6, C19, C20                                                                                                          | -         |     4 | GRM39C0G150J50V; GRM1885C1H150JA01                                                                          | MURATA;MURATA                                   | 15PF              | CAP; SMT (0603); 15PF; 5%; 50V; C0G; CERAMIC                                                                        |            |
-|      6 | C11-C14, C25-C28                                                                                                          | -         |     8 | C1206C222KFRAC                                                                                              | KEMET                                           | 2200PF            | CAP; SMT (1206); 2200PF; 10%; 1500V; X7R; CERAMIC                                                                   |            |
-|      7 | C34                                                                                                                       | -         |     1 | GCJ188R71H104KA12; GCM188R71H104K; CGA3E2X7R1H104K080AA; CGA3E2X7R1H104K080AD; CL10B104KB8WPN               | MURATA;MURATA;TDK; TDK;SAMSUNG                  | 0.1UF             | CAP; SMT (0603); 0.1UF; 10%; 50V; X7R; CERAMIC                                                                      |            |
-|      8 | C35                                                                                                                       | -         |     1 | C2012X7R1C225K125AB                                                                                         | TDK                                             | 2.2UF             | CAP; SMT (0805); 2.2UF; 10%; 16V; X7R; CERAMIC                                                                      |            |
-|      9 | C47-C49                                                                                                                   | -         |     3 | 885012206071; C1608X7R1E104K080AA; C0603C104K3RAC; GRM188R71E104KA01; C1608X7R1E104K; 06033C104KAT2A        | WURTH ELECTRONICS INC; TDK;KEMET;MURATA;TDK;AVX | 0.1UF             | CAP; SMT (0603); 0.1UF; 10%; 25V; X7R; CERAMIC                                                                      |            |
-|     10 | D1, D3-D5, D7, D8, D10, D11, D31, D32, D38-D41                                                                            | -         |    14 | PESD5V0U1UA                                                                                                 | NEXPERIA                                        | 5V                | DIODE; TVS; SMT (SOD-323); VRM=5V                                                                                   |            |
-|     11 | D2, D6                                                                                                                    | -         |     2 | ESDCAN03-2BWY                                                                                               | ST MICROELECTRONICS                             | ESDCAN03-2BWY     | DIODE; TVS; SMT; VBR=26.5V; IPP=3.7A                                                                                |            |
-|     12 | DS1, DS2                                                                                                                  | -         |     2 | LY L29K-H1K2-26-Z                                                                                           | OSRAM                                           | LY L29K-H1K2-26-Z | DIODE; LED; LY L29K SERIES; SMARTLED; YELLOW; SMT (1608); VF=1.8V; IF=0.02A                                         |            |
-|     13 | DS3                                                                                                                       | -         |     1 | LS L29K-G1J2-1-Z                                                                                            | OSRAM                                           | LS L29K-G1J2-1-Z  | DIODE; LED; SMART; RED; SMT (0603); PIV=1.8V; IF=0.02A; -40 DEGC TO +100 DEGC                                       |            |
-|     14 | DS4-DS7                                                                                                                   | -         |     4 | LGL29K-F2J1-24-Z                                                                                            | OSRAM                                           | LGL29K-F2J1-24-Z  | DIODE; LED; SMARTLED; GREEN; SMT; PIV=1.7V; IF=0.02A                                                                |            |
-|     15 | FAULT                                                                                                                     | -         |     1 |                                                                                                             | 5002 KEYSTONE                                   | N/A               | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER;               |            |
-|     16 | GND1-GND5                                                                                                                 | -         |     5 | 9020 BUSS                                                                                                   | WEICO WIRE                                      | MAXIMPAD          | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                            |            |
-|     17 | J3, J4, J18, J19                                                                                                          | -         |     4 | 502584-0270                                                                                                 | MOLEX                                           | 502584-0270       | CONNECTOR; FEMALE; SMT; 502584 SERIES; STRAIGHT; 2PINS                                                              |            |
-|     18 | J9, J10                                                                                                                   | -         |     2 | TSW-106-17-L-D                                                                                              | SAMTEC                                          | TSW-106-17-L-D    | CONNECTOR; MALE; THROUGH HOLE; 0.025 IN SQUARE POST HEADER; STRAIGHT; 12PINS; 2X6                                   |            |
-|     19 | J17                                                                                                                       | -         |     1 | PEC03DAAN                                                                                                   | SULLINS ELECTRONICS CORP.                       | PEC03DAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 6PINS; -65 DEGC TO +125 DEGC                            |            |
-|     20 | J20                                                                                                                       | -         |     1 | 3-644456-2                                                                                                  | TYCO                                            | 3-644456-2        | CONNECTOR, HEADER STRIP, TH, STR, 2PINS, 1 ROW                                                                      |            |
-|     21 | J25                                                                                                                       | -         |     1 | PPTC161LFBN-RC                                                                                              | SULLINS ELECTRONICS CORP                        | PPTC161LFBN-RC    | CONNECTOR; FEMALE; THROUGH HOLE; 2.54MM CONTACT CENTER; FEMALE HEADER; STRAIGHT; 16PINS                             |            |
-|     22 | J26                                                                                                                       | -         |     1 | PPPC121LFBN-RC                                                                                              | SULLINS ELECTRONICS CORP                        | PPPC121LFBN-RC    | CONNECTOR; FEMALE; THROUGH HOLE; HEADER FEMALE; STRAIGHT; 12PINS                                                    |            |
-|     23 | M_ALRT, M_G1-M_G4, S_ALRT, S_G1-S_G4                                                                                      | -         |    10 | 5003                                                                                                        | KEYSTONE                                        | N/A               | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |            |
-|     24 | M_CSB, M_DIN, M_DOUT, M_RX_N, M_RX_P, M_SCK, M_TX_N, M_TX_P, S_CSB, S_DIN, S_DOUT, S_RX_N, S_RX_P, S_SCLK, S_TX_N, S_TX_P | -         |    16 |                                                                                                             | 5004 KEYSTONE                                   | N/A               | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |            |
-|     25 | M_DCIN1, M_DCIN2, M_VDDL1, M_VDDL2, S_DCIN1, S_DCIN2, S_VDDL1, S_VDDL2                                                    | -         |     8 |                                                                                                             | 5000 KEYSTONE                                   | N/A               | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;    |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | +12V | - | 1 | 5010 KEYSTONE | 5010 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |  |
+| 2 | BUMPER1-BUMPER6 | - | 6 | SJ-5003(BLACK) | 3M ELECTRONIC SOLUTIONS DIVISION | SJ-5003(BLACK) | BUMPER; BLACK-HEMISPHERICAL SHAPE EVKIT EH0231; 0.44D/0.2BH; RESILIENT ELASTOMER POLYURETHANE |  |
+| 3 | C1-C3, C15-C17, C29-C33, C36 | - | 12 | C0603C104J4RAC; X7R0603CTTD104J; GRM188R71C104JA01 | KEMET;KOA SPEER ELECTRONICS INC;MURATA | 0.1UF | CAP; SMT (0603); 0.1UF; 5%; 16V; X7R; CERAMIC; |  |
+| 4 | C4, C18 | - | 2 | C0603C105K4RAC; GRM188R71C105KA12; C1608X7R1C105K080AC; EMK107B7105KA; CGA3E1X7R1C105K080AC; 0603YC105KAT2A | KEMET;MURATA;TDK; TAIYO YUDEN;TDK;AVX | 1UF | CAP; SMT (0603); 1UF; 10%; 16V; X7R; CERAMIC |  |
+| 5 | C5, C6, C19, C20 | - | 4 | GRM39C0G150J50V; GRM1885C1H150JA01 | MURATA;MURATA | 15PF | CAP; SMT (0603); 15PF; 5%; 50V; C0G; CERAMIC |  |
+| 6 | C11-C14, C25-C28 | - | 8 | C1206C222KFRAC | KEMET | 2200PF | CAP; SMT (1206); 2200PF; 10%; 1500V; X7R; CERAMIC |  |
+| 7 | C34 | - | 1 | GCJ188R71H104KA12; GCM188R71H104K; CGA3E2X7R1H104K080AA; CGA3E2X7R1H104K080AD; CL10B104KB8WPN | MURATA;MURATA;TDK; TDK;SAMSUNG | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 50V; X7R; CERAMIC |  |
+| 8 | C35 | - | 1 | C2012X7R1C225K125AB | TDK | 2.2UF | CAP; SMT (0805); 2.2UF; 10%; 16V; X7R; CERAMIC |  |
+| 9 | C47-C49 | - | 3 | 885012206071; C1608X7R1E104K080AA; C0603C104K3RAC; GRM188R71E104KA01; C1608X7R1E104K; 06033C104KAT2A | WURTH ELECTRONICS INC; TDK;KEMET;MURATA;TDK;AVX | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 25V; X7R; CERAMIC |  |
+| 10 | D1, D3-D5, D7, D8, D10, D11, D31, D32, D38-D41 | - | 14 | PESD5V0U1UA | NEXPERIA | 5V | DIODE; TVS; SMT (SOD-323); VRM=5V |  |
+| 11 | D2, D6 | - | 2 | ESDCAN03-2BWY | ST MICROELECTRONICS | ESDCAN03-2BWY | DIODE; TVS; SMT; VBR=26.5V; IPP=3.7A |  |
+| 12 | DS1, DS2 | - | 2 | LY L29K-H1K2-26-Z | OSRAM | LY L29K-H1K2-26-Z | DIODE; LED; LY L29K SERIES; SMARTLED; YELLOW; SMT (1608); VF=1.8V; IF=0.02A |  |
+| 13 | DS3 | - | 1 | LS L29K-G1J2-1-Z | OSRAM | LS L29K-G1J2-1-Z | DIODE; LED; SMART; RED; SMT (0603); PIV=1.8V; IF=0.02A; -40 DEGC TO +100 DEGC |  |
+| 14 | DS4-DS7 | - | 4 | LGL29K-F2J1-24-Z | OSRAM | LGL29K-F2J1-24-Z | DIODE; LED; SMARTLED; GREEN; SMT; PIV=1.7V; IF=0.02A |  |
+| 15 | FAULT | - | 1 |  | 5002 KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; |  |
+| 16 | GND1-GND5 | - | 5 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |  |
+| 17 | J3, J4, J18, J19 | - | 4 | 502584-0270 | MOLEX | 502584-0270 | CONNECTOR; FEMALE; SMT; 502584 SERIES; STRAIGHT; 2PINS |  |
+| 18 | J9, J10 | - | 2 | TSW-106-17-L-D | SAMTEC | TSW-106-17-L-D | CONNECTOR; MALE; THROUGH HOLE; 0.025 IN SQUARE POST HEADER; STRAIGHT; 12PINS; 2X6 |  |
+| 19 | J17 | - | 1 | PEC03DAAN | SULLINS ELECTRONICS CORP. | PEC03DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 6PINS; -65 DEGC TO +125 DEGC |  |
+| 20 | J20 | - | 1 | 3-644456-2 | TYCO | 3-644456-2 | CONNECTOR, HEADER STRIP, TH, STR, 2PINS, 1 ROW |  |
+| 21 | J25 | - | 1 | PPTC161LFBN-RC | SULLINS ELECTRONICS CORP | PPTC161LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; 2.54MM CONTACT CENTER; FEMALE HEADER; STRAIGHT; 16PINS |  |
+| 22 | J26 | - | 1 | PPPC121LFBN-RC | SULLINS ELECTRONICS CORP | PPPC121LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; HEADER FEMALE; STRAIGHT; 12PINS |  |
+| 23 | M_ALRT, M_G1-M_G4, S_ALRT, S_G1-S_G4 | - | 10 | 5003 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 24 | M_CSB, M_DIN, M_DOUT, M_RX_N, M_RX_P, M_SCK, M_TX_N, M_TX_P, S_CSB, S_DIN, S_DOUT, S_RX_N, S_RX_P, S_SCLK, S_TX_N, S_TX_P | - | 16 |  | 5004 KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 25 | M_DCIN1, M_DCIN2, M_VDDL1, M_VDDL2, S_DCIN1, S_DCIN2, S_VDDL1, S_VDDL2 | - | 8 |  | 5000 KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
 
 ## MAX17851 EV Kit Bill of Materials (continued)
 
-| ITEM   | REF_DES                     | DNI/DNP   |   QTY | MFG PART #                                                                         | MANUFACTURER                          | VALUE          | DESCRIPTION                                                                                               | COMMENTS   |
-|--------|-----------------------------|-----------|-------|------------------------------------------------------------------------------------|---------------------------------------|----------------|-----------------------------------------------------------------------------------------------------------|------------|
-| 26     | R1, R12, R23, R46           | -         |     4 | RR0816P-102-B-T5; PCF0603R-1K0B                                                    | SUSUMU CO LTD; TT ELECTRONICS         | 1K             | RES; SMT (0603); 1K; 0.10%; +/-25PPM/DEGC; 0.0630W                                                        |            |
-| 27     | R2, R3, R13, R14            | -         |     4 | ERJ-3GEYJ104; CRCW0603100KJN                                                       | PANASONIC;VISHAY                      | 100K           | RES; SMT (0603); 100K; 5%; +/-200PPM/DEGC; 0.1000W                                                        |            |
-| 28     | R5, R6, R16, R17            | -         |     4 | CRCW060339R0FK                                                                     | VISHAY DALE                           |                | 39 RES; SMT (0603); 39; 1%; +/-100PPM/DEGC; 0.1000W                                                       |            |
-| 29     | R7, R8, R18, R19            | -         |     4 | CRCW0603470RFK; ERJ-3EKF4700                                                       | VISHAY DALE;PANASONIC                 |                | 470 RES; SMT (0603); 470; 1%; +/-100PPM/DEGC; 0.1000W                                                     |            |
-| 30     | R9, R10, R20, R21           | -         |     4 | CRCW0603100KFK; RC0603FR-07100KL; RC0603FR-13100KL; ERJ-3EKF1003; AC0603FR-07100KL | VISHAY DALE;YAGEO; YAGEO;PANASONIC    | 100K           | RES; SMT (0603); 100K; 1%; +/-100PPM/DEGC; 0.1000W                                                        |            |
-| 31     | R25, R58, R64               | -         |     3 | CRCW06030000Z0                                                                     | VISHAY DALE                           |                | 0 RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W                                                             |            |
-| 32     | R26                         | -         |     1 | CRCW060347K0FK                                                                     | VISHAY DALE                           | 47K            | RES; SMT (0603); 47K; 1%; +/-100PPM/DEGC; 0.1000W                                                         |            |
-| 33     | R31-R38                     | -         |     8 | CRCW060322R0FK                                                                     | VISHAY                                |                | 22 RES; SMT (0603); 22; 1%; +/-100PPM/DEGC; 0.1000W                                                       |            |
-| 34     | R39, R42, R44, R45          | -         |     4 | 301-10K-RC                                                                         | XICON                                 | 10K            | RES; SMT (0603); 10K; 5%; +/-200PPM/DEGC; 0.0630W                                                         |            |
-| 35     | R40                         | -         |     1 | CRCW060356K0FK                                                                     | VISHAY DALE                           | 56K            | RES; SMT (0603); 56K; 1%; +/-100PPM/DEGC; 0.1000W                                                         |            |
-| 36     | R41                         | -         |     1 | CRCW0603120KFK                                                                     | VISHAY DALE                           | 120K           | RES; SMT (0603); 120K; 1%; +/-100PPM/DEGC; 0.1000W                                                        |            |
-| 37     | R43, R51, R52, R60          | -         |     4 | CRCW0603220RFK; ERJ-3EKF2200                                                       | VISHAY DALE;PANASONIC                 |                | 220 RES; SMT (0603); 220; 1%; +/-100PPM/DEGC; 0.1000W                                                     |            |
-| 38     | R47-R50                     | -         |     4 | CRCW060310K0JN; ERJ-3GEYJ103                                                       | VISHAY DALE;PANASONIC                 | 10K            | RES; SMT (0603); 10K; 5%; +/-200PPM/DEGK; 0.1000W                                                         |            |
-| 39     | R53-R56, R61                | -         |     5 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL                                     | SAMSUNG ELECTRONICS; BOURNS;YAGEO PH  |                | 0 RES; SMT (0603); 0; 5%; JUMPER; 0.1000W                                                                 |            |
-| 40     | R57                         | -         |     1 | CRCW060339K0FK                                                                     | VISHAY DALE                           | 39K            | RES; SMT (0603); 39K; 1%; +/-100PPM/DEGC; 0.1000W                                                         |            |
-| 41     | SU2                         | -         |     1 | S1100-B;SX1100-B; STC02SYAN                                                        | KYCON;KYCON;SULLINS ELECTRONICS CORP. | SX1100-B       | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED   |            |
-| 42     | U1, U2                      | -         |     2 | MAX17851                                                                           | MAXIM                                 | MAX17851       | IC; MON; SPI TO UART SAFETY MONITORING BRIDGE; TSSOP20                                                    |            |
-| 43     | U3                          | -         |     1 | MAX15006CATT+                                                                      | MAXIM                                 | MAX15006CATT+  | IC; VREG; ULTRA-LOW QUIESCENT-CURRENT LINEAR REGULATOR; TDFN6-EP 3X3                                      |            |
-| 44     | U4                          | -         |     1 | SN74LVC1G32DBV                                                                     | TEXAS INSTRUMENTS                     | SN74LVC1G32DBV | IC; OR; SINGLE 2-INPUT POSITIVE-OR GATE; SOT23-5                                                          |            |
-| 45     | U8, U9                      | -         |     2 | TPD4E004DRY                                                                        | TEXAS INSTRUMENTS                     | TPD4E004DRY    | IC; TVS; 4-CHANNEL ESD-PROTECTION ARRAY FOR HIGH- SPEED DATA INTERFACE TRANSIENT VOLTAGE SUPPRESSOR; SON6 |            |
-| 46     | PCB                         | -         |     1 | MAX17851DUALSAFEMON                                                                | MAXIM                                 | PCB            | PCB:MAX17851DUALSAFEMON                                                                                   |            |
-| 47     | C7, C8, C21, C22            | DNP       |     0 | C0603C0G500-180JNE; C1608C0G1H180J080AA; GRM1885C1H180J                            | VENKEL LTD.;TDK;MURATA                | 18PF           | CAP; SMT (0603); 18PF; 5%; 50V; C0G; CERAMIC                                                              |            |
-| 48     | C9, C10, C23, C24           | DNP       |     0 | GRM1885C1H102JA01; C1608C0G1H102J080AA; GCM1885C1H102JA16                          | MURATA;TDK;MURATA                     | 1000PF         | CAP; SMT (0603); 1000PF; 5%; 50V; C0G; CERAMIC                                                            |            |
-| 49     | C37, C38                    | DNP       |     0 | 06035C101JAT                                                                       | AVX                                   | 100PF          | CAP; SMT (0603); 100PF; 5%; 50V; X7R; CERAMIC                                                             |            |
-| 50     | J7                          | DNP       |     0 | 502584-0270                                                                        | MOLEX                                 | 502584-0270    | CONNECTOR; FEMALE; SMT; 502584 SERIES; STRAIGHT; 2PINS                                                    |            |
-| 51     | R4, R15, R24, R59, R62, R63 | DNP       |     0 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL                                     | SAMSUNG ELECTRONICS; BOURNS;YAGEO PH  |                | 0 RES; SMT (0603); 0; 5%; JUMPER; 0.1000W                                                                 |            |
-| 52     | R11, R22                    | DNP       |     0 | CRCW0603100KFK; RC0603FR-07100KL; RC0603FR-13100KL; ERJ-3EKF1003;                  | VISHAY DALE;YAGEO; YAGEO;PANASONIC    | 100K           | RES; SMT (0603); 100K; 1%; +/-100PPM/DEGC; 0.1000W                                                        |            |
-| 53     | T3, T4, T7, T8              | DNP       |     0 | AC0603FR-07100KL CEP99-102                                                         |                                       | CEP99-102      | TRANSFORMER; 8; 10KHZ; 15 TURN                                                                            |            |
-| TOTAL  |                             |           |   171 |                                                                                    | SUMIDA                                |                |                                                                                                           |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 26 | R1, R12, R23, R46 | - | 4 | RR0816P-102-B-T5; PCF0603R-1K0B | SUSUMU CO LTD; TT ELECTRONICS | 1K | RES; SMT (0603); 1K; 0.10%; +/-25PPM/DEGC; 0.0630W |  |
+| 27 | R2, R3, R13, R14 | - | 4 | ERJ-3GEYJ104; CRCW0603100KJN | PANASONIC;VISHAY | 100K | RES; SMT (0603); 100K; 5%; +/-200PPM/DEGC; 0.1000W |  |
+| 28 | R5, R6, R16, R17 | - | 4 | CRCW060339R0FK | VISHAY DALE |  | 39 RES; SMT (0603); 39; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 29 | R7, R8, R18, R19 | - | 4 | CRCW0603470RFK; ERJ-3EKF4700 | VISHAY DALE;PANASONIC |  | 470 RES; SMT (0603); 470; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 30 | R9, R10, R20, R21 | - | 4 | CRCW0603100KFK; RC0603FR-07100KL; RC0603FR-13100KL; ERJ-3EKF1003; AC0603FR-07100KL | VISHAY DALE;YAGEO; YAGEO;PANASONIC | 100K | RES; SMT (0603); 100K; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 31 | R25, R58, R64 | - | 3 | CRCW06030000Z0 | VISHAY DALE |  | 0 RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W |  |
+| 32 | R26 | - | 1 | CRCW060347K0FK | VISHAY DALE | 47K | RES; SMT (0603); 47K; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 33 | R31-R38 | - | 8 | CRCW060322R0FK | VISHAY |  | 22 RES; SMT (0603); 22; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 34 | R39, R42, R44, R45 | - | 4 | 301-10K-RC | XICON | 10K | RES; SMT (0603); 10K; 5%; +/-200PPM/DEGC; 0.0630W |  |
+| 35 | R40 | - | 1 | CRCW060356K0FK | VISHAY DALE | 56K | RES; SMT (0603); 56K; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 36 | R41 | - | 1 | CRCW0603120KFK | VISHAY DALE | 120K | RES; SMT (0603); 120K; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 37 | R43, R51, R52, R60 | - | 4 | CRCW0603220RFK; ERJ-3EKF2200 | VISHAY DALE;PANASONIC |  | 220 RES; SMT (0603); 220; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 38 | R47-R50 | - | 4 | CRCW060310K0JN; ERJ-3GEYJ103 | VISHAY DALE;PANASONIC | 10K | RES; SMT (0603); 10K; 5%; +/-200PPM/DEGK; 0.1000W |  |
+| 39 | R53-R56, R61 | - | 5 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL | SAMSUNG ELECTRONICS; BOURNS;YAGEO PH |  | 0 RES; SMT (0603); 0; 5%; JUMPER; 0.1000W |  |
+| 40 | R57 | - | 1 | CRCW060339K0FK | VISHAY DALE | 39K | RES; SMT (0603); 39K; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 41 | SU2 | - | 1 | S1100-B;SX1100-B; STC02SYAN | KYCON;KYCON;SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |  |
+| 42 | U1, U2 | - | 2 | MAX17851 | MAXIM | MAX17851 | IC; MON; SPI TO UART SAFETY MONITORING BRIDGE; TSSOP20 |  |
+| 43 | U3 | - | 1 | MAX15006CATT+ | MAXIM | MAX15006CATT+ | IC; VREG; ULTRA-LOW QUIESCENT-CURRENT LINEAR REGULATOR; TDFN6-EP 3X3 |  |
+| 44 | U4 | - | 1 | SN74LVC1G32DBV | TEXAS INSTRUMENTS | SN74LVC1G32DBV | IC; OR; SINGLE 2-INPUT POSITIVE-OR GATE; SOT23-5 |  |
+| 45 | U8, U9 | - | 2 | TPD4E004DRY | TEXAS INSTRUMENTS | TPD4E004DRY | IC; TVS; 4-CHANNEL ESD-PROTECTION ARRAY FOR HIGH- SPEED DATA INTERFACE TRANSIENT VOLTAGE SUPPRESSOR; SON6 |  |
+| 46 | PCB | - | 1 | MAX17851DUALSAFEMON | MAXIM | PCB | PCB:MAX17851DUALSAFEMON |  |
+| 47 | C7, C8, C21, C22 | DNP | 0 | C0603C0G500-180JNE; C1608C0G1H180J080AA; GRM1885C1H180J | VENKEL LTD.;TDK;MURATA | 18PF | CAP; SMT (0603); 18PF; 5%; 50V; C0G; CERAMIC |  |
+| 48 | C9, C10, C23, C24 | DNP | 0 | GRM1885C1H102JA01; C1608C0G1H102J080AA; GCM1885C1H102JA16 | MURATA;TDK;MURATA | 1000PF | CAP; SMT (0603); 1000PF; 5%; 50V; C0G; CERAMIC |  |
+| 49 | C37, C38 | DNP | 0 | 06035C101JAT | AVX | 100PF | CAP; SMT (0603); 100PF; 5%; 50V; X7R; CERAMIC |  |
+| 50 | J7 | DNP | 0 | 502584-0270 | MOLEX | 502584-0270 | CONNECTOR; FEMALE; SMT; 502584 SERIES; STRAIGHT; 2PINS |  |
+| 51 | R4, R15, R24, R59, R62, R63 | DNP | 0 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL | SAMSUNG ELECTRONICS; BOURNS;YAGEO PH |  | 0 RES; SMT (0603); 0; 5%; JUMPER; 0.1000W |  |
+| 52 | R11, R22 | DNP | 0 | CRCW0603100KFK; RC0603FR-07100KL; RC0603FR-13100KL; ERJ-3EKF1003; | VISHAY DALE;YAGEO; YAGEO;PANASONIC | 100K | RES; SMT (0603); 100K; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 53 | T3, T4, T7, T8 | DNP | 0 | AC0603FR-07100KL CEP99-102 |  | CEP99-102 | TRANSFORMER; 8; 10KHZ; 15 TURN |  |
+| TOTAL |  |  | 171 |  | SUMIDA |  |  |  |
 
 Evaluates: MAX17851
 
@@ -914,9 +914,9 @@ Silk Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/21            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/21 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

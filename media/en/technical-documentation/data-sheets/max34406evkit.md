@@ -56,21 +56,21 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION                          | QTY   | DESCRIPTION                                                   |
-|--------------------------------------|-------|---------------------------------------------------------------|
-| C1                                   | 1     | 0.1µF capacitor                                               |
-| C2                                   | 1     | 0.01µF capacitor                                              |
-| C3 - C10                             | 8     | Do not populate                                               |
-| J1                                   | 1     | Red banana jack                                               |
-| J2                                   | 1     | Black banana jack                                             |
-| J3 - J6                              | 4     | 2-position screw terminal                                     |
-| R1, R3, R28, R29, R30, R31           | 6     | 10k I resistors                                               |
-| R2                                   | 1     | Do not populate                                               |
-| R4, R5, R14, R15, R16, R17, R26, R27 | 8     | 0 I resistors                                                 |
-| R6 - R13, R18 - R25                  | 16    | 10m I ± 1% resistors                                          |
-| TP1-TP26                             | 26    | Test points                                                   |
-| U1                                   | 1     | Quad current-sense amplifier (24 TQFN-EP) Maxim MAX34406HETG+ |
-| -                                    | -     | PCB: MAX34406 EV Kit                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF capacitor |
+| C2 | 1 | 0.01µF capacitor |
+| C3 - C10 | 8 | Do not populate |
+| J1 | 1 | Red banana jack |
+| J2 | 1 | Black banana jack |
+| J3 - J6 | 4 | 2-position screw terminal |
+| R1, R3, R28, R29, R30, R31 | 6 | 10k I resistors |
+| R2 | 1 | Do not populate |
+| R4, R5, R14, R15, R16, R17, R26, R27 | 8 | 0 I resistors |
+| R6 - R13, R18 - R25 | 16 | 10m I ± 1% resistors |
+| TP1-TP26 | 26 | Test points |
+| U1 | 1 | Quad current-sense amplifier (24 TQFN-EP) Maxim MAX34406HETG+ |
+| - | - | PCB: MAX34406 EV Kit |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -112,8 +112,8 @@ Figure 3. MAX34406 EV Kit PCB Bottom Drawing
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX34406EVKIT# | EV Kit |
 
 # Denotes a RoHS-compliant device that may contain lead(Pb) under the RoHS requirements.
@@ -122,8 +122,8 @@ Figure 3. MAX34406 EV Kit PCB Bottom Drawing
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/11           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

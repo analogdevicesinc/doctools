@@ -5,15 +5,15 @@ The MAX4003 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                      |
-|---------------|-------|------------------------------------------------------------------|
-| C1, C3, C5    |     3 | 0.1µF ±20%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104M |
-| C2            |     0 | Not installed (0402)                                             |
-| C4            |     1 | 2200pF ±10%, 50V X7R ceramic capacitor (0402) TDK C1005X7R1H222K |
-| C7, C8        |     2 | 100pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H101J  |
-| JU1, JU3      |     2 | 3-pin headers                                                    |
-| JU2           |     1 | 2-pin header                                                     |
-| R1            |     1 | 100 Ω ±1% resistor (0402)                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C5 | 3 | 0.1µF ±20%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104M |
+| C2 | 0 | Not installed (0402) |
+| C4 | 1 | 2200pF ±10%, 50V X7R ceramic capacitor (0402) TDK C1005X7R1H222K |
+| C7, C8 | 2 | 100pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H101J |
+| JU1, JU3 | 2 | 3-pin headers |
+| JU2 | 1 | 2-pin header |
+| R1 | 1 | 100 Ω ±1% resistor (0402) |
 
 <!-- image -->
 
@@ -27,32 +27,32 @@ The MAX4003 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Ordering Information
 
-| PART          | TYPE   | IC PACKAGE   |
-|---------------|--------|--------------|
-| MAX4003EVKIT+ | EV kit | 8 µMAX       |
+| PART | TYPE | IC PACKAGE |
+| - | - | - |
+| MAX4003EVKIT+ | EV kit | 8 µMAX |
 
 Note: To evaluate the MAX4000, MAX4001, or MAX4002, request a MAX4000EUA, MAX4001EUA, or MAX4002EUA free sample with the MAX4003 EV kit.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                   |
-|---------------|-------|-------------------------------|
-| R2            |     1 | 52.3 Ω ±1% resistor (0402)    |
-| R3, R9        |     2 | 0 Ω ±5% resistors (0402)      |
-| R4            |     0 | Not installed (0402)          |
-| R5, R6, R8    |     3 | 10.0k Ω ±1% resistors (0402)  |
-| R7            |     1 | 14.0k Ω ±1% resistor (0402)   |
-| RFIN          |     1 | SMA connector (PC edge-mount) |
-| U1            |     1 | MAX4003EUA+ (8-pin µMAX)      |
-| U2            |     1 | MAX4412EXK+ (5-pin SC70)      |
-| -             |     3 | Shunts                        |
-| -             |     1 | MAX4003 EV kit PC board       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2 | 1 | 52.3 Ω ±1% resistor (0402) |
+| R3, R9 | 2 | 0 Ω ±5% resistors (0402) |
+| R4 | 0 | Not installed (0402) |
+| R5, R6, R8 | 3 | 10.0k Ω ±1% resistors (0402) |
+| R7 | 1 | 14.0k Ω ±1% resistor (0402) |
+| RFIN | 1 | SMA connector (PC edge-mount) |
+| U1 | 1 | MAX4003EUA+ (8-pin µMAX) |
+| U2 | 1 | MAX4412EXK+ (5-pin SC70) |
+| - | 3 | Shunts |
+| - | 1 | MAX4003 EV kit PC board |
 
 ## Component Supplier
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| TDK        | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note:
 
@@ -145,12 +145,12 @@ Place a shunt on pins 2-3 of JU1 and install a shunt across JU2 to enable the qu
 
 Table 1. Quasi-Measurement Mode Selection
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                     |
-|----------|------------------|---------------------------------|
-| JU1      | Not installed    | Quasi-measurement mode disabled |
-| JU1      | Pins 2-3         | Quasi-measurement mode enabled  |
-| JU2      | Not installed    | Quasi-measurement mode disabled |
-| JU2      | Installed        | Quasi-measurement mode enabled  |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Not installed | Quasi-measurement mode disabled |
+| JU1 | Pins 2-3 | Quasi-measurement mode enabled |
+| JU2 | Not installed | Quasi-measurement mode disabled |
+| JU2 | Installed | Quasi-measurement mode enabled |
 
 Note: Shunts must be installed on both JU1 and JU2 to enable the quasi-measurement mode.
 
@@ -160,11 +160,11 @@ Jumper JU3 controls the CMOS-compatible shutdown pin ( SHDN )  of  the  MAX4003,
 
 Table 2. Shutdown Selection
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                  |
-|----------|------------------|----------------------------------------------|
-| JU3      | 1-2              | MAX4003 enabled                              |
-| JU3      | 2-3              | MAX4003 disabled                             |
-| JU3      | Not installed    | SHDN pin driven by an external signal source |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU3 | 1-2 | MAX4003 enabled |
+| JU3 | 2-3 | MAX4003 disabled |
+| JU3 | Not installed | SHDN pin driven by an external signal source |
 
 A good PC board is an essential part of RF circuit design. The MAX4003 EV kit PC board can serve as a guide for board layout using the MAX4000-MAX4003. Keep traces carrying RF signals as short as possible to minimize radiation and insertion loss due to the PC board. Each VCC node on the PC board should have its  own  decoupling capacitor. This minimizes supply coupling from one section of the PC board to another. Using a star topology for the supply layout, in which each VCC node in the circuit has a separate connection to the central VCC node, can further minimize coupling between sections of the PC board.
 

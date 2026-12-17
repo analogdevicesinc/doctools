@@ -16,34 +16,34 @@ The MAX9945 evaluation kit (EV kit) provides a proven design to evaluate the MAX
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9945EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   Qty | DESCRIPTION                                                                                |
-|---------------|-------|--------------------------------------------------------------------------------------------|
-| C1, C3        |     2 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0805) TDK C2012X7R1H104K                        |
-| C2, C4        |     2 | 4.7 F F Q 10%, 25V X5R ceramic capacitors (0805) Murata GRM21BR6E475K                      |
-| C5, C6, C7    |     0 | Not installed, ceramic capacitors (0805)                                                   |
-| D1, D2        |     2 | Not installed, pico-amp diodes Linear Integrated Systems SSTPAD (provided with the EV kit) |
+| DESIGNATION | Qty | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0805) TDK C2012X7R1H104K |
+| C2, C4 | 2 | 4.7 F F Q 10%, 25V X5R ceramic capacitors (0805) Murata GRM21BR6E475K |
+| C5, C6, C7 | 0 | Not installed, ceramic capacitors (0805) |
+| D1, D2 | 2 | Not installed, pico-amp diodes Linear Integrated Systems SSTPAD (provided with the EV kit) |
 
-| DESIGNATION             |   Qty | DESCRIPTION                                                  |
-|-------------------------|-------|--------------------------------------------------------------|
-| R1, R2, R3, R5          |     4 | 0 I Q 5% resistors (0805)                                    |
-| R4                      |     1 | 100k I Q 1% resistor (0805)                                  |
-| TP1, TP2, TP5, TP6, TP7 |     5 | Red multipurpose test points                                 |
-| TP3, TP4                |     2 | Black multipurpose test points                               |
-| U1                      |     1 | 38V, low-noise, MOS-input op amp (8 F MAX) Maxim MAX9945AUA+ |
-| -                       |     1 | PCB: MAX9945 EVALUATION KIT+                                 |
+| DESIGNATION | Qty | DESCRIPTION |
+| - | - | - |
+| R1, R2, R3, R5 | 4 | 0 I Q 5% resistors (0805) |
+| R4 | 1 | 100k I Q 1% resistor (0805) |
+| TP1, TP2, TP5, TP6, TP7 | 5 | Red multipurpose test points |
+| TP3, TP4 | 2 | Black multipurpose test points |
+| U1 | 1 | 38V, low-noise, MOS-input op amp (8 F MAX) Maxim MAX9945AUA+ |
+| - | 1 | PCB: MAX9945 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                         | PHONE        | WEBSITE                     |
-|----------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                        | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9945 when contacting these component suppliers.
 
@@ -160,7 +160,7 @@ Figure 5. MAX9945 EV Kit Component Placement GuideSolder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                               | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------|-----------------|
-|                 0 | 5/09            | Initial release                           | -               |
-|                 1 | 8/09            | Added diode part number in Component List | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/09 | Initial release | - |
+| 1 | 8/09 | Added diode part number in Component List | 1 |

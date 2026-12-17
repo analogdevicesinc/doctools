@@ -23,30 +23,30 @@ The EV kit  operates  from  a  DC  supply  voltage  of  6.5V up to the HB LED st
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16814EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                            |
-|-----------------|-------|------------------------------------------------------------------------|
-| C1              |     1 | 10 F F, 50V electrolytic capacitor (6.3mm x 6mm case) SANYO 50CE10KX   |
-| C2              |     1 | 47 F F, 50V electrolytic capacitor (6.3mm x 7.7mm case) SANYO 50CE47KX |
-| C3, C4, C7, C12 |     4 | 1 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H105K   |
-| C5              |     1 | 33 F F, 50V electrolytic capacitor (6.3mm x 7.7mm case) SANYO 50CE33KX |
-| C6              |     0 | Not installed, electrolytic capaci- tor (6.3mm x 7.7mm case)           |
-| C8, C13-C16     |     0 | Not installed, ceramic capacitors (0603)                               |
-| C9              |     1 | 1000pF Q 5%, 25V C0G ceramic capacitor (0603) Murata GRM1885C1E102J    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10 F F, 50V electrolytic capacitor (6.3mm x 6mm case) SANYO 50CE10KX |
+| C2 | 1 | 47 F F, 50V electrolytic capacitor (6.3mm x 7.7mm case) SANYO 50CE47KX |
+| C3, C4, C7, C12 | 4 | 1 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H105K |
+| C5 | 1 | 33 F F, 50V electrolytic capacitor (6.3mm x 7.7mm case) SANYO 50CE33KX |
+| C6 | 0 | Not installed, electrolytic capaci- tor (6.3mm x 7.7mm case) |
+| C8, C13-C16 | 0 | Not installed, ceramic capacitors (0603) |
+| C9 | 1 | 1000pF Q 5%, 25V C0G ceramic capacitor (0603) Murata GRM1885C1E102J |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                |
-|---------------|-------|----------------------------------------------------------------------------|
-| C10           |     1 | 0.022 F F Q 5%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H223K     |
-| C11           |     1 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H104K      |
-| C17           |     1 | 47pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H470J          |
-| C18-C21       |     4 | 2200pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H222J       |
-| D1            |     1 | 60V, 1A Schottky diode (SMB) Diodes, Inc. B160B-13-F                       |
-| D2            |     1 | 75V, 250mA high-speed diode (SOT23) Central Semi CMPD914E (Top Mark: C5DE) |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C10 | 1 | 0.022 F F Q 5%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H223K |
+| C11 | 1 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H104K |
+| C17 | 1 | 47pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H470J |
+| C18-C21 | 4 | 2200pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H222J |
+| D1 | 1 | 60V, 1A Schottky diode (SMB) Diodes, Inc. B160B-13-F |
+| D2 | 1 | 75V, 250mA high-speed diode (SOT23) Central Semi CMPD914E (Top Mark: C5DE) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -56,47 +56,47 @@ The EV kit  operates  from  a  DC  supply  voltage  of  6.5V up to the HB LED st
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| JU1, JU3-JU11 |    10 | 2-pin headers                                                   |
-| JU2           |     1 | 3-pin header                                                    |
-| L1            |     1 | 10 F H Q 20%, 3A inductor Coilcraft MSS1048-103ML               |
-| L2            |     1 | 22 F H Q 20%, 5A inductor Coilcraft MSS1260-223Ml               |
-| N1            |     1 | 40V, 9A n-channel MOSFET (8 SO) International Rectifier IRF7469 |
-| R1            |     1 | 33.2k I Q 1% resistor (0805)                                    |
-| R2, R7        |     2 | 10k I Q 1% resistors (0805)                                     |
-| R3            |     1 | 22 I Q 5% resistor (0805)                                       |
-| R4            |     1 | 0.100 I Q 1%, 0.5W resistor (2010) IRC LRC-LRF2010LF-01-R100-F  |
-| R5            |     1 | 2.4k I Q 1% resistor (0805)                                     |
-| R6            |     1 | 261k I Q 1% resistor (0805)                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU3-JU11 | 10 | 2-pin headers |
+| JU2 | 1 | 3-pin header |
+| L1 | 1 | 10 F H Q 20%, 3A inductor Coilcraft MSS1048-103ML |
+| L2 | 1 | 22 F H Q 20%, 5A inductor Coilcraft MSS1260-223Ml |
+| N1 | 1 | 40V, 9A n-channel MOSFET (8 SO) International Rectifier IRF7469 |
+| R1 | 1 | 33.2k I Q 1% resistor (0805) |
+| R2, R7 | 2 | 10k I Q 1% resistors (0805) |
+| R3 | 1 | 22 I Q 5% resistor (0805) |
+| R4 | 1 | 0.100 I Q 1%, 0.5W resistor (2010) IRC LRC-LRF2010LF-01-R100-F |
+| R5 | 1 | 2.4k I Q 1% resistor (0805) |
+| R6 | 1 | 261k I Q 1% resistor (0805) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| R8, R9        |     2 | 10k I Q 5% resistors (0805)                                          |
-| R10, R16      |     2 | 30.1k I Q 1% resistors (0805)                                        |
-| R11           |     1 | 20k I Q 1% resistor (0805)                                           |
-| R12           |     1 | 200 I Q 1% resistor (0603)                                           |
-| R13           |     1 | 21k I Q 1% resistor (0603)                                           |
-| R14           |     1 | 4.7 I Q 5% resistor (0805)                                           |
-| R15           |     1 | 15k I Q 1% resistor (0805)                                           |
-| R17           |     0 | Not installed, resistor (0603)                                       |
-| SGND          |     1 | PC miniature test point, black                                       |
-| U1            |     1 | 4-channel HB LED driver controller (20 TSSOP-EP*) Maxim MAX16814AUP+ |
-| VCC           |     1 | PC miniature test point, red                                         |
-| -             |     7 | Shunts (JU1-JU7)                                                     |
-| -             |     1 | PCB: MAX16814 EVALUATION KIT+                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R8, R9 | 2 | 10k I Q 5% resistors (0805) |
+| R10, R16 | 2 | 30.1k I Q 1% resistors (0805) |
+| R11 | 1 | 20k I Q 1% resistor (0805) |
+| R12 | 1 | 200 I Q 1% resistor (0603) |
+| R13 | 1 | 21k I Q 1% resistor (0603) |
+| R14 | 1 | 4.7 I Q 5% resistor (0805) |
+| R15 | 1 | 15k I Q 1% resistor (0805) |
+| R17 | 0 | Not installed, resistor (0603) |
+| SGND | 1 | PC miniature test point, black |
+| U1 | 1 | 4-channel HB LED driver controller (20 TSSOP-EP*) Maxim MAX16814AUP+ |
+| VCC | 1 | PC miniature test point, red |
+| - | 7 | Shunts (JU1-JU7) |
+| - | 1 | PCB: MAX16814 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
-| Diodes, Inc.                           | 805-446-4800 | www.diodes.com              |
-| International Rectifier                | 310-322-3331 | www.irf.com                 |
-| IRC, Inc.                              | 361-992-7900 | www.irctt.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Diodes, Inc. | 805-446-4800 | www.diodes.com |
+| International Rectifier | 310-322-3331 | www.irf.com |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| SANYO Electric Co., Ltd.               | 619-661-6835 | www.sanyodevice.com         |
+| SANYO Electric Co., Ltd. | 619-661-6835 | www.sanyodevice.com |
 
 Note:
 
@@ -172,19 +172,19 @@ The EV kit features a jumper to reconfigure the IC current sinks on all 4 channe
 
 Table 1. Enable and UVLO (JU1, JU2)
 
-| SHUNT POSITION   | SHUNT POSITION   | EN PIN                              | EV KIT OPERATION                                |
-|------------------|------------------|-------------------------------------|-------------------------------------------------|
-| JU1              | JU2              | EN PIN                              | EV KIT OPERATION                                |
-| Installed        | 1-2              | Connected to UVLO R1 and R2 divider | Enabled (UVLO operating)                        |
-| Not installed    | 1-2              | Connected to UVLO R1 and R2 divider | Disabled                                        |
-| Not installed    | 2-3              | Connected to ENABLE PCB pad         | External controller enabled (no on- board UVLO) |
+| SHUNT POSITION | SHUNT POSITION | EN PIN | EV KIT OPERATION |
+| - | - | - | - |
+| JU1 | JU2 | EN PIN | EV KIT OPERATION |
+| Installed | 1-2 | Connected to UVLO R1 and R2 divider | Enabled (UVLO operating) |
+| Not installed | 1-2 | Connected to UVLO R1 and R2 divider | Disabled |
+| Not installed | 2-3 | Connected to ENABLE PCB pad | External controller enabled (no on- board UVLO) |
 
 Table 2. HB LED Current (JU3)
 
-| SHUNT POSITION   | SETI PIN                 |   HB LED CURRENT-SINK LIMITS (mA) |
-|------------------|--------------------------|-----------------------------------|
-| Not installed    | Connected to R15         |                               100 |
-| Installed        | Connected to R15 and R16 |                               150 |
+| SHUNT POSITION | SETI PIN | HB LED CURRENT-SINK LIMITS (mA) |
+| - | - | - |
+| Not installed | Connected to R15 | 100 |
+| Installed | Connected to R15 and R16 | 150 |
 
 To reconfigure the circuit for another current-sink threshold,  replace  resistor  R15  and  use  the  following equation to calculate a new value for the desired current:
 
@@ -196,16 +196,16 @@ Channel 1-Channel 4 Current-Sink Disabling The EV kit  features  jumpers  to  di
 
 ## Table 3. Disabling Channel 1-Channel 4 (JU4-JU7)
 
-| OUT_   | JUMPER   | SHUNT POSITION   | CHANNEL OPERATION                                                 |
-|--------|----------|------------------|-------------------------------------------------------------------|
-| OUT1   | JU4      | Not installed    | Channel 1 operational, connect an HB LED string* to VOUT and OUT1 |
-| OUT1   | JU4      | Installed        | Channel 1 OUT1 not used                                           |
-| OUT2   | JU5      | Not installed    | Channel 2 operational, connect an HB LED string* to VOUT and OUT2 |
-| OUT2   | JU5      | Installed        | Channel 2 OUT2 not used                                           |
-| OUT3   | JU6      | Not installed    | Channel 3 operational, connect an HB LED string* to VOUT and OUT3 |
-| OUT3   | JU6      | Installed        | Channel 3 OUT3 not used                                           |
-| OUT4   | JU7      | Not installed    | Channel 4 operational, connect an HB LED string* to VOUT and OUT4 |
-| OUT4   | JU7      | Installed        | Channel 4 OUT4 not used                                           |
+| OUT_ | JUMPER | SHUNT POSITION | CHANNEL OPERATION |
+| - | - | - | - |
+| OUT1 | JU4 | Not installed | Channel 1 operational, connect an HB LED string* to VOUT and OUT1 |
+| OUT1 | JU4 | Installed | Channel 1 OUT1 not used |
+| OUT2 | JU5 | Not installed | Channel 2 operational, connect an HB LED string* to VOUT and OUT2 |
+| OUT2 | JU5 | Installed | Channel 2 OUT2 not used |
+| OUT3 | JU6 | Not installed | Channel 3 operational, connect an HB LED string* to VOUT and OUT3 |
+| OUT3 | JU6 | Installed | Channel 3 OUT3 not used |
+| OUT4 | JU7 | Not installed | Channel 4 operational, connect an HB LED string* to VOUT and OUT4 |
+| OUT4 | JU7 | Installed | Channel 4 OUT4 not used |
 
 4      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -301,10 +301,10 @@ Figure 6. MAX16814 EV Kit PCB Layout-VCC and PGND Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------|-----------------|
-|                 0 | 9/09            | Initial release                            | -               |
-|                 1 | 5/10            | Updated R12 in Component List and Figure 1 | 2, 6            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/09 | Initial release | - |
+| 1 | 5/10 | Updated R12 in Component List and Figure 1 | 2, 6 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

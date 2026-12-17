@@ -15,13 +15,13 @@ For evaluation using a standard Rosenberger twisted-pair cable,  order  both  th
 
 ## Component List
 
-| DESIGNATION                                     |   QTY | DESCRIPTION                                                          |
-|-------------------------------------------------|-------|----------------------------------------------------------------------|
-| C1-C5                                           |     5 | 1000pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H102J  |
-| C6-C10, C101-C105, C111, C121, C131, C141, C151 |    15 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K  |
-| C11, C12                                        |     2 | 0.22µF ±10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H224K |
-| C21                                             |     1 | 4.7µF ±20%, 25V X7R ceramic capacitor (1206) Murata GCM31CR71E475M   |
-| C22, C24-C26, C109                              |     5 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C5 | 5 | 1000pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H102J |
+| C6-C10, C101-C105, C111, C121, C131, C141, C151 | 15 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C11, C12 | 2 | 0.22µF ±10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H224K |
+| C21 | 1 | 4.7µF ±20%, 25V X7R ceramic capacitor (1206) Murata GCM31CR71E475M |
+| C22, C24-C26, C109 | 5 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M |
 
 Evaluates: MAX9271/MAX9272
 
@@ -40,41 +40,41 @@ Ordering Information appears at end of data sheet.
 
 Windows, Windows XP, and Windows Vista are registered trademarks and registered service marks of Microsoft Corporation.
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                          |
-|------------------------|-------|----------------------------------------------------------------------|
-| C23                    |     0 | Not installed, ceramic capacitor (1206)                              |
-| C106, C107, C122, C123 |     4 | 22pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J       |
-| C108                   |     1 | 1µF ±10%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C105K        |
-| C110                   |     1 | 0.033µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K |
-| H_DOUT19_8             |     1 | 24-pin (2 x 12) header                                               |
-| H_DOUT_7_0             |     1 | 16-pin (2 x 8) header                                                |
-| H_DOUT_27_20           |     1 | 16-pin (2 x 8) header                                                |
-| H_GPI, H_PCLKOUT       |     2 | 2-pin headers                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C23 | 0 | Not installed, ceramic capacitor (1206) |
+| C106, C107, C122, C123 | 4 | 22pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J |
+| C108 | 1 | 1µF ±10%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C105K |
+| C110 | 1 | 0.033µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K |
+| H_DOUT19_8 | 1 | 24-pin (2 x 12) header |
+| H_DOUT_7_0 | 1 | 16-pin (2 x 8) header |
+| H_DOUT_27_20 | 1 | 16-pin (2 x 8) header |
+| H_GPI, H_PCLKOUT | 2 | 2-pin headers |
 
 <!-- image -->
 
 ## Component List (continued)
 
-| DESIGNATION                                                                                         |   QTY | DESCRIPTION                                                                            |
-|-----------------------------------------------------------------------------------------------------|-------|----------------------------------------------------------------------------------------|
-| J2, J3                                                                                              |     2 | 50Ω right-angle FAKRA male plugs Rosenberger 59S2AX-400A5-Y or Amphenol FA1-NCRP-PCB-9 |
-| JU21-JU23, JU153, JU154, JU_USB+5V                                                                  |     6 | 2-pin headers                                                                          |
-| JU101-JU108, JU141-JU144                                                                            |     0 | Not installed, 2-pin headers-short (PCB trace)                                         |
-| JU121, JU122, JU151, JU152, JU_BWS, JU_DBL, JU_I2CSEL, JU_LCCEN, JU_MS, JU_PWDN, JU_RXSDA, JU_TXSCL |    12 | 3-pin headers                                                                          |
-| JU_CXTP                                                                                             |     1 | 4-pin header                                                                           |
-| L21-L23, L101                                                                                       |     4 | 300Ω ±25%, 500mA ferrite beads (0603) TDK MMZ1608R301A                                 |
-| LED1, LED120, LED127, LED151-LED158                                                                 |    11 | Red LEDs (0805)                                                                        |
-| LED2, LED126                                                                                        |     2 | Green LEDs (0805)                                                                      |
-| Q1-Q3                                                                                               |     3 | n-channel MOSFETs (SOT23) Central Semi 2N7002                                          |
-| R1, R2                                                                                              |     0 | Not installed, 45.3kΩ ±1% resistors                                                    |
-| R3, R4                                                                                              |     0 | Not installed, 4.99kΩ ±1% resistors                                                    |
-| R5, R6, R8, R123, R126, R127, R151-R158                                                             |    14 | 1kΩ ±5% resistors (0603)                                                               |
-| R7, R9, R111                                                                                        |     3 | 2.2kΩ ±5% resistors (0603)                                                             |
-| R101, R102                                                                                          |     2 | 27Ω ±5% resistors (0603)                                                               |
-| R103                                                                                                |     1 | 1.5kΩ ±5% resistor (0603)                                                              |
-| R104                                                                                                |     1 | 470Ω ±5% resistor (0603)                                                               |
-| R112, R122                                                                                          |     2 | 10kΩ ±5% resistors (0603)                                                              |
-| R121                                                                                                |     1 | 1.1kΩ ±5% resistor (0603)                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J2, J3 | 2 | 50Ω right-angle FAKRA male plugs Rosenberger 59S2AX-400A5-Y or Amphenol FA1-NCRP-PCB-9 |
+| JU21-JU23, JU153, JU154, JU_USB+5V | 6 | 2-pin headers |
+| JU101-JU108, JU141-JU144 | 0 | Not installed, 2-pin headers-short (PCB trace) |
+| JU121, JU122, JU151, JU152, JU_BWS, JU_DBL, JU_I2CSEL, JU_LCCEN, JU_MS, JU_PWDN, JU_RXSDA, JU_TXSCL | 12 | 3-pin headers |
+| JU_CXTP | 1 | 4-pin header |
+| L21-L23, L101 | 4 | 300Ω ±25%, 500mA ferrite beads (0603) TDK MMZ1608R301A |
+| LED1, LED120, LED127, LED151-LED158 | 11 | Red LEDs (0805) |
+| LED2, LED126 | 2 | Green LEDs (0805) |
+| Q1-Q3 | 3 | n-channel MOSFETs (SOT23) Central Semi 2N7002 |
+| R1, R2 | 0 | Not installed, 45.3kΩ ±1% resistors |
+| R3, R4 | 0 | Not installed, 4.99kΩ ±1% resistors |
+| R5, R6, R8, R123, R126, R127, R151-R158 | 14 | 1kΩ ±5% resistors (0603) |
+| R7, R9, R111 | 3 | 2.2kΩ ±5% resistors (0603) |
+| R101, R102 | 2 | 27Ω ±5% resistors (0603) |
+| R103 | 1 | 1.5kΩ ±5% resistor (0603) |
+| R104 | 1 | 470Ω ±5% resistor (0603) |
+| R112, R122 | 2 | 10kΩ ±5% resistors (0603) |
+| R121 | 1 | 1.1kΩ ±5% resistor (0603) |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -84,51 +84,51 @@ with FAKRA Cable
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                   |
-|---------------|-------|-------------------------------------------------------------------------------|
-| RESETU12      |     1 | Momentary pushbutton switch (6mm)                                             |
-| SWU15         |     1 | DIP switch                                                                    |
-| U1            |     1 | GMSL deserializer (48 TQFN-EP*) Maxim MAX9272GTM/V+                           |
-| U2            |     1 | 1.8V, 500mALDO regulator (8 µMAX ® -EP*) Maxim MAX1792EUA18+ (Top Mark: AAAA) |
-| U10           |     1 | UART-to-USB converter (32 TQFP)                                               |
-| U11           |     0 | Not installed, 93C46-type 3-wire EEPROM 16-bit architecture (8 SO)            |
-| U12           |     1 | Ultra-high-speed microcontroller (44 TQFP) Maxim DS89C450-ENL+                |
-| U13           |     1 | Quad three-state buffer (14 SO) ON Semi MC74AC125DR2                          |
-| U14           |     1 | Level translator (14 TSSOP) Maxim MAX3378EEUD+                                |
-| U15           |     1 | I 2 C I/O expander (24 QSOP) Maxim MAX7324AEG+                                |
-| USB1          |     1 | USB type-B right-angle female receptacle                                      |
-| Y10           |     1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL60000N1HK188F0-0                     |
-| Y12           |     1 | 14.7456MHz crystal (HCM49) Hong Kong X'tals SSM1474518AFHHF0                  |
-| -             |     1 | USB high-speed A-to-B cables, 6ft                                             |
-| -             |     1 | FAKRA cable (2M) Rosenberger North America 02E-59K1-59K1-02000                |
-| -             |    18 | Shunts                                                                        |
-| -             |     1 | PCB: MAX9272 COAX EVALUATION KIT                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| RESETU12 | 1 | Momentary pushbutton switch (6mm) |
+| SWU15 | 1 | DIP switch |
+| U1 | 1 | GMSL deserializer (48 TQFN-EP*) Maxim MAX9272GTM/V+ |
+| U2 | 1 | 1.8V, 500mALDO regulator (8 µMAX ® -EP*) Maxim MAX1792EUA18+ (Top Mark: AAAA) |
+| U10 | 1 | UART-to-USB converter (32 TQFP) |
+| U11 | 0 | Not installed, 93C46-type 3-wire EEPROM 16-bit architecture (8 SO) |
+| U12 | 1 | Ultra-high-speed microcontroller (44 TQFP) Maxim DS89C450-ENL+ |
+| U13 | 1 | Quad three-state buffer (14 SO) ON Semi MC74AC125DR2 |
+| U14 | 1 | Level translator (14 TSSOP) Maxim MAX3378EEUD+ |
+| U15 | 1 | I 2 C I/O expander (24 QSOP) Maxim MAX7324AEG+ |
+| USB1 | 1 | USB type-B right-angle female receptacle |
+| Y10 | 1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL60000N1HK188F0-0 |
+| Y12 | 1 | 14.7456MHz crystal (HCM49) Hong Kong X'tals SSM1474518AFHHF0 |
+| - | 1 | USB high-speed A-to-B cables, 6ft |
+| - | 1 | FAKRA cable (2M) Rosenberger North America 02E-59K1-59K1-02000 |
+| - | 18 | Shunts |
+| - | 1 | PCB: MAX9272 COAX EVALUATION KIT |
 
 │
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE             | WEBSITE                     |
-|----------------------------------------|-------------------|-----------------------------|
-| Amphenol RF                            | 800-627-7100      | www.amphenolrf.com          |
-| Central Semiconductor Corp.            | 631-435-1110      | www.centralsemi.com         |
-| Hong Kong X'tals Ltd.                  | 852-35112388      | www.hongkongcrystal.com     |
-| Murata Electronics North America, Inc. | 770-436-1300      | www.murata-northamerica.com |
-| ON Semiconductor                       | 602-244-6600      | www.onsemi.com              |
-| Rosenberger Hochfrequenztechnik GmbH   | 011-49-86 84-18-0 | www.rosenberger.de          |
-| TDK Corp.                              | 847-803-6100      | www.component.tdk.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Amphenol RF | 800-627-7100 | www.amphenolrf.com |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| ON Semiconductor | 602-244-6600 | www.onsemi.com |
+| Rosenberger Hochfrequenztechnik GmbH | 011-49-86 84-18-0 | www.rosenberger.de |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9272 when contacting these component suppliers.
 
 ## MAX9272 Coax EV Kit Files
 
-| FILE                    | DESCRIPTION                                              |
-|-------------------------|----------------------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer               |
-| MAX9272.EXE             | Application program for both MAX9271 and MAX9272 devices |
-| CDM20600.EXE            | Installs the USB device driver                           |
-| UNINSTALL.EXE           | Uninstalls the EV kit software                           |
-| USB_Driver_Help_200.PDF | USB driver installation help file                        |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX9272.EXE | Application program for both MAX9271 and MAX9272 devices |
+| CDM20600.EXE | Installs the USB device driver |
+| UNINSTALL.EXE | Uninstalls the EV kit software |
+| USB_Driver_Help_200.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -276,31 +276,31 @@ The  firmware  also  supports  a  small  set  of  commands, available  when  RTS
 
 ## Table 1. Jumper Descriptions
 
-| JUMPER    | SIGNAL     | SHUNT POSITION   | DESCRIPTION                                                                                                                        |
-|-----------|------------|------------------|------------------------------------------------------------------------------------------------------------------------------------|
-| JU_BWS    | GPIO1/BWS  | 1-2              | GPIO1/BWS = high. When LCCEN = high, GPIO1 function. When LCCEN = low, BWS = high selects 30-bit input latch (see Tables 2 and 3). |
-| JU_BWS    | GPIO1/BWS  | 2-3              | GPIO1/BWS = low. When LCCEN = high, GPIO1 function. When LCCEN = low, BWS = low selects 22-bit input latch (see Tables 2 and 3).   |
-| JU_CXTP   | CX/TP      | 1-2*             | CX/TP = high. Coax+ input, device address A.                                                                                       |
-| JU_CXTP   | CX/TP      | 1-3              | CX/TP = unconnected. Coax- input, device address B.                                                                                |
-| JU_CXTP   | CX/TP      | 1-4              | CX/TP = low. Twisted pair, device address A.                                                                                       |
-| JU_DBL    | GPIO0/DBL  | 1-2              | GPIO0/DBL = high. When LCCEN = high, GPIO0 function. When LCCEN = low, DBL function (see Tables 2 and 3).                          |
-| JU_DBL    | GPIO0/DBL  | 2-3              | GPIO0/DBL = low. When LCCEN = high, GPIO0 function. When LCCEN = low, DBL function ((see Tables 1 and 2).                          |
-| JU_I2CSEL | I2CSEL     | 1-2              | I2CSEL = high. I 2 C slave interface.                                                                                              |
-| JU_I2CSEL | I2CSEL     | 2-3*             | I2CSEL = low. UART interface.                                                                                                      |
-| JU_LCCEN  | LCCEN      | 1-2*             | LCCEN = high. Enables local control channel signals. Required for software control.                                                |
-| JU_LCCEN  | LCCEN      | 2-3              | LCCEN = low. Use alternate functions. Software control is not supported in this mode because there is no TX/RX or SCL/SDA control. |
-| JU_MS     | MS/HVEN    | 1-2              | MS/HVEN = high. When LCCEN = high, MS function. When LCCEN = low, HVEN function (see Tables 2 and 3).                              |
-| JU_MS     | MS/HVEN    | 2-3*             | MS/HVEN = low. When LCCEN = high, MS function. When LCCEN = low, HVEN function (see Tables 2 and 3).                               |
-| JU_PWDN   | PWDN       | 1-2*             | PWDN = high. Normal operation.                                                                                                     |
-| JU_PWDN   | PWDN       | 2-3              | PWDN = low. Power-down.                                                                                                            |
-| JU_RXSDA  | RX/SDA/EDC | 1-2*             | RX/SDA = RX FROM U14. When LCCEN = high, RX/SDA function. When LCCEN = low, EDC function (see Tables 1 and 2).                     |
-| JU_RXSDA  | RX/SDA/EDC | 2-3              | RX/SDA = SDAfrom U14. When LCCEN = high, RX/SDA function. When LCCEN = low, EDC function (see Tables 2 and 3).                     |
-| JU_TXSCL  | TX/SCL/ES  | 1-2*             | TX/SCL = TX from U14. When LCCEN = high, TX/SCL function. When LCCEN = low, ES function (see Tables 2 and 3).                      |
-| JU_TXSCL  | TX/SCL/ES  | 2-3              | TX/SCL = SCL from U14. When LCCEN = high, TX/SCL function. When LCCEN = low, ES function (see Tables 2 and 3).                     |
-| JU_USB+5V | Bus power  | 1-2              | VIN connects to USB+5V.                                                                                                            |
-| JU_USB+5V | Bus power  | Open*            | USB power is not connected to link cable power.                                                                                    |
-| JU21      | AVDD       | 1-2*             | AVDD power from 1.8V LDO U2, powered by VIN.                                                                                       |
-| JU21      | AVDD       | Open             | AVDD must be provided from an external source.                                                                                     |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU_BWS | GPIO1/BWS | 1-2 | GPIO1/BWS = high. When LCCEN = high, GPIO1 function. When LCCEN = low, BWS = high selects 30-bit input latch (see Tables 2 and 3). |
+| JU_BWS | GPIO1/BWS | 2-3 | GPIO1/BWS = low. When LCCEN = high, GPIO1 function. When LCCEN = low, BWS = low selects 22-bit input latch (see Tables 2 and 3). |
+| JU_CXTP | CX/TP | 1-2* | CX/TP = high. Coax+ input, device address A. |
+| JU_CXTP | CX/TP | 1-3 | CX/TP = unconnected. Coax- input, device address B. |
+| JU_CXTP | CX/TP | 1-4 | CX/TP = low. Twisted pair, device address A. |
+| JU_DBL | GPIO0/DBL | 1-2 | GPIO0/DBL = high. When LCCEN = high, GPIO0 function. When LCCEN = low, DBL function (see Tables 2 and 3). |
+| JU_DBL | GPIO0/DBL | 2-3 | GPIO0/DBL = low. When LCCEN = high, GPIO0 function. When LCCEN = low, DBL function ((see Tables 1 and 2). |
+| JU_I2CSEL | I2CSEL | 1-2 | I2CSEL = high. I 2 C slave interface. |
+| JU_I2CSEL | I2CSEL | 2-3* | I2CSEL = low. UART interface. |
+| JU_LCCEN | LCCEN | 1-2* | LCCEN = high. Enables local control channel signals. Required for software control. |
+| JU_LCCEN | LCCEN | 2-3 | LCCEN = low. Use alternate functions. Software control is not supported in this mode because there is no TX/RX or SCL/SDA control. |
+| JU_MS | MS/HVEN | 1-2 | MS/HVEN = high. When LCCEN = high, MS function. When LCCEN = low, HVEN function (see Tables 2 and 3). |
+| JU_MS | MS/HVEN | 2-3* | MS/HVEN = low. When LCCEN = high, MS function. When LCCEN = low, HVEN function (see Tables 2 and 3). |
+| JU_PWDN | PWDN | 1-2* | PWDN = high. Normal operation. |
+| JU_PWDN | PWDN | 2-3 | PWDN = low. Power-down. |
+| JU_RXSDA | RX/SDA/EDC | 1-2* | RX/SDA = RX FROM U14. When LCCEN = high, RX/SDA function. When LCCEN = low, EDC function (see Tables 1 and 2). |
+| JU_RXSDA | RX/SDA/EDC | 2-3 | RX/SDA = SDAfrom U14. When LCCEN = high, RX/SDA function. When LCCEN = low, EDC function (see Tables 2 and 3). |
+| JU_TXSCL | TX/SCL/ES | 1-2* | TX/SCL = TX from U14. When LCCEN = high, TX/SCL function. When LCCEN = low, ES function (see Tables 2 and 3). |
+| JU_TXSCL | TX/SCL/ES | 2-3 | TX/SCL = SCL from U14. When LCCEN = high, TX/SCL function. When LCCEN = low, ES function (see Tables 2 and 3). |
+| JU_USB+5V | Bus power | 1-2 | VIN connects to USB+5V. |
+| JU_USB+5V | Bus power | Open* | USB power is not connected to link cable power. |
+| JU21 | AVDD | 1-2* | AVDD power from 1.8V LDO U2, powered by VIN. |
+| JU21 | AVDD | Open | AVDD must be provided from an external source. |
 
 │
 
@@ -310,36 +310,36 @@ with FAKRA Cable
 
 ## Table 1. Jumper Descriptions (continued)
 
-| JUMPER   | SIGNAL   | SHUNT POSITION   | DESCRIPTION                                             |
-|----------|----------|------------------|---------------------------------------------------------|
-| JU22     | DVDD     | 1-2*             | DVDD power from 1.8V LDO U2, powered by VIN.            |
-| JU22     | DVDD     | Open             | DVDD must be provided from an external source.          |
-| JU23     | IOVDD    | 1-2*             | IOVDD power from 1.8V LDO U2, powered by VIN.           |
-| JU23     | IOVDD    | Open             | IOVDD must be provided from an external source.         |
-| JU101    | Reserved | Not installed*   | Reserved for factory diagnostic tests.                  |
-| JU102    | Reserved | Not installed*   | Reserved for factory diagnostic tests.                  |
-| JU103    | Reserved | Not installed*   | Reserved for factory diagnostic tests.                  |
-| JU104    | Reserved | Not installed*   | Reserved for factory diagnostic tests.                  |
-| JU105    | Reserved | Not installed*   | Reserved for factory diagnostic tests.                  |
-| JU106    | Reserved | Not installed*   | Reserved for factory diagnostic tests.                  |
-| JU107    | Reserved | Not installed*   | Reserved for factory diagnostic tests.                  |
-| JU108    | Reserved | Not installed*   | Reserved for factory diagnostic tests.                  |
-| JU121    | Reserved | Not installed*   | Reserved for factory diagnostic tests.                  |
-| JU122    | Reserved | Pin 1 only*      | Reserved for factory diagnostic tests.                  |
-| JU141    | TX/SCL   | Not installed*   | Connects U1 to U12 through level translator U14.        |
-| JU142    | RX/SDA   | Not installed*   | Connects U1 to U12 through level translator U14.        |
-| JU143    | LFLT     | Not installed*   | Connects U1 to USB through level translator U14.        |
-| JU144    | INT      | Not installed*   | Connects U1 to USB through level translator U14.        |
-| JU151    | U15 AD2  | 1-2*             | Selects U15 I 2 C device address.                       |
-| JU151    | U15 AD2  | 2-3              | Selects U15 I 2 C device address.                       |
-| JU151    | U15 AD2  | Open             | Reserved for factory diagnostic tests.                  |
-| JU152    | U15 AD0  | 1-2*             | Selects U15 I 2 C device address.                       |
-| JU152    | U15 AD0  | 2-3              | Selects U15 I 2 C device address.                       |
-| JU152    | U15 AD0  | Open             | Reserved for factory diagnostic tests.                  |
-| JU153    | U15 SDA  | 1-2*             | Connects U15 MAX7324 to I 2 C bus.                      |
-| JU153    | U15 SDA  | Open             | Disconnects U15 MAX7324 from I 2 C bus. MS can be high. |
-| JU154    | U15 SCL  | 1-2*             | Connects U15 MAX7324 to I 2 C bus.                      |
-| JU154    | U15 SCL  | Open             | Disconnects U15 MAX7324 from I 2 C bus. MS can be high. |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU22 | DVDD | 1-2* | DVDD power from 1.8V LDO U2, powered by VIN. |
+| JU22 | DVDD | Open | DVDD must be provided from an external source. |
+| JU23 | IOVDD | 1-2* | IOVDD power from 1.8V LDO U2, powered by VIN. |
+| JU23 | IOVDD | Open | IOVDD must be provided from an external source. |
+| JU101 | Reserved | Not installed* | Reserved for factory diagnostic tests. |
+| JU102 | Reserved | Not installed* | Reserved for factory diagnostic tests. |
+| JU103 | Reserved | Not installed* | Reserved for factory diagnostic tests. |
+| JU104 | Reserved | Not installed* | Reserved for factory diagnostic tests. |
+| JU105 | Reserved | Not installed* | Reserved for factory diagnostic tests. |
+| JU106 | Reserved | Not installed* | Reserved for factory diagnostic tests. |
+| JU107 | Reserved | Not installed* | Reserved for factory diagnostic tests. |
+| JU108 | Reserved | Not installed* | Reserved for factory diagnostic tests. |
+| JU121 | Reserved | Not installed* | Reserved for factory diagnostic tests. |
+| JU122 | Reserved | Pin 1 only* | Reserved for factory diagnostic tests. |
+| JU141 | TX/SCL | Not installed* | Connects U1 to U12 through level translator U14. |
+| JU142 | RX/SDA | Not installed* | Connects U1 to U12 through level translator U14. |
+| JU143 | LFLT | Not installed* | Connects U1 to USB through level translator U14. |
+| JU144 | INT | Not installed* | Connects U1 to USB through level translator U14. |
+| JU151 | U15 AD2 | 1-2* | Selects U15 I 2 C device address. |
+| JU151 | U15 AD2 | 2-3 | Selects U15 I 2 C device address. |
+| JU151 | U15 AD2 | Open | Reserved for factory diagnostic tests. |
+| JU152 | U15 AD0 | 1-2* | Selects U15 I 2 C device address. |
+| JU152 | U15 AD0 | 2-3 | Selects U15 I 2 C device address. |
+| JU152 | U15 AD0 | Open | Reserved for factory diagnostic tests. |
+| JU153 | U15 SDA | 1-2* | Connects U15 MAX7324 to I 2 C bus. |
+| JU153 | U15 SDA | Open | Disconnects U15 MAX7324 from I 2 C bus. MS can be high. |
+| JU154 | U15 SCL | 1-2* | Connects U15 MAX7324 to I 2 C bus. |
+| JU154 | U15 SCL | Open | Disconnects U15 MAX7324 from I 2 C bus. MS can be high. |
 
 Evaluates: MAX9271/MAX9272
 
@@ -349,35 +349,35 @@ with FAKRA Cable
 
 Table 2. Jumper Descriptions (LCCEN = High)
 
-| JUMPER   | SIGNAL   | SHUNT POSITION   | DESCRIPTION                                                                       |
-|----------|----------|------------------|-----------------------------------------------------------------------------------|
-| JU_BWS   | GPIO1    | 1-2              | GPIO1/BWS = high.                                                                 |
-| JU_BWS   | GPIO1    | 2-3              | GPIO1/BWS = low.                                                                  |
-| JU_DBL   | GPIO0    | 1-2              | GPIO0/DBL = high.                                                                 |
-| JU_DBL   | GPIO0    | 2-3              | GPIO0/DBL = low.                                                                  |
-| JU_LCCEN | LCCEN    | 1-2*             | LCCEN = high. Enable local control channel signals Required for software control. |
-| JU_MS    | MS       | 1-2              | MS/HVEN = high. Full-duplex bypass mode. Device registers not accessible.         |
-| JU_MS    | MS       | 2-3*             | MS/HVEN = low. Half-duplex base mode. Required when writing to device registers.  |
-| JU_RXSDA | RX/SDA   | 1-2*             | RX/SDA = RX from U14. Required when control channel = UART-to-I 2 C/UART.         |
-| JU_RXSDA | RX/SDA   | 2-3              | RX/SDA = SDAfrom U14. Required when control channel = I 2 C-to-I 2 C.             |
-| JU_TXSCL | TX/SCL   | 1-2*             | TX/SCL = TX from U14. Required when control channel = UART-to-I 2 C/UART.         |
-| JU_TXSCL | TX/SCL   | 2-3              | TX/SCL = SCL from U14. Required when control channel = I 2 C-to-I 2 C.            |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU_BWS | GPIO1 | 1-2 | GPIO1/BWS = high. |
+| JU_BWS | GPIO1 | 2-3 | GPIO1/BWS = low. |
+| JU_DBL | GPIO0 | 1-2 | GPIO0/DBL = high. |
+| JU_DBL | GPIO0 | 2-3 | GPIO0/DBL = low. |
+| JU_LCCEN | LCCEN | 1-2* | LCCEN = high. Enable local control channel signals Required for software control. |
+| JU_MS | MS | 1-2 | MS/HVEN = high. Full-duplex bypass mode. Device registers not accessible. |
+| JU_MS | MS | 2-3* | MS/HVEN = low. Half-duplex base mode. Required when writing to device registers. |
+| JU_RXSDA | RX/SDA | 1-2* | RX/SDA = RX from U14. Required when control channel = UART-to-I 2 C/UART. |
+| JU_RXSDA | RX/SDA | 2-3 | RX/SDA = SDAfrom U14. Required when control channel = I 2 C-to-I 2 C. |
+| JU_TXSCL | TX/SCL | 1-2* | TX/SCL = TX from U14. Required when control channel = UART-to-I 2 C/UART. |
+| JU_TXSCL | TX/SCL | 2-3 | TX/SCL = SCL from U14. Required when control channel = I 2 C-to-I 2 C. |
 
 ## Table 3. Jumper Descriptions (LCCEN = Low)
 
-| JUMPER   | SIGNAL   | SHUNT POSITION   | DESCRIPTION                                                                                                                          |
-|----------|----------|------------------|--------------------------------------------------------------------------------------------------------------------------------------|
-| JU_BWS   | BWS      | 1-2              | GPIO1/BWS = high. 30-bit input latch.                                                                                                |
-| JU_BWS   | BWS      | 2-3              | GPIO1/BWS = low. 22-bit input latch.                                                                                                 |
-| JU_DBL   | DBL      | 1-2              | GPIO0/DBL = high.                                                                                                                    |
-| JU_DBL   | DBL      | 2-3              | GPIO0/DBL = low.                                                                                                                     |
-| JU_LCCEN | LCCEN    | 2-3              | LCCEN = low. Use alternate functions. Software control is not supported in this mode because there is no TX/RX or SCL/SDA control.   |
-| JU_MS    | HVEN     | 1-2              | MS/HVEN = high. The DOUT24/HS0, DOUT25/VS0, DOUT26/HS1, and DOUT27/VS1 pins output the decoded horizontal and vertical sync signals. |
-| JU_MS    | HVEN     | 2-3              | MS/HVEN = low. The DOUT24/HS0, DOUT25/VS0, DOUT26/HS1, and DOUT27/VS1 pins output normal data.                                       |
-| JU_RXSDA | EDC      | 1-2              | EDC = high. Enable error detection and correction.                                                                                   |
-| JU_RXSDA | EDC      | Open             | EDC = low (internal pulldown to ground). Disable error detection and correction.                                                     |
-| JU_TXSCL | ES       | 1-2              | ES = high. Data valid on rising edge of PCLKOUT.                                                                                     |
-| JU_TXSCL | ES       | Open             | ES = low (internal pulldown to ground). Data valid on falling edge of PCLKOUT.                                                       |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU_BWS | BWS | 1-2 | GPIO1/BWS = high. 30-bit input latch. |
+| JU_BWS | BWS | 2-3 | GPIO1/BWS = low. 22-bit input latch. |
+| JU_DBL | DBL | 1-2 | GPIO0/DBL = high. |
+| JU_DBL | DBL | 2-3 | GPIO0/DBL = low. |
+| JU_LCCEN | LCCEN | 2-3 | LCCEN = low. Use alternate functions. Software control is not supported in this mode because there is no TX/RX or SCL/SDA control. |
+| JU_MS | HVEN | 1-2 | MS/HVEN = high. The DOUT24/HS0, DOUT25/VS0, DOUT26/HS1, and DOUT27/VS1 pins output the decoded horizontal and vertical sync signals. |
+| JU_MS | HVEN | 2-3 | MS/HVEN = low. The DOUT24/HS0, DOUT25/VS0, DOUT26/HS1, and DOUT27/VS1 pins output normal data. |
+| JU_RXSDA | EDC | 1-2 | EDC = high. Enable error detection and correction. |
+| JU_RXSDA | EDC | Open | EDC = low (internal pulldown to ground). Disable error detection and correction. |
+| JU_TXSCL | ES | 1-2 | ES = high. Data valid on rising edge of PCLKOUT. |
+| JU_TXSCL | ES | Open | ES = low (internal pulldown to ground). Data valid on falling edge of PCLKOUT. |
 
 * Default position.
 
@@ -437,8 +437,8 @@ Figure 15. MAX9272 Coax EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART              | TYPE   |
-|-------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9272COAXEVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -447,9 +447,9 @@ Note: The MAX9272 coax EV kit is normally ordered with its companion board, the 
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

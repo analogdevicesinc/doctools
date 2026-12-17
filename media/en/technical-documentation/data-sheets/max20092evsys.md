@@ -27,8 +27,8 @@ The MAX20092 evaluation system is a matrix LED dimmer  system  featuring  the  M
 
 ## MAX20092 EV Kit Files
 
-| FILE              | DESCRIPTION           |
-|-------------------|-----------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX20092EVKit.exe | Windows GUI Installer |
 
 Ordering Information appears at end of data sheet.
@@ -82,45 +82,45 @@ Figure 1. MAX20092 Evaluation Kit Software (GUI)
 
 Table 1. Jumper Settings for MAX20092 EVKIT Board
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                  |
-|----------|------------------|------------------------------------------------------------------------------|
-| J3       | 1-2*             | Turns on the current source in the MAX20097 for Channel 2.                   |
-| J3       | 2-3              | Turns off the current source in the MAX20097 for Channel 2.                  |
-| J5       | 1-2*             | Turns on the current source in the MAX20097 for Channel 2.                   |
-| J5       | 2-3              | Turns off the current source in the MAX20097 for Channel 2.                  |
-| J6       | Closed*          | Sets MAX20097 Channel 1 LED current through REFI1 by a resistive divider.    |
-| J6       | Open             | Allows for connecting an external power supply on REFI test point.           |
-| J7       | Closed           | Connects the V IO pin of the MAX20097 to VCC                                 |
-| J7       | Open*            | Disconnects the V IO pin of the MAX20097                                     |
-| J8       | 1-2              | Allows for connecting an external 5V supply between the VIN_MM and GND pads. |
-| J8       | 2-3*             | Connects the 5V output from the MAX20097 to the VIN of the MAX20092          |
-| J10      | 1-2              | Connect VIN of the MAX20092 IC1 to GND                                       |
-|          | 2-3*             | Connects VIN of the MAX20092 IC1 to supply                                   |
-| J11      | 1-2              | Connect VIN of the MAX20092 IC2 to GND                                       |
-| J11      | 2-3*             | Connects VIN of the MAX20092 IC2 to supply                                   |
-| J15      | Closed*          | Connects FLTB of the MAX20097 to the FLTB test point                         |
-| J19      | Closed*          | Enables the MAX16990 Boost Controller IC.                                    |
-| J21      | 1-2*             | Connects the V IO pin of MAX20092 to 3.3V from the MINIQSB+ board            |
-| J21      | 2-3              | Connects to 5V.                                                              |
-| J23      | 1-2*             | Connects the MAX20092 IC1 ADDR1 pin to SDI                                   |
-| J23      | 2-3              | Connects the MAX20092 IC1 ADDR1 pin to GND                                   |
-| J24      | 1-2*             | Connects the MAX20092 IC1 ADDR2 pin to SDI                                   |
-| J24      | 2-3              | Connects the MAX20092 IC1 ADDR2 pin to VIO                                   |
-| J25      | 1-2              | Connects the MAX20092 IC2 ADDR1 pin to SDI                                   |
-| J25      | 2-3*             | Connects the MAX20092 IC2 ADDR1 pin to GND                                   |
-| J26      | 1-2              | Connects the MAX20092 IC2 ADDR2 pin to SDI                                   |
-| J26      | 2-3*             | Connects the MAX20092 IC2 ADDR2 pin to VIO                                   |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J3 | 1-2* | Turns on the current source in the MAX20097 for Channel 2. |
+| J3 | 2-3 | Turns off the current source in the MAX20097 for Channel 2. |
+| J5 | 1-2* | Turns on the current source in the MAX20097 for Channel 2. |
+| J5 | 2-3 | Turns off the current source in the MAX20097 for Channel 2. |
+| J6 | Closed* | Sets MAX20097 Channel 1 LED current through REFI1 by a resistive divider. |
+| J6 | Open | Allows for connecting an external power supply on REFI test point. |
+| J7 | Closed | Connects the V IO pin of the MAX20097 to VCC |
+| J7 | Open* | Disconnects the V IO pin of the MAX20097 |
+| J8 | 1-2 | Allows for connecting an external 5V supply between the VIN_MM and GND pads. |
+| J8 | 2-3* | Connects the 5V output from the MAX20097 to the VIN of the MAX20092 |
+| J10 | 1-2 | Connect VIN of the MAX20092 IC1 to GND |
+|  | 2-3* | Connects VIN of the MAX20092 IC1 to supply |
+| J11 | 1-2 | Connect VIN of the MAX20092 IC2 to GND |
+| J11 | 2-3* | Connects VIN of the MAX20092 IC2 to supply |
+| J15 | Closed* | Connects FLTB of the MAX20097 to the FLTB test point |
+| J19 | Closed* | Enables the MAX16990 Boost Controller IC. |
+| J21 | 1-2* | Connects the V IO pin of MAX20092 to 3.3V from the MINIQSB+ board |
+| J21 | 2-3 | Connects to 5V. |
+| J23 | 1-2* | Connects the MAX20092 IC1 ADDR1 pin to SDI |
+| J23 | 2-3 | Connects the MAX20092 IC1 ADDR1 pin to GND |
+| J24 | 1-2* | Connects the MAX20092 IC1 ADDR2 pin to SDI |
+| J24 | 2-3 | Connects the MAX20092 IC1 ADDR2 pin to VIO |
+| J25 | 1-2 | Connects the MAX20092 IC2 ADDR1 pin to SDI |
+| J25 | 2-3* | Connects the MAX20092 IC2 ADDR1 pin to GND |
+| J26 | 1-2 | Connects the MAX20092 IC2 ADDR2 pin to SDI |
+| J26 | 2-3* | Connects the MAX20092 IC2 ADDR2 pin to VIO |
 
 Table 2. Jumper Settings for MAX20092 LED BOARD
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                |
-|----------|------------------|--------------------------------------------|
-| J1       | 2-3*             | For series connection of LEDs in Channel 1 |
-| J2       | 2-3*             | For series connection of LEDs in Channel 1 |
-| J3       | 2-3*             | For series connection of LEDs in Channel 1 |
-| J4       | 2-3*             | For series connection of LEDs in Channel 2 |
-| J5       | 2-3*             | For series connection of LEDs in Channel 2 |
-| J7       | 2-3*             | For series connection of LEDs in Channel 2 |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J1 | 2-3* | For series connection of LEDs in Channel 1 |
+| J2 | 2-3* | For series connection of LEDs in Channel 1 |
+| J3 | 2-3* | For series connection of LEDs in Channel 1 |
+| J4 | 2-3* | For series connection of LEDs in Channel 2 |
+| J5 | 2-3* | For series connection of LEDs in Channel 2 |
+| J7 | 2-3* | For series connection of LEDs in Channel 2 |
 
 Evaluates: MAX20092
 
@@ -180,8 +180,8 @@ Figure 4. GUI-Group LED Control
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20092EVSYS# | EV KIT |
 
 │
@@ -190,84 +190,84 @@ Figure 4. GUI-Group LED Control
 
 ## MAX20092 EV Kit Bill of Materials
 
-|   ITEM |   QTY | REF DES                        | VAR STATUS   | MAXINV              | MFG PART #                                              | MANUFACTURER        | VALUE        | DESCRIPTION                                                                                                        | COMMENTS   |
-|--------|-------|--------------------------------|--------------|---------------------|---------------------------------------------------------|---------------------|--------------|--------------------------------------------------------------------------------------------------------------------|------------|
-|      1 |     7 | AGND, GND1-GND4, LED1+, LED2+  | Pref         | 01-9020BUSS20AWG-00 | 9020 BUSS                                               | WEICO WIRE          | MAXIMPAD     | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                           |            |
-|      2 |     2 | C1, C28                        | Pref         | 20-0001U-CA96       | CGA4J3X7R1H105M125AB                                    | TDK                 | 1UF          | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 50V; TOL=20%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO                     |            |
-|      3 |     6 | C2, C6, C14, C16, C23, C27     | Pref         | 20-000U1-DA52       | CGA3E2X7R1H104K080AE                                    | TDK                 | 0.1UF        | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO; SOFT TERMINATION |            |
-|      4 |     2 | C3, C26                        | Pref         | 20-1000P-CA80       | CGA3E2C0G2A102J080AA                                    | TDK                 | 1000PF       | CAPACITOR; SMT (0603); CERAMIC CHIP; 1000PF; 100V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G; AUTO                  |            |
-|      5 |     2 | C4, C20                        | Pref         | 20-0001U-CA22       | CGA3E1X7R1V105K                                         | TDK                 | 1UF          | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 35V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO                     |            |
-|      6 |     4 | C9, C11, C17, C21              | Pref         | 20-004U7-CA59       | CGA6M3X7S2A475K200AE; CGA6M3X7S2A475K200AB              | TDK;TDK             | 4.7UF        | CAPACITOR; SMT (1210); CERAMIC CHIP; 4.7UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S; AUTO                  |            |
-|      7 |     2 | C10, C19                       | Pref         | 20-00U22-BA63       | CGA3E3X7R1H224K080AB; GCM188R71H224KA49                 | TDK;MURATA          | 0.22UF       | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.22UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO                  |            |
-|      8 |     1 | C13                            | Pref         | 20-002U2-CA73       | CGA3E1X7R0J225K080AC                                    | TDK                 | 2.2UF        | CAPACITOR; SMT (0603); CERAMIC; 2.2UF; 6.3V; TOL=10%; TG=- 55 DEGC TO +125 DEGC; TC=X7R; AUTO                      |            |
-|      9 |     1 | C15                            | Pref         | 20-000U1-CA82       | CGA4J2X7R2A104K125AA                                    | TDK                 | 0.1UF        | CAPACITOR; SMT (0805); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO                  |            |
-|     10 |     4 | C31-C33, C35                   | Pref         | 20-0010U-A20        | GRM21BR70J106K; C2012X7R0J106K125AB                     | MURATA;TDK          | 10UF         | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 6.3V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R       |            |
-|     11 |     7 | C34, C36-C40, C56              | Pref         | 20-000U1-BA63       | GCJ188R71H104KA12; GCM188R71H104K; CGA3E2X7R1H104K080AA | MURATA; MURATA;TDK  | 0.1UF        | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO                   |            |
-|     12 |     1 | C41                            | Pref         | 20-000U1-P6B        | C1608X7R1E104K080AA                                     | TDK                 | 0.1UF        | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R         |            |
-|     13 |    14 | C42, C44-C47, C51-C55, C59-C62 | Pref         | 20-004U7-BA52       | C3225X7S2A475M200AB                                     | TDK                 | 4.7UF        | CAPACITOR; SMT (1210); CERAMIC CHIP; 4.7UF; 100V; TOL=20%; TG=-55 DEGC TO +125 DEGC; TC=X7S                        |            |
-|     14 |     1 | C43                            | Pref         | 20-002U2-BA97       | GRM188C71E225KE11                                       | MURATA              | 2.2UF        | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S                         |            |
-|     15 |     1 | C48                            | Pref         | 20-0100P-77H        | C0603H101J5GAC                                          | KEMET               | 100PF        | CAPACITOR; SMT (0603); CERAMIC CHIP; 100PF; 50V; TOL=5%; MODEL=HT SERIES; TG=-55 DEGC TO +200 DEGC; TC=C0G         |            |
-|     16 |     1 | C49                            | Pref         | 20-0100P-B69        | C0603C101J1GAC; GRM1885C2A101JA01                       | KEMET;MURATA        | 100PF        | CAPACITOR; SMT (0603); CERAMIC CHIP; 100PF; 100V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=C0G                 |            |
-|     17 |     1 | C50                            | Pref         | 20-0U022-03         | C0603C223K3RAC                                          | KEMET               | 22000PF      | CAPACITOR; SMT; 0603; CERAMIC; 22000pF; 25V; 10%; X7R; - 55degC to + 125degC; +/-15% from - 55degC to +125degC     |            |
-|     18 |     1 | C58                            | Pref         | 20-0001U-A54        | EMK107B7105MA                                           | TAIYO YUDEN         | 1UF          | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 16V; TOL=20%; MODEL=M SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R           |            |
-|     19 |     1 | C64                            | Pref         | 20-000U1-DA84       | CGA3E3X7S2A104K080AB                                    | TDK                 | 0.1UF        | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S                        |            |
-|     20 |     3 | D1, D4, D7                     | Pref         | 30-1N4448WS7F-00    | 1N4448WS-7-F                                            | DIODES INCORPORATED | 1N4448WS-7-F | DIODE; SWT; SOD-323; PIV=75V; IF=0.5A                                                                              |            |
+| ITEM | QTY | REF DES | VAR STATUS | MAXINV | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - | - |
+| 1 | 7 | AGND, GND1-GND4, LED1+, LED2+ | Pref | 01-9020BUSS20AWG-00 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |  |
+| 2 | 2 | C1, C28 | Pref | 20-0001U-CA96 | CGA4J3X7R1H105M125AB | TDK | 1UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 50V; TOL=20%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO |  |
+| 3 | 6 | C2, C6, C14, C16, C23, C27 | Pref | 20-000U1-DA52 | CGA3E2X7R1H104K080AE | TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO; SOFT TERMINATION |  |
+| 4 | 2 | C3, C26 | Pref | 20-1000P-CA80 | CGA3E2C0G2A102J080AA | TDK | 1000PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1000PF; 100V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G; AUTO |  |
+| 5 | 2 | C4, C20 | Pref | 20-0001U-CA22 | CGA3E1X7R1V105K | TDK | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 35V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO |  |
+| 6 | 4 | C9, C11, C17, C21 | Pref | 20-004U7-CA59 | CGA6M3X7S2A475K200AE; CGA6M3X7S2A475K200AB | TDK;TDK | 4.7UF | CAPACITOR; SMT (1210); CERAMIC CHIP; 4.7UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S; AUTO |  |
+| 7 | 2 | C10, C19 | Pref | 20-00U22-BA63 | CGA3E3X7R1H224K080AB; GCM188R71H224KA49 | TDK;MURATA | 0.22UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.22UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO |  |
+| 8 | 1 | C13 | Pref | 20-002U2-CA73 | CGA3E1X7R0J225K080AC | TDK | 2.2UF | CAPACITOR; SMT (0603); CERAMIC; 2.2UF; 6.3V; TOL=10%; TG=- 55 DEGC TO +125 DEGC; TC=X7R; AUTO |  |
+| 9 | 1 | C15 | Pref | 20-000U1-CA82 | CGA4J2X7R2A104K125AA | TDK | 0.1UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO |  |
+| 10 | 4 | C31-C33, C35 | Pref | 20-0010U-A20 | GRM21BR70J106K; C2012X7R0J106K125AB | MURATA;TDK | 10UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 6.3V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 11 | 7 | C34, C36-C40, C56 | Pref | 20-000U1-BA63 | GCJ188R71H104KA12; GCM188R71H104K; CGA3E2X7R1H104K080AA | MURATA; MURATA;TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO |  |
+| 12 | 1 | C41 | Pref | 20-000U1-P6B | C1608X7R1E104K080AA | TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 13 | 14 | C42, C44-C47, C51-C55, C59-C62 | Pref | 20-004U7-BA52 | C3225X7S2A475M200AB | TDK | 4.7UF | CAPACITOR; SMT (1210); CERAMIC CHIP; 4.7UF; 100V; TOL=20%; TG=-55 DEGC TO +125 DEGC; TC=X7S |  |
+| 14 | 1 | C43 | Pref | 20-002U2-BA97 | GRM188C71E225KE11 | MURATA | 2.2UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S |  |
+| 15 | 1 | C48 | Pref | 20-0100P-77H | C0603H101J5GAC | KEMET | 100PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 100PF; 50V; TOL=5%; MODEL=HT SERIES; TG=-55 DEGC TO +200 DEGC; TC=C0G |  |
+| 16 | 1 | C49 | Pref | 20-0100P-B69 | C0603C101J1GAC; GRM1885C2A101JA01 | KEMET;MURATA | 100PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 100PF; 100V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=C0G |  |
+| 17 | 1 | C50 | Pref | 20-0U022-03 | C0603C223K3RAC | KEMET | 22000PF | CAPACITOR; SMT; 0603; CERAMIC; 22000pF; 25V; 10%; X7R; - 55degC to + 125degC; +/-15% from - 55degC to +125degC |  |
+| 18 | 1 | C58 | Pref | 20-0001U-A54 | EMK107B7105MA | TAIYO YUDEN | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 16V; TOL=20%; MODEL=M SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 19 | 1 | C64 | Pref | 20-000U1-DA84 | CGA3E3X7S2A104K080AB | TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S |  |
+| 20 | 3 | D1, D4, D7 | Pref | 30-1N4448WS7F-00 | 1N4448WS-7-F | DIODES INCORPORATED | 1N4448WS-7-F | DIODE; SWT; SOD-323; PIV=75V; IF=0.5A |  |
 
 Evaluates: MAX20092
 
 ## MAX20092 EV Kit Bill of Materials (continued)
 
-| ITEM   | QTY   | REF DES                                                      | VAR STATUS   | MAXINV                  | MFG PART #                                     | MANUFACTURER                | VALUE              | DESCRIPTION                                                                                                                                                                       | COMMENTS   |
-|--------|-------|--------------------------------------------------------------|--------------|-------------------------|------------------------------------------------|-----------------------------|--------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
-| 21     | 4     | D2, D3, D5, D6                                               | Pref         | 30-B18013F-00           | B180-13-F                                      | DIODES INCORPORATED         | B180-13-F          | DIODE; SCH; SCHOTTKY BARRIER RECTIFIER; SMA; PIV=80V; IF=1A                                                                                                                       |            |
-| 22     | 1     | D8                                                           | Pref         | 30-DFLS2100-00          | DFLS2100                                       | DIODES INCORPORATED         | DFLS2100           | DIODE; SCH; SMT (POWERDI-123); PIV=100V; IF=2A                                                                                                                                    |            |
-| 23     | 17    | DIM1, DIM2, FLTB, IOUTV1, IOUTV2, REFI1, REFI2, TP1-TP9, VCC | Pref         | 02-TPCOMP5007-00        |                                                | 5007 KEYSTONE               | N/A                | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |            |
-| 24     | 5     | J1, J6, J7, J15, J18                                         | Pref         | 01-PCC02SAAN2P-21       | PCC02SAAN                                      | SULLINS                     | PCC02SAAN          | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC                                                                                          |            |
-| 25     | 1     | J2                                                           | Pref         | 01-SSQ10823GS8P-17      | SSQ-108-23-G-S                                 | SAMTEC                      | SSQ-108-23-G-S     | CONNECTOR; FEMALE; THROUGH HOLE; SSQ SERIES; STRAIGHT; 8PINS                                                                                                                      |            |
-| 26     | 11    | J3, J5, J8, J10, J11, J19, J21, J23-J26                      | Pref         | 01-PCC03SAAN3P-21       | PCC03SAAN                                      | SULLINS                     | PCC03SAAN          | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC                                                                                          |            |
-| 27     | 1     | J12                                                          | Pref         | 01-PEC17DBAN34P-21      | PEC17DBAN                                      | SULLINS ELECTRONICS CORP.   | PEC17DBAN          | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; RIGHT ANGLE; 34PINS; -65 DEGC TO +125 DEGC                                                                                              |            |
-| 28     | 1     | J13                                                          | Pref         | 01-1089734234P-21       | 10-89-7342                                     | MOLEX                       | 10-89-7342         | CONNECTOR, TH, MALE, SALES ASSY-HIGH TEMP DUAL ROW WAFER WITH BREAK-OFF OPTION, 34PINS, STR                                                                                       |            |
-| 29     | 1     | J14                                                          | Pref         | 01-PEC08DAAN16P-21      | PEC08DAAN                                      | SULLINS ELECTRONICS CORP.   | PEC08DAAN          | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 16PINS; -65 DEGC TO +125 DEGC                                                                                                 |            |
-| 30     | 1     | J22                                                          | Pref         | 01-B6BPHK6P-19          | B6B-PH-K-S(LF)(SN)                             | JST MANUFACTURING           | B6B-PH-K-S(LF)(SN) | CONNECTOR; MALE; THROUGH HOLE; PH SERIES; STRAIGHT; 6PINS                                                                                                                         |            |
-| 31     | 2     | L1, L2                                                       | Pref         | 50-0047U-S44A           | MSS1278T-473ML                                 | COILCRAFT                   | 47UH               | INDUCTOR; SMT; FERRITE BOBBIN CORE; 47UH; TOL=+/-20%; 5.4A                                                                                                                        |            |
-| 32     | 1     | L3                                                           | Pref         | 50-0033U-0ST            | DO5040H-333ML                                  | COILCRAFT                   | 33UH               | INDUCTOR; SMT; FERRITE; 33UH; 20%; 4.50A                                                                                                                                          |            |
-| 33     | 4     | Q1-Q4                                                        | Pref         | 90-BUK9Y10780E-21       | BUK9Y107-80E                                   | NXP                         | BUK9Y107-80E       | TRAN; N-CHANNEL 80V; 107MOHM LOGIC LEVEL MOSFET; NCH; LFPAK; PD-(37W); I-(11.8A); V-(80V)                                                                                         |            |
-| 34     | 1     | Q5                                                           | Pref         | 90-SQJA82EPT1GE3-23     | SQJA82EP-T1-GE3                                | VISHAY SILICONIX            | SQJA82EP-T1-GE3    | TRAN; AUTOMOTIVE N-CHANNEL MOSFET; NCH; SO-8L; PD-(68W); I-(60A); V-(80V)                                                                                                         |            |
-| 35     | 2     | R1, R24                                                      | Pref         | 80-0453K-24             | ERJ-3EKF4533V                                  | PANASONIC                   | 453K               | RESISTOR; 0603; 453K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                           |            |
-| 36     | 4     | R2, R3, R21, R25                                             | Pref         | 80-024K9-24             | CRCW060324K9FK                                 | VISHAY DALE                 | 24.9K              | RESISTOR; 0603; 24.9K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                          |            |
-| 37     | 5     | R4, R14, R22, R29, R30                                       | Pref         | 80-0010K-24             | CRCW060310K0FK; ERJ-3EKF1002                   | VISHAY DALE; PANASONIC      | 10K                | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                                |            |
-| 38     | 2     | R5, R23                                                      | Pref         | 80-0010K-39A            | 3296W-1-103LF                                  | BOURNS                      | 10K                | RESISTOR; THROUGH-HOLE- RADIAL LEAD; 3296 SERIES; 10K OHM; 10%; 100PPM; 0.5W; SQUARE TRIMMING POTENTIOMETER; 25 TURNS; MOLDER CERAMIC OVER METAL FILM                             |            |
-| 39     | 2     | R6, R20                                                      | Pref         | 80-000R1-CA25           | RUW3216FR100                                   | SAMSUNG ELECTRONICS         |                    | 0.1 RESISTOR; 1206; 0.1 OHM; 1%; 150PPM; 1W; THICK FILM                                                                                                                           |            |
-| 40     | 8     | R7, R8, R10, R16, R18, R19, R31, R32                         | Pref         | 80-0000R-27             | CRCW06030000ZS; MCR03EZPJ000;ERJ-3GEY0R00      | VISHAY DALE; ROHM;PANASONIC |                    | 0 RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                                                                                            |            |
-| 41     | 4     | R11-R13, R15                                                 | Pref         | 80-004R7-19             | CRCW06034R70FN                                 | VISHAY DALE                 |                    | 4.7 RESISTOR; 0603; 4.7 OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                        |            |
-| 42     | 7     | R26, R27, R40, R44, R56, R57, R59                            | Pref         | 80-0000R-AA6            | CRCW06030000Z0                                 | VISHAY DALE                 |                    | 0 RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.1W; THICK FILM                                                                                                                             |            |
-| 43     | 2     | R28, R33                                                     | Pref         | 80-0100K-H9A            | TNPU0603100KAZEN00                             | VISHAY DRALORIC             | 100K               | RESISTOR; 0603; 100K OHM; 0.05%; 5PPM; 0.10W; THIN FILM                                                                                                                           |            |
-| 44     | 2     | R34, R35                                                     | Pref         | 80-0020K-24             | MCR03EZPFX2002; ERJ-3EKF2002;CR0603-FX-2002ELF | ROHM;PANASONIC; BOURNS      | 20K                | RESISTOR; 0603; 20K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                            |            |
-| 45     | 4     | R36, R46, R52, R58                                           | Pref         | 80-0010K-A4             | 301-10K-RC                                     | XICON                       | 10K                | RESISTOR, 0603, 10K OHM, 5%, 200PPM, 1/16W, THICK FILM                                                                                                                            |            |
-| 46     | 3     | R37-R39                                                      | Pref         | 80-04K75-24             | CRCW06034K75FK; ERJ-3EKF4751                   | VISHAY DALE; PANASONIC      | 4.75K              | RESISTOR; 0603; 4.75K; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                              |            |
-| 47     | 1     |                                                              | Pref         | 80-0140K-24             | ERJ-3EKF1403V                                  |                             | 140K               | RESISTOR; 0603; 140K OHM; 1%;                                                                                                                                                     |            |
-|        |       | R41                                                          |              |                         |                                                | PANASONIC                   |                    | 100PPM; 0.10W; THICK FILM                                                                                                                                                         |            |
-| 48     | 1     | R43                                                          | Pref         | 80-07K15-24             | ERJ-3EKF7151V                                  | PANASONIC                   | 7.15K              | RESISTOR; 0603; 7.15K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                          |            |
-| 49 50  | 1 3   | R45                                                          | Pref Pref    | 80-001K5-71 80-00R05-26 | ERA-3YEB152V                                   | PANASONIC                   | 1.5K               | 25PPM; 0.10W; THICK FILM 0.05 RESISTOR; 1206; 0.05 OHM; 1%;                                                                                                                       |            |
-|        |       | R47-R49                                                      |              |                         | LRC-LR1206LF-01-R050-F                         | TT ELECTRONICS              |                    | 100PPM; 0.5W; THICK FILM                                                                                                                                                          |            |
+| ITEM | QTY | REF DES | VAR STATUS | MAXINV | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - | - |
+| 21 | 4 | D2, D3, D5, D6 | Pref | 30-B18013F-00 | B180-13-F | DIODES INCORPORATED | B180-13-F | DIODE; SCH; SCHOTTKY BARRIER RECTIFIER; SMA; PIV=80V; IF=1A |  |
+| 22 | 1 | D8 | Pref | 30-DFLS2100-00 | DFLS2100 | DIODES INCORPORATED | DFLS2100 | DIODE; SCH; SMT (POWERDI-123); PIV=100V; IF=2A |  |
+| 23 | 17 | DIM1, DIM2, FLTB, IOUTV1, IOUTV2, REFI1, REFI2, TP1-TP9, VCC | Pref | 02-TPCOMP5007-00 |  | 5007 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |  |
+| 24 | 5 | J1, J6, J7, J15, J18 | Pref | 01-PCC02SAAN2P-21 | PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC |  |
+| 25 | 1 | J2 | Pref | 01-SSQ10823GS8P-17 | SSQ-108-23-G-S | SAMTEC | SSQ-108-23-G-S | CONNECTOR; FEMALE; THROUGH HOLE; SSQ SERIES; STRAIGHT; 8PINS |  |
+| 26 | 11 | J3, J5, J8, J10, J11, J19, J21, J23-J26 | Pref | 01-PCC03SAAN3P-21 | PCC03SAAN | SULLINS | PCC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC |  |
+| 27 | 1 | J12 | Pref | 01-PEC17DBAN34P-21 | PEC17DBAN | SULLINS ELECTRONICS CORP. | PEC17DBAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; RIGHT ANGLE; 34PINS; -65 DEGC TO +125 DEGC |  |
+| 28 | 1 | J13 | Pref | 01-1089734234P-21 | 10-89-7342 | MOLEX | 10-89-7342 | CONNECTOR, TH, MALE, SALES ASSY-HIGH TEMP DUAL ROW WAFER WITH BREAK-OFF OPTION, 34PINS, STR |  |
+| 29 | 1 | J14 | Pref | 01-PEC08DAAN16P-21 | PEC08DAAN | SULLINS ELECTRONICS CORP. | PEC08DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 16PINS; -65 DEGC TO +125 DEGC |  |
+| 30 | 1 | J22 | Pref | 01-B6BPHK6P-19 | B6B-PH-K-S(LF)(SN) | JST MANUFACTURING | B6B-PH-K-S(LF)(SN) | CONNECTOR; MALE; THROUGH HOLE; PH SERIES; STRAIGHT; 6PINS |  |
+| 31 | 2 | L1, L2 | Pref | 50-0047U-S44A | MSS1278T-473ML | COILCRAFT | 47UH | INDUCTOR; SMT; FERRITE BOBBIN CORE; 47UH; TOL=+/-20%; 5.4A |  |
+| 32 | 1 | L3 | Pref | 50-0033U-0ST | DO5040H-333ML | COILCRAFT | 33UH | INDUCTOR; SMT; FERRITE; 33UH; 20%; 4.50A |  |
+| 33 | 4 | Q1-Q4 | Pref | 90-BUK9Y10780E-21 | BUK9Y107-80E | NXP | BUK9Y107-80E | TRAN; N-CHANNEL 80V; 107MOHM LOGIC LEVEL MOSFET; NCH; LFPAK; PD-(37W); I-(11.8A); V-(80V) |  |
+| 34 | 1 | Q5 | Pref | 90-SQJA82EPT1GE3-23 | SQJA82EP-T1-GE3 | VISHAY SILICONIX | SQJA82EP-T1-GE3 | TRAN; AUTOMOTIVE N-CHANNEL MOSFET; NCH; SO-8L; PD-(68W); I-(60A); V-(80V) |  |
+| 35 | 2 | R1, R24 | Pref | 80-0453K-24 | ERJ-3EKF4533V | PANASONIC | 453K | RESISTOR; 0603; 453K OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 36 | 4 | R2, R3, R21, R25 | Pref | 80-024K9-24 | CRCW060324K9FK | VISHAY DALE | 24.9K | RESISTOR; 0603; 24.9K OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 37 | 5 | R4, R14, R22, R29, R30 | Pref | 80-0010K-24 | CRCW060310K0FK; ERJ-3EKF1002 | VISHAY DALE; PANASONIC | 10K | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 38 | 2 | R5, R23 | Pref | 80-0010K-39A | 3296W-1-103LF | BOURNS | 10K | RESISTOR; THROUGH-HOLE- RADIAL LEAD; 3296 SERIES; 10K OHM; 10%; 100PPM; 0.5W; SQUARE TRIMMING POTENTIOMETER; 25 TURNS; MOLDER CERAMIC OVER METAL FILM |  |
+| 39 | 2 | R6, R20 | Pref | 80-000R1-CA25 | RUW3216FR100 | SAMSUNG ELECTRONICS |  | 0.1 RESISTOR; 1206; 0.1 OHM; 1%; 150PPM; 1W; THICK FILM |  |
+| 40 | 8 | R7, R8, R10, R16, R18, R19, R31, R32 | Pref | 80-0000R-27 | CRCW06030000ZS; MCR03EZPJ000;ERJ-3GEY0R00 | VISHAY DALE; ROHM;PANASONIC |  | 0 RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |  |
+| 41 | 4 | R11-R13, R15 | Pref | 80-004R7-19 | CRCW06034R70FN | VISHAY DALE |  | 4.7 RESISTOR; 0603; 4.7 OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 42 | 7 | R26, R27, R40, R44, R56, R57, R59 | Pref | 80-0000R-AA6 | CRCW06030000Z0 | VISHAY DALE |  | 0 RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.1W; THICK FILM |  |
+| 43 | 2 | R28, R33 | Pref | 80-0100K-H9A | TNPU0603100KAZEN00 | VISHAY DRALORIC | 100K | RESISTOR; 0603; 100K OHM; 0.05%; 5PPM; 0.10W; THIN FILM |  |
+| 44 | 2 | R34, R35 | Pref | 80-0020K-24 | MCR03EZPFX2002; ERJ-3EKF2002;CR0603-FX-2002ELF | ROHM;PANASONIC; BOURNS | 20K | RESISTOR; 0603; 20K OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 45 | 4 | R36, R46, R52, R58 | Pref | 80-0010K-A4 | 301-10K-RC | XICON | 10K | RESISTOR, 0603, 10K OHM, 5%, 200PPM, 1/16W, THICK FILM |  |
+| 46 | 3 | R37-R39 | Pref | 80-04K75-24 | CRCW06034K75FK; ERJ-3EKF4751 | VISHAY DALE; PANASONIC | 4.75K | RESISTOR; 0603; 4.75K; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 47 | 1 |  | Pref | 80-0140K-24 | ERJ-3EKF1403V |  | 140K | RESISTOR; 0603; 140K OHM; 1%; |  |
+|  |  | R41 |  |  |  | PANASONIC |  | 100PPM; 0.10W; THICK FILM |  |
+| 48 | 1 | R43 | Pref | 80-07K15-24 | ERJ-3EKF7151V | PANASONIC | 7.15K | RESISTOR; 0603; 7.15K OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 49 50 | 1 3 | R45 | Pref Pref | 80-001K5-71 80-00R05-26 | ERA-3YEB152V | PANASONIC | 1.5K | 25PPM; 0.10W; THICK FILM 0.05 RESISTOR; 1206; 0.05 OHM; 1%; |  |
+|  |  | R47-R49 |  |  | LRC-LR1206LF-01-R050-F | TT ELECTRONICS |  | 100PPM; 0.5W; THICK FILM |  |
 
 Evaluates: MAX20092
 
 ## MAX20092 EV Kit Bill of Materials (continued)
 
-| ITEM   |   QTY | REF DES   | VAR STATUS   | MAXINV             | MFG PART #                     | MANUFACTURER                       | VALUE           | DESCRIPTION                                                                                                                              | COMMENTS   |
-|--------|-------|-----------|--------------|--------------------|--------------------------------|------------------------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------|------------|
-| 51     |     1 | R50       | Pref         | 80-0510K-24        | CRCW0603510KFK                 | VISHAY DALE                        | 510K            | RESISTOR; 0603; 510K; 1%; 100PPM; 0.10W; THICK FILM                                                                                      |            |
-| 52     |     1 | R51       | Pref         | 80-0010K-77        | TNPW060310K0BE; RN731JTTD1002B | VISHAY DALE; KOA SPEER ELECTRONICS | 10K             | RESISTOR; 0603; 10K OHM; 0.1%; 25PPM; 0.1W; THICK FILM                                                                                   |            |
-| 53     |     1 | R54       | Pref         | 80-0020R-24        | CRCW060320R0FK; ERJ-3EKF20R0V  | VISHAY DALE; PANASONIC             |                 | 20 RESISTOR, 0603, 20 OHM, 1%, 100PPM, 0.10W, THICK FILM                                                                                 |            |
-| 54     |     1 | TP10      | Pref         | 01-70061P-80       |                                | 7006 KEYSTONE                      |                 | 7006 CONNECTOR; PANELMOUNT; BINDING POST; STRAIGHT THROUGH; 1PIN; RED                                                                    |            |
-| 55     |     1 | TP11      | Pref         | 01-70071P-80       |                                | 7007 KEYSTONE                      |                 | 7007 CONNECTOR; PANELMOUNT; BINDING POST; STRAIGHT THROUGH; 1PIN; BLACK                                                                  |            |
-| 56     |     1 | U1        | Pref         | 00-SAMPLE-01       | MAX20096AHI+                   | MAXIM                              | MAX20096AHI+    | EVKIT PART-IC; DRV; DUAL CHANNEL HIGH VOLTAGE BUCK LED DRIVER WITH SPI INTERFACE; PACKAGE OUTLINE: 21-0066; PACKAGE CODE: U28-1; TSSOP28 |            |
-| 57     |     2 | U2, U3    | Pref         | 00-SAMPLE-02       | MAX20092                       | MAXIM                              | MAX20092        | EVKIT PART-IC; 12 SWITCH MATRIX MANAGER FOR AUTOMOTIVE LIGHTING; PACKAGE OUTLINE: 21- 100210; TQFN32-EP                                  |            |
-| 58     |     1 | U4        | Pref         | 10-MAX16990ATCEV-T | MAX16990ATCE/V+                | MAXIM                              | MAX16990ATCE/V+ | IC; CTRL; 220KHZ TO 1MHZ AUTOMOTIVE BOOST/SEPIC CONTROLLER; TQFN12-EP                                                                    |            |
-| 59     |     1 | U5        | Pref         | 10-NC7WZ07P6X-X    | NC7WZ07P6X                     | FAIRCHILD SEMICONDUCTOR            | NC7WZ07P6X      | IC; BUF; TINY LOGIC ULTRA-HIGH SPEED DUAL BUFFER; SC70-6                                                                                 |            |
-| 60     |     1 | PCB       | -            | EPCB20092          | MAX20092                       | MAXIM                              | PCB             | PCB:MAX20092                                                                                                                             |            |
-| TOTAL  |   175 |           |              |                    |                                |                                    |                 |                                                                                                                                          |            |
+| ITEM | QTY | REF DES | VAR STATUS | MAXINV | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - | - |
+| 51 | 1 | R50 | Pref | 80-0510K-24 | CRCW0603510KFK | VISHAY DALE | 510K | RESISTOR; 0603; 510K; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 52 | 1 | R51 | Pref | 80-0010K-77 | TNPW060310K0BE; RN731JTTD1002B | VISHAY DALE; KOA SPEER ELECTRONICS | 10K | RESISTOR; 0603; 10K OHM; 0.1%; 25PPM; 0.1W; THICK FILM |  |
+| 53 | 1 | R54 | Pref | 80-0020R-24 | CRCW060320R0FK; ERJ-3EKF20R0V | VISHAY DALE; PANASONIC |  | 20 RESISTOR, 0603, 20 OHM, 1%, 100PPM, 0.10W, THICK FILM |  |
+| 54 | 1 | TP10 | Pref | 01-70061P-80 |  | 7006 KEYSTONE |  | 7006 CONNECTOR; PANELMOUNT; BINDING POST; STRAIGHT THROUGH; 1PIN; RED |  |
+| 55 | 1 | TP11 | Pref | 01-70071P-80 |  | 7007 KEYSTONE |  | 7007 CONNECTOR; PANELMOUNT; BINDING POST; STRAIGHT THROUGH; 1PIN; BLACK |  |
+| 56 | 1 | U1 | Pref | 00-SAMPLE-01 | MAX20096AHI+ | MAXIM | MAX20096AHI+ | EVKIT PART-IC; DRV; DUAL CHANNEL HIGH VOLTAGE BUCK LED DRIVER WITH SPI INTERFACE; PACKAGE OUTLINE: 21-0066; PACKAGE CODE: U28-1; TSSOP28 |  |
+| 57 | 2 | U2, U3 | Pref | 00-SAMPLE-02 | MAX20092 | MAXIM | MAX20092 | EVKIT PART-IC; 12 SWITCH MATRIX MANAGER FOR AUTOMOTIVE LIGHTING; PACKAGE OUTLINE: 21- 100210; TQFN32-EP |  |
+| 58 | 1 | U4 | Pref | 10-MAX16990ATCEV-T | MAX16990ATCE/V+ | MAXIM | MAX16990ATCE/V+ | IC; CTRL; 220KHZ TO 1MHZ AUTOMOTIVE BOOST/SEPIC CONTROLLER; TQFN12-EP |  |
+| 59 | 1 | U5 | Pref | 10-NC7WZ07P6X-X | NC7WZ07P6X | FAIRCHILD SEMICONDUCTOR | NC7WZ07P6X | IC; BUF; TINY LOGIC ULTRA-HIGH SPEED DUAL BUFFER; SC70-6 |  |
+| 60 | 1 | PCB | - | EPCB20092 | MAX20092 | MAXIM | PCB | PCB:MAX20092 |  |
+| TOTAL | 175 |  |  |  |  |  |  |  |  |
 
 DO NOT PURCHASE(DNP)
 
@@ -507,15 +507,15 @@ COMMENTS
 
 ## MAX20092 EV Kit LED Bill of Materials
 
-|   ITEM | QTY REF DES     | MAXINV                            | MFGPART #                | MANUFACTURER              | VALUE          | DESCRIPTION                                                                                |
-|--------|-----------------|-----------------------------------|--------------------------|---------------------------|----------------|--------------------------------------------------------------------------------------------|
-|      1 | 24 D1-D24       | None OSRAM COMPACT PL KWCELNM1.TG | OSRAM Opto Semiconductor |                           | None           | Oslon Compact PL, KWCELNM1.TG, LED components                                              |
-|      2 | 6 J1-J5, J7     | 01-222320414P-22                  | 22-23-2041               | MOLEX                     | 22-23-2041     | CONNECTOR; MALE; THROUGH HOLE; FRICTION LOCK SOLID BODY; STRAIGHT THROUGH; 4PINS           |
-|      3 | 1 J6            | 01-PPTC172LJBNRC34P-21            | PPTC172LJBN-RC           | SULLINS ELECTRONICS CORP. | PPTC172LJBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; HEADER; RIGHT ANGLE; 34PINS; -40 DEGC TO +105 DEGC        |
-|      4 | 1 J12           | 01-1089734234P-21                 | 10-89-7342               | MOLEX                     | 10-89-7342     | CONNECTOR, TH, MALE, SALES ASSY-HIGH TEMP DUAL ROWWAFER WITH BREAK-OFF OPTION, 34PINS, STR |
-|      5 | 8 LED1+, LED2+, | 01-9020BUSS20AWG-00 9020 BUSS     | WEICO                    | WIRE                      | MAXIMPAD       | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG   |
-|      6 | 24 R1-R24       | 80-0100K-AA4                      | ERJ3EKF1003              | PANASONIC                 | 100K           | RESISTOR; 0603; 100K OHM; 1%; 100PPM; 0.1W; THICK FILM                                     |
-|      7 | 1 PCB           | EPCB                              | MAX                      | MAXIM                     | PCB            | PCB:MAX                                                                                    |
+| ITEM | QTY REF DES | MAXINV | MFGPART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 | 24 D1-D24 | None OSRAM COMPACT PL KWCELNM1.TG | OSRAM Opto Semiconductor |  | None | Oslon Compact PL, KWCELNM1.TG, LED components |
+| 2 | 6 J1-J5, J7 | 01-222320414P-22 | 22-23-2041 | MOLEX | 22-23-2041 | CONNECTOR; MALE; THROUGH HOLE; FRICTION LOCK SOLID BODY; STRAIGHT THROUGH; 4PINS |
+| 3 | 1 J6 | 01-PPTC172LJBNRC34P-21 | PPTC172LJBN-RC | SULLINS ELECTRONICS CORP. | PPTC172LJBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; HEADER; RIGHT ANGLE; 34PINS; -40 DEGC TO +105 DEGC |
+| 4 | 1 J12 | 01-1089734234P-21 | 10-89-7342 | MOLEX | 10-89-7342 | CONNECTOR, TH, MALE, SALES ASSY-HIGH TEMP DUAL ROWWAFER WITH BREAK-OFF OPTION, 34PINS, STR |
+| 5 | 8 LED1+, LED2+, | 01-9020BUSS20AWG-00 9020 BUSS | WEICO | WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |
+| 6 | 24 R1-R24 | 80-0100K-AA4 | ERJ3EKF1003 | PANASONIC | 100K | RESISTOR; 0603; 100K OHM; 1%; 100PPM; 0.1W; THICK FILM |
+| 7 | 1 PCB | EPCB | MAX | MAXIM | PCB | PCB:MAX |
 
 Evaluates: MAX20092
 
@@ -595,9 +595,9 @@ Evaluates: MAX20092
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/18 | Initial release | - |
 
 <!-- image -->
 

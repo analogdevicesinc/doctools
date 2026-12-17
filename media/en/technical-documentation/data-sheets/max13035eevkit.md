@@ -9,22 +9,22 @@ The EV kit also includes the MAX3202E, a dual-channel ESD protection array for c
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                        |
-|---------------|-------|------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 4.7µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J475K               |
-| C3, C5, C8    |     3 | 1µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K                  |
-| C4, C6, C7    |     3 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A104K                |
-| J1            |     1 | 2 x 11-pin header                                                                  |
-| J2            |     1 | SD/MMC 9-pin connector                                                             |
-| JU1, JU2      |     2 | 2-pin headers                                                                      |
-| R1-R9         |     9 | 0Ω ±5% resistors (0402)                                                            |
-| R10, R11      |     2 | 100kΩ ±5% resistors (0603)                                                         |
-| TP1-TP6       |     0 | Not installed, test points                                                         |
-| TP7, TP8      |     2 | Black PCB test points                                                              |
-| U1            |     1 | MAX13035EETE+ (16-pin TQFN)                                                        |
-| U2            |     1 | ±15kV ESD-protection array IC (6-pin TQFN-EP-6) Maxim MAX3202EETT+ (Top Mark: ADQ) |
-| -             |     2 | Shunts (JU1, JU2)                                                                  |
-| -             |     1 | PCB: MAX13035E Evaluation Kit                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 4.7µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J475K |
+| C3, C5, C8 | 3 | 1µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K |
+| C4, C6, C7 | 3 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A104K |
+| J1 | 1 | 2 x 11-pin header |
+| J2 | 1 | SD/MMC 9-pin connector |
+| JU1, JU2 | 2 | 2-pin headers |
+| R1-R9 | 9 | 0Ω ±5% resistors (0402) |
+| R10, R11 | 2 | 100kΩ ±5% resistors (0603) |
+| TP1-TP6 | 0 | Not installed, test points |
+| TP7, TP8 | 2 | Black PCB test points |
+| U1 | 1 | MAX13035EETE+ (16-pin TQFN) |
+| U2 | 1 | ±15kV ESD-protection array IC (6-pin TQFN-EP-6) Maxim MAX3202EETT+ (Top Mark: ADQ) |
+| - | 2 | Shunts (JU1, JU2) |
+| - | 1 | PCB: MAX13035E Evaluation Kit |
 
 Evaluates: MAX13035E
 
@@ -40,9 +40,9 @@ Evaluates: MAX13035E
 
 ## Ordering Information
 
-| PART            | TEMP RANGE    | IC PACKAGE   |
-|-----------------|---------------|--------------|
-| MAX13035EEVKIT# | 0°C to +70°C* | 16 UCSP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX13035EEVKIT# | 0°C to +70°C* | 16 UCSP |
 
 #Denotes RoHS compliant EV kit.
 
@@ -50,8 +50,8 @@ Evaluates: MAX13035E
 
 ## Component Supplier
 
-| SUPPLIER              | WEBSITE      | WEBSITE        |
-|-----------------------|--------------|----------------|
+| SUPPLIER | WEBSITE | WEBSITE |
+| - | - | - |
 | Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
 
 Note: Indicate that you are using the MAX13035E when contacting this component supplier.
@@ -84,19 +84,19 @@ Note: All odd-number pins of header J1 are connected to GND. See Table 1 for eve
 
 ## Table 1. I/O Interface Header J1 Pinout
 
-|   J1 PIN* | EV KIT SIGNAL   |
-|-----------|-----------------|
-|         2 | I/O V L 3       |
-|         4 | I/O V L 2       |
-|         6 | V L             |
-|         8 | I/O V L 1       |
-|        10 | V CC            |
-|        12 | CLK_V L         |
-|        14 | CLK_RET         |
-|        16 | I/O V L 5       |
-|        18 | I/O V L 4       |
-|        20 | CD              |
-|        22 | WP              |
+| J1 PIN* | EV KIT SIGNAL |
+| - | - |
+| 2 | I/O V L 3 |
+| 4 | I/O V L 2 |
+| 6 | V L |
+| 8 | I/O V L 1 |
+| 10 | V CC |
+| 12 | CLK_V L |
+| 14 | CLK_RET |
+| 16 | I/O V L 5 |
+| 18 | I/O V L 4 |
+| 20 | CD |
+| 22 | WP |
 
 * All odd pins are connected to ground (GND).
 
@@ -124,33 +124,33 @@ Connector  J2  provides  access  to  the  active-low  status signals,  CD  and  
 
 ## Table 2. SD Card Connector J2 Pinout
 
-|   J2 PIN (SD) | EV KIT FUNCTION   | TEST POINT   | STANDARD SD FUNCTION   |
-|---------------|-------------------|--------------|------------------------|
-|             9 | I/O V CC 1        | TP1          | DAT2                   |
-|             1 | I/O V CC 3        | TP3          | CD/DAT3                |
-|             2 | I/O V CC 2        | TP2          | CMD                    |
-|             3 | GND               | -            | V SS                   |
-|             4 | V CC              | -            | V DD                   |
-|             5 | CLK_V CC          | TP6          | CLK                    |
-|             6 | GND               | -            | V SS                   |
-|             7 | I/O V CC 4        | TP4          | DAT0                   |
-|             8 | I/O V CC 5        | TP5          | DAT1                   |
-|            10 | CD                | -            | CD                     |
-|            11 | WP                | -            | WP                     |
+| J2 PIN (SD) | EV KIT FUNCTION | TEST POINT | STANDARD SD FUNCTION |
+| - | - | - | - |
+| 9 | I/O V CC 1 | TP1 | DAT2 |
+| 1 | I/O V CC 3 | TP3 | CD/DAT3 |
+| 2 | I/O V CC 2 | TP2 | CMD |
+| 3 | GND | - | V SS |
+| 4 | V CC | - | V DD |
+| 5 | CLK_V CC | TP6 | CLK |
+| 6 | GND | - | V SS |
+| 7 | I/O V CC 4 | TP4 | DAT0 |
+| 8 | I/O V CC 5 | TP5 | DAT1 |
+| 10 | CD | - | CD |
+| 11 | WP | - | WP |
 
 ## Table 3. Write-Protect Status Signal (Jumper JU1)
 
-| SHUNT POSITION   | WRITE PROTECT (WP)                    | EV KIT FUNCTION   |
-|------------------|---------------------------------------|-------------------|
-| Installed        | Connected to GND                      | WP set low        |
-| Not installed    | Connected to VCC through resistor R10 | WP set high       |
+| SHUNT POSITION | WRITE PROTECT (WP) | EV KIT FUNCTION |
+| - | - | - |
+| Installed | Connected to GND | WP set low |
+| Not installed | Connected to VCC through resistor R10 | WP set high |
 
 ## Table 4. Card-Detect Status Signal (Jumper JU2)
 
-| SHUNT POSITION   | WRITE PROTECT (WP)                    | EV KIT FUNCTION   |
-|------------------|---------------------------------------|-------------------|
-| Installed        | Connected to GND                      | CD set low        |
-| Not installed    | Connected to VCC through resistor R11 | CD set high       |
+| SHUNT POSITION | WRITE PROTECT (WP) | EV KIT FUNCTION |
+| - | - | - |
+| Installed | Connected to GND | CD set low |
+| Not installed | Connected to VCC through resistor R11 | CD set high |
 
 │
 
@@ -180,11 +180,11 @@ Figure 4. MAX13035E EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                               | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------|-----------------|
-|                 0 | 5/07            | Initial Release                           | -               |
-|                 1 | 10/20           | Updated Ordering Information and Figure 2 | 1, 5            |
-|                 2 | 12/20           | Updated Component List                    | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/07 | Initial Release | - |
+| 1 | 10/20 | Updated Ordering Information and Figure 2 | 1, 5 |
+| 2 | 12/20 | Updated Component List | 1 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

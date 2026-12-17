@@ -5,28 +5,28 @@ The MAX1572 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                              |
-|---------------|-------|--------------------------------------------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 10µF ± 20%, 6.3V X5R ceramic capacitors (0805) Panasonic ECJ2FB0J106M or TDK C2012X5R0J106M or Taiyo Yuden JMK212BJ106MG |
-| C3            |     1 | 1000pF ± 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K or equivalent                                       |
-| C4            |     1 | 0.1µF ± 10%, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107BJ104KA or equivalent                                    |
-| R1            |     1 | 10 Ω ± 5% resistor (0603)                                                                                                |
-| JU1, JU2      |     2 | 3-pin headers                                                                                                            |
-| L1            |     1 | 2.2µH inductor, 0.17 Ω , 1.2A 3.6mm ✕ 3.6mm ✕ 1.2mm TOKO 976AS-2R2M (D312F family)                                       |
-| U1            |     1 | MAX1572ETC150 (12-pin thin QFN 4mm ✕ 4mm)                                                                                |
-| None          |     2 | Shunts, position 2                                                                                                       |
-| None          |     1 | MAX1572 EV kit PC board                                                                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 10µF ± 20%, 6.3V X5R ceramic capacitors (0805) Panasonic ECJ2FB0J106M or TDK C2012X5R0J106M or Taiyo Yuden JMK212BJ106MG |
+| C3 | 1 | 1000pF ± 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K or equivalent |
+| C4 | 1 | 0.1µF ± 10%, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107BJ104KA or equivalent |
+| R1 | 1 | 10 Ω ± 5% resistor (0603) |
+| JU1, JU2 | 2 | 3-pin headers |
+| L1 | 1 | 2.2µH inductor, 0.17 Ω , 1.2A 3.6mm ✕ 3.6mm ✕ 1.2mm TOKO 976AS-2R2M (D312F family) |
+| U1 | 1 | MAX1572ETC150 (12-pin thin QFN 4mm ✕ 4mm) |
+| None | 2 | Shunts, position 2 |
+| None | 1 | MAX1572 EV kit PC board |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | WEBSITE               |
-|-------------|--------------|-----------------------|
-| Kamaya      | 260-489-1533 | www.kamaya.com        |
-| Murata      | 770-436-1300 | www.murata.com        |
-| Panasonic   | 714-373-7939 | www.panasonic.com     |
-| Taiyo-Yuden | 408-573-4150 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | www.component.tdk.com |
-| TOKO        | 847-297-0070 | www.toko.com          |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Kamaya | 260-489-1533 | www.kamaya.com |
+| Murata | 770-436-1300 | www.murata.com |
+| Panasonic | 714-373-7939 | www.panasonic.com |
+| Taiyo-Yuden | 408-573-4150 | www.t-yuden.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| TOKO | 847-297-0070 | www.toko.com |
 
 Note: When contacting these component suppliers, please specify you are using the MAX1572.
 
@@ -65,8 +65,8 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE      |
-|--------------|------------------|-----------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1572EVKIT | 0 ° C to +70 ° C | 12 Thin QFN-EP* |
 
 * EP = Exposed paddle.
@@ -100,12 +100,12 @@ The MAX1572 EV kit comes with the 1.5V output version of the MAX1572 installed. 
 
 Figure 1. MAX1572 EV Kit Schematic
 
-| JU1   | JU2   | EN1 PIN   | EN2 PIN   | MODE        |
-|-------|-------|-----------|-----------|-------------|
-| 1-2   | 1-2   | GND       | GND       | Shutdown    |
-| 1-2   | 2-3   | GND       | IN        | Pulse group |
-| 2-3   | 1-2   | IN        | GND       | Pulse skip  |
-| 2-3   | 2-3   | IN        | IN        | Forced PWM  |
+| JU1 | JU2 | EN1 PIN | EN2 PIN | MODE |
+| - | - | - | - | - |
+| 1-2 | 1-2 | GND | GND | Shutdown |
+| 1-2 | 2-3 | GND | IN | Pulse group |
+| 2-3 | 1-2 | IN | GND | Pulse skip |
+| 2-3 | 2-3 | IN | IN | Forced PWM |
 
 <!-- image -->
 

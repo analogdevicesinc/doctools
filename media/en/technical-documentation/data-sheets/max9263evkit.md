@@ -13,15 +13,15 @@ The EV kit comes with a MAX9263GCB/V+ installed.
 
 For complete GMSL evaluation, order both the MAX9263 EV kit and its companion board, the MAX9264 EV kit.
 
-| DESIGNATION                                                                        |   QTY | DESCRIPTION                                                             |
-|------------------------------------------------------------------------------------|-------|-------------------------------------------------------------------------|
-| C1-C7                                                                              |     7 | 0.01 F F Q 10%, 25V X7R ceramic capacitors (0402) Murata GRM155R71E103K |
-| C8-C14, C101-C105, C111, C121, C131, C141, C151, C211-C214, C221, C231, C241, C251 |    25 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K     |
-| C15, C16                                                                           |     2 | 0.22 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H224K |
-| C21, C261                                                                          |     2 | 4.7 F F Q 20%, 25V X7R ceramic capacitors (1206) Murata GCM31CR71E475M  |
-| C22, C24, C25, C26, C109, C262, C264, C267                                         |     8 | 10 F F Q 20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M   |
-| C23, C263                                                                          |     0 | Not installed, ceramic capacitors (1206)                                |
-| C106, C107, C122, C123                                                             |     4 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C7 | 7 | 0.01 F F Q 10%, 25V X7R ceramic capacitors (0402) Murata GRM155R71E103K |
+| C8-C14, C101-C105, C111, C121, C131, C141, C151, C211-C214, C221, C231, C241, C251 | 25 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C15, C16 | 2 | 0.22 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H224K |
+| C21, C261 | 2 | 4.7 F F Q 20%, 25V X7R ceramic capacitors (1206) Murata GCM31CR71E475M |
+| C22, C24, C25, C26, C109, C262, C264, C267 | 8 | 10 F F Q 20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M |
+| C23, C263 | 0 | Not installed, ceramic capacitors (1206) |
+| C106, C107, C122, C123 | 4 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
 
 Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -45,43 +45,43 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                                             |
-|------------------------------|-------|-------------------------------------------------------------------------|
-| C108, C265, C268             |     3 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K       |
-| C110                         |     1 | 0.033 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K |
-| C201, C202, C203             |     3 | 1 F F Q 20%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105M      |
-| C205, C206, C232, C266, C269 |     5 | 0.01 F F Q 5%, 25V C0G ceramic capacitors (0603) TDK C1608C0G1E103J     |
-| C207                         |     1 | 1000pF Q 10%, 50V X7R ceramic capacitor (0805) Murata GCM216R71H102K    |
-| C208                         |     1 | 0.022 F F Q 10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E223K    |
-| C233                         |     0 | Not installed, ceramic capacitor (0603)                                 |
-| H1                           |     1 | 72-pin (2 x 36) header                                                  |
-| J1                           |     1 | High-speed automotive connector Rosenberger D4S20F-40MA5-Z              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C108, C265, C268 | 3 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K |
+| C110 | 1 | 0.033 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K |
+| C201, C202, C203 | 3 | 1 F F Q 20%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105M |
+| C205, C206, C232, C266, C269 | 5 | 0.01 F F Q 5%, 25V C0G ceramic capacitors (0603) TDK C1608C0G1E103J |
+| C207 | 1 | 1000pF Q 10%, 50V X7R ceramic capacitor (0805) Murata GCM216R71H102K |
+| C208 | 1 | 0.022 F F Q 10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E223K |
+| C233 | 0 | Not installed, ceramic capacitor (0603) |
+| H1 | 1 | 72-pin (2 x 36) header |
+| J1 | 1 | High-speed automotive connector Rosenberger D4S20F-40MA5-Z |
 
-| DESIGNATION                                                            |   QTY | DESCRIPTION                                        |
-|------------------------------------------------------------------------|-------|----------------------------------------------------|
-| J2, J3, J23                                                            |     0 | Not installed, SMA connectors                      |
-| J10                                                                    |     1 | USB type-B right-angle female receptacle           |
-| J21                                                                    |     1 | Phono jack                                         |
-| JU1-JU9, JU121, JU122, JU151, JU152                                    |    13 | 3-pin headers                                      |
-| JU10, JU21, JU22, JU23, JU125, JU153, JU154, JU191-JU194, JU210, JU261 |    13 | 2-pin headers                                      |
-| JU101-JU108, JU141-JU144, JU211-JU214                                  |     0 | Not installed, 2-pin headers-short (PC trace)      |
-| L21, L22, L23, L101, L261                                              |     5 | Ferrite beads (0603) TDK MMZ1608R301A              |
-| L262                                                                   |     1 | 3.3 F H Q 10% inductor (0805) Murata LQM21NN3R3K10 |
-| LED1, LED120, LED127, LED151-LED158                                    |    11 | Red LEDs (0805)                                    |
-| LED2, LED126                                                           |     2 | Green LEDs (0805)                                  |
-| Q1, Q2                                                                 |     2 | n-channel MOSFETs (SOT23) Central Semi 2N7002      |
-| R1, R2                                                                 |     2 | 45.3k I Q 1% resistors (0603)                      |
-| R3, R4                                                                 |     2 | 4.99k I Q 1% resistors (0603)                      |
-| R5, R11, R12, R111                                                     |     4 | 2.2k I Q 5% resistors (0603)                       |
-| R13                                                                    |     1 | 0 I Q 5% resistor (0603)                           |
-| R14, R15, R123, R126, R127, R151-R158, R203                            |    14 | 1k I Q 5% resistors (0603)                         |
-| R101, R102                                                             |     2 | 27 I Q 5% resistors (0603)                         |
-| R103                                                                   |     1 | 1.5k I Q 5% resistor (0603)                        |
-| R104                                                                   |     1 | 470 I Q 5% resistor (0603)                         |
-| R112, R122, R211, R212                                                 |     4 | 10k I Q 5% resistors (0603)                        |
-| R121                                                                   |     1 | 1.1k I Q 5% resistor (0603)                        |
-| R191, R192, R201, R202                                                 |     4 | 4.7k I Q 5% resistors (0603)                       |
-| R205                                                                   |     1 | 75k I Q 5% resistor (0603)                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J2, J3, J23 | 0 | Not installed, SMA connectors |
+| J10 | 1 | USB type-B right-angle female receptacle |
+| J21 | 1 | Phono jack |
+| JU1-JU9, JU121, JU122, JU151, JU152 | 13 | 3-pin headers |
+| JU10, JU21, JU22, JU23, JU125, JU153, JU154, JU191-JU194, JU210, JU261 | 13 | 2-pin headers |
+| JU101-JU108, JU141-JU144, JU211-JU214 | 0 | Not installed, 2-pin headers-short (PC trace) |
+| L21, L22, L23, L101, L261 | 5 | Ferrite beads (0603) TDK MMZ1608R301A |
+| L262 | 1 | 3.3 F H Q 10% inductor (0805) Murata LQM21NN3R3K10 |
+| LED1, LED120, LED127, LED151-LED158 | 11 | Red LEDs (0805) |
+| LED2, LED126 | 2 | Green LEDs (0805) |
+| Q1, Q2 | 2 | n-channel MOSFETs (SOT23) Central Semi 2N7002 |
+| R1, R2 | 2 | 45.3k I Q 1% resistors (0603) |
+| R3, R4 | 2 | 4.99k I Q 1% resistors (0603) |
+| R5, R11, R12, R111 | 4 | 2.2k I Q 5% resistors (0603) |
+| R13 | 1 | 0 I Q 5% resistor (0603) |
+| R14, R15, R123, R126, R127, R151-R158, R203 | 14 | 1k I Q 5% resistors (0603) |
+| R101, R102 | 2 | 27 I Q 5% resistors (0603) |
+| R103 | 1 | 1.5k I Q 5% resistor (0603) |
+| R104 | 1 | 470 I Q 5% resistor (0603) |
+| R112, R122, R211, R212 | 4 | 10k I Q 5% resistors (0603) |
+| R121 | 1 | 1.1k I Q 5% resistor (0603) |
+| R191, R192, R201, R202 | 4 | 4.7k I Q 5% resistors (0603) |
+| R205 | 1 | 75k I Q 5% resistor (0603) |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -95,66 +95,66 @@ Ordering Information appears at end of data sheet.
 
 ## Component List (continued)
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                                         |
-|---------------------------|-------|-------------------------------------------------------------------------------------|
-| R208                      |     1 | 3.01k I Q 1% resistor (0603)                                                        |
-| R233                      |     0 | Not installed, resistor (0603)                                                      |
-| SW1                       |     1 | Miniature SPDT toggle switch                                                        |
-| SW122, SW150-SW157, SW221 |    10 | Momentary pushbutton switches (6mm)                                                 |
-| U1                        |     1 | GMSL serializer with HDCP (64 TQFP-EP) Maxim MAX9263GCB/V+                          |
-| U2                        |     1 | 1.8V, 500mA LDO regulator (8 F MAX M -EP) Maxim MAX1792EUA18+ (Top Mark: AAAA)      |
-| U10                       |     1 | UART-to-USB converter (32 TQFP)                                                     |
-| U11                       |     1 | 93C46-type 3-wire EEPROM 16-bit architecture (8 SO)                                 |
-| U12                       |     1 | Ultra-high-speed microcontroller (44 TQFP) Maxim DS89C450-ENL+                      |
-| U13                       |     1 | Quad three-state buffer (14 SO) Fairchild 74AC125SC                                 |
-| U14                       |     1 | Level translator (14 TSSOP) Maxim MAX3378EEUD+                                      |
-| U15                       |     1 | I 2 C I/O expander (24 QSOP) Maxim MAX7324AEG+                                      |
-| U19                       |     1 | Dual bidirectional level translator (8 SOT23) Maxim MAX3373EEKA+ (Top Mark: AAKS)   |
-| U20                       |     1 | Digital audio receiver (28 TSSOP)                                                   |
-| U21                       |     1 | 16-bit dual-supply bus transceiver (48 TSSOP)                                       |
-| U22                       |     1 | Low-power dual-voltage F P supervisor (5 SC70) Maxim MAX6736XKTGD3+ (Top Mark: AFS) |
-| U23, U24                  |     2 | 2:1 noninverting multiplexers (6 SC70) Fairchild NC7SV157P6X_NL (Top Mark: VF7)     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R208 | 1 | 3.01k I Q 1% resistor (0603) |
+| R233 | 0 | Not installed, resistor (0603) |
+| SW1 | 1 | Miniature SPDT toggle switch |
+| SW122, SW150-SW157, SW221 | 10 | Momentary pushbutton switches (6mm) |
+| U1 | 1 | GMSL serializer with HDCP (64 TQFP-EP) Maxim MAX9263GCB/V+ |
+| U2 | 1 | 1.8V, 500mA LDO regulator (8 F MAX M -EP) Maxim MAX1792EUA18+ (Top Mark: AAAA) |
+| U10 | 1 | UART-to-USB converter (32 TQFP) |
+| U11 | 1 | 93C46-type 3-wire EEPROM 16-bit architecture (8 SO) |
+| U12 | 1 | Ultra-high-speed microcontroller (44 TQFP) Maxim DS89C450-ENL+ |
+| U13 | 1 | Quad three-state buffer (14 SO) Fairchild 74AC125SC |
+| U14 | 1 | Level translator (14 TSSOP) Maxim MAX3378EEUD+ |
+| U15 | 1 | I 2 C I/O expander (24 QSOP) Maxim MAX7324AEG+ |
+| U19 | 1 | Dual bidirectional level translator (8 SOT23) Maxim MAX3373EEKA+ (Top Mark: AAKS) |
+| U20 | 1 | Digital audio receiver (28 TSSOP) |
+| U21 | 1 | 16-bit dual-supply bus transceiver (48 TSSOP) |
+| U22 | 1 | Low-power dual-voltage F P supervisor (5 SC70) Maxim MAX6736XKTGD3+ (Top Mark: AFS) |
+| U23, U24 | 2 | 2:1 noninverting multiplexers (6 SC70) Fairchild NC7SV157P6X_NL (Top Mark: VF7) |
 
 ## MAX9263 Evaluation Kit Evaluates: MAX9263/MAX9264
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| Y12           |     1 | 14.7456MHz crystal (HCM49) Hong Kong X'tals SSM14745N1HK188F0-0 |
-| Y23           |     1 | 12MHz, 3.3V low-jitter oscillator (7mm x 5mm)                   |
-| -             |     1 | USB high-speed A-to-B cables, 6ft                               |
-| -             |    24 | Shunts                                                          |
-| -             |     1 | PCB: MAX9263 EVALUATION KIT                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Y12 | 1 | 14.7456MHz crystal (HCM49) Hong Kong X'tals SSM14745N1HK188F0-0 |
+| Y23 | 1 | 12MHz, 3.3V low-jitter oscillator (7mm x 5mm) |
+| - | 1 | USB high-speed A-to-B cables, 6ft |
+| - | 24 | Shunts |
+| - | 1 | PCB: MAX9263 EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE             | WEBSITE                     |
-|----------------------------------------|-------------------|-----------------------------|
-| Central Semiconductor Corp.            | 631-435-1110      | www.centralsemi.com         |
-| Fairchild Semiconductor                | 888-522-5372      | www.fairchildsemi.com       |
-| Hong Kong X'tals Ltd.                  | 852-35112388      | www.hongkongcrystal.com     |
-| Murata Electronics North America, Inc. | 770-436-1300      | www.murata-northamerica.com |
-| Rosenberger Hochfrequenztechnik GmbH   | 011-49-86 84-18-0 | www.rosenberger.de          |
-| TDK Corp.                              | 847-803-6100      | www.component.tdk.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| Rosenberger Hochfrequenztechnik GmbH | 011-49-86 84-18-0 | www.rosenberger.de |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9263 when contacting these component suppliers.
 
 ## MAX9263 EV Kit Files
 
-| FILE                    | DESCRIPTION                                              |
-|-------------------------|----------------------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer               |
-| MAX9263.EXE             | Application program for both MAX9263 and MAX9264 devices |
-| CDM20600.EXE            | Installs the USB device driver                           |
-| UNINSTALL.EXE           | Uninstalls the EV kit software                           |
-| USB_Driver_Help_200.PDF | USB driver installation help file                        |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX9263.EXE | Application program for both MAX9263 and MAX9264 devices |
+| CDM20600.EXE | Installs the USB device driver |
+| UNINSTALL.EXE | Uninstalls the EV kit software |
+| USB_Driver_Help_200.PDF | USB driver installation help file |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| U25           |     1 | Schmitt trigger buffer (5 SC70) Fairchild NC7SV17P5X_NL (Top Mark: V17)     |
-| U26           |     1 | 3.3V, 500mA LDO regulator (8 F MAX-EP) Maxim MAX1792EUA33+ (Top Mark: AAAC) |
-| Y10           |     1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL60000N1HK188F0-0                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U25 | 1 | Schmitt trigger buffer (5 SC70) Fairchild NC7SV17P5X_NL (Top Mark: V17) |
+| U26 | 1 | 3.3V, 500mA LDO regulator (8 F MAX-EP) Maxim MAX1792EUA33+ (Top Mark: AAAC) |
+| Y10 | 1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL60000N1HK188F0-0 |
 
 ## MAX9263 Evaluation Kit
 
@@ -547,26 +547,26 @@ The  RX\_R1  LED2  appears  very  dim,  because  the MAX9264  EV  kit  is  desig
 
 Table 1. MAX9263 EV Kit Jumper Descriptions
 
-| JUMPER   | SIGNAL      | SHUNT POSITION   | DESCRIPTION                                                                |
-|----------|-------------|------------------|----------------------------------------------------------------------------|
-| JU1      | CDS         | 1-2              | CDS = High. Optional peripheral attached to the MAX9263.                   |
-| JU1      | CDS         | 2-3*             | CDS = Low. ECU attached to MAX9263. Connect the USB to the MAX9263 EV kit. |
-| JU1      | CDS         | Open             | Reserved.                                                                  |
-| JU2      | BWS         | 1-2              | BWS = High.                                                                |
-| JU2      | BWS         | 2-3*             | BWS = Low.                                                                 |
-| JU3      | ES          | 1-2              | ES = High.                                                                 |
-| JU3      | ES          | 2-3*             | ES = Low.                                                                  |
-| JU4      | DRS         | 1-2*             | DRS = High.                                                                |
-| JU4      | DRS         | 2-3              | DRS = Low.                                                                 |
-| JU5      | SSEN        | 1-2              | SSEN = High.                                                               |
-| JU5      | SSEN        | 2-3*             | SSEN = Low.                                                                |
-| JU6      | PWDN        | 1-2*             | PWDN = High.                                                               |
-| JU6      | PWDN        | 2-3              | PWDN = Low.                                                                |
-| JU7      | AUTOS       | 1-2              | AUTOS = High.                                                              |
-| JU7      | AUTOS       | 2-3*             | AUTOS = Low.                                                               |
-| JU8      | H1 odd pins | Open*            | H1 odd-numbered pins connect to GND through R13.                           |
-| JU8      | H1 odd pins | 1-2              | H1 odd-numbered pins connect to IOVDD. R13 must be open.                   |
-| JU8      | H1 odd pins | 2-3              | H1 odd-numbered pins connect to GND.                                       |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU1 | CDS | 1-2 | CDS = High. Optional peripheral attached to the MAX9263. |
+| JU1 | CDS | 2-3* | CDS = Low. ECU attached to MAX9263. Connect the USB to the MAX9263 EV kit. |
+| JU1 | CDS | Open | Reserved. |
+| JU2 | BWS | 1-2 | BWS = High. |
+| JU2 | BWS | 2-3* | BWS = Low. |
+| JU3 | ES | 1-2 | ES = High. |
+| JU3 | ES | 2-3* | ES = Low. |
+| JU4 | DRS | 1-2* | DRS = High. |
+| JU4 | DRS | 2-3 | DRS = Low. |
+| JU5 | SSEN | 1-2 | SSEN = High. |
+| JU5 | SSEN | 2-3* | SSEN = Low. |
+| JU6 | PWDN | 1-2* | PWDN = High. |
+| JU6 | PWDN | 2-3 | PWDN = Low. |
+| JU7 | AUTOS | 1-2 | AUTOS = High. |
+| JU7 | AUTOS | 2-3* | AUTOS = Low. |
+| JU8 | H1 odd pins | Open* | H1 odd-numbered pins connect to GND through R13. |
+| JU8 | H1 odd pins | 1-2 | H1 odd-numbered pins connect to IOVDD. R13 must be open. |
+| JU8 | H1 odd pins | 2-3 | H1 odd-numbered pins connect to GND. |
 
 <!-- image -->
 
@@ -578,50 +578,50 @@ Table 1. MAX9263 EV Kit Jumper Descriptions
 
 ## Table 1. MAX9263 EV Kit Jumper Descriptions (continued)
 
-| JUMPER   | SIGNAL    | SHUNT POSITION                | DESCRIPTION                                                                                                                                              |
-|----------|-----------|-------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
-|          |           | 1-2*                          | J1 pin 1 connects to VIN.                                                                                                                                |
-| JU9      | Bus power | 2-3                           | J1 pin 1 connects to GND.                                                                                                                                |
-|          |           | Open                          | J1 pin 1 unconnected.                                                                                                                                    |
-| JU10     | Bus power | 1-2*                          | J1 pin 1 connects to USB+5V.                                                                                                                             |
-|          |           | Open                          | USB power is not connected to link cable power.                                                                                                          |
-| JU21     | AVDD      | 1-2*                          | AVDD power from 1.8V LDO U2, powered by VIN.                                                                                                             |
-|          |           | Open                          | AVDD must be provided from an external source.                                                                                                           |
-| JU22     | DVDD      | 1-2*                          | DVDD power from 1.8V LDO U2, powered by VIN.                                                                                                             |
-|          |           | Open                          | DVDD must be provided from an external source.                                                                                                           |
-| JU23     | IOVDD     | 1-2*                          | IOVDD power from 1.8V LDO U2, powered by VIN.                                                                                                            |
-|          |           | Open                          | IOVDD must be provided from an external source.                                                                                                          |
-| JU101    | Reserved  | Not installed*                | Reserved for factory diagnostic tests.                                                                                                                   |
-| JU102    | Reserved  | Not installed*                | Reserved for factory diagnostic tests.                                                                                                                   |
-| JU103    | Reserved  | Not installed*                | Reserved for factory diagnostic tests.                                                                                                                   |
-| JU104    | Reserved  | Not installed*                | Reserved for factory diagnostic tests.                                                                                                                   |
-| JU105    | Reserved  | Not installed*                | Reserved for factory diagnostic tests.                                                                                                                   |
-| JU106    | Reserved  | Not installed*                | Reserved for factory diagnostic tests.                                                                                                                   |
-| JU107    | Reserved  | Not installed*                | Reserved for factory diagnostic tests.                                                                                                                   |
-| JU108    | Reserved  | Not installed*                | Reserved for factory diagnostic tests.                                                                                                                   |
-| JU121    | Reserved  | Not installed*                | Reserved for factory diagnostic tests.                                                                                                                   |
-| JU122    | Reserved  | Pin 1 only*                   | Reserved for factory diagnostic tests.                                                                                                                   |
-| JU125    | VSYNC     | 1-2*                          | Connects DIN19/VS to U12 interrupt input to allow firmware to count VSYNC edges when performing HDCP link check. Disconnects DIN19/VS from U12 interrupt |
-| JU141    | TX/SCL    |                               | Connects U1 to U12 through level translator U14.                                                                                                         |
-|          |           | Open                          | input.                                                                                                                                                   |
-| JU142    | RX/SDA    | Not installed* Not installed* | Connects U1 to U12 through level translator U14.                                                                                                         |
-| JU143    | LFLT INT  | Not installed* Not installed* | Connects U1 to USB through level translator U14.                                                                                                         |
-| JU144    |           |                               | Connects U1 to USB through level translator U14.                                                                                                         |
-| JU151    | U15 AD2   | 1-2* 2-3                      | Selects U15 I 2 C device address. Selects U15 I 2 C device address.                                                                                      |
-|          |           | Open                          | Reserved for factory diagnostic tests.                                                                                                                   |
-|          |           | 1-2*                          | Selects U15 I 2 C device address.                                                                                                                        |
-|          | U15 AD0   |                               | 2                                                                                                                                                        |
-| JU152    |           | 2-3 Open                      | Selects U15 I C device address.                                                                                                                          |
-|          |           | 1-2*                          | Reserved for factory diagnostic tests. Connects U15 MAX7324 to I 2 C bus. MS must be low ( SW1 ) and CDS must be high (JU1 = 1-2 on both boards).        |
-| JU153    | U15 SDA   | Open                          | Disconnects U15 MAX7324 from I 2 C bus. MS can be high ( SW1 ).                                                                                          |
-| JU154    | U15 SCL   | 1-2*                          | Connects U15 MAX7324 to I 2 C bus. MS must be low ( SW1 ) and CDS must be high (JU1 = 1-2 on both boards).                                               |
-|          |           | Open                          | Disconnects U15 MAX7324 from I 2 C bus. MS can be high ( SW1 ).                                                                                          |
-|          | AUDIO_SCL | 1-2*                          | U12 sends I 2 C initialization commands to audio chip U20.                                                                                               |
-| JU191    |           | Open                          | Disconnects audio I 2 C bus pullup resistor.                                                                                                             |
-|          | AUDIO_SDA | 1-2*                          | U12 sends I 2 C initialization commands to audio chip U20.                                                                                               |
-| JU192    |           | Open 1-2*                     | Disconnects audio I 2 C bus.                                                                                                                             |
-|          |           |                               | U12 sends I 2 C initialization commands to audio chip U20.                                                                                               |
-| JU193    | AUDIO_SCL | Open                          | Disconnects audio I 2 C bus pullup resistor.                                                                                                             |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+|  |  | 1-2* | J1 pin 1 connects to VIN. |
+| JU9 | Bus power | 2-3 | J1 pin 1 connects to GND. |
+|  |  | Open | J1 pin 1 unconnected. |
+| JU10 | Bus power | 1-2* | J1 pin 1 connects to USB+5V. |
+|  |  | Open | USB power is not connected to link cable power. |
+| JU21 | AVDD | 1-2* | AVDD power from 1.8V LDO U2, powered by VIN. |
+|  |  | Open | AVDD must be provided from an external source. |
+| JU22 | DVDD | 1-2* | DVDD power from 1.8V LDO U2, powered by VIN. |
+|  |  | Open | DVDD must be provided from an external source. |
+| JU23 | IOVDD | 1-2* | IOVDD power from 1.8V LDO U2, powered by VIN. |
+|  |  | Open | IOVDD must be provided from an external source. |
+| JU101 | Reserved | Not installed* | Reserved for factory diagnostic tests. |
+| JU102 | Reserved | Not installed* | Reserved for factory diagnostic tests. |
+| JU103 | Reserved | Not installed* | Reserved for factory diagnostic tests. |
+| JU104 | Reserved | Not installed* | Reserved for factory diagnostic tests. |
+| JU105 | Reserved | Not installed* | Reserved for factory diagnostic tests. |
+| JU106 | Reserved | Not installed* | Reserved for factory diagnostic tests. |
+| JU107 | Reserved | Not installed* | Reserved for factory diagnostic tests. |
+| JU108 | Reserved | Not installed* | Reserved for factory diagnostic tests. |
+| JU121 | Reserved | Not installed* | Reserved for factory diagnostic tests. |
+| JU122 | Reserved | Pin 1 only* | Reserved for factory diagnostic tests. |
+| JU125 | VSYNC | 1-2* | Connects DIN19/VS to U12 interrupt input to allow firmware to count VSYNC edges when performing HDCP link check. Disconnects DIN19/VS from U12 interrupt |
+| JU141 | TX/SCL |  | Connects U1 to U12 through level translator U14. |
+|  |  | Open | input. |
+| JU142 | RX/SDA | Not installed* Not installed* | Connects U1 to U12 through level translator U14. |
+| JU143 | LFLT INT | Not installed* Not installed* | Connects U1 to USB through level translator U14. |
+| JU144 |  |  | Connects U1 to USB through level translator U14. |
+| JU151 | U15 AD2 | 1-2* 2-3 | Selects U15 I 2 C device address. Selects U15 I 2 C device address. |
+|  |  | Open | Reserved for factory diagnostic tests. |
+|  |  | 1-2* | Selects U15 I 2 C device address. |
+|  | U15 AD0 |  | 2 |
+| JU152 |  | 2-3 Open | Selects U15 I C device address. |
+|  |  | 1-2* | Reserved for factory diagnostic tests. Connects U15 MAX7324 to I 2 C bus. MS must be low ( SW1 ) and CDS must be high (JU1 = 1-2 on both boards). |
+| JU153 | U15 SDA | Open | Disconnects U15 MAX7324 from I 2 C bus. MS can be high ( SW1 ). |
+| JU154 | U15 SCL | 1-2* | Connects U15 MAX7324 to I 2 C bus. MS must be low ( SW1 ) and CDS must be high (JU1 = 1-2 on both boards). |
+|  |  | Open | Disconnects U15 MAX7324 from I 2 C bus. MS can be high ( SW1 ). |
+|  | AUDIO_SCL | 1-2* | U12 sends I 2 C initialization commands to audio chip U20. |
+| JU191 |  | Open | Disconnects audio I 2 C bus pullup resistor. |
+|  | AUDIO_SDA | 1-2* | U12 sends I 2 C initialization commands to audio chip U20. |
+| JU192 |  | Open 1-2* | Disconnects audio I 2 C bus. |
+|  |  |  | U12 sends I 2 C initialization commands to audio chip U20. |
+| JU193 | AUDIO_SCL | Open | Disconnects audio I 2 C bus pullup resistor. |
 
 <!-- image -->
 
@@ -633,40 +633,40 @@ Table 1. MAX9263 EV Kit Jumper Descriptions
 
 ## Table 1. MAX9263 EV Kit Jumper Descriptions (continued)
 
-| JUMPER   | SIGNAL     | SHUNT POSITION           | DESCRIPTION                                                                                                         |
-|----------|------------|--------------------------|---------------------------------------------------------------------------------------------------------------------|
-| JU194    | AUDIO_SDA  | 1-2*                     | U12 sends I 2 C initialization commands to audio chip U20.                                                          |
-| JU194    | AUDIO_SDA  | Open                     | Disconnects audio I 2 C bus.                                                                                        |
-| JU210    | U21 OE     | 1-2*                     | J21 S/PDIF input drives I 2 S audio to H1 and U1.                                                                   |
-| JU210    | U21 OE     | Open                     | External user-supplied I 2 S can be connected to H1.                                                                |
-| JU211    | I 2 S WS   | Not installed*           | J21 S/PDIF input drives I 2 S audio to H1 and U1.                                                                   |
-| JU211    | I 2 S WS   | Open                     | Disconnects I 2 S signals.                                                                                          |
-| JU212    | I 2 S SCK  | Not installed*           | J21 S/PDIF input drives I 2 S audio to H1 and U1.                                                                   |
-| JU212    | I 2 S SCK  | Open                     | Disconnects I 2 S signals.                                                                                          |
-| JU213    | I 2 S SD   | Not installed*           | J21 S/PDIF input drives I 2 S audio to H1 and U1.                                                                   |
-| JU213    | I 2 S SD   | Open                     | Disconnects I 2 S signals.                                                                                          |
-| JU214    | I 2 S MCLK | Not installed*           | J21 S/PDIF input drives I 2 S audio to H1 and U1.                                                                   |
-| JU214    | I 2 S MCLK | Open                     | Disconnects I 2 S master clock.                                                                                     |
-| JU261    | VMOD       | 1-2*                     | VMOD audio power from 3.3V LDO U26, powered by VIN.                                                                 |
-| JU261    | VMOD       | Open                     | VMOD audio power must be provided from an external 3.3V source.                                                     |
-| SW1      | MS         | 1-2 (toggle switch up)   | MS = High. Full-duplex bypass mode. Device registers not accessible.                                                |
-| SW1      | MS         | 2-3 (toggle switch down) | MS = Low. Half-duplex base mode. Required when writing to device registers or when using external I 2 C peripheral. |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU194 | AUDIO_SDA | 1-2* | U12 sends I 2 C initialization commands to audio chip U20. |
+| JU194 | AUDIO_SDA | Open | Disconnects audio I 2 C bus. |
+| JU210 | U21 OE | 1-2* | J21 S/PDIF input drives I 2 S audio to H1 and U1. |
+| JU210 | U21 OE | Open | External user-supplied I 2 S can be connected to H1. |
+| JU211 | I 2 S WS | Not installed* | J21 S/PDIF input drives I 2 S audio to H1 and U1. |
+| JU211 | I 2 S WS | Open | Disconnects I 2 S signals. |
+| JU212 | I 2 S SCK | Not installed* | J21 S/PDIF input drives I 2 S audio to H1 and U1. |
+| JU212 | I 2 S SCK | Open | Disconnects I 2 S signals. |
+| JU213 | I 2 S SD | Not installed* | J21 S/PDIF input drives I 2 S audio to H1 and U1. |
+| JU213 | I 2 S SD | Open | Disconnects I 2 S signals. |
+| JU214 | I 2 S MCLK | Not installed* | J21 S/PDIF input drives I 2 S audio to H1 and U1. |
+| JU214 | I 2 S MCLK | Open | Disconnects I 2 S master clock. |
+| JU261 | VMOD | 1-2* | VMOD audio power from 3.3V LDO U26, powered by VIN. |
+| JU261 | VMOD | Open | VMOD audio power must be provided from an external 3.3V source. |
+| SW1 | MS | 1-2 (toggle switch up) | MS = High. Full-duplex bypass mode. Device registers not accessible. |
+| SW1 | MS | 2-3 (toggle switch down) | MS = Low. Half-duplex base mode. Required when writing to device registers or when using external I 2 C peripheral. |
 
 ## Table 2. Diagnostic Error Codes from UC\_B Bulkhead Firmware
 
-| LED120 FLASHES AFTER SELF-TEST                            | MEANING                                                                                                                                          |
-|-----------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
+| LED120 FLASHES AFTER SELF-TEST | MEANING |
+| - | - |
 | 3 green flashes on LED120, while steady on LED126 (green) | Success: Authenticated bulkhead link TX_B1 to RX_R1; authenticated display link TX_R1 to RX_D1; enabled encryption; exchanged Binfo and KSVlist. |
-| 4 red flashes on LED120                                   | No PCLK IN signal received at TX_B1, or no RX_R1.                                                                                                |
-| 5 red flashes on LED120                                   | No UC_R TXD0/RXD0 connection to TX_R1. Check the JU143, JU144 wires from the RX_R1 board to the TX_R1 board.                                     |
-| 6 red flashes on LED120                                   | No UC_B TXD1/RXD1 connection to TX_B1.                                                                                                           |
-| 7 red flashes on LED120                                   | No PCLK IN signal received at TX_B1, or no RX_D1 attached to TX_R1.                                                                              |
-| 8 red flashes on LED120                                   | No VSYNC IN to TX_B1.                                                                                                                            |
-| 9 red flashes on LED120                                   | No UC_R connection to RX_R1.                                                                                                                     |
-| 10 red flashes on LED120                                  | Bulkhead authentication failure between TX_B1 and RX_R1.                                                                                         |
-| 11 red flashes on LED120                                  | Display authentication failure between TX_R1 and RX_D1.                                                                                          |
-| 12 red flashes on LED120                                  | Encryption-enable failure.                                                                                                                       |
-| 13 red flashes on LED120                                  | Error building KSV list.                                                                                                                         |
+| 4 red flashes on LED120 | No PCLK IN signal received at TX_B1, or no RX_R1. |
+| 5 red flashes on LED120 | No UC_R TXD0/RXD0 connection to TX_R1. Check the JU143, JU144 wires from the RX_R1 board to the TX_R1 board. |
+| 6 red flashes on LED120 | No UC_B TXD1/RXD1 connection to TX_B1. |
+| 7 red flashes on LED120 | No PCLK IN signal received at TX_B1, or no RX_D1 attached to TX_R1. |
+| 8 red flashes on LED120 | No VSYNC IN to TX_B1. |
+| 9 red flashes on LED120 | No UC_R connection to RX_R1. |
+| 10 red flashes on LED120 | Bulkhead authentication failure between TX_B1 and RX_R1. |
+| 11 red flashes on LED120 | Display authentication failure between TX_R1 and RX_D1. |
+| 12 red flashes on LED120 | Encryption-enable failure. |
+| 13 red flashes on LED120 | Error building KSV list. |
 
 <!-- image -->
 
@@ -674,17 +674,17 @@ Table 1. MAX9263 EV Kit Jumper Descriptions
 
 ## Table 3. Diagnostic Error Codes from UC\_R Repeater Firmware
 
-| LED120 FLASHES AFTER SELF-TEST                            | MEANING                                                                                                      |
-|-----------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
-| 3 green flashes on LED120, while steady on LED126 (green) | Success.                                                                                                     |
-| 4 red flashes on LED120                                   | No UC_R TXD1/RXD1 connection to RX_R1. Check if the RX_R1 board JU1 CDS shunt is in the 1-2 position.        |
-| 5 red flashes on LED120                                   | No UC_R TXD0/RXD0 connection to TX_R1. Check the JU143, JU144 wires from the RX_R1 board to the TX_R1 board. |
-| 6 red flashes on LED120                                   | No PCLK IN signal received at TX_B1, or no TX_B1 attached to RX_R1.                                          |
-| 7 red flashes on LED120                                   | No PCLK IN signal received at TX_B1, or no RX_D1 attached to TX_R1.                                          |
-| 8 red flashes on LED120                                   | No VSYNC IN signal received at TX_B1.                                                                        |
-| 11 red flashes on LED120                                  | Display authentication failure between TX_R1 and RX_D1.                                                      |
-| 12 red flashes on LED120                                  | Encryption-enable failure.                                                                                   |
-| 13 red flashes on LED120                                  | Error building KSV list.                                                                                     |
+| LED120 FLASHES AFTER SELF-TEST | MEANING |
+| - | - |
+| 3 green flashes on LED120, while steady on LED126 (green) | Success. |
+| 4 red flashes on LED120 | No UC_R TXD1/RXD1 connection to RX_R1. Check if the RX_R1 board JU1 CDS shunt is in the 1-2 position. |
+| 5 red flashes on LED120 | No UC_R TXD0/RXD0 connection to TX_R1. Check the JU143, JU144 wires from the RX_R1 board to the TX_R1 board. |
+| 6 red flashes on LED120 | No PCLK IN signal received at TX_B1, or no TX_B1 attached to RX_R1. |
+| 7 red flashes on LED120 | No PCLK IN signal received at TX_B1, or no RX_D1 attached to TX_R1. |
+| 8 red flashes on LED120 | No VSYNC IN signal received at TX_B1. |
+| 11 red flashes on LED120 | Display authentication failure between TX_R1 and RX_D1. |
+| 12 red flashes on LED120 | Encryption-enable failure. |
+| 13 red flashes on LED120 | Error building KSV list. |
 
 ## MAX9263 Evaluation Kit
 
@@ -796,8 +796,8 @@ Figure 14. MAX9263 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9263EVKIT# | EV Kit |
 
 # Denotes RoHS-compliant.
@@ -810,8 +810,8 @@ Note: The MAX9263 EV kit should be ordered with its companion board, the MAX9264
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

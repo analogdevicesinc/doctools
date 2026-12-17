@@ -68,10 +68,10 @@ The MAX16710 EV kit provides a proven design to evaluate the MAX16710 IC, which 
 
 ## Table 1. Jumper Connection Guide
 
-| JUMPER                         | DEFAULT CONNECTION   | FEATURE       |
-|--------------------------------|----------------------|---------------|
-| J1 - J4, J7, J9, J10, J13, J19 | Open                 | N/A           |
-| J6                             | Closed               | Enable Switch |
+| JUMPER | DEFAULT CONNECTION | FEATURE |
+| - | - | - |
+| J1 - J4, J7, J9, J10, J13, J19 | Open | N/A |
+| J6 | Closed | Enable Switch |
 
 ## Output-Voltage Selection
 
@@ -149,8 +149,8 @@ The switching frequency is programmable using PGM0. The default switching freque
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16710EVKIT# | EV Kit |
 
 # Denotes RoHS-compliant.
@@ -159,20 +159,20 @@ The switching frequency is programmable using PGM0. The default switching freque
 
 ## MAX16710 EV Kit Bill of Materials
 
-|   ITEM | REF DES            | DNI/DNP   |   QTY | MANUFACTURER PART NUMBER                                                             | MANUFACTURER                                               | VALUE             | DESCRIPTION                                                                                             |
-|--------|--------------------|-----------|-------|--------------------------------------------------------------------------------------|------------------------------------------------------------|-------------------|---------------------------------------------------------------------------------------------------------|
-|      1 | C1                 | -         |     1 | GMC10X7R475K6R 3NT- CL10B475KQ8NQN- JMK107BB7475KA- CL10B475KQ8NQN C- 06036C475KAT2A | CAL-CHIP ELECTRONIC INC.-SAMSUNG- TAIYO YUDEN- SAMSUNG-AVX | 4.7UF             | CAP- SMT (0603)- 4.7UF- 10%- 6.3V- X7R- CERAMIC- NOTE: NOT RECOMMENDED FOR NEW DESIGN. USE 20- 004u7-16 |
-|      2 | C2, C21            | -         |     2 | CL31X226KAHN3N- GRM31CC81E226K E11                                                   | SAMSUNG- MURATA                                            | 22UF              | CAP- SMT (1206)- 22UF- 10%- 25V- X6S- CERAMIC                                                           |
-|      3 | C3, C13, C16, C33  | -         |     4 | GRM31CD80J107M E39                                                                   | MURATA                                                     | 100UF             | CAP- SMT (1206)- 100UF- 20%- 6.3V- X6T- CERAMIC                                                         |
-|      4 | C4                 | -         |     1 | GRM155R70J104K A01                                                                   | MURATA                                                     | 0.1UF             | CAP- SMT (0402)- 0.1UF- 10%- 6.3V- X7R- CERAMIC                                                         |
-|      5 | C6                 | -         |     1 | CL05B105KQ5NQN C- GRM155R70J105K A12                                                 | SAMSUNG ELECTRONICS- MURATA                                | 1UF               | CAP- SMT (0402)- 1UF- 10%- 6.3V- X7R- CERAMIC                                                           |
-|      6 | C10                | -         |     1 | LMK105B7474KV- GRM155R71A474K E01                                                    | PANASONIC- MURATA                                          | 0.47UF            | CAP- SMT (0402)- 0.47UF- 10%- 10V- X7R- CERAMIC                                                         |
-|      7 | C14                | -         |     1 | TMK107B7105KA- 06033C105KAT2A- C1608X7R1E105K0 80AE                                  | MURATA-TAIYO YUDEN-AVX- TAIYO YUDEN                        | 1UF               | CAP- SMT (0603)- 1UF- 10%- 25V- X7R- CERAMIC                                                            |
-|      8 | C26                | -         |     1 | C0402C102K5GAC                                                                       | KEMET                                                      | 1000PF            | CAP- SMT (0402)- 1000PF- 10%- 50V- C0G- CERAMIC                                                         |
-|      9 | C29, C47           | -         |     2 | GRM155R71E104K E14- C1005X7R1E104K0 50BB- TMK105B7104KVH- CGJ2B3X7R1E104K 050BB      | MURATA-TDK- TAIYO YUDEN- TDK                               | 0.1UF             | CAP- SMT (0402)- 0.1UF- 10%- 25V- X7R- CERAMIC                                                          |
-|     10 | C32, C36, C37, C39 | -         |     4 | T521X107M025ATE 060                                                                  | KEMET                                                      | 100UF             | CAP- SMT (7343)- 100UF- 20%- 25V- TANTALUM                                                              |
-|     11 | D1, D3             | -         |     2 | MBRS540T3G                                                                           | ON SEMICONDUCTO R                                          | MBRS540 T3        | DIODE- SCH- SURFACE MOUNT SCHOTTKY POWER RECTIFIER- SMC- PIV=40V- IF=5A                                 |
-|     12 | DS1                | -         |     1 | LGL29K-G2J1-24-Z                                                                     | OSRAM                                                      | LGL29K- G2J1-24-Z | DIODE- LED- SMARTLED- GREEN- SMT- PIV=1.7V- IF=0.02A                                                    |
+| ITEM | REF DES | DNI/DNP | QTY | MANUFACTURER PART NUMBER | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1 | - | 1 | GMC10X7R475K6R 3NT- CL10B475KQ8NQN- JMK107BB7475KA- CL10B475KQ8NQN C- 06036C475KAT2A | CAL-CHIP ELECTRONIC INC.-SAMSUNG- TAIYO YUDEN- SAMSUNG-AVX | 4.7UF | CAP- SMT (0603)- 4.7UF- 10%- 6.3V- X7R- CERAMIC- NOTE: NOT RECOMMENDED FOR NEW DESIGN. USE 20- 004u7-16 |
+| 2 | C2, C21 | - | 2 | CL31X226KAHN3N- GRM31CC81E226K E11 | SAMSUNG- MURATA | 22UF | CAP- SMT (1206)- 22UF- 10%- 25V- X6S- CERAMIC |
+| 3 | C3, C13, C16, C33 | - | 4 | GRM31CD80J107M E39 | MURATA | 100UF | CAP- SMT (1206)- 100UF- 20%- 6.3V- X6T- CERAMIC |
+| 4 | C4 | - | 1 | GRM155R70J104K A01 | MURATA | 0.1UF | CAP- SMT (0402)- 0.1UF- 10%- 6.3V- X7R- CERAMIC |
+| 5 | C6 | - | 1 | CL05B105KQ5NQN C- GRM155R70J105K A12 | SAMSUNG ELECTRONICS- MURATA | 1UF | CAP- SMT (0402)- 1UF- 10%- 6.3V- X7R- CERAMIC |
+| 6 | C10 | - | 1 | LMK105B7474KV- GRM155R71A474K E01 | PANASONIC- MURATA | 0.47UF | CAP- SMT (0402)- 0.47UF- 10%- 10V- X7R- CERAMIC |
+| 7 | C14 | - | 1 | TMK107B7105KA- 06033C105KAT2A- C1608X7R1E105K0 80AE | MURATA-TAIYO YUDEN-AVX- TAIYO YUDEN | 1UF | CAP- SMT (0603)- 1UF- 10%- 25V- X7R- CERAMIC |
+| 8 | C26 | - | 1 | C0402C102K5GAC | KEMET | 1000PF | CAP- SMT (0402)- 1000PF- 10%- 50V- C0G- CERAMIC |
+| 9 | C29, C47 | - | 2 | GRM155R71E104K E14- C1005X7R1E104K0 50BB- TMK105B7104KVH- CGJ2B3X7R1E104K 050BB | MURATA-TDK- TAIYO YUDEN- TDK | 0.1UF | CAP- SMT (0402)- 0.1UF- 10%- 25V- X7R- CERAMIC |
+| 10 | C32, C36, C37, C39 | - | 4 | T521X107M025ATE 060 | KEMET | 100UF | CAP- SMT (7343)- 100UF- 20%- 25V- TANTALUM |
+| 11 | D1, D3 | - | 2 | MBRS540T3G | ON SEMICONDUCTO R | MBRS540 T3 | DIODE- SCH- SURFACE MOUNT SCHOTTKY POWER RECTIFIER- SMC- PIV=40V- IF=5A |
+| 12 | DS1 | - | 1 | LGL29K-G2J1-24-Z | OSRAM | LGL29K- G2J1-24-Z | DIODE- LED- SMARTLED- GREEN- SMT- PIV=1.7V- IF=0.02A |
 
 ## MAX16710 Evaluation Kit
 
@@ -180,36 +180,36 @@ The switching frequency is programmable using PGM0. The default switching freque
 
 ## MAX16710 Evaluation Kit
 
-|   ITEM | REF DES                            | DNI/DNP   |   QTY | MFG PART #                         | MANUFACTURER               | VALUE               | DESCRIPTION                                                                                                                     |
-|--------|------------------------------------|-----------|-------|------------------------------------|----------------------------|---------------------|---------------------------------------------------------------------------------------------------------------------------------|
-|     13 | J1, J4, J9                         | -         |     3 | PEC03SAAN                          | SULLINS                    | PEC03SA AN          | CONNECTOR- MALE- THROUGH HOLE- BREAKAWAY- STRAIGHT- 3PINS                                                                       |
-|     14 | J2, J3, J6, J7, J10, J13, J14, J19 | -         |     8 | TSW-101-22-L-D                     | SAMTEC                     | TSW-101- 22-L-D     | CONNECTOR- MALE- THROUGH HOLE- .025IN SQ POST HEADER- STRAIGHT- 2PINS                                                           |
-|     15 | J5, J8                             | -         |     2 | 6095                               | KEYSTONE                   | 6095                | CONNECTOR- FEMALE- PANELMOUNT- NON- INSULATED RECESSED HEAD BANANA JACK- STRAIGHT THROUGH- 1PIN                                 |
-|     16 | J11                                | -         |     1 | UPS-08-01-01-L-RA                  | SAMTEC                     | UPS-08- 01-01-L- RA | CONNECTOR- FEMALE- THROUGH HOLE- DUAL LEAF POWER HEADER- RIGHT ANGLE- 8PINS                                                     |
-|     17 | L1                                 | -         |     1 | PA5034.331HLT                      | PULSE ELECTRONICS          | 330NH               | INDUCTOR- SMT- SHIELDED- 330NH- 15%- 40A                                                                                        |
-|     18 | MH1 - MH4                          | -         |     4 | 9032                               | KEYSTONE                   | 9032                | MACHINE FABRICATED- ROUND-THRU HOLE SPACER- NO THREAD- M3.5- 5/8IN- NYLON                                                       |
-|     19 | Q1                                 | -         |     1 | BSS138                             | ON SEMICONDUCTO R          | BSS138              | TRAN- LOGIC LEVEL ENHANCEMENT MODE FIELD EFFECT TRANSISTOR- NCH- SOT-23- PD-(0.36W)- I- (0.22A)- V-(50V)- -55 DEGC TO +150 DEGC |
-|     20 | R1                                 | -         |     1 | CRCW04024R70FK                     | VISHAY DALE                | 4.7                 | RES- SMT (0402)- 4.7- 1%- +/-100PPM/DEGC- 0.0630W                                                                               |
-|     21 | R2                                 | -         |     1 | CRCW040295R3FK                     | VISHAY DALE                | 95.3                | RES- SMT (0402)- 95.3- 1%- +/-100PPM/DEGC- 0.0630W                                                                              |
-|     22 | R3, R11                            | -         |     2 | RC0402JR-070RL- CR0402-16W- 000RJT | YAGEO PHYCOMP- VENKEL LTD. | 0                   | RES- SMT (0402)- 0- 5%- JUMPER- 0.0630W                                                                                         |
-|     23 | R9, R13, R16, R17                  | -         |     4 | CRCW04023K00FK                     | VISHAY DALE                | 3K                  | RES- SMT (0402)- 3K- 1%- +/-100PPM/DEGC- 0.0630W                                                                                |
-|     24 | R14                                | -         |     1 | 9C04021A10R0FL                     | YAGEO                      | 10                  | RES- SMT (0402)- 10- 1%- +/-100PPM/DEGC- 0.0630W                                                                                |
-|     25 | R41                                | -         |     1 | CRCW040220K0FK                     | VISHAY DALE                | 20K                 | RES- SMT (0402)- 20K- 1%- +/-100PPM/DEGC- 0.0630W                                                                               |
+| ITEM | REF DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 13 | J1, J4, J9 | - | 3 | PEC03SAAN | SULLINS | PEC03SA AN | CONNECTOR- MALE- THROUGH HOLE- BREAKAWAY- STRAIGHT- 3PINS |
+| 14 | J2, J3, J6, J7, J10, J13, J14, J19 | - | 8 | TSW-101-22-L-D | SAMTEC | TSW-101- 22-L-D | CONNECTOR- MALE- THROUGH HOLE- .025IN SQ POST HEADER- STRAIGHT- 2PINS |
+| 15 | J5, J8 | - | 2 | 6095 | KEYSTONE | 6095 | CONNECTOR- FEMALE- PANELMOUNT- NON- INSULATED RECESSED HEAD BANANA JACK- STRAIGHT THROUGH- 1PIN |
+| 16 | J11 | - | 1 | UPS-08-01-01-L-RA | SAMTEC | UPS-08- 01-01-L- RA | CONNECTOR- FEMALE- THROUGH HOLE- DUAL LEAF POWER HEADER- RIGHT ANGLE- 8PINS |
+| 17 | L1 | - | 1 | PA5034.331HLT | PULSE ELECTRONICS | 330NH | INDUCTOR- SMT- SHIELDED- 330NH- 15%- 40A |
+| 18 | MH1 - MH4 | - | 4 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED- ROUND-THRU HOLE SPACER- NO THREAD- M3.5- 5/8IN- NYLON |
+| 19 | Q1 | - | 1 | BSS138 | ON SEMICONDUCTO R | BSS138 | TRAN- LOGIC LEVEL ENHANCEMENT MODE FIELD EFFECT TRANSISTOR- NCH- SOT-23- PD-(0.36W)- I- (0.22A)- V-(50V)- -55 DEGC TO +150 DEGC |
+| 20 | R1 | - | 1 | CRCW04024R70FK | VISHAY DALE | 4.7 | RES- SMT (0402)- 4.7- 1%- +/-100PPM/DEGC- 0.0630W |
+| 21 | R2 | - | 1 | CRCW040295R3FK | VISHAY DALE | 95.3 | RES- SMT (0402)- 95.3- 1%- +/-100PPM/DEGC- 0.0630W |
+| 22 | R3, R11 | - | 2 | RC0402JR-070RL- CR0402-16W- 000RJT | YAGEO PHYCOMP- VENKEL LTD. | 0 | RES- SMT (0402)- 0- 5%- JUMPER- 0.0630W |
+| 23 | R9, R13, R16, R17 | - | 4 | CRCW04023K00FK | VISHAY DALE | 3K | RES- SMT (0402)- 3K- 1%- +/-100PPM/DEGC- 0.0630W |
+| 24 | R14 | - | 1 | 9C04021A10R0FL | YAGEO | 10 | RES- SMT (0402)- 10- 1%- +/-100PPM/DEGC- 0.0630W |
+| 25 | R41 | - | 1 | CRCW040220K0FK | VISHAY DALE | 20K | RES- SMT (0402)- 20K- 1%- +/-100PPM/DEGC- 0.0630W |
 
 ## Evaluates: MAX16710
 
 ## MAX16710 Evaluation Kit
 
-|   ITEM | REF DES                  | DNI/DNP   |   QTY | MFG PART #                          | MANUFACTURER                           | VALUE    | DESCRIPTION                                                                                                                                                                        |
-|--------|--------------------------|-----------|-------|-------------------------------------|----------------------------------------|----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     26 | R42                      | -         |     1 | RC0603FR-07100RL- CR0603-FX-1000ELF | YAGEO-BOURNS                           | 100      | RES- SMT (0603)- 100- 1%- +/-100PPM/DEGC- 0.1000W                                                                                                                                  |
-|     27 | R51                      | -         |     1 | ERJ-3EKF2100                        | PANASONIC                              | 210      | RES- SMT (0603)- 210- 1%- +/-100PPM/DEGK- 0.1000W                                                                                                                                  |
-|     28 | ST1, ST2                 | -         |     2 | 7808                                | KEYSTONE                               | 7808     | TERMINAL- BODY LENGTH=0.67IN- BODY WIDTH=0.47IN- HEIGHT=0.45IN- SCRW- BRASS                                                                                                        |
-|     29 | SU3                      | -         |     1 | S1100-B-SX1100-B- STC02SYAN         | KYCON-KYCON- SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT- JUMPER- STR- TOTAL LENGTH=0.24IN- BLACK- INSULATION=PBT- PHOSPHOR BRONZE CONTACT=GOLD PLATED                                                                           |
-|     30 | SW1                      | -         |     1 | GT21MCBE                            | C&K COMPONENTS                         | GT21MCBE | SWITCH- DPDT- THROUGH HOLE- 20V- 0.4VA- GT SERIES- SEALED ULTRAMINIATURE TOGGLE SWITCH- RCOIL= 0.05 OHM- RINSULATION=10G OHM-                                                      |
-|     31 | TP1, TP2, TP7, TP9, TP11 | -         |     5 | 5011                                | KEYSTONE                               | N/A      | TEST POINT- PIN DIA=0.125IN- TOTAL LENGTH=0.445IN- BOARD HOLE=0.063IN- BLACK- PHOSPHOR BRONZE WIRE SILVER PLATE FINISH- RECOMMENDED FOR BOARD THICKNESS=0.062IN- NOT FOR COLD TEST |
-|     32 | TP4, TP8                 | -         |     2 | 5010                                | KEYSTONE                               | N/A      | TEST POINT- PIN DIA=0.125IN- TOTAL LENGTH=0.445IN- BOARD HOLE=0.063IN- RED- PHOSPHOR BRONZE WIRE SIL- NOT FOR COLD TEST                                                            |
-|     33 | TP13, TP14               | -         |     2 | 5012                                | KEYSTONE                               | N/A      | TEST POINT- PIN DIA=0.125IN- TOTAL LENGTH=0.445IN- BOARD HOLE=0.063IN- WHITE- PHOSPHOR BRONZE WIRE SILVER PLATE FINISH- RECOMMENDED FOR BOARD THICKNESS=0.062IN- NOT FOR COLD TEST |
+| ITEM | REF DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 26 | R42 | - | 1 | RC0603FR-07100RL- CR0603-FX-1000ELF | YAGEO-BOURNS | 100 | RES- SMT (0603)- 100- 1%- +/-100PPM/DEGC- 0.1000W |
+| 27 | R51 | - | 1 | ERJ-3EKF2100 | PANASONIC | 210 | RES- SMT (0603)- 210- 1%- +/-100PPM/DEGK- 0.1000W |
+| 28 | ST1, ST2 | - | 2 | 7808 | KEYSTONE | 7808 | TERMINAL- BODY LENGTH=0.67IN- BODY WIDTH=0.47IN- HEIGHT=0.45IN- SCRW- BRASS |
+| 29 | SU3 | - | 1 | S1100-B-SX1100-B- STC02SYAN | KYCON-KYCON- SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT- JUMPER- STR- TOTAL LENGTH=0.24IN- BLACK- INSULATION=PBT- PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| 30 | SW1 | - | 1 | GT21MCBE | C&K COMPONENTS | GT21MCBE | SWITCH- DPDT- THROUGH HOLE- 20V- 0.4VA- GT SERIES- SEALED ULTRAMINIATURE TOGGLE SWITCH- RCOIL= 0.05 OHM- RINSULATION=10G OHM- |
+| 31 | TP1, TP2, TP7, TP9, TP11 | - | 5 | 5011 | KEYSTONE | N/A | TEST POINT- PIN DIA=0.125IN- TOTAL LENGTH=0.445IN- BOARD HOLE=0.063IN- BLACK- PHOSPHOR BRONZE WIRE SILVER PLATE FINISH- RECOMMENDED FOR BOARD THICKNESS=0.062IN- NOT FOR COLD TEST |
+| 32 | TP4, TP8 | - | 2 | 5010 | KEYSTONE | N/A | TEST POINT- PIN DIA=0.125IN- TOTAL LENGTH=0.445IN- BOARD HOLE=0.063IN- RED- PHOSPHOR BRONZE WIRE SIL- NOT FOR COLD TEST |
+| 33 | TP13, TP14 | - | 2 | 5012 | KEYSTONE | N/A | TEST POINT- PIN DIA=0.125IN- TOTAL LENGTH=0.445IN- BOARD HOLE=0.063IN- WHITE- PHOSPHOR BRONZE WIRE SILVER PLATE FINISH- RECOMMENDED FOR BOARD THICKNESS=0.062IN- NOT FOR COLD TEST |
 
 www.analog.com
 
@@ -217,30 +217,30 @@ www.analog.com
 
 ## MAX16710 Evaluation Kit
 
-|   ITEM | REF DES                                             | DNI/DNP   |   QTY | MFG PART #                                         | MANUFACTURER                        | VALUE    | DESCRIPTION                                                                                                                                                                        |
-|--------|-----------------------------------------------------|-----------|-------|----------------------------------------------------|-------------------------------------|----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     34 | TP29, TP30                                          | -         |     2 | 5126                                               | KEYSTONE                            | N/A      | TEST POINT- PIN DIA=0.125IN- TOTAL LENGTH=0.445IN- BOARD HOLE=0.063IN- GREEN- PHOSPHOR BRONZE WIRE SILVER PLATE FINISH- RECOMMENDED FOR BOARD THICKNESS=0.062IN- NOT FOR COLD TEST |
-|     35 | U1                                                  | -         |     1 | MAX16710AWA+                                       | ANALOG DEVICES                      | MAX16710 | EVKIT PART - IC- MAX16710AWA+ PACKAGE OUTLINE NUMBER: 21-100614 - PACKAGE CODE: W252W2Z+1- WLP25- SOLDERMASK DEFINED FOOTPRINT                                                     |
-|     36 | PCB                                                 | -         |     1 | MAX16710                                           | ANALOG DEVICES                      | PCB      | PCB:MAX16710                                                                                                                                                                       |
-|     37 | C5, C7 - C9, C11, C34, C35, C46, C48, C50, C54, C55 | DNP       |    12 | GRM31CD80J107ME39                                  | MURATA                              | 100UF    | CAP- SMT (1206)- 100UF- 20%- 6.3V- X6T- CERAMIC                                                                                                                                    |
-|     38 | C12                                                 | DNP       |     1 | C0402C333J4RAC                                     | KEMET                               | 0.033UF  | CAP- SMT (0402)- 0.033UF- 5%- 16V- X7R- CERAMIC                                                                                                                                    |
-|     39 | C17                                                 | DNP       |     1 | VJ0402A101FXJCW1BC                                 | VISHAY                              | 100PF    | CAP- SMT (0402)- 100PF- 1%- 16V- C0G- CERAMIC                                                                                                                                      |
-|     40 | C20, C30                                            | DNP       |     2 | CL31X226KAHN3N- GRM31CC81E226KE11                  | SAMSUNG- MURATA                     | 22UF     | CAP- SMT (1206)- 22UF- 10%- 25V- X6S- CERAMIC                                                                                                                                      |
-|     41 | C23                                                 | DNP       |     1 | C0402C103J3RAC                                     | KEMET                               | 0.01UF   | CAP- SMT (0402)- 0.01UF- 5%- 25V- X7R- CERAMIC                                                                                                                                     |
-|     42 | C24                                                 | DNP       |     1 | TMK107B7105KA- 06033C105KAT2A- C1608X7R1E105K080AE | MURATA-TAIYO YUDEN-AVX- TAIYO YUDEN | 1UF      | CAP- SMT (0603)- 1UF- 10%- 25V- X7R- CERAMIC                                                                                                                                       |
-|     43 | C27, C28                                            | DNP       |     2 | GRM155R71E472KA01                                  | MURATA                              | 4700PF   | CAP- SMT (0402)- 4700PF- 10%- 25V- X7R- CERAMIC                                                                                                                                    |
-|     44 | C31, C40                                            | DNP       |     2 | T491X477K010AT                                     | KEMET                               | 470UF    | CAP- SMT (7343)- 470UF- 10%- 10V- TANTALUM                                                                                                                                         |
-|     45 | C41, C43, C44, C49                                  | DNP       |     4 | CL31X476KQHNNN- GRT31CC80J476KE13                  | SAMSUNG- MURATA                     | 47UF     | CAP- SMT (1206)- 47UF- 10%- 6.3V- X6S- CERAMIC                                                                                                                                     |
+| ITEM | REF DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 34 | TP29, TP30 | - | 2 | 5126 | KEYSTONE | N/A | TEST POINT- PIN DIA=0.125IN- TOTAL LENGTH=0.445IN- BOARD HOLE=0.063IN- GREEN- PHOSPHOR BRONZE WIRE SILVER PLATE FINISH- RECOMMENDED FOR BOARD THICKNESS=0.062IN- NOT FOR COLD TEST |
+| 35 | U1 | - | 1 | MAX16710AWA+ | ANALOG DEVICES | MAX16710 | EVKIT PART - IC- MAX16710AWA+ PACKAGE OUTLINE NUMBER: 21-100614 - PACKAGE CODE: W252W2Z+1- WLP25- SOLDERMASK DEFINED FOOTPRINT |
+| 36 | PCB | - | 1 | MAX16710 | ANALOG DEVICES | PCB | PCB:MAX16710 |
+| 37 | C5, C7 - C9, C11, C34, C35, C46, C48, C50, C54, C55 | DNP | 12 | GRM31CD80J107ME39 | MURATA | 100UF | CAP- SMT (1206)- 100UF- 20%- 6.3V- X6T- CERAMIC |
+| 38 | C12 | DNP | 1 | C0402C333J4RAC | KEMET | 0.033UF | CAP- SMT (0402)- 0.033UF- 5%- 16V- X7R- CERAMIC |
+| 39 | C17 | DNP | 1 | VJ0402A101FXJCW1BC | VISHAY | 100PF | CAP- SMT (0402)- 100PF- 1%- 16V- C0G- CERAMIC |
+| 40 | C20, C30 | DNP | 2 | CL31X226KAHN3N- GRM31CC81E226KE11 | SAMSUNG- MURATA | 22UF | CAP- SMT (1206)- 22UF- 10%- 25V- X6S- CERAMIC |
+| 41 | C23 | DNP | 1 | C0402C103J3RAC | KEMET | 0.01UF | CAP- SMT (0402)- 0.01UF- 5%- 25V- X7R- CERAMIC |
+| 42 | C24 | DNP | 1 | TMK107B7105KA- 06033C105KAT2A- C1608X7R1E105K080AE | MURATA-TAIYO YUDEN-AVX- TAIYO YUDEN | 1UF | CAP- SMT (0603)- 1UF- 10%- 25V- X7R- CERAMIC |
+| 43 | C27, C28 | DNP | 2 | GRM155R71E472KA01 | MURATA | 4700PF | CAP- SMT (0402)- 4700PF- 10%- 25V- X7R- CERAMIC |
+| 44 | C31, C40 | DNP | 2 | T491X477K010AT | KEMET | 470UF | CAP- SMT (7343)- 470UF- 10%- 10V- TANTALUM |
+| 45 | C41, C43, C44, C49 | DNP | 4 | CL31X476KQHNNN- GRT31CC80J476KE13 | SAMSUNG- MURATA | 47UF | CAP- SMT (1206)- 47UF- 10%- 6.3V- X6S- CERAMIC |
 
 ## Evaluates: MAX16710
 
 ## MAX16710 Evaluation Kit
 
-|   ITEM | REF DES        | DNI/DNP   |   QTY | MFG PART #                         | MANUFACTURER               | VALUE   | DESCRIPTION                                       |
-|--------|----------------|-----------|-------|------------------------------------|----------------------------|---------|---------------------------------------------------|
-|     46 | C51 - C53, C72 | DNP       |     4 | GRM188C81A106 MA73                 | MURATA                     | 10UF    | CAP- SMT (0603)- 10UF- 20%- 10V- X6S- CERAMIC     |
-|     47 | R4             | DNP       |     1 | ERJ-P08J101                        | PANASONIC                  | 100     | RES- SMT (1206)- 100- 5%- +/-200PPM/DEGC- 0.6600W |
-|     48 | R19            | DNP       |     1 | RC0402JR-070RL- CR0402-16W- 000RJT | YAGEO PHYCOMP- VENKEL LTD. | 0       | RES- SMT (0402)- 0- 5%- JUMPER- 0.0630W           |
+| ITEM | REF DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 46 | C51 - C53, C72 | DNP | 4 | GRM188C81A106 MA73 | MURATA | 10UF | CAP- SMT (0603)- 10UF- 20%- 10V- X6S- CERAMIC |
+| 47 | R4 | DNP | 1 | ERJ-P08J101 | PANASONIC | 100 | RES- SMT (1206)- 100- 5%- +/-200PPM/DEGC- 0.6600W |
+| 48 | R19 | DNP | 1 | RC0402JR-070RL- CR0402-16W- 000RJT | YAGEO PHYCOMP- VENKEL LTD. | 0 | RES- SMT (0402)- 0- 5%- JUMPER- 0.0630W |
 
 ## Evaluates: MAX16710
 
@@ -316,9 +316,9 @@ MAX16710 EV Kit PCB Layout -Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 02/23           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 02/23 | Initial release | - |
 
 <!-- image -->
 

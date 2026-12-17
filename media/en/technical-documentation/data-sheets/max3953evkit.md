@@ -5,29 +5,29 @@ The MAX3953 evaluation kit (EV kit) is an assembled surface-mount demonstration 
 
 ## Component List
 
-| DESIGNATION     |   QTY | DESCRIPTION                               |
-|-----------------|-------|-------------------------------------------|
-| C1              |     1 | 2.2µF ±10% ceramic capacitor (0805)       |
-| C2, C4, C16     |     3 | 0.1µF±10% ceramic capacitors (0402)       |
-| C3, C5, C7      |     3 | 0.01µF±10% ceramic capacitors (0402)      |
-| C6, C10         |     2 | 0.1µF±10% ceramic capacitors (0201)       |
-| C8              |     1 | 33µF±10% tantalum capacitor, caseB        |
-| C9              |     1 | 0.047µF±10% ceramic capacitor (0402)      |
-| C13, C15        |     2 | 0.01µF±10% ceramic capacitors (0201)      |
-| J1, J2, J7-J40  |    36 | SMB connectors                            |
-| J3, J4          |     2 | SMP698 connectors, edge mount             |
-| J41, J42        |     2 | Test points                               |
-| J43, J44        |     2 | Do not install                            |
-| JU2             |     1 | 10 x 2 pin headers, 0.1in centers         |
-| L1              |     1 | 56nH ± 10% inductor (0805) 0805HS-560TKBC |
-| R1              |     1 | 100 Ω ± 1% resistor (0402)                |
-| R5-R16, R18-R22 |    17 | Open                                      |
-| TP1, TP2        |     2 | Test points                               |
-| U1*             |     1 | MAX3953UGK 68-pin QFN                     |
-| None            |     4 | Shunts                                    |
-| None*           |     1 | MAX3953 EV kit circuit board              |
-| None*           |     1 | MAX3953 EV kit data sheet                 |
-| None*           |     1 | MAX3953 data sheet                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 2.2µF ±10% ceramic capacitor (0805) |
+| C2, C4, C16 | 3 | 0.1µF±10% ceramic capacitors (0402) |
+| C3, C5, C7 | 3 | 0.01µF±10% ceramic capacitors (0402) |
+| C6, C10 | 2 | 0.1µF±10% ceramic capacitors (0201) |
+| C8 | 1 | 33µF±10% tantalum capacitor, caseB |
+| C9 | 1 | 0.047µF±10% ceramic capacitor (0402) |
+| C13, C15 | 2 | 0.01µF±10% ceramic capacitors (0201) |
+| J1, J2, J7-J40 | 36 | SMB connectors |
+| J3, J4 | 2 | SMP698 connectors, edge mount |
+| J41, J42 | 2 | Test points |
+| J43, J44 | 2 | Do not install |
+| JU2 | 1 | 10 x 2 pin headers, 0.1in centers |
+| L1 | 1 | 56nH ± 10% inductor (0805) 0805HS-560TKBC |
+| R1 | 1 | 100 Ω ± 1% resistor (0402) |
+| R5-R16, R18-R22 | 17 | Open |
+| TP1, TP2 | 2 | Test points |
+| U1* | 1 | MAX3953UGK 68-pin QFN |
+| None | 4 | Shunts |
+| None* | 1 | MAX3953 EV kit circuit board |
+| None* | 1 | MAX3953 EV kit data sheet |
+| None* | 1 | MAX3953 data sheet |
 
 <!-- image -->
 
@@ -40,17 +40,17 @@ The MAX3953 evaluation kit (EV kit) is an assembled surface-mount demonstration 
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX3953EVKIT | 0 o C to +85 o C | 68 QFN       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3953EVKIT | 0 o C to +85 o C | 68 QFN |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-448-9411 | 843-448-1943 |
-| Coilcraft  | 408-224-8566 | 408-224-6304 |
-| Murata     | 770-436-1300 | 770-436-3030 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-448-9411 | 843-448-1943 |
+| Coilcraft | 408-224-8566 | 408-224-6304 |
+| Murata | 770-436-1300 | 770-436-3030 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -106,14 +106,14 @@ SYNC\_ERR, LOS\_IN , and CLKSEL pins. CLKSEL is an input signal used to select t
 
 ## Adjustment and Control Description (see Quick Start first)
 
-| COMPONENT   | NAME     | FUNCTION                                                                                                                                                                                                                                                                     |
-|-------------|----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU2         | CLKSEL   | Output Clock Selector, TTL. CLKSEL is the control input for clock holdover. When CLKSEL = GND, PCLKO is derived from the input data. When CLKSEL = V CC , PCLKO is derived from the reference clock.                                                                         |
-| JU2         | REFSET   | Reference Clock Select Input, TTL. When the reference clock is 155MHz/161MHz, set REFSET to GND. When the reference clock is 622MHz/644MHz then set REFSET to V CC .                                                                                                         |
-| JU2         | RATESET  | Serial Data Rate Select Input, TTL. When the input serial data stream is 9.953Gbps, set RATESET to GND. When the input serial data stream is 10.312Gbps, set RATESET to V CC .                                                                                               |
-| JU2         | LOS_IN   | Loss-of-Signal Input, TTL. The LOS_IN is an external input. Clock holdover is activated when LOS_IN is TTL low. (See the Clock Holdover section.)                                                                                                                            |
-| TP1         | SYNC_ERR | Synchronization Error Output, TTL. SYNC_ERR is intended to drive CLKSEL for holdover mode. (See the Clock Holdover section.)                                                                                                                                                 |
-| TP2         | LOL      | Loss-of-Lock Indicator Output, TTL. LOL signals a TTL low when the VCO frequency is more than 1000ppm from the reference clock frequency. LOL signals a TTL high when the VCO frequency is within 500ppm of the reference clock frequency. (See the Clock Holdover section.) |
+| COMPONENT | NAME | FUNCTION |
+| - | - | - |
+| JU2 | CLKSEL | Output Clock Selector, TTL. CLKSEL is the control input for clock holdover. When CLKSEL = GND, PCLKO is derived from the input data. When CLKSEL = V CC , PCLKO is derived from the reference clock. |
+| JU2 | REFSET | Reference Clock Select Input, TTL. When the reference clock is 155MHz/161MHz, set REFSET to GND. When the reference clock is 622MHz/644MHz then set REFSET to V CC . |
+| JU2 | RATESET | Serial Data Rate Select Input, TTL. When the input serial data stream is 9.953Gbps, set RATESET to GND. When the input serial data stream is 10.312Gbps, set RATESET to V CC . |
+| JU2 | LOS_IN | Loss-of-Signal Input, TTL. The LOS_IN is an external input. Clock holdover is activated when LOS_IN is TTL low. (See the Clock Holdover section.) |
+| TP1 | SYNC_ERR | Synchronization Error Output, TTL. SYNC_ERR is intended to drive CLKSEL for holdover mode. (See the Clock Holdover section.) |
+| TP2 | LOL | Loss-of-Lock Indicator Output, TTL. LOL signals a TTL low when the VCO frequency is more than 1000ppm from the reference clock frequency. LOL signals a TTL high when the VCO frequency is within 500ppm of the reference clock frequency. (See the Clock Holdover section.) |
 
 <!-- image -->
 

@@ -80,31 +80,31 @@ Proper PCB layout of the system is crucial to good perfor -mance. The loop area 
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20472EVKIT# | EV Kit |
 
 # Denotes RoHS compliance.
 
 ## MAX20472 EV Kit Bill of Materials
 
-| REF DESIGNATOR             |   QTY | DESCRIPTION                                                                | MFG PART #                |
-|----------------------------|-------|----------------------------------------------------------------------------|---------------------------|
-| C1                         |     1 | 4.7 µF ceramic cap, 0805 size, 10V, X7R                                    | TDK CGA4J3X7R1A475K125AB  |
-| C2                         |     1 | 22µF ceramic cap, 1210 size, 10V, X7R                                      | Murata GRM32ER71A476ME15L |
-| C3                         |     1 | 1µF ceramic cap, 0402 size, 10V, X7S                                       | Murata GCM155C71A105KE38D |
-| C4                         |     1 | 220µF electrolytic capacitor, 6.3mm dia, 6.3V                              | Panasonic EEE-FP0J221AP   |
-| C5, C6                     |     2 | 0.1µF ceramic cap, 0402 size, 16V, X7R                                     | TDK CGA2B1X7R1C104K050BC  |
-| L1                         |     1 | 1.0µH inductor TDK TFM-series                                              | TDK TFM252012ALMA1R0      |
-| R1                         |     1 | 47kohm, 5%, 0603 size                                                      | Any                       |
-| R2, R3, R4                 |     3 | 10kohm, 5%, 0603 size                                                      | Any                       |
-| R5                         |     1 | 10ohm, 1%, 0201 size                                                       | Panasonic ERJ-1GEF10R0C   |
-| EN, INJ, OUT, , SSEN, SYNC |     6 | Test point, 0.63"                                                          |                           |
-| GND (x4), OUT, VSUP        |     6 | Test loop, wire, 18AWG solid                                               |                           |
-| EN, SSEN, SYNC             |     3 | Pin header, 3 position, 0.100" pitch (comes in 40- pin strips, cut to fit) |                           |
-| EN, SSEN, SYNC             |     3 | Shunt, 2-position, 0.100" pitch                                            |                           |
-| U1                         |     1 | MAX20472                                                                   | Maxim MAX20472ATCA/V+     |
-| -                          |     1 | PCB: MAX20471/MAX20472/MAX20472B EV Kit                                    | Maxim MAX20472EVKIT#      |
+| REF DESIGNATOR | QTY | DESCRIPTION | MFG PART # |
+| - | - | - | - |
+| C1 | 1 | 4.7 µF ceramic cap, 0805 size, 10V, X7R | TDK CGA4J3X7R1A475K125AB |
+| C2 | 1 | 22µF ceramic cap, 1210 size, 10V, X7R | Murata GRM32ER71A476ME15L |
+| C3 | 1 | 1µF ceramic cap, 0402 size, 10V, X7S | Murata GCM155C71A105KE38D |
+| C4 | 1 | 220µF electrolytic capacitor, 6.3mm dia, 6.3V | Panasonic EEE-FP0J221AP |
+| C5, C6 | 2 | 0.1µF ceramic cap, 0402 size, 16V, X7R | TDK CGA2B1X7R1C104K050BC |
+| L1 | 1 | 1.0µH inductor TDK TFM-series | TDK TFM252012ALMA1R0 |
+| R1 | 1 | 47kohm, 5%, 0603 size | Any |
+| R2, R3, R4 | 3 | 10kohm, 5%, 0603 size | Any |
+| R5 | 1 | 10ohm, 1%, 0201 size | Panasonic ERJ-1GEF10R0C |
+| EN, INJ, OUT, , SSEN, SYNC | 6 | Test point, 0.63" |  |
+| GND (x4), OUT, VSUP | 6 | Test loop, wire, 18AWG solid |  |
+| EN, SSEN, SYNC | 3 | Pin header, 3 position, 0.100" pitch (comes in 40- pin strips, cut to fit) |  |
+| EN, SSEN, SYNC | 3 | Shunt, 2-position, 0.100" pitch |  |
+| U1 | 1 | MAX20472 | Maxim MAX20472ATCA/V+ |
+| - | 1 | PCB: MAX20471/MAX20472/MAX20472B EV Kit | Maxim MAX20472EVKIT# |
 
 │
 
@@ -132,11 +132,11 @@ MAX20472 EV Kit PCB Layout-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                            | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------------|-----------------|
-|                 0 | 4/18            | Initial release                                                        | -               |
-|                 1 | 11/20           | Added MAX20472B, 2.0MHz operating frequency; updated schematic and BOM | 1-4             |
-|                 2 | 12/20           | Added MAX20472B to Evaluates header                                    | All             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/18 | Initial release | - |
+| 1 | 11/20 | Added MAX20472B, 2.0MHz operating frequency; updated schematic and BOM | 1-4 |
+| 2 | 12/20 | Added MAX20472B to Evaluates header | All |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html .
 

@@ -38,17 +38,17 @@ Evaluates: MAX77789
 
 ## MAX77789 EV Kit Files
 
-| SOFTWARE                  | DESCRIPTION                        |
-|---------------------------|------------------------------------|
+| SOFTWARE | DESCRIPTION |
+| - | - |
 | MAX77789GUISetupX.X.X.exe | Installs the EV kit software on PC |
 
 ## MAX77789 EV Kit Component List
 
-| HARDWARE                     |   QTY | DESCRIPTION                                |
-|------------------------------|-------|--------------------------------------------|
-| MAX77789 EV kit              |     1 | MAX77789 evaluation kit                    |
-| USB high-speed A-to- B cable |     1 | USB Micro-B cable                          |
-| MAXUSB interface board       |     1 | Interface for the MAX77789 EV kit software |
+| HARDWARE | QTY | DESCRIPTION |
+| - | - | - |
+| MAX77789 EV kit | 1 | MAX77789 evaluation kit |
+| USB high-speed A-to- B cable | 1 | USB Micro-B cable |
+| MAXUSB interface board | 1 | Interface for the MAX77789 EV kit software |
 
 ## Quick Start
 
@@ -95,56 +95,56 @@ Figure 2. MAX77789 EV Kit Board Connections
 
 ## Table 1. Jumper Connection Guide
 
-| JUMPER NUMBER   | DEFAULT POSITION Short 3-4   | FUNCTION                                                    |
-|-----------------|------------------------------|-------------------------------------------------------------|
-| J3              |                              | Short 1-2: Connect THM pin to a variable resistor           |
-| J3              |                              | Short 3-4: Connect THM pin to a thermistor                  |
-| J3              |                              | Short 5-6: Connect THM pin to a fixed value resistor 10K    |
-| J3              |                              | Short 7-8: Connect THM pin to GND                           |
-| J4, J5          | Short 1-2                    | Short 1-2: Connect SDA, SCL pins to MAXUSB interface module |
-| J4, J5          | Short 1-2                    | Short 3-4: Connect SDA, SCL pins to VCC18                   |
-| J4, J5          | Short 1-2                    | Short 5-6: Connect SDA, SCL pins to GND                     |
-| J6              | Short 3-4                    | Short 1-2: Connect INTB pin to MAXUSB interface module      |
-| J6              | Short 3-4                    | Short 3-4: Connect INTB pin to VCC18                        |
-| J6              | Short 3-4                    | Short 5-6: Connect INTB pin to GND                          |
-| J7              | Short 1-2                    | Short 1-2: Connect on-board LDO input to BATT               |
-| J8              | Open                         | Short 1-2: Connect CC1 to 10K pull-up resistor              |
-| J8              | Open                         | Short 3-4: Connect CC1 to 22K pull-up resistor              |
-| J8              | Open                         | Short 5-6: Connect CC1 to 56K pull-up resistor              |
-| J9              | Open                         | Short 1-2: Connect CC2 to 10K pull-up resistor              |
-| J9              | Open                         | Short 3-4: Connect CC2 to 22K pull-up resistor              |
-| J9              | Open                         | Short 5-6: Connect CC2 to 56K pull-up resistor              |
-| J11             | Open                         | Short 1-2: Connect EXTSM pin to SYS                         |
-| J11             | Open                         | Short 3-4: Connect EXTSM pushbutton to BATT                 |
-| J12             | Open                         | Short 1-2: Connect STBY pin to VCC18 (for USB suspend mode) |
-| J13             | Open                         | Short 1-2: Connect CC2 pin to 5.1K pull-down resistor       |
-| J14             | Open                         | Short 1-2: Connect 5.1K pull-down resistors to GND          |
-| J15             | Open                         | Short 1-2: Connect CC1 pin to 5.1K pull-down resistor       |
-| J17             | Short 1-2                    | Short 1-2: Connect VCC18 to on-board LDO output             |
-| J17             | Short 1-2                    | Short 2-3: Connect VCC18 to MAXUSB interface module         |
-| J18             | Short 1-2                    | Short 1-2: Connect STAT2 pin to LED and pull-up resistor    |
-| J19             | Short 1-2                    | Short 1-2: Connect STAT1 pin to LED and pull-up resistor    |
-| J20             | Short 1-2                    | Short 1-2: Connect INOKB pin to LED and pull-up resistor    |
-| J21             | Short 2-3                    | Short 1-2: Connect OVLOA pin to resistor divider            |
-| J21             | Short 2-3                    | Short 2-3: Connect OVLOA pin to GND                         |
-| J22             | Short 2-3                    | Short 1-2: Connect OVLOB pin to pull-up resistor            |
-| J22             | Short 2-3                    | Short 2-3: Connect OVLOB pin to GND                         |
-| J23             | Short 2-3                    | Short 1-2: Connect OTG_ENA pin to pull-up resistor          |
-| J23             | Short 2-3                    | Short 2-3: Connect OTG_ENA pin to GND                       |
+| JUMPER NUMBER | DEFAULT POSITION Short 3-4 | FUNCTION |
+| - | - | - |
+| J3 |  | Short 1-2: Connect THM pin to a variable resistor |
+| J3 |  | Short 3-4: Connect THM pin to a thermistor |
+| J3 |  | Short 5-6: Connect THM pin to a fixed value resistor 10K |
+| J3 |  | Short 7-8: Connect THM pin to GND |
+| J4, J5 | Short 1-2 | Short 1-2: Connect SDA, SCL pins to MAXUSB interface module |
+| J4, J5 | Short 1-2 | Short 3-4: Connect SDA, SCL pins to VCC18 |
+| J4, J5 | Short 1-2 | Short 5-6: Connect SDA, SCL pins to GND |
+| J6 | Short 3-4 | Short 1-2: Connect INTB pin to MAXUSB interface module |
+| J6 | Short 3-4 | Short 3-4: Connect INTB pin to VCC18 |
+| J6 | Short 3-4 | Short 5-6: Connect INTB pin to GND |
+| J7 | Short 1-2 | Short 1-2: Connect on-board LDO input to BATT |
+| J8 | Open | Short 1-2: Connect CC1 to 10K pull-up resistor |
+| J8 | Open | Short 3-4: Connect CC1 to 22K pull-up resistor |
+| J8 | Open | Short 5-6: Connect CC1 to 56K pull-up resistor |
+| J9 | Open | Short 1-2: Connect CC2 to 10K pull-up resistor |
+| J9 | Open | Short 3-4: Connect CC2 to 22K pull-up resistor |
+| J9 | Open | Short 5-6: Connect CC2 to 56K pull-up resistor |
+| J11 | Open | Short 1-2: Connect EXTSM pin to SYS |
+| J11 | Open | Short 3-4: Connect EXTSM pushbutton to BATT |
+| J12 | Open | Short 1-2: Connect STBY pin to VCC18 (for USB suspend mode) |
+| J13 | Open | Short 1-2: Connect CC2 pin to 5.1K pull-down resistor |
+| J14 | Open | Short 1-2: Connect 5.1K pull-down resistors to GND |
+| J15 | Open | Short 1-2: Connect CC1 pin to 5.1K pull-down resistor |
+| J17 | Short 1-2 | Short 1-2: Connect VCC18 to on-board LDO output |
+| J17 | Short 1-2 | Short 2-3: Connect VCC18 to MAXUSB interface module |
+| J18 | Short 1-2 | Short 1-2: Connect STAT2 pin to LED and pull-up resistor |
+| J19 | Short 1-2 | Short 1-2: Connect STAT1 pin to LED and pull-up resistor |
+| J20 | Short 1-2 | Short 1-2: Connect INOKB pin to LED and pull-up resistor |
+| J21 | Short 2-3 | Short 1-2: Connect OVLOA pin to resistor divider |
+| J21 | Short 2-3 | Short 2-3: Connect OVLOA pin to GND |
+| J22 | Short 2-3 | Short 1-2: Connect OVLOB pin to pull-up resistor |
+| J22 | Short 2-3 | Short 2-3: Connect OVLOB pin to GND |
+| J23 | Short 2-3 | Short 1-2: Connect OTG_ENA pin to pull-up resistor |
+| J23 | Short 2-3 | Short 2-3: Connect OTG_ENA pin to GND |
 
 ## Evaluates: MAX77789
 
-| JUMPER NUMBER   | DEFAULT POSITION   | FUNCTION                                           |
-|-----------------|--------------------|----------------------------------------------------|
-| J24             | Short 2-3          | Short 1-2: Connect OTG_ENB pin to pull-up resistor |
-| J24             | Short 2-3          | Short 2-3: Connect OTG_ENB pin to GND              |
-| J25             | Short 2-3          | Short 1-2: Connect PCON pin to pull-up resistor    |
-| J25             | Short 2-3          | Short 2-3: Connect PCON pin to GND                 |
-| J26             | Short 2-3          | Short 1-2: Connect OVP_ENB pin to pull-up resistor |
-| J26             | Short 2-3          | Short 2-3: Connect OVP_ENB pin to GND              |
-| J27             | Short 5-6          | Short 1-2: Connect VCCEN pin to pull-up resistor   |
-| J27             | Short 5-6          | Short 3-4: Connect VCCEN pin to STAT2              |
-| J27             | Short 5-6          | Short 5-6: Connect VCCEN pin to GND                |
+| JUMPER NUMBER | DEFAULT POSITION | FUNCTION |
+| - | - | - |
+| J24 | Short 2-3 | Short 1-2: Connect OTG_ENB pin to pull-up resistor |
+| J24 | Short 2-3 | Short 2-3: Connect OTG_ENB pin to GND |
+| J25 | Short 2-3 | Short 1-2: Connect PCON pin to pull-up resistor |
+| J25 | Short 2-3 | Short 2-3: Connect PCON pin to GND |
+| J26 | Short 2-3 | Short 1-2: Connect OVP_ENB pin to pull-up resistor |
+| J26 | Short 2-3 | Short 2-3: Connect OVP_ENB pin to GND |
+| J27 | Short 5-6 | Short 1-2: Connect VCCEN pin to pull-up resistor |
+| J27 | Short 5-6 | Short 3-4: Connect VCCEN pin to STAT2 |
+| J27 | Short 5-6 | Short 5-6: Connect VCCEN pin to GND |
 
 ## Detailed Description of Software
 
@@ -318,23 +318,23 @@ Evaluates: MAX77789
 
 ## Table 2. STAT1 Output with Charging Status
 
-| CHARGING STATUS                 | STAT1                                                  | LOGIC STATE                                             | CHARGE STATUS LED                 |
-|---------------------------------|--------------------------------------------------------|---------------------------------------------------------|-----------------------------------|
-| No Input                        | High Impedance                                         | High                                                    | Off                               |
+| CHARGING STATUS | STAT1 | LOGIC STATE | CHARGE STATUS LED |
+| - | - | - | - |
+| No Input | High Impedance | High | Off |
 | Trickle, Precharge, Fast Charge | Repeat Low and High Impedance with 1Hz, 50% duty cycle | After an external diode and a capacitor rectifier, High | Blinking with 1Hz, 50% duty cycle |
-| Top-Off and Done                | Low                                                    | Low                                                     | Solid On                          |
-| Faults                          | High Impedance                                         | High                                                    | Off                               |
+| Top-Off and Done | Low | Low | Solid On |
+| Faults | High Impedance | High | Off |
 
 3.  INOKB is an open-drain and active-low output that indicates the input status. If a valid input source is inserted and the buck converter starts switching, INOKB pulls low. When the reverse boost is enabled, INOKB pulls low to indicate the 5V output from CHGIN.
 4.  STAT2 is an open-drain and active low output. There is an option to display either the Fault indication or the Charger Type detection done indication by setting the register STAT2 PIN Usage in the Configuration 13-15 tab. See Table 3 for details. The STAT2 pin also has options to be controlled by either a state machine or an external MCU. Options can be selected by the setting of the register STAT2 PIN Control in the Configuration 13-15 tab.
 
 ## Table 3. STAT2 Output with Fault Indication or Charger Type Detection
 
-| USAGE            | INPUT                                              | INITIAL STATE   | AFTER STATE   | STATUS LED (AFTER STATE)   |
-|------------------|----------------------------------------------------|-----------------|---------------|----------------------------|
-| Fault Indication | Charger Timer Fault Thermal Shutdown SYS OVLO/UVLO | High            | Low           | Solid On                   |
-| Charger Type     | DCP                                                | Low             | Low           | Solid On                   |
-| Detection Done   | SDP/CDP                                            | Low             | High          | Off                        |
+| USAGE | INPUT | INITIAL STATE | AFTER STATE | STATUS LED (AFTER STATE) |
+| - | - | - | - | - |
+| Fault Indication | Charger Timer Fault Thermal Shutdown SYS OVLO/UVLO | High | Low | Solid On |
+| Charger Type | DCP | Low | Low | Solid On |
+| Detection Done | SDP/CDP | Low | High | Off |
 
 ## EXTSM Pin
 
@@ -344,11 +344,11 @@ Note: In the Configuration 4-7 tab, Factory Ship Mode (FSHIP\_MODE) in the Charg
 
 ## Table 4. EXTSM Pin Function
 
-| PIN   | INITIAL STATE                                                          | FUNCTIONS                                                                                                                                                                        |
-|-------|------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| EXTSM | Factory ship mode (FSHIP_MODE = 1)                                     | Pull EXTSM pin high by pressing the pushbutton SW1 for 10ms forces the MAX77789 to exit from Ship Mode.                                                                          |
+| PIN | INITIAL STATE | FUNCTIONS |
+| - | - | - |
+| EXTSM | Factory ship mode (FSHIP_MODE = 1) | Pull EXTSM pin high by pressing the pushbutton SW1 for 10ms forces the MAX77789 to exit from Ship Mode. |
 | EXTSM | Non-factory ship mode (FSHIP_MODE = 0), QBAT_RST = 0 and CHGIN invalid | Pull EXTSM pin high by pressing the pushbutton SW1 for 10s forces MAX77789 enter the System Reset mode . After releasing EXTSM pin, Q BAT is turning ON to provide power to SYS. |
-| EXTSM | Battery charging and FSHIP_MODE = 0, QBAT_RST = 0 and CHGIN is valid   | Pull EXTSM pin high by connecting J11 (short 3 - 4). This makes the MAX77789 stop charging the battery and Q BAT is off.                                                         |
+| EXTSM | Battery charging and FSHIP_MODE = 0, QBAT_RST = 0 and CHGIN is valid | Pull EXTSM pin high by connecting J11 (short 3 - 4). This makes the MAX77789 stop charging the battery and Q BAT is off. |
 
 Evaluates: MAX77789
 
@@ -364,8 +364,8 @@ Evaluates: MAX77789
 
 ## Ordering Information
 
-| PART NUMBER    | IC           | TYPE   |
-|----------------|--------------|--------|
+| PART NUMBER | IC | TYPE |
+| - | - | - |
 | MAX77789EVKIT# | MAX77789EWX+ | EV Kit |
 
 #Denotes RoHS-compliance.
@@ -376,28 +376,28 @@ Evaluates: MAX77789
 
 ## MAX77789 EV Kit Bill of Materials
 
-| QTY                                                                  | REF DES                                                              | MFG PART#                                                            | MANUFACTURER                                                         | VALUE                                                                |
-|----------------------------------------------------------------------|----------------------------------------------------------------------|----------------------------------------------------------------------|----------------------------------------------------------------------|----------------------------------------------------------------------|
+| QTY | REF DES | MFG PART# | MANUFACTURER | VALUE |
+| - | - | - | - | - |
 | MINIMAL BILL OF MATERIALS FOR MAX77789 AUTONOMOUS CHARGER WITH JEITA | MINIMAL BILL OF MATERIALS FOR MAX77789 AUTONOMOUS CHARGER WITH JEITA | MINIMAL BILL OF MATERIALS FOR MAX77789 AUTONOMOUS CHARGER WITH JEITA | MINIMAL BILL OF MATERIALS FOR MAX77789 AUTONOMOUS CHARGER WITH JEITA | MINIMAL BILL OF MATERIALS FOR MAX77789 AUTONOMOUS CHARGER WITH JEITA |
-| 2                                                                    | C1, C8                                                               | C1005X5R1A225K050BC                                                  | TDK                                                                  | 2.2µF; 10%; 10V; X5R; SMT (0402); CERAMIC                            |
-| 1                                                                    | C2                                                                   | EMK105ABJ225MV; GRM155R61C225ME11                                    | TAIYO YUDEN; KEMET                                                   | 2.2µF; 20%; 16V; X5R; SMT (0402); CERAMIC                            |
-| 1                                                                    | C3                                                                   | C1608JB1C106M080AB                                                   | TDK                                                                  | 10µF; 20%; 16V; JB; SMT (0603); CERAMIC                              |
-| 1                                                                    | C4                                                                   | GRM155R61C104KA88                                                    | MURATA                                                               | 0.1µF; 10%; 16V; X5R; SMT (0402); CERAMIC                            |
-| 3                                                                    | C5, C7, C9                                                           | C1608X5R1A106K080AC                                                  | TDK                                                                  | 10µF; 10%; 10V; X5R; SMT (0603); CERAMIC                             |
-| 1                                                                    | C6                                                                   | ANY                                                                  | ANY                                                                  | 22µF; 16V; 10%; X5R; SMT (0805); CERAMIC                             |
-| 1                                                                    | L1                                                                   | HTEH25201T-R47MSR-63                                                 | CYNTEC                                                               | 0.47µH; ±20%; 5.6A                                                   |
-| 1                                                                    | RT1                                                                  | NCP15XH103F03                                                        | MURATA                                                               | 10KΩ; ±1%; SMT (0402); THERMISTOR; THICK FILM                        |
-| 1                                                                    | R3                                                                   | RC0402FR-0710KL                                                      | YAGEO PHICOMP                                                        | 10KΩ; 1%; SMT (0402); ±100PPM/°C; 0.063W                             |
-| 1                                                                    | U1                                                                   | MAX77789                                                             | ANALOG DEVICES                                                       | MAX77789EWX+                                                         |
-| OTHER COMPONENTS FOR EVALUATION KIT                                  | OTHER COMPONENTS FOR EVALUATION KIT                                  | OTHER COMPONENTS FOR EVALUATION KIT                                  | OTHER COMPONENTS FOR EVALUATION KIT                                  | OTHER COMPONENTS FOR EVALUATION KIT                                  |
-| 0                                                                    | C10                                                                  | N/A                                                                  | N/A                                                                  | NOT INSTALLED                                                        |
-| 2                                                                    | C11, C12                                                             | C0402X5R100-105KNE; GRM155R61A105KE15                                | VENKEL LTD; MURATA                                                   | 1µF;10V;10%; X5R; SMT (0402); CERAMIC                                |
-| 1                                                                    | C13                                                                  | GRM155R71E104ME14                                                    | MURATA                                                               | 0.1µF; 25V; 20%; X7R; SMT (0402); CERAMIC                            |
-| 3                                                                    | R1, R3, R20, R21                                                     | RC0402FR-0710KL                                                      | YAGEO PHICOMP                                                        | 10KΩ; 1%; SMT (0402); ±100PPM/°C; 0.063W                             |
-| 1                                                                    | R2                                                                   | 3296Y-1-503LF                                                        | BOURNS                                                               | 50KΩ; 10%; THROUGH -HOLE- RADIAL LEAD; 0.5W                          |
-| 2                                                                    | R4, R7                                                               | CRCW04022K20JN                                                       | VISHAY DALE                                                          | 2.2KΩ; ±5%; SMT (0402); ±200PPM/K; 0.063W                            |
-| 3                                                                    | R5, R6, R29                                                          | CR0402-16W-1651FT                                                    | VENKEL LTD.                                                          | 1.65KΩ; ±1%; SMT (0402); ±100PPM/°C; 0.063W                          |
-| 6                                                                    | R8, R11, R12, R14, R15, R28                                          | ERJ-2RKF1003                                                         | PANASONIC                                                            | 100KΩ; ±1%; SMT (0402); ±100PPM/°C; 0.1W                             |
+| 2 | C1, C8 | C1005X5R1A225K050BC | TDK | 2.2µF; 10%; 10V; X5R; SMT (0402); CERAMIC |
+| 1 | C2 | EMK105ABJ225MV; GRM155R61C225ME11 | TAIYO YUDEN; KEMET | 2.2µF; 20%; 16V; X5R; SMT (0402); CERAMIC |
+| 1 | C3 | C1608JB1C106M080AB | TDK | 10µF; 20%; 16V; JB; SMT (0603); CERAMIC |
+| 1 | C4 | GRM155R61C104KA88 | MURATA | 0.1µF; 10%; 16V; X5R; SMT (0402); CERAMIC |
+| 3 | C5, C7, C9 | C1608X5R1A106K080AC | TDK | 10µF; 10%; 10V; X5R; SMT (0603); CERAMIC |
+| 1 | C6 | ANY | ANY | 22µF; 16V; 10%; X5R; SMT (0805); CERAMIC |
+| 1 | L1 | HTEH25201T-R47MSR-63 | CYNTEC | 0.47µH; ±20%; 5.6A |
+| 1 | RT1 | NCP15XH103F03 | MURATA | 10KΩ; ±1%; SMT (0402); THERMISTOR; THICK FILM |
+| 1 | R3 | RC0402FR-0710KL | YAGEO PHICOMP | 10KΩ; 1%; SMT (0402); ±100PPM/°C; 0.063W |
+| 1 | U1 | MAX77789 | ANALOG DEVICES | MAX77789EWX+ |
+| OTHER COMPONENTS FOR EVALUATION KIT | OTHER COMPONENTS FOR EVALUATION KIT | OTHER COMPONENTS FOR EVALUATION KIT | OTHER COMPONENTS FOR EVALUATION KIT | OTHER COMPONENTS FOR EVALUATION KIT |
+| 0 | C10 | N/A | N/A | NOT INSTALLED |
+| 2 | C11, C12 | C0402X5R100-105KNE; GRM155R61A105KE15 | VENKEL LTD; MURATA | 1µF;10V;10%; X5R; SMT (0402); CERAMIC |
+| 1 | C13 | GRM155R71E104ME14 | MURATA | 0.1µF; 25V; 20%; X7R; SMT (0402); CERAMIC |
+| 3 | R1, R3, R20, R21 | RC0402FR-0710KL | YAGEO PHICOMP | 10KΩ; 1%; SMT (0402); ±100PPM/°C; 0.063W |
+| 1 | R2 | 3296Y-1-503LF | BOURNS | 50KΩ; 10%; THROUGH -HOLE- RADIAL LEAD; 0.5W |
+| 2 | R4, R7 | CRCW04022K20JN | VISHAY DALE | 2.2KΩ; ±5%; SMT (0402); ±200PPM/K; 0.063W |
+| 3 | R5, R6, R29 | CR0402-16W-1651FT | VENKEL LTD. | 1.65KΩ; ±1%; SMT (0402); ±100PPM/°C; 0.063W |
+| 6 | R8, R11, R12, R14, R15, R28 | ERJ-2RKF1003 | PANASONIC | 100KΩ; ±1%; SMT (0402); ±100PPM/°C; 0.1W |
 
 www.analog.com
 
@@ -409,43 +409,43 @@ Evaluates: MAX77789
 
 ## Evaluates: MAX77789
 
-|   QTY | REF DES                               | MFG PART#                         | MANUFACTURER               | VALUE                                                 |
-|-------|---------------------------------------|-----------------------------------|----------------------------|-------------------------------------------------------|
-|     3 | R9, R22, R27                          | RC0402JR-070RL; CR0402-16W-000RJT | YAGEO PHYCOMP; VENKEL LTD. | 0Ω; ±5%; SMT (0402); JUMPER; 0.063W                   |
-|     2 | R23, R24                              | ERJ-2RKF2202                      | PANASONIC                  | 22KΩ; ±1%; SMT (0402); ±100PPM/°C; 0.1W               |
-|     2 | R25, R26                              | ERJ-2GEJ563                       | PANASONIC                  | 56KΩ; ±5%; SMT (0402); ±200PPM/°C; 0.1W               |
-|     1 | R28                                   | ERJ-S02F2401                      | PANASONIC                  | RES; SMT (0402); 2.4K; 1%; +/- 200PPM/DEGK; 0.1000W   |
-|     2 | R33, R34                              | CRCW04025K10FK                    | VISHAY DALE                | 5.1KΩ; ±1%; SMT (0402); ±100PPM/°C; 0.063W            |
-|     0 | R10, R13, R16, R17                    | N/A                               | N/A                        | 0603; NOT INSTALLED                                   |
-|     0 | R18, R19                              | N/A                               | N/A                        | 0805; NOT INSTALLED                                   |
-|     1 | L2                                    | DFE322520F-1R0M                   | MURATA                     | 1µH; ±20%; 6.3A                                       |
-|     1 | J1                                    | 12401832E402A                     | AMPHENOL                   | FEMALE; USB TYPE C CONNECTOR; 24 PINS                 |
-|     1 | J2                                    | 10118193-0001LF                   | FCI CONNECT                | FEMALE; MICRO USB B TYPE RECEPTACLE; 5 PINS           |
-|     1 | J3                                    | PEC04DAAN                         | SULLINS ELECTRONICS CORP.  | CONNECTOR; MALE; THROUGH HOLE; STRAIGHT; 8 PINS       |
-|     8 | J4, J5, J8, J9, J27                   | PEC03DAAN                         | SULLINS ELECTRONICS CORP.  | CONNECTOR; MALE; THROUGH HOLE; STRAIGHT; 6 PINS       |
-|     2 | J6, J11                               | PEC02DAAN                         | SULLINS ELECTRONICS CORP.  | CONNECTOR; MALE; THROUGH HOLE; STRAIGHT; 4 PINS       |
-|     7 | J7, J12-J15, J18-J20                  | PBC02SAAN                         | SULLINS ELECTRONICS CORP.  | CONNECTOR; MALE; THROUGH HOLE; STRAIGHT; 2 PINS       |
-|     1 | J10                                   | PPPC092LJBN-RC                    | SULLINS ELECTRONICS CORP.  | CONNECTOR; FEMALE; THROUGH HOLE; RIGHT ANGLE; 18 PINS |
-|     8 | J17, J21-J26                          | TSW-103-07-T-S                    | SAMTEC                     | CONNECTOR; THROUGH HOLE; STRAIGHT; 3 PINS             |
-|    11 | BATT, BYP, CHGIN, GND1-GND6, SYS, VIN | 9020 BUSS                         | WEICO WIRE                 | ANALOG PAD; WIRE; SOLID; 20AWG                        |
+| QTY | REF DES | MFG PART# | MANUFACTURER | VALUE |
+| - | - | - | - | - |
+| 3 | R9, R22, R27 | RC0402JR-070RL; CR0402-16W-000RJT | YAGEO PHYCOMP; VENKEL LTD. | 0Ω; ±5%; SMT (0402); JUMPER; 0.063W |
+| 2 | R23, R24 | ERJ-2RKF2202 | PANASONIC | 22KΩ; ±1%; SMT (0402); ±100PPM/°C; 0.1W |
+| 2 | R25, R26 | ERJ-2GEJ563 | PANASONIC | 56KΩ; ±5%; SMT (0402); ±200PPM/°C; 0.1W |
+| 1 | R28 | ERJ-S02F2401 | PANASONIC | RES; SMT (0402); 2.4K; 1%; +/- 200PPM/DEGK; 0.1000W |
+| 2 | R33, R34 | CRCW04025K10FK | VISHAY DALE | 5.1KΩ; ±1%; SMT (0402); ±100PPM/°C; 0.063W |
+| 0 | R10, R13, R16, R17 | N/A | N/A | 0603; NOT INSTALLED |
+| 0 | R18, R19 | N/A | N/A | 0805; NOT INSTALLED |
+| 1 | L2 | DFE322520F-1R0M | MURATA | 1µH; ±20%; 6.3A |
+| 1 | J1 | 12401832E402A | AMPHENOL | FEMALE; USB TYPE C CONNECTOR; 24 PINS |
+| 1 | J2 | 10118193-0001LF | FCI CONNECT | FEMALE; MICRO USB B TYPE RECEPTACLE; 5 PINS |
+| 1 | J3 | PEC04DAAN | SULLINS ELECTRONICS CORP. | CONNECTOR; MALE; THROUGH HOLE; STRAIGHT; 8 PINS |
+| 8 | J4, J5, J8, J9, J27 | PEC03DAAN | SULLINS ELECTRONICS CORP. | CONNECTOR; MALE; THROUGH HOLE; STRAIGHT; 6 PINS |
+| 2 | J6, J11 | PEC02DAAN | SULLINS ELECTRONICS CORP. | CONNECTOR; MALE; THROUGH HOLE; STRAIGHT; 4 PINS |
+| 7 | J7, J12-J15, J18-J20 | PBC02SAAN | SULLINS ELECTRONICS CORP. | CONNECTOR; MALE; THROUGH HOLE; STRAIGHT; 2 PINS |
+| 1 | J10 | PPPC092LJBN-RC | SULLINS ELECTRONICS CORP. | CONNECTOR; FEMALE; THROUGH HOLE; RIGHT ANGLE; 18 PINS |
+| 8 | J17, J21-J26 | TSW-103-07-T-S | SAMTEC | CONNECTOR; THROUGH HOLE; STRAIGHT; 3 PINS |
+| 11 | BATT, BYP, CHGIN, GND1-GND6, SYS, VIN | 9020 BUSS | WEICO WIRE | ANALOG PAD; WIRE; SOLID; 20AWG |
 
 ## MAX77789 Evaluation Kit
 
 ## Evaluates: MAX77789
 
-|   QTY | REF DES                                                                                                                                                    | MFG PART#     | MANUFACTURER              | VALUE                                                      |
-|-------|------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|---------------------------|------------------------------------------------------------|
-|    25 | BATTS, BYPS, CC1, CC2, CHGINS, DN, DP, EXT1, EXT2, GNDS, INAOK, INBOK, LX, OTGENA, OTGENB, OVLOA, OVLOB, OVPENB, PCON, PVL, SYSS, THM, USB_DN, USB_DP, VDD | 5000          | KEYSTONE                  | TEST POINT; RED                                            |
-|     6 | INOKB, INTB, SCL, SDA, STAT1, STAT2                                                                                                                        | 5002          | KEYSTONE                  | TEST POINT; WHITE                                          |
-|     3 | DS1, DS2, DS5                                                                                                                                              | SML-311UT     | ROHM                      | LED; SMT (0603); RED; VF = 1.8V; IF =0.02A; -30°C to +85°C |
-|     4 | MH1-MH4                                                                                                                                                    | 9032          | KEYSTONE                  | ROUND-THRU HOLE SPACER; NYLON                              |
-|     1 | MISC1                                                                                                                                                      | AK67421-1-R   | ASSMANN                   | USB2.0 MICRO CONNECTION CABLE                              |
-|    17 | EV_KIT_BOX1, EV_KIT_BOX2                                                                                                                                   | NPC02SXON-RC  | SULLINS ELECTRONICS CORP. | JUMPER; MINI SHUNT; 0.100IN CC; 2 PINS                     |
-|     1 | PCB                                                                                                                                                        | MAX77789      | ANALOG DEVICES            | MAX77789EVKIT#                                             |
-|     1 | U2                                                                                                                                                         | MAX8891EXK18+ | ANALOG DEVICES            | LOW DROP-OUT LINEAR REGULATOR                              |
-|     1 | U3                                                                                                                                                         | MAX20336ENT+  | ANALOG DEVICES            | DPST ANALOG SWITCH                                         |
-|     1 | U4                                                                                                                                                         | MAX14727EWV+  | ANALOG DEVICES            | BIRECTIONAL OVERVOLTAGE PROTECTOR                          |
-|     1 | SW1                                                                                                                                                        | EVQ-Q2K03W    | PANASONIC                 | SWITCH; SPST; 15V; 0.02A; LIGHT TOUCH SWITCH               |
+| QTY | REF DES | MFG PART# | MANUFACTURER | VALUE |
+| - | - | - | - | - |
+| 25 | BATTS, BYPS, CC1, CC2, CHGINS, DN, DP, EXT1, EXT2, GNDS, INAOK, INBOK, LX, OTGENA, OTGENB, OVLOA, OVLOB, OVPENB, PCON, PVL, SYSS, THM, USB_DN, USB_DP, VDD | 5000 | KEYSTONE | TEST POINT; RED |
+| 6 | INOKB, INTB, SCL, SDA, STAT1, STAT2 | 5002 | KEYSTONE | TEST POINT; WHITE |
+| 3 | DS1, DS2, DS5 | SML-311UT | ROHM | LED; SMT (0603); RED; VF = 1.8V; IF =0.02A; -30°C to +85°C |
+| 4 | MH1-MH4 | 9032 | KEYSTONE | ROUND-THRU HOLE SPACER; NYLON |
+| 1 | MISC1 | AK67421-1-R | ASSMANN | USB2.0 MICRO CONNECTION CABLE |
+| 17 | EV_KIT_BOX1, EV_KIT_BOX2 | NPC02SXON-RC | SULLINS ELECTRONICS CORP. | JUMPER; MINI SHUNT; 0.100IN CC; 2 PINS |
+| 1 | PCB | MAX77789 | ANALOG DEVICES | MAX77789EVKIT# |
+| 1 | U2 | MAX8891EXK18+ | ANALOG DEVICES | LOW DROP-OUT LINEAR REGULATOR |
+| 1 | U3 | MAX20336ENT+ | ANALOG DEVICES | DPST ANALOG SWITCH |
+| 1 | U4 | MAX14727EWV+ | ANALOG DEVICES | BIRECTIONAL OVERVOLTAGE PROTECTOR |
+| 1 | SW1 | EVQ-Q2K03W | PANASONIC | SWITCH; SPST; 15V; 0.02A; LIGHT TOUCH SWITCH |
 
 ## MAX77789 Evaluation Kit
 
@@ -509,11 +509,11 @@ Evaluates: MAX77789
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                               | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------|-----------------|
-|                 0 | 4/23            | Initial release                           | -               |
-|                 1 | 3/25            | Updated Table 1                           | 3               |
-|                 2 | 6/25            | Updated MAX77789 EV Kit Schematic section | 22 - 25         |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/23 | Initial release | - |
+| 1 | 3/25 | Updated Table 1 | 3 |
+| 2 | 6/25 | Updated MAX77789 EV Kit Schematic section | 22 - 25 |
 
 <!-- image -->
 

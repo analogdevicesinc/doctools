@@ -71,20 +71,20 @@ Interface Schematics..........................................6
 
 10/2024-Revision 0: Initial Version
 
-| Typical Performance Characteristics.....................7                                                                                        |    |
-|--------------------------------------------------------------------------------------------------------------------------------------------------|----|
-| Theory of Operation.............................................14                                                                               |    |
-| Applications Information......................................                                                                                   | 15 |
-| Recommended Bias Sequence...........................16                                                                                           |    |
-| Power-Up Sequence........................................16                                                                                      |    |
-| Power-Down Sequence....................................16                                                                                        |    |
-| Assembly Diagram..............................................                                                                                   | 17 |
+| Typical Performance Characteristics.....................7 |  |
+| - | - |
+| Theory of Operation.............................................14 |  |
+| Applications Information...................................... | 15 |
+| Recommended Bias Sequence...........................16 |  |
+| Power-Up Sequence........................................16 |  |
+| Power-Down Sequence....................................16 |  |
+| Assembly Diagram.............................................. | 17 |
 | Mounting and Bonding Techniques for Millimeterwave, GaAs, Monolithic Microwave ICs (MMICs)...................................................... | 18 |
-| Handling Precaution.........................................18                                                                                   |    |
-| Mounting...........................................................18                                                                            |    |
-| Wire Bonding....................................................18                                                                               |    |
-| Outline Dimensions.............................................                                                                                  | 19 |
-| Ordering Guide.................................................19                                                                                |    |
+| Handling Precaution.........................................18 |  |
+| Mounting...........................................................18 |  |
+| Wire Bonding....................................................18 |  |
+| Outline Dimensions............................................. | 19 |
+| Ordering Guide.................................................19 |  |
 
 ## SPECIFICATIONS
 
@@ -94,21 +94,21 @@ VDD  = 5 V, I DQ = 110 mA, bias resistance (R BIAS ) = 300 Ω, and T CASE = 25�
 
 Table 1. 1 GHz to 2 GHz Frequency Range Specifications
 
-| Parameter                                  | Min   | Typ   | Max   | Unit     | Test Conditions/Comments                                    |
-|--------------------------------------------|-------|-------|-------|----------|-------------------------------------------------------------|
-| FREQUENCY RANGE                            | 1     |       | 2     | GHz      |                                                             |
-| GAIN (S21) Gain Variation over Temperature | 12    | 14.5  |       | dB dB/°C |                                                             |
-|                                            |       | 0.01  |       |          |                                                             |
-| NOISE FIGURE                               |       | 4.1   |       | dB       |                                                             |
-| RETURN LOSS                                |       |       |       |          |                                                             |
-| Input (S11)                                |       | 9.6   |       | dB       |                                                             |
-| Output (S22)                               |       | 14    |       | dB       |                                                             |
-| OUTPUT                                     |       |       |       |          |                                                             |
-| OP1dB                                      |       | 15.9  |       | dBm      |                                                             |
-| Saturated Power (P SAT )                   |       | 18.5  |       | dBm      |                                                             |
-| OIP3                                       |       | 28    |       | dBm      | Measurement taken at output power (P OUT ) per tone = 4 dBm |
-| Second-Order Intercept (OIP2)              |       | 37    |       | dBm      | Measurement taken at P OUT per tone = 4 dBm                 |
-| POWER ADDED EFFICIENCY (PAE)               |       | 9.4   |       | %        | Measured at P SAT                                           |
+| Parameter | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| FREQUENCY RANGE | 1 |  | 2 | GHz |  |
+| GAIN (S21) Gain Variation over Temperature | 12 | 14.5 |  | dB dB/°C |  |
+|  |  | 0.01 |  |  |  |
+| NOISE FIGURE |  | 4.1 |  | dB |  |
+| RETURN LOSS |  |  |  |  |  |
+| Input (S11) |  | 9.6 |  | dB |  |
+| Output (S22) |  | 14 |  | dB |  |
+| OUTPUT |  |  |  |  |  |
+| OP1dB |  | 15.9 |  | dBm |  |
+| Saturated Power (P SAT ) |  | 18.5 |  | dBm |  |
+| OIP3 |  | 28 |  | dBm | Measurement taken at output power (P OUT ) per tone = 4 dBm |
+| Second-Order Intercept (OIP2) |  | 37 |  | dBm | Measurement taken at P OUT per tone = 4 dBm |
+| POWER ADDED EFFICIENCY (PAE) |  | 9.4 |  | % | Measured at P SAT |
 
 ## 2 GH z TO 18 GH z FREQUENCY RANGE
 
@@ -116,21 +116,21 @@ VDD  = 5 V, I DQ = 110 mA, R BIAS = 300 Ω, and T CASE = 25°C, unless otherwis
 
 Table 2. 2 GHz to 18 GHz Frequency Range Specification
 
-| Parameter                       | Min   | Typ   | Max   | Unit   | Test Conditions/Comments                    |
-|---------------------------------|-------|-------|-------|--------|---------------------------------------------|
-| FREQUENCY RANGE                 | 2     |       | 18    | GHz    |                                             |
-| S21                             | 14    | 15.5  |       | dB     |                                             |
-| Gain Variation over Temperature |       | 0.01  |       | dB/°C  |                                             |
-| NOISE FIGURE                    |       | 3.3   |       | dB     |                                             |
-| RETURN LOSS                     |       |       |       |        |                                             |
-| S11                             |       | 12    |       | dB     |                                             |
-| S22                             |       | 19    |       | dB     |                                             |
-| OUTPUT                          |       |       |       |        |                                             |
-| OP1dB                           | 14    | 16.6  |       | dBm    |                                             |
-| P SAT                           |       | 19.5  |       | dBm    |                                             |
-| OIP3                            |       | 29    |       | dBm    | Measurement taken at P OUT per tone = 4 dBm |
-| OIP2                            |       | 38    |       | dBm    | Measurement taken at P OUT per tone = 4 dBm |
-| PAE                             |       | 11.6  |       | %      | Measured at P SAT                           |
+| Parameter | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| FREQUENCY RANGE | 2 |  | 18 | GHz |  |
+| S21 | 14 | 15.5 |  | dB |  |
+| Gain Variation over Temperature |  | 0.01 |  | dB/°C |  |
+| NOISE FIGURE |  | 3.3 |  | dB |  |
+| RETURN LOSS |  |  |  |  |  |
+| S11 |  | 12 |  | dB |  |
+| S22 |  | 19 |  | dB |  |
+| OUTPUT |  |  |  |  |  |
+| OP1dB | 14 | 16.6 |  | dBm |  |
+| P SAT |  | 19.5 |  | dBm |  |
+| OIP3 |  | 29 |  | dBm | Measurement taken at P OUT per tone = 4 dBm |
+| OIP2 |  | 38 |  | dBm | Measurement taken at P OUT per tone = 4 dBm |
+| PAE |  | 11.6 |  | % | Measured at P SAT |
 
 ## SPECIFICATIONS
 
@@ -140,21 +140,21 @@ VDD  = 5 V, I DQ = 110 mA, R BIAS = 300 Ω, and T CASE = 25°C, unless otherwise
 
 Table 3. 18 GHz to 20 GHz Frequency Range Specification
 
-| Parameter                       | Min   | Typ   | Max   | Unit   | Test Conditions/Comments                    |
-|---------------------------------|-------|-------|-------|--------|---------------------------------------------|
-| FREQUENCY RANGE                 | 18    |       | 20    | GHz    |                                             |
-| S21                             | 13.4  | 15.9  |       | dB     |                                             |
-| Gain Variation over Temperature |       | 0.01  |       | dB/°C  |                                             |
-| NOISE FIGURE                    |       | 4.4   |       | dB     |                                             |
-| RETURN LOSS                     |       |       |       |        |                                             |
-| S11                             |       | 12.5  |       | dB     |                                             |
-| S22                             |       | 22.9  |       | dB     |                                             |
-| OUTPUT                          |       |       |       |        |                                             |
-| OP1dB                           |       | 14    |       | dBm    |                                             |
-| P SAT                           |       | 18    |       | dBm    |                                             |
-| OIP3                            |       | 27.6  |       | dBm    | Measurement taken at P OUT per tone = 4 dBm |
-| OIP2                            |       | 51    |       | dBm    | Measurement taken at P OUT per tone = 4 dBm |
-| PAE                             |       | 9     |       | %      | Measured at P SAT                           |
+| Parameter | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| FREQUENCY RANGE | 18 |  | 20 | GHz |  |
+| S21 | 13.4 | 15.9 |  | dB |  |
+| Gain Variation over Temperature |  | 0.01 |  | dB/°C |  |
+| NOISE FIGURE |  | 4.4 |  | dB |  |
+| RETURN LOSS |  |  |  |  |  |
+| S11 |  | 12.5 |  | dB |  |
+| S22 |  | 22.9 |  | dB |  |
+| OUTPUT |  |  |  |  |  |
+| OP1dB |  | 14 |  | dBm |  |
+| P SAT |  | 18 |  | dBm |  |
+| OIP3 |  | 27.6 |  | dBm | Measurement taken at P OUT per tone = 4 dBm |
+| OIP2 |  | 51 |  | dBm | Measurement taken at P OUT per tone = 4 dBm |
+| PAE |  | 9 |  | % | Measured at P SAT |
 
 ## DC SPECIFICATIONS
 
@@ -162,29 +162,29 @@ RBIAS = 300 Ω and T CASE = 25°C, unless otherwise noted.
 
 ## Table 4. DC Specification
 
-| Parameter                     | Min   | Typ   | Max   | Unit   |
-|-------------------------------|-------|-------|-------|--------|
-| SUPPLY CURRENT                |       |       |       |        |
-| I DQ                          |       | 110   |       | mA     |
-| Amplifier Current (I DQ_AMP ) |       | 100   |       | mA     |
-| RBIAS Current (I RBIAS )      |       | 10    |       | mA     |
-| SUPPLY VOLTAGE                |       |       |       |        |
-| V DD                          | 3     | 5     | 6     | V      |
+| Parameter | Min | Typ | Max | Unit |
+| - | - | - | - | - |
+| SUPPLY CURRENT |  |  |  |  |
+| I DQ |  | 110 |  | mA |
+| Amplifier Current (I DQ_AMP ) |  | 100 |  | mA |
+| RBIAS Current (I RBIAS ) |  | 10 |  | mA |
+| SUPPLY VOLTAGE |  |  |  |  |
+| V DD | 3 | 5 | 6 | V |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
 ## Table 5. Absolute Maximum Ratings
 
-| Parameter                                                                               | Rating          |
-|-----------------------------------------------------------------------------------------|-----------------|
-| Drain Bias Voltage (V DD )                                                              | 7 V             |
-| RF Input Power (RFIN)                                                                   | See Figure 2    |
-| Continuous Power Dissipation (P DISS ), T CASE = 85°C (Derate 17.98 mW/°C Above 85°C)   | 1.618W          |
-| Temperature                                                                             |                 |
-| Storage Range                                                                           | -65°C to +150°C |
-| Operating Range                                                                         | -55°C to +125°C |
-| Quiescent Channel (T CASE = 85°C, V DD = 5 V, I DQ = 110 mA, Input Power (P IN ) = Off) | 115.6°C         |
-| Maximum Channel                                                                         | 175°C           |
+| Parameter | Rating |
+| - | - |
+| Drain Bias Voltage (V DD ) | 7 V |
+| RF Input Power (RFIN) | See Figure 2 |
+| Continuous Power Dissipation (P DISS ), T CASE = 85°C (Derate 17.98 mW/°C Above 85°C) | 1.618W |
+| Temperature |  |
+| Storage Range | -65°C to +150°C |
+| Operating Range | -55°C to +125°C |
+| Quiescent Channel (T CASE = 85°C, V DD = 5 V, I DQ = 110 mA, Input Power (P IN ) = Off) | 115.6°C |
+| Maximum Channel | 175°C |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -198,9 +198,9 @@ Overall thermal performance is directly linked to the carrier or substrate on wh
 
 ## Table 6. Thermal Resistance 1
 
-| Package Type        |   θ JC | Unit   |
-|---------------------|--------|--------|
-| C-8-30 Worst Case 2 |   55.6 | °C/W   |
+| Package Type | θ JC | Unit |
+| - | - | - |
+| C-8-30 Worst Case 2 | 55.6 | °C/W |
 
 ## ELECTROSTATIC DISCHARGE (ESD) RATINGS
 
@@ -212,9 +212,9 @@ Human body model (HBM) per ANSI/ESDA/JEDEC JS-001.
 
 ## Table 7. ADL8109CHIP, 8-Pad CHIP
 
-| ESD Model   | Withstand Threshold (V)   | Class   |
-|-------------|---------------------------|---------|
-| HBM         | ±400                      | 1A      |
+| ESD Model | Withstand Threshold (V) | Class |
+| - | - | - |
+| HBM | ±400 | 1A |
 
 ## ESD CAUTION
 
@@ -228,14 +228,14 @@ ESD (electrostatic discharge) sensitive device . Charged devices and circuit boa
 
 Figure 3. Pad Configuration
 
-| Pad No.    | Mnemonic   | Description                                                                                                                                                                                        |
-|------------|------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1          | RBIAS      | Bias Setting Resistor. Connect a resistor between RBIAS and VDD to set I DQ . See Figure 47 and Table 9 for more details. See Figure 4 for the interface schematic.                                |
-| 2, 4, 6, 8 | GND        | Ground. See Figure 5 for the interface schematic.                                                                                                                                                  |
-| 3          | RFIN       | RF Input. The RFIN pad is DC-coupled to 0 V and AC matched to 50 Ω. No DC blocking capacitor is necessary when the RF line potential is equal to 0 V DC. See Figure 6 for the interface schematic. |
-| 5          | VDD        | Drain Bias. Connect the VDD pad to the supply voltage. See Figure 7 for the interface schematic.                                                                                                   |
-| 7          | RFOUT      | RF Output. The RFOUT pad is AC-coupled and matched to 50 Ω. See RFOUT and VDD Interface Schematic for the interface schematic.                                                                     |
-| Die Bottom | GND        | Die bottom must be connected to RF and DC ground.                                                                                                                                                  |
+| Pad No. | Mnemonic | Description |
+| - | - | - |
+| 1 | RBIAS | Bias Setting Resistor. Connect a resistor between RBIAS and VDD to set I DQ . See Figure 47 and Table 9 for more details. See Figure 4 for the interface schematic. |
+| 2, 4, 6, 8 | GND | Ground. See Figure 5 for the interface schematic. |
+| 3 | RFIN | RF Input. The RFIN pad is DC-coupled to 0 V and AC matched to 50 Ω. No DC blocking capacitor is necessary when the RF line potential is equal to 0 V DC. See Figure 6 for the interface schematic. |
+| 5 | VDD | Drain Bias. Connect the VDD pad to the supply voltage. See Figure 7 for the interface schematic. |
+| 7 | RFOUT | RF Output. The RFOUT pad is AC-coupled and matched to 50 Ω. See RFOUT and VDD Interface Schematic for the interface schematic. |
+| Die Bottom | GND | Die bottom must be connected to RF and DC ground. |
 
 ## Table 8. Pad Function Descriptions
 
@@ -449,13 +449,13 @@ Figure 47. Typical Application Circuit
 
 Table 9. Recommended R BIAS Values for V DD = 5 V
 
-|   R BIAS (Ω) |   I DQ (mA) |   I DQ_AMP (mA) |   I RBIAS (mA) |
-|--------------|-------------|-----------------|----------------|
-|          672 |          50 |            44.7 |            5.3 |
-|          456 |          70 |            62.7 |            7.3 |
-|          353 |          90 |            81.2 |            8.8 |
-|          300 |         110 |           100   |           10   |
-|          263 |         130 |           119.2 |           10.8 |
+| R BIAS (Ω) | I DQ (mA) | I DQ_AMP (mA) | I RBIAS (mA) |
+| - | - | - | - |
+| 672 | 50 | 44.7 | 5.3 |
+| 456 | 70 | 62.7 | 7.3 |
+| 353 | 90 | 81.2 | 8.8 |
+| 300 | 110 | 100 | 10 |
+| 263 | 130 | 119.2 | 10.8 |
 
 ## RECOMMENDED BIAS SEQUENCE
 
@@ -522,9 +522,9 @@ PKG-006596
 
 ## ORDERING GUIDE
 
-| Model 1     | Temperature Range   | Package Description   | Package Option   |
-|-------------|---------------------|-----------------------|------------------|
-| ADL8109CHIP | -55°C to +125°C     | 8-Pad Bare Die [CHIP] | C-8-30           |
+| Model 1 | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| ADL8109CHIP | -55°C to +125°C | 8-Pad Bare Die [CHIP] | C-8-30 |
 
 Figure 51. 8-Pad Bare Die [CHIP] C-8-30 Dimensions shown in millimeters
 

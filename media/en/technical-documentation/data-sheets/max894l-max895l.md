@@ -38,12 +38,12 @@ Maxim Integrated Products
 
 ## Ordering Information
 
-| PART*       | TEMP. RANGE    | PIN- PACKAGE   | CURRENT LIMIT   |
-|-------------|----------------|----------------|-----------------|
-| MAX894L C/D | 0°C to +70°C   | Dice**         | 500mA           |
-| MAX894LESA  | -40°C to +85°C | 8 SO           | 500mA           |
-| MAX895L C/D | 0°C to +70°C   | Dice**         | 250mA           |
-| MAX895LESA  | -40°C to +85°C | 8 SO           | 250mA           |
+| PART* | TEMP. RANGE | PIN- PACKAGE | CURRENT LIMIT |
+| - | - | - | - |
+| MAX894L C/D | 0°C to +70°C | Dice** | 500mA |
+| MAX894LESA | -40°C to +85°C | 8 SO | 500mA |
+| MAX895L C/D | 0°C to +70°C | Dice** | 250mA |
+| MAX895LESA | -40°C to +85°C | 8 SO | 250mA |
 
 ## Dual, Current-Limited, High-Side P-Channel Switches with Thermal Shutdown
 
@@ -81,33 +81,33 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VIN = 3V, TA = 0°C to +85°C, unless otherwise noted. Typical values are at TA = +25°C.)
 
-| PARAMETER                         | CONDITION                                                       | CONDITION                                                       |   MIN |    TYP |   MAX | UNITS   |
-|-----------------------------------|-----------------------------------------------------------------|-----------------------------------------------------------------|-------|--------|-------|---------|
-| Operating                         | Voltage                                                         | Voltage                                                         |   2.7 |        |   5.5 | V       |
-| Quiescent Current                 | V IN = 5V, ONA = ONB = GND, I OUT A = I OUT B = 0               | V IN = 5V, ONA = ONB = GND, I OUT A = I OUT B = 0               |       |     18 |    30 | µA      |
-| Off-Supply Current                | ONA = ONB = IN, V IN = V OUT A = V OUT B = 5.5V                 | ONA = ONB = IN, V IN = V OUT A = V OUT B = 5.5V                 |       | 0.0001 |     1 | µA      |
-| Off-Switch Current                | ONA = ONB = IN, V IN = 5.5V, V OUT A = V OUT B = 0              | ONA = ONB = IN, V IN = 5.5V, V OUT A = V OUT B = 0              |       |  0.002 |    10 | µA      |
-| Undervoltage Lockout              | Rising edge, 1% hysteresis                                      | Rising edge, 1% hysteresis                                      |   2.0 |    2.4 |   2.6 | V       |
-| On-Resistance                     | V IN = 4.5V                                                     | MAX894L                                                         |       |    120 |   225 | m Ω     |
-| On-Resistance                     | V IN = 4.5V                                                     | MAX895L                                                         |       |    250 |   420 | m Ω     |
-| On-Resistance                     | V IN = 3.0V                                                     | MAX894L                                                         |       |    150 |   300 | m Ω     |
-| On-Resistance                     | V IN = 3.0V                                                     | MAX895L                                                         |       |    300 |   500 | m Ω     |
-| Current-Limit-Amplifier Threshold | V SET required to turn the switch off (Note 1)                  | V SET required to turn the switch off (Note 1)                  | 1.178 |  1.240 | 1.302 | V       |
-| Maximum Output Current            | MAX894L                                                         | MAX894L                                                         |       |    500 |       | mA      |
-| Maximum Output Current            | MAX895L                                                         | MAX895L                                                         |       |    250 |       | mA      |
-| I OUT to I SET Current Ratio      | V OUT > 1.6V                                                    | MAX894L, I OUT = 250mA                                          |   945 |   1085 |  1270 | A/A     |
-| I OUT to I SET Current Ratio      | V OUT > 1.6V                                                    | MAX895L, I OUT = 125mA                                          |   910 |   1050 |  1235 | A/A     |
-| ONA, ONB Input Low Voltage        | V IN = 2.7V to 5.5V                                             | V IN = 2.7V to 5.5V                                             |       |        |   0.8 | V       |
-| ONA, ONB Input High Voltage       | V IN = 2.7V to 3.6V                                             | V IN = 2.7V to 3.6V                                             |   2.0 |        |       |         |
-| ONA, ONB Input High Voltage       | V IN = 4.5V to 5.5V                                             | V IN = 4.5V to 5.5V                                             |   2.4 |        |       | V       |
-| ONA, ONB Input Leakage            | V ONA = V ONB = 5.5V                                            | V ONA = V ONB = 5.5V                                            |       |   0.01 |     1 | µA      |
-| I SETA, I SETB Bias Current       | V SET A = 1.4V, ONA = 0, ONB = V IN , I OUT A = 0, V IN = V OUT | V SET A = 1.4V, ONA = 0, ONB = V IN , I OUT A = 0, V IN = V OUT |       |    0.5 |     3 | µA      |
-| I SETA, I SETB Bias Current       | V SET B = 1.4V, ONB = 0, ONA = V IN , I OUT B = 0, V IN = V OUT | V SET B = 1.4V, ONB = 0, ONA = V IN , I OUT B = 0, V IN = V OUT |       |    0.5 |     3 | µA      |
-| Slow-Current-Loop Response Time   | 20% current overdrive, V CC = 5V                                | 20% current overdrive, V CC = 5V                                |       |      5 |       | µs      |
-| Fast-Current-Loop Response Time   |                                                                 |                                                                 |       |      2 |       | µs      |
-| Turn-On Time                      | V IN = 5V, I OUT = 250mA (MAX894L), 125mA (MAX895L)             | V IN = 5V, I OUT = 250mA (MAX894L), 125mA (MAX895L)             |       |    100 |   200 | µs      |
-| Turn-On Time                      | V IN = 3V, I OUT = 250mA (MAX894L), 125mA (MAX895L)             | V IN = 3V, I OUT = 250mA (MAX894L), 125mA (MAX895L)             |       |    150 |       | µs      |
-| Turn-Off Time                     |                                                                 |                                                                 |   0.8 |    1.2 |    20 | µs      |
+| PARAMETER | CONDITION | CONDITION | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Operating | Voltage | Voltage | 2.7 |  | 5.5 | V |
+| Quiescent Current | V IN = 5V, ONA = ONB = GND, I OUT A = I OUT B = 0 | V IN = 5V, ONA = ONB = GND, I OUT A = I OUT B = 0 |  | 18 | 30 | µA |
+| Off-Supply Current | ONA = ONB = IN, V IN = V OUT A = V OUT B = 5.5V | ONA = ONB = IN, V IN = V OUT A = V OUT B = 5.5V |  | 0.0001 | 1 | µA |
+| Off-Switch Current | ONA = ONB = IN, V IN = 5.5V, V OUT A = V OUT B = 0 | ONA = ONB = IN, V IN = 5.5V, V OUT A = V OUT B = 0 |  | 0.002 | 10 | µA |
+| Undervoltage Lockout | Rising edge, 1% hysteresis | Rising edge, 1% hysteresis | 2.0 | 2.4 | 2.6 | V |
+| On-Resistance | V IN = 4.5V | MAX894L |  | 120 | 225 | m Ω |
+| On-Resistance | V IN = 4.5V | MAX895L |  | 250 | 420 | m Ω |
+| On-Resistance | V IN = 3.0V | MAX894L |  | 150 | 300 | m Ω |
+| On-Resistance | V IN = 3.0V | MAX895L |  | 300 | 500 | m Ω |
+| Current-Limit-Amplifier Threshold | V SET required to turn the switch off (Note 1) | V SET required to turn the switch off (Note 1) | 1.178 | 1.240 | 1.302 | V |
+| Maximum Output Current | MAX894L | MAX894L |  | 500 |  | mA |
+| Maximum Output Current | MAX895L | MAX895L |  | 250 |  | mA |
+| I OUT to I SET Current Ratio | V OUT > 1.6V | MAX894L, I OUT = 250mA | 945 | 1085 | 1270 | A/A |
+| I OUT to I SET Current Ratio | V OUT > 1.6V | MAX895L, I OUT = 125mA | 910 | 1050 | 1235 | A/A |
+| ONA, ONB Input Low Voltage | V IN = 2.7V to 5.5V | V IN = 2.7V to 5.5V |  |  | 0.8 | V |
+| ONA, ONB Input High Voltage | V IN = 2.7V to 3.6V | V IN = 2.7V to 3.6V | 2.0 |  |  |  |
+| ONA, ONB Input High Voltage | V IN = 4.5V to 5.5V | V IN = 4.5V to 5.5V | 2.4 |  |  | V |
+| ONA, ONB Input Leakage | V ONA = V ONB = 5.5V | V ONA = V ONB = 5.5V |  | 0.01 | 1 | µA |
+| I SETA, I SETB Bias Current | V SET A = 1.4V, ONA = 0, ONB = V IN , I OUT A = 0, V IN = V OUT | V SET A = 1.4V, ONA = 0, ONB = V IN , I OUT A = 0, V IN = V OUT |  | 0.5 | 3 | µA |
+| I SETA, I SETB Bias Current | V SET B = 1.4V, ONB = 0, ONA = V IN , I OUT B = 0, V IN = V OUT | V SET B = 1.4V, ONB = 0, ONA = V IN , I OUT B = 0, V IN = V OUT |  | 0.5 | 3 | µA |
+| Slow-Current-Loop Response Time | 20% current overdrive, V CC = 5V | 20% current overdrive, V CC = 5V |  | 5 |  | µs |
+| Fast-Current-Loop Response Time |  |  |  | 2 |  | µs |
+| Turn-On Time | V IN = 5V, I OUT = 250mA (MAX894L), 125mA (MAX895L) | V IN = 5V, I OUT = 250mA (MAX894L), 125mA (MAX895L) |  | 100 | 200 | µs |
+| Turn-On Time | V IN = 3V, I OUT = 250mA (MAX894L), 125mA (MAX895L) | V IN = 3V, I OUT = 250mA (MAX894L), 125mA (MAX895L) |  | 150 |  | µs |
+| Turn-Off Time |  |  | 0.8 | 1.2 | 20 | µs |
 
 Note 1: Tested with IOUT = 50mA for the MAX894L and 25mA for the MAX895L, and VSET raised until VIN - VOUT ≥ 0.8V.
 
@@ -119,22 +119,22 @@ Note 1: Tested with IOUT = 50mA for the MAX894L and 25mA for the MAX895L, and VS
 
 (VIN = 3V, TA = -40°C to +85°C, unless otherwise noted. Typical values are at TA = +25°C.) (Note 2)
 
-| PARAMETER                         | CONDITION                                          | CONDITION                                          |   MIN | TYP   |   MAX | UNITS   |
-|-----------------------------------|----------------------------------------------------|----------------------------------------------------|-------|-------|-------|---------|
-| Operating Voltage                 |                                                    |                                                    |   3.0 |       |   5.5 | V       |
-| Quiescent Current                 | V IN = 5V, ONA = ONB = GND, I OUT A = I OUT B = 0  | V IN = 5V, ONA = ONB = GND, I OUT A = I OUT B = 0  |       |       |    50 | µA      |
-| Off-Supply Current                | ONA = ONB = IN, V IN = V OUT A = V OUT B = 5.5V    | ONA = ONB = IN, V IN = V OUT A = V OUT B = 5.5V    |       |       |   2.2 | µA      |
-| Off-Switch Current                | ONA = ONB = IN, V IN = 5.5V, V OUT A = V OUT B = 0 | ONA = ONB = IN, V IN = 5.5V, V OUT A = V OUT B = 0 |       |       |    10 | µA      |
-| Undervoltage Lockout              | Rising edge, 1% hysteresis                         | Rising edge, 1% hysteresis                         |   2.0 |       |   2.9 | V       |
-| On-Resistance                     | V IN = 4.5V                                        | MAX894L                                            |       |       |   225 | m Ω     |
-| On-Resistance                     | V IN = 4.5V                                        | MAX895L                                            |       |       |   420 | m Ω     |
-| On-Resistance                     | V IN = 3.0V                                        | MAX894L                                            |       |       |   300 | m Ω     |
-| On-Resistance                     | V IN = 3.0V                                        | MAX895L                                            |       |       |   500 | m Ω     |
-| Current-Limit-Amplifier Threshold | V SET_ required to turn the switch off (Note 1)    | V SET_ required to turn the switch off (Note 1)    |  1.14 |       |  1.34 | V       |
-| I OUT to I SET Current Ratio      | V OUT > 1.6V                                       | MAX894L, I OUT = 250mA                             |   910 |       |  1360 | A/A     |
-| I OUT to I SET Current Ratio      | V OUT > 1.6V                                       | MAX895L, I OUT = 125mA                             |   880 |       |  1315 | A/A     |
-| Turn-On Time                      | V IN = 5V                                          | V IN = 5V                                          |       |       |   200 | µs      |
-| Turn-Off Time                     |                                                    |                                                    |  0.25 |       |    20 | µs      |
+| PARAMETER | CONDITION | CONDITION | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Operating Voltage |  |  | 3.0 |  | 5.5 | V |
+| Quiescent Current | V IN = 5V, ONA = ONB = GND, I OUT A = I OUT B = 0 | V IN = 5V, ONA = ONB = GND, I OUT A = I OUT B = 0 |  |  | 50 | µA |
+| Off-Supply Current | ONA = ONB = IN, V IN = V OUT A = V OUT B = 5.5V | ONA = ONB = IN, V IN = V OUT A = V OUT B = 5.5V |  |  | 2.2 | µA |
+| Off-Switch Current | ONA = ONB = IN, V IN = 5.5V, V OUT A = V OUT B = 0 | ONA = ONB = IN, V IN = 5.5V, V OUT A = V OUT B = 0 |  |  | 10 | µA |
+| Undervoltage Lockout | Rising edge, 1% hysteresis | Rising edge, 1% hysteresis | 2.0 |  | 2.9 | V |
+| On-Resistance | V IN = 4.5V | MAX894L |  |  | 225 | m Ω |
+| On-Resistance | V IN = 4.5V | MAX895L |  |  | 420 | m Ω |
+| On-Resistance | V IN = 3.0V | MAX894L |  |  | 300 | m Ω |
+| On-Resistance | V IN = 3.0V | MAX895L |  |  | 500 | m Ω |
+| Current-Limit-Amplifier Threshold | V SET_ required to turn the switch off (Note 1) | V SET_ required to turn the switch off (Note 1) | 1.14 |  | 1.34 | V |
+| I OUT to I SET Current Ratio | V OUT > 1.6V | MAX894L, I OUT = 250mA | 910 |  | 1360 | A/A |
+| I OUT to I SET Current Ratio | V OUT > 1.6V | MAX895L, I OUT = 125mA | 880 |  | 1315 | A/A |
+| Turn-On Time | V IN = 5V | V IN = 5V |  |  | 200 | µs |
+| Turn-Off Time |  |  | 0.25 |  | 20 | µs |
 
 Note 2: Specifications to -40°C are guaranteed by design, not production tested.
 
@@ -218,16 +218,16 @@ B: V OUT , 2V/div
 
 Figure 1.  Functional Diagram
 
-|   PIN | NAME   | FUNCTION                                                                                                                             |
-|-------|--------|--------------------------------------------------------------------------------------------------------------------------------------|
-|     1 | OUT A  | Switch A Output. P-channel MOSFET drain. Bypass OUT A with a 0.1 µ F capacitor to ground.                                            |
-|     2 | OUT B  | Switch B Output. P-channel MOSFET drain. Bypass OUT B with a 0.1 µ F capacitor to ground.                                            |
-|     3 | SET A  | Set Current-Limit Input. A resistor from SET A to ground sets the current limit for switch A. See Setting the Current Limit section. |
-|     4 | ONA    | Active-Low Switch A On Input. A logic low turns switch A on.                                                                         |
-|     5 | GND    | Ground                                                                                                                               |
-|     6 | SET B  | Set Current-Limit Input. A resistor from SET B to ground sets the current limit for switch B. See Setting the Current Limit section. |
-|     7 | IN     | Input, Switches A and B. P-channel MOSFET source. Bypass IN with a 1 µ F capacitor to ground.                                        |
-|     8 | ONB    | Active-Low Switch B On Input. A logic low turns switch B on.                                                                         |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | OUT A | Switch A Output. P-channel MOSFET drain. Bypass OUT A with a 0.1 µ F capacitor to ground. |
+| 2 | OUT B | Switch B Output. P-channel MOSFET drain. Bypass OUT B with a 0.1 µ F capacitor to ground. |
+| 3 | SET A | Set Current-Limit Input. A resistor from SET A to ground sets the current limit for switch A. See Setting the Current Limit section. |
+| 4 | ONA | Active-Low Switch A On Input. A logic low turns switch A on. |
+| 5 | GND | Ground |
+| 6 | SET B | Set Current-Limit Input. A resistor from SET B to ground sets the current limit for switch B. See Setting the Current Limit section. |
+| 7 | IN | Input, Switches A and B. P-channel MOSFET source. Bypass IN with a 1 µ F capacitor to ground. |
+| 8 | ONB | Active-Low Switch B On Input. A logic low turns switch B on. |
 
 <!-- image -->
 

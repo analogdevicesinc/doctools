@@ -5,12 +5,12 @@ The MAX4948 evaluation kit (EV kit) evaluates the MAX4948 hex single-pole/double
 
 The MAX4948 EV kit is a customized PCB with an SD plug designed into the board. The PCB plug is designed to resemble an SD memory card's mechanical dimensions. The PCB plug measures 50.8mm x 24mm x 1.4mm. The mechanical specifications of an actual SD memory card can be obtained from the SD Card Association.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C1            |     1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A105K TDK C1608X5R1A105K    |
-| C2            |     0 | Not installed, ceramic capacitor (0603)                                                |
-| C3, C4        |     2 | 0.1µF ±10%, 50V X5R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
-| J1            |     1 | 24-pin, dual-row (2 x 12) vertical header (0.1in centers)                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A105K TDK C1608X5R1A105K |
+| C2 | 0 | Not installed, ceramic capacitor (0603) |
+| C3, C4 | 2 | 0.1µF ±10%, 50V X5R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| J1 | 1 | 24-pin, dual-row (2 x 12) vertical header (0.1in centers) |
 
 <!-- image -->
 
@@ -24,24 +24,24 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX4948EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                              |
-|---------------|-------|----------------------------------------------------------|
-| J2            |     1 | 16-pin, dual-row (2 x 8) vertical header (0.1in centers) |
-| JU1, JU2      |     2 | 3-pin headers (0.1in centers)                            |
-| LED1          |     1 | Green surface-mount LED (0603)                           |
-| P1, P2        |     2 | SD memory card socket (SMD)                              |
-| R1-R18        |     0 | Not installed, resistors-short (PC trace) (0402)         |
-| R19           |     1 | 430 Ω ±5% resistor (0603)                                |
-| TP1, TP2      |     2 | Multipurpose test points                                 |
-| U1            |     1 | Maxim Hex SPDT data switch MAX4948ETG+ (24-pin TQFN-EP)  |
-| -             |    22 | Shunts                                                   |
-| -             |     1 | PCB: MAX4948 Evaluation Kit+                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J2 | 1 | 16-pin, dual-row (2 x 8) vertical header (0.1in centers) |
+| JU1, JU2 | 2 | 3-pin headers (0.1in centers) |
+| LED1 | 1 | Green surface-mount LED (0603) |
+| P1, P2 | 2 | SD memory card socket (SMD) |
+| R1-R18 | 0 | Not installed, resistors-short (PC trace) (0402) |
+| R19 | 1 | 430 Ω ±5% resistor (0603) |
+| TP1, TP2 | 2 | Multipurpose test points |
+| U1 | 1 | Maxim Hex SPDT data switch MAX4948ETG+ (24-pin TQFN-EP) |
+| - | 22 | Shunts |
+| - | 1 | PCB: MAX4948 Evaluation Kit+ |
 
 1
 
@@ -49,10 +49,10 @@ Features
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com        |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Indicate that you are using the MAX4948 when contacting these component suppliers.
 
@@ -90,10 +90,10 @@ Based on jumper JU1's configuration, the signal lines from one of the SD card so
 
 ## Table 2. MAX4948 Configuration
 
-| CB PIN (JU1)   | COM_ TERMINAL             | CONFIGURATION                                          |
-|----------------|---------------------------|--------------------------------------------------------|
-| VDD (1-2)*     | Connected to NO_ terminal | SD card socket (P1) connected to the SD card plug (P3) |
-| GND (2-3)      | Connected to NC_ terminal | SD card socket (P2) connected to the SD card plug (P3) |
+| CB PIN (JU1) | COM_ TERMINAL | CONFIGURATION |
+| - | - | - |
+| VDD (1-2)* | Connected to NO_ terminal | SD card socket (P1) connected to the SD card plug (P3) |
+| GND (2-3) | Connected to NC_ terminal | SD card socket (P2) connected to the SD card plug (P3) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -109,10 +109,10 @@ The MAX4948 analog switch is enabled and disabled through jumper JU2. See Table 
 
 ## Table 1. Jumper JU2 Functions
 
-| SHUNT POSITION   | EN PIN           | DESCRIPTION                                 |
-|------------------|------------------|---------------------------------------------|
-| 1-2              | Connected to VDD | All switches are in a high-impedance state. |
-| 2-3*             | Connected to GND | All switches are on.                        |
+| SHUNT POSITION | EN PIN | DESCRIPTION |
+| - | - | - |
+| 1-2 | Connected to VDD | All switches are in a high-impedance state. |
+| 2-3* | Connected to GND | All switches are on. |
 
 Note:
 
@@ -136,17 +136,17 @@ The two on-board SD card sockets accommodate both a standard SD memory card and 
 
 ## Table 3. P1 and P2 Pinout
 
-| SD   | P1 PIN   | P2 PIN   |
-|------|----------|----------|
-| DAT1 | 8        | 8        |
-| DAT0 | 7        | 7        |
-| GND  | 6        | 6        |
-| CLK  | 5        | 5        |
-| VCC  | 4*       | 4**      |
-| GND  | 3        | 3        |
-| CMD  | 2        | 2        |
-| DAT3 | 1        | 1        |
-| DAT2 | 9        | 9        |
+| SD | P1 PIN | P2 PIN |
+| - | - | - |
+| DAT1 | 8 | 8 |
+| DAT0 | 7 | 7 |
+| GND | 6 | 6 |
+| CLK | 5 | 5 |
+| VCC | 4* | 4** |
+| GND | 3 | 3 |
+| CMD | 2 | 2 |
+| DAT3 | 1 | 1 |
+| DAT2 | 9 | 9 |
 
 - *Shunted to VDD at header J2 (J2-7 to J2-8).
 - **Shunted to VDD at header J2 (J2-9 to J2-10).
@@ -157,20 +157,20 @@ The 24-pin, dual-row header (J1) connects the P1 and P2 SD sockets to the normal
 
 ## Table 4. J1 Pinout
 
-| NET    |   J1 PIN (ODD) |   J1 PIN (EVEN) | MAX4948 (U1) PIN   |
-|--------|----------------|-----------------|--------------------|
-| P1DAT1 |              1 |               2 | NO6                |
-| P2DAT1 |              3 |               4 | NC6                |
-| P1DAT0 |              5 |               6 | NO5                |
-| P2DAT0 |              7 |               8 | NC5                |
-| P1CLK  |              9 |              10 | NO4                |
-| P2CLK  |             11 |              12 | NC4                |
-| P1CMD  |             13 |              14 | NO3                |
-| P2CMD  |             15 |              16 | NC3                |
-| P2DAT3 |             17 |              18 | NC2                |
-| P1DAT3 |             19 |              20 | NO2                |
-| P2DAT2 |             21 |              22 | NC1                |
-| P1DAT2 |             23 |              24 | NO1                |
+| NET | J1 PIN (ODD) | J1 PIN (EVEN) | MAX4948 (U1) PIN |
+| - | - | - | - |
+| P1DAT1 | 1 | 2 | NO6 |
+| P2DAT1 | 3 | 4 | NC6 |
+| P1DAT0 | 5 | 6 | NO5 |
+| P2DAT0 | 7 | 8 | NC5 |
+| P1CLK | 9 | 10 | NO4 |
+| P2CLK | 11 | 12 | NC4 |
+| P1CMD | 13 | 14 | NO3 |
+| P2CMD | 15 | 16 | NC3 |
+| P2DAT3 | 17 | 18 | NC2 |
+| P1DAT3 | 19 | 20 | NO2 |
+| P2DAT2 | 21 | 22 | NC1 |
+| P1DAT2 | 23 | 24 | NO1 |
 
 ## SD PCB Plug
 
@@ -178,17 +178,17 @@ The MAX4948 EV kit was designed on a customized PCB to allow for actual applicat
 
 ## Table 6. SD Plug Pinout
 
-| NET NAME   |   P3 PIN | SD   |
-|------------|----------|------|
-| SD8        |        8 | DAT1 |
-| SD7        |        7 | DAT0 |
-| GND        |        6 | GND  |
-| SD5        |        5 | CLK  |
-| VDD        |        4 | VDD  |
-| GND        |        3 | GND  |
-| SD2        |        2 | CMD  |
-| SD1        |        1 | DAT3 |
-| SD9        |        9 | DAT2 |
+| NET NAME | P3 PIN | SD |
+| - | - | - |
+| SD8 | 8 | DAT1 |
+| SD7 | 7 | DAT0 |
+| GND | 6 | GND |
+| SD5 | 5 | CLK |
+| VDD | 4 | VDD |
+| GND | 3 | GND |
+| SD2 | 2 | CMD |
+| SD1 | 1 | DAT3 |
+| SD9 | 9 | DAT2 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -200,16 +200,16 @@ The  16-pin,  dual-row  header  (J2)  connects  the COM1-COM6 terminals to the P
 
 ## Table 5. J2 Pinout
 
-| PIN ASSOCIATION   | J2 PIN (ODD)   | J2 PIN (EVEN)   | P3 PLUG PIN   |
-|-------------------|----------------|-----------------|---------------|
-| COM6              | 1              | 2               | P3-8          |
-| COM5              | 3              | 4               | P3-7          |
-| COM4              | 5              | 6               | P3-5          |
-| P1-4              | 7*             | 8**             | P3-4          |
-| P2-4              | 9*             | 10**            | P3-4          |
-| COM3              | 11             | 12              | P3-2          |
-| COM2              | 13             | 14              | P3-1          |
-| COM1              | 15             | 16              | P3-9          |
+| PIN ASSOCIATION | J2 PIN (ODD) | J2 PIN (EVEN) | P3 PLUG PIN |
+| - | - | - | - |
+| COM6 | 1 | 2 | P3-8 |
+| COM5 | 3 | 4 | P3-7 |
+| COM4 | 5 | 6 | P3-5 |
+| P1-4 | 7* | 8** | P3-4 |
+| P2-4 | 9* | 10** | P3-4 |
+| COM3 | 11 | 12 | P3-2 |
+| COM2 | 13 | 14 | P3-1 |
+| COM1 | 15 | 16 | P3-9 |
 
 - **VDD: Host-interface supply voltage.
 

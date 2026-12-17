@@ -37,24 +37,24 @@ Pmod is a trademark of Digilent Inc.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                      |
-|---------------|-------|------------------------------------------------------------------|
-| J2            |     1 | 8-pin (2 x 4) straight male header                               |
-| J3            |     1 | 14-pin (2 x 7) straight male header                              |
-| JP1, JP2      |     2 | 3-pin straight male headers                                      |
-| R1-R4         |     4 | 150 I Q 5% resistors (0603)                                      |
-| R5-R9         |     5 | 4.7k I Q 5% resistors (0603)                                     |
-| R10           |     0 | Not installed, 100k I resistor (0603)                            |
-| U1            |     1 | Octal-channel, 12-bit buffered DAC (20 TSSOP) Maxim MAX5825AAUP+ |
-| -             |     2 | Shorting jumpers                                                 |
-| -             |     1 | PCB: EPCB5825PM1                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J2 | 1 | 8-pin (2 x 4) straight male header |
+| J3 | 1 | 14-pin (2 x 7) straight male header |
+| JP1, JP2 | 2 | 3-pin straight male headers |
+| R1-R4 | 4 | 150 I Q 5% resistors (0603) |
+| R5-R9 | 5 | 4.7k I Q 5% resistors (0603) |
+| R10 | 0 | Not installed, 100k I resistor (0603) |
+| U1 | 1 | Octal-channel, 12-bit buffered DAC (20 TSSOP) Maxim MAX5825AAUP+ |
+| - | 2 | Shorting jumpers |
+| - | 1 | PCB: EPCB5825PM1 |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5825PMB1 when contacting these component suppliers.
 
@@ -76,37 +76,37 @@ The  J2  connector  allows  the  module  to  be  connected through  a  daisy-cha
 
 ## Table 1. Connector J1 (I 2 C Communication)
 
-|   PIN | SIGNAL   | DESCRIPTION                                                                   |
-|-------|----------|-------------------------------------------------------------------------------|
-|     1 | LDAC     | Active-low asynchronous DAC load input                                        |
-|     2 | IRQ      | Active-low open-drain interrupt output. IRQ low indicates a watchdog timeout. |
-|     3 | SCL      | I 2 C serial clock                                                            |
-|     4 | SDA      | I 2 C serial data                                                             |
-|     5 | GND      | Ground                                                                        |
-|     6 | VDD      | Power supply                                                                  |
+| PIN | SIGNAL | DESCRIPTION |
+| - | - | - |
+| 1 | LDAC | Active-low asynchronous DAC load input |
+| 2 | IRQ | Active-low open-drain interrupt output. IRQ low indicates a watchdog timeout. |
+| 3 | SCL | I 2 C serial clock |
+| 4 | SDA | I 2 C serial data |
+| 5 | GND | Ground |
+| 6 | VDD | Power supply |
 
 ## Table 2. Connector J2 (I 2 C Expansion)
 
-|   PIN | SIGNAL   | DESCRIPTION                               |
-|-------|----------|-------------------------------------------|
-|     1 | SCL      | I 2 C serial clock                        |
-|     2 | SDA      | I 2 C serial data                         |
-|     3 | GND      | Ground                                    |
-|     4 | VDD      | Power supply                              |
-|     5 | SCL      | 2-wire serial clock. Same as pin 1 above. |
-|     6 | SDA      | 2-wire serial data. Same as pin 2 above.  |
-|     7 | GND      | Ground                                    |
-|     8 | VDD      | Power supply                              |
+| PIN | SIGNAL | DESCRIPTION |
+| - | - | - |
+| 1 | SCL | I 2 C serial clock |
+| 2 | SDA | I 2 C serial data |
+| 3 | GND | Ground |
+| 4 | VDD | Power supply |
+| 5 | SCL | 2-wire serial clock. Same as pin 1 above. |
+| 6 | SDA | 2-wire serial data. Same as pin 2 above. |
+| 7 | GND | Ground |
+| 8 | VDD | Power supply |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                |
-|---------------|-------|----------------------------------------------------------------------------|
-| C1            |     1 | 10 F F Q 10%, 10V X5R ceramic capacitor (0603) TDK C2012X5R1A106K/1.25     |
-| C2            |     1 | 2.2 F F Q 10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A225K/0.80    |
-| C3, C4        |     2 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104KA01D |
-| F1            |     1 | 4.7 F F EMI filter (3-terminal capacitor) Murata NFM21PC475B1A3D           |
-| J1            |     1 | 6-pin right-angle male header                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10 F F Q 10%, 10V X5R ceramic capacitor (0603) TDK C2012X5R1A106K/1.25 |
+| C2 | 1 | 2.2 F F Q 10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A225K/0.80 |
+| C3, C4 | 2 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104KA01D |
+| F1 | 1 | 4.7 F F EMI filter (3-terminal capacitor) Murata NFM21PC475B1A3D |
+| J1 | 1 | 6-pin right-angle male header |
 
 ## MAX5825PMB1 Peripheral Module
 
@@ -126,17 +126,17 @@ The IC features a pin-selectable DAC reset state using the  M/ Z input.  Upon  a
 
 ## Table 3. I 2 C Slave Address LSBs
 
-| JP1 (ADDR1)   | JP2 (ADDR0)   |   A3 |   A2 |   A1 |   A0 |
-|---------------|---------------|------|------|------|------|
-| 1-2 (VDD)     | 1-2 (VDD)     |    1 |    1 |    1 |    1 |
-| 1-2 (VDD)     | Open          |    1 |    1 |    1 |    0 |
-| 1-2 (VDD)     | 2-3 (GND)     |    1 |    1 |    0 |    0 |
-| Open          | 1-2 (VDD)     |    1 |    0 |    1 |    1 |
-| Open          | Open          |    1 |    0 |    1 |    0 |
-| Open          | 2-3 (GND)     |    1 |    0 |    0 |    0 |
-| 2-3 (GND)     | 1-2 (VDD)     |    0 |    0 |    1 |    1 |
-| 2-3 (GND)     | Open          |    0 |    0 |    1 |    0 |
-| 2-3 (GND)     | 2-3 (GND)     |    0 |    0 |    0 |    0 |
+| JP1 (ADDR1) | JP2 (ADDR0) | A3 | A2 | A1 | A0 |
+| - | - | - | - | - | - |
+| 1-2 (VDD) | 1-2 (VDD) | 1 | 1 | 1 | 1 |
+| 1-2 (VDD) | Open | 1 | 1 | 1 | 0 |
+| 1-2 (VDD) | 2-3 (GND) | 1 | 1 | 0 | 0 |
+| Open | 1-2 (VDD) | 1 | 0 | 1 | 1 |
+| Open | Open | 1 | 0 | 1 | 0 |
+| Open | 2-3 (GND) | 1 | 0 | 0 | 0 |
+| 2-3 (GND) | 1-2 (VDD) | 0 | 0 | 1 | 1 |
+| 2-3 (GND) | Open | 0 | 0 | 1 | 0 |
+| 2-3 (GND) | 2-3 (GND) | 0 | 0 | 0 | 0 |
 
 <!-- image -->
 
@@ -152,22 +152,22 @@ The  complete  software  kit  is  available  for  download  at www.maxim-ic.com 
 
 ## Table 4. Connector J3 (External Interface)
 
-|   PIN | SIGNAL   | DESCRIPTION                             |
-|-------|----------|-----------------------------------------|
-|     1 | VDD      | Supply voltage                          |
-|     2 | LDACEXT  | Active-low asynchronous DAC load input  |
-|     3 | GND      | Ground                                  |
-|     4 | CLR      | Active-low asynchronous DAC clear input |
-|     5 | DAC7     | DAC channel 7 voltage output            |
-|     6 | DAC6     | DAC channel 6 voltage output            |
-|     7 | DAC5     | DAC channel 5 voltage output            |
-|     8 | DAC4     | DAC channel 4 voltage output            |
-|     9 | DAC3     | DAC channel 3 voltage output            |
-|    10 | DAC2     | DAC channel 2 voltage output            |
-|    11 | DAC1     | DAC channel 1 voltage output            |
-|    12 | DAC0     | DAC channel 0 voltage output            |
-|    13 | REF      | Reference voltage input/output          |
-|    14 | GND      | Ground                                  |
+| PIN | SIGNAL | DESCRIPTION |
+| - | - | - |
+| 1 | VDD | Supply voltage |
+| 2 | LDACEXT | Active-low asynchronous DAC load input |
+| 3 | GND | Ground |
+| 4 | CLR | Active-low asynchronous DAC clear input |
+| 5 | DAC7 | DAC channel 7 voltage output |
+| 6 | DAC6 | DAC channel 6 voltage output |
+| 7 | DAC5 | DAC channel 5 voltage output |
+| 8 | DAC4 | DAC channel 4 voltage output |
+| 9 | DAC3 | DAC channel 3 voltage output |
+| 10 | DAC2 | DAC channel 2 voltage output |
+| 11 | DAC1 | DAC channel 1 voltage output |
+| 12 | DAC0 | DAC channel 0 voltage output |
+| 13 | REF | Reference voltage input/output |
+| 14 | GND | Ground |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -219,8 +219,8 @@ Figure 7. MAX5825PMB11 Peripheral Module Component Placement Guide-Solder Side
 
 ## Ordering Information
 
-| PART         | TYPE              |
-|--------------|-------------------|
+| PART | TYPE |
+| - | - |
 | MAX5825PMB1# | Peripheral Module |
 
 # Denotes RoHS compliant.
@@ -229,9 +229,9 @@ Figure 7. MAX5825PMB11 Peripheral Module Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/12 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

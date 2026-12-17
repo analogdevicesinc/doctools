@@ -154,20 +154,20 @@ The  EV  kit  provides  the  CC  mode  charging  current  pro -gramming feature.
 
 ## Table 1. Charger Enable/Disable Jumper (J1) Settings
 
-| JUMPER   | SHUNT POSITION   | EN/UVLO PIN                                  | CHARGER OPERATION                                                       |
-|----------|------------------|----------------------------------------------|-------------------------------------------------------------------------|
-| J1       | 1-2*             | Connected to the input UVLO divider midpoint | Enabled, UVLO level is set by the resistor devider from DCIN to SGND/EP |
-| J1       | 2-3              | Connected to SGND/EP                         | Disabled                                                                |
+| JUMPER | SHUNT POSITION | EN/UVLO PIN | CHARGER OPERATION |
+| - | - | - | - |
+| J1 | 1-2* | Connected to the input UVLO divider midpoint | Enabled, UVLO level is set by the resistor devider from DCIN to SGND/EP |
+| J1 | 2-3 | Connected to SGND/EP | Disabled |
 
 * Default position.
 
 ## Table 2. CC Mode Charging Current Jumper (J2) Settings
 
-| JUMPER   | SHUNT POSITION   | ILIM PIN                                                    | I CHGMAX SETTING   |
-|----------|------------------|-------------------------------------------------------------|--------------------|
-| J2       | 1-2*             | Connected to V REF                                          | 10A                |
-| J2       | 2-3              | Connected to the ILIM_EXT PCB pad                           | 6.67 x V ILIM      |
-| J2       | Not installed    | Connected to the ILIM resistor divider (R8 and R9) midpoint | 6A                 |
+| JUMPER | SHUNT POSITION | ILIM PIN | I CHGMAX SETTING |
+| - | - | - | - |
+| J2 | 1-2* | Connected to V REF | 10A |
+| J2 | 2-3 | Connected to the ILIM_EXT PCB pad | 6.67 x V ILIM |
+| J2 | Not installed | Connected to the ILIM resistor divider (R8 and R9) midpoint | 6A |
 
 * Default position.
 
@@ -191,9 +191,9 @@ The EV kit features a battery operating temperature range setting (TEMP) and cha
 
 ## Table 3. TEMP Feature Jumper (J3) Settings
 
-| JUMPER   | SHUNT POSITION   | TEMP CONNECTION SETTING                                                  | TEMP FEATURE                        |
-|----------|------------------|--------------------------------------------------------------------------|-------------------------------------|
-| J3       | 1-2* 2-3         | Connected to the 47kΩ resistor (R5) Connected to the 47kΩ NTC thermistor | Disabled Enabled, set the operating |
+| JUMPER | SHUNT POSITION | TEMP CONNECTION SETTING | TEMP FEATURE |
+| - | - | - | - |
+| J3 | 1-2* 2-3 | Connected to the 47kΩ resistor (R5) Connected to the 47kΩ NTC thermistor | Disabled Enabled, set the operating |
 
 * Default position.
 
@@ -229,21 +229,21 @@ To  change  the  charger  timer  setting  on  the  EV  kit,  the TMR capacitor n
 
 ## Table 4. Charger Timer Jumper (J4) Settings
 
-| JUMPE R   | SHUNT POSITION   | TMR CONNECTION SETTING              | CHARGER TIMER FEATURE    |
-|-----------|------------------|-------------------------------------|--------------------------|
-| J4        | 1-2*             | Connected to TMR capacitor (0.27μF) | Enabled, set at 17 hours |
-| J4        | 2-3              | Connected to V REF                  | Disabled                 |
+| JUMPE R | SHUNT POSITION | TMR CONNECTION SETTING | CHARGER TIMER FEATURE |
+| - | - | - | - |
+| J4 | 1-2* | Connected to TMR capacitor (0.27μF) | Enabled, set at 17 hours |
+| J4 | 2-3 | Connected to V REF | Disabled |
 
 * Default position.
 
 ## Table 5. Charger Status Output Indications
 
-|   CHARGER STATUS FLAGS (FLG2 AND FLG1) |   FLG2 VOLTAGE (V) |   FLG1 VOLTAGE (V) | CHARGER STATUS                                                                                         |
-|----------------------------------------|--------------------|--------------------|--------------------------------------------------------------------------------------------------------|
-|                                     11 |                5.1 |                5.1 | Charger off                                                                                            |
-|                                     10 |                5.1 |                  0 | Charging in progress                                                                                   |
-|                                     00 |                  0 |                  0 | Floating charging                                                                                      |
-|                                     01 |                  0 |                5.1 | Latched-fault or charge suspend due to high- (> +60°C) or low-(< -20°C) battery-temperature detection* |
+| CHARGER STATUS FLAGS (FLG2 AND FLG1) | FLG2 VOLTAGE (V) | FLG1 VOLTAGE (V) | CHARGER STATUS |
+| - | - | - | - |
+| 11 | 5.1 | 5.1 | Charger off |
+| 10 | 5.1 | 0 | Charging in progress |
+| 00 | 0 | 0 | Floating charging |
+| 01 | 0 | 5.1 | Latched-fault or charge suspend due to high- (> +60°C) or low-(< -20°C) battery-temperature detection* |
 
 *A latched-fault state includes latched hardware faults and faulty battery states. Charge suspended due to high or low battery temperature is not a latched fault.
 
@@ -434,96 +434,96 @@ MAGNITUDE (dBµV/m)
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE                |
-|-----------------|------------------------|
-| Coilcraft, Inc. | www.coilcraft.com      |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft, Inc. | www.coilcraft.com |
 | Murata Americas | www.murataamericas.com |
-| Panasonic Corp. | www.panasonic.com      |
-| TDK             | www.tdk.com            |
-| Vishay          | www.vishay.com         |
-| Taiyo Yuden     | www.yuden.co.jp        |
-| Diodes Inc.     | www.diodes.com         |
-| Yageo Corp.     | www.yageo.com          |
+| Panasonic Corp. | www.panasonic.com |
+| TDK | www.tdk.com |
+| Vishay | www.vishay.com |
+| Taiyo Yuden | www.yuden.co.jp |
+| Diodes Inc. | www.diodes.com |
+| Yageo Corp. | www.yageo.com |
 
 Note: Indicate that you are using the MAX17702 when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17702EVKITA# | EV Kit |
 
 ## MAX17702EVKITA# Evaluation Kit
 
 ## MAX17702EVKITA# Bill of Materials
 
-| S. No   | DESIGNATOR                         | DESCRIPTION                                                               | QUANTITY                         | MANUFACTURER PART NUMBER       |
-|---------|------------------------------------|---------------------------------------------------------------------------|----------------------------------|--------------------------------|
-| 1       | C1, C9, C19, C20, C22, C25         | 4.7µF, 10%, 100V, X7R, Ceramic capacitor (1206)                           | 6                                | MURATA GRM31CZ72A475KE11       |
-| 2       | C2, C11, C27, C42, C43             | 0.1µF, 10%, 100V, X7R, Ceramic capacitor (0603)                           | 5                                | TAIYO YUDEN HMK107B7104KA      |
-| 3       | C3, C13, C28, C40, C52, C53        | 150pF, 5%, 100V, COG, Ceramic capacitor (0402)                            | 6                                | TDK C1005C0G2A151J050BA        |
-| 4       | C12                                | 0.1µF, 10%, 16V, X7R, Ceramic capacitor (0402)                            | 1                                | TAIYO YUDEN EMK105B7104KV      |
-| 5       | C14                                | 10pF, 5%, 50V, COG, Ceramic capacitor (0402)                              | 1                                | KEMET C0402C100J5GAC           |
-| 6       | C15                                | ALUMINUM-ELECTROLYTIC; 68UF; 100V; TOL=20%; MODEL=EEV SERIES              | 1                                | PANASONIC EEV-FK2A680Q         |
-| 7       | C16                                | 0.27µF, 10%, 16V, X7R, Ceramic capacitor (0603)                           | 1                                | KEMET C0603C274K4RAC           |
-| 8       | C17                                | 5600pF, 10%, 50V, X7R, Ceramic capacitor (0402)                           | 1                                | KEMET C0402C562K5RAC           |
-| 9       | C18                                | 47pF, 5%, 50V, COG, Ceramic capacitor (0402)                              | 1                                | YAGEO CC0402JRNPO9BN470        |
-| 10      | C21                                | 4.7µF, 10%, 16V, X7R, Ceramic capacitor (0805)                            | 1                                | MURATA GRM21BR71C475KA73       |
-| 11      | C23                                | 1µF, 10%, 25V, X7R, Ceramic capacitor (0603)                              | 1                                | TAIYO YUDEN TMK107B7105KA      |
-| 12      | C24                                | 1000pF, 10%, 16V, X7R, Ceramic Capacitor (0402)                           | 1                                | KEMET C0402C102K4RAC           |
-| 13      | C26                                | 0.47µF, 10%, 16V, X7R, Ceramic capacitor (0603)                           | 1                                | MURATA GRM188R71C474K          |
-| 14      | C29, C48                           | 2200pF, 10%, 50V, X7R, Ceramic capacitor (0402)                           | 2                                | MURATA GRM155R71H222KA01       |
-| 15      | C31, C39                           | 0.1μF, 10%, 25V, X7R, Ceramic capacitor (0402)                            | 2                                | MURATA GRM155R71E104KE14       |
-| 16      | C34                                | 68μF, 20%, 25V, Tantalum capacitor (2917)                                 | 1                                | AVX TCJE686M025R0050           |
-| 17      | C36, C37                           | 22µF, 10%, 25V, X7R, Ceramic capacitor (1210)                             | 2                                | MURATA GRM32ER71E226KE15       |
-| 18      | C41                                | 47nF, 10%, 50V, X7R, Ceramic capacitor (0402)                             | 1                                | TDK C1005X7R1H473K             |
-| 19      | D2                                 | SCHOTTKY DIODE PIV=100V; IF=1A                                            | 1                                | DIODES INCORPORATED DFLS1100-7 |
-| 20      | L1                                 | INDUCTOR, 6.8µH, 18.5A (11mm x 11mm), 8.9mΩ                               | 1                                | COILCRAFT XAL1010-682ME        |
-| 21      | Q1                                 | N-CHANNEL POWER MOSFET (PowerPAK® SO-8) PD-(6.25W); I-(95A); V-(100V)     | 1                                | VISHAY SIR170DP-T1-RE3         |
-| 22      | Q3, Q4                             | N-CHANNEL POWER MOSFET (PowerPAK®SO-8) PD-(6.25W); I-(60A); V-(80V)       | 2                                | VISHAY SIR826ADP-T1-GE3        |
-| 23      | Q6                                 | N-CHANNEL SMALL-SIGNAL MOSFET (SOT-723) PD-(0.15W); I-(0.25A); V-(20V)    | 1                                | TOSHIBA SSM3K37MFV             |
-|         | R1                                 | RESISTOR, 158KΩ, 1% (0603), 0.1W                                          | 1                                | VISHAY DALE CRCW0603158KFK     |
-| 24 25   | R2                                 | RESISTOR, 13KΩ, 1% (0603), 0.1W                                           | 1                                | VISHAY DALE CRCW060313K0FK     |
-| 27      | R4                                 | RESISTOR, 11KΩ, 1% (0402), 0.0625W                                        | 1                                | VISHAY DALE CRCW040211K0FK     |
-| 28      | R5                                 | RESISTOR, 47KΩ, 1% (0402), 0.0625W                                        | 1                                | VISHAY DALE CRCW040247K0FK     |
-| 29      | R6                                 | RESISTOR, 84.5KΩ, 1% (0402), 0.0625W                                      | 1                                | VISHAY DALE CRCW040284K5FK     |
-| 30      | R7                                 | RESISTOR, 127KΩ, 1% (0402), 0.1W                                          | 1                                | PANASONIC ERJ-2RKF1273         |
-| 31      | R8                                 | RESISTOR, 80.6KΩ, 1% (0402), 0.1W                                         | 1                                | PANASONIC ERJ-2RKF8062         |
-| 32      | R9                                 | RESISTOR, 45.3KΩ, 1% (0402), 0.0625W                                      | 1                                | PANASONIC ERJ-2RKF4532         |
-| 33      | R11, R15, R28                      | RESISTOR, 0Ω, 5% (0402), 0.0625W                                          | 3                                | YAGEO PHYCOMP RC0402JR-070RL   |
-| 34      | R12                                | RESISTOR, 23.7KΩ, 1% (0402), 0.1W                                         | 1                                | PANASONIC ERJ-2RKF2372         |
-| 35      | R13, R14                           | RESISTOR, 10KΩ, 1% (0402), 0.0625W                                        | 2                                | YAGEO PHYCOMP RC0402FR-0710KL  |
-| 36      | R16                                | RESISTOR, 22.6KΩ, 1% (0402), 0.0625W                                      | 1                                | VISHAY DALE CRCW040222K6FK     |
-| 37      | R17, R19                           | RESISTOR, 1Ω, 1% (0402), 0.0625W                                          |                                  | VISHAY DALE CRCW04021R00FK     |
-| 38      | R21                                | RESISTOR, 4.99KΩ, 1% (0805), 0.125W                                       | 2 1                              | VISHAY DALE CRCW08054K99FK     |
-| 39      | R22                                | RESISTOR, 576KΩ, 1% (0402), 0.0625W                                       | 1                                | VISHAY DALE CRCW0402576KFK     |
-| 40      | R26                                | RESISTOR, 40.2Ω, 1% (0402), 0.0625W                                       | 1                                | VISHAY DALE CRCW040240R2FK     |
-| 41      | R27                                | RESISTOR, 0.005Ω, 1% (2512), 1W                                           | 1                                | VISHAY DALE WSL25125L000F      |
-| 42      | R30                                | RESISTOR, 137KΩ, 1% (0402), 0.0625W                                       | 1                                | PANASONIC ERJ-2RKF1373         |
-| 43      | R31                                | RESISTOR, 9.09KΩ, 1% (0402), 0.0625W                                      | 1                                | VISHAY DALE CRCW04029K09FK     |
-| 44      | U1                                 | SYNCHRONOUS STEP-DOWN LEAD-ACID BATTERY CHARGER CONTROLLER                | 1                                | MAX17702ATG+                   |
-| 45      | DCIN, PGND, PGND2, VOUT            | (TQFN24-EP 4mm x 4mm) BANANA JACK (5.2mm DIA X 5.5mm LENGTH)              | 4                                | KEY STONE 575-4                |
-| 46      | ILIM_EXT                           | TEST POINT, PIN DIA=0.1IN; TOTAL LENGTH=0.3IN;                            | 1                                | KEY STONE 5000                 |
-| 47      | J1-J4                              | 3-pin header (0.1' centers)                                               | 4                                | SULLINS PEC03SAAN              |
-| 48      | -                                  | SHUNTS                                                                    | 4                                | SULLINS STC02SYAN              |
-| 49      | RT1                                | THERMISTOR, NTC, 47KOHM, 1%, 4108K (B25°C-85°C) THROUGH HOLE-RADIAL LEAD  | 1 (Separate Packout with EV kit) | MURATA NXFT15WB473FA2B150      |
-| 50      | RT2                                | THERMISTOR PTC 5KOHM, 1%, THROUGH HOLE-RADIAL LEAD                        | 1 (Separate Packout with EV kit) | VISHAY TFPTL15L5001FL2         |
-| 51      | C4-C8, C10, C32, C33, C45, C49-C51 | OPTIONAL: 4.7µF, 10%, 100V, X7R, Ceramic capacitor (1206)                 | 12                               | MURATA GRM31CZ72A475KE11       |
-| 52      | L2                                 | OPTIONAL: INDUCTOR, 5.6µH, 12.6A (6.7mm x 6.5mm), 11.7mΩ                  | 1                                |                                |
-| 53      | C46,                               | OPEN: CAPACITOR (0402)                                                    | 0                                | COILCRAFT XGL6060-562ME        |
-|         | C30,                               |                                                                           |                                  |                                |
-| 54      | C47 C35                            | OPEN: TANTALUM CAPACITOR (2917)                                           | 0                                |                                |
-| 55      | C38, C44                           | OPEN: CAPACITOR (1210)                                                    | 0                                |                                |
-| 56      | C54, C55                           | OPEN: CAPACITOR (1206)                                                    | 0                                |                                |
-|         |                                    | OPEN: (7mmx8.5mm)                                                         |                                  |                                |
-| 57 58   | C56 D1 D3                          | ALUMINUM-ELECTROLYTIC CAPACITOR OPEN: SOD-523F OPEN: SCHOTTKY DIODE (SMB) | 0 0 0                            |                                |
-| 59 60   | Q2, Q5 R18, R20,                   | OPEN: PowerPAK®SO-8 OPEN: RESISTOR (0402)                                 | 0                                |                                |
-| 61      | R10, R29                           |                                                                           | 0                                |                                |
+| S. No | DESIGNATOR | DESCRIPTION | QUANTITY | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | C1, C9, C19, C20, C22, C25 | 4.7µF, 10%, 100V, X7R, Ceramic capacitor (1206) | 6 | MURATA GRM31CZ72A475KE11 |
+| 2 | C2, C11, C27, C42, C43 | 0.1µF, 10%, 100V, X7R, Ceramic capacitor (0603) | 5 | TAIYO YUDEN HMK107B7104KA |
+| 3 | C3, C13, C28, C40, C52, C53 | 150pF, 5%, 100V, COG, Ceramic capacitor (0402) | 6 | TDK C1005C0G2A151J050BA |
+| 4 | C12 | 0.1µF, 10%, 16V, X7R, Ceramic capacitor (0402) | 1 | TAIYO YUDEN EMK105B7104KV |
+| 5 | C14 | 10pF, 5%, 50V, COG, Ceramic capacitor (0402) | 1 | KEMET C0402C100J5GAC |
+| 6 | C15 | ALUMINUM-ELECTROLYTIC; 68UF; 100V; TOL=20%; MODEL=EEV SERIES | 1 | PANASONIC EEV-FK2A680Q |
+| 7 | C16 | 0.27µF, 10%, 16V, X7R, Ceramic capacitor (0603) | 1 | KEMET C0603C274K4RAC |
+| 8 | C17 | 5600pF, 10%, 50V, X7R, Ceramic capacitor (0402) | 1 | KEMET C0402C562K5RAC |
+| 9 | C18 | 47pF, 5%, 50V, COG, Ceramic capacitor (0402) | 1 | YAGEO CC0402JRNPO9BN470 |
+| 10 | C21 | 4.7µF, 10%, 16V, X7R, Ceramic capacitor (0805) | 1 | MURATA GRM21BR71C475KA73 |
+| 11 | C23 | 1µF, 10%, 25V, X7R, Ceramic capacitor (0603) | 1 | TAIYO YUDEN TMK107B7105KA |
+| 12 | C24 | 1000pF, 10%, 16V, X7R, Ceramic Capacitor (0402) | 1 | KEMET C0402C102K4RAC |
+| 13 | C26 | 0.47µF, 10%, 16V, X7R, Ceramic capacitor (0603) | 1 | MURATA GRM188R71C474K |
+| 14 | C29, C48 | 2200pF, 10%, 50V, X7R, Ceramic capacitor (0402) | 2 | MURATA GRM155R71H222KA01 |
+| 15 | C31, C39 | 0.1μF, 10%, 25V, X7R, Ceramic capacitor (0402) | 2 | MURATA GRM155R71E104KE14 |
+| 16 | C34 | 68μF, 20%, 25V, Tantalum capacitor (2917) | 1 | AVX TCJE686M025R0050 |
+| 17 | C36, C37 | 22µF, 10%, 25V, X7R, Ceramic capacitor (1210) | 2 | MURATA GRM32ER71E226KE15 |
+| 18 | C41 | 47nF, 10%, 50V, X7R, Ceramic capacitor (0402) | 1 | TDK C1005X7R1H473K |
+| 19 | D2 | SCHOTTKY DIODE PIV=100V; IF=1A | 1 | DIODES INCORPORATED DFLS1100-7 |
+| 20 | L1 | INDUCTOR, 6.8µH, 18.5A (11mm x 11mm), 8.9mΩ | 1 | COILCRAFT XAL1010-682ME |
+| 21 | Q1 | N-CHANNEL POWER MOSFET (PowerPAK® SO-8) PD-(6.25W); I-(95A); V-(100V) | 1 | VISHAY SIR170DP-T1-RE3 |
+| 22 | Q3, Q4 | N-CHANNEL POWER MOSFET (PowerPAK®SO-8) PD-(6.25W); I-(60A); V-(80V) | 2 | VISHAY SIR826ADP-T1-GE3 |
+| 23 | Q6 | N-CHANNEL SMALL-SIGNAL MOSFET (SOT-723) PD-(0.15W); I-(0.25A); V-(20V) | 1 | TOSHIBA SSM3K37MFV |
+|  | R1 | RESISTOR, 158KΩ, 1% (0603), 0.1W | 1 | VISHAY DALE CRCW0603158KFK |
+| 24 25 | R2 | RESISTOR, 13KΩ, 1% (0603), 0.1W | 1 | VISHAY DALE CRCW060313K0FK |
+| 27 | R4 | RESISTOR, 11KΩ, 1% (0402), 0.0625W | 1 | VISHAY DALE CRCW040211K0FK |
+| 28 | R5 | RESISTOR, 47KΩ, 1% (0402), 0.0625W | 1 | VISHAY DALE CRCW040247K0FK |
+| 29 | R6 | RESISTOR, 84.5KΩ, 1% (0402), 0.0625W | 1 | VISHAY DALE CRCW040284K5FK |
+| 30 | R7 | RESISTOR, 127KΩ, 1% (0402), 0.1W | 1 | PANASONIC ERJ-2RKF1273 |
+| 31 | R8 | RESISTOR, 80.6KΩ, 1% (0402), 0.1W | 1 | PANASONIC ERJ-2RKF8062 |
+| 32 | R9 | RESISTOR, 45.3KΩ, 1% (0402), 0.0625W | 1 | PANASONIC ERJ-2RKF4532 |
+| 33 | R11, R15, R28 | RESISTOR, 0Ω, 5% (0402), 0.0625W | 3 | YAGEO PHYCOMP RC0402JR-070RL |
+| 34 | R12 | RESISTOR, 23.7KΩ, 1% (0402), 0.1W | 1 | PANASONIC ERJ-2RKF2372 |
+| 35 | R13, R14 | RESISTOR, 10KΩ, 1% (0402), 0.0625W | 2 | YAGEO PHYCOMP RC0402FR-0710KL |
+| 36 | R16 | RESISTOR, 22.6KΩ, 1% (0402), 0.0625W | 1 | VISHAY DALE CRCW040222K6FK |
+| 37 | R17, R19 | RESISTOR, 1Ω, 1% (0402), 0.0625W |  | VISHAY DALE CRCW04021R00FK |
+| 38 | R21 | RESISTOR, 4.99KΩ, 1% (0805), 0.125W | 2 1 | VISHAY DALE CRCW08054K99FK |
+| 39 | R22 | RESISTOR, 576KΩ, 1% (0402), 0.0625W | 1 | VISHAY DALE CRCW0402576KFK |
+| 40 | R26 | RESISTOR, 40.2Ω, 1% (0402), 0.0625W | 1 | VISHAY DALE CRCW040240R2FK |
+| 41 | R27 | RESISTOR, 0.005Ω, 1% (2512), 1W | 1 | VISHAY DALE WSL25125L000F |
+| 42 | R30 | RESISTOR, 137KΩ, 1% (0402), 0.0625W | 1 | PANASONIC ERJ-2RKF1373 |
+| 43 | R31 | RESISTOR, 9.09KΩ, 1% (0402), 0.0625W | 1 | VISHAY DALE CRCW04029K09FK |
+| 44 | U1 | SYNCHRONOUS STEP-DOWN LEAD-ACID BATTERY CHARGER CONTROLLER | 1 | MAX17702ATG+ |
+| 45 | DCIN, PGND, PGND2, VOUT | (TQFN24-EP 4mm x 4mm) BANANA JACK (5.2mm DIA X 5.5mm LENGTH) | 4 | KEY STONE 575-4 |
+| 46 | ILIM_EXT | TEST POINT, PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; | 1 | KEY STONE 5000 |
+| 47 | J1-J4 | 3-pin header (0.1' centers) | 4 | SULLINS PEC03SAAN |
+| 48 | - | SHUNTS | 4 | SULLINS STC02SYAN |
+| 49 | RT1 | THERMISTOR, NTC, 47KOHM, 1%, 4108K (B25°C-85°C) THROUGH HOLE-RADIAL LEAD | 1 (Separate Packout with EV kit) | MURATA NXFT15WB473FA2B150 |
+| 50 | RT2 | THERMISTOR PTC 5KOHM, 1%, THROUGH HOLE-RADIAL LEAD | 1 (Separate Packout with EV kit) | VISHAY TFPTL15L5001FL2 |
+| 51 | C4-C8, C10, C32, C33, C45, C49-C51 | OPTIONAL: 4.7µF, 10%, 100V, X7R, Ceramic capacitor (1206) | 12 | MURATA GRM31CZ72A475KE11 |
+| 52 | L2 | OPTIONAL: INDUCTOR, 5.6µH, 12.6A (6.7mm x 6.5mm), 11.7mΩ | 1 |  |
+| 53 | C46, | OPEN: CAPACITOR (0402) | 0 | COILCRAFT XGL6060-562ME |
+|  | C30, |  |  |  |
+| 54 | C47 C35 | OPEN: TANTALUM CAPACITOR (2917) | 0 |  |
+| 55 | C38, C44 | OPEN: CAPACITOR (1210) | 0 |  |
+| 56 | C54, C55 | OPEN: CAPACITOR (1206) | 0 |  |
+|  |  | OPEN: (7mmx8.5mm) |  |  |
+| 57 58 | C56 D1 D3 | ALUMINUM-ELECTROLYTIC CAPACITOR OPEN: SOD-523F OPEN: SCHOTTKY DIODE (SMB) | 0 0 0 |  |
+| 59 60 | Q2, Q5 R18, R20, | OPEN: PowerPAK®SO-8 OPEN: RESISTOR (0402) | 0 |  |
+| 61 | R10, R29 |  | 0 |  |
 
-| DEFAULT JUMPER TABLE   | DEFAULT JUMPER TABLE   |
-|------------------------|------------------------|
-| JUMPER                 | SHUNT POSITION         |
-| J1, J2, J3, J4         | 1-2                    |
+| DEFAULT JUMPER TABLE | DEFAULT JUMPER TABLE |
+| - | - |
+| JUMPER | SHUNT POSITION |
+| J1, J2, J3, J4 | 1-2 |
 
 ## Evaluates: MAX17702 in 13.8V Lead-Acid Battery Charger Application
 
@@ -573,11 +573,11 @@ MAX17702EVKITA#-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                           | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 4/21            | Initial Release                                                                                                                                                                                       | -               |
-|                 1 | 1/22            | Updated Features , Equipment Setup and Test Procedure , and Detailed Description sections, Typical Operating Characteristics 1, 2, 12, 13, 15, and 16, Bill of Materials, Schematic , and PCB Layouts | 1-6, 8-15       |
-|                 2 | 2/22            | Updated Table 1 and Table 2                                                                                                                                                                           | 4               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/21 | Initial Release | - |
+| 1 | 1/22 | Updated Features , Equipment Setup and Test Procedure , and Detailed Description sections, Typical Operating Characteristics 1, 2, 12, 13, 15, and 16, Bill of Materials, Schematic , and PCB Layouts | 1-6, 8-15 |
+| 2 | 2/22 | Updated Table 1 and Table 2 | 4 |
 
 <!-- image -->
 

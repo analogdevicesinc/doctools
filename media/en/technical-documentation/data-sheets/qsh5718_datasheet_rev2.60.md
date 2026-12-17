@@ -151,29 +151,29 @@ These two-phase hybrid stepper motors are optimized for microstepping and give a
 
 Table 2.1: Specifications of QSH5718-41-28-055, QSH5718-51-28-101, QSH5718-56-28-126, and QSH5718-76-28-189
 
-| Specifications                             | Paramet er   | Units   | QSH5718    | QSH5718    | QSH5718   | QSH5718    |
-|--------------------------------------------|--------------|---------|------------|------------|-----------|------------|
-| Specifications                             | Paramet er   | Units   | -41-28-055 | -51-28-101 | 56-28-126 | -76-28-189 |
-| Number of Leads                            |              | N˚      | 4          | 4          | 4         | 4          |
-| Step Angle                                 |              | ˚       | 1.8        | 1.8        | 1.8       | 1.8        |
-| Step Angle Accuracy                        |              | %       | 5          | 5          | 5         | 5          |
-| Rated Voltage                              | V RATED      | V       | 2          | 2.3        | 2.5       | 3.2        |
-| Rated Phase Current                        | I RMS RATED  | A       | 2.8        | 2.8        | 2.8       | 2.8        |
-| Phase Resistance at 20°C                   | R COIL       | Ω       | 0.7        | 0.83       | 0.9       | 1.13       |
-| Phase Inductance (typ.)                    |              | mH      | 1.4        | 2.2        | 2.5       | 3.6        |
-| Holding Torque                             |              | Nm      | 0.55       | 1.01       | 1.26      | 1.89       |
-| Detent Torque                              |              | Nm      | 0.020      | 0.035      | 0.039     | 0.066      |
-| Rotor Inertia                              |              | g cm 2  | 120        | 275        | 300       | 480        |
-| Insulation Class                           |              |         | B          | B          | B         | B          |
-| Max. applicable voltage                    |              | V       | 75         | 75         | 75        | 75         |
-| Max. radial force (20mm from front flange) |              | N       | 75         | 75         | 75        | 75         |
-| Max. axial force                           |              | N       | 15         | 15         | 15        | 15         |
-| Weight                                     |              | kg      | 0.45       | 0.65       | 0.7       | 1          |
-| Length                                     |              | mm      | 41         | 51         | 56        | 76         |
-| Temp. Rise (rated current, 2 phase on)     |              | ˚C      | +80 max    | +80 max    | +80 max   | +80 max    |
-| Ambient Temperature                        |              | ˚C      | -20 +50    | -20 +50    | -20 +50   | -20 +50    |
-| Winding thermal time constant              |              | min     | 22         | 22         | 24        | 30         |
-| Surface thermal time constant              |              | min     | 30         | 30         | 33        | 39         |
+| Specifications | Paramet er | Units | QSH5718 | QSH5718 | QSH5718 | QSH5718 |
+| - | - | - | - | - | - | - |
+| Specifications | Paramet er | Units | -41-28-055 | -51-28-101 | 56-28-126 | -76-28-189 |
+| Number of Leads |  | N˚ | 4 | 4 | 4 | 4 |
+| Step Angle |  | ˚ | 1.8 | 1.8 | 1.8 | 1.8 |
+| Step Angle Accuracy |  | % | 5 | 5 | 5 | 5 |
+| Rated Voltage | V RATED | V | 2 | 2.3 | 2.5 | 3.2 |
+| Rated Phase Current | I RMS RATED | A | 2.8 | 2.8 | 2.8 | 2.8 |
+| Phase Resistance at 20°C | R COIL | Ω | 0.7 | 0.83 | 0.9 | 1.13 |
+| Phase Inductance (typ.) |  | mH | 1.4 | 2.2 | 2.5 | 3.6 |
+| Holding Torque |  | Nm | 0.55 | 1.01 | 1.26 | 1.89 |
+| Detent Torque |  | Nm | 0.020 | 0.035 | 0.039 | 0.066 |
+| Rotor Inertia |  | g cm 2 | 120 | 275 | 300 | 480 |
+| Insulation Class |  |  | B | B | B | B |
+| Max. applicable voltage |  | V | 75 | 75 | 75 | 75 |
+| Max. radial force (20mm from front flange) |  | N | 75 | 75 | 75 | 75 |
+| Max. axial force |  | N | 15 | 15 | 15 | 15 |
+| Weight |  | kg | 0.45 | 0.65 | 0.7 | 1 |
+| Length |  | mm | 41 | 51 | 56 | 76 |
+| Temp. Rise (rated current, 2 phase on) |  | ˚C | +80 max | +80 max | +80 max | +80 max |
+| Ambient Temperature |  | ˚C | -20 +50 | -20 +50 | -20 +50 | -20 +50 |
+| Winding thermal time constant |  | min | 22 | 22 | 24 | 30 |
+| Surface thermal time constant |  | min | 30 | 30 | 33 | 39 |
 
 ## 3 Order Codes
 
@@ -181,12 +181,12 @@ The length of the motor is specified without the length of the axis. For the tot
 
 Table 3.1: Order codes
 
-| Order code        | Description                          | Dimensions (mm 3 )   | Length       |
-|-------------------|--------------------------------------|----------------------|--------------|
-| QSH5718-41-28-055 | QMot stepper motor 57mm 2.8A, 0.55Nm | 56.5 x 56.5 x 41     | 300mm+/-10mm |
-| QSH5718-51-28-101 | QMot stepper motor 57mm 2.8A, 1.01Nm | 56.5 x 56.5 x 51     | 300mm+/-10mm |
-| QSH5718-56-28-126 | QMot stepper motor 57mm 2.8A, 1.26Nm | 56.5 x 56.5 x 56     | 300mm+/-10mm |
-| QSH5718-76-28-189 | QMot stepper motor 57mm 2.8A, 1.89Nm | 56.5 x 56.5 x 76     | 300mm+/-10mm |
+| Order code | Description | Dimensions (mm 3 ) | Length |
+| - | - | - | - |
+| QSH5718-41-28-055 | QMot stepper motor 57mm 2.8A, 0.55Nm | 56.5 x 56.5 x 41 | 300mm+/-10mm |
+| QSH5718-51-28-101 | QMot stepper motor 57mm 2.8A, 1.01Nm | 56.5 x 56.5 x 51 | 300mm+/-10mm |
+| QSH5718-56-28-126 | QMot stepper motor 57mm 2.8A, 1.26Nm | 56.5 x 56.5 x 56 | 300mm+/-10mm |
+| QSH5718-76-28-189 | QMot stepper motor 57mm 2.8A, 1.89Nm | 56.5 x 56.5 x 76 | 300mm+/-10mm |
 
 ## 4 Mechanical Dimensions
 
@@ -196,12 +196,12 @@ Table 3.1: Order codes
 
 Figure 4.1: Dimensions of QSH5718. All values in mm.
 
-| Motor              |   Length (mm) |
-|--------------------|---------------|
-| QSH5718-41-28- 055 |            41 |
-| QSH5718-51-28- 101 |            51 |
-| QSH5718-56-28- 126 |            56 |
-| QSH5718-76-28- 189 |            76 |
+| Motor | Length (mm) |
+| - | - |
+| QSH5718-41-28- 055 | 41 |
+| QSH5718-51-28- 101 | 51 |
+| QSH5718-56-28- 126 | 56 |
+| QSH5718-76-28- 189 | 76 |
 
 ## 4.2 Leadwire Configuration
 
@@ -209,12 +209,12 @@ Figure 4.1: Dimensions of QSH5718. All values in mm.
 
 Figure 4.2: Leadwire configuration
 
-| Cable type 1   | Gauge        | Coil   | Function           |
-|----------------|--------------|--------|--------------------|
-| Black          | UL1430 AWG22 | A      | Motor coil A pin 1 |
-| Green          | UL1430 AWG22 | A-     | Motor coil A pin 2 |
-| Red            | UL1430 AWG22 | B      | Motor coil B pin 1 |
-| Blue           | UL1430 AWG22 | B-     | Motor coil B pin 2 |
+| Cable type 1 | Gauge | Coil | Function |
+| - | - | - | - |
+| Black | UL1430 AWG22 | A | Motor coil A pin 1 |
+| Green | UL1430 AWG22 | A- | Motor coil A pin 2 |
+| Red | UL1430 AWG22 | B | Motor coil B pin 1 |
+| Blue | UL1430 AWG22 | B- | Motor coil B pin 2 |
 
 ## 5 Torque Figures
 
@@ -272,17 +272,17 @@ Basically, the motor torque is proportional to the motor current if the current 
 
 Table 6.1: Motor current settings
 
-| Percentage of rated current   | Percentage of motor torque   | Percentage of static motor power dissipation   | Comment                                                                              |
-|-------------------------------|------------------------------|------------------------------------------------|--------------------------------------------------------------------------------------|
-| 150%                          | ≤150%                        | 225%                                           | Limit operation to a few seconds                                                     |
-| 125%                          | 125%                         | 156%                                           | Operation possible for a limited time                                                |
-| 100%                          | 100%                         | 100% = 2 * I RMS_RATED * R COIL                | Normal operation                                                                     |
-| 85%                           | 85%                          | 72%                                            | Normal operation                                                                     |
-| 75%                           | 75%                          | 56%                                            | Normal operation                                                                     |
-| 50%                           | 50%                          | 25%                                            | Reduced microstep exactness due to torque reducing in the magnitude of detent torque |
-| 38%                           | 38%                          | 14%                                            | - ' -                                                                                |
-| 25%                           | 25%                          | 6%                                             | - ' -                                                                                |
-| 0%                            | see detent torque            | 0%                                             | Motor might lose position if the application's friction is too low                   |
+| Percentage of rated current | Percentage of motor torque | Percentage of static motor power dissipation | Comment |
+| - | - | - | - |
+| 150% | ≤150% | 225% | Limit operation to a few seconds |
+| 125% | 125% | 156% | Operation possible for a limited time |
+| 100% | 100% | 100% = 2 * I RMS_RATED * R COIL | Normal operation |
+| 85% | 85% | 72% | Normal operation |
+| 75% | 75% | 56% | Normal operation |
+| 50% | 50% | 25% | Reduced microstep exactness due to torque reducing in the magnitude of detent torque |
+| 38% | 38% | 14% | - ' - |
+| 25% | 25% | 6% | - ' - |
+| 0% | see detent torque | 0% | Motor might lose position if the application's friction is too low |
 
 ## 6.2.1 Choosing the optimum current setting
 
@@ -312,11 +312,11 @@ For a chopper driver, consider the following corner values for the driver supply
 
 Table 6.2: Driver supply voltage considerations
 
-| Parameter                           | Value                                  | Comment                                                                                                                                                                                                        |
-|-------------------------------------|----------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Minimum driver supply voltage       | 2 * U COIL_NOM                         | Very limited motor velocity. Only slow movement without torque reduction. Chopper noise might become audible.                                                                                                  |
-| Optimum driver supply voltage       | ≥ 4 * U COIL_NOM and ≤ 22 * U COIL_NOM | Choose the best fitting voltage in this range using the motor torque curve and the driver data. You can scale the torque curve proportionally to the actual driver supply voltage.                             |
-| Maximum rated driver supply voltage | 25 * U COIL_NOM                        | When exceeding this value, the magnetic switching losses in the motor reach a relevant magnitude and the motor might get too hot at nominal current. Thus, there is no benefit in further raising the voltage. |
+| Parameter | Value | Comment |
+| - | - | - |
+| Minimum driver supply voltage | 2 * U COIL_NOM | Very limited motor velocity. Only slow movement without torque reduction. Chopper noise might become audible. |
+| Optimum driver supply voltage | ≥ 4 * U COIL_NOM and ≤ 22 * U COIL_NOM | Choose the best fitting voltage in this range using the motor torque curve and the driver data. You can scale the torque curve proportionally to the actual driver supply voltage. |
+| Maximum rated driver supply voltage | 25 * U COIL_NOM | When exceeding this value, the magnetic switching losses in the motor reach a relevant magnitude and the motor might get too hot at nominal current. Thus, there is no benefit in further raising the voltage. |
 
 ## 6.3.1 Determining if the given driver voltage is sufficient
 
@@ -354,12 +354,12 @@ While the motor performance curves are depicted for fullstepping and halfsteppin
 
 Table 6.3: Comparing microstepping and fullstepping
 
-| Driver Scheme                                                 | Resolution                                | Velocity range                                                          | Torque                                                                   | Comments                                                              |
-|---------------------------------------------------------------|-------------------------------------------|-------------------------------------------------------------------------|--------------------------------------------------------------------------|-----------------------------------------------------------------------|
-| Fullstepping                                                  | 200 steps per rotation                    | Low to very high. Skip resonance areas in low to medium velocity range. | Full torque if dampener used, otherwise reduced torque in resonance area | Audible noise especially at low velocities                            |
-| Halfstepping                                                  | 200 steps per rotation * 2                | Low to very high. Skip resonance areas in low to medium velocity range. | Full torque if dampener used, otherwise reduced torque in resonance area | Audible noise especially at low velocities                            |
-| Microstepping                                                 | 200 * (number of microsteps) per rotation | Low to high.                                                            | Reduced torque at very high velocity                                     | Low noise, smooth motor behavior                                      |
-| Mixed: Micro- stepping and full- stepping for high velocities | 200 * (number of microsteps) per rotation | Low to very high.                                                       | Full torque                                                              | At high velocities, there is no audible difference for full- stepping |
+| Driver Scheme | Resolution | Velocity range | Torque | Comments |
+| - | - | - | - | - |
+| Fullstepping | 200 steps per rotation | Low to very high. Skip resonance areas in low to medium velocity range. | Full torque if dampener used, otherwise reduced torque in resonance area | Audible noise especially at low velocities |
+| Halfstepping | 200 steps per rotation * 2 | Low to very high. Skip resonance areas in low to medium velocity range. | Full torque if dampener used, otherwise reduced torque in resonance area | Audible noise especially at low velocities |
+| Microstepping | 200 * (number of microsteps) per rotation | Low to high. | Reduced torque at very high velocity | Low noise, smooth motor behavior |
+| Mixed: Micro- stepping and full- stepping for high velocities | 200 * (number of microsteps) per rotation | Low to very high. | Full torque | At high velocities, there is no audible difference for full- stepping |
 
 Microstepping gives the best performance for most applications and can be considered as state-of-the art. However, fullstepping  allows  some  ten  percent  higher  motor  velocities,  when  compared  to  microstepping.  A  combination  of microstepping at low and medium velocities and fullstepping at high velocities gives best performance at all velocities and is most universal. Most Trinamic driver modules support all three modes.
 
@@ -377,17 +377,17 @@ A resonance dampener might be required if the resonance frequencies cannot be sk
 
 Table 7.1: Documentation revision
 
-|   Version | Comment         | Description                                                                                                                         |
-|-----------|-----------------|-------------------------------------------------------------------------------------------------------------------------------------|
-|      1    | Initial Release |                                                                                                                                     |
-|      1.01 | 20-Jun-07       | Chapter 0 Optimum motor settings added                                                                                              |
-|      1.02 | 24-Oct-07       | Torque figures corrected                                                                                                            |
-|      1.03 | 13-Nov-07       | Chapter 6.4 Back EMF (BEMF) added                                                                                                   |
-|      1.04 | 2008-04-01      | New picture added, minor corrections                                                                                                |
-|      2    | 2009-05-14      | New version of the document with QSH5718-41-28-055/ -51-28-101/-56-28-126/-76-28-189 included                                       |
-|      2.1  | 2010-SEP-25     | Dimensions of QSH5718-41-28-055/-51-28-101/-56-28-126/ -76-28-189 corrected. Torque characteristics of QSH5718-56-28-126 corrected. |
-|      2.2  | 2010-OCT-18     | Information about outdated motors delighted.                                                                                        |
-|      2.3  | 2011-APR-12     | Drawing of dimensions with D-Cut and rear hole completed, new front page                                                            |
-|      2.4  | 2019-DEC-11     | Motor wire type updated to UL1430 Motor drawing updated.                                                                            |
-|      2.5  | 2020-AUG-13     | Motor cable length information added. Thermal time constant information added.                                                      |
-|      2.6  | 2023-APR-24     | Typos and layout corrected.                                                                                                         |
+| Version | Comment | Description |
+| - | - | - |
+| 1 | Initial Release |  |
+| 1.01 | 20-Jun-07 | Chapter 0 Optimum motor settings added |
+| 1.02 | 24-Oct-07 | Torque figures corrected |
+| 1.03 | 13-Nov-07 | Chapter 6.4 Back EMF (BEMF) added |
+| 1.04 | 2008-04-01 | New picture added, minor corrections |
+| 2 | 2009-05-14 | New version of the document with QSH5718-41-28-055/ -51-28-101/-56-28-126/-76-28-189 included |
+| 2.1 | 2010-SEP-25 | Dimensions of QSH5718-41-28-055/-51-28-101/-56-28-126/ -76-28-189 corrected. Torque characteristics of QSH5718-56-28-126 corrected. |
+| 2.2 | 2010-OCT-18 | Information about outdated motors delighted. |
+| 2.3 | 2011-APR-12 | Drawing of dimensions with D-Cut and rear hole completed, new front page |
+| 2.4 | 2019-DEC-11 | Motor wire type updated to UL1430 Motor drawing updated. |
+| 2.5 | 2020-AUG-13 | Motor cable length information added. Thermal time constant information added. |
+| 2.6 | 2023-APR-24 | Typos and layout corrected. |

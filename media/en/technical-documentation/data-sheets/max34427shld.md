@@ -24,8 +24,8 @@ The MAX34427 Shield EV kit provides the hardware and software  graphical  user  
 
 ## MAX34427 EV Kit Files
 
-| FILE              | DESCRIPTION                         |
-|-------------------|-------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX34427EVKIT.exe | Installs EV kit files onto computer |
 
 Ordering Information appears at end of data sheet.
@@ -74,14 +74,14 @@ Figure 1. MAX34427Shield EV Kit Board Connections
 
 ## Table 1. Jumper Connection Guide
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                 |
-|----------|------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | System VDD is powered by a +3.3V supply from Arm® Mbed ™ platform for Arduino®/PICO.                                                        |
-| JU1      | 2-3              | System VDD is powered by VDD_EXT test pin using an external power supply.                                                                   |
-| JU2      | 1-2*             | System VIO is powered by a +3.3V supply from Arm® Mbed ™ platform for Arduino®/PICO.                                                        |
-| JU2      | 2-3              | System VIO is powered by VIO_EXT test pin using an external power supply.                                                                   |
-| JU3      | 1-2              | Connects RESET Pin to Arm® Mbed ™ platform for Arduino®/PICO using level translator circuit to realize VIO voltage range from 1.6V to 3.6V. |
-| JU3      | 2-3*             | Connects RESET Pin to Arm® Mbed ™ platform for Arduino®/PICO without the level translator circuit at default VIO voltage of 3.3V.           |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | System VDD is powered by a +3.3V supply from Arm® Mbed ™ platform for Arduino®/PICO. |
+| JU1 | 2-3 | System VDD is powered by VDD_EXT test pin using an external power supply. |
+| JU2 | 1-2* | System VIO is powered by a +3.3V supply from Arm® Mbed ™ platform for Arduino®/PICO. |
+| JU2 | 2-3 | System VIO is powered by VIO_EXT test pin using an external power supply. |
+| JU3 | 1-2 | Connects RESET Pin to Arm® Mbed ™ platform for Arduino®/PICO using level translator circuit to realize VIO voltage range from 1.6V to 3.6V. |
+| JU3 | 2-3* | Connects RESET Pin to Arm® Mbed ™ platform for Arduino®/PICO without the level translator circuit at default VIO voltage of 3.3V. |
 
 ## Detailed Description
 
@@ -131,8 +131,8 @@ Figure 3. MAX34427 Shield EV Kit GUI -Control/Registers Tab
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX34427SHLD# | EV Kit |
 
 #Denotes RoHS-compliant.
@@ -141,16 +141,16 @@ Figure 3. MAX34427 Shield EV Kit GUI -Control/Registers Tab
 
 ## MAX34427 EV Kit Bill of Materials
 
-|   ITE M | REF_DES                                                                                               | DNI/ DNP   |   QT Y | MFG PART #                                                         | MANUFACTURER                       | VALUE          | DESCRIPTION                                                                                                             |
-|---------|-------------------------------------------------------------------------------------------------------|------------|--------|--------------------------------------------------------------------|------------------------------------|----------------|-------------------------------------------------------------------------------------------------------------------------|
-|       1 | C1, C2, C6, C7, C10, C12                                                                              | -          |      6 | C0603C104K8RAC                                                     | KEMET                              | 0.1UF          | CAP; SMT (0603); 0.1UF; 10%; 10V; X7R; CERAMIC                                                                          |
-|       2 | C3, C4                                                                                                | -          |      2 | GRM188Z71A106KA 73                                                 | MURATA                             | 10UF           | CAP; SMT (0603); 10UF; 10%; 10V; X7R; CERAMIC ;                                                                         |
-|       3 | C9, C11                                                                                               | -          |      2 | GRM188R71C103K A01; ECJ1VB1C10; CL10B103KO8NNN; GCJ188R71C103KA 01 | MURATA; PANASONIC; SAMSUNG; MURATA | 0.01UF         | CAP; SMT (0603); 0.01UF; 10%; 16V; X7R; CERAMIC                                                                         |
-|       4 | GND, GND1, GND2                                                                                       | -          |      3 | 5011                                                               | KEYSTONE                           | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-|       5 | IN1A+_U2, IN1A-_U2, IN1B+_U1, IN1B-_U1, IN2A+_U2, IN2A-_U2, IN2B+_U1, IN2B-_U1, RESET/AD DR, SCL, SDA | -          |     11 | 5012                                                               | KEYSTONE                           | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-|       6 | JU1-JU3                                                                                               | -          |      3 | PBC03SAAN                                                          | SULLINS                            | PBC03SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC                                        |
-|       7 | P1                                                                                                    | -          |      1 | SSQ-110-04-G-S                                                     | SAMTEC                             | SSQ-110-04-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 10PINS ;                                              |
-|       8 | P2, P4                                                                                                | -          |      2 | SSQ-108-04-G-S                                                     | SAMTEC                             | SSQ-108-04-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 8PINS ;                                               |
+| ITE M | REF_DES | DNI/ DNP | QT Y | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1, C2, C6, C7, C10, C12 | - | 6 | C0603C104K8RAC | KEMET | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 10V; X7R; CERAMIC |
+| 2 | C3, C4 | - | 2 | GRM188Z71A106KA 73 | MURATA | 10UF | CAP; SMT (0603); 10UF; 10%; 10V; X7R; CERAMIC ; |
+| 3 | C9, C11 | - | 2 | GRM188R71C103K A01; ECJ1VB1C10; CL10B103KO8NNN; GCJ188R71C103KA 01 | MURATA; PANASONIC; SAMSUNG; MURATA | 0.01UF | CAP; SMT (0603); 0.01UF; 10%; 16V; X7R; CERAMIC |
+| 4 | GND, GND1, GND2 | - | 3 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 5 | IN1A+_U2, IN1A-_U2, IN1B+_U1, IN1B-_U1, IN2A+_U2, IN2A-_U2, IN2B+_U1, IN2B-_U1, RESET/AD DR, SCL, SDA | - | 11 | 5012 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 6 | JU1-JU3 | - | 3 | PBC03SAAN | SULLINS | PBC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC |
+| 7 | P1 | - | 1 | SSQ-110-04-G-S | SAMTEC | SSQ-110-04-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 10PINS ; |
+| 8 | P2, P4 | - | 2 | SSQ-108-04-G-S | SAMTEC | SSQ-108-04-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 8PINS ; |
 
 Evaluates: MAX34427
 
@@ -158,17 +158,17 @@ Evaluates: MAX34427
 
 ## Evaluates: MAX34427
 
-|   9 | P3                                                  | -   |   1 | SSQ-106-04-G-S                                                  | SAMTEC                                 | SSQ-106-04-G-S     | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 6PINS ;                                |
-|-----|-----------------------------------------------------|-----|-----|-----------------------------------------------------------------|----------------------------------------|--------------------|----------------------------------------------------------------------------------------------------------|
-|  10 | P5, P6                                              | -   |   2 | PPPC101LFBN-RC                                                  | SULLINS ELECTRONICS CORP.              | PPPC101LFBN- RC    | CONNECTOR; FEMALE; THROUGH HOLE; HEADER CONNECTOR; STRAIGHT; 10PINS                                      |
-|  11 | Q1                                                  | -   |   1 | BSS806NH6327XTS A1                                              | INFINEON                               | BSS806NH6327X TSA1 | TRAN; N-CHANNEL ENHANCEMENT MODE FIELD EFFECT TRANSISTOR; NCH; SOT-23; PD-(0.5W); I- (2.3A); V-(20V)     |
-|  12 | Q2                                                  | -   |   1 | DMG1013UW                                                       | DIODES INCORPORATED                    | DMG1013UW          | TRAN; P-CHANNEL ENHANCEMENT MODE MOSFET; PCH; SOT- 323; PD-(0.31W); I-(- 0.82A); V-(-20V)                |
-|  13 | R1, R7                                              | -   |   2 | CRCW060310K0FK; ERJ- 3EKF1002;AC0603F R- 0710KL;RMCF0603F T10K0 | VISHAY DALE;PANASONIC; YAGEO           | 10K                | RES; SMT (0603); 10K; 1%; +/-100PPM/DEGC; 0.1000W                                                        |
-|  14 | R1A, R1B, R2A, R2B, R5A, R5B, R6A, R6B, R8, R9, R11 | -   |  11 | CRCW06030000Z0                                                  | VISHAY DALE                            | 0                  | RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W                                                              |
-|  15 | R3                                                  | -   |   1 | RMCF0603FT3K24                                                  | STACKPOLE ELECTRONICS INC.             | 3.24K              | RES; SMT (0603); 3.24K; 1%; +/- 100PPM/DEGC; 0.1000W                                                     |
-|  16 | R3A, R3B, R7A, R7B                                  | -   |   4 | ERJ-M1WSF10M                                                    | PANASONIC                              | 0.01               | RESISTOR; 2512; 0.01 OHM; 1%; 100PPM; 1W; METAL STRIP                                                    |
-|  17 | SU1-SU3                                             | -   |   3 | S1100-B;SX1100- B;STC02SYAN                                     | KYCON;KYCON;SUL LINS ELECTRONICS CORP. | SX1100-B           | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHO SPHOR BRONZE CONTACT=GOLD PLATED |
-|  18 | U1                                                  | -   |   1 | MAX34427_TDFN                                                   | MAXIM                                  | MAX34427_TDF N     | EVKIT PART - IC; MAX34427; TDFN12-                                                                       |
+| 9 | P3 | - | 1 | SSQ-106-04-G-S | SAMTEC | SSQ-106-04-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 6PINS ; |
+| - | - | - | - | - | - | - | - |
+| 10 | P5, P6 | - | 2 | PPPC101LFBN-RC | SULLINS ELECTRONICS CORP. | PPPC101LFBN- RC | CONNECTOR; FEMALE; THROUGH HOLE; HEADER CONNECTOR; STRAIGHT; 10PINS |
+| 11 | Q1 | - | 1 | BSS806NH6327XTS A1 | INFINEON | BSS806NH6327X TSA1 | TRAN; N-CHANNEL ENHANCEMENT MODE FIELD EFFECT TRANSISTOR; NCH; SOT-23; PD-(0.5W); I- (2.3A); V-(20V) |
+| 12 | Q2 | - | 1 | DMG1013UW | DIODES INCORPORATED | DMG1013UW | TRAN; P-CHANNEL ENHANCEMENT MODE MOSFET; PCH; SOT- 323; PD-(0.31W); I-(- 0.82A); V-(-20V) |
+| 13 | R1, R7 | - | 2 | CRCW060310K0FK; ERJ- 3EKF1002;AC0603F R- 0710KL;RMCF0603F T10K0 | VISHAY DALE;PANASONIC; YAGEO | 10K | RES; SMT (0603); 10K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 14 | R1A, R1B, R2A, R2B, R5A, R5B, R6A, R6B, R8, R9, R11 | - | 11 | CRCW06030000Z0 | VISHAY DALE | 0 | RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W |
+| 15 | R3 | - | 1 | RMCF0603FT3K24 | STACKPOLE ELECTRONICS INC. | 3.24K | RES; SMT (0603); 3.24K; 1%; +/- 100PPM/DEGC; 0.1000W |
+| 16 | R3A, R3B, R7A, R7B | - | 4 | ERJ-M1WSF10M | PANASONIC | 0.01 | RESISTOR; 2512; 0.01 OHM; 1%; 100PPM; 1W; METAL STRIP |
+| 17 | SU1-SU3 | - | 3 | S1100-B;SX1100- B;STC02SYAN | KYCON;KYCON;SUL LINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHO SPHOR BRONZE CONTACT=GOLD PLATED |
+| 18 | U1 | - | 1 | MAX34427_TDFN | MAXIM | MAX34427_TDF N | EVKIT PART - IC; MAX34427; TDFN12- |
 
 Analog Devices | 7
 
@@ -176,16 +176,16 @@ Analog Devices | 7
 
 ## Evaluates: MAX34427
 
-|    |                          |     |    |                              |                       |                  | EP; PACKAGE OUTLINE DRAWING: 21-0664; LAND PATTERN DRAWING: 90-0397; PACKAGE CODE: TD1233+1C          |
-|----|--------------------------|-----|----|------------------------------|-----------------------|------------------|-------------------------------------------------------------------------------------------------------|
-| 19 | U2                       | -   |  1 | MAX34427_WLP                 | MAXIM                 | MAX34427_WLP     | EVKIT PART - IC; MAX34427; WLP; PACKAGE OUTLINE DRAWING: 21-0009; PACKAGE CODE: W121C2+1              |
-| 20 | U3                       | -   |  1 | NLSX4378ABFCT1G              | ON SEMICONDUCTOR      | NLSX4378ABFC T1G | IC; TRANS; 4-BIT 24 MB/S DUAL-SUPPLY LEVEL TRANSLATOR; UBUMP12                                        |
-| 21 | VDD_EXT, VIO_EXT         | -   |  2 | 5010                         | KEYSTONE              | N/A              | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
-| 22 | PCB                      | -   |  1 | MAX34427SHIELD               | MAXIM                 | PCB              | PCB:MAX34427SHIELD                                                                                    |
-| 23 | R4A, R4B, R8A, R8B       | DNP |  0 | ERJ-M1WSF10M                 | PANASONIC             | 0.01             | RESISTOR; 2512; 0.01 OHM; 1%; 100PPM; 1W; METAL STRIP                                                 |
-| 24 | R6                       | DNP |  0 | CRCW0603118KFK; ERJ-3EKF1183 | VISHAY DALE;PANASONIC | 118K             | RES; SMT (0603); 118K; 1%; +/-100PPM/DEGC; 0.1000W                                                    |
-| 25 | C1A-C4A, C1B-C4B, C5, C8 | DNP |  0 | N/A                          | N/A                   | OPEN             | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                                                              |
-| 26 | R12                      | DNP |  0 | N/A                          | N/A                   | OPEN             | PACKAGE OUTLINE 0603 RESISTOR                                                                         |
+|  |  |  |  |  |  |  | EP; PACKAGE OUTLINE DRAWING: 21-0664; LAND PATTERN DRAWING: 90-0397; PACKAGE CODE: TD1233+1C |
+| - | - | - | - | - | - | - | - |
+| 19 | U2 | - | 1 | MAX34427_WLP | MAXIM | MAX34427_WLP | EVKIT PART - IC; MAX34427; WLP; PACKAGE OUTLINE DRAWING: 21-0009; PACKAGE CODE: W121C2+1 |
+| 20 | U3 | - | 1 | NLSX4378ABFCT1G | ON SEMICONDUCTOR | NLSX4378ABFC T1G | IC; TRANS; 4-BIT 24 MB/S DUAL-SUPPLY LEVEL TRANSLATOR; UBUMP12 |
+| 21 | VDD_EXT, VIO_EXT | - | 2 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| 22 | PCB | - | 1 | MAX34427SHIELD | MAXIM | PCB | PCB:MAX34427SHIELD |
+| 23 | R4A, R4B, R8A, R8B | DNP | 0 | ERJ-M1WSF10M | PANASONIC | 0.01 | RESISTOR; 2512; 0.01 OHM; 1%; 100PPM; 1W; METAL STRIP |
+| 24 | R6 | DNP | 0 | CRCW0603118KFK; ERJ-3EKF1183 | VISHAY DALE;PANASONIC | 118K | RES; SMT (0603); 118K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 25 | C1A-C4A, C1B-C4B, C5, C8 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR |
+| 26 | R12 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 RESISTOR |
 
 ## MAX34427 EV Kit Schematic
 
@@ -223,9 +223,9 @@ MAX34427 EV Kit PCB Layout -Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 6/22            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/22 | Initial release | - |
 
 <!-- image -->
 

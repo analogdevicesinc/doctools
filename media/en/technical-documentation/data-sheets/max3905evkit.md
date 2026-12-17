@@ -5,31 +5,31 @@ The  MAX3905  evaluation  kit  (EV  Kit)  is  an  assembled demonstration  board
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Component List
 
-| DESIGNATION                     |   QTY | DESCRIPTION                                   |
-|---------------------------------|-------|-----------------------------------------------|
-| C1, C2                          |     2 | 0.047 µ F ± 10% ceramic capacitors (0402)     |
-| C3-C5, C9                       |     4 | 0.1 µ F ± 10% ceramic capacitors (0402)       |
-| C6                              |     1 | 0.1 µ F ± 10% ceramic capacitor (0603)        |
-| C8                              |     1 | 0.47 µ F ± 10% ceramic capacitor (0603)       |
-| C10, C11                        |     2 | Not Installed                                 |
-| C22                             |     1 | 10 µ F tantalum capacitor                     |
-| C23                             |     1 | 0.01 µ F ± 10% ceramic capacitor (0603)       |
-| J1-J4                           |     4 | SMA connectors, tab contact, edge mount       |
-| J18, J19, TP1- TP3, TP5, TP7    |     7 | Test points Digi-Key 5000K-ND                 |
-| JP1, JP3, JP5 -JP13, JP16, JP17 |    13 | 2-pin headers, 0.1in centers                  |
-| JP2                             |     1 | 3-pin + 1-pin header, 0.1in centers           |
-| JP18                            |     1 | VCSEL (Not Installed)                         |
-| L1                              |     1 | 1 H inductor Coilcraft 1008CS-102XKB          |
-| R1, R11-R13                     |     4 | 49.9 Ω ± 1% resistors (1206)                  |
-| R2, R5, R9                      |     3 | 49.9 Ω ± 1% resistors (0603)                  |
-| R3                              |     1 | 16.2k Ω ± 1% resistor (0603)                  |
-| R4                              |     1 | 29.4k Ω ± 1% resistor (0603)                  |
-| R6                              |     1 | 10k Ω ± 1% resistor (0603)                    |
-| R7                              |     1 | 4.99 Ω ± 1% resistor (0603)                   |
-| R10                             |     1 | Not Installed                                 |
-| U1                              |     1 | MAX3905* (packaged in 32 QFN for EV Kit only) |
-| None                            |       | MAX3905 evaluation circuit board, rev A       |
-| None                            |       | MAX3905 data sheet                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 0.047 µ F ± 10% ceramic capacitors (0402) |
+| C3-C5, C9 | 4 | 0.1 µ F ± 10% ceramic capacitors (0402) |
+| C6 | 1 | 0.1 µ F ± 10% ceramic capacitor (0603) |
+| C8 | 1 | 0.47 µ F ± 10% ceramic capacitor (0603) |
+| C10, C11 | 2 | Not Installed |
+| C22 | 1 | 10 µ F tantalum capacitor |
+| C23 | 1 | 0.01 µ F ± 10% ceramic capacitor (0603) |
+| J1-J4 | 4 | SMA connectors, tab contact, edge mount |
+| J18, J19, TP1- TP3, TP5, TP7 | 7 | Test points Digi-Key 5000K-ND |
+| JP1, JP3, JP5 -JP13, JP16, JP17 | 13 | 2-pin headers, 0.1in centers |
+| JP2 | 1 | 3-pin + 1-pin header, 0.1in centers |
+| JP18 | 1 | VCSEL (Not Installed) |
+| L1 | 1 | 1 H inductor Coilcraft 1008CS-102XKB |
+| R1, R11-R13 | 4 | 49.9 Ω ± 1% resistors (1206) |
+| R2, R5, R9 | 3 | 49.9 Ω ± 1% resistors (0603) |
+| R3 | 1 | 16.2k Ω ± 1% resistor (0603) |
+| R4 | 1 | 29.4k Ω ± 1% resistor (0603) |
+| R6 | 1 | 10k Ω ± 1% resistor (0603) |
+| R7 | 1 | 4.99 Ω ± 1% resistor (0603) |
+| R10 | 1 | Not Installed |
+| U1 | 1 | MAX3905* (packaged in 32 QFN for EV Kit only) |
+| None |  | MAX3905 evaluation circuit board, rev A |
+| None |  | MAX3905 data sheet |
 
 <!-- image -->
 
@@ -45,19 +45,19 @@ Features
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_ Ordering Information
 
-| PART          | TEMP. RANGE           | IC PACKAGE   |
-|---------------|-----------------------|--------------|
-| MAX3905 EVKIT | -40 ° C to +140 ° C** | 32 QFN       |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3905 EVKIT | -40 ° C to +140 ° C** | 32 QFN |
 
 **Junction Temperature for die; EV Kit materials should not be heated beyond 85 C.
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-448-9411 | 843-448-1943 |
-| Digi-Key   | 218-681-6674 | 218-681-3380 |
-| Murata     | 770-436-1300 | 770-436-3030 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-448-9411 | 843-448-1943 |
+| Digi-Key | 218-681-6674 | 218-681-3380 |
+| Murata | 770-436-1300 | 770-436-3030 |
 
 Note: Please  indicate  that  you  are  using  the  MAX3905 when ordering from these suppliers.
 
@@ -97,27 +97,27 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Jumper and Test Point Descriptions
 
-| NAME                                   | TYPE                 | SHUNT POSITION   | DESCRIPTION                                                                                                                |
-|----------------------------------------|----------------------|------------------|----------------------------------------------------------------------------------------------------------------------------|
-| DIFF (JP1)                             | 2-pin header         | OPEN             | Enables TTL data input IN_TTL                                                                                              |
-| DIFF (JP1)                             | 2-pin header         | SHUNT (GND)      | Enables differential data inputs IN+ and IN-                                                                               |
-| 3DB (JP2)                              | 3-pin + 1-pin header | OPEN             | Enables low power mode                                                                                                     |
-| 3DB (JP2)                              | 3-pin + 1-pin header | NORMAL POWER     | Enables normal power mode                                                                                                  |
-| 3DB (JP2)                              | 3-pin + 1-pin header | LOW POWER        | Connects 3DB pad to VCC with a 29.4k Ω resistor. Enables low power mode when 4.75V ≤ VCC ≤ 5.25V.                          |
-| 3DB (JP2)                              | 3-pin + 1-pin header | NORMAL POWER 5V  | Connects 3DB pad to VCC with a 16.2k Ω resistor. Enables normal power mode when 4.75V ≤ VCC ≤ 5.25V.                       |
-| JP3                                    | 2-pin header         | OPEN             | For electrical evaluation, a bias voltage 0.9V ≤ V BIAS ≤ VCC should be applied at this jumper to turn on the output stage |
-| JP3                                    | 2-pin header         | SHUNT (VCC)      | Applies an output stage bias voltage of VCC                                                                                |
-| DT01 and DT02 (JP5 and JP6)            | 2-pin headers        | OPEN             | Sets the DT0 bit low                                                                                                       |
-| DT01 and DT02 (JP5 and JP6)            | 2-pin headers        | SHUNT (VCC)      | Sets the DT0 bit high                                                                                                      |
-| MOD1 and MOD2 (JP8 and JP7)            | 2-pin headers        | OPEN             | Sets the MOD bit low                                                                                                       |
-| MOD1 and MOD2 (JP8 and JP7)            | 2-pin headers        | SHUNT (VCC)      | Sets the MOD bit high                                                                                                      |
-| TC1, TC2 and TC3 (JP9, JP10, and JP11) | 2-pin headers        | OPEN             | Sets the TC bit low                                                                                                        |
-| TC1, TC2 and TC3 (JP9, JP10, and JP11) | 2-pin headers        | SHUNT (GND)      | Sets the TC bit high                                                                                                       |
-| LOW1 and LOW2 (JP12 and JP13)          | 2-pin headers        | OPEN             | Sets the LOW bit low                                                                                                       |
-| LOW1 and LOW2 (JP12 and JP13)          | 2-pin headers        | SHUNT (GND)      | Sets the LOW bit high                                                                                                      |
-| SQEN (JP16)                            | 2-pin header         | OPEN             | Enables squelch                                                                                                            |
-| SQEN (JP16)                            | 2-pin header         | SHUNT (GND)      | Disables squelch                                                                                                           |
-| TEMPSENS (TP1)                         | Test Point           | -                | Monitors voltage on the TEMPSENS pad, corresponding to the junction temperature of the die.                                |
+| NAME | TYPE | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| DIFF (JP1) | 2-pin header | OPEN | Enables TTL data input IN_TTL |
+| DIFF (JP1) | 2-pin header | SHUNT (GND) | Enables differential data inputs IN+ and IN- |
+| 3DB (JP2) | 3-pin + 1-pin header | OPEN | Enables low power mode |
+| 3DB (JP2) | 3-pin + 1-pin header | NORMAL POWER | Enables normal power mode |
+| 3DB (JP2) | 3-pin + 1-pin header | LOW POWER | Connects 3DB pad to VCC with a 29.4k Ω resistor. Enables low power mode when 4.75V ≤ VCC ≤ 5.25V. |
+| 3DB (JP2) | 3-pin + 1-pin header | NORMAL POWER 5V | Connects 3DB pad to VCC with a 16.2k Ω resistor. Enables normal power mode when 4.75V ≤ VCC ≤ 5.25V. |
+| JP3 | 2-pin header | OPEN | For electrical evaluation, a bias voltage 0.9V ≤ V BIAS ≤ VCC should be applied at this jumper to turn on the output stage |
+| JP3 | 2-pin header | SHUNT (VCC) | Applies an output stage bias voltage of VCC |
+| DT01 and DT02 (JP5 and JP6) | 2-pin headers | OPEN | Sets the DT0 bit low |
+| DT01 and DT02 (JP5 and JP6) | 2-pin headers | SHUNT (VCC) | Sets the DT0 bit high |
+| MOD1 and MOD2 (JP8 and JP7) | 2-pin headers | OPEN | Sets the MOD bit low |
+| MOD1 and MOD2 (JP8 and JP7) | 2-pin headers | SHUNT (VCC) | Sets the MOD bit high |
+| TC1, TC2 and TC3 (JP9, JP10, and JP11) | 2-pin headers | OPEN | Sets the TC bit low |
+| TC1, TC2 and TC3 (JP9, JP10, and JP11) | 2-pin headers | SHUNT (GND) | Sets the TC bit high |
+| LOW1 and LOW2 (JP12 and JP13) | 2-pin headers | OPEN | Sets the LOW bit low |
+| LOW1 and LOW2 (JP12 and JP13) | 2-pin headers | SHUNT (GND) | Sets the LOW bit high |
+| SQEN (JP16) | 2-pin header | OPEN | Enables squelch |
+| SQEN (JP16) | 2-pin header | SHUNT (GND) | Disables squelch |
+| TEMPSENS (TP1) | Test Point | - | Monitors voltage on the TEMPSENS pad, corresponding to the junction temperature of the die. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

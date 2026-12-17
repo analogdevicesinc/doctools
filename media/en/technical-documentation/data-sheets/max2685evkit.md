@@ -5,31 +5,31 @@ The MAX2685 evaluation kit (EV kit) simplifies testing of the MAX2685. This EV k
 
 ## Component List
 
-| DESIGNATION                              |   QTY | DESCRIPTION                                    |
-|------------------------------------------|-------|------------------------------------------------|
-| C1, C3, C5, C17                          |     4 | 0.1µF ceramic capacitors                       |
-| C2, C14, C15                             |     0 | Not installed                                  |
-| C4, C8                                   |     2 | 47pF ceramic capacitors                        |
-| C6, C7, C10                              |     2 | 330pF ceramic capacitors                       |
-| C9                                       |     1 | 3.3pF ceramic capacitor                        |
-| C11, C18                                 |     2 | 6pF ±0.1pF ceramic capacitors                  |
-| C12                                      |     1 | 1000pF ceramic capacitor                       |
-| C13                                      |     1 | 12pF ±0.1pF ceramic capacitor                  |
-| C16                                      |     1 | 10µF tantalum capacitor AVX TAJC106K016        |
-| L1                                       |     1 | 12nH inductor Toko LL1608-SH12NK               |
-| L2                                       |     1 | 680nH ±5% inductor Coilcraft 1008CS-681XJBC 5% |
-| L3                                       |     1 | 820nH ±5% inductor Coilcraft 1008CS-821XJBC 5% |
-| L4                                       |     1 | Not installed                                  |
-| R1, R2                                   |     2 | 1k Ω resistors                                 |
-| R3                                       |     1 | 75 Ω resistor                                  |
-| R4                                       |     1 | 15k Ω resistor                                 |
-| R5                                       |     1 | 0 Ω resistor                                   |
-| R6, R7, R8                               |     3 | Not installed                                  |
-| IFOUT+, IFOUT-, LNAIN, LNAOUT, LO, MIXIN |     6 | SMA connectors (PC edge mount)                 |
-| JU1, JU2                                 |     2 | 3-pin headers                                  |
-| GND, V CC                                |     2 | Eyelets                                        |
-| U1                                       |     1 | MAX2685EEE (16-pin QSOP)                       |
-| None                                     |     1 | MAX2685 PC board                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C5, C17 | 4 | 0.1µF ceramic capacitors |
+| C2, C14, C15 | 0 | Not installed |
+| C4, C8 | 2 | 47pF ceramic capacitors |
+| C6, C7, C10 | 2 | 330pF ceramic capacitors |
+| C9 | 1 | 3.3pF ceramic capacitor |
+| C11, C18 | 2 | 6pF ±0.1pF ceramic capacitors |
+| C12 | 1 | 1000pF ceramic capacitor |
+| C13 | 1 | 12pF ±0.1pF ceramic capacitor |
+| C16 | 1 | 10µF tantalum capacitor AVX TAJC106K016 |
+| L1 | 1 | 12nH inductor Toko LL1608-SH12NK |
+| L2 | 1 | 680nH ±5% inductor Coilcraft 1008CS-681XJBC 5% |
+| L3 | 1 | 820nH ±5% inductor Coilcraft 1008CS-821XJBC 5% |
+| L4 | 1 | Not installed |
+| R1, R2 | 2 | 1k Ω resistors |
+| R3 | 1 | 75 Ω resistor |
+| R4 | 1 | 15k Ω resistor |
+| R5 | 1 | 0 Ω resistor |
+| R6, R7, R8 | 3 | Not installed |
+| IFOUT+, IFOUT-, LNAIN, LNAOUT, LO, MIXIN | 6 | SMA connectors (PC edge mount) |
+| JU1, JU2 | 2 | 3-pin headers |
+| GND, V CC | 2 | Eyelets |
+| U1 | 1 | MAX2685EEE (16-pin QSOP) |
+| None | 1 | MAX2685 PC board |
 
 <!-- image -->
 
@@ -42,9 +42,9 @@ The MAX2685 evaluation kit (EV kit) simplifies testing of the MAX2685. This EV k
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE    | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX2685EVKIT | -40°C to +85°C | 16 QSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2685EVKIT | -40°C to +85°C | 16 QSOP |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
 

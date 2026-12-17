@@ -5,36 +5,36 @@ The MAX3814 evaluation kit (EV kit) simplifies evaluation of the MAX3814 TMDS eq
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX3814EVKIT | 0 ° C to +70 ° C | 32 TQFP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3814EVKIT | 0 ° C to +70 ° C | 32 TQFP |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                 |
-|---------------|-------|-------------------------------------------------------------|
-| C1-C6, C11    |     7 | 0.1µF chip capacitors (0603)                                |
-| C7            |     1 | 0.47µF chip capacitor (0603)                                |
-| C8            |     1 | 10µF chip capacitor (0603)                                  |
-| C9            |     1 | 1000pF chip capacitor (0603)                                |
-| C10           |     1 | 22µF capacitor (0805)                                       |
-| C12           |     1 | 100µF capacitor (1210)                                      |
-| J1, J2        |     2 | HDMI connectors Molex 500284-1927                           |
-| J3            |     1 | Power jack, 2.1mm CUI PJ-002A                               |
-| J4, J5        |     2 | Test points Digi-Key 5000K-ND                               |
-| JU1, JU2, JU3 |     3 | Jumper block, 3 pins 0.1in spacing                          |
-| L1            |     1 | 3.3µH inductor Coilcraft MSS5131-332MX                      |
-| R1-R4, R7-R10 |     8 | 200 , ±1% chip resistors (0603)                             |
-| R5, R11       |     2 | 0 , ±1% chip resistor (0603)                                |
-| R6, R12       |     2 | (open)                                                      |
-| R13           |     1 | 100 ± 1% chip resistor (0603)                               |
-| R14           |     1 | 10k ± 1% chip resistor (0603)                               |
-| U1, U4        |     2 | MAX3814CHJ+                                                 |
-| U2, U3        |     2 | DVI connector Molex 74320-1000                              |
-| U5            |     1 | MAX1556ETB                                                  |
-| U6            |     1 | MAX6346XR46-T                                               |
-| U7            |     1 | 5V wall plug switching power supply CUI DPS050200UPS-P5P-SZ |
-| -             |     1 | MAX3814 DVI/HDMI+ Equalizer Rev A Evaluation Board          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C6, C11 | 7 | 0.1µF chip capacitors (0603) |
+| C7 | 1 | 0.47µF chip capacitor (0603) |
+| C8 | 1 | 10µF chip capacitor (0603) |
+| C9 | 1 | 1000pF chip capacitor (0603) |
+| C10 | 1 | 22µF capacitor (0805) |
+| C12 | 1 | 100µF capacitor (1210) |
+| J1, J2 | 2 | HDMI connectors Molex 500284-1927 |
+| J3 | 1 | Power jack, 2.1mm CUI PJ-002A |
+| J4, J5 | 2 | Test points Digi-Key 5000K-ND |
+| JU1, JU2, JU3 | 3 | Jumper block, 3 pins 0.1in spacing |
+| L1 | 1 | 3.3µH inductor Coilcraft MSS5131-332MX |
+| R1-R4, R7-R10 | 8 | 200 , ±1% chip resistors (0603) |
+| R5, R11 | 2 | 0 , ±1% chip resistor (0603) |
+| R6, R12 | 2 | (open) |
+| R13 | 1 | 100 ± 1% chip resistor (0603) |
+| R14 | 1 | 10k ± 1% chip resistor (0603) |
+| U1, U4 | 2 | MAX3814CHJ+ |
+| U2, U3 | 2 | DVI connector Molex 74320-1000 |
+| U5 | 1 | MAX1556ETB |
+| U6 | 1 | MAX6346XR46-T |
+| U7 | 1 | 5V wall plug switching power supply CUI DPS050200UPS-P5P-SZ |
+| - | 1 | MAX3814 DVI/HDMI+ Equalizer Rev A Evaluation Board |
 
 <!-- image -->
 
@@ -62,11 +62,11 @@ The DVI and HDMI connectors make it difficult to make electrical measurements wi
 
 ## Table 1. Adjustment and Control Descriptions (See Quick Start First)
 
-| NAME   | FUNCTION                                                                   |
-|--------|----------------------------------------------------------------------------|
-| JU3    | Selects external power supply or wall plug switching power supply (WWART). |
-| JU1    | Selects enable/disable for DVI channel.                                    |
-| JU2    | Selects enable/disable for HDMI channel.                                   |
+| NAME | FUNCTION |
+| - | - |
+| JU3 | Selects external power supply or wall plug switching power supply (WWART). |
+| JU1 | Selects enable/disable for DVI channel. |
+| JU2 | Selects enable/disable for HDMI channel. |
 
 ## MAX3814 Evaluation Kit
 

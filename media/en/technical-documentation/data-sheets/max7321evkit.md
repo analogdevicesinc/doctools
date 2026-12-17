@@ -5,24 +5,24 @@ The MAX7321 evaluation kit (EV kit) provides a proven design to evaluate the MAX
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX7321EVKIT+ | EV Kit |
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                      |
-|--------------------------|-------|------------------------------------------------------------------|
-| C1, C3-C10, C17, C23-C26 |    14 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
-| C2, C13, C15             |     3 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M |
-| C11, C12                 |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J   |
-| C14, C16                 |     2 | 1µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J105K  |
-| C18, C19                 |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J   |
-| C20                      |     1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H332K |
-| C21, C22                 |     2 | 10µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J106M |
-| D1                       |     1 | Green LED (0603)                                                 |
-| D2                       |     1 | Red LED, 700nm at 3mcd (T1-3/4)                                  |
-| D3-D6                    |     4 | Red LEDs (0603)                                                  |
-| D7                       |     1 | Yellow LED (1206)                                                |
-| FB1                      |     1 | 0 Ω ±5% resistor (0603)                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3-C10, C17, C23-C26 | 14 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C2, C13, C15 | 3 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M |
+| C11, C12 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J |
+| C14, C16 | 2 | 1µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J105K |
+| C18, C19 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J |
+| C20 | 1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H332K |
+| C21, C22 | 2 | 10µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J106M |
+| D1 | 1 | Green LED (0603) |
+| D2 | 1 | Red LED, 700nm at 3mcd (T1-3/4) |
+| D3-D6 | 4 | Red LEDs (0603) |
+| D7 | 1 | Yellow LED (1206) |
+| FB1 | 1 | 0 Ω ±5% resistor (0603) |
 
 Windows and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -42,65 +42,65 @@ Windows and Windows Vista are registered trademarks of Microsoft Corp.
 
 *EP = Exposed pad.
 
-| DESIGNATION         |   QTY | DESCRIPTION                                               |
-|---------------------|-------|-----------------------------------------------------------|
-| H1                  |     0 | Not installed, 10-pin header (2 x 5)                      |
-| H2, H3              |     2 | 8-pin headers                                             |
-| JU1, JU3            |     2 | Dual-row (2 x 4) 8-pin headers                            |
-| JU2, JU4-JU8        |     6 | 3-pin headers                                             |
-| JUA-JUE             |     0 | Not installed, shorted with PCB trace                     |
-| P1                  |     1 | USB type-B right-angle female receptacle                  |
-| R1, R2, R10-R13     |     6 | 200 Ω ±5% resistors (0603)                                |
-| R3, R8, R9, R14-R17 |     7 | 10k Ω ±5% resistors (0603)                                |
-| R4                  |     1 | 2.2k Ω ±5% resistor (0603)                                |
-| R5                  |     1 | 1.5k Ω ±5% resistor (0603)                                |
-| R6, R7              |     2 | 27 Ω ±5% resistors (0603)                                 |
-| R18-R21             |     4 | 1k Ω ±5% resistors (0603)                                 |
-| R22-R25             |     0 | Not installed, resistors (0603)                           |
-| R26                 |     1 | 20k Ω ±5% resistor (0603)                                 |
-| SW0-SW7             |     8 | Momentary 6mm pushbutton switches                         |
-| U1                  |     1 | I 2 C port expander (16 TQFN-EP*) Maxim MAX7321ATE+       |
-| U2                  |     1 | Low-cost microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| H1 | 0 | Not installed, 10-pin header (2 x 5) |
+| H2, H3 | 2 | 8-pin headers |
+| JU1, JU3 | 2 | Dual-row (2 x 4) 8-pin headers |
+| JU2, JU4-JU8 | 6 | 3-pin headers |
+| JUA-JUE | 0 | Not installed, shorted with PCB trace |
+| P1 | 1 | USB type-B right-angle female receptacle |
+| R1, R2, R10-R13 | 6 | 200 Ω ±5% resistors (0603) |
+| R3, R8, R9, R14-R17 | 7 | 10k Ω ±5% resistors (0603) |
+| R4 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R5 | 1 | 1.5k Ω ±5% resistor (0603) |
+| R6, R7 | 2 | 27 Ω ±5% resistors (0603) |
+| R18-R21 | 4 | 1k Ω ±5% resistors (0603) |
+| R22-R25 | 0 | Not installed, resistors (0603) |
+| R26 | 1 | 20k Ω ±5% resistor (0603) |
+| SW0-SW7 | 8 | Momentary 6mm pushbutton switches |
+| U1 | 1 | I 2 C port expander (16 TQFN-EP*) Maxim MAX7321ATE+ |
+| U2 | 1 | Low-cost microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
 
 1
 
 ## MAX7321 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| U3            |     1 | 93C46 type (64kx16) 3-wire EEPROM (8 SO)                     |
-| U4            |     1 | UART-to-USB converter (32 TQFP)                              |
-| U5            |     1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+T (Top Mark: AEI) |
-| U6            |     1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+T (Top Mark: ADV) |
-| U7            |     1 | Level translator (10 µMAX ® ) Maxim MAX1840EUB+              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U3 | 1 | 93C46 type (64kx16) 3-wire EEPROM (8 SO) |
+| U4 | 1 | UART-to-USB converter (32 TQFP) |
+| U5 | 1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+T (Top Mark: AEI) |
+| U6 | 1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+T (Top Mark: ADV) |
+| U7 | 1 | Level translator (10 µMAX ® ) Maxim MAX1840EUB+ |
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                             |
-|---------------|-------|---------------------------------------------------------|
-| Y1            |     1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM1600000E18FAF |
-| Y2            |     1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL6000000E18FAF  |
-| -             |     8 | Shunts (JU1-JU8)                                        |
-| -             |     1 | PCB: MAX7321 Evaluation Kit+                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Y1 | 1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM1600000E18FAF |
+| Y2 | 1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL6000000E18FAF |
+| - | 8 | Shunts (JU1-JU8) |
+| - | 1 | PCB: MAX7321 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE                 |
-|-----------------------|--------------|-------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com   |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX7321 when contacting these component suppliers.
 
 ## MAX7321 EV Kit Files
 
-| FILE                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX7321.EXE         | Application program                        |
-| FTD2XX.INF          | USB device driver file                     |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX7321.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -140,28 +140,28 @@ To read from P0-P7, press the Read Byte button. To read P0-P7 and their respecti
 
 Table 1. MAX7321 EV Kit Jumper Descriptions (JU1-JU8)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                     |
-|----------|------------------|-------------------------------------------------------------------------------------------------|
-| JU1      | 1-2              | AD0 connects to GND                                                                             |
-| JU1      | 3-4              | AD0 connects to SCL                                                                             |
-| JU1      | 5-6              | AD0 connects to V+                                                                              |
-| JU1      | 7-8*             | AD0 connects to SDA                                                                             |
-| JU2      | 1-2*             | V+ is powered from the on-board +3.3V supply                                                    |
-| JU2      | 2-3              | V+ is powered from an external supply                                                           |
-| JU3      | 1-2              | AD2 connects to GND                                                                             |
-| JU3      | 3-4              | AD2 connects to SCL                                                                             |
-| JU3      | 5-6              | AD2 connects to V+                                                                              |
-| JU3      | 7-8*             | AD2 connects to SDA                                                                             |
-| JU4      | 1-2              | VP is powered from an external supply                                                           |
-| JU4      | 2-3*             | VP is powered from the on-board V+ supply                                                       |
-| JU5      | 1-2*             | MAXQ2000 microcontroller-generated SCL                                                          |
-| JU5      | 2-3              | External SCL                                                                                    |
-| JU6      | 1-2*             | MAXQ2000 microcontroller-generated SDA                                                          |
-| JU6      | 2-3              | External SDA                                                                                    |
-| JU7      | 1-2              | Connects D7 to P2 (used to demonstrate that multiple ports can be used to sink higher currents) |
-| JU7      | 2-3*             | Connects D5 to P2                                                                               |
-| JU8      | 1-2              | Connects D7 to P3 (used to demonstrate that multiple ports can be used to sink higher currents) |
-| JU8      | 2-3*             | Connects D6 to P3                                                                               |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | AD0 connects to GND |
+| JU1 | 3-4 | AD0 connects to SCL |
+| JU1 | 5-6 | AD0 connects to V+ |
+| JU1 | 7-8* | AD0 connects to SDA |
+| JU2 | 1-2* | V+ is powered from the on-board +3.3V supply |
+| JU2 | 2-3 | V+ is powered from an external supply |
+| JU3 | 1-2 | AD2 connects to GND |
+| JU3 | 3-4 | AD2 connects to SCL |
+| JU3 | 5-6 | AD2 connects to V+ |
+| JU3 | 7-8* | AD2 connects to SDA |
+| JU4 | 1-2 | VP is powered from an external supply |
+| JU4 | 2-3* | VP is powered from the on-board V+ supply |
+| JU5 | 1-2* | MAXQ2000 microcontroller-generated SCL |
+| JU5 | 2-3 | External SCL |
+| JU6 | 1-2* | MAXQ2000 microcontroller-generated SDA |
+| JU6 | 2-3 | External SDA |
+| JU7 | 1-2 | Connects D7 to P2 (used to demonstrate that multiple ports can be used to sink higher currents) |
+| JU7 | 2-3* | Connects D5 to P2 |
+| JU8 | 1-2 | Connects D7 to P3 (used to demonstrate that multiple ports can be used to sink higher currents) |
+| JU8 | 2-3* | Connects D6 to P3 |
 
 *Default position.
 

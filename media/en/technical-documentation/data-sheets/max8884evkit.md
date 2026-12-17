@@ -11,18 +11,18 @@ The MAX8884 evaluation kit (EV kit) is a fully assembled and  tested  PCB  that 
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                                        |
-|----------------|-------|----------------------------------------------------------------------------------------------------|
-| C1, C3, C5, C6 |     4 | 2.2 F F Q 10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61C225K or Taiyo Yuden LMK107BJ225K |
-| C2             |     1 | 4.7 F F Q 10%, 16V X5R ceramic capacitor (0805) Murata GRM21BR61C475K or Taiyo Yuden EMK212BJ475K  |
-| C4             |     1 | 0.033 F F Q 10%, 16V X5R ceramic capacitor (0402) Murata GRM155R71C333K                            |
-| JU1-JU4        |     4 | 3-pin headers Sullins PTC36SAAN Digi-Key S1012-36-ND                                               |
-| L1             |     1 | 2.2 F H, 1.3A, 80m I inductor FDK MIPF2520D2R2 (2.5mm × 2mm × 1mm)                                 |
-| L2             |     1 | 1 F H, 1.4A, 80m I inductor Taiyo Yuden CKP2520 1R0M (2.5mm × 2mm × 1mm)                           |
-| R1             |     0 | Not installed, resistor (PCB short)                                                                |
-| U1             |     1 | Step-down DC-DC converter and dual LDO linear regulators (16 CSP) Maxim MAX8884YEREKE+T            |
-| -              |     4 | Shunts (see Table 1) Digi-Key S900-ND or equiva- lent                                              |
-| -              |     1 | PCB: MAX8884 EVALUATION KIT+                                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C5, C6 | 4 | 2.2 F F Q 10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61C225K or Taiyo Yuden LMK107BJ225K |
+| C2 | 1 | 4.7 F F Q 10%, 16V X5R ceramic capacitor (0805) Murata GRM21BR61C475K or Taiyo Yuden EMK212BJ475K |
+| C4 | 1 | 0.033 F F Q 10%, 16V X5R ceramic capacitor (0402) Murata GRM155R71C333K |
+| JU1-JU4 | 4 | 3-pin headers Sullins PTC36SAAN Digi-Key S1012-36-ND |
+| L1 | 1 | 2.2 F H, 1.3A, 80m I inductor FDK MIPF2520D2R2 (2.5mm × 2mm × 1mm) |
+| L2 | 1 | 1 F H, 1.4A, 80m I inductor Taiyo Yuden CKP2520 1R0M (2.5mm × 2mm × 1mm) |
+| R1 | 0 | Not installed, resistor (PCB short) |
+| U1 | 1 | Step-down DC-DC converter and dual LDO linear regulators (16 CSP) Maxim MAX8884YEREKE+T |
+| - | 4 | Shunts (see Table 1) Digi-Key S900-ND or equiva- lent |
+| - | 1 | PCB: MAX8884 EVALUATION KIT+ |
 
 Features
 
@@ -43,8 +43,8 @@ Pin-Selectable Output Voltage (LDO1) Low 26µVRMS (typ) Output Noise High 65dB (
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8884EVKIT+ | EV Kit |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim's website at www.maximintegrated.com.
@@ -55,13 +55,13 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Digi-Key Corp.                         | 800-344-4539 | www.digikey.com             |
-| FDK Corp.                              | 408-432-8331 | www.fdk.co.jp               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Digi-Key Corp. | 800-344-4539 | www.digikey.com |
+| FDK Corp. | 408-432-8331 | www.fdk.co.jp |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Sullins Electronics Corp.              | 760-744-0125 | www.sullinselectronics.com  |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
+| Sullins Electronics Corp. | 760-744-0125 | www.sullinselectronics.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
 
 Note: Indicate that you are using the MAX8884 when contacting these component suppliers.
 
@@ -109,13 +109,13 @@ When  the  step-down  and  LDOs  are  all  in  shut  down, the MAX8884Y/MAX8884Z
 
 ## Table 1. Jumper Function (JU1-JU4)
 
-| JUMPER   | LABEL   | SHUNT POSITION              | SHUNT POSITION               |
-|----------|---------|-----------------------------|------------------------------|
-| JUMPER   | LABEL   | 1-2                         | 2-3                          |
-| JU1      | LDO2_EN | Enable LDO2                 | Disable LDO2                 |
-| JU2      | BUCK_EN | Enable step- down converter | Disable step- down converter |
-| JU3      | LDO1_EN | Enable LDO1                 | Disable LDO1                 |
-| JU4      | VSEL    | V OUT = 1.8V, V LDO1 = 2.8V | V OUT = 1.2V, V LDO1 = 1.8V  |
+| JUMPER | LABEL | SHUNT POSITION | SHUNT POSITION |
+| - | - | - | - |
+| JUMPER | LABEL | 1-2 | 2-3 |
+| JU1 | LDO2_EN | Enable LDO2 | Disable LDO2 |
+| JU2 | BUCK_EN | Enable step- down converter | Disable step- down converter |
+| JU3 | LDO1_EN | Enable LDO1 | Disable LDO1 |
+| JU4 | VSEL | V OUT = 1.8V, V LDO1 = 2.8V | V OUT = 1.2V, V LDO1 = 1.8V |
 
 ## MAX8884 Evaluation Kit
 

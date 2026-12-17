@@ -7,11 +7,11 @@ The MAX16029 evaluation kit (EV kit) is designed to evaluate the MAX16029 quad-v
 
 The MAX16029 EV kit comes with the MAX16029 i nstalled,  but  can  also  be  used  to  evaluate  the MAX16030 and MAX16043.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                  |
-|---------------|-------|----------------------------------------------------------------------------------------------|
-| C1            |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0805) TDK C2012X7R1H104K or Taiyo Yuden UMK212BJ104KG |
-| C2-C5         |     0 | Not installed, capacitors (0603)                                                             |
-| C6            |     1 | 0.022µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1H223K Taiyo Yuden TMK107BJ223KA  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0805) TDK C2012X7R1H104K or Taiyo Yuden UMK212BJ104KG |
+| C2-C5 | 0 | Not installed, capacitors (0603) |
+| C6 | 1 | 0.022µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1H223K Taiyo Yuden TMK107BJ223KA |
 
 Features
 
@@ -21,31 +21,31 @@ Features
 
 ## Ordering Information
 
-| PART           | TEMP RANGE    | IC PACKAGE   |
-|----------------|---------------|--------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX16029EVKIT+ | 0°C to +70°C* | 24 TQFN-EP † |
 
 *This limited temperature range is for the EV kit PCB only. The MAX16029 IC temperature range is -40°C to +125°C. † EP = Exposed paddle.
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                             |
-|--------------------|-------|-----------------------------------------|
-| J1, J5-J8, J13     |     6 | 2-pin headers                           |
-| J2, J3, J4, J9-J12 |     7 | 3-pin headers                           |
-| R1-R8              |     0 | Not installed, resistors (0805)         |
-| R9-R13             |     5 | 100k Ω ±1% resistors (0805)             |
-| S1                 |     1 | Momentary tact switch, SPST             |
-| U1                 |     1 | MAX16029TG+                             |
-| -                  |    12 | Shunts, 2 position (see Tables 1 and 2) |
-| -                  |     1 | MAX16029 EV kit PCB                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1, J5-J8, J13 | 6 | 2-pin headers |
+| J2, J3, J4, J9-J12 | 7 | 3-pin headers |
+| R1-R8 | 0 | Not installed, resistors (0805) |
+| R9-R13 | 5 | 100k Ω ±1% resistors (0805) |
+| S1 | 1 | Momentary tact switch, SPST |
+| U1 | 1 | MAX16029TG+ |
+| - | 12 | Shunts, 2 position (see Tables 1 and 2) |
+| - | 1 | MAX16029 EV kit PCB |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| TDK Corp.   | 847-390-4373 | 847-390-4428 | www.component.tdk.com |
-| Taiyo Yuden | 847-925-0888 | 847-925-0899 | www.t-yuden.com       |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| TDK Corp. | 847-390-4373 | 847-390-4428 | www.component.tdk.com |
+| Taiyo Yuden | 847-925-0888 | 847-925-0899 | www.t-yuden.com |
 
 Note: Indicate that you are using the MAX16029 EV kit when contacting these component suppliers.
 
@@ -120,32 +120,32 @@ Table 2. J3 and J4 Jumper FunctionInput Threshold Select
 
 Table 1. J1, J2, and J5-J12 Jumper Function
 
-| JUMPER   | POSITION   | FUNCTION                             |
-|----------|------------|--------------------------------------|
-| J1       | Open       | Capacitor-set reset timeout (22ms)   |
-| J1       | Closed*    | Internally set reset timeout (200ms) |
-| J2       | 1-2        | 10% threshold tolerance              |
-| J2       | 2-3*       | 5% threshold tolerance               |
-| J5-J8    | Open*      | OUT_ pullups disabled                |
-| J5-J8    | Closed     | OUT_ pullups enabled                 |
-| J9-J12   | 1-2*       | OUT_ enabled                         |
-| J9-J12   | 2-3        | OUT_ disabled                        |
-| J13      | Open       | RESET pullup disabled                |
-| J13      | Closed*    | RESET pullup enabled                 |
+| JUMPER | POSITION | FUNCTION |
+| - | - | - |
+| J1 | Open | Capacitor-set reset timeout (22ms) |
+| J1 | Closed* | Internally set reset timeout (200ms) |
+| J2 | 1-2 | 10% threshold tolerance |
+| J2 | 2-3* | 5% threshold tolerance |
+| J5-J8 | Open* | OUT_ pullups disabled |
+| J5-J8 | Closed | OUT_ pullups enabled |
+| J9-J12 | 1-2* | OUT_ enabled |
+| J9-J12 | 2-3 | OUT_ disabled |
+| J13 | Open | RESET pullup disabled |
+| J13 | Closed* | RESET pullup enabled |
 
 <!-- image -->
 
-| J3   | J4   | IN1   | IN2   | IN3   | IN4   |
-|------|------|-------|-------|-------|-------|
-| 2-3* | 2-3* | 3.3V  | 2.5V  | 1.8V  | 1.5V  |
-| 2-3  | 1-2  | 3.3V  | 1.8V  | ADJ   | ADJ   |
-| 2-3  | Open | 3.3V  | 1.5V  | ADJ   | ADJ   |
-| 1-2  | 2-3  | 3.3V  | 1.2V  | 1.8V  | 2.5V  |
-| 1-2  | 1-2  | 2.5V  | 1.8V  | ADJ   | ADJ   |
-| 1-2  | Open | 3.3V  | ADJ   | 2.5V  | ADJ   |
-| Open | 2-3  | 3.3V  | ADJ   | ADJ   | ADJ   |
-| Open | 1-2  | 2.5V  | ADJ   | ADJ   | ADJ   |
-| Open | Open | ADJ   | ADJ   | ADJ   | ADJ   |
+| J3 | J4 | IN1 | IN2 | IN3 | IN4 |
+| - | - | - | - | - | - |
+| 2-3* | 2-3* | 3.3V | 2.5V | 1.8V | 1.5V |
+| 2-3 | 1-2 | 3.3V | 1.8V | ADJ | ADJ |
+| 2-3 | Open | 3.3V | 1.5V | ADJ | ADJ |
+| 1-2 | 2-3 | 3.3V | 1.2V | 1.8V | 2.5V |
+| 1-2 | 1-2 | 2.5V | 1.8V | ADJ | ADJ |
+| 1-2 | Open | 3.3V | ADJ | 2.5V | ADJ |
+| Open | 2-3 | 3.3V | ADJ | ADJ | ADJ |
+| Open | 1-2 | 2.5V | ADJ | ADJ | ADJ |
+| Open | Open | ADJ | ADJ | ADJ | ADJ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

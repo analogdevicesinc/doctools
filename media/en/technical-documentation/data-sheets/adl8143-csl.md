@@ -46,17 +46,17 @@ Figure 1. Functional Block Diagram
 
 ## TABLE OF CONTENTS
 
-| Features................................................................ 1 Commercial Space Features.................................1 Applications........................................................... 1                                                                                       | Absolute Maximum Ratings...................................5 Thermal Resistance........................................... 5 Outgas Testing................................................... 5                                                                                                       |
-|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| General Description...............................................1                                                                                                                                                                                                                                    | Radiation Features.............................................5                                                                                                                                                                                                                                       |
-| Functional Block Diagram......................................1                                                                                                                                                                                                                                        | Electrostatic Discharge (ESD) Ratings...............5                                                                                                                                                                                                                                                  |
-| Specifications........................................................ 3                                                                                                                                                                                                                               | ESD Caution.......................................................5                                                                                                                                                                                                                                    |
-| 8GHz to 10GHz Frequency Range.................... 3                                                                                                                                                                                                                                                    | Pin Configuration and Function Descriptions........ 6                                                                                                                                                                                                                                                  |
-| 10GHz to 14GHz Frequency Range.................. 3                                                                                                                                                                                                                                                     | Typical Performance Characteristics.....................7                                                                                                                                                                                                                                              |
-| DC Specifications...............................................3                                                                                                                                                                                                                                      | Outline Dimensions............................................... 8                                                                                                                                                                                                                                    |
-| Radiation Test and Limit Specifications..............4                                                                                                                                                                                                                                                 | Ordering Guide...................................................8                                                                                                                                                                                                                                     |
-| REVISION HISTORY                                                                                                                                                                                                                                                                                       | REVISION HISTORY                                                                                                                                                                                                                                                                                       |
-| 11/2025-Rev. 0 to Rev. A                                                                                                                                                                                                                                                                               | 11/2025-Rev. 0 to Rev. A                                                                                                                                                                                                                                                                               |
+| Features................................................................ 1 Commercial Space Features.................................1 Applications........................................................... 1 | Absolute Maximum Ratings...................................5 Thermal Resistance........................................... 5 Outgas Testing................................................... 5 |
+| - | - |
+| General Description...............................................1 | Radiation Features.............................................5 |
+| Functional Block Diagram......................................1 | Electrostatic Discharge (ESD) Ratings...............5 |
+| Specifications........................................................ 3 | ESD Caution.......................................................5 |
+| 8GHz to 10GHz Frequency Range.................... 3 | Pin Configuration and Function Descriptions........ 6 |
+| 10GHz to 14GHz Frequency Range.................. 3 | Typical Performance Characteristics.....................7 |
+| DC Specifications...............................................3 | Outline Dimensions............................................... 8 |
+| Radiation Test and Limit Specifications..............4 | Ordering Guide...................................................8 |
+| REVISION HISTORY | REVISION HISTORY |
+| 11/2025-Rev. 0 to Rev. A | 11/2025-Rev. 0 to Rev. A |
 | Changes to Commercial Space Features Section...........................................................................................1 Changes to Table 8..........................................................................................................................................5 | Changes to Commercial Space Features Section...........................................................................................1 Changes to Table 8..........................................................................................................................................5 |
 
 12/2024-Revision 0: Initial Version
@@ -69,20 +69,20 @@ VDD  = 1.5V, I DQ = 35mA, bias resistance (R BIAS ) = 487Ω, and T CASE = 25°C,
 
 Table 1. 8GHz to 10GHz Frequency Range
 
-| Parameter                       | Min   | Typ   | Max   | Unit   | Test Conditions/Comments                                    |
-|---------------------------------|-------|-------|-------|--------|-------------------------------------------------------------|
-| FREQUENCY RANGE                 | 8     |       | 10    | GHz    |                                                             |
-| GAIN                            | 26.5  | 28.5  |       | dB     |                                                             |
-| Gain Variation over Temperature |       | 0.026 |       | dB/°C  |                                                             |
-| NOISE FIGURE                    |       | 1     |       | dB     |                                                             |
-| RETURN LOSS Input (S11)         |       | 11    |       | dB     |                                                             |
-| Output (S22)                    |       | 19    |       | dB     |                                                             |
-| OUTPUT                          |       |       |       |        |                                                             |
-| OP1dB                           | 5.5   | 7.5   |       | dBm    |                                                             |
-| Saturated Output Power (P SAT ) |       | 9     |       | dBm    |                                                             |
-| OIP3                            |       | 19.5  |       | dBm    | Measurement taken at output power (P OUT ) per tone = -6dBm |
-| Second-Order Intercept (OIP2)   |       | 14    |       | dBm    | Measurement taken at P OUT per tone = -6dBm                 |
-| POWER ADDED EFFICIENCY (PAE)    |       | 15.53 |       | %      | Measured at P SAT                                           |
+| Parameter | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| FREQUENCY RANGE | 8 |  | 10 | GHz |  |
+| GAIN | 26.5 | 28.5 |  | dB |  |
+| Gain Variation over Temperature |  | 0.026 |  | dB/°C |  |
+| NOISE FIGURE |  | 1 |  | dB |  |
+| RETURN LOSS Input (S11) |  | 11 |  | dB |  |
+| Output (S22) |  | 19 |  | dB |  |
+| OUTPUT |  |  |  |  |  |
+| OP1dB | 5.5 | 7.5 |  | dBm |  |
+| Saturated Output Power (P SAT ) |  | 9 |  | dBm |  |
+| OIP3 |  | 19.5 |  | dBm | Measurement taken at output power (P OUT ) per tone = -6dBm |
+| Second-Order Intercept (OIP2) |  | 14 |  | dBm | Measurement taken at P OUT per tone = -6dBm |
+| POWER ADDED EFFICIENCY (PAE) |  | 15.53 |  | % | Measured at P SAT |
 
 ## 10GH z TO 14GH z FREQUENCY RANGE
 
@@ -90,34 +90,34 @@ VDD  = 1.5V, I DQ = 35mA, R BIAS = 487Ω, and T CASE = 25°C, unless otherwise n
 
 Table 2. 10GHz to 14GHz Frequency Range Specifications
 
-| Parameter                       | Min   | Typ   | Max   | Unit   | Test Conditions/Comments                    |
-|---------------------------------|-------|-------|-------|--------|---------------------------------------------|
-| FREQUENCY RANGE                 | 10    |       | 14    | GHz    |                                             |
-| GAIN                            | 26.5  | 28.5  |       | dB     |                                             |
-| Gain Variation over Temperature |       | 0.029 |       | dB/°C  |                                             |
-| NOISE FIGURE                    |       | 1.1   |       | dB     |                                             |
-| RETURN LOSS                     |       |       |       |        |                                             |
-| S11                             |       | 17    |       | dB     |                                             |
-| S22                             |       | 15    |       | dB     |                                             |
-| OUTPUT                          |       |       |       |        |                                             |
-| OP1dB                           | 6.5   | 8.5   |       | dBm    |                                             |
-| P SAT                           |       | 10    |       | dBm    |                                             |
-| OIP3                            |       | 22    |       | dBm    | Measurement taken at P OUT per tone = -6dBm |
-| OIP2                            |       | 22.5  |       | dBm    | Measurement taken at P OUT per tone = -6dBm |
-| PAE                             |       | 19.91 |       | %      |                                             |
+| Parameter | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| FREQUENCY RANGE | 10 |  | 14 | GHz |  |
+| GAIN | 26.5 | 28.5 |  | dB |  |
+| Gain Variation over Temperature |  | 0.029 |  | dB/°C |  |
+| NOISE FIGURE |  | 1.1 |  | dB |  |
+| RETURN LOSS |  |  |  |  |  |
+| S11 |  | 17 |  | dB |  |
+| S22 |  | 15 |  | dB |  |
+| OUTPUT |  |  |  |  |  |
+| OP1dB | 6.5 | 8.5 |  | dBm |  |
+| P SAT |  | 10 |  | dBm |  |
+| OIP3 |  | 22 |  | dBm | Measurement taken at P OUT per tone = -6dBm |
+| OIP2 |  | 22.5 |  | dBm | Measurement taken at P OUT per tone = -6dBm |
+| PAE |  | 19.91 |  | % |  |
 
 ## DC SPECIFICATIONS
 
 Table 3. DC Specifications
 
-| Parameter                     | Min   | Typ   | Max   | Unit   |
-|-------------------------------|-------|-------|-------|--------|
-| SUPPLY CURRENT                |       |       |       |        |
-| I DQ                          |       | 35    |       | mA     |
-| Amplifier Current (I DQ_AMP ) |       | 33.2  |       | mA     |
-| R BIAS Current (I RBIAS )     |       | 1.8   |       | mA     |
-| SUPPLY VOLTAGE                |       |       |       |        |
-| V DD                          | 1.2   | 1.5   | 3.5   | V      |
+| Parameter | Min | Typ | Max | Unit |
+| - | - | - | - | - |
+| SUPPLY CURRENT |  |  |  |  |
+| I DQ |  | 35 |  | mA |
+| Amplifier Current (I DQ_AMP ) |  | 33.2 |  | mA |
+| R BIAS Current (I RBIAS ) |  | 1.8 |  | mA |
+| SUPPLY VOLTAGE |  |  |  |  |
+| V DD | 1.2 | 1.5 | 3.5 | V |
 
 ## SPECIFICATIONS
 
@@ -127,33 +127,33 @@ Electrical characteristics at V DD = 1.5V, I DQ = 35mA, R BIAS = 487Ω, and T CA
 
 Table 4. Radiation Test and Limit Specifications
 
-| Parameter       | Min   | Typ   | Max   | Unit   |
-|-----------------|-------|-------|-------|--------|
-| FREQUENCY RANGE | 10    |       | 14    | GHz    |
-| GAIN            | 26.5  | 28.5  |       | dB     |
-| OUTPUT          |       |       |       |        |
-| OP1dB           | 6.5   | 8.5   |       | dBm    |
-| SUPPLY CURRENT  |       |       |       |        |
-| I DQ            |       | 35    |       | mA     |
-| I DQ_AMP        |       | 33.2  |       | mA     |
-| I RBIAS         |       | 1.8   |       | mA     |
-| SUPPLY CURRENT  |       |       |       |        |
-| V DD            | 1.2   | 1.5   | 3.5   | V      |
+| Parameter | Min | Typ | Max | Unit |
+| - | - | - | - | - |
+| FREQUENCY RANGE | 10 |  | 14 | GHz |
+| GAIN | 26.5 | 28.5 |  | dB |
+| OUTPUT |  |  |  |  |
+| OP1dB | 6.5 | 8.5 |  | dBm |
+| SUPPLY CURRENT |  |  |  |  |
+| I DQ |  | 35 |  | mA |
+| I DQ_AMP |  | 33.2 |  | mA |
+| I RBIAS |  | 1.8 |  | mA |
+| SUPPLY CURRENT |  |  |  |  |
+| V DD | 1.2 | 1.5 | 3.5 | V |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
 ## Table 5. Absolute Maximum Ratings
 
-| Parameter                                                                              | Rating          |
-|----------------------------------------------------------------------------------------|-----------------|
-| V DD                                                                                   | 4V              |
-| RF Input Power (RF IN )                                                                | 20dBm           |
-| Continuous Power Dissipation (P DISS ), T CASE = 85°C (Derate 10.6mW/°C Above 85°C)    | 0.95W           |
-| Temperature                                                                            |                 |
-| Storage Range                                                                          | -65°C to +150°C |
-| Operating Range                                                                        | -55°C to +125°C |
-| Quiescent Channel (T CASE = 85°C, V DD = 1.5V, I DQ = 35mA, Input Power (P IN ) = Off) | 89.95°C         |
-| Maximum Channel                                                                        | 175°C           |
+| Parameter | Rating |
+| - | - |
+| V DD | 4V |
+| RF Input Power (RF IN ) | 20dBm |
+| Continuous Power Dissipation (P DISS ), T CASE = 85°C (Derate 10.6mW/°C Above 85°C) | 0.95W |
+| Temperature |  |
+| Storage Range | -65°C to +150°C |
+| Operating Range | -55°C to +125°C |
+| Quiescent Channel (T CASE = 85°C, V DD = 1.5V, I DQ = 35mA, Input Power (P IN ) = Off) | 89.95°C |
+| Maximum Channel | 175°C |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -165,11 +165,11 @@ Thermal performance is directly linked to printed circuit board (PCB) design and
 
 ## Table 6. Thermal Resistance
 
-| Package Type                | θ JC   | Unit   |
-|-----------------------------|--------|--------|
-| CP-8-30                     |        |        |
-| Quiescent, T CASE = 25°C    | 80.4   | °C/W   |
-| Worst Case, 1 T CASE = 85°C | 94.3   | °C/W   |
+| Package Type | θ JC | Unit |
+| - | - | - |
+| CP-8-30 |  |  |
+| Quiescent, T CASE = 25°C | 80.4 | °C/W |
+| Worst Case, 1 T CASE = 85°C | 94.3 | °C/W |
 
 ## OUTGAS TESTING
 
@@ -177,20 +177,20 @@ The criteria used for the acceptance and rejection of materials must be determin
 
 Table 7. Outgas Testing
 
-| Specification (Tested per ASTM E595 -15)   |   Value | Unit   |
-|--------------------------------------------|---------|--------|
-| Total Mass Lost                            |    0.14 | %      |
-| Collected Volatile Condensable Material    |    0.01 | %      |
-| Water Vapor Recovered                      |    0.03 | %      |
+| Specification (Tested per ASTM E595 -15) | Value | Unit |
+| - | - | - |
+| Total Mass Lost | 0.14 | % |
+| Collected Volatile Condensable Material | 0.01 | % |
+| Water Vapor Recovered | 0.03 | % |
 
 ## RADIATION FEATURES
 
 ## Table 8. Radiation Features
 
-| Specifications                                                          | Value   | Unit         |
-|-------------------------------------------------------------------------|---------|--------------|
-| Maximum Total Dose Available (Dose Rate = 50rads to 300rads (Si)/sec) 1 | 100     | krads (Si)   |
-| No SEL Occurs at Effective Linear Energy Transfer (LET) 2               | ≤80     | MeV-cm 2 /mg |
+| Specifications | Value | Unit |
+| - | - | - |
+| Maximum Total Dose Available (Dose Rate = 50rads to 300rads (Si)/sec) 1 | 100 | krads (Si) |
+| No SEL Occurs at Effective Linear Energy Transfer (LET) 2 | ≤80 | MeV-cm 2 /mg |
 
 ## ELECTROSTATIC DISCHARGE (ESD) RATINGS
 
@@ -202,9 +202,9 @@ Human body model (HBM) per ANSI/ESDA/JEDEC JS-001.
 
 ## Table 9. ADL8143-CSL, 8-Lead LFCSP
 
-| ESD Model   | Withstand Threshold (V)   | Class   |
-|-------------|---------------------------|---------|
-| HBM         | ±300                      | 1A      |
+| ESD Model | Withstand Threshold (V) | Class |
+| - | - | - |
+| HBM | ±300 | 1A |
 
 ## ESD CAUTION
 
@@ -220,14 +220,14 @@ Figure 2. Pin Configuration
 
 Table 10. Pin Function Descriptions
 
-| Pin No.    | Mnemonic      | Description                                                                                                                                                                                                                                            |
-|------------|---------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1          | RBIAS         | Bias Setting Resistor. Connect a resistor between RBIAS and VDD to set the I DQ . See the typical application circuit and the recommended bias resistor values for various I DQ values, V DD = 1.5 V table in the ADL8143 data sheet for more details. |
-| 2, 4, 5, 7 | GND           | Ground. Connect the GND pins to a ground plane that has low electrical and thermal impedance.                                                                                                                                                          |
-| 3          | RFIN          | RF Input. The RFIN pin is AC-coupled and matched to 50Ω.                                                                                                                                                                                               |
-| 6          | RFOUT         | RF Output. The RFOUT pin is AC-coupled and matched to 50Ω.                                                                                                                                                                                             |
-| 8          | VDD           | Drain Bias. Connect the VDD pin to the supply voltage.                                                                                                                                                                                                 |
-|            | GROUND PADDLE | Ground Paddle. Connect the ground paddle to a ground plane that has low electrical and thermal impedance.                                                                                                                                              |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1 | RBIAS | Bias Setting Resistor. Connect a resistor between RBIAS and VDD to set the I DQ . See the typical application circuit and the recommended bias resistor values for various I DQ values, V DD = 1.5 V table in the ADL8143 data sheet for more details. |
+| 2, 4, 5, 7 | GND | Ground. Connect the GND pins to a ground plane that has low electrical and thermal impedance. |
+| 3 | RFIN | RF Input. The RFIN pin is AC-coupled and matched to 50Ω. |
+| 6 | RFOUT | RF Output. The RFOUT pin is AC-coupled and matched to 50Ω. |
+| 8 | VDD | Drain Bias. Connect the VDD pin to the supply voltage. |
+|  | GROUND PADDLE | Ground Paddle. Connect the ground paddle to a ground plane that has low electrical and thermal impedance. |
 
 ## TYPICAL PERFORMANCE CHARACTERISTICS
 
@@ -241,10 +241,10 @@ Figure 3. 8-Lead Lead Frame Chip Scale Package [LFCSP] 2mm × 2mm Body and 0.85m
 
 ## ORDERING GUIDE
 
-| Model 1, 2          | Temperature Range   | Package Description                          | Packing Quantity   | Package Option   |
-|---------------------|---------------------|----------------------------------------------|--------------------|------------------|
-| ADL8143ACPZN-CSL    | -55°C to +125°C     | 8-Lead Lead Frame Chip Scale Package [LFCSP] | Tape, 1            | CP-8-30          |
-| ADL8143ACPZN-R7-CSL | -55°C to +125°C     | 8-Lead Lead Frame Chip Scale Package [LFCSP] | Reel, 3000         | CP-8-30          |
+| Model 1, 2 | Temperature Range | Package Description | Packing Quantity | Package Option |
+| - | - | - | - | - |
+| ADL8143ACPZN-CSL | -55°C to +125°C | 8-Lead Lead Frame Chip Scale Package [LFCSP] | Tape, 1 | CP-8-30 |
+| ADL8143ACPZN-R7-CSL | -55°C to +125°C | 8-Lead Lead Frame Chip Scale Package [LFCSP] | Reel, 3000 | CP-8-30 |
 
 - 2 The lead finish of ADL8143ACPZN-CSL and ADL8143ACPZN-R7-CSL is nickel palladium gold.
 

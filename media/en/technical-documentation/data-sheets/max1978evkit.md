@@ -11,12 +11,12 @@ SPI is a trademark of Motorola, Inc.
 
 Windows is a registered trademark of Microsoft Corp.
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                                                  |
-|------------------|-------|--------------------------------------------------------------------------------------------------------------|
-| C1               |     1 | 4.7µF, 6.3V X5R, ceramic capacitor (0805) Murata GRM21BR60J475M Taiyo Yuden JMK212BJ475MG TDK C2012X5R0J475M |
-| C2, C7, C12, C17 |     4 | 1µF, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J105M Taiyo Yuden JMK107BJ105MA TDK C1608X5R1A105K   |
-| C3, C6, C9, C11  |     4 | 10µF, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106K Taiyo Yuden JMK212BJ106MG TDK C2012X5R0J106M  |
-| C4               |     1 | 0.01µF, 16V X7R ceramic capacitor (0402) Murata GRP155R71C103K Taiyo Yuden EMK105BJ103KV TDK C1005X7R1E103K  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 4.7µF, 6.3V X5R, ceramic capacitor (0805) Murata GRM21BR60J475M Taiyo Yuden JMK212BJ475MG TDK C2012X5R0J475M |
+| C2, C7, C12, C17 | 4 | 1µF, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J105M Taiyo Yuden JMK107BJ105MA TDK C1608X5R1A105K |
+| C3, C6, C9, C11 | 4 | 10µF, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106K Taiyo Yuden JMK212BJ106MG TDK C2012X5R0J106M |
+| C4 | 1 | 0.01µF, 16V X7R ceramic capacitor (0402) Murata GRP155R71C103K Taiyo Yuden EMK105BJ103KV TDK C1005X7R1E103K |
 
 - ♦ Circuit Footprint Less than 0.93in 2
 - ♦ Circuit Height Less than 3mm
@@ -35,19 +35,19 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE              |
-|--------------|--------------|-------------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1978EVKIT | 0°C to +70°C | 48 Thin QFN (7mm ✕ 7mm) |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                  |
-|---------------|-------|--------------------------------------------------------------------------------------------------------------|
-| C5            |     0 | Not installed (0402)                                                                                         |
-| C8            |     1 | 0.47µF, 6.3V X7R ceramic capacitor (0603) Murata GRM188R60J474K Taiyo Yuden LMK107BJ474KA TDK C1608X5R1A474K |
-| C10           |     1 | 0.047µF, 10V X7R ceramic capacitor (0402) Murata GRP155R71A473K Taiyo Yuden LMK105BJ473KV TDK C1005X7R1C473K |
-| C16, C21      |     0 | Not installed (0603)                                                                                         |
-| C19           |     1 | 22µF, 6.3V X5R ceramic capacitor (1210) Murata GRM32DR60J226K Taiyo Yuden JMK325BJ226MM TDK C3225X5R0J226M   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C5 | 0 | Not installed (0402) |
+| C8 | 1 | 0.47µF, 6.3V X7R ceramic capacitor (0603) Murata GRM188R60J474K Taiyo Yuden LMK107BJ474KA TDK C1608X5R1A474K |
+| C10 | 1 | 0.047µF, 10V X7R ceramic capacitor (0402) Murata GRP155R71A473K Taiyo Yuden LMK105BJ473KV TDK C1005X7R1C473K |
+| C16, C21 | 0 | Not installed (0603) |
+| C19 | 1 | 22µF, 6.3V X5R ceramic capacitor (1210) Murata GRM32DR60J226K Taiyo Yuden JMK325BJ226MM TDK C3225X5R0J226M |
 
 Component List continued on next page.
 
@@ -63,56 +63,56 @@ Maxim Integrated Products
 
 ## MAX1978 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| C20           |     0 | Not installed (1210)                                              |
-| JU1, JU3, JU4 |     3 | 3-pin headers                                                     |
-| JU2           |     1 | 2-pin header                                                      |
-| L1, L2        |     2 | 3µH, 2.4A inductors Sumida CDRH5D28-3R0NC                         |
-| R1            |     1 | 0.068 Ω ± 1%, 0.5W sense resistor (1206) IRC LRC-LR1206-01-R068-F |
-| R2            |     1 | 49.9k Ω ± 1% resistor (0402)                                      |
-| R3            |     1 | 100k Ω ± 1% resistor (0402)                                       |
-| R4-R8         |     0 | Not installed (0402)                                              |
-| R9            |     1 | 80.6k Ω ± 1% resistor (0603)                                      |
-| R10           |     1 | 69.8k Ω ± 1% resistor (0603)                                      |
-| R11           |     1 | 105k Ω ± 1% resistor (0603)                                       |
-| R12           |     1 | 20k Ω ± 1% resistor (0603)                                        |
-| R13           |     1 | 10k Ω temp coefficient = 25ppm/°C, 0.1% resistor (0805)           |
-| R14           |     1 | 1M Ω ± 5% resistor (0402)                                         |
-| R15           |     1 | 20k Ω ± 5% resistor (0402)                                        |
-| R16           |     1 | 100k Ω ± 5% resistor (0402)                                       |
-| R25, R26      |     2 | 100k Ω ± 5% resistors (0603)                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C20 | 0 | Not installed (1210) |
+| JU1, JU3, JU4 | 3 | 3-pin headers |
+| JU2 | 1 | 2-pin header |
+| L1, L2 | 2 | 3µH, 2.4A inductors Sumida CDRH5D28-3R0NC |
+| R1 | 1 | 0.068 Ω ± 1%, 0.5W sense resistor (1206) IRC LRC-LR1206-01-R068-F |
+| R2 | 1 | 49.9k Ω ± 1% resistor (0402) |
+| R3 | 1 | 100k Ω ± 1% resistor (0402) |
+| R4-R8 | 0 | Not installed (0402) |
+| R9 | 1 | 80.6k Ω ± 1% resistor (0603) |
+| R10 | 1 | 69.8k Ω ± 1% resistor (0603) |
+| R11 | 1 | 105k Ω ± 1% resistor (0603) |
+| R12 | 1 | 20k Ω ± 1% resistor (0603) |
+| R13 | 1 | 10k Ω temp coefficient = 25ppm/°C, 0.1% resistor (0805) |
+| R14 | 1 | 1M Ω ± 5% resistor (0402) |
+| R15 | 1 | 20k Ω ± 5% resistor (0402) |
+| R16 | 1 | 100k Ω ± 5% resistor (0402) |
+| R25, R26 | 2 | 100k Ω ± 5% resistors (0603) |
 
 ## Component List (continued)
 
-| DESIGNATION                                                 | QTY                                                         | DESCRIPTION                                                                                                                          |
-|-------------------------------------------------------------|-------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|
-| SW1                                                         | 1                                                           | Switch, momentary, normally open                                                                                                     |
-| U1                                                          | 1                                                           | MAX1978ETM 48-pin thin QFN-EP*                                                                                                       |
-| None                                                        | 4                                                           | Shunts                                                                                                                               |
-| DAC AND INTERFACE COMPONENTS. REQUIRED ONLY FOR EVALUATION. | DAC AND INTERFACE COMPONENTS. REQUIRED ONLY FOR EVALUATION. | DAC AND INTERFACE COMPONENTS. REQUIRED ONLY FOR EVALUATION.                                                                          |
-| C13, C14, C15                                               | 3                                                           | 0.1µF, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K Taiyo Yuden EMK107BJ104KA TDK C1608X7R1C104K                          |
-| C18                                                         | 0                                                           | Not installed (0603)                                                                                                                 |
-| J1                                                          | 1                                                           | DB25 male right-angle connector                                                                                                      |
-| Q1, Q2, Q3                                                  | 3                                                           | NPN bipolar transistors, SOT23 Central Semiconductor CMPT3904 Diodes Inc. MMBT3904 Fairchild MMBT3904 General Semiconductor MMBT3904 |
-| R17, R18, R19, R23                                          | 4                                                           | 1k Ω ± 5% resistors (0603)                                                                                                           |
-| R20, R21, R22                                               | 3                                                           | 4.7k Ω ± 5% resistors (0603)                                                                                                         |
-| R24                                                         | 1                                                           | 20k Ω potentiometer (multiturn)                                                                                                      |
-| U2                                                          | 1                                                           | MAX5144EUB 10-pin µMAX                                                                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| SW1 | 1 | Switch, momentary, normally open |
+| U1 | 1 | MAX1978ETM 48-pin thin QFN-EP* |
+| None | 4 | Shunts |
+| DAC AND INTERFACE COMPONENTS. REQUIRED ONLY FOR EVALUATION. | DAC AND INTERFACE COMPONENTS. REQUIRED ONLY FOR EVALUATION. | DAC AND INTERFACE COMPONENTS. REQUIRED ONLY FOR EVALUATION. |
+| C13, C14, C15 | 3 | 0.1µF, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K Taiyo Yuden EMK107BJ104KA TDK C1608X7R1C104K |
+| C18 | 0 | Not installed (0603) |
+| J1 | 1 | DB25 male right-angle connector |
+| Q1, Q2, Q3 | 3 | NPN bipolar transistors, SOT23 Central Semiconductor CMPT3904 Diodes Inc. MMBT3904 Fairchild MMBT3904 General Semiconductor MMBT3904 |
+| R17, R18, R19, R23 | 4 | 1k Ω ± 5% resistors (0603) |
+| R20, R21, R22 | 3 | 4.7k Ω ± 5% resistors (0603) |
+| R24 | 1 | 20k Ω potentiometer (multiturn) |
+| U2 | 1 | MAX5144EUB 10-pin µMAX |
 
 ## Component Suppliers
 
-| SUPPLIER                          | PHONE        | FAX          | WEBSITE               |
-|-----------------------------------|--------------|--------------|-----------------------|
-| Central Semiconductor             | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Diodes Inc.                       | 805-446-4800 | 805-381-3899 | www.diodes.com        |
-| Fairchild                         | 888-522-5372 | -            | www.fairchildsemi.com |
-| General Semiconductor             | 760-804-9258 | 760-804-9259 | www.gensemi.com       |
-| International Rectifier Co. (IRC) | 361-992-7900 | 361-992-3377 | www.irctt.com         |
-| Murata                            | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Sumida                            | 847-545-6700 | 847-545-6720 | www.sumida.com        |
-| Taiyo Yuden                       | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK                               | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Diodes Inc. | 805-446-4800 | 805-381-3899 | www.diodes.com |
+| Fairchild | 888-522-5372 | - | www.fairchildsemi.com |
+| General Semiconductor | 760-804-9258 | 760-804-9259 | www.gensemi.com |
+| International Rectifier Co. (IRC) | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Sumida | 847-545-6700 | 847-545-6720 | www.sumida.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Please indicate you are using the MAX1978 when contacting these manufacturers.
 
@@ -184,10 +184,10 @@ The components installed on the MAX1978 EV kit set VMAXV to 1V, for a maximum TE
 
 ## Table 1. Maximum TEC Voltage
 
-|   V TEC(MAX) (V) |   R2 (k Ω ) |   R3 (k Ω ) |
-|------------------|-------------|-------------|
-|                4 |        49.9 |         100 |
-|              2.6 |         130 |         100 |
+| V TEC(MAX) (V) | R2 (k Ω ) | R3 (k Ω ) |
+| - | - | - |
+| 4 | 49.9 | 100 |
+| 2.6 | 130 | 100 |
 
 The voltages on the MAXIP and MAXIN pins set the maximum positive (heating) and negative (cooling) currents through the TEC. Use the following equations to set the currents:
 
@@ -215,19 +215,19 @@ The components installed on the MAX1978 EV kit set the maximum positive current 
 
 Table 2. Maximum Positive TEC Current
 
-|   I TECP(MAX) (A) | R6 (k Ω )   | R7 (k Ω )   |
-|-------------------|-------------|-------------|
-|               2.2 | Short       | Open        |
-|               1.1 | 100         | 100         |
-|               0.7 | 100         | 49.9        |
+| I TECP(MAX) (A) | R6 (k Ω ) | R7 (k Ω ) |
+| - | - | - |
+| 2.2 | Short | Open |
+| 1.1 | 100 | 100 |
+| 0.7 | 100 | 49.9 |
 
 ## Table 3. Maximum Negative TEC Current
 
-|   I TECN(MAX) (A) | R4 (k Ω )   | R5 (k Ω )   |
-|-------------------|-------------|-------------|
-|               2.2 | Short       | Open        |
-|               1.1 | 100         | 100         |
-|               0.7 | 100         | 49.9        |
+| I TECN(MAX) (A) | R4 (k Ω ) | R5 (k Ω ) |
+| - | - | - |
+| 2.2 | Short | Open |
+| 1.1 | 100 | 100 |
+| 0.7 | 100 | 49.9 |
 
 ## Jumper JU1
 
@@ -241,17 +241,17 @@ To drive CTLI directly, remove the shunt on JU2 and apply a DC voltage between 0
 
 Table 4. Jumper Selection
 
-| JUMPER   | JUMPER POSITION   | FUNCTION                                                                             |
-|----------|-------------------|--------------------------------------------------------------------------------------|
-| JU1      | 1-2               | MAX1978 switching frequency is 1MHz.                                                 |
-| JU1      | 2-3*              | MAX1978 switching frequency is 500kHz.                                               |
-| JU2      | Open              | Drive the CTLI pad directly with a DC voltage. Disconnects the thermal-loop circuit. |
-| JU2      | Closed*           | Thermal-control loop is closed. DAC or R24 generates temperature set point.          |
-| JU3      | 1-2               | SHDN = high, MAX1978 enabled.                                                        |
-| JU3      | 2-3*              | SHDN = low, MAX1978 disabled.                                                        |
-| JU4      | 1-2               | DAC generates temperature set point.                                                 |
-| JU4      | 2-3*              | Potentiometer R24 generates temperature set point.                                   |
-| JU4      | Open              | Voltage applied to SET_POINT generates temperature set point.                        |
+| JUMPER | JUMPER POSITION | FUNCTION |
+| - | - | - |
+| JU1 | 1-2 | MAX1978 switching frequency is 1MHz. |
+| JU1 | 2-3* | MAX1978 switching frequency is 500kHz. |
+| JU2 | Open | Drive the CTLI pad directly with a DC voltage. Disconnects the thermal-loop circuit. |
+| JU2 | Closed* | Thermal-control loop is closed. DAC or R24 generates temperature set point. |
+| JU3 | 1-2 | SHDN = high, MAX1978 enabled. |
+| JU3 | 2-3* | SHDN = low, MAX1978 disabled. |
+| JU4 | 1-2 | DAC generates temperature set point. |
+| JU4 | 2-3* | Potentiometer R24 generates temperature set point. |
+| JU4 | Open | Voltage applied to SET_POINT generates temperature set point. |
 
 * Default position
 

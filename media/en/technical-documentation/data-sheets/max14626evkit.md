@@ -7,24 +7,24 @@ The MAX14626 evaluation kit (EV kit) is a fully assembled and tested circuit boa
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C1, C2        |     2 | 1µF ±10%, 50V X5R ceramic capacitors (0805) Taiyo Yuden UMK212BJ105KG-T |
-| JU1-JU8       |     8 | 2-pin single-row headers                                                |
-| R1            |     1 | 200Ω ±1%, 0.5W resistor (1210)                                          |
-| R2            |     1 | 499Ω ±1%, 0.5W resistor (1210)                                          |
-| R3            |     1 | 1kΩ ±1%, 0.5W resistor (1210)                                           |
-| R4            |     1 | 2kΩ ±1%, 0.5W resistor (1210)                                           |
-| R5            |     1 | 5kΩ 1W potentiometer Bourns 3290W-1-502                                 |
-| R6, R7        |     2 | 499Ω ±0.1% resistors (0805)                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 1µF ±10%, 50V X5R ceramic capacitors (0805) Taiyo Yuden UMK212BJ105KG-T |
+| JU1-JU8 | 8 | 2-pin single-row headers |
+| R1 | 1 | 200Ω ±1%, 0.5W resistor (1210) |
+| R2 | 1 | 499Ω ±1%, 0.5W resistor (1210) |
+| R3 | 1 | 1kΩ ±1%, 0.5W resistor (1210) |
+| R4 | 1 | 2kΩ ±1%, 0.5W resistor (1210) |
+| R5 | 1 | 5kΩ 1W potentiometer Bourns 3290W-1-502 |
+| R6, R7 | 2 | 499Ω ±0.1% resistors (0805) |
 
 ## Component Suppliers
 
-| SUPPLIER     | PHONE        | WEBSITE         |
-|--------------|--------------|-----------------|
-| Bourns, Inc. | 408-496-0706 | www.bourns.com  |
-| Molex        | 800-786-6539 | www.molex.com   |
-| Taiyo Yuden  | 800-348-2496 | www.t-yuden.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Bourns, Inc. | 408-496-0706 | www.bourns.com |
+| Molex | 800-786-6539 | www.molex.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
 
 Note: Indicate that you are using the MAX14626 when contacting these component suppliers.
 
@@ -38,14 +38,14 @@ Evaluates: MAX14626
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                   |
-|---------------|-------|-------------------------------------------------------------------------------|
-| TB1, TB2      |     2 | Terminal blocks Molex 39357-0002                                              |
-| TP1, TP3, TP5 |     3 | Red test points                                                               |
-| TP2, TP4, TP6 |     3 | Black test points                                                             |
-| U1            |     1 | 4-20mA current-loop protector (6 TDFN-EP*) Maxim MAX14626ETT+ (Top Mark: AVF) |
-| -             |     8 | Shunts                                                                        |
-| -             |     1 | PCB: MAX14626 EVKIT                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| TB1, TB2 | 2 | Terminal blocks Molex 39357-0002 |
+| TP1, TP3, TP5 | 3 | Red test points |
+| TP2, TP4, TP6 | 3 | Black test points |
+| U1 | 1 | 4-20mA current-loop protector (6 TDFN-EP*) Maxim MAX14626ETT+ (Top Mark: AVF) |
+| - | 8 | Shunts |
+| - | 1 | PCB: MAX14626 EVKIT |
 
 * EP = Exposed pad.
 
@@ -92,24 +92,24 @@ Using all the jumpers, the EV kit circuit can be configured to evaluate the curr
 
 ## Table 1. Jumper Settings (JU1-JU8)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                              |
-|----------|------------------|------------------------------------------|
-| JU1      | Installed        | TP1 connected directly to IN             |
-| JU1      | Not installed*   | TP1 not connected to IN                  |
-| JU2      | Installed        | TP1 connected to 200Ω to IN              |
-| JU2      | Not installed*   | TP1 not connected to IN                  |
-| JU3      | Installed        | TP1 connected to 500I IN                 |
-| JU3      | Not installed*   | TP1 not connected to IN                  |
-| JU4      | Installed        | TP1 connected to 1kI to IN               |
-| JU4      | Not installed*   | TP1 not connected to IN                  |
-| JU5      | Installed        | TP1 connected to 2kΩ to IN               |
-| JU5      | Not installed*   | TP1 not connected to IN                  |
-| JU6      | Installed        | TP1 connected to variable resistor to IN |
-| JU6      | Not installed*   | TP1 not connected to IN                  |
-| JU7      | Installed        | OUT connected 499Ω to ground             |
-| JU7      | Not installed*   | OUT not connected 499Ω to ground         |
-| JU8      | Installed        | OUT connected 499Ω to ground             |
-| JU8      | Not installed*   | OUT not connected 499Ω to ground         |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Installed | TP1 connected directly to IN |
+| JU1 | Not installed* | TP1 not connected to IN |
+| JU2 | Installed | TP1 connected to 200Ω to IN |
+| JU2 | Not installed* | TP1 not connected to IN |
+| JU3 | Installed | TP1 connected to 500I IN |
+| JU3 | Not installed* | TP1 not connected to IN |
+| JU4 | Installed | TP1 connected to 1kI to IN |
+| JU4 | Not installed* | TP1 not connected to IN |
+| JU5 | Installed | TP1 connected to 2kΩ to IN |
+| JU5 | Not installed* | TP1 not connected to IN |
+| JU6 | Installed | TP1 connected to variable resistor to IN |
+| JU6 | Not installed* | TP1 not connected to IN |
+| JU7 | Installed | OUT connected 499Ω to ground |
+| JU7 | Not installed* | OUT not connected 499Ω to ground |
+| JU8 | Installed | OUT connected 499Ω to ground |
+| JU8 | Not installed* | OUT not connected 499Ω to ground |
 
 │
 
@@ -131,8 +131,8 @@ Figure 4. MAX14626 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14626EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -141,9 +141,9 @@ Evaluates: MAX14626
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

@@ -9,13 +9,13 @@ The MAX16836 evaluation kit (EV kit) demonstrates a current-controlled, high-out
 
 The MAX16836 EV kit features a PWM dimming control, user-selectable three-level output-current setting, and a 5V regulated output, which supplies up to 4mA of output current. The MAX16836 EV kit also evaluates the MAX16835 IC; contact the factory for a free sample of the MAX16835 IC.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| CS+, V5       |     2 | Test points                                                                            |
-| C1, C2        |     2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
-| JU1           |     1 | 2-pin header                                                                           |
-| JU2           |     1 | 3-pin header                                                                           |
-| R1            |     1 | 0.56 Ω ±1%, 1/4W resistor (0805) Susumu RP2012T-R56-F                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| CS+, V5 | 2 | Test points |
+| C1, C2 | 2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| JU1 | 1 | 2-pin header |
+| JU2 | 1 | 3-pin header |
+| R1 | 1 | 0.56 Ω ±1%, 1/4W resistor (0805) Susumu RP2012T-R56-F |
 
 Features
 
@@ -28,27 +28,27 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16836EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                              |
-|---------------|-------|--------------------------------------------------------------------------|
-| R2            |     1 | 0.82 Ω ±1%, 1/4W resistor (0805) Susumu RP2012T-R82-F                    |
-| R3, R4        |     2 | 100k Ω ±5% resistors (0603)                                              |
-| U1            |     1 | 350mA adjustable high-brightness LED driver (16 TQFN) Maxim MAX16836ATE+ |
-| -             |     2 | Shunts                                                                   |
-| -             |     1 | PCB: MAX16836 Evaluation Kit+                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2 | 1 | 0.82 Ω ±1%, 1/4W resistor (0805) Susumu RP2012T-R82-F |
+| R3, R4 | 2 | 100k Ω ±5% resistors (0603) |
+| U1 | 1 | 350mA adjustable high-brightness LED driver (16 TQFN) Maxim MAX16836ATE+ |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX16836 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Susumu International USA               | 208-328-0307 | www.susumu-usa.com          |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Susumu International USA | 208-328-0307 | www.susumu-usa.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX16836 when contacting these component suppliers.
 
@@ -104,11 +104,11 @@ Two-pin jumper JU1 controls the EN pin of the MAX16836 and enables or disables t
 
 ## Table 1. Jumper JU1 and JU2 Functions
 
-| JUMPER   | SHUNT POSITION AND FUNCTION   | SHUNT POSITION AND FUNCTION   | SHUNT POSITION AND FUNCTION   |
-|----------|-------------------------------|-------------------------------|-------------------------------|
-| JUMPER   | 1-2 (installed)               | 2-3                           | Open                          |
-| JU1      | U1 disabled                   | -                             | U1 enabled*                   |
-| JU2      | 350mA*                        | 250mA                         | 150mA                         |
+| JUMPER | SHUNT POSITION AND FUNCTION | SHUNT POSITION AND FUNCTION | SHUNT POSITION AND FUNCTION |
+| - | - | - | - |
+| JUMPER | 1-2 (installed) | 2-3 | Open |
+| JU1 | U1 disabled | - | U1 enabled* |
+| JU2 | 350mA* | 250mA | 150mA |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

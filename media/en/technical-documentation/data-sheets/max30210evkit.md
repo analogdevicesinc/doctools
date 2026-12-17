@@ -18,8 +18,8 @@ The MAX30210 evaluation kit (EV kit) provides a single platform  to  evaluate  t
 
 ## MAX30210 EV Kit Files
 
-| FILE                  | DESCRIPTION    |
-|-----------------------|----------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX30210EVKitTool.exe | PC GUI Program |
 
 ## MAX30210 EV Kit Photo
@@ -178,23 +178,23 @@ The MAX30210 EV kit provides a single platform to evaluate the functionality and
 
 ## Table 1. Description of Jumpers
 
-| JUMPER   | DESCRIPTION                         |
-|----------|-------------------------------------|
-| J3       | Connect SCL to 4.7kΩ pullup to VDD  |
-| J4       | Connect SDAto 4.7kΩ pullup to VDD   |
-| J5       | Connect INTB to 4.7kΩ pullup to VDD |
-| J6       | Connect VDD to MAX32630FTHR 1.8V    |
+| JUMPER | DESCRIPTION |
+| - | - |
+| J3 | Connect SCL to 4.7kΩ pullup to VDD |
+| J4 | Connect SDAto 4.7kΩ pullup to VDD |
+| J5 | Connect INTB to 4.7kΩ pullup to VDD |
+| J6 | Connect VDD to MAX32630FTHR 1.8V |
 
 ## Component Suppliers
 
-| SUPPLIER       | WEBSITE                      |
-|----------------|------------------------------|
-| Analog Devices | www.analog.com               |
-| Keystone       | www.keyelco.com              |
-| Molex          | www.molex.com                |
-| Murata         | www.murata.com               |
-| Panasonic      | www.industrial.panasonic.com |
-| Sullins        | www.sullinscorp.com          |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Analog Devices | www.analog.com |
+| Keystone | www.keyelco.com |
+| Molex | www.molex.com |
+| Murata | www.murata.com |
+| Panasonic | www.industrial.panasonic.com |
+| Sullins | www.sullinscorp.com |
 
 Note: Indicates using the MAX30210 when contacting these component suppliers.
 
@@ -206,8 +206,8 @@ The  MAX30210  EV  kit  is  powered  directly  from  the MAX32630FTHR through ei
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX30210EVKIT# | EV Kit |
 
 #Denotes RoHS compliance.
@@ -216,26 +216,26 @@ The  MAX30210  EV  kit  is  powered  directly  from  the MAX32630FTHR through ei
 
 ## MAX30210 EV Kit Sensor Flex Bill of Materials
 
-| ITEM   | REF_DES   | DNI/DNP   |   QTY | MFG PART #         | MANUFACTURER   | VALUE           | DESCRIPTION                                                                             |
-|--------|-----------|-----------|-------|--------------------|----------------|-----------------|-----------------------------------------------------------------------------------------|
-| 1      | C1        | -         |     1 | GRM033C81E104KE14  | MURATA         | 0.1UF           | CAP; SMT (0201); 0.1UF; 10%; 25V; X6S; CERAMIC                                          |
-| 2      | U1        | -         |     1 | MAX30210           | ANALOG DEVICES | MAX30210        | EVKIT PART - IC; MAX30210; WLP9; PACKAGE OUTLINE DRAWING:21-0486; PACKAGE CODE: W91D1+1 |
-| 3      | PCB       | -         |     1 | MAX30210SENSORFLEX | ANALOG DEVICES | PCB             | PCB:MAX30210SENSORFLEX                                                                  |
-| 4      | J1        | DNP       |     0 | 5051100692_EDGE    | MOLEX          | 5051100692_EDGE | CONNECTOR; FEMALE; SMT; FD19 SERIES; RIGHT ANGLE; 6PINS;                                |
-| TOTAL  | TOTAL     | TOTAL     |     3 |                    |                |                 |                                                                                         |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1 | - | 1 | GRM033C81E104KE14 | MURATA | 0.1UF | CAP; SMT (0201); 0.1UF; 10%; 25V; X6S; CERAMIC |
+| 2 | U1 | - | 1 | MAX30210 | ANALOG DEVICES | MAX30210 | EVKIT PART - IC; MAX30210; WLP9; PACKAGE OUTLINE DRAWING:21-0486; PACKAGE CODE: W91D1+1 |
+| 3 | PCB | - | 1 | MAX30210SENSORFLEX | ANALOG DEVICES | PCB | PCB:MAX30210SENSORFLEX |
+| 4 | J1 | DNP | 0 | 5051100692_EDGE | MOLEX | 5051100692_EDGE | CONNECTOR; FEMALE; SMT; FD19 SERIES; RIGHT ANGLE; 6PINS; |
+| TOTAL | TOTAL | TOTAL | 3 |  |  |  |  |
 
 ## MAX30210 EV Kit Interface Board Bill of Materials
 
-| ITEM   | REF_DES                          |   QTY | MFG PART #        | MANUFACTURER              | VALUE          | DESCRIPTION                                                                                                            |
-|--------|----------------------------------|-------|-------------------|---------------------------|----------------|------------------------------------------------------------------------------------------------------------------------|
-| 1      | CVT/PDB, GND, INT, SCL, SDA, VDD |     6 | 5006              | KEYSTONE                  | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| 2      | J1                               |     1 | PPPC161LFBN-RC    | SULLINS ELECTRONICS CORP. | PPPC161LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; LFB SERIES; 2.54MM CONTACT CENTER; STRAIGHT; 16PINS                                   |
-| 3      | J2                               |     1 | PPPC121LFBN-RC    | SULLINS ELECTRONICS CORP  | PPPC121LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; HEADER FEMALE; STRAIGHT; 12PINS                                                       |
-| 4      | J3-J6                            |     4 | GRPB021VWVN-RC    | SULLINS ELECTRONICS CORP. | GRPB021VWVN-RC | CONNECTOR; MALE; THROUGH HOLE; 0.050 SINGLE ROWMALE HEADER CONNECTOR; STRAIGHT; 2PINS; -40 DEGC TO +105 DEGC           |
-| 5      | J9                               |     1 | 5051100692        | MOLEX                     | 5051100692     | CONNECTOR; FEMALE; SMT; FD19 SERIES; RIGHT ANGLE; 6PINS                                                                |
-| 6      | R1-R3                            |     3 | ERJ-2RKF4701      | PANASONIC                 | 4.7K           | RES; SMT (0402); 4.7K; 1%; +/-100PPM/DEGC; 0.1000W                                                                     |
-| 7      | PCB                              |     1 | MAX30210INTERFACE | ANALOG DEVICES            | PCB            | PCB:MAX30210INTERFACE                                                                                                  |
-| TOTAL  |                                  |    17 |                   |                           |                |                                                                                                                        |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 | CVT/PDB, GND, INT, SCL, SDA, VDD | 6 | 5006 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 2 | J1 | 1 | PPPC161LFBN-RC | SULLINS ELECTRONICS CORP. | PPPC161LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; LFB SERIES; 2.54MM CONTACT CENTER; STRAIGHT; 16PINS |
+| 3 | J2 | 1 | PPPC121LFBN-RC | SULLINS ELECTRONICS CORP | PPPC121LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; HEADER FEMALE; STRAIGHT; 12PINS |
+| 4 | J3-J6 | 4 | GRPB021VWVN-RC | SULLINS ELECTRONICS CORP. | GRPB021VWVN-RC | CONNECTOR; MALE; THROUGH HOLE; 0.050 SINGLE ROWMALE HEADER CONNECTOR; STRAIGHT; 2PINS; -40 DEGC TO +105 DEGC |
+| 5 | J9 | 1 | 5051100692 | MOLEX | 5051100692 | CONNECTOR; FEMALE; SMT; FD19 SERIES; RIGHT ANGLE; 6PINS |
+| 6 | R1-R3 | 3 | ERJ-2RKF4701 | PANASONIC | 4.7K | RES; SMT (0402); 4.7K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 7 | PCB | 1 | MAX30210INTERFACE | ANALOG DEVICES | PCB | PCB:MAX30210INTERFACE |
+| TOTAL |  | 17 |  |  |  |  |
 
 Evaluates: MAX30210
 
@@ -305,10 +305,10 @@ MAX30210 EV Kit Interface Board PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                         | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 11/22           | Initial release                                                                                                                                                     | -               |
-|                 1 | 4/24            | Added a note at the end of Required Equipment. Replaced the Maxim link with the latest Analog product page link. Replaced 'Maxim' with 'Analog devices' in the BOM. | 1, 2, 10        |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/22 | Initial release | - |
+| 1 | 4/24 | Added a note at the end of Required Equipment. Replaced the Maxim link with the latest Analog product page link. Replaced 'Maxim' with 'Analog devices' in the BOM. | 1, 2, 10 |
 
 <!-- image -->
 

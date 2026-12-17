@@ -115,39 +115,39 @@ The configuration tables for these two devices vary with respect to configuratio
 
 ## Table 1a. MAX16425 Configuration Table
 
-| R_SEL (kΩ)   | V REF (V)   | SOFT- START TIME (t )   | VALLEY OCP INCEPTION (A)   | OPERATION MODES   | REPORTING (CURRENT / TEMP)   | R SENSE (GAIN) (mΩ)   | f SW SETTING C_SEL   | f SW SETTING C_SEL   | f SW SETTING C_SEL   | t STAT (µs)   |
-|--------------|-------------|-------------------------|----------------------------|-------------------|------------------------------|-----------------------|----------------------|----------------------|----------------------|---------------|
-| R_SEL (kΩ)   | V REF (V)   | ss (ms)                 |                            |                   |                              |                       | 0pF                  | 200pF                | 820pF                |               |
-| 1.78         | 0.95        | 6                       | 16                         | CCM               | Current                      | 2.8                   | f sw #4              | f sw #5              | f sw #6              | 2000          |
-| 2.67         | 0.95        | 6                       | 16                         | CCM/DCM           | Current                      | 2.8                   | f sw #4              | f sw #5              | f sw #6              | 2000          |
-| 4.02         | 0.95        | 3                       | 16                         | CCM               | Current                      | 2.8                   | f sw #4              | f sw #5              | f sw #6              | 2000          |
-| 6.04         | 0.95        | 3                       | 16                         | CCM/DCM           | Current                      | 2.8                   | f sw #4              | f sw #5              | f sw #6              | 2000          |
-| 9.09         | Ext.        | 3                       | 16                         | CCM               | Current                      | 2.8                   | f sw #4              | f sw #5              | f sw #6              | 2000          |
-| 13.3         | Ext.        | 1.5                     | 16                         | CCM               | Current                      | 2.8                   | f sw #4              | f sw #5              | f sw #6              | 2000          |
-| 20           | 0.6         | 6                       | 24                         | CCM/DCM           | Current                      | 2.8                   | f sw #4              | f sw #5              | f sw #6              | 2000          |
-| 30.9         | 0.6         | 6                       | 24                         | CCM               | Current                      | 2.8                   | f sw #4              | f sw #5              | f sw #6              | 2000          |
-| 46.4         | 0.6         | 6                       | 16                         | CCM/DCM           | Temp                         | 2.8                   | f sw #4              | f sw #5              | f sw #6              | 2000          |
-| 71.5         | 0.6         | 6                       | 16                         | CCM/DCM           |                              | 1.4                   | f sw #4              | f sw #5              | f sw #6              | 2000          |
-| 107          | 0.6         | 6                       | 16                         | CCM/DCM           | Current                      | 1.4                   | f sw #4              | f sw #5              | f sw #6              | 2000          |
-| 162          | Ext.        | 1.5                     | 20                         | CCM               | Temp                         | 1.4                   | f sw #1              | f sw #2              | f sw #3              | 128           |
+| R_SEL (kΩ) | V REF (V) | SOFT- START TIME (t ) | VALLEY OCP INCEPTION (A) | OPERATION MODES | REPORTING (CURRENT / TEMP) | R SENSE (GAIN) (mΩ) | f SW SETTING C_SEL | f SW SETTING C_SEL | f SW SETTING C_SEL | t STAT (µs) |
+| - | - | - | - | - | - | - | - | - | - | - |
+| R_SEL (kΩ) | V REF (V) | ss (ms) |  |  |  |  | 0pF | 200pF | 820pF |  |
+| 1.78 | 0.95 | 6 | 16 | CCM | Current | 2.8 | f sw #4 | f sw #5 | f sw #6 | 2000 |
+| 2.67 | 0.95 | 6 | 16 | CCM/DCM | Current | 2.8 | f sw #4 | f sw #5 | f sw #6 | 2000 |
+| 4.02 | 0.95 | 3 | 16 | CCM | Current | 2.8 | f sw #4 | f sw #5 | f sw #6 | 2000 |
+| 6.04 | 0.95 | 3 | 16 | CCM/DCM | Current | 2.8 | f sw #4 | f sw #5 | f sw #6 | 2000 |
+| 9.09 | Ext. | 3 | 16 | CCM | Current | 2.8 | f sw #4 | f sw #5 | f sw #6 | 2000 |
+| 13.3 | Ext. | 1.5 | 16 | CCM | Current | 2.8 | f sw #4 | f sw #5 | f sw #6 | 2000 |
+| 20 | 0.6 | 6 | 24 | CCM/DCM | Current | 2.8 | f sw #4 | f sw #5 | f sw #6 | 2000 |
+| 30.9 | 0.6 | 6 | 24 | CCM | Current | 2.8 | f sw #4 | f sw #5 | f sw #6 | 2000 |
+| 46.4 | 0.6 | 6 | 16 | CCM/DCM | Temp | 2.8 | f sw #4 | f sw #5 | f sw #6 | 2000 |
+| 71.5 | 0.6 | 6 | 16 | CCM/DCM |  | 1.4 | f sw #4 | f sw #5 | f sw #6 | 2000 |
+| 107 | 0.6 | 6 | 16 | CCM/DCM | Current | 1.4 | f sw #4 | f sw #5 | f sw #6 | 2000 |
+| 162 | Ext. | 1.5 | 20 | CCM | Temp | 1.4 | f sw #1 | f sw #2 | f sw #3 | 128 |
 
 ## Table 1b. MAX16425A Configuration Table
 
-| R_SEL (kΩ)   | V REF (V)   | SOFT- START TIME (t )   | VALLEY OCP INCEPTION   | OPERATION MODES   | REPORTING (CURRENT/   | R SENSE (GAIN) (mΩ)   | f SW SETTING C_SEL   | f SW SETTING C_SEL   | f SW SETTING C_SEL   | t STAT (µs)   |
-|--------------|-------------|-------------------------|------------------------|-------------------|-----------------------|-----------------------|----------------------|----------------------|----------------------|---------------|
-| R_SEL (kΩ)   | V REF (V)   | ss (ms)                 | (A)                    |                   | TEMP)                 |                       | 0pF                  | 200pF                | 820pF                |               |
-| 1.78         | 0.95        | 1.5                     | 16                     | CCM               | Current               | 2.8                   | f sw #4              |                      |                      | 2000          |
-| 2.67         | 0.95        | 1.5                     | 16                     | CCM/DCM           | Current               | 2.8                   | f sw #4              |                      |                      | 2000          |
-| 4.02         | 0.95        |                         |                        | CCM               | Current               | 2.8                   | f sw #4              |                      |                      | 2000          |
-| 6.04         | 0.95        |                         |                        | CCM/DCM           | Current               | 2.8                   | f sw #4              |                      |                      | 2000          |
-| 9.09         | Ext.        |                         |                        | CCM               | Current               | 5.4                   | f sw #4              |                      |                      | 2000          |
-| 13.3         | Ext.        |                         |                        |                   | Current               | 5.4                   | f sw #4              | f sw #5              | f sw #6              | 2000          |
-| 20           | 0.6         | 3                       | 24                     | CCM/DCM           | Current               | 2.8                   | f sw #4              |                      |                      | 2000          |
-| 30.9         | 0.6         | 3                       | 24                     | CCM               | Current               | 2.8                   | f sw #4              |                      |                      | 2000          |
-| 46.4         | 0.6         | 3                       | 16                     |                   | Current               | 5.4                   | f sw #4              |                      |                      | 2000          |
-| 71.5         | 0.6         | 3                       | 16                     | CCM/DCM           | Temp                  | 5.4                   | f sw #4              |                      |                      | 2000          |
-| 107          | Ext.        | 3                       | 20                     | CCM               | Temp                  | 1.4                   | f sw #4              |                      |                      | 2000          |
-| 162          | Ext.        | 1.5                     | 20                     | CCM               | Temp                  | 1.4                   | f sw #1              | f sw #2              | f sw #3              | 128           |
+| R_SEL (kΩ) | V REF (V) | SOFT- START TIME (t ) | VALLEY OCP INCEPTION | OPERATION MODES | REPORTING (CURRENT/ | R SENSE (GAIN) (mΩ) | f SW SETTING C_SEL | f SW SETTING C_SEL | f SW SETTING C_SEL | t STAT (µs) |
+| - | - | - | - | - | - | - | - | - | - | - |
+| R_SEL (kΩ) | V REF (V) | ss (ms) | (A) |  | TEMP) |  | 0pF | 200pF | 820pF |  |
+| 1.78 | 0.95 | 1.5 | 16 | CCM | Current | 2.8 | f sw #4 |  |  | 2000 |
+| 2.67 | 0.95 | 1.5 | 16 | CCM/DCM | Current | 2.8 | f sw #4 |  |  | 2000 |
+| 4.02 | 0.95 |  |  | CCM | Current | 2.8 | f sw #4 |  |  | 2000 |
+| 6.04 | 0.95 |  |  | CCM/DCM | Current | 2.8 | f sw #4 |  |  | 2000 |
+| 9.09 | Ext. |  |  | CCM | Current | 5.4 | f sw #4 |  |  | 2000 |
+| 13.3 | Ext. |  |  |  | Current | 5.4 | f sw #4 | f sw #5 | f sw #6 | 2000 |
+| 20 | 0.6 | 3 | 24 | CCM/DCM | Current | 2.8 | f sw #4 |  |  | 2000 |
+| 30.9 | 0.6 | 3 | 24 | CCM | Current | 2.8 | f sw #4 |  |  | 2000 |
+| 46.4 | 0.6 | 3 | 16 |  | Current | 5.4 | f sw #4 |  |  | 2000 |
+| 71.5 | 0.6 | 3 | 16 | CCM/DCM | Temp | 5.4 | f sw #4 |  |  | 2000 |
+| 107 | Ext. | 3 | 20 | CCM | Temp | 1.4 | f sw #4 |  |  | 2000 |
+| 162 | Ext. | 1.5 | 20 | CCM | Temp | 1.4 | f sw #1 | f sw #2 | f sw #3 | 128 |
 
 Evaluates: MAX16425/MAX16425A
 
@@ -233,9 +233,9 @@ The following steps describe how to measure the regulator efficiency:
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
-| MAX16425EVKIT#  | EV Kit |
+| PART | TYPE |
+| - | - |
+| MAX16425EVKIT# | EV Kit |
 | MAX16425AEVKIT# | EV Kit |
 
 # Denotes RoHS compliance
@@ -259,23 +259,23 @@ The following steps describe how to measure the regulator efficiency:
 
 ## MAX16425/MAX16425A EV Kit Bill of Materials
 
-|   ITEM | REF_ DES               | DNI/ DNP   |   QTY | MFG PART #                                                                            | MANUFACTURER                                      | VALUE          | DESCRIPTION                                                             |
-|--------|------------------------|------------|-------|---------------------------------------------------------------------------------------|---------------------------------------------------|----------------|-------------------------------------------------------------------------|
-|      1 | C1, C2                 | -          |     2 | TPSD107K020R0085                                                                      | AVX                                               | 100UF          | CAP; SMT (7343); 100UF; 10%; 20V; TANTALUM                              |
-|      2 | C3                     | -          |     1 | GRM155R71E104KE14; C1005X7R1E104K050BB; TMK105B7104KVH; CGJ2B3X7R1E104K050BB          | MURATA;TDK; TAIYO YUDEN; TDK                      | 0.1UF          | CAP; SMT (0402); 0.1UF; 10%; 25V; X7R; CERAMIC                          |
-|      3 | C4                     | -          |     1 | C0402C821K5RAC; GRM155R71H821KA01                                                     | KEMET;MURATA                                      | 820PF          | CAP; SMT (0402); 820PF; 10%; 50V; X7R; CERAMIC                          |
-|      4 | C5, C6, C10, C11       | -          |     4 | GRM31CR71E106KA12; CL31B106KAHNNN; C3216X7R1E106K160AB                                | MURATA; SAMSUNG; TDK                              | 10UF           | CAP; SMT (1206); 10UF; 10%; 25V; X7R; CERAMIC                           |
-|      5 | C7, C21, C54           | -          |     3 | TMK107B7105KA; 06033C105KAT2A; C1608X7R1E105K080AE                                    | MURATA; TAIYO YUDEN; AVX;TAIYO YUDEN              | 1UF            | CAP; SMT (0603); 1UF; 10%; 25V; X7R; CERAMIC                            |
-|      6 | C8                     | -          |     1 | GRM188R71E474KA12                                                                     | MURATA                                            | 0.47UF         | CAP; SMT (0603); 0.47UF; 10%; 25V; X7R; CERAMIC                         |
-|      7 | C9, C55                | -          |     2 | GRM155R60J475ME87; GRM153R60J475ME15; GRM155R60J475ME47                               | MURATA; MURATA; MURATA                            | 4.7UF          | CAP; SMT (0402); 4.7UF; 20%; 6.3V; X5R; CERAMIC                         |
-|      8 | C12-C20, C22, C26, C33 | -          |    12 | CL21A476MQYNNN; C2012X5R0J476M125AC; JMK212BJ476MG                                    | SAMSUNG ELECTRONICS; TDK; TAIYO YUDEN             | 47UF           | CAP; SMT (0805); 47UF; 20%; 6.3V; X5R; CERAMIC                          |
-|      9 | C24                    | -          |     1 | C0402C103K5RAC; GRM155R71H103KA88; C1005X7R1H103K050BE; CL05B103KB5NNN; UMK105B7103KV | KEMET;MURATA; TDK;SAMSUNG ELECTRONIC; TAIYO YUDEN | 0.01UF         | CAP; SMT (0402); 0.01UF; 10%; 50V; X7R; CERAMIC                         |
-|     10 | C36                    | -          |     1 | C0402C105K8PAC; CC0402KRX5R6BB105                                                     | KEMET; YAGEO                                      | 1UF            | CAP; SMT (0402); 1UF; 10%; 10V; X5R; CERAMIC                            |
-|     11 | C37                    | -          |     1 | TMK105BJ682KVH                                                                        | TAIYO YUDEN                                       | 6800PF         | CAP; SMT (0402); 6800PF; 10%; 25V; X5R; CERAMIC                         |
-|     12 | C38                    | -          |     1 | C0402C153K4RAC; GRM155R71C153KA01                                                     | KEMET; MURATA                                     | 0.015UF        | CAP; SMT (0402); 0.015UF; 10%; 16V; X7R; CERAMIC                        |
-|     13 | C39                    | -          |     1 | CGA2B2X7R1H222K050BA; GCM155R71H222KA37                                               | TDK; MURATA                                       | 2200PF         | CAP; SMT (0402); 2200PF; 10%; 50V; X7R; CERAMIC                         |
-|     14 | D1                     | -          |     1 | MBRS540T3G                                                                            | ON SEMICONDUCTOR                                  | MBRS540T3      | DIODE; SCH; SURFACE MOUNT SCHOTTKY POWER RECTIFIER; SMC; PIV=40V; IF=5A |
-|     15 | GND1, GND2, J9, VDD1,  | -          |     5 | TSW-101-07-L-S                                                                        | SAMTEC                                            | TSW-101-07-L-S | CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; STRAIGHT; 1PIN               |
+| ITEM | REF_ DES | DNI/ DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1, C2 | - | 2 | TPSD107K020R0085 | AVX | 100UF | CAP; SMT (7343); 100UF; 10%; 20V; TANTALUM |
+| 2 | C3 | - | 1 | GRM155R71E104KE14; C1005X7R1E104K050BB; TMK105B7104KVH; CGJ2B3X7R1E104K050BB | MURATA;TDK; TAIYO YUDEN; TDK | 0.1UF | CAP; SMT (0402); 0.1UF; 10%; 25V; X7R; CERAMIC |
+| 3 | C4 | - | 1 | C0402C821K5RAC; GRM155R71H821KA01 | KEMET;MURATA | 820PF | CAP; SMT (0402); 820PF; 10%; 50V; X7R; CERAMIC |
+| 4 | C5, C6, C10, C11 | - | 4 | GRM31CR71E106KA12; CL31B106KAHNNN; C3216X7R1E106K160AB | MURATA; SAMSUNG; TDK | 10UF | CAP; SMT (1206); 10UF; 10%; 25V; X7R; CERAMIC |
+| 5 | C7, C21, C54 | - | 3 | TMK107B7105KA; 06033C105KAT2A; C1608X7R1E105K080AE | MURATA; TAIYO YUDEN; AVX;TAIYO YUDEN | 1UF | CAP; SMT (0603); 1UF; 10%; 25V; X7R; CERAMIC |
+| 6 | C8 | - | 1 | GRM188R71E474KA12 | MURATA | 0.47UF | CAP; SMT (0603); 0.47UF; 10%; 25V; X7R; CERAMIC |
+| 7 | C9, C55 | - | 2 | GRM155R60J475ME87; GRM153R60J475ME15; GRM155R60J475ME47 | MURATA; MURATA; MURATA | 4.7UF | CAP; SMT (0402); 4.7UF; 20%; 6.3V; X5R; CERAMIC |
+| 8 | C12-C20, C22, C26, C33 | - | 12 | CL21A476MQYNNN; C2012X5R0J476M125AC; JMK212BJ476MG | SAMSUNG ELECTRONICS; TDK; TAIYO YUDEN | 47UF | CAP; SMT (0805); 47UF; 20%; 6.3V; X5R; CERAMIC |
+| 9 | C24 | - | 1 | C0402C103K5RAC; GRM155R71H103KA88; C1005X7R1H103K050BE; CL05B103KB5NNN; UMK105B7103KV | KEMET;MURATA; TDK;SAMSUNG ELECTRONIC; TAIYO YUDEN | 0.01UF | CAP; SMT (0402); 0.01UF; 10%; 50V; X7R; CERAMIC |
+| 10 | C36 | - | 1 | C0402C105K8PAC; CC0402KRX5R6BB105 | KEMET; YAGEO | 1UF | CAP; SMT (0402); 1UF; 10%; 10V; X5R; CERAMIC |
+| 11 | C37 | - | 1 | TMK105BJ682KVH | TAIYO YUDEN | 6800PF | CAP; SMT (0402); 6800PF; 10%; 25V; X5R; CERAMIC |
+| 12 | C38 | - | 1 | C0402C153K4RAC; GRM155R71C153KA01 | KEMET; MURATA | 0.015UF | CAP; SMT (0402); 0.015UF; 10%; 16V; X7R; CERAMIC |
+| 13 | C39 | - | 1 | CGA2B2X7R1H222K050BA; GCM155R71H222KA37 | TDK; MURATA | 2200PF | CAP; SMT (0402); 2200PF; 10%; 50V; X7R; CERAMIC |
+| 14 | D1 | - | 1 | MBRS540T3G | ON SEMICONDUCTOR | MBRS540T3 | DIODE; SCH; SURFACE MOUNT SCHOTTKY POWER RECTIFIER; SMC; PIV=40V; IF=5A |
+| 15 | GND1, GND2, J9, VDD1, | - | 5 | TSW-101-07-L-S | SAMTEC | TSW-101-07-L-S | CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; STRAIGHT; 1PIN |
 
 Evaluates: MAX16425/MAX16425A
 
@@ -285,22 +285,22 @@ Evaluates: MAX16425/MAX16425A
 
 ## MAX16425/MAX16425A EV Kit Bill of Materials (continued)
 
-|   ITEM | REF_ DES              | DNI/ DNP   |   QTY | MFG PART #     | MANUFACTURER             | VALUE          | DESCRIPTION                                                                    |
-|--------|-----------------------|------------|-------|----------------|--------------------------|----------------|--------------------------------------------------------------------------------|
-|     16 | J1, J4, J10-J13, J16  | -          |     7 | TSW-101-07-L-D | SAMTEC                   | TSW-101-07-L-D | CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; DOUBLE ROW; STRAIGHT; 2PINS         |
-|     17 | J3, J14               | -          |     2 | 129-0701-202   | JOHNSON COMPONENTS       | 129-0701-202   | CONNECTOR; FEMALE; THROUGH HOLE; SHIELDED TEST VERTICAL JACK ; STRAIGHT; 3PINS |
-|     18 | J5, J15               | -          |     2 | TSW-103-07-L-D | SAMTEC                   | TSW-103-07-L-D | CONNECTOR; MALE; THROUGH HOLE; THROUGH HOLE 0.025 POST HEADER; STRAIGHT; 6PINS |
-|     19 | J7                    | -          |     1 | TSW-104-07-L-S | SAMTEC                   | TSW-104-07-L-S | CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 4PINS         |
-|     20 | J8                    | -          |     1 | ED120/2DS      | ON-SHORE TECHNOLOGY INC. | ED120/2DS      | CONNECTOR; FEMALE; THROUGH HOLE; BLUE TERMINAL BLOCK; STRAIGHT; 2PINS          |
-|     21 | J17                   | -          |     1 | 3750-2         | POMONA ELECTRONICS       | 3750-2         | CONNECTOR; FEMALE; SMT; COLOR RED; STANDARD BINDING POST; STRAIGHT; 1PIN       |
-|     22 | J18                   | -          |     1 | 3750-0         | POMONA ELECTRONICS       | 3750-0         | CONNECTOR; FEMALE; SMT; COLOR BLACK; STANDARD BINDING POST; STRAIGHT; 1PIN     |
-|     23 | L1                    | -          |     1 | FP1007R3-R17-R | COOPER BUSSMANN          | 170NH          | INDUCTOR; SMT; FERRITE CORE; 170NH; TOL=+/-10%; 61A                            |
-|     24 | R1                    | -          |     1 | CRCW040230K9FK | VISHAY DALE              | 30.9K          | RES; SMT (0402); 30.9K; 1%; +/-100PPM/DEGC; 0.0630W                            |
-|     25 | R2, R3                | -          |     2 | ERJ-2RKF1002   | PANASONIC                | 10K            | RES; SMT (0402); 10K; 1%; +/- 100PPM/DEGC; 0.1000W                             |
-|     26 | R4, R7, R11, R15, R16 | -          |     5 | ERJ-2GE0R00    | PANASONIC                | 0              | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W                                    |
-|     27 | R5, R8                | -          |     2 | ERJ-2GEJ203    | PANASONIC                | 20K            | RES; SMT (0402); 20K; 5%; +/- 200PPM/DEGC; 0.1000W                             |
-|     28 | R6, R13               | -          |     2 | CRCW04022K10FK | VISHAY DALE              | 2.1K           | RES; SMT (0402); 2.1K; 1%; +/- 100PPM/DEGC; 0.0630W                            |
-|     29 | R9                    | -          |     1 | ERJ-2RKF2801   | PANASONIC                | 2.8K           | RES; SMT (0402); 2.8K; 1%; +/-100PPM/DEGC; 0.1000W                             |
+| ITEM | REF_ DES | DNI/ DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 16 | J1, J4, J10-J13, J16 | - | 7 | TSW-101-07-L-D | SAMTEC | TSW-101-07-L-D | CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; DOUBLE ROW; STRAIGHT; 2PINS |
+| 17 | J3, J14 | - | 2 | 129-0701-202 | JOHNSON COMPONENTS | 129-0701-202 | CONNECTOR; FEMALE; THROUGH HOLE; SHIELDED TEST VERTICAL JACK ; STRAIGHT; 3PINS |
+| 18 | J5, J15 | - | 2 | TSW-103-07-L-D | SAMTEC | TSW-103-07-L-D | CONNECTOR; MALE; THROUGH HOLE; THROUGH HOLE 0.025 POST HEADER; STRAIGHT; 6PINS |
+| 19 | J7 | - | 1 | TSW-104-07-L-S | SAMTEC | TSW-104-07-L-S | CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 4PINS |
+| 20 | J8 | - | 1 | ED120/2DS | ON-SHORE TECHNOLOGY INC. | ED120/2DS | CONNECTOR; FEMALE; THROUGH HOLE; BLUE TERMINAL BLOCK; STRAIGHT; 2PINS |
+| 21 | J17 | - | 1 | 3750-2 | POMONA ELECTRONICS | 3750-2 | CONNECTOR; FEMALE; SMT; COLOR RED; STANDARD BINDING POST; STRAIGHT; 1PIN |
+| 22 | J18 | - | 1 | 3750-0 | POMONA ELECTRONICS | 3750-0 | CONNECTOR; FEMALE; SMT; COLOR BLACK; STANDARD BINDING POST; STRAIGHT; 1PIN |
+| 23 | L1 | - | 1 | FP1007R3-R17-R | COOPER BUSSMANN | 170NH | INDUCTOR; SMT; FERRITE CORE; 170NH; TOL=+/-10%; 61A |
+| 24 | R1 | - | 1 | CRCW040230K9FK | VISHAY DALE | 30.9K | RES; SMT (0402); 30.9K; 1%; +/-100PPM/DEGC; 0.0630W |
+| 25 | R2, R3 | - | 2 | ERJ-2RKF1002 | PANASONIC | 10K | RES; SMT (0402); 10K; 1%; +/- 100PPM/DEGC; 0.1000W |
+| 26 | R4, R7, R11, R15, R16 | - | 5 | ERJ-2GE0R00 | PANASONIC | 0 | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W |
+| 27 | R5, R8 | - | 2 | ERJ-2GEJ203 | PANASONIC | 20K | RES; SMT (0402); 20K; 5%; +/- 200PPM/DEGC; 0.1000W |
+| 28 | R6, R13 | - | 2 | CRCW04022K10FK | VISHAY DALE | 2.1K | RES; SMT (0402); 2.1K; 1%; +/- 100PPM/DEGC; 0.0630W |
+| 29 | R9 | - | 1 | ERJ-2RKF2801 | PANASONIC | 2.8K | RES; SMT (0402); 2.8K; 1%; +/-100PPM/DEGC; 0.1000W |
 
 ## MAX16425/MAX16425A Evaluation Kit
 
@@ -308,22 +308,22 @@ Evaluates: MAX16425/MAX16425A
 
 ## MAX16425/MAX16425A EV Kit Bill of Materials (continued)
 
-| ITEM   | REF_ DES                         | DNI/ DNP   |   QTY | MFG PART #                                            | MANUFACTURER                            | VALUE                       | DESCRIPTION                                                                                             |
-|--------|----------------------------------|------------|-------|-------------------------------------------------------|-----------------------------------------|-----------------------------|---------------------------------------------------------------------------------------------------------|
-| 30     | R10                              | -          |     1 | ERJ-2GEJ102                                           | PANASONIC                               | 1K                          | RES; SMT (0402); 1K; 5%; +/-200PPM/DEGC; 0.1000W                                                        |
-| 31     | R12                              | -          |     1 | CRCW040220K0FK                                        | VISHAY DALE                             | 20K                         | RES; SMT (0402); 20K; 1%; +/-100PPM/DEGC; 0.0630W                                                       |
-| 32     | R14                              | -          |     1 | ERJ-2RKF2000                                          | PANASONIC                               | 200                         | RES; SMT (0402); 200; 1%; +/-100PPM/DEGC; 0.1000W                                                       |
-| 33     | SU1-SU5                          | -          |     5 | S1100-B;SX1100-B; STC02SYAN                           | KYCON; KYCON; SULLINS ELECTRONICS CORP. | SX1100-B                    | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |
-| 34     | U1                               | -          |     1 | MAX16425GCJ+/ MAX16425AGCJ+                           | ANALOG DEVICES                          | MAX16425GCJ+/ MAX16425AGCJ+ | IC; VREG; INTEGRATED; STEP-DOWN SWITCHING REGULATOR; WLCSP27                                            |
-| 35     | U2                               | -          |     1 | MIC5235-1.8YM5                                        | MICROCHIP                               | MIC5235-1.8YM5              | IC; VREG; ULTRA-LOW QUIESCENT CURRENT; 150MA MICROCAP LDO REGULATOR; SOT23-5                            |
-| 36     | U3                               | -          |     1 | MIC5235-3.3YM5                                        | MICROCHIP                               | MIC5235-3.3YM5              | IC; VREG; ULTRA-LOW QUIESCENT CURRENT; 150MA MICROCAP LDO REGULATOR; SOT23-5                            |
-| 37     | PCB                              | -          |     1 | MAX16425/MAX16425A                                    | ANALOG DEVICES                          | PCB                         | PCB:MAX16425/ PCB:MAX16425A                                                                             |
-| 38     | C27, C30, C34, C40-C50, C52, C53 | DNP        |     0 | CL21A476MQYNNN; C2012X5R0J476M125AC; JMK212BJ476MG    | SAMSUNG ELECTRONICS; TDK; TAIYO YUDEN   | 47UF                        | CAP; SMT (0805); 47UF; 20%; 6.3V; X5R; CERAMIC                                                          |
-| 39     | C28, C29                         | DNP        |     0 | T494D227M010AT                                        | KEMET                                   | 220UF                       | CAP; SMT (7343); 220UF; 20%; 10V; TANTALUM ;NOTE:PURCHASE DIRECT FROM THE MANUFACTURER                  |
-| 40     | C51                              | DNP        |     0 | C0402C105K8PAC; CC0402KRX5R6BB105                     | KEMET; YAGEO                            | 1UF                         | CAP; SMT (0402); 1UF; 10%; 10V; X5R; CERAMIC                                                            |
-| 41     | C57                              | DNP        |     0 | C0402X5R100-224KNP; GRM155R61A224KE19; 0402ZD224KAT2A | MURATA; VENKEL;AVX                      | 0.22UF                      | CAP; SMT (0402); 0.22UF; 10%; 10V; X5R; CERAMIC                                                         |
-| 42     | R17                              | DNP        |     0 | ERJ-2RKF1001                                          | PANASONIC                               | 1K                          | RES; SMT (0402); 1K; 1%; +/-100PPM/DEGC; 0.1000W                                                        |
-| TOTAL  | TOTAL                            | TOTAL      |    78 |                                                       |                                         |                             |                                                                                                         |
+| ITEM | REF_ DES | DNI/ DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 30 | R10 | - | 1 | ERJ-2GEJ102 | PANASONIC | 1K | RES; SMT (0402); 1K; 5%; +/-200PPM/DEGC; 0.1000W |
+| 31 | R12 | - | 1 | CRCW040220K0FK | VISHAY DALE | 20K | RES; SMT (0402); 20K; 1%; +/-100PPM/DEGC; 0.0630W |
+| 32 | R14 | - | 1 | ERJ-2RKF2000 | PANASONIC | 200 | RES; SMT (0402); 200; 1%; +/-100PPM/DEGC; 0.1000W |
+| 33 | SU1-SU5 | - | 5 | S1100-B;SX1100-B; STC02SYAN | KYCON; KYCON; SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| 34 | U1 | - | 1 | MAX16425GCJ+/ MAX16425AGCJ+ | ANALOG DEVICES | MAX16425GCJ+/ MAX16425AGCJ+ | IC; VREG; INTEGRATED; STEP-DOWN SWITCHING REGULATOR; WLCSP27 |
+| 35 | U2 | - | 1 | MIC5235-1.8YM5 | MICROCHIP | MIC5235-1.8YM5 | IC; VREG; ULTRA-LOW QUIESCENT CURRENT; 150MA MICROCAP LDO REGULATOR; SOT23-5 |
+| 36 | U3 | - | 1 | MIC5235-3.3YM5 | MICROCHIP | MIC5235-3.3YM5 | IC; VREG; ULTRA-LOW QUIESCENT CURRENT; 150MA MICROCAP LDO REGULATOR; SOT23-5 |
+| 37 | PCB | - | 1 | MAX16425/MAX16425A | ANALOG DEVICES | PCB | PCB:MAX16425/ PCB:MAX16425A |
+| 38 | C27, C30, C34, C40-C50, C52, C53 | DNP | 0 | CL21A476MQYNNN; C2012X5R0J476M125AC; JMK212BJ476MG | SAMSUNG ELECTRONICS; TDK; TAIYO YUDEN | 47UF | CAP; SMT (0805); 47UF; 20%; 6.3V; X5R; CERAMIC |
+| 39 | C28, C29 | DNP | 0 | T494D227M010AT | KEMET | 220UF | CAP; SMT (7343); 220UF; 20%; 10V; TANTALUM ;NOTE:PURCHASE DIRECT FROM THE MANUFACTURER |
+| 40 | C51 | DNP | 0 | C0402C105K8PAC; CC0402KRX5R6BB105 | KEMET; YAGEO | 1UF | CAP; SMT (0402); 1UF; 10%; 10V; X5R; CERAMIC |
+| 41 | C57 | DNP | 0 | C0402X5R100-224KNP; GRM155R61A224KE19; 0402ZD224KAT2A | MURATA; VENKEL;AVX | 0.22UF | CAP; SMT (0402); 0.22UF; 10%; 10V; X5R; CERAMIC |
+| 42 | R17 | DNP | 0 | ERJ-2RKF1001 | PANASONIC | 1K | RES; SMT (0402); 1K; 1%; +/-100PPM/DEGC; 0.1000W |
+| TOTAL | TOTAL | TOTAL | 78 |  |  |  |  |
 
 ## MAX16425/MAX16425A EV Kit Schematic Diagram
 
@@ -365,9 +365,9 @@ MAX16425/MAX16425A PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION              | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------|-----------------|
-|                 0 | 8/21            | Release for Market Intro | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/21 | Release for Market Intro | - |
 
 <!-- image -->
 

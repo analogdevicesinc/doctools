@@ -7,15 +7,15 @@ The MAX1761 EV kit provides dual 1.8V and 2.5V output voltages from a +5V to +20
 
 This EV kit is a fully assembled and tested circuit board. It also allows the evaluation of other output voltages in the 1.0V to 5.5V range by changing feedback resistors R1-R4.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                |
-|---------------|-------|------------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 10µF, 25V ceramic capacitor (1812) Taiyo YudenTMK432BJ106KM or TDKC4532X5R1E106M                           |
-| C2, C7-C11    |     0 | Not installed (0805)                                                                                       |
-| C3, C4        |     2 | 220µF,10Vlow-ESR40m Ω capacitors Sanyo 10TPB220M or 330µF,10V low-ESR30m Ω capacitors Kemet T510X337M010AS |
-| C5            |     1 | 0.1µF ceramic capacitor (0805)                                                                             |
-| C6            |     1 | 4.7µF, 10V X5R ceramic capacitor (1206) Taiyo Yuden LMK316BJ475ML                                          |
-| C12           |     1 | 1µF, 25VX5Rceramiccapacitor Taiyo Yuden TMK316BJ105ML                                                      |
-| D1, D2        |     0 | Not installed Nihon EP10QY03                                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF, 25V ceramic capacitor (1812) Taiyo YudenTMK432BJ106KM or TDKC4532X5R1E106M |
+| C2, C7-C11 | 0 | Not installed (0805) |
+| C3, C4 | 2 | 220µF,10Vlow-ESR40m Ω capacitors Sanyo 10TPB220M or 330µF,10V low-ESR30m Ω capacitors Kemet T510X337M010AS |
+| C5 | 1 | 0.1µF ceramic capacitor (0805) |
+| C6 | 1 | 4.7µF, 10V X5R ceramic capacitor (1206) Taiyo Yuden LMK316BJ475ML |
+| C12 | 1 | 1µF, 25VX5Rceramiccapacitor Taiyo Yuden TMK316BJ105ML |
+| D1, D2 | 0 | Not installed Nihon EP10QY03 |
 
 <!-- image -->
 
@@ -35,26 +35,26 @@ This EV kit is a fully assembled and tested circuit board. It also allows the ev
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE      | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX1761EVKIT | 0 o C to +70 o C | 16 QSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1761EVKIT | 0 o C to +70 o C | 16 QSOP |
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                         |
-|----------------|-------|-------------------------------------------------------------------------------------|
-| L1, L2         |     2 | 7µH power inductors Sumida CDRH104R-7R0NC                                           |
-| N1, P1, N2, P2 |     2 | Dual N- and P-channel MOSFETs International Rectifier IRF7319 or Fairchild FDS8958A |
-| R1-R6          |     0 | Not installed (0805)                                                                |
-| R7, R8         |     2 | 1M Ω ± 5% resistors (0805)                                                          |
-| R9             |     1 | 10 Ω ± 5% resistor (0805)                                                           |
-| R10-R13        |     0 | Not installed                                                                       |
-| U1             |     1 | MAX1761EEE (16-pin QSOP)                                                            |
-| SW1            |     1 | DIP-3 dip switch                                                                    |
-| None           |     4 | Rubber bumpers 3M SJ-5007 Mouser 517-SJ-5007BK or equivalent                        |
-| None           |     1 | MAX1761 PC board                                                                    |
-| None           |     1 | MAX1761 data sheet                                                                  |
-| None           |     1 | MAX1761 EV kit data sheet                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1, L2 | 2 | 7µH power inductors Sumida CDRH104R-7R0NC |
+| N1, P1, N2, P2 | 2 | Dual N- and P-channel MOSFETs International Rectifier IRF7319 or Fairchild FDS8958A |
+| R1-R6 | 0 | Not installed (0805) |
+| R7, R8 | 2 | 1M Ω ± 5% resistors (0805) |
+| R9 | 1 | 10 Ω ± 5% resistor (0805) |
+| R10-R13 | 0 | Not installed |
+| U1 | 1 | MAX1761EEE (16-pin QSOP) |
+| SW1 | 1 | DIP-3 dip switch |
+| None | 4 | Rubber bumpers 3M SJ-5007 Mouser 517-SJ-5007BK or equivalent |
+| None | 1 | MAX1761 PC board |
+| None | 1 | MAX1761 data sheet |
+| None | 1 | MAX1761 EV kit data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -66,14 +66,14 @@ Maxim Integrated Products
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | FAX          |
-|-------------------------|--------------|--------------|
-| Fairchild               | 408-721-2181 | 408-721-1635 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Fairchild | 408-721-2181 | 408-721-1635 |
 | International Rectifier | 310-322-3331 | 310-322-3332 |
-| Sanyo                   | 619-661-6835 | 619-661-1055 |
-| Sumida                  | 708-956-0666 | 708-956-0702 |
-| Taiyo Yuden             | 408-573-4150 | 408-573-4159 |
-| TDK                     | 847-390-4373 | 847-390-4428 |
+| Sanyo | 619-661-6835 | 619-661-1055 |
+| Sumida | 708-956-0666 | 708-956-0702 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
+| TDK | 847-390-4373 | 847-390-4428 |
 
 Note: Please indicate that you are using the MAX1761 when contacting these suppliers.
 
@@ -87,12 +87,12 @@ The MAX1761 EV kit is a fully assembled and tested surface-mount board. Follow t
 
 Table 1. Switch SW1 Functions
 
-| SW1 LOCATION               | ON1 PIN                                                  | ON2 PIN                       | OPERATION MODE                                                                                                                                              |
-|----------------------------|----------------------------------------------------------|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ON1 = low, ON2 = X         | Connected to GND, VOUT1 = 0, VOUT2 = 0                   | -                             | MAX1761 is in shutdown mode.                                                                                                                                |
-| ON1 = high, ON2 = low      | Connected to VBATT, VOUT1 = 2.5V, VOUT2 = depends on ON2 | Connected to GND, VOUT2 = 0   | VOUT1is in normal mode. VOUT2 is in shutdown mode.                                                                                                          |
-| ON1 = high, ON2 = floating | Connected to VBATT, VOUT1 = 2.5V                         | ON2 = float VOUT2 = 1.8V      | Low-noise mode, forced fixed-frequency PWM operation.                                                                                                       |
-| ON1 = high, ON2 = high     | Connected to VBATT, VOUT1 = 2.5V                         | Connected to VL, VOUT2 = 1.8V | Both outputs are enabled innormalmode. Normaloperation allowsautomaticPWM/ PFMswitchover for pulse skipping at light load, resulting in highest efficiency. |
+| SW1 LOCATION | ON1 PIN | ON2 PIN | OPERATION MODE |
+| - | - | - | - |
+| ON1 = low, ON2 = X | Connected to GND, VOUT1 = 0, VOUT2 = 0 | - | MAX1761 is in shutdown mode. |
+| ON1 = high, ON2 = low | Connected to VBATT, VOUT1 = 2.5V, VOUT2 = depends on ON2 | Connected to GND, VOUT2 = 0 | VOUT1is in normal mode. VOUT2 is in shutdown mode. |
+| ON1 = high, ON2 = floating | Connected to VBATT, VOUT1 = 2.5V | ON2 = float VOUT2 = 1.8V | Low-noise mode, forced fixed-frequency PWM operation. |
+| ON1 = high, ON2 = high | Connected to VBATT, VOUT1 = 2.5V | Connected to VL, VOUT2 = 1.8V | Both outputs are enabled innormalmode. Normaloperation allowsautomaticPWM/ PFMswitchover for pulse skipping at light load, resulting in highest efficiency. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

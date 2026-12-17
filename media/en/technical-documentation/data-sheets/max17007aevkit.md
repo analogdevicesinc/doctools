@@ -9,20 +9,20 @@ The default MAX17007A EV kit design provides two independent outputs (OUT1 and O
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17007AEVKIT+ | EV Kit |
 
 +Denotes lead-free and RoHS compliant.
 
-| DESIGNATION                          |   QTY | DESCRIPTION                                                                            |
-|--------------------------------------|-------|----------------------------------------------------------------------------------------|
-| C1-C4                                |     4 | 10µF ±10%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106K TDK C3216X5R1E106K  |
-| C5, C6                               |     2 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K TDK C1608X7R1E104K |
-| C7, C8, C15, C16, C18, C20, C32, C33 |     0 | Not installed, ceramic capacitors (0603)                                               |
-| C9-C12                               |     4 | 330µF ±20%, 2.5V, 12m Ω polymer capacitors (C2) SANYO 2R5TPE330MCC2                    |
-| C13, C14                             |     2 | 1µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J105K TDK C1608X5R0J105K  |
-| C17, C19                             |     2 | 1nF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H102K TDK C1608X5R1H102K   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 10µF ±10%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106K TDK C3216X5R1E106K |
+| C5, C6 | 2 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K TDK C1608X7R1E104K |
+| C7, C8, C15, C16, C18, C20, C32, C33 | 0 | Not installed, ceramic capacitors (0603) |
+| C9-C12 | 4 | 330µF ±20%, 2.5V, 12m Ω polymer capacitors (C2) SANYO 2R5TPE330MCC2 |
+| C13, C14 | 2 | 1µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J105K TDK C1608X5R0J105K |
+| C17, C19 | 2 | 1nF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H102K TDK C1608X5R1H102K |
 
 Features
 
@@ -40,62 +40,62 @@ Features
 
 ## Component List
 
-| DESIGNATION                            |   QTY | DESCRIPTION                                                                                  |
-|----------------------------------------|-------|----------------------------------------------------------------------------------------------|
-| C21-C30                                |    10 | 10µF ±20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M TDK C1608X5R0J106M       |
-| C31                                    |     1 | 2.2nF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H222K TDK C1608X7R1H222K        |
-| C34, C35                               |     2 | 0.22µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E224K TDK C1608X7R1E224K      |
-| D1, D2                                 |     2 | 2A, 30V Schottky diodes (SMA case) Nihon EC21QS03L Central Semiconductor CMSH2-40M LEAD FREE |
-| D3, D4                                 |     2 | Green surface-mount LEDs (0603)                                                              |
-| EN1, EN2, PGOOD1, PGOOD2, REFIN1, SKIP |     6 | Miniature test points                                                                        |
-| JU1, JU3                               |     2 | 3-pin headers (0.1in centers)                                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C21-C30 | 10 | 10µF ±20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M TDK C1608X5R0J106M |
+| C31 | 1 | 2.2nF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H222K TDK C1608X7R1H222K |
+| C34, C35 | 2 | 0.22µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E224K TDK C1608X7R1E224K |
+| D1, D2 | 2 | 2A, 30V Schottky diodes (SMA case) Nihon EC21QS03L Central Semiconductor CMSH2-40M LEAD FREE |
+| D3, D4 | 2 | Green surface-mount LEDs (0603) |
+| EN1, EN2, PGOOD1, PGOOD2, REFIN1, SKIP | 6 | Miniature test points |
+| JU1, JU3 | 2 | 3-pin headers (0.1in centers) |
 
 ## MAX17007A Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                      |
-|---------------|-------|--------------------------------------------------------------------------------------------------|
-| JU2, JU7, JU8 |     3 | 2-pin headers (0.1in centers)                                                                    |
-| JU4           |     1 | 4-pin header (0.1in centers)                                                                     |
-| JU5, JU6      |     0 | Not installed, 4-pin headers (0.1in centers)                                                     |
-| L1, L2        |     2 | 1µH ±30%, 16A, 3.25m Ω power inductors Würth 7443552100 (10mm x 10mm x 4mm) Cooper CTX03-17888-R |
-| N1, N3        |     2 | n-channel MOSFETs (PowerPAK 8-pin SO) Fairchild FDMS8690 or Vishay (Siliconix) Si7634DP          |
-| N2, N4        |     2 | n-channel MOSFETs (PowerPAK 8-pin SO) Fairchild FDS8670 Vishay (Siliconix) Si7336ADP             |
-| N5            |     0 | Not installed, dualMOSFET (8-pin SO)                                                             |
-| N7            |     1 | n-channel MOSFET (SOT23) Fairchild Semiconductor 2N7002 Central Semiconductor 2N7002 LEAD FREE   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU2, JU7, JU8 | 3 | 2-pin headers (0.1in centers) |
+| JU4 | 1 | 4-pin header (0.1in centers) |
+| JU5, JU6 | 0 | Not installed, 4-pin headers (0.1in centers) |
+| L1, L2 | 2 | 1µH ±30%, 16A, 3.25m Ω power inductors Würth 7443552100 (10mm x 10mm x 4mm) Cooper CTX03-17888-R |
+| N1, N3 | 2 | n-channel MOSFETs (PowerPAK 8-pin SO) Fairchild FDMS8690 or Vishay (Siliconix) Si7634DP |
+| N2, N4 | 2 | n-channel MOSFETs (PowerPAK 8-pin SO) Fairchild FDS8670 Vishay (Siliconix) Si7336ADP |
+| N5 | 0 | Not installed, dualMOSFET (8-pin SO) |
+| N7 | 1 | n-channel MOSFET (SOT23) Fairchild Semiconductor 2N7002 Central Semiconductor 2N7002 LEAD FREE |
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                                                    |
-|--------------------------|-------|------------------------------------------------------------------------------------------------|
-| R1, R2, R5, R6, R19, R22 |     0 | Not installed, resistors (0603) R1, R2, R19, and R22 are short (PCB trace); R5 and R6 are open |
-| R3, R4                   |     2 | 1.5k Ω ±1% resistors (0603)                                                                    |
-| R7                       |     1 | 80.6k Ω ±1% resistor (0603)                                                                    |
-| R8                       |     1 | 249k Ω ±1% resistor (0603)                                                                     |
-| R9                       |     1 | 121k Ω ±1% resistor (0603)                                                                     |
-| R10, R20, R23            |     3 | 10 Ω ±5% resistors (0603)                                                                      |
-| R11, R14, R15            |     3 | 100k Ω ±5% resistors (0603)                                                                    |
-| R12, R13                 |     2 | 1k Ω ±5% resistors (0603)                                                                      |
-| R16                      |     1 | 220k Ω ±1% resistor (0603)                                                                     |
-| R17                      |     1 | 180k Ω ±1% resistor (0603)                                                                     |
-| R18, R21                 |     2 | 3.01k Ω ±1% resistors (0603)                                                                   |
-| RT1, RT2                 |     2 | 10k Ω ±5% NTC thermistors (0603) Panasonic ERTJ1VR103J Murata NCP18WF103J03                    |
-| U1                       |     1 | Dual step-down SMPS controller, 28-pin thin QFN, 4mm x 4mm Maxim MAX17007AGTI+                 |
-| -                        |     6 | Shunts                                                                                         |
-| -                        |     1 | PCB: MAX17007A Evaluation Kit+                                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R2, R5, R6, R19, R22 | 0 | Not installed, resistors (0603) R1, R2, R19, and R22 are short (PCB trace); R5 and R6 are open |
+| R3, R4 | 2 | 1.5k Ω ±1% resistors (0603) |
+| R7 | 1 | 80.6k Ω ±1% resistor (0603) |
+| R8 | 1 | 249k Ω ±1% resistor (0603) |
+| R9 | 1 | 121k Ω ±1% resistor (0603) |
+| R10, R20, R23 | 3 | 10 Ω ±5% resistors (0603) |
+| R11, R14, R15 | 3 | 100k Ω ±5% resistors (0603) |
+| R12, R13 | 2 | 1k Ω ±5% resistors (0603) |
+| R16 | 1 | 220k Ω ±1% resistor (0603) |
+| R17 | 1 | 180k Ω ±1% resistor (0603) |
+| R18, R21 | 2 | 3.01k Ω ±1% resistors (0603) |
+| RT1, RT2 | 2 | 10k Ω ±5% NTC thermistors (0603) Panasonic ERTJ1VR103J Murata NCP18WF103J03 |
+| U1 | 1 | Dual step-down SMPS controller, 28-pin thin QFN, 4mm x 4mm Maxim MAX17007AGTI+ |
+| - | 6 | Shunts |
+| - | 1 | PCB: MAX17007A Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
-| Cooper Bussmann                        | 916-941-1117 | www.cooperet.com            |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Cooper Bussmann | 916-941-1117 | www.cooperet.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Nihon Inter Electronics Corp.          | 847-843-7500 | www.niec.co.jp              |
-| SANYO Electric Co., Ltd.               | 619-661-6322 | www.sanyodevice.com         |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
-| Würth Electronik GmbH & Co. KG         | 201-785-8800 | www.we-online.com           |
+| Nihon Inter Electronics Corp. | 847-843-7500 | www.niec.co.jp |
+| SANYO Electric Co., Ltd. | 619-661-6322 | www.sanyodevice.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
+| Würth Electronik GmbH & Co. KG | 201-785-8800 | www.we-online.com |
 
 Note:
 
@@ -128,14 +128,14 @@ The MAX17007A EV kit is fully assembled and tested. Follow the steps below to ve
 
 Table 1. Default Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | CONFIGURATION   |
-|----------|------------------|-----------------|
-| JU1      | 2-3              | V OUT1 = 1.2V   |
-| JU2      | Installed        | V OUT1 = 1.2V   |
-| JU3      | 1-2              | V OUT2 = 1.5V   |
-| JU4      | 1-3              | Forced-PWM mode |
-| JU7      | Installed        | OUT1 enabled    |
-| JU8      | Installed        | OUT2 enabled    |
+| JUMPER | SHUNT POSITION | CONFIGURATION |
+| - | - | - |
+| JU1 | 2-3 | V OUT1 = 1.2V |
+| JU2 | Installed | V OUT1 = 1.2V |
+| JU3 | 1-2 | V OUT2 = 1.5V |
+| JU4 | 1-3 | Forced-PWM mode |
+| JU7 | Installed | OUT1 enabled |
+| JU8 | Installed | OUT2 enabled |
 
 Note: JU6 (ILIM1) and JU5 (ILIM2) are prewired for current limits of 30mV.
 
@@ -153,17 +153,17 @@ The MAX17007A EV kit provides access to the device's enable control pins (EN1 an
 
 ## Table 2. Jumper JU7 Functions
 
-| SHUNT POSITION   | EN1 PIN                      | OUT1 OUTPUT                 |
-|------------------|------------------------------|-----------------------------|
-| 1-2*             | Connected to VDD             | Enabled (V OUT1 = 1V/1.2V)  |
-| Not installed    | Connected to GND through R14 | Shutdown mode (V OUT1 = 0V) |
+| SHUNT POSITION | EN1 PIN | OUT1 OUTPUT |
+| - | - | - |
+| 1-2* | Connected to VDD | Enabled (V OUT1 = 1V/1.2V) |
+| Not installed | Connected to GND through R14 | Shutdown mode (V OUT1 = 0V) |
 
 ## Table 3. Jumper JU8 Functions
 
-| SHUNT POSITION   | EN2 PIN                      | OUT2 OUTPUT                 |
-|------------------|------------------------------|-----------------------------|
-| 1-2*             | Connected to VDD             | Enabled (V OUT2 = 1.5V)     |
-| Not installed    | Connected to GND through R15 | Shutdown mode (V OUT2 = 0V) |
+| SHUNT POSITION | EN2 PIN | OUT2 OUTPUT |
+| - | - | - |
+| 1-2* | Connected to VDD | Enabled (V OUT2 = 1.5V) |
+| Not installed | Connected to GND through R15 | Shutdown mode (V OUT2 = 0V) |
 
 The EN1 and EN2 control pins can also be driven by an external signal by removing the shunt from JU7 or JU8 and connecting the control signal to the EN1 or EN2 test  point.  The  output  operation will  depend on the external control-signal level.
 
@@ -185,13 +185,13 @@ The MAX17007A regulates OUT1 to the voltage set at REFIN1. By changing the volta
 
 ## Table 4. Jumper JU1 and JU2 Functions
 
-| SHUNT POSITION   | SHUNT POSITION   | REFIN1 PIN                                                               | OUT1 VOLTAGE                   |
-|------------------|------------------|--------------------------------------------------------------------------|--------------------------------|
-| JU1              | JU2              |                                                                          |                                |
-| 1-2              | X                | Connected to VDD                                                         | V OUT1 = 1.05V (preset)        |
-| 2-3*             | Installed*       | Connected to REF through voltage- dividers R7 and R9                     | V OUT1 = 1.2V (dynamic)        |
-| 2-3*             | Not installed    | Connected to REF through voltage- dividers R7 and (R8 &#124;&#124; R9)   | V OUT1 = 1V (dynamic)          |
-| Not installed    | X                | Connected to an external voltage (0 to 2V) through the REFIN1 test point | V OUT1 = V REFIN1 (adjustable) |
+| SHUNT POSITION | SHUNT POSITION | REFIN1 PIN | OUT1 VOLTAGE |
+| - | - | - | - |
+| JU1 | JU2 |  |  |
+| 1-2 | X | Connected to VDD | V OUT1 = 1.05V (preset) |
+| 2-3* | Installed* | Connected to REF through voltage- dividers R7 and R9 | V OUT1 = 1.2V (dynamic) |
+| 2-3* | Not installed | Connected to REF through voltage- dividers R7 and (R8 &#124;&#124; R9) | V OUT1 = 1V (dynamic) |
+| Not installed | X | Connected to an external voltage (0 to 2V) through the REFIN1 test point | V OUT1 = V REFIN1 (adjustable) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -213,11 +213,11 @@ where VFB2 = 0.7V.
 
 ## Table 5. Jumper JU3 Functions
 
-| SHUNT POSITION   | FB2 PIN                                                  | OUT2 VOLTAGE                                                                                                     |
-|------------------|----------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|
-| 1-2*             | Connected to REF (resistors R5 and R6 should be removed) | V OUT2 = 1.5V (preset)                                                                                           |
-| Not installed    | Connected to OUT2 through resistor- dividers R5 and R6   | (adjustable) V V R R OUT FB 2 2 1 5 6 = +                                                                  |
-| 2-3              | Connected to VDD (resistors R5 and R6 should be removed) | Combined mode selected (see the Combined-Mode Operation section for necessary board modifications and operation) |
+| SHUNT POSITION | FB2 PIN | OUT2 VOLTAGE |
+| - | - | - |
+| 1-2* | Connected to REF (resistors R5 and R6 should be removed) | V OUT2 = 1.5V (preset) |
+| Not installed | Connected to OUT2 through resistor- dividers R5 and R6 | (adjustable) V V R R OUT FB 2 2 1 5 6 = +       |
+| 2-3 | Connected to VDD (resistors R5 and R6 should be removed) | Combined mode selected (see the Combined-Mode Operation section for necessary board modifications and operation) |
 
 <!-- image -->
 
@@ -229,12 +229,12 @@ The MAX17007A EV kit features a 4-pin jumper (JU4) for  pulse-skipping control i
 
 Table 6. Jumper JU4 Functions
 
-| SHUNT POSITION   | SKIP PIN         | OPERATIONAL MODE                                          |
-|------------------|------------------|-----------------------------------------------------------|
-| 1-2              | Connected to GND | Pulse-skipping mode without forced PWM during transitions |
-| 1-3 *            | Connected to VDD | Low-noise mode, forced-PWM operation                      |
-| 1-4              | Connected to REF | Pulse-skipping mode with forced PWM during transitions    |
-| Not installed**  | Open             | Ultrasonic mode without forced PWM during transitions     |
+| SHUNT POSITION | SKIP PIN | OPERATIONAL MODE |
+| - | - | - |
+| 1-2 | Connected to GND | Pulse-skipping mode without forced PWM during transitions |
+| 1-3 * | Connected to VDD | Low-noise mode, forced-PWM operation |
+| 1-4 | Connected to REF | Pulse-skipping mode with forced PWM during transitions |
+| Not installed** | Open | Ultrasonic mode without forced PWM during transitions |
 
 ## Valley Current-Limit Thresholds (ILIM1, ILIM2)
 
@@ -244,21 +244,21 @@ The valley current-limit thresholds for OUT1 and OUT2 are set by configuring jum
 
 Table 7. Jumper JU6 Functions
 
-| SHUNT POSITION   | ILIM1 PIN        |   OUT1 CURRENT-LIMIT THRESHOLD (mV) |
-|------------------|------------------|-------------------------------------|
-| 1-2              | Connected to GND |                                  15 |
-| 1-3              | Connected to VDD |                                  60 |
-| 1-4*             | Connected to REF |                                  30 |
-| Not installed    | Open             |                                  45 |
+| SHUNT POSITION | ILIM1 PIN | OUT1 CURRENT-LIMIT THRESHOLD (mV) |
+| - | - | - |
+| 1-2 | Connected to GND | 15 |
+| 1-3 | Connected to VDD | 60 |
+| 1-4* | Connected to REF | 30 |
+| Not installed | Open | 45 |
 
 ## Table 8. Jumper JU5 Functions
 
-| SHUNT POSITION   | ILIM2 PIN        |   OUT2 CURRENT-LIMIT THRESHOLD (mV) |
-|------------------|------------------|-------------------------------------|
-| 1-2              | Connected to GND |                                  15 |
-| 1-3              | Connected to VDD |                                  60 |
-| 1-4*             | Connected to REF |                                  30 |
-| Not installed    | Open             |                                  45 |
+| SHUNT POSITION | ILIM2 PIN | OUT2 CURRENT-LIMIT THRESHOLD (mV) |
+| - | - | - |
+| 1-2 | Connected to GND | 15 |
+| 1-3 | Connected to VDD | 60 |
+| 1-4* | Connected to REF | 30 |
+| Not installed | Open | 45 |
 
 ## Switching Frequency (fSW1, fSW2)
 
@@ -278,11 +278,11 @@ The MAX17007A EV kit can be evaluated with outputs OUT1 and OUT2 operating in co
 
 ## Table 9. Combined-Mode Configuration
 
-| PIN         | CONFIGURATION                                                                | DESCRIPTION                                                                                     |
-|-------------|------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|
-| FB2         | Place shunt on pins 2- 3 of JU3                                              | Connected to VDD to select combined mode; output voltage set by REFIN1                          |
+| PIN | CONFIGURATION | DESCRIPTION |
+| - | - | - |
+| FB2 | Place shunt on pins 2- 3 of JU3 | Connected to VDD to select combined mode; output voltage set by REFIN1 |
 | ILIM2 (CCI) | Cut the PCtrace between pins 1-4 of JU5 and install capacitor C15 with 470pF | Current-balance- compensation capacitor (refer to the MAX17007A IC data sheet for more details) |
-| EN2         | Remove shunt from JU8                                                        | Connected toGNDthrough R15                                                                      |
+| EN2 | Remove shunt from JU8 | Connected toGNDthrough R15 |
 
 Once the EV kit is configured for combined-mode operation, the PGOOD1 output is used as the power-good indicator.  The  configurable settings during combinedmode operation are described below:
 
@@ -353,10 +353,10 @@ Figure 7. MAX17007A EV Kit Component Placement GuideSolder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                              | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------------------|-----------------|
-|                 0 | 1/08            | Initial release                                          | -               |
-|                 1 | 6/08            | Global change of part number from MAX17007 to MAX17007A. | 1-9             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/08 | Initial release | - |
+| 1 | 6/08 | Global change of part number from MAX17007 to MAX17007A. | 1-9 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

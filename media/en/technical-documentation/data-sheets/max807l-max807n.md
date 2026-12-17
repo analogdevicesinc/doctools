@@ -90,18 +90,18 @@ GND.............................................................................
 
 All Other Inputs ................................................................50mA
 
-| Continuous Power Dissipation (T A = +70°C)                                   |
-|------------------------------------------------------------------------------|
-| Plastic DIP (derate 10.53mW/°C above +70°C) ..........842mW                  |
-| Wide SO (derate 9.52mW/°C above +70°C)................762mW                  |
-| CERDIP (derate 10.00mW/°C above +70°C)...............800mW                   |
-| TSSOP (derate 6.70 mW/°C above +70°C) .................533mW                 |
-| Operating Temperature Ranges                                                 |
+| Continuous Power Dissipation (T A = +70°C) |
+| - |
+| Plastic DIP (derate 10.53mW/°C above +70°C) ..........842mW |
+| Wide SO (derate 9.52mW/°C above +70°C)................762mW |
+| CERDIP (derate 10.00mW/°C above +70°C)...............800mW |
+| TSSOP (derate 6.70 mW/°C above +70°C) .................533mW |
+| Operating Temperature Ranges |
 | MAX807_C_E......................................................0°C to +70°C |
 | MAX807_E_E ...................................................-40°C to +85°C |
-| MAX807_MJE ................................................-55°C to +125°C   |
-| Storage Temperature Range.............................-65°C to +160°C        |
-| Lead Temperature (soldering, 10s) .................................+300°C    |
+| MAX807_MJE ................................................-55°C to +125°C |
+| Storage Temperature Range.............................-65°C to +160°C |
+| Lead Temperature (soldering, 10s) .................................+300°C |
 
 Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanent damage to the device. These are stress ratings only, and functional operation of the device at these or any other conditions beyond those indicated in the operational sections of the specifications is not implied. Exposure to absolute maximum rating conditions for extended periods may affect device reliability.
 
@@ -109,33 +109,33 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = 4.60V to 5.5V for the MAX807L, VCC = 4.50V to 5.5V for the MAX807N, VCC = 4.35V to 5.5V for the MAX807M, VBATT = 2.8V, VPFI = 0V, TA = TMIN to TMAX. Typical values are tested with VCC = 5V and TA = +25°C, unless otherwise noted.)
 
-| PARAMETER                                                         | SYMBOL   | CONDITIONS                                 | CONDITIONS                                 | MIN           | TYP           | MAX   | UNITS   |
-|-------------------------------------------------------------------|----------|--------------------------------------------|--------------------------------------------|---------------|---------------|-------|---------|
-| Operating Voltage Range V BATT , V CC (Note 1)                    |          |                                            |                                            | 0             |               | 5.5   | V       |
-| V OUT in Normal Operating                                         |          | V CC = 4.5V                                | I OUT = 25mA                               |               | V CC - 0.02   |       | V       |
-| V OUT in Normal Operating                                         |          | V CC = 4.5V                                | I OUT = 250mA, MAX807C/E                   | V CC - 0.35   | V CC - 0.22   |       | V       |
-| Mode                                                              |          | V CC = 4.5V                                | I OUT = 250mA, MAX807M                     | V CC - 0.45   |               |       | V       |
-| V OUT in Normal Operating                                         |          | V CC = 3V, V BATT = 2.8V, I OUT = 100mA    | V CC = 3V, V BATT = 2.8V, I OUT = 100mA    | V CC - 0.25   | V CC - 0.12   |       |         |
-| V CC to OUT On-Resistance                                         |          | V CC = 4.5V, I OUT = 250mA                 | MAX807C/E                                  |               | 1.0           | 1.4   | Ω       |
-| V CC to OUT On-Resistance                                         |          | V CC = 4.5V, I OUT = 250mA                 | MAX807M                                    |               |               | 1.8   | Ω       |
-| V CC to OUT On-Resistance                                         |          | V CC = 3V, I OUT = 100mA                   | V CC = 3V, I OUT = 100mA                   |               | 1.2           | 2.5   | Ω       |
-| V OUT in Battery-Backup Mode                                      |          | V BATT = 4.5V, I OUT = 20mA, V CC = 0V     | V BATT = 4.5V, I OUT = 20mA, V CC = 0V     |               | V BATT - 0.17 |       |         |
-| V OUT in Battery-Backup Mode                                      |          | V BATT = 2.8V, I OUT = 10mA, V CC = 0V     | V BATT = 2.8V, I OUT = 10mA, V CC = 0V     | V BATT - 0.25 | V BATT - 0.12 |       | V       |
-| V OUT in Battery-Backup Mode                                      |          | V BATT = 2.0V, I OUT = 5mA, V CC = 0V      | V BATT = 2.0V, I OUT = 5mA, V CC = 0V      | V BATT - 0.20 | V BATT - 0.08 |       | V       |
-| BATT to OUT On-Resistance                                         |          | V BATT = 4.5V, I OUT = 20mA                | V BATT = 4.5V, I OUT = 20mA                |               | 8.5           |       |         |
-| BATT to OUT On-Resistance                                         |          | V BATT = 2.8V, I OUT = 10mA                | V BATT = 2.8V, I OUT = 10mA                |               | 12            | 25    | Ω       |
-| BATT to OUT On-Resistance                                         |          | V BATT = 2.0V, I OUT = 5mA                 | V BATT = 2.0V, I OUT = 5mA                 |               | 16            | 40    |         |
-| Supply Current in Normal Operating Mode (excludes I OUT )         |          |                                            |                                            |               | 70            | 110   | µA      |
-| Supply Current in Battery- Backup Mode (excludes I OUT ) (Note 2) |          | V CC = 0V, V BATT = 2.8V                   | T A = +25°C                                |               | 0.4           | 1     | µA      |
-| Supply Current in Battery- Backup Mode (excludes I OUT ) (Note 2) |          | V CC = 0V, V BATT = 2.8V                   | MAX807C/E                                  |               |               | 5     | µA      |
-| Supply Current in Battery- Backup Mode (excludes I OUT ) (Note 2) |          | V CC = 0V, V BATT = 2.8V                   | MAX807M                                    |               |               | 50    | µA      |
-| BATT Standby Current (Note 3)                                     |          | V BATT = 2.8V, V CC = 3.0V                 | T A = +25°C                                | -0.1          |               | 0.1   | µA      |
-| BATT Standby Current (Note 3)                                     |          | V BATT = 2.8V, V CC = 3.0V                 | T A = T MIN to T MAX                       | -1.0          |               | 1.0   | µA      |
-| Battery-Switchover Threshold                                      |          | V BATT = 2.8V                              | Power up                                   |               | V BATT + 0.05 |       | V       |
-| Battery-Switchover Threshold                                      |          | V BATT = 2.8V                              | Power down                                 |               | V BATT        |       | V       |
-| Battery-Switchover Hysteresis                                     |          |                                            |                                            |               | 50            |       | mV      |
-| BATT ON Output, Low Voltage                                       |          | V RST (max) , I SINK = 3.2mA               | V RST (max) , I SINK = 3.2mA               |               | 0.1           | 0.4   | V       |
-| BATT ON Output, High Voltage                                      |          | V CC = 0V, I SOURCE = 0.1mA, V BATT = 2.8V | V CC = 0V, I SOURCE = 0.1mA, V BATT = 2.8V | 2             | 2.7           |       | V       |
+| PARAMETER | SYMBOL | CONDITIONS | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| Operating Voltage Range V BATT , V CC (Note 1) |  |  |  | 0 |  | 5.5 | V |
+| V OUT in Normal Operating |  | V CC = 4.5V | I OUT = 25mA |  | V CC - 0.02 |  | V |
+| V OUT in Normal Operating |  | V CC = 4.5V | I OUT = 250mA, MAX807C/E | V CC - 0.35 | V CC - 0.22 |  | V |
+| Mode |  | V CC = 4.5V | I OUT = 250mA, MAX807M | V CC - 0.45 |  |  | V |
+| V OUT in Normal Operating |  | V CC = 3V, V BATT = 2.8V, I OUT = 100mA | V CC = 3V, V BATT = 2.8V, I OUT = 100mA | V CC - 0.25 | V CC - 0.12 |  |  |
+| V CC to OUT On-Resistance |  | V CC = 4.5V, I OUT = 250mA | MAX807C/E |  | 1.0 | 1.4 | Ω |
+| V CC to OUT On-Resistance |  | V CC = 4.5V, I OUT = 250mA | MAX807M |  |  | 1.8 | Ω |
+| V CC to OUT On-Resistance |  | V CC = 3V, I OUT = 100mA | V CC = 3V, I OUT = 100mA |  | 1.2 | 2.5 | Ω |
+| V OUT in Battery-Backup Mode |  | V BATT = 4.5V, I OUT = 20mA, V CC = 0V | V BATT = 4.5V, I OUT = 20mA, V CC = 0V |  | V BATT - 0.17 |  |  |
+| V OUT in Battery-Backup Mode |  | V BATT = 2.8V, I OUT = 10mA, V CC = 0V | V BATT = 2.8V, I OUT = 10mA, V CC = 0V | V BATT - 0.25 | V BATT - 0.12 |  | V |
+| V OUT in Battery-Backup Mode |  | V BATT = 2.0V, I OUT = 5mA, V CC = 0V | V BATT = 2.0V, I OUT = 5mA, V CC = 0V | V BATT - 0.20 | V BATT - 0.08 |  | V |
+| BATT to OUT On-Resistance |  | V BATT = 4.5V, I OUT = 20mA | V BATT = 4.5V, I OUT = 20mA |  | 8.5 |  |  |
+| BATT to OUT On-Resistance |  | V BATT = 2.8V, I OUT = 10mA | V BATT = 2.8V, I OUT = 10mA |  | 12 | 25 | Ω |
+| BATT to OUT On-Resistance |  | V BATT = 2.0V, I OUT = 5mA | V BATT = 2.0V, I OUT = 5mA |  | 16 | 40 |  |
+| Supply Current in Normal Operating Mode (excludes I OUT ) |  |  |  |  | 70 | 110 | µA |
+| Supply Current in Battery- Backup Mode (excludes I OUT ) (Note 2) |  | V CC = 0V, V BATT = 2.8V | T A = +25°C |  | 0.4 | 1 | µA |
+| Supply Current in Battery- Backup Mode (excludes I OUT ) (Note 2) |  | V CC = 0V, V BATT = 2.8V | MAX807C/E |  |  | 5 | µA |
+| Supply Current in Battery- Backup Mode (excludes I OUT ) (Note 2) |  | V CC = 0V, V BATT = 2.8V | MAX807M |  |  | 50 | µA |
+| BATT Standby Current (Note 3) |  | V BATT = 2.8V, V CC = 3.0V | T A = +25°C | -0.1 |  | 0.1 | µA |
+| BATT Standby Current (Note 3) |  | V BATT = 2.8V, V CC = 3.0V | T A = T MIN to T MAX | -1.0 |  | 1.0 | µA |
+| Battery-Switchover Threshold |  | V BATT = 2.8V | Power up |  | V BATT + 0.05 |  | V |
+| Battery-Switchover Threshold |  | V BATT = 2.8V | Power down |  | V BATT |  | V |
+| Battery-Switchover Hysteresis |  |  |  |  | 50 |  | mV |
+| BATT ON Output, Low Voltage |  | V RST (max) , I SINK = 3.2mA | V RST (max) , I SINK = 3.2mA |  | 0.1 | 0.4 | V |
+| BATT ON Output, High Voltage |  | V CC = 0V, I SOURCE = 0.1mA, V BATT = 2.8V | V CC = 0V, I SOURCE = 0.1mA, V BATT = 2.8V | 2 | 2.7 |  | V |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -147,45 +147,45 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = 4.60V to 5.5V for the MAX807L, VCC = 4.50V to 5.5V for the MAX807N, VCC = 4.35V to 5.5V for the MAX807M, VBATT = 2.8V, VPFI = 0V, TA = TMIN to TMAX. Typical values are tested with VCC = 5V and TA = +25°C, unless otherwise noted.)
 
-| PARAMETER                                   | SYMBOL                              | CONDITIONS                               | CONDITIONS                               | MIN                                 | TYP                                 | MAX                                 | UNITS                               |
-|---------------------------------------------|-------------------------------------|------------------------------------------|------------------------------------------|-------------------------------------|-------------------------------------|-------------------------------------|-------------------------------------|
-| BATT ON Output                              |                                     | Sink current                             | Sink current                             |                                     | 70                                  |                                     | mA                                  |
-| Short-Circuit Current                       |                                     | Source current, V CC = 0V, V BATT = 2.8V | Source current, V CC = 0V, V BATT = 2.8V |                                     | 5                                   |                                     | mA                                  |
-| RESET, LOW LINE, AND WATCHDOG TIMER         | RESET, LOW LINE, AND WATCHDOG TIMER | RESET, LOW LINE, AND WATCHDOG TIMER      | RESET, LOW LINE, AND WATCHDOG TIMER      | RESET, LOW LINE, AND WATCHDOG TIMER | RESET, LOW LINE, AND WATCHDOG TIMER | RESET, LOW LINE, AND WATCHDOG TIMER | RESET, LOW LINE, AND WATCHDOG TIMER |
-| Reset Threshold                             | V RST                               | V CC rising and falling                  | MAX807L                                  | 4.600                               | 4.675                               | 4.750                               | V                                   |
-| Reset Threshold                             | V RST                               | V CC rising and falling                  | MAX807N                                  | 4.500                               | 4.575                               | 4.650                               | V                                   |
-| Reset Threshold                             | V RST                               | V CC rising and falling                  | MAX807M                                  | 4.350                               | 4.425                               | 4.500                               | V                                   |
-| Reset Threshold Hysteresis                  |                                     |                                          |                                          |                                     | 13                                  |                                     | mV                                  |
-| LOW LINE to RESET Threshold Voltage         | V LR                                | V CC falling                             | V CC falling                             | 30                                  | 52                                  | 70                                  | mV                                  |
-| LOW LINE Threshold, V CC Rising             | V LL                                | MAX807L                                  | MAX807L                                  |                                     | 4.73                                | 4.81                                | V                                   |
-|                                             | V LL                                | MAX807N                                  | MAX807N                                  |                                     | 4.63                                | 4.71                                | V                                   |
-|                                             | V LL                                | MAX807M                                  | MAX807M                                  |                                     | 4.48                                | 4.56                                | V                                   |
-| V CC to RESET Delay                         |                                     | V CC falling at 1mV/µs                   | V CC falling at 1mV/µs                   |                                     | 26                                  |                                     | µs                                  |
-| V CC to LOW LINE Delay                      |                                     | V CC falling at 1mV/µs                   | V CC falling at 1mV/µs                   |                                     | 24                                  |                                     | µs                                  |
-| RESET Active-Timeout Period                 | t RP                                | V CC rising                              | V CC rising                              | 140                                 | 200                                 | 280                                 | ms                                  |
-| Watchdog-Timeout Period                     | tWD                                 |                                          |                                          | 1.12                                | 1.6                                 | 2.24                                | s                                   |
-| Minimum Watchdog Input Pulse Width          |                                     | V IL = 0.8V, V IH = 0.75 x V CC          | V IL = 0.8V, V IH = 0.75 x V CC          | 100                                 |                                     |                                     | ns                                  |
-| RESET Output Voltage                        |                                     | I SINK = 50µA, V BATT = 0V, V CC falling | V CC = 1V, MAX807_C                      |                                     |                                     | 0.3                                 | V                                   |
-| RESET Output Voltage                        |                                     | I SINK = 50µA, V BATT = 0V, V CC falling | V CC = 1.2V, MAX807_E/M                  |                                     |                                     | 0.3                                 | V                                   |
-| RESET Output Voltage                        |                                     | I SINK = 3.2mA, V CC = 4.25V             | I SINK = 3.2mA, V CC = 4.25V             |                                     | 0.1                                 | 0.4                                 | V                                   |
-| RESET Output Voltage                        |                                     | I SOURCE = 0.1mA                         | I SOURCE = 0.1mA                         | V CC - 1.5 V CC - 0.1               | V CC - 1.5 V CC - 0.1               | V CC - 1.5 V CC - 0.1               | V                                   |
-| RESET Output                                |                                     | Output sink current, V CC = 4.25V        | Output sink current, V CC = 4.25V        |                                     | 60                                  |                                     | mA                                  |
-| Short-Circuit Current                       | I SC                                | Output source current                    | Output source current                    |                                     | 1.6                                 |                                     |                                     |
-| RESET Output Voltage                        |                                     | I SINK = 3.2mA                           | I SINK = 3.2mA                           |                                     |                                     | 0.4                                 | V                                   |
-| RESET Output                                |                                     | I SOURCE = 5mA                           | I SOURCE = 5mA                           | V CC - 1.5                          |                                     |                                     | mA                                  |
-|                                             |                                     | Output sink current                      | Output sink current                      |                                     | 60                                  |                                     | mA                                  |
-| Short-Circuit Current                       | I SC                                | Output source current, V CC = 4.25V      | Output source current, V CC = 4.25V      |                                     | 15                                  |                                     |                                     |
-| LOW LINE Output Voltage                     |                                     | I SINK = 3.2mA, V CC = 4.25V             | I SINK = 3.2mA, V CC = 4.25V             |                                     |                                     | 0.4                                 |                                     |
-|                                             |                                     | I SOURCE = 5mA                           | I SOURCE = 5mA                           | V CC - 1.5                          |                                     |                                     | V                                   |
-| LOW LINE Output                             |                                     | Output sink current, V CC = 4.25V        | Output sink current, V CC = 4.25V        |                                     | 28                                  |                                     | mA                                  |
-| Short-Circuit Current                       | I SC                                | Output source current                    | Output source current                    |                                     | 20                                  |                                     |                                     |
-| WDO Output Voltage                          |                                     | I SINK = 3.2mA                           | I SINK = 3.2mA                           |                                     |                                     | 0.4                                 | V                                   |
-| WDO Output                                  |                                     | I SOURCE = 5mA                           | I SOURCE = 5mA                           | V CC - 1.5                          | V CC - 1.5                          |                                     |                                     |
-|                                             | I SC                                | Output sink current                      | Output sink current                      | 35 20                               | 35 20                               |                                     | mA                                  |
-| Short-Circuit Current WDI Threshold Voltage | V IH                                | Output source current                    | Output source current                    |                                     |                                     |                                     |                                     |
-| (Note 4)                                    | V IL                                |                                          |                                          | 0.75 x V CC                         | 0.75 x V CC                         | 0.8                                 | V                                   |
-| WDI Input Current                           | V IH                                |                                          | 0V                                       | -50 -10                             | -50 -10                             | 50                                  | µA                                  |
-|                                             |                                     | Reset deasserted, WDI = V CC             | Reset deasserted, WDI = V CC             | 16                                  | 16                                  |                                     |                                     |
+| PARAMETER | SYMBOL | CONDITIONS | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| BATT ON Output |  | Sink current | Sink current |  | 70 |  | mA |
+| Short-Circuit Current |  | Source current, V CC = 0V, V BATT = 2.8V | Source current, V CC = 0V, V BATT = 2.8V |  | 5 |  | mA |
+| RESET, LOW LINE, AND WATCHDOG TIMER | RESET, LOW LINE, AND WATCHDOG TIMER | RESET, LOW LINE, AND WATCHDOG TIMER | RESET, LOW LINE, AND WATCHDOG TIMER | RESET, LOW LINE, AND WATCHDOG TIMER | RESET, LOW LINE, AND WATCHDOG TIMER | RESET, LOW LINE, AND WATCHDOG TIMER | RESET, LOW LINE, AND WATCHDOG TIMER |
+| Reset Threshold | V RST | V CC rising and falling | MAX807L | 4.600 | 4.675 | 4.750 | V |
+| Reset Threshold | V RST | V CC rising and falling | MAX807N | 4.500 | 4.575 | 4.650 | V |
+| Reset Threshold | V RST | V CC rising and falling | MAX807M | 4.350 | 4.425 | 4.500 | V |
+| Reset Threshold Hysteresis |  |  |  |  | 13 |  | mV |
+| LOW LINE to RESET Threshold Voltage | V LR | V CC falling | V CC falling | 30 | 52 | 70 | mV |
+| LOW LINE Threshold, V CC Rising | V LL | MAX807L | MAX807L |  | 4.73 | 4.81 | V |
+|  | V LL | MAX807N | MAX807N |  | 4.63 | 4.71 | V |
+|  | V LL | MAX807M | MAX807M |  | 4.48 | 4.56 | V |
+| V CC to RESET Delay |  | V CC falling at 1mV/µs | V CC falling at 1mV/µs |  | 26 |  | µs |
+| V CC to LOW LINE Delay |  | V CC falling at 1mV/µs | V CC falling at 1mV/µs |  | 24 |  | µs |
+| RESET Active-Timeout Period | t RP | V CC rising | V CC rising | 140 | 200 | 280 | ms |
+| Watchdog-Timeout Period | tWD |  |  | 1.12 | 1.6 | 2.24 | s |
+| Minimum Watchdog Input Pulse Width |  | V IL = 0.8V, V IH = 0.75 x V CC | V IL = 0.8V, V IH = 0.75 x V CC | 100 |  |  | ns |
+| RESET Output Voltage |  | I SINK = 50µA, V BATT = 0V, V CC falling | V CC = 1V, MAX807_C |  |  | 0.3 | V |
+| RESET Output Voltage |  | I SINK = 50µA, V BATT = 0V, V CC falling | V CC = 1.2V, MAX807_E/M |  |  | 0.3 | V |
+| RESET Output Voltage |  | I SINK = 3.2mA, V CC = 4.25V | I SINK = 3.2mA, V CC = 4.25V |  | 0.1 | 0.4 | V |
+| RESET Output Voltage |  | I SOURCE = 0.1mA | I SOURCE = 0.1mA | V CC - 1.5 V CC - 0.1 | V CC - 1.5 V CC - 0.1 | V CC - 1.5 V CC - 0.1 | V |
+| RESET Output |  | Output sink current, V CC = 4.25V | Output sink current, V CC = 4.25V |  | 60 |  | mA |
+| Short-Circuit Current | I SC | Output source current | Output source current |  | 1.6 |  |  |
+| RESET Output Voltage |  | I SINK = 3.2mA | I SINK = 3.2mA |  |  | 0.4 | V |
+| RESET Output |  | I SOURCE = 5mA | I SOURCE = 5mA | V CC - 1.5 |  |  | mA |
+|  |  | Output sink current | Output sink current |  | 60 |  | mA |
+| Short-Circuit Current | I SC | Output source current, V CC = 4.25V | Output source current, V CC = 4.25V |  | 15 |  |  |
+| LOW LINE Output Voltage |  | I SINK = 3.2mA, V CC = 4.25V | I SINK = 3.2mA, V CC = 4.25V |  |  | 0.4 |  |
+|  |  | I SOURCE = 5mA | I SOURCE = 5mA | V CC - 1.5 |  |  | V |
+| LOW LINE Output |  | Output sink current, V CC = 4.25V | Output sink current, V CC = 4.25V |  | 28 |  | mA |
+| Short-Circuit Current | I SC | Output source current | Output source current |  | 20 |  |  |
+| WDO Output Voltage |  | I SINK = 3.2mA | I SINK = 3.2mA |  |  | 0.4 | V |
+| WDO Output |  | I SOURCE = 5mA | I SOURCE = 5mA | V CC - 1.5 | V CC - 1.5 |  |  |
+|  | I SC | Output sink current | Output sink current | 35 20 | 35 20 |  | mA |
+| Short-Circuit Current WDI Threshold Voltage | V IH | Output source current | Output source current |  |  |  |  |
+| (Note 4) | V IL |  |  | 0.75 x V CC | 0.75 x V CC | 0.8 | V |
+| WDI Input Current | V IH |  | 0V | -50 -10 | -50 -10 | 50 | µA |
+|  |  | Reset deasserted, WDI = V CC | Reset deasserted, WDI = V CC | 16 | 16 |  |  |
 
 <!-- image -->
 
@@ -197,35 +197,35 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = 4.60V to 5.5V for the MAX807L, VCC = 4.50V to 5.5V for the MAX807N, VCC = 4.35V to 5.5V for the MAX807M, VBATT = 2.8V, VPFI = 0V, TA = TMIN to TMAX. Typical values are tested with VCC = 5V and TA = +25°C, unless otherwise noted.)
 
-| PARAMETER                                   | SYMBOL             | CONDITIONS                                            | CONDITIONS                                            | MIN                | TYP                | MAX                | UNITS              |
-|---------------------------------------------|--------------------|-------------------------------------------------------|-------------------------------------------------------|--------------------|--------------------|--------------------|--------------------|
-| PFI Input Threshold                         | V PFT              | V PFI falling                                         | V PFI falling                                         | 2.20               | 2.265              | 2.33               | V                  |
-|                                             | V PFT              | V PFI rising                                          | V PFI rising                                          | 2.22               | 2.285              | 2.35               | V                  |
-| PFI Hysteresis                              |                    |                                                       |                                                       |                    | 20                 |                    | mV                 |
-| PFI Leakage Current                         |                    |                                                       |                                                       |                    | ±0.005             | ±40                | nA                 |
-| PFI to PFO Delay (Note 5)                   |                    | V OD = 30mV, V PFI falling                            | V OD = 30mV, V PFI falling                            |                    | 14                 |                    | µs                 |
-| CHIP-ENABLE GATING                          |                    |                                                       |                                                       |                    |                    |                    |                    |
-| CE IN Leakage Current                       |                    | Disabled mode, MR = 0V                                | Disabled mode, MR = 0V                                |                    | ±0.00002           | ±1                 | µA                 |
-| CE IN to CE OUT Resistance (Note 6)         |                    | Enabled mode, V CC = V RST (max)                      | Enabled mode, V CC = V RST (max)                      |                    | 75                 | 150                | Ω                  |
-| CE OUT Short-Circuit Current (RESET Active) |                    | V CC = 5V, disabled mode, CE OUT = 0, MR = 0V         | V CC = 5V, disabled mode, CE OUT = 0, MR = 0V         |                    | 17                 |                    | mA                 |
-| CE IN to CE OUT Propagation Delay (Note 7)  |                    | V CC = 5V, CLOAD = 50pF, 50 Ω source impedance driver | V CC = 5V, CLOAD = 50pF, 50 Ω source impedance driver |                    | 2                  | 8                  | ns                 |
-| CE OUT Output Voltage High (RESET Active)   |                    | Disabled mode, MR = 0V                                | V CC = 5V, I OUT = 2mA                                | 3.5                |                    |                    | V                  |
-| CE OUT Output Voltage High (RESET Active)   |                    | Disabled mode, MR = 0V                                | V CC = 0V, I OUT = 10µA                               | V BATT - 0.1       | V BATT             |                    | V                  |
-| RESET to CE OUT Delay                       |                    | V CC falling                                          | V CC falling                                          |                    | 28                 |                    | µs                 |
-| MANUAL RESET INPUT                          | MANUAL RESET INPUT | MANUAL RESET INPUT                                    | MANUAL RESET INPUT                                    | MANUAL RESET INPUT | MANUAL RESET INPUT | MANUAL RESET INPUT | MANUAL RESET INPUT |
-| MR Minimum Pulse Input                      |                    |                                                       |                                                       | 1                  |                    |                    | µs                 |
-| MR-to-RESET Propagation Delay               |                    |                                                       |                                                       |                    | 170                |                    | ns                 |
-| MR Threshold                                | V IH               |                                                       |                                                       | 2.4                |                    |                    | V                  |
-| MR Threshold                                | V IL               |                                                       |                                                       |                    |                    | 0.8                | V                  |
-| MR Pullup Current                           |                    | MR = 0V                                               | MR = 0V                                               | 50                 | 100                | 200                | µA                 |
-| BATT OK COMPARATOR                          |                    |                                                       |                                                       |                    |                    |                    |                    |
-| BATT OK Threshold                           | V BOK              |                                                       |                                                       | 2.200              | 2.265              | 2.350              | V                  |
-| BATT OK Hysteresis                          |                    |                                                       |                                                       |                    | 20                 |                    | mV                 |
-| LOGIC OUTPUTS                               |                    |                                                       |                                                       |                    |                    |                    |                    |
-| Output Voltage (PFO, BATT OK)               | V OL               | I SINK = 3.2mA                                        | I SINK = 3.2mA                                        |                    |                    | 0.4                | V                  |
-| Output Voltage (PFO, BATT OK)               | V OH               | I SOURCE = 5mA                                        | I SOURCE = 5mA                                        | V CC - 1.5         |                    |                    | V                  |
-| Output Short-Circuit Current                |                    | Output sink current                                   | Output sink current                                   |                    | 35                 |                    | mA                 |
-| Output Short-Circuit Current                | I SC               | Output source current                                 | Output source current                                 |                    | 20                 |                    | mA                 |
+| PARAMETER | SYMBOL | CONDITIONS | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| PFI Input Threshold | V PFT | V PFI falling | V PFI falling | 2.20 | 2.265 | 2.33 | V |
+|  | V PFT | V PFI rising | V PFI rising | 2.22 | 2.285 | 2.35 | V |
+| PFI Hysteresis |  |  |  |  | 20 |  | mV |
+| PFI Leakage Current |  |  |  |  | ±0.005 | ±40 | nA |
+| PFI to PFO Delay (Note 5) |  | V OD = 30mV, V PFI falling | V OD = 30mV, V PFI falling |  | 14 |  | µs |
+| CHIP-ENABLE GATING |  |  |  |  |  |  |  |
+| CE IN Leakage Current |  | Disabled mode, MR = 0V | Disabled mode, MR = 0V |  | ±0.00002 | ±1 | µA |
+| CE IN to CE OUT Resistance (Note 6) |  | Enabled mode, V CC = V RST (max) | Enabled mode, V CC = V RST (max) |  | 75 | 150 | Ω |
+| CE OUT Short-Circuit Current (RESET Active) |  | V CC = 5V, disabled mode, CE OUT = 0, MR = 0V | V CC = 5V, disabled mode, CE OUT = 0, MR = 0V |  | 17 |  | mA |
+| CE IN to CE OUT Propagation Delay (Note 7) |  | V CC = 5V, CLOAD = 50pF, 50 Ω source impedance driver | V CC = 5V, CLOAD = 50pF, 50 Ω source impedance driver |  | 2 | 8 | ns |
+| CE OUT Output Voltage High (RESET Active) |  | Disabled mode, MR = 0V | V CC = 5V, I OUT = 2mA | 3.5 |  |  | V |
+| CE OUT Output Voltage High (RESET Active) |  | Disabled mode, MR = 0V | V CC = 0V, I OUT = 10µA | V BATT - 0.1 | V BATT |  | V |
+| RESET to CE OUT Delay |  | V CC falling | V CC falling |  | 28 |  | µs |
+| MANUAL RESET INPUT | MANUAL RESET INPUT | MANUAL RESET INPUT | MANUAL RESET INPUT | MANUAL RESET INPUT | MANUAL RESET INPUT | MANUAL RESET INPUT | MANUAL RESET INPUT |
+| MR Minimum Pulse Input |  |  |  | 1 |  |  | µs |
+| MR-to-RESET Propagation Delay |  |  |  |  | 170 |  | ns |
+| MR Threshold | V IH |  |  | 2.4 |  |  | V |
+| MR Threshold | V IL |  |  |  |  | 0.8 | V |
+| MR Pullup Current |  | MR = 0V | MR = 0V | 50 | 100 | 200 | µA |
+| BATT OK COMPARATOR |  |  |  |  |  |  |  |
+| BATT OK Threshold | V BOK |  |  | 2.200 | 2.265 | 2.350 | V |
+| BATT OK Hysteresis |  |  |  |  | 20 |  | mV |
+| LOGIC OUTPUTS |  |  |  |  |  |  |  |
+| Output Voltage (PFO, BATT OK) | V OL | I SINK = 3.2mA | I SINK = 3.2mA |  |  | 0.4 | V |
+| Output Voltage (PFO, BATT OK) | V OH | I SOURCE = 5mA | I SOURCE = 5mA | V CC - 1.5 |  |  | V |
+| Output Short-Circuit Current |  | Output sink current | Output sink current |  | 35 |  | mA |
+| Output Short-Circuit Current | I SC | Output source current | Output source current |  | 20 |  | mA |
 
 Note 2: The supply current drawn by the MAX807 from the battery (excluding IOUT) typically goes to 15µA when (VBATT - 0.1V)
 
@@ -277,24 +277,24 @@ Typical Operating Characteristics
 
 ## Pin Description
 
-|   PIN | NAME     | FUNCTION                                                                                                                                                                                                                                                                                                                                                               |
-|-------|----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     1 | PFI      | Power-Fail Input. When PFI is less than V PFT (2.265V), PFO goes low. Connect to ground when unused.                                                                                                                                                                                                                                                                   |
-|     2 | PFO      | Power-Fail Output. This CMOS-logic output goes low when PFI is less than V PFT (2.265V). Valid for V CC ≥ 4V. PFO swings between V CC and GND.                                                                                                                                                                                                                         |
-|     3 | V CC     | Input Supply Voltage, nominally +5V. Bypass with a 0.1µF capacitor to GND.                                                                                                                                                                                                                                                                                             |
-|     4 | WDI      | Watchdog Input. If WDI remains high or low longer than the watchdog-timeout period (1.6s, typ), WDO goes low. Leave unconnected to disable the watchdog function.                                                                                                                                                                                                      |
-|     5 | GND      | Ground                                                                                                                                                                                                                                                                                                                                                                 |
-|     6 | MR       | Manual-Reset Input. A logic low on MR asserts reset. Reset remains asserted as long as MR remains low and for 200ms after MR returns high. MR is an active-low input with an internal pullup to V CC . It can be driven using TTL or CMOS logic, or shorted to ground with a switch. Connect to V CC , or leave uncon- nected if not used.                             |
-|     7 | LOW LINE | Low-Line Comparator Output. This CMOS-logic output goes low when V CC falls to 52mV above the reset threshold. Use this output to generate an NMI to initiate an orderly shutdown routine when V CC is falling. LOW LINE swings between V CC and GND.                                                                                                                  |
-|     8 | RESET    | Active-High Reset Output. RESET is the inverse of RESET. It is a CMOS output that sources and sinks current. RESET swings between V CC and GND.                                                                                                                                                                                                                        |
-|     9 | RESET    | Active-Low Reset Output. RESET is triggered and stays low when V CC is below the reset threshold or when MR is low. It remains low 200ms after V CC rises above the reset threshold or MR returns high. RESET has a strong pulldown but a relatively weak pullup, and can be wire-OR connected to logic gates. Valid for V CC ≥ 1V. RESET swings between V CC and GND. |
-|    10 | WDO      | Watchdog Output. This CMOS-logic output goes low if WDI remains high or low longer than the watch- dog-timeout period (t WD), and remains low until the next transition of WDI. WDO remains high if WDI is unconnected. WDO is high during reset. WDO swings between V CC and GND. Connect WDO to MR to generate resets during watchdog faults.                        |
-|    11 | CE OUT   | Chip-Enable Output. Output to the chip-enable gating circuit. CE OUT is pulled up to the higher of V CC or V BATT , when the chip-enable gate is disabled.                                                                                                                                                                                                             |
-|    12 | CE IN    | Chip-Enable Input                                                                                                                                                                                                                                                                                                                                                      |
-|    13 | BATT ON  | Battery-On Output. CMOS-logic output/external bypass switch driver. High when OUT is connected to BATT and low when OUT is connected to V CC . Connect the base of a PNP transistor or gate of a PMOS transistor to BATT ON for I OUT requirements exceeding 250mA. BATT ON swings between the higher of V CC and V BATT and GND.                                      |
-|    14 | BATT     | Backup-Battery Input. When V CC falls below the reset threshold and V BATT , OUT switches from V CC to BATT. V BATT may exceed V CC . The battery can be removed while the MAX807 is powered-up, provided BATT is bypassed with a 0.1µF capacitor to GND. If no battery is used, connect BATT to ground, and connect V CC and OUT together.                            |
-|    15 | BATT OK  | Battery-OK Signal Output. High in normal operating mode when V BATT exceeds V BOK (2.265V). Valid for V CC ≥ 4V.                                                                                                                                                                                                                                                       |
-|    16 | OUT      | Output Supply Voltage to CMOS RAM. When V CC exceeds the reset threshold or V CC > V BATT , OUT is connected to V CC . When V CC falls below the reset threshold and V BATT , OUT connects to BATT. Bypass OUT with a 0.1µF capacitor to GND.                                                                                                                          |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | PFI | Power-Fail Input. When PFI is less than V PFT (2.265V), PFO goes low. Connect to ground when unused. |
+| 2 | PFO | Power-Fail Output. This CMOS-logic output goes low when PFI is less than V PFT (2.265V). Valid for V CC ≥ 4V. PFO swings between V CC and GND. |
+| 3 | V CC | Input Supply Voltage, nominally +5V. Bypass with a 0.1µF capacitor to GND. |
+| 4 | WDI | Watchdog Input. If WDI remains high or low longer than the watchdog-timeout period (1.6s, typ), WDO goes low. Leave unconnected to disable the watchdog function. |
+| 5 | GND | Ground |
+| 6 | MR | Manual-Reset Input. A logic low on MR asserts reset. Reset remains asserted as long as MR remains low and for 200ms after MR returns high. MR is an active-low input with an internal pullup to V CC . It can be driven using TTL or CMOS logic, or shorted to ground with a switch. Connect to V CC , or leave uncon- nected if not used. |
+| 7 | LOW LINE | Low-Line Comparator Output. This CMOS-logic output goes low when V CC falls to 52mV above the reset threshold. Use this output to generate an NMI to initiate an orderly shutdown routine when V CC is falling. LOW LINE swings between V CC and GND. |
+| 8 | RESET | Active-High Reset Output. RESET is the inverse of RESET. It is a CMOS output that sources and sinks current. RESET swings between V CC and GND. |
+| 9 | RESET | Active-Low Reset Output. RESET is triggered and stays low when V CC is below the reset threshold or when MR is low. It remains low 200ms after V CC rises above the reset threshold or MR returns high. RESET has a strong pulldown but a relatively weak pullup, and can be wire-OR connected to logic gates. Valid for V CC ≥ 1V. RESET swings between V CC and GND. |
+| 10 | WDO | Watchdog Output. This CMOS-logic output goes low if WDI remains high or low longer than the watch- dog-timeout period (t WD), and remains low until the next transition of WDI. WDO remains high if WDI is unconnected. WDO is high during reset. WDO swings between V CC and GND. Connect WDO to MR to generate resets during watchdog faults. |
+| 11 | CE OUT | Chip-Enable Output. Output to the chip-enable gating circuit. CE OUT is pulled up to the higher of V CC or V BATT , when the chip-enable gate is disabled. |
+| 12 | CE IN | Chip-Enable Input |
+| 13 | BATT ON | Battery-On Output. CMOS-logic output/external bypass switch driver. High when OUT is connected to BATT and low when OUT is connected to V CC . Connect the base of a PNP transistor or gate of a PMOS transistor to BATT ON for I OUT requirements exceeding 250mA. BATT ON swings between the higher of V CC and V BATT and GND. |
+| 14 | BATT | Backup-Battery Input. When V CC falls below the reset threshold and V BATT , OUT switches from V CC to BATT. V BATT may exceed V CC . The battery can be removed while the MAX807 is powered-up, provided BATT is bypassed with a 0.1µF capacitor to GND. If no battery is used, connect BATT to ground, and connect V CC and OUT together. |
+| 15 | BATT OK | Battery-OK Signal Output. High in normal operating mode when V BATT exceeds V BOK (2.265V). Valid for V CC ≥ 4V. |
+| 16 | OUT | Output Supply Voltage to CMOS RAM. When V CC exceeds the reset threshold or V CC > V BATT , OUT is connected to V CC . When V CC falls below the reset threshold and V BATT , OUT connects to BATT. Bypass OUT with a 0.1µF capacitor to GND. |
 
 <!-- image -->
 
@@ -454,24 +454,24 @@ The Power-Fail Output (PFO) goes low when PFI goes below VPFT. It typically sink
 
 ## Table 1. Input and Output Status in Battery-Backup Mode
 
-|   PIN | NAME     | FUNCTION                                                                                                    |
-|-------|----------|-------------------------------------------------------------------------------------------------------------|
-|     1 | PFI      | The power-fail comparator remains active in battery-backup mode for V CC ≥ 4V.                              |
-|     2 | PFO      | The power-fail comparator remains active in battery-backup mode for V CC ≥ 4V. Below 4V, PFO is forced low. |
-|     3 | V CC     | Battery switchover comparator monitors V CC for active switchover.                                          |
-|     4 | WDI      | WDI is ignored and goes high impedance                                                                      |
-|     5 | GND      | Ground-0V reference for all signals                                                                         |
-|     6 | MR       | MR is ignored                                                                                               |
-|     7 | LOW LINE | Logic low                                                                                                   |
-|     8 | RESET    | Logic high; the open-circuit output voltage is equal to V CC .                                              |
-|     9 | RESET    | Logic low                                                                                                   |
-|    10 | WDO      | Logic high. The open-circuit output voltage is equal to V CC .                                              |
-|    11 | CE OUT   | Logic high. The open-circuit output voltage is equal to V BATT .                                            |
-|    12 | CE IN    | High impedance                                                                                              |
-|    13 | BATT ON  | Logic high. The open-circuit output voltage is equal to V BATT .                                            |
-|    14 | BATT     | Supply current is 1µA maximum for V BATT ≤ 2.8V.                                                            |
-|    15 | BATT OK  | Logic high when V BATT exceeds 2.285V. Valid for V CC ≥ 4V. Below 4V, BATT OK is forced low.                |
-|    16 | OUT      | OUT is connected to BATT through two internal PMOS switches in series.                                      |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | PFI | The power-fail comparator remains active in battery-backup mode for V CC ≥ 4V. |
+| 2 | PFO | The power-fail comparator remains active in battery-backup mode for V CC ≥ 4V. Below 4V, PFO is forced low. |
+| 3 | V CC | Battery switchover comparator monitors V CC for active switchover. |
+| 4 | WDI | WDI is ignored and goes high impedance |
+| 5 | GND | Ground-0V reference for all signals |
+| 6 | MR | MR is ignored |
+| 7 | LOW LINE | Logic low |
+| 8 | RESET | Logic high; the open-circuit output voltage is equal to V CC . |
+| 9 | RESET | Logic low |
+| 10 | WDO | Logic high. The open-circuit output voltage is equal to V CC . |
+| 11 | CE OUT | Logic high. The open-circuit output voltage is equal to V BATT . |
+| 12 | CE IN | High impedance |
+| 13 | BATT ON | Logic high. The open-circuit output voltage is equal to V BATT . |
+| 14 | BATT | Supply current is 1µA maximum for V BATT ≤ 2.8V. |
+| 15 | BATT OK | Logic high when V BATT exceeds 2.285V. Valid for V CC ≥ 4V. Below 4V, BATT OK is forced low. |
+| 16 | OUT | OUT is connected to BATT through two internal PMOS switches in series. |
 
 Figure 12. VCC and BATT-to-OUT Switch
 
@@ -594,23 +594,23 @@ Maxim cannot assume responsibility for use of any circuitry other than circuitry
 
 ## Ordering Information
 
-| PART †     | TEMP RANGE      | PIN-PACKAGE    |
-|------------|-----------------|----------------|
-| MAX807_CPE | 0°C to +70°C    | 16 Plastic DIP |
-| MAX807_CUE | 0°C to +70°C    | 16 TSSOP       |
-| MAX807_CWE | 0°C to +70°C    | 16 Wide SO     |
-| MAX807_EPE | -40°C to +85°C  | 16 Plastic DIP |
-| MAX807_EUE | -40°C to +85°C  | 16 TSSOP       |
-| MAX807_EWE | -40°C to +85°C  | 16 Wide SO     |
-| MAX807_MJE | -55°C to +125°C | 16 CERDIP      |
+| PART † | TEMP RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX807_CPE | 0°C to +70°C | 16 Plastic DIP |
+| MAX807_CUE | 0°C to +70°C | 16 TSSOP |
+| MAX807_CWE | 0°C to +70°C | 16 Wide SO |
+| MAX807_EPE | -40°C to +85°C | 16 Plastic DIP |
+| MAX807_EUE | -40°C to +85°C | 16 TSSOP |
+| MAX807_EWE | -40°C to +85°C | 16 Wide SO |
+| MAX807_MJE | -55°C to +125°C | 16 CERDIP |
 
 † This part offers a choice of reset threshold voltage. From the table below, select the suffix corresponding to the desired threshold and insert it into the blank to complete the part number.
 
 Devices in PDIP, SO and TSSOP packages are available in both leaded and lead-free packaging. Specify lead free by adding the + symbol at the end of the part number when ordering. Lead free not available for CERDIP package.
 
-| SUFFIX   | RESET THRESHOLD (V)   | RESET THRESHOLD (V)   | RESET THRESHOLD (V)   |
-|----------|-----------------------|-----------------------|-----------------------|
-| SUFFIX   | MIN                   | TYP                   | MAX                   |
-| L        | 4.60                  | 4.675                 | 4.75                  |
-| N        | 4.50                  | 4.575                 | 4.65                  |
-| M        | 4.35                  | 4.425                 | 4.50                  |
+| SUFFIX | RESET THRESHOLD (V) | RESET THRESHOLD (V) | RESET THRESHOLD (V) |
+| - | - | - | - |
+| SUFFIX | MIN | TYP | MAX |
+| L | 4.60 | 4.675 | 4.75 |
+| N | 4.50 | 4.575 | 4.65 |
+| M | 4.35 | 4.425 | 4.50 |

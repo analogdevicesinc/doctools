@@ -19,33 +19,33 @@ Features
 
 ## Ordering Information
 
-| PART                                                  | TYPE   |
-|-------------------------------------------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX13171EEVKIT+ or MAX13173EEVKIT+ or MAX13175EEVKIT+ | EV Kit |
 
 Note: The MAX13171E/MAX13173E/MAX13175E EV kit can be ordered using any of the part numbers above.
 
 ## Component List
 
-| DESIGNATION                     |   QTY | DESCRIPTION                                                          |
-|---------------------------------|-------|----------------------------------------------------------------------|
-| C1, C2, C12, C13, C21, C22, C23 |     7 | 1µF Q 10%, 10V X5R ceramic capacitors (0805) Murata GRM219R61A105M   |
-| C3, C4                          |     2 | 4.7µF Q 10%, 10V X5R ceramic capacitors (1206) Murata GRM31CR61A475K |
-| C5, C9, C10, C11                |     4 | 4.7µF 10%, 10V X5R ceramic capacitor (0805) Murata GRM21BR71C475K    |
-| C6, C7, C8                      |     3 | 100pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GQM1885C1H101J  |
-| C14, C15, C18, C19, C20         |     5 | 0.1µF Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C104K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C12, C13, C21, C22, C23 | 7 | 1µF Q 10%, 10V X5R ceramic capacitors (0805) Murata GRM219R61A105M |
+| C3, C4 | 2 | 4.7µF Q 10%, 10V X5R ceramic capacitors (1206) Murata GRM31CR61A475K |
+| C5, C9, C10, C11 | 4 | 4.7µF 10%, 10V X5R ceramic capacitor (0805) Murata GRM21BR71C475K |
+| C6, C7, C8 | 3 | 100pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GQM1885C1H101J |
+| C14, C15, C18, C19, C20 | 5 | 0.1µF Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C104K |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| C16           |     1 | 0.1µF Q 10%, 16V X7R ceramic capacitor (0805) Murata GRM219R71C104K |
-| C17           |     1 | 47µF Q 10%, 16V tantalum capacitor (D case) AVX TPSD476M016R0150    |
-| D1-D6         |     6 | Red LEDs                                                            |
-| D7-D12        |     6 | Green LEDs                                                          |
-| D13-D16       |     4 | Yellow LEDs                                                         |
-| J1            |     1 | 40-pin (2 x 20) header                                              |
-| J2            |     1 | DB25 right-angle female connector                                   |
-| J3, J4, J5    |     3 | SMA connectors (PC edge mount)                                      |
-| JU1-JU8       |     8 | 3-pin headers                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C16 | 1 | 0.1µF Q 10%, 16V X7R ceramic capacitor (0805) Murata GRM219R71C104K |
+| C17 | 1 | 47µF Q 10%, 16V tantalum capacitor (D case) AVX TPSD476M016R0150 |
+| D1-D6 | 6 | Red LEDs |
+| D7-D12 | 6 | Green LEDs |
+| D13-D16 | 4 | Yellow LEDs |
+| J1 | 1 | 40-pin (2 x 20) header |
+| J2 | 1 | DB25 right-angle female connector |
+| J3, J4, J5 | 3 | SMA connectors (PC edge mount) |
+| JU1-JU8 | 8 | 3-pin headers |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -55,29 +55,29 @@ Note: The MAX13171E/MAX13173E/MAX13175E EV kit can be ordered using any of the p
 
 * EP = Exposed pad.
 
-| DESIGNATION                                                                                                                                                              |   QTY | DESCRIPTION                                               |
-|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-----------------------------------------------------------|
-| JU9-JU19                                                                                                                                                                 |    11 | 2-pin headers                                             |
-| N/A TXC, RXC SCTE, RXCA SCTEA, RXCB SCTEB, RXD TXD, RXDA TXDA, RXDB TXDB, SCTE RXC, SCTEA RXCA, SCTEB RXCB, TXC N/A, TXCA TXCA, TXCB TXCB, TXD RXD, TXDA RXDA, TXDB RXDB |    16 | Scope-probe connectors (top mount, 3.5mm ground cylinder) |
-| R1, R2, R3                                                                                                                                                               |     3 | 49.9 I Q 1% resistors (0805)                              |
-| R4-R19                                                                                                                                                                   |    16 | 1.5k I Q 5% resistors (0805)                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU9-JU19 | 11 | 2-pin headers |
+| N/A TXC, RXC SCTE, RXCA SCTEA, RXCB SCTEB, RXD TXD, RXDA TXDA, RXDB TXDB, SCTE RXC, SCTEA RXCA, SCTEB RXCB, TXC N/A, TXCA TXCA, TXCB TXCB, TXD RXD, TXDA RXDA, TXDB RXDB | 16 | Scope-probe connectors (top mount, 3.5mm ground cylinder) |
+| R1, R2, R3 | 3 | 49.9 I Q 1% resistors (0805) |
+| R4-R19 | 16 | 1.5k I Q 5% resistors (0805) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                              |
-|---------------|-------|----------------------------------------------------------|
-| R20           |     1 | 10k I Q 5% resistor (0603)                               |
-| TP1, TP2      |     2 | Red test points                                          |
-| U1            |     1 | Clock/data transceiver (38 TQFN-EP*) Maxim MAX13171EETU+ |
-| U2            |     1 | Control transceiver (38 TQFN-EP*) Maxim MAX13173EETU+    |
-| U3            |     1 | Cable terminator (38 TQFN-EP*) Maxim MAX13175EETU+       |
-| U4, U5        |     2 | Inverting LED drivers (20 Wide SO)                       |
-| -             |    19 | Shunts                                                   |
-| -             |     1 | PCB: MAX13171E/13173E/ 13175E EVALUATION KIT+            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R20 | 1 | 10k I Q 5% resistor (0603) |
+| TP1, TP2 | 2 | Red test points |
+| U1 | 1 | Clock/data transceiver (38 TQFN-EP*) Maxim MAX13171EETU+ |
+| U2 | 1 | Control transceiver (38 TQFN-EP*) Maxim MAX13173EETU+ |
+| U3 | 1 | Cable terminator (38 TQFN-EP*) Maxim MAX13175EETU+ |
+| U4, U5 | 2 | Inverting LED drivers (20 Wide SO) |
+| - | 19 | Shunts |
+| - | 1 | PCB: MAX13171E/13173E/ 13175E EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corporation                        | 843-946-0238 | www.avxcorp.com             |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX13171E, MAX13173E, or MAX13175E when contacting these component suppliers.
@@ -115,9 +115,9 @@ Various  connectors  have  been  added  to  the  EV  kit to  aid  in  taking  qu
 
 Table 1. MAX13171E Default Mode
 
-| MODE     |   M2 |   M1 |   M0 |   DCE/ DTE | T1   | T2   | T3   | R1   | R2   | R3   |
-|----------|------|------|------|------------|------|------|------|------|------|------|
-| No cable |    1 |    1 |    1 |          1 | Z    | Z    | Z    | Z    | Z    | Z    |
+| MODE | M2 | M1 | M0 | DCE/ DTE | T1 | T2 | T3 | R1 | R2 | R3 |
+| - | - | - | - | - | - | - | - | - | - | - |
+| No cable | 1 | 1 | 1 | 1 | Z | Z | Z | Z | Z | Z |
 
 Z = High impedance.
 
@@ -127,9 +127,9 @@ Shaded areas share a single IC pin.
 
 Table 2. MAX13173E Default Mode
 
-| MODE     |   M2 |   M1 |   M0 |   DCE/ DTE |   INVERT | T1   | T2   | T3   | R1   | R2   | R3   | T4   | R4   | T5   | R5   |
-|----------|------|------|------|------------|----------|------|------|------|------|------|------|------|------|------|------|
-| No cable |    1 |    1 |    1 |          1 |        0 | Z    | Z    | Z    | Z    | Z    | Z    | Z    | Z    | Z    | Z    |
+| MODE | M2 | M1 | M0 | DCE/ DTE | INVERT | T1 | T2 | T3 | R1 | R2 | R3 | T4 | R4 | T5 | R5 |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| No cable | 1 | 1 | 1 | 1 | 0 | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z |
 
 Z = High impedance.
 
@@ -139,23 +139,23 @@ Shaded areas share a single IC pin.
 
 Table 3. MAX13175E Default Mode
 
-| MODE     |   M2 |   M1 |   M0 |   DCE/ DTE | R1   | R2   | R3   | R4   | R5   | R6   |
-|----------|------|------|------|------------|------|------|------|------|------|------|
-| No cable |    1 |    1 |    1 |          1 | V.11 | V.11 | V.11 | V.11 | V.11 | V.11 |
+| MODE | M2 | M1 | M0 | DCE/ DTE | R1 | R2 | R3 | R4 | R5 | R6 |
+| - | - | - | - | - | - | - | - | - | - | - |
+| No cable | 1 | 1 | 1 | 1 | V.11 | V.11 | V.11 | V.11 | V.11 | V.11 |
 
 Table 4. MAX13171E Mode Selection
 
-| MODE        |   M2 |   M1 |   M0 |   DCE/ DTE | T1   | T2   | T3   | R1   | R2   | R3   |
-|-------------|------|------|------|------------|------|------|------|------|------|------|
-| V.11        |    0 |    0 |    0 |          0 | V.11 | V.11 | Z    | V.11 | V.11 | V.11 |
-| EIA-530A    |    0 |    0 |    1 |          0 | V.11 | V.11 | Z    | V.11 | V.11 | V.11 |
-| EIA-530     |    0 |    1 |    0 |          0 | V.11 | V.11 | Z    | V.11 | V.11 | V.11 |
-| X.21        |    0 |    1 |    1 |          0 | V.11 | V.11 | Z    | V.11 | V.11 | V.11 |
-| V.35        |    1 |    0 |    0 |          0 | V.35 | V.35 | Z    | V.35 | V.35 | V.35 |
-| RS-449/V.36 |    1 |    0 |    1 |          0 | V.11 | V.11 | Z    | V.11 | V.11 | V.11 |
-| V.28/RS-232 |    1 |    1 |    0 |          0 | V.28 | V.28 | Z    | V.28 | V.28 | V.28 |
-| No cable    |    1 |    1 |    1 |          0 | Z    | Z    | Z    | Z    | Z    | Z    |
-| V.11        |    0 |    0 |    0 |          1 | V.11 | V.11 | V.11 | Z    | V.11 | V.11 |
+| MODE | M2 | M1 | M0 | DCE/ DTE | T1 | T2 | T3 | R1 | R2 | R3 |
+| - | - | - | - | - | - | - | - | - | - | - |
+| V.11 | 0 | 0 | 0 | 0 | V.11 | V.11 | Z | V.11 | V.11 | V.11 |
+| EIA-530A | 0 | 0 | 1 | 0 | V.11 | V.11 | Z | V.11 | V.11 | V.11 |
+| EIA-530 | 0 | 1 | 0 | 0 | V.11 | V.11 | Z | V.11 | V.11 | V.11 |
+| X.21 | 0 | 1 | 1 | 0 | V.11 | V.11 | Z | V.11 | V.11 | V.11 |
+| V.35 | 1 | 0 | 0 | 0 | V.35 | V.35 | Z | V.35 | V.35 | V.35 |
+| RS-449/V.36 | 1 | 0 | 1 | 0 | V.11 | V.11 | Z | V.11 | V.11 | V.11 |
+| V.28/RS-232 | 1 | 1 | 0 | 0 | V.28 | V.28 | Z | V.28 | V.28 | V.28 |
+| No cable | 1 | 1 | 1 | 0 | Z | Z | Z | Z | Z | Z |
+| V.11 | 0 | 0 | 0 | 1 | V.11 | V.11 | V.11 | Z | V.11 | V.11 |
 
 <!-- image -->
 
@@ -169,15 +169,15 @@ The EV kit is extremely flexible and has several settings for both the ICs as we
 
 ## Table 4. MAX13171E Mode Selection (continued)
 
-| MODE        |   M2 |   M1 |   M0 |   DCE/ DTE | T1   | T2   | T3   | R1   | R2   | R3   |
-|-------------|------|------|------|------------|------|------|------|------|------|------|
-| EIA-530A    |    0 |    0 |    1 |          1 | V.11 | V.11 | V.11 | Z    | V.11 | V.11 |
-| EIA-530     |    0 |    1 |    0 |          1 | V.11 | V.11 | V.11 | Z    | V.11 | V.11 |
-| X.21        |    0 |    1 |    1 |          1 | V.11 | V.11 | V.11 | Z    | V.11 | V.11 |
-| V.35        |    1 |    0 |    0 |          1 | V.35 | V.35 | V.35 | Z    | V.35 | V.35 |
-| RS-449/V.36 |    1 |    0 |    1 |          1 | V.11 | V.11 | V.11 | Z    | V.11 | V.11 |
-| V.28/RS-232 |    1 |    1 |    0 |          1 | V.28 | V.28 | V.28 | Z    | V.28 | V.28 |
-| No cable    |    1 |    1 |    1 |          1 | Z    | Z    | Z    | Z    | Z    | Z    |
+| MODE | M2 | M1 | M0 | DCE/ DTE | T1 | T2 | T3 | R1 | R2 | R3 |
+| - | - | - | - | - | - | - | - | - | - | - |
+| EIA-530A | 0 | 0 | 1 | 1 | V.11 | V.11 | V.11 | Z | V.11 | V.11 |
+| EIA-530 | 0 | 1 | 0 | 1 | V.11 | V.11 | V.11 | Z | V.11 | V.11 |
+| X.21 | 0 | 1 | 1 | 1 | V.11 | V.11 | V.11 | Z | V.11 | V.11 |
+| V.35 | 1 | 0 | 0 | 1 | V.35 | V.35 | V.35 | Z | V.35 | V.35 |
+| RS-449/V.36 | 1 | 0 | 1 | 1 | V.11 | V.11 | V.11 | Z | V.11 | V.11 |
+| V.28/RS-232 | 1 | 1 | 0 | 1 | V.28 | V.28 | V.28 | Z | V.28 | V.28 |
+| No cable | 1 | 1 | 1 | 1 | Z | Z | Z | Z | Z | Z |
 
 Z = High impedance.
 
@@ -187,40 +187,40 @@ Shaded areas share a single IC pin.
 
 ## Table 5. MAX13173E Mode Selection
 
-| MODE        |   M2 |   M1 |   M0 |   DCE/ DTE |   INVERT | T1   | T2   | T3   | R1   | R2   | R3   | T4   | R4   | T5   | R5   |
-|-------------|------|------|------|------------|----------|------|------|------|------|------|------|------|------|------|------|
-| V.11        |    0 |    0 |    0 |          0 |        0 | V.11 | V.11 | Z    | V.11 | V.11 | V.11 | Z    | V.10 | Z    | V.10 |
-| EIA-530A    |    0 |    0 |    1 |          0 |        0 | V.11 | V.10 | Z    | V.11 | V.10 | V.11 | Z    | V.10 | Z    | V.10 |
-| EIA-530     |    0 |    1 |    0 |          0 |        0 | V.11 | V.11 | Z    | V.11 | V.11 | V.11 | Z    | V.10 | Z    | V.10 |
-| X.21        |    0 |    1 |    1 |          0 |        0 | V.11 | V.11 | Z    | V.11 | V.11 | V.11 | Z    | V.10 | Z    | V.10 |
-| V.35        |    1 |    0 |    0 |          0 |        0 | V.28 | V.28 | Z    | V.28 | V.28 | V.28 | Z    | V.28 | Z    | V.28 |
-| RS-449/V.36 |    1 |    0 |    1 |          0 |        0 | V.11 | V.11 | Z    | V.11 | V.11 | V.11 | Z    | V.10 | Z    | V.10 |
-| V.28/RS-232 |    1 |    1 |    0 |          0 |        0 | V.28 | V.28 | Z    | V.28 | V.28 | V.28 | Z    | V.28 | Z    | V.28 |
-| No cable    |    1 |    1 |    1 |          0 |        0 | Z    | Z    | Z    | Z    | Z    | Z    | Z    | Z    | Z    | Z    |
-| V.11        |    0 |    0 |    0 |          1 |        0 | V.11 | V.11 | Z    | V.11 | V.11 | V.11 | V.10 | Z    | V.10 | Z    |
-| EIA-530A    |    0 |    0 |    1 |          1 |        0 | V.11 | V.10 | Z    | V.11 | V.10 | V.11 | V.10 | Z    | V.10 | Z    |
-| EIA-530     |    0 |    1 |    0 |          0 |        1 | V.11 | V.11 | Z    | V.11 | V.11 | V.11 | V.10 | Z    | V.10 | Z    |
-| X.21        |    0 |    1 |    1 |          0 |        1 | V.11 | V.11 | Z    | V.11 | V.11 | V.11 | V.10 | Z    | V.10 | Z    |
-| V.35        |    1 |    0 |    0 |          0 |        1 | V.28 | V.28 | Z    | V.28 | V.28 | V.28 | V.28 | Z    | V.28 | Z    |
-| RS-449/V.36 |    1 |    0 |    1 |          0 |        1 | V.11 | V.11 | Z    | V.11 | V.11 | V.11 | V.10 | Z    | V.10 | Z    |
-| V.28/RS-232 |    1 |    1 |    0 |          0 |        1 | V.28 | V.28 | Z    | V.28 | V.28 | V.28 | V.28 | Z    | V.28 | Z    |
-| No cable    |    1 |    1 |    1 |          0 |        1 | Z    | Z    | Z    | Z    | Z    | Z    | Z    | Z    | Z    | Z    |
-| V.11        |    0 |    0 |    0 |          1 |        0 | V.11 | V.11 | V.11 | Z    | V.11 | V.11 | V.10 | Z    | V.10 | Z    |
-| EIA-530A    |    0 |    0 |    1 |          1 |        0 | V.11 | V.10 | V.11 | Z    | V.10 | V.11 | V.10 | Z    | V.10 | Z    |
-| EIA-530     |    0 |    1 |    0 |          1 |        0 | V.11 | V.11 | V.11 | Z    | V.11 | V.11 | V.10 | Z    | V.10 | Z    |
-| X.21        |    0 |    1 |    1 |          1 |        0 | V.11 | V.11 | V.11 | Z    | V.11 | V.11 | V.10 | Z    | V.10 | Z    |
-| V.35        |    1 |    0 |    0 |          1 |        0 | V.28 | V.28 | V.28 | Z    | V.28 | V.28 | V.28 | Z    | V.28 | Z    |
-| RS-449/V.36 |    1 |    0 |    1 |          1 |        0 | V.11 | V.11 | V.11 | Z    | V.11 | V.11 | V.10 | Z    | V.10 | Z    |
-| V.28/RS-232 |    1 |    1 |    0 |          1 |        0 | V.28 | V.28 | V.28 | Z    | V.28 | V.28 | V.28 | Z    | V.28 | Z    |
-| No cable    |    1 |    1 |    1 |          1 |        0 | Z    | Z    | Z    | Z    | Z    | Z    | Z    | Z    | Z    | V.10 |
-| V.11        |    0 |    0 |    0 |          1 |        1 | V.11 | V.11 | V.11 | Z    | V.11 | V.11 | Z    | V.10 | Z    | V.10 |
-| EIA-530A    |    0 |    0 |    1 |          1 |        1 | V.11 | V.10 | V.11 | Z    | V.10 | V.11 | Z    | V.10 | Z    | V.10 |
-| EIA-530     |    0 |    1 |    0 |          1 |        1 | V.11 | V.11 | V.11 | Z    | V.11 | V.11 | Z    | V.10 | Z    | V.10 |
-| X.21        |    0 |    1 |    1 |          1 |        1 | V.11 | V.11 | V.11 | Z    | V.11 | V.11 | Z    | V.10 | Z    | V.10 |
-| V.35        |    1 |    0 |    0 |          1 |        1 | V.28 | V.28 | V.28 | Z    | V.28 | V.28 | Z    | V.28 | Z    | V.28 |
-| RS-449/V.36 |    1 |    0 |    1 |          1 |        1 | V.11 | V.11 | V.11 | Z    | V.11 | V.11 | Z    | V.10 | Z    | V.10 |
-| V.28/RS-232 |    1 |    1 |    0 |          1 |        1 | V.28 | V.28 | V.28 | Z    | V.28 | V.28 | Z    | V.28 | Z    | V.28 |
-| No cable    |    1 |    1 |    1 |          1 |        1 | Z    | Z    | Z    | Z    | Z    | Z    | Z    | Z    | Z    | Z    |
+| MODE | M2 | M1 | M0 | DCE/ DTE | INVERT | T1 | T2 | T3 | R1 | R2 | R3 | T4 | R4 | T5 | R5 |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| V.11 | 0 | 0 | 0 | 0 | 0 | V.11 | V.11 | Z | V.11 | V.11 | V.11 | Z | V.10 | Z | V.10 |
+| EIA-530A | 0 | 0 | 1 | 0 | 0 | V.11 | V.10 | Z | V.11 | V.10 | V.11 | Z | V.10 | Z | V.10 |
+| EIA-530 | 0 | 1 | 0 | 0 | 0 | V.11 | V.11 | Z | V.11 | V.11 | V.11 | Z | V.10 | Z | V.10 |
+| X.21 | 0 | 1 | 1 | 0 | 0 | V.11 | V.11 | Z | V.11 | V.11 | V.11 | Z | V.10 | Z | V.10 |
+| V.35 | 1 | 0 | 0 | 0 | 0 | V.28 | V.28 | Z | V.28 | V.28 | V.28 | Z | V.28 | Z | V.28 |
+| RS-449/V.36 | 1 | 0 | 1 | 0 | 0 | V.11 | V.11 | Z | V.11 | V.11 | V.11 | Z | V.10 | Z | V.10 |
+| V.28/RS-232 | 1 | 1 | 0 | 0 | 0 | V.28 | V.28 | Z | V.28 | V.28 | V.28 | Z | V.28 | Z | V.28 |
+| No cable | 1 | 1 | 1 | 0 | 0 | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z |
+| V.11 | 0 | 0 | 0 | 1 | 0 | V.11 | V.11 | Z | V.11 | V.11 | V.11 | V.10 | Z | V.10 | Z |
+| EIA-530A | 0 | 0 | 1 | 1 | 0 | V.11 | V.10 | Z | V.11 | V.10 | V.11 | V.10 | Z | V.10 | Z |
+| EIA-530 | 0 | 1 | 0 | 0 | 1 | V.11 | V.11 | Z | V.11 | V.11 | V.11 | V.10 | Z | V.10 | Z |
+| X.21 | 0 | 1 | 1 | 0 | 1 | V.11 | V.11 | Z | V.11 | V.11 | V.11 | V.10 | Z | V.10 | Z |
+| V.35 | 1 | 0 | 0 | 0 | 1 | V.28 | V.28 | Z | V.28 | V.28 | V.28 | V.28 | Z | V.28 | Z |
+| RS-449/V.36 | 1 | 0 | 1 | 0 | 1 | V.11 | V.11 | Z | V.11 | V.11 | V.11 | V.10 | Z | V.10 | Z |
+| V.28/RS-232 | 1 | 1 | 0 | 0 | 1 | V.28 | V.28 | Z | V.28 | V.28 | V.28 | V.28 | Z | V.28 | Z |
+| No cable | 1 | 1 | 1 | 0 | 1 | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z |
+| V.11 | 0 | 0 | 0 | 1 | 0 | V.11 | V.11 | V.11 | Z | V.11 | V.11 | V.10 | Z | V.10 | Z |
+| EIA-530A | 0 | 0 | 1 | 1 | 0 | V.11 | V.10 | V.11 | Z | V.10 | V.11 | V.10 | Z | V.10 | Z |
+| EIA-530 | 0 | 1 | 0 | 1 | 0 | V.11 | V.11 | V.11 | Z | V.11 | V.11 | V.10 | Z | V.10 | Z |
+| X.21 | 0 | 1 | 1 | 1 | 0 | V.11 | V.11 | V.11 | Z | V.11 | V.11 | V.10 | Z | V.10 | Z |
+| V.35 | 1 | 0 | 0 | 1 | 0 | V.28 | V.28 | V.28 | Z | V.28 | V.28 | V.28 | Z | V.28 | Z |
+| RS-449/V.36 | 1 | 0 | 1 | 1 | 0 | V.11 | V.11 | V.11 | Z | V.11 | V.11 | V.10 | Z | V.10 | Z |
+| V.28/RS-232 | 1 | 1 | 0 | 1 | 0 | V.28 | V.28 | V.28 | Z | V.28 | V.28 | V.28 | Z | V.28 | Z |
+| No cable | 1 | 1 | 1 | 1 | 0 | Z | Z | Z | Z | Z | Z | Z | Z | Z | V.10 |
+| V.11 | 0 | 0 | 0 | 1 | 1 | V.11 | V.11 | V.11 | Z | V.11 | V.11 | Z | V.10 | Z | V.10 |
+| EIA-530A | 0 | 0 | 1 | 1 | 1 | V.11 | V.10 | V.11 | Z | V.10 | V.11 | Z | V.10 | Z | V.10 |
+| EIA-530 | 0 | 1 | 0 | 1 | 1 | V.11 | V.11 | V.11 | Z | V.11 | V.11 | Z | V.10 | Z | V.10 |
+| X.21 | 0 | 1 | 1 | 1 | 1 | V.11 | V.11 | V.11 | Z | V.11 | V.11 | Z | V.10 | Z | V.10 |
+| V.35 | 1 | 0 | 0 | 1 | 1 | V.28 | V.28 | V.28 | Z | V.28 | V.28 | Z | V.28 | Z | V.28 |
+| RS-449/V.36 | 1 | 0 | 1 | 1 | 1 | V.11 | V.11 | V.11 | Z | V.11 | V.11 | Z | V.10 | Z | V.10 |
+| V.28/RS-232 | 1 | 1 | 0 | 1 | 1 | V.28 | V.28 | V.28 | Z | V.28 | V.28 | Z | V.28 | Z | V.28 |
+| No cable | 1 | 1 | 1 | 1 | 1 | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z |
 
 4      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -234,24 +234,24 @@ Shaded areas share a single IC pin.
 
 Table 6. MAX13175E Termination-Mode Selection
 
-| MODE        |   DCE/ DTE |   M2 |   M1 |   M0 | R1   | R2   | R3   | R4   | R5   | R6   |
-|-------------|------------|------|------|------|------|------|------|------|------|------|
-| V.10/RS-423 |          0 |    0 |    0 |    0 | Z    | Z    | Z    | Z    | Z    | Z    |
-| EIA-530A    |          0 |    0 |    0 |    1 | Z    | Z    | Z    | V.11 | V.11 | V.11 |
-| EIA-530     |          0 |    0 |    1 |    0 | Z    | Z    | Z    | V.11 | V.11 | V.11 |
-| X.21        |          0 |    0 |    1 |    1 | Z    | Z    | Z    | V.11 | V.11 | V.11 |
-| V.35        |          0 |    1 |    0 |    0 | V.35 | V.35 | Z    | V.35 | V.35 | V.35 |
-| RS-449/V.36 |          0 |    1 |    0 |    1 | Z    | Z    | Z    | V.11 | V.11 | V.11 |
-| V.28/RS-232 |          0 |    1 |    1 |    0 | Z    | Z    | Z    | Z    | Z    | Z    |
-| No cable    |          0 |    1 |    1 |    1 | V.11 | V.11 | V.11 | V.11 | V.11 | V.11 |
-| V.10/RS-423 |          1 |    0 |    0 |    0 | Z    | Z    | Z    | Z    | Z    | Z    |
-| EIA-530A    |          1 |    0 |    0 |    1 | Z    | Z    | Z    | Z    | V.11 | V.11 |
-| EIA-530     |          1 |    0 |    1 |    0 | Z    | Z    | Z    | Z    | V.11 | V.11 |
-| X.21        |          1 |    0 |    1 |    1 | Z    | Z    | Z    | Z    | V.11 | V.11 |
-| V.35        |          1 |    1 |    0 |    0 | V.35 | V.35 | V.35 | Z    | V.35 | V.35 |
-| RS-449/V.36 |          1 |    1 |    0 |    1 | Z    | Z    | Z    | Z    | V.11 | V.11 |
-| V.28/RS-232 |          1 |    1 |    1 |    0 | Z    | Z    | Z    | Z    | Z    | Z    |
-| No cable    |          1 |    1 |    1 |    1 | V.11 | V.11 | V.11 | V.11 | V.11 | V.11 |
+| MODE | DCE/ DTE | M2 | M1 | M0 | R1 | R2 | R3 | R4 | R5 | R6 |
+| - | - | - | - | - | - | - | - | - | - | - |
+| V.10/RS-423 | 0 | 0 | 0 | 0 | Z | Z | Z | Z | Z | Z |
+| EIA-530A | 0 | 0 | 0 | 1 | Z | Z | Z | V.11 | V.11 | V.11 |
+| EIA-530 | 0 | 0 | 1 | 0 | Z | Z | Z | V.11 | V.11 | V.11 |
+| X.21 | 0 | 0 | 1 | 1 | Z | Z | Z | V.11 | V.11 | V.11 |
+| V.35 | 0 | 1 | 0 | 0 | V.35 | V.35 | Z | V.35 | V.35 | V.35 |
+| RS-449/V.36 | 0 | 1 | 0 | 1 | Z | Z | Z | V.11 | V.11 | V.11 |
+| V.28/RS-232 | 0 | 1 | 1 | 0 | Z | Z | Z | Z | Z | Z |
+| No cable | 0 | 1 | 1 | 1 | V.11 | V.11 | V.11 | V.11 | V.11 | V.11 |
+| V.10/RS-423 | 1 | 0 | 0 | 0 | Z | Z | Z | Z | Z | Z |
+| EIA-530A | 1 | 0 | 0 | 1 | Z | Z | Z | Z | V.11 | V.11 |
+| EIA-530 | 1 | 0 | 1 | 0 | Z | Z | Z | Z | V.11 | V.11 |
+| X.21 | 1 | 0 | 1 | 1 | Z | Z | Z | Z | V.11 | V.11 |
+| V.35 | 1 | 1 | 0 | 0 | V.35 | V.35 | V.35 | Z | V.35 | V.35 |
+| RS-449/V.36 | 1 | 1 | 0 | 1 | Z | Z | Z | Z | V.11 | V.11 |
+| V.28/RS-232 | 1 | 1 | 1 | 0 | Z | Z | Z | Z | Z | Z |
+| No cable | 1 | 1 | 1 | 1 | V.11 | V.11 | V.11 | V.11 | V.11 | V.11 |
 
 Z = High impedance.
 
@@ -289,61 +289,61 @@ Connect the power and ground jumpers according to the desired operation using Ta
 
 ## Table 7. Chipset Protocol Mode Jumper Settings (JU13-JU16)
 
-| JUMPER   | SIGNAL (BUS)   | STATE   | FUNCTION                                                                                                              |
-|----------|----------------|---------|-----------------------------------------------------------------------------------------------------------------------|
-| JU13     | DCE/ DTE       | Open*   | Logic-high (internal pullup in the IC). The DCE/ DTE line can be driven by a signal applied to J1-30 (40-pin header). |
-| JU13     | DCE/ DTE       | Closed  | Logic-low.                                                                                                            |
-| JU14     | M2             | Open*   | Logic-high (internal pullup in the IC). The M2 line can be driven by a signal applied to J1-32 (40-pin header).       |
-| JU14     | M2             | Closed  | Logic-low.                                                                                                            |
-| JU15     | M1             | Open*   | Logic-high (internal pullup in the IC). The M1 line can be driven by a signal applied to J1-34 (40-pin header).       |
-| JU15     | M1             | Closed  | Logic low.                                                                                                            |
-| JU16     | M0             | Open*   | Logic-high (internal pullup in the IC). The M0 line can be driven by a signal applied to J1-36 (40-pin header).       |
-| JU16     | M0             | Closed  | Logic-low.                                                                                                            |
+| JUMPER | SIGNAL (BUS) | STATE | FUNCTION |
+| - | - | - | - |
+| JU13 | DCE/ DTE | Open* | Logic-high (internal pullup in the IC). The DCE/ DTE line can be driven by a signal applied to J1-30 (40-pin header). |
+| JU13 | DCE/ DTE | Closed | Logic-low. |
+| JU14 | M2 | Open* | Logic-high (internal pullup in the IC). The M2 line can be driven by a signal applied to J1-32 (40-pin header). |
+| JU14 | M2 | Closed | Logic-low. |
+| JU15 | M1 | Open* | Logic-high (internal pullup in the IC). The M1 line can be driven by a signal applied to J1-34 (40-pin header). |
+| JU15 | M1 | Closed | Logic low. |
+| JU16 | M0 | Open* | Logic-high (internal pullup in the IC). The M0 line can be driven by a signal applied to J1-36 (40-pin header). |
+| JU16 | M0 | Closed | Logic-low. |
 
 * Default position.
 
 ## Table 8. Invert Mode Jumper Settings (JU12)
 
-| JUMPER   | SIGNAL   | STATE   | FUNCTION                                                                                                            |
-|----------|----------|---------|---------------------------------------------------------------------------------------------------------------------|
-| JU12     | INVERT   | Open    | Logic-high (internal pullup in the IC). The INVERT line can be driven by a signal applied to J1-38 (40-pin header). |
-| JU12     | INVERT   | Closed* | Logic-low.                                                                                                          |
+| JUMPER | SIGNAL | STATE | FUNCTION |
+| - | - | - | - |
+| JU12 | INVERT | Open | Logic-high (internal pullup in the IC). The INVERT line can be driven by a signal applied to J1-38 (40-pin header). |
+| JU12 | INVERT | Closed* | Logic-low. |
 
 6      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ## Table 9. Clock/Data Transmitter-Input Jumper Settings (JU1, JU2, JU3)
 
-| JUMPER   | DCE/ DTE   | STATE   | FUNCTION                              |
-|----------|------------|---------|---------------------------------------|
-| JU1      | RXD/TXD    | 1-2     | Logic-high.                           |
-| JU1      | RXD/TXD    | 2-3     | Logic-low.                            |
-| JU1      | RXD/TXD    | Open*   | Apply signal to the J5 SMA connector. |
-| JU2      | RXC/SCTE   | 1-2     | Logic-high.                           |
-| JU2      | RXC/SCTE   | 2-3     | Logic-low.                            |
-| JU2      | RXC/SCTE   | Open*   | Apply signal to the J4 SMA connector. |
-| JU3      | TXC/N/A    | 1-2     | Logic-high.                           |
-| JU3      | TXC/N/A    | 2-3     | Logic-low.                            |
-| JU3      | TXC/N/A    | Open*   | Apply signal to the J3 SMA connector. |
+| JUMPER | DCE/ DTE | STATE | FUNCTION |
+| - | - | - | - |
+| JU1 | RXD/TXD | 1-2 | Logic-high. |
+| JU1 | RXD/TXD | 2-3 | Logic-low. |
+| JU1 | RXD/TXD | Open* | Apply signal to the J5 SMA connector. |
+| JU2 | RXC/SCTE | 1-2 | Logic-high. |
+| JU2 | RXC/SCTE | 2-3 | Logic-low. |
+| JU2 | RXC/SCTE | Open* | Apply signal to the J4 SMA connector. |
+| JU3 | TXC/N/A | 1-2 | Logic-high. |
+| JU3 | TXC/N/A | 2-3 | Logic-low. |
+| JU3 | TXC/N/A | Open* | Apply signal to the J3 SMA connector. |
 
 ## Table 10. Control Transmitter-Input Jumper Settings (JU4-JU8)
 
-| JUMPER   | DCE/ DTE   | STATE   | FUNCTION                               |
-|----------|------------|---------|----------------------------------------|
-| JU4      | CTS/RTS    | 1-2     | Logic-high.                            |
-| JU4      | CTS/RTS    | 2-3*    | Logic-low.                             |
-| JU4      | CTS/RTS    | Open    | Apply signal to J1-14 (40-pin header). |
-| JU5      | DSR/DTR    | 1-2     | Logic-high.                            |
-| JU5      | DSR/DTR    | 2-3*    | Logic-low.                             |
-| JU5      | DSR/DTR    | Open    | Apply signal to J1-16 (40-pin header). |
-| JU6      | DCD/N/A    | 1-2     | Logic-high.                            |
-| JU6      | DCD/N/A    | 2-3*    | Logic-low.                             |
-| JU6      | DCD/N/A    | Open    | Apply signal to J1-18 (40-pin header). |
-| JU7      | LL/N/A     | 1-2     | Logic-high.                            |
-| JU7      | LL/N/A     | 2-3*    | Logic-low.                             |
-| JU7      | LL/N/A     | Open    | Apply signal to J1-26 (40-pin header). |
-| JU8      | R5OUT/T5IN | 1-2     | Logic-high.                            |
-| JU8      | R5OUT/T5IN | 2-3*    | Logic-low.                             |
-| JU8      | R5OUT/T5IN | Open    | Apply signal to J1-40 (40-pin header). |
+| JUMPER | DCE/ DTE | STATE | FUNCTION |
+| - | - | - | - |
+| JU4 | CTS/RTS | 1-2 | Logic-high. |
+| JU4 | CTS/RTS | 2-3* | Logic-low. |
+| JU4 | CTS/RTS | Open | Apply signal to J1-14 (40-pin header). |
+| JU5 | DSR/DTR | 1-2 | Logic-high. |
+| JU5 | DSR/DTR | 2-3* | Logic-low. |
+| JU5 | DSR/DTR | Open | Apply signal to J1-16 (40-pin header). |
+| JU6 | DCD/N/A | 1-2 | Logic-high. |
+| JU6 | DCD/N/A | 2-3* | Logic-low. |
+| JU6 | DCD/N/A | Open | Apply signal to J1-18 (40-pin header). |
+| JU7 | LL/N/A | 1-2 | Logic-high. |
+| JU7 | LL/N/A | 2-3* | Logic-low. |
+| JU7 | LL/N/A | Open | Apply signal to J1-26 (40-pin header). |
+| JU8 | R5OUT/T5IN | 1-2 | Logic-high. |
+| JU8 | R5OUT/T5IN | 2-3* | Logic-low. |
+| JU8 | R5OUT/T5IN | Open | Apply signal to J1-40 (40-pin header). |
 
 * Default position.
 
@@ -353,25 +353,25 @@ Connect the power and ground jumpers according to the desired operation using Ta
 
 Table 11. Termination Jumper Settings (JU9, JU10, JU18)
 
-| JUMPER   | DCE/ DTE   | STATE   | FUNCTION               |
-|----------|------------|---------|------------------------|
-| JU9      | RXC/SCTE   | Open    | Unterminated.          |
-| JU9      | RXC/SCTE   | Closed* | Terminated with 50 I . |
-| JU10     | TXC/N/A    | Open    | Unterminated.          |
-| JU10     | TXC/N/A    | Closed* | Terminated with 50 I . |
-| JU18     | RXD/TXD    | Open    | Unterminated.          |
-| JU18     | RXD/TXD    | Closed* | Terminated with 50 I . |
+| JUMPER | DCE/ DTE | STATE | FUNCTION |
+| - | - | - | - |
+| JU9 | RXC/SCTE | Open | Unterminated. |
+| JU9 | RXC/SCTE | Closed* | Terminated with 50 I . |
+| JU10 | TXC/N/A | Open | Unterminated. |
+| JU10 | TXC/N/A | Closed* | Terminated with 50 I . |
+| JU18 | RXD/TXD | Open | Unterminated. |
+| JU18 | RXD/TXD | Closed* | Terminated with 50 I . |
 
 Table 12. Power/Ground Jumper Settings (JU11, JU17, JU19)
 
-| JUMPER   | NAME      | STATE   | FUNCTION                                                                     |
-|----------|-----------|---------|------------------------------------------------------------------------------|
-| JU11     | SHIELD    | Open    | DB25 cable shield disconnected from signal ground.                           |
-| JU11     | SHIELD    | Closed* | DB25 cable shield shorted to signal ground.                                  |
-| JU17     | LED ANODE | Open    | LED anode is unconnected.                                                    |
-| JU17     | LED ANODE | Closed* | LED anode is connected to VCC.                                               |
-| JU19     | VL        | Open    | VL is set by the voltage applied at the JU19 pin connected to U1, U2 and U3. |
-| JU19     | VL        | Closed* | VL is set by the voltage applied to VCC                                      |
+| JUMPER | NAME | STATE | FUNCTION |
+| - | - | - | - |
+| JU11 | SHIELD | Open | DB25 cable shield disconnected from signal ground. |
+| JU11 | SHIELD | Closed* | DB25 cable shield shorted to signal ground. |
+| JU17 | LED ANODE | Open | LED anode is unconnected. |
+| JU17 | LED ANODE | Closed* | LED anode is connected to VCC. |
+| JU19 | VL | Open | VL is set by the voltage applied at the JU19 pin connected to U1, U2 and U3. |
+| JU19 | VL | Closed* | VL is set by the voltage applied to VCC |
 
 * Default position.
 
@@ -445,6 +445,6 @@ Figure 6. MAX13171E/MAX13173E/MAX13175E EV Kit PCB Layout-Solder Side
 
 Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/11 | Initial release | - |

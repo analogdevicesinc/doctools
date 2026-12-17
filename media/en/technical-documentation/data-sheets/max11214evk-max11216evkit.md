@@ -57,10 +57,10 @@ Windows and Windows XP are registered trademarks and registered service marks of
 
 ## MAX1121X EV Kit Files
 
-| FILE                          | DECRIPTION                               |
-|-------------------------------|------------------------------------------|
-| MAX11214_16EVKitSetupV1.1.exe | Application Program (GUI)                |
-| Boot.bin                      | ZedBoard Firmware (SD Card to boot Zynq) |
+| FILE | DECRIPTION |
+| - | - |
+| MAX11214_16EVKitSetupV1.1.exe | Application Program (GUI) |
+| Boot.bin | ZedBoard Firmware (SD Card to boot Zynq) |
 
 ## Quick Start
 
@@ -119,51 +119,51 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 Table 1. ZedBoard Jumper Settings (Optional)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                        |
-|----------|------------------|----------------------------------------------------|
-| J18      | 1-2              | VDDIO set for 3.3V                                 |
-| JP11     | 2-3              | Boot from SD card                                  |
-| JP10     | 1-2              | Boot from SD card                                  |
-| JP9      | 1-2              | Boot from SD card                                  |
-| JP8      | 2-3              | Boot from SD card                                  |
-| JP7      | 2-3              | Boot from SD card                                  |
-| JP10     | -                | Boot from SD card                                  |
-| J12      | -                | SD card installed                                  |
-| J20      | -                | Connected to 12V wall adapter                      |
-| SW8      | Off              | ZedBoard power switch, off while connecting boards |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J18 | 1-2 | VDDIO set for 3.3V |
+| JP11 | 2-3 | Boot from SD card |
+| JP10 | 1-2 | Boot from SD card |
+| JP9 | 1-2 | Boot from SD card |
+| JP8 | 2-3 | Boot from SD card |
+| JP7 | 2-3 | Boot from SD card |
+| JP10 | - | Boot from SD card |
+| J12 | - | SD card installed |
+| J20 | - | Connected to 12V wall adapter |
+| SW8 | Off | ZedBoard power switch, off while connecting boards |
 
 ## Table 2. MAX1121X EV Kit User Configuration Jumper Settings*
 
-| JUMPER      | SHUNT POSITION   | DESCRIPTION                                                                               |
-|-------------|------------------|-------------------------------------------------------------------------------------------|
-| J2 (Red)    | 1-2              | Connects the +10V rail to test point +10VEXT for external power (op amp + supply)         |
-| J2 (Red)    | 2-3*             | Connects the +10V rail to LDO U2 (op amp + supply)                                        |
-| J3 (Red)    | 1-2              | Connects the +15V rail to test point +15EXT for external power (powers U2)                |
-| J3 (Red)    | 2-3*             | Connects the +15V rail to isolation transformer (powers U2)                               |
-| J4 (Red)    | 1-2              | SetADC DVDD to +3.3V                                                                      |
-| J4 (Red)    | 2-3*             | SetADC DVDD to +2.0V                                                                      |
-| J5 (Red)    | 1-2*             | ConnectADCAVSS to GND (unipolar mode - also set J8 for unipolar)                          |
-| J5 (Red)    | 2-3              | ConnectADCAVSS to -1.8V (bipolar mode - also set J8 for bipolar)                          |
-| J6 (Black)  | 1-2              | Apply an offset of ADC_REFP (2.5V default) to amplifier U24                               |
-| J6 (Black)  | 2-3              | Apply an offset of 2.5V to amplifier U24                                                  |
-| J6 (Black)  | Open*            | No offset for amplifier U24                                                               |
-| J7 (Black)  | 1-2              | Apply an offset of ADC_REFP (2.5V default) to amplifier U27                               |
-| J7 (Black)  | 2-3              | Apply an offset of 2.5V to amplifier U27                                                  |
-| J7 (Black)  | Open*            | No offset for amplifier U27                                                               |
-| J8 (Red)    | 1-2              | ConnectADCAVDD to +1.8V (bipolar mode)                                                    |
-| J8 (Red)    | 2-3*             | ConnectADCAVDD to 3.6V (unipolar mode)                                                    |
-| J15 (Red)   | 1-2*             | Connects ZedBoard +12V to main power supply (U3). Diode D2 protects supplies.             |
-| J15 (Red)   | Open             | Disconnects ZedBoard +12V from main power supply                                          |
-| J17 (Red)   | 1-2              | Connects U5 input to GND                                                                  |
-| J17 (Red)   | 3-4              | Connects U5 input to test point -15VEXT for external power                                |
-| J17 (Red)   | 5-6*             | Connects U5 input to isolation transformer                                                |
-| J18 (Red)   | 1-2              | Do not connect                                                                            |
-| J18 (Red)   | 3-4              | Do not connect                                                                            |
-| J18 (Red)   | 5-6              | Connects U5 output to GND, which sets the reference for the -10V supply (op amp - supply) |
-| J20 (Red)   | 1-2*             | Connects on-board FTDI chip to 3.3V, necessary for standalone mode                        |
-| J20 (Red)   | Open             | Disconnects on-board FTDI chip power. This jumper does not interfere with the ZedBoard.   |
-| J21 (Black) | 1-2*             | DriveADC REFP pin with on-board voltage reference                                         |
-| J21 (Black) | 2-3              | DriveADC REFP pin with external voltage reference                                         |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J2 (Red) | 1-2 | Connects the +10V rail to test point +10VEXT for external power (op amp + supply) |
+| J2 (Red) | 2-3* | Connects the +10V rail to LDO U2 (op amp + supply) |
+| J3 (Red) | 1-2 | Connects the +15V rail to test point +15EXT for external power (powers U2) |
+| J3 (Red) | 2-3* | Connects the +15V rail to isolation transformer (powers U2) |
+| J4 (Red) | 1-2 | SetADC DVDD to +3.3V |
+| J4 (Red) | 2-3* | SetADC DVDD to +2.0V |
+| J5 (Red) | 1-2* | ConnectADCAVSS to GND (unipolar mode - also set J8 for unipolar) |
+| J5 (Red) | 2-3 | ConnectADCAVSS to -1.8V (bipolar mode - also set J8 for bipolar) |
+| J6 (Black) | 1-2 | Apply an offset of ADC_REFP (2.5V default) to amplifier U24 |
+| J6 (Black) | 2-3 | Apply an offset of 2.5V to amplifier U24 |
+| J6 (Black) | Open* | No offset for amplifier U24 |
+| J7 (Black) | 1-2 | Apply an offset of ADC_REFP (2.5V default) to amplifier U27 |
+| J7 (Black) | 2-3 | Apply an offset of 2.5V to amplifier U27 |
+| J7 (Black) | Open* | No offset for amplifier U27 |
+| J8 (Red) | 1-2 | ConnectADCAVDD to +1.8V (bipolar mode) |
+| J8 (Red) | 2-3* | ConnectADCAVDD to 3.6V (unipolar mode) |
+| J15 (Red) | 1-2* | Connects ZedBoard +12V to main power supply (U3). Diode D2 protects supplies. |
+| J15 (Red) | Open | Disconnects ZedBoard +12V from main power supply |
+| J17 (Red) | 1-2 | Connects U5 input to GND |
+| J17 (Red) | 3-4 | Connects U5 input to test point -15VEXT for external power |
+| J17 (Red) | 5-6* | Connects U5 input to isolation transformer |
+| J18 (Red) | 1-2 | Do not connect |
+| J18 (Red) | 3-4 | Do not connect |
+| J18 (Red) | 5-6 | Connects U5 output to GND, which sets the reference for the -10V supply (op amp - supply) |
+| J20 (Red) | 1-2* | Connects on-board FTDI chip to 3.3V, necessary for standalone mode |
+| J20 (Red) | Open | Disconnects on-board FTDI chip power. This jumper does not interfere with the ZedBoard. |
+| J21 (Black) | 1-2* | DriveADC REFP pin with on-board voltage reference |
+| J21 (Black) | 2-3 | DriveADC REFP pin with external voltage reference |
 
 │
 
@@ -175,44 +175,44 @@ Evaluates: MAX11214/MAX11216
 
 Table 2. MAX1121X EV Kit User Configuration Jumper Settings* (continued)
 
-| JUMPER           | SHUNT POSITION   | DESCRIPTION                                                                                                                                                 |
-|------------------|------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J22 (Black)      | 1-2              | Ground test point CH_D-                                                                                                                                     |
-| J22 (Black)      | 3-4              | Ground test point CH_D+                                                                                                                                     |
-| J23 (Black)      | 1-2*             | DriveADC REFN pin with on-board voltage reference                                                                                                           |
-| J23 (Black)      | 2-3              | DriveADC REFN pin with external voltage reference                                                                                                           |
-| J24 (Black)      | 1-2              | Ground test point CH_C-                                                                                                                                     |
-| J24 (Black)      | 3-4              | Ground test point CH_C+                                                                                                                                     |
-| J25 (Black)      | 1-2*             | Connect output of U23 (CH_C) to U24 inverting input                                                                                                         |
-| J25 (Black)      | 3-4              | Connect CH_D- to U24 inverting input                                                                                                                        |
-| J25 (Black)      | 5-6              | Connect output of U23 (CH_C) to U24 noninverting input                                                                                                      |
-| J25 (Black)      | 7-8              | Connect CH_D+ to U24 noninverting input                                                                                                                     |
-| J26, J27 (Black) | 1-2*             | Set both jumpers to align with silkscreen text 'EXT' to drive ADC_INP and ADC_INN with test points IN+ and IN- (also external connector J10 is on same net) |
-| J26, J27 (Black) | 3-4              | Set both jumpers to align with silkscreen text 'AMP' to drive ADC_INP and ADC_INN with U27 and U24 amplifiers                                               |
-| J26, J27 (Black) | 5-6              | Set both jumpers to align with silkscreen text 'DAC' to drive ADC_INP and ADC_INN with DAC_ OUT+ and DAC_OUT-                                               |
-| J26, J27 (Black) | 7-8              | Set both jumpers to align with silkscreen text 'REF' to drive ADC_INP and ADC_INN with ADC_ REFP and ADC_REFN voltage reference                             |
-| J26, J27 (Black) | 9-10             | ADC_INP to ADC_REF/2, ADC_INN to GND                                                                                                                        |
-| J28 (Black)      | 1-2              | Ground test point CH_A-                                                                                                                                     |
-| J28 (Black)      | 3-4              | Ground test point CH_A+                                                                                                                                     |
-| J29 (Black)      | 1-2*             | Connect output of U26 (CH_A) to U27 inverting input                                                                                                         |
-| J29 (Black)      | 3-4              | Connect CH_B- to U27 inverting input                                                                                                                        |
-| J29 (Black)      | 5-6              | Connect output of U26 (CH_A) to U27 noninverting input                                                                                                      |
-| J29 (Black)      | 7-8              | Connect CH_B+ to U27 noninverting input                                                                                                                     |
-| J30 (Black)      | 1-2              | Ground test point CH_B-                                                                                                                                     |
-| J30 (Black)      | 3-4              | Ground test point CH_B+                                                                                                                                     |
-| J36 (Black)      | 1-2              | DriveADC CLK pin with signal from SMAconnector J34                                                                                                          |
-| J36 (Black)      | 2-3*             | DriveADC CLK pin with signal from on-board oscillator U20                                                                                                   |
-| J37 (Red)        | 1-2*             | ConnectADC to the DVDD voltage selection jumper J4                                                                                                          |
-| J37 (Red)        | open             | Attach amp meter between pins 1-2 to measure current consumed byADC DVDD                                                                                    |
-| J40 (Black)      | 1-2*             | ConnectADC RST to DVDD (normal operation)                                                                                                                   |
-| J40 (Black)      | 2-3              | ConnectADC RST to GND (reset state)                                                                                                                         |
-| J44 (Black)      | 1-2*             | Sets U18 noninverting input to 0V. Gain = -1 with offset = 0. Drives DAC_OUT-.                                                                              |
-| J44 (Black)      | 2-3              | Sets U18 noninverting input to 2.5V. Gain = -1 with offset = 2.5V. Drives DAC_OUT-.                                                                         |
-| J45 (Black)      | 1-2*             | Sets U17 noninverting input to 0V. Gain = -1 with offset = 0. Drives DAC_OUT+.                                                                              |
-| J45 (Black)      | 2-3              | Sets U17 noninverting input to 2.5V. Gain = -1 with offset = 2.5V. Drives DAC_OUT+.                                                                         |
-| J46 (Red)        | 1-2*             | Enables main power supply (U3)                                                                                                                              |
-| J46 (Red)        | Open             | Disables main power supply (U3)                                                                                                                             |
-| J46 (Red)        |                  |                                                                                                                                                             |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J22 (Black) | 1-2 | Ground test point CH_D- |
+| J22 (Black) | 3-4 | Ground test point CH_D+ |
+| J23 (Black) | 1-2* | DriveADC REFN pin with on-board voltage reference |
+| J23 (Black) | 2-3 | DriveADC REFN pin with external voltage reference |
+| J24 (Black) | 1-2 | Ground test point CH_C- |
+| J24 (Black) | 3-4 | Ground test point CH_C+ |
+| J25 (Black) | 1-2* | Connect output of U23 (CH_C) to U24 inverting input |
+| J25 (Black) | 3-4 | Connect CH_D- to U24 inverting input |
+| J25 (Black) | 5-6 | Connect output of U23 (CH_C) to U24 noninverting input |
+| J25 (Black) | 7-8 | Connect CH_D+ to U24 noninverting input |
+| J26, J27 (Black) | 1-2* | Set both jumpers to align with silkscreen text 'EXT' to drive ADC_INP and ADC_INN with test points IN+ and IN- (also external connector J10 is on same net) |
+| J26, J27 (Black) | 3-4 | Set both jumpers to align with silkscreen text 'AMP' to drive ADC_INP and ADC_INN with U27 and U24 amplifiers |
+| J26, J27 (Black) | 5-6 | Set both jumpers to align with silkscreen text 'DAC' to drive ADC_INP and ADC_INN with DAC_ OUT+ and DAC_OUT- |
+| J26, J27 (Black) | 7-8 | Set both jumpers to align with silkscreen text 'REF' to drive ADC_INP and ADC_INN with ADC_ REFP and ADC_REFN voltage reference |
+| J26, J27 (Black) | 9-10 | ADC_INP to ADC_REF/2, ADC_INN to GND |
+| J28 (Black) | 1-2 | Ground test point CH_A- |
+| J28 (Black) | 3-4 | Ground test point CH_A+ |
+| J29 (Black) | 1-2* | Connect output of U26 (CH_A) to U27 inverting input |
+| J29 (Black) | 3-4 | Connect CH_B- to U27 inverting input |
+| J29 (Black) | 5-6 | Connect output of U26 (CH_A) to U27 noninverting input |
+| J29 (Black) | 7-8 | Connect CH_B+ to U27 noninverting input |
+| J30 (Black) | 1-2 | Ground test point CH_B- |
+| J30 (Black) | 3-4 | Ground test point CH_B+ |
+| J36 (Black) | 1-2 | DriveADC CLK pin with signal from SMAconnector J34 |
+| J36 (Black) | 2-3* | DriveADC CLK pin with signal from on-board oscillator U20 |
+| J37 (Red) | 1-2* | ConnectADC to the DVDD voltage selection jumper J4 |
+| J37 (Red) | open | Attach amp meter between pins 1-2 to measure current consumed byADC DVDD |
+| J40 (Black) | 1-2* | ConnectADC RST to DVDD (normal operation) |
+| J40 (Black) | 2-3 | ConnectADC RST to GND (reset state) |
+| J44 (Black) | 1-2* | Sets U18 noninverting input to 0V. Gain = -1 with offset = 0. Drives DAC_OUT-. |
+| J44 (Black) | 2-3 | Sets U18 noninverting input to 2.5V. Gain = -1 with offset = 2.5V. Drives DAC_OUT-. |
+| J45 (Black) | 1-2* | Sets U17 noninverting input to 0V. Gain = -1 with offset = 0. Drives DAC_OUT+. |
+| J45 (Black) | 2-3 | Sets U17 noninverting input to 2.5V. Gain = -1 with offset = 2.5V. Drives DAC_OUT+. |
+| J46 (Red) | 1-2* | Enables main power supply (U3) |
+| J46 (Red) | Open | Disables main power supply (U3) |
+| J46 (Red) |  |  |
 
 White test points are used for all signal points, black jumpers for signal settings.
 
@@ -222,24 +222,24 @@ White test points are used for all signal points, black jumpers for signal setti
 
 Table 3. MAX1121X EV Kit User Off-Board Connectors
 
-| CONNECTOR REFERENCE DESIGNATOR   | DESCRIPTION                                                                                                                                                                |
-|----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J1                               | USB connector for standalone mode                                                                                                                                          |
-| J9                               | External reference input for EXT_REFP and EXT_REFN                                                                                                                         |
-| J10                              | External input forADC IN+ and IN-                                                                                                                                          |
-| J12, J16                         | External power connections, 12V. Both wall adapter and screw terminals are provided. When ZedBoard is used, these connectors are not necessary if jumper J15 is installed. |
-| J13                              | External connections for AVDD and AVSS                                                                                                                                     |
-| J14                              | External enable, driven by GPIO1 via FET                                                                                                                                   |
-| J19                              | Serial EEPROM signal                                                                                                                                                       |
-| J31                              | Sync clock input, SMA                                                                                                                                                      |
-| J32                              | PMODA, connects to ADC, 12-pin connector                                                                                                                                   |
-| J33                              | PMOD B, connects to DAC, 12-pin connector                                                                                                                                  |
-| J34                              | External clock input, SMA                                                                                                                                                  |
-| J35                              | DAC SPI port signal                                                                                                                                                        |
-| J38, J41                         | Sync clock out, SMA                                                                                                                                                        |
-| J39                              | ADC SPI port signal                                                                                                                                                        |
-| J42                              | Split sync clock in, SMA                                                                                                                                                   |
-| J43                              | FMC connector for use with ZedBoard                                                                                                                                        |
+| CONNECTOR REFERENCE DESIGNATOR | DESCRIPTION |
+| - | - |
+| J1 | USB connector for standalone mode |
+| J9 | External reference input for EXT_REFP and EXT_REFN |
+| J10 | External input forADC IN+ and IN- |
+| J12, J16 | External power connections, 12V. Both wall adapter and screw terminals are provided. When ZedBoard is used, these connectors are not necessary if jumper J15 is installed. |
+| J13 | External connections for AVDD and AVSS |
+| J14 | External enable, driven by GPIO1 via FET |
+| J19 | Serial EEPROM signal |
+| J31 | Sync clock input, SMA |
+| J32 | PMODA, connects to ADC, 12-pin connector |
+| J33 | PMOD B, connects to DAC, 12-pin connector |
+| J34 | External clock input, SMA |
+| J35 | DAC SPI port signal |
+| J38, J41 | Sync clock out, SMA |
+| J39 | ADC SPI port signal |
+| J42 | Split sync clock in, SMA |
+| J43 | FMC connector for use with ZedBoard |
 
 ## General Description of Software
 
@@ -455,22 +455,22 @@ Figure 9. Analog Front-End
 
 ## Table 4. Analog Input Configurations (Ch A - D)
 
-| CONFIGURATION   | CONFIGURATION   | SIGNAL-PATH INPUT                                      | INPUT CONNECTORS   | JUMPER POSITIONS                                                                                                                                                                                                          |
-|-----------------|-----------------|--------------------------------------------------------|--------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| No.             | DESCRIPTION     | CONFIGURATION                                          |                    |                                                                                                                                                                                                                           |
-| 1               | Channel A and C | Noninverting, differential, second-order LPF (default) | CH_A- and CH_C-    | J28: 3-4 J30: 3-4 J24: 3-4 J22: 3-4 J29: 1-2 and 7-8 J25: 1-2 and 7-8 J26: 3-4 J27: 3-4 J7: 1-2 (for bipolar signal) or Open for unipolar signal J8: 1-2 (for bipolar signal) or Open for unipolar signal                 |
-| 2               | Channel A and C | Inverting, differential, second-order LPF              | CH_A+ and CH_C+    | J28: 1-2 J30: 3-4 J24: 1-2 J22: 3-4 J29: 1-2 and 7-8 J25: 1-2 and 7-8 J26: 3-4 J27: 3-4 J7: 1-2 (for bipolar signal) or Open for unipolar signal J8: 1-2 (for bipolar signal) or                                          |
-| 3               | Channel B and D | Noninverting, differential, first-order LPF            | CH_B+ and CH_D+    | J28: 1-2 and 3-4 J30: 1-2 J24: 1-2 and 3-4 J22: 1-2 J29: 3-4 and 7-8 J25: 3-4 and 7-8 J26: 3-4 J27: 3-4 J7: 1-2 (for bipolar signal) or Open for unipolar signal J8: 1-2 (for bipolar signal) or Open for unipolar signal |
-| 4               | Channel B and D | Inverting, differential, first- order LPF              | CH_B- and CH_D-    | J28: 1-2 and 3-4 J30: 3-4 J24: 1-2 and 3-4 J22: 3-4 J29: 3-4 and 7-8 J25: 3-4 and 7-8 J26: 3-4 J27: 3-4 J7: 1-2 (for bipolar signal) or Open for unipolar signal J8: 1-2 (for bipolar signal) or Open for unipolar signal |
+| CONFIGURATION | CONFIGURATION | SIGNAL-PATH INPUT | INPUT CONNECTORS | JUMPER POSITIONS |
+| - | - | - | - | - |
+| No. | DESCRIPTION | CONFIGURATION |  |  |
+| 1 | Channel A and C | Noninverting, differential, second-order LPF (default) | CH_A- and CH_C- | J28: 3-4 J30: 3-4 J24: 3-4 J22: 3-4 J29: 1-2 and 7-8 J25: 1-2 and 7-8 J26: 3-4 J27: 3-4 J7: 1-2 (for bipolar signal) or Open for unipolar signal J8: 1-2 (for bipolar signal) or Open for unipolar signal |
+| 2 | Channel A and C | Inverting, differential, second-order LPF | CH_A+ and CH_C+ | J28: 1-2 J30: 3-4 J24: 1-2 J22: 3-4 J29: 1-2 and 7-8 J25: 1-2 and 7-8 J26: 3-4 J27: 3-4 J7: 1-2 (for bipolar signal) or Open for unipolar signal J8: 1-2 (for bipolar signal) or |
+| 3 | Channel B and D | Noninverting, differential, first-order LPF | CH_B+ and CH_D+ | J28: 1-2 and 3-4 J30: 1-2 J24: 1-2 and 3-4 J22: 1-2 J29: 3-4 and 7-8 J25: 3-4 and 7-8 J26: 3-4 J27: 3-4 J7: 1-2 (for bipolar signal) or Open for unipolar signal J8: 1-2 (for bipolar signal) or Open for unipolar signal |
+| 4 | Channel B and D | Inverting, differential, first- order LPF | CH_B- and CH_D- | J28: 1-2 and 3-4 J30: 3-4 J24: 1-2 and 3-4 J22: 3-4 J29: 3-4 and 7-8 J25: 3-4 and 7-8 J26: 3-4 J27: 3-4 J7: 1-2 (for bipolar signal) or Open for unipolar signal J8: 1-2 (for bipolar signal) or Open for unipolar signal |
 
 Table 4. Analog Input Configurations (Ch A - D) (continued)
 
-| CONFIGURATION   | CONFIGURATION         | SIGNAL-PATH INPUT                                                               | INPUT CONNECTORS       | JUMPER POSITIONS                                                                                                                          |
-|-----------------|-----------------------|---------------------------------------------------------------------------------|------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|
-| No.             | DESCRIPTION           | CONFIGURATION                                                                   |                        |                                                                                                                                           |
-| 5               | External Inputs       | User-supplied signals                                                           | IN+ and IN-            | J28: 1-2 and 3-4 J30: 1-2 and 3-4 J24: 1-2 and 3-4 J22: 1-2 and 3-4 J29: 3-4 and 7-8 J25: 3-4 and 7-8 J26: 1-2 J27: 1-2 J7: Open J8: Open |
-| 6               | DAC Output            | DAC output buffered with MAX9632                                                | DAC_OUT+ and DAC_ OUT- | J28: 1-2 and 3-4 J30: 1-2 and 3-4 J24: 1-2 and 3-4 J22: 1-2 and 3-4 J29: 3-4 and 7-8 J25: 3-4 and 7-8 J26: 5-6 J27: 5-6 J7: Open J8: Open |
-| 7               | ADC Voltage Reference | Voltage reference input toADC from MAX6126 or external source (see J21 and J23) | ADC_REFP and ADC_ REFN | J28: 1-2 and 3-4 J30: 1-2 and 3-4 J24: 1-2 and 3-4 J22: 1-2 and 3-4 J29: 3-4 and 7-8 J25: 3-4 and 7-8 J26: 7-8 J27: 7-8 J7: Open J8: Open |
+| CONFIGURATION | CONFIGURATION | SIGNAL-PATH INPUT | INPUT CONNECTORS | JUMPER POSITIONS |
+| - | - | - | - | - |
+| No. | DESCRIPTION | CONFIGURATION |  |  |
+| 5 | External Inputs | User-supplied signals | IN+ and IN- | J28: 1-2 and 3-4 J30: 1-2 and 3-4 J24: 1-2 and 3-4 J22: 1-2 and 3-4 J29: 3-4 and 7-8 J25: 3-4 and 7-8 J26: 1-2 J27: 1-2 J7: Open J8: Open |
+| 6 | DAC Output | DAC output buffered with MAX9632 | DAC_OUT+ and DAC_ OUT- | J28: 1-2 and 3-4 J30: 1-2 and 3-4 J24: 1-2 and 3-4 J22: 1-2 and 3-4 J29: 3-4 and 7-8 J25: 3-4 and 7-8 J26: 5-6 J27: 5-6 J7: Open J8: Open |
+| 7 | ADC Voltage Reference | Voltage reference input toADC from MAX6126 or external source (see J21 and J23) | ADC_REFP and ADC_ REFN | J28: 1-2 and 3-4 J30: 1-2 and 3-4 J24: 1-2 and 3-4 J22: 1-2 and 3-4 J29: 3-4 and 7-8 J25: 3-4 and 7-8 J26: 7-8 J27: 7-8 J7: Open J8: Open |
 
 Figure 10a. MAX1121X EV Kit Schematic (Sheet 1 of 6)
 
@@ -556,10 +556,10 @@ Refer to file 'evkit\_bom\_max1121X\_evkit\_a.csv' attached to this data sheet f
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
-| MAX11214EVKIT# | EVKIT  |
-| MAX11216EVKIT# | EVKIT  |
+| PART | TYPE |
+| - | - |
+| MAX11214EVKIT# | EVKIT |
+| MAX11216EVKIT# | EVKIT |
 
 #Denotes RoHS compliant.
 
@@ -569,9 +569,9 @@ Refer to file 'evkit\_bom\_max1121X\_evkit\_a.csv' attached to this data sheet f
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

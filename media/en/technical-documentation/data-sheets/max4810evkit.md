@@ -7,14 +7,14 @@ The MAX4810 EV kit PCB comes with a MAX4810CTN+ installed.  Contact the factory 
 
 Warning: Use caution when using this EV kit due to the high voltage involved.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|---------------|-------|------------------------------------------------------------------------------|
-| C1-C4         |     4 | 4700pF ±10%, 250V X7R ceramic capacitors (0805) Murata GRM21AR72E472K        |
-| C5, C6        |     2 | 4700pF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71H472K         |
-| C7-C11, C18   |     6 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K          |
-| C12-C15       |     4 | 0.1µF ±10%, 250V X7R ceramic capacitors (1206) Murata GRM31CR72E104K         |
-| C16, C17      |     2 | 10µF ±10%, 16V X7R ceramic capacitors (1206) Murata GRM31CR71C106K           |
-| C19-C22       |     4 | 10µF ±20%, 160V aluminum electrolytic capacitors (G13) Panasonic EEVEB2C100Q |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 4700pF ±10%, 250V X7R ceramic capacitors (0805) Murata GRM21AR72E472K |
+| C5, C6 | 2 | 4700pF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71H472K |
+| C7-C11, C18 | 6 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C12-C15 | 4 | 0.1µF ±10%, 250V X7R ceramic capacitors (1206) Murata GRM31CR72E104K |
+| C16, C17 | 2 | 10µF ±10%, 16V X7R ceramic capacitors (1206) Murata GRM31CR71C106K |
+| C19-C22 | 4 | 10µF ±20%, 160V aluminum electrolytic capacitors (G13) Panasonic EEVEB2C100Q |
 
 <!-- image -->
 
@@ -28,32 +28,32 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX4810EVKIT+ | EV Kit |
 
 ## Component List
 
 *EP = Exposed pad.
 
-| DESIGNATION                         |   QTY | DESCRIPTION                                                              |
-|-------------------------------------|-------|--------------------------------------------------------------------------|
-| C23, C24                            |     2 | 220pF ±10%, 250V X7R ceramic capacitors (0603) Murata GRM188R72E221KW07D |
-| J1-J4                               |     4 | 2-pin headers                                                            |
-| JU2, JU4, JU5, JU6, JU8, JU10, JU11 |     7 | 3-pin headers                                                            |
-| JU12-JU16                           |     5 | 2-pin headers                                                            |
-| R1, R2                              |     2 | 1k ±5%, 1W chip resistors (2512) Panasonic ERJ1TYJ102U                   |
-| U1                                  |     1 | High-voltage digital pulser (56 TQFN-EP*) Maxim MAX4810CTN+              |
-| U2                                  |     1 | Charge-pump voltage inverter (8 SO) Maxim ICL7662CBA+                    |
-| -                                   |    12 | Shunts                                                                   |
-| -                                   |     1 | PCB: MAX4810 Evaluation Kit+                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C23, C24 | 2 | 220pF ±10%, 250V X7R ceramic capacitors (0603) Murata GRM188R72E221KW07D |
+| J1-J4 | 4 | 2-pin headers |
+| JU2, JU4, JU5, JU6, JU8, JU10, JU11 | 7 | 3-pin headers |
+| JU12-JU16 | 5 | 2-pin headers |
+| R1, R2 | 2 | 1k ±5%, 1W chip resistors (2512) Panasonic ERJ1TYJ102U |
+| U1 | 1 | High-voltage digital pulser (56 TQFN-EP*) Maxim MAX4810CTN+ |
+| U2 | 1 | Charge-pump voltage inverter (8 SO) Maxim ICL7662CBA+ |
+| - | 12 | Shunts |
+| - | 1 | PCB: MAX4810 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
 
 Note: Indicate that you are using the MAX4810, MAX4811, or MAX4812 when contacting these component suppliers.
 
@@ -138,32 +138,32 @@ Refer to the MAX4810/MAX4811/MAX4812 IC data sheet for the logic input requireme
 
 ## Table 1. MAX4810 EV Kit Jumper Descriptions
 
-| JUMPER       | SHUNT POSITION   | DESCRIPTION                                    |
-|--------------|------------------|------------------------------------------------|
-| JU2 (INC1)   | 1-2*             | Channel 1 clamp turned on                      |
-| JU2 (INC1)   | 2-3              | Channel 1 clamp turned off                     |
-| JU4 (EN1)    | 1-2*             | Channel 1 output enabled                       |
-| JU4 (EN1)    | 2-3              | Channel 1 output disabled                      |
-| JU5 ( SHDN ) | 1-2*             | MAX4810 power-up                               |
-| JU5 ( SHDN ) | 2-3              | MAX4810 power-down                             |
-| JU6 (EN2)    | 1-2*             | Channel 2 output enabled                       |
-| JU6 (EN2)    | 2-3              | Channel 2 output disabled                      |
-| JU8 (INC2)   | 1-2*             | Channel 2 clamp turned on                      |
-| JU8 (INC2)   | 2-3              | Channel 2 clamp turned off                     |
-| JU10         | 1-2*             | Substrate voltage VSS connected to VNN1        |
-| JU10         | 2-3              | Substrate voltage VSS connected to VNN2        |
-| JU11         | 1-2              | VEE connected to the external power supply     |
-| JU11         | 2-3*             | VEE generated by the on-board voltage inverter |
-| JU12         | 1-2*             | VPP2 connected to VPP1                         |
-| JU12         | Open             | VPP2 independent of VPP1                       |
-| JU13         | 1-2*             | VNN2 connected to VNN1                         |
-| JU13         | Open             | VNN2 independent of VNN1                       |
-| JU14         | 1-2*             | OUT1 connected to the on-board weak load       |
-| JU14         | Open             | OUT1 open                                      |
-| JU15         | 1-2*             | OUT2 connected to the on-board weak load       |
-| JU15         | Open             | OUT2 open                                      |
-| JU16         | 1-2              | On-board voltage inverter input is below 10V   |
-| JU16         | Open*            | On-board voltage inverter input is above 10V   |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 (INC1) | 1-2* | Channel 1 clamp turned on |
+| JU2 (INC1) | 2-3 | Channel 1 clamp turned off |
+| JU4 (EN1) | 1-2* | Channel 1 output enabled |
+| JU4 (EN1) | 2-3 | Channel 1 output disabled |
+| JU5 ( SHDN ) | 1-2* | MAX4810 power-up |
+| JU5 ( SHDN ) | 2-3 | MAX4810 power-down |
+| JU6 (EN2) | 1-2* | Channel 2 output enabled |
+| JU6 (EN2) | 2-3 | Channel 2 output disabled |
+| JU8 (INC2) | 1-2* | Channel 2 clamp turned on |
+| JU8 (INC2) | 2-3 | Channel 2 clamp turned off |
+| JU10 | 1-2* | Substrate voltage VSS connected to VNN1 |
+| JU10 | 2-3 | Substrate voltage VSS connected to VNN2 |
+| JU11 | 1-2 | VEE connected to the external power supply |
+| JU11 | 2-3* | VEE generated by the on-board voltage inverter |
+| JU12 | 1-2* | VPP2 connected to VPP1 |
+| JU12 | Open | VPP2 independent of VPP1 |
+| JU13 | 1-2* | VNN2 connected to VNN1 |
+| JU13 | Open | VNN2 independent of VNN1 |
+| JU14 | 1-2* | OUT1 connected to the on-board weak load |
+| JU14 | Open | OUT1 open |
+| JU15 | 1-2* | OUT2 connected to the on-board weak load |
+| JU15 | Open | OUT2 open |
+| JU16 | 1-2 | On-board voltage inverter input is below 10V |
+| JU16 | Open* | On-board voltage inverter input is above 10V |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -17,44 +17,44 @@ The MAX13055E EV kit PCB comes with the MAX13055EEWG+,  24-bump  WLP  installed.
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX13055EEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                            |
-|-------------------------|-------|------------------------------------------------------------------------|
-| C1, C3, C11, C12        |     4 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K |
-| C2                      |     1 | 1 F F Q 10%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J105K      |
-| C4, C5, C6, C8, C9      |     5 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105       |
-| C7, C10, C13            |     3 | 0.01 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C03K |
-| H1, H2                  |     2 | 2 x 8-pin headers                                                      |
-| JU1-JU6, JU9            |     7 | 3-pin headers                                                          |
-| JU7, JU8, JU10          |     3 | 2-pin headers                                                          |
-| P1                      |     1 | USB type-B right-angle male receptacle                                 |
-| R1-R8, R17-R24, R33-R36 |    20 | 0 I Q 5% resistors (0402)                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C11, C12 | 4 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K |
+| C2 | 1 | 1 F F Q 10%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J105K |
+| C4, C5, C6, C8, C9 | 5 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105 |
+| C7, C10, C13 | 3 | 0.01 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C03K |
+| H1, H2 | 2 | 2 x 8-pin headers |
+| JU1-JU6, JU9 | 7 | 3-pin headers |
+| JU7, JU8, JU10 | 3 | 2-pin headers |
+| P1 | 1 | USB type-B right-angle male receptacle |
+| R1-R8, R17-R24, R33-R36 | 20 | 0 I Q 5% resistors (0402) |
 
-| DESIGNATION     |   QTY | DESCRIPTION                                             |
-|-----------------|-------|---------------------------------------------------------|
-| R9-R16, R25-R32 |     0 | Not installed, resistors (0402)                         |
-| U1              |     1 | 8-channel level translator (24 WLP) Maxim MAX13055EEWG+ |
-| U2              |     1 | 1.8V LDO (5 SC70) Maxim MAX8510EXK18+                   |
-| U3              |     1 | 3.0V LDO (5 SC70) Maxim MAX8510EXK30+                   |
-| U4              |     1 | 33MHz oscillator (8 F MAX M ) Maxim DS1091LUA-033+      |
-| U5              |     1 | Dual inverter (6 SC70) Fairchild NC7WZ04P6X             |
-| U6              |     1 | D-type flip-flop (8 US8) Fairchild NC7SP74K8            |
-| -               |     1 | USB high-speed A-to-B cable, 6ft                        |
-| -               |    10 | Shunts                                                  |
-| -               |     1 | PCB: MAX13055E EVALUATION KIT+                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R9-R16, R25-R32 | 0 | Not installed, resistors (0402) |
+| U1 | 1 | 8-channel level translator (24 WLP) Maxim MAX13055EEWG+ |
+| U2 | 1 | 1.8V LDO (5 SC70) Maxim MAX8510EXK18+ |
+| U3 | 1 | 3.0V LDO (5 SC70) Maxim MAX8510EXK30+ |
+| U4 | 1 | 33MHz oscillator (8 F MAX M ) Maxim DS1091LUA-033+ |
+| U5 | 1 | Dual inverter (6 SC70) Fairchild NC7WZ04P6X |
+| U6 | 1 | D-type flip-flop (8 US8) Fairchild NC7SP74K8 |
+| - | 1 | USB high-speed A-to-B cable, 6ft |
+| - | 10 | Shunts |
+| - | 1 | PCB: MAX13055E EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc. Note: Indicate that you are using the MAX13055E when contacting these component suppliers.
 
@@ -78,28 +78,28 @@ The  MAX13055E  EV  kit  is  fully  assembled  and  tested. Follow the steps bel
 
 ## Table 1. MAX13055E EV Kit Jumper Description (JU1-JU10)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                              |
-|----------|------------------|----------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Enables the MAX13055E for normal operation                                                               |
-| JU1      | 2-3              | Sets the MAX13055E to shutdown mode                                                                      |
-| JU2      | 1-2*             | Sets the MAX13055E VL logic level using the on-board 1.8V LDO                                            |
-| JU2      | 2-3              | Sets the MAX13055E VL logic level using an external supply                                               |
-| JU3      | 1-2*             | Sets the MAX13055E VCC logic level using the on-board 3.0V LDO                                           |
-| JU3      | 2-3              | Sets the MAX13055E VCC logic level using an external supply                                              |
-| JU4      | 1-2*             | Powers the clock generator from VCC                                                                      |
-| JU4      | 2-3              | Powers the clock generator from an external supply                                                       |
-| JU5      | 1-2*             | Enables the inverter (U5) and sets the inverter's output to VL logic level                               |
-| JU5      | 2-3              | Enables the inverter (U5) and sets the inverter's output to VCC logic level                              |
-| JU6      | 1-2*             | Powers the MAX13055E EV kit using the USB supply                                                         |
-| JU6      | 2-3              | Powers the MAX13055E EV kit using an external supply                                                     |
-| JU7      | Open             | Disconnects the clock generator signal from the I/O_VL1 pin of the MAX13055E                             |
-| JU7      | 1-2*             | Connects the clock generator signal to the I/O_VL1 pin of the MAX13055E                                  |
-| JU8      | Open*            | Disconnects the clock generator signal from the I/O_VCC1 pin of the MAX13055E                            |
-| JU8      | 1-2              | Connects the clock generator signal to the I/O_VCC1 pin of the MAX13055E                                 |
-| JU9      | 1-2*             | Connects the 33MHz clock signal to the inverter (U5)                                                     |
-| JU9      | 2-3              | Connects the 33MHz clock signal to the D flip-flop (U6) to divide the clock signal by two to get 16.5MHz |
-| JU10     | Open*            | Disconnects the 16.5MHz clock signal from the inverter (U5)                                              |
-| JU10     | 1-2              | Connects the 16.5MHz clock signal to the inverter (U5)                                                   |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Enables the MAX13055E for normal operation |
+| JU1 | 2-3 | Sets the MAX13055E to shutdown mode |
+| JU2 | 1-2* | Sets the MAX13055E VL logic level using the on-board 1.8V LDO |
+| JU2 | 2-3 | Sets the MAX13055E VL logic level using an external supply |
+| JU3 | 1-2* | Sets the MAX13055E VCC logic level using the on-board 3.0V LDO |
+| JU3 | 2-3 | Sets the MAX13055E VCC logic level using an external supply |
+| JU4 | 1-2* | Powers the clock generator from VCC |
+| JU4 | 2-3 | Powers the clock generator from an external supply |
+| JU5 | 1-2* | Enables the inverter (U5) and sets the inverter's output to VL logic level |
+| JU5 | 2-3 | Enables the inverter (U5) and sets the inverter's output to VCC logic level |
+| JU6 | 1-2* | Powers the MAX13055E EV kit using the USB supply |
+| JU6 | 2-3 | Powers the MAX13055E EV kit using an external supply |
+| JU7 | Open | Disconnects the clock generator signal from the I/O_VL1 pin of the MAX13055E |
+| JU7 | 1-2* | Connects the clock generator signal to the I/O_VL1 pin of the MAX13055E |
+| JU8 | Open* | Disconnects the clock generator signal from the I/O_VCC1 pin of the MAX13055E |
+| JU8 | 1-2 | Connects the clock generator signal to the I/O_VCC1 pin of the MAX13055E |
+| JU9 | 1-2* | Connects the 33MHz clock signal to the inverter (U5) |
+| JU9 | 2-3 | Connects the 33MHz clock signal to the D flip-flop (U6) to divide the clock signal by two to get 16.5MHz |
+| JU10 | Open* | Disconnects the 16.5MHz clock signal from the inverter (U5) |
+| JU10 | 1-2 | Connects the 16.5MHz clock signal to the inverter (U5) |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -127,16 +127,16 @@ When  translating  from  VL  to  VCC,  move  jumper  JU5 to  the  1-2  position,
 
 Table 2. H1 Header Description (I/O\_VL\_)
 
-| DESIGNATION   | SIGNAL   |
-|---------------|----------|
-| H1-1          | I/O_VL1  |
-| H1-3          | I/O_VL2  |
-| H1-5          | I/O_VL3  |
-| H1-7          | I/O_VL4  |
-| H1-9          | I/O_VL5  |
-| H1-11         | I/O_VL6  |
-| H1-13         | I/O_VL7  |
-| H1-15         | I/O_VL8  |
+| DESIGNATION | SIGNAL |
+| - | - |
+| H1-1 | I/O_VL1 |
+| H1-3 | I/O_VL2 |
+| H1-5 | I/O_VL3 |
+| H1-7 | I/O_VL4 |
+| H1-9 | I/O_VL5 |
+| H1-11 | I/O_VL6 |
+| H1-13 | I/O_VL7 |
+| H1-15 | I/O_VL8 |
 
 <!-- image -->
 
@@ -154,16 +154,16 @@ When jumper JU4 is in the 1-2 position, the clock generator is powered from VCC.
 
 ## Table 3. H2 Header Description (I/O\_VCC\_)
 
-| DESIGNATION   | SIGNAL   |
-|---------------|----------|
-| H2-2          | I/O_VCC1 |
-| H2-4          | I/O_VCC2 |
-| H2-6          | I/O_VCC3 |
-| H2-8          | I/O_VCC4 |
-| H2-10         | I/O_VCC5 |
-| H2-12         | I/O_VCC6 |
-| H2-14         | I/O_VCC7 |
-| H2-16         | I/O_VCC8 |
+| DESIGNATION | SIGNAL |
+| - | - |
+| H2-2 | I/O_VCC1 |
+| H2-4 | I/O_VCC2 |
+| H2-6 | I/O_VCC3 |
+| H2-8 | I/O_VCC4 |
+| H2-10 | I/O_VCC5 |
+| H2-12 | I/O_VCC6 |
+| H2-14 | I/O_VCC7 |
+| H2-16 | I/O_VCC8 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    3
 

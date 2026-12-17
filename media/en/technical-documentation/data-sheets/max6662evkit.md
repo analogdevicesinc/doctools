@@ -9,18 +9,18 @@ SPI is a trademark of Motorola, Inc.
 
 Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Corp.
 
-| DESIGNATION                          |   QTY | DESCRIPTION                                                                    |
-|--------------------------------------|-------|--------------------------------------------------------------------------------|
-| C1, C101-C105 C111, C121, C131, C141 |    10 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K               |
-| C21                                  |     1 | 4.7µF ±20%, 25V X7R ceramic capacitor (1206) Murata GCM31CR71E475M             |
-| C22, C109                            |     2 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M             |
-| C23                                  |     0 | Not installed, ceramic capacitor                                               |
-| C106, C107, C122, C123               |     4 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J              |
-| C108                                 |     1 | 1µF ±10%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C105K                  |
-| C110                                 |     1 | 0.033µF ±10%, 16V (min) X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
-| D1, D2, D3                           |     3 | Red LEDs (0603)                                                                |
-| H1                                   |     1 | 7-pin header                                                                   |
-| J10                                  |     1 | USB type-B right-angle female receptacle                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C101-C105 C111, C121, C131, C141 | 10 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C21 | 1 | 4.7µF ±20%, 25V X7R ceramic capacitor (1206) Murata GCM31CR71E475M |
+| C22, C109 | 2 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M |
+| C23 | 0 | Not installed, ceramic capacitor |
+| C106, C107, C122, C123 | 4 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C108 | 1 | 1µF ±10%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C105K |
+| C110 | 1 | 0.033µF ±10%, 16V (min) X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
+| D1, D2, D3 | 3 | Red LEDs (0603) |
+| H1 | 1 | 7-pin header |
+| J10 | 1 | USB type-B right-angle female receptacle |
 
 <!-- image -->
 
@@ -36,27 +36,27 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX6662EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                               |   QTY | DESCRIPTION                                                                  |
-|-------------------------------------------|-------|------------------------------------------------------------------------------|
-| JU1, JU2, JU3, JU5, JU6, JU8, JU101-JU108 |     0 | Not installed, headers-short (PCB trace)                                     |
-| JU21, JU22                                |     2 | 3-pin headers                                                                |
-| L21, L101                                 |     2 | Ferrite beads TDK MMZ1608R301A (0603)                                        |
-| R1, R2, R3, R103                          |     4 | 1.5k Ω ±5% resistors (0603)                                                  |
-| R101, R102                                |     2 | 27 Ω ±5% resistors (0603)                                                    |
-| R104                                      |     1 | 470 Ω ±5% resistor (0603)                                                    |
-| R111                                      |     1 | 2.2k Ω ±5% resistor (0603)                                                   |
-| R121                                      |     1 | 1.1k Ω ±5% resistor (0603)                                                   |
-| R112, R122                                |     2 | 10k Ω ±5% resistors (0603)                                                   |
-| SW122                                     |     1 | Momentary 6mm pushbutton switch                                              |
-| U1                                        |     1 | 12-bit temperature sensor (8 SO) Maxim MAX6662MSA+                           |
-| U2                                        |     1 | 3.3V at 500mA LDO regulator (8 µMAX ® ) Maxim MAX1792EUA33+ (Top Mark: AAAA) |
-| U10                                       |     1 | UART-to-USB converter (32 TQFP)                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2, JU3, JU5, JU6, JU8, JU101-JU108 | 0 | Not installed, headers-short (PCB trace) |
+| JU21, JU22 | 2 | 3-pin headers |
+| L21, L101 | 2 | Ferrite beads TDK MMZ1608R301A (0603) |
+| R1, R2, R3, R103 | 4 | 1.5k Ω ±5% resistors (0603) |
+| R101, R102 | 2 | 27 Ω ±5% resistors (0603) |
+| R104 | 1 | 470 Ω ±5% resistor (0603) |
+| R111 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R121 | 1 | 1.1k Ω ±5% resistor (0603) |
+| R112, R122 | 2 | 10k Ω ±5% resistors (0603) |
+| SW122 | 1 | Momentary 6mm pushbutton switch |
+| U1 | 1 | 12-bit temperature sensor (8 SO) Maxim MAX6662MSA+ |
+| U2 | 1 | 3.3V at 500mA LDO regulator (8 µMAX ® ) Maxim MAX1792EUA33+ (Top Mark: AAAA) |
+| U10 | 1 | UART-to-USB converter (32 TQFP) |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -64,42 +64,42 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## MAX6662 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                    |
-|---------------|-------|----------------------------------------------------------------|
-| U11           |     1 | 93C46 type 3-wire EEPROM 16-bit architecture (8 SO)            |
-| U12           |     1 | Ultra-high-speed microcontroller (44 TQFP) Maxim DS89C450-ENL+ |
-| U13           |     1 | Quad three-state driver (14 SO) Fairchild 74AC125SC            |
-| U14           |     1 | Level translator (20 TSSOP) Maxim MAX3002EUP+                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U11 | 1 | 93C46 type 3-wire EEPROM 16-bit architecture (8 SO) |
+| U12 | 1 | Ultra-high-speed microcontroller (44 TQFP) Maxim DS89C450-ENL+ |
+| U13 | 1 | Quad three-state driver (14 SO) Fairchild 74AC125SC |
+| U14 | 1 | Level translator (20 TSSOP) Maxim MAX3002EUP+ |
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| Y10           |     1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL6000000E18FAF       |
-| Y12           |     1 | 14.7456MHz crystal (HCM49) Hong Kong X'tals SSM1474560E18FAF |
-| -             |     2 | Shunts                                                       |
-| -             |     1 | USB high-speed A-to-B cables, 6ft                            |
-| -             |     1 | PCB: MAX6662 EVALUATION KIT+                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Y10 | 1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL6000000E18FAF |
+| Y12 | 1 | 14.7456MHz crystal (HCM49) Hong Kong X'tals SSM1474560E18FAF |
+| - | 2 | Shunts |
+| - | 1 | USB high-speed A-to-B cables, 6ft |
+| - | 1 | PCB: MAX6662 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX6662 when contacting these component suppliers.
 
 ## MAX6662 EV Kit Files
 
-| FILE                | DESCRIPTION                       |
-|---------------------|-----------------------------------|
-| MAX6662EVKIT.exe    | Application program               |
-| FTD2XX.INF          | USB device driver file            |
-| UNINST.INI          | Uninstalls the EV kit software    |
+| FILE | DESCRIPTION |
+| - | - |
+| MAX6662EVKIT.exe | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
 | USB_Driver_Help.PDF | USB driver installation help file |
 
 ## Quick Start
@@ -127,24 +127,24 @@ The MAX6662 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Table 1. MAX6662 EV Kit Jumper Descriptions
 
-| JUMPER   | SIGNAL   | SHUNT POSITION     | DESCRIPTION                                            |
-|----------|----------|--------------------|--------------------------------------------------------|
-| JU1      | SCLK     | Not installed*     | U1 SCLK is connected to on-board microcontroller       |
-| JU1      | SCLK     | PCB trace cut open | U1 SCLK is disconnected from on-board microcontroller  |
-| JU2      | CS       | Not installed*     | U1 CS is connected to on-board microcontroller         |
-| JU2      | CS       | PCB trace cut open | U1 CS is disconnected from on-board microcontroller    |
-| JU3      | SIO      | Not installed*     | U1 SIO is connected to on-board microcontroller        |
-| JU3      | SIO      | PCB trace cut open | U1 SIO is disconnected from on-board microcontroller   |
-| JU5      | OT       | Not installed*     | U1 OT is connected to on-board microcontroller         |
-| JU5      | OT       | PCB trace cut open | U1 OT is disconnected from on-board microcontroller    |
-| JU6      | ALERT    | Not installed*     | U1 ALERT is connected to on-board microcontroller      |
-| JU6      | ALERT    | PCB trace cut open | U1 ALERT is disconnected from on-board microcontroller |
-| JU8      | VCC      | Not installed*     | U1 VCC is connected to on-board level translator       |
-| JU8      | VCC      | PCB trace cut open | U1 VCC is disconnected from on-board level translator  |
-| JU21     | VCC      | 1-2*               | U1 VCC is powered by 5V or EXT_VIN                     |
-| JU21     | VCC      | 2-3                | U1 VCC is powered by 3.3V from U2                      |
-| JU22     | LDO IN   | 1-2*               | U1 and U2 are powered by 5V from USB                   |
-| JU22     | LDO IN   | 2-3                | U1 and U2 require external user-supplied 5V power      |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU1 | SCLK | Not installed* | U1 SCLK is connected to on-board microcontroller |
+| JU1 | SCLK | PCB trace cut open | U1 SCLK is disconnected from on-board microcontroller |
+| JU2 | CS | Not installed* | U1 CS is connected to on-board microcontroller |
+| JU2 | CS | PCB trace cut open | U1 CS is disconnected from on-board microcontroller |
+| JU3 | SIO | Not installed* | U1 SIO is connected to on-board microcontroller |
+| JU3 | SIO | PCB trace cut open | U1 SIO is disconnected from on-board microcontroller |
+| JU5 | OT | Not installed* | U1 OT is connected to on-board microcontroller |
+| JU5 | OT | PCB trace cut open | U1 OT is disconnected from on-board microcontroller |
+| JU6 | ALERT | Not installed* | U1 ALERT is connected to on-board microcontroller |
+| JU6 | ALERT | PCB trace cut open | U1 ALERT is disconnected from on-board microcontroller |
+| JU8 | VCC | Not installed* | U1 VCC is connected to on-board level translator |
+| JU8 | VCC | PCB trace cut open | U1 VCC is disconnected from on-board level translator |
+| JU21 | VCC | 1-2* | U1 VCC is powered by 5V or EXT_VIN |
+| JU21 | VCC | 2-3 | U1 VCC is powered by 3.3V from U2 |
+| JU22 | LDO IN | 1-2* | U1 and U2 are powered by 5V from USB |
+| JU22 | LDO IN | 2-3 | U1 and U2 require external user-supplied 5V power |
 
 - 4) Connect the USB cable from the PC to the EV kit board. A New Hardware Found window pops up when installing the USB driver for the first time. If a window is not seen that is similar to the one described above after 30s, remove the USB cable from the board and reconnect it. Administrator privileges are required to install the USB device driver on Windows.
 - 5) Follow the directions of the Add New Hardware Wizard to install the USB device driver. Choose the Search for the best driver for your device option. Specify the location of the device driver to be C:\Program Files\MAX6662 (default installation directory) using the Browse button. During device driver installation, Windows may show a warning message indicating that the device driver Maxim uses does not contain a digital signature. This is not an error condition and it is safe to proceed with installation.  Refer to the USB\_Driver\_Help.PDF document included with the software for additional information.

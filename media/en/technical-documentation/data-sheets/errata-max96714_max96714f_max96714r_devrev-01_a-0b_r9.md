@@ -37,13 +37,13 @@ Program the RLMS registers to optimize the link performance. After the register 
 
 ## RLMS Register Setting for 6Gbps GMSL2 Rate:
 
-| Register   | Write Data   | Bit(s)        | Purpose                       |
-|------------|--------------|---------------|-------------------------------|
-| RLMS3F     | 0x3D         | ErrChPhPri    | Modify 6G error channel phase |
-| RLMS3E     | 0xFD         | ErrChPhSec    | Modify 6G error channel phase |
-| RLMSA3     | 0x30         | DFE BST       | Modify DFE BST                |
-| RLMSD8     | 0x07         | Sub_gain_ctrl | Modify subtractor gain        |
-| RLMSA5     | 0x70         | WBLOCK_DLY    | Increase PHYC_WBLOCK_DLY      |
+| Register | Write Data | Bit(s) | Purpose |
+| - | - | - | - |
+| RLMS3F | 0x3D | ErrChPhPri | Modify 6G error channel phase |
+| RLMS3E | 0xFD | ErrChPhSec | Modify 6G error channel phase |
+| RLMSA3 | 0x30 | DFE BST | Modify DFE BST |
+| RLMSD8 | 0x07 | Sub_gain_ctrl | Modify subtractor gain |
+| RLMSA5 | 0x70 | WBLOCK_DLY | Increase PHYC_WBLOCK_DLY |
 
 Note: required for all cable lengths.
 
@@ -53,13 +53,13 @@ Note: required for all cable lengths.
 
 RLMS Register Setting for 3Gbps GMSL2 Rate:
 
-| Register   | Write Data   | Bit(s)        | Purpose                       |
-|------------|--------------|---------------|-------------------------------|
-| RLMS7F     | 0x68         | ErrChPhPri    | Modify 3G error channel phase |
-| RLMS7E     | 0xA8         | ErrChPhSec    | Modify 3G error channel phase |
-| RLMSA3     | 0x30         | DFE BST       | Modify DFE BST                |
-| RLMSD8     | 0x07         | Sub_gain_ctrl | Modify subtractor gain        |
-| RLMSA5     | 0x70         | WBLOCK_DLY    | Increase PHYC_WBLOCK_DLY      |
+| Register | Write Data | Bit(s) | Purpose |
+| - | - | - | - |
+| RLMS7F | 0x68 | ErrChPhPri | Modify 3G error channel phase |
+| RLMS7E | 0xA8 | ErrChPhSec | Modify 3G error channel phase |
+| RLMSA3 | 0x30 | DFE BST | Modify DFE BST |
+| RLMSD8 | 0x07 | Sub_gain_ctrl | Modify subtractor gain |
+| RLMSA5 | 0x70 | WBLOCK_DLY | Increase PHYC_WBLOCK_DLY |
 
 Note:  required for all cable lengths.
 
@@ -135,11 +135,11 @@ No silicon fix is planned.
 
 There are internal circuits (Error Channel) that are, by default, periodically power cycled to perform receiver optimization functions. This power cycling can degrade performance (e.g., link performance, video integrity, etc.) under certain conditions (higher VDD voltages; low temperatures). This problem is prevented by disabling the power cycling function, so the Error Channel is powered on continuously.
 
-| Device              |   Gbps | Patch Requirement                         |
-|---------------------|--------|-------------------------------------------|
-| MAX96714            |      6 | Recommended at next software update cycle |
-| MAX96714            |      3 | Not needed                                |
-| MAX96714F/MAX96714R |      3 | Not needed                                |
+| Device | Gbps | Patch Requirement |
+| - | - | - |
+| MAX96714 | 6 | Recommended at next software update cycle |
+| MAX96714 | 3 | Not needed |
+| MAX96714F/MAX96714R | 3 | Not needed |
 
 ## Workaround:
 
@@ -147,21 +147,21 @@ The Error Channel must be forced to remain on (not power cycled) via register wr
 
 ## RLMS49 (0x1449)
 
-| Bit         | 7           | 6           | 5           | 4           | 3           | 2           | 1           | 0           |
-|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|
-| Field       | RSVD        | RSVD        | RSVD        | RSVD        | RSVD        | ErrChPwrUp  | RSVD        | RSVD        |
-| Reset       | 1           | 1           | 1           | 1           | 0           | 0           | 0           | 1           |
+| Bit | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| - | - | - | - | - | - | - | - | - |
+| Field | RSVD | RSVD | RSVD | RSVD | RSVD | ErrChPwrUp | RSVD | RSVD |
+| Reset | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 1 |
 | Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
-| Bitfield   |   Bits | Description                    | Decode                                      |
-|------------|--------|--------------------------------|---------------------------------------------|
-| ErrChPwrUp |      2 | Error Channel Power Up control | 0x0: Automatic control 0x1: Force always on |
+| Bitfield | Bits | Description | Decode |
+| - | - | - | - |
+| ErrChPwrUp | 2 | Error Channel Power Up control | 0x0: Automatic control 0x1: Force always on |
 
 ## MAX96714/MAX96714F/MAX96714RERRATA SHEET
 
-| Register   | Default   | Workaround   | Description                   |
-|------------|-----------|--------------|-------------------------------|
-| 0x1449     | 0xF1      | 0xF5         | Force Error Channel always on |
+| Register | Default | Workaround | Description |
+| - | - | - | - |
+| 0x1449 | 0xF1 | 0xF5 | Force Error Channel always on |
 
 These register writes must be performed immediately after every power-up and device reset. Receiver optimization and all other functions are not impacted by this workaround. Total current increase is insignificant and does not impact the EC table values.
 
@@ -187,18 +187,18 @@ No silicon fix is planned
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE    | DESCRIPTION                                                                                                                                                | PAGES CHANGED   |
-|-------------------|------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | January 27, 2021 | Initial release                                                                                                                                            | -               |
-|                 1 | March 5, 2021    | Add #6 'Periodic Register CRC- Intermittent CRC read out'                                                                                                  | 2               |
-|                 2 | June 14, 2021    | Add #7 'Video lock after GMSL link relock - In Tunnel mode                                                                                                 | 3               |
-|                 3 | July 20, 2021    | Use the latest format                                                                                                                                      | All             |
-|                 4 | July 30, 2021    | Update after the review meeting 1. Remove item #2 - MFP2 is not MS 2. Remove item #3 - Input Jitter change Both items has been included in the datasheet . | 1               |
-|                 5 | August 11, 2021  | Update the title and item #1                                                                                                                               | 1               |
-|                 6 | 1/22             | Added' After executing Sleep/Wake sequence, RESET_ALL puts part into Sleep state'                                                                          | 3               |
-|                 7 | 5/23             | Added ErrChPwrUp for 6G robustness                                                                                                                         | 3               |
-|                 8 | 7/23             | Changed Datasheet rev to 2 (no other changes)                                                                                                              | 1               |
-|                 9 | 3/24             | Added Item 8 Mipi TX glitch                                                                                                                                | 4               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | January 27, 2021 | Initial release | - |
+| 1 | March 5, 2021 | Add #6 'Periodic Register CRC- Intermittent CRC read out' | 2 |
+| 2 | June 14, 2021 | Add #7 'Video lock after GMSL link relock - In Tunnel mode | 3 |
+| 3 | July 20, 2021 | Use the latest format | All |
+| 4 | July 30, 2021 | Update after the review meeting 1. Remove item #2 - MFP2 is not MS 2. Remove item #3 - Input Jitter change Both items has been included in the datasheet . | 1 |
+| 5 | August 11, 2021 | Update the title and item #1 | 1 |
+| 6 | 1/22 | Added' After executing Sleep/Wake sequence, RESET_ALL puts part into Sleep state' | 3 |
+| 7 | 5/23 | Added ErrChPwrUp for 6G robustness | 3 |
+| 8 | 7/23 | Changed Datasheet rev to 2 (no other changes) | 1 |
+| 9 | 3/24 | Added Item 8 Mipi TX glitch | 4 |
 
 Information furnished by Analog Devices is believed to be accurate and reliable. However, no responsibility is assumed by Analog Devices for its use, nor for any infringements of patents or other rights of third parties that may result from its use. Specifications subject to change without notice. No license is granted by implication or otherwise under any patent or patent rights of Analog Devices. Trademarks and registered trademarks are the property of their respective owners.
 

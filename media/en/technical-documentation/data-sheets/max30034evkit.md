@@ -50,11 +50,11 @@ To  measure  the  current  which  flows  into  the  DUT  an inductive current pr
 
 ## Table 1. Typical Defibrillation Tester Settings
 
-| High Voltage      | 5000V               |
-|-------------------|---------------------|
-| Inductor          | 500µH, 10Ω          |
-| Polarity          | Postive or Negative |
-| Output Resistance | 50Ω                 |
+| High Voltage | 5000V |
+| - | - |
+| Inductor | 500µH, 10Ω |
+| Polarity | Postive or Negative |
+| Output Resistance | 50Ω |
 
 Figure 2. Clamp Voltage and Current vs. Time.
 
@@ -104,31 +104,31 @@ Note: Board cleanliness is paramount, both to protect against failures and to ge
 
 ## Table 2. Connectors
 
-| NAME   | DESCRIPTION                            |
-|--------|----------------------------------------|
-| J1     | 1000:1 high voltage output. 1V = 1000V |
-| JVIN1  | Jumper to connect TP5 to VIN1          |
-| JVIN2  | Jumper to connect TP6 to VIN2          |
-| JVIN3  | Jumper to connect TP7 to VIN3          |
-| JVIN4  | Jumper to connect TP8 to VIN4          |
+| NAME | DESCRIPTION |
+| - | - |
+| J1 | 1000:1 high voltage output. 1V = 1000V |
+| JVIN1 | Jumper to connect TP5 to VIN1 |
+| JVIN2 | Jumper to connect TP6 to VIN2 |
+| JVIN3 | Jumper to connect TP7 to VIN3 |
+| JVIN4 | Jumper to connect TP8 to VIN4 |
 
 ## Table 3. Test Points
 
-| NAME    | DESCRIPTION                                          |
-|---------|------------------------------------------------------|
-| TP1     | High-voltage input from high-voltage pulse generator |
-| TP2     | Ground return to high-voltage pulse generator        |
-| TP3     | 1000:1 high voltage output. 1V = 1000V               |
-| TP4     | IEC60601-2-27 compliant input to DUT                 |
-| TP5     | Clamp input 1 when JVIN1 jumper installed            |
-| TP6     | Clamp input 2 when JVIN2 jumper installed            |
-| TP7     | Clamp input 3 when JVIN3 jumper installed            |
-| TP8     | Clamp input 4 when JVIN4 jumper installed            |
-| VIN_TP  | High voltage node test point                         |
-| VIN1_TP | MAX30034 clamp 1 input, U1-P1                        |
-| VIN2_TP | MAX30034 clamp 2 input, U1-P4                        |
-| VIN3_TP | MAX30034 clamp 3 input, U1-P5                        |
-| VIN4_TP | MAX30034 clamp 4 input, U1-P8                        |
+| NAME | DESCRIPTION |
+| - | - |
+| TP1 | High-voltage input from high-voltage pulse generator |
+| TP2 | Ground return to high-voltage pulse generator |
+| TP3 | 1000:1 high voltage output. 1V = 1000V |
+| TP4 | IEC60601-2-27 compliant input to DUT |
+| TP5 | Clamp input 1 when JVIN1 jumper installed |
+| TP6 | Clamp input 2 when JVIN2 jumper installed |
+| TP7 | Clamp input 3 when JVIN3 jumper installed |
+| TP8 | Clamp input 4 when JVIN4 jumper installed |
+| VIN_TP | High voltage node test point |
+| VIN1_TP | MAX30034 clamp 1 input, U1-P1 |
+| VIN2_TP | MAX30034 clamp 2 input, U1-P4 |
+| VIN3_TP | MAX30034 clamp 3 input, U1-P5 |
+| VIN4_TP | MAX30034 clamp 4 input, U1-P8 |
 
 │
 
@@ -138,21 +138,21 @@ Evaluates: MAX30034
 
 ## MAX30034 EV Bill of Materials
 
-| PART                                             |   QTY | DESCRIPTION                                                                                                            |
-|--------------------------------------------------|-------|------------------------------------------------------------------------------------------------------------------------|
-| GND, VIN                                         |     2 | CONNECTOR;MALE;THROUGHHOLE;HIGHPOWERPCBSERIES45AMP;STRAIGHT;1PIN                                                       |
-| GND1-GND4                                        |     4 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
-| J1                                               |     1 | CONNECTOR; FEMALE; THROUGH HOLE; BNC JACK; STRAIGHT; 5PINS                                                             |
-| JVIN1-JVIN4                                      |     4 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                              |
-| R1A, R1B, R1C, R1D, R1E, R1F, R1G, R1H, R1J, R1K |    10 | RESISTOR; THROUGH HOLE-RADIAL LEAD; 10K OHM; 1%; 100PPM; 1W; THICK FILM                                                |
-| R2, R13                                          |     2 | RESISTOR; THROUGH HOLE-RADIAL LEAD; 100K OHM; 1%; 100PPM; 1W; THICK FILM                                               |
-| R3                                               |     1 | RESISTOR; 2512; 49.9 OHM; 0.1%; 25PPM; 2.5W; THIN FILM                                                                 |
-| TP3, VIN_TP, VIN1_TP-VIN4_TP                     |     6 | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE;                                                                     |
-| HOUSING1                                         |     1 | CONNECTOR; FEMALE; RED; THROUGH HOLE; POWERPOLE CONNECTOR; STRAIGHT; 1PIN                                              |
-| HOUSING2                                         |     1 | CONNECTOR; FEMALE; WHITE; THROUGH HOLE; POWERPOLE CONNECTOR; STRAIGHT; 1PIN                                            |
-| MTH1-MTH4                                        |     4 | KIT; ASSY-STANDOFF 3/8IN; 1PC. STANDOFF/FEM/HEX/4-40IN/(3/8IN)/NYLON; 1PC. SCREW/SLOT/PAN/4-40IN/(3/8IN)/NYLON         |
-| R4-R12                                           |     0 | RESISTOR; THROUGH HOLE-AXIAL LEAD; 100 OHM; 10%; -1300PPM; 2W; CE- RAMIC COMPOSITION                                   |
-| PCB                                              |     1 | PCB Board:MAX3003X EVALUATION KIT                                                                                      |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| GND, VIN | 2 | CONNECTOR;MALE;THROUGHHOLE;HIGHPOWERPCBSERIES45AMP;STRAIGHT;1PIN |
+| GND1-GND4 | 4 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
+| J1 | 1 | CONNECTOR; FEMALE; THROUGH HOLE; BNC JACK; STRAIGHT; 5PINS |
+| JVIN1-JVIN4 | 4 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| R1A, R1B, R1C, R1D, R1E, R1F, R1G, R1H, R1J, R1K | 10 | RESISTOR; THROUGH HOLE-RADIAL LEAD; 10K OHM; 1%; 100PPM; 1W; THICK FILM |
+| R2, R13 | 2 | RESISTOR; THROUGH HOLE-RADIAL LEAD; 100K OHM; 1%; 100PPM; 1W; THICK FILM |
+| R3 | 1 | RESISTOR; 2512; 49.9 OHM; 0.1%; 25PPM; 2.5W; THIN FILM |
+| TP3, VIN_TP, VIN1_TP-VIN4_TP | 6 | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; |
+| HOUSING1 | 1 | CONNECTOR; FEMALE; RED; THROUGH HOLE; POWERPOLE CONNECTOR; STRAIGHT; 1PIN |
+| HOUSING2 | 1 | CONNECTOR; FEMALE; WHITE; THROUGH HOLE; POWERPOLE CONNECTOR; STRAIGHT; 1PIN |
+| MTH1-MTH4 | 4 | KIT; ASSY-STANDOFF 3/8IN; 1PC. STANDOFF/FEM/HEX/4-40IN/(3/8IN)/NYLON; 1PC. SCREW/SLOT/PAN/4-40IN/(3/8IN)/NYLON |
+| R4-R12 | 0 | RESISTOR; THROUGH HOLE-AXIAL LEAD; 100 OHM; 10%; -1300PPM; 2W; CE- RAMIC COMPOSITION |
+| PCB | 1 | PCB Board:MAX3003X EVALUATION KIT |
 
 Evaluates: MAX30034
 
@@ -182,8 +182,8 @@ Bottom
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX30034EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -194,9 +194,9 @@ Evaluates: MAX30034
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/16            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

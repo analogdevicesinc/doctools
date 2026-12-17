@@ -127,14 +127,14 @@ Evaluates: MAX44291
 
 ## . Table 1. Jumper Descriptions (JU1-JU3)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                     |
-|----------|------------------|-----------------------------------------------------------------|
-| JU1      | Pin 1            | Disconnects INAM from GND.                                      |
-| JU1      | 1-2*             | Connects INA- to GND through R1 for noninverting configuration. |
-| JU2      | Pin 1*           | Disconnects INAP from GND.                                      |
-| JU2      | 1-2              | Connects INA+ to GND through R2.                                |
-| JU3      | 1-2              | Connect SHDN to VDD to place the device into shutdown mode.     |
-| JU3      | 2-3*             | Connect SHDN to GND to place into normal operation.             |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Pin 1 | Disconnects INAM from GND. |
+| JU1 | 1-2* | Connects INA- to GND through R1 for noninverting configuration. |
+| JU2 | Pin 1* | Disconnects INAP from GND. |
+| JU2 | 1-2 | Connects INA+ to GND through R2. |
+| JU3 | 1-2 | Connect SHDN to VDD to place the device into shutdown mode. |
+| JU3 | 2-3* | Connect SHDN to GND to place into normal operation. |
 
 * Default position.
 
@@ -164,8 +164,8 @@ Evaluates: MAX44291
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX44291EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -174,9 +174,9 @@ Evaluates: MAX44291
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-8-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

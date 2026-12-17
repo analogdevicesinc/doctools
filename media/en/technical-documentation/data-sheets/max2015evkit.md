@@ -5,26 +5,26 @@ The MAX2015 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|---------------|-------|------------------------------------------------------------------------------|
-| C1, C2        |     2 | 680pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H681J           |
-| C3, C5        |     2 | 100pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H101J           |
-| C4, C6        |     2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K          |
-| C7            |     1 | 10µF ±10%,16V tantalum capacitor (C case) AVX TAJC106K016R                   |
-| C8            |     0 | Not installed (0603)                                                         |
-| J1-J4         |     4 | PC board edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
-| R1-R5         |     5 | 0 Ω (0603) resistors                                                         |
-| R6, R7        |     0 | Not installed (0603)                                                         |
-| TP1           |     1 | Large test point for 0.062in PC board (red) Mouser 151-107 or equivalent     |
-| TP2           |     1 | Large test point for 0.062in PC board (black) Mouser 151-103 or equivalent   |
-| U1            |     1 | MAX2015EUA-T                                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 680pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H681J |
+| C3, C5 | 2 | 100pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H101J |
+| C4, C6 | 2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C7 | 1 | 10µF ±10%,16V tantalum capacitor (C case) AVX TAJC106K016R |
+| C8 | 0 | Not installed (0603) |
+| J1-J4 | 4 | PC board edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
+| R1-R5 | 5 | 0 Ω (0603) resistors |
+| R6, R7 | 0 | Not installed (0603) |
+| TP1 | 1 | Large test point for 0.062in PC board (red) Mouser 151-107 or equivalent |
+| TP2 | 1 | Large test point for 0.062in PC board (black) Mouser 151-103 or equivalent |
+| U1 | 1 | MAX2015EUA-T |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | WEBSITE                   |
-|------------|--------------|---------------------------|
-| Johnson    | 507-833-8822 | www.johnsoncomponents.com |
-| Murata     | 770-436-1300 | www.murata.com            |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Johnson | 507-833-8822 | www.johnsoncomponents.com |
+| Murata | 770-436-1300 | www.murata.com |
 
 ## Connections and Setup
 
@@ -56,9 +56,9 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Ordering Information
 
-| PART         | TEMP RANGE     | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX2015EVKIT | -40°C to +85°C | 8 µMAX       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2015EVKIT | -40°C to +85°C | 8 µMAX |
 
 ## Quick Start
 

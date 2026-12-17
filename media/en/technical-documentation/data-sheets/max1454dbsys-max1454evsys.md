@@ -43,57 +43,57 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## MAX1454 Master Board
 
-| DESIGNATION             |   QTY | DESCRIPTION                                             |
-|-------------------------|-------|---------------------------------------------------------|
-| L1                      |     1 | Ferrite bead (0603) TDK MMZ1608R301A                    |
-| L2                      |     1 | 22 F H, 0.11 I , 300mA inductor Coilcraft DS1608C-223ML |
-| LED1, LED2              |     2 | Red LEDs (0603) Panasonic LNJ208R8ARA                   |
-| Q1, Q2                  |     2 | Power MOSFETs (8 SO) Fairchild FDS8958B                 |
-| Q3                      |     1 | 60V, 200mA n-channel MOSFET (3 SOT23)                   |
-| R1                      |     1 | 390k I Q 5% resistor (0603)                             |
-| R2                      |     1 | 470 I Q 5% resistor (0603)                              |
-| R3, R4                  |     2 | 27 I Q 5% resistors (0603)                              |
-| R5                      |     1 | 1.5k I Q 5% resistor (0603)                             |
-| R6                      |     1 | 2.2k I Q 5% resistor (0603)                             |
-| R7                      |     1 | 10k I Q 5% resistor (0603)                              |
-| R8-R12                  |     0 | Not installed, resistors- short (PC trace) (0603)       |
-| R13, R14, R15, R22, R28 |     5 | 100k I Q 5% resistors (0603)                            |
-| R16-R19, R24, R27, R30  |     7 | 10k I Q 1% resistors (0603)                             |
-| R20                     |     1 | 14k I Q 1% resistor (0603)                              |
-| R23                     |     1 | 16.5k I Q 1% resistor (0603)                            |
-| R21, R29                |     2 | 30k I Q 1% resistors (0603)                             |
-| R25                     |     1 | 1M I Q 5% resistor (0603)                               |
-| R26                     |     1 | 34k I Q 1% resistor (0603)                              |
-| R31, R32                |     2 | 1k I Q 5% resistors (0603)                              |
-| R33                     |     1 | 510 I Q 5% resistor (0603)                              |
-| RESET                   |     1 | Normally closed pushbutton                              |
-| RL1-RL5                 |     5 | Ultra-reed relays                                       |
-| U1, U2, U5              |     3 | Level translators (14 TSSOP) Maxim MAX3379EEUD+         |
-| U3                      |     1 | 16-bit ADC (20 SSOP) Maxim MAX1134BCAP+                 |
-| U4                      |     1 | 2.048V voltage reference (8 SO) Maxim MAX6126AASA21+    |
-| U6, U22                 |     2 | Level translators (14 TSSOP) Maxim MAX3390EEUD+         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | Ferrite bead (0603) TDK MMZ1608R301A |
+| L2 | 1 | 22 F H, 0.11 I , 300mA inductor Coilcraft DS1608C-223ML |
+| LED1, LED2 | 2 | Red LEDs (0603) Panasonic LNJ208R8ARA |
+| Q1, Q2 | 2 | Power MOSFETs (8 SO) Fairchild FDS8958B |
+| Q3 | 1 | 60V, 200mA n-channel MOSFET (3 SOT23) |
+| R1 | 1 | 390k I Q 5% resistor (0603) |
+| R2 | 1 | 470 I Q 5% resistor (0603) |
+| R3, R4 | 2 | 27 I Q 5% resistors (0603) |
+| R5 | 1 | 1.5k I Q 5% resistor (0603) |
+| R6 | 1 | 2.2k I Q 5% resistor (0603) |
+| R7 | 1 | 10k I Q 5% resistor (0603) |
+| R8-R12 | 0 | Not installed, resistors- short (PC trace) (0603) |
+| R13, R14, R15, R22, R28 | 5 | 100k I Q 5% resistors (0603) |
+| R16-R19, R24, R27, R30 | 7 | 10k I Q 1% resistors (0603) |
+| R20 | 1 | 14k I Q 1% resistor (0603) |
+| R23 | 1 | 16.5k I Q 1% resistor (0603) |
+| R21, R29 | 2 | 30k I Q 1% resistors (0603) |
+| R25 | 1 | 1M I Q 5% resistor (0603) |
+| R26 | 1 | 34k I Q 1% resistor (0603) |
+| R31, R32 | 2 | 1k I Q 5% resistors (0603) |
+| R33 | 1 | 510 I Q 5% resistor (0603) |
+| RESET | 1 | Normally closed pushbutton |
+| RL1-RL5 | 5 | Ultra-reed relays |
+| U1, U2, U5 | 3 | Level translators (14 TSSOP) Maxim MAX3379EEUD+ |
+| U3 | 1 | 16-bit ADC (20 SSOP) Maxim MAX1134BCAP+ |
+| U4 | 1 | 2.048V voltage reference (8 SO) Maxim MAX6126AASA21+ |
+| U6, U22 | 2 | Level translators (14 TSSOP) Maxim MAX3390EEUD+ |
 
-| DESIGNATION                                                          |   QTY | DESCRIPTION                                                                 |
-|----------------------------------------------------------------------|-------|-----------------------------------------------------------------------------|
-| C1-C4, C13-C16, C19, C20, C21, C24, C41-C44, C48, C52, C54, C55, C58 |    21 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M      |
-| C5, C6, C11, C17, C18, C45, C46, C56, C57                            |     9 | 1 F F 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C105K          |
-| C7, C8,C9, C12, C23, C25-C29, C33, C34, C37, C53                     |    14 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K         |
-| C10, C38, C39, C40, C47, C51                                         |     6 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J475K     |
-| C22                                                                  |     1 | 220 F F, 10V electrolytic capacitor Panasonic ECE-A1AKA221                  |
-| C30                                                                  |     1 | 0.033 F F Q 10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
-| C31, C32                                                             |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J          |
-| C35, C36                                                             |     2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J          |
-| C49, C50                                                             |     2 | 47 F F Q 20%, 6.3V capacitors (B1) SANYO 6TPC47MB                           |
-| D1, D2                                                               |     2 | 20V, 500mA Schottky diodes (SOD882)                                         |
-| DGND                                                                 |     1 | Black test point                                                            |
-| DVDD                                                                 |     1 | Red test point                                                              |
-| J1                                                                   |     1 | USB type-B right-angle PC-mount receptacle                                  |
-| J2                                                                   |     1 | 2 x 10 right-angle female connector                                         |
-| J3                                                                   |     1 | Single-row, 4-pin header                                                    |
-| JTAG1                                                                |     1 | Dual-row, 10-pin (2 x 5) JTAG header                                        |
-| JU1                                                                  |     1 | 3-pin header                                                                |
-| JU2, JU3, JU4, JU6, JU7                                              |     5 | 2-pin headers                                                               |
-| JU5                                                                  |     1 | 4-pin header                                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4, C13-C16, C19, C20, C21, C24, C41-C44, C48, C52, C54, C55, C58 | 21 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
+| C5, C6, C11, C17, C18, C45, C46, C56, C57 | 9 | 1 F F 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C105K |
+| C7, C8,C9, C12, C23, C25-C29, C33, C34, C37, C53 | 14 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C10, C38, C39, C40, C47, C51 | 6 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J475K |
+| C22 | 1 | 220 F F, 10V electrolytic capacitor Panasonic ECE-A1AKA221 |
+| C30 | 1 | 0.033 F F Q 10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
+| C31, C32 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C35, C36 | 2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| C49, C50 | 2 | 47 F F Q 20%, 6.3V capacitors (B1) SANYO 6TPC47MB |
+| D1, D2 | 2 | 20V, 500mA Schottky diodes (SOD882) |
+| DGND | 1 | Black test point |
+| DVDD | 1 | Red test point |
+| J1 | 1 | USB type-B right-angle PC-mount receptacle |
+| J2 | 1 | 2 x 10 right-angle female connector |
+| J3 | 1 | Single-row, 4-pin header |
+| JTAG1 | 1 | Dual-row, 10-pin (2 x 5) JTAG header |
+| JU1 | 1 | 3-pin header |
+| JU2, JU3, JU4, JU6, JU7 | 5 | 2-pin headers |
+| JU5 | 1 | 4-pin header |
 
 <!-- image -->
 
@@ -107,61 +107,61 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## MAX1454 Master Board (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                        |
-|---------------|-------|----------------------------------------------------|
-| Y1            |     1 | 20MHz crystal Hong Kong X'tals SSM20000N1HK188F0-0 |
-| Y2            |     1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0  |
-| Y3            |     0 | Not installed, crystal                             |
-| -             |     4 | 0.250in x 0.625in 4-40 round nylon spacers         |
-| -             |     4 | 4-40 x 0.375in nylon machine screws                |
-| -             |     1 | USB high-speed A-to-B cables 5ft (1.5m)            |
-| -             |     7 | Shunts                                             |
-| -             |     1 | PCB: MAX1454 MASTER BOARD                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Y1 | 1 | 20MHz crystal Hong Kong X'tals SSM20000N1HK188F0-0 |
+| Y2 | 1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0 |
+| Y3 | 0 | Not installed, crystal |
+| - | 4 | 0.250in x 0.625in 4-40 round nylon spacers |
+| - | 4 | 4-40 x 0.375in nylon machine screws |
+| - | 1 | USB high-speed A-to-B cables 5ft (1.5m) |
+| - | 7 | Shunts |
+| - | 1 | PCB: MAX1454 MASTER BOARD |
 
 ## MAX1454 Daughter Board
 
-| DESIGNATION   |   QTY | DESCRIPTION                                      |
-|---------------|-------|--------------------------------------------------|
-| R1            |     1 | 100k I Q 5% resistor (0603)                      |
-| R2            |     1 | 30k I Q 1% resistor (0603)                       |
-| R3            |     1 | 10k I Q 1% resistor (0603)                       |
-| R4            |     1 | 1k I Q 5% resistor (0603)                        |
-| RL1, RL2      |     2 | Ultra-reed relays                                |
-| U1            |     1 | Logic buffer (20 TSSOP) Fairchild 74VHCT244AMTCX |
-| U2            |     1 | Logic inverter (6 SC70) NXP Semi 74LVC2G04GW     |
-| U3            |     1 | 4-bit adder (16 SSOP) NXP Semi 74HC283           |
-| U4, U5        |     2 | 4-bit comparators (16 SSOP) NXP Semi 74HCT85DB   |
-| U6            |     1 | LDO (16 TSSOP-EP) Maxim MAX1793EUE18+            |
-| -             |     4 | 0.250in x 0.625in, 4-40 round nylon spacers      |
-| -             |     4 | 4-40 x 0.375in nylon machine screws              |
-| -             |     1 | Shunts                                           |
-| -             |     1 | PCB: MAX1454 DAUGHTER BOARD                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 100k I Q 5% resistor (0603) |
+| R2 | 1 | 30k I Q 1% resistor (0603) |
+| R3 | 1 | 10k I Q 1% resistor (0603) |
+| R4 | 1 | 1k I Q 5% resistor (0603) |
+| RL1, RL2 | 2 | Ultra-reed relays |
+| U1 | 1 | Logic buffer (20 TSSOP) Fairchild 74VHCT244AMTCX |
+| U2 | 1 | Logic inverter (6 SC70) NXP Semi 74LVC2G04GW |
+| U3 | 1 | 4-bit adder (16 SSOP) NXP Semi 74HC283 |
+| U4, U5 | 2 | 4-bit comparators (16 SSOP) NXP Semi 74HCT85DB |
+| U6 | 1 | LDO (16 TSSOP-EP) Maxim MAX1793EUE18+ |
+| - | 4 | 0.250in x 0.625in, 4-40 round nylon spacers |
+| - | 4 | 4-40 x 0.375in nylon machine screws |
+| - | 1 | Shunts |
+| - | 1 | PCB: MAX1454 DAUGHTER BOARD |
 
-| DESIGNATION             |   QTY | DESCRIPTION                                      |
-|-------------------------|-------|--------------------------------------------------|
-| U7, U8, U16, U24        |     4 | Logic inverters (SOT363)                         |
-| U9                      |     1 | SRAM (48 TSOP)                                   |
-| U11                     |     1 | USB-to-UART converter (32 TQFP)                  |
-| U10                     |     1 | 93C46-type 3-wire EEPROM (8 SO)                  |
-| U12                     |     1 | Microcontroller (68 QFN-EP) Maxim MAXQ2000-RAX+  |
-| U13, U14, U15, U19, U21 |     5 | LDOs (16 TSSOP-EP) Maxim MAX1793EUE50+           |
-| U17, U18                |     2 | 4-bit comparators (16 SSOP)                      |
-| U20                     |     1 | Step-up regulator (8 F MAX M ) Maxim MAX1795EUA+ |
-| U23                     |     1 | Logic buffer (5 SC70)                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U7, U8, U16, U24 | 4 | Logic inverters (SOT363) |
+| U9 | 1 | SRAM (48 TSOP) |
+| U11 | 1 | USB-to-UART converter (32 TQFP) |
+| U10 | 1 | 93C46-type 3-wire EEPROM (8 SO) |
+| U12 | 1 | Microcontroller (68 QFN-EP) Maxim MAXQ2000-RAX+ |
+| U13, U14, U15, U19, U21 | 5 | LDOs (16 TSSOP-EP) Maxim MAX1793EUE50+ |
+| U17, U18 | 2 | 4-bit comparators (16 SSOP) |
+| U20 | 1 | Step-up regulator (8 F MAX M ) Maxim MAX1795EUA+ |
+| U23 | 1 | Logic buffer (5 SC70) |
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                            |
-|----------------|-------|------------------------------------------------------------------------|
-| C1, C3, C4, C5 |     4 | 1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K   |
-| C2, C7, C8     |     3 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
-| C6             |     1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
-| DVDD           |     1 | Red test point                                                         |
-| GND            |     1 | Black test point                                                       |
-| J1             |     1 | 2 x 10 right-angle male header                                         |
-| J2             |     1 | 2 x 10 right-angle female receptacle                                   |
-| J3             |     1 | Single-row 4-pin header                                                |
-| JU1            |     1 | 3-pin header Sullins PEC36SAAN                                         |
-| LED1           |     1 | Red LED (0603) Panasonic LNJ208R8ARA                                   |
-| Q1             |     1 | 60V, 200mA n-channel MOSFET (3 SOT23)                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C4, C5 | 4 | 1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K |
+| C2, C7, C8 | 3 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
+| C6 | 1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
+| DVDD | 1 | Red test point |
+| GND | 1 | Black test point |
+| J1 | 1 | 2 x 10 right-angle male header |
+| J2 | 1 | 2 x 10 right-angle female receptacle |
+| J3 | 1 | Single-row 4-pin header |
+| JU1 | 1 | 3-pin header Sullins PEC36SAAN |
+| LED1 | 1 | Red LED (0603) Panasonic LNJ208R8ARA |
+| Q1 | 1 | 60V, 200mA n-channel MOSFET (3 SOT23) |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -177,29 +177,29 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## MAX1454 EV Board
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                    |
-|---------------|-------|------------------------------------------------------------------------------------------------|
-| R1            |     0 | Not installed, resistor-short (PC trace) (0603)                                                |
-| S1            |     0 | Not installed, pressure sensor                                                                 |
-| S2            |     1 | 8-pin DIL header                                                                               |
-| U1            |     1 | Precision sensor signal conditioner with overvoltage protection (16 TSSOP) Maxim MAX1454AUE/V+ |
-| -             |     1 | 3ft cable (4 pin)                                                                              |
-| -             |     4 | 0.250in x 0.625in, 4-40 Aluminum spacers                                                       |
-| -             |     4 | 4-40 x 0.375in steel jack screws                                                               |
-| -             |     1 | PCB: MAX1454 EVALUATION KIT                                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 0 | Not installed, resistor-short (PC trace) (0603) |
+| S1 | 0 | Not installed, pressure sensor |
+| S2 | 1 | 8-pin DIL header |
+| U1 | 1 | Precision sensor signal conditioner with overvoltage protection (16 TSSOP) Maxim MAX1454AUE/V+ |
+| - | 1 | 3ft cable (4 pin) |
+| - | 4 | 0.250in x 0.625in, 4-40 Aluminum spacers |
+| - | 4 | 4-40 x 0.375in steel jack screws |
+| - | 1 | PCB: MAX1454 EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Coilcraft, Inc.                        | 847-639-6400 | www.coicraft.com            |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft, Inc. | 847-639-6400 | www.coicraft.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| SANYO Electric Co., Ltd.               | 619-661-6835 | www.sanyo.com               |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| SANYO Electric Co., Ltd. | 619-661-6835 | www.sanyo.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -207,15 +207,15 @@ Indicate that you are using the MAX1454 when contacting these component supplier
 
 ## MAX1454 EV System Files
 
-| FILE                    | DESCRIPTION                                   |
-|-------------------------|-----------------------------------------------|
-| INSTALL.EXE             | Installs the EV system files on your computer |
-| MAX1454.EXE             | Application program                           |
-| MAX1454_DLL.dll         | MAX1454 DLL library file                      |
-| CMODCOMM.dll            | CMODCOMM library file                         |
-| CDM20600.EXE            | Installs the USB device driver                |
-| UNINSTALL.EXE           | Uninstalls the EV system software             |
-| USB_Driver_Help_200.PDF | USB driver installation help file             |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV system files on your computer |
+| MAX1454.EXE | Application program |
+| MAX1454_DLL.dll | MAX1454 DLL library file |
+| CMODCOMM.dll | CMODCOMM library file |
+| CDM20600.EXE | Installs the USB device driver |
+| UNINSTALL.EXE | Uninstalls the EV system software |
+| USB_Driver_Help_200.PDF | USB driver installation help file |
 
 <!-- image -->
 
@@ -230,16 +230,16 @@ Note: In  the  following  sections,  software-related  items are  identified  by
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| C1            |     1 | 1 F F Q 10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C105K       |
-| C2            |     0 | Not installed, ceramic capacitor (0603)                                |
-| C3            |     1 | 0.01 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C103K |
-| C4, C5        |     2 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K    |
-| D1            |     0 | Not installed, Schottky diode                                          |
-| J1            |     1 | Single-row 4-pin header                                                |
-| J2, J3        |     2 | Single-row 8-pin headers                                               |
-| JU1           |     0 | Not installed, 2-pin header-Short (PC trace)                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1 F F Q 10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C105K |
+| C2 | 0 | Not installed, ceramic capacitor (0603) |
+| C3 | 1 | 0.01 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C103K |
+| C4, C5 | 2 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K |
+| D1 | 0 | Not installed, Schottky diode |
+| J1 | 1 | Single-row 4-pin header |
+| J2, J3 | 2 | Single-row 8-pin headers |
+| JU1 | 0 | Not installed, 2-pin header-Short (PC trace) |
 
 ## MAX1454 Evaluation System
 
@@ -261,30 +261,30 @@ The EV system is fully assembled and tested. Follow the steps below to verify bo
 
 ## Table 1. Master Board Jumper Settings (JU1-JU7)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                |
-|----------|------------------|----------------------------------------------------------------------------|
-| JU1      | 1-2*             | EV system powered by the USB.                                              |
-| JU1      | 2-3              | Connect an external 5V supply to the DVDD and DGND connector.              |
-| JU2      | 1-2*             | The on-board LDO (U13) provides 3V output to the EV system.                |
-| JU2      | Open             | Disconnects the output of the on-board LDO (U13).                          |
-| JU3      | 1-2*             | The on-board LDO (U14) provides 2.5V output to the EV system.              |
-| JU3      | Open             | Disconnects the output of the on-board LDO (U14).                          |
-| JU4      | 1-2*             | The on-board LDO (U15) provides 5V output to the EV system.                |
-| JU4      | Open             | Disconnects the output of the on-board LDO (U15).                          |
-| JU5      | 1-2              | Selects 3.3V to connect to the VDDX of the active device.                  |
-| JU5      | 1-3              | Selects EXT_VDD to connect to the VDDX of the active device.               |
-| JU5      | 1-4*             | Selects 5V to connect to the VDDX of the active device.                    |
-| JU6      | 1-2*             | The 3.3V output of the on-board LDO (U19) connects to pin 2 of jumper JU5. |
-| JU6      | Open             | Disconnects the output of the on-board LDO (U19).                          |
-| JU7      | 1-2*             | The 5V output of the on-board LDO (U21) connects to pin 1 of jumper JU5.   |
-| JU7      | 2-3              | Disconnects the output of the on-board LDO (U21).                          |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | EV system powered by the USB. |
+| JU1 | 2-3 | Connect an external 5V supply to the DVDD and DGND connector. |
+| JU2 | 1-2* | The on-board LDO (U13) provides 3V output to the EV system. |
+| JU2 | Open | Disconnects the output of the on-board LDO (U13). |
+| JU3 | 1-2* | The on-board LDO (U14) provides 2.5V output to the EV system. |
+| JU3 | Open | Disconnects the output of the on-board LDO (U14). |
+| JU4 | 1-2* | The on-board LDO (U15) provides 5V output to the EV system. |
+| JU4 | Open | Disconnects the output of the on-board LDO (U15). |
+| JU5 | 1-2 | Selects 3.3V to connect to the VDDX of the active device. |
+| JU5 | 1-3 | Selects EXT_VDD to connect to the VDDX of the active device. |
+| JU5 | 1-4* | Selects 5V to connect to the VDDX of the active device. |
+| JU6 | 1-2* | The 3.3V output of the on-board LDO (U19) connects to pin 2 of jumper JU5. |
+| JU6 | Open | Disconnects the output of the on-board LDO (U19). |
+| JU7 | 1-2* | The 5V output of the on-board LDO (U21) connects to pin 1 of jumper JU5. |
+| JU7 | 2-3 | Disconnects the output of the on-board LDO (U21). |
 
 ## Table 2. Daughter Board Jumper Settings (JU1)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                   |
-|----------|------------------|---------------------------------------------------------------|
-| JU1      | 1-2*             | Daughter board powered by master board                        |
-| JU1      | 2-3              | Connect an external 5.5V supply to the DVDD and GND connector |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Daughter board powered by master board |
+| JU1 | 2-3 | Connect an external 5.5V supply to the DVDD and GND connector |
 
 <!-- image -->
 
@@ -477,10 +477,10 @@ On  the Sensor  Definition tab  sheet  (Figure  7),  fill  out the required info
 
 ## Table 3. Sensor Definition Equations
 
-| PARAMETER   | EQUATION                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-|-------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| FSODAC      | In Voltage Excitation Mode: VBDR FSODAC 65535 VDDX = × In Current Excitation Mode: 4 9 CMRATIO (FSOTCDAC VBDR 3.5 10 ) RBDR 3.9321 10 VBDR FSODAC 2 CMRATIO RBDR VDDX × × + × × + × × = × × × If the calculated FSODAC is negative, set FSODAC = 0. If the calculated FSODAC is greater than 65535, set FSODAC = 65535. CMRATIO: See CMRATIO equation FSOTCDAC: See FSOTCDAC equation VBDR (V) is the Target Bridge Excitation voltage specified by user RBDR ( I ) is the sensor Bridge Resistance specified by user VDDX (V) is the External Supply Voltage specified by user                                     |
-| FSOTCDAC    | In Voltage Excitation Mode: FSOTCDAC 0 = In Current Excitation Mode: TCi TCR 393210 Ri FSOTCDAC 1 TCS CMRATIO RBDR - × = - × ×       If TCS and/or TCR is not specified, set FSOTCDAC = 0 If the calculated FSOTCDAC is negative, set FSOTCDAC = 0. If the calculated FSOTCDAC is greater than 65535, set FSOTCDAC = 65535. TCi = 600 ppm/ N C Ri = 10k I CMRATIO: See CMRATIO equation RBDR ( I ) is the sensor Bridge Resistance specified by user TCR (ppm/ N C) and TCS (ppm/ N C ) are sensor's temperature coefficient of the sensor Bridge Resistance and Sensitivity, respectively, specified by user |
+| PARAMETER | EQUATION |
+| - | - |
+| FSODAC | In Voltage Excitation Mode: VBDR FSODAC 65535 VDDX = × In Current Excitation Mode: 4 9 CMRATIO (FSOTCDAC VBDR 3.5 10 ) RBDR 3.9321 10 VBDR FSODAC 2 CMRATIO RBDR VDDX × × + × × + × × = × × × If the calculated FSODAC is negative, set FSODAC = 0. If the calculated FSODAC is greater than 65535, set FSODAC = 65535. CMRATIO: See CMRATIO equation FSOTCDAC: See FSOTCDAC equation VBDR (V) is the Target Bridge Excitation voltage specified by user RBDR ( I ) is the sensor Bridge Resistance specified by user VDDX (V) is the External Supply Voltage specified by user |
+| FSOTCDAC | In Voltage Excitation Mode: FSOTCDAC 0 = In Current Excitation Mode: TCi TCR 393210 Ri FSOTCDAC 1 TCS CMRATIO RBDR - × = - × ×       If TCS and/or TCR is not specified, set FSOTCDAC = 0 If the calculated FSOTCDAC is negative, set FSOTCDAC = 0. If the calculated FSOTCDAC is greater than 65535, set FSOTCDAC = 65535. TCi = 600 ppm/ N C Ri = 10k I CMRATIO: See CMRATIO equation RBDR ( I ) is the sensor Bridge Resistance specified by user TCR (ppm/ N C) and TCS (ppm/ N C ) are sensor's temperature coefficient of the sensor Bridge Resistance and Sensitivity, respectively, specified by user |
 
 <!-- image -->
 
@@ -494,12 +494,12 @@ calculated  values  are  intended  to  bring  the  MAX1454 in  the  linear  rang
 
 ## Table 3. Sensor Definition Equations (continued)
 
-| PARAMETER   | EQUATION                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ODAC        | Virodac 0.744 IRO_Index VDDX input_offset sensor_offset VBDR desired_offset (input_offset Virodac) PGA_gain ODAC 65535 65535 VDDX VDDX 1000 VBDR OTCDAC VDDX = × × = × + × = × × × × - ×                         If the calculated ODAC is negative, set ODAC = 0. If the calculated ODAC is greater than 65535, set ODAC = 65535. IRO_index: See IRO Index equation VDDX (V) is External Supply Voltage specified by user Sensor_Offset (mV/V) is sensor offset specified by user Desired_Offset (V) is the target calibrated offset specified by user OTCDAC is value of OTCDAC specified by user VBDR (V) is the Target Bridge Excitation voltage specified by user |
-| IRO Index   | input_offset sensor_offset VBDR input_offset IRO% 100 VDDX 1000 IRO% IRO_index ( 1) ROUND 0.0744 = × = × × = - ×       If the calculated &#124;IRO_index&#124; is greater than 15, set &#124;IRO_index&#124; to 15. VDDX (V) is External Supply Voltage specified by user Sensor_Offset (mV/V) is sensor offset specified by user VBDR (V) is the Target Bridge Excitation voltage specified by user ROUND() function rounds the input value to the nearest integer                                                                                                                                                                                                                      |
-| PGA Index   | 1000 gain Desired_Span Sensitivity VBDR PGA_Index Select index of first valuelarger thangain from Table 7 inMAX1454 IC data sheet = × × = Desired_Span (V) is the target calibrated output span, specified by user Sensitivity (mV/V) is the sensor sensitivity, specified by user                                                                                                                                                                                                                                                                                                                                                                                                             |
-| CMRATIO     | Select CMRATIO from below, based on the value of RBDR CMRATIO Range 6 RBDR R 8k 12 4k P RBDR < 8k 18 2.7k P RBDR < 4k 30 RBDR < 2.7k RBDR ( I ) is the sensor Bridge Resistance specified by user                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| PARAMETER | EQUATION |
+| - | - |
+| ODAC | Virodac 0.744 IRO_Index VDDX input_offset sensor_offset VBDR desired_offset (input_offset Virodac) PGA_gain ODAC 65535 65535 VDDX VDDX 1000 VBDR OTCDAC VDDX = × × = × + × = × × × × - ×                         If the calculated ODAC is negative, set ODAC = 0. If the calculated ODAC is greater than 65535, set ODAC = 65535. IRO_index: See IRO Index equation VDDX (V) is External Supply Voltage specified by user Sensor_Offset (mV/V) is sensor offset specified by user Desired_Offset (V) is the target calibrated offset specified by user OTCDAC is value of OTCDAC specified by user VBDR (V) is the Target Bridge Excitation voltage specified by user |
+| IRO Index | input_offset sensor_offset VBDR input_offset IRO% 100 VDDX 1000 IRO% IRO_index ( 1) ROUND 0.0744 = × = × × = - ×       If the calculated &#124;IRO_index&#124; is greater than 15, set &#124;IRO_index&#124; to 15. VDDX (V) is External Supply Voltage specified by user Sensor_Offset (mV/V) is sensor offset specified by user VBDR (V) is the Target Bridge Excitation voltage specified by user ROUND() function rounds the input value to the nearest integer |
+| PGA Index | 1000 gain Desired_Span Sensitivity VBDR PGA_Index Select index of first valuelarger thangain from Table 7 inMAX1454 IC data sheet = × × = Desired_Span (V) is the target calibrated output span, specified by user Sensitivity (mV/V) is the sensor sensitivity, specified by user |
+| CMRATIO | Select CMRATIO from below, based on the value of RBDR CMRATIO Range 6 RBDR R 8k 12 4k P RBDR < 8k 18 2.7k P RBDR < 4k 30 RBDR < 2.7k RBDR ( I ) is the sensor Bridge Resistance specified by user |
 
 <!-- image -->
 
@@ -525,12 +525,12 @@ By default, the master board and the EV board are USB powered. To use an externa
 
 ## Table 4. Interpreter Return Values
 
-|   FUNCTION RETURN VALUE | DESCRIPTION                   |
-|-------------------------|-------------------------------|
-|                       0 | Board-connection error        |
-|                       1 | Command executed successfully |
-|                       2 | Syntax error                  |
-|                       3 | Communication error           |
+| FUNCTION RETURN VALUE | DESCRIPTION |
+| - | - |
+| 0 | Board-connection error |
+| 1 | Command executed successfully |
+| 2 | Syntax error |
+| 3 | Communication error |
 
 <!-- image -->
 
@@ -570,26 +570,26 @@ extern 'C' int \_\_stdcall \_\_declspec(dllexport) interpreter (char *cmd, char 
 
 ## Table 5. EV System-Related Commands
 
-| COMMAND (char *cmd)   | RETURN MESSAGE (char *msg)   | DESCRIPTION                                                                                                        | EXAMPLE          |
-|-----------------------|------------------------------|--------------------------------------------------------------------------------------------------------------------|------------------|
-| evsys_connect         | 'OK'/'Failed'                | Connect to the EV system                                                                                           | evsys_connect    |
-| evsys_disconnect      | 'OK'/'Failed'                | Disconnect from the EV system                                                                                      | evsys_disconnect |
-| select_board board#   | 'OK'/'Failed'                | Selects the active board board# (in decimal) board# 1 = master board board# 2 = first cascaded daughter board etc. | select_board 15  |
-| pwr_connect on/off    | 'OK'/'Failed'                | Turn on/off the power relay on the selected active board                                                           | pwr_connect on   |
-| dio_connect on/off    | 'OK'/'Failed'                | Turn on/off the DIO relay on the selected active board                                                             | dio_connect on   |
-| master_pwr on/off     | 'OK'/'Failed'                | Turn on/off the master power relay on the master board                                                             | master_pwr on    |
-| master_dio on/off     | 'OK'/'Failed'                | Turn on/off the master DIO relay on the master board                                                               | master_dio on    |
+| COMMAND (char *cmd) | RETURN MESSAGE (char *msg) | DESCRIPTION | EXAMPLE |
+| - | - | - | - |
+| evsys_connect | 'OK'/'Failed' | Connect to the EV system | evsys_connect |
+| evsys_disconnect | 'OK'/'Failed' | Disconnect from the EV system | evsys_disconnect |
+| select_board board# | 'OK'/'Failed' | Selects the active board board# (in decimal) board# 1 = master board board# 2 = first cascaded daughter board etc. | select_board 15 |
+| pwr_connect on/off | 'OK'/'Failed' | Turn on/off the power relay on the selected active board | pwr_connect on |
+| dio_connect on/off | 'OK'/'Failed' | Turn on/off the DIO relay on the selected active board | dio_connect on |
+| master_pwr on/off | 'OK'/'Failed' | Turn on/off the master power relay on the master board | master_pwr on |
+| master_dio on/off | 'OK'/'Failed' | Turn on/off the master DIO relay on the master board | master_dio on |
 
 ## Table 6. Read/Write Commands
 
-| COMMAND (char *cmd)                     | RETURN MESSAGE (char *msg)   | DESCRIPTION                                                              | EXAMPLE                              |
-|-----------------------------------------|------------------------------|--------------------------------------------------------------------------|--------------------------------------|
-| flash_read_byte addr                    | value /'Failed'              | Read a byte from flash at address addr (11-bit hex)                      | flash_read_byte 3ff                  |
-| flash_write_byte addr value             | 'OK'/'Failed'                | Write 1 byte of data ( value ) to the flash at address addr (11-bit hex) | flash_write_byte 016a ff             |
-| flash_read_page page_num                | 512-byte data /'Failed'      | Read a page of data from flash                                           | flash_read_page 1                    |
-| flash_write_page page_num 512_byte_data | 'OK'/'Failed'                | Write 512 bytes of data to the flash on page page_num                    | flash_wrt_page 1 0123456789abcdef... |
-| flash_page_erase page_ num              | 'OK'/'Failed'                | Erase a page on the flash                                                | flash_page_erase 1                   |
-| flash_erase                             | 'OK'/'Failed'                | Erase the whole flash                                                    | flash_erase                          |
+| COMMAND (char *cmd) | RETURN MESSAGE (char *msg) | DESCRIPTION | EXAMPLE |
+| - | - | - | - |
+| flash_read_byte addr | value /'Failed' | Read a byte from flash at address addr (11-bit hex) | flash_read_byte 3ff |
+| flash_write_byte addr value | 'OK'/'Failed' | Write 1 byte of data ( value ) to the flash at address addr (11-bit hex) | flash_write_byte 016a ff |
+| flash_read_page page_num | 512-byte data /'Failed' | Read a page of data from flash | flash_read_page 1 |
+| flash_write_page page_num 512_byte_data | 'OK'/'Failed' | Write 512 bytes of data to the flash on page page_num | flash_wrt_page 1 0123456789abcdef... |
+| flash_page_erase page_ num | 'OK'/'Failed' | Erase a page on the flash | flash_page_erase 1 |
+| flash_erase | 'OK'/'Failed' | Erase the whole flash | flash_erase |
 
 <!-- image -->
 
@@ -601,40 +601,40 @@ extern 'C' int \_\_stdcall \_\_declspec(dllexport) interpreter (char *cmd, char 
 
 Table 7. Register Read/Write Commands
 
-| COMMAND (char *cmd)   | RETURN MESSAGE (char *msg)   | DESCRIPTION                                                                     | EXAMPLE       |
-|-----------------------|------------------------------|---------------------------------------------------------------------------------|---------------|
-| config1 value         | 'OK'/'Failed'                | Write 16-bit hex ( value ) to the CONFIG1 register                              | config1 abcd  |
-| config1 ?             | value /'Failed'              | Read CONFIG1 register                                                           | config1 ?     |
-| pga value             | 'OK'/'Failed'                | Write 5-bit hex ( value ) to the PGA[4:0] bit field of the CONFIG1 register     | pga 1a        |
-| pga ?                 | value /'Failed'              | Read PGA[4:0] value from the CONFIG1 register                                   | pga ?         |
-| pga_sign value        | 'OK'/'Failed'                | Write 1-bit hex ( value ) to the PGA Sign bit field of the CONFIG1 register     | pga_sign 0    |
-| pga_sign ?            | value /'Failed'              | Read PGA Sign value from the CONFIG1 register                                   | pga_sign ?    |
-| iro_sign value        | 'OK'/'Failed'                | Write 1-bit hex ( value ) to the IRO Sign bit field of the CONFIG1 register     | iro_sign 0    |
-| iro_sign ?            | value /'Failed'              | Read IRO Sign value from the CONFIG1 register                                   | iro_sign ?    |
-| iro value             | 'OK'/'Failed'                | Write 4-bit hex ( value ) to the IRO[3:0] bit field of the CONFIG1 register     | iro a         |
-| iro ?                 | value /'Failed'              | Read IRO[3:0] value from the CONFIG1 register                                   | iro ?         |
-| cmratio value         | 'OK'/'Failed'                | Write 2-bit hex ( value ) to the CMRATIO[1:0] bit field of the CONFIG1 register | cmratio a     |
-| cmratio ?             | value /'Failed'              | Read CMRATIO[1:0] value from the CONFIG1 register                               | cmratio ?     |
-| odac_sign value       | 'OK'/'Failed'                | Write 1-bit hex ( value ) to the ODAC Sign bit field of the CONFIG1 register    | odac_sign 0   |
-| odac_sign ?           | value /'Failed'              | Read ODAC Sign value from the CONFIG1 register                                  | odac_sign ?   |
-| otcdac_sign value     | 'OK'/'Failed'                | Write 1-bit hex ( value ) to the OTCDAC Sign bit field of the CONFIG1 register  | otcdac_sign 0 |
-| otcdac_sign ?         | value /'Failed'              | Read OTCDAC Sign value from the CONFIG1 register                                | otcdac_sign ? |
-| config2 value         | 'OK'/'Failed'                | Write 16-bit hex ( value ) to the CONFIG2 register                              | config2 abcd  |
-| config2 ?             | value /'Failed'              | Read CONFIG2 register                                                           | config2 ?     |
-| enfdet value          | 'OK'/'Failed'                | Write 1-bit hex ( value ) to the ENFDET bit field of the CONFIG2 register       | enfdet 0      |
-| enfdet ?              | value /'Failed'              | Read ENFDET value from the CONFIG2 register                                     | enfdet ?      |
-| refrate value         | 'OK'/'Failed'                | Write 2-bit hex ( value ) to the REFRATE[1:0] bit field of the CONFIG2 register | refrate 2     |
-| refrate ?             | value /'Failed'              | Read REFRATE[1:0] value from the CONFIG2 register                               | refrate ?     |
-| enpullup value        | 'OK'/'Failed'                | Write 1-bit hex ( value ) to the ENPULLUP bit field of the CONFIG2 register     | enpullup 0    |
-| enpullup ?            | value /'Failed'              | Read ENPULLUP value from the CONFIG2 register                                   | enpullup ?    |
-| readdly value         | 'OK'/'Failed'                | Write 2-bit hex ( value ) to the READDLY[1:0] bit field of the CONFIG2 register | readdly 2     |
-| readdly ?             | value /'Failed'              | Read READDLY[1:0] value from the CONFIG2 register                               | readdly ?     |
-| excimode value        | 'OK'/'Failed'                | Write 1-bit hex ( value ) to the EXCIMODE bit field of the CONFIG2 register     | excimode 0    |
-| excimode ?            | value /'Failed'              | Read EXCIMODE value from the CONFIG2 register                                   | excimode ?    |
-| odac value            | 'OK'/'Failed'                | Write 16-bit hex ( value ) to the ODAC register                                 | odac 0        |
-| odac ?                | value /'Failed'              | Read ODAC register                                                              | odac ?        |
-| otcdac value          | 'OK'/'Failed'                | Write 16-bit hex ( value ) to the OTCDAC register                               | otcdac abcd   |
-| otcdac ?              | value /'Failed'              | Read OTCDAC register                                                            | otcdac ?      |
+| COMMAND (char *cmd) | RETURN MESSAGE (char *msg) | DESCRIPTION | EXAMPLE |
+| - | - | - | - |
+| config1 value | 'OK'/'Failed' | Write 16-bit hex ( value ) to the CONFIG1 register | config1 abcd |
+| config1 ? | value /'Failed' | Read CONFIG1 register | config1 ? |
+| pga value | 'OK'/'Failed' | Write 5-bit hex ( value ) to the PGA[4:0] bit field of the CONFIG1 register | pga 1a |
+| pga ? | value /'Failed' | Read PGA[4:0] value from the CONFIG1 register | pga ? |
+| pga_sign value | 'OK'/'Failed' | Write 1-bit hex ( value ) to the PGA Sign bit field of the CONFIG1 register | pga_sign 0 |
+| pga_sign ? | value /'Failed' | Read PGA Sign value from the CONFIG1 register | pga_sign ? |
+| iro_sign value | 'OK'/'Failed' | Write 1-bit hex ( value ) to the IRO Sign bit field of the CONFIG1 register | iro_sign 0 |
+| iro_sign ? | value /'Failed' | Read IRO Sign value from the CONFIG1 register | iro_sign ? |
+| iro value | 'OK'/'Failed' | Write 4-bit hex ( value ) to the IRO[3:0] bit field of the CONFIG1 register | iro a |
+| iro ? | value /'Failed' | Read IRO[3:0] value from the CONFIG1 register | iro ? |
+| cmratio value | 'OK'/'Failed' | Write 2-bit hex ( value ) to the CMRATIO[1:0] bit field of the CONFIG1 register | cmratio a |
+| cmratio ? | value /'Failed' | Read CMRATIO[1:0] value from the CONFIG1 register | cmratio ? |
+| odac_sign value | 'OK'/'Failed' | Write 1-bit hex ( value ) to the ODAC Sign bit field of the CONFIG1 register | odac_sign 0 |
+| odac_sign ? | value /'Failed' | Read ODAC Sign value from the CONFIG1 register | odac_sign ? |
+| otcdac_sign value | 'OK'/'Failed' | Write 1-bit hex ( value ) to the OTCDAC Sign bit field of the CONFIG1 register | otcdac_sign 0 |
+| otcdac_sign ? | value /'Failed' | Read OTCDAC Sign value from the CONFIG1 register | otcdac_sign ? |
+| config2 value | 'OK'/'Failed' | Write 16-bit hex ( value ) to the CONFIG2 register | config2 abcd |
+| config2 ? | value /'Failed' | Read CONFIG2 register | config2 ? |
+| enfdet value | 'OK'/'Failed' | Write 1-bit hex ( value ) to the ENFDET bit field of the CONFIG2 register | enfdet 0 |
+| enfdet ? | value /'Failed' | Read ENFDET value from the CONFIG2 register | enfdet ? |
+| refrate value | 'OK'/'Failed' | Write 2-bit hex ( value ) to the REFRATE[1:0] bit field of the CONFIG2 register | refrate 2 |
+| refrate ? | value /'Failed' | Read REFRATE[1:0] value from the CONFIG2 register | refrate ? |
+| enpullup value | 'OK'/'Failed' | Write 1-bit hex ( value ) to the ENPULLUP bit field of the CONFIG2 register | enpullup 0 |
+| enpullup ? | value /'Failed' | Read ENPULLUP value from the CONFIG2 register | enpullup ? |
+| readdly value | 'OK'/'Failed' | Write 2-bit hex ( value ) to the READDLY[1:0] bit field of the CONFIG2 register | readdly 2 |
+| readdly ? | value /'Failed' | Read READDLY[1:0] value from the CONFIG2 register | readdly ? |
+| excimode value | 'OK'/'Failed' | Write 1-bit hex ( value ) to the EXCIMODE bit field of the CONFIG2 register | excimode 0 |
+| excimode ? | value /'Failed' | Read EXCIMODE value from the CONFIG2 register | excimode ? |
+| odac value | 'OK'/'Failed' | Write 16-bit hex ( value ) to the ODAC register | odac 0 |
+| odac ? | value /'Failed' | Read ODAC register | odac ? |
+| otcdac value | 'OK'/'Failed' | Write 16-bit hex ( value ) to the OTCDAC register | otcdac abcd |
+| otcdac ? | value /'Failed' | Read OTCDAC register | otcdac ? |
 
 <!-- image -->
 
@@ -646,39 +646,39 @@ Table 7. Register Read/Write Commands
 
 ## Table 7. Register Read/Write Commands (continued)
 
-| COMMAND (char *cmd)   | RETURN MESSAGE (char *msg)   | DESCRIPTION                                                                          | EXAMPLE       |
-|-----------------------|------------------------------|--------------------------------------------------------------------------------------|---------------|
-| fsodac value          | 'OK'/'Failed'                | Write 16-bit hex ( value ) to the FSODAC register                                    | fsodac 0      |
-| fsodac ?              | value /'Failed'              | Read FSODAC register                                                                 | fsodac ?      |
-| fsotcdac value        | 'OK'/'Failed'                | Write 16-bit hex ( value ) to the FSOTCDAC register                                  | fsotcdac abcd |
-| fsotcdac ?            | value /'Failed'              | Read FSOTCDAC register                                                               | fsotcdac ?    |
-| pwrupcfg value        | 'OK'/'Failed'                | Write 16-bit hex ( value ) to the PWRUPCFG register                                  | pwrupcfg abcd |
-| pwrupcfg ?            | value /'Failed'              | Read PWRUPCFG register                                                               | pwrupcfg ?    |
-| digmodetime value     | 'OK'/'Failed'                | Write 4-bit hex ( value ) to the DIGMODETIME[3:0] bit field of the PWRUPCFG register | digmodetime a |
-| digmodetime ?         | value /'Failed'              | Read DIGMODETIME[3:0] value from the PWRUPCFG register                               | digmodetime ? |
-| ctrlrep value         | 'OK'/'Failed'                | Write 3-bit hex ( value ) to the CTRLREP[2:0] bit field of the PWRUPCFG register     | ctrlrep 7     |
-| ctrlrep ?             | value /'Failed'              | Read CTRLREP[2:0] value from the PWRUPCFG register                                   | ctrlrep ?     |
+| COMMAND (char *cmd) | RETURN MESSAGE (char *msg) | DESCRIPTION | EXAMPLE |
+| - | - | - | - |
+| fsodac value | 'OK'/'Failed' | Write 16-bit hex ( value ) to the FSODAC register | fsodac 0 |
+| fsodac ? | value /'Failed' | Read FSODAC register | fsodac ? |
+| fsotcdac value | 'OK'/'Failed' | Write 16-bit hex ( value ) to the FSOTCDAC register | fsotcdac abcd |
+| fsotcdac ? | value /'Failed' | Read FSOTCDAC register | fsotcdac ? |
+| pwrupcfg value | 'OK'/'Failed' | Write 16-bit hex ( value ) to the PWRUPCFG register | pwrupcfg abcd |
+| pwrupcfg ? | value /'Failed' | Read PWRUPCFG register | pwrupcfg ? |
+| digmodetime value | 'OK'/'Failed' | Write 4-bit hex ( value ) to the DIGMODETIME[3:0] bit field of the PWRUPCFG register | digmodetime a |
+| digmodetime ? | value /'Failed' | Read DIGMODETIME[3:0] value from the PWRUPCFG register | digmodetime ? |
+| ctrlrep value | 'OK'/'Failed' | Write 3-bit hex ( value ) to the CTRLREP[2:0] bit field of the PWRUPCFG register | ctrlrep 7 |
+| ctrlrep ? | value /'Failed' | Read CTRLREP[2:0] value from the PWRUPCFG register | ctrlrep ? |
 
 ## Table 8. Additional Commands
 
-| COMMAND (char *cmd)   | RETURN MESSAGE (char *msg)     | DESCRIPTION                                                                                                                                                                                                                           | EXAMPLE           |
-|-----------------------|--------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|
-| init_com              | 'OK'/'Failed'                  | Power cycle and initialize communication                                                                                                                                                                                              | init_com          |
-| init_delay 8bit_value | 'OK'/'Failed'                  | Insert delay between closing the power relay and sending the initial byte to the device. Delay = 0.5ms+ 8bit_value x 0.1ms                                                                                                            | init_delay 20     |
-| init_delay ?          | value /'Failed'                | Read initial delay parameter                                                                                                                                                                                                          | init_delay ?      |
-| read_test_com_reg     | 'CA'/'Failed'                  | Read the test communication register. It should return CAhex                                                                                                                                                                          | read_test_com_reg |
-| rdalg                 | OUT/DIO Voltage + 'V'/'Failed' | Output the multiplexed analog signal onto OUT/DIO. The on-board ADC automatically reads the voltage on the OUT/DIO pin and returns the data to the PC.                                                                                | rdalg             |
-| swtoana               | 'OK'/'Failed'                  | Switch to fixed analog mode                                                                                                                                                                                                           | swtoana           |
-| read_adc              | OUT/DIO Voltage + 'V'/'Failed' | On-board ADC conversion                                                                                                                                                                                                               | read_adc          |
-| relearn_baud          | 'OK'/'Failed'                  | relearn the baud rate                                                                                                                                                                                                                 | relearn_baud      |
-| temp_sensor ?         | value /'Failed'                | Read temperature sensor register                                                                                                                                                                                                      | temp_sensor ?     |
-| aloc value            | 'OK'/'Failed'                  | Write 5-bit hex ( value ) to the ALOC register                                                                                                                                                                                        | aloc 15           |
-| aloc ?                | value /'Failed'                | Read ALOC register                                                                                                                                                                                                                    | aloc ?            |
-| atim value            | 'OK'/'Failed'                  | Write 4-bit hex ( value ) to the ATIM register                                                                                                                                                                                        | atim f            |
-| atim ?                | value /'Failed'                | Read ATIM register                                                                                                                                                                                                                    | atim ?            |
-| scan                  | a string of 1/0/'Failed'       | Send test communication command to all 15 devices. Return a character string of 1/0 that indicates which devices are functioning. e.g., '101111111111111' this means the 2nd device doesn't respond to the test communication command | scan              |
-| dll_version ?         | 'DLL version =' #.##/'Failed'  | Return the DLL version                                                                                                                                                                                                                | dll_version ?     |
-| maxq_version ?        | 'MAXQ version =' #.##/'Failed' | Return the MAXQ FW version                                                                                                                                                                                                            | maxq_version ?    |
+| COMMAND (char *cmd) | RETURN MESSAGE (char *msg) | DESCRIPTION | EXAMPLE |
+| - | - | - | - |
+| init_com | 'OK'/'Failed' | Power cycle and initialize communication | init_com |
+| init_delay 8bit_value | 'OK'/'Failed' | Insert delay between closing the power relay and sending the initial byte to the device. Delay = 0.5ms+ 8bit_value x 0.1ms | init_delay 20 |
+| init_delay ? | value /'Failed' | Read initial delay parameter | init_delay ? |
+| read_test_com_reg | 'CA'/'Failed' | Read the test communication register. It should return CAhex | read_test_com_reg |
+| rdalg | OUT/DIO Voltage + 'V'/'Failed' | Output the multiplexed analog signal onto OUT/DIO. The on-board ADC automatically reads the voltage on the OUT/DIO pin and returns the data to the PC. | rdalg |
+| swtoana | 'OK'/'Failed' | Switch to fixed analog mode | swtoana |
+| read_adc | OUT/DIO Voltage + 'V'/'Failed' | On-board ADC conversion | read_adc |
+| relearn_baud | 'OK'/'Failed' | relearn the baud rate | relearn_baud |
+| temp_sensor ? | value /'Failed' | Read temperature sensor register | temp_sensor ? |
+| aloc value | 'OK'/'Failed' | Write 5-bit hex ( value ) to the ALOC register | aloc 15 |
+| aloc ? | value /'Failed' | Read ALOC register | aloc ? |
+| atim value | 'OK'/'Failed' | Write 4-bit hex ( value ) to the ATIM register | atim f |
+| atim ? | value /'Failed' | Read ATIM register | atim ? |
+| scan | a string of 1/0/'Failed' | Send test communication command to all 15 devices. Return a character string of 1/0 that indicates which devices are functioning. e.g., '101111111111111' this means the 2nd device doesn't respond to the test communication command | scan |
+| dll_version ? | 'DLL version =' #.##/'Failed' | Return the DLL version | dll_version ? |
+| maxq_version ? | 'MAXQ version =' #.##/'Failed' | Return the MAXQ FW version | maxq_version ? |
 
 <!-- image -->
 
@@ -884,9 +884,9 @@ Figure 21. MAX1454 EV Kit PCB Layout-Bottom Side
 
 ## Ordering Information
 
-| PART           | TYPE      | INCLUDES                                 |
-|----------------|-----------|------------------------------------------|
-| MAX1454EVSYS # | EV System | MAX1454 Master Board, MAX1454 EV Board   |
+| PART | TYPE | INCLUDES |
+| - | - | - |
+| MAX1454EVSYS # | EV System | MAX1454 Master Board, MAX1454 EV Board |
 | MAX1454DBSYS # | DB System | MAX1454 Daughter Board, MAX1454 EV Board |
 
 # Denotes RoHS compliant.
@@ -899,8 +899,8 @@ Figure 21. MAX1454 EV Kit PCB Layout-Bottom Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/11           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

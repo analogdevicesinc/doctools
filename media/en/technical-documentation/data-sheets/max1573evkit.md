@@ -5,16 +5,16 @@ The MAX1573 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| C1-C4         |     4 | 1µF ±10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J105K |
-| D1-D4         |     4 | Surface-mount white LEDs Nichia NSCW215T                        |
-| JU1, JU2      |     2 | 3-pin headers                                                   |
-| JU3           |     1 | Not installed                                                   |
-| R1            |     1 | 7.5k Ω ±1% resistor (0603)                                      |
-| U1            |     1 | MAX1573EBE or MAX1573ETE                                        |
-| None          |     2 | Shunts                                                          |
-| None          |     1 | MAX1573EVKIT PC board                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 1µF ±10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J105K |
+| D1-D4 | 4 | Surface-mount white LEDs Nichia NSCW215T |
+| JU1, JU2 | 2 | 3-pin headers |
+| JU3 | 1 | Not installed |
+| R1 | 1 | 7.5k Ω ±1% resistor (0603) |
+| U1 | 1 | MAX1573EBE or MAX1573ETE |
+| None | 2 | Shunts |
+| None | 1 | MAX1573EVKIT PC board |
 
 <!-- image -->
 
@@ -33,19 +33,19 @@ The MAX1573 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Ordering Information
 
-| PART             | TEMP RANGE   | IC PACKAGE    |
-|------------------|--------------|---------------|
-| MAX1573EVKIT     | 0°C to +70°C | 14 UCSP 4 x 4 |
-| MAX1573TQFNEVKIT | 0°C to +70°C | 16 TQFN       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1573EVKIT | 0°C to +70°C | 14 UCSP 4 x 4 |
+| MAX1573TQFNEVKIT | 0°C to +70°C | 16 TQFN |
 
 ## Component Suppliers
 
-| SUPPLIER    | COMPONENT   | PHONE        | WEBSITE                  |
-|-------------|-------------|--------------|--------------------------|
-| Nichia      | LEDs        | 717-285-2323 | www.nichia.com           |
-| Panasonic   | Resistors   | 714-373-7366 | www.maco.panasonic.co.jp |
-| Taiyo Yuden | Capacitors  | 408-573-4150 | www.t-yuden.com          |
-| TDK         | Capacitors  | 888-835-6646 | www.component.tdk.com    |
+| SUPPLIER | COMPONENT | PHONE | WEBSITE |
+| - | - | - | - |
+| Nichia | LEDs | 717-285-2323 | www.nichia.com |
+| Panasonic | Resistors | 714-373-7366 | www.maco.panasonic.co.jp |
+| Taiyo Yuden | Capacitors | 408-573-4150 | www.t-yuden.com |
+| TDK | Capacitors | 888-835-6646 | www.component.tdk.com |
 
 Note: Please indicate that you are using the MAX1573 when contacting these suppliers.
 
@@ -81,12 +81,12 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Table 1. JU1 and JU2 Functions (Dimming Control)
 
-| JU1 POSITION   | EN1              | JU2 POSITION   | EN2              | MAX1573 OUTPUT   |
-|----------------|------------------|----------------|------------------|------------------|
-| 1 and 2        | Connected to VIN | 1 and 2        | Connected to VIN | Full brightness  |
-| 1 and 2        | Connected to VIN | 2 and 3        | Connected to GND | 3/10 brightness  |
-| 2 and 3        | Connected to GND | 1 and 2        | Connected to VIN | 1/10 brightness  |
-| 2 and 3        | Connected to GND | 2 and 3        | Connected to GND | Shutdown         |
+| JU1 POSITION | EN1 | JU2 POSITION | EN2 | MAX1573 OUTPUT |
+| - | - | - | - | - |
+| 1 and 2 | Connected to VIN | 1 and 2 | Connected to VIN | Full brightness |
+| 1 and 2 | Connected to VIN | 2 and 3 | Connected to GND | 3/10 brightness |
+| 2 and 3 | Connected to GND | 1 and 2 | Connected to VIN | 1/10 brightness |
+| 2 and 3 | Connected to GND | 2 and 3 | Connected to GND | Shutdown |
 
 - 6) Sweep the power supply to 5.5V. Verify that all 4 LEDs remain on with constant and uniform intensity.
 - 7) Reconfigure JU1 and JU2 to verify the different brightness levels. For instructions on brightness control, see Table 1.

@@ -5,19 +5,19 @@ The MAX3273 evaluation kit (EV kit) is an assembled demonstration board that pro
 
 The EV kit is composed of two independent sections, one optical and one electrical, on the PC board. The output of the electrical evaluation section is interfaced to an SMA connector that can be connected to a 50 Ω terminated oscilloscope. The output of the optical evaluation section is configured for attachment to a laser/ monitor diode.
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                         |
-|-------------------------------|-------|-----------------------------------------------------|
-| C13, C40                      |     2 | 10µF ± 20% tantalum capacitors AVX TAJC106K016      |
-| C14, C18, C21, C23, C24       |     5 | 0.1µF ± 10% ceramic capacitors (0402)               |
-| C15, C16, C31, C32, C37, C45  |     6 | 0.01µF ± 10% ceramic capacitors (0402)              |
-| C27, C28                      |     2 | 0.056µF ± 10% ceramic capacitors (0603)             |
-| C30                           |     1 | 470pF ± 10% ceramic capacitor (0402)                |
-| C41                           |     1 | 0.01µF ± 10% ceramic capacitor (0603)               |
-| D3                            |     1 | LED, red T1 package                                 |
-| D4                            |     1 | Diode DIO-S1A                                       |
-| J5-J9                         |     5 | SMA connectors (tab contact) EFJohnson 142-0701-851 |
-| JU4, JU5, JU9-JU13, JU18-JU20 |    10 | 1 × 2-pin headers (0.1in centers)                   |
-| JU7, JU8                      |     2 | 1 × 3-pin headers (0.1in centers)                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C13, C40 | 2 | 10µF ± 20% tantalum capacitors AVX TAJC106K016 |
+| C14, C18, C21, C23, C24 | 5 | 0.1µF ± 10% ceramic capacitors (0402) |
+| C15, C16, C31, C32, C37, C45 | 6 | 0.01µF ± 10% ceramic capacitors (0402) |
+| C27, C28 | 2 | 0.056µF ± 10% ceramic capacitors (0603) |
+| C30 | 1 | 470pF ± 10% ceramic capacitor (0402) |
+| C41 | 1 | 0.01µF ± 10% ceramic capacitor (0603) |
+| D3 | 1 | LED, red T1 package |
+| D4 | 1 | Diode DIO-S1A |
+| J5-J9 | 5 | SMA connectors (tab contact) EFJohnson 142-0701-851 |
+| JU4, JU5, JU9-JU13, JU18-JU20 | 10 | 1 × 2-pin headers (0.1in centers) |
+| JU7, JU8 | 2 | 1 × 3-pin headers (0.1in centers) |
 
 - ♦ Fully Assembled and Tested
 - ♦ Single 3.3V Power-Supply Operation
@@ -26,30 +26,30 @@ The EV kit is composed of two independent sections, one optical and one electric
 
 ## Ordering Information
 
-| PART         | TEMP RANGE         | IC PACKAGE   |
-|--------------|--------------------|--------------|
-| MAX3273EVKIT | -40 ° C to +85 ° C | 24 QFN*      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3273EVKIT | -40 ° C to +85 ° C | 24 QFN* |
 
 ## Electrical Evaluation Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                               |
-|---------------|-------|-------------------------------------------|
-| L6            |     1 | 33µH power inductor Coilcraft DO1608C-333 |
-| L7, L12       |     2 | Ferrite beads (0805) Murata BLM21A102S    |
-| L9            |     1 | 1.2µH inductor Coilcraft 1008CS-122XKBC   |
-| L10, L11      |     2 | Ferrite beads (0603) Murata BLM11HA601SG  |
-| R4            |     1 | 1k Ω ± 1% resistor (0603)                 |
-| R5            |     1 | 681 Ω ± 1% resistor (0603)                |
-| R12           |     1 | 500k Ω variable resistor                  |
-| R13, R37      |     2 | 100k Ω variable resistors                 |
-| R17           |     1 | 110 Ω ± 1% resistor (0603)                |
-| R22, R38      |     2 | 49.9 Ω ± 1% resistors (0402)              |
-| R23, R25      |     2 | Open                                      |
-| R26           |     1 | 2k Ω ± 1% resistor (0402)                 |
-| R28, R30      |     2 | 100 Ω ± 5% resistors (0201)               |
-| R29           |     1 | 0 Ω resistor (0402)                       |
-| R46           |     1 | 5.11 Ω ± 1% resistor (0603)               |
-| R47           |     1 | 392 Ω ± 1% resistor (0603)                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L6 | 1 | 33µH power inductor Coilcraft DO1608C-333 |
+| L7, L12 | 2 | Ferrite beads (0805) Murata BLM21A102S |
+| L9 | 1 | 1.2µH inductor Coilcraft 1008CS-122XKBC |
+| L10, L11 | 2 | Ferrite beads (0603) Murata BLM11HA601SG |
+| R4 | 1 | 1k Ω ± 1% resistor (0603) |
+| R5 | 1 | 681 Ω ± 1% resistor (0603) |
+| R12 | 1 | 500k Ω variable resistor |
+| R13, R37 | 2 | 100k Ω variable resistors |
+| R17 | 1 | 110 Ω ± 1% resistor (0603) |
+| R22, R38 | 2 | 49.9 Ω ± 1% resistors (0402) |
+| R23, R25 | 2 | Open |
+| R26 | 1 | 2k Ω ± 1% resistor (0402) |
+| R28, R30 | 2 | 100 Ω ± 5% resistors (0201) |
+| R29 | 1 | 0 Ω resistor (0402) |
+| R46 | 1 | 5.11 Ω ± 1% resistor (0603) |
+| R47 | 1 | 392 Ω ± 1% resistor (0603) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -63,56 +63,56 @@ The EV kit is composed of two independent sections, one optical and one electric
 
 ## Electrical Evaluation Component List (continued)
 
-| DESIGNATION                                |   QTY | DESCRIPTION                           |
-|--------------------------------------------|-------|---------------------------------------|
-| R51                                        |     1 | 24.9 Ω ± 1% resistor (0402)           |
-| Q2                                         |     1 | PNP transistor (SOT23) Zetex FMMT591A |
-| U3                                         |     1 | MAX495ESA (8 SO)                      |
-| U4                                         |     1 | MAX3273EGG (24 QFN)                   |
-| VCC1, GND1, TP2, TP3, TP8, TP10-TP13, TP22 |    10 | Test points                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R51 | 1 | 24.9 Ω ± 1% resistor (0402) |
+| Q2 | 1 | PNP transistor (SOT23) Zetex FMMT591A |
+| U3 | 1 | MAX495ESA (8 SO) |
+| U4 | 1 | MAX3273EGG (24 QFN) |
+| VCC1, GND1, TP2, TP3, TP8, TP10-TP13, TP22 | 10 | Test points |
 
-| DESIGNATION                    |   QTY | DESCRIPTION                                         |
-|--------------------------------|-------|-----------------------------------------------------|
-| C1, C2, C9, C10, C11, C17, C38 |     7 | 0.01µF ± 10% ceramic capacitors (0402)              |
-| C3-C6                          |     4 | 0.1µF ± 10% ceramic capacitors (0402)               |
-| C7                             |     1 | 0.056µF ± 10% ceramic capacitor (0402)              |
-| C8                             |     1 | 470pF ± 10% ceramic capacitor (0402)                |
-| C12                            |     1 | Open, user-supplied (0402)*                         |
-| C19                            |     1 | 10µF ± 20% tantalum capacitor AVX TAJB106K016       |
-| C20, C22                       |     2 | 0.01µF ± 10% ceramic capacitors (0603)              |
-| C36                            |     1 | 100pF ± 5% ceramic capacitor (0603)                 |
-| D1                             |     1 | LED, red T1 package                                 |
-| D2                             |     1 | Open, user-supplied laser diode                     |
-| J1-J4                          |     4 | SMA connectors (tab contact) EFJohnson 142-0701-801 |
-| JU2, JU3                       |     2 | 1 × 3-pin headers (0.1in centers)                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C9, C10, C11, C17, C38 | 7 | 0.01µF ± 10% ceramic capacitors (0402) |
+| C3-C6 | 4 | 0.1µF ± 10% ceramic capacitors (0402) |
+| C7 | 1 | 0.056µF ± 10% ceramic capacitor (0402) |
+| C8 | 1 | 470pF ± 10% ceramic capacitor (0402) |
+| C12 | 1 | Open, user-supplied (0402)* |
+| C19 | 1 | 10µF ± 20% tantalum capacitor AVX TAJB106K016 |
+| C20, C22 | 2 | 0.01µF ± 10% ceramic capacitors (0603) |
+| C36 | 1 | 100pF ± 5% ceramic capacitor (0603) |
+| D1 | 1 | LED, red T1 package |
+| D2 | 1 | Open, user-supplied laser diode |
+| J1-J4 | 4 | SMA connectors (tab contact) EFJohnson 142-0701-801 |
+| JU2, JU3 | 2 | 1 × 3-pin headers (0.1in centers) |
 
-| DESIGNATION   |   QTY | DESCRIPTION            |
-|---------------|-------|------------------------|
-| None          |    10 | Shunts                 |
-| None          |     1 | MAX3273 evaluation kit |
-| None          |     1 | MAX3273 data sheet     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| None | 10 | Shunts |
+| None | 1 | MAX3273 evaluation kit |
+| None | 1 | MAX3273 data sheet |
 
 ## Optical Evaluation Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                               |
-|----------------|-------|-------------------------------------------|
-| JU6, JU14-JU17 |     5 | 1 × 2-pin headers (0.1in centers)         |
-| L1             |     1 | 33µH power inductor Coilcraft DO1608C-333 |
-| L2, L3, L5     |     3 | Ferrite beads (0603) Murata BLM11HA601SG  |
-| L4             |     1 | 1.2µH inductor Coilcraft 1008CS-122XKBC   |
-| R1             |     1 | 1k Ω ± 1% resistor (0603)                 |
-| R2             |     1 | 500k Ω variable resistor                  |
-| R3             |     1 | 75 Ω ± 1% resistor (0402)                 |
-| R6             |     1 | 24.9 Ω ± 1% resistor (0402)               |
-| R7             |     1 | 2k Ω ± 1% resistor (0402)                 |
-| R8             |     1 | 0 Ω resistor (0402)                       |
-| R9, R14        |     2 | 100k Ω variable resistors                 |
-| R10, R11       |     2 | 100 Ω ± 5% resistors (0201)               |
-| R15            |     1 | 681 Ω ± 1% resistor (0603)                |
-| R16            |     1 | 110 Ω ± 1% resistor (0603)                |
-| R18            |     1 | Open, user-supplied (0402)*               |
-| R20            |     1 | 20 Ω ± 1% resistor (0402)                 |
-| R21            |     1 | 49.9 Ω ± 1% resistor (0402)               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU6, JU14-JU17 | 5 | 1 × 2-pin headers (0.1in centers) |
+| L1 | 1 | 33µH power inductor Coilcraft DO1608C-333 |
+| L2, L3, L5 | 3 | Ferrite beads (0603) Murata BLM11HA601SG |
+| L4 | 1 | 1.2µH inductor Coilcraft 1008CS-122XKBC |
+| R1 | 1 | 1k Ω ± 1% resistor (0603) |
+| R2 | 1 | 500k Ω variable resistor |
+| R3 | 1 | 75 Ω ± 1% resistor (0402) |
+| R6 | 1 | 24.9 Ω ± 1% resistor (0402) |
+| R7 | 1 | 2k Ω ± 1% resistor (0402) |
+| R8 | 1 | 0 Ω resistor (0402) |
+| R9, R14 | 2 | 100k Ω variable resistors |
+| R10, R11 | 2 | 100 Ω ± 5% resistors (0201) |
+| R15 | 1 | 681 Ω ± 1% resistor (0603) |
+| R16 | 1 | 110 Ω ± 1% resistor (0603) |
+| R18 | 1 | Open, user-supplied (0402)* |
+| R20 | 1 | 20 Ω ± 1% resistor (0402) |
+| R21 | 1 | 49.9 Ω ± 1% resistor (0402) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -120,22 +120,22 @@ The EV kit is composed of two independent sections, one optical and one electric
 
 ## Optical Evaluation Component List (continued)
 
-| DESIGNATION                         |   QTY | DESCRIPTION            |
-|-------------------------------------|-------|------------------------|
-| U1                                  |     1 | MAX3273EGG (24 QFN)    |
-| VCC2, GND2, TP1, TP4-TP7, TP9, TP14 |     9 | Test points            |
-| None                                |     8 | Shunts                 |
-| None                                |     1 | MAX3273 evaluation kit |
-| None                                |     1 | MAX3273 data sheet     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | MAX3273EGG (24 QFN) |
+| VCC2, GND2, TP1, TP4-TP7, TP9, TP14 | 9 | Test points |
+| None | 8 | Shunts |
+| None | 1 | MAX3273 evaluation kit |
+| None | 1 | MAX3273 data sheet |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 803-946-0690 | 803-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Murata     | 814-237-1431 | 814-238-0490 |
-| Zetex      | 516-543-7100 | 516-864-7630 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| Zetex | 516-543-7100 | 516-864-7630 |
 
 ## Quick Start
 
@@ -186,17 +186,17 @@ For optical evaluation of the MAX3273, configure the evaluation kit as follows:
 
 ## Adjustment and Control Descriptions (see Quick Start first)
 
-| COMPONENT   | COMPONENT   | NAME           | FUNCTION                                                                                                                                                                                                                |
-|-------------|-------------|----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| OPTICAL     | ELECTRICAL  | NAME           | FUNCTION                                                                                                                                                                                                                |
-| JU2         | JU7         | LATCH          | Enables/disables the latching function from the clock input. Active high (shunt across pin 1 and pin 2 of JU2 or JU7 to enable latch).                                                                                  |
-| JU3         | JU8         | EN             | Enables/disables the output currents. Active low (shunt across pin 2 and pin 3 of JU3 or JU8 to enable output currents).                                                                                                |
-| JU14        | JU4         | Open Loop      | Shunt JU4 or JU14 to operate in open-loop mode.                                                                                                                                                                         |
-| R9          | R37         | R MODSET       | Adjusts the laser modulation current.                                                                                                                                                                                   |
-| R2          | R12         | R BIASMAX      | Adjusts the laser bias current. In open-loop mode, R2 or R12 adjusts the operating laser bias current. In closed-loop operation, R2 or R12 adjusts the maximum laser bias current limit.                                |
-| R14         | R13         | R APCSET       | For closed-loop operation, R13 or R14 adjusts the monitor diode current level.                                                                                                                                          |
-| TP9         | TP8         | Fail Indicator | TTL low level indicates a failure in the APC loop or open-loop operation.                                                                                                                                               |
-| D1          | D3          | Fail Indicator | Set APC current, and then increase bias current until LED goes off (LED is illuminated when the APC loop is open and off when the APC loop is closed). Refer to the Design Procedure section of the MAX3273 data sheet. |
+| COMPONENT | COMPONENT | NAME | FUNCTION |
+| - | - | - | - |
+| OPTICAL | ELECTRICAL | NAME | FUNCTION |
+| JU2 | JU7 | LATCH | Enables/disables the latching function from the clock input. Active high (shunt across pin 1 and pin 2 of JU2 or JU7 to enable latch). |
+| JU3 | JU8 | EN | Enables/disables the output currents. Active low (shunt across pin 2 and pin 3 of JU3 or JU8 to enable output currents). |
+| JU14 | JU4 | Open Loop | Shunt JU4 or JU14 to operate in open-loop mode. |
+| R9 | R37 | R MODSET | Adjusts the laser modulation current. |
+| R2 | R12 | R BIASMAX | Adjusts the laser bias current. In open-loop mode, R2 or R12 adjusts the operating laser bias current. In closed-loop operation, R2 or R12 adjusts the maximum laser bias current limit. |
+| R14 | R13 | R APCSET | For closed-loop operation, R13 or R14 adjusts the monitor diode current level. |
+| TP9 | TP8 | Fail Indicator | TTL low level indicates a failure in the APC loop or open-loop operation. |
+| D1 | D3 | Fail Indicator | Set APC current, and then increase bias current until LED goes off (LED is illuminated when the APC loop is open and off when the APC loop is closed). Refer to the Design Procedure section of the MAX3273 data sheet. |
 
 - Connect the monitor photodiode to two of the five pads on the bottom (solder) side of the PC board, directly below the laser diode pads. Three of these pads (the middle and outside positions) are initially not connected. The other two pads are connected to VCC. Solder the anode and cathode of the monitor photodiode to any two of the three pads that are not connected. Then connect the anode to the MD pin by shorting the corresponding solder jumper (Figure 1). Connect the cathode to VCC by using solder to bridge to an adjacent VCC pad.
 

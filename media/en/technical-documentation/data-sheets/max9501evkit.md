@@ -7,20 +7,20 @@ The video input and output signals on the EV kit are DCcoupled. The MAX9501 vide
 
 ## Component List
 
-| DESIGNATION                         |   QTY | DESCRIPTION                                                      |
-|-------------------------------------|-------|------------------------------------------------------------------|
-| C1, C2                              |     2 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M |
-| C3-C8                               |     6 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K |
-| R1-R6                               |     6 | 75 Ω ±1% resistors (0805)                                        |
-| U1                                  |     1 | MAX9501EEE (16-pin QSOP)                                         |
-| YIN, YOUT, PBIN, PBOUT, PRIN, PROUT |     6 | 75 Ω BNC PC board mount connectors                               |
-| -                                   |     1 | MAX9501 EV kit PC board                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M |
+| C3-C8 | 6 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K |
+| R1-R6 | 6 | 75 Ω ±1% resistors (0805) |
+| U1 | 1 | MAX9501EEE (16-pin QSOP) |
+| YIN, YOUT, PBIN, PBOUT, PRIN, PROUT | 6 | 75 Ω BNC PC board mount connectors |
+| - | 1 | MAX9501 EV kit PC board |
 
 ## Component Supplier
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| TDK        | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9501 EV kit when contacting this supplier.
 
@@ -38,9 +38,9 @@ Note: Indicate that you are using the MAX9501 EV kit when contacting this suppli
 
 ## Ordering Information
 
-| PART         | TEMP RANGE    | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX9501EVKIT | 0°C to +70°C* | 16-QSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX9501EVKIT | 0°C to +70°C* | 16-QSOP |
 
 ## Quick Start
 

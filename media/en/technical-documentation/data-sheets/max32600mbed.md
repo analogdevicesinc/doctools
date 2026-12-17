@@ -106,8 +106,8 @@ See  the  following  links  for  component,  schematic,  and PCB information:
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX32600MBED# | EV Kit |
 
 # DenotesRoHS compliant.
@@ -118,9 +118,9 @@ See  the  following  links  for  component,  schematic,  and PCB information:
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/15           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -132,65 +132,65 @@ Rev 0; 10/15
 
 MAX32600 MBED EVKIT BILL OF MATERIALS
 
-| Item # Quantity Designator                                | Footprint                     | Comment                 | Manufacture Name                         | Part Number                      | Description                                                                | Vendor Vendor Part Number                      |
-|-----------------------------------------------------------|-------------------------------|-------------------------|------------------------------------------|----------------------------------|----------------------------------------------------------------------------|------------------------------------------------|
-| 1 6 C1, C3, C16, C17, C41, C47                            | 0.1uF                         |                         | Samsung Electro-Mechanics America, Inc   | CL10B104KO8NNNC                  | CAP CER 0.1UF 16V 10% X7R 0603                                             | Digikey 1276-1005-2-ND                         |
-| 2 1 C2                                                    | CAP0603-3D CAP0603-3D         | 30pF                    | Samsung Electro-Mechanics America, Inc   | CL10C300JB8NNNC                  | CAP CER 30PF 50V 5% NP0 0603                                               | Digieky 1276-1021-1-ND                         |
-| 3 4 C4, C5, C18, C19                                      | CAP0603-3D                    | 27pF                    | Samsung Electro-Mechanics America, Inc   | CL10C270JB8NNNC                  | CAP CER 27PF 50V 5% NP0 0603                                               | Digikey 1276-1086-2-ND                         |
-| 4 11 C6, C11, C22, C23, C24, C25, C29, C30, C34, C36, C37 | CAP0402-3D                    | 1.0uF                   | Samsung Electro-Mechanics America, Inc   | CL05A105KQ5NNNC                  | CAP CER 1UF 6.3V 10% X5R 0402                                              | Digikey 1276-1010-2-ND                         |
-| 5 7 C7, C9, C10, C13, C14, C20, C31                       | CAP0402-3D                    | 0.1uF                   | Samsung Electro-Mechanics America, Inc   | CL05A104KQ5NNNC                  | CAP CER 0.1UF 6.3V 10% X5R 0402                                            | Digikey 1276-1442-2-ND                         |
-| 6 1 C8                                                    | CAP0402-3D                    | 0.01uF                  | Samsung Electro-Mechanics America, Inc   | CL10B103KB8NCNC                  | CAP CER 10000PF 16V 10% X7R 0402                                           | Digikey 1276-1051-2-ND                         |
-| 7 3 C12, C43, C48                                         | CAP0805-3D                    | 10uF                    | TDK Corporation                          | C2012X5R1A106K125AB              | CAP CER 10UF 10V 10% X5R 0805                                              | Digikey 445-7660-2-ND                          |
-| 8 1 C15                                                   | CAP0603-3D                    | 330pF                   | Murata Electronics North America         | GRM1885C1H331JA01D               | CAP CER 330PF 50V 5% NP0 0603                                              | Digikey 490-1439-1-ND                          |
-| 7 C21, C26, C27, C28, C32, C33, C35                       | CAP0603-3D                    | 4.7uF                   | Samsung Electro-Mechanics America, Inc   | CL10B475KQ8NQNC                  | CAP CER 4.7UF 6.3V 10% X7R 0603                                            | Digikey 1276-2087-2-ND                         |
-| 9 10 2 C38, C44                                           | CAP0805-3D                    | 22uF                    | TDK Corporation                          | C2012X5R1C226M085AC              | CAP CER 22UF 16V 20% X5R 0805                                              | Digikey 445-14374-1-ND                         |
-| 11 2 C39, C45                                             | CAP0603-3D                    | 0.01uF                  | Samsung Electro-Mechanics America, Inc   | CL10B103KB8NCNC                  | CAP CER 10000PF 50V 10% X7R 0603                                           | Digikey 1276-1921-2-ND                         |
-| 12 2 C40, C46                                             | CAP0805-3D                    | 2.2uF                   | Murata Electronics North America         | GRM21BF51C225ZA01L               | CAP CER 2.2UF 16V Y5V 0805                                                 | Digikey 490-1741-1-ND                          |
-| 13 1 C42                                                  | CAP0805-3D                    | 4.7uF                   | Samsung Electro-Mechanics America, Inc   | CL21A475KPFNNNE                  | CAP CER 4.7UF 10V 10% X5R 0805                                             | Digikey 1276-1259-2-ND                         |
-| 14 2 CN1, CN2                                             | USBMICROB-3D                  | Micro USB               | FCI                                      | 10103594-0001LF                  | USB MICRO BTOPMOUNT                                                        | Digikey 609-4050-1-ND                          |
-| 15 4 D1, D4, D9, D10                                      | 0603LED-3DRED                 | RED                     | Lite-On Inc                              | LTST-C193KRKT-5A                 | LED RED RECT CLEAR 0603                                                    | Digikey 160-1830-1-ND                          |
-| 16 2 D2, D5                                               | 0603LED-3DBLUE                | BLUE                    | OSRAM Opto Semiconductors Inc            | LB Q39G-L2N2-35-1                | LED CHIPLED BLUE 470NM 0603SMD                                             | Digikey 475-2816-1-ND                          |
-| 17 2 D3, D6                                               | 0603LED-3DGREEN               | GREEN                   | Dialight                                 | 598-8081-107F                    | LED INGAN GREEN CLEAR 0603SMD                                              | Digikey 350-2036-1-ND                          |
-| 18 1 D7                                                   | 0603LED-3DORANGE              | YELLOW                  | Wurth Electronics Inc                    | 150060YS75000                    | WL-SMCW SMDCHIP LED WATERCLEAR 120mcd                                      | Digikey 732-4981-1-ND                          |
-| 19 2 D8, D11                                              | DIODE2223-3D                  | ES1B-E3/5AT             | Vishay Semiconductor Diodes Division     | ES1B-E3/5AT                      | DIODE UFAST 100V 1A DO214AC                                                | Digikey ES1B-E3/5ATGICT-ND                     |
-| 20 2 FB1, FB2                                             | 0805FB-3D                     | BLM21PG221SN1D          | Murata Electronics North America         | BLM21PG221SN1D                   | FERRITE CHIP 220 OHM0805                                                   | Digikey 490-1054-1-ND                          |
-| 21 1 J3                                                   | SIP10                         | CON10                   | Sullins Connector Solutions              | PPPC101LFBN-RC                   | CONN HEADER FMALE 10POS .1" GOLD                                           | Digikey S7043-ND                               |
-| 22 2 J4, J6                                               | SIP8                          | CON8                    | Sullins Connector Solutions              | PPPC081LFBN-RC                   | CONN HEADER FEMALE 8POS .1" GOLD                                           | Digikey S7041-ND                               |
-| 23 1 J5                                                   | SIP6                          | CON6                    | Sullins Connector Solutions              | PPPC061LFBN-RC                   | CONN HEADER FEMALE 6POS .1" GOLD                                           | Digikey S7039-ND                               |
-| 24 1 J11                                                  | DIH10X2                       | PORT2&3                 | FCI                                      | 68602-220HLF                     | CONN HEADER 20POS .100 STR 15AU                                            | Digikey 609-3375-ND                            |
-| 25 2 J7                                                   | SIP2                          |                         |                                          |                                  |                                                                            |                                                |
-| 26 3 J13, J15, J16                                        | DIH8X2                        | PORT5,PORT1&4           | FCI                                      | 68602-216HLF                     | CONN HEADER 16POS .100 STR 15AU                                            | Mouser "609-3374-ND" "649-68602-216HLF"        |
-| 27 1 J17                                                  | DIH6X2                        | PORT0                   | Sullins Connector Solutions              | PPPC062LJBN-RC                   | CONN FEMALE 12POSDL .1" R/A GOLD                                           | Digikey S5559-ND                               |
-| 28 1 J18                                                  | DIH3x2                        | PORT6                   | FCI                                      | 68602-206HLF                     | CONN HEADER 6POS .100 STR 15AU                                             | Digikey 609-3370-ND                            |
-| 29 2 JP3, JP4                                             | lengths SIP2                  | JUMPER                  | Sullins Connector Solutions              | PBC36SAAN                        | CONN HEADER .100 SINGL STR 36POS                                           | Digikey S1011E-36-ND                           |
-| 30 1 Q1                                                   | 16001-3D                      | 2N7002                  | NXP Semiconductors                       | 2N7002BK,215                     | MOSFET N-CH 60V 350MA SOT23                                                | Digikey 568-5981-1-ND                          |
-| 31 1 Q2                                                   | SOT523-3D                     | MMBT3904                | Diodes Incorporated                      | MMBT3904T-7-F                    | TRANS NPN 40V 0.2A SOT523                                                  | Digikey MMBT3904T-FDICT-ND                     |
-| 32 1 R1                                                   | 0603-3D                       | 20k                     | Rohm Semiconductor                       | MCR03ERTF2002                    | RES SMD20K OHM1%1/10W 0603                                                 | Digikey RHM20.0KCFTR-ND                        |
-| 33 2 R2, R4                                               | 0603-3D                       | 500k                    | Vishay Dale                              | CRCW0603499KFKEA                 | RES SMD499K OHM1%1/10W 0603                                                | Digikey 541-499KHTR-ND                         |
-| 34 5 R3, R12, R21, R26,                                   | 0603-3D                       | 1K                      | Yageo                                    | RC0603FR-071KL                   | RES SMD1K OHM1%1/10W 0603                                                  | Digikey 311-1.00KHRTR-ND                       |
-| R27 35 2 R5, R14                                          | 0603-3D                       | 1.5K                    | Panasonic Electronic Components          | ERJ-3EKF1501V                    | RES SMD1.5K OHM1%1/10W 0603                                                | Digikey P1.50KHTR-ND                           |
-| 36 8 R6, R9, R10, R16, R17, R19, R23, R24                 | 0603-3D                       | 10K                     | Panasonic Electronic Components          | ERJ-3EKF1002V                    | RES SMD10K OHM1%1/10W 0603 RES SMD68OHM1%1/10W0603                         | Digikey P10.0KHTR-ND                           |
-| 37 1 R7                                                   | 0603-3D                       | 68 ohm                  | Samsung Electro-Mechanics America, Inc   | RC1608F680CS                     |                                                                            | Digikey 1276-4550-1-ND                         |
-| 38 3 R8, R30, R31                                         | 0603-3D                       | 100 ohm                 | Samsung Electro-Mechanics America, Inc   | RC1608F101CS                     | RES SMD100OHM1%1/10W 0603 RES SMD4.7K OHM1%1/10W 0603                      | Digikey 1276-3482-2-ND Digikey RHM4.70KCFTR-ND |
-| 39 1 R11                                                  | 0603-3D 0603-3D               | 4.7K 4.02K              | Rohm Semiconductor                       | MCR03ERTF4701                    | RES SMD4.02K OHM0.5% 1/10W                                                 | Digikey 311-4.02KDCT-ND                        |
-| 40 1 R18                                                  | 0402-3D                       | DNI                     | Yageo N/A                                | RT0603DRD074K02L N/A             | N/A                                                                        | N/A N/A                                        |
-| 41 1 R25 42 1 R13, R15, R20, R22, R25                     | 0603-3D                       | DNI                     | N/A                                      | N/A                              | N/A                                                                        | N/A N/A                                        |
-| 43 2 R28, R29                                             | 0603-3D                       | 10 ohm                  | Panasonic Electronic Components          | ERJ-3EKF10R0V                    | RES SMD10OHM1%1/10W0603                                                    | Digikey P10.0HTR-ND                            |
-| 44 2 R33, R35                                             |                               |                         |                                          |                                  |                                                                            |                                                |
-|                                                           | 0603-3D                       | 0Ohm                    | Panasonic Electronic Components          | ERJ-3GEY0R00V                    | RES SMD0.0OHMJUMPER1/10W                                                   | Digikey P0.0GTR-ND                             |
-| 45 2 RT1, RT2                                             | 1206POLYFUSE-3D               | PTC Fuse                | Bourns Inc.                              | MF-NSMF012-2                     | PTC RESETTABLE .12A 30V 1206                                               | Digikey MF-NSMF012-2CT-ND                      |
-| 46 1 SW1                                                  | SIP2                          | DNI                     | N/A                                      | N/A                              | N/A                                                                        | N/A N/A                                        |
-| 47 3 SW2, SW3, SW4                                        | RESET11-3D                    | PUSH                    | C&K Components                           | KSR221GLFS                       | SWITCH TACTILE SPST-NO 0.05A 32V                                           | Digikey 401-1703-1-ND                          |
-| 48 1 U1                                                   | BGA121 8x8mm 0.65p SOT23-5-3D | MAX32550 NC7SZ32        | Maxim Integrated Fairchild Semiconductor | MAX32550                         | Secure Cortex-M3 Flash Microcontroller IC GATE OR 1CH 2-INP SOT-23-5       | N/A N/A Digikey NC7SZ32M5XCT-ND                |
-| 49 1 U2 50 1 U3                                           | VFSOP8                        | SN74LVC3G34             | Texas Instruments                        | NC7SZ32M5X                       | IC BUFFER TRPL NON-INV US8                                                 | Digikey 296-13286-1-ND                         |
-|                                                           |                               |                         |                                          | SN74LVC3G34DCUR                  |                                                                            |                                                |
-| 51 1 U4                                                   | TSSOP20                       | SN74LVC541A             | Texas Instruments                        | SN74LVC541ADBR                   | IC BUFF/DVR TRI-ST 8BIT 20SSOP                                             | Digikey 296-8518-1-ND                          |
-| 52 1 U5                                                   | WASPBGA192 TDFN8 3MM.65T      | MAX32600 MAX16910CATA8+ | Maxim Integrated                         | MAX32600                         | Secure Sensor Measurement Microcontroller                                  | N/A N/A                                        |
-| 53 1 U6 54 2 U7, U9                                       | SOT23-5-3D                    | MAX8887EZK33+T          | Maxim Integrated                         | MAX16910CATA8/V+                 | Linear Regulator 3V/5V/ADJ 200mA LDO 300mA Linear Regulator 3.3v version   | N/A N/A                                        |
-|                                                           |                               |                         | Maxim Integrated                         | MAX8887EZK33+                    |                                                                            | N/A N/A                                        |
-| 55 2 U8, U10 56 2 X1, X3                                  | sot23-6-3D CRYSTAL-ABS07      | MAX3207EAUT+ 32.768KHz  | Maxim Integrated Abracon LLC             | MAX3207EAUT+ ABS07-32.768KHZ-6-T | Dual High-Speed Differential ESD-Protection IC CRYSTAL 32.768KHZ 6.0PF SMD | N/A N/A Digikey 535-11898-1-ND                 |
-| 57 1 X2                                                   | CRYSTAL-ABM3X                 | 12 MHz                  | Abracon LLC                              | ABM3B-12.000MHZ-B2-T             | CRYSTAL 12MHZ 18PF SMD                                                     | Digikey 535-9116-1-ND                          |
-| 58 1 X4                                                   |                               | 24MHz                   | Abracon LLC                              | ABM7-24.000MHZ-D2Y-T             | CRYSTAL 24MHZ 18PF SMD                                                     | Digikey 535-9845-1-ND                          |
+| Item # Quantity Designator | Footprint | Comment | Manufacture Name | Part Number | Description | Vendor Vendor Part Number |
+| - | - | - | - | - | - | - |
+| 1 6 C1, C3, C16, C17, C41, C47 | 0.1uF |  | Samsung Electro-Mechanics America, Inc | CL10B104KO8NNNC | CAP CER 0.1UF 16V 10% X7R 0603 | Digikey 1276-1005-2-ND |
+| 2 1 C2 | CAP0603-3D CAP0603-3D | 30pF | Samsung Electro-Mechanics America, Inc | CL10C300JB8NNNC | CAP CER 30PF 50V 5% NP0 0603 | Digieky 1276-1021-1-ND |
+| 3 4 C4, C5, C18, C19 | CAP0603-3D | 27pF | Samsung Electro-Mechanics America, Inc | CL10C270JB8NNNC | CAP CER 27PF 50V 5% NP0 0603 | Digikey 1276-1086-2-ND |
+| 4 11 C6, C11, C22, C23, C24, C25, C29, C30, C34, C36, C37 | CAP0402-3D | 1.0uF | Samsung Electro-Mechanics America, Inc | CL05A105KQ5NNNC | CAP CER 1UF 6.3V 10% X5R 0402 | Digikey 1276-1010-2-ND |
+| 5 7 C7, C9, C10, C13, C14, C20, C31 | CAP0402-3D | 0.1uF | Samsung Electro-Mechanics America, Inc | CL05A104KQ5NNNC | CAP CER 0.1UF 6.3V 10% X5R 0402 | Digikey 1276-1442-2-ND |
+| 6 1 C8 | CAP0402-3D | 0.01uF | Samsung Electro-Mechanics America, Inc | CL10B103KB8NCNC | CAP CER 10000PF 16V 10% X7R 0402 | Digikey 1276-1051-2-ND |
+| 7 3 C12, C43, C48 | CAP0805-3D | 10uF | TDK Corporation | C2012X5R1A106K125AB | CAP CER 10UF 10V 10% X5R 0805 | Digikey 445-7660-2-ND |
+| 8 1 C15 | CAP0603-3D | 330pF | Murata Electronics North America | GRM1885C1H331JA01D | CAP CER 330PF 50V 5% NP0 0603 | Digikey 490-1439-1-ND |
+| 7 C21, C26, C27, C28, C32, C33, C35 | CAP0603-3D | 4.7uF | Samsung Electro-Mechanics America, Inc | CL10B475KQ8NQNC | CAP CER 4.7UF 6.3V 10% X7R 0603 | Digikey 1276-2087-2-ND |
+| 9 10 2 C38, C44 | CAP0805-3D | 22uF | TDK Corporation | C2012X5R1C226M085AC | CAP CER 22UF 16V 20% X5R 0805 | Digikey 445-14374-1-ND |
+| 11 2 C39, C45 | CAP0603-3D | 0.01uF | Samsung Electro-Mechanics America, Inc | CL10B103KB8NCNC | CAP CER 10000PF 50V 10% X7R 0603 | Digikey 1276-1921-2-ND |
+| 12 2 C40, C46 | CAP0805-3D | 2.2uF | Murata Electronics North America | GRM21BF51C225ZA01L | CAP CER 2.2UF 16V Y5V 0805 | Digikey 490-1741-1-ND |
+| 13 1 C42 | CAP0805-3D | 4.7uF | Samsung Electro-Mechanics America, Inc | CL21A475KPFNNNE | CAP CER 4.7UF 10V 10% X5R 0805 | Digikey 1276-1259-2-ND |
+| 14 2 CN1, CN2 | USBMICROB-3D | Micro USB | FCI | 10103594-0001LF | USB MICRO BTOPMOUNT | Digikey 609-4050-1-ND |
+| 15 4 D1, D4, D9, D10 | 0603LED-3DRED | RED | Lite-On Inc | LTST-C193KRKT-5A | LED RED RECT CLEAR 0603 | Digikey 160-1830-1-ND |
+| 16 2 D2, D5 | 0603LED-3DBLUE | BLUE | OSRAM Opto Semiconductors Inc | LB Q39G-L2N2-35-1 | LED CHIPLED BLUE 470NM 0603SMD | Digikey 475-2816-1-ND |
+| 17 2 D3, D6 | 0603LED-3DGREEN | GREEN | Dialight | 598-8081-107F | LED INGAN GREEN CLEAR 0603SMD | Digikey 350-2036-1-ND |
+| 18 1 D7 | 0603LED-3DORANGE | YELLOW | Wurth Electronics Inc | 150060YS75000 | WL-SMCW SMDCHIP LED WATERCLEAR 120mcd | Digikey 732-4981-1-ND |
+| 19 2 D8, D11 | DIODE2223-3D | ES1B-E3/5AT | Vishay Semiconductor Diodes Division | ES1B-E3/5AT | DIODE UFAST 100V 1A DO214AC | Digikey ES1B-E3/5ATGICT-ND |
+| 20 2 FB1, FB2 | 0805FB-3D | BLM21PG221SN1D | Murata Electronics North America | BLM21PG221SN1D | FERRITE CHIP 220 OHM0805 | Digikey 490-1054-1-ND |
+| 21 1 J3 | SIP10 | CON10 | Sullins Connector Solutions | PPPC101LFBN-RC | CONN HEADER FMALE 10POS .1" GOLD | Digikey S7043-ND |
+| 22 2 J4, J6 | SIP8 | CON8 | Sullins Connector Solutions | PPPC081LFBN-RC | CONN HEADER FEMALE 8POS .1" GOLD | Digikey S7041-ND |
+| 23 1 J5 | SIP6 | CON6 | Sullins Connector Solutions | PPPC061LFBN-RC | CONN HEADER FEMALE 6POS .1" GOLD | Digikey S7039-ND |
+| 24 1 J11 | DIH10X2 | PORT2&3 | FCI | 68602-220HLF | CONN HEADER 20POS .100 STR 15AU | Digikey 609-3375-ND |
+| 25 2 J7 | SIP2 |  |  |  |  |  |
+| 26 3 J13, J15, J16 | DIH8X2 | PORT5,PORT1&4 | FCI | 68602-216HLF | CONN HEADER 16POS .100 STR 15AU | Mouser "609-3374-ND" "649-68602-216HLF" |
+| 27 1 J17 | DIH6X2 | PORT0 | Sullins Connector Solutions | PPPC062LJBN-RC | CONN FEMALE 12POSDL .1" R/A GOLD | Digikey S5559-ND |
+| 28 1 J18 | DIH3x2 | PORT6 | FCI | 68602-206HLF | CONN HEADER 6POS .100 STR 15AU | Digikey 609-3370-ND |
+| 29 2 JP3, JP4 | lengths SIP2 | JUMPER | Sullins Connector Solutions | PBC36SAAN | CONN HEADER .100 SINGL STR 36POS | Digikey S1011E-36-ND |
+| 30 1 Q1 | 16001-3D | 2N7002 | NXP Semiconductors | 2N7002BK,215 | MOSFET N-CH 60V 350MA SOT23 | Digikey 568-5981-1-ND |
+| 31 1 Q2 | SOT523-3D | MMBT3904 | Diodes Incorporated | MMBT3904T-7-F | TRANS NPN 40V 0.2A SOT523 | Digikey MMBT3904T-FDICT-ND |
+| 32 1 R1 | 0603-3D | 20k | Rohm Semiconductor | MCR03ERTF2002 | RES SMD20K OHM1%1/10W 0603 | Digikey RHM20.0KCFTR-ND |
+| 33 2 R2, R4 | 0603-3D | 500k | Vishay Dale | CRCW0603499KFKEA | RES SMD499K OHM1%1/10W 0603 | Digikey 541-499KHTR-ND |
+| 34 5 R3, R12, R21, R26, | 0603-3D | 1K | Yageo | RC0603FR-071KL | RES SMD1K OHM1%1/10W 0603 | Digikey 311-1.00KHRTR-ND |
+| R27 35 2 R5, R14 | 0603-3D | 1.5K | Panasonic Electronic Components | ERJ-3EKF1501V | RES SMD1.5K OHM1%1/10W 0603 | Digikey P1.50KHTR-ND |
+| 36 8 R6, R9, R10, R16, R17, R19, R23, R24 | 0603-3D | 10K | Panasonic Electronic Components | ERJ-3EKF1002V | RES SMD10K OHM1%1/10W 0603 RES SMD68OHM1%1/10W0603 | Digikey P10.0KHTR-ND |
+| 37 1 R7 | 0603-3D | 68 ohm | Samsung Electro-Mechanics America, Inc | RC1608F680CS |  | Digikey 1276-4550-1-ND |
+| 38 3 R8, R30, R31 | 0603-3D | 100 ohm | Samsung Electro-Mechanics America, Inc | RC1608F101CS | RES SMD100OHM1%1/10W 0603 RES SMD4.7K OHM1%1/10W 0603 | Digikey 1276-3482-2-ND Digikey RHM4.70KCFTR-ND |
+| 39 1 R11 | 0603-3D 0603-3D | 4.7K 4.02K | Rohm Semiconductor | MCR03ERTF4701 | RES SMD4.02K OHM0.5% 1/10W | Digikey 311-4.02KDCT-ND |
+| 40 1 R18 | 0402-3D | DNI | Yageo N/A | RT0603DRD074K02L N/A | N/A | N/A N/A |
+| 41 1 R25 42 1 R13, R15, R20, R22, R25 | 0603-3D | DNI | N/A | N/A | N/A | N/A N/A |
+| 43 2 R28, R29 | 0603-3D | 10 ohm | Panasonic Electronic Components | ERJ-3EKF10R0V | RES SMD10OHM1%1/10W0603 | Digikey P10.0HTR-ND |
+| 44 2 R33, R35 |  |  |  |  |  |  |
+|  | 0603-3D | 0Ohm | Panasonic Electronic Components | ERJ-3GEY0R00V | RES SMD0.0OHMJUMPER1/10W | Digikey P0.0GTR-ND |
+| 45 2 RT1, RT2 | 1206POLYFUSE-3D | PTC Fuse | Bourns Inc. | MF-NSMF012-2 | PTC RESETTABLE .12A 30V 1206 | Digikey MF-NSMF012-2CT-ND |
+| 46 1 SW1 | SIP2 | DNI | N/A | N/A | N/A | N/A N/A |
+| 47 3 SW2, SW3, SW4 | RESET11-3D | PUSH | C&K Components | KSR221GLFS | SWITCH TACTILE SPST-NO 0.05A 32V | Digikey 401-1703-1-ND |
+| 48 1 U1 | BGA121 8x8mm 0.65p SOT23-5-3D | MAX32550 NC7SZ32 | Maxim Integrated Fairchild Semiconductor | MAX32550 | Secure Cortex-M3 Flash Microcontroller IC GATE OR 1CH 2-INP SOT-23-5 | N/A N/A Digikey NC7SZ32M5XCT-ND |
+| 49 1 U2 50 1 U3 | VFSOP8 | SN74LVC3G34 | Texas Instruments | NC7SZ32M5X | IC BUFFER TRPL NON-INV US8 | Digikey 296-13286-1-ND |
+|  |  |  |  | SN74LVC3G34DCUR |  |  |
+| 51 1 U4 | TSSOP20 | SN74LVC541A | Texas Instruments | SN74LVC541ADBR | IC BUFF/DVR TRI-ST 8BIT 20SSOP | Digikey 296-8518-1-ND |
+| 52 1 U5 | WASPBGA192 TDFN8 3MM.65T | MAX32600 MAX16910CATA8+ | Maxim Integrated | MAX32600 | Secure Sensor Measurement Microcontroller | N/A N/A |
+| 53 1 U6 54 2 U7, U9 | SOT23-5-3D | MAX8887EZK33+T | Maxim Integrated | MAX16910CATA8/V+ | Linear Regulator 3V/5V/ADJ 200mA LDO 300mA Linear Regulator 3.3v version | N/A N/A |
+|  |  |  | Maxim Integrated | MAX8887EZK33+ |  | N/A N/A |
+| 55 2 U8, U10 56 2 X1, X3 | sot23-6-3D CRYSTAL-ABS07 | MAX3207EAUT+ 32.768KHz | Maxim Integrated Abracon LLC | MAX3207EAUT+ ABS07-32.768KHZ-6-T | Dual High-Speed Differential ESD-Protection IC CRYSTAL 32.768KHZ 6.0PF SMD | N/A N/A Digikey 535-11898-1-ND |
+| 57 1 X2 | CRYSTAL-ABM3X | 12 MHz | Abracon LLC | ABM3B-12.000MHZ-B2-T | CRYSTAL 12MHZ 18PF SMD | Digikey 535-9116-1-ND |
+| 58 1 X4 |  | 24MHz | Abracon LLC | ABM7-24.000MHZ-D2Y-T | CRYSTAL 24MHZ 18PF SMD | Digikey 535-9845-1-ND |
 
 <!-- image -->
 

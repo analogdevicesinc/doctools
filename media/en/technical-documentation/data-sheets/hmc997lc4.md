@@ -41,20 +41,20 @@ The  HmC997lC4  is  a  Gaas  mmiC  pHemT  analog variable  gain  amplifier  and/
 
 ## Electrical Specifications, T A = +25 °C, Vdd1, 2, 3 = 5V, Vctrl = -4.5V, Idd = 170 mA*
 
-| parameter                                | min.    | Typ.    | max.    | min.    | Typ.    | max.    | Units   |
-|------------------------------------------|---------|---------|---------|---------|---------|---------|---------|
-| frequency range                          | 17 - 21 | 17 - 21 | 17 - 21 | 21 - 27 | 21 - 27 | 21 - 27 | GHz     |
-| Gain                                     | 17 .0   | 20      |         | 16      | 19      |         | db      |
-| Gain flatness                            |         | ±0.3    |         |         | ±0.7    |         | db      |
-| Gain Variation Over Temperature          |         | 0.02    |         |         | 0.02    |         | db/ °C  |
-| Gain Control range                       | 12      | 15      |         | 12      | 14      |         | db      |
-| noise figure                             |         | 4.0     |         |         | 3.5     |         | db      |
-| input return loss                        |         | 13      |         |         | 12      |         | db      |
-| Output return loss                       |         | 17      |         |         | 19      |         | db      |
-| Output power for 1 db Compression (p1db) | 21      | 24      |         | 21      | 24      |         | dbm     |
-| Saturated Output power (psat)            |         | 25      |         |         | 24.5    |         | dbm     |
-| Output Third Order intercept (ip3)       |         | 31      |         |         | 30      |         | dbm     |
-| Total Supply Current (idd)               |         | 170     |         |         | 170     |         | ma      |
+| parameter | min. | Typ. | max. | min. | Typ. | max. | Units |
+| - | - | - | - | - | - | - | - |
+| frequency range | 17 - 21 | 17 - 21 | 17 - 21 | 21 - 27 | 21 - 27 | 21 - 27 | GHz |
+| Gain | 17 .0 | 20 |  | 16 | 19 |  | db |
+| Gain flatness |  | ±0.3 |  |  | ±0.7 |  | db |
+| Gain Variation Over Temperature |  | 0.02 |  |  | 0.02 |  | db/ °C |
+| Gain Control range | 12 | 15 |  | 12 | 14 |  | db |
+| noise figure |  | 4.0 |  |  | 3.5 |  | db |
+| input return loss |  | 13 |  |  | 12 |  | db |
+| Output return loss |  | 17 |  |  | 19 |  | db |
+| Output power for 1 db Compression (p1db) | 21 | 24 |  | 21 | 24 |  | dbm |
+| Saturated Output power (psat) |  | 25 |  |  | 24.5 |  | dbm |
+| Output Third Order intercept (ip3) |  | 31 |  |  | 30 |  | dbm |
+| Total Supply Current (idd) |  | 170 |  |  | 170 |  | ma |
 
 v03.0424
 
@@ -148,9 +148,9 @@ Reverse Isolation vs. Temperature
 
 ## Package Information
 
-| part number   | package body material   | lead finish      | mSl rating   | package marking [2]   |
-|---------------|-------------------------|------------------|--------------|-----------------------|
-| HmC997lC4     | alumina, White          | Gold over nickel | mSl3 [1]     | H997 XXXX             |
+| part number | package body material | lead finish | mSl rating | package marking [2] |
+| - | - | - | - | - |
+| HmC997lC4 | alumina, White | Gold over nickel | mSl3 [1] | H997 XXXX |
 
 v03.0424
 
@@ -158,17 +158,17 @@ v03.0424
 
 ## Absolute Maximum Ratings
 
-| Drain bias Voltage (Vdd1, 2, 3)                                  | +5.5V               |
-|------------------------------------------------------------------|---------------------|
-| Gate bias Voltage (Vgg1, 2)                                      | -3 to 0V            |
-| Gain Control Voltage (Vctrl)                                     | -5 to 0V            |
-| rf power input (rfin)                                            | +20 dbm             |
-| Channel Temperature                                              | 175 °C              |
-| Continuous pdiss (T = 85 °C) (derate 10.2 mW/°C above 85 °C) [1] | 0.92W               |
-| Thermal resistance (Channel to ground paddle)                    | 97.6 °C/W           |
-| Storage Temperature                                              | -65 to +150 °C      |
-| Operating Temperature                                            | -40 to +85 °C       |
-| eSD Sensitivity (Hbm)                                            | Class 0 passed 100V |
+| Drain bias Voltage (Vdd1, 2, 3) | +5.5V |
+| - | - |
+| Gate bias Voltage (Vgg1, 2) | -3 to 0V |
+| Gain Control Voltage (Vctrl) | -5 to 0V |
+| rf power input (rfin) | +20 dbm |
+| Channel Temperature | 175 °C |
+| Continuous pdiss (T = 85 °C) (derate 10.2 mW/°C above 85 °C) [1] | 0.92W |
+| Thermal resistance (Channel to ground paddle) | 97.6 °C/W |
+| Storage Temperature | -65 to +150 °C |
+| Operating Temperature | -40 to +85 °C |
+| eSD Sensitivity (Hbm) | Class 0 passed 100V |
 
 ## Outline Drawing
 
@@ -178,11 +178,11 @@ v03.0424
 
 ## Bias Voltage
 
-| Vdd1,2,3 (V)   | idd Total (ma)   |
-|----------------|------------------|
-| +5V            | 170              |
-| Vgg1,2 (V)     | igg Total (ma)   |
-| 0V to -2V      | <0.1 ma          |
+| Vdd1,2,3 (V) | idd Total (ma) |
+| - | - |
+| +5V | 170 |
+| Vgg1,2 (V) | igg Total (ma) |
+| 0V to -2V | <0.1 ma |
 
 <!-- image -->
 
@@ -202,15 +202,15 @@ v03.0424
 
 ## Pin Descriptions
 
-| pin number                                 | function   | Description                                                                                                                            | interface Schematic   |
-|--------------------------------------------|------------|----------------------------------------------------------------------------------------------------------------------------------------|-----------------------|
-| 1, 2, 6, 8, 10, 11, 13, 17, 18, 20, 21, 23 | n/C        | The pins are not connected internally: however all data shown herein was measured with these pins connected to rf/DC ground externally |                       |
-| 3, 5, 14, 16                               | GnD        | These pins and the exposed ground paddle must be connected to rf/DC ground.                                                            |                       |
-| 4                                          | rfin       | This pad is aC coupled and matched to 50 Ohm.                                                                                          |                       |
-| 7, 12                                      | Vgg1, 2    | Gate control for amplifier. adjust voltage to achieve typical idd. please follow 'mmiC amplifier biasing procedure' application note.  |                       |
-| 9                                          | Vctrl      | Gain control Voltage for the amplifier. See assembly diagram for required external components.                                         |                       |
-| 15                                         | rfOUT      | This pad is aC coupled and matched to 50 Ohm.                                                                                          |                       |
-| 19, 22, 24                                 | Vdd3, 2, 1 | Drain bias Voltage for the amplifier. See assembly diagram for required external components                                            |                       |
+| pin number | function | Description | interface Schematic |
+| - | - | - | - |
+| 1, 2, 6, 8, 10, 11, 13, 17, 18, 20, 21, 23 | n/C | The pins are not connected internally: however all data shown herein was measured with these pins connected to rf/DC ground externally |  |
+| 3, 5, 14, 16 | GnD | These pins and the exposed ground paddle must be connected to rf/DC ground. |  |
+| 4 | rfin | This pad is aC coupled and matched to 50 Ohm. |  |
+| 7, 12 | Vgg1, 2 | Gate control for amplifier. adjust voltage to achieve typical idd. please follow 'mmiC amplifier biasing procedure' application note. |  |
+| 9 | Vctrl | Gain control Voltage for the amplifier. See assembly diagram for required external components. |  |
+| 15 | rfOUT | This pad is aC coupled and matched to 50 Ohm. |  |
+| 19, 22, 24 | Vdd3, 2, 1 | Drain bias Voltage for the amplifier. See assembly diagram for required external components |  |
 
 v03.0424
 
@@ -242,15 +242,15 @@ v03.0424
 
 ## List of Materials for Evaluation PCB EVAL01-HMC997LC4  [1]
 
-| item      | Description                       |
-|-----------|-----------------------------------|
-| J1, J4    | pCb mount Sma rf Connectors       |
-| J5 - J10  | DC pin                            |
-| C1 - C6   | 100 pf Capacitor, 0402 pkg.       |
-| C7 - C12  | 1000 pf Capacitor, 0603 pkg.      |
-| C13 - C18 | 2.2 µf Capacitor, CaSe a          |
-| U1        | HmC997lC4 Variable Gain amplifier |
-| pCb [2]   | 122172 evaluation pCb             |
+| item | Description |
+| - | - |
+| J1, J4 | pCb mount Sma rf Connectors |
+| J5 - J10 | DC pin |
+| C1 - C6 | 100 pf Capacitor, 0402 pkg. |
+| C7 - C12 | 1000 pf Capacitor, 0603 pkg. |
+| C13 - C18 | 2.2 µf Capacitor, CaSe a |
+| U1 | HmC997lC4 Variable Gain amplifier |
+| pCb [2] | 122172 evaluation pCb |
 
 v03.0424
 

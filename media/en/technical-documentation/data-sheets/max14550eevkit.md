@@ -18,46 +18,46 @@ The MAX14550E evaluation kit (EV kit) provides a proven design  to  evaluate  th
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14550EEVKIT+ | EV Kit |
 
 ## Component List
 
 * EP = Exposed pad.
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                            |
-|--------------------|-------|------------------------------------------------------------------------|
-| C1, C3, C4, C6-C9  |     7 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
-| C2, C5, C10        |     3 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
-| D1, D2             |     2 | Green LEDs (0603)                                                      |
-| JU1, JU2, JU5, JU6 |     4 | 3-pin headers                                                          |
-| JU3, JU4           |     2 | 2-pin headers                                                          |
-| JU7                |     0 | Not installed, 2-pin header                                            |
-| P1                 |     1 | USB type-A, right-angle PC-mount receptacle                            |
-| P2                 |     1 | USB type-B, right-angle PC-mount receptacle                            |
-| R1, R2             |     0 | Not installed, resistors (0603)                                        |
-| R3                 |     1 | 75k I Q 1% resistor (0603)                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C4, C6-C9 | 7 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C2, C5, C10 | 3 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
+| D1, D2 | 2 | Green LEDs (0603) |
+| JU1, JU2, JU5, JU6 | 4 | 3-pin headers |
+| JU3, JU4 | 2 | 2-pin headers |
+| JU7 | 0 | Not installed, 2-pin header |
+| P1 | 1 | USB type-A, right-angle PC-mount receptacle |
+| P2 | 1 | USB type-B, right-angle PC-mount receptacle |
+| R1, R2 | 0 | Not installed, resistors (0603) |
+| R3 | 1 | 75k I Q 1% resistor (0603) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                               |
-|---------------|-------|-----------------------------------------------------------|
-| R4, R6        |     2 | 49.9k I Q 1% resistors (0603)                             |
-| R5            |     1 | 43.2k I Q 1% resistor (0603)                              |
-| R7, R8        |     2 | 0 I Q 5% resistors (0603)                                 |
-| R9, R10       |     2 | 470 I Q 5% resistors (0603)                               |
-| TP1, TP3, TP5 |     3 | Red multipurpose test points                              |
-| TP2, TP4, TP6 |     3 | Black multipurpose test points                            |
-| TP7, TP8, TP9 |     0 | Not installed, miniature test points                      |
-| U1            |     1 | Host USB charger switch (10 TDFN-EP*) Maxim MAX14550EETB+ |
-| -             |     1 | USB high-speed A-to-B cables, 5ft                         |
-| -             |     1 | USB A-to-micro-B cable, 1m                                |
-| -             |     6 | Shunts                                                    |
-| -             |     1 | PCB: MAX14550E EVALUATION KIT+                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R4, R6 | 2 | 49.9k I Q 1% resistors (0603) |
+| R5 | 1 | 43.2k I Q 1% resistor (0603) |
+| R7, R8 | 2 | 0 I Q 5% resistors (0603) |
+| R9, R10 | 2 | 470 I Q 5% resistors (0603) |
+| TP1, TP3, TP5 | 3 | Red multipurpose test points |
+| TP2, TP4, TP6 | 3 | Black multipurpose test points |
+| TP7, TP8, TP9 | 0 | Not installed, miniature test points |
+| U1 | 1 | Host USB charger switch (10 TDFN-EP*) Maxim MAX14550EETB+ |
+| - | 1 | USB high-speed A-to-B cables, 5ft |
+| - | 1 | USB A-to-micro-B cable, 1m |
+| - | 6 | Shunts |
+| - | 1 | PCB: MAX14550E EVALUATION KIT+ |
 
 ## Component Supplier
 
-| SUPPLIER                         | PHONE        | WEBSITE                     |
-|----------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX14550E when contacting this component supplier.
@@ -87,20 +87,20 @@ The  MAX14550E  EV  kit  is  fully  assembled  and  tested. Follow the steps bel
 
 ## Table 1. MAX14550E EV Kit Jumper Description (JU1-JU6)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                    |
-|----------|------------------|----------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Connects VCC to +5V from VBUS on P2. When the USB cable is plugged into the PC, VBUS volt- age appears on TP1. |
-| JU1      | 2-3              | Connects VCC to TP3 (EXTVCC). Apply an external 5V supply between TP3 and TP4.                                 |
-| JU2      | 1-2*             | Selects VCC as charging source for P1                                                                          |
-| JU2      | 2-3              | Selects TP5 (EXTCHG) as the charging source for P1. Apply the external 5V supply between TP5 and TP6.          |
-| JU3      | Open*            | External voltage-divider is used                                                                               |
-| JU3      | Closed           | Internal voltage-divider is used                                                                               |
-| JU4      | Open             | RDM test point                                                                                                 |
-| JU4      | Closed*          | Normal operation                                                                                               |
-| JU5      | 1-2*             | CB0 is connected to VCC (CB0 = 1)                                                                              |
-| JU5      | 2-3              | CB0 is connected to GND (CB0 = 0)                                                                              |
-| JU6      | 1-2*             | CB1 is connected to VCC (CB1 = 1)                                                                              |
-| JU6      | 2-3              | CB1 is connected to GND (CB1 = 0)                                                                              |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connects VCC to +5V from VBUS on P2. When the USB cable is plugged into the PC, VBUS volt- age appears on TP1. |
+| JU1 | 2-3 | Connects VCC to TP3 (EXTVCC). Apply an external 5V supply between TP3 and TP4. |
+| JU2 | 1-2* | Selects VCC as charging source for P1 |
+| JU2 | 2-3 | Selects TP5 (EXTCHG) as the charging source for P1. Apply the external 5V supply between TP5 and TP6. |
+| JU3 | Open* | External voltage-divider is used |
+| JU3 | Closed | Internal voltage-divider is used |
+| JU4 | Open | RDM test point |
+| JU4 | Closed* | Normal operation |
+| JU5 | 1-2* | CB0 is connected to VCC (CB0 = 1) |
+| JU5 | 2-3 | CB0 is connected to GND (CB0 = 0) |
+| JU6 | 1-2* | CB1 is connected to VCC (CB1 = 1) |
+| JU6 | 2-3 | CB1 is connected to GND (CB1 = 0) |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -118,12 +118,12 @@ The  MAX14550E  EV  kit  provides  a  proven  layout  to evaluate the MAX14550E 
 
 ## Table 2. Digital Inputs States
 
-|   CB0 |   CB1 | DP/DM                           | COMMENT            | INTERNAL RESISTOR-DIVIDER STATE IF NO EXTERNAL DIVIDER IS PRESENT   |
-|-------|-------|---------------------------------|--------------------|---------------------------------------------------------------------|
-|     0 |     0 | Autodetection circuit active    | -                  | Connected                                                           |
-|     0 |     1 | Shorted together                | Auto mode disabled | Not connected                                                       |
-|     1 |     0 | Connected to resistor- dividers | Auto mode disabled | Connected                                                           |
-|     1 |     1 | Connected to TDP/TDM            | USB traffic active | Not connected                                                       |
+| CB0 | CB1 | DP/DM | COMMENT | INTERNAL RESISTOR-DIVIDER STATE IF NO EXTERNAL DIVIDER IS PRESENT |
+| - | - | - | - | - |
+| 0 | 0 | Autodetection circuit active | - | Connected |
+| 0 | 1 | Shorted together | Auto mode disabled | Not connected |
+| 1 | 0 | Connected to resistor- dividers | Auto mode disabled | Connected |
+| 1 | 1 | Connected to TDP/TDM | USB traffic active | Not connected |
 
 <!-- image -->
 

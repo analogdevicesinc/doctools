@@ -16,52 +16,52 @@ The board comes with a MAX1611 installed, but with minimal modification, the EV 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART            | TEMP. RANGE   | BOARD TYPE    |
-|-----------------|---------------|---------------|
-| MAX1611EVKIT-SO | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX1611EVKIT-SO | 0°C to +70°C | Surface Mount |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION           |   QTY | DESCRIPTION                                                                |
-|-----------------------|-------|----------------------------------------------------------------------------|
-| C1                    |     1 | 0.1µF, low-dissipation capacitor WIMA SMD7.3                               |
-| C2                    |     1 | 18pF, 3.1kV, ceramic high-voltage capacitor Murata-Erie GHM1038-SL-180J-3K |
-| C3, C5                |     2 | 0.027µF ceramic capacitors                                                 |
-| C4, C6, C7, C8        |     4 | 0.1µF ceramic capacitors                                                   |
-| C9                    |     1 | Low-ESR, 10µF, 35V surface-mount tantalum capacitor AVX TPSD106M035R0300   |
-| C20, C21              |     0 | Open                                                                       |
-| D1, D3, D20, D21, D22 |     5 | Diodes: Central Semiconductor CMPD4448 (or CMPD2838)                       |
-| D2                    |     1 | 1A, 30V Schottky diode Motorola MBRS130LT3                                 |
-| D23, D24, D25         |     3 | 6V, axial-leaded, type 1N5232B zener diodes                                |
-| J1                    |     1 | Right-angle DB25 male connector                                            |
-| JU1-JU4               |     0 | Open                                                                       |
-| L1                    |     1 | 100µH, 1.0A inductor Coilcraft DO3316-104                                  |
-| Q1, Q2                |     2 | NPN transistors Zetex FMMT619                                              |
-| Q20, Q21, Q23         |     3 | NPN transistors Central Semiconductor CMPT3904                             |
-| R2                    |     1 | 510 W , 5% resistor                                                        |
-| R3                    |     1 | Open                                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF, low-dissipation capacitor WIMA SMD7.3 |
+| C2 | 1 | 18pF, 3.1kV, ceramic high-voltage capacitor Murata-Erie GHM1038-SL-180J-3K |
+| C3, C5 | 2 | 0.027µF ceramic capacitors |
+| C4, C6, C7, C8 | 4 | 0.1µF ceramic capacitors |
+| C9 | 1 | Low-ESR, 10µF, 35V surface-mount tantalum capacitor AVX TPSD106M035R0300 |
+| C20, C21 | 0 | Open |
+| D1, D3, D20, D21, D22 | 5 | Diodes: Central Semiconductor CMPD4448 (or CMPD2838) |
+| D2 | 1 | 1A, 30V Schottky diode Motorola MBRS130LT3 |
+| D23, D24, D25 | 3 | 6V, axial-leaded, type 1N5232B zener diodes |
+| J1 | 1 | Right-angle DB25 male connector |
+| JU1-JU4 | 0 | Open |
+| L1 | 1 | 100µH, 1.0A inductor Coilcraft DO3316-104 |
+| Q1, Q2 | 2 | NPN transistors Zetex FMMT619 |
+| Q20, Q21, Q23 | 3 | NPN transistors Central Semiconductor CMPT3904 |
+| R2 | 1 | 510 W , 5% resistor |
+| R3 | 1 | Open |
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                       |
-|------------------------------|-------|---------------------------------------------------|
-| R4                           |     1 | 8.2k W , 5% resistor                              |
-| R5                           |     1 | 150k W , 5% resistor                              |
-| R6                           |     1 | 51k W , 5% resistor                               |
-| R7                           |     1 | 20 W , 5% resistor                                |
-| R8, R9, R10, R13, R14        |     0 | Open                                              |
-| R11                          |     1 | 1 W , 5% resistor                                 |
-| R12                          |     1 | 1.2 W , 5% resistor                               |
-| R20, R21, R22                |     3 | 510k W , 10% resistors                            |
-| R24, R25, R26, R30, R31, R32 |     6 | 10k W , 10% resistors                             |
-| R27, R28, R29                |     3 | 100k W , 10% resistors                            |
-| R33, R34, R35                |     3 | 100 W , 10% resistors                             |
-| SW1, SW2*                    |     2 | Momentary pushbutton switches (MAX1610)           |
-| SW3                          |     1 | Slide switch                                      |
-| T1                           |     1 | CCFT transformer Coiltronics CTX110605            |
-| U1                           |     1 | MAX1611ESE CCFT controller with SMBus interface   |
-| U1*                          |     1 | MAX1610ESE CCFT controller with up/down interface |
-| U2                           |     1 | 74HC14 hex Schmitt-trigger inverter               |
-| None                         |     1 | 7" x 2.5" MAX1611 printed circuit board           |
-| None                         |     1 | Software disk: MAX1611 DEMO DISK                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R4 | 1 | 8.2k W , 5% resistor |
+| R5 | 1 | 150k W , 5% resistor |
+| R6 | 1 | 51k W , 5% resistor |
+| R7 | 1 | 20 W , 5% resistor |
+| R8, R9, R10, R13, R14 | 0 | Open |
+| R11 | 1 | 1 W , 5% resistor |
+| R12 | 1 | 1.2 W , 5% resistor |
+| R20, R21, R22 | 3 | 510k W , 10% resistors |
+| R24, R25, R26, R30, R31, R32 | 6 | 10k W , 10% resistors |
+| R27, R28, R29 | 3 | 100k W , 10% resistors |
+| R33, R34, R35 | 3 | 100 W , 10% resistors |
+| SW1, SW2* | 2 | Momentary pushbutton switches (MAX1610) |
+| SW3 | 1 | Slide switch |
+| T1 | 1 | CCFT transformer Coiltronics CTX110605 |
+| U1 | 1 | MAX1611ESE CCFT controller with SMBus interface |
+| U1* | 1 | MAX1610ESE CCFT controller with up/down interface |
+| U2 | 1 | 74HC14 hex Schmitt-trigger inverter |
+| None | 1 | 7" x 2.5" MAX1611 printed circuit board |
+| None | 1 | Software disk: MAX1611 DEMO DISK |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 
@@ -73,15 +73,15 @@ For free samples &amp; the latest literature: http://www.maxim-ic.com, or phone 
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE          | FAX            |
-|-----------------------|----------------|----------------|
-| AVX                   | (803) 946-0690 | (803) 626-3123 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | (803) 946-0690 | (803) 626-3123 |
 | Central Semiconductor | (516) 435-1110 | (516) 435-1824 |
-| Coilcraft             | (847) 639-6400 | (847) 639-1469 |
-| Coiltronics           | (561) 241-7876 | (561) 241-9339 |
-| Motorola              | (602) 303-5454 | (602) 994-6430 |
-| WIMA                  | (914) 347-2474 | (914) 347-7230 |
-| Zetex USA             | (516) 543-7100 | (516) 864-7630 |
+| Coilcraft | (847) 639-6400 | (847) 639-1469 |
+| Coiltronics | (561) 241-7876 | (561) 241-9339 |
+| Motorola | (602) 303-5454 | (602) 994-6430 |
+| WIMA | (914) 347-2474 | (914) 347-7230 |
+| Zetex USA | (516) 543-7100 | (516) 864-7630 |
 
 ## Evaluating the MAX1611
 

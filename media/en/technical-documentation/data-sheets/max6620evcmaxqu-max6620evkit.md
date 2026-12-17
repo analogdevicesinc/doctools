@@ -13,20 +13,20 @@ The Maxim CMAXQUSB command module provides the I 2 C/SMBus interface and is conn
 
 ## MAX6620 EV System
 
-| PART          |   QTY | DESCRIPTION                          |
-|---------------|-------|--------------------------------------|
-| MAX6620EVKIT+ |     1 | MAX6620 EV kit                       |
-| CMAXQUSB+     |     1 | I 2 C/SMBus interface command module |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX6620EVKIT+ | 1 | MAX6620 EV kit |
+| CMAXQUSB+ | 1 | I 2 C/SMBus interface command module |
 
 ## MAX6620 EV Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C1-C6         |     6 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K TDK C1608X7R1C104K |
-| J1            |     1 | 2 x 10 right-angle receptacle                                                          |
-| J2-J5         |     4 | 3-pin headers, 0.1in pitch, vertical, friction lock                                    |
-| JU1           |     1 | 2-pin header                                                                           |
-| JU2-JU6       |     5 | 3-pin headers                                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C6 | 6 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K TDK C1608X7R1C104K |
+| J1 | 1 | 2 x 10 right-angle receptacle |
+| J2-J5 | 4 | 3-pin headers, 0.1in pitch, vertical, friction lock |
+| JU1 | 1 | 2-pin header |
+| JU2-JU6 | 5 | 3-pin headers |
 
 Windows Vista is a registered trademark of Microsoft Corp. SMBus is a trademark of Intel Corp.
 
@@ -41,49 +41,49 @@ Features
 
 ## Ordering Information
 
-| TYPE      |
-|-----------|
-| EV Kit    |
+| TYPE |
+| - |
+| EV Kit |
 | EV System |
 
 ## Component Lists
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                      |
-|---------------|-------|--------------------------------------------------------------------------------------------------|
-| Q1-Q4         |     4 | 20V, 1A, PNP silicon EPI transistors ON Semi BCP69T1G                                            |
-| R1-R4         |     4 | 2.7k Ω ±5% resistors (0603)                                                                      |
-| R5, R6        |     0 | Not installed, resistors (0603)                                                                  |
-| R7            |     1 | 4.7k Ω ±5% resistor (0603)                                                                       |
-| R8-R11        |     4 | 10k Ω ±5% resistors (0603)                                                                       |
-| U1            |     1 | Quad linear fan-speed controller (28 TQFN-EP*, 5mm x 5mm x 0.8mm) Maxim MAX6620ATI+              |
-| Y1            |     1 | Standard 32.768kHz quartz crystal, 12.5pF load capacitance Hong Kong X'tals 3TK0327680D1CF5GX-0A |
-| -             |     6 | Shunts                                                                                           |
-| -             |     1 | PCB: MAX6620 Evaluation Kit+                                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q1-Q4 | 4 | 20V, 1A, PNP silicon EPI transistors ON Semi BCP69T1G |
+| R1-R4 | 4 | 2.7k Ω ±5% resistors (0603) |
+| R5, R6 | 0 | Not installed, resistors (0603) |
+| R7 | 1 | 4.7k Ω ±5% resistor (0603) |
+| R8-R11 | 4 | 10k Ω ±5% resistors (0603) |
+| U1 | 1 | Quad linear fan-speed controller (28 TQFN-EP*, 5mm x 5mm x 0.8mm) Maxim MAX6620ATI+ |
+| Y1 | 1 | Standard 32.768kHz quartz crystal, 12.5pF load capacitance Hong Kong X'tals 3TK0327680D1CF5GX-0A |
+| - | 6 | Shunts |
+| - | 1 | PCB: MAX6620 Evaluation Kit+ |
 
 ## MAX6620 Evaluation Kit/Evaluation System
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE          | WEBSITE                 |
-|-----------------------|----------------|-------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Hong Kong X'tals Ltd. | +852-3511-2388 | www.hongkongcrystal.com |
-| Murata Mfg. Co., Ltd. | 770-436-1300   | www.murata.com          |
-| ONSemiconductor       | 602-244-6600   | www.onsemi.com          |
-| TDK Corp.             | 847-803-6100   | www.component.tdk.com   |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| ONSemiconductor | 602-244-6600 | www.onsemi.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX6620 when contacting these component suppliers.
 
 ## MAX6620 EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX6620.EXE             | Application program                        |
-| TROUBLESHOOTING_USB.PDF | USB driver installation help file          |
-| FTD2XX.INF              | USB driver file                            |
-| UNINST.INI              | Uninstalls the EV kit software             |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX6620.EXE | Application program |
+| TROUBLESHOOTING_USB.PDF | USB driver installation help file |
+| FTD2XX.INF | USB driver file |
+| UNINST.INI | Uninstalls the EV kit software |
 
 ## Quick Start
 
@@ -228,10 +228,10 @@ The MAX6620 EV kit gives the option to use the MAX6620's internal oscillator or 
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT POSITION   | X1 PIN                     | OSCILLATOR                        |
-|------------------|----------------------------|-----------------------------------|
-| Installed        | Connected to X2 through Y1 | External 32.768kHz quartz crystal |
-| Not installed*   | Open                       | Internal oscillator used          |
+| SHUNT POSITION | X1 PIN | OSCILLATOR |
+| - | - | - |
+| Installed | Connected to X2 through Y1 | External 32.768kHz quartz crystal |
+| Not installed* | Open | Internal oscillator used |
 
 *Default position.
 
@@ -247,10 +247,10 @@ The MAX6620 gives the option to power VCC through the CMAXQUSB module or through
 
 Table 2. Jumper JU2 Functions
 
-| SHUNT POSITION   | VCC PIN                               |
-|------------------|---------------------------------------|
-| 1-2              | External 3.0V to 5.5V supply required |
-| 2-3*             | Powered from CMAXQUSB module          |
+| SHUNT POSITION | VCC PIN |
+| - | - |
+| 1-2 | External 3.0V to 5.5V supply required |
+| 2-3* | Powered from CMAXQUSB module |
 
 *Default position.
 
@@ -260,11 +260,11 @@ The MAX6620 samples the DAC\_START input when power is first applied and sets th
 
 Table 5. Jumper JU5 Functions
 
-| SHUNT POSITION   | DAC_START PIN    | INITIAL FAN DRIVE VOLTAGE   |
-|------------------|------------------|-----------------------------|
-| 1-2*             | Connected to VCC | VFAN                        |
-| Not installed    | Open             | 0.75 x VFAN                 |
-| 2-3              | Connected to GND | 0V                          |
+| SHUNT POSITION | DAC_START PIN | INITIAL FAN DRIVE VOLTAGE |
+| - | - | - |
+| 1-2* | Connected to VCC | VFAN |
+| Not installed | Open | 0.75 x VFAN |
+| 2-3 | Connected to GND | 0V |
 
 *Default position.
 
@@ -274,11 +274,11 @@ The MAX6620 is programmable to one of three I 2 C slave addresses through jumper
 
 Table 3. Jumper JU3 Functions
 
-| SHUNT POSITION   | ADD PIN          | ADDRESS   |
-|------------------|------------------|-----------|
-| 1-2              | Connected to VCC | 0x54      |
-| Not installed    | Open             | 0x52      |
-| 2-3*             | Connected to GND | 0x50      |
+| SHUNT POSITION | ADD PIN | ADDRESS |
+| - | - | - |
+| 1-2 | Connected to VCC | 0x54 |
+| Not installed | Open | 0x52 |
+| 2-3* | Connected to GND | 0x50 |
 
 *Default position.
 
@@ -288,10 +288,10 @@ The MAX6620 I 2 C watchdog function (see Table 4) monitors SDA and SCL when enab
 
 Table 4. Jumper JU4 Functions
 
-| SHUNT POSITION   | WD_START PIN     | WDFUNCTION   |
-|------------------|------------------|--------------|
-| 1-2              | Connected to VCC | Enabled      |
-| 2-3*             | Connected to GND | Disabled     |
+| SHUNT POSITION | WD_START PIN | WDFUNCTION |
+| - | - | - |
+| 1-2 | Connected to VCC | Enabled |
+| 2-3* | Connected to GND | Disabled |
 
 *Default position.
 
@@ -303,11 +303,11 @@ The initial spin-up behavior of the MAX6620 is sampled at the input of SPIN\_STA
 
 Table 6. Jumper JU6 Functions
 
-| SHUNT POSITION   | SPIN_START PIN   | INITIAL SPIN-UP BEHAVIOR                                                  |
-|------------------|------------------|---------------------------------------------------------------------------|
-| 1-2              | Connected to VCC | Full-scale drive voltage until two tachometer pulses, or 1s has elapsed   |
-| Not installed    | Open             | Full-scale drive voltage until two tachometer pulses, or 0.5s has elapsed |
-| 2-3*             | Connected to GND | Spin-up disabled                                                          |
+| SHUNT POSITION | SPIN_START PIN | INITIAL SPIN-UP BEHAVIOR |
+| - | - | - |
+| 1-2 | Connected to VCC | Full-scale drive voltage until two tachometer pulses, or 1s has elapsed |
+| Not installed | Open | Full-scale drive voltage until two tachometer pulses, or 0.5s has elapsed |
+| 2-3* | Connected to GND | Spin-up disabled |
 
 *Default position.
 

@@ -29,57 +29,57 @@ The EV-SC594-SOM evaluation board contains ESD (electrostatic discharge) sensiti
 
 ## Contents
 
-| Preface                                                                                                                                                           |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Purpose of This Manual.................................................................................................................................1-1        |
-| Manual Contents...........................................................................................................................................1-1     |
-| Technical Support..........................................................................................................................................1-2    |
-| Supported Integrated Circuit .........................................................................................................................1-2         |
-| Supported Tools.............................................................................................................................................1-3   |
-| Product Information......................................................................................................................................1-3      |
-| Analog Devices Website..............................................................................................................................1-3           |
-| EngineerZone.............................................................................................................................................1-3      |
-| Using the Board                                                                                                                                                   |
-| Product Overview..........................................................................................................................................2-1     |
-| Package Contents...........................................................................................................................................2-3    |
-| Default Configuration ...................................................................................................................................2-3      |
-| CrossCore Embedded Studio (CCES) Setup ..................................................................................................2-4                      |
-| Debug Interface .............................................................................................................................................2-4  |
+| Preface |
+| - |
+| Purpose of This Manual.................................................................................................................................1-1 |
+| Manual Contents...........................................................................................................................................1-1 |
+| Technical Support..........................................................................................................................................1-2 |
+| Supported Integrated Circuit .........................................................................................................................1-2 |
+| Supported Tools.............................................................................................................................................1-3 |
+| Product Information......................................................................................................................................1-3 |
+| Analog Devices Website..............................................................................................................................1-3 |
+| EngineerZone.............................................................................................................................................1-3 |
+| Using the Board |
+| Product Overview..........................................................................................................................................2-1 |
+| Package Contents...........................................................................................................................................2-3 |
+| Default Configuration ...................................................................................................................................2-3 |
+| CrossCore Embedded Studio (CCES) Setup ..................................................................................................2-4 |
+| Debug Interface .............................................................................................................................................2-4 |
 | Board Power ..................................................................................................................................................2-4 |
-| Power-On-Self Test........................................................................................................................................2-5     |
-| Example Programs.........................................................................................................................................2-5      |
-| Reference Design Information .......................................................................................................................2-5           |
-| IS25LP512M - 512M-bit Serial Flash Memory with Dual and Quad SPI .....................................................2-5                                         |
-| IS25LX256 - 256M-bit Serial Octal Flash Memory.......................................................................................2-6                          |
-| IS43TR16512BL - 1Gx8, 512Mx16 8Gb DDR3 SDRAM ...........................................................................2-6                                       |
-| LT8636 - 42V, 5A/7A Peak Synchronous Step-Down Silent Switcher with 2.5µA Quiescent Current ..........2-7                                                         |
-| LTC3307A - 5V, 3A Synchronous Step-Down Silent Switcher in 2mm × 2mm LQFN .................................2-7                                                    |
-| LTC3310S - 5V, 10A Synchronous Step-Down Silent Switcher 2 in 3mm × 3mm LQFN ............................2-8                                                      |
-| ADP151 - Ultralow Noise, 200 mA, CMOS Linear Regulator .....................................................................2-8                                   |
+| Power-On-Self Test........................................................................................................................................2-5 |
+| Example Programs.........................................................................................................................................2-5 |
+| Reference Design Information .......................................................................................................................2-5 |
+| IS25LP512M - 512M-bit Serial Flash Memory with Dual and Quad SPI .....................................................2-5 |
+| IS25LX256 - 256M-bit Serial Octal Flash Memory.......................................................................................2-6 |
+| IS43TR16512BL - 1Gx8, 512Mx16 8Gb DDR3 SDRAM ...........................................................................2-6 |
+| LT8636 - 42V, 5A/7A Peak Synchronous Step-Down Silent Switcher with 2.5µA Quiescent Current ..........2-7 |
+| LTC3307A - 5V, 3A Synchronous Step-Down Silent Switcher in 2mm × 2mm LQFN .................................2-7 |
+| LTC3310S - 5V, 10A Synchronous Step-Down Silent Switcher 2 in 3mm × 3mm LQFN ............................2-8 |
+| ADP151 - Ultralow Noise, 200 mA, CMOS Linear Regulator .....................................................................2-8 |
 
-| STUSB4500 - USB 3.0 Power Delivery.........................................................................................................2-9                       |
-|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Hardware Reference                                                                                                                                                   |
-| System Architecture .......................................................................................................................................3-1       |
-| Software-Controlled Switches (SoftConfig)....................................................................................................3-2                     |
-| Overview of SoftConfig..............................................................................................................................3-3              |
-| SoftConfig on the Board.............................................................................................................................3-6              |
-| Programming SoftConfig Switches.............................................................................................................3-6                      |
+| STUSB4500 - USB 3.0 Power Delivery.........................................................................................................2-9 |
+| - |
+| Hardware Reference |
+| System Architecture .......................................................................................................................................3-1 |
+| Software-Controlled Switches (SoftConfig)....................................................................................................3-2 |
+| Overview of SoftConfig..............................................................................................................................3-3 |
+| SoftConfig on the Board.............................................................................................................................3-6 |
+| Programming SoftConfig Switches.............................................................................................................3-6 |
 | Switches.........................................................................................................................................................3-9 |
-| Boot Mode Select ( SW1 )...........................................................................................................................3-9               |
-| Reset Pushbutton ( SW2 ).........................................................................................................................3-10                |
-| Jumpers .......................................................................................................................................................3-10  |
-| Power ( JP1 )...........................................................................................................................................3-10         |
+| Boot Mode Select ( SW1 )...........................................................................................................................3-9 |
+| Reset Pushbutton ( SW2 ).........................................................................................................................3-10 |
+| Jumpers .......................................................................................................................................................3-10 |
+| Power ( JP1 )...........................................................................................................................................3-10 |
 | LEDs ...........................................................................................................................................................3-10 |
-| Fault ( LED1 ) ..........................................................................................................................................3-11        |
-| Power ( LED3 ) ........................................................................................................................................3-11          |
-| GPIO ( LED2, LED4, LED5 ) ............................................................................................................3-11                           |
-| Reset ( LED6 )..........................................................................................................................................3-12         |
-| Connectors ..................................................................................................................................................3-12    |
-| JTAG ( P1 )..............................................................................................................................................3-13        |
-| MicroUSB Connector ( ) ..........................................................................................................................3-13                |
-| USB Type C Connector ( P3 )..................................................................................................................3-14                    |
-| SoM Interface Connection ( J1,J2 and J3 )......................................................................................3-14                                  |
+| Fault ( LED1 ) ..........................................................................................................................................3-11 |
+| Power ( LED3 ) ........................................................................................................................................3-11 |
+| GPIO ( LED2, LED4, LED5 ) ............................................................................................................3-11 |
+| Reset ( LED6 )..........................................................................................................................................3-12 |
+| Connectors ..................................................................................................................................................3-12 |
+| JTAG ( P1 )..............................................................................................................................................3-13 |
+| MicroUSB Connector ( ) ..........................................................................................................................3-13 |
+| USB Type C Connector ( P3 )..................................................................................................................3-14 |
+| SoM Interface Connection ( J1,J2 and J3 )......................................................................................3-14 |
 
 ## 1   Preface
 
@@ -429,11 +429,11 @@ The Default Processor Interface Availability table lists the processor and board
 
 Table 3-1: Default Processor Interface Availability
 
-| Interface   | Availability by Default   |
-|-------------|---------------------------|
-| UART0       | USB to UART FTDI232RQ     |
-| SPI Flash   | Quad mode enabled         |
-| LEDs        | Enabled                   |
+| Interface | Availability by Default |
+| - | - |
+| UART0 | USB to UART FTDI232RQ |
+| SPI Flash | Quad mode enabled |
+| LEDs | Enabled |
 
 ## Programming SoftConfig Switches
 
@@ -441,22 +441,22 @@ On the board, two Microchip MCP23017 devices exist. Each of these devices have t
 
 - Each GPIO register controls eight signals (software switches).
 
-| GPIO Register   | Register Address   |
-|-----------------|--------------------|
-| GPIOA           | 0x12               |
+| GPIO Register | Register Address |
+| - | - |
+| GPIOA | 0x12 |
 
-| GPIO Register   | Register Address   |
-|-----------------|--------------------|
-| GPIOB           | 0x13               |
+| GPIO Register | Register Address |
+| - | - |
+| GPIOB | 0x13 |
 
 - By default, the Microchip MCP23017 GPIO signals function as input signals.
 
 The signals must be programmed as output signals to override their default values. A zero is programmed into the register to enable the signal as an output. The following table shows the Microchip register addresses.
 
-| IODIR Register   | IODIR Register Address   |
-|------------------|--------------------------|
-| IODIRA           | 0x00                     |
-| IODIRB           | 0x01                     |
+| IODIR Register | IODIR Register Address |
+| - | - |
+| IODIRA | 0x00 |
+| IODIRB | 0x01 |
 
 Each example in the Board Support Software (BSP) includes source files that program the soft switches, even if the default settings are being used. The README for each example identifies only the signals that are being changed from their default values. The code that programs the soft switches is located in the SoftConfig\_XXX.c file in each example where XXX is the name of the baord.
 
@@ -464,17 +464,17 @@ The following tables ( I 2 C Hardware Address 0x21 and I 2 C Hardware Address 0x
 
 ## Table 3-2: I 2 C Hardware Address 0x21
 
-| GPIO   | MCP23017 Register Address   | Default Value   |
-|--------|-----------------------------|-----------------|
-| GPIOA  | 0x12                        | 0x02            |
-| GPIOB  | 0x13                        | 0xC4            |
+| GPIO | MCP23017 Register Address | Default Value |
+| - | - | - |
+| GPIOA | 0x12 | 0x02 |
+| GPIOB | 0x13 | 0xC4 |
 
 ## Table 3-3: I 2 C Hardware Address 0x22
 
-| GPIO   | MCP23017 Register Address   | Default Value   |
-|--------|-----------------------------|-----------------|
-| GPIOA  | 0x12                        | 0xE0            |
-| GPIOB  | 0x13                        | 0xFF            |
+| GPIO | MCP23017 Register Address | Default Value |
+| - | - | - |
+| GPIOA | 0x12 | 0xE0 |
+| GPIOB | 0x13 | 0xFF |
 
 The board schematic shows how the two Microchip GPIO expanders are connected to the board's ICs.
 
@@ -482,29 +482,29 @@ Tables Output Signals of Microchip GPIO Expander (U16 Port A) and Output Signals
 
 Table 3-4: Output Signals of Microchip GPIO Expander (U13 Port A)
 
-|   Bit | Signal Name      | Description                       | FET   | Processor Signal (if applicable)                                                                                | Connected   | Default   |
-|-------|------------------|-----------------------------------|-------|-----------------------------------------------------------------------------------------------------------------|-------------|-----------|
-|     0 | LED4             | GPIO LED                          |       | None                                                                                                            | LED4        | Low       |
-|     1 | LED5             | GPIO LED                          |       | None                                                                                                            | LED5        | Low       |
-|     2 | LED2             | GPIO LED                          |       | None                                                                                                            | LED2        | Low       |
-|     3 | SPI2FLASH_ CS_EN | Enable SPI Flash CS               | U3    | PA_05/SPI2_SEL1b/ OSPI_SEL1b/SMC0_D05/ SPI2_SSb                                                                 | U11         | High      |
-|     4 | SPI2D2_D3_ EN    | Enabel SPI Flash Quad Mode        | U4 U5 | PA_02/SPI2_D2/OSPI_D2/ TWI3_SCL/SMC0_D02/ TM0_ACLK3 PA_03/SPI2_D3/ OSPI_D3/TWI3_SDA/ SMC0_D03                   | U11         | High      |
-|     5 | UART0_EN         | Enable FTDI UART to USB           | U8    | PA_06/SPI0_CLK/ UART0_TXb/OSPI_D4/ SMC0_D06/TM0_ACLK1 PA_07/SPI0_MISO/ UART0_RXb/OSPI_D5/ SMC0_D07/TM0_ACI0     | U7          | Low       |
-|     6 | UART0_FLOW_ EN   | Enables UART Flow Control on FTDI | U8    | PA_08/SPI0_MOSI/ UART0_RTSb/OSPI_D6/ SMC0_D08/TM0_ACLK2 PA_09/SPI0_SEL1b/ UART0_CTSb/OSPI_D7/ SMC0_D09/SPI0_SSb | U7          | Low       |
-|     7 | NOT USED         |                                   |       |                                                                                                                 |             |           |
+| Bit | Signal Name | Description | FET | Processor Signal (if applicable) | Connected | Default |
+| - | - | - | - | - | - | - |
+| 0 | LED4 | GPIO LED |  | None | LED4 | Low |
+| 1 | LED5 | GPIO LED |  | None | LED5 | Low |
+| 2 | LED2 | GPIO LED |  | None | LED2 | Low |
+| 3 | SPI2FLASH_ CS_EN | Enable SPI Flash CS | U3 | PA_05/SPI2_SEL1b/ OSPI_SEL1b/SMC0_D05/ SPI2_SSb | U11 | High |
+| 4 | SPI2D2_D3_ EN | Enabel SPI Flash Quad Mode | U4 U5 | PA_02/SPI2_D2/OSPI_D2/ TWI3_SCL/SMC0_D02/ TM0_ACLK3 PA_03/SPI2_D3/ OSPI_D3/TWI3_SDA/ SMC0_D03 | U11 | High |
+| 5 | UART0_EN | Enable FTDI UART to USB | U8 | PA_06/SPI0_CLK/ UART0_TXb/OSPI_D4/ SMC0_D06/TM0_ACLK1 PA_07/SPI0_MISO/ UART0_RXb/OSPI_D5/ SMC0_D07/TM0_ACI0 | U7 | Low |
+| 6 | UART0_FLOW_ EN | Enables UART Flow Control on FTDI | U8 | PA_08/SPI0_MOSI/ UART0_RTSb/OSPI_D6/ SMC0_D08/TM0_ACLK2 PA_09/SPI0_SEL1b/ UART0_CTSb/OSPI_D7/ SMC0_D09/SPI0_SSb | U7 | Low |
+| 7 | NOT USED |  |  |  |  |  |
 
 Table 3-5: Output Signals of Microchip GPIO Expander (U13 Port B)
 
-|   Bit | Signal Name   | Description   | FET   | Processor Signal (if applicable)   | Connected   | Default   |
-|-------|---------------|---------------|-------|------------------------------------|-------------|-----------|
-|     0 | NOT USED      |               |       |                                    |             |           |
-|     1 | NOT USED      |               |       |                                    |             |           |
-|     2 | NOT USED      |               |       |                                    |             |           |
-|     3 | NOT USED      |               |       |                                    |             |           |
-|     4 | NOT USED      |               |       |                                    |             |           |
-|     5 | NOT USED      |               |       |                                    |             |           |
-|     6 | NOT USED      |               |       |                                    |             |           |
-|     7 | NOT USED      |               |       |                                    |             |           |
+| Bit | Signal Name | Description | FET | Processor Signal (if applicable) | Connected | Default |
+| - | - | - | - | - | - | - |
+| 0 | NOT USED |  |  |  |  |  |
+| 1 | NOT USED |  |  |  |  |  |
+| 2 | NOT USED |  |  |  |  |  |
+| 3 | NOT USED |  |  |  |  |  |
+| 4 | NOT USED |  |  |  |  |  |
+| 5 | NOT USED |  |  |  |  |  |
+| 6 | NOT USED |  |  |  |  |  |
+| 7 | NOT USED |  |  |  |  |  |
 
 ## Switches
 
@@ -520,21 +520,21 @@ The Boot Mode selection switch selects between the different boot modes of the p
 
 Table 3-6: Boot Mode Switch
 
-|   Position | Processor Boot Mode       |
-|------------|---------------------------|
-|          0 | No Boot                   |
-|          1 | SPI Master Boot (Default) |
+| Position | Processor Boot Mode |
+| - | - |
+| 0 | No Boot |
+| 1 | SPI Master Boot (Default) |
 
 Table 3-6: Boot Mode Switch (Continued)
 
-|   Position | Processor Boot Mode   |
-|------------|-----------------------|
-|          2 | SPI Slave Boot        |
-|          3 | UART Boot             |
-|          4 | Link Port Boot        |
-|          5 | OSPI Master Boot      |
-|          6 | Reserved              |
-|          7 | Reserved              |
+| Position | Processor Boot Mode |
+| - | - |
+| 2 | SPI Slave Boot |
+| 3 | UART Boot |
+| 4 | Link Port Boot |
+| 5 | OSPI Master Boot |
+| 6 | Reserved |
+| 7 | Reserved |
 
 ## Reset Pushbutton ( SW2 )
 
@@ -570,11 +570,11 @@ Three LEDs are connected to the SoftConfig(see the GPIO LEDs table). The LEDs ar
 
 Table 3-7: GPIO LEDs
 
-| Reference Designator   | Programmable Flag Pin   |
-|------------------------|-------------------------|
-| LED2                   | SoftSwitch              |
-| LED4                   | SoftSwitch              |
-| LED5                   | SoftSwitch              |
+| Reference Designator | Programmable Flag Pin |
+| - | - |
+| LED2 | SoftSwitch |
+| LED4 | SoftSwitch |
+| LED5 | SoftSwitch |
 
 ## Reset ( LED6 )
 
@@ -602,21 +602,21 @@ The JTAG header provides debug connectivity for the processor. This is a 0.05" s
 
 USB Connection for FTDI RS232 to USB connection.
 
-| Part Description   | Manufacturer   | Part Number      |
-|--------------------|----------------|------------------|
-| MicroUSB 2.0       | Hirose         | ZX62D-AB-5P8(30) |
-| Mating Cable       | Mating Cable   | Mating Cable     |
-| USB A to MicroUSB  | ANY            | ANY              |
+| Part Description | Manufacturer | Part Number |
+| - | - | - |
+| MicroUSB 2.0 | Hirose | ZX62D-AB-5P8(30) |
+| Mating Cable | Mating Cable | Mating Cable |
+| USB A to MicroUSB | ANY | ANY |
 
 ## USB Type C Connector ( P3 )
 
 USB Typc C Power Delivery for powering the SoM when JP1 is set to position 1-2.
 
-| Part Description   | Manufacturer   | Part Number   |
-|--------------------|----------------|---------------|
-| USB Type C         | MOLEX          | 1054500101    |
-| Mating Cable       | Mating Cable   | Mating Cable  |
-| USB Type C         | ANY            | ANY           |
+| Part Description | Manufacturer | Part Number |
+| - | - | - |
+| USB Type C | MOLEX | 1054500101 |
+| Mating Cable | Mating Cable | Mating Cable |
+| USB Type C | ANY | ANY |
 
 ## SoM Interface Connection ( J1,J2 and J3 )
 
@@ -628,93 +628,93 @@ The SoM Interface A Connector (J1) , SoM Interface B Connector (J2) , and SoM In
 
 Table 3-8: SoM Interface A Connector (J1)
 
-|   Pin | Signal     |   Pin | Signal     |   Pin | Signal     |   Pin | Signal   |   Pin | Signal     |
-|-------|------------|-------|------------|-------|------------|-------|----------|-------|------------|
-|     1 | GND1       |    21 | DAI0_PIN10 |    41 | DAI0_PIN20 |    61 | NU       |    81 | SPI3_MOSI  |
-|     2 | GND2       |    22 | DAI1_PIN10 |    42 | DAI1_PIN20 |    62 | USB_D2   |    82 | ~USB_RESET |
-|     3 | DAI0_PIN01 |    23 | DAI0_PIN11 |    43 | GND3       |    63 | NU       |    83 | ~SPI3_SEL1 |
-|     4 | DAI1_PIN01 |    24 | DAI1_PIN11 |    44 | GND4       |    64 | USB_D3   |    84 | GPIO6      |
-|     5 | DAI0_PIN02 |    25 | DAI0_PIN12 |    45 | GND5       |    65 | NU       |    85 | GPIO5      |
-|     6 | DAI1_PIN02 |    26 | DAI1_PIN12 |    46 | GND6       |    66 | USB_D4   |    86 | GPIO7      |
-|     7 | DAI0_PIN03 |    27 | DAI0_PIN13 |    47 | HADC_VIN0  |    67 | NU       |    87 | GND9       |
-|     8 | DAI1_PIN03 |    28 | DAI0_PIN13 |    48 | HADC_VIN4  |    68 | USB_D5   |    88 | CNT_UD     |
-|     9 | DAI0_PIN04 |    29 | DAI0_PIN14 |    49 | HADC_VIN1  |    69 | NU       |    89 | MLB_CLKP   |
-|    10 | DAI1_PIN04 |    30 | DAI1_PIN14 |    50 | HADC_VIN5  |    70 | USB_D6   |    90 | CNT_ZM     |
-|    11 | DAI0_PIN05 |    31 | DAI0_PIN15 |    51 | HADC_VIN2  |    71 | NU       |    91 | MLB_CLKN   |
-|    12 | DAI1_PIN05 |    32 | DAI1_PIN15 |    52 | HADC_VIN6  |    72 | USB_D7   |    92 | CNT_DG     |
-|    13 | DAI0_PIN06 |    33 | DAI0_PIN16 |    53 | HADC_VIN3  |    73 | NU       |    93 | MLB_SIGP   |
-|    14 | DAI1_PIN06 |    34 | DAI1_PIN16 |    54 | HADC_VIN7  |    74 | USB_NXT  |    94 | GND10      |
-|    15 | DAI0_PIN07 |    35 | DAI0_PIN17 |    55 | GND7       |    75 | NU       |    95 | MLB_SIGN   |
-|    16 | DAI1_PIN07 |    36 | DAI1_PIN17 |    56 | GND8       |    76 | USB_STP  |    96 | MLB_CLK    |
+| Pin | Signal | Pin | Signal | Pin | Signal | Pin | Signal | Pin | Signal |
+| - | - | - | - | - | - | - | - | - | - |
+| 1 | GND1 | 21 | DAI0_PIN10 | 41 | DAI0_PIN20 | 61 | NU | 81 | SPI3_MOSI |
+| 2 | GND2 | 22 | DAI1_PIN10 | 42 | DAI1_PIN20 | 62 | USB_D2 | 82 | ~USB_RESET |
+| 3 | DAI0_PIN01 | 23 | DAI0_PIN11 | 43 | GND3 | 63 | NU | 83 | ~SPI3_SEL1 |
+| 4 | DAI1_PIN01 | 24 | DAI1_PIN11 | 44 | GND4 | 64 | USB_D3 | 84 | GPIO6 |
+| 5 | DAI0_PIN02 | 25 | DAI0_PIN12 | 45 | GND5 | 65 | NU | 85 | GPIO5 |
+| 6 | DAI1_PIN02 | 26 | DAI1_PIN12 | 46 | GND6 | 66 | USB_D4 | 86 | GPIO7 |
+| 7 | DAI0_PIN03 | 27 | DAI0_PIN13 | 47 | HADC_VIN0 | 67 | NU | 87 | GND9 |
+| 8 | DAI1_PIN03 | 28 | DAI0_PIN13 | 48 | HADC_VIN4 | 68 | USB_D5 | 88 | CNT_UD |
+| 9 | DAI0_PIN04 | 29 | DAI0_PIN14 | 49 | HADC_VIN1 | 69 | NU | 89 | MLB_CLKP |
+| 10 | DAI1_PIN04 | 30 | DAI1_PIN14 | 50 | HADC_VIN5 | 70 | USB_D6 | 90 | CNT_ZM |
+| 11 | DAI0_PIN05 | 31 | DAI0_PIN15 | 51 | HADC_VIN2 | 71 | NU | 91 | MLB_CLKN |
+| 12 | DAI1_PIN05 | 32 | DAI1_PIN15 | 52 | HADC_VIN6 | 72 | USB_D7 | 92 | CNT_DG |
+| 13 | DAI0_PIN06 | 33 | DAI0_PIN16 | 53 | HADC_VIN3 | 73 | NU | 93 | MLB_SIGP |
+| 14 | DAI1_PIN06 | 34 | DAI1_PIN16 | 54 | HADC_VIN7 | 74 | USB_NXT | 94 | GND10 |
+| 15 | DAI0_PIN07 | 35 | DAI0_PIN17 | 55 | GND7 | 75 | NU | 95 | MLB_SIGN |
+| 16 | DAI1_PIN07 | 36 | DAI1_PIN17 | 56 | GND8 | 76 | USB_STP | 96 | MLB_CLK |
 
 Table 3-8: SoM Interface A Connector (J1) (Continued)
 
-|   Pin | Signal     |   Pin | Signal     |   Pin | Signal   |   Pin | Signal    |   Pin | Signal   |
-|-------|------------|-------|------------|-------|----------|-------|-----------|-------|----------|
-|    17 | DAI0_PIN08 |    37 | DAI0_PIN18 |    57 | NU       |    77 | SPI3_CLK  |    97 | MLB_DATP |
-|    18 | DAI1_PIN08 |    38 | DAI1_PIN18 |    58 | USB_D0   |    78 | USB_DIR   |    98 | MLB_SIG  |
-|    19 | DAI0_PIN09 |    39 | DAI0_PIN19 |    59 | NU       |    79 | SPI3_MISO |    99 | MLB_DATN |
-|    20 | DAI1_PIN09 |    40 | DAI1_PIN19 |    60 | USB_D1   |    80 | USB_CLK   |   100 | MLB_DAT  |
+| Pin | Signal | Pin | Signal | Pin | Signal | Pin | Signal | Pin | Signal |
+| - | - | - | - | - | - | - | - | - | - |
+| 17 | DAI0_PIN08 | 37 | DAI0_PIN18 | 57 | NU | 77 | SPI3_CLK | 97 | MLB_DATP |
+| 18 | DAI1_PIN08 | 38 | DAI1_PIN18 | 58 | USB_D0 | 78 | USB_DIR | 98 | MLB_SIG |
+| 19 | DAI0_PIN09 | 39 | DAI0_PIN19 | 59 | NU | 79 | SPI3_MISO | 99 | MLB_DATN |
+| 20 | DAI1_PIN09 | 40 | DAI1_PIN19 | 60 | USB_D1 | 80 | USB_CLK | 100 | MLB_DAT |
 
 Table 3-9: SoM Interface B Connector (J2)
 
-|   Pin | Signal        |   Pin | Signal        |   Pin | Signal     |   Pin | Signal   |   Pin | Signal        |
-|-------|---------------|-------|---------------|-------|------------|-------|----------|-------|---------------|
-|     1 | GND1          |    21 | OSPI_D7       |    41 | TWI2_SDA   |    61 | NU       |    81 | LINKPORT0_D7  |
-|     2 | GND2          |    22 | SPI1_SEL2b    |    42 | UART2_RXb  |    62 | GND8     |    82 | LINKPORT1_D7  |
-|     3 | SP2_OSPI_MISO |    23 | SPI2_SEL2b    |    43 | UART0_TXb  |    63 | NU       |    83 | LINKPORT0_D6  |
-|     4 | SPI0_CLK      |    24 | GND3          |    44 | UART2_RTSb |    64 | CAN0_TX  |    84 | LINKPORT1_D6  |
-|     5 | SP2_OSPI_MOSI |    25 | GND4          |    45 | UART0_RXb  |    65 | NU       |    85 | LINKPORT0_D5  |
-|     6 | SPI0_MISO     |    26 | SPI0_RDY      |    46 | UART2_CTSb |    66 | CAN0_RX  |    86 | LINKPORT1_D5  |
-|     7 | SPI2_OSPI_D2  |    27 | SPI2_OSPI_DQS |    47 | UART0_RTSb |    67 | NU       |    87 | LINKPORT0_D4  |
-|     8 | SPI0_MOSI     |    28 | SPI1_RDY      |    48 | GND6       |    68 | GND      |    88 | LINKPORT1_D4  |
-|     9 | SP2_OSPI_D3   |    29 | NU            |    49 | UART0_CTSb |    69 | NU       |    89 | LINKPORT0_D3  |
-|    10 | SPI0_SSb      |    30 | SPI2_RDY      |    50 | GPIO1      |    70 | CAN1_TX  |    90 | LINKPORT1_D3  |
-|    11 | SP2_OSPI_CLK  |    31 | TWI0_SCL      |    51 | GND5       |    71 | GND7     |    91 | LINKPORT0_D2  |
-|    12 | SPI0_SEL2b    |    32 | UART1_TXb     |    52 | GPIO2      |    72 | CAN1_RX  |    92 | LINKPORT1_D2  |
-|    13 | SP2_OSPI_SSb  |    33 | TWI0_SDA      |    53 | NU         |    73 | NU       |    93 | LINKPORT0_D1  |
-|    14 | SPI1_CLK      |    34 | UART1_RXb     |    54 | NU         |    74 | NU       |    94 | LINKPORT1_D1  |
-|    15 | OSPI_D4       |    35 | TWI1_SCL      |    55 | NU         |    75 | NU       |    95 | LINKPORT0_D0  |
-|    16 | SPI1_MISO     |    36 | UART1_RTSb    |    56 | NU         |    76 | NU       |    96 | LINKPORT1_D0  |
-|    17 | OSPI_D5       |    37 | TWI1_SDA      |    57 | NU         |    77 | NU       |    97 | LINKPORT0_ACK |
-|    18 | SPI1_MOSI     |    38 | UART1_CTSb    |    58 | NU         |    78 | NU       |    98 | LINKPORT1_ACK |
-|    19 | OSPI_D6       |    39 | TWI2_SCL      |    59 | NU         |    79 | GND9     |    99 | LINKPORT0_CLK |
-|    20 | SPI1_SSb      |    40 | UART2_TXb     |    60 | NU         |    80 | GND10    |   100 | LINKPORT1_CLK |
+| Pin | Signal | Pin | Signal | Pin | Signal | Pin | Signal | Pin | Signal |
+| - | - | - | - | - | - | - | - | - | - |
+| 1 | GND1 | 21 | OSPI_D7 | 41 | TWI2_SDA | 61 | NU | 81 | LINKPORT0_D7 |
+| 2 | GND2 | 22 | SPI1_SEL2b | 42 | UART2_RXb | 62 | GND8 | 82 | LINKPORT1_D7 |
+| 3 | SP2_OSPI_MISO | 23 | SPI2_SEL2b | 43 | UART0_TXb | 63 | NU | 83 | LINKPORT0_D6 |
+| 4 | SPI0_CLK | 24 | GND3 | 44 | UART2_RTSb | 64 | CAN0_TX | 84 | LINKPORT1_D6 |
+| 5 | SP2_OSPI_MOSI | 25 | GND4 | 45 | UART0_RXb | 65 | NU | 85 | LINKPORT0_D5 |
+| 6 | SPI0_MISO | 26 | SPI0_RDY | 46 | UART2_CTSb | 66 | CAN0_RX | 86 | LINKPORT1_D5 |
+| 7 | SPI2_OSPI_D2 | 27 | SPI2_OSPI_DQS | 47 | UART0_RTSb | 67 | NU | 87 | LINKPORT0_D4 |
+| 8 | SPI0_MOSI | 28 | SPI1_RDY | 48 | GND6 | 68 | GND | 88 | LINKPORT1_D4 |
+| 9 | SP2_OSPI_D3 | 29 | NU | 49 | UART0_CTSb | 69 | NU | 89 | LINKPORT0_D3 |
+| 10 | SPI0_SSb | 30 | SPI2_RDY | 50 | GPIO1 | 70 | CAN1_TX | 90 | LINKPORT1_D3 |
+| 11 | SP2_OSPI_CLK | 31 | TWI0_SCL | 51 | GND5 | 71 | GND7 | 91 | LINKPORT0_D2 |
+| 12 | SPI0_SEL2b | 32 | UART1_TXb | 52 | GPIO2 | 72 | CAN1_RX | 92 | LINKPORT1_D2 |
+| 13 | SP2_OSPI_SSb | 33 | TWI0_SDA | 53 | NU | 73 | NU | 93 | LINKPORT0_D1 |
+| 14 | SPI1_CLK | 34 | UART1_RXb | 54 | NU | 74 | NU | 94 | LINKPORT1_D1 |
+| 15 | OSPI_D4 | 35 | TWI1_SCL | 55 | NU | 75 | NU | 95 | LINKPORT0_D0 |
+| 16 | SPI1_MISO | 36 | UART1_RTSb | 56 | NU | 76 | NU | 96 | LINKPORT1_D0 |
+| 17 | OSPI_D5 | 37 | TWI1_SDA | 57 | NU | 77 | NU | 97 | LINKPORT0_ACK |
+| 18 | SPI1_MOSI | 38 | UART1_CTSb | 58 | NU | 78 | NU | 98 | LINKPORT1_ACK |
+| 19 | OSPI_D6 | 39 | TWI2_SCL | 59 | NU | 79 | GND9 | 99 | LINKPORT0_CLK |
+| 20 | SPI1_SSb | 40 | UART2_TXb | 60 | NU | 80 | GND10 | 100 | LINKPORT1_CLK |
 
 Table 3-10: SoM Interface C Connector (J3)
 
-|   Pin | Signal   |   Pin | Signal             |   Pin | Signal   |   Pin | Signal   |   Pin | Signal   |
-|-------|----------|-------|--------------------|-------|----------|-------|----------|-------|----------|
-|     1 | GND1     |    21 | ETH0_RXCLK_R EFCLK |    41 | GND7     |    61 | PPI_D05  |    81 | PPI_D15  |
+| Pin | Signal | Pin | Signal | Pin | Signal | Pin | Signal | Pin | Signal |
+| - | - | - | - | - | - | - | - | - | - |
+| 1 | GND1 | 21 | ETH0_RXCLK_R EFCLK | 41 | GND7 | 61 | PPI_D05 | 81 | PPI_D15 |
 
 Table 3-10: SoM Interface C Connector (J3) (Continued)
 
-|   Pin | Signal      |   Pin | Signal           |   Pin | Signal          |   Pin | Signal       |   Pin | Signal       |
-|-------|-------------|-------|------------------|-------|-----------------|-------|--------------|-------|--------------|
-|     2 | GND2        |    22 | GND4             |    42 | CLK1            |    62 | PPI_D17      |    82 | ~UART3_RX    |
-|     3 | ETH0_MDIO   |    23 | ETH0_RXCTL_C RS  |    43 | PPI_CLK         |    63 | PPI_D06      |    83 | PPI_D16      |
-|     4 | ETH1_MDIO   |    24 | ETH0_PTPCLKI N0  |    44 | CLK2            |    64 | PPI_D18      |    84 | ~UART3_RTS   |
-|     5 | ETH0_MDC    |    25 | GND3             |    45 | PPI_FS1         |    65 | PPI_D07      |    85 | GND11        |
-|     6 | ETH1_MDC    |    26 | ETH0_PTPAUX- IN0 |    46 | GND8            |    66 | PPI_D19      |    86 | ~UART3_CTS   |
-|     7 | ETH0_MD_INT |    27 | ETH0_TXD3        |    47 | PPI_FS2         |    67 | PPI_D08      |    87 | VDD_EXT      |
-|     8 | ETH1_RXD1   |    28 | ETH0_PTPPPS0     |    48 | JTG0_TMS/ SWDIO |    68 | PPI_D20      |    88 | SYS_FAULT    |
-|     9 | ETH0_GPIO_1 |    29 | ETH0_TXD2        |    49 | PPI_FS3         |    69 | PPI_D09      |    89 | VDD_VREF     |
-|    10 | ETH1_RXD0   |    30 | ETH0_PTPPPS1     |    50 | JTG0_TCK/ SWCLK |    70 | PPI_D21      |    90 | GND12        |
-|    11 | ETH0_GPIO_2 |    31 | ETH0_TXD1        |    51 | PPI_D00         |    71 | PPI_D10      |    91 | VDD_A        |
-|    12 | ETH1_TXEN   |    32 | ETH0_PTPPPS2     |    52 | JTG0_TDO/SW0    |    72 | PPI_D22      |    92 | VDD_DMC      |
-|    13 | ETH0_RXD3   |    33 | ETH0_TXD0        |    53 | PPI_D01         |    73 | PPI_D11      |    93 | VDD_INT      |
-|    14 | ETH1_TXD0   |    34 | ETH0_PTPPPS3     |    54 | JTG0_TDI        |    74 | PPI_D23      |    94 | SYS_HWRST    |
-|    15 | ETH0_RXD2   |    35 | ETH0_TXCLK       |    55 | PPI_D02         |    75 | PPI_D12      |    95 | PWR_SEQ_GOOD |
-|    16 | ETH1_TXD1   |    36 | GND5             |    56 | JTG0_TRST       |    76 | GND10        |    96 | SoM_Reset    |
-|    17 | ETH0_RXD1   |    37 | ETH0_TXEN        |    57 | PPI_D03         |    77 | PPI_D13      |    97 | VDD1         |
-|    18 | ETH1_CRS    |    38 | SYS_CLKOUT       |    58 | TARGET_RESET    |    78 | ETH1_R EFCLK |    98 | VSS1         |
-|    19 | ETH0_RXD0   |    39 | GND6             |    59 | PPI_D04         |    79 | PPI_D14      |    99 | VDD2         |
-|    20 | ETH1_INTb   |    40 | AUDIO_CLK        |    60 | GND9            |    80 | UART3_ TX    |   100 | VSS2         |
+| Pin | Signal | Pin | Signal | Pin | Signal | Pin | Signal | Pin | Signal |
+| - | - | - | - | - | - | - | - | - | - |
+| 2 | GND2 | 22 | GND4 | 42 | CLK1 | 62 | PPI_D17 | 82 | ~UART3_RX |
+| 3 | ETH0_MDIO | 23 | ETH0_RXCTL_C RS | 43 | PPI_CLK | 63 | PPI_D06 | 83 | PPI_D16 |
+| 4 | ETH1_MDIO | 24 | ETH0_PTPCLKI N0 | 44 | CLK2 | 64 | PPI_D18 | 84 | ~UART3_RTS |
+| 5 | ETH0_MDC | 25 | GND3 | 45 | PPI_FS1 | 65 | PPI_D07 | 85 | GND11 |
+| 6 | ETH1_MDC | 26 | ETH0_PTPAUX- IN0 | 46 | GND8 | 66 | PPI_D19 | 86 | ~UART3_CTS |
+| 7 | ETH0_MD_INT | 27 | ETH0_TXD3 | 47 | PPI_FS2 | 67 | PPI_D08 | 87 | VDD_EXT |
+| 8 | ETH1_RXD1 | 28 | ETH0_PTPPPS0 | 48 | JTG0_TMS/ SWDIO | 68 | PPI_D20 | 88 | SYS_FAULT |
+| 9 | ETH0_GPIO_1 | 29 | ETH0_TXD2 | 49 | PPI_FS3 | 69 | PPI_D09 | 89 | VDD_VREF |
+| 10 | ETH1_RXD0 | 30 | ETH0_PTPPPS1 | 50 | JTG0_TCK/ SWCLK | 70 | PPI_D21 | 90 | GND12 |
+| 11 | ETH0_GPIO_2 | 31 | ETH0_TXD1 | 51 | PPI_D00 | 71 | PPI_D10 | 91 | VDD_A |
+| 12 | ETH1_TXEN | 32 | ETH0_PTPPPS2 | 52 | JTG0_TDO/SW0 | 72 | PPI_D22 | 92 | VDD_DMC |
+| 13 | ETH0_RXD3 | 33 | ETH0_TXD0 | 53 | PPI_D01 | 73 | PPI_D11 | 93 | VDD_INT |
+| 14 | ETH1_TXD0 | 34 | ETH0_PTPPPS3 | 54 | JTG0_TDI | 74 | PPI_D23 | 94 | SYS_HWRST |
+| 15 | ETH0_RXD2 | 35 | ETH0_TXCLK | 55 | PPI_D02 | 75 | PPI_D12 | 95 | PWR_SEQ_GOOD |
+| 16 | ETH1_TXD1 | 36 | GND5 | 56 | JTG0_TRST | 76 | GND10 | 96 | SoM_Reset |
+| 17 | ETH0_RXD1 | 37 | ETH0_TXEN | 57 | PPI_D03 | 77 | PPI_D13 | 97 | VDD1 |
+| 18 | ETH1_CRS | 38 | SYS_CLKOUT | 58 | TARGET_RESET | 78 | ETH1_R EFCLK | 98 | VSS1 |
+| 19 | ETH0_RXD0 | 39 | GND6 | 59 | PPI_D04 | 79 | PPI_D14 | 99 | VDD2 |
+| 20 | ETH1_INTb | 40 | AUDIO_CLK | 60 | GND9 | 80 | UART3_ TX | 100 | VSS2 |
 
 Table 3-11: Mating Connector
 
-| Part Description   | Manufacturer     | Part Number         |
-|--------------------|------------------|---------------------|
-| 100-pin, 0.64mm    | SAMTEC           | LSS-150-01-L-DV-A-K |
-| Mating Connector   | Mating Connector | Mating Connector    |
-| 100-pin, 0.64mm    | SAMTEC           | LSS-150-01-L-DV-A-K |
+| Part Description | Manufacturer | Part Number |
+| - | - | - |
+| 100-pin, 0.64mm | SAMTEC | LSS-150-01-L-DV-A-K |
+| Mating Connector | Mating Connector | Mating Connector |
+| 100-pin, 0.64mm | SAMTEC | LSS-150-01-L-DV-A-K |

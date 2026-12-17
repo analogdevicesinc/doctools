@@ -17,13 +17,13 @@ Warning: The  EV  kit  is  designed  to  operate  with  high voltages. Dangerous
 
 Under severe fault or failure  conditions  this  EV  kit  may dissipate large amounts of power, which could result in the mechanical ejection of a component or of component debris at high velocity. Operate this kit with care to avoid possible personal injury.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                      |
-|---------------|-------|----------------------------------------------------------------------------------|
-| C1, C2        |     2 | 1 F F Q 10%, 100V X7R ceramic capacitors (1812) TDK C4532X7R2A105K               |
-| C3            |     1 | 68 F F, 6.3V electrolytic capacitor (V) KEMET A700V686M006ATE028                 |
-| C4            |     1 | 22 F F Q 20%, 6.3V X5R ceramic capacitor (1206) TDK C3216X5R0J226M               |
-| C5            |     1 | 47 F F, 25V electrolytic capacitor (6.3mm x 5.8mm) Panasonic EEVFK1E470P         |
-| C6            |     1 | 0.0047 F F Q 10%, 250V AC X7R ceramic capacitor (1825) Murata GA355DR7GC472KY02L |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 1 F F Q 10%, 100V X7R ceramic capacitors (1812) TDK C4532X7R2A105K |
+| C3 | 1 | 68 F F, 6.3V electrolytic capacitor (V) KEMET A700V686M006ATE028 |
+| C4 | 1 | 22 F F Q 20%, 6.3V X5R ceramic capacitor (1206) TDK C3216X5R0J226M |
+| C5 | 1 | 47 F F, 25V electrolytic capacitor (6.3mm x 5.8mm) Panasonic EEVFK1E470P |
+| C6 | 1 | 0.0047 F F Q 10%, 250V AC X7R ceramic capacitor (1825) Murata GA355DR7GC472KY02L |
 
 <!-- image -->
 
@@ -51,13 +51,13 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| C7, C11       |     2 | 0.22 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H224KA01B |
-| C8, C10, C19  |     0 | Not installed, ceramic capacitors (0603)                                    |
-| C9            |     1 | 100pF Q 2%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101G          |
-| C12           |     1 | 15 F F Q 10%, 35V tantalum capacitor (D) KEMET T491D156K035AS               |
-| C13           |     1 | 1 F F Q 10%, 16V X7R ceramic capacitor (0805) TDK C2012X7R1C105KT           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C7, C11 | 2 | 0.22 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H224KA01B |
+| C8, C10, C19 | 0 | Not installed, ceramic capacitors (0603) |
+| C9 | 1 | 100pF Q 2%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101G |
+| C12 | 1 | 15 F F Q 10%, 35V tantalum capacitor (D) KEMET T491D156K035AS |
+| C13 | 1 | 1 F F Q 10%, 16V X7R ceramic capacitor (0805) TDK C2012X7R1C105KT |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -67,47 +67,47 @@ Ordering Information appears at end of data sheet.
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                           |
-|---------------|-------|-------------------------------------------------------------------------------------------------------|
-| D8            |     1 | 40V, 0.5A Schottky diode (SOT23) Zetex ZHCS500                                                        |
-| JU1           |     1 | 2-pin header                                                                                          |
-| L1            |     1 | 3A ferrite-bead inductor (1806) Fair-Rite 2518066007Y3                                                |
-| L2            |     1 | 100mA ferrite-bead inductor (0805) Fair-Rite 2508051027Y0                                             |
-| N1            |     1 | 200V, 1.2A n-channel MOSFET (8 SO) IR IRF7464PBF                                                      |
-| R1            |     1 | 22.6k I Q 1% resistor (0603)                                                                          |
-| R2            |     1 | 2.49k I Q 1% resistor (0603)                                                                          |
-| R3            |     1 | 1.37M I Q 1% resistor (0805)                                                                          |
-| R4            |     1 | 51.1k I Q 1% resistor (0805)                                                                          |
-| R5            |     1 | 0.600 I Q 1% power resistor (1206) IRC LRC-LR1206LF-01-R600-F                                         |
-| R6            |     1 | 33k I Q 5% resistor (1206)                                                                            |
-| R7, R12       |     2 | 1.2k I Q 5% resistors (1206)                                                                          |
-| R8            |     0 | Not installed, resistor (1206)                                                                        |
-| R9            |     1 | 75k I Q 1% resistor (0603)                                                                            |
-| R10           |     1 | 4.7 I Q 5% resistor (0805)                                                                            |
-| R11           |     1 | 100 I Q 5% resistor (0603)                                                                            |
-| R13           |     1 | 10k I Q 5% resistor (0805)                                                                            |
-| R14           |     1 | 14.3k I Q 1% resistor (0805)                                                                          |
-| R15           |     1 | 750 I Q 5% resistor (0603)                                                                            |
-| T1            |     1 | 35 F H, 10W, 1:0.536:0.214:0.429 turn 350kHz transformer (10 gull wing) Cooper Bussmann CTX03-17492-R |
-| U1            |     1 | Current-mode PWM controller (10 F MAX M ) Maxim MAX17500AEUB+                                         |
-| -             |     4 | Rubber bumpers                                                                                        |
-| -             |     1 | Shunt (JU1)                                                                                           |
-| -             |     1 | PCB: MAX17500A EVALUATION KIT                                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D8 | 1 | 40V, 0.5A Schottky diode (SOT23) Zetex ZHCS500 |
+| JU1 | 1 | 2-pin header |
+| L1 | 1 | 3A ferrite-bead inductor (1806) Fair-Rite 2518066007Y3 |
+| L2 | 1 | 100mA ferrite-bead inductor (0805) Fair-Rite 2508051027Y0 |
+| N1 | 1 | 200V, 1.2A n-channel MOSFET (8 SO) IR IRF7464PBF |
+| R1 | 1 | 22.6k I Q 1% resistor (0603) |
+| R2 | 1 | 2.49k I Q 1% resistor (0603) |
+| R3 | 1 | 1.37M I Q 1% resistor (0805) |
+| R4 | 1 | 51.1k I Q 1% resistor (0805) |
+| R5 | 1 | 0.600 I Q 1% power resistor (1206) IRC LRC-LR1206LF-01-R600-F |
+| R6 | 1 | 33k I Q 5% resistor (1206) |
+| R7, R12 | 2 | 1.2k I Q 5% resistors (1206) |
+| R8 | 0 | Not installed, resistor (1206) |
+| R9 | 1 | 75k I Q 1% resistor (0603) |
+| R10 | 1 | 4.7 I Q 5% resistor (0805) |
+| R11 | 1 | 100 I Q 5% resistor (0603) |
+| R13 | 1 | 10k I Q 5% resistor (0805) |
+| R14 | 1 | 14.3k I Q 1% resistor (0805) |
+| R15 | 1 | 750 I Q 5% resistor (0603) |
+| T1 | 1 | 35 F H, 10W, 1:0.536:0.214:0.429 turn 350kHz transformer (10 gull wing) Cooper Bussmann CTX03-17492-R |
+| U1 | 1 | Current-mode PWM controller (10 F MAX M ) Maxim MAX17500AEUB+ |
+| - | 4 | Rubber bumpers |
+| - | 1 | Shunt (JU1) |
+| - | 1 | PCB: MAX17500A EVALUATION KIT |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                         |
-|---------------|-------|-----------------------------------------------------------------------------------------------------|
-| C14           |     1 | 3900pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H392K                                |
-| C15           |     1 | 1 F F Q 10%, 25V X7R ceramic capacitor (0805) TDK C2012X7R1E105KT                                   |
-| C16           |     1 | 1 F F Q 10%, 50V X7R ceramic capacitor (1206) Murata GRM31MR71H105K                                 |
-| C17           |     0 | Not installed, ceramic capacitor (0805)                                                             |
-| C18           |     1 | 0.1 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E104K                               |
-| D1            |     1 | 40V, 10A Schottky diode (PowerDI M 5) Diodes Inc. PDS1040-13                                        |
-| D2            |     1 | 200V, 1.5A super-fast diode (SMD) Vishay BYG20D                                                     |
-| D3            |     0 | Not installed, 250V, 250mA high- voltage switching diode (SOD123) Central Semi CMHD2003 recommended |
-| D4            |     1 | 5.6V, 0.5W zener diode (SOD123) Diodes Inc. BZT52C5V6                                               |
-| D5            |     1 | 18V, 0.5W zener diode (SOD123) Diodes Inc. BZT52C18                                                 |
-| D6            |     1 | 75V, 250mA high-speed diode (SOT23) Central Semi CMPD914                                            |
-| D7            |     0 | Not installed, 14V, 250mW zener diode (SOD323) Central Semi CMDZ5244B recommended                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C14 | 1 | 3900pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H392K |
+| C15 | 1 | 1 F F Q 10%, 25V X7R ceramic capacitor (0805) TDK C2012X7R1E105KT |
+| C16 | 1 | 1 F F Q 10%, 50V X7R ceramic capacitor (1206) Murata GRM31MR71H105K |
+| C17 | 0 | Not installed, ceramic capacitor (0805) |
+| C18 | 1 | 0.1 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E104K |
+| D1 | 1 | 40V, 10A Schottky diode (PowerDI M 5) Diodes Inc. PDS1040-13 |
+| D2 | 1 | 200V, 1.5A super-fast diode (SMD) Vishay BYG20D |
+| D3 | 0 | Not installed, 250V, 250mA high- voltage switching diode (SOD123) Central Semi CMHD2003 recommended |
+| D4 | 1 | 5.6V, 0.5W zener diode (SOD123) Diodes Inc. BZT52C5V6 |
+| D5 | 1 | 18V, 0.5W zener diode (SOD123) Diodes Inc. BZT52C18 |
+| D6 | 1 | 75V, 250mA high-speed diode (SOT23) Central Semi CMPD914 |
+| D7 | 0 | Not installed, 14V, 250mW zener diode (SOD323) Central Semi CMDZ5244B recommended |
 
 PowerDI is a registered trademark of Diodes Incorporated. µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -142,20 +142,20 @@ The maximum current for each output should be limited to less than 1.5A for VOUT
 
 ## Componets Suppliers
 
-| SUPPLIER                                                    | PHONE        | WEBSITE                     |
-|-------------------------------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.                                 | 631-435-1110 | www.centralsemi.com         |
-| Cooper Bussmann                                             | 916-941-1117 | www.cooperet.com            |
-| Diodes Incorporated                                         | 805-446-4800 | www.diodes.com              |
-| Fair-Rite Products Corp.                                    | 845-895-2055 | www.fair-rite.com           |
-| International Rectifier                                     | 310-322-3331 | www.irf.com                 |
-| IRC, Inc.                                                   | 361-992-7900 | www.irctt.com               |
-| KEMET Corp.                                                 | 864-963-6300 | www.kemet.com               |
-| Murata Electronics North America, Inc.                      | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                                             | 800-344-2112 | www.panasonic.com           |
-| TDK Corp.                                                   | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                                      | 402-563-6866 | www.vishay.com              |
-| Zetex Semiconductor (now a Division of Diodes Incorporated) | 805-446-4800 | www.diodes.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Cooper Bussmann | 916-941-1117 | www.cooperet.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Fair-Rite Products Corp. | 845-895-2055 | www.fair-rite.com |
+| International Rectifier | 310-322-3331 | www.irf.com |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
+| Zetex Semiconductor (now a Division of Diodes Incorporated) | 805-446-4800 | www.diodes.com |
 
 Note: Indicate that you are using the MAX17500A when contacting these component suppliers.
 
@@ -195,10 +195,10 @@ R1 = [[{(VOUT1 - VVD1) x NT/N1} - VVD6]/VFB -1] x R2
 
 ## Table 1. Jumper JU1 Shutdown Mode
 
-| SHUNT POSITION   | DEVICE UVLO/EN PIN                                 | DEVICE OUTPUT   |
-|------------------|----------------------------------------------------|-----------------|
-| Not installed    | UVLO resistors R3 and R4 determine startup voltage | Device enabled  |
-| Installed        | Pulled low to -VIN                                 | Shutdown mode   |
+| SHUNT POSITION | DEVICE UVLO/EN PIN | DEVICE OUTPUT |
+| - | - | - |
+| Not installed | UVLO resistors R3 and R4 determine startup voltage | Device enabled |
+| Installed | Pulled low to -VIN | Shutdown mode |
 
 <!-- image -->
 
@@ -304,8 +304,8 @@ Figure 8. MAX17500A EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17500AEVKIT | EV Kit |
 
 ## MAX17500A Evaluation Kit
@@ -314,9 +314,9 @@ Figure 8. MAX17500A EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

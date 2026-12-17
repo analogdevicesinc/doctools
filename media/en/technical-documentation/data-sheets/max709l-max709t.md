@@ -30,15 +30,15 @@ Minimum Component Count, Low-Cost Processor Systems
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART       | TEMP. RANGE    | PIN-PACKAGE   |
-|------------|----------------|---------------|
-| MAX709_CPA | 0°C to +70°C   | 8 Plastic DIP |
-| MAX709_CUA | 0°C to +70°C   | 8 µMAX        |
-| MAX709_CSA | 0°C to +70°C   | 8 SO          |
-| MAX709_C/D | 0°C to +70°C   | Dice          |
+| PART | TEMP. RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX709_CPA | 0°C to +70°C | 8 Plastic DIP |
+| MAX709_CUA | 0°C to +70°C | 8 µMAX |
+| MAX709_CSA | 0°C to +70°C | 8 SO |
+| MAX709_C/D | 0°C to +70°C | Dice |
 | MAX709_EPA | -40°C to +85°C | 8 Plastic DIP |
-| MAX709_EUA | -40°C to +85°C | 8 µMAX        |
-| MAX709_ESA | -40°C to +85°C | 8 SO          |
+| MAX709_EUA | -40°C to +85°C | 8 µMAX |
+| MAX709_ESA | -40°C to +85°C | 8 SO |
 
 Devices are available in both leaded and lead-free packaging. Specify lead free by adding the + symbol at the end of the part number when ordering.
 
@@ -46,14 +46,14 @@ Devices are available in both leaded and lead-free packaging. Specify lead free 
 
 Note: This part offers a choice of five different reset threshold voltages.  Select the letter corresponding to the desired nominal reset threshold voltage, and insert it into the blank to complete the part number.
 
-| RESET THRESHOLD   | RESET THRESHOLD   |
-|-------------------|-------------------|
-| SUFFIX            | VOLTAGE (V)       |
-| L                 | 4.65              |
-| M                 | 4.40              |
-| T                 | 3.08              |
-| S                 | 2.93              |
-| R                 | 2.63              |
+| RESET THRESHOLD | RESET THRESHOLD |
+| - | - |
+| SUFFIX | VOLTAGE (V) |
+| L | 4.65 |
+| M | 4.40 |
+| T | 3.08 |
+| S | 2.93 |
+| R | 2.63 |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Pin Configuration
 
@@ -69,24 +69,24 @@ Call toll free 1-800-998-8800 for free samples or literature.
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| Terminal Voltage (with respect to GND)                       | Terminal Voltage (with respect to GND)                |
-|--------------------------------------------------------------|-------------------------------------------------------|
+| Terminal Voltage (with respect to GND) | Terminal Voltage (with respect to GND) |
+| - | - |
 | V CC . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . . . . . . . . . . . . -0.3V to 6.0V |
-| RESET....................................-0.3V               | to (V CC + 0.3V)                                      |
-| Input Current, V CC                                          | ..........................................20mA        |
-| Output Current, RESET                                        | .....................................20mA             |
-| Rate-of-Rise, V CC                                           | .........................................100V/µs      |
-| Continuous Power Dissipation (T A = +70°C)                   |                                                       |
-| Plastic DIP (derate 9.09mW/°C above +70°C)                   | ........727mW                                         |
-| µMAX (derate 4.10mW/°C above +70°C)                          | .............330mW                                    |
-| SO (derate 5.88mW/°C above                                   | +70°C).................471mW                          |
+| RESET....................................-0.3V | to (V CC + 0.3V) |
+| Input Current, V CC | ..........................................20mA |
+| Output Current, RESET | .....................................20mA |
+| Rate-of-Rise, V CC | .........................................100V/µs |
+| Continuous Power Dissipation (T A = +70°C) |  |
+| Plastic DIP (derate 9.09mW/°C above +70°C) | ........727mW |
+| µMAX (derate 4.10mW/°C above +70°C) | .............330mW |
+| SO (derate 5.88mW/°C above | +70°C).................471mW |
 
-| Operating Temperature Ranges   | Operating Temperature Ranges                    |
-|--------------------------------|-------------------------------------------------|
-| MAX709_C___                    | ...................................0°C to +70°C |
-| MAX709_E___ .                  | ................................-40°C to +85°C  |
-| Storage Temperature Range      | ..................-65°C to +160°C               |
-| Lead Temperature (soldering,   | 10sec)....................+300°C                |
+| Operating Temperature Ranges | Operating Temperature Ranges |
+| - | - |
+| MAX709_C___ | ...................................0°C to +70°C |
+| MAX709_E___ . | ................................-40°C to +85°C |
+| Storage Temperature Range | ..................-65°C to +160°C |
+| Lead Temperature (soldering, | 10sec)....................+300°C |
 
 Stresses beyond those listed under 'Absolute Maximum Ratings" may cause permanent damage to the device. These are stress ratings only, and functional operation of the device at these or any other conditions beyond those indicated in the operational sections of the specifications is not implied. Exposure to absolute maximum rating conditions for extended periods may affect device reliability.
 
@@ -94,27 +94,27 @@ Stresses beyond those listed under 'Absolute Maximum Ratings" may cause permanen
 
 (V CC = full range, T A = T MIN to T MAX , unless otherwise noted.)
 
-| PARAMETER                   | CONDITIONS                                                     |                                                                | MIN        | TYP        | MAX        | UNITS   |
-|-----------------------------|----------------------------------------------------------------|----------------------------------------------------------------|------------|------------|------------|---------|
-| V CC Range                  | MAX709_C                                                       | MAX709_C                                                       | 1.0        |            | 5.5        | V       |
-| V CC Range                  | MAX709_E                                                       | MAX709_E                                                       | 1.2        |            | 5.5        | V       |
-| Supply Current (Note 1)     | MAX709R/S/T only                                               | MAX709_C, V CC < 3.6V                                          |            | 35         | 85         | µA      |
-| Supply Current (Note 1)     | MAX709R/S/T only                                               | MAX709_E, V CC < 3.6V                                          |            | 35         | 110        | µA      |
-| Supply Current (Note 1)     | All versions                                                   | MAX709_C, V CC < 5.5V                                          |            | 65         | 150        | µA      |
-| Supply Current (Note 1)     | All versions                                                   | MAX709_E, V CC < 5.5V                                          |            | 65         | 200        | µA      |
-| RESET Threshold, V TH       | MAX709L                                                        | MAX709L                                                        | 4.50       | 4.65       | 4.75       | V       |
-| RESET Threshold, V TH       | MAX709M                                                        | MAX709M                                                        | 4.25       | 4.40       | 4.50       | V       |
-| RESET Threshold, V TH       | MAX709T                                                        | MAX709T                                                        | 3.00       | 3.08       | 3.15       | V       |
-| RESET Threshold, V TH       | MAX709S                                                        | MAX709S                                                        | 2.85       | 2.93       | 3.00       | V       |
-| RESET Threshold, V TH       | MAX709R                                                        | MAX709R                                                        | 2.55       | 2.63       | 2.70       | V       |
-| V CC to RESET Delay         | V CC = reset threshold max to reset threshold min              | V CC = reset threshold max to reset threshold min              |            | 20         |            | µs      |
-| Reset Active Timeout Period | V CC = reset threshold max, V CC rising                        | V CC = reset threshold max, V CC rising                        | 140        | 280        | 560        | ms      |
-| RESET Output Voltage        | I SINK = 1.2mA, V CC = reset threshold min, MAX709R/S/T only   | I SINK = 1.2mA, V CC = reset threshold min, MAX709R/S/T only   |            |            | 0.3        | V       |
-| RESET Output Voltage        | I SINK = 3.2mA, V CC = reset threshold min, MAX709L/M only     | I SINK = 3.2mA, V CC = reset threshold min, MAX709L/M only     |            |            | 0.4        | V       |
-| RESET Output Voltage        | I SINK = 50µA, V CC ≥ 1.0V, MAX709_C                           | I SINK = 50µA, V CC ≥ 1.0V, MAX709_C                           |            |            | 0.3        | V       |
-| RESET Output Voltage        | I SINK = 100µA, V CC ≥ 1.2V, MAX709_E                          | I SINK = 100µA, V CC ≥ 1.2V, MAX709_E                          |            |            | 0.4        | V       |
-| RESET Output Voltage        | I SOURCE = 500µA, V CC ≥ reset threshold max, MAX709R/S/T only | I SOURCE = 500µA, V CC ≥ reset threshold max, MAX709R/S/T only | 0.8 x V CC | 0.8 x V CC | 0.8 x V CC | V       |
-| RESET Output Voltage        | I SOURCE = 800µA, V CC ≥ reset threshold max, MAX709L/M only   | I SOURCE = 800µA, V CC ≥ reset threshold max, MAX709L/M only   | V CC - 1.5 | V CC - 1.5 | V CC - 1.5 | V       |
+| PARAMETER | CONDITIONS |  | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| V CC Range | MAX709_C | MAX709_C | 1.0 |  | 5.5 | V |
+| V CC Range | MAX709_E | MAX709_E | 1.2 |  | 5.5 | V |
+| Supply Current (Note 1) | MAX709R/S/T only | MAX709_C, V CC < 3.6V |  | 35 | 85 | µA |
+| Supply Current (Note 1) | MAX709R/S/T only | MAX709_E, V CC < 3.6V |  | 35 | 110 | µA |
+| Supply Current (Note 1) | All versions | MAX709_C, V CC < 5.5V |  | 65 | 150 | µA |
+| Supply Current (Note 1) | All versions | MAX709_E, V CC < 5.5V |  | 65 | 200 | µA |
+| RESET Threshold, V TH | MAX709L | MAX709L | 4.50 | 4.65 | 4.75 | V |
+| RESET Threshold, V TH | MAX709M | MAX709M | 4.25 | 4.40 | 4.50 | V |
+| RESET Threshold, V TH | MAX709T | MAX709T | 3.00 | 3.08 | 3.15 | V |
+| RESET Threshold, V TH | MAX709S | MAX709S | 2.85 | 2.93 | 3.00 | V |
+| RESET Threshold, V TH | MAX709R | MAX709R | 2.55 | 2.63 | 2.70 | V |
+| V CC to RESET Delay | V CC = reset threshold max to reset threshold min | V CC = reset threshold max to reset threshold min |  | 20 |  | µs |
+| Reset Active Timeout Period | V CC = reset threshold max, V CC rising | V CC = reset threshold max, V CC rising | 140 | 280 | 560 | ms |
+| RESET Output Voltage | I SINK = 1.2mA, V CC = reset threshold min, MAX709R/S/T only | I SINK = 1.2mA, V CC = reset threshold min, MAX709R/S/T only |  |  | 0.3 | V |
+| RESET Output Voltage | I SINK = 3.2mA, V CC = reset threshold min, MAX709L/M only | I SINK = 3.2mA, V CC = reset threshold min, MAX709L/M only |  |  | 0.4 | V |
+| RESET Output Voltage | I SINK = 50µA, V CC ≥ 1.0V, MAX709_C | I SINK = 50µA, V CC ≥ 1.0V, MAX709_C |  |  | 0.3 | V |
+| RESET Output Voltage | I SINK = 100µA, V CC ≥ 1.2V, MAX709_E | I SINK = 100µA, V CC ≥ 1.2V, MAX709_E |  |  | 0.4 | V |
+| RESET Output Voltage | I SOURCE = 500µA, V CC ≥ reset threshold max, MAX709R/S/T only | I SOURCE = 500µA, V CC ≥ reset threshold max, MAX709R/S/T only | 0.8 x V CC | 0.8 x V CC | 0.8 x V CC | V |
+| RESET Output Voltage | I SOURCE = 800µA, V CC ≥ reset threshold max, MAX709L/M only | I SOURCE = 800µA, V CC ≥ reset threshold max, MAX709L/M only | V CC - 1.5 | V CC - 1.5 | V CC - 1.5 | V |
 
 Note 1: Supply current is measured with V CC = 3.6V for MAX709R/S/T, and V CC = 5.5V for all versions.
 
@@ -142,12 +142,12 @@ Note 1: Supply current is measured with V CC = 3.6V for MAX709R/S/T, and V CC = 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Pin Description
 
-| PIN           | NAME   | FUNCTION                                                                                                                    |
-|---------------|--------|-----------------------------------------------------------------------------------------------------------------------------|
-| 1, 4, 5, 6, 8 | N.C.   | No Connect. There is no internal connection to this pin.                                                                    |
-| 2             | V CC   | +5V, +3.3V, or +3V Supply Voltage                                                                                           |
-| 3             | GND    | Ground                                                                                                                      |
-| 7             | RESET  | Reset Output remains low while V CC is below the reset threshold, and for 280ms after V CC rises above the reset threshold. |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1, 4, 5, 6, 8 | N.C. | No Connect. There is no internal connection to this pin. |
+| 2 | V CC | +5V, +3.3V, or +3V Supply Voltage |
+| 3 | GND | Ground |
+| 7 | RESET | Reset Output remains low while V CC is below the reset threshold, and for 280ms after V CC rises above the reset threshold. |
 
 ## \_\_\_\_\_\_\_\_\_\_Applications Information
 
@@ -189,30 +189,30 @@ Figure 3. Interfacing to µPs with Bidirectional Reset I/O
 
 ## Power-Supply Monitor with Reset
 
-|                  |                             |                                |                                       |                        |                    |                          | _____________________________________________________µP Supervisory   | _____________________________________________________µP Supervisory   | _____________________________________________________µP Supervisory   | _____________________________________________________µP Supervisory   | _____________________________________________________µP Supervisory   |
-|------------------|-----------------------------|--------------------------------|---------------------------------------|------------------------|--------------------|--------------------------|-----------------------------------------------------------------------|-----------------------------------------------------------------------|-----------------------------------------------------------------------|-----------------------------------------------------------------------|-----------------------------------------------------------------------|
-| Part Number      | Nominal Reset Threshold (V) | Minimum Reset Pulse Width (ms) | Nominal Watchdog Timeout Period (sec) | Backup- Battery Switch | CE - Write Protect | Power- Fail Com- parator | Manual- Reset Input                                                   | Watch- dog Output                                                     | Low- Line Output                                                      | Active- High Reset                                                    | Battery- On Output                                                    |
-| MAX690A/692A     | 4.65/4.40                   | 140                            | 1.6                                   | ✔                      |                    | ✔                        |                                                                       |                                                                       |                                                                       |                                                                       |                                                                       |
-| MAX691A/693A     | 4.65/4.40                   | 140/adj.                       | 1.6/adj.                              | ✔                      | ✔ /10ns            | ✔                        |                                                                       | ✔                                                                     | ✔                                                                     | ✔                                                                     | ✔                                                                     |
-| MAX696           | Adj.                        | 35/adj.                        | 1.6/adj.                              | ✔                      |                    | ✔                        |                                                                       | ✔                                                                     | ✔                                                                     | ✔                                                                     | ✔                                                                     |
-| MAX697           | Adj.                        | 35/adj.                        | 1.6/adj.                              |                        | ✔                  | ✔                        |                                                                       | ✔                                                                     | ✔                                                                     | ✔                                                                     |                                                                       |
-| MAX700           | 4.65/adj.                   | 200                            | -                                     |                        |                    |                          | ✔                                                                     |                                                                       |                                                                       | ✔                                                                     |                                                                       |
-| MAX703/704       | 4.65/4.40                   | 140                            | -                                     | ✔                      |                    | ✔                        | ✔                                                                     |                                                                       |                                                                       |                                                                       |                                                                       |
-| MAX705/706       | 4.65/4.40                   | 140                            | 1.6                                   |                        |                    | ✔                        | ✔                                                                     | ✔                                                                     |                                                                       |                                                                       |                                                                       |
-| MAX706P          | 2.63                        | 140                            | 1.6                                   |                        |                    | ✔                        | ✔                                                                     | ✔                                                                     |                                                                       | ✔                                                                     |                                                                       |
-| MAX706R/S/T      | 2.63/2.93/ 3.08             | 140                            | 1.6                                   |                        |                    | ✔                        | ✔                                                                     | ✔                                                                     |                                                                       |                                                                       |                                                                       |
-| MAX707/708       | 4.65/4.40                   | 140                            | -                                     |                        |                    | ✔                        | ✔                                                                     |                                                                       |                                                                       | ✔                                                                     |                                                                       |
-| MAX708R/S/T      | 2.63/2.93/ 3.08             | 140                            | -                                     |                        |                    | ✔                        | ✔                                                                     |                                                                       |                                                                       | ✔                                                                     |                                                                       |
-| MAX709L/M/ R/S/T | 4.65/4.40/ 2.63/2.93/3.08   | 140                            | -                                     |                        |                    |                          |                                                                       |                                                                       |                                                                       |                                                                       |                                                                       |
-| MAX791           | 4.65                        | 140                            | 1                                     | ✔                      | ✔ /10ns            | ✔                        | ✔                                                                     | ✔                                                                     | ✔                                                                     | ✔                                                                     | ✔                                                                     |
-| MAX792L/M/ R/S/T | 4.65/4.40/ 2.63/2.93/3.08   | 140                            | 1                                     |                        | ✔ /10ns            | ✔                        | ✔                                                                     | ✔                                                                     | ✔                                                                     | ✔                                                                     |                                                                       |
-| MAX800L/M        | 4.60/4.40                   | 140                            | 1.6/adj.                              | ✔                      | ✔ /10ns            | ✔ /±2%                   |                                                                       | ✔                                                                     | ✔                                                                     | ✔                                                                     | ✔                                                                     |
-| MAX802L/M        | 4.60/4.40                   | 140                            | 1.6                                   | ✔                      |                    | ✔ /±2%                   |                                                                       |                                                                       |                                                                       |                                                                       |                                                                       |
-| MAX805L          | 4.65                        | 140                            | 1.6                                   | ✔                      |                    | ✔                        |                                                                       |                                                                       |                                                                       | ✔                                                                     |                                                                       |
-| MAX813L          | 4.65                        | 140                            | 1.6                                   |                        |                    | ✔                        | ✔                                                                     | ✔                                                                     |                                                                       | ✔                                                                     |                                                                       |
-| MAX820L/M/ R/S/T | 4.65/4.40/ 2.63/2.93/3.08   | 140                            | 1                                     |                        | ✔ /10ns            | ✔ /±2%                   | ✔                                                                     | ✔                                                                     | ✔                                                                     | ✔                                                                     |                                                                       |
-| MAX1232          | 4.37/4.62                   | 250                            | 0.15/0.60/1.2                         |                        |                    |                          | ✔                                                                     |                                                                       |                                                                       |                                                                       |                                                                       |
-| MAX1259          | -                           | -                              | -                                     | ✔                      |                    | ✔                        |                                                                       |                                                                       |                                                                       |                                                                       |                                                                       |
+|  |  |  |  |  |  |  | _____________________________________________________µP Supervisory | _____________________________________________________µP Supervisory | _____________________________________________________µP Supervisory | _____________________________________________________µP Supervisory | _____________________________________________________µP Supervisory |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| Part Number | Nominal Reset Threshold (V) | Minimum Reset Pulse Width (ms) | Nominal Watchdog Timeout Period (sec) | Backup- Battery Switch | CE - Write Protect | Power- Fail Com- parator | Manual- Reset Input | Watch- dog Output | Low- Line Output | Active- High Reset | Battery- On Output |
+| MAX690A/692A | 4.65/4.40 | 140 | 1.6 | ✔ |  | ✔ |  |  |  |  |  |
+| MAX691A/693A | 4.65/4.40 | 140/adj. | 1.6/adj. | ✔ | ✔ /10ns | ✔ |  | ✔ | ✔ | ✔ | ✔ |
+| MAX696 | Adj. | 35/adj. | 1.6/adj. | ✔ |  | ✔ |  | ✔ | ✔ | ✔ | ✔ |
+| MAX697 | Adj. | 35/adj. | 1.6/adj. |  | ✔ | ✔ |  | ✔ | ✔ | ✔ |  |
+| MAX700 | 4.65/adj. | 200 | - |  |  |  | ✔ |  |  | ✔ |  |
+| MAX703/704 | 4.65/4.40 | 140 | - | ✔ |  | ✔ | ✔ |  |  |  |  |
+| MAX705/706 | 4.65/4.40 | 140 | 1.6 |  |  | ✔ | ✔ | ✔ |  |  |  |
+| MAX706P | 2.63 | 140 | 1.6 |  |  | ✔ | ✔ | ✔ |  | ✔ |  |
+| MAX706R/S/T | 2.63/2.93/ 3.08 | 140 | 1.6 |  |  | ✔ | ✔ | ✔ |  |  |  |
+| MAX707/708 | 4.65/4.40 | 140 | - |  |  | ✔ | ✔ |  |  | ✔ |  |
+| MAX708R/S/T | 2.63/2.93/ 3.08 | 140 | - |  |  | ✔ | ✔ |  |  | ✔ |  |
+| MAX709L/M/ R/S/T | 4.65/4.40/ 2.63/2.93/3.08 | 140 | - |  |  |  |  |  |  |  |  |
+| MAX791 | 4.65 | 140 | 1 | ✔ | ✔ /10ns | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| MAX792L/M/ R/S/T | 4.65/4.40/ 2.63/2.93/3.08 | 140 | 1 |  | ✔ /10ns | ✔ | ✔ | ✔ | ✔ | ✔ |  |
+| MAX800L/M | 4.60/4.40 | 140 | 1.6/adj. | ✔ | ✔ /10ns | ✔ /±2% |  | ✔ | ✔ | ✔ | ✔ |
+| MAX802L/M | 4.60/4.40 | 140 | 1.6 | ✔ |  | ✔ /±2% |  |  |  |  |  |
+| MAX805L | 4.65 | 140 | 1.6 | ✔ |  | ✔ |  |  |  | ✔ |  |
+| MAX813L | 4.65 | 140 | 1.6 |  |  | ✔ | ✔ | ✔ |  | ✔ |  |
+| MAX820L/M/ R/S/T | 4.65/4.40/ 2.63/2.93/3.08 | 140 | 1 |  | ✔ /10ns | ✔ /±2% | ✔ | ✔ | ✔ | ✔ |  |
+| MAX1232 | 4.37/4.62 | 250 | 0.15/0.60/1.2 |  |  |  | ✔ |  |  |  |  |
+| MAX1259 | - | - | - | ✔ |  | ✔ |  |  |  |  |  |
 
 ## 6 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

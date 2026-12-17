@@ -5,21 +5,21 @@ The MAX3783 evaluation kit (EV kit) is an assembled demonstration board that pro
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                   |
-|---------------|-------|---------------------------------------------------------------|
-| C1-C40        |    40 | 0.1µF ±10% ceramic capacitors (0402) Murata GRM36X5R104K010AD |
-| C41           |     1 | 33µF ±10% tantalum capacitor (C) AVX TAJC336K010              |
-| C42           |     1 | 2.2µF ±10% tantalum capacitor (C) AVX TAJC225K035             |
-| J1-J28        |    28 | SMA connectors (edge-mount)                                   |
-| J29, J30      |     2 | Test points                                                   |
-| JU1-JU6       |     6 | 1 × 2-pin headers (0.1in centers)                             |
-| L1            |     1 | 47nH inductor (0805) Coilcraft 0805CS-470XKBC                 |
-| R1-R6         |     6 | 1k Ω ±1% resistors (0603)                                     |
-| R7-R13        |     7 | 100 Ω ±1% resistors (0603)                                    |
-| U1            |     1 | MAX3783UCM 48-pin TQFP-EP (exposed pad)                       |
-| None          |     6 | Shunts                                                        |
-| None          |     1 | MAX3783 evaluation board                                      |
-| None          |     1 | MAX3783 data sheet                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C40 | 40 | 0.1µF ±10% ceramic capacitors (0402) Murata GRM36X5R104K010AD |
+| C41 | 1 | 33µF ±10% tantalum capacitor (C) AVX TAJC336K010 |
+| C42 | 1 | 2.2µF ±10% tantalum capacitor (C) AVX TAJC225K035 |
+| J1-J28 | 28 | SMA connectors (edge-mount) |
+| J29, J30 | 2 | Test points |
+| JU1-JU6 | 6 | 1 × 2-pin headers (0.1in centers) |
+| L1 | 1 | 47nH inductor (0805) Coilcraft 0805CS-470XKBC |
+| R1-R6 | 6 | 1k Ω ±1% resistors (0603) |
+| R7-R13 | 7 | 100 Ω ±1% resistors (0603) |
+| U1 | 1 | MAX3783UCM 48-pin TQFP-EP (exposed pad) |
+| None | 6 | Shunts |
+| None | 1 | MAX3783 evaluation board |
+| None | 1 | MAX3783 data sheet |
 
 <!-- image -->
 
@@ -32,17 +32,17 @@ The MAX3783 evaluation kit (EV kit) is an assembled demonstration board that pro
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX3783EVKIT | 0°C to +85°C  | 48 TQFP-EP*  |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3783EVKIT | 0°C to +85°C | 48 TQFP-EP* |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 803-946-0690 | 803-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Murata     | 814-237-1431 | 814-238-0490 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Murata | 814-237-1431 | 814-238-0490 |
 
 ## Quick Start
 
@@ -78,15 +78,15 @@ The exposed pad 48-pin TQFP-EP provides a very low thermal-resistance path for h
 
 ## Table 1. Operating Modes
 
-|   SEL_ | SO_   |
-|--------|-------|
-|      0 | LI2_  |
-|      1 | LI1_  |
+| SEL_ | SO_ |
+| - | - |
+| 0 | LI2_ |
+| 1 | LI1_ |
 
-|   LB_ | LO_   |
-|-------|-------|
-|     0 | LI_   |
-|     1 | SI_   |
+| LB_ | LO_ |
+| - | - |
+| 0 | LI_ |
+| 1 | SI_ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -5,17 +5,17 @@ The MAX5963 evaluation kit (EV kit) circuit demonstrates the dual hot-swap, curr
 
 The MAX5963 EV kit features several jumpers to evaluate different configurations of the MAX5963. The output current-limit threshold, current-limit timeout period, circuitbreaker threshold and timeout period, ORing threshold, and fault-management features are programmable. Shutdown mode is controlled with on-board jumpers or user-supplied external logic signals. FAULT output signals are also provided for fault-condition monitoring. The EV kit circuit is configurable for evaluating the MAX5963 latchoff or autoretry function and late Vg protection feature.
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                        |
-|--------------------------|-------|--------------------------------------------------------------------|
-| C1, C12, C13             |     0 | Not installed, ceramic capacitors (2220)                           |
-| C2                       |     1 | 1µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31MR71H105KA  |
-| C3                       |     1 | 220pF ±5%, 50V C0G ceramic capacitor (0805) Murata GRM2165C1H221J  |
-| C4, C5, C7, C9, C10, C11 |     0 | Not installed, ceramic capacitors (0805)                           |
-| C6                       |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H104K |
-| C8                       |     1 | 1µF ±10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H105K   |
-| C14, C15, C16            |     0 | Not installed, ceramic capacitors (0603)                           |
-| D1, D2                   |     2 | Yellow surface-mount LEDs (1206)                                   |
-| GND (x4)                 |     4 | PC test points, black                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C12, C13 | 0 | Not installed, ceramic capacitors (2220) |
+| C2 | 1 | 1µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31MR71H105KA |
+| C3 | 1 | 220pF ±5%, 50V C0G ceramic capacitor (0805) Murata GRM2165C1H221J |
+| C4, C5, C7, C9, C10, C11 | 0 | Not installed, ceramic capacitors (0805) |
+| C6 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H104K |
+| C8 | 1 | 1µF ±10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H105K |
+| C14, C15, C16 | 0 | Not installed, ceramic capacitors (0603) |
+| D1, D2 | 2 | Yellow surface-mount LEDs (1206) |
+| GND (x4) | 4 | PC test points, black |
 
 <!-- image -->
 
@@ -36,27 +36,27 @@ The MAX5963 EV kit features several jumpers to evaluate different configurations
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5963EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                            |
-|---------------------------|-------|------------------------------------------------------------------------|
-| GND (x3), PWR, OUTA, OUTB |     6 | Uninsulated banana jacks                                               |
-| J1                        |     1 | 11-pin header                                                          |
-| JU1-JU4, JU7, JU8         |     6 | 3-pin headers                                                          |
-| JU5, JU6, JU9             |     3 | 2-pin headers                                                          |
-| N1-N3                     |     3 | 40V, 10.3A dual n-channel MOSFETs (PowerPAK SO8) Vishay Si7958DP-T1-E3 |
-| R1                        |     1 | 13.7k Ω ±1% resistor (0805)                                            |
-| R2                        |     1 | 10k Ω ±1% resistor (0805)                                              |
-| R3, R5                    |     2 | 100k Ω ±1% resistors (0805)                                            |
-| R4                        |     1 | 18.2k Ω ±1% resistor (0805)                                            |
-| R6                        |     1 | 18.2k Ω ±1% resistor (0805)                                            |
-| R7                        |     1 | 130k Ω ±1% resistor (0805)                                             |
-| R8                        |     1 | 16.5k Ω ±1% resistor (0805)                                            |
-| R9-R12                    |     4 | 4.7k Ω ±5% resistors (1812) Panasonic ERJ12YJ472U                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| GND (x3), PWR, OUTA, OUTB | 6 | Uninsulated banana jacks |
+| J1 | 1 | 11-pin header |
+| JU1-JU4, JU7, JU8 | 6 | 3-pin headers |
+| JU5, JU6, JU9 | 3 | 2-pin headers |
+| N1-N3 | 3 | 40V, 10.3A dual n-channel MOSFETs (PowerPAK SO8) Vishay Si7958DP-T1-E3 |
+| R1 | 1 | 13.7k Ω ±1% resistor (0805) |
+| R2 | 1 | 10k Ω ±1% resistor (0805) |
+| R3, R5 | 2 | 100k Ω ±1% resistors (0805) |
+| R4 | 1 | 18.2k Ω ±1% resistor (0805) |
+| R6 | 1 | 18.2k Ω ±1% resistor (0805) |
+| R7 | 1 | 130k Ω ±1% resistor (0805) |
+| R8 | 1 | 16.5k Ω ±1% resistor (0805) |
+| R9-R12 | 4 | 4.7k Ω ±5% resistors (1812) Panasonic ERJ12YJ472U |
 
 1
 
@@ -64,14 +64,14 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## MAX5963 Evaluation Kit
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                         |
-|-------------------|-------|---------------------------------------------------------------------|
-| R13-R16, R22, R23 |     0 | Not installed, resistors (0805)                                     |
-| R17, R21          |     2 | 0.02 Ω ±1%, 0.5W sense resistors (1206) IRC LRC-LRF1206LF-01-R020-F |
-| R18               |     1 | 221 Ω ±1% resistor (0805)                                           |
-| R19               |     1 | 1k Ω ±1% resistor (0805)                                            |
-| R20               |     1 | 100 Ω ±1% resistor (0805)                                           |
-| TP1-TP9           |     9 | PC mini test points, red                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R13-R16, R22, R23 | 0 | Not installed, resistors (0805) |
+| R17, R21 | 2 | 0.02 Ω ±1%, 0.5W sense resistors (1206) IRC LRC-LRF1206LF-01-R020-F |
+| R18 | 1 | 221 Ω ±1% resistor (0805) |
+| R19 | 1 | 1k Ω ±1% resistor (0805) |
+| R20 | 1 | 100 Ω ±1% resistor (0805) |
+| TP1-TP9 | 9 | PC mini test points, red |
 
 ## Procedure
 
@@ -85,12 +85,12 @@ The MAX5963 EV kit is a fully assembled and tested surface-mount board. Follow t
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| IRC, Inc.                              | 361-992-7900 | www.irctt.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX5963 when contacting these component suppliers.
 
@@ -120,12 +120,12 @@ The MAX5963 evaluation kit (EV kit) circuit demonstrates the ORing and independe
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                              |
-|---------------|-------|--------------------------------------------------------------------------|
-| U1            |     1 | Dual hot-swap and diode ORing controller (40 TQFN-EP*) Maxim MAX5963UTL+ |
-| -             |     4 | Rubber bumpers 3M SJ-5003                                                |
-| -             |     9 | Shunts (JU1-JU9)                                                         |
-| -             |     1 | PCB: MAX5963 Evaluation Kit+                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | Dual hot-swap and diode ORing controller (40 TQFN-EP*) Maxim MAX5963UTL+ |
+| - | 4 | Rubber bumpers 3M SJ-5003 |
+| - | 9 | Shunts (JU1-JU9) |
+| - | 1 | PCB: MAX5963 Evaluation Kit+ |
 
 used for power-supply redundancy and fault isolation in highly reliable  power systems. The MAX5963 EV kit is designed to operate in 7.5V to 40V systems and up to 1A per channel.
 
@@ -197,29 +197,29 @@ The MAX5963 EV kit ONA and ONB UVLO threshold is 1.24V and the turn-on voltage i
 
 Table 1. Shutdown, Standby and Enabled Configuration (JU1, JU2, JU3)
 
-| SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | OUTA AND/OR   | GATEPS MOSFET                                    | MAX5963 MODE OF OPERATION                        |
-|------------------|------------------|------------------|---------------|--------------------------------------------------|--------------------------------------------------|
-| JU1 (ENX)        | JU2 (ENY)        | JU3 (ENZ)        | OUTB          | N1-A                                             |                                                  |
-| 1-2              | 1-2 or 2-3       | 1-2              | Load          | Enabled                                          | Power flows from PWR to channels                 |
-| 1-2 or 2-3       | 1-2              | 1-2              | Load          | Enabled                                          | Power flows from PWR to channels                 |
-| 2-3              | 2-3              | 1-2 or 2-3       | Load          | Disabled                                         | Shutdown                                         |
-| 1-2 or 2-3       | 1-2 or 2-3       | 2-3              | Load          | Disabled                                         | Shutdown                                         |
-| 1-2              | 1-2 or 2-3       | 1-2              | Powered       | Enabled                                          | PS receives power from ports                     |
-| 1-2 or 2-3       | 1-2              | 1-2              | Powered       | Enabled                                          | PS receives power from ports                     |
-| 2-3              | 2-3              | 1-2 or 2-3       | Powered       | Disabled                                         | Standby (PS receives power from ports)           |
-| 1-2 or 2-3       | 1-2 or 2-3       | 2-3              | Powered       | Disabled                                         | Standby (PS receives power from ports)           |
-| Not installed    | Not installed    | Not installed    | -             | Operation controlled by connections at header J1 | Operation controlled by connections at header J1 |
+| SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | OUTA AND/OR | GATEPS MOSFET | MAX5963 MODE OF OPERATION |
+| - | - | - | - | - | - |
+| JU1 (ENX) | JU2 (ENY) | JU3 (ENZ) | OUTB | N1-A |  |
+| 1-2 | 1-2 or 2-3 | 1-2 | Load | Enabled | Power flows from PWR to channels |
+| 1-2 or 2-3 | 1-2 | 1-2 | Load | Enabled | Power flows from PWR to channels |
+| 2-3 | 2-3 | 1-2 or 2-3 | Load | Disabled | Shutdown |
+| 1-2 or 2-3 | 1-2 or 2-3 | 2-3 | Load | Disabled | Shutdown |
+| 1-2 | 1-2 or 2-3 | 1-2 | Powered | Enabled | PS receives power from ports |
+| 1-2 or 2-3 | 1-2 | 1-2 | Powered | Enabled | PS receives power from ports |
+| 2-3 | 2-3 | 1-2 or 2-3 | Powered | Disabled | Standby (PS receives power from ports) |
+| 1-2 or 2-3 | 1-2 or 2-3 | 2-3 | Powered | Disabled | Standby (PS receives power from ports) |
+| Not installed | Not installed | Not installed | - | Operation controlled by connections at header J1 | Operation controlled by connections at header J1 |
 
 Table 2. UVLO Configuration (JU4, JU5, JU6)
 
-| SHUNT POSITION        | SHUNT POSITION   | SHUNT POSITION   | EV KIT                        |
-|-----------------------|------------------|------------------|-------------------------------|
-| JU4 (SOURCE)          | JU5 (ONA)        | JU6 (ONB)        |                               |
-| 1-2 (PWR) or 2-3 (PS) | Installed        | Installed        | Channels A and B UVLO enabled |
-| 1-2 (PWR) or 2-3 (PS) | Installed        | Not installed    | Only channel A UVLO enabled   |
-| 1-2 (PWR) or 2-3 (PS) | Not installed    | Installed        | Only channel B UVLO enabled   |
-| 1-2 (PWR) or 2-3 (PS) | Not installed    | Not installed    | Both channels disabled        |
-| Not installed         | Not installed    | Not installed    | Disabled                      |
+| SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | EV KIT |
+| - | - | - | - |
+| JU4 (SOURCE) | JU5 (ONA) | JU6 (ONB) |  |
+| 1-2 (PWR) or 2-3 (PS) | Installed | Installed | Channels A and B UVLO enabled |
+| 1-2 (PWR) or 2-3 (PS) | Installed | Not installed | Only channel A UVLO enabled |
+| 1-2 (PWR) or 2-3 (PS) | Not installed | Installed | Only channel B UVLO enabled |
+| 1-2 (PWR) or 2-3 (PS) | Not installed | Not installed | Both channels disabled |
+| Not installed | Not installed | Not installed | Disabled |
 
 A, or resistor R6 (ONB) for channel B. Use the following equation to select the new value:
 
@@ -237,10 +237,10 @@ The MAX5963 controller features a programmable circuit-breaker timeout function.
 
 Table 3. Circuit-Breaker Timer Configuration (JU7)
 
-| SHUNT POSITION   | TCB PIN CONNECTION   |   CIRCUIT-BREAKER TIMEOUT PERIOD (ms) |
-|------------------|----------------------|---------------------------------------|
-| 2-3              | Connected to R7      |                                    26 |
-| 1-2              | Connected to BP      |                                     3 |
+| SHUNT POSITION | TCB PIN CONNECTION | CIRCUIT-BREAKER TIMEOUT PERIOD (ms) |
+| - | - | - |
+| 2-3 | Connected to R7 | 26 |
+| 1-2 | Connected to BP | 3 |
 
 The circuit-breaker timeout period can also be configured for a different timeout interval by replacing resistor R7. Refer to Figure 3 in the MAX5963 IC data sheet to select a new resistance value for R7.
 
@@ -258,10 +258,10 @@ The MAX5963 controller features a programmable current-limit timeout function. I
 
 Table 4. Current-Limit Timer Configuration (JU8)
 
-| SHUNT POSITION   | TCL PIN CONNECTION   |   CURRENT-LIMIT TIMEOUT PERIOD (ms) |
-|------------------|----------------------|-------------------------------------|
-| 2-3              | Connected to R8      |                                 3.3 |
-| 1-2              | Connected to BP      |                                   1 |
+| SHUNT POSITION | TCL PIN CONNECTION | CURRENT-LIMIT TIMEOUT PERIOD (ms) |
+| - | - | - |
+| 2-3 | Connected to R8 | 3.3 |
+| 1-2 | Connected to BP | 1 |
 
 The current-limit timeout period can be configured for a different timeout interval by replacing resistor R8. Refer to  Figure  3  in  the  MAX5963  IC  data  sheet  to  select  a new resistance value for R8.
 
@@ -277,10 +277,10 @@ In autoretry mode, after a fault condition has occurred, the MAX5963 controller 
 
 Table 5. Autoretry/Latchoff Configuration (JU9)
 
-| SHUNT POSITION   | RETRY PIN CONNECTION   | EV KIT FAULT MODE   |
-|------------------|------------------------|---------------------|
-| Installed        | Connected to BP        | Autoretry           |
-| Not Installed    | Not Connected          | Latchoff            |
+| SHUNT POSITION | RETRY PIN CONNECTION | EV KIT FAULT MODE |
+| - | - | - |
+| Installed | Connected to BP | Autoretry |
+| Not Installed | Not Connected | Latchoff |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -336,10 +336,10 @@ Figure 5. MAX5963 EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                      | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------|-----------------|
-|                 0 | 11/08           | Initial release                                                  | -               |
-|                 1 | 3/09            | Changed maximum current specification from 5A per channel to 1A. | 1-4             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/08 | Initial release | - |
+| 1 | 3/09 | Changed maximum current specification from 5A per channel to 1A. | 1-4 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

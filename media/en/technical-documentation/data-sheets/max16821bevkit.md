@@ -9,15 +9,15 @@ The MAX16821B EV kit operates from a DC supply voltage of 7V to 24V. The EV kit'
 
 The  EV  kit  provides  an  option  to  configure  the MAX16821B IC's overvoltage protection, switching frequency, and frequency compensation. The MAX16821B EV kit also features a clock output PCB pad to drive a second LED current regulator out-of-phase.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|
-| C1, C5, C6    |     3 | 10µF±10%, 50V X7S ceramic capacitors (1210) Taiyo Yuden UMK325BJHI06K |
-| C2            |     1 | 0.1µF±10%, 50V X7R ceramic capacitor (1206) Murata GRM319R71H104K     |
-| C3, C4        |     2 | 1000pF±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E102K   |
-| C7            |     1 | 0.022µF±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H223K   |
-| C8            |     1 | 4.7µF±10%, 6.3V X7R ceramic capacitor (0603) Murata GRM188R70J475K    |
-| C9, C10       |     2 | 0.1µF±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K    |
-| D1            |     1 | 3A, 60V Schottky diode (SMA) Diodes Inc. B360A-13-F                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C5, C6 | 3 | 10µF±10%, 50V X7S ceramic capacitors (1210) Taiyo Yuden UMK325BJHI06K |
+| C2 | 1 | 0.1µF±10%, 50V X7R ceramic capacitor (1206) Murata GRM319R71H104K |
+| C3, C4 | 2 | 1000pF±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E102K |
+| C7 | 1 | 0.022µF±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H223K |
+| C8 | 1 | 4.7µF±10%, 6.3V X7R ceramic capacitor (0603) Murata GRM188R70J475K |
+| C9, C10 | 2 | 0.1µF±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K |
+| D1 | 1 | 3A, 60V Schottky diode (SMA) Diodes Inc. B360A-13-F |
 
 Features
 
@@ -30,23 +30,23 @@ Features
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16821BEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| L1            |     1 | 8.8µH, 4A inductor Sumida CDEP105-8R8                                       |
-| N1-N4         |     4 | 60V, 115mA n-channel MOSFETs (SOT23) Central Semiconductor 2N7002 LEAD-FREE |
-| N5            |     1 | 40V, 4.9A n-channel MOSFET (8-pin SO) Vishay Si4446DY                       |
-| N6            |     1 | 60V, 3.2A n-channel MOSFET (6-pin TSOP) Vishay Si3458DV-E3                  |
-| R1            |     1 | 249k Ω ±1% resistor (0603)                                                  |
-| R2, R5, R10   |     3 | 10k Ω ±1% resistors (0603)                                                  |
-| R3            |     0 | Not installed, resistor-shorted (0603)                                      |
-| R4            |     1 | 124k Ω ±1% resistor (0603)                                                  |
-| R6            |     1 | 0.007 Ω ±2%, 0.5W sense resistor (1206) IRC LRC-LRF1206LF-01-R007-G         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 8.8µH, 4A inductor Sumida CDEP105-8R8 |
+| N1-N4 | 4 | 60V, 115mA n-channel MOSFETs (SOT23) Central Semiconductor 2N7002 LEAD-FREE |
+| N5 | 1 | 40V, 4.9A n-channel MOSFET (8-pin SO) Vishay Si4446DY |
+| N6 | 1 | 60V, 3.2A n-channel MOSFET (6-pin TSOP) Vishay Si3458DV-E3 |
+| R1 | 1 | 249k Ω ±1% resistor (0603) |
+| R2, R5, R10 | 3 | 10k Ω ±1% resistors (0603) |
+| R3 | 0 | Not installed, resistor-shorted (0603) |
+| R4 | 1 | 124k Ω ±1% resistor (0603) |
+| R6 | 1 | 0.007 Ω ±2%, 0.5W sense resistor (1206) IRC LRC-LRF1206LF-01-R007-G |
 
 ## MAX16821B Evaluation Kit
 
@@ -54,19 +54,19 @@ Features
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| R7            |     1 | 0.15 Ω ±1%, 0.5W sense resistor (1206) IRC LRC-LRC1206LF-01-R150-F |
-| R8            |     1 | 1 Ω ±5% resistor (0603)                                            |
-| R9            |     1 | 2k Ω ±1% resistor (0603)                                           |
-| R11           |     1 | 2.49k Ω ±1% resistor (0603)                                        |
-| R12           |     1 | 1.24k Ω ±1% resistor (0603)                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R7 | 1 | 0.15 Ω ±1%, 0.5W sense resistor (1206) IRC LRC-LRC1206LF-01-R150-F |
+| R8 | 1 | 1 Ω ±5% resistor (0603) |
+| R9 | 1 | 2k Ω ±1% resistor (0603) |
+| R11 | 1 | 2.49k Ω ±1% resistor (0603) |
+| R12 | 1 | 1.24k Ω ±1% resistor (0603) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| R13           |     1 | 1k Ω ±1% resistor (0603)                                                               |
-| U1            |     1 | Maxim PWM LED driver controller MAX16821BATI+ (28-pin thin QFN-EP*, 5mm x 5mm x 0.8mm) |
-| -             |     1 | PCB: MAX16821B Evaluation Kit+                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R13 | 1 | 1k Ω ±1% resistor (0603) |
+| U1 | 1 | Maxim PWM LED driver controller MAX16821BATI+ (28-pin thin QFN-EP*, 5mm x 5mm x 0.8mm) |
+| - | 1 | PCB: MAX16821B Evaluation Kit+ |
 
 ## Procedure
 
@@ -78,15 +78,15 @@ The MAX16821B EV kit is fully assembled and tested. Follow the steps below to ve
 
 ## Component Suppliers
 
-| SUPPLIER                    | PHONE        | WEBSITE             |
-|-----------------------------|--------------|---------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
-| Diodes Inc.                 | 805-446-4800 | www.diodes.com      |
-| IRC Inc.                    | 361-992-7900 | www.irctt.com       |
-| Murata Mfg. Co., Ltd.       | 770-436-1300 | www.murata.com      |
-| Sumida Corp.                | 847-545-6700 | www.sumida.com      |
-| Taiyo Yuden                 | 800-348-2496 | www.t-yuden.com     |
-| Vishay                      | 203-268-6261 | www.vishay.com      |
+| Diodes Inc. | 805-446-4800 | www.diodes.com |
+| IRC Inc. | 361-992-7900 | www.irctt.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| Vishay | 203-268-6261 | www.vishay.com |
 
 Note: Indicate that you are using the MAX16821B when contacting these component suppliers.
 

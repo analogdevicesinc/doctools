@@ -79,61 +79,61 @@ On-chip PLL capable of frequency multiplication
 
 ## TABLE OF CONTENTS
 
-| Features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                | . 1   |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|
-| Memory . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                    | . 1   |
-| Peripherals . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                     | . 1   |
-| General Description . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                     | . 3   |
-| Portable Low Power Architecture . . . . . . . . . . . . . . . . . . . . . .                                                                                 | . 3   |
-| System Integration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                        | . 3   |
-| Processor Peripherals . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                           | . 3   |
-| Blackfin Processor Core . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                               | . 4   |
-| Memory Architecture . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                               | . 4   |
-| DMAControllers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                        | . 8   |
-| Real-Time Clock . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                     | . 8   |
-| Watchdog Timer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                        | . 9   |
-| Timers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                      | . 9   |
-| Serial Ports (SPORTs) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                             | . 9   |
-| Serial Peripheral Interface (SPI) Port . . . . . . . . . . . . . . . . . .                                                                                  | 10    |
-| UART Port . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                             | 10    |
-| General-Purpose I/O Port F . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                      | 10    |
-| Parallel Peripheral Interface . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                   | 11    |
-| Dynamic Power Management . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                              | 11    |
-| Voltage Regulation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                        | 13    |
-| Clock Signals . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                               | 13    |
-| Booting Modes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                   | 14    |
-| Instruction Set Description . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                     | 15    |
-| REVISION HISTORY                                                                                                                                            |       |
-| 8/13- Rev. Hto Rev. I                                                                                                                                       |       |
-| Updated Development Tools . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                     | 15    |
-| Corrected Conditions value of theV IL specification in Operating Conditions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 20    |
-| Added notes to Table 30 in Serial Ports-Enable and Three-State . . . . . . . . . . . . . . . . . . . . .                                                    | 36    |
-| Added Timer Clock Timing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                  | 41    |
-| Revised Timer Cycle Timing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                  | 41    |
-| Updated Ordering Guide . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                              | 63    |
+| Features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 1 |
+| - | - |
+| Memory . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 1 |
+| Peripherals . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 1 |
+| General Description . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 3 |
+| Portable Low Power Architecture . . . . . . . . . . . . . . . . . . . . . . | . 3 |
+| System Integration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 3 |
+| Processor Peripherals . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 3 |
+| Blackfin Processor Core . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 4 |
+| Memory Architecture . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 4 |
+| DMAControllers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 8 |
+| Real-Time Clock . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 8 |
+| Watchdog Timer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 9 |
+| Timers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 9 |
+| Serial Ports (SPORTs) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 9 |
+| Serial Peripheral Interface (SPI) Port . . . . . . . . . . . . . . . . . . | 10 |
+| UART Port . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 10 |
+| General-Purpose I/O Port F . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 10 |
+| Parallel Peripheral Interface . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 11 |
+| Dynamic Power Management . . . . . . . . . . . . . . . . . . . . . . . . . . . | 11 |
+| Voltage Regulation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 13 |
+| Clock Signals . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 13 |
+| Booting Modes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 14 |
+| Instruction Set Description . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 15 |
+| REVISION HISTORY |  |
+| 8/13- Rev. Hto Rev. I |  |
+| Updated Development Tools . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 15 |
+| Corrected Conditions value of theV IL specification in Operating Conditions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 20 |
+| Added notes to Table 30 in Serial Ports-Enable and Three-State . . . . . . . . . . . . . . . . . . . . . | 36 |
+| Added Timer Clock Timing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 41 |
+| Revised Timer Cycle Timing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 41 |
+| Updated Ordering Guide . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 63 |
 
-| Development Tools . . . . . . . . . . . . . . . . . . .                  |   15 |
-|--------------------------------------------------------------------------|------|
-| Additional Information . . . . . . . . . . . . .                         |   16 |
-| Related Signal Chains . . . . . . . . . . . . . . . .                    |   16 |
-| Pin Descriptions . . . . . . . . . . . . . . . . . . . . . . . . .       |   17 |
-| Specifications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |   20 |
-| Operating Conditions . . . . . . . . . . . . . . . .                     |   20 |
-| Electrical Characteristics . . . . . . . . . . . .                       |   22 |
-| Absolute Maximum Ratings . . . . . . . .                                 |   25 |
-| ESD Sensitivity . . . . . . . . . . . . . . . . . . . . . . . .          |   25 |
-| Package Information . . . . . . . . . . . . . . . . .                    |   26 |
-| Timing Specifications . . . . . . . . . . . . . . . .                    |   27 |
-| Output Drive Currents . . . . . . . . . . . . . .                        |   43 |
-| Test Conditions . . . . . . . . . . . . . . . . . . . . . . .            |   45 |
-| Thermal Characteristics . . . . . . . . . . . . .                        |   49 |
-| 160-Ball CSP_BGA Ball Assignment                                         |   50 |
-| 169-Ball PBGA Ball Assignment . . . . . .                                |   53 |
-| 176-Lead LQFP Pinout . . . . . . . . . . . . . . . . .                   |   56 |
-| Outline Dimensions . . . . . . . . . . . . . . . . . . . . .             |   58 |
-| Surface-Mount Design . . . . . . . . . . . . . . .                       |   61 |
-| Automotive Products . . . . . . . . . . . . . . . . . . .                |   62 |
-| Ordering Guide . . . . . . . . . . . . . . . . . . . . . . . . . .       |   63 |
+| Development Tools . . . . . . . . . . . . . . . . . . . | 15 |
+| - | - |
+| Additional Information . . . . . . . . . . . . . | 16 |
+| Related Signal Chains . . . . . . . . . . . . . . . . | 16 |
+| Pin Descriptions . . . . . . . . . . . . . . . . . . . . . . . . . | 17 |
+| Specifications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 20 |
+| Operating Conditions . . . . . . . . . . . . . . . . | 20 |
+| Electrical Characteristics . . . . . . . . . . . . | 22 |
+| Absolute Maximum Ratings . . . . . . . . | 25 |
+| ESD Sensitivity . . . . . . . . . . . . . . . . . . . . . . . . | 25 |
+| Package Information . . . . . . . . . . . . . . . . . | 26 |
+| Timing Specifications . . . . . . . . . . . . . . . . | 27 |
+| Output Drive Currents . . . . . . . . . . . . . . | 43 |
+| Test Conditions . . . . . . . . . . . . . . . . . . . . . . . | 45 |
+| Thermal Characteristics . . . . . . . . . . . . . | 49 |
+| 160-Ball CSP_BGA Ball Assignment | 50 |
+| 169-Ball PBGA Ball Assignment . . . . . . | 53 |
+| 176-Lead LQFP Pinout . . . . . . . . . . . . . . . . . | 56 |
+| Outline Dimensions . . . . . . . . . . . . . . . . . . . . . | 58 |
+| Surface-Mount Design . . . . . . . . . . . . . . . | 61 |
+| Automotive Products . . . . . . . . . . . . . . . . . . . | 62 |
+| Ordering Guide . . . . . . . . . . . . . . . . . . . . . . . . . . | 63 |
 
 ## GENERAL DESCRIPTION
 
@@ -143,23 +143,23 @@ The ADSP-BF531/ADSP-BF532/ADSP-BF533 processors are completely code and pin-comp
 
 ## Table 1. Processor Comparison
 
-|                                           | Features                                  | ADSP-BF531                 | ADSP-BF532                 | ADSP-BF533                 |
-|-------------------------------------------|-------------------------------------------|----------------------------|----------------------------|----------------------------|
-| SPORTs                                    | SPORTs                                    | 2                          | 2                          | 2                          |
-| UART                                      | UART                                      | 1                          | 1                          | 1                          |
-| SPI                                       | SPI                                       | 1                          | 1                          | 1                          |
-| GP Timers                                 | GP Timers                                 | 3                          | 3                          | 3                          |
-| Watchdog Timers                           | Watchdog Timers                           | 1                          | 1                          | 1                          |
-| RTC                                       | RTC                                       | 1                          | 1                          | 1                          |
-| Parallel Peripheral Interface             | Parallel Peripheral Interface             | 1                          | 1                          | 1                          |
-| GPIOs Configuration                       | GPIOs Configuration                       | 16                         | 16                         | 16                         |
-|                                           | L1 Instruction SRAM/Cache                 | 16K bytes                  | 16K bytes                  | 16K bytes                  |
-|                                           | L1 Instruction SRAM                       | 16K bytes                  | 32K bytes                  | 64K bytes                  |
-|                                           | L1 Data SRAM/Cache                        | 16K bytes                  | 32K bytes                  | 32K bytes                  |
-|                                           | L1 Data SRAM                              |                            |                            | 32K bytes                  |
-|                                           | L1 Scratchpad                             | 4K bytes                   | 4K bytes                   | 4K bytes                   |
-|                                           | L3 BootROM                                | 1K bytes                   | 1K bytes                   | 1K bytes                   |
-| Maximum Speed Grade                       | Maximum Speed Grade                       | 400 MHz                    | 400MHz                     | 600 MHz                    |
+|  | Features | ADSP-BF531 | ADSP-BF532 | ADSP-BF533 |
+| - | - | - | - | - |
+| SPORTs | SPORTs | 2 | 2 | 2 |
+| UART | UART | 1 | 1 | 1 |
+| SPI | SPI | 1 | 1 | 1 |
+| GP Timers | GP Timers | 3 | 3 | 3 |
+| Watchdog Timers | Watchdog Timers | 1 | 1 | 1 |
+| RTC | RTC | 1 | 1 | 1 |
+| Parallel Peripheral Interface | Parallel Peripheral Interface | 1 | 1 | 1 |
+| GPIOs Configuration | GPIOs Configuration | 16 | 16 | 16 |
+|  | L1 Instruction SRAM/Cache | 16K bytes | 16K bytes | 16K bytes |
+|  | L1 Instruction SRAM | 16K bytes | 32K bytes | 64K bytes |
+|  | L1 Data SRAM/Cache | 16K bytes | 32K bytes | 32K bytes |
+|  | L1 Data SRAM |  |  | 32K bytes |
+|  | L1 Scratchpad | 4K bytes | 4K bytes | 4K bytes |
+|  | L3 BootROM | 1K bytes | 1K bytes | 1K bytes |
+| Maximum Speed Grade | Maximum Speed Grade | 400 MHz | 400MHz | 600 MHz |
 | Package Options: CSP_BGA Plastic BGA LQFP | Package Options: CSP_BGA Plastic BGA LQFP | 160-Ball 169-Ball 176-Lead | 160-Ball 169-Ball 176-Lead | 160-Ball 169-Ball 176-Lead |
 
 By integrating a rich set of industry-leading system peripherals and memory, Blackfin processors are the platform of choice for next generation applications that require RISC-like programmability, multimedia support, and leading-edge signal processing in one integrated package.
@@ -256,29 +256,29 @@ The ADSP-BF531/ADSP-BF532/ADSP-BF533 processors contain a small boot kernel, whi
 
 <!-- image -->
 
-| 0xFFFF FFFF   | CORE MMR REGISTERS (2M BYTE)         |
-|---------------|--------------------------------------|
-| 0xFFE0 0000   | SYSTEM MMR REGISTERS (2M BYTE)       |
-| 0xFFC0 0000   | RESERVED                             |
-| 0xFFB0 1000   | SCRATCHPAD SRAM (4K BYTE)            |
-| 0xFFB0 0000   | RESERVED                             |
-| 0xFFA1 4000   | INSTRUCTION SRAM/CACHE (16K BYTE)    |
-| 0xFFA1 0000   | RESERVED                             |
-| 0xFFA0 C000   | INSTRUCTION SRAM (16K BYTE)          |
-| 0xFFA0 8000   | RESERVED                             |
-| 0xFFA0 0000   | RESERVED                             |
-| 0xFF90 8000   | RESERVED                             |
-| 0xFF90 4000   |                                      |
-| 0xFF80 8000   | RESERVED                             |
-| 0xFF80 4000   | DATA BANK A SRAM/CACHE (16K BYTE)    |
-| 0xEF00 0000   | RESERVED                             |
-| 0x2040 0000   | RESERVED                             |
-| 0x2030 0000   | ASYNC MEMORY BANK 2 (1M BYTE)        |
-| 0x2020 0000   | ASYNC MEMORY BANK 1 (1M BYTE)        |
-| 0x2010 0000   |                                      |
-| 0x2000 0000   | ASYNC MEMORY BANK 0 (1M BYTE)        |
-|               | RESERVED                             |
-| 0x0800 0000   | SDRAM MEMORY (16M BYTE TO 128M BYTE) |
+| 0xFFFF FFFF | CORE MMR REGISTERS (2M BYTE) |
+| - | - |
+| 0xFFE0 0000 | SYSTEM MMR REGISTERS (2M BYTE) |
+| 0xFFC0 0000 | RESERVED |
+| 0xFFB0 1000 | SCRATCHPAD SRAM (4K BYTE) |
+| 0xFFB0 0000 | RESERVED |
+| 0xFFA1 4000 | INSTRUCTION SRAM/CACHE (16K BYTE) |
+| 0xFFA1 0000 | RESERVED |
+| 0xFFA0 C000 | INSTRUCTION SRAM (16K BYTE) |
+| 0xFFA0 8000 | RESERVED |
+| 0xFFA0 0000 | RESERVED |
+| 0xFF90 8000 | RESERVED |
+| 0xFF90 4000 |  |
+| 0xFF80 8000 | RESERVED |
+| 0xFF80 4000 | DATA BANK A SRAM/CACHE (16K BYTE) |
+| 0xEF00 0000 | RESERVED |
+| 0x2040 0000 | RESERVED |
+| 0x2030 0000 | ASYNC MEMORY BANK 2 (1M BYTE) |
+| 0x2020 0000 | ASYNC MEMORY BANK 1 (1M BYTE) |
+| 0x2010 0000 |  |
+| 0x2000 0000 | ASYNC MEMORY BANK 0 (1M BYTE) |
+|  | RESERVED |
+| 0x0800 0000 | SDRAM MEMORY (16M BYTE TO 128M BYTE) |
 
 Figure 3. ADSP-BF531 Internal/External Memory Map
 
@@ -286,27 +286,27 @@ Figure 4. ADSP-BF532 Internal/External Memory Map
 
 <!-- image -->
 
-| 0xFFFF FFFF   | CORE MMR REGISTERS (2M BYTE)         |
-|---------------|--------------------------------------|
-| 0xFFE0 0000   | SYSTEMMMR REGISTERS (2M BYTE)        |
-| 0xFFC0 0000   | RESERVED                             |
-| 0xFFB0 1000   | SCRATCHPAD SRAM (4K BYTE)            |
-| 0xFFB0 0000   | RESERVED                             |
-| 0xFFA1 4000   | INSTRUCTION SRAM/CACHE (16K BYTE)    |
-| 0xFFA1 0000   | INSTRUCTION SRAM (32K BYTE)          |
-| 0xFFA0 8000   | RESERVED                             |
-| 0xFF90 8000   | RESERVED                             |
-|               | DATA BANK B SRAM/CACHE (16K BYTE)    |
-| 0xFF90 4000   | RESERVED                             |
-| 0xFF80 8000   |                                      |
-| 0xFF80 4000   | RESERVED                             |
-| 0xEF00 0000   | RESERVED                             |
-| 0x2040 0000   | ASYNC MEMORY BANK 3 (1M BYTE)        |
-|               | ASYNC MEMORY BANK 2 (1M BYTE)        |
-| 0x2020 0000   | ASYNC MEMORY BANK 1 (1M BYTE)        |
-| 0x2010 0000   | ASYNC MEMORY BANK 0 (1M BYTE)        |
-| 0x2000 0000   | RESERVED                             |
-| 0x0800 0000   | SDRAM MEMORY (16M BYTE TO 128M BYTE) |
+| 0xFFFF FFFF | CORE MMR REGISTERS (2M BYTE) |
+| - | - |
+| 0xFFE0 0000 | SYSTEMMMR REGISTERS (2M BYTE) |
+| 0xFFC0 0000 | RESERVED |
+| 0xFFB0 1000 | SCRATCHPAD SRAM (4K BYTE) |
+| 0xFFB0 0000 | RESERVED |
+| 0xFFA1 4000 | INSTRUCTION SRAM/CACHE (16K BYTE) |
+| 0xFFA1 0000 | INSTRUCTION SRAM (32K BYTE) |
+| 0xFFA0 8000 | RESERVED |
+| 0xFF90 8000 | RESERVED |
+|  | DATA BANK B SRAM/CACHE (16K BYTE) |
+| 0xFF90 4000 | RESERVED |
+| 0xFF80 8000 |  |
+| 0xFF80 4000 | RESERVED |
+| 0xEF00 0000 | RESERVED |
+| 0x2040 0000 | ASYNC MEMORY BANK 3 (1M BYTE) |
+|  | ASYNC MEMORY BANK 2 (1M BYTE) |
+| 0x2020 0000 | ASYNC MEMORY BANK 1 (1M BYTE) |
+| 0x2010 0000 | ASYNC MEMORY BANK 0 (1M BYTE) |
+| 0x2000 0000 | RESERVED |
+| 0x0800 0000 | SDRAM MEMORY (16M BYTE TO 128M BYTE) |
 
 Figure 5. ADSP-BF533 Internal/External Memory Map
 
@@ -336,53 +336,53 @@ The CEC supports nine general-purpose interrupts (IVG15-7), in addition to the d
 
 Table 2. Core Event Controller (CEC)
 
-|   Priority (0 is Highest) | Event Class            | EVT Entry   |
-|---------------------------|------------------------|-------------|
-|                         0 | Emulation/Test Control | EMU         |
-|                         1 | Reset                  | RST         |
-|                         2 | Nonmaskable Interrupt  | NMI         |
-|                         3 | Exception              | EVX         |
-|                         4 | Reserved               |             |
-|                         5 | Hardware Error         | IVHW        |
-|                         6 | Core Timer             | IVTMR       |
-|                         7 | General Interrupt 7    | IVG7        |
-|                         8 | General Interrupt 8    | IVG8        |
-|                         9 | General Interrupt 9    | IVG9        |
-|                        10 | General Interrupt 10   | IVG10       |
-|                        11 | General Interrupt 11   | IVG11       |
-|                        12 | General Interrupt 12   | IVG12       |
-|                        13 | General Interrupt 13   | IVG13       |
-|                        14 | General Interrupt 14   | IVG14       |
-|                        15 | General Interrupt 15   | IVG15       |
+| Priority (0 is Highest) | Event Class | EVT Entry |
+| - | - | - |
+| 0 | Emulation/Test Control | EMU |
+| 1 | Reset | RST |
+| 2 | Nonmaskable Interrupt | NMI |
+| 3 | Exception | EVX |
+| 4 | Reserved |  |
+| 5 | Hardware Error | IVHW |
+| 6 | Core Timer | IVTMR |
+| 7 | General Interrupt 7 | IVG7 |
+| 8 | General Interrupt 8 | IVG8 |
+| 9 | General Interrupt 9 | IVG9 |
+| 10 | General Interrupt 10 | IVG10 |
+| 11 | General Interrupt 11 | IVG11 |
+| 12 | General Interrupt 12 | IVG12 |
+| 13 | General Interrupt 13 | IVG13 |
+| 14 | General Interrupt 14 | IVG14 |
+| 15 | General Interrupt 15 | IVG15 |
 
 ## System Interrupt Controller (SIC)
 
 The system interrupt controller provides the mapping and routing of events from the many peripheral interrupt sources to the prioritized general-purpose interrupt inputs of the CEC. Although the processors provide a default mapping, the user can alter the mappings and priorities of interrupt events by writing the appropriate values into the interrupt assignment registers (SIC\_IARx). Table 3 describes the inputs into the SIC and the default mappings into the CEC.
 
-| Peripheral Interrupt Event                                          | Default Mapping   |
-|---------------------------------------------------------------------|-------------------|
-| PLL Wakeup DMAError PPI Error SPORT 0 Error SPORT 1 Error SPI Error | IVG7 IVG7 IVG7    |
-|                                                                     | IVG7              |
-|                                                                     | IVG7              |
-|                                                                     | IVG7              |
-| UART Error                                                          | IVG7              |
-| Real-Time Clock                                                     | IVG8              |
-| DMAChannel 0 (PPI)                                                  | IVG8              |
-| DMAChannel 1 (SPORT 0 Receive)                                      | IVG9              |
-| DMAChannel 2 (SPORT 0 Transmit)                                     | IVG9              |
-| DMAChannel 3 (SPORT 1 Receive)                                      | IVG9              |
-| DMAChannel 4 (SPORT 1 Transmit)                                     | IVG9              |
-| DMAChannel 5 (SPI)                                                  | IVG10             |
-| DMAChannel 6 (UART Receive)                                         | IVG10             |
-| DMAChannel 7 (UART Transmit)                                        | IVG10             |
-| Timer 0                                                             | IVG11             |
-| Timer 1                                                             | IVG11             |
-| Timer 2                                                             | IVG11             |
-| Port F GPIO Interrupt A                                             | IVG12             |
-| Port F GPIO Interrupt B                                             | IVG12             |
-| Memory DMAStream 0                                                  | IVG13             |
-| Memory DMAStream 1                                                  | IVG13             |
-| Software Watchdog Timer                                             | IVG13             |
+| Peripheral Interrupt Event | Default Mapping |
+| - | - |
+| PLL Wakeup DMAError PPI Error SPORT 0 Error SPORT 1 Error SPI Error | IVG7 IVG7 IVG7 |
+|  | IVG7 |
+|  | IVG7 |
+|  | IVG7 |
+| UART Error | IVG7 |
+| Real-Time Clock | IVG8 |
+| DMAChannel 0 (PPI) | IVG8 |
+| DMAChannel 1 (SPORT 0 Receive) | IVG9 |
+| DMAChannel 2 (SPORT 0 Transmit) | IVG9 |
+| DMAChannel 3 (SPORT 1 Receive) | IVG9 |
+| DMAChannel 4 (SPORT 1 Transmit) | IVG9 |
+| DMAChannel 5 (SPI) | IVG10 |
+| DMAChannel 6 (UART Receive) | IVG10 |
+| DMAChannel 7 (UART Transmit) | IVG10 |
+| Timer 0 | IVG11 |
+| Timer 1 | IVG11 |
+| Timer 2 | IVG11 |
+| Port F GPIO Interrupt A | IVG12 |
+| Port F GPIO Interrupt B | IVG12 |
+| Memory DMAStream 0 | IVG13 |
+| Memory DMAStream 1 | IVG13 |
+| Software Watchdog Timer | IVG13 |
 
 ## Event Control
 
@@ -613,13 +613,13 @@ In the active mode, it is possible to disable the PLL through the PLL control re
 
 Table 4. Power Settings
 
-| Mode      | PLL               | PLL Bypassed   | Core Clock (CCLK)   | System Clock (SCLK)   | Internal Power (V DDINT )   |
-|-----------|-------------------|----------------|---------------------|-----------------------|-----------------------------|
-| Full On   | Enabled           | No             | Enabled             | Enabled               | On                          |
-| Active    | Enabled/ Disabled | Yes            | Enabled             | Enabled               | On                          |
-| Sleep     | Enabled           | -              | Disabled            | Enabled               | On                          |
-| Deep      | Disabled          | -              | Disabled            | Disabled              | On                          |
-| Hibernate | Disabled          | -              | Disabled            | Disabled              | Off                         |
+| Mode | PLL | PLL Bypassed | Core Clock (CCLK) | System Clock (SCLK) | Internal Power (V DDINT ) |
+| - | - | - | - | - | - |
+| Full On | Enabled | No | Enabled | Enabled | On |
+| Active | Enabled/ Disabled | Yes | Enabled | Enabled | On |
+| Sleep | Enabled | - | Disabled | Enabled | On |
+| Deep | Disabled | - | Disabled | Disabled | On |
+| Hibernate | Disabled | - | Disabled | Disabled | Off |
 
 ## Sleep Operating Mode-High Dynamic Power Savings
 
@@ -643,11 +643,11 @@ As shown in Table 5, the processors support three different power domains. The u
 
 ## Table 5. Power Domains
 
-| Power Domain                       | V DD Range   |
-|------------------------------------|--------------|
-| All internal logic, except RTC     | V DDINT      |
-| RTC internal logic and crystal I/O | V DDRTC      |
-| All other I/O                      | V DDEXT      |
+| Power Domain | V DD Range |
+| - | - |
+| All internal logic, except RTC | V DDINT |
+| RTC internal logic and crystal I/O | V DDRTC |
+| All other I/O | V DDEXT |
 
 The power dissipated by a processor is largely a function of the clock frequency of the processor and the square of the operating voltage. For example, reducing the clock frequency by 25% results in a 25% reduction in dynamic power dissipation, while reducing the voltage by 25% reduces dynamic power dissipation by more than 40%. Further, these power savings are additive, in that if the clock frequency and supply voltage are both reduced, the power savings can be dramatic.
 
@@ -719,12 +719,12 @@ All on-chip peripherals are clocked by the system clock (SCLK). The system clock
 
 Table 6. Example System Clock Ratios
 
-| SignalName   | Divider Ratio   | Example Frequency Ratios (MHz)   | Example Frequency Ratios (MHz)   |
-|--------------|-----------------|----------------------------------|----------------------------------|
-| SSEL3-0      | VCO/SCLK        | VCO                              | SCLK                             |
-| 0001         | 1:1             | 100                              | 100                              |
-| 0101         | 5:1             | 400                              | 80                               |
-| 1010         | 10:1            | 500                              | 50                               |
+| SignalName | Divider Ratio | Example Frequency Ratios (MHz) | Example Frequency Ratios (MHz) |
+| - | - | - | - |
+| SSEL3-0 | VCO/SCLK | VCO | SCLK |
+| 0001 | 1:1 | 100 | 100 |
+| 0101 | 5:1 | 400 | 80 |
+| 1010 | 10:1 | 500 | 50 |
 
 The maximum frequency of the system clock is fSCLK. The divisor ratio must be chosen to limit the system clock frequency to its maximum of fSCLK. The SSEL value can be changed dynamically without any PLL lock latencies by writing the appropriate values to the PLL divisor register (PLL\_DIV). When the SSEL value is changed, it affects all of the peripherals that derive their clock signals from the SCLK signal.
 
@@ -732,13 +732,13 @@ The core clock (CCLK) frequency can also be dynamically changed by means of the 
 
 ## Table 7. Core Clock Ratios
 
-| SignalName   | Divider Ratio   | Example Frequency Ratios (MHz)   | Example Frequency Ratios (MHz)   |
-|--------------|-----------------|----------------------------------|----------------------------------|
-| CSEL1-0      | VCO/CCLK        | VCO                              | CCLK                             |
-| 00           | 1:1             | 300                              | 300                              |
-| 01           | 2:1             | 300                              | 150                              |
-| 10           | 4:1             | 400                              | 100                              |
-| 11           | 8:1             | 200                              | 25                               |
+| SignalName | Divider Ratio | Example Frequency Ratios (MHz) | Example Frequency Ratios (MHz) |
+| - | - | - | - |
+| CSEL1-0 | VCO/CCLK | VCO | CCLK |
+| 00 | 1:1 | 300 | 300 |
+| 01 | 2:1 | 300 | 150 |
+| 10 | 4:1 | 400 | 100 |
+| 11 | 8:1 | 200 | 25 |
 
 ## BOOTING MODES
 
@@ -746,12 +746,12 @@ The ADSP-BF531/ADSP-BF532/ADSP-BF533 processors have two mechanisms (listed in T
 
 Table 8. Booting Modes
 
-|   BMODE1-0 | Description                                                                                                                     |
-|------------|---------------------------------------------------------------------------------------------------------------------------------|
-|         00 | Execute from 16-bit external memory (bypass boot ROM)                                                                           |
-|         01 | Boot from 8-bit or 16-bit FLASH                                                                                                 |
-|         10 | Boot from serial master connected to SPI                                                                                        |
-|         11 | Boot from serial slave EEPROM/flash (8-,16-, or 24- bit address range, or Atmel AT45DB041, AT45DB081, or AT45DB161serial flash) |
+| BMODE1-0 | Description |
+| - | - |
+| 00 | Execute from 16-bit external memory (bypass boot ROM) |
+| 01 | Boot from 8-bit or 16-bit FLASH |
+| 10 | Boot from serial master connected to SPI |
+| 11 | Boot from serial slave EEPROM/flash (8-,16-, or 24- bit address range, or Atmel AT45DB041, AT45DB081, or AT45DB161serial flash) |
 
 The BMODE pins of the reset configuration register, sampled during power-on resets and software-initiated resets, implement the following modes:
 
@@ -858,36 +858,36 @@ All pins are three-stated during and immediately after reset, except the memory 
 
 Table 9. Pin Descriptions
 
-| PinName                    | Type   | Function                                                             | Driver Type 1   |
-|----------------------------|--------|----------------------------------------------------------------------|-----------------|
-| Memory Interface           |        |                                                                      |                 |
-| ADDR19-1                   | O      | Address Bus for Async/Sync Access                                    | A               |
-| DATA15-0                   | I/O    | Data Bus for Async/Sync Access                                       | A               |
-| ABE1-0/SDQM1-0             | O      | Byte Enables/Data Masks for Async/Sync Access                        | A               |
-| BR                         | I      | Bus Request (This pin should be pulled high if not used.)            |                 |
-| BG                         | O      | Bus Grant                                                            | A               |
-| BGH                        | O      | Bus Grant Hang                                                       | A               |
-| Asynchronous MemoryControl |        |                                                                      |                 |
-| AMS3-0                     | O      | Bank Select (Require pull-ups if hibernate is used.)                 | A               |
-| ARDY                       | I      | Hardware Ready Control (This pin should be pulled high if not used.) |                 |
-| AOE                        | O      | Output Enable                                                        | A               |
-| ARE                        | O      | Read Enable                                                          | A               |
-| AWE                        | O      | Write Enable                                                         | A               |
-| Synchronous MemoryControl  |        |                                                                      |                 |
-| SRAS                       | O      | Row Address Strobe                                                   | A               |
-| SCAS                       | O      | Column Address Strobe                                                | A               |
-| SWE                        | O      | Write Enable                                                         | A               |
-| SCKE                       | O      | Clock Enable (Requires pull-down if hibernate is used.)              | A               |
-| CLKOUT                     | O      | Clock Output                                                         | B               |
-| SA10                       | O      | A10 Pin                                                              | A               |
-| SMS                        | O      | Bank Select                                                          | A               |
-| Timers                     |        |                                                                      |                 |
-| TMR0                       | I/O    | Timer 0                                                              | C               |
-| TMR1/ PPI_FS1              | I/O    | Timer 1/ PPI Frame Sync1                                             | C               |
-| TMR2/ PPI_FS2              | I/O    | Timer 2/ PPI Frame Sync2                                             | C               |
-| PPI Port                   |        |                                                                      |                 |
-| PPI3-0                     | I/O    | PPI3-0                                                               | C               |
-| PPI_CLK/ TMRCLK            | I      | PPI Clock/ External Timer Reference                                  |                 |
+| PinName | Type | Function | Driver Type 1 |
+| - | - | - | - |
+| Memory Interface |  |  |  |
+| ADDR19-1 | O | Address Bus for Async/Sync Access | A |
+| DATA15-0 | I/O | Data Bus for Async/Sync Access | A |
+| ABE1-0/SDQM1-0 | O | Byte Enables/Data Masks for Async/Sync Access | A |
+| BR | I | Bus Request (This pin should be pulled high if not used.) |  |
+| BG | O | Bus Grant | A |
+| BGH | O | Bus Grant Hang | A |
+| Asynchronous MemoryControl |  |  |  |
+| AMS3-0 | O | Bank Select (Require pull-ups if hibernate is used.) | A |
+| ARDY | I | Hardware Ready Control (This pin should be pulled high if not used.) |  |
+| AOE | O | Output Enable | A |
+| ARE | O | Read Enable | A |
+| AWE | O | Write Enable | A |
+| Synchronous MemoryControl |  |  |  |
+| SRAS | O | Row Address Strobe | A |
+| SCAS | O | Column Address Strobe | A |
+| SWE | O | Write Enable | A |
+| SCKE | O | Clock Enable (Requires pull-down if hibernate is used.) | A |
+| CLKOUT | O | Clock Output | B |
+| SA10 | O | A10 Pin | A |
+| SMS | O | Bank Select | A |
+| Timers |  |  |  |
+| TMR0 | I/O | Timer 0 | C |
+| TMR1/ PPI_FS1 | I/O | Timer 1/ PPI Frame Sync1 | C |
+| TMR2/ PPI_FS2 | I/O | Timer 2/ PPI Frame Sync2 | C |
+| PPI Port |  |  |  |
+| PPI3-0 | I/O | PPI3-0 | C |
+| PPI_CLK/ TMRCLK | I | PPI Clock/ External Timer Reference |  |
 
 ## ADSP-BF531/ADSP-BF532/ADSP-BF533
 
@@ -899,78 +899,78 @@ In order to maintain maximum functionality and reduce package size and pin count
 
 Table 9. Pin Descriptions (Continued)
 
-| PinName                                                    | Type   | Function                                                                                                     | Driver Type 1   |
-|------------------------------------------------------------|--------|--------------------------------------------------------------------------------------------------------------|-----------------|
-| Port F: GPIO/Parallel Peripheral Interface Port/SPI/Timers |        |                                                                                                              |                 |
-| PF0/ SPISS                                                 | I/O    | GPIO/ SPI Slave Select Input                                                                                 | C               |
-| PF1 /SPISEL1/TACLK                                         | I/O    | GPIO/ SPI Slave Select Enable 1/Timer Alternate Clock Input                                                  | C               |
-| PF2/ SPISEL2                                               | I/O    | GPIO/ SPI Slave Select Enable 2                                                                              | C               |
-| PF3/ SPISEL3/PPI_FS3                                       | I/O    | GPIO/ SPI Slave Select Enable 3/PPI Frame Sync 3                                                             | C               |
-| PF4/ SPISEL4/PPI15                                         | I/O    | GPIO/ SPI Slave Select Enable 4/PPI 15                                                                       | C               |
-| PF5/ SPISEL5/PPI14                                         | I/O    | GPIO/ SPI Slave Select Enable 5/PPI 14                                                                       | C               |
-| PF6/ SPISEL6/PPI13                                         | I/O    | GPIO/ SPI Slave Select Enable 6/PPI 13                                                                       | C               |
-| PF7/ SPISEL7/PPI12                                         | I/O    | GPIO/ SPI Slave Select Enable 7/PPI 12                                                                       | C               |
-| PF8/ PPI11                                                 | I/O    | GPIO/ PPI 11                                                                                                 | C               |
-| PF9/ PPI10                                                 | I/O    | GPIO/ PPI 10                                                                                                 | C               |
-| PF10/ PPI9                                                 | I/O    | GPIO/ PPI 9                                                                                                  | C               |
-| PF11/ PPI8                                                 | I/O    | GPIO/ PPI 8                                                                                                  | C               |
-| PF12/ PPI7                                                 | I/O    | GPIO/ PPI 7                                                                                                  | C               |
-| PF13/ PPI6                                                 | I/O    | GPIO/ PPI 6                                                                                                  | C               |
-| PF14/ PPI5                                                 | I/O    | GPIO/ PPI 5                                                                                                  | C               |
-| PF15/ PPI4                                                 | I/O    | GPIO/ PPI 4                                                                                                  | C               |
-| JTAG Port                                                  |        |                                                                                                              |                 |
-| TCK                                                        | I      | JTAG Clock                                                                                                   |                 |
-| TDO                                                        | O      | JTAG Serial Data Out                                                                                         | C               |
-| TDI                                                        | I      | JTAG Serial Data In                                                                                          |                 |
-| TMS                                                        | I      | JTAG Mode Select                                                                                             |                 |
-| TRST                                                       | I      | JTAG Reset (This pin should be pulled low if JTAG is not used.)                                              |                 |
-| EMU                                                        | O      | Emulation Output                                                                                             | C               |
-| SPI Port                                                   |        |                                                                                                              |                 |
-| MOSI                                                       | I/O    | Master Out Slave In                                                                                          | C               |
-| MISO                                                       | I/O    | Master In Slave Out (This pin should be pulled high through a 4.7 k  resistor if booting via the SPI port.) | C               |
-| SCK                                                        | I/O    | SPI Clock                                                                                                    | D               |
-| Serial Ports                                               |        |                                                                                                              |                 |
-| RSCLK0                                                     | I/O    | SPORT0 Receive Serial Clock                                                                                  | D               |
-| RFS0                                                       | I/O    | SPORT0 Receive Frame Sync                                                                                    | C               |
-| DR0PRI                                                     | I      | SPORT0 Receive Data Primary                                                                                  |                 |
-| DR0SEC                                                     | I      | SPORT0 Receive Data Secondary                                                                                |                 |
-| TSCLK0                                                     | I/O    | SPORT0 Transmit Serial Clock                                                                                 | D               |
-| TFS0                                                       | I/O    | SPORT0 Transmit Frame Sync                                                                                   | C               |
-| DT0PRI                                                     | O      | SPORT0 Transmit Data Primary                                                                                 | C               |
-| DT0SEC                                                     | O      | SPORT0 Transmit Data Secondary                                                                               | C               |
-| RSCLK1                                                     | I/O    | SPORT1 Receive Serial Clock                                                                                  | D               |
+| PinName | Type | Function | Driver Type 1 |
+| - | - | - | - |
+| Port F: GPIO/Parallel Peripheral Interface Port/SPI/Timers |  |  |  |
+| PF0/ SPISS | I/O | GPIO/ SPI Slave Select Input | C |
+| PF1 /SPISEL1/TACLK | I/O | GPIO/ SPI Slave Select Enable 1/Timer Alternate Clock Input | C |
+| PF2/ SPISEL2 | I/O | GPIO/ SPI Slave Select Enable 2 | C |
+| PF3/ SPISEL3/PPI_FS3 | I/O | GPIO/ SPI Slave Select Enable 3/PPI Frame Sync 3 | C |
+| PF4/ SPISEL4/PPI15 | I/O | GPIO/ SPI Slave Select Enable 4/PPI 15 | C |
+| PF5/ SPISEL5/PPI14 | I/O | GPIO/ SPI Slave Select Enable 5/PPI 14 | C |
+| PF6/ SPISEL6/PPI13 | I/O | GPIO/ SPI Slave Select Enable 6/PPI 13 | C |
+| PF7/ SPISEL7/PPI12 | I/O | GPIO/ SPI Slave Select Enable 7/PPI 12 | C |
+| PF8/ PPI11 | I/O | GPIO/ PPI 11 | C |
+| PF9/ PPI10 | I/O | GPIO/ PPI 10 | C |
+| PF10/ PPI9 | I/O | GPIO/ PPI 9 | C |
+| PF11/ PPI8 | I/O | GPIO/ PPI 8 | C |
+| PF12/ PPI7 | I/O | GPIO/ PPI 7 | C |
+| PF13/ PPI6 | I/O | GPIO/ PPI 6 | C |
+| PF14/ PPI5 | I/O | GPIO/ PPI 5 | C |
+| PF15/ PPI4 | I/O | GPIO/ PPI 4 | C |
+| JTAG Port |  |  |  |
+| TCK | I | JTAG Clock |  |
+| TDO | O | JTAG Serial Data Out | C |
+| TDI | I | JTAG Serial Data In |  |
+| TMS | I | JTAG Mode Select |  |
+| TRST | I | JTAG Reset (This pin should be pulled low if JTAG is not used.) |  |
+| EMU | O | Emulation Output | C |
+| SPI Port |  |  |  |
+| MOSI | I/O | Master Out Slave In | C |
+| MISO | I/O | Master In Slave Out (This pin should be pulled high through a 4.7 k  resistor if booting via the SPI port.) | C |
+| SCK | I/O | SPI Clock | D |
+| Serial Ports |  |  |  |
+| RSCLK0 | I/O | SPORT0 Receive Serial Clock | D |
+| RFS0 | I/O | SPORT0 Receive Frame Sync | C |
+| DR0PRI | I | SPORT0 Receive Data Primary |  |
+| DR0SEC | I | SPORT0 Receive Data Secondary |  |
+| TSCLK0 | I/O | SPORT0 Transmit Serial Clock | D |
+| TFS0 | I/O | SPORT0 Transmit Frame Sync | C |
+| DT0PRI | O | SPORT0 Transmit Data Primary | C |
+| DT0SEC | O | SPORT0 Transmit Data Secondary | C |
+| RSCLK1 | I/O | SPORT1 Receive Serial Clock | D |
 
 Table 9. Pin Descriptions (Continued)
 
-| PinName           | Type   | Function                                                                                                       | Driver Type 1   |
-|-------------------|--------|----------------------------------------------------------------------------------------------------------------|-----------------|
-| RFS1              | I/O    | SPORT1 Receive Frame Sync                                                                                      | C               |
-| DR1PRI            | I      | SPORT1 Receive Data Primary                                                                                    |                 |
-| DR1SEC            | I      | SPORT1 Receive Data Secondary                                                                                  |                 |
-| TSCLK1            | I/O    | SPORT1 Transmit Serial Clock                                                                                   | D               |
-| TFS1              | I/O    | SPORT1 Transmit Frame Sync                                                                                     | C               |
-| DT1PRI            | O      | SPORT1 Transmit Data Primary                                                                                   | C               |
-| DT1SEC            | O      | SPORT1 Transmit Data Secondary                                                                                 | C               |
-| UART Port         |        |                                                                                                                |                 |
-| RX                | I      | UART Receive                                                                                                   |                 |
-| TX                | O      | UART Transmit                                                                                                  | C               |
-| Real-Time Clock   |        |                                                                                                                |                 |
-| RTXI              | I      | RTC Crystal Input (This pin should be pulled low when not used.)                                               |                 |
-| RTXO              | O      | RTC Crystal Output (Does not three-state in hibernate.)                                                        |                 |
-| Clock             |        |                                                                                                                |                 |
-| CLKIN             | I      | Clock/Crystal Input (This pin needs to be at a level or clocking.)                                             |                 |
-| XTAL              | O      | Crystal Output                                                                                                 |                 |
-| ModeControls      |        |                                                                                                                |                 |
-| RESET             | I      | Reset (This pin is always active during core power-on.)                                                        |                 |
-| NMI               | I      | Nonmaskable Interrupt (This pin should be pulled low when not used.)                                           |                 |
-| BMODE1-0          | I      | Boot Mode Strap (These pins must be pulled to the state required for the desired boot mode.)                   |                 |
-| Voltage Regulator |        |                                                                                                                |                 |
-| VROUT1-0          | O      | External FET Drive (These pins should be left unconnected when unused and are driven high during hibernate.)   |                 |
-| Supplies          |        |                                                                                                                |                 |
-| V DDEXT           | P      | I/O Power Supply                                                                                               |                 |
-| V DDINT           | P      | Core Power Supply                                                                                              |                 |
-| V DDRTC           | P      | Real-TimeClockPowerSupply(ThispinshouldbeconnectedtoV DDEXT whennotusedandshould remain powered at all times.) |                 |
-| GND               | G      | External Ground                                                                                                |                 |
+| PinName | Type | Function | Driver Type 1 |
+| - | - | - | - |
+| RFS1 | I/O | SPORT1 Receive Frame Sync | C |
+| DR1PRI | I | SPORT1 Receive Data Primary |  |
+| DR1SEC | I | SPORT1 Receive Data Secondary |  |
+| TSCLK1 | I/O | SPORT1 Transmit Serial Clock | D |
+| TFS1 | I/O | SPORT1 Transmit Frame Sync | C |
+| DT1PRI | O | SPORT1 Transmit Data Primary | C |
+| DT1SEC | O | SPORT1 Transmit Data Secondary | C |
+| UART Port |  |  |  |
+| RX | I | UART Receive |  |
+| TX | O | UART Transmit | C |
+| Real-Time Clock |  |  |  |
+| RTXI | I | RTC Crystal Input (This pin should be pulled low when not used.) |  |
+| RTXO | O | RTC Crystal Output (Does not three-state in hibernate.) |  |
+| Clock |  |  |  |
+| CLKIN | I | Clock/Crystal Input (This pin needs to be at a level or clocking.) |  |
+| XTAL | O | Crystal Output |  |
+| ModeControls |  |  |  |
+| RESET | I | Reset (This pin is always active during core power-on.) |  |
+| NMI | I | Nonmaskable Interrupt (This pin should be pulled low when not used.) |  |
+| BMODE1-0 | I | Boot Mode Strap (These pins must be pulled to the state required for the desired boot mode.) |  |
+| Voltage Regulator |  |  |  |
+| VROUT1-0 | O | External FET Drive (These pins should be left unconnected when unused and are driven high during hibernate.) |  |
+| Supplies |  |  |  |
+| V DDEXT | P | I/O Power Supply |  |
+| V DDINT | P | Core Power Supply |  |
+| V DDRTC | P | Real-TimeClockPowerSupply(ThispinshouldbeconnectedtoV DDEXT whennotusedandshould remain powered at all times.) |  |
+| GND | G | External Ground |  |
 
 ## ADSP-BF531/ADSP-BF532/ADSP-BF533
 
@@ -982,28 +982,28 @@ Component specifications are subject to change without notice.
 
 ## OPERATING CONDITIONS
 
-| Parameter   | Parameter                            | Conditions                                                               | Min   | Nominal   | Max   | Unit   |
-|-------------|--------------------------------------|--------------------------------------------------------------------------|-------|-----------|-------|--------|
-| V DDINT     | Internal Supply Voltage 1            | Nonautomotive 400 MHz and 500 MHz speed grade models 2                   | 0.8   | 1.2       | 1.45  | V      |
-| V DDINT     | Internal Supply Voltage 1            | Nonautomotive 533MHz speed grade models 2                                | 0.8   | 1.25      | 1.45  | V      |
-| V DDINT     | Internal Supply Voltage 1            | 600 MHz speed grade models 2                                             | 0.8   | 1.30      | 1.45  | V      |
-| V DDINT     | Internal Supply Voltage 1            | Automotive 400 MHz speed grade models 2                                  | 0.95  | 1.2       | 1.45  | V      |
-| V DDINT     | Internal Supply Voltage 1            | Automotive 533 MHz speed grade models 2                                  | 0.95  | 1.25      | 1.45  | V      |
-| V DDEXT     | External Supply Voltage 3            | Nonautomotive grade models 2                                             | 1.75  | 1.8/3.3   | 3.6   | V      |
-| V DDEXT     | External Supply Voltage              | Automotive grade models 2                                                | 2.7   | 3.3       | 3.6   | V      |
-| V DDRTC     | Real-Time Clock Power Supply Voltage | Nonautomotive grade models 2                                             | 1.75  | 1.8/3.3   | 3.6   | V      |
-| V DDRTC     | Real-Time Clock Power Supply Voltage | Automotive grade models 2                                                | 2.7   | 3.3       | 3.6   | V      |
-| V IH        | High Level Input Voltage 4, 5        | V DDEXT =1.85 V                                                          | 1.3   |           |       | V      |
-| V IH        | High Level Input Voltage 4, 5        | V DDEXT =Maximum                                                         | 2.0   |           |       | V      |
-| V IHCLKIN   | High Level Input Voltage 6           | V DDEXT =Maximum                                                         | 2.2   |           |       | V      |
-| V IL        | Low Level Input Voltage 7            | V DDEXT =1.75 V                                                          |       |           | +0.3  | V      |
-| V IL        | Low Level Input Voltage 7            | V DDEXT =2.7 V                                                           |       |           | +0.6  | V      |
-| T J         | Junction Temperature                 | 160-Ball Chip Scale Ball Grid Array (CSP_BGA)@T AMBIENT = 0°C to +70°C   | 0     |           | +95   | °C     |
-| T J         | Junction Temperature                 | 160-Ball Chip Scale Ball Grid Array (CSP_BGA)@T AMBIENT = -40°C to +85°C | -40   |           | +105  | °C     |
-| T J         | Junction Temperature                 | 160-Ball Chip ScaleBallGridArray(CSP_BGA)@T AMBIENT =-40°Cto+105°C       | -40   |           | +125  | °C     |
-| T J         | Junction Temperature                 | 169-Ball Plastic Ball Grid Array (PBGA)@T AMBIENT = -40°C to +105°C      | -40   |           | +125  | °C     |
-| T J         | Junction Temperature                 | 169-Ball Plastic Ball Grid Array (PBGA)@T AMBIENT = -40°C to +85°C       | -40   |           | +105  | °C     |
-| T J         | Junction Temperature                 | 176-Lead Quad Flatpack (LQFP)@T AMBIENT = -40°C to +85°C                 | -40   |           | +100  | °C     |
+| Parameter | Parameter | Conditions | Min | Nominal | Max | Unit |
+| - | - | - | - | - | - | - |
+| V DDINT | Internal Supply Voltage 1 | Nonautomotive 400 MHz and 500 MHz speed grade models 2 | 0.8 | 1.2 | 1.45 | V |
+| V DDINT | Internal Supply Voltage 1 | Nonautomotive 533MHz speed grade models 2 | 0.8 | 1.25 | 1.45 | V |
+| V DDINT | Internal Supply Voltage 1 | 600 MHz speed grade models 2 | 0.8 | 1.30 | 1.45 | V |
+| V DDINT | Internal Supply Voltage 1 | Automotive 400 MHz speed grade models 2 | 0.95 | 1.2 | 1.45 | V |
+| V DDINT | Internal Supply Voltage 1 | Automotive 533 MHz speed grade models 2 | 0.95 | 1.25 | 1.45 | V |
+| V DDEXT | External Supply Voltage 3 | Nonautomotive grade models 2 | 1.75 | 1.8/3.3 | 3.6 | V |
+| V DDEXT | External Supply Voltage | Automotive grade models 2 | 2.7 | 3.3 | 3.6 | V |
+| V DDRTC | Real-Time Clock Power Supply Voltage | Nonautomotive grade models 2 | 1.75 | 1.8/3.3 | 3.6 | V |
+| V DDRTC | Real-Time Clock Power Supply Voltage | Automotive grade models 2 | 2.7 | 3.3 | 3.6 | V |
+| V IH | High Level Input Voltage 4, 5 | V DDEXT =1.85 V | 1.3 |  |  | V |
+| V IH | High Level Input Voltage 4, 5 | V DDEXT =Maximum | 2.0 |  |  | V |
+| V IHCLKIN | High Level Input Voltage 6 | V DDEXT =Maximum | 2.2 |  |  | V |
+| V IL | Low Level Input Voltage 7 | V DDEXT =1.75 V |  |  | +0.3 | V |
+| V IL | Low Level Input Voltage 7 | V DDEXT =2.7 V |  |  | +0.6 | V |
+| T J | Junction Temperature | 160-Ball Chip Scale Ball Grid Array (CSP_BGA)@T AMBIENT = 0°C to +70°C | 0 |  | +95 | °C |
+| T J | Junction Temperature | 160-Ball Chip Scale Ball Grid Array (CSP_BGA)@T AMBIENT = -40°C to +85°C | -40 |  | +105 | °C |
+| T J | Junction Temperature | 160-Ball Chip ScaleBallGridArray(CSP_BGA)@T AMBIENT =-40°Cto+105°C | -40 |  | +125 | °C |
+| T J | Junction Temperature | 169-Ball Plastic Ball Grid Array (PBGA)@T AMBIENT = -40°C to +105°C | -40 |  | +125 | °C |
+| T J | Junction Temperature | 169-Ball Plastic Ball Grid Array (PBGA)@T AMBIENT = -40°C to +85°C | -40 |  | +105 | °C |
+| T J | Junction Temperature | 176-Lead Quad Flatpack (LQFP)@T AMBIENT = -40°C to +85°C | -40 |  | +100 | °C |
 
 ## ADSP-BF531/ADSP-BF532/ADSP-BF533
 
@@ -1011,68 +1011,68 @@ The following three tables describe the voltage/frequency requirements for the p
 
 Table 10. Core Clock (CCLK) Requirements-500 MHz, 533 MHz, and 600 MHz Models
 
-| Parameter   | Parameter                                   | Internal Regulator Setting   |   Max | Unit   |
-|-------------|---------------------------------------------|------------------------------|-------|--------|
-| f CCLK      | CCLK Frequency (V DDINT = 1.3 V Minimum) 1  | 1.30 V                       |   600 | MHz    |
-| f CCLK      | CCLK Frequency (V DDINT = 1.2 V Minimum) 2  | 1.25 V                       |   533 | MHz    |
-| f CCLK      | CCLK Frequency (V DDINT = 1.14 V Minimum) 3 | 1.20 V                       |   500 | MHz    |
-| f CCLK      | CCLK Frequency (V DDINT = 1.045 V Minimum)  | 1.10 V                       |   444 | MHz    |
-| f CCLK      | CCLK Frequency (V DDINT = 0.95 V Minimum)   | 1.00 V                       |   400 | MHz    |
-| f CCLK      | CCLK Frequency (V DDINT = 0.85 V Minimum)   | 0.90 V                       |   333 | MHz    |
-| f CCLK      | CCLK Frequency (V DDINT = 0.8 V Minimum)    | 0.85 V                       |   250 | MHz    |
+| Parameter | Parameter | Internal Regulator Setting | Max | Unit |
+| - | - | - | - | - |
+| f CCLK | CCLK Frequency (V DDINT = 1.3 V Minimum) 1 | 1.30 V | 600 | MHz |
+| f CCLK | CCLK Frequency (V DDINT = 1.2 V Minimum) 2 | 1.25 V | 533 | MHz |
+| f CCLK | CCLK Frequency (V DDINT = 1.14 V Minimum) 3 | 1.20 V | 500 | MHz |
+| f CCLK | CCLK Frequency (V DDINT = 1.045 V Minimum) | 1.10 V | 444 | MHz |
+| f CCLK | CCLK Frequency (V DDINT = 0.95 V Minimum) | 1.00 V | 400 | MHz |
+| f CCLK | CCLK Frequency (V DDINT = 0.85 V Minimum) | 0.90 V | 333 | MHz |
+| f CCLK | CCLK Frequency (V DDINT = 0.8 V Minimum) | 0.85 V | 250 | MHz |
 
 Table 11. Core Clock (CCLK) Requirements-400 MHz Models 1
 
-| Parameter   | Parameter                                  | Internal Regulator Setting   | T J = 125°C Max   |   All 2 Other T J Max | Unit   |
-|-------------|--------------------------------------------|------------------------------|-------------------|-----------------------|--------|
-| f CCLK      | CCLK Frequency (V DDINT = 1.14 V Minimum)  | 1.20 V                       | 400               |                   400 | MHz    |
-| f CCLK      | CCLK Frequency (V DDINT = 1.045 V Minimum) | 1.10 V                       | 333               |                   364 | MHz    |
-| f CCLK      | CCLK Frequency (V DDINT = 0.95 V Minimum)  | 1.00 V                       | 295               |                   333 | MHz    |
-| f CCLK      | CCLK Frequency (V DDINT = 0.85 V Minimum)  | 0.90 V                       |                   |                   280 | MHz    |
-| f CCLK      | CCLK Frequency (V DDINT = 0.8 V Minimum)   | 0.85 V                       |                   |                   250 | MHz    |
+| Parameter | Parameter | Internal Regulator Setting | T J = 125°C Max | All 2 Other T J Max | Unit |
+| - | - | - | - | - | - |
+| f CCLK | CCLK Frequency (V DDINT = 1.14 V Minimum) | 1.20 V | 400 | 400 | MHz |
+| f CCLK | CCLK Frequency (V DDINT = 1.045 V Minimum) | 1.10 V | 333 | 364 | MHz |
+| f CCLK | CCLK Frequency (V DDINT = 0.95 V Minimum) | 1.00 V | 295 | 333 | MHz |
+| f CCLK | CCLK Frequency (V DDINT = 0.85 V Minimum) | 0.90 V |  | 280 | MHz |
+| f CCLK | CCLK Frequency (V DDINT = 0.8 V Minimum) | 0.85 V |  | 250 | MHz |
 
 Table 12. Phase-Locked Loop Operating Conditions
 
-| Parameter   | Parameter                                     |   Min | Max        | Unit   |
-|-------------|-----------------------------------------------|-------|------------|--------|
-| f VCO       | Voltage Controlled Oscillator (VCO) Frequency |    50 | Max f CCLK | MHz    |
+| Parameter | Parameter | Min | Max | Unit |
+| - | - | - | - | - |
+| f VCO | Voltage Controlled Oscillator (VCO) Frequency | 50 | Max f CCLK | MHz |
 
 Table 13. System Clock (SCLK) Requirements
 
-| Parameter 1   |                                          | V DDEXT = 1.8V Max   | V DDEXT = 2.5 V/3.3V Max   | Unit   |
-|---------------|------------------------------------------|----------------------|----------------------------|--------|
-| CSP_BGA/PBGA  |                                          |                      |                            |        |
-| f SCLK        | CLKOUT/SCLK Frequency (V DDINT  1.14 V) | 100                  | 133                        | MHz    |
-| f SCLK        | CLKOUT/SCLK Frequency (V DDINT  1.14 V) | 100                  | 100                        | MHz    |
-| LQFP          |                                          |                      |                            |        |
-| f SCLK        | CLKOUT/SCLK Frequency (V DDINT  1.14 V) | 100                  | 133                        | MHz    |
-| f SCLK        | CLKOUT/SCLK Frequency (V DDINT  1.14 V) | 83                   | 83                         | MHz    |
+| Parameter 1 |  | V DDEXT = 1.8V Max | V DDEXT = 2.5 V/3.3V Max | Unit |
+| - | - | - | - | - |
+| CSP_BGA/PBGA |  |  |  |  |
+| f SCLK | CLKOUT/SCLK Frequency (V DDINT  1.14 V) | 100 | 133 | MHz |
+| f SCLK | CLKOUT/SCLK Frequency (V DDINT  1.14 V) | 100 | 100 | MHz |
+| LQFP |  |  |  |  |
+| f SCLK | CLKOUT/SCLK Frequency (V DDINT  1.14 V) | 100 | 133 | MHz |
+| f SCLK | CLKOUT/SCLK Frequency (V DDINT  1.14 V) | 83 | 83 | MHz |
 
 ## ADSP-BF531/ADSP-BF532/ADSP-BF533
 
 ## ELECTRICAL CHARACTERISTICS
 
-|                  |                                    |                                                                                                |             | 400MHz 1   | 400MHz 1                        | 500MHz/533MHz/600MHz 2   | 500MHz/533MHz/600MHz 2   | 500MHz/533MHz/600MHz 2   |       |
-|------------------|------------------------------------|------------------------------------------------------------------------------------------------|-------------|------------|---------------------------------|--------------------------|--------------------------|--------------------------|-------|
-| Parameter        | Parameter                          | Test Conditions                                                                                | Min         | Typical    | Max                             | Min                      | Typical                  | Max                      | Unit  |
-| V OH             | High Level Output Voltage 3        | V DDEXT = 1.75 V, I OH = -0.5mA V DDEXT = 2.25 V, I OH = -0.5mA V DDEXT = 3.0 V, I OH = -0.5mA | 1.5 1.9 2.4 |            |                                 | 1.5 1.9 2.4              |                          |                          | V V V |
-| V OL             | Low Level Output Voltage 3         | V DDEXT = 1.75 V, I OL = 2.0mA V DDEXT = 2.25 V/3.0 V, I OL = 2.0mA                            |             |            | 0.2 0.4                         |                          | 0.2 0.4                  |                          | V V   |
-| I IH             | High Level Input Current 4         | V DDEXT = Max, V IN = V DD Max                                                                 |             |            | 10.0                            |                          |                          | 10.0                     | µA    |
-| I IHP            | High Level Input Current JTAG 5    | V DDEXT = Max, V IN = V DD Max                                                                 |             |            | 50.0                            |                          |                          | 50.0                     | µA    |
-| I IL 6           | Low Level Input Current 4          | V DDEXT = Max, V IN = 0 V                                                                      |             |            | 10.0                            |                          |                          | 10.0                     | µA    |
-| I OZH            | Three-State Leakage Current 7      | V DDEXT = Max, V IN = V DD Max                                                                 |             |            | 10.0                            |                          |                          | 10.0                     | µA    |
-| I OZL 6          | Three-State Leakage Current 7      | V DDEXT = Max, V IN = 0 V                                                                      |             |            | 10.0                            |                          |                          | 10.0                     | µA    |
-| C IN             | Input Capacitance 8                | f IN = 1 MHz, T AMBIENT = 25°C, V IN = 2.5 V                                                   |             | 4          | 8 9                             |                          | 4                        | 8 9                      | pF    |
-| I DDDEEPSLEEP 10 | V DDINT Current in Deep Sleep Mode | V DDINT = 1.0 V, f CCLK = 0 MHz, T J = 25°C, ASF = 0.00                                        |             | 7.5        |                                 | 32.5                     |                          |                          | mA    |
-| I DDSLEEP        | V DDINT Current in Sleep Mode      | V DDINT = 0.8 V, T J = 25°C, SCLK = 25MHz                                                      |             |            | 10                              |                          |                          | 37.5                     | mA    |
-| I DD-TYP 11      | V DDINT Current                    | V DDINT =1.14V,f CCLK =400MHz, T J = 25°C                                                      |             | 125        |                                 | 152                      |                          |                          | mA    |
-| I DD-TYP 11      | V DDINT Current                    | V DDINT = 1.2 V, f CCLK = 500 MHz, T J = 25°C                                                  |             |            |                                 | 190                      |                          |                          | mA    |
-| I DD-TYP 11      | V DDINT Current                    | V DDINT = 1.2 V, f CCLK = 533 MHz, T J = 25°C                                                  |             |            |                                 | 200                      |                          |                          | mA    |
-| I DD-TYP 11      | V DDINT Current                    | V DDINT = 1.3 V, f CCLK = 600 MHz, T J = 25°C                                                  |             |            |                                 | 245                      |                          |                          | mA    |
-| I DDHIBERNATE 10 | V DDEXT Current in Hibernate State | V DDEXT = 3.6 V, CLKIN = 0 MHz, T J =Max,voltageregulatoroff (V DDINT = 0 V)                   |             | 50         | 100                             | 50                       |                          | 100                      |  A   |
-| I DDRTC          | V DDRTC Current                    | V DDRTC = 3.3 V, T J = 25 ° C                                                                  |             | 20         |                                 | 20                       |                          |                          |  A   |
-| I DDDEEPSLEEP 10 | V DDINT Current in Deep Sleep Mode | f CCLK = 0 MHz                                                                                 |             | 6          | Table 15                        | 16                       |                          | Table 14                 | mA    |
-| I DD-INT         | V DDINT Current                    | f CCLK >0MHz                                                                                   |             |            | I DDDEEPSLEEP +(Table 17  ASF) |                          | I  ASF)                 | DDDEEPSLEEP +(Table 17   | mA    |
+|  |  |  |  | 400MHz 1 | 400MHz 1 | 500MHz/533MHz/600MHz 2 | 500MHz/533MHz/600MHz 2 | 500MHz/533MHz/600MHz 2 |  |
+| - | - | - | - | - | - | - | - | - | - |
+| Parameter | Parameter | Test Conditions | Min | Typical | Max | Min | Typical | Max | Unit |
+| V OH | High Level Output Voltage 3 | V DDEXT = 1.75 V, I OH = -0.5mA V DDEXT = 2.25 V, I OH = -0.5mA V DDEXT = 3.0 V, I OH = -0.5mA | 1.5 1.9 2.4 |  |  | 1.5 1.9 2.4 |  |  | V V V |
+| V OL | Low Level Output Voltage 3 | V DDEXT = 1.75 V, I OL = 2.0mA V DDEXT = 2.25 V/3.0 V, I OL = 2.0mA |  |  | 0.2 0.4 |  | 0.2 0.4 |  | V V |
+| I IH | High Level Input Current 4 | V DDEXT = Max, V IN = V DD Max |  |  | 10.0 |  |  | 10.0 | µA |
+| I IHP | High Level Input Current JTAG 5 | V DDEXT = Max, V IN = V DD Max |  |  | 50.0 |  |  | 50.0 | µA |
+| I IL 6 | Low Level Input Current 4 | V DDEXT = Max, V IN = 0 V |  |  | 10.0 |  |  | 10.0 | µA |
+| I OZH | Three-State Leakage Current 7 | V DDEXT = Max, V IN = V DD Max |  |  | 10.0 |  |  | 10.0 | µA |
+| I OZL 6 | Three-State Leakage Current 7 | V DDEXT = Max, V IN = 0 V |  |  | 10.0 |  |  | 10.0 | µA |
+| C IN | Input Capacitance 8 | f IN = 1 MHz, T AMBIENT = 25°C, V IN = 2.5 V |  | 4 | 8 9 |  | 4 | 8 9 | pF |
+| I DDDEEPSLEEP 10 | V DDINT Current in Deep Sleep Mode | V DDINT = 1.0 V, f CCLK = 0 MHz, T J = 25°C, ASF = 0.00 |  | 7.5 |  | 32.5 |  |  | mA |
+| I DDSLEEP | V DDINT Current in Sleep Mode | V DDINT = 0.8 V, T J = 25°C, SCLK = 25MHz |  |  | 10 |  |  | 37.5 | mA |
+| I DD-TYP 11 | V DDINT Current | V DDINT =1.14V,f CCLK =400MHz, T J = 25°C |  | 125 |  | 152 |  |  | mA |
+| I DD-TYP 11 | V DDINT Current | V DDINT = 1.2 V, f CCLK = 500 MHz, T J = 25°C |  |  |  | 190 |  |  | mA |
+| I DD-TYP 11 | V DDINT Current | V DDINT = 1.2 V, f CCLK = 533 MHz, T J = 25°C |  |  |  | 200 |  |  | mA |
+| I DD-TYP 11 | V DDINT Current | V DDINT = 1.3 V, f CCLK = 600 MHz, T J = 25°C |  |  |  | 245 |  |  | mA |
+| I DDHIBERNATE 10 | V DDEXT Current in Hibernate State | V DDEXT = 3.6 V, CLKIN = 0 MHz, T J =Max,voltageregulatoroff (V DDINT = 0 V) |  | 50 | 100 | 50 |  | 100 |  A |
+| I DDRTC | V DDRTC Current | V DDRTC = 3.3 V, T J = 25 ° C |  | 20 |  | 20 |  |  |  A |
+| I DDDEEPSLEEP 10 | V DDINT Current in Deep Sleep Mode | f CCLK = 0 MHz |  | 6 | Table 15 | 16 |  | Table 14 | mA |
+| I DD-INT | V DDINT Current | f CCLK >0MHz |  |  | I DDDEEPSLEEP +(Table 17  ASF) |  | I  ASF) | DDDEEPSLEEP +(Table 17 | mA |
 
 5 Applies to JTAG input pins (TCK, TDI, TMS, TRST).
 
@@ -1099,35 +1099,35 @@ The dynamic component is also subject to an Activity Scaling Factor (ASF) which 
 
 Table 14. Static Current-500 MHz, 533 MHz, and 600 MHz Speed Grade Devices (mA) 1
 
-|            | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   |
-|------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|
-| T J (°C) 2 | 0.80V                  | 0.85V                  | 0.90V                  | 0.95V                  | 1.00V                  | 1.05V                  | 1.10V                  | 1.15V                  | 1.20V                  | 1.25V                  | 1.30V                  | 1.32V                  | 1.375V                 | 1.43V                  | 1.45V                  |
-| -45        | 4.3                    | 5.3                    | 5.9                    | 7.0                    | 8.2                    | 9.8                    | 11.2                   | 13.0                   | 15.2                   | 17.7                   | 20.2                   | 21.6                   | 25.5                   | 30.1                   | 32.0                   |
-| 0          | 18.8                   | 21.3                   | 24.1                   | 27.8                   | 31.6                   | 35.6                   | 40.1                   | 45.3                   | 51.4                   | 58.1                   | 65.0                   | 68.5                   | 78.4                   | 89.8                   | 94.3                   |
-| 25         | 35.3                   | 39.9                   | 45.0                   | 50.9                   | 57.3                   | 64.4                   | 72.9                   | 80.9                   | 90.3                   | 101.4                  | 112.1                  | 118.0                  | 133.7                  | 151.6                  | 158.7                  |
-| 40         | 52.3                   | 58.5                   | 65.1                   | 73.3                   | 81.3                   | 90.9                   | 101.2                  | 112.5                  | 125.5                  | 138.7                  | 154.4                  | 160.6                  | 180.6                  | 203.1                  | 212.0                  |
-| 55         | 73.6                   | 82.5                   | 92.0                   | 102.7                  | 114.4                  | 126.3                  | 141.2                  | 155.7                  | 172.7                  | 191.1                  | 212.1                  | 220.8                  | 247.6                  | 277.7                  | 289.5                  |
-| 70         | 100.8                  | 112.5                  | 124.5                  | 137.4                  | 152.6                  | 168.4                  | 186.5                  | 205.4                  | 227.0                  | 250.3                  | 276.2                  | 287.1                  | 320.4                  | 357.4                  | 371.9                  |
-| 85         | 133.3                  | 148.5                  | 164.2                  | 180.5                  | 198.8                  | 219.0                  | 241.0                  | 264.5                  | 290.6                  | 319.7                  | 350.2                  | 364.6                  | 404.9                  | 449.7                  | 467.2                  |
-| 100        | 178.3                  | 196.3                  | 216.0                  | 237.6                  | 259.9                  | 284.6                  | 311.9                  | 342.0                  | 373.1                  | 408.0                  | 446.1                  | 462.6                  | 511.1                  | 564.7                  | 585.6                  |
-| 115        | 223.3                  | 245.9                  | 270.2                  | 295.7                  | 323.5                  | 353.3                  | 386.1                  | 421.1                  | 460.1                  | 500.9                  | 545.0                  | 566.5                  | 624.3                  | 688.1                  | 712.8                  |
-| 125        | 278.5                  | 305.8                  | 334.1                  | 364.3                  | 397.4                  | 432.4                  | 470.6                  | 509.3                  | 553.4                  | 600.6                  | 652.1                  | 676.5                  | 742.1                  | 814.1                  | 841.9                  |
+|  | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| T J (°C) 2 | 0.80V | 0.85V | 0.90V | 0.95V | 1.00V | 1.05V | 1.10V | 1.15V | 1.20V | 1.25V | 1.30V | 1.32V | 1.375V | 1.43V | 1.45V |
+| -45 | 4.3 | 5.3 | 5.9 | 7.0 | 8.2 | 9.8 | 11.2 | 13.0 | 15.2 | 17.7 | 20.2 | 21.6 | 25.5 | 30.1 | 32.0 |
+| 0 | 18.8 | 21.3 | 24.1 | 27.8 | 31.6 | 35.6 | 40.1 | 45.3 | 51.4 | 58.1 | 65.0 | 68.5 | 78.4 | 89.8 | 94.3 |
+| 25 | 35.3 | 39.9 | 45.0 | 50.9 | 57.3 | 64.4 | 72.9 | 80.9 | 90.3 | 101.4 | 112.1 | 118.0 | 133.7 | 151.6 | 158.7 |
+| 40 | 52.3 | 58.5 | 65.1 | 73.3 | 81.3 | 90.9 | 101.2 | 112.5 | 125.5 | 138.7 | 154.4 | 160.6 | 180.6 | 203.1 | 212.0 |
+| 55 | 73.6 | 82.5 | 92.0 | 102.7 | 114.4 | 126.3 | 141.2 | 155.7 | 172.7 | 191.1 | 212.1 | 220.8 | 247.6 | 277.7 | 289.5 |
+| 70 | 100.8 | 112.5 | 124.5 | 137.4 | 152.6 | 168.4 | 186.5 | 205.4 | 227.0 | 250.3 | 276.2 | 287.1 | 320.4 | 357.4 | 371.9 |
+| 85 | 133.3 | 148.5 | 164.2 | 180.5 | 198.8 | 219.0 | 241.0 | 264.5 | 290.6 | 319.7 | 350.2 | 364.6 | 404.9 | 449.7 | 467.2 |
+| 100 | 178.3 | 196.3 | 216.0 | 237.6 | 259.9 | 284.6 | 311.9 | 342.0 | 373.1 | 408.0 | 446.1 | 462.6 | 511.1 | 564.7 | 585.6 |
+| 115 | 223.3 | 245.9 | 270.2 | 295.7 | 323.5 | 353.3 | 386.1 | 421.1 | 460.1 | 500.9 | 545.0 | 566.5 | 624.3 | 688.1 | 712.8 |
+| 125 | 278.5 | 305.8 | 334.1 | 364.3 | 397.4 | 432.4 | 470.6 | 509.3 | 553.4 | 600.6 | 652.1 | 676.5 | 742.1 | 814.1 | 841.9 |
 
 Table 15. Static Current-400 MHz Speed Grade Devices (mA) 1
 
-|            | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   |
-|------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|
-| T J (°C) 2 | 0.80V                  | 0.85V                  | 0.90V                  | 0.95V                  | 1.00V                  | 1.05V                  | 1.10V                  | 1.15V                  | 1.20V                  | 1.25V                  | 1.30V                  | 1.32V                  |
-| -45        | 0.9                    | 1.1                    | 1.3                    | 1.5                    | 1.8                    | 2.2                    | 2.6                    | 3.1                    | 3.8                    | 4.4                    | 5.0                    | 5.4                    |
-| 0          | 3.3                    | 3.7                    | 4.2                    | 4.8                    | 5.5                    | 6.3                    | 7.2                    | 8.1                    | 8.9                    | 10.1                   | 11.2                   | 11.9                   |
-| 25         | 7.5                    | 8.4                    | 9.4                    | 10.0                   | 11.2                   | 12.6                   | 14.1                   | 15.5                   | 17.2                   | 19.0                   | 21.2                   | 21.9                   |
-| 40         | 12.0                   | 13.1                   | 14.3                   | 15.9                   | 17.4                   | 19.4                   | 21.5                   | 23.5                   | 25.8                   | 28.1                   | 30.8                   | 32.0                   |
-| 55         | 18.3                   | 20.0                   | 21.9                   | 23.6                   | 26.0                   | 28.2                   | 30.8                   | 33.7                   | 36.8                   | 39.8                   | 43.4                   | 45.0                   |
-| 70         | 27.7                   | 30.3                   | 32.6                   | 35.3                   | 38.2                   | 41.7                   | 45.2                   | 49.0                   | 52.8                   | 57.6                   | 62.4                   | 64.2                   |
-| 85         | 38.2                   | 41.7                   | 44.9                   | 48.6                   | 52.7                   | 57.3                   | 61.7                   | 66.7                   | 72.0                   | 77.5                   | 83.9                   | 86.5                   |
-| 100        | 54.1                   | 58.1                   | 63.2                   | 67.8                   | 73.2                   | 78.8                   | 84.9                   | 91.5                   | 98.4                   | 106.0                  | 113.8                  | 117.2                  |
-| 115        | 73.9                   | 80.0                   | 86.3                   | 91.9                   | 99.1                   | 106.6                  | 114.1                  | 122.4                  | 131.1                  | 140.9                  | 151.1                  | 155.5                  |
-| 125        | 98.7                   | 106.3                  | 113.8                  | 122.1                  | 130.8                  | 140.2                  | 149.7                  | 160.4                  | 171.9                  | 183.8                  | 197.0                  | 202.4                  |
+|  | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 |
+| - | - | - | - | - | - | - | - | - | - | - | - | - |
+| T J (°C) 2 | 0.80V | 0.85V | 0.90V | 0.95V | 1.00V | 1.05V | 1.10V | 1.15V | 1.20V | 1.25V | 1.30V | 1.32V |
+| -45 | 0.9 | 1.1 | 1.3 | 1.5 | 1.8 | 2.2 | 2.6 | 3.1 | 3.8 | 4.4 | 5.0 | 5.4 |
+| 0 | 3.3 | 3.7 | 4.2 | 4.8 | 5.5 | 6.3 | 7.2 | 8.1 | 8.9 | 10.1 | 11.2 | 11.9 |
+| 25 | 7.5 | 8.4 | 9.4 | 10.0 | 11.2 | 12.6 | 14.1 | 15.5 | 17.2 | 19.0 | 21.2 | 21.9 |
+| 40 | 12.0 | 13.1 | 14.3 | 15.9 | 17.4 | 19.4 | 21.5 | 23.5 | 25.8 | 28.1 | 30.8 | 32.0 |
+| 55 | 18.3 | 20.0 | 21.9 | 23.6 | 26.0 | 28.2 | 30.8 | 33.7 | 36.8 | 39.8 | 43.4 | 45.0 |
+| 70 | 27.7 | 30.3 | 32.6 | 35.3 | 38.2 | 41.7 | 45.2 | 49.0 | 52.8 | 57.6 | 62.4 | 64.2 |
+| 85 | 38.2 | 41.7 | 44.9 | 48.6 | 52.7 | 57.3 | 61.7 | 66.7 | 72.0 | 77.5 | 83.9 | 86.5 |
+| 100 | 54.1 | 58.1 | 63.2 | 67.8 | 73.2 | 78.8 | 84.9 | 91.5 | 98.4 | 106.0 | 113.8 | 117.2 |
+| 115 | 73.9 | 80.0 | 86.3 | 91.9 | 99.1 | 106.6 | 114.1 | 122.4 | 131.1 | 140.9 | 151.1 | 155.5 |
+| 125 | 98.7 | 106.3 | 113.8 | 122.1 | 130.8 | 140.2 | 149.7 | 160.4 | 171.9 | 183.8 | 197.0 | 202.4 |
 
 ## ADSP-BF531/ADSP-BF532/ADSP-BF533
 
@@ -1135,32 +1135,32 @@ Table 15. Static Current-400 MHz Speed Grade Devices (mA) 1
 
 ## Table 16. Activity Scaling Factors
 
-| I DDINT Power Vector 1   |   Activity Scaling Factor (ASF) 2 |
-|--------------------------|-----------------------------------|
-| I DD-PEAK                |                              1.27 |
-| I DD-HIGH                |                              1.25 |
-| I DD-TYP                 |                              1    |
-| I DD-APP                 |                              0.86 |
-| I DD-NOP                 |                              0.72 |
-| I DD-IDLE                |                              0.41 |
+| I DDINT Power Vector 1 | Activity Scaling Factor (ASF) 2 |
+| - | - |
+| I DD-PEAK | 1.27 |
+| I DD-HIGH | 1.25 |
+| I DD-TYP | 1 |
+| I DD-APP | 0.86 |
+| I DD-NOP | 0.72 |
+| I DD-IDLE | 0.41 |
 
 Table 17. Dynamic Current (mA, with ASF = 1.0) 1
 
-|                   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   |
-|-------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|
-| Frequency (MHz) 2 | 0.80V                  | 0.85V                  | 0.90V                  | 0.95V                  | 1.00V                  | 1.05V                  | 1.10V                  | 1.15V                  | 1.20V                  | 1.25V                  | 1.30V                  | 1.32V                  | 1.375V                 | 1.43V                  | 1.45V                  |
-| 50                | 12.7                   | 13.9                   | 15.3                   | 16.8                   | 18.1                   | 19.4                   | 21.0                   | 22.3                   | 24.0                   | 25.4                   | 26.4                   | 27.2                   | 28.7                   | 30.3                   | 30.7                   |
-| 100               | 22.6                   | 24.2                   | 26.2                   | 28.1                   | 30.1                   | 31.8                   | 34.7                   | 36.2                   | 38.4                   | 40.5                   | 43.0                   | 43.4                   | 45.7                   | 47.9                   | 48.9                   |
-| 200               | 40.8                   | 44.1                   | 46.9                   | 50.3                   | 53.3                   | 56.9                   | 59.9                   | 63.1                   | 66.7                   | 70.2                   | 73.8                   | 75.0                   | 78.7                   | 82.4                   | 84.6                   |
-| 250               | 50.1                   | 53.8                   | 57.2                   | 61.4                   | 64.7                   | 68.9                   | 72.9                   | 76.8                   | 81.0                   | 85.1                   | 89.3                   | 90.8                   | 95.2                   | 99.6                   | 102.0                  |
-| 300               | N/A                    | 63.5                   | 67.4                   | 72.4                   | 76.2                   | 81.0                   | 85.9                   | 90.6                   | 95.2                   | 100.0                  | 104.8                  | 106.6                  | 111.8                  | 116.9                  | 119.4                  |
-| 375               | N/A                    | N/A                    | N/A                    | 88.6                   | 93.5                   | 99.0                   | 104.6                  | 110.3                  | 116.0                  | 122.1                  | 128.0                  | 130.0                  | 136.2                  | 142.4                  | 145.5                  |
-| 400               | N/A                    | N/A                    | N/A                    | 93.9                   | 99.3                   | 105.0                  | 110.8                  | 116.8                  | 123.0                  | 129.4                  | 135.7                  | 137.9                  | 144.6                  | 151.2                  | 154.3                  |
-| 425               | N/A                    | N/A                    | N/A                    | N/A                    | N/A                    | 111.0                  | 117.3                  | 123.5                  | 129.9                  | 136.8                  | 143.2                  | 145.6                  | 152.6                  | 159.7                  | 162.8                  |
-| 475               | N/A                    | N/A                    | N/A                    | N/A                    | N/A                    | N/A                    | 130.3                  | 136.8                  | 143.8                  | 151.4                  | 158.1                  | 161.1                  | 168.9                  | 176.6                  | 179.7                  |
-| 500               | N/A                    | N/A                    | N/A                    | N/A                    | N/A                    | N/A                    | N/A                    | 143.5                  | 150.7                  | 158.7                  | 165.6                  | 168.8                  | 177.0                  | 185.2                  | 188.2                  |
-| 533               | N/A                    | N/A                    | N/A                    | N/A                    | N/A                    | N/A                    | N/A                    | N/A                    | 160.4                  | 168.8                  | 176.5                  | 179.6                  | 188.2                  | 196.8                  | 200.5                  |
-| 600               | N/A                    | N/A                    | N/A                    | N/A                    | N/A                    | N/A                    | N/A                    | N/A                    | N/A                    | N/A                    | 196.2                  | 199.6                  | 209.3                  | 219.0                  | 222.6                  |
+|  | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Frequency (MHz) 2 | 0.80V | 0.85V | 0.90V | 0.95V | 1.00V | 1.05V | 1.10V | 1.15V | 1.20V | 1.25V | 1.30V | 1.32V | 1.375V | 1.43V | 1.45V |
+| 50 | 12.7 | 13.9 | 15.3 | 16.8 | 18.1 | 19.4 | 21.0 | 22.3 | 24.0 | 25.4 | 26.4 | 27.2 | 28.7 | 30.3 | 30.7 |
+| 100 | 22.6 | 24.2 | 26.2 | 28.1 | 30.1 | 31.8 | 34.7 | 36.2 | 38.4 | 40.5 | 43.0 | 43.4 | 45.7 | 47.9 | 48.9 |
+| 200 | 40.8 | 44.1 | 46.9 | 50.3 | 53.3 | 56.9 | 59.9 | 63.1 | 66.7 | 70.2 | 73.8 | 75.0 | 78.7 | 82.4 | 84.6 |
+| 250 | 50.1 | 53.8 | 57.2 | 61.4 | 64.7 | 68.9 | 72.9 | 76.8 | 81.0 | 85.1 | 89.3 | 90.8 | 95.2 | 99.6 | 102.0 |
+| 300 | N/A | 63.5 | 67.4 | 72.4 | 76.2 | 81.0 | 85.9 | 90.6 | 95.2 | 100.0 | 104.8 | 106.6 | 111.8 | 116.9 | 119.4 |
+| 375 | N/A | N/A | N/A | 88.6 | 93.5 | 99.0 | 104.6 | 110.3 | 116.0 | 122.1 | 128.0 | 130.0 | 136.2 | 142.4 | 145.5 |
+| 400 | N/A | N/A | N/A | 93.9 | 99.3 | 105.0 | 110.8 | 116.8 | 123.0 | 129.4 | 135.7 | 137.9 | 144.6 | 151.2 | 154.3 |
+| 425 | N/A | N/A | N/A | N/A | N/A | 111.0 | 117.3 | 123.5 | 129.9 | 136.8 | 143.2 | 145.6 | 152.6 | 159.7 | 162.8 |
+| 475 | N/A | N/A | N/A | N/A | N/A | N/A | 130.3 | 136.8 | 143.8 | 151.4 | 158.1 | 161.1 | 168.9 | 176.6 | 179.7 |
+| 500 | N/A | N/A | N/A | N/A | N/A | N/A | N/A | 143.5 | 150.7 | 158.7 | 165.6 | 168.8 | 177.0 | 185.2 | 188.2 |
+| 533 | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | 160.4 | 168.8 | 176.5 | 179.6 | 188.2 | 196.8 | 200.5 |
+| 600 | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | 196.2 | 199.6 | 209.3 | 219.0 | 222.6 |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
@@ -1168,24 +1168,24 @@ Stresses greater than those listed in Table 18 may cause permanent damage to the
 
 Table 18. Absolute Maximum Ratings
 
-| Parameter                                 | Rating                |
-|-------------------------------------------|-----------------------|
-| Internal (Core) Supply Voltage (V DDINT ) | -0.3 V to +1.45 V     |
-| External (I/O) Supply Voltage (V DDEXT )  | -0.5 V to +3.8 V      |
-| Input Voltage 1, 2                        | -0.5 V to +3.8 V      |
-| Output Voltage Swing                      | -0.5VtoV DDEXT +0.5 V |
-| Storage Temperature Range                 | -65°C to +150°C       |
-| Junction Temperature While Biased         | 125°C                 |
+| Parameter | Rating |
+| - | - |
+| Internal (Core) Supply Voltage (V DDINT ) | -0.3 V to +1.45 V |
+| External (I/O) Supply Voltage (V DDEXT ) | -0.5 V to +3.8 V |
+| Input Voltage 1, 2 | -0.5 V to +3.8 V |
+| Output Voltage Swing | -0.5VtoV DDEXT +0.5 V |
+| Storage Temperature Range | -65°C to +150°C |
+| Junction Temperature While Biased | 125°C |
 
 Table 19. Maximum Duty Cycle for Input Transient Voltage 1
 
-|   V IN Min (V) 2 |   V IN Max(V) 2 | MaximumDutyCycle 3   |
-|------------------|-----------------|----------------------|
-|             -0.5 |             3.8 | 100%                 |
-|             -0.7 |             4   | 40%                  |
-|             -0.8 |             4.1 | 25%                  |
-|             -0.9 |             4.2 | 15%                  |
-|             -1   |             4.3 | 10%                  |
+| V IN Min (V) 2 | V IN Max(V) 2 | MaximumDutyCycle 3 |
+| - | - | - |
+| -0.5 | 3.8 | 100% |
+| -0.7 | 4 | 40% |
+| -0.8 | 4.1 | 25% |
+| -0.9 | 4.2 | 15% |
+| -1 | 4.3 | 10% |
 
 ## ESD SENSITIVITY
 
@@ -1207,17 +1207,17 @@ Figure 10. Product Information on Package
 
 ## Table 20. Package Brand Information 1
 
-| Brand Key   | Field Description                            |
-|-------------|----------------------------------------------|
-| ADSP-BF53x  | Either ADSP-BF531, ADSP-BF532, or ADSP-BF533 |
-| t           | Temperature Range                            |
-| pp          | Package Type                                 |
-| Z           | RoHS Compliant Part                          |
-| ccc         | See Ordering Guide                           |
-| vvvvvv.x    | Assembly Lot Code                            |
-| n.n         | Silicon Revision                             |
-| #           | RoHS Compliant Designation                   |
-| yyww        | Date Code                                    |
+| Brand Key | Field Description |
+| - | - |
+| ADSP-BF53x | Either ADSP-BF531, ADSP-BF532, or ADSP-BF533 |
+| t | Temperature Range |
+| pp | Package Type |
+| Z | RoHS Compliant Part |
+| ccc | See Ordering Guide |
+| vvvvvv.x | Assembly Lot Code |
+| n.n | Silicon Revision |
+| # | RoHS Compliant Designation |
+| yyww | Date Code |
 
 ## TIMING SPECIFICATIONS
 
@@ -1227,14 +1227,14 @@ Table 21 and Figure 11 describe clock and reset operations. Per Absolute Maximum
 
 Table 21. Clock and Reset Timing
 
-| Parameter           | Parameter                                        | Min         | Max        | Unit   |
-|---------------------|--------------------------------------------------|-------------|------------|--------|
-| Timing Requirements | Timing Requirements                              |             |            |        |
-| t CKIN              | CLKIN Period 1, 2, 3, 4                          | 25.0        | 100.0      | ns     |
-| t CKINL             | CLKIN Low Pulse                                  | 10.0        |            | ns     |
-| t CKINH             | CLKIN High Pulse                                 | 10.0        |            | ns     |
-| t WRST              | RESET Asserted Pulse Width Low 5                 | 11  t CKIN |            | ns     |
-| t NOBOOT            | RESET Deassertion to First External Access Delay | 3  t CKIN  | 5  t CKIN | ns     |
+| Parameter | Parameter | Min | Max | Unit |
+| - | - | - | - | - |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t CKIN | CLKIN Period 1, 2, 3, 4 | 25.0 | 100.0 | ns |
+| t CKINL | CLKIN Low Pulse | 10.0 |  | ns |
+| t CKINH | CLKIN High Pulse | 10.0 |  | ns |
+| t WRST | RESET Asserted Pulse Width Low 5 | 11  t CKIN |  | ns |
+| t NOBOOT | RESET Deassertion to First External Access Delay | 3  t CKIN | 5  t CKIN | ns |
 
 Figure 11. Clock and Reset Timing
 
@@ -1242,10 +1242,10 @@ Figure 11. Clock and Reset Timing
 
 Table 22. Power-Up Reset Timing
 
-| Parameter          | Parameter                                                                                                   | Min           | Max   | Unit   |
-|--------------------|-------------------------------------------------------------------------------------------------------------|---------------|-------|--------|
-| Timing Requirement | Timing Requirement                                                                                          |               |       |        |
-| t RST_IN_PWR       | RESET Deasserted After the V DDINT , V DDEXT , V DDRTC , and CLKIN Pins Are Stable and Within Specification | 3500  t CKIN |       | ns     |
+| Parameter | Parameter | Min | Max | Unit |
+| - | - | - | - | - |
+| Timing Requirement | Timing Requirement |  |  |  |
+| t RST_IN_PWR | RESET Deasserted After the V DDINT , V DDEXT , V DDRTC , and CLKIN Pins Are Stable and Within Specification | 3500  t CKIN |  | ns |
 
 In Figure 12, V DD\_SUPPLIES is V DDINT , V DDEXT , V DDRTC
 
@@ -1263,17 +1263,17 @@ system clocks exceeding the maximum limits allowed for the processor, including 
 
 Table 23. Asynchronous Memory Read Cycle Timing
 
-|                           |                              | V DDEXT = 1.8V   | V DDEXT = 1.8V   | V DDEXT = 2.5 V/3.3V   | V DDEXT = 2.5 V/3.3V   |
-|---------------------------|------------------------------|------------------|------------------|------------------------|------------------------|
-| Parameter                 |                              | Min              | Max              | Min                    | Unit                   |
-| Timing Requirements       | Timing Requirements          |                  |                  |                        |                        |
-| t SDAT                    | DATA15-0 Setup Before CLKOUT | 2.1              |                  | 2.1                    | ns                     |
-| t HDAT                    | DATA15-0 Hold After CLKOUT   | 1.0              |                  | 0.8                    | ns                     |
-| t SARDY                   | ARDY Setup Before CLKOUT     | 4.0              |                  | 4.0                    | ns                     |
-| t HARDY                   | ARDY Hold After CLKOUT       | 1.0              |                  | 0.0                    | ns                     |
-| Switching Characteristics | Switching Characteristics    |                  |                  |                        |                        |
-| t DO                      | Output Delay After CLKOUT 1  |                  | 6.0              |                        | ns                     |
-| t HO                      | Output Hold After CLKOUT 1   | 1.0              |                  | 0.8                    | ns                     |
+|  |  | V DDEXT = 1.8V | V DDEXT = 1.8V | V DDEXT = 2.5 V/3.3V | V DDEXT = 2.5 V/3.3V |
+| - | - | - | - | - | - |
+| Parameter |  | Min | Max | Min | Unit |
+| Timing Requirements | Timing Requirements |  |  |  |  |
+| t SDAT | DATA15-0 Setup Before CLKOUT | 2.1 |  | 2.1 | ns |
+| t HDAT | DATA15-0 Hold After CLKOUT | 1.0 |  | 0.8 | ns |
+| t SARDY | ARDY Setup Before CLKOUT | 4.0 |  | 4.0 | ns |
+| t HARDY | ARDY Hold After CLKOUT | 1.0 |  | 0.0 | ns |
+| Switching Characteristics | Switching Characteristics |  |  |  |  |
+| t DO | Output Delay After CLKOUT 1 |  | 6.0 |  | ns |
+| t HO | Output Hold After CLKOUT 1 | 1.0 |  | 0.8 | ns |
 
 Figure 13. Asynchronous Memory Read Cycle Timing
 
@@ -1283,17 +1283,17 @@ Figure 13. Asynchronous Memory Read Cycle Timing
 
 Table 24. Asynchronous Memory Write Cycle Timing
 
-|                           |                               | V DDEXT = 1.8V   | V DDEXT = 1.8V   | V DDEXT = 2.5 V/3.3V   | V DDEXT = 2.5 V/3.3V   |      |
-|---------------------------|-------------------------------|------------------|------------------|------------------------|------------------------|------|
-| Parameter                 |                               | Min              | Max              | Min                    | Max                    | Unit |
-| Timing Requirements       | Timing Requirements           |                  |                  |                        |                        |      |
-| t SARDY                   | ARDY Setup Before CLKOUT      | 4.0              |                  | 4.0                    |                        | ns   |
-| t HARDY                   | ARDY Hold After CLKOUT        | 1.0              |                  | 0.0                    |                        | ns   |
-| Switching Characteristics | Switching Characteristics     |                  |                  |                        |                        |      |
-| t DDAT                    | DATA15-0 Disable After CLKOUT |                  | 6.0              |                        | 6.0                    | ns   |
-| t ENDAT                   | DATA15-0 Enable After CLKOUT  | 1.0              |                  | 1.0                    |                        | ns   |
-| t DO                      | Output Delay After CLKOUT 1   |                  | 6.0              |                        | 6.0                    | ns   |
-| t HO                      | Output Hold After CLKOUT 1    | 1.0              |                  | 0.8                    | ns                     |      |
+|  |  | V DDEXT = 1.8V | V DDEXT = 1.8V | V DDEXT = 2.5 V/3.3V | V DDEXT = 2.5 V/3.3V |  |
+| - | - | - | - | - | - | - |
+| Parameter |  | Min | Max | Min | Max | Unit |
+| Timing Requirements | Timing Requirements |  |  |  |  |  |
+| t SARDY | ARDY Setup Before CLKOUT | 4.0 |  | 4.0 |  | ns |
+| t HARDY | ARDY Hold After CLKOUT | 1.0 |  | 0.0 |  | ns |
+| Switching Characteristics | Switching Characteristics |  |  |  |  |  |
+| t DDAT | DATA15-0 Disable After CLKOUT |  | 6.0 |  | 6.0 | ns |
+| t ENDAT | DATA15-0 Enable After CLKOUT | 1.0 |  | 1.0 |  | ns |
+| t DO | Output Delay After CLKOUT 1 |  | 6.0 |  | 6.0 | ns |
+| t HO | Output Hold After CLKOUT 1 | 1.0 |  | 0.8 | ns |  |
 
 Figure 14. Asynchronous Memory Write Cycle Timing
 
@@ -1307,20 +1307,20 @@ Figure 14. Asynchronous Memory Write Cycle Timing
 
 ## Table 25. SDRAM Interface Timing 1
 
-|                           |                                          | V DDEXT = 1.8V   | V DDEXT = 1.8V   | V DDEXT = 2.5 V/3.3V   | V DDEXT = 2.5 V/3.3V   |
-|---------------------------|------------------------------------------|------------------|------------------|------------------------|------------------------|
-| Parameter                 |                                          | Min              | Max              | Min                    | Unit                   |
-| Timing Requirements       | Timing Requirements                      |                  |                  |                        |                        |
-| t SSDAT                   | DATA Setup Before CLKOUT                 | 2.1              |                  | 1.5                    | ns                     |
-| t HSDAT                   | DATA Hold After CLKOUT                   | 0.8              |                  | 0.8                    | ns                     |
-| Switching Characteristics | Switching Characteristics                |                  |                  |                        |                        |
-| t DCAD                    | Command, ADDR, Data Delay After CLKOUT 2 |                  | 6.0              |                        | ns                     |
-| t HCAD                    | Command, ADDR, Data Hold After CLKOUT 2  | 1.0              |                  | 1.0                    | ns                     |
-| t DSDAT                   | Data Disable After CLKOUT                |                  | 6.0              |                        | ns                     |
-| t ENSDAT                  | Data Enable After CLKOUT                 | 1.0              |                  | 1.0                    | ns                     |
-| t SCLK                    | CLKOUT Period 3                          | 10.0             |                  | 7.5                    | ns                     |
-| t SCLKH                   | CLKOUT Width High                        | 2.5              |                  | 2.5                    | ns                     |
-| t SCLKL                   | CLKOUT Width Low                         | 2.5              |                  | 2.5                    | ns                     |
+|  |  | V DDEXT = 1.8V | V DDEXT = 1.8V | V DDEXT = 2.5 V/3.3V | V DDEXT = 2.5 V/3.3V |
+| - | - | - | - | - | - |
+| Parameter |  | Min | Max | Min | Unit |
+| Timing Requirements | Timing Requirements |  |  |  |  |
+| t SSDAT | DATA Setup Before CLKOUT | 2.1 |  | 1.5 | ns |
+| t HSDAT | DATA Hold After CLKOUT | 0.8 |  | 0.8 | ns |
+| Switching Characteristics | Switching Characteristics |  |  |  |  |
+| t DCAD | Command, ADDR, Data Delay After CLKOUT 2 |  | 6.0 |  | ns |
+| t HCAD | Command, ADDR, Data Hold After CLKOUT 2 | 1.0 |  | 1.0 | ns |
+| t DSDAT | Data Disable After CLKOUT |  | 6.0 |  | ns |
+| t ENSDAT | Data Enable After CLKOUT | 1.0 |  | 1.0 | ns |
+| t SCLK | CLKOUT Period 3 | 10.0 |  | 7.5 | ns |
+| t SCLKH | CLKOUT Width High | 2.5 |  | 2.5 | ns |
+| t SCLKL | CLKOUT Width Low | 2.5 |  | 2.5 | ns |
 
 Figure 15. SDRAM Interface Timing
 
@@ -1336,19 +1336,19 @@ Table 26 and Figure 16 describe external port bus request and bus grant operatio
 
 Figure 16. External Port Bus Request and Grant Cycle Timing
 
-|                                                       | V DDEXT = 1.8V LQFP/PBGA Packages   | V DDEXT = 1.8V LQFP/PBGA Packages   | V DDEXT = 1.8V CSP_BGA Package   | V DDEXT = 1.8V CSP_BGA Package   | V DDEXT = 2.5 V/3.3V All Packages   | V DDEXT = 2.5 V/3.3V All Packages   |      |
-|-------------------------------------------------------|-------------------------------------|-------------------------------------|----------------------------------|----------------------------------|-------------------------------------|-------------------------------------|------|
-| Parameter                                             | Min                                 | Max                                 | Min                              | Max                              | Min                                 | Max                                 | Unit |
-| Timing Requirements                                   |                                     |                                     |                                  |                                  |                                     |                                     |      |
-| t BS BR Asserted to CLKOUT High Setup                 | 4.6                                 |                                     | 4.6                              |                                  | 4.6                                 |                                     | ns   |
-| t BH CLKOUT High to BR Deasserted Hold Time           | 1.0                                 |                                     | 1.0                              |                                  | 0.0                                 |                                     | ns   |
-| Switching Characteristics                             |                                     |                                     |                                  |                                  |                                     |                                     |      |
-| t SD CLKOUT Low to AMSx, Address, and ARE/AWE Disable |                                     | 4.5                                 |                                  | 4.5                              |                                     | 4.5                                 | ns   |
-| t SE CLKOUT Low to AMSx, Address, and ARE/AWE Enable  |                                     | 4.5                                 |                                  | 4.5                              |                                     | 4.5                                 | ns   |
-| t DBG CLKOUT High to BG High Setup                    |                                     | 6.0                                 |                                  | 5.5                              |                                     | 3.6                                 | ns   |
-| t EBG CLKOUT High to BG Deasserted Hold Time          |                                     | 6.0                                 |                                  | 4.6                              |                                     | 3.6                                 | ns   |
-| t DBH CLKOUT High to BGH High Setup                   |                                     | 6.0                                 |                                  | 5.5                              |                                     | 3.6                                 | ns   |
-| t EBH CLKOUT High to BGH Deasserted Hold Time         |                                     | 6.0                                 |                                  | 4.6                              |                                     | 3.6                                 | ns   |
+|  | V DDEXT = 1.8V LQFP/PBGA Packages | V DDEXT = 1.8V LQFP/PBGA Packages | V DDEXT = 1.8V CSP_BGA Package | V DDEXT = 1.8V CSP_BGA Package | V DDEXT = 2.5 V/3.3V All Packages | V DDEXT = 2.5 V/3.3V All Packages |  |
+| - | - | - | - | - | - | - | - |
+| Parameter | Min | Max | Min | Max | Min | Max | Unit |
+| Timing Requirements |  |  |  |  |  |  |  |
+| t BS BR Asserted to CLKOUT High Setup | 4.6 |  | 4.6 |  | 4.6 |  | ns |
+| t BH CLKOUT High to BR Deasserted Hold Time | 1.0 |  | 1.0 |  | 0.0 |  | ns |
+| Switching Characteristics |  |  |  |  |  |  |  |
+| t SD CLKOUT Low to AMSx, Address, and ARE/AWE Disable |  | 4.5 |  | 4.5 |  | 4.5 | ns |
+| t SE CLKOUT Low to AMSx, Address, and ARE/AWE Enable |  | 4.5 |  | 4.5 |  | 4.5 | ns |
+| t DBG CLKOUT High to BG High Setup |  | 6.0 |  | 5.5 |  | 3.6 | ns |
+| t EBG CLKOUT High to BG Deasserted Hold Time |  | 6.0 |  | 4.6 |  | 3.6 | ns |
+| t DBH CLKOUT High to BGH High Setup |  | 6.0 |  | 5.5 |  | 3.6 | ns |
+| t EBH CLKOUT High to BGH Deasserted Hold Time |  | 6.0 |  | 4.6 |  | 3.6 | ns |
 
 <!-- image -->
 
@@ -1360,21 +1360,21 @@ Table 27 and Figure 17 through Figure 22 describe parallel peripheral interface 
 
 ## Table 27. Parallel Peripheral Interface Timing
 
-|                                                             | V DDEXT = 1.8V LQFP/PBGA                                                                      | V DDEXT = 1.8V LQFP/PBGA   | Packages   | Packages   | V DDEXT = 1.8V CSP_BGA Package   | V DDEXT = 1.8V CSP_BGA Package   | V DDEXT = 2.5 V/3.3V All Packages   | V DDEXT = 2.5 V/3.3V All Packages   |
-|-------------------------------------------------------------|-----------------------------------------------------------------------------------------------|----------------------------|------------|------------|----------------------------------|----------------------------------|-------------------------------------|-------------------------------------|
-| Parameter                                                   |                                                                                               | Min                        | Max        | Min        | Max                              | Min                              | Max                                 | Unit                                |
-| Timing Requirements                                         | Timing Requirements                                                                           |                            |            |            |                                  |                                  |                                     |                                     |
-| t PCLKW                                                     | PPI_CLK Width                                                                                 | 8.0                        |            | 8.0        |                                  | 6.0                              |                                     | ns                                  |
-| t PCLK                                                      | PPI_CLK Period 1                                                                              | 20.0                       |            | 20.0       |                                  | 15.0                             |                                     | ns                                  |
-| t SFSPE                                                     | External Frame Sync Setup Before PPI_CLK Edge (Nonsampling Edge for Rx, Sampling Edge for Tx) | 6.0                        |            | 6.0        |                                  | 4.0 2                            |                                     | ns ns                               |
-| t HFSPE                                                     | External Frame Sync Hold After PPI_CLK                                                        | 1.0 2                      |            | 1.0 2      |                                  | 1.0 2                            |                                     | ns                                  |
-| t SDRPE                                                     | Receive Data Setup Before PPI_CLK                                                             | 3.5                        |            | 3.5        |                                  | 3.5                              |                                     | ns                                  |
-| t HDRPE                                                     | Receive Data Hold After PPI_CLK                                                               | 1.5                        |            | 1.5        |                                  | 1.5                              |                                     | ns                                  |
-| Switching Characteristics-GP Output and Frame Capture Modes | Switching Characteristics-GP Output and Frame Capture Modes                                   |                            |            |            |                                  |                                  |                                     |                                     |
-| t DFSPE                                                     | Internal Frame Sync Delay After PPI_CLK                                                       |                            | 11.0       |            | 8.0                              |                                  | 8.0                                 | ns                                  |
-| t HOFSPE                                                    | Internal Frame Sync Hold After PPI_CLK                                                        | 1.7                        |            | 1.7        |                                  | 1.7                              |                                     | ns                                  |
-| t DDTPE                                                     | Transmit Data Delay After PPI_CLK                                                             |                            | 11.0       |            | 9.0                              |                                  | 9.0                                 | ns                                  |
-| t HDTPE                                                     | Transmit Data Hold After PPI_CLK                                                              | 1.8                        |            | 1.8        |                                  | 1.8                              |                                     | ns                                  |
+|  | V DDEXT = 1.8V LQFP/PBGA | V DDEXT = 1.8V LQFP/PBGA | Packages | Packages | V DDEXT = 1.8V CSP_BGA Package | V DDEXT = 1.8V CSP_BGA Package | V DDEXT = 2.5 V/3.3V All Packages | V DDEXT = 2.5 V/3.3V All Packages |
+| - | - | - | - | - | - | - | - | - |
+| Parameter |  | Min | Max | Min | Max | Min | Max | Unit |
+| Timing Requirements | Timing Requirements |  |  |  |  |  |  |  |
+| t PCLKW | PPI_CLK Width | 8.0 |  | 8.0 |  | 6.0 |  | ns |
+| t PCLK | PPI_CLK Period 1 | 20.0 |  | 20.0 |  | 15.0 |  | ns |
+| t SFSPE | External Frame Sync Setup Before PPI_CLK Edge (Nonsampling Edge for Rx, Sampling Edge for Tx) | 6.0 |  | 6.0 |  | 4.0 2 |  | ns ns |
+| t HFSPE | External Frame Sync Hold After PPI_CLK | 1.0 2 |  | 1.0 2 |  | 1.0 2 |  | ns |
+| t SDRPE | Receive Data Setup Before PPI_CLK | 3.5 |  | 3.5 |  | 3.5 |  | ns |
+| t HDRPE | Receive Data Hold After PPI_CLK | 1.5 |  | 1.5 |  | 1.5 |  | ns |
+| Switching Characteristics-GP Output and Frame Capture Modes | Switching Characteristics-GP Output and Frame Capture Modes |  |  |  |  |  |  |  |
+| t DFSPE | Internal Frame Sync Delay After PPI_CLK |  | 11.0 |  | 8.0 |  | 8.0 | ns |
+| t HOFSPE | Internal Frame Sync Hold After PPI_CLK | 1.7 |  | 1.7 |  | 1.7 |  | ns |
+| t DDTPE | Transmit Data Delay After PPI_CLK |  | 11.0 |  | 9.0 |  | 9.0 | ns |
+| t HDTPE | Transmit Data Hold After PPI_CLK | 1.8 |  | 1.8 |  | 1.8 |  | ns |
 
 Figure 17. PPI GP Rx Mode with Internal Frame Sync Timing
 
@@ -1398,40 +1398,40 @@ Table 28 through Table 31 on Page 37 and Figure 23 on Page 35 through Figure 26 
 
 ## Table 28. Serial Ports-External Clock
 
-|           |                                                                        | V DDEXT = 1.8V   | V DDEXT = 1.8V   | V DDEXT = 2.5 V/3.3V   | V DDEXT = 2.5 V/3.3V   |
-|-----------|------------------------------------------------------------------------|------------------|------------------|------------------------|------------------------|
-| Parameter |                                                                        | Min              | Max              | Min                    | Unit                   |
-| Timing    | Requirements                                                           |                  |                  |                        |                        |
-| t SFSE    | TFSx/RFSx Setup Before TSCLKx/RSCLKx 1                                 | 3.0              |                  | 3.0                    | ns                     |
-| t HFSE    | TFSx/RFSx Hold After TSCLKx/RSCLKx 1                                   | 3.0              |                  | 3.0                    | ns                     |
-| t SDRE    | Receive Data Setup Before RSCLKx 1                                     | 3.0              |                  | 3.0                    | ns                     |
-| t HDRE    | Receive Data Hold After RSCLKx 1                                       | 3.0              |                  | 3.0                    | ns                     |
-| t SCLKEW  | TSCLKx/RSCLKx Width                                                    | 8.0              |                  | 4.5                    | ns                     |
-| t SCLKE   | TSCLKx/RSCLKx Period                                                   | 20.0             |                  | 15.0 2                 | ns                     |
-| t SUDTE   | Start-Up Delay From SPORT Enable To First External TFSx 3              | 4.0 × t SCLKE    |                  | 4.0 × t SCLKE          | ns                     |
-| t SUDRE   | Start-Up Delay From SPORT Enable To First External RFSx 3              | 4.0 × t SCLKE    |                  | 4.0 × t SCLKE          | ns                     |
-| Switching | Characteristics                                                        |                  |                  |                        |                        |
-| t DFSE    | TFSx/RFSx Delay After TSCLKx/RSCLKx (Internally Generated TFSx/RFSx) 4 |                  | 10.0             |                        | ns                     |
-| t HOFSE   | TFSx/RFSx Hold After TSCLKx/RSCLKx (Internally Generated TFSx/RFSx) 1  | 0.0              |                  | 0.0                    | ns                     |
-| t DDTE    | Transmit Data Delay After TSCLKx 1                                     |                  | 10.0             |                        | ns                     |
-| t HDTE    | Transmit Data Hold After TSCLKx 1                                      | 0.0              |                  | 0.0                    | ns                     |
+|  |  | V DDEXT = 1.8V | V DDEXT = 1.8V | V DDEXT = 2.5 V/3.3V | V DDEXT = 2.5 V/3.3V |
+| - | - | - | - | - | - |
+| Parameter |  | Min | Max | Min | Unit |
+| Timing | Requirements |  |  |  |  |
+| t SFSE | TFSx/RFSx Setup Before TSCLKx/RSCLKx 1 | 3.0 |  | 3.0 | ns |
+| t HFSE | TFSx/RFSx Hold After TSCLKx/RSCLKx 1 | 3.0 |  | 3.0 | ns |
+| t SDRE | Receive Data Setup Before RSCLKx 1 | 3.0 |  | 3.0 | ns |
+| t HDRE | Receive Data Hold After RSCLKx 1 | 3.0 |  | 3.0 | ns |
+| t SCLKEW | TSCLKx/RSCLKx Width | 8.0 |  | 4.5 | ns |
+| t SCLKE | TSCLKx/RSCLKx Period | 20.0 |  | 15.0 2 | ns |
+| t SUDTE | Start-Up Delay From SPORT Enable To First External TFSx 3 | 4.0 × t SCLKE |  | 4.0 × t SCLKE | ns |
+| t SUDRE | Start-Up Delay From SPORT Enable To First External RFSx 3 | 4.0 × t SCLKE |  | 4.0 × t SCLKE | ns |
+| Switching | Characteristics |  |  |  |  |
+| t DFSE | TFSx/RFSx Delay After TSCLKx/RSCLKx (Internally Generated TFSx/RFSx) 4 |  | 10.0 |  | ns |
+| t HOFSE | TFSx/RFSx Hold After TSCLKx/RSCLKx (Internally Generated TFSx/RFSx) 1 | 0.0 |  | 0.0 | ns |
+| t DDTE | Transmit Data Delay After TSCLKx 1 |  | 10.0 |  | ns |
+| t HDTE | Transmit Data Hold After TSCLKx 1 | 0.0 |  | 0.0 | ns |
 
 ## Table 29. Serial Ports-Internal Clock
 
-|                           | V DDEXT = 1.8V                                                         | V DDEXT = 1.8V   | V DDEXT = 2.5 V/3.3V   | V DDEXT = 2.5 V/3.3V   |     |      |
-|---------------------------|------------------------------------------------------------------------|------------------|------------------------|------------------------|-----|------|
-| Parameter                 | Min                                                                    | Max              |                        | Min                    | Max | Unit |
-| Timing Requirements       |                                                                        |                  |                        |                        |     |      |
-| t SFSI                    | TFSx/RFSx Setup Before TSCLKx/RSCLKx 1                                 | 11.0             |                        | 9.0                    |     | ns   |
-| t HFSI                    | TFSx/RFSx Hold After TSCLKx/RSCLKx 1                                   |  2.0            |                        |  2.0                  | ns  |      |
-| t SDRI                    | Receive Data Setup Before RSCLKx 1                                     | 9.5              |                        | 9.0                    | ns  |      |
-| t HDRI                    | Receive Data Hold After RSCLKx 1                                       | 0.0              |                        | 0.0                    |     | ns   |
-| Switching Characteristics |                                                                        |                  |                        |                        |     |      |
-| t DFSI                    | TFSx/RFSx Delay After TSCLKx/RSCLKx (Internally Generated TFSx/RFSx) 2 |                  | 3.0                    |                        | 3.0 | ns   |
-| t HOFSI                   | TFSx/RFSx Hold After TSCLKx/RSCLKx (Internally Generated TFSx/RFSx) 1  |  1.0            |                        |  1.0                  |     | ns   |
-| t DDTI                    | Transmit Data Delay After TSCLKx 1                                     |                  | 3.0                    |                        | 3.0 | ns   |
-| t HDTI                    | Transmit Data Hold After TSCLKx 1                                      |  2.5            |                        |  2.0                  |     | ns   |
-| t SCLKIW                  | TSCLKx/RSCLKx Width                                                    | 6.0              |                        | 4.5                    | ns  |      |
+|  | V DDEXT = 1.8V | V DDEXT = 1.8V | V DDEXT = 2.5 V/3.3V | V DDEXT = 2.5 V/3.3V |  |  |
+| - | - | - | - | - | - | - |
+| Parameter | Min | Max |  | Min | Max | Unit |
+| Timing Requirements |  |  |  |  |  |  |
+| t SFSI | TFSx/RFSx Setup Before TSCLKx/RSCLKx 1 | 11.0 |  | 9.0 |  | ns |
+| t HFSI | TFSx/RFSx Hold After TSCLKx/RSCLKx 1 |  2.0 |  |  2.0 | ns |  |
+| t SDRI | Receive Data Setup Before RSCLKx 1 | 9.5 |  | 9.0 | ns |  |
+| t HDRI | Receive Data Hold After RSCLKx 1 | 0.0 |  | 0.0 |  | ns |
+| Switching Characteristics |  |  |  |  |  |  |
+| t DFSI | TFSx/RFSx Delay After TSCLKx/RSCLKx (Internally Generated TFSx/RFSx) 2 |  | 3.0 |  | 3.0 | ns |
+| t HOFSI | TFSx/RFSx Hold After TSCLKx/RSCLKx (Internally Generated TFSx/RFSx) 1 |  1.0 |  |  1.0 |  | ns |
+| t DDTI | Transmit Data Delay After TSCLKx 1 |  | 3.0 |  | 3.0 | ns |
+| t HDTI | Transmit Data Hold After TSCLKx 1 |  2.5 |  |  2.0 |  | ns |
+| t SCLKIW | TSCLKx/RSCLKx Width | 6.0 |  | 4.5 | ns |  |
 
 ## ADSP-BF531/ADSP-BF532/ADSP-BF533
 
@@ -1443,14 +1443,14 @@ Figure 24. Serial Port Start Up with External Clock and Frame Sync
 
 Table 30. Serial Ports-Enable and Three-State
 
-|                     |                                                 | V DDEXT = 1.8V Min   | Max   | V DDEXT = 2.5 V/3.3V Max   |      |
-|---------------------|-------------------------------------------------|----------------------|-------|----------------------------|------|
-| Parameter Switching | Parameter Switching                             |                      |       | Min                        | Unit |
-| Characteristics     | Characteristics                                 |                      |       |                            |      |
-| t DTENE             | Data Enable Delay from External TSCLKx 1        | 0                    |       | 0                          | ns   |
-| t DDTTE             | Data Disable Delay from External TSCLKx 1, 2, 3 |                      | 10.0  | 10.0                       | ns   |
-| t DTENI             | Data Enable Delay from Internal TSCLKx 1        |  2.0                |       |  2.0                      | ns   |
-| t DDTTI             | Data Disable Delay from Internal TSCLKx 1, 2, 3 |                      | 3.0   | 3.0                        | ns   |
+|  |  | V DDEXT = 1.8V Min | Max | V DDEXT = 2.5 V/3.3V Max |  |
+| - | - | - | - | - | - |
+| Parameter Switching | Parameter Switching |  |  | Min | Unit |
+| Characteristics | Characteristics |  |  |  |  |
+| t DTENE | Data Enable Delay from External TSCLKx 1 | 0 |  | 0 | ns |
+| t DDTTE | Data Disable Delay from External TSCLKx 1, 2, 3 |  | 10.0 | 10.0 | ns |
+| t DTENI | Data Enable Delay from Internal TSCLKx 1 |  2.0 |  |  2.0 | ns |
+| t DDTTI | Data Disable Delay from Internal TSCLKx 1, 2, 3 |  | 3.0 | 3.0 | ns |
 
 Figure 25. Enable and Three-State
 
@@ -1458,12 +1458,12 @@ Figure 25. Enable and Three-State
 
 ## Table 31. External Late Frame Sync
 
-|                                                                                             | V DDEXT = 1.8V LQFP/PBGA Packages   | V DDEXT = 1.8V LQFP/PBGA Packages   | V DDEXT = 1.8V CSP_BGA Package   | V DDEXT = 1.8V CSP_BGA Package   | V DDEXT = 2.5 V/3.3V All Packages   | V DDEXT = 2.5 V/3.3V All Packages   |      |
-|---------------------------------------------------------------------------------------------|-------------------------------------|-------------------------------------|----------------------------------|----------------------------------|-------------------------------------|-------------------------------------|------|
-| Parameter                                                                                   | Min                                 | Max                                 | Min                              | Max                              | Min                                 | Max                                 | Unit |
-| Switching Characteristics                                                                   |                                     |                                     |                                  |                                  |                                     |                                     |      |
-| t DDTLFSE DataDelayfromLateExternalTFSxorExternalRFSx in multichannel mode withMCMEN=0 1, 2 |                                     | 10.5                                |                                  | 10.0                             |                                     | 10.0                                | ns   |
-| t DTENLFS Data Enable from Late FS or in multichannelmode withMCMEN=0 1, 2                  | 0                                   |                                     | 0                                |                                  | 0                                   |                                     | ns   |
+|  | V DDEXT = 1.8V LQFP/PBGA Packages | V DDEXT = 1.8V LQFP/PBGA Packages | V DDEXT = 1.8V CSP_BGA Package | V DDEXT = 1.8V CSP_BGA Package | V DDEXT = 2.5 V/3.3V All Packages | V DDEXT = 2.5 V/3.3V All Packages |  |
+| - | - | - | - | - | - | - | - |
+| Parameter | Min | Max | Min | Max | Min | Max | Unit |
+| Switching Characteristics |  |  |  |  |  |  |  |
+| t DDTLFSE DataDelayfromLateExternalTFSxorExternalRFSx in multichannel mode withMCMEN=0 1, 2 |  | 10.5 |  | 10.0 |  | 10.0 | ns |
+| t DTENLFS Data Enable from Late FS or in multichannelmode withMCMEN=0 1, 2 | 0 |  | 0 |  | 0 |  | ns |
 
 Figure 26. External Late Frame Sync
 
@@ -1479,21 +1479,21 @@ Figure 26. External Late Frame Sync
 
 Figure 27. Serial Peripheral Interface (SPI) Port-Master Timing
 
-|                           | V DDEXT = 1.8V LQFP/PBGA Packages               | V DDEXT = 1.8V LQFP/PBGA Packages   | V DDEXT =        | 1.8V CSP_BGAPackage   | 1.8V CSP_BGAPackage   | V DDEXT = 2.5 V/3.3V All Packages   |      |
-|---------------------------|-------------------------------------------------|-------------------------------------|------------------|-----------------------|-----------------------|-------------------------------------|------|
-| Parameter                 | Min                                             | Max                                 | Min              | Max                   | Min                   | Max                                 | Unit |
-| Timing Requirements       | Timing Requirements                             |                                     |                  |                       |                       |                                     |      |
-| t SSPIDM                  | Data Input Valid to SCK Edge (Data Input Setup) | 10.5                                | 9                |                       | 7.5                   |                                     | ns   |
-| t HSPIDM                  | SCK Sampling Edge to Data Input Invalid         | -1.5                                | -1.5             |                       | -1.5                  |                                     | ns   |
-| Switching Characteristics | Switching Characteristics                       |                                     |                  |                       |                       |                                     |      |
-| t SDSCIM                  | SPISELx Low to First SCK Edge                   | 2 × t SCLK - 1.5                    | 2 × t SCLK - 1.5 |                       | 2 × t SCLK - 1.5      |                                     | ns   |
-| t SPICHM                  | Serial Clock High Period                        | 2 × t SCLK - 1.5                    | 2 × t SCLK - 1.5 |                       | 2 × t SCLK - 1.5      |                                     | ns   |
-| t SPICLM                  | Serial Clock Low Period                         | 2 × t SCLK - 1.5                    | 2 × t SCLK - 1.5 |                       | 2 × t SCLK - 1.5      |                                     | ns   |
-| t SPICLK                  | Serial Clock Period                             | 4 × t SCLK - 1.5                    | 4 × t SCLK - 1.5 |                       | 4 × t SCLK - 1.5      |                                     | ns   |
-| t HDSM                    | Last SCK Edge to SPISELx High                   | 2 × t SCLK - 1.5                    | 2 × t SCLK - 1.5 |                       | 2 × t SCLK - 1.5      |                                     | ns   |
-| t SPITDM                  | Sequential Transfer Delay                       | 2 × t SCLK - 1.5                    | 2 × t SCLK - 1.5 |                       | 2 × t SCLK - 1.5      |                                     | ns   |
-| t DDSPIDM                 | SCK Edge to Data Out Valid (Data Out Delay)     | 6                                   |                  | 6                     |                       | 6                                   | ns   |
-| t HDSPIDM                 | SCK Edge to Data Out Invalid (Data Out Hold)    | -1.0                                | -1.0             |                       | -1.0                  |                                     | ns   |
+|  | V DDEXT = 1.8V LQFP/PBGA Packages | V DDEXT = 1.8V LQFP/PBGA Packages | V DDEXT = | 1.8V CSP_BGAPackage | 1.8V CSP_BGAPackage | V DDEXT = 2.5 V/3.3V All Packages |  |
+| - | - | - | - | - | - | - | - |
+| Parameter | Min | Max | Min | Max | Min | Max | Unit |
+| Timing Requirements | Timing Requirements |  |  |  |  |  |  |
+| t SSPIDM | Data Input Valid to SCK Edge (Data Input Setup) | 10.5 | 9 |  | 7.5 |  | ns |
+| t HSPIDM | SCK Sampling Edge to Data Input Invalid | -1.5 | -1.5 |  | -1.5 |  | ns |
+| Switching Characteristics | Switching Characteristics |  |  |  |  |  |  |
+| t SDSCIM | SPISELx Low to First SCK Edge | 2 × t SCLK - 1.5 | 2 × t SCLK - 1.5 |  | 2 × t SCLK - 1.5 |  | ns |
+| t SPICHM | Serial Clock High Period | 2 × t SCLK - 1.5 | 2 × t SCLK - 1.5 |  | 2 × t SCLK - 1.5 |  | ns |
+| t SPICLM | Serial Clock Low Period | 2 × t SCLK - 1.5 | 2 × t SCLK - 1.5 |  | 2 × t SCLK - 1.5 |  | ns |
+| t SPICLK | Serial Clock Period | 4 × t SCLK - 1.5 | 4 × t SCLK - 1.5 |  | 4 × t SCLK - 1.5 |  | ns |
+| t HDSM | Last SCK Edge to SPISELx High | 2 × t SCLK - 1.5 | 2 × t SCLK - 1.5 |  | 2 × t SCLK - 1.5 |  | ns |
+| t SPITDM | Sequential Transfer Delay | 2 × t SCLK - 1.5 | 2 × t SCLK - 1.5 |  | 2 × t SCLK - 1.5 |  | ns |
+| t DDSPIDM | SCK Edge to Data Out Valid (Data Out Delay) | 6 |  | 6 |  | 6 | ns |
+| t HDSPIDM | SCK Edge to Data Out Invalid (Data Out Hold) | -1.0 | -1.0 |  | -1.0 |  | ns |
 
 <!-- image -->
 
@@ -1505,23 +1505,23 @@ Figure 27. Serial Peripheral Interface (SPI) Port-Master Timing
 
 Figure 28. Serial Peripheral Interface (SPI) Port-Slave Timing
 
-|           | V DDEXT = 1.8V LQFP/PBGA Packages               |                 |     | V DDEXT = 1.8V CSP_BGA Package   | V DDEXT = 1.8V CSP_BGA Package   | V DDEXT = 2.5 V/3.3V All Packages   | V DDEXT = 2.5 V/3.3V All Packages   |      |
-|-----------|-------------------------------------------------|-----------------|-----|----------------------------------|----------------------------------|-------------------------------------|-------------------------------------|------|
-| Parameter |                                                 | Min             | Max | Min                              | Max                              | Min                                 | Max                                 | Unit |
-| Timing    | Requirements                                    |                 |     |                                  |                                  |                                     |                                     |      |
-| t SPICHS  | Serial Clock High Period                        | 2 × t SCLK -1.5 |     | 2 × t SCLK -1.5                  |                                  | 2 × t SCLK -1.5                     |                                     | ns   |
-| t SPICLS  | Serial Clock Low Period                         | 2 × t SCLK -1.5 |     | 2 × t SCLK -1.5                  |                                  | 2 × t SCLK -1.5                     |                                     | ns   |
-| t SPICLK  | Serial Clock Period                             | 4 × t SCLK      |     | 4 × t SCLK                       |                                  | 4 × t SCLK                          |                                     | ns   |
-| t HDS     | Last SCK Edge to SPISS Not Asserted             | 2 × t SCLK -1.5 |     | 2 × t SCLK -1.5                  |                                  | 2 × t SCLK -1.5                     |                                     | ns   |
-| t SPITDS  | Sequential Transfer Delay                       | 2 × t SCLK -1.5 |     | 2 × t SCLK -1.5                  |                                  | 2 × t SCLK -1.5                     |                                     | ns   |
-| t SDSCI   | SPISS Assertion to First SCK Edge               | 2 × t SCLK -1.5 |     | 2 × t SCLK -1.5                  |                                  | 2 × t SCLK -1.5                     |                                     | ns   |
-| t SSPID   | Data Input Valid to SCK Edge (Data Input Setup) | 1.6             |     | 1.6                              |                                  | 1.6                                 |                                     | ns   |
-| t HSPID   | SCK Sampling Edge to Data Input Invalid         | 1.6             |     | 1.6                              |                                  | 1.6                                 |                                     | ns   |
-| Switching | Characteristics                                 |                 |     |                                  |                                  |                                     |                                     |      |
-| t DSOE    | SPISS Assertion to Data Out Active              | 0               | 10  | 0                                | 9                                | 0                                   | 8                                   | ns   |
-| t DSDHI   | SPISS Deassertion to Data High Impedance        | 0               | 10  | 0                                | 9                                | 0                                   | 8                                   | ns   |
-| t DDSPID  | SCK Edge to Data Out Valid (Data Out Delay)     |                 | 10  |                                  | 10                               |                                     | 10                                  | ns   |
-| t HDSPID  | SCK Edge to Data Out Invalid (Data Out Hold)    | 0               |     | 0                                |                                  | 0                                   |                                     | ns   |
+|  | V DDEXT = 1.8V LQFP/PBGA Packages |  |  | V DDEXT = 1.8V CSP_BGA Package | V DDEXT = 1.8V CSP_BGA Package | V DDEXT = 2.5 V/3.3V All Packages | V DDEXT = 2.5 V/3.3V All Packages |  |
+| - | - | - | - | - | - | - | - | - |
+| Parameter |  | Min | Max | Min | Max | Min | Max | Unit |
+| Timing | Requirements |  |  |  |  |  |  |  |
+| t SPICHS | Serial Clock High Period | 2 × t SCLK -1.5 |  | 2 × t SCLK -1.5 |  | 2 × t SCLK -1.5 |  | ns |
+| t SPICLS | Serial Clock Low Period | 2 × t SCLK -1.5 |  | 2 × t SCLK -1.5 |  | 2 × t SCLK -1.5 |  | ns |
+| t SPICLK | Serial Clock Period | 4 × t SCLK |  | 4 × t SCLK |  | 4 × t SCLK |  | ns |
+| t HDS | Last SCK Edge to SPISS Not Asserted | 2 × t SCLK -1.5 |  | 2 × t SCLK -1.5 |  | 2 × t SCLK -1.5 |  | ns |
+| t SPITDS | Sequential Transfer Delay | 2 × t SCLK -1.5 |  | 2 × t SCLK -1.5 |  | 2 × t SCLK -1.5 |  | ns |
+| t SDSCI | SPISS Assertion to First SCK Edge | 2 × t SCLK -1.5 |  | 2 × t SCLK -1.5 |  | 2 × t SCLK -1.5 |  | ns |
+| t SSPID | Data Input Valid to SCK Edge (Data Input Setup) | 1.6 |  | 1.6 |  | 1.6 |  | ns |
+| t HSPID | SCK Sampling Edge to Data Input Invalid | 1.6 |  | 1.6 |  | 1.6 |  | ns |
+| Switching | Characteristics |  |  |  |  |  |  |  |
+| t DSOE | SPISS Assertion to Data Out Active | 0 | 10 | 0 | 9 | 0 | 8 | ns |
+| t DSDHI | SPISS Deassertion to Data High Impedance | 0 | 10 | 0 | 9 | 0 | 8 | ns |
+| t DDSPID | SCK Edge to Data Out Valid (Data Out Delay) |  | 10 |  | 10 |  | 10 | ns |
+| t HDSPID | SCK Edge to Data Out Invalid (Data Out Hold) | 0 |  | 0 |  | 0 |  | ns |
 
 <!-- image -->
 
@@ -1533,13 +1533,13 @@ Figure 28. Serial Peripheral Interface (SPI) Port-Slave Timing
 
 Figure 29. GPIO Cycle Timing
 
-|                                          | V DDEXT = 1.8V   | V DDEXT = 1.8V   | V DDEXT = 2.5 V/3.3V   | V DDEXT = 2.5 V/3.3V   |      |
-|------------------------------------------|------------------|------------------|------------------------|------------------------|------|
-| Parameter                                | Min              | Max              | Min                    | Max                    | Unit |
-| Timing Requirement                       |                  |                  |                        |                        |      |
-| t WFI GPIO Input Pulse Width             | t SCLK + 1       |                  | t SCLK + 1             |                        | ns   |
-| Switching Characteristic                 |                  |                  |                        |                        |      |
-| t GPOD GPIO Output Delay from CLKOUT Low |                  | 6                |                        | 6                      | ns   |
+|  | V DDEXT = 1.8V | V DDEXT = 1.8V | V DDEXT = 2.5 V/3.3V | V DDEXT = 2.5 V/3.3V |  |
+| - | - | - | - | - | - |
+| Parameter | Min | Max | Min | Max | Unit |
+| Timing Requirement |  |  |  |  |  |
+| t WFI GPIO Input Pulse Width | t SCLK + 1 |  | t SCLK + 1 |  | ns |
+| Switching Characteristic |  |  |  |  |  |
+| t GPOD GPIO Output Delay from CLKOUT Low |  | 6 |  | 6 | ns |
 
 <!-- image -->
 
@@ -1555,10 +1555,10 @@ Table 35 and Figure 30 describe timer clock timing.
 
 Figure 30. Timer Clock Timing
 
-| Parameter                                           | Min   | Max   | Unit   |
-|-----------------------------------------------------|-------|-------|--------|
-| Switching Characteristic                            |       |       |        |
-| t TODP Timer Output Update Delay After PPI_CLK High |       | 12    | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Switching Characteristic |  |  |  |
+| t TODP Timer Output Update Delay After PPI_CLK High |  | 12 | ns |
 
 <!-- image -->
 
@@ -1568,17 +1568,17 @@ Table 36 and Figure 31 describe timer expired operations. The input signal is as
 
 ## Table 36. Timer Cycle Timing
 
-|                                                   | V DDEXT = 1.8V   | V DDEXT = 1.8V     | V DDEXT = 2.5 V/3.3V   | V DDEXT = 2.5 V/3.3V   |      |
-|---------------------------------------------------|------------------|--------------------|------------------------|------------------------|------|
-| Parameter                                         | Min              | Max                | Min                    | Max                    | Unit |
-| Timing Characteristics                            |                  |                    |                        |                        |      |
-| t WL Timer Pulse Width Low 1                      | 1 × t SCLK       |                    | 1 × t SCLK             |                        | ns   |
-| t WH Timer Pulse Width High 1                     | 1 × t SCLK       |                    | 1 × t SCLK             |                        | ns   |
-| t TIS Timer Input Setup Time Before CLKOUT Low 2  | 8.0              |                    | 6.5                    |                        | ns   |
-| t TIH Timer Input Hold Time After CLKOUT Low 2    | 1.5              |                    | 1.5                    |                        | ns   |
-| Switching Characteristic s                        |                  |                    |                        |                        |      |
-| t HTO Timer Pulse Width Output                    | 1 × t SCLK       | (2 32 -1) × t SCLK | 1 × t SCLK             | (2 32 -1) × t SCLK     | ns   |
-| t TOD Timer Output Update Delay After CLKOUT High |                  | 7.5                |                        | 6.5                    | ns   |
+|  | V DDEXT = 1.8V | V DDEXT = 1.8V | V DDEXT = 2.5 V/3.3V | V DDEXT = 2.5 V/3.3V |  |
+| - | - | - | - | - | - |
+| Parameter | Min | Max | Min | Max | Unit |
+| Timing Characteristics |  |  |  |  |  |
+| t WL Timer Pulse Width Low 1 | 1 × t SCLK |  | 1 × t SCLK |  | ns |
+| t WH Timer Pulse Width High 1 | 1 × t SCLK |  | 1 × t SCLK |  | ns |
+| t TIS Timer Input Setup Time Before CLKOUT Low 2 | 8.0 |  | 6.5 |  | ns |
+| t TIH Timer Input Hold Time After CLKOUT Low 2 | 1.5 |  | 1.5 |  | ns |
+| Switching Characteristic s |  |  |  |  |  |
+| t HTO Timer Pulse Width Output | 1 × t SCLK | (2 32 -1) × t SCLK | 1 × t SCLK | (2 32 -1) × t SCLK | ns |
+| t TOD Timer Output Update Delay After CLKOUT High |  | 7.5 |  | 6.5 | ns |
 
 Figure 31. Timer PWM\_OUT Cycle Timing
 
@@ -1592,19 +1592,19 @@ Figure 31. Timer PWM\_OUT Cycle Timing
 
 ## Table 37. JTAG Port Timing
 
-|                           |                                             | V DDEXT = 1.8V   | V DDEXT = 1.8V   | V DDEXT = 2.5 V/3.3V   | V DDEXT = 2.5 V/3.3V   |
-|---------------------------|---------------------------------------------|------------------|------------------|------------------------|------------------------|
-| Parameter                 |                                             | Min              | Max              | Min                    | Unit                   |
-| Timing Requirements       | Timing Requirements                         |                  |                  |                        |                        |
-| t TCK                     | TCK Period                                  | 20               |                  | 20                     | ns                     |
-| t STAP                    | TDI, TMS Setup Before TCK High              | 4                |                  | 4                      | ns                     |
-| t HTAP                    | TDI, TMS Hold After TCK High                | 4                |                  | 4                      | ns                     |
-| t SSYS                    | System Inputs Setup Before TCK High 1       | 4                |                  | 4                      | ns                     |
-| t HSYS                    | System Inputs Hold After TCK High 1         | 5                |                  | 5                      | ns                     |
-| t TRSTW                   | TRST Pulse Width 2 (Measured in TCK Cycles) | 4                |                  | 4                      | TCK                    |
-| Switching Characteristics | Switching Characteristics                   |                  |                  |                        |                        |
-| t DTDO                    | TDO Delay from TCK Low                      |                  | 10               |                        | ns                     |
-| t DSYS                    | System Outputs Delay After TCK Low 3        | 0                | 12               | 0                      | ns                     |
+|  |  | V DDEXT = 1.8V | V DDEXT = 1.8V | V DDEXT = 2.5 V/3.3V | V DDEXT = 2.5 V/3.3V |
+| - | - | - | - | - | - |
+| Parameter |  | Min | Max | Min | Unit |
+| Timing Requirements | Timing Requirements |  |  |  |  |
+| t TCK | TCK Period | 20 |  | 20 | ns |
+| t STAP | TDI, TMS Setup Before TCK High | 4 |  | 4 | ns |
+| t HTAP | TDI, TMS Hold After TCK High | 4 |  | 4 | ns |
+| t SSYS | System Inputs Setup Before TCK High 1 | 4 |  | 4 | ns |
+| t HSYS | System Inputs Hold After TCK High 1 | 5 |  | 5 | ns |
+| t TRSTW | TRST Pulse Width 2 (Measured in TCK Cycles) | 4 |  | 4 | TCK |
+| Switching Characteristics | Switching Characteristics |  |  |  |  |
+| t DTDO | TDO Delay from TCK Low |  | 10 |  | ns |
+| t DSYS | System Outputs Delay After TCK Low 3 | 0 | 12 | 0 | ns |
 
 Figure 32. JTAG Port Timing
 
@@ -1822,38 +1822,38 @@ In Table 38 through Table 40, airflow measurements comply with JEDEC standards J
 
 Thermal resistance  JA in Table 38 through Table 40 is the figure of merit relating to performance of the package and board in a convective environment.  JMA represents the thermal resistance under two conditions of airflow.  JT represents the correlation between TJ and TCASE .
 
-| Parameter   | Condition            |   Typical | Unit   |
-|-------------|----------------------|-----------|--------|
-|  JA        | 0 Linear m/s Airflow |     27.1  | ° C/W  |
-|  JMA       | 1 Linear m/s Airflow |     23.85 | ° C/W  |
-|  JMA       | 2 Linear m/s Airflow |     22.7  | ° C/W  |
-|  JC        | Not Applicable       |      7.26 | ° C/W  |
-|  JT        | 0 Linear m/s Airflow |      0.14 | ° C/W  |
-|  JT        | 1 Linear m/s Airflow |      0.26 | ° C/W  |
-|  JT        | 2 Linear m/s Airflow |      0.35 | ° C/W  |
+| Parameter | Condition | Typical | Unit |
+| - | - | - | - |
+|  JA | 0 Linear m/s Airflow | 27.1 | ° C/W |
+|  JMA | 1 Linear m/s Airflow | 23.85 | ° C/W |
+|  JMA | 2 Linear m/s Airflow | 22.7 | ° C/W |
+|  JC | Not Applicable | 7.26 | ° C/W |
+|  JT | 0 Linear m/s Airflow | 0.14 | ° C/W |
+|  JT | 1 Linear m/s Airflow | 0.26 | ° C/W |
+|  JT | 2 Linear m/s Airflow | 0.35 | ° C/W |
 
 Table 39. Thermal Characteristics for ST-176-1 Package
 
-| Parameter   | Condition            |   Typical | Unit   |
-|-------------|----------------------|-----------|--------|
-|  JA        | 0 Linear m/s Airflow |     34.9  | ° C/W  |
-|  JMA       | 1 Linear m/s Airflow |     33    | ° C/W  |
-|  JMA       | 2 Linear m/s Airflow |     32    | ° C/W  |
-|  JT        | 0 Linear m/s Airflow |      0.5  | ° C/W  |
-|  JT        | 1 Linear m/s Airflow |      0.75 | ° C/W  |
-|  JT        | 2 Linear m/s Airflow |      1    | ° C/W  |
+| Parameter | Condition | Typical | Unit |
+| - | - | - | - |
+|  JA | 0 Linear m/s Airflow | 34.9 | ° C/W |
+|  JMA | 1 Linear m/s Airflow | 33 | ° C/W |
+|  JMA | 2 Linear m/s Airflow | 32 | ° C/W |
+|  JT | 0 Linear m/s Airflow | 0.5 | ° C/W |
+|  JT | 1 Linear m/s Airflow | 0.75 | ° C/W |
+|  JT | 2 Linear m/s Airflow | 1 | ° C/W |
 
 Table 40. Thermal Characteristics for B-169 Package
 
-| Parameter   | Condition            |   Typical | Unit   |
-|-------------|----------------------|-----------|--------|
-|  JA        | 0 Linear m/s Airflow |     22.8  | ° C/W  |
-|  JMA       | 1 Linear m/s Airflow |     20.3  | ° C/W  |
-|  JMA       | 2 Linear m/s Airflow |     19.3  | ° C/W  |
-|  JC        | Not Applicable       |     10.39 | ° C/W  |
-|  JT        | 0 Linear m/s Airflow |      0.59 | ° C/W  |
-|  JT        | 1 Linear m/s Airflow |      0.88 | ° C/W  |
-|  JT        | 2 Linear m/s Airflow |      1.37 | ° C/W  |
+| Parameter | Condition | Typical | Unit |
+| - | - | - | - |
+|  JA | 0 Linear m/s Airflow | 22.8 | ° C/W |
+|  JMA | 1 Linear m/s Airflow | 20.3 | ° C/W |
+|  JMA | 2 Linear m/s Airflow | 19.3 | ° C/W |
+|  JC | Not Applicable | 10.39 | ° C/W |
+|  JT | 0 Linear m/s Airflow | 0.59 | ° C/W |
+|  JT | 1 Linear m/s Airflow | 0.88 | ° C/W |
+|  JT | 2 Linear m/s Airflow | 1.37 | ° C/W |
 
 ## ADSP-BF531/ADSP-BF532/ADSP-BF533
 
@@ -1863,95 +1863,95 @@ Table 41 lists the CSP\_BGA ball assignment by signal. Table 42 on Page 51 lists
 
 Table 41. 160-Ball CSP\_BGA Ball Assignment (Alphabetical by Signal)
 
-| Signal   | Ball No.   | Signal   | Ball No.   | Signal   | Ball No.   | Signal   | Ball No.   |
-|----------|------------|----------|------------|----------|------------|----------|------------|
-| ABE0     | H13        | DATA4    | N8         | GND      | L6         | SCK      | D1         |
-| ABE1     | H12        | DATA5    | P8         | GND      | L8         | SCKE     | B13        |
-| ADDR1    | J14        | DATA6    | M7         | GND      | L10        | SMS      | C13        |
-| ADDR2    | K14        | DATA7    | N7         | GND      | M4         | SRAS     | D13        |
-| ADDR3    | L14        | DATA8    | P7         | GND      | M10        | SWE      | D12        |
-| ADDR4    | J13        | DATA9    | M6         | GND      | P14        | TCK      | P2         |
-| ADDR5    | K13        | DATA10   | N6         | MISO     | E2         | TDI      | M3         |
-| ADDR6    | L13        | DATA11   | P6         | MOSI     | D3         | TDO      | N3         |
-| ADDR7    | K12        | DATA12   | M5         | NMI      | B10        | TFS0     | H3         |
-| ADDR8    | L12        | DATA13   | N5         | PF0      | D2         | TFS1     | E1         |
-| ADDR9    | M12        | DATA14   | P5         | PF1      | C1         | TMR0     | L2         |
-| ADDR10   | M13        | DATA15   | P4         | PF2      | C2         | TMR1     | M1         |
-| ADDR11   | M14        | DR0PRI   | K1         | PF3      | C3         | TMR2     | K2         |
-| ADDR12   | N14        | DR0SEC   | J2         | PF4      | B1         | TMS      | N2         |
-| ADDR13   | N13        | DR1PRI   | G3         | PF5      | B2         | TRST     | N1         |
-| ADDR14   | N12        | DR1SEC   | F3         | PF6      | B3         | TSCLK0   | J1         |
-| ADDR15   | M11        | DT0PRI   | H1         | PF7      | B4         | TSCLK1   | F1         |
-| ADDR16   | N11        | DT0SEC   | H2         | PF8      | A2         | TX       | K3         |
-| ADDR17   | P13        | DT1PRI   | F2         | PF9      | A3         | V DDEXT  | A1         |
-| ADDR18   | P12        | DT1SEC   | E3         | PF10     | A4         | V DDEXT  | C7         |
-| ADDR19   | P11        | EMU      | M2         | PF11     | A5         | V DDEXT  | C12        |
-| AMS0     | E14        | GND      | A10        | PF12     | B5         | V DDEXT  | D5         |
-| AMS1     | F14        | GND      | A14        | PF13     | B6         | V DDEXT  | D9         |
-| AMS2     | F13        | GND      | B11        | PF14     | A6         | V DDEXT  | F12        |
-| AMS3     | G12        | GND      | C4         | PF15     | C6         | V DDEXT  | G4         |
-| AOE      | G13        | GND      | C5         | PPI_CLK  | C9         | V DDEXT  | J4         |
-| ARDY     | E13        | GND      | C11        | PPI0     | C8         | V DDEXT  | J12        |
-| ARE      | G14        | GND      | D4         | PPI1     | B8         | V DDEXT  | L7         |
-| AWE      | H14        | GND      | D7         | PPI2     | A7         | V DDEXT  | L11        |
-| BG       | P10        | GND      | D8         | PPI3     | B7         | V DDEXT  | P1         |
-| BGH      | N10        | GND      | D10        | RESET    | C10        | V DDINT  | D6         |
-| BMODE0   | N4         | GND      | D11        | RFS0     | J3         | V DDINT  | E4         |
-| BMODE1   | P3         | GND      | F4         | RFS1     | G2         | V DDINT  | E11        |
-| BR       | D14        | GND      | F11        | RSCLK0   | L1         | V DDINT  | J11        |
-| CLKIN    | A12        | GND      | G11        | RSCLK1   | G1         | V DDINT  | L4         |
-| CLKOUT   | B14        | GND      | H4         | RTXI     | A9         | V DDINT  | L9         |
-| DATA0    | M9         | GND      | H11        | RTXO     | A8         | V DDRTC  | B9         |
-| DATA1    | N9         | GND      | K4         | RX       | L3         | VROUT0   | A13        |
-| DATA2    | P9         | GND      | K11        | SA10     | E12        | VROUT1   | B12        |
-| DATA3    | M8         | GND      | L5         | SCAS     | C14        | XTAL     | A11        |
+| Signal | Ball No. | Signal | Ball No. | Signal | Ball No. | Signal | Ball No. |
+| - | - | - | - | - | - | - | - |
+| ABE0 | H13 | DATA4 | N8 | GND | L6 | SCK | D1 |
+| ABE1 | H12 | DATA5 | P8 | GND | L8 | SCKE | B13 |
+| ADDR1 | J14 | DATA6 | M7 | GND | L10 | SMS | C13 |
+| ADDR2 | K14 | DATA7 | N7 | GND | M4 | SRAS | D13 |
+| ADDR3 | L14 | DATA8 | P7 | GND | M10 | SWE | D12 |
+| ADDR4 | J13 | DATA9 | M6 | GND | P14 | TCK | P2 |
+| ADDR5 | K13 | DATA10 | N6 | MISO | E2 | TDI | M3 |
+| ADDR6 | L13 | DATA11 | P6 | MOSI | D3 | TDO | N3 |
+| ADDR7 | K12 | DATA12 | M5 | NMI | B10 | TFS0 | H3 |
+| ADDR8 | L12 | DATA13 | N5 | PF0 | D2 | TFS1 | E1 |
+| ADDR9 | M12 | DATA14 | P5 | PF1 | C1 | TMR0 | L2 |
+| ADDR10 | M13 | DATA15 | P4 | PF2 | C2 | TMR1 | M1 |
+| ADDR11 | M14 | DR0PRI | K1 | PF3 | C3 | TMR2 | K2 |
+| ADDR12 | N14 | DR0SEC | J2 | PF4 | B1 | TMS | N2 |
+| ADDR13 | N13 | DR1PRI | G3 | PF5 | B2 | TRST | N1 |
+| ADDR14 | N12 | DR1SEC | F3 | PF6 | B3 | TSCLK0 | J1 |
+| ADDR15 | M11 | DT0PRI | H1 | PF7 | B4 | TSCLK1 | F1 |
+| ADDR16 | N11 | DT0SEC | H2 | PF8 | A2 | TX | K3 |
+| ADDR17 | P13 | DT1PRI | F2 | PF9 | A3 | V DDEXT | A1 |
+| ADDR18 | P12 | DT1SEC | E3 | PF10 | A4 | V DDEXT | C7 |
+| ADDR19 | P11 | EMU | M2 | PF11 | A5 | V DDEXT | C12 |
+| AMS0 | E14 | GND | A10 | PF12 | B5 | V DDEXT | D5 |
+| AMS1 | F14 | GND | A14 | PF13 | B6 | V DDEXT | D9 |
+| AMS2 | F13 | GND | B11 | PF14 | A6 | V DDEXT | F12 |
+| AMS3 | G12 | GND | C4 | PF15 | C6 | V DDEXT | G4 |
+| AOE | G13 | GND | C5 | PPI_CLK | C9 | V DDEXT | J4 |
+| ARDY | E13 | GND | C11 | PPI0 | C8 | V DDEXT | J12 |
+| ARE | G14 | GND | D4 | PPI1 | B8 | V DDEXT | L7 |
+| AWE | H14 | GND | D7 | PPI2 | A7 | V DDEXT | L11 |
+| BG | P10 | GND | D8 | PPI3 | B7 | V DDEXT | P1 |
+| BGH | N10 | GND | D10 | RESET | C10 | V DDINT | D6 |
+| BMODE0 | N4 | GND | D11 | RFS0 | J3 | V DDINT | E4 |
+| BMODE1 | P3 | GND | F4 | RFS1 | G2 | V DDINT | E11 |
+| BR | D14 | GND | F11 | RSCLK0 | L1 | V DDINT | J11 |
+| CLKIN | A12 | GND | G11 | RSCLK1 | G1 | V DDINT | L4 |
+| CLKOUT | B14 | GND | H4 | RTXI | A9 | V DDINT | L9 |
+| DATA0 | M9 | GND | H11 | RTXO | A8 | V DDRTC | B9 |
+| DATA1 | N9 | GND | K4 | RX | L3 | VROUT0 | A13 |
+| DATA2 | P9 | GND | K11 | SA10 | E12 | VROUT1 | B12 |
+| DATA3 | M8 | GND | L5 | SCAS | C14 | XTAL | A11 |
 
 ## ADSP-BF531/ADSP-BF532/ADSP-BF533
 
 Table 42. 160-Ball CSP\_BGA Ball Assignment (Numerical by Ball Number)
 
-| Ball No.   | Signal   | Ball No.   | Signal   | Ball No.   | Signal   | Ball No.   | Signal   |
-|------------|----------|------------|----------|------------|----------|------------|----------|
-| A1         | V DDEXT  | C13        | SMS      | H1         | DT0PRI   | M3         | TDI      |
-| A2         | PF8      | C14        | SCAS     | H2         | DT0SEC   | M4         | GND      |
-| A3         | PF9      | D1         | SCK      | H3         | TFS0     | M5         | DATA12   |
-| A4         | PF10     | D2         | PF0      | H4         | GND      | M6         | DATA9    |
-| A5         | PF11     | D3         | MOSI     | H11        | GND      | M7         | DATA6    |
-| A6         | PF14     | D4         | GND      | H12        | ABE1     | M8         | DATA3    |
-| A7         | PPI2     | D5         | V DDEXT  | H13        | ABE0     | M9         | DATA0    |
-| A8         | RTXO     | D6         | V DDINT  | H14        | AWE      | M10        | GND      |
-| A9         | RTXI     | D7         | GND      | J1         | TSCLK0   | M11        | ADDR15   |
-| A10        | GND      | D8         | GND      | J2         | DR0SEC   | M12        | ADDR9    |
-| A11        | XTAL     | D9         | V DDEXT  | J3         | RFS0     | M13        | ADDR10   |
-| A12        | CLKIN    | D10        | GND      | J4         | V DDEXT  | M14        | ADDR11   |
-| A13        | VROUT0   | D11        | GND      | J11        | V DDINT  | N1         | TRST     |
-| A14        | GND      | D12        | SWE      | J12        | V DDEXT  | N2         | TMS      |
-| B1         | PF4      | D13        | SRAS     | J13        | ADDR4    | N3         | TDO      |
-| B2         | PF5      | D14        | BR       | J14        | ADDR1    | N4         | BMODE0   |
-| B3         | PF6      | E1         | TFS1     | K1         | DR0PRI   | N5         | DATA13   |
-| B4         | PF7      | E2         | MISO     | K2         | TMR2     | N6         | DATA10   |
-| B5         | PF12     | E3         | DT1SEC   | K3         | TX       | N7         | DATA7    |
-| B6         | PF13     | E4         | V DDINT  | K4         | GND      | N8         | DATA4    |
-| B7         | PPI3     | E11        | V DDINT  | K11        | GND      | N9         | DATA1    |
-| B8         | PPI1     | E12        | SA10     | K12        | ADDR7    | N10        | BGH      |
-| B9         | V DDRTC  | E13        | ARDY     | K13        | ADDR5    | N11        | ADDR16   |
-| B10        | NMI      | E14        | AMS0     | K14        | ADDR2    | N12        | ADDR14   |
-| B11        | GND      | F1         | TSCLK1   | L1         | RSCLK0   | N13        | ADDR13   |
-| B12        | VROUT1   | F2         | DT1PRI   | L2         | TMR0     | N14        | ADDR12   |
-| B13        | SCKE     | F3         | DR1SEC   | L3         | RX       | P1         | V DDEXT  |
-| B14        | CLKOUT   | F4         | GND      | L4         | V DDINT  | P2         | TCK      |
-| C1         | PF1      | F11        | GND      | L5         | GND      | P3         | BMODE1   |
-| C2         | PF2      | F12        | V DDEXT  | L6         | GND      | P4         | DATA15   |
-| C3         | PF3      | F13        | AMS2     | L7         | V DDEXT  | P5         | DATA14   |
-| C4         | GND      | F14        | AMS1     | L8         | GND      | P6         | DATA11   |
-| C5         | GND      | G1         | RSCLK1   | L9         | V DDINT  | P7         | DATA8    |
-| C6         | PF15     | G2         | RFS1     | L10        | GND      | P8         | DATA5    |
-| C7         | V DDEXT  | G3         | DR1PRI   | L11        | V DDEXT  | P9         | DATA2    |
-| C8         | PPI0     | G4         | V DDEXT  | L12        | ADDR8    | P10        | BG       |
-| C9         | PPI_CLK  | G11        | GND      | L13        | ADDR6    | P11        | ADDR19   |
-| C10        | RESET    | G12        | AMS3     | L14        | ADDR3    | P12        | ADDR18   |
-| C11        | GND      | G13        | AOE      | M1         | TMR1     | P13        | ADDR17   |
-| C12        | V DDEXT  | G14        | ARE      | M2         | EMU      | P14        | GND      |
+| Ball No. | Signal | Ball No. | Signal | Ball No. | Signal | Ball No. | Signal |
+| - | - | - | - | - | - | - | - |
+| A1 | V DDEXT | C13 | SMS | H1 | DT0PRI | M3 | TDI |
+| A2 | PF8 | C14 | SCAS | H2 | DT0SEC | M4 | GND |
+| A3 | PF9 | D1 | SCK | H3 | TFS0 | M5 | DATA12 |
+| A4 | PF10 | D2 | PF0 | H4 | GND | M6 | DATA9 |
+| A5 | PF11 | D3 | MOSI | H11 | GND | M7 | DATA6 |
+| A6 | PF14 | D4 | GND | H12 | ABE1 | M8 | DATA3 |
+| A7 | PPI2 | D5 | V DDEXT | H13 | ABE0 | M9 | DATA0 |
+| A8 | RTXO | D6 | V DDINT | H14 | AWE | M10 | GND |
+| A9 | RTXI | D7 | GND | J1 | TSCLK0 | M11 | ADDR15 |
+| A10 | GND | D8 | GND | J2 | DR0SEC | M12 | ADDR9 |
+| A11 | XTAL | D9 | V DDEXT | J3 | RFS0 | M13 | ADDR10 |
+| A12 | CLKIN | D10 | GND | J4 | V DDEXT | M14 | ADDR11 |
+| A13 | VROUT0 | D11 | GND | J11 | V DDINT | N1 | TRST |
+| A14 | GND | D12 | SWE | J12 | V DDEXT | N2 | TMS |
+| B1 | PF4 | D13 | SRAS | J13 | ADDR4 | N3 | TDO |
+| B2 | PF5 | D14 | BR | J14 | ADDR1 | N4 | BMODE0 |
+| B3 | PF6 | E1 | TFS1 | K1 | DR0PRI | N5 | DATA13 |
+| B4 | PF7 | E2 | MISO | K2 | TMR2 | N6 | DATA10 |
+| B5 | PF12 | E3 | DT1SEC | K3 | TX | N7 | DATA7 |
+| B6 | PF13 | E4 | V DDINT | K4 | GND | N8 | DATA4 |
+| B7 | PPI3 | E11 | V DDINT | K11 | GND | N9 | DATA1 |
+| B8 | PPI1 | E12 | SA10 | K12 | ADDR7 | N10 | BGH |
+| B9 | V DDRTC | E13 | ARDY | K13 | ADDR5 | N11 | ADDR16 |
+| B10 | NMI | E14 | AMS0 | K14 | ADDR2 | N12 | ADDR14 |
+| B11 | GND | F1 | TSCLK1 | L1 | RSCLK0 | N13 | ADDR13 |
+| B12 | VROUT1 | F2 | DT1PRI | L2 | TMR0 | N14 | ADDR12 |
+| B13 | SCKE | F3 | DR1SEC | L3 | RX | P1 | V DDEXT |
+| B14 | CLKOUT | F4 | GND | L4 | V DDINT | P2 | TCK |
+| C1 | PF1 | F11 | GND | L5 | GND | P3 | BMODE1 |
+| C2 | PF2 | F12 | V DDEXT | L6 | GND | P4 | DATA15 |
+| C3 | PF3 | F13 | AMS2 | L7 | V DDEXT | P5 | DATA14 |
+| C4 | GND | F14 | AMS1 | L8 | GND | P6 | DATA11 |
+| C5 | GND | G1 | RSCLK1 | L9 | V DDINT | P7 | DATA8 |
+| C6 | PF15 | G2 | RFS1 | L10 | GND | P8 | DATA5 |
+| C7 | V DDEXT | G3 | DR1PRI | L11 | V DDEXT | P9 | DATA2 |
+| C8 | PPI0 | G4 | V DDEXT | L12 | ADDR8 | P10 | BG |
+| C9 | PPI_CLK | G11 | GND | L13 | ADDR6 | P11 | ADDR19 |
+| C10 | RESET | G12 | AMS3 | L14 | ADDR3 | P12 | ADDR18 |
+| C11 | GND | G13 | AOE | M1 | TMR1 | P13 | ADDR17 |
+| C12 | V DDEXT | G14 | ARE | M2 | EMU | P14 | GND |
 
 ## ADSP-BF531/ADSP-BF532/ADSP-BF533
 
@@ -1973,95 +1973,95 @@ Table 43 lists the PBGA ball assignment by signal. Table 44 on Page 54 lists the
 
 Table 43. 169-Ball PBGA Ball Assignment (Alphabetical by Signal)
 
-| Signal   | Ball No.   | Signal   | Ball No.   | Signal   | Ball No.   | Signal   | Ball No.   | Signal   | Ball No.   |
-|----------|------------|----------|------------|----------|------------|----------|------------|----------|------------|
-| ABE0     | H16        | DATA4    | U12        | GND      | K9         | RTXI     | A10        | V DDEXT  | K6         |
-| ABE1     | H17        | DATA5    | U11        | GND      | K10        | RTXO     | A11        | V DDEXT  | L6         |
-| ADDR1    | J16        | DATA6    | T10        | GND      | K11        | RX       | T1         | V DDEXT  | M6         |
-| ADDR2    | J17        | DATA7    | U10        | GND      | L7         | SA10     | B15        | V DDEXT  | M7         |
-| ADDR3    | K16        | DATA8    | T9         | GND      | L8         | SCAS     | A16        | V DDEXT  | M8         |
-| ADDR4    | K17        | DATA9    | U9         | GND      | L9         | SCK      | D1         | V DDEXT  | T2         |
-| ADDR5    | L16        | DATA10   | T8         | GND      | L10        | SCKE     | B14        | VROUT0   | B12        |
-| ADDR6    | L17        | DATA11   | U8         | GND      | L11        | SMS      | A17        | VROUT1   | B13        |
-| ADDR7    | M16        | DATA12   | U7         | GND      | M9         | SRAS     | A15        | XTAL     | A13        |
-| ADDR8    | M17        | DATA13   | T7         | GND      | T16        | SWE      | B17        |          |            |
-| ADDR9    | N17        | DATA14   | U6         | MISO     | E2         | TCK      | U4         |          |            |
-| ADDR10   | N16        | DATA15   | T6         | MOSI     | E1         | TDI      | U3         |          |            |
-| ADDR11   | P17        | DR0PRI   | M2         | NMI      | B11        | TDO      | T4         |          |            |
-| ADDR12   | P16        | DR0SEC   | M1         | PF0      | D2         | TFS0     | L1         |          |            |
-| ADDR13   | R17        | DR1PRI   | H1         | PF1      | C1         | TFS1     | G2         |          |            |
-| ADDR14   | R16        | DR1SEC   | H2         | PF2      | B1         | TMR0     | R1         |          |            |
-| ADDR15   | T17        | DT0PRI   | K2         | PF3      | C2         | TMR1     | P2         |          |            |
-| ADDR16   | U15        | DT0SEC   | K1         | PF4      | A1         | TMR2     | P1         |          |            |
-| ADDR17   | T15        | DT1PRI   | F1         | PF5      | A2         | TMS      | T3         |          |            |
-| ADDR18   | U16        | DT1SEC   | F2         | PF6      | B3         | TRST     | U2         |          |            |
-| ADDR19   | T14        | EMU      | U1         | PF7      | A3         | TSCLK0   | L2         |          |            |
-| AMS0     | D17        | GND      | B16        | PF8      | B4         | TSCLK1   | G1         |          |            |
-| AMS1     | E16        | GND      | F11        | PF9      | A4         | TX       | R2         |          |            |
-| AMS2     | E17        | GND      | G7         | PF10     | B5         | VDD      | F12        |          |            |
-| AMS3     | F16        | GND      | G8         | PF11     | A5         | VDD      | G12        |          |            |
-| AOE      | F17        | GND      | G9         | PF12     | A6         | VDD      | H12        |          |            |
-| ARDY     | C16        | GND      | G10        | PF13     | B6         | VDD      | J12        |          |            |
-| ARE      | G16        | GND      | G11        | PF14     | A7         | VDD      | K12        |          |            |
-| AWE      | G17        | GND      | H7         | PF15     | B7         | VDD      | L12        |          |            |
-| BG       | T13        | GND      | H8         | PPI_CLK  | B10        | VDD      | M10        |          |            |
-| BGH      | U17        | GND      | H9         | PPI0     | B9         | VDD      | M11        |          |            |
-| BMODE0   | U5         | GND      | H10        | PPI1     | A9         | VDD      | M12        |          |            |
-| BMODE1   | T5         | GND      | H11        | PPI2     | B8         | V DDEXT  | B2         |          |            |
-| BR       | C17        | GND      | J7         | PPI3     | A8         | V DDEXT  | F6         |          |            |
-| CLKIN    | A14        | GND      | J8         | RESET    | A12        | V DDEXT  | F7         |          |            |
-| CLKOUT   | D16        | GND      | J9         | RFS0     | N1         | V DDEXT  | F8         |          |            |
-| DATA0    | U14        | GND      | J10        | RFS1     | J1         | V DDEXT  | F9         |          |            |
-| DATA1    | T12        | GND      | J11        | RSCLK0   | N2         | V DDEXT  | G6         |          |            |
-| DATA2    | U13        | GND      | K7         | RSCLK1   | J2         | V DDEXT  | H6         |          |            |
-| DATA3    | T11        | GND      | K8         | RTCVDD   | F10        | V DDEXT  | J6         |          |            |
+| Signal | Ball No. | Signal | Ball No. | Signal | Ball No. | Signal | Ball No. | Signal | Ball No. |
+| - | - | - | - | - | - | - | - | - | - |
+| ABE0 | H16 | DATA4 | U12 | GND | K9 | RTXI | A10 | V DDEXT | K6 |
+| ABE1 | H17 | DATA5 | U11 | GND | K10 | RTXO | A11 | V DDEXT | L6 |
+| ADDR1 | J16 | DATA6 | T10 | GND | K11 | RX | T1 | V DDEXT | M6 |
+| ADDR2 | J17 | DATA7 | U10 | GND | L7 | SA10 | B15 | V DDEXT | M7 |
+| ADDR3 | K16 | DATA8 | T9 | GND | L8 | SCAS | A16 | V DDEXT | M8 |
+| ADDR4 | K17 | DATA9 | U9 | GND | L9 | SCK | D1 | V DDEXT | T2 |
+| ADDR5 | L16 | DATA10 | T8 | GND | L10 | SCKE | B14 | VROUT0 | B12 |
+| ADDR6 | L17 | DATA11 | U8 | GND | L11 | SMS | A17 | VROUT1 | B13 |
+| ADDR7 | M16 | DATA12 | U7 | GND | M9 | SRAS | A15 | XTAL | A13 |
+| ADDR8 | M17 | DATA13 | T7 | GND | T16 | SWE | B17 |  |  |
+| ADDR9 | N17 | DATA14 | U6 | MISO | E2 | TCK | U4 |  |  |
+| ADDR10 | N16 | DATA15 | T6 | MOSI | E1 | TDI | U3 |  |  |
+| ADDR11 | P17 | DR0PRI | M2 | NMI | B11 | TDO | T4 |  |  |
+| ADDR12 | P16 | DR0SEC | M1 | PF0 | D2 | TFS0 | L1 |  |  |
+| ADDR13 | R17 | DR1PRI | H1 | PF1 | C1 | TFS1 | G2 |  |  |
+| ADDR14 | R16 | DR1SEC | H2 | PF2 | B1 | TMR0 | R1 |  |  |
+| ADDR15 | T17 | DT0PRI | K2 | PF3 | C2 | TMR1 | P2 |  |  |
+| ADDR16 | U15 | DT0SEC | K1 | PF4 | A1 | TMR2 | P1 |  |  |
+| ADDR17 | T15 | DT1PRI | F1 | PF5 | A2 | TMS | T3 |  |  |
+| ADDR18 | U16 | DT1SEC | F2 | PF6 | B3 | TRST | U2 |  |  |
+| ADDR19 | T14 | EMU | U1 | PF7 | A3 | TSCLK0 | L2 |  |  |
+| AMS0 | D17 | GND | B16 | PF8 | B4 | TSCLK1 | G1 |  |  |
+| AMS1 | E16 | GND | F11 | PF9 | A4 | TX | R2 |  |  |
+| AMS2 | E17 | GND | G7 | PF10 | B5 | VDD | F12 |  |  |
+| AMS3 | F16 | GND | G8 | PF11 | A5 | VDD | G12 |  |  |
+| AOE | F17 | GND | G9 | PF12 | A6 | VDD | H12 |  |  |
+| ARDY | C16 | GND | G10 | PF13 | B6 | VDD | J12 |  |  |
+| ARE | G16 | GND | G11 | PF14 | A7 | VDD | K12 |  |  |
+| AWE | G17 | GND | H7 | PF15 | B7 | VDD | L12 |  |  |
+| BG | T13 | GND | H8 | PPI_CLK | B10 | VDD | M10 |  |  |
+| BGH | U17 | GND | H9 | PPI0 | B9 | VDD | M11 |  |  |
+| BMODE0 | U5 | GND | H10 | PPI1 | A9 | VDD | M12 |  |  |
+| BMODE1 | T5 | GND | H11 | PPI2 | B8 | V DDEXT | B2 |  |  |
+| BR | C17 | GND | J7 | PPI3 | A8 | V DDEXT | F6 |  |  |
+| CLKIN | A14 | GND | J8 | RESET | A12 | V DDEXT | F7 |  |  |
+| CLKOUT | D16 | GND | J9 | RFS0 | N1 | V DDEXT | F8 |  |  |
+| DATA0 | U14 | GND | J10 | RFS1 | J1 | V DDEXT | F9 |  |  |
+| DATA1 | T12 | GND | J11 | RSCLK0 | N2 | V DDEXT | G6 |  |  |
+| DATA2 | U13 | GND | K7 | RSCLK1 | J2 | V DDEXT | H6 |  |  |
+| DATA3 | T11 | GND | K8 | RTCVDD | F10 | V DDEXT | J6 |  |  |
 
 ## ADSP-BF531/ADSP-BF532/ADSP-BF533
 
 Table 44. 169-Ball PBGA Ball Assignment (Numerical by Ball Number)
 
-| Ball No.   | Signal   | Ball No.   | Signal   | Ball No.   | Signal   | Ball No.   | Signal   | Ball No.   | Signal   |
-|------------|----------|------------|----------|------------|----------|------------|----------|------------|----------|
-| A1         | PF4      | D16        | CLKOUT   | J2         | RSCLK1   | M12        | VDD      | U9         | DATA9    |
-| A2         | PF5      | D17        | AMS0     | J6         | V DDEXT  | M16        | ADDR7    | U10        | DATA7    |
-| A3         | PF7      | E1         | MOSI     | J7         | GND      | M17        | ADDR8    | U11        | DATA5    |
-| A4         | PF9      | E2         | MISO     | J8         | GND      | N1         | RFS0     | U12        | DATA4    |
-| A5         | PF11     | E16        | AMS1     | J9         | GND      | N2         | RSCLK0   | U13        | DATA2    |
-| A6         | PF12     | E17        | AMS2     | J10        | GND      | N16        | ADDR10   | U14        | DATA0    |
-| A7         | PF14     | F1         | DT1PRI   | J11        | GND      | N17        | ADDR9    | U15        | ADDR16   |
-| A8         | PPI3     | F2         | DT1SEC   | J12        | VDD      | P1         | TMR2     | U16        | ADDR18   |
-| A9         | PPI1     | F6         | V DDEXT  | J16        | ADDR1    | P2         | TMR1     | U17        | BGH      |
-| A10        | RTXI     | F7         | V DDEXT  | J17        | ADDR2    | P16        | ADDR12   |            |          |
-| A11        | RTXO     | F8         | V DDEXT  | K1         | DT0SEC   | P17        | ADDR11   |            |          |
-| A12        | RESET    | F9         | V DDEXT  | K2         | DT0PRI   | R1         | TMR0     |            |          |
-| A13        | XTAL     | F10        | RTCVDD   | K6         | V DDEXT  | R2         | TX       |            |          |
-| A14        | CLKIN    | F11        | GND      | K7         | GND      | R16        | ADDR14   |            |          |
-| A15        | SRAS     | F12        | VDD      | K8         | GND      | R17        | ADDR13   |            |          |
-| A16        | SCAS     | F16        | AMS3     | K9         | GND      | T1         | RX       |            |          |
-| A17        | SMS      | F17        | AOE      | K10        | GND      | T2         | V DDEXT  |            |          |
-| B1         | PF2      | G1         | TSCLK1   | K11        | GND      | T3         | TMS      |            |          |
-| B2         | V DDEXT  | G2         | TFS1     | K12        | VDD      | T4         | TDO      |            |          |
-| B3         | PF6      | G6         | V DDEXT  | K16        | ADDR3    | T5         | BMODE1   |            |          |
-| B4         | PF8      | G7         | GND      | K17        | ADDR4    | T6         | DATA15   |            |          |
-| B5         | PF10     | G8         | GND      | L1         | TFS0     | T7         | DATA13   |            |          |
-| B6         | PF13     | G9         | GND      | L2         | TSCLK0   | T8         | DATA10   |            |          |
-| B7         | PF15     | G10        | GND      | L6         | V DDEXT  | T9         | DATA8    |            |          |
-| B8         | PPI2     | G11        | GND      | L7         | GND      | T10        | DATA6    |            |          |
-| B9         | PPI0     | G12        | VDD      | L8         | GND      | T11        | DATA3    |            |          |
-| B10        | PPI_CLK  | G16        | ARE      | L9         | GND      | T12        | DATA1    |            |          |
-| B11        | NMI      | G17        | AWE      | L10        | GND      | T13        | BG       |            |          |
-| B12        | VROUT0   | H1         | DR1PRI   | L11        | GND      | T14        | ADDR19   |            |          |
-| B13        | VROUT1   | H2         | DR1SEC   | L12        | VDD      | T15        | ADDR17   |            |          |
-| B14        | SCKE     | H6         | V DDEXT  | L16        | ADDR5    | T16        | GND      |            |          |
-| B15        | SA10     | H7         | GND      | L17        | ADDR6    | T17        | ADDR15   |            |          |
-| B16        | GND      | H8         | GND      | M1         | DR0SEC   | U1         | EMU TRST |            |          |
-| B17        | SWE      | H9         | GND      | M2         | DR0PRI   | U2         |          |            |          |
-| C1         | PF1      | H10        | GND      | M6         | V DDEXT  | U3         | TDI      |            |          |
-| C2         | PF3      | H11        | GND      | M7         | V DDEXT  | U4         | TCK      |            |          |
-| C16        | ARDY     | H12        | VDD      | M8         | V DDEXT  | U5         | BMODE0   |            |          |
-| C17        | BR       | H16        | ABE0     | M9         | GND      | U6         | DATA14   |            |          |
-| D1         | SCK      | H17        | ABE1     | M10        | VDD      | U7         | DATA12   |            |          |
-| D2         | PF0      | J1         | RFS1     | M11        | VDD      | U8         | DATA11   |            |          |
+| Ball No. | Signal | Ball No. | Signal | Ball No. | Signal | Ball No. | Signal | Ball No. | Signal |
+| - | - | - | - | - | - | - | - | - | - |
+| A1 | PF4 | D16 | CLKOUT | J2 | RSCLK1 | M12 | VDD | U9 | DATA9 |
+| A2 | PF5 | D17 | AMS0 | J6 | V DDEXT | M16 | ADDR7 | U10 | DATA7 |
+| A3 | PF7 | E1 | MOSI | J7 | GND | M17 | ADDR8 | U11 | DATA5 |
+| A4 | PF9 | E2 | MISO | J8 | GND | N1 | RFS0 | U12 | DATA4 |
+| A5 | PF11 | E16 | AMS1 | J9 | GND | N2 | RSCLK0 | U13 | DATA2 |
+| A6 | PF12 | E17 | AMS2 | J10 | GND | N16 | ADDR10 | U14 | DATA0 |
+| A7 | PF14 | F1 | DT1PRI | J11 | GND | N17 | ADDR9 | U15 | ADDR16 |
+| A8 | PPI3 | F2 | DT1SEC | J12 | VDD | P1 | TMR2 | U16 | ADDR18 |
+| A9 | PPI1 | F6 | V DDEXT | J16 | ADDR1 | P2 | TMR1 | U17 | BGH |
+| A10 | RTXI | F7 | V DDEXT | J17 | ADDR2 | P16 | ADDR12 |  |  |
+| A11 | RTXO | F8 | V DDEXT | K1 | DT0SEC | P17 | ADDR11 |  |  |
+| A12 | RESET | F9 | V DDEXT | K2 | DT0PRI | R1 | TMR0 |  |  |
+| A13 | XTAL | F10 | RTCVDD | K6 | V DDEXT | R2 | TX |  |  |
+| A14 | CLKIN | F11 | GND | K7 | GND | R16 | ADDR14 |  |  |
+| A15 | SRAS | F12 | VDD | K8 | GND | R17 | ADDR13 |  |  |
+| A16 | SCAS | F16 | AMS3 | K9 | GND | T1 | RX |  |  |
+| A17 | SMS | F17 | AOE | K10 | GND | T2 | V DDEXT |  |  |
+| B1 | PF2 | G1 | TSCLK1 | K11 | GND | T3 | TMS |  |  |
+| B2 | V DDEXT | G2 | TFS1 | K12 | VDD | T4 | TDO |  |  |
+| B3 | PF6 | G6 | V DDEXT | K16 | ADDR3 | T5 | BMODE1 |  |  |
+| B4 | PF8 | G7 | GND | K17 | ADDR4 | T6 | DATA15 |  |  |
+| B5 | PF10 | G8 | GND | L1 | TFS0 | T7 | DATA13 |  |  |
+| B6 | PF13 | G9 | GND | L2 | TSCLK0 | T8 | DATA10 |  |  |
+| B7 | PF15 | G10 | GND | L6 | V DDEXT | T9 | DATA8 |  |  |
+| B8 | PPI2 | G11 | GND | L7 | GND | T10 | DATA6 |  |  |
+| B9 | PPI0 | G12 | VDD | L8 | GND | T11 | DATA3 |  |  |
+| B10 | PPI_CLK | G16 | ARE | L9 | GND | T12 | DATA1 |  |  |
+| B11 | NMI | G17 | AWE | L10 | GND | T13 | BG |  |  |
+| B12 | VROUT0 | H1 | DR1PRI | L11 | GND | T14 | ADDR19 |  |  |
+| B13 | VROUT1 | H2 | DR1SEC | L12 | VDD | T15 | ADDR17 |  |  |
+| B14 | SCKE | H6 | V DDEXT | L16 | ADDR5 | T16 | GND |  |  |
+| B15 | SA10 | H7 | GND | L17 | ADDR6 | T17 | ADDR15 |  |  |
+| B16 | GND | H8 | GND | M1 | DR0SEC | U1 | EMU TRST |  |  |
+| B17 | SWE | H9 | GND | M2 | DR0PRI | U2 |  |  |  |
+| C1 | PF1 | H10 | GND | M6 | V DDEXT | U3 | TDI |  |  |
+| C2 | PF3 | H11 | GND | M7 | V DDEXT | U4 | TCK |  |  |
+| C16 | ARDY | H12 | VDD | M8 | V DDEXT | U5 | BMODE0 |  |  |
+| C17 | BR | H16 | ABE0 | M9 | GND | U6 | DATA14 |  |  |
+| D1 | SCK | H17 | ABE1 | M10 | VDD | U7 | DATA12 |  |  |
+| D2 | PF0 | J1 | RFS1 | M11 | VDD | U8 | DATA11 |  |  |
 
 TOP VIEW
 
@@ -2083,94 +2083,94 @@ Table 45 lists the LQFP pinout by signal. Table 46 on Page 57 lists the LQFP pin
 
 Table 45. 176-Lead LQFP Pin Assignment (Alphabetical by Signal)
 
-| Signal   |   Lead No. | Signal   |   Lead No. | Signal   |   Lead No. | Signal   |   Lead No. | Signal   | Lead No.   |
-|----------|------------|----------|------------|----------|------------|----------|------------|----------|------------|
-| ABE0     |        151 | DATA3    |        113 | GND      |         88 | PPI_CLK  |         21 | V DDEXT  | 71         |
-| ABE1     |        150 | DATA4    |        112 | GND      |         89 | PPI0     |         22 | V DDEXT  | 93         |
-| ADDR1    |        149 | DATA5    |        110 | GND      |         90 | PPI1     |         23 | V DDEXT  | 107        |
-| ADDR2    |        148 | DATA6    |        109 | GND      |         91 | PPI2     |         24 | V DDEXT  | 118        |
-| ADDR3    |        147 | DATA7    |        108 | GND      |         92 | PPI3     |         26 | V DDEXT  | 134        |
-| ADDR4    |        146 | DATA8    |        105 | GND      |         97 | RESET    |         13 | V DDEXT  | 145        |
-| ADDR5    |        142 | DATA9    |        104 | GND      |        106 | RFS0     |         75 | V DDEXT  | 156        |
-| ADDR6    |        141 | DATA10   |        103 | GND      |        117 | RFS1     |         64 | V DDEXT  | 171        |
-| ADDR7    |        140 | DATA11   |        102 | GND      |        128 | RSCLK0   |         76 | V DDINT  | 25         |
-| ADDR8    |        139 | DATA12   |        101 | GND      |        129 | RSCLK1   |         65 | V DDINT  | 52         |
-| ADDR9    |        138 | DATA13   |        100 | GND      |        130 | RTXI     |         17 | V DDINT  | 66         |
-| ADDR10   |        137 | DATA14   |         99 | GND      |        131 | RTXO     |         16 | V DDINT  | 80         |
-| ADDR11   |        136 | DATA15   |         98 | GND      |        132 | RX       |         82 | V DDINT  | 111        |
-| ADDR12   |        135 | DR0PRI   |         74 | GND      |        133 | SA10     |        164 | V DDINT  | 143        |
-| ADDR13   |        127 | DR0SEC   |         73 | GND      |        144 | SCAS     |        166 | V DDINT  | 157        |
-| ADDR14   |        126 | DR1PRI   |         63 | GND      |        155 | SCK      |         53 | V DDINT  | 168        |
-| ADDR15   |        125 | DR1SEC   |         62 | GND      |        170 | SCKE     |        173 | V DDRTC  | 18         |
-| ADDR16   |        124 | DT0PRI   |         68 | GND      |        174 | SMS      |        172 | VROUT0   | 5          |
-| ADDR17   |        123 | DT0SEC   |         67 | GND      |        175 | SRAS     |        167 | VROUT1   | 4          |
-| ADDR18   |        122 | DT1PRI   |         59 | GND      |        176 | SWE      |        165 | XTAL     | 11         |
-| ADDR19   |        121 | DT1SEC   |         58 | MISO     |         54 | TCK      |         94 |          |            |
-| AMS0     |        161 | EMU      |         83 | MOSI     |         55 | TDI      |         86 |          |            |
-| AMS1     |        160 | GND      |          1 | NMI      |         14 | TDO      |         87 |          |            |
-| AMS2     |        159 | GND      |          2 | PF0      |         51 | TFS0     |         69 |          |            |
-| AMS3     |        158 | GND      |          3 | PF1      |         50 | TFS1     |         60 |          |            |
-| AOE      |        154 | GND      |          7 | PF2      |         49 | TMR0     |         79 |          |            |
-| ARDY     |        162 | GND      |          8 | PF3      |         48 | TMR1     |         78 |          |            |
-| ARE      |        153 | GND      |          9 | PF4      |         47 | TMR2     |         77 |          |            |
-| AWE      |        152 | GND      |         15 | PF5      |         46 | TMS      |         85 |          |            |
-| BG       |        119 | GND      |         19 | PF6      |         38 | TRST     |         84 |          |            |
-| BGH      |        120 | GND      |         30 | PF7      |         37 | TSCLK0   |         72 |          |            |
-| BMODE0   |         96 | GND      |         39 | PF8      |         36 | TSCLK1   |         61 |          |            |
-| BMODE1   |         95 | GND      |         40 | PF9      |         35 | TX       |         81 |          |            |
-| BR       |        163 | GND      |         41 | PF10     |         34 | V DDEXT  |          6 |          |            |
-| CLKIN    |         10 | GND      |         42 | PF11     |         33 | V DDEXT  |         12 |          |            |
-| CLKOUT   |        169 | GND      |         43 | PF12     |         32 | V DDEXT  |         20 |          |            |
-| DATA0    |        116 | GND      |         44 | PF13     |         29 | V DDEXT  |         31 |          |            |
-| DATA1    |        115 | GND      |         56 | PF14     |         28 | V DDEXT  |         45 |          |            |
-| DATA2    |        114 | GND      |         70 | PF15     |         27 | V DDEXT  |         57 |          |            |
+| Signal | Lead No. | Signal | Lead No. | Signal | Lead No. | Signal | Lead No. | Signal | Lead No. |
+| - | - | - | - | - | - | - | - | - | - |
+| ABE0 | 151 | DATA3 | 113 | GND | 88 | PPI_CLK | 21 | V DDEXT | 71 |
+| ABE1 | 150 | DATA4 | 112 | GND | 89 | PPI0 | 22 | V DDEXT | 93 |
+| ADDR1 | 149 | DATA5 | 110 | GND | 90 | PPI1 | 23 | V DDEXT | 107 |
+| ADDR2 | 148 | DATA6 | 109 | GND | 91 | PPI2 | 24 | V DDEXT | 118 |
+| ADDR3 | 147 | DATA7 | 108 | GND | 92 | PPI3 | 26 | V DDEXT | 134 |
+| ADDR4 | 146 | DATA8 | 105 | GND | 97 | RESET | 13 | V DDEXT | 145 |
+| ADDR5 | 142 | DATA9 | 104 | GND | 106 | RFS0 | 75 | V DDEXT | 156 |
+| ADDR6 | 141 | DATA10 | 103 | GND | 117 | RFS1 | 64 | V DDEXT | 171 |
+| ADDR7 | 140 | DATA11 | 102 | GND | 128 | RSCLK0 | 76 | V DDINT | 25 |
+| ADDR8 | 139 | DATA12 | 101 | GND | 129 | RSCLK1 | 65 | V DDINT | 52 |
+| ADDR9 | 138 | DATA13 | 100 | GND | 130 | RTXI | 17 | V DDINT | 66 |
+| ADDR10 | 137 | DATA14 | 99 | GND | 131 | RTXO | 16 | V DDINT | 80 |
+| ADDR11 | 136 | DATA15 | 98 | GND | 132 | RX | 82 | V DDINT | 111 |
+| ADDR12 | 135 | DR0PRI | 74 | GND | 133 | SA10 | 164 | V DDINT | 143 |
+| ADDR13 | 127 | DR0SEC | 73 | GND | 144 | SCAS | 166 | V DDINT | 157 |
+| ADDR14 | 126 | DR1PRI | 63 | GND | 155 | SCK | 53 | V DDINT | 168 |
+| ADDR15 | 125 | DR1SEC | 62 | GND | 170 | SCKE | 173 | V DDRTC | 18 |
+| ADDR16 | 124 | DT0PRI | 68 | GND | 174 | SMS | 172 | VROUT0 | 5 |
+| ADDR17 | 123 | DT0SEC | 67 | GND | 175 | SRAS | 167 | VROUT1 | 4 |
+| ADDR18 | 122 | DT1PRI | 59 | GND | 176 | SWE | 165 | XTAL | 11 |
+| ADDR19 | 121 | DT1SEC | 58 | MISO | 54 | TCK | 94 |  |  |
+| AMS0 | 161 | EMU | 83 | MOSI | 55 | TDI | 86 |  |  |
+| AMS1 | 160 | GND | 1 | NMI | 14 | TDO | 87 |  |  |
+| AMS2 | 159 | GND | 2 | PF0 | 51 | TFS0 | 69 |  |  |
+| AMS3 | 158 | GND | 3 | PF1 | 50 | TFS1 | 60 |  |  |
+| AOE | 154 | GND | 7 | PF2 | 49 | TMR0 | 79 |  |  |
+| ARDY | 162 | GND | 8 | PF3 | 48 | TMR1 | 78 |  |  |
+| ARE | 153 | GND | 9 | PF4 | 47 | TMR2 | 77 |  |  |
+| AWE | 152 | GND | 15 | PF5 | 46 | TMS | 85 |  |  |
+| BG | 119 | GND | 19 | PF6 | 38 | TRST | 84 |  |  |
+| BGH | 120 | GND | 30 | PF7 | 37 | TSCLK0 | 72 |  |  |
+| BMODE0 | 96 | GND | 39 | PF8 | 36 | TSCLK1 | 61 |  |  |
+| BMODE1 | 95 | GND | 40 | PF9 | 35 | TX | 81 |  |  |
+| BR | 163 | GND | 41 | PF10 | 34 | V DDEXT | 6 |  |  |
+| CLKIN | 10 | GND | 42 | PF11 | 33 | V DDEXT | 12 |  |  |
+| CLKOUT | 169 | GND | 43 | PF12 | 32 | V DDEXT | 20 |  |  |
+| DATA0 | 116 | GND | 44 | PF13 | 29 | V DDEXT | 31 |  |  |
+| DATA1 | 115 | GND | 56 | PF14 | 28 | V DDEXT | 45 |  |  |
+| DATA2 | 114 | GND | 70 | PF15 | 27 | V DDEXT | 57 |  |  |
 
 ## ADSP-BF531/ADSP-BF532/ADSP-BF533
 
 Table 46. 176-Lead LQFP Pin Assignment (Numerical by Lead Number)
 
-| Lead No.   | Signal   |   Lead No. | Signal   |   Lead No. | Signal   |   Lead No. | Signal   | Lead No.   | Signal   |
-|------------|----------|------------|----------|------------|----------|------------|----------|------------|----------|
-| 1          | GND      |         41 | GND      |         81 | TX       |        121 | ADDR19   | 161        | AMS0     |
-| 2          | GND      |         42 | GND      |         82 | RX       |        122 | ADDR18   | 162        | ARDY     |
-| 3          | GND      |         43 | GND      |         83 | EMU      |        123 | ADDR17   | 163        | BR       |
-| 4          | VROUT1   |         44 | GND      |         84 | TRST     |        124 | ADDR16   | 164        | SA10     |
-| 5          | VROUT0   |         45 | V DDEXT  |         85 | TMS      |        125 | ADDR15   | 165        | SWE      |
-| 6          | V DDEXT  |         46 | PF5      |         86 | TDI      |        126 | ADDR14   | 166        | SCAS     |
-| 7          | GND      |         47 | PF4      |         87 | TDO      |        127 | ADDR13   | 167        | SRAS     |
-| 8          | GND      |         48 | PF3      |         88 | GND      |        128 | GND      | 168        | V DDINT  |
-| 9          | GND      |         49 | PF2      |         89 | GND      |        129 | GND      | 169        | CLKOUT   |
-| 10         | CLKIN    |         50 | PF1      |         90 | GND      |        130 | GND      | 170        | GND      |
-| 11         | XTAL     |         51 | PF0      |         91 | GND      |        131 | GND      | 171        | V DDEXT  |
-| 12         | V DDEXT  |         52 | V DDINT  |         92 | GND      |        132 | GND      | 172        | SMS      |
-| 13         | RESET    |         53 | SCK      |         93 | V DDEXT  |        133 | GND      | 173        | SCKE     |
-| 14         | NMI      |         54 | MISO     |         94 | TCK      |        134 | V DDEXT  | 174        | GND      |
-| 15         | GND      |         55 | MOSI     |         95 | BMODE1   |        135 | ADDR12   | 175        | GND      |
-| 16         | RTXO     |         56 | GND      |         96 | BMODE0   |        136 | ADDR11   | 176        | GND      |
-| 17         | RTXI     |         57 | V DDEXT  |         97 | GND      |        137 | ADDR10   |            |          |
-| 18         | V DDRTC  |         58 | DT1SEC   |         98 | DATA15   |        138 | ADDR9    |            |          |
-| 19         | GND      |         59 | DT1PRI   |         99 | DATA14   |        139 | ADDR8    |            |          |
-| 20         | V DDEXT  |         60 | TFS1     |        100 | DATA13   |        140 | ADDR7    |            |          |
-| 21         | PPI_CLK  |         61 | TSCLK1   |        101 | DATA12   |        141 | ADDR6    |            |          |
-| 22         | PPI0     |         62 | DR1SEC   |        102 | DATA11   |        142 | ADDR5    |            |          |
-| 23         | PPI1     |         63 | DR1PRI   |        103 | DATA10   |        143 | V DDINT  |            |          |
-| 24         | PPI2     |         64 | RFS1     |        104 | DATA9    |        144 | GND      |            |          |
-| 25         | V DDINT  |         65 | RSCLK1   |        105 | DATA8    |        145 | V DDEXT  |            |          |
-| 26         | PPI3     |         66 | V DDINT  |        106 | GND      |        146 | ADDR4    |            |          |
-| 27         | PF15     |         67 | DT0SEC   |        107 | V DDEXT  |        147 | ADDR3    |            |          |
-| 28         | PF14     |         68 | DT0PRI   |        108 | DATA7    |        148 | ADDR2    |            |          |
-| 29         | PF13     |         69 | TFS0     |        109 | DATA6    |        149 | ADDR1    |            |          |
-| 30         | GND      |         70 | GND      |        110 | DATA5    |        150 | ABE1     |            |          |
-| 31         | V DDEXT  |         71 | V DDEXT  |        111 | V DDINT  |        151 | ABE0     |            |          |
-| 32         | PF12     |         72 | TSCLK0   |        112 | DATA4    |        152 | AWE      |            |          |
-| 33         | PF11     |         73 | DR0SEC   |        113 | DATA3    |        153 | ARE      |            |          |
-| 34         | PF10     |         74 | DR0PRI   |        114 | DATA2    |        154 | AOE      |            |          |
-| 35         | PF9      |         75 | RFS0     |        115 | DATA1    |        155 | GND      |            |          |
-| 36         | PF8      |         76 | RSCLK0   |        116 | DATA0    |        156 | V DDEXT  |            |          |
-| 37         | PF7      |         77 | TMR2     |        117 | GND      |        157 | V DDINT  |            |          |
-|            | PF6      |         78 | TMR1     |        118 | V DDEXT  |        158 | AMS3     |            |          |
-| 38 39      | GND      |         79 | TMR0     |        119 | BG       |        159 | AMS2     |            |          |
-| 40         | GND      |         80 | V DDINT  |        120 | BGH      |        160 | AMS1     |            |          |
+| Lead No. | Signal | Lead No. | Signal | Lead No. | Signal | Lead No. | Signal | Lead No. | Signal |
+| - | - | - | - | - | - | - | - | - | - |
+| 1 | GND | 41 | GND | 81 | TX | 121 | ADDR19 | 161 | AMS0 |
+| 2 | GND | 42 | GND | 82 | RX | 122 | ADDR18 | 162 | ARDY |
+| 3 | GND | 43 | GND | 83 | EMU | 123 | ADDR17 | 163 | BR |
+| 4 | VROUT1 | 44 | GND | 84 | TRST | 124 | ADDR16 | 164 | SA10 |
+| 5 | VROUT0 | 45 | V DDEXT | 85 | TMS | 125 | ADDR15 | 165 | SWE |
+| 6 | V DDEXT | 46 | PF5 | 86 | TDI | 126 | ADDR14 | 166 | SCAS |
+| 7 | GND | 47 | PF4 | 87 | TDO | 127 | ADDR13 | 167 | SRAS |
+| 8 | GND | 48 | PF3 | 88 | GND | 128 | GND | 168 | V DDINT |
+| 9 | GND | 49 | PF2 | 89 | GND | 129 | GND | 169 | CLKOUT |
+| 10 | CLKIN | 50 | PF1 | 90 | GND | 130 | GND | 170 | GND |
+| 11 | XTAL | 51 | PF0 | 91 | GND | 131 | GND | 171 | V DDEXT |
+| 12 | V DDEXT | 52 | V DDINT | 92 | GND | 132 | GND | 172 | SMS |
+| 13 | RESET | 53 | SCK | 93 | V DDEXT | 133 | GND | 173 | SCKE |
+| 14 | NMI | 54 | MISO | 94 | TCK | 134 | V DDEXT | 174 | GND |
+| 15 | GND | 55 | MOSI | 95 | BMODE1 | 135 | ADDR12 | 175 | GND |
+| 16 | RTXO | 56 | GND | 96 | BMODE0 | 136 | ADDR11 | 176 | GND |
+| 17 | RTXI | 57 | V DDEXT | 97 | GND | 137 | ADDR10 |  |  |
+| 18 | V DDRTC | 58 | DT1SEC | 98 | DATA15 | 138 | ADDR9 |  |  |
+| 19 | GND | 59 | DT1PRI | 99 | DATA14 | 139 | ADDR8 |  |  |
+| 20 | V DDEXT | 60 | TFS1 | 100 | DATA13 | 140 | ADDR7 |  |  |
+| 21 | PPI_CLK | 61 | TSCLK1 | 101 | DATA12 | 141 | ADDR6 |  |  |
+| 22 | PPI0 | 62 | DR1SEC | 102 | DATA11 | 142 | ADDR5 |  |  |
+| 23 | PPI1 | 63 | DR1PRI | 103 | DATA10 | 143 | V DDINT |  |  |
+| 24 | PPI2 | 64 | RFS1 | 104 | DATA9 | 144 | GND |  |  |
+| 25 | V DDINT | 65 | RSCLK1 | 105 | DATA8 | 145 | V DDEXT |  |  |
+| 26 | PPI3 | 66 | V DDINT | 106 | GND | 146 | ADDR4 |  |  |
+| 27 | PF15 | 67 | DT0SEC | 107 | V DDEXT | 147 | ADDR3 |  |  |
+| 28 | PF14 | 68 | DT0PRI | 108 | DATA7 | 148 | ADDR2 |  |  |
+| 29 | PF13 | 69 | TFS0 | 109 | DATA6 | 149 | ADDR1 |  |  |
+| 30 | GND | 70 | GND | 110 | DATA5 | 150 | ABE1 |  |  |
+| 31 | V DDEXT | 71 | V DDEXT | 111 | V DDINT | 151 | ABE0 |  |  |
+| 32 | PF12 | 72 | TSCLK0 | 112 | DATA4 | 152 | AWE |  |  |
+| 33 | PF11 | 73 | DR0SEC | 113 | DATA3 | 153 | ARE |  |  |
+| 34 | PF10 | 74 | DR0PRI | 114 | DATA2 | 154 | AOE |  |  |
+| 35 | PF9 | 75 | RFS0 | 115 | DATA1 | 155 | GND |  |  |
+| 36 | PF8 | 76 | RSCLK0 | 116 | DATA0 | 156 | V DDEXT |  |  |
+| 37 | PF7 | 77 | TMR2 | 117 | GND | 157 | V DDINT |  |  |
+|  | PF6 | 78 | TMR1 | 118 | V DDEXT | 158 | AMS3 |  |  |
+| 38 39 | GND | 79 | TMR0 | 119 | BG | 159 | AMS2 |  |  |
+| 40 | GND | 80 | V DDINT | 120 | BGH | 160 | AMS1 |  |  |
 
 ## ADSP-BF531/ADSP-BF532/ADSP-BF533
 
@@ -2202,10 +2202,10 @@ Table 47 is provided as an aid to PCB design. For industrystandard design recomm
 
 Table 47. BGA Data for Use with Surface-Mount Design
 
-| Package                                               | Ball Attach Type    | Solder Mask Opening   | Ball Pad Size   |
-|-------------------------------------------------------|---------------------|-----------------------|-----------------|
-| Chip Scale Package Ball Grid Array (CSP_BGA) BC-160-2 | Solder Mask Defined | 0.40 mmdiameter       | 0.55 mmdiameter |
-| Plastic Ball Grid Array (PBGA) B-169                  | Solder Mask Defined | 0.43 mmdiameter       | 0.56 mmdiameter |
+| Package | Ball Attach Type | Solder Mask Opening | Ball Pad Size |
+| - | - | - | - |
+| Chip Scale Package Ball Grid Array (CSP_BGA) BC-160-2 | Solder Mask Defined | 0.40 mmdiameter | 0.55 mmdiameter |
+| Plastic Ball Grid Array (PBGA) B-169 | Solder Mask Defined | 0.43 mmdiameter | 0.56 mmdiameter |
 
 ## ADSP-BF531/ADSP-BF532/ADSP-BF533
 
@@ -2217,48 +2217,48 @@ The ADBF531W, ADBF532W, and ADBF533W models are available with controlled manufa
 
 Table 48. Automotive Products
 
-| Product Family 1,2   | Temperature Range 3   | Speed Grade (Max)   | Package Description   | Package Option   |
-|----------------------|-----------------------|---------------------|-----------------------|------------------|
-| ADBF531WBSTZ4xx      | -40 ° C to +85 ° C    | 400 MHz             | 176-Lead LQFP         | ST-176-1         |
-| ADBF531WBBCZ4xx      | -40 ° C to +85 ° C    | 400 MHz             | 160-Ball CSP_BGA      | BC-160-2         |
-| ADBF531WYBCZ4xx      | -40 ° C to +105 ° C   | 400 MHz             | 160-Ball CSP_BGA      | BC-160-2         |
-| ADBF532WBSTZ4xx      | -40 ° C to +85 ° C    | 400 MHz             | 176-Lead LQFP         | ST-176-1         |
-| ADBF532WBBCZ4xx      | -40 ° C to +85 ° C    | 400 MHz             | 160-Ball CSP_BGA      | BC-160-2         |
-| ADBF532WYBCZ4xx      | -40 ° C to +105 ° C   | 400 MHz             | 160-Ball CSP_BGA      | BC-160-2         |
-| ADBF533WBBCZ5xx      | -40 ° C to +85 ° C    | 533 MHz             | 160-Ball CSP_BGA      | BC-160-2         |
-| ADBF533WBBZ5xx       | -40 ° C to +85 ° C    | 533 MHz             | 169-Ball PBGA         | B-169            |
-| ADBF533WYBCZ4xx      | -40 ° C to +105 ° C   | 400 MHz             | 160-Ball CSP_BGA      | BC-160-2         |
-| ADBF533WYBBZ4xx      | -40 ° C to +105 ° C   | 400 MHz             | 169-Ball PBGA         | B-169            |
+| Product Family 1,2 | Temperature Range 3 | Speed Grade (Max) | Package Description | Package Option |
+| - | - | - | - | - |
+| ADBF531WBSTZ4xx | -40 ° C to +85 ° C | 400 MHz | 176-Lead LQFP | ST-176-1 |
+| ADBF531WBBCZ4xx | -40 ° C to +85 ° C | 400 MHz | 160-Ball CSP_BGA | BC-160-2 |
+| ADBF531WYBCZ4xx | -40 ° C to +105 ° C | 400 MHz | 160-Ball CSP_BGA | BC-160-2 |
+| ADBF532WBSTZ4xx | -40 ° C to +85 ° C | 400 MHz | 176-Lead LQFP | ST-176-1 |
+| ADBF532WBBCZ4xx | -40 ° C to +85 ° C | 400 MHz | 160-Ball CSP_BGA | BC-160-2 |
+| ADBF532WYBCZ4xx | -40 ° C to +105 ° C | 400 MHz | 160-Ball CSP_BGA | BC-160-2 |
+| ADBF533WBBCZ5xx | -40 ° C to +85 ° C | 533 MHz | 160-Ball CSP_BGA | BC-160-2 |
+| ADBF533WBBZ5xx | -40 ° C to +85 ° C | 533 MHz | 169-Ball PBGA | B-169 |
+| ADBF533WYBCZ4xx | -40 ° C to +105 ° C | 400 MHz | 160-Ball CSP_BGA | BC-160-2 |
+| ADBF533WYBBZ4xx | -40 ° C to +105 ° C | 400 MHz | 169-Ball PBGA | B-169 |
 
 motive grade products shown in Table 48 are available for use in automotive applications. Contact your local ADI account representative for specific product ordering information and to obtain the specific Automotive Reliability reports for these models.
 
 ## ORDERING GUIDE
 
-| Model 1            | Temperature Range 2   | Speed Grade (Max)   | Package Description                 | Package Option   |
-|--------------------|-----------------------|---------------------|-------------------------------------|------------------|
-| ADSP-BF531SBB400   | -40°C to +85°C        | 400 MHz             | 169-Ball PBGA                       | B-169            |
-| ADSP-BF531SBBZ400  | -40°C to +85°C        | 400 MHz             | 169-Ball PBGA                       | B-169            |
-| ADSP-BF531SBBC400  | -40°C to +85°C        | 400 MHz             | 160-Ball CSP_BGA                    | BC-160-2         |
-| ADSP-BF531SBBCZ400 | -40°C to +85°C        | 400 MHz             | 160-Ball CSP_BGA                    | BC-160-2         |
-| ADSP-BF531SBBCZ4RL | -40°C to +85°C        | 400 MHz             | 160-Ball CSP_BGA, 13" Tape and Reel | BC-160-2         |
-| ADSP-BF531SBSTZ400 | -40°C to +85°C        | 400 MHz             | 176-Lead LQFP                       | ST-176-1         |
-| ADSP-BF532SBBZ400  | -40°C to +85°C        | 400 MHz             | 169-Ball PBGA                       | B-169            |
-| ADSP-BF532SBBC400  | -40°C to +85°C        | 400 MHz             | 160-Ball CSP_BGA                    | BC-160-2         |
-| ADSP-BF532SBBCZ400 | -40°C to +85°C        | 400 MHz             | 160-Ball CSP_BGA                    | BC-160-2         |
-| ADSP-BF532SBSTZ400 | -40°C to +85°C        | 400 MHz             | 176-Lead LQFP                       | ST-176-1         |
-| ADSP-BF533SBBZ400  | -40°C to +85°C        | 400 MHz             | 169-Ball PBGA                       | B-169            |
-| ADSP-BF533SBBC400  | -40°C to +85°C        | 400 MHz             | 160-Ball CSP_BGA                    | BC-160-2         |
-| ADSP-BF533SBBCZ400 | -40°C to +85°C        | 400 MHz             | 160-Ball CSP_BGA                    | BC-160-2         |
-| ADSP-BF533SBSTZ400 | -40°C to +85°C        | 400 MHz             | 176-Lead LQFP                       | ST-176-1         |
-| ADSP-BF533SBB500   | -40°C to +85°C        | 500 MHz             | 169-Ball PBGA                       | B-169            |
-| ADSP-BF533SBBZ500  | -40°C to +85°C        | 500 MHz             | 169-Ball PBGA                       | B-169            |
-| ADSP-BF533SBBC500  | -40°C to +85°C        | 500 MHz             | 160-Ball CSP_BGA                    | BC-160-2         |
-| ADSP-BF533SBBCZ500 | -40°C to +85°C        | 500 MHz             | 160-Ball CSP_BGA                    | BC-160-2         |
-| ADSP-BF533SBBC-5V  | -40°C to +85°C        | 533 MHz             | 160-Ball CSP_BGA                    | BC-160-2         |
-| ADSP-BF533SBBCZ-5V | -40°C to +85°C        | 533 MHz             | 160-Ball CSP_BGA                    | BC-160-2         |
-| ADSP-BF533SKBC-6V  | 0°C to +70°C          | 600 MHz             | 160-Ball CSP_BGA                    | BC-160-2         |
-| ADSP-BF533SKBCZ-6V | 0°C to +70°C          | 600 MHz             | 160-Ball CSP_BGA                    | BC-160-2         |
-| ADSP-BF533SKSTZ-5V | 0°C to +70°C          | 533 MHz             | 176-Lead LQFP                       | ST-176-1         |
+| Model 1 | Temperature Range 2 | Speed Grade (Max) | Package Description | Package Option |
+| - | - | - | - | - |
+| ADSP-BF531SBB400 | -40°C to +85°C | 400 MHz | 169-Ball PBGA | B-169 |
+| ADSP-BF531SBBZ400 | -40°C to +85°C | 400 MHz | 169-Ball PBGA | B-169 |
+| ADSP-BF531SBBC400 | -40°C to +85°C | 400 MHz | 160-Ball CSP_BGA | BC-160-2 |
+| ADSP-BF531SBBCZ400 | -40°C to +85°C | 400 MHz | 160-Ball CSP_BGA | BC-160-2 |
+| ADSP-BF531SBBCZ4RL | -40°C to +85°C | 400 MHz | 160-Ball CSP_BGA, 13" Tape and Reel | BC-160-2 |
+| ADSP-BF531SBSTZ400 | -40°C to +85°C | 400 MHz | 176-Lead LQFP | ST-176-1 |
+| ADSP-BF532SBBZ400 | -40°C to +85°C | 400 MHz | 169-Ball PBGA | B-169 |
+| ADSP-BF532SBBC400 | -40°C to +85°C | 400 MHz | 160-Ball CSP_BGA | BC-160-2 |
+| ADSP-BF532SBBCZ400 | -40°C to +85°C | 400 MHz | 160-Ball CSP_BGA | BC-160-2 |
+| ADSP-BF532SBSTZ400 | -40°C to +85°C | 400 MHz | 176-Lead LQFP | ST-176-1 |
+| ADSP-BF533SBBZ400 | -40°C to +85°C | 400 MHz | 169-Ball PBGA | B-169 |
+| ADSP-BF533SBBC400 | -40°C to +85°C | 400 MHz | 160-Ball CSP_BGA | BC-160-2 |
+| ADSP-BF533SBBCZ400 | -40°C to +85°C | 400 MHz | 160-Ball CSP_BGA | BC-160-2 |
+| ADSP-BF533SBSTZ400 | -40°C to +85°C | 400 MHz | 176-Lead LQFP | ST-176-1 |
+| ADSP-BF533SBB500 | -40°C to +85°C | 500 MHz | 169-Ball PBGA | B-169 |
+| ADSP-BF533SBBZ500 | -40°C to +85°C | 500 MHz | 169-Ball PBGA | B-169 |
+| ADSP-BF533SBBC500 | -40°C to +85°C | 500 MHz | 160-Ball CSP_BGA | BC-160-2 |
+| ADSP-BF533SBBCZ500 | -40°C to +85°C | 500 MHz | 160-Ball CSP_BGA | BC-160-2 |
+| ADSP-BF533SBBC-5V | -40°C to +85°C | 533 MHz | 160-Ball CSP_BGA | BC-160-2 |
+| ADSP-BF533SBBCZ-5V | -40°C to +85°C | 533 MHz | 160-Ball CSP_BGA | BC-160-2 |
+| ADSP-BF533SKBC-6V | 0°C to +70°C | 600 MHz | 160-Ball CSP_BGA | BC-160-2 |
+| ADSP-BF533SKBCZ-6V | 0°C to +70°C | 600 MHz | 160-Ball CSP_BGA | BC-160-2 |
+| ADSP-BF533SKSTZ-5V | 0°C to +70°C | 533 MHz | 176-Lead LQFP | ST-176-1 |
 
 ## ADSP-BF531/ADSP-BF532/ADSP-BF533
 

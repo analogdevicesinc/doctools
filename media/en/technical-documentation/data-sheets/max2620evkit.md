@@ -5,30 +5,30 @@ The MAX2620 evaluation kit (EV kit) simplifies evaluation of the MAX2620 integra
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION          |   QTY | DESCRIPTION                                               |
-|----------------------|-------|-----------------------------------------------------------|
-| C1, C7-C10, C12      |     6 | 1000pF, 10% ceramic capacitors                            |
-| C2, C11, C14         |     0 | Not installed                                             |
-| C3                   |     1 | 2.7pF, 10% ceramic capacitor                              |
-| C4, C6               |     2 | 1pF, 10% ceramic capacitors                               |
-| C5, C13, C17         |     3 | 1.5pF, 10% ceramic capacitors                             |
-| C15                  |     1 | 10µF, ±10%, 25V tantalum capacitor Sprague 293D106X9025D2 |
-| D1                   |     1 | Varactor diode Alpha Industries SMV1204-34                |
-| JU1, V CC , GND      |     3 | 2-pin headers                                             |
-| L1                   |     1 | Ceramic coaxial resonator Trans-Tech SR8800LPQ1357BY      |
-| L4                   |     0 | Not installed                                             |
-| L3                   |     1 | 10nH inductor Coilcraft 0603HS-10NTJBC                    |
-| OUT, OUT , TEST PORT |     3 | SMA connectors (edge mount)                               |
-| R1, R3               |     2 | 10 Ω , 5% resistors                                       |
-| R2                   |     1 | 1k Ω , 5% resistor                                        |
-| R4                   |     0 | Not installed                                             |
-| R5                   |     1 | 51 Ω , 5% resistor                                        |
-| SHDN                 |     1 | 3-pin header                                              |
-| U1                   |     1 | MAX2620EUA                                                |
-| VCONT                |     1 | SMA connector (PC mount)                                  |
-| None                 |     1 | Shunt                                                     |
-| None                 |     1 | MAX2620 circuit board                                     |
-| None                 |     1 | MAX2620 data sheet                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C7-C10, C12 | 6 | 1000pF, 10% ceramic capacitors |
+| C2, C11, C14 | 0 | Not installed |
+| C3 | 1 | 2.7pF, 10% ceramic capacitor |
+| C4, C6 | 2 | 1pF, 10% ceramic capacitors |
+| C5, C13, C17 | 3 | 1.5pF, 10% ceramic capacitors |
+| C15 | 1 | 10µF, ±10%, 25V tantalum capacitor Sprague 293D106X9025D2 |
+| D1 | 1 | Varactor diode Alpha Industries SMV1204-34 |
+| JU1, V CC , GND | 3 | 2-pin headers |
+| L1 | 1 | Ceramic coaxial resonator Trans-Tech SR8800LPQ1357BY |
+| L4 | 0 | Not installed |
+| L3 | 1 | 10nH inductor Coilcraft 0603HS-10NTJBC |
+| OUT, OUT , TEST PORT | 3 | SMA connectors (edge mount) |
+| R1, R3 | 2 | 10 Ω , 5% resistors |
+| R2 | 1 | 1k Ω , 5% resistor |
+| R4 | 0 | Not installed |
+| R5 | 1 | 51 Ω , 5% resistor |
+| SHDN | 1 | 3-pin header |
+| U1 | 1 | MAX2620EUA |
+| VCONT | 1 | SMA connector (PC mount) |
+| None | 1 | Shunt |
+| None | 1 | MAX2620 circuit board |
+| None | 1 | MAX2620 data sheet |
 
 NOTE:  All capacitors and resistors are size 0805 unless otherwise noted.
 
@@ -47,18 +47,18 @@ NOTE:  All capacitors and resistors are size 0805 unless otherwise noted.
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART         | TEMP. RANGE    | BOARD TYPE    |
-|--------------|----------------|---------------|
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
 | MAX2620EVKIT | -40°C to +85°C | Surface Mount |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER         | PHONE          | FAX            |
-|------------------|----------------|----------------|
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
 | Alpha Industries | (617) 935-5150 | (617) 824-4579 |
-| Coilcraft        | (847) 639-6400 | (847) 639-1469 |
-| Sprague          | (603) 224-1961 | (603) 224-1430 |
-| Trans-Tech       | (301) 695-9400 | (301) 695-7065 |
+| Coilcraft | (847) 639-6400 | (847) 639-1469 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
+| Trans-Tech | (301) 695-9400 | (301) 695-7065 |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
 

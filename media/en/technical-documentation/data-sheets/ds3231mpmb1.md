@@ -33,21 +33,21 @@ Pmod is a trademark of Digilent Inc.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                           |
-|---------------|-------|-------------------------------------------------------|
-| J1            |     1 | 6-pin right-angle male header                         |
-| J2            |     1 | 8-pin (2 x 4) straight male header                    |
-| R1-R4         |     4 | 150 I Q 5% resistors (0603)                           |
-| R5-R8         |     4 | 4.7k I Q 5% resistors (0603)                          |
-| U1            |     1 | Q 5ppm, I 2 C real-time clock (8 SO) Maxim MAX3231MZ+ |
-| -             |     1 | PCB: EPCB3231PM1                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | 6-pin right-angle male header |
+| J2 | 1 | 8-pin (2 x 4) straight male header |
+| R1-R4 | 4 | 150 I Q 5% resistors (0603) |
+| R5-R8 | 4 | 4.7k I Q 5% resistors (0603) |
+| U1 | 1 | Q 5ppm, I 2 C real-time clock (8 SO) Maxim MAX3231MZ+ |
+| - | 1 | PCB: EPCB3231PM1 |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -75,33 +75,33 @@ Note: A battery MUST be present for the DS3231MPMB1 to operate properly.
 
 ## Table 1. Connector J1 (I 2 C Communication)
 
-|   PIN | SIGNAL   | DESCRIPTION                                                                                                                                                                                                                  |
-|-------|----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     1 | RST      | Active-low reset. This pin is an open- drain input/output. It is pulled low if VCC falls below threshold. This output is combined with a debounced pushbutton input function that can be activated to cause a reset request. |
-|     2 | INT /SQW | Active-low interrupt or 1Hz square-wave output. Interrupt function is activated when alarm occurs.                                                                                                                           |
-|     3 | SCL      | I 2 C serial clock                                                                                                                                                                                                           |
-|     4 | SDA      | I 2 C serial data                                                                                                                                                                                                            |
-|     5 | GND      | Ground                                                                                                                                                                                                                       |
-|     6 | VCC      | Power supply                                                                                                                                                                                                                 |
+| PIN | SIGNAL | DESCRIPTION |
+| - | - | - |
+| 1 | RST | Active-low reset. This pin is an open- drain input/output. It is pulled low if VCC falls below threshold. This output is combined with a debounced pushbutton input function that can be activated to cause a reset request. |
+| 2 | INT /SQW | Active-low interrupt or 1Hz square-wave output. Interrupt function is activated when alarm occurs. |
+| 3 | SCL | I 2 C serial clock |
+| 4 | SDA | I 2 C serial data |
+| 5 | GND | Ground |
+| 6 | VCC | Power supply |
 
 ## Table 2. Connector J2 (I 2 C Expansion)
 
-|   PIN | SIGNAL   | DESCRIPTION                               |
-|-------|----------|-------------------------------------------|
-|     1 | SCL      | I 2 C serial clock                        |
-|     2 | SDA      | I 2 C serial data                         |
-|     3 | GND      | Ground                                    |
-|     4 | VCC      | Power supply                              |
-|     5 | SCL      | 2-wire serial clock (same as pin 1 above) |
-|     6 | SDA      | 2-wire serial data (same as pin 2 above)  |
-|     7 | GND      | Ground                                    |
-|     8 | VCC      | Power supply                              |
+| PIN | SIGNAL | DESCRIPTION |
+| - | - | - |
+| 1 | SCL | I 2 C serial clock |
+| 2 | SDA | I 2 C serial data |
+| 3 | GND | Ground |
+| 4 | VCC | Power supply |
+| 5 | SCL | 2-wire serial clock (same as pin 1 above) |
+| 6 | SDA | 2-wire serial data (same as pin 2 above) |
+| 7 | GND | Ground |
+| 8 | VCC | Power supply |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| BAT1          |     1 | Battery holder Memory Protection Devices BH401                            |
-| C1            |     1 | 1 F F Q 10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1A105K          |
-| C2            |     1 | 0.1 F F Q 10%, 10V X74 ceramic capacitor (0603) Murata GRM188R71C104KA01D |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| BAT1 | 1 | Battery holder Memory Protection Devices BH401 |
+| C1 | 1 | 1 F F Q 10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1A105K |
+| C2 | 1 | 0.1 F F Q 10%, 10V X74 ceramic capacitor (0603) Murata GRM188R71C104KA01D |
 
 ## DS3231MPMB1 Periphal Module
 
@@ -149,8 +149,8 @@ Figure 7. DS3231MPMB1 Peripheral Module Component Placement Guide-Solder Side
 
 ## Ordering Information
 
-| PART         | TYPE              |
-|--------------|-------------------|
+| PART | TYPE |
+| - | - |
 | DS3231MPMB1# | Peripheral Module |
 
 # Denotes RoHS compliant.
@@ -159,9 +159,9 @@ Figure 7. DS3231MPMB1 Peripheral Module Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/12 | Initial release | - |
 
 <!-- image -->
 

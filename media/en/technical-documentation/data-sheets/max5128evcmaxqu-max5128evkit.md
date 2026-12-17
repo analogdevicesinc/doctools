@@ -1,13 +1,13 @@
 <!-- lastmod 2022-10-10 -->
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                  |
-|---------------|-------|----------------------------------------------------------------------------------------------|
-| C1            |     1 | 0.1µF ±20%, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107BJ104MA Murata GRM188R71C104K |
-| C2, C3        |     0 | Not installed, capacitors (0603)                                                             |
-| J1            |     1 | Dual-row, 2 x 10 right-angle receptacle                                                      |
-| JU1           |     1 | 2-pin header                                                                                 |
-| JU2, JU3, JU4 |     3 | 3-pin headers                                                                                |
-| R1, R2        |     2 | 100k Ω ±5% resistors (0603)                                                                  |
-| R3            |     1 | 4.7k Ω ±5% resistor (0603)                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±20%, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107BJ104MA Murata GRM188R71C104K |
+| C2, C3 | 0 | Not installed, capacitors (0603) |
+| J1 | 1 | Dual-row, 2 x 10 right-angle receptacle |
+| JU1 | 1 | 2-pin header |
+| JU2, JU3, JU4 | 3 | 3-pin headers |
+| R1, R2 | 2 | 100k Ω ±5% resistors (0603) |
+| R3 | 1 | 4.7k Ω ±5% resistor (0603) |
 
 Windows is a registered trademark of Microsoft Corp.
 
@@ -34,32 +34,32 @@ Order the complete EV system (MAX5128EVCMAXQU+) for  comprehensive evaluation of
 
 ## Ordering Information
 
-| PART              | TEMP RANGE    | IC PACKAGE         | COMMAND MODULE   |
-|-------------------|---------------|--------------------|------------------|
-| MAX5128EVKIT +    | 0°C to +70°C* | 8 µDFN (2mm x 2mm) | Not included     |
-| MAX5128EVCMAXQU + | 0°C to +70°C* | 8 µDFN (2mm x 2mm) | CMAXQUSB+        |
+| PART | TEMP RANGE | IC PACKAGE | COMMAND MODULE |
+| - | - | - | - |
+| MAX5128EVKIT + | 0°C to +70°C* | 8 µDFN (2mm x 2mm) | Not included |
+| MAX5128EVCMAXQU + | 0°C to +70°C* | 8 µDFN (2mm x 2mm) | CMAXQUSB+ |
 
 Note: The Maxim CMAXQUSB+ command module is required when using the MAX5128 EV kit software.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                   |
-|---------------|-------|-------------------------------------------------------------------------------|
-| SW1, SW2      |     2 | Momentary pushbutton switches                                                 |
-| U1            |     1 | MAX5128ELA+ (8-pin µDFN, 2mm x 2mm)                                           |
-| U2            |     1 | Dual CMOS switch debouncer MAX6817EUT+T (6-pin SOT23, 3mm x 3mm)              |
-| U3            |     1 | Dual CMOS inverter Fairchild NC7WZ04P6X (6-pin SC70, 2mm x 2mm) (Top Mark: Z) |
-| -             |     4 | Shunts                                                                        |
-| -             |     1 | PCB: MAX5128 Evaluation Kit+                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| SW1, SW2 | 2 | Momentary pushbutton switches |
+| U1 | 1 | MAX5128ELA+ (8-pin µDFN, 2mm x 2mm) |
+| U2 | 1 | Dual CMOS switch debouncer MAX6817EUT+T (6-pin SOT23, 3mm x 3mm) |
+| U3 | 1 | Dual CMOS inverter Fairchild NC7WZ04P6X (6-pin SC70, 2mm x 2mm) (Top Mark: Z) |
+| - | 4 | Shunts |
+| - | 1 | PCB: MAX5128 Evaluation Kit+ |
 
 ## MAX5128 Evaluation Kit/Evaluation System
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE         |
-|-----------------------|--------------|-----------------|
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com  |
-| Taiyo Yuden           | 800-348-2496 | www.t-yuden.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
 
 Note: Indicate that you are using the MAX5128 when contacting these component suppliers.
 
@@ -149,14 +149,14 @@ The MAX5128 EV kit supports both mechanical pushbuttons and digital inputs to co
 
 ## Table 1. Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                             |
-|----------|------------------|---------------------------------------------------------|
-| JU1      | Installed*       | Low terminal L shunts to ground                         |
-| JU1      | Not installed    | Low terminal L floating                                 |
-| JU2, JU3 | 1-2*             | Wiper position software controlled                      |
-| JU2, JU3 | 2-3              | Wiper position pushbutton controlled (SW1, SW2)         |
-| JU4      | 1-2              | EV kit requires external power supply across VCC pad    |
-| JU4      | 2-3*             | EV kit uses the CMAXQUSB+ command module's power source |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Installed* | Low terminal L shunts to ground |
+| JU1 | Not installed | Low terminal L floating |
+| JU2, JU3 | 1-2* | Wiper position software controlled |
+| JU2, JU3 | 2-3 | Wiper position pushbutton controlled (SW1, SW2) |
+| JU4 | 1-2 | EV kit requires external power supply across VCC pad |
+| JU4 | 2-3* | EV kit uses the CMAXQUSB+ command module's power source |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

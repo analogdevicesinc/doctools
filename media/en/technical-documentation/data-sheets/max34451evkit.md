@@ -40,72 +40,72 @@ Evaluates: MAX34451
 
 ## Component List
 
-| DESIGNATION                                                                  |   QTY | DESCRIPTION                                |
-|------------------------------------------------------------------------------|-------|--------------------------------------------|
-| B1                                                                           |     1 | Black banana jack (GND)                    |
-| C01, C05, C211                                                               |     3 | 1µF, X7R ceramic capacitors (0805)         |
-| C02, C03, C07-C10, C212                                                      |     7 | 0.1µF, X7R ceramic capacitors (0805)       |
-| C06, C11, C20-C35, C215                                                      |     0 | Do not populate, ceramic capacitors (0805) |
-| C0A-C0D, C2A-C2D, C160, C162, C165, C201, C202, C204                         |    14 | 10µF, X5R ceramic capacitors (0805)        |
-| C163                                                                         |     0 | Do not populate, 470µF aluminum capacitor  |
-| C1A-C1D, C04, C60-C67, C161, C164, C203, C214                                |    17 | 0.01µF, X7R ceramic capacitors (0805)      |
-| C213                                                                         |     1 | 220nF, X7R ceramic capacitor (0805)        |
-| D1, D5, D22                                                                  |     3 | Schottky diodes                            |
-| D2-D4, D7                                                                    |     4 | Red LEDs (1206)                            |
-| D20, D21                                                                     |     2 | Red/green dual LEDs                        |
-| DA-DD                                                                        |     4 | Green LEDs (1206)                          |
-| J1, J15                                                                      |     2 | 2-pin headers, 2.54mm pitch                |
-| J2, J22                                                                      |     2 | 4-pin headers, 2.54mm pitch                |
-| J3-J6                                                                        |     4 | 3-pin headers, 2.54mm pitch                |
-| J7, J8                                                                       |     2 | 10-pin (2 x 5) headers, 2.54mm pitch       |
-| J9-J14, J21                                                                  |     0 | Do not populate, headers                   |
-| J20                                                                          |     1 | 5-pin female Mini-USB                      |
-| J23                                                                          |     1 | 8-pin (2 x 4) header, 2.54mm pitch         |
-| R0-R17, R36, R37, R102, R107, R108, R119, R201, R202, R214                   |    27 | 0Ω ±1% resistors (0805)                    |
-| R0A-R0D, R80-R91, R101, R103, R109, R110, R112, R114, R123, R133, R135, R204 |    26 | 100kΩ ±1% resistors (0805)                 |
-| R1A-R1D                                                                      |     4 | 8.66kΩ ±1% resistors (0805)                |
-| R2A-R2D                                                                      |     4 | 3.09kΩ ±1% resistors (0805)                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| B1 | 1 | Black banana jack (GND) |
+| C01, C05, C211 | 3 | 1µF, X7R ceramic capacitors (0805) |
+| C02, C03, C07-C10, C212 | 7 | 0.1µF, X7R ceramic capacitors (0805) |
+| C06, C11, C20-C35, C215 | 0 | Do not populate, ceramic capacitors (0805) |
+| C0A-C0D, C2A-C2D, C160, C162, C165, C201, C202, C204 | 14 | 10µF, X5R ceramic capacitors (0805) |
+| C163 | 0 | Do not populate, 470µF aluminum capacitor |
+| C1A-C1D, C04, C60-C67, C161, C164, C203, C214 | 17 | 0.01µF, X7R ceramic capacitors (0805) |
+| C213 | 1 | 220nF, X7R ceramic capacitor (0805) |
+| D1, D5, D22 | 3 | Schottky diodes |
+| D2-D4, D7 | 4 | Red LEDs (1206) |
+| D20, D21 | 2 | Red/green dual LEDs |
+| DA-DD | 4 | Green LEDs (1206) |
+| J1, J15 | 2 | 2-pin headers, 2.54mm pitch |
+| J2, J22 | 2 | 4-pin headers, 2.54mm pitch |
+| J3-J6 | 4 | 3-pin headers, 2.54mm pitch |
+| J7, J8 | 2 | 10-pin (2 x 5) headers, 2.54mm pitch |
+| J9-J14, J21 | 0 | Do not populate, headers |
+| J20 | 1 | 5-pin female Mini-USB |
+| J23 | 1 | 8-pin (2 x 4) header, 2.54mm pitch |
+| R0-R17, R36, R37, R102, R107, R108, R119, R201, R202, R214 | 27 | 0Ω ±1% resistors (0805) |
+| R0A-R0D, R80-R91, R101, R103, R109, R110, R112, R114, R123, R133, R135, R204 | 26 | 100kΩ ±1% resistors (0805) |
+| R1A-R1D | 4 | 8.66kΩ ±1% resistors (0805) |
+| R2A-R2D | 4 | 3.09kΩ ±1% resistors (0805) |
 
 Evaluates: MAX34451
 
-| DESIGNATION                                               |   QTY | DESCRIPTION                                                                                        |
-|-----------------------------------------------------------|-------|----------------------------------------------------------------------------------------------------|
-| R3A-R3D                                                   |     4 | 49.9Ω ±1% resistors (0805)                                                                         |
-| R4A-R4D                                                   |     4 | 267Ω ±1% resistors (0805)                                                                          |
-| R5A-R5D                                                   |     4 | 1kΩ ±1% resistors (0805)                                                                           |
-| R20-R35, R40-R51, R116-R118, R132, R134, R162, R215, R216 |     0 | Do not populate, resistors (0805)                                                                  |
-| R60-R67, R100, R130, R131, R210                           |    12 | 4.7kΩ ±1% resistors (0805)                                                                         |
-| R68-R75 R111, R161, R164, R207                            |    12 | 10kΩ ±1% resistors (0805)                                                                          |
-| R104, R113, R115, R124, R211, R212                        |     6 | 330Ω ±1% resistors (0805)                                                                          |
-| R105, R106, R213                                          |     3 | 2.2kΩ ±1% resistors (0805)                                                                         |
-| R160, R163, R206                                          |     3 | 45.3kΩ ±1% resistors (0805)                                                                        |
-| R165                                                      |     1 | 0.1Ω ±1% resistor (0805)                                                                           |
-| R203, R205                                                |     2 | 560Ω ±1% resistors (0805)                                                                          |
-| S1, S2                                                    |     2 | SPDT slide switches                                                                                |
-| S3                                                        |     1 | Single-pole pushbutton switch                                                                      |
-| S4                                                        |     1 | 8-pole DIP switch                                                                                  |
-| S5-S7                                                     |     3 | 4-pole DIP switches                                                                                |
-| TP15, TP17-TP25, TP27-TP42                                |    26 | White test points                                                                                  |
-| TP2-TP6, TP9-TP11                                         |     8 | Black test points                                                                                  |
-| TP1                                                       |     1 | Red test point                                                                                     |
-| TP7, TP44                                                 |     2 | Orange test points                                                                                 |
-| TP8, TP43                                                 |     2 | Yellow test points                                                                                 |
-| U1                                                        |     1 | PMBus 16-channel V/I monitor and 12-channel sequencer/ marginer (56 TQFN-EP*) Maxim MAX34451ETNA3+ |
-| U1A-U1D, U4, U5, U22                                      |     7 | 500mA LDO regulators (8 TDFN-EP*) Maxim MAX8902BATA+                                               |
-| U2                                                        |     1 | Digital temperature sensor (8 SO,150mil) Maxim DS75LVS+                                            |
-| U3                                                        |     1 | 25V/V precision current-sense amplifier (SOT23) Maxim MAX9938TEUK+                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R3A-R3D | 4 | 49.9Ω ±1% resistors (0805) |
+| R4A-R4D | 4 | 267Ω ±1% resistors (0805) |
+| R5A-R5D | 4 | 1kΩ ±1% resistors (0805) |
+| R20-R35, R40-R51, R116-R118, R132, R134, R162, R215, R216 | 0 | Do not populate, resistors (0805) |
+| R60-R67, R100, R130, R131, R210 | 12 | 4.7kΩ ±1% resistors (0805) |
+| R68-R75 R111, R161, R164, R207 | 12 | 10kΩ ±1% resistors (0805) |
+| R104, R113, R115, R124, R211, R212 | 6 | 330Ω ±1% resistors (0805) |
+| R105, R106, R213 | 3 | 2.2kΩ ±1% resistors (0805) |
+| R160, R163, R206 | 3 | 45.3kΩ ±1% resistors (0805) |
+| R165 | 1 | 0.1Ω ±1% resistor (0805) |
+| R203, R205 | 2 | 560Ω ±1% resistors (0805) |
+| S1, S2 | 2 | SPDT slide switches |
+| S3 | 1 | Single-pole pushbutton switch |
+| S4 | 1 | 8-pole DIP switch |
+| S5-S7 | 3 | 4-pole DIP switches |
+| TP15, TP17-TP25, TP27-TP42 | 26 | White test points |
+| TP2-TP6, TP9-TP11 | 8 | Black test points |
+| TP1 | 1 | Red test point |
+| TP7, TP44 | 2 | Orange test points |
+| TP8, TP43 | 2 | Yellow test points |
+| U1 | 1 | PMBus 16-channel V/I monitor and 12-channel sequencer/ marginer (56 TQFN-EP*) Maxim MAX34451ETNA3+ |
+| U1A-U1D, U4, U5, U22 | 7 | 500mA LDO regulators (8 TDFN-EP*) Maxim MAX8902BATA+ |
+| U2 | 1 | Digital temperature sensor (8 SO,150mil) Maxim DS75LVS+ |
+| U3 | 1 | 25V/V precision current-sense amplifier (SOT23) Maxim MAX9938TEUK+ |
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| U20           |     1 | Microcontroller (28 SO) Microchip PIC18LF2550-I/SO              |
-| U21           |     1 | 50mA to 600mA current-limit switch (6 SOT23) Maxim MAX4995AAUT+ |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U20 | 1 | Microcontroller (28 SO) Microchip PIC18LF2550-I/SO |
+| U21 | 1 | 50mA to 600mA current-limit switch (6 SOT23) Maxim MAX4995AAUT+ |
 
 ## MAX34451 EV Kit Files
 
-| FILE                             | DESCRIPTION         |
-|----------------------------------|---------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX34451EVKitSoftwareInstall.EXE | Application program |
 
 Note: The .EXE file is downloaded as a .ZIP file.
@@ -135,12 +135,12 @@ Evaluates: MAX34451
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                           |
-|---------------|-------|-------------------------------------------------------|
-| X1            |     1 | 48MHz, 3.3V oscillator (SMD) AVX KC3225A48.0000C30E00 |
-| -             |     9 | Jumpers/shunts                                        |
-| -             |     1 | Mini-USB cable                                        |
-| -             |     1 | PCB: MAX34451 EV Kit                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| X1 | 1 | 48MHz, 3.3V oscillator (SMD) AVX KC3225A48.0000C30E00 |
+| - | 9 | Jumpers/shunts |
+| - | 1 | Mini-USB cable |
+| - | 1 | PCB: MAX34451 EV Kit |
 
 driver.  Once  the  driver  installation  is  complete,  a Windows  message  appears  near  the System  Icon menu, indicating that the hardware is ready to use. Do not attempt to run the GUI prior to this message. If you do, you must close the application and restart it once the driver installation is complete. On some versions of Windows, administrator privileges may be required to install the USB device.
 
@@ -268,12 +268,12 @@ The POR  Status group  box  displays  the  status  of  the POR  bit  of  STATUS\
 
 ## Table 1. DAC Calculator
 
-| OUTPUT EQUATIONS                                     |
-|------------------------------------------------------|
-| I FB = (V OUT )/(R1 + R2)                            |
+| OUTPUT EQUATIONS |
+| - |
+| I FB = (V OUT )/(R1 + R2) |
 | DS4424 R FS = (7.75)/(I FB x Margining Range x 120%) |
-| DS4424 full scale = (0.976 x 127)/(16 x R FS )       |
-| DS4424 step size = Full scale/64                     |
+| DS4424 full scale = (0.976 x 127)/(16 x R FS ) |
+| DS4424 step size = Full scale/64 |
 
 resets the POR bit and changes the displayed message to POR Has Not Occurred .
 
@@ -372,49 +372,49 @@ To  chain  multiple  MAX34451  EV  kits  together  as  one system, follow the st
 
 ## Table 2. Description of LEDs
 
-| LED         | COLOR   | DESCRIPTION                                                                                                            |
-|-------------|---------|------------------------------------------------------------------------------------------------------------------------|
-| D2          | Red     | FAULT0 : A fault has occurred.                                                                                         |
-| D3          | Red     | FAULT1 : A fault has occurred.                                                                                         |
-| D4          | Red     | FAULT2 : A fault has occurred.                                                                                         |
-| D7          | Red     | ALERT : A fault or warning has occurred.                                                                               |
-| DA          | Green   | VOUT0: Channel 0 is on.                                                                                                |
-| DB          | Green   | VOUT1: Channel 1 is on.                                                                                                |
-| DC          | Green   | VOUT2: Channel 2 is on.                                                                                                |
-| DD          | Green   | VOUT3: Channel 3 is on.                                                                                                |
-| D20 (Power) | Red     | USB Power Fault: A fault occurred due to overvoltage limit, current limit, or thermal limit.                           |
-| D20 (Power) | Green   | USB Power: USB power supply is on.                                                                                     |
-| D21(Com)    | Red     | Communication: After the software has initialized the hardware, the LED flashes red when an I 2 C command is received. |
-| D21(Com)    | Green   | Initialized: Hardware has been initialized by software.                                                                |
+| LED | COLOR | DESCRIPTION |
+| - | - | - |
+| D2 | Red | FAULT0 : A fault has occurred. |
+| D3 | Red | FAULT1 : A fault has occurred. |
+| D4 | Red | FAULT2 : A fault has occurred. |
+| D7 | Red | ALERT : A fault or warning has occurred. |
+| DA | Green | VOUT0: Channel 0 is on. |
+| DB | Green | VOUT1: Channel 1 is on. |
+| DC | Green | VOUT2: Channel 2 is on. |
+| DD | Green | VOUT3: Channel 3 is on. |
+| D20 (Power) | Red | USB Power Fault: A fault occurred due to overvoltage limit, current limit, or thermal limit. |
+| D20 (Power) | Green | USB Power: USB power supply is on. |
+| D21(Com) | Red | Communication: After the software has initialized the hardware, the LED flashes red when an I 2 C command is received. |
+| D21(Com) | Green | Initialized: Hardware has been initialized by software. |
 
 ## Table 3. Description of Switches
 
-| SWITCH   | SWITCH POSITION   | DESCRIPTION                                                                              |
-|----------|-------------------|------------------------------------------------------------------------------------------|
-| S1       | On*               | CONTROL0: Pulls the CONTROL0 pin high.                                                   |
-| S2       | On*               | CONTROL1: Pulls the CONTROL1 pin high.                                                   |
-| S3       | Pressed           | Reset: Pulls the RST pin low to reset the device.                                        |
-| S4       | On*               | Multiple Devices: Connects all the multiple device signals to headers J7 and J8.         |
-| S5       | On*               | RS0-RS3: Connects RSn of the device to the output of the power-supply channel.           |
-| S6       | On*               | PSEN0-PSEN3: Connects PSENn of the device to the enable pin of the power-supply channel. |
-| S7       | On*               | PWM0-PWM3: Connects PWMn of the device to the feedback of the power-supply channel.      |
+| SWITCH | SWITCH POSITION | DESCRIPTION |
+| - | - | - |
+| S1 | On* | CONTROL0: Pulls the CONTROL0 pin high. |
+| S2 | On* | CONTROL1: Pulls the CONTROL1 pin high. |
+| S3 | Pressed | Reset: Pulls the RST pin low to reset the device. |
+| S4 | On* | Multiple Devices: Connects all the multiple device signals to headers J7 and J8. |
+| S5 | On* | RS0-RS3: Connects RSn of the device to the output of the power-supply channel. |
+| S6 | On* | PSEN0-PSEN3: Connects PSENn of the device to the enable pin of the power-supply channel. |
+| S7 | On* | PWM0-PWM3: Connects PWMn of the device to the feedback of the power-supply channel. |
 
 ## Table 4. Description of Jumpers
 
-| JUMPER   | JUMPER POSITION   | DESCRIPTION                                                                             |
-|----------|-------------------|-----------------------------------------------------------------------------------------|
-| J1       | VDD-VDUT          | Connects VDD to VDUT (U1).                                                              |
-| J4       | PSEN11*           | Connects the PSEN11/GPO11/ SEQ pin to the PSEN header.                                  |
-| J4       | SEQ               | Connects the PSEN11/GPO11/ SEQ pin to a pullup resistor and SEQ test point.             |
-| J5       | PSEN10*           | Connects the PSEN10/GPO10/ FAULT2 pin to the PSEN header.                               |
-| J5       | FAULT2            | Connects the PSEN10/GPO10/ FAULT2 pin to a pullup resistor, LED, and FAULT2 test point. |
-| J6       | PWM7*             | Connects the PWM7/GPO19/ FAULT1 pin to the PWM header.                                  |
-| J6       | FAULT1            | Connects the PWM7/GPO19/ FAULT1 pin to a pullup resistor, LED, and FAULT1 test point.   |
-| J15      | CSA               | Connects the current sense amplifier (U3) output to RS15.                               |
-| J23      | 5V-5V             | Supplies 5V from the USB I 2 C dongle to the EV kit board.                              |
-| J23      | SDA-SDA           | Connects SDA from the USB I 2 C dongle to the U1 device SDA.                            |
-| J23      | GND-GND           | Connects GND from the USB I 2 C dongle to the EV kit board GND.                         |
-| J23      | SCL-SCL           | Connects SCL from the USB I 2 C dongle to the U1 device SCL.                            |
+| JUMPER | JUMPER POSITION | DESCRIPTION |
+| - | - | - |
+| J1 | VDD-VDUT | Connects VDD to VDUT (U1). |
+| J4 | PSEN11* | Connects the PSEN11/GPO11/ SEQ pin to the PSEN header. |
+| J4 | SEQ | Connects the PSEN11/GPO11/ SEQ pin to a pullup resistor and SEQ test point. |
+| J5 | PSEN10* | Connects the PSEN10/GPO10/ FAULT2 pin to the PSEN header. |
+| J5 | FAULT2 | Connects the PSEN10/GPO10/ FAULT2 pin to a pullup resistor, LED, and FAULT2 test point. |
+| J6 | PWM7* | Connects the PWM7/GPO19/ FAULT1 pin to the PWM header. |
+| J6 | FAULT1 | Connects the PWM7/GPO19/ FAULT1 pin to a pullup resistor, LED, and FAULT1 test point. |
+| J15 | CSA | Connects the current sense amplifier (U3) output to RS15. |
+| J23 | 5V-5V | Supplies 5V from the USB I 2 C dongle to the EV kit board. |
+| J23 | SDA-SDA | Connects SDA from the USB I 2 C dongle to the U1 device SDA. |
+| J23 | GND-GND | Connects GND from the USB I 2 C dongle to the EV kit board GND. |
+| J23 | SCL-SCL | Connects SCL from the USB I 2 C dongle to the U1 device SCL. |
 
 Evaluates: MAX34451
 
@@ -426,22 +426,22 @@ All efforts have been made to ensure that each kit works on the first try, right
 
 Table 5. Troubleshooting
 
-| SYMPTOM                                                                  | CHECK                                                        | SOLUTION                                                                                                                                                                                                                                                               |
-|--------------------------------------------------------------------------|--------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| GUI says hardware not found.                                             | Is the LED labeled D20 red?                                  | If yes, then the electronic fuse is in a fault state. Inspect for electrical shorts on the PCB and make sure that the PCB is not sitting on a conductive surface.                                                                                                      |
-| GUI says hardware not found.                                             | Does the LED labeled D21 turn green when the GUI is running? | If not, then exit the GUI and try running it again. If D20 still does not turn green, then exit the GUI and try connecting the USB cable to a different USB port on the PC and wait for a Windows message that states the hardware is ready to use. Run the GUI again. |
-| GUI says hardware not found.                                             | Are any of the LEDs illuminated?                             | If not, then the PCB may not be getting power from the USB. Try a different USB cable or a different USB port.                                                                                                                                                         |
-| No slave address found and read/writes fail                              | Jumper J1                                                    | Make sure jumper J1 is installed to power the U1 device.                                                                                                                                                                                                               |
-| No slave address found and read/writes fail                              | Jumper J23                                                   | Make sure four jumpers on J23 are installed.                                                                                                                                                                                                                           |
-| Channels do not turn on                                                  | Is there a CONTROL# fault on the Status tab of the GUI?      | If the ON_OFF_CONFIG command is set as turn-on power supplies with the CONTROL0/CONTROL1 pin, then make sure S1 and S2 are in on position.                                                                                                                             |
-| Channels do not turn on                                                  | Is the ALERT LED on and all channel LEDs off?                | If so, make sure switch PSEN (S6) is in the on position to connect the PSENs of U1 device to channel power supplies.                                                                                                                                                   |
-| Channels do not turn on                                                  | Is the ALERT LED on and at least one channel LED on?         | If so, make sure switch RS (S5) is in the on position to connect the power-supply outputs to the U1 device.                                                                                                                                                            |
-| Margining is not working, voltage is not changing                        | S7                                                           | Make sure the PWM (S7) switch is in the on position to connect the PWMs of the U1 device to the FB of channels 0-3.                                                                                                                                                    |
-| Chaining multiple EV kits together using J7 and J8 does not seem to work | S4                                                           | Make sure that all the switches on the 8-pole DIP switch (S4) are in the on position.                                                                                                                                                                                  |
-| The FAULT1 LED does not turn on.                                         | J6                                                           | If the channel is configured to assert the FAULT1 pin, make sure the Output Select for PWM7 on the PWM/GPO tab is set to FAULT1 . On the EV kit, make sure the J6 jumper is set to FAULT1 .                                                                            |
-| The FAULT2 LED does not turn on.                                         | J5                                                           | If the channel is configured to assert the FAULT2 pin, make sure the Output Select for PSEN10 on the PSEN/GPO tab is set to FAULT2 . On the EV kit, make sure the J5 jumper is set to FAULT2 .                                                                         |
-| The SEQ input/output signal is not working                               | J4                                                           | If the channel is configured to generate or match a SEQ signal, make sure the Output Select for PSEN11 on the PSEN/GPO tab is set to SEQ . On the EV kit, make sure the J4 jumper is set to SEQ .                                                                      |
-| The current monitored on RS15 does not work                              | J15                                                          | Make sure the jumper on J15 is populated to connect the output of the current-sense amplifier to RS15.                                                                                                                                                                 |
+| SYMPTOM | CHECK | SOLUTION |
+| - | - | - |
+| GUI says hardware not found. | Is the LED labeled D20 red? | If yes, then the electronic fuse is in a fault state. Inspect for electrical shorts on the PCB and make sure that the PCB is not sitting on a conductive surface. |
+| GUI says hardware not found. | Does the LED labeled D21 turn green when the GUI is running? | If not, then exit the GUI and try running it again. If D20 still does not turn green, then exit the GUI and try connecting the USB cable to a different USB port on the PC and wait for a Windows message that states the hardware is ready to use. Run the GUI again. |
+| GUI says hardware not found. | Are any of the LEDs illuminated? | If not, then the PCB may not be getting power from the USB. Try a different USB cable or a different USB port. |
+| No slave address found and read/writes fail | Jumper J1 | Make sure jumper J1 is installed to power the U1 device. |
+| No slave address found and read/writes fail | Jumper J23 | Make sure four jumpers on J23 are installed. |
+| Channels do not turn on | Is there a CONTROL# fault on the Status tab of the GUI? | If the ON_OFF_CONFIG command is set as turn-on power supplies with the CONTROL0/CONTROL1 pin, then make sure S1 and S2 are in on position. |
+| Channels do not turn on | Is the ALERT LED on and all channel LEDs off? | If so, make sure switch PSEN (S6) is in the on position to connect the PSENs of U1 device to channel power supplies. |
+| Channels do not turn on | Is the ALERT LED on and at least one channel LED on? | If so, make sure switch RS (S5) is in the on position to connect the power-supply outputs to the U1 device. |
+| Margining is not working, voltage is not changing | S7 | Make sure the PWM (S7) switch is in the on position to connect the PWMs of the U1 device to the FB of channels 0-3. |
+| Chaining multiple EV kits together using J7 and J8 does not seem to work | S4 | Make sure that all the switches on the 8-pole DIP switch (S4) are in the on position. |
+| The FAULT1 LED does not turn on. | J6 | If the channel is configured to assert the FAULT1 pin, make sure the Output Select for PWM7 on the PWM/GPO tab is set to FAULT1 . On the EV kit, make sure the J6 jumper is set to FAULT1 . |
+| The FAULT2 LED does not turn on. | J5 | If the channel is configured to assert the FAULT2 pin, make sure the Output Select for PSEN10 on the PSEN/GPO tab is set to FAULT2 . On the EV kit, make sure the J5 jumper is set to FAULT2 . |
+| The SEQ input/output signal is not working | J4 | If the channel is configured to generate or match a SEQ signal, make sure the Output Select for PSEN11 on the PSEN/GPO tab is set to SEQ . On the EV kit, make sure the J4 jumper is set to SEQ . |
+| The current monitored on RS15 does not work | J15 | Make sure the jumper on J15 is populated to connect the output of the current-sense amplifier to RS15. |
 
 │
 
@@ -483,8 +483,8 @@ Figure 16. MAX34451 EV Kit PCB Layout-Bottom Layer
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX34451EVKIT# | EV Kit |
 
 # Denotes an RoHS-compliant device that may include lead(Pb) that is exempt under the RoHS requirements
@@ -493,13 +493,13 @@ Figure 16. MAX34451 EV Kit PCB Layout-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                    | PAGES CHANGED                     |
-|-------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------|
-|                 0 | 5/13            | Initial release                                                                                                                                | -                                 |
-|                 1 | 7/16            | Updated Component List , Menu and Status Bar , Status Tab , and Register Tab sections; updated figures 1, 3, 4 and 6-8, and table numbers 1-5. | 2, 5­ -6, 8, 10, 12-15, 18, 23-24 |
-|                 2 | 7/17            | Updated Component List Designation U1 Description                                                                                              | 2                                 |
-|                 3 | 5/18            | Updated Component List Designation U1 Description                                                                                              | 2                                 |
-|                 4 | 2/19            | Updated Component List Designation U1 Description                                                                                              | 2                                 |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/13 | Initial release | - |
+| 1 | 7/16 | Updated Component List , Menu and Status Bar , Status Tab , and Register Tab sections; updated figures 1, 3, 4 and 6-8, and table numbers 1-5. | 2, 5­ -6, 8, 10, 12-15, 18, 23-24 |
+| 2 | 7/17 | Updated Component List Designation U1 Description | 2 |
+| 3 | 5/18 | Updated Component List Designation U1 Description | 2 |
+| 4 | 2/19 | Updated Component List Designation U1 Description | 2 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

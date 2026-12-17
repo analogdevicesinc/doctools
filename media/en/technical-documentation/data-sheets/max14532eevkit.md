@@ -16,43 +16,43 @@ The MAX14532E evaluation kit (EV kit) provides a proven design to evaluate the M
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14532EEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                            |
-|------------------|-------|------------------------------------------------------------------------|
-| C1, C4, C5       |     3 | 10 F F Q 10%, 16V X7R ceramic capacitors (1206) Murata GRM31CR71C106K  |
-| C2, C3           |     2 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
-| C6               |     1 | 0.01 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C103K |
-| C7, C8, C10, C11 |     0 | Not installed, ceramic capacitors (1210)                               |
-| C9               |     1 | 1uF Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C105K      |
-| D1               |     1 | Red LED (0603) Panasonic LNJ214R8ARA                                   |
-| D2               |     1 | 200mA, 30V Schottky diode (SOT23) Diodes, Inc. BAT54C                  |
-| FB1              |     1 | 220 I at 100MHz, 200mA ferrite bead (0603) Murata BLM18AG221SN1D       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4, C5 | 3 | 10 F F Q 10%, 16V X7R ceramic capacitors (1206) Murata GRM31CR71C106K |
+| C2, C3 | 2 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C6 | 1 | 0.01 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C103K |
+| C7, C8, C10, C11 | 0 | Not installed, ceramic capacitors (1210) |
+| C9 | 1 | 1uF Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C105K |
+| D1 | 1 | Red LED (0603) Panasonic LNJ214R8ARA |
+| D2 | 1 | 200mA, 30V Schottky diode (SOT23) Diodes, Inc. BAT54C |
+| FB1 | 1 | 220 I at 100MHz, 200mA ferrite bead (0603) Murata BLM18AG221SN1D |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| FB2, FB3      |     0 | Not installed, ferrite beads (0603)                                 |
-| J1-J4         |     4 | Mini USB type-AB right-angle receptacles                            |
-| J5, J6        |     2 | 3.5mm stereo headphone jacks                                        |
-| JU1-JU4       |     4 | 3-pin headers                                                       |
-| R1            |     1 | 270 I Q 5% resistor (0603)                                          |
-| R2            |     0 | Not installed, resistor (0603)                                      |
-| U1            |     1 | DP3T USB, audio switch (12 WLP) Maxim MAX14532EEWC+ (Top Mark: AAU) |
-| U2            |     1 | 3V LDO regulator (5 SC70) Maxim MAX8510EXK30+ (Top Mark: +ADT)      |
-| -             |     4 | Shunts (JU1-JU4) Sullins STC02SYAN                                  |
-| -             |     1 | PCB: MAX14532E EVALUATION KIT+                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| FB2, FB3 | 0 | Not installed, ferrite beads (0603) |
+| J1-J4 | 4 | Mini USB type-AB right-angle receptacles |
+| J5, J6 | 2 | 3.5mm stereo headphone jacks |
+| JU1-JU4 | 4 | 3-pin headers |
+| R1 | 1 | 270 I Q 5% resistor (0603) |
+| R2 | 0 | Not installed, resistor (0603) |
+| U1 | 1 | DP3T USB, audio switch (12 WLP) Maxim MAX14532EEWC+ (Top Mark: AAU) |
+| U2 | 1 | 3V LDO regulator (5 SC70) Maxim MAX8510EXK30+ (Top Mark: +ADT) |
+| - | 4 | Shunts (JU1-JU4) Sullins STC02SYAN |
+| - | 1 | PCB: MAX14532E EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Diodes, Inc.                           | 805-446-4800 | www.diodes.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes, Inc. | 805-446-4800 | www.diodes.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp                         | 800-344-2112 | www.panasonic.com           |
+| Panasonic Corp | 800-344-2112 | www.panasonic.com |
 
 Note: Indicate that you are using the MAX14532E when contacting these component suppliers.
 
@@ -101,12 +101,12 @@ The  MAX14532E  EV  kit  is  fully  assembled  and  tested. Follow the steps bel
 
 ## Table 1. Default Shunt Positions
 
-| JUMPER   | SHUNT POSITION   |
-|----------|------------------|
-| JU1      | 1-2              |
-| JU2      | 1-2              |
-| JU3      | 1-2              |
-| JU4      | Installed        |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| JU1 | 1-2 |
+| JU2 | 1-2 |
+| JU3 | 1-2 |
+| JU4 | Installed |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -116,28 +116,28 @@ The  MAX14532E  EV  kit  is  fully  assembled  and  tested. Follow the steps bel
 
 ## Table 2. VCC Power-Supply Configuration (JU1)
 
-| SHUNT POSITION   | VCC SUPPLY      | MAX14532E VCC SOURCE                                                                          |
-|------------------|-----------------|-----------------------------------------------------------------------------------------------|
-| 1-2*             | On-board supply | Device powered by on-board 3V linear regulator (MAX8510)                                      |
-| 2-3              | External supply | Device powered by user-supplied 2.7V to 5V power supply connected to the EXT_VCC and GND pads |
+| SHUNT POSITION | VCC SUPPLY | MAX14532E VCC SOURCE |
+| - | - | - |
+| 1-2* | On-board supply | Device powered by on-board 3V linear regulator (MAX8510) |
+| 2-3 | External supply | Device powered by user-supplied 2.7V to 5V power supply connected to the EXT_VCC and GND pads |
 
 ## Table 3. USB Signal Routing (JU2, JU3, JU4)
 
-| SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | USB SIGNAL ROUTING           |
-|------------------|------------------|------------------|------------------------------|
-| JU3              | JU2              | JU4              | USB SIGNAL ROUTING           |
-| 2-3              | 1-2              | Not installed    | MAX14532E switch off         |
-| 2-3              | 2-3              | Not installed    | J1 signal routed to J2       |
-| 1-2              | 1-2              | Not installed    | J1 signal routed to J3 or J5 |
-| 1-2*             | 1-2*             | Not installed    | J1 signal routed to J4 or J6 |
+| SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | USB SIGNAL ROUTING |
+| - | - | - | - |
+| JU3 | JU2 | JU4 | USB SIGNAL ROUTING |
+| 2-3 | 1-2 | Not installed | MAX14532E switch off |
+| 2-3 | 2-3 | Not installed | J1 signal routed to J2 |
+| 1-2 | 1-2 | Not installed | J1 signal routed to J3 or J5 |
+| 1-2* | 1-2* | Not installed | J1 signal routed to J4 or J6 |
 
 ## Table 4. VBUS Detection (JU4)
 
-| SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | VBUS DETECTION FUNCTION   | USB SIGNAL ROUTING                                                                   |
-|------------------|------------------|------------------|---------------------------|--------------------------------------------------------------------------------------|
-| JU3              | JU2              | JU4              | VBUS DETECTION FUNCTION   | USB SIGNAL ROUTING                                                                   |
-| 1-2*             | X                | Installed*       | VBUS detection enabled    | VBUS > V VBDET : J1signal routed to J2 VBUS < V VBDET : J1 signal routed to J4 or J6 |
-| X                | X                | Not installed    | VBUS detection disabled   | Dependent on jumpers JU2 and JU3 configuration (see Table 3)                         |
+| SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | VBUS DETECTION FUNCTION | USB SIGNAL ROUTING |
+| - | - | - | - | - |
+| JU3 | JU2 | JU4 | VBUS DETECTION FUNCTION | USB SIGNAL ROUTING |
+| 1-2* | X | Installed* | VBUS detection enabled | VBUS > V VBDET : J1signal routed to J2 VBUS < V VBDET : J1 signal routed to J4 or J6 |
+| X | X | Not installed | VBUS detection disabled | Dependent on jumpers JU2 and JU3 configuration (see Table 3) |
 
 X = Don't care.
 

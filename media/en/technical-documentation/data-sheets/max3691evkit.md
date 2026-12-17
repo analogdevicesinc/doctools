@@ -7,24 +7,24 @@ The serial-data output termination can be modified easily to  suit  other  logic
 
 ## Component List
 
-| DESIGNATION                                                                                              |   QTY | DESCRIPTION                                                           |
-|----------------------------------------------------------------------------------------------------------|-------|-----------------------------------------------------------------------|
-| C1                                                                                                       |     1 | 33µF, 16V tantalum capacitor AVX TAJC336M016 or Sprague 293D336X0016D |
-| C2                                                                                                       |     1 | 1µF ceramic capacitor                                                 |
-| C3, C5, C7, C10, C12, C15, C18, C19, C20                                                                 |     9 | 0.1µF ceramic capacitors                                              |
-| C4, C6, C8, C9, C11, C13, C14, C16                                                                       |     8 | 100pF ceramic capacitors                                              |
-| JP1                                                                                                      |     1 | 2-pin header (0.1" centers)                                           |
-| L1, L3, C17                                                                                              |     3 | 0 W resistors                                                         |
-| L2, L4, L5                                                                                               |     3 | 56nH inductors Coilcraft 0805HS-560TKBC                               |
-| R1                                                                                                       |     1 | 1.5 W , 1% resistor                                                   |
-| R2, R6                                                                                                   |     2 | 24 W , 5% resistors                                                   |
-| R3, R7                                                                                                   |     2 | 27 W , 5% resistors                                                   |
-| R4, R8                                                                                                   |     2 | 130 W , 5% resistors                                                  |
-| R5, R9                                                                                                   |     2 | 220 W , 5% resistors                                                  |
-| R10                                                                                                      |     1 | 24.9k W , 1% resistor                                                 |
-| RCLK+, RCLK-, PCLKI+, PCLKI-, PD0+, PD0-, PD1+, PD1-, PD2+, PD2-, PD3+, PD3-, SDO+, SDO-, PCLKO+, PCLKO- |    16 | SMA PC edge-mount connectors                                          |
-| U1                                                                                                       |     1 | MAX3691ECJ 32-pin TQFP                                                |
-| None                                                                                                     |     1 | MAX3691 data sheet                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 33µF, 16V tantalum capacitor AVX TAJC336M016 or Sprague 293D336X0016D |
+| C2 | 1 | 1µF ceramic capacitor |
+| C3, C5, C7, C10, C12, C15, C18, C19, C20 | 9 | 0.1µF ceramic capacitors |
+| C4, C6, C8, C9, C11, C13, C14, C16 | 8 | 100pF ceramic capacitors |
+| JP1 | 1 | 2-pin header (0.1" centers) |
+| L1, L3, C17 | 3 | 0 W resistors |
+| L2, L4, L5 | 3 | 56nH inductors Coilcraft 0805HS-560TKBC |
+| R1 | 1 | 1.5 W , 1% resistor |
+| R2, R6 | 2 | 24 W , 5% resistors |
+| R3, R7 | 2 | 27 W , 5% resistors |
+| R4, R8 | 2 | 130 W , 5% resistors |
+| R5, R9 | 2 | 220 W , 5% resistors |
+| R10 | 1 | 24.9k W , 1% resistor |
+| RCLK+, RCLK-, PCLKI+, PCLKI-, PD0+, PD0-, PD1+, PD1-, PD2+, PD2-, PD3+, PD3-, SDO+, SDO-, PCLKO+, PCLKO- | 16 | SMA PC edge-mount connectors |
+| U1 | 1 | MAX3691ECJ 32-pin TQFP |
+| None | 1 | MAX3691 data sheet |
 
 <!-- image -->
 
@@ -36,17 +36,17 @@ The serial-data output termination can be modified easily to  suit  other  logic
 
 ## Ordering Information
 
-| PART            | TEMP. RANGE    | BOARD TYPE    |
-|-----------------|----------------|---------------|
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
 | MAX3691EVKIT-SO | -40°C to +85°C | Surface Mount |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 803-946-0690 | 803-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Sprague    | 603-224-1961 | 603-224-1430 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Sprague | 603-224-1961 | 603-224-1430 |
 
 Note: Please indicate that you are using the MAX3691 when contacting these component suppliers.
 
@@ -66,10 +66,10 @@ The EV kit serial-data output (SDO+, SDO-) termination network allows the output
 
 Table 1.  Jumpers and Test Points
 
-| NAME    | TYPE   | DESCRIPTION                                     | NORMAL POSITION   |
-|---------|--------|-------------------------------------------------|-------------------|
-| JP1     | 2 pin  | Disables the loop filter                        | Open              |
-| JP3-JP7 | 2 pin  | Jumper locations (can be cut open if necessary) | Shorted           |
+| NAME | TYPE | DESCRIPTION | NORMAL POSITION |
+| - | - | - | - |
+| JP1 | 2 pin | Disables the loop filter | Open |
+| JP3-JP7 | 2 pin | Jumper locations (can be cut open if necessary) | Shorted |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

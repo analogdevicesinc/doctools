@@ -9,12 +9,12 @@ The MAX8672 EV kit also features a thermistor input to monitor battery temperatu
 
 The MAX8672 EV kit comes fully assembled and tested and has an operating temperature range of -40°C to +85°C.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                |
-|---------------|-------|--------------------------------------------------------------------------------------------|
-| C1            |     1 | 0.047µF ±10%, 10V X5R ceramic capacitor (0402) M ur atu GRM 155R7A473K ( or eq ui val ent) |
-| C2            |     1 | 0.1µF ±10%, 10V X5R ceramic capacitor (0402) TD K C 1005X 5R1A104K ( or eq ui val ent)     |
-| C3            |     1 | 47µF ±20%, 6.3V X5R ceramic capacitor (1206) TD K C 3216X 5R0J476M ( or eq ui val ent)     |
-| C4            |     1 | 22µF ±20%, 6.3V X5R ceramic capacitor (1206) TD K C 3216X 5R0J226M ( or eq ui val ent)     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.047µF ±10%, 10V X5R ceramic capacitor (0402) M ur atu GRM 155R7A473K ( or eq ui val ent) |
+| C2 | 1 | 0.1µF ±10%, 10V X5R ceramic capacitor (0402) TD K C 1005X 5R1A104K ( or eq ui val ent) |
+| C3 | 1 | 47µF ±20%, 6.3V X5R ceramic capacitor (1206) TD K C 3216X 5R0J476M ( or eq ui val ent) |
+| C4 | 1 | 22µF ±20%, 6.3V X5R ceramic capacitor (1206) TD K C 3216X 5R0J226M ( or eq ui val ent) |
 
 ## MAXIM
 
@@ -35,42 +35,42 @@ Features
 
 ## Ordering Information
 
-| PART          | TEMP RANGE         | IC PACKAGE          |
-|---------------|--------------------|---------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8672EVKIT+ | -40 ° C to +85 ° C | 14 TDFN (3mm x 3mm) |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                 |
-|---------------|-------|---------------------------------------------------------------------------------------------|
-| C5            |     1 | 0.47µF ±10%, 6.3V X5R ceramic capacitor (0402) M ur ata GRM 155R60J474K ( or eq ui val ent) |
-| C6            |     1 | 0.22µF ±10%, 6.3V X5R ceramic capacitor (0402) TD K C 1005X 5R0J224K ( or eq ui val ent)    |
-| L1            |     1 | 4.7µH ±20% inductor TOKO 1098AS - 4R7M ser i es D E 2812C                                   |
-| R1            |     1 | 549 Ω ±5% resistor (0402)                                                                   |
-| R2            |     1 | 33.2k Ω ±1% resistor (0402)                                                                 |
-| R3            |     1 | 221k Ω ±1% resistor (0402)                                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C5 | 1 | 0.47µF ±10%, 6.3V X5R ceramic capacitor (0402) M ur ata GRM 155R60J474K ( or eq ui val ent) |
+| C6 | 1 | 0.22µF ±10%, 6.3V X5R ceramic capacitor (0402) TD K C 1005X 5R0J224K ( or eq ui val ent) |
+| L1 | 1 | 4.7µH ±20% inductor TOKO 1098AS - 4R7M ser i es D E 2812C |
+| R1 | 1 | 549 Ω ±5% resistor (0402) |
+| R2 | 1 | 33.2k Ω ±1% resistor (0402) |
+| R3 | 1 | 221k Ω ±1% resistor (0402) |
 
 ## MAX8672 Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                          |
-|---------------|-------|--------------------------------------|
-| R4            |     1 | 249k Ω ±1% resistor (0402)           |
-| R5, R9, R10   |     3 | 100k Ω ±1% resistors (0402)          |
-| R6            |     1 | 57.6k Ω ±1% resistor (0402)          |
-| R7            |     1 | Not installed, resistor (0402)       |
-| R8            |     1 | 7.5k Ω ±1% resistor (0402)           |
-| U1            |     1 | MAX8672ETD+ (14-pin TDFN, 3mm x 3mm) |
-| -             |     1 | MAX8672EVKIT+ PCB                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R4 | 1 | 249k Ω ±1% resistor (0402) |
+| R5, R9, R10 | 3 | 100k Ω ±1% resistors (0402) |
+| R6 | 1 | 57.6k Ω ±1% resistor (0402) |
+| R7 | 1 | Not installed, resistor (0402) |
+| R8 | 1 | 7.5k Ω ±1% resistor (0402) |
+| U1 | 1 | MAX8672ETD+ (14-pin TDFN, 3mm x 3mm) |
+| - | 1 | MAX8672EVKIT+ PCB |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| Murata     | 770-436-1300 | www.murata.com        |
-| TDK Corp.  | 888-835-6646 | www.component.tdk.com |
-| TOKO       | 408-432-8281 | www.toko.com          |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata | 770-436-1300 | www.murata.com |
+| TDK Corp. | 888-835-6646 | www.component.tdk.com |
+| TOKO | 408-432-8281 | www.toko.com |
 
 Note: Indicate that you are using the MAX8672 when contacting these component suppliers.
 
@@ -240,16 +240,16 @@ specified thermistor. Resistors R7 and R8 provide pads to  connect external resi
 
 ## Table 1. Series/Parallel Resistors for Different Thermistor* Thresholds
 
-| SERIES ( Ω )   | PARALLEL ( Ω )   |   HOT TEMP ( o C) |   COLD TEMP ( o C) |
-|----------------|------------------|-------------------|--------------------|
-| 0              | -                |                45 |                 -1 |
-| 7.5k           | -                |                50 |               -0.6 |
-| 13.7k          | -                |                55 |               -0.3 |
-| 18.7k          | -                |                60 |                  0 |
-| 18.8k          | 6.8M             |              59.9 |                 -1 |
-| 22.7k          | -                |                65 |                  0 |
-| 23k            | 5.6M             |                65 |                 -1 |
-| 8.6k           | 1.7M             |                50 |                 -5 |
+| SERIES ( Ω ) | PARALLEL ( Ω ) | HOT TEMP ( o C) | COLD TEMP ( o C) |
+| - | - | - | - |
+| 0 | - | 45 | -1 |
+| 7.5k | - | 50 | -0.6 |
+| 13.7k | - | 55 | -0.3 |
+| 18.7k | - | 60 | 0 |
+| 18.8k | 6.8M | 59.9 | -1 |
+| 22.7k | - | 65 | 0 |
+| 23k | 5.6M | 65 | -1 |
+| 8.6k | 1.7M | 50 | -5 |
 
 *100k Ω thermistor at +25 ° C with B = 3977.
 

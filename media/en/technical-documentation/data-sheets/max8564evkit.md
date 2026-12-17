@@ -5,29 +5,29 @@ The MAX8564 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX8564EVKIT | 0 ° C to +70 ° C | 10 µMAX ®    |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX8564EVKIT | 0 ° C to +70 ° C | 10 µMAX ® |
 
-| DESIGNATION       | QTY             | DESCRIPTION                                                        |
-|-------------------|-----------------|--------------------------------------------------------------------|
-| MAX8564 Circuit   | MAX8564 Circuit | MAX8564 Circuit                                                    |
-| C17               | 1               | 0.1µF ± 10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C104K   |
-| C18, C21          | 2               | 2.2µF ± 10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J225K |
-| C19, C20 C22, C23 | 4               | 100µF, 18m Ω , 6.3V aluminum electrolytic Sanyo 6TPE100MI          |
-| C24, C25          | 2               | 1µF ± 10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K    |
-| C26, C27          | 0               | Not installed (0402)                                               |
-| JU4, JU5          | 2               | 3-pin headers                                                      |
-| N3                | 1               | Dual n-channel MOSFET, 30V, 18m Ω (max), SO-8 Vishay Si4922DY      |
-| R10               | 1               | 620 Ω ±5%, resistor (0603)                                         |
-| R11               | 1               | 332 Ω ±1%, resistor (0603)                                         |
-| R12               | 1               | 665 Ω ±1%, resistor (0603)                                         |
-| R13               | 1               | 390 Ω ±5%, resistor (0603)                                         |
-| R14               | 1               | 182 Ω ±1%, resistor (0603)                                         |
-| R15               | 1               | 165 Ω ±1%, resistor (0603)                                         |
-| U2                | 1               | MAX8564EUB                                                         |
-| None              | 2               | Shunts, position 2                                                 |
-| None              | 1               | MAX8564 EV kit PC board                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| MAX8564 Circuit | MAX8564 Circuit | MAX8564 Circuit |
+| C17 | 1 | 0.1µF ± 10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C104K |
+| C18, C21 | 2 | 2.2µF ± 10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J225K |
+| C19, C20 C22, C23 | 4 | 100µF, 18m Ω , 6.3V aluminum electrolytic Sanyo 6TPE100MI |
+| C24, C25 | 2 | 1µF ± 10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K |
+| C26, C27 | 0 | Not installed (0402) |
+| JU4, JU5 | 2 | 3-pin headers |
+| N3 | 1 | Dual n-channel MOSFET, 30V, 18m Ω (max), SO-8 Vishay Si4922DY |
+| R10 | 1 | 620 Ω ±5%, resistor (0603) |
+| R11 | 1 | 332 Ω ±1%, resistor (0603) |
+| R12 | 1 | 665 Ω ±1%, resistor (0603) |
+| R13 | 1 | 390 Ω ±5%, resistor (0603) |
+| R14 | 1 | 182 Ω ±1%, resistor (0603) |
+| R15 | 1 | 165 Ω ±1%, resistor (0603) |
+| U2 | 1 | MAX8564EUB |
+| None | 2 | Shunts, position 2 |
+| None | 1 | MAX8564 EV kit PC board |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -45,28 +45,28 @@ The MAX8564 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Component List
 
-| DESIGNATION                     | QTY                             | DESCRIPTION                                                               |
-|---------------------------------|---------------------------------|---------------------------------------------------------------------------|
-| MAX8563 Circuit (Not Installed) | MAX8563 Circuit (Not Installed) | MAX8563 Circuit (Not Installed)                                           |
-| C1                              | 0                               | 0.1µF ± 10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C104K          |
-| C2, C6, C10                     | 0                               | 2.2µF ± 10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J225K        |
-| C3, C4, C7, C8, C11, C12        | 0                               | 100µF, 18m Ω , 6.3V aluminum electrolytic Sanyo 6TPE100MI                 |
-| C5, C9, C13                     | 0                               | 1µF ± 10%, 16V, X5R ceramic capacitors (0603) TDK C1608X5R1C105K          |
-| C14, C15, C16                   | 0                               | Not installed (0402)                                                      |
-| JU1, JU2, JU3                   | 0                               | 3-pin headers                                                             |
-| N1                              | 0                               | Dual n-channel MOSFET, 30V, 18m Ω (max), SO-8 Vishay Si4922DY             |
-| N2                              | 0                               | n-channel MOSFET, 30V, 50m Ω (max), DPAK Fairchild Semiconductor FDD6630A |
-| R1                              | 0                               | 665 Ω ±1% resistor (0603)                                                 |
-| R2                              | 0                               | 620 Ω ±5% resistor (0603)                                                 |
-| R3                              | 0                               | 332 Ω ±1% resistor (0603)                                                 |
-| R4                              | 0                               | 390 Ω ±5% resistor (0603)                                                 |
-| R5                              | 0                               | 182 Ω ±1% resistor (0603)                                                 |
-| R6                              | 0                               | 165 Ω ±1% resistor (0603)                                                 |
-| R7                              | 0                               | 910 Ω ±5% resistor (0603)                                                 |
-| R8                              | 0                               | 1k Ω ±1% resistor (0603)                                                  |
-| R9                              | 0                               | 249 Ω ±1% resistor (0603)                                                 |
-| U1                              | 0                               | MAX8563EEE                                                                |
-| None                            | 0                               | Shunt, position 2                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| MAX8563 Circuit (Not Installed) | MAX8563 Circuit (Not Installed) | MAX8563 Circuit (Not Installed) |
+| C1 | 0 | 0.1µF ± 10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C104K |
+| C2, C6, C10 | 0 | 2.2µF ± 10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J225K |
+| C3, C4, C7, C8, C11, C12 | 0 | 100µF, 18m Ω , 6.3V aluminum electrolytic Sanyo 6TPE100MI |
+| C5, C9, C13 | 0 | 1µF ± 10%, 16V, X5R ceramic capacitors (0603) TDK C1608X5R1C105K |
+| C14, C15, C16 | 0 | Not installed (0402) |
+| JU1, JU2, JU3 | 0 | 3-pin headers |
+| N1 | 0 | Dual n-channel MOSFET, 30V, 18m Ω (max), SO-8 Vishay Si4922DY |
+| N2 | 0 | n-channel MOSFET, 30V, 50m Ω (max), DPAK Fairchild Semiconductor FDD6630A |
+| R1 | 0 | 665 Ω ±1% resistor (0603) |
+| R2 | 0 | 620 Ω ±5% resistor (0603) |
+| R3 | 0 | 332 Ω ±1% resistor (0603) |
+| R4 | 0 | 390 Ω ±5% resistor (0603) |
+| R5 | 0 | 182 Ω ±1% resistor (0603) |
+| R6 | 0 | 165 Ω ±1% resistor (0603) |
+| R7 | 0 | 910 Ω ±5% resistor (0603) |
+| R8 | 0 | 1k Ω ±1% resistor (0603) |
+| R9 | 0 | 249 Ω ±1% resistor (0603) |
+| U1 | 0 | MAX8563EEE |
+| None | 0 | Shunt, position 2 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -82,12 +82,12 @@ Features
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Fairchild Semiconductor | 972-910-8000 | www.fairchildsemi.com |
-| Sanyo                   | 619-661-6835 | www.sanyo.com         |
-| TDK                     | 888-835-6646 | www.component.tdk.com |
-| Vishay                  | 402-563-6866 | www.vishay.com        |
+| Sanyo | 619-661-6835 | www.sanyo.com |
+| TDK | 888-835-6646 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate you are using the MAX8564 EV kit when contacting these suppliers.
 

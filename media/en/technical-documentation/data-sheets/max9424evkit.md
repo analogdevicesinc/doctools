@@ -5,12 +5,12 @@ The MAX9424 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 The MAX9424 EV kit is a four-layer PC board with 50 Ω controlled-impedance traces. It can also be used to evaluate the MAX9425/MAX9426/MAX9427 PECL/ LVPECL-to-ECL/LVECL translators with different internal input and output terminations (Table 3).
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                            |
-|---------------|-------|------------------------------------------------------------------------------------------------------------------------|
-| C1, C2, C3    |     3 | 10µF ± 10%, 10V tantalum capacitors (case B) AVX TAJB106K010R or Kemet T494B106010AS                                   |
-| C4-C12        |     9 | 0.1µF ± 10%, 16V X7R ceramic chip capacitors (0603) Taiyo Yuden EMK107BJ104KA or Murata GRM39X7R104K016A or equivalent |
-| C13-C21       |     9 | 0.01µF ± 10%, 16V X7R ceramic capacitors (0402) Taiyo Yuden EMK105BJ103KW or Murata GRM36X7R103K016AD or equivalent    |
-| JU1-JU4       |     4 | 3-pin headers                                                                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 10µF ± 10%, 10V tantalum capacitors (case B) AVX TAJB106K010R or Kemet T494B106010AS |
+| C4-C12 | 9 | 0.1µF ± 10%, 16V X7R ceramic chip capacitors (0603) Taiyo Yuden EMK107BJ104KA or Murata GRM39X7R104K016A or equivalent |
+| C13-C21 | 9 | 0.01µF ± 10%, 16V X7R ceramic capacitors (0402) Taiyo Yuden EMK105BJ103KW or Murata GRM36X7R103K016AD or equivalent |
+| JU1-JU4 | 4 | 3-pin headers |
 
 <!-- image -->
 
@@ -25,33 +25,33 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE        |
-|--------------|--------------|-------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX9424EVKIT | 0°C to +70°C | 32 TQFP 5mm ✕ 5mm |
 
 Note: To evaluate the MAX9425EHJ/MAX9426EHJ/MAX9427EHJ, request a MAX9425EHJ/MAX9426EHJ/MAX9427EHJ free sample with the MAX9424EVKIT.
 
 ## Component List
 
-| DESIGNATION                                        |   QTY | DESCRIPTION                        |
-|----------------------------------------------------|-------|------------------------------------|
-| R1, R2, R5-R8                                      |     6 | 49.9 Ω ± 1% resistors (0402)       |
-| R3, R4                                             |     0 | Not installed, resistor (0402)     |
-| R9-R36                                             |    28 | 100 Ω ± 1% resistors (1210), 1/4W  |
-| IN0-IN3, IN0-IN3 , OUT0-OUT3, OUT0-OUT3 , CLK, CLK |    18 | SMA edge-mount connectors          |
-| U1                                                 |     1 | MAX9424EHJ (32-pin TQFP 5mm x 5mm) |
-| None                                               |     4 | Shunts                             |
-| None                                               |     1 | MAX9424 PC board                   |
-| None                                               |     1 | MAX9424 EV kit data sheet          |
-| None                                               |     1 | MAX9424 data sheet                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R2, R5-R8 | 6 | 49.9 Ω ± 1% resistors (0402) |
+| R3, R4 | 0 | Not installed, resistor (0402) |
+| R9-R36 | 28 | 100 Ω ± 1% resistors (1210), 1/4W |
+| IN0-IN3, IN0-IN3 , OUT0-OUT3, OUT0-OUT3 , CLK, CLK | 18 | SMA edge-mount connectors |
+| U1 | 1 | MAX9424EHJ (32-pin TQFP 5mm x 5mm) |
+| None | 4 | Shunts |
+| None | 1 | MAX9424 PC board |
+| None | 1 | MAX9424 EV kit data sheet |
+| None | 1 | MAX9424 data sheet |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE         |
-|-------------|--------------|--------------|-----------------|
-| AVX         | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
-| Kemet       | 864-963-6300 | 864-963-6322 | www.kemet.com   |
-| Murata      | 770-436-1300 | 770-436-3030 | www.murata.com  |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Kemet | 864-963-6300 | 864-963-6322 | www.kemet.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
 | Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
 
 Note: Please indicate that you are using the MAX9424/MAX9425/MAX9426/MAX9427 when contacting these component suppliers.
@@ -117,19 +117,19 @@ The MAX9424 provides pins EN and EN to enable the outputs, and pins SEL and SEL 
 
 ## Table 1. Jumpers JU1 and JU2 Functions
 
-| JU1 SHUNT LOCATION                             | MAX9424 SEL PIN                                | JU2 SHUNT LOCATION                             | MAX9424 SEL PIN                                | MAX9424 OPERATING MODE   |
-|------------------------------------------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|--------------------------|
-| 1 and 2                                        | Connected to VBIAS                             | 2 and 3                                        | Connected to VGG                               | Asynchronous mode        |
-| 2 and 3                                        | Connected to VGG                               | 1 and 2                                        | Connected to VBIAS                             | Synchronous mode         |
-| All other combinations (not driven externally) | All other combinations (not driven externally) | All other combinations (not driven externally) | All other combinations (not driven externally) | Undefined                |
+| JU1 SHUNT LOCATION | MAX9424 SEL PIN | JU2 SHUNT LOCATION | MAX9424 SEL PIN | MAX9424 OPERATING MODE |
+| - | - | - | - | - |
+| 1 and 2 | Connected to VBIAS | 2 and 3 | Connected to VGG | Asynchronous mode |
+| 2 and 3 | Connected to VGG | 1 and 2 | Connected to VBIAS | Synchronous mode |
+| All other combinations (not driven externally) | All other combinations (not driven externally) | All other combinations (not driven externally) | All other combinations (not driven externally) | Undefined |
 
 ## Table 2. Jumpers JU3 and JU4 Functions
 
-| JU3 SHUNT LOCATION                             | MAX9424 EN PIN                                 | JU4 SHUNT LOCATION                             | MAX9424 EN PIN                                 | MAX9424 OUTPUTS   |
-|------------------------------------------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|-------------------|
-| 1 and 2                                        | Connected to VBIAS                             | 2 and 3                                        | Connected to VGG                               | Enabled           |
-| 2 and 3                                        | Connected to VGG                               | 1 and 2                                        | Connected to VBIAS                             | Disabled          |
-| All other combinations (not driven externally) | All other combinations (not driven externally) | All other combinations (not driven externally) | All other combinations (not driven externally) | Undefined         |
+| JU3 SHUNT LOCATION | MAX9424 EN PIN | JU4 SHUNT LOCATION | MAX9424 EN PIN | MAX9424 OUTPUTS |
+| - | - | - | - | - |
+| 1 and 2 | Connected to VBIAS | 2 and 3 | Connected to VGG | Enabled |
+| 2 and 3 | Connected to VGG | 1 and 2 | Connected to VBIAS | Disabled |
+| All other combinations (not driven externally) | All other combinations (not driven externally) | All other combinations (not driven externally) | All other combinations (not driven externally) | Undefined |
 
 An external signal can be used to drive any of the EN, EN ,  SEL,  and SEL control pins by removing the shunt completely from the appropriate jumpers and connecting the external signal to the appropriate SMA connector.  The MAX9424 EV kit does not provide SMA connectors for EN, EN , SEL, and SEL . Before connecting external signals to the EN, EN , SEL, and SEL pins, verify there are no shunts across jumpers JU1-JU4, and add SMA connectors to the appropriate pads.
 
@@ -141,12 +141,12 @@ The MAX9424 EV kit can be used to evaluate the MAX9425/MAX9426/MAX9427 after som
 
 ## Table 3. On-Chip Input and Output Termination
 
-| PART    | INPUT TERMINATION RESISTOR   | OUTPUT TERMINATION RESISTOR   |
-|---------|------------------------------|-------------------------------|
-| MAX9424 | Open                         | Open                          |
-| MAX9425 | Open                         | 50 Ω                          |
-| MAX9426 | 100 Ω                        | Open                          |
-| MAX9427 | 100 Ω                        | 50 Ω                          |
+| PART | INPUT TERMINATION RESISTOR | OUTPUT TERMINATION RESISTOR |
+| - | - | - |
+| MAX9424 | Open | Open |
+| MAX9425 | Open | 50 Ω |
+| MAX9426 | 100 Ω | Open |
+| MAX9427 | 100 Ω | 50 Ω |
 
 <!-- image -->
 

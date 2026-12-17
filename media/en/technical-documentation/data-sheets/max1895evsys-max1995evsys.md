@@ -15,18 +15,18 @@ To evaluate the performance of the MAX1995, configure the MAX1895EVSYS for analo
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | FAX          |
-|-------------------------|--------------|--------------|
-| Diodes Inc.             | 805-446-4800 | 805-446-4850 |
-| Fairchild               | 888-522-5372 | 972-910-8036 |
-| General Semiconductor   | 760-804-9258 | 760-804-9259 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Diodes Inc. | 805-446-4800 | 805-446-4850 |
+| Fairchild | 888-522-5372 | 972-910-8036 |
+| General Semiconductor | 760-804-9258 | 760-804-9259 |
 | International Rectifier | 310-322-3331 | 310-252-7175 |
-| Murata                  | 770-436-1300 | 770-436-3030 |
-| Sumida                  | 847-956-0666 | 847-956-0702 |
-| Taiyo Yuden             | 800-348-2496 | 847-925-0899 |
-| TDK                     | 847-803-6100 | 847-390-4405 |
-| Toko                    | 847-297-0070 | 847-699-1194 |
-| Toshiba                 | 949-455-2000 | 949-859-3963 |
+| Murata | 770-436-1300 | 770-436-3030 |
+| Sumida | 847-956-0666 | 847-956-0702 |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 |
+| TDK | 847-803-6100 | 847-390-4405 |
+| Toko | 847-297-0070 | 847-699-1194 |
+| Toshiba | 949-455-2000 | 949-859-3963 |
 
 Note: Please indicate you are using the MAX1895 when contacting these manufacturers.
 
@@ -48,24 +48,24 @@ SMBus is a trademark of Intel Corp. Windows is a registered trademark of Microso
 
 ## Ordering Information
 
-| PART           | TEMP RANGE   |   NUMBER OF LAMPS |
-|----------------|--------------|-------------------|
-| MAX1895EVSYS-S | 0°C to +70°C |                 1 |
-| MAX1895EVSYS-D | 0°C to +70°C |                 2 |
+| PART | TEMP RANGE | NUMBER OF LAMPS |
+| - | - | - |
+| MAX1895EVSYS-S | 0°C to +70°C | 1 |
+| MAX1895EVSYS-D | 0°C to +70°C | 2 |
 
 ## MAX1895EVSYS-S Component List
 
-| PART           |   QTY | DESCRIPTION                                          |
-|----------------|-------|------------------------------------------------------|
-| MAX1895EVKIT-S |     1 | MAX1895 evaluation kit (for single-lamp application) |
-| MAXSMBUS       |     1 | Interface board                                      |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1895EVKIT-S | 1 | MAX1895 evaluation kit (for single-lamp application) |
+| MAXSMBUS | 1 | Interface board |
 
 ## MAX1895EVSYS-D Component List
 
-| PART           |   QTY | DESCRIPTION                                        |
-|----------------|-------|----------------------------------------------------|
-| MAX1895EVKIT-D |     1 | MAX1895 evaluation kit (for dual-lamp application) |
-| MAXSMBUS       |     1 | Interface board                                    |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1895EVKIT-D | 1 | MAX1895 evaluation kit (for dual-lamp application) |
+| MAXSMBUS | 1 | Interface board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -75,45 +75,45 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## MAX1895EVKIT Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                     |
-|---------------|-------|-------------------------------------------------------------------------------------------------|
-| D3            |     1 | Diode, 1N4148-type Fairchild MMSD4148 General Semiconductor 1N4148W Diodes Incorporated 1N4148W |
-| J1            |     1 | 2 ✕ 10 right angle female receptacle                                                            |
-| JU1, JU8      |     0 | Not installed                                                                                   |
-| JU2, JU3      |     2 | 4-pin headers 'T'                                                                               |
-| JU4, JU6, JU7 |     3 | 3-pin headers                                                                                   |
-| JU5           |     1 | 2-pin header                                                                                    |
-| M1            |     1 | See Table 4                                                                                     |
-| N1A/B, N2A/B  |     2 | See Table 4                                                                                     |
-| R1            |     1 | 100k Ω ± 1% resistor                                                                            |
-| R2, R8        |     0 | Not installed                                                                                   |
-| R3            |     1 | 100k Ω ± 1% resistor                                                                            |
-| R4            |     1 | 49.9k Ω ± 1% resistor                                                                           |
-| R5,R6,R9,R10  |     4 | 10k Ω ± 5% resistors                                                                            |
-| R7            |     1 | 10k Ω potentiometer (multiturn)                                                                 |
-| R11           |     1 | 150 Ω ± 1% resistor (0603)                                                                      |
-| R12           |     2 | 2k Ω ± 5% resistor (0603)                                                                       |
-| R13-R17       |     5 | See Table 4                                                                                     |
-| T1            |     1 | Transformer 93:1 Toko T912MG-1018 (BLC103B style)                                               |
-| T2            |     1 | See Table 4                                                                                     |
-| U1            |     1 | MAX1895EGI                                                                                      |
-| None          |     5 | Shunts for JU2 (1-3), JU3 (1-4), JU4 (1-2), JU6 (1-2), JU7 (1-2)                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D3 | 1 | Diode, 1N4148-type Fairchild MMSD4148 General Semiconductor 1N4148W Diodes Incorporated 1N4148W |
+| J1 | 1 | 2 ✕ 10 right angle female receptacle |
+| JU1, JU8 | 0 | Not installed |
+| JU2, JU3 | 2 | 4-pin headers 'T' |
+| JU4, JU6, JU7 | 3 | 3-pin headers |
+| JU5 | 1 | 2-pin header |
+| M1 | 1 | See Table 4 |
+| N1A/B, N2A/B | 2 | See Table 4 |
+| R1 | 1 | 100k Ω ± 1% resistor |
+| R2, R8 | 0 | Not installed |
+| R3 | 1 | 100k Ω ± 1% resistor |
+| R4 | 1 | 49.9k Ω ± 1% resistor |
+| R5,R6,R9,R10 | 4 | 10k Ω ± 5% resistors |
+| R7 | 1 | 10k Ω potentiometer (multiturn) |
+| R11 | 1 | 150 Ω ± 1% resistor (0603) |
+| R12 | 2 | 2k Ω ± 5% resistor (0603) |
+| R13-R17 | 5 | See Table 4 |
+| T1 | 1 | Transformer 93:1 Toko T912MG-1018 (BLC103B style) |
+| T2 | 1 | See Table 4 |
+| U1 | 1 | MAX1895EGI |
+| None | 5 | Shunts for JU2 (1-3), JU3 (1-4), JU4 (1-2), JU6 (1-2), JU7 (1-2) |
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                                                           |
-|---------------------|-------|-------------------------------------------------------------------------------------------------------|
-| C1, C13, C14, C17   |     4 | See Table 4                                                                                           |
-| C2, C4, C6, C9, C10 |     5 | 0.1µF, 10V, X5R ceramic capacitors Murata GRP155R61A104K Taiyo Yuden LMK105BJ104MV TDK C1005X5R1A104K |
-| C3                  |     1 | 100pF, 50V, NPO ceramic capacitor                                                                     |
-| C5                  |     1 | 0.01µF, 16V, X7R ceramic capacitor                                                                    |
-| C7                  |     1 | 0.022µF, 16V, X7R ceramic capacitor                                                                   |
-| C8                  |     1 | 15pF, 3.1kV, ceramic high- voltage capacitor Murata GRM42D1X3F150J TDK C4520C0G3F150K                 |
-| C11                 |     1 | 1µF, 25V, X7R ceramic capacitor Murata GRM31MR71E105K Taiyo Yuden TMK316BJ105KL TDK C3216X7R1E105K    |
-| C12                 |     0 | Not installed (Use two 0.47µF, 25V capacitors for C11 and C12 to lower ESR and increase efficiency)   |
-| C15                 |     1 | 0.1µF, 25V, X7R ceramic capacitor TDK C1608X7R1E104K                                                  |
-| C16                 |     1 | 0.47µF, 10V, X5R ceramic capacitor Taiyo Yuden LMK107BJ474KA TDK C1µ608X5R1A474K                      |
-| C18                 |     1 | 0.01µF, 50V, X7R ceramic capacitor                                                                    |
-| D1, D4, D5, D6      |     4 | See Table 4                                                                                           |
-| D2                  |     1 | 100mA dual Schottky diode- common anode Diodes Incorporated BAT54AW Central Semiconductor CMSSH-3A    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C13, C14, C17 | 4 | See Table 4 |
+| C2, C4, C6, C9, C10 | 5 | 0.1µF, 10V, X5R ceramic capacitors Murata GRP155R61A104K Taiyo Yuden LMK105BJ104MV TDK C1005X5R1A104K |
+| C3 | 1 | 100pF, 50V, NPO ceramic capacitor |
+| C5 | 1 | 0.01µF, 16V, X7R ceramic capacitor |
+| C7 | 1 | 0.022µF, 16V, X7R ceramic capacitor |
+| C8 | 1 | 15pF, 3.1kV, ceramic high- voltage capacitor Murata GRM42D1X3F150J TDK C4520C0G3F150K |
+| C11 | 1 | 1µF, 25V, X7R ceramic capacitor Murata GRM31MR71E105K Taiyo Yuden TMK316BJ105KL TDK C3216X7R1E105K |
+| C12 | 0 | Not installed (Use two 0.47µF, 25V capacitors for C11 and C12 to lower ESR and increase efficiency) |
+| C15 | 1 | 0.1µF, 25V, X7R ceramic capacitor TDK C1608X7R1E104K |
+| C16 | 1 | 0.47µF, 10V, X5R ceramic capacitor Taiyo Yuden LMK107BJ474KA TDK C1µ608X5R1A474K |
+| C18 | 1 | 0.01µF, 50V, X7R ceramic capacitor |
+| D1, D4, D5, D6 | 4 | See Table 4 |
+| D2 | 1 | 100mA dual Schottky diode- common anode Diodes Incorporated BAT54AW Central Semiconductor CMSSH-3A |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -152,14 +152,14 @@ WARNING! High voltages are present on this evaluation kit. Use caution when maki
 - 10) Start the MAX1895 program by opening its icon in the Start Menu.
 - 11) Observe as the program automatically detects the address of the MAX1895 and starts the main program.
 
-| JU1   | Open   |
-|-------|--------|
-| JU2   | 1-3    |
-| JU3   | 1-4    |
-| JU4   | 1-2    |
-| JU5   | Open   |
-| JU6   | 1-2    |
-| JU7   | 1-2    |
+| JU1 | Open |
+| - | - |
+| JU2 | 1-3 |
+| JU3 | 1-4 |
+| JU4 | 1-2 |
+| JU5 | Open |
+| JU6 | 1-2 |
+| JU7 | 1-2 |
 
 <!-- image -->
 
@@ -221,13 +221,13 @@ Jumper JU3 sets the MAX1895 to either analog interface or SMBus interface. There
 
 ## Table 1. SH/ SUS and SHMD Register Truth Table
 
-| SH /SUS   |   SHMD2 | SHMD1   | SHMD0   | OPERATING MODE       |
-|-----------|---------|---------|---------|----------------------|
-| 0         |       0 | X       | 0       | Operate              |
-| 0         |       0 | X       | 1       | Shutdown STATUS1 set |
-| 1         |       0 | 0       | X       | Operate              |
-| 1         |       0 | 1       | X       | Shutdown STATUS1 set |
-| X         |       1 | X       | X       | Shutdown STATUS1 set |
+| SH /SUS | SHMD2 | SHMD1 | SHMD0 | OPERATING MODE |
+| - | - | - | - | - |
+| 0 | 0 | X | 0 | Operate |
+| 0 | 0 | X | 1 | Shutdown STATUS1 set |
+| 1 | 0 | 0 | X | Operate |
+| 1 | 0 | 1 | X | Shutdown STATUS1 set |
+| X | 1 | X | X | Shutdown STATUS1 set |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -253,19 +253,19 @@ The jumper JU5 must be left open for SMBus operation to prevent loading to the S
 
 Table 2. Jumper Settings Description
 
-| JUMPER   | SHUNT LOCATION   | FUNCTION                                                                                                                                                              |
-|----------|------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | Open*            | Current limit is set by the resistor-divider formed by R1 and R2. (The MAX1895 EV kit is shipped with R1 = 100k Ω and R2 open.)                                       |
-| JU1      | Closed           | Current limit is set to: Note: Remove R1 before installing the shunt. 0 2 1 . ( ) V R of N DS ON                                                                      |
-| JU2      | 1-2              | MINDAC = VCC: disables the DPWM chopping function.                                                                                                                    |
-| JU2      | 1-3*             | MINDAC ≅ 0.67V: MINDAC is connected to REF through a voltage-divider formed by R3 and R4. This voltage sets the DAC's minimum scale output voltage.                   |
-| JU2      | 1-4              | MINDAC = 2V: MINDAC is connected to REF. Analog dimming is disabled.                                                                                                  |
-| JU3      | 1-2              | MODE = REF: (negative-scale analog interface), CTL/SCL = 0V results in maximum brightness.                                                                            |
-| JU3      | 1-3              | MODE = GND: (positive-scale analog interface), CTL/SCL = 0V results in minimum brightness.                                                                            |
-| JU3      | 1-4*             | MODE = VCC: enable SMBus interface.                                                                                                                                   |
-| JU4      | Open             | Used for analog interface: drive CRF/SDA with an external voltage. The external voltage is the reference voltage. (JU3 must be in 1-2 or 1-3 position. JU5 = closed.) |
-| JU4      | 1-2*             | Used for SMBus interface: CRF/SDA connected to VCC through 10k Ω pullup resistor.                                                                                     |
-| JU4      | 2-3              | Used for analog interface: CRF/SDA = VCC. VCC is the full-brightness reference input voltage. (JU3 must be in 1-2 or 1-3 position. JU5 = closed.)                     |
+| JUMPER | SHUNT LOCATION | FUNCTION |
+| - | - | - |
+| JU1 | Open* | Current limit is set by the resistor-divider formed by R1 and R2. (The MAX1895 EV kit is shipped with R1 = 100k Ω and R2 open.) |
+| JU1 | Closed | Current limit is set to: Note: Remove R1 before installing the shunt. 0 2 1 . ( ) V R of N DS ON |
+| JU2 | 1-2 | MINDAC = VCC: disables the DPWM chopping function. |
+| JU2 | 1-3* | MINDAC ≅ 0.67V: MINDAC is connected to REF through a voltage-divider formed by R3 and R4. This voltage sets the DAC's minimum scale output voltage. |
+| JU2 | 1-4 | MINDAC = 2V: MINDAC is connected to REF. Analog dimming is disabled. |
+| JU3 | 1-2 | MODE = REF: (negative-scale analog interface), CTL/SCL = 0V results in maximum brightness. |
+| JU3 | 1-3 | MODE = GND: (positive-scale analog interface), CTL/SCL = 0V results in minimum brightness. |
+| JU3 | 1-4* | MODE = VCC: enable SMBus interface. |
+| JU4 | Open | Used for analog interface: drive CRF/SDA with an external voltage. The external voltage is the reference voltage. (JU3 must be in 1-2 or 1-3 position. JU5 = closed.) |
+| JU4 | 1-2* | Used for SMBus interface: CRF/SDA connected to VCC through 10k Ω pullup resistor. |
+| JU4 | 2-3 | Used for analog interface: CRF/SDA = VCC. VCC is the full-brightness reference input voltage. (JU3 must be in 1-2 or 1-3 position. JU5 = closed.) |
 
 <!-- image -->
 
@@ -289,31 +289,31 @@ To use a different voltage for the gate drivers, cut the trace shorting jumper J
 
 ## Table 2. Jumper Settings Description (continued)
 
-| JUMPER   | SHUNT LOCATION   | FUNCTION                                                                                                                                             |
-|----------|------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU5      | Open*            | Used for SMBus interface: drive CRF/SDA with SMBus data.                                                                                             |
-| JU5      | Closed           | Used for analog interface: drive CRF/SDA with analog voltage. (Connect JU2 to 1-2 position to use VCC as the analog voltage.)                        |
-| JU6      | 1-2*             | Used for SMBus interface: CTL/SCL connected to VCC through 10k Ω pullup resistor.                                                                    |
-| JU6      | 2-3              | Used for analog interface: CTL/SCL connected to ADC reference input voltage (CRF/SDA) through potentiometer R8. Adjusting R8 changes the brightness. |
-| JU7      | 1-2*             | Used for SMBus mode: SH /SUS is connected to VCC through 10k Ω pullup resistor.                                                                      |
-| JU7      | 2-3              | Places the MAX1895 into shutdown.                                                                                                                    |
-| JU8      | Open             | Drive VDD (power supply for the gate drivers) with an external power supply.                                                                         |
-| JU8      | Closed*          | VDD is tied to VCC (pin 28, 5.3V linear regulator output).                                                                                           |
+| JUMPER | SHUNT LOCATION | FUNCTION |
+| - | - | - |
+| JU5 | Open* | Used for SMBus interface: drive CRF/SDA with SMBus data. |
+| JU5 | Closed | Used for analog interface: drive CRF/SDA with analog voltage. (Connect JU2 to 1-2 position to use VCC as the analog voltage.) |
+| JU6 | 1-2* | Used for SMBus interface: CTL/SCL connected to VCC through 10k Ω pullup resistor. |
+| JU6 | 2-3 | Used for analog interface: CTL/SCL connected to ADC reference input voltage (CRF/SDA) through potentiometer R8. Adjusting R8 changes the brightness. |
+| JU7 | 1-2* | Used for SMBus mode: SH /SUS is connected to VCC through 10k Ω pullup resistor. |
+| JU7 | 2-3 | Places the MAX1895 into shutdown. |
+| JU8 | Open | Drive VDD (power supply for the gate drivers) with an external power supply. |
+| JU8 | Closed* | VDD is tied to VCC (pin 28, 5.3V linear regulator output). |
 
 * Default position
 
 ## Table 3. Jumper Settings Quick Reference
 
-| JUMPER   | SMBUS DIGITAL INTERFACE   | ANALOG INTERFACE   |
-|----------|---------------------------|--------------------|
-| JU1      | Open                      | Open               |
-| JU2      | 1-3                       | 1-3                |
-| JU3      | 1-4                       | 1-2 or 1-3         |
-| JU4      | 1-2                       | 2-3                |
-| JU5      | Open                      | Closed             |
-| JU6      | 1-2                       | 2-3                |
-| JU7      | 1-2                       | 1-2                |
-| JU8      | Closed                    | Closed             |
+| JUMPER | SMBUS DIGITAL INTERFACE | ANALOG INTERFACE |
+| - | - | - |
+| JU1 | Open | Open |
+| JU2 | 1-3 | 1-3 |
+| JU3 | 1-4 | 1-2 or 1-3 |
+| JU4 | 1-2 | 2-3 |
+| JU5 | Open | Closed |
+| JU6 | 1-2 | 2-3 |
+| JU7 | 1-2 | 1-2 |
+| JU8 | Closed | Closed |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -321,24 +321,24 @@ To use a different voltage for the gate drivers, cut the trace shorting jumper J
 
 Table 4. Components Different Between the Single-Lamp and Dual-Lamp Boards
 
-| DESIGNATION   | MAX1895EVKIT-S (SINGLE LAMP)   | MAX1895EVKIT-S (SINGLE LAMP)                                                                           | MAX1895EVKIT-D (DUAL LAMP)   | MAX1895EVKIT-D (DUAL LAMP)                                                                                                                       |
-|---------------|--------------------------------|--------------------------------------------------------------------------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
-| DESIGNATION   | QTY                            | DESCRIPTION                                                                                            | QTY                          | DESCRIPTION                                                                                                                                      |
-| C1            | 1                              | 4.7µF, 25V ceramic capacitor Taiyo Yuden TMK325BJ475MN TDK C3225X7R1E475M                              | 1                            | 10µF, 25V ceramic capacitor Taiyo Yuden TMK432BJ106MM TDK C4532X7R1E106M                                                                         |
-| C13           | 0                              | Not installed                                                                                          | 1                            | 0.1µF, 16V ceramic capacitor Murata GRM188R71C104K Taiyo Yuden EMK107BJ104KA TDK C1608X7R1C104K                                                  |
-| C14           | 0                              | Not installed                                                                                          | 1                            | 15pF, 3kV high-voltage ceramic capacitor Murata GRM42D1X3F150J TDK C4520C0G3F150K                                                                |
-| C17           | 0                              | Not installed                                                                                          | 1                            | 0.022µF, 16V ceramic capacitor Murata GRP155R71C223K Taiyo Yuden EMK105BJ223KV TDK C1005X7R1E223K                                                |
-| D1            | 1                              | 1N4148-type diode Diodes Inc. MMBD4148 Fairchild Semiconductor MMBD4148 General Semiconductor IMBD4148 | 1                            | 6.2V zener diode Central Semiconductor CMPZ5234B Diodes Inc. BZX84C6V2 Fairchild Semiconductor MMBZ5234B                                         |
-| D4            | 0                              | Not installed                                                                                          | 1                            | 6.2V zener diode Central Semiconductor CMPZ5234B Diodes Inc. BZX84C6V2 Fairchild Semiconductor MMBZ5234B                                         |
-| D5            | 0                              | Not installed                                                                                          | 1                            | 1N4148-type diode Diodes Inc. 1N4148W Fairchild Semiconductor MMSD4148 General Semiconductor 1N4148W                                             |
-| D6            | 0                              | Not installed                                                                                          | 1                            | Dual Schottky common-cathode diode Central Semiconductor CMPSH-3C Diodes Inc. BAT54C Fairchild Semiconductor BAT54C General Semiconductor BAT54C |
-| M1            | 0                              | Not installed                                                                                          | 1                            | 2N7002 MOSFET Central Semiconductor 2N7002 Diodes Inc. 2N7002 General Semiconductor 2N7002                                                       |
-| N1, N2        | 2                              | Dual N-channel MOSFETs Fairchild Semiconductor FDC6561AN                                               | 2                            | Dual N-channel MOSFETs Fairchild Semiconductor FDS6930A                                                                                          |
-| R13           | 0                              | Not installed                                                                                          | 1                            | 4.7k Ω ± 5% resistor                                                                                                                             |
-| R14           | 0                              | Not installed                                                                                          | 1                            | 20k Ω ± 5% resistor                                                                                                                              |
-| R15           | 0                              | Not installed                                                                                          | 1                            | 2k Ω ± 5% resistor                                                                                                                               |
-| R16, R17      | 2                              | 0 Ω resistors                                                                                          | 0                            | Not installed                                                                                                                                    |
-| T2            | 0                              | Not installed                                                                                          | 1                            | Transformer 93:1 Toko T912MG-1018 (BLC103B Style)                                                                                                |
+| DESIGNATION | MAX1895EVKIT-S (SINGLE LAMP) | MAX1895EVKIT-S (SINGLE LAMP) | MAX1895EVKIT-D (DUAL LAMP) | MAX1895EVKIT-D (DUAL LAMP) |
+| - | - | - | - | - |
+| DESIGNATION | QTY | DESCRIPTION | QTY | DESCRIPTION |
+| C1 | 1 | 4.7µF, 25V ceramic capacitor Taiyo Yuden TMK325BJ475MN TDK C3225X7R1E475M | 1 | 10µF, 25V ceramic capacitor Taiyo Yuden TMK432BJ106MM TDK C4532X7R1E106M |
+| C13 | 0 | Not installed | 1 | 0.1µF, 16V ceramic capacitor Murata GRM188R71C104K Taiyo Yuden EMK107BJ104KA TDK C1608X7R1C104K |
+| C14 | 0 | Not installed | 1 | 15pF, 3kV high-voltage ceramic capacitor Murata GRM42D1X3F150J TDK C4520C0G3F150K |
+| C17 | 0 | Not installed | 1 | 0.022µF, 16V ceramic capacitor Murata GRP155R71C223K Taiyo Yuden EMK105BJ223KV TDK C1005X7R1E223K |
+| D1 | 1 | 1N4148-type diode Diodes Inc. MMBD4148 Fairchild Semiconductor MMBD4148 General Semiconductor IMBD4148 | 1 | 6.2V zener diode Central Semiconductor CMPZ5234B Diodes Inc. BZX84C6V2 Fairchild Semiconductor MMBZ5234B |
+| D4 | 0 | Not installed | 1 | 6.2V zener diode Central Semiconductor CMPZ5234B Diodes Inc. BZX84C6V2 Fairchild Semiconductor MMBZ5234B |
+| D5 | 0 | Not installed | 1 | 1N4148-type diode Diodes Inc. 1N4148W Fairchild Semiconductor MMSD4148 General Semiconductor 1N4148W |
+| D6 | 0 | Not installed | 1 | Dual Schottky common-cathode diode Central Semiconductor CMPSH-3C Diodes Inc. BAT54C Fairchild Semiconductor BAT54C General Semiconductor BAT54C |
+| M1 | 0 | Not installed | 1 | 2N7002 MOSFET Central Semiconductor 2N7002 Diodes Inc. 2N7002 General Semiconductor 2N7002 |
+| N1, N2 | 2 | Dual N-channel MOSFETs Fairchild Semiconductor FDC6561AN | 2 | Dual N-channel MOSFETs Fairchild Semiconductor FDS6930A |
+| R13 | 0 | Not installed | 1 | 4.7k Ω ± 5% resistor |
+| R14 | 0 | Not installed | 1 | 20k Ω ± 5% resistor |
+| R15 | 0 | Not installed | 1 | 2k Ω ± 5% resistor |
+| R16, R17 | 2 | 0 Ω resistors | 0 | Not installed |
+| T2 | 0 | Not installed | 1 | Transformer 93:1 Toko T912MG-1018 (BLC103B Style) |
 
 <!-- image -->
 

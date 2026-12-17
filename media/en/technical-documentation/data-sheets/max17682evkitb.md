@@ -66,11 +66,11 @@ The  EN/UVLO  pin  on  the  device  serves  as  an  on/ off  control  while  als
 
 ## Table 1. Enable Control (EN/UVLO) (J1) Jumper Settings
 
-| SHUNT POSITION   | EN/UVLO PIN                                      | V OUT OUTPUT          |
-|------------------|--------------------------------------------------|-----------------------|
-| 1-2              | Connected to V IN                                | Always Enabled        |
-| 2-3              | Connected to GND                                 | Always Disabled       |
-| Open*            | Connected to midpoint of R1, R2 resistor-divider | Enabled at V IN ≥ 15V |
+| SHUNT POSITION | EN/UVLO PIN | V OUT OUTPUT |
+| - | - | - |
+| 1-2 | Connected to V IN | Always Enabled |
+| 2-3 | Connected to GND | Always Disabled |
+| Open* | Connected to midpoint of R1, R2 resistor-divider | Enabled at V IN ≥ 15V |
 
 * Default position.
 
@@ -96,44 +96,44 @@ LOAD TRANSIENT RESPONSE (LOAD CURRENT STEPPED FROM 200mA TO 400mA)
 
 ## Component Suppliers
 
-| SUPPLIER         | WEBSITE                |
-|------------------|------------------------|
-| Wurth Electronik | www.we-online.com      |
-| Murata Americas  | www.murataamericas.com |
-| Panasonic Corp.  | www.panasonic.com      |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Wurth Electronik | www.we-online.com |
+| Murata Americas | www.murataamericas.com |
+| Panasonic Corp. | www.panasonic.com |
 
 Note: Indicate that you are using the MAX17682 when contacting these component suppliers.
 
 ## MAX17682 EV Kit B Bill of Materials
 
-| S. No. Designation   | Description                                      | Maufacturer Part No.              |
-|----------------------|--------------------------------------------------|-----------------------------------|
-| 1 C1                 | 1 10µF ±10%, 50V X7R                             | Murata GRM32ER71H106KA12          |
-| 2 C2                 | 1 47µF, 80V aluminum electrolytic capacitor      | Panasonic EEEFK1K470P             |
-| 3 C3                 | 1 0.10µF ±10% , 100V X7R                         | Murata GRM319R72A104KA01          |
-| 4 C5,C6              | 2 22µF ±10%, 16V X7R                             | Murata GRM32ER71C226KEA8          |
-| 5 C4                 | 1 10µF ±10%, 35V X7R                             | Murata GRM32ER7YA106MA12          |
-| 6 C7                 | 1 22nF±10%,25V, X7R                              | Murata GRM155R71E223KA61D         |
-| 7 C8                 | 1 470pF ±10%, 50V, X7R                           | Murata GRM155R71H471KA01D         |
-| 8 C9                 | 1 10nF ±10%, 25V, X7R                            | Murata GRM155R71E103KA01J         |
-| 9 C10                | 1 0.1µF ±10%, 16V X7R                            | Murata GRM155R71C104K             |
-| 10 C11               | 1 2.2µF ±10%, 10V X7R                            | Murata GRM188R71A225K             |
-| 11 C12               | 1 2700PF 3KV X7R                                 | AVX 1812HC272KAZ1A                |
-| 12 T1                | 1 33µH                                           | Wurth Electronik Inc. 750343672   |
-| 13 D1                | 1 Diode Schottky 200V 1A                         | Micro Commercial Co. SMD1200PL-TP |
-| 14 U1                | 1 MAX17682 TQFN10 4*4mm Iso buck DC-DC converter | MAX17682                          |
-| 15 U2                | 1 Shunt regulator SOT25                          | ST MICROELECTRONICS TL431AIYDT    |
-| 16 R1                | 1 3.3M OHM1%1/10W                                | Vishay CRCW06033M30FKEB           |
-| 17 R2                | 1 274K OHM1%1/10W                                | Vishay CRCW0603240KFKEB           |
-| 18 R3                | 1 91K OHM1%1/16W                                 | Vishay CRCW040278K7FKED           |
-| 19 R10               | 1 10K OHM1%1/16W                                 | Vishay CRCW040210K0FKEE           |
-| 20 R4                | 1 10.5K OHM1%1/16W                               | Vishay CRCW040210K0FKEE           |
-| 21 R5                | 1 6.04K OHM1%1/16W                               | Vishay CRCW04026K04FKED           |
-| 22 R6                | 1 10K OHM1%1/16W                                 | Vishay CRCW040210K0FKEE           |
-| 23 R7                | 1 OPEN                                           | - -                               |
-| 24 R8                | 1 22OHM1%1/10W                                   | Panasonic ERJ-2RKF22R0X           |
-| 25 R9                | 1 90.9K OHM1%1/16W                               | Vishay CRCW040290K9FKED           |
-| 26 R10               | 1 10K OHM1%1/16W                                 | Vishay CRCW040210K0JNEE           |
+| S. No. Designation | Description | Maufacturer Part No. |
+| - | - | - |
+| 1 C1 | 1 10µF ±10%, 50V X7R | Murata GRM32ER71H106KA12 |
+| 2 C2 | 1 47µF, 80V aluminum electrolytic capacitor | Panasonic EEEFK1K470P |
+| 3 C3 | 1 0.10µF ±10% , 100V X7R | Murata GRM319R72A104KA01 |
+| 4 C5,C6 | 2 22µF ±10%, 16V X7R | Murata GRM32ER71C226KEA8 |
+| 5 C4 | 1 10µF ±10%, 35V X7R | Murata GRM32ER7YA106MA12 |
+| 6 C7 | 1 22nF±10%,25V, X7R | Murata GRM155R71E223KA61D |
+| 7 C8 | 1 470pF ±10%, 50V, X7R | Murata GRM155R71H471KA01D |
+| 8 C9 | 1 10nF ±10%, 25V, X7R | Murata GRM155R71E103KA01J |
+| 9 C10 | 1 0.1µF ±10%, 16V X7R | Murata GRM155R71C104K |
+| 10 C11 | 1 2.2µF ±10%, 10V X7R | Murata GRM188R71A225K |
+| 11 C12 | 1 2700PF 3KV X7R | AVX 1812HC272KAZ1A |
+| 12 T1 | 1 33µH | Wurth Electronik Inc. 750343672 |
+| 13 D1 | 1 Diode Schottky 200V 1A | Micro Commercial Co. SMD1200PL-TP |
+| 14 U1 | 1 MAX17682 TQFN10 4*4mm Iso buck DC-DC converter | MAX17682 |
+| 15 U2 | 1 Shunt regulator SOT25 | ST MICROELECTRONICS TL431AIYDT |
+| 16 R1 | 1 3.3M OHM1%1/10W | Vishay CRCW06033M30FKEB |
+| 17 R2 | 1 274K OHM1%1/10W | Vishay CRCW0603240KFKEB |
+| 18 R3 | 1 91K OHM1%1/16W | Vishay CRCW040278K7FKED |
+| 19 R10 | 1 10K OHM1%1/16W | Vishay CRCW040210K0FKEE |
+| 20 R4 | 1 10.5K OHM1%1/16W | Vishay CRCW040210K0FKEE |
+| 21 R5 | 1 6.04K OHM1%1/16W | Vishay CRCW04026K04FKED |
+| 22 R6 | 1 10K OHM1%1/16W | Vishay CRCW040210K0FKEE |
+| 23 R7 | 1 OPEN | - - |
+| 24 R8 | 1 22OHM1%1/10W | Panasonic ERJ-2RKF22R0X |
+| 25 R9 | 1 90.9K OHM1%1/16W | Vishay CRCW040290K9FKED |
+| 26 R10 | 1 10K OHM1%1/16W | Vishay CRCW040210K0JNEE |
 
 ## MAX17682 EV Kit B Schematics
 
@@ -173,17 +173,17 @@ MAX17682EV Kit B-Bottom
 
 # Denotes RoHS compliant.
 
-| PART            | TYPE   |
-|-----------------|--------|
-| MAX17682EVKITB# | EVKIT  |
+| PART | TYPE |
+| - | - |
+| MAX17682EVKITB# | EVKIT |
 
 ## MAX17682 Evaluation .it %
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

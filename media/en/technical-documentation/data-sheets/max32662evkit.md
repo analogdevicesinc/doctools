@@ -208,31 +208,31 @@ Note: The pull-up resistor enabled by installing the shunt on JP2 serves a dual-
 
 Table 1. Jumper Connection Guide
 
-| JUMPER   | SIGNAL                 | SETTINGS   | DESCRIPTION                                                                                                                                                             |
-|----------|------------------------|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JP1      | VREF EN                | 1-2*       | Connects the external voltage reference to the VREF pin; must be enabled in the software. See the External Voltage Reference (VREF) section for additional information. |
-| JP1      | VREF EN                | Open       | Disconnects the external voltage reference.                                                                                                                             |
-| JP2      | I2C1_SCL_PU            | 1-2        | Connects the pull-up to I2C1A_SCL (P0.6); sourced by V_AUX.                                                                                                             |
-| JP2      | I2C1_SCL_PU            | Open*      | Disconnects the pull-up from I2C1A_SCL (P0.6); sourced by V_AUX.                                                                                                        |
-| JP3      | N/A                    | N/A        | Does not exist.                                                                                                                                                         |
-| JP4      | I2C1_SDA_PU            | 1-2        | Connects the pull-up to I2C1A_SDA (P0.9); sourced by V_AUX.                                                                                                             |
-| JP4      | I2C1_SDA_PU            | Open*      | Disconnects the pull-up from I2C1A_SDA (P0.9); sourced by V_AUX.                                                                                                        |
-| JP5      | LED0 EN                | 1-2*       | Enables LED0.                                                                                                                                                           |
-| JP5      | LED0 EN                | Open       | Disables LED0.                                                                                                                                                          |
-| JP6      | CTS0A EN               | 1-2*       | Connects the USB-to-serial bridge to UART0A_CTS (P0.20).                                                                                                                |
-| JP6      | CTS0A EN               | Open       | Disconnects the USB-to-serial bridge from UART0A_CTS (P0.20).                                                                                                           |
-| JP7      | RX0A EN                | 1-2*       | Connects the USB-to-serial bridge to UART0A_RX (P0.11).                                                                                                                 |
-| JP7      | RX0A EN                | Open       | Disconnects the USB-to-serial bridge from UART0A_RX (P0.11).                                                                                                            |
-| JP8      | TX0A EN                | 1-2*       | Connects the USB-to-serial bridge to UART0A_TX (P0.10).                                                                                                                 |
-| JP8      | TX0A EN                | Open       | Disconnects the USB-to-serial bridge from UART0A_TX (P0.10).                                                                                                            |
-| JP9      | RTS0A EN               | 1-2*       | Connects the USB-to-serial bridge to UART0A_RTS (P0.19).                                                                                                                |
-| JP9      | RTS0A EN               | Open       | Disconnects the USB-to-serial bridge from UART0A_RTS (P0.19).                                                                                                           |
-| JP10     | VCORE EN               | 1-2*       | Connects 1V1 to VCORE.                                                                                                                                                  |
-| JP10     | VCORE EN               | Open       | Disconnects 1V1 from VCORE.                                                                                                                                             |
-| JP11     | VDDIO/VDDA SEL (V_AUX) | 2-1*       | Connects 1V8 to V_AUX, VDDIO EN (JP12), and VDDA EN (JP13) jumpers.                                                                                                     |
-| JP11     | VDDIO/VDDA SEL (V_AUX) | 2-3        | Connects 3V3 to V_AUX, VDDIO EN (JP12), and VDDA EN (JP13) jumpers.                                                                                                     |
-| JP12     | VDDIO EN               | 1-2*       | Connects the JP11 selected voltage to VDDIO.                                                                                                                            |
-| JP12     | VDDIO EN               | Open       | Disconnects the voltage from VDDIO.                                                                                                                                     |
+| JUMPER | SIGNAL | SETTINGS | DESCRIPTION |
+| - | - | - | - |
+| JP1 | VREF EN | 1-2* | Connects the external voltage reference to the VREF pin; must be enabled in the software. See the External Voltage Reference (VREF) section for additional information. |
+| JP1 | VREF EN | Open | Disconnects the external voltage reference. |
+| JP2 | I2C1_SCL_PU | 1-2 | Connects the pull-up to I2C1A_SCL (P0.6); sourced by V_AUX. |
+| JP2 | I2C1_SCL_PU | Open* | Disconnects the pull-up from I2C1A_SCL (P0.6); sourced by V_AUX. |
+| JP3 | N/A | N/A | Does not exist. |
+| JP4 | I2C1_SDA_PU | 1-2 | Connects the pull-up to I2C1A_SDA (P0.9); sourced by V_AUX. |
+| JP4 | I2C1_SDA_PU | Open* | Disconnects the pull-up from I2C1A_SDA (P0.9); sourced by V_AUX. |
+| JP5 | LED0 EN | 1-2* | Enables LED0. |
+| JP5 | LED0 EN | Open | Disables LED0. |
+| JP6 | CTS0A EN | 1-2* | Connects the USB-to-serial bridge to UART0A_CTS (P0.20). |
+| JP6 | CTS0A EN | Open | Disconnects the USB-to-serial bridge from UART0A_CTS (P0.20). |
+| JP7 | RX0A EN | 1-2* | Connects the USB-to-serial bridge to UART0A_RX (P0.11). |
+| JP7 | RX0A EN | Open | Disconnects the USB-to-serial bridge from UART0A_RX (P0.11). |
+| JP8 | TX0A EN | 1-2* | Connects the USB-to-serial bridge to UART0A_TX (P0.10). |
+| JP8 | TX0A EN | Open | Disconnects the USB-to-serial bridge from UART0A_TX (P0.10). |
+| JP9 | RTS0A EN | 1-2* | Connects the USB-to-serial bridge to UART0A_RTS (P0.19). |
+| JP9 | RTS0A EN | Open | Disconnects the USB-to-serial bridge from UART0A_RTS (P0.19). |
+| JP10 | VCORE EN | 1-2* | Connects 1V1 to VCORE. |
+| JP10 | VCORE EN | Open | Disconnects 1V1 from VCORE. |
+| JP11 | VDDIO/VDDA SEL (V_AUX) | 2-1* | Connects 1V8 to V_AUX, VDDIO EN (JP12), and VDDA EN (JP13) jumpers. |
+| JP11 | VDDIO/VDDA SEL (V_AUX) | 2-3 | Connects 3V3 to V_AUX, VDDIO EN (JP12), and VDDA EN (JP13) jumpers. |
+| JP12 | VDDIO EN | 1-2* | Connects the JP11 selected voltage to VDDIO. |
+| JP12 | VDDIO EN | Open | Disconnects the voltage from VDDIO. |
 
 ## MAX32662 Evaluation Kit
 
@@ -240,110 +240,110 @@ Table 1. Jumper Connection Guide
 
 ## MAX32662 Evaluation Kit
 
-| JP13   | VDDA EN    | 1-2*       | Connects the JP11 selected voltage to VDDA.                                                                            |
-|--------|------------|------------|------------------------------------------------------------------------------------------------------------------------|
-|        |            | Open       | Disconnects the voltage from VDDA.                                                                                     |
-| SW4    | BOOTLOADER | 2-1* (DIS) | Breaks the connection to P0.6.                                                                                         |
-|        |            | 2-3 (EN)   | Connects P0.6 to ground. See the Secure Communications Protocol Bootloader (SCPBL) section for additional information. |
+| JP13 | VDDA EN | 1-2* | Connects the JP11 selected voltage to VDDA. |
+| - | - | - | - |
+|  |  | Open | Disconnects the voltage from VDDA. |
+| SW4 | BOOTLOADER | 2-1* (DIS) | Breaks the connection to P0.6. |
+|  |  | 2-3 (EN) | Connects P0.6 to ground. See the Secure Communications Protocol Bootloader (SCPBL) section for additional information. |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX32662EVKIT# | EV Kit |
 
 Evaluates: MAX32662
 
 ## MAX32662 EV Kit Bill of Materials
 
-|   QTY | PART REFERENCE              | VALUE            | DNI   | BOM DESCRIPTION                  | MANUFACTURER PN     | MANUFACTURER          |
-|-------|-----------------------------|------------------|-------|----------------------------------|---------------------|-----------------------|
-|     4 | C2 C3 C19 C20               | 100nF            |       | CAP CER 0.1UF 16V 10% X7R 0402   | GRM155R71C104KA88D  | Murata Electronics    |
-|     2 | C4 C9                       | 1uF              |       | CAP CER 1uF 16V 10% X7R 0603     | GCM188R71C105KA64D  | Murata Electronics    |
-|     1 | C5                          | 10uF             |       | CAP CER 10UF 6.3V 20% X5R 0603   | CL10A106MQ8NNNC     | Samsung Electro- Mech |
-|     1 | C6                          | 10uF             |       | CAP CER 10UF 6.3V 20% X5R 0402   | GRJ155R60J106ME11D  | Murata Electronics    |
-|     3 | C7 C33 C36                  | 100nF            |       | CAP CER 0.1UF 10V 10% X5R 0402   | GRM155R61A104KA01D  | Murata Electronics    |
-|     4 | C8 C16 C17 C18              | 1uF              |       | CAP CER 1UF 16V 10% X5R 0402     | GRT155R61C105KE01D  | Murata Electronics    |
-|     1 | C10                         | 10uF             |       | CAP CER 10UF 10V 10% X7R 0805    | CL21B106KPQNNNE     | Samsung Electro- Mech |
-|     7 | C11 C14 C15 C23 C27 C28 C29 | DNI              |       | DNI                              | -                   | -                     |
-|     2 | C12 C13                     | 12pF             |       | CAP CER 12PF 50V 5% NP0 0402     | CL05C120JB5NNNC     | Samsung Electro- Mech |
-|     1 | C21                         | 2.2uF            |       | CAP CER 2.2UF 25V 10% X5R 0402   | ZRB157R61E225KE11D  | Murata Electronics    |
-|     1 | C22                         | 1uF              | DNI   | CAP CER 1UF 16V 10% X5R 0402     | GRT155R61C105KE01D  | Murata Electronics    |
-|     1 | C26                         | 1uF              |       | CAP CER 1UF 35V 10% X5R 0603     | GMK107BJ105KA-T     | Taiyo Yuden           |
-|     2 | C34 C35                     | 47pF             |       | CAP CER 47PF 50V 1% NP0 0402     | C1005C0G1H470F050BA | TDK Corporation       |
-|     1 | C37                         | 4.7uF            |       | CAP CER 4.7uF 10V 10% X5R 0603   | C0603C475K8PACTU    | Kemet                 |
-|     1 | C38                         | 10nF             |       | CAP CER 10000PF 25V 10% X7R 0603 | CL10B103KA8NNNC     | Samsung Electro- Mech |
-|     1 | C39                         | 100nF            |       | CAP CER 0.1uF 16V 10% X7R 0603   | C0603C104K4RACTU    | Kemet                 |
-|     1 | CN1                         | MICRO USB B R/A  |       | CONN RCPT 5POS MICRO USB B R/A   | 47346-0001          | Molex                 |
-|     1 | D1                          | BLUE             |       | LED 469NM BLUE DIFF 1206 SMD     | HSMR-C150           | Avago Technologies    |
-|     4 | D2 D3 D4 D5                 | GRN              |       | LED 565NM WTR CLR GREEN 1206     | SML-LX1206GC-TR     | Lumex Opto            |
-|     4 | H1 H2 H3 H4                 | DNI              |       | DNI MTG 125DRL 300PAD            | -                   | -                     |
-|     1 | J2                          | SMA              |       | CONN SMA JACK STR 50 OHM PCB     | 901-10112           | Amphenol RF           |
-|     1 | J3                          | 10P CORTEX DEBUG |       | IDC BOX HEADER 0.050 10 POS SMD  | 3220-10-0300-00     | CNC Tech              |
-|     1 | J4                          | 503480-1000      |       | CONN FFC FPC 10POS 0.50MM R/A    | 503480-1000         | Molex, LLC            |
-|     1 | J6                          | SMA              | DNI   | CONN SMA JACK STR 50 OHM PCB     | 901-10112           | Amphenol RF           |
+| QTY | PART REFERENCE | VALUE | DNI | BOM DESCRIPTION | MANUFACTURER PN | MANUFACTURER |
+| - | - | - | - | - | - | - |
+| 4 | C2 C3 C19 C20 | 100nF |  | CAP CER 0.1UF 16V 10% X7R 0402 | GRM155R71C104KA88D | Murata Electronics |
+| 2 | C4 C9 | 1uF |  | CAP CER 1uF 16V 10% X7R 0603 | GCM188R71C105KA64D | Murata Electronics |
+| 1 | C5 | 10uF |  | CAP CER 10UF 6.3V 20% X5R 0603 | CL10A106MQ8NNNC | Samsung Electro- Mech |
+| 1 | C6 | 10uF |  | CAP CER 10UF 6.3V 20% X5R 0402 | GRJ155R60J106ME11D | Murata Electronics |
+| 3 | C7 C33 C36 | 100nF |  | CAP CER 0.1UF 10V 10% X5R 0402 | GRM155R61A104KA01D | Murata Electronics |
+| 4 | C8 C16 C17 C18 | 1uF |  | CAP CER 1UF 16V 10% X5R 0402 | GRT155R61C105KE01D | Murata Electronics |
+| 1 | C10 | 10uF |  | CAP CER 10UF 10V 10% X7R 0805 | CL21B106KPQNNNE | Samsung Electro- Mech |
+| 7 | C11 C14 C15 C23 C27 C28 C29 | DNI |  | DNI | - | - |
+| 2 | C12 C13 | 12pF |  | CAP CER 12PF 50V 5% NP0 0402 | CL05C120JB5NNNC | Samsung Electro- Mech |
+| 1 | C21 | 2.2uF |  | CAP CER 2.2UF 25V 10% X5R 0402 | ZRB157R61E225KE11D | Murata Electronics |
+| 1 | C22 | 1uF | DNI | CAP CER 1UF 16V 10% X5R 0402 | GRT155R61C105KE01D | Murata Electronics |
+| 1 | C26 | 1uF |  | CAP CER 1UF 35V 10% X5R 0603 | GMK107BJ105KA-T | Taiyo Yuden |
+| 2 | C34 C35 | 47pF |  | CAP CER 47PF 50V 1% NP0 0402 | C1005C0G1H470F050BA | TDK Corporation |
+| 1 | C37 | 4.7uF |  | CAP CER 4.7uF 10V 10% X5R 0603 | C0603C475K8PACTU | Kemet |
+| 1 | C38 | 10nF |  | CAP CER 10000PF 25V 10% X7R 0603 | CL10B103KA8NNNC | Samsung Electro- Mech |
+| 1 | C39 | 100nF |  | CAP CER 0.1uF 16V 10% X7R 0603 | C0603C104K4RACTU | Kemet |
+| 1 | CN1 | MICRO USB B R/A |  | CONN RCPT 5POS MICRO USB B R/A | 47346-0001 | Molex |
+| 1 | D1 | BLUE |  | LED 469NM BLUE DIFF 1206 SMD | HSMR-C150 | Avago Technologies |
+| 4 | D2 D3 D4 D5 | GRN |  | LED 565NM WTR CLR GREEN 1206 | SML-LX1206GC-TR | Lumex Opto |
+| 4 | H1 H2 H3 H4 | DNI |  | DNI MTG 125DRL 300PAD | - | - |
+| 1 | J2 | SMA |  | CONN SMA JACK STR 50 OHM PCB | 901-10112 | Amphenol RF |
+| 1 | J3 | 10P CORTEX DEBUG |  | IDC BOX HEADER 0.050 10 POS SMD | 3220-10-0300-00 | CNC Tech |
+| 1 | J4 | 503480-1000 |  | CONN FFC FPC 10POS 0.50MM R/A | 503480-1000 | Molex, LLC |
+| 1 | J6 | SMA | DNI | CONN SMA JACK STR 50 OHM PCB | 901-10112 | Amphenol RF |
 
 www.analog.com
 
 ## Evaluates: MAX32662 MAX32662 Evaluation Kit
 
-|   1 | JH1                                            | 10P 1x10       |     | CONN HEADER .100 SINGL STR 10POS   | PEC10SAAN        | Sullins                |
-|-----|------------------------------------------------|----------------|-----|------------------------------------|------------------|------------------------|
-|   1 | JH2                                            | 8P 2x4         |     | CONN HEADER .100 DUAL STR 8POS     | PEC04DAAN        | Sullins                |
-|   1 | JH3                                            | 3P 3.5mm       |     | TERM BLK 3POS SIDE ENT 3.5MM PCB   | 1984620          | Phoenix Contact        |
-|   1 | JH4                                            | 12P 1x12       |     | CONN HEADER .100 SINGL STR 12POS   | PEC12SAAN        | Sullins                |
-|  11 | JP1 JP2 JP4 JP5 JP6 JP7 JP8 JP9 JP10 JP12 JP13 | JUMPER         |     | CONN HEADER .100 SINGL STR 2POS    | PEC02SAAN        | Sullins                |
-|   1 | JP11                                           | 3P 3x1         |     | CONN HEADER .100 SINGL STR 3POS    | PEC03SAAN        | Sullins                |
-|   1 | L2                                             | HZ1206C202R-10 |     | FERRITE CHIP SIGNAL 2000 OHM SMD   | HZ1206C202R-10   | Laird-Signal Integrity |
-|   1 | L3                                             | BLM21PG221SN1D |     | FERRITE CHIP 220 OHM 0805          | BLM21PG221SN1D   | Murata Electronics     |
-|   1 | PCB1                                           | PCB            |     | -                                  | -                | -                      |
-|   1 | Q1                                             | VP2110K1-G     |     | MOSFET P-CH 100V 0.12A SOT23-3     | VP2110K1-G       | Microchip Technology   |
-|   2 | Q2 Q3                                          | BSS806N        |     | MOSFET N-CH 20V 2.3A SOT23         | BSS806N H6327    | Infineon Technologies  |
-|   6 | R1 R5 R17 R18 R20 R21                          | 10K            |     | RES SMD 10K OHM 1% 1/16W 0402      | RC0402FR-0710KL  | Yageo                  |
-|   1 | R2                                             | DNI            |     | DNI 0402                           | -                | -                      |
-|   2 | R3 R30                                         | 2.21K          |     | RES SMD 2.21K OHM 1% 1/10W 0402    | ERJ-2RKF2211X    | Panasonic Electronics  |
-|   5 | R4 R6 R7 R9 R28                                | 0              |     | RES 0.0 OHM 1/10W JUMP 0402 SMD    | ERJ-2GE0R00X     | Panasonic Electronics  |
-|   1 | R8                                             | 75             | DNI | RES 75 OHM 1% 1/10W 0402 SMD       | RK73H1ERTTP75R0F | KOA Speer Electronics  |
-|   3 | R10 R26 R39                                    | 49.9           | DNI | RES SMD 49.9 OHM 1% 1/10W 0402     | ERJ-2RKF49R9X    | Panasonic Electronics  |
-|   1 | R11                                            | 1K             |     | RES 1K OHM 1/10W 1% 0603 SMD       | ERJ-3EKF1001V    | Panasonic Electronics  |
-|   2 | R13 R43                                        | 100            |     | RES SMD 100 OHM 1% 1/10W 0603      | RC0603FR-07100RL | Yageo                  |
-|   1 | R14                                            | 150K           |     | RES 150K OHM 1/10W 1% 0603 SMD     | ERJ-3EKF1503V    | Panasonic Electronics  |
-|   4 | R15 R33 R35 R38                                | 332            |     | RES 332 OHM 1/10W 1% 0603 SMD      | ERJ-3EKF3320V    | Panasonic Electronics  |
-|   6 | R16 R31 R44 R45 R46 R47                        | 0              |     | RES SMD 0 OHM JUMPER 1/10W 0603    | RC0603JR-070RL   | Yageo                  |
-|   2 | R19 R22                                        | 27             |     | RES SMD 27 OHM 1% 1/10W 0402       | ERJ-2RKF27R0X    | Panasonic Electronics  |
-|   1 | R23                                            | 1M             |     | RES SMD 1M OHM 5% 1/8W 0805        | ERJ-6GEYJ105V    | Panasonic Electronics  |
-|   1 | R27                                            | 10             |     | RES 10 OHM 1/10W 1% 0603 SMD       | ERJ-3EKF10R0V    | Panasonic Electronics  |
-|   1 | R34                                            | 3.32K          |     | RES 3.32K OHM 1/10W 1% 0603 SMD    | ERJ-3EKF3321V    | Panasonic Electronics  |
-|   1 | R36                                            | 18.7K          |     | RES SMD 18.7K OHM 1% 1/10W 0402    | ERJ-2RKF1872X    | Panasonic Electronics  |
+| 1 | JH1 | 10P 1x10 |  | CONN HEADER .100 SINGL STR 10POS | PEC10SAAN | Sullins |
+| - | - | - | - | - | - | - |
+| 1 | JH2 | 8P 2x4 |  | CONN HEADER .100 DUAL STR 8POS | PEC04DAAN | Sullins |
+| 1 | JH3 | 3P 3.5mm |  | TERM BLK 3POS SIDE ENT 3.5MM PCB | 1984620 | Phoenix Contact |
+| 1 | JH4 | 12P 1x12 |  | CONN HEADER .100 SINGL STR 12POS | PEC12SAAN | Sullins |
+| 11 | JP1 JP2 JP4 JP5 JP6 JP7 JP8 JP9 JP10 JP12 JP13 | JUMPER |  | CONN HEADER .100 SINGL STR 2POS | PEC02SAAN | Sullins |
+| 1 | JP11 | 3P 3x1 |  | CONN HEADER .100 SINGL STR 3POS | PEC03SAAN | Sullins |
+| 1 | L2 | HZ1206C202R-10 |  | FERRITE CHIP SIGNAL 2000 OHM SMD | HZ1206C202R-10 | Laird-Signal Integrity |
+| 1 | L3 | BLM21PG221SN1D |  | FERRITE CHIP 220 OHM 0805 | BLM21PG221SN1D | Murata Electronics |
+| 1 | PCB1 | PCB |  | - | - | - |
+| 1 | Q1 | VP2110K1-G |  | MOSFET P-CH 100V 0.12A SOT23-3 | VP2110K1-G | Microchip Technology |
+| 2 | Q2 Q3 | BSS806N |  | MOSFET N-CH 20V 2.3A SOT23 | BSS806N H6327 | Infineon Technologies |
+| 6 | R1 R5 R17 R18 R20 R21 | 10K |  | RES SMD 10K OHM 1% 1/16W 0402 | RC0402FR-0710KL | Yageo |
+| 1 | R2 | DNI |  | DNI 0402 | - | - |
+| 2 | R3 R30 | 2.21K |  | RES SMD 2.21K OHM 1% 1/10W 0402 | ERJ-2RKF2211X | Panasonic Electronics |
+| 5 | R4 R6 R7 R9 R28 | 0 |  | RES 0.0 OHM 1/10W JUMP 0402 SMD | ERJ-2GE0R00X | Panasonic Electronics |
+| 1 | R8 | 75 | DNI | RES 75 OHM 1% 1/10W 0402 SMD | RK73H1ERTTP75R0F | KOA Speer Electronics |
+| 3 | R10 R26 R39 | 49.9 | DNI | RES SMD 49.9 OHM 1% 1/10W 0402 | ERJ-2RKF49R9X | Panasonic Electronics |
+| 1 | R11 | 1K |  | RES 1K OHM 1/10W 1% 0603 SMD | ERJ-3EKF1001V | Panasonic Electronics |
+| 2 | R13 R43 | 100 |  | RES SMD 100 OHM 1% 1/10W 0603 | RC0603FR-07100RL | Yageo |
+| 1 | R14 | 150K |  | RES 150K OHM 1/10W 1% 0603 SMD | ERJ-3EKF1503V | Panasonic Electronics |
+| 4 | R15 R33 R35 R38 | 332 |  | RES 332 OHM 1/10W 1% 0603 SMD | ERJ-3EKF3320V | Panasonic Electronics |
+| 6 | R16 R31 R44 R45 R46 R47 | 0 |  | RES SMD 0 OHM JUMPER 1/10W 0603 | RC0603JR-070RL | Yageo |
+| 2 | R19 R22 | 27 |  | RES SMD 27 OHM 1% 1/10W 0402 | ERJ-2RKF27R0X | Panasonic Electronics |
+| 1 | R23 | 1M |  | RES SMD 1M OHM 5% 1/8W 0805 | ERJ-6GEYJ105V | Panasonic Electronics |
+| 1 | R27 | 10 |  | RES 10 OHM 1/10W 1% 0603 SMD | ERJ-3EKF10R0V | Panasonic Electronics |
+| 1 | R34 | 3.32K |  | RES 3.32K OHM 1/10W 1% 0603 SMD | ERJ-3EKF3321V | Panasonic Electronics |
+| 1 | R36 | 18.7K |  | RES SMD 18.7K OHM 1% 1/10W 0402 | ERJ-2RKF1872X | Panasonic Electronics |
 
 ## Evaluates: MAX32662
 
 ## MAX32662 Evaluation Kit
 
-|   1 | R37                 | 49.9K               |     | RES 49.9K OHM 1/10W 1% 0603 SMD   | ERJ-3EKF4992V               | Panasonic Electronics   |
-|-----|---------------------|---------------------|-----|-----------------------------------|-----------------------------|-------------------------|
-|   1 | R41                 | 120                 |     | RES SMD 120 OHM 1% 1/10W 0402     | ERJ-2RKF1200X               | Panasonic Electronics   |
-|   1 | R42                 | 0                   | DNI | RES SMD 0 OHM JUMPER 1/10W 0603   | RC0603JR-070RL              | Yageo                   |
-|   5 | SH1 SH2 SH3 SH4 SH5 | DNI                 |     | DNI 2 NET SHORT                   | -                           | -                       |
-|   1 | SW1                 | B3S-1002 BY OMZ     |     | SWITCH TACTILE SPST- NO 0.05A 24V | B3S-1002 BY OMZ             | Omron Electronics       |
-|   1 | SW2                 | B3S-1000P           |     | SWITCH TACTILE SPST- NO 0.05A 24V | B3S-1000P                   | Omron Electronics       |
-|   1 | SW3                 | SPDT 3A             |     | SWITCH TOGGLE SPDT 3A 120V        | ET01MD1AGE                  | C&K Components          |
-|   1 | SW4                 | CL-SB-12A-01T       |     | SWITCH SLIDE SPDT 200MA 12V       | CL-SB-12A-01T               | Nidec Copal Electronics |
-|   1 | TP1                 | YLW                 |     | TEST POINT PC MULTI PURPOSE YEL   | 5014                        | Keystone Electronics    |
-|   2 | TP2 TP7             | BLUE                |     | TEST POINT PC MULTI PURPOSE BLUE  | 5127                        | Keystone Electronics    |
-|   1 | TP3                 | 1P                  |     | CONN HEADER .100 SINGL STR 1POS   | PEC01SAAN                   | Sullins                 |
-|   2 | TP4 TP8             | BLK                 |     | TEST POINT PC MULTI PURPOSE BLK   | 5011                        | Keystone Electronics    |
-|   1 | U1                  | MAX32662GTJ+ SKT    |     | MAX32662GTJ+ 32P QFN              | MAX32662GTJ+                | Analog Devices          |
-|   1 | U2                  | MAX6071AAUT21+T     |     | IC VREF SERIES 0.04% SOT23-6      | MAX6071AAUT21+T             | Analog Devices          |
-|   1 | U3                  | CFAF128128B1- 0145T |     | LCD TFT Full Color 1.45" 128x128  | CFAF128128B1-0145T          | Crystalfontz            |
-|   1 | U4                  | FT231XS-R           |     | IC USB SERIAL FULL UART 20SSOP    | FT231XS-R                   | FTDI                    |
-|   1 | U5                  | MAX3207EAUT+T       |     | ESD PROT DIFF SOT23-6             | MAX3207EAUT+T               | Analog Devices          |
-|   1 | U7                  | DS1233AZ-10+T&R     |     | IC SUPERVISOR 1 CHANNEL SOT223-3  | DS1233AZ-10+T&R             | Analog Devices          |
-|   1 | U8                  | MAX1806EUA33+       |     | IC REG LDO 3.3V/ADJ 0.5A 8UMAX    | MAX1806EUA33+               | Analog Devices          |
-|   2 | U9 U10              | MAX1806EUA18+       |     | Low Dropout Linear Regulator      | MAX1806EUA18+               | Analog Devices          |
-|   1 | U11                 | LTC2875HS8#PBF      |     | IC TRANSCEIVER - CANbus 1/1 8SO   | LTC2875HS8#PBF              | Analog Devices          |
-|   1 | Y1                  | 24.5760MHZ          |     | CRYSTAL 24.5760MHZ 12PF SMD       | ABM8AIG-24.576MHZ- 12-2Z-T3 | Abracon                 |
-|   1 | Y2                  | 32.7680 KHZ         |     | CRYSTAL 32.7680KHZ 6PF SMD        | ECS-.327-6-16R-TR           | ECS                     |
+| 1 | R37 | 49.9K |  | RES 49.9K OHM 1/10W 1% 0603 SMD | ERJ-3EKF4992V | Panasonic Electronics |
+| - | - | - | - | - | - | - |
+| 1 | R41 | 120 |  | RES SMD 120 OHM 1% 1/10W 0402 | ERJ-2RKF1200X | Panasonic Electronics |
+| 1 | R42 | 0 | DNI | RES SMD 0 OHM JUMPER 1/10W 0603 | RC0603JR-070RL | Yageo |
+| 5 | SH1 SH2 SH3 SH4 SH5 | DNI |  | DNI 2 NET SHORT | - | - |
+| 1 | SW1 | B3S-1002 BY OMZ |  | SWITCH TACTILE SPST- NO 0.05A 24V | B3S-1002 BY OMZ | Omron Electronics |
+| 1 | SW2 | B3S-1000P |  | SWITCH TACTILE SPST- NO 0.05A 24V | B3S-1000P | Omron Electronics |
+| 1 | SW3 | SPDT 3A |  | SWITCH TOGGLE SPDT 3A 120V | ET01MD1AGE | C&K Components |
+| 1 | SW4 | CL-SB-12A-01T |  | SWITCH SLIDE SPDT 200MA 12V | CL-SB-12A-01T | Nidec Copal Electronics |
+| 1 | TP1 | YLW |  | TEST POINT PC MULTI PURPOSE YEL | 5014 | Keystone Electronics |
+| 2 | TP2 TP7 | BLUE |  | TEST POINT PC MULTI PURPOSE BLUE | 5127 | Keystone Electronics |
+| 1 | TP3 | 1P |  | CONN HEADER .100 SINGL STR 1POS | PEC01SAAN | Sullins |
+| 2 | TP4 TP8 | BLK |  | TEST POINT PC MULTI PURPOSE BLK | 5011 | Keystone Electronics |
+| 1 | U1 | MAX32662GTJ+ SKT |  | MAX32662GTJ+ 32P QFN | MAX32662GTJ+ | Analog Devices |
+| 1 | U2 | MAX6071AAUT21+T |  | IC VREF SERIES 0.04% SOT23-6 | MAX6071AAUT21+T | Analog Devices |
+| 1 | U3 | CFAF128128B1- 0145T |  | LCD TFT Full Color 1.45" 128x128 | CFAF128128B1-0145T | Crystalfontz |
+| 1 | U4 | FT231XS-R |  | IC USB SERIAL FULL UART 20SSOP | FT231XS-R | FTDI |
+| 1 | U5 | MAX3207EAUT+T |  | ESD PROT DIFF SOT23-6 | MAX3207EAUT+T | Analog Devices |
+| 1 | U7 | DS1233AZ-10+T&R |  | IC SUPERVISOR 1 CHANNEL SOT223-3 | DS1233AZ-10+T&R | Analog Devices |
+| 1 | U8 | MAX1806EUA33+ |  | IC REG LDO 3.3V/ADJ 0.5A 8UMAX | MAX1806EUA33+ | Analog Devices |
+| 2 | U9 U10 | MAX1806EUA18+ |  | Low Dropout Linear Regulator | MAX1806EUA18+ | Analog Devices |
+| 1 | U11 | LTC2875HS8#PBF |  | IC TRANSCEIVER - CANbus 1/1 8SO | LTC2875HS8#PBF | Analog Devices |
+| 1 | Y1 | 24.5760MHZ |  | CRYSTAL 24.5760MHZ 12PF SMD | ABM8AIG-24.576MHZ- 12-2Z-T3 | Abracon |
+| 1 | Y2 | 32.7680 KHZ |  | CRYSTAL 32.7680KHZ 6PF SMD | ECS-.327-6-16R-TR | ECS |
 
 ## Evaluates: MAX32662
 
@@ -389,9 +389,9 @@ Evaluates: MAX32662
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/23            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/23 | Initial release | - |
 
 <!-- image -->
 

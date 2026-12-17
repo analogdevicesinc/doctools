@@ -13,25 +13,25 @@ This EV kit is a fully assembled and tested circuit board.
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX1711EVKIT | 0°C to +70°C  | 24 QSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1711EVKIT | 0°C to +70°C | 24 QSOP |
 
 Quick-PWM is a trademark of Maxim Integrated Products.
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                                                           |
-|-----------------|-------|-----------------------------------------------------------------------------------------------------------------------|
-| C1-C4, C20      |     5 | 10µF, 25V ceramic capacitors Taiyo Yuden TMK432BJ106KM, Tokin C34Y5U1E106Z, or United Chemi-Con/Marcon THCR50E1E106ZT |
-| C5, C6, C7, C16 |     4 | 220µF, 2.5V, 25m Ω low-ESR polymer capacitors Panasonic EEFUEOE 221R                                                  |
-| C8              |     1 | 10µF, 6.3V ceramic capacitor Taiyo Yuden JMK325BJ106MN or TDK C3225X5R1A106M                                          |
-| C9              |     1 | 0.1µF ceramic capacitor                                                                                               |
-| C10             |     0 | 0.01µF ceramic capacitor (not installed)                                                                              |
-| C11, C12        |     2 | 0.22µF ceramic capacitors                                                                                             |
-| C13             |     0 | 0.1µF ceramic capacitor (not installed)                                                                               |
-| C14             |     1 | 470pF ceramic capacitor                                                                                               |
-| C15             |     1 | 1µF ceramic capacitor                                                                                                 |
-| C18             |     1 | 1000pF ceramic capacitor                                                                                              |
-| D1              |     1 | 2A Schottky diode SGS-Thomson STPS2L25U or Nihon EC31QS03L                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4, C20 | 5 | 10µF, 25V ceramic capacitors Taiyo Yuden TMK432BJ106KM, Tokin C34Y5U1E106Z, or United Chemi-Con/Marcon THCR50E1E106ZT |
+| C5, C6, C7, C16 | 4 | 220µF, 2.5V, 25m Ω low-ESR polymer capacitors Panasonic EEFUEOE 221R |
+| C8 | 1 | 10µF, 6.3V ceramic capacitor Taiyo Yuden JMK325BJ106MN or TDK C3225X5R1A106M |
+| C9 | 1 | 0.1µF ceramic capacitor |
+| C10 | 0 | 0.01µF ceramic capacitor (not installed) |
+| C11, C12 | 2 | 0.22µF ceramic capacitors |
+| C13 | 0 | 0.1µF ceramic capacitor (not installed) |
+| C14 | 1 | 470pF ceramic capacitor |
+| C15 | 1 | 1µF ceramic capacitor |
+| C18 | 1 | 1000pF ceramic capacitor |
+| D1 | 1 | 2A Schottky diode SGS-Thomson STPS2L25U or Nihon EC31QS03L |
 
 - ♦ Output Voltage Positioned
 - ♦ Reduces CPU Power Consumption
@@ -49,17 +49,17 @@ Quick-PWM is a trademark of Maxim Integrated Products.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------|
-| D2            |     1 | 100mA Schottky diode Central Semiconductor CMPSH-3                                        |
-| D3            |     1 | 1A Schottky diode Motorola MBRS130LT3, International Rectifier 10BQ040, or Nihon EC10QS03 |
-| D4            |     1 | 200mA switching diode Central Semiconductor CMPD2838                                      |
-| J1            |     1 | Scope-probe connector Berg Electronics 33JR135-1                                          |
-| JU1           |     1 | 2-pin header                                                                              |
-| JU3-9         |     0 | Not installed                                                                             |
-| L1            |     1 | 0.47µH power inductor Sumida CEP 125 series 4712-T006                                     |
-| N1            |     1 | N-channel MOSFET (SO-8) International Rectifier IRF7811 or IRF7811A                       |
-| N2, N3        |     2 | N-channel MOSFET (SO-8) International Rectifier IRF7805 or IRF7811 or IRF 7811A           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D2 | 1 | 100mA Schottky diode Central Semiconductor CMPSH-3 |
+| D3 | 1 | 1A Schottky diode Motorola MBRS130LT3, International Rectifier 10BQ040, or Nihon EC10QS03 |
+| D4 | 1 | 200mA switching diode Central Semiconductor CMPD2838 |
+| J1 | 1 | Scope-probe connector Berg Electronics 33JR135-1 |
+| JU1 | 1 | 2-pin header |
+| JU3-9 | 0 | Not installed |
+| L1 | 1 | 0.47µH power inductor Sumida CEP 125 series 4712-T006 |
+| N1 | 1 | N-channel MOSFET (SO-8) International Rectifier IRF7811 or IRF7811A |
+| N2, N3 | 2 | N-channel MOSFET (SO-8) International Rectifier IRF7805 or IRF7811 or IRF 7811A |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -75,27 +75,27 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                       |
-|------------------------|-------|-------------------------------------------------------------------|
-| N4, N5 (not installed) |     0 | N-channel MOSFETs Motorola 2N7002 or Central Semiconductor 2N7002 |
-| R1                     |     1 | 20 Ω ±5% resistor                                                 |
-| R2                     |     0 | Not installed                                                     |
-| R3                     |     1 | 1M Ω ±5% resistor                                                 |
-| R4                     |     1 | 100k Ω ±5% resistor                                               |
-| R6                     |     1 | 100k Ω ±1% resistor                                               |
-| R9                     |     1 | 140k Ω ±1% resistor                                               |
-| R10                    |     1 | 1k Ω ±5% resistor                                                 |
-| R11                    |     1 | 100 Ω ±5% resistor                                                |
-| R12                    |     1 | 0.005 Ω ±1%, 1W resistor Dale WSL-2512-R005F                      |
-| R13                    |     1 | 1M Ω ±1% resistor                                                 |
-| R14                    |     1 | 10k Ω ±1% resistor                                                |
-| SW1                    |     1 | DIP-10 dip switch                                                 |
-| SW2                    |     1 | Momentary switch, normally open Digi-Key P8006/7S                 |
-| U1                     |     1 | MAX1711EEG (24-pin QSOP)                                          |
-| U2 (not installed)     |     0 | Exclusive-OR gate (5-Pin SSOP) Toshiba TC4S30F                    |
-| None                   |     1 | Shunt (JU1)                                                       |
-| None                   |     1 | MAX1711 PC board                                                  |
-| None                   |     1 | MAX1711 data sheet                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| N4, N5 (not installed) | 0 | N-channel MOSFETs Motorola 2N7002 or Central Semiconductor 2N7002 |
+| R1 | 1 | 20 Ω ±5% resistor |
+| R2 | 0 | Not installed |
+| R3 | 1 | 1M Ω ±5% resistor |
+| R4 | 1 | 100k Ω ±5% resistor |
+| R6 | 1 | 100k Ω ±1% resistor |
+| R9 | 1 | 140k Ω ±1% resistor |
+| R10 | 1 | 1k Ω ±5% resistor |
+| R11 | 1 | 100 Ω ±5% resistor |
+| R12 | 1 | 0.005 Ω ±1%, 1W resistor Dale WSL-2512-R005F |
+| R13 | 1 | 1M Ω ±1% resistor |
+| R14 | 1 | 10k Ω ±1% resistor |
+| SW1 | 1 | DIP-10 dip switch |
+| SW2 | 1 | Momentary switch, normally open Digi-Key P8006/7S |
+| U1 | 1 | MAX1711EEG (24-pin QSOP) |
+| U2 (not installed) | 0 | Exclusive-OR gate (5-Pin SSOP) Toshiba TC4S30F |
+| None | 1 | Shunt (JU1) |
+| None | 1 | MAX1711 PC board |
+| None | 1 | MAX1711 data sheet |
 
 ## Recommended Equipment
 
@@ -107,22 +107,22 @@ Features
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | FAX          |
-|-------------------------|--------------|--------------|
-| Central Semiconductor   | 516-435-1110 | 516-435-1824 |
-| Dale-Vishay             | 402-564-3131 | 402-563-6418 |
-| Fairchild               | 408-721-2181 | 408-721-1635 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Central Semiconductor | 516-435-1110 | 516-435-1824 |
+| Dale-Vishay | 402-564-3131 | 402-563-6418 |
+| Fairchild | 408-721-2181 | 408-721-1635 |
 | International Rectifier | 310-322-3331 | 310-322-3332 |
-| Kemet                   | 408-986-0424 | 408-986-1442 |
-| Motorola                | 602-303-5454 | 602-994-6430 |
-| Nihon                   | 847-843-7500 | 847-843-2798 |
-| Panasonic               | 714-373-7939 | 714-373-7183 |
-| Sanyo                   | 619-661-6835 | 619-661-1055 |
-| SGS-Thomson             | 617-259-0300 | 617-259-9442 |
-| Sumida                  | 708-956-0666 | 708-956-0702 |
-| Taiyo Yuden             | 408-573-4150 | 408-573-4159 |
-| TDK                     | 847-390-4373 | 847-390-4428 |
-| Tokin                   | 408-432-8020 | 408-434-0375 |
+| Kemet | 408-986-0424 | 408-986-1442 |
+| Motorola | 602-303-5454 | 602-994-6430 |
+| Nihon | 847-843-7500 | 847-843-2798 |
+| Panasonic | 714-373-7939 | 714-373-7183 |
+| Sanyo | 619-661-6835 | 619-661-1055 |
+| SGS-Thomson | 617-259-0300 | 617-259-9442 |
+| Sumida | 708-956-0666 | 708-956-0702 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
+| TDK | 847-390-4373 | 847-390-4428 |
+| Tokin | 408-432-8020 | 408-434-0375 |
 
 Note: Please indicate that you are using the MAX1711 when contacting these component suppliers.
 
@@ -152,40 +152,40 @@ Select the output voltage using the D0-D4 pins. The MAX1711 uses an internal 5-b
 
 ## Table 1. MAX1710/1711 Output Voltage Adjustment Settings
 
-|   D4 |   D3 |   D2 |   D1 |   D0 | OUTPUT VOLTAGE (V)   |
-|------|------|------|------|------|----------------------|
-|    0 |    0 |    0 |    0 |    0 | 2.00                 |
-|    0 |    0 |    0 |    0 |    1 | 1.95                 |
-|    0 |    0 |    0 |    1 |    0 | 1.90                 |
-|    0 |    0 |    0 |    1 |    1 | 1.85                 |
-|    0 |    0 |    1 |    0 |    0 | 1.80                 |
-|    0 |    0 |    1 |    0 |    1 | 1.75                 |
-|    0 |    0 |    1 |    1 |    0 | 1.70                 |
-|    0 |    0 |    1 |    1 |    1 | 1.65                 |
-|    1 |    1 |    0 |    0 |    0 | 1.60                 |
-|    1 |    1 |    0 |    0 |    1 | 1.55                 |
-|    1 |    1 |    0 |    1 |    0 | 1.50                 |
-|    1 |    1 |    0 |    1 |    1 | 1.45                 |
-|    1 |    1 |    1 |    0 |    0 | 1.40                 |
-|    1 |    1 |    1 |    0 |    1 | 1.35                 |
-|    1 |    1 |    1 |    1 |    0 | 1.30                 |
-|    0 |    1 |    1 |    1 |    1 | Shutdown             |
-|    1 |    0 |    0 |    0 |    0 | 1.275                |
-|    1 |    0 |    0 |    0 |    1 | 1.250                |
-|    1 |    0 |    0 |    1 |    0 | 1.225                |
-|    1 |    0 |    0 |    1 |    1 | 1.200                |
-|    1 |    0 |    1 |    0 |    0 | 1.175                |
-|    1 |    0 |    1 |    0 |    1 | 1.150                |
-|    1 |    0 |    1 |    1 |    0 | 1.125                |
-|    1 |    0 |    1 |    1 |    1 | 1.100                |
-|    1 |    1 |    0 |    0 |    0 | 1.075                |
-|    1 |    1 |    0 |    0 |    1 | 1.050                |
-|    1 |    1 |    0 |    1 |    0 | 1.025                |
-|    1 |    1 |    0 |    1 |    1 | 1.000                |
-|    1 |    1 |    1 |    0 |    0 | 0.975                |
-|    1 |    1 |    1 |    0 |    1 | 0.950                |
-|    1 |    1 |    1 |    1 |    0 | 0.925                |
-|    1 |    1 |    1 |    1 |    1 | Shutdown             |
+| D4 | D3 | D2 | D1 | D0 | OUTPUT VOLTAGE (V) |
+| - | - | - | - | - | - |
+| 0 | 0 | 0 | 0 | 0 | 2.00 |
+| 0 | 0 | 0 | 0 | 1 | 1.95 |
+| 0 | 0 | 0 | 1 | 0 | 1.90 |
+| 0 | 0 | 0 | 1 | 1 | 1.85 |
+| 0 | 0 | 1 | 0 | 0 | 1.80 |
+| 0 | 0 | 1 | 0 | 1 | 1.75 |
+| 0 | 0 | 1 | 1 | 0 | 1.70 |
+| 0 | 0 | 1 | 1 | 1 | 1.65 |
+| 1 | 1 | 0 | 0 | 0 | 1.60 |
+| 1 | 1 | 0 | 0 | 1 | 1.55 |
+| 1 | 1 | 0 | 1 | 0 | 1.50 |
+| 1 | 1 | 0 | 1 | 1 | 1.45 |
+| 1 | 1 | 1 | 0 | 0 | 1.40 |
+| 1 | 1 | 1 | 0 | 1 | 1.35 |
+| 1 | 1 | 1 | 1 | 0 | 1.30 |
+| 0 | 1 | 1 | 1 | 1 | Shutdown |
+| 1 | 0 | 0 | 0 | 0 | 1.275 |
+| 1 | 0 | 0 | 0 | 1 | 1.250 |
+| 1 | 0 | 0 | 1 | 0 | 1.225 |
+| 1 | 0 | 0 | 1 | 1 | 1.200 |
+| 1 | 0 | 1 | 0 | 0 | 1.175 |
+| 1 | 0 | 1 | 0 | 1 | 1.150 |
+| 1 | 0 | 1 | 1 | 0 | 1.125 |
+| 1 | 0 | 1 | 1 | 1 | 1.100 |
+| 1 | 1 | 0 | 0 | 0 | 1.075 |
+| 1 | 1 | 0 | 0 | 1 | 1.050 |
+| 1 | 1 | 0 | 1 | 0 | 1.025 |
+| 1 | 1 | 0 | 1 | 1 | 1.000 |
+| 1 | 1 | 1 | 0 | 0 | 0.975 |
+| 1 | 1 | 1 | 0 | 1 | 0.950 |
+| 1 | 1 | 1 | 1 | 0 | 0.925 |
+| 1 | 1 | 1 | 1 | 1 | Shutdown |
 
 ## Voltage Positioning
 
@@ -265,48 +265,48 @@ The effective efficiency of the voltage-positioned circuit will be less than tha
 
 Table 4. Jumper JU6 Functions (Fixed/Adjustable Current-Limit Selection)
 
-| SHUNT LOCATION   | ILIM PIN                                                                                                                                            | CURRENT-LIMIT THRESHOLD           |
-|------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------|
-| Installed        | Connected to V CC                                                                                                                                   | 100mV                             |
-| Not Installed    | Connected to GND via an external resistor divider, R6/R9. Refer to the Pin Description ILIM section in the MAX1711 data sheet for more information. | Adjustable between 50mV and 200mV |
+| SHUNT LOCATION | ILIM PIN | CURRENT-LIMIT THRESHOLD |
+| - | - | - |
+| Installed | Connected to V CC | 100mV |
+| Not Installed | Connected to GND via an external resistor divider, R6/R9. Refer to the Pin Description ILIM section in the MAX1711 data sheet for more information. | Adjustable between 50mV and 200mV |
 
 ## Table 5. Jumpers JU9/JU10 Functions (FBS and FB Integrator Disable Selection)
 
-| SHUNT LOCATION   | SHUNT LOCATION   | SKIP PIN                      |
-|------------------|------------------|-------------------------------|
-| JU9              | JU10             |                               |
-| Installed        | Not Installed    | Connected to V CC             |
-| Not Installed    | Installed        | Connected to the output of U2 |
+| SHUNT LOCATION | SHUNT LOCATION | SKIP PIN |
+| - | - | - |
+| JU9 | JU10 |  |
+| Installed | Not Installed | Connected to V CC |
+| Not Installed | Installed | Connected to the output of U2 |
 
 Table 2. Jumper JU1 Functions (Shutdown Mode)
 
-| SHUNT LOCATION   | SHDN PIN          | MAX1711 OUTPUT           |
-|------------------|-------------------|--------------------------|
-| Installed        | Connected to V CC | MAX1711 enabled          |
-| Not Installed    | Connected to GND  | Shutdown mode, V OUT = 0 |
+| SHUNT LOCATION | SHDN PIN | MAX1711 OUTPUT |
+| - | - | - |
+| Installed | Connected to V CC | MAX1711 enabled |
+| Not Installed | Connected to GND | Shutdown mode, V OUT = 0 |
 
 Table 3. Jumpers JU3/JU4/JU5 Functions (Switching-Frequency Selection)
 
-| SHUNT LOCATION   | SHUNT LOCATION   | SHUNT LOCATION   | TON PIN           | FREQUENCY (kHz)   |
-|------------------|------------------|------------------|-------------------|-------------------|
-| JU3              | JU4              | JU5              | TON PIN           | FREQUENCY (kHz)   |
-| Installed        | Not Installed    | Not Installed    | Connected to V CC | 200               |
-| Not Installed    | Installed        | Not Installed    | Connected to REF  | 400               |
-| Not Installed    | Not Installed    | Installed        | Connected to GND  | 550               |
-| Not Installed    | Not Installed    | Not Installed    | Floating          | 300               |
+| SHUNT LOCATION | SHUNT LOCATION | SHUNT LOCATION | TON PIN | FREQUENCY (kHz) |
+| - | - | - | - | - |
+| JU3 | JU4 | JU5 | TON PIN | FREQUENCY (kHz) |
+| Installed | Not Installed | Not Installed | Connected to V CC | 200 |
+| Not Installed | Installed | Not Installed | Connected to REF | 400 |
+| Not Installed | Not Installed | Installed | Connected to GND | 550 |
+| Not Installed | Not Installed | Not Installed | Floating | 300 |
 
 IMPORTANT: Don't change the operating frequency without first recalculating component values because  the frequency has a significant effect on the peak current-limit level, MOSFET heating, preferred inductor value, PFM/PWM switchover point, output noise, efficiency, and other critical parameters.
 
 Table 6. Troubleshooting Guide
 
-| SYMPTOM                                                            | POSSIBLE PROBLEM                                              | SOLUTION                                                                                                 |
-|--------------------------------------------------------------------|---------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
-| Circuit won't start when power is applied.                         | Power-supply sequencing: +5V bias supply was applied first.   | Press the RESET button.                                                                                  |
-| Circuit won't start when RESET is pressed, +5V bias supply cycled. | Output overvoltage due to shorted high-side MOSFET.           | Replace the MOSFET.                                                                                      |
-| Circuit won't start when RESET is pressed, +5V bias supply cycled. | Output overvoltage due to load recovery overshoot.            | Reduce the inductor value, raise the switching frequency, or add more output capacitance.                |
-| Circuit won't start when RESET is pressed, +5V bias supply cycled. | Overload condition.                                           | Remove the excessive load.                                                                               |
-| Circuit won't start when RESET is pressed, +5V bias supply cycled. | Broken connection, bad MOSFET, or other catastrophic problem. | Troubleshoot the power stage. Are the DH and DL gate-drive signals present? Is the 2V V REF pre- sent?   |
-| On-time pulses are erratic or have unexpected changes in period.   | VBATT power source has poor impedance characteristic.         | Add a bulk electrolytic bypass capacitor across the benchtop power supply, or substitute a real battery. |
+| SYMPTOM | POSSIBLE PROBLEM | SOLUTION |
+| - | - | - |
+| Circuit won't start when power is applied. | Power-supply sequencing: +5V bias supply was applied first. | Press the RESET button. |
+| Circuit won't start when RESET is pressed, +5V bias supply cycled. | Output overvoltage due to shorted high-side MOSFET. | Replace the MOSFET. |
+| Circuit won't start when RESET is pressed, +5V bias supply cycled. | Output overvoltage due to load recovery overshoot. | Reduce the inductor value, raise the switching frequency, or add more output capacitance. |
+| Circuit won't start when RESET is pressed, +5V bias supply cycled. | Overload condition. | Remove the excessive load. |
+| Circuit won't start when RESET is pressed, +5V bias supply cycled. | Broken connection, bad MOSFET, or other catastrophic problem. | Troubleshoot the power stage. Are the DH and DL gate-drive signals present? Is the 2V V REF pre- sent? |
+| On-time pulses are erratic or have unexpected changes in period. | VBATT power source has poor impedance characteristic. | Add a bulk electrolytic bypass capacitor across the benchtop power supply, or substitute a real battery. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

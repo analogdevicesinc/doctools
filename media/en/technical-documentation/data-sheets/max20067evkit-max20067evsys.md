@@ -38,8 +38,8 @@ Windows is a registered trademark and registered service mark of Microsoft Corpo
 
 ## MAX20067 EV Kit Files
 
-| FILE                    | DECRIPTION            |
-|-------------------------|-----------------------|
+| FILE | DECRIPTION |
+| - | - |
 | MAX20067GUISetupVxx.exe | Windows GUI Installer |
 
 ## Quick Start
@@ -116,27 +116,27 @@ The IC's 7-bit I 2 C slave address can be selected between two options through t
 
 ## Table 1. Jumper Functions (J1)
 
-| SHUNT POSITION   | DIGITAL DOMAIN                  |
-|------------------|---------------------------------|
-| 1-2*             | TFT_POWER_IN                    |
-| 2-3              | 3.3V (with MINIQUSB+ connected) |
-| Open             | Externally provided (J1 pin 2)  |
+| SHUNT POSITION | DIGITAL DOMAIN |
+| - | - |
+| 1-2* | TFT_POWER_IN |
+| 2-3 | 3.3V (with MINIQUSB+ connected) |
+| Open | Externally provided (J1 pin 2) |
 
 ## Table 2. Jumper Functions (J2)
 
-| SHUNT POSITION   | 7-BIT I 2 C SLAVE ADDRESS   |
-|------------------|-----------------------------|
-| 1-2*             | 0x28                        |
-| 2-3              | 0x20                        |
+| SHUNT POSITION | 7-BIT I 2 C SLAVE ADDRESS |
+| - | - |
+| 1-2* | 0x28 |
+| 2-3 | 0x20 |
 
 *Default position.
 
 ## Table 3. Jumper Functions (J3)
 
-| SHUNT POSITION   | DS1 POWER LED   |
-|------------------|-----------------|
-| 1-2*             | Connected       |
-| Open             | Disconnected    |
+| SHUNT POSITION | DS1 POWER LED |
+| - | - |
+| 1-2* | Connected |
+| Open | Disconnected |
 
 *Default position.
 
@@ -156,19 +156,19 @@ When  operating  in  stand-alone  mode,  the  IC  can  be disabled  acting  on  
 
 ## Table 4. Jumper Functions (J4)
 
-| SHUNT POSITION   | SUPPLY SEQUENCING                      |
-|------------------|----------------------------------------|
-| 1-2*             | Stand-alone mode (Sequencing Option 1) |
-| 2-3              | I 2 C mode                             |
-| Open             | Stand-alone mode (Sequencing Option 2) |
+| SHUNT POSITION | SUPPLY SEQUENCING |
+| - | - |
+| 1-2* | Stand-alone mode (Sequencing Option 1) |
+| 2-3 | I 2 C mode |
+| Open | Stand-alone mode (Sequencing Option 2) |
 
 ## Table 5. Jumper Functions (J5)
 
-| SHUNT POSITION   | MAX20067                                                 |
-|------------------|----------------------------------------------------------|
-| 1-2*             | Enabled                                                  |
-| 2-3              | Disabled                                                 |
-| Open             | Externally controlled through digital signal (J5, pin 2) |
+| SHUNT POSITION | MAX20067 |
+| - | - |
+| 1-2* | Enabled |
+| 2-3 | Disabled |
+| Open | Externally controlled through digital signal (J5, pin 2) |
 
 ## MAX20067 Evaluation Kit/ MAX20067 Evaluation System
 
@@ -186,28 +186,28 @@ Gate-shading low-level voltage can be set externally with a reference voltage, o
 
 Table 6. Jumper Functions (J6)
 
-| SHUNT POSITION   | GATE-SHADING MODE   |
-|------------------|---------------------|
-| 1-2*             | No delay            |
-| 2-3              | 1.75µs              |
+| SHUNT POSITION | GATE-SHADING MODE |
+| - | - |
+| 1-2* | No delay |
+| 2-3 | 1.75µs |
 
 *Default position.
 
 ## Table 7. Jumper Functions (J7)
 
-| SHUNT POSITION   | VCOM POWER SUPPLY                   |
-|------------------|-------------------------------------|
-| 1-2*             | AVDD                                |
-| Open             | Externally provided (VCOMP PCB pad) |
+| SHUNT POSITION | VCOM POWER SUPPLY |
+| - | - |
+| 1-2* | AVDD |
+| Open | Externally provided (VCOMP PCB pad) |
 
 *Default position.
 
 ## Table 8. Jumper Functions (J8)
 
-| SHUNT POSITION   | GATE-SHADING LOW-LEVEL VOLTAGE    |
-|------------------|-----------------------------------|
-| 1-2*             | AVDD                              |
-| Open             | Externally provided (DRN PCB pad) |
+| SHUNT POSITION | GATE-SHADING LOW-LEVEL VOLTAGE |
+| - | - |
+| 1-2* | AVDD |
+| Open | Externally provided (DRN PCB pad) |
 
 *Default position.
 
@@ -229,10 +229,10 @@ where V HVINP is the desired boost output voltage. When increasing  the  boost  
 
 ## Table 9. Jumper Functions (J9)
 
-| SHUNT POSITION   | GATE-SHADING HIGH-LEVEL VOLTAGE   |
-|------------------|-----------------------------------|
-| 1-2*             | VGON                              |
-| Open             | Externally provided (SRC PCB pad) |
+| SHUNT POSITION | GATE-SHADING HIGH-LEVEL VOLTAGE |
+| - | - |
+| 1-2* | VGON |
+| Open | Externally provided (SRC PCB pad) |
 
 *Default position.
 
@@ -268,9 +268,9 @@ To guarantee VCOM stability, the C6 capacitor may need to be increased to 1nF wh
 
 ## Ordering Information
 
-| PART           | TYPE      |
-|----------------|-----------|
-| MAX20067EVKIT# | EV Kit    |
+| PART | TYPE |
+| - | - |
+| MAX20067EVKIT# | EV Kit |
 | MAX20067EVSYS# | EV System |
 
 #Denotes RoHS compliant.
@@ -283,24 +283,24 @@ The MAX20067B has a lower LXP current limit of 1A than the MAX20067, which has a
 
 ## MAX20067 EV Kit Bill of Materials
 
-| REF_DES                          |   QTY | VALUE   | DNI/ DNP*   | DESCRIPTION                                                                                                    | MFG PART #                                                              | MFG                               |
-|----------------------------------|-------|---------|-------------|----------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------|-----------------------------------|
-| C1                               |     1 | 100PF   | -           | CAPACITOR; SMT; 0603; CERAMIC; 100pF; 50V; 10%; X7R; -55degC to + 125degC; +/-15% from -55degC to +125degC     | C0603C101J5RAC                                                          | KEMET                             |
-| C2, C4, C5, C7, C27              |     5 | 10UF    | -           | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 6.3V; TOL=20%; MODEL=CL SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R    | CL10B106MQ8NRN                                                          | SAMSUNG ELECTRONICS               |
-| C3                               |     1 | 1UF     | -           | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 25V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                        | C1608X5R1E105M                                                          | TDK                               |
-| C6, C11                          |     2 | 100PF   | -           | CAPACITOR; SMT (0603); CERAMIC CHIP; 100PF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                     | 0603YC101KAT2A                                                          | AVX                               |
-| C8                               |     1 | 4.7UF   | -           | CAPACITOR; SMT (0805); CERAMIC CHIP; 4.7UF; 50V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R              | C2012X5R1H475K125AB                                                     | TDK                               |
-| C9, C10, C15, C19, C22, C24, C28 |     7 | 0.1UF   | -           | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                    | GRM188R72A104KA35; CC0603KRX7R0BB104                                    | MURATA; TDK                       |
-| C12, C25                         |     2 | 2.2UF   | -           | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2UF; 50V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R                      | GRM188R61H225KE11                                                       | MURATA                            |
-| C13                              |     1 | 0.01UF  | -           | CAPACITOR; SMT; 0603; CERAMIC; 0.01uF; 50V; 10%; X7R; -55degC to + 125degC                                     | C0603C103K5RAC; GRM188R71H103K;C0603 X7R500-103KNE                      | KEMET/MURATA/V ENKEL LTD.         |
-| C14, C18, C29, C31               |     4 | 0.1UF   | -           | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 10V; TOL=10%; MODEL=C0603 SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R | C0603C104K8RAC                                                          | KEMET                             |
-| C16, C23                         |     2 | 1UF     | -           | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 50V; TOL=10%; MODEL=_MK SERIES; TG=-55 DEGC TO +85 DEGC              | UMK107BJ105KA-T; C1608X5R1H105K080AB; CL10A105KB8NNN; GRM188R61H105KAAL | TAIYO YUDEN; TDK; SAMSUNG; MURATA |
-| C17                              |     1 | 10UF    | -           | CAPACITOR; SMT (1210); CERAMIC CHIP; 10UF; 25V; TOL=20%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R;             | C1210C106M3RAC; GRM32DR71E106M; C3225X7R1E106M250AC                     | KEMET; MURATA; TDK                |
-| C20                              |     1 | 0.022UF | -           | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.022UF; 25V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R | GRM188R71E223K                                                          | MURATA                            |
-| C21                              |     1 | 1UF     | -           | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                       | GRM188R71E105KA12D; CGA3E1X7R1E105K; TMK107B7105KA; 06033C105KAT2A      | MURATA; TDK; TAIYO YUDEN; AVX     |
-| C26                              |     0 | 100PF   | DNP         | CAPACITOR; SMT (0603); CERAMIC CHIP; 100PF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                     | 0603YC101KAT2A                                                          | AVX                               |
-| C30                              |     0 | 2.2UF   | DNP         | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2UF; 50V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R                      | GRM188R61H225KE11                                                       | MURATA                            |
-| C35                              |     1 | 0.22UF  | -           | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.22UF ; 10V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                   | CC0603KRX7R6BB224                                                       | YAGEO                             |
+| REF_DES | QTY | VALUE | DNI/ DNP* | DESCRIPTION | MFG PART # | MFG |
+| - | - | - | - | - | - | - |
+| C1 | 1 | 100PF | - | CAPACITOR; SMT; 0603; CERAMIC; 100pF; 50V; 10%; X7R; -55degC to + 125degC; +/-15% from -55degC to +125degC | C0603C101J5RAC | KEMET |
+| C2, C4, C5, C7, C27 | 5 | 10UF | - | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 6.3V; TOL=20%; MODEL=CL SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R | CL10B106MQ8NRN | SAMSUNG ELECTRONICS |
+| C3 | 1 | 1UF | - | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 25V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R | C1608X5R1E105M | TDK |
+| C6, C11 | 2 | 100PF | - | CAPACITOR; SMT (0603); CERAMIC CHIP; 100PF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R | 0603YC101KAT2A | AVX |
+| C8 | 1 | 4.7UF | - | CAPACITOR; SMT (0805); CERAMIC CHIP; 4.7UF; 50V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R | C2012X5R1H475K125AB | TDK |
+| C9, C10, C15, C19, C22, C24, C28 | 7 | 0.1UF | - | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R | GRM188R72A104KA35; CC0603KRX7R0BB104 | MURATA; TDK |
+| C12, C25 | 2 | 2.2UF | - | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2UF; 50V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R | GRM188R61H225KE11 | MURATA |
+| C13 | 1 | 0.01UF | - | CAPACITOR; SMT; 0603; CERAMIC; 0.01uF; 50V; 10%; X7R; -55degC to + 125degC | C0603C103K5RAC; GRM188R71H103K;C0603 X7R500-103KNE | KEMET/MURATA/V ENKEL LTD. |
+| C14, C18, C29, C31 | 4 | 0.1UF | - | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 10V; TOL=10%; MODEL=C0603 SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R | C0603C104K8RAC | KEMET |
+| C16, C23 | 2 | 1UF | - | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 50V; TOL=10%; MODEL=_MK SERIES; TG=-55 DEGC TO +85 DEGC | UMK107BJ105KA-T; C1608X5R1H105K080AB; CL10A105KB8NNN; GRM188R61H105KAAL | TAIYO YUDEN; TDK; SAMSUNG; MURATA |
+| C17 | 1 | 10UF | - | CAPACITOR; SMT (1210); CERAMIC CHIP; 10UF; 25V; TOL=20%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R; | C1210C106M3RAC; GRM32DR71E106M; C3225X7R1E106M250AC | KEMET; MURATA; TDK |
+| C20 | 1 | 0.022UF | - | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.022UF; 25V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R | GRM188R71E223K | MURATA |
+| C21 | 1 | 1UF | - | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R | GRM188R71E105KA12D; CGA3E1X7R1E105K; TMK107B7105KA; 06033C105KAT2A | MURATA; TDK; TAIYO YUDEN; AVX |
+| C26 | 0 | 100PF | DNP | CAPACITOR; SMT (0603); CERAMIC CHIP; 100PF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R | 0603YC101KAT2A | AVX |
+| C30 | 0 | 2.2UF | DNP | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2UF; 50V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R | GRM188R61H225KE11 | MURATA |
+| C35 | 1 | 0.22UF | - | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.22UF ; 10V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R | CC0603KRX7R6BB224 | YAGEO |
 
 Evaluate: MAX20067/MAX20067B
 
@@ -308,23 +308,23 @@ Evaluate: MAX20067/MAX20067B
 
 ## MAX20067 EV Kit Bill of Materials (continued)
 
-| REF_DES                                                                                                                                                                            |   QTY | VALUE          | DNI/ DNP*   | DESCRIPTION                                                                                                                | MFG PART #                     | MFG                       |
-|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|----------------|-------------|----------------------------------------------------------------------------------------------------------------------------|--------------------------------|---------------------------|
-| CTL, DRN, ENP, FLT, SCL, SDA, SRC, AGND, AVDD, PGND, VCOM, VGON, AGND1, AGND2, GATES, HVINP, PGND1, PGND2, VCINH, VCOMP, VGOFF, TFT_POWER_IN, FILTERED_AVDD, TFT_POWER_IN_FILTERED |    24 | MAXIMPAD       | -           | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                                   | 9020 BUSS                      | WEICO WIRE                |
-| D1-D4                                                                                                                                                                              |     4 | MMBD4148SE     | -           | DIODE; SS; SMT (SOT-23); PIV=100V; IF=0.2A                                                                                 | MMBD4148SE                     | FAIRCHILD SEMICONDUCTOR   |
-| D5                                                                                                                                                                                 |     0 | MBR120VLSFT1G  | DNP         | DIODE; SCH; SMT (SOD-123LF); PIV=20V; IF=1.0A                                                                              | MBR120VLSFT1G                  | ON SEMICONDUCTOR          |
-| DS1                                                                                                                                                                                |     1 | LTST-C170GKT   | -           | DIODE; LED; STANDARD; GREEN; SMT (0805); PIV=2.1V; IF=0.01A                                                                | LTST-C170GKT                   | LITE-ON ELECTRONICS INC   |
-| DS2                                                                                                                                                                                |     1 | LTST-C170EKT   | -           | DIODE; LED; STANDARD; RED; SMT (0805); PIV=2.0V; IF=0.02A                                                                  | LTST-C170EKT                   | LITE-ON ELECTRONICS INC   |
-| J1, J2, J4-J6                                                                                                                                                                      |     5 | PEC03SAAN      | -           | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC;                               | PEC03SAAN                      | SULLINS ELECTRONICS CORP. |
-| J3, J7-J9                                                                                                                                                                          |     4 | PBC02SAAN      | -           | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; -65 DEGC TO +125 DEGC;                               | PBC02SAAN                      | SULLINS ELECTRONICS CORP. |
-| J10                                                                                                                                                                                |     1 | PPTC102LJBN-RC | -           | EVKIT PART-CONNECTOR; FEMALE; TH; DOUBLE ROW; 2.54MM; RIGHT ANGLE SOLDER TAIL; MATING PIN DIA 0.76MM; RIGHT ANGLE; 20PINS; | PPTC102LJBN-RC                 | SULLINS ELECTRONICS CORP. |
-| L1                                                                                                                                                                                 |     1 | 1UH            | -           | INDUCTOR; SMT; MAGNETICALLY SHIELDED FERRITE BOBBIN CORE; 1UH; TOL=+/-20%; 3.4A                                            | ELL-6SH1R0M                    | PANASONIC                 |
-| L2                                                                                                                                                                                 |     1 | 10UH           | -           | INDUCTOR; SMT; FERRITE CORE; 10UH; TOL=+/-20%; 1.3A                                                                        | LPS6225-103MR                  | COILCRAFT                 |
-| L3                                                                                                                                                                                 |     0 | 1UH            | DNP         | INDUCTOR; SMT (1008); CERAMIC CHIP; 1UH; TOL=+/-5%; 0.37A; -40 DEGC TO +125 DEGC                                           | 1008HS-102TJL; MDT2520- CR1R0M | COILCRAFT                 |
-| R1, R2                                                                                                                                                                             |     2 | 1K             | -           | RESISTOR; 0603; 1K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                      | CR0603-FX-1001ELF              | BOURNS                    |
-| R3                                                                                                                                                                                 |     1 | 10.5K          | -           | RESISTOR; 0603; 10.5K OHM; 1%; 100PPM; 0.063W; THICK FILM                                                                  | CR0603-16W-1052FT              | VENKEL LTD.               |
-| R4                                                                                                                                                                                 |     1 | 91K            | -           | RESISTOR; 0603; 91K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                     | CRCW060391K0FK                 | VISHAY DALE               |
-| R5, R6, R9                                                                                                                                                                         |     3 | 10K            | -           | RESISTOR; 0603; 10K OHM; 1%; 100PPM; 0.1W; THICK FILM                                                                      | CRG0603F10K                    | TE CONNECTIVITY           |
+| REF_DES | QTY | VALUE | DNI/ DNP* | DESCRIPTION | MFG PART # | MFG |
+| - | - | - | - | - | - | - |
+| CTL, DRN, ENP, FLT, SCL, SDA, SRC, AGND, AVDD, PGND, VCOM, VGON, AGND1, AGND2, GATES, HVINP, PGND1, PGND2, VCINH, VCOMP, VGOFF, TFT_POWER_IN, FILTERED_AVDD, TFT_POWER_IN_FILTERED | 24 | MAXIMPAD | - | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG | 9020 BUSS | WEICO WIRE |
+| D1-D4 | 4 | MMBD4148SE | - | DIODE; SS; SMT (SOT-23); PIV=100V; IF=0.2A | MMBD4148SE | FAIRCHILD SEMICONDUCTOR |
+| D5 | 0 | MBR120VLSFT1G | DNP | DIODE; SCH; SMT (SOD-123LF); PIV=20V; IF=1.0A | MBR120VLSFT1G | ON SEMICONDUCTOR |
+| DS1 | 1 | LTST-C170GKT | - | DIODE; LED; STANDARD; GREEN; SMT (0805); PIV=2.1V; IF=0.01A | LTST-C170GKT | LITE-ON ELECTRONICS INC |
+| DS2 | 1 | LTST-C170EKT | - | DIODE; LED; STANDARD; RED; SMT (0805); PIV=2.0V; IF=0.02A | LTST-C170EKT | LITE-ON ELECTRONICS INC |
+| J1, J2, J4-J6 | 5 | PEC03SAAN | - | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC; | PEC03SAAN | SULLINS ELECTRONICS CORP. |
+| J3, J7-J9 | 4 | PBC02SAAN | - | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; -65 DEGC TO +125 DEGC; | PBC02SAAN | SULLINS ELECTRONICS CORP. |
+| J10 | 1 | PPTC102LJBN-RC | - | EVKIT PART-CONNECTOR; FEMALE; TH; DOUBLE ROW; 2.54MM; RIGHT ANGLE SOLDER TAIL; MATING PIN DIA 0.76MM; RIGHT ANGLE; 20PINS; | PPTC102LJBN-RC | SULLINS ELECTRONICS CORP. |
+| L1 | 1 | 1UH | - | INDUCTOR; SMT; MAGNETICALLY SHIELDED FERRITE BOBBIN CORE; 1UH; TOL=+/-20%; 3.4A | ELL-6SH1R0M | PANASONIC |
+| L2 | 1 | 10UH | - | INDUCTOR; SMT; FERRITE CORE; 10UH; TOL=+/-20%; 1.3A | LPS6225-103MR | COILCRAFT |
+| L3 | 0 | 1UH | DNP | INDUCTOR; SMT (1008); CERAMIC CHIP; 1UH; TOL=+/-5%; 0.37A; -40 DEGC TO +125 DEGC | 1008HS-102TJL; MDT2520- CR1R0M | COILCRAFT |
+| R1, R2 | 2 | 1K | - | RESISTOR; 0603; 1K OHM; 1%; 100PPM; 0.10W; THICK FILM | CR0603-FX-1001ELF | BOURNS |
+| R3 | 1 | 10.5K | - | RESISTOR; 0603; 10.5K OHM; 1%; 100PPM; 0.063W; THICK FILM | CR0603-16W-1052FT | VENKEL LTD. |
+| R4 | 1 | 91K | - | RESISTOR; 0603; 91K OHM; 1%; 100PPM; 0.10W; THICK FILM | CRCW060391K0FK | VISHAY DALE |
+| R5, R6, R9 | 3 | 10K | - | RESISTOR; 0603; 10K OHM; 1%; 100PPM; 0.1W; THICK FILM | CRG0603F10K | TE CONNECTIVITY |
 
 Evaluate: MAX20067/MAX20067B
 
@@ -332,24 +332,24 @@ Evaluate: MAX20067/MAX20067B
 
 ## MAX20067 EV Kit Bill of Materials (continued)
 
-| REF_DES    |   QTY | VALUE    | DNI/ DNP*   | DESCRIPTION                                                                                                  | MFG PART #                     | MFG                      |
-|------------|-------|----------|-------------|--------------------------------------------------------------------------------------------------------------|--------------------------------|--------------------------|
-| R5, R6, R9 |     3 | 10K      | -           | RESISTOR; 0603; 10K OHM; 1%; 100PPM; 0.1W; THICK FILM                                                        | CRG0603F10K                    | TE CONNECTIVITY          |
-| R7         |     1 | 10       | -           | RESISTOR; 0603; 10 OHM; 1%; 100PPM; 0.1W; THICK FILM                                                         | ERJ-3EKF10R0                   | PANASONIC                |
-| R8, R14    |     2 | 0        | -           | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM; FORMFACTOR                                             | ANY                            | ANY                      |
-| R10        |     1 | 82       | -           | RESISTOR; 0603; 82 OHM; 1%; 100PPM; 0.1W; THICK FILM                                                         | ERJ3EKF82R0                    | PANASONIC                |
-| R11        |     0 | 91K      | DNP         | RESISTOR; 0603; 91K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                       | CRCW060391K0FK                 | VISHAY DALE              |
-| R12        |     1 | 16K      | -           | RESISTOR; 0603; 16K OHM; 1%; 100PPM; 0.25W; THICK FILM                                                       | ERJPA3F1602                    | PANASONIC                |
-| R13, R18   |     0 | 0        | DNP         | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM; FORMFACTOR                                             | N/A                            | N/A                      |
-| R15, R16   |     0 | 10K      | DNP         | RESISTOR; 0603; 10K OHM; 1%; 100PPM; 0.1W; THICK FILM                                                        | CRG0603F10K                    | TE CONNECTIVITY          |
-| R17        |     1 | 180      | -           | RESISTOR, 0603, 180 OHM, 1%, 100PPM, 0.10W, THICK FILM                                                       | CRCW0603180RFK                 | VISHAY DALE              |
-| R19        |     0 | 10       | DNP         | RESISTOR; 0603; 10 OHM; 1%; 100PPM; 0.1W; THICK FILM                                                         | ERJ-3EKF10R0                   | PANASONIC                |
-| R20        |     1 | 200K     | -           | RESISTOR; 0603; 200K; 1%; 100PPM; 0.10W; THICK FILM                                                          | CRCW06032003FK                 | VISHAY DALE              |
-| R21        |     1 | 100K     | -           | RESISTOR; 0603; 100K OHM; 1%; 100PPM; 0.1W; THICK FILM                                                       | ERJ3EKF1003                    | PANASONIC                |
-| R22        |     1 | 16.9K    | -           | RESISTOR; 0603; 16.9K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                     | ERJ-3EKF1692V; RC0603FR-0716K9 | PANASONIC/YAGE O PHYCOMP |
-| R25, R26   |     2 | 1.5K     | -           | RESISTOR; 0603; 1.5K; 1%; 100PPM; 0.10W; THICK FILM                                                          | CRCW06031K50FK                 | VISHAY DALE              |
-| U1         |     1 | MAX20067 | -           | EVKIT PART-IC; INFC; AUTOMOTIVE 3-CHANNEL DISPLAY BIAS IC WITH LINEAR REGULATOR AND I2C INTERFACE; TQFN32-EP | MAX20067                       | MAXIM                    |
-| -          |     1 | -        | -           | PCB:MAX20067                                                                                                 | PCB: MAX20067                  | MAXIM                    |
+| REF_DES | QTY | VALUE | DNI/ DNP* | DESCRIPTION | MFG PART # | MFG |
+| - | - | - | - | - | - | - |
+| R5, R6, R9 | 3 | 10K | - | RESISTOR; 0603; 10K OHM; 1%; 100PPM; 0.1W; THICK FILM | CRG0603F10K | TE CONNECTIVITY |
+| R7 | 1 | 10 | - | RESISTOR; 0603; 10 OHM; 1%; 100PPM; 0.1W; THICK FILM | ERJ-3EKF10R0 | PANASONIC |
+| R8, R14 | 2 | 0 | - | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM; FORMFACTOR | ANY | ANY |
+| R10 | 1 | 82 | - | RESISTOR; 0603; 82 OHM; 1%; 100PPM; 0.1W; THICK FILM | ERJ3EKF82R0 | PANASONIC |
+| R11 | 0 | 91K | DNP | RESISTOR; 0603; 91K OHM; 1%; 100PPM; 0.10W; THICK FILM | CRCW060391K0FK | VISHAY DALE |
+| R12 | 1 | 16K | - | RESISTOR; 0603; 16K OHM; 1%; 100PPM; 0.25W; THICK FILM | ERJPA3F1602 | PANASONIC |
+| R13, R18 | 0 | 0 | DNP | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM; FORMFACTOR | N/A | N/A |
+| R15, R16 | 0 | 10K | DNP | RESISTOR; 0603; 10K OHM; 1%; 100PPM; 0.1W; THICK FILM | CRG0603F10K | TE CONNECTIVITY |
+| R17 | 1 | 180 | - | RESISTOR, 0603, 180 OHM, 1%, 100PPM, 0.10W, THICK FILM | CRCW0603180RFK | VISHAY DALE |
+| R19 | 0 | 10 | DNP | RESISTOR; 0603; 10 OHM; 1%; 100PPM; 0.1W; THICK FILM | ERJ-3EKF10R0 | PANASONIC |
+| R20 | 1 | 200K | - | RESISTOR; 0603; 200K; 1%; 100PPM; 0.10W; THICK FILM | CRCW06032003FK | VISHAY DALE |
+| R21 | 1 | 100K | - | RESISTOR; 0603; 100K OHM; 1%; 100PPM; 0.1W; THICK FILM | ERJ3EKF1003 | PANASONIC |
+| R22 | 1 | 16.9K | - | RESISTOR; 0603; 16.9K OHM; 1%; 100PPM; 0.10W; THICK FILM | ERJ-3EKF1692V; RC0603FR-0716K9 | PANASONIC/YAGE O PHYCOMP |
+| R25, R26 | 2 | 1.5K | - | RESISTOR; 0603; 1.5K; 1%; 100PPM; 0.10W; THICK FILM | CRCW06031K50FK | VISHAY DALE |
+| U1 | 1 | MAX20067 | - | EVKIT PART-IC; INFC; AUTOMOTIVE 3-CHANNEL DISPLAY BIAS IC WITH LINEAR REGULATOR AND I2C INTERFACE; TQFN32-EP | MAX20067 | MAXIM |
+| - | 1 | - | - | PCB:MAX20067 | PCB: MAX20067 | MAXIM |
 
 TOTAL
 
@@ -399,10 +399,10 @@ MAX20067 EV Kit PCB Layout-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                  | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------|-----------------|
-|                 0 | 8/17            | Initial release                                              | -               |
-|                 1 | 9/20            | Added MAX20067B to the title and updated Ordering Info table | 1-13, 6         |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/17 | Initial release | - |
+| 1 | 9/20 | Added MAX20067B to the title and updated Ordering Info table | 1-13, 6 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https:/w.maximintegrated.com/en/storefront/storefront.html.
 

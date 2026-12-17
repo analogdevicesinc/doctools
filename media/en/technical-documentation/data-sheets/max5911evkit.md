@@ -7,20 +7,20 @@ The MAX5911 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                         |
-|---------------|-------|-------------------------------------------------------------------------------------|
-| C1            |     1 | 0.1µF ±10%, 100V X7R ceramic capacitor (0805) TDK C2012X7R2A104K                    |
-| C2            |     0 | Not installed, capacitor (E-case)                                                   |
-| C3            |     2 | 1µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E105K TDK C1608X5R1E105M |
-| C4, C5        |     0 | Not installed, ceramic capacitors (0603)                                            |
-| C6            |     0 | Not installed, ceramic capacitor (1210)                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 100V X7R ceramic capacitor (0805) TDK C2012X7R2A104K |
+| C2 | 0 | Not installed, capacitor (E-case) |
+| C3 | 2 | 1µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E105K TDK C1608X5R1E105M |
+| C4, C5 | 0 | Not installed, ceramic capacitors (0603) |
+| C6 | 0 | Not installed, ceramic capacitor (1210) |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -39,18 +39,18 @@ Indicate that you are using the MAX5911 when contacting these component supplier
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                  |
-|---------------|-------|----------------------------------------------|
-| FAULT         |     1 | Red test point                               |
-| JU1           |     1 | 2-pin header                                 |
-| R1, R2        |     0 | Not installed, resistors (0603)              |
-| R3            |     1 | 10kΩ ±5% resistor (0603)                     |
-| R4            |     1 | 3.3kΩ ±5% resistor (0603)                    |
-| R5            |     1 | 0Ω resistor (1206)                           |
-| R6            |     0 | Not installed, resistor (2512)               |
-| U1            |     1 | -48V hot-swap switch (8 SO) Maxim MAX5911ESA |
-| -             |     1 | Shunts                                       |
-| -             |     1 | PCB: MAX5911 EVKIT                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| FAULT | 1 | Red test point |
+| JU1 | 1 | 2-pin header |
+| R1, R2 | 0 | Not installed, resistors (0603) |
+| R3 | 1 | 10kΩ ±5% resistor (0603) |
+| R4 | 1 | 3.3kΩ ±5% resistor (0603) |
+| R5 | 1 | 0Ω resistor (1206) |
+| R6 | 0 | Not installed, resistor (2512) |
+| U1 | 1 | -48V hot-swap switch (8 SO) Maxim MAX5911ESA |
+| - | 1 | Shunts |
+| - | 1 | PCB: MAX5911 EVKIT |
 
 Evaluates: MAX5911
 
@@ -104,10 +104,10 @@ The	 EV	 kit	 provides	 PCB	 pads	 (LOGIC	 and	 DGND)	 to apply	the	+3.3V	or	+5V
 
 ## Table 1. Enable Input (ENABLE) Jumper JU1 Description
 
-| SHUNT POSITION   | SHDN PIN                                   | DEVICES   |
-|------------------|--------------------------------------------|-----------|
-| Installed        | Connected to DGND                          | Disabled  |
-| Not installed*   | Pulled high to V LOGIC through resistor R3 | Enabled   |
+| SHUNT POSITION | SHDN PIN | DEVICES |
+| - | - | - |
+| Installed | Connected to DGND | Disabled |
+| Not installed* | Pulled high to V LOGIC through resistor R3 | Enabled |
 
 * Default position.
 
@@ -139,8 +139,8 @@ Figure 4. MAX5911 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5911EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -151,9 +151,9 @@ Evaluates: MAX5911
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

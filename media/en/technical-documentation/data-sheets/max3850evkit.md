@@ -7,31 +7,31 @@ The EV kit is composed of two independent electrically isolated sections on the 
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-444-2863 | 803-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Murata     | 814-237-1431 | 814-238-0490 |
-| Zetex      | 516-543-7100 | 516-864-7630 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-444-2863 | 803-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| Zetex | 516-543-7100 | 516-864-7630 |
 
 Note: Please indicate that you are using the MAX3850 when ordering from these suppliers.
 
-| DESIGNATION             |   QTY | DESCRIPTION                                     |
-|-------------------------|-------|-------------------------------------------------|
-| C7                      |     1 | 0.5pF ±0.1pF, 10V min, ceramic capacitor (0402) |
-| C8                      |     1 | 1.0pF ±0.1pF, 10V min, ceramic capacitor (0402) |
-| C24, C25, C28, C32      |     4 | 0.01µF ±10%, 10V min, ceramic capacitors (0402) |
-| C26, C27, C29, C30, C33 |     5 | 0.1µF ±10%, 10V min, ceramic capacitors (0402)  |
-| C40                     |     1 | 10µF ±20%, 10V min, tantalum capacitor (case B) |
-| C41, C45                |     2 | 0.01µF ±10%, 10V min, ceramic capacitors (0603) |
-| C42                     |     1 | 0.1µF ±10%, 10V min, ceramic capacitor (0603)   |
-| C43                     |     1 | 1000pF ±10%, 10V min, ceramic capacitor (0402)  |
-| D3                      |     1 | LED red T1 pkg Digi-Key P363-ND                 |
-| J5-J9                   |     5 | SMA connectors, edge mount                      |
-| JU4, JU5                |     2 | 1 × 2-pin headers, 0.1in centers                |
-| JU4, JU5                |     2 | Shunts Digi-Key                                 |
-| L9                      |     1 | 220nH inductor Coilcraft 1008HS-221TKBC         |
-| Q2                      |     1 | FMMT591A SOT-23 Zetex '91A' marking             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C7 | 1 | 0.5pF ±0.1pF, 10V min, ceramic capacitor (0402) |
+| C8 | 1 | 1.0pF ±0.1pF, 10V min, ceramic capacitor (0402) |
+| C24, C25, C28, C32 | 4 | 0.01µF ±10%, 10V min, ceramic capacitors (0402) |
+| C26, C27, C29, C30, C33 | 5 | 0.1µF ±10%, 10V min, ceramic capacitors (0402) |
+| C40 | 1 | 10µF ±20%, 10V min, tantalum capacitor (case B) |
+| C41, C45 | 2 | 0.01µF ±10%, 10V min, ceramic capacitors (0603) |
+| C42 | 1 | 0.1µF ±10%, 10V min, ceramic capacitor (0603) |
+| C43 | 1 | 1000pF ±10%, 10V min, ceramic capacitor (0402) |
+| D3 | 1 | LED red T1 pkg Digi-Key P363-ND |
+| J5-J9 | 5 | SMA connectors, edge mount |
+| JU4, JU5 | 2 | 1 × 2-pin headers, 0.1in centers |
+| JU4, JU5 | 2 | Shunts Digi-Key |
+| L9 | 1 | 220nH inductor Coilcraft 1008HS-221TKBC |
+| Q2 | 1 | FMMT591A SOT-23 Zetex '91A' marking |
 
 - ♦ Fully Assembled and Tested
 - ♦ +3.3V Operation
@@ -41,31 +41,31 @@ Note: Please indicate that you are using the MAX3850 when ordering from these su
 
 ## Ordering Information
 
-| PART         | TEMP RANGE     | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX3850EVKIT | -40°C to +85°C | 32 QFN       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3850EVKIT | -40°C to +85°C | 32 QFN |
 
 ## Electrical Component List
 
-| DESIGNATION                                      |   QTY | DESCRIPTION                                           |
-|--------------------------------------------------|-------|-------------------------------------------------------|
-| R4, R17, R44                                     |     3 | 30.1 Ω ±1% resistors (0402)                           |
-| R5, R22                                          |     2 | 1.5k Ω ±1% resistors (0402)                           |
-| R6                                               |     1 | DO NOT INSTALL (0603)                                 |
-| R23                                              |     1 | 1k Ω ±1% resistor (0402)                              |
-| R28, R32                                         |     2 | 100 Ω ±1% resistors (0402)                            |
-| R34                                              |     1 | 110 Ω ±1% resistor (0603)                             |
-| R37, R43                                         |     2 | 392 Ω ±1% resistors (0402)                            |
-| R38                                              |     1 | 49.9 Ω ±1% resistor (0402)                            |
-| R40                                              |     1 | 100k Ω variable resistor Bourns 3296W-104-ND Digi-Key |
-| R41                                              |     1 | 50k Ω variable resistor Bourns 3296W-104-ND Digi-Key  |
-| R42                                              |     1 | 200k Ω variable resistor Bourns 3296W-104-ND Digi-Key |
-| R46                                              |     1 | 15 Ω ±1% resistor (0603)                              |
-| R47                                              |     1 | 1.5k Ω ±1% resistor (0603)                            |
-| R49                                              |     1 | 75 Ω ±1% resistor (0402)                              |
-| TP2, TP3, TP8, TP10-TP13, TP17, TP18, TP21, TP22 |    11 | Test points                                           |
-| U2                                               |     1 | MAX3850EGJ 32 QFN                                     |
-| U3                                               |     1 | MAX495ESA 8-pin SO                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R4, R17, R44 | 3 | 30.1 Ω ±1% resistors (0402) |
+| R5, R22 | 2 | 1.5k Ω ±1% resistors (0402) |
+| R6 | 1 | DO NOT INSTALL (0603) |
+| R23 | 1 | 1k Ω ±1% resistor (0402) |
+| R28, R32 | 2 | 100 Ω ±1% resistors (0402) |
+| R34 | 1 | 110 Ω ±1% resistor (0603) |
+| R37, R43 | 2 | 392 Ω ±1% resistors (0402) |
+| R38 | 1 | 49.9 Ω ±1% resistor (0402) |
+| R40 | 1 | 100k Ω variable resistor Bourns 3296W-104-ND Digi-Key |
+| R41 | 1 | 50k Ω variable resistor Bourns 3296W-104-ND Digi-Key |
+| R42 | 1 | 200k Ω variable resistor Bourns 3296W-104-ND Digi-Key |
+| R46 | 1 | 15 Ω ±1% resistor (0603) |
+| R47 | 1 | 1.5k Ω ±1% resistor (0603) |
+| R49 | 1 | 75 Ω ±1% resistor (0402) |
+| TP2, TP3, TP8, TP10-TP13, TP17, TP18, TP21, TP22 | 11 | Test points |
+| U2 | 1 | MAX3850EGJ 32 QFN |
+| U3 | 1 | MAX495ESA 8-pin SO |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -81,21 +81,21 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## MAX3850 Evaluation Kit
 
-| DESIGNATION     |   QTY | DESCRIPTION                                     |
-|-----------------|-------|-------------------------------------------------|
-| C1-C4, C17, C38 |     6 | 0.01µF ±10%, 10V min, ceramic capacitors (0402) |
-| C5, C10-C13     |     5 | 0.1µF ±10%, 10V min, ceramic capacitors (0402)  |
-| C6              |     1 | 1000pF ±10%, 10V min, ceramic capacitor (0402)  |
-| C16             |     1 | 0.1µF ±10%, 10V min, ceramic capacitor (0603)   |
-| C19             |     1 | 10µF ±20%, 10V min, tantalum capacitor (Case B) |
-| C20, C22, C36   |     3 | 0.01µF ±10%, 10V min, ceramic capacitors (0603) |
-| C35             |     1 | 8.2pF ±10%, 10V min, ceramic capacitor (0402)   |
-| D1              |     1 | LED red T1 pkg Digi-Key 363-ND                  |
-| J1-J4           |     4 | SMA connectors, edge mount                      |
-| JU1, JU2        |     2 | 1 × 2-pin headers, 0.1in centers                |
-| JU1, JU2        |     2 | Shunts Digi-Key                                 |
-| L2              |     1 | Ferrrite bead Murata BLM18HG601SN1              |
-| L4              |     1 | 220nH inductor Coilcraft 1008HS-221TKBC         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4, C17, C38 | 6 | 0.01µF ±10%, 10V min, ceramic capacitors (0402) |
+| C5, C10-C13 | 5 | 0.1µF ±10%, 10V min, ceramic capacitors (0402) |
+| C6 | 1 | 1000pF ±10%, 10V min, ceramic capacitor (0402) |
+| C16 | 1 | 0.1µF ±10%, 10V min, ceramic capacitor (0603) |
+| C19 | 1 | 10µF ±20%, 10V min, tantalum capacitor (Case B) |
+| C20, C22, C36 | 3 | 0.01µF ±10%, 10V min, ceramic capacitors (0603) |
+| C35 | 1 | 8.2pF ±10%, 10V min, ceramic capacitor (0402) |
+| D1 | 1 | LED red T1 pkg Digi-Key 363-ND |
+| J1-J4 | 4 | SMA connectors, edge mount |
+| JU1, JU2 | 2 | 1 × 2-pin headers, 0.1in centers |
+| JU1, JU2 | 2 | Shunts Digi-Key |
+| L2 | 1 | Ferrrite bead Murata BLM18HG601SN1 |
+| L4 | 1 | 220nH inductor Coilcraft 1008HS-221TKBC |
 
 ## Quick Start
 
@@ -107,25 +107,25 @@ In the electrical configuration, an automatic power control (APC) test circuit i
 
 ## Optical Component List
 
-| DESIGNATION                                      |   QTY | DESCRIPTION                                           |
-|--------------------------------------------------|-------|-------------------------------------------------------|
-| R1, R2                                           |     2 | 1.5k Ω ±1% resistors (0402)                           |
-| R3                                               |     1 | 1k Ω ±1% resistor (0402)                              |
-| R8, R12                                          |     2 | 100 Ω ±1% resistors (0402)                            |
-| R14                                              |     1 | 50k Ω variable resistor Bourns 3296W-503-ND Digi-Key  |
-| R15                                              |     1 | 200k Ω variable resistor Bourns 3296W-503-ND Digi-Key |
-| R16                                              |     1 | 100k Ω variable resistor Bourns 3296W-503-ND Digi-Key |
-| R18                                              |     1 | 110 Ω ±1% resistor (0603)                             |
-| R19, R35                                         |     2 | 392 Ω ±1% resistors (0402)                            |
-| R20                                              |     1 | 11 Ω ±1% resistor (0402)                              |
-| R21, R36                                         |     2 | 49.9 Ω ±1% resistors (0402)                           |
-| R27                                              |     1 | 16.2 Ω ±1% resistor (0402)                            |
-| TP1, TP4, TP5, TP6, TP14, TP15, TP16, TP19, TP20 |     9 | Test points                                           |
-| U1                                               |     1 | MAX3850EGJ 32-pin QFN                                 |
-| U4                                               |     1 | User-supplied laser diode                             |
-| None                                             |     1 | MAX3850 data sheet                                    |
-| None                                             |     1 | MAX3850 EV kit circuit board, rev B                   |
-| None                                             |     1 | MAX3850 EV kit data sheet                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R2 | 2 | 1.5k Ω ±1% resistors (0402) |
+| R3 | 1 | 1k Ω ±1% resistor (0402) |
+| R8, R12 | 2 | 100 Ω ±1% resistors (0402) |
+| R14 | 1 | 50k Ω variable resistor Bourns 3296W-503-ND Digi-Key |
+| R15 | 1 | 200k Ω variable resistor Bourns 3296W-503-ND Digi-Key |
+| R16 | 1 | 100k Ω variable resistor Bourns 3296W-503-ND Digi-Key |
+| R18 | 1 | 110 Ω ±1% resistor (0603) |
+| R19, R35 | 2 | 392 Ω ±1% resistors (0402) |
+| R20 | 1 | 11 Ω ±1% resistor (0402) |
+| R21, R36 | 2 | 49.9 Ω ±1% resistors (0402) |
+| R27 | 1 | 16.2 Ω ±1% resistor (0402) |
+| TP1, TP4, TP5, TP6, TP14, TP15, TP16, TP19, TP20 | 9 | Test points |
+| U1 | 1 | MAX3850EGJ 32-pin QFN |
+| U4 | 1 | User-supplied laser diode |
+| None | 1 | MAX3850 data sheet |
+| None | 1 | MAX3850 EV kit circuit board, rev B |
+| None | 1 | MAX3850 EV kit data sheet |
 
 - 2) Remove the shunt from JU5 to enable the output.
 
@@ -169,17 +169,17 @@ For optical evaluation of the MAX3850, configure the evaluation board as follows
 
 ## Adjustment and Control Descriptions (see Quick Start first)
 
-| COMPONENT   | COMPONENT   | NAME                  | FUNCTION                                                                                                                                                                                                                     |
-|-------------|-------------|-----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| OPTICAL     | ELECTRICAL  | NAME                  | FUNCTION                                                                                                                                                                                                                     |
-| JU1         | JU4         | Clock Disable         | Enables/disables the clock input. Shunt for direct data transition. Remove shunt to enable the clock input.                                                                                                                  |
-| JU2         | JU5         | Output Disable        | Enables/disables the output currents. Shunting disables the output currents. Remove shunt for normal operation.                                                                                                              |
-| None        | J9          | Electrical Output SMA | Electrical output.                                                                                                                                                                                                           |
-| R14         | R41         | MOD                   | Adjusts the laser modulation current.                                                                                                                                                                                        |
-| R15         | R42         | BIAS                  | Adjusts the laser bias current. In open-loop mode, R42 or R15 adjusts the laser bias current. In closed-loop operation, R40 or R16 adjusts the maximum laser bias current.                                                   |
-| R16         | R40         | APC                   | For closed-loop operation, R40 or R16 adjusts the monitor diode current level.                                                                                                                                               |
-| TP1         | TP10        | Fail Indicator        | TTL low level indicates a failure in the APC loop.                                                                                                                                                                           |
-| D1          | D3          | Fail Indicator        | Refer to the Design Procedure section of the MAX3850 data sheet. Set APC current, then increase bias current until the LED goes off (the LED is illuminated when the APC loop is open, and off when the APC loop is closed). |
+| COMPONENT | COMPONENT | NAME | FUNCTION |
+| - | - | - | - |
+| OPTICAL | ELECTRICAL | NAME | FUNCTION |
+| JU1 | JU4 | Clock Disable | Enables/disables the clock input. Shunt for direct data transition. Remove shunt to enable the clock input. |
+| JU2 | JU5 | Output Disable | Enables/disables the output currents. Shunting disables the output currents. Remove shunt for normal operation. |
+| None | J9 | Electrical Output SMA | Electrical output. |
+| R14 | R41 | MOD | Adjusts the laser modulation current. |
+| R15 | R42 | BIAS | Adjusts the laser bias current. In open-loop mode, R42 or R15 adjusts the laser bias current. In closed-loop operation, R40 or R16 adjusts the maximum laser bias current. |
+| R16 | R40 | APC | For closed-loop operation, R40 or R16 adjusts the monitor diode current level. |
+| TP1 | TP10 | Fail Indicator | TTL low level indicates a failure in the APC loop. |
+| D1 | D3 | Fail Indicator | Refer to the Design Procedure section of the MAX3850 data sheet. Set APC current, then increase bias current until the LED goes off (the LED is illuminated when the APC loop is open, and off when the APC loop is closed). |
 
 <!-- image -->
 

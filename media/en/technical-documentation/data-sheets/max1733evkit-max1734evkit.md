@@ -7,25 +7,25 @@ The MAX1734 features an internal P-channel MOSFET switch, a synchronous rectifie
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                             |
-|---------------|-------|-----------------------------------------------------------------------------------------|
-| C1            |     1 | 2.2µF, 10V X5R ceramic capacitor Taiyo Yuden LMK325BJ106MN or Taiyo Yuden LMK212BJ225MG |
-| C2            |     1 | 22µF, 6.3V tantalum capacitor AVX TAJA226M006R                                          |
-| JU1           |     1 | 3-pin header                                                                            |
-| L1            |     1 | 10µH inductor Sumida CR43-100MC                                                         |
-| R1, R2        |     0 | Not installed                                                                           |
-| U1            |     1 | MAX1734EUK18 (5-pin SOT23, top mark ADKW)                                               |
-| None          |     1 | Shunt                                                                                   |
-| None          |     1 | MAX1734 PC board                                                                        |
-| None          |     1 | MAX1734 data sheet                                                                      |
-| None          |     1 | MAX1734 EV kit manual                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 2.2µF, 10V X5R ceramic capacitor Taiyo Yuden LMK325BJ106MN or Taiyo Yuden LMK212BJ225MG |
+| C2 | 1 | 22µF, 6.3V tantalum capacitor AVX TAJA226M006R |
+| JU1 | 1 | 3-pin header |
+| L1 | 1 | 10µH inductor Sumida CR43-100MC |
+| R1, R2 | 0 | Not installed |
+| U1 | 1 | MAX1734EUK18 (5-pin SOT23, top mark ADKW) |
+| None | 1 | Shunt |
+| None | 1 | MAX1734 PC board |
+| None | 1 | MAX1734 data sheet |
+| None | 1 | MAX1734 EV kit manual |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
-| AVX         | 803-946-0690 | 803-626-3123 |
-| Sumida USA  | 847-956-0666 | 847-956-0702 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Sumida USA | 847-956-0666 | 847-956-0702 |
 | Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 
 Note: Please indicate that you are using the MAX1734 when contacting these component suppliers.
@@ -43,9 +43,9 @@ Note: Please indicate that you are using the MAX1734 when contacting these compo
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX1734EVKIT | 0°C to +70°C  | 5 SOT23      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1734EVKIT | 0°C to +70°C | 5 SOT23 |
 
 ## Quick Start
 
@@ -88,10 +88,10 @@ The output is set to +1.8V by shorting the feedback pin (FB/OUT) to VOUT. This i
 
 Figure 1. MAX1734 EV Kit Schematic
 
-| SHUNT LOCATION   | SHDN PIN         | MAX1734 OUTPUT                 |
-|------------------|------------------|--------------------------------|
-| 1, 2             | Connected to VIN | MAX1734 enabled, V OUT = +1.8V |
-| 2, 3             | Connected to GND | Shutdown mode, V OUT = 0       |
+| SHUNT LOCATION | SHDN PIN | MAX1734 OUTPUT |
+| - | - | - |
+| 1, 2 | Connected to VIN | MAX1734 enabled, V OUT = +1.8V |
+| 2, 3 | Connected to GND | Shutdown mode, V OUT = 0 |
 
 <!-- image -->
 

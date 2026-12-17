@@ -90,18 +90,18 @@ The internal linear regulator can be bypassed by connecting an external supply, 
 
 Note : If the output voltage is configured above 5V, please ensure the EXTVCC jumper is at position 2-3 to avoid damage to the part.
 
-| JUMPER   | DEFAULT SHUNT POSITION   | FUNCTIONS                  |
-|----------|--------------------------|----------------------------|
-| ENABLE   | 1-2                      | Buck enabled               |
-| PGOOD    | Installed                | PGOOD TP pulled up to bias |
-| SPS      | 1-2                      | Spread Spectrum ON         |
-| SYNC     | 1-2                      | FPWM mode                  |
-| EXTVCC   | 1-2                      | EXTVCC connect to OUT      |
+| JUMPER | DEFAULT SHUNT POSITION | FUNCTIONS |
+| - | - | - |
+| ENABLE | 1-2 | Buck enabled |
+| PGOOD | Installed | PGOOD TP pulled up to bias |
+| SPS | 1-2 | Spread Spectrum ON |
+| SYNC | 1-2 | FPWM mode |
+| EXTVCC | 1-2 | EXTVCC connect to OUT |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX25262EVKIT# | EV Kit |
 | MAX25263EVKIT# | EV Kit |
 
@@ -113,23 +113,23 @@ Note : If the output voltage is configured above 5V, please ensure the EXTVCC ju
 
 ## MAX25262/MAX25263 EV Kit Bill of Materials
 
-| REF DES                                                   | MFG PART #        | MANUFACTURER              | VALUE         | DESCRIPTION                                                                          |
-|-----------------------------------------------------------|-------------------|---------------------------|---------------|--------------------------------------------------------------------------------------|
-| R1                                                        | CRCW060320K0JN    | VISHAY DALE               | 20K           | RESISTOR; 0603; 20KΩ; 5%; 200PPM; 0.10W; METAL FILM                                  |
-| R2, R3                                                    | MC0603SAF0000T5E  | MULTICOMP                 | 0             | RES; SMT (0603);0;1%; ±400PPM/DEGC;0.1W                                              |
-| R4, R5, R6                                                |                   |                           | DNI           | RES 0603                                                                             |
-| L1                                                        | FBMH3225HM102N    | TAIYO YUDEN               | 1000          | INDUCTOR; SMT (1210); FERRITE-BEAD; 1000 IMPEDANCE AT 100MHZ; TOL = ±30%; 2A         |
-| L2                                                        |                   |                           | Install short |                                                                                      |
-| C1, C7, C9, C12, C22                                      | GCJ188R72A104KA01 | MURATA                    | 0.1µF         | CAP; SMT (0603); 0.1µF; 10%; 100V; X7R; CERAMIC CHIP                                 |
-| C2, C3, C5, C6, C10, C11                                  | 08051C105K4Z2A    | AVX                       | 1µF           | CAP; SMT (0805); 1µF; 10%; 100V; X7R; CERAMIC CHIP                                   |
-| C4                                                        | EEH-ZC1K470P      | PANASONIC                 | 47µF          | CAP; SMT (CASE_G); 47µF; 20%; 80V; ALUMINUM-ELECTROLYTIC                             |
-| C8                                                        | GRM188R71A225KE15 | MURATA                    | 2.2µF         | CAP; SMT (0603); CERAMIC CHIP; 2.2µF; 10V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R |
-| C21                                                       |                   |                           | DNI           |                                                                                      |
-| GND, GND2, VSUP, VOUT                                     | 575-4             | KEYSTONE                  |               | RECEPTACLE; JACK; BANANA                                                             |
-| BIAS, FBR, GNDS, GNDS1, GNDS2, GNDS3, PGOOD, VOUTS, VSUPS | 5012              | KEYSTONE                  |               | TEST POINT                                                                           |
-| VSUP_FILTER                                               | 9020 BUSS         | WEICO WIRE                |               |                                                                                      |
-| ENABLE, SPS, EXTVCC, SYNC                                 | PEC03SAAN         | SULLINS ELECTRONICS CORP. |               | 3PINS                                                                                |
-| PGOOD                                                     | PBC02SAAN         | SULLINS ELECTRONICS CORP. |               | 2PINS                                                                                |
+| REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - |
+| R1 | CRCW060320K0JN | VISHAY DALE | 20K | RESISTOR; 0603; 20KΩ; 5%; 200PPM; 0.10W; METAL FILM |
+| R2, R3 | MC0603SAF0000T5E | MULTICOMP | 0 | RES; SMT (0603);0;1%; ±400PPM/DEGC;0.1W |
+| R4, R5, R6 |  |  | DNI | RES 0603 |
+| L1 | FBMH3225HM102N | TAIYO YUDEN | 1000 | INDUCTOR; SMT (1210); FERRITE-BEAD; 1000 IMPEDANCE AT 100MHZ; TOL = ±30%; 2A |
+| L2 |  |  | Install short |  |
+| C1, C7, C9, C12, C22 | GCJ188R72A104KA01 | MURATA | 0.1µF | CAP; SMT (0603); 0.1µF; 10%; 100V; X7R; CERAMIC CHIP |
+| C2, C3, C5, C6, C10, C11 | 08051C105K4Z2A | AVX | 1µF | CAP; SMT (0805); 1µF; 10%; 100V; X7R; CERAMIC CHIP |
+| C4 | EEH-ZC1K470P | PANASONIC | 47µF | CAP; SMT (CASE_G); 47µF; 20%; 80V; ALUMINUM-ELECTROLYTIC |
+| C8 | GRM188R71A225KE15 | MURATA | 2.2µF | CAP; SMT (0603); CERAMIC CHIP; 2.2µF; 10V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R |
+| C21 |  |  | DNI |  |
+| GND, GND2, VSUP, VOUT | 575-4 | KEYSTONE |  | RECEPTACLE; JACK; BANANA |
+| BIAS, FBR, GNDS, GNDS1, GNDS2, GNDS3, PGOOD, VOUTS, VSUPS | 5012 | KEYSTONE |  | TEST POINT |
+| VSUP_FILTER | 9020 BUSS | WEICO WIRE |  |  |
+| ENABLE, SPS, EXTVCC, SYNC | PEC03SAAN | SULLINS ELECTRONICS CORP. |  | 3PINS |
+| PGOOD | PBC02SAAN | SULLINS ELECTRONICS CORP. |  | 2PINS |
 
 │
 
@@ -139,20 +139,20 @@ Evaluates: MAX256/3
 
 ## MAX25262/MAX25263 EV Kit Bill of Materials (continued)
 
-| MAX25262EVKIT# Variant (2.1MHz, 5V)   | MAX25262EVKIT# Variant (2.1MHz, 5V)   | MAX25262EVKIT# Variant (2.1MHz, 5V)   | MAX25262EVKIT# Variant (2.1MHz, 5V)   | MAX25262EVKIT# Variant (2.1MHz, 5V)   |
-|---------------------------------------|---------------------------------------|---------------------------------------|---------------------------------------|---------------------------------------|
-| REF DES                               | MFG PART #                            | MANUFACTURER                          | VALUE                                 | DESCRIPTION                           |
-| U1                                    | MAX25262AFOA/VY+                      | Analog Devices                        |                                       | Buck converter IC                     |
-| L3                                    | XAL5030-332ME                         | Coilcraft                             | 3.3µH                                 |                                       |
-| C13, C14, C16, C18                    | CGA4J1X7S1E106K125AC                  | TDK                                   | 10µF                                  | CAP CER 10µF 25V X7S 0805             |
-| C15, C17, C19, C20                    |                                       |                                       | DO NOT INSTALL                        |                                       |
+| MAX25262EVKIT# Variant (2.1MHz, 5V) | MAX25262EVKIT# Variant (2.1MHz, 5V) | MAX25262EVKIT# Variant (2.1MHz, 5V) | MAX25262EVKIT# Variant (2.1MHz, 5V) | MAX25262EVKIT# Variant (2.1MHz, 5V) |
+| - | - | - | - | - |
+| REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| U1 | MAX25262AFOA/VY+ | Analog Devices |  | Buck converter IC |
+| L3 | XAL5030-332ME | Coilcraft | 3.3µH |  |
+| C13, C14, C16, C18 | CGA4J1X7S1E106K125AC | TDK | 10µF | CAP CER 10µF 25V X7S 0805 |
+| C15, C17, C19, C20 |  |  | DO NOT INSTALL |  |
 
-| MAX25263EVKIT# Variant (400kHz, 5V)    | MAX25263EVKIT# Variant (400kHz, 5V)   | MAX25263EVKIT# Variant (400kHz, 5V)   | MAX25263EVKIT# Variant (400kHz, 5V)   | MAX25263EVKIT# Variant (400kHz, 5V)   |
-|----------------------------------------|---------------------------------------|---------------------------------------|---------------------------------------|---------------------------------------|
-| REF DES                                | MFG PART #                            | MANUFACTURER                          | VALUE                                 | DESCRIPTION                           |
-| U1                                     | MAX25263AFOC/VY+                      | Analog Devices                        |                                       | Buck converter IC                     |
-| L3                                     | XAL5050-103ME                         | Coilcraft                             | 10µH                                  |                                       |
-| C13, C14, C15, C16, C17, C18, C19, C20 | CGA4J1X7S1E106K125AC                  | TDK                                   | 10µF                                  | CAP CER 10UF 25V X7S 0805             |
+| MAX25263EVKIT# Variant (400kHz, 5V) | MAX25263EVKIT# Variant (400kHz, 5V) | MAX25263EVKIT# Variant (400kHz, 5V) | MAX25263EVKIT# Variant (400kHz, 5V) | MAX25263EVKIT# Variant (400kHz, 5V) |
+| - | - | - | - | - |
+| REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| U1 | MAX25263AFOC/VY+ | Analog Devices |  | Buck converter IC |
+| L3 | XAL5050-103ME | Coilcraft | 10µH |  |
+| C13, C14, C15, C16, C17, C18, C19, C20 | CGA4J1X7S1E106K125AC | TDK | 10µF | CAP CER 10UF 25V X7S 0805 |
 
 │
 
@@ -208,10 +208,10 @@ Evaluates: MAX256/3
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 9/20            | Initial release                                                                            | -               |
-|                 1 | 12/21           | Updated the Detailed Description of Hardware, Bill of Materials, Schematic, and PCB Layout | 2, 4-7          |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/20 | Initial release | - |
+| 1 | 12/21 | Updated the Detailed Description of Hardware, Bill of Materials, Schematic, and PCB Layout | 2, 4-7 |
 
 <!-- image -->
 

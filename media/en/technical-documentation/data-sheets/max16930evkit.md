@@ -54,14 +54,14 @@ The EV kit is fully assembled and tested. Follow the steps below to activate the
 
 Table 1. Default Jumper Settings
 
-| JUMPER        | DEFAULT SHUNT POSITION   | FUNCTION                                             |
-|---------------|--------------------------|------------------------------------------------------|
-| JU1, JU2      | Installed                | PGOOD_ pulls up to VBIAS when OUT_ is in regulation. |
-| JU3           | Installed                | Preboost on-indicator enabled.                       |
-| JU5           | 1-4                      | Switches to EXTVCC. Internal regulator disabled.     |
-| JU6           | 1-2                      | Forced-PWM mode.                                     |
-| JU7, JU8, JU9 | 1-2                      | Buck outputs, preboost enabled.                      |
-| JU10          | 2-3                      | f BOOST = fSW                                        |
+| JUMPER | DEFAULT SHUNT POSITION | FUNCTION |
+| - | - | - |
+| JU1, JU2 | Installed | PGOOD_ pulls up to VBIAS when OUT_ is in regulation. |
+| JU3 | Installed | Preboost on-indicator enabled. |
+| JU5 | 1-4 | Switches to EXTVCC. Internal regulator disabled. |
+| JU6 | 1-2 | Forced-PWM mode. |
+| JU7, JU8, JU9 | 1-2 | Buck outputs, preboost enabled. |
+| JU10 | 2-3 | f BOOST = fSW |
 
 ## Detailed Description of Hardware
 
@@ -79,20 +79,20 @@ To  obtain  a  logic  signal,  pull  up  PGOOD\_  to  VBIAS  by installing shunt
 
 ## Table 2. EXTVCC (JU5)
 
-| SHUNT POSITION   | EXTVCC PIN         | BIAS                                                |
-|------------------|--------------------|-----------------------------------------------------|
-| 1-2              | Connected to VOUT2 | Switches to EXTVCC. Internal regulator disabled.    |
-| 1-3              | Connected to PGND  | Internal regulator enabled to generate BIAS supply. |
-| 1-4*             | Connected to VOUT1 | Switches to EXTVCC. Internal regulator disabled.    |
+| SHUNT POSITION | EXTVCC PIN | BIAS |
+| - | - | - |
+| 1-2 | Connected to VOUT2 | Switches to EXTVCC. Internal regulator disabled. |
+| 1-3 | Connected to PGND | Internal regulator enabled to generate BIAS supply. |
+| 1-4* | Connected to VOUT1 | Switches to EXTVCC. Internal regulator disabled. |
 
 * Default configuration.
 
 ## Table 3. Mode of Operation (JU6)
 
-| SHUNT POSITION   | FSYNC PIN         | MODE            |
-|------------------|-------------------|-----------------|
-| 1-2*             | Connected to BIAS | Forced-PWM mode |
-| 2-3              | Connected to GND  | Skip mode       |
+| SHUNT POSITION | FSYNC PIN | MODE |
+| - | - | - |
+| 1-2* | Connected to BIAS | Forced-PWM mode |
+| 2-3 | Connected to GND | Skip mode |
 
 * Default configuration.
 
@@ -155,17 +155,17 @@ Contact  Technical  Support  at www.maximintegrated. com/support for any further
 
 ## Table 4. Enable Control (JU7, JU8, JU9)
 
-| SHUNT POSITION   | EN_ PIN           | CONTROLLER_   |
-|------------------|-------------------|---------------|
-| 1-2*             | Connected to VIN  | Enabled       |
-| 2-3              | Connected to PGND | Disabled      |
+| SHUNT POSITION | EN_ PIN | CONTROLLER_ |
+| - | - | - |
+| 1-2* | Connected to VIN | Enabled |
+| 2-3 | Connected to PGND | Disabled |
 
 ## Table 5. FSELBST (JU10)
 
-| SHUNT POSITION   | FSELBST PIN       | BOOST FREQUENCY   |
-|------------------|-------------------|-------------------|
-| 1-2              | Connected to BIAS | f BOOST = 0.2fSW  |
-| 2-3*             | Connected to PGND | f BOOST = fSW     |
+| SHUNT POSITION | FSELBST PIN | BOOST FREQUENCY |
+| - | - | - |
+| 1-2 | Connected to BIAS | f BOOST = 0.2fSW |
+| 2-3* | Connected to PGND | f BOOST = fSW |
 
 * Default configuration.
 
@@ -175,45 +175,45 @@ Contact  Technical  Support  at www.maximintegrated. com/support for any further
 
 ## Component List
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                                      |
-|---------------------------|-------|----------------------------------------------------------------------------------|
-| C2, C3, C4, C7, C33, C41  |     5 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K              |
-| C5, C48-C51, C53-C55, C74 |     9 | 4.7µF ±10%, 50V X7R ceramic capacitor (1210) Murata GCM32ER71H475KA55L           |
-| C34, C35, C42, C43        |     4 | 47µF ±10%, 10V X7R ceramic capacitor (1210) Murata GRM32ER71A476K                |
-| C36, C44                  |     2 | 4700pF ±10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H472K              |
-| C37                       |     1 | 22pF ±5%, 50V C0G ceramic capacitor (0402) Taiyo Yuden UMK105CG220JV-F           |
-| C39                       |     1 | 6.8µF ±10%, 16V X7R ceramic capacitor (1206) TDK C3216X7R1C685K                  |
-| C40                       |     1 | 2.2µF ±10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A225K               |
-| C45                       |     1 | 10pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H100J                 |
-| C46                       |     1 | 150µF, 35V aluminum electrolytic capacitor (8.00mmx10.2mm) Panasonic EEHZA1V151P |
-| C47                       |     1 | 270µF, 35V aluminum electrolytic capacitor (10.0mmx10.2mm) Panasonic EEHZA1V271P |
-| C57                       |     1 | 0.022µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H223K             |
-| C6, C7-C10, C56, C60, C61 |     0 | Capacitors, not installed                                                        |
-| D1, D2                    |     2 | 3A, 40V Schottky diodes Vishay SS3P4HM3\84A                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C2, C3, C4, C7, C33, C41 | 5 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K |
+| C5, C48-C51, C53-C55, C74 | 9 | 4.7µF ±10%, 50V X7R ceramic capacitor (1210) Murata GCM32ER71H475KA55L |
+| C34, C35, C42, C43 | 4 | 47µF ±10%, 10V X7R ceramic capacitor (1210) Murata GRM32ER71A476K |
+| C36, C44 | 2 | 4700pF ±10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H472K |
+| C37 | 1 | 22pF ±5%, 50V C0G ceramic capacitor (0402) Taiyo Yuden UMK105CG220JV-F |
+| C39 | 1 | 6.8µF ±10%, 16V X7R ceramic capacitor (1206) TDK C3216X7R1C685K |
+| C40 | 1 | 2.2µF ±10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A225K |
+| C45 | 1 | 10pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H100J |
+| C46 | 1 | 150µF, 35V aluminum electrolytic capacitor (8.00mmx10.2mm) Panasonic EEHZA1V151P |
+| C47 | 1 | 270µF, 35V aluminum electrolytic capacitor (10.0mmx10.2mm) Panasonic EEHZA1V271P |
+| C57 | 1 | 0.022µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H223K |
+| C6, C7-C10, C56, C60, C61 | 0 | Capacitors, not installed |
+| D1, D2 | 2 | 3A, 40V Schottky diodes Vishay SS3P4HM3\84A |
 
 Evaluates: MAX16930, MAX16931
 
-| DESIGNATION                     |   QTY | DESCRIPTION                                                        |
-|---------------------------------|-------|--------------------------------------------------------------------|
-| D7, D12                         |     2 | 200mA, 30V diodes (SOT23) Fairchild BAT54                          |
-| D16                             |     1 | 10A, 45V Schottky diode (SMPC) Vishay SS10PH45HM3/86A              |
-| JU1, JU2, JU3                   |     3 | 2-pin headers (CUT TO FIT) SULLINS PEC36SAAN                       |
-| JU5                             |     1 | 4-pin header (CUT TO FIT) SULLINS PEC36SAAN                        |
-| JU6-JU10                        |     5 | 3-pin headers (CUT TO FIT) SULLINS PEC36SAAN                       |
-| L1*                             |     1 | Inductor, not installed                                            |
-| L4, L5                          |     2 | 2.2µH 7A power inductors Vishay IHLP2525CZER2R2M11                 |
-| L6                              |     1 | 0.47µH 26A power inductor Vishay IHLP2525CZERR47M01                |
-| PGOOD1, PGOOD2, BSTON, FSYNC    |     4 | 40-mil drill size test points (RED) Keystone Electronics 5002      |
-| Q8, Q9, Q10, Q11                |     4 | 40V, 7.6A n-channel MOSFETs (8 SO) Fairchild FDMC8015L             |
-| Q12                             |     1 | 40V, 10.4A n-channel MOSFET (PowerPAK SO-8) Vishay SiR426DP-T1-GE3 |
-| R52-R54, R61, R64-R66, R73, R82 |     9 | 0Ω ±5% resistors (0603)                                            |
-| R1, R2, R3                      |     3 | 1kΩ ±5% resistors (0603)                                           |
-| R55, R67                        |     2 | 15mΩ, 0.5W sense resistors (1206) IRC LRF1206LF-01-R015-F          |
-| R62                             |     1 | 22.1kΩ ±1% resistors (0603)                                        |
-| R63                             |     1 | 1Ω ±5% resistor (0603)                                             |
-| R74                             |     1 | 14kΩ ±1% resistor (0603)                                           |
-| R79, R81                        |     2 | 20kΩ ±1% resistors (0603)                                          |
-| R75                             |     1 | 15.4kΩ 1% resistor (0603)                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D7, D12 | 2 | 200mA, 30V diodes (SOT23) Fairchild BAT54 |
+| D16 | 1 | 10A, 45V Schottky diode (SMPC) Vishay SS10PH45HM3/86A |
+| JU1, JU2, JU3 | 3 | 2-pin headers (CUT TO FIT) SULLINS PEC36SAAN |
+| JU5 | 1 | 4-pin header (CUT TO FIT) SULLINS PEC36SAAN |
+| JU6-JU10 | 5 | 3-pin headers (CUT TO FIT) SULLINS PEC36SAAN |
+| L1* | 1 | Inductor, not installed |
+| L4, L5 | 2 | 2.2µH 7A power inductors Vishay IHLP2525CZER2R2M11 |
+| L6 | 1 | 0.47µH 26A power inductor Vishay IHLP2525CZERR47M01 |
+| PGOOD1, PGOOD2, BSTON, FSYNC | 4 | 40-mil drill size test points (RED) Keystone Electronics 5002 |
+| Q8, Q9, Q10, Q11 | 4 | 40V, 7.6A n-channel MOSFETs (8 SO) Fairchild FDMC8015L |
+| Q12 | 1 | 40V, 10.4A n-channel MOSFET (PowerPAK SO-8) Vishay SiR426DP-T1-GE3 |
+| R52-R54, R61, R64-R66, R73, R82 | 9 | 0Ω ±5% resistors (0603) |
+| R1, R2, R3 | 3 | 1kΩ ±5% resistors (0603) |
+| R55, R67 | 2 | 15mΩ, 0.5W sense resistors (1206) IRC LRF1206LF-01-R015-F |
+| R62 | 1 | 22.1kΩ ±1% resistors (0603) |
+| R63 | 1 | 1Ω ±5% resistor (0603) |
+| R74 | 1 | 14kΩ ±1% resistor (0603) |
+| R79, R81 | 2 | 20kΩ ±1% resistors (0603) |
+| R75 | 1 | 15.4kΩ 1% resistor (0603) |
 
 │
 
@@ -221,33 +221,33 @@ Evaluates: MAX16930, MAX16931
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| R76           |     1 | 100kΩ ±1% resistor (0603)                                            |
-| R77           |     1 | 0.012Ω ±1%, 2W current-sense resistor (2512) IRC LRF2512LF-01-R012-F |
-| R78           |     1 | 140kΩ ±1% resistor (0603)                                            |
-| R80           |     1 | 133kΩ ±1% resistor (0603)                                            |
-| R95, R96, R97 |     3 | 51.1kΩ ±5% resistors (0603)                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R76 | 1 | 100kΩ ±1% resistor (0603) |
+| R77 | 1 | 0.012Ω ±1%, 2W current-sense resistor (2512) IRC LRF2512LF-01-R012-F |
+| R78 | 1 | 140kΩ ±1% resistor (0603) |
+| R80 | 1 | 133kΩ ±1% resistor (0603) |
+| R95, R96, R97 | 3 | 51.1kΩ ±5% resistors (0603) |
 
 Evaluates: MAX16930, MAX16931
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                              |
-|--------------------|-------|------------------------------------------------------------------------------------------|
-| R58, R59, R70, R71 |     0 | Resistors, not installed                                                                 |
-| U1                 |     1 | Automotive boost dual buck with preboost (40 TQFN-EP**) Maxim Integrated MAX16930ATLR/V+ |
-| -                  |     1 | PCB: MAX16930 EVKIT                                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R58, R59, R70, R71 | 0 | Resistors, not installed |
+| U1 | 1 | Automotive boost dual buck with preboost (40 TQFN-EP**) Maxim Integrated MAX16930ATLR/V+ |
+| - | 1 | PCB: MAX16930 EVKIT |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| IRC, Inc.                              | 361-992-7900 | www.irctt.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -285,8 +285,8 @@ Figure 7. MAX16930 EV Kit Component Placement Guide-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16930EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -295,11 +295,11 @@ Figure 7. MAX16930 EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                   | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------|-----------------|
-|                 0 | 9/13            | Initial release                               | -               |
-|                 1 | 11/15           | Updated Figure 1 schematic                    | 6               |
-|                 2 | 9/16            | Changed resistor R72 to R71 in Component List | 5               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/13 | Initial release | - |
+| 1 | 11/15 | Updated Figure 1 schematic | 6 |
+| 2 | 9/16 | Changed resistor R72 to R71 in Component List | 5 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

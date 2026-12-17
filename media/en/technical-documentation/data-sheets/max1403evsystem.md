@@ -17,10 +17,10 @@ The MAX1403 EV system operates from a user-supplied +5V to +12V DC power supply.
 
 ## MAX1403 EV System Component List
 
-| PART         |   QTY | DESCRIPTION            |
-|--------------|-------|------------------------|
-| MAX1403EVKIT |     1 | MAX1403 Evaluation Kit |
-| 68L11DMODULE |     1 | 68HC11 µC Module       |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1403EVKIT | 1 | MAX1403 Evaluation Kit |
+| 68L11DMODULE | 1 | 68HC11 µC Module |
 
 Windows 95/98 is a trademark of Microsoft Corp.
 
@@ -32,34 +32,34 @@ Windows 95/98 is a trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | INTERFACE TYPE   |
-|--------------|---------------|------------------|
-| MAX1403EVKIT | 0°C to +70°C  | User-Supplied    |
-| MAX1403EVL11 | 0°C to +70°C  | Windows Software |
+| PART | TEMP. RANGE | INTERFACE TYPE |
+| - | - | - |
+| MAX1403EVKIT | 0°C to +70°C | User-Supplied |
+| MAX1403EVL11 | 0°C to +70°C | Windows Software |
 
 Note: The MAX1403 software can be used only with the complete evaluation system (MAX1403EVL11), which includes the 68L11DMODULE together with the MAX1403EVKIT.
 
 ## MAX1403 EV Kit Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                    |
-|---------------|-------|------------------------------------------------------------------------------------------------|
-| C3-C8         |     6 | 100pF ceramic capacitors (1206)                                                                |
-| C9, C10, C11  |     3 | 0.1µF ceramic capacitors (1206)                                                                |
-| C12, C13      |     0 | Not installed                                                                                  |
-| C15           |     1 | 2.2µF aluminum electrolytic radial- leaded capacitor                                           |
-| J1            |     1 | 2 x 20 right-angle socket                                                                      |
-| J2            |     1 | Female SMA connector                                                                           |
-| JU1-JU8       |     0 | Not installed                                                                                  |
-| R1-R6         |     6 | 100 Ω , 5% resistors (1206)                                                                    |
-| R7, R8        |     2 | 10 Ω , 5% resistors (1206)                                                                     |
-| R9            |     0 | Not installed                                                                                  |
-| R10           |     0 | Component Suppliers Not installed                                                              |
-| U1            |     1 | Maxim MAX1403CAI                                                                               |
-| U2            |     1 | Maxim MAX6520EUR (SOT23 voltage reference, 1.2V, 20ppm/°C max)                                 |
-| Y1            |     1 | 2.4576MHz ceramic resonator Murata CST2.45MGW040                                               |
-| None          |     1 | 3" x 4" PC board MAX1403 evaluation kit                                                        |
-| None          |     1 | 3 1/2" software disk MAX1403 evaluation kit                                                    |
-| None          |     1 | Maxim 68HC11 module monitor, ROM Version 1.1 (Version 1.0 ROM will not work with this EV kit.) |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C3-C8 | 6 | 100pF ceramic capacitors (1206) |
+| C9, C10, C11 | 3 | 0.1µF ceramic capacitors (1206) |
+| C12, C13 | 0 | Not installed |
+| C15 | 1 | 2.2µF aluminum electrolytic radial- leaded capacitor |
+| J1 | 1 | 2 x 20 right-angle socket |
+| J2 | 1 | Female SMA connector |
+| JU1-JU8 | 0 | Not installed |
+| R1-R6 | 6 | 100 Ω , 5% resistors (1206) |
+| R7, R8 | 2 | 10 Ω , 5% resistors (1206) |
+| R9 | 0 | Not installed |
+| R10 | 0 | Component Suppliers Not installed |
+| U1 | 1 | Maxim MAX1403CAI |
+| U2 | 1 | Maxim MAX6520EUR (SOT23 voltage reference, 1.2V, 20ppm/°C max) |
+| Y1 | 1 | 2.4576MHz ceramic resonator Murata CST2.45MGW040 |
+| None | 1 | 3" x 4" PC board MAX1403 evaluation kit |
+| None | 1 | 3 1/2" software disk MAX1403 evaluation kit |
+| None | 1 | Maxim 68HC11 module monitor, ROM Version 1.1 (Version 1.0 ROM will not work with this EV kit.) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 
@@ -77,33 +77,33 @@ Features
 
 ## Windows Application Program Files
 
-| FILE        | DESCRIPTION                                       |
-|-------------|---------------------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX1403.EXE | Application program that runs under Windows 95/98 |
-| MAX1403.HLP | Help file                                         |
-| KIT1403.L11 | Software loaded into 68HC11 microcon- troller     |
-| MAX1403.INI | Program settings file                             |
+| MAX1403.HLP | Help file |
+| KIT1403.L11 | Software loaded into 68HC11 microcon- troller |
+| MAX1403.INI | Program settings file |
 
 ## Example Source Code Files
 
-| FILE        | DESCRIPTION                                                                                                                                                                                                                                                                              |
-|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX1403.CPP | Source code module for driving the MAX1403, provided for reference. Includes definitions of the register names and low- level access routines. Compiled with Borland C++ 4.52. Maxim holds the copy- right but allows customers to adapt the pro- gram for their own use without charge. |
-| MAX1403.H   | Header file for MAX1403.CPP, provided for reference.                                                                                                                                                                                                                                     |
+| MAX1403.H | Header file for MAX1403.CPP, provided for reference. |
 
 ## 68HC16 Source Code Files
 
-| FILE        | DESCRIPTION                                                                                                                                                                   |
-|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | KIT1403.ASM | Main source code for the KIT1403.L11 pro- gram, provided for reference. Maxim holds the copyright but allows customers to adapt the program for their own use without charge. |
-| EVKIT.ASM   | Source code defining the program inter- face with the Maxim 68HC11 Module ROM (Rev. 1.1).                                                                                     |
+| EVKIT.ASM | Source code defining the program inter- face with the Maxim 68HC11 Module ROM (Rev. 1.1). |
 
 ## Install/Uninstall Program Files
 
-| FILE        | DESCRIPTION                                                                                                         |
-|-------------|---------------------------------------------------------------------------------------------------------------------|
-| INSTALL.EXE | Installs the EV kit files on your computer.                                                                         |
-| UNINST.INI  | Database for uninstall program.                                                                                     |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer. |
+| UNINST.INI | Database for uninstall program. |
 | UNMAXIM.EXE | Removes the EV kit files from your comput- er. This file is automatically copied to C:\WINDOWS during installation. |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
@@ -270,76 +270,76 @@ Any AC-powered equipment connected to the analog signal ground can inject noise.
 
 ## Table 1.  Guide to Register Bit Functions
 
-| REGISTER   | BIT NAME   | DESCRIPTION                                                                     |
-|------------|------------|---------------------------------------------------------------------------------|
-| COMMS      | 0/DRDY     | Start bit is zero; DIN pin must be 1 when idle.                                 |
-|            | RS2-RS0    | Register select for subsequent operation                                        |
-|            | R/ W       | Selects subsequent read or write operation                                      |
-|            | RESET      | Causes software reset when set to 1                                             |
-|            | STDBY      | Activates standby power-down mode when set to 1                                 |
-|            | FSYNC      | Inhibits the A/D converter when set to 1                                        |
-| GS1        | A1         | Selects the active channel                                                      |
-|            | A0         | Selects the active channel                                                      |
-|            | MF1        | Selects the data output rate                                                    |
-|            | MF0        | Selects the data output rate                                                    |
-|            | CLK        | Selects the CLKIN frequency                                                     |
-|            | FS1        | Selects the data output rate                                                    |
-|            | FS0        | Selects the data output rate                                                    |
-|            | FAST       | Selects SINC 1 filter instead of SINC 3                                         |
-| GS2        | SCAN       | Enables the scanning sequences                                                  |
-|            | M1         | Enables the CalGain channel                                                     |
-|            | M0         | Enables the CalOff channel                                                      |
-|            | BUFF       | Enables the input buffers                                                       |
-|            | DIFF       | Selects differential input pairs                                                |
-|            | BOUT       | Enables the transducer burn-out test currents                                   |
-|            | IOUT       | Enables the OUT1 and OUT2 current sources (MAX1403 only)                        |
-|            | X2CLK      | Selects the CLKIN frequency                                                     |
-| SFR        | MDOUT      | Changes the DOUT and INT pins to provide raw modulator output                   |
-|            | FULLPD     | Activates full power-down mode. Use hardware reset to restore normal operation. |
-|            |            | All other bits in SFR must be zero                                              |
-| TF1, 2, 3  | G2-G0      | Selects the PGA Gain                                                            |
-|            | U/ B       | Selects unipolar or bipolar coding                                              |
-|            | D3-D0      | Selects the offset correction DAC code; D3 = sign, D2-D0 = magnitude            |
-| DATA       | D17-D0     | Raw code value                                                                  |
-|            | DS1        | Value of the DS1 input pin (MAX1403 only)                                       |
-|            | DS0        | Value of the DS0 input pin (MAX1403 only)                                       |
-|            | CID2-CID0  | Channel identification tag                                                      |
+| REGISTER | BIT NAME | DESCRIPTION |
+| - | - | - |
+| COMMS | 0/DRDY | Start bit is zero; DIN pin must be 1 when idle. |
+|  | RS2-RS0 | Register select for subsequent operation |
+|  | R/ W | Selects subsequent read or write operation |
+|  | RESET | Causes software reset when set to 1 |
+|  | STDBY | Activates standby power-down mode when set to 1 |
+|  | FSYNC | Inhibits the A/D converter when set to 1 |
+| GS1 | A1 | Selects the active channel |
+|  | A0 | Selects the active channel |
+|  | MF1 | Selects the data output rate |
+|  | MF0 | Selects the data output rate |
+|  | CLK | Selects the CLKIN frequency |
+|  | FS1 | Selects the data output rate |
+|  | FS0 | Selects the data output rate |
+|  | FAST | Selects SINC 1 filter instead of SINC 3 |
+| GS2 | SCAN | Enables the scanning sequences |
+|  | M1 | Enables the CalGain channel |
+|  | M0 | Enables the CalOff channel |
+|  | BUFF | Enables the input buffers |
+|  | DIFF | Selects differential input pairs |
+|  | BOUT | Enables the transducer burn-out test currents |
+|  | IOUT | Enables the OUT1 and OUT2 current sources (MAX1403 only) |
+|  | X2CLK | Selects the CLKIN frequency |
+| SFR | MDOUT | Changes the DOUT and INT pins to provide raw modulator output |
+|  | FULLPD | Activates full power-down mode. Use hardware reset to restore normal operation. |
+|  |  | All other bits in SFR must be zero |
+| TF1, 2, 3 | G2-G0 | Selects the PGA Gain |
+|  | U/ B | Selects unipolar or bipolar coding |
+|  | D3-D0 | Selects the offset correction DAC code; D3 = sign, D2-D0 = magnitude |
+| DATA | D17-D0 | Raw code value |
+|  | DS1 | Value of the DS1 input pin (MAX1403 only) |
+|  | DS0 | Value of the DS0 input pin (MAX1403 only) |
+|  | CID2-CID0 | Channel identification tag |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 Table 2.  Jumper Functions
 
-| JUMPER   | STATE   | FUNCTION                                                                                                                           |
-|----------|---------|------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | Closed* | Use CalGain inputs for gain calibration (CALGAIN+ = REFIN+)                                                                        |
-| JU1      | Open    | Use CalGain inputs as general purpose signal inputs                                                                                |
-| JU2      | Closed* | Use CalGain inputs for gain calibration (CALGAIN- = REFIN-)                                                                        |
-| JU2      | Open    | Use CalGain inputs as general purpose signal inputs                                                                                |
-| JU3      | Closed* | Use CalOff inputs for offset calibration (CALOFF+ = GND)                                                                           |
-| JU3      | Open    | Use CalOff inputs as general purpose signal inputs                                                                                 |
-| JU4      | Closed* | Use CalOff inputs for offset calibration (CALOFF- = GND)                                                                           |
-| JU4      | Open    | Use CalOff inputs as general purpose signal inputs                                                                                 |
-| JU5      | Closed* | Use on-board reference U2 (REFIN- = GND)                                                                                           |
-| JU5      | Open    | REFIN+ and REFIN- must be driven by an external reference                                                                          |
-| JU6      | Closed  | Connects pin 5 to pin 7 MAX1403: pin 5 = digital input DS1, pin 7 = current source MAX1401: normal operation                       |
-| JU6      | Open    | Disconnects pin 5 from pin 7 MAX1403: pin 5 = digital input DS1, pin 7 = current source MAX1401: insert filter between mux and A/D |
-| JU7      | Closed  | Connects pin 6 to pin 8 MAX1403: pin 6 = digital input DS0, pin 8 = current source MAX1401: normal operation                       |
-| JU7      | Open    | Disconnects pin 6 from pin 8 MAX1403: pin 6 = digital input DS0, pin 8 = current source MAX1401: insert filter between mux and A/D |
-| JU8      | Closed* | Use on-board reference U2 (REFIN+ = 1.2V)                                                                                          |
-| JU8      | Open    | REFIN+ and REFIN- must be driven by an external reference                                                                          |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| JU1 | Closed* | Use CalGain inputs for gain calibration (CALGAIN+ = REFIN+) |
+| JU1 | Open | Use CalGain inputs as general purpose signal inputs |
+| JU2 | Closed* | Use CalGain inputs for gain calibration (CALGAIN- = REFIN-) |
+| JU2 | Open | Use CalGain inputs as general purpose signal inputs |
+| JU3 | Closed* | Use CalOff inputs for offset calibration (CALOFF+ = GND) |
+| JU3 | Open | Use CalOff inputs as general purpose signal inputs |
+| JU4 | Closed* | Use CalOff inputs for offset calibration (CALOFF- = GND) |
+| JU4 | Open | Use CalOff inputs as general purpose signal inputs |
+| JU5 | Closed* | Use on-board reference U2 (REFIN- = GND) |
+| JU5 | Open | REFIN+ and REFIN- must be driven by an external reference |
+| JU6 | Closed | Connects pin 5 to pin 7 MAX1403: pin 5 = digital input DS1, pin 7 = current source MAX1401: normal operation |
+| JU6 | Open | Disconnects pin 5 from pin 7 MAX1403: pin 5 = digital input DS1, pin 7 = current source MAX1401: insert filter between mux and A/D |
+| JU7 | Closed | Connects pin 6 to pin 8 MAX1403: pin 6 = digital input DS0, pin 8 = current source MAX1401: normal operation |
+| JU7 | Open | Disconnects pin 6 from pin 8 MAX1403: pin 6 = digital input DS0, pin 8 = current source MAX1401: insert filter between mux and A/D |
+| JU8 | Closed* | Use on-board reference U2 (REFIN+ = 1.2V) |
+| JU8 | Open | REFIN+ and REFIN- must be driven by an external reference |
 
 ## Table 3.  Default Jumper Settings
 
-| JUMPER   | STATE   | FUNCTION                                                                                                                           |
-|----------|---------|------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | Closed* | Use CalGain inputs for gain calibration (CALGAIN+ = REFIN+)                                                                        |
-| JU2      | Closed* | Use CalGain inputs for gain calibration (CALGAIN- = REFIN-)                                                                        |
-| JU3      | Closed* | Use CalOff inputs for offset calibration (CALOFF+ = GND)                                                                           |
-| JU4      | Closed* | Use CalOff inputs for offset calibration (CALOFF- = GND)                                                                           |
-| JU5      | Closed* | Use on-board reference U2 (REFIN- = GND)                                                                                           |
-| JU6      | Open    | Disconnects pin 5 from pin 7 MAX1403: pin 5 = digital input DS1, pin 7 = current source MAX1401: insert filter between mux and A/D |
-| JU7      | Open    | Disconnects pin 6 from pin 8 MAX1403: pin 6 = digital input DS0, pin 8 = current source MAX1401: insert filter between mux and A/D |
-| JU8      | Closed* | Use on-board reference U2 (REFIN+ = 1.2V)                                                                                          |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| JU1 | Closed* | Use CalGain inputs for gain calibration (CALGAIN+ = REFIN+) |
+| JU2 | Closed* | Use CalGain inputs for gain calibration (CALGAIN- = REFIN-) |
+| JU3 | Closed* | Use CalOff inputs for offset calibration (CALOFF+ = GND) |
+| JU4 | Closed* | Use CalOff inputs for offset calibration (CALOFF- = GND) |
+| JU5 | Closed* | Use on-board reference U2 (REFIN- = GND) |
+| JU6 | Open | Disconnects pin 5 from pin 7 MAX1403: pin 5 = digital input DS1, pin 7 = current source MAX1401: insert filter between mux and A/D |
+| JU7 | Open | Disconnects pin 6 from pin 8 MAX1403: pin 6 = digital input DS0, pin 8 = current source MAX1401: insert filter between mux and A/D |
+| JU8 | Closed* | Use on-board reference U2 (REFIN+ = 1.2V) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -408,38 +408,38 @@ All system components are guaranteed by their various manufacturers over the +3V
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                           |
-|----------------|-------|-------------------------------------------------------|
-| C1, C2         |     2 | 22pF ceramic capacitors                               |
-| C3             |     1 | 0.01µF ceramic capacitor                              |
-| C4-C9, C12-C18 |    13 | 0.1µF ceramic capacitors                              |
-| C10, C11       |     2 | 22µF, 20V tantalum capacitors                         |
-| D1             |     1 | 1N4001 diode                                          |
-| J1             |     1 | 40-pin, right-angle header                            |
-| J2             |     1 | 2-circuit terminal block                              |
-| J3             |     1 | DB9 right-angle socket                                |
-| JU1, JU2       |     2 | Open                                                  |
-| LED1           |     1 | Light-emitting diode                                  |
-| R1             |     1 | 10M Ω , 5% resistor                                   |
-| R2             |     1 | 100k Ω potentiometer                                  |
-| R3             |     1 | 274k Ω , 1% resistor                                  |
-| R4             |     1 | 133k Ω , 1% resistor                                  |
-| R5             |     1 | 200 Ω , 5% resistor                                   |
-| R6             |     1 | 10k Ω SIP resistor pack, pin 1 common                 |
-| SW1            |     1 | Slide switch                                          |
-| SW2            |     1 | Momentary push-button switch                          |
-| U1             |     1 | Motorola MC68L11D0FN2                                 |
-| U2             |     1 | Maxim MAX3232CSE                                      |
-| U3             |     1 | 74HC00                                                |
-| U4             |     1 | Maxim MAX667CSA                                       |
-| U5             |     1 | 32k x 8 static RAM 28-pin socket Motorola MCM6306DJ15 |
-| U10            |     1 | 28-pin socket                                         |
-| U6             |     1 | 74HCT245                                              |
-| U7             |     1 | Maxim MAX708RCSA                                      |
-| U8             |     1 | 74HC573                                               |
-| U9             |     1 | 74HC139                                               |
-| U10            |     1 | 3V, 8k x 8 ROM                                        |
-| Y1             |     1 | 8MHz crystal                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 22pF ceramic capacitors |
+| C3 | 1 | 0.01µF ceramic capacitor |
+| C4-C9, C12-C18 | 13 | 0.1µF ceramic capacitors |
+| C10, C11 | 2 | 22µF, 20V tantalum capacitors |
+| D1 | 1 | 1N4001 diode |
+| J1 | 1 | 40-pin, right-angle header |
+| J2 | 1 | 2-circuit terminal block |
+| J3 | 1 | DB9 right-angle socket |
+| JU1, JU2 | 2 | Open |
+| LED1 | 1 | Light-emitting diode |
+| R1 | 1 | 10M Ω , 5% resistor |
+| R2 | 1 | 100k Ω potentiometer |
+| R3 | 1 | 274k Ω , 1% resistor |
+| R4 | 1 | 133k Ω , 1% resistor |
+| R5 | 1 | 200 Ω , 5% resistor |
+| R6 | 1 | 10k Ω SIP resistor pack, pin 1 common |
+| SW1 | 1 | Slide switch |
+| SW2 | 1 | Momentary push-button switch |
+| U1 | 1 | Motorola MC68L11D0FN2 |
+| U2 | 1 | Maxim MAX3232CSE |
+| U3 | 1 | 74HC00 |
+| U4 | 1 | Maxim MAX667CSA |
+| U5 | 1 | 32k x 8 static RAM 28-pin socket Motorola MCM6306DJ15 |
+| U10 | 1 | 28-pin socket |
+| U6 | 1 | 74HCT245 |
+| U7 | 1 | Maxim MAX708RCSA |
+| U8 | 1 | 74HC573 |
+| U9 | 1 | 74HC139 |
+| U10 | 1 | 3V, 8k x 8 ROM |
+| Y1 | 1 | 8MHz crystal |
 
 1
 
@@ -479,17 +479,17 @@ J3 is an RS-232 serial port, designed to be compatible with the IBM PC 9-pin ser
 
 ## Table 1. Serial Communications Port J3
 
-|   PIN | NAME   | FUNCTION                                         |
-|-------|--------|--------------------------------------------------|
-|     1 | DCD    | Handshake; hard-wired to DTR and DSR             |
-|     2 | RXD    | RS-232-compatible data output from 68L11D module |
-|     3 | TXD    | RS-232-compatible data input to 68L11D module    |
-|     4 | DTR    | Handshake; hard-wired to DCD and DSR             |
-|     5 | GND    | Signal ground connection                         |
-|     6 | DSR    | Handshake; hard-wired to DCD and DTR             |
-|     7 | RTS    | Handshake; hard-wired to CTS                     |
-|     8 | CTS    | Handshake; hard-wired to RTS                     |
-|     9 | None   | Unused                                           |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | DCD | Handshake; hard-wired to DTR and DSR |
+| 2 | RXD | RS-232-compatible data output from 68L11D module |
+| 3 | TXD | RS-232-compatible data input to 68L11D module |
+| 4 | DTR | Handshake; hard-wired to DCD and DSR |
+| 5 | GND | Signal ground connection |
+| 6 | DSR | Handshake; hard-wired to DCD and DTR |
+| 7 | RTS | Handshake; hard-wired to CTS |
+| 8 | CTS | Handshake; hard-wired to RTS |
+| 9 | None | Unused |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -497,55 +497,55 @@ J3 is an RS-232 serial port, designed to be compatible with the IBM PC 9-pin ser
 
 Table 2. 40-Pin Data-Connector Signals
 
-| PIN   | NAME        | FUNCTION                            |
-|-------|-------------|-------------------------------------|
-| 1-4   | GND         | Ground                              |
-| 5, 6  | V++         | Unregulated input voltage           |
-| 7, 8  | V DD        | V DD from on-board MAX667 regulator |
-| 9     | RD          | Read strobe                         |
-| 10    | WR          | Write strobe                        |
-| 11    | CS0         | Chip select for 8000-8FFF           |
-| 12    | CS1         | Chip select for 9000-9FFF           |
-| 13    | CS2         | Chip select for A000-AFFF           |
-| 14    | CS3         | Chip select for B000-BFFF           |
-| 15    | ADDR0       | Address bit 0 (LSB)                 |
-| 16    | ADDR1       | Address bit 1                       |
-| 17    | ADDR2       | Address bit 2                       |
-| 18    | ADDR3       | Address bit 3                       |
-| 19    | DB0         | Data bus bit 0 (LSB)                |
-| 20-26 | DB1-DB7     | Data bus bits 1-7                   |
-| 27    | PA0/IC3     | General I/O port bit 0 (LSB)        |
-| 28    | PA1/IC2     | General I/O port                    |
-| 29    | PA2/IC1     | General I/O port                    |
-| 30    | PA3/IC4/OC5 | General I/O port                    |
-| 31    | PA4/OC4     | General I/O port                    |
-| 32    | PA5/OC3     | General I/O port                    |
-| 33    | PA6/OC2     | General I/O port                    |
-| 34    | PA7/OC1/PAI | General I/O port MSB                |
-| 35    | MISO        | SPI master-in, slave-out            |
-| 36    | MOSI        | SPI master-out, slave-in            |
-| 37    | SCK         | SPI serial clock                    |
-| 38    | RESERVED    | Reserved for factory use            |
-| 39    | E           | System E-clock output               |
-| 40    | SS          | SPI slave-select input              |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1-4 | GND | Ground |
+| 5, 6 | V++ | Unregulated input voltage |
+| 7, 8 | V DD | V DD from on-board MAX667 regulator |
+| 9 | RD | Read strobe |
+| 10 | WR | Write strobe |
+| 11 | CS0 | Chip select for 8000-8FFF |
+| 12 | CS1 | Chip select for 9000-9FFF |
+| 13 | CS2 | Chip select for A000-AFFF |
+| 14 | CS3 | Chip select for B000-BFFF |
+| 15 | ADDR0 | Address bit 0 (LSB) |
+| 16 | ADDR1 | Address bit 1 |
+| 17 | ADDR2 | Address bit 2 |
+| 18 | ADDR3 | Address bit 3 |
+| 19 | DB0 | Data bus bit 0 (LSB) |
+| 20-26 | DB1-DB7 | Data bus bits 1-7 |
+| 27 | PA0/IC3 | General I/O port bit 0 (LSB) |
+| 28 | PA1/IC2 | General I/O port |
+| 29 | PA2/IC1 | General I/O port |
+| 30 | PA3/IC4/OC5 | General I/O port |
+| 31 | PA4/OC4 | General I/O port |
+| 32 | PA5/OC3 | General I/O port |
+| 33 | PA6/OC2 | General I/O port |
+| 34 | PA7/OC1/PAI | General I/O port MSB |
+| 35 | MISO | SPI master-in, slave-out |
+| 36 | MOSI | SPI master-out, slave-in |
+| 37 | SCK | SPI serial clock |
+| 38 | RESERVED | Reserved for factory use |
+| 39 | E | System E-clock output |
+| 40 | SS | SPI slave-select input |
 
 ## 68L11D Module
 
 ## Table 3. 68L11D Module Memory Map
 
-| ADDRESS RANGE (HEX)   | FUNCTION                           |
-|-----------------------|------------------------------------|
-| 0000-7FFF             | User RAM area (U5)                 |
-| 8000-8FFF             | External chip-select 0 (J1 pin 11) |
-| 9000-9FFF             | External chip-select 1 (J1 pin 12) |
-| A000-AFFF             | External chip-select 2 (J1 pin 13) |
-| B000-BFFF             | External chip-select 3 (J1 pin 14) |
-| C000-C03F             | Unused                             |
-| C040-C0FF             | Internal RAM (U1)                  |
-| C100-CFFF             | Unused                             |
-| D000-D03F             | Internal register area (U1)        |
-| D040-DFFF             | Unused                             |
-| E000-FFFF             | Boot ROM (U10)                     |
+| ADDRESS RANGE (HEX) | FUNCTION |
+| - | - |
+| 0000-7FFF | User RAM area (U5) |
+| 8000-8FFF | External chip-select 0 (J1 pin 11) |
+| 9000-9FFF | External chip-select 1 (J1 pin 12) |
+| A000-AFFF | External chip-select 2 (J1 pin 13) |
+| B000-BFFF | External chip-select 3 (J1 pin 14) |
+| C000-C03F | Unused |
+| C040-C0FF | Internal RAM (U1) |
+| C100-CFFF | Unused |
+| D000-D03F | Internal register area (U1) |
+| D040-DFFF | Unused |
+| E000-FFFF | Boot ROM (U10) |
 
 Figure 1.  68L11D Module Schematic Diagram
 

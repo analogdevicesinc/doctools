@@ -7,32 +7,32 @@ The MAX3665 EV kit is fully assembled and tested.
 
 ## Component List
 
-| DESIGNATION              |   QTY | DESCRIPTION                                      |
-|--------------------------|-------|--------------------------------------------------|
-| C1, C2, C4, C7, C10, C11 |     6 | 1000pF ±10%, 25V min ceramic capacitors          |
-| C3, C5, C6, C12-C16      |     8 | 0.1µF 10%, 10V min ceramic caps                  |
-| C8, C9                   |     2 | 33µF ±10%, 16V min tantalum caps AVX TAJC336K016 |
-| C17, C20, C23            |     3 | 5pF ±0.1pF, 50V capacitors                       |
-| C18, C19, C21            |     3 | 4pF ±0.1pF, 50V capacitors                       |
-| J1-J5                    |     5 | SMA connectors (edge mount)                      |
-| J11-J14                  |     4 | Open                                             |
-| JU1, JU2                 |     2 | 2-pin headers (0.1in centers)                    |
-| L1, L2                   |     2 | Ferrite beads Murata BLM11HA601S                 |
-| L3-L8                    |     6 | 22nH ±5% inductors                               |
-| R1, R9                   |     2 | 2k Ω ±1% resistors                               |
-| R2, R4, R10, R12         |     4 | 1k Ω ±1% resistors                               |
-| R3, R11                  |     2 | 49.9 Ω ±5% resistors                             |
-| R5                       |     1 | 1k Ω potentiometer                               |
-| R6, R8                   |     2 | 10k Ω ±5% resistors                              |
-| R7                       |     1 | 10k Ω potentiometer                              |
-| U1                       |     1 | MAX3665EUA (8-pin µMAX)                          |
-| U2                       |     1 | CMPT3906 PNP transistor                          |
-| U3                       |     1 | MAX400CSA (8-pin SO)                             |
-| U4, U5                   |     0 | User-supplied optical modules                    |
-| VCC, +15V, GND           |     3 | Test points                                      |
-| None                     |     2 | Shunts for JU1, JU2                              |
-| None                     |     1 | MAX3665 evaluation kit (rev B) circuit board     |
-| None                     |     1 | MAX3665 data sheet                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C4, C7, C10, C11 | 6 | 1000pF ±10%, 25V min ceramic capacitors |
+| C3, C5, C6, C12-C16 | 8 | 0.1µF 10%, 10V min ceramic caps |
+| C8, C9 | 2 | 33µF ±10%, 16V min tantalum caps AVX TAJC336K016 |
+| C17, C20, C23 | 3 | 5pF ±0.1pF, 50V capacitors |
+| C18, C19, C21 | 3 | 4pF ±0.1pF, 50V capacitors |
+| J1-J5 | 5 | SMA connectors (edge mount) |
+| J11-J14 | 4 | Open |
+| JU1, JU2 | 2 | 2-pin headers (0.1in centers) |
+| L1, L2 | 2 | Ferrite beads Murata BLM11HA601S |
+| L3-L8 | 6 | 22nH ±5% inductors |
+| R1, R9 | 2 | 2k Ω ±1% resistors |
+| R2, R4, R10, R12 | 4 | 1k Ω ±1% resistors |
+| R3, R11 | 2 | 49.9 Ω ±5% resistors |
+| R5 | 1 | 1k Ω potentiometer |
+| R6, R8 | 2 | 10k Ω ±5% resistors |
+| R7 | 1 | 10k Ω potentiometer |
+| U1 | 1 | MAX3665EUA (8-pin µMAX) |
+| U2 | 1 | CMPT3906 PNP transistor |
+| U3 | 1 | MAX400CSA (8-pin SO) |
+| U4, U5 | 0 | User-supplied optical modules |
+| VCC, +15V, GND | 3 | Test points |
+| None | 2 | Shunts for JU1, JU2 |
+| None | 1 | MAX3665 evaluation kit (rev B) circuit board |
+| None | 1 | MAX3665 data sheet |
 
 <!-- image -->
 
@@ -44,18 +44,18 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE    | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX3665EVKIT | -40°C to +85°C | 8 µMAX       |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3665EVKIT | -40°C to +85°C | 8 µMAX |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          |
-|-----------------------|--------------|--------------|
-| AVX                   | 843-444-2863 | 843-626-3123 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-444-2863 | 843-626-3123 |
 | Central Semiconductor | 516-435-1110 | 516-435-1824 |
-| Murata                | 770-684-7821 | -            |
-| Zetex                 | 516-543-7100 | 516-864-7630 |
+| Murata | 770-684-7821 | - |
+| Zetex | 516-543-7100 | 516-864-7630 |
 
 Note: Please indicate that you are using the MAX3665 when contacting these component suppliers.
 
@@ -112,17 +112,17 @@ where ρ = photodiode responsivity in A/W.
 
 ## Table 1.  Connections, Adjustments, and Control
 
-| CONTROL    | DESCRIPTION                                                                                                                         |
-|------------|-------------------------------------------------------------------------------------------------------------------------------------|
-| VCC        | Supply Voltage Connection (+3.3V or +5V, 100mA current limit)                                                                       |
-| +15V       | Supply Voltage Connection for Photodiode Emulator Circuit (+15V, 25mA)                                                              |
-| GND        | Connection for Ground                                                                                                               |
-| JU1        | When shunted, the photodiode emulation circuit is active. This is a convenient location to measure the emulated photodiode current. |
-| JU2        | Test Pin. Shunting JU2 disables the MAX3665 DC cancellation amplifier.                                                              |
-| R5         | Potentiometer. Fine adjustment of the DC current input.                                                                             |
-| R7         | Potentiometer. Coarse adjustment of the DC current input.                                                                           |
-| OUT+, OUT- | Connections for the MAX3665 Output Signal                                                                                           |
-| INPUT      | Input Connection for a Signal Generator                                                                                             |
+| CONTROL | DESCRIPTION |
+| - | - |
+| VCC | Supply Voltage Connection (+3.3V or +5V, 100mA current limit) |
+| +15V | Supply Voltage Connection for Photodiode Emulator Circuit (+15V, 25mA) |
+| GND | Connection for Ground |
+| JU1 | When shunted, the photodiode emulation circuit is active. This is a convenient location to measure the emulated photodiode current. |
+| JU2 | Test Pin. Shunting JU2 disables the MAX3665 DC cancellation amplifier. |
+| R5 | Potentiometer. Fine adjustment of the DC current input. |
+| R7 | Potentiometer. Coarse adjustment of the DC current input. |
+| OUT+, OUT- | Connections for the MAX3665 Output Signal |
+| INPUT | Input Connection for a Signal Generator |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

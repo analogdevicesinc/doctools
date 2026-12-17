@@ -11,14 +11,14 @@ The MAX17020 EV kit operates at 400kHz/300kHz switching frequency (1.5V/1.05V, r
 
 For 5V and 3.3V output evaluation, the MAX8778 EV kit can be used. The MAX17020 is a pin-for-pin replacement of the MAX8778.
 
-| DESIGNATION                       |   QTY | DESCRIPTION                                                                                               |
-|-----------------------------------|-------|-----------------------------------------------------------------------------------------------------------|
-| BYP, GATE, PGOOD1, PGOOD2, REFIN2 |     0 | Not installed, test points                                                                                |
-| C2-C5                             |     4 | 10µF ± 20%, 25V X5R ceramic capacitors (1210) TDK C3225X7R1E106M AVX 12103D106M Taiyo Yuden TMK325BJ106MM |
-| C6, C13, C18, C21, C23            |     5 | 1µF ± 20%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105M Murata GRM188R61A105M AVX 0603ZD105MAT    |
-| C7                                |     0 | Not installed, capacitor (D case)                                                                         |
-| C8                                |     1 | 330µF, 2.5V, 9m Ω low-ESR capacitor (D case) SANYO 2R5TPE330M9                                            |
-| C9, C10, C14-C17, C20, C22        |     8 | 0.1µF ± 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K TDK C1608X7R1E104K                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| BYP, GATE, PGOOD1, PGOOD2, REFIN2 | 0 | Not installed, test points |
+| C2-C5 | 4 | 10µF ± 20%, 25V X5R ceramic capacitors (1210) TDK C3225X7R1E106M AVX 12103D106M Taiyo Yuden TMK325BJ106MM |
+| C6, C13, C18, C21, C23 | 5 | 1µF ± 20%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105M Murata GRM188R61A105M AVX 0603ZD105MAT |
+| C7 | 0 | Not installed, capacitor (D case) |
+| C8 | 1 | 330µF, 2.5V, 9m Ω low-ESR capacitor (D case) SANYO 2R5TPE330M9 |
+| C9, C10, C14-C17, C20, C22 | 8 | 0.1µF ± 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K TDK C1608X7R1E104K |
 
 Quick-PWM is a trademark of Maxim Integrated Products, Inc.
 
@@ -39,23 +39,23 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17020EVKIT+ | EV Kit |
 
 +Denotes lead-free and RoHS compliant.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                          |
-|---------------|-------|----------------------------------------------------------------------------------------------------------------------|
-| C11, C12      |     2 | 470µF, 2.5V, 7m Ω low-ESR capacitors (D case) SANYO 2R5TPF470M7L                                                     |
-| C19           |     1 | 4.7µF ± 10%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J475K or Taiyo Yuden JMK212BJ475KG                       |
-| D1, D2        |     2 | 100V, 200mA, dual diodes (SOT23) Fairchild MMBD4148SE (Top Mark: D4) Central Semi CMPD7000 Lead Free (Top Mark: C5C) |
-| D3, D4        |     2 | Green LEDs, clear SMD (0805)                                                                                         |
-| JU1, JU2      |     2 | 3-pin headers                                                                                                        |
-| L1            |     1 | 2.2µH, 12A, 5.2m Ω inductor Cooper Bussmann HC7-2R2-R 2.2µH, 12.5A, 5.4m Ω inductor Sumida CEP125NP-2R2MC            |
-| L2            |     1 | 1µH, 20A, 1.6m Ω inductor Cooper Bussmann HC7-1R0-R 1µH, 16.5A, 2.5m Ω inductor Sumida CEP125NP-1R0MC                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C11, C12 | 2 | 470µF, 2.5V, 7m Ω low-ESR capacitors (D case) SANYO 2R5TPF470M7L |
+| C19 | 1 | 4.7µF ± 10%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J475K or Taiyo Yuden JMK212BJ475KG |
+| D1, D2 | 2 | 100V, 200mA, dual diodes (SOT23) Fairchild MMBD4148SE (Top Mark: D4) Central Semi CMPD7000 Lead Free (Top Mark: C5C) |
+| D3, D4 | 2 | Green LEDs, clear SMD (0805) |
+| JU1, JU2 | 2 | 3-pin headers |
+| L1 | 1 | 2.2µH, 12A, 5.2m Ω inductor Cooper Bussmann HC7-2R2-R 2.2µH, 12.5A, 5.4m Ω inductor Sumida CEP125NP-2R2MC |
+| L2 | 1 | 1µH, 20A, 1.6m Ω inductor Cooper Bussmann HC7-1R0-R 1µH, 16.5A, 2.5m Ω inductor Sumida CEP125NP-1R0MC |
 
 ## MAX17020 Evaluation Kit
 
@@ -63,44 +63,44 @@ Features
 
 *EP = Exposed pad.
 
-| DESIGNATION                     |   QTY | DESCRIPTION                                                                             |
-|---------------------------------|-------|-----------------------------------------------------------------------------------------|
-| N1, N3                          |     2 | N-channel MOSFETs (PowerPAK SO-8) Fairchild FDS6298 (SO-8) Vishay/Siliconix Si7634DP    |
-| N2, N4                          |     2 | N-channel MOSFETs (PowerPAK SO-8) Fairchild FDS8670 (SO-8) Vishay/Siliconix Si7336ADP   |
-| Q1                              |     1 | N-channel MOSFET (SOT23) Fairchild 2N7002 (Top Mark: 702) Zetex ZVN3306F (Top Mark: MC) |
-| R1, R8, R12, R16, R20, R28, R29 |     7 | 0 Ω resistors (0603)                                                                    |
-| R2, R3                          |     2 | 4.7 Ω ± 5% resistors (0603)                                                             |
-| R4, R5                          |     2 | 1k Ω ± 5% resistors (0603)                                                              |
-| R6                              |     1 | 590k Ω ± 1% resistor (0603)                                                             |
-| R7                              |     1 | 200k Ω ± 1% resistor (0603)                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| N1, N3 | 2 | N-channel MOSFETs (PowerPAK SO-8) Fairchild FDS6298 (SO-8) Vishay/Siliconix Si7634DP |
+| N2, N4 | 2 | N-channel MOSFETs (PowerPAK SO-8) Fairchild FDS8670 (SO-8) Vishay/Siliconix Si7336ADP |
+| Q1 | 1 | N-channel MOSFET (SOT23) Fairchild 2N7002 (Top Mark: 702) Zetex ZVN3306F (Top Mark: MC) |
+| R1, R8, R12, R16, R20, R28, R29 | 7 | 0 Ω resistors (0603) |
+| R2, R3 | 2 | 4.7 Ω ± 5% resistors (0603) |
+| R4, R5 | 2 | 1k Ω ± 5% resistors (0603) |
+| R6 | 1 | 590k Ω ± 1% resistor (0603) |
+| R7 | 1 | 200k Ω ± 1% resistor (0603) |
 
-| DESIGNATION                                     |   QTY | DESCRIPTION                                                                      |
-|-------------------------------------------------|-------|----------------------------------------------------------------------------------|
-| R9, R10, R11, R13, R14, R15, R18, R19, R27, R31 |     0 | Not installed, resistors (0603)                                                  |
-| R17                                             |     1 | 10 Ω ± 5% resistor (0603)                                                        |
-| R21                                             |     1 | 80.6k Ω ± 1% resistor (0603)                                                     |
-| R22-R25, R30                                    |     5 | 100k Ω ± 5% resistors (0603)                                                     |
-| R26                                             |     1 | 140k Ω ± 1% resistor (0603)                                                      |
-| SW1                                             |     1 | 4-position, low-profile DIP switch                                               |
-| U1                                              |     1 | Dual synchronous DC-DC converter (32-pin TQFN-EP*, 5mm x 5mm) Maxim MAX17020ETJ+ |
-| -                                               |     1 | PCB: MAX17020 Evaluation Kit+                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R9, R10, R11, R13, R14, R15, R18, R19, R27, R31 | 0 | Not installed, resistors (0603) |
+| R17 | 1 | 10 Ω ± 5% resistor (0603) |
+| R21 | 1 | 80.6k Ω ± 1% resistor (0603) |
+| R22-R25, R30 | 5 | 100k Ω ± 5% resistors (0603) |
+| R26 | 1 | 140k Ω ± 1% resistor (0603) |
+| SW1 | 1 | 4-position, low-profile DIP switch |
+| U1 | 1 | Dual synchronous DC-DC converter (32-pin TQFN-EP*, 5mm x 5mm) Maxim MAX17020ETJ+ |
+| - | 1 | PCB: MAX17020 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corporation                        | 843-946-0238 | www.avxcorp.com             |
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
-| Cooper Bussmann                        | 916-941-1117 | www.fairchildsemi.com       |
-| Fairchild Semiconductor                | 888-522-5372 | www.cooperet.com            |
-| IRC, Inc.                              | 361-992-7900 | www.irctt.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Cooper Bussmann | 916-941-1117 | www.fairchildsemi.com |
+| Fairchild Semiconductor | 888-522-5372 | www.cooperet.com |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| SANYO North America Corp.              | 619-661-6835 | www.sanyodevice.com         |
-| Sumida Corp.                           | 847-545-6700 | www.sumida.com              |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
-| Zetex Semiconductors                   | 631-360-2222 | www.zetex.com               |
+| SANYO North America Corp. | 619-661-6835 | www.sanyodevice.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
+| Zetex Semiconductors | 631-360-2222 | www.zetex.com |
 
 Note:
 
@@ -200,24 +200,24 @@ To disable the secondary feedback, connect SECFB to VDD by installing R31 with a
 
 ## Table 1. Jumper JU1 Functions (Switching-Frequency Selection)
 
-| SHUNT POSITION   | TON PIN          | FREQUENCY V OUT1 /V OUT2 (kHz)   |
-|------------------|------------------|----------------------------------|
-| 1-2              | Connected to VDD | 200/300                          |
-| 2-3              | Connected to GND | 400/500                          |
-| Not installed*   | Pulled to REF    | 400/300 (as shipped)             |
+| SHUNT POSITION | TON PIN | FREQUENCY V OUT1 /V OUT2 (kHz) |
+| - | - | - |
+| 1-2 | Connected to VDD | 200/300 |
+| 2-3 | Connected to GND | 400/500 |
+| Not installed* | Pulled to REF | 400/300 (as shipped) |
 
 ## Table 3. Switch SW1 Settings
 
-| SWITCH SETTINGS   | SWITCH SETTINGS   | PIN CONTROL                                | MAX17020 OPERATION                                                                                                                         |
-|-------------------|-------------------|--------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
-| SW1-A             | Off (Open)        | Control FET Q1 is on Control FET Q1 is off | Resistor R14 is switched in and out of the resistor network changing REFIN2 voltage. ( Note: R14 is not populated in the default circuit.) |
-| SW1-A             | On (Short)        | Control FET Q1 is on Control FET Q1 is off | Resistor R14 is switched in and out of the resistor network changing REFIN2 voltage. ( Note: R14 is not populated in the default circuit.) |
-| SW1-B             | Off (Open)        | ON1 pin is connected to VDD                | Enables SMPS1, V OUT1 = 1.5V; VSEC = 8V                                                                                                    |
-| SW1-B             | On (Short)        | ON1 pin is connected to GND                | Disables SMPS1, V OUT1 = 0V; VSEC = 0V                                                                                                     |
-| SW1 - C           | Off (Open)        | ON2 pin is connected to VDD                | Enables SMPS2, V OUT2 = 1.05V                                                                                                              |
-| SW1 - C           | On (Short)        | ON2 pin is connected to GND                | Disables SMPS2, V OUT2 = 0V                                                                                                                |
-| SW1-D             | Off (Open)        | ONLDOpin is connected to VIN               | Enables LDO output, VLDO = 5V                                                                                                              |
-| SW1-D             | On (Short)        | ONLDOpin is connected to GND               | Disables LDO output, VLDO = 0V                                                                                                             |
+| SWITCH SETTINGS | SWITCH SETTINGS | PIN CONTROL | MAX17020 OPERATION |
+| - | - | - | - |
+| SW1-A | Off (Open) | Control FET Q1 is on Control FET Q1 is off | Resistor R14 is switched in and out of the resistor network changing REFIN2 voltage. ( Note: R14 is not populated in the default circuit.) |
+| SW1-A | On (Short) | Control FET Q1 is on Control FET Q1 is off | Resistor R14 is switched in and out of the resistor network changing REFIN2 voltage. ( Note: R14 is not populated in the default circuit.) |
+| SW1-B | Off (Open) | ON1 pin is connected to VDD | Enables SMPS1, V OUT1 = 1.5V; VSEC = 8V |
+| SW1-B | On (Short) | ON1 pin is connected to GND | Disables SMPS1, V OUT1 = 0V; VSEC = 0V |
+| SW1 - C | Off (Open) | ON2 pin is connected to VDD | Enables SMPS2, V OUT2 = 1.05V |
+| SW1 - C | On (Short) | ON2 pin is connected to GND | Disables SMPS2, V OUT2 = 0V |
+| SW1-D | Off (Open) | ONLDOpin is connected to VIN | Enables LDO output, VLDO = 5V |
+| SW1-D | On (Short) | ONLDOpin is connected to GND | Disables LDO output, VLDO = 0V |
 
 Note:
 
@@ -231,11 +231,11 @@ The switching frequency of the MAX17020 is adjusted by  changing  jumper  JU1.  
 
 ## Table 2. Jumper JU2 Functions (Operating-Mode Selection)
 
-| SHUNT POSITION   | SKIP PIN         | OPERATING MODE                                                      |
-|------------------|------------------|---------------------------------------------------------------------|
-| 1-2*             | Connected to VDD | Low-noise, forced fixed- frequency PWM operation                    |
-| 2-3              | Connected to GND | Automatic, high-efficiency, pulse-skipping operation at light loads |
-| Not installed    | Floating         | Ultrasonic mode                                                     |
+| SHUNT POSITION | SKIP PIN | OPERATING MODE |
+| - | - | - |
+| 1-2* | Connected to VDD | Low-noise, forced fixed- frequency PWM operation |
+| 2-3 | Connected to GND | Automatic, high-efficiency, pulse-skipping operation at light loads |
+| Not installed | Floating | Ultrasonic mode |
 
 <!-- image -->
 

@@ -22,11 +22,11 @@ Ordering Information appears at end of data sheet.
 
 ## MAX25302 EV Kit Files
 
-| FILE                       | DESCRIPTION              |
-|----------------------------|--------------------------|
-| MAX25302 EV Kit BOM        | EV Kit Bill of Materials |
-| MAX25302 EV Kit PCB Layout | EV Kit Layout            |
-| MAX25302 EV Kit Schematic  | EV Kit Schematic         |
+| FILE | DESCRIPTION |
+| - | - |
+| MAX25302 EV Kit BOM | EV Kit Bill of Materials |
+| MAX25302 EV Kit PCB Layout | EV Kit Layout |
+| MAX25302 EV Kit Schematic | EV Kit Schematic |
 
 ## MAX25302 Evaluation Kit
 
@@ -90,78 +90,78 @@ The  EV  kit  provides  a  set  of  jumpers  SELA  and  SELB to configure the ou
 
 ## Table 1. EN on MAX25302A/MAX25302B (JU101)
 
-| JU101 SHUNT POSITION   | DESCRIPTION        |
-|------------------------|--------------------|
-| 1-2*                   | Enabled. EN = IN   |
-| 2-3                    | Disabled. EN = GND |
+| JU101 SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2* | Enabled. EN = IN |
+| 2-3 | Disabled. EN = GND |
 
 ## Table 2. GS on MAX25302B (SELA)
 
-| SELA SHUNT POSITION   | DESCRIPTION                                  |
-|-----------------------|----------------------------------------------|
-| 1-2                   | Not allowed (for MAX25302A output selection) |
-| 2-3*                  | GS = GND                                     |
+| SELA SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2 | Not allowed (for MAX25302A output selection) |
+| 2-3* | GS = GND |
 
 ## Table 3. POK on MAX25302B (SELB)
 
-| SELA SHUNT POSITION   | DESCRIPTION                                  |
-|-----------------------|----------------------------------------------|
-| 1-2                   | Not allowed (for MAX25302A output selection) |
-| 2-3                   | Not allowed (for MAX25302A output selection) |
-| Not Installed*        | Access signal at the POK test point          |
+| SELA SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2 | Not allowed (for MAX25302A output selection) |
+| 2-3 | Not allowed (for MAX25302A output selection) |
+| Not Installed* | Access signal at the POK test point |
 
 │
 
 ## Table 4. SELA and SELB on MAX25302A (SELA, SELB)
 
-| SELA           | SELA            | SELB           | SELB            |                |
-|----------------|-----------------|----------------|-----------------|----------------|
+| SELA | SELA | SELB | SELB |  |
+| - | - | - | - | - |
 | SHUNT POSITION | SELA CONNECTION | SHUNT POSITION | SELB CONNECTION | OUTPUT VOLTAGE |
-| Not Installed  | Hi-Z            | 1-2            | IN              | 1.2            |
-| 1-2            | IN              | Not Installed  | Hi-Z            | 1.5            |
-| Not Installed  | Hi-Z            | 2-3            | GND             | 1.8            |
-| Not Installed  | Hi-Z            | Not Installed  | Hi-Z            | 2.5            |
-| 2-3            | GND             | 2-3            | GND             | 3.0            |
-| 2-3            | GND             | 1-2            | IN              | 3.1            |
-| 2-3            | GND             | Not Installed  | Hi-Z            | 3.3            |
-| 1-2            | IN              | 2-3            | GND             | 4.0            |
-| 1-2*           | IN              | 1-2*           | IN              | 5.0            |
+| Not Installed | Hi-Z | 1-2 | IN | 1.2 |
+| 1-2 | IN | Not Installed | Hi-Z | 1.5 |
+| Not Installed | Hi-Z | 2-3 | GND | 1.8 |
+| Not Installed | Hi-Z | Not Installed | Hi-Z | 2.5 |
+| 2-3 | GND | 2-3 | GND | 3.0 |
+| 2-3 | GND | 1-2 | IN | 3.1 |
+| 2-3 | GND | Not Installed | Hi-Z | 3.3 |
+| 1-2 | IN | 2-3 | GND | 4.0 |
+| 1-2* | IN | 1-2* | IN | 5.0 |
 
 ## Component Suppliers
 
-| SUPPLIER                                | WEBSITE            |
-|-----------------------------------------|--------------------|
-| Murata/TOKO                             | www.murata.com     |
-| TDK                                     | www.tdk.com        |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata/TOKO | www.murata.com |
+| TDK | www.tdk.com |
 | Samsung Electro-Mechanics America, Inc. | www.samsungsem.com |
 
 Note: Indicate that you are using the MAX25302A/MAX25302B when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX25302EVKIT# | EV Kit |
 
 │
 
 ## MAX25302 EV Kit Bill of Materials
 
-| ITEM   | REF_DES                  | DNI/DNP   |   QTY | MFG PART #                                                                 | MANUFACTURER                         | VALUE           | DESCRIPTION                                                                                                                                        |
-|--------|--------------------------|-----------|-------|----------------------------------------------------------------------------|--------------------------------------|-----------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1      | C101                     | -         |     1 | C0603C473K5RAC; GRM188R71H473KA61; GCM188R71H473KA55; CGA3E2X7R1H473K080AA | KEMET;MURATA; MURATA;TDK             | 0.047µF         | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.047µF; 50V; TOL = 10%; MODEL = X7R; TG = -55°C TO +125°C; TC = X7R                                          |
-| 2      | C102, C103               | -         |     2 | GRM31CR70J226K; GCM31CR70J226KE23                                          | MURATA;MURATA                        | 22µF            | CAPACITOR; SMT (1206); CERAMIC CHIP; 22µF; 6.3V; TOL = 10%; MODEL = GRM SERIES; TG = -55°C TO +125°C; TC = X7R                                     |
-| 3      | GND, IN, OUT             | -         |     3 | 108-0740-001                                                               | EMERSON NETWORK POWER                | 108-0740-001    | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN                                                                                           |
-| 4      | JU101, SELA, SELB        | -         |     3 | PEC03SAAN                                                                  | SULLINS                              | PEC03SAAN       | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                                          |
-| 5      | R3                       | -         |     1 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL                             | SAMSUNG ELECTRONICS; BOURNS;YAGEO PH | 0               | RESISTOR; 0603; 0 Ω ; 5%; JUMPER; 0.10W; THICK FILM                                                                                                |
-| 6      | SU1-SU3                  | -         |     3 | STC02SYAN                                                                  | SULLINS ELECTRONICS CORP.            | STC02SYAN       | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.256IN; BLACK; INSULATION = PBT CONTACT = PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL;                     |
-| 7      | U1                       | -         |     1 | MAX25302AATD/V+                                                            | MAXIM                                | MAX25302BATD/V+ | EVKIT PART-IC; MAX25302BATD/V+; 2A AUTOMOTIVE LOW NOISE LDO LINEAR REGULATORS; PACKAGE OUTLINE DRAWING: 21-100420; LAND PATTERN DRAWING: 90-100149 |
-| 8      | PCB                      | -         |     1 | MAX25302                                                                   | MAXIM                                | PCB             | PCB:MAX25302                                                                                                                                       |
-| 9      | GND_PAD, IN_PAD, OUT_PAD | DNP       |     0 | 9020 BUSS                                                                  | WEICO WIRE                           | MAXIMPAD        | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                                                           |
-| 10     | C104                     | DNP       |     0 | N/A                                                                        | N/A                                  | OPEN            | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                                                                                                           |
-| 11     | R1, R2, R4, R5           | DNP       |     0 | N/A                                                                        | N/A                                  | OPEN            | RESISTOR; 0603; OPEN; FORMFACTOR                                                                                                                   |
-| 12     | R105                     | DNP       |     0 | N/A                                                                        | N/A                                  | SHORT           | PACKAGE OUTLINE 0603 RESISTOR                                                                                                                      |
-| TOTAL  | TOTAL                    | TOTAL     |    15 |                                                                            |                                      |                 |                                                                                                                                                    |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C101 | - | 1 | C0603C473K5RAC; GRM188R71H473KA61; GCM188R71H473KA55; CGA3E2X7R1H473K080AA | KEMET;MURATA; MURATA;TDK | 0.047µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.047µF; 50V; TOL = 10%; MODEL = X7R; TG = -55°C TO +125°C; TC = X7R |
+| 2 | C102, C103 | - | 2 | GRM31CR70J226K; GCM31CR70J226KE23 | MURATA;MURATA | 22µF | CAPACITOR; SMT (1206); CERAMIC CHIP; 22µF; 6.3V; TOL = 10%; MODEL = GRM SERIES; TG = -55°C TO +125°C; TC = X7R |
+| 3 | GND, IN, OUT | - | 3 | 108-0740-001 | EMERSON NETWORK POWER | 108-0740-001 | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN |
+| 4 | JU101, SELA, SELB | - | 3 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 5 | R3 | - | 1 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL | SAMSUNG ELECTRONICS; BOURNS;YAGEO PH | 0 | RESISTOR; 0603; 0 Ω ; 5%; JUMPER; 0.10W; THICK FILM |
+| 6 | SU1-SU3 | - | 3 | STC02SYAN | SULLINS ELECTRONICS CORP. | STC02SYAN | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.256IN; BLACK; INSULATION = PBT CONTACT = PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL; |
+| 7 | U1 | - | 1 | MAX25302AATD/V+ | MAXIM | MAX25302BATD/V+ | EVKIT PART-IC; MAX25302BATD/V+; 2A AUTOMOTIVE LOW NOISE LDO LINEAR REGULATORS; PACKAGE OUTLINE DRAWING: 21-100420; LAND PATTERN DRAWING: 90-100149 |
+| 8 | PCB | - | 1 | MAX25302 | MAXIM | PCB | PCB:MAX25302 |
+| 9 | GND_PAD, IN_PAD, OUT_PAD | DNP | 0 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |
+| 10 | C104 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR |
+| 11 | R1, R2, R4, R5 | DNP | 0 | N/A | N/A | OPEN | RESISTOR; 0603; OPEN; FORMFACTOR |
+| 12 | R105 | DNP | 0 | N/A | N/A | SHORT | PACKAGE OUTLINE 0603 RESISTOR |
+| TOTAL | TOTAL | TOTAL | 15 |  |  |  |  |
 
 ## Evaluates: MAX25302A/MAX25302B
 
@@ -189,9 +189,9 @@ MAX25302 EV Kit-Bottom View
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/21            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/21 | Initial release | - |
 
 <!-- image -->
 

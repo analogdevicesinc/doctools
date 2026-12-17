@@ -7,20 +7,20 @@ The MAX1772 EV kit is a fully assembled and tested surface-mount printed circuit
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX1772EVKIT | 0°C to +70°C  | 28 QSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1772EVKIT | 0°C to +70°C | 28 QSOP |
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                                  |
-|----------------|-------|----------------------------------------------------------------------------------------------|
-| C1 - C4        |     4 | 22µF, 35V low-ESR tantalum capacitors AVX TPSE226M035R0300 or Sprague 593D226X0035E2W        |
-| C5             |     1 | 1µF, 50V ceramic cap (1210) Murata GRM42-2X7R105K050                                         |
-| C6, C7         |     2 | 0.47µF, 25V ceramic capacitors (1206) Taiyo Yuden TMK316BJ474ML                              |
-| C8             |     1 | 4.7µF, 16V tantalum capacitor Sprague 595D475X0016A2B                                        |
-| C9             |     1 | 0.022µF ceramic capacitor (0805)                                                             |
-| C10, C11       |     2 | 0.01µF ceramic capacitors (0805)                                                             |
-| C12, C13       |     2 | 1µF, 10V ceramic caps (0805) Taiyo Yuden LMK212BJ105MG                                       |
-| C14 - C20, C23 |     8 | 0.1µF, 50V ceramic capacitors (0805) Taiyo Yuden UMK212BJ104MG or Murata GRM40-034X7R104M050 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 - C4 | 4 | 22µF, 35V low-ESR tantalum capacitors AVX TPSE226M035R0300 or Sprague 593D226X0035E2W |
+| C5 | 1 | 1µF, 50V ceramic cap (1210) Murata GRM42-2X7R105K050 |
+| C6, C7 | 2 | 0.47µF, 25V ceramic capacitors (1206) Taiyo Yuden TMK316BJ474ML |
+| C8 | 1 | 4.7µF, 16V tantalum capacitor Sprague 595D475X0016A2B |
+| C9 | 1 | 0.022µF ceramic capacitor (0805) |
+| C10, C11 | 2 | 0.01µF ceramic capacitors (0805) |
+| C12, C13 | 2 | 1µF, 10V ceramic caps (0805) Taiyo Yuden LMK212BJ105MG |
+| C14 - C20, C23 | 8 | 0.1µF, 50V ceramic capacitors (0805) Taiyo Yuden UMK212BJ104MG or Murata GRM40-034X7R104M050 |
 
 - ♦ Input Current Limiting
 - ♦ ±0.7% Output Voltage Accuracy
@@ -38,16 +38,16 @@ Current Drawn from AC Input Source Charging Current AC Adapter Presence
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                             |
-|---------------|-------|---------------------------------------------------------------------------------------------------------|
-| C21, C22, C24 |     0 | Not installed                                                                                           |
-| D1            |     1 | Schottky diode (DPAK) STM-Microelectronics STPS8L30B or ON Semiconductor MBRD630CT or Toshiba U5FWK2C42 |
-| D2            |     1 | 30V, 3A Schottky diode Nihon EC31QS03L                                                                  |
-| D3, D4        |     2 | 100mA Schottky diodes (SOT23) Central Semiconductor CMPSH-3 or Hitachi HRB0103A                         |
-| L1            |     1 | 22µH, 3.6A power inductor Sumida CDRH127-220                                                            |
-| N1            |     1 | N-channel MOSFET Fairchild FDS6680                                                                      |
-| N2            |     1 | N-channel MOSFET Fairchild FDS6612A                                                                     |
-| R1            |     1 | 0.040 Ω ±1%, 1W resistor Dale WSL-2512-R040-F or IRC LR2512-01-R040-F                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C21, C22, C24 | 0 | Not installed |
+| D1 | 1 | Schottky diode (DPAK) STM-Microelectronics STPS8L30B or ON Semiconductor MBRD630CT or Toshiba U5FWK2C42 |
+| D2 | 1 | 30V, 3A Schottky diode Nihon EC31QS03L |
+| D3, D4 | 2 | 100mA Schottky diodes (SOT23) Central Semiconductor CMPSH-3 or Hitachi HRB0103A |
+| L1 | 1 | 22µH, 3.6A power inductor Sumida CDRH127-220 |
+| N1 | 1 | N-channel MOSFET Fairchild FDS6680 |
+| N2 | 1 | N-channel MOSFET Fairchild FDS6612A |
+| R1 | 1 | 0.040 Ω ±1%, 1W resistor Dale WSL-2512-R040-F or IRC LR2512-01-R040-F |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -63,32 +63,32 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                           |
-|------------------|-------|-----------------------------------------------------------------------|
-| R2               |     1 | 0.050 Ω ±1%, 1W resistor Dale WSL-2512-R050-F or IRC LR2512-01-R050-F |
-| R3, R4 R19 - R22 |     0 | Not installed                                                         |
-| R5               |     1 | 8.2k Ω ±5% resistor (0805)                                            |
-| R6               |     1 | 59k Ω ±1% resistor (0805)                                             |
-| R7               |     1 | 19.6k Ω ±1% resistor (0805)                                           |
-| R8               |     1 | 1M Ω ±5% resistor (0805)                                              |
-| R9               |     1 | 15.4k Ω ±1% resistor (0805)                                           |
-| R10              |     1 | 12.4k Ω ±1% resistor (0805)                                           |
-| R11, R12         |     2 | 1 Ω ±5% resistors (0805)                                              |
-| R13              |     1 | 33 Ω ±5% resistor (1206)                                              |
-| R14, R15         |     2 | 4.7 Ω ±5% resistors (1206)                                            |
-| R16              |     1 | 220 Ω ±5% resistor (0805)                                             |
-| R17, R18         |     2 | 51k Ω ±5% resistors (0805)                                            |
-| R23, R24         |     2 | 50k Ω ±20% potentiometers Mouser 569-68WR-50K or equivalent           |
-| LED1             |     1 | Green light-emitting diode (T-1)                                      |
-| JU1              |     1 | 6-pin header                                                          |
-| None             |     1 | Shunt                                                                 |
-| None             |     4 | Rubber bumpers 3M SJ-5007 Mouser 517-SJ-5007BK or equivalent          |
-| U1               |     1 | MAX1772EEI (28-pin QSOP)                                              |
-| U2               |     1 | MAX1615EUK (5-pin SOT23)                                              |
-| U3               |     1 | SN74AHC14PWR (14-pin TSSOP) Digi-Key 296-1086-1-ND                    |
-| None             |     1 | MAX1772 PC board                                                      |
-| None             |     1 | MAX1772 data sheet                                                    |
-| None             |     1 | MAX1772 EV kit data sheet                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2 | 1 | 0.050 Ω ±1%, 1W resistor Dale WSL-2512-R050-F or IRC LR2512-01-R050-F |
+| R3, R4 R19 - R22 | 0 | Not installed |
+| R5 | 1 | 8.2k Ω ±5% resistor (0805) |
+| R6 | 1 | 59k Ω ±1% resistor (0805) |
+| R7 | 1 | 19.6k Ω ±1% resistor (0805) |
+| R8 | 1 | 1M Ω ±5% resistor (0805) |
+| R9 | 1 | 15.4k Ω ±1% resistor (0805) |
+| R10 | 1 | 12.4k Ω ±1% resistor (0805) |
+| R11, R12 | 2 | 1 Ω ±5% resistors (0805) |
+| R13 | 1 | 33 Ω ±5% resistor (1206) |
+| R14, R15 | 2 | 4.7 Ω ±5% resistors (1206) |
+| R16 | 1 | 220 Ω ±5% resistor (0805) |
+| R17, R18 | 2 | 51k Ω ±5% resistors (0805) |
+| R23, R24 | 2 | 50k Ω ±20% potentiometers Mouser 569-68WR-50K or equivalent |
+| LED1 | 1 | Green light-emitting diode (T-1) |
+| JU1 | 1 | 6-pin header |
+| None | 1 | Shunt |
+| None | 4 | Rubber bumpers 3M SJ-5007 Mouser 517-SJ-5007BK or equivalent |
+| U1 | 1 | MAX1772EEI (28-pin QSOP) |
+| U2 | 1 | MAX1615EUK (5-pin SOT23) |
+| U3 | 1 | SN74AHC14PWR (14-pin TSSOP) Digi-Key 296-1086-1-ND |
+| None | 1 | MAX1772 PC board |
+| None | 1 | MAX1772 data sheet |
+| None | 1 | MAX1772 EV kit data sheet |
 
 ## Detailed Description
 
@@ -102,11 +102,11 @@ The number of battery-pack cells is selected by jumper JU1 (Table 1). Place the 
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | CELL PIN                     |   NUMBER OF CELLS |
-|------------------|------------------------------|-------------------|
-| 1 and 2          | Connected to LDO             |                 4 |
-| 3 and 4          | Connected to R17/R18 divider |                 3 |
-| 5 and 6          | Connected to GND             |                 2 |
+| SHUNT LOCATION | CELL PIN | NUMBER OF CELLS |
+| - | - | - |
+| 1 and 2 | Connected to LDO | 4 |
+| 3 and 4 | Connected to R17/R18 divider | 3 |
+| 5 and 6 | Connected to GND | 2 |
 
 ## AC Adapter Detection
 

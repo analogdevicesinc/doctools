@@ -9,15 +9,15 @@ The EV kit circuit features a RESET output signal to indicate output fault and n
 
 † Future product-contact factory for availability.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                   |
-|---------------|-------|-----------------------------------------------------------------------------------------------|
-| C1            |     1 | 10µF ±20%, 50V aluminum electrolytic capacitor (C case) Panasonic EEEFK1H100UR                |
-| C2            |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K                               |
-| C3            |     1 | 0.15µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E154K                              |
-| C4            |     1 | 3.3µF ±20%, 50V X7R ceramic capacitor (1210) TDK C3225X7R1H335M                               |
-| C5            |     1 | 22µF ±20%, 16V X5R ceramic capacitor (1206) Murata GRM31CR61C226M or Taiyo Yuden EMK316BJ226M |
-| C6            |     1 | 10µF ±20%, 35V aluminum electrolytic capacitor (B case) Panasonic EEEFK1V100UR                |
-| C7            |     1 | 22µF ±20%, 50V aluminum electrolytic capacitor (D case) Panasonic EEEFK1H220P                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±20%, 50V aluminum electrolytic capacitor (C case) Panasonic EEEFK1H100UR |
+| C2 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K |
+| C3 | 1 | 0.15µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E154K |
+| C4 | 1 | 3.3µF ±20%, 50V X7R ceramic capacitor (1210) TDK C3225X7R1H335M |
+| C5 | 1 | 22µF ±20%, 16V X5R ceramic capacitor (1206) Murata GRM31CR61C226M or Taiyo Yuden EMK316BJ226M |
+| C6 | 1 | 10µF ±20%, 35V aluminum electrolytic capacitor (B case) Panasonic EEEFK1V100UR |
+| C7 | 1 | 22µF ±20%, 50V aluminum electrolytic capacitor (D case) Panasonic EEEFK1H220P |
 
 ## Features
 
@@ -31,27 +31,27 @@ The EV kit circuit features a RESET output signal to indicate output fault and n
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX15008EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION          |   QTY | DESCRIPTION                                              |
-|----------------------|-------|----------------------------------------------------------|
-| C8, C9, C10          |     0 | Not installed, ceramic capacitors (0603)                 |
-| C11, C13             |     0 | Not installed, aluminum electrolytic capacitors (D case) |
-| C12                  |     0 | Not installed, ceramic capacitor (1210)                  |
-| D1                   |     1 | 54V, 5W TVS diode (SMB) Diodes Inc. SMBJ54A              |
-| JU1-JU4              |     4 | 2-pin headers                                            |
-| N1                   |     1 | 100V, 44A n-channel MOSFET (D pack) Fairchild FDD3672    |
-| R1, R4, R6, R12-R15  |     0 | Not installed, resistors (0603)                          |
-| R2                   |     1 | 0 Ω ±5% resistor (0603)                                  |
-| R3, R5, R8, R10, R11 |     5 | 10k Ω ±1% resistors (0603)                               |
-| R7, R9               |     2 | 133k Ω ±1% resistors (0603)                              |
-| U1                   |     1 | MAX15008ATJ+ (32-pin TQFN-EP)                            |
-| -                    |     4 | Shunts (JU1-JU4)                                         |
-| -                    |     1 | PCB: MAX15008 Evaluation Kit+                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C8, C9, C10 | 0 | Not installed, ceramic capacitors (0603) |
+| C11, C13 | 0 | Not installed, aluminum electrolytic capacitors (D case) |
+| C12 | 0 | Not installed, ceramic capacitor (1210) |
+| D1 | 1 | 54V, 5W TVS diode (SMB) Diodes Inc. SMBJ54A |
+| JU1-JU4 | 4 | 2-pin headers |
+| N1 | 1 | 100V, 44A n-channel MOSFET (D pack) Fairchild FDD3672 |
+| R1, R4, R6, R12-R15 | 0 | Not installed, resistors (0603) |
+| R2 | 1 | 0 Ω ±5% resistor (0603) |
+| R3, R5, R8, R10, R11 | 5 | 10k Ω ±1% resistors (0603) |
+| R7, R9 | 2 | 133k Ω ±1% resistors (0603) |
+| U1 | 1 | MAX15008ATJ+ (32-pin TQFN-EP) |
+| - | 4 | Shunts (JU1-JU4) |
+| - | 1 | PCB: MAX15008 Evaluation Kit+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -85,14 +85,14 @@ The MAX15008 EV kit requires an input power source of 5V to 40V, 1A connected ac
 
 ## Component Suppliers
 
-| SUPPLIER                 | PHONE        | WEBSITE               |
-|--------------------------|--------------|-----------------------|
-| Diodes Inc.              | 805-446-4800 | www.diodes.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Inc. | 805-446-4800 | www.diodes.com |
 | Fairchild Semiconductors | 888-522-5372 | www.fairchildsemi.com |
-| Murata Mfg. Co., Ltd.    | 770-436-1300 | www.murata.com        |
-| Panasonic Corp.          | 800-344-2112 | www.panasonic.com     |
-| Taiyo Yuden              | 800-348-2496 | www.t-yuden.com       |
-| TDK Corp.                | 847-803-6100 | www.component.tdk.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX15008 when contacting these component suppliers.
 
@@ -127,13 +127,13 @@ where R2 is less than 50k Ω and OUT\_LDO is the desired LDO output voltage.
 
 Table 1. LDO Control Logic (Jumpers JU1 and JU2)
 
-| OPERATION STATE   | SHUNT STATUS (JU1 - EN_LDO)   | SHUNT STATUS (JU2 - HOLD )   | LDO OUTPUT   | OPERATING CONDITIONS                                                                          |
-|-------------------|-------------------------------|------------------------------|--------------|-----------------------------------------------------------------------------------------------|
-| Initial Power On  | Not installed                 | X                            | Disabled     | EN_LDO pin is connected to ground SGND through an internal pulldown                           |
-| Initial Power On  | Installed                     | X                            | Enabled      | EN_LDO pin is connected to IN                                                                 |
-| Hold Setup        | Installed                     | Installed                    | Enabled      | Shunt is installed on jumper JU2, while shunt on jumper JU1 is in the installed state         |
-| Hold              | Not installed                 | Installed                    | Enabled      | LDO remains enabled if the shunt is removed from jumper JU1                                   |
-| Off               | Not installed                 | Not installed*               | Disabled     | LDO is disabled if shunt on jumper JU2 is removed, while shunt on jumper JU1 is not installed |
+| OPERATION STATE | SHUNT STATUS (JU1 - EN_LDO) | SHUNT STATUS (JU2 - HOLD ) | LDO OUTPUT | OPERATING CONDITIONS |
+| - | - | - | - | - |
+| Initial Power On | Not installed | X | Disabled | EN_LDO pin is connected to ground SGND through an internal pulldown |
+| Initial Power On | Installed | X | Enabled | EN_LDO pin is connected to IN |
+| Hold Setup | Installed | Installed | Enabled | Shunt is installed on jumper JU2, while shunt on jumper JU1 is in the installed state |
+| Hold | Not installed | Installed | Enabled | LDO remains enabled if the shunt is removed from jumper JU1 |
+| Off | Not installed | Not installed* | Disabled | LDO is disabled if shunt on jumper JU2 is removed, while shunt on jumper JU1 is not installed |
 
 X = Don't care.
 
@@ -163,10 +163,10 @@ The voltage tracker can be enabled or disabled by configuring jumper JU3. See Ta
 
 ## Table 2. Voltage Tracker (Jumper JU3)
 
-| SHUNT STATUS   | EN_TRK PIN                                      | VOLTAGE TRACKER   |
-|----------------|-------------------------------------------------|-------------------|
-| Installed      | Connected to IN                                 | Enabled           |
-| Not installed  | Connected to ground SGND with internal pulldown | Disabled          |
+| SHUNT STATUS | EN_TRK PIN | VOLTAGE TRACKER |
+| - | - | - |
+| Installed | Connected to IN | Enabled |
+| Not installed | Connected to ground SGND with internal pulldown | Disabled |
 
 ## Overvoltage Protector
 
@@ -198,10 +198,10 @@ The overvoltage protector can be enabled or disabled by configuring jumper JU4. 
 
 ## Table 3. Overvoltage Protector (Jumper JU4)
 
-| SHUNT STATUS   | EN_PROT PIN                                     | OVERVOLTAGE PROTECTOR   |
-|----------------|-------------------------------------------------|-------------------------|
-| Installed      | Connected to IN                                 | Enabled                 |
-| Not installed  | Connected to ground SGND with internal pulldown | Disabled                |
+| SHUNT STATUS | EN_PROT PIN | OVERVOLTAGE PROTECTOR |
+| - | - | - |
+| Installed | Connected to IN | Enabled |
+| Not installed | Connected to ground SGND with internal pulldown | Disabled |
 
 ## RESET Timeout Period
 

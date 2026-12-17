@@ -21,37 +21,37 @@ The EV kit requires a 5V to 16V power supply that provides up to 4A for normal o
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX15026CEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                     |
-|---------------|-------|---------------------------------------------------------------------------------|
-| C1            |     1 | 330 F F Q 20%, 25V electrolytic capacitor (10mm x 10.2mm) Panasonic EEEFC1E331P |
-| C2            |     1 | 4.7 F F Q 10%, 25V X5R ceramic capacitor (0805) Murata GRM21BR61E475K           |
-| C3            |     1 | 1 F F Q 10%, 25V X5R ceramic capac- itor (0603) Murata GRM188R61E105K           |
-| C4            |     1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K          |
-| C5            |     1 | 2.2 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J225K          |
-| C6            |     1 | 10 F F Q 10%, 25V X5R ceramic capacitor (1206) Murata GRM31CR61E106K            |
-| C7            |     0 | Not installed, ceramic capacitor (1206)                                         |
-| C8            |     1 | 0.47 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C474K          |
-| C9            |     1 | 2700pF Q 5%, 50V C0G ceramic capacitor (0805) Murata GRM2165C1H272JA            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 330 F F Q 20%, 25V electrolytic capacitor (10mm x 10.2mm) Panasonic EEEFC1E331P |
+| C2 | 1 | 4.7 F F Q 10%, 25V X5R ceramic capacitor (0805) Murata GRM21BR61E475K |
+| C3 | 1 | 1 F F Q 10%, 25V X5R ceramic capac- itor (0603) Murata GRM188R61E105K |
+| C4 | 1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
+| C5 | 1 | 2.2 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J225K |
+| C6 | 1 | 10 F F Q 10%, 25V X5R ceramic capacitor (1206) Murata GRM31CR61E106K |
+| C7 | 0 | Not installed, ceramic capacitor (1206) |
+| C8 | 1 | 0.47 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C474K |
+| C9 | 1 | 2700pF Q 5%, 50V C0G ceramic capacitor (0805) Murata GRM2165C1H272JA |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| C10           |     1 | 470 F F Q 20%, 6.3V electrolytic capacitor (8mm x 10.5mm) SUNCON 6HVA470M |
-| C11, C12      |     2 | 22 F F Q 10%, 6.3V X5R ceramic capacitors (1206) Murata GRM31CR60J226K    |
-| C13           |     1 | 68pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H680J         |
-| C14           |     1 | 15pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885CH150J          |
-| C15           |     1 | 1500pF Q 10%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H152K      |
-| C16           |     1 | 2200pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H222J       |
-| C17           |     0 | Not installed, ceramic capacitor (0603)                                   |
-| JU1           |     1 | 3-pin header                                                              |
-| JU2           |     1 | 2-pin header                                                              |
-| L1            |     1 | 1.4 F H, 22A inductor Coilcraft MSS1278-142ML                             |
-| N1            |     1 | 30V, 74A n-channel MOSFET (8FL SO) ON Semiconductor NTMFS4837NT1G         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C10 | 1 | 470 F F Q 20%, 6.3V electrolytic capacitor (8mm x 10.5mm) SUNCON 6HVA470M |
+| C11, C12 | 2 | 22 F F Q 10%, 6.3V X5R ceramic capacitors (1206) Murata GRM31CR60J226K |
+| C13 | 1 | 68pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H680J |
+| C14 | 1 | 15pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885CH150J |
+| C15 | 1 | 1500pF Q 10%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H152K |
+| C16 | 1 | 2200pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H222J |
+| C17 | 0 | Not installed, ceramic capacitor (0603) |
+| JU1 | 1 | 3-pin header |
+| JU2 | 1 | 2-pin header |
+| L1 | 1 | 1.4 F H, 22A inductor Coilcraft MSS1278-142ML |
+| N1 | 1 | 30V, 74A n-channel MOSFET (8FL SO) ON Semiconductor NTMFS4837NT1G |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -63,40 +63,40 @@ Maxim Integrated Products 1
 
 * EP = Exposed pad.
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                        |
-|---------------------|-------|--------------------------------------------------------------------|
-| N2                  |     1 | 30V, 104A n-channel MOSFET (8FL SO) ON Semiconductor NTMFS4835NT1G |
-| PGND (2), VIN, VOUT |     4 | Uninsulated banana jacks                                           |
-| R1, R6, R8          |     0 | Not installed, resistors (0603)                                    |
-| R2                  |     1 | 200kω Q 1% resistor (0603)                                         |
-| R3                  |     1 | 10ω Q 5% resistor (0603)                                           |
-| R4                  |     1 | 51kω Q 5% resistor (0603)                                          |
-| R5                  |     1 | 2.2ω Q 5% resistor (0603)                                          |
-| R7                  |     1 | 1ω Q 1% resistor (1210)                                            |
-| R9                  |     1 | 11.8kω Q 1% resistor (0603)                                        |
-| R10                 |     1 | 22.6kω Q 1% resistor (0603)                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| N2 | 1 | 30V, 104A n-channel MOSFET (8FL SO) ON Semiconductor NTMFS4835NT1G |
+| PGND (2), VIN, VOUT | 4 | Uninsulated banana jacks |
+| R1, R6, R8 | 0 | Not installed, resistors (0603) |
+| R2 | 1 | 200kω Q 1% resistor (0603) |
+| R3 | 1 | 10ω Q 5% resistor (0603) |
+| R4 | 1 | 51kω Q 5% resistor (0603) |
+| R5 | 1 | 2.2ω Q 5% resistor (0603) |
+| R7 | 1 | 1ω Q 1% resistor (1210) |
+| R9 | 1 | 11.8kω Q 1% resistor (0603) |
+| R10 | 1 | 22.6kω Q 1% resistor (0603) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| R11           |     1 | 5.9kω Q 1% resistor (0603)                                                             |
-| R12           |     1 | 15.4kω Q 1% resistor (0603)                                                            |
-| R13           |     1 | 10kω Q 1% resistor (0603)                                                              |
-| R14           |     1 | 27kω Q 1% resistor (0603)                                                              |
-| R15           |     1 | 49.9ω Q 1% resistor (0805)                                                             |
-| TP1, TP2      |     2 | PC mini red test points                                                                |
-| U1            |     1 | 10A synchronous step-down controller (14 TDFN-EP*) Maxim MAX15026CETD+ (Top Mark: AET) |
-| -             |     2 | Shunts (JU1, JU2)                                                                      |
-| -             |     1 | PCB: MAX15026C EVALUATION KIT+                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R11 | 1 | 5.9kω Q 1% resistor (0603) |
+| R12 | 1 | 15.4kω Q 1% resistor (0603) |
+| R13 | 1 | 10kω Q 1% resistor (0603) |
+| R14 | 1 | 27kω Q 1% resistor (0603) |
+| R15 | 1 | 49.9ω Q 1% resistor (0805) |
+| TP1, TP2 | 2 | PC mini red test points |
+| U1 | 1 | 10A synchronous step-down controller (14 TDFN-EP*) Maxim MAX15026CETD+ (Top Mark: AET) |
+| - | 2 | Shunts (JU1, JU2) |
+| - | 1 | PCB: MAX15026C EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| ON Semiconductor                       | 602-244-6600 | www.onsemi.com              |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| SUN Electronic Industries Corp.        | 619-661-8288 | www.sunelec.co.jp           |
+| ON Semiconductor | 602-244-6600 | www.onsemi.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| SUN Electronic Industries Corp. | 619-661-8288 | www.sunelec.co.jp |
 
 Note: Indicate that you are using the MAX15026C when contacting these component suppliers.
 
@@ -148,10 +148,10 @@ The EV kit features an option to select the bias input for the IC controller whe
 
 ## Table 1. MAX15026C Bias Input Configuration (JU1)
 
-| SHUNT POSITION   | IN PIN           | INPUT RANGE (V)   |
-|------------------|------------------|-------------------|
-| 1-2              | Connected to VIN | 5 to 16           |
-| 2-3              | Connected to VCC | 4.5 to 5.5        |
+| SHUNT POSITION | IN PIN | INPUT RANGE (V) |
+| - | - | - |
+| 1-2 | Connected to VIN | 5 to 16 |
+| 2-3 | Connected to VCC | 4.5 to 5.5 |
 
 <!-- image -->
 
@@ -201,10 +201,10 @@ Jumper  JU2  configures  the  EV  kit's  output  for  turn-on/ turn-off	 control
 
 Table 2. Enable Control (JU2)
 
-| SHUNT POSITION   | EN PIN                         | VOUT OUTPUT                                      |
-|------------------|--------------------------------|--------------------------------------------------|
-| Installed        | Connected to VCC               | Enabled                                          |
-| Not installed    | Pulled down to AGND through R2 | Disabled or voltage source applied at EN PCB pad |
+| SHUNT POSITION | EN PIN | VOUT OUTPUT |
+| - | - | - |
+| Installed | Connected to VCC | Enabled |
+| Not installed | Pulled down to AGND through R2 | Disabled or voltage source applied at EN PCB pad |
 
 4      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -270,8 +270,8 @@ Figure 6. MAX15026C EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/10           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

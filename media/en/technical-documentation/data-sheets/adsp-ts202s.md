@@ -41,63 +41,63 @@ Information  furnished  by  Analog  Devices  is  believed  to  be  accurate  and
 
 OBSOLETE
 
-| General Description . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                       | . . 3   |
-|-----------------------------------------------------------------------------------------------------------------------------------|---------|
-| Dual Compute Blocks . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                 | . . 4   |
-| Data Alignment Buffer (DAB) . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                             | . . 4   |
-| Dual Integer ALU (IALU) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                       | . . 4   |
-| Program Sequencer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                             | . . 5   |
-| Interrupt Controller . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                  | . . 5   |
-| Flexible Instruction Set . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                    | . . 5   |
-| DSP Memory . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                    | . . 5   |
-| External Port (Off-Chip Memory/Peripherals Interface)                                                                             | . 6     |
-| Host Interface . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                        | . . 6   |
-| Multiprocessor Interface . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                        | . . 7   |
-| SDRAMController . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                     | . . 7   |
-| EPROM Interface . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                 | . . 7   |
-| DMAController . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                         | . . 7   |
-| Link Ports (LVDS) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                           | . . 9   |
-| Timer and General-Purpose I/O . . . . . . . . . . . . . . . . . . . . . . . . . .                                                 | . . 9   |
-| Reset and Booting . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                         | . . 9   |
-| Clock Domains . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                       | . . 9   |
-| Power Domains . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                       | 10      |
-| Filtering Reference Voltage and Clocks . . . . . . . . . . . . . . . . .                                                          | 10      |
-| Development Tools . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                             | 10      |
-| Evaluation Kit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                  | 11      |
-| Designing an Emulator-Compatible DSP Board (Target) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 11      |
-| Additional Information . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                  | 11      |
-| Pin Function Descriptions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                 | 12      |
-| Strap Pin Function Descriptions . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                         | 20      |
-| ADSP-TS202S-Specifications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                          | 21      |
-| Operating Conditions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                | 21      |
-| Electrical Characteristics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                | 22      |
-| Absolute Maximum Ratings . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                            | 23      |
-| Package Information . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                               | 23      |
-| ESD Sensitivity . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                   | 23      |
-| Timing Specifications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                               | 24      |
-| General AC Timing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                   | 24      |
-| Link Port Low Voltage, Differential-Signal (LVDS) Electrical Characteristics, and Timing . . . . . . . . . . . . .                | 30      |
-| Link Port-Data Out Timing . . . . . . . . . . . . . . . . . . . . . . . .                                                         | 31      |
-| Link Port-Data In Timing . . . . . . . . . . . . . . . . . . . . . . . . . .                                                      | 34      |
-| Output Drive Currents . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                 | 36      |
-| Test Conditions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                     | 37      |
-| Output Disable Time . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                     | 37      |
+| General Description . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 3 |
+| - | - |
+| Dual Compute Blocks . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 4 |
+| Data Alignment Buffer (DAB) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 4 |
+| Dual Integer ALU (IALU) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 4 |
+| Program Sequencer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 5 |
+| Interrupt Controller . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 5 |
+| Flexible Instruction Set . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 5 |
+| DSP Memory . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 5 |
+| External Port (Off-Chip Memory/Peripherals Interface) | . 6 |
+| Host Interface . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 6 |
+| Multiprocessor Interface . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 7 |
+| SDRAMController . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 7 |
+| EPROM Interface . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 7 |
+| DMAController . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 7 |
+| Link Ports (LVDS) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 9 |
+| Timer and General-Purpose I/O . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 9 |
+| Reset and Booting . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 9 |
+| Clock Domains . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 9 |
+| Power Domains . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 10 |
+| Filtering Reference Voltage and Clocks . . . . . . . . . . . . . . . . . | 10 |
+| Development Tools . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 10 |
+| Evaluation Kit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 11 |
+| Designing an Emulator-Compatible DSP Board (Target) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 11 |
+| Additional Information . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 11 |
+| Pin Function Descriptions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 12 |
+| Strap Pin Function Descriptions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 20 |
+| ADSP-TS202S-Specifications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 21 |
+| Operating Conditions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 21 |
+| Electrical Characteristics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 22 |
+| Absolute Maximum Ratings . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 23 |
+| Package Information . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 23 |
+| ESD Sensitivity . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 23 |
+| Timing Specifications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 24 |
+| General AC Timing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 24 |
+| Link Port Low Voltage, Differential-Signal (LVDS) Electrical Characteristics, and Timing . . . . . . . . . . . . . | 30 |
+| Link Port-Data Out Timing . . . . . . . . . . . . . . . . . . . . . . . . | 31 |
+| Link Port-Data In Timing . . . . . . . . . . . . . . . . . . . . . . . . . . | 34 |
+| Output Drive Currents . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 36 |
+| Test Conditions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 37 |
+| Output Disable Time . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 37 |
 
-| Output Enable Time . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                     | 38   |
-|--------------------------------------------------------------------------------------------------------|------|
-| Capacitive Loading . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                 | 38   |
-| Environmental Conditions . . . . . . . . . . . . . . . . . . . . . . . . . . .                         | 40   |
-| Thermal Characteristics . . . . . . . . . . . . . . . . . . . . . . . . . . . .                        | 40   |
-| 576-Ball BGA_ED Pin Configurations . . . . . . . . . . . . . . . .                                     | 41   |
-| Outline Dimensions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       | 45   |
-| Surface Mount Design . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                 | 45   |
-| Ordering Guide . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 46   |
-| REVISION HISTORY 12/06-Rev. B to Rev.C                                                                 |      |
-| Applied Corrections and Additional Information                                                         |      |
-| to: Figure 7, SCLK_VREF Filtering Scheme . . . . . . . . . . .                                         | 10   |
-| Operating Conditions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .               | 21   |
-| Added On-Chip DRAMRefresh . . . . . . . . . . . . . . . . . . . .                                      | 27   |
-| Ordering Guide . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       | 46   |
+| Output Enable Time . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 38 |
+| - | - |
+| Capacitive Loading . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 38 |
+| Environmental Conditions . . . . . . . . . . . . . . . . . . . . . . . . . . . | 40 |
+| Thermal Characteristics . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 40 |
+| 576-Ball BGA_ED Pin Configurations . . . . . . . . . . . . . . . . | 41 |
+| Outline Dimensions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 45 |
+| Surface Mount Design . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 45 |
+| Ordering Guide . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 46 |
+| REVISION HISTORY 12/06-Rev. B to Rev.C |  |
+| Applied Corrections and Additional Information |  |
+| to: Figure 7, SCLK_VREF Filtering Scheme . . . . . . . . . . . | 10 |
+| Operating Conditions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 21 |
+| Added On-Chip DRAMRefresh . . . . . . . . . . . . . . . . . . . . | 27 |
+| Ordering Guide . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 46 |
 
 ## GENERAL DESCRIPTION
 
@@ -107,18 +107,18 @@ Four independent 128-bit wide internal data buses, each connecting to the six 2M
 
 ## Table 1. General-Purpose Algorithm Benchmarks at 500 MHz
 
-| Benchmark                                             | Speed                                               | Clock Cycles                                        |
-|-------------------------------------------------------|-----------------------------------------------------|-----------------------------------------------------|
-| 32-bit algorithm, 1 billion MACS/s peak performance   | 32-bit algorithm, 1 billion MACS/s peak performance | 32-bit algorithm, 1 billion MACS/s peak performance |
-| 1K point complex FFT 1 (Radix 2)                      | 18.8 µs                                             | 9419                                                |
-| 64K point complex FFT 1 (Radix 2)                     | 2.8 ms                                              | 1397544                                             |
-| FIR filter (per real tap)                             | 1 ns                                                | 0.5                                                 |
-| [8 × 8][8 × 8]matrixmultiply(complex, floating-point) | 2.8 µs                                              | 1399                                                |
-| 16-bit algorithm, 4 billion MACS/s peak performance   | 16-bit algorithm, 4 billion MACS/s peak performance | 16-bit algorithm, 4 billion MACS/s peak performance |
-| 256 point complex FFT 1 (Radix 2)                     | 1.9 µs                                              | 928                                                 |
-| I/O DMAtransfer rate                                  | I/O DMAtransfer rate                                | I/O DMAtransfer rate                                |
-| External port                                         | 1G bytes/s                                          | n/a                                                 |
-| Link ports (each)                                     | 1G bytes/s                                          | n/a                                                 |
+| Benchmark | Speed | Clock Cycles |
+| - | - | - |
+| 32-bit algorithm, 1 billion MACS/s peak performance | 32-bit algorithm, 1 billion MACS/s peak performance | 32-bit algorithm, 1 billion MACS/s peak performance |
+| 1K point complex FFT 1 (Radix 2) | 18.8 µs | 9419 |
+| 64K point complex FFT 1 (Radix 2) | 2.8 ms | 1397544 |
+| FIR filter (per real tap) | 1 ns | 0.5 |
+| [8 × 8][8 × 8]matrixmultiply(complex, floating-point) | 2.8 µs | 1399 |
+| 16-bit algorithm, 4 billion MACS/s peak performance | 16-bit algorithm, 4 billion MACS/s peak performance | 16-bit algorithm, 4 billion MACS/s peak performance |
+| 256 point complex FFT 1 (Radix 2) | 1.9 µs | 928 |
+| I/O DMAtransfer rate | I/O DMAtransfer rate | I/O DMAtransfer rate |
+| External port | 1G bytes/s | n/a |
+| Link ports (each) | 1G bytes/s | n/a |
 
 1 Cache preloaded.
 
@@ -306,8 +306,8 @@ After reset, the ADSP-TS202S processor has four boot options for beginning opera
 
 Using the 'no boot' option, the ADSP-TS202S processor must start running from memory when one of the interrupts is asserted.
 
-| Interrupt           | Address                                                                                                                 |
-|---------------------|-------------------------------------------------------------------------------------------------------------------------|
+| Interrupt | Address |
+| - | - |
 | IRQ0 IRQ1 IRQ2 IRQ3 | 0x3000 0000 (External Memory) 0x3800 0000 (External Memory) 0x8000 0000 (External Memory) 0x0000 0000 (Internal Memory) |
 
 The ADSP-TS202S processor core always exits from reset in the idle state and waits for an interrupt. Some of the interrupts in the interrupt vector table are initialized and enabled after reset.
@@ -414,19 +414,19 @@ While most of the ADSP-TS202S processor's input pins are normally synchronous-ti
 
 Table 3. Pin Definitions-Clocks and Reset
 
-| Signal     | Type   | Term   | Description                                                                                                                                                                                                                                                                                                                                        |
-|------------|--------|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| SCLKRAT2-0 | I (pd) | na     | CoreClockRatio.TheDSP'scoreclock(CCLK)rate=n×SCLK,wherenisuser-program- mableusingtheSCLKRATxpinstothevaluesshowninTable 4.Thesepinsmaychange only during reset; connect these pins to V DD_IO or V SS . All reset specifications in Table 25, Table 26, and Table 27 must be satisfied. The core clock rate (CCLK) is the instruction cycle rate. |
-| SCLK       | I      | na     | System Clock Input. The DSP's system input clock for cluster bus.The core clock rate is user-programmable using the SCLKRATx pins. For more information, see Clock Domains on Page 9.                                                                                                                                                              |
-| RST_IN     | I/A    | na     | Reset. Sets the DSP to a known state and causes program to be in idle state. RST_IN mustbeassertedaspecifiedtimeaccordingtothetypeofresetoperation. Fordetails, see Reset and Booting on Page 9, Table 21 on Page 24, and Figure 14 on Page 27.                                                                                                    |
-| RST_OUT    | O      | na     | Reset Output. Indicates that the DSP reset is complete. Connect to POR_IN.                                                                                                                                                                                                                                                                         |
-| POR_IN     | I/A    | na     | Power-On Reset for internal DRAM. Connect to RST_OUT.                                                                                                                                                                                                                                                                                              |
+| Signal | Type | Term | Description |
+| - | - | - | - |
+| SCLKRAT2-0 | I (pd) | na | CoreClockRatio.TheDSP'scoreclock(CCLK)rate=n×SCLK,wherenisuser-program- mableusingtheSCLKRATxpinstothevaluesshowninTable 4.Thesepinsmaychange only during reset; connect these pins to V DD_IO or V SS . All reset specifications in Table 25, Table 26, and Table 27 must be satisfied. The core clock rate (CCLK) is the instruction cycle rate. |
+| SCLK | I | na | System Clock Input. The DSP's system input clock for cluster bus.The core clock rate is user-programmable using the SCLKRATx pins. For more information, see Clock Domains on Page 9. |
+| RST_IN | I/A | na | Reset. Sets the DSP to a known state and causes program to be in idle state. RST_IN mustbeassertedaspecifiedtimeaccordingtothetypeofresetoperation. Fordetails, see Reset and Booting on Page 9, Table 21 on Page 24, and Figure 14 on Page 27. |
+| RST_OUT | O | na | Reset Output. Indicates that the DSP reset is complete. Connect to POR_IN. |
+| POR_IN | I/A | na | Power-On Reset for internal DRAM. Connect to RST_OUT. |
 
 <!-- image -->
 
-| Table 4. SCLK Ratio                       |                          |
-|-------------------------------------------|--------------------------|
-| SCLKRAT2-0                                | Ratio                    |
+| Table 4. SCLK Ratio |  |
+| - | - |
+| SCLKRAT2-0 | Ratio |
 | 000 (default) 001 010 011 100 101 110 111 | 4 5 6 7 8 10 12 Reserved |
 
 I = input; A = asynchronous; O = output; OD = open-drain output; T = three-state; P = power supply; G = ground; pd = internal pull-down 5 k Ω ; pu = internal pull-up 5 k Ω ; pd\_0 = internal pull-down 5 k Ω on DSP ID = 0; pu\_0 = internal pull-up 5 k Ω on DSP ID = 0; pu\_od\_0 = internal pull-up 500 Ω on DSP ID = 0; pd\_m = internal pull-down 5 k Ω on DSP bus master; pu\_m = internal pull-up 5 k Ω on DSP bus master; pu\_ad = internal pull-up 40 k Ω . For more pull-down and pull-up information, see Electrical Characteristics on Page 22. Term (termination of unused pins) column symbols: epd = external pull-down approximately 5 k Ω to VSS; epu = external pull-up approximately 5 k Ω to V DD\_IO , nc = not connected; na = not applicable (always used); VDD\_IO = connect directly to VDD\_IO; VSS = connect directly to VSS Table 4. SCLK Ratio OBSOLETE
@@ -435,18 +435,18 @@ The output pins can be three-stated during normal operation. The DSP three-state
 
 Table 5. Pin Definitions-External Port Bus Controls
 
-| Signal   | Type               | Term   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-|----------|--------------------|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ADDR31-0 | I/O/T (pu_ad)      | nc     | Address Bus. The DSP issues addresses for accessing memory and peripherals on these pins. In a multiprocessor system, the bus master drives addresses for accessing internalmemoryorI/OprocessorregistersofotherADSP-TS202Sprocessors.TheDSP inputs addresses when a host or another DSP accesses its internal memory or I/O processor registers.                                                                                                                                                                                                              |
-| DATA63-0 | I/O/T (pu_ad)      | nc     | External Data Bus. The DSP drives and receives data and instructions on these pins. Pull-up or pull-down resistors on unused DATA pins are unnecessary.                                                                                                                                                                                                                                                                                                                                                                                                        |
-| RD       | I/O/T (pu_0)       | epu 1  | Memory Read. RD is asserted whenever the DSP reads from any slave in the system, excluding SDRAM. When the DSP is a slave, RD is an input and indicates read trans- actions that access its internal memory or universal registers. In a multiprocessor system, the bus master drives RD. RD changes concurrently with ADDR pins.                                                                                                                                                                                                                              |
-| WRL      | I/O/T (pu_0)       | epu 1  | Write Low. WRL is asserted in two cases: when the ADSP-TS202S processor writes to anevenaddresswordofexternalmemoryortoanotherexternalbusagent;andwhen the ADSP-TS202S processor writes to a 32-bit zone (host, memory, or DSP programmedto32-bit bus). Anexternal master (host or DSP) asserts WRLfor writing to a DSP's low word of internal memory. In a multiprocessor system, the bus master drivesWRL.WRLchangesconcurrentlywithADDRpins.WhentheDSPisaslave,WRL is an input and indicates write transactions that access its internal memory or OBSOLETE |
-| WRH      | I/O/T (pu_0)       | epu 1  | universal registers. Write High. WRHis asserted when the ADSP-TS202S processor writes a long word (64 bits) or writes to an oddaddress word of external memoryortoanother external bus agent ona64-bit data bus. Anexternal master (host or another DSP) must assert WRHforwriting to a DSP's high wordof 64-bit data bus. In a multiprocessing system, the bus master drives WRH. WRHchanges concurrently with ADDRpins. When the DSPisaslave, WRHisaninputandindicateswritetransactionsthat access its internal memory or universal registers.               |
-| ACK      | I/O/T/OD (pu_od_0) | epu 1  | Acknowledge. External slave devices can deassert ACKtoaddwait states to external memoryaccesses. ACK is used by I/O devices, memorycontrollers, and other periph- eralsonthedataphase.TheDSPcandeassertACKtoaddwaitstatestoreadandwrite accesses of its internal memory. The pull-up is 50 Ω on low-to-high transactions and                                                                                                                                                                                                                                   |
-| BMS      | O/T (pu_0)         | na     | Boot MemorySelect. BMSis the chip select for boot EPROMorflash memory. During reset, the DSP uses BMSas a strap pin (EBOOT) for EPROM boot mode. In a multipro- cessor system, the DSP bus master drives BMS. For details, see Reset and Booting on Page 9 and the EBOOT signal description in Table 16 on Page 20.                                                                                                                                                                                                                                            |
-| MS1-0    | O/T (pu_0)         | nc     | MemorySelect. MS0orMS1isassertedwhenevertheDSPaccessesmemorybanks0 or1,respectively.MS1-0aredecodedmemoryaddresspinsthatchangeconcurrently with ADDR pins. When ADDR31:27 = 0b00110, MS0 is asserted. When ADDR31:27 = 0b00111, MS1 is asserted. In multiprocessor systems, the master DSP drives MS1-0.                                                                                                                                                                                                                                                       |
-| MSH      | O/T (pu_0)         | nc     | Memory Select Host. MSHis asserted whenever the DSP accesses the host address space (ADDR31 =0b1). MSHis a decoded memory address pin that changes concur- rently with ADDR pins. In a multiprocessor system, the bus master DSP drives MSH.                                                                                                                                                                                                                                                                                                                   |
-| BRST     | I/O/T (pu_0)       | epu 1  | Burst.Thecurrentbusmaster(DSPorhost)assertsthispintoindicatethatitisreading or writing data associated with consecutive addresses. A slave device can ignore addresses after the first one and increment an internal address counter after each transfer. For host-to-DSP burst accesses, the DSP increments the address automati- cally while BRST is asserted.                                                                                                                                                                                               |
+| Signal | Type | Term | Description |
+| - | - | - | - |
+| ADDR31-0 | I/O/T (pu_ad) | nc | Address Bus. The DSP issues addresses for accessing memory and peripherals on these pins. In a multiprocessor system, the bus master drives addresses for accessing internalmemoryorI/OprocessorregistersofotherADSP-TS202Sprocessors.TheDSP inputs addresses when a host or another DSP accesses its internal memory or I/O processor registers. |
+| DATA63-0 | I/O/T (pu_ad) | nc | External Data Bus. The DSP drives and receives data and instructions on these pins. Pull-up or pull-down resistors on unused DATA pins are unnecessary. |
+| RD | I/O/T (pu_0) | epu 1 | Memory Read. RD is asserted whenever the DSP reads from any slave in the system, excluding SDRAM. When the DSP is a slave, RD is an input and indicates read trans- actions that access its internal memory or universal registers. In a multiprocessor system, the bus master drives RD. RD changes concurrently with ADDR pins. |
+| WRL | I/O/T (pu_0) | epu 1 | Write Low. WRL is asserted in two cases: when the ADSP-TS202S processor writes to anevenaddresswordofexternalmemoryortoanotherexternalbusagent;andwhen the ADSP-TS202S processor writes to a 32-bit zone (host, memory, or DSP programmedto32-bit bus). Anexternal master (host or DSP) asserts WRLfor writing to a DSP's low word of internal memory. In a multiprocessor system, the bus master drivesWRL.WRLchangesconcurrentlywithADDRpins.WhentheDSPisaslave,WRL is an input and indicates write transactions that access its internal memory or OBSOLETE |
+| WRH | I/O/T (pu_0) | epu 1 | universal registers. Write High. WRHis asserted when the ADSP-TS202S processor writes a long word (64 bits) or writes to an oddaddress word of external memoryortoanother external bus agent ona64-bit data bus. Anexternal master (host or another DSP) must assert WRHforwriting to a DSP's high wordof 64-bit data bus. In a multiprocessing system, the bus master drives WRH. WRHchanges concurrently with ADDRpins. When the DSPisaslave, WRHisaninputandindicateswritetransactionsthat access its internal memory or universal registers. |
+| ACK | I/O/T/OD (pu_od_0) | epu 1 | Acknowledge. External slave devices can deassert ACKtoaddwait states to external memoryaccesses. ACK is used by I/O devices, memorycontrollers, and other periph- eralsonthedataphase.TheDSPcandeassertACKtoaddwaitstatestoreadandwrite accesses of its internal memory. The pull-up is 50 Ω on low-to-high transactions and |
+| BMS | O/T (pu_0) | na | Boot MemorySelect. BMSis the chip select for boot EPROMorflash memory. During reset, the DSP uses BMSas a strap pin (EBOOT) for EPROM boot mode. In a multipro- cessor system, the DSP bus master drives BMS. For details, see Reset and Booting on Page 9 and the EBOOT signal description in Table 16 on Page 20. |
+| MS1-0 | O/T (pu_0) | nc | MemorySelect. MS0orMS1isassertedwhenevertheDSPaccessesmemorybanks0 or1,respectively.MS1-0aredecodedmemoryaddresspinsthatchangeconcurrently with ADDR pins. When ADDR31:27 = 0b00110, MS0 is asserted. When ADDR31:27 = 0b00111, MS1 is asserted. In multiprocessor systems, the master DSP drives MS1-0. |
+| MSH | O/T (pu_0) | nc | Memory Select Host. MSHis asserted whenever the DSP accesses the host address space (ADDR31 =0b1). MSHis a decoded memory address pin that changes concur- rently with ADDR pins. In a multiprocessor system, the bus master DSP drives MSH. |
+| BRST | I/O/T (pu_0) | epu 1 | Burst.Thecurrentbusmaster(DSPorhost)assertsthispintoindicatethatitisreading or writing data associated with consecutive addresses. A slave device can ignore addresses after the first one and increment an internal address counter after each transfer. For host-to-DSP burst accesses, the DSP increments the address automati- cally while BRST is asserted. |
 
 I = input; A = asynchronous; O = output; OD = open-drain output; T = three-state; P = power supply; G = ground; pd = internal pull-down 5 k Ω ; pu = internal pull-up 5 k Ω ; pd\_0 = internal pull-down 5 k Ω on DSP ID = 0; pu\_0 =  internal pull-up 5 k Ω on DSP ID = 0; pu\_od\_0 =  internal pull-up 500 Ω on DSP ID = 0; pd\_m = internal pull-down 5 k Ω on DSP bus master; pu\_m = internal pull-up 5 k Ω on DSP bus master; pu\_ad = internal pull-up 40 k Ω . For more pull-down and pull-up information, see Electrical Characteristics on Page 22.
 
@@ -460,34 +460,34 @@ Term (termination of unused pins) column symbols: epd = external pull-down appro
 
 Table 6. Pin Definitions-External Port Arbitration
 
-| Signal   | Type             | Term      | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-|----------|------------------|-----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| BR7-0    | I/O              | V DD_IO 1 | Multiprocessing Bus Request Pins. Used by the DSPs in a multiprocessor system to arbitrate for bus mastership. Each DSP drives its own BRx line (corresponding to the value of its ID2-0 inputs) and monitors all others. In systems with fewer than eight DSPs, set the unused BRx pins high (V DD_IO ).                                                                                                                                                                                                        |
-| ID2-0    | I (pd)           | na        | Multiprocessor ID. Indicates the DSP's ID, from which the DSPdetermines its order in a multiprocessor system. These pins also indicate to the DSP which bus request (BR0-BR7) to assert when requesting the bus: 000 = BR0, 001 = BR1, 010 = BR2, 011 = BR3, 100 = BR4, 101 = BR5, 110 = BR6, or 111 = BR7. ID2-0 must have a constant value during system operation and can change during reset only.                                                                                                           |
-| BM       | O                | na        | Bus Master. The current bus master DSPasserts BM. For debugging only. At reset this is a strap pin. For more information, see Table 16 on Page 20.                                                                                                                                                                                                                                                                                                                                                               |
-| BOFF     | I                | epu       | Back Off. A deadlock situation can occur when the host and a DSP try to read from each other's bus at the same time. When deadlock occurs, the host can assert BOFF to force the DSPtorelinquishthebus before completing its outstanding transaction.                                                                                                                                                                                                                                                            |
-| BUSLOCK  | O/T (pu_0)       | na        | BusLockIndication.Providesanindicationthatthecurrentbusmasterhaslockedthe bus. At reset, this is a strap pin. For more information, see Table 16 on Page 20.                                                                                                                                                                                                                                                                                                                                                     |
-| HBR      | I                | epu       | HostBusRequest.AhostmustassertHBRtorequestcontroloftheDSP'sexternalbus. When HBR is asserted in a multiprocessing system, the bus master relinquishes the bus and asserts HBGonce the outstanding transaction is finished.                                                                                                                                                                                                                                                                                       |
-| HBG      | I/O/T (pu_0)     | epu 2     | Host Bus Grant. Acknowledges HBR and indicates that the host can take control of the external bus. When relinquishing the bus, the master DSP three-states the ADDR31-0, DATA63-0, MSH, MSSD3-0, MS1-0, RD, WRL, WRH, BMS, BRST, IORD, IOWR, IOEN, RAS, CAS, SDWE, SDA10, SDCKE, LDQM, and HDQMpins, and the DSP puts the SDRAM in self-refresh mode. The DSP asserts HBG until the host deasserts HBR. In multiprocessor systems, the current bus master DSPdrives HBG, and all slave DSPs monitor it. OBSOLETE |
-| CPA      | I/O/OD (pu_od_0) | epu 2     | Core Priority Access. Asserted while the DSP's core accesses external memory. This pin enables a slave DSP to interrupt a master DSP's background DMAtransfers and gain control of the external bus for core-initiated transactions. CPA is an open-drain output, connected to all DSPs in the system. If not required in the system, leave CPA unconnected (external pull-ups will be required for DSP ID = 1 through ID = 7).                                                                                  |
-| DPA      | I/O/OD (pu_od_0) | epu 2     | DMAPriority Access. Asserted while a high priority DSP DMAchannel accesses external memory. This pin enables a high priority DMAchannel on a slave DSP to interrupttransfersofanormalpriorityDMAchannelonamasterDSPandgaincontrol of the external bus for DMA-initiated transactions. DPA is an open-drain output, connected to all DSPs in the system. If not required in the system, leave DPA uncon- nected (external pull-ups will be required for DSP ID = 1 through ID = 7).                               |
+| Signal | Type | Term | Description |
+| - | - | - | - |
+| BR7-0 | I/O | V DD_IO 1 | Multiprocessing Bus Request Pins. Used by the DSPs in a multiprocessor system to arbitrate for bus mastership. Each DSP drives its own BRx line (corresponding to the value of its ID2-0 inputs) and monitors all others. In systems with fewer than eight DSPs, set the unused BRx pins high (V DD_IO ). |
+| ID2-0 | I (pd) | na | Multiprocessor ID. Indicates the DSP's ID, from which the DSPdetermines its order in a multiprocessor system. These pins also indicate to the DSP which bus request (BR0-BR7) to assert when requesting the bus: 000 = BR0, 001 = BR1, 010 = BR2, 011 = BR3, 100 = BR4, 101 = BR5, 110 = BR6, or 111 = BR7. ID2-0 must have a constant value during system operation and can change during reset only. |
+| BM | O | na | Bus Master. The current bus master DSPasserts BM. For debugging only. At reset this is a strap pin. For more information, see Table 16 on Page 20. |
+| BOFF | I | epu | Back Off. A deadlock situation can occur when the host and a DSP try to read from each other's bus at the same time. When deadlock occurs, the host can assert BOFF to force the DSPtorelinquishthebus before completing its outstanding transaction. |
+| BUSLOCK | O/T (pu_0) | na | BusLockIndication.Providesanindicationthatthecurrentbusmasterhaslockedthe bus. At reset, this is a strap pin. For more information, see Table 16 on Page 20. |
+| HBR | I | epu | HostBusRequest.AhostmustassertHBRtorequestcontroloftheDSP'sexternalbus. When HBR is asserted in a multiprocessing system, the bus master relinquishes the bus and asserts HBGonce the outstanding transaction is finished. |
+| HBG | I/O/T (pu_0) | epu 2 | Host Bus Grant. Acknowledges HBR and indicates that the host can take control of the external bus. When relinquishing the bus, the master DSP three-states the ADDR31-0, DATA63-0, MSH, MSSD3-0, MS1-0, RD, WRL, WRH, BMS, BRST, IORD, IOWR, IOEN, RAS, CAS, SDWE, SDA10, SDCKE, LDQM, and HDQMpins, and the DSP puts the SDRAM in self-refresh mode. The DSP asserts HBG until the host deasserts HBR. In multiprocessor systems, the current bus master DSPdrives HBG, and all slave DSPs monitor it. OBSOLETE |
+| CPA | I/O/OD (pu_od_0) | epu 2 | Core Priority Access. Asserted while the DSP's core accesses external memory. This pin enables a slave DSP to interrupt a master DSP's background DMAtransfers and gain control of the external bus for core-initiated transactions. CPA is an open-drain output, connected to all DSPs in the system. If not required in the system, leave CPA unconnected (external pull-ups will be required for DSP ID = 1 through ID = 7). |
+| DPA | I/O/OD (pu_od_0) | epu 2 | DMAPriority Access. Asserted while a high priority DSP DMAchannel accesses external memory. This pin enables a high priority DMAchannel on a slave DSP to interrupttransfersofanormalpriorityDMAchannelonamasterDSPandgaincontrol of the external bus for DMA-initiated transactions. DPA is an open-drain output, connected to all DSPs in the system. If not required in the system, leave DPA uncon- nected (external pull-ups will be required for DSP ID = 1 through ID = 7). |
 
 Table 7. Pin Definitions-External Port DMA/Flyby
 
-| Signal   | Type       | Term   | Description                                                                                                                                                                                                                       |
-|----------|------------|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| DMAR3-0  | I/A        | epu    | DMARequestPins.EnableexternalI/OdevicestorequestDMAservicesfromtheDSP. In response to DMARx, the DSP performs DMAtransfers according to theDMA channel's initialization. The DSP ignores DMArequests from uninitialized channels. |
-| IOWR     | O/T (pu_0) | nc     | I/O Write. WhenaDSPDMAchannelinitiates a flybymoderead transaction, the DSP asserts the IOWR signal during the data cycles. This assertion makes the I/O device sample the data instead of the TigerSHARC.                        |
-| IORD     | O/T (pu_0) | nc     | I/O Read. WhenaDSPDMAchannelinitiates a flyby modewrite transaction,theDSP asserts the IORDsignal during the data cycle. This assertionwiththeIOENmakesthe I/O device drive the data instead of the TigerSHARC.                   |
-| IOEN     | O/T (pu_0) | nc     | I/ODeviceOutput Enable. Enables the output buffers of anexternal I/O device for fly- by transactions between the device and external memory. Active on flyby transactions.                                                        |
+| Signal | Type | Term | Description |
+| - | - | - | - |
+| DMAR3-0 | I/A | epu | DMARequestPins.EnableexternalI/OdevicestorequestDMAservicesfromtheDSP. In response to DMARx, the DSP performs DMAtransfers according to theDMA channel's initialization. The DSP ignores DMArequests from uninitialized channels. |
+| IOWR | O/T (pu_0) | nc | I/O Write. WhenaDSPDMAchannelinitiates a flybymoderead transaction, the DSP asserts the IOWR signal during the data cycles. This assertion makes the I/O device sample the data instead of the TigerSHARC. |
+| IORD | O/T (pu_0) | nc | I/O Read. WhenaDSPDMAchannelinitiates a flyby modewrite transaction,theDSP asserts the IORDsignal during the data cycle. This assertionwiththeIOENmakesthe I/O device drive the data instead of the TigerSHARC. |
+| IOEN | O/T (pu_0) | nc | I/ODeviceOutput Enable. Enables the output buffers of anexternal I/O device for fly- by transactions between the device and external memory. Active on flyby transactions. |
 
-| Signal   | Type         | Term   | Description                                                                                                                                                                                                                                                                                                                                             |
-|----------|--------------|--------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MSSD3-0  | I/O/T (pu_0) | nc     | MemorySelect SDRAM. MSSD0, MSSD1, MSSD2, or MSSD3is asserted whenever the DSP accesses SDRAM memory space. MSSD3-0 are decoded memory address pins that are asserted whenever the DSP issues an SDRAM command cycle (access to ADDR31:30=0b01-exceptreservedspacesshowninFigure 3onPage 6). In amulti- processor system, the master DSP drives MSSD3-0. |
-| RAS      | I/O/T (pu_0) | nc     | Row Address Select. When sampled low, RAS indicates that a row address is valid in a read or write of SDRAM. In other SDRAM accesses, it defines the type of operation to execute according to SDRAM specification.                                                                                                                                     |
-| CAS      | I/O/T (pu_0) | nc     | Column Address Select. When sampled low, CAS indicates that a column address is valid in a read or write of SDRAM. In other SDRAM accesses, it defines the type of operation to execute according to the SDRAMspecification.                                                                                                                            |
-| LDQM     | O/T (pu_0)   | nc     | Low Word SDRAM Data Mask. When sampled high, three-states theSDRAMDQ buffers.LDQMis valid on SDRAMtransactions whenCASis asserted, and inactive on read transactions. On write transactions, LDQMis active when accessing an odd address word on a 64-bit memory bus to disable the write of the low word.                                              |
-| HDQM     | O/T (pu_0)   | nc     | High Word SDRAM Data Mask. When sampled high, three-states theSDRAMDQ buffers.HDQMisvalid onSDRAMtransactions whenCASisasserted,and inactiveon read transactions. On write transactions, HDQMis active when accessing an even address in word accesses or when memory is configured for a 32-bit bus to disable the write of the high word.             |
+| Signal | Type | Term | Description |
+| - | - | - | - |
+| MSSD3-0 | I/O/T (pu_0) | nc | MemorySelect SDRAM. MSSD0, MSSD1, MSSD2, or MSSD3is asserted whenever the DSP accesses SDRAM memory space. MSSD3-0 are decoded memory address pins that are asserted whenever the DSP issues an SDRAM command cycle (access to ADDR31:30=0b01-exceptreservedspacesshowninFigure 3onPage 6). In amulti- processor system, the master DSP drives MSSD3-0. |
+| RAS | I/O/T (pu_0) | nc | Row Address Select. When sampled low, RAS indicates that a row address is valid in a read or write of SDRAM. In other SDRAM accesses, it defines the type of operation to execute according to SDRAM specification. |
+| CAS | I/O/T (pu_0) | nc | Column Address Select. When sampled low, CAS indicates that a column address is valid in a read or write of SDRAM. In other SDRAM accesses, it defines the type of operation to execute according to the SDRAMspecification. |
+| LDQM | O/T (pu_0) | nc | Low Word SDRAM Data Mask. When sampled high, three-states theSDRAMDQ buffers.LDQMis valid on SDRAMtransactions whenCASis asserted, and inactive on read transactions. On write transactions, LDQMis active when accessing an odd address word on a 64-bit memory bus to disable the write of the low word. |
+| HDQM | O/T (pu_0) | nc | High Word SDRAM Data Mask. When sampled high, three-states theSDRAMDQ buffers.HDQMisvalid onSDRAMtransactions whenCASisasserted,and inactiveon read transactions. On write transactions, HDQMis active when accessing an even address in word accesses or when memory is configured for a 32-bit bus to disable the write of the high word. |
 
 I = input; A = asynchronous; O = output; OD = open-drain output; T = three-state; P = power supply; G = ground; pd = internal pull-down 5 k Ω ; pu = internal pull-up 5 k Ω ; pd\_0 = internal pull-down 5 k Ω on DSP ID = 0; pu\_0 =  internal pull-up 5 k Ω on DSP ID = 0; pu\_od\_0 =  internal pull-up 500 Ω on DSP ID = 0; pd\_m = internal pull-down 5 k Ω on DSP bus master; pu\_m = internal pull-up 5 k Ω on DSP bus master; pu\_ad = internal pull-up 40 k Ω . For more pull-down and pull-up information, see Electrical Characteristics on Page 22.
 
@@ -501,45 +501,45 @@ Term (termination of unused pins) column symbols: epd = external pull-down appro
 
 Table 8. Pin Definitions-External Port SDRAM Controller  (Continued)
 
-| Signal   | Type               | Term   | Description                                                                                                                                                                                                                                                                                                                                                                                                           |
-|----------|--------------------|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| SDA10    | O/T (pu_0)         | nc     | SDRAM Address Bit 10. Separate A10 signals enable SDRAMrefresh operation while the DSP executes non-SDRAM transactions.                                                                                                                                                                                                                                                                                               |
-| SDCKE    | I/O/T (pu_m/ pd_m) | nc     | SDRAMClock Enable. Activates the SDRAMclock forSDRAM self-refresh or suspend modes. A slave DSP in a multiprocessor system does not have the pull-up or pull- down. A master DSP (or ID = 0 in a single processor system) has a pull-up before granting the bus to the host, except when the SDRAM is put in self refresh mode. In self refresh mode, the master has a pull-down before granting the bus to the host. |
-| SDWE     | I/O/T (pu_0)       | nc     | SDRAM Write Enable. When sampled low while CAS is active,SDWE indicates an SDRAM write access. When sampled high while CAS is active, SDWE indicates an SDRAMreadaccess.InotherSDRAMaccesses,SDWEdefinesthetypeofoperationto execute according to SDRAM specification.                                                                                                                                                |
+| Signal | Type | Term | Description |
+| - | - | - | - |
+| SDA10 | O/T (pu_0) | nc | SDRAM Address Bit 10. Separate A10 signals enable SDRAMrefresh operation while the DSP executes non-SDRAM transactions. |
+| SDCKE | I/O/T (pu_m/ pd_m) | nc | SDRAMClock Enable. Activates the SDRAMclock forSDRAM self-refresh or suspend modes. A slave DSP in a multiprocessor system does not have the pull-up or pull- down. A master DSP (or ID = 0 in a single processor system) has a pull-up before granting the bus to the host, except when the SDRAM is put in self refresh mode. In self refresh mode, the master has a pull-down before granting the bus to the host. |
+| SDWE | I/O/T (pu_0) | nc | SDRAM Write Enable. When sampled low while CAS is active,SDWE indicates an SDRAM write access. When sampled high while CAS is active, SDWE indicates an SDRAMreadaccess.InotherSDRAMaccesses,SDWEdefinesthetypeofoperationto execute according to SDRAM specification. |
 
-| Signal   | Type        | Term         | Description                                                                                                                                                                        |
-|----------|-------------|--------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| EMU      | O/OD        | nc 1         | Emulation. Connected to the DSP's JTAG emulator target board connector only.                                                                                                       |
-| TCK      | I           | epd or epu 1 | Test Clock (JTAG). Provides an asynchronous clock for JTAG scan.                                                                                                                   |
-| TDI      | I (pu_ad)   | nc 1         | Test Data Input (JTAG). A serial data input of the scan path.                                                                                                                      |
-| TDO      | O/T         | nc 1         | Test Data Output (JTAG). A serial data output of the scan path.                                                                                                                    |
-| TMS      | I (pu_ad)   | nc 1         | Test Mode Select (JTAG). Used to control the test state machine.                                                                                                                   |
-| TRST     | I/A (pu_ad) | na           | Test Reset (JTAG). Resets the test statemachine.TRSTmustbeassertedor pulsed low after power-up for proper device operation. For more information, see Reset and Booting on Page 9. |
+| Signal | Type | Term | Description |
+| - | - | - | - |
+| EMU | O/OD | nc 1 | Emulation. Connected to the DSP's JTAG emulator target board connector only. |
+| TCK | I | epd or epu 1 | Test Clock (JTAG). Provides an asynchronous clock for JTAG scan. |
+| TDI | I (pu_ad) | nc 1 | Test Data Input (JTAG). A serial data input of the scan path. |
+| TDO | O/T | nc 1 | Test Data Output (JTAG). A serial data output of the scan path. |
+| TMS | I (pu_ad) | nc 1 | Test Mode Select (JTAG). Used to control the test state machine. |
+| TRST | I/A (pu_ad) | na | Test Reset (JTAG). Resets the test statemachine.TRSTmustbeassertedor pulsed low after power-up for proper device operation. For more information, see Reset and Booting on Page 9. |
 
 Table 9. Pin Definitions-JTAG Port I = input; A = asynchronous; O = output; OD = open-drain output; T = three-state; P = power supply; G = ground; pd = internal pull-down 5 k Ω ; pu = internal pull-up 5 k Ω ; pd\_0 = internal pull-down 5 k Ω on DSP ID = 0; pu\_0 =  internal pull-up 5 k Ω on DSP ID = 0; pu\_od\_0 =  internal pull-up 500 Ω on DSP ID = 0; pd\_m = internal pull-down 5 k Ω on DSP bus master; pu\_m = internal pull-up 5 k Ω on DSP bus master; pu\_ad = internal pull-up 40 k Ω . For more pull-down and pull-up information, see Electrical Characteristics on Page 22. Term (termination of unused pins) column symbols: epd = external pull-down approximately 5 k Ω to VSS; epu = external pull-up approximately 5 k Ω to V DD\_IO , nc = not connected; na = not applicable (always used); VDD\_IO = connect directly to VDD\_IO; VSS = connect directly to VSS 1 See the reference on Page 11 to the JTAG emulation technical reference EE-68. I = input; A = asynchronous; O = output; OD = open-drain output; T = three-state; P = power supply; G = ground; pd = internal pull-down 5 k Ω ; pu = internal pull-up 5 k Ω ; pd\_0 = internal pull-down 5 k Ω on DSP ID = 0; pu\_0 =  internal pull-up 5 k Ω on DSP ID = 0; pu\_od\_0 =  internal pull-up 500 Ω on DSP ID = 0; pd\_m = internal pull-down 5 k Ω on DSP bus master; pu\_m = internal pull-up 5 k Ω on DSP bus master; pu\_ad = internal pull-up 40 k Ω . For more pull-down and pull-up information, see Electrical Characteristics on Page 22. Term (termination of unused pins) column symbols: epd = external pull-down approximately 5 k Ω to VSS; epu = external pull-up approximately 5 k Ω to V DD\_IO , nc = not connected; na = not applicable (always used); VDD\_IO = connect directly to VDD\_IO; VSS = connect directly to VSS OBSOLETE
 
 Table 10. Pin Definitions-Flags, Interrupts, and Timer
 
-| Signal   | Type       | Term   | Description                                                                                                                                                                                                                                                        |
-|----------|------------|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| FLAG3-0  | I/O/A (pu) | nc     | FLAG pins. Bidirectional input/output pins can be used as program conditions. Each pin can be configured individually for input or for output. FLAG3-0 are inputs after power-up and reset.                                                                        |
-| IRQ3-0   | I/A (pu)   | nc     | InterruptRequest.Whenasserted,theDSPgeneratesaninterrupt.EachoftheIRQ3-0pins canbeindependentlysetforedge-triggeredorlevel-sensitiveoperation.Afterreset,these pins are disabled unless the IRQ3-0 strap option and interrupt vectors are initialized for booting. |
-| TMR0E    | O          | na     | Timer 0 expires. This output pulses whenever timer 0 expires. At reset, this is a strap pin. For more information, see Table 16 on Page 20.                                                                                                                        |
+| Signal | Type | Term | Description |
+| - | - | - | - |
+| FLAG3-0 | I/O/A (pu) | nc | FLAG pins. Bidirectional input/output pins can be used as program conditions. Each pin can be configured individually for input or for output. FLAG3-0 are inputs after power-up and reset. |
+| IRQ3-0 | I/A (pu) | nc | InterruptRequest.Whenasserted,theDSPgeneratesaninterrupt.EachoftheIRQ3-0pins canbeindependentlysetforedge-triggeredorlevel-sensitiveoperation.Afterreset,these pins are disabled unless the IRQ3-0 strap option and interrupt vectors are initialized for booting. |
+| TMR0E | O | na | Timer 0 expires. This output pulses whenever timer 0 expires. At reset, this is a strap pin. For more information, see Table 16 on Page 20. |
 
-| Signal     | Type     | Term    | Description                                                                                                                                                                                                                                                                                                  |
-|------------|----------|---------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| LxDATO3-0P | O        | nc      | Link Ports 3-0 Data 3-0 Transmit LVDS P                                                                                                                                                                                                                                                                      |
-| LxDATO3-0N | O        | nc      | Link Ports 3-0 Data 3-0 Transmit LVDSN                                                                                                                                                                                                                                                                       |
-| LxCLKOUTP  | O        | nc      | Link Ports 3-0 Transmit Clock LVDS P                                                                                                                                                                                                                                                                         |
-| LxCLKOUTN  | O        | nc      | Link Ports 3-0 Transmit Clock LVDSN                                                                                                                                                                                                                                                                          |
-| LxACKI     | I (pd)   | nc      | Link Ports 3-0 Receive Acknowledge. Using this signal, the receiver indicates to the transmitter that it may continue the transmission.                                                                                                                                                                      |
-| LxBCMPO    | O(pu)    | nc      | Link Ports3-0 Block Completion.Whenthetransmission is executed using DMA,this signal indicates to the receiver that the transmitted block is completed. The pull-up resistorispresentonL0BCMPOonly.Atreset,theL1BCMPO,L2BCMPO,andL3BCMPO pins are strap pins. For more information, see Table 16 on Page 20. |
-| LxDATI3-0P | I        | V DD_IO | Link Ports 3-0 Data 3-0 Receive LVDS P                                                                                                                                                                                                                                                                       |
-| LxDATI3-0N | I        | V DD_IO | Link Ports 3-0 Data 3-0 Receive LVDSN                                                                                                                                                                                                                                                                        |
-| LxCLKINP   | I/A      | V DD_IO | Link Ports 3-0 Receive Clock LVDS P                                                                                                                                                                                                                                                                          |
-| LxCLKINN   | I/A      | V DD_IO | Link Ports 3-0 Receive Clock LVDSN                                                                                                                                                                                                                                                                           |
-| LxACKO     | O        | nc      | Link Ports 3-0 Transmit Acknowledge. Using this signal, the receiver indicates to the transmitter that it may continue the transmission.                                                                                                                                                                     |
-| LxBCMPI    | I (pd_l) | V SS    | Link Ports 3-0 Block Completion. When the reception is executed using DMA, this signal indicates to the receiver that the transmitted block is completed.                                                                                                                                                    |
+| Signal | Type | Term | Description |
+| - | - | - | - |
+| LxDATO3-0P | O | nc | Link Ports 3-0 Data 3-0 Transmit LVDS P |
+| LxDATO3-0N | O | nc | Link Ports 3-0 Data 3-0 Transmit LVDSN |
+| LxCLKOUTP | O | nc | Link Ports 3-0 Transmit Clock LVDS P |
+| LxCLKOUTN | O | nc | Link Ports 3-0 Transmit Clock LVDSN |
+| LxACKI | I (pd) | nc | Link Ports 3-0 Receive Acknowledge. Using this signal, the receiver indicates to the transmitter that it may continue the transmission. |
+| LxBCMPO | O(pu) | nc | Link Ports3-0 Block Completion.Whenthetransmission is executed using DMA,this signal indicates to the receiver that the transmitted block is completed. The pull-up resistorispresentonL0BCMPOonly.Atreset,theL1BCMPO,L2BCMPO,andL3BCMPO pins are strap pins. For more information, see Table 16 on Page 20. |
+| LxDATI3-0P | I | V DD_IO | Link Ports 3-0 Data 3-0 Receive LVDS P |
+| LxDATI3-0N | I | V DD_IO | Link Ports 3-0 Data 3-0 Receive LVDSN |
+| LxCLKINP | I/A | V DD_IO | Link Ports 3-0 Receive Clock LVDS P |
+| LxCLKINN | I/A | V DD_IO | Link Ports 3-0 Receive Clock LVDSN |
+| LxACKO | O | nc | Link Ports 3-0 Transmit Acknowledge. Using this signal, the receiver indicates to the transmitter that it may continue the transmission. |
+| LxBCMPI | I (pd_l) | V SS | Link Ports 3-0 Block Completion. When the reception is executed using DMA, this signal indicates to the receiver that the transmitted block is completed. |
 
 Term (termination of unused pins) column symbols: epd = external pull-down approximately 5 k Ω to VSS; epu = external pull-up approximately 5 k Ω to V DD\_IO , nc = not connected; na = not applicable (always used); VDD\_IO = connect directly to VDD\_IO; VSS = connect directly to VSS
 
@@ -551,44 +551,44 @@ I = input; A = asynchronous; O = output; OD = open-drain output; T = three-state
 
 Table 12. Pin Definitions-Impedance Control, Drive Strength Control, and Regulator Enable
 
-| Signal                  | Type          | Term   | Description                                                                                                                                                                                                                                                                                                                                                                                                                             |
-|-------------------------|---------------|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| CONTROLIMP0 CONTROLIMP1 | I (pd) I (pu) | na na  | Impedance Control. As shown in Table 13, the CONTROLIMP1-0 pins select between normal driver mode and A/D driver mode. Whenusing normal mode(recommended), the output drive strength is set relative to maximum drive strength according to Table 14. When using A/D mode, the resistance control operates in the analog mode, where drive strength is continuously controlled to match a specific line impedance as shown in Table 14. |
-| DS2, DS1                | I (pu) I (pd) | na     | Digital DriveStrengthSelection.SelectedasshowninTable 14. For drive strength calcu- lation,seeOutput DriveCurrentsonPage 36. Thedrive strength for somepinsispreset, not controlled by the DS2-0 pins. The pins that are always at drive strength 7 (100%) include:CPA,DPA,TDO,EMU,andRST_OUT.ThedrivestrengthfortheACKpinisalways x2 drive strength 7 (100%).                                                                          |
-| ENEDREG                 | I (pu)        | V SS   | Connect the ENEDREG pin to V SS . Connect the V DD_DRAM pins to a properly decoupled DRAMpower supply.                                                                                                                                                                                                                                                                                                                                  |
+| Signal | Type | Term | Description |
+| - | - | - | - |
+| CONTROLIMP0 CONTROLIMP1 | I (pd) I (pu) | na na | Impedance Control. As shown in Table 13, the CONTROLIMP1-0 pins select between normal driver mode and A/D driver mode. Whenusing normal mode(recommended), the output drive strength is set relative to maximum drive strength according to Table 14. When using A/D mode, the resistance control operates in the analog mode, where drive strength is continuously controlled to match a specific line impedance as shown in Table 14. |
+| DS2, DS1 | I (pu) I (pd) | na | Digital DriveStrengthSelection.SelectedasshowninTable 14. For drive strength calcu- lation,seeOutput DriveCurrentsonPage 36. Thedrive strength for somepinsispreset, not controlled by the DS2-0 pins. The pins that are always at drive strength 7 (100%) include:CPA,DPA,TDO,EMU,andRST_OUT.ThedrivestrengthfortheACKpinisalways x2 drive strength 7 (100%). |
+| ENEDREG | I (pu) | V SS | Connect the ENEDREG pin to V SS . Connect the V DD_DRAM pins to a properly decoupled DRAMpower supply. |
 
-| CONTROLIMP1-0    | DriverMode   |
-|------------------|--------------|
-| 00 (recommended) | Normal       |
-| 01               | Reserved     |
-| 10 (default)     | A/D Mode     |
-| 11               | Reserved     |
+| CONTROLIMP1-0 | DriverMode |
+| - | - |
+| 00 (recommended) | Normal |
+| 01 | Reserved |
+| 10 (default) | A/D Mode |
+| 11 | Reserved |
 
-| DS2-0 Pins    | Drive Strength 1   | Output Impedance 2   |
-|---------------|--------------------|----------------------|
-| 000           | Strength 0 (11.1%) | 26 Ω                 |
-| 001           | Strength 1 (23.8%) | 32 Ω                 |
-| 010           | Strength 2 (36.5%) | 40 Ω                 |
-| 011           | Strength 3 (49.2%) | 50 Ω                 |
-| 100           | Strength 4 (61.9%) | 62 Ω                 |
-| 101 (default) | Strength 5 (74.6%) | 70 Ω                 |
-| 110           | Strength 6 (87.3%) | 96 Ω                 |
-| 111           | Strength 7 (100%)  | 120 Ω                |
+| DS2-0 Pins | Drive Strength 1 | Output Impedance 2 |
+| - | - | - |
+| 000 | Strength 0 (11.1%) | 26 Ω |
+| 001 | Strength 1 (23.8%) | 32 Ω |
+| 010 | Strength 2 (36.5%) | 40 Ω |
+| 011 | Strength 3 (49.2%) | 50 Ω |
+| 100 | Strength 4 (61.9%) | 62 Ω |
+| 101 (default) | Strength 5 (74.6%) | 70 Ω |
+| 110 | Strength 6 (87.3%) | 96 Ω |
+| 111 | Strength 7 (100%) | 120 Ω |
 
 I = input; A = asynchronous; O = output; OD = open-drain output; T = three-state; P = power supply; G = ground; pd = internal pull-down 5 k Ω ; pu = internal pull-up 5 k Ω ; pd\_0 = internal pull-down 5 k Ω on DSP ID = 0; pu\_0 =  internal pull-up 5 k Ω on DSP ID = 0; pu\_od\_0 =  internal pull-up 500 Ω on DSP ID = 0; pd\_m = internal pull-down 5 k Ω on DSP bus master; pu\_m = internal pull-up 5 k Ω on DSP bus master; pu\_ad = internal pull-up 40 k Ω . For more pull-down and pull-up information, see Electrical Characteristics on Page 22. Term (termination of unused pins) column symbols: epd = external pull-down approximately 5 k Ω to VSS; epu = external pull-up approximately 5 k Ω to VDD\_IO, nc = not connected; na = not applicable (always used); VDD\_IO = connect directly to VDD\_IO; VSS = connect directly to VSS Table 13. Impedance Control Selection Table 14. Drive Strength/Output Impedance Selection 1 CONTROLIMP1 = 0, A/D mode disabled. 2 CONTROLIMP1 = 1, A/D mode enabled. OBSOLETE
 
 Table 15. Pin Definitions-Power, Ground, and Reference
 
-| Signal     | Type   | Term   | Description                                                                                                                                                                                                                                                                                                                                                                                                |
-|------------|--------|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| V DD       | P      | na     | V DD Pins for Internal Logic                                                                                                                                                                                                                                                                                                                                                                               |
-| V DD_A     | P      | na     | V DD Pins for Analog Circuits. Pay critical attention to bypassing this supply.                                                                                                                                                                                                                                                                                                                            |
-| V DD_IO    | P      | na     | V DD Pins for I/O Buffers                                                                                                                                                                                                                                                                                                                                                                                  |
-| V DD_DRAM  | P      | na     | V DD Pins for InternalDRAM                                                                                                                                                                                                                                                                                                                                                                                 |
-| V REF      | I      | na     | Reference voltage defines the trip point for all input buffers, except SCLK, RST_IN, POR_IN, IRQ3-0, FLAG3-0, DMAR3-0, ID2-0, CONTROLIMP1-0, LxDATO3-0P/N, LxCLKOUTP/N, LxDATI3-0P/N, LxCLKINP/N, TCK, TDI, TMS, and TRST. V REF can be connected to a power supply or set by a voltage divider circuit as shown in Figure 6. For more information, see Filtering Reference Voltage and Clocks on Page 10. |
-| SCLK_V REF | I      | na     | SystemClockReference. Connectthis pintoareferencevoltageasshowninFigure 7. For more information, see Filtering Reference Voltage and Clocks on Page 10.                                                                                                                                                                                                                                                    |
-| V SS       | G      | na     | Ground Pins                                                                                                                                                                                                                                                                                                                                                                                                |
-| NC         | -      | nc     | NoConnect.Donotconnectthesepinstoanything(nottoanysupply,signal,oreach other). These pins are reserved and must be left unconnected.                                                                                                                                                                                                                                                                       |
+| Signal | Type | Term | Description |
+| - | - | - | - |
+| V DD | P | na | V DD Pins for Internal Logic |
+| V DD_A | P | na | V DD Pins for Analog Circuits. Pay critical attention to bypassing this supply. |
+| V DD_IO | P | na | V DD Pins for I/O Buffers |
+| V DD_DRAM | P | na | V DD Pins for InternalDRAM |
+| V REF | I | na | Reference voltage defines the trip point for all input buffers, except SCLK, RST_IN, POR_IN, IRQ3-0, FLAG3-0, DMAR3-0, ID2-0, CONTROLIMP1-0, LxDATO3-0P/N, LxCLKOUTP/N, LxDATI3-0P/N, LxCLKINP/N, TCK, TDI, TMS, and TRST. V REF can be connected to a power supply or set by a voltage divider circuit as shown in Figure 6. For more information, see Filtering Reference Voltage and Clocks on Page 10. |
+| SCLK_V REF | I | na | SystemClockReference. Connectthis pintoareferencevoltageasshowninFigure 7. For more information, see Filtering Reference Voltage and Clocks on Page 10. |
+| V SS | G | na | Ground Pins |
+| NC | - | nc | NoConnect.Donotconnectthesepinstoanything(nottoanysupply,signal,oreach other). These pins are reserved and must be left unconnected. |
 
 I = input; A = asynchronous; O = output; OD = open-drain output; T = three-state; P = power supply; G = ground; pd = internal pull-down 5 k Ω ; pu = internal pull-up 5 k Ω ; pd\_0 = internal pull-down 5 k Ω on DSP ID = 0; pu\_0 =  internal pull-up 5 k Ω on DSP ID = 0; pu\_od\_0 =  internal pull-up 500 Ω on DSP ID = 0; pd\_m = internal pull-down 5 k Ω on DSP bus master; pu\_m = internal pull-up 5 k Ω on DSP bus master; pu\_ad = internal pull-up 40 k Ω . For more pull-down and pull-up information, see Electrical Characteristics on Page 22. Term (termination of unused pins) column symbols: epd = external pull-down approximately 5 k Ω to VSS; epu = external pull-up approximately 5 k Ω to VDD\_IO, nc = not connected; na = not applicable (always used); VDD\_IO = connect directly to VDD\_IO; VSS = connect directly to VSS OBSOLETE
 
@@ -600,15 +600,15 @@ Some pins have alternate functions at reset. Strap options set DSP operating mod
 
 Table 16. Pin Definitions-I/O Strap Pins
 
-| Signal      | Type (at Reset)   | OnPin…   | Description                                                                                                                                                                |
-|-------------|-------------------|----------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| EBOOT       | I (pd_0)          | BMS      | EPROM Boot 0 = boot from EPROM immediately after reset (default) 1 = idle after reset and wait for an external device to boot DSP through the external port or a link port |
-| IRQEN       | I (pd)            | BM       | Interrupt Enable 0 = disable and set IRQ3-0 interrupts to edge-sensitive after reset (default) 1=enableandsetIRQ3-0interruptstolevel-sensitive immediatelyafter reset      |
-| LINK_DWIDTH | I (pd)            | TMR0E    | Link Port Input Default Data Width 0 = 1-bit (default) 1 = 4-bit                                                                                                           |
-| SYS_REG_WE  | I (pd_0)          | BUSLOCK  | SYSCON and SDRCON Write Enable 0 = one-time writable after reset (default) 1 = always writable                                                                             |
-| TM1         | I (pu)            | L1BCMPO  | Test Mode 1. Do not overdrive default value during reset.                                                                                                                  |
-| TM2         | I (pu)            | L2BCMPO  | Test Mode 2. Do not overdrive default value during reset.                                                                                                                  |
-| TM3         | I (pu)            | L3BCMPO  | Test Mode 3. Do not overdrive default value during reset.                                                                                                                  |
+| Signal | Type (at Reset) | OnPin… | Description |
+| - | - | - | - |
+| EBOOT | I (pd_0) | BMS | EPROM Boot 0 = boot from EPROM immediately after reset (default) 1 = idle after reset and wait for an external device to boot DSP through the external port or a link port |
+| IRQEN | I (pd) | BM | Interrupt Enable 0 = disable and set IRQ3-0 interrupts to edge-sensitive after reset (default) 1=enableandsetIRQ3-0interruptstolevel-sensitive immediatelyafter reset |
+| LINK_DWIDTH | I (pd) | TMR0E | Link Port Input Default Data Width 0 = 1-bit (default) 1 = 4-bit |
+| SYS_REG_WE | I (pd_0) | BUSLOCK | SYSCON and SDRCON Write Enable 0 = one-time writable after reset (default) 1 = always writable |
+| TM1 | I (pu) | L1BCMPO | Test Mode 1. Do not overdrive default value during reset. |
+| TM2 | I (pu) | L2BCMPO | Test Mode 2. Do not overdrive default value during reset. |
+| TM3 | I (pu) | L3BCMPO | Test Mode 3. Do not overdrive default value during reset. |
 
 These strap pins have an internal pull-down resistor, pull-up resistor, or no-resistor (three-state) on each pin. The resistor type, which is connected to the I/O pad, depends on whether
 
@@ -618,15 +618,15 @@ RST\_IN is active (low) or if RST\_IN is deasserted (high).
 
 Table 17 shows the resistors that are enabled during active reset and during normal operation.
 
-| Pin     | RST_IN = 0   | RST_IN = 1   |
-|---------|--------------|--------------|
-| BMS     | (pd_0)       | (pu_0)       |
-| BM      | (pd)         | Driven       |
-| TMR0E   | (pd)         | Driven       |
-| BUSLOCK | (pd_0)       | (pu_0)       |
-| L1BCMPO | (pu)         | Driven       |
-| L2BCMPO | (pu)         | Driven       |
-| L3BCMPO | (pu)         | Driven       |
+| Pin | RST_IN = 0 | RST_IN = 1 |
+| - | - | - |
+| BMS | (pd_0) | (pu_0) |
+| BM | (pd) | Driven |
+| TMR0E | (pd) | Driven |
+| BUSLOCK | (pd_0) | (pu_0) |
+| L1BCMPO | (pu) | Driven |
+| L2BCMPO | (pu) | Driven |
+| L3BCMPO | (pu) | Driven |
 
 pd = internal pull-down 5 k Ω ; pu = internal pull-up 5 k Ω ;
 
@@ -642,22 +642,22 @@ Note that component specifications are subject to change without notice. For inf
 
 ## OPERATING CONDITIONS
 
-| Parameter   | Description                                  | Test Conditions                                     | Grade 1   | Min                         | Typ                         | Max                         | Unit   |
-|-------------|----------------------------------------------|-----------------------------------------------------|-----------|-----------------------------|-----------------------------|-----------------------------|--------|
-| V DD        | Internal Supply Voltage                      | @CCLK = 500MHz                                      | 050       | 1.00                        | 1.05                        | 1.10                        | V      |
-| V DD_A      | Analog Supply Voltage                        | @CCLK = 500MHz                                      | 050       | 1.00                        | 1.05                        | 1.10                        | V      |
-| V DD_IO     | I/O Supply Voltage                           |                                                     | (all)     | 2.38                        | 2.50                        | 2.63                        | V      |
-| V DD_DRAM   | Internal DRAMSupply Voltage                  | @CCLK = 500MHz                                      | 050       | 1.425                       | 1.500                       | 1.575                       | V      |
-| T CASE      | Case Operating Temperature                   |                                                     | A         | -40                         |                             | +85                         | °C     |
-| V IH1       | High Level Input Voltage 2, 3                | @V DD , V DD_IO = Max                               | (all)     | 1.7                         |                             | 3.63                        | V      |
-| V IH2       | High Level Input Voltage 3, 4                | @V DD , V DD_IO = Max                               | (all)     | 1.9                         |                             | 3.63                        | V      |
-| V IL        | Low Level Input Voltage 3, 5                 | @V DD , V DD_IO = Min                               | (all)     | -0.33                       |                             | +0.8                        | V      |
-| I DD        | V DD Supply Current, Typical Activity 6      | @CCLK = 500 MHz, V DD = 1.05 V, T CASE = 25 ° C     | 050       |                             | 2.06                        |                             | A      |
-| I DD_A      | V DD_A Supply Current, Typical Activity      | @CCLK = 500 MHz, V DD = 1.05 V, T CASE = 25 ° C     | 050       |                             | 20                          | 50                          | mA     |
-| I DD_IO     | V DD_IO Supply Current, Typical Activity 6   | @SCLK = 62.5 MHz, V DD_IO = 2.5 V, T CASE = 25 ° C  | (all)     |                             | 0.15                        |                             | A      |
-| I DD_DRAM   | V DD_DRAM Supply Current, Typical Activity 6 | @CCLK = 500 MHz, V DD_DRAM = 1.5 V, T CASE = 25 ° C | 050       |                             | 0.25                        | 0.40                        | A      |
-| V REF       | Voltage Reference                            |                                                     | (all)     | (V DD_IO × 0.56)±5%         | (V DD_IO × 0.56)±5%         | (V DD_IO × 0.56)±5%         | V      |
-| SCLK_V REF  | Voltage Reference                            |                                                     | (all)     | (V CLOCK _DRIVE × 0.56) ±5% | (V CLOCK _DRIVE × 0.56) ±5% | (V CLOCK _DRIVE × 0.56) ±5% | V      |
+| Parameter | Description | Test Conditions | Grade 1 | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - | - |
+| V DD | Internal Supply Voltage | @CCLK = 500MHz | 050 | 1.00 | 1.05 | 1.10 | V |
+| V DD_A | Analog Supply Voltage | @CCLK = 500MHz | 050 | 1.00 | 1.05 | 1.10 | V |
+| V DD_IO | I/O Supply Voltage |  | (all) | 2.38 | 2.50 | 2.63 | V |
+| V DD_DRAM | Internal DRAMSupply Voltage | @CCLK = 500MHz | 050 | 1.425 | 1.500 | 1.575 | V |
+| T CASE | Case Operating Temperature |  | A | -40 |  | +85 | °C |
+| V IH1 | High Level Input Voltage 2, 3 | @V DD , V DD_IO = Max | (all) | 1.7 |  | 3.63 | V |
+| V IH2 | High Level Input Voltage 3, 4 | @V DD , V DD_IO = Max | (all) | 1.9 |  | 3.63 | V |
+| V IL | Low Level Input Voltage 3, 5 | @V DD , V DD_IO = Min | (all) | -0.33 |  | +0.8 | V |
+| I DD | V DD Supply Current, Typical Activity 6 | @CCLK = 500 MHz, V DD = 1.05 V, T CASE = 25 ° C | 050 |  | 2.06 |  | A |
+| I DD_A | V DD_A Supply Current, Typical Activity | @CCLK = 500 MHz, V DD = 1.05 V, T CASE = 25 ° C | 050 |  | 20 | 50 | mA |
+| I DD_IO | V DD_IO Supply Current, Typical Activity 6 | @SCLK = 62.5 MHz, V DD_IO = 2.5 V, T CASE = 25 ° C | (all) |  | 0.15 |  | A |
+| I DD_DRAM | V DD_DRAM Supply Current, Typical Activity 6 | @CCLK = 500 MHz, V DD_DRAM = 1.5 V, T CASE = 25 ° C | 050 |  | 0.25 | 0.40 | A |
+| V REF | Voltage Reference |  | (all) | (V DD_IO × 0.56)±5% | (V DD_IO × 0.56)±5% | (V DD_IO × 0.56)±5% | V |
+| SCLK_V REF | Voltage Reference |  | (all) | (V CLOCK _DRIVE × 0.56) ±5% | (V CLOCK _DRIVE × 0.56) ±5% | (V CLOCK _DRIVE × 0.56) ±5% | V |
 
 1 Specifications vary for different grades (for example, SABP-060, SABP-050, SWBP-050). For more information on part grades, see Ordering Guide on Page 46. 2 VIH1 specification applies to input and bidirectional pins: SCLKRAT2-0, SCLK, ADDR31-0, DATA63-0, RD, WRL, WRH, ACK, BRST, BR7-0, BOFF, HBR, HBG, MSSD3-0, RAS, CAS, SDCKE, SDWE, TCK, FLAG3-0, DS2-0, ENEDREG. 3 Values represent dc case. During transitions, the inputs may overshoot or undershoot to the voltage shown in Table 18, based on the transient duty cycle. The dc case is equivalent to 100% duty cycle. 4 VIH2 specification applies to input and bidirectional pins: TDI, TMS, TRST, CIMP1-0, ID2-0, LxBCMPI, LxACKI, POR\_IN, RST\_IN, IRQ3-0, CPA, DPA, DMAR3-0. 5 Applies to input and bidirectional pins. 6 For details on internal and external power calculation issues, including other operating conditions, see the EE-170, Estimating Power for the ADSP-TS202S on the Analog Devices website. OBSOLETE
 
@@ -665,35 +665,35 @@ Note that component specifications are subject to change without notice. For inf
 
 Table 18. Maximum Duty Cycle for Input Transient Voltage
 
-|   V IN Max(V) 1 |   V IN Min (V) 1 | MaximumDuty Cycle 2   |
-|-----------------|------------------|-----------------------|
-|            3.63 |            -0.33 | 100%                  |
-|            3.64 |            -0.34 | 90%                   |
-|            3.7  |            -0.4  | 50%                   |
-|            3.78 |            -0.48 | 30%                   |
-|            3.86 |            -0.56 | 17%                   |
-|            3.93 |            -0.63 | 10%                   |
+| V IN Max(V) 1 | V IN Min (V) 1 | MaximumDuty Cycle 2 |
+| - | - | - |
+| 3.63 | -0.33 | 100% |
+| 3.64 | -0.34 | 90% |
+| 3.7 | -0.4 | 50% |
+| 3.78 | -0.48 | 30% |
+| 3.86 | -0.56 | 17% |
+| 3.93 | -0.63 | 10% |
 
 ## ELECTRICAL CHARACTERISTICS
 
-| Parameter   | Description                      | Test Conditions                           | Min   | Max   | Unit   |
-|-------------|----------------------------------|-------------------------------------------|-------|-------|--------|
-| V OH        | High Level Output Voltage 1      | @V DD_IO =Min, I OH =-2mA                 | 2.18  |       | V      |
-| V OL        | Low Level Output Voltage 1       | @V DD_IO =Min, I OL =4mA                  |       | 0.4   | V      |
-| I IH        | High Level Input Current         | @V DD_IO =Max, V IN =V IH Max             |       | 20    | µA     |
-| I IH_PU     | High Level Input Current         | @V DD_IO =Max, V IN =V IH Max             |       | 20    | µA     |
-| I IH_PD     | High Level Input Current         | @V DD_IO =Max, V IN =V DD_IO Max          | 0.3   | 0.76  | mA     |
-| I IH_PD_L   | High Level Input Current         | @V DD_IO =Max, V IN =V IH Max             | 30    | 76    | µA     |
-| I IL        | Low Level Input Current          | @V DD_IO =Max, V IN =0 V                  |       | 20    | µA     |
-| I IL_PU     | Low Level Input Current          | @V DD_IO =Max, V IN =0 V                  | 0.3   | 0.76  | mA     |
-| I IL_PU_AD  | Low Level Input Current          | @V DD_IO =Max, V IN =0 V                  | 30    | 100   | µA     |
-| I OZH       | Three-State Leakage Current High | @V DD_IO =Max, V IN =V IH Max             |       | 50    | µA     |
-| I OZH_PD    | Three-State Leakage Current High | @V DD_IO =Max, V IN =V DD_IO Max          | 0.3   | 0.76  | mA     |
-| I OZL       | Three-State Leakage Current Low  | @V DD_IO =Max, V IN =0 V                  |       | 20    | µA     |
-| I OZL_PU    | Three-State Leakage Current Low  | @V DD_IO =Max, V IN =0 V                  | 0.3   | 0.76  | mA     |
-| I OZL_PU_AD | Three-State Leakage Current Low  | @V DD_IO =Max, V IN =0 V                  | 30    | 100   | µA     |
-| I OZL_OD    | Three-State Leakage Current Low  | @V DD_IO =Max, V IN =0V                   | 4     | 7.6   | mA     |
-| C IN        | Input Capacitance 2, 3           | @f IN =1 MHz, T CASE =25 ° C, V IN =2.5 V |       | 3     | pF     |
+| Parameter | Description | Test Conditions | Min | Max | Unit |
+| - | - | - | - | - | - |
+| V OH | High Level Output Voltage 1 | @V DD_IO =Min, I OH =-2mA | 2.18 |  | V |
+| V OL | Low Level Output Voltage 1 | @V DD_IO =Min, I OL =4mA |  | 0.4 | V |
+| I IH | High Level Input Current | @V DD_IO =Max, V IN =V IH Max |  | 20 | µA |
+| I IH_PU | High Level Input Current | @V DD_IO =Max, V IN =V IH Max |  | 20 | µA |
+| I IH_PD | High Level Input Current | @V DD_IO =Max, V IN =V DD_IO Max | 0.3 | 0.76 | mA |
+| I IH_PD_L | High Level Input Current | @V DD_IO =Max, V IN =V IH Max | 30 | 76 | µA |
+| I IL | Low Level Input Current | @V DD_IO =Max, V IN =0 V |  | 20 | µA |
+| I IL_PU | Low Level Input Current | @V DD_IO =Max, V IN =0 V | 0.3 | 0.76 | mA |
+| I IL_PU_AD | Low Level Input Current | @V DD_IO =Max, V IN =0 V | 30 | 100 | µA |
+| I OZH | Three-State Leakage Current High | @V DD_IO =Max, V IN =V IH Max |  | 50 | µA |
+| I OZH_PD | Three-State Leakage Current High | @V DD_IO =Max, V IN =V DD_IO Max | 0.3 | 0.76 | mA |
+| I OZL | Three-State Leakage Current Low | @V DD_IO =Max, V IN =0 V |  | 20 | µA |
+| I OZL_PU | Three-State Leakage Current Low | @V DD_IO =Max, V IN =0 V | 0.3 | 0.76 | mA |
+| I OZL_PU_AD | Three-State Leakage Current Low | @V DD_IO =Max, V IN =0 V | 30 | 100 | µA |
+| I OZL_OD | Three-State Leakage Current Low | @V DD_IO =Max, V IN =0V | 4 | 7.6 | mA |
+| C IN | Input Capacitance 2, 3 | @f IN =1 MHz, T CASE =25 ° C, V IN =2.5 V |  | 3 | pF |
 
 OBSOLETE
 
@@ -713,16 +713,16 @@ The information presented in Figure 8 provide details about the package branding
 
 Table 19. Package Brand Information
 
-| Brand Key   | Field Description           |
-|-------------|-----------------------------|
-| t           | Temperature Range           |
-| pp          | Package Type                |
-| Z           | Lead Free Option (optional) |
-| ccc         | See Ordering Guide          |
-| LLLLLLLLL-L | Silicon Lot Number          |
-| R.R         | Silicon Revision            |
-| yyww        | Date Code                   |
-| vvvvvv      | Assembly Lot Code           |
+| Brand Key | Field Description |
+| - | - |
+| t | Temperature Range |
+| pp | Package Type |
+| Z | Lead Free Option (optional) |
+| ccc | See Ordering Guide |
+| LLLLLLLLL-L | Silicon Lot Number |
+| R.R | Silicon Revision |
+| yyww | Date Code |
+| vvvvvv | Assembly Lot Code |
 
 ## ESD SENSITIVITY
 
@@ -734,15 +734,15 @@ Stresses greater than those listed below may cause permanent damage to the devic
 
 ## Table 20. Absolute Maximum Ratings
 
-| Parameter                                   | Rating                   |
-|---------------------------------------------|--------------------------|
-| Internal (Core) Supply Voltage (V DD )      | -0.3 V to +1.4 V         |
-| Analog (PLL) Supply Voltage (V DD_A )       | -0.3 V to +1.4 V         |
-| External (I/O) Supply Voltage (V DD_IO )    | -0.3 V to +3.5 V         |
-| External (DRAM) Supply Voltage (V DD_DRAM ) | -0.3 V to +2.1 V         |
-| Input Voltage 1                             | -0.63 V to +3.93 V       |
-| Output Voltage Swing                        | -0.5 V to V DD_IO +0.5 V |
-| Storage Temperature Range                   | -65°C to +150°C          |
+| Parameter | Rating |
+| - | - |
+| Internal (Core) Supply Voltage (V DD ) | -0.3 V to +1.4 V |
+| Analog (PLL) Supply Voltage (V DD_A ) | -0.3 V to +1.4 V |
+| External (I/O) Supply Voltage (V DD_IO ) | -0.3 V to +3.5 V |
+| External (DRAM) Supply Voltage (V DD_DRAM ) | -0.3 V to +2.1 V |
+| Input Voltage 1 | -0.63 V to +3.93 V |
+| Output Voltage Swing | -0.5 V to V DD_IO +0.5 V |
+| Storage Temperature Range | -65°C to +150°C |
 
 Figure 8. Typical Package Brand 1 Applies to 10% transient duty cycle. For other duty cycles see Table 18. ESD (electrostatic  discharge)  sensitive  device. Charged devices and circuit boards can discharge without detection.  Although  this  product  features patented or proprietary circuitry, damage may occur on devices subjected to high energy ESD. Therefore, proper  ESD  precautions  should  be  take  to  avoid performance degradation or loss of functionality. OBSOLETE
 
@@ -756,16 +756,16 @@ The general ac timing data appears in Table 22 and Table 29. All ac specificatio
 
 The ac asynchronous timing data for the IRQ3-0, DMAR3-0, FLAG3-0, and TMR0E pins appears in Table 21.
 
-| Name      | Description       | Pulse Width Low(Min)   | Pulse Width High (Min)   |
-|-----------|-------------------|------------------------|--------------------------|
-| IRQ3-0 1  | Interrupt Request | 2 × t SCLK ns          | 2 × t SCLK ns            |
-| DMAR3-0   | DMARequest        | 2 × t SCLK ns          | 2 × t SCLK ns            |
-| FLAG3-0 2 | FLAG3-0 Input     | 2 × t SCLK ns          | 2 × t SCLK ns            |
-| TMR0E 3   | Timer 0 Expired   | 4 × t SCLK ns          |                          |
+| Name | Description | Pulse Width Low(Min) | Pulse Width High (Min) |
+| - | - | - | - |
+| IRQ3-0 1 | Interrupt Request | 2 × t SCLK ns | 2 × t SCLK ns |
+| DMAR3-0 | DMARequest | 2 × t SCLK ns | 2 × t SCLK ns |
+| FLAG3-0 2 | FLAG3-0 Input | 2 × t SCLK ns | 2 × t SCLK ns |
+| TMR0E 3 | Timer 0 Expired | 4 × t SCLK ns |  |
 
-| Parameter   | Description           |   Grade = 050 Min |   (500 Max | Unit   |
-|-------------|-----------------------|-------------------|------------|--------|
-| t CCLK 1    | Core Clock Cycle Time |                 2 |       12.5 | ns     |
+| Parameter | Description | Grade = 050 Min | (500 Max | Unit |
+| - | - | - | - | - |
+| t CCLK 1 | Core Clock Cycle Time | 2 | 12.5 | ns |
 
 <!-- image -->
 
@@ -773,23 +773,23 @@ General AC Timing Timing is measured on signals when they cross the 1.25 V level
 
 Table 23. Reference Clocks-System Clock (SCLK) Cycle Time
 
-|                |                                             | SCLKRAT = 4 × , 6 × , 8 × , 10 × , 12 ×   | SCLKRAT = 4 × , 6 × , 8 × , 10 × , 12 ×   | SCLKRAT=5 × , 7 ×   | SCLKRAT=5 × , 7 ×   |      |
-|----------------|---------------------------------------------|-------------------------------------------|-------------------------------------------|---------------------|---------------------|------|
-| Parameter      | Description                                 | Min                                       | Max                                       | Min                 | Max                 | Unit |
-| t SCLK 1, 2, 3 | System Clock Cycle Time                     | 8                                         | 50                                        | 8                   | 50                  | ns   |
-| t SCLKH        | System Clock Cycle High Time                | 0.40 × t SCLK                             | 0.60 × t SCLK                             | 0.45 × t SCLK       | 0.55 × t SCLK       | ns   |
-| t SCLKL        | System Clock Cycle Low Time                 | 0.40 × t SCLK                             | 0.60 × t SCLK                             | 0.45 × t SCLK       | 0.55 × t SCLK       | ns   |
-| t SCLKF        | System Clock Transition Time-Falling Edge 4 |                                           | 1.5                                       |                     | 1.5                 | ns   |
-| t SCLKR        | System Clock Transition Time-Rising Edge    |                                           | 1.5                                       |                     | 1.5                 | ns   |
-| t SCLKJ 5, 6   | System Clock Jitter Tolerance               |                                           | 500                                       |                     | 500                 | ps   |
+|  |  | SCLKRAT = 4 × , 6 × , 8 × , 10 × , 12 × | SCLKRAT = 4 × , 6 × , 8 × , 10 × , 12 × | SCLKRAT=5 × , 7 × | SCLKRAT=5 × , 7 × |  |
+| - | - | - | - | - | - | - |
+| Parameter | Description | Min | Max | Min | Max | Unit |
+| t SCLK 1, 2, 3 | System Clock Cycle Time | 8 | 50 | 8 | 50 | ns |
+| t SCLKH | System Clock Cycle High Time | 0.40 × t SCLK | 0.60 × t SCLK | 0.45 × t SCLK | 0.55 × t SCLK | ns |
+| t SCLKL | System Clock Cycle Low Time | 0.40 × t SCLK | 0.60 × t SCLK | 0.45 × t SCLK | 0.55 × t SCLK | ns |
+| t SCLKF | System Clock Transition Time-Falling Edge 4 |  | 1.5 |  | 1.5 | ns |
+| t SCLKR | System Clock Transition Time-Rising Edge |  | 1.5 |  | 1.5 | ns |
+| t SCLKJ 5, 6 | System Clock Jitter Tolerance |  | 500 |  | 500 | ps |
 
 <!-- image -->
 
-| Parameter   | Description                       | Min                         | Unit   |
-|-------------|-----------------------------------|-----------------------------|--------|
-| t TCK       | Test Clock (JTAG) Cycle Time      | Greater of 30 or t CCLK × 4 | ns     |
-| t TCKH      | Test Clock (JTAG) Cycle High Time | 12                          | ns     |
-| t TCKL      | Test Clock (JTAG) Cycle Low Time  | 12                          | ns     |
+| Parameter | Description | Min | Unit |
+| - | - | - | - |
+| t TCK | Test Clock (JTAG) Cycle Time | Greater of 30 or t CCLK × 4 | ns |
+| t TCKH | Test Clock (JTAG) Cycle High Time | 12 | ns |
+| t TCKL | Test Clock (JTAG) Cycle Low Time | 12 | ns |
 
 <!-- image -->
 
@@ -801,22 +801,22 @@ Table 23. Reference Clocks-System Clock (SCLK) Cycle Time
 
 ## Table 25. Power-Up Timing 1
 
-| Parameter                                                        | Min   | Max   | Unit   |
-|------------------------------------------------------------------|-------|-------|--------|
-| Timing Requirement                                               |       |       |        |
-| t VDD_DRAM V DD_DRAM Stable After V DD , V DD_A , V DD_IO Stable | >0    |       | ms     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Timing Requirement |  |  |  |
+| t VDD_DRAM V DD_DRAM Stable After V DD , V DD_A , V DD_IO Stable | >0 |  | ms |
 
 <!-- image -->
 
 ## Table 26. Power-Up Reset Timing
 
-| Parameter                | Min                                                                                                 | Max   | Unit   |
-|--------------------------|-----------------------------------------------------------------------------------------------------|-------|--------|
-| Timing Requirements      | Timing Requirements                                                                                 |       |        |
-| t RST_IN_PWR             | RST_IN Deasserted After V DD , V DD_A , V DD_IO , V DD_DRAM , SCLK, and Static/ Strap Pins Stable 2 |       | ms     |
-| t TRST_IN_PWR 1          | TRST Asserted During Power-Up Reset 100                                                             |       | ns     |
-| Switching Characteristic | Switching Characteristic                                                                            |       |        |
-| t RST_OUT_PWR            | RST_OUT Deasserted After RST_IN Deasserted 1.5                                                      |       | ms     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Timing Requirements | Timing Requirements |  |  |
+| t RST_IN_PWR | RST_IN Deasserted After V DD , V DD_A , V DD_IO , V DD_DRAM , SCLK, and Static/ Strap Pins Stable 2 |  | ms |
+| t TRST_IN_PWR 1 | TRST Asserted During Power-Up Reset 100 |  | ns |
+| Switching Characteristic | Switching Characteristic |  |  |
+| t RST_OUT_PWR | RST_OUT Deasserted After RST_IN Deasserted 1.5 |  | ms |
 
 <!-- image -->
 
@@ -824,20 +824,20 @@ Figure 12. Power-Up Timing Figure 13. Power-Up Reset Timing OBSOLETE
 
 Table 27. Normal Reset Timing
 
-| Parameter                | Min                                        | Max   | Unit   |
-|--------------------------|--------------------------------------------|-------|--------|
-| Timing Requirements      |                                            |       |        |
-| t RST_IN                 | RST_IN Asserted                            | 2     | ms     |
-| t STRAP                  | RST_IN Deasserted After Strap Pins Stable  | 1.5   | ms     |
-| Switching Characteristic |                                            |       |        |
-| t RST_OUT                | RST_OUT Deasserted After RST_IN Deasserted | 1.5   | ms     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Timing Requirements |  |  |  |
+| t RST_IN | RST_IN Asserted | 2 | ms |
+| t STRAP | RST_IN Deasserted After Strap Pins Stable | 1.5 | ms |
+| Switching Characteristic |  |  |  |
+| t RST_OUT | RST_OUT Deasserted After RST_IN Deasserted | 1.5 | ms |
 
 <!-- image -->
 
-| Parameter                        | Min   | Max   | Unit   |
-|----------------------------------|-------|-------|--------|
-| Timing Requirement               |       |       |        |
-| t REF On-chip DRAMRefresh Period |       | 1.56  | µ s    |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Timing Requirement |  |  |  |
+| t REF On-chip DRAMRefresh Period |  | 1.56 | µ s |
 
 Figure 14. Normal Reset Timing Table 28. On-Chip DRAM Refresh 1 1 For more information on setting the refresh rate for the on-chip DRAM, refer to the ADSP-TS201 TigerSHARC Processor Programming Reference . OBSOLETE
 
@@ -849,49 +849,49 @@ Table 29. AC Signal Specifications
 
 ## (All values in this table are in nanoseconds.)
 
-| Name            | Description                               | Input Setup (Min)   | Input Hold (Min)   | Output Valid (Max)   | Output Hold (Min)   | Output Enable (Min) 1   | Output Disable (Max) 1   | Reference Clock   |
-|-----------------|-------------------------------------------|---------------------|--------------------|----------------------|---------------------|-------------------------|--------------------------|-------------------|
-| ADDR31-0        | External Address Bus                      | 1.5                 | 0.5                | 4.0                  | 1.0                 | 1.15                    | 2.0                      | SCLK              |
-| DATA63-0        | External Data Bus                         | 1.5                 | 0.5                | 4.0                  | 1.0                 | 1.15                    | 2.0                      | SCLK              |
-| MSH             | Memory Select HOST Line                   | -                   | -                  | 4.0                  | 1.0                 | 1.15                    | 2.0                      | SCLK              |
-| MSSD3-0         | Memory Select SDRAM Lines                 | 1.5                 | 0.5                | 4.0                  | 1.0                 | 1.0                     | 2.0                      | SCLK              |
-| MS1-0           | Memory Select for Static Blocks           | -                   | -                  | 4.0                  | 1.0                 | 1.15                    | 2.0                      | SCLK              |
-| RD              | Memory Read                               | 1.5                 | 0.5                | 4.0                  | 1.0                 | 1.15                    | 2.0                      | SCLK              |
-| WRL             | Write Low Word                            | 1.5                 | 0.5                | 4.0                  | 1.0                 | 1.15                    | 2.0                      | SCLK              |
-| WRH             | Write High Word                           | 1.5                 | 0.5                | 4.0                  | 1.0                 | 1.15                    | 2.0                      | SCLK              |
-| ACK             | Acknowledge for Data High to Low          | 1.5                 | 0.5                | 3.6                  | 1.0                 | 1.15                    | 2.0                      | SCLK              |
-|                 | Acknowledge for Data Low to High OBSOLETE | 1.5                 | 0.5                | 4.2                  | 0.9                 | 1.15                    | 2.0                      | SCLK              |
-| SDCKE           | SDRAM Clock Enable                        | 1.5                 | 0.5                | 4.0                  | 1.0                 | 1.15                    | 2.0                      | SCLK              |
-| RAS             | Row Address Select                        | 1.5                 | 0.5                | 4.0                  | 1.0                 | 1.15                    | 2.0                      | SCLK              |
-| CAS             | Column Address Select                     | 1.5                 | 0.5                | 4.0                  | 1.0                 | 1.15                    | 2.0                      | SCLK              |
-| SDWE            | SDRAM Write Enable                        | 1.5                 | 0.5                | 4.0                  | 1.0                 | 1.15                    | 2.0                      | SCLK              |
-| LDQM            | Low Word SDRAM Data Mask                  | -                   | -                  | 4.0                  | 1.0                 | 1.15                    | 2.0                      | SCLK              |
-| HDQM            | High Word SDRAM Data Mask                 | -                   | -                  | 4.0                  | 1.0                 | 1.15                    | 2.0                      | SCLK              |
-| SDA10           | SDRAM ADDR10                              | -                   | -                  | 4.0                  | 1.0                 | 1.15                    | 2.0                      | SCLK              |
-| HBR             | Host Bus Request                          | 1.5                 | 0.5                | -                    | -                   | -                       | -                        | SCLK              |
-| HBG             | Host Bus Grant                            | 1.5                 | 0.5                | 4.0                  | 1.0                 | 1.15                    | 2.0                      | SCLK              |
-| BOFF            | Back Off Request                          | 1.5                 | 0.5                | -                    | -                   | -                       | -                        | SCLK              |
-| BUSLOCK         | Bus Lock                                  | -                   | -                  | 4.0                  | 1.0                 | 1.15                    | 2.0                      | SCLK              |
-| BRST            | Burst Pin                                 | 1.5                 | 0.5                | 4.0                  | 1.0                 | 1.15                    | 2.0                      | SCLK              |
-| BR7-0           | Multiprocessing Bus Request Pins          | 1.5                 | 0.5                | 4.0                  | 1.0                 | -                       | -                        | SCLK              |
-| BM              | Bus Master Debug Aid Only                 | -                   | -                  | 4.0                  | 1.0                 | -                       | -                        | SCLK              |
-| IORD            | I/O Read Pin                              | -                   | -                  | 4.0                  | 1.0                 | 1.0                     | 2.0                      | SCLK              |
-| IOWR            | I/O Write Pin                             | -                   | -                  | 4.0                  | 1.0                 | 1.15                    | 2.0                      | SCLK              |
-| IOEN            | I/O Enable Pin                            | -                   | -                  | 4.0                  | 1.0                 | 1.15                    | 2.0                      | SCLK              |
-| CPA             | Core Priority Access High to Low          | 1.5                 | 0.5                | 4.0                  | 1.0                 | 0.75                    | 2.0                      | SCLK              |
-|                 | Core Priority Access Low to High          | 1.5                 | 0.5                | 29.5                 | 2.0                 | 0.75                    | 2.0                      | SCLK              |
-| DPA             | DMAPriority Access High to Low            | 1.5                 | 0.5                | 4.0                  | 1.0                 | 0.75                    | 2.0                      | SCLK              |
-|                 | DMAPriority Access Low to High            | 1.5                 | 0.5                | 29.5                 | 2.0                 | 0.75                    | 2.0                      | SCLK              |
-| BMS             | Boot Memory Select                        | -                   | -                  | 4.0                  | 1.0                 | 1.15                    | 2.0                      | SCLK              |
-| FLAG3-0 2       | FLAG Pins                                 | -                   | -                  | 4.0                  | 1.0                 | 1.15                    | 2.0                      | SCLK              |
-| RST_IN 3, 4     | Global Reset Pin                          | 1.5                 | 2.5                | -                    | -                   | -                       | -                        | SCLK 5            |
-| TMS             | Test Mode Select (JTAG)                   | 1.5                 | 0.5                | -                    | -                   | -                       | -                        | TCK               |
-| TDI             | Test Data Input (JTAG)                    | 1.5                 | 0.5                | -                    | -                   | -                       | -                        | TCK               |
-| TDO             | Test Data Output (JTAG)                   | -                   | -                  | 4.0                  | 1.0                 | 0.75                    | 2.0                      | TCK 6             |
-| TRST 3, 4       | Test Reset (JTAG)                         | 1.5                 | 0.5                | -                    | -                   | -                       | -                        | TCK               |
-| EMU 7           | Emulation High to Low                     | -                   | -                  | 5.5                  | 2.0                 | 1.15                    | 4.0                      | TCK or SCLK       |
-| ID2-0 8         | Static Pins-Must Be Constant              | -                   | -                  | -                    | -                   | -                       | -                        | -                 |
-| CONTROLIMP1-0 8 | Static Pins-Must Be Constant              | -                   | -                  | -                    | -                   | -                       | -                        | -                 |
+| Name | Description | Input Setup (Min) | Input Hold (Min) | Output Valid (Max) | Output Hold (Min) | Output Enable (Min) 1 | Output Disable (Max) 1 | Reference Clock |
+| - | - | - | - | - | - | - | - | - |
+| ADDR31-0 | External Address Bus | 1.5 | 0.5 | 4.0 | 1.0 | 1.15 | 2.0 | SCLK |
+| DATA63-0 | External Data Bus | 1.5 | 0.5 | 4.0 | 1.0 | 1.15 | 2.0 | SCLK |
+| MSH | Memory Select HOST Line | - | - | 4.0 | 1.0 | 1.15 | 2.0 | SCLK |
+| MSSD3-0 | Memory Select SDRAM Lines | 1.5 | 0.5 | 4.0 | 1.0 | 1.0 | 2.0 | SCLK |
+| MS1-0 | Memory Select for Static Blocks | - | - | 4.0 | 1.0 | 1.15 | 2.0 | SCLK |
+| RD | Memory Read | 1.5 | 0.5 | 4.0 | 1.0 | 1.15 | 2.0 | SCLK |
+| WRL | Write Low Word | 1.5 | 0.5 | 4.0 | 1.0 | 1.15 | 2.0 | SCLK |
+| WRH | Write High Word | 1.5 | 0.5 | 4.0 | 1.0 | 1.15 | 2.0 | SCLK |
+| ACK | Acknowledge for Data High to Low | 1.5 | 0.5 | 3.6 | 1.0 | 1.15 | 2.0 | SCLK |
+|  | Acknowledge for Data Low to High OBSOLETE | 1.5 | 0.5 | 4.2 | 0.9 | 1.15 | 2.0 | SCLK |
+| SDCKE | SDRAM Clock Enable | 1.5 | 0.5 | 4.0 | 1.0 | 1.15 | 2.0 | SCLK |
+| RAS | Row Address Select | 1.5 | 0.5 | 4.0 | 1.0 | 1.15 | 2.0 | SCLK |
+| CAS | Column Address Select | 1.5 | 0.5 | 4.0 | 1.0 | 1.15 | 2.0 | SCLK |
+| SDWE | SDRAM Write Enable | 1.5 | 0.5 | 4.0 | 1.0 | 1.15 | 2.0 | SCLK |
+| LDQM | Low Word SDRAM Data Mask | - | - | 4.0 | 1.0 | 1.15 | 2.0 | SCLK |
+| HDQM | High Word SDRAM Data Mask | - | - | 4.0 | 1.0 | 1.15 | 2.0 | SCLK |
+| SDA10 | SDRAM ADDR10 | - | - | 4.0 | 1.0 | 1.15 | 2.0 | SCLK |
+| HBR | Host Bus Request | 1.5 | 0.5 | - | - | - | - | SCLK |
+| HBG | Host Bus Grant | 1.5 | 0.5 | 4.0 | 1.0 | 1.15 | 2.0 | SCLK |
+| BOFF | Back Off Request | 1.5 | 0.5 | - | - | - | - | SCLK |
+| BUSLOCK | Bus Lock | - | - | 4.0 | 1.0 | 1.15 | 2.0 | SCLK |
+| BRST | Burst Pin | 1.5 | 0.5 | 4.0 | 1.0 | 1.15 | 2.0 | SCLK |
+| BR7-0 | Multiprocessing Bus Request Pins | 1.5 | 0.5 | 4.0 | 1.0 | - | - | SCLK |
+| BM | Bus Master Debug Aid Only | - | - | 4.0 | 1.0 | - | - | SCLK |
+| IORD | I/O Read Pin | - | - | 4.0 | 1.0 | 1.0 | 2.0 | SCLK |
+| IOWR | I/O Write Pin | - | - | 4.0 | 1.0 | 1.15 | 2.0 | SCLK |
+| IOEN | I/O Enable Pin | - | - | 4.0 | 1.0 | 1.15 | 2.0 | SCLK |
+| CPA | Core Priority Access High to Low | 1.5 | 0.5 | 4.0 | 1.0 | 0.75 | 2.0 | SCLK |
+|  | Core Priority Access Low to High | 1.5 | 0.5 | 29.5 | 2.0 | 0.75 | 2.0 | SCLK |
+| DPA | DMAPriority Access High to Low | 1.5 | 0.5 | 4.0 | 1.0 | 0.75 | 2.0 | SCLK |
+|  | DMAPriority Access Low to High | 1.5 | 0.5 | 29.5 | 2.0 | 0.75 | 2.0 | SCLK |
+| BMS | Boot Memory Select | - | - | 4.0 | 1.0 | 1.15 | 2.0 | SCLK |
+| FLAG3-0 2 | FLAG Pins | - | - | 4.0 | 1.0 | 1.15 | 2.0 | SCLK |
+| RST_IN 3, 4 | Global Reset Pin | 1.5 | 2.5 | - | - | - | - | SCLK 5 |
+| TMS | Test Mode Select (JTAG) | 1.5 | 0.5 | - | - | - | - | TCK |
+| TDI | Test Data Input (JTAG) | 1.5 | 0.5 | - | - | - | - | TCK |
+| TDO | Test Data Output (JTAG) | - | - | 4.0 | 1.0 | 0.75 | 2.0 | TCK 6 |
+| TRST 3, 4 | Test Reset (JTAG) | 1.5 | 0.5 | - | - | - | - | TCK |
+| EMU 7 | Emulation High to Low | - | - | 5.5 | 2.0 | 1.15 | 4.0 | TCK or SCLK |
+| ID2-0 8 | Static Pins-Must Be Constant | - | - | - | - | - | - | - |
+| CONTROLIMP1-0 8 | Static Pins-Must Be Constant | - | - | - | - | - | - | - |
 
 ## Table 29. AC Signal Specifications  (Continued)
 
@@ -901,13 +901,13 @@ Table 29. AC Signal Specifications
 
 Figure 15. General AC Parameters Timing
 
-| Name            | Description                           | Input Setup (Min)   | Input Hold (Min)   | Output Valid (Max)   | Output Hold (Min)   | Output Enable (Min) 1   | Output Disable (Max) 1   | Reference Clock   |
-|-----------------|---------------------------------------|---------------------|--------------------|----------------------|---------------------|-------------------------|--------------------------|-------------------|
-| DS2-0 8         | Static Pins-Must Be Constant          | -                   | -                  | -                    | -                   | -                       | -                        | -                 |
-| SCLKRAT2-0 8    | Static Pins-Must Be Constant          | -                   | -                  | -                    | -                   | -                       | -                        | -                 |
-| ENEDREG         | Static Pins-Must Be Connected to V SS | -                   | -                  | -                    | -                   | -                       | -                        | -                 |
-| STRAP SYS 9, 10 | Strap Pins                            | 1.5                 | 0.5                | -                    | -                   | -                       | -                        | SCLK              |
-| JTAG SYS 11, 12 | JTAG System Pins                      | +2.5                | +10.0              | +12.0                | -1.0                | -                       | -                        | TCK               |
+| Name | Description | Input Setup (Min) | Input Hold (Min) | Output Valid (Max) | Output Hold (Min) | Output Enable (Min) 1 | Output Disable (Max) 1 | Reference Clock |
+| - | - | - | - | - | - | - | - | - |
+| DS2-0 8 | Static Pins-Must Be Constant | - | - | - | - | - | - | - |
+| SCLKRAT2-0 8 | Static Pins-Must Be Constant | - | - | - | - | - | - | - |
+| ENEDREG | Static Pins-Must Be Connected to V SS | - | - | - | - | - | - | - |
+| STRAP SYS 9, 10 | Strap Pins | 1.5 | 0.5 | - | - | - | - | SCLK |
+| JTAG SYS 11, 12 | JTAG System Pins | +2.5 | +10.0 | +12.0 | -1.0 | - | - | TCK |
 
 <!-- image -->
 
@@ -919,20 +919,20 @@ Table 30 and Table 31 with Figure 16 provide the electrical characteristics for 
 
 ## Table 30. Link Port LVDS Transmit Electrical Characteristics
 
-| Parameter         | Description                         | Test Conditions      | Min   | Max    | Unit   |
-|-------------------|-------------------------------------|----------------------|-------|--------|--------|
-| V OH              | Output Voltage High, V O_P or V O_N | R L = 100 Ω          |       | 1.85   | V      |
-| V OL              | Output Voltage Low, V O_P or V O_N  | R L = 100 Ω          | 0.92  |        | V      |
-| &#124;V OD &#124; | Output Differential Voltage         | R L = 100 Ω          | 300   | 650    | mV     |
-| I OS              | Short-Circuit Output Current        | V O_P or V O_N = 0 V |       | +5/-55 | mA     |
-| V OCM             | Common-Mode Output Voltage          |                      | 1.20  | 1.50   | V      |
+| Parameter | Description | Test Conditions | Min | Max | Unit |
+| - | - | - | - | - | - |
+| V OH | Output Voltage High, V O_P or V O_N | R L = 100 Ω |  | 1.85 | V |
+| V OL | Output Voltage Low, V O_P or V O_N | R L = 100 Ω | 0.92 |  | V |
+| &#124;V OD &#124; | Output Differential Voltage | R L = 100 Ω | 300 | 650 | mV |
+| I OS | Short-Circuit Output Current | V O_P or V O_N = 0 V |  | +5/-55 | mA |
+| V OCM | Common-Mode Output Voltage |  | 1.20 | 1.50 | V |
 
 ## Table 31. Link Port LVDS Receive Electrical Characteristics
 
-| Parameter         | Description                | Test Conditions                                                                                     | Min             | Max             | Unit        |
-|-------------------|----------------------------|-----------------------------------------------------------------------------------------------------|-----------------|-----------------|-------------|
+| Parameter | Description | Test Conditions | Min | Max | Unit |
+| - | - | - | - | - | - |
 | &#124;V ID &#124; | Differential Input Voltage | t LDIS /t LDIH ≥ 0.20 ns t LDIS /t LDIH ≥ 0.25 ns t LDIS /t LDIH ≥ 0.30 ns t LDIS /t LDIH ≥ 0.35 ns | 250 217 206 195 | 850 850 850 850 | mV mV mV mV |
-| V ICM             | Common-Mode Input Voltage  |                                                                                                     | 0.6             | 1.57            | V           |
+| V ICM | Common-Mode Input Voltage |  | 0.6 | 1.57 | V |
 
 <!-- image -->
 
@@ -950,22 +950,22 @@ Table 32 with Figure 19, Figure 18, Figure 20, Figure 21, Figure 22, and Figure 
 
 Table 32. Link Port-Data Out Timing
 
-| Parameter       | Description                                                                                                                                                                        | Min                                                                                                                                    | Max                                           | Unit     |
-|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------|----------|
-| Outputs         |                                                                                                                                                                                    |                                                                                                                                        |                                               |          |
-| t REO           | Rising Edge (Figure 19)                                                                                                                                                            |                                                                                                                                        | 350                                           | ps       |
-| t FEO           | Falling Edge (Figure 19)                                                                                                                                                           |                                                                                                                                        | 350                                           | ps       |
-| t LCLKOP        | LxCLKOUT Period (Figure 18)                                                                                                                                                        | Greater of 2.0 or 0.9 × LCR × t CCLK 1, 2, 3                                                                                           | Smaller of 12.5 or 1.1 × LCR × t CCLK 1, 2, 3 | ns       |
-| t LCLKOH        | LxCLKOUT High (Figure 18)                                                                                                                                                          | 0.4 × t LCLKOP 1                                                                                                                       | 0.6 × t LCLKOP 1                              | ns       |
-| t LCLKOL        | LxCLKOUT Low (Figure 18)                                                                                                                                                           | 0.4 × t LCLKOP 1                                                                                                                       | 0.6 × t LCLKOP 1                              | ns       |
-| t COJT          | LxCLKOUT Jitter (Figure 18)                                                                                                                                                        |                                                                                                                                        | ± 150 4, 5, 6 ± 250 7                         | ps ps    |
-| t LDOS          | LxDATO Output Setup (Figure 20)                                                                                                                                                    | 0.25 × LCR × t CCLK - 0.10 × t CCLK 1, 4, 8 0.25 × LCR × t CCLK - 0.15 × t CCLK 1, 5, 6, 8 0.25 × LCR × t CCLK - 0.30 × t CCLK 1, 7, 8 |                                               | ns ns ns |
-| t LDOH          | LxDATO Output Hold (Figure 20)                                                                                                                                                     | 0.25 × LCR × t CCLK - 0.10 × t CCLK 1, 4, 8 0.25 × LCR × t CCLK - 0.15 × t CCLK 1, 5, 6, 8                                             |                                               | ns ns    |
-| t LACKID        | Delay from LxACKI Rising Edge to First Transmission                                                                                                                                | Delay from LxACKI Rising Edge to First Transmission                                                                                    | 16 × LCR × t CCLK 1, 2                        | ns       |
-| t BCMPOV        | LxBCMPO Valid (Figure 21)                                                                                                                                                          |                                                                                                                                        | 2 × LCR × t CCLK 1, 2                         | ns       |
-| t BCMPOH Inputs | LxBCMPO Hold (Figure 22)                                                                                                                                                           | 3 × TSW - 0.5 1, 9                                                                                                                     |                                               | ns       |
-| t LACKIS        | LxACKILowSetuptoGuaranteethattheTransmitter Stops Transmitting (Figure 22) LxACKIHighSetuptoGuaranteethattheTransmitter ContinuesitsTransmissionWithoutAnyInterruption (Figure 23) | 16 × LCR × t CCLK 1, 2                                                                                                                 |                                               | ns       |
-| t LACKIH        | LxACKI High Hold Time (Figure 23)                                                                                                                                                  | 0.51                                                                                                                                   |                                               | ns       |
+| Parameter | Description | Min | Max | Unit |
+| - | - | - | - | - |
+| Outputs |  |  |  |  |
+| t REO | Rising Edge (Figure 19) |  | 350 | ps |
+| t FEO | Falling Edge (Figure 19) |  | 350 | ps |
+| t LCLKOP | LxCLKOUT Period (Figure 18) | Greater of 2.0 or 0.9 × LCR × t CCLK 1, 2, 3 | Smaller of 12.5 or 1.1 × LCR × t CCLK 1, 2, 3 | ns |
+| t LCLKOH | LxCLKOUT High (Figure 18) | 0.4 × t LCLKOP 1 | 0.6 × t LCLKOP 1 | ns |
+| t LCLKOL | LxCLKOUT Low (Figure 18) | 0.4 × t LCLKOP 1 | 0.6 × t LCLKOP 1 | ns |
+| t COJT | LxCLKOUT Jitter (Figure 18) |  | ± 150 4, 5, 6 ± 250 7 | ps ps |
+| t LDOS | LxDATO Output Setup (Figure 20) | 0.25 × LCR × t CCLK - 0.10 × t CCLK 1, 4, 8 0.25 × LCR × t CCLK - 0.15 × t CCLK 1, 5, 6, 8 0.25 × LCR × t CCLK - 0.30 × t CCLK 1, 7, 8 |  | ns ns ns |
+| t LDOH | LxDATO Output Hold (Figure 20) | 0.25 × LCR × t CCLK - 0.10 × t CCLK 1, 4, 8 0.25 × LCR × t CCLK - 0.15 × t CCLK 1, 5, 6, 8 |  | ns ns |
+| t LACKID | Delay from LxACKI Rising Edge to First Transmission | Delay from LxACKI Rising Edge to First Transmission | 16 × LCR × t CCLK 1, 2 | ns |
+| t BCMPOV | LxBCMPO Valid (Figure 21) |  | 2 × LCR × t CCLK 1, 2 | ns |
+| t BCMPOH Inputs | LxBCMPO Hold (Figure 22) | 3 × TSW - 0.5 1, 9 |  | ns |
+| t LACKIS | LxACKILowSetuptoGuaranteethattheTransmitter Stops Transmitting (Figure 22) LxACKIHighSetuptoGuaranteethattheTransmitter ContinuesitsTransmissionWithoutAnyInterruption (Figure 23) | 16 × LCR × t CCLK 1, 2 |  | ns |
+| t LACKIH | LxACKI High Hold Time (Figure 23) | 0.51 |  | ns |
 
 1 Timing is relative to the 0 differential voltage (V OD = 0). 2 LCR (link port clock ratio) = 1, 1.5, 2, or 4. t CCLK is the core period. 3 For the cases of t LCLKOP = 2.0 ns and t LCLKOP = 12.5 ns, the effect of tCOJT specification on output period must be considered. 4 LCR= 1. 5 LCR= 1.5. 6 LCR= 2. 7 LCR= 4. 8 The tLDOS and tLDOH values include LCLKOUT jitter. 9 TSW is a short-word transmission period. For a 4-bit link, it is 2 × LCR × t CCLK. For a 1-bit link, it is 8 × LCR × t CCLK ns. OBSOLETE
 
@@ -1005,14 +1005,14 @@ Table 33 with Figure 24 and Figure 25 provide the data in timing for the LVDS li
 
 ## Table 33. Link Port-Data In Timing
 
-| Parameter   | Description                    | Min                                     | Max   | Unit           |
-|-------------|--------------------------------|-----------------------------------------|-------|----------------|
-| Inputs      |                                |                                         |       |                |
-| t LCLKIP    | LxCLKIN Period (Figure 25)     | Greater of 1.8 or 0.9 × t CCLK 1        | 12.5  | ns             |
-| t LDIS      | LxDATI Input Setup (Figure 25) | 0.20 1, 2 0.25 1, 3 0.30 1, 4 0.35 1, 5 |       | ns ns ns ns    |
-| t LDIH      | LxDATI Input Hold (Figure 25)  | 0.20 1, 2 0.25 1, 3 0.30 1, 4 0.35 1, 5 |       | ns ns ns ns ns |
-| t BCMPIS    | LxBCMPI Setup (Figure 24)      | 2 × t LCLKIP 1                          |       |                |
-| t BCMPIH    | LxBCMPI Hold (Figure 24)       | 2 × t LCLKIP 1                          |       | ns             |
+| Parameter | Description | Min | Max | Unit |
+| - | - | - | - | - |
+| Inputs |  |  |  |  |
+| t LCLKIP | LxCLKIN Period (Figure 25) | Greater of 1.8 or 0.9 × t CCLK 1 | 12.5 | ns |
+| t LDIS | LxDATI Input Setup (Figure 25) | 0.20 1, 2 0.25 1, 3 0.30 1, 4 0.35 1, 5 |  | ns ns ns ns |
+| t LDIH | LxDATI Input Hold (Figure 25) | 0.20 1, 2 0.25 1, 3 0.30 1, 4 0.35 1, 5 |  | ns ns ns ns ns |
+| t BCMPIS | LxBCMPI Setup (Figure 24) | 2 × t LCLKIP 1 |  |  |
+| t BCMPIH | LxBCMPI Hold (Figure 24) | 2 × t LCLKIP 1 |  | ns |
 
 OBSOLETE
 
@@ -1136,14 +1136,14 @@ Table 34 shows the thermal characteristics of the 25 mm × 25 mm BGA\_ED package
 
 Table 34. Thermal Characteristics for 25 mm × 25 mm Package
 
-| Parameter   | Condition       | Typical   | Unit   |
-|-------------|-----------------|-----------|--------|
-| θ JA 1      | Airflow = 0 m/s | 12.9 2    | °C/W   |
-| θ JA 1      | Airflow = 1 m/s | 10.2      | °C/W   |
-| θ JA 1      | Airflow = 2 m/s | 9.0       | °C/W   |
-| θ JA 1      | Airflow = 3 m/s | 8.0       | °C/W   |
-| θ JB 3      | -               | 7.7       | °C/W   |
-| θ JC 4      | -               | 0.7       | °C/W   |
+| Parameter | Condition | Typical | Unit |
+| - | - | - | - |
+| θ JA 1 | Airflow = 0 m/s | 12.9 2 | °C/W |
+| θ JA 1 | Airflow = 1 m/s | 10.2 | °C/W |
+| θ JA 1 | Airflow = 2 m/s | 9.0 | °C/W |
+| θ JA 1 | Airflow = 3 m/s | 8.0 | °C/W |
+| θ JB 3 | - | 7.7 | °C/W |
+| θ JC 4 | - | 0.7 | °C/W |
 
 1 θ JA measured per JEDEC standard JESD51-6.
 
@@ -1169,108 +1169,108 @@ Figure 46. 576-Ball BGA\_ED Pin Configurations 1 (Top View, Summary) 1 For a mor
 
 Table 35. 576-Ball (25 mm × 25 mm) BGA\_ED Ball Assignments
 
-| Ball No.   | SignalName    | Ball No.   | SignalName   | Ball No.   | SignalName   | Ball No.   | SignalName   |
-|------------|---------------|------------|--------------|------------|--------------|------------|--------------|
-| A1         | V SS          | B1         | DATA53       | C1         | V SS         | D1         | DATA55       |
-| A2         | DATA51        | B2         | V SS         | C2         | V SS         | D2         | DATA56       |
-| A3         | V SS          | B3         | V SS         | C3         | SS           | D3         | DATA54       |
-| A4         | DATA49        | B4         | DATA50       | C4         | V DATA52     | D4         | V SS         |
-| A5         | DATA43        | B5         | DATA44       | C5         | DATA47       | D5         | DATA48       |
-| A6         | DATA41        | B6         | DATA42       | C6         | DATA45       | D6         | DATA46       |
-| A7         | DATA37        | B7         | DATA38       | C7         | DATA39       | D7         | DATA40       |
-| A8         | DATA33        | B8         | DATA34       | C8         | DATA35       | D8         | DATA36       |
-| A9         | DATA29        | B9         | DATA30       | C9         | DATA31       | D9         | DATA32       |
-| A10        | DATA25        | B10        | DATA26       | C10        | DATA27       | D10        | DATA28       |
-| A11        | DATA23        | B11        | DATA24       | C11        | DATA21       | D11        | DATA22       |
-| A12        | DATA19        | B12        | DATA20       | C12        | DATA17       | D12        | DATA18       |
-| A13        | DATA15        | B13        | DATA16       | C13        | V SS         | D13        | V SS         |
-| A14        | DATA11        | B14        | DATA12       | C14        | DATA13       | D14        | DATA14       |
-| A15        | DATA9         | B15        | DATA10       | C15        | DATA7        | D15        | DATA8        |
-| A16        | DATA5         | B16        | DATA6        | C16        | DATA3        | D16        | DATA4        |
-| A17        | DATA1         | B17        | DATA2        | C17        | ACK          | D17        | DATA0        |
-| A18        | WRL           | B18        | WRH          | C18        | RD OBSOLETE  | D18        | BRST         |
-| A19        | ADDR30        | B19        | ADDR31       | C19        | ADDR26       | D19        | ADDR27       |
-| A20        | ADDR28        | B20        | ADDR29       | C20        | ADDR24       | D20        | ADDR25       |
-| A21        | ADDR22        | B21        | ADDR23       | C21        | ADDR20       | D21        | V SS         |
-| A22        | V SS          | B22        | V            | C22        | V SS         | D22        | ADDR19       |
-| A23        | ADDR21        | B23        | SS V SS      | C23        | V DD_IO      | D23        | ADDR17       |
-| A24        | V SS          | B24        | ADDR18       | C24        | DD_IO        | D24        | ADDR16       |
-| E1         | DATA61        | F1         | DATA63       | G1         | V MSSD1      | H1         | V SS         |
-| E2         | DATA62        | F2         | MS1          | G2         | V SS         | H2         | MSH          |
-| E3         | DATA57        | F3         | DATA59       | G3         | MS0          | H3         | MSSD3        |
-| E4         | DATA58        | F4         | DATA60       | G4         | BMS          | H4         | SCLKRAT0     |
-| E5         | V SS          | F5         | V DD_IO      | G5         | V SS         | H5         | V DD_IO      |
-| E6         | V DD_IO       | F6         | V DD         | G6         | V DD         | H6         | V DD         |
-| E7         | V SS          | F7         | V DD         | G7         | V DD         | H7         | V DD         |
-| E8         | V DD_IO       | F8         | V DD         | G8         | V DD         | H8         | V SS         |
-| E9         | V SS          | F9         | V DD         | G9         | V DD         | H9         | V SS         |
-| E10        | V DD_IO       | F10        | V DD         | G10        | V DD         | H10        | V SS         |
-| E11        | V DD_IO       | F11        | V DD_DRAM    | G11        | V DD_DRAM    | H11        | V SS         |
-| E12        | V DD_IO       | F12        | V DD_DRAM    | G12        | V DD_DRAM    | H12        | V SS         |
-| E13        | V DD_IO       | F13        | V DD         | G13        | V DD         | H13        | V SS         |
-| E14        | V DD_IO       | F14        | V DD         | G14        | V DD         | H14        | V SS         |
-| E15        | V DD_IO       | F15        | V DD_DRAM    | G15        | V DD_DRAM    | H15        | V SS         |
-| E16        | V SS          | F16        | V DD_DRAM    | G16        | V DD_DRAM    | H16        | V SS         |
-| E17        | V DD_IO       | F17        | V DD         | G17        | V DD         | H17        | V SS         |
-| E18        | V SS          | F18        | V DD         | G18        | V DD         | H18        | V DD         |
-| E19        | V DD_IO       | F19        | V DD         | G19        | V DD         | H19        | V DD         |
-| E20        | V SS          | F20        | V DD_IO      | G20        | V DD_IO      | H20        | V DD_IO      |
-| E21        | ADDR15        | F21        | ADDR13       | G21        | ADDR7        | H21        | ADDR3        |
-| E22        | ADDR14        | F22 F23    | ADDR12 ADDR9 | G22        | ADDR6        | H22        | ADDR2        |
-| E23 E24    | ADDR11 ADDR10 | F24        | ADDR8        | G23 G24    | ADDR5 ADDR4  | H23 H24    | ADDR1 ADDR0  |
+| Ball No. | SignalName | Ball No. | SignalName | Ball No. | SignalName | Ball No. | SignalName |
+| - | - | - | - | - | - | - | - |
+| A1 | V SS | B1 | DATA53 | C1 | V SS | D1 | DATA55 |
+| A2 | DATA51 | B2 | V SS | C2 | V SS | D2 | DATA56 |
+| A3 | V SS | B3 | V SS | C3 | SS | D3 | DATA54 |
+| A4 | DATA49 | B4 | DATA50 | C4 | V DATA52 | D4 | V SS |
+| A5 | DATA43 | B5 | DATA44 | C5 | DATA47 | D5 | DATA48 |
+| A6 | DATA41 | B6 | DATA42 | C6 | DATA45 | D6 | DATA46 |
+| A7 | DATA37 | B7 | DATA38 | C7 | DATA39 | D7 | DATA40 |
+| A8 | DATA33 | B8 | DATA34 | C8 | DATA35 | D8 | DATA36 |
+| A9 | DATA29 | B9 | DATA30 | C9 | DATA31 | D9 | DATA32 |
+| A10 | DATA25 | B10 | DATA26 | C10 | DATA27 | D10 | DATA28 |
+| A11 | DATA23 | B11 | DATA24 | C11 | DATA21 | D11 | DATA22 |
+| A12 | DATA19 | B12 | DATA20 | C12 | DATA17 | D12 | DATA18 |
+| A13 | DATA15 | B13 | DATA16 | C13 | V SS | D13 | V SS |
+| A14 | DATA11 | B14 | DATA12 | C14 | DATA13 | D14 | DATA14 |
+| A15 | DATA9 | B15 | DATA10 | C15 | DATA7 | D15 | DATA8 |
+| A16 | DATA5 | B16 | DATA6 | C16 | DATA3 | D16 | DATA4 |
+| A17 | DATA1 | B17 | DATA2 | C17 | ACK | D17 | DATA0 |
+| A18 | WRL | B18 | WRH | C18 | RD OBSOLETE | D18 | BRST |
+| A19 | ADDR30 | B19 | ADDR31 | C19 | ADDR26 | D19 | ADDR27 |
+| A20 | ADDR28 | B20 | ADDR29 | C20 | ADDR24 | D20 | ADDR25 |
+| A21 | ADDR22 | B21 | ADDR23 | C21 | ADDR20 | D21 | V SS |
+| A22 | V SS | B22 | V | C22 | V SS | D22 | ADDR19 |
+| A23 | ADDR21 | B23 | SS V SS | C23 | V DD_IO | D23 | ADDR17 |
+| A24 | V SS | B24 | ADDR18 | C24 | DD_IO | D24 | ADDR16 |
+| E1 | DATA61 | F1 | DATA63 | G1 | V MSSD1 | H1 | V SS |
+| E2 | DATA62 | F2 | MS1 | G2 | V SS | H2 | MSH |
+| E3 | DATA57 | F3 | DATA59 | G3 | MS0 | H3 | MSSD3 |
+| E4 | DATA58 | F4 | DATA60 | G4 | BMS | H4 | SCLKRAT0 |
+| E5 | V SS | F5 | V DD_IO | G5 | V SS | H5 | V DD_IO |
+| E6 | V DD_IO | F6 | V DD | G6 | V DD | H6 | V DD |
+| E7 | V SS | F7 | V DD | G7 | V DD | H7 | V DD |
+| E8 | V DD_IO | F8 | V DD | G8 | V DD | H8 | V SS |
+| E9 | V SS | F9 | V DD | G9 | V DD | H9 | V SS |
+| E10 | V DD_IO | F10 | V DD | G10 | V DD | H10 | V SS |
+| E11 | V DD_IO | F11 | V DD_DRAM | G11 | V DD_DRAM | H11 | V SS |
+| E12 | V DD_IO | F12 | V DD_DRAM | G12 | V DD_DRAM | H12 | V SS |
+| E13 | V DD_IO | F13 | V DD | G13 | V DD | H13 | V SS |
+| E14 | V DD_IO | F14 | V DD | G14 | V DD | H14 | V SS |
+| E15 | V DD_IO | F15 | V DD_DRAM | G15 | V DD_DRAM | H15 | V SS |
+| E16 | V SS | F16 | V DD_DRAM | G16 | V DD_DRAM | H16 | V SS |
+| E17 | V DD_IO | F17 | V DD | G17 | V DD | H17 | V SS |
+| E18 | V SS | F18 | V DD | G18 | V DD | H18 | V DD |
+| E19 | V DD_IO | F19 | V DD | G19 | V DD | H19 | V DD |
+| E20 | V SS | F20 | V DD_IO | G20 | V DD_IO | H20 | V DD_IO |
+| E21 | ADDR15 | F21 | ADDR13 | G21 | ADDR7 | H21 | ADDR3 |
+| E22 | ADDR14 | F22 F23 | ADDR12 ADDR9 | G22 | ADDR6 | H22 | ADDR2 |
+| E23 E24 | ADDR11 ADDR10 | F24 | ADDR8 | G23 G24 | ADDR5 ADDR4 | H23 H24 | ADDR1 ADDR0 |
 
 Table 35. 576-Ball (25 mm × 25 mm) BGA\_ED Ball Assignments  (Continued)
 
-| Ball No.   | SignalName   | Ball No.   | SignalName          | Ball No.   | SignalName                | Ball No.   | SignalName   |
-|------------|--------------|------------|---------------------|------------|---------------------------|------------|--------------|
-| J1         | RAS          | K1         | SDA10               | L1         | SDWE                      | M1         | BR3          |
-| J2         | CAS          | K2         | SDCKE               | L2         | BR0                       | M2         | SCLKRAT1     |
-| J3         | V SS         | K3         | LDQM                | L3         | BR1                       | M3         | BR5          |
-| J4         | V REF        | K4         | HDQM                | L4         | BR2                       | M4         | BR6          |
-| J5         | V SS         | K5         | V DD_IO             | L5         | V DD_IO                   | M5         | V DD_IO      |
-| J6         | V DD         | K6         | V DD                | L6         | V DD                      | M6         | V DD         |
-| J7         | V DD         | K7         | V DD                | L7         | V DD                      | M7         | V DD         |
-| J8         | V SS         | K8         | V SS                | L8         | V SS                      | M8         | V SS         |
-| J9         | V SS         | K9         | V SS                | L9         | V SS                      | M9         | V SS         |
-| J10        | V SS         | K10        | V SS                | L10        | V SS                      | M10        | V SS         |
-| J11        | V SS         | K11        | V SS                | L11        | V SS                      | M11        | V SS         |
-| J12        | V SS         | K12        | V SS                | L12        | V SS                      | M12        | V SS         |
-| J13        | V SS         | K13        | V SS                | L13        | V SS                      | M13        | V SS         |
-| J14        | V SS         | K14        | V SS                | L14        | V SS                      | M14        | V SS         |
-| J15        | V SS         | K15        | V SS                | L15        | V SS                      | M15        | V SS         |
-| J16        | V SS         | K16        | V SS                | L16        | V SS                      | M16        | V SS         |
-| J17        | V SS         | K17        | V SS                | L17        | V SS                      | M17        | V SS         |
-| J18        | V DD         | K18        | V DD_DRAM           | L18        | V DD_DRAM                 | M18        | V DD         |
-| J19        | V DD         | K19        | V DD_DRAM           | L19        | V DD_DRAM                 | M19        | V DD         |
-| J20        | V SS         | K20        | V DD_IO             | L20        | V DD_IO                   | M20        | V DD_IO      |
-| J21        | L0ACKO       | K21        | L0DATI1_N           | L21        | L0DATI3_N                 | M21        | V SS         |
-| J22        | L0BCMPI      | K22        | L0DATI1_P           | L22        | L0DATI3_P                 | M22        | V SS         |
-| J23        | L0DATI0_N    | K23        | L0CLKINN            | L23        | L0DATI2_N                 | M23        | L0DATO3_N    |
-| J24        | L0DATI0_P    | K24        | L0CLKINP            | L24        | L0DATI2_P                 | M24        | L0DATO3_P    |
-| N1         | ID0          | P1         | SCLK                | R1         | V SS                      | T1         | RST_IN       |
-| N2         | V SS         | P2         | SCLK_VREF           | R2         | NC (SCLK) 1               | T2         | SCLKRAT2     |
-| N3         | V DD_A       | P3         | V SS                | R3         | NC (SCLK_VREF) 1 OBSOLETE | T3         | BR4          |
-| N4         | V DD_A       | P4         | BM                  | R4         | BR7                       | T4         | DS0          |
-| N5         | V DD_IO      | P5         | V DD_IO             | R5         | V DD_IO                   | T5         | V SS         |
-| N6         | V DD         | P6         | V DD                | R6         | V DD                      | T6         | V DD         |
-| N7         | V DD         | P7         | V DD                | R7         | V DD                      | T7         | V DD         |
-| N8         | V SS         | P8         | V SS                | R8         | V SS                      | T8         | V SS         |
-| N9         | V SS         | P9         | V SS                | R9         | SS                        | T9         | V SS         |
-| N10        | V SS         | P10        | V SS                | R10        | V V SS                    | T10        | V SS         |
-| N11        | V SS         | P11        | V SS                | R11        | V SS                      | T11        | V SS         |
-| N12        | V SS         | P12        | V SS                | R12        | V SS                      | T12        | V SS         |
-| N13        | V SS         | P13        | V SS                | R13        | V SS                      | T13        | V SS         |
-| N14        | V SS         | P14        | V SS                | R14        | V SS                      | T14        | V SS         |
-| N15        | V SS         | P15        | V SS                | R15        | V SS                      | T15        | V SS         |
-| N16        | V SS         | P16        | V SS                | R16        | V SS                      | T16        | V SS         |
-| N17        | V SS         | P17        | V SS                | R17        | V SS                      | T17        | V SS         |
-| N18        | V DD         | P18        | V DD_DRAM           | R18        | V DD_DRAM                 | T18        | V DD         |
-| N19        | V DD         | P19        | V DD_DRAM           | R19        | V DD_DRAM                 | T19        | V DD         |
-| N20        | V DD_IO      | P20        | V DD_IO             | R20        | V DD_IO                   | T20        | V SS         |
-| N21        | L0DATO2_N    | P21        | L0DATO1_N L0DATO1_P | R21        | NC                        | T21        | L1DATI0_N    |
-| N22        | L0DATO2_P    | P22        |                     | R22        | V SS                      | T22        | L1DATI0_P    |
-| N23        | L0CLKON      | P23        | L0DATO0_N           | R23        | L0BCMPO                   | T23        | L1ACKO       |
-| N24        | L0CLKOP      | P24        | L0DATO0_P           | R24        | L0ACKI                    | T24        | L1BCMPI      |
+| Ball No. | SignalName | Ball No. | SignalName | Ball No. | SignalName | Ball No. | SignalName |
+| - | - | - | - | - | - | - | - |
+| J1 | RAS | K1 | SDA10 | L1 | SDWE | M1 | BR3 |
+| J2 | CAS | K2 | SDCKE | L2 | BR0 | M2 | SCLKRAT1 |
+| J3 | V SS | K3 | LDQM | L3 | BR1 | M3 | BR5 |
+| J4 | V REF | K4 | HDQM | L4 | BR2 | M4 | BR6 |
+| J5 | V SS | K5 | V DD_IO | L5 | V DD_IO | M5 | V DD_IO |
+| J6 | V DD | K6 | V DD | L6 | V DD | M6 | V DD |
+| J7 | V DD | K7 | V DD | L7 | V DD | M7 | V DD |
+| J8 | V SS | K8 | V SS | L8 | V SS | M8 | V SS |
+| J9 | V SS | K9 | V SS | L9 | V SS | M9 | V SS |
+| J10 | V SS | K10 | V SS | L10 | V SS | M10 | V SS |
+| J11 | V SS | K11 | V SS | L11 | V SS | M11 | V SS |
+| J12 | V SS | K12 | V SS | L12 | V SS | M12 | V SS |
+| J13 | V SS | K13 | V SS | L13 | V SS | M13 | V SS |
+| J14 | V SS | K14 | V SS | L14 | V SS | M14 | V SS |
+| J15 | V SS | K15 | V SS | L15 | V SS | M15 | V SS |
+| J16 | V SS | K16 | V SS | L16 | V SS | M16 | V SS |
+| J17 | V SS | K17 | V SS | L17 | V SS | M17 | V SS |
+| J18 | V DD | K18 | V DD_DRAM | L18 | V DD_DRAM | M18 | V DD |
+| J19 | V DD | K19 | V DD_DRAM | L19 | V DD_DRAM | M19 | V DD |
+| J20 | V SS | K20 | V DD_IO | L20 | V DD_IO | M20 | V DD_IO |
+| J21 | L0ACKO | K21 | L0DATI1_N | L21 | L0DATI3_N | M21 | V SS |
+| J22 | L0BCMPI | K22 | L0DATI1_P | L22 | L0DATI3_P | M22 | V SS |
+| J23 | L0DATI0_N | K23 | L0CLKINN | L23 | L0DATI2_N | M23 | L0DATO3_N |
+| J24 | L0DATI0_P | K24 | L0CLKINP | L24 | L0DATI2_P | M24 | L0DATO3_P |
+| N1 | ID0 | P1 | SCLK | R1 | V SS | T1 | RST_IN |
+| N2 | V SS | P2 | SCLK_VREF | R2 | NC (SCLK) 1 | T2 | SCLKRAT2 |
+| N3 | V DD_A | P3 | V SS | R3 | NC (SCLK_VREF) 1 OBSOLETE | T3 | BR4 |
+| N4 | V DD_A | P4 | BM | R4 | BR7 | T4 | DS0 |
+| N5 | V DD_IO | P5 | V DD_IO | R5 | V DD_IO | T5 | V SS |
+| N6 | V DD | P6 | V DD | R6 | V DD | T6 | V DD |
+| N7 | V DD | P7 | V DD | R7 | V DD | T7 | V DD |
+| N8 | V SS | P8 | V SS | R8 | V SS | T8 | V SS |
+| N9 | V SS | P9 | V SS | R9 | SS | T9 | V SS |
+| N10 | V SS | P10 | V SS | R10 | V V SS | T10 | V SS |
+| N11 | V SS | P11 | V SS | R11 | V SS | T11 | V SS |
+| N12 | V SS | P12 | V SS | R12 | V SS | T12 | V SS |
+| N13 | V SS | P13 | V SS | R13 | V SS | T13 | V SS |
+| N14 | V SS | P14 | V SS | R14 | V SS | T14 | V SS |
+| N15 | V SS | P15 | V SS | R15 | V SS | T15 | V SS |
+| N16 | V SS | P16 | V SS | R16 | V SS | T16 | V SS |
+| N17 | V SS | P17 | V SS | R17 | V SS | T17 | V SS |
+| N18 | V DD | P18 | V DD_DRAM | R18 | V DD_DRAM | T18 | V DD |
+| N19 | V DD | P19 | V DD_DRAM | R19 | V DD_DRAM | T19 | V DD |
+| N20 | V DD_IO | P20 | V DD_IO | R20 | V DD_IO | T20 | V SS |
+| N21 | L0DATO2_N | P21 | L0DATO1_N L0DATO1_P | R21 | NC | T21 | L1DATI0_N |
+| N22 | L0DATO2_P | P22 |  | R22 | V SS | T22 | L1DATI0_P |
+| N23 | L0CLKON | P23 | L0DATO0_N | R23 | L0BCMPO | T23 | L1ACKO |
+| N24 | L0CLKOP | P24 | L0DATO0_P | R24 | L0ACKI | T24 | L1BCMPI |
 
 ## ADSP-TS202S
 
@@ -1278,55 +1278,55 @@ Table 35. 576-Ball (25 mm × 25 mm) BGA\_ED Ball Assignments  (Continued)
 
 Table 35. 576-Ball (25 mm × 25 mm) BGA\_ED Ball Assignments  (Continued)
 
-| Ball No.   | SignalName        | Ball No.   | SignalName     | Ball No.   | SignalName   | Ball No.   | SignalName      |
-|------------|-------------------|------------|----------------|------------|--------------|------------|-----------------|
-| U1         | MSSD0             | V1         | MSSD2          | W1         | CONTROLIMP0  | Y1         | EMU             |
-| U2         | RST_OUT           | V2         | DS2            | W2         | ENEDREG      | Y2         | TCK             |
-| U3         | ID2               | V3         | POR_IN         | W3         | TDI          | Y3         | TMR0E           |
-| U4         | DS1               | V4         | CONTROLIMP1    | W4         | TDO          | Y4         | FLAG3           |
-| U5         | V DD_IO           | V5         | V SS           | W5         | V DD_IO      | Y5         | V SS            |
-| U6         | V DD              | V6         | V DD           | W6         | V DD         | Y6         | V DD_IO         |
-| U7         | V DD              | V7         | V DD           | W7         | V DD         | Y7         | V SS            |
-| U8         | V SS              | V8         | V DD           | W8         | V DD         | Y8         | V DD_IO         |
-| U9         | V SS              | V9         | V DD           | W9         | V DD         | Y9         | V SS            |
-| U10        | V DD              | V10        | V DD           | W10        | V DD         | Y10        | V DD_IO         |
-| U11        | V DD_DRAM         | V11        | V DD_DRAM      | W11        | V DD_DRAM    | Y11        | V DD_IO         |
-| U12        | V SS              | V12        | V DD_DRAM      | W12        | V DD_DRAM    | Y12        | V DD_IO         |
-| U13        | V SS              | V13        | V DD           | W13        | V DD         | Y13        | V DD_IO         |
-| U14        | V SS              | V14        | V DD           | W14        | V DD         | Y14        | V DD_IO         |
-| U15        | V SS              | V15        | V DD_DRAM      | W15        | V DD_DRAM    | Y15        | V DD_IO         |
-| U16        | V SS              | V16        | V DD_DRAM      | W16        | V DD_DRAM    | Y16        | V SS            |
-| U17        | V SS              | V17        | V DD           | W17        | V DD         | Y17        | V DD_IO         |
-| U18        | V DD              | V18        | V DD           | W18        | V DD         | Y18        | V SS            |
-| U19        | V DD              | V19        | V DD           | W19        | V DD         | Y19        | V DD_IO         |
-| U20        | V DD_IO           | V20        | V DD_IO        | W20        | V DD_IO      | Y20        | V SS            |
-| U21        | L1CLKINN          | V21        | L1DATI3_N      | W21        | L1CLKON      | Y21        | L1DATO1_N       |
-| U22        | L1CLKINP          | V22        | L1DATI3_P      | W22        | L1CLKOP      | Y22        | L1DATO1_P       |
-| U23        | L1DATI1_N         | V23        | L1DATI2_N      | W23        | L1DATO3_N    | Y23        | L1DATO2_N       |
-| U24        | L1DATI1_P         | V24        | L1DATI2_P      | W24        | L1DATO3_P    | Y24        | L1DATO2_P       |
-| AA1        | FLAG2             | AB1        | V SS           | AC1        | FLAG0        | AD1        | V SS            |
-| AA2        | FLAG1             | AB2        | V SS           | AC2        | V SS         | AD2        | ID1             |
-| AA3        | IRQ3              | AB3        | V SS           | AC3        | V DD_IO      | AD3        | V DD_IO         |
-| AA4        | V SS              | AB4        | NC             | AC4        | TMS          | AD4        | TRST            |
-| AA5        | IRQ0              | AB5        | IRQ2           | AC5        | IOWR         | AD5        | IORD            |
-| AA6        | IOEN              | AB6        | IRQ1           | AC6        | DMAR2        | AD6        | DMAR3           |
-| AA7        | DMAR0             | AB7        | DMAR1 OBSOLETE | AC7        | CPA          | AD7        | DPA             |
-| AA8        | HBR               | AB8        | HBG            | AC8        | BOFF         | AD8        | BUSLOCK         |
-| AA9        | L3BCMPO           | AB9        | L3ACKI         | AC9        | L3DATO0_N    | AD9        | L3DATO0_P       |
-| AA10       | L3DATO1_N         | AB10       | L3DATO1_P      | AC10       | L3CLKON      | AD10       | L3CLKOP         |
-| AA11       | L3DATO3_N         | AB11       | L3DATO3_P      | AC11       | L3DATO2_N    | AD11       | L3DATO2_P       |
-| AA12       | V SS              | AB12       | V SS           | AC12       | L3DATI3_N    | AD12       | L3DATI3_P       |
-| AA13       | L3DATI2_N         | AB13       | L3DATI2_P      | AC13       | L3CLKINN     | AD13       | L3CLKINP        |
-| AA14       | L3DATI1_N         | AB14       | L3DATI1_P      | AC14       | L3DATI0_N    | AD14       | L3DATI0_P       |
-| AA15       | NC                | AB15       | V SS           | AC15       | L3ACKO       | AD15       | L3BCMPI         |
-| AA16       | L2DATO0_N         | AB16       | L2DATO0_P      | AC16       | L2BCMPO      | AD16       | L2ACKI          |
-| AA17       | L2CLKON           | AB17       | L2CLKOP        | AC17       | L2DATO1_N    | AD17       | L2DATO1_P       |
-| AA18       | L2DATO3_N         | AB18       | L2DATO3_P      | AC18       | L2DATO2_N    | AD18       | L2DATO2_P       |
-| AA19       | L2CLKINN          | AB19       | L2CLKINP       | AC19       | L2DATI3_N    | AD19       | L2DATI3_P       |
-| AA20       | L2DATI1_N         | AB20       | L2DATI1_P      | AC20       | L2DATI2_N    | AD20       | L2DATI2_P       |
-| AA21       | V SS              | AB21       | L2ACKO         | AC21       | L2DATI0_N    | AD21       | L2DATI0_P       |
-| AA22 AA23  | L1BCMPO L1DATO0_N | AB22 AB23  | V SS V         | AC22       | V DD_IO V    | AD22 AD23  | V DD_IO L2BCMPI |
-| AA24       | L1DATO0_P         | AB24       | DD_IO V DD_IO  | AC23 AC24  | SS L1ACKI    | AD24       | V SS            |
+| Ball No. | SignalName | Ball No. | SignalName | Ball No. | SignalName | Ball No. | SignalName |
+| - | - | - | - | - | - | - | - |
+| U1 | MSSD0 | V1 | MSSD2 | W1 | CONTROLIMP0 | Y1 | EMU |
+| U2 | RST_OUT | V2 | DS2 | W2 | ENEDREG | Y2 | TCK |
+| U3 | ID2 | V3 | POR_IN | W3 | TDI | Y3 | TMR0E |
+| U4 | DS1 | V4 | CONTROLIMP1 | W4 | TDO | Y4 | FLAG3 |
+| U5 | V DD_IO | V5 | V SS | W5 | V DD_IO | Y5 | V SS |
+| U6 | V DD | V6 | V DD | W6 | V DD | Y6 | V DD_IO |
+| U7 | V DD | V7 | V DD | W7 | V DD | Y7 | V SS |
+| U8 | V SS | V8 | V DD | W8 | V DD | Y8 | V DD_IO |
+| U9 | V SS | V9 | V DD | W9 | V DD | Y9 | V SS |
+| U10 | V DD | V10 | V DD | W10 | V DD | Y10 | V DD_IO |
+| U11 | V DD_DRAM | V11 | V DD_DRAM | W11 | V DD_DRAM | Y11 | V DD_IO |
+| U12 | V SS | V12 | V DD_DRAM | W12 | V DD_DRAM | Y12 | V DD_IO |
+| U13 | V SS | V13 | V DD | W13 | V DD | Y13 | V DD_IO |
+| U14 | V SS | V14 | V DD | W14 | V DD | Y14 | V DD_IO |
+| U15 | V SS | V15 | V DD_DRAM | W15 | V DD_DRAM | Y15 | V DD_IO |
+| U16 | V SS | V16 | V DD_DRAM | W16 | V DD_DRAM | Y16 | V SS |
+| U17 | V SS | V17 | V DD | W17 | V DD | Y17 | V DD_IO |
+| U18 | V DD | V18 | V DD | W18 | V DD | Y18 | V SS |
+| U19 | V DD | V19 | V DD | W19 | V DD | Y19 | V DD_IO |
+| U20 | V DD_IO | V20 | V DD_IO | W20 | V DD_IO | Y20 | V SS |
+| U21 | L1CLKINN | V21 | L1DATI3_N | W21 | L1CLKON | Y21 | L1DATO1_N |
+| U22 | L1CLKINP | V22 | L1DATI3_P | W22 | L1CLKOP | Y22 | L1DATO1_P |
+| U23 | L1DATI1_N | V23 | L1DATI2_N | W23 | L1DATO3_N | Y23 | L1DATO2_N |
+| U24 | L1DATI1_P | V24 | L1DATI2_P | W24 | L1DATO3_P | Y24 | L1DATO2_P |
+| AA1 | FLAG2 | AB1 | V SS | AC1 | FLAG0 | AD1 | V SS |
+| AA2 | FLAG1 | AB2 | V SS | AC2 | V SS | AD2 | ID1 |
+| AA3 | IRQ3 | AB3 | V SS | AC3 | V DD_IO | AD3 | V DD_IO |
+| AA4 | V SS | AB4 | NC | AC4 | TMS | AD4 | TRST |
+| AA5 | IRQ0 | AB5 | IRQ2 | AC5 | IOWR | AD5 | IORD |
+| AA6 | IOEN | AB6 | IRQ1 | AC6 | DMAR2 | AD6 | DMAR3 |
+| AA7 | DMAR0 | AB7 | DMAR1 OBSOLETE | AC7 | CPA | AD7 | DPA |
+| AA8 | HBR | AB8 | HBG | AC8 | BOFF | AD8 | BUSLOCK |
+| AA9 | L3BCMPO | AB9 | L3ACKI | AC9 | L3DATO0_N | AD9 | L3DATO0_P |
+| AA10 | L3DATO1_N | AB10 | L3DATO1_P | AC10 | L3CLKON | AD10 | L3CLKOP |
+| AA11 | L3DATO3_N | AB11 | L3DATO3_P | AC11 | L3DATO2_N | AD11 | L3DATO2_P |
+| AA12 | V SS | AB12 | V SS | AC12 | L3DATI3_N | AD12 | L3DATI3_P |
+| AA13 | L3DATI2_N | AB13 | L3DATI2_P | AC13 | L3CLKINN | AD13 | L3CLKINP |
+| AA14 | L3DATI1_N | AB14 | L3DATI1_P | AC14 | L3DATI0_N | AD14 | L3DATI0_P |
+| AA15 | NC | AB15 | V SS | AC15 | L3ACKO | AD15 | L3BCMPI |
+| AA16 | L2DATO0_N | AB16 | L2DATO0_P | AC16 | L2BCMPO | AD16 | L2ACKI |
+| AA17 | L2CLKON | AB17 | L2CLKOP | AC17 | L2DATO1_N | AD17 | L2DATO1_P |
+| AA18 | L2DATO3_N | AB18 | L2DATO3_P | AC18 | L2DATO2_N | AD18 | L2DATO2_P |
+| AA19 | L2CLKINN | AB19 | L2CLKINP | AC19 | L2DATI3_N | AD19 | L2DATI3_P |
+| AA20 | L2DATI1_N | AB20 | L2DATI1_P | AC20 | L2DATI2_N | AD20 | L2DATI2_P |
+| AA21 | V SS | AB21 | L2ACKO | AC21 | L2DATI0_N | AD21 | L2DATI0_P |
+| AA22 AA23 | L1BCMPO L1DATO0_N | AB22 AB23 | V SS V | AC22 | V DD_IO V | AD22 AD23 | V DD_IO L2BCMPI |
+| AA24 | L1DATO0_P | AB24 | DD_IO V DD_IO | AC23 AC24 | SS L1ACKI | AD24 | V SS |
 
 ## OUTLINE DIMENSIONS
 
@@ -1336,9 +1336,9 @@ The ADSP-TS202S processor is available in a 25 mm × 25 mm, 576-ball metric ther
 
 <!-- image -->
 
-| Package                  | Ball Attach Type              | Solder Mask Opening   | Ball Pad Size   |
-|--------------------------|-------------------------------|-----------------------|-----------------|
-| 576-Ball BGA_ED (BP-576) | Nonsolder Mask Defined (NSMD) | 0.69 mmdiameter       | 0.56 mmdiameter |
+| Package | Ball Attach Type | Solder Mask Opening | Ball Pad Size |
+| - | - | - | - |
+| 576-Ball BGA_ED (BP-576) | Nonsolder Mask Defined (NSMD) | 0.69 mmdiameter | 0.56 mmdiameter |
 
 SURFACE MOUNT DESIGN Table 36 is provided as an aid to PCB design. For industrystandard design recommendations, refer to IPC-7351, Generic Requirements for Surface Mount Design and Land Pattern Standard . Figure 47. 576-Ball BGA\_ED (BP-576) 1. ALL DIMENSIONS ARE IN MILLIMETERS. 2. THE ACTUAL POSITION OF THE BALL GRID IS WITHIN 0.25 mm OF ITS IDEAL POSITION RELATIVE TO THE PACKAGE EDGES. Table 36. BGA Data for Use with Surface Mount Design OBSOLETE
 
@@ -1346,10 +1346,10 @@ SURFACE MOUNT DESIGN Table 36 is provided as an aid to PCB design. For industrys
 
 ## ORDERING GUIDE
 
-| Model                | Temperature Range 1   | Instruction Rate 2   | On-Chip DRAM   | Operating Voltage                       | Package Option   | Package Description   |
-|----------------------|-----------------------|----------------------|----------------|-----------------------------------------|------------------|-----------------------|
-| ADSP-TS202SABP-050   | -40°C to +85°C        | 500 MHz              | 12M bit        | 1.05 V DD , 2.5 V DD_IO , 1.5 V DD_DRAM | BP-576           | 576-Ball BGA_ED       |
-| ADSP-TS202SABPZ050 3 | -40°C to +85°C        | 500 MHz              | 12M bit        | 1.05 V DD , 2.5 V DD_IO , 1.5 V DD_DRAM | BP-576           | 576-Ball BGA_ED       |
+| Model | Temperature Range 1 | Instruction Rate 2 | On-Chip DRAM | Operating Voltage | Package Option | Package Description |
+| - | - | - | - | - | - | - |
+| ADSP-TS202SABP-050 | -40°C to +85°C | 500 MHz | 12M bit | 1.05 V DD , 2.5 V DD_IO , 1.5 V DD_DRAM | BP-576 | 576-Ball BGA_ED |
+| ADSP-TS202SABPZ050 3 | -40°C to +85°C | 500 MHz | 12M bit | 1.05 V DD , 2.5 V DD_IO , 1.5 V DD_DRAM | BP-576 | 576-Ball BGA_ED |
 
 1
 

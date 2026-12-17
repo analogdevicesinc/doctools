@@ -15,15 +15,15 @@ Order the MAX1669EVSYS for complete PC-based evaluation of the MAX1669. Order th
 
 ## Component List
 
-| DESIGNATION                     |   QTY | DESCRIPTION                                                                           |
-|---------------------------------|-------|---------------------------------------------------------------------------------------|
-| C1                              |     1 | 0.1 µ F, 16V X7R ceramic capacitor Taiyo YudenEMK107BJ104KA or Murata GRM39X7R104K016 |
-| C2                              |     1 | 2200pF, 50V X7R ceramic capacitor                                                     |
-| J1                              |     1 | 2 x 10 right-angle female receptacle                                                  |
-| J2, J3, JU1, JU2, JU3, JU5, JU7 |     7 | 3-pin headers                                                                         |
-| JU4, JU6                        |     0 | Not installed                                                                         |
-| N1                              |     1 | N-channel MOSFET (2.7A, 30V) Fairchild FDN359AN                                       |
-| P1                              |     1 | P-channelMOSFET(SO8) (-3.0A,60V) Fairchild NDS9407                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1 µ F, 16V X7R ceramic capacitor Taiyo YudenEMK107BJ104KA or Murata GRM39X7R104K016 |
+| C2 | 1 | 2200pF, 50V X7R ceramic capacitor |
+| J1 | 1 | 2 x 10 right-angle female receptacle |
+| J2, J3, JU1, JU2, JU3, JU5, JU7 | 7 | 3-pin headers |
+| JU4, JU6 | 0 | Not installed |
+| N1 | 1 | N-channel MOSFET (2.7A, 30V) Fairchild FDN359AN |
+| P1 | 1 | P-channelMOSFET(SO8) (-3.0A,60V) Fairchild NDS9407 |
 
 ## Features
 
@@ -38,29 +38,29 @@ Order the MAX1669EVSYS for complete PC-based evaluation of the MAX1669. Order th
 
 ## Ordering Information
 
-| PART         | SMBus INTERFACE TYPE   | IC PACKAGE   |
-|--------------|------------------------|--------------|
-| MAX1669EVKIT | User supplied          | 16 QSOP      |
-| MAX1669EVSYS | MAXSMBUS               | 16 QSOP      |
+| PART | SMBus INTERFACE TYPE | IC PACKAGE |
+| - | - | - |
+| MAX1669EVKIT | User supplied | 16 QSOP |
+| MAX1669EVSYS | MAXSMBUS | 16 QSOP |
 
 Note: The MAX1669 EV kit software is provided with the MAX1669EVKIT. However, to use the software, the MAXSMBUS board is required to interface the EV kit to the computer.
 
 ## MAX1669EVSYS Component List
 
-| PART         |   QTY | DESCRIPTION           |
-|--------------|-------|-----------------------|
-| MAX1669EVKIT |     1 | MAX1669 EV kit        |
-| MAXSMBUS     |     1 | SMBus interface board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1669EVKIT | 1 | MAX1669 EV kit |
+| MAXSMBUS | 1 | SMBus interface board |
 
 ## Component Suppliers
 
-| SUPPLIER                  | PHONE        | FAX          |
-|---------------------------|--------------|--------------|
-| Central Semiconductor     | 515-435-1110 | 515-435-1824 |
-| Fairchild                 | 408-822-2000 | 408-822-2102 |
-| General Semiconductor     | 631-847-3000 | 631-847-3236 |
-| Motorola                  | 303-675-2140 | 303-675-2150 |
-| Taiyo Yuden               | 408-573-4150 | 408-573-4159 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Central Semiconductor | 515-435-1110 | 515-435-1824 |
+| Fairchild | 408-822-2000 | 408-822-2102 |
+| General Semiconductor | 631-847-3000 | 631-847-3236 |
+| Motorola | 303-675-2140 | 303-675-2150 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 | Vishay Liteon/Diodes Inc. | 805-446-4800 | 805-446-4850 |
 
 Note: Please indicate you are using the MAX1669 when contacting these manufacturers.
@@ -79,22 +79,22 @@ For price, delivery, and to place orders, please contact Maxim Distribution at 1
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                                         |
-|---------------|-------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Q1            |     1 | PNP bipolar transistor Fairchild MMBT3906, Central Semiconductor CMPT3906, General Semiconductor MMBT3906, Motorola MMBT3906, or Vishay Liteon/Diodes Inc. MMBT3906 |
-| Q2            |     1 | NPN bipolar transistor Fairchild MMBT3904, Central Semiconductor CMPT3904, General Semiconductor MMBT3904, Motorola MMBT3904, or Vishay Liteon/Diodes Inc. MMBT3904 |
-| R1, R3, R7    |     3 | 100k Ω 5% resistors                                                                                                                                                 |
-| R2            |     1 | 1M Ω ±5% resistor                                                                                                                                                   |
-| R4            |     1 | 10k Ω ±5% resistor                                                                                                                                                  |
-| R5            |     1 | 221k Ω ±1% resistor                                                                                                                                                 |
-| R6            |     1 | 100k Ω ±1% resistor                                                                                                                                                 |
-| R8            |     1 | 2.43k Ω ±1% resistor                                                                                                                                                |
-| R9            |     1 | 1.21k Ω ±1% resistor                                                                                                                                                |
-| SW1           |     1 | Slide switch                                                                                                                                                        |
-| U1            |     1 | MAX1669EEE                                                                                                                                                          |
-| None          |     5 | Shunts                                                                                                                                                              |
-| None          |     1 | Fan, 40 x 40 x 20mm, 12V, 170mA                                                                                                                                     |
-| None          |     1 | 3.5in software disk (MAX1669 EV kit)                                                                                                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q1 | 1 | PNP bipolar transistor Fairchild MMBT3906, Central Semiconductor CMPT3906, General Semiconductor MMBT3906, Motorola MMBT3906, or Vishay Liteon/Diodes Inc. MMBT3906 |
+| Q2 | 1 | NPN bipolar transistor Fairchild MMBT3904, Central Semiconductor CMPT3904, General Semiconductor MMBT3904, Motorola MMBT3904, or Vishay Liteon/Diodes Inc. MMBT3904 |
+| R1, R3, R7 | 3 | 100k Ω 5% resistors |
+| R2 | 1 | 1M Ω ±5% resistor |
+| R4 | 1 | 10k Ω ±5% resistor |
+| R5 | 1 | 221k Ω ±1% resistor |
+| R6 | 1 | 100k Ω ±1% resistor |
+| R8 | 1 | 2.43k Ω ±1% resistor |
+| R9 | 1 | 1.21k Ω ±1% resistor |
+| SW1 | 1 | Slide switch |
+| U1 | 1 | MAX1669EEE |
+| None | 5 | Shunts |
+| None | 1 | Fan, 40 x 40 x 20mm, 12V, 170mA |
+| None | 1 | 3.5in software disk (MAX1669 EV kit) |
 
 ## Quick Start
 
@@ -172,17 +172,17 @@ Data logging is activated by checking the Data Logging checkbox. Data logging sa
 
 Table 1. JU1, JU2, and JU3 Shunt Settings for SMBus Address
 
-| SHUNT LOCATION   | SHUNT LOCATION   | SHUNT LOCATION   | MAX1669 ADDRESS   | MAX1669 ADDRESS   |
-|------------------|------------------|------------------|-------------------|-------------------|
-| JU1              | JU2              | JU3              | BINARY            | HEX               |
-| 2-3              | 2-3              | 2-3              | 0011              | 0x30              |
-| 2-3              | 2-3              | 1-2              | 0011              | 0x32              |
-| 2-3              | 1-2              | 2-3              | 0011              | 0x34              |
-| 2-3              | 1-2              | 1-2              | 0101              | 0x52              |
-| 1-2              | 2-3              | 2-3              | 0101              | 0x54              |
-| 1-2              | 2-3              | 1-2              | 0101              | 0x56              |
-| 1-2              | 1-2              | 2-3              | 1001              | 0x98              |
-| 1-2*             | 1-2*             | 1-2*             | 1001 101          | 0x9A              |
+| SHUNT LOCATION | SHUNT LOCATION | SHUNT LOCATION | MAX1669 ADDRESS | MAX1669 ADDRESS |
+| - | - | - | - | - |
+| JU1 | JU2 | JU3 | BINARY | HEX |
+| 2-3 | 2-3 | 2-3 | 0011 | 0x30 |
+| 2-3 | 2-3 | 1-2 | 0011 | 0x32 |
+| 2-3 | 1-2 | 2-3 | 0011 | 0x34 |
+| 2-3 | 1-2 | 1-2 | 0101 | 0x52 |
+| 1-2 | 2-3 | 2-3 | 0101 | 0x54 |
+| 1-2 | 2-3 | 1-2 | 0101 | 0x56 |
+| 1-2 | 1-2 | 2-3 | 1001 | 0x98 |
+| 1-2* | 1-2* | 1-2* | 1001 101 | 0x9A |
 
 *Default
 
@@ -212,11 +212,11 @@ The linear portion of the MAX1669 EV kit consists of the MOSFET P1, transistor Q
 
 Table 2. JU5 and JU7 Shunt Settings
 
-| JUMPER   | SHUNT LOCATION   | SHUNT LOCATION   |
-|----------|------------------|------------------|
-|          | PWM              | LINEAR           |
-| JU5      | 1-2*             | 2-3              |
-| JU7      | 2-3*             | 1-2              |
+| JUMPER | SHUNT LOCATION | SHUNT LOCATION |
+| - | - | - |
+|  | PWM | LINEAR |
+| JU5 | 1-2* | 2-3 |
+| JU7 | 2-3* | 1-2 |
 
 *Default
 

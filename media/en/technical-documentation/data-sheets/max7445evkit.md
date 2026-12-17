@@ -7,23 +7,23 @@ The MAX7445 EV kit can be used to evaluate the MAX7445-MAX7449.
 
 ## Component List
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                                                  |
-|------------------|-------|--------------------------------------------------------------------------------------------------------------|
-| C1               |     1 | 1µF ±20%, 6.3V X5R ceramic capacitor (0603) Taiyo Yuden JMK107BJ105MA or equivalent                          |
-| C2-C6            |     5 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Taiyo Yuden EMK107BJ104KA or TDK C1608X7R1C104KT or equivalent |
-| C7-C10           |     4 | 220µF ±20%, 6.3V aluminum electrolytic capacitors (6.3mm x 6.0mm) Sanyo 6CV220AX                             |
-| EXTSYNC          |     1 | 50 Ω BNC PC board mount-jack connector                                                                       |
-| IPA-IPD, OPA-OPD |     8 | 75 Ω BNC PC board mount-jack connectors                                                                      |
-| JU1-JU7          |     7 | 3-pin headers                                                                                                |
-| JU8-JU16         |     8 | 2-pin headers                                                                                                |
-| R1-R8            |     8 | 75 Ω ±1% resistors (0603)                                                                                    |
-| R9-R12           |     4 | 200 Ω ±1% resistors (0603)                                                                                   |
-| R13-R16          |     4 | 162 Ω ±1% resistors (0603)                                                                                   |
-| R17              |     1 | 0 Ω resistor (0603)                                                                                          |
-| TB1              |     1 | 2-circuit terminal block                                                                                     |
-| U1               |     1 | MAX7445EUD (14-pin TSSOP)                                                                                    |
-| None             |    15 | Shunts                                                                                                       |
-| None             |     1 | MAX7445 PC board                                                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ±20%, 6.3V X5R ceramic capacitor (0603) Taiyo Yuden JMK107BJ105MA or equivalent |
+| C2-C6 | 5 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Taiyo Yuden EMK107BJ104KA or TDK C1608X7R1C104KT or equivalent |
+| C7-C10 | 4 | 220µF ±20%, 6.3V aluminum electrolytic capacitors (6.3mm x 6.0mm) Sanyo 6CV220AX |
+| EXTSYNC | 1 | 50 Ω BNC PC board mount-jack connector |
+| IPA-IPD, OPA-OPD | 8 | 75 Ω BNC PC board mount-jack connectors |
+| JU1-JU7 | 7 | 3-pin headers |
+| JU8-JU16 | 8 | 2-pin headers |
+| R1-R8 | 8 | 75 Ω ±1% resistors (0603) |
+| R9-R12 | 4 | 200 Ω ±1% resistors (0603) |
+| R13-R16 | 4 | 162 Ω ±1% resistors (0603) |
+| R17 | 1 | 0 Ω resistor (0603) |
+| TB1 | 1 | 2-circuit terminal block |
+| U1 | 1 | MAX7445EUD (14-pin TSSOP) |
+| None | 15 | Shunts |
+| None | 1 | MAX7445 PC board |
 
 <!-- image -->
 
@@ -38,8 +38,8 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE   |
-|--------------|------------------|--------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX7445EVKIT | 0 ° C to +70 ° C | 14 TSSOP-EP* |
 
 * EP = Exposed pad.
@@ -74,11 +74,11 @@ Maxim Integrated Products
 
 ## Component Suppliers
 
-| SUPPLER     | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| Sanyo       | 619-661-6835 | 619-661-1055 | www.sanyo.com         |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Sanyo | 619-661-6835 | 619-661-1055 | www.sanyo.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Please indicate that you are using the MAX7445-MAX7449 when contacting these suppliers.
 
@@ -96,21 +96,21 @@ The MAX7445 EV kit provides options for evaluating the MAX7445 with a video-sign
 
 Table 1. Jumper Functions (JU1-JU4)
 
-| JU1 SHUNT LOCATION     | JU2 SHUNT LOCATION     | JU3 SHUNT LOCATION     | JU4 SHUNT LOCATION     | INPUT TERMINATION   |
-|------------------------|------------------------|------------------------|------------------------|---------------------|
-| Pins 1 and 2           | Pins 1 and 2           | Pins 1 and 2           | Pins 1 and 2           | 75 Ω                |
-| Pins 2 and 3           | Pins 2 and 3           | Pins 2 and 3           | Pins 2 and 3           | 200 Ω               |
-| All other combinations | All other combinations | All other combinations | All other combinations | Undefined           |
+| JU1 SHUNT LOCATION | JU2 SHUNT LOCATION | JU3 SHUNT LOCATION | JU4 SHUNT LOCATION | INPUT TERMINATION |
+| - | - | - | - | - |
+| Pins 1 and 2 | Pins 1 and 2 | Pins 1 and 2 | Pins 1 and 2 | 75 Ω |
+| Pins 2 and 3 | Pins 2 and 3 | Pins 2 and 3 | Pins 2 and 3 | 200 Ω |
+| All other combinations | All other combinations | All other combinations | All other combinations | Undefined |
 
 Note: To emulate a 200 Ω DAC source resistor when driving from a 75 Ω generator, remove jumpers JU8, JU10, JU11, and JU12. The 162 Ω resistor added to the standard 75 Ω terminate equals approximately 200 Ω .
 
 Table 2. JU5 Functions (GAIN)
 
-| JU5 SHUNT LOCATION     | GAIN PIN         |   MAX7445 OUTPUT BUFFER GAIN (dB) |
-|------------------------|------------------|-----------------------------------|
-| Pins 1 and 2           | Connected to VCC |                              +9.5 |
-| Pins 2 and 3 (default) | Connected to GND |                              +6.0 |
-| Open (not installed)   | Floating         |                               +12 |
+| JU5 SHUNT LOCATION | GAIN PIN | MAX7445 OUTPUT BUFFER GAIN (dB) |
+| - | - | - |
+| Pins 1 and 2 | Connected to VCC | +9.5 |
+| Pins 2 and 3 (default) | Connected to GND | +6.0 |
+| Open (not installed) | Floating | +12 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -128,37 +128,37 @@ The MAX7449 requires an external TTL logic signal (H-sync) connected to EXTSYNC 
 
 Table 3. JU6 Functions (SELECT)
 
-|                        |                  | OPERATING MODE   | OPERATING MODE     | OPERATING MODE   | OPERATING MODE   |
-|------------------------|------------------|------------------|--------------------|------------------|------------------|
-| JU6 SHUNT LOCATION     | SELECT PIN       | CHANNEL          | CHANNEL ASSIGNMENT | CLAMP LEVEL (V)  | SYNC SOURCE      |
-| Pins 1 and 2           | Connected to VCC | A                | CVBS               | 0.8              | Channel A        |
-| Pins 1 and 2           | Connected to VCC | B                | Y                  | 0.8              | Channel A        |
-| Pins 1 and 2           | Connected to VCC | C                | C                  | 1.6              | Channel A        |
-| Pins 1 and 2           | Connected to VCC | D                | CVBS ASYNC         | 0.8              | Channel D        |
-| Pins 2 and 3 (default) | Connected to GND | A                | CVBS               | 0.8              | Channel A        |
-| Pins 2 and 3 (default) | Connected to GND | B                | R                  | 1.4              | Channel A        |
-| Pins 2 and 3 (default) | Connected to GND | C                | G                  | 1.4              | Channel A        |
-| Pins 2 and 3 (default) | Connected to GND | D                | B                  | 1.4              | Channel A        |
-| Open (not installed)   | Floating         | A                | G (with sync)      | 0.8              | Channel A        |
-| Open (not installed)   | Floating         | B                | R                  | 1.4              | Channel A        |
-| Open (not installed)   | Floating         | C                | B                  | 1.4              | Channel A        |
-| Open (not installed)   | Floating         | D                | CVBS ASYNC         | 0.8              | Channel D        |
+|  |  | OPERATING MODE | OPERATING MODE | OPERATING MODE | OPERATING MODE |
+| - | - | - | - | - | - |
+| JU6 SHUNT LOCATION | SELECT PIN | CHANNEL | CHANNEL ASSIGNMENT | CLAMP LEVEL (V) | SYNC SOURCE |
+| Pins 1 and 2 | Connected to VCC | A | CVBS | 0.8 | Channel A |
+| Pins 1 and 2 | Connected to VCC | B | Y | 0.8 | Channel A |
+| Pins 1 and 2 | Connected to VCC | C | C | 1.6 | Channel A |
+| Pins 1 and 2 | Connected to VCC | D | CVBS ASYNC | 0.8 | Channel D |
+| Pins 2 and 3 (default) | Connected to GND | A | CVBS | 0.8 | Channel A |
+| Pins 2 and 3 (default) | Connected to GND | B | R | 1.4 | Channel A |
+| Pins 2 and 3 (default) | Connected to GND | C | G | 1.4 | Channel A |
+| Pins 2 and 3 (default) | Connected to GND | D | B | 1.4 | Channel A |
+| Open (not installed) | Floating | A | G (with sync) | 0.8 | Channel A |
+| Open (not installed) | Floating | B | R | 1.4 | Channel A |
+| Open (not installed) | Floating | C | B | 1.4 | Channel A |
+| Open (not installed) | Floating | D | CVBS ASYNC | 0.8 | Channel D |
 
 Table 4. JU7 Functions (DISABLE)
 
-| JU7 SHUNT LOCATION     | DISABLE PIN      | MAX7445 OUTPUT   |
-|------------------------|------------------|------------------|
-| Pins 1 and 2           | Connected to VCC | Outputs disabled |
-| Pins 2 and 3 (default) | Connected to GND | Outputs enabled  |
-| Open (not installed)   | Floating         | Undefined        |
+| JU7 SHUNT LOCATION | DISABLE PIN | MAX7445 OUTPUT |
+| - | - | - |
+| Pins 1 and 2 | Connected to VCC | Outputs disabled |
+| Pins 2 and 3 (default) | Connected to GND | Outputs enabled |
+| Open (not installed) | Floating | Undefined |
 
 Table 5. MAX7449 Channel Assignment
 
-| EV KIT I/O LABELS   | CHANNEL ASSIGNMENT   |   CLAMP LEVEL (V) | SYNC SOURCE   |
-|---------------------|----------------------|-------------------|---------------|
-| IPB, OPB            | R                    |               1.4 | EXTSYNC       |
-| IPC, OPC            | G                    |               1.4 | EXTSYNC       |
-| IPD, OPD            | B                    |               1.4 | EXTSYNC       |
+| EV KIT I/O LABELS | CHANNEL ASSIGNMENT | CLAMP LEVEL (V) | SYNC SOURCE |
+| - | - | - | - |
+| IPB, OPB | R | 1.4 | EXTSYNC |
+| IPC, OPC | G | 1.4 | EXTSYNC |
+| IPD, OPD | B | 1.4 | EXTSYNC |
 
 Note:
 

@@ -11,13 +11,13 @@ Warning: The MAX5090 EV kit is designed to operate with high voltages. Dangerous
 
 Under severe fault or failure conditions, this EV kit may dissipate large amounts of power, which could result in the mechanical ejection of a component or component debris at high velocity. Operate this EV kit with care to avoid possible injury.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                              |
-|---------------|-------|------------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 68µF ±20%, 100V electrolytic capacitors (12.5mm x 13.5mm) Panasonic EEVFK2A680Q          |
-| C3            |     1 | 0.47µF ±10%, 100V X7R ceramic capacitor (0805) Murata GRM21BR72A474KA                    |
-| C4            |     1 | 1µF ±20%, 100V X7R ceramic capacitor (1206) TDK C3216X7R2A105K                           |
-| C5            |     1 | 3.3µF ±10%, 25V X5R ceramic capacitor (0805) Murata GRM21BR61E335KA                      |
-| C6            |     1 | 0.047µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H473KA TDK C1608X7R1H473K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 68µF ±20%, 100V electrolytic capacitors (12.5mm x 13.5mm) Panasonic EEVFK2A680Q |
+| C3 | 1 | 0.47µF ±10%, 100V X7R ceramic capacitor (0805) Murata GRM21BR72A474KA |
+| C4 | 1 | 1µF ±20%, 100V X7R ceramic capacitor (1206) TDK C3216X7R2A105K |
+| C5 | 1 | 3.3µF ±10%, 25V X5R ceramic capacitor (0805) Murata GRM21BR61E335KA |
+| C6 | 1 | 0.047µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H473KA TDK C1608X7R1H473K |
 
 ## MAXIM
 
@@ -32,21 +32,21 @@ Under severe fault or failure conditions, this EV kit may dissipate large amount
 
 ## Ordering Information
 
-| PART         | TEMP RANGE*   | IC PACKAGE          |
-|--------------|---------------|---------------------|
-| MAX5090EVKIT | 0°C to +70°C  | 16 TQFN (5mm x 5mm) |
+| PART | TEMP RANGE* | IC PACKAGE |
+| - | - | - |
+| MAX5090EVKIT | 0°C to +70°C | 16 TQFN (5mm x 5mm) |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C7            |     1 | 0.22µF ±20%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C224K TDK C1608X7R1C224K |
-| C8            |     1 | 100µF ±20%, 6.3V, 40m Ω electrolytic capacitor (6.3mm x 5.9mm) Sanyo 6SVQP100M         |
-| D1            |     1 | 100V, 5A Schottky barrier rectifier Diodes Incorporated PDS5100H                       |
-| JU1           |     1 | 2-pin header                                                                           |
-| L1            |     1 | 100µH, 3A inductor Coilcraft DO5022P-104 Coiltronics DRA127-101                        |
-| R1            |     1 | 13.3k Ω ±1% resistor (0603)                                                            |
-| R2            |     1 | 4.42k Ω ±1% resistor (0603)                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C7 | 1 | 0.22µF ±20%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C224K TDK C1608X7R1C224K |
+| C8 | 1 | 100µF ±20%, 6.3V, 40m Ω electrolytic capacitor (6.3mm x 5.9mm) Sanyo 6SVQP100M |
+| D1 | 1 | 100V, 5A Schottky barrier rectifier Diodes Incorporated PDS5100H |
+| JU1 | 1 | 2-pin header |
+| L1 | 1 | 100µH, 3A inductor Coilcraft DO5022P-104 Coiltronics DRA127-101 |
+| R1 | 1 | 13.3k Ω ±1% resistor (0603) |
+| R2 | 1 | 4.42k Ω ±1% resistor (0603) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -62,14 +62,14 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                  |
-|---------------|-------|------------------------------|
-| R3            |     1 | 10 Ω ±5% resistor (0805)     |
-| R4            |     1 | 1M Ω ±5% resistor (0603)     |
-| R5            |     1 | 10k Ω ±5% resistor (0603)    |
-| U1            |     1 | MAX5090CATE (TQFN 5mm x 5mm) |
-| -             |     1 | Shunts                       |
-| -             |     1 | MAX5090 EV kit PC board      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R3 | 1 | 10 Ω ±5% resistor (0805) |
+| R4 | 1 | 1M Ω ±5% resistor (0603) |
+| R5 | 1 | 10k Ω ±5% resistor (0603) |
+| U1 | 1 | MAX5090CATE (TQFN 5mm x 5mm) |
+| - | 1 | Shunts |
+| - | 1 | MAX5090 EV kit PC board |
 
 ## Recommended Equipment
 
@@ -92,15 +92,15 @@ For instructions on selecting the feedback resistors for other output voltages, 
 
 ## Component Suppliers
 
-| SUPPLIER            | PHONE        | WEBSITE               |
-|---------------------|--------------|-----------------------|
-| Coilcraft           | 847-639-6400 | www.coilcraft.com     |
-| Coiltronics         | 561-752-5000 | www.cooperet.com      |
-| Diodes Incorporated | 805-446-4800 | www.diodes.com        |
-| Murata              | 770-436-1300 | www.murata.com        |
-| Panasonic           | 714-373-7366 | www.panasonic.com     |
-| Sanyo               | 619-661-6835 | www.sanyodevice.com   |
-| TDK                 | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft | 847-639-6400 | www.coilcraft.com |
+| Coiltronics | 561-752-5000 | www.cooperet.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Murata | 770-436-1300 | www.murata.com |
+| Panasonic | 714-373-7366 | www.panasonic.com |
+| Sanyo | 619-661-6835 | www.sanyodevice.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5090 when contact-
 
@@ -122,10 +122,10 @@ The MAX5090 EV kit features a shutdown mode that reduces the quiescent current t
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | ON/ OFF PIN                 | MAX5090 EV KIT OUTPUT        |
-|------------------|-----------------------------|------------------------------|
-| Not installed    | Connected to VIN through R4 | MAX5090 enabled, V OUT = 5V  |
-| Installed        | Connected to GND            | MAX5090 disabled, V OUT = 0V |
+| SHUNT LOCATION | ON/ OFF PIN | MAX5090 EV KIT OUTPUT |
+| - | - | - |
+| Not installed | Connected to VIN through R4 | MAX5090 enabled, V OUT = 5V |
+| Installed | Connected to GND | MAX5090 disabled, V OUT = 0V |
 
 ## External Clock Synchronization
 

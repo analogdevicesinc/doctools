@@ -15,36 +15,36 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## MAX1282 EV System
 
-| PART             |   QTY | DESCRIPTION                   |
-|------------------|-------|-------------------------------|
-| MAX1282EVKIT     |     1 | MAX1282 EV kit                |
-| 68HC16MODULE-DIP |     1 | 68HC16 µC module              |
-| USBT0232+        |     1 | USB-to-COM port adapter board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1282EVKIT | 1 | MAX1282 EV kit |
+| 68HC16MODULE-DIP | 1 | 68HC16 µC module |
+| USBT0232+ | 1 | USB-to-COM port adapter board |
 
 ## MAX1282 EV Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                   |
-|---------------|-------|-------------------------------|
-| C1 - C4, C10  |     5 | 0.01µF ceramic capacitors     |
-| C9            |     1 | 4.7µF tantalum capacitor      |
-| C11, C13      |     2 | 0.1µF ceramic capacitors      |
-| C12, C14      |     2 | 10µF, 10V tantalum capacitors |
-| J1            |     1 | 2x20 right-angle socket       |
-| JU1           |     1 | 2-pin header                  |
-| JU2           |     1 | 3-pin header                  |
-| R1 - R4       |     4 | 300 Ω ± 5% resistors          |
-| R9, R10       |     2 | 10 Ω ± 1% resistors           |
-| TP1           |     1 | 8-pin header                  |
-| U1            |     1 | MAX1282BCUE (16-pin TSSOP)    |
-| -             |     1 | PCB: MAX1282 Evaluation Kit   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 - C4, C10 | 5 | 0.01µF ceramic capacitors |
+| C9 | 1 | 4.7µF tantalum capacitor |
+| C11, C13 | 2 | 0.1µF ceramic capacitors |
+| C12, C14 | 2 | 10µF, 10V tantalum capacitors |
+| J1 | 1 | 2x20 right-angle socket |
+| JU1 | 1 | 2-pin header |
+| JU2 | 1 | 3-pin header |
+| R1 - R4 | 4 | 300 Ω ± 5% resistors |
+| R9, R10 | 2 | 10 Ω ± 1% resistors |
+| TP1 | 1 | 8-pin header |
+| U1 | 1 | MAX1282BCUE (16-pin TSSOP) |
+| - | 1 | PCB: MAX1282 Evaluation Kit |
 
 ## MAX1282 EV Kit Files
 
-| FILE        | DESCRIPTION                                |
-|-------------|--------------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | INSTALL.EXE | Installs the EV kit files on your computer |
-| MAX1282.EXE | Application program                        |
-| KIT1282.C16 | Software loaded into 68HC16 µ C            |
+| MAX1282.EXE | Application program |
+| KIT1282.C16 | Software loaded into 68HC16 µ C |
 
 - ♦ Proven PCB Layout
 - ♦ Convenient On-Board Test Points
@@ -55,9 +55,9 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | INTERFACE        |
-|--------------|--------------|------------------|
-| MAX1282EVKIT | 0°C to +70°C | User supplied    |
+| PART | TEMP RANGE | INTERFACE |
+| - | - | - |
+| MAX1282EVKIT | 0°C to +70°C | User supplied |
 | MAX1282EVC16 | 0°C to +70°C | Windows software |
 
 Note: MAX1282 software is designed for use with the complete EV system, MAX1282EVC16 (includes 68HC16MODULE-DIP module, USBT0232, and MAX1282EVKIT). If the MAX1282 evaluation software will not be used, the MAX1282EVKIT board can be purchased by itself, without the µC.
@@ -128,12 +128,12 @@ The MAX1282 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | POSITION   | FUNCTION                               |
-|----------|------------|----------------------------------------|
-| JU1      | Closed*    | COM tied to GND                        |
-| JU1      | Open       | COM must be connected to analog common |
-| JU2      | 1-2*       | Operate                                |
-| JU2      | 2-3        | Shutdown                               |
+| JUMPER | POSITION | FUNCTION |
+| - | - | - |
+| JU1 | Closed* | COM tied to GND |
+| JU1 | Open | COM must be connected to analog common |
+| JU2 | 1-2* | Operate |
+| JU2 | 2-3 | Shutdown |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

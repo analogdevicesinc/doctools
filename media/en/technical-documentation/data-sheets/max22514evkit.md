@@ -21,8 +21,8 @@ tab).  Windows®  7  or newer Windows operating system is required to use the EV
 
 ## MAX22514 EV Kit Files
 
-| FILE                           | DESCRIPTION                             |
-|--------------------------------|-----------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX22513_5EVKIT SetupVx.xx.exe | Installs EV kit files onto the computer |
 
 Ordering Information appears at end of data sheet.
@@ -83,17 +83,17 @@ Figure 1. MAX22514 EV Kit Software, EV Kit is Connected
 
 ## Table 1. Jumper Connection Guide
 
-| JUMPER   | CONNECTION   | FEATURE                                                                                                                |
-|----------|--------------|------------------------------------------------------------------------------------------------------------------------|
-| J1       | 1-2*         | LIN is connected to the 6V DC-DC output.                                                                               |
-| J1       | 1-3          | LIN is connected to PV24.                                                                                              |
-| J1       | 1-4          | LIN is connected to V 5 , disabling the internal 5V regulator. Connect an external supply to V 5 for normal operation. |
-| J3       | OPEN*        | RESET is high (pulled up to V L through a 10k  resistor).                                                             |
-| J3       | CLOSED       | RESET is low.                                                                                                          |
-| J6       | 1-2          | V L is connected to V 5 (5V) linear regulator output.                                                                  |
-| J6       | 2-3*         | V L is connected to V 33 (3.3V) linear regulator output.                                                               |
-| J10      | 1-2*         | TXEN is high (connected to V L ).                                                                                      |
-| J10      | 2-3          | TXEN is low.                                                                                                           |
+| JUMPER | CONNECTION | FEATURE |
+| - | - | - |
+| J1 | 1-2* | LIN is connected to the 6V DC-DC output. |
+| J1 | 1-3 | LIN is connected to PV24. |
+| J1 | 1-4 | LIN is connected to V 5 , disabling the internal 5V regulator. Connect an external supply to V 5 for normal operation. |
+| J3 | OPEN* | RESET is high (pulled up to V L through a 10k  resistor). |
+| J3 | CLOSED | RESET is low. |
+| J6 | 1-2 | V L is connected to V 5 (5V) linear regulator output. |
+| J6 | 2-3* | V L is connected to V 33 (3.3V) linear regulator output. |
+| J10 | 1-2* | TXEN is high (connected to V L ). |
+| J10 | 2-3 | TXEN is low. |
 
 ## Detailed Description of Hardware
 
@@ -131,8 +131,8 @@ Figure 2. MAX22514 EV Kit Software, I/O Pin Status
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX22514EVKIT# | EV Kit |
 
 #Denotes RoHS compliance.
@@ -141,38 +141,38 @@ Figure 2. MAX22514 EV Kit Software, I/O Pin Status
 
 ## MAX22514 EV Kit Bill of Materials
 
-| REF_DES                       | DNI/DNP   |   QTY | VALUE            | DESCRIPTION                                                                             |
-|-------------------------------|-----------|-------|------------------|-----------------------------------------------------------------------------------------|
-| C1                            | -         |     1 | 0.01UF           | CAP; SMT (0603); 0.01UF; 5%; 100V; C0G; CERAMIC                                         |
-| C2                            | -         |     1 | 1UF              | CAP; SMT (0603); 1UF; 10%; 50V; X7R; CERAMIC                                            |
-| C3, C5, C8                    | -         |     3 | 1UF              | CAP; SMT (0402); 1UF; 10%; 6.3V; X7R; CERAMIC                                           |
-| C4                            | -         |     1 | 6.8UF            | CAP; SMT (1206); 6.8UF; 10%; 50V; X5R; CERAMIC                                          |
-| C6, C7                        | -         |     2 | 18PF             | CAP; SMT (0402); 18PF; 5%; 50V; C0G; CERAMIC                                            |
-| C9                            | -         |     1 | 0.1UF            | CAP; SMT (0603); 0.1UF; 10%; 50V; X7R; CERAMIC                                          |
-| C10, C11                      | -         |     2 | 330PF            | CAP; SMT (0402); 330PF; 10%; 50V; X7R; CERAMIC                                          |
-| C12, C20, C21, C25, C27-C31   | -         |     9 | 0.1UF            | CAP; SMT (0402); 0.1UF; 5%; 10V; X7R; CERAMIC                                           |
-| C13, C24, C26                 | -         |     3 | 4.7UF            | CAP; SMT (0402); 4.7UF; 20%; 10V; X5R; CERAMIC                                          |
-| C14                           | -         |     1 | 1UF              | CAP; SMT (0603); 1UF; 10%; 16V; X7R; CERAMIC                                            |
-| C15                           | -         |     1 | 33UF             | CAP; SMT (2220); 33UF; 20%; 25V; X7R; CERAMIC                                           |
-| C16                           | -         |     1 | 3300PF           | CAP; SMT (0402); 3300PF; 10%; 50V; X7R; CERAMIC                                         |
-| C17                           | -         |     1 | 1UF              | CAP; SMT (0603); 1UF; 20%; 16V; X7R; CERAMIC                                            |
-| C18                           | -         |     1 | 10UF             | CAP; SMT (0805); 10UF; 10%; 10V; X5R; CERAMIC                                           |
-| C19                           | -         |     1 | 0.01UF           | CAP; SMT (0201); 0.01UF; 10%; 10V; X7R; CERAMIC                                         |
-| DS1                           | -         |     1 | LGL29K-G2J1-24-Z | DIODE; LED; SMARTLED; GREEN; SMT; PIV=1.7V; IF=0.02A                                    |
-| J1                            | -         |     1 | TSW-104-07-L-S   | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 4PINS       |
-| J3                            | -         |     1 | TSW-102-07-T-S   | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 2PINS; -55 DEGC TO +105 DEGC |
-| J6, J10                       | -         |     2 | TSW-103-07-T-S   | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 3PINS                        |
-| J9                            | -         |     1 | ZX62D-AB-5P8(30) | CONNECTOR; FEMALE; SMT; USB MICRO CONNECTOR; RIGHT ANGLE; 5PINS                         |
-| L1                            | -         |     1 | 27UH             | INDUCTOR; SMT; SHIELDED; 27UH; 20%; 0.8A                                                |
-| L2                            | -         |     1 | 33UH             | INDUCTOR; SMT; MAGNETICALLY SHIELDED; 33UH; TOL=+/-20%; 1.3A                            |
-| L3                            | -         |     1 | 600              | INDUCTOR; SMT (0805); FERRITE-BEAD; 600; TOL=+/-25%; 0.2A                               |
-| MISC1                         | -         |     1 | 68784-0001       | CONNECTOR; MALE; USB; USB A PLUG TO MICRO B PLUG CABLE ASSY; STRAIGHT; 4PINS-5PINS      |
-| R1                            | -         |     1 | 10K              | RES; SMT (0603); 10K; 1%; +/-100PPM/DEGC; 0.1000W                                       |
-| R2, R4, R7, R9, R10, R21, R22 | -         |     7 | 10K              | RES; SMT (0402); 10K; 1%; +/-100PPM/DEGC; 0.0630W                                       |
-| R3                            | -         |     1 | 1K               | RES; SMT (0603); 1K; 1%; +/-100PPM/DEGC; 0.1000W                                        |
-| R5                            | -         |     1 | 412K             | RES; SMT (0603); 412K; 1%; +/-100PPM/DEGC; 0.1000W                                      |
-| R6                            | -         |     1 | 73.2K            | RES; SMT (0603); 73.2K; 1%; +/-100PPM/DEGC; 0.1000W                                     |
-| R8                            | -         |     1 | 15K              | RES; SMT (0402); 15K; 1%; +/-100PPM/DEGC; 0.1000W                                       |
+| REF_DES | DNI/DNP | QTY | VALUE | DESCRIPTION |
+| - | - | - | - | - |
+| C1 | - | 1 | 0.01UF | CAP; SMT (0603); 0.01UF; 5%; 100V; C0G; CERAMIC |
+| C2 | - | 1 | 1UF | CAP; SMT (0603); 1UF; 10%; 50V; X7R; CERAMIC |
+| C3, C5, C8 | - | 3 | 1UF | CAP; SMT (0402); 1UF; 10%; 6.3V; X7R; CERAMIC |
+| C4 | - | 1 | 6.8UF | CAP; SMT (1206); 6.8UF; 10%; 50V; X5R; CERAMIC |
+| C6, C7 | - | 2 | 18PF | CAP; SMT (0402); 18PF; 5%; 50V; C0G; CERAMIC |
+| C9 | - | 1 | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 50V; X7R; CERAMIC |
+| C10, C11 | - | 2 | 330PF | CAP; SMT (0402); 330PF; 10%; 50V; X7R; CERAMIC |
+| C12, C20, C21, C25, C27-C31 | - | 9 | 0.1UF | CAP; SMT (0402); 0.1UF; 5%; 10V; X7R; CERAMIC |
+| C13, C24, C26 | - | 3 | 4.7UF | CAP; SMT (0402); 4.7UF; 20%; 10V; X5R; CERAMIC |
+| C14 | - | 1 | 1UF | CAP; SMT (0603); 1UF; 10%; 16V; X7R; CERAMIC |
+| C15 | - | 1 | 33UF | CAP; SMT (2220); 33UF; 20%; 25V; X7R; CERAMIC |
+| C16 | - | 1 | 3300PF | CAP; SMT (0402); 3300PF; 10%; 50V; X7R; CERAMIC |
+| C17 | - | 1 | 1UF | CAP; SMT (0603); 1UF; 20%; 16V; X7R; CERAMIC |
+| C18 | - | 1 | 10UF | CAP; SMT (0805); 10UF; 10%; 10V; X5R; CERAMIC |
+| C19 | - | 1 | 0.01UF | CAP; SMT (0201); 0.01UF; 10%; 10V; X7R; CERAMIC |
+| DS1 | - | 1 | LGL29K-G2J1-24-Z | DIODE; LED; SMARTLED; GREEN; SMT; PIV=1.7V; IF=0.02A |
+| J1 | - | 1 | TSW-104-07-L-S | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 4PINS |
+| J3 | - | 1 | TSW-102-07-T-S | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 2PINS; -55 DEGC TO +105 DEGC |
+| J6, J10 | - | 2 | TSW-103-07-T-S | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 3PINS |
+| J9 | - | 1 | ZX62D-AB-5P8(30) | CONNECTOR; FEMALE; SMT; USB MICRO CONNECTOR; RIGHT ANGLE; 5PINS |
+| L1 | - | 1 | 27UH | INDUCTOR; SMT; SHIELDED; 27UH; 20%; 0.8A |
+| L2 | - | 1 | 33UH | INDUCTOR; SMT; MAGNETICALLY SHIELDED; 33UH; TOL=+/-20%; 1.3A |
+| L3 | - | 1 | 600 | INDUCTOR; SMT (0805); FERRITE-BEAD; 600; TOL=+/-25%; 0.2A |
+| MISC1 | - | 1 | 68784-0001 | CONNECTOR; MALE; USB; USB A PLUG TO MICRO B PLUG CABLE ASSY; STRAIGHT; 4PINS-5PINS |
+| R1 | - | 1 | 10K | RES; SMT (0603); 10K; 1%; +/-100PPM/DEGC; 0.1000W |
+| R2, R4, R7, R9, R10, R21, R22 | - | 7 | 10K | RES; SMT (0402); 10K; 1%; +/-100PPM/DEGC; 0.0630W |
+| R3 | - | 1 | 1K | RES; SMT (0603); 1K; 1%; +/-100PPM/DEGC; 0.1000W |
+| R5 | - | 1 | 412K | RES; SMT (0603); 412K; 1%; +/-100PPM/DEGC; 0.1000W |
+| R6 | - | 1 | 73.2K | RES; SMT (0603); 73.2K; 1%; +/-100PPM/DEGC; 0.1000W |
+| R8 | - | 1 | 15K | RES; SMT (0402); 15K; 1%; +/-100PPM/DEGC; 0.1000W |
 
 Evaluates: MAX22514
 
@@ -180,29 +180,29 @@ Evaluates: MAX22514
 
 ## Evaluates: MAX22514
 
-| R11                                   | -   |   1 | 2.2K           | RES; SMT (0402); 2.2K; 1%; +/-100PPM/DEGC; 0.0630W                                                                        |
-|---------------------------------------|-----|-----|----------------|---------------------------------------------------------------------------------------------------------------------------|
-| R12                                   | -   |   1 | 12K            | RES; SMT (0402); 12K; 0.10%; +/-25PPM/DEGC; 0.0630W                                                                       |
-| R13                                   | -   |   1 | 806            | RES; SMT (0402); 806; 1%; +/-100PPM/DEGC; 0.0630W                                                                         |
-| R14, R25, R28, R30, R31, R34, R37-R40 | -   |  10 | 220            | RES; SMT (0402); 220; 1%; +/-100PPM/DEGC; 0.1000W                                                                         |
-| R32, R33                              | -   |   2 | 27             | RES; SMT (0201); 27; 1%; +/-200PPM/DEGC; 0.0500W                                                                          |
-| SU1-SU8                               | -   |   8 | SX1100-B       | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED                   |
-| SW1                                   | -   |   1 | 219-10MST      | SWITCH; SPST; SMT; STRAIGHT; 20V; 0.1A; SURFACE MOUNT DIP SWITCH-AUTO PLACEABLE; RINSULATION=1000M OHM                    |
-| TP1, TP3- TP5, TP8                    | -   |   5 | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                     |
-| TP6                                   | -   |   1 | 571-0500       | CONNECTOR; FEMALE; THROUGH HOLE; BANANA 4MM RED SOCKET; RIGHT ANGLE; 2PINS                                                |
-| TP7                                   | -   |   1 | 571-0100       | CONNECTOR; FEMALE; THROUGH HOLE; BANANA 4MM BLACK SOCKET; RIGHT ANGLE; 2PINS                                              |
-| TP9-TP11                              | -   |   3 | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;   |
-| TP13-TP17, TP19, TP22, TP23           | -   |   8 | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |
-| U1                                    | -   |   1 | MAX22514ATG+   | EVKIT PART - IC; MAX22514ATG+; PACKAGE OUTLINE DRAWING: 21-0201; LAND PATTERN: 90-0083; PACKAGE CODE: T2445+2C; TQFN24-EP |
-| U2                                    | -   |   1 | MAX17501EATB+  | IC; CONV; ULTRA-SMALL; HIGH-EFFICIENCY; SYNCHRONOUS STEP-DOWN DC-DC CONVERTER; TDFN10-EP                                  |
-| U3                                    | -   |   1 | 93LC66BT-I/OT  | IC; EPROM; 4K MICROWIRE SERIAL EEPROM; SOT23-6                                                                            |
-| U4                                    | -   |   1 | FT2232HL       | IC; MMRY; DUAL HIGH SPEED USB TO MULTIPURPOSE UART/FIFO; LQFP64                                                           |
-| Y1                                    | -   |   1 | 12MHZ          | CRYSTAL; SMT; 12MHZ; 18PF; TOL = +/-20PPM; STABILITY = +/- 30PPM                                                          |
-| PCB                                   | -   |   1 | PCB            | PCB:MAX22514                                                                                                              |
-| D1-D3                                 | DNP |   0 | 33V            | DIODE; TVS; SMT (DO-216AA); VRM=33V; IPP=7A                                                                               |
-| J7                                    | DNP |   0 | 09 0431 212 04 | CONNECTOR; MALE; TH; MALE RECEPTACLE; THREADED; PCB SOLDER; STRAIGHT; 4PINS;                                              |
-| U5                                    | DNP |   0 | ARDUINO_UNO_R3 | MODULE; ARDUINO_UNO_R3                                                                                                    |
-| VR1                                   | DNP |   0 | VC060326A580DP | VARISTOR; TVS; SMT (0603); VB=34.5V; IP=30A                                                                               |
+| R11 | - | 1 | 2.2K | RES; SMT (0402); 2.2K; 1%; +/-100PPM/DEGC; 0.0630W |
+| - | - | - | - | - |
+| R12 | - | 1 | 12K | RES; SMT (0402); 12K; 0.10%; +/-25PPM/DEGC; 0.0630W |
+| R13 | - | 1 | 806 | RES; SMT (0402); 806; 1%; +/-100PPM/DEGC; 0.0630W |
+| R14, R25, R28, R30, R31, R34, R37-R40 | - | 10 | 220 | RES; SMT (0402); 220; 1%; +/-100PPM/DEGC; 0.1000W |
+| R32, R33 | - | 2 | 27 | RES; SMT (0201); 27; 1%; +/-200PPM/DEGC; 0.0500W |
+| SU1-SU8 | - | 8 | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| SW1 | - | 1 | 219-10MST | SWITCH; SPST; SMT; STRAIGHT; 20V; 0.1A; SURFACE MOUNT DIP SWITCH-AUTO PLACEABLE; RINSULATION=1000M OHM |
+| TP1, TP3- TP5, TP8 | - | 5 | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| TP6 | - | 1 | 571-0500 | CONNECTOR; FEMALE; THROUGH HOLE; BANANA 4MM RED SOCKET; RIGHT ANGLE; 2PINS |
+| TP7 | - | 1 | 571-0100 | CONNECTOR; FEMALE; THROUGH HOLE; BANANA 4MM BLACK SOCKET; RIGHT ANGLE; 2PINS |
+| TP9-TP11 | - | 3 | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| TP13-TP17, TP19, TP22, TP23 | - | 8 | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| U1 | - | 1 | MAX22514ATG+ | EVKIT PART - IC; MAX22514ATG+; PACKAGE OUTLINE DRAWING: 21-0201; LAND PATTERN: 90-0083; PACKAGE CODE: T2445+2C; TQFN24-EP |
+| U2 | - | 1 | MAX17501EATB+ | IC; CONV; ULTRA-SMALL; HIGH-EFFICIENCY; SYNCHRONOUS STEP-DOWN DC-DC CONVERTER; TDFN10-EP |
+| U3 | - | 1 | 93LC66BT-I/OT | IC; EPROM; 4K MICROWIRE SERIAL EEPROM; SOT23-6 |
+| U4 | - | 1 | FT2232HL | IC; MMRY; DUAL HIGH SPEED USB TO MULTIPURPOSE UART/FIFO; LQFP64 |
+| Y1 | - | 1 | 12MHZ | CRYSTAL; SMT; 12MHZ; 18PF; TOL = +/-20PPM; STABILITY = +/- 30PPM |
+| PCB | - | 1 | PCB | PCB:MAX22514 |
+| D1-D3 | DNP | 0 | 33V | DIODE; TVS; SMT (DO-216AA); VRM=33V; IPP=7A |
+| J7 | DNP | 0 | 09 0431 212 04 | CONNECTOR; MALE; TH; MALE RECEPTACLE; THREADED; PCB SOLDER; STRAIGHT; 4PINS; |
+| U5 | DNP | 0 | ARDUINO_UNO_R3 | MODULE; ARDUINO_UNO_R3 |
+| VR1 | DNP | 0 | VC060326A580DP | VARISTOR; TVS; SMT (0603); VB=34.5V; IP=30A |
 
 ## MAX22514 Evaluation Kit
 
@@ -258,9 +258,9 @@ MAX22514 EV Kit Component Placement Guide-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/22            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/22 | Initial release | - |
 
 <!-- image -->
 

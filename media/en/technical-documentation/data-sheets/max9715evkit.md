@@ -7,21 +7,21 @@ The MAX9715 EV kit accepts single-ended input signals,  and provides fully diffe
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                                     |
-|----------------|-------|-------------------------------------------------------------------------------------------------|
-| C1, C4, C6     |     3 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K                                |
-| C2             |     1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H102K                                |
-| C3, C8, C9     |     3 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K                                  |
-| C5, C7         |     2 | 100µF ±20%, 6.3V X5R ceramic capacitors (1210) TDK C3225X5R0J107M                               |
-| C10-C23        |     0 | Not installed, capacitors (0603)                                                                |
-| JU1, JU2       |     2 | 3-pin headers                                                                                   |
-| L1, L2, L3     |     3 | 100 Ω at 100MHz, 50m Ω DCR, 3A ferrite beads (0603) TDK MPZ1608S101A                            |
-| L4, L5, L6, L7 |     0 | Not installed, inductors Toko D53LC series recommended                                          |
-| R1-R4          |     0 | Not installed, resistors (0603)                                                                 |
-| T1, T2         |     0 | Not installed, common-mode chokes 50VDC, 1ADC, 800 Ω at 100MHz TDK ACM4532-801-2P-X recommended |
-| U1             |     1 | MAX9715ETE (16-pin TQFN-EP 5mm x 5mm)                                                           |
-| -              |     2 | Shunts (see Tables 3 and 4)                                                                     |
-| -              |     1 | MAX9715 EV kit PC board                                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4, C6 | 3 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K |
+| C2 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H102K |
+| C3, C8, C9 | 3 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K |
+| C5, C7 | 2 | 100µF ±20%, 6.3V X5R ceramic capacitors (1210) TDK C3225X5R0J107M |
+| C10-C23 | 0 | Not installed, capacitors (0603) |
+| JU1, JU2 | 2 | 3-pin headers |
+| L1, L2, L3 | 3 | 100 Ω at 100MHz, 50m Ω DCR, 3A ferrite beads (0603) TDK MPZ1608S101A |
+| L4, L5, L6, L7 | 0 | Not installed, inductors Toko D53LC series recommended |
+| R1-R4 | 0 | Not installed, resistors (0603) |
+| T1, T2 | 0 | Not installed, common-mode chokes 50VDC, 1ADC, 800 Ω at 100MHz TDK ACM4532-801-2P-X recommended |
+| U1 | 1 | MAX9715ETE (16-pin TQFN-EP 5mm x 5mm) |
+| - | 2 | Shunts (see Tables 3 and 4) |
+| - | 1 | MAX9715 EV kit PC board |
 
 ## Procedure
 
@@ -58,9 +58,9 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX9715EVKIT | 0°C to +70°C | 16-TQFN-EP*  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX9715EVKIT | 0°C to +70°C | 16-TQFN-EP* |
 
 ## Quick Start
 
@@ -80,10 +80,10 @@ tions are completed.
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| TDK        | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Toko       | 847-297-0070 | 847-699-1194 | www.tokoam.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Toko | 847-297-0070 | 847-699-1194 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX9715 when contacting these component suppliers.
 
@@ -97,22 +97,22 @@ The MAX9715 EV kit provides two sets of filtered outputs per channel. The EV kit
 
 Table 1. Suggested Filtering Components for a 4 Ω Load with a 30kHz Cutoff Frequency
 
-| COMPONENT   | VALUE   |
-|-------------|---------|
-| L4-L7       | 15µH    |
-| C14-C17     | 0.033µF |
-| C18, C19    | 0.15µF  |
-| C20-C23     | 0.068µF |
-| R1-R4       | 22 Ω    |
+| COMPONENT | VALUE |
+| - | - |
+| L4-L7 | 15µH |
+| C14-C17 | 0.033µF |
+| C18, C19 | 0.15µF |
+| C20-C23 | 0.068µF |
+| R1-R4 | 22 Ω |
 
 The MAX9715 is designed to pass FCC Class B radiated emissions without additional filtering. In applications where medium length cables are required, or the circuit is  near EMI-sensitive devices, output capacitors C10-C13, and common-mode chokes T1 and T2 can be added to reduce radiated emission. The EMI-filtered outputs should then be monitored at the TOUTL+/- and TOUTR+/- test points. Table 2 lists the recommended EMI filter components. Refer to the Applications Information, Output Filter section in the MAX9715 IC data sheet for additional information.
 
 Table 2. Recommended EMI Filter Components
 
-| COMPONENT   | VALUE                                                                |
-|-------------|----------------------------------------------------------------------|
-| C10-C13     | 100pF                                                                |
-| T1, T2      | Common-Mode Chokes 50VDC, 1ADC, 800 Ω at 100MHz TDK ACM4532-801-2P-X |
+| COMPONENT | VALUE |
+| - | - |
+| C10-C13 | 100pF |
+| T1, T2 | Common-Mode Chokes 50VDC, 1ADC, 800 Ω at 100MHz TDK ACM4532-801-2P-X |
 
 ## Jumper Selection
 
@@ -130,18 +130,18 @@ Jumper JU2 provides an option to select the gain of the  MAX9715 IC. The gain of
 
 Table 3. JU1 Jumper Selection ( SHDN )
 
-| SHUNT POSITION                                        | MAX9715 SHDN PIN CONNECTED TO   | EV KIT FUNCTION                                                   |
-|-------------------------------------------------------|---------------------------------|-------------------------------------------------------------------|
-| 1-2 (default)                                         | V DD                            | EV kit enabled                                                    |
-| 2-3                                                   | GND                             | Shutdown mode                                                     |
-| None. External logic controller connected to SHDN pad | External logic controller       | SHDN driven by external logic controller. Shutdown is active low. |
+| SHUNT POSITION | MAX9715 SHDN PIN CONNECTED TO | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 (default) | V DD | EV kit enabled |
+| 2-3 | GND | Shutdown mode |
+| None. External logic controller connected to SHDN pad | External logic controller | SHDN driven by external logic controller. Shutdown is active low. |
 
 Table 4. JU2 Jumper Selection (GAIN)
 
-| SHUNT POSITION   | MAX9715 GAIN PIN CONNECTED TO   |   GAIN (dB) |
-|------------------|---------------------------------|-------------|
-| 1-2              | V DD                            |           9 |
-| 2-3 (default)    | GND                             |        10.5 |
+| SHUNT POSITION | MAX9715 GAIN PIN CONNECTED TO | GAIN (dB) |
+| - | - | - |
+| 1-2 | V DD | 9 |
+| 2-3 (default) | GND | 10.5 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

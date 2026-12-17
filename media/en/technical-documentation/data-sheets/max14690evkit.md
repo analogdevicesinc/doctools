@@ -66,57 +66,57 @@ See Table 1 through Table 3 for pin descriptions  of  the three connectors (J1-J
 
 ## Table 1. Connector J1
 
-|   PIN | MAX14690   | DESCRIPTION                             |
-|-------|------------|-----------------------------------------|
-|     1 | GND        | Ground                                  |
-|     2 | MON        | Voltage Monitor Output                  |
-|     3 | N.C.       | Not Connected                           |
-|     4 | INT        | Open-Drain, Active-Low Interrupt Output |
-|     5 | RST        | Power-On Reset Output.                  |
-|     6 | SDA        | I 2 C Serial Data Input/Output          |
-|     7 | SCL        | I 2 C Serial Clock Input                |
-|     8 | MPC1       | Multipurpose Configuration Input 1      |
-|     9 | MPC0       | Multipurpose Configuration Input 0      |
-|    10 | PFN2       | Power Function Control Input/Output     |
-|    11 | PFN1       | Power Function Control Input            |
-|    12 | GND        | Ground                                  |
+| PIN | MAX14690 | DESCRIPTION |
+| - | - | - |
+| 1 | GND | Ground |
+| 2 | MON | Voltage Monitor Output |
+| 3 | N.C. | Not Connected |
+| 4 | INT | Open-Drain, Active-Low Interrupt Output |
+| 5 | RST | Power-On Reset Output. |
+| 6 | SDA | I 2 C Serial Data Input/Output |
+| 7 | SCL | I 2 C Serial Clock Input |
+| 8 | MPC1 | Multipurpose Configuration Input 1 |
+| 9 | MPC0 | Multipurpose Configuration Input 0 |
+| 10 | PFN2 | Power Function Control Input/Output |
+| 11 | PFN1 | Power Function Control Input |
+| 12 | GND | Ground |
 
 ## Table 2. Connector J2
 
-|   PIN | SIGNAL   | DESCRIPTION             |
-|-------|----------|-------------------------|
-|     1 | L3IN     | LDO3 Input              |
-|     2 | L3OUT    | LDO3 Output             |
-|     3 | L2OUT    | LDO2 Output             |
-|     4 | L1OUT    | LDO1 Output             |
-|     5 | B2OUT    | Buck Regulator 2 Output |
-|     6 | B1OUT    | Buck Regulator 1 Output |
-|     7 | L2IN     | LDO2 Input              |
-|     8 | L1IN     | LDO1 Input              |
+| PIN | SIGNAL | DESCRIPTION |
+| - | - | - |
+| 1 | L3IN | LDO3 Input |
+| 2 | L3OUT | LDO3 Output |
+| 3 | L2OUT | LDO2 Output |
+| 4 | L1OUT | LDO1 Output |
+| 5 | B2OUT | Buck Regulator 2 Output |
+| 6 | B1OUT | Buck Regulator 1 Output |
+| 7 | L2IN | LDO2 Input |
+| 8 | L1IN | LDO1 Input |
 
 Evaluates: MAX14690
 
 ## Table 3. Connector J3
 
-|   PIN | SIGNAL   | DESCRIPTION                                                         |
-|-------|----------|---------------------------------------------------------------------|
-|     1 | GND      | Ground                                                              |
-|     2 | CHRGIN   | Charger Input                                                       |
-|     3 | SYS      | System Load Connection                                              |
-|     4 | BAT      | Battery                                                             |
-|     5 | THM      | Battery Temperature Thermistor Connection                           |
-|     6 | CAP      | Bypass for Internal LDO                                             |
-|     7 | SET      | External Resistor Connection for Configuring Battery Charge Current |
-|     8 | LED      | LED Current Sink Input                                              |
-|     9 | N.C.     | Not Connected                                                       |
-|    10 | N.C.     | Not Connected                                                       |
-|    11 | N.C.     | Not Connected                                                       |
-|    12 | GND      | Ground                                                              |
+| PIN | SIGNAL | DESCRIPTION |
+| - | - | - |
+| 1 | GND | Ground |
+| 2 | CHRGIN | Charger Input |
+| 3 | SYS | System Load Connection |
+| 4 | BAT | Battery |
+| 5 | THM | Battery Temperature Thermistor Connection |
+| 6 | CAP | Bypass for Internal LDO |
+| 7 | SET | External Resistor Connection for Configuring Battery Charge Current |
+| 8 | LED | LED Current Sink Input |
+| 9 | N.C. | Not Connected |
+| 10 | N.C. | Not Connected |
+| 11 | N.C. | Not Connected |
+| 12 | GND | Ground |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14690EVKIT# | EV Kit |
 
 #Denotes a RoHS-compliant device that may include lead that is exempt under the RoHS requirements.
@@ -125,20 +125,20 @@ Evaluates: MAX14690
 
 ## MAX14690 EV Kit Bill of Materials
 
-| ITEM   | REF_DES   | DNI/DNP   |   QTY | MFG PART #                     | MANUFACTURER               | VALUE          |
-|--------|-----------|-----------|-------|--------------------------------|----------------------------|----------------|
-| 1      | C1-C9     | -         |     9 | C1005X5R1V225M050BC            | TDK                        | 2.2UF          |
-| 2      | C10-C12   | -         |     3 | C1608X5R0J226M080AC            | TDK                        | 22UF           |
-| 3      | J1, J3    | -         |     2 | PBC12SAAN                      | SULLINS ELECTRONICS CORP.  | PBC12SAAN      |
-| 4      | J2        | -         |     1 | PBC08SAAN                      | SULLINS ELECTRONICS CORP.  | PBC08SAAN      |
-| 5      | L1, L2    | -         |     2 | DFE201610E-2R2M                | TOKO                       | 2.2UH          |
-| 6      | R3        | -         |     1 | ERA-2AED221                    | PANASONIC                  | 220            |
-| 7      | U1        | -         |     1 | MAX14690BEWX+                  | MAXIM                      | MAX14690BEWX+  |
-| 8      | Q1        | DNP       |     0 | SI8439DB-T1-E1                 | N/A                        | SI8439DB-T1-E1 |
-| 9      | R1        | DNP       |     0 | RG1005P-102-D                  | SUSUMU CO LTD.             | 1K             |
-| 10     | R2        | DNP       |     0 | CRCW040210K0FK; RC0402FR-0710K | VISHAY DALE; YAGEO PHICOMP | 10K            |
-| 11     | PCB       | -         |     1 | MAX                            | MAXIM                      | PCB            |
-| TOTAL  | TOTAL     |           |    20 |                                |                            |                |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE |
+| - | - | - | - | - | - | - |
+| 1 | C1-C9 | - | 9 | C1005X5R1V225M050BC | TDK | 2.2UF |
+| 2 | C10-C12 | - | 3 | C1608X5R0J226M080AC | TDK | 22UF |
+| 3 | J1, J3 | - | 2 | PBC12SAAN | SULLINS ELECTRONICS CORP. | PBC12SAAN |
+| 4 | J2 | - | 1 | PBC08SAAN | SULLINS ELECTRONICS CORP. | PBC08SAAN |
+| 5 | L1, L2 | - | 2 | DFE201610E-2R2M | TOKO | 2.2UH |
+| 6 | R3 | - | 1 | ERA-2AED221 | PANASONIC | 220 |
+| 7 | U1 | - | 1 | MAX14690BEWX+ | MAXIM | MAX14690BEWX+ |
+| 8 | Q1 | DNP | 0 | SI8439DB-T1-E1 | N/A | SI8439DB-T1-E1 |
+| 9 | R1 | DNP | 0 | RG1005P-102-D | SUSUMU CO LTD. | 1K |
+| 10 | R2 | DNP | 0 | CRCW040210K0FK; RC0402FR-0710K | VISHAY DALE; YAGEO PHICOMP | 10K |
+| 11 | PCB | - | 1 | MAX | MAXIM | PCB |
+| TOTAL | TOTAL |  | 20 |  |  |  |
 
 ## MAX14690 EV Kit Schematic
 
@@ -180,10 +180,10 @@ MAX14690 EV Kit-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION               | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------|-----------------|
-|                 0 | 12/16           | Initial release           | -               |
-|                 1 | 2/19            | Added Quick Start section | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/16 | Initial release | - |
+| 1 | 2/19 | Added Quick Start section | 1 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

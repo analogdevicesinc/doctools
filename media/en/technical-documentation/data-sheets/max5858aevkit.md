@@ -5,14 +5,14 @@
 
 The MAX5858A evaluation kit (EV kit) is a fully assembled and tested circuit board that contains all the components necessary for evaluating the MAX5858A. The MAX5858A is  a  dual,10-bit, 300Msps digital-to-analog converter (DAC) with 4x/2x/1x-configurable interpolation filters. The MAX5858A also features a phase-locked-loop (PLL) clock multiplier that generates and distributes all internally synchronized high-speed clock signals required by the input data latches, interpolation filters, and DAC cores. The EV kit requires CMOS-compatible data and clock inputs, and three separate 3V power supplies. The EV kit can also evaluate the MAX5858 (no PLL) and the 8-bit MAX5856A (with PLL).
 
-| DESIGNATION                |   QTY | DESCRIPTION                                                                           |
-|----------------------------|-------|---------------------------------------------------------------------------------------|
-| C1, C2, C9, C10, C15, C16  |     6 | 10µF ± 20%, 6.3V tantalum capacitors (1206) Panasonic ECS-T0JY106R AVX TAJA106M006RNJ |
-| C3, C4, C11, C12, C17, C18 |     6 | 1µF ± 10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K                       |
-| C5, C22, C24, C25, C28     |     5 | 0.1µF ± 10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K                     |
-| C6, C7, C8, C19            |     4 | 0.1µF ± 10%, 6.3V X5R ceramic capacitors (0201) TDK C0603X5R0J104K                    |
-| C13, C14                   |     2 | 0.1µF ± 10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K                     |
-| C21, C23                   |     2 | 5pF ± 0.25pF, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H050C                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C9, C10, C15, C16 | 6 | 10µF ± 20%, 6.3V tantalum capacitors (1206) Panasonic ECS-T0JY106R AVX TAJA106M006RNJ |
+| C3, C4, C11, C12, C17, C18 | 6 | 1µF ± 10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K |
+| C5, C22, C24, C25, C28 | 5 | 0.1µF ± 10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K |
+| C6, C7, C8, C19 | 4 | 0.1µF ± 10%, 6.3V X5R ceramic capacitors (0201) TDK C0603X5R0J104K |
+| C13, C14 | 2 | 0.1µF ± 10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K |
+| C21, C23 | 2 | 5pF ± 0.25pF, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H050C |
 
 ## Features
 
@@ -28,27 +28,27 @@ The MAX5858A evaluation kit (EV kit) is a fully assembled and tested circuit boa
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5858AEVKIT | EV Kit |
 
 ## Component List
 
-| DESIGNATION                     |   QTY | DESCRIPTION                                                      |
-|---------------------------------|-------|------------------------------------------------------------------|
-| C29                             |     1 | 100pF ± 10%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H101K |
-| CLK1, CLKIN, CLKOUT, OUTA, OUTB |     5 | Edge-mount SMA connectors                                        |
-| J1                              |     1 | 21 x 2-pin header                                                |
-| JU1-JU11                        |    11 | 2-pin headers                                                    |
-| L1, L2, L3                      |     3 | 91 Ω at 100MHz ferrite beads (1806) Panasonic EXC-ML45A910H      |
-| R1, R6                          |     0 | Not installed, resistors (0603)                                  |
-| R2, R3, R4, R27                 |     4 | 1k Ω ± 5% resistors (0603)                                       |
-| R5, R16, R18-R21, R23           |     7 | 49.9 Ω ± 1% resistors (0603)                                     |
-| R17, R22                        |     2 | 100 Ω ± 1% resistors (0603)                                      |
-| R24, R25                        |     2 | 24.9 Ω ± 1% resistors (0603)                                     |
-| R26, R29, R30                   |     3 | 10k Ω ± 5% resistors (0603)                                      |
-| R28                             |     1 | 4.12k Ω ± 1% resistor (0603)                                     |
-| R31                             |     1 | 1.91k Ω ± 1% resistor (0805)                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C29 | 1 | 100pF ± 10%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H101K |
+| CLK1, CLKIN, CLKOUT, OUTA, OUTB | 5 | Edge-mount SMA connectors |
+| J1 | 1 | 21 x 2-pin header |
+| JU1-JU11 | 11 | 2-pin headers |
+| L1, L2, L3 | 3 | 91 Ω at 100MHz ferrite beads (1806) Panasonic EXC-ML45A910H |
+| R1, R6 | 0 | Not installed, resistors (0603) |
+| R2, R3, R4, R27 | 4 | 1k Ω ± 5% resistors (0603) |
+| R5, R16, R18-R21, R23 | 7 | 49.9 Ω ± 1% resistors (0603) |
+| R17, R22 | 2 | 100 Ω ± 1% resistors (0603) |
+| R24, R25 | 2 | 24.9 Ω ± 1% resistors (0603) |
+| R26, R29, R30 | 3 | 10k Ω ± 5% resistors (0603) |
+| R28 | 1 | 4.12k Ω ± 1% resistor (0603) |
+| R31 | 1 | 1.91k Ω ± 1% resistor (0805) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -60,27 +60,27 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component List (continued)
 
-| DESIGNATION    |   QTY | DESCRIPTION                               |
-|----------------|-------|-------------------------------------------|
-| T1, T3, T5, T6 |     4 | Transformers Mini-Circuits ADTL1-12+      |
-| T2, T4         |     2 | Transformers Mini-Circuits ADTT1-1+       |
-| U1             |     1 | 10-bit DAC (48 TQFP-EP) Maxim MAX5858AECM |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| T1, T3, T5, T6 | 4 | Transformers Mini-Circuits ADTL1-12+ |
+| T2, T4 | 2 | Transformers Mini-Circuits ADTT1-1+ |
+| U1 | 1 | 10-bit DAC (48 TQFP-EP) Maxim MAX5858AECM |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                       |
-|---------------|-------|---------------------------------------------------------------------------------------------------|
-| U2            |     1 | Quadruple bus buffer gate with three-state outputs (14 TSSOP-PW) Texas Instruments SN74ALVC125PWR |
-| None          |    11 | Shunts (JU1, JU10, JU11 any one pin), (JU2-JU9 pins 1-2)                                          |
-| None          |     1 | PCB: MAX5858A EVALUATION KIT                                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U2 | 1 | Quadruple bus buffer gate with three-state outputs (14 TSSOP-PW) Texas Instruments SN74ALVC125PWR |
+| None | 11 | Shunts (JU1, JU10, JU11 any one pin), (JU2-JU9 pins 1-2) |
+| None | 1 | PCB: MAX5858A EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER               | PHONE        | WEBSITE               |
-|------------------------|--------------|-----------------------|
-| AVX Corporation        | 843-946-0238 | www.avxcorp.com       |
-| Mini-Circuits          | 718-934-4500 | www.minicircuits.com  |
-| Panasonic Corp.        | 800-344-2112 | www.panasonic.com     |
-| TDK Corp.              | 847-803-6100 | www.component.tdk.com |
-| Texas Instruments Inc. | 972-644-5580 | www.ti.com            |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
+| Mini-Circuits | 718-934-4500 | www.minicircuits.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Texas Instruments Inc. | 972-644-5580 | www.ti.com |
 
 Note: Indicate that you are using the MAX5858A when contacting these component suppliers.
 
@@ -134,17 +134,17 @@ the data generator (Sony/Tektronix DG2020A). (See Figure 1 for the equipment set
 
 ## Table 1. Connector J1
 
-| VARIABLE POD 1    | CH9    | CH8        | CH7       | CH6       | CH5    | CH4    | CH3    | CH2    | CH1   | CH0   |
-|-------------------|--------|------------|-----------|-----------|--------|--------|--------|--------|-------|-------|
-| MAX5858A PIN NAME | DA9/PD | DA8/ DACEN | DA7/ F2EN | DA6/ F1EN | DA5/G3 | DA4/G2 | DA3/G1 | DA2/G0 | DA1   | DA0   |
-| MAX5858A EV KIT   | J1-41  | J1-39      | J1-37     | J1-35     | J1-33  | J1-31  | J1-29  | J1-27  | J1-25 | J1-23 |
+| VARIABLE POD 1 | CH9 | CH8 | CH7 | CH6 | CH5 | CH4 | CH3 | CH2 | CH1 | CH0 |
+| - | - | - | - | - | - | - | - | - | - | - |
+| MAX5858A PIN NAME | DA9/PD | DA8/ DACEN | DA7/ F2EN | DA6/ F1EN | DA5/G3 | DA4/G2 | DA3/G1 | DA2/G0 | DA1 | DA0 |
+| MAX5858A EV KIT | J1-41 | J1-39 | J1-37 | J1-35 | J1-33 | J1-31 | J1-29 | J1-27 | J1-25 | J1-23 |
 
 ## Table 2. Connector J1
 
-| VARIABLE POD 2    | CH11   | CH9   | CH8   | CH7   | CH6   | CH5   | CH4   | CH3   | CH2   | CH1   | CH0   |
-|-------------------|--------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| MAX5858A PIN NAME | CW     | DB9   | DB8   | DB7   | DB6   | DB5   | DB4   | DB3   | DB2   | DB1   | DB0   |
-| MAX5858A EV KIT   | J1-1   | J1-21 | J1-19 | J1-17 | J1-15 | J1-13 | J1-11 | J1-9  | J1-7  | J1-5  | J1-3  |
+| VARIABLE POD 2 | CH11 | CH9 | CH8 | CH7 | CH6 | CH5 | CH4 | CH3 | CH2 | CH1 | CH0 |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| MAX5858A PIN NAME | CW | DB9 | DB8 | DB7 | DB6 | DB5 | DB4 | DB3 | DB2 | DB1 | DB0 |
+| MAX5858A EV KIT | J1-1 | J1-21 | J1-19 | J1-17 | J1-15 | J1-13 | J1-11 | J1-9 | J1-7 | J1-5 | J1-3 |
 
 <!-- image -->
 
@@ -184,24 +184,24 @@ The EV kit is designed to provide two pairs of analog outputs. The outputs can b
 
 ## Table 3. DAC Output Mode (Jumpers JU6-JU9)
 
-| SHUNT POSITION   | DAC OUTPUT MODE   | ANALOG OUTPUT LOCATIONS         |
-|------------------|-------------------|---------------------------------|
-| Installed        | Single-ended mode | OUTA and OUTB SMA connectors    |
-| Not installed    | Differential mode | A+, A- and B+, B- 2-pin headers |
+| SHUNT POSITION | DAC OUTPUT MODE | ANALOG OUTPUT LOCATIONS |
+| - | - | - |
+| Installed | Single-ended mode | OUTA and OUTB SMA connectors |
+| Not installed | Differential mode | A+, A- and B+, B- 2-pin headers |
 
 ## Table 4. Interleaved Data Mode (Jumper JU3)
 
-| SHUNT POSITION   | MAX5858A IDE PIN           | INTERLEAVED DATA MODE   |
-|------------------|----------------------------|-------------------------|
-| Not installed    | Connected to DVDD with R26 | Enabled                 |
-| Installed        | Connected to DGND          | Disabled                |
+| SHUNT POSITION | MAX5858A IDE PIN | INTERLEAVED DATA MODE |
+| - | - | - |
+| Not installed | Connected to DVDD with R26 | Enabled |
+| Installed | Connected to DGND | Disabled |
 
 ## Table 5. Reference Voltage Option (Jumper JU5)
 
-| SHUNT POSITION   | MAX5858A REN PIN           | REFERENCE VOLTAGE OPTION   |
-|------------------|----------------------------|----------------------------|
-| Not installed    | Connected to AVDD with R30 | External reference         |
-| Installed        | Connected to AGND          | Internal reference         |
+| SHUNT POSITION | MAX5858A REN PIN | REFERENCE VOLTAGE OPTION |
+| - | - | - |
+| Not installed | Connected to AVDD with R30 | External reference |
+| Installed | Connected to AGND | Internal reference |
 
 Table 3 lists the jumper configuration for the DAC output mode selection.
 
@@ -219,29 +219,29 @@ The MAX5858A, MAX5858, and MAX5856A feature an interleaved data mode that multip
 
 ## Table 6. MAX5856A Data Bits DA7 Through DA0 on the EV Kit
 
-| MAX5856A PIN NAME   | DA7/PD   | DA6/ DACEN   | DA5/ F2EN   | DA4/ F1EN   | DA3/G3   | DA2/G2   | DA1/G1   | DA0/G0   | SHORT TO DGND   | SHORT TO DGND   |
-|---------------------|----------|--------------|-------------|-------------|----------|----------|----------|----------|-----------------|-----------------|
-| MAX5858A EV KIT     | J1-41    | J1-39        | J1-37       | J1-35       | J1-33    | J1-31    | J1-29    | J1-27    | J1-25           | J1-23           |
+| MAX5856A PIN NAME | DA7/PD | DA6/ DACEN | DA5/ F2EN | DA4/ F1EN | DA3/G3 | DA2/G2 | DA1/G1 | DA0/G0 | SHORT TO DGND | SHORT TO DGND |
+| - | - | - | - | - | - | - | - | - | - | - |
+| MAX5858A EV KIT | J1-41 | J1-39 | J1-37 | J1-35 | J1-33 | J1-31 | J1-29 | J1-27 | J1-25 | J1-23 |
 
 ## Table 7. MAX5856A Data Bits DB7 Through DB0 on the EV Kit
 
-| MAX5856A PIN NAME   | DB7   | DB6   | DB5   | DB4   | DB3   | DB2   | DB1   | DB0   | SHORT TO DGND   | SHORT TO DGND   | CW   |
-|---------------------|-------|-------|-------|-------|-------|-------|-------|-------|-----------------|-----------------|------|
-| MAX5858A EV KIT     | J1-21 | J1-19 | J1-17 | J1-15 | J1-13 | J1-11 | J1-9  | J1-7  | J1-5            | J1-3            | J1-1 |
+| MAX5856A PIN NAME | DB7 | DB6 | DB5 | DB4 | DB3 | DB2 | DB1 | DB0 | SHORT TO DGND | SHORT TO DGND | CW |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| MAX5858A EV KIT | J1-21 | J1-19 | J1-17 | J1-15 | J1-13 | J1-11 | J1-9 | J1-7 | J1-5 | J1-3 | J1-1 |
 
 ## Table 8. PLL Clock Multiplier (Jumper JU4) for MAX5858A and MAX5856A
 
-| SHUNT POSITION   | PLLEN PIN                  | PLL CLOCK MULTIPLIER   |
-|------------------|----------------------------|------------------------|
-| Not installed    | Connected to PVDD with R29 | Enabled                |
-| Installed        | Connected to PGND          | Disabled               |
+| SHUNT POSITION | PLLEN PIN | PLL CLOCK MULTIPLIER |
+| - | - | - |
+| Not installed | Connected to PVDD with R29 | Enabled |
+| Installed | Connected to PGND | Disabled |
 
 ## Table 9. Input Clock Selection
 
-| CLOCK MODE   | JUMPER SETTINGS                                                                                 |
-|--------------|-------------------------------------------------------------------------------------------------|
-| CLKIN mode   | MAX5858A or MAX5856A PLL enabled; JU1, JU10, and JU11 installed; JU4 not installed              |
-| CLKD mode    | MAX5858 or MAX5858A, or MAX5856A PLL disabled; JU1, JU10, and JU11 not installed; JU4 installed |
+| CLOCK MODE | JUMPER SETTINGS |
+| - | - |
+| CLKIN mode | MAX5858A or MAX5856A PLL enabled; JU1, JU10, and JU11 installed; JU4 not installed |
+| CLKD mode | MAX5858 or MAX5858A, or MAX5856A PLL disabled; JU1, JU10, and JU11 not installed; JU4 installed |
 
 ## Reference Voltage Options
 
@@ -278,19 +278,19 @@ The EV kit features two input clock options: a singleended input clock applied t
 
 ## Table 10. Connector J1
 
-| VARIABLE POD 1    | CH9    | CH8        | CH7       | CH6       | CH5    | CH4    | CH3    | CH2    | CH1           | CH0           |
-|-------------------|--------|------------|-----------|-----------|--------|--------|--------|--------|---------------|---------------|
-| MAX5858A PIN NAME | DA9/PD | DA8/ DACEN | DA7/ F2EN | DA6/ F1EN | DA5/G3 | DA4/G2 | DA3/G1 | DA2/G0 | DA1           | DA0           |
+| VARIABLE POD 1 | CH9 | CH8 | CH7 | CH6 | CH5 | CH4 | CH3 | CH2 | CH1 | CH0 |
+| - | - | - | - | - | - | - | - | - | - | - |
+| MAX5858A PIN NAME | DA9/PD | DA8/ DACEN | DA7/ F2EN | DA6/ F1EN | DA5/G3 | DA4/G2 | DA3/G1 | DA2/G0 | DA1 | DA0 |
 | MAX5856A PIN NAME | DA7/PD | DA6/ DACEN | DA5/ F2EN | DA4/ F1EN | DA3/G3 | DA2/G2 | DA1/G1 | DA0/G0 | Short to DGND | Short to DGND |
-| MAX5858A EV KIT   | J1-41  | J1-39      | J1-37     | J1-35     | J1-33  | J1-31  | J1-29  | J1-27  | J1-25         | J1-23         |
+| MAX5858A EV KIT | J1-41 | J1-39 | J1-37 | J1-35 | J1-33 | J1-31 | J1-29 | J1-27 | J1-25 | J1-23 |
 
 ## Table 11. Connector J1
 
-| VARIABLE POD 2    | CH11   | CH9   | CH8   | CH7   | CH6   | CH5   | CH4   | CH3   | CH2   | CH1           | CH0           |
-|-------------------|--------|-------|-------|-------|-------|-------|-------|-------|-------|---------------|---------------|
-| MAX5858A PIN NAME | CW     | DB9   | DB8   | DB7   | DB6   | DB5   | DB4   | DB3   | DB2   | DB1           | DB0           |
-| MAX5856A PIN NAME | CW     | DB7   | DB6   | DB5   | DB4   | DB3   | DB2   | DB1   | DB0   | Short to DGND | Short to DGND |
-| MAX5858A EV KIT   | J1-1   | J1-21 | J1-19 | J1-17 | J1-15 | J1-13 | J1-11 | J1-9  | J1-7  | J1-5          | J1-3          |
+| VARIABLE POD 2 | CH11 | CH9 | CH8 | CH7 | CH6 | CH5 | CH4 | CH3 | CH2 | CH1 | CH0 |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| MAX5858A PIN NAME | CW | DB9 | DB8 | DB7 | DB6 | DB5 | DB4 | DB3 | DB2 | DB1 | DB0 |
+| MAX5856A PIN NAME | CW | DB7 | DB6 | DB5 | DB4 | DB3 | DB2 | DB1 | DB0 | Short to DGND | Short to DGND |
+| MAX5858A EV KIT | J1-1 | J1-21 | J1-19 | J1-17 | J1-15 | J1-13 | J1-11 | J1-9 | J1-7 | J1-5 | J1-3 |
 
 ## Quick Start (PLL Enabled)
 
@@ -424,8 +424,8 @@ Figure 9. MAX5858A EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                           | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------|-----------------|
-|                 0 | 12/03           | Initial release                                                       | -               |
-|                 1 | 2/11            | Corrected terminologies for differential and single-ended modes       | 2, 4, 6         |
-|                 2 | 5/11            | Updated capacitor transformers vendor in Component List and Component | 1, 2            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/03 | Initial release | - |
+| 1 | 2/11 | Corrected terminologies for differential and single-ended modes | 2, 4, 6 |
+| 2 | 5/11 | Updated capacitor transformers vendor in Component List and Component | 1, 2 |

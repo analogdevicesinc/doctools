@@ -19,39 +19,39 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX3543EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                                                             |   QTY | DESCRIPTION                                               |
-|-------------------------------------------------------------------------|-------|-----------------------------------------------------------|
-| ATV, DTV, JP3, JP4, JP5, JP7                                            |     6 | Single in-line headers, 100 mil centers Sullins PEC36SAAN |
-| C0                                                                      |     1 | 8.2pF Q 0.1pF capacitor (0402) Murata GRM1555C1H8R2B      |
-| C1                                                                      |     1 | 1 F F Q 10% capacitor (0402) Murata GRM155R61A105K        |
-| C2-C5, C10, C12, C13, C15, C19, C25, C27, C32-C35, C44, C45, C100, C101 |    19 | 1000pF Q 10% capacitors (0402) Murata GRM155R71H102K      |
-| C6, C8                                                                  |     2 | 39pF Q 5% capacitors (0402) Murata GRM1555C1H390J         |
-| C7                                                                      |     1 | 2pF Q 0.1pF capacitor (0402) Murata GRM1555C1H2R0B        |
-| C9                                                                      |     1 | 47 F F Q 10% capacitor (1210) Murata GRM32CR61A476K       |
-| C11                                                                     |     1 | 4.7pF Q 0.1pF capacitor (0402) Murata GRM1555C1H4R7B      |
-| C14, C23, C29, C31, C36, C60                                            |     0 | Not installed, ceramic capacitors (0402)                  |
-| C16                                                                     |     1 | 0.01 F F Q 10% capacitor (0402) Murata GRM155R71E103K     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| ATV, DTV, JP3, JP4, JP5, JP7 | 6 | Single in-line headers, 100 mil centers Sullins PEC36SAAN |
+| C0 | 1 | 8.2pF Q 0.1pF capacitor (0402) Murata GRM1555C1H8R2B |
+| C1 | 1 | 1 F F Q 10% capacitor (0402) Murata GRM155R61A105K |
+| C2-C5, C10, C12, C13, C15, C19, C25, C27, C32-C35, C44, C45, C100, C101 | 19 | 1000pF Q 10% capacitors (0402) Murata GRM155R71H102K |
+| C6, C8 | 2 | 39pF Q 5% capacitors (0402) Murata GRM1555C1H390J |
+| C7 | 1 | 2pF Q 0.1pF capacitor (0402) Murata GRM1555C1H2R0B |
+| C9 | 1 | 47 F F Q 10% capacitor (1210) Murata GRM32CR61A476K |
+| C11 | 1 | 4.7pF Q 0.1pF capacitor (0402) Murata GRM1555C1H4R7B |
+| C14, C23, C29, C31, C36, C60 | 0 | Not installed, ceramic capacitors (0402) |
+| C16 | 1 | 0.01 F F Q 10% capacitor (0402) Murata GRM155R71E103K |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                         |
-|---------------|-------|-------------------------------------------------------------------------------------|
-| C17           |     1 | 5.6pF Q 0.1 capacitor (0402) Murata GRM1555C1H5R6B                                  |
-| C18           |     1 | 10 F F Q 10% tantalum capacitor (2012) (Rcode/case 0805 compatible) AVX TAJR106K006 |
-| C20           |     1 | 0.47 F F Q 10% capacitor (0402) Murata GRM155R61A474K                               |
-| C21           |     1 | 1500pF Q 10% capacitor (0402) Murata GRM155R71H152K                                 |
-| C22           |     1 | 33000pF Q 10% capacitor (0402) Murata GRM155R71A333K                                |
-| C24, C26, C30 |     3 | 22pF Q 5% capacitors (0402) Murata GRM1555C1H220J                                   |
-| C28           |     0 | Not installed, ceramic capacitor (0603)                                             |
-| C37           |     1 | 100pF Q 5% capacitor (0402) Murata GRM1555C1H101J                                   |
-| C38, C39      |     2 | 47pF Q 5% capacitors (0402) Murata GRM1555C1H470J                                   |
-| C40           |     1 | 120pF Q 5% capacitor (0402) Murata GRM1555C1H121J                                   |
-| C41, C42      |     2 | 56pF Q 5% capacitors (0402) Murata GRM1555C1H560J                                   |
-| C43           |     1 | 180pF Q 5% capacitor (0402) Murata GRM1555C1H181J                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C17 | 1 | 5.6pF Q 0.1 capacitor (0402) Murata GRM1555C1H5R6B |
+| C18 | 1 | 10 F F Q 10% tantalum capacitor (2012) (Rcode/case 0805 compatible) AVX TAJR106K006 |
+| C20 | 1 | 0.47 F F Q 10% capacitor (0402) Murata GRM155R61A474K |
+| C21 | 1 | 1500pF Q 10% capacitor (0402) Murata GRM155R71H152K |
+| C22 | 1 | 33000pF Q 10% capacitor (0402) Murata GRM155R71A333K |
+| C24, C26, C30 | 3 | 22pF Q 5% capacitors (0402) Murata GRM1555C1H220J |
+| C28 | 0 | Not installed, ceramic capacitor (0603) |
+| C37 | 1 | 100pF Q 5% capacitor (0402) Murata GRM1555C1H101J |
+| C38, C39 | 2 | 47pF Q 5% capacitors (0402) Murata GRM1555C1H470J |
+| C40 | 1 | 120pF Q 5% capacitor (0402) Murata GRM1555C1H121J |
+| C41, C42 | 2 | 56pF Q 5% capacitors (0402) Murata GRM1555C1H560J |
+| C43 | 1 | 180pF Q 5% capacitor (0402) Murata GRM1555C1H181J |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -63,51 +63,51 @@ Maxim Integrated Products 1
 
 * EP = Exposed pad.
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                             |
-|-----------------|-------|-------------------------------------------------------------------------|
-| C61             |     1 | 0.1 F F Q 10% capacitor (0603) Murata GRM188R71E104K                    |
-| GND, GND1, GND2 |     3 | PC mini (black) test points Keystone 5001                               |
-| IFVGC, RFVGC    |     2 | PC mini (white) test points Keystone 5002                               |
-| J1, J3, J4      |     3 | SMA end-launch jack receptacles, 0.062in Emerson (Johnson) 142-0701-801 |
-| J2, J5, J6      |     0 | Not installed, SMA end-launch jacks                                     |
-| JP2             |     1 | Dual in-line header, 100 mil centers Sullins PEC36DAAN                  |
-| JP6, REFOUT     |     0 | Not installed, 2-pin headers                                            |
-| L0, L1          |     2 | 15nH Q 5% inductors (0603) Murata LQG18HN15J00                          |
-| L2              |     1 | 68nH Q 5% inductor (0603) Murata LQG18HN68NJ00                          |
-| L3              |     1 | 150nH Q 5% inductor (0603) TOKO LL1608-FSLR15J                          |
-| L4, L7          |     2 | 270nH Q 5% inductors (0603) TOKO LL1608-FSLR27J                         |
-| L5              |     1 | 12nH Q 5% inductor (0603) Murata LQG18HN12NJ00                          |
-| L6              |     1 | 18nH Q 5% inductor (0603) Murata LQG18HN18NJ00                          |
-| L8              |     1 | 47nH Q 5% inductor (0603) Murata LQG18HN47NJ00                          |
-| L9              |     0 | Not installed, inductor                                                 |
-| L12             |     1 | 180nH Q 5% inductor (0603) TOKO LL1608-FSLR18J                          |
-| L13             |     1 | 120nH Q 5% inductor (0603) TOKO LL1608-FSLR12J                          |
-| L14             |     1 | 100nH Q 5% inductor (0603) TOKO LL1608-FSLR10J                          |
-| R0              |     1 | 560 I Q 5% resistor (0402)                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C61 | 1 | 0.1 F F Q 10% capacitor (0603) Murata GRM188R71E104K |
+| GND, GND1, GND2 | 3 | PC mini (black) test points Keystone 5001 |
+| IFVGC, RFVGC | 2 | PC mini (white) test points Keystone 5002 |
+| J1, J3, J4 | 3 | SMA end-launch jack receptacles, 0.062in Emerson (Johnson) 142-0701-801 |
+| J2, J5, J6 | 0 | Not installed, SMA end-launch jacks |
+| JP2 | 1 | Dual in-line header, 100 mil centers Sullins PEC36DAAN |
+| JP6, REFOUT | 0 | Not installed, 2-pin headers |
+| L0, L1 | 2 | 15nH Q 5% inductors (0603) Murata LQG18HN15J00 |
+| L2 | 1 | 68nH Q 5% inductor (0603) Murata LQG18HN68NJ00 |
+| L3 | 1 | 150nH Q 5% inductor (0603) TOKO LL1608-FSLR15J |
+| L4, L7 | 2 | 270nH Q 5% inductors (0603) TOKO LL1608-FSLR27J |
+| L5 | 1 | 12nH Q 5% inductor (0603) Murata LQG18HN12NJ00 |
+| L6 | 1 | 18nH Q 5% inductor (0603) Murata LQG18HN18NJ00 |
+| L8 | 1 | 47nH Q 5% inductor (0603) Murata LQG18HN47NJ00 |
+| L9 | 0 | Not installed, inductor |
+| L12 | 1 | 180nH Q 5% inductor (0603) TOKO LL1608-FSLR18J |
+| L13 | 1 | 120nH Q 5% inductor (0603) TOKO LL1608-FSLR12J |
+| L14 | 1 | 100nH Q 5% inductor (0603) TOKO LL1608-FSLR10J |
+| R0 | 1 | 560 I Q 5% resistor (0402) |
 
-| DESIGNATION                                    |   QTY | DESCRIPTION                                                         |
-|------------------------------------------------|-------|---------------------------------------------------------------------|
-| R1, R3, R5, R6, R12, R14-R17, R20, R22         |     0 | Not installed, resistors (0402)                                     |
-| R2, R23                                        |     2 | 390 I Q 1% resistors (0402)                                         |
-| R4, R8                                         |     2 | 1k I Q 1% resistors (0402)                                          |
-| R7                                             |     1 | 442 I Q 1% resistor (0402)                                          |
-| R9, R18, R24                                   |     3 | 100 I Q 5% resistors (0402)                                         |
-| R10                                            |     1 | 86.6 I Q 1% resistor (0402)                                         |
-| R11                                            |     1 | 43.2 I Q 1% resistor (0402)                                         |
-| R13                                            |     1 | 499 I Q 1% resistor (0402)                                          |
-| R19, R21, R28, R29, R42, R50, R54-R59, R61-R64 |    16 | 0 I Q 5% resistors (0402)                                           |
-| R25                                            |     1 | 348 I Q 1% resistor (0402)                                          |
-| R49                                            |     1 | 910 I Q 5% resistor (0402)                                          |
-| R53                                            |     1 | 15 I Q 5% resistor (0402)                                           |
-| R60                                            |     1 | 600 I Q 25% ferrite bead (0402) Murata BLM15AG601SN1                |
-| SCL, SDA, VTUNE                                |     0 | Not installed, ST single male headers                               |
-| T1                                             |     1 | Balun (4:1 impedance ratio) TOKO #617PT-1664                        |
-| U1                                             |     1 | Hybrid television tuner (40 TQFN-EP*) Maxim MAX3543CTL+             |
-| Y2                                             |     1 | 16MHz crystal (HC49/U) Suntsu SCX331-16.000MHz                      |
-| VCC, VDD                                       |     2 | PC mini (red) test points Keystone 5000                             |
-| -                                              |     2 | 2-position shorting jumpers (JP3, JP5), 0.1in center Kycon SX1100-B |
-| -                                              |     1 | INTF3000+ interface board with ribbon cable                         |
-| -                                              |     1 | PCB: MAX3543 EVALUATION KIT+                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R3, R5, R6, R12, R14-R17, R20, R22 | 0 | Not installed, resistors (0402) |
+| R2, R23 | 2 | 390 I Q 1% resistors (0402) |
+| R4, R8 | 2 | 1k I Q 1% resistors (0402) |
+| R7 | 1 | 442 I Q 1% resistor (0402) |
+| R9, R18, R24 | 3 | 100 I Q 5% resistors (0402) |
+| R10 | 1 | 86.6 I Q 1% resistor (0402) |
+| R11 | 1 | 43.2 I Q 1% resistor (0402) |
+| R13 | 1 | 499 I Q 1% resistor (0402) |
+| R19, R21, R28, R29, R42, R50, R54-R59, R61-R64 | 16 | 0 I Q 5% resistors (0402) |
+| R25 | 1 | 348 I Q 1% resistor (0402) |
+| R49 | 1 | 910 I Q 5% resistor (0402) |
+| R53 | 1 | 15 I Q 5% resistor (0402) |
+| R60 | 1 | 600 I Q 25% ferrite bead (0402) Murata BLM15AG601SN1 |
+| SCL, SDA, VTUNE | 0 | Not installed, ST single male headers |
+| T1 | 1 | Balun (4:1 impedance ratio) TOKO #617PT-1664 |
+| U1 | 1 | Hybrid television tuner (40 TQFN-EP*) Maxim MAX3543CTL+ |
+| Y2 | 1 | 16MHz crystal (HC49/U) Suntsu SCX331-16.000MHz |
+| VCC, VDD | 2 | PC mini (red) test points Keystone 5000 |
+| - | 2 | 2-position shorting jumpers (JP3, JP5), 0.1in center Kycon SX1100-B |
+| - | 1 | INTF3000+ interface board with ribbon cable |
+| - | 1 | PCB: MAX3543 EVALUATION KIT+ |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -117,16 +117,16 @@ Maxim Integrated Products 1
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corporation                        | 843-946-0238 | www.avx.com                 |
-| Emerson Network Power                  | 507-833-9922 | www.emersonnetworkpower.com |
-| Keystone Electronics Corp.             | 209-796-2032 | www.keyelco.com             |
-| Kycon, Inc.                            | 408-494-0330 | www.kycon.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avx.com |
+| Emerson Network Power | 507-833-9922 | www.emersonnetworkpower.com |
+| Keystone Electronics Corp. | 209-796-2032 | www.keyelco.com |
+| Kycon, Inc. | 408-494-0330 | www.kycon.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Sullins Electronics Corp.              | 760-744-0125 | www.sullinselectronics.com  |
-| Suntsu Frequency Control               | 949-305-0220 | www.suntsuinc.com           |
-| TOKO America, Inc.                     | 847-297-0070 | www.tokoam.com              |
+| Sullins Electronics Corp. | 760-744-0125 | www.sullinselectronics.com |
+| Suntsu Frequency Control | 949-305-0220 | www.suntsuinc.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX3543 when contacting these component suppliers.
 
@@ -336,8 +336,8 @@ Figure 5. MAX3543 EV Kit PCB Layout-Secondary Component Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/10            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

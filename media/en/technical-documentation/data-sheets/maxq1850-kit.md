@@ -50,8 +50,8 @@ Evaluates: MAXQ1850
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXQ1850-KIT# | EV Kit |
 
 #Denotes a RoHS-compliant device that may include lead(Pb) that is exempt under the RoHS requirements.

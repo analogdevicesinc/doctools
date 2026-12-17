@@ -9,13 +9,13 @@ The MAX1543 EV kit demonstrates low quiescent current and high efficiency (85%) 
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                           |
-|----------------|-------|-----------------------------------------------------------------------|
-| C2, C7, C8, C9 |     0 | Capacitors (0603), not installed                                      |
-| C3             |     1 | 10µF ±10%, 6.3V X5R ceramic capacitor (1206) TDK C3216X5R0J106K-0.85  |
-| C4, C5         |     2 | 4.7µF ±10%, 10V X5R ceramic capacitors (1210) TDK C3225X5R1A475K-1.15 |
-| C6             |     1 | 220pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H221K       |
-| C10            |     1 | 0.033µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E333K     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C2, C7, C8, C9 | 0 | Capacitors (0603), not installed |
+| C3 | 1 | 10µF ±10%, 6.3V X5R ceramic capacitor (1206) TDK C3216X5R0J106K-0.85 |
+| C4, C5 | 2 | 4.7µF ±10%, 10V X5R ceramic capacitors (1210) TDK C3225X5R1A475K-1.15 |
+| C6 | 1 | 220pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H221K |
+| C10 | 1 | 0.033µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E333K |
 
 ## Procedure
 
@@ -47,8 +47,8 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE                  |
-|--------------|--------------|-----------------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1543EVKIT | 0°C to +70°C | 20 TQFN (5mm x 5mm x 0.8mm) |
 
 ## Quick Start
@@ -62,37 +62,37 @@ The MAX1543 EV kit is fully assembled and tested. Follow these steps to verify b
 
 ## MAX1543 Evaluation Kit
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                                    |
-|-------------------|-------|--------------------------------------------------------------------------------|
-| C11-C16, C18, C19 |     8 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K               |
-| C17               |     1 | 100µF ±20%, 16V aluminum electrolytic capacitor (6.3mm x 5mm) Sanyo 16MV100UAX |
-| D1                |     1 | 1A, 30V Schottky diode (S-flat) Toshiba CRS02                                  |
-| D2, D3, D4        |     3 | 200mA, 100V dual ultra-fast diodes (SOT23) Fairchild MMBD4148SE                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C11-C16, C18, C19 | 8 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K |
+| C17 | 1 | 100µF ±20%, 16V aluminum electrolytic capacitor (6.3mm x 5mm) Sanyo 16MV100UAX |
+| D1 | 1 | 1A, 30V Schottky diode (S-flat) Toshiba CRS02 |
+| D2, D3, D4 | 3 | 200mA, 100V dual ultra-fast diodes (SOT23) Fairchild MMBD4148SE |
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                               |
-|---------------|-------|-------------------------------------------|
-| L1            |     1 | 4.7µH, 1.1A inductor Sumida CLS5D11HP-4R7 |
-| R1            |     1 | 169k Ω ±1% resistor (0805)                |
-| R2            |     1 | 30.9k Ω ±1% resistor (0805)               |
-| R3-R6         |     4 | 100k Ω ±1% resistors (0805)               |
-| R7, R9, R18   |     3 | 100k Ω ±5% resistors (0805)               |
-| R13-R17, R19  |     0 | Resistors (0805), not installed           |
-| U1            |     1 | MAX1543ETP (20-pin TQFN)                  |
-| JU1, JU2      |     2 | 2-pin headers                             |
-| None          |     2 | Shunts (JU1, JU2)                         |
-| None          |     1 | MAX1543 PC board                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 4.7µH, 1.1A inductor Sumida CLS5D11HP-4R7 |
+| R1 | 1 | 169k Ω ±1% resistor (0805) |
+| R2 | 1 | 30.9k Ω ±1% resistor (0805) |
+| R3-R6 | 4 | 100k Ω ±1% resistors (0805) |
+| R7, R9, R18 | 3 | 100k Ω ±5% resistors (0805) |
+| R13-R17, R19 | 0 | Resistors (0805), not installed |
+| U1 | 1 | MAX1543ETP (20-pin TQFN) |
+| JU1, JU2 | 2 | 2-pin headers |
+| None | 2 | Shunts (JU1, JU2) |
+| None | 1 | MAX1543 PC board |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| Fairchild  | 888-522-5372 | N/A          | www.fairchildsemi.com |
-| Sanyo      | 619-661-6322 | 619-661-1055 | www.sanyovideo.com    |
-| Sumida     | 847-545-6700 | 847-545-6720 | www.sumida.com        |
-| TDK        | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Toshiba    | 949-455-2000 | 949-859-3963 | www.toshiba.com/taec  |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Fairchild | 888-522-5372 | N/A | www.fairchildsemi.com |
+| Sanyo | 619-661-6322 | 619-661-1055 | www.sanyovideo.com |
+| Sumida | 847-545-6700 | 847-545-6720 | www.sumida.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Toshiba | 949-455-2000 | 949-859-3963 | www.toshiba.com/taec |
 
 Note: Please indicate that you are using the MAX1543 when contacting these component suppliers.
 
@@ -134,18 +134,18 @@ The MAX1543 EV kit features an option to choose the step-up regulator switching 
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | FREQ PIN                    | MAX1543 EV KIT FREQUENCY   |
-|------------------|-----------------------------|----------------------------|
-| None (default)   | Connected to VIN through R7 | 1.2MHz                     |
-| Installed        | Connected to GND            | 600kHz                     |
+| SHUNT LOCATION | FREQ PIN | MAX1543 EV KIT FREQUENCY |
+| - | - | - |
+| None (default) | Connected to VIN through R7 | 1.2MHz |
+| Installed | Connected to GND | 600kHz |
 
 ## Table 2. Jumper JU2 Functions
 
-| SHUNT LOCATION      | CTL PIN                       | MAX1543 COM                                                                   | MAX1542 COM                                                                                    |
-|---------------------|-------------------------------|-------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|
-| Installed (default) | Connected to VIN              | COM connected to SRC (GON, +22V)                                              | COM connected to SRC (GON, +22V)                                                               |
-| None                | Connected to PGND through R18 | COM connected to DRN                                                          | COM disconnected from SRC (GON, +22V)                                                          |
-| None                | Connected to external logic   | Logic low, COM connected to DRN; logic high, COM connected to SRC (GON, +22V) | Logic low, COM disconnected from SRC (GON, +22V); logic high, COM connected to SRC (GON, +22V) |
+| SHUNT LOCATION | CTL PIN | MAX1543 COM | MAX1542 COM |
+| - | - | - | - |
+| Installed (default) | Connected to VIN | COM connected to SRC (GON, +22V) | COM connected to SRC (GON, +22V) |
+| None | Connected to PGND through R18 | COM connected to DRN | COM disconnected from SRC (GON, +22V) |
+| None | Connected to external logic | Logic low, COM connected to DRN; logic high, COM connected to SRC (GON, +22V) | Logic low, COM disconnected from SRC (GON, +22V); logic high, COM connected to SRC (GON, +22V) |
 
 <!-- image -->
 

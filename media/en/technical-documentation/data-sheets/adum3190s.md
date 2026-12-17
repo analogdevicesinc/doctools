@@ -29,9 +29,9 @@ High Stability Isolated Error Amplifier tested to 30krad
 
 The case outline(s) are as designated in MIL-STD-1835 and as follows:
 
-| Outline Letter   | Descriptive Designator   | Terminals   | Lead Finish    | Package style          |
-|------------------|--------------------------|-------------|----------------|------------------------|
-| X                | CDFP4-F16                | 16-lead     | Hot Solder Dip | Bottom Brazed FlatPack |
+| Outline Letter | Descriptive Designator | Terminals | Lead Finish | Package style |
+| - | - | - | - | - |
+| X | CDFP4-F16 | 16-lead | Hot Solder Dip | Bottom Brazed FlatPack |
 
 ## FUNCTIONAL BLOCK DIAGRAM
 
@@ -39,26 +39,26 @@ The case outline(s) are as designated in MIL-STD-1835 and as follows:
 
 Figure 1 - Terminal Connections
 
-| Package:X   | Package:X       | Package:X     | Package:X                                         |
-|-------------|-----------------|---------------|---------------------------------------------------|
-| Pin Number  | Terminal Symbol | Pin Type      | Pin Description                                   |
-| 1           | VDD1            | Power         | Supply Voltage for Side 1 (3.0 V to 20 V). 1/     |
-| 2           | GND1            | Power         | Ground Reference for Side 1. 3/, 12/              |
-| 3           | VREG1           | Power         | Internal Supply Voltage for Side 1. 2/            |
-| 4           | REFOUT1         | Analog output | Reference Output Voltage for Side 1. 5/           |
-| 5           | GND             | Power         | Ground 6/, 12/                                    |
-| 6           | EAOUT2          | Analog output | Isolated Output Voltage 2, Open-Drain Output. 7/  |
-| 7           | EAOUT           | Analog output | Isolated Output Voltage.                          |
-| 8           | GND1            | Power         | Ground Reference for Side 1. 3/, 12/              |
-| 9           | GND2            | Power         | Ground Reference for Side 2. 4/                   |
-| 10          | COMP            | Analog output | Output of the Op Amp. 8/                          |
-| 11          | -IN             | Analog input  | Inverting Op AmpInput. 9/                         |
-| 12          | +IN             | Analog input  | Noninverting Op AmpInput. 10/                     |
-| 13          | REFOUT          | Analog output | Reference Output Voltage for Side 2. 11/          |
-| 14          | VREG2           | Power         | Internal Supply Voltage for Side 2. 2/            |
-| 15          | GND2            | Power         | Ground Reference for Side 2. 4/                   |
-| 16          | VDD2            | Power         | Supply Voltage for Side 2 (3.0 V to 20 V) 1/      |
-| Lid         |                 | Power         | Metal Lid electrically connected to ground (GND1) |
+| Package:X | Package:X | Package:X | Package:X |
+| - | - | - | - |
+| Pin Number | Terminal Symbol | Pin Type | Pin Description |
+| 1 | VDD1 | Power | Supply Voltage for Side 1 (3.0 V to 20 V). 1/ |
+| 2 | GND1 | Power | Ground Reference for Side 1. 3/, 12/ |
+| 3 | VREG1 | Power | Internal Supply Voltage for Side 1. 2/ |
+| 4 | REFOUT1 | Analog output | Reference Output Voltage for Side 1. 5/ |
+| 5 | GND | Power | Ground 6/, 12/ |
+| 6 | EAOUT2 | Analog output | Isolated Output Voltage 2, Open-Drain Output. 7/ |
+| 7 | EAOUT | Analog output | Isolated Output Voltage. |
+| 8 | GND1 | Power | Ground Reference for Side 1. 3/, 12/ |
+| 9 | GND2 | Power | Ground Reference for Side 2. 4/ |
+| 10 | COMP | Analog output | Output of the Op Amp. 8/ |
+| 11 | -IN | Analog input | Inverting Op AmpInput. 9/ |
+| 12 | +IN | Analog input | Noninverting Op AmpInput. 10/ |
+| 13 | REFOUT | Analog output | Reference Output Voltage for Side 2. 11/ |
+| 14 | VREG2 | Power | Internal Supply Voltage for Side 2. 2/ |
+| 15 | GND2 | Power | Ground Reference for Side 2. 4/ |
+| 16 | VDD2 | Power | Supply Voltage for Side 2 (3.0 V to 20 V) 1/ |
+| Lid |  | Power | Metal Lid electrically connected to ground (GND1) |
 
 - 1/ Connect a ceram ic bypass capacitor of value 1 μF between VDD1 (Pin 1) and GND1 (Pin 2) and between VDD2 (Pin 16) and GND2 (Pin 15)
 - 2/ Connect a 1 μF capacitor between VREG1 (Pin 3)  and GND1 (Pin2) and VREG2  (Pin 14)and GND2(Pin 15).
@@ -77,35 +77,35 @@ Figure 1 - Terminal Connections
 
 ## 4.1.  Absolute Maximum Ratings 1/
 
-| Supply voltage (V DD1, V DD2 ) ...........................................................     | 24 V 2/                   |
-|------------------------------------------------------------------------------------------------|---------------------------|
-| Supply voltage (V REG1, V REG2 ) ........................................................      | 3.6 V 2/                  |
-| Input voltage (+IN, -IN) ..................................................................    | 3.6 V 7/                  |
-| Output voltages ( REF OUT , COMP, REF OUT1 , EA OUT )......................................    | 3.6 V                     |
-| Output voltages ( EA OUT2 )................................................................... | 5.8 V                     |
-| Output Current per Output Pin.......................................................           | -11 mAto +11 mA7/         |
-| Common-Mode Transients ............................................................            | -100 kV/µs - 100 kV/µs 3/ |
-| Storage temperature range ..........................................................           | -65 ° C to +150 ° C       |
-| Junction temperature maximum (T J ) ............................................               | +150 ° C                  |
-| Lead temperature (soldering, 60 seconds) ..................................                    | +300 ° C                  |
-| Thermal resistance, junction-to-case ( θ JC ) ...................................              | 52 ° C/W 4/               |
-| Thermal resistance, junction-to-ambient ( θ JA ) ..............................                | 104 ° C/W 4/              |
-| ESD Sensitivity(HBM)………………………………………………..                                                       | Class 2                   |
+| Supply voltage (V DD1, V DD2 ) ........................................................... | 24 V 2/ |
+| - | - |
+| Supply voltage (V REG1, V REG2 ) ........................................................ | 3.6 V 2/ |
+| Input voltage (+IN, -IN) .................................................................. | 3.6 V 7/ |
+| Output voltages ( REF OUT , COMP, REF OUT1 , EA OUT )...................................... | 3.6 V |
+| Output voltages ( EA OUT2 )................................................................... | 5.8 V |
+| Output Current per Output Pin....................................................... | -11 mAto +11 mA7/ |
+| Common-Mode Transients ............................................................ | -100 kV/µs - 100 kV/µs 3/ |
+| Storage temperature range .......................................................... | -65 ° C to +150 ° C |
+| Junction temperature maximum (T J ) ............................................ | +150 ° C |
+| Lead temperature (soldering, 60 seconds) .................................. | +300 ° C |
+| Thermal resistance, junction-to-case ( θ JC ) ................................... | 52 ° C/W 4/ |
+| Thermal resistance, junction-to-ambient ( θ JA ) .............................. | 104 ° C/W 4/ |
+| ESD Sensitivity(HBM)……………………………………………….. | Class 2 |
 
 ## 4.2.  Recommended Operating Conditions
 
-| Supply voltage (V DD1, V DD2 ) ...........................................................   | 3.0 V to 20.0 V   |
-|----------------------------------------------------------------------------------------------|-------------------|
-| Ambient operating temperature range (T A )………………………….-55                                     | ° C to +125 ° C   |
-| Max input signal rise and fall times (t R , t F ) ....................................... 1  | ms                |
+| Supply voltage (V DD1, V DD2 ) ........................................................... | 3.0 V to 20.0 V |
+| - | - |
+| Ambient operating temperature range (T A )………………………….-55 | ° C to +125 ° C |
+| Max input signal rise and fall times (t R , t F ) ....................................... 1 | ms |
 
 ## 4.3.  Nominal Operating Performance Characteristics  5/
 
-| Input Capacitance ......................................................................    | 2 pF      |
-|---------------------------------------------------------------------------------------------|-----------|
-| EA OUT Impedance ( V DD2 or V DD1 < UVLO threshold) .............................           | High-Z    |
-| Input-to-Output Capacitance (C I-O ) ..............................................         | 2.2 pF 6/ |
-| Input Capacitance (C I )................................................................. 4 | pF        |
+| Input Capacitance ...................................................................... | 2 pF |
+| - | - |
+| EA OUT Impedance ( V DD2 or V DD1 < UVLO threshold) ............................. | High-Z |
+| Input-to-Output Capacitance (C I-O ) .............................................. | 2.2 pF 6/ |
+| Input Capacitance (C I )................................................................. 4 | pF |
 
 ## 4.4.  Radiation Features
 
@@ -129,82 +129,82 @@ Maximum total dose available (dose rate = 50 - 300 rads(Si)/s)….30 krads(Si)
 
 ## TABLE IA - ELECTRICAL PERFORMANCE CHARACTERISTICS
 
-| Parameter See notes at end of table   | Symbol                | Conditions 1/ Unless otherwise specified                             | Sub- Group   |   Limit Min |   Limit Max | Units   |
-|---------------------------------------|-----------------------|----------------------------------------------------------------------|--------------|-------------|-------------|---------|
-| ACCURACY                              |                       |                                                                      |              |             |             |         |
-| Error 7/                              | Err                   | (1.225 V - EA OUT )/1.225 V × 100%                                   | 1,3          |        -0.5 |         0.5 | %       |
-|                                       |                       |                                                                      | 2            |        -0.7 |         0.7 | %       |
-|                                       |                       | M,D,P                                                                | 1            |       -0.75 |        0.75 | %       |
-| OPAMP                                 |                       |                                                                      |              |             |             |         |
-| Offset Error                          | V OS_OPAMP            |                                                                      | 1,2,3        |          -5 |           5 | mV      |
-|                                       |                       | M,D,P                                                                | 1            |          -5 |           5 | mV      |
-| Open -Loop Gain                       | Avo                   |                                                                      | 1,2,3        |          66 |             | dB      |
-|                                       |                       | M,D,P                                                                | 1            |          66 |             | dB      |
-| Input Common-Mode                     | IVR                   |                                                                      | 1,2,3        |        0.35 |         1.5 | V       |
-| Range                                 |                       | M,D,P                                                                | 1            |        0.35 |         1.5 | V       |
-| Gain Bandwidth                        | GBP                   |                                                                      | 4,5,6        |             |          10 | MHz     |
-| Common-Mode                           | CMRR                  |                                                                      | 1,2,3        |          60 |             | dB      |
-| Rejection Ratio                       |                       | M,D,P                                                                | 1            |          60 |             | dB      |
-| Output Voltage                        | VOH OPAMP             | COMPpin                                                              | 1,2,3        |         2.7 |             | V       |
-| Range                                 |                       | M,D,P                                                                | 1 1,2,3      |         2.7 |         0.2 | V       |
-|                                       | VOL OPAMP             |                                                                      | 1            |             |             | V       |
-|                                       |                       | M,D,P                                                                |              |             |         0.2 | V       |
-| Input Bias Current                    | I B                   |                                                                      | 1,2,3        |       -0.01 |        0.01 | uA      |
-|                                       |                       | M,D,P                                                                | 1            |       -0.01 |        0.01 | uA      |
-| REFERENCE                             |                       |                                                                      |              |             |             |         |
-| Output Voltage                        | Vref                  | 0 to 2 mA, C REFOUT = 15 pF                                          | 1            |       1.215 |       1.235 | V       |
-|                                       |                       |                                                                      | 2,3          |       1.213 |       1.237 | V       |
-|                                       |                       | M,D,P                                                                | 1            |       1.215 |       1.235 |         |
-| Output Current                        | I VREF                | C REFOUT = 15 pF                                                     | 1,2,3        |         2.0 |             | mA      |
-|                                       |                       | M,D,P                                                                | 1            |         2.0 |             | mA      |
-| UVLO                                  |                       |                                                                      |              |             |             |         |
-| Positive Going                        | UVLO LO-HI            |                                                                      | 1,2,3        |             |        2.96 | V       |
-| Threshold 6/                          |                       | M,D,P                                                                | 1            |             |        2.96 | V       |
-| Negative Going                        | UVLO HI-LO            |                                                                      | 1,2,3        |         2.4 |             | V       |
-| Threshold                             |                       | M,D,P                                                                | 1            |         2.4 |             | V       |
-| OUTPUTCHARACTERISTICS                 | OUTPUTCHARACTERISTICS |                                                                      |              |             |             |         |
-| Output Gain 4/                        | Gain                  | From COMPto E Aout , 0.4 V to 1.92 V, +/-3 mA, VDD1 = 3 V, 5 V       | 1,2,3        |        0.83 |        1.17 | V/V     |
-|                                       |                       | M,D,P                                                                | 1            |        0.83 |        1.17 | V/V     |
-|                                       |                       | From E Aout to E Aout2 , 0.4 V to 1.92 V, +/-1 mA, VDD1 = 10 V, 20 V | 1,2,3        |         2.5 |         2.7 | V/V     |
-|                                       |                       | M,D,P                                                                | 1            |         2.5 |         2.7 |         |
-| Output Offset Voltage                 | V OS_COMP_EAout       | From COMPto EAout, 0.4 V to 1.92 V, +/-3 mA, VDD1 = 3 V, 5 V         | 1,2,3        |        -0.2 |        +0.2 | V       |
-|                                       |                       | M,D,P                                                                | 1            |        -0.2 |        +0.2 | V       |
-|                                       | V OS_EAout_EAout2     | From E Aout to E Aout2 , 0.4 V to 1.92 V, +/-1 mA, VDD1 = 10 V, 20 V | 1,2,3        |        -0.1 |        +0.1 | V       |
-|                                       |                       | M,D,P                                                                | 1            |        -0.1 |        +0.1 |         |
-| Output Linearity 5/                   | LE                    | From COMPto EAout, 0.4 V to 1.92 V, +/-3 mA, VDD1 = 3 V, 5 V         | 1,2,3        |          -1 |          +1 | %       |
-|                                       |                       | M,D,P                                                                | 1            |          -1 |          +1 |         |
+| Parameter See notes at end of table | Symbol | Conditions 1/ Unless otherwise specified | Sub- Group | Limit Min | Limit Max | Units |
+| - | - | - | - | - | - | - |
+| ACCURACY |  |  |  |  |  |  |
+| Error 7/ | Err | (1.225 V - EA OUT )/1.225 V × 100% | 1,3 | -0.5 | 0.5 | % |
+|  |  |  | 2 | -0.7 | 0.7 | % |
+|  |  | M,D,P | 1 | -0.75 | 0.75 | % |
+| OPAMP |  |  |  |  |  |  |
+| Offset Error | V OS_OPAMP |  | 1,2,3 | -5 | 5 | mV |
+|  |  | M,D,P | 1 | -5 | 5 | mV |
+| Open -Loop Gain | Avo |  | 1,2,3 | 66 |  | dB |
+|  |  | M,D,P | 1 | 66 |  | dB |
+| Input Common-Mode | IVR |  | 1,2,3 | 0.35 | 1.5 | V |
+| Range |  | M,D,P | 1 | 0.35 | 1.5 | V |
+| Gain Bandwidth | GBP |  | 4,5,6 |  | 10 | MHz |
+| Common-Mode | CMRR |  | 1,2,3 | 60 |  | dB |
+| Rejection Ratio |  | M,D,P | 1 | 60 |  | dB |
+| Output Voltage | VOH OPAMP | COMPpin | 1,2,3 | 2.7 |  | V |
+| Range |  | M,D,P | 1 1,2,3 | 2.7 | 0.2 | V |
+|  | VOL OPAMP |  | 1 |  |  | V |
+|  |  | M,D,P |  |  | 0.2 | V |
+| Input Bias Current | I B |  | 1,2,3 | -0.01 | 0.01 | uA |
+|  |  | M,D,P | 1 | -0.01 | 0.01 | uA |
+| REFERENCE |  |  |  |  |  |  |
+| Output Voltage | Vref | 0 to 2 mA, C REFOUT = 15 pF | 1 | 1.215 | 1.235 | V |
+|  |  |  | 2,3 | 1.213 | 1.237 | V |
+|  |  | M,D,P | 1 | 1.215 | 1.235 |  |
+| Output Current | I VREF | C REFOUT = 15 pF | 1,2,3 | 2.0 |  | mA |
+|  |  | M,D,P | 1 | 2.0 |  | mA |
+| UVLO |  |  |  |  |  |  |
+| Positive Going | UVLO LO-HI |  | 1,2,3 |  | 2.96 | V |
+| Threshold 6/ |  | M,D,P | 1 |  | 2.96 | V |
+| Negative Going | UVLO HI-LO |  | 1,2,3 | 2.4 |  | V |
+| Threshold |  | M,D,P | 1 | 2.4 |  | V |
+| OUTPUTCHARACTERISTICS | OUTPUTCHARACTERISTICS |  |  |  |  |  |
+| Output Gain 4/ | Gain | From COMPto E Aout , 0.4 V to 1.92 V, +/-3 mA, VDD1 = 3 V, 5 V | 1,2,3 | 0.83 | 1.17 | V/V |
+|  |  | M,D,P | 1 | 0.83 | 1.17 | V/V |
+|  |  | From E Aout to E Aout2 , 0.4 V to 1.92 V, +/-1 mA, VDD1 = 10 V, 20 V | 1,2,3 | 2.5 | 2.7 | V/V |
+|  |  | M,D,P | 1 | 2.5 | 2.7 |  |
+| Output Offset Voltage | V OS_COMP_EAout | From COMPto EAout, 0.4 V to 1.92 V, +/-3 mA, VDD1 = 3 V, 5 V | 1,2,3 | -0.2 | +0.2 | V |
+|  |  | M,D,P | 1 | -0.2 | +0.2 | V |
+|  | V OS_EAout_EAout2 | From E Aout to E Aout2 , 0.4 V to 1.92 V, +/-1 mA, VDD1 = 10 V, 20 V | 1,2,3 | -0.1 | +0.1 | V |
+|  |  | M,D,P | 1 | -0.1 | +0.1 |  |
+| Output Linearity 5/ | LE | From COMPto EAout, 0.4 V to 1.92 V, +/-3 mA, VDD1 = 3 V, 5 V | 1,2,3 | -1 | +1 | % |
+|  |  | M,D,P | 1 | -1 | +1 |  |
 
 ## ADuM3190S
 
-| Parameter See notes at end of table   | Symbol        | Conditions 1/ Unless otherwise specified                                                  | Sub- Group   |   Limit Min |   Limit Max | Units   |
-|---------------------------------------|---------------|-------------------------------------------------------------------------------------------|--------------|-------------|-------------|---------|
-|                                       |               | From EAout to EAout2, 0.4 V to 1.92 V, +/-1 mA, VDD1 = 10 V, 20 V                         | 1,2,3        |          -1 |          +1 |         |
-|                                       |               | M,D,P                                                                                     | 1            |          -1 |          +1 | kHz     |
-|                                       | -3dB EAOUT2   | From COMPto EAOUT2 Vin= 0.4 V to 0.95 V, VDD1 = 3 V, 5 V Vin= 0.4 V to 2.1 V, VDD1 = 20 V | 1,2,3        |         250 |             | kHz     |
-| Output Voltage, EA OUT                | VOL EAOUT     | +/-3mA output, VDD1 = 3 V, 5 V                                                            | 1,2,3        |             |         0.4 | V       |
-|                                       |               | M,D,P                                                                                     | 1            |             |         0.4 | V       |
-|                                       | VOH EAOUT     | +/-3mA output, VDD1 = 3 V, 5 V                                                            | 1,2,3        |         2.4 |             | V       |
-|                                       |               | M,D,P                                                                                     | 1            |         2.4 |             | V       |
-| Output Voltage, EA OUT2               | VOL EAOUT2    | +/-1mA output, VDD1 = 4.5 V, 5.5 V, 10 V, 15 V, 20 V                                      | 1,2,3        |             |         0.6 | V       |
-|                                       | VOH EAOUT2    | +/-1mA output, VDD1 = 4. 5 V                                                              | 1,2,3        |         4.4 |             | V       |
-|                                       |               | M,D,P                                                                                     | 1            |         4.4 |             | V       |
-|                                       |               | +/-1mA output, VDD1 = 5 V, 5.5 V                                                          | 1,2,3        |         4.8 |             | V       |
-|                                       |               | M,D,P                                                                                     | 1            |         4.8 |             | V       |
-|                                       |               | +/-1mA output, VDD1 = 10 V,                                                               | 1,2,3        |           5 |             | V       |
-|                                       |               | 15 V, & 20 V                                                                              | 1            |           5 |             | V       |
-| Noise, E Aout 2/, 3/                  | e n rms       | M,D,P VDD1=VDD2=3 V                                                                       | 4,5,6        |             |           2 | mVrms   |
-|                                       |               | VDD1=VDD2=5 V                                                                             | 4,5,6        |             |         2.8 | mVrms   |
-|                                       |               | VDD1=VDD2=20 V                                                                            | 4,5,6        |             |         3.5 | mVrms   |
-| Noise, E Aout2 2/, 3/                 | e n rms       | VDD1=VDD2=5 V                                                                             | 4,5,6        |             |           7 | mVrms   |
-|                                       |               | VDD1=VDD2=20 V                                                                            | 4,5,6        |             |         7.5 | mVrms   |
-| POWERSUPPLY                           |               |                                                                                           |              |             |             |         |
-| Operating range: Both Sides           | V DD1 , V DD2 | M,D,P                                                                                     | 1,2,3        |           3 |          20 | V       |
-|                                       |               | M,D,P                                                                                     | 1            |           3 |          20 | V       |
-| Power Supply Rejection Ratio          | PSRR          | DC, VDD1 = VDD2 = 3 V to 20 V                                                             | 1,2,3        |          60 |             | dB      |
-|                                       |               | DC, VDD1 = VDD2 = 3 V to 20 V                                                             | 1            |          60 |             | dB      |
-| Supply Current                        | I DD1         | M,D,P                                                                                     | 1,2,3        |             |           2 | mA      |
-|                                       |               | M,D,P                                                                                     | 1            |             |           2 | mA      |
-|                                       | I DD2         | M,D,P                                                                                     | 1            |             |           5 | mA      |
+| Parameter See notes at end of table | Symbol | Conditions 1/ Unless otherwise specified | Sub- Group | Limit Min | Limit Max | Units |
+| - | - | - | - | - | - | - |
+|  |  | From EAout to EAout2, 0.4 V to 1.92 V, +/-1 mA, VDD1 = 10 V, 20 V | 1,2,3 | -1 | +1 |  |
+|  |  | M,D,P | 1 | -1 | +1 | kHz |
+|  | -3dB EAOUT2 | From COMPto EAOUT2 Vin= 0.4 V to 0.95 V, VDD1 = 3 V, 5 V Vin= 0.4 V to 2.1 V, VDD1 = 20 V | 1,2,3 | 250 |  | kHz |
+| Output Voltage, EA OUT | VOL EAOUT | +/-3mA output, VDD1 = 3 V, 5 V | 1,2,3 |  | 0.4 | V |
+|  |  | M,D,P | 1 |  | 0.4 | V |
+|  | VOH EAOUT | +/-3mA output, VDD1 = 3 V, 5 V | 1,2,3 | 2.4 |  | V |
+|  |  | M,D,P | 1 | 2.4 |  | V |
+| Output Voltage, EA OUT2 | VOL EAOUT2 | +/-1mA output, VDD1 = 4.5 V, 5.5 V, 10 V, 15 V, 20 V | 1,2,3 |  | 0.6 | V |
+|  | VOH EAOUT2 | +/-1mA output, VDD1 = 4. 5 V | 1,2,3 | 4.4 |  | V |
+|  |  | M,D,P | 1 | 4.4 |  | V |
+|  |  | +/-1mA output, VDD1 = 5 V, 5.5 V | 1,2,3 | 4.8 |  | V |
+|  |  | M,D,P | 1 | 4.8 |  | V |
+|  |  | +/-1mA output, VDD1 = 10 V, | 1,2,3 | 5 |  | V |
+|  |  | 15 V, & 20 V | 1 | 5 |  | V |
+| Noise, E Aout 2/, 3/ | e n rms | M,D,P VDD1=VDD2=3 V | 4,5,6 |  | 2 | mVrms |
+|  |  | VDD1=VDD2=5 V | 4,5,6 |  | 2.8 | mVrms |
+|  |  | VDD1=VDD2=20 V | 4,5,6 |  | 3.5 | mVrms |
+| Noise, E Aout2 2/, 3/ | e n rms | VDD1=VDD2=5 V | 4,5,6 |  | 7 | mVrms |
+|  |  | VDD1=VDD2=20 V | 4,5,6 |  | 7.5 | mVrms |
+| POWERSUPPLY |  |  |  |  |  |  |
+| Operating range: Both Sides | V DD1 , V DD2 | M,D,P | 1,2,3 | 3 | 20 | V |
+|  |  | M,D,P | 1 | 3 | 20 | V |
+| Power Supply Rejection Ratio | PSRR | DC, VDD1 = VDD2 = 3 V to 20 V | 1,2,3 | 60 |  | dB |
+|  |  | DC, VDD1 = VDD2 = 3 V to 20 V | 1 | 60 |  | dB |
+| Supply Current | I DD1 | M,D,P | 1,2,3 |  | 2 | mA |
+|  |  | M,D,P | 1 |  | 2 | mA |
+|  | I DD2 | M,D,P | 1 |  | 5 | mA |
 
 ## TABLE IA NOTES:
 
@@ -228,11 +228,11 @@ voltage.
 
 ## TABLE IB - ELECTRICAL PERFORMANCE CHARACTERISTICS- INSULATION AND SAFETY-RELATED SPECIFICATIONS1/, 2/
 
-| Parameter                             | Symbol   | Value   | Unit   | Conditions                           |
-|---------------------------------------|----------|---------|--------|--------------------------------------|
-| Rated Dielectric Insulation Voltage   | Iso      | 700     | Vpeak  | 1 minute duration                    |
-| Resistance (Input-to-Output) 3/       | R I-O    | 10 12   | Ω      |                                      |
-| Maximum Working Insulation Voltage 4/ | CWV      | 466     | Vpeak  | 1 ppmfor 30-year minimum lifetime 5/ |
+| Parameter | Symbol | Value | Unit | Conditions |
+| - | - | - | - | - |
+| Rated Dielectric Insulation Voltage | Iso | 700 | Vpeak | 1 minute duration |
+| Resistance (Input-to-Output) 3/ | R I-O | 10 12 | Ω |  |
+| Maximum Working Insulation Voltage 4/ | CWV | 466 | Vpeak | 1 ppmfor 30-year minimum lifetime 5/ |
 
 ## TABLE IB NOTES:
 
@@ -251,33 +251,33 @@ TABLE IIA - ELECTRICAL TEST REQUIREMENTS:
 
 ## ADuM3190S
 
-| Table IIA                               | Table IIA                                               |
-|-----------------------------------------|---------------------------------------------------------|
-| Test Requirements                       | Subgroups (in accordance with MIL-PRF-38535, Table III) |
-| Interim Electrical Parameters           | 1                                                       |
-| Final Electrical Parameters             | 1,2,3,4,5,6 1/ 2/                                       |
-| Group A Test Requirements               | 1,2,3, 4,5,6                                            |
-| Group C end-point electrical parameters | 1,2,3, 4,5,6 2/                                         |
-| Group Dend-point electrical parameters  | 1,2,3, 4,5,6                                            |
-| Group E end-point electrical parameters | 1                                                       |
+| Table IIA | Table IIA |
+| - | - |
+| Test Requirements | Subgroups (in accordance with MIL-PRF-38535, Table III) |
+| Interim Electrical Parameters | 1 |
+| Final Electrical Parameters | 1,2,3,4,5,6 1/ 2/ |
+| Group A Test Requirements | 1,2,3, 4,5,6 |
+| Group C end-point electrical parameters | 1,2,3, 4,5,6 2/ |
+| Group Dend-point electrical parameters | 1,2,3, 4,5,6 |
+| Group E end-point electrical parameters | 1 |
 
 TABLE IIB - LIFE TEST/BURN-IN DELTA LIMITS (VDD1 = VDD2= 3 V to 20 V) 1/ 2/
 
-| Table IIB                                                          | Table IIB         | Table IIB   | Table IIB   |
-|--------------------------------------------------------------------|-------------------|-------------|-------------|
-| Parameter                                                          | Symbol            | Delta       | Units       |
-| Offset Error VDD1=VDD2 = 3 V                                       | V OS_OPAMP        | ±0.25       | mV          |
-| Offset Error VDD1=VDD2 = 5 V                                       | V OS_OPAMP        | ±0.25       | mV          |
-| Offset Error VDD1=VDD2 = 20 V                                      | V OS_OPAMP        | ±0.25       | mV          |
-| Input Bias Current VDD1=VDD2 = 3 V                                 | I B               | ±0.95       | nA          |
-| Input Bias Current VDD1=VDD2 = 5 V                                 | I B               | ±0.95       | nA          |
-| Input Bias Current VDD1=VDD2 = 20 V                                | I B               | ±0.95       | nA          |
-| Output Offset Voltage (EAout to EAout2) at VDD1 = VDD2 =10 V, -1mA | V OS_EAout_EAout2 | 16          | mV          |
-| Output Offset Voltage (EAout to EAout2) at VDD1 = VDD2 =20 V, -1mA | V OS_EAout_EAout2 | 16          | mV          |
-| Output Offset Voltage (Comp to EAout) at VDD1 = VDD2 =3 V, -3mA    | V OS_COMP_EAout   | 10          | mV          |
-| Output Offset Voltage (Comp to EAout) at VDD1 = VDD2 =5 V, -3mA    | V OS_COMP_EAout   | 10          | mV          |
-| Supply Current IDD1 at Vdd =3 V, Vdd =5 V and Vdd =20 V            | I DD1             | ±0.5        | mA          |
-| Supply Current, IDD2 at Vdd =3 V, Vdd =5 V and Vdd =20 V           | I DD2             | ±0.5        | mA          |
+| Table IIB | Table IIB | Table IIB | Table IIB |
+| - | - | - | - |
+| Parameter | Symbol | Delta | Units |
+| Offset Error VDD1=VDD2 = 3 V | V OS_OPAMP | ±0.25 | mV |
+| Offset Error VDD1=VDD2 = 5 V | V OS_OPAMP | ±0.25 | mV |
+| Offset Error VDD1=VDD2 = 20 V | V OS_OPAMP | ±0.25 | mV |
+| Input Bias Current VDD1=VDD2 = 3 V | I B | ±0.95 | nA |
+| Input Bias Current VDD1=VDD2 = 5 V | I B | ±0.95 | nA |
+| Input Bias Current VDD1=VDD2 = 20 V | I B | ±0.95 | nA |
+| Output Offset Voltage (EAout to EAout2) at VDD1 = VDD2 =10 V, -1mA | V OS_EAout_EAout2 | 16 | mV |
+| Output Offset Voltage (EAout to EAout2) at VDD1 = VDD2 =20 V, -1mA | V OS_EAout_EAout2 | 16 | mV |
+| Output Offset Voltage (Comp to EAout) at VDD1 = VDD2 =3 V, -3mA | V OS_COMP_EAout | 10 | mV |
+| Output Offset Voltage (Comp to EAout) at VDD1 = VDD2 =5 V, -3mA | V OS_COMP_EAout | 10 | mV |
+| Supply Current IDD1 at Vdd =3 V, Vdd =5 V and Vdd =20 V | I DD1 | ±0.5 | mA |
+| Supply Current, IDD2 at Vdd =3 V, Vdd =5 V and Vdd =20 V | I DD2 | ±0.5 | mA |
 
 ## ADuM3190S
 
@@ -410,21 +410,21 @@ PLANE
 
 ## ORDERING GUIDE
 
-| Model         | Temperature Range   | Package Description             | Package Option   |
-|---------------|---------------------|---------------------------------|------------------|
-| ADUM3190P703F | -55 °C to +125 °C   | 16-Lead Bottom Brazed Flat Pack | CDFP4-F16        |
+| Model | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| ADUM3190P703F | -55 °C to +125 °C | 16-Lead Bottom Brazed Flat Pack | CDFP4-F16 |
 
 ## 9.0 Revision History
 
-| Revision History   | Revision History                                                                                                                                                                | Revision History   |
-|--------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------|
-| Rev                | Description of Change                                                                                                                                                           | Date               |
-| A                  | Initial Release                                                                                                                                                                 | 2/15/2018          |
-| B                  | Remove 'Preliminary' from 1 st page                                                                                                                                             | 2/21/2018          |
-| C                  | Corrected typo on Delta Limits, added bi-metallic bonding note, added functional block diagram, corrected typo for burn in condition section 5.1.1, added ESD sensitivity level | 3/19/2018          |
-| D                  | Corrected typo for thermal resistance specifications                                                                                                                            | 8/30/2018          |
-| E                  | Added ADUM3190L703F device model. Widened accuracy limits for ADUM3190P703F. Moved Maximum Working Voltage from Section 4.3 to Table IB. Editorial corrections.                 | 12/06/2019         |
-| F                  | Added Radiation note, updated QMLV exception and added Package Outline Drawing.                                                                                                 | 10/14/2020         |
-| G                  | Deleted ADUM3190L703F device model and corrected typo for Voltage Gain Accuracy Error formula at Table 1A.                                                                      | 4/5/2021           |
+| Revision History | Revision History | Revision History |
+| - | - | - |
+| Rev | Description of Change | Date |
+| A | Initial Release | 2/15/2018 |
+| B | Remove 'Preliminary' from 1 st page | 2/21/2018 |
+| C | Corrected typo on Delta Limits, added bi-metallic bonding note, added functional block diagram, corrected typo for burn in condition section 5.1.1, added ESD sensitivity level | 3/19/2018 |
+| D | Corrected typo for thermal resistance specifications | 8/30/2018 |
+| E | Added ADUM3190L703F device model. Widened accuracy limits for ADUM3190P703F. Moved Maximum Working Voltage from Section 4.3 to Table IB. Editorial corrections. | 12/06/2019 |
+| F | Added Radiation note, updated QMLV exception and added Package Outline Drawing. | 10/14/2020 |
+| G | Deleted ADUM3190L703F device model and corrected typo for Voltage Gain Accuracy Error formula at Table 1A. | 4/5/2021 |
 
 <!-- image -->

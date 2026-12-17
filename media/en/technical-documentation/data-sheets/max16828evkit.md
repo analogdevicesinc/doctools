@@ -7,12 +7,12 @@ The MAX16828 evaluation kit (EV kit) is a fully assembled and tested PCB that de
 
 Warning :  Under  severe fault  or  failure  conditions,  this EV kit may dissipate large amounts of power. Operate this EV kit with care to avoid possible personal injury.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
-| JU1           |     1 | 2-pin header                                                                           |
-| R1            |     1 | 100k Ω ±5% resistor (0603)                                                             |
-| R2, R3        |     2 | 1 Ω , 1/4W ±1% resistors (0805) Susumu RL12205-1R0-F                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| JU1 | 1 | 2-pin header |
+| R1 | 1 | 100k Ω ±5% resistor (0603) |
+| R2, R3 | 2 | 1 Ω , 1/4W ±1% resistors (0805) Susumu RL12205-1R0-F |
 
 ## Features
 
@@ -25,26 +25,26 @@ Warning :  Under  severe fault  or  failure  conditions,  this EV kit may dissip
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16828EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                |
-|---------------|-------|----------------------------------------------------------------------------|
-| U1            |     1 | 200mAadjustable high-brightness LED driver (6 TDFN-EP*) Maxim MAX16828ATT+ |
-| V5            |     1 | Test point                                                                 |
-| -             |     1 | Shunt                                                                      |
-| -             |     1 | PCB: MAX16828 Evaluation Kit+                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | 200mAadjustable high-brightness LED driver (6 TDFN-EP*) Maxim MAX16828ATT+ |
+| V5 | 1 | Test point |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX16828 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Susumu International USA               | 208-328-0307 | www.susumu-usa.com          |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Susumu International USA | 208-328-0307 | www.susumu-usa.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX16828 when contacting these component suppliers.
 
@@ -79,10 +79,10 @@ The output current for the standard output (between LED+ and LED- pads) can be s
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT POSITION   |   RSENSE ( Ω ) |   STANDARD OUTPUT CURRENT (I LED AT LED+ AND LED- PADS) (mA) |
-|------------------|----------------|--------------------------------------------------------------|
-| Installed*       |              1 |                                                          200 |
-| Not installed    |              2 |                                                          100 |
+| SHUNT POSITION | RSENSE ( Ω ) | STANDARD OUTPUT CURRENT (I LED AT LED+ AND LED- PADS) (mA) |
+| - | - | - |
+| Installed* | 1 | 200 |
+| Not installed | 2 | 100 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

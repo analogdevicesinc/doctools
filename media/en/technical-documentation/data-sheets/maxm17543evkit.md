@@ -101,10 +101,10 @@ The internal oscillator of the device can be synchronized to  an  external  cloc
 
 ## Table 1. UVLO Enable/Disable Configuration (JU1)
 
-| SHUNT POSITION   | EN PIN           | MAXM17543_ OUTPUT   |
-|------------------|------------------|---------------------|
-| Installed        | Connected to GND | Disable             |
-| Not installed*   | Connected to VIN | Enable              |
+| SHUNT POSITION | EN PIN | MAXM17543_ OUTPUT |
+| - | - | - |
+| Installed | Connected to GND | Disable |
+| Not installed* | Connected to VIN | Enable |
 
 Default position.
 
@@ -116,20 +116,20 @@ The  EV  kit  is  preset  for  3.3V  and  offers  an  adjustable output voltage 
 
 ## Table 2. MODE Description (JU2)
 
-| SHUNT POSITION   | MODE PIN          | MAXM17543_ MODE       |
-|------------------|-------------------|-----------------------|
-| Not installed    | Unconnected       | PFM mode of operation |
-| 1-2              | Connected to V CC | DCM mode of operation |
-| 2-3*             | Connected to GND  | PWM mode ofoperation  |
+| SHUNT POSITION | MODE PIN | MAXM17543_ MODE |
+| - | - | - |
+| Not installed | Unconnected | PFM mode of operation |
+| 1-2 | Connected to V CC | DCM mode of operation |
+| 2-3* | Connected to GND | PWM mode ofoperation |
 
 Default position.
 
 ## Table 3. SYNC Description (JU3)
 
-| SHUNT POSITION   | SYNC PIN                      | MAXM17543_SYNC                                       |
-|------------------|-------------------------------|------------------------------------------------------|
-| 1-2*             | Connected to SGND             | SYNC feature unused                                  |
-| Not installed    | Connected to test loop on PCB | Frequency can be synchronized with an external clock |
+| SHUNT POSITION | SYNC PIN | MAXM17543_SYNC |
+| - | - | - |
+| 1-2* | Connected to SGND | SYNC feature unused |
+| Not installed | Connected to test loop on PCB | Frequency can be synchronized with an external clock |
 
 Default position.
 
@@ -317,14 +317,14 @@ Output-Voltage Aplication
 
 ## Component Suppliers
 
-| SUPPLIER                 | WEBSITE                  |
-|--------------------------|--------------------------|
-| Murata Americas          | www.murata.com           |
-| NEC TOKIN America, Inc.  | www.nec-tokinamerica.com |
-| Panasonic Corp.          | www.panasonic.com        |
-| SANYO Electric Co., Ltd. | www.sanyodevice.com      |
-| TDK Corp.                | www.component.tdk.com    |
-| TOKOAmerica, Inc.        | www.tokoam.com           |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
+| NEC TOKIN America, Inc. | www.nec-tokinamerica.com |
+| Panasonic Corp. | www.panasonic.com |
+| SANYO Electric Co., Ltd. | www.sanyodevice.com |
+| TDK Corp. | www.component.tdk.com |
+| TOKOAmerica, Inc. | www.tokoam.com |
 
 Note: Indicate that you are using the MAXM17543 when contacting these component suppliers.
 
@@ -377,8 +377,8 @@ Figure 6. MAXM17543 EV Kit PCB Layout-Solder-Side
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXM17543EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -391,9 +391,9 @@ Output-Voltage Aplication
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at w.maximintegrated.com.
 

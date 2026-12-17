@@ -27,39 +27,39 @@ WIXVW
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX4989EVKIT+ | EV Kit |
 
 ## Component List
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| C1-C4         |     4 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
-| D1, D2, D3    |     3 | 20V, 500mA Schottky diodes (SOD123) Fairchild Semi MBR0520L         |
-| J1, J2        |     2 | USB type-B, right-angle PC-mount receptacles                        |
-| J3, J4        |     2 | USB type-A, right-angle PC-mount receptacles                        |
-| JU1-JU6       |     6 | 3-pin headers                                                       |
-| LED1, LED2    |     2 | Orange LEDs (0603)                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| D1, D2, D3 | 3 | 20V, 500mA Schottky diodes (SOD123) Fairchild Semi MBR0520L |
+| J1, J2 | 2 | USB type-B, right-angle PC-mount receptacles |
+| J3, J4 | 2 | USB type-A, right-angle PC-mount receptacles |
+| JU1-JU6 | 6 | 3-pin headers |
+| LED1, LED2 | 2 | Orange LEDs (0603) |
 
-| DESIGNATION                |   QTY | DESCRIPTION                                                 |
-|----------------------------|-------|-------------------------------------------------------------|
-| R1, R2                     |     2 | 680 I Q 5% resistors (0603)                                 |
-| R3-R6                      |     0 | Not installed, resistors (0603)                             |
-| SMA1+, SMA1-, SMA2+, SMA2- |     4 | Edge-mount receptacle SMA connectors                        |
-| U1, U2                     |     2 | USB 2.0 crosspoint switches (14 TDFN-EP*) Maxim MAX4989ETD+ |
-| -                          |     6 | Shunts                                                      |
-| -                          |     2 | USB high-speed A-to-B cables, 6ft                           |
-| -                          |     1 | PCB: MAX4989 EVALUATION KIT+                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R2 | 2 | 680 I Q 5% resistors (0603) |
+| R3-R6 | 0 | Not installed, resistors (0603) |
+| SMA1+, SMA1-, SMA2+, SMA2- | 4 | Edge-mount receptacle SMA connectors |
+| U1, U2 | 2 | USB 2.0 crosspoint switches (14 TDFN-EP*) Maxim MAX4989ETD+ |
+| - | 6 | Shunts |
+| - | 2 | USB high-speed A-to-B cables, 6ft |
+| - | 1 | PCB: MAX4989 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
-| TDK Corp.               | 847-803-6100 | www.component.tdk.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX4989 when contacting these component suppliers.
 
@@ -107,27 +107,27 @@ A separate test circuit is also provided at the bottom of the MAX4989 EV kit for
 
 ## Table 1. Jumper Settings
 
-| SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | DESCRIPTION         |
-|------------------|------------------|------------------|---------------------|
-| JU1              | JU2              | JU3              | DESCRIPTION         |
-| 2-3              | 2-3              | 2-3              | Shutdown            |
-| 1-2              | 2-3              | 2-3              | Illegal state       |
-| 2-3              | 1-2              | 2-3              | J1 and J3 connected |
-| 1-2              | 1-2              | 2-3              | J2 and J3 connected |
-| 2-3              | 2-3              | 1-2              | J2 and J4 connected |
-| 1-2              | 2-3              | 1-2              | J1 and J4 connected |
-| 2-3              | 1-2              | 1-2              | Illegal state       |
-| 1-2*             | 1-2*             | 1-2*             | Shutdown            |
+| SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU1 | JU2 | JU3 | DESCRIPTION |
+| 2-3 | 2-3 | 2-3 | Shutdown |
+| 1-2 | 2-3 | 2-3 | Illegal state |
+| 2-3 | 1-2 | 2-3 | J1 and J3 connected |
+| 1-2 | 1-2 | 2-3 | J2 and J3 connected |
+| 2-3 | 2-3 | 1-2 | J2 and J4 connected |
+| 1-2 | 2-3 | 1-2 | J1 and J4 connected |
+| 2-3 | 1-2 | 1-2 | Illegal state |
+| 1-2* | 1-2* | 1-2* | Shutdown |
 
 *Default position.
 
 ## Table 2. Test Circuit Jumper Settings
 
-| SHUNT POSITION         | SHUNT POSITION         | SHUNT POSITION         | DESCRIPTION   |
-|------------------------|------------------------|------------------------|---------------|
-| JU4                    | JU5                    | JU6                    | DESCRIPTION   |
-| 2-3                    | 1-2                    | 2-3                    | On            |
-| All other combinations | All other combinations | All other combinations | Off           |
+| SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU4 | JU5 | JU6 | DESCRIPTION |
+| 2-3 | 1-2 | 2-3 | On |
+| All other combinations | All other combinations | All other combinations | Off |
 
 <!-- image -->
 

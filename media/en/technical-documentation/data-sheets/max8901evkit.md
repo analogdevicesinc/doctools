@@ -5,22 +5,22 @@ The MAX8901 evaluation kit (EV kit) is a fully assembled and tested printed-circ
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8901EVKIT+ | EV Kit |
 
 +Denotes lead-free and RoHS-compliant.
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                                       |
-|-----------------|-------|---------------------------------------------------------------------------------------------------|
-| C1, C5, C9, C10 |     4 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K or equivalent                      |
-| C2              |     1 | 1µF ±10%, 25V X5R ceramic capacitor (0603) TDK C1608X5R1E105M Murata GRM188R61E105K or equivalent |
-| C3, C7, C12     |     3 | 0.022µF ±10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A223K or equivalent               |
-| C4, C8          |     0 | Not installed, capacitors (0603)                                                                  |
-| C6              |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K or equivalent                     |
-| C11, C13, C14   |     3 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K or equivalent                    |
-| D1, D8          |     2 | 40V, 500mA Schottky diodes (SOD323) Central Semiconductor CMDSH05-4, lead free                    |
-| D2-D7           |     6 | White LEDs Nichia NSCW215T                                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C5, C9, C10 | 4 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K or equivalent |
+| C2 | 1 | 1µF ±10%, 25V X5R ceramic capacitor (0603) TDK C1608X5R1E105M Murata GRM188R61E105K or equivalent |
+| C3, C7, C12 | 3 | 0.022µF ±10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A223K or equivalent |
+| C4, C8 | 0 | Not installed, capacitors (0603) |
+| C6 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K or equivalent |
+| C11, C13, C14 | 3 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K or equivalent |
+| D1, D8 | 2 | 40V, 500mA Schottky diodes (SOD323) Central Semiconductor CMDSH05-4, lead free |
+| D2-D7 | 6 | White LEDs Nichia NSCW215T |
 
 <!-- image -->
 
@@ -42,19 +42,19 @@ The MAX8901 evaluation kit (EV kit) is a fully assembled and tested printed-circ
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                 |
-|---------------|-------|---------------------------------------------------------------------------------------------|
-| JU1, JU2, JU4 |     3 | 3-pin headers Sullins PEC36SAAN (36-pin strip, cut to size as needed) Digi-Key S1012E-02-ND |
-| JU3, JU5      |     2 | 2-pin headers Sullins PEC36SAAN (36-pin strip, cut to size as needed) Digi-Key S1012E-02-ND |
-| JU6, JU7, JU8 |     0 | Not installed, PCB connections- shorted (0402)                                              |
-| L1, L2        |     2 | 22µH, 470mA inductors TOKO 1069AS-220M                                                      |
-| R1, R4        |     0 | Not installed, resistors-PCB short (0402)                                                   |
-| R2, R5, R6    |     3 | 100k Ω ±1% resistors (0402)                                                                 |
-| R3            |     1 | 20 Ω ±1% resistor (0402)                                                                    |
-| R7, R8        |     2 | 10k Ω ±1% resistors (0402)                                                                  |
-| R9            |     1 | 221k Ω ±1% resistor (0402)                                                                  |
-| S1            |     1 | Momentary pushbutton switch Panasonic EVQ-PHP03T                                            |
-| U1            |     1 | Maxim WLED step-up converter MAX8901BETA+ (8-pin TDFN, 2mm x 2mm)                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2, JU4 | 3 | 3-pin headers Sullins PEC36SAAN (36-pin strip, cut to size as needed) Digi-Key S1012E-02-ND |
+| JU3, JU5 | 2 | 2-pin headers Sullins PEC36SAAN (36-pin strip, cut to size as needed) Digi-Key S1012E-02-ND |
+| JU6, JU7, JU8 | 0 | Not installed, PCB connections- shorted (0402) |
+| L1, L2 | 2 | 22µH, 470mA inductors TOKO 1069AS-220M |
+| R1, R4 | 0 | Not installed, resistors-PCB short (0402) |
+| R2, R5, R6 | 3 | 100k Ω ±1% resistors (0402) |
+| R3 | 1 | 20 Ω ±1% resistor (0402) |
+| R7, R8 | 2 | 10k Ω ±1% resistors (0402) |
+| R9 | 1 | 221k Ω ±1% resistor (0402) |
+| S1 | 1 | Momentary pushbutton switch Panasonic EVQ-PHP03T |
+| U1 | 1 | Maxim WLED step-up converter MAX8901BETA+ (8-pin TDFN, 2mm x 2mm) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products 1
 
@@ -64,12 +64,12 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                      |
-|---------------|-------|----------------------------------------------------------------------------------|
-| U2            |     1 | Maxim WLED step-up converter MAX8901AETA+ (8-pin TDFN, 2mm x 2mm)                |
-| U3            |     1 | Maxim low-dropout linear regulator MAX8875EUK25+ (5-pin SOT23)                   |
-| U4            |     1 | 74HC series monostable multivibrator Texas Instruments CD74HC123PW or equivalent |
-| -             |     5 | Shunts, 2 position                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U2 | 1 | Maxim WLED step-up converter MAX8901AETA+ (8-pin TDFN, 2mm x 2mm) |
+| U3 | 1 | Maxim low-dropout linear regulator MAX8875EUK25+ (5-pin SOT23) |
+| U4 | 1 | 74HC series monostable multivibrator Texas Instruments CD74HC123PW or equivalent |
+| - | 5 | Shunts, 2 position |
 
 ## Quick Start
 
@@ -96,17 +96,17 @@ The MAX8901 EV kit is fully assembled and tested and is  configured for the MAX8
 
 ## Component Suppliers
 
-| SUPPLIER                    | PHONE        | WEBSITE                    |
-|-----------------------------|--------------|----------------------------|
-| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com        |
-| Digi-Key Corp.              | 800-344-4539 | www.digikey.com            |
-| Murata Mfg. Co., Ltd.       | 770-436-1300 | www.murata.com             |
-| Nichia Corp.                | 248-349-9800 | www.nichia.com             |
-| Panasonic Corp.             | 800-211-7262 | www.panasonic.com          |
-| Sullins Electronics Corp.   | 760-744-0125 | www.sullinselectronics.com |
-| TDK Corp.                   | 888-835-6646 | www.component.tdk.com      |
-| Texas Instruments Inc.      | 972-644-5580 | www.ti.com                 |
-| TOKO                        | 408-432-8281 | www.toko.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Digi-Key Corp. | 800-344-4539 | www.digikey.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Nichia Corp. | 248-349-9800 | www.nichia.com |
+| Panasonic Corp. | 800-211-7262 | www.panasonic.com |
+| Sullins Electronics Corp. | 760-744-0125 | www.sullinselectronics.com |
+| TDK Corp. | 888-835-6646 | www.component.tdk.com |
+| Texas Instruments Inc. | 972-644-5580 | www.ti.com |
+| TOKO | 408-432-8281 | www.toko.com |
 
 Note: Indicate that you are using the MAX8901A/MAX8901B when contacting these component suppliers.
 
@@ -116,25 +116,25 @@ Note: Indicate that you are using the MAX8901A/MAX8901B when contacting these co
 
 Table 1. MAX8901B WLED Current Steps
 
-|   S1 PUSHBUTTON PRESS* |   I LED (mA) | PUSHBUTTON   |   I LED (mA) |
-|------------------------|--------------|--------------|--------------|
-|                      0 |        24.75 | 17           |        12.00 |
-|                      1 |        24.00 | 18           |        11.25 |
-|                      2 |        23.25 | 19           |        10.50 |
-|                      3 |        22.50 | 20           |         9.75 |
-|                      4 |        21.75 | 21           |         9.00 |
-|                      5 |        21.00 | 22           |         8.25 |
-|                      6 |        20.25 | 23           |         7.50 |
-|                      7 |        19.50 | 24           |         6.75 |
-|                      8 |        18.75 | 25           |         6.00 |
-|                      9 |        18.00 | 26           |         5.25 |
-|                     10 |        17.25 | 27           |         4.50 |
-|                     11 |        16.50 | 28           |         3.75 |
-|                     12 |        15.75 | 29           |         3.00 |
-|                     13 |        15.00 | 30           |         2.25 |
-|                     14 |        14.25 | 31           |         1.50 |
-|                     15 |        13.50 | 32           |         0.75 |
-|                     16 |        12.75 | 33**         |        24.75 |
+| S1 PUSHBUTTON PRESS* | I LED (mA) | PUSHBUTTON | I LED (mA) |
+| - | - | - | - |
+| 0 | 24.75 | 17 | 12.00 |
+| 1 | 24.00 | 18 | 11.25 |
+| 2 | 23.25 | 19 | 10.50 |
+| 3 | 22.50 | 20 | 9.75 |
+| 4 | 21.75 | 21 | 9.00 |
+| 5 | 21.00 | 22 | 8.25 |
+| 6 | 20.25 | 23 | 7.50 |
+| 7 | 19.50 | 24 | 6.75 |
+| 8 | 18.75 | 25 | 6.00 |
+| 9 | 18.00 | 26 | 5.25 |
+| 10 | 17.25 | 27 | 4.50 |
+| 11 | 16.50 | 28 | 3.75 |
+| 12 | 15.75 | 29 | 3.00 |
+| 13 | 15.00 | 30 | 2.25 |
+| 14 | 14.25 | 31 | 1.50 |
+| 15 | 13.50 | 32 | 0.75 |
+| 16 | 12.75 | 33** | 24.75 |
 
 ## MAX8901A Evaluation Procedure
 
@@ -169,24 +169,24 @@ The MAX8901\_ feature an internal soft-start that gradually  illuminates  the  W
 
 Table 2. Jumper Configurations
 
-| JUMPER   | POSITION               | FUNCTION                                                                                                                                                      |
-|----------|------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-3                    | Connects the MAX8901B to the anode side of the WLED string. Ensure that a shunt is installed on pins 1-3 of jumper JU1 to use the MAX8901B circuit.           |
-| JU1      | 2-3                    | Connects the MAX8901A to the anode side of the WLED string. Ensure that a shunt is installed on pins 2-3 of jumper JU1 to use the MAX8901A circuit.           |
-| JU2      | 1-3                    | Connects the MAX8901B to the cathode side of the WLED string. Ensure that a shunt is installed on pins 1-3 of jumper JU2 to use the MAX8901B circuit.         |
-| JU2      | 2-3                    | Connects the MAX8901A to the cathode side of the WLED string. Ensure that a shunt is installed on pins 2-3 of jumper JU2 to use the MAX8901A circuit.         |
-| JU3      | Installed              | Shorts out WLEDs D2 and D3 for 4 WLED operation.                                                                                                              |
-| JU3      | Removed                | Configures on-board WLED string for 6 WLED operation.                                                                                                         |
-| JU4      | 1-3                    | Enables the serial-pulse pushbutton circuit for the MAX8901B.                                                                                                 |
-| JU4      | 2-3                    | Disables the serial-pulse pushbutton circuit.                                                                                                                 |
-| JU5      | Installed              | Connects the serial-pulse pushbutton circuit to the MAX8901B ON terminal.                                                                                     |
-| JU5      | Removed                | Disconnects the serial-pulse pushbutton circuit from the MAX8901B ON terminal.                                                                                |
-| JU6      | Installed (PCB short)* | Connects MAX8901_ circuitry to the on-board WLEDs.                                                                                                            |
-| JU6      | Removed (open)         | Disconnects MAX8901_ circuitry from on-board WLEDs for evaluation of external WLEDs. See the Using an External Supply for the WLEDs section for more details. |
-| JU7      | Installed (PCB short)* | Selects VINB to supply the WLEDs when using the MAX8901B circuit.                                                                                             |
-| JU7      | Removed (open)         | Selects VEXTB to supply the WLEDs when using the MAX8901B circuit. See the Using an External Supply for the WLEDs section for more details.                   |
-| JU8      | Installed (PCB short)* | Selects VINA to supply the WLEDs when using the MAX8901A circuit.                                                                                             |
-| JU8      | Removed (open)         | Selects VEXTA to supply the WLEDs when using the MAX8901A circuit. See the Using an External Supply for the WLEDs section for more details.                   |
+| JUMPER | POSITION | FUNCTION |
+| - | - | - |
+| JU1 | 1-3 | Connects the MAX8901B to the anode side of the WLED string. Ensure that a shunt is installed on pins 1-3 of jumper JU1 to use the MAX8901B circuit. |
+| JU1 | 2-3 | Connects the MAX8901A to the anode side of the WLED string. Ensure that a shunt is installed on pins 2-3 of jumper JU1 to use the MAX8901A circuit. |
+| JU2 | 1-3 | Connects the MAX8901B to the cathode side of the WLED string. Ensure that a shunt is installed on pins 1-3 of jumper JU2 to use the MAX8901B circuit. |
+| JU2 | 2-3 | Connects the MAX8901A to the cathode side of the WLED string. Ensure that a shunt is installed on pins 2-3 of jumper JU2 to use the MAX8901A circuit. |
+| JU3 | Installed | Shorts out WLEDs D2 and D3 for 4 WLED operation. |
+| JU3 | Removed | Configures on-board WLED string for 6 WLED operation. |
+| JU4 | 1-3 | Enables the serial-pulse pushbutton circuit for the MAX8901B. |
+| JU4 | 2-3 | Disables the serial-pulse pushbutton circuit. |
+| JU5 | Installed | Connects the serial-pulse pushbutton circuit to the MAX8901B ON terminal. |
+| JU5 | Removed | Disconnects the serial-pulse pushbutton circuit from the MAX8901B ON terminal. |
+| JU6 | Installed (PCB short)* | Connects MAX8901_ circuitry to the on-board WLEDs. |
+| JU6 | Removed (open) | Disconnects MAX8901_ circuitry from on-board WLEDs for evaluation of external WLEDs. See the Using an External Supply for the WLEDs section for more details. |
+| JU7 | Installed (PCB short)* | Selects VINB to supply the WLEDs when using the MAX8901B circuit. |
+| JU7 | Removed (open) | Selects VEXTB to supply the WLEDs when using the MAX8901B circuit. See the Using an External Supply for the WLEDs section for more details. |
+| JU8 | Installed (PCB short)* | Selects VINA to supply the WLEDs when using the MAX8901A circuit. |
+| JU8 | Removed (open) | Selects VEXTA to supply the WLEDs when using the MAX8901A circuit. See the Using an External Supply for the WLEDs section for more details. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

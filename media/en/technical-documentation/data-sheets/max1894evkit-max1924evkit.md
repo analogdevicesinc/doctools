@@ -5,16 +5,16 @@
 
 The MAX1894 evaluation kit (EV kit) is a fully assembled and tested circuit board. It uses the MAX1894 lithiumion  (Li+)  battery-pack  protector  to  protect  four  series Li+ cell  battery  packs  against  overvoltage, undervoltage, excessive charge/discharge currents, and battery pack-short conditions. Three external P-channel MOSFETs control the charge and discharge paths of the battery pack. The MAX1894 EV kit provides two inputs, which can be used by a microcontroller (µC) to control the protection MOSFETs or put the MAX1894 in shutdown mode. The EV kit also evaluates the MAX1924.
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                            |
-|--------------------|-------|----------------------------------------------------------------------------------------|
-| C1                 |     1 | 4.7µF ±20%, 6.3V X7R ceramic capacitor (0805) Taiyo Yuden JMK212BJ475MG                |
-| C2, C12            |     2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0805) Taiyo Yuden UMK212BJ104KG                |
-| C3, C4             |     0 | 0.1µF to 1µF ±20%, 50V X7R ceramic capacitors (0805), not installed                    |
-| C5                 |     1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J105K                         |
-| C6, C7, C8         |     3 | 0.1µF ±10%,16V X7R ceramic capacitors (0603) Taiyo Yuden EMK107BJ104KA                 |
-| C9                 |     1 | 2.2µF ±10%, 25V X7R ceramic capacitor (1206) TDK C3216X7R1E225K                        |
-| C10, C11, C13, C14 |     0 | 0.1µF ±10%, 50V X7R ceramic capacitors (0805) Taiyo Yuden UMK212BJ104KG, not installed |
-| D1                 |     1 | 100mA, 30V, Schottky diode, SOT23 Central Semiconductor CMPSH-3                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 4.7µF ±20%, 6.3V X7R ceramic capacitor (0805) Taiyo Yuden JMK212BJ475MG |
+| C2, C12 | 2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0805) Taiyo Yuden UMK212BJ104KG |
+| C3, C4 | 0 | 0.1µF to 1µF ±20%, 50V X7R ceramic capacitors (0805), not installed |
+| C5 | 1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J105K |
+| C6, C7, C8 | 3 | 0.1µF ±10%,16V X7R ceramic capacitors (0603) Taiyo Yuden EMK107BJ104KA |
+| C9 | 1 | 2.2µF ±10%, 25V X7R ceramic capacitor (1206) TDK C3216X7R1E225K |
+| C10, C11, C13, C14 | 0 | 0.1µF ±10%, 50V X7R ceramic capacitors (0805) Taiyo Yuden UMK212BJ104KG, not installed |
+| D1 | 1 | 100mA, 30V, Schottky diode, SOT23 Central Semiconductor CMPSH-3 |
 
 - ♦ Protects Against Cell Overvoltage
 - ♦ Protects Against Cell Undervoltage
@@ -26,31 +26,31 @@ The MAX1894 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX1894EVKIT | 0°C to +70°C | 16 QSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1894EVKIT | 0°C to +70°C | 16 QSOP |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                        |
-|---------------|-------|----------------------------------------------------------------------------------------------------|
-| J1, J2        |     2 | Nonisolated banana jacks                                                                           |
-| JU1, JU2, JU3 |     3 | 3-pin headers                                                                                      |
-| JU4, JU5      |     2 | 2-pin headers                                                                                      |
-| P1            |     1 | -0.13A, -50V, P-channel MOSFET, SOT23 Fairchild Semiconductor BSS84                                |
-| P2, P3        |     2 | 8A, -30V, P-channelMOSFETs , 8-pinSO Vishay Siliconix Si4435DY or International Rectifier Si4435DY |
-| R1            |     1 | 510 Ω ±5% resistor (2512)                                                                          |
-| R2            |     1 | 0.02 Ω ±1%, 2W resistor (2512) IRC LRC-LRF 2512-01-R020-F                                          |
-| R3            |     1 | 51 Ω ±5% resistor (0805)                                                                           |
-| R4, R5, R6    |     3 | 1k Ω ±5% resistors (0805)                                                                          |
-| R7            |     1 | 10 Ω ±5% resistor (0805)                                                                           |
-| TB1           |     1 | 5-pin terminal block                                                                               |
-| U1            |     1 | MAX1894XEEE, 16-pin QSOP                                                                           |
-| U2            |     1 | MAX1615EUK-T, 5-pin SOT23                                                                          |
-| None          |     5 | Shunts (JU1-JU5)                                                                                   |
-| None          |     1 | MAX1894 PC board                                                                                   |
-| None          |     1 | MAX1894 data sheet                                                                                 |
-| None          |     1 | MAX1894 EV kit data sheet                                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1, J2 | 2 | Nonisolated banana jacks |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| JU4, JU5 | 2 | 2-pin headers |
+| P1 | 1 | -0.13A, -50V, P-channel MOSFET, SOT23 Fairchild Semiconductor BSS84 |
+| P2, P3 | 2 | 8A, -30V, P-channelMOSFETs , 8-pinSO Vishay Siliconix Si4435DY or International Rectifier Si4435DY |
+| R1 | 1 | 510 Ω ±5% resistor (2512) |
+| R2 | 1 | 0.02 Ω ±1%, 2W resistor (2512) IRC LRC-LRF 2512-01-R020-F |
+| R3 | 1 | 51 Ω ±5% resistor (0805) |
+| R4, R5, R6 | 3 | 1k Ω ±5% resistors (0805) |
+| R7 | 1 | 10 Ω ±5% resistor (0805) |
+| TB1 | 1 | 5-pin terminal block |
+| U1 | 1 | MAX1894XEEE, 16-pin QSOP |
+| U2 | 1 | MAX1615EUK-T, 5-pin SOT23 |
+| None | 5 | Shunts (JU1-JU5) |
+| None | 1 | MAX1894 PC board |
+| None | 1 | MAX1894 data sheet |
+| None | 1 | MAX1894 EV kit data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -64,14 +64,14 @@ Maxim Integrated Products
 
 ## Component Suppliers
 
-| SUPPLIERS               | PHONE        | FAX          | WEBSITE               |
-|-------------------------|--------------|--------------|-----------------------|
+| SUPPLIERS | PHONE | FAX | WEBSITE |
+| - | - | - | - |
 | Fairchild Semiconductor | 888-522-5372 | 972-910-8023 | www.fairchildsemi.com |
-| International Rectifier | 310-322-3331 | 310-726-8721 | www.irf.com           |
-| IRC                     | 361-992-7900 | 361-992-3377 | www.irctt.com         |
-| Taiyo Yuden             | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK                     | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Vishay Siliconix        | 408-988-8000 | 408-567-8979 | www.vishay.com        |
+| International Rectifier | 310-322-3331 | 310-726-8721 | www.irf.com |
+| IRC | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Vishay Siliconix | 408-988-8000 | 408-567-8979 | www.vishay.com |
 
 Note: Please indicate that you are using the MAX1894 or MAX1924 when contacting these component suppliers.
 
@@ -184,26 +184,26 @@ Jumper JU2 selects the shutdown mode. To shut down the part, install a shunt acr
 
 ## Table 1. JU1 Jumper Selection
 
-| JUMPER   | SHUNT POSITION   | VDD OUTPUT VOLTAGE (V)   |
-|----------|------------------|--------------------------|
-| JU1      | 1-2*             | VDD = +5                 |
-| JU1      | 2-3*             | VDD = +3.3               |
+| JUMPER | SHUNT POSITION | VDD OUTPUT VOLTAGE (V) |
+| - | - | - |
+| JU1 | 1-2* | VDD = +5 |
+| JU1 | 2-3* | VDD = +3.3 |
 
 Table 2. JU2 Jumper Selection
 
-| JUMPER   | SHUNT POSITION   | EV KIT FUNCTION                                    |
-|----------|------------------|----------------------------------------------------|
-| JU2      | 1-2              | Shutdown mode enabled                              |
-| JU2      | 2-3              | Shutdown mode disabled                             |
-| JU2      | None             | Shutdown mode controlled by an external controller |
+| JUMPER | SHUNT POSITION | EV KIT FUNCTION |
+| - | - | - |
+| JU2 | 1-2 | Shutdown mode enabled |
+| JU2 | 2-3 | Shutdown mode disabled |
+| JU2 | None | Shutdown mode controlled by an external controller |
 
 ## Table 3. JU3 Jumper Selection
 
-| JUMPER   | SHUNT POSITION   | EV KIT FUNCTION                                   |
-|----------|------------------|---------------------------------------------------|
-| JU3      | 1-2              | Control mode enabled (FETs OFF)                   |
-| JU3      | 2-3              | Control mode disabled                             |
-| JU3      | None             | Control mode controlled by an external controller |
+| JUMPER | SHUNT POSITION | EV KIT FUNCTION |
+| - | - | - |
+| JU3 | 1-2 | Control mode enabled (FETs OFF) |
+| JU3 | 2-3 | Control mode disabled |
+| JU3 | None | Control mode controlled by an external controller |
 
 ## Control
 
@@ -217,17 +217,17 @@ Jumper JU5 selects between the 3-cell and the 4-cell battery pack applications f
 
 ## Table 4. JU4 Jumper Selection
 
-| JUMPER   | SHUNT POSITION   | VDD FUNCTION     |
-|----------|------------------|------------------|
-| JU4      | Installed        | MAX1615 enabled  |
-| JU4      | None             | MAX1615 disabled |
+| JUMPER | SHUNT POSITION | VDD FUNCTION |
+| - | - | - |
+| JU4 | Installed | MAX1615 enabled |
+| JU4 | None | MAX1615 disabled |
 
 ## Table 5. JU5 Jumper Selection
 
-| JUMPER   | SHUNT POSITION   | EV KIT FUNCTION   |
-|----------|------------------|-------------------|
-| JU5      | Installed        | 3 series cells    |
-| JU5      | None             | 4 series cells    |
+| JUMPER | SHUNT POSITION | EV KIT FUNCTION |
+| - | - | - |
+| JU5 | Installed | 3 series cells |
+| JU5 | None | 4 series cells |
 
 <!-- image -->
 

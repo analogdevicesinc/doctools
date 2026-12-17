@@ -33,33 +33,33 @@ Packaged in a small, clear mold, 2 mm × 3 mm, 8-lead LFCSP , the ADPD2140W is s
 
 ## TABLE OF CONTENTS
 
-| Features .............................................................................................. 1   |
-|-------------------------------------------------------------------------------------------------------------|
-| Applications....................................................................................... 1       |
-| Functional Block Diagram .............................................................. 1                   |
-| General Description......................................................................... 1              |
-| Revision History ............................................................................... 2          |
-| Specifications..................................................................................... 3       |
-| Absolute Maximum Ratings............................................................ 4                      |
-| Thermal Resistance ...................................................................... 4                 |
-| Soldering Profile ........................................................................... 4             |
-| ESD Caution.................................................................................. 4             |
-| Pin Configuration and Function Descriptions............................. 5                                  |
+| Features .............................................................................................. 1 |
+| - |
+| Applications....................................................................................... 1 |
+| Functional Block Diagram .............................................................. 1 |
+| General Description......................................................................... 1 |
+| Revision History ............................................................................... 2 |
+| Specifications..................................................................................... 3 |
+| Absolute Maximum Ratings............................................................ 4 |
+| Thermal Resistance ...................................................................... 4 |
+| Soldering Profile ........................................................................... 4 |
+| ESD Caution.................................................................................. 4 |
+| Pin Configuration and Function Descriptions............................. 5 |
 
 ## REVISION HISTORY
 
 12/2018-Revision 0: Initial Version
 
-| Typical Performance Characteristics ..............................................6            |
-|------------------------------------------------------------------------------------------------|
+| Typical Performance Characteristics ..............................................6 |
+| - |
 | Theory of Operation .........................................................................7 |
-| Angular Response .........................................................................7    |
-| Typical Connection Diagram ......................................................7             |
-| Applications Information.................................................................8     |
-| Gesture Recognition .....................................................................8     |
-| Outline Dimensions..........................................................................9  |
-| Ordering Guide .......................................................................... 10   |
-| Automotive Products................................................................. 10        |
+| Angular Response .........................................................................7 |
+| Typical Connection Diagram ......................................................7 |
+| Applications Information.................................................................8 |
+| Gesture Recognition .....................................................................8 |
+| Outline Dimensions..........................................................................9 |
+| Ordering Guide .......................................................................... 10 |
+| Automotive Products................................................................. 10 |
 
 Automotive Products ................................................................. 10
 
@@ -69,21 +69,21 @@ All specifications listed for the sum of all four photodiode channels, unless ot
 
 ## Table 1.
 
-| Parameter                                              | Symbol   | Test Conditions/Comments                                               |   Min Typ |   Max | Unit   |
-|--------------------------------------------------------|----------|------------------------------------------------------------------------|-----------|-------|--------|
-| OPTICAL/ELECTRICAL CHARACTERISTICS                     |          |                                                                        |           |       |        |
-| Infrared Light Responsivity                            | S 880    | λ = 880 nm, illuminated area (A) = 0.363mm 2 , incident angle (θ) = 0° |      0.40 |       | A/W    |
-|                                                        | S 940    | λ = 940 nm, A = 0.363mm 2 , θ = 0°                                     |      0.30 |       | A/W    |
-| Visible Light Responsivity                             | S 660    | λ = 660 nm, A = 0.363mm 2 , θ = 0°                                     |     0.025 |       | A/W    |
-| Temperature Coefficient of Infrared Light Responsivity | K 880    | λ = 880 nm, -40°C <T A < +105°C                                        |     0.178 |       | %/K    |
-| Reverse Dark Current per Channel 1                     | I D      | Reverse voltage (V R ) = 0.25 V, T A = 25°C                            |       786 |       | fA     |
-| Diode Capacitance per Channel                          | C D      | V R = 0.25 V, frequency = 100 kHz, test voltage (V TEST )=50mV         |      15.4 |       | pF     |
-| Rise Time (20% to 80%)                                 | t R      | V R = 0.25 V, λ = 880 nm, T A = 25°C                                   |       258 |       | ns     |
-| Fall Time (20% to 80%)                                 | t F      | V R = 0.25 V, λ = 880 nm, T A = 25°C                                   |       260 |       | ns     |
-| ForwardVoltage                                         | V F      | Forward current (I F ) = 2 μA                                          |     0.525 |       | V      |
-| OPERATING SPECIFCATIONS                                |          |                                                                        |           |       |        |
-| Bias Voltage (Any Channel)                             | V B      |                                                                        |        -1 |  +0.1 | V      |
-| Operating Temperature                                  |          |                                                                        |       -40 |  +105 | °C     |
+| Parameter | Symbol | Test Conditions/Comments | Min Typ | Max | Unit |
+| - | - | - | - | - | - |
+| OPTICAL/ELECTRICAL CHARACTERISTICS |  |  |  |  |  |
+| Infrared Light Responsivity | S 880 | λ = 880 nm, illuminated area (A) = 0.363mm 2 , incident angle (θ) = 0° | 0.40 |  | A/W |
+|  | S 940 | λ = 940 nm, A = 0.363mm 2 , θ = 0° | 0.30 |  | A/W |
+| Visible Light Responsivity | S 660 | λ = 660 nm, A = 0.363mm 2 , θ = 0° | 0.025 |  | A/W |
+| Temperature Coefficient of Infrared Light Responsivity | K 880 | λ = 880 nm, -40°C <T A < +105°C | 0.178 |  | %/K |
+| Reverse Dark Current per Channel 1 | I D | Reverse voltage (V R ) = 0.25 V, T A = 25°C | 786 |  | fA |
+| Diode Capacitance per Channel | C D | V R = 0.25 V, frequency = 100 kHz, test voltage (V TEST )=50mV | 15.4 |  | pF |
+| Rise Time (20% to 80%) | t R | V R = 0.25 V, λ = 880 nm, T A = 25°C | 258 |  | ns |
+| Fall Time (20% to 80%) | t F | V R = 0.25 V, λ = 880 nm, T A = 25°C | 260 |  | ns |
+| ForwardVoltage | V F | Forward current (I F ) = 2 μA | 0.525 |  | V |
+| OPERATING SPECIFCATIONS |  |  |  |  |  |
+| Bias Voltage (Any Channel) | V B |  | -1 | +0.1 | V |
+| Operating Temperature |  |  | -40 | +105 | °C |
 
 1  See the Typical Connection Diagram section for a description of the reverse voltage on the ADPD2140W.
 
@@ -91,18 +91,18 @@ All specifications listed for the sum of all four photodiode channels, unless ot
 
 Table 2.
 
-| Parameter                           | Rating   |
-|-------------------------------------|----------|
-| Voltage (Any Channel)               |          |
-| Forward                             | 0.1V     |
-| Reverse                             | 8V       |
-| Power Dissipation                   | 8mW      |
-| Storage Temperature                 | 125°C    |
-| Junction Temperature                | 110°C    |
-| Solder Reflow Temperature (<10 sec) | 260°C    |
-| Electrostatic Discharge (ESD)       |          |
-| Human Body Model (HBM)              | 2000V    |
-| Charged Device Model (CDM)          | 1250V    |
+| Parameter | Rating |
+| - | - |
+| Voltage (Any Channel) |  |
+| Forward | 0.1V |
+| Reverse | 8V |
+| Power Dissipation | 8mW |
+| Storage Temperature | 125°C |
+| Junction Temperature | 110°C |
+| Solder Reflow Temperature (<10 sec) | 260°C |
+| Electrostatic Discharge (ESD) |  |
+| Human Body Model (HBM) | 2000V |
+| Charged Device Model (CDM) | 1250V |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -114,9 +114,9 @@ Thermal performance is directly linked to printed circuit board (PCB) design and
 
 ## Table 3. Thermal Resistance 1
 
-| PackageType   |   θ JA |   θ JC | Unit   |
-|---------------|--------|--------|--------|
-| CP-8-17       |  64.70 |   8.80 | °C/W   |
+| PackageType | θ JA | θ JC | Unit |
+| - | - | - | - |
+| CP-8-17 | 64.70 | 8.80 | °C/W |
 
 1  Test condition: the thermal impedance simulated values are based on a JEDEC 2S2P thermal test board with four thermal vias. See JEDEC JESD-51.
 
@@ -130,20 +130,20 @@ Figure 2. Recommended Soldering Profile
 
 Table 4. Recommended Soldering Profile Limits 1
 
-| Profile Feature                                     | Condition (Pb Free)   |
-|-----------------------------------------------------|-----------------------|
-| Average Ramp Rate (T L to T P )                     | 2°C/sec maximum       |
-| Preheat                                             |                       |
-| MinimumTemperature (T SMIN )                        | 150°C                 |
-| MaximumTemperature (T SMAX )                        | 200°C                 |
-| Time (T SMIN to T SMAX ) (t S )                     | 60 sec to 120 sec     |
-| T SMAX to T L Ramp-Up Rate                          | 2°C/sec maximum       |
-| Liquidus Temperature (T L )                         | 217°C                 |
-| Time Maintained Above T L (t L )                    | 60 sec to 150 sec     |
-| Peak Temperature (T P )                             | 260°C + (0°C/-5°C)    |
-| Time Within 5°C of Actual Peak Temperature (t P )   | 20 sec to 30 sec      |
-| Ramp Down Rate                                      | 3°C/sec maximum       |
-| Time from 25°C to Peak Temperature (t 25°CTO PEAK ) | 8 minutes maximum     |
+| Profile Feature | Condition (Pb Free) |
+| - | - |
+| Average Ramp Rate (T L to T P ) | 2°C/sec maximum |
+| Preheat |  |
+| MinimumTemperature (T SMIN ) | 150°C |
+| MaximumTemperature (T SMAX ) | 200°C |
+| Time (T SMIN to T SMAX ) (t S ) | 60 sec to 120 sec |
+| T SMAX to T L Ramp-Up Rate | 2°C/sec maximum |
+| Liquidus Temperature (T L ) | 217°C |
+| Time Maintained Above T L (t L ) | 60 sec to 150 sec |
+| Peak Temperature (T P ) | 260°C + (0°C/-5°C) |
+| Time Within 5°C of Actual Peak Temperature (t P ) | 20 sec to 30 sec |
+| Ramp Down Rate | 3°C/sec maximum |
+| Time from 25°C to Peak Temperature (t 25°CTO PEAK ) | 8 minutes maximum |
 
 1  Based on JEDEC Standard J-STD-020D.1.
 
@@ -161,17 +161,17 @@ Figure 3. Pin Configuration
 
 ## Table 5. Pin Function Descriptions
 
-|   Pin No. | Mnemonic   | Type                     | Description                                                                                                                          |
-|-----------|------------|--------------------------|--------------------------------------------------------------------------------------------------------------------------------------|
-|         1 | NIC        | Not internally connected | Not Internally Connected. Leave this pin floating.                                                                                   |
-|         2 | NIC        | Not internally connected | Not Internally Connected. Leave this pin floating.                                                                                   |
-|         3 | NIC        | Not internally connected | Not Internally Connected. Leave this pin floating.                                                                                   |
-|         4 | PDC        | Analog input             | PhotodiodeCommon Cathode.                                                                                                            |
-|         5 | XR         | Analog output            | Photodiode Anode for X-Axis, Right Channel.                                                                                          |
-|         6 | XL         | Analog output            | Photodiode Anode for X-Axis, Left Channel.                                                                                           |
-|         7 | YB         | Analog output            | Photodiode Anode for Y-Axis, Bottom Channel.                                                                                         |
-|         8 | YT         | Analog output            | Photodiode Anode for Y-Axis, Top Channel.                                                                                            |
-|           | EPAD       | Not applicable           | Exposed Pad. Always connect the exposed pad to PDC. Do not connect the exposed pad to ground unless PDC is also connected to ground. |
+| Pin No. | Mnemonic | Type | Description |
+| - | - | - | - |
+| 1 | NIC | Not internally connected | Not Internally Connected. Leave this pin floating. |
+| 2 | NIC | Not internally connected | Not Internally Connected. Leave this pin floating. |
+| 3 | NIC | Not internally connected | Not Internally Connected. Leave this pin floating. |
+| 4 | PDC | Analog input | PhotodiodeCommon Cathode. |
+| 5 | XR | Analog output | Photodiode Anode for X-Axis, Right Channel. |
+| 6 | XL | Analog output | Photodiode Anode for X-Axis, Left Channel. |
+| 7 | YB | Analog output | Photodiode Anode for Y-Axis, Bottom Channel. |
+| 8 | YT | Analog output | Photodiode Anode for Y-Axis, Top Channel. |
+|  | EPAD | Not applicable | Exposed Pad. Always connect the exposed pad to PDC. Do not connect the exposed pad to ground unless PDC is also connected to ground. |
 
 ## TYPICAL PERFORMANCE CHARACTERISTICS
 
@@ -279,9 +279,9 @@ Dimensions shown in millimeters
 
 Table 6. Marking Code Format, Line 1 (See Figure 13)
 
-| Description   | Position       | FontType                     |   Height (mm) |   Width (mm) |   Space (mm) |   Maximum Width (mm) | Maximum Characters   |
-|---------------|----------------|------------------------------|---------------|--------------|--------------|----------------------|----------------------|
-| Binary        | Not applicable | Bar font (Symbol 1/Symbol 2) |         0.075 |         0.05 |         0.08 |                 1.61 | 13 (6 + 7)           |
+| Description | Position | FontType | Height (mm) | Width (mm) | Space (mm) | Maximum Width (mm) | Maximum Characters |
+| - | - | - | - | - | - | - | - |
+| Binary | Not applicable | Bar font (Symbol 1/Symbol 2) | 0.075 | 0.05 | 0.08 | 1.61 | 13 (6 + 7) |
 
 16548-116
 
@@ -293,11 +293,11 @@ Figure 13. ADPD2140W Marking Codes As Viewed from Bottom
 
 ## ORDERING GUIDE
 
-| Model 1, 2        | Temperature Range   | Package Description                          | Package Option   |
-|-------------------|---------------------|----------------------------------------------|------------------|
-| ADPD2140WBCPZN-R7 | -40°C to +105°C     | 8-Lead Lead Frame Chip Scale Package [LFCSP] | CP-8-17          |
-| ADPD2140WBCPZN-RL | -40°C to +105°C     | 8-Lead Lead Frame Chip Scale Package [LFCSP] | CP-8-17          |
-| EVAL-ADPD2140Z    |                     | ADPD2140W Evaluation Board                   |                  |
+| Model 1, 2 | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| ADPD2140WBCPZN-R7 | -40°C to +105°C | 8-Lead Lead Frame Chip Scale Package [LFCSP] | CP-8-17 |
+| ADPD2140WBCPZN-RL | -40°C to +105°C | 8-Lead Lead Frame Chip Scale Package [LFCSP] | CP-8-17 |
+| EVAL-ADPD2140Z |  | ADPD2140W Evaluation Board |  |
 
 ## AUTOMOTIVE PRODUCTS
 

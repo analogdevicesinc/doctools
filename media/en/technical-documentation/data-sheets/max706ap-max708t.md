@@ -52,12 +52,12 @@ Features
 
 ## Ordering Information
 
-| PART †      | TEMP RANGE     | PIN- PACKAGE   | PKG CODE   |
-|-------------|----------------|----------------|------------|
-| MAX706P CPA | 0°C to +70°C   | 8 PDIP         | P8-1       |
-| MAX706PCSA  | 0°C to +70°C   | 8 SO           | S8-2       |
-| MAX706PCUA  | 0°C to +70°C   | 8 µMAX         | U8-1       |
-| MAX706PEPA  | -40°C to +85°C | 8 PDIP         | P8-1       |
+| PART † | TEMP RANGE | PIN- PACKAGE | PKG CODE |
+| - | - | - | - |
+| MAX706P CPA | 0°C to +70°C | 8 PDIP | P8-1 |
+| MAX706PCSA | 0°C to +70°C | 8 SO | S8-2 |
+| MAX706PCUA | 0°C to +70°C | 8 µMAX | U8-1 |
+| MAX706PEPA | -40°C to +85°C | 8 PDIP | P8-1 |
 
 Ordering Information continued at end of data sheet. Pin Configurations appear at end of data sheet.
 
@@ -193,32 +193,32 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (MAX70\_P/R, MAX706AP/AR: VCC = 2.7V to 5.5V; MAX70\_S, MAX706AS: VCC = 3.0V to 5.5V; MAX70\_T, MAX706AT: VCC = 3.15V to 5.5V; TJ = TA = TMIN to TMAX, unless otherwise noted. Typical values are at TJ = TA = +25 ° C.) (Note 2)
 
-| PARAMETER                                          | SYMBOL       | CONDITIONS                             | CONDITIONS                             | MIN          | TYP          | MAX          | UNITS        |
-|----------------------------------------------------|--------------|----------------------------------------|----------------------------------------|--------------|--------------|--------------|--------------|
-| Supply Voltage Range                               | V CC         |                                        | MAX70_C                                | 1.0          |              | 5.5          | V            |
-|                                                    | V CC         |                                        | MAX70_E/M                              | 1.2          |              | 5.5          | V            |
-| Supply Current                                     |              | V CC < 3.6V                            | MAX706_C                               |              | 90           | 200          | µA           |
-| Supply Current                                     |              | V CC < 3.6V                            | MAX706_E/M                             |              | 90           | 300          | µA           |
-| Supply Current                                     |              | V CC < 3.6V                            | MAX708_C                               |              | 50           | 200          | µA           |
-| Supply Current                                     | I            | V CC < 3.6V                            | MAX708_E/M                             |              | 50           | 300          | µA           |
-| Supply Current                                     | SUPPLY       | V CC < 5.5V                            | MAX706_C                               |              | 135          | 350          | µA           |
-| Supply Current                                     |              | V CC < 5.5V                            | MAX706_E/M                             |              | 135          | 500          | µA           |
-| Supply Current                                     |              | V CC < 5.5V                            | MAX708_C                               |              | 65           | 350          | µA           |
-| Supply Current                                     |              | V CC < 5.5V                            | MAX708_E/M                             |              | 65           | 500          | µA           |
-| Reset Threshold (Note 3) (V CC Falling)            | V RST        | MAX70_P/R, MAX706AP/AR                 | MAX70_P/R, MAX706AP/AR                 | 2.55         | 2.63         | 2.70         | V            |
-| Reset Threshold (Note 3) (V CC Falling)            | V RST        | MAX70_S, MAX706AS                      | MAX70_S, MAX706AS                      | 2.85         | 2.93         | 3.00         | V            |
-| Reset Threshold (Note 3) (V CC Falling)            | V RST        | MAX70_T, MAX706AT                      | MAX70_T, MAX706AT                      | 3.00         | 3.08         | 3.15         | V            |
-| Reset Threshold Hysteresis (Note 3)                | V HYS        |                                        |                                        |              | 20           |              | mV           |
-| Reset Pulse Width (Note 3)                         | t RST        | MAX70_P/R, MAX706AP/AR V CC = 3.0V     | MAX70_P/R, MAX706AP/AR V CC = 3.0V     | 140          | 200          | 280          | ms           |
-| Reset Pulse Width (Note 3)                         | t RST        | MAX70_S, MAX706AS, V CC = 3.3V         | MAX70_S, MAX706AS, V CC = 3.3V         | 140          | 200          | 280          | ms           |
-| Reset Pulse Width (Note 3)                         | t RST        | V CC = 5V                              | V CC = 5V                              |              | 200          |              | ms           |
-| RESET OUTPUT                                       | RESET OUTPUT | RESET OUTPUT                           | RESET OUTPUT                           | RESET OUTPUT | RESET OUTPUT | RESET OUTPUT | RESET OUTPUT |
-| Output-Voltage High (MAX70_R/S/T) (MAX706AR/AS/AT) | V OH         | V RST(MAX) < V CC < 3.6V               | I SOURCE = 500µA                       | 0.8 x V CC   |              |              | V            |
-| Output-Voltage High (MAX70_R/S/T) (MAX706AR/AS/AT) | V OL         | V RST(MAX) < V CC < 3.6V               | I SINK = 1.2mA                         |              |              | 0.3          | V            |
-| Output-Voltage High (MAX70_R/S/T) (MAX706AR/AS/AT) | V OH         | 4.5V < V CC < 5.5V                     | I RSOURCE = 800µA                      | V CC - 1.5   |              |              | V            |
-| Output-Voltage High (MAX70_R/S/T) (MAX706AR/AS/AT) | V OL         | 4.5V < V CC < 5.5V                     | I SINK = 3.2mA                         |              |              | 0.4          | V            |
-| Output-Voltage High (MAX70_R/S/T) (MAX706AR/AS/AT) | V OL         | MAX70_C V CC = 1.0V, I SINK = 50µA     | MAX70_C V CC = 1.0V, I SINK = 50µA     |              |              | 0.3          | V            |
-| Output-Voltage High (MAX70_R/S/T) (MAX706AR/AS/AT) | V OL         | MAX70_E/M: V CC = 1.2V, I SINK = 100µA | MAX70_E/M: V CC = 1.2V, I SINK = 100µA |              |              | 0.3          | V            |
+| PARAMETER | SYMBOL | CONDITIONS | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| Supply Voltage Range | V CC |  | MAX70_C | 1.0 |  | 5.5 | V |
+|  | V CC |  | MAX70_E/M | 1.2 |  | 5.5 | V |
+| Supply Current |  | V CC < 3.6V | MAX706_C |  | 90 | 200 | µA |
+| Supply Current |  | V CC < 3.6V | MAX706_E/M |  | 90 | 300 | µA |
+| Supply Current |  | V CC < 3.6V | MAX708_C |  | 50 | 200 | µA |
+| Supply Current | I | V CC < 3.6V | MAX708_E/M |  | 50 | 300 | µA |
+| Supply Current | SUPPLY | V CC < 5.5V | MAX706_C |  | 135 | 350 | µA |
+| Supply Current |  | V CC < 5.5V | MAX706_E/M |  | 135 | 500 | µA |
+| Supply Current |  | V CC < 5.5V | MAX708_C |  | 65 | 350 | µA |
+| Supply Current |  | V CC < 5.5V | MAX708_E/M |  | 65 | 500 | µA |
+| Reset Threshold (Note 3) (V CC Falling) | V RST | MAX70_P/R, MAX706AP/AR | MAX70_P/R, MAX706AP/AR | 2.55 | 2.63 | 2.70 | V |
+| Reset Threshold (Note 3) (V CC Falling) | V RST | MAX70_S, MAX706AS | MAX70_S, MAX706AS | 2.85 | 2.93 | 3.00 | V |
+| Reset Threshold (Note 3) (V CC Falling) | V RST | MAX70_T, MAX706AT | MAX70_T, MAX706AT | 3.00 | 3.08 | 3.15 | V |
+| Reset Threshold Hysteresis (Note 3) | V HYS |  |  |  | 20 |  | mV |
+| Reset Pulse Width (Note 3) | t RST | MAX70_P/R, MAX706AP/AR V CC = 3.0V | MAX70_P/R, MAX706AP/AR V CC = 3.0V | 140 | 200 | 280 | ms |
+| Reset Pulse Width (Note 3) | t RST | MAX70_S, MAX706AS, V CC = 3.3V | MAX70_S, MAX706AS, V CC = 3.3V | 140 | 200 | 280 | ms |
+| Reset Pulse Width (Note 3) | t RST | V CC = 5V | V CC = 5V |  | 200 |  | ms |
+| RESET OUTPUT | RESET OUTPUT | RESET OUTPUT | RESET OUTPUT | RESET OUTPUT | RESET OUTPUT | RESET OUTPUT | RESET OUTPUT |
+| Output-Voltage High (MAX70_R/S/T) (MAX706AR/AS/AT) | V OH | V RST(MAX) < V CC < 3.6V | I SOURCE = 500µA | 0.8 x V CC |  |  | V |
+| Output-Voltage High (MAX70_R/S/T) (MAX706AR/AS/AT) | V OL | V RST(MAX) < V CC < 3.6V | I SINK = 1.2mA |  |  | 0.3 | V |
+| Output-Voltage High (MAX70_R/S/T) (MAX706AR/AS/AT) | V OH | 4.5V < V CC < 5.5V | I RSOURCE = 800µA | V CC - 1.5 |  |  | V |
+| Output-Voltage High (MAX70_R/S/T) (MAX706AR/AS/AT) | V OL | 4.5V < V CC < 5.5V | I SINK = 3.2mA |  |  | 0.4 | V |
+| Output-Voltage High (MAX70_R/S/T) (MAX706AR/AS/AT) | V OL | MAX70_C V CC = 1.0V, I SINK = 50µA | MAX70_C V CC = 1.0V, I SINK = 50µA |  |  | 0.3 | V |
+| Output-Voltage High (MAX70_R/S/T) (MAX706AR/AS/AT) | V OL | MAX70_E/M: V CC = 1.2V, I SINK = 100µA | MAX70_E/M: V CC = 1.2V, I SINK = 100µA |  |  | 0.3 | V |
 
 2
 
@@ -230,27 +230,27 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (MAX70\_P/R, MAX706AP/AR: VCC = 2.7V to 5.5V; MAX70\_S, MAX706AS: VCC = 3.0V to 5.5V; MAX70\_T, MAX706AT: VCC = 3.15V to 5.5V; TJ = TA = TMIN to TMAX, unless otherwise noted. Typical values are at TJ = TA = +25 ° C.) (Note 2)
 
-| PARAMETER                                    | SYMBOL         | CONDITIONS                          | CONDITIONS                          | MIN            | TYP            | MAX            | UNITS          |
-|----------------------------------------------|----------------|-------------------------------------|-------------------------------------|----------------|----------------|----------------|----------------|
-| Output-Voltage High (MAX706P) (MAX706AP)     | V OH           | V RST(MAX) < V CC < 3.6V            | I SOURCE = 215µA                    | V CC - 0.6     |                |                | V              |
-| Output-Voltage High (MAX706P) (MAX706AP)     | V OL           | V RST(MAX) < V CC < 3.6V            | I SINK = 1.2mA                      |                |                | 0.3            | V              |
-| Output-Voltage High (MAX706P) (MAX706AP)     | V OH           | 4.5 < V CC < 5.5V                   | I SOURCE = 800µA                    | V CC - 1.5     |                |                | V              |
-| Output-Voltage High (MAX706P) (MAX706AP)     | V OL           | 4.5V < V CC < 5.5V                  | I SINK = 3.2mA                      |                |                | 0.4            | V              |
-| Output-Voltage High (MAX708_)                | V OH           | V RST(MAX) < V CC < 3.6V            | I SOURCE = 500µA                    | 0.8xV CC       |                |                | V              |
-| Output-Voltage High (MAX708_)                | V OL           | V RST(MAX) < V CC < 3.6V            | I SINK = 500µA                      |                |                | 0.3            | V              |
-| Output-Voltage High (MAX708_)                | V OH           | 4.5V < V CC < 5.5V                  | I SOURCE = 800µA                    | V CC - 1.5     |                |                | V              |
-| Output-Voltage High (MAX708_)                | V OL           | 4.5V < V CC < 5.5V                  | I SINK = 1.2mA                      |                |                | 0.4            | V              |
-| WATCHDOG INPUT                               | WATCHDOG INPUT | WATCHDOG INPUT                      | WATCHDOG INPUT                      | WATCHDOG INPUT | WATCHDOG INPUT | WATCHDOG INPUT | WATCHDOG INPUT |
-| Watchdog Timeout Period                      | t WD           | MAX706P/R, MAX706AP/AR, V CC = 3.0V | MAX706P/R, MAX706AP/AR, V CC = 3.0V | 1.00           | 1.6            | 2.25           | s              |
-| Watchdog Timeout Period                      |                | MAX706S/T, MAX706AS/AT, V CC = 3.3V | MAX706S/T, MAX706AS/AT, V CC = 3.3V | 1.00           | 1.6            | 2.25           | s              |
-| WDI Pulse Width (MAX706_, MAX706A_)          | t WP           | V IL = 0.4V                         | V RST(MAX) < V CC < 3.6V            | 100            |                |                | ns             |
-| WDI Pulse Width (MAX706_, MAX706A_)          |                | V IH = 0.8V x V CC                  | 4.5V < V CC < 5.5V                  | 50             |                |                | ns             |
-| Watchdog Input Threshold (MAX706_, MAX706A_) | V IL           | V RST(MAX) < V CC < 3.6V            | V RST(MAX) < V CC < 3.6V            |                |                | 0.6            | V              |
-| Watchdog Input Threshold (MAX706_, MAX706A_) | V IH           | V RST(MAX) < V CC < 3.6V            | V RST(MAX) < V CC < 3.6V            | 0.7 x V CC     |                |                | V              |
-| Watchdog Input Threshold (MAX706_, MAX706A_) | V IL           | V CC = 5.0V                         | V CC = 5.0V                         |                |                | 0.8            | V              |
-| Watchdog Input Threshold (MAX706_, MAX706A_) | V IH           | V CC = 5.0V                         | V CC = 5.0V                         | 3.5            |                |                | V              |
-| WDI Input Current                            |                | WDI = 0V or V CC                    | MAX706_                             | -1.0           | +0.02          | +1.0           | µA             |
-| WDI Input Current                            |                | WDI = 0V or V CC                    | MAX706A_                            | -5             |                | +5             | µA             |
+| PARAMETER | SYMBOL | CONDITIONS | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| Output-Voltage High (MAX706P) (MAX706AP) | V OH | V RST(MAX) < V CC < 3.6V | I SOURCE = 215µA | V CC - 0.6 |  |  | V |
+| Output-Voltage High (MAX706P) (MAX706AP) | V OL | V RST(MAX) < V CC < 3.6V | I SINK = 1.2mA |  |  | 0.3 | V |
+| Output-Voltage High (MAX706P) (MAX706AP) | V OH | 4.5 < V CC < 5.5V | I SOURCE = 800µA | V CC - 1.5 |  |  | V |
+| Output-Voltage High (MAX706P) (MAX706AP) | V OL | 4.5V < V CC < 5.5V | I SINK = 3.2mA |  |  | 0.4 | V |
+| Output-Voltage High (MAX708_) | V OH | V RST(MAX) < V CC < 3.6V | I SOURCE = 500µA | 0.8xV CC |  |  | V |
+| Output-Voltage High (MAX708_) | V OL | V RST(MAX) < V CC < 3.6V | I SINK = 500µA |  |  | 0.3 | V |
+| Output-Voltage High (MAX708_) | V OH | 4.5V < V CC < 5.5V | I SOURCE = 800µA | V CC - 1.5 |  |  | V |
+| Output-Voltage High (MAX708_) | V OL | 4.5V < V CC < 5.5V | I SINK = 1.2mA |  |  | 0.4 | V |
+| WATCHDOG INPUT | WATCHDOG INPUT | WATCHDOG INPUT | WATCHDOG INPUT | WATCHDOG INPUT | WATCHDOG INPUT | WATCHDOG INPUT | WATCHDOG INPUT |
+| Watchdog Timeout Period | t WD | MAX706P/R, MAX706AP/AR, V CC = 3.0V | MAX706P/R, MAX706AP/AR, V CC = 3.0V | 1.00 | 1.6 | 2.25 | s |
+| Watchdog Timeout Period |  | MAX706S/T, MAX706AS/AT, V CC = 3.3V | MAX706S/T, MAX706AS/AT, V CC = 3.3V | 1.00 | 1.6 | 2.25 | s |
+| WDI Pulse Width (MAX706_, MAX706A_) | t WP | V IL = 0.4V | V RST(MAX) < V CC < 3.6V | 100 |  |  | ns |
+| WDI Pulse Width (MAX706_, MAX706A_) |  | V IH = 0.8V x V CC | 4.5V < V CC < 5.5V | 50 |  |  | ns |
+| Watchdog Input Threshold (MAX706_, MAX706A_) | V IL | V RST(MAX) < V CC < 3.6V | V RST(MAX) < V CC < 3.6V |  |  | 0.6 | V |
+| Watchdog Input Threshold (MAX706_, MAX706A_) | V IH | V RST(MAX) < V CC < 3.6V | V RST(MAX) < V CC < 3.6V | 0.7 x V CC |  |  | V |
+| Watchdog Input Threshold (MAX706_, MAX706A_) | V IL | V CC = 5.0V | V CC = 5.0V |  |  | 0.8 | V |
+| Watchdog Input Threshold (MAX706_, MAX706A_) | V IH | V CC = 5.0V | V CC = 5.0V | 3.5 |  |  | V |
+| WDI Input Current |  | WDI = 0V or V CC | MAX706_ | -1.0 | +0.02 | +1.0 | µA |
+| WDI Input Current |  | WDI = 0V or V CC | MAX706A_ | -5 |  | +5 | µA |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -262,30 +262,30 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (MAX70\_P/R, MAX706AP/AR: VCC = 2.7V to 5.5V; MAX70\_S, MAX706AS: VCC = 3.0V to 5.5V; MAX70\_T, MAX706AT: VCC = 3.15V to 5.5V; TJ = TA = TMIN to TMAX, unless otherwise noted. Typical values are at TJ = TA = +25 ° C.) (Note 2)
 
-| PARAMETER                              | SYMBOL                   | CONDITIONS                                        | CONDITIONS                                        | MIN                      | TYP                      | MAX                      | UNITS                    |
-|----------------------------------------|--------------------------|---------------------------------------------------|---------------------------------------------------|--------------------------|--------------------------|--------------------------|--------------------------|
-| WATCHDOG OUTPUT                        |                          |                                                   |                                                   |                          |                          |                          |                          |
-| WDO Output Voltage (MAX706_, MAX706A_) | V OH                     | V RST(MAX) < V CC < 3.6V                          | I SOURCE = 500µA                                  | 0.8 x V CC               |                          |                          | V                        |
-| WDO Output Voltage (MAX706_, MAX706A_) | V OL                     | V RST(MAX) < V CC < 3.6V                          | I SINK = 500µA                                    |                          |                          | 0.3                      | V                        |
-| WDO Output Voltage (MAX706_, MAX706A_) | V OH                     | 4.5V < V CC < 5.5V                                | I SOURCE = 800µA                                  | V CC - 1.5               |                          |                          | V                        |
-| WDO Output Voltage (MAX706_, MAX706A_) | V OL                     | 4.5V < V CC < 5.5V                                | I SINK = 1.2mA                                    |                          |                          | 0.4                      | V                        |
-| MANUAL RESET INPUT                     | MANUAL RESET INPUT       | MANUAL RESET INPUT                                | MANUAL RESET INPUT                                | MANUAL RESET INPUT       | MANUAL RESET INPUT       | MANUAL RESET INPUT       | MANUAL RESET INPUT       |
-| MR Pullup Current                      |                          | MR = 0                                            | V RST(MAX) < V CC < 3.6V                          | 25                       | 70                       | 250                      | µA                       |
-| MR Pullup Current                      |                          | MR = 0                                            | 4.5V < V CC < 5.5V                                | 100                      | 250                      | 600                      | µA                       |
-| MR Pulse Width                         | t MR                     | V RST(MAX) < V CC < 3.6V                          | V RST(MAX) < V CC < 3.6V                          | 500 150                  |                          |                          | ns                       |
-|                                        | V IL                     | 4.5V < V CC < 5.5V V RST(MAX) < V CC < 3.6V       | 4.5V < V CC < 5.5V V RST(MAX) < V CC < 3.6V       |                          |                          | 0.6                      |                          |
-| MR Input Threshold                     | V IH                     | V RST(MAX) < V CC < 3.6V                          | V RST(MAX) < V CC < 3.6V                          | 0.7 x V CC               |                          |                          | V                        |
-|                                        | V IL                     | 4.5V < V CC < 5.5V                                | 4.5V < V CC < 5.5V                                |                          |                          | 0.8                      | V                        |
-|                                        | V IH                     | 4.5V < V CC < 5.5V                                | 4.5V < V CC < 5.5V                                | 2.0                      |                          |                          | V                        |
-| MR to Reset Output Delay               | t MD                     | V RST(MAX) < V CC < 3.6V 4.5V < V CC < 5.5V       | V RST(MAX) < V CC < 3.6V 4.5V < V CC < 5.5V       |                          |                          | 750 250                  | ns                       |
-| POWER-FAILURE COMPARATOR               | POWER-FAILURE COMPARATOR | POWER-FAILURE COMPARATOR                          | POWER-FAILURE COMPARATOR                          | POWER-FAILURE COMPARATOR | POWER-FAILURE COMPARATOR | POWER-FAILURE COMPARATOR | POWER-FAILURE COMPARATOR |
-| PFI Input Threshold                    |                          | (MAX70_P/R, MAX706AP/AR) PFI falling V CC = 3.0V  | (MAX70_P/R, MAX706AP/AR) PFI falling V CC = 3.0V  | 1.2                      | 1.25                     | 1.3                      | V                        |
-| PFI Input Threshold                    |                          | (MAX70_S/T, MAX706AS/AT) PFI falling, V CC = 3.3V | (MAX70_S/T, MAX706AS/AT) PFI falling, V CC = 3.3V | 1.2                      | 1.25                     | 1.3                      | V                        |
-| PFI Input Current                      |                          |                                                   |                                                   | -25                      | +0.01                    | +25                      | nA                       |
-| PFO Output Voltage                     | V OH                     | V RST(MAX) < V CC < 3.6V                          | I SOURCE = 500µA                                  | 0.8 x V CC               |                          |                          | V                        |
-| PFO Output Voltage                     | V OL                     | V RST(MAX) < V CC < 3.6V                          | I SINK = 1.2mA                                    |                          |                          | 0.3                      | V                        |
-| PFO Output Voltage                     | V OH                     | 4.5V < V CC < 5.5V                                | I SOURCE = 800µA                                  | V CC - 1.5               |                          |                          | V                        |
-| PFO Output Voltage                     | V OL                     | 4.5V < V CC < 5.5V                                | I SINK = 3.2mA                                    |                          |                          | 0.4                      | V                        |
+| PARAMETER | SYMBOL | CONDITIONS | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| WATCHDOG OUTPUT |  |  |  |  |  |  |  |
+| WDO Output Voltage (MAX706_, MAX706A_) | V OH | V RST(MAX) < V CC < 3.6V | I SOURCE = 500µA | 0.8 x V CC |  |  | V |
+| WDO Output Voltage (MAX706_, MAX706A_) | V OL | V RST(MAX) < V CC < 3.6V | I SINK = 500µA |  |  | 0.3 | V |
+| WDO Output Voltage (MAX706_, MAX706A_) | V OH | 4.5V < V CC < 5.5V | I SOURCE = 800µA | V CC - 1.5 |  |  | V |
+| WDO Output Voltage (MAX706_, MAX706A_) | V OL | 4.5V < V CC < 5.5V | I SINK = 1.2mA |  |  | 0.4 | V |
+| MANUAL RESET INPUT | MANUAL RESET INPUT | MANUAL RESET INPUT | MANUAL RESET INPUT | MANUAL RESET INPUT | MANUAL RESET INPUT | MANUAL RESET INPUT | MANUAL RESET INPUT |
+| MR Pullup Current |  | MR = 0 | V RST(MAX) < V CC < 3.6V | 25 | 70 | 250 | µA |
+| MR Pullup Current |  | MR = 0 | 4.5V < V CC < 5.5V | 100 | 250 | 600 | µA |
+| MR Pulse Width | t MR | V RST(MAX) < V CC < 3.6V | V RST(MAX) < V CC < 3.6V | 500 150 |  |  | ns |
+|  | V IL | 4.5V < V CC < 5.5V V RST(MAX) < V CC < 3.6V | 4.5V < V CC < 5.5V V RST(MAX) < V CC < 3.6V |  |  | 0.6 |  |
+| MR Input Threshold | V IH | V RST(MAX) < V CC < 3.6V | V RST(MAX) < V CC < 3.6V | 0.7 x V CC |  |  | V |
+|  | V IL | 4.5V < V CC < 5.5V | 4.5V < V CC < 5.5V |  |  | 0.8 | V |
+|  | V IH | 4.5V < V CC < 5.5V | 4.5V < V CC < 5.5V | 2.0 |  |  | V |
+| MR to Reset Output Delay | t MD | V RST(MAX) < V CC < 3.6V 4.5V < V CC < 5.5V | V RST(MAX) < V CC < 3.6V 4.5V < V CC < 5.5V |  |  | 750 250 | ns |
+| POWER-FAILURE COMPARATOR | POWER-FAILURE COMPARATOR | POWER-FAILURE COMPARATOR | POWER-FAILURE COMPARATOR | POWER-FAILURE COMPARATOR | POWER-FAILURE COMPARATOR | POWER-FAILURE COMPARATOR | POWER-FAILURE COMPARATOR |
+| PFI Input Threshold |  | (MAX70_P/R, MAX706AP/AR) PFI falling V CC = 3.0V | (MAX70_P/R, MAX706AP/AR) PFI falling V CC = 3.0V | 1.2 | 1.25 | 1.3 | V |
+| PFI Input Threshold |  | (MAX70_S/T, MAX706AS/AT) PFI falling, V CC = 3.3V | (MAX70_S/T, MAX706AS/AT) PFI falling, V CC = 3.3V | 1.2 | 1.25 | 1.3 | V |
+| PFI Input Current |  |  |  | -25 | +0.01 | +25 | nA |
+| PFO Output Voltage | V OH | V RST(MAX) < V CC < 3.6V | I SOURCE = 500µA | 0.8 x V CC |  |  | V |
+| PFO Output Voltage | V OL | V RST(MAX) < V CC < 3.6V | I SINK = 1.2mA |  |  | 0.3 | V |
+| PFO Output Voltage | V OH | 4.5V < V CC < 5.5V | I SOURCE = 800µA | V CC - 1.5 |  |  | V |
+| PFO Output Voltage | V OL | 4.5V < V CC < 5.5V | I SINK = 3.2mA |  |  | 0.4 | V |
 
 Note 2: All devices 100% production tested at TA = +85 ° C. Limits over temperature are guaranteed by design.
 
@@ -305,19 +305,19 @@ Note 3: Applies to both RESET in the MAX70\_R/S/T and MAX706AR/AS/AT, and RESET 
 
 ## Pin Description
 
-| MAX706P MAX706AP   | MAX706P MAX706AP   | MAX706R/S/T, MAX706AR/AS/AT   | MAX706R/S/T, MAX706AR/AS/AT   | MAX708R/S/T   | MAX708R/S/T   | NAME   | FUNCTION                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-|--------------------|--------------------|-------------------------------|-------------------------------|---------------|---------------|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| SO/DIP             | µMAX               | SO/DIP                        | µMAX                          | SO/DIP        | µMAX          | NAME   | FUNCTION                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| 1                  | 3                  | 1                             | 3                             | 1             | 3             | MR     | Active-Low, Manual-Reset Input. Pull MR below 0.6V to trigger a reset pulse. MR isTTL/CMOS compatiblewhen V CC =5V and can beshorted to GNDwitha switch. MR is internallyconnected toa 70µA source current. Connect toV CC or leave unconnected.                                                                                                                                                                                                                                              |
-| 2                  | 4                  | 2                             | 4                             | 2             | 4             | V CC   | SupplyVoltage Input                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| 3                  | 5                  | 3                             | 5                             | 3             | 5             | GND    | Ground                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| 4                  | 6                  | 4                             | 6                             | 4             | 6             | PFI    | Adjustable Power-Fail Comparator Input. Connect PFI to a resistive divider to set the desired PFI threshold. When PFI is less than 1.25V, PFO goes low and sinks current; otherwise, PFO remains high. Connect PFI to GND if not used.                                                                                                                                                                                                                                                        |
-| 5                  | 7                  | 5                             | 7                             | 5             | 7             | PFO    | Active-Low, Power-Fail Comparator Output. PFO asserts when PFI is below the internal 1.25V threshold. PFO deasserts when PFI is above the internal 1.25V threshold. Leave PFO unconnected if not used.                                                                                                                                                                                                                                                                                        |
-| 6                  | 8                  | 6                             | 8                             | -             | -             | WDI    | Watchdog Input. A falling or rising transition must occur at WDI within 1.6s to prevent WDO from asserting (see Figure 4). The internal watchdog timer is reset to zero when reset is asserted or when transition occurs at WDI. The watchdog function for the MAX706P/R/S/T can not be disabled. The watchdog timer for the MAX706AP/AR/AS/AT disables when WDI input is left open or connected to a tri-state output in its high-impedance state with a leakage current of less than 600nA. |
-| 7                  | 1                  | -                             | -                             | 8             | 2             | RESET  | Active-High Reset Output. RESET remains high when V CC is below the reset threshold or MR is held low. It remains low for 200ms after the reset conditions end (Figure 3).                                                                                                                                                                                                                                                                                                                    |
-| 8                  | 2                  | 8                             | 2                             | -             | -             | WDO    | Active-Low Watchdog Output. WDO goes low when a transition does not occur at WDI within 1.6s and remains low until a transition occurs at WDI (indicating the watchdog interrupt has been serviced). WDO also goes low when V CC falls below the reset threshold; however, unlike the reset output signal, WDO goes high as soon as V CC rises above the reset threshold.                                                                                                                     |
-| -                  | -                  | 7                             | 1                             | 7             | 1             | RESET  | Active-Low Reset Output. RESET remains low when V CC is below the reset threshold or MR is held low. It remains low for 200ms after the reset conditions end (Figure 3).                                                                                                                                                                                                                                                                                                                      |
-| -                  | -                  | -                             | -                             | 6             | 8             | N.C.   | No Connection. Not internally connected.                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| MAX706P MAX706AP | MAX706P MAX706AP | MAX706R/S/T, MAX706AR/AS/AT | MAX706R/S/T, MAX706AR/AS/AT | MAX708R/S/T | MAX708R/S/T | NAME | FUNCTION |
+| - | - | - | - | - | - | - | - |
+| SO/DIP | µMAX | SO/DIP | µMAX | SO/DIP | µMAX | NAME | FUNCTION |
+| 1 | 3 | 1 | 3 | 1 | 3 | MR | Active-Low, Manual-Reset Input. Pull MR below 0.6V to trigger a reset pulse. MR isTTL/CMOS compatiblewhen V CC =5V and can beshorted to GNDwitha switch. MR is internallyconnected toa 70µA source current. Connect toV CC or leave unconnected. |
+| 2 | 4 | 2 | 4 | 2 | 4 | V CC | SupplyVoltage Input |
+| 3 | 5 | 3 | 5 | 3 | 5 | GND | Ground |
+| 4 | 6 | 4 | 6 | 4 | 6 | PFI | Adjustable Power-Fail Comparator Input. Connect PFI to a resistive divider to set the desired PFI threshold. When PFI is less than 1.25V, PFO goes low and sinks current; otherwise, PFO remains high. Connect PFI to GND if not used. |
+| 5 | 7 | 5 | 7 | 5 | 7 | PFO | Active-Low, Power-Fail Comparator Output. PFO asserts when PFI is below the internal 1.25V threshold. PFO deasserts when PFI is above the internal 1.25V threshold. Leave PFO unconnected if not used. |
+| 6 | 8 | 6 | 8 | - | - | WDI | Watchdog Input. A falling or rising transition must occur at WDI within 1.6s to prevent WDO from asserting (see Figure 4). The internal watchdog timer is reset to zero when reset is asserted or when transition occurs at WDI. The watchdog function for the MAX706P/R/S/T can not be disabled. The watchdog timer for the MAX706AP/AR/AS/AT disables when WDI input is left open or connected to a tri-state output in its high-impedance state with a leakage current of less than 600nA. |
+| 7 | 1 | - | - | 8 | 2 | RESET | Active-High Reset Output. RESET remains high when V CC is below the reset threshold or MR is held low. It remains low for 200ms after the reset conditions end (Figure 3). |
+| 8 | 2 | 8 | 2 | - | - | WDO | Active-Low Watchdog Output. WDO goes low when a transition does not occur at WDI within 1.6s and remains low until a transition occurs at WDI (indicating the watchdog interrupt has been serviced). WDO also goes low when V CC falls below the reset threshold; however, unlike the reset output signal, WDO goes high as soon as V CC rises above the reset threshold. |
+| - | - | 7 | 1 | 7 | 1 | RESET | Active-Low Reset Output. RESET remains low when V CC is below the reset threshold or MR is held low. It remains low for 200ms after the reset conditions end (Figure 3). |
+| - | - | - | - | 6 | 8 | N.C. | No Connection. Not internally connected. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -419,38 +419,38 @@ Figure 8. Monitoring a Negative Voltage
 
 sees 1.25V when VIN falls to the desired trip point (VTRIP).  Resistor  R3  adds hysteresis. R3 will typically be an order of magnitude greater than R1 and R2. The current through R1 and R2 should be at least 1µA to ensure that the 25nA (max) PFI input current does not shift the trip point significantly. R3 should be larger than 10k Ω to  prevent it  from  loading down the PFO pin. Capacitor C1 adds noise rejection.
 
-| PART †       | TEMP RANGE      | PIN- PACKAGE   | PKG CODE   |
-|--------------|-----------------|----------------|------------|
-| MAX706PEUA   | -40°C to +85°C  | 8 µMAX         | U8-1       |
-| MAX706PMJA   | -55°C to +125°C | 8 CERDIP*      | J8-2       |
-| MAX706R CPA  | 0°C to +70°C    | 8 Plastic Dip  | P8-1       |
-| MAX706RCSA   | 0°C to +70°C    | 8 SO           | S8-2       |
-| MAX706RCUA   | 0°C to +70°C    | 8 µMAX         | U8-1       |
-| MAX706REPA   | -40°C to +85°C  | 8 Plastic Dip  | P8-1       |
-| MAX706RESA   | -40°C to +85°C  | 8 SO           | S8-2       |
-| MAX706REUA   | -40°C to +85°C  | 8 µMAX         | U8-1       |
-| MAX706RMJA   | -55°C to +125°C | 8 CERDIP*      | J8-2       |
-| MAX706S CPA  | 0°C to +70°C    | 8 Plastic Dip  | P8-1       |
-| MAX706SCSA   | 0°C to +70°C    | 8 SO           | S8-2       |
-| MAX706SCUA   | 0°C to +70°C    | 8 µMAX         | U8-1       |
-| MAX706SEPA   | -40°C to +85°C  | 8 Plastic Dip  | P8-1       |
-| MAX706SESA   | -40°C to +85°C  | 8 SO           | S8-2       |
-| MAX706SEUA   | -40°C to +85°C  | 8 µMAX         | U8-1       |
-| MAX706SMJA   | -55°C to +125°C | 8 CERDIP*      | J8-2       |
-| MAX706T CPA  | 0°C to +70°C    | 8 Plastic Dip  | P8-1       |
-| MAX706TCSA   | 0°C to +70°C    | 8 SO           | S8-2       |
-| MAX706TCUA   | 0°C to +70°C    | 8 µMAX         | U8-1       |
-| MAX706TEPA   | -40°C to +85°C  | 8 Plastic Dip  | P8-1       |
-| MAX706TESA   | -40°C to +85°C  | 8 SO           | S8-2       |
-| MAX706TEUA   | -40°C to +85°C  | 8 µMAX         | U8-1       |
-| MAX706TMJA   | -55°C to +125°C | 8 CERDIP*      | J8-2       |
-| MAX706AP EPA | -40°C to +85°C  | 8 Plastic Dip  | P8-1       |
-| MAX706APESA  | -40°C to +85°C  | 8 SO           | S8-2       |
-| MAX706APEUA  | -40°C to +85°C  | 8 µMAX         | U8-1       |
-| MAX706AR EPA | -40°C to +85°C  | 8 Plastic Dip  | P8-1       |
-| MAX706ARESA  | -40°C to +85°C  | 8 SO           | S8-2       |
-| MAX706AREUA  | -40°C to +85°C  | 8µMAX          | U8-1       |
-| MAX706AS EPA | -40°C to +85°C  | 8 Plastic Dip  | P8-1       |
+| PART † | TEMP RANGE | PIN- PACKAGE | PKG CODE |
+| - | - | - | - |
+| MAX706PEUA | -40°C to +85°C | 8 µMAX | U8-1 |
+| MAX706PMJA | -55°C to +125°C | 8 CERDIP* | J8-2 |
+| MAX706R CPA | 0°C to +70°C | 8 Plastic Dip | P8-1 |
+| MAX706RCSA | 0°C to +70°C | 8 SO | S8-2 |
+| MAX706RCUA | 0°C to +70°C | 8 µMAX | U8-1 |
+| MAX706REPA | -40°C to +85°C | 8 Plastic Dip | P8-1 |
+| MAX706RESA | -40°C to +85°C | 8 SO | S8-2 |
+| MAX706REUA | -40°C to +85°C | 8 µMAX | U8-1 |
+| MAX706RMJA | -55°C to +125°C | 8 CERDIP* | J8-2 |
+| MAX706S CPA | 0°C to +70°C | 8 Plastic Dip | P8-1 |
+| MAX706SCSA | 0°C to +70°C | 8 SO | S8-2 |
+| MAX706SCUA | 0°C to +70°C | 8 µMAX | U8-1 |
+| MAX706SEPA | -40°C to +85°C | 8 Plastic Dip | P8-1 |
+| MAX706SESA | -40°C to +85°C | 8 SO | S8-2 |
+| MAX706SEUA | -40°C to +85°C | 8 µMAX | U8-1 |
+| MAX706SMJA | -55°C to +125°C | 8 CERDIP* | J8-2 |
+| MAX706T CPA | 0°C to +70°C | 8 Plastic Dip | P8-1 |
+| MAX706TCSA | 0°C to +70°C | 8 SO | S8-2 |
+| MAX706TCUA | 0°C to +70°C | 8 µMAX | U8-1 |
+| MAX706TEPA | -40°C to +85°C | 8 Plastic Dip | P8-1 |
+| MAX706TESA | -40°C to +85°C | 8 SO | S8-2 |
+| MAX706TEUA | -40°C to +85°C | 8 µMAX | U8-1 |
+| MAX706TMJA | -55°C to +125°C | 8 CERDIP* | J8-2 |
+| MAX706AP EPA | -40°C to +85°C | 8 Plastic Dip | P8-1 |
+| MAX706APESA | -40°C to +85°C | 8 SO | S8-2 |
+| MAX706APEUA | -40°C to +85°C | 8 µMAX | U8-1 |
+| MAX706AR EPA | -40°C to +85°C | 8 Plastic Dip | P8-1 |
+| MAX706ARESA | -40°C to +85°C | 8 SO | S8-2 |
+| MAX706AREUA | -40°C to +85°C | 8µMAX | U8-1 |
+| MAX706AS EPA | -40°C to +85°C | 8 Plastic Dip | P8-1 |
 
 PROCESS: CMOS
 
@@ -466,34 +466,34 @@ For noisy systems, bypass VCC with a 0.1µF capacitor to GND.
 
 ## Ordering Information (continued)
 
-| PART †       | TEMP RANGE      | PIN- PACKAGE   | PKG CODE   |
-|--------------|-----------------|----------------|------------|
-| MAX706ASESA  | -40°C to +85°C  | 8 SO           | S8-2       |
-| MAX706ASEUA  | -40°C to +85°C  | 8 µMAX         | U8-1       |
-| MAX706AT EPA | -40°C to +85°C  | 8 Plastic Dip  | P8-1       |
-| MAX706ATESA  | -40°C to +85°C  | 8 SO           | S8-2       |
-| MAX706ATEUA  | -40°C to +85°C  | 8 µMAX         | U8-1       |
-| MAX708R CPA  | 0°C to +70°C    | 8 Plastic Dip  | P8-1       |
-| MAX708RCSA   | 0°C to +70°C    | 8 SO           | S8-2       |
-| MAX708RCUA   | 0°C to +70°C    | 8 µMAX         | U8-1       |
-| MAX708REPA   | -40°C to +85°C  | 8 Plastic Dip  | P8-1       |
-| MAX708RESA   | -40°C to +85°C  | 8 SO           | S8-2       |
-| MAX708REUA   | -40°C to +85°C  | 8 µMAX         | U8-1       |
-| MAX708RMJA   | -55°C to +125°C | 8 CERDIP*      | J8-2       |
-| MAX708S CPA  | 0°C to +70°C    | 8 Plastic Dip  | P8-1       |
-| MAX708SCSA   | 0°C to +70°C    | 8 SO           | S8-2       |
-| MAX708SCUA   | 0°C to +70°C    | 8 µMAX         | U8-1       |
-| MAX708SEPA   | -40°C to +85°C  | 8 Plastic Dip  | P8-1       |
-| MAX708SESA   | -40°C to +85°C  | 8 SO           | S8-2       |
-| MAX708SEUA   | -40°C to +85°C  | 8 µMAX         | U8-1       |
-| MAX708SMJA   | -55°C to +125°C | 8 CERDIP*      | J8-2       |
-| MAX708T CPA  | 0°C to +70°C    | 8 Plastic Dip  | P8-1       |
-| MAX708TCSA   | 0°C to +70°C    | 8 SO           | S8-2       |
-| MAX708TCUA   | 0°C to +70°C    | 8 µMAX         | U8-1       |
-| MAX708TEPA   | -40°C to +85°C  | 8 Plastic Dip  | P8-1       |
-| MAX708TESA   | -40°C to +85°C  | 8 SO           | S8-2       |
-| MAX708TEUA   | -40°C to +85°C  | 8 µMAX         | U8-1       |
-| MAX708TMJA   | -55°C to +125°C | 8 CERDIP*      | J8-2       |
+| PART † | TEMP RANGE | PIN- PACKAGE | PKG CODE |
+| - | - | - | - |
+| MAX706ASESA | -40°C to +85°C | 8 SO | S8-2 |
+| MAX706ASEUA | -40°C to +85°C | 8 µMAX | U8-1 |
+| MAX706AT EPA | -40°C to +85°C | 8 Plastic Dip | P8-1 |
+| MAX706ATESA | -40°C to +85°C | 8 SO | S8-2 |
+| MAX706ATEUA | -40°C to +85°C | 8 µMAX | U8-1 |
+| MAX708R CPA | 0°C to +70°C | 8 Plastic Dip | P8-1 |
+| MAX708RCSA | 0°C to +70°C | 8 SO | S8-2 |
+| MAX708RCUA | 0°C to +70°C | 8 µMAX | U8-1 |
+| MAX708REPA | -40°C to +85°C | 8 Plastic Dip | P8-1 |
+| MAX708RESA | -40°C to +85°C | 8 SO | S8-2 |
+| MAX708REUA | -40°C to +85°C | 8 µMAX | U8-1 |
+| MAX708RMJA | -55°C to +125°C | 8 CERDIP* | J8-2 |
+| MAX708S CPA | 0°C to +70°C | 8 Plastic Dip | P8-1 |
+| MAX708SCSA | 0°C to +70°C | 8 SO | S8-2 |
+| MAX708SCUA | 0°C to +70°C | 8 µMAX | U8-1 |
+| MAX708SEPA | -40°C to +85°C | 8 Plastic Dip | P8-1 |
+| MAX708SESA | -40°C to +85°C | 8 SO | S8-2 |
+| MAX708SEUA | -40°C to +85°C | 8 µMAX | U8-1 |
+| MAX708SMJA | -55°C to +125°C | 8 CERDIP* | J8-2 |
+| MAX708T CPA | 0°C to +70°C | 8 Plastic Dip | P8-1 |
+| MAX708TCSA | 0°C to +70°C | 8 SO | S8-2 |
+| MAX708TCUA | 0°C to +70°C | 8 µMAX | U8-1 |
+| MAX708TEPA | -40°C to +85°C | 8 Plastic Dip | P8-1 |
+| MAX708TESA | -40°C to +85°C | 8 SO | S8-2 |
+| MAX708TEUA | -40°C to +85°C | 8 µMAX | U8-1 |
+| MAX708TMJA | -55°C to +125°C | 8 CERDIP* | J8-2 |
 
 Chip Information
 
@@ -523,8 +523,8 @@ Chip Information
 
 (The package drawing(s) in this data sheet may not reflect the most current specifications. For the latest package outline information go to www.maxim-ic.com/packages .)
 
-| α   |
-|-----|
+| α |
+| - |
 
 <!-- image -->
 

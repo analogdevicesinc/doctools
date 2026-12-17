@@ -7,25 +7,25 @@ The MAX2150 evaluation kit (EV kit) simplifies testing of the MAX2150 complete w
 
 ## Component Suppliers
 
-| SUPPLIERS       | WEBSITE                |
-|-----------------|------------------------|
-| AVX Corp.       | www.avxcorp.com        |
-| Coilcraft, Inc. | www.coilcraft.com      |
+| SUPPLIERS | WEBSITE |
+| - | - |
+| AVX Corp. | www.avxcorp.com |
+| Coilcraft, Inc. | www.coilcraft.com |
 | Murata Americas | www.murataamericas.com |
 
 ## Component List
 
-| DESIGNATION                                             |   QTY | DESCRIPTION                                         |
-|---------------------------------------------------------|-------|-----------------------------------------------------|
-| BUFEN                                                   |     1 | 3-pin header, 100 mil centers Digi-Key S1012-36-ND  |
-| C1-C3, C12, C18, C28, C30, C31, C34, C36, C37, C50, C52 |    13 | 0.1µF ±10% capacitors (0603) Murata GRM188R71C104K  |
-| C4, C9-C11, C13, C35                                    |     6 | 100pF ±5% capacitors (0402) Murata GRP1555C1H101J   |
-| C5, C6, C7, C15, C16                                    |     5 | Open                                                |
-| C8                                                      |     1 | 22pF ±5% capacitor (0402) Murata GRP1555C1H220J     |
-| C14, C17                                                |     2 | 100pF ±5% capacitors (0603) Murata GRM1885C1H101J   |
-| C19-C21, C32, C33                                       |     5 | 0.1µF ±10% capacitors (0402) Murata GRP155R61A104K  |
-| C22                                                     |     1 | 6800pF ±10% capacitor (0402) Murata GRP155R71E682K  |
-| C23                                                     |     1 | 0.068µF ±10% capacitor (0402) Murata GRP155R61A683K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| BUFEN | 1 | 3-pin header, 100 mil centers Digi-Key S1012-36-ND |
+| C1-C3, C12, C18, C28, C30, C31, C34, C36, C37, C50, C52 | 13 | 0.1µF ±10% capacitors (0603) Murata GRM188R71C104K |
+| C4, C9-C11, C13, C35 | 6 | 100pF ±5% capacitors (0402) Murata GRP1555C1H101J |
+| C5, C6, C7, C15, C16 | 5 | Open |
+| C8 | 1 | 22pF ±5% capacitor (0402) Murata GRP1555C1H220J |
+| C14, C17 | 2 | 100pF ±5% capacitors (0603) Murata GRM1885C1H101J |
+| C19-C21, C32, C33 | 5 | 0.1µF ±10% capacitors (0402) Murata GRP155R61A104K |
+| C22 | 1 | 6800pF ±10% capacitor (0402) Murata GRP155R71E682K |
+| C23 | 1 | 0.068µF ±10% capacitor (0402) Murata GRP155R61A683K |
 
 ## Features
 
@@ -38,21 +38,21 @@ The MAX2150 evaluation kit (EV kit) simplifies testing of the MAX2150 complete w
 
 ## Ordering Information
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX2150EVKIT | EV Kit |
 
-| DESIGNATION                           |   QTY | DESCRIPTION                                                                       |
-|---------------------------------------|-------|-----------------------------------------------------------------------------------|
-| C24                                   |     1 | 680pF ±10% capacitor (0402) Murata GRP155R71H681K                                 |
-| C25                                   |     1 | 1µF ±10% tantalum capacitor, case A AVX TAJA105K016                               |
-| C26                                   |     1 | 470pF ±10% capacitor (0402) Murata GRP155R71H471K                                 |
-| C27                                   |     1 | 1.0µF ±10% capacitor (0603) Murata GRM188R60J105K                                 |
-| DCIN, EN                              |     2 | Test points Digi-Key 5000-ND                                                      |
-| J1, J3                                |     2 | 50Ω BNC connectors, 31 series, Amphenol Allied Electronics 31-5329-52RFX 713-9041 |
-| J5-J7, J11, J16, J17, J19, J20, VCCSD |     9 | 2-pin headers, 100 mil centers Digi-Key S1012-36-ND                               |
-| J8, J13-J15, J18 (Note 1)             |     5 | SMAconnectors, edge mount EFJohnson 142-0701-801                                  |
-| J10                                   |     1 | 10-pin header Digi-Key S2012-36-ND                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C24 | 1 | 680pF ±10% capacitor (0402) Murata GRP155R71H681K |
+| C25 | 1 | 1µF ±10% tantalum capacitor, case A AVX TAJA105K016 |
+| C26 | 1 | 470pF ±10% capacitor (0402) Murata GRP155R71H471K |
+| C27 | 1 | 1.0µF ±10% capacitor (0603) Murata GRM188R60J105K |
+| DCIN, EN | 2 | Test points Digi-Key 5000-ND |
+| J1, J3 | 2 | 50Ω BNC connectors, 31 series, Amphenol Allied Electronics 31-5329-52RFX 713-9041 |
+| J5-J7, J11, J16, J17, J19, J20, VCCSD | 9 | 2-pin headers, 100 mil centers Digi-Key S1012-36-ND |
+| J8, J13-J15, J18 (Note 1) | 5 | SMAconnectors, edge mount EFJohnson 142-0701-801 |
+| J10 | 1 | 10-pin header Digi-Key S2012-36-ND |
 
 <!-- image -->
 
@@ -64,49 +64,49 @@ Evaluates: MAX2150
 
 Note 1: Cut center pin to approximately 1/16in long.
 
-| DESIGNATION            |   QTY | DESCRIPTION                              |
-|------------------------|-------|------------------------------------------|
-| J19, J20, BUFEN, VCCSD |     4 | Shunt-shorting jumpers Digi-Key S9000-ND |
-| L1                     |     0 | Not installed, inductor                  |
-| R1-R4, R29, R35        |     0 | Not installed, resistors                 |
-| R12                    |     1 | 0Ω ±5% resistor (0402)                   |
-| R13, R18               |     2 | 0Ω ±5% resistors (0603)                  |
-| R23                    |     1 | 245Ω ±5% resistor (0402)                 |
-| R24, R25               |     2 | 1.1kΩ ±1% resistors (0402)               |
-| R31-R34                |     4 | 3.3kΩ ±5% resistors (0603)               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J19, J20, BUFEN, VCCSD | 4 | Shunt-shorting jumpers Digi-Key S9000-ND |
+| L1 | 0 | Not installed, inductor |
+| R1-R4, R29, R35 | 0 | Not installed, resistors |
+| R12 | 1 | 0Ω ±5% resistor (0402) |
+| R13, R18 | 2 | 0Ω ±5% resistors (0603) |
+| R23 | 1 | 245Ω ±5% resistor (0402) |
+| R24, R25 | 2 | 1.1kΩ ±1% resistors (0402) |
+| R31-R34 | 4 | 3.3kΩ ±5% resistors (0603) |
 
 Note 2: This IC has an exposed pad. It must be solder attached to the circuit board to ensure proper function.
 
 ## Connector Descriptions
 
-| CONNECTOR   | NAME     | DESCRIPTION                       | DC VOLTAGE RANGE   |
-|-------------|----------|-----------------------------------|--------------------|
-| J1, J3      | I, Q     | I/Q baseband input BNC connectors | -                  |
-| J5, J19     | VCCVCO   | V CC to on-board VCO              | 2.7V ~ 3.6V        |
-| J6          | VCC      | Supply voltage                    | 2.7V ~ 3.6V        |
-| J7, J11     | GND      | Ground                            | -                  |
-| J8          | RFOUT    | RF output (SMA)                   | -                  |
-| J10         | -        | Interface connection              | 2.7V ~ 3.6V        |
-| J13         | BUFOUT   | Buffer output (SMA)               | -                  |
-| J14, J15    | LO       | External LO input (SMA)           | -                  |
-| J16, J17    | N.C.     | No connection                     | -                  |
-| J18         | REFL IN  | Reference input (SMA)             | -                  |
-| J20         | LOCK     | Lock signal output                | -                  |
-| -           | BUFEN    | Buffer enable                     | -                  |
-| -           | DCIN     | Bias voltage input                | 1.6V               |
-| -           | EN       | Enable pin input                  | -                  |
-| -           | TUNE_OUT | Tuning voltage output             | -                  |
-| -           | VCCSD    | V CC to sigma-delta modulator     | 2.7V ~ 3.6V        |
+| CONNECTOR | NAME | DESCRIPTION | DC VOLTAGE RANGE |
+| - | - | - | - |
+| J1, J3 | I, Q | I/Q baseband input BNC connectors | - |
+| J5, J19 | VCCVCO | V CC to on-board VCO | 2.7V ~ 3.6V |
+| J6 | VCC | Supply voltage | 2.7V ~ 3.6V |
+| J7, J11 | GND | Ground | - |
+| J8 | RFOUT | RF output (SMA) | - |
+| J10 | - | Interface connection | 2.7V ~ 3.6V |
+| J13 | BUFOUT | Buffer output (SMA) | - |
+| J14, J15 | LO | External LO input (SMA) | - |
+| J16, J17 | N.C. | No connection | - |
+| J18 | REFL IN | Reference input (SMA) | - |
+| J20 | LOCK | Lock signal output | - |
+| - | BUFEN | Buffer enable | - |
+| - | DCIN | Bias voltage input | 1.6V |
+| - | EN | Enable pin input | - |
+| - | TUNE_OUT | Tuning voltage output | - |
+| - | VCCSD | V CC to sigma-delta modulator | 2.7V ~ 3.6V |
 
 Evaluates: MAX2150
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| U1 (Note 2)   |     1 | Wideband I/Q modulator (28 TQFN) Maxim MAX2150ETI+                   |
-| U2            |     1 | VCO Fujitsu VC-3R0A23-0967/1750B                                     |
-| VTUNE_OUT     |     1 | SMAconnectors, PC mount EFJohnson 142-0701-201                       |
-| Y1            |     1 | 20MHz surface-mount crystal CTS Reeves Digi-Key ATS200SM CTX515TR-ND |
-| -             |     1 | PCB: MAX2150 EVALUATION KIT Rev 3                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 (Note 2) | 1 | Wideband I/Q modulator (28 TQFN) Maxim MAX2150ETI+ |
+| U2 | 1 | VCO Fujitsu VC-3R0A23-0967/1750B |
+| VTUNE_OUT | 1 | SMAconnectors, PC mount EFJohnson 142-0701-201 |
+| Y1 | 1 | 20MHz surface-mount crystal CTS Reeves Digi-Key ATS200SM CTX515TR-ND |
+| - | 1 | PCB: MAX2150 EVALUATION KIT Rev 3 |
 
 ## Quick Start
 
@@ -205,11 +205,11 @@ Figure 7. MAX2150 EV Kit Secondary Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                  | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------|-----------------|
-|                 0 | 8/02            | Initial release                                              | -               |
-|                 1 | 11/14           | Updated Quick Start section and added Revision History table | 2, 8            |
-|                 2 | 6/15            | Updated Component List                                       | 2               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/02 | Initial release | - |
+| 1 | 11/14 | Updated Quick Start section and added Revision History table | 2, 8 |
+| 2 | 6/15 | Updated Component List | 2 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-8-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

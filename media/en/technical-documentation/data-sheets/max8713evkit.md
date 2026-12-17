@@ -11,12 +11,12 @@ The MAX8713 EV kit can charge one, two, three, or four series Li+ cells with a c
 
 The MAX8713 evaluation system (EV system) consists of  a  MAX8713 EV kit and the Maxim SMBUSMON2 board. The MAX8713 EV kit includes Windows ® 95-/98/2000-/XP-compatible software to provide a userfriendly interface.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                             |
-|---------------|-------|-----------------------------------------------------------------------------------------|
-| C1            |     1 | 0.1µF ±10%, 50V X7R (1206) ceramic capacitor Murata GRM319R71H104K TDK C3216X7R1H104K   |
-| C2, C6, C8    |     3 | 1µF ±10%, 10V X5R (0603) ceramic capacitors Murata GRM188R61A105K TDK C1608X5R1A105K    |
-| C3, C4, C10   |     3 | 0.01µF ±10%, 50V X7R (0603) ceramic capacitors Murata GRM188R71H103K TDK C1608X7R1H103K |
-| C5, C11       |     2 | 22µF ±20%, 25V X5R (1812) ceramic capacitors TDK C4532X5R1E226M                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 50V X7R (1206) ceramic capacitor Murata GRM319R71H104K TDK C3216X7R1H104K |
+| C2, C6, C8 | 3 | 1µF ±10%, 10V X5R (0603) ceramic capacitors Murata GRM188R61A105K TDK C1608X5R1A105K |
+| C3, C4, C10 | 3 | 0.01µF ±10%, 50V X7R (0603) ceramic capacitors Murata GRM188R71H103K TDK C1608X7R1H103K |
+| C5, C11 | 2 | 22µF ±20%, 25V X5R (1812) ceramic capacitors TDK C4532X5R1E226M |
 
 SMBus is a trademark of Intel Corp.
 
@@ -38,23 +38,23 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE             | IC PACKAGE   | SMBus INTERFACE TYPE   |
-|--------------|------------------------|--------------|------------------------|
-| 0°C to +70°C | 24 Thin QFN, 4mm x 4mm | Not included | MAX8713EVKIT           |
-| 0°C to +70°C | 24 Thin QFN, 4mm x 4mm | SMBUSMON2    | MAX8713EVSYS           |
+| PART | TEMP RANGE | IC PACKAGE | SMBus INTERFACE TYPE |
+| - | - | - | - |
+| 0°C to +70°C | 24 Thin QFN, 4mm x 4mm | Not included | MAX8713EVKIT |
+| 0°C to +70°C | 24 Thin QFN, 4mm x 4mm | SMBUSMON2 | MAX8713EVSYS |
 
 Note: The MAX8713 EV kit software is provided with the MAX8713EVKIT. However, to use the software, the SMBUSMON2 board is required to interface the EV kit to the computer.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                     |
-|---------------|-------|-------------------------------------------------------------------------------------------------|
-| C7, C9        |     2 | 0.1µF ±10%, 25V X7R (0603) ceramic capacitors Murata GRM188R71E104K TDK C1608X7R1E104K          |
-| C12, C13, C14 |     0 | Not installed, 0603                                                                             |
-| D1            |     1 | Schottky diode, 3A, 40V SMA Central Semiconductor CMSH3-40MA Diodes Inc. B340A                  |
-| D2, D3        |     2 | Diodes, 1N4148-type, SOD-123 Diodes Inc. 1N4148W Fairchild Semiconductor MMSD4148               |
-| J1            |     1 | 2 x 10 right-angle female receptacle                                                            |
-| J2            |     1 | Smart-battery header assembly, right angle, keyless, 5 position TYCO Electronics (AMP) 787441-1 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C7, C9 | 2 | 0.1µF ±10%, 25V X7R (0603) ceramic capacitors Murata GRM188R71E104K TDK C1608X7R1E104K |
+| C12, C13, C14 | 0 | Not installed, 0603 |
+| D1 | 1 | Schottky diode, 3A, 40V SMA Central Semiconductor CMSH3-40MA Diodes Inc. B340A |
+| D2, D3 | 2 | Diodes, 1N4148-type, SOD-123 Diodes Inc. 1N4148W Fairchild Semiconductor MMSD4148 |
+| J1 | 1 | 2 x 10 right-angle female receptacle |
+| J2 | 1 | Smart-battery header assembly, right angle, keyless, 5 position TYCO Electronics (AMP) 787441-1 |
 
 Maxim Integrated Products
 
@@ -64,17 +64,17 @@ Maxim Integrated Products
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                    |
-|---------------|-------|------------------------------------------------------------------------------------------------|
-| L1            |     1 | 22µH, 2.6A, 75m Ω inductor Sumida CDRH8D43-220NC                                               |
-| N1A, N1B      |     2 | MOSFETs, dual n-channel, 7.5A, 30V, 8-pin SO Fairchild Semiconductor FDS6990A                  |
-| R1            |     1 | 10k Ω ±5% (0603) resistor                                                                      |
-| R2            |     1 | 33 Ω ±5% (0603) resistor                                                                       |
-| R3            |     1 | 100k Ω ±5% (0603) resistor                                                                     |
-| R4            |     1 | 0.04 Ω ±1%, 0.5W (2010) sense resistor Vishay Dale WSL2010 0.040 1.0% IRC LRC-LR2010-01-R040-F |
-| R5-R8         |     0 | Not installed, 0603                                                                            |
-| U1            |     1 | MAX8713ETG, 24-pin, 4mm x 4mm, thin QFN                                                        |
-| None          |     1 | PC board MAX8713 EV kit                                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 22µH, 2.6A, 75m Ω inductor Sumida CDRH8D43-220NC |
+| N1A, N1B | 2 | MOSFETs, dual n-channel, 7.5A, 30V, 8-pin SO Fairchild Semiconductor FDS6990A |
+| R1 | 1 | 10k Ω ±5% (0603) resistor |
+| R2 | 1 | 33 Ω ±5% (0603) resistor |
+| R3 | 1 | 100k Ω ±5% (0603) resistor |
+| R4 | 1 | 0.04 Ω ±1%, 0.5W (2010) sense resistor Vishay Dale WSL2010 0.040 1.0% IRC LRC-LR2010-01-R040-F |
+| R5-R8 | 0 | Not installed, 0603 |
+| U1 | 1 | MAX8713ETG, 24-pin, 4mm x 4mm, thin QFN |
+| None | 1 | PC board MAX8713 EV kit |
 
 ## Quick Start
 
@@ -150,16 +150,16 @@ To evaluate the MAX8713 with an input voltage greater than 25V (up to 28V), capa
 
 ## Component Suppliers
 
-| SUPPLIER                          | PHONE        | FAX          | WEBSITE               |
-|-----------------------------------|--------------|--------------|-----------------------|
-| Central Semiconductor             | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Diodes Inc.                       | 805-446-4800 | 805-446-4850 | www.diodes.com        |
-| Fairchild Semiconductor           | 888-522-5372 | -            | www.fairchildsemi.com |
-| International Resistive Co. (IRC) | 361-992-7900 | 361-992-3377 | www.irctt.com         |
-| Murata                            | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Sumida                            | 847-545-6700 | 847-545-6720 | www.sumida.com        |
-| TDK                               | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Vishay Dale                       | 402-564-3131 | 402-563-6296 | www.vishay.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Diodes Inc. | 805-446-4800 | 805-446-4850 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | - | www.fairchildsemi.com |
+| International Resistive Co. (IRC) | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Sumida | 847-545-6700 | 847-545-6720 | www.sumida.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Vishay Dale | 402-564-3131 | 402-563-6296 | www.vishay.com |
 
 Note: Indicate you are using the MAX8713 when contacting these manufacturers.
 

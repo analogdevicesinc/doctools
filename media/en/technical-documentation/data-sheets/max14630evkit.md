@@ -7,24 +7,24 @@ The MAX14630 evaluation kit (EV kit) is a fully assembled and tested circuit boa
 
 ## Component List
 
-| DESIGNATION   | QTY   | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| C1-C3         | 3     | 47µF ±10%, 10V X5R ceramic capacitors (1210) Murata GRM32ER61A476K |
-| C4            | 1     | 0.1µF ±10%, 10V X7R ceramic capacitor (0603) AVX 0603ZC104KAT      |
-| C5, C6        | 2     | 1µF, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K          |
-| H5-H8         | 4 4   | 6-32 steel screws, 5/16in long 6-32 FF aluminum spacers, 1/2in     |
-| J1            | 1     | USB type-A, right-angle receptacle Molex 67643-3911                |
-| J2            | 1     | USB type-B, right-angle receptacle Molex 67068-9000                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C3 | 3 | 47µF ±10%, 10V X5R ceramic capacitors (1210) Murata GRM32ER61A476K |
+| C4 | 1 | 0.1µF ±10%, 10V X7R ceramic capacitor (0603) AVX 0603ZC104KAT |
+| C5, C6 | 2 | 1µF, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K |
+| H5-H8 | 4 4 | 6-32 steel screws, 5/16in long 6-32 FF aluminum spacers, 1/2in |
+| J1 | 1 | USB type-A, right-angle receptacle Molex 67643-3911 |
+| J2 | 1 | USB type-B, right-angle receptacle Molex 67068-9000 |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corporation                        | 843-946-0238 | www.avx.com                 |
-| Lite-On, Inc.                          | 408-946-4873 | www.us.liteon.com           |
-| Molex                                  | 800-786-6539 | www.molex.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avx.com |
+| Lite-On, Inc. | 408-946-4873 | www.us.liteon.com |
+| Molex | 800-786-6539 | www.molex.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX14630 when contacting these component suppliers.
 
@@ -37,20 +37,20 @@ Evaluates: MAX14630/MAX14632
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                      |
-|---------------|-------|--------------------------------------------------------------------------------------------------|
-| J3            |     1 | 3-pin header, 0.1in centers                                                                      |
-| JP1, JP2      |     2 | 2-pin headers, 0.1in centers                                                                     |
-| LED1          |     1 | Red LED (0805) Lite-On LTST-C170CKT                                                              |
-| R1            |     1 | 1kΩ ±1% resistor (0805)                                                                          |
-| R2            |     1 | 100kΩ ±1% resistor (0805)                                                                        |
-| R3            |     1 | Not installed, 0Ω resistor (0805)                                                                |
-| TP1, TP3, TP5 |     0 | Red test points                                                                                  |
-| TP2, TP4, TP6 |     3 | Black test points                                                                                |
-| TP7           |     1 | White test point                                                                                 |
-| U1*           |     1 | USB charger adapter emulator for dedicated chargers (5 TSOT) Maxim MAX14630EZK+ (Top Mark: ADSM) |
-| -             |     3 | Shunts                                                                                           |
-| -             |     1 | PCB: MAX14630 EVALUATION KIT                                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J3 | 1 | 3-pin header, 0.1in centers |
+| JP1, JP2 | 2 | 2-pin headers, 0.1in centers |
+| LED1 | 1 | Red LED (0805) Lite-On LTST-C170CKT |
+| R1 | 1 | 1kΩ ±1% resistor (0805) |
+| R2 | 1 | 100kΩ ±1% resistor (0805) |
+| R3 | 1 | Not installed, 0Ω resistor (0805) |
+| TP1, TP3, TP5 | 0 | Red test points |
+| TP2, TP4, TP6 | 3 | Black test points |
+| TP7 | 1 | White test point |
+| U1* | 1 | USB charger adapter emulator for dedicated chargers (5 TSOT) Maxim MAX14630EZK+ (Top Mark: ADSM) |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX14630 EVALUATION KIT |
 
 <!-- image -->
 
@@ -102,16 +102,16 @@ The EV kit features a jumper to change the MAX14630 between  Autodetection  2A  
 
 Table 1. Jumper Settings (J3, JP1, JP2)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                               |
-|----------|------------------|-----------------------------------------------------------|
-|          | 1-2              | Power is supplied at V EXT .                              |
-|          | 2-3*             | Power is supplied through the USB type-B receptacle (J2). |
-|          | Open*            | Reservoir capacitors are unconnected from V BUS .         |
-|          | 1-2              | Reservoir capacitors are connected to V BUS .             |
-|          | Open             | Places the MAX14630 in SS 2A mode.                        |
-|          | 1-2*             | Places the MAX14630 in Autodetection 2A mode.             |
-|          | Open             | Places the MAX14632 in Autodetection 2A mode.             |
-|          | 1-2              | Places the MAX14632 in Autodetection 1A mode.             |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+|  | 1-2 | Power is supplied at V EXT . |
+|  | 2-3* | Power is supplied through the USB type-B receptacle (J2). |
+|  | Open* | Reservoir capacitors are unconnected from V BUS . |
+|  | 1-2 | Reservoir capacitors are connected to V BUS . |
+|  | Open | Places the MAX14630 in SS 2A mode. |
+|  | 1-2* | Places the MAX14630 in Autodetection 2A mode. |
+|  | Open | Places the MAX14632 in Autodetection 2A mode. |
+|  | 1-2 | Places the MAX14632 in Autodetection 1A mode. |
 
 │
 
@@ -139,17 +139,17 @@ Figure 5. MAX14630 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14630EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-8-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

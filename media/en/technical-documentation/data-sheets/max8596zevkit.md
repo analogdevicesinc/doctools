@@ -26,39 +26,39 @@ The MAX8596Z EV kit comes configured for driving 6 white surface-mount LEDs; how
 
 ## Ordering Information
 
-| PART          | TEMP RANGE   | IC PACKAGE         |
-|---------------|--------------|--------------------|
-| MAX8596ZEVKIT | 0°C to 70°C  | 8 TDFN (3mm x 3mm) |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX8596ZEVKIT | 0°C to 70°C | 8 TDFN (3mm x 3mm) |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                    |
-|---------------|-------|------------------------------------------------|
-| D5-D10        |     6 | White LEDs Nichia NSCW215T                     |
-| JU1           |     1 | 2-pin header                                   |
-| L1            |     1 | 22µH, 250mA inductor (1210) Murata LQH32CN220K |
-| R1            |     1 | 13 Ω ± 1% resistor (0603)                      |
-| R2            |     1 | 100k Ω ± 5% resistor (0603)                    |
-| R3            |     0 | Not installed, resistor (0402)                 |
-| U1            |     1 | MAX8596ZETA (8-pin TDFN with EP 3mm x 3mm)     |
-| None          |     1 | Shunt (JU1)                                    |
-| None          |     1 | MAX8596Z EV kit board                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D5-D10 | 6 | White LEDs Nichia NSCW215T |
+| JU1 | 1 | 2-pin header |
+| L1 | 1 | 22µH, 250mA inductor (1210) Murata LQH32CN220K |
+| R1 | 1 | 13 Ω ± 1% resistor (0603) |
+| R2 | 1 | 100k Ω ± 5% resistor (0603) |
+| R3 | 0 | Not installed, resistor (0402) |
+| U1 | 1 | MAX8596ZETA (8-pin TDFN with EP 3mm x 3mm) |
+| None | 1 | Shunt (JU1) |
+| None | 1 | MAX8596Z EV kit board |
 
 ## Part Selection Table
 
-| PART        | TEMPERATURE DERATING   |
-|-------------|------------------------|
-| MAX8596ZETA | Yes                    |
-| MAX8595ZETA | No                     |
+| PART | TEMPERATURE DERATING |
+| - | - |
+| MAX8596ZETA | Yes |
+| MAX8595ZETA | No |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| C1            |     1 | 2.2µF, 6.3V, ± 20% X7R ceramic capacitor (0603) Taiyo Yuden JMK107BJ225MA |
-| C2            |     1 | 0.1µF, 50V, ± 10% X7R ceramic capacitor (0603) Murata GRM188R71H104K      |
-| C3            |     1 | 0.1µF, 16V, ± 10% X7R ceramic capacitor (0402) Murata GRM155R71C104K      |
-| C4            |     0 | Not installed, capacitor (0402)                                           |
-| D1            |     1 | 200mA, 40V Schottky diode (SOD523) Central Semiconductor CMOSH-4E         |
-| D2, D3, D4    |     0 | Not installed white LEDs Nichia NSCW215T Recommended                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 2.2µF, 6.3V, ± 20% X7R ceramic capacitor (0603) Taiyo Yuden JMK107BJ225MA |
+| C2 | 1 | 0.1µF, 50V, ± 10% X7R ceramic capacitor (0603) Murata GRM188R71H104K |
+| C3 | 1 | 0.1µF, 16V, ± 10% X7R ceramic capacitor (0402) Murata GRM155R71C104K |
+| C4 | 0 | Not installed, capacitor (0402) |
+| D1 | 1 | 200mA, 40V Schottky diode (SOD523) Central Semiconductor CMOSH-4E |
+| D2, D3, D4 | 0 | Not installed white LEDs Nichia NSCW215T Recommended |
 
 ## MAXIM
 
@@ -97,12 +97,12 @@ Pullup resistor R2 and jumper JU1 are provided so the EV kit can be used without
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE             |
-|-----------------------|--------------|--------------|---------------------|
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
 | Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
-| Murata                | 770-436-1300 | 770-436-3030 | www.murata.com      |
-| Nichia                | 248-352-6575 | -            | www.nichia.com      |
-| Taiyo Yuden           | 800-348-2496 | 847-925-0899 | www.t-yuden.com     |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Nichia | 248-352-6575 | - | www.nichia.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
 
 Note: Indicate that you are using the MAX8596Z when contacting these component suppliers.
 
@@ -134,10 +134,10 @@ Figure 1. MAX8596Z EV Kit Schematic Diagram
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| SHUNT LOCATION   | CTRL PIN CONNECTIONS                                                                        | EV KIT LED FUNCTION                             |
-|------------------|---------------------------------------------------------------------------------------------|-------------------------------------------------|
-| Installed        | Connected to VIN through resistor R2.                                                       | White LEDs illuminate with maximum brightness.  |
-| Not Installed    | Connect an external analog signal or a 200Hz to 200kHz PWM signal to the CTRL PC board pad. | LED brightness is controlled by the CTRL input. |
+| SHUNT LOCATION | CTRL PIN CONNECTIONS | EV KIT LED FUNCTION |
+| - | - | - |
+| Installed | Connected to VIN through resistor R2. | White LEDs illuminate with maximum brightness. |
+| Not Installed | Connect an external analog signal or a 200Hz to 200kHz PWM signal to the CTRL PC board pad. | LED brightness is controlled by the CTRL input. |
 
 ## MAX8596Z Evaluation Kit
 

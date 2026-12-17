@@ -3,17 +3,17 @@
 
 The MAX9921 evaluation kit (EV kit) is a fully assembled and tested PCB that demonstrates the capabilities of the MAX9921 dual 2-wire Hall-effect sensor interface with  diagnostics capability. The EV kit comes with the MAX9921AUB+ installed.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| C1, C3        |     2 | 0.01µF ± 10%, 100V X7R ceramic capacitors (0603) TDK C1608X7R2A103K |
-| C2, C4        |     0 | Not installed, capacitors                                           |
-| C5, C6, C7    |     3 | 0.1µF ± 10%, 100V X7R ceramic capacitors (0805) TDK C2012X7R2A104K  |
-| C8            |     1 | 1µF ± 10%, 25V X5R ceramic capacitor (0805) TDK C2012X5R1E105K      |
-| C9            |     1 | 2.2µF ± 10%, 100V X5R ceramic capacitor (1812) TDK C4532X7R2A225K   |
-| D1            |     1 | 100V, 200mA diode (SOD123) Central CMHD4448                         |
-| D2, D3        |     2 | Green LEDs (0603)                                                   |
-| D4            |     1 | Red LED (0603)                                                      |
-| J1            |     0 | Not installed                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 0.01µF ± 10%, 100V X7R ceramic capacitors (0603) TDK C1608X7R2A103K |
+| C2, C4 | 0 | Not installed, capacitors |
+| C5, C6, C7 | 3 | 0.1µF ± 10%, 100V X7R ceramic capacitors (0805) TDK C2012X7R2A104K |
+| C8 | 1 | 1µF ± 10%, 25V X5R ceramic capacitor (0805) TDK C2012X5R1E105K |
+| C9 | 1 | 2.2µF ± 10%, 100V X5R ceramic capacitor (1812) TDK C4532X7R2A225K |
+| D1 | 1 | 100V, 200mA diode (SOD123) Central CMHD4448 |
+| D2, D3 | 2 | Green LEDs (0603) |
+| D4 | 1 | Red LED (0603) |
+| J1 | 0 | Not installed |
 
 <!-- image -->
 
@@ -27,33 +27,33 @@ The MAX9921 evaluation kit (EV kit) is a fully assembled and tested PCB that dem
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9921EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| JU1, JU2      |     2 | 5-pin, 4-way headers                                                |
-| JU3-JU7       |     5 | 2-pin headers                                                       |
-| R1            |     1 | 63.4k Ω ± 1% resistor (0603)                                        |
-| R2-R5         |     4 | 100k Ω ± 5% resistors (0603)                                        |
-| R6, R7, R8    |     3 | 240 Ω ± 5% resistors (0603)                                         |
-| S1, S2        |     2 | Hall-effect switches Allegro A1140EUA                               |
-| S3, S4        |     0 | Not installed, switches                                             |
-| U1            |     1 | Automotive Hall-effect interface (10 µMAX ® ) Maxim MAX9921AUB+     |
-| U2            |     1 | Automotive micropower linear regulator (6 TDFN) Maxim MAX6765TTLD2+ |
-| U3            |     1 | Triple-buffer gate (8 TSSOP)                                        |
-| -             |     7 | Shunts                                                              |
-| -             |     1 | PCB: MAX9921 Evaluation Kit+                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2 | 2 | 5-pin, 4-way headers |
+| JU3-JU7 | 5 | 2-pin headers |
+| R1 | 1 | 63.4k Ω ± 1% resistor (0603) |
+| R2-R5 | 4 | 100k Ω ± 5% resistors (0603) |
+| R6, R7, R8 | 3 | 240 Ω ± 5% resistors (0603) |
+| S1, S2 | 2 | Hall-effect switches Allegro A1140EUA |
+| S3, S4 | 0 | Not installed, switches |
+| U1 | 1 | Automotive Hall-effect interface (10 µMAX ® ) Maxim MAX9921AUB+ |
+| U2 | 1 | Automotive micropower linear regulator (6 TDFN) Maxim MAX6765TTLD2+ |
+| U3 | 1 | Triple-buffer gate (8 TSSOP) |
+| - | 7 | Shunts |
+| - | 1 | PCB: MAX9921 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                    | PHONE        | WEBSITE               |
-|-----------------------------|--------------|-----------------------|
-| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com   |
-| TDK Corp.                   | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9921 when contacting these component suppliers.
 
@@ -98,22 +98,22 @@ The MAX9921 EV kit has two Hall-effect sensors (A1140EUA). JU1 and JU2 provide a
 
 ## Table 1. MAX9921 EV KIT Jumper Descriptions (JU1-JU7)
 
-| JUMPER   | POSITION   | DESCRIPTION                                             |
-|----------|------------|---------------------------------------------------------|
-| JU1, JU2 | 1-2        | Emulates Hall input shorted to battery                  |
-| JU1, JU2 | 1-3*       | Demonstrates normal operation with on-board Hall sensor |
-| JU1, JU2 | 1-4        | Emulates Hall input shorted to GND                      |
-| JU1, JU2 | 1-5        | Evaluates other Hall sensors                            |
-| JU1, JU2 | Open       | Emulates the open-circuit failure                       |
-| JU3      | 1-2* Open  | Outputs enabled Outputs disabled                        |
-| JU4      | 1-2        | Outputs reflect diagnostic information                  |
-| JU4      | Open*      | Outputs reflect Hall sensor information                 |
-| JU5      | 1-2*       | OUT1 with 100k Ω pullup                                 |
-| JU5      | Open       | OUT1 without pullup                                     |
-| JU6      | 1-2*       | OUT2 with 100k Ω pullup                                 |
-| JU6      | Open       | OUT2 without pullup                                     |
-| JU7      | 1-2*       | ERR with 100k Ω pullup                                  |
-| JU7      | Open       | ERR without pullup                                      |
+| JUMPER | POSITION | DESCRIPTION |
+| - | - | - |
+| JU1, JU2 | 1-2 | Emulates Hall input shorted to battery |
+| JU1, JU2 | 1-3* | Demonstrates normal operation with on-board Hall sensor |
+| JU1, JU2 | 1-4 | Emulates Hall input shorted to GND |
+| JU1, JU2 | 1-5 | Evaluates other Hall sensors |
+| JU1, JU2 | Open | Emulates the open-circuit failure |
+| JU3 | 1-2* Open | Outputs enabled Outputs disabled |
+| JU4 | 1-2 | Outputs reflect diagnostic information |
+| JU4 | Open* | Outputs reflect Hall sensor information |
+| JU5 | 1-2* | OUT1 with 100k Ω pullup |
+| JU5 | Open | OUT1 without pullup |
+| JU6 | 1-2* | OUT2 with 100k Ω pullup |
+| JU6 | Open | OUT2 without pullup |
+| JU7 | 1-2* | ERR with 100k Ω pullup |
+| JU7 | Open | ERR without pullup |
 
 ## DIAG and OE Configuration
 

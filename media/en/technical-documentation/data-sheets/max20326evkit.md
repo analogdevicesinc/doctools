@@ -54,27 +54,27 @@ The  MAX20326  EV  kit  provides  a  convenient  way  to evaluate  the  MAX20326
 
 Table 1. Default Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION             |
-|----------|------------------|-------------------------|
-| JU1      | Installed        | Connects R1 to VL       |
-| JU1      | Not installed*   | No connection to VL     |
-| JU2      | Installed        | Connects R2 to VL       |
-| JU2      | Not installed*   | No connection to VL     |
-| JU3      | Installed        | Connects R1 to VCC      |
-| JU3      | Not installed*   | No connection to VCC    |
-| JU4      | Installed        | Connects R2 to VCC      |
-| JU4      | Not installed*   | No connection to VCC    |
-| JU5      | Installed*       | Connects TP1 to IOVCCA  |
-| JU5      | Not installed    | No connection to IOVCCA |
-| JU6      | Installed*       | Connects TP3 to IOVCCB  |
-| JU6      | Not installed    | No connection to IOVCCB |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Installed | Connects R1 to VL |
+| JU1 | Not installed* | No connection to VL |
+| JU2 | Installed | Connects R2 to VL |
+| JU2 | Not installed* | No connection to VL |
+| JU3 | Installed | Connects R1 to VCC |
+| JU3 | Not installed* | No connection to VCC |
+| JU4 | Installed | Connects R2 to VCC |
+| JU4 | Not installed* | No connection to VCC |
+| JU5 | Installed* | Connects TP1 to IOVCCA |
+| JU5 | Not installed | No connection to IOVCCA |
+| JU6 | Installed* | Connects TP3 to IOVCCB |
+| JU6 | Not installed | No connection to IOVCCB |
 
 *Default position.
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20326EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -89,18 +89,18 @@ Evaluates: MAX20326
 
 ## MAX20326 EV Kit Bill of Materials
 
-| DESIGNATOR    | DNI/DNP*   |   QTY | VALUE               | MFG PART #          | MFG.                       | DESCRIPTION                                                                                                              |
-|---------------|------------|-------|---------------------|---------------------|----------------------------|--------------------------------------------------------------------------------------------------------------------------|
-| C1            | -          |     1 | 1UF                 | GRM188R60J105KA01   | MURATA                     | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 6.3V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R;              |
-| C2, C3        | DNP        |     0 | OPEN                | N/A                 | N/A                        | PACKAGE OUTLINE 0805 NON-POLAR CAPACITOR                                                                                 |
-| JU1-JU6       | -          |     6 | PEC02SAAN           | PEC02SAAN           | SULLINS                    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                                |
-| R1, R2        | DNP        |     0 | OPEN                | N/A                 | N/A                        | PACKAGE OUTLINE 0805 RESISTOR                                                                                            |
-| SU1-SU6       | -          |     6 | STC02SYAN           | STC02SYAN           | SULLINS ELECTRONIC S CORP. | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL  |
-| TP1, TP3      | -          |     2 | N/A                 | 5013                | KEYSTONE                   | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| TP2, TP4, TP6 | -          |     3 | N/A                 | 5011                | KEYSTONE                   | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |
-| TP5, TP7      | -          |     2 | N/A                 | 5010                | KEYSTONE                   | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE;                                                                       |
-| U1            | -          |     1 | -                   | MAX20326            | MAXIM                      | EVKIT PART-IC; DUAL PRECISION BUS ACCELERATOR; DFNFC 1.2MM X 1.2MM X 0.60MM                                              |
-| -             | -          |     1 | PCB: MAX20326 EVKIT | PCB: MAX20326 EVKIT | MAXIM                      | PCB: MAX20326                                                                                                            |
+| DESIGNATOR | DNI/DNP* | QTY | VALUE | MFG PART # | MFG. | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| C1 | - | 1 | 1UF | GRM188R60J105KA01 | MURATA | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 6.3V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R; |
+| C2, C3 | DNP | 0 | OPEN | N/A | N/A | PACKAGE OUTLINE 0805 NON-POLAR CAPACITOR |
+| JU1-JU6 | - | 6 | PEC02SAAN | PEC02SAAN | SULLINS | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| R1, R2 | DNP | 0 | OPEN | N/A | N/A | PACKAGE OUTLINE 0805 RESISTOR |
+| SU1-SU6 | - | 6 | STC02SYAN | STC02SYAN | SULLINS ELECTRONIC S CORP. | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
+| TP1, TP3 | - | 2 | N/A | 5013 | KEYSTONE | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| TP2, TP4, TP6 | - | 3 | N/A | 5011 | KEYSTONE | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| TP5, TP7 | - | 2 | N/A | 5010 | KEYSTONE | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; |
+| U1 | - | 1 | - | MAX20326 | MAXIM | EVKIT PART-IC; DUAL PRECISION BUS ACCELERATOR; DFNFC 1.2MM X 1.2MM X 0.60MM |
+| - | - | 1 | PCB: MAX20326 EVKIT | PCB: MAX20326 EVKIT | MAXIM | PCB: MAX20326 |
 
 TOTAL
 
@@ -134,9 +134,9 @@ MAX20326 EV Kit PCB Layout -Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/17            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

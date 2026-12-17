@@ -56,32 +56,32 @@ Throughout this data sheet, all pin names refer to both transceivers on the ADBM
 
 ## TABLE OF CONTENTS
 
-| Features................................................................ Applications........................................................... Typical Application Circuit......................................1 General Description...............................................1 Functional Block Diagram......................................3 Specifications........................................................   | 1 1                                                                                                                                                                                       | Receiver Common-Mode Bias......................... SPI Configuration.............................................19 Setting Clock Phase and Polarity ....................19               | 19                                                                                                                                                                                        |
-|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|                                                                                                                                                                                                                                                                                                                                                                                                                                  |                                                                                                                                                                                           | Transceiver Modes...........................................19                                                                                                                            |                                                                                                                                                                                           |
-|                                                                                                                                                                                                                                                                                                                                                                                                                                  |                                                                                                                                                                                           | isoSPI State Diagram.......................................20                                                                                                                             |                                                                                                                                                                                           |
-|                                                                                                                                                                                                                                                                                                                                                                                                                                  | 4                                                                                                                                                                                         | Power Supplies................................................                                                                                                                            | 20                                                                                                                                                                                        |
-| Power-Supply Specifications..............................4                                                                                                                                                                                                                                                                                                                                                                       |                                                                                                                                                                                           | Supply Current.................................................                                                                                                                           | 20                                                                                                                                                                                        |
-| LPCM Timeout Specifications............................                                                                                                                                                                                                                                                                                                                                                                          | 4                                                                                                                                                                                         | Idle Mode and Wake-Up Detection..................                                                                                                                                         | 21                                                                                                                                                                                        |
-| XCVRMD and PHAPOL Pin Specifications........5                                                                                                                                                                                                                                                                                                                                                                                    |                                                                                                                                                                                           | WAKE Pin.........................................................21                                                                                                                       |                                                                                                                                                                                           |
-| INTR and WAKE Pin Specifications...................5                                                                                                                                                                                                                                                                                                                                                                             |                                                                                                                                                                                           | Multidrop...........................................................21                                                                                                                    |                                                                                                                                                                                           |
-| Digital Pins DC Specifications............................5                                                                                                                                                                                                                                                                                                                                                                      |                                                                                                                                                                                           | LPCM Timeout Monitor....................................                                                                                                                                  | 23                                                                                                                                                                                        |
-| isoSPI DC Specifications....................................6                                                                                                                                                                                                                                                                                                                                                                    |                                                                                                                                                                                           | LPCM RTO (Resistor Timeout) Pin..................                                                                                                                                         | 23                                                                                                                                                                                        |
-| isoSPI Idle/Wake-Up Specifications...................6                                                                                                                                                                                                                                                                                                                                                                           |                                                                                                                                                                                           | LPCM INTR Pin................................................23                                                                                                                           |                                                                                                                                                                                           |
-| Timing Specifications.........................................                                                                                                                                                                                                                                                                                                                                                                   | 6                                                                                                                                                                                         | LPCM Heartbeat Messages.............................24                                                                                                                                    |                                                                                                                                                                                           |
-| Absolute Maximum Ratings...................................8                                                                                                                                                                                                                                                                                                                                                                     |                                                                                                                                                                                           | LPCM Expanded State Diagram......................24                                                                                                                                       |                                                                                                                                                                                           |
-| Thermal Resistance ..........................................                                                                                                                                                                                                                                                                                                                                                                    | 8                                                                                                                                                                                         | LPCM Supply Current Consumption................24                                                                                                                                         |                                                                                                                                                                                           |
-| Electrostatic Discharge (ESD) Ratings...............8                                                                                                                                                                                                                                                                                                                                                                            |                                                                                                                                                                                           | SPI Pins During LPCM.....................................25                                                                                                                               |                                                                                                                                                                                           |
-| ESD Caution.......................................................8                                                                                                                                                                                                                                                                                                                                                              |                                                                                                                                                                                           | Applications Information......................................                                                                                                                            | 26                                                                                                                                                                                        |
-| Pin Configurations and Function Descriptions.......9                                                                                                                                                                                                                                                                                                                                                                             |                                                                                                                                                                                           | Software Layer.................................................26                                                                                                                         |                                                                                                                                                                                           |
-| Typical Performance Characteristics...................                                                                                                                                                                                                                                                                                                                                                                           | 11                                                                                                                                                                                        | Outline Dimensions.............................................                                                                                                                           | 27                                                                                                                                                                                        |
-| Theory of Operation.............................................16                                                                                                                                                                                                                                                                                                                                                               |                                                                                                                                                                                           | Ordering Guide.................................................28                                                                                                                         |                                                                                                                                                                                           |
-| isoSPI Pulse Detail...........................................16                                                                                                                                                                                                                                                                                                                                                                 |                                                                                                                                                                                           | Evaluation Boards............................................28                                                                                                                           |                                                                                                                                                                                           |
-| isoSPI Pulse Specifications..............................17                                                                                                                                                                                                                                                                                                                                                                      |                                                                                                                                                                                           | Automotive Products........................................28                                                                                                                             |                                                                                                                                                                                           |
-| isoSPI Interaction and Timing..........................                                                                                                                                                                                                                                                                                                                                                                          | 17                                                                                                                                                                                        |                                                                                                                                                                                           |                                                                                                                                                                                           |
-| REVISION HISTORY                                                                                                                                                                                                                                                                                                                                                                                                                 |                                                                                                                                                                                           |                                                                                                                                                                                           |                                                                                                                                                                                           |
-| 7/2024-Rev. A to Rev. B                                                                                                                                                                                                                                                                                                                                                                                                          |                                                                                                                                                                                           |                                                                                                                                                                                           |                                                                                                                                                                                           |
-| Changes to Ordering Guide...........................................................................................................................28 1/2024-Revision A: Initial Version                                                                                                                                                                                                                                        | Changes to Ordering Guide...........................................................................................................................28 1/2024-Revision A: Initial Version | Changes to Ordering Guide...........................................................................................................................28 1/2024-Revision A: Initial Version | Changes to Ordering Guide...........................................................................................................................28 1/2024-Revision A: Initial Version |
+| Features................................................................ Applications........................................................... Typical Application Circuit......................................1 General Description...............................................1 Functional Block Diagram......................................3 Specifications........................................................ | 1 1 | Receiver Common-Mode Bias......................... SPI Configuration.............................................19 Setting Clock Phase and Polarity ....................19 | 19 |
+| - | - | - | - |
+|  |  | Transceiver Modes...........................................19 |  |
+|  |  | isoSPI State Diagram.......................................20 |  |
+|  | 4 | Power Supplies................................................ | 20 |
+| Power-Supply Specifications..............................4 |  | Supply Current................................................. | 20 |
+| LPCM Timeout Specifications............................ | 4 | Idle Mode and Wake-Up Detection.................. | 21 |
+| XCVRMD and PHAPOL Pin Specifications........5 |  | WAKE Pin.........................................................21 |  |
+| INTR and WAKE Pin Specifications...................5 |  | Multidrop...........................................................21 |  |
+| Digital Pins DC Specifications............................5 |  | LPCM Timeout Monitor.................................... | 23 |
+| isoSPI DC Specifications....................................6 |  | LPCM RTO (Resistor Timeout) Pin.................. | 23 |
+| isoSPI Idle/Wake-Up Specifications...................6 |  | LPCM INTR Pin................................................23 |  |
+| Timing Specifications......................................... | 6 | LPCM Heartbeat Messages.............................24 |  |
+| Absolute Maximum Ratings...................................8 |  | LPCM Expanded State Diagram......................24 |  |
+| Thermal Resistance .......................................... | 8 | LPCM Supply Current Consumption................24 |  |
+| Electrostatic Discharge (ESD) Ratings...............8 |  | SPI Pins During LPCM.....................................25 |  |
+| ESD Caution.......................................................8 |  | Applications Information...................................... | 26 |
+| Pin Configurations and Function Descriptions.......9 |  | Software Layer.................................................26 |  |
+| Typical Performance Characteristics................... | 11 | Outline Dimensions............................................. | 27 |
+| Theory of Operation.............................................16 |  | Ordering Guide.................................................28 |  |
+| isoSPI Pulse Detail...........................................16 |  | Evaluation Boards............................................28 |  |
+| isoSPI Pulse Specifications..............................17 |  | Automotive Products........................................28 |  |
+| isoSPI Interaction and Timing.......................... | 17 |  |  |
+| REVISION HISTORY |  |  |  |
+| 7/2024-Rev. A to Rev. B |  |  |  |
+| Changes to Ordering Guide...........................................................................................................................28 1/2024-Revision A: Initial Version | Changes to Ordering Guide...........................................................................................................................28 1/2024-Revision A: Initial Version | Changes to Ordering Guide...........................................................................................................................28 1/2024-Revision A: Initial Version | Changes to Ordering Guide...........................................................................................................................28 1/2024-Revision A: Initial Version |
 
 ...........................................................................................................................................................................
 
@@ -99,26 +99,26 @@ Operating junction temperature (T J ) = -40°C to +125°C, V DDS = 3 V, V DD = V
 
 Table 1. Power-Supply Specifications
 
-| Parameter       | Symbol             | Test Conditions/Comments                                 | Min   | Typ   | Max   | Unit   |
-|-----------------|--------------------|----------------------------------------------------------|-------|-------|-------|--------|
-| OPERATING RANGE |                    |                                                          |       |       |       |        |
-| VDD             | V DD               |                                                          | 3.0   |       | 5.5   | V      |
-| VDDS            | V DDS              |                                                          | 1.7   |       | 5.5   | V      |
-| VP              | V P                | LPCM mode, V DD = 0 V                                    | 6     |       | 30    | V      |
-| VP              |                    | All other modes                                          | 3     |       | 30    | V      |
-| SUPPLY CURRENT  |                    |                                                          |       |       |       |        |
-| VDD             | I VDD(IDLE)        | Idle state, V DD = 5 V                                   | 7     |       | 12    | µA     |
-|                 | I VDD(RDY)         | Ready state, V DD = 5 V, not LPCM mode                   | 2.4   |       | 3     | mA     |
-|                 | I VDD(RDY_LPCM)    | Ready state, V DD = 5 V, LPCM mode                       | 1.5   |       | 2     | mA     |
-|                 | I VDD(ACT)         | Active state, SCK frequency (f SCK ) = 2 MHz, V DD = 5 V | 7.0   |       | 12    | mA     |
-| VP              | I VP(NOM)          | V DD = 5 V, V P = 12 V                                   | 0.4   |       | 2     | µA     |
-|                 | I VP(LSTN)         | V DD = 0 V, V P = 12 V, listen state, LPCM mode          | 7     |       | 16    | µA     |
-|                 | I VP(RDY_LPCM)     | V DD = 0 V, V P = 12 V, ready state, LPCM mode           | 1.4   |       | 2     | mA     |
-| VDD + VP        | I VDD/VP(IDLE)     | V DD = V P = 5 V, idle state                             | 7     |       | 13    | µA     |
-|                 | I VDD/VP(LSTN)     | LPCM mode, V DD = V P = 5 V, listen state                | 10    |       | 17    | µA     |
-|                 | I VDD/VP(RDY_LPCM) | LPCM mode, V DD = V P = 5 V, ready state                 | 1.5   |       | 2     | mA     |
-| VDDS            | I VDDS(IDLE_LSTN)  | Idle or listen state, V DDS = 5 V                        | 0.5   |       | 4     | µA     |
-|                 | I VDDS(RDY_ACT)    | Ready or active state, V DDS = 5 V                       | 45    |       | 70    | µA     |
+| Parameter | Symbol | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| OPERATING RANGE |  |  |  |  |  |  |
+| VDD | V DD |  | 3.0 |  | 5.5 | V |
+| VDDS | V DDS |  | 1.7 |  | 5.5 | V |
+| VP | V P | LPCM mode, V DD = 0 V | 6 |  | 30 | V |
+| VP |  | All other modes | 3 |  | 30 | V |
+| SUPPLY CURRENT |  |  |  |  |  |  |
+| VDD | I VDD(IDLE) | Idle state, V DD = 5 V | 7 |  | 12 | µA |
+|  | I VDD(RDY) | Ready state, V DD = 5 V, not LPCM mode | 2.4 |  | 3 | mA |
+|  | I VDD(RDY_LPCM) | Ready state, V DD = 5 V, LPCM mode | 1.5 |  | 2 | mA |
+|  | I VDD(ACT) | Active state, SCK frequency (f SCK ) = 2 MHz, V DD = 5 V | 7.0 |  | 12 | mA |
+| VP | I VP(NOM) | V DD = 5 V, V P = 12 V | 0.4 |  | 2 | µA |
+|  | I VP(LSTN) | V DD = 0 V, V P = 12 V, listen state, LPCM mode | 7 |  | 16 | µA |
+|  | I VP(RDY_LPCM) | V DD = 0 V, V P = 12 V, ready state, LPCM mode | 1.4 |  | 2 | mA |
+| VDD + VP | I VDD/VP(IDLE) | V DD = V P = 5 V, idle state | 7 |  | 13 | µA |
+|  | I VDD/VP(LSTN) | LPCM mode, V DD = V P = 5 V, listen state | 10 |  | 17 | µA |
+|  | I VDD/VP(RDY_LPCM) | LPCM mode, V DD = V P = 5 V, ready state | 1.5 |  | 2 | mA |
+| VDDS | I VDDS(IDLE_LSTN) | Idle or listen state, V DDS = 5 V | 0.5 |  | 4 | µA |
+|  | I VDDS(RDY_ACT) | Ready or active state, V DDS = 5 V | 45 |  | 70 | µA |
 
 ## LPCM TIMEOUT SPECIFICATIONS
 
@@ -126,17 +126,17 @@ TJ = -40°C to +125°C, V DDS = 3 V, V DD = V P = 5 V, unless otherwise noted.
 
 Table 2. LPCM Timeout Specifications
 
-| Parameter                 | Symbol   | Test Conditions/Comments          |   Min | Typ   | Max   | Unit   |
-|---------------------------|----------|-----------------------------------|-------|-------|-------|--------|
-| RTO PIN TO GND RESISTANCE | R RTO    | 1.5 sec typical timeout           |     0 | 0     | 10    | kΩ     |
-|                           |          | 1.5 sec typical timeout           |    92 | 100   |       | kΩ     |
-|                           |          | 3 sec typical timeout             |    15 | 17.8  | 22    | kΩ     |
-|                           |          | 6 sec typical timeout             |    28 | 30.9  | 34    | kΩ     |
-|                           |          | 12 sec typical timeout            |    41 | 43.2  | 46    | kΩ     |
-|                           |          | 18 sec typical timeout            |    54 | 56.2  | 58    | kΩ     |
-|                           |          | 24 sec typical timeout            |    67 | 68.1  | 71    | kΩ     |
-|                           |          | 48 sec typical timeout            |    79 | 80.6  | 83    | kΩ     |
-| LPCM TIMEOUT              | t LPCM   | Relative error to typical timeout |   -10 |       | +10   | %      |
+| Parameter | Symbol | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| RTO PIN TO GND RESISTANCE | R RTO | 1.5 sec typical timeout | 0 | 0 | 10 | kΩ |
+|  |  | 1.5 sec typical timeout | 92 | 100 |  | kΩ |
+|  |  | 3 sec typical timeout | 15 | 17.8 | 22 | kΩ |
+|  |  | 6 sec typical timeout | 28 | 30.9 | 34 | kΩ |
+|  |  | 12 sec typical timeout | 41 | 43.2 | 46 | kΩ |
+|  |  | 18 sec typical timeout | 54 | 56.2 | 58 | kΩ |
+|  |  | 24 sec typical timeout | 67 | 68.1 | 71 | kΩ |
+|  |  | 48 sec typical timeout | 79 | 80.6 | 83 | kΩ |
+| LPCM TIMEOUT | t LPCM | Relative error to typical timeout | -10 |  | +10 | % |
 
 ## SPECIFICATIONS
 
@@ -146,18 +146,18 @@ TJ = -40°C to +125°C, V DDS = 3 V, V DD = V P = 5 V, unless otherwise noted.
 
 Table 3. XCVRMD and PHAPOL Pin Specifications
 
-| Parameter                    | Symbol   | Test Conditions/Comments            | Min         | Typ   | Max   | Unit   |
-|------------------------------|----------|-------------------------------------|-------------|-------|-------|--------|
-| XCVRMD                       |          |                                     |             |       |       |        |
-| XCVRMD Pin to GND Resistance | R MD     | Standard bidirectional mode         |             |       | 6     | kΩ     |
-|                              |          | LPCM                                | 15          |       | 35    | kΩ     |
-|                              |          | 4 Mbps unidirectional mode          | 65          |       | 120   | kΩ     |
-| XCVRMD Pin Voltage           | V MD     | 2 Mbps with 1-bit latency mode      | V DDS - 0.3 |       |       | V      |
-| PHAPOL                       |          |                                     |             |       |       |        |
-| PHAPOL Pin to GND Resistance | R PP     | Phase (PHA) = 0, polarity (POL) = 0 |             |       | 6     | kΩ     |
-|                              |          | PHA = 1, POL = 0                    | 15          |       | 35    | kΩ     |
-|                              |          | PHA = 0, POL = 1                    | 65          |       | 120   | kΩ     |
-| PHAPOL Pin Voltage           | V PP     | PHA = 1, POL = 1                    | V DDS - 0.3 |       |       | V      |
+| Parameter | Symbol | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| XCVRMD |  |  |  |  |  |  |
+| XCVRMD Pin to GND Resistance | R MD | Standard bidirectional mode |  |  | 6 | kΩ |
+|  |  | LPCM | 15 |  | 35 | kΩ |
+|  |  | 4 Mbps unidirectional mode | 65 |  | 120 | kΩ |
+| XCVRMD Pin Voltage | V MD | 2 Mbps with 1-bit latency mode | V DDS - 0.3 |  |  | V |
+| PHAPOL |  |  |  |  |  |  |
+| PHAPOL Pin to GND Resistance | R PP | Phase (PHA) = 0, polarity (POL) = 0 |  |  | 6 | kΩ |
+|  |  | PHA = 1, POL = 0 | 15 |  | 35 | kΩ |
+|  |  | PHA = 0, POL = 1 | 65 |  | 120 | kΩ |
+| PHAPOL Pin Voltage | V PP | PHA = 1, POL = 1 | V DDS - 0.3 |  |  | V |
 
 ## INTR AND WAKE PIN SPECIFICATIONS
 
@@ -165,13 +165,13 @@ TJ = -40°C to +125°C, V DDS = 3 V, V DD = V P = 5 V, unless otherwise noted.
 
 ## Table 4. INTR and WAKE Pin Specifications
 
-| Parameter         | Symbol          | Test Conditions/Comments                                 | Min        | Typ Max   | Unit   |
-|-------------------|-----------------|----------------------------------------------------------|------------|-----------|--------|
-| INTR AND WAKE     |                 |                                                          |            |           |        |
-| Pull-Up Current   | I PU(WAKE/INTR) | INTR = 0 V, WAKE = 0 V                                   | 18         | 38        | µA     |
-| Pull-Down Current | I PD(WAKE/INTR) | INTR = 2 V, WAKE = 2 V                                   | 13         | 33        | µA     |
-| Pull-Up Voltage   | V PU(WAKE/INTR) | V P = 12 V, V DD = 0 V at I PU(WAKE/INTR) = 15 µA        | 3          | 4.5       | V      |
-|                   |                 | V P = 12 V, V DD = 3 V or 5 V at I PU(WAKE/INTR) = 15 µA | V DD - 1.5 | V DD      | V      |
+| Parameter | Symbol | Test Conditions/Comments | Min | Typ Max | Unit |
+| - | - | - | - | - | - |
+| INTR AND WAKE |  |  |  |  |  |
+| Pull-Up Current | I PU(WAKE/INTR) | INTR = 0 V, WAKE = 0 V | 18 | 38 | µA |
+| Pull-Down Current | I PD(WAKE/INTR) | INTR = 2 V, WAKE = 2 V | 13 | 33 | µA |
+| Pull-Up Voltage | V PU(WAKE/INTR) | V P = 12 V, V DD = 0 V at I PU(WAKE/INTR) = 15 µA | 3 | 4.5 | V |
+|  |  | V P = 12 V, V DD = 3 V or 5 V at I PU(WAKE/INTR) = 15 µA | V DD - 1.5 | V DD | V |
 
 ## DIGITAL PINS DC SPECIFICATIONS
 
@@ -179,14 +179,14 @@ TJ = -40°C to +125°C, V DDS = 3 V, V DD = V P = 5 V, unless otherwise noted.
 
 Table 5. Digital Pins DC Specifications
 
-| Parameter                                                                                       | Symbol      | Test Conditions/Comments                       | Min             | Typ   | Max             | Unit   |
-|-------------------------------------------------------------------------------------------------|-------------|------------------------------------------------|-----------------|-------|-----------------|--------|
-| DIGITAL VOLTAGE Input High MSTR, PICO, POCI, SCK, CS WAKE Input Low MSTR, PICO, POCI, SCK, WAKE | V IH V      |                                                | 0.7 × V DDS 1.4 |       |                 | V V    |
-| CS                                                                                              | IL          |                                                |                 |       | 0.3 × V DDS 0.5 | V V    |
-| Output High PICO, POCI, SCK, CS                                                                 | V OH        | Sourcing 4 mA                                  | V DDS - 0.25    |       |                 | V      |
-| Output Low PICO, POCI, SCK, CS                                                                  | V OL        | Sinking 4 mA                                   |                 |       | 0.25            | V      |
-| DIGITAL OUTPUT PIN INTERNAL PULL-UP POCI                                                        | R PU(DIG)   | POCI pull-up to V DDS , MSTR = high, CS = high | 0.5             |       | 1.5             | MΩ     |
-| DIGITAL PIN LEAKAGE CURRENT MSTR, PICO, POCI, SCK, CS                                           | I LEAK(DIG) | Pin voltage = V DDS = 5 V                      |                 |       | 1               | µA     |
+| Parameter | Symbol | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| DIGITAL VOLTAGE Input High MSTR, PICO, POCI, SCK, CS WAKE Input Low MSTR, PICO, POCI, SCK, WAKE | V IH V |  | 0.7 × V DDS 1.4 |  |  | V V |
+| CS | IL |  |  |  | 0.3 × V DDS 0.5 | V V |
+| Output High PICO, POCI, SCK, CS | V OH | Sourcing 4 mA | V DDS - 0.25 |  |  | V |
+| Output Low PICO, POCI, SCK, CS | V OL | Sinking 4 mA |  |  | 0.25 | V |
+| DIGITAL OUTPUT PIN INTERNAL PULL-UP POCI | R PU(DIG) | POCI pull-up to V DDS , MSTR = high, CS = high | 0.5 |  | 1.5 | MΩ |
+| DIGITAL PIN LEAKAGE CURRENT MSTR, PICO, POCI, SCK, CS | I LEAK(DIG) | Pin voltage = V DDS = 5 V |  |  | 1 | µA |
 
 ## SPECIFICATIONS
 
@@ -196,15 +196,15 @@ TJ = -40°C to +125°C, V DDS = 3 V, V DD = V P = 5 V, unless otherwise noted.
 
 ## Table 6. isoSPI DC Specifications
 
-| Parameter                  | Symbol        | Test Conditions/Comments                                        | Min   | Typ   | Max   | Unit   |
-|----------------------------|---------------|-----------------------------------------------------------------|-------|-------|-------|--------|
-| LEAKAGE CURRENTS           | I LEAK(IP/IM) | 0 V to 5 V, idle state                                          |       |       | 10    | µA     |
-| COMMON-MODE VOLTAGE        | V CM          | T A = 25°C, IP/IM not driving                                   |       | 3.2   |       | V      |
-| PIN RESISTANCE             | R IN          | Ready state, 0 V < IP voltage (V IP ), IM voltage (V IM ) < 5.5 | 100   |       |       | kΩ     |
-| TRANSMITTER                |               |                                                                 |       |       |       |        |
-| Pulse Amplitude            | V A           | V A = &#124;V IP - V IM &#124;, termination resistance = 50 Ω   | 1     | 1.25  | 1.6   | V      |
-| Drive Current              | I DRV         | V CM set by the driver                                          |       | 25    |       | mA     |
-| RECEIVER THRESHOLD VOLTAGE | V Rx          |                                                                 |       | 300   |       | mV     |
+| Parameter | Symbol | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| LEAKAGE CURRENTS | I LEAK(IP/IM) | 0 V to 5 V, idle state |  |  | 10 | µA |
+| COMMON-MODE VOLTAGE | V CM | T A = 25°C, IP/IM not driving |  | 3.2 |  | V |
+| PIN RESISTANCE | R IN | Ready state, 0 V < IP voltage (V IP ), IM voltage (V IM ) < 5.5 | 100 |  |  | kΩ |
+| TRANSMITTER |  |  |  |  |  |  |
+| Pulse Amplitude | V A | V A = &#124;V IP - V IM &#124;, termination resistance = 50 Ω | 1 | 1.25 | 1.6 | V |
+| Drive Current | I DRV | V CM set by the driver |  | 25 |  | mA |
+| RECEIVER THRESHOLD VOLTAGE | V Rx |  |  | 300 |  | mV |
 
 ## ISOSPI IDLE/WAKE-UP SPECIFICATIONS
 
@@ -212,14 +212,14 @@ TJ = -40°C to +125°C, V DDS = 3 V, V DD = V P = 5 V, unless otherwise noted.
 
 ## Table 7. isoSPI Idle/Wake-Up Specifications
 
-| Parameter                           | Symbol   | Test Conditions/Comments   | Min   | Typ   | Max   | Unit   |
-|-------------------------------------|----------|----------------------------|-------|-------|-------|--------|
-| WAKE-UP                             |          |                            |       |       |       |        |
-| Differential Wake-Up Voltage        | V WAKE   | t DWELL ≥ 240 ns           | 400   |       |       | mV     |
-| Dwell Time at V WAKE                | t DWELL  | V WAKE ≥ 400 mV            | 240   |       |       | ns     |
-| Start-Up Time After Wake Detection  | t READY  |                            |       |       | 10    | µs     |
-| IDLE TIMEOUT DURATION               | t IDLE   |                            | 4.3   | 5.5   | 6.7   | ms     |
-| READY STATE TO LISTEN STATE TIMEOUT | t LISTEN | MSTR = 0, XCVRMD = 20 kΩ   |       | 250   |       | µs     |
+| Parameter | Symbol | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| WAKE-UP |  |  |  |  |  |  |
+| Differential Wake-Up Voltage | V WAKE | t DWELL ≥ 240 ns | 400 |  |  | mV |
+| Dwell Time at V WAKE | t DWELL | V WAKE ≥ 400 mV | 240 |  |  | ns |
+| Start-Up Time After Wake Detection | t READY |  |  |  | 10 | µs |
+| IDLE TIMEOUT DURATION | t IDLE |  | 4.3 | 5.5 | 6.7 | ms |
+| READY STATE TO LISTEN STATE TIMEOUT | t LISTEN | MSTR = 0, XCVRMD = 20 kΩ |  | 250 |  | µs |
 
 ## TIMING SPECIFICATIONS
 
@@ -229,20 +229,20 @@ TJ = -40°C to +125°C, V DDS = 3 V, V DD = V P = 5 V, unless otherwise noted.
 
 ## Table 8. isoSPI Pulse Timing Specifications
 
-| Parameter                  | Symbol     | Test Conditions/Comments   | Min   | Typ   | Max   | Unit   |
-|----------------------------|------------|----------------------------|-------|-------|-------|--------|
-| CHIP SELECT                |            |                            |       |       |       |        |
-| Half-Pulse Width           | t ½PW(CS)  | Transmitter                | 120   | 150   | 180   | ns     |
-| Signal Filter              | t FILT(CS) | Receiver                   | 70    | 90    | 110   | ns     |
-| Pulse-Inversion Delay      | t INV(CS)  | Transmitter                | 120   | 155   | 190   | ns     |
-| Valid-Pulse Window         | t WNDW(CS) | Receiver                   | 220   | 270   | 330   | ns     |
-| Chip-Select Response Delay | t DEL(CS)  | Receiver                   |       | 140   | 190   | ns     |
-| DATA                       |            |                            |       |       |       |        |
-| Half-Pulse Width           | t ½PW(D)   | Transmitter                | 40    | 50    | 60    | ns     |
-| Signal Filter              | t FILT(D)  | Receiver                   | 10    | 20    | 30    | ns     |
-| Pulse-Inversion Delay      | t INV(D)   | Transmitter                | 40    | 55    | 70    | ns     |
-| Valid-Pulse Window         | t WNDW(D)  | Receiver                   | 70    | 90    | 110   | ns     |
-| Data-Response Delay        | t DEL(D)   | Receiver                   |       | 75    | 120   | ns     |
+| Parameter | Symbol | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| CHIP SELECT |  |  |  |  |  |  |
+| Half-Pulse Width | t ½PW(CS) | Transmitter | 120 | 150 | 180 | ns |
+| Signal Filter | t FILT(CS) | Receiver | 70 | 90 | 110 | ns |
+| Pulse-Inversion Delay | t INV(CS) | Transmitter | 120 | 155 | 190 | ns |
+| Valid-Pulse Window | t WNDW(CS) | Receiver | 220 | 270 | 330 | ns |
+| Chip-Select Response Delay | t DEL(CS) | Receiver |  | 140 | 190 | ns |
+| DATA |  |  |  |  |  |  |
+| Half-Pulse Width | t ½PW(D) | Transmitter | 40 | 50 | 60 | ns |
+| Signal Filter | t FILT(D) | Receiver | 10 | 20 | 30 | ns |
+| Pulse-Inversion Delay | t INV(D) | Transmitter | 40 | 55 | 70 | ns |
+| Valid-Pulse Window | t WNDW(D) | Receiver | 70 | 90 | 110 | ns |
+| Data-Response Delay | t DEL(D) | Receiver |  | 75 | 120 | ns |
 
 ## SPECIFICATIONS
 
@@ -252,23 +252,23 @@ TJ = -40°C to +125°C, V DDS = 3 V, V DD = V P = 5 V, unless otherwise noted.
 
 Table 9. SPI/isoSPI Timing Specifications (Controller)
 
-| Parameter   | Description                                  | Test Conditions/Comments                 | Min   | Typ Max   | Unit   |
-|-------------|----------------------------------------------|------------------------------------------|-------|-----------|--------|
-| t CLK       | SCK period 1                                 | 4 Mbps unidirectional mode               | 0.25  |           | µs     |
-|             |                                              | All other transceiver modes              | 0.5   |           | µs     |
-| t 1         | PICO setup time before SCK latching edge     |                                          | 25    |           | ns     |
-| t 2         | PICO hold time after SCK latching edge       |                                          | 25    |           | ns     |
-| t 3         | SCK low                                      | t CLK = t 3 + t 4                        | 50    |           | ns     |
-| t 4         | SCK high                                     | t CLK = t 3 + t 4                        | 50    |           | ns     |
-| t 5         | CS rising edge to CS falling edge            |                                          | 1     |           | µs     |
-| t 6         | SCK latching edge to CS rising edge 1        |                                          | 0.5   |           | µs     |
-| t 7         | CS falling edge to SCK latching edge 1       | 2 Mbps with 1-bit latency mode           | 0.5   |           | µs     |
-|             |                                              | 4 Mbps unidirectional mode               | 0.5   |           | µs     |
-|             |                                              | Used with ADBMS stack monitor peripheral | 0.5   |           | µs     |
-|             |                                              | All other cases                          | 1     |           | µs     |
-| t 8         | SCK nonlatching edge to POCI valid           |                                          |       | 55        | ns     |
-| t 9         | SCK latching edge to short ±1 transmit pulse |                                          |       | 50        | ns     |
-| t 10        | CS transition to long ±1 transmit pulse      |                                          |       | 55        | ns     |
+| Parameter | Description | Test Conditions/Comments | Min | Typ Max | Unit |
+| - | - | - | - | - | - |
+| t CLK | SCK period 1 | 4 Mbps unidirectional mode | 0.25 |  | µs |
+|  |  | All other transceiver modes | 0.5 |  | µs |
+| t 1 | PICO setup time before SCK latching edge |  | 25 |  | ns |
+| t 2 | PICO hold time after SCK latching edge |  | 25 |  | ns |
+| t 3 | SCK low | t CLK = t 3 + t 4 | 50 |  | ns |
+| t 4 | SCK high | t CLK = t 3 + t 4 | 50 |  | ns |
+| t 5 | CS rising edge to CS falling edge |  | 1 |  | µs |
+| t 6 | SCK latching edge to CS rising edge 1 |  | 0.5 |  | µs |
+| t 7 | CS falling edge to SCK latching edge 1 | 2 Mbps with 1-bit latency mode | 0.5 |  | µs |
+|  |  | 4 Mbps unidirectional mode | 0.5 |  | µs |
+|  |  | Used with ADBMS stack monitor peripheral | 0.5 |  | µs |
+|  |  | All other cases | 1 |  | µs |
+| t 8 | SCK nonlatching edge to POCI valid |  |  | 55 | ns |
+| t 9 | SCK latching edge to short ±1 transmit pulse |  |  | 50 | ns |
+| t 10 | CS transition to long ±1 transmit pulse |  |  | 55 | ns |
 
 ## SPI/isoSPI Timing Specifications (Peripheral)
 
@@ -276,20 +276,20 @@ TJ = -40°C to +125°C, V DDS = 3 V, V DD = V P = 5 V, unless otherwise noted.
 
 Table 10. SPI/isoSPI Timing Specifications (Peripheral)
 
-| Parameter   | Description                                  | Test Conditions/Comments                       | Min   | Typ   |   Max | Unit   |
-|-------------|----------------------------------------------|------------------------------------------------|-------|-------|-------|--------|
-| t 12        | isoSPI data recognized to SCK latching edge  | 4 Mbps unidirectional transceiver mode         | 50    | 75    |   100 | ns     |
-|             |                                              | All other transceiver modes                    | 85    | 125   |   165 | ns     |
-| t 13        | SCK pulse width                              | 4 Mbps unidirectional transceiver mode         | 50    | 75    |   100 | ns     |
-|             |                                              | All other transceiver modes                    | 85    | 125   |   165 | ns     |
-| t 14        | SCK nonlatching edge to isoSPI data transmit | Standard bidirectional isoSPI transceiver mode | 85    | 125   |   165 | ns     |
-|             | SCK latching edge to isoSPI data transmit    | 2 Mbps with 1-bit latency transceiver mode     |       |       |    55 | ns     |
-| t 15        | CS falling edge to SCK nonlatching edge      | PHA = 1                                        | 80    | 120   |   156 | ns     |
-| t 16        | CS falling edge to isoSPI data transmit      | Standard bidirectional isoSPI transceiver mode | 150   | 220   |   295 | ns     |
-| t 17        | CS rising edge to SCK latching edge          | PHA = 1                                        | 80    | 120   |   156 | ns     |
-| t 18        | CS rising edge to PICO rising edge           |                                                |       |       |    35 | ns     |
-| t RTN       | Data return delay                            | Standard bidirectional isoSPI transceiver mode | 315   | 430   |   545 | ns     |
-|             |                                              | 2 Mbps with 1-bit latency transceiver mode     | 145   | 195   |   240 | ns     |
+| Parameter | Description | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| t 12 | isoSPI data recognized to SCK latching edge | 4 Mbps unidirectional transceiver mode | 50 | 75 | 100 | ns |
+|  |  | All other transceiver modes | 85 | 125 | 165 | ns |
+| t 13 | SCK pulse width | 4 Mbps unidirectional transceiver mode | 50 | 75 | 100 | ns |
+|  |  | All other transceiver modes | 85 | 125 | 165 | ns |
+| t 14 | SCK nonlatching edge to isoSPI data transmit | Standard bidirectional isoSPI transceiver mode | 85 | 125 | 165 | ns |
+|  | SCK latching edge to isoSPI data transmit | 2 Mbps with 1-bit latency transceiver mode |  |  | 55 | ns |
+| t 15 | CS falling edge to SCK nonlatching edge | PHA = 1 | 80 | 120 | 156 | ns |
+| t 16 | CS falling edge to isoSPI data transmit | Standard bidirectional isoSPI transceiver mode | 150 | 220 | 295 | ns |
+| t 17 | CS rising edge to SCK latching edge | PHA = 1 | 80 | 120 | 156 | ns |
+| t 18 | CS rising edge to PICO rising edge |  |  |  | 35 | ns |
+| t RTN | Data return delay | Standard bidirectional isoSPI transceiver mode | 315 | 430 | 545 | ns |
+|  |  | 2 Mbps with 1-bit latency transceiver mode | 145 | 195 | 240 | ns |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
@@ -297,26 +297,26 @@ Unless otherwise specified, all pin names refer to both transceivers on an ADBMS
 
 Table 11. Absolute Maximum Ratings
 
-| Parameter                           | Rating          |
-|-------------------------------------|-----------------|
-| Supply Voltage, Relative to GND     |                 |
-| V DDS , V DD                        | -0.3 V to +6 V  |
-| V P                                 | -0.3 V to +36 V |
-| Input Voltage, Relative to GND      |                 |
-| IP, IM                              | -5 V to +12 V   |
-| All other pins                      | -0.3 V to +6 V  |
-| Input Voltage, Relative to V DDS    |                 |
-| CS, SCK, PICO, POCI, XCVRMD, PHAPOL | 0.3 V           |
-| Current In and Out of Pins          |                 |
-| IP, IM, V DD                        | 60 mA           |
-| CS, SCK, PICO/POCI                  | 20 mA           |
-| V DDS                               | 40 mA           |
-| All Other Pins                      | 10 mA           |
-| Temperature                         |                 |
-| Operating Junction Range (T J )     | -40°C to +125°C |
-| Junction (T JMAX )                  | 150°C           |
-| Storage Range                       | -65°C to +150°C |
-| Lead (Soldering, 10 sec)            | 300°C           |
+| Parameter | Rating |
+| - | - |
+| Supply Voltage, Relative to GND |  |
+| V DDS , V DD | -0.3 V to +6 V |
+| V P | -0.3 V to +36 V |
+| Input Voltage, Relative to GND |  |
+| IP, IM | -5 V to +12 V |
+| All other pins | -0.3 V to +6 V |
+| Input Voltage, Relative to V DDS |  |
+| CS, SCK, PICO, POCI, XCVRMD, PHAPOL | 0.3 V |
+| Current In and Out of Pins |  |
+| IP, IM, V DD | 60 mA |
+| CS, SCK, PICO/POCI | 20 mA |
+| V DDS | 40 mA |
+| All Other Pins | 10 mA |
+| Temperature |  |
+| Operating Junction Range (T J ) | -40°C to +125°C |
+| Junction (T JMAX ) | 150°C |
+| Storage Range | -65°C to +150°C |
+| Lead (Soldering, 10 sec) | 300°C |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -328,9 +328,9 @@ Thermal performance is directly linked to printed circuit board (PCB) design and
 
 Table 12. Thermal Resistance
 
-| Package Type 1   |   θ JA 2 |   θ JC | Unit   |
-|------------------|----------|--------|--------|
-| 05-08-7057       |       44 |      7 | °C/W   |
+| Package Type 1 | θ JA 2 | θ JC | Unit |
+| - | - | - | - |
+| 05-08-7057 | 44 | 7 | °C/W |
 
 ## ELECTROSTATIC DISCHARGE (ESD) RATINGS
 
@@ -344,19 +344,19 @@ Charged device model (CDM) per ANSI/ESDA/JEDEC JS-002.
 
 Table 13. ADBMS6821, 32-Lead LFCSP\_SS
 
-| ESD Model   |   Withstand Voltage (V) | Class   |
-|-------------|-------------------------|---------|
-| HBM         |                    2000 | 2       |
-| CDM         |                     750 | C4B     |
+| ESD Model | Withstand Voltage (V) | Class |
+| - | - | - |
+| HBM | 2000 | 2 |
+| CDM | 750 | C4B |
 
 ## ESD Ratings for ADBMS6822
 
 Table 14. ADBMS6822, 32-Lead LFCSP\_SS
 
-| ESD Model   |   Withstand Voltage (V) | Class   |
-|-------------|-------------------------|---------|
-| HBM         |                    2000 | 2       |
-| CDM         |                     750 | C4B     |
+| ESD Model | Withstand Voltage (V) | Class |
+| - | - | - |
+| HBM | 2000 | 2 |
+| CDM | 750 | C4B |
 
 ## ESD CAUTION
 
@@ -372,8 +372,8 @@ Figure 3. ADBMS6821 Pin Configuration
 
 Table 15. ADBMS6821 Pin Function Descriptions
 
-| Pin Number              | Mnemonic                                       | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-|-------------------------|------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Pin Number | Mnemonic | Description |
+| - | - | - |
 | 1 2 3 4 5 6 7 8 9 10 11 | MSTR PICO POCI SCK CS VDDS INTR WAKE GND IM IP | SPI Mode Select. MSTR selects SPI controller mode (connected to VDDS) or peripheral mode (connected to GND). SPI Controller Output (Controller Mode) or Peripheral Input (Peripheral Mode). SPI Controller Input (Controller Mode) or Peripheral Output (Peripheral Mode). SPI Clock Input (Controller) or Output (Peripheral). Active Low SPI Chip-Select Input (Controller Mode) or Output (Peripheral Mode). SPI Power-Supply Input (1.7 V to 5.5 V). LPCM Interrupt Current-Limited Output. Device Wake-Up State Current-Limited Output or Input. Ground. The GND pins must be shorted together external to the IC. Isolated Interface Minus Input/Output. Isolated Interface Plus Input/Output. |
 
 ## PIN CONFIGURATIONS AND FUNCTION DESCRIPTIONS
@@ -384,25 +384,25 @@ Figure 4. ADBMS6822 Pin Configuration
 
 Table 16. ADBMS6822 Pin Function Descriptions
 
-| Pin Number   | Mnemonic        | Description                                                                                                                                                        |
-|--------------|-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1, 25        | MSTR, MSTR2     | SPI Mode Select. These pins select SPI controller mode (MSTR connected to VDDS and MSTR2 connected to VDDS2) or peripheral mode (MSTR and MSTR2 connected to GND). |
-| 2, 26        | PICO, PICO2     | SPI Controller Outputs (Controller Mode) or Peripheral Inputs (Peripheral Mode).                                                                                   |
-| 3, 27        | POCI, POCI2     | SPI Controller Inputs (Controller Mode) or Peripheral Outputs (Peripheral Mode).                                                                                   |
-| 4, 28        | SCK, SCK2       | SPI Clock Inputs (Controller) or Outputs (Peripheral).                                                                                                             |
-| 5, 29        | CS, CS2         | Active Low SPI Chip-Select Inputs (Controller Mode) or Outputs (Peripheral Mode).                                                                                  |
-| 6, 30        | VDDS, VDDS2     | SPI Power-Supply Inputs (1.7 V to 5.5 V).                                                                                                                          |
-| 7, 31        | INTR, INTR2     | LPCM Interrupt Current-Limited Outputs.                                                                                                                            |
-| 8, 32        | WAKE, WAKE2     | Device Wake-Up State Current-Limited Outputs or Inputs.                                                                                                            |
-| 9, 17        | GND             | Ground. The GND pins must be shorted together external to the IC.                                                                                                  |
-| 10, 18       | IM, IM2         | Isolated Interface Minus Inputs/Outputs.                                                                                                                           |
-| 11, 19       | IP, IP2         | Isolated Interface Plus Inputs/Outputs.                                                                                                                            |
-| 12, 20       | VDD, VDD2       | isoSPI Power-Supply Inputs (3.0 V to 5.5 V).                                                                                                                       |
-| 13, 21       | VP, VP2         | High Voltage Power-Supply Inputs (3.0 V to 30 V).                                                                                                                  |
-| 14, 22       | PHAPOL, PHAPOL2 | Multilevel, Resistor Set SPI PHA/POL Selection Inputs.                                                                                                             |
-| 15, 23       | RTO, RTO2       | Multilevel, Resistor Set LPCM Timeout Selection Inputs.                                                                                                            |
-| 16, 24       | XCVRMD, XCVRMD2 | Multilevel, Resistor Set Transceiver Mode Selection Inputs.                                                                                                        |
-| 33           | EP              | Exposed Pad. Must be connected to GND.                                                                                                                             |
+| Pin Number | Mnemonic | Description |
+| - | - | - |
+| 1, 25 | MSTR, MSTR2 | SPI Mode Select. These pins select SPI controller mode (MSTR connected to VDDS and MSTR2 connected to VDDS2) or peripheral mode (MSTR and MSTR2 connected to GND). |
+| 2, 26 | PICO, PICO2 | SPI Controller Outputs (Controller Mode) or Peripheral Inputs (Peripheral Mode). |
+| 3, 27 | POCI, POCI2 | SPI Controller Inputs (Controller Mode) or Peripheral Outputs (Peripheral Mode). |
+| 4, 28 | SCK, SCK2 | SPI Clock Inputs (Controller) or Outputs (Peripheral). |
+| 5, 29 | CS, CS2 | Active Low SPI Chip-Select Inputs (Controller Mode) or Outputs (Peripheral Mode). |
+| 6, 30 | VDDS, VDDS2 | SPI Power-Supply Inputs (1.7 V to 5.5 V). |
+| 7, 31 | INTR, INTR2 | LPCM Interrupt Current-Limited Outputs. |
+| 8, 32 | WAKE, WAKE2 | Device Wake-Up State Current-Limited Outputs or Inputs. |
+| 9, 17 | GND | Ground. The GND pins must be shorted together external to the IC. |
+| 10, 18 | IM, IM2 | Isolated Interface Minus Inputs/Outputs. |
+| 11, 19 | IP, IP2 | Isolated Interface Plus Inputs/Outputs. |
+| 12, 20 | VDD, VDD2 | isoSPI Power-Supply Inputs (3.0 V to 5.5 V). |
+| 13, 21 | VP, VP2 | High Voltage Power-Supply Inputs (3.0 V to 30 V). |
+| 14, 22 | PHAPOL, PHAPOL2 | Multilevel, Resistor Set SPI PHA/POL Selection Inputs. |
+| 15, 23 | RTO, RTO2 | Multilevel, Resistor Set LPCM Timeout Selection Inputs. |
+| 16, 24 | XCVRMD, XCVRMD2 | Multilevel, Resistor Set Transceiver Mode Selection Inputs. |
+| 33 | EP | Exposed Pad. Must be connected to GND. |
 
 ## TYPICAL PERFORMANCE CHARACTERISTICS
 
@@ -552,35 +552,35 @@ The isoSPI transmitter can generate three voltage levels: +V A , 0 V, and -V A .
 
 The duration of each pulse is defined as t 1/2PW . The total isoSPI pulse duration is 2 × t 1/2PW . The transceiver allows two different t 1/2PW values so that four types of pulses can be transmitted, as shown in Table 17.
 
-| Table 17. isoSPI Pulse Types   | Table 17. isoSPI Pulse Types   | Table 17. isoSPI Pulse Types   | Table 17. isoSPI Pulse Types   |
-|--------------------------------|--------------------------------|--------------------------------|--------------------------------|
-| Pulse Type                     | First Level                    | Second Level                   | Ending Level                   |
-| Long +1                        | +V A (150 ns)                  | -V A (150 ns)                  | 0 V                            |
-| Long -1                        | -V A (150 ns)                  | +V A (150 ns)                  | 0 V                            |
-| Short +1                       | +V A (50 ns)                   | -V A (50 ns)                   | 0 V                            |
-| Short -1                       | -V A (50 ns)                   | +V A (50 ns)                   | 0 V                            |
+| Table 17. isoSPI Pulse Types | Table 17. isoSPI Pulse Types | Table 17. isoSPI Pulse Types | Table 17. isoSPI Pulse Types |
+| - | - | - | - |
+| Pulse Type | First Level | Second Level | Ending Level |
+| Long +1 | +V A (150 ns) | -V A (150 ns) | 0 V |
+| Long -1 | -V A (150 ns) | +V A (150 ns) | 0 V |
+| Short +1 | +V A (50 ns) | -V A (50 ns) | 0 V |
+| Short -1 | -V A (50 ns) | +V A (50 ns) | 0 V |
 
 Long pulses are used to transmit CS changes. Short pulses transmit data (PICO or POCI). The transceiver detects four types of communication events from the SPI Controller: CS falling, CS rising, SCK latching PICO = 0, and SCK latching PICO = 1. The transceiver converts each event into one of the four pulse types, as shown in Table 18.
 
 Table 18. Controller Communication Events
 
-| SPI Controller Event        | Transmitted Pulse   |
-|-----------------------------|---------------------|
-| CS Rising                   | Long +1             |
-| CS Falling                  | Long -1             |
-| SCK Latching Edge, PICO = 1 | Short +1            |
-| SCK Latching Edge, PICO = 0 | Short -1            |
+| SPI Controller Event | Transmitted Pulse |
+| - | - |
+| CS Rising | Long +1 |
+| CS Falling | Long -1 |
+| SCK Latching Edge, PICO = 1 | Short +1 |
+| SCK Latching Edge, PICO = 0 | Short -1 |
 
 On the other side of the isolation barrier (that is, the other end of the cable), another transceiver is configured to interface with a SPI peripheral. This transceiver receives the transmitted pulses and reconstructs the SPI signals on its output port, as shown in Table 19. In addition, the peripheral device can transmit a return data pulse to the controller to set the state of POCI. For additional information, see the isoSPI Interaction and Timing section.
 
 Table 19. Peripheral SPI Port Output
 
-| Received Pulse   | SPI Port Action         | Return Pulse            |
-|------------------|-------------------------|-------------------------|
-| Long +1          | Drive CS high           | None                    |
-| Long -1          | Drive CS low            | Short -1 pulse if POCI  |
-| Short +1         | Set PICO = 1, pulse SCK | = 0 (no return pulse if |
-| Short -1         | Set PICO = 0, pulse SCK | POCI = 1)               |
+| Received Pulse | SPI Port Action | Return Pulse |
+| - | - | - |
+| Long +1 | Drive CS high | None |
+| Long -1 | Drive CS low | Short -1 pulse if POCI |
+| Short +1 | Set PICO = 1, pulse SCK | = 0 (no return pulse if |
+| Short -1 | Set PICO = 0, pulse SCK | POCI = 1) |
 
 A peripheral transceiver never transmits long CS pulses in regular communication. However, it does transmit a long CS +1 pulse when woken up by taking its WAKE pin high. For additional information, see the WAKE Pin section. Furthermore, a peripheral only transmits a short -1 pulse (when POCI = 0), never a short +1 pulse, which allows multiple peripheral devices on a single cable without risk of collisions (for additional information, see the Multidrop section).
 
@@ -652,12 +652,12 @@ The four configuration settings for PHAPOL are shown in Table 20.
 
 Table 20. PHAPOL SPI Modes
 
-|   SPI Mode |   POL |   PHA | Description                                     | PHAPOL Pin Connection   |
-|------------|-------|-------|-------------------------------------------------|-------------------------|
-|          0 |     0 |     0 | SCK idles low, latches on rising (first) edge   | GND                     |
-|          1 |     0 |     1 | SCK idles low, latches on falling (second) edge | 20 kΩ resistor to GND   |
-|          2 |     1 |     0 | SCK idles high, latches on falling (first) edge | 100 kΩ resistor to GND  |
-|          3 |     1 |     1 | SCK idles high, latches on rising (second) edge | VDDS                    |
+| SPI Mode | POL | PHA | Description | PHAPOL Pin Connection |
+| - | - | - | - | - |
+| 0 | 0 | 0 | SCK idles low, latches on rising (first) edge | GND |
+| 1 | 0 | 1 | SCK idles low, latches on falling (second) edge | 20 kΩ resistor to GND |
+| 2 | 1 | 0 | SCK idles high, latches on falling (first) edge | 100 kΩ resistor to GND |
+| 3 | 1 | 1 | SCK idles high, latches on rising (second) edge | VDDS |
 
 The two most common configurations are Mode 0 and Mode 3, because these modes latch data on a rising clock edge. The ADBMS battery monitors use SPI Mode 3.
 
@@ -677,13 +677,13 @@ to the ready state to cause the XCVRMD pin state to be detected. For more inform
 
 Table 21. XCVRMD Pin Transceiver Modes
 
-| Description                                     | XCVRMD Pin Connection   |
-|-------------------------------------------------|-------------------------|
-| Standard Bidirectional isoSPI                   | GND                     |
-| Standard Bidirectional isoSPI with LPCM Timeout | 20 kΩ resistor to GND   |
-| Monitor Support                                 |                         |
-| 4 Mbps Unidirectional                           | 100 kΩ resistor to GND  |
-| 2 Mbps with 1-Bit Latency                       | VDDS                    |
+| Description | XCVRMD Pin Connection |
+| - | - |
+| Standard Bidirectional isoSPI | GND |
+| Standard Bidirectional isoSPI with LPCM Timeout | 20 kΩ resistor to GND |
+| Monitor Support |  |
+| 4 Mbps Unidirectional | 100 kΩ resistor to GND |
+| 2 Mbps with 1-Bit Latency | VDDS |
 
 ## Standard Bidirectional isoSPI
 
@@ -731,13 +731,13 @@ Table 22 provides equations for estimating I VDD/VP in each state. The results a
 
 Table 22. Estimated I VDD/VP in Different Power States
 
-| State   | MSTR           | Estimated I VDD/VP                     |
-|---------|----------------|----------------------------------------|
-| Idle    | 0 (peripheral) | 10 µA                                  |
-|         | 1 (controller) | 10 µA                                  |
-| Ready   | 0 or 1         | 2.7 mA                                 |
-| Active  | 0 (peripheral) | 2.7 mA + I DRV × t 1/2PW(D) /t CLK     |
-|         | 1 (controller) | 2.7 mA + I DRV × 2 × t 1/2PW(D) /t CLK |
+| State | MSTR | Estimated I VDD/VP |
+| - | - | - |
+| Idle | 0 (peripheral) | 10 µA |
+|  | 1 (controller) | 10 µA |
+| Ready | 0 or 1 | 2.7 mA |
+| Active | 0 (peripheral) | 2.7 mA + I DRV × t 1/2PW(D) /t CLK |
+|  | 1 (controller) | 2.7 mA + I DRV × 2 × t 1/2PW(D) /t CLK |
 
 ## IDLE MODE AND WAKE-UP DETECTION
 
@@ -806,15 +806,15 @@ The RTO pins on the ADBMS6821/ADBMS6822 transceivers set the timeout period when
 
 Table 23. RTO Resistor Selection
 
-|   Timeout Period (sec) | RTO Resistor (kΩ) to GND   |   Measurement Period (sec) |
-|------------------------|----------------------------|----------------------------|
-|                    1.5 | GND or 100                 |                          1 |
-|                    3   | 17.8                       |                          2 |
-|                    6   | 30.9                       |                          4 |
-|                   12   | 43.2                       |                          8 |
-|                   18   | 56.2                       |                         12 |
-|                   24   | 68.1                       |                         16 |
-|                   48   | 80.6                       |                         32 |
+| Timeout Period (sec) | RTO Resistor (kΩ) to GND | Measurement Period (sec) |
+| - | - | - |
+| 1.5 | GND or 100 | 1 |
+| 3 | 17.8 | 2 |
+| 6 | 30.9 | 4 |
+| 12 | 43.2 | 8 |
+| 18 | 56.2 | 12 |
+| 24 | 68.1 | 16 |
+| 48 | 80.6 | 32 |
 
 ## LPCM INTR PIN
 
@@ -836,23 +836,23 @@ Table 24 and Table 25 show the contents of a pass heartbeat message. Note that, 
 
 Table 24. Heartbeat Command and PEC Value
 
-| Byte 1   | Value   |
-|----------|---------|
-| HBC0     | 0x00    |
-| HBC1     | 0x43    |
-| HBC2     | 0x47    |
-| HBC3     | 0xB2    |
+| Byte 1 | Value |
+| - | - |
+| HBC0 | 0x00 |
+| HBC1 | 0x43 |
+| HBC2 | 0x47 |
+| HBC3 | 0xB2 |
 
 1 HBC0 and HBC1 represent the heartbeat command. HBC2 and HBC3 represent the PEC.
 
 Table 25. Heartbeat Data and PEC Value
 
-| Byte 1   | Value   |
-|----------|---------|
-| HBD0     | 0x42    |
-| HBD1     | 0x00    |
-| HBD2     | 0x03    |
-| HBD3     | 0x94    |
+| Byte 1 | Value |
+| - | - |
+| HBD0 | 0x42 |
+| HBD1 | 0x00 |
+| HBD2 | 0x03 |
+| HBD3 | 0x94 |
 
 1 HBD0 and HBD1 represent the heartbeat data. HBD2 and HBD3 represent the PEC.
 
@@ -913,21 +913,21 @@ Figure 43. 32-Lead Lead Frame Chip-Scale Package [LFCSP\_SS] 5 mm × 5 mm Body, 
 
 ## ORDERING GUIDE
 
-| Model 1, 2, 3, 4, 5   | Temperature Range   | Package Description                               | Packing Quantity   | Package Option   |
-|-----------------------|---------------------|---------------------------------------------------|--------------------|------------------|
-| ADBMS6821WCCSZ        | -40°C to +125°C     | 32-Lead Plastic Side Solderable QFN (5 mm × 5 mm) | Tray, 490          | 05-08-7057       |
-| ADBMS6821WCCSZ-RL     | -40°C to +125°C     | 32-Lead Plastic Side Solderable QFN (5 mm × 5 mm) | Reel, 5000         | 05-08-7057       |
-| ADBMS6822WCCSZ        | -40°C to +125°C     | 32-Lead Plastic Side Solderable QFN (5 mm × 5 mm) | Tray, 490          | 05-08-7057       |
-| ADBMS6822WCCSZ-RL     | -40°C to +125°C     | 32-Lead Plastic Side Solderable QFN (5 mm × 5 mm) | Reel, 5000         | 05-08-7057       |
-| ADBMS6821CCSZ         | -40°C to +125°C     | 32-Lead Plastic Side Solderable QFN (5 mm × 5 mm) | Tray, 490          | 05-08-7057       |
-| ADBMS6821CCSZ-RL      | -40°C to +125°C     | 32-Lead Plastic Side Solderable QFN (5 mm × 5 mm) | Reel, 5000         | 05-08-7057       |
-| ADBMS6822CCSZ         | -40°C to +125°C     | 32-Lead Plastic Side Solderable QFN (5 mm × 5 mm) | Tray, 490          | 05-08-7057       |
-| ADBMS6822CCSZ-RL      | -40°C to +125°C     | 32-Lead Plastic Side Solderable QFN (5 mm × 5 mm) | Reel, 5000         | 05-08-7057       |
+| Model 1, 2, 3, 4, 5 | Temperature Range | Package Description | Packing Quantity | Package Option |
+| - | - | - | - | - |
+| ADBMS6821WCCSZ | -40°C to +125°C | 32-Lead Plastic Side Solderable QFN (5 mm × 5 mm) | Tray, 490 | 05-08-7057 |
+| ADBMS6821WCCSZ-RL | -40°C to +125°C | 32-Lead Plastic Side Solderable QFN (5 mm × 5 mm) | Reel, 5000 | 05-08-7057 |
+| ADBMS6822WCCSZ | -40°C to +125°C | 32-Lead Plastic Side Solderable QFN (5 mm × 5 mm) | Tray, 490 | 05-08-7057 |
+| ADBMS6822WCCSZ-RL | -40°C to +125°C | 32-Lead Plastic Side Solderable QFN (5 mm × 5 mm) | Reel, 5000 | 05-08-7057 |
+| ADBMS6821CCSZ | -40°C to +125°C | 32-Lead Plastic Side Solderable QFN (5 mm × 5 mm) | Tray, 490 | 05-08-7057 |
+| ADBMS6821CCSZ-RL | -40°C to +125°C | 32-Lead Plastic Side Solderable QFN (5 mm × 5 mm) | Reel, 5000 | 05-08-7057 |
+| ADBMS6822CCSZ | -40°C to +125°C | 32-Lead Plastic Side Solderable QFN (5 mm × 5 mm) | Tray, 490 | 05-08-7057 |
+| ADBMS6822CCSZ-RL | -40°C to +125°C | 32-Lead Plastic Side Solderable QFN (5 mm × 5 mm) | Reel, 5000 | 05-08-7057 |
 
 ## EVALUATION BOARDS
 
-| Model 1        | Description      |
-|----------------|------------------|
+| Model 1 | Description |
+| - | - |
 | EVAL-ADBMS6822 | Evaluation Board |
 
 ## AUTOMOTIVE PRODUCTS

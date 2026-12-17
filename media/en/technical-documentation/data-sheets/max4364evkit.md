@@ -5,22 +5,22 @@ The MAX4364 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C1            |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107BJ104KA  |
-| C2            |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (1206) Taiyo Yuden JMK316BJ106ML  |
-| C3            |     1 | 1.0µF ±10%, 6.3V X5R ceramic capacitor (0603) Taiyo Yuden JMK107BJ105KA |
-| C4            |     1 | 0.47µF, 35V tantalum capacitor (case B) Kemet T491B474K035AS            |
-| C5            |     0 | Not installed (0603)                                                    |
-| IN            |     1 | Right-angle phono jack (red)                                            |
-| JU1           |     1 | 2-pin header                                                            |
-| R1, R2, R3    |     3 | 20k Ω ±1% resistors (0805)                                              |
-| R4            |     1 | 100k Ω ±5% resistor (0805)                                              |
-| None          |     1 | Shunt (JU1)                                                             |
-| None          |     1 | MAX4364 PC board                                                        |
-| None          |     1 | MAX4364 data sheet                                                      |
-| None          |     1 | MAX4364 EV kit data sheet                                               |
-| U1            |     1 | MAX4364ESA (8-pin SO)                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107BJ104KA |
+| C2 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (1206) Taiyo Yuden JMK316BJ106ML |
+| C3 | 1 | 1.0µF ±10%, 6.3V X5R ceramic capacitor (0603) Taiyo Yuden JMK107BJ105KA |
+| C4 | 1 | 0.47µF, 35V tantalum capacitor (case B) Kemet T491B474K035AS |
+| C5 | 0 | Not installed (0603) |
+| IN | 1 | Right-angle phono jack (red) |
+| JU1 | 1 | 2-pin header |
+| R1, R2, R3 | 3 | 20k Ω ±1% resistors (0805) |
+| R4 | 1 | 100k Ω ±5% resistor (0805) |
+| None | 1 | Shunt (JU1) |
+| None | 1 | MAX4364 PC board |
+| None | 1 | MAX4364 data sheet |
+| None | 1 | MAX4364 EV kit data sheet |
+| U1 | 1 | MAX4364ESA (8-pin SO) |
 
 <!-- image -->
 
@@ -37,9 +37,9 @@ The MAX4364 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX4364EVKIT | 0°C to +70°C | 8 SO         |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX4364EVKIT | 0°C to +70°C | 8 SO |
 
 ## Quick Start
 
@@ -70,9 +70,9 @@ tions are completed.
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE         |
-|-------------|--------------|--------------|-----------------|
-| Kemet       | 864-963-6300 | 864-963-6322 | www.kemet.com   |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Kemet | 864-963-6300 | 864-963-6322 | www.kemet.com |
 | Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
 
 Note: Please indicate that you are using the MAX4364 when contacting these component suppliers.
@@ -95,11 +95,11 @@ Jumper JU1 controls the shutdown pin (SHDN) of the MAX4364. The shutdown functio
 
 Figure 1. MAX4364 EV Kit Schematic
 
-| JUMPER   | SHUNT POSITION                                                    | EV KIT FUNCTION                                              |
-|----------|-------------------------------------------------------------------|--------------------------------------------------------------|
-| JU1      | Installed (SHDN = high)                                           | Shutdown mode                                                |
-| JU1      | None (SHDN = low)                                                 | EV kit enabled                                               |
-| JU1      | None. External controller connected to SHDN pad (TTL/CMOS input). | SHDN driven by external controller. Shutdown is active high. |
+| JUMPER | SHUNT POSITION | EV KIT FUNCTION |
+| - | - | - |
+| JU1 | Installed (SHDN = high) | Shutdown mode |
+| JU1 | None (SHDN = low) | EV kit enabled |
+| JU1 | None. External controller connected to SHDN pad (TTL/CMOS input). | SHDN driven by external controller. Shutdown is active high. |
 
 <!-- image -->
 

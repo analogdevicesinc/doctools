@@ -48,27 +48,27 @@ The MAX6226 EV kit demonstrates the MAX6226, a very low noise and low-drift volt
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX6226EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
 
 ## MAX6226 EV Kit Bill of Materials
 
-| ITEM   | REF_DES        |     |   QTY | MFG PART #                                                                                                                               | MANUFACTURER                                                                          | VALUE                                                  | DESCRIPTION                                                                                                            |
-|--------|----------------|-----|-------|------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|--------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------|
-| 1      | C1, C2, C5     |     |     3 | C0603C104K5RAC;C1608X7R1H104K; ECJ-1VB1H104K;GRM188R71H104KA93; CGJ3E2X7R1H104K080AA; C1608X7R1H104K080AA; CL10B104KB8NNN;CL10B104KB8NFN | KEMET;TDK;PANASONIC; MURATA; TDK; TDK; SAMSUNG ELECTRO-MECHANICS; SAMSUNG ELECTRONICS | 0.1UF                                                  | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;                            |
-| 2      | C3, C4         |     |     2 | C0603C105K4RAC;GRM188R71C105KA12; C1608X7R1C105K080AC;EMK107B7105KA; GCM188R71C105KA64; CGA3E1X7R1C105K080AC;0603YC105KAT2A              | KEMET;MURATA;TDK; TAIYO YUDEN; MURATA;TDK;AVX                                         | 1UF                                                    | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 16V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R                       |
-| 3      | GND, TP1, TP2  |     |     3 | 5006                                                                                                                                     | KEYSTONE                                                                              | N/A                                                    | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| 4      | IN, OUTF, OUTS |     |     3 | 5005                                                                                                                                     | KEYSTONE                                                                              | N/A                                                    | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;   |
-| 5      | Q1             |     |     1 | MMBT3904LT3G                                                                                                                             | ON SEMICONDUCTOR                                                                      | MMBT3904                                               | TRANSISTOR, NPN, SOT-23, PD=0.225W, IC=0.2A, VCEO=40V                                                                  |
-| 6      | Q1C, X         |     |     2 | 5007                                                                                                                                     | KEYSTONE                                                                              | N/A                                                    | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| 7      | R3             |     |     1 | CRCW06030000ZS;MCR03EZPJ000; ERJ-3GEY0R00                                                                                                | VISHAY DALE;ROHM; PANASONIC                                                           | 0 RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM | 0 RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                                 |
-| 8      | U1             |     |     1 | MAX6226ALA25+                                                                                                                            | MAXIM                                                                                 | MAX6226ALA25+                                          | IC; VREF; ULTRA-HIGH-PRECISION; ULTRA-LOW-NOISE; SERIES VOLTAGE REFERENCE VOLTAGE REFERENCE; LCC7                      |
-| 9      | PCB            |     |     1 | MAX6226                                                                                                                                  | MAXIM                                                                                 | PCB                                                    | PCB:MAX6226                                                                                                            |
-| 10     | R4, R5         | DNP |     0 | N/A                                                                                                                                      | N/A                                                                                   | OPEN                                                   | PACKAGE OUTLINE 0603 RESISTOR                                                                                          |
-| TOTAL  |                |     |    17 |                                                                                                                                          |                                                                                       |                                                        |                                                                                                                        |
+| ITEM | REF_DES |  | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1, C2, C5 |  | 3 | C0603C104K5RAC;C1608X7R1H104K; ECJ-1VB1H104K;GRM188R71H104KA93; CGJ3E2X7R1H104K080AA; C1608X7R1H104K080AA; CL10B104KB8NNN;CL10B104KB8NFN | KEMET;TDK;PANASONIC; MURATA; TDK; TDK; SAMSUNG ELECTRO-MECHANICS; SAMSUNG ELECTRONICS | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; |
+| 2 | C3, C4 |  | 2 | C0603C105K4RAC;GRM188R71C105KA12; C1608X7R1C105K080AC;EMK107B7105KA; GCM188R71C105KA64; CGA3E1X7R1C105K080AC;0603YC105KAT2A | KEMET;MURATA;TDK; TAIYO YUDEN; MURATA;TDK;AVX | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 16V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 3 | GND, TP1, TP2 |  | 3 | 5006 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 4 | IN, OUTF, OUTS |  | 3 | 5005 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 5 | Q1 |  | 1 | MMBT3904LT3G | ON SEMICONDUCTOR | MMBT3904 | TRANSISTOR, NPN, SOT-23, PD=0.225W, IC=0.2A, VCEO=40V |
+| 6 | Q1C, X |  | 2 | 5007 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 7 | R3 |  | 1 | CRCW06030000ZS;MCR03EZPJ000; ERJ-3GEY0R00 | VISHAY DALE;ROHM; PANASONIC | 0 RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM | 0 RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |
+| 8 | U1 |  | 1 | MAX6226ALA25+ | MAXIM | MAX6226ALA25+ | IC; VREF; ULTRA-HIGH-PRECISION; ULTRA-LOW-NOISE; SERIES VOLTAGE REFERENCE VOLTAGE REFERENCE; LCC7 |
+| 9 | PCB |  | 1 | MAX6226 | MAXIM | PCB | PCB:MAX6226 |
+| 10 | R4, R5 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 RESISTOR |
+| TOTAL |  |  | 17 |  |  |  |  |
 
 ## Precision Current Source
 
@@ -108,10 +108,10 @@ MAX6226 EV Kit Component Placement Guide-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                             | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 12/18           | Initial release                                                                                                                         | -               |
-|                 1 | 11/21           | Updated General Description , EV Kit Photo , MAX6226 EV Kit Bill of Materials MAX6226 EV Kit Schematic , and MAX6226 EV Kit PCB Layouts | 1-4             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/18 | Initial release | - |
+| 1 | 11/21 | Updated General Description , EV Kit Photo , MAX6226 EV Kit Bill of Materials MAX6226 EV Kit Schematic , and MAX6226 EV Kit PCB Layouts | 1-4 |
 
 <!-- image -->
 

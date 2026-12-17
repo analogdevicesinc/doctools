@@ -95,9 +95,9 @@ Figure 2. MAX77818 EV Kit Fuel Gauge GUI Screen
 
 ## Table 1. Jumper Settings
 
-| JUMPER NO.   | DEFAULT POSITION      | FUNCTION                  | PCB SILKSCREEN   |
-|--------------|-----------------------|---------------------------|------------------|
-| JU8          | Open between JU2: 1-2 | VIO from external or VSYS | VIO              |
+| JUMPER NO. | DEFAULT POSITION | FUNCTION | PCB SILKSCREEN |
+| - | - | - | - |
+| JU8 | Open between JU2: 1-2 | VIO from external or VSYS | VIO |
 
 │
 
@@ -119,45 +119,45 @@ Figure 3. Schematic Diagram
 
 ## MAX77818 EV System Component List
 
-| PART           |   QTY | DESCRIPTION              |
-|----------------|-------|--------------------------|
-| MAX77818EVKIT  |     1 | MAX77818 evaluation kit  |
-| MAXIM MINIQUSB |     1 | MINIQUSB interface board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX77818EVKIT | 1 | MAX77818 evaluation kit |
+| MAXIM MINIQUSB | 1 | MINIQUSB interface board |
 
 ## MAX77818 EV Kit Component List
 
-| DESIGNATION                                        |   QTY | DESCRIPTION                                                                    |
-|----------------------------------------------------|-------|--------------------------------------------------------------------------------|
-| C1                                                 |     1 | 0.1µF, 35V or 50V, 0402 ceramic capacitor Taiyo Yuden GMK105BJ104MV            |
-| C2, C4                                             |     2 | 2.2µF, 16V, 0603, ceramic capacitor Taiyo Yuden EMK107BJ225MA                  |
-| C3                                                 |     1 | 4.7µF, 10V, 0603, ceramic capacitor Taiyo Yuden LMK107BJ475MA                  |
-| C5, C6                                             |     2 | 1µF, 10V, X5R, 0402, ceramic capacitor Taiyo Yuden LMK105BJ105MV               |
-| C8, C12-C14                                        |     4 | 10µF, 10V, X5R, 0603, ceramic capacitor Taiyo Yuden LMK107BBJ106MAL            |
-| C9, C10                                            |     2 | 10µF, 16V, X5R, 0603, ceramic capacitor Taiyo Yuden EMK107BBJ106MAL            |
-| C11, C15                                           |     2 | 0.1µF, 16V or higher, X5R, 0402, ceramic capacitor Taiyo Yuden EMK105BJ104MP   |
-| C16                                                |     1 | N.C.                                                                           |
-| C17                                                |     1 | 10nF, 6.3V or higher, X5R, 0402 Taiyo Yuden TMK105BJ103MP                      |
-| L1                                                 |     1 | 0.47µH, 2016, TOKO DFE201610P-H-R47M 1µH, 2520, TOKO, DFE252012C 1239AS-H-1R0M |
-| CON1                                               |     1 | 2x 10 right-angle female receptacle                                            |
-| VBUS, CHGIN, WCIN, VSYS, BATT, BATTGND, CHGPG, GND |    11 | MAXIM LOOP                                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF, 35V or 50V, 0402 ceramic capacitor Taiyo Yuden GMK105BJ104MV |
+| C2, C4 | 2 | 2.2µF, 16V, 0603, ceramic capacitor Taiyo Yuden EMK107BJ225MA |
+| C3 | 1 | 4.7µF, 10V, 0603, ceramic capacitor Taiyo Yuden LMK107BJ475MA |
+| C5, C6 | 2 | 1µF, 10V, X5R, 0402, ceramic capacitor Taiyo Yuden LMK105BJ105MV |
+| C8, C12-C14 | 4 | 10µF, 10V, X5R, 0603, ceramic capacitor Taiyo Yuden LMK107BBJ106MAL |
+| C9, C10 | 2 | 10µF, 16V, X5R, 0603, ceramic capacitor Taiyo Yuden EMK107BBJ106MAL |
+| C11, C15 | 2 | 0.1µF, 16V or higher, X5R, 0402, ceramic capacitor Taiyo Yuden EMK105BJ104MP |
+| C16 | 1 | N.C. |
+| C17 | 1 | 10nF, 6.3V or higher, X5R, 0402 Taiyo Yuden TMK105BJ103MP |
+| L1 | 1 | 0.47µH, 2016, TOKO DFE201610P-H-R47M 1µH, 2520, TOKO, DFE252012C 1239AS-H-1R0M |
+| CON1 | 1 | 2x 10 right-angle female receptacle |
+| VBUS, CHGIN, WCIN, VSYS, BATT, BATTGND, CHGPG, GND | 11 | MAXIM LOOP |
 
-| DESIGNATION                                                                                                                                 |   QTY | DESCRIPTION                                      |
-|---------------------------------------------------------------------------------------------------------------------------------------------|-------|--------------------------------------------------|
-| BYPS, ENB, VBUS_DET, SYSS, BATTS, SCL, SDA, INOKB, INTB, WCINOKB, SAFEOUT1, SAFEOUT2, TP1, CHGINS, WCINS, CHGPGS, CHGLXS, DETBATB, THM, VIO |    20 | Test point, small                                |
-| R1                                                                                                                                          |     1 | 100kΩ, 1%, resistor, 0402                        |
-| R2, R7                                                                                                                                      |     2 | 10kΩ, 1%, resistor, 0402                         |
-| R3, R5, R6, R14                                                                                                                             |     4 | 0Ω, 0402                                         |
-| R12, R13                                                                                                                                    |     2 | 2.2kΩ, 5%, resistor, 0402                        |
-| R15-R17                                                                                                                                     |     3 | 200kΩ, 5%, resistor, 0402                        |
-| R9                                                                                                                                          |     1 | 470kΩ, 5%, resistor, 0402                        |
-| R10                                                                                                                                         |     1 | 47kΩ, 5%, resistor, 0402                         |
-| R4, R11                                                                                                                                     |     2 | N.C.                                             |
-| U1                                                                                                                                          |     1 | MAX77818EWZ+ 72-bump WLP, 0.4mm pitch            |
-| U2                                                                                                                                          |     1 | MAX14681                                         |
-| THM                                                                                                                                         |     1 | 10Ω, 1%, NTC, 0402                               |
-| JU1                                                                                                                                         |     1 | Two-pin header                                   |
-| JU2-JU11 (socket board only)                                                                                                                |    10 | Two-pin header                                   |
-| J7                                                                                                                                          |     1 | Micro B receptacle SMD type Panasonic, AXJ53312G |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| BYPS, ENB, VBUS_DET, SYSS, BATTS, SCL, SDA, INOKB, INTB, WCINOKB, SAFEOUT1, SAFEOUT2, TP1, CHGINS, WCINS, CHGPGS, CHGLXS, DETBATB, THM, VIO | 20 | Test point, small |
+| R1 | 1 | 100kΩ, 1%, resistor, 0402 |
+| R2, R7 | 2 | 10kΩ, 1%, resistor, 0402 |
+| R3, R5, R6, R14 | 4 | 0Ω, 0402 |
+| R12, R13 | 2 | 2.2kΩ, 5%, resistor, 0402 |
+| R15-R17 | 3 | 200kΩ, 5%, resistor, 0402 |
+| R9 | 1 | 470kΩ, 5%, resistor, 0402 |
+| R10 | 1 | 47kΩ, 5%, resistor, 0402 |
+| R4, R11 | 2 | N.C. |
+| U1 | 1 | MAX77818EWZ+ 72-bump WLP, 0.4mm pitch |
+| U2 | 1 | MAX14681 |
+| THM | 1 | 10Ω, 1%, NTC, 0402 |
+| JU1 | 1 | Two-pin header |
+| JU2-JU11 (socket board only) | 10 | Two-pin header |
+| J7 | 1 | Micro B receptacle SMD type Panasonic, AXJ53312G |
 
 Note:
 
@@ -209,8 +209,8 @@ Figure 9. PCB Layout-Assembly Top
 
 ## Ordering Information
 
-| PART           | TYPE      |
-|----------------|-----------|
+| PART | TYPE |
+| - | - |
 | MAX77818EVSYS# | EV System |
 
 # Denotes RoHS compliant.
@@ -223,10 +223,10 @@ Evaluates: MAX77818
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                   | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 6/15            | Initial release                                                                               | -               |
-|                 1 | 8/16            | Updated m5 designation, Detailed Description of Software , Figure 3, and Ordering Information | 1, 2, 4, 12     |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/15 | Initial release | - |
+| 1 | 8/16 | Updated m5 designation, Detailed Description of Software , Figure 3, and Ordering Information | 1, 2, 4, 12 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

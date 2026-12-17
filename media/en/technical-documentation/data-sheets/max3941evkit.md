@@ -5,29 +5,29 @@ The  MAX3941  evaluation  kit  (EV  kit)  is  an  assembled demonstration board 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Component List
 
-| DESIGNATION                           |   QTY | DESCRIPTION                                         |
-|---------------------------------------|-------|-----------------------------------------------------|
-| C1                                    |     1 | 22 µ F ± 10% tantalum capacitor AVX TAJB226K010     |
-| C2                                    |     1 | 10 µ F ± 10% tantalum capacitor AVX TAJA106K010     |
-| C3                                    |     1 | 0.1 µ F ± 10% ceramic capacitor (0402) Murata       |
-| C6, C12, C13, C15, C20                |     5 | 100pF ± 5% ceramic capacitors (0201) Murata         |
-| C8, C11, C16, C17, C18, C42           |     6 | 0.01 µ F ± 10% ceramic capacitors (0402)            |
-| J1 - J4, J7                           |     5 | SMA connectors, edge mount, EF Johnson 142-0701-851 |
-| J5, J8, J9                            |     3 | SMB connectors, PC mount                            |
-| JP1, JP3, JP5                         |     3 | 3-pin headers, 0.1in centers                        |
-| JP2, JP4, JP6, JP7                    |     4 | 2-pin headers, 0.1in centers                        |
-| L1                                    |     1 | 47nH inductor (0402)                                |
-| L2                                    |     1 | 3.3nH inductor (0201)                               |
-| R1, R3, R5                            |     3 | 2k Ω variable resistors Bourns 3296W-202            |
-| R2, R9                                |     2 | 1k Ω ± 5% resistors (0402)                          |
-| R4                                    |     1 | 4.02k Ω ± 1% resistor (0402)                        |
-| R6                                    |     1 | 2k Ω ± 1% resistor (0402)                           |
-| TP1 - TP4, TP13, TP14, TP15, J10, J11 |     9 | Test points                                         |
-| U1                                    |     1 | MAX3941ETG                                          |
-| None                                  |     1 | MAX3941 EV kit circuit board, rev A                 |
-| None                                  |     1 | MAX3941 EV kit data sheet                           |
-| None                                  |     1 | MAX3941 data sheet                                  |
-| None                                  |     7 | Shunts                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 22 µ F ± 10% tantalum capacitor AVX TAJB226K010 |
+| C2 | 1 | 10 µ F ± 10% tantalum capacitor AVX TAJA106K010 |
+| C3 | 1 | 0.1 µ F ± 10% ceramic capacitor (0402) Murata |
+| C6, C12, C13, C15, C20 | 5 | 100pF ± 5% ceramic capacitors (0201) Murata |
+| C8, C11, C16, C17, C18, C42 | 6 | 0.01 µ F ± 10% ceramic capacitors (0402) |
+| J1 - J4, J7 | 5 | SMA connectors, edge mount, EF Johnson 142-0701-851 |
+| J5, J8, J9 | 3 | SMB connectors, PC mount |
+| JP1, JP3, JP5 | 3 | 3-pin headers, 0.1in centers |
+| JP2, JP4, JP6, JP7 | 4 | 2-pin headers, 0.1in centers |
+| L1 | 1 | 47nH inductor (0402) |
+| L2 | 1 | 3.3nH inductor (0201) |
+| R1, R3, R5 | 3 | 2k Ω variable resistors Bourns 3296W-202 |
+| R2, R9 | 2 | 1k Ω ± 5% resistors (0402) |
+| R4 | 1 | 4.02k Ω ± 1% resistor (0402) |
+| R6 | 1 | 2k Ω ± 1% resistor (0402) |
+| TP1 - TP4, TP13, TP14, TP15, J10, J11 | 9 | Test points |
+| U1 | 1 | MAX3941ETG |
+| None | 1 | MAX3941 EV kit circuit board, rev A |
+| None | 1 | MAX3941 EV kit data sheet |
+| None | 1 | MAX3941 data sheet |
+| None | 7 | Shunts |
 
 <!-- image -->
 
@@ -40,17 +40,17 @@ The  MAX3941  evaluation  kit  (EV  kit)  is  an  assembled demonstration board 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART         | TEMP RANGE     | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX3941EVKIT | -40°C to +85°C | 24 THIN QFN  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3941EVKIT | -40°C to +85°C | 24 THIN QFN |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-444-2863 | 843-626-3123 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-444-2863 | 843-626-3123 |
 | EF Johnson | 402-474-4800 | 402-474-4858 |
-| Murata     | 415-964-6321 | 415-964-8165 |
+| Murata | 415-964-6321 | 415-964-8165 |
 
 Note: Please indicate that you are using the MAX3941 when ordering from these suppliers.
 
@@ -96,17 +96,17 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Adjustments and Control Descriptions
 
-| COMPONENT   | NAME      | FUNCTION                                                                                                                                                                                                                        |
-|-------------|-----------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JP1         | PWC       | This jumper enables/disables the pulse-width-control circuitry. Place a shunt on the top two pins to disable the PWC circuitry. Place a shunt on the bottom two pins to enable the PWC circuitry.                               |
-| JP3         | MODSET    | Place a jumper on the right-hand side of this jumper to connect the R MODSET potentiometer to the MAX3941. Place a jumper on the left-hand side of this jumper to connect the MODSET pin to the SMB connector for AC testing.   |
-| JP4         | PLRT      | Enables/disables the polarity inversion function. Shunt to invert the polarity of the output data. Shunting this jumper shorts the PLRT pin to V EE . Leave open for normal operation.                                          |
-| JP5         | BIASSET   | Place a jumper on the left-hand side of this jumper to connect the R BIASSET potentiometer to the MAX3941. Place a jumper on the right-hand side of this jumper to connect the BIASSET pin to the SMB connector for AC testing. |
-| JP6         | MODEN     | Enables/disables modulation output. Shunt to disable switching of the data output. When shunted, the output goes to the absorbtive (logic 0) state. Remove shunt to enable modulation.                                          |
-| JP7         | RTEN      | Enables/disables data retiming. Shunt to enable data retiming. Remove shunt for direct data transmission.                                                                                                                       |
-| R1          | R PWC     | Adjusts the EAM pulse width. Turn the potentiometer screw counter-clockwise to increase the logic 1 width.                                                                                                                      |
-| R3          | R MODSET  | Adjusts the EAM modulation current. Turn the potentiometer screw clockwise to increase the modulation amplitude (decrease the resistance of MODSET to GND).                                                                     |
-| R5          | R BIASSET | Adjusts the EAM bias current. Turn the potentiometer screw clockwise to increase bias current (decrease the resistance from BIASSET to GND).                                                                                    |
+| COMPONENT | NAME | FUNCTION |
+| - | - | - |
+| JP1 | PWC | This jumper enables/disables the pulse-width-control circuitry. Place a shunt on the top two pins to disable the PWC circuitry. Place a shunt on the bottom two pins to enable the PWC circuitry. |
+| JP3 | MODSET | Place a jumper on the right-hand side of this jumper to connect the R MODSET potentiometer to the MAX3941. Place a jumper on the left-hand side of this jumper to connect the MODSET pin to the SMB connector for AC testing. |
+| JP4 | PLRT | Enables/disables the polarity inversion function. Shunt to invert the polarity of the output data. Shunting this jumper shorts the PLRT pin to V EE . Leave open for normal operation. |
+| JP5 | BIASSET | Place a jumper on the left-hand side of this jumper to connect the R BIASSET potentiometer to the MAX3941. Place a jumper on the right-hand side of this jumper to connect the BIASSET pin to the SMB connector for AC testing. |
+| JP6 | MODEN | Enables/disables modulation output. Shunt to disable switching of the data output. When shunted, the output goes to the absorbtive (logic 0) state. Remove shunt to enable modulation. |
+| JP7 | RTEN | Enables/disables data retiming. Shunt to enable data retiming. Remove shunt for direct data transmission. |
+| R1 | R PWC | Adjusts the EAM pulse width. Turn the potentiometer screw counter-clockwise to increase the logic 1 width. |
+| R3 | R MODSET | Adjusts the EAM modulation current. Turn the potentiometer screw clockwise to increase the modulation amplitude (decrease the resistance of MODSET to GND). |
+| R5 | R BIASSET | Adjusts the EAM bias current. Turn the potentiometer screw clockwise to increase bias current (decrease the resistance from BIASSET to GND). |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

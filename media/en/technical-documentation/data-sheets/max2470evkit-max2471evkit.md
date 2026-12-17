@@ -17,50 +17,50 @@ Features
 
 ## Ordering Information
 
-| PART          | TEMP. RANGE    | IC PACKAGE   | SOT TOP MARK   |
-|---------------|----------------|--------------|----------------|
-| MAX2470 EVKIT | -40°C to +85°C | SOT23-6      | AAAX           |
-| MAX2471 EVKIT | -40°C to +85°C | SOT23-6      | AAAY           |
+| PART | TEMP. RANGE | IC PACKAGE | SOT TOP MARK |
+| - | - | - | - |
+| MAX2470 EVKIT | -40°C to +85°C | SOT23-6 | AAAX |
+| MAX2471 EVKIT | -40°C to +85°C | SOT23-6 | AAAY |
 
 ## Component Suppliers
 
-| SUPPLIER     | PHONE        | FAX          | URL                       |
-|--------------|--------------|--------------|---------------------------|
-| AVX          | 803-946-0690 | 803-626-3123 | http://www.avx- corp.com  |
+| SUPPLIER | PHONE | FAX | URL |
+| - | - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 | http://www.avx- corp.com |
 | E.F. Johnson | 402-474-4800 | 402-474-4858 | http://www.ef johnson.com |
 
 ## Component Lists
 
 ## Common Components for MAX2470/MAX2471 EV Kits
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                          |
-|----------------|-------|----------------------------------------------------------------------|
-| C1, C2, C3, C5 |     4 | 2200pF, 10%, 25V ceramic-chip capacitors (0603)                      |
-| C6             |     1 | 10µF, 10%, 10V tantalum capacitor AVX TAJC106K016                    |
-| R3, R4         |     2 | Optional 50 Ω input-termination resis- tors (0603) ( not installed ) |
-| J1, J2, J3     |     3 | SMA connectors (PC top mount) E.F. Johnson 142-0701-216              |
-| J5, J6         |     2 | Test points Mouser 151-203                                           |
-| None           |     1 | MAX2470/2471EVKIT PC board                                           |
-| None           |     1 | MAX2470/MAX2471 EV kit manual                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3, C5 | 4 | 2200pF, 10%, 25V ceramic-chip capacitors (0603) |
+| C6 | 1 | 10µF, 10%, 10V tantalum capacitor AVX TAJC106K016 |
+| R3, R4 | 2 | Optional 50 Ω input-termination resis- tors (0603) ( not installed ) |
+| J1, J2, J3 | 3 | SMA connectors (PC top mount) E.F. Johnson 142-0701-216 |
+| J5, J6 | 2 | Test points Mouser 151-203 |
+| None | 1 | MAX2470/2471EVKIT PC board |
+| None | 1 | MAX2470/MAX2471 EV kit manual |
 
 ## Additional Components for MAX2470 EV Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                        |
-|---------------|-------|----------------------------------------------------|
-| C7            |     1 | 2200pF, 10%, 25V ceramic-chip capacitor (0603)     |
-| JU1           |     1 | 3-pin header (0.100" centers) Digi-key S1012-36-ND |
-| JU1           |     1 | Shunt (jumper) Digi-key S9000-ND                   |
-| R1            |     1 | 0 Ω , 5% chip resistor (0603)                      |
-| R2            |     1 | 1k Ω , 5% chip resistor (0603)                     |
-| U1            |     1 | MAX2470EUT                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C7 | 1 | 2200pF, 10%, 25V ceramic-chip capacitor (0603) |
+| JU1 | 1 | 3-pin header (0.100" centers) Digi-key S1012-36-ND |
+| JU1 | 1 | Shunt (jumper) Digi-key S9000-ND |
+| R1 | 1 | 0 Ω , 5% chip resistor (0603) |
+| R2 | 1 | 1k Ω , 5% chip resistor (0603) |
+| U1 | 1 | MAX2470EUT |
 
 ## Additional Components for MAX2471 EV Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                            |
-|---------------|-------|--------------------------------------------------------|
-| C4            |     1 | 2200pF, 10%, 25V ceramic-chip capacitor (0603)         |
-| J4            |     1 | SMA connector (PC top mount) E.F. Johnson 142-0701-216 |
-| U1            |     1 | MAX2471EUT                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C4 | 1 | 2200pF, 10%, 25V ceramic-chip capacitor (0603) |
+| J4 | 1 | SMA connector (PC top mount) E.F. Johnson 142-0701-216 |
+| U1 | 1 | MAX2471EUT |
 
 1
 

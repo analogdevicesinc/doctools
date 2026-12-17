@@ -101,11 +101,11 @@ Use  of  EMI  filter  components  as  shown  in  Figure  1 in conjunction  with 
 
 *Default position
 
-| POSITION       | EN/UVLO PIN                                                  | MAXM15066_ OUTPUT                                     |
-|----------------|--------------------------------------------------------------|-------------------------------------------------------|
+| POSITION | EN/UVLO PIN | MAXM15066_ OUTPUT |
+| - | - | - |
 | Not Installed* | Connected to the center node of resistor- divider R1 and R2. | Programmed to startup at desired input-voltage level. |
-| 1-2            | Connected to V IN                                            | Enabled if V IN is greater than V IN(MIN).            |
-| 2-3            | Connected to GND                                             | Disabled                                              |
+| 1-2 | Connected to V IN | Enabled if V IN is greater than V IN(MIN). |
+| 2-3 | Connected to GND | Disabled |
 
 Figure 1. EMI Filter Components
 
@@ -123,14 +123,14 @@ The  MAXM15066  features  PFM  mode  of  operation  to increase the efficiency a
 
 ## Component Suppliers
 
-| SUPPLIER            | WEBSITE               |
-|---------------------|-----------------------|
-| Murata Americas     | www.murata.com        |
-| Nichicon            | www.nichicon.co.jp    |
-| Samsung Electronics | www.samsungsem.com    |
-| Vishay Dale         | www.vishay.com        |
-| TDK Corp.           | www.component.tdk.com |
-| Yageo               | www.yageo.com         |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
+| Nichicon | www.nichicon.co.jp |
+| Samsung Electronics | www.samsungsem.com |
+| Vishay Dale | www.vishay.com |
+| TDK Corp. | www.component.tdk.com |
+| Yageo | www.yageo.com |
 
 Note:
 
@@ -138,8 +138,8 @@ Indicate that you are using the MAXM15066 when contacting these component suppli
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXM15066EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -154,9 +154,9 @@ An  internal  regulator  provides  a  5V  nominal  supply  to power the internal
 
 Table 2. Mode of Operation (J2)
 
-| POSITION       | MODE PIN                                       |
-|----------------|------------------------------------------------|
-| 1-2            | Operates in PWM mode.                          |
+| POSITION | MODE PIN |
+| - | - |
+| 1-2 | Operates in PWM mode. |
 | Not Installed* | Operates in PFM mode at light-load conditions. |
 
 ## MAXM15066 5V Output Evaluation Kit
@@ -207,22 +207,22 @@ TUV Rheinland Final\_ScanV
 
 ## MAXM15066 5V EV Kit Bill of Materials
 
-|   ITEM |   QTY | DESIGNATION   | DESCRIPTION                                                   | MANUFACTURER PARTNUMBER-1   | MANUFACTURER PARTNUMBER-2          |
-|--------|-------|---------------|---------------------------------------------------------------|-----------------------------|------------------------------------|
-|      1 |     1 | C1            | 0.1µF±10%,100V, X7R ceramic capacitor (0603)                  | MURATA GRM188R72A104KA35    | YAGEO PHICOMP CC0603KRX7R0BB104    |
-|      2 |     1 | C2            | 4.7µF±20%,100V, Aluminimum Capacitor                          | NICHICON UUR2A4R7MCL6GS     |                                    |
-|      3 |     1 | C3            | 1µF±10%,100V, X7R ceramic capacitor (1206)                    | MURATA GRM31CR72A105KA01    | TDK C3216X7R2A105K160AA            |
-|      4 |     1 | C4            | 1µF±10%,16V, X7R ceramic capacitor (0603)                     | MURATA GRM188R71C105KA12    | TDK C1608X7R1C105K080AC            |
-|      5 |     1 | C5            | 10µF±10%,16V, X7R ceramic capacitor (0805)                    | MURATA GRM21BZ71C106KE15    | SAMSUNG ELECTRONICS CL21B106KOQNNN |
-|      6 |     1 | C6            | OPEN (OPTIONAL : 0.1μF±10%,50V, X7R ceramic capacitor (0603)) | Murata GRM188R71H104KA93    |                                    |
-|      7 |     1 | R1            | 2.2MΩ ±1% resistor (0402)                                     | VISHAY DALE CRCW04022M20FK  |                                    |
-|      8 |     1 | R2            | 374kΩ ±1% resistor (0402)                                     | VISHAY DALE CRCW0402374KFK  |                                    |
-|      9 |     1 | R3            | 100kΩ ±1% resistor (0402)                                     | VISHAY DALE CRCW0402100KFK  | YAGEO PHICOMP RC0402FR-07100KL     |
-|     10 |     1 | U1            | MAXM15066, 10-pin micro-SLIC Power Module                     | MAXIM MAXM15066AMB+T        |                                    |
-|     11 |     1 | L1            | OPTIONAL : 82µH Shielded Wirewound Inductor(2016)             | Murata LQH2MPN820MGRL       |                                    |
-|     12 |     1 | C7            | OPTIONAL : 0.1μF±10%,100V, X7R ceramic capacitor (0603)       | Murata GRM188R72A104KA35    |                                    |
-|     13 |     1 | C8            | OPTIONAL : 0.68μF±10%,100V, X7R ceramic capacitor (1206)      | Murata GRM31MR72A684KA35    |                                    |
-|     14 |     1 | C9            | OPTIONAL : 1μF±10%100V, X7R ceramic capacitor (1206)          | Murata GRM31CR72A105KA01L   |                                    |
+| ITEM | QTY | DESIGNATION | DESCRIPTION | MANUFACTURER PARTNUMBER-1 | MANUFACTURER PARTNUMBER-2 |
+| - | - | - | - | - | - |
+| 1 | 1 | C1 | 0.1µF±10%,100V, X7R ceramic capacitor (0603) | MURATA GRM188R72A104KA35 | YAGEO PHICOMP CC0603KRX7R0BB104 |
+| 2 | 1 | C2 | 4.7µF±20%,100V, Aluminimum Capacitor | NICHICON UUR2A4R7MCL6GS |  |
+| 3 | 1 | C3 | 1µF±10%,100V, X7R ceramic capacitor (1206) | MURATA GRM31CR72A105KA01 | TDK C3216X7R2A105K160AA |
+| 4 | 1 | C4 | 1µF±10%,16V, X7R ceramic capacitor (0603) | MURATA GRM188R71C105KA12 | TDK C1608X7R1C105K080AC |
+| 5 | 1 | C5 | 10µF±10%,16V, X7R ceramic capacitor (0805) | MURATA GRM21BZ71C106KE15 | SAMSUNG ELECTRONICS CL21B106KOQNNN |
+| 6 | 1 | C6 | OPEN (OPTIONAL : 0.1μF±10%,50V, X7R ceramic capacitor (0603)) | Murata GRM188R71H104KA93 |  |
+| 7 | 1 | R1 | 2.2MΩ ±1% resistor (0402) | VISHAY DALE CRCW04022M20FK |  |
+| 8 | 1 | R2 | 374kΩ ±1% resistor (0402) | VISHAY DALE CRCW0402374KFK |  |
+| 9 | 1 | R3 | 100kΩ ±1% resistor (0402) | VISHAY DALE CRCW0402100KFK | YAGEO PHICOMP RC0402FR-07100KL |
+| 10 | 1 | U1 | MAXM15066, 10-pin micro-SLIC Power Module | MAXIM MAXM15066AMB+T |  |
+| 11 | 1 | L1 | OPTIONAL : 82µH Shielded Wirewound Inductor(2016) | Murata LQH2MPN820MGRL |  |
+| 12 | 1 | C7 | OPTIONAL : 0.1μF±10%,100V, X7R ceramic capacitor (0603) | Murata GRM188R72A104KA35 |  |
+| 13 | 1 | C8 | OPTIONAL : 0.68μF±10%,100V, X7R ceramic capacitor (1206) | Murata GRM31MR72A684KA35 |  |
+| 14 | 1 | C9 | OPTIONAL : 1μF±10%100V, X7R ceramic capacitor (1206) | Murata GRM31CR72A105KA01L |  |
 
 Evaluates: MAXM15066 5V
 
@@ -270,10 +270,10 @@ MAXM15066 EV Kit PCB Layout-Silk Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                         | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------|-----------------|
-|                 0 | 6/19            | Initial release                                     | -               |
-|                .1 |                 | Corrected typo in the Benefits and Features section | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/19 | Initial release | - |
+| .1 |  | Corrected typo in the Benefits and Features section | 1 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https:/w.maximintegrated.com/en/storefront/storefront.html.
 

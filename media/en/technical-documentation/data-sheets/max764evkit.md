@@ -7,31 +7,31 @@ The MAX764 EV kit can also be used to evaluate the MAX765CSA (-12V output) or MA
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| C1            |     1 | 120µF, 20V, low-ESR tantalum capaci- tor Sprague 595D127X0020R7      |
-| C2            |     1 | 330µF, 10V, low-ESR tantalum capacitor Sprague 595D337X0010R7 *      |
-| C3, C4        |     2 | 0.1µF, 50V ceramic capacitors                                        |
-| R1, R2        |     0 | Open                                                                 |
-| L1            |     1 | 47µH, 0.72A power inductor Sumida CD54-470 or Coilcraft D03316-473   |
-| D1            |     1 | 1A, 30V Schottky diode (1N5818) Nihon EC10QS03 or Motorola MBRS130T3 |
-| U1            |     1 | MAX764CSA (8-pin SO)                                                 |
-| J1            |     1 | 3-pin header                                                         |
-| None          |     1 | Shunt                                                                |
-| None          |     1 | PC board                                                             |
-| None          |     1 | MAX764 data sheet                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 120µF, 20V, low-ESR tantalum capaci- tor Sprague 595D127X0020R7 |
+| C2 | 1 | 330µF, 10V, low-ESR tantalum capacitor Sprague 595D337X0010R7 * |
+| C3, C4 | 2 | 0.1µF, 50V ceramic capacitors |
+| R1, R2 | 0 | Open |
+| L1 | 1 | 47µH, 0.72A power inductor Sumida CD54-470 or Coilcraft D03316-473 |
+| D1 | 1 | 1A, 30V Schottky diode (1N5818) Nihon EC10QS03 or Motorola MBRS130T3 |
+| U1 | 1 | MAX764CSA (8-pin SO) |
+| J1 | 1 | 3-pin header |
+| None | 1 | Shunt |
+| None | 1 | PC board |
+| None | 1 | MAX764 data sheet |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER    | PHONE          | FAX            |
-|-------------|----------------|----------------|
-| IRC         | (704) 264-8861 | (704) 264-8866 |
-| Coilcraft   | (708) 639-6400 | (708) 639-1469 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| IRC | (704) 264-8861 | (704) 264-8866 |
+| Coilcraft | (708) 639-6400 | (708) 639-1469 |
 | Coiltronics | (407) 241-7876 | (407) 241-9339 |
-| Motorola    | (800) 521-6274 | (602) 244-4015 |
-| Nihon       | (805) 867-2555 | (805) 867-2556 |
-| Sprague     | (603) 224-1961 | (603) 224-1430 |
-| Sumida      | (708) 956-0666 | (708) 956-0702 |
+| Motorola | (800) 521-6274 | (602) 244-4015 |
+| Nihon | (805) 867-2555 | (805) 867-2556 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
+| Sumida | (708) 956-0666 | (708) 956-0702 |
 
 <!-- image -->
 
@@ -51,9 +51,9 @@ The MAX764 EV kit can also be used to evaluate the MAX765CSA (-12V output) or MA
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART           | TEMP. RANGE   | BOARD TYPE    |
-|----------------|---------------|---------------|
-| MAX764EVKIT-SO | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX764EVKIT-SO | 0°C to +70°C | Surface Mount |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_EV Kit
 
@@ -87,10 +87,10 @@ The 3-pin header J1 selects shutdown mode. Table 1 lists the selectable jumper o
 
 ## Table 1. Jumper J1 Functions
 
-| SHUNT LOCATION   | SHDN PIN         | MAX764 OUTPUT                 |
-|------------------|------------------|-------------------------------|
-| 1 & 2            | Connected to GND | MAX764 enabled, V OUT = -5.0V |
-| 2 & 3            | Connected to VIN | Shutdown mode, V OUT = 0V     |
+| SHUNT LOCATION | SHDN PIN | MAX764 OUTPUT |
+| - | - | - |
+| 1 & 2 | Connected to GND | MAX764 enabled, V OUT = -5.0V |
+| 2 & 3 | Connected to VIN | Shutdown mode, V OUT = 0V |
 
 ## Inductor Selection Notes
 

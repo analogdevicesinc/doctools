@@ -7,14 +7,14 @@ The MAX7313 EV kit provides printed-circuit board (PCB) pads for the MAX7313 I 2
 
 Windows Vista is a registered trademark of Microsoft Corp.
 
-| DESIGNATION           |   QTY | DESCRIPTION                                                                                          |
-|-----------------------|-------|------------------------------------------------------------------------------------------------------|
-| C1, C12, C14          |     3 | 10µF ±10%, 16V X5R ceramic capacitors (0805) Murata GRM21BR61C106K KEMET C0805C106K4PACTU            |
-| C2, C3                |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J TDK C1608C0G1H220J                 |
-| C4                    |     1 | 0.033µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C333K Taiyo Yuden EMK107BJ333KA (X5R) |
-| C5-C10, C17, C18, C22 |     9 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K TDK C1608X7R1C104K               |
-| C11, C13              |     2 | 1µF ±10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C105K TDK C1608X5R1C105K                 |
-| C15, C16              |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J TDK C1608C0G1H100J                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C12, C14 | 3 | 10µF ±10%, 16V X5R ceramic capacitors (0805) Murata GRM21BR61C106K KEMET C0805C106K4PACTU |
+| C2, C3 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J TDK C1608C0G1H220J |
+| C4 | 1 | 0.033µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C333K Taiyo Yuden EMK107BJ333KA (X5R) |
+| C5-C10, C17, C18, C22 | 9 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K TDK C1608X7R1C104K |
+| C11, C13 | 2 | 1µF ±10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C105K TDK C1608X5R1C105K |
+| C15, C16 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J TDK C1608C0G1H100J |
 
 <!-- image -->
 
@@ -31,26 +31,26 @@ Windows Vista is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART          | TYPE    |
-|---------------|---------|
+| PART | TYPE |
+| - | - |
 | MAX7313EVKIT+ | EV Kit* |
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                                    |
-|--------------------|-------|----------------------------------------------------------------------------------------------------------------|
-| C19                |     1 | 47µF ±20%, 10V low-ESR POSCAP (C) SANYO 10TPB47MC                                                              |
-| C20                |     1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J105KA AVX 06036D105KA Taiyo Yuden JMK107BJ105KA   |
-| C21                |     1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J475KA AVX 08056D475KA Taiyo Yuden JMK212BJ475KG |
-| D1-D4              |     4 | RGB LEDs (2.8mm x 3.2mm)                                                                                       |
-| D5-D8              |     4 | White LEDs (PLCC-2)                                                                                            |
-| D9                 |     1 | Green LED (0603)                                                                                               |
-| FB1                |     0 | Not installed, ferrite bead (0603)                                                                             |
-| H1                 |     0 | Not installed, 2 x 5-pin JTAG header                                                                           |
-| JU1, JU7, JU8, JU9 |     0 | Not installed, 3-pin headers                                                                                   |
-| JU2, JU3, JU4      |     3 | 5-pin headers, 0.100in centers                                                                                 |
-| JU5                |     1 | 3-pin header, 0.100in centers                                                                                  |
-| JU6                |     0 | Not installed, 2-pin header                                                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C19 | 1 | 47µF ±20%, 10V low-ESR POSCAP (C) SANYO 10TPB47MC |
+| C20 | 1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J105KA AVX 06036D105KA Taiyo Yuden JMK107BJ105KA |
+| C21 | 1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J475KA AVX 08056D475KA Taiyo Yuden JMK212BJ475KG |
+| D1-D4 | 4 | RGB LEDs (2.8mm x 3.2mm) |
+| D5-D8 | 4 | White LEDs (PLCC-2) |
+| D9 | 1 | Green LED (0603) |
+| FB1 | 0 | Not installed, ferrite bead (0603) |
+| H1 | 0 | Not installed, 2 x 5-pin JTAG header |
+| JU1, JU7, JU8, JU9 | 0 | Not installed, 3-pin headers |
+| JU2, JU3, JU4 | 3 | 5-pin headers, 0.100in centers |
+| JU5 | 1 | 3-pin header, 0.100in centers |
+| JU6 | 0 | Not installed, 2-pin header |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products 1
 
@@ -58,50 +58,50 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## MAX7313 Evaluation Kit
 
-| DESIGNATION        |   QTY | DESCRIPTION                                  |
-|--------------------|-------|----------------------------------------------|
-| JU10-JU13          |     4 | 2-pin headers, 0.100in centers               |
-| P1                 |     1 | USB series B right-angle PC mount receptacle |
-| R1, R2             |     2 | 27 Ω ±5% resistors (0603)                    |
-| R3, R31, R32, R33  |     4 | 1.5k Ω ±5% resistors (0603)                  |
-| R4                 |     1 | 470 Ω ±5% resistor (0603)                    |
-| R5                 |     1 | 2.2k Ω ±5% resistor (0603)                   |
-| R6                 |     1 | 10k Ω ±5% resistor (0603)                    |
-| R7                 |     1 | 169k Ω ±1% resistor (0603)                   |
-| R8                 |     1 | 100k Ω ±1% resistor (0603)                   |
-| R9-R13             |     0 | Not installed, resistors (0402)              |
-| R14                |     1 | 220 Ω ±5% resistor (0603)                    |
-| R15-R18            |     4 | 56 Ω ±5% resistors (0603)                    |
-| R19, R22, R25, R28 |     4 | 68 Ω ±5% resistors (0603)                    |
-| R20, R23, R26, R29 |     4 | 120 Ω ±5% resistors (0603)                   |
-| R21, R24, R27, R30 |     4 | 130 Ω ±5% resistors (0603)                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU10-JU13 | 4 | 2-pin headers, 0.100in centers |
+| P1 | 1 | USB series B right-angle PC mount receptacle |
+| R1, R2 | 2 | 27 Ω ±5% resistors (0603) |
+| R3, R31, R32, R33 | 4 | 1.5k Ω ±5% resistors (0603) |
+| R4 | 1 | 470 Ω ±5% resistor (0603) |
+| R5 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R6 | 1 | 10k Ω ±5% resistor (0603) |
+| R7 | 1 | 169k Ω ±1% resistor (0603) |
+| R8 | 1 | 100k Ω ±1% resistor (0603) |
+| R9-R13 | 0 | Not installed, resistors (0402) |
+| R14 | 1 | 220 Ω ±5% resistor (0603) |
+| R15-R18 | 4 | 56 Ω ±5% resistors (0603) |
+| R19, R22, R25, R28 | 4 | 68 Ω ±5% resistors (0603) |
+| R20, R23, R26, R29 | 4 | 120 Ω ±5% resistors (0603) |
+| R21, R24, R27, R30 | 4 | 130 Ω ±5% resistors (0603) |
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| U1            |     1 | 16-port GPIO with LED intensity control Maxim MAX7313AEG+ (24 QSOP) |
-| U2            |     1 | Microcontroller Maxim MAXQ2000-RAX+ (68 QFN- EP, 10 x 10)           |
-| U3            |     1 | LDO regulator Maxim MAX8511EXK25+ (5 SC70)                          |
-| U4            |     1 | Adjustable output LDO regulator Maxim MAX8512EXK+ (5 SC70)          |
-| U5            |     1 | UART-to-USB converter FTDI FT232BL (32 TQFP,7mmx 7mm)               |
-| U6            |     1 | 93C46 type 3-wire EEPROM Atmel AT93C46A-10SU-2.7 (8 SO)             |
-| Y1            |     1 | 16.000MHz crystal                                                   |
-| Y2            |     1 | 6.000MHz crystal                                                    |
-| -             |     8 | Shunts                                                              |
-| -             |     1 | PCB: Maxim MAX7313 Evaluation Kit+                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | 16-port GPIO with LED intensity control Maxim MAX7313AEG+ (24 QSOP) |
+| U2 | 1 | Microcontroller Maxim MAXQ2000-RAX+ (68 QFN- EP, 10 x 10) |
+| U3 | 1 | LDO regulator Maxim MAX8511EXK25+ (5 SC70) |
+| U4 | 1 | Adjustable output LDO regulator Maxim MAX8512EXK+ (5 SC70) |
+| U5 | 1 | UART-to-USB converter FTDI FT232BL (32 TQFP,7mmx 7mm) |
+| U6 | 1 | 93C46 type 3-wire EEPROM Atmel AT93C46A-10SU-2.7 (8 SO) |
+| Y1 | 1 | 16.000MHz crystal |
+| Y2 | 1 | 6.000MHz crystal |
+| - | 8 | Shunts |
+| - | 1 | PCB: Maxim MAX7313 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                 | PHONE        | WEBSITE               |
-|--------------------------|--------------|-----------------------|
-| AVX Corp.                | 843-946-0238 | www.avxcorp.com       |
-| Fairchild Semiconductor  | 888-522-5372 | www.fairchildsemi.com |
-| KEMET Corp.              | 864-963-6300 | www.kemet.com         |
-| Murata Mfg. Co. Ltd.     | 770-436-1300 | www.murata.com        |
-| SANYO Electric Co., Ltd. | 619-661-6835 | www.sanyodevice.com   |
-| Taiyo Yuden              | 800-348-2496 | www.t-yuden.com       |
-| TDK Corp.                | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corp. | 843-946-0238 | www.avxcorp.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
+| Murata Mfg. Co. Ltd. | 770-436-1300 | www.murata.com |
+| SANYO Electric Co., Ltd. | 619-661-6835 | www.sanyodevice.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX7313 when contacting these component suppliers.
 
@@ -118,13 +118,13 @@ Note: In the following section(s), software-related items are identified by bold
 
 ## MAX7313 EV Kit Files
 
-| FILE                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX7313.EXE         | Application program                        |
-| FTD2XX.INF          | USB device driver file                     |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX7313.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -166,17 +166,17 @@ Upon starting the program, the MAX7313 EV kit software establishes a connection 
 
 ## Table 1. Initial Configuration
 
-| REGISTER                                                  | INITIALIZE CONDITION                                                         | REGISTER DATA   |
-|-----------------------------------------------------------|------------------------------------------------------------------------------|-----------------|
-| Blink Phase 0 Outputs P7-P0                               | Outputs low                                                                  | 0x00            |
-| Blink Phase 0 Outputs P15-P8                              | Outputs low                                                                  | 0x00            |
-| Ports Configuration P7-P0                                 | Outputs                                                                      | 0x00            |
-| Ports Configuration P15-P8                                | Outputs                                                                      | 0x00            |
-| Blink Phase 1 Outputs P7-P0                               | High-impedance outputs                                                       | 0xFF            |
-| Blink Phase 1 Outputs P15-P8                              | High-impedance outputs                                                       | 0xFF            |
-| Master, O16 intensity                                     | PWM oscillator is enabled; master intensity is 1/15; O16 intensity is 8/16*  | 0x17            |
-| Configuration                                             | INT /O16 is interrupt output; blink is disabled; global intensity is enabled | 0x0C            |
-| Outputs intensity P1, P0 . . . Outputs intensity P15, P14 | PWM outputs (intensity duty cycle is 8/16)                                   | 0x77            |
+| REGISTER | INITIALIZE CONDITION | REGISTER DATA |
+| - | - | - |
+| Blink Phase 0 Outputs P7-P0 | Outputs low | 0x00 |
+| Blink Phase 0 Outputs P15-P8 | Outputs low | 0x00 |
+| Ports Configuration P7-P0 | Outputs | 0x00 |
+| Ports Configuration P15-P8 | Outputs | 0x00 |
+| Blink Phase 1 Outputs P7-P0 | High-impedance outputs | 0xFF |
+| Blink Phase 1 Outputs P15-P8 | High-impedance outputs | 0xFF |
+| Master, O16 intensity | PWM oscillator is enabled; master intensity is 1/15; O16 intensity is 8/16* | 0x17 |
+| Configuration | INT /O16 is interrupt output; blink is disabled; global intensity is enabled | 0x0C |
+| Outputs intensity P1, P0 . . . Outputs intensity P15, P14 | PWM outputs (intensity duty cycle is 8/16) | 0x77 |
 
 *See the Global Configuration/Status section.
 
@@ -210,11 +210,11 @@ Figure 1. MAX7313 Evaluation Software Main Window (Global and White LED Config/S
 
 Table 2. Intensity Control Scheme
 
-| CONFIGURATION          | STATIC OUTPUTS CHECKBOX   | MASTER INTENSITY TRACK BAR       | GLOBAL INTENSITY CONTROL CHECKBOX   | GLOBAL INTENSITY TRACK BAR       |
-|------------------------|---------------------------|----------------------------------|-------------------------------------|----------------------------------|
-| Static Outputs         | /boxcheckbld              | Disabled. Set at 0/15.           | X                                   | X                                |
-| PWM Outputs            | /box3                     | Enabled. Set from 1/15 to 15/15. | /boxcheckbld                        | Enabled. Set from 1/16 to 16/16. |
-| Static and PWM Outputs | /box3                     | Enabled. Set from 1/15 to 15/15. | /box3                               | Disabled.                        |
+| CONFIGURATION | STATIC OUTPUTS CHECKBOX | MASTER INTENSITY TRACK BAR | GLOBAL INTENSITY CONTROL CHECKBOX | GLOBAL INTENSITY TRACK BAR |
+| - | - | - | - | - |
+| Static Outputs | /boxcheckbld | Disabled. Set at 0/15. | X | X |
+| PWM Outputs | /box3 | Enabled. Set from 1/15 to 15/15. | /boxcheckbld | Enabled. Set from 1/16 to 16/16. |
+| Static and PWM Outputs | /box3 | Enabled. Set from 1/15 to 15/15. | /box3 | Disabled. |
 
 *See the Global Configuration/Status section.
 
@@ -334,10 +334,10 @@ The MAX7313 EV kit provides jumper JU1 to select the source for the V+ rail of t
 
 ## Table 3. JU1 Configuration
 
-| SHUNT LOCATION   | MAX7313 V+ PIN                                                                     | EV KIT 3.3V SUPPLY SOURCE   |
-|------------------|------------------------------------------------------------------------------------|-----------------------------|
-| 1-2*             | Connected to 3.3V                                                                  | Interface circuit           |
-| 2-3              | Connected to the VDD pad (cut the trace between pins 1-2 before shorting pins 2-3) | External supply             |
+| SHUNT LOCATION | MAX7313 V+ PIN | EV KIT 3.3V SUPPLY SOURCE |
+| - | - | - |
+| 1-2* | Connected to 3.3V | Interface circuit |
+| 2-3 | Connected to the VDD pad (cut the trace between pins 1-2 before shorting pins 2-3) | External supply |
 
 ## MAX7313 I 2 C Serial-Interface Address
 
@@ -351,13 +351,13 @@ The MAX7313 EV kit provides jumpers JU2, JU3, and JU4 for configuring the I 2 C 
 
 ## Table 4. JU2, JU3, and JU4 Configuration
 
-| SHUNT LOCATION   | MAX7313 AD_ PIN      |
-|------------------|----------------------|
-| 1-2              | Connected to V+      |
-| 1-3*             | Connected to GND     |
-| 1-4              | Connected to SCL     |
-| 1-5              | Connected to SDA     |
-| Not installed    | Connected to AD_ pad |
+| SHUNT LOCATION | MAX7313 AD_ PIN |
+| - | - |
+| 1-2 | Connected to V+ |
+| 1-3* | Connected to GND |
+| 1-4 | Connected to SCL |
+| 1-5 | Connected to SDA |
+| Not installed | Connected to AD_ pad |
 
 ## I 2 C Interface
 
@@ -382,10 +382,10 @@ When evaluating the EV kit with a user-supplied interface, ensure that the SCL, 
 
 ## Table 5. JU7, JU8, and JU9 Configuration
 
-| JU7 SHUNT LOCATION ( INT )   | JU8 SHUNT LOCATION (SCL)   | JU9 SHUNT LOCATION (SDA)   | I 2C INTERFACE                                                                                            |
-|------------------------------|----------------------------|----------------------------|-----------------------------------------------------------------------------------------------------------|
-| 1-2*                         | 1-2*                       | 1-2*                       | On-board                                                                                                  |
-| 2-3                          | 2-3                        | 2-3                        | User-supplied (cut the trace between pins 1-2 of JU7, JU8, JU9 before shorting pins 2-3 of JU7, JU8, JU9) |
+| JU7 SHUNT LOCATION ( INT ) | JU8 SHUNT LOCATION (SCL) | JU9 SHUNT LOCATION (SDA) | I 2C INTERFACE |
+| - | - | - | - |
+| 1-2* | 1-2* | 1-2* | On-board |
+| 2-3 | 2-3 | 2-3 | User-supplied (cut the trace between pins 1-2 of JU7, JU8, JU9 before shorting pins 2-3 of JU7, JU8, JU9) |
 
 ## LED Supply
 
@@ -405,10 +405,10 @@ The EV kit circuit can also be reconfigured for evaluating a 5V-rated relay by u
 
 ## Table 6. JU5 Configuration
 
-| SHUNT LOCATION   | LED SUPPLY VOLTAGE                                                        |
-|------------------|---------------------------------------------------------------------------|
-| 1-2*             | PC's USB port                                                             |
-| 2-3              | External supply (cut the trace between pins 1-2 before shorting pins 2-3) |
+| SHUNT LOCATION | LED SUPPLY VOLTAGE |
+| - | - |
+| 1-2* | PC's USB port |
+| 2-3 | External supply (cut the trace between pins 1-2 before shorting pins 2-3) |
 
 ## MAX7313 Evaluation Kit
 

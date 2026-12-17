@@ -38,8 +38,8 @@ Figure 1. MAX20345\_SYS\_EVKIT\_B
 
 ## MAX20345 EV KIT Files
 
-| FILE                       | DECRIPTION     |
-|----------------------------|----------------|
+| FILE | DECRIPTION |
+| - | - |
 | MAX20345EVKitSetupVxxx.exe | PC GUI Program |
 
 Ordering Information appears at end of data sheet.
@@ -206,48 +206,48 @@ Figure 7. MAX20345\_SYS\_EVKIT\_B
 
 ## Table 1. Jumper Table (J1-J3)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                     |
-|----------|------------------|-------------------------------------------------|
-| JP1      | 1-2              | SDA connect to ground                           |
-| JP1      | 2-3              | SCL connect to ground                           |
-| JP2      | 1-2*             | VIO connect to 3.3V from PMOD                   |
-| JP3      | 1-2              | CHGIN connect to USB VBUS from J1               |
-| JP4      | 1-2              | MPC3 pull up to VIO                             |
-| JP4      | 2-3              | MPC3 pull down to ground                        |
-| JP5      | 1-2              | MPC2 pull up to VIO                             |
-| JP5      | 2-3              | MPC2 pull down to ground                        |
-| JP6      | 1-2              | MPC1 pull down to ground                        |
-| JP6      | 1-3              | MPC1 connect to GPIO4                           |
-| JP6      | 1-4              | MPC1 pull up to VIO                             |
-| JP7      | 1-2              | MPC0 pull down to ground                        |
-| JP7      | 1-3              | MPC0 connect to GPIO3                           |
-| JP7      | 1-4              | MPC0 pull up to VIO                             |
-| JP8      | 1-2              | PFN2 pull down to ground                        |
-| JP8      | 1-3              | PFN2 connect to GPIO2                           |
-| JP8      | 1-4              | PFN2 pull up to VIO                             |
-| JP9      | 1-2              | PFN1 pull down to ground                        |
-| JP9      | 1-3              | PFN1 connect to GPIO1                           |
-| JP9      | 1-4              | PFN1 pull up to VIO                             |
-| JP10     | 1-2*             | INT connect to pull up VIO and DS2              |
-| JP11     | 1-2*             | RST connect to pull up VIO and DS3              |
-| JP12     | 1-2              | ISET connect to potentiometer                   |
-| JP12     | 2-3*             | ISET connect to 10kΩ (fast-charge current 0.2A) |
-| JP13     | 1-2*             | THM connect to TPU for thermistor monitoring    |
-| JP14     | 1-2              | THM connect to potentiometer                    |
-| JP14     | 2-3*             | THM connect to 10kΩ (50%/room zone)             |
-| JP15     | 1-2*             | VHC connect to USB VBUS2 from JP3               |
-| JP16     | 1-2*             | BATSIM connect to BAT                           |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JP1 | 1-2 | SDA connect to ground |
+| JP1 | 2-3 | SCL connect to ground |
+| JP2 | 1-2* | VIO connect to 3.3V from PMOD |
+| JP3 | 1-2 | CHGIN connect to USB VBUS from J1 |
+| JP4 | 1-2 | MPC3 pull up to VIO |
+| JP4 | 2-3 | MPC3 pull down to ground |
+| JP5 | 1-2 | MPC2 pull up to VIO |
+| JP5 | 2-3 | MPC2 pull down to ground |
+| JP6 | 1-2 | MPC1 pull down to ground |
+| JP6 | 1-3 | MPC1 connect to GPIO4 |
+| JP6 | 1-4 | MPC1 pull up to VIO |
+| JP7 | 1-2 | MPC0 pull down to ground |
+| JP7 | 1-3 | MPC0 connect to GPIO3 |
+| JP7 | 1-4 | MPC0 pull up to VIO |
+| JP8 | 1-2 | PFN2 pull down to ground |
+| JP8 | 1-3 | PFN2 connect to GPIO2 |
+| JP8 | 1-4 | PFN2 pull up to VIO |
+| JP9 | 1-2 | PFN1 pull down to ground |
+| JP9 | 1-3 | PFN1 connect to GPIO1 |
+| JP9 | 1-4 | PFN1 pull up to VIO |
+| JP10 | 1-2* | INT connect to pull up VIO and DS2 |
+| JP11 | 1-2* | RST connect to pull up VIO and DS3 |
+| JP12 | 1-2 | ISET connect to potentiometer |
+| JP12 | 2-3* | ISET connect to 10kΩ (fast-charge current 0.2A) |
+| JP13 | 1-2* | THM connect to TPU for thermistor monitoring |
+| JP14 | 1-2 | THM connect to potentiometer |
+| JP14 | 2-3* | THM connect to 10kΩ (50%/room zone) |
+| JP15 | 1-2* | VHC connect to USB VBUS2 from JP3 |
+| JP16 | 1-2* | BATSIM connect to BAT |
 
 *Default position.
 
 ## Table 2. Connectors Description
 
-| CONNECTOR   | DESCRIPTION                                     |
-|-------------|-------------------------------------------------|
-| J1          | Connect to USB cable for CHGIN voltage          |
-| J2          | Connect to battery                              |
-| J3          | Connect to MAXPICO2PMB#                         |
-| J4          | Connect to the USB cable for battery simulation |
+| CONNECTOR | DESCRIPTION |
+| - | - |
+| J1 | Connect to USB cable for CHGIN voltage |
+| J2 | Connect to battery |
+| J3 | Connect to MAXPICO2PMB# |
+| J4 | Connect to the USB cable for battery simulation |
 
 Evaluates: MAX20345
 
@@ -265,8 +265,8 @@ This section covers the procedure to update the PICO2PMB Adapter  Board  with  t
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20345EVSYS# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -283,63 +283,63 @@ Figure 8. Enter Maintenance Mode on the MAX32625PICO
 
 ## MAX20345 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                                                                | DNI/DNP   |   QTY | MFG PART #                                                                                  | MANUFACTURER                             | VALUE                | DESCRIPTION                                                                                                         | COMMENTS   |
-|--------|------------------------------------------------------------------------|-----------|-------|---------------------------------------------------------------------------------------------|------------------------------------------|----------------------|---------------------------------------------------------------------------------------------------------------------|------------|
-|      1 | BATSIM, TP1, TP2, TP4-TP6, TP8, TP10-TP13, TP18-TP21, TP34, TP36, TP37 |           |    18 | 5003                                                                                        | KEYSTONE                                 | N/A                  | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |            |
-|      2 | BBOUT_S, BK1OUT_S- BK3OUT_S, TP14, TP15                                |           |     6 | 5002                                                                                        | KEYSTONE                                 | N/A                  | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER;               |            |
-|      3 | C1, C4, C13                                                            |           |     3 | C1005X5R0J225K050BC; CL05A225KQ5NSN                                                         | TDK;SAMSUNG                              | 2.2UF                | CAP; SMT (0402); 2.2UF; 10%; 6.3V; X5R; CERAMIC                                                                     |            |
-|      4 | C2                                                                     |           |     1 | C1005X5R1V225K050BC                                                                         | TDK                                      | 2.2UF                | CAP; SMT (0402); 2.2UF; 10%; 35V; X5R; CERAMIC                                                                      |            |
-|      5 | C5                                                                     |           |     1 | C1005X7S1A225K050BC                                                                         | TDK                                      | 2.2UF                | CAP; SMT (0402); 2.2UF; 10%; 10V; X7S; CERAMIC                                                                      |            |
-|      6 | C6-C9, C11, C18, C20, C40                                              |           |     8 | GRM155R60J226ME11                                                                           | MURATA                                   | 22UF                 | CAP; SMT (0402); 22UF; 20%; 6.3V; X5R; CERAMIC;                                                                     |            |
-|      7 | C10, C12, C15, C16                                                     |           |     4 | C1005X5R0J475K050BC                                                                         | TDK                                      | 4.7UF                | CAP; SMT (0402); 4.7UF; 10%; 6.3V; X5R; CERAMIC                                                                     |            |
-|      8 | C23, C27                                                               |           |     2 | GRM31CR71H475KA12; GRJ31CR71H475KE11; GXM31CR71H475KA10; UMK316AB7475KL; GRM31CR71H475KA12L | MURATA;MURATA;MURATA; TAIYO YUDEN;MURATA | 4.7UF                | CAP; SMT (1206); 4.7UF; 10%; 50V; X7R; CERAMIC                                                                      |            |
-|      9 | C24                                                                    |           |     1 | C1608X5R1H104K080AA                                                                         | TDK                                      | 0.1UF                | CAP; SMT (0603); 0.1UF; 10%; 50V; X5R; CERAMIC                                                                      |            |
-|     10 | C26                                                                    |           |     1 | C0603C225K9PAC; GRM188R60J225KE01; C1608X5R0J225K080AB                                      | KEMET;MURATA;TDK                         | 2.2UF                | CAP; SMT (0603); 2.2UF; 10%; 6.3V; X5R; CERAMIC;                                                                    |            |
-|     11 | C28                                                                    |           |     1 | C0603C475K9PAC                                                                              | KEMET                                    | 4.7UF                | CAP; SMT (0603); 4.7UF; 10%; 6.3V; X5R; CERAMIC;                                                                    |            |
-|     12 | C29                                                                    |           |     1 | C0402X7R500-222KNE; GRM155R71H222KA01; C1005X7R1H222K050BA                                  | VENKEL LTD.;MURATA;TDK                   | 2200PF               | CAP; SMT (0402); 2200PF; 10%; 50V; X7R; CERAMIC                                                                     |            |
-|     13 | C30                                                                    |           |     1 | C0603C104K8RAC                                                                              | KEMET                                    | 0.1UF                | CAP; SMT (0603); 0.1UF; 10%; 10V; X7R; CERAMIC                                                                      |            |
-|     14 | C31                                                                    |           |     1 | C3216X5R1C476M160AB; GRM31CR61C476ME44                                                      | TDK;MURATA                               | 47UF                 | CAP; SMT (1206); 47UF; 20%; 16V; X5R; CERAMIC                                                                       |            |
-|     15 | C32                                                                    |           |     1 | C3216X5R1H106K160AB; GRM31CR61H106KA12                                                      | TDK;MURATA                               | 10UF                 | CAP; SMT (1206); 10UF; 10%; 50V; X5R; CERAMIC                                                                       |            |
-|     16 | C34                                                                    |           |     1 | GRM188R60J105KA01                                                                           | MURATA                                   | 1UF                  | CAP; SMT (0603); 1UF; 10%; 6.3V; X5R; CERAMIC;                                                                      |            |
-|     17 | DS1-DS3, DS10                                                          |           |     4 | LG L29K-G2J1-24                                                                             | OSRAM                                    | LG L29K-G2J1-24      | DIODE; LED; SMT (0603); Vf=1.7V; If(test)=0.002A; -40 DEGC TO +100 DEGC                                             |            |
-|     18 | J1, J4                                                                 |           |     2 | ZX62D-B-5P8                                                                                 | HIROSE ELECTRIC CO LTD.                  | ZX62D-B-5P8          | CONNECTOR; MALE; SMT; MICRO UNIVERSAL SERIES BUS B-TYPE CONNECTOR; RIGHT ANGLE; 5PINS                               |            |
-|     19 | J2                                                                     |           |     1 | 800-10-002-10-001000                                                                        | MILLMAX                                  | 800-10-002-10-001000 | CONNECTOR; MALE; TH; SINGLE ROW; STRAIGHT; 2PINS                                                                    |            |
-|     20 | J3                                                                     |           |     1 | PBC06DBAN                                                                                   | SULLINS ELECTRONICS CORP.                | PBC06DBAN            | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; RIGHT ANGLE; 12PINS; 12PINS - ALTERNATE PIN NUMBERING                     |            |
-|     21 | JP1, JP4, JP5, JP12, JP14                                              |           |     5 | PBC03SAAN                                                                                   | SULLINS                                  | PBC03SAAN            | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC                                    |            |
-|     22 | JP2, JP3, JP10, JP11, JP13, JP15, JP16                                 |           |     7 | PBC02SAAN                                                                                   | SULLINS ELECTRONICS CORP.                | PBC02SAAN            | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                           |            |
-|     23 | JP6-JP9                                                                |           |     4 | TSW-104-07-L-S                                                                              | SAMTEC                                   | TSW-104-07-L-S       | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 4PINS                                   |            |
-|     24 | L1-L3, L5                                                              |           |     4 | DFE201612E-2R2M                                                                             | MURATA                                   | 2.2UH                | INDUCTOR; SMT (0806); WIREWOUND CHIP; 2.2UH; TOL=+/-20%; 1.8A                                                       |            |
-|     25 | MISC1                                                                  |           |     1 | MAXPICO2PMB#                                                                                | MAXIM                                    | MAXPICO2PMB#         | ACCESSORY; BRD; PACKOUT; MAXPICO2PMB ADAPTER BOARD                                                                  |            |
-|     26 | PB1                                                                    |           |     1 | 1825910-6                                                                                   | TE CONNECTIVITY                          | 1825910-6            | SWITCH; SPST; THROUGH HOLE; 24V; 0.05A; TACTILE SWITCH; RCOIL=0 OHM; RINSULATION=100M OHM; TE CONNECTIVITY          |            |
-|     27 | R1, R2, R10, R11, R38-R40, R49, R53                                    |           |     9 | RC0402FR-0710KL                                                                             | YAGEO PHICOMP                            | 10K                  | RES; SMT (0402); 10K; 1%; +/-100PPM/DEGC; 0.0630W                                                                   |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | BATSIM, TP1, TP2, TP4-TP6, TP8, TP10-TP13, TP18-TP21, TP34, TP36, TP37 |  | 18 | 5003 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 2 | BBOUT_S, BK1OUT_S- BK3OUT_S, TP14, TP15 |  | 6 | 5002 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; |  |
+| 3 | C1, C4, C13 |  | 3 | C1005X5R0J225K050BC; CL05A225KQ5NSN | TDK;SAMSUNG | 2.2UF | CAP; SMT (0402); 2.2UF; 10%; 6.3V; X5R; CERAMIC |  |
+| 4 | C2 |  | 1 | C1005X5R1V225K050BC | TDK | 2.2UF | CAP; SMT (0402); 2.2UF; 10%; 35V; X5R; CERAMIC |  |
+| 5 | C5 |  | 1 | C1005X7S1A225K050BC | TDK | 2.2UF | CAP; SMT (0402); 2.2UF; 10%; 10V; X7S; CERAMIC |  |
+| 6 | C6-C9, C11, C18, C20, C40 |  | 8 | GRM155R60J226ME11 | MURATA | 22UF | CAP; SMT (0402); 22UF; 20%; 6.3V; X5R; CERAMIC; |  |
+| 7 | C10, C12, C15, C16 |  | 4 | C1005X5R0J475K050BC | TDK | 4.7UF | CAP; SMT (0402); 4.7UF; 10%; 6.3V; X5R; CERAMIC |  |
+| 8 | C23, C27 |  | 2 | GRM31CR71H475KA12; GRJ31CR71H475KE11; GXM31CR71H475KA10; UMK316AB7475KL; GRM31CR71H475KA12L | MURATA;MURATA;MURATA; TAIYO YUDEN;MURATA | 4.7UF | CAP; SMT (1206); 4.7UF; 10%; 50V; X7R; CERAMIC |  |
+| 9 | C24 |  | 1 | C1608X5R1H104K080AA | TDK | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 50V; X5R; CERAMIC |  |
+| 10 | C26 |  | 1 | C0603C225K9PAC; GRM188R60J225KE01; C1608X5R0J225K080AB | KEMET;MURATA;TDK | 2.2UF | CAP; SMT (0603); 2.2UF; 10%; 6.3V; X5R; CERAMIC; |  |
+| 11 | C28 |  | 1 | C0603C475K9PAC | KEMET | 4.7UF | CAP; SMT (0603); 4.7UF; 10%; 6.3V; X5R; CERAMIC; |  |
+| 12 | C29 |  | 1 | C0402X7R500-222KNE; GRM155R71H222KA01; C1005X7R1H222K050BA | VENKEL LTD.;MURATA;TDK | 2200PF | CAP; SMT (0402); 2200PF; 10%; 50V; X7R; CERAMIC |  |
+| 13 | C30 |  | 1 | C0603C104K8RAC | KEMET | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 10V; X7R; CERAMIC |  |
+| 14 | C31 |  | 1 | C3216X5R1C476M160AB; GRM31CR61C476ME44 | TDK;MURATA | 47UF | CAP; SMT (1206); 47UF; 20%; 16V; X5R; CERAMIC |  |
+| 15 | C32 |  | 1 | C3216X5R1H106K160AB; GRM31CR61H106KA12 | TDK;MURATA | 10UF | CAP; SMT (1206); 10UF; 10%; 50V; X5R; CERAMIC |  |
+| 16 | C34 |  | 1 | GRM188R60J105KA01 | MURATA | 1UF | CAP; SMT (0603); 1UF; 10%; 6.3V; X5R; CERAMIC; |  |
+| 17 | DS1-DS3, DS10 |  | 4 | LG L29K-G2J1-24 | OSRAM | LG L29K-G2J1-24 | DIODE; LED; SMT (0603); Vf=1.7V; If(test)=0.002A; -40 DEGC TO +100 DEGC |  |
+| 18 | J1, J4 |  | 2 | ZX62D-B-5P8 | HIROSE ELECTRIC CO LTD. | ZX62D-B-5P8 | CONNECTOR; MALE; SMT; MICRO UNIVERSAL SERIES BUS B-TYPE CONNECTOR; RIGHT ANGLE; 5PINS |  |
+| 19 | J2 |  | 1 | 800-10-002-10-001000 | MILLMAX | 800-10-002-10-001000 | CONNECTOR; MALE; TH; SINGLE ROW; STRAIGHT; 2PINS |  |
+| 20 | J3 |  | 1 | PBC06DBAN | SULLINS ELECTRONICS CORP. | PBC06DBAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; RIGHT ANGLE; 12PINS; 12PINS - ALTERNATE PIN NUMBERING |  |
+| 21 | JP1, JP4, JP5, JP12, JP14 |  | 5 | PBC03SAAN | SULLINS | PBC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC |  |
+| 22 | JP2, JP3, JP10, JP11, JP13, JP15, JP16 |  | 7 | PBC02SAAN | SULLINS ELECTRONICS CORP. | PBC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |  |
+| 23 | JP6-JP9 |  | 4 | TSW-104-07-L-S | SAMTEC | TSW-104-07-L-S | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 4PINS |  |
+| 24 | L1-L3, L5 |  | 4 | DFE201612E-2R2M | MURATA | 2.2UH | INDUCTOR; SMT (0806); WIREWOUND CHIP; 2.2UH; TOL=+/-20%; 1.8A |  |
+| 25 | MISC1 |  | 1 | MAXPICO2PMB# | MAXIM | MAXPICO2PMB# | ACCESSORY; BRD; PACKOUT; MAXPICO2PMB ADAPTER BOARD |  |
+| 26 | PB1 |  | 1 | 1825910-6 | TE CONNECTIVITY | 1825910-6 | SWITCH; SPST; THROUGH HOLE; 24V; 0.05A; TACTILE SWITCH; RCOIL=0 OHM; RINSULATION=100M OHM; TE CONNECTIVITY |  |
+| 27 | R1, R2, R10, R11, R38-R40, R49, R53 |  | 9 | RC0402FR-0710KL | YAGEO PHICOMP | 10K | RES; SMT (0402); 10K; 1%; +/-100PPM/DEGC; 0.0630W |  |
 
 ## Evaluates: MAX20345
 
 ## MAX20345 EV Kit Bill of Materials (continued)
 
-| ITEM   | REF_DES                                             | DNI/DNP   |   QTY | MFG PART #                  | MANUFACTURER                          | VALUE         | DESCRIPTION                                                                                                                                                                                             | COMMENTS   |
-|--------|-----------------------------------------------------|-----------|-------|-----------------------------|---------------------------------------|---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
-| 28     | R6, R13, R15, R16                                   | -         |     4 | ERJ-2RKF1001                | PANASONIC                             | 1K            | RES; SMT (0402); 1K; 1%; +/-100PPM/DEGC; 0.1000W                                                                                                                                                        |            |
-| 29     | R8, R9, R12, R42                                    | -         |     4 | CRCW0402499RFK              | VISHAY DALE                           |               | 499 RES; SMT (0402); 499; 1%; +/-100PPM/DEGC; 0.0630W                                                                                                                                                   |            |
-| 30     | R14, R63                                            | -         |     2 | PV36Y105C01B00              | MURATA                                | 1M            | RESISTOR; THROUGH-HOLE-RADIAL LEAD; PV36 SERIES; 1M OHM; 10%; 100PPM; 0.5W; TRIMMER POTENTIOMETER; 25 TURNS; MOLDER CERAMIC OVER METAL FILM                                                             |            |
-| 31     | R17-R21, R23-R27, R34, R35, R45, R46, R48, R50, R57 | -         |    17 | ERJ-2GEJ104                 | PANASONIC                             | 100K          | RES; SMT (0402); 100K; 5%; +/-200PPM/DEGC; 0.1000W                                                                                                                                                      |            |
-| 32     | R51                                                 | -         |     1 | ERJ-2GE0R00                 | PANASONIC                             |               | 0 RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W                                                                                                                                                           |            |
-| 33     | R52                                                 | -         |     1 | ERJ-2RKF5100                | PANASONIC                             |               | 510 RES; SMT (0402); 510; 1%; +/-100PPM/DEGC; 0.1000W                                                                                                                                                   |            |
-| 34     | R54, R56                                            | -         |     2 | WSL0805R1000FEA18           | VISHAY DALE                           |               | 0.1 RES; SMT (0805); 0.1; 1%; +/-75PPM/DEGC; 0.1250W                                                                                                                                                    |            |
-| 35     | R58                                                 | -         |     1 | 3296Y-1-253LF               | BOURNS                                | 25K           | RESISTOR; THROUGH-HOLE-RADIAL LEAD; 3296 SERIES; 25K OHM; 10%; 100PPM; 0.5W; SQUARE TRIMMING POTENTIOMETER; 25 TURNS; MOLDER CERAMIC OVER METAL FILM                                                    |            |
-| 36     | R59                                                 | -         |     1 | ERJ-2RKF1152                | PANASONIC                             | 11.5K         | RES; SMT (0402); 11.5K; 1%; +/-100PPM/DEGC; 0.1000W                                                                                                                                                     |            |
-| 37     | R61                                                 | -         |     1 | CRCW04023K40FK              | VISHAY DALE                           | 3.4K          | RES; SMT (0402); 3.4K; 1%; +/-100PPM/DEGC; 0.0630W                                                                                                                                                      |            |
-| 38     | SPACER1-SPACER4                                     | -         |     4 | 9032                        | KEYSTONE                              |               | 9032 MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                                                                                                          |            |
-| 39     | SU1-SU16                                            | -         |    16 | S1100-B;SX1100-B; STC02SYAN | KYCON;KYCON;SULLINS ELECTRONICS CORP. | SX1100-B      | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED                                                                                                 |            |
-| 40     | TP9, VHC                                            | -         |     2 | 5000                        | KEYSTONE                              | N/A           | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                                                        |            |
-| 41     | TP22-TP33                                           | -         |    12 | 5001                        | KEYSTONE                              | N/A           | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                                                      |            |
-| 42     | U1                                                  | -         |     1 | MAX20345AEWN+               | MAXIM                                 | MAX20345AEWN+ | EVKIT PART - IC; PMIC WITH ULTRA- LOW IQ VOLTAGE REGULATORS; OHR DRIVER AND CHARGER FOR SMALL LITHIUM ION SYSTEMS; WLP 56 PINS; 0.4MM PITCH; PACKAGE CODE: W563H3+1; PACKAGE OUTLINE DRAWING: 21-100260 |            |
-| 43     | U2                                                  | -         |     1 | OPA569AIDWPR                | TEXAS INSTRUMENTS                     | OPA569AIDWPR  | IC; AMP; RAIL-TO-RAIL I/O; POWER AMPLIFIER; WSOIC20-EP 300MIL                                                                                                                                           |            |
-| 44     | U3                                                  | -         |     1 | MAX8880EUT+                 | MAXIM                                 | MAX8880EUT+   | IC; VREG; ULTRA-LOW-IQ LOW- DROPOUT LINEAR REGULATOR WITH POK; SOT23-6                                                                                                                                  |            |
-| 45     | U4                                                  | -         |     1 | NC7WZ07P6X                  | FAIRCHILD SEMICONDUCTOR               | NC7WZ07P6X    | IC; BUF; TINY LOGIC ULTRA-HIGH SPEED DUAL BUFFER; SC70-6                                                                                                                                                |            |
-| 46     | PCB                                                 | -         |     1 | MAX20345SYS                 | MAXIM                                 | PCB           | PCB:MAX20345SYS                                                                                                                                                                                         | -          |
-| 47     | MISC2-MISC4                                         | DNI       |     3 | 3025010-03                  | QUALTEK ELECTRONICS CORP              | 3025010-03    | CONNECTOR; MALE; USB-A_MINI-B; USB 4P(A)/M - USB MINI 5P(B)/M; STRAIGHT; 36IN                                                                                                                           |            |
-| TOTAL  | TOTAL                                               | TOTAL     |   166 |                             |                                       |               |                                                                                                                                                                                                         |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 28 | R6, R13, R15, R16 | - | 4 | ERJ-2RKF1001 | PANASONIC | 1K | RES; SMT (0402); 1K; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 29 | R8, R9, R12, R42 | - | 4 | CRCW0402499RFK | VISHAY DALE |  | 499 RES; SMT (0402); 499; 1%; +/-100PPM/DEGC; 0.0630W |  |
+| 30 | R14, R63 | - | 2 | PV36Y105C01B00 | MURATA | 1M | RESISTOR; THROUGH-HOLE-RADIAL LEAD; PV36 SERIES; 1M OHM; 10%; 100PPM; 0.5W; TRIMMER POTENTIOMETER; 25 TURNS; MOLDER CERAMIC OVER METAL FILM |  |
+| 31 | R17-R21, R23-R27, R34, R35, R45, R46, R48, R50, R57 | - | 17 | ERJ-2GEJ104 | PANASONIC | 100K | RES; SMT (0402); 100K; 5%; +/-200PPM/DEGC; 0.1000W |  |
+| 32 | R51 | - | 1 | ERJ-2GE0R00 | PANASONIC |  | 0 RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W |  |
+| 33 | R52 | - | 1 | ERJ-2RKF5100 | PANASONIC |  | 510 RES; SMT (0402); 510; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 34 | R54, R56 | - | 2 | WSL0805R1000FEA18 | VISHAY DALE |  | 0.1 RES; SMT (0805); 0.1; 1%; +/-75PPM/DEGC; 0.1250W |  |
+| 35 | R58 | - | 1 | 3296Y-1-253LF | BOURNS | 25K | RESISTOR; THROUGH-HOLE-RADIAL LEAD; 3296 SERIES; 25K OHM; 10%; 100PPM; 0.5W; SQUARE TRIMMING POTENTIOMETER; 25 TURNS; MOLDER CERAMIC OVER METAL FILM |  |
+| 36 | R59 | - | 1 | ERJ-2RKF1152 | PANASONIC | 11.5K | RES; SMT (0402); 11.5K; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 37 | R61 | - | 1 | CRCW04023K40FK | VISHAY DALE | 3.4K | RES; SMT (0402); 3.4K; 1%; +/-100PPM/DEGC; 0.0630W |  |
+| 38 | SPACER1-SPACER4 | - | 4 | 9032 | KEYSTONE |  | 9032 MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |  |
+| 39 | SU1-SU16 | - | 16 | S1100-B;SX1100-B; STC02SYAN | KYCON;KYCON;SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |  |
+| 40 | TP9, VHC | - | 2 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 41 | TP22-TP33 | - | 12 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 42 | U1 | - | 1 | MAX20345AEWN+ | MAXIM | MAX20345AEWN+ | EVKIT PART - IC; PMIC WITH ULTRA- LOW IQ VOLTAGE REGULATORS; OHR DRIVER AND CHARGER FOR SMALL LITHIUM ION SYSTEMS; WLP 56 PINS; 0.4MM PITCH; PACKAGE CODE: W563H3+1; PACKAGE OUTLINE DRAWING: 21-100260 |  |
+| 43 | U2 | - | 1 | OPA569AIDWPR | TEXAS INSTRUMENTS | OPA569AIDWPR | IC; AMP; RAIL-TO-RAIL I/O; POWER AMPLIFIER; WSOIC20-EP 300MIL |  |
+| 44 | U3 | - | 1 | MAX8880EUT+ | MAXIM | MAX8880EUT+ | IC; VREG; ULTRA-LOW-IQ LOW- DROPOUT LINEAR REGULATOR WITH POK; SOT23-6 |  |
+| 45 | U4 | - | 1 | NC7WZ07P6X | FAIRCHILD SEMICONDUCTOR | NC7WZ07P6X | IC; BUF; TINY LOGIC ULTRA-HIGH SPEED DUAL BUFFER; SC70-6 |  |
+| 46 | PCB | - | 1 | MAX20345SYS | MAXIM | PCB | PCB:MAX20345SYS | - |
+| 47 | MISC2-MISC4 | DNI | 3 | 3025010-03 | QUALTEK ELECTRONICS CORP | 3025010-03 | CONNECTOR; MALE; USB-A_MINI-B; USB 4P(A)/M - USB MINI 5P(B)/M; STRAIGHT; 36IN |  |
+| TOTAL | TOTAL | TOTAL | 166 |  |  |  |  |  |
 
 ## MAX20345 Evaluation System
 
@@ -407,9 +407,9 @@ MAX20345 EV Kit PCB Layout -Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION              | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------|-----------------|
-|                 0 | 11/21           | Release for Market Intro | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/21 | Release for Market Intro | - |
 
 <!-- image -->
 

@@ -71,8 +71,8 @@ Connections to the demonstration boards are best made either by soldering direct
 
 ## ORDERING INFORMATION
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | DS2705EVKIT+ | EV Kit |
 
 1-Wire is a registered trademark of Maxim Integrated Products, Inc. Windows XP is a registered trademark of Microsoft Corp.
@@ -145,10 +145,10 @@ The DS2705 stores an 8 byte Challenge, a 20 byte Response, and a 2 byte Configur
 
 <!-- image -->
 
-|   Secret |   Secret |   Secret |   Secret | (For Software use only)   |
-|----------|----------|----------|----------|---------------------------|
-|       00 |       00 |       00 |       00 | (For Software use only)   |
-|       00 |       00 |       00 |       00 | (For Software use only)   |
+| Secret | Secret | Secret | Secret | (For Software use only) |
+| - | - | - | - | - |
+| 00 | 00 | 00 | 00 | (For Software use only) |
+| 00 | 00 | 00 | 00 | (For Software use only) |
 
 The user is able to enter the 8 bytes of the Secret into the text boxes.  The top-right text box is the LSB of the Secret, and the bottom-left text box is the MSB of the Secret.  (All text boxes are displayed in this same format.)
 
@@ -224,6 +224,6 @@ The values in the Secret, Challenge and MAC text boxes can be transferred to the
 
 ## REVISION HISTORY
 
-| REVISION DATE   | DESCRIPTION                                          | PAGES CHANGED   |
-|-----------------|------------------------------------------------------|-----------------|
-| 10/09           | Changed the part number from DS2705K to DS2705EVKIT. | All             |
+| REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - |
+| 10/09 | Changed the part number from DS2705K to DS2705EVKIT. | All |

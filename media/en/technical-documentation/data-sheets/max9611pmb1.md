@@ -39,42 +39,42 @@ Pmod is a trademark of Digilent Inc.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| Q1            |     1 | 2.2A, 30V p-channel MOSFET (3 SOT23) Vishay Si2303CDS                   |
-| R1-R5         |     5 | 4.7k I Q 1% resistors (0603)                                            |
-| R6, R7        |     2 | 150 I Q 5% resistors (0603)                                             |
-| R8            |     1 | 7.5k I Q 1% resistor (1206)                                             |
-| R9            |     1 | 845 I Q 1% resistor (1206)                                              |
-| R10           |     1 | 4.02k I Q 1% resistor (0603)                                            |
-| R11           |     1 | 402 I Q 1% resistor (0603)                                              |
-| R12           |     1 | 8.06k I Q 1% resistor (0603)                                            |
-| R13           |     1 | 0.2 I Q 1%, 2W current-sense resistor (2512) Stackpole CSRN2512FKR200   |
-| R14, R15      |     2 | 10k I Q 5% resistors (0603)                                             |
-| U1            |     1 | Low-cost, 8-bit DAC (5 SOT23) Maxim MAX5380MEUK+                        |
-| U2            |     1 | Current-sense amplifier with 12-bit ADC (10 F MAX M ) Maxim MAX9611AUB+ |
-| -             |     3 | Shorting jumpers                                                        |
-| -             |     1 | PCB: EPCB9611PM1                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q1 | 1 | 2.2A, 30V p-channel MOSFET (3 SOT23) Vishay Si2303CDS |
+| R1-R5 | 5 | 4.7k I Q 1% resistors (0603) |
+| R6, R7 | 2 | 150 I Q 5% resistors (0603) |
+| R8 | 1 | 7.5k I Q 1% resistor (1206) |
+| R9 | 1 | 845 I Q 1% resistor (1206) |
+| R10 | 1 | 4.02k I Q 1% resistor (0603) |
+| R11 | 1 | 402 I Q 1% resistor (0603) |
+| R12 | 1 | 8.06k I Q 1% resistor (0603) |
+| R13 | 1 | 0.2 I Q 1%, 2W current-sense resistor (2512) Stackpole CSRN2512FKR200 |
+| R14, R15 | 2 | 10k I Q 5% resistors (0603) |
+| U1 | 1 | Low-cost, 8-bit DAC (5 SOT23) Maxim MAX5380MEUK+ |
+| U2 | 1 | Current-sense amplifier with 12-bit ADC (10 F MAX M ) Maxim MAX9611AUB+ |
+| - | 3 | Shorting jumpers |
+| - | 1 | PCB: EPCB9611PM1 |
 
 ## Component Suppliers
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                                |
-|-------------------|-------|----------------------------------------------------------------------------|
-| C1, C2, C3        |     3 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104KA01D |
-| C4                |     1 | 4.7 F F Q 10%, 10V X5R ceramic capacitor (0603) TDK C2012X5R1A475K/0.85    |
-| C5                |     1 | 10 F F Q 10%, 10V X5R ceramic capacitor (0603) TDK C2012X5R1A106K/1.25     |
-| C6                |     1 | 1 F F Q 10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1A105K           |
-| C7                |     1 | 0.01 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C103KA01D |
-| F1                |     1 | 4.7 F F EMI filter (3-terminal capacitor) Murata NFM21PC475B1A3D           |
-| J1                |     1 | 6-pin right-angle male header                                              |
-| J2                |     1 | 8-pin (2 x 4) straight male header                                         |
-| J3, JP1, JP2, JP3 |     4 | 3-pin straight male headers                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104KA01D |
+| C4 | 1 | 4.7 F F Q 10%, 10V X5R ceramic capacitor (0603) TDK C2012X5R1A475K/0.85 |
+| C5 | 1 | 10 F F Q 10%, 10V X5R ceramic capacitor (0603) TDK C2012X5R1A106K/1.25 |
+| C6 | 1 | 1 F F Q 10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1A105K |
+| C7 | 1 | 0.01 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C103KA01D |
+| F1 | 1 | 4.7 F F EMI filter (3-terminal capacitor) Murata NFM21PC475B1A3D |
+| J1 | 1 | 6-pin right-angle male header |
+| J2 | 1 | 8-pin (2 x 4) straight male header |
+| J3, JP1, JP2, JP3 | 4 | 3-pin straight male headers |
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX9611PMB1 when contacting these component suppliers.
 
@@ -96,14 +96,14 @@ Inc.
 
 ## Table 1. Connector J1 (I 2 C Communication)
 
-|   PIN | SIGNAL   | DESCRIPTION        |
-|-------|----------|--------------------|
-|     1 | N.C.     | Not connected      |
-|     2 | N.C.     | Not connected      |
-|     3 | SCL      | I 2 C serial clock |
-|     4 | SDA      | I 2 C serial data  |
-|     5 | GND      | Ground             |
-|     6 | VCC      | Power supply       |
+| PIN | SIGNAL | DESCRIPTION |
+| - | - | - |
+| 1 | N.C. | Not connected |
+| 2 | N.C. | Not connected |
+| 3 | SCL | I 2 C serial clock |
+| 4 | SDA | I 2 C serial data |
+| 5 | GND | Ground |
+| 6 | VCC | Power supply |
 
 Connector J1 provides connection of the module to the Pmod host. The pin assignments and functions adhere to  the  Pmod  standard  recommended  by  Digilent.  See Table 1.
 
@@ -119,31 +119,31 @@ Both  the  MAX5380M  and  MAX9611  reside  on  the  I 2 C bus.  The  MAX5380M  h
 
 ## Table 2. Connector J2 (I 2 C Expansion)
 
-|   PIN | SIGNAL   | DESCRIPTION        |
-|-------|----------|--------------------|
-|     1 | SCL      | I 2 C serial clock |
-|     2 | SDA      | I 2 C serial data  |
-|     3 | GND      | Ground             |
-|     4 | VCC      | Power supply       |
-|     5 | SCL      | I 2 C serial clock |
-|     6 | SDA      | I 2 C serial data  |
-|     7 | GND      | Ground             |
-|     8 | VCC      | Power supply       |
+| PIN | SIGNAL | DESCRIPTION |
+| - | - | - |
+| 1 | SCL | I 2 C serial clock |
+| 2 | SDA | I 2 C serial data |
+| 3 | GND | Ground |
+| 4 | VCC | Power supply |
+| 5 | SCL | I 2 C serial clock |
+| 6 | SDA | I 2 C serial data |
+| 7 | GND | Ground |
+| 8 | VCC | Power supply |
 
 ## Table 3. I 2 C Slave Addresses (MAX9611)
 
-| JP2 (A0)   | JP3 (A1)   | DEVICE ADDRESS (hex)   | DEVICE ADDRESS (hex)   |
-|------------|------------|------------------------|------------------------|
-| JP2 (A0)   | JP3 (A1)   | WRITE                  | READ                   |
-| 1-2        | 1-2        | 0xE0                   | 0xE1                   |
-| 1-2        | 2-3        | 0xE4                   | 0xE5                   |
-| 1-2        | Open       | 0xE6                   | 0xE7                   |
-| 2-3        | 1-2        | 0xF0                   | 0xF1                   |
-| 2-3        | 2-3        | 0xF4                   | 0xF5                   |
-| 2-3        | Open       | 0xF6                   | 0xF7                   |
-| Open       | 1-2        | 0xF8                   | 0xF9                   |
-| Open       | 2-3        | 0xFC                   | 0xFD                   |
-| Open       | Open       | 0xFE                   | 0xFF                   |
+| JP2 (A0) | JP3 (A1) | DEVICE ADDRESS (hex) | DEVICE ADDRESS (hex) |
+| - | - | - | - |
+| JP2 (A0) | JP3 (A1) | WRITE | READ |
+| 1-2 | 1-2 | 0xE0 | 0xE1 |
+| 1-2 | 2-3 | 0xE4 | 0xE5 |
+| 1-2 | Open | 0xE6 | 0xE7 |
+| 2-3 | 1-2 | 0xF0 | 0xF1 |
+| 2-3 | 2-3 | 0xF4 | 0xF5 |
+| 2-3 | Open | 0xF6 | 0xF7 |
+| Open | 1-2 | 0xF8 | 0xF9 |
+| Open | 2-3 | 0xFC | 0xFD |
+| Open | Open | 0xFE | 0xFF |
 
 <!-- image -->
 
@@ -157,11 +157,11 @@ The J3 connector provides for the attachment of an external power supply and loa
 
 Figure 1. Connection of an External Power Supply and Load
 
-|   PIN | SIGNAL       | DESCRIPTION                                                                                                                                               |
-|-------|--------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     1 | Power source | This pin should be attached to the positive terminal of the external power supply. The external power source should be greater than 0V and less than 30V. |
-|     2 | Load         | This pin should be attached to a ground- referenced load.                                                                                                 |
-|     3 | Ground       | External ground. This ground connection is referenced to the module ground on pin 5 of connector J1.                                                      |
+| PIN | SIGNAL | DESCRIPTION |
+| - | - | - |
+| 1 | Power source | This pin should be attached to the positive terminal of the external power supply. The external power source should be greater than 0V and less than 30V. |
+| 2 | Load | This pin should be attached to a ground- referenced load. |
+| 3 | Ground | External ground. This ground connection is referenced to the module ground on pin 5 of connector J1. |
 
 <!-- image -->
 
@@ -179,10 +179,10 @@ The  JP1  connector  determines  the  current-limit  range and step size. Note: 
 
 ## Table 5. Jumper JP1 (Current-Limit Range)
 
-| SHUNT POSITION   | VSET     |   FULL-SCALE CURRENT LIMIT (A) |   CURRENT- LIMIT STEP SIZE (mA) |
-|------------------|----------|--------------------------------|---------------------------------|
-| 1-2              | VDAC     |                           2.56 |                              10 |
-| 2-3              | V DAC/10 |                          0.256 |                               1 |
+| SHUNT POSITION | VSET | FULL-SCALE CURRENT LIMIT (A) | CURRENT- LIMIT STEP SIZE (mA) |
+| - | - | - | - |
+| 1-2 | VDAC | 2.56 | 10 |
+| 2-3 | V DAC/10 | 0.256 | 1 |
 
 <!-- image -->
 
@@ -246,8 +246,8 @@ Figure 8. MAX9611PMB11 Peripheral Module Component Placement Guide-Solder Side
 
 ## Ordering Information
 
-| PART         | TYPE              |
-|--------------|-------------------|
+| PART | TYPE |
+| - | - |
 | MAX9611PMB1# | Peripheral Module |
 
 # Denotes RoHS compliant.
@@ -256,9 +256,9 @@ Figure 8. MAX9611PMB11 Peripheral Module Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/12 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

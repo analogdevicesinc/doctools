@@ -22,57 +22,57 @@ Features
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART          | TEMP RANGE     | IC-PACKAGE   |
-|---------------|----------------|--------------|
-| MAX3735AEVKIT | -40°C to +85°C | 24 QFN*      |
+| PART | TEMP RANGE | IC-PACKAGE |
+| - | - | - |
+| MAX3735AEVKIT | -40°C to +85°C | 24 QFN* |
 
 * Exposed pad .
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Electrical Evaluation Component List
 
-| DESIGNATION                               | QTY   | DESCRIPTION                              |
-|-------------------------------------------|-------|------------------------------------------|
-| C1, C10, C11, C13, C14                    | 5     | 0.01 µ F ± 10% ceramic capacitors (0402) |
-| C2, C12, C19, C20                         | -     | Open                                     |
-| C3                                        | 1     | 0.5pF ± 10% ceramic capacitor (0201)     |
-| C4, C5, C16, C17, C18                     | 5     | 0.1 µ F ± 10% ceramic capacitors (0402)  |
-| C7, C8, C9                                | 3     | 470pF ± 10% ceramic capacitors (0402)    |
-| C15                                       | 1     | 0.01 µ F ± 10% ceramic capacitor (0201)  |
-| C21                                       | 1     | 10 µ F ± 10% tantalum capacitor, case B  |
-| D1                                        | 1     | Diode, DIO-S1A                           |
-| D2                                        | 1     | LED, red T1 package                      |
-| J1                                        | 1     | SMP connector                            |
-| J2, J3                                    | 2     | SMA connectors, tab contact              |
-| JU1, JU5, JU6, JU7, JU9, JU10, JU13, JU14 | 8     | 2-pin headers, 0.1in centers             |
-| JU8, JU15                                 | -     | Open                                     |
-| JU11                                      | -     | Open                                     |
-| JU25                                      | -     | Open, 0201 solder bridge                 |
-| L1, L5                                    | -     | Open                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C10, C11, C13, C14 | 5 | 0.01 µ F ± 10% ceramic capacitors (0402) |
+| C2, C12, C19, C20 | - | Open |
+| C3 | 1 | 0.5pF ± 10% ceramic capacitor (0201) |
+| C4, C5, C16, C17, C18 | 5 | 0.1 µ F ± 10% ceramic capacitors (0402) |
+| C7, C8, C9 | 3 | 470pF ± 10% ceramic capacitors (0402) |
+| C15 | 1 | 0.01 µ F ± 10% ceramic capacitor (0201) |
+| C21 | 1 | 10 µ F ± 10% tantalum capacitor, case B |
+| D1 | 1 | Diode, DIO-S1A |
+| D2 | 1 | LED, red T1 package |
+| J1 | 1 | SMP connector |
+| J2, J3 | 2 | SMA connectors, tab contact |
+| JU1, JU5, JU6, JU7, JU9, JU10, JU13, JU14 | 8 | 2-pin headers, 0.1in centers |
+| JU8, JU15 | - | Open |
+| JU11 | - | Open |
+| JU25 | - | Open, 0201 solder bridge |
+| L1, L5 | - | Open |
 
-| DESIGNATION               | QTY   | DESCRIPTION                           |
-|---------------------------|-------|---------------------------------------|
-| Q1                        | 1     | MOSFET (SOT23) Fairchild FDN306P      |
-| Q2                        | -     | Open                                  |
-| Q3                        | 1     | NPN transistor (SOT23) Zetex FMMT491A |
-| Q4                        | 1     | PNP transistor (SOT23) Zetex FMMT591A |
-| R1, R34-R40               | -     | Open                                  |
-| R2                        | 1     | 5.1 Ω ± 1% resistor (0402)            |
-| R3, R4, R5                | 3     | 30 Ω ± 1% resistors (0402)            |
-| R6                        | 1     | 75 Ω ± 1% resistor (0402)             |
-| R7                        | 1     | 200 Ω ± 1% resistor (0402)            |
-| R8                        | 1     | 392 Ω ± 1% resistor (0402)            |
-| R9                        | 1     | 511 Ω ± 1% resistor (0402)            |
-| R10                       | 1     | 1.5k Ω ± 1% resistor (0402)           |
-| R11                       | 1     | 4.3k Ω ± 1% resistor (0402)           |
-| R13                       | 1     | 0 Ω resistor (0603)                   |
-| R14-R17                   | 4     | 50k Ω variable resistors              |
-| R41                       | 1     | 0 Ω resistor (0201)                   |
-| U1                        | 1     | MAX3735AETG (24 QFN)                  |
-| U2                        | 1     | MAX495ESA (8 SO)                      |
-| VCC, GND, TP1- TP11, TP22 | 14    | Test points                           |
-| None                      | 8     | Shunts                                |
-| None                      | 1     | MAX3735 EV board                      |
-| None                      | 1     | MAX3735A data sheet                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q1 | 1 | MOSFET (SOT23) Fairchild FDN306P |
+| Q2 | - | Open |
+| Q3 | 1 | NPN transistor (SOT23) Zetex FMMT491A |
+| Q4 | 1 | PNP transistor (SOT23) Zetex FMMT591A |
+| R1, R34-R40 | - | Open |
+| R2 | 1 | 5.1 Ω ± 1% resistor (0402) |
+| R3, R4, R5 | 3 | 30 Ω ± 1% resistors (0402) |
+| R6 | 1 | 75 Ω ± 1% resistor (0402) |
+| R7 | 1 | 200 Ω ± 1% resistor (0402) |
+| R8 | 1 | 392 Ω ± 1% resistor (0402) |
+| R9 | 1 | 511 Ω ± 1% resistor (0402) |
+| R10 | 1 | 1.5k Ω ± 1% resistor (0402) |
+| R11 | 1 | 4.3k Ω ± 1% resistor (0402) |
+| R13 | 1 | 0 Ω resistor (0603) |
+| R14-R17 | 4 | 50k Ω variable resistors |
+| R41 | 1 | 0 Ω resistor (0201) |
+| U1 | 1 | MAX3735AETG (24 QFN) |
+| U2 | 1 | MAX495ESA (8 SO) |
+| VCC, GND, TP1- TP11, TP22 | 14 | Test points |
+| None | 8 | Shunts |
+| None | 1 | MAX3735 EV board |
+| None | 1 | MAX3735A data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -84,54 +84,54 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Optical Evaluation Component List
 
-| DESIGNATION        | QTY   | DESCRIPTION                                      |
-|--------------------|-------|--------------------------------------------------|
-| C22, C23, C38, C39 | 4     | 0.1 µ F ± 10% ceramic capacitors (0402)          |
-| C24                | 1     | 8.2pF ± 10% ceramic capacitor (0402)*            |
-| C25, C26, C27      | 3     | 470pF ± 10% ceramic capacitors (0402)            |
-| C28-C35            | 8     | 0.01 µ F ± 10% ceramic capacitors (0402)         |
-| C36, C37           | 2     | 0.01 µ F ± 10% ceramic capacitors (0603)         |
-| C40                | -     | Open                                             |
-| C41                | 1     | 10 µ F ± 10% tantalum capacitor, case B          |
-| D3                 | -     | Open, user-supplied laser diode                  |
-| D4, D5, D6         | 3     | LED, red T1 Package                              |
-| J4, J5             | 2     | SMA connectors, tab contact                      |
-| J6                 | -     | Open**                                           |
-| JU16-JU20          | 5     | 2-pin headers, 0.1in centers                     |
-| JU21, JU22         | 2     | 3-pin headers, 0.1in centers                     |
-| L3                 | 1     | 600 Ω ferrite bead (0603) Murata BLM18HG601SN1   |
-| L4                 | 1     | 1 µ H inductor (1008CS) Coilcraft 1008CS-102XKBC |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C22, C23, C38, C39 | 4 | 0.1 µ F ± 10% ceramic capacitors (0402) |
+| C24 | 1 | 8.2pF ± 10% ceramic capacitor (0402)* |
+| C25, C26, C27 | 3 | 470pF ± 10% ceramic capacitors (0402) |
+| C28-C35 | 8 | 0.01 µ F ± 10% ceramic capacitors (0402) |
+| C36, C37 | 2 | 0.01 µ F ± 10% ceramic capacitors (0603) |
+| C40 | - | Open |
+| C41 | 1 | 10 µ F ± 10% tantalum capacitor, case B |
+| D3 | - | Open, user-supplied laser diode |
+| D4, D5, D6 | 3 | LED, red T1 Package |
+| J4, J5 | 2 | SMA connectors, tab contact |
+| J6 | - | Open** |
+| JU16-JU20 | 5 | 2-pin headers, 0.1in centers |
+| JU21, JU22 | 2 | 3-pin headers, 0.1in centers |
+| L3 | 1 | 600 Ω ferrite bead (0603) Murata BLM18HG601SN1 |
+| L4 | 1 | 1 µ H inductor (1008CS) Coilcraft 1008CS-102XKBC |
 
-| DESIGNATION         | QTY   | DESCRIPTION                           |
-|---------------------|-------|---------------------------------------|
-| Q5                  | 1     | MOSFET (SOT23) Fairchild FDN306P      |
-| Q6                  | 1     | NPN transistor (SOT23) Zetex FMMT491A |
-| R18                 | -     | Open (0402)                           |
-| R19                 | 1     | 11 Ω ± 1% resistor (0402)             |
-| R20                 | 1     | 15 Ω ± 1% resistor (0402)             |
-| R21                 | 1     | 49.9 Ω ± 1% resistor (0402)*          |
-| R22                 | 1     | 200 Ω ± 1% resistor (0402)            |
-| R23                 | 1     | 511 Ω ± 1% resistor (0402)            |
-| R24                 | 1     | 1.5k Ω ± 1% resistor (0402)           |
-| R25                 | 1     | 4.3k Ω ± 1% resistor (0402)           |
-| R26, R27            | 2     | 4.7k Ω ± 1% resistors (0402)          |
-| R28, R29            | 2     | 330 Ω ± 1% resistors (0603)           |
-| R30-R33             | 4     | 50k Ω variable resistors              |
-| U3                  | -     | Open**                                |
-| U4                  | 1     | MAX3735AETG (24 QFN)                  |
-| VCC, GND, TP12-TP21 | 12    | Test points                           |
-| None                | 7     | Shunts                                |
-| None                | 1     | MAX3735 EV board                      |
-| None                | 1     | MAX3735A data sheet                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q5 | 1 | MOSFET (SOT23) Fairchild FDN306P |
+| Q6 | 1 | NPN transistor (SOT23) Zetex FMMT491A |
+| R18 | - | Open (0402) |
+| R19 | 1 | 11 Ω ± 1% resistor (0402) |
+| R20 | 1 | 15 Ω ± 1% resistor (0402) |
+| R21 | 1 | 49.9 Ω ± 1% resistor (0402)* |
+| R22 | 1 | 200 Ω ± 1% resistor (0402) |
+| R23 | 1 | 511 Ω ± 1% resistor (0402) |
+| R24 | 1 | 1.5k Ω ± 1% resistor (0402) |
+| R25 | 1 | 4.3k Ω ± 1% resistor (0402) |
+| R26, R27 | 2 | 4.7k Ω ± 1% resistors (0402) |
+| R28, R29 | 2 | 330 Ω ± 1% resistors (0603) |
+| R30-R33 | 4 | 50k Ω variable resistors |
+| U3 | - | Open** |
+| U4 | 1 | MAX3735AETG (24 QFN) |
+| VCC, GND, TP12-TP21 | 12 | Test points |
+| None | 7 | Shunts |
+| None | 1 | MAX3735 EV board |
+| None | 1 | MAX3735A data sheet |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_ Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 803-946-0690 | 803-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Murata     | 814-237-1431 | 814-238-0490 |
-| Zetex      | 516-543-7100 | 516-864-7630 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| Zetex | 516-543-7100 | 516-864-7630 |
 
 Note: Please  indicate  that  you  are  using  the  MAX3735A  when contacting these component suppliers.
 
@@ -241,23 +241,23 @@ Note: If the voltage at TP16 or TP18 exceeds 1.38V, the TX\_FAULT signal will be
 
 Adjustment and Control Descriptions (see Quick Start first)
 
-| COMPONENT   | COMPONENT   | NAME            | FUNCTION                                                                                                                                                                                                                                       |
-|-------------|-------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| OPTICAL     | ELECTRICAL  | NAME            | FUNCTION                                                                                                                                                                                                                                       |
-| D6          | D2          | Fault Indicator | LED is illuminated when a fault condition has occurred (Refer to the Detailed Description section of the MAX3735A data sheet).                                                                                                                 |
-| JU22        | -           | -               | Connects the APCSET pin to either the potentiometer or the Dallas digital resistor. Shunt pin 2 to pin 3 when using the potentiometer. Shunt pin 2 to pin 1 when using the Dallas DS1858 controller IC.                                        |
-| JU21        | -           | -               | Connects the MODSET pin to either the potentiometer or the Dallas digital resistor. Place a shunt on pin 2 to pin 1 when using the potentiometer. Place a shunt on pin 2 to pin 3 when using the Dallas DS1858 controller IC.                  |
-| JU19        | -           | WP              | Can be used to enable and disable the write protection feature of the DS1858 controller IC.                                                                                                                                                    |
-| JU20        | JU1         | -               | Placing a shunt on JU1 or JU20 removes the inductor from the filter networks by shorting the inductor lead together. Remove shunts for normal operation.                                                                                       |
-| JU18        | JU5         | -               | Place a shunt on JU18 or JU5 to connect the open collector FAULT output to the LED indicator. The LED is illuminated when FAULT is asserted.                                                                                                   |
-| -           | JU6         | -               | Placing a shunt on JU6 connects the MODSET pin of the MAX3735A to the R MODSET potentiometer.                                                                                                                                                  |
-| -           | JU7         | -               | Placing a shunt on JU7 connects the emulated monitor diode current to the MD pin of the MAX3735A.                                                                                                                                              |
-| JU16        | JU9         | TX_DISABLE      | Enables/disables the output currents. Active low (shunt across JU9 or JU16 to enable output currents).                                                                                                                                         |
-| -           | JU10        | -               | Placing a shunt on JU10 connects the APCSET pin of the MAX3735A to the R APCSET potentiometer.                                                                                                                                                 |
-| JU17        | JU13        | -               | Installing a jumper on JU13 or JU17 disables the optional shutdown transistors.                                                                                                                                                                |
-| R31         | R15         | R MODSET        | Adjusts the laser modulation current                                                                                                                                                                                                           |
-| R30         | R16         | R APCSET        | Adjusts the monitor diode current level to be maintained by the APC loop                                                                                                                                                                       |
-| TP14        | TP8         | Fault           | TTL high level indicates a fault condition. Installing and then removing JU16 for the optical section or JU9 for the electrical section will clear the fault condition (Refer to the Detailed Description section of the MAX3735A data sheet). |
+| COMPONENT | COMPONENT | NAME | FUNCTION |
+| - | - | - | - |
+| OPTICAL | ELECTRICAL | NAME | FUNCTION |
+| D6 | D2 | Fault Indicator | LED is illuminated when a fault condition has occurred (Refer to the Detailed Description section of the MAX3735A data sheet). |
+| JU22 | - | - | Connects the APCSET pin to either the potentiometer or the Dallas digital resistor. Shunt pin 2 to pin 3 when using the potentiometer. Shunt pin 2 to pin 1 when using the Dallas DS1858 controller IC. |
+| JU21 | - | - | Connects the MODSET pin to either the potentiometer or the Dallas digital resistor. Place a shunt on pin 2 to pin 1 when using the potentiometer. Place a shunt on pin 2 to pin 3 when using the Dallas DS1858 controller IC. |
+| JU19 | - | WP | Can be used to enable and disable the write protection feature of the DS1858 controller IC. |
+| JU20 | JU1 | - | Placing a shunt on JU1 or JU20 removes the inductor from the filter networks by shorting the inductor lead together. Remove shunts for normal operation. |
+| JU18 | JU5 | - | Place a shunt on JU18 or JU5 to connect the open collector FAULT output to the LED indicator. The LED is illuminated when FAULT is asserted. |
+| - | JU6 | - | Placing a shunt on JU6 connects the MODSET pin of the MAX3735A to the R MODSET potentiometer. |
+| - | JU7 | - | Placing a shunt on JU7 connects the emulated monitor diode current to the MD pin of the MAX3735A. |
+| JU16 | JU9 | TX_DISABLE | Enables/disables the output currents. Active low (shunt across JU9 or JU16 to enable output currents). |
+| - | JU10 | - | Placing a shunt on JU10 connects the APCSET pin of the MAX3735A to the R APCSET potentiometer. |
+| JU17 | JU13 | - | Installing a jumper on JU13 or JU17 disables the optional shutdown transistors. |
+| R31 | R15 | R MODSET | Adjusts the laser modulation current |
+| R30 | R16 | R APCSET | Adjusts the monitor diode current level to be maintained by the APC loop |
+| TP14 | TP8 | Fault | TTL high level indicates a fault condition. Installing and then removing JU16 for the optical section or JU9 for the electrical section will clear the fault condition (Refer to the Detailed Description section of the MAX3735A data sheet). |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

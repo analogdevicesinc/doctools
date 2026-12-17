@@ -3,12 +3,12 @@
 
 The MAX8822 evaluation kit (EV kit) is a fully assembled and tested printed-circuit board (PCB) that demonstrates the MAX8822 ultra-efficient negative charge-pump  LED  driver  with  dual  LDOs.  The MAX8822 drives up to four white LEDs (WLEDs) for backlighting and contains two 200mA, low-noise, high power-supply-rejection-ratio (PSRR) LDOs to power external  camera modules or other loads. The EV kit includes a MAXQ2000 microcontroller circuit that provides the serial-pulse control necessary to adjust WLED brightness and LDO output voltages. Through the  MAXQ2000, WLED brightness levels are sequentially  incremented/decremented between 0.1mA and 24mA and shut down by pushbutton controls. Sixteen different LDO output-voltage combinations (from off to 3.3V) are selected by DIP-switch positions and latched by a pushbutton. The MAX8822 IC includes soft-start, WLED and LDO short-circuit protection, and thermal shutdown.
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                                                          |
-|--------------------------|-------|------------------------------------------------------------------------------------------------------|
-| C1                       |     1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475K or equivalent                       |
-| C2, C8, C10              |     3 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K or equivalent                       |
-| C3, C4, C6, C7, C12, C13 |     6 | 1µF ±10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105K Murata GRM155R60J105K or equivalent  |
-| C5                       |     1 | 2.2µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225K Murata GRM185R60J225K or equivalent |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475K or equivalent |
+| C2, C8, C10 | 3 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K or equivalent |
+| C3, C4, C6, C7, C12, C13 | 6 | 1µF ±10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105K Murata GRM155R60J105K or equivalent |
+| C5 | 1 | 2.2µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225K Murata GRM185R60J225K or equivalent |
 
 <!-- image -->
 
@@ -36,57 +36,57 @@ DIP-Selectable LDO Output Voltages
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8822EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                       |
-|---------------|-------|-----------------------------------------------------------------------------------------------------------------------------------|
-| C9, C11       |     2 | 10pF ±0.5pF, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H100D or equivalent                                                   |
-| D1-D4         |     4 | White LEDs                                                                                                                        |
-| D5, D6, D7    |     3 | Green LEDs                                                                                                                        |
-| J1            |     0 | Not installed, 10-pin (2 x 5) header, 0.1in spacing Sullins PEC36DAAN (72-pin strip, cut to size as needed) Digi-Key S2012E-36-ND |
-| JU1, JU2      |     2 | 2-pin headers Sullins PEC36SAAN (36-pin strip, cut to size as needed) Digi-Key S1012E-02-ND                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C9, C11 | 2 | 10pF ±0.5pF, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H100D or equivalent |
+| D1-D4 | 4 | White LEDs |
+| D5, D6, D7 | 3 | Green LEDs |
+| J1 | 0 | Not installed, 10-pin (2 x 5) header, 0.1in spacing Sullins PEC36DAAN (72-pin strip, cut to size as needed) Digi-Key S2012E-36-ND |
+| JU1, JU2 | 2 | 2-pin headers Sullins PEC36SAAN (36-pin strip, cut to size as needed) Digi-Key S1012E-02-ND |
 
 ## MAX8822 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                |
-|---------------|-------|--------------------------------------------------------------------------------------------|
-| JU3           |     1 | 3-pin header Sullins PEC36SAAN (36-pin strip, cut to size as needed) Digi-Key S1012E-02-ND |
-| JU4-JU8       |     0 | Not installed, PCB connection-shorted (0402)                                               |
-| R1, R2        |     2 | 200k Ω ±5% resistors (0402), lead free                                                     |
-| R3, R4, R5    |     3 | 220 Ω ±5% resistors (0402), lead free                                                      |
-| S1, S2, S3    |     3 | Momentary pushbutton switches Panasonic EVQ-PHP03T                                         |
-| S4            |     1 | 4-position DIP switch CTS 206-4 or equivalent                                              |
-| TP1-TP4       |     0 | Not installed, test points                                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU3 | 1 | 3-pin header Sullins PEC36SAAN (36-pin strip, cut to size as needed) Digi-Key S1012E-02-ND |
+| JU4-JU8 | 0 | Not installed, PCB connection-shorted (0402) |
+| R1, R2 | 2 | 200k Ω ±5% resistors (0402), lead free |
+| R3, R4, R5 | 3 | 220 Ω ±5% resistors (0402), lead free |
+| S1, S2, S3 | 3 | Momentary pushbutton switches Panasonic EVQ-PHP03T |
+| S4 | 1 | 4-position DIP switch CTS 206-4 or equivalent |
+| TP1-TP4 | 0 | Not installed, test points |
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                      |
-|---------------|-------|----------------------------------------------------------------------------------------------------------------------------------|
-| U1            |     1 | Ultra-efficient negative charge-pump LED driver with dual LDOs (16-pin thin QFN-EP, 3mm x 3mm) Maxim MAX8822ETE+ (Top Mark: AFW) |
-| U2            |     1 | Low-power LCD microcontroller (68-pin QFN, 10mm x 10mm) Maxim MAXQ2000-RAX+                                                      |
-| U3            |     1 | Ultra-low-noise, high PSRR, LDO linear regulator (5-pin SC70) Maxim MAX8511EXK25+                                                |
-| Y1            |     1 | 20MHz crystal Vishay XT9S20ANA20M, lead free Citizen HC49US20.000MABJ-U                                                          |
-| Y2            |     0 | Not installed, crystal (1206)                                                                                                    |
-| -             |     3 | Shunts, 2 position                                                                                                               |
-| -             |     1 | PCB: MAX8822 Evaluation Kit+                                                                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | Ultra-efficient negative charge-pump LED driver with dual LDOs (16-pin thin QFN-EP, 3mm x 3mm) Maxim MAX8822ETE+ (Top Mark: AFW) |
+| U2 | 1 | Low-power LCD microcontroller (68-pin QFN, 10mm x 10mm) Maxim MAXQ2000-RAX+ |
+| U3 | 1 | Ultra-low-noise, high PSRR, LDO linear regulator (5-pin SC70) Maxim MAX8511EXK25+ |
+| Y1 | 1 | 20MHz crystal Vishay XT9S20ANA20M, lead free Citizen HC49US20.000MABJ-U |
+| Y2 | 0 | Not installed, crystal (1206) |
+| - | 3 | Shunts, 2 position |
+| - | 1 | PCB: MAX8822 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE                    |
-|-----------------------|--------------|----------------------------|
-| Citizen America Corp. | 310-781-1460 | www.citizencrystal.com     |
-| CTS Corp.             | 818-842-7277 | www.ctscorp.com            |
-| Digi-Key Corp.        | 800-344-4539 | www.digikey.com            |
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com             |
-| Nichia Corp.          | 248-349-9800 | www.nichia.com             |
-| Panasonic Corp.       | 714-373-7939 | www.panasonic.com          |
-| Sullins Electronics   | 760-744-0125 | www.sullinselectronics.com |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com      |
-| Vishay                | 402-563-6866 | www.vishay.com             |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Citizen America Corp. | 310-781-1460 | www.citizencrystal.com |
+| CTS Corp. | 818-842-7277 | www.ctscorp.com |
+| Digi-Key Corp. | 800-344-4539 | www.digikey.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Nichia Corp. | 248-349-9800 | www.nichia.com |
+| Panasonic Corp. | 714-373-7939 | www.panasonic.com |
+| Sullins Electronics | 760-744-0125 | www.sullinselectronics.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -162,47 +162,47 @@ The MAX8822 EV kit utilizes a MAXQ2000 microcontroller to implement serial-pulse
 
 Table 1. LED Dimming Scheme Using UP/DOWN Pushbutton Control
 
-|   UP (S1) PRESS COUNT* |   DOWN (S2) PRESS COUNT* | ENLED PULSE COUNT   | PROGRAMMED LED_ CURRENT (mA)   |
-|------------------------|--------------------------|---------------------|--------------------------------|
-|                     32 |                        0 | 0**                 | Shutdown                       |
-|                     31 |                        1 | 1                   | 24.0                           |
-|                     30 |                        2 | 2                   | 22.4                           |
-|                     29 |                        3 | 3                   | 20.8                           |
-|                     28 |                        4 | 4                   | 19.2                           |
-|                     27 |                        5 | 5                   | 17.6                           |
-|                     26 |                        6 | 6                   | 16.0                           |
-|                     25 |                        7 | 7                   | 14.4                           |
-|                     24 |                        8 | 8                   | 12.8                           |
-|                     23 |                        9 | 9                   | 11.2                           |
-|                     22 |                       10 | 10                  | 9.6                            |
-|                     21 |                       11 | 11                  | 8.0                            |
-|                     20 |                       12 | 12                  | 6.4                            |
-|                     19 |                       13 | 13                  | 5.6                            |
-|                     18 |                       14 | 14                  | 4.8                            |
-|                     17 |                       15 | 15                  | 4.0                            |
-|                     16 |                       16 | 16                  | 3.2                            |
+| UP (S1) PRESS COUNT* | DOWN (S2) PRESS COUNT* | ENLED PULSE COUNT | PROGRAMMED LED_ CURRENT (mA) |
+| - | - | - | - |
+| 32 | 0 | 0** | Shutdown |
+| 31 | 1 | 1 | 24.0 |
+| 30 | 2 | 2 | 22.4 |
+| 29 | 3 | 3 | 20.8 |
+| 28 | 4 | 4 | 19.2 |
+| 27 | 5 | 5 | 17.6 |
+| 26 | 6 | 6 | 16.0 |
+| 25 | 7 | 7 | 14.4 |
+| 24 | 8 | 8 | 12.8 |
+| 23 | 9 | 9 | 11.2 |
+| 22 | 10 | 10 | 9.6 |
+| 21 | 11 | 11 | 8.0 |
+| 20 | 12 | 12 | 6.4 |
+| 19 | 13 | 13 | 5.6 |
+| 18 | 14 | 14 | 4.8 |
+| 17 | 15 | 15 | 4.0 |
+| 16 | 16 | 16 | 3.2 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| UP (S1) PRESS COUNT*   | DOWN (S2) PRESS COUNT*   | ENLED PULSE COUNT   | PROGRAMMED LED_ CURRENT (mA)   |
-|------------------------|--------------------------|---------------------|--------------------------------|
-| 15                     | 17                       | 17                  | 2.8                            |
-| 14                     | 18                       | 18                  | 2.4                            |
-| 13                     | 19                       | 19                  | 2.0                            |
-| 12                     | 20                       | 20                  | 1.6                            |
-| 11                     | 21                       | 21                  | 1.4                            |
-| 10                     | 22                       | 22                  | 1.2                            |
-| 9                      | 23                       | 23                  | 1.0                            |
-| 8                      | 24                       | 24                  | 0.8                            |
-| 7                      | 25                       | 25                  | 0.7                            |
-| 6                      | 26                       | 26                  | 0.6                            |
-| 5                      | 27                       | 27                  | 0.5                            |
-| 4                      | 28                       | 28                  | 0.4                            |
-| 3                      | 29                       | 29                  | 0.3                            |
-| 2                      | 30                       | 30                  | 0.2                            |
-| 1                      | 31                       | 31                  | 0.1                            |
-| 0                      | 32                       | 0**                 | Shutdown                       |
-| -                      | -                        | -                   | -                              |
+| UP (S1) PRESS COUNT* | DOWN (S2) PRESS COUNT* | ENLED PULSE COUNT | PROGRAMMED LED_ CURRENT (mA) |
+| - | - | - | - |
+| 15 | 17 | 17 | 2.8 |
+| 14 | 18 | 18 | 2.4 |
+| 13 | 19 | 19 | 2.0 |
+| 12 | 20 | 20 | 1.6 |
+| 11 | 21 | 21 | 1.4 |
+| 10 | 22 | 22 | 1.2 |
+| 9 | 23 | 23 | 1.0 |
+| 8 | 24 | 24 | 0.8 |
+| 7 | 25 | 25 | 0.7 |
+| 6 | 26 | 26 | 0.6 |
+| 5 | 27 | 27 | 0.5 |
+| 4 | 28 | 28 | 0.4 |
+| 3 | 29 | 29 | 0.3 |
+| 2 | 30 | 30 | 0.2 |
+| 1 | 31 | 31 | 0.1 |
+| 0 | 32 | 0** | Shutdown |
+| - | - | - | - |
 
 <!-- image -->
 
@@ -224,24 +224,24 @@ To control the LDO\_ voltage using an external signal, remove the shunt from jum
 
 Table 2. LDO1/LDO2 Voltage Control DIP Settings
 
-|   LDO SEL DIP CODE (B3 - B0) |   ENLDO PULSE COUNT* | PROGRAMMED LDO1 VOLTAGE**   | PROGRAMMED LDO2 VOLTAGE**   |
-|------------------------------|----------------------|-----------------------------|-----------------------------|
-|                         0000 |                    1 | 2.8V                        | 1.2V                        |
-|                         0001 |                    2 | 3.3V                        | 1.2V                        |
-|                         0010 |                    3 | 2.8V                        | 1.5V                        |
-|                         0011 |                    4 | 3.3V                        | 1.5V                        |
-|                         0100 |                    5 | 1.2V                        | 1.8V                        |
-|                         0101 |                    6 | 1.8V                        | 1.8V                        |
-|                         0110 |                    7 | 2.8V                        | 1.8V                        |
-|                         0111 |                    8 | 3.3V                        | 1.8V                        |
-|                         1000 |                    9 | 2.8V                        | 2.8V                        |
-|                         1001 |                   10 | 0V                          | 1.5V                        |
-|                         1010 |                   11 | 0V                          | 1.8V                        |
-|                         1011 |                   12 | 0V                          | 2.8V                        |
-|                         1100 |                   13 | 1.8V                        | 0V                          |
-|                         1101 |                   14 | 2.8V                        | 0V                          |
-|                         1110 |                   15 | 3.3V                        | 0V                          |
-|                         1111 |                   16 | 0V                          | 0V                          |
+| LDO SEL DIP CODE (B3 - B0) | ENLDO PULSE COUNT* | PROGRAMMED LDO1 VOLTAGE** | PROGRAMMED LDO2 VOLTAGE** |
+| - | - | - | - |
+| 0000 | 1 | 2.8V | 1.2V |
+| 0001 | 2 | 3.3V | 1.2V |
+| 0010 | 3 | 2.8V | 1.5V |
+| 0011 | 4 | 3.3V | 1.5V |
+| 0100 | 5 | 1.2V | 1.8V |
+| 0101 | 6 | 1.8V | 1.8V |
+| 0110 | 7 | 2.8V | 1.8V |
+| 0111 | 8 | 3.3V | 1.8V |
+| 1000 | 9 | 2.8V | 2.8V |
+| 1001 | 10 | 0V | 1.5V |
+| 1010 | 11 | 0V | 1.8V |
+| 1011 | 12 | 0V | 2.8V |
+| 1100 | 13 | 1.8V | 0V |
+| 1101 | 14 | 2.8V | 0V |
+| 1110 | 15 | 3.3V | 0V |
+| 1111 | 16 | 0V | 0V |
 
 <!-- image -->
 

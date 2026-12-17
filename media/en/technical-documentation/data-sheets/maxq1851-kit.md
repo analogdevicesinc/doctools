@@ -56,8 +56,8 @@ Ordering Information appears at end of data sheet.
 
 ## Ordering Information
 
-| PART          | TYPE                                               |
-|---------------|----------------------------------------------------|
+| PART | TYPE |
+| - | - |
 | MAXQ1851-KIT# | EV Kit with MAXQ1850 and MAXQ1851 Microcontrollers |
 
 # Denotes an RoHS-compliant device that may include lead(Pb), which is exempt under the RoHS requirements.

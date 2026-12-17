@@ -9,17 +9,17 @@ The MAX4211E EV kit's circuit overpower threshold is configured for 100W with a 
 
 The EV kit can also be used to evaluate other versions of the MAX4211 power-monitoring ICs.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| C1            |     0 | Not installed, electrolytic capacitor (8 x 10.2)                     |
-| C2, C8        |     2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K     |
-| C3, C4, C6    |     0 | Not installed, capacitors (0603)                                     |
-| C5            |     0 | Not installed, electrolytic capacitor (16 x 16.5)                    |
-| C7            |     1 | 0.015µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H153K |
-| D1            |     1 | 5.1V zener diode (SOD323) Central Semiconductor CMDZ5231B            |
-| JU1           |     1 | 3-pin header                                                         |
-| JU2, JU3      |     2 | 2-pin headers                                                        |
-| P1            |     1 | 40V, 11A p-channel MOSFET (SO8) Fairchild Semiconductor FDS4675      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 0 | Not installed, electrolytic capacitor (8 x 10.2) |
+| C2, C8 | 2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K |
+| C3, C4, C6 | 0 | Not installed, capacitors (0603) |
+| C5 | 0 | Not installed, electrolytic capacitor (16 x 16.5) |
+| C7 | 1 | 0.015µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H153K |
+| D1 | 1 | 5.1V zener diode (SOD323) Central Semiconductor CMDZ5231B |
+| JU1 | 1 | 3-pin header |
+| JU2, JU3 | 2 | 2-pin headers |
+| P1 | 1 | 40V, 11A p-channel MOSFET (SO8) Fairchild Semiconductor FDS4675 |
 
 ## Features
 
@@ -35,28 +35,28 @@ The EV kit can also be used to evaluate other versions of the MAX4211 power-moni
 
 ## Ordering Information
 
-| PART          | TEMP RANGE   | IC PACKAGE   |
-|---------------|--------------|--------------|
-| MAX4211EEVKIT | 0°C to +70°C | 16 Thin QFN  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX4211EEVKIT | 0°C to +70°C | 16 Thin QFN |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                          |
-|---------------|-------|------------------------------------------------------|
-| R1            |     1 | 0.02 Ω ±1%, 2W resistor (2512) IRC LRCLRF251201R020F |
-| R2            |     1 | 133k Ω ±1% resistor (0603)                           |
-| R3            |     1 | 6.98k Ω ±1% resistor (0603)                          |
-| R4, R5, R8    |     0 | Not installed, resistors (0603)                      |
-| R6, R7        |     2 | 10k Ω ±1% resistors (0603)                           |
-| R9            |     1 | 80.6k Ω ±1% resistor (0603)                          |
-| R10           |     1 | 75k Ω ±1% resistor (0603)                            |
-| R11           |     1 | 49.9k Ω ±1% resistor (0603)                          |
-| R12           |     1 | 15k Ω ±1% resistor (0603)                            |
-| SW1           |     1 | Momentary pushbutton switch                          |
-| TP1, TP2      |     2 | Test points (red)                                    |
-| U1            |     1 | MAX4211EETE (16-pin thin QFN, 4mm x 4mm)             |
-| None          |     3 | Shunts                                               |
-| None          |     1 | MAX4211E EV kit board                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 0.02 Ω ±1%, 2W resistor (2512) IRC LRCLRF251201R020F |
+| R2 | 1 | 133k Ω ±1% resistor (0603) |
+| R3 | 1 | 6.98k Ω ±1% resistor (0603) |
+| R4, R5, R8 | 0 | Not installed, resistors (0603) |
+| R6, R7 | 2 | 10k Ω ±1% resistors (0603) |
+| R9 | 1 | 80.6k Ω ±1% resistor (0603) |
+| R10 | 1 | 75k Ω ±1% resistor (0603) |
+| R11 | 1 | 49.9k Ω ±1% resistor (0603) |
+| R12 | 1 | 15k Ω ±1% resistor (0603) |
+| SW1 | 1 | Momentary pushbutton switch |
+| TP1, TP2 | 2 | Test points (red) |
+| U1 | 1 | MAX4211EETE (16-pin thin QFN, 4mm x 4mm) |
+| None | 3 | Shunts |
+| None | 1 | MAX4211E EV kit board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -68,26 +68,26 @@ Maxim Integrated Products
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE               |
-|-----------------------|--------------|--------------|-----------------------|
-| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Fairchild             | 888-522-5372 | -            | www.fairchildsemi.com |
-| IRC                   | 361-992-7900 | 361-992-3377 | www.irctt.com         |
-| Murata                | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| TDK                   | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Fairchild | 888-522-5372 | - | www.fairchildsemi.com |
+| IRC | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX4211E when contacting these component suppliers.
 
 ## Selector Guide
 
-| PART        |   POWER- SENSE AMPLIFIER GAIN |   MAXIMUM SENSE VOLTAGE (mV) | IN RESISTOR- DIVIDER   |
-|-------------|-------------------------------|------------------------------|------------------------|
-| MAX4211AETE |                         0.667 |                          150 | Internal               |
-| MAX4211BETE |                          1.00 |                          150 | Internal               |
-| MAX4211CETE |                          1.64 |                          100 | Internal               |
-| MAX4211DETE |                         16.67 |                          150 | External               |
-| MAX4211EETE |                         25.00 |                          150 | External               |
-| MAX4211FETE |                         40.96 |                          100 | External               |
+| PART | POWER- SENSE AMPLIFIER GAIN | MAXIMUM SENSE VOLTAGE (mV) | IN RESISTOR- DIVIDER |
+| - | - | - | - |
+| MAX4211AETE | 0.667 | 150 | Internal |
+| MAX4211BETE | 1.00 | 150 | Internal |
+| MAX4211CETE | 1.64 | 100 | Internal |
+| MAX4211DETE | 16.67 | 150 | External |
+| MAX4211EETE | 25.00 | 150 | External |
+| MAX4211FETE | 40.96 | 100 | External |
 
 ## Quick Start
 
@@ -144,10 +144,10 @@ The overpower threshold for the MAX4211E EV kit is set to 100W with a maximum VS
 
 Table 1. Jumpers JU1/JU2/JU3 Functions
 
-| SHUNT LOCATION ON JU1   | SHUNT LOCATION ON JU2   | SHUNT LOCATION ON JU3   | PIN CONNECTIONS                                                                         | EV KIT FUNCTION                     |
-|-------------------------|-------------------------|-------------------------|-----------------------------------------------------------------------------------------|-------------------------------------|
-| 2 and 3                 | Installed               | Installed               | CIN2- connected to GND and COUT1 connected to SW1.                                      | Manual reset. Press SW1.            |
-| 1 and 2                 | Not installed           | Installed               | CIN2- pad connected to the microcontroller output, and COUT2 connected to COUT1 and LE. | Microcontroller reset. Active high. |
+| SHUNT LOCATION ON JU1 | SHUNT LOCATION ON JU2 | SHUNT LOCATION ON JU3 | PIN CONNECTIONS | EV KIT FUNCTION |
+| - | - | - | - | - |
+| 2 and 3 | Installed | Installed | CIN2- connected to GND and COUT1 connected to SW1. | Manual reset. Press SW1. |
+| 1 and 2 | Not installed | Installed | CIN2- pad connected to the microcontroller output, and COUT2 connected to COUT1 and LE. | Microcontroller reset. Active high. |
 
 <!-- image -->
 

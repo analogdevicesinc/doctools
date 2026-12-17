@@ -62,64 +62,64 @@ The SPI has robust error detection features, such as cyclic redundancy check (CR
 
 ## TABLE OF CONTENTS
 
-| Features................................................................                                | 1   |
-|---------------------------------------------------------------------------------------------------------|-----|
-| Applications...........................................................                                 | 1   |
-| Functional Block Diagram......................................1                                         |     |
-| General Description...............................................1                                     |     |
-| Product Highlights.................................................                                     | 1   |
-| Specifications........................................................                                  | 3   |
-| Operating Supply Voltages.................................3                                             |     |
-| ±20V Dual Supply...............................................3                                        |     |
-| 36V Single Supply..............................................5                                        |     |
-| Continuous Current Per Channel, Sx or Dx.......                                                         | 7   |
-| Timing Characteristics........................................8                                         |     |
-| Timing Diagrams................................................                                         | 9   |
-| Absolute Maximum Ratings.................................10                                             |     |
-| Thermal Resistance.........................................                                             | 10  |
-| Electrostatic Discharge (ESD) Ratings.............10                                                    |     |
-| ESD Caution.....................................................10                                      |     |
-| Pin Configuration and Function Descriptions.......11                                                    |     |
-| Typical Performance Characteristics...................12                                                |     |
-| Test Circuits.........................................................17                                |     |
-| Terminology.........................................................                                    | 21  |
-| Theory of Operation.............................................22                                      |     |
-| Address Mode..................................................22                                        |     |
-| Error Detection Features..................................22                                            |     |
-| Cyclic Redundancy Check (CRC) Error Detection........................................................22 |     |
-| SCLK Count Error Detection............................23                                                |     |
-| Invalid Read and Write Address Error..............23                                                    |     |
+| Features................................................................ | 1 |
+| - | - |
+| Applications........................................................... | 1 |
+| Functional Block Diagram......................................1 |  |
+| General Description...............................................1 |  |
+| Product Highlights................................................. | 1 |
+| Specifications........................................................ | 3 |
+| Operating Supply Voltages.................................3 |  |
+| ±20V Dual Supply...............................................3 |  |
+| 36V Single Supply..............................................5 |  |
+| Continuous Current Per Channel, Sx or Dx....... | 7 |
+| Timing Characteristics........................................8 |  |
+| Timing Diagrams................................................ | 9 |
+| Absolute Maximum Ratings.................................10 |  |
+| Thermal Resistance......................................... | 10 |
+| Electrostatic Discharge (ESD) Ratings.............10 |  |
+| ESD Caution.....................................................10 |  |
+| Pin Configuration and Function Descriptions.......11 |  |
+| Typical Performance Characteristics...................12 |  |
+| Test Circuits.........................................................17 |  |
+| Terminology......................................................... | 21 |
+| Theory of Operation.............................................22 |  |
+| Address Mode..................................................22 |  |
+| Error Detection Features..................................22 |  |
+| Cyclic Redundancy Check (CRC) Error Detection........................................................22 |  |
+| SCLK Count Error Detection............................23 |  |
+| Invalid Read and Write Address Error..............23 |  |
 
 ## REVISION HISTORY
 
 12/2024-Revision 0: Initial Version
 
-| Clearing the Error Flags Register.....................23                                                  |    |
-|-----------------------------------------------------------------------------------------------------------|----|
-| Burst Mode.......................................................23                                       |    |
-| Software Reset.................................................23                                         |    |
-| Daisy-Chain Mode............................................23                                            |    |
-| Power-On Reset...............................................25                                           |    |
-| Applications Information......................................                                            | 26 |
-| Large Voltage, High Frequency Signal Tracking..........................................................26 |    |
-| System Channel Density..................................26                                                |    |
-| Route Through Pins.........................................                                               | 26 |
-| Integrated Passive Components......................26                                                     |    |
-| Break-Before-Make Switching..........................27                                                   |    |
-| Digital Input Buffers..........................................27                                         |    |
-| Power Supply Rails..........................................27                                            |    |
-| Power Supply Recommendations....................27                                                        |    |
-| 1.8V Logic Compatibility...................................27                                             |    |
-| Register Summary...............................................28                                         |    |
-| Register Details...................................................                                       | 29 |
-| Switch Data Register........................................29                                            |    |
-| Error Configuration Register.............................29                                               |    |
-| Error Flags Register.........................................30                                           |    |
-| Burst Enable Register......................................                                               | 30 |
-| Software Reset Register..................................                                                 | 31 |
-| Outline Dimensions.............................................                                           | 32 |
-| Ordering Guide.................................................32                                         |    |
-| Evaluation Boards............................................32                                           |    |
+| Clearing the Error Flags Register.....................23 |  |
+| - | - |
+| Burst Mode.......................................................23 |  |
+| Software Reset.................................................23 |  |
+| Daisy-Chain Mode............................................23 |  |
+| Power-On Reset...............................................25 |  |
+| Applications Information...................................... | 26 |
+| Large Voltage, High Frequency Signal Tracking..........................................................26 |  |
+| System Channel Density..................................26 |  |
+| Route Through Pins......................................... | 26 |
+| Integrated Passive Components......................26 |  |
+| Break-Before-Make Switching..........................27 |  |
+| Digital Input Buffers..........................................27 |  |
+| Power Supply Rails..........................................27 |  |
+| Power Supply Recommendations....................27 |  |
+| 1.8V Logic Compatibility...................................27 |  |
+| Register Summary...............................................28 |  |
+| Register Details................................................... | 29 |
+| Switch Data Register........................................29 |  |
+| Error Configuration Register.............................29 |  |
+| Error Flags Register.........................................30 |  |
+| Burst Enable Register...................................... | 30 |
+| Software Reset Register.................................. | 31 |
+| Outline Dimensions............................................. | 32 |
+| Ordering Guide.................................................32 |  |
+| Evaluation Boards............................................32 |  |
 
 ## SPECIFICATIONS
 
@@ -127,10 +127,10 @@ The SPI has robust error detection features, such as cyclic redundancy check (CR
 
 ## Table 1. Operating Supply Voltages
 
-| Supply Voltage   | Min   | Max   | Unit   |
-|------------------|-------|-------|--------|
-| Dual Supply      | ±4.5  | ±22   | V      |
-| Single Supply    | +5    | +40   | V      |
+| Supply Voltage | Min | Max | Unit |
+| - | - | - | - |
+| Dual Supply | ±4.5 | ±22 | V |
+| Single Supply | +5 | +40 | V |
 
 ## ±20V DUAL SUPPLY
 
@@ -138,72 +138,72 @@ VDD  = +20V ± 10%, V SS = -20V ± 10%, V L = 2.7V to 5.5V, and GND = 0V, unless
 
 Table 2. ±20V Dual Supply
 
-| Parameter                                                      | +25°C                 | -40°C to +85°C   | -40°C to +125°C    | Unit                        | Test Conditions/Comments                                                                  |
-|----------------------------------------------------------------|-----------------------|------------------|--------------------|-----------------------------|-------------------------------------------------------------------------------------------|
-| ANALOG SWITCH                                                  |                       |                  |                    |                             | V DD = +18V, V SS = -18V                                                                  |
-| Analog Signal Range On Resistance, R ON                        | 0.56                  |                  | V DD - 2V to V SS  | V Ω typ                     | Source voltage, (V S ) = -18V to +14.5V, source current, (I S ) = -100mA, see Figure 35   |
-|                                                                | 0.7 0.6 0.75          | 0.85             | 1.0                | Ω max Ω typ Ω max           | V S = -18V to +15.5V, I S = -100mA                                                        |
-| On-Resistance Match Between Channels, ∆R ON                    | 0.045 0.12            | 0.9 0.14         | 1.05 0.16          | Ω typ Ω max Ω typ           | V S = -18V to +15.5V, I S = -100mA                                                        |
-| On Resistance Flatness, R FLAT(ON)                             | 0.004 0.035 0.04 0.08 | 0.035 0.1        | 0.035 0.1          | Ω max Ω typ Ω max           | V S = -18V to +14.5V, I S = -100mA V S = -18V to +15.5V, I S = -100mA                     |
-| LEAKAGE CURRENTS Source Off Leakage, I S (Off)                 | ±4 ±12.5              | +90/-14          | +400/-14           | nA typ                      | V DD = +22V, V SS = -22V V S = +15V/-15V, drain voltage, V D = -15V/+15V, see Figure 36   |
-| Drain Off Leakage, I D (Off)                                   | ±4 ±12.5              | +90/-14          | +400/-14           | nA max nA typ nA max nA typ | V S = +15V/-15V, V D = -15V/+15V, see Figure 36                                           |
-| Channel On Leakage, I D (On), I S (On) OUTPUT Output Voltage   | ±0.2                  |                  | +50/-5             |                             | V S = V D = ±15V, see Figure 37                                                           |
-| DIGITAL                                                        | ±1.3                  | ±5               | 0.4 0.3 V L -      | nA max                      |                                                                                           |
-| Low, V OL High, V OH                                           | 4                     |                  | 1.25V V L - 0.125V | V max V max V min V min     | Sink current, I SINK = 1mA I SINK = 100µA Source current, I SOURCE = 1mA I SOURCE = 100µA |
-| Digital Output Capacitance, C OUT DIGITAL INPUTS Input Voltage |                       |                  |                    | pF typ                      |                                                                                           |
-| High, V                                                        |                       |                  | 2 1.35             | V min V min                 | 3.3V < V L ≤ 5.5V 2.7V ≤ V L ≤ 3.3V                                                       |
-| INH                                                            |                       |                  | 0.8                | V                           | 3.3V < V L ≤ 5.5V                                                                         |
-|                                                                |                       |                  |                    | max                         |                                                                                           |
-| Low, V                                                         |                       |                  |                    |                             |                                                                                           |
-| INL                                                            |                       |                  | 0.8                | V max                       | 2.7V ≤ V L ≤ 3.3V                                                                         |
+| Parameter | +25°C | -40°C to +85°C | -40°C to +125°C | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| ANALOG SWITCH |  |  |  |  | V DD = +18V, V SS = -18V |
+| Analog Signal Range On Resistance, R ON | 0.56 |  | V DD - 2V to V SS | V Ω typ | Source voltage, (V S ) = -18V to +14.5V, source current, (I S ) = -100mA, see Figure 35 |
+|  | 0.7 0.6 0.75 | 0.85 | 1.0 | Ω max Ω typ Ω max | V S = -18V to +15.5V, I S = -100mA |
+| On-Resistance Match Between Channels, ∆R ON | 0.045 0.12 | 0.9 0.14 | 1.05 0.16 | Ω typ Ω max Ω typ | V S = -18V to +15.5V, I S = -100mA |
+| On Resistance Flatness, R FLAT(ON) | 0.004 0.035 0.04 0.08 | 0.035 0.1 | 0.035 0.1 | Ω max Ω typ Ω max | V S = -18V to +14.5V, I S = -100mA V S = -18V to +15.5V, I S = -100mA |
+| LEAKAGE CURRENTS Source Off Leakage, I S (Off) | ±4 ±12.5 | +90/-14 | +400/-14 | nA typ | V DD = +22V, V SS = -22V V S = +15V/-15V, drain voltage, V D = -15V/+15V, see Figure 36 |
+| Drain Off Leakage, I D (Off) | ±4 ±12.5 | +90/-14 | +400/-14 | nA max nA typ nA max nA typ | V S = +15V/-15V, V D = -15V/+15V, see Figure 36 |
+| Channel On Leakage, I D (On), I S (On) OUTPUT Output Voltage | ±0.2 |  | +50/-5 |  | V S = V D = ±15V, see Figure 37 |
+| DIGITAL | ±1.3 | ±5 | 0.4 0.3 V L - | nA max |  |
+| Low, V OL High, V OH | 4 |  | 1.25V V L - 0.125V | V max V max V min V min | Sink current, I SINK = 1mA I SINK = 100µA Source current, I SOURCE = 1mA I SOURCE = 100µA |
+| Digital Output Capacitance, C OUT DIGITAL INPUTS Input Voltage |  |  |  | pF typ |  |
+| High, V |  |  | 2 1.35 | V min V min | 3.3V < V L ≤ 5.5V 2.7V ≤ V L ≤ 3.3V |
+| INH |  |  | 0.8 | V | 3.3V < V L ≤ 5.5V |
+|  |  |  |  | max |  |
+| Low, V |  |  |  |  |  |
+| INL |  |  | 0.8 | V max | 2.7V ≤ V L ≤ 3.3V |
 
 ## SPECIFICATIONS
 
 Table 2. ±20V Dual Supply (Continued)
 
-| Parameter                                            | +25°C       | -40°C to +85°C   | -40°C to +125°C   | Unit                               | Test Conditions/Comments                                                                      |
-|------------------------------------------------------|-------------|------------------|-------------------|------------------------------------|-----------------------------------------------------------------------------------------------|
-| Input Current                                        |             |                  |                   |                                    |                                                                                               |
-| Low, I INL or High, I INH                            | 0.001       |                  | ±0.1              | µA typ µA max                      | Input voltage, V IN = ground voltage, V GND or V L                                            |
-| Digital Input Capacitance, C IN                      | 4           |                  |                   | pF typ                             |                                                                                               |
-| DYNAMIC CHARACTERISTICS On Time, t ON                | 638         |                  |                   | ns typ                             | Load resistance, R L = 300Ω, load capacitance, C L = 35pF, V S = 10V, see Figure 44           |
-|                                                      | 746         | 778              | 815               | ns max                             |                                                                                               |
-| Off Time, t OFF                                      | 162 202     | 205              | 207               | ns typ ns max                      | R L = 300Ω, C L = 35pF, V S = 10V, see Figure 44                                              |
-| Break-Before-Make Time Delay, t D                    | 485         |                  |                   | ns typ                             | R L = 300Ω, C L = 35pF, Source 1 voltage, V S1 = Source 2 voltage, V S2 = 10V, see Figure 43  |
-|                                                      | 396         | 418              | 445               | ns min                             |                                                                                               |
-| Charge Injection, Q INJ                              | -2.2        |                  |                   | nC typ                             | V S = 0V, source resistance R S = 0Ω, C L = 1 nF, see Figure 45                               |
-| Off Isolation                                        | -78         |                  |                   | dB typ                             | R L = 50Ω, C L = 5pF, frequency, f = 100kHz, see Figure 39                                    |
-| Channel to Channel Crosstalk                         | -85         |                  |                   | dB typ                             | R L = 50Ω, C L = 5pF, f = 100kHz, see Figure 38                                               |
-| Total Harmonic Distortion + Noise, THD + N           | 0.001       |                  |                   | %typ                               | R L = 1kΩ, 20V p-p, f = 20Hz to 20kHz, see Figure 40                                          |
-| Total Harmonic Distortion, THD                       | -128        |                  |                   | dB typ                             | R L = 1kΩ, 20V p-p, f = 1kHz                                                                  |
-| -3dB Bandwidth                                       | 184         |                  |                   | MHz typ                            | R L = 50Ω, C L = 5pF, and signal = 0dBm, see Figure 41                                        |
-| Insertion Loss                                       | -0.06       |                  |                   | dB typ                             | R L = 50Ω, C L = 5pF, f = 1MHz, see Figure 41                                                 |
-| Source Capacitance, C S (Off)                        | 70          |                  |                   | pF typ                             | V S = 0V, f = 1MHz                                                                            |
-| Drain Capacitance, C D (Off)                         | 70          |                  |                   | pF typ                             | V = 0V, f = 1MHz                                                                              |
-| C (On), C (On)                                       | 25          |                  |                   | pF typ                             | S                                                                                             |
-| D S POWER REQUIREMENTS Positive Supply Current, I DD | 330 350 350 |                  | 440 460           | µA typ µA max µA typ µA max µA typ | V S = 0V, f = 1MHz V DD = +22V, V SS = -22V All switches open All switches closed, V L = 5.5V |
-| Load Current, I                                      |             |                  | 460               | µA max                             |                                                                                               |
-|                                                      |             |                  |                   | µA typ                             | All switches closed, V L = 2.7V                                                               |
-| Inactive                                             | 6.3         |                  | 8.5               | µA max µA typ                      | Digital inputs = 0V or V L                                                                    |
-| L                                                    | 2.5         |                  | 4.0               | µA max                             | Digital inputs = 0V or 3V                                                                     |
-| Inactive, SCLK = 1MHz                                | 14 7        |                  |                   | µA typ µA typ                      | CS = V L and SDI = 0V or V L , V L = 5V CS = V and SDI = 0V or V , V = 3V                     |
-| SCLK = 50MHz                                         | 390         |                  |                   | µA typ                             | L L L CS = V L and SDI = 0V or V L , V L = 5V                                                 |
-|                                                      | 210         |                  |                   |                                    | CS = V L and SDI = 0V or V L , V L = 3V                                                       |
-| Inactive, SDI = 1MHz                                 | 15          |                  |                   |                                    |                                                                                               |
-|                                                      |             |                  |                   | µA typ                             |                                                                                               |
-|                                                      |             |                  |                   | µA typ                             | CS and SCLK = 0V or V L , V L = 5V                                                            |
-|                                                      | 7.5         |                  |                   | µA typ                             | CS and SCLK = 0V or V , V = 3V                                                                |
-|                                                      |             |                  |                   | µA typ                             | L L                                                                                           |
-| SDI = 25MHz                                          | 230         |                  |                   | µA typ                             | CS and SCLK = 0V or V L , V L = 5V                                                            |
-|                                                      | 120         |                  |                   |                                    | CS and SCLK = 0V or V L , V L = 3V                                                            |
+| Parameter | +25°C | -40°C to +85°C | -40°C to +125°C | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| Input Current |  |  |  |  |  |
+| Low, I INL or High, I INH | 0.001 |  | ±0.1 | µA typ µA max | Input voltage, V IN = ground voltage, V GND or V L |
+| Digital Input Capacitance, C IN | 4 |  |  | pF typ |  |
+| DYNAMIC CHARACTERISTICS On Time, t ON | 638 |  |  | ns typ | Load resistance, R L = 300Ω, load capacitance, C L = 35pF, V S = 10V, see Figure 44 |
+|  | 746 | 778 | 815 | ns max |  |
+| Off Time, t OFF | 162 202 | 205 | 207 | ns typ ns max | R L = 300Ω, C L = 35pF, V S = 10V, see Figure 44 |
+| Break-Before-Make Time Delay, t D | 485 |  |  | ns typ | R L = 300Ω, C L = 35pF, Source 1 voltage, V S1 = Source 2 voltage, V S2 = 10V, see Figure 43 |
+|  | 396 | 418 | 445 | ns min |  |
+| Charge Injection, Q INJ | -2.2 |  |  | nC typ | V S = 0V, source resistance R S = 0Ω, C L = 1 nF, see Figure 45 |
+| Off Isolation | -78 |  |  | dB typ | R L = 50Ω, C L = 5pF, frequency, f = 100kHz, see Figure 39 |
+| Channel to Channel Crosstalk | -85 |  |  | dB typ | R L = 50Ω, C L = 5pF, f = 100kHz, see Figure 38 |
+| Total Harmonic Distortion + Noise, THD + N | 0.001 |  |  | %typ | R L = 1kΩ, 20V p-p, f = 20Hz to 20kHz, see Figure 40 |
+| Total Harmonic Distortion, THD | -128 |  |  | dB typ | R L = 1kΩ, 20V p-p, f = 1kHz |
+| -3dB Bandwidth | 184 |  |  | MHz typ | R L = 50Ω, C L = 5pF, and signal = 0dBm, see Figure 41 |
+| Insertion Loss | -0.06 |  |  | dB typ | R L = 50Ω, C L = 5pF, f = 1MHz, see Figure 41 |
+| Source Capacitance, C S (Off) | 70 |  |  | pF typ | V S = 0V, f = 1MHz |
+| Drain Capacitance, C D (Off) | 70 |  |  | pF typ | V = 0V, f = 1MHz |
+| C (On), C (On) | 25 |  |  | pF typ | S |
+| D S POWER REQUIREMENTS Positive Supply Current, I DD | 330 350 350 |  | 440 460 | µA typ µA max µA typ µA max µA typ | V S = 0V, f = 1MHz V DD = +22V, V SS = -22V All switches open All switches closed, V L = 5.5V |
+| Load Current, I |  |  | 460 | µA max |  |
+|  |  |  |  | µA typ | All switches closed, V L = 2.7V |
+| Inactive | 6.3 |  | 8.5 | µA max µA typ | Digital inputs = 0V or V L |
+| L | 2.5 |  | 4.0 | µA max | Digital inputs = 0V or 3V |
+| Inactive, SCLK = 1MHz | 14 7 |  |  | µA typ µA typ | CS = V L and SDI = 0V or V L , V L = 5V CS = V and SDI = 0V or V , V = 3V |
+| SCLK = 50MHz | 390 |  |  | µA typ | L L L CS = V L and SDI = 0V or V L , V L = 5V |
+|  | 210 |  |  |  | CS = V L and SDI = 0V or V L , V L = 3V |
+| Inactive, SDI = 1MHz | 15 |  |  |  |  |
+|  |  |  |  | µA typ |  |
+|  |  |  |  | µA typ | CS and SCLK = 0V or V L , V L = 5V |
+|  | 7.5 |  |  | µA typ | CS and SCLK = 0V or V , V = 3V |
+|  |  |  |  | µA typ | L L |
+| SDI = 25MHz | 230 |  |  | µA typ | CS and SCLK = 0V or V L , V L = 5V |
+|  | 120 |  |  |  | CS and SCLK = 0V or V L , V L = 3V |
 
 ## SPECIFICATIONS
 
 ## Table 2. ±20V Dual Supply (Continued)
 
-| Parameter                                | +25°C       | -40°C to +85°C   | -40°C to +125°C   | Unit                                      | Test Conditions/Comments                                                                                                               |
-|------------------------------------------|-------------|------------------|-------------------|-------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
-| Active at 50MHz Negative Supply Current, | 7.0 3.3 180 |                  | 9.0 5.0 250       | mA typ mA max mA typ mA max µA typ µA max | Digital inputs toggle between 0V and V L , V L = 5.5V Digital inputs toggle between 0V and V L , V L = 2.7V Digital inputs = 0V or V L |
+| Parameter | +25°C | -40°C to +85°C | -40°C to +125°C | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| Active at 50MHz Negative Supply Current, | 7.0 3.3 180 |  | 9.0 5.0 250 | mA typ mA max mA typ mA max µA typ µA max | Digital inputs toggle between 0V and V L , V L = 5.5V Digital inputs toggle between 0V and V L , V L = 2.7V Digital inputs = 0V or V L |
 
 ## 36V SINGLE SUPPLY
 
@@ -211,97 +211,97 @@ VDD  = 36V ± 10%, V SS = 0V, V L = 2.7V to 5.5V, and GND = 0V, unless otherwise
 
 Table 3. 36 V Single Supply
 
-| Parameter                 | +25°C       | -40°C to +85°C   | -40°C to +125°C   | Unit          | Test Conditions/Comments                  |
-|---------------------------|-------------|------------------|-------------------|---------------|-------------------------------------------|
-| ANALOG SWITCH             |             |                  |                   |               | V DD = 32.4V, V SS = 0V                   |
-| Analog Signal Range       |             |                  | 0V to V -         | V             |                                           |
-| R                         | 0.56        |                  | DD 2V             |               | Figure                                    |
-| ON                        |             |                  | 1.0               | Ω typ         | V S = 0V to 28.9V, I S = -100mA, see      |
-|                           | 0.7         | 0.85             |                   | Ω max         |                                           |
-|                           | 0.6         |                  |                   | Ω typ         | V S = 0V to 29.9V, I S = -100mA           |
-|                           | 0.75        | 0.9              | 1.05              | Ω max         |                                           |
-| ∆R ON                     | 0.045       |                  |                   | Ω typ         | V S = 0V to 29.9V, I S = -100mA           |
-|                           |             |                  |                   | Ω max         |                                           |
-|                           | 0.12        | 0.14             | 0.16              | Ω typ         |                                           |
-| R FLAT (ON)               | 0.004 0.035 | 0.035            | 0.035             | Ω max         | V S = 0V to 28.9V, I S = -100mA           |
-|                           | 0.04        |                  |                   | Ω typ         | V S = 0V to 29.9V, I S = -100mA           |
-|                           | 0.08        | 0.1              | 0.1               | Ω max         |                                           |
-| LEAKAGE CURRENTS          |             |                  |                   |               | V DD = 39.6V, V SS = 0V                   |
-| I S (Off)                 | ±4          |                  |                   | nA typ        | V S = 1V/30V, V D = 30V/1V, see Figure 36 |
-|                           |             | +90/-14          | +400/-14          | max           |                                           |
-|                           | ±12.5       |                  |                   | nA            |                                           |
-| I D (Off)                 | ±4 ±12.5    | +90/-14          | +400/-14          | nA typ nA max | V S = 1V/30V, V D = 30V/1V, see Figure 36 |
-| I D (On), I S (On)        | ±0.2        |                  |                   | nA typ        | V S = V D = 1V/30V, see Figure 37         |
-|                           | ±1.3        | ±5               | +50/-5            | nA max        |                                           |
-| DIGITAL OUTPUT            |             |                  |                   |               |                                           |
-| Output Voltage            |             |                  |                   |               |                                           |
-| Low, V                    |             |                  |                   |               |                                           |
-| OL                        |             |                  | 0.4               | V max         | I SINK = 1mA                              |
-|                           |             |                  | 0.3               | V max         | I SINK = 100µA                            |
-| High, V OH                |             |                  | V L - 1.25V       | V min         | I SOURCE = 1mA                            |
-|                           | 4           |                  |                   | pF typ        |                                           |
-| C                         |             |                  | V L - 0.125V      | V min         | I SOURCE = 100µA                          |
-| OUT                       |             |                  |                   |               |                                           |
-| Input Voltage             |             |                  |                   |               |                                           |
-| High, V INH               |             |                  |                   |               |                                           |
-|                           |             |                  | 2                 | V min         | 3.3V < V L ≤ 5.5V                         |
-|                           |             |                  | 1.35              | V min         | 2.7V ≤ V L ≤ 3.3V                         |
-| Low, V INL                |             |                  | 0.8               | V max         | 3.3V < V L ≤ 5.5V                         |
-|                           |             |                  |                   |               | L                                         |
-| Input Current             |             |                  |                   |               |                                           |
-| Low, I INL or High, I INH | 0.001       |                  |                   | µA typ        | V IN = V GND or V L                       |
-| C IN                      | 4           |                  |                   | pF typ        |                                           |
+| Parameter | +25°C | -40°C to +85°C | -40°C to +125°C | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| ANALOG SWITCH |  |  |  |  | V DD = 32.4V, V SS = 0V |
+| Analog Signal Range |  |  | 0V to V - | V |  |
+| R | 0.56 |  | DD 2V |  | Figure |
+| ON |  |  | 1.0 | Ω typ | V S = 0V to 28.9V, I S = -100mA, see |
+|  | 0.7 | 0.85 |  | Ω max |  |
+|  | 0.6 |  |  | Ω typ | V S = 0V to 29.9V, I S = -100mA |
+|  | 0.75 | 0.9 | 1.05 | Ω max |  |
+| ∆R ON | 0.045 |  |  | Ω typ | V S = 0V to 29.9V, I S = -100mA |
+|  |  |  |  | Ω max |  |
+|  | 0.12 | 0.14 | 0.16 | Ω typ |  |
+| R FLAT (ON) | 0.004 0.035 | 0.035 | 0.035 | Ω max | V S = 0V to 28.9V, I S = -100mA |
+|  | 0.04 |  |  | Ω typ | V S = 0V to 29.9V, I S = -100mA |
+|  | 0.08 | 0.1 | 0.1 | Ω max |  |
+| LEAKAGE CURRENTS |  |  |  |  | V DD = 39.6V, V SS = 0V |
+| I S (Off) | ±4 |  |  | nA typ | V S = 1V/30V, V D = 30V/1V, see Figure 36 |
+|  |  | +90/-14 | +400/-14 | max |  |
+|  | ±12.5 |  |  | nA |  |
+| I D (Off) | ±4 ±12.5 | +90/-14 | +400/-14 | nA typ nA max | V S = 1V/30V, V D = 30V/1V, see Figure 36 |
+| I D (On), I S (On) | ±0.2 |  |  | nA typ | V S = V D = 1V/30V, see Figure 37 |
+|  | ±1.3 | ±5 | +50/-5 | nA max |  |
+| DIGITAL OUTPUT |  |  |  |  |  |
+| Output Voltage |  |  |  |  |  |
+| Low, V |  |  |  |  |  |
+| OL |  |  | 0.4 | V max | I SINK = 1mA |
+|  |  |  | 0.3 | V max | I SINK = 100µA |
+| High, V OH |  |  | V L - 1.25V | V min | I SOURCE = 1mA |
+|  | 4 |  |  | pF typ |  |
+| C |  |  | V L - 0.125V | V min | I SOURCE = 100µA |
+| OUT |  |  |  |  |  |
+| Input Voltage |  |  |  |  |  |
+| High, V INH |  |  |  |  |  |
+|  |  |  | 2 | V min | 3.3V < V L ≤ 5.5V |
+|  |  |  | 1.35 | V min | 2.7V ≤ V L ≤ 3.3V |
+| Low, V INL |  |  | 0.8 | V max | 3.3V < V L ≤ 5.5V |
+|  |  |  |  |  | L |
+| Input Current |  |  |  |  |  |
+| Low, I INL or High, I INH | 0.001 |  |  | µA typ | V IN = V GND or V L |
+| C IN | 4 |  |  | pF typ |  |
 
 ## SPECIFICATIONS
 
 Table 3. 36 V Single Supply (Continued)
 
-| Parameter                    | +25°C   | -40°C to +85°C   | -40°C to +125°C   | Unit    | Test Conditions/Comments                                       |
-|------------------------------|---------|------------------|-------------------|---------|----------------------------------------------------------------|
-| DYNAMIC CHARACTERISTICS      |         |                  |                   |         |                                                                |
-| t ON                         | 490     |                  |                   | ns typ  | R L = 300Ω, C L = 35pF, V S = 18V, see Figure 44               |
-|                              | 574     | 583              | 596               | ns max  |                                                                |
-| t                            |         |                  |                   | ns typ  | R L = 300Ω, C L = 35pF, V S = 18V, see Figure 44               |
-| OFF                          | 256 298 | 305              | 311               | ns max  |                                                                |
-| t D                          | 294     |                  |                   | ns typ  | R L = 300Ω, C L = 35pF, V S1 = V S2 = 18V, see Figure 43       |
-|                              | 242     | 249              | 258               | ns min  |                                                                |
-| Q INJ                        | -2.0    |                  |                   | nC typ  | V S = 18V, R S = 0Ω, C L = 1nF                                 |
-| Off Isolation                | -65     |                  |                   | dB typ  | R L = 50Ω, C L = 5pF, f = 100kHz, see Figure 39                |
-| Channel to Channel Crosstalk | -85     |                  |                   | dB typ  | R L = 50Ω, C L = 5pF, f = 100kHz, see Figure 38                |
-| THD + N                      | 0.005   |                  |                   | %typ    | R L = 1kΩ, 18V p-p, f = 20Hz to 20kHz, seeFigure 40            |
-| THD                          | -113    |                  |                   | dB typ  | R L = 1kΩ, 18V p-p, f = 1kHz                                   |
-|                              | -87     |                  |                   | dB typ  | R L = 1kΩ, 18V p-p, f = 20kHz                                  |
-|                              | -72     |                  |                   | dB typ  | R L = 1kΩ, 18V p-p, f = 100kHz                                 |
-| -3dB Bandwidth               | 134     |                  |                   | MHz typ | R L = 50Ω, C L = 5pF and signal = 0dBm, see Figure 41          |
-| Insertion Loss               | -0.06   |                  |                   | dB typ  | R L = 50Ω, C L = 5pF, f = 1MHz, see Figure 41                  |
-| C S (Off)                    | 72      |                  |                   | pF typ  | V S = 18V, f = 1MHz                                            |
-| C D (Off)                    | 72      |                  |                   | pF typ  | V S = 18V, f = 1MHz                                            |
-| C D (On), C S (On)           | 26      |                  |                   | pF typ  | V S = 18V, f = 1MHz                                            |
-| POWER REQUIREMENTS           |         |                  |                   |         | V DD = 39.6V                                                   |
-| I DD                         | 330     |                  |                   | µA typ  | All switches open                                              |
-|                              |         |                  | 440               | µA max  |                                                                |
-|                              | 350     |                  |                   | µA typ  | All switches closed, V L = 5.5V                                |
-|                              |         |                  | 460               | µA max  |                                                                |
-|                              | 350     |                  |                   | µA typ  | All switches closed, V = 2.7V                                  |
-|                              |         |                  |                   | µA max  | L                                                              |
-|                              |         |                  | 460               |         |                                                                |
-| I L                          |         |                  |                   |         |                                                                |
-| Inactive                     | 6.3     |                  |                   | µA typ  | Digital inputs = 0V or V L                                     |
-|                              |         |                  | 8.5               | µA max  |                                                                |
-|                              | 2.5     |                  |                   | µA typ  | Digital inputs = 0V or 3V                                      |
-|                              |         |                  | 4.0               | µA max  |                                                                |
-| Inactive, SCLK = 1MHz        | 14      |                  |                   | µA typ  | CS = V L and SDI = 0V or V L , V L = 5V                        |
-|                              | 7       |                  |                   | µA typ  | CS = V L and SDI = 0V or V L , V L = 3V                        |
-| SCLK = 50MHz                 | 390     |                  |                   | µA typ  | CS = V L and SDI = 0V or V L , V L = 5V                        |
-|                              | 210     |                  |                   | µA typ  | CS = V L and SDI = 0V or V L , V L = 3V                        |
-| Inactive, SDI = 1MHz         | 15      |                  |                   | µA typ  | CS and SCLK = 0V or V L , V L = 5V                             |
-|                              |         |                  |                   | µA typ  | 3V                                                             |
-| SDI = 25MHz                  | 7.5 230 |                  |                   | µA typ  | CS and SCLK = 0V or V L , V L = CS and SCLK = 0V or V , V = 5V |
-|                              | 120     |                  |                   | µA typ  | L L CS and SCLK = 0V or V L , V L = 3V                         |
-| Active at 50MHz              | 7.0     |                  |                   | mA typ  | Digital inputs toggle between 0V and V L , V L = 5.5V          |
-|                              |         |                  | 9.0               | mA max  |                                                                |
-|                              | 3.3     |                  |                   | mA typ  | Digital inputs toggle between 0V and V L , V L =               |
-|                              |         |                  | 5.0               | mA max  | 2.7V                                                           |
+| Parameter | +25°C | -40°C to +85°C | -40°C to +125°C | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| DYNAMIC CHARACTERISTICS |  |  |  |  |  |
+| t ON | 490 |  |  | ns typ | R L = 300Ω, C L = 35pF, V S = 18V, see Figure 44 |
+|  | 574 | 583 | 596 | ns max |  |
+| t |  |  |  | ns typ | R L = 300Ω, C L = 35pF, V S = 18V, see Figure 44 |
+| OFF | 256 298 | 305 | 311 | ns max |  |
+| t D | 294 |  |  | ns typ | R L = 300Ω, C L = 35pF, V S1 = V S2 = 18V, see Figure 43 |
+|  | 242 | 249 | 258 | ns min |  |
+| Q INJ | -2.0 |  |  | nC typ | V S = 18V, R S = 0Ω, C L = 1nF |
+| Off Isolation | -65 |  |  | dB typ | R L = 50Ω, C L = 5pF, f = 100kHz, see Figure 39 |
+| Channel to Channel Crosstalk | -85 |  |  | dB typ | R L = 50Ω, C L = 5pF, f = 100kHz, see Figure 38 |
+| THD + N | 0.005 |  |  | %typ | R L = 1kΩ, 18V p-p, f = 20Hz to 20kHz, seeFigure 40 |
+| THD | -113 |  |  | dB typ | R L = 1kΩ, 18V p-p, f = 1kHz |
+|  | -87 |  |  | dB typ | R L = 1kΩ, 18V p-p, f = 20kHz |
+|  | -72 |  |  | dB typ | R L = 1kΩ, 18V p-p, f = 100kHz |
+| -3dB Bandwidth | 134 |  |  | MHz typ | R L = 50Ω, C L = 5pF and signal = 0dBm, see Figure 41 |
+| Insertion Loss | -0.06 |  |  | dB typ | R L = 50Ω, C L = 5pF, f = 1MHz, see Figure 41 |
+| C S (Off) | 72 |  |  | pF typ | V S = 18V, f = 1MHz |
+| C D (Off) | 72 |  |  | pF typ | V S = 18V, f = 1MHz |
+| C D (On), C S (On) | 26 |  |  | pF typ | V S = 18V, f = 1MHz |
+| POWER REQUIREMENTS |  |  |  |  | V DD = 39.6V |
+| I DD | 330 |  |  | µA typ | All switches open |
+|  |  |  | 440 | µA max |  |
+|  | 350 |  |  | µA typ | All switches closed, V L = 5.5V |
+|  |  |  | 460 | µA max |  |
+|  | 350 |  |  | µA typ | All switches closed, V = 2.7V |
+|  |  |  |  | µA max | L |
+|  |  |  | 460 |  |  |
+| I L |  |  |  |  |  |
+| Inactive | 6.3 |  |  | µA typ | Digital inputs = 0V or V L |
+|  |  |  | 8.5 | µA max |  |
+|  | 2.5 |  |  | µA typ | Digital inputs = 0V or 3V |
+|  |  |  | 4.0 | µA max |  |
+| Inactive, SCLK = 1MHz | 14 |  |  | µA typ | CS = V L and SDI = 0V or V L , V L = 5V |
+|  | 7 |  |  | µA typ | CS = V L and SDI = 0V or V L , V L = 3V |
+| SCLK = 50MHz | 390 |  |  | µA typ | CS = V L and SDI = 0V or V L , V L = 5V |
+|  | 210 |  |  | µA typ | CS = V L and SDI = 0V or V L , V L = 3V |
+| Inactive, SDI = 1MHz | 15 |  |  | µA typ | CS and SCLK = 0V or V L , V L = 5V |
+|  |  |  |  | µA typ | 3V |
+| SDI = 25MHz | 7.5 230 |  |  | µA typ | CS and SCLK = 0V or V L , V L = CS and SCLK = 0V or V , V = 5V |
+|  | 120 |  |  | µA typ | L L CS and SCLK = 0V or V L , V L = 3V |
+| Active at 50MHz | 7.0 |  |  | mA typ | Digital inputs toggle between 0V and V L , V L = 5.5V |
+|  |  |  | 9.0 | mA max |  |
+|  | 3.3 |  |  | mA typ | Digital inputs toggle between 0V and V L , V L = |
+|  |  |  | 5.0 | mA max | 2.7V |
 
 ## SPECIFICATIONS
 
@@ -309,19 +309,19 @@ Table 3. 36 V Single Supply (Continued)
 
 ## Table 4. Eight Channels On
 
-| Parameter                                   | 25°C   | 85°C   | 125°C   | Unit       |
-|---------------------------------------------|--------|--------|---------|------------|
-| CONTINUOUS CURRENT, Sx OR Dx 1              |        |        |         |            |
-| V DD = +20V, V SS = -20V (θ JA = 56.74°C/W) | 439    | 232    | 112     | mA maximum |
-| V DD = +36V, V SS = 0V (θ JA = 56.74°C/W)   | 439    | 232    | 112     | mA maximum |
+| Parameter | 25°C | 85°C | 125°C | Unit |
+| - | - | - | - | - |
+| CONTINUOUS CURRENT, Sx OR Dx 1 |  |  |  |  |
+| V DD = +20V, V SS = -20V (θ JA = 56.74°C/W) | 439 | 232 | 112 | mA maximum |
+| V DD = +36V, V SS = 0V (θ JA = 56.74°C/W) | 439 | 232 | 112 | mA maximum |
 
 ## Table 5. One Channel On
 
-| Parameter                                   | 25°C   | 85°C   | 125°C   | Unit       |
-|---------------------------------------------|--------|--------|---------|------------|
-| CONTINUOUS CURRENT, Sx OR Dx 1              |        |        |         |            |
-| V DD = +20V, V SS = -20V (θ JA = 56.74°C/W) | 768    | 313    | 122     | mA maximum |
-| V DD = +36V, V SS = 0V (θ JA = 56.74°C/W)   | 768    | 313    | 122     | mA maximum |
+| Parameter | 25°C | 85°C | 125°C | Unit |
+| - | - | - | - | - |
+| CONTINUOUS CURRENT, Sx OR Dx 1 |  |  |  |  |
+| V DD = +20V, V SS = -20V (θ JA = 56.74°C/W) | 768 | 313 | 122 | mA maximum |
+| V DD = +36V, V SS = 0V (θ JA = 56.74°C/W) | 768 | 313 | 122 | mA maximum |
 
 ## SPECIFICATIONS
 
@@ -331,22 +331,22 @@ VL = 2.7V to 5.5V, GND = 0V, and all specifications T MIN to T MAX , unless othe
 
 Table 6. Timing Characteristics
 
-| Parameter              | Limit                  | Unit                   | Test Conditions/Comments                |
-|------------------------|------------------------|------------------------|-----------------------------------------|
-| TIMING CHARACTERISTICS | TIMING CHARACTERISTICS | TIMING CHARACTERISTICS | TIMING CHARACTERISTICS                  |
-| t 1                    | 20                     | ns min                 | SCLK period                             |
-| t 2                    | 8                      | ns min                 | SCLK high pulse width                   |
-| t 3                    | 8                      | ns min                 | SCLK low pulse width                    |
-| t 4                    | 10                     | ns min                 | CS falling edge to SCLK active edge     |
-| t 5                    | 6                      | ns min                 | Data setup time                         |
-| t 6                    | 8                      | ns min                 | Data hold time                          |
-| t 7                    | 10                     | ns min                 | SCLK active edge to rising edge         |
-| t 8                    | 20                     | ns max                 | CS falling edge to SDO data available   |
-| t 9 1                  | 30                     | ns max                 | SCLK falling edge to SDO data available |
-| t 10                   | 30                     | ns max                 | CS rising edge to SDO returns to high   |
-| t 11                   | 20                     | ns min                 | CS high time between SPI commands       |
-| t 12                   | 8                      | ns min                 | CS falling edge to SCLK becomes stable  |
-| t 13                   | 8                      | ns min                 | CS rising edge to SCLK becomes stable   |
+| Parameter | Limit | Unit | Test Conditions/Comments |
+| - | - | - | - |
+| TIMING CHARACTERISTICS | TIMING CHARACTERISTICS | TIMING CHARACTERISTICS | TIMING CHARACTERISTICS |
+| t 1 | 20 | ns min | SCLK period |
+| t 2 | 8 | ns min | SCLK high pulse width |
+| t 3 | 8 | ns min | SCLK low pulse width |
+| t 4 | 10 | ns min | CS falling edge to SCLK active edge |
+| t 5 | 6 | ns min | Data setup time |
+| t 6 | 8 | ns min | Data hold time |
+| t 7 | 10 | ns min | SCLK active edge to rising edge |
+| t 8 | 20 | ns max | CS falling edge to SDO data available |
+| t 9 1 | 30 | ns max | SCLK falling edge to SDO data available |
+| t 10 | 30 | ns max | CS rising edge to SDO returns to high |
+| t 11 | 20 | ns min | CS high time between SPI commands |
+| t 12 | 8 | ns min | CS falling edge to SCLK becomes stable |
+| t 13 | 8 | ns min | CS rising edge to SCLK becomes stable |
 
 ## SPECIFICATIONS
 
@@ -368,24 +368,24 @@ TA = 25°C, unless otherwise noted.
 
 Table 7. Absolute Maximum Ratings
 
-| Parameter                                  | Rating                                                     |
-|--------------------------------------------|------------------------------------------------------------|
-| V DD to V SS                               | 46V                                                        |
-| V DD to GND                                | -0.3V to +46V                                              |
-| V SS to GND                                | +0.3V to -46V                                              |
-| V L to GND                                 |                                                            |
-| For V DD ≤ 5.5V                            | -0.3V to V DD + 0.3V                                       |
-| For V DD > 5.5V                            | -0.3V to +6V                                               |
-| SDO                                        | -0.3V to V L + 0.3V or 6mA, whichever occurs first         |
-| Analog Inputs 1                            | V SS - 0.3V to V DD + 0.3V or 30mA, whichever occurs first |
-| Digital Inputs 1                           | -0.3V to +6V                                               |
-| Peak Current, Sx or Dx 2                   | 1180mA (pulsed at 1ms, 10% duty cycle maximum)             |
-| Continuous Current, Sx or Dx 2             | Data 3 + 15%                                               |
-| Temperature                                |                                                            |
-| Operating Range                            | -40°C to +125°C                                            |
-| Storage Range                              | -65°C to +150°C                                            |
-| Junction                                   | 150°C                                                      |
-| Reflow Soldering Peak Temperature, Pb Free | As per JEDEC J-STD-020                                     |
+| Parameter | Rating |
+| - | - |
+| V DD to V SS | 46V |
+| V DD to GND | -0.3V to +46V |
+| V SS to GND | +0.3V to -46V |
+| V L to GND |  |
+| For V DD ≤ 5.5V | -0.3V to V DD + 0.3V |
+| For V DD > 5.5V | -0.3V to +6V |
+| SDO | -0.3V to V L + 0.3V or 6mA, whichever occurs first |
+| Analog Inputs 1 | V SS - 0.3V to V DD + 0.3V or 30mA, whichever occurs first |
+| Digital Inputs 1 | -0.3V to +6V |
+| Peak Current, Sx or Dx 2 | 1180mA (pulsed at 1ms, 10% duty cycle maximum) |
+| Continuous Current, Sx or Dx 2 | Data 3 + 15% |
+| Temperature |  |
+| Operating Range | -40°C to +125°C |
+| Storage Range | -65°C to +150°C |
+| Junction | 150°C |
+| Reflow Soldering Peak Temperature, Pb Free | As per JEDEC J-STD-020 |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -399,9 +399,9 @@ Thermal performance is directly linked to printed circuit board (PCB) design and
 
 Table 8. Thermal Resistance
 
-| Package Type 1   |   θ JA |   θ JCB | Unit   |
-|------------------|--------|---------|--------|
-| CC-30-3          |  56.81 |   29.82 | °C/W   |
+| Package Type 1 | θ JA | θ JCB | Unit |
+| - | - | - | - |
+| CC-30-3 | 56.81 | 29.82 | °C/W |
 
 ## ELECTROSTATIC DISCHARGE (ESD) RATINGS
 
@@ -415,10 +415,10 @@ Field induced charged device model (FICDM) per ANSI/ESDA/JEDEC JS-002.
 
 Table 9. ADGS6414D, 30-Terminal LGA
 
-| Package Type   | Withstand Threshold (V)   | Class   |
-|----------------|---------------------------|---------|
-| HBM            | ±4000                     | 3A      |
-| FICDM          | ±1250                     | C3      |
+| Package Type | Withstand Threshold (V) | Class |
+| - | - | - |
+| HBM | ±4000 | 3A |
+| FICDM | ±1250 | C3 |
 
 ## ESD CAUTION
 
@@ -434,33 +434,33 @@ Figure 5. Pin Configuration
 
 Table 10. Pin Function Descriptions
 
-| Pin No.   | Mnemonic   | Description                                                                                                                                                                                                                                                                                         |
-|-----------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1         | D1         | Drain Terminal 1. The D1 pin can be an input or an output.                                                                                                                                                                                                                                          |
-| 2         | D2         | Drain Terminal 2. The D2 pin can be an input or an output.                                                                                                                                                                                                                                          |
-| 3         | S1         | Source Terminal 1. The S1 pin can be an input or an output.                                                                                                                                                                                                                                         |
-| 4         | S2         | Source Terminal 2. The S2 pin can be an input or an output.                                                                                                                                                                                                                                         |
-| 5         | V SS       | Most Negative Power Supply Potential. In single-supply applications, tie the V SS pin to ground.                                                                                                                                                                                                    |
-| 6         | S3         | Source Terminal 3. The S3 pin can be an input or an output.                                                                                                                                                                                                                                         |
-| 7         | S4         | Source Terminal 4. The S4 pin can be an input or an output.                                                                                                                                                                                                                                         |
-| 8         | D3         | Drain Terminal 3. The D3 pin can be an input or an output.                                                                                                                                                                                                                                          |
-| 9         | D4         | Drain Terminal 4. The D4 pin can be an input or an output.                                                                                                                                                                                                                                          |
-| 10, 30    | V DD       | Most Positive Power Supply Potential. Both V DD pins are connected internally.                                                                                                                                                                                                                      |
-| 11, 29    | GND        | Ground (0V) Reference. Both GND pins are connected internally.                                                                                                                                                                                                                                      |
-| 12, 28    | RESET/V L  | RESET/Logic Power Supply Input (V L ). Under normal operation, drive RESET)/V L with a 2.7V to 5.5V supply. Pull RESET/V L low to complete a hardware reset. After a reset, all switches open, and the appropriate registers are set to their default. Both RESET and V L are connected internally. |
-| 13        | SDO        | Serial Data Output. Use the SDO pin for daisy-chaining a number of these devices together or for reading back the data stored in a register for diagnostic purposes. The serial data is propagated on the falling edge of SCLK.                                                                     |
-| 14, 26    | SCLK       | Serial Clock Input. Data is captured on the positive edge of SCLK. Data can be transferred at rates up to 50MHz. Both SCLK pins are connected internally.                                                                                                                                           |
-| 15, 25    | CS         | Active Low Control Input.CS is the frame synchronization signal for the input data. Both CS pins are connected internally.                                                                                                                                                                          |
-| 16        | D5         | Drain Terminal 5. The D5 pin can be an input or an output.                                                                                                                                                                                                                                          |
-| 17        | D6         | Drain Terminal 6. The D6 pin can be an input or an output.                                                                                                                                                                                                                                          |
-| 18        | S5         | Source Terminal 5. The S5 pin can be an input or an output.                                                                                                                                                                                                                                         |
-| 19        | S6         | Source Terminal 6. The S6 pin can be an input or an output.                                                                                                                                                                                                                                         |
-| 20        | NIC        | Not Internally Connected.                                                                                                                                                                                                                                                                           |
-| 21        | S7         | Source Terminal 7. The S7 pin can be an input or an output.                                                                                                                                                                                                                                         |
-| 22        | S8         | Source Terminal 8. The S8 pin can be an input or an output.                                                                                                                                                                                                                                         |
-| 23        | D7         | Drain Terminal 7. The D7 pin can be an input or an output.                                                                                                                                                                                                                                          |
-| 24        | D8         | Drain Terminal 8. The D8 pin can be an input or an output.                                                                                                                                                                                                                                          |
-| 27        | SDI        | Serial Data Input. Data is captured on the positive edge of SCLK.                                                                                                                                                                                                                                   |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1 | D1 | Drain Terminal 1. The D1 pin can be an input or an output. |
+| 2 | D2 | Drain Terminal 2. The D2 pin can be an input or an output. |
+| 3 | S1 | Source Terminal 1. The S1 pin can be an input or an output. |
+| 4 | S2 | Source Terminal 2. The S2 pin can be an input or an output. |
+| 5 | V SS | Most Negative Power Supply Potential. In single-supply applications, tie the V SS pin to ground. |
+| 6 | S3 | Source Terminal 3. The S3 pin can be an input or an output. |
+| 7 | S4 | Source Terminal 4. The S4 pin can be an input or an output. |
+| 8 | D3 | Drain Terminal 3. The D3 pin can be an input or an output. |
+| 9 | D4 | Drain Terminal 4. The D4 pin can be an input or an output. |
+| 10, 30 | V DD | Most Positive Power Supply Potential. Both V DD pins are connected internally. |
+| 11, 29 | GND | Ground (0V) Reference. Both GND pins are connected internally. |
+| 12, 28 | RESET/V L | RESET/Logic Power Supply Input (V L ). Under normal operation, drive RESET)/V L with a 2.7V to 5.5V supply. Pull RESET/V L low to complete a hardware reset. After a reset, all switches open, and the appropriate registers are set to their default. Both RESET and V L are connected internally. |
+| 13 | SDO | Serial Data Output. Use the SDO pin for daisy-chaining a number of these devices together or for reading back the data stored in a register for diagnostic purposes. The serial data is propagated on the falling edge of SCLK. |
+| 14, 26 | SCLK | Serial Clock Input. Data is captured on the positive edge of SCLK. Data can be transferred at rates up to 50MHz. Both SCLK pins are connected internally. |
+| 15, 25 | CS | Active Low Control Input.CS is the frame synchronization signal for the input data. Both CS pins are connected internally. |
+| 16 | D5 | Drain Terminal 5. The D5 pin can be an input or an output. |
+| 17 | D6 | Drain Terminal 6. The D6 pin can be an input or an output. |
+| 18 | S5 | Source Terminal 5. The S5 pin can be an input or an output. |
+| 19 | S6 | Source Terminal 6. The S6 pin can be an input or an output. |
+| 20 | NIC | Not Internally Connected. |
+| 21 | S7 | Source Terminal 7. The S7 pin can be an input or an output. |
+| 22 | S8 | Source Terminal 8. The S8 pin can be an input or an output. |
+| 23 | D7 | Drain Terminal 7. The D7 pin can be an input or an output. |
+| 24 | D8 | Drain Terminal 8. The D8 pin can be an input or an output. |
+| 27 | SDI | Serial Data Input. Data is captured on the positive edge of SCLK. |
 
 ## TYPICAL PERFORMANCE CHARACTERISTICS
 
@@ -882,11 +882,11 @@ Figure 54. Bipolar Power Solution
 
 Table 11. Recommended Power Management Devices
 
-| Product   | Description                                              |
-|-----------|----------------------------------------------------------|
-| LT3463    | Dual micropower, DC to DC converter with Schottky diodes |
-| ADP7142   | 40V, 200mA, low noise, CMOS, LDO linear regulator        |
-| ADP7182   | -28V, -200mA, low noise, LDO linear regulator            |
+| Product | Description |
+| - | - |
+| LT3463 | Dual micropower, DC to DC converter with Schottky diodes |
+| ADP7142 | 40V, 200mA, low noise, CMOS, LDO linear regulator |
+| ADP7182 | -28V, -200mA, low noise, LDO linear regulator |
 
 ## 1.8V LOGIC COMPATIBILITY
 
@@ -906,13 +906,13 @@ Figure 55. Using the ADG3231 to Perform a 1.8V SPI Readback
 
 ## Table 12. Register Summary
 
-| Reg.   | Name        | Bit 7       | Bit 6       | Bit 5       | Bit 4       | Bit 3       | Bit 2       | Bit 1         | Bit 0         | Default   | R/W   |
-|--------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|---------------|---------------|-----------|-------|
-| 0x01   | SW_DATA     | SW8_EN      | SW7_EN      | SW6_EN      | SW5_EN      | SW4_EN      | SW3_EN      | SW2_EN        | SW1_EN        | 0x00      | R/W   |
-| 0x02   | ERR_CONFIG  | Reserved    | Reserved    | Reserved    | Reserved    | Reserved    | RW_ERR_EN   | SCLK_ERR_EN   | CRC_ERR_EN    | 0x06      | R/W   |
-| 0x03   | ERR_FLAGS   | Reserved    | Reserved    | Reserved    | Reserved    | Reserved    | RW_ERR_FLAG | SCLK_ERR_FLAG | CRC_ERR_FLAG  | 0x00      | R     |
-| 0x05   | BURST_EN    | Reserved    | Reserved    | Reserved    | Reserved    | Reserved    | Reserved    | Reserved      | BURST_MODE_EN | 0x00      | R/W   |
-| 0x0B   | SOFT_RESETB | SOFT_RESETB | SOFT_RESETB | SOFT_RESETB | SOFT_RESETB | SOFT_RESETB | SOFT_RESETB | SOFT_RESETB   | SOFT_RESETB   | 0x00      | W     |
+| Reg. | Name | Bit 7 | Bit 6 | Bit 5 | Bit 4 | Bit 3 | Bit 2 | Bit 1 | Bit 0 | Default | R/W |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| 0x01 | SW_DATA | SW8_EN | SW7_EN | SW6_EN | SW5_EN | SW4_EN | SW3_EN | SW2_EN | SW1_EN | 0x00 | R/W |
+| 0x02 | ERR_CONFIG | Reserved | Reserved | Reserved | Reserved | Reserved | RW_ERR_EN | SCLK_ERR_EN | CRC_ERR_EN | 0x06 | R/W |
+| 0x03 | ERR_FLAGS | Reserved | Reserved | Reserved | Reserved | Reserved | RW_ERR_FLAG | SCLK_ERR_FLAG | CRC_ERR_FLAG | 0x00 | R |
+| 0x05 | BURST_EN | Reserved | Reserved | Reserved | Reserved | Reserved | Reserved | Reserved | BURST_MODE_EN | 0x00 | R/W |
+| 0x0B | SOFT_RESETB | SOFT_RESETB | SOFT_RESETB | SOFT_RESETB | SOFT_RESETB | SOFT_RESETB | SOFT_RESETB | SOFT_RESETB | SOFT_RESETB | 0x00 | W |
 
 ## REGISTER DETAILS
 
@@ -924,16 +924,16 @@ Use the switch data register to control the status of the eight switches of the 
 
 Table 13. Bit Descriptions for SW\_DATA
 
-|   Bit | Bit Name   | Setting   | Description                                                         | Default   | Access   |
-|-------|------------|-----------|---------------------------------------------------------------------|-----------|----------|
-|     7 | SW8_EN     |           | Enable the SW8_EN bit for Switch 8. Switch 8 open. Switch 8 closed. | 0x0       | R/W      |
-|     6 | SW7_EN     |           | Enable the SW7_EN bit for Switch 7. Switch 7 open. Switch 7 closed. | 0x0       | R/W      |
-|     5 | SW6_EN     |           | Enable the SW6_EN bit for Switch 6. Switch 6 open. Switch 6 closed. | 0x0       | R/W      |
-|     4 | SW5_EN     |           | Enable the SW5_EN bit for Switch 5. Switch 5 open. Switch 5 closed. | 0x0       | R/W      |
-|     3 | SW4_EN     |           | Enable the SW4_EN bit for Switch 4. Switch 4 open. Switch 4 closed. | 0x0       | R/W      |
-|     2 | SW3_EN     |           | Enable the SW3_EN bit for Switch 3. Switch 3 open. Switch 3 closed. | 0x0       | R/W      |
-|     1 | SW2_EN     |           | Enable the SW2_EN bit for Switch 2. Switch 2 open. Switch 2 closed. | 0x0       | R/W      |
-|     0 | SW1_EN     |           | Enable the SW1_EN bit for Switch 1. Switch 1 open. Switch 1 closed. | 0x0       | R/W      |
+| Bit | Bit Name | Setting | Description | Default | Access |
+| - | - | - | - | - | - |
+| 7 | SW8_EN |  | Enable the SW8_EN bit for Switch 8. Switch 8 open. Switch 8 closed. | 0x0 | R/W |
+| 6 | SW7_EN |  | Enable the SW7_EN bit for Switch 7. Switch 7 open. Switch 7 closed. | 0x0 | R/W |
+| 5 | SW6_EN |  | Enable the SW6_EN bit for Switch 6. Switch 6 open. Switch 6 closed. | 0x0 | R/W |
+| 4 | SW5_EN |  | Enable the SW5_EN bit for Switch 5. Switch 5 open. Switch 5 closed. | 0x0 | R/W |
+| 3 | SW4_EN |  | Enable the SW4_EN bit for Switch 4. Switch 4 open. Switch 4 closed. | 0x0 | R/W |
+| 2 | SW3_EN |  | Enable the SW3_EN bit for Switch 3. Switch 3 open. Switch 3 closed. | 0x0 | R/W |
+| 1 | SW2_EN |  | Enable the SW2_EN bit for Switch 2. Switch 2 open. Switch 2 closed. | 0x0 | R/W |
+| 0 | SW1_EN |  | Enable the SW1_EN bit for Switch 1. Switch 1 open. Switch 1 closed. | 0x0 | R/W |
 
 ## ERROR CONFIGURATION REGISTER
 
@@ -943,25 +943,25 @@ Use the error configuration register to enable and disable the relevant error fe
 
 Table 14. Bit Descriptions for ERR\_CONFIG
 
-| Bits   | Bit Name    | Settings   | Description                                                                                                                                                                                                                                              | Default   | Access   |
-|--------|-------------|------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|----------|
-| [7:3]  | Reserved    |            | Bits[7:3] are reserved. Set Bits[7:3] to 0.                                                                                                                                                                                                              | 0x0       | R        |
-| 2      | RW_ERR_EN   |            | Enable the RW_ERR_EN bit to detect an invalid read and write address.                                                                                                                                                                                    | 0x1       | R/W      |
-|        |             | 0          | Disabled.                                                                                                                                                                                                                                                |           |          |
-|        |             | 1          | Enabled.                                                                                                                                                                                                                                                 |           |          |
-| 1      | SCLK_ERR_EN |            | Enable the SCLK_ERR_EN bit to detect the correct number of SCLK cycles in an SPI frame. 16 SCLK cycles are expected when CRC is disabled and burst mode is disabled. SCLK cycles are expected when CRC is enabled and burst mode is disabled. A multiple | 0x1       | R/W      |
-|        |             |            | 24 of                                                                                                                                                                                                                                                    |           |          |
-|        |             |            | 16 SCLK cycles is expected when CRC is disabled and burst mode is enabled. A multiple of 24 SCLK cycles is expected when CRC is enabled and burst mode is enabled.                                                                                       |           |          |
-|        |             | 0          | Disabled.                                                                                                                                                                                                                                                |           |          |
-|        |             | 1          | Enabled.                                                                                                                                                                                                                                                 |           |          |
+| Bits | Bit Name | Settings | Description | Default | Access |
+| - | - | - | - | - | - |
+| [7:3] | Reserved |  | Bits[7:3] are reserved. Set Bits[7:3] to 0. | 0x0 | R |
+| 2 | RW_ERR_EN |  | Enable the RW_ERR_EN bit to detect an invalid read and write address. | 0x1 | R/W |
+|  |  | 0 | Disabled. |  |  |
+|  |  | 1 | Enabled. |  |  |
+| 1 | SCLK_ERR_EN |  | Enable the SCLK_ERR_EN bit to detect the correct number of SCLK cycles in an SPI frame. 16 SCLK cycles are expected when CRC is disabled and burst mode is disabled. SCLK cycles are expected when CRC is enabled and burst mode is disabled. A multiple | 0x1 | R/W |
+|  |  |  | 24 of |  |  |
+|  |  |  | 16 SCLK cycles is expected when CRC is disabled and burst mode is enabled. A multiple of 24 SCLK cycles is expected when CRC is enabled and burst mode is enabled. |  |  |
+|  |  | 0 | Disabled. |  |  |
+|  |  | 1 | Enabled. |  |  |
 
 ## REGISTER DETAILS
 
 ## Table 14. Bit Descriptions for ERR\_CONFIG (Continued)
 
-|   Bits | Bit Name   | Settings   | Description                                                                                                     | Default   | Access   |
-|--------|------------|------------|-----------------------------------------------------------------------------------------------------------------|-----------|----------|
-|      0 | CRC_ERR_EN | 0 1        | Enable the CRC_ERR_EN bit for CRC error detection. SPI frames are 24 bits wide when enabled. Disabled. Enabled. | 0x0       | R/W      |
+| Bits | Bit Name | Settings | Description | Default | Access |
+| - | - | - | - | - | - |
+| 0 | CRC_ERR_EN | 0 1 | Enable the CRC_ERR_EN bit for CRC error detection. SPI frames are 24 bits wide when enabled. Disabled. Enabled. | 0x0 | R/W |
 
 ## ERROR FLAGS REGISTER
 
@@ -971,12 +971,12 @@ Use the error flags register to determine if an error has occurred. To clear the
 
 Table 15. Bit Descriptions for ERR\_FLAGS
 
-| Bits   | Bit Name      | Settings   | Description                                                                                                                                                                                                                                  | Default   | Access   |
-|--------|---------------|------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|----------|
-| [7:3]  | Reserved      |            | Bits[7:3] are reserved and are set to 0.                                                                                                                                                                                                     | 0x0       | R        |
-| 2      | RW_ERR_FLAG   | 0          | Error flag for invalid read and write address. The error flag asserts during an SPI read if the target address does not exist. The error flag also asserts when the target address of an SPI write does not exist or is read only. No error. | 0x0       | R        |
-| 1      | SCLK_ERR_FLAG |            | Error flag for the detection of the correct number of SCLK cycles in an SPI frame.                                                                                                                                                           | 0x0       | R        |
-| 0      | CRC_ERR_FLAG  | 0          | Error flag that determines if a CRC error has occurred during a register write. No error.                                                                                                                                                    | 0x0       | R        |
+| Bits | Bit Name | Settings | Description | Default | Access |
+| - | - | - | - | - | - |
+| [7:3] | Reserved |  | Bits[7:3] are reserved and are set to 0. | 0x0 | R |
+| 2 | RW_ERR_FLAG | 0 | Error flag for invalid read and write address. The error flag asserts during an SPI read if the target address does not exist. The error flag also asserts when the target address of an SPI write does not exist or is read only. No error. | 0x0 | R |
+| 1 | SCLK_ERR_FLAG |  | Error flag for the detection of the correct number of SCLK cycles in an SPI frame. | 0x0 | R |
+| 0 | CRC_ERR_FLAG | 0 | Error flag that determines if a CRC error has occurred during a register write. No error. | 0x0 | R |
 
 ## BURST ENABLE REGISTER
 
@@ -986,12 +986,12 @@ Use the burst enable register to enable or disable burst mode. When burst mode i
 
 Table 16. Bit Descriptions for BURST\_EN
 
-| Bits   | Bit Name      | Settings   | Description                                 | Default   | Access   |
-|--------|---------------|------------|---------------------------------------------|-----------|----------|
-| [7:1]  | Reserved      |            | Bits[7:1] are reserved. Set Bits[7:1] to 0. | 0x0       | R        |
-| 0      | BURST_MODE_EN |            | Burst mode enable bit.                      | 0x0       | R/W      |
-|        |               | 0          | Disabled.                                   |           |          |
-|        |               | 1          | Enabled.                                    |           |          |
+| Bits | Bit Name | Settings | Description | Default | Access |
+| - | - | - | - | - | - |
+| [7:1] | Reserved |  | Bits[7:1] are reserved. Set Bits[7:1] to 0. | 0x0 | R |
+| 0 | BURST_MODE_EN |  | Burst mode enable bit. | 0x0 | R/W |
+|  |  | 0 | Disabled. |  |  |
+|  |  | 1 | Enabled. |  |  |
 
 ## REGISTER DETAILS
 
@@ -1003,25 +1003,25 @@ Use the software reset register to perform a software reset. Consecutively write
 
 Table 17. Bit Descriptions for SOFT\_RESETB
 
-| Bits   | Bit Name    | Settings   | Description                                                                                         | Default   | Access   |
-|--------|-------------|------------|-----------------------------------------------------------------------------------------------------|-----------|----------|
-| [7:0]  | SOFT_RESETB |            | To perform a software reset, consecutively write 0xA3 followed by 0x05 to the SOFT_RESETB register. | 0x0       | W        |
+| Bits | Bit Name | Settings | Description | Default | Access |
+| - | - | - | - | - | - |
+| [7:0] | SOFT_RESETB |  | To perform a software reset, consecutively write 0xA3 followed by 0x05 to the SOFT_RESETB register. | 0x0 | W |
 
 ## OUTLINE DIMENSIONS
 
 ## ORDERING GUIDE
 
-| Model 1           | Temperature Range   | Package Description              | Packing Quantity   | Package Option   |
-|-------------------|---------------------|----------------------------------|--------------------|------------------|
-| ADGS6414DBCCZ     | -40°C to +125°C     | 30-lead LGA (4mm × 5mm × 1.63mm) | Tray, 490          | CC-30-3          |
-| ADGS6414DBCCZ-RL7 | -40°C to +125°C     | 30-lead LGA (4mm × 5mm × 1.63mm) | Reel, 1000         | CC-30-3          |
+| Model 1 | Temperature Range | Package Description | Packing Quantity | Package Option |
+| - | - | - | - | - |
+| ADGS6414DBCCZ | -40°C to +125°C | 30-lead LGA (4mm × 5mm × 1.63mm) | Tray, 490 | CC-30-3 |
+| ADGS6414DBCCZ-RL7 | -40°C to +125°C | 30-lead LGA (4mm × 5mm × 1.63mm) | Reel, 1000 | CC-30-3 |
 
 ## EVALUATION BOARDS
 
 Table 18. Evaluation Boards
 
-| Model 1            | Description      |
-|--------------------|------------------|
+| Model 1 | Description |
+| - | - |
 | EVAL-ADGS6414DARDZ | Evaluation Board |
 
 <!-- image -->

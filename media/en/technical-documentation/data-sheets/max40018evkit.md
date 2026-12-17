@@ -90,25 +90,25 @@ Some	applications	require	driving	large	capacitive	loads. The	EV	kit	provides	C8
 
 ## Table 1. Jumper Descriptions (JU1-JU5)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                       |
-|----------|------------------|-------------------------------------------------------------------|
-| JU1      | Pin 1            | Disconnects IN1- from GND.                                        |
-| JU1      | 1-2*             | Connects IN1- to GND through R1 for noninverting configuration.   |
-| JU2      | Pin 1*           | Disconnects IN1+ from GND.                                        |
-| JU2      | 1-2              | Connects IN1+ to GND through R2.                                  |
-| JU3      | Pin 1            | Disconnects IN2- from GND.                                        |
-| JU3      | 1-2*             | Connects IN2- to GND through R9 for noninverting configuration.   |
-| JU4      | Pin 1*           | Disconnects IN2+ from GND.                                        |
-| JU4      | 1-2              | Connects IN2+ to GND through R10.                                 |
-| JU5      | Pin 1            | VSS and GND are independently supplied for dual-supply operation. |
-| JU5      | 1-2*             | Connects VSS to GND for single- supply operation.                 |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Pin 1 | Disconnects IN1- from GND. |
+| JU1 | 1-2* | Connects IN1- to GND through R1 for noninverting configuration. |
+| JU2 | Pin 1* | Disconnects IN1+ from GND. |
+| JU2 | 1-2 | Connects IN1+ to GND through R2. |
+| JU3 | Pin 1 | Disconnects IN2- from GND. |
+| JU3 | 1-2* | Connects IN2- to GND through R9 for noninverting configuration. |
+| JU4 | Pin 1* | Disconnects IN2+ from GND. |
+| JU4 | 1-2 | Connects IN2+ to GND through R10. |
+| JU5 | Pin 1 | VSS and GND are independently supplied for dual-supply operation. |
+| JU5 | 1-2* | Connects VSS to GND for single- supply operation. |
 
 * Default position.
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX40018EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -117,23 +117,23 @@ Some	applications	require	driving	large	capacitive	loads. The	EV	kit	provides	C8
 
 ## MAX40018 EV Kit Bill of Materials
 
-| ITEM   | REF_DES                            | DNI/DNP   |   QTY | MFG PART #        | MANUFACTURER   | VALUE        | DESCRIPTION                                                                                 | COMMENTS   |
-|--------|------------------------------------|-----------|-------|-------------------|----------------|--------------|---------------------------------------------------------------------------------------------|------------|
-| 1      | C1, C17                            | -         |     2 | GRM21BR71H104K    | MURATA         | 0.1UF        | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R  |            |
-| 2      | C2, C18                            | -         |     2 | GRM31CR71H475K    | MURATA         | 4.7UF        | CAPACITOR; SMT (1206); CERAMIC CHIP; 4.7UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; |            |
-| 3      | JU1-JU5                            | -         |     5 | PCC02SAAN         | SULLINS        | PCC02SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC    |            |
-| 4      | R1, R2, R9, R10                    | -         |     4 | N/A               | N/A            | 1K           | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM                                           |            |
-| 5      | R5, R13                            | -         |     2 | N/A               | N/A            | 10K          | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM                                          |            |
-| 6      | R6, R8, R14, R16                   | -         |     4 | N/A               | N/A            |              | 0 RESISTOR; 0603; 0Ω; 5%; JUMPER; 0.10W; THICK FILM                                         |            |
-| 7      | IN1+, IN1-, OUT1, IN2+, IN2-, OUT2 | DNP       |     6 | 5010              | KEYSTONE       | N/A          | RED MULTIPURPOSE TESTPOINT                                                                  |            |
-| 8      | TP1, TP2                           | -         |     2 | 5000              | KEYSTONE       | N/A          | MINIATURE TESTPOINTS                                                                        |            |
-| 9      |                                    | -         |     5 | ----------------- | ANY            | SHUNT        | SHUNTS                                                                                      |            |
-| 10     | U1                                 | -         |     1 | MAX40018ANA+      | MAXIM          | MAX40018ANA+ | EVKIT PART-IC; MAX40016ANA+                                                                 |            |
-| 11     | PCB                                | -         |     1 | MAX40018          | MAXIM          | PCB          | PCB: MAX40018 EVALUATION KIT                                                                |            |
-| 12     | C4, C5, C19, C11, C12, C16         | DNP       |     0 | N/A               | N/A            | SHORT        | Not installed, ceramic capacitor (0603)                                                     |            |
-| 13     | C3, C6, C7, C8, C10, C13, C14, C15 | DNP       |     0 | N/A               | N/A            | OPEN         | Not installed, ceramic capacitor (0603)                                                     |            |
-| 14     | R3, R4, R7, R11, R12, R15          | DNP       |     0 | N/A               | N/A            | OPEN         | Not installed, resistor (0603)                                                              |            |
-| TOTAL  |                                    |           |    34 |                   |                |              |                                                                                             |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | C1, C17 | - | 2 | GRM21BR71H104K | MURATA | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 2 | C2, C18 | - | 2 | GRM31CR71H475K | MURATA | 4.7UF | CAPACITOR; SMT (1206); CERAMIC CHIP; 4.7UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; |  |
+| 3 | JU1-JU5 | - | 5 | PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC |  |
+| 4 | R1, R2, R9, R10 | - | 4 | N/A | N/A | 1K | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 5 | R5, R13 | - | 2 | N/A | N/A | 10K | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 6 | R6, R8, R14, R16 | - | 4 | N/A | N/A |  | 0 RESISTOR; 0603; 0Ω; 5%; JUMPER; 0.10W; THICK FILM |  |
+| 7 | IN1+, IN1-, OUT1, IN2+, IN2-, OUT2 | DNP | 6 | 5010 | KEYSTONE | N/A | RED MULTIPURPOSE TESTPOINT |  |
+| 8 | TP1, TP2 | - | 2 | 5000 | KEYSTONE | N/A | MINIATURE TESTPOINTS |  |
+| 9 |  | - | 5 | ----------------- | ANY | SHUNT | SHUNTS |  |
+| 10 | U1 | - | 1 | MAX40018ANA+ | MAXIM | MAX40018ANA+ | EVKIT PART-IC; MAX40016ANA+ |  |
+| 11 | PCB | - | 1 | MAX40018 | MAXIM | PCB | PCB: MAX40018 EVALUATION KIT |  |
+| 12 | C4, C5, C19, C11, C12, C16 | DNP | 0 | N/A | N/A | SHORT | Not installed, ceramic capacitor (0603) |  |
+| 13 | C3, C6, C7, C8, C10, C13, C14, C15 | DNP | 0 | N/A | N/A | OPEN | Not installed, ceramic capacitor (0603) |  |
+| 14 | R3, R4, R7, R11, R12, R15 | DNP | 0 | N/A | N/A | OPEN | Not installed, resistor (0603) |  |
+| TOTAL |  |  | 34 |  |  |  |  |  |
 
 Evaluates: MAX40018
 
@@ -159,9 +159,9 @@ Figure 4. MAX40018 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim's website at www.maximintegrated.com.
 

@@ -5,16 +5,16 @@ The MAX8546 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 The EV kit comes with a MAX8546 IC installed. The EV kit's  circuit  is  optimized  for  a  10V  to  24V  input  range and 300kHz switching frequency, and delivers 2.5V at  6A to the output. To evaluate the MAX8545 or MAX8548, replace the IC with the desired part and refer to the MAX8545/MAX8546/MAX8548 data sheet to select the appropriate components for the EV kit.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                     |
-|---------------|-------|-------------------------------------------------------------------------------------------------|
-| C1            |     1 | 1µF ± 10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105K                                  |
-| C2, C3        |     2 | 470µF ± 20% , 35V al um i num el ectr ol yti c cap aci tor s (10mm ✕ 22mm) S anyo 35M V 470AX   |
-| C4, C12       |     2 | 1µF ± 10%, 50V X7R ceramic capacitors (1206) TDK C3216X7R1H105K                                 |
-| C5, C8, C9    |     3 | 0.1µF ± 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K                               |
-| C6, C7        |     2 | 1500µF ± 20% , 6.3V al um i num el ectr ol yti c cap aci tor s (10mm ✕ 20mm) S anyo 6M V 1500AX |
-| C10           |     1 | 6800pF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H682K                               |
-| C11           |     0 | Not installed, capacitor (0603)                                                                 |
-| C13           |     1 | 1500pF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H152K                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ± 10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105K |
+| C2, C3 | 2 | 470µF ± 20% , 35V al um i num el ectr ol yti c cap aci tor s (10mm ✕ 22mm) S anyo 35M V 470AX |
+| C4, C12 | 2 | 1µF ± 10%, 50V X7R ceramic capacitors (1206) TDK C3216X7R1H105K |
+| C5, C8, C9 | 3 | 0.1µF ± 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K |
+| C6, C7 | 2 | 1500µF ± 20% , 6.3V al um i num el ectr ol yti c cap aci tor s (10mm ✕ 20mm) S anyo 6M V 1500AX |
+| C10 | 1 | 6800pF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H682K |
+| C11 | 0 | Not installed, capacitor (0603) |
+| C13 | 1 | 1500pF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H152K |
 
 ## MAXIM
 
@@ -28,28 +28,28 @@ The EV kit comes with a MAX8546 IC installed. The EV kit's  circuit  is  optimiz
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX8546EVKIT | 0°C to +70°C | 10 µMAX      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX8546EVKIT | 0°C to +70°C | 10 µMAX |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                           |
-|---------------|-------|-----------------------------------------------------------------------------------------------------------------------|
-| D1, D2        |     2 | 100mA, 30V Schottky diodes (SOT23) Central Semiconductor CMPSH-3                                                      |
-| L1            |     1 | 4µH, 8.3A inductor Sumida CEP125-4R0                                                                                  |
-| N1            |     1 | Dual N-channel MOSFET (8-pin SO) (LSFET 8.6A, 30V, 0.020 Ω HSFET 6.3A, 30V, 0.035 Ω ) Fairchild Semiconductor FDS6982 |
-| Q1            |     1 | 200mA, 40V NPN bipolar transistor (SOT23) Fairchild Semiconductor MMBT3904                                            |
-| R1            |     1 | 8.66k Ω ± 1% resistor (0805)                                                                                          |
-| R2            |     1 | 4.02k Ω ± 1% resistor (0805)                                                                                          |
-| R3            |     1 | 10 Ω ± 5% resistor (0805)                                                                                             |
-| R4            |     1 | 68k Ω ± 5% resistor (0805)                                                                                            |
-| R5, R6        |     2 | 10k Ω ± 5% resistors (0805)                                                                                           |
-| R7            |     1 | 0 Ω ± 5% resistor (0603)                                                                                              |
-| R8            |     1 | 3 Ω ± 5% resistor (0603)                                                                                              |
-| R9            |     1 | 3 Ω ± 5% resistor (1206)                                                                                              |
-| U1            |     1 | MAX8546EUB (10-pin µMAX)                                                                                              |
-| None          |     1 | MAX8546 PC board                                                                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1, D2 | 2 | 100mA, 30V Schottky diodes (SOT23) Central Semiconductor CMPSH-3 |
+| L1 | 1 | 4µH, 8.3A inductor Sumida CEP125-4R0 |
+| N1 | 1 | Dual N-channel MOSFET (8-pin SO) (LSFET 8.6A, 30V, 0.020 Ω HSFET 6.3A, 30V, 0.035 Ω ) Fairchild Semiconductor FDS6982 |
+| Q1 | 1 | 200mA, 40V NPN bipolar transistor (SOT23) Fairchild Semiconductor MMBT3904 |
+| R1 | 1 | 8.66k Ω ± 1% resistor (0805) |
+| R2 | 1 | 4.02k Ω ± 1% resistor (0805) |
+| R3 | 1 | 10 Ω ± 5% resistor (0805) |
+| R4 | 1 | 68k Ω ± 5% resistor (0805) |
+| R5, R6 | 2 | 10k Ω ± 5% resistors (0805) |
+| R7 | 1 | 0 Ω ± 5% resistor (0603) |
+| R8 | 1 | 3 Ω ± 5% resistor (0603) |
+| R9 | 1 | 3 Ω ± 5% resistor (1206) |
+| U1 | 1 | MAX8546EUB (10-pin µMAX) |
+| None | 1 | MAX8546 PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -83,13 +83,13 @@ The MAX8546 evaluation circuit has an input range of 10V to 24V. The output is c
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | FAX          | WEBSITE               |
-|-------------------------|--------------|--------------|-----------------------|
-| Central Semiconductor   | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Fairchild Semiconductor | 888-522-5372 | -            | www.fairchildsemi.com |
-| Sanyo                   | 619-661-6322 | 619-661-1055 | www.sanyovideo.com    |
-| Sumida                  | 847-545-6700 | 847-545-6720 | www.sumida.com        |
-| TDK                     | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Fairchild Semiconductor | 888-522-5372 | - | www.fairchildsemi.com |
+| Sanyo | 619-661-6322 | 619-661-1055 | www.sanyovideo.com |
+| Sumida | 847-545-6700 | 847-545-6720 | www.sumida.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Please indicate that you are using the MAX8546 when contacting these component suppliers.
 

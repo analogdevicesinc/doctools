@@ -76,33 +76,33 @@ PCB layout can affect the performance of the transceiver in conditions with high
 
 Table 1. Table Jumper Settings
 
-| JUMPER       | SHUNT POSITION   | DESCRIPTION                                       |
-|--------------|------------------|---------------------------------------------------|
-| JU1          | 1-2              | VCC is shorted to +5V supply from shield header   |
-| JU1          | 1-3*             | VCC is shorted to VCC_EXT external supply         |
-| JU1          | 1-4              | VCC is shorted to +3.3V supply from shield header |
-| JU1          | Open             | VCC is open                                       |
-| JU2          | 1-2              | DE is shorted to VCC                              |
-| JU2          | 1-3*             | DE is connected to level shifter output           |
-| JU2          | 1-4              | DE is shorted to GND                              |
-| JU2          | Open             | DE is open                                        |
-| JU3          | 1-2              | POL is shorted to VCC                             |
-| JU3          | 1-3*             | POL is connected to level shifter output          |
-| JU3          | 1-4              | POL is shorted to GND                             |
-| JU3          | Open             | POL is open                                       |
-| JU4 and JU11 | 1-2              | Connects 120Ω between A and B                     |
-| JU4 and JU11 | 2-3*             | Connects 60Ω between A and B                      |
-| JU4 and JU11 | Open             | No load is connected between A and B              |
-| JU5          | 1-2*             | Connects POL to D7 of J4                          |
-| JU5          | Open             | Disconnects POL from D7 of J4                     |
-| JU6          | 1-2*             | Connects DE to D6 of J4                           |
-| JU6          | Open             | Disconnects DE from D6 of J4                      |
-| JU7          | 1-2              | TVS Diode (DNI) connected to A                    |
-| JU7          | Open*            | TVS Diode (DNI) disconnected from A               |
-| JU9          | 1-2              | TVS Diode (DNI) connected to B                    |
-| JU9          | Open*            | TVS Diode (DNI) disconnected from B               |
-| JU10         | 1-2*             | Connects VCC pin of U1 to supply rail             |
-| JU10         | Open             | Disconnects VCC pin of U1 from supply rail        |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | VCC is shorted to +5V supply from shield header |
+| JU1 | 1-3* | VCC is shorted to VCC_EXT external supply |
+| JU1 | 1-4 | VCC is shorted to +3.3V supply from shield header |
+| JU1 | Open | VCC is open |
+| JU2 | 1-2 | DE is shorted to VCC |
+| JU2 | 1-3* | DE is connected to level shifter output |
+| JU2 | 1-4 | DE is shorted to GND |
+| JU2 | Open | DE is open |
+| JU3 | 1-2 | POL is shorted to VCC |
+| JU3 | 1-3* | POL is connected to level shifter output |
+| JU3 | 1-4 | POL is shorted to GND |
+| JU3 | Open | POL is open |
+| JU4 and JU11 | 1-2 | Connects 120Ω between A and B |
+| JU4 and JU11 | 2-3* | Connects 60Ω between A and B |
+| JU4 and JU11 | Open | No load is connected between A and B |
+| JU5 | 1-2* | Connects POL to D7 of J4 |
+| JU5 | Open | Disconnects POL from D7 of J4 |
+| JU6 | 1-2* | Connects DE to D6 of J4 |
+| JU6 | Open | Disconnects DE from D6 of J4 |
+| JU7 | 1-2 | TVS Diode (DNI) connected to A |
+| JU7 | Open* | TVS Diode (DNI) disconnected from A |
+| JU9 | 1-2 | TVS Diode (DNI) connected to B |
+| JU9 | Open* | TVS Diode (DNI) disconnected from B |
+| JU10 | 1-2* | Connects VCC pin of U1 to supply rail |
+| JU10 | Open | Disconnects VCC pin of U1 from supply rail |
 
 * Default jumper state
 
@@ -112,45 +112,45 @@ Table 1. Table Jumper Settings
 
 ## Table 2. Table DI and RO Jumper Setting
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION        |
-|----------|------------------|--------------------|
-| JU8      | 1-2*             | Connects DI to D0  |
-|          | 4-5              | Connects DI to D1  |
-|          | 7-8              | Connects DI to D2  |
-|          | 10-11            | Connects DI to D3  |
-|          | 13-14            | Connects DI to D4  |
-|          | 16-17            | Connects DI to D5  |
-|          | 19-20            | Connects DI to D6  |
-|          | 22-23            | Connects DI to D7  |
-|          | 25-26            | Connects DI to D8  |
-|          | 28-29            | Connects DI to D9  |
-|          | 31-32            | Connects DI to D10 |
-|          | 34-35            | Connects DI to D11 |
-|          | 37-38            | Connects DI to D12 |
-|          | 40-41            | Connects DI to D13 |
-|          | 43-44            | Connects DI to D14 |
-|          | 46-47            | Connects DI to D15 |
-|          | 2-3              | Connects RO to D0  |
-|          | 5-6*             | Connects RO to D1  |
-|          | 8-9              | Connects RO to D2  |
-|          | 11-12            | Connects RO to D3  |
-|          | 14-15            | Connects RO to D4  |
-|          | 17-18            | Connects RO to D5  |
-|          | 20-21            | Connects RO to D6  |
-|          | 23-24            | Connects RO to D7  |
-|          | 26-27            | Connects RO to D8  |
-|          | 29-30            | Connects RO to D9  |
-|          | 32-33            | Connects RO to D10 |
-|          | 35-36            | Connects RO to D11 |
-|          | 38-39            | Connects RO to D12 |
-|          | 41-42            | Connects RO to D13 |
-|          | 44-45            | Connects RO to D14 |
-|          | 47-48            | Connects RO to D15 |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU8 | 1-2* | Connects DI to D0 |
+|  | 4-5 | Connects DI to D1 |
+|  | 7-8 | Connects DI to D2 |
+|  | 10-11 | Connects DI to D3 |
+|  | 13-14 | Connects DI to D4 |
+|  | 16-17 | Connects DI to D5 |
+|  | 19-20 | Connects DI to D6 |
+|  | 22-23 | Connects DI to D7 |
+|  | 25-26 | Connects DI to D8 |
+|  | 28-29 | Connects DI to D9 |
+|  | 31-32 | Connects DI to D10 |
+|  | 34-35 | Connects DI to D11 |
+|  | 37-38 | Connects DI to D12 |
+|  | 40-41 | Connects DI to D13 |
+|  | 43-44 | Connects DI to D14 |
+|  | 46-47 | Connects DI to D15 |
+|  | 2-3 | Connects RO to D0 |
+|  | 5-6* | Connects RO to D1 |
+|  | 8-9 | Connects RO to D2 |
+|  | 11-12 | Connects RO to D3 |
+|  | 14-15 | Connects RO to D4 |
+|  | 17-18 | Connects RO to D5 |
+|  | 20-21 | Connects RO to D6 |
+|  | 23-24 | Connects RO to D7 |
+|  | 26-27 | Connects RO to D8 |
+|  | 29-30 | Connects RO to D9 |
+|  | 32-33 | Connects RO to D10 |
+|  | 35-36 | Connects RO to D11 |
+|  | 38-39 | Connects RO to D12 |
+|  | 41-42 | Connects RO to D13 |
+|  | 44-45 | Connects RO to D14 |
+|  | 47-48 | Connects RO to D15 |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX33072ESHLD# | Shield |
 
 ## MAX33072E Shield EV Kit Bill of Materials
@@ -159,17 +159,17 @@ Table 1. Table Jumper Settings
 
 ## MAX33072E Shield Evaluation Kit
 
-|   ITEM | REF_DES         |   QTY | MFG PART #                                                                                | MANUFACTURER                                    | VALUE          | DESCRIPTION                                                                                                            |
-|--------|-----------------|-------|-------------------------------------------------------------------------------------------|-------------------------------------------------|----------------|------------------------------------------------------------------------------------------------------------------------|
-|      1 | A, B            |     2 | 5127                                                                                      | KEYSTONE                                        | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLUE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-|      2 | C1              |     1 | GRM155R60J106ME44; GRM155R60J106ME47; C1005X5R0J106M050BC; CL05A106MQ5NUN; C0402C106M9PAC | MURATA; MURATA; TDK; SAMSUNG ELECTRONICS; KEMET | 10UF           | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 6.3V; TOL=20%; TG=-55DEGC TO +85DEGC; TC=X5R                                |
-|      3 | C2-C4           |     3 | C0402C104J4RAC; GCM155R71C104JA55                                                         | KEMET; MURATA                                   | 0.1UF          | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 16V; TOL=5%; MODEL=; TG=- 55DEGC TO +125DEGC; TC=X7R                       |
-|      4 | C5              |     1 | C1005X7R1E473K050BC; GRM155R71E473K; GCM155R71E473KA55                                    | TDK; MURATA; MURATA                             | 0.047UF        | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.047UF; 25V; TOL=10%; TG=- 55DEGC TO +125DEGC                                    |
-|      5 | C6              |     1 | C0402C101K5GAC; C1005C0G1H101K050BA                                                       | KEMET; TDK                                      | 100PF          | CAPACITOR; SMT; 0402; CERAMIC; 100pF; 50V; 10%; C0G; -55DEGC to +125DEGC; 0 +/-30PPM/ DEGC                             |
-|      6 | DE, DI, POL, RO |     4 | 5012                                                                                      | KEYSTONE                                        | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
-|      7 | IOREF           |     1 | 5125                                                                                      | KEYSTONE                                        | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BROWN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
-|      8 | J1, J4          |     2 | SSQ-108-24-G-S                                                                            | SAMTEC                                          | SSQ-108-24-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 8PINS                                              |
-|      9 | J2              |     1 | SSQ-106-24-G-S                                                                            | SAMTEC                                          | SSQ-106-24-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 6PINS                                              |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 | A, B | 2 | 5127 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLUE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 2 | C1 | 1 | GRM155R60J106ME44; GRM155R60J106ME47; C1005X5R0J106M050BC; CL05A106MQ5NUN; C0402C106M9PAC | MURATA; MURATA; TDK; SAMSUNG ELECTRONICS; KEMET | 10UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 6.3V; TOL=20%; TG=-55DEGC TO +85DEGC; TC=X5R |
+| 3 | C2-C4 | 3 | C0402C104J4RAC; GCM155R71C104JA55 | KEMET; MURATA | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 16V; TOL=5%; MODEL=; TG=- 55DEGC TO +125DEGC; TC=X7R |
+| 4 | C5 | 1 | C1005X7R1E473K050BC; GRM155R71E473K; GCM155R71E473KA55 | TDK; MURATA; MURATA | 0.047UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.047UF; 25V; TOL=10%; TG=- 55DEGC TO +125DEGC |
+| 5 | C6 | 1 | C0402C101K5GAC; C1005C0G1H101K050BA | KEMET; TDK | 100PF | CAPACITOR; SMT; 0402; CERAMIC; 100pF; 50V; 10%; C0G; -55DEGC to +125DEGC; 0 +/-30PPM/ DEGC |
+| 6 | DE, DI, POL, RO | 4 | 5012 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
+| 7 | IOREF | 1 | 5125 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BROWN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
+| 8 | J1, J4 | 2 | SSQ-108-24-G-S | SAMTEC | SSQ-108-24-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 8PINS |
+| 9 | J2 | 1 | SSQ-106-24-G-S | SAMTEC | SSQ-106-24-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 6PINS |
 
 Analog Devices | 5
 
@@ -177,30 +177,30 @@ Analog Devices | 5
 
 ## MAX33072E Shield Evaluation Kit
 
-|   ITEM | REF_DES                      |   QTY | MFG PART #                   | MANUFACTURER                           | VALUE          | DESCRIPTION                                                                                              |
-|--------|------------------------------|-------|------------------------------|----------------------------------------|----------------|----------------------------------------------------------------------------------------------------------|
-|     10 | J3                           |     1 | SSQ-110-24-G-S               | SAMTEC                                 | SSQ-110-24-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 10PINS                               |
-|     11 | J5                           |     1 | OSTTA024163                  | ON-SHORE TECHNOLOGY INC.               | OSTTA024163    | CONNECTOR; FEMALE; THROUGH HOLE; 5.08MM TERM BLOCK CONNECTOR; STRAIGHT; 2PINS; -30DEGC TO +105DEGC       |
-|     12 | JU1-JU3                      |     3 | PEC04SAAN                    | SULLINS ELECTRONICS CORP.              | PEC04SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS                                                |
-|     13 | JU4, JU11                    |     2 | PEC03SAAN                    | SULLINS                                | PEC03SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                |
-|     14 | JU5-JU7, JU9, JU10           |     5 | PCC02SAAN                    | SULLINS                                | PCC02SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS;                                       |
-|     15 | JU8                          |     1 | TSW-116-07-T-T               | SAMTEC                                 | TSW-116-07-T-T | -65DEGC TO +125DEGC CONNECTOR; MALE; THROUGH HOLE; 0.025IN SQ POST HEADER; STRAIGHT; 48PINS              |
-|     16 | R3-R6                        |     4 | ERJ-2GE0R00                  | PANASONIC                              | 0              | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                     |
-|     17 | R7-R9                        |     3 | CRCW120660R0KNEAIF           | VISHAY DALE                            | 60             | RESISTOR; 1206; 60 OHM; 10%; 200PPM; 0.25W; THICK FILM                                                   |
-|     18 | SU1-SU3, SU5, SU6, SU8- SU10 |     8 | S1100-B; SX1100-B; STC02SYAN | KYCON; KYCON; SULLINS ELECTRONICS CORP | SX1100-B       | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT; PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 10 | J3 | 1 | SSQ-110-24-G-S | SAMTEC | SSQ-110-24-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 10PINS |
+| 11 | J5 | 1 | OSTTA024163 | ON-SHORE TECHNOLOGY INC. | OSTTA024163 | CONNECTOR; FEMALE; THROUGH HOLE; 5.08MM TERM BLOCK CONNECTOR; STRAIGHT; 2PINS; -30DEGC TO +105DEGC |
+| 12 | JU1-JU3 | 3 | PEC04SAAN | SULLINS ELECTRONICS CORP. | PEC04SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS |
+| 13 | JU4, JU11 | 2 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 14 | JU5-JU7, JU9, JU10 | 5 | PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; |
+| 15 | JU8 | 1 | TSW-116-07-T-T | SAMTEC | TSW-116-07-T-T | -65DEGC TO +125DEGC CONNECTOR; MALE; THROUGH HOLE; 0.025IN SQ POST HEADER; STRAIGHT; 48PINS |
+| 16 | R3-R6 | 4 | ERJ-2GE0R00 | PANASONIC | 0 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |
+| 17 | R7-R9 | 3 | CRCW120660R0KNEAIF | VISHAY DALE | 60 | RESISTOR; 1206; 60 OHM; 10%; 200PPM; 0.25W; THICK FILM |
+| 18 | SU1-SU3, SU5, SU6, SU8- SU10 | 8 | S1100-B; SX1100-B; STC02SYAN | KYCON; KYCON; SULLINS ELECTRONICS CORP | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT; PHOSPHOR BRONZE CONTACT=GOLD PLATED |
 
 ## Evaluates: MAX33072E/MAX33073E
 
 ## MAX33072E Shield Evaluation Kit
 
-|   ITEM | REF_DES    |   QTY | MFG PART #      | MANUFACTURER         | VALUE         | DESCRIPTION                                                                                                                                                                         |
-|--------|------------|-------|-----------------|----------------------|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     19 | TP18, TP19 |     2 | 5011            | KEYSTONE             | N/A           | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                             |
-|     20 | U1         |     1 | MAX33072E       | MAXIM                | MAX33072E     | EVKIT PART - IC; MAX33072E; CI25 - 70V FAULT PROTECTED HALF DUPLEX RS-485; TRANSCEIVER; PACKAGE OUTLINE DRAWING: 21- 0041; LAND PATTERN NUMBER: 90-0096; PACKAGE CODE: S8+4; NSOIC8 |
-|     21 | U2         |     1 | MAX14931FASE+   | MAXIM                | MAX14931FASE+ | IC; DISO; 3/1 CHANNEL; 150MBPS; DEFAULT LOW; 2.75KVRMS DIGITAL ISOLATOR;NSOIC16 150MIL                                                                                              |
-|     22 | VCC_EXT    |     1 | 5010            | KEYSTONE             | N/A           | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                                                                               |
-|     23 | PCB        |     1 | MAX33072ESHIELD | MAXIM                | PCB           | PCB:MAX33072ESHIELD                                                                                                                                                                 |
-|     24 | D1, D2     |     0 | SM15T30CA       | ST MICRO ELECTRONICS | 25.6V         | DIODE; TVS; SMC (DO- 214AB); VRM=25.6V; IPP=36A                                                                                                                                     |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 19 | TP18, TP19 | 2 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 20 | U1 | 1 | MAX33072E | MAXIM | MAX33072E | EVKIT PART - IC; MAX33072E; CI25 - 70V FAULT PROTECTED HALF DUPLEX RS-485; TRANSCEIVER; PACKAGE OUTLINE DRAWING: 21- 0041; LAND PATTERN NUMBER: 90-0096; PACKAGE CODE: S8+4; NSOIC8 |
+| 21 | U2 | 1 | MAX14931FASE+ | MAXIM | MAX14931FASE+ | IC; DISO; 3/1 CHANNEL; 150MBPS; DEFAULT LOW; 2.75KVRMS DIGITAL ISOLATOR;NSOIC16 150MIL |
+| 22 | VCC_EXT | 1 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| 23 | PCB | 1 | MAX33072ESHIELD | MAXIM | PCB | PCB:MAX33072ESHIELD |
+| 24 | D1, D2 | 0 | SM15T30CA | ST MICRO ELECTRONICS | 25.6V | DIODE; TVS; SMC (DO- 214AB); VRM=25.6V; IPP=36A |
 
 ## Evaluates: MAX33072E/MAX33073E
 
@@ -238,10 +238,10 @@ MAX33072/3E EV Kit PCB Layout -Silk Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                   | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------|-----------------|
-|                 0 | 6/20            | Initial release               | -               |
-|                 1 | 7/22            | Updated part number in header | All pages       |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/20 | Initial release | - |
+| 1 | 7/22 | Updated part number in header | All pages |
 
 Arduino® is a trademark of Arduino SA.
 

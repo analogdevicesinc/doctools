@@ -7,23 +7,23 @@ The MAX3980/MAX3981 evaluation kits (EV kits) simplify evaluation of the MAX3980
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-444-2863 | 843-626-3123 |
-| Murata     | 415-964-6321 | 415-964-8165 |
-| TOKO       | 800-PIK-TOKO | 847-699-7864 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-444-2863 | 843-626-3123 |
+| Murata | 415-964-6321 | 415-964-8165 |
+| TOKO | 800-PIK-TOKO | 847-699-7864 |
 
 Note: Please indicate that you are using the MAX3980/MAX3981 when contacting these component suppliers.
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                  |
-|----------------------|-------|--------------------------------------------------------------|
-| C1                   |     1 | 33µF tantalum capacitor AVX TAJC336K010                      |
-| C2, C5-C24, C27, C28 |    23 | 0.1µF ± 10% ceramic capacitors (0603) Murata GRM39X5R104K010 |
-| L1                   |     1 | 4.7nH inductor TOKO LL1608-FH4N7K                            |
-| J1-J16               |    16 | SMA connectors (edge-mount, tab) EFJohnson 142-0701-851      |
-| JP1, JP2             |     2 | 2-pin headers (0.1in centers) Digi-Key S1012-36-ND           |
-| R5                   |     1 | 10k Ω ± 1% resistor (0603)                                   |
-| U1                   |     1 | MAX3980UGH (MAX3980EV kit) MAX3981UGH (MAX3981EV kit)        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 33µF tantalum capacitor AVX TAJC336K010 |
+| C2, C5-C24, C27, C28 | 23 | 0.1µF ± 10% ceramic capacitors (0603) Murata GRM39X5R104K010 |
+| L1 | 1 | 4.7nH inductor TOKO LL1608-FH4N7K |
+| J1-J16 | 16 | SMA connectors (edge-mount, tab) EFJohnson 142-0701-851 |
+| JP1, JP2 | 2 | 2-pin headers (0.1in centers) Digi-Key S1012-36-ND |
+| R5 | 1 | 10k Ω ± 1% resistor (0603) |
+| U1 | 1 | MAX3980UGH (MAX3980EV kit) MAX3981UGH (MAX3981EV kit) |
 
 ## Features
 
@@ -33,21 +33,21 @@ Note: Please indicate that you are using the MAX3980/MAX3981 when contacting the
 
 ## Ordering Information
 
-| PART          | TEMP RANGE       | IC PACKAGE   |
-|---------------|------------------|--------------|
-| MAX3980 EVKIT | 0 ° C to +85 ° C | 44 QFN       |
-| MAX3981 EVKIT | 0 ° C to +85 ° C | 44 QFN       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3980 EVKIT | 0 ° C to +85 ° C | 44 QFN |
+| MAX3981 EVKIT | 0 ° C to +85 ° C | 44 QFN |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                 |
-|---------------|-------|---------------------------------------------|
-| VCC, GND      |     2 | Test points Digi-Key 5000-ND                |
-| None          |     2 | Shunts Digi-Key S9000-ND                    |
-| None          |     1 | MAX3980/MAX3981 EV kit circuit board, rev D |
-| None          |     1 | MAX3980/MAX3981 EV kit data sheet           |
-| None          |     1 | MAX3980 data sheet (MAX3980 EV kit)         |
-| None          |     1 | MAX3981 data sheet (MAX3981 EV kit)         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| VCC, GND | 2 | Test points Digi-Key 5000-ND |
+| None | 2 | Shunts Digi-Key S9000-ND |
+| None | 1 | MAX3980/MAX3981 EV kit circuit board, rev D |
+| None | 1 | MAX3980/MAX3981 EV kit data sheet |
+| None | 1 | MAX3980 data sheet (MAX3980 EV kit) |
+| None | 1 | MAX3981 data sheet (MAX3981 EV kit) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

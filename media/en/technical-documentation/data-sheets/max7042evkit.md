@@ -23,35 +23,35 @@ Features
 
 ## Ordering Information
 
-| PART              | TYPE   |
-|-------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX7042EVKIT-315+ | EV Kit |
 | MAX7042EVKIT-433+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                   |
-|------------------|-------|-------------------------------------------------------------------------------|
-| C1, C20, C21     |     3 | 0.01 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K       |
-| C2, C22          |     2 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K        |
-| C3, C4           |     2 | 15pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H150J            |
-| C5, C6, C13, C19 |     0 | Not installed, ceramic capacitors (0603)                                      |
-| C7, C8, C9       |     3 | 100pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H101J           |
-| C10              |     1 | 315MHz: 1.2pF Q 0.1pF, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H1R2B |
-| C10              |     1 | 433.92MHz: Not installed, ceramic capacitor (0603)                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C20, C21 | 3 | 0.01 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K |
+| C2, C22 | 2 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C3, C4 | 2 | 15pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H150J |
+| C5, C6, C13, C19 | 0 | Not installed, ceramic capacitors (0603) |
+| C7, C8, C9 | 3 | 100pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H101J |
+| C10 | 1 | 315MHz: 1.2pF Q 0.1pF, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H1R2B |
+| C10 | 1 | 433.92MHz: Not installed, ceramic capacitor (0603) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C11, C18      |     2 | 220pF Q 10%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H221K    |
-| C12           |     1 | 1500pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H152K    |
-| C14, C15, C16 |     3 | 0.047 F F Q 10% 50V X7R ceramic capacitors (0603) Murata GRM188R71H473K |
-| C17           |     1 | 470pF Q 5% 50V C0G ceramic capacitor (0603) Murata GRM1885C1H471JA01    |
-| GND, TP8      |     2 | Black miniature test points                                             |
-| JU1, JU4-JU11 |     9 | 3-pin headers                                                           |
-| JU2, JU3      |     0 | Not installed, 3-pin headers                                            |
-| JU12          |     1 | 2-pin header                                                            |
-| L1            |     1 | 315MHz: 82nH Q 5% inductor (0603) Coilcraft 0603CS-82NXJLU              |
-| L1            |     1 | 433.92MHz: 39nH Q 5% inductor (0603) Coilcraft 0603CS-39NXJLU           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C11, C18 | 2 | 220pF Q 10%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H221K |
+| C12 | 1 | 1500pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H152K |
+| C14, C15, C16 | 3 | 0.047 F F Q 10% 50V X7R ceramic capacitors (0603) Murata GRM188R71H473K |
+| C17 | 1 | 470pF Q 5% 50V C0G ceramic capacitor (0603) Murata GRM1885C1H471JA01 |
+| GND, TP8 | 2 | Black miniature test points |
+| JU1, JU4-JU11 | 9 | 3-pin headers |
+| JU2, JU3 | 0 | Not installed, 3-pin headers |
+| JU12 | 1 | 2-pin header |
+| L1 | 1 | 315MHz: 82nH Q 5% inductor (0603) Coilcraft 0603CS-82NXJLU |
+| L1 | 1 | 433.92MHz: 39nH Q 5% inductor (0603) Coilcraft 0603CS-39NXJLU |
 
 ## Evaluates:  MAX7042 MAX7042 Evaluation Kit
 
@@ -59,35 +59,35 @@ Features
 
 * EP = Exposed pad.
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                 |
-|----------------|-------|-------------------------------------------------------------|
-| L2             |     1 | 315MHz: 3.9nH Q 5% inductor (0603) Coilcraft 0603CS-3N9XJLU |
-| L2             |     1 | 433.92MHz: 0 I Q 5% resistor (0603)                         |
-| L3             |     1 | 315MHz: 30nH Q 5% inductor (0603) Murata LQW18AN30NJ00      |
-| L3             |     1 | 433.92MHz: 16nH Q 5% inductor (0603) Murata LQW18AN16NJ00   |
-| R1, R5         |     0 | Not installed, resistors (0603)                             |
-| R2, R3, R4     |     3 | 100k I Q 5% resistors                                       |
-| REF_IN, MIXOUT |     0 | Not installed, SMA female vertical- mount connectors        |
-| RF_IN          |     1 | SMA female vertical-mount connector                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L2 | 1 | 315MHz: 3.9nH Q 5% inductor (0603) Coilcraft 0603CS-3N9XJLU |
+| L2 | 1 | 433.92MHz: 0 I Q 5% resistor (0603) |
+| L3 | 1 | 315MHz: 30nH Q 5% inductor (0603) Murata LQW18AN30NJ00 |
+| L3 | 1 | 433.92MHz: 16nH Q 5% inductor (0603) Murata LQW18AN16NJ00 |
+| R1, R5 | 0 | Not installed, resistors (0603) |
+| R2, R3, R4 | 3 | 100k I Q 5% resistors |
+| REF_IN, MIXOUT | 0 | Not installed, SMA female vertical- mount connectors |
+| RF_IN | 1 | SMA female vertical-mount connector |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| TP1-TP7,VDD   |     8 | Red miniature test points                                               |
-| U1            |     1 | Low-power, FSK superheterodyne receiver (32 TQFN-EP*) Maxim MAX7042ATJ+ |
-| Y1            |     1 | 315MHz: 9.509375MHz crystal Crystek 017034                              |
-| Y1            |     1 | 433.92MHz: 13.2256MHz crystal Crystek 017035                            |
-| Y2            |     1 | 10.7MHz ceramic filter TOKO #SK107M1N-AO-10                             |
-| -             |     9 | Shunts                                                                  |
-| -             |     1 | PCB: MAX7042 EVALUATION KIT+                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| TP1-TP7,VDD | 8 | Red miniature test points |
+| U1 | 1 | Low-power, FSK superheterodyne receiver (32 TQFN-EP*) Maxim MAX7042ATJ+ |
+| Y1 | 1 | 315MHz: 9.509375MHz crystal Crystek 017034 |
+| Y1 | 1 | 433.92MHz: 13.2256MHz crystal Crystek 017035 |
+| Y2 | 1 | 10.7MHz ceramic filter TOKO #SK107M1N-AO-10 |
+| - | 9 | Shunts |
+| - | 1 | PCB: MAX7042 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
-| Crystek Corporation                    | 800-237-3061 | www.crystek.com             |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Crystek Corporation | 800-237-3061 | www.crystek.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TOKO America, Inc.                     | 847-297-0070 | www.tokoam.com              |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX7042 when contacting these component suppliers.
 
@@ -115,18 +115,18 @@ The  MAX7042  EV  kit  is  fully  assembled  and  tested.  Follow  the  steps  b
 
 Table 1. Jumper Table
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                 |
-|----------|------------------|-------------------------------------------------------------|
-| JU1      | 1-2*             | Connects AVDD to VDD3                                       |
-| JU1      | 2-3              | Connects AVDD to TP1                                        |
-| JU2      | -                | Not populated, leave open                                   |
-| JU3      | -                | Not populated, leave open                                   |
-| JU4      | 1-2*             | Selects high sensitivity                                    |
-| JU4      | 2-3              | Selects normal sensitivity                                  |
-| JU5      | 1-2              | Connects FSEL2 to VDD (default for 433.92MHz); see Table 2. |
-| JU5      | 2-3              | Connects FSEL2 to GND (default for 315MHz); see Table 2.    |
-| JU6      | 1-2*             | Connects FSEL1 to VDD; see Table 2                          |
-| JU6      | 2-3              | Connects FSEL1 to GND; see Table 2                          |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connects AVDD to VDD3 |
+| JU1 | 2-3 | Connects AVDD to TP1 |
+| JU2 | - | Not populated, leave open |
+| JU3 | - | Not populated, leave open |
+| JU4 | 1-2* | Selects high sensitivity |
+| JU4 | 2-3 | Selects normal sensitivity |
+| JU5 | 1-2 | Connects FSEL2 to VDD (default for 433.92MHz); see Table 2. |
+| JU5 | 2-3 | Connects FSEL2 to GND (default for 315MHz); see Table 2. |
+| JU6 | 1-2* | Connects FSEL1 to VDD; see Table 2 |
+| JU6 | 2-3 | Connects FSEL1 to GND; see Table 2 |
 
 ## Evaluates:  MAX7042 MAX7042 Evaluation Kit
 
@@ -138,21 +138,21 @@ should be below -107dBm. In some cases, the sensitivity can be improved by remov
 
 A properly designed PCB is essential for any RF/microwave circuit. Keep high-frequency input and output lines as short as possible to minimize losses and radiation. At high frequencies, trace lengths that are on the order of λ /10 or longer can act as antennas.
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                   |
-|----------|------------------|-----------------------------------------------|
-| JU7      | 1-2*             | Turns on the MAX7042                          |
-| JU7      | 2-3              | Puts the MAX7042 in shutdown                  |
-| JU8      | 1-2*             | Connects HVIN to VDD                          |
-| JU8      | 2-3              | Connects HVIN to TP4                          |
-| JU9      | 1-2*             | Connects DVDD to VDD3                         |
-| JU9      | 2-3              | Connects DVDD to TP5                          |
-| JU10     | 1-2*             | No peak-detector operation                    |
-| JU10     | 2-3              | Use peak detector for faster receiver startup |
-| JU11     | 1-2              | Mixer output to MIXOUT                        |
-| JU11     | 2-3              | External IF input                             |
-| JU11     | Open*            | Normal operation, leave open                  |
-| JU12     | 1-2*             | Connects VDD to +3.3V supply                  |
-| JU12     | Open             | Connects VDD to +5V supply                    |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU7 | 1-2* | Turns on the MAX7042 |
+| JU7 | 2-3 | Puts the MAX7042 in shutdown |
+| JU8 | 1-2* | Connects HVIN to VDD |
+| JU8 | 2-3 | Connects HVIN to TP4 |
+| JU9 | 1-2* | Connects DVDD to VDD3 |
+| JU9 | 2-3 | Connects DVDD to TP5 |
+| JU10 | 1-2* | No peak-detector operation |
+| JU10 | 2-3 | Use peak detector for faster receiver startup |
+| JU11 | 1-2 | Mixer output to MIXOUT |
+| JU11 | 2-3 | External IF input |
+| JU11 | Open* | Normal operation, leave open |
+| JU12 | 1-2* | Connects VDD to +3.3V supply |
+| JU12 | Open | Connects VDD to +5V supply |
 
 * Default position.
 
@@ -178,12 +178,12 @@ To monitor the IF output on a spectrum analyzer, use the high-impedance  probe  
 
 Table 2. Frequency Selection Table
 
-|   FSEL2 (JU5) |   FSEL1 (JU6) |   FREQUENCY (MHz) |
-|---------------|---------------|-------------------|
-|             0 |             0 |               308 |
-|             0 |             1 |               315 |
-|             1 |             0 |               418 |
-|             1 |             1 |            433.92 |
+| FSEL2 (JU5) | FSEL1 (JU6) | FREQUENCY (MHz) |
+| - | - | - |
+| 0 | 0 | 308 |
+| 0 | 1 | 315 |
+| 1 | 0 | 418 |
+| 1 | 1 | 433.92 |
 
 Note:
 
@@ -201,25 +201,25 @@ Additional test points and I/O connectors are provided to monitor the various ba
 
 Table 3. Test Points
 
-|   TEST POINT | DESCRIPTION                   |
-|--------------|-------------------------------|
-|            1 | AVDD                          |
-|            2 | RSSI                          |
-|            3 | FSK data out                  |
-|            4 | HVIN                          |
-|            5 | DVDD                          |
-|            6 | Positive input to data slicer |
-|            7 | Negative input to data slicer |
+| TEST POINT | DESCRIPTION |
+| - | - |
+| 1 | AVDD |
+| 2 | RSSI |
+| 3 | FSK data out |
+| 4 | HVIN |
+| 5 | DVDD |
+| 6 | Positive input to data slicer |
+| 7 | Negative input to data slicer |
 
 ## Table 4. I/O Connectors
 
-| TEST POINT   | DESCRIPTION                        |
-|--------------|------------------------------------|
-| RF_IN        | RF input                           |
-| REF_IN       | External reference frequency input |
-| MIXOUT       | IF input/output                    |
-| GND          | Ground                             |
-| VDD          | Supply input                       |
+| TEST POINT | DESCRIPTION |
+| - | - |
+| RF_IN | RF input |
+| REF_IN | External reference frequency input |
+| MIXOUT | IF input/output |
+| GND | Ground |
+| VDD | Supply input |
 
 ## Evaluates:  MAX7042 MAX7042 Evaluation Kit
 

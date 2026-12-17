@@ -83,9 +83,9 @@ The TMC248 is controlled by analog current control signals and digital phase sig
 
 ## ORDER CODES
 
-| Order code           | Description                                                  | Size         |
-|----------------------|--------------------------------------------------------------|--------------|
-| TMC248-LA            | 7 A stepper driver for external MOSFETs, QFN28               | 5 x 5 mm 2   |
+| Order code | Description | Size |
+| - | - | - |
+| TMC248-LA | 7 A stepper driver for external MOSFETs, QFN28 | 5 x 5 mm 2 |
 | TMC429+24x-EVAL V2.0 | Chipset evaluation board for TMC429, TMC246, TMC248, TMC249. | 10 x 16 cm 2 |
 
 ## TMC429+24X-EVAL
@@ -96,43 +96,43 @@ This evaluation board is a development platform for applications based on the TM
 
 ## TABLE OF CONTENTS
 
-| 1         | KEY CONCEPTS                                                                                        | 4        | 9.3            | OVERVOLTAGE PROTECTION AND ENN PIN                                    |             |
-|-----------|-----------------------------------------------------------------------------------------------------|----------|----------------|-----------------------------------------------------------------------|-------------|
-| 1.1       | ADVANCED FEATURES                                                                                   | 5        |                | BEHAVIOR                                                              | 26          |
-| 1.2       | CONTROL I NTERFACES                                                                                 | 5        | 10             | MICROSTEP RESOLUTION                                                  | 27          |
-| 2         | PIN ASSIGNMENTS                                                                                     | 6        | 11             | MOSFET EXAMPLES                                                       | 28          |
-| 2.1       | PACKAGE OUTLINE                                                                                     | 6        | 12             | LAYOUT CONSIDERATIONS                                                 | 30          |
-| 2.2       | SIGNAL DESCRIPTIONS                                                                                 | 6        | 12.1           | GROUNDING                                                             | 30          |
-| 3         | STALLGUARD - STALL DETECTION AND REFERENCE SEARCH                                                   | 7        | 12.2 12.3      | FILTERING CAPACITORS PULL -UP RESISTORS ON UNUSED I NPUTS             | 30 31       |
-| 3.1       | STALLGUARD MEASUREMENT                                                                              | 7        | 12.4           | POWER SUPPLY SEQUENCING CONSIDERATIONS                                |             |
-| 3.2       | I MPLEMENTING SENSORLESS STALL DETECTION                                                            |          | 12.5           | LAYOUT EXAMPLE                                                        | 31 32       |
-| 4 4.1 4.2 | 9 SPI INTERFACE BUS SIGNALS MOTOR COIL CURRENT SETTING VIA SPI                                      | 10 10 11 | 13 14 14.1     | ABSOLUTE MAXIMUM RATINGS ELECTRICAL CHARACTERISTICS OPERATIONAL RANGE | 33 34 34 34 |
-| 4.3 4.4   | BASE CURRENT CONTROL MODE VIA INA CONTROLLING POWER DOWN VIA THE SPI I NTERFACE OPEN LOAD DETECTION | / 11 13  | 14.2 14.3 15   | DC SPECIFICATIONS AC SPECIFICATIONS                                   | 36 37       |
-| 4.5 4.6   | STANDBY AND SHUTDOWN MODE POWER SAVING                                                              | 13 13    | 14.4 15.1 15.2 | THERMAL PROTECTION PACKAGE MECHANICAL DATA DIMENSIONAL DRAWINGS       | 36          |
-|           | INB IN SPI MODE                                                                                     |          |                |                                                                       |             |
-| 4.7       | BUS TIMING USING THE SPI I NTERFACE WITH ONE OR MULTIPLE DEVICES                                    | 13 14    | 16 17          | PACKAGE CODE DISCLAIMER ESD SENSITIVE DEVICE                          | 37 37 38    |
-| 4.8 4.9   | SPI FILTER                                                                                          | 14       | 18             | TABLE OF FIGURES                                                      | 38          |
-|           |                                                                                                     | 14       | 19             |                                                                       | 39          |
-|           | CLASSICAL NON-SPI CONTROL                                                                           | MODE     |                |                                                                       |             |
-| 4.10      |                                                                                                     |          |                |                                                                       |             |
-| 5         |                                                                                                     |          |                | REVISION HISTORY                                                      | 40          |
-|           |                                                                                                     | 15       |                |                                                                       |             |
-|           | (STANDALONE MODE)                                                                                   |          |                |                                                                       |             |
-|           | PIN FUNCTIONS IN STANDALONE MODE                                                                    | 15 IN    | 20             | REFERENCES                                                            |             |
-| 5.1 5.2   | INPUT SIGNALS FOR MICROSTEP CONTROL                                                                 |          |                |                                                                       | 40          |
-| 6 6.1 6.2 | STANDALONE MODE CURRENT SETTING SENSE RESISTOR FOR CURRENT SETTING                                  | 15 16    |                |                                                                       |             |
-|           |                                                                                                     | 16       |                |                                                                       |             |
-|           | RESISTOR R SH FOR HIGH SIDE OVERCURRENT DETECTION                                                   | 16       |                |                                                                       |             |
-| 7         | CHOPPER OPERATION                                                                                   | 18       |                |                                                                       |             |
-| 7.1 7.2   | MIXED DECAY MODE CHOPPER FREQUENCY                                                                  | 18 19    |                |                                                                       |             |
-| 7.3       | VOLTAGE PWM MODE FOR LOW NOISE CHOPPER ADAPTING THE SINE WAVE FOR SMOOTH                            | 20       |                |                                                                       |             |
-| 7.4       | MOTOR OPERATION                                                                                     | 22 23    |                |                                                                       |             |
-| 7.5       | BLANK TIME                                                                                          |          |                |                                                                       |             |
-| 8         | SLOPE CONTROL                                                                                       | 24       |                |                                                                       |             |
-| 9         |                                                                                                     |          |                |                                                                       |             |
-|           | PROTECTION FUNCTIONS OVERCURRENT PROTECTION                                                         | 25       |                |                                                                       |             |
-| 9.1       | 25 OVER TEMPERATURE PROTECTION AND                                                                  |          |                |                                                                       |             |
-| 9.2       | AND DIAGNOSTIC DIAGNOSTIC                                                                           | 25       |                |                                                                       |             |
+| 1 | KEY CONCEPTS | 4 | 9.3 | OVERVOLTAGE PROTECTION AND ENN PIN |  |
+| - | - | - | - | - | - |
+| 1.1 | ADVANCED FEATURES | 5 |  | BEHAVIOR | 26 |
+| 1.2 | CONTROL I NTERFACES | 5 | 10 | MICROSTEP RESOLUTION | 27 |
+| 2 | PIN ASSIGNMENTS | 6 | 11 | MOSFET EXAMPLES | 28 |
+| 2.1 | PACKAGE OUTLINE | 6 | 12 | LAYOUT CONSIDERATIONS | 30 |
+| 2.2 | SIGNAL DESCRIPTIONS | 6 | 12.1 | GROUNDING | 30 |
+| 3 | STALLGUARD - STALL DETECTION AND REFERENCE SEARCH | 7 | 12.2 12.3 | FILTERING CAPACITORS PULL -UP RESISTORS ON UNUSED I NPUTS | 30 31 |
+| 3.1 | STALLGUARD MEASUREMENT | 7 | 12.4 | POWER SUPPLY SEQUENCING CONSIDERATIONS |  |
+| 3.2 | I MPLEMENTING SENSORLESS STALL DETECTION |  | 12.5 | LAYOUT EXAMPLE | 31 32 |
+| 4 4.1 4.2 | 9 SPI INTERFACE BUS SIGNALS MOTOR COIL CURRENT SETTING VIA SPI | 10 10 11 | 13 14 14.1 | ABSOLUTE MAXIMUM RATINGS ELECTRICAL CHARACTERISTICS OPERATIONAL RANGE | 33 34 34 34 |
+| 4.3 4.4 | BASE CURRENT CONTROL MODE VIA INA CONTROLLING POWER DOWN VIA THE SPI I NTERFACE OPEN LOAD DETECTION | / 11 13 | 14.2 14.3 15 | DC SPECIFICATIONS AC SPECIFICATIONS | 36 37 |
+| 4.5 4.6 | STANDBY AND SHUTDOWN MODE POWER SAVING | 13 13 | 14.4 15.1 15.2 | THERMAL PROTECTION PACKAGE MECHANICAL DATA DIMENSIONAL DRAWINGS | 36 |
+|  | INB IN SPI MODE |  |  |  |  |
+| 4.7 | BUS TIMING USING THE SPI I NTERFACE WITH ONE OR MULTIPLE DEVICES | 13 14 | 16 17 | PACKAGE CODE DISCLAIMER ESD SENSITIVE DEVICE | 37 37 38 |
+| 4.8 4.9 | SPI FILTER | 14 | 18 | TABLE OF FIGURES | 38 |
+|  |  | 14 | 19 |  | 39 |
+|  | CLASSICAL NON-SPI CONTROL | MODE |  |  |  |
+| 4.10 |  |  |  |  |  |
+| 5 |  |  |  | REVISION HISTORY | 40 |
+|  |  | 15 |  |  |  |
+|  | (STANDALONE MODE) |  |  |  |  |
+|  | PIN FUNCTIONS IN STANDALONE MODE | 15 IN | 20 | REFERENCES |  |
+| 5.1 5.2 | INPUT SIGNALS FOR MICROSTEP CONTROL |  |  |  | 40 |
+| 6 6.1 6.2 | STANDALONE MODE CURRENT SETTING SENSE RESISTOR FOR CURRENT SETTING | 15 16 |  |  |  |
+|  |  | 16 |  |  |  |
+|  | RESISTOR R SH FOR HIGH SIDE OVERCURRENT DETECTION | 16 |  |  |  |
+| 7 | CHOPPER OPERATION | 18 |  |  |  |
+| 7.1 7.2 | MIXED DECAY MODE CHOPPER FREQUENCY | 18 19 |  |  |  |
+| 7.3 | VOLTAGE PWM MODE FOR LOW NOISE CHOPPER ADAPTING THE SINE WAVE FOR SMOOTH | 20 |  |  |  |
+| 7.4 | MOTOR OPERATION | 22 23 |  |  |  |
+| 7.5 | BLANK TIME |  |  |  |  |
+| 8 | SLOPE CONTROL | 24 |  |  |  |
+| 9 |  |  |  |  |  |
+|  | PROTECTION FUNCTIONS OVERCURRENT PROTECTION | 25 |  |  |  |
+| 9.1 | 25 OVER TEMPERATURE PROTECTION AND |  |  |  |  |
+| 9.2 | AND DIAGNOSTIC DIAGNOSTIC | 25 |  |  |  |
 
 ## 1 Key Concepts
 
@@ -148,14 +148,14 @@ In  addition  to  these  performance  enhancements,  TRINAMIC  motor  drivers  a
 
 ## 1.1 Advanced Features
 
-| stallGuard ™                  | The TMC248 offers sensorless load measurement and stall detection. Its ability to predict an overload makes the TMC248 an optimum choice for drives, where a high reliability is desired. Further, the integrated stallGuard™ feature makes the TMC248 a good choice for applications, where a reference point is needed, but where a switch is not desired.                           |
-|-------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Current Control               | Current control serves a cool driver and motor. Internal DACs allow microstepping as well as smart current control. Its low power dissipation makes the TMC248 an optimum choice for drives, where a high reliability is desired.                                                                                                                                                      |
-| Microstepping via SPI         | Easy to use digital control of microstepping. After choosing the desired microstep resolution the microcontroller sends digital values for each microstep current via SPI. DACs and comparators convert these digital values to analog signals for coil currents. This way, every microstep is initialized and controlled by the microcontroller. The TMC248 serves for the execution. |
-| Mixed Decay                   | Mixed decay can be used for smoother operation.                                                                                                                                                                                                                                                                                                                                        |
-| Low Noise Chopper             | The TMC248 allows implementing a low noise voltage PWM chopper by two microcontroller PWM outputs using its simple standalone mode. This way, a motor can be moved very smoothly at high microstep resolution without any noise.                                                                                                                                                       |
-| Slope Control                 | Slope control reduces electromagnetic emissions.                                                                                                                                                                                                                                                                                                                                       |
-| Oscillator and Clock Selector | Oscillator and clock selector provide the system clock from the on- chip oscillator or an external source.                                                                                                                                                                                                                                                                             |
+| stallGuard ™ | The TMC248 offers sensorless load measurement and stall detection. Its ability to predict an overload makes the TMC248 an optimum choice for drives, where a high reliability is desired. Further, the integrated stallGuard™ feature makes the TMC248 a good choice for applications, where a reference point is needed, but where a switch is not desired. |
+| - | - |
+| Current Control | Current control serves a cool driver and motor. Internal DACs allow microstepping as well as smart current control. Its low power dissipation makes the TMC248 an optimum choice for drives, where a high reliability is desired. |
+| Microstepping via SPI | Easy to use digital control of microstepping. After choosing the desired microstep resolution the microcontroller sends digital values for each microstep current via SPI. DACs and comparators convert these digital values to analog signals for coil currents. This way, every microstep is initialized and controlled by the microcontroller. The TMC248 serves for the execution. |
+| Mixed Decay | Mixed decay can be used for smoother operation. |
+| Low Noise Chopper | The TMC248 allows implementing a low noise voltage PWM chopper by two microcontroller PWM outputs using its simple standalone mode. This way, a motor can be moved very smoothly at high microstep resolution without any noise. |
+| Slope Control | Slope control reduces electromagnetic emissions. |
+| Oscillator and Clock Selector | Oscillator and clock selector provide the system clock from the on- chip oscillator or an external source. |
 
 ## 1.2 Control Interfaces
 
@@ -187,36 +187,36 @@ Figure 2.1 TMC248 pin assignments
 
 ## 2.2 Signal Descriptions
 
-| Pin   |   Number | Function                                                           |
-|-------|----------|--------------------------------------------------------------------|
-| AGND  |        1 | Analog ground (reference for SRA, SRB, OSC, SLP, INA, INB, SLP)    |
-| INA   |       27 | Analog current control phase A                                     |
-| INB   |       26 | Analog current control phase B                                     |
-| GND   |       24 | Digital and power GND                                              |
-| OSC   |        8 | Oscillator capacitor or external clock input for chopper           |
-| HA1   |        3 | Outputs for high side P-channel transistors.                       |
-| HA2   |        4 | Outputs for high side P-channel transistors.                       |
-| HB1   |       20 | Outputs for high side P-channel transistors.                       |
-| HB2   |       19 | Outputs for high side P-channel transistors.                       |
-| LA1   |        5 | Outputs for low side N-channel transistors                         |
-| LA2   |        6 | Outputs for low side N-channel transistors                         |
-| LB1   |       18 | Outputs for low side N-channel transistors                         |
-| LB2   |       17 | Outputs for low side N-channel transistors                         |
-| SRA   |        7 | Bridge A / B current sense resistor input                          |
-| SRB   |       16 | Bridge A / B current sense resistor input                          |
-| SDO   |        9 | Data output of SPI interface (tri-state)                           |
-| SDI   |       10 | Data input of SPI interface                                        |
-| SCK   |       11 | Serial clock input of SPI interface                                |
-| CSN   |       12 | Chip select input of SPI interface                                 |
-| SPE   |       14 | Enable SPI mode (high active). Tie to GND for non-SPI applications |
-| SLP   |       28 | Slope control resistor. Tie to GND for fastest slope               |
-| ENN   |       13 | Device enable (low active) and overvoltage shutdown input          |
-| ANN   |        2 | Enable analog current control via INA and INB (low active)         |
-| BL1   |       15 | Digital blank time select                                          |
-| BL2   |       21 | Digital blank time select                                          |
-| VS    |       23 | Motor supply voltage                                               |
-| VCC   |       25 | 3.0… 5.5V supply voltage for analog and logic circuits             |
-| VT    |       22 | Short to GND detection comparator - connect to VS if not used      |
+| Pin | Number | Function |
+| - | - | - |
+| AGND | 1 | Analog ground (reference for SRA, SRB, OSC, SLP, INA, INB, SLP) |
+| INA | 27 | Analog current control phase A |
+| INB | 26 | Analog current control phase B |
+| GND | 24 | Digital and power GND |
+| OSC | 8 | Oscillator capacitor or external clock input for chopper |
+| HA1 | 3 | Outputs for high side P-channel transistors. |
+| HA2 | 4 | Outputs for high side P-channel transistors. |
+| HB1 | 20 | Outputs for high side P-channel transistors. |
+| HB2 | 19 | Outputs for high side P-channel transistors. |
+| LA1 | 5 | Outputs for low side N-channel transistors |
+| LA2 | 6 | Outputs for low side N-channel transistors |
+| LB1 | 18 | Outputs for low side N-channel transistors |
+| LB2 | 17 | Outputs for low side N-channel transistors |
+| SRA | 7 | Bridge A / B current sense resistor input |
+| SRB | 16 | Bridge A / B current sense resistor input |
+| SDO | 9 | Data output of SPI interface (tri-state) |
+| SDI | 10 | Data input of SPI interface |
+| SCK | 11 | Serial clock input of SPI interface |
+| CSN | 12 | Chip select input of SPI interface |
+| SPE | 14 | Enable SPI mode (high active). Tie to GND for non-SPI applications |
+| SLP | 28 | Slope control resistor. Tie to GND for fastest slope |
+| ENN | 13 | Device enable (low active) and overvoltage shutdown input |
+| ANN | 2 | Enable analog current control via INA and INB (low active) |
+| BL1 | 15 | Digital blank time select |
+| BL2 | 21 | Digital blank time select |
+| VS | 23 | Motor supply voltage |
+| VCC | 25 | 3.0… 5.5V supply voltage for analog and logic circuits |
+| VT | 22 | Short to GND detection comparator - connect to VS if not used |
 
 ## 3 stallGuard -  Stall Detection and Reference Search
 
@@ -265,9 +265,9 @@ For load measurement mixed decay has to be off for some time before the zero  cr
 
 ## STALLGUARD VALUES
 
-| Bits                         | Description   | Description                                                                                                                                                                                                                                                                                  | Value Range   |
-|------------------------------|---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|
-| LD2 LD1 LD0 (unsigned 3 bit) | 0 1, 2 3… 7   | Highest mechanical load on motor, stall may occur. High mechanical load on motor. Less load on motor. A value in this range should be achieved in a suitable velocity range under no-load conditions, in order to get stable stall detection. 7: 100% stallGuard signal - lowest motor load. | 0… 7          |
+| Bits | Description | Description | Value Range |
+| - | - | - | - |
+| LD2 LD1 LD0 (unsigned 3 bit) | 0 1, 2 3… 7 | Highest mechanical load on motor, stall may occur. High mechanical load on motor. Less load on motor. A value in this range should be achieved in a suitable velocity range under no-load conditions, in order to get stable stall detection. 7: 100% stallGuard signal - lowest motor load. | 0… 7 |
 
 The stallGuard signal sensitivity curves show the reaction of the TMC248 to the stallGuard signal taken from  measuring  the  motor.  A  certain  stray  occurs  within  the  TMC248,  but  the  resulting  curve  is monotonously. Typically, the curve for a certain device has a certain offset. For high values above 2, the percentage of the stray is relatively low, so that a motor reaching these values allows safe stall detection.
 
@@ -325,39 +325,39 @@ We recommend the TMC429 to automatically generate the microstepping sequence and
 
 MSB TRANSMITTED FIRST
 
-|   Bit | Name   | Function                   | Remark                           |
-|-------|--------|----------------------------|----------------------------------|
-|    11 | MDA    | Mixed decay enable phase A | 1 = mixed decay                  |
-|    10 | CA3    | Current bridge A.3         | MSB                              |
-|     9 | CA2    | Current bridge A.2         |                                  |
-|     8 | CA1    | Current bridge A.1         |                                  |
-|     7 | CA0    | Current bridge A.0         | LSB                              |
-|     6 | PHA    | Polarity bridge A          | 0 = current flow from OA1 to OA2 |
-|     5 | MDB    | Mixed decay enable phase B | 1 = mixed decay                  |
-|     4 | CB3    | Current bridge B.3         | MSB                              |
-|     3 | CB2    | Current bridge B.2         |                                  |
-|     2 | CB1    | Current bridge B.1         |                                  |
-|     1 | CB0    | Current bridge B.0         | LSB                              |
-|     0 | PHB    | Polarity bridge B          | 0 = current flow from OB1 to OB2 |
+| Bit | Name | Function | Remark |
+| - | - | - | - |
+| 11 | MDA | Mixed decay enable phase A | 1 = mixed decay |
+| 10 | CA3 | Current bridge A.3 | MSB |
+| 9 | CA2 | Current bridge A.2 |  |
+| 8 | CA1 | Current bridge A.1 |  |
+| 7 | CA0 | Current bridge A.0 | LSB |
+| 6 | PHA | Polarity bridge A | 0 = current flow from OA1 to OA2 |
+| 5 | MDB | Mixed decay enable phase B | 1 = mixed decay |
+| 4 | CB3 | Current bridge B.3 | MSB |
+| 3 | CB2 | Current bridge B.2 |  |
+| 2 | CB1 | Current bridge B.1 |  |
+| 1 | CB0 | Current bridge B.0 | LSB |
+| 0 | PHB | Polarity bridge B | 0 = current flow from OB1 to OB2 |
 
 ## SERIAL DATA WORD TRANSMITTED FROM TMC248
 
 MSB TRANSMITTED FIRST
 
-|   Bit | Name   | Function                      | Remark                                             |
-|-------|--------|-------------------------------|----------------------------------------------------|
-|    11 | LD2    | Load indicator bit 2          | MSB                                                |
-|    10 | LD1    | Load indicator bit 1          |                                                    |
-|     9 | LD0    | Load indicator bit 0          | LSB                                                |
-|     8 | 1      | Always 1                      |                                                    |
-|     7 | OT     | Overtemperature               | 1 = Chip off due to overtemperature                |
-|     6 | OTPW   | Temperature prewarning        | 1 = Prewarning temperature exceeded                |
-|     5 | UV     | Driver undervoltage           | 1 = Undervoltage on VS                             |
-|     4 | OCHS   | Overcurrent high side         | 3 PWM cycles with overcurrent within 63 PWM cycles |
-|     3 | OLB    | Open load bridge B            | No PWM switch off for 14 oscillator cycles         |
-|     2 | OLA    | Open load bridge A            | No PWM switch off for 14 oscillator cycles         |
-|     1 | OCB    | Overcurrent bridge B low side | 3 PWM cycles with overcurrent within 63 PWM cycles |
-|     0 | OCA    | Overcurrent bridge A low side | 3 PWM cycles with overcurrent within 63 PWM cycles |
+| Bit | Name | Function | Remark |
+| - | - | - | - |
+| 11 | LD2 | Load indicator bit 2 | MSB |
+| 10 | LD1 | Load indicator bit 1 |  |
+| 9 | LD0 | Load indicator bit 0 | LSB |
+| 8 | 1 | Always 1 |  |
+| 7 | OT | Overtemperature | 1 = Chip off due to overtemperature |
+| 6 | OTPW | Temperature prewarning | 1 = Prewarning temperature exceeded |
+| 5 | UV | Driver undervoltage | 1 = Undervoltage on VS |
+| 4 | OCHS | Overcurrent high side | 3 PWM cycles with overcurrent within 63 PWM cycles |
+| 3 | OLB | Open load bridge B | No PWM switch off for 14 oscillator cycles |
+| 2 | OLA | Open load bridge A | No PWM switch off for 14 oscillator cycles |
+| 1 | OCB | Overcurrent bridge B low side | 3 PWM cycles with overcurrent within 63 PWM cycles |
+| 0 | OCA | Overcurrent bridge A low side | 3 PWM cycles with overcurrent within 63 PWM cycles |
 
 ## Note :
 
@@ -367,14 +367,14 @@ MSB TRANSMITTED FIRST
 
 ## 4.2 Motor Coil Current Setting via SPI
 
-| Current Setting CA3..0 / CB3..0   | Percentage of Current   | TYPICAL TRIP VOLTAGE OF THE CURRENT SENSE COMPARATOR - INTERNAL REFERENCE OR ANALOG INPUT VOLTAGE OF 2V IS USED -   |
-|-----------------------------------|-------------------------|---------------------------------------------------------------------------------------------------------------------|
-| 0000                              | 0%                      | 0 V (bridge continuously in slow decay condition)                                                                   |
-| 0001                              | 6.7%                    | 23 mV                                                                                                               |
-| 0010                              | 13.3%                   | 45 mV                                                                                                               |
-| ...                               | ...                     |                                                                                                                     |
-| 1110                              | 93.3%                   | 317 mV                                                                                                              |
-| 1111                              | 100%                    | 340 mV                                                                                                              |
+| Current Setting CA3..0 / CB3..0 | Percentage of Current | TYPICAL TRIP VOLTAGE OF THE CURRENT SENSE COMPARATOR - INTERNAL REFERENCE OR ANALOG INPUT VOLTAGE OF 2V IS USED - |
+| - | - | - |
+| 0000 | 0% | 0 V (bridge continuously in slow decay condition) |
+| 0001 | 6.7% | 23 mV |
+| 0010 | 13.3% | 45 mV |
+| ... | ... |  |
+| 1110 | 93.3% | 317 mV |
+| 1111 | 100% | 340 mV |
 
 ## 4.3 Base Current Control Mode via INA / INB in SPI Mode
 
@@ -455,20 +455,20 @@ The SPI interface operates completely asynchronous. It is clocked by SCK and CSN
 
 (3.0 V  VCC  5.5 V,  -40°C  Tj  150°C;  V IH = 2.8V, VIL = 0.5V; tr, tf  =  10ns;  C L =  50pF, unless otherwise specified)
 
-| SPI Interface Timing                                                | AC-Characteristics clock period is t CLK   | AC-Characteristics clock period is t CLK   | AC-Characteristics clock period is t CLK   | AC-Characteristics clock period is t CLK   | AC-Characteristics clock period is t CLK   | AC-Characteristics clock period is t CLK   |
-|---------------------------------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|
-| Parameter                                                           | Symbol                                     | Conditions                                 | Min                                        | Typ                                        | Max                                        | Unit                                       |
-| SCK frequency                                                       | f SCK                                      | ENN = 0                                    | DC                                         |                                            | 8                                          | MHz                                        |
-| SCK stable before and after CSN change                              | t 1                                        |                                            | 50                                         |                                            |                                            | ns                                         |
-| Width of SCK high pulse                                             | t CH                                       |                                            | 100                                        |                                            |                                            | ns                                         |
-| Width of SCK low pulse                                              | t CL                                       |                                            | 100                                        |                                            |                                            | ns                                         |
-| SDI setup time                                                      | t DU                                       |                                            | 40                                         |                                            |                                            | ns                                         |
-| SDI hold time                                                       | t DH                                       |                                            | 50                                         |                                            |                                            | ns                                         |
-| SDO delay time                                                      | t D                                        | C L = 50pF                                 |                                            | 40                                         | 100                                        | ns                                         |
-| CSN high to SDO high impedance                                      | t ZC                                       | *)                                         | 50                                         |                                            |                                            | ns                                         |
-| ENN to SCK setup time                                               | t ES                                       |                                            | 30                                         |                                            |                                            | µs                                         |
-| CSN high to LA / HA / LB / HB output polarity change delay          | t PD                                       | **)                                        |                                            | 3                                          | t OSC + 4                                  | µs                                         |
-| Load indicator valid after LA / HA / LB / HB output polarity change | t LD                                       |                                            |                                            | 5                                          | 7                                          | µs                                         |
+| SPI Interface Timing | AC-Characteristics clock period is t CLK | AC-Characteristics clock period is t CLK | AC-Characteristics clock period is t CLK | AC-Characteristics clock period is t CLK | AC-Characteristics clock period is t CLK | AC-Characteristics clock period is t CLK |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| SCK frequency | f SCK | ENN = 0 | DC |  | 8 | MHz |
+| SCK stable before and after CSN change | t 1 |  | 50 |  |  | ns |
+| Width of SCK high pulse | t CH |  | 100 |  |  | ns |
+| Width of SCK low pulse | t CL |  | 100 |  |  | ns |
+| SDI setup time | t DU |  | 40 |  |  | ns |
+| SDI hold time | t DH |  | 50 |  |  | ns |
+| SDO delay time | t D | C L = 50pF |  | 40 | 100 | ns |
+| CSN high to SDO high impedance | t ZC | *) | 50 |  |  | ns |
+| ENN to SCK setup time | t ES |  | 30 |  |  | µs |
+| CSN high to LA / HA / LB / HB output polarity change delay | t PD | **) |  | 3 | t OSC + 4 | µs |
+| Load indicator valid after LA / HA / LB / HB output polarity change | t LD |  |  | 5 | 7 | µs |
 
 - *) SDO is tri-stated whenever ENN is inactive (high) or CSN is inactive (high).
 
@@ -493,16 +493,16 @@ The driver can be controlled by analog current control signals and digital phase
 
 ## 5.1 Pin Functions in Standalone Mode
 
-| Pin      | Standalone mode name   | Function in standalone mode                                                                                                                                          |
-|----------|------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| SPE      | (GND)                  | Tie to GND to enable standalone mode                                                                                                                                 |
-| ANN      | MDAN                   | Enable mixed decay for bridge A (low = enable)                                                                                                                       |
-| SCK      | MDBN                   | Enable mixed decay for bridge B (low = enable)                                                                                                                       |
-| SDI      | PHA                    | Polarity bridge A (low = current flow from output OA1 to OA2)                                                                                                        |
-| CSN      | PHB                    | Polarity bridge B (low = current flow from output OB1 to OB2)                                                                                                        |
-| SDO      | ERR                    | Error output (high = overcurrent on any bridge, or over temperature). In this mode, the pin is never tri-stated.                                                     |
-| ENN      | ENN                    | Standby mode (high active), high causes a low power mode of the device. Setting this pin high also resets all error conditions.                                      |
-| INA, INB | INA, INB               | Current control for bridge A, resp. bridge B. Refer to AGND. The sense resistor trip voltage is 0.34V when the input voltage is 2.0V. Maximum input voltage is 3.0V. |
+| Pin | Standalone mode name | Function in standalone mode |
+| - | - | - |
+| SPE | (GND) | Tie to GND to enable standalone mode |
+| ANN | MDAN | Enable mixed decay for bridge A (low = enable) |
+| SCK | MDBN | Enable mixed decay for bridge B (low = enable) |
+| SDI | PHA | Polarity bridge A (low = current flow from output OA1 to OA2) |
+| CSN | PHB | Polarity bridge B (low = current flow from output OB1 to OB2) |
+| SDO | ERR | Error output (high = overcurrent on any bridge, or over temperature). In this mode, the pin is never tri-stated. |
+| ENN | ENN | Standby mode (high active), high causes a low power mode of the device. Setting this pin high also resets all error conditions. |
+| INA, INB | INA, INB | Current control for bridge A, resp. bridge B. Refer to AGND. The sense resistor trip voltage is 0.34V when the input voltage is 2.0V. Maximum input voltage is 3.0V. |
 
 ## 5.2 Input Signals for Microstep Control in Standalone Mode
 
@@ -542,9 +542,9 @@ I max
 
 Desired maximum coil current
 
-| Mode of operation           | Maximum motor current                                                        |
-|-----------------------------|------------------------------------------------------------------------------|
-| Operation in fullstep mode  | The maximum motor current is specified by the manufacturer.                  |
+| Mode of operation | Maximum motor current |
+| - | - |
+| Operation in fullstep mode | The maximum motor current is specified by the manufacturer. |
 | Operation in microstep mode | Multiply the value for fullstep mode by 1.41 for the maximum current I max . |
 
 ## EXAMPLE FOR TYPICAL APPLICATION
@@ -553,13 +553,13 @@ RSENSE = 0.34V / I max
 
 ## POSSIBLE SENSE RESISTOR SETTINGS
 
-| R S    | I max   |
-|--------|---------|
-| 0.47  | 723mA   |
-| 0.33  | 1030mA  |
-| 0.22  | 1545mA  |
-| 0.15  | 2267mA  |
-| 0.10  | 3400mA  |
+| R S | I max |
+| - | - |
+| 0.47  | 723mA |
+| 0.33  | 1030mA |
+| 0.22  | 1545mA |
+| 0.15  | 2267mA |
+| 0.10  | 3400mA |
 
 ## 6.2 Resistor R SH for High Side Overcurrent Detection
 
@@ -683,14 +683,14 @@ Oscillator capacitor in nF
 
 ## OSCILLATOR FREQUENCIES
 
-| f OSC typ.   | C OSC   |
-|--------------|---------|
-| 16.7kHz      | 1.5nF   |
-| 20.8kHz      | 1.2nF   |
-| 25.0kHz      | 1.0nF   |
-| 30.5kHz      | 820pF   |
-| 36.8kHz      | 680pF   |
-| 44.6kHz      | 560pF   |
+| f OSC typ. | C OSC |
+| - | - |
+| 16.7kHz | 1.5nF |
+| 20.8kHz | 1.2nF |
+| 25.0kHz | 1.0nF |
+| 30.5kHz | 820pF |
+| 36.8kHz | 680pF |
+| 44.6kHz | 560pF |
 
 An unnecessary high frequency leads to high switching losses in the power transistors and in the motor.
 
@@ -798,12 +798,12 @@ The TMC248 allows adapting the blank time to the load conditions and to the sele
 
 ## BLANK TIME SETTINGS
 
-| BL2   | BL1   | Typical blank time   | Remarks                                                                 |
-|-------|-------|----------------------|-------------------------------------------------------------------------|
-| GND   | GND   | 0.6 µs               | Very short. Will require good filtering on SRA and SRB.                 |
-| GND   | VCC   | 0.9 µs               | Works well in good low inductivity layouts.                             |
-| VCC   | GND   | 1.2 µs               | Default for most applications.                                          |
-| VCC   | VCC   | 1.5 µs               | May be used with slow bridges or high sense resistor trace inductivity. |
+| BL2 | BL1 | Typical blank time | Remarks |
+| - | - | - | - |
+| GND | GND | 0.6 µs | Very short. Will require good filtering on SRA and SRB. |
+| GND | VCC | 0.9 µs | Works well in good low inductivity layouts. |
+| VCC | GND | 1.2 µs | Default for most applications. |
+| VCC | VCC | 1.5 µs | May be used with slow bridges or high sense resistor trace inductivity. |
 
 ## 8 Slope Control
 
@@ -906,34 +906,34 @@ Selection  of  power  transistors  for  the  TMC248  depends  on  required  curr
 
 All  of  these  transistor  types  are  mainly  cooled  via  their  drain  connections.  In  order  to  provide sufficient cooling, the transistors should be directly connected to massive traces on the PCB which are widened near the transistor package, providing a copper area of some square cm. The heat then is dissipated vertically through the PCB to a massive power or ground plane, which shall cover most of the  PCB  area  in  order  to  use  the  whole  PCB  for  cooling.  As  an  example,  the  minimum  PCB  size required to reach the given current for the SI7501, is about 42mm * 42mm, yielding in a heat up of the transistor packages of about 85°C above ambient temperature. With a 100mm * 100mm PCB, this reduced to 70°C above ambient temperature, so that safe operation is possible up to 60°C ambient temperature at maximum current (transistor package at 130°C).
 
-| Transistor Type     | Manu- facturer   | Voltage V DS   | Max. RMS Current (*)   | Package          | R DSon N (5V)   | R DSon P (6V)   | Q G N (note)   | Q G P (note)   |
-|---------------------|------------------|----------------|------------------------|------------------|-----------------|-----------------|----------------|----------------|
-| Unit                |                  | V              | A                      |                  | mΩ              | mΩ              | nC             | nC             |
-| AOD4186 AOD4185     | A&O              | 40             | 7                      | DPAK..           | 15              | 15              | 9              | 19 (1)         |
-| FDD8647L FDD4243    | Fairchild        | 40             | 6                      | DPAK             | 13              | 45              | 12             | 18             |
-| QM4302D             | UBIQ             | 40             | 5                      | TO252-4L         | 15              | 35              | 11             | 12             |
-| QM4803D             | UBIQ             | 40             | 4                      | TO252-4L         | 28              | 45              | 6              | 9              |
-| FDD8424H            | Fairchild        | 40             | 4                      | DPAK-4L          | 25              | 45              | 9              | 14             |
-| AOD609              | A&O              | 40             | 4                      | TO252-4L         | 31              | 45              | 5              | 9 (1)          |
-| AP4543GEH           | APEC             | 40             | 4                      | TO252-4L         | 32              | 50              | 8              | 13 (1)         |
-| AP4543GMT           | APEC             | 40             | 3.5                    | PMPAK5x6         | 32              | 50              | 8              | 13 (1)         |
-| AO4618              | A&O              | 40             | 2.8                    | SO8              | 21              | 22              | 3              | 8 (1)          |
-| SI4599DY            | Vishay           | 40             | 2.5                    | SO8              | 36              | 45              | 5              | 12 (1)         |
-| AP4543GEM           | APEC             | 40             | 2.5                    | SO8              | 38              | 55              | 8              | 12 (1)         |
-| FDS8960C            | Fairchild        | 35             | 3                      | SO8              | 25              | 60              | 6              | 6              |
-| AP9934AGM           | APEC             | 35             | 2                      | SO8 (Fullbridge) | 70              | 75              | 6              | 6 (1)          |
-| BSZ050N03 BSZ180P03 | Infineon         | 30             | 6                      | S3O8             | 6               | 18              | 13             | 15             |
-| AP4509AGH           | APEC             | 30             | 7                      | TO252-4L         | 16              | 32              | 15 (2)         | 17 (1)         |
-| AO4616              | A&O              | 30             | 2.8                    | SO8              | 24              | 25              | 9              | 16             |
-| FDS8958B            | Fairchild        | 30             | 2.8                    | SO8              | 29              | 50              | 4              | 7 (1)          |
-| SI7501              | Vishay           | 30             | 3                      | PPAK1212         | 35              | 50              | 5              | 11 (1)         |
-| AON7611             | A&O              | 30             | 2.8                    | DFN3x3           | 53              | 40              | 2              | 5 (1)          |
-| AP4503BGM           | APEC             | 30             | 2.5                    | SO8              | 35              | 40              | 6              | 12 (1)         |
-| SI4532ADY           | Vishay           | 30             | 2.3                    | SO8              | 50              | 80              | 5              | 7              |
-| AP2852GO            | APEC             | 30             | 2.2                    | TSSOP-8          | 48              | 65              | 8              | 9 (1)          |
-| AP9930AGM           | APEC             | 30             | 2                      | SO8 (Fullbridge) | 60              | 80              | 6 (2)          | 6              |
-| CTLDM303N CTLDM304P | Central          | 30             | 2 (3)                  | M832DS           | 33              | 64              | 5              | 6              |
-| AP2530AGY           | APEC             | 30             | 1 (1.5)                | SOT26            | 135             | 200             | 2.5            | 2.8            |
+| Transistor Type | Manu- facturer | Voltage V DS | Max. RMS Current (*) | Package | R DSon N (5V) | R DSon P (6V) | Q G N (note) | Q G P (note) |
+| - | - | - | - | - | - | - | - | - |
+| Unit |  | V | A |  | mΩ | mΩ | nC | nC |
+| AOD4186 AOD4185 | A&O | 40 | 7 | DPAK.. | 15 | 15 | 9 | 19 (1) |
+| FDD8647L FDD4243 | Fairchild | 40 | 6 | DPAK | 13 | 45 | 12 | 18 |
+| QM4302D | UBIQ | 40 | 5 | TO252-4L | 15 | 35 | 11 | 12 |
+| QM4803D | UBIQ | 40 | 4 | TO252-4L | 28 | 45 | 6 | 9 |
+| FDD8424H | Fairchild | 40 | 4 | DPAK-4L | 25 | 45 | 9 | 14 |
+| AOD609 | A&O | 40 | 4 | TO252-4L | 31 | 45 | 5 | 9 (1) |
+| AP4543GEH | APEC | 40 | 4 | TO252-4L | 32 | 50 | 8 | 13 (1) |
+| AP4543GMT | APEC | 40 | 3.5 | PMPAK5x6 | 32 | 50 | 8 | 13 (1) |
+| AO4618 | A&O | 40 | 2.8 | SO8 | 21 | 22 | 3 | 8 (1) |
+| SI4599DY | Vishay | 40 | 2.5 | SO8 | 36 | 45 | 5 | 12 (1) |
+| AP4543GEM | APEC | 40 | 2.5 | SO8 | 38 | 55 | 8 | 12 (1) |
+| FDS8960C | Fairchild | 35 | 3 | SO8 | 25 | 60 | 6 | 6 |
+| AP9934AGM | APEC | 35 | 2 | SO8 (Fullbridge) | 70 | 75 | 6 | 6 (1) |
+| BSZ050N03 BSZ180P03 | Infineon | 30 | 6 | S3O8 | 6 | 18 | 13 | 15 |
+| AP4509AGH | APEC | 30 | 7 | TO252-4L | 16 | 32 | 15 (2) | 17 (1) |
+| AO4616 | A&O | 30 | 2.8 | SO8 | 24 | 25 | 9 | 16 |
+| FDS8958B | Fairchild | 30 | 2.8 | SO8 | 29 | 50 | 4 | 7 (1) |
+| SI7501 | Vishay | 30 | 3 | PPAK1212 | 35 | 50 | 5 | 11 (1) |
+| AON7611 | A&O | 30 | 2.8 | DFN3x3 | 53 | 40 | 2 | 5 (1) |
+| AP4503BGM | APEC | 30 | 2.5 | SO8 | 35 | 40 | 6 | 12 (1) |
+| SI4532ADY | Vishay | 30 | 2.3 | SO8 | 50 | 80 | 5 | 7 |
+| AP2852GO | APEC | 30 | 2.2 | TSSOP-8 | 48 | 65 | 8 | 9 (1) |
+| AP9930AGM | APEC | 30 | 2 | SO8 (Fullbridge) | 60 | 80 | 6 (2) | 6 |
+| CTLDM303N CTLDM304P | Central | 30 | 2 (3) | M832DS | 33 | 64 | 5 | 6 |
+| AP2530AGY | APEC | 30 | 1 (1.5) | SOT26 | 135 | 200 | 2.5 | 2.8 |
 
 * The maximum motor current applicable in a given design depends upon PCB size and layout, because  all  of  these  transistors  are  mainly  cooled  through  the  PCB.  The  data  given  implies adequate cooling measures in the design, especially for higher current designs. The maximum RMS  current  rating  takes  into  account  package  power  dissipation,  on  resistances,  and  gate charges.  For  duty  cycle  limited  operation,  1.5  times  or  more  current  is  possible  (value  in brackets).
 
@@ -1023,33 +1023,33 @@ The layout example is based on a schematic using the TMC34NP or SI7501 MOSFETs. 
 
 The maximum ratings may not be exceeded under any circumstances. Operating the circuit at or near more  than  one  maximum  rating  at  a  time  for  extended  periods  shall  be  avoided  by  application design.
 
-| Parameter                                                | Symbol   | Min     | Max        | Unit   |
-|----------------------------------------------------------|----------|---------|------------|--------|
-| Supply voltage                                           | V S      | -0.5    | 36         | V      |
-| Supply max. 20000s                                       | V SM     |         | 40         | V      |
-| Logic supply voltage                                     | V CC     | -0.5    | 6.0        | V      |
-| Gate driver peak current (1)                             | I OP     |         | 50         | mA     |
-| Gate driver continuous current                           | I OC     |         | 5          | mA     |
-| Logic input voltage                                      | V I      | -0.3    | V CC +0.3V | V      |
-| Analog input voltage                                     | V IA     | -0.3    | V CC +0.3V | V      |
-| Maximum current to / from digital pins and analog inputs | I IO     |         | +/-10      | mA     |
-| Short-to-ground detector input voltage                   | V VT     | V S -1V | V S +0.3V  | V      |
-| Junction temperature                                     | T J      | -40     | 150* 1     | °C     |
-| Storage temperature                                      | T STG    | -55     | 150        | °C     |
+| Parameter | Symbol | Min | Max | Unit |
+| - | - | - | - | - |
+| Supply voltage | V S | -0.5 | 36 | V |
+| Supply max. 20000s | V SM |  | 40 | V |
+| Logic supply voltage | V CC | -0.5 | 6.0 | V |
+| Gate driver peak current (1) | I OP |  | 50 | mA |
+| Gate driver continuous current | I OC |  | 5 | mA |
+| Logic input voltage | V I | -0.3 | V CC +0.3V | V |
+| Analog input voltage | V IA | -0.3 | V CC +0.3V | V |
+| Maximum current to / from digital pins and analog inputs | I IO |  | +/-10 | mA |
+| Short-to-ground detector input voltage | V VT | V S -1V | V S +0.3V | V |
+| Junction temperature | T J | -40 | 150* 1 | °C |
+| Storage temperature | T STG | -55 | 150 | °C |
 
 ## 14 Electrical Characteristics
 
 ## 14.1 Operational Range
 
-| Parameter                                                                                             | Symbol   | Min   |   Max | Unit   |
-|-------------------------------------------------------------------------------------------------------|----------|-------|-------|--------|
-| Ambient temperature industrial* 1                                                                     | T AI     | -25   | 125   | °C     |
-| Ambient temperature automotive                                                                        | T AA     | -40   | 125   | °C     |
-| Junction temperature                                                                                  | T J      | -40   | 140   | °C     |
-| Bridge supply voltage (taking into account an increase of up to 2V due to energy fed back from motor) | V S      | 7     |  34   | V      |
-| Logic supply voltage                                                                                  | V CC     | 3.0   |   5.5 | V      |
-| Chopper clock frequency                                                                               | f CLK    |       | 100   | kHz    |
-| Slope control resistor                                                                                | R SLP    | 0     | 470   | K     |
+| Parameter | Symbol | Min | Max | Unit |
+| - | - | - | - | - |
+| Ambient temperature industrial* 1 | T AI | -25 | 125 | °C |
+| Ambient temperature automotive | T AA | -40 | 125 | °C |
+| Junction temperature | T J | -40 | 140 | °C |
+| Bridge supply voltage (taking into account an increase of up to 2V due to energy fed back from motor) | V S | 7 | 34 | V |
+| Logic supply voltage | V CC | 3.0 | 5.5 | V |
+| Chopper clock frequency | f CLK |  | 100 | kHz |
+| Slope control resistor | R SLP | 0 | 470 | K  |
 
 ## 14.2 DC Specifications
 
@@ -1069,50 +1069,50 @@ J = -40 °C … 140 °C,
 
 (unless otherwise specified)
 
-| Parameter                                                           | Symbol   | Conditions                                         | Min   |   Typ | Max   | Unit   |
-|---------------------------------------------------------------------|----------|----------------------------------------------------|-------|-------|-------|--------|
-| Gate drive current low side switch ON                               | I LDON   | V LD < 4V                                          | 10    |  15   | 25    | mA     |
-| Gate drive current low side switch OFF                              | I LDOFF5 | V LD > 3V V CC = 5V                                | -15   | -25   | -35   | mA     |
-| Gate drive current low side switch OFF                              | I LDOFF3 | V LD > 3V VCC = 3.3V                               | -10   | -15   | -20   | mA     |
-| Gate drive current low side switch ON                               | I LDON   | V S > 8V, R SLP = 0K V LD < 4V                     | 15    |  25   | 40    | mA     |
-| Gate drive current low side switch OFF                              | I LDOFF  | V S > 8V, R SLP = 0K V LD > 4V                     | -15   | -25   | -40   | mA     |
-| Gate drive current high side switch ON                              | I HDON   | V S > 8V, R SLP = 0K V S - V HD < 4V               | -15   | -25   | -40   | mA     |
-| Gate drive current high side switch OFF                             | I HDOFF  | V S > 8V, R SLP = 0K V S - V HD > 4V               | 15    |  30   | 40    | mA     |
-| Deviation of Current Setting with Respect to Characterization Curve |  I SET | Deviation from standard value, 10k  <R SLP <75k  | 70    | 100   | 130   | %      |
-| Gate drive voltage high side ON                                     | V GH1    | V S > 8V relative to V S                           | -5.1  |  -6   | -8.0  | V      |
-| Gate drive voltage low side ON                                      | V GL1    | V S > 8V                                           | 5.1   |   6   | 8.0   | V      |
-| Gate drive voltage high side OFF                                    | V GH0    | relative to V S                                    |       |   0   | -0.5  | V      |
-| Gate drive voltage low side OFF                                     | V GL0    |                                                    |       |   0   | 0.5   | V      |
-| Gate driver clamping voltage                                        | V GCL    | -I H / I L = 20mA                                  | 12    |  16   | 20    | V      |
-| Gate driver inverse clamping voltage                                | V GCLI   | -I H / I L = -20mA                                 |       |  -0.8 |       | V      |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| Gate drive current low side switch ON | I LDON | V LD < 4V | 10 | 15 | 25 | mA |
+| Gate drive current low side switch OFF | I LDOFF5 | V LD > 3V V CC = 5V | -15 | -25 | -35 | mA |
+| Gate drive current low side switch OFF | I LDOFF3 | V LD > 3V VCC = 3.3V | -10 | -15 | -20 | mA |
+| Gate drive current low side switch ON | I LDON | V S > 8V, R SLP = 0K V LD < 4V | 15 | 25 | 40 | mA |
+| Gate drive current low side switch OFF | I LDOFF | V S > 8V, R SLP = 0K V LD > 4V | -15 | -25 | -40 | mA |
+| Gate drive current high side switch ON | I HDON | V S > 8V, R SLP = 0K V S - V HD < 4V | -15 | -25 | -40 | mA |
+| Gate drive current high side switch OFF | I HDOFF | V S > 8V, R SLP = 0K V S - V HD > 4V | 15 | 30 | 40 | mA |
+| Deviation of Current Setting with Respect to Characterization Curve |  I SET | Deviation from standard value, 10k  <R SLP <75k  | 70 | 100 | 130 | % |
+| Gate drive voltage high side ON | V GH1 | V S > 8V relative to V S | -5.1 | -6 | -8.0 | V |
+| Gate drive voltage low side ON | V GL1 | V S > 8V | 5.1 | 6 | 8.0 | V |
+| Gate drive voltage high side OFF | V GH0 | relative to V S |  | 0 | -0.5 | V |
+| Gate drive voltage low side OFF | V GL0 |  |  | 0 | 0.5 | V |
+| Gate driver clamping voltage | V GCL | -I H / I L = 20mA | 12 | 16 | 20 | V |
+| Gate driver inverse clamping voltage | V GCLI | -I H / I L = -20mA |  | -0.8 |  | V |
 
-| Parameter                                                     | Symbol    | Conditions                       | Min       | Typ        | Max         | Unit     |
-|---------------------------------------------------------------|-----------|----------------------------------|-----------|------------|-------------|----------|
-| VCC undervoltage                                              | V CCUV    |                                  | 2.5       | 2.7        | 2.9         | V        |
-| VCC voltage o.k.                                              | V CCOK    |                                  | 2.7       | 2.9        | 3.0         | V        |
-| VCC supply current                                            | I CC      | f osc = 25 kHz                   |           | 0.85       | 1.35        | mA       |
-| VCC supply current standby                                    | I CCSTB   |                                  |           | 0.45       | 0.75        | mA       |
-| VCC supply current shutdown                                   | I CCSD    | ENN = 1                          |           | 37         | 70          | µA       |
-| VS undervoltage                                               | V SUV     |                                  | 5.5       | 5.9        | 6.2         | V        |
-| VS voltage o.k.                                               | V CCOK    |                                  | 6.1       | 6.4        | 6.7         | V        |
-| VS supply current with maximum current setting (static state) | I SSM     | V S = 14V, R SLP = 0K            |           | 6          |             | mA       |
-| VS supply current shutdown or standby                         | I SSD     | V S = 14V                        |           | 28         | 50          | µA       |
-| High input voltage (SDI, SCK, CSN, BL1, BL2, SPE, ANN)        | V IH      |                                  | 2.2       |            | VCC + 0.3 V | V        |
-| Low input voltage (SDI, SCK, CSN, BL1, BL2, SPE, ANN)         | V IL      |                                  | -0.3      |            | 0.7         | V        |
-| Input voltage hysteresis (SDI, SCK, CSN, BL1, BL2, SPE, ANN)  | V IHYS    |                                  | 100       | 300        | 500         | mV       |
-| High output voltage (output SDO)                              | V OH      | -I OH = 1mA                      | VCC - 0.6 | VCC - 0.2  | VCC         | V        |
-| Low output voltage (output SDO)                               | V OL      | I OL = 1mA                       | 0         | 0.1        | 0.4         | V        |
-| Low input current (SDI, SCK, CSN, BL1, BL2, SPE, ANN)         | -I ISL    | V I = 0 V CC = 3.3V V CC = 5.0V  | 2         | 10 25      | 70          | µA µA µA |
-| High input voltage threshold (input ENN)                      | V ENNH    |                                  |           | 1/2 VCC    |             |          |
-| Input voltage hysteresis (input ENN)                          | V EHYS    |                                  |           | 0.1 V ENNH |             |          |
-| High input voltage threshold (input OSC)                      | V OSCH    |                                  | tbd       | 2/3 VCC    | tbd         | V        |
-| Low input voltage threshold (input OSC)                       | V OSCL    |                                  | tbd       | 1/3 VCC    | tbd         | V        |
-| VT threshold voltage (referenced to VS)                       | V VTD     |                                  | -130      | -155       | -180        | mV       |
-| SRA / SRB voltage at DAC = 1111                               | V TRIP    | internal ref. or 2V at INA / INB | 315       | 350        | 385         | mV       |
-| SRA / SRB overcurrent detection threshold                     | V SRS     |                                  | 570       | 615        | 660         | mV       |
-| SRA / SRB comparator offset voltage (Standard device)         | V SROFFS1 |                                  | -10       | 0          | 10          | mV       |
-| SRA / SRB comparator offset voltage (Selected device)         | V SROFFS2 |                                  | -6        | 0          | 6           | mV       |
-| INA / INB input resistance                                    | R INAB    | Vin  3 V                        | 175       | 264        | 360         | k       |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| VCC undervoltage | V CCUV |  | 2.5 | 2.7 | 2.9 | V |
+| VCC voltage o.k. | V CCOK |  | 2.7 | 2.9 | 3.0 | V |
+| VCC supply current | I CC | f osc = 25 kHz |  | 0.85 | 1.35 | mA |
+| VCC supply current standby | I CCSTB |  |  | 0.45 | 0.75 | mA |
+| VCC supply current shutdown | I CCSD | ENN = 1 |  | 37 | 70 | µA |
+| VS undervoltage | V SUV |  | 5.5 | 5.9 | 6.2 | V |
+| VS voltage o.k. | V CCOK |  | 6.1 | 6.4 | 6.7 | V |
+| VS supply current with maximum current setting (static state) | I SSM | V S = 14V, R SLP = 0K |  | 6 |  | mA |
+| VS supply current shutdown or standby | I SSD | V S = 14V |  | 28 | 50 | µA |
+| High input voltage (SDI, SCK, CSN, BL1, BL2, SPE, ANN) | V IH |  | 2.2 |  | VCC + 0.3 V | V |
+| Low input voltage (SDI, SCK, CSN, BL1, BL2, SPE, ANN) | V IL |  | -0.3 |  | 0.7 | V |
+| Input voltage hysteresis (SDI, SCK, CSN, BL1, BL2, SPE, ANN) | V IHYS |  | 100 | 300 | 500 | mV |
+| High output voltage (output SDO) | V OH | -I OH = 1mA | VCC - 0.6 | VCC - 0.2 | VCC | V |
+| Low output voltage (output SDO) | V OL | I OL = 1mA | 0 | 0.1 | 0.4 | V |
+| Low input current (SDI, SCK, CSN, BL1, BL2, SPE, ANN) | -I ISL | V I = 0 V CC = 3.3V V CC = 5.0V | 2 | 10 25 | 70 | µA µA µA |
+| High input voltage threshold (input ENN) | V ENNH |  |  | 1/2 VCC |  |  |
+| Input voltage hysteresis (input ENN) | V EHYS |  |  | 0.1 V ENNH |  |  |
+| High input voltage threshold (input OSC) | V OSCH |  | tbd | 2/3 VCC | tbd | V |
+| Low input voltage threshold (input OSC) | V OSCL |  | tbd | 1/3 VCC | tbd | V |
+| VT threshold voltage (referenced to VS) | V VTD |  | -130 | -155 | -180 | mV |
+| SRA / SRB voltage at DAC = 1111 | V TRIP | internal ref. or 2V at INA / INB | 315 | 350 | 385 | mV |
+| SRA / SRB overcurrent detection threshold | V SRS |  | 570 | 615 | 660 | mV |
+| SRA / SRB comparator offset voltage (Standard device) | V SROFFS1 |  | -10 | 0 | 10 | mV |
+| SRA / SRB comparator offset voltage (Selected device) | V SROFFS2 |  | -6 | 0 | 6 | mV |
+| INA / INB input resistance | R INAB | Vin  3 V | 175 | 264 | 360 | k  |
 
 ## 14.3 AC Specifications
 
@@ -1128,20 +1128,20 @@ T A = 27 °C,
 
 Bridge supply voltage: VS = 14.0 V, External MOSFET gate charge = 3.2 nC
 
-| Parameter                                      | Symbol   | Conditions       | Min   |   Typ | Max   | Unit   |
-|------------------------------------------------|----------|------------------|-------|-------|-------|--------|
-| Oscillator frequency using internal oscillator | f OSC    | C OSC = 1nF  1% | 20    |  25   | 31    | kHz    |
-| Effective Blank time                           | T BL     | BL1, BL2 = V CC  | 1.35  |   1.5 | 1.65  | µs     |
-| Minimum PWM on-time                            | T ONMIN  | BL1, BL2 = GND   |       |   0.7 |       | µs     |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| Oscillator frequency using internal oscillator | f OSC | C OSC = 1nF  1% | 20 | 25 | 31 | kHz |
+| Effective Blank time | T BL | BL1, BL2 = V CC | 1.35 | 1.5 | 1.65 | µs |
+| Minimum PWM on-time | T ONMIN | BL1, BL2 = GND |  | 0.7 |  | µs |
 
 ## 14.4 Thermal Protection
 
-| Parameter              | Symbol   | Conditions   | Min   |   Typ | Max   | Unit   |
-|------------------------|----------|--------------|-------|-------|-------|--------|
-| Thermal shutdown       | T JOT    |              | 145   |   155 | 165   | °C     |
-| T JOT hysteresis       | T JOTHYS |              |       |    15 |       | °C     |
-| Prewarning temperature | T JWT    |              | 135   |   145 | 155   | °C     |
-| T JWT hysteresis       | T JWTHYS |              |       |    15 |       | °C     |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| Thermal shutdown | T JOT |  | 145 | 155 | 165 | °C |
+| T JOT hysteresis | T JOTHYS |  |  | 15 |  | °C |
+| Prewarning temperature | T JWT |  | 135 | 145 | 155 | °C |
+| T JWT hysteresis | T JWTHYS |  |  | 15 |  | °C |
 
 ## 15 Package Mechanical Data
 
@@ -1153,27 +1153,27 @@ Attention: Drawings not to scale. All dimensions are in mm.
 
 Figure 15.1 Dimensional drawing
 
-| Parameter              | Ref   | Min   |   Nom | Max   |
-|------------------------|-------|-------|-------|-------|
-| Total thickness        | A     | 0.80  | 0.85  | 0.90  |
-| Stand off              | A1    | 0.00  | 0.035 | 0.05  |
-| L/F thickness          | A3    |       | 0.203 |       |
-| Lead width             | b     | 0.2   | 0.25  | 0.3   |
-| Body size X, Y         | D, E  |       | 5     |       |
-| Lead pitch             | e     |       | 0.5   |       |
-| EP size X, Y           | J, K  | 3.6   | 3.7   | 3.8   |
-| Lead length            | L     | 0.35  | 0.4   | 0.45  |
-| Package edge tolerance | aaa   |       | 0.1   |       |
-| Mold flatness          | bbb   |       | 0.1   |       |
-| Coplanarity            | ccc   |       | 0.08  |       |
-| Lead offset            | ddd   |       | 0.1   |       |
-| Exposed pad offset     | eee   |       | 0.1   |       |
+| Parameter | Ref | Min | Nom | Max |
+| - | - | - | - | - |
+| Total thickness | A | 0.80 | 0.85 | 0.90 |
+| Stand off | A1 | 0.00 | 0.035 | 0.05 |
+| L/F thickness | A3 |  | 0.203 |  |
+| Lead width | b | 0.2 | 0.25 | 0.3 |
+| Body size X, Y | D, E |  | 5 |  |
+| Lead pitch | e |  | 0.5 |  |
+| EP size X, Y | J, K | 3.6 | 3.7 | 3.8 |
+| Lead length | L | 0.35 | 0.4 | 0.45 |
+| Package edge tolerance | aaa |  | 0.1 |  |
+| Mold flatness | bbb |  | 0.1 |  |
+| Coplanarity | ccc |  | 0.08 |  |
+| Lead offset | ddd |  | 0.1 |  |
+| Exposed pad offset | eee |  | 0.1 |  |
 
 ## 15.2 Package Code
 
-| Device   | Package      | Temperature range   | Code/ Marking   |
-|----------|--------------|---------------------|-----------------|
-| TMC248   | QFN28 (RoHS) | -50… +125°C         | TMC248-LA       |
+| Device | Package | Temperature range | Code/ Marking |
+| - | - | - | - |
+| TMC248 | QFN28 (RoHS) | -50… +125°C | TMC248-LA |
 
 ## 16 Disclaimer
 
@@ -1195,33 +1195,33 @@ Note: In a modern SMD manufacturing process, ESD voltages well below 100V are st
 
 ## 18 Table of Figures
 
-| Figure 1.1 TMC248 block diagram ....................................................................................................................................4              |
-|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Figure 2.1 TMC248 pin assignments................................................................................................................................6                 |
-| Figure 3.1 stallGuard signal sensitivity curves.............................................................................................................8                      |
-| Figure 3.2 Implementing stallGuard ...............................................................................................................................9                |
-| Figure 4.1 Relation between V IN and trip voltage of current sense comparator.............................................12                                                       |
-| Figure 4.2 External DAC and PWM-DAC........................................................................................................................12                      |
-| Figure 4.3 SPI Timing ........................................................................................................................................................14   |
-| Figure 5.1 Analog control for standalone mode.......................................................................................................15                             |
-| Figure 6.1 Schematic with R SH =R SA =R SB ...........................................................................................................................17           |
-| Figure 7.1 Chopper phases ..............................................................................................................................................18         |
-| Figure 7.2 Chopper cycle ..................................................................................................................................................19      |
-| Figure 7.3 Voltage PWM generates motor current ...................................................................................................20                               |
-| Figure 7.4 Controlling the driver with two PWMs in standalone mode............................................................22                                                   |
-| Figure 7.5 Adapting sine wave for smooth motor operation...............................................................................22                                          |
+| Figure 1.1 TMC248 block diagram ....................................................................................................................................4 |
+| - |
+| Figure 2.1 TMC248 pin assignments................................................................................................................................6 |
+| Figure 3.1 stallGuard signal sensitivity curves.............................................................................................................8 |
+| Figure 3.2 Implementing stallGuard ...............................................................................................................................9 |
+| Figure 4.1 Relation between V IN and trip voltage of current sense comparator.............................................12 |
+| Figure 4.2 External DAC and PWM-DAC........................................................................................................................12 |
+| Figure 4.3 SPI Timing ........................................................................................................................................................14 |
+| Figure 5.1 Analog control for standalone mode.......................................................................................................15 |
+| Figure 6.1 Schematic with R SH =R SA =R SB ...........................................................................................................................17 |
+| Figure 7.1 Chopper phases ..............................................................................................................................................18 |
+| Figure 7.2 Chopper cycle ..................................................................................................................................................19 |
+| Figure 7.3 Voltage PWM generates motor current ...................................................................................................20 |
+| Figure 7.4 Controlling the driver with two PWMs in standalone mode............................................................22 |
+| Figure 7.5 Adapting sine wave for smooth motor operation...............................................................................22 |
 | Figure 8.1 R SLP versus I DH ...................................................................................................................................................24 |
-| Figure 9.1 Overvoltage protection .................................................................................................................................26              |
-| Figure 11.1 Grounding TMC248.......................................................................................................................................30              |
-| Figure 14.1 Dimensional drawing..................................................................................................................................37                |
+| Figure 9.1 Overvoltage protection .................................................................................................................................26 |
+| Figure 11.1 Grounding TMC248.......................................................................................................................................30 |
+| Figure 14.1 Dimensional drawing..................................................................................................................................37 |
 
 ## 19 Revision History
 
-|   Version | Date        | Author BD = Bernhard Dwersteg SD - Sonja Dwersteg   | Description                                                                                                                           |
-|-----------|-------------|-----------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------|
-|      0.9  |             | BD                                                  | Datasheet based on TMC249 datasheet, removed higher voltage and 64 microstep application notes, increased SPI frequency limit to 8MHz |
-|      1    | 2012-JUN-22 | SD                                                  | - New design. - Further information about stallGuard and low noise chopper. - Layout example added.                                   |
-|      1.01 | 2013-MAR-26 | BD                                                  | MOSFET list updated, updated criteria for necessity of gate driver output protection diodes                                           |
+| Version | Date | Author BD = Bernhard Dwersteg SD - Sonja Dwersteg | Description |
+| - | - | - | - |
+| 0.9 |  | BD | Datasheet based on TMC249 datasheet, removed higher voltage and 64 microstep application notes, increased SPI frequency limit to 8MHz |
+| 1 | 2012-JUN-22 | SD | - New design. - Further information about stallGuard and low noise chopper. - Layout example added. |
+| 1.01 | 2013-MAR-26 | BD | MOSFET list updated, updated criteria for necessity of gate driver output protection diodes |
 
 ## 20 References
 

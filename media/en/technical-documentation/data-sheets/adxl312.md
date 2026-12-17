@@ -58,29 +58,29 @@ The ADXL312 is supplied in a small, thin 5 mm × 5 mm × 1.45 mm, 32-lead, LFCSP
 
 ## TABLE OF CONTENTS
 
-| Features................................................................ Applications...........................................................                                                                                                                                      | 1                                                                                                                                                                                                                                                                                     | FIFO.................................................................17                                                                                                                                                                                                               |
-|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1                                                                                                                                                                                                                                                                                     | Self-Test...........................................................                                                                                                                                                                                                                  | 18                                                                                                                                                                                                                                                                                    |
-| General Description...............................................1                                                                                                                                                                                                                   | Register Map.......................................................                                                                                                                                                                                                                   | 19                                                                                                                                                                                                                                                                                    |
-| Functional Block Diagram......................................1                                                                                                                                                                                                                       | Register Definitions..........................................19                                                                                                                                                                                                                      |                                                                                                                                                                                                                                                                                       |
-| Specifications........................................................ 3                                                                                                                                                                                                              | Applications Information......................................                                                                                                                                                                                                                        | 24                                                                                                                                                                                                                                                                                    |
-| Absolute Maximum Ratings...................................5                                                                                                                                                                                                                          | Power Supply Decoupling................................24                                                                                                                                                                                                                             |                                                                                                                                                                                                                                                                                       |
-| Thermal Resistance........................................... 5                                                                                                                                                                                                                       | Mechanical Considerations for Mounting.........24                                                                                                                                                                                                                                     |                                                                                                                                                                                                                                                                                       |
-| Solder Profile......................................................5                                                                                                                                                                                                                 | Asynchronous Data Readings..........................24                                                                                                                                                                                                                                |                                                                                                                                                                                                                                                                                       |
-| ESD Caution.......................................................5                                                                                                                                                                                                                   | Threshold.........................................................                                                                                                                                                                                                                    | 24                                                                                                                                                                                                                                                                                    |
-| Pin Configuration and Function Descriptions........ 6                                                                                                                                                                                                                                 | Link Mode.........................................................24                                                                                                                                                                                                                  |                                                                                                                                                                                                                                                                                       |
-| Typical Performance Characteristics.....................7                                                                                                                                                                                                                             | Sleep Mode vs. Low Power Mode....................24                                                                                                                                                                                                                                   |                                                                                                                                                                                                                                                                                       |
-| Theory of Operation.............................................10                                                                                                                                                                                                                    | Using Self-Test.................................................25                                                                                                                                                                                                                    |                                                                                                                                                                                                                                                                                       |
-| Power Sequencing...........................................10                                                                                                                                                                                                                         | Data Formatting of Upper Data Rates..............25                                                                                                                                                                                                                                   |                                                                                                                                                                                                                                                                                       |
-| Power Savings................................................. 10                                                                                                                                                                                                                     | Noise Performance...........................................26                                                                                                                                                                                                                        |                                                                                                                                                                                                                                                                                       |
-| Serial Communications........................................12                                                                                                                                                                                                                       | Axes of Acceleration Sensitivity.......................                                                                                                                                                                                                                               | 27                                                                                                                                                                                                                                                                                    |
-| Serial Port I/O Default states............................12                                                                                                                                                                                                                          | Outline Dimensions.............................................                                                                                                                                                                                                                       | 28                                                                                                                                                                                                                                                                                    |
-| SPI....................................................................12                                                                                                                                                                                                             | Ordering Guide.................................................28                                                                                                                                                                                                                     |                                                                                                                                                                                                                                                                                       |
-| I 2 C.................................................................... 14                                                                                                                                                                                                          | Evaluation Boards............................................28                                                                                                                                                                                                                       |                                                                                                                                                                                                                                                                                       |
-| Interrupts..........................................................16                                                                                                                                                                                                                | Automotive Products........................................29                                                                                                                                                                                                                         |                                                                                                                                                                                                                                                                                       |
-| REVISION HISTORY                                                                                                                                                                                                                                                                      | REVISION HISTORY                                                                                                                                                                                                                                                                      | REVISION HISTORY                                                                                                                                                                                                                                                                      |
-| 9/2022-Rev. B to Rev. C                                                                                                                                                                                                                                                               | 9/2022-Rev. B to Rev. C                                                                                                                                                                                                                                                               | 9/2022-Rev. B to Rev. C                                                                                                                                                                                                                                                               |
-| Moved Solder Profile Section, Figure 2, and Table 4.......................................................................................5                                                                                                                                           | Moved Solder Profile Section, Figure 2, and Table 4.......................................................................................5                                                                                                                                           | Moved Solder Profile Section, Figure 2, and Table 4.......................................................................................5                                                                                                                                           |
+| Features................................................................ Applications........................................................... | 1 | FIFO.................................................................17 |
+| - | - | - |
+| 1 | Self-Test........................................................... | 18 |
+| General Description...............................................1 | Register Map....................................................... | 19 |
+| Functional Block Diagram......................................1 | Register Definitions..........................................19 |  |
+| Specifications........................................................ 3 | Applications Information...................................... | 24 |
+| Absolute Maximum Ratings...................................5 | Power Supply Decoupling................................24 |  |
+| Thermal Resistance........................................... 5 | Mechanical Considerations for Mounting.........24 |  |
+| Solder Profile......................................................5 | Asynchronous Data Readings..........................24 |  |
+| ESD Caution.......................................................5 | Threshold......................................................... | 24 |
+| Pin Configuration and Function Descriptions........ 6 | Link Mode.........................................................24 |  |
+| Typical Performance Characteristics.....................7 | Sleep Mode vs. Low Power Mode....................24 |  |
+| Theory of Operation.............................................10 | Using Self-Test.................................................25 |  |
+| Power Sequencing...........................................10 | Data Formatting of Upper Data Rates..............25 |  |
+| Power Savings................................................. 10 | Noise Performance...........................................26 |  |
+| Serial Communications........................................12 | Axes of Acceleration Sensitivity....................... | 27 |
+| Serial Port I/O Default states............................12 | Outline Dimensions............................................. | 28 |
+| SPI....................................................................12 | Ordering Guide.................................................28 |  |
+| I 2 C.................................................................... 14 | Evaluation Boards............................................28 |  |
+| Interrupts..........................................................16 | Automotive Products........................................29 |  |
+| REVISION HISTORY | REVISION HISTORY | REVISION HISTORY |
+| 9/2022-Rev. B to Rev. C | 9/2022-Rev. B to Rev. C | 9/2022-Rev. B to Rev. C |
+| Moved Solder Profile Section, Figure 2, and Table 4.......................................................................................5 | Moved Solder Profile Section, Figure 2, and Table 4.......................................................................................5 | Moved Solder Profile Section, Figure 2, and Table 4.......................................................................................5 |
 | Changes to Figure 25, Figure 26, and Figure 27...........................................................................................14 Added Asynchronous Data Readings Section...............................................................................................24 | Changes to Figure 25, Figure 26, and Figure 27...........................................................................................14 Added Asynchronous Data Readings Section...............................................................................................24 | Changes to Figure 25, Figure 26, and Figure 27...........................................................................................14 Added Asynchronous Data Readings Section...............................................................................................24 |
 
 ## SPECIFICATIONS
@@ -89,78 +89,78 @@ TA = -40°C to +105°C, V S = V DD I/O = 3.3 V, acceleration = 0 g , unless othe
 
 Table 1. Specifications
 
-| Parameter 1                           | Test Conditions/Comments                         |   Min | Typ            | Max   | Unit     |
-|---------------------------------------|--------------------------------------------------|-------|----------------|-------|----------|
-| SENSOR INPUT                          | Each axis                                        |       |                |       |          |
-| Measurement Range                     | User selectable                                  |       | ±1.5, 3, 6, 12 |       | g        |
-| Nonlinearity                          | Percentage of full scale                         |       | ±0.5           |       | %        |
-| Inter-Axis Alignment Error            |                                                  |       | ±0.1           |       | Degrees  |
-| Cross-Axis Sensitivity 2              |                                                  |       | ±1             |       | %        |
-| OUTPUT RESOLUTION                     | Each axis                                        |       |                |       |          |
-| All g Ranges                          | Default resolution                               |       | 10             |       | Bits     |
-| ±1.5 g Range                          | Full resolution enabled                          |       | 10             |       | Bits     |
-| ±3 g Range                            | Full resolution enabled                          |       | 11             |       | Bits     |
-| ±6 g Range                            | Full resolution enabled                          |       | 12             |       | Bits     |
-| ±12 g Range                           | Full resolution enabled                          |       | 13             |       | Bits     |
-| SENSITIVITY                           | Each axis                                        |       |                |       |          |
-| Scale Factor at X OUT , Y OUT , Z OUT | ±1.5 g , 10-bit or full resolution               |   2.6 | 2.9            | 3.2   | m g/ LSB |
-| Scale Factor at X OUT , Y OUT , Z OUT | ±3 g , 10-bit resolution                         |   5.2 | 5.8            | 6.4   | m g /LSB |
-| Scale Factor at X OUT , Y OUT , Z OUT | ±6 g, 10-bit resolution                          |  10.4 | 11.6           | 12.8  | m g /LSB |
-| Scale Factor at X OUT , Y OUT , Z OUT | ±12 g , 10-bit resolution                        |  20.9 | 23.2           | 25.5  | m g /LSB |
-| Sensitivity at X OUT , Y OUT , Z OUT  | ±1.5 g , 10-bit or full resolution               |   312 | 345            | 385   | LSB/ g   |
-| Sensitivity at X OUT , Y OUT , Z OUT  | ±3 g , 10-bit resolution                         |   156 | 172            | 192   | LSB/ g   |
-| Sensitivity at X OUT , Y OUT , Z OUT  | ±6 g , 10-bit resolution                         |    78 | 86             | 96    | LSB/ g   |
-| Sensitivity at X OUT , Y OUT , Z OUT  | ±12 g , 10-bit resolution                        |    39 | 43             | 48    | LSB/ g   |
-| Sensitivity Change Due to Temperature |                                                  |       | ±0.01          |       | %/°C     |
-| 0 g BIAS LEVEL                        | Each axis                                        |       |                |       |          |
-| Initial 0 g Output                    | T = 25°C, X OUT , Y OUT                          |  -150 |                | +150  | m g      |
-| Initial 0 g Output                    | T = 25°C, Z OUT                                  |  -250 |                | +250  | m g      |
-| 0 g Output over Temperature           | -40°C < T < 105°C, X OUT , Y OUT , Z OUT         |  -250 |                | +250  | m g      |
-| 0 g Offset Tempco                     | X OUT , Y OUT                                    |       | ±0.8           |       | m g /°C  |
-| 0 g Offset Tempco                     | Z OUT                                            |       | ±1.5           |       | m g /°C  |
-| NOISE PERFORMANCE                     |                                                  |       |                |       |          |
-| Noise Density (X-, Y-axes)            |                                                  |   200 | 340            | 440   | µ g /√Hz |
-| Noise Density (Z-axis)                |                                                  |   200 | 470            | 595   | µ g /√Hz |
-| OUTPUT DATA RATE/BANDWIDTH            | User selectable                                  |       |                |       |          |
-| Measurement Rate 3                    |                                                  |  6.25 |                | 3200  | Hz       |
-| SELF-TEST 4                           | Data rate ≥ 100 Hz, 2.0 ≤ V S ≤ 3.6              |       |                |       |          |
-| Output Change in X-Axis               |                                                  |  0.20 |                | 2.10  | g        |
-| Output Change in Y-Axis               |                                                  | -2.10 |                | -0.20 | g        |
-| Output Change in Z-Axis               |                                                  |  0.30 |                | 3.40  | g        |
-| Operating Voltage Range (V S )        |                                                  |   2.0 |                | 3.6   | V        |
-| Interface Voltage Range (V DD I/O )   |                                                  |   1.7 |                | V S   | V        |
-| Supply Current                        | Data rate > 100 Hz                               |   100 | 170            | 300   | µA       |
-|                                       | Data rate < 10 Hz                                |    30 | 55             | 110   | µA       |
-| Standby Mode Leakage Current          | T = 25°C Over entire operating temperature range |       | 0.1            | 2 17  | µA µA    |
-| Turn-On (Wake-Up) Time 5              |                                                  |       | 1.4            |       | ms       |
-| TEMPERATURE                           |                                                  |       |                |       |          |
+| Parameter 1 | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| SENSOR INPUT | Each axis |  |  |  |  |
+| Measurement Range | User selectable |  | ±1.5, 3, 6, 12 |  | g |
+| Nonlinearity | Percentage of full scale |  | ±0.5 |  | % |
+| Inter-Axis Alignment Error |  |  | ±0.1 |  | Degrees |
+| Cross-Axis Sensitivity 2 |  |  | ±1 |  | % |
+| OUTPUT RESOLUTION | Each axis |  |  |  |  |
+| All g Ranges | Default resolution |  | 10 |  | Bits |
+| ±1.5 g Range | Full resolution enabled |  | 10 |  | Bits |
+| ±3 g Range | Full resolution enabled |  | 11 |  | Bits |
+| ±6 g Range | Full resolution enabled |  | 12 |  | Bits |
+| ±12 g Range | Full resolution enabled |  | 13 |  | Bits |
+| SENSITIVITY | Each axis |  |  |  |  |
+| Scale Factor at X OUT , Y OUT , Z OUT | ±1.5 g , 10-bit or full resolution | 2.6 | 2.9 | 3.2 | m g/ LSB |
+| Scale Factor at X OUT , Y OUT , Z OUT | ±3 g , 10-bit resolution | 5.2 | 5.8 | 6.4 | m g /LSB |
+| Scale Factor at X OUT , Y OUT , Z OUT | ±6 g, 10-bit resolution | 10.4 | 11.6 | 12.8 | m g /LSB |
+| Scale Factor at X OUT , Y OUT , Z OUT | ±12 g , 10-bit resolution | 20.9 | 23.2 | 25.5 | m g /LSB |
+| Sensitivity at X OUT , Y OUT , Z OUT | ±1.5 g , 10-bit or full resolution | 312 | 345 | 385 | LSB/ g |
+| Sensitivity at X OUT , Y OUT , Z OUT | ±3 g , 10-bit resolution | 156 | 172 | 192 | LSB/ g |
+| Sensitivity at X OUT , Y OUT , Z OUT | ±6 g , 10-bit resolution | 78 | 86 | 96 | LSB/ g |
+| Sensitivity at X OUT , Y OUT , Z OUT | ±12 g , 10-bit resolution | 39 | 43 | 48 | LSB/ g |
+| Sensitivity Change Due to Temperature |  |  | ±0.01 |  | %/°C |
+| 0 g BIAS LEVEL | Each axis |  |  |  |  |
+| Initial 0 g Output | T = 25°C, X OUT , Y OUT | -150 |  | +150 | m g |
+| Initial 0 g Output | T = 25°C, Z OUT | -250 |  | +250 | m g |
+| 0 g Output over Temperature | -40°C < T < 105°C, X OUT , Y OUT , Z OUT | -250 |  | +250 | m g |
+| 0 g Offset Tempco | X OUT , Y OUT |  | ±0.8 |  | m g /°C |
+| 0 g Offset Tempco | Z OUT |  | ±1.5 |  | m g /°C |
+| NOISE PERFORMANCE |  |  |  |  |  |
+| Noise Density (X-, Y-axes) |  | 200 | 340 | 440 | µ g /√Hz |
+| Noise Density (Z-axis) |  | 200 | 470 | 595 | µ g /√Hz |
+| OUTPUT DATA RATE/BANDWIDTH | User selectable |  |  |  |  |
+| Measurement Rate 3 |  | 6.25 |  | 3200 | Hz |
+| SELF-TEST 4 | Data rate ≥ 100 Hz, 2.0 ≤ V S ≤ 3.6 |  |  |  |  |
+| Output Change in X-Axis |  | 0.20 |  | 2.10 | g |
+| Output Change in Y-Axis |  | -2.10 |  | -0.20 | g |
+| Output Change in Z-Axis |  | 0.30 |  | 3.40 | g |
+| Operating Voltage Range (V S ) |  | 2.0 |  | 3.6 | V |
+| Interface Voltage Range (V DD I/O ) |  | 1.7 |  | V S | V |
+| Supply Current | Data rate > 100 Hz | 100 | 170 | 300 | µA |
+|  | Data rate < 10 Hz | 30 | 55 | 110 | µA |
+| Standby Mode Leakage Current | T = 25°C Over entire operating temperature range |  | 0.1 | 2 17 | µA µA |
+| Turn-On (Wake-Up) Time 5 |  |  | 1.4 |  | ms |
+| TEMPERATURE |  |  |  |  |  |
 
 ## SPECIFICATIONS
 
 ## Table 1. Specifications
 
-| Parameter 1                 | Test Conditions/Comments   |   Min | Typ   |   Max | Unit   |
-|-----------------------------|----------------------------|-------|-------|-------|--------|
-| Operating Temperature Range |                            |   -40 |       |  +105 | °C     |
+| Parameter 1 | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| Operating Temperature Range |  | -40 |  | +105 | °C |
 
 - 4 Self-test change is defined as the output ( g ) when the SELF\_TEST bit = 1 (in the DATA\_FORMAT register) minus the output ( g ) when the SELF\_TEST bit = 0 (in the DATA\_FORMAT register). Due to device filtering, the output reaches its final value after 4 × τ when enabling or disabling self-test, where τ = 1/(data rate).
 - 5 Turn-on and wake-up times are determined by the user-defined bandwidth. At a 100 Hz data rate, the turn-on and wake-up times are each approximately 11.1 ms. For other data rates, the turn-on and wake-up times are each approximately τ + 1.1 in milliseconds, where τ = 1/(data rate).
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| Table 2.                                          |                                                        |
-|---------------------------------------------------|--------------------------------------------------------|
-| Parameter                                         | Rating                                                 |
-| Acceleration                                      |                                                        |
-| Any Axis, Unpowered                               | 10,000 g                                               |
-| Any Axis, Powered                                 | 10,000 g                                               |
-| V S                                               | -0.3 V to 3.9 V                                        |
-| V DD I/O                                          | -0.3 V to 3.9 V                                        |
-| All Other Pins                                    | -0.3 V to V DD I/O + 0.3 V or 3.9 V, whichever is less |
-| Output Short-Circuit Duration (Any Pin to Ground) | Indefinite                                             |
-| Temperature Range                                 |                                                        |
-| Powered                                           | -40°C to +125°C                                        |
-| Storage                                           | -40°C to +125°C                                        |
+| Table 2. |  |
+| - | - |
+| Parameter | Rating |
+| Acceleration |  |
+| Any Axis, Unpowered | 10,000 g |
+| Any Axis, Powered | 10,000 g |
+| V S | -0.3 V to 3.9 V |
+| V DD I/O | -0.3 V to 3.9 V |
+| All Other Pins | -0.3 V to V DD I/O + 0.3 V or 3.9 V, whichever is less |
+| Output Short-Circuit Duration (Any Pin to Ground) | Indefinite |
+| Temperature Range |  |
+| Powered | -40°C to +125°C |
+| Storage | -40°C to +125°C |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -170,9 +170,9 @@ Stresses at or above those listed under Absolute Maximum Ratings may cause perma
 
 Table 3. Thermal Resistance
 
-| Package Type          |   θ JA |   θ JC | Unit   |
-|-----------------------|--------|--------|--------|
-| 32-Lead LFCSP Package |  27.27 |     30 | °C/W   |
+| Package Type | θ JA | θ JC | Unit |
+| - | - | - | - |
+| 32-Lead LFCSP Package | 27.27 | 30 | °C/W |
 
 ## SOLDER PROFILE
 
@@ -182,24 +182,24 @@ Figure 2. Recommended Soldering Profile
 
 Table 4. Recommended Soldering Profile
 
-|                                     | Condition          | Condition          |
-|-------------------------------------|--------------------|--------------------|
-| Profile Feature 1, 2                | Sn63/Pb37          | Pb-Free            |
-| Average Ramp Rate (T L to T P )     | 3°C/second maximum | 3°C/second maximum |
-| Preheat Minimum Temperature (T SMIN | 100°C              | 150°C              |
+|  | Condition | Condition |
+| - | - | - |
+| Profile Feature 1, 2 | Sn63/Pb37 | Pb-Free |
+| Average Ramp Rate (T L to T P ) | 3°C/second maximum | 3°C/second maximum |
+| Preheat Minimum Temperature (T SMIN | 100°C | 150°C |
 
 Table 4. Recommended Soldering Profile
 
-|                                                                                 | Condition               | Condition               |
-|---------------------------------------------------------------------------------|-------------------------|-------------------------|
-| Profile Feature 1, 2                                                            | Sn63/Pb37               | Pb-Free                 |
-| Maximum Temperature (T SMAX ) Time (T SMIN to T SMAX ) (t S )                   | 150°C 60 to 120 seconds | 200°C 60 to 180 seconds |
-| T SMAX to T L Ramp-Up Rate                                                      | 3°C/second              | 3°C/second              |
+|  | Condition | Condition |
+| - | - | - |
+| Profile Feature 1, 2 | Sn63/Pb37 | Pb-Free |
+| Maximum Temperature (T SMAX ) Time (T SMIN to T SMAX ) (t S ) | 150°C 60 to 120 seconds | 200°C 60 to 180 seconds |
+| T SMAX to T L Ramp-Up Rate | 3°C/second | 3°C/second |
 | Time Maintained Above Liquidous (T L ) Liquidous Temperature (T L ) Time (t L ) | 183°C 60 to 150 seconds | 217°C 60 to 150 seconds |
-| Peak Temperature (T P )                                                         | 240°C + 0°C/ -5°C       | 260°C + 0°C/ -5°C       |
-| Time Within 5°C of Actual Peak Temperature (t P )                               | 10 to 30 seconds        | 20 to 40 seconds        |
-| Ramp-Down Rate                                                                  | 6°C/second maximum      | 6°C/second maximum      |
-| Time 25°C to Peak Temperature                                                   | 6 minutes maximum       | 8 minutes maximum       |
+| Peak Temperature (T P ) | 240°C + 0°C/ -5°C | 260°C + 0°C/ -5°C |
+| Time Within 5°C of Actual Peak Temperature (t P ) | 10 to 30 seconds | 20 to 40 seconds |
+| Ramp-Down Rate | 6°C/second maximum | 6°C/second maximum |
+| Time 25°C to Peak Temperature | 6 minutes maximum | 8 minutes maximum |
 
 ## ESD CAUTION
 
@@ -215,27 +215,27 @@ Figure 3. Pin Configuration (Top View)
 
 Table 5. Pin Function Descriptions
 
-| Pin No.   | Mnemonic        | Description                                                                        |
-|-----------|-----------------|------------------------------------------------------------------------------------|
-| 1         | GND GND         | This pin must be connected to ground.                                              |
-| 2         | Reserved        | Reserved. This pin must be connected to V S or left open.                          |
-| 3         |                 | This pin must be connected to ground.                                              |
-| 4         | GND             | This pin must be connected to ground.                                              |
-| 5         | V S             | Supply Voltage.                                                                    |
-| 6         | CS              | Chip Select.                                                                       |
-| 7         | Reserved        | Reserved. This pin must be left open.                                              |
-| 8 to19    | NC              | No Connect. Do not connect to this pin.                                            |
-| 20        | INT1            | Interrupt 1 Output.                                                                |
-| 21        | INT2            | Interrupt 2 Output.                                                                |
-| 22        | Reserved        | Reserved. This pin must be connected to GND.                                       |
-| 23        | SDO/ALT ADDRESS | Serial Data Out, Alternate I 2 C Address Select.                                   |
-| 24        | SDA/SDI/SDIO    | Serial Data (I 2 C), Serial Data In (SPI 4-Wire), Serial Data In/Out (SPI 3-Wire). |
-| 25        | NC              | No Connect. Do not connect to this pin.                                            |
-| 26        | SCL/SCLK        | Serial Communications Clock.                                                       |
-| 27 to 30  | NC              | No Connect. Do not connect to this pin.                                            |
-| 31        | V DD I/O        | Digital Interface Supply Voltage.                                                  |
-| 32        | NC              | No Connect.                                                                        |
-|           | EP              | The exposed pad must be soldered to the ground plane.                              |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1 | GND GND | This pin must be connected to ground. |
+| 2 | Reserved | Reserved. This pin must be connected to V S or left open. |
+| 3 |  | This pin must be connected to ground. |
+| 4 | GND | This pin must be connected to ground. |
+| 5 | V S | Supply Voltage. |
+| 6 | CS | Chip Select. |
+| 7 | Reserved | Reserved. This pin must be left open. |
+| 8 to19 | NC | No Connect. Do not connect to this pin. |
+| 20 | INT1 | Interrupt 1 Output. |
+| 21 | INT2 | Interrupt 2 Output. |
+| 22 | Reserved | Reserved. This pin must be connected to GND. |
+| 23 | SDO/ALT ADDRESS | Serial Data Out, Alternate I 2 C Address Select. |
+| 24 | SDA/SDI/SDIO | Serial Data (I 2 C), Serial Data In (SPI 4-Wire), Serial Data In/Out (SPI 3-Wire). |
+| 25 | NC | No Connect. Do not connect to this pin. |
+| 26 | SCL/SCLK | Serial Communications Clock. |
+| 27 to 30 | NC | No Connect. Do not connect to this pin. |
+| 31 | V DD I/O | Digital Interface Supply Voltage. |
+| 32 | NC | No Connect. |
+|  | EP | The exposed pad must be soldered to the ground plane. |
 
 ## TYPICAL PERFORMANCE CHARACTERISTICS
 
@@ -315,12 +315,12 @@ After V S is applied, the device enters standby mode, where power consumption is
 
 Table 6. Power Sequencing
 
-| Condition              | V S   | V DD I/O   | Description                                                                                                                                                                                                  |
-|------------------------|-------|------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Power Off              | Off   | Off        | The device is completely off, but there is a potential for a communication bus conflict.                                                                                                                     |
-| Bus Disabled           | On    | Off        | The device is on in standby mode, but communication is unavailable and creates a conflict on the communication bus. The duration of this state must be minimized during power-up to prevent a conflict.      |
-| Bus Enabled            | Off   | On         | No functions are available, but the device will not create a conflict on the communication bus.                                                                                                              |
-| Standby or Measurement | On    | On         | The device is in standby mode, awaiting a command to enter measurement mode, and all sensor functions are off. After the device is instructed to enter measurement mode, all sensor functions are available. |
+| Condition | V S | V DD I/O | Description |
+| - | - | - | - |
+| Power Off | Off | Off | The device is completely off, but there is a potential for a communication bus conflict. |
+| Bus Disabled | On | Off | The device is on in standby mode, but communication is unavailable and creates a conflict on the communication bus. The duration of this state must be minimized during power-up to prevent a conflict. |
+| Bus Enabled | Off | On | No functions are available, but the device will not create a conflict on the communication bus. |
+| Standby or Measurement | On | On | The device is in standby mode, awaiting a command to enter measurement mode, and all sensor functions are off. After the device is instructed to enter measurement mode, all sensor functions are available. |
 
 ## POWER SAVINGS
 
@@ -330,29 +330,29 @@ The ADXL312 automatically modulates its power consumption in proportion to its o
 
 Table 7. Current Consumption vs. Data Rate (T A = 25°C, V S = V DD I/O = 3.3 V)
 
-|   Output Data Rate (Hz) |   Bandwidth (Hz) |   Rate Code |   I DD (µA) |
-|-------------------------|------------------|-------------|-------------|
-|                    3200 |             1600 |        1111 |         170 |
-|                    1600 |              800 |        1110 |         115 |
-|                     800 |              400 |        1101 |         170 |
-|                     400 |              200 |        1100 |         170 |
-|                     200 |              100 |        1011 |         170 |
-|                     100 |               50 |        1010 |         170 |
-|                      50 |               25 |        1001 |         115 |
-|                      25 |             12.5 |        1000 |          82 |
-|                    12.5 |             6.25 |        0111 |          65 |
-|                    6.25 |            3.125 |        0110 |          57 |
+| Output Data Rate (Hz) | Bandwidth (Hz) | Rate Code | I DD (µA) |
+| - | - | - | - |
+| 3200 | 1600 | 1111 | 170 |
+| 1600 | 800 | 1110 | 115 |
+| 800 | 400 | 1101 | 170 |
+| 400 | 200 | 1100 | 170 |
+| 200 | 100 | 1011 | 170 |
+| 100 | 50 | 1010 | 170 |
+| 50 | 25 | 1001 | 115 |
+| 25 | 12.5 | 1000 | 82 |
+| 12.5 | 6.25 | 0111 | 65 |
+| 6.25 | 3.125 | 0110 | 57 |
 
 ## Table 8. Current Draw vs. Data Rate, Low Power Mode (T A = 25°C, V S = V DD I/O = 3.3 V)
 
-|   Output Data Rate (Hz) |   Bandwidth (Hz) |   Rate Code |   I DD (µA) |
-|-------------------------|------------------|-------------|-------------|
-|                     400 |              200 |        1100 |         115 |
-|                     200 |              100 |        1011 |          82 |
-|                     100 |               50 |        1010 |          65 |
-|                      50 |               25 |        1001 |          57 |
-|                      25 |             12.5 |        1000 |          50 |
-|                    12.5 |             6.25 |        0111 |          43 |
+| Output Data Rate (Hz) | Bandwidth (Hz) | Rate Code | I DD (µA) |
+| - | - | - | - |
+| 400 | 200 | 1100 | 115 |
+| 200 | 100 | 1011 | 82 |
+| 100 | 50 | 1010 | 65 |
+| 50 | 25 | 1001 | 57 |
+| 25 | 12.5 | 1000 | 50 |
+| 12.5 | 6.25 | 0111 | 43 |
 
 ## Autosleep Mode
 
@@ -416,41 +416,41 @@ This OR gate holds the SDA line high when is high to prevent bus traffic at the 
 
 Table 9. SPI Digital Input/Output
 
-|                                   |                          | Limit 1        | Limit 1        |      |
-|-----------------------------------|--------------------------|----------------|----------------|------|
-| Parameter                         | Test Conditions          | Min            | Max            | Unit |
-| Digital Input                     |                          |                |                |      |
-| Low Level Input Voltage (V IL )   |                          |                | 0.3 × V DD I/O | V    |
-| High Level Input Voltage (V IH )  |                          | 0.7 × V DD I/O |                | V    |
-| Low Level Input Current (I IL )   | V IN = V DD I/O          |                | 0.1            | µA   |
-| High Level Input Current (I IH )  | V IN = 0 V               | -0.1           |                | µA   |
-| Digital Output                    |                          |                |                |      |
-| Low Level Output Voltage (V OL )  | I OL = 10 mA             |                | 0.2 × V DD I/O | V    |
-| High Level Output Voltage (V OH ) | I OH = -4 mA             | 0.8 × V DD I/O |                | V    |
-| Low Level Output Current (I OL )  | V OL = V OL, max         | 10             |                | mA   |
-| High Level Output Current (I OH ) | V OH = V OH, min         |                | -4             | mA   |
-| Pin Capacitance                   | f IN = 1 MHz, V IN = 2.5 |                | 8              | pF   |
+|  |  | Limit 1 | Limit 1 |  |
+| - | - | - | - | - |
+| Parameter | Test Conditions | Min | Max | Unit |
+| Digital Input |  |  |  |  |
+| Low Level Input Voltage (V IL ) |  |  | 0.3 × V DD I/O | V |
+| High Level Input Voltage (V IH ) |  | 0.7 × V DD I/O |  | V |
+| Low Level Input Current (I IL ) | V IN = V DD I/O |  | 0.1 | µA |
+| High Level Input Current (I IH ) | V IN = 0 V | -0.1 |  | µA |
+| Digital Output |  |  |  |  |
+| Low Level Output Voltage (V OL ) | I OL = 10 mA |  | 0.2 × V DD I/O | V |
+| High Level Output Voltage (V OH ) | I OH = -4 mA | 0.8 × V DD I/O |  | V |
+| Low Level Output Current (I OL ) | V OL = V OL, max | 10 |  | mA |
+| High Level Output Current (I OH ) | V OH = V OH, min |  | -4 | mA |
+| Pin Capacitance | f IN = 1 MHz, V IN = 2.5 |  | 8 | pF |
 
 1 Limits based on characterization results, not production tested.
 
 ## Table 10. SPI Timing (T A = 25°C, V S = V DD I/O = 3.3 V)
 
-| Parameter   | Limit 1, 2   | Limit 1, 2   | Unit   | Description 3                                                                  |
-|-------------|--------------|--------------|--------|--------------------------------------------------------------------------------|
-| Parameter   | Min          | Max          | Unit   | Description 3                                                                  |
-| f SCLK      |              | 5            | MHz    | SPI clock frequency.                                                           |
-| t SCLK      | 200          |              | ns     | 1/(SPI clock frequency) mark-space ratio for the SCLK input is 40/60 to 60/40. |
-| t DELAY     | 5            |              | ns     | falling edge to SCLK falling edge .                                            |
-| t QUIET     | 5            |              | ns     | SCLK rising edge to rising edge.                                               |
-| t DIS       |              | 10           | ns     | rising edge to SDO disabled.                                                   |
-| t CS,DIS    | 150          |              | ns     | deassertion between SPI communications.                                        |
-| t S         | 0.3 × t SCLK |              | ns     | SCLK low pulse width (space).                                                  |
-| t M         | 0.3 × t SCLK |              | ns     | SCLK high pulse width (mark).                                                  |
-| t SETUP     | 5            |              | ns     | SDI valid before SCLK rising edge.                                             |
-| t HOLD      | 5            |              | ns     | SDI valid after SCLK rising edge.                                              |
-| t SDO       |              | 40           | ns     | SCLK falling edge to SDO/SDIO output transition.                               |
-| t R 4       |              | 20           | ns     | SDO/SDIO output high to output low transition.                                 |
-| t F 4       |              | 20           | ns     | SDO/SDIO output low to output high transition.                                 |
+| Parameter | Limit 1, 2 | Limit 1, 2 | Unit | Description 3 |
+| - | - | - | - | - |
+| Parameter | Min | Max | Unit | Description 3 |
+| f SCLK |  | 5 | MHz | SPI clock frequency. |
+| t SCLK | 200 |  | ns | 1/(SPI clock frequency) mark-space ratio for the SCLK input is 40/60 to 60/40. |
+| t DELAY | 5 |  | ns | falling edge to SCLK falling edge . |
+| t QUIET | 5 |  | ns | SCLK rising edge to rising edge. |
+| t DIS |  | 10 | ns | rising edge to SDO disabled. |
+| t CS,DIS | 150 |  | ns | deassertion between SPI communications. |
+| t S | 0.3 × t SCLK |  | ns | SCLK low pulse width (space). |
+| t M | 0.3 × t SCLK |  | ns | SCLK high pulse width (mark). |
+| t SETUP | 5 |  | ns | SDI valid before SCLK rising edge. |
+| t HOLD | 5 |  | ns | SDI valid after SCLK rising edge. |
+| t SDO |  | 40 | ns | SCLK falling edge to SDO/SDIO output transition. |
+| t R 4 |  | 20 | ns | SDO/SDIO output high to output low transition. |
+| t F 4 |  | 20 | ns | SDO/SDIO output low to output high transition. |
 
 1 Limits based on characterization results, characterized with f SCLK = 5 MHz and bus load capacitance of 100 pF; not production tested.
 
@@ -493,19 +493,19 @@ proper I 2 C operation. Refer to the UM10204 I 2 C-Bus Specification and User Ma
 
 Table 11. I 2 C Digital Input/Output
 
-|                                  |                                | Limit 1        | Limit 1        |      |
-|----------------------------------|--------------------------------|----------------|----------------|------|
-| Parameter                        | Test Conditions                | Min            | Max            | Unit |
-| Digital Input                    |                                |                |                |      |
-| Low Level Input Voltage (V IL )  |                                |                | 0.3 × V DD I/O | V    |
-| High Level Input Voltage (V IH ) |                                | 0.7 × V DD I/O |                | V    |
-| Low Level Input Current (I IL )  | V IN = V DD I/O                |                | 0.1            | µA   |
-| High Level Input Current (I IH ) | V IN = 0 V                     | -0.1           |                | µA   |
-| Digital Output                   |                                |                |                |      |
-| Low Level Output Voltage (V OL ) | V DD I/O < 2 V, I OL = 3 mA mA |                | 0.2 × V DD I/O | V    |
-| )                                | V DD I/O ≥ 2 V, I OL = 3       |                | 400            | mV   |
-| Low Level Output Current (I OL   | V OL = V OL, max               | 3              |                | mA   |
-| Pin Capacitance                  | f IN = 1 MHz, V IN = 2.5 V     |                | 8              | pF   |
+|  |  | Limit 1 | Limit 1 |  |
+| - | - | - | - | - |
+| Parameter | Test Conditions | Min | Max | Unit |
+| Digital Input |  |  |  |  |
+| Low Level Input Voltage (V IL ) |  |  | 0.3 × V DD I/O | V |
+| High Level Input Voltage (V IH ) |  | 0.7 × V DD I/O |  | V |
+| Low Level Input Current (I IL ) | V IN = V DD I/O |  | 0.1 | µA |
+| High Level Input Current (I IH ) | V IN = 0 V | -0.1 |  | µA |
+| Digital Output |  |  |  |  |
+| Low Level Output Voltage (V OL ) | V DD I/O < 2 V, I OL = 3 mA mA |  | 0.2 × V DD I/O | V |
+| ) | V DD I/O ≥ 2 V, I OL = 3 |  | 400 | mV |
+| Low Level Output Current (I OL | V OL = V OL, max | 3 |  | mA |
+| Pin Capacitance | f IN = 1 MHz, V IN = 2.5 V |  | 8 | pF |
 
 1 Limits based on characterization results; not production tested.
 
@@ -513,23 +513,23 @@ Figure 29. I 2 C Device Addressing
 
 Table 12. I 2 C Timing (T A = 25°C, V S = V DD I/O = 3.3 V)
 
-| Parameter      | Limit                               | Limit               | Unit                                    | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-|----------------|-------------------------------------|---------------------|-----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Parameter      | Min                                 | Max                 | Unit                                    | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| f SCL t 1      | 2.5 0.6 1.3 0.6 100 0 0.6 0.6 1.3 0 | 400 0.9 300 250 300 | kHz µs µs µs µs ns µs µs µs µs ns ns ns | SCL clock frequency SCL cycle time t HIGH , SCL high time t LOW , SCL low time t HD, STA , start/repeated start condition hold time t SU, DAT , data setup time t HD, DAT , data hold time t SU, STA , setup time for repeated start t SU, STO , stop condition setup time t BUF , bus-free time between a stop condition and a start condition t R , rise time of both SCL and SDA when receiving t R , rise time of both SCL and SDA when receiving or transmitting |
-| t 2            |                                     |                     |                                         |                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| t 3            |                                     |                     |                                         |                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| t 4            |                                     |                     |                                         |                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| t 5            |                                     |                     |                                         |                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| t 6 3, 4, 5, 6 |                                     |                     |                                         |                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| t 7            |                                     |                     |                                         |                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| t 8            |                                     |                     |                                         |                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| t 9            |                                     |                     |                                         |                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| t 10           |                                     |                     |                                         |                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| t 11           |                                     |                     |                                         | t F , fall time of SDA when receiving                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-|                |                                     |                     | ns                                      | t F , fall time of both SCL and SDA when transmitting                                                                                                                                                                                                                                                                                                                                                                                                                 |
-|                | 20 + 0.1 C b 7                      |                     | ns                                      | t F , fall time of both SCL and SDA when transmitting or receiving                                                                                                                                                                                                                                                                                                                                                                                                    |
-| C b            |                                     | 400                 | pF                                      | Capacitive load for each bus line                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| Parameter | Limit | Limit | Unit | Description |
+| - | - | - | - | - |
+| Parameter | Min | Max | Unit | Description |
+| f SCL t 1 | 2.5 0.6 1.3 0.6 100 0 0.6 0.6 1.3 0 | 400 0.9 300 250 300 | kHz µs µs µs µs ns µs µs µs µs ns ns ns | SCL clock frequency SCL cycle time t HIGH , SCL high time t LOW , SCL low time t HD, STA , start/repeated start condition hold time t SU, DAT , data setup time t HD, DAT , data hold time t SU, STA , setup time for repeated start t SU, STO , stop condition setup time t BUF , bus-free time between a stop condition and a start condition t R , rise time of both SCL and SDA when receiving t R , rise time of both SCL and SDA when receiving or transmitting |
+| t 2 |  |  |  |  |
+| t 3 |  |  |  |  |
+| t 4 |  |  |  |  |
+| t 5 |  |  |  |  |
+| t 6 3, 4, 5, 6 |  |  |  |  |
+| t 7 |  |  |  |  |
+| t 8 |  |  |  |  |
+| t 9 |  |  |  |  |
+| t 10 |  |  |  |  |
+| t 11 |  |  |  | t F , fall time of SDA when receiving |
+|  |  |  | ns | t F , fall time of both SCL and SDA when transmitting |
+|  | 20 + 0.1 C b 7 |  | ns | t F , fall time of both SCL and SDA when transmitting or receiving |
+| C b |  | 400 | pF | Capacitive load for each bus line |
 
 ## SERIAL COMMUNICATIONS
 
@@ -577,18 +577,18 @@ The interrupt functions are latched and cleared by either reading the data regis
 
 Table 13. Interrupt Pin Digital Output
 
-|                                   |                            | Limit 1        | Limit 1        |      |
-|-----------------------------------|----------------------------|----------------|----------------|------|
-| Parameter                         | Test Conditions            | Min            | Max            | Unit |
-| Digital Output                    |                            |                |                |      |
-| Low Level Output Voltage (V OL )  | I OL = 300 µA              |                | 0.2 × V DD I/O | V    |
-| High Level Output Voltage (V OH ) | I OH = -150 µA             | 0.8 × V DD I/O |                | V    |
-| Low Level Output Current (I OL )  | V OL = V OL, max           | 300            |                | µA   |
-| High Level Output Current (I OH ) | V OH = V OH, min           |                | -150           | µA   |
-| Pin Capacitance                   | f IN = 1 MHz, V IN = 2.5 V |                | 8              | pF   |
-| Rise/Fall Time                    |                            |                |                |      |
-| Rise Time (t R ) 2                | C LOAD = 150 pF            |                | 210            | ns   |
-| Fall Time (t F ) 3                | C LOAD = 150 pF            |                | 150            | ns   |
+|  |  | Limit 1 | Limit 1 |  |
+| - | - | - | - | - |
+| Parameter | Test Conditions | Min | Max | Unit |
+| Digital Output |  |  |  |  |
+| Low Level Output Voltage (V OL ) | I OL = 300 µA |  | 0.2 × V DD I/O | V |
+| High Level Output Voltage (V OH ) | I OH = -150 µA | 0.8 × V DD I/O |  | V |
+| Low Level Output Current (I OL ) | V OL = V OL, max | 300 |  | µA |
+| High Level Output Current (I OH ) | V OH = V OH, min |  | -150 | µA |
+| Pin Capacitance | f IN = 1 MHz, V IN = 2.5 V |  | 8 | pF |
+| Rise/Fall Time |  |  |  |  |
+| Rise Time (t R ) 2 | C LOAD = 150 pF |  | 210 | ns |
+| Fall Time (t F ) 3 | C LOAD = 150 pF |  | 150 | ns |
 
 - 1 Limits based on characterization results, not production tested.
 - 2 Rise time is measured as the transition time from V OL, max to V OH, min of the interrupt pin.
@@ -636,95 +636,95 @@ Figure 31. Self-Test Output Change Limits vs. Supply Voltage
 
 Table 14. Self-Test Output Scale Factors for Different Supply Voltages, V S
 
-| Supply Voltage, V S   |   X-, Y-Axes |   Z-Axis |
-|-----------------------|--------------|----------|
-| 2.00 V                |         0.64 |      0.8 |
+| Supply Voltage, V S | X-, Y-Axes | Z-Axis |
+| - | - | - |
+| 2.00 V | 0.64 | 0.8 |
 
 Table 14. Self-Test Output Scale Factors for Different Supply Voltages, V S
 
-| Supply Voltage, V S   |   X-, Y-Axes |   Z-Axis |
-|-----------------------|--------------|----------|
-| 2.50 V                |         1.00 |     1.00 |
-| 3.00 V                |         1.77 |     1.47 |
-| 3.30 V                |         2.11 |     1.69 |
+| Supply Voltage, V S | X-, Y-Axes | Z-Axis |
+| - | - | - |
+| 2.50 V | 1.00 | 1.00 |
+| 3.00 V | 1.77 | 1.47 |
+| 3.30 V | 2.11 | 1.69 |
 
 Table 15. Self-Test Output in LSB for ±1.5 g, 10-Bit or Full Resolution (T A = 25°C, V S = V DD I/O = 2.5 V)
 
-| Axis   |   Min |   Max | Unit   |
-|--------|-------|-------|--------|
-| X      |    65 |   725 | LSB    |
-| Y      |  -725 |   -65 | LSB    |
-| Z      |   100 |  1175 | LSB    |
+| Axis | Min | Max | Unit |
+| - | - | - | - |
+| X | 65 | 725 | LSB |
+| Y | -725 | -65 | LSB |
+| Z | 100 | 1175 | LSB |
 
 Table 16. Self-Test Output in LSB for ±3 g, 10-Bit Resolution (T A = 25°C, V S = VDD I/O = 2.5 V)
 
-| Axis   |   Min |   Max | Unit   |
-|--------|-------|-------|--------|
-| X      |    32 |   362 | LSB    |
-| Y      |  -362 |   -32 | LSB    |
-| Z      |    50 |   588 | LSB    |
+| Axis | Min | Max | Unit |
+| - | - | - | - |
+| X | 32 | 362 | LSB |
+| Y | -362 | -32 | LSB |
+| Z | 50 | 588 | LSB |
 
 Table 17. Self-Test Output in LSB for ±6 g, 10-Bit Resolution (T A = 25°C, V S = VDD I/O = 2.5 V)
 
-| Axis   |   Min |   Max | Unit   |
-|--------|-------|-------|--------|
-| X      |    16 |   181 | LSB    |
-| Y      |  -181 |   -16 | LSB    |
-| Z      |    25 |   294 | LSB    |
+| Axis | Min | Max | Unit |
+| - | - | - | - |
+| X | 16 | 181 | LSB |
+| Y | -181 | -16 | LSB |
+| Z | 25 | 294 | LSB |
 
 Table 18. Self-Test Output in LSB for ±12 g, 10-Bit Resolution (T A = 25°C, V S = VDD I/O = 2.5 V)
 
-| Axis   |   Min |   Max | Unit   |
-|--------|-------|-------|--------|
-| X      |     8 |    90 | LSB    |
-| Y      |   -90 |    -8 | LSB    |
-| Z      |    12 |   147 | LSB    |
+| Axis | Min | Max | Unit |
+| - | - | - | - |
+| X | 8 | 90 | LSB |
+| Y | -90 | -8 | LSB |
+| Z | 12 | 147 | LSB |
 
 ## REGISTER MAP
 
 Table 19. Register Map
 
-| Address      | Address   |               |      |             |                                                            |
-|--------------|-----------|---------------|------|-------------|------------------------------------------------------------|
-| Hex          | Dec       | Name          | Type | Reset Value | Description                                                |
-| 0x00         | 0         | DEVID         | R    | 11100101    | Device ID.                                                 |
-| 0x01 to 0x1D | 1 to 29   | Reserved      |      |             | Reserved. Do not access.                                   |
-| 0x1E         | 30        | OFSX          | R/W  | 00000000    | X-axis offset.                                             |
-| 0x1F         | 31        | OFSY          | R/W  | 00000000    | Y-axis offset.                                             |
-| 0x20         | 32        | OFSZ          | R/W  | 00000000    | Z-axis offset.                                             |
-| 0x21         | 33        | Reserved      |      |             | Reserved. Do not access.                                   |
-| 0x22         | 34        | Reserved      |      |             | Reserved. Do not access.                                   |
-| 0x23         | 35        | Reserved      |      |             | Reserved. Do not access.                                   |
-| 0x24         | 36        | THRESH_ACT    | R/W  | 00000000    | Activity threshold.                                        |
-| 0x25         | 37        | THRESH_INACT  | R/W  | 00000000    | Inactivity threshold.                                      |
-| 0x26         | 38        | TIME_INACT    | R/W  | 00000000    | Inactivity time.                                           |
-| 0x27         | 39        | ACT_INACT_CTL | R/W  | 00000000    | Axis enable control for activity and inactivity detection. |
-| 0x28         | 40        | Reserved      |      |             | Reserved. Do not access.                                   |
-| 0x29         | 41        | Reserved      |      |             | Reserved. Do not access.                                   |
-| 0x2A         | 42        | Reserved      |      |             | Reserved. Do not access.                                   |
-| 0x2B         | 43        | Reserved      |      |             | Reserved. Do not access.                                   |
-| 0x2C         | 44        | BW_RATE       | R/W  | 00001010    | Data rate and power mode control.                          |
-| 0x2D         | 45        | POWER_CTL     | R/W  | 00000000    | Power-saving features control.                             |
-| 0x2E         | 46        | INT_ENABLE    | R/W  | 00000000    | Interrupt enable control.                                  |
-| 0x2F         | 47        | INT_MAP       | R/W  | 00000000    | Interrupt mapping control.                                 |
-| 0x30         | 48        | INT_SOURCE    | R    | 00000010    | Source of interrupts.                                      |
-| 0x31         | 49        | DATA_FORMAT   | R/W  | 00000000    | Data format control.                                       |
-| 0x32         | 50        | DATAX0        | R    | 00000000    | X-Axis Data 0.                                             |
-| 0x33         | 51        | DATAX1        | R    | 00000000    | X-Axis Data 1.                                             |
-| 0x34         | 52        | DATAY0        | R    | 00000000    | Y-Axis Data 0.                                             |
-| 0x35         | 53        | DATAY1        | R    | 00000000    | Y-Axis Data 1.                                             |
-| 0x36         | 54        | DATAZ0        | R    | 00000000    | Z-Axis Data 0.                                             |
-| 0x37         | 55        | DATAZ1        | R    | 00000000    | Z-Axis Data 1.                                             |
-| 0x38         | 56        | FIFO_CTL      | R/W  | 00000000    | FIFO control.                                              |
-| 0x39         | 57        | FIFO_STATUS   | R    | 00000000    | FIFO status.                                               |
+| Address | Address |  |  |  |  |
+| - | - | - | - | - | - |
+| Hex | Dec | Name | Type | Reset Value | Description |
+| 0x00 | 0 | DEVID | R | 11100101 | Device ID. |
+| 0x01 to 0x1D | 1 to 29 | Reserved |  |  | Reserved. Do not access. |
+| 0x1E | 30 | OFSX | R/W | 00000000 | X-axis offset. |
+| 0x1F | 31 | OFSY | R/W | 00000000 | Y-axis offset. |
+| 0x20 | 32 | OFSZ | R/W | 00000000 | Z-axis offset. |
+| 0x21 | 33 | Reserved |  |  | Reserved. Do not access. |
+| 0x22 | 34 | Reserved |  |  | Reserved. Do not access. |
+| 0x23 | 35 | Reserved |  |  | Reserved. Do not access. |
+| 0x24 | 36 | THRESH_ACT | R/W | 00000000 | Activity threshold. |
+| 0x25 | 37 | THRESH_INACT | R/W | 00000000 | Inactivity threshold. |
+| 0x26 | 38 | TIME_INACT | R/W | 00000000 | Inactivity time. |
+| 0x27 | 39 | ACT_INACT_CTL | R/W | 00000000 | Axis enable control for activity and inactivity detection. |
+| 0x28 | 40 | Reserved |  |  | Reserved. Do not access. |
+| 0x29 | 41 | Reserved |  |  | Reserved. Do not access. |
+| 0x2A | 42 | Reserved |  |  | Reserved. Do not access. |
+| 0x2B | 43 | Reserved |  |  | Reserved. Do not access. |
+| 0x2C | 44 | BW_RATE | R/W | 00001010 | Data rate and power mode control. |
+| 0x2D | 45 | POWER_CTL | R/W | 00000000 | Power-saving features control. |
+| 0x2E | 46 | INT_ENABLE | R/W | 00000000 | Interrupt enable control. |
+| 0x2F | 47 | INT_MAP | R/W | 00000000 | Interrupt mapping control. |
+| 0x30 | 48 | INT_SOURCE | R | 00000010 | Source of interrupts. |
+| 0x31 | 49 | DATA_FORMAT | R/W | 00000000 | Data format control. |
+| 0x32 | 50 | DATAX0 | R | 00000000 | X-Axis Data 0. |
+| 0x33 | 51 | DATAX1 | R | 00000000 | X-Axis Data 1. |
+| 0x34 | 52 | DATAY0 | R | 00000000 | Y-Axis Data 0. |
+| 0x35 | 53 | DATAY1 | R | 00000000 | Y-Axis Data 1. |
+| 0x36 | 54 | DATAZ0 | R | 00000000 | Z-Axis Data 0. |
+| 0x37 | 55 | DATAZ1 | R | 00000000 | Z-Axis Data 1. |
+| 0x38 | 56 | FIFO_CTL | R/W | 00000000 | FIFO control. |
+| 0x39 | 57 | FIFO_STATUS | R | 00000000 | FIFO status. |
 
 ## REGISTER DEFINITIONS
 
 ## Register 0x00-DEVID (Read Only)
 
-| Table 20. Register 0x00 D7 D6   |   D5 |   D4 |   D3 |   D2 |   D1 |   D0 |
-|---------------------------------|------|------|------|------|------|------|
-| 1 1                             |    1 |    0 |    0 |    1 |    0 |    1 |
+| Table 20. Register 0x00 D7 D6 | D5 | D4 | D3 | D2 | D1 | D0 |
+| - | - | - | - | - | - | - |
+| 1 1 | 1 | 0 | 0 | 1 | 0 | 1 |
 
 The DEVID register holds a fixed device ID code of 0xE5.
 
@@ -750,12 +750,12 @@ The TIME\_INACT register is eight bits and contains an unsigned time value repre
 
 Table 21. Register 0x27-Bits[D7:D4]
 
-| D7                                  | D6                                  | D5                                  | D4                                  |
-|-------------------------------------|-------------------------------------|-------------------------------------|-------------------------------------|
-| ACT ac/dc                           | ACT_X enable                        | ACT_Y enable                        | ACT_Z enable                        |
+| D7 | D6 | D5 | D4 |
+| - | - | - | - |
+| ACT ac/dc | ACT_X enable | ACT_Y enable | ACT_Z enable |
 | Table 22. Register 0x27-Bits[D3:D0] | Table 22. Register 0x27-Bits[D3:D0] | Table 22. Register 0x27-Bits[D3:D0] | Table 22. Register 0x27-Bits[D3:D0] |
-| D3                                  | D2                                  | D1                                  | D0                                  |
-| INACT ac/dc                         | INACT_X enable                      | INACT_Y enable                      | INACT_Z enable                      |
+| D3 | D2 | D1 | D0 |
+| INACT ac/dc | INACT_X enable | INACT_Y enable | INACT_Z enable |
 
 ## ACT AC/DC and INACT AC/DC Bits
 
@@ -775,9 +775,9 @@ A setting of 1 enables x-, y-, or z-axis participation in detecting activity or 
 
 Table 23. Register 0x2C
 
-|   D7 |   D6 |   D5 | D4        | D3   | D2   | D1   |
-|------|------|------|-----------|------|------|------|
-|    0 |    0 |    0 | LOW_POWER |      | Rate |      |
+| D7 | D6 | D5 | D4 | D3 | D2 | D1 |
+| - | - | - | - | - | - | - |
+| 0 | 0 | 0 | LOW_POWER |  | Rate |  |
 
 ## LOW\_POWER Bit
 
@@ -791,9 +791,9 @@ These bits select the device bandwidth and output data rate (see Table 7 and Tab
 
 Table 24. Register 0x2D
 
-|   D7 |   D6 | D5   | D4         | D3      | D2    | D1 D0   |
-|------|------|------|------------|---------|-------|---------|
-|    0 |    0 | Link | AUTO_SLEEP | Measure | Sleep | Wake-up |
+| D7 | D6 | D5 | D4 | D3 | D2 | D1 D0 |
+| - | - | - | - | - | - | - |
+| 0 | 0 | Link | AUTO_SLEEP | Measure | Sleep | Wake-up |
 
 ## Link Bit
 
@@ -829,56 +829,56 @@ These bits control the frequency of readings in sleep mode as described in Table
 
 Table 25. Frequency of Readings in Sleep Mode
 
-|    | Setting   |                |
-|----|-----------|----------------|
-| D1 | D0        | Frequency (Hz) |
-| 0  | 0         | 8              |
-| 0  | 1         | 4              |
-| 1  | 0         | 2              |
-| 1  | 1         | 1              |
+|  | Setting |  |
+| - | - | - |
+| D1 | D0 | Frequency (Hz) |
+| 0 | 0 | 8 |
+| 0 | 1 | 4 |
+| 1 | 0 | 2 |
+| 1 | 1 | 1 |
 
 ## Register 0x2E-INT\_ENABLE (Read/Write)
 
-| Table 26. Register 0x2E-Bits[D7:D4]   | Table 26. Register 0x2E-Bits[D7:D4]   | Table 26. Register 0x2E-Bits[D7:D4]   | Table 26. Register 0x2E-Bits[D7:D4]   |
-|---------------------------------------|---------------------------------------|---------------------------------------|---------------------------------------|
-| D7                                    | D6                                    | D5                                    | D4                                    |
-| DATA_READY                            | N/A                                   | N/A                                   | Activity                              |
-| Table 27. Register 0x2E-Bits[D3:D0]   | Table 27. Register 0x2E-Bits[D3:D0]   | Table 27. Register 0x2E-Bits[D3:D0]   | Table 27. Register 0x2E-Bits[D3:D0]   |
-| D3                                    | D2                                    | D1                                    | D0                                    |
-| Inactivity                            | N/A                                   | Watermark                             | Overrun                               |
+| Table 26. Register 0x2E-Bits[D7:D4] | Table 26. Register 0x2E-Bits[D7:D4] | Table 26. Register 0x2E-Bits[D7:D4] | Table 26. Register 0x2E-Bits[D7:D4] |
+| - | - | - | - |
+| D7 | D6 | D5 | D4 |
+| DATA_READY | N/A | N/A | Activity |
+| Table 27. Register 0x2E-Bits[D3:D0] | Table 27. Register 0x2E-Bits[D3:D0] | Table 27. Register 0x2E-Bits[D3:D0] | Table 27. Register 0x2E-Bits[D3:D0] |
+| D3 | D2 | D1 | D0 |
+| Inactivity | N/A | Watermark | Overrun |
 
 Setting bits in this register to a value of 1 enables their respective functions to generate interrupts, whereas a value of 0 prevents the functions from generating interrupts. The DATA\_READY, watermark, and overrun bits enable only the interrupt output; the functions are always enabled. It is recommended that interrupts be configured before enabling their outputs.
 
 ## Register 0x2F-INT\_MAP (Read/Write)
 
-| Table 28. Register 0x2F-Bits[D7:D4]   | Table 28. Register 0x2F-Bits[D7:D4]   | Table 28. Register 0x2F-Bits[D7:D4]   | Table 28. Register 0x2F-Bits[D7:D4]   |
-|---------------------------------------|---------------------------------------|---------------------------------------|---------------------------------------|
-| D7                                    | D6                                    | D5                                    | D4                                    |
-| DATA_READY                            | N/A                                   | N/A                                   | Activity                              |
-| Table 29. Register 0x2F-Bits[D3:D0]   | Table 29. Register 0x2F-Bits[D3:D0]   | Table 29. Register 0x2F-Bits[D3:D0]   | Table 29. Register 0x2F-Bits[D3:D0]   |
-| D3                                    | D2                                    | D1                                    | D0                                    |
-| Inactivity                            | N/A                                   | Watermark                             | Overrun                               |
+| Table 28. Register 0x2F-Bits[D7:D4] | Table 28. Register 0x2F-Bits[D7:D4] | Table 28. Register 0x2F-Bits[D7:D4] | Table 28. Register 0x2F-Bits[D7:D4] |
+| - | - | - | - |
+| D7 | D6 | D5 | D4 |
+| DATA_READY | N/A | N/A | Activity |
+| Table 29. Register 0x2F-Bits[D3:D0] | Table 29. Register 0x2F-Bits[D3:D0] | Table 29. Register 0x2F-Bits[D3:D0] | Table 29. Register 0x2F-Bits[D3:D0] |
+| D3 | D2 | D1 | D0 |
+| Inactivity | N/A | Watermark | Overrun |
 
 Any bits set to 0 in this register send their respective interrupts to the INT1 pin, whereas bits set to 1 send their respective interrupts to the INT2 pin. All selected interrupts for a given pin are OR'ed.
 
 ## Register 0x30-INT\_SOURCE (Read Only)
 
-| Table 30. Register 0x30-Bits[D7:D4]   | Table 30. Register 0x30-Bits[D7:D4]   | Table 30. Register 0x30-Bits[D7:D4]   | Table 30. Register 0x30-Bits[D7:D4]   |
-|---------------------------------------|---------------------------------------|---------------------------------------|---------------------------------------|
-| D7                                    | D6                                    | D5                                    | D4                                    |
-| DATA_READY                            | N/A                                   | N/A                                   | Activity                              |
-| Table 31. Register 0x30-Bits[D3:D0]   | Table 31. Register 0x30-Bits[D3:D0]   | Table 31. Register 0x30-Bits[D3:D0]   | Table 31. Register 0x30-Bits[D3:D0]   |
-| D3                                    | D2                                    | D1                                    | D0                                    |
-| Inactivity                            | N/A                                   | Watermark                             | Overrun                               |
+| Table 30. Register 0x30-Bits[D7:D4] | Table 30. Register 0x30-Bits[D7:D4] | Table 30. Register 0x30-Bits[D7:D4] | Table 30. Register 0x30-Bits[D7:D4] |
+| - | - | - | - |
+| D7 | D6 | D5 | D4 |
+| DATA_READY | N/A | N/A | Activity |
+| Table 31. Register 0x30-Bits[D3:D0] | Table 31. Register 0x30-Bits[D3:D0] | Table 31. Register 0x30-Bits[D3:D0] | Table 31. Register 0x30-Bits[D3:D0] |
+| D3 | D2 | D1 | D0 |
+| Inactivity | N/A | Watermark | Overrun |
 
 Bits set to 1 in this register indicate that their respective functions have triggered an event, whereas a value of 0 indicates that the corresponding event has not occurred. The DATA\_READY, watermark, and overrun bits are always set if the corresponding events occur, regardless of the INT\_ENABLE register settings, and are cleared by reading data from the DATAX, DATAY, and DATAZ registers. The DATA\_READY and watermark bits may require multiple reads, as indicated in the FIFO mode descriptions in the FIFO section. Other bits, and the corresponding interrupts, are cleared by reading the INT\_SOURCE register.
 
 ## Register 0x31-DATA\_FORMAT (Read/Write)
 
-| Table 32. Register 0x31   | Table 32. Register 0x31   | Table 32. Register 0x31   | Table 32. Register 0x31   | Table 32. Register 0x31   | Table 32. Register 0x31   | Table 32. Register 0x31   |
-|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|
-| D7                        | D6                        | D5                        | D4                        | D3                        | D2                        | D0                        |
-| SELF_TEST                 | SPI                       | INT_INVERT                | 0                         | FULL_RES                  | Justify                   | Range                     |
+| Table 32. Register 0x31 | Table 32. Register 0x31 | Table 32. Register 0x31 | Table 32. Register 0x31 | Table 32. Register 0x31 | Table 32. Register 0x31 | Table 32. Register 0x31 |
+| - | - | - | - | - | - | - |
+| D7 | D6 | D5 | D4 | D3 | D2 | D0 |
+| SELF_TEST | SPI | INT_INVERT | 0 | FULL_RES | Justify | Range |
 
 The DATA\_FORMAT register controls the presentation of data to Register 0x32 through Register 0x37. All data, except that for the ±12 g range, must be clipped to avoid rollover.
 
@@ -910,12 +910,12 @@ These bits set the g range as described in Table 33.
 
 ## Table 33. g Range Setting
 
-|    |   Setting D0 | g Range   |
-|----|--------------|-----------|
-|  0 |            0 | ±1.5 g    |
-|  0 |            1 | ±3 g      |
-|  1 |            0 | ±6 g      |
-|  1 |            1 | ±12 g     |
+|  | Setting D0 | g Range |
+| - | - | - |
+| 0 | 0 | ±1.5 g |
+| 0 | 1 | ±3 g |
+| 1 | 0 | ±6 g |
+| 1 | 1 | ±12 g |
 
 ## Register 0x32 to Register 0x37-DATAX0, DATAX1, DATAY0, DATAY1, DATAZ0, DATAZ1 (Read Only)
 
@@ -927,22 +927,22 @@ The output data is twos complement, with DATAx0 as the least significant byte an
 
 ## Table 34. Register 0x38
 
-| D7 D6     | D5      | D4   | D3   | D2      | D1   | D0   |
-|-----------|---------|------|------|---------|------|------|
-| FIFO_MODE | Trigger |      |      | Samples |      |      |
+| D7 D6 | D5 | D4 | D3 | D2 | D1 | D0 |
+| - | - | - | - | - | - | - |
+| FIFO_MODE | Trigger |  |  | Samples |  |  |
 
 ## FIFO\_MODE Bits
 
 These bits set the FIFO mode, as described in Table 35.
 
-| Table 35. FIFO Modes   | Table 35. FIFO Modes   | Table 35. FIFO Modes   | Table 35. FIFO Modes                                                                                                                                                                          |
-|------------------------|------------------------|------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Setting                | Setting                | Setting                |                                                                                                                                                                                               |
-| D7                     | D6                     | Mode                   | Function                                                                                                                                                                                      |
-| 0                      | 0                      | Bypass                 | FIFO is bypassed.                                                                                                                                                                             |
-| 0                      | 1                      | FIFO                   | FIFO collects up to 32 values and then stops collecting data, collecting new data only when FIFO is not full.                                                                                 |
-| 1                      | 0                      | Stream                 | FIFO holds the last 32 data values. When FIFO is full, the oldest data is overwritten with newer data.                                                                                        |
-| 1                      | 1                      | Trigger                | When triggered by the trigger bit, FIFO holds the last data samples before the trigger event and then continues to collect data until full. New data is collected only when FIFO is not full. |
+| Table 35. FIFO Modes | Table 35. FIFO Modes | Table 35. FIFO Modes | Table 35. FIFO Modes |
+| - | - | - | - |
+| Setting | Setting | Setting |  |
+| D7 | D6 | Mode | Function |
+| 0 | 0 | Bypass | FIFO is bypassed. |
+| 0 | 1 | FIFO | FIFO collects up to 32 values and then stops collecting data, collecting new data only when FIFO is not full. |
+| 1 | 0 | Stream | FIFO holds the last 32 data values. When FIFO is full, the oldest data is overwritten with newer data. |
+| 1 | 1 | Trigger | When triggered by the trigger bit, FIFO holds the last data samples before the trigger event and then continues to collect data until full. New data is collected only when FIFO is not full. |
 
 ## Trigger Bit
 
@@ -954,19 +954,19 @@ The function of the samples bits depends on the FIFO mode selected (see Table 36
 
 ## Table 36. Samples Bits Functions
 
-| FIFO Mode   | Samples Bits Function                                                                   |
-|-------------|-----------------------------------------------------------------------------------------|
-| Bypass      | None.                                                                                   |
-| FIFO        | Specifies how many FIFO entries are needed to trigger a watermark interrupt.            |
-| Stream      | Specifies how many FIFO entries are needed to trigger a watermark interrupt.            |
-| Trigger     | Specifies how many FIFO samples are retained in the FIFO buffer before a trigger event. |
+| FIFO Mode | Samples Bits Function |
+| - | - |
+| Bypass | None. |
+| FIFO | Specifies how many FIFO entries are needed to trigger a watermark interrupt. |
+| Stream | Specifies how many FIFO entries are needed to trigger a watermark interrupt. |
+| Trigger | Specifies how many FIFO samples are retained in the FIFO buffer before a trigger event. |
 
 ## Register 0x39-FIFO\_STATUS (Read Only)
 
-| Table 37. Register 0x39   | Table 37. Register 0x39   | Table 37. Register 0x39   | Table 37. Register 0x39   | Table 37. Register 0x39   | Table 37. Register 0x39   | Table 37. Register 0x39   | Table 37. Register 0x39   |
-|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|
-| D7                        | D6                        | D5                        | D4                        | D3                        | D2                        | D1                        | D0                        |
-| FIFO_TRIG                 | 0                         |                           |                           |                           | Entries                   |                           |                           |
+| Table 37. Register 0x39 | Table 37. Register 0x39 | Table 37. Register 0x39 | Table 37. Register 0x39 | Table 37. Register 0x39 | Table 37. Register 0x39 | Table 37. Register 0x39 | Table 37. Register 0x39 |
+| - | - | - | - | - | - | - | - |
+| D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 |
+| FIFO_TRIG | 0 |  |  |  | Entries |  |  |
 
 ## FIFO\_TRIG Bit
 
@@ -1092,17 +1092,17 @@ Figure 39. Output Response vs. Orientation to Gravity
 
 ## ORDERING GUIDE
 
-| Model 1, 2      | Temperature Range   | Package Description                      | Packing Quantity   | Package Option   |
-|-----------------|---------------------|------------------------------------------|--------------------|------------------|
-| ADXL312ACPZ     | -40°C to +105°C     | 32-Lead LFCSP (5mm x 5mm x 1.55mm w/ EP) |                    | CP-32-17         |
-| ADXL312ACPZ-RL  | -40°C to +105°C     | 32-Lead LFCSP (5mm x 5mm x 1.55mm w/ EP) | Reel, 4000         | CP-32-17         |
-| ADXL312WACPZ    | -40°C to +105°C     | 32-Lead LFCSP (5mm x 5mm x 1.55mm w/ EP) |                    | CP-32-17         |
-| ADXL312WACPZ-RL | -40°C to +105°C     | 32-Lead LFCSP (5mm x 5mm x 1.55mm w/ EP) | Reel, 4000         | CP-32-17         |
+| Model 1, 2 | Temperature Range | Package Description | Packing Quantity | Package Option |
+| - | - | - | - | - |
+| ADXL312ACPZ | -40°C to +105°C | 32-Lead LFCSP (5mm x 5mm x 1.55mm w/ EP) |  | CP-32-17 |
+| ADXL312ACPZ-RL | -40°C to +105°C | 32-Lead LFCSP (5mm x 5mm x 1.55mm w/ EP) | Reel, 4000 | CP-32-17 |
+| ADXL312WACPZ | -40°C to +105°C | 32-Lead LFCSP (5mm x 5mm x 1.55mm w/ EP) |  | CP-32-17 |
+| ADXL312WACPZ-RL | -40°C to +105°C | 32-Lead LFCSP (5mm x 5mm x 1.55mm w/ EP) | Reel, 4000 | CP-32-17 |
 
 ## EVALUATION BOARDS
 
-| Model 1       | Description      |
-|---------------|------------------|
+| Model 1 | Description |
+| - | - |
 | EVAL-ADXL312Z | Evaluation Board |
 
 Figure 40. 32-Lead Lead Frame Chip Scale Package [LFCSP] 5 mm × 5 mm Body and 1.45 mm Package Height (CP-32-17) Dimensions shown in millimeters

@@ -41,23 +41,23 @@ The HMC606 is a GaAs InGaP HBT MMIC Distributed Amplifier die which operates bet
 
 ## Electrical Specifications, T A = +25° C, Vcc1= Vcc2= 5V
 
-| Parameter                                |   Min. | Typ.   |   Max. |   Min. | Typ.    |   Max. | Units   |
-|------------------------------------------|--------|--------|--------|--------|---------|--------|---------|
-| Frequency Range                          |        | 2 - 12 |        |        | 12 - 18 |        | GHz     |
-| Gain                                     |     11 | 14.0   |        |     10 | 13      |        | dB      |
-| Gain Flatness                            |        | ±1.0   |        |        | ±1.0    |        | dB      |
-| Gain Variation Over Temperature          |        | 0.021  |        |        | 0.25    |        | dB/ °C  |
-| Noise Figure                             |        | 4.5    |        |        | 6.5     |        | dB      |
-| Input Return Loss                        |        | 20     |        |        | 22      |        | dB      |
-| Output Return Loss                       |        | 15     |        |        | 15      |        | dB      |
-| Output Power for 1 dB Compression (P1dB) |     12 | 15     |        |     10 | 13      |        | dBm     |
-| Saturated Output Power (Psat)            |        | 18     |        |        | 15      |        | dBm     |
-| Output Third Order Intercept (IP3)       |        | 27     |        |        | 22      |        | dBm     |
-| Phase Noise @100 Hz                      |        | -140   |        |        | -140    |        | dBc/Hz  |
-| Phase Noise @1kHz                        |        | -150   |        |        | -150    |        | dBc/Hz  |
-| Phase Noise @10 kHz                      |        | -160   |        |        | -160    |        | dBc/Hz  |
-| Phase Noise @1MHz                        |        | -170   |        |        | -170    |        | dBc/Hz  |
-| Supply Current                           |        | 64     |     95 |        | 64      |     95 | mA      |
+| Parameter | Min. | Typ. | Max. | Min. | Typ. | Max. | Units |
+| - | - | - | - | - | - | - | - |
+| Frequency Range |  | 2 - 12 |  |  | 12 - 18 |  | GHz |
+| Gain | 11 | 14.0 |  | 10 | 13 |  | dB |
+| Gain Flatness |  | ±1.0 |  |  | ±1.0 |  | dB |
+| Gain Variation Over Temperature |  | 0.021 |  |  | 0.25 |  | dB/ °C |
+| Noise Figure |  | 4.5 |  |  | 6.5 |  | dB |
+| Input Return Loss |  | 20 |  |  | 22 |  | dB |
+| Output Return Loss |  | 15 |  |  | 15 |  | dB |
+| Output Power for 1 dB Compression (P1dB) | 12 | 15 |  | 10 | 13 |  | dBm |
+| Saturated Output Power (Psat) |  | 18 |  |  | 15 |  | dBm |
+| Output Third Order Intercept (IP3) |  | 27 |  |  | 22 |  | dBm |
+| Phase Noise @100 Hz |  | -140 |  |  | -140 |  | dBc/Hz |
+| Phase Noise @1kHz |  | -150 |  |  | -150 |  | dBc/Hz |
+| Phase Noise @10 kHz |  | -160 |  |  | -160 |  | dBc/Hz |
+| Phase Noise @1MHz |  | -170 |  |  | -170 |  | dBc/Hz |
+| Supply Current |  | 64 | 95 |  | 64 | 95 | mA |
 
 Information  furnished  by  Analog  Devices  is  believed  to  be  accurate  and  reliable.  However,  no responsibility is assumed by Analog Devices for its use, nor for any infringements of patents or other rights of third parties that may result from its use. Specifications subject to change without notice. No license is granted by implication or otherwise under any patent or patent rights of Analog Devices. Trademarks and registered trademarks are the property of their respective owners.
 
@@ -139,14 +139,14 @@ v05.0221
 
 ## Absolute Maximum Ratings
 
-| Vdd1= Vdd2= 5V                                               | 7V             |
-|--------------------------------------------------------------|----------------|
-| RF Input Power (RFIN)                                        | +15 dBm        |
-| Channel Temperature                                          | 175 °C         |
-| Continuous Pdiss (T = 85 °C) (derate 14.6 mW/°C above 85 °C) | 1.32W          |
-| Thermal Resistance (channel to die bottom)                   | 68.37 °C/W     |
-| Storage Temperature                                          | -65 to +150 °C |
-| Operating Temperature                                        | -55 to +85 °C  |
+| Vdd1= Vdd2= 5V | 7V |
+| - | - |
+| RF Input Power (RFIN) | +15 dBm |
+| Channel Temperature | 175 °C |
+| Continuous Pdiss (T = 85 °C) (derate 14.6 mW/°C above 85 °C) | 1.32W |
+| Thermal Resistance (channel to die bottom) | 68.37 °C/W |
+| Storage Temperature | -65 to +150 °C |
+| Operating Temperature | -55 to +85 °C |
 
 ## Outline Drawing
 
@@ -154,9 +154,9 @@ v05.0221
 
 ## Die Packaging Information [1]
 
-| Standard        | Alternate   |
-|-----------------|-------------|
-| GP-1 (Gel Pack) | [2]         |
+| Standard | Alternate |
+| - | - |
+| GP-1 (Gel Pack) | [2] |
 
 [1] Refer to the 'Packaging Information' section for die packaging dimensions.
 
@@ -164,11 +164,11 @@ v05.0221
 
 ## Typical Supply Current vs. Vcc1, Vcc2
 
-|   Vcc1= Vcc2 (V) |   Icc1 + Icc2 (mA) |
-|------------------|--------------------|
-|             +4.5 |                 53 |
-|             +5.0 |                 64 |
-|             +5.5 |                 74 |
+| Vcc1= Vcc2 (V) | Icc1 + Icc2 (mA) |
+| - | - |
+| +4.5 | 53 |
+| +5.0 | 64 |
+| +5.5 | 74 |
 
 <!-- image -->
 
@@ -176,11 +176,11 @@ v05.0221
 
 ## Pad Descriptions
 
-| Pad Number   | Function   | Description                                    | Interface Schematic   |
-|--------------|------------|------------------------------------------------|-----------------------|
-| 1            | RFIN       | This Pad is AC coupled and matched to 50 Ohms. |                       |
-| 2, 4         | Vcc1, Vcc2 | Vcc1= Vcc2= 5V                                 |                       |
-| 3            | RFOUT      | This Pad is AC coupled and matched to 50 Ohms. |                       |
+| Pad Number | Function | Description | Interface Schematic |
+| - | - | - | - |
+| 1 | RFIN | This Pad is AC coupled and matched to 50 Ohms. |  |
+| 2, 4 | Vcc1, Vcc2 | Vcc1= Vcc2= 5V |  |
+| 3 | RFOUT | This Pad is AC coupled and matched to 50 Ohms. |  |
 
 ## Assembly Diagram
 

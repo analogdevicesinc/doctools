@@ -51,46 +51,46 @@ Evaluates: MAX5974C
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                         |
-|--------------------|-------|-------------------------------------------------------------------------------------|
-| C1, C6             |     2 | 1µF ±10%, 100V X7R ceramic capacitors (1210) AVX 12101C105KAT9A                     |
-| C2                 |     1 | 0.1µF ±10%, 100V X7R ceramic capacitor (0805) TDK C2012X7R2A104K                    |
-| C3                 |     1 | 0.056µF ±10%, 16V X7R ceramic capacitor (0402) Murata GRM155R61C563K                |
-| C4                 |     1 | 22µF ±10%, 25V X7R ceramic capacitor (1210) Murata GRM32ER61E226K                   |
-| C5                 |     1 | 0.047µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H473K                |
-| C7                 |     1 | 33µF ±20%, 63V aluminum electrolytic capacitor (8.3mm x 8.3mm) Panasonic EEE1JA330P |
-| C8, C9             |     2 | 100µF ±20%, 6.3V X5R ceramic capacitors (1210) TDK C3225X5R0J107M                   |
-| C10                |     1 | 22µF ±10%, 10V X7R ceramic capacitor (1210) Murata GRM32ER71A226K                   |
-| C11                |     0 | Not installed, ceramic capacitor (1210)                                             |
-| C12                |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K                  |
-| C13                |     1 | 0.1µF ±10%, 100V X7S ceramic capacitor (0603) TDK C1608X7S2A104K                    |
-| C14                |     1 | 0.01µF ±10%, 10V X5R ceramic capacitor (0402) Murata GRM155R61A103K                 |
-| C15                |     1 | 1µF ±10%, 10V X5R ceramic capacitor (0402) Murata GRM155R61A105K                    |
-| C16, C20, C23, C26 |     0 | Not installed ceramic capacitors (0402)                                             |
-| C17                |     1 | 4700pF ±10%, 250V X7R ceramic capacitor (1206) AVX 1206PC472KAT1A                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C6 | 2 | 1µF ±10%, 100V X7R ceramic capacitors (1210) AVX 12101C105KAT9A |
+| C2 | 1 | 0.1µF ±10%, 100V X7R ceramic capacitor (0805) TDK C2012X7R2A104K |
+| C3 | 1 | 0.056µF ±10%, 16V X7R ceramic capacitor (0402) Murata GRM155R61C563K |
+| C4 | 1 | 22µF ±10%, 25V X7R ceramic capacitor (1210) Murata GRM32ER61E226K |
+| C5 | 1 | 0.047µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H473K |
+| C7 | 1 | 33µF ±20%, 63V aluminum electrolytic capacitor (8.3mm x 8.3mm) Panasonic EEE1JA330P |
+| C8, C9 | 2 | 100µF ±20%, 6.3V X5R ceramic capacitors (1210) TDK C3225X5R0J107M |
+| C10 | 1 | 22µF ±10%, 10V X7R ceramic capacitor (1210) Murata GRM32ER71A226K |
+| C11 | 0 | Not installed, ceramic capacitor (1210) |
+| C12 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K |
+| C13 | 1 | 0.1µF ±10%, 100V X7S ceramic capacitor (0603) TDK C1608X7S2A104K |
+| C14 | 1 | 0.01µF ±10%, 10V X5R ceramic capacitor (0402) Murata GRM155R61A103K |
+| C15 | 1 | 1µF ±10%, 10V X5R ceramic capacitor (0402) Murata GRM155R61A105K |
+| C16, C20, C23, C26 | 0 | Not installed ceramic capacitors (0402) |
+| C17 | 1 | 4700pF ±10%, 250V X7R ceramic capacitor (1206) AVX 1206PC472KAT1A |
 
 Evaluates: MAX5974C
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                             |
-|-----------------|-------|-------------------------------------------------------------------------|
-| C18             |     1 | 2200pF ±20%, 250VAC X7R ceramic capacitor (2220) Murata GA355QR7GF222KW |
-| C19             |     1 | 6800pF ±10%, 25V X7R ceramic capacitor (0402) Murata GRM155R71E682K     |
-| C21             |     1 | 0.1µF ±10%, 16V ceramic capacitor (0402) Murata GRM155R71C104K          |
-| C22             |     1 | 1000pF ±10%, 1500V X7R ceramic capacitor (1210) AVX 1210SC102KATA       |
-| C24             |     1 | 330pF ±10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H331K      |
-| C25             |     1 | 0.015µF ±10%, 25V ceramic capacitor (0402) TDK C1005X7R1E153K           |
-| D1, D2          |     2 | 200V, 1A bridge rectifier diodes (Mini-DIP) Diodes Inc. HD01-T          |
-| D3              |     1 | 600W, 58V TVS diode (SMB) Diode Inc. SMBJ58A                            |
-| D4, D5, D8, D10 |     4 | 100mA, 80V diodes (SOD323) Diodes Inc. 1N4148WS                         |
-| D6              |     1 | 22V zener diode (SOD123) Fairchild MMSZ5251B                            |
-| D7              |     1 | 100V, 2A Schottky diode (SMB) Diodes Inc. B2100-13-F                    |
-| D9, D11         |     2 | 200mA, 200V diodes (S-Mini2) Panasonic DA2J108                          |
-| J1              |     1 | Modular side-entry, 8-position jack assembly                            |
-| L1              |     1 | 3300µH, 0.024A inductor Coilcraft LPS4018-335ML                         |
-| L2              |     1 | 6.8µH, 8.5A inductor Pulse PG0702.682NL                                 |
-| L3              |     1 | 3.3µH, 2.6A inductor Cooper Bussmann SD53-3R3-R                         |
-| N1, N2          |     2 | 25V, 58A n-channel MOSFETs (PowerPak 8 SO) Infineon BSC050NE2LS         |
-| N4              |     1 | -150V, -0.42A p-channel transistor (6 SC70) Vishay Si1411DH             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C18 | 1 | 2200pF ±20%, 250VAC X7R ceramic capacitor (2220) Murata GA355QR7GF222KW |
+| C19 | 1 | 6800pF ±10%, 25V X7R ceramic capacitor (0402) Murata GRM155R71E682K |
+| C21 | 1 | 0.1µF ±10%, 16V ceramic capacitor (0402) Murata GRM155R71C104K |
+| C22 | 1 | 1000pF ±10%, 1500V X7R ceramic capacitor (1210) AVX 1210SC102KATA |
+| C24 | 1 | 330pF ±10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H331K |
+| C25 | 1 | 0.015µF ±10%, 25V ceramic capacitor (0402) TDK C1005X7R1E153K |
+| D1, D2 | 2 | 200V, 1A bridge rectifier diodes (Mini-DIP) Diodes Inc. HD01-T |
+| D3 | 1 | 600W, 58V TVS diode (SMB) Diode Inc. SMBJ58A |
+| D4, D5, D8, D10 | 4 | 100mA, 80V diodes (SOD323) Diodes Inc. 1N4148WS |
+| D6 | 1 | 22V zener diode (SOD123) Fairchild MMSZ5251B |
+| D7 | 1 | 100V, 2A Schottky diode (SMB) Diodes Inc. B2100-13-F |
+| D9, D11 | 2 | 200mA, 200V diodes (S-Mini2) Panasonic DA2J108 |
+| J1 | 1 | Modular side-entry, 8-position jack assembly |
+| L1 | 1 | 3300µH, 0.024A inductor Coilcraft LPS4018-335ML |
+| L2 | 1 | 6.8µH, 8.5A inductor Pulse PG0702.682NL |
+| L3 | 1 | 3.3µH, 2.6A inductor Cooper Bussmann SD53-3R3-R |
+| N1, N2 | 2 | 25V, 58A n-channel MOSFETs (PowerPak 8 SO) Infineon BSC050NE2LS |
+| N4 | 1 | -150V, -0.42A p-channel transistor (6 SC70) Vishay Si1411DH |
 
 │
 
@@ -98,76 +98,76 @@ Evaluates: MAX5974C
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| N5            |     1 | 150V, 2.3A n-channel transistor (6 SuperSOT) Fairchild FDC86244 |
-| PGND, +5V     |     2 | Uninsulated banana jacks                                        |
-| Q1            |     0 | Not installed, npn transistor (SOT23)                           |
-| Q2            |     0 | Not installed, pnp transistor (SOT23)                           |
-| R1            |     1 | 30.1kΩ ±1% resistor (0603)                                      |
-| R2, R17, R47  |     0 | Not installed, resistors (0402)                                 |
-| R4            |     1 | 30.9Ω ±1% resistor (0805)                                       |
-| R5            |     1 | 59kΩ ±5% resistor (0603)                                        |
-| R6            |     1 | 16.9kΩ ±1% resistor (0402)                                      |
-| R7            |     1 | 34kΩ ±1% resistor (0402)                                        |
-| R8            |     1 | 1.5MΩ ±1% resistor (0603)                                       |
-| R9            |     1 | 100kΩ ±5% resistor (0402)                                       |
-| R10           |     1 | 2kΩ ±1% resistor (0402)                                         |
-| R12, R13      |     2 | 10Ω ±5% resistors (0805)                                        |
-| R14           |     1 | 24.9kΩ ±1% resistor (0603)                                      |
-| R15           |     1 | 34.8kΩ ±1% resistor (0402)                                      |
-| R16           |     1 | 0Ω ±5% resistor (0402)                                          |
-| R18           |     1 | 499Ω ±1% resistor (0402)                                        |
-| R19, R23      |     2 | 10Ω ±5% resistors (0603)                                        |
-| R20           |     1 | 10kΩ ±1% resistor (0603)                                        |
-| R21, R25      |     2 | 0.4Ω ±1%, 1/2 Wresistors (1206) IRC LRC-LRF-1206LF-01-R400-F    |
-| R26, R48      |     2 | 100Ω ±1% resistors (0402)                                       |
-| R27           |     1 | 100kΩ ±1% resistor (0402)                                       |
-| R28           |     1 | 36.5kΩ ±1% resistor (0402)                                      |
-| R29           |     1 | 162kΩ ±1% resistor (0402)                                       |
-| R30           |     1 | 121kΩ ±1% resistor (0402)                                       |
-| R31           |     1 | 4.99kΩ ±1% resistor (0402)                                      |
-| R32           |     1 | 1kΩ ±1% resistor (0402)                                         |
-| R33           |     1 | 1kΩ ±1% resistor (0402)                                         |
-| R34           |     1 | 4.02kΩ ±1% resistor (0402)                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| N5 | 1 | 150V, 2.3A n-channel transistor (6 SuperSOT) Fairchild FDC86244 |
+| PGND, +5V | 2 | Uninsulated banana jacks |
+| Q1 | 0 | Not installed, npn transistor (SOT23) |
+| Q2 | 0 | Not installed, pnp transistor (SOT23) |
+| R1 | 1 | 30.1kΩ ±1% resistor (0603) |
+| R2, R17, R47 | 0 | Not installed, resistors (0402) |
+| R4 | 1 | 30.9Ω ±1% resistor (0805) |
+| R5 | 1 | 59kΩ ±5% resistor (0603) |
+| R6 | 1 | 16.9kΩ ±1% resistor (0402) |
+| R7 | 1 | 34kΩ ±1% resistor (0402) |
+| R8 | 1 | 1.5MΩ ±1% resistor (0603) |
+| R9 | 1 | 100kΩ ±5% resistor (0402) |
+| R10 | 1 | 2kΩ ±1% resistor (0402) |
+| R12, R13 | 2 | 10Ω ±5% resistors (0805) |
+| R14 | 1 | 24.9kΩ ±1% resistor (0603) |
+| R15 | 1 | 34.8kΩ ±1% resistor (0402) |
+| R16 | 1 | 0Ω ±5% resistor (0402) |
+| R18 | 1 | 499Ω ±1% resistor (0402) |
+| R19, R23 | 2 | 10Ω ±5% resistors (0603) |
+| R20 | 1 | 10kΩ ±1% resistor (0603) |
+| R21, R25 | 2 | 0.4Ω ±1%, 1/2 Wresistors (1206) IRC LRC-LRF-1206LF-01-R400-F |
+| R26, R48 | 2 | 100Ω ±1% resistors (0402) |
+| R27 | 1 | 100kΩ ±1% resistor (0402) |
+| R28 | 1 | 36.5kΩ ±1% resistor (0402) |
+| R29 | 1 | 162kΩ ±1% resistor (0402) |
+| R30 | 1 | 121kΩ ±1% resistor (0402) |
+| R31 | 1 | 4.99kΩ ±1% resistor (0402) |
+| R32 | 1 | 1kΩ ±1% resistor (0402) |
+| R33 | 1 | 1kΩ ±1% resistor (0402) |
+| R34 | 1 | 4.02kΩ ±1% resistor (0402) |
 
 Evaluates: MAX5974C
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                       |
-|--------------------|-------|---------------------------------------------------------------------------------------------------|
-| R35                |     1 | 7.5kΩ ±1% resistor (0402)                                                                         |
-| R36                |     1 | 2.49kΩ ±1% resistor (0402)                                                                        |
-| R37                |     1 | 1MΩ ±5% resistor (0402)                                                                           |
-| R38, R39, R44, R45 |     0 | Not installed, resistors (0603)                                                                   |
-| R40, R41, R42, R43 |     4 | 75Ω ±5% resistors (0603)                                                                          |
-| R46                |     1 | 0Ω ±5% resistor (0603)                                                                            |
-| RJ45               |     1 | RJ45 MagJack 1G-Ethernet, 802.3af/at standard Bel Fuse Inc. 0826-1X1T-GH-F                        |
-| TPGND              |     1 | Black test point                                                                                  |
-| TP5V               |     1 | Red test point                                                                                    |
-| T1                 |     1 | 0.50:0.25:0.25:1 forward transformer (10 EP13) Cooper Bussmann CTX03-18842-R                      |
-| U1                 |     1 | Active-clamped PWM controller (16 TQFN-EP) Maxim MAX5974CETE+ (Top Mark: AIA)                     |
-| U2                 |     1 | IEEE802.3 at-compliant powered device (10 TDFN-EP ) Maxim MAX5969BETB+ (Top Mark: AWP)            |
-| U3                 |     1 | 70V, 200% to 400% CTR phototransistor (4 DIP, surface mount) Fairchild FOD817CSD (Top Mark: TAI_) |
-| U4                 |     1 | 1.24V shunt regulator (5 SOT23)                                                                   |
-| -                  |     1 | PCB: MAX5974C EVALUATION KIT                                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R35 | 1 | 7.5kΩ ±1% resistor (0402) |
+| R36 | 1 | 2.49kΩ ±1% resistor (0402) |
+| R37 | 1 | 1MΩ ±5% resistor (0402) |
+| R38, R39, R44, R45 | 0 | Not installed, resistors (0603) |
+| R40, R41, R42, R43 | 4 | 75Ω ±5% resistors (0603) |
+| R46 | 1 | 0Ω ±5% resistor (0603) |
+| RJ45 | 1 | RJ45 MagJack 1G-Ethernet, 802.3af/at standard Bel Fuse Inc. 0826-1X1T-GH-F |
+| TPGND | 1 | Black test point |
+| TP5V | 1 | Red test point |
+| T1 | 1 | 0.50:0.25:0.25:1 forward transformer (10 EP13) Cooper Bussmann CTX03-18842-R |
+| U1 | 1 | Active-clamped PWM controller (16 TQFN-EP) Maxim MAX5974CETE+ (Top Mark: AIA) |
+| U2 | 1 | IEEE802.3 at-compliant powered device (10 TDFN-EP ) Maxim MAX5969BETB+ (Top Mark: AWP) |
+| U3 | 1 | 70V, 200% to 400% CTR phototransistor (4 DIP, surface mount) Fairchild FOD817CSD (Top Mark: TAI_) |
+| U4 | 1 | 1.24V shunt regulator (5 SOT23) |
+| - | 1 | PCB: MAX5974C EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corporation                        | 843-946-0238 | www.avxcorp.com             |
-| Bel Fuse Inc.                          | 201-432-0463 | www.belfuse.com             |
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
-| Cooper Bussmann                        | 916-941-1117 | www.cooperet.com            |
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| Infineon TechnologiesAG                | 919-998-5334 | www.infineon.com            |
-| IRC Inc.                               | 361-992-7900 | www.irctt.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
+| Bel Fuse Inc. | 201-432-0463 | www.belfuse.com |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Cooper Bussmann | 916-941-1117 | www.cooperet.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Infineon TechnologiesAG | 919-998-5334 | www.infineon.com |
+| IRC Inc. | 361-992-7900 | www.irctt.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| Pulse Engineering                      | 858-674-8100 | www.pulseeng.com            |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Pulse Engineering | 858-674-8100 | www.pulseeng.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX5974C when contacting these component suppliers.
 
@@ -214,14 +214,14 @@ The EV kit can also accept power from a wall adapter DC power source, applied at
 
 ## Table 1. PD Classification Signature Selection
 
-|   CLASS | Maximum Power Used by PD (W)   |   Resistor R4 (Ω) |
-|---------|--------------------------------|-------------------|
-|       0 | 0.44 to 12.95                  |               615 |
-|       1 | 0.44 to 3.84                   |               117 |
-|       2 | 3.84 to 6.49                   |              66.5 |
-|       3 | 6.49 to 12.95                  |              43.7 |
-|       4 | 12.95 to 25.5                  |              30.9 |
-|       5 | > 25.5                         |              21.3 |
+| CLASS | Maximum Power Used by PD (W) | Resistor R4 (Ω) |
+| - | - | - |
+| 0 | 0.44 to 12.95 | 615 |
+| 1 | 0.44 to 3.84 | 117 |
+| 2 | 3.84 to 6.49 | 66.5 |
+| 3 | 6.49 to 12.95 | 43.7 |
+| 4 | 12.95 to 25.5 | 30.9 |
+| 5 | > 25.5 | 21.3 |
 
 When the wall adapter power source is above +33.6V it takes  precedence over the PSE source. Once the wall adapter power source is detected, the MAX5969B internal isolation switch disconnects VSS from RTN. The wall adapter  power  is  supplied  to  VDD  (through  diode  D7) and RTN. Once it takes over, the classification process is  disabled.  Resistors  R27  and  R28  are  available  for adjusting the EV kit wall adapter voltage for disabling the PSE source.
 
@@ -273,8 +273,8 @@ Component Placement Guide-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5974CEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -285,9 +285,9 @@ Evaluates: MAX5974C
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/11           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/11 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

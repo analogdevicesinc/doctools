@@ -20,42 +20,42 @@ The  MAX3643  evaluation  kit  (EV  kit)  is  an  assembled demonstration board 
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX3643EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                       |
-|------------------------|-------|-------------------------------------------------------------------|
-| C1                     |     1 | 1 F F Q 10% ceramic capacitor (0402) Murata GRM155R61A105KE15D    |
-| C2                     |     1 | 1000pF Q 10% ceramic capacitor (0402) Murata GRM155R71H102KA01D   |
-| C5, C10, C11, C13, C15 |     5 | 0.1 F F Q 10% ceramic capacitors (0402) Murata GRM155R61A104KA01D |
-| C7                     |     1 | 0.01 F F Q 10% ceramic capacitor (0603) TDK C1005X8R1E103K        |
-| C8                     |     1 | 0.1 F F Q 10% ceramic capacitor (0603) Murata GRM188R71H104KA93D  |
-| C14                    |     0 | Not installed, ceramic capacitor (0603)                           |
-| C16                    |     1 | 10 F F Q 10% tantalum capacitor (B case) AVX TAJB106K010RNJ       |
-| C24                    |     1 | 27pF Q 5% ceramic capacitor (0402) Murata GRM1555C1H270JZ01D      |
-| C25, C26               |     2 | 2.2 F F Q 10% ceramic capacitors (0603) Murata GRM188R61C225KE15D |
-| C27                    |     0 | Not installed, ceramic capacitor (0402)                           |
-| D3, D4                 |     2 | Diodes Panasonic MA27P0100L                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1 F F Q 10% ceramic capacitor (0402) Murata GRM155R61A105KE15D |
+| C2 | 1 | 1000pF Q 10% ceramic capacitor (0402) Murata GRM155R71H102KA01D |
+| C5, C10, C11, C13, C15 | 5 | 0.1 F F Q 10% ceramic capacitors (0402) Murata GRM155R61A104KA01D |
+| C7 | 1 | 0.01 F F Q 10% ceramic capacitor (0603) TDK C1005X8R1E103K |
+| C8 | 1 | 0.1 F F Q 10% ceramic capacitor (0603) Murata GRM188R71H104KA93D |
+| C14 | 0 | Not installed, ceramic capacitor (0603) |
+| C16 | 1 | 10 F F Q 10% tantalum capacitor (B case) AVX TAJB106K010RNJ |
+| C24 | 1 | 27pF Q 5% ceramic capacitor (0402) Murata GRM1555C1H270JZ01D |
+| C25, C26 | 2 | 2.2 F F Q 10% ceramic capacitors (0603) Murata GRM188R61C225KE15D |
+| C27 | 0 | Not installed, ceramic capacitor (0402) |
+| D3, D4 | 2 | Diodes Panasonic MA27P0100L |
 
-| DESIGNATION                                   |   QTY | DESCRIPTION                                                  |
-|-----------------------------------------------|-------|--------------------------------------------------------------|
-| D5                                            |     0 | Laser, user supplied                                         |
-| J1, J19                                       |     2 | SMB connectors, PC mount vertical Johnson 131-1701-201       |
-| J9, J17, TP1, TP2, TP3, TP5, TP15, TP16, TP23 |     9 | Test points Keystone 5000                                    |
-| J23-J26                                       |     4 | SMA connectors, edge mount, tab contact Johnson 142-0701-851 |
-| JP1                                           |     1 | 2-pin header, 0.1in center Sullins PEC36SAAN                 |
-| JP4, JP5, JP6, JP30, JP33                     |     5 | 3-pin headers, 0.1in center Sullins PEC36SAAN                |
-| JP1, JP4, JP5, JP6, JP30, JP33                |     6 | Shunts Sullins SSC02SYAN                                     |
-| L1                                            |     1 | 10nH Q 5% inductor (0402) Murata LQG15HS10NJ02               |
-| R1, R3                                        |     2 | 15 I Q 5% resistors (0402)                                   |
-| R2                                            |     1 | 10 I Q 5% resistor (0402)                                    |
-| R12, R126                                     |     2 | 5.6 I Q 5% resistors (0402)                                  |
-| R17, R42, R50, R53, R58, R61, R72             |     7 | 1.0k I Q 5% resistors (0603)                                 |
-| R20, R52                                      |     2 | 50k I variable resistors Bourns 3296W-1-503LF                |
-| R43                                           |     1 | 20k I variable resistor Bourns 3296W-1-203LF                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D5 | 0 | Laser, user supplied |
+| J1, J19 | 2 | SMB connectors, PC mount vertical Johnson 131-1701-201 |
+| J9, J17, TP1, TP2, TP3, TP5, TP15, TP16, TP23 | 9 | Test points Keystone 5000 |
+| J23-J26 | 4 | SMA connectors, edge mount, tab contact Johnson 142-0701-851 |
+| JP1 | 1 | 2-pin header, 0.1in center Sullins PEC36SAAN |
+| JP4, JP5, JP6, JP30, JP33 | 5 | 3-pin headers, 0.1in center Sullins PEC36SAAN |
+| JP1, JP4, JP5, JP6, JP30, JP33 | 6 | Shunts Sullins SSC02SYAN |
+| L1 | 1 | 10nH Q 5% inductor (0402) Murata LQG15HS10NJ02 |
+| R1, R3 | 2 | 15 I Q 5% resistors (0402) |
+| R2 | 1 | 10 I Q 5% resistor (0402) |
+| R12, R126 | 2 | 5.6 I Q 5% resistors (0402) |
+| R17, R42, R50, R53, R58, R61, R72 | 7 | 1.0k I Q 5% resistors (0603) |
+| R20, R52 | 2 | 50k I variable resistors Bourns 3296W-1-503LF |
+| R43 | 1 | 20k I variable resistor Bourns 3296W-1-203LF |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -65,13 +65,13 @@ Maxim Integrated Products 1
 
 ## Component List (continued)
 
-| DESIGNATION                              |   QTY | DESCRIPTION                     |
-|------------------------------------------|-------|---------------------------------|
-| R51, R54                                 |     0 | Not installed, resistors (0603) |
-| R66                                      |     1 | 3k I Q 5% resistor (0603)       |
-| R91, R92, R94, R95, R97, R98, R100, R101 |     0 | Not installed, resistors (0402) |
-| R103, R104                               |     2 | 100 I Q 1% resistors (0402)     |
-| R113-R116                                |     4 | 0 I Q 5% resistors (0402)       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R51, R54 | 0 | Not installed, resistors (0603) |
+| R66 | 1 | 3k I Q 5% resistor (0603) |
+| R91, R92, R94, R95, R97, R98, R100, R101 | 0 | Not installed, resistors (0402) |
+| R103, R104 | 2 | 100 I Q 1% resistors (0402) |
+| R113-R116 | 4 | 0 I Q 5% resistors (0402) |
 
 ## Quick Start
 
@@ -93,11 +93,11 @@ To evaluate the MAX3643 with a laser diode, configure the EV kit as follows:
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                             |
-|---------------|-------|---------------------------------------------------------|
-| R121          |     1 | 75 I Q 5% resistor (0402)                               |
-| U1            |     1 | Burst-mode laser driver (24 TQFN-EP*) Maxim MAX3643ETG+ |
-| -             |     1 | PCB: MAX3643 EVALUATION BOARD+, Rev C                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R121 | 1 | 75 I Q 5% resistor (0402) |
+| U1 | 1 | Burst-mode laser driver (24 TQFN-EP*) Maxim MAX3643ETG+ |
+| - | 1 | PCB: MAX3643 EVALUATION BOARD+, Rev C |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -169,15 +169,15 @@ Note: The  50 I resistances  in  these  equations  are  the internal resistances
 
 ## Table 1. Adjustment and Control Descriptions
 
-| COMPONENT   | NAME           | FUNCTION                                                                                                                           |
-|-------------|----------------|------------------------------------------------------------------------------------------------------------------------------------|
-| J1          | BENOUT         | The BENOUT voltage can be monitored by a high-impedance oscilloscope at this SMB connector.                                        |
-| J19         | MDOUT          | The MDOUT voltage can be monitored by a high-impedance oscilloscope at this SMB connector.                                         |
-| JP1         | IMAX JUMPER    | This jumper opens the connection to IMAX for measuring the IMAX variable resistor (R43).                                           |
-| JP4         | MODSET SELECT  | This jumper connects a fixed resistance (R51, not installed) or a variable resistance (R50 + R20) between the MODSET pin and GND.  |
-| JP5         | BIASSET SELECT | This jumper connects a fixed resistance (R54, not installed) or a variable resistance (R53 + R52) between the BIASSET pin and GND. |
-| JP6         | EN             | This jumper connects the EN pin to VCC (driver disabled) or GND (driver enabled).                                                  |
-| JP30        | VMSET SELECT   | This jumper connects the VMSET pin to the VREF pin or to test point TP15 for external control.                                     |
+| COMPONENT | NAME | FUNCTION |
+| - | - | - |
+| J1 | BENOUT | The BENOUT voltage can be monitored by a high-impedance oscilloscope at this SMB connector. |
+| J19 | MDOUT | The MDOUT voltage can be monitored by a high-impedance oscilloscope at this SMB connector. |
+| JP1 | IMAX JUMPER | This jumper opens the connection to IMAX for measuring the IMAX variable resistor (R43). |
+| JP4 | MODSET SELECT | This jumper connects a fixed resistance (R51, not installed) or a variable resistance (R50 + R20) between the MODSET pin and GND. |
+| JP5 | BIASSET SELECT | This jumper connects a fixed resistance (R54, not installed) or a variable resistance (R53 + R52) between the BIASSET pin and GND. |
+| JP6 | EN | This jumper connects the EN pin to VCC (driver disabled) or GND (driver enabled). |
+| JP30 | VMSET SELECT | This jumper connects the VMSET pin to the VREF pin or to test point TP15 for external control. |
 
 4      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -187,17 +187,17 @@ Note: The  50 I resistances  in  these  equations  are  the internal resistances
 
 Table 1. Adjustment and Control Descriptions (continued)
 
-| COMPONENT   | NAME             | FUNCTION                                                                                                                                                                                                                                                                  |
-|-------------|------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JP33        | VBSET SELECT     | This jumper connects the VBSET pin to the VREF pin or to test point TP23 for external control.                                                                                                                                                                            |
-| R20         | MODSET RESISTOR  | This 50k I variable resistor, in addition to a 1k I series resistor (R50), sets the external resistance between the MODSET pin and GND when a shunt is installed on the VAR side of jumper JP4. Turning the variable resistor clockwise increases the modulation current. |
-| R43         | IMAX RESISTOR    | This 20k I variable resistor, in addition to a 3k I series resistor (R66), sets the resistance between the IMAX pin and GND. Turning the variable resistor clockwise increases the laser current limit.                                                                   |
-| R52         | BIASSET RESISTOR | This 50k I variable resistor, in addition to a 1k I series resistor (R53), sets the external resistance between the BIASSET pin and GND when a shunt is installed on the VAR side of jumper JP5. Turning the variable resistor clockwise increases the bias current.      |
-| TP1         | VREF             | Monitoring point for the voltage at VREF.                                                                                                                                                                                                                                 |
-| TP5         | BCMON            | Monitoring point for the voltage at BCMON.                                                                                                                                                                                                                                |
-| TP15        | VMSET            | Connection point for driving the VMSET pin. To use this test point a shunt must be installed on the V_TP15 side of jumper JP30.                                                                                                                                           |
-| TP16        | MDIN             | Monitoring point for the voltage at MDIN.                                                                                                                                                                                                                                 |
-| TP23        | VBSET            | Connection point for driving the VBSET pin. To use this test point a shunt must be installed on the V_TP23 side of jumper JP33.                                                                                                                                           |
+| COMPONENT | NAME | FUNCTION |
+| - | - | - |
+| JP33 | VBSET SELECT | This jumper connects the VBSET pin to the VREF pin or to test point TP23 for external control. |
+| R20 | MODSET RESISTOR | This 50k I variable resistor, in addition to a 1k I series resistor (R50), sets the external resistance between the MODSET pin and GND when a shunt is installed on the VAR side of jumper JP4. Turning the variable resistor clockwise increases the modulation current. |
+| R43 | IMAX RESISTOR | This 20k I variable resistor, in addition to a 3k I series resistor (R66), sets the resistance between the IMAX pin and GND. Turning the variable resistor clockwise increases the laser current limit. |
+| R52 | BIASSET RESISTOR | This 50k I variable resistor, in addition to a 1k I series resistor (R53), sets the external resistance between the BIASSET pin and GND when a shunt is installed on the VAR side of jumper JP5. Turning the variable resistor clockwise increases the bias current. |
+| TP1 | VREF | Monitoring point for the voltage at VREF. |
+| TP5 | BCMON | Monitoring point for the voltage at BCMON. |
+| TP15 | VMSET | Connection point for driving the VMSET pin. To use this test point a shunt must be installed on the V_TP15 side of jumper JP30. |
+| TP16 | MDIN | Monitoring point for the voltage at MDIN. |
+| TP23 | VBSET | Connection point for driving the VBSET pin. To use this test point a shunt must be installed on the V_TP23 side of jumper JP33. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    5
 
@@ -267,7 +267,7 @@ Figure 9. MAX3643 EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                 | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------|-----------------|
-|                 0 | 11/05           | Initial release                             | -               |
-|                 1 | 8/10            | Redesigned the EV kit to work up to 2.5Gbps | All             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/05 | Initial release | - |
+| 1 | 8/10 | Redesigned the EV kit to work up to 2.5Gbps | All |

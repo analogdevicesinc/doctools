@@ -77,16 +77,16 @@ An array  of  vias  connected  to  the  ground  plane  should be included to tra
 
 ## Table 1. Control Performance with Test Points
 
-| TEST POINT   | FUNCTION                    | DESCRIPTION                                                                                                                                                  |
-|--------------|-----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| FMAGC        | FM AGC loop control voltage | Applying a DC control voltage to FMAGC allows the user to override the AGC loop. 0V gives maximum gain; 5V gives minimum gain.                               |
-| FMDET        | FM AGC threshold            | Sets the FM AGC threshold. Refer to the MAX2181A IC data sheet. Default value on the EV kit is 99dBµV (typ) referred to the FMOUT SMA connector (R1 = 43kΩ). |
-| FMGAIN       | FM gain control             | Sets the maximum value of FM gain (FMAGC = 0V). Default setting on the EV kit is 6dB (typ) referred to the FMOUT SMA connector (R8 = 0Ω).                    |
+| TEST POINT | FUNCTION | DESCRIPTION |
+| - | - | - |
+| FMAGC | FM AGC loop control voltage | Applying a DC control voltage to FMAGC allows the user to override the AGC loop. 0V gives maximum gain; 5V gives minimum gain. |
+| FMDET | FM AGC threshold | Sets the FM AGC threshold. Refer to the MAX2181A IC data sheet. Default value on the EV kit is 99dBµV (typ) referred to the FMOUT SMA connector (R1 = 43kΩ). |
+| FMGAIN | FM gain control | Sets the maximum value of FM gain (FMAGC = 0V). Default setting on the EV kit is 6dB (typ) referred to the FMOUT SMA connector (R8 = 0Ω). |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX2181AEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -99,29 +99,29 @@ Evaluates: MAX2181A
 
 ## MAX2181A EV Kit Bill of Materials
 
-| REFERENCE DESIGNATOR   |   QTY | VALUE          | TOLERANCE   | DESCRIPTION                   | MANUFACTURER     | PART NUMBER                   |
-|------------------------|-------|----------------|-------------|-------------------------------|------------------|-------------------------------|
-| C3, C9                 |     2 | 0.1µF          | 10%         | 0603 Capacitor                | Murata           | GRM18871C105K                 |
-| C4                     |     1 | 2700pF         | 10%         | 0603 Capacitor                | Murata           | GRM1885C1H272K                |
-| C5                     |     1 | 0.47µF         | 10%         | 0603 Capacitor                | Murata           | GRM188F51C474Z                |
-| C6                     |     1 | 100pF          | 5%          | 0603 Capacitor                | Murata           | GRM1885C1H101J                |
-| C7                     |     1 | 27pF           | 5%          | 0603 Capacitor                | Murata           | GRM1885C1H2700J               |
-| C10                    |     1 | 10µF           | 10%         | Tantalum Capacitor 'C' Case   | AVX              | TAJC106K035R                  |
-| C11                    |     0 | DNI            | 10%         | Tantalum Capacitor 'A' Case   | AVX              | TAJA106K010R Leave Site Open  |
-| FMAGC +5V(2)           |     3 | Test Point     |             | Test Point, PC Mini-Red       | Keystone         | 5000                          |
-| FMGAIN FMDET           |     0 | Test Point DNI |             | Test Point, PC Mini-Red       | Keystone         | Leave Site Open               |
-| FMIN FMOUT             |     2 | Connector      |             | SMA Edge Mount-Round Contact  | Johnson          | 142-0701-801                  |
-| GND(2)                 |     2 | Test Point     |             | Test Point, PC Mini-Black     | Keystone         | 5001                          |
-| L1                     |     1 | 470nH          | 5%          | 0603 Inductor                 | Murata           | LQW18ANR47J00                 |
-| L2                     |     0 | DNI            | 5%          | Midi Spring Air Core Inductor | Coilcraft        | 1812SMS-R10JL Leave Site Open |
-| L3                     |     1 | 82nH           | 5%          | 1008 Inductor                 | Murata           | LQW2UAS82NJ00                 |
-| R1                     |     1 | 43kΩ           | 5%          | 0603 Resistor                 |                  | Use Lead-Free Only            |
-| R2                     |     1 | 62Ω            | 5%          | 0603 Resistor                 |                  | Use Lead-Free Only            |
-| R3                     |     1 | 100Ω           | 5%          | 0603 Resistor                 |                  | Use Lead-Free Only            |
-| R4                     |     1 | 20KΩ           | 5%          | 0603 Resistor                 |                  | Use Lead-Free Only            |
-| R5, R6, R8             |     3 | 0Ω             | 5%          | 0603 Resistor                 |                  | Use Lead-Free Only            |
-| U1                     |     1 | MAX2181A       |             | AM/FM Automotive LNA          | Maxim Integrated | MAX2181AETE/V+                |
-| -                      |     1 | -              |             | PCB: MAX2181A EVALUATION KIT# | Maxim Integrated | MAX2181AEVKIT#                |
+| REFERENCE DESIGNATOR | QTY | VALUE | TOLERANCE | DESCRIPTION | MANUFACTURER | PART NUMBER |
+| - | - | - | - | - | - | - |
+| C3, C9 | 2 | 0.1µF | 10% | 0603 Capacitor | Murata | GRM18871C105K |
+| C4 | 1 | 2700pF | 10% | 0603 Capacitor | Murata | GRM1885C1H272K |
+| C5 | 1 | 0.47µF | 10% | 0603 Capacitor | Murata | GRM188F51C474Z |
+| C6 | 1 | 100pF | 5% | 0603 Capacitor | Murata | GRM1885C1H101J |
+| C7 | 1 | 27pF | 5% | 0603 Capacitor | Murata | GRM1885C1H2700J |
+| C10 | 1 | 10µF | 10% | Tantalum Capacitor 'C' Case | AVX | TAJC106K035R |
+| C11 | 0 | DNI | 10% | Tantalum Capacitor 'A' Case | AVX | TAJA106K010R Leave Site Open |
+| FMAGC +5V(2) | 3 | Test Point |  | Test Point, PC Mini-Red | Keystone | 5000 |
+| FMGAIN FMDET | 0 | Test Point DNI |  | Test Point, PC Mini-Red | Keystone | Leave Site Open |
+| FMIN FMOUT | 2 | Connector |  | SMA Edge Mount-Round Contact | Johnson | 142-0701-801 |
+| GND(2) | 2 | Test Point |  | Test Point, PC Mini-Black | Keystone | 5001 |
+| L1 | 1 | 470nH | 5% | 0603 Inductor | Murata | LQW18ANR47J00 |
+| L2 | 0 | DNI | 5% | Midi Spring Air Core Inductor | Coilcraft | 1812SMS-R10JL Leave Site Open |
+| L3 | 1 | 82nH | 5% | 1008 Inductor | Murata | LQW2UAS82NJ00 |
+| R1 | 1 | 43kΩ | 5% | 0603 Resistor |  | Use Lead-Free Only |
+| R2 | 1 | 62Ω | 5% | 0603 Resistor |  | Use Lead-Free Only |
+| R3 | 1 | 100Ω | 5% | 0603 Resistor |  | Use Lead-Free Only |
+| R4 | 1 | 20KΩ | 5% | 0603 Resistor |  | Use Lead-Free Only |
+| R5, R6, R8 | 3 | 0Ω | 5% | 0603 Resistor |  | Use Lead-Free Only |
+| U1 | 1 | MAX2181A |  | AM/FM Automotive LNA | Maxim Integrated | MAX2181AETE/V+ |
+| - | 1 | - |  | PCB: MAX2181A EVALUATION KIT# | Maxim Integrated | MAX2181AEVKIT# |
 
 ## MAX2181A EV Kit Schematic
 
@@ -153,9 +153,9 @@ MAX2181A EV Kit PCB Layout-Bottom Copper
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/17            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

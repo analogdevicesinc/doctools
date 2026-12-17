@@ -5,20 +5,20 @@
 
 The MAX98306 evaluation kit (EV kit) is a fully assembled and tested PCB that evaluates the MAX98306 stereo 3.2W Class D amplifier. The EV kit operates from a single 2.6V to  5.5V  DC  power  supply  and  is  capable  of  delivering 3.2W  into  a  4 I load.  The  EV  kit  accepts  a  differential or  single-ended  audio  input  and  provides  differential outputs  for  the  speaker.  The  device  outputs  can  be connected directly to a speaker load for filterless applications. However, a filter can be added to ease evaluation.
 
-| DESIGNATION                              |   QTY | DESCRIPTION                                                                                |
-|------------------------------------------|-------|--------------------------------------------------------------------------------------------|
-| C1                                       |     1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K TDK C1005X7R1C104K   |
-| C2                                       |     1 | 10 F F Q 10%, 6.3V X7R ceramic capacitor (0805) Murata GRM21BR70J106K TDK C2012X7R0J106K   |
-| C3, C4, C17, C18                         |     4 | 1 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E105K Murata GRM188R71E105M |
-| C5-C16, C19, C20                         |     0 | Not installed, ceramic capacitors (0603)                                                   |
-| FB1-FB4                                  |     4 | 0 I resistors (0603)                                                                       |
-| FOUTL+, FOUTL-, FOUTR+, FOUTR-, GND, VDD |     6 | Binding posts                                                                              |
-| INL                                      |     1 | White phono jack (side-entry PCB mount)                                                    |
-| INR                                      |     1 | Red phono jack (side-entry PCB mount)                                                      |
-| JU1, JU4                                 |     2 | 2-pin headers                                                                              |
-| JU2                                      |     1 | 3-pin header                                                                               |
-| JU3                                      |     1 | 5-pin header                                                                               |
-| L1-L4                                    |     0 | Not installed, inductors-short (PC trace)                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K TDK C1005X7R1C104K |
+| C2 | 1 | 10 F F Q 10%, 6.3V X7R ceramic capacitor (0805) Murata GRM21BR70J106K TDK C2012X7R0J106K |
+| C3, C4, C17, C18 | 4 | 1 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E105K Murata GRM188R71E105M |
+| C5-C16, C19, C20 | 0 | Not installed, ceramic capacitors (0603) |
+| FB1-FB4 | 4 | 0 I resistors (0603) |
+| FOUTL+, FOUTL-, FOUTR+, FOUTR-, GND, VDD | 6 | Binding posts |
+| INL | 1 | White phono jack (side-entry PCB mount) |
+| INR | 1 | Red phono jack (side-entry PCB mount) |
+| JU1, JU4 | 2 | 2-pin headers |
+| JU2 | 1 | 3-pin header |
+| JU3 | 1 | 5-pin header |
+| L1-L4 | 0 | Not installed, inductors-short (PC trace) |
 
 <!-- image -->
 
@@ -41,22 +41,22 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION                         | QTY                                 | DESCRIPTION                                                                                |
-|-------------------------------------|-------------------------------------|--------------------------------------------------------------------------------------------|
-| OUTL-, OUTL+, OUTR-, OUTR+          | 4                                   | Test points                                                                                |
-| R1, R2                              | 2                                   | 100k I Q 5% resistors (0603)                                                               |
-| R3-R6                               | 0                                   | Not installed, resistors (0603)                                                            |
-| U1                                  | 1                                   | 3.2W Class D amplifier (14 TDFN) Maxim MAX98306ETD+                                        |
-| -                                   | 4                                   | Shunts                                                                                     |
-| -                                   | 1                                   | PCB: MAX98306 EVALUATION KIT                                                               |
-| OPTIONAL COMPONENTS FOR 8 I SPEAKER | OPTIONAL COMPONENTS FOR 8 I SPEAKER | OPTIONAL COMPONENTS FOR 8 I SPEAKER                                                        |
-| C7-C16                              | 10                                  | 0.22 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E224K TDK C1608X7R1E224K |
-| L1-L4                               | 4                                   | 22 F H Q 20%, 1A inductors TOKO A916CY-220M                                                |
-| R3-R6                               | 4                                   | 22 I Q 5% resistors (0603)                                                                 |
-| OPTIONAL COMPONENTS FOR 4 I SPEAKER | OPTIONAL COMPONENTS FOR 4 I SPEAKER | OPTIONAL COMPONENTS FOR 4 I SPEAKER                                                        |
-| C7-C16                              | 10                                  | 0.47 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E474K TDK C1608X7R1E474K |
-| L1-L4                               | 4                                   | 10 F H Q 20%, 1.4A inductors TOKO A916CY-100M                                              |
-| R3-R6                               | 4                                   | 10 I Q 5% resistors (0603)                                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| OUTL-, OUTL+, OUTR-, OUTR+ | 4 | Test points |
+| R1, R2 | 2 | 100k I Q 5% resistors (0603) |
+| R3-R6 | 0 | Not installed, resistors (0603) |
+| U1 | 1 | 3.2W Class D amplifier (14 TDFN) Maxim MAX98306ETD+ |
+| - | 4 | Shunts |
+| - | 1 | PCB: MAX98306 EVALUATION KIT |
+| OPTIONAL COMPONENTS FOR 8 I SPEAKER | OPTIONAL COMPONENTS FOR 8 I SPEAKER | OPTIONAL COMPONENTS FOR 8 I SPEAKER |
+| C7-C16 | 10 | 0.22 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E224K TDK C1608X7R1E224K |
+| L1-L4 | 4 | 22 F H Q 20%, 1A inductors TOKO A916CY-220M |
+| R3-R6 | 4 | 22 I Q 5% resistors (0603) |
+| OPTIONAL COMPONENTS FOR 4 I SPEAKER | OPTIONAL COMPONENTS FOR 4 I SPEAKER | OPTIONAL COMPONENTS FOR 4 I SPEAKER |
+| C7-C16 | 10 | 0.47 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E474K TDK C1608X7R1E474K |
+| L1-L4 | 4 | 10 F H Q 20%, 1.4A inductors TOKO A916CY-100M |
+| R3-R6 | 4 | 10 I Q 5% resistors (0603) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -91,11 +91,11 @@ JU3: Pins 1-3 (12dB gain)
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| TOKO America, Inc.                     | 847-297-0070 | www.tokoam.com              |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note:
 
@@ -140,31 +140,31 @@ The EV kit features a 5-pin jumper (JU3) to control the IC's  five  programmable
 
 ## Table 1. JU1 and JU4 Jumper Selection
 
-| SHUNT POSITION   | IN_- PIN                                                | DEVICE OPERATION   |
-|------------------|---------------------------------------------------------|--------------------|
-| Installed*       | AC-grounded                                             | Single-ended input |
-| Not installed    | AC-coupled to user-supplied negative differential input | Differential input |
+| SHUNT POSITION | IN_- PIN | DEVICE OPERATION |
+| - | - | - |
+| Installed* | AC-grounded | Single-ended input |
+| Not installed | AC-coupled to user-supplied negative differential input | Differential input |
 
 *Default position.
 
 ## Table 2. JU2 Jumper Selection ( SHDN )
 
-| SHUNT POSITION   | SHDN PIN          | DEVICE OPERATION   |
-|------------------|-------------------|--------------------|
-| 1-2*             | Connected to PVDD | Normal operation   |
-| 2-3              | Connected to PGND | Shutdown mode      |
+| SHUNT POSITION | SHDN PIN | DEVICE OPERATION |
+| - | - | - |
+| 1-2* | Connected to PVDD | Normal operation |
+| 2-3 | Connected to PGND | Shutdown mode |
 
 *Default position.
 
 ## Table 3. JU3 Jumper Selection (GAIN)
 
-| SHUNT POSITION   | GAIN PIN                                     |   MAXIMUM GAIN (dB) |
-|------------------|----------------------------------------------|---------------------|
-| 1-2              | Connected to PVDD through 100k I resistor R1 |                   9 |
-| 1-3*             | Connected to PVDD                            |                  12 |
-| 1-4              | Connected to PGND through 100k I resistor R2 |                  15 |
-| 1-5              | Connected to PGND                            |                  18 |
-| Not installed    | Unconnected                                  |                   6 |
+| SHUNT POSITION | GAIN PIN | MAXIMUM GAIN (dB) |
+| - | - | - |
+| 1-2 | Connected to PVDD through 100k I resistor R1 | 9 |
+| 1-3* | Connected to PVDD | 12 |
+| 1-4 | Connected to PGND through 100k I resistor R2 | 15 |
+| 1-5 | Connected to PGND | 18 |
+| Not installed | Unconnected | 6 |
 
 *Default position.
 
@@ -200,8 +200,8 @@ Figure 4. MAX98306 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX98306EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -212,8 +212,8 @@ Figure 4. MAX98306 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

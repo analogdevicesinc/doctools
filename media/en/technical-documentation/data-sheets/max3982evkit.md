@@ -5,21 +5,21 @@ The  MAX3982  evaluation  kit  (EV  Kit)  is  an  assembled demonstration board 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Component List
 
-| DESIGNATION       |   QTY | DESCRIPTION                              |
-|-------------------|-------|------------------------------------------|
-| C1                |     1 | 33 µ F tantalum capacitor                |
-| C2, C3, C8        |     3 | 0.1 µ F ± 10% ceramic capacitors (0402)  |
-| C4 - C7           |     4 | 0.01 µ F ± 10% ceramic capacitors (0402) |
-| J1-J4             |     4 | SMA connectors, tab contact, edge mount  |
-| J6, J10, TP1 TP3  |     5 | Test points Digi-Key 5000K-ND            |
-| JU1 JU3, JU5, JU6 |     5 | 2-pin headers, 0.1in centers             |
-| JU4               |     1 | 3-pin header, 0.1in centers              |
-| JU1 JU6           |     6 | Shunts                                   |
-| L1                |     1 | 4.7 H inductor Coilcraft 1008CS-472XJB   |
-| R1                |     1 | 4.7k Ω ± 5% resistor (0402)              |
-| U1                |     1 | MAX3982UTE 16-pin QFN                    |
-| None              |       | MAX3982 evaluation circuit board, rev A  |
-| None              |       | MAX3982 data sheet                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 33 µ F tantalum capacitor |
+| C2, C3, C8 | 3 | 0.1 µ F ± 10% ceramic capacitors (0402) |
+| C4 - C7 | 4 | 0.01 µ F ± 10% ceramic capacitors (0402) |
+| J1-J4 | 4 | SMA connectors, tab contact, edge mount |
+| J6, J10, TP1 TP3 | 5 | Test points Digi-Key 5000K-ND |
+| JU1 JU3, JU5, JU6 | 5 | 2-pin headers, 0.1in centers |
+| JU4 | 1 | 3-pin header, 0.1in centers |
+| JU1 JU6 | 6 | Shunts |
+| L1 | 1 | 4.7 H inductor Coilcraft 1008CS-472XJB |
+| R1 | 1 | 4.7k Ω ± 5% resistor (0402) |
+| U1 | 1 | MAX3982UTE 16-pin QFN |
+| None |  | MAX3982 evaluation circuit board, rev A |
+| None |  | MAX3982 data sheet |
 
 <!-- image -->
 
@@ -32,17 +32,17 @@ Features
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_ Ordering Information
 
-| PART          | TEMP. RANGE      | IC PACKAGE   |
-|---------------|------------------|--------------|
-| MAX3982 EVKIT | 0 ° C to +85 ° C | 16 QFN       |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3982 EVKIT | 0 ° C to +85 ° C | 16 QFN |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-448-9411 | 843-448-1943 |
-| Digi-Key   | 218-681-6674 | 218-681-3380 |
-| Murata     | 770-436-1300 | 770-436-3030 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-448-9411 | 843-448-1943 |
+| Digi-Key | 218-681-6674 | 218-681-3380 |
+| Murata | 770-436-1300 | 770-436-3030 |
 
 Note: Please  indicate  that  you  are  using  the  MAX3982 when ordering from these suppliers.
 
@@ -67,22 +67,22 @@ Note: Please  indicate  that  you  are  using  the  MAX3982 when ordering from t
 
 ## Jumper and Test Point Descriptions
 
-| NAME             | TYPE         | SHUNT POSITION   | DESCRIPTION                                                                                                                                                                          |
-|------------------|--------------|------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| OUTLEV (JU1)     | 2-pin header | OPEN             | Selects maximum output swing                                                                                                                                                         |
-| OUTLEV (JU1)     | 2-pin header | SHUNT (GND)      | Selects reduced output swing                                                                                                                                                         |
-| PE1 (JU2)        | 2-pin header | OPEN             | Enables most significant bit of pre-emphasis control                                                                                                                                 |
-| PE1 (JU2)        | 2-pin header | SHUNT (GND)      | Disables most significant bit of pre-emphasis control                                                                                                                                |
-| PE0 (JU3)        | 2-pin header | OPEN             | Enables least significant bit of pre-emphasis control                                                                                                                                |
-| PE0 (JU3)        | 2-pin header | SHUNT (GND)      | Disables least significant bit of pre-emphasis control                                                                                                                               |
-| TX_DISABLE (JU4) | 3-pin header | OPEN             | Disables data output                                                                                                                                                                 |
-| TX_DISABLE (JU4) | 3-pin header | ENABLE           | Enables data output                                                                                                                                                                  |
-| TX_DISABLE (JU4) | 3-pin header | AUTO             | Enables autodetect by connecting LOS to TX_DISABLE. JU5 must be shunted or an external voltage (3.0V to 5.5V) must be present on pin 1 of JU5 for proper operation of autodetect.    |
-| LOS PULLUP (JU5) | 2-pin header | OPEN             | Allows external voltage (3.0V to 5.5V) applied at pin 1 of JU5 as LOS pullup voltage                                                                                                 |
-| LOS PULLUP (JU5) | 2-pin header | SHUNT (VCC)      | Sets VCC as the LOS resistor pullup voltage                                                                                                                                          |
-| LOSLEV (JU6)     | 2-pin header | OPEN             | Sets LOS threshold to lower sensitivity (higher threshold)                                                                                                                           |
-| LOSLEV (JU6)     | 2-pin header | SHUNT (GND)      | Sets LOS threshold to higher sensitivity (lower threshold)                                                                                                                           |
-| LOS (TP1)        | Test Point   | -                | Monitors the Loss-of-Signal output. LOS will be low when the input signal level is valid and JU5 is either shunted or an external voltage (3.0V to 5.5V) is present at pin 1 of JU5. |
+| NAME | TYPE | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| OUTLEV (JU1) | 2-pin header | OPEN | Selects maximum output swing |
+| OUTLEV (JU1) | 2-pin header | SHUNT (GND) | Selects reduced output swing |
+| PE1 (JU2) | 2-pin header | OPEN | Enables most significant bit of pre-emphasis control |
+| PE1 (JU2) | 2-pin header | SHUNT (GND) | Disables most significant bit of pre-emphasis control |
+| PE0 (JU3) | 2-pin header | OPEN | Enables least significant bit of pre-emphasis control |
+| PE0 (JU3) | 2-pin header | SHUNT (GND) | Disables least significant bit of pre-emphasis control |
+| TX_DISABLE (JU4) | 3-pin header | OPEN | Disables data output |
+| TX_DISABLE (JU4) | 3-pin header | ENABLE | Enables data output |
+| TX_DISABLE (JU4) | 3-pin header | AUTO | Enables autodetect by connecting LOS to TX_DISABLE. JU5 must be shunted or an external voltage (3.0V to 5.5V) must be present on pin 1 of JU5 for proper operation of autodetect. |
+| LOS PULLUP (JU5) | 2-pin header | OPEN | Allows external voltage (3.0V to 5.5V) applied at pin 1 of JU5 as LOS pullup voltage |
+| LOS PULLUP (JU5) | 2-pin header | SHUNT (VCC) | Sets VCC as the LOS resistor pullup voltage |
+| LOSLEV (JU6) | 2-pin header | OPEN | Sets LOS threshold to lower sensitivity (higher threshold) |
+| LOSLEV (JU6) | 2-pin header | SHUNT (GND) | Sets LOS threshold to higher sensitivity (lower threshold) |
+| LOS (TP1) | Test Point | - | Monitors the Loss-of-Signal output. LOS will be low when the input signal level is valid and JU5 is either shunted or an external voltage (3.0V to 5.5V) is present at pin 1 of JU5. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

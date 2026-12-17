@@ -55,26 +55,26 @@ Once the above steps are confirmed, the EV kit is tested for functionality.
 
 ## Table 1. Jumper Descriptions (JU1-JU8)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                      |
-|----------|------------------|------------------------------------------------------------------|
-| JU1      | Installed*       | Terminating Inverting input of CHA to GND through Gain Resistor  |
-| JU1      | Not Installed    | Floating Inverting input of CHA to GND through Gain Resistor     |
-| JU2      | Installed*       | For Non-Inverting configuration of CHA, apply Input on INAP      |
-| JU2      | Not Installed    | Floating Non-Inverting input of CHA Resistor                     |
-| JU3      | 1-2*             | For Non-Inverting configuration on CHA                           |
-| JU3      | 2-3              | Terminating Non-Inverting input of CHA to GND                    |
-| JU4      | Install*         | Jumper to pass on signal from OUTA pin of CHA to OUTA test point |
-| JU4      | Not Installed    | No signal on OUTA test point from OUTA pin                       |
-| JU5      | Installed*       | Terminating Inverting input of CHB to GND through Gain Resistor  |
-| JU5      | Not Installed    | Floating Inverting input of CHB to GND through Gain Resistor     |
-| JU6      | Installed*       | For Non-Inverting configuration of CHB, apply Input on INBP      |
-| JU6      | Not Installed    | Floating Non-Inverting input of CHB                              |
-| JU7      | 1-2*             | For Non-Inverting configuration on CHB                           |
-| JU7      | 2-3              | Terminating Non-Inverting input of CHB to GND                    |
-| JU8      | Install*         | Jumper to pass on signal from OUTB pin of CHB to OUTB test point |
-| JU8      | Not Installed    | No signal on OUTB test point from OUTB pin                       |
-| JU9      | Install*         | Single-supply operation                                          |
-| JU9      | Not Installed    | Float V SS pin to enable Split-supply operation                  |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Installed* | Terminating Inverting input of CHA to GND through Gain Resistor |
+| JU1 | Not Installed | Floating Inverting input of CHA to GND through Gain Resistor |
+| JU2 | Installed* | For Non-Inverting configuration of CHA, apply Input on INAP |
+| JU2 | Not Installed | Floating Non-Inverting input of CHA Resistor |
+| JU3 | 1-2* | For Non-Inverting configuration on CHA |
+| JU3 | 2-3 | Terminating Non-Inverting input of CHA to GND |
+| JU4 | Install* | Jumper to pass on signal from OUTA pin of CHA to OUTA test point |
+| JU4 | Not Installed | No signal on OUTA test point from OUTA pin |
+| JU5 | Installed* | Terminating Inverting input of CHB to GND through Gain Resistor |
+| JU5 | Not Installed | Floating Inverting input of CHB to GND through Gain Resistor |
+| JU6 | Installed* | For Non-Inverting configuration of CHB, apply Input on INBP |
+| JU6 | Not Installed | Floating Non-Inverting input of CHB |
+| JU7 | 1-2* | For Non-Inverting configuration on CHB |
+| JU7 | 2-3 | Terminating Non-Inverting input of CHB to GND |
+| JU8 | Install* | Jumper to pass on signal from OUTB pin of CHB to OUTB test point |
+| JU8 | Not Installed | No signal on OUTB test point from OUTB pin |
+| JU9 | Install* | Single-supply operation |
+| JU9 | Not Installed | Float V SS pin to enable Split-supply operation |
 
 ## Evaluates: MAX40242
 
@@ -142,8 +142,8 @@ Some applications require driving large capacitive loads. To improve the stabili
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX40242EVKIT# | EV Kit |
 
 # Denotes ROHS compliant.
@@ -154,15 +154,15 @@ Some applications require driving large capacitive loads. To improve the stabili
 
 ## MAX40242 EV Kit Bill of Materials
 
-| CMNTS                                                                                                   |                                                                                                                                                                                       | (GND1-                                                                                |                                                                                                                       |                                                                                          |                                |                                                                                                              |                                                      |                                                                                                                                                                          |                                                       |                                                                                                                      | -                           |                                                                                |
-|---------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|--------------------------------|--------------------------------------------------------------------------------------------------------------|------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|-----------------------------|--------------------------------------------------------------------------------|
-| DESCRIPTION                                                                                             | CAPACITOR; SMT; 0603; CERAMIC; 0.1uF; 25V; 10%; X7R; -55degC to + 125degC; +/- 15% from -55degC to +125degC; CAPACITOR; SMT (0603); CERAMIC CHIP; 4.7UF; 25V; TOL=10%; TG=-55 DEGC TO | +85 DEGC; TC=X5R TESTPOINT;PINDIA=0.125IN;TOTALLENGTH=0.445IN;BOARDHOLE=0.063IN;BLACK | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; | -65 DEGC TO +125 DEGC CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; | -65 DEGC TO +125 DEGC          | RESISTOR; 0603; 1K OHM; 0.1%; 25PPM; 0.10W; THICK FILM RESISTOR, 0603, 909OHMS, 1%, 100PPM, 0.1W, THICK FILM | RESISTOR; 0603; 9K OHM; 0.01%; 5PPM; 0.1W; THIN FILM | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; BRONZE CONTACT=GOLD POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD | TEST INSULATION=PBT;PHOSPHOR PLATED TEST HOLE=0.04IN; | RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; EVKIT PART - IC; OPAMP; MAX40242; PACKAGE OUTLINE DRAWING: 21-100280; | PACKAGE CODE: N80D1+1; WLP8 | PCB:MAX PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR PACKAGE OUTLINE 0603 RESISTOR |
-| VALUE                                                                                                   | 0.1UF                                                                                                                                                                                 | 4.7UF                                                                                 | N/A                                                                                                                   | PCC02SAAN                                                                                | PCC03SAAN                      | 1K 909                                                                                                       | 9K                                                   | 0                                                                                                                                                                        | SX1100-B                                              | N/A                                                                                                                  | MAX40242                    | PCB OPEN OPEN                                                                  |
-| MFG                                                                                                     | KEMET; MURATA; TDK                                                                                                                                                                    | TDK; MURATA                                                                           | KEYSTONE                                                                                                              | SULLINS                                                                                  | SULLINS VISHAY DALE; SUSUMU CO | LTD. VISHAY DALE                                                                                             | RIEDON INC                                           | SAMSUNG ELECTRONICS; BOURNS; YAGEO PH                                                                                                                                    | KYCON; KYCON                                          | KEYSTONE                                                                                                             | MAXIM                       | MAXIM N/A N/A                                                                  |
-| QTY MFG PART # C0603C104K3RAC; GRM188R71E104KA01; C1608X7R1E104K C1608X5R1E475K080AC; GRM188R61E475KE11 | 2                                                                                                                                                                                     | 2                                                                                     | 8 5010                                                                                                                | 7 PCC02SAAN                                                                              | 2 PCC03SAAN TNPW06031K00BE;    | 2 RG1608P-102-B 2 CRCW0603909RFK                                                                             | 2 CAR0603 9K OHMS 0.01% 5PPM HP                      | 8 RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL                                                                                                                         | 8 S1100-B;SX1100-B                                    | 10 5000                                                                                                              | MAX40242                    | 1 1 MAX 0 N/A 0 N/A 59                                                         |
-| DNI/D NP                                                                                                | -                                                                                                                                                                                     | -                                                                                     | -                                                                                                                     | -                                                                                        | -                              | - -                                                                                                          | -                                                    | -                                                                                                                                                                        | -                                                     | -                                                                                                                    | -                           | - DNP DNP                                                                      |
-| REF_DES                                                                                                 | C1, C3                                                                                                                                                                                | C2, C4                                                                                | INAM, INAP, INBM, INBP, OUTA, OUTB, VDD, VSS JU1, JU2, JU4-JU6, JU8,                                                  | JU9                                                                                      | JU3, JU7                       | R1, R11 R2, R12                                                                                              | R5, R15                                              | R6, R8-R10, R16, R18-R20                                                                                                                                                 | SU1-SU8                                               | TP1-TP10                                                                                                             | U1                          | PCB C6-C10, C16-C20 R3, R4, R7, R13, R14, R17                                  |
-| ITEM                                                                                                    | 1                                                                                                                                                                                     | 2                                                                                     | 4                                                                                                                     | 5                                                                                        | 6                              | 7 8                                                                                                          | 9                                                    | 10                                                                                                                                                                       | 11                                                    | 12                                                                                                                   | 13                          | 14 15 16 TOTAL                                                                 |
+| CMNTS |  | (GND1- |  |  |  |  |  |  |  |  | - |  |
+| - | - | - | - | - | - | - | - | - | - | - | - | - |
+| DESCRIPTION | CAPACITOR; SMT; 0603; CERAMIC; 0.1uF; 25V; 10%; X7R; -55degC to + 125degC; +/- 15% from -55degC to +125degC; CAPACITOR; SMT (0603); CERAMIC CHIP; 4.7UF; 25V; TOL=10%; TG=-55 DEGC TO | +85 DEGC; TC=X5R TESTPOINT;PINDIA=0.125IN;TOTALLENGTH=0.445IN;BOARDHOLE=0.063IN;BLACK | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; | -65 DEGC TO +125 DEGC CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; | -65 DEGC TO +125 DEGC | RESISTOR; 0603; 1K OHM; 0.1%; 25PPM; 0.10W; THICK FILM RESISTOR, 0603, 909OHMS, 1%, 100PPM, 0.1W, THICK FILM | RESISTOR; 0603; 9K OHM; 0.01%; 5PPM; 0.1W; THIN FILM | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; BRONZE CONTACT=GOLD POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD | TEST INSULATION=PBT;PHOSPHOR PLATED TEST HOLE=0.04IN; | RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; EVKIT PART - IC; OPAMP; MAX40242; PACKAGE OUTLINE DRAWING: 21-100280; | PACKAGE CODE: N80D1+1; WLP8 | PCB:MAX PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR PACKAGE OUTLINE 0603 RESISTOR |
+| VALUE | 0.1UF | 4.7UF | N/A | PCC02SAAN | PCC03SAAN | 1K 909 | 9K | 0 | SX1100-B | N/A | MAX40242 | PCB OPEN OPEN |
+| MFG | KEMET; MURATA; TDK | TDK; MURATA | KEYSTONE | SULLINS | SULLINS VISHAY DALE; SUSUMU CO | LTD. VISHAY DALE | RIEDON INC | SAMSUNG ELECTRONICS; BOURNS; YAGEO PH | KYCON; KYCON | KEYSTONE | MAXIM | MAXIM N/A N/A |
+| QTY MFG PART # C0603C104K3RAC; GRM188R71E104KA01; C1608X7R1E104K C1608X5R1E475K080AC; GRM188R61E475KE11 | 2 | 2 | 8 5010 | 7 PCC02SAAN | 2 PCC03SAAN TNPW06031K00BE; | 2 RG1608P-102-B 2 CRCW0603909RFK | 2 CAR0603 9K OHMS 0.01% 5PPM HP | 8 RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL | 8 S1100-B;SX1100-B | 10 5000 | MAX40242 | 1 1 MAX 0 N/A 0 N/A 59 |
+| DNI/D NP | - | - | - | - | - | - - | - | - | - | - | - | - DNP DNP |
+| REF_DES | C1, C3 | C2, C4 | INAM, INAP, INBM, INBP, OUTA, OUTB, VDD, VSS JU1, JU2, JU4-JU6, JU8, | JU9 | JU3, JU7 | R1, R11 R2, R12 | R5, R15 | R6, R8-R10, R16, R18-R20 | SU1-SU8 | TP1-TP10 | U1 | PCB C6-C10, C16-C20 R3, R4, R7, R13, R14, R17 |
+| ITEM | 1 | 2 | 4 | 5 | 6 | 7 8 | 9 | 10 | 11 | 12 | 13 | 14 15 16 TOTAL |
 
 Evaluates: MAX40242
 
@@ -188,9 +188,9 @@ MAX40242 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 12/18           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https:/www.maximintegrated.com/en/storefront/storefront.html.
 

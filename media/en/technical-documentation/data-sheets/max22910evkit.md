@@ -72,20 +72,20 @@ The  MAX22910  EV  kit  is  fully  assembled  and  tested. Follow the steps belo
 
 ## Table 1. MAX22910 EV Kit Shunt Positions
 
-| JUMPER   | SHUNT CONNECTION   | DESCRIPTION                                                                               |
-|----------|--------------------|-------------------------------------------------------------------------------------------|
-| J1       | 1-2*               | Connect DIAGEN to V L . Enable the OVL , WB , and IMON outputs.                           |
-|          | 2-3                | Connect DIAGEN to GND. Disable the OVL , WB , and IMON outputs and set to high-impedance. |
-| J2       | 1-2                | Connect IN to V L . Turn on the switch output.                                            |
-|          | 2-3*               | Connect IN to GND. Turn off the switch output.                                            |
-| J3       | 1-2*               | Connect LDO SHDN to V DD . Enable the 3.3V LDO output.                                    |
-|          | 2-3                | Connect LDO SHDN to GND. Disable the 3.3V LDO output.                                     |
-| J4       | 1-2                | Connect V E1 to V DD1 . Enable the isolator outputs on the V DD1 side.                    |
-|          | 2-3*               | Connect V E1 to GND. Disable the isolator outputs on the V DD1 side.                      |
-| J5       | 1-2                | Connect WBREQ to V L . Enable the wire-break detection.                                   |
-|          | 2-3*               | Connect WBREQ to GND. Disable the wire-break detection.                                   |
-| J6       | 1-2                | Connect V E2 to V DD2 . Enable the isolator outputs on the V DD2 side.                    |
-|          | 2-3*               | Connect V E2 to GND. Disable the isolator outputs on the V DD2 side.                      |
+| JUMPER | SHUNT CONNECTION | DESCRIPTION |
+| - | - | - |
+| J1 | 1-2* | Connect DIAGEN to V L . Enable the OVL , WB , and IMON outputs. |
+|  | 2-3 | Connect DIAGEN to GND. Disable the OVL , WB , and IMON outputs and set to high-impedance. |
+| J2 | 1-2 | Connect IN to V L . Turn on the switch output. |
+|  | 2-3* | Connect IN to GND. Turn off the switch output. |
+| J3 | 1-2* | Connect LDO SHDN to V DD . Enable the 3.3V LDO output. |
+|  | 2-3 | Connect LDO SHDN to GND. Disable the 3.3V LDO output. |
+| J4 | 1-2 | Connect V E1 to V DD1 . Enable the isolator outputs on the V DD1 side. |
+|  | 2-3* | Connect V E1 to GND. Disable the isolator outputs on the V DD1 side. |
+| J5 | 1-2 | Connect WBREQ to V L . Enable the wire-break detection. |
+|  | 2-3* | Connect WBREQ to GND. Disable the wire-break detection. |
+| J6 | 1-2 | Connect V E2 to V DD2 . Enable the isolator outputs on the V DD2 side. |
+|  | 2-3* | Connect V E2 to GND. Disable the isolator outputs on the V DD2 side. |
 
 ## Evaluates: MAX22910
 
@@ -171,8 +171,8 @@ The MAX22910 EV kit provides robust EMC transient protection against the followi
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX22910EVKIT# | EV kit |
 
 #Denotes RoHS Compliance.
@@ -183,24 +183,24 @@ Evaluates: MAX22910
 
 ## MAX22910 EV Kit Bill of Materials
 
-|   ITEM | REF_DES      | DNP   |   QTY | MFG PART #                                                                           | MANUFACTURER                          | VALUE               | DESCRIPTION                                                                        |
-|--------|--------------|-------|-------|--------------------------------------------------------------------------------------|---------------------------------------|---------------------|------------------------------------------------------------------------------------|
-|      1 | C1, C4, C7   | -     |     3 | C2012X7S2A105K 125AB;GRJ21BC7 2A105KE11;GRM2 1BC72A105KE01                           | TDK;MURATA;MU RATA                    | 1µF                 | CAP; SMT (0805); 1µF; 10%; 100V; X7S; CERAMIC                                      |
-|      2 | C3           | -     |     1 | GRM188R71A225 KE15;CL10B225KP 8NNN;C1608X7R1 A225K080AC;C060 3C225K8RAC              | MURATA;SAMSUN G;TDK;KEMET             | 2.2µF               | CAP; SMT (0603); 2.2µF; 10%; 10V; X7R; CERAMIC                                     |
-|      3 | C5, C10, C11 | -     |     3 | CC0603KRX7R0B B104;GRM188R72 A104KA35;HMK10 7B7104KA;06031C 104KAT2A;GRM18 8R72A104K | YAGEO;MURATA; TAIYO YUDEN;AVX;MUR ATA | 0.1µF               | CAP; SMT (0603); 0.1µF; 10%; 100V; X7R; CERAMIC                                    |
-|      4 | C6           | -     |     1 | C0805C103K1RAC ;GRM21BR72A103 KA01;08055C103K AT2A                                   | KEMET;MURATA; AVX                     | 0.01µF              | CAP; SMT (0805); 0.01µF; 10%; 100V; X7R; CERAMIC                                   |
-|      5 | C8, C9       | -     |     2 | VJ2220A102KXUS TX1                                                                   | VISHAY VITRAMON                       | 1000P F             | CAP; SMT (2220); 1000PF; 10%; 250V; C0G; CERAMIC                                   |
-|      6 | D2, D4       | -     |     2 | 5.0SMDJ58A                                                                           | BOURNS                                | 58V                 | DIODE; TVS; SMC (DO-214AB); VRM = 58V; IPP = 53.5A                                 |
-|      7 | D3           | -     |     1 | SM30T15AY                                                                            | ST MICROELECTRON ICS                  | 15V                 | DIODE; TVS; SMC (DO-214AB); VRM = 15V; IPP = 140A                                  |
-|      8 | DS1, DS2     | -     |     2 | LTST-C193KRKT- 5A                                                                    | LITE-ON ELECTRONICS INC               | LTST- C193K RKT- 5A | DIODE; LED; WATER CLEAR; RED; SMT; VF = 2V; IF = 0.005A                            |
-|      9 | J1-J6        | -     |     6 | PCC03SAAN                                                                            | SULLINS                               | PCC03 SAAN          | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65°C TO +125°C |
-|     10 | R1, R2       | -     |     2 | ERJ-3GEYJ102                                                                         | PANASONIC                             | 1K                  | RES; SMT (0603); 1K; 5%; ±200PPM/°C; 0.1000W                                       |
-|     11 | R3           | -     |     1 | CPF-A-0603B4K7E                                                                      | TE CONNECTIVITY                       | 4.7K                | RES; SMT (0603); 4.7K; 0.10%; ±25PPM/°C; 0.0630W                                   |
-|     12 | R4           | -     |     1 | ERJ-3EKF3572                                                                         | PANASONIC                             | 35.7K               | RES; SMT (0603); 35.7K; 1%; ±100PPM/°C; 0.1000W                                    |
-|     13 | R5           | -     |     1 | RCW06033K30FK; RC0603FR- 073K3L;RK73H1J3 301F                                        | VISHAY;YAGEO;VI SHAY                  | 3.3K                | RES; SMT (0603); 3.3K; 1%; ±100PPM/°C; 0.1000W                                     |
-|     14 | R6           | -     |     1 | ERJ-3EKF1304                                                                         | PANASONIC                             | 1.3M                | RES; SMT (0603); 1.3M; 1%; ±100PPM/°C; 0.1000W                                     |
-|     15 | R7           | -     |     1 | CRCW06032M20F K                                                                      | VISHAY DALE                           | 2.2M                | RES; SMT (0603); 2.2M; 1%; ±100PPM/°C; 0.1000W                                     |
-|     16 | R8, R9       | -     |     2 | CRCW060320K0J N                                                                      | VISHAY DALE                           | 20K                 | RES; SMT (0603); 20K; 5%; ±200PPM/°K; 0.1000W                                      |
+| ITEM | REF_DES | DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1, C4, C7 | - | 3 | C2012X7S2A105K 125AB;GRJ21BC7 2A105KE11;GRM2 1BC72A105KE01 | TDK;MURATA;MU RATA | 1µF | CAP; SMT (0805); 1µF; 10%; 100V; X7S; CERAMIC |
+| 2 | C3 | - | 1 | GRM188R71A225 KE15;CL10B225KP 8NNN;C1608X7R1 A225K080AC;C060 3C225K8RAC | MURATA;SAMSUN G;TDK;KEMET | 2.2µF | CAP; SMT (0603); 2.2µF; 10%; 10V; X7R; CERAMIC |
+| 3 | C5, C10, C11 | - | 3 | CC0603KRX7R0B B104;GRM188R72 A104KA35;HMK10 7B7104KA;06031C 104KAT2A;GRM18 8R72A104K | YAGEO;MURATA; TAIYO YUDEN;AVX;MUR ATA | 0.1µF | CAP; SMT (0603); 0.1µF; 10%; 100V; X7R; CERAMIC |
+| 4 | C6 | - | 1 | C0805C103K1RAC ;GRM21BR72A103 KA01;08055C103K AT2A | KEMET;MURATA; AVX | 0.01µF | CAP; SMT (0805); 0.01µF; 10%; 100V; X7R; CERAMIC |
+| 5 | C8, C9 | - | 2 | VJ2220A102KXUS TX1 | VISHAY VITRAMON | 1000P F | CAP; SMT (2220); 1000PF; 10%; 250V; C0G; CERAMIC |
+| 6 | D2, D4 | - | 2 | 5.0SMDJ58A | BOURNS | 58V | DIODE; TVS; SMC (DO-214AB); VRM = 58V; IPP = 53.5A |
+| 7 | D3 | - | 1 | SM30T15AY | ST MICROELECTRON ICS | 15V | DIODE; TVS; SMC (DO-214AB); VRM = 15V; IPP = 140A |
+| 8 | DS1, DS2 | - | 2 | LTST-C193KRKT- 5A | LITE-ON ELECTRONICS INC | LTST- C193K RKT- 5A | DIODE; LED; WATER CLEAR; RED; SMT; VF = 2V; IF = 0.005A |
+| 9 | J1-J6 | - | 6 | PCC03SAAN | SULLINS | PCC03 SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65°C TO +125°C |
+| 10 | R1, R2 | - | 2 | ERJ-3GEYJ102 | PANASONIC | 1K | RES; SMT (0603); 1K; 5%; ±200PPM/°C; 0.1000W |
+| 11 | R3 | - | 1 | CPF-A-0603B4K7E | TE CONNECTIVITY | 4.7K | RES; SMT (0603); 4.7K; 0.10%; ±25PPM/°C; 0.0630W |
+| 12 | R4 | - | 1 | ERJ-3EKF3572 | PANASONIC | 35.7K | RES; SMT (0603); 35.7K; 1%; ±100PPM/°C; 0.1000W |
+| 13 | R5 | - | 1 | RCW06033K30FK; RC0603FR- 073K3L;RK73H1J3 301F | VISHAY;YAGEO;VI SHAY | 3.3K | RES; SMT (0603); 3.3K; 1%; ±100PPM/°C; 0.1000W |
+| 14 | R6 | - | 1 | ERJ-3EKF1304 | PANASONIC | 1.3M | RES; SMT (0603); 1.3M; 1%; ±100PPM/°C; 0.1000W |
+| 15 | R7 | - | 1 | CRCW06032M20F K | VISHAY DALE | 2.2M | RES; SMT (0603); 2.2M; 1%; ±100PPM/°C; 0.1000W |
+| 16 | R8, R9 | - | 2 | CRCW060320K0J N | VISHAY DALE | 20K | RES; SMT (0603); 20K; 5%; ±200PPM/°K; 0.1000W |
 
 ## MAX22910 Evaluation Kit
 
@@ -208,20 +208,20 @@ Evaluates: MAX22910
 
 ## MAX22910 Evaluation Kit
 
-|   17 | SPACER1- SPACER4          | -   |   4 | 9032                        | KEYSTONE                               | 9032            | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                                                                        |
-|------|---------------------------|-----|-----|-----------------------------|----------------------------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|   18 | SU1-SU6                   | -   |   6 | S1100-B;SX1100- B;STC02SYAN | KYCON;KYCON;S ULLINS ELECTRONICS CORP. | SX110 0-B       | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.24IN; BLACK; INSULATION = PBT; PHOSPHOR BRONZE CONTACT = GOLD PLATED                                                   |
-|   19 | TP1-TP5, TP24, TP25       | -   |   7 | 5008                        | KEYSTONE                               | N/A             | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.35IN; BOARD HOLE = 0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                    |
-|   20 | TP6-TP8, TP22, TP23, TP29 | -   |   6 | 5007                        | KEYSTONE                               | N/A             | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.35IN; BOARD HOLE = 0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                     |
-|   21 | TP9-TP14, TP26- TP28      | -   |   9 | 5006                        | KEYSTONE                               | N/A             | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.35IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                     |
-|   22 | TP15, TP16, TP21          | -   |   3 | 5005                        | KEYSTONE                               | N/A             | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.35IN; BOARD HOLE = 0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                       |
-|   23 | TP17- TP20                | -   |   4 | 6095                        | KEYSTONE                               | 6095            | CONNECTOR; FEMALE; PANELMOUNT; NON- INSULATED RECESSED HEAD BANANA JACK; STRAIGHT THROUGH; 1PIN                                                                  |
-|   24 | U1                        | -   |   1 | MAX22910                    | ANALOG DEVICES                         | MAX22 910       | EVKIT PART - IC; 20 MILLI-OHM HIGH-SIDE SWITCH FOR APPLICATIONS UP TO 80V; PACKAGE OUTLINE DRAWING NUMBER: 21-100606; LAND PATTERN NUMBER: 90-100213             |
-|   25 | U2                        | -   |   1 | LT3014HVES5                 | LINEAR TECHNOLOGY                      | LT3014 HVES5    | IC, LINEAR REGULATOR, 20mA OUTPUT CURRENT, 1.22V TO 60V ADJUSTABLE OUTPUT, OPERATES FROM 3V TO 80V INPUT VOLTAGE RANGE, VIN(MAX) = ±80V, SOT-23, -40°C TO +125°C |
-|   26 | U3                        | -   |   1 | ADUM342E0BRWZ               | ANALOG DEVICES                         | ADUM 342E0 BRWZ | IC; ISO; 5.7 KV RMS QUAD DIGITAL ISOLATORS; WSOIC16                                                                                                              |
-|   27 | PCB                       | -   |   1 | MAX22910                    | MAXIM                                  | PCB             | PCB:MAX22910                                                                                                                                                     |
-|   28 | D1                        | DNP |   0 | 5.0SMDJ58A                  | BOURNS                                 | 58V             | DIODE; TVS; SMC (DO-214AB); VRM = 58V; IPP = 53.5A                                                                                                               |
-|   29 | R10                       | DNP |   0 | CRCW25120000Z0 EGHP         | VISHAY DRALORIC                        | 0               | RES; SMT (2512); 0; JUMPER; JUMPER; 1.5000W                                                                                                                      |
+| 17 | SPACER1- SPACER4 | - | 4 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| - | - | - | - | - | - | - | - |
+| 18 | SU1-SU6 | - | 6 | S1100-B;SX1100- B;STC02SYAN | KYCON;KYCON;S ULLINS ELECTRONICS CORP. | SX110 0-B | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.24IN; BLACK; INSULATION = PBT; PHOSPHOR BRONZE CONTACT = GOLD PLATED |
+| 19 | TP1-TP5, TP24, TP25 | - | 7 | 5008 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.35IN; BOARD HOLE = 0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 20 | TP6-TP8, TP22, TP23, TP29 | - | 6 | 5007 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.35IN; BOARD HOLE = 0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 21 | TP9-TP14, TP26- TP28 | - | 9 | 5006 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.35IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 22 | TP15, TP16, TP21 | - | 3 | 5005 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.35IN; BOARD HOLE = 0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 23 | TP17- TP20 | - | 4 | 6095 | KEYSTONE | 6095 | CONNECTOR; FEMALE; PANELMOUNT; NON- INSULATED RECESSED HEAD BANANA JACK; STRAIGHT THROUGH; 1PIN |
+| 24 | U1 | - | 1 | MAX22910 | ANALOG DEVICES | MAX22 910 | EVKIT PART - IC; 20 MILLI-OHM HIGH-SIDE SWITCH FOR APPLICATIONS UP TO 80V; PACKAGE OUTLINE DRAWING NUMBER: 21-100606; LAND PATTERN NUMBER: 90-100213 |
+| 25 | U2 | - | 1 | LT3014HVES5 | LINEAR TECHNOLOGY | LT3014 HVES5 | IC, LINEAR REGULATOR, 20mA OUTPUT CURRENT, 1.22V TO 60V ADJUSTABLE OUTPUT, OPERATES FROM 3V TO 80V INPUT VOLTAGE RANGE, VIN(MAX) = ±80V, SOT-23, -40°C TO +125°C |
+| 26 | U3 | - | 1 | ADUM342E0BRWZ | ANALOG DEVICES | ADUM 342E0 BRWZ | IC; ISO; 5.7 KV RMS QUAD DIGITAL ISOLATORS; WSOIC16 |
+| 27 | PCB | - | 1 | MAX22910 | MAXIM | PCB | PCB:MAX22910 |
+| 28 | D1 | DNP | 0 | 5.0SMDJ58A | BOURNS | 58V | DIODE; TVS; SMC (DO-214AB); VRM = 58V; IPP = 53.5A |
+| 29 | R10 | DNP | 0 | CRCW25120000Z0 EGHP | VISHAY DRALORIC | 0 | RES; SMT (2512); 0; JUMPER; JUMPER; 1.5000W |
 
 ## Evaluates: MAX22910
 
@@ -271,9 +271,9 @@ MAX22910 EV Kit PCB Layout -Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/23           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/23 | Initial release | - |
 
 <!-- image -->
 

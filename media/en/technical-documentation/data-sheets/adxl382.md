@@ -63,196 +63,196 @@ Figure 1. Functional Block Diagram
 
 ## TABLE OF CONTENTS
 
-| Features................................................................   | 1                                                              |
-|----------------------------------------------------------------------------|----------------------------------------------------------------|
-| General Description...............................................1        |                                                                |
-| Applications...........................................................    | 1                                                              |
-| Functional Block Diagram......................................1            |                                                                |
-| Specifications........................................................     | 5                                                              |
-| Timing Specifications.........................................             | 8                                                              |
-| Digital Timing Diagrams....................................11              |                                                                |
-| Absolute Maximum Ratings.................................13                |                                                                |
-| Thermal Resistance.........................................                | 13                                                             |
-| Recommended Soldering Profile......................13                      |                                                                |
-| ESD Caution.....................................................13         |                                                                |
-| Pin Configuration and Function Descriptions......                          | 14                                                             |
-| Typical Performance Characteristics...................15                   |                                                                |
-| Theory of Operation.............................................23         |                                                                |
-| Mechanical Device Operation..........................                      | 23                                                             |
-| Operating Modes..............................................23            |                                                                |
-| Standby Mode..................................................23           |                                                                |
-| Measurement Mode.........................................                  | 23                                                             |
-| Selectable Measurement Ranges....................23                        |                                                                |
-| Digital Output....................................................23       |                                                                |
-| Temperature Sensor.........................................24              |                                                                |
-| Axes of Acceleration Sensitivity.......................                    | 24                                                             |
-| Power Sequencing...........................................24              |                                                                |
-| Power Supply Description................................24                 |                                                                |
-| Overrange Protection.......................................25              |                                                                |
-| Self Test............................................................25    |                                                                |
-| Filter.................................................................    | 26                                                             |
-| Noise................................................................30    |                                                                |
-| Power Savings Features.....................................                | 31                                                             |
-| Operating Modes..............................................31            |                                                                |
-| Motion Detection..............................................             | 32                                                             |
-| Activity Detection..............................................32         |                                                                |
-| Inactivity Detection...........................................32          |                                                                |
-| Linking Activity and Inactivity Detection...........                       | 33                                                             |
-| FIFO....................................................................   | 35                                                             |
-| System-Level Power Savings...........................35                    |                                                                |
-| Data Recording and Event Context..................35                       |                                                                |
-| FIFO Configuration...........................................36            |                                                                |
-| FIFO Modes.....................................................            | 36                                                             |
-| FIFO Interrupts.................................................36         |                                                                |
-| FIFO Watermark...............................................36            |                                                                |
-| FIFO Ready......................................................36         |                                                                |
-| FIFO Overrun...................................................36          |                                                                |
-| FIFO Full..........................................................        | 36                                                             |
-| Communications..................................................37         |                                                                |
-| SPI                                                                        | Instructions................................................37 |
-| I 2 C Interface.....................................................       | 37                                                             |
-| I 2 S/TDM                                                                  | Interface.............................................38       |
-| PDM Interface..................................................            | 40                                                             |
+| Features................................................................ | 1 |
+| - | - |
+| General Description...............................................1 |  |
+| Applications........................................................... | 1 |
+| Functional Block Diagram......................................1 |  |
+| Specifications........................................................ | 5 |
+| Timing Specifications......................................... | 8 |
+| Digital Timing Diagrams....................................11 |  |
+| Absolute Maximum Ratings.................................13 |  |
+| Thermal Resistance......................................... | 13 |
+| Recommended Soldering Profile......................13 |  |
+| ESD Caution.....................................................13 |  |
+| Pin Configuration and Function Descriptions...... | 14 |
+| Typical Performance Characteristics...................15 |  |
+| Theory of Operation.............................................23 |  |
+| Mechanical Device Operation.......................... | 23 |
+| Operating Modes..............................................23 |  |
+| Standby Mode..................................................23 |  |
+| Measurement Mode......................................... | 23 |
+| Selectable Measurement Ranges....................23 |  |
+| Digital Output....................................................23 |  |
+| Temperature Sensor.........................................24 |  |
+| Axes of Acceleration Sensitivity....................... | 24 |
+| Power Sequencing...........................................24 |  |
+| Power Supply Description................................24 |  |
+| Overrange Protection.......................................25 |  |
+| Self Test............................................................25 |  |
+| Filter................................................................. | 26 |
+| Noise................................................................30 |  |
+| Power Savings Features..................................... | 31 |
+| Operating Modes..............................................31 |  |
+| Motion Detection.............................................. | 32 |
+| Activity Detection..............................................32 |  |
+| Inactivity Detection...........................................32 |  |
+| Linking Activity and Inactivity Detection........... | 33 |
+| FIFO.................................................................... | 35 |
+| System-Level Power Savings...........................35 |  |
+| Data Recording and Event Context..................35 |  |
+| FIFO Configuration...........................................36 |  |
+| FIFO Modes..................................................... | 36 |
+| FIFO Interrupts.................................................36 |  |
+| FIFO Watermark...............................................36 |  |
+| FIFO Ready......................................................36 |  |
+| FIFO Overrun...................................................36 |  |
+| FIFO Full.......................................................... | 36 |
+| Communications..................................................37 |  |
+| SPI | Instructions................................................37 |
+| I 2 C Interface..................................................... | 37 |
+| I 2 S/TDM | Interface.............................................38 |
+| PDM Interface.................................................. | 40 |
 
-| Additional Features..............................................42                                                                    |                                                     |
-|----------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------|
-| Free Fall Detection...........................................42                                                                       |                                                     |
-| Tap Detection...................................................                                                                       | 42                                                  |
-| External Clock..................................................43                                                                     |                                                     |
-| External Trigger................................................43                                                                     |                                                     |
-| External Synchronization..................................43                                                                           |                                                     |
-| Self Test............................................................47                                                                |                                                     |
-| User Register Protection..................................47                                                                           |                                                     |
-| Concurrent Operating Modes...........................47                                                                                |                                                     |
-| Interrupts..........................................................47                                                                 |                                                     |
-| Status Flags and Error Handling......................47                                                                                |                                                     |
-| Latency................................................................49                                                              |                                                     |
-| Low Latency Mode...........................................49                                                                          |                                                     |
-| Serial Communications........................................50                                                                        |                                                     |
-| SPI Bus Sharing...............................................50                                                                       |                                                     |
-| Register Map.......................................................                                                                    | 51                                                  |
-| Analog Devices Device ID Register.................                                                                                     | 53                                                  |
-| Analog Devices MEMS Device ID Register......54                                                                                         |                                                     |
-| Part ID Register................................................54                                                                     |                                                     |
-| Part ID and Revision ID Register.....................                                                                                  | 54                                                  |
-| Serial Number 0 Register.................................54                                                                            |                                                     |
-| Serial Number 1 Register.................................55                                                                            |                                                     |
-| Serial Number 2 Register.................................55                                                                            |                                                     |
-| Serial Number 3 Register.................................55                                                                            |                                                     |
-| Serial Number 4 Register.................................55                                                                            |                                                     |
-| Serial Number 5 Register.................................56                                                                            |                                                     |
-| Serial Number 6 Register.................................56                                                                            |                                                     |
-| Device Sensor Parameter Registers................56                                                                                    |                                                     |
-| Status 0 Register (Clear on Read)...................58                                                                                 |                                                     |
-| Status 1 Register (Clear on Read)...................59                                                                                 |                                                     |
-| Status 2 Register (Clear on Read)...................60                                                                                 |                                                     |
-| Status 3 Register (Clear on Read)...................61                                                                                 |                                                     |
-| X Axis Data Output Read (High Byte, Bits[15:8]) Register.........................................61                                    |                                                     |
-| X Axis Data Output Read (Low Byte, Bits[7:0]) Register...........................................61                                    |                                                     |
-| Y Axis Data Output Read (High Byte, Bits[15:8]) Register.........................................62 Y Axis Data Output Read (Low Byte, |                                                     |
-| Bits[7:0]) Register...........................................62 Z Axis Data Output Read (High Byte, Bits[15:8])                       |                                                     |
-| Z Axis Data Output Read (Low Byte, Bits[7:0]) Register...........................................63                                    | Register.........................................62 |
-| Temperature Data Output Read (High Byte) Register..........................................................63                          |                                                     |
-| Temperature Data Output Read (Low Byte) and Sensor DSM                                                                                 |                                                     |
-| Register..............................63 FIFO Read Data (from FIFO Block)                                                              | Register...64                                       |
+| Additional Features..............................................42 |  |
+| - | - |
+| Free Fall Detection...........................................42 |  |
+| Tap Detection................................................... | 42 |
+| External Clock..................................................43 |  |
+| External Trigger................................................43 |  |
+| External Synchronization..................................43 |  |
+| Self Test............................................................47 |  |
+| User Register Protection..................................47 |  |
+| Concurrent Operating Modes...........................47 |  |
+| Interrupts..........................................................47 |  |
+| Status Flags and Error Handling......................47 |  |
+| Latency................................................................49 |  |
+| Low Latency Mode...........................................49 |  |
+| Serial Communications........................................50 |  |
+| SPI Bus Sharing...............................................50 |  |
+| Register Map....................................................... | 51 |
+| Analog Devices Device ID Register................. | 53 |
+| Analog Devices MEMS Device ID Register......54 |  |
+| Part ID Register................................................54 |  |
+| Part ID and Revision ID Register..................... | 54 |
+| Serial Number 0 Register.................................54 |  |
+| Serial Number 1 Register.................................55 |  |
+| Serial Number 2 Register.................................55 |  |
+| Serial Number 3 Register.................................55 |  |
+| Serial Number 4 Register.................................55 |  |
+| Serial Number 5 Register.................................56 |  |
+| Serial Number 6 Register.................................56 |  |
+| Device Sensor Parameter Registers................56 |  |
+| Status 0 Register (Clear on Read)...................58 |  |
+| Status 1 Register (Clear on Read)...................59 |  |
+| Status 2 Register (Clear on Read)...................60 |  |
+| Status 3 Register (Clear on Read)...................61 |  |
+| X Axis Data Output Read (High Byte, Bits[15:8]) Register.........................................61 |  |
+| X Axis Data Output Read (Low Byte, Bits[7:0]) Register...........................................61 |  |
+| Y Axis Data Output Read (High Byte, Bits[15:8]) Register.........................................62 Y Axis Data Output Read (Low Byte, |  |
+| Bits[7:0]) Register...........................................62 Z Axis Data Output Read (High Byte, Bits[15:8]) |  |
+| Z Axis Data Output Read (Low Byte, Bits[7:0]) Register...........................................63 | Register.........................................62 |
+| Temperature Data Output Read (High Byte) Register..........................................................63 |  |
+| Temperature Data Output Read (Low Byte) and Sensor DSM |  |
+| Register..............................63 FIFO Read Data (from FIFO Block) | Register...64 |
 
 ## TABLE OF CONTENTS
 
-| FIFO Status Registers......................................64                                                                                                                        |                                                                                                                                                                                      | Tap Threshold Register....................................84                                                                                                                         |                                                                                                                      |
-|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|
-| Miscellaneous 0 (Read Only) Register.............65                                                                                                                                  |                                                                                                                                                                                      | Tap Duration Register.......................................85                                                                                                                       |                                                                                                                      |
-| Miscellaneous 1 (Read Only) Register.............65                                                                                                                                  |                                                                                                                                                                                      | Tap Latency Wait Time Register.......................85                                                                                                                              |                                                                                                                      |
-| Sensor DSM Register.......................................66                                                                                                                         |                                                                                                                                                                                      | Tap Window Register.......................................                                                                                                                           | 85                                                                                                                   |
-| Clock Control Register.....................................                                                                                                                          | 66                                                                                                                                                                                   | Tap Configuration Register...............................86                                                                                                                          |                                                                                                                      |
-| OP_MODE Register.........................................67                                                                                                                          |                                                                                                                                                                                      | Undervoltage and Overrange Configuration                                                                                                                                             |                                                                                                                      |
-| Digital Enable Register.....................................68                                                                                                                       |                                                                                                                                                                                      | Register..........................................................87                                                                                                                 |                                                                                                                      |
-| Data Ready and I 2 C Communication Port Configuration Register....................................69                                                                                 |                                                                                                                                                                                      | SAR Trigger and Digital Filter Configuration Register..........................................................88                                                                    |                                                                                                                      |
-| NVM (EFUSE) User Control Register..............                                                                                                                                      | 70                                                                                                                                                                                   | X-Axis SAR User Offset Register.....................89                                                                                                                               |                                                                                                                      |
-| Register Reset..................................................71                                                                                                                   |                                                                                                                                                                                      | Y-Axis SAR User Offset Register.....................                                                                                                                                 | 89                                                                                                                   |
-| Interrupt Pin 0 Enables MAP0 Register............71                                                                                                                                  |                                                                                                                                                                                      | Z-Axis SAR User Offset Register.....................                                                                                                                                 | 89                                                                                                                   |
-| Interrupt Pin 0 Enables MAP1 Register............72                                                                                                                                  |                                                                                                                                                                                      | X-Axis DSM User Offset Register....................                                                                                                                                  | 89                                                                                                                   |
-| Interrupt Pin 1 Enables MAP0 Register............73                                                                                                                                  |                                                                                                                                                                                      | Y-Axis DSM User Offset Register.....................90                                                                                                                               |                                                                                                                      |
-| Interrupt Pin 1 Enables MAP1 Register............74                                                                                                                                  |                                                                                                                                                                                      | Z-Axis DSM User Offset Register.....................90                                                                                                                               |                                                                                                                      |
-| FIFO Configuration 0 Register.........................                                                                                                                               | 75                                                                                                                                                                                   | Digital Filter Configuration Register..................90                                                                                                                            |                                                                                                                      |
-| FIFO Configuration 1 Register.........................                                                                                                                               | 76                                                                                                                                                                                   | User Temperature Sensor Control Registers...                                                                                                                                         | 92                                                                                                                   |
-| Serial Port Configuration 0 Register.................76                                                                                                                              |                                                                                                                                                                                      | MISO and Gain Scaler Configuration                                                                                                                                                   |                                                                                                                      |
-| Serial Port Configuration 1 Register.................77                                                                                                                              |                                                                                                                                                                                      | Register..........................................................93                                                                                                                 |                                                                                                                      |
-| Serial Port Configuration 2 Register.................77                                                                                                                              |                                                                                                                                                                                      | S OUT0 Pad Control Register.............................                                                                                                                             | 94                                                                                                                   |
-| SYNC and Serial Port Configuration Register..78                                                                                                                                      |                                                                                                                                                                                      | MCLK Pad Register..........................................94                                                                                                                        |                                                                                                                      |
-| PDM Configuration Register.............................79                                                                                                                            |                                                                                                                                                                                      | BCLK Pad Register..........................................95 FSYNC Pad and Resync Configuration                                                                                     |                                                                                                                      |
-| Activity, Inactivity, and PDM Control Register.. Activity and Inactivity and Self Test Control Register..........................................................80                  | 79                                                                                                                                                                                   | Register..........................................................95                                                                                                                 |                                                                                                                      |
-|                                                                                                                                                                                      |                                                                                                                                                                                      | INT0 Pad Control Register...............................96                                                                                                                           |                                                                                                                      |
-| Activity Threshold (High Byte) Register............81                                                                                                                                |                                                                                                                                                                                      | INT1 Pad Control Register...............................97                                                                                                                           |                                                                                                                      |
-| Activity Threshold (Low Byte) Register............                                                                                                                                   | 81                                                                                                                                                                                   | Applications Information......................................                                                                                                                       | 98                                                                                                                   |
-| Timed Activity (High Byte, Bits[23:16])                                                                                                                                              |                                                                                                                                                                                      | Application Examples.......................................98                                                                                                                        |                                                                                                                      |
-| Register..........................................................82                                                                                                                 |                                                                                                                                                                                      | Device Configuration........................................98                                                                                                                       |                                                                                                                      |
-| Timed Activity (Mid Byte, Bits[15:7]) Register..                                                                                                                                     | 82                                                                                                                                                                                   | Power Supply Requirements..........................102                                                                                                                               |                                                                                                                      |
-| Timed Activity (Low Byte, Bits[7:0]) Register...                                                                                                                                     | 82                                                                                                                                                                                   | Interrupts........................................................103                                                                                                                |                                                                                                                      |
-| Inactivity Threshold (High Byte) Register.........83                                                                                                                                 |                                                                                                                                                                                      | Using an External Clock.................................104                                                                                                                          |                                                                                                                      |
-| Inactivity Threshold (Low Byte) Register..........83                                                                                                                                 |                                                                                                                                                                                      | Mechanical Considerations for Mounting.......104                                                                                                                                     |                                                                                                                      |
-| Timed Inactivity (High Byte, Bits[23:16]) Register..........................................................83                                                                       |                                                                                                                                                                                      | PCB Footprint.................................................104                                                                                                                    |                                                                                                                      |
-| Timed Inactivity (Mid Byte, Bits[15:8])                                                                                                                                              |                                                                                                                                                                                      | Outline Dimensions........................................... Ordering Guide...............................................105                                                       | 105                                                                                                                  |
-| Register..........................................................84                                                                                                                 |                                                                                                                                                                                      | Models, Measurement Ranges, and                                                                                                                                                      |                                                                                                                      |
-| Timed Inactivity (Low Byte, Bits[7:0]) Register..........................................................84                                                                          |                                                                                                                                                                                      | Communications Interface............................105                                                                                                                              |                                                                                                                      |
-|                                                                                                                                                                                      |                                                                                                                                                                                      | Evaluation Boards..........................................105                                                                                                                       |                                                                                                                      |
-| REVISION HISTORY                                                                                                                                                                     |                                                                                                                                                                                      |                                                                                                                                                                                      |                                                                                                                      |
-| 10/2025-Rev. 0 to Rev. A                                                                                                                                                             |                                                                                                                                                                                      |                                                                                                                                                                                      |                                                                                                                      |
-| Changes to Features Section..........................................................................................................................                                | Changes to Features Section..........................................................................................................................                                | Changes to Features Section..........................................................................................................................                                | 1                                                                                                                    |
-| Changes to Table 1..........................................................................................................................................5                        | Changes to Table 1..........................................................................................................................................5                        | Changes to Table 1..........................................................................................................................................5                        |                                                                                                                      |
-| Changes to Table 8........................................................................................................................................13                         | Changes to Table 8........................................................................................................................................13                         | Changes to Table 8........................................................................................................................................13                         |                                                                                                                      |
+| FIFO Status Registers......................................64 |  | Tap Threshold Register....................................84 |  |
+| - | - | - | - |
+| Miscellaneous 0 (Read Only) Register.............65 |  | Tap Duration Register.......................................85 |  |
+| Miscellaneous 1 (Read Only) Register.............65 |  | Tap Latency Wait Time Register.......................85 |  |
+| Sensor DSM Register.......................................66 |  | Tap Window Register....................................... | 85 |
+| Clock Control Register..................................... | 66 | Tap Configuration Register...............................86 |  |
+| OP_MODE Register.........................................67 |  | Undervoltage and Overrange Configuration |  |
+| Digital Enable Register.....................................68 |  | Register..........................................................87 |  |
+| Data Ready and I 2 C Communication Port Configuration Register....................................69 |  | SAR Trigger and Digital Filter Configuration Register..........................................................88 |  |
+| NVM (EFUSE) User Control Register.............. | 70 | X-Axis SAR User Offset Register.....................89 |  |
+| Register Reset..................................................71 |  | Y-Axis SAR User Offset Register..................... | 89 |
+| Interrupt Pin 0 Enables MAP0 Register............71 |  | Z-Axis SAR User Offset Register..................... | 89 |
+| Interrupt Pin 0 Enables MAP1 Register............72 |  | X-Axis DSM User Offset Register.................... | 89 |
+| Interrupt Pin 1 Enables MAP0 Register............73 |  | Y-Axis DSM User Offset Register.....................90 |  |
+| Interrupt Pin 1 Enables MAP1 Register............74 |  | Z-Axis DSM User Offset Register.....................90 |  |
+| FIFO Configuration 0 Register......................... | 75 | Digital Filter Configuration Register..................90 |  |
+| FIFO Configuration 1 Register......................... | 76 | User Temperature Sensor Control Registers... | 92 |
+| Serial Port Configuration 0 Register.................76 |  | MISO and Gain Scaler Configuration |  |
+| Serial Port Configuration 1 Register.................77 |  | Register..........................................................93 |  |
+| Serial Port Configuration 2 Register.................77 |  | S OUT0 Pad Control Register............................. | 94 |
+| SYNC and Serial Port Configuration Register..78 |  | MCLK Pad Register..........................................94 |  |
+| PDM Configuration Register.............................79 |  | BCLK Pad Register..........................................95 FSYNC Pad and Resync Configuration |  |
+| Activity, Inactivity, and PDM Control Register.. Activity and Inactivity and Self Test Control Register..........................................................80 | 79 | Register..........................................................95 |  |
+|  |  | INT0 Pad Control Register...............................96 |  |
+| Activity Threshold (High Byte) Register............81 |  | INT1 Pad Control Register...............................97 |  |
+| Activity Threshold (Low Byte) Register............ | 81 | Applications Information...................................... | 98 |
+| Timed Activity (High Byte, Bits[23:16]) |  | Application Examples.......................................98 |  |
+| Register..........................................................82 |  | Device Configuration........................................98 |  |
+| Timed Activity (Mid Byte, Bits[15:7]) Register.. | 82 | Power Supply Requirements..........................102 |  |
+| Timed Activity (Low Byte, Bits[7:0]) Register... | 82 | Interrupts........................................................103 |  |
+| Inactivity Threshold (High Byte) Register.........83 |  | Using an External Clock.................................104 |  |
+| Inactivity Threshold (Low Byte) Register..........83 |  | Mechanical Considerations for Mounting.......104 |  |
+| Timed Inactivity (High Byte, Bits[23:16]) Register..........................................................83 |  | PCB Footprint.................................................104 |  |
+| Timed Inactivity (Mid Byte, Bits[15:8]) |  | Outline Dimensions........................................... Ordering Guide...............................................105 | 105 |
+| Register..........................................................84 |  | Models, Measurement Ranges, and |  |
+| Timed Inactivity (Low Byte, Bits[7:0]) Register..........................................................84 |  | Communications Interface............................105 |  |
+|  |  | Evaluation Boards..........................................105 |  |
+| REVISION HISTORY |  |  |  |
+| 10/2025-Rev. 0 to Rev. A |  |  |  |
+| Changes to Features Section.......................................................................................................................... | Changes to Features Section.......................................................................................................................... | Changes to Features Section.......................................................................................................................... | 1 |
+| Changes to Table 1..........................................................................................................................................5 | Changes to Table 1..........................................................................................................................................5 | Changes to Table 1..........................................................................................................................................5 |  |
+| Changes to Table 8........................................................................................................................................13 | Changes to Table 8........................................................................................................................................13 | Changes to Table 8........................................................................................................................................13 |  |
 | Added Note 1 to Note 4, Table 9....................................................................................................................14 Changes to Figure 16 to Figure | Added Note 1 to Note 4, Table 9....................................................................................................................14 Changes to Figure 16 to Figure | Added Note 1 to Note 4, Table 9....................................................................................................................14 Changes to Figure 16 to Figure | 18................................................................................................................15 |
-| Changes to Figure 19 to Figure 24................................................................................................................16                                  | Changes to Figure 19 to Figure 24................................................................................................................16                                  | Changes to Figure 19 to Figure 24................................................................................................................16                                  |                                                                                                                      |
+| Changes to Figure 19 to Figure 24................................................................................................................16 | Changes to Figure 19 to Figure 24................................................................................................................16 | Changes to Figure 19 to Figure 24................................................................................................................16 |  |
 
 ## TABLE OF CONTENTS
 
-| Changes to Figure 25 Caption to Figure 30 Caption.....................................................................................                      | 17                                                                                                                                           |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
-| Changes to Figure 31 Caption to Figure 36 Caption.....................................................................................                      | 18                                                                                                                                           |
-| Changes to Figure 37 Caption to Figure 42 Caption.....................................................................................                      | 19                                                                                                                                           |
-| Changes to Figure 43 to Figure                                                                                                                              | 45................................................................................................................20                         |
-| Changes to Theory of Operation Section.......................................................................................................23             |                                                                                                                                              |
-| Changes to Selectable Measurement Ranges Section.................................................................................                           | 23                                                                                                                                           |
-| Changes to Overrange Protection Section....................................................................................................                 | 25                                                                                                                                           |
-| Changes to Decimation Filters Section..........................................................................................................28           |                                                                                                                                              |
-| Added Note 1, Table 15.................................................................................................................................     | 30                                                                                                                                           |
-| Changes to Data Recording and Event Context Section and Table 19.........................................................                                   | 35                                                                                                                                           |
-| Changes to FIFO Modes Section...................................................................................................................36          |                                                                                                                                              |
-| Changes to FIFO Watermark Section............................................................................................................36             |                                                                                                                                              |
-| Changes to SPI Instructions Section.............................................................................................................            | 37                                                                                                                                           |
-| Changes to I 2 C Interface Section..................................................................................................................        | 37                                                                                                                                           |
-| Changes to Note 5, Table 22.........................................................................................................................        | 39                                                                                                                                           |
-| Changes to PDM Interface Section and Figure 72........................................................................................                      | 40                                                                                                                                           |
-| Changes to No External Synchronization or Interpolation (SYNC_MODE = b'00) Section...........................44                                             |                                                                                                                                              |
-| Change to External Synchronization with Interpolation (SYNC_MODE = b'10) Section...............................                                             | 46                                                                                                                                           |
-| Changes to Interrupts Section.......................................................................................................................        | 47                                                                                                                                           |
-| Changes to Overrange Section......................................................................................................................48        |                                                                                                                                              |
-| Deleted Table 24; Renumbered                                                                                                                                | Sequentially.................................................................................................48                              |
-| Changes to Figure 78....................................................................................................................................    | 49                                                                                                                                           |
-| Added Note 1, Table 27.................................................................................................................................     | 50                                                                                                                                           |
-| Changes to Table 30......................................................................................................................................51 |                                                                                                                                              |
-| Changes to Table 33......................................................................................................................................54 |                                                                                                                                              |
-| Changes to Part ID and Revision ID Register Section and Table                                                                                               | 34.............................................................54                                                                            |
-| Changes to Serial Number 0 Register Section and Table 35.........................................................................54                         |                                                                                                                                              |
-| Changes to Serial Number 1 Register Section and Table                                                                                                       | 36.........................................................................55                                                                |
-| Changes to Serial Number 2 Register Section and Table                                                                                                       | 37.........................................................................55                                                                |
-| Changes to Serial Number 3 Register Section and Table                                                                                                       | 38.........................................................................55                                                                |
-| Changes to Serial Number 4 Register Section and Table 39.........................................................................55                         |                                                                                                                                              |
-| Changes to Serial Number 5 Register Section and Table 40.........................................................................56                         |                                                                                                                                              |
-| Changes to Serial Number 6 Register Section and Table 41.........................................................................56                         |                                                                                                                                              |
-| Changes to Table                                                                                                                                            | 49......................................................................................................................................59   |
-| Change to Table                                                                                                                                             | 51........................................................................................................................................61 |
-| Changes to Table 58 and Table 59................................................................................................................            | 63                                                                                                                                           |
-| Changes to Miscellaneous 0 (Read Only) Register Section and Table 63....................................................                                    | 65                                                                                                                                           |
-| Changes to Miscellaneous 1 (Read Only) Register Section and Table                                                                                           | 64.................................................... 65                                                                                    |
-| Changes to Table                                                                                                                                            | 72......................................................................................................................................71   |
-| Changes to Table                                                                                                                                            | 74......................................................................................................................................73   |
-| Changes to Table                                                                                                                                            | 76......................................................................................................................................75   |
-| Changes to Undervoltage and Overrange Configuration Register Section and Table 100............................87                                            |                                                                                                                                              |
-| Changes to S OUT0 Pad Control Register Section and Table 112...................................................................                             | 94                                                                                                                                           |
-| Change to Table 117......................................................................................................................................97 |                                                                                                                                              |
-| Changes to Example: FIFO Mode Section....................................................................................................                   | 98                                                                                                                                           |
-| Changes to Example: Activity and Inactivity Detection Mode                                                                                                  | Section.........................................................100                                                                          |
-| Changes to Evaluation Boards....................................................................................................................            | 105                                                                                                                                          |
+| Changes to Figure 25 Caption to Figure 30 Caption..................................................................................... | 17 |
+| - | - |
+| Changes to Figure 31 Caption to Figure 36 Caption..................................................................................... | 18 |
+| Changes to Figure 37 Caption to Figure 42 Caption..................................................................................... | 19 |
+| Changes to Figure 43 to Figure | 45................................................................................................................20 |
+| Changes to Theory of Operation Section.......................................................................................................23 |  |
+| Changes to Selectable Measurement Ranges Section................................................................................. | 23 |
+| Changes to Overrange Protection Section.................................................................................................... | 25 |
+| Changes to Decimation Filters Section..........................................................................................................28 |  |
+| Added Note 1, Table 15................................................................................................................................. | 30 |
+| Changes to Data Recording and Event Context Section and Table 19......................................................... | 35 |
+| Changes to FIFO Modes Section...................................................................................................................36 |  |
+| Changes to FIFO Watermark Section............................................................................................................36 |  |
+| Changes to SPI Instructions Section............................................................................................................. | 37 |
+| Changes to I 2 C Interface Section.................................................................................................................. | 37 |
+| Changes to Note 5, Table 22......................................................................................................................... | 39 |
+| Changes to PDM Interface Section and Figure 72........................................................................................ | 40 |
+| Changes to No External Synchronization or Interpolation (SYNC_MODE = b'00) Section...........................44 |  |
+| Change to External Synchronization with Interpolation (SYNC_MODE = b'10) Section............................... | 46 |
+| Changes to Interrupts Section....................................................................................................................... | 47 |
+| Changes to Overrange Section......................................................................................................................48 |  |
+| Deleted Table 24; Renumbered | Sequentially.................................................................................................48 |
+| Changes to Figure 78.................................................................................................................................... | 49 |
+| Added Note 1, Table 27................................................................................................................................. | 50 |
+| Changes to Table 30......................................................................................................................................51 |  |
+| Changes to Table 33......................................................................................................................................54 |  |
+| Changes to Part ID and Revision ID Register Section and Table | 34.............................................................54 |
+| Changes to Serial Number 0 Register Section and Table 35.........................................................................54 |  |
+| Changes to Serial Number 1 Register Section and Table | 36.........................................................................55 |
+| Changes to Serial Number 2 Register Section and Table | 37.........................................................................55 |
+| Changes to Serial Number 3 Register Section and Table | 38.........................................................................55 |
+| Changes to Serial Number 4 Register Section and Table 39.........................................................................55 |  |
+| Changes to Serial Number 5 Register Section and Table 40.........................................................................56 |  |
+| Changes to Serial Number 6 Register Section and Table 41.........................................................................56 |  |
+| Changes to Table | 49......................................................................................................................................59 |
+| Change to Table | 51........................................................................................................................................61 |
+| Changes to Table 58 and Table 59................................................................................................................ | 63 |
+| Changes to Miscellaneous 0 (Read Only) Register Section and Table 63.................................................... | 65 |
+| Changes to Miscellaneous 1 (Read Only) Register Section and Table | 64.................................................... 65 |
+| Changes to Table | 72......................................................................................................................................71 |
+| Changes to Table | 74......................................................................................................................................73 |
+| Changes to Table | 76......................................................................................................................................75 |
+| Changes to Undervoltage and Overrange Configuration Register Section and Table 100............................87 |  |
+| Changes to S OUT0 Pad Control Register Section and Table 112................................................................... | 94 |
+| Change to Table 117......................................................................................................................................97 |  |
+| Changes to Example: FIFO Mode Section.................................................................................................... | 98 |
+| Changes to Example: Activity and Inactivity Detection Mode | Section.........................................................100 |
+| Changes to Evaluation Boards.................................................................................................................... | 105 |
 
 8/2024-Revision 0: Initial Version
 
@@ -262,136 +262,136 @@ TA = 25°C, supply voltage (V S ) = 3.3 V, x-axis and y-axis acceleration = 0 g 
 
 Table 1. Specifications
 
-| Parameter                                                | Test Conditions/ Comments                            | Min           | Typ   | Max   | Unit     |
-|----------------------------------------------------------|------------------------------------------------------|---------------|-------|-------|----------|
-| SENSOR INPUT                                             | Each axis                                            |               |       |       |          |
-| Full-Scale Range (FSR)                                   | User selectable                                      | ±15, ±30, ±60 |       |       | g        |
-| Nonlinearity 1, 2                                        | Percentage of full scale range (FSR)                 |               |       |       |          |
-|                                                          | ±15 g, ±30 g                                         |               |       | ±0.25 | %FSR     |
-|                                                          | ±60 g                                                |               |       | ±0.75 | %FSR     |
-| Total Harmonic Distortion (THD) Cross-Axis Sensitivity 3 | 13.37 g at 1 kHz                                     |               | 0.1   |       | %FSR %   |
-| Sensor Resonant Frequency 4                              | X-axis and Y-axis                                    |               | 8.3   |       |          |
-|                                                          |                                                      |               | ±2    | ±2.5  |          |
-| Quality Factor 4                                         |                                                      |               | 6.2   |       | kHz      |
-|                                                          | Z-axis                                               |               |       |       | kHz      |
-|                                                          | X-axis and Y-axis                                    |               | 3.0   |       |          |
-|                                                          | Z-axis                                               |               | 1.7   |       |          |
-| SENSITIVITY 5                                            | Each axis                                            |               |       |       |          |
-| Sensitivity                                              | ±15 g                                                |               | +2000 |       | LSB/ g   |
-|                                                          | ±30 g                                                |               | +1000 |       | LSB/ g   |
-|                                                          | ±60 g                                                |               | +500  |       | LSB/ g   |
-| Scale Factor                                             | ±15 g                                                |               | +500  |       | µ g /LSB |
-|                                                          | ±30 g                                                |               | +1000 |       | µ g /LSB |
-|                                                          | ±60 g                                                |               | +2000 |       | µ g /LSB |
-| Sensitivity Error at 25°C                                | X-axis and Y-axis                                    |               | ±1.6  |       | %        |
-|                                                          | Z-axis                                               |               | ±1.8  |       | %        |
-| Sensitivity Change due to Temperature                    | T A = -40°C to +125°C                                |               | +0.02 |       | %/°C     |
-| OUTPUT RESOLUTION                                        | Each axis                                            |               |       |       |          |
-| All g Ranges                                             | Σ-Δ modulator, DSM (high performance)                |               | 16    |       | Bits     |
-|                                                          | Successive approximation register, SAR (low power) 6 |               | 12    |       | Bits     |
-| 0 g OFFSET                                               | Each axis                                            |               |       |       |          |
-| 0 g Output for X OUT , Y OUT , and Z OUT 1, 7            |                                                      | -450          | ±150  | +450  | m g      |
-| 0 g Offset vs. Temperature                               | T A = -40°C to +125°C                                |               | ±2.3  |       | m g /°C  |
-| Bias Repeatability 8                                     | X-axis and Y-axis                                    |               | 230   |       | m g      |
-|                                                          | Z-axis                                               |               | 90    |       | m g      |
-| Vibration Rectification Error (VRE)                      | Offset due to 7.5 g RMS vibration, in 1 g field      |               | 100   |       | m g      |
-| NOISE PERFORMANCE                                        |                                                      |               |       |       |          |
-| Noise Density                                            |                                                      |               |       |       |          |
-| High Performance (HP) Mode 9                             | X-axis and Y-axis                                    |               | 44    |       | µ g /√Hz |
-|                                                          | Z-axis                                               |               | 55    |       | µ g /√Hz |
-| Reduced Bandwidth (RBW) Mode                             | X-axis and Y-axis                                    |               | 58    |       | µ g /√Hz |
-|                                                          | Z-axis                                               |               | 67    |       | µ g /√Hz |
-| Low Power (LP) Mode                                      | X-axis and Y-axis                                    |               | 110   |       | µ g /√Hz |
-|                                                          | Z-axis                                               |               | 140   |       | µ g /√Hz |
-| Very Low Power (VLP) Mode                                | X-axis and Y-axis                                    |               | 360   |       | µ g /√Hz |
-|                                                          | Z-axis                                               |               | 360   |       | µ g /√Hz |
+| Parameter | Test Conditions/ Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| SENSOR INPUT | Each axis |  |  |  |  |
+| Full-Scale Range (FSR) | User selectable | ±15, ±30, ±60 |  |  | g |
+| Nonlinearity 1, 2 | Percentage of full scale range (FSR) |  |  |  |  |
+|  | ±15 g, ±30 g |  |  | ±0.25 | %FSR |
+|  | ±60 g |  |  | ±0.75 | %FSR |
+| Total Harmonic Distortion (THD) Cross-Axis Sensitivity 3 | 13.37 g at 1 kHz |  | 0.1 |  | %FSR % |
+| Sensor Resonant Frequency 4 | X-axis and Y-axis |  | 8.3 |  |  |
+|  |  |  | ±2 | ±2.5 |  |
+| Quality Factor 4 |  |  | 6.2 |  | kHz |
+|  | Z-axis |  |  |  | kHz |
+|  | X-axis and Y-axis |  | 3.0 |  |  |
+|  | Z-axis |  | 1.7 |  |  |
+| SENSITIVITY 5 | Each axis |  |  |  |  |
+| Sensitivity | ±15 g |  | +2000 |  | LSB/ g |
+|  | ±30 g |  | +1000 |  | LSB/ g |
+|  | ±60 g |  | +500 |  | LSB/ g |
+| Scale Factor | ±15 g |  | +500 |  | µ g /LSB |
+|  | ±30 g |  | +1000 |  | µ g /LSB |
+|  | ±60 g |  | +2000 |  | µ g /LSB |
+| Sensitivity Error at 25°C | X-axis and Y-axis |  | ±1.6 |  | % |
+|  | Z-axis |  | ±1.8 |  | % |
+| Sensitivity Change due to Temperature | T A = -40°C to +125°C |  | +0.02 |  | %/°C |
+| OUTPUT RESOLUTION | Each axis |  |  |  |  |
+| All g Ranges | Σ-Δ modulator, DSM (high performance) |  | 16 |  | Bits |
+|  | Successive approximation register, SAR (low power) 6 |  | 12 |  | Bits |
+| 0 g OFFSET | Each axis |  |  |  |  |
+| 0 g Output for X OUT , Y OUT , and Z OUT 1, 7 |  | -450 | ±150 | +450 | m g |
+| 0 g Offset vs. Temperature | T A = -40°C to +125°C |  | ±2.3 |  | m g /°C |
+| Bias Repeatability 8 | X-axis and Y-axis |  | 230 |  | m g |
+|  | Z-axis |  | 90 |  | m g |
+| Vibration Rectification Error (VRE) | Offset due to 7.5 g RMS vibration, in 1 g field |  | 100 |  | m g |
+| NOISE PERFORMANCE |  |  |  |  |  |
+| Noise Density |  |  |  |  |  |
+| High Performance (HP) Mode 9 | X-axis and Y-axis |  | 44 |  | µ g /√Hz |
+|  | Z-axis |  | 55 |  | µ g /√Hz |
+| Reduced Bandwidth (RBW) Mode | X-axis and Y-axis |  | 58 |  | µ g /√Hz |
+|  | Z-axis |  | 67 |  | µ g /√Hz |
+| Low Power (LP) Mode | X-axis and Y-axis |  | 110 |  | µ g /√Hz |
+|  | Z-axis |  | 140 |  | µ g /√Hz |
+| Very Low Power (VLP) Mode | X-axis and Y-axis |  | 360 |  | µ g /√Hz |
+|  | Z-axis |  | 360 |  | µ g /√Hz |
 
 ## SPECIFICATIONS
 
 Table 1. Specifications (Continued)
 
-| Parameter                                                | Test Conditions/ Comments                | Min         | Typ   | Max       | Unit       |
-|----------------------------------------------------------|------------------------------------------|-------------|-------|-----------|------------|
-| Ultra-Low Power (ULP) Mode                               | X-axis and Y-axis                        |             | 650   |           | µ g /√Hz   |
-|                                                          | Z-axis                                   |             | 650   |           | µ g /√Hz   |
-| Heart Sounds (HS) Mode                                   | Z-axis                                   |             | 230   |           | µ g /√Hz   |
-| Output Noise 10                                          |                                          |             |       |           |            |
-| HP Mode                                                  | X-axis and Y-axis                        |             | 3.9   |           | m g RMS    |
-|                                                          | Z-axis                                   |             | 4.9   |           | m g RMS    |
-| RBW Mode                                                 | X-axis and Y-axis                        |             | 3.7   |           | m g RMS    |
-|                                                          | Z-axis                                   |             | 4.3   |           | m g RMS    |
-| LP Mode                                                  | X-axis and Y-axis                        |             | 5.0   |           | m g RMS    |
-|                                                          | Z-axis                                   |             | 6.3   |           | m g RMS    |
-| VLP Mode                                                 | X-axis and Y-axis                        |             | 8.0   |           | m g RMS    |
-|                                                          | Z-axis                                   |             | 8.0   |           | m g RMS    |
-| ULP Mode                                                 | X-axis and Y-axis                        |             | 4.6   |           | m g RMS    |
-|                                                          | Z-axis                                   |             | 4.7   |           | m g RMS    |
-| HS Mode                                                  | Z-axis                                   |             | 5.3   |           | m g RMS    |
-| Velocity Random Walk (VRW)                               | X-axis and Y-axis                        |             | 23    |           | mm/sec/√hr |
-|                                                          | Z-axis                                   |             | 30    |           | mm/sec/√hr |
-| Bias Stability                                           | All axes                                 |             | 15    |           | μ g        |
-| BANDWIDTH                                                | All configurable filters set to default  |             |       |           |            |
-| Bandwidth (-3 dB Corner)                                 |                                          |             |       |           |            |
-| HP Mode                                                  |                                          |             | 8000  |           | Hz         |
-| RBW Mode                                                 |                                          |             | 4000  |           | Hz         |
-| LP Mode                                                  |                                          |             | 2000  |           | Hz         |
-| VLP Mode                                                 |                                          |             | 500   |           | Hz         |
-| ULP Mode                                                 |                                          |             | 50    |           | Hz         |
-| HS Mode                                                  |                                          |             | 400   |           | Hz         |
-| Relative Flatness                                        |                                          |             |       |           |            |
-| HP Mode                                                  |                                          |             |       |           |            |
-| Without Digital Correction (<5 kHz) 11                   | X-axis and Y-axis                        |             | 3.5   |           | dB         |
-|                                                          | Z-axis                                   |             | 4.5   |           | dB         |
-| With Digital Correction (<7.6 kHz) 11                    | X-axis and Y-axis                        |             | 0.5   |           | dB         |
-|                                                          | Z-axis                                   |             | 0.5   |           | dB         |
-| RBW Mode                                                 |                                          |             |       |           |            |
-| Without Digital Correction (<4 kHz) 11                   | X-axis and Y-axis                        |             | 1.5   |           | dB         |
-|                                                          | Z-axis                                   |             | 2     |           | dB         |
-| SELF TEST                                                |                                          |             |       |           |            |
-| Self Test Delta (STΔ) 12                                 | X-axis and Y-axis                        | 2.0         | 3.8   | 5.5       | g          |
-|                                                          | Z-axis                                   | 1.8         | 2.9   | 4.0       | g          |
-| POWER SUPPLY                                             |                                          |             |       |           |            |
-| Operating Voltage Range (V S )                           |                                          | 2.25        |       | 3.6       | V          |
-| Input and Output Voltage Range (V DDIO )                 | T A = -25°C to +85°C T = -40°C to +125°C | +1.14 +1.62 |       | +3.6 +3.6 | V V        |
-| V 1P8 with Internal Low Dropout Regulator (LDO) Bypassed | V SUPPLY = 0 V                           | 1.62        | 1.8   | 1.98      | V          |
-| Supply Reset Threshold (V RESET )                        |                                          |             |       | 1.22      | V          |
-| Rise Time                                                |                                          | 1           |       |           | ms         |
-| Hold Time                                                | 0 V to 90% of V S                        |             |       | 4         | ms         |
-| Supply Current 13                                        | LDO enabled                              |             |       |           |            |
+| Parameter | Test Conditions/ Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| Ultra-Low Power (ULP) Mode | X-axis and Y-axis |  | 650 |  | µ g /√Hz |
+|  | Z-axis |  | 650 |  | µ g /√Hz |
+| Heart Sounds (HS) Mode | Z-axis |  | 230 |  | µ g /√Hz |
+| Output Noise 10 |  |  |  |  |  |
+| HP Mode | X-axis and Y-axis |  | 3.9 |  | m g RMS |
+|  | Z-axis |  | 4.9 |  | m g RMS |
+| RBW Mode | X-axis and Y-axis |  | 3.7 |  | m g RMS |
+|  | Z-axis |  | 4.3 |  | m g RMS |
+| LP Mode | X-axis and Y-axis |  | 5.0 |  | m g RMS |
+|  | Z-axis |  | 6.3 |  | m g RMS |
+| VLP Mode | X-axis and Y-axis |  | 8.0 |  | m g RMS |
+|  | Z-axis |  | 8.0 |  | m g RMS |
+| ULP Mode | X-axis and Y-axis |  | 4.6 |  | m g RMS |
+|  | Z-axis |  | 4.7 |  | m g RMS |
+| HS Mode | Z-axis |  | 5.3 |  | m g RMS |
+| Velocity Random Walk (VRW) | X-axis and Y-axis |  | 23 |  | mm/sec/√hr |
+|  | Z-axis |  | 30 |  | mm/sec/√hr |
+| Bias Stability | All axes |  | 15 |  | μ g |
+| BANDWIDTH | All configurable filters set to default |  |  |  |  |
+| Bandwidth (-3 dB Corner) |  |  |  |  |  |
+| HP Mode |  |  | 8000 |  | Hz |
+| RBW Mode |  |  | 4000 |  | Hz |
+| LP Mode |  |  | 2000 |  | Hz |
+| VLP Mode |  |  | 500 |  | Hz |
+| ULP Mode |  |  | 50 |  | Hz |
+| HS Mode |  |  | 400 |  | Hz |
+| Relative Flatness |  |  |  |  |  |
+| HP Mode |  |  |  |  |  |
+| Without Digital Correction (<5 kHz) 11 | X-axis and Y-axis |  | 3.5 |  | dB |
+|  | Z-axis |  | 4.5 |  | dB |
+| With Digital Correction (<7.6 kHz) 11 | X-axis and Y-axis |  | 0.5 |  | dB |
+|  | Z-axis |  | 0.5 |  | dB |
+| RBW Mode |  |  |  |  |  |
+| Without Digital Correction (<4 kHz) 11 | X-axis and Y-axis |  | 1.5 |  | dB |
+|  | Z-axis |  | 2 |  | dB |
+| SELF TEST |  |  |  |  |  |
+| Self Test Delta (STΔ) 12 | X-axis and Y-axis | 2.0 | 3.8 | 5.5 | g |
+|  | Z-axis | 1.8 | 2.9 | 4.0 | g |
+| POWER SUPPLY |  |  |  |  |  |
+| Operating Voltage Range (V S ) |  | 2.25 |  | 3.6 | V |
+| Input and Output Voltage Range (V DDIO ) | T A = -25°C to +85°C T = -40°C to +125°C | +1.14 +1.62 |  | +3.6 +3.6 | V V |
+| V 1P8 with Internal Low Dropout Regulator (LDO) Bypassed | V SUPPLY = 0 V | 1.62 | 1.8 | 1.98 | V |
+| Supply Reset Threshold (V RESET ) |  |  |  | 1.22 | V |
+| Rise Time |  | 1 |  |  | ms |
+| Hold Time | 0 V to 90% of V S |  |  | 4 | ms |
+| Supply Current 13 | LDO enabled |  |  |  |  |
 
 ## SPECIFICATIONS
 
 Table 1. Specifications (Continued)
 
-| Parameter                   | Test Conditions/ Comments   | Min   | Typ   | Max   | Unit   |
-|-----------------------------|-----------------------------|-------|-------|-------|--------|
-| HP Mode                     |                             |       | 520   |       | µA     |
-| RBW Mode                    |                             |       | 350   |       | µA     |
-| LP Mode                     |                             |       | 200   |       | µA     |
-| VLP Mode                    |                             |       | 44    |       | µA     |
-| ULP Mode                    |                             |       | 33    |       | µA     |
-| HS Mode                     |                             |       | 32    |       | µA     |
-| Standby                     |                             |       | 6.8   |       | µA     |
-| Turn-On Time 14             |                             |       |       |       |        |
-| Standby to Valid Data Time  |                             |       |       | 2     | ms     |
-| Power-Up to Standby         |                             |       |       | 3     | ms     |
-| CLOCK                       |                             |       |       |       |        |
-| Internal Oscillator         |                             |       | 1024  |       | kHz    |
-| DELAYS                      |                             |       |       |       |        |
-| Group Delay                 |                             |       |       |       |        |
-| Default Mode                | X-axis and Y-axis           |       | 350   |       | µs     |
-|                             | Z-axis                      |       | 370   |       | µs     |
-| Low Latency Mode 15         |                             |       |       |       |        |
-| I 2 S/TDM                   | X-axis and Y-axis           |       | 80    |       | µs     |
-|                             | Z-axis                      |       | 85    |       | µs     |
-| PDM                         | X-axis and Y-axis           |       | 20    |       | µs     |
-|                             | Z-axis                      |       | 25    |       | µs     |
-| TEMPERATURE SENSOR 1, 16    |                             |       |       |       |        |
-| Output at 25°C              |                             |       | 550   |       | LSB    |
-| Sensitivity                 |                             |       | 10.2  |       | LSB/°C |
-| Sensitivity Error           |                             |       | 0.06  |       | %      |
-| ENVIRONMENTAL               |                             |       |       |       |        |
-| Operating Temperature Range |                             | -40   |       | +125  | °C     |
+| Parameter | Test Conditions/ Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| HP Mode |  |  | 520 |  | µA |
+| RBW Mode |  |  | 350 |  | µA |
+| LP Mode |  |  | 200 |  | µA |
+| VLP Mode |  |  | 44 |  | µA |
+| ULP Mode |  |  | 33 |  | µA |
+| HS Mode |  |  | 32 |  | µA |
+| Standby |  |  | 6.8 |  | µA |
+| Turn-On Time 14 |  |  |  |  |  |
+| Standby to Valid Data Time |  |  |  | 2 | ms |
+| Power-Up to Standby |  |  |  | 3 | ms |
+| CLOCK |  |  |  |  |  |
+| Internal Oscillator |  |  | 1024 |  | kHz |
+| DELAYS |  |  |  |  |  |
+| Group Delay |  |  |  |  |  |
+| Default Mode | X-axis and Y-axis |  | 350 |  | µs |
+|  | Z-axis |  | 370 |  | µs |
+| Low Latency Mode 15 |  |  |  |  |  |
+| I 2 S/TDM | X-axis and Y-axis |  | 80 |  | µs |
+|  | Z-axis |  | 85 |  | µs |
+| PDM | X-axis and Y-axis |  | 20 |  | µs |
+|  | Z-axis |  | 25 |  | µs |
+| TEMPERATURE SENSOR 1, 16 |  |  |  |  |  |
+| Output at 25°C |  |  | 550 |  | LSB |
+| Sensitivity |  |  | 10.2 |  | LSB/°C |
+| Sensitivity Error |  |  | 0.06 |  | % |
+| ENVIRONMENTAL |  |  |  |  |  |
+| Operating Temperature Range |  | -40 |  | +125 | °C |
 
 2 Nonlinearity is measured with a DC input stimulus.
 
@@ -429,40 +429,40 @@ Table 1. Specifications (Continued)
 
 Table 2. I 2 C Input and Output Levels and Timing (T A = 25°C, V S = 3.3 V, and V DDIO = 3.3 V) 1
 
-|                                      |         | Test Conditions/                    | I2C_HSM_EN = 0 (Fast Mode)   | I2C_HSM_EN = 0 (Fast Mode)   | I2C_HSM_EN = 1 (High Speed Mode)   | I2C_HSM_EN = 1 (High Speed Mode)   | I2C_HSM_EN = 1 (High Speed Mode)   |
-|--------------------------------------|---------|-------------------------------------|------------------------------|------------------------------|------------------------------------|------------------------------------|------------------------------------|
-| Parameter                            | Symbol  | Comments                            | Min                          | Max                          | Min                                | Max                                | Unit                               |
-| DC INPUT LEVELS                      |         |                                     |                              |                              |                                    |                                    |                                    |
-| Low Level                            | V IL    |                                     |                              | 0.3 × V DDIO                 |                                    | 0.3 × V DDIO                       | V                                  |
-| High Level                           | V IH    |                                     | 0.7 × V DDIO                 |                              | 0.7 × V DDIO                       |                                    | V                                  |
-| Hysteresis of Schmitt Trigger Inputs | V HYS   |                                     | 0.05 × V DDIO                |                              | 0.1 × V DDIO                       |                                    | V                                  |
-| Input Current                        | I IL    | 0.1 × V DDIO < V IN < 0.9 × V DDIO  | -10                          | +10                          |                                    |                                    | µA                                 |
-| DC OUTPUT LEVELS                     |         |                                     |                              |                              |                                    |                                    |                                    |
-| Output Voltage                       | V OL    | Low level current (I OL ) = 7 mA    |                              |                              |                                    |                                    |                                    |
-| Low Level                            | V OL1   | V DDIO > 2 V                        |                              | 0.4                          |                                    |                                    | V                                  |
-|                                      | V OL2   | V DDIO ≤ 2 V                        |                              | 0.2 × V DDIO                 |                                    |                                    | V                                  |
-| Output Current                       | V IH    |                                     | 0.7 × V DDIO                 |                              | 0.7 × V DDIO                       |                                    | V                                  |
-| Low Level                            | I OL    | V OL = 0.4 V                        | 20                           |                              |                                    |                                    | mA                                 |
-|                                      |         | V OL = 0.6 V                        | 6                            |                              |                                    |                                    | mA                                 |
-| SCL Frequency                        |         |                                     | 0.01                         | 1                            | 0.01                               | 3.4                                | MHz                                |
-| SCL High Time                        | t HIGH  |                                     | 260                          |                              | 60                                 |                                    | ns                                 |
-| SCL Low Time                         | t LOW   |                                     | 500                          |                              | 160                                |                                    | ns                                 |
-| Start Setup Time                     | t SUSTA |                                     | 260                          |                              | 160                                |                                    | ns                                 |
-| Start Hold Time                      | t HDSTA |                                     | 260                          |                              | 160                                |                                    | ns                                 |
-| SDA Setup Time                       | t SUDAT |                                     | 50                           |                              | 10                                 |                                    | ns                                 |
-| SDA Hold Time                        | t HDDAT |                                     | 0                            |                              | 0                                  |                                    | ns                                 |
-| Stop Setup Time                      | t SUSTO |                                     | 360                          |                              | 160                                |                                    | ns                                 |
-| Bus Free Time                        | t BUF   |                                     | 500                          |                              |                                    |                                    | ns                                 |
-| SCL Input Rise Time                  | t RCL   |                                     |                              | 120                          |                                    | 80                                 | ns                                 |
-| SCL Input Fall Time                  | t FCL   |                                     |                              | 120                          |                                    | 80                                 | ns                                 |
-| SDA Input Rise Time                  | t RDA   |                                     |                              | 120                          |                                    | 160                                | ns                                 |
-| SDA Input Fall Time                  | t FDA   |                                     |                              | 120                          |                                    | 160                                | ns                                 |
-| Width of Spike to Suppress           | t SP    | Not shown in Figure                 |                              | 50                           |                                    | 10                                 | ns                                 |
-| AC OUTPUT LEVELS                     |         |                                     |                              |                              |                                    |                                    |                                    |
-| Propagation Delay                    |         | Load capacitance (C LOAD ) = 500 pF |                              |                              |                                    |                                    |                                    |
-| Data                                 | t VDDAT |                                     | 97                           | 450                          | 27                                 | 135                                | ns                                 |
-| Acknowledge                          | t VDACK |                                     |                              | 450                          |                                    |                                    | ns                                 |
-| Output Fall Time                     | t F     | Not shown in Figure                 | 20 × (V DDIO /5.5)           | 120                          |                                    |                                    | ns                                 |
+|  |  | Test Conditions/ | I2C_HSM_EN = 0 (Fast Mode) | I2C_HSM_EN = 0 (Fast Mode) | I2C_HSM_EN = 1 (High Speed Mode) | I2C_HSM_EN = 1 (High Speed Mode) | I2C_HSM_EN = 1 (High Speed Mode) |
+| - | - | - | - | - | - | - | - |
+| Parameter | Symbol | Comments | Min | Max | Min | Max | Unit |
+| DC INPUT LEVELS |  |  |  |  |  |  |  |
+| Low Level | V IL |  |  | 0.3 × V DDIO |  | 0.3 × V DDIO | V |
+| High Level | V IH |  | 0.7 × V DDIO |  | 0.7 × V DDIO |  | V |
+| Hysteresis of Schmitt Trigger Inputs | V HYS |  | 0.05 × V DDIO |  | 0.1 × V DDIO |  | V |
+| Input Current | I IL | 0.1 × V DDIO < V IN < 0.9 × V DDIO | -10 | +10 |  |  | µA |
+| DC OUTPUT LEVELS |  |  |  |  |  |  |  |
+| Output Voltage | V OL | Low level current (I OL ) = 7 mA |  |  |  |  |  |
+| Low Level | V OL1 | V DDIO > 2 V |  | 0.4 |  |  | V |
+|  | V OL2 | V DDIO ≤ 2 V |  | 0.2 × V DDIO |  |  | V |
+| Output Current | V IH |  | 0.7 × V DDIO |  | 0.7 × V DDIO |  | V |
+| Low Level | I OL | V OL = 0.4 V | 20 |  |  |  | mA |
+|  |  | V OL = 0.6 V | 6 |  |  |  | mA |
+| SCL Frequency |  |  | 0.01 | 1 | 0.01 | 3.4 | MHz |
+| SCL High Time | t HIGH |  | 260 |  | 60 |  | ns |
+| SCL Low Time | t LOW |  | 500 |  | 160 |  | ns |
+| Start Setup Time | t SUSTA |  | 260 |  | 160 |  | ns |
+| Start Hold Time | t HDSTA |  | 260 |  | 160 |  | ns |
+| SDA Setup Time | t SUDAT |  | 50 |  | 10 |  | ns |
+| SDA Hold Time | t HDDAT |  | 0 |  | 0 |  | ns |
+| Stop Setup Time | t SUSTO |  | 360 |  | 160 |  | ns |
+| Bus Free Time | t BUF |  | 500 |  |  |  | ns |
+| SCL Input Rise Time | t RCL |  |  | 120 |  | 80 | ns |
+| SCL Input Fall Time | t FCL |  |  | 120 |  | 80 | ns |
+| SDA Input Rise Time | t RDA |  |  | 120 |  | 160 | ns |
+| SDA Input Fall Time | t FDA |  |  | 120 |  | 160 | ns |
+| Width of Spike to Suppress | t SP | Not shown in Figure |  | 50 |  | 10 | ns |
+| AC OUTPUT LEVELS |  |  |  |  |  |  |  |
+| Propagation Delay |  | Load capacitance (C LOAD ) = 500 pF |  |  |  |  |  |
+| Data | t VDDAT |  | 97 | 450 | 27 | 135 | ns |
+| Acknowledge | t VDACK |  |  | 450 |  |  | ns |
+| Output Fall Time | t F | Not shown in Figure | 20 × (V DDIO /5.5) | 120 |  |  | ns |
 
 1 Timing may be different with I2C\_SDA\_SLOW enabled.
 
@@ -470,36 +470,36 @@ Table 2. I 2 C Input and Output Levels and Timing (T A = 25°C, V S = 3.3 V, and
 
 Table 3. SPI Digital Input and Output (T A = 25°C, V S = 3.3 V, and V DDIO = 3.3 V)
 
-|                           |        |                                | Limit 1      | Limit 1      |      |
-|---------------------------|--------|--------------------------------|--------------|--------------|------|
-| Parameter                 | Symbol | Test Conditions/Comments       | Min          | Max          | Unit |
-| DIGITAL INPUT             |        |                                |              |              |      |
-| Low Level Input Voltage   | V IL   |                                |              | 0.3 × V DDIO | V    |
-| High Level Input Voltage  | V IH   |                                | 0.7 × V DDIO |              | V    |
-| Low Level Input Current   | I IL   | Input voltage (V IN ) = V DDIO |              | -0.1         | µA   |
-| High Level Input Current  | I IH   | V IN = 0 V                     | 0.1          |              | µA   |
-| DIGITAL OUTPUT            |        |                                |              |              |      |
-| Low Level Output Voltage  | V OL   | I OL = I OL, MIN               |              | 0.2 × V DDIO | V    |
-| High Level Output Voltage | V OH   | I OH = I OH, MAX               | 0.8 × V DDIO |              | V    |
-| Low Level Output Current  | I OL   | V OL = V OL, MAX               | 1            |              | mA   |
-| High Level Output Current | I OH   | V OH = V OH, MIN               |              | -2           | mA   |
+|  |  |  | Limit 1 | Limit 1 |  |
+| - | - | - | - | - | - |
+| Parameter | Symbol | Test Conditions/Comments | Min | Max | Unit |
+| DIGITAL INPUT |  |  |  |  |  |
+| Low Level Input Voltage | V IL |  |  | 0.3 × V DDIO | V |
+| High Level Input Voltage | V IH |  | 0.7 × V DDIO |  | V |
+| Low Level Input Current | I IL | Input voltage (V IN ) = V DDIO |  | -0.1 | µA |
+| High Level Input Current | I IH | V IN = 0 V | 0.1 |  | µA |
+| DIGITAL OUTPUT |  |  |  |  |  |
+| Low Level Output Voltage | V OL | I OL = I OL, MIN |  | 0.2 × V DDIO | V |
+| High Level Output Voltage | V OH | I OH = I OH, MAX | 0.8 × V DDIO |  | V |
+| Low Level Output Current | I OL | V OL = V OL, MAX | 1 |  | mA |
+| High Level Output Current | I OH | V OH = V OH, MIN |  | -2 | mA |
 
 Table 4. SPI Timing (T A = 25°C, V S = 3.3 V, and V DDIO = 3.3 V)
 
-| Parameter   | Limit 1, 2, 3   | Limit 1, 2, 3   | Unit   |                                                            |
-|-------------|-----------------|-----------------|--------|------------------------------------------------------------|
-| Parameter   | Min             | Max             | Unit   |                                                            |
-| f CLK       | 0.1             | 8               | MHz    | Clock frequency                                            |
-| t CSS       | 100             |                 | ns     | CS setup time                                              |
-| t CSH       | 0.02            | 1000            | µs     | CS hold time                                               |
-| t CSD       | 20              |                 | ns     | CS disable time                                            |
-| t SU        | 20              |                 | ns     | Data setup time                                            |
-| t HD        | 20              |                 | ns     | Data hold time                                             |
-| t HIGH      | 50              |                 | ns     | Clock high time                                            |
-| t LOW       | 50              |                 | ns     | Clock low time                                             |
-| t CLE       | 25              |                 | ns     | Clock enable time                                          |
-| t V         | 0               | 50              | ns     | Output valid from clock low (not shown in timing diagrams) |
-| t DIS       | 0               | 25              | ns     | Output disable time (not shown in timing diagrams)         |
+| Parameter | Limit 1, 2, 3 | Limit 1, 2, 3 | Unit |  |
+| - | - | - | - | - |
+| Parameter | Min | Max | Unit |  |
+| f CLK | 0.1 | 8 | MHz | Clock frequency |
+| t CSS | 100 |  | ns | CS setup time |
+| t CSH | 0.02 | 1000 | µs | CS hold time |
+| t CSD | 20 |  | ns | CS disable time |
+| t SU | 20 |  | ns | Data setup time |
+| t HD | 20 |  | ns | Data hold time |
+| t HIGH | 50 |  | ns | Clock high time |
+| t LOW | 50 |  | ns | Clock low time |
+| t CLE | 25 |  | ns | Clock enable time |
+| t V | 0 | 50 | ns | Output valid from clock low (not shown in timing diagrams) |
+| t DIS | 0 | 25 | ns | Output disable time (not shown in timing diagrams) |
 
 Figure 3. SPI Timing Diagram-Single-Byte Write
 
@@ -513,23 +513,23 @@ Figure 5. SPI Timing Diagram-Multibyte Write
 
 Table 5. I 2 S, TDM, and PDM Timing (T A = 25°C, V S = 3.3 V, and V DDIO = 3.3 V)
 
-| Parameter   | Min   | Max    | Unit   | Description                                                                                       |
-|-------------|-------|--------|--------|---------------------------------------------------------------------------------------------------|
-| SERIAL PORT |       |        |        |                                                                                                   |
-| t BL        | 18    |        | ns     | BCLK low pulse width (controller and subordinate modes)                                           |
-| t BH        | 18    |        | ns     | BCLK high pulse width (controller and subordinate modes)                                          |
-| f BCLK      | 0.768 | 24.576 | MHz    | BCLK frequency                                                                                    |
-| t LS        | 3     |        | ns     | FSYNC setup, time to BCLK rising (subordinate mode)                                               |
-| t LH        | 5     |        | ns     | FSYNC hold, time from BCLK rising (subordinate mode)                                              |
-| f SYNC      | 4     | 96     | kHz    | FSYNC frequency                                                                                   |
-| t TS        |       | 6      | ns     | BCLK falling to FSYNC timing skew (controller mode)                                               |
-| t SOD       | 0     | 30     | ns     | S OUTx delay, time from BCLK falling (controller and subordinate modes), V DDIO at 1.62 V minimum |
-|             | 0     | 80     | ns     | S OUTx delay, time from BCLK falling (controller and subordinate modes), V DDIO at 1.14 V minimum |
-| t SOTD      | 0     | 15     | ns     | BCLK falling to S OUTx driven in tristate mode                                                    |
-| t SOTX      | 0     | 15     | ns     | BCLK falling to S OUTx tristated in tristate mode                                                 |
-| PDM OUTPUT  |       |        |        |                                                                                                   |
-| f PDM_CLK   | 0.768 | 24.576 | MHz    | PDM clock frequency                                                                               |
-| t HOLD      | 35    | 46     | ns     | PDM data hold time                                                                                |
+| Parameter | Min | Max | Unit | Description |
+| - | - | - | - | - |
+| SERIAL PORT |  |  |  |  |
+| t BL | 18 |  | ns | BCLK low pulse width (controller and subordinate modes) |
+| t BH | 18 |  | ns | BCLK high pulse width (controller and subordinate modes) |
+| f BCLK | 0.768 | 24.576 | MHz | BCLK frequency |
+| t LS | 3 |  | ns | FSYNC setup, time to BCLK rising (subordinate mode) |
+| t LH | 5 |  | ns | FSYNC hold, time from BCLK rising (subordinate mode) |
+| f SYNC | 4 | 96 | kHz | FSYNC frequency |
+| t TS |  | 6 | ns | BCLK falling to FSYNC timing skew (controller mode) |
+| t SOD | 0 | 30 | ns | S OUTx delay, time from BCLK falling (controller and subordinate modes), V DDIO at 1.62 V minimum |
+|  | 0 | 80 | ns | S OUTx delay, time from BCLK falling (controller and subordinate modes), V DDIO at 1.14 V minimum |
+| t SOTD | 0 | 15 | ns | BCLK falling to S OUTx driven in tristate mode |
+| t SOTX | 0 | 15 | ns | BCLK falling to S OUTx tristated in tristate mode |
+| PDM OUTPUT |  |  |  |  |
+| f PDM_CLK | 0.768 | 24.576 | MHz | PDM clock frequency |
+| t HOLD | 35 | 46 | ns | PDM data hold time |
 
 ## SPECIFICATIONS
 
@@ -561,14 +561,14 @@ Figure 10. PDM Output Timing Diagram
 
 Table 6. Absolute Maximum Ratings
 
-| Parameter                                                                                       | Rating                   |
-|-------------------------------------------------------------------------------------------------|--------------------------|
-| Mechanical Shock (Any Axis, 0.2 ms)                                                             | 10,000 g                 |
-| V S                                                                                             | -0.3 V to +4.0 V         |
-| V DDIO                                                                                          | -0.3 V to +4.0 V         |
-| V 1P8 Configured as Input                                                                       | -0.3 V to +2.0 V         |
+| Parameter | Rating |
+| - | - |
+| Mechanical Shock (Any Axis, 0.2 ms) | 10,000 g |
+| V S | -0.3 V to +4.0 V |
+| V DDIO | -0.3 V to +4.0 V |
+| V 1P8 Configured as Input | -0.3 V to +2.0 V |
 | Digital Inputs (FSYNC, SCLK/SCL, SDI/SDA, SDO/ASEL0, CS/ASEL1, S OUT0 , S OUT1 /MCLK, and BCLK) | -0.3 V to V DDIO + 0.3 V |
-| Temperature Range (Storage)                                                                     | -55°C to +150°C          |
+| Temperature Range (Storage) | -55°C to +150°C |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -582,9 +582,9 @@ Thermal resistance values specified in Table 7 are simulated based on JEDEC spec
 
 Table 7. Package Characteristics
 
-| Package Type   |   θ JA |   θ JC |   Ψ JT |   Ψ JB | Unit   |
-|----------------|--------|--------|--------|--------|--------|
-| CC-14-3        |   71.3 |     46 |    2.9 |     47 | °C/W   |
+| Package Type | θ JA | θ JC | Ψ JT | Ψ JB | Unit |
+| - | - | - | - | - | - |
+| CC-14-3 | 71.3 | 46 | 2.9 | 47 | °C/W |
 
 ## RECOMMENDED SOLDERING PROFILE
 
@@ -596,22 +596,22 @@ Figure 11. Recommended Soldering Profile
 
 Table 8. Recommended Soldering Profile
 
-|                                                   | Condition         | Condition         |
-|---------------------------------------------------|-------------------|-------------------|
-| Profile Feature                                   | Sn63/Pb37         | Pb-Free           |
-| Average Ramp Rate (T L to T P )                   | 3°C/sec maximum   | 3°C/sec maximum   |
-| Preheat                                           |                   |                   |
-| Minimum Temperature (T SMIN )                     | 100°C             | 150°C             |
-| Maximum Temperature (T SMAX )                     | 150°C             | 200°C             |
-| Time (T SMIN to T SMAX )(t S )                    | 60 sec to 120 sec | 60 sec to 180 sec |
-| T SMAX to T L Ramp-Up Rate                        | 3°C/sec maximum   | 3°C/sec maximum   |
-| Time Maintained Above                             |                   |                   |
-| Liquidous Temperature (T L )                      | 183°C             | 217°C             |
-| Time (t L )                                       | 60 sec to 150 sec | 60 sec to 150 sec |
-| Peak Temperature (T P )                           | 240 ± 5°C         | 260 ± 5°C         |
-| Time Within 5°C of Actual Peak Temperature (t P ) | 10 sec to 30 sec  | 20 sec to 40 sec  |
-| Ramp-Down Rate                                    | 6°C/sec maximum   | 6°C/sec maximum   |
-| Time 25°C to Peak Temperature                     | 6 minutes maximum | 8 minutes max     |
+|  | Condition | Condition |
+| - | - | - |
+| Profile Feature | Sn63/Pb37 | Pb-Free |
+| Average Ramp Rate (T L to T P ) | 3°C/sec maximum | 3°C/sec maximum |
+| Preheat |  |  |
+| Minimum Temperature (T SMIN ) | 100°C | 150°C |
+| Maximum Temperature (T SMAX ) | 150°C | 200°C |
+| Time (T SMIN to T SMAX )(t S ) | 60 sec to 120 sec | 60 sec to 180 sec |
+| T SMAX to T L Ramp-Up Rate | 3°C/sec maximum | 3°C/sec maximum |
+| Time Maintained Above |  |  |
+| Liquidous Temperature (T L ) | 183°C | 217°C |
+| Time (t L ) | 60 sec to 150 sec | 60 sec to 150 sec |
+| Peak Temperature (T P ) | 240 ± 5°C | 260 ± 5°C |
+| Time Within 5°C of Actual Peak Temperature (t P ) | 10 sec to 30 sec | 20 sec to 40 sec |
+| Ramp-Down Rate | 6°C/sec maximum | 6°C/sec maximum |
+| Time 25°C to Peak Temperature | 6 minutes maximum | 8 minutes max |
 
 ## ESD CAUTION
 
@@ -627,23 +627,23 @@ Figure 12. Pin Configuration (Top View)
 
 Table 9. Pin Function Descriptions
 
-|         |               | Description                                                     | Description                                                     | Description                                                     | Description                                                     |
-|---------|---------------|-----------------------------------------------------------------|-----------------------------------------------------------------|-----------------------------------------------------------------|-----------------------------------------------------------------|
-| Pin No. | Mnemonic      | SPI                                                             | I 2 S/TDM                                                       | I 2 C                                                           | PDM                                                             |
-| 1       | FSYNC         | Interrupt Input in FIFO Trigger Mode (Optional) 1               | Frame Sync (FSYNC)                                              | Interrupt Input in FIFO Trigger Mode (Optional) 1               | SOUT1                                                           |
-| 2       | SCLK/SCL      | SPI, Clock (SCLK)                                               | Not Applicable                                                  | I 2 C, Serial Clock (SCL)                                       | Not Applicable                                                  |
-| 3       | SDI/SDA       | SPI, Serial Data Input (SDI)                                    | Not Applicable                                                  | I 2 C, Serial Data (SDA)                                        | Not Applicable                                                  |
-| 4       | SDO/ASEL0     | SPI, Serial Data Output (SDO)                                   | Not Applicable                                                  | I 2 C, Address Select 0 (ASEL0)                                 | Not Applicable                                                  |
-| 5       | CS/ASEL1      | SPI, Chip Select 2                                              | Not Applicable                                                  | I 2 C, Address Select 1 (ASEL1)                                 | Not Applicable                                                  |
-| 6       | INT0          | Interrupt 0                                                     | Interrupt 0                                                     | Interrupt 0                                                     | Interrupt 0                                                     |
-| 7       | INT1          | Interrupt 1 1                                                   | Interrupt 1                                                     | Interrupt 1 1                                                   | Interrupt 1                                                     |
-| 8       | V 1P8         | Internally Regulated Voltage (External 1.8 V When V S Grounded) | Internally Regulated Voltage (External 1.8 V When V S Grounded) | Internally Regulated Voltage (External 1.8 V When V S Grounded) | Internally Regulated Voltage (External 1.8 V When V S Grounded) |
-| 9       | GND           | Ground                                                          | Ground                                                          | Ground                                                          | Ground                                                          |
-| 10      | V S           | Supply Voltage                                                  | Supply Voltage                                                  | Supply Voltage                                                  | Supply Voltage                                                  |
-| 11      | V DDIO        | Input and Output Supply                                         | Input and Output Supply                                         | Input and Output Supply                                         | Input and Output Supply                                         |
-| 12      | S OUT0        | Not Applicable 2, 3                                             | Data Channel 0 (S OUT0 )                                        | Not Applicable 3                                                | Data Channel 0 (S OUT0 )                                        |
-| 13      | S OUT1 / MCLK | Not Applicable 4                                                | MCLK or Data Channel 1 (S OUT1                                  | Not Applicable 4                                                | Not Applicable                                                  |
-| 14      | BCLK          | Not Applicable 4                                                | Bit Clock (BCLK)                                                | Not Applicable 4                                                | Bit Clock (BCLK)                                                |
+|  |  | Description | Description | Description | Description |
+| - | - | - | - | - | - |
+| Pin No. | Mnemonic | SPI | I 2 S/TDM | I 2 C | PDM |
+| 1 | FSYNC | Interrupt Input in FIFO Trigger Mode (Optional) 1 | Frame Sync (FSYNC) | Interrupt Input in FIFO Trigger Mode (Optional) 1 | SOUT1 |
+| 2 | SCLK/SCL | SPI, Clock (SCLK) | Not Applicable | I 2 C, Serial Clock (SCL) | Not Applicable |
+| 3 | SDI/SDA | SPI, Serial Data Input (SDI) | Not Applicable | I 2 C, Serial Data (SDA) | Not Applicable |
+| 4 | SDO/ASEL0 | SPI, Serial Data Output (SDO) | Not Applicable | I 2 C, Address Select 0 (ASEL0) | Not Applicable |
+| 5 | CS/ASEL1 | SPI, Chip Select 2 | Not Applicable | I 2 C, Address Select 1 (ASEL1) | Not Applicable |
+| 6 | INT0 | Interrupt 0 | Interrupt 0 | Interrupt 0 | Interrupt 0 |
+| 7 | INT1 | Interrupt 1 1 | Interrupt 1 | Interrupt 1 1 | Interrupt 1 |
+| 8 | V 1P8 | Internally Regulated Voltage (External 1.8 V When V S Grounded) | Internally Regulated Voltage (External 1.8 V When V S Grounded) | Internally Regulated Voltage (External 1.8 V When V S Grounded) | Internally Regulated Voltage (External 1.8 V When V S Grounded) |
+| 9 | GND | Ground | Ground | Ground | Ground |
+| 10 | V S | Supply Voltage | Supply Voltage | Supply Voltage | Supply Voltage |
+| 11 | V DDIO | Input and Output Supply | Input and Output Supply | Input and Output Supply | Input and Output Supply |
+| 12 | S OUT0 | Not Applicable 2, 3 | Data Channel 0 (S OUT0 ) | Not Applicable 3 | Data Channel 0 (S OUT0 ) |
+| 13 | S OUT1 / MCLK | Not Applicable 4 | MCLK or Data Channel 1 (S OUT1 | Not Applicable 4 | Not Applicable |
+| 14 | BCLK | Not Applicable 4 | Bit Clock (BCLK) | Not Applicable 4 | Bit Clock (BCLK) |
 
 ## TYPICAL PERFORMANCE CHARACTERISTICS
 
@@ -864,15 +864,15 @@ The ADXL382 has seven primary operating modes with more modes available when ope
 
 Table 10. Operating Modes
 
-| Mode                   | Signal Path                                |
-|------------------------|--------------------------------------------|
-| Standby                | Not applicable                             |
-| High Performance (HP)  | 16-bit DSM (high performance signal chain) |
+| Mode | Signal Path |
+| - | - |
+| Standby | Not applicable |
+| High Performance (HP) | 16-bit DSM (high performance signal chain) |
 | Reduce Bandwidth (RBW) | 16-bit DSM (high performance signal chain) |
-| Low Power (LP)         | 16-bit DSM (high performance signal chain) |
-| Very Low Power (VLP)   | 12-bit SAR (low power signal chain)        |
-| Ultra-Low Power (ULP)  | 12-bit SAR (low power signal chain)        |
-| Heart Sounds (HS)      | 12-bit SAR (low power signal chain)        |
+| Low Power (LP) | 16-bit DSM (high performance signal chain) |
+| Very Low Power (VLP) | 12-bit SAR (low power signal chain) |
+| Ultra-Low Power (ULP) | 12-bit SAR (low power signal chain) |
+| Heart Sounds (HS) | 12-bit SAR (low power signal chain) |
 
 ## STANDBY MODE
 
@@ -964,11 +964,11 @@ When an overrange event occurs, the data are always invalid. The response is det
 
 Table 11. Overrange Protection Threshold
 
-|   Range ( g ) |   X/Y Nominal Threshold ( g ) |   Z Nominal Threshold ( g ) |
-|---------------|-------------------------------|-----------------------------|
-|            15 |                           110 |                          70 |
-|            30 |                           190 |                         130 |
-|            60 |                           270 |                         190 |
+| Range ( g ) | X/Y Nominal Threshold ( g ) | Z Nominal Threshold ( g ) |
+| - | - | - |
+| 15 | 110 | 70 |
+| 30 | 190 | 130 |
+| 60 | 270 | 190 |
 
 ## SELF TEST
 
@@ -995,15 +995,15 @@ The filter signal path is shown in Figure 61. Table 12 summarizes filter availab
 
 Table 12. ADXL382 Filter Options by Operational Mode
 
-| Filter                                                | Operational Mode Supported   |
-|-------------------------------------------------------|------------------------------|
-| Equalizer (EQ) Filter                                 | HP                           |
-| Low-Pass Filter (LPF)                                 | HP, RBW, or LP               |
-| High-Pass Filter (HPF)                                | HP, RBW, LP, VLP, ULP, or HS |
-| First-Order Infinite Impulse Response (IIR1) Filter   | HP, RBW, or LP               |
-| Sinc Filter                                           | HP, RBW, or LP               |
-| Droop Compensation Filter (DCF)                       | HP, RBW, or LP               |
-| Seventh-Order Infinite Impulse Response (IIR7) Filter | HP, RBW, or LP               |
+| Filter | Operational Mode Supported |
+| - | - |
+| Equalizer (EQ) Filter | HP |
+| Low-Pass Filter (LPF) | HP, RBW, or LP |
+| High-Pass Filter (HPF) | HP, RBW, LP, VLP, ULP, or HS |
+| First-Order Infinite Impulse Response (IIR1) Filter | HP, RBW, or LP |
+| Sinc Filter | HP, RBW, or LP |
+| Droop Compensation Filter (DCF) | HP, RBW, or LP |
+| Seventh-Order Infinite Impulse Response (IIR7) Filter | HP, RBW, or LP |
 
 Figure 61. ADXL382 Filter Path
 
@@ -1052,15 +1052,15 @@ The FILTER register (Register 0x50) is used to enable the HPF. The HPF\_PATH bit
 
 Table 13. HPF Corner Frequency Values
 
-| HPF_CORNER Bits Value   | Corner Frequency Value (Hz)             |
-|-------------------------|-----------------------------------------|
-| b'000                   | Not applicable (no high-pass filtering) |
-| b'001                   | 24.7E-4 × ODR                           |
-| b'010                   | 6.2084E-4 × ODR                         |
-| b'011                   | 1.5545E-4 × ODR                         |
-| b'100                   | 0.3862E-4 × ODR                         |
-| b'101                   | 0.0954E-4 × ODR                         |
-| b'110                   | 0.0238E-4 × ODR                         |
+| HPF_CORNER Bits Value | Corner Frequency Value (Hz) |
+| - | - |
+| b'000 | Not applicable (no high-pass filtering) |
+| b'001 | 24.7E-4 × ODR |
+| b'010 | 6.2084E-4 × ODR |
+| b'011 | 1.5545E-4 × ODR |
+| b'100 | 0.3862E-4 × ODR |
+| b'101 | 0.0954E-4 × ODR |
+| b'110 | 0.0238E-4 × ODR |
 
 ## First-Order Low Latency Infinite Impulse Response Filter (IIR1)
 
@@ -1089,11 +1089,11 @@ Figure 63. Decimation Filter Architecture
 
 Table 14. ADXL382 Decimation Filter-HP Mode
 
-| A (kHz)   | SINC _RATE Bit, Register 0x49, Bit 6   | B (kHz)   | DEC_2X_BYPASS Bit Register 0x49, Bit 7   |   C (kHz), ODR |
-|-----------|----------------------------------------|-----------|------------------------------------------|----------------|
-| 1024      | b'0 (32×)                              | 32        | b'0                                      |             16 |
-|           |                                        |           | b'1                                      |             32 |
-|           | b'1 (16×)                              | 64        | Not applicable                           |             64 |
+| A (kHz) | SINC _RATE Bit, Register 0x49, Bit 6 | B (kHz) | DEC_2X_BYPASS Bit Register 0x49, Bit 7 | C (kHz), ODR |
+| - | - | - | - | - |
+| 1024 | b'0 (32×) | 32 | b'0 | 16 |
+|  |  |  | b'1 | 32 |
+|  | b'1 (16×) | 64 | Not applicable | 64 |
 
 ## Third-Order Sinc Filter (SINC)
 
@@ -1121,27 +1121,27 @@ The ADXL382 has several operating modes and dynamic range options. Each of these
 
 Table 15. ADXL382 Noise Performance vs. Dynamic Range and Operating Mode
 
-|                              |                     | Noise Density (µ g /√Hz)   | Noise Density (µ g /√Hz)   | RMS Output Noise (m g )   | RMS Output Noise (m g )   |
-|------------------------------|---------------------|----------------------------|----------------------------|---------------------------|---------------------------|
-| Operational Mode             | Dynamic Range ( g ) | XY                         | Z                          | XY                        | Z                         |
-| High Performance (HP)        | 15                  | 44                         | 55                         | 3.9                       | 4.3                       |
-|                              | 30                  | 56                         | 60                         | 5.0                       | 5.4                       |
-|                              | 60                  | 85                         | 74                         | 7.6                       | 6.6                       |
-| Reduced Bandwidth (RBW)      | 15                  | 58                         | 67                         | 3.7                       | 4.3                       |
-|                              | 30                  | 81                         | 75                         | 5.1                       | 4.7                       |
-|                              | 60                  | 140                        | 99                         | 8.6                       | 6.3                       |
-| Low Power (LP)               | 15                  | 110                        | 140                        | 5.0                       | 6.3                       |
-|                              | 30                  | 140                        | 150                        | 6.2                       | 6.7                       |
-|                              | 60                  | 200                        | 180                        | 9.1                       | 8.0                       |
-| Very Low Power (VLP)         | 15                  | 360                        | 360                        | 8.1                       | 8.0                       |
-|                              | 30                  | 640                        | 580                        | 14                        | 13                        |
-|                              | 60                  | 1260                       | 1130                       | 28                        | 25                        |
-| Ultra-Low Power (ULP)        | 15                  | 650                        | 650                        | 4.6                       | 4.7                       |
-|                              | 30                  | 1280                       | 1150                       | 9.1                       | 8.2                       |
-|                              | 60                  | 2480                       | 2300                       | 17.5                      | 16.3                      |
-| Heart Sounds Mode (1-Axis) 1 | 15                  | 220                        | 230                        | 5.0                       | 5.3                       |
-|                              | 30                  | 400                        | 380                        | 9.0                       | 8.6                       |
-|                              | 60                  | 780                        | 740                        | 17.4                      | 16.6                      |
+|  |  | Noise Density (µ g /√Hz) | Noise Density (µ g /√Hz) | RMS Output Noise (m g ) | RMS Output Noise (m g ) |
+| - | - | - | - | - | - |
+| Operational Mode | Dynamic Range ( g ) | XY | Z | XY | Z |
+| High Performance (HP) | 15 | 44 | 55 | 3.9 | 4.3 |
+|  | 30 | 56 | 60 | 5.0 | 5.4 |
+|  | 60 | 85 | 74 | 7.6 | 6.6 |
+| Reduced Bandwidth (RBW) | 15 | 58 | 67 | 3.7 | 4.3 |
+|  | 30 | 81 | 75 | 5.1 | 4.7 |
+|  | 60 | 140 | 99 | 8.6 | 6.3 |
+| Low Power (LP) | 15 | 110 | 140 | 5.0 | 6.3 |
+|  | 30 | 140 | 150 | 6.2 | 6.7 |
+|  | 60 | 200 | 180 | 9.1 | 8.0 |
+| Very Low Power (VLP) | 15 | 360 | 360 | 8.1 | 8.0 |
+|  | 30 | 640 | 580 | 14 | 13 |
+|  | 60 | 1260 | 1130 | 28 | 25 |
+| Ultra-Low Power (ULP) | 15 | 650 | 650 | 4.6 | 4.7 |
+|  | 30 | 1280 | 1150 | 9.1 | 8.2 |
+|  | 60 | 2480 | 2300 | 17.5 | 16.3 |
+| Heart Sounds Mode (1-Axis) 1 | 15 | 220 | 230 | 5.0 | 5.3 |
+|  | 30 | 400 | 380 | 9.0 | 8.6 |
+|  | 60 | 780 | 740 | 17.4 | 16.6 |
 
 The ADXL382 offers many options for controlling the tradeoff between power consumption, dynamic range, and noise performance.
 
@@ -1163,15 +1163,15 @@ The ADXL382 has the following seven standard operating modes:
 
 ## Table 16. Modes of Operation
 
-| Operational Mode   | Bandwidth 1    | Signal Path    | System Clock   | FIFO   | SPI/I 2 C   | TDM   | OP_MODE (Register 0x26, Bits[3:0])   |
-|--------------------|----------------|----------------|----------------|--------|-------------|-------|--------------------------------------|
-| Standby            | Not applicable | Not applicable | Not applicable | No     | Yes         | No    | 4'b0000                              |
-| HS (1-Axis)        | 400 Hz         | SAR            | 256 kHz        | Yes    | Yes         | No    | 4'b0001                              |
-| ULP                | 50 Hz          | SAR            | 256 kHz        | Yes    | Yes         | No    | 4'b0010                              |
-| VLP                | 500 Hz         | SAR            | 256 kHz        | Yes    | Yes         | No    | 4'b0011                              |
-| LP                 | 2000 Hz        | Σ-Δ            | 1024 kHz       | Yes    | Yes         | Yes   | 4'b0100                              |
-| RBW                | 4000 Hz        | Σ-Δ            | 1024 kHz       | Yes    | Yes         | Yes   | 4'b1000                              |
-| HP                 | 8000 Hz        | Σ-Δ            | 1024 kHz       | Yes    | Yes         | Yes   | 4'b1100                              |
+| Operational Mode | Bandwidth 1 | Signal Path | System Clock | FIFO | SPI/I 2 C | TDM | OP_MODE (Register 0x26, Bits[3:0]) |
+| - | - | - | - | - | - | - | - |
+| Standby | Not applicable | Not applicable | Not applicable | No | Yes | No | 4'b0000 |
+| HS (1-Axis) | 400 Hz | SAR | 256 kHz | Yes | Yes | No | 4'b0001 |
+| ULP | 50 Hz | SAR | 256 kHz | Yes | Yes | No | 4'b0010 |
+| VLP | 500 Hz | SAR | 256 kHz | Yes | Yes | No | 4'b0011 |
+| LP | 2000 Hz | Σ-Δ | 1024 kHz | Yes | Yes | Yes | 4'b0100 |
+| RBW | 4000 Hz | Σ-Δ | 1024 kHz | Yes | Yes | Yes | 4'b1000 |
+| HP | 8000 Hz | Σ-Δ | 1024 kHz | Yes | Yes | Yes | 4'b1100 |
 
 When using modes concurrently, 13 unique operating modes are available (for example, HP mode and ULP mode: the OP\_MODE bits set to 4'b1110). See the OP\_MODE bits, Bits[3:0] in the OP\_MODE register (Register 0x26) for more details about each mode.
 
@@ -1296,26 +1296,26 @@ The FIFO size changes to accommodate the number of enabled channels. If only thr
 
 Table 17. FIFO Location vs. Enabled Channels
 
-| SRAM    | Enabled Channels 1   | Enabled Channels 1   | Enabled Channels 1   | Enabled Channels 1   | Enabled Channels 1   | Enabled Channels 1   |
-|---------|----------------------|----------------------|----------------------|----------------------|----------------------|----------------------|
-| Address | X                    | X/Y                  | X/T                  | X/Y/Z                | X/Y/T                | X/Y/Z/T              |
-| 0       | X                    | X                    | X                    | X                    | X                    | X                    |
-| 1       | X                    | Y                    | T                    | Y                    | Y                    | Y                    |
-| 2       | X                    | X                    | X                    | Z                    | T                    | Z                    |
-| 3       | X                    | Y                    | T                    | X                    | X                    | T                    |
-| 4       | X                    | X                    | X                    | Y                    | Y                    | X                    |
+| SRAM | Enabled Channels 1 | Enabled Channels 1 | Enabled Channels 1 | Enabled Channels 1 | Enabled Channels 1 | Enabled Channels 1 |
+| - | - | - | - | - | - | - |
+| Address | X | X/Y | X/T | X/Y/Z | X/Y/T | X/Y/Z/T |
+| 0 | X | X | X | X | X | X |
+| 1 | X | Y | T | Y | Y | Y |
+| 2 | X | X | X | Z | T | Z |
+| 3 | X | Y | T | X | X | T |
+| 4 | X | X | X | Y | Y | X |
 
 Table 17. FIFO Location vs. Enabled Channels (Continued)
 
-| SRAM Address   | Enabled Channels 1   | Enabled Channels 1   | Enabled Channels 1   | Enabled Channels 1   | Enabled Channels 1   | Enabled Channels 1   |
-|----------------|----------------------|----------------------|----------------------|----------------------|----------------------|----------------------|
-| SRAM Address   | X                    | X/Y                  | X/T                  | X/Y/Z                | X/Y/T                | X/Y/Z/T              |
-| …              | …                    | …                    | …                    | …                    | …                    | …                    |
-| 315            | X                    | Y                    | T                    | X                    | X                    | T                    |
-| 316            | X                    | X                    | X                    | Y                    | Y                    | X                    |
-| 317            | X                    | Y                    | T                    | Z                    | T                    | Y                    |
-| 318            | X                    | X                    | X                    | Unused               | Unused               | Z                    |
-| 319            | X                    | Y                    | T                    | Unused               | Unused               | T                    |
+| SRAM Address | Enabled Channels 1 | Enabled Channels 1 | Enabled Channels 1 | Enabled Channels 1 | Enabled Channels 1 | Enabled Channels 1 |
+| - | - | - | - | - | - | - |
+| SRAM Address | X | X/Y | X/T | X/Y/Z | X/Y/T | X/Y/Z/T |
+| … | … | … | … | … | … | … |
+| 315 | X | Y | T | X | X | T |
+| 316 | X | X | X | Y | Y | X |
+| 317 | X | Y | T | Z | T | Y |
+| 318 | X | X | X | Unused | Unused | Z |
+| 319 | X | Y | T | Unused | Unused | T |
 
 1 X is the X-axis, Y is the Y-axis, Z is the Z-Axis, and T is temperature.
 
@@ -1323,37 +1323,37 @@ The FIFO also has a channel ID function that can be enabled in Register 0x30 (FI
 
 Table 18. FIFO Channel ID Description
 
-| Channel             | Abbreviation   | Channel ID   |
-|---------------------|----------------|--------------|
-| X-Axis Acceleration | X              | 0b00         |
-| Y-Axis Acceleration | Y              | 0b01         |
-| Z-Axis Acceleration | Z              | 0b10         |
-| Temperature         | T              | 0b11         |
+| Channel | Abbreviation | Channel ID |
+| - | - | - |
+| X-Axis Acceleration | X | 0b00 |
+| Y-Axis Acceleration | Y | 0b01 |
+| Z-Axis Acceleration | Z | 0b10 |
+| Temperature | T | 0b11 |
 
 Table 19. FIFO Location vs. Enabled Channels with Channel ID Enabled
 
-|                | Enabled Channels with Channel ID Enabled   | Enabled Channels with Channel ID Enabled   |
-|----------------|--------------------------------------------|--------------------------------------------|
-| SRAM Address   | X/Y/Z                                      | X/Y/Z/T                                    |
-| Not Applicable | X ID                                       | X ID                                       |
-| 0              | X                                          | X                                          |
-| Not Applicable | Y ID                                       | Y ID                                       |
-| 1              | Y                                          | Y                                          |
-| Not Applicable | Z ID                                       | Z ID                                       |
-| 2              | Z                                          | Z                                          |
-| Not Applicable | X ID                                       | T ID                                       |
-| 3              | X                                          | T                                          |
-| …              | …                                          | …                                          |
-| Not Applicable | X ID                                       | T ID                                       |
-| 315            | X                                          | T                                          |
-| Not Applicable | Y ID                                       | X ID                                       |
-| 316            | Y                                          | X                                          |
-| Not Applicable | Z ID                                       | Y ID                                       |
-| 317            | Z                                          | Y                                          |
-| Not Applicable | Not applicable                             | Z ID                                       |
-| 318            | Unused                                     | Z                                          |
-| Not Applicable | Not applicable                             | T ID                                       |
-| 319            | Unused                                     | T                                          |
+|  | Enabled Channels with Channel ID Enabled | Enabled Channels with Channel ID Enabled |
+| - | - | - |
+| SRAM Address | X/Y/Z | X/Y/Z/T |
+| Not Applicable | X ID | X ID |
+| 0 | X | X |
+| Not Applicable | Y ID | Y ID |
+| 1 | Y | Y |
+| Not Applicable | Z ID | Z ID |
+| 2 | Z | Z |
+| Not Applicable | X ID | T ID |
+| 3 | X | T |
+| … | … | … |
+| Not Applicable | X ID | T ID |
+| 315 | X | T |
+| Not Applicable | Y ID | X ID |
+| 316 | Y | X |
+| Not Applicable | Z ID | Y ID |
+| 317 | Z | Y |
+| Not Applicable | Not applicable | Z ID |
+| 318 | Unused | Z |
+| Not Applicable | Not applicable | T ID |
+| 319 | Unused | T |
 
 ## FIFO
 
@@ -1439,12 +1439,12 @@ Figure 67. I 2 C Example Connection Diagram (Address 0x54)
 
 Table 20. I 2 C Address Selection
 
-| ASEL0   | ASEL1   | I 2 C Address   |
-|---------|---------|-----------------|
-| Low     | Low     | 0x1D            |
-| High    | Low     | 0x53            |
-| Low     | High    | 0x54            |
-| High    | High    | 0x55            |
+| ASEL0 | ASEL1 | I 2 C Address |
+| - | - | - |
+| Low | Low | 0x1D |
+| High | Low | 0x53 |
+| Low | High | 0x54 |
+| High | High | 0x55 |
 
 If other devices are connected to the same I 2 C bus, the nominal operating voltage level of these other devices cannot exceed V DDIO by more than 0.3 V. External pull-up resistors, R P , are necessary for proper I 2 C operation (see Figure 67). Refer to the UM10204 I 2 C-Bus Specification and User Manual , Rev. 03-19 June 2007, when selecting pull-up resistor values to ensure proper operation.
 
@@ -1460,20 +1460,20 @@ Figure 69. I 2 S/TDM Wiring Diagram with ADXL382 in Controller Mode
 
 Table 21. Supported Controller Modes (BCLK and FSYNC Are Outputs)
 
-| Output Format   | Power Mode   |   BCLK Frequency (kHz) |   FSYNC Frequency (kHz) |   Word Width (Bit) |   ODR (kHz) | Data Output Pins   |
-|-----------------|--------------|------------------------|-------------------------|--------------------|-------------|--------------------|
-| I 2 S or TDM2   | HP           |                   1024 |                      32 |                 16 |          16 | S OUT0 and S OUT1  |
-| I 2 S or TDM2   | HP           |                   1024 |                      16 |                 32 |          16 | S OUT0 and S OUT1  |
-| I 2 S or TDM2   | HP           |                    512 |                      16 |                 16 |          16 | S OUT0 and S OUT1  |
-| I 2 S or TDM2   | RBW          |                    512 |                      16 |                 16 |           8 | S OUT0 and S OUT1  |
-| I 2 S or TDM2   | RBW          |                    512 |                       8 |                 32 |           8 | S OUT0 and S OUT1  |
-| I 2 S or TDM2   | RBW          |                    256 |                       8 |                 16 |           8 | S OUT0 and S OUT1  |
-| I 2 S or TDM2   | LP           |                    256 |                       8 |                 16 |           4 | S OUT0 and S OUT1  |
-| I 2 S or TDM2   | LP           |                    256 |                       4 |                 32 |           4 | S OUT0 and S OUT1  |
-| I 2 S or TDM2   | LP           |                    128 |                       4 |                 16 |           4 | S OUT0 and S OUT1  |
-| TDM4            | HP           |                   1024 |                      16 |                 16 |          16 | S OUT0 or S OUT1   |
-| TDM4            | RBW          |                    512 |                       8 |                 16 |           8 | S OUT0 or S OUT1   |
-| TDM4            | LP           |                    256 |                       4 |                 16 |           4 | S OUT0 or S OUT1   |
+| Output Format | Power Mode | BCLK Frequency (kHz) | FSYNC Frequency (kHz) | Word Width (Bit) | ODR (kHz) | Data Output Pins |
+| - | - | - | - | - | - | - |
+| I 2 S or TDM2 | HP | 1024 | 32 | 16 | 16 | S OUT0 and S OUT1 |
+| I 2 S or TDM2 | HP | 1024 | 16 | 32 | 16 | S OUT0 and S OUT1 |
+| I 2 S or TDM2 | HP | 512 | 16 | 16 | 16 | S OUT0 and S OUT1 |
+| I 2 S or TDM2 | RBW | 512 | 16 | 16 | 8 | S OUT0 and S OUT1 |
+| I 2 S or TDM2 | RBW | 512 | 8 | 32 | 8 | S OUT0 and S OUT1 |
+| I 2 S or TDM2 | RBW | 256 | 8 | 16 | 8 | S OUT0 and S OUT1 |
+| I 2 S or TDM2 | LP | 256 | 8 | 16 | 4 | S OUT0 and S OUT1 |
+| I 2 S or TDM2 | LP | 256 | 4 | 32 | 4 | S OUT0 and S OUT1 |
+| I 2 S or TDM2 | LP | 128 | 4 | 16 | 4 | S OUT0 and S OUT1 |
+| TDM4 | HP | 1024 | 16 | 16 | 16 | S OUT0 or S OUT1 |
+| TDM4 | RBW | 512 | 8 | 16 | 8 | S OUT0 or S OUT1 |
+| TDM4 | LP | 256 | 4 | 16 | 4 | S OUT0 or S OUT1 |
 
 Figure 70. I 2 S/TDM Wiring Diagram with ADXL382 in Subordinate Mode
 
@@ -1496,32 +1496,32 @@ In this mode, the ADXL382 supports a word width of 16 bits, 24 bits, or 32 bits.
 
 Table 22. ADXL382 Example Subordinate Modes with No Empty Data Slots 1  (BCLK and FSYNC Are Inputs)
 
-| Output Format 2   | Power Mode   |   BCLK Frequency 3 (kHz) |   FSYNC Frequency 4 (kHz) |   Word Width (Bit) |   ODR 5 (kHz) | Data Output Pins   |
-|-------------------|--------------|--------------------------|---------------------------|--------------------|---------------|--------------------|
-| I 2 S or TDM2     | HP           |                     6144 |                        96 |                 32 |            16 | S OUT0 and S OUT1  |
-| I 2 S or TDM2     | HP           |                     3072 |                        48 |                 32 |            16 | S OUT0 and S OUT1  |
-| I 2 S or TDM2     | RBW          |                     3072 |                        48 |                 32 |             8 | S OUT0 and S OUT1  |
-| I 2 S or TDM2     | HP           |                     2048 |                        32 |                 32 |            16 | S OUT0 and S OUT1  |
-| I 2 S or TDM2     | RBW          |                     2048 |                        32 |                 32 |             8 | S OUT0 and S OUT1  |
-| I 2 S or TDM2     | HP           |                     1024 |                        32 |                 16 |            16 | S OUT0 and S OUT1  |
-| I 2 S or TDM2     | RBW          |                     1024 |                        32 |                 16 |             8 | S OUT0 and S OUT1  |
-| I 2 S or TDM2     | HP           |                     1024 |                        16 |                 32 |            16 | S OUT0 and S OUT1  |
-| I 2 S or TDM2     | RBW          |                     1024 |                        16 |                 32 |             8 | S OUT0 and S OUT1  |
-| I 2 S or TDM2     | LP           |                     1024 |                        16 |                 32 |             4 | S OUT0 and S OUT1  |
-| TDM4              | HP           |                     6144 |                        96 |                 16 |            16 | S OUT0 or S OUT1   |
-| TDM4              | HP           |                     6144 |                        48 |                 32 |            16 | S OUT0 or S OUT1   |
-| TDM4              | RBW          |                     6144 |                        48 |                 32 |             8 | S OUT0 or S OUT1   |
-| TDM4              | HP           |                     3072 |                        48 |                 16 |            16 | S OUT0 or S OUT1   |
-| TDM4              | HP           |                     2048 |                        16 |                 32 |            16 | S OUT0 or S OUT1   |
-| TDM4              | RBW          |                     2048 |                        16 |                 32 |             8 | S OUT0 or S OUT1   |
-| TDM4              | HP           |                     1024 |                        16 |                 16 |            16 | S OUT0 or S OUT1   |
-| TDM4              | RBW          |                     1024 |                        16 |                 16 |             8 | S OUT0 or S OUT1   |
-| TDM4              | LP           |                     1024 |                        16 |                 16 |             4 | S OUT0 or S OUT1   |
-| TDM8              | HP           |                     8192 |                        32 |                 32 |            16 | S OUT0 or S OUT1   |
-| TDM8              | HP           |                     4096 |                        16 |                 32 |            16 | S OUT0 or S OUT1   |
-| TDM8              | RBW          |                     4096 |                        16 |                 32 |             8 | S OUT0 or S OUT1   |
-| TDM8              | HP           |                     2048 |                        16 |                 16 |            16 | S OUT0 or S OUT1   |
-| TDM8              | RBW          |                     2048 |                        16 |                 16 |             8 | S OUT0 or S OUT1   |
+| Output Format 2 | Power Mode | BCLK Frequency 3 (kHz) | FSYNC Frequency 4 (kHz) | Word Width (Bit) | ODR 5 (kHz) | Data Output Pins |
+| - | - | - | - | - | - | - |
+| I 2 S or TDM2 | HP | 6144 | 96 | 32 | 16 | S OUT0 and S OUT1 |
+| I 2 S or TDM2 | HP | 3072 | 48 | 32 | 16 | S OUT0 and S OUT1 |
+| I 2 S or TDM2 | RBW | 3072 | 48 | 32 | 8 | S OUT0 and S OUT1 |
+| I 2 S or TDM2 | HP | 2048 | 32 | 32 | 16 | S OUT0 and S OUT1 |
+| I 2 S or TDM2 | RBW | 2048 | 32 | 32 | 8 | S OUT0 and S OUT1 |
+| I 2 S or TDM2 | HP | 1024 | 32 | 16 | 16 | S OUT0 and S OUT1 |
+| I 2 S or TDM2 | RBW | 1024 | 32 | 16 | 8 | S OUT0 and S OUT1 |
+| I 2 S or TDM2 | HP | 1024 | 16 | 32 | 16 | S OUT0 and S OUT1 |
+| I 2 S or TDM2 | RBW | 1024 | 16 | 32 | 8 | S OUT0 and S OUT1 |
+| I 2 S or TDM2 | LP | 1024 | 16 | 32 | 4 | S OUT0 and S OUT1 |
+| TDM4 | HP | 6144 | 96 | 16 | 16 | S OUT0 or S OUT1 |
+| TDM4 | HP | 6144 | 48 | 32 | 16 | S OUT0 or S OUT1 |
+| TDM4 | RBW | 6144 | 48 | 32 | 8 | S OUT0 or S OUT1 |
+| TDM4 | HP | 3072 | 48 | 16 | 16 | S OUT0 or S OUT1 |
+| TDM4 | HP | 2048 | 16 | 32 | 16 | S OUT0 or S OUT1 |
+| TDM4 | RBW | 2048 | 16 | 32 | 8 | S OUT0 or S OUT1 |
+| TDM4 | HP | 1024 | 16 | 16 | 16 | S OUT0 or S OUT1 |
+| TDM4 | RBW | 1024 | 16 | 16 | 8 | S OUT0 or S OUT1 |
+| TDM4 | LP | 1024 | 16 | 16 | 4 | S OUT0 or S OUT1 |
+| TDM8 | HP | 8192 | 32 | 32 | 16 | S OUT0 or S OUT1 |
+| TDM8 | HP | 4096 | 16 | 32 | 16 | S OUT0 or S OUT1 |
+| TDM8 | RBW | 4096 | 16 | 32 | 8 | S OUT0 or S OUT1 |
+| TDM8 | HP | 2048 | 16 | 16 | 16 | S OUT0 or S OUT1 |
+| TDM8 | RBW | 2048 | 16 | 16 | 8 | S OUT0 or S OUT1 |
 
 ## COMMUNICATIONS
 
@@ -1531,12 +1531,12 @@ The ADXL382 uses a 3-wire or 4-wire I 2 S/TDM interface, comprising one continuo
 
 ## Table 23. I 2 S Signal Names
 
-| I 2 S Specification     | I 2 S Specification   | ADXL382         | ADXL382           |
-|-------------------------|-----------------------|-----------------|-------------------|
-| Full Name               | Symbol                | Pin Description | Mnemonic          |
-| Continuous Serial Clock | SCLK                  | Bit clock       | BCLK              |
-| Word Select             | WS                    | Frame sync      | FSYNC             |
-| Serial Data             | SD                    | Data transmit   | S OUT0 and S OUT1 |
+| I 2 S Specification | I 2 S Specification | ADXL382 | ADXL382 |
+| - | - | - | - |
+| Full Name | Symbol | Pin Description | Mnemonic |
+| Continuous Serial Clock | SCLK | Bit clock | BCLK |
+| Word Select | WS | Frame sync | FSYNC |
+| Serial Data | SD | Data transmit | S OUT0 and S OUT1 |
 
 ## BCLK
 
@@ -1825,56 +1825,56 @@ Figure 78. ADXL382 Latency vs. Filter Options
 
 Table 24. Filter Latency in HP Mode
 
-|              |                   |                   |   SINC (µs), SINC_RATE |   SINC (µs), SINC_RATE | 1       |         |             | 1            |          |           |              |
-|--------------|-------------------|-------------------|------------------------|------------------------|---------|---------|-------------|--------------|----------|-----------|--------------|
-| System Clock | MEMS and AFE (µs) | MEMS and AFE (µs) |                      0 |                      1 | EQ (µs) | EQ (µs) | IIR1 (µs) 1 | LPF (µs)     | DCF (µs) | IIR7 (µs) | HPF (µs)     |
-| 768 kHz      | X/Y               | 10                |                     70 |                     40 | X/Y     | 45      | 55          | See Table 25 | 45       | 180       | See Table 25 |
-|              | Z                 | 15                |                     70 |                     40 | Z       | 55      | 55          | See Table 25 | 45       | 180       | See Table 25 |
-| 1024 kHz     | X/Y               | 10                |                    100 |                     30 | X/Y     | 100     | 80          | See Table 25 | 35       | 135       | See Table 25 |
-|              | Z                 | 15                |                    100 |                     30 | Z       | 110     | 80          | See Table 25 | 35       | 135       | See Table 25 |
+|  |  |  | SINC (µs), SINC_RATE | SINC (µs), SINC_RATE | 1 |  |  | 1 |  |  |  |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| System Clock | MEMS and AFE (µs) | MEMS and AFE (µs) | 0 | 1 | EQ (µs) | EQ (µs) | IIR1 (µs) 1 | LPF (µs) | DCF (µs) | IIR7 (µs) | HPF (µs) |
+| 768 kHz | X/Y | 10 | 70 | 40 | X/Y | 45 | 55 | See Table 25 | 45 | 180 | See Table 25 |
+|  | Z | 15 | 70 | 40 | Z | 55 | 55 | See Table 25 | 45 | 180 | See Table 25 |
+| 1024 kHz | X/Y | 10 | 100 | 30 | X/Y | 100 | 80 | See Table 25 | 35 | 135 | See Table 25 |
+|  | Z | 15 | 100 | 30 | Z | 110 | 80 | See Table 25 | 35 | 135 | See Table 25 |
 
 1 The EQ, IIR1, and LPF filters all share the same filter engine. Only one can be enabled at a time.
 
 Table 25. LPF and HPF Latency in HP Mode
 
-|              | LPF (µs), LPF_MODE   |   LPF (µs), LPF_MODE |   LPF (µs), LPF_MODE |   LPF (µs), LPF_MODE | HPF (µs), HPF_CORNER   |   HPF (µs), HPF_CORNER |   HPF (µs), HPF_CORNER |   HPF (µs), HPF_CORNER |   HPF (µs), HPF_CORNER |   HPF (µs), HPF_CORNER |   HPF (µs), HPF_CORNER |
-|--------------|----------------------|----------------------|----------------------|----------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|
-| System Clock | 0                    |                    1 |                    2 |                    3 | 0                      |                    1   |                    2   |                    3   |                   4    |                  5     |                  6     |
-| 768 kHz      | Not applicable       |                   60 |                   90 |                  170 | Not applicable         |                    2.2 |                    0.6 |                    0.1 |                   0.04 |                  0.009 |                  0.002 |
-| 1024 kHz     | Not applicable       |                   90 |                  135 |                  255 | Not applicable         |                    1.7 |                    0.4 |                    0.1 |                   0.03 |                  0.007 |                  0.002 |
+|  | LPF (µs), LPF_MODE | LPF (µs), LPF_MODE | LPF (µs), LPF_MODE | LPF (µs), LPF_MODE | HPF (µs), HPF_CORNER | HPF (µs), HPF_CORNER | HPF (µs), HPF_CORNER | HPF (µs), HPF_CORNER | HPF (µs), HPF_CORNER | HPF (µs), HPF_CORNER | HPF (µs), HPF_CORNER |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| System Clock | 0 | 1 | 2 | 3 | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
+| 768 kHz | Not applicable | 60 | 90 | 170 | Not applicable | 2.2 | 0.6 | 0.1 | 0.04 | 0.009 | 0.002 |
+| 1024 kHz | Not applicable | 90 | 135 | 255 | Not applicable | 1.7 | 0.4 | 0.1 | 0.03 | 0.007 | 0.002 |
 
 ## SERIAL COMMUNICATIONS
 
 ## Table 26. SPI Write Command in Half Duplex
 
-|         | Bit    | Bit    | Bit    | Bit    | Bit    | Bit    | Bit    | Bit    | Bit    | Bit    | Bit    | Bit    | Bit    | Bit    | Bit    | Bit    |
-|---------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|
-| Command | 15     | 14     | 13     | 12     | 11     | 10     | 9      | 8      | 7      | 6      | 5      | 4      | 3      | 2      | 1      | 0      |
-| SDI     | A6     | A5     | A4     | A3     | A2     | A1     | A0     | 0      | D7     | D6     | D5     | A4     | D3     | D2     | D1     | D0     |
-| SDO     | High-Z | High-Z | High-Z | High-Z | High-Z | High-Z | High-Z | High-Z | High-Z | High-Z | High-Z | High-Z | High-Z | High-Z | High-Z | High-Z |
+|  | Bit | Bit | Bit | Bit | Bit | Bit | Bit | Bit | Bit | Bit | Bit | Bit | Bit | Bit | Bit | Bit |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Command | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| SDI | A6 | A5 | A4 | A3 | A2 | A1 | A0 | 0 | D7 | D6 | D5 | A4 | D3 | D2 | D1 | D0 |
+| SDO | High-Z | High-Z | High-Z | High-Z | High-Z | High-Z | High-Z | High-Z | High-Z | High-Z | High-Z | High-Z | High-Z | High-Z | High-Z | High-Z |
 
 ## Table 27. SPI Read Command in Half Duplex
 
-|         | Bit    | Bit    | Bit    | Bit    | Bit    | Bit    | Bit    | Bit    | Bit   | Bit   | Bit   | Bit   | Bit   | Bit   | Bit   | Bit   |
-|---------|--------|--------|--------|--------|--------|--------|--------|--------|-------|-------|-------|-------|-------|-------|-------|-------|
-| Command | 15     | 14     | 13     | 12     | 11     | 10     | 9      | 8      | 7     | 6     | 5     | 4     | 3     | 2     | 1     | 0     |
-| SDI     | A6     | A5     | A4     | A3     | A2     | A1     | A0     | 1      | NE 1  | NE 1  | NE 1  | NE 1  | NE 1  | NE 1  | NE    | NE 1  |
-| SDO     | High-Z | High-Z | High-Z | High-Z | High-Z | High-Z | High-Z | High-Z | D7    | D6    | D5    | A4    | D3    | D2    | D1    | D0    |
+|  | Bit | Bit | Bit | Bit | Bit | Bit | Bit | Bit | Bit | Bit | Bit | Bit | Bit | Bit | Bit | Bit |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Command | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| SDI | A6 | A5 | A4 | A3 | A2 | A1 | A0 | 1 | NE 1 | NE 1 | NE 1 | NE 1 | NE 1 | NE 1 | NE | NE 1 |
+| SDO | High-Z | High-Z | High-Z | High-Z | High-Z | High-Z | High-Z | High-Z | D7 | D6 | D5 | A4 | D3 | D2 | D1 | D0 |
 
 ## Table 28. SDO Command Bit Definitions
 
-| Bit Name   | Position   | Description    | Definition                                                                                                                       |
-|------------|------------|----------------|----------------------------------------------------------------------------------------------------------------------------------|
-| A[6:0]     | 15…9       | Address field  | Defines the address of the register from which data is read or to which data is written.                                         |
-| R/W        | 8          | Read/write bit | Differentiates the SDI command as either read or write. 1: read 0: write                                                         |
-| D[7:0]     | 7…0        | Data field     | Write command: contains data to be written to the register at the [A6:A0] bits. Read command: no function, contents are ignored. |
+| Bit Name | Position | Description | Definition |
+| - | - | - | - |
+| A[6:0] | 15…9 | Address field | Defines the address of the register from which data is read or to which data is written. |
+| R/W | 8 | Read/write bit | Differentiates the SDI command as either read or write. 1: read 0: write |
+| D[7:0] | 7…0 | Data field | Write command: contains data to be written to the register at the [A6:A0] bits. Read command: no function, contents are ignored. |
 
 ## Table 29. SDO Response Bit Definitions
 
-| Bit Name    | Position   | Description    | Definition                                                                        |
-|-------------|------------|----------------|-----------------------------------------------------------------------------------|
-| High-Z[7:0] | 15…8       | High impedance | Undriven bits.                                                                    |
-| D[7:0]      | 7…0        | Data field     | This 8-bit data field contains the data from the register address in Bits[A6:A0]. |
+| Bit Name | Position | Description | Definition |
+| - | - | - | - |
+| High-Z[7:0] | 15…8 | High impedance | Undriven bits. |
+| D[7:0] | 7…0 | Data field | This 8-bit data field contains the data from the register address in Bits[A6:A0]. |
 
 ## SPI BUS SHARING
 
@@ -1884,109 +1884,109 @@ When using the ADXL382 on the same SPI bus as another sensor, additional protect
 
 Table 30. ADXL382 Register Summary
 
-| Reg   | Name             | Bits   | Bit 7            | Bit 6        | Bit 5                      | Bit 4 Bit 3                    | Bit 2         | Bit 1           | Bit 0              | Reset   | R/W   |
-|-------|------------------|--------|------------------|--------------|----------------------------|--------------------------------|---------------|-----------------|--------------------|---------|-------|
-| 0x00  | DEVID_AD         | [7:0]  |                  |              |                            | DEVID_AD                       |               |                 |                    | 0xAD    | R     |
-| 0x01  | DEVID_MST        | [7:0]  |                  |              |                            | DEVID_MST                      |               |                 |                    | 0x1D    | R     |
-| 0x02  | PART_ID          | [7:0]  |                  |              |                            | PART_ID[11:4]                  |               |                 |                    | 0x17    | R     |
-| 0x03  | PART_ID_REV_I D  | [7:0]  |                  | PART_ID[3:0] |                            |                                |               | REV_ID          |                    | 0xC3    | R     |
-| 0x04  | SERIAL_NUMBE R_0 | [7:0]  |                  |              |                            | SN0                            |               |                 |                    | 0x00    | R     |
-| 0x05  | SERIAL_NUMBE R_1 | [7:0]  |                  |              |                            | SN1                            |               |                 |                    | 0x00    | R     |
-| 0x06  | SERIAL_NUMBE R_2 | [7:0]  |                  |              |                            | SN2                            |               |                 |                    | 0x00    | R     |
-| 0x07  | SERIAL_NUMBE R_3 | [7:0]  |                  |              |                            | SN3                            |               |                 |                    | 0x00    | R     |
-| 0x08  | SERIAL_NUMBE R_4 | [7:0]  |                  |              |                            | SN4                            |               |                 |                    | 0x00    | R     |
-| 0x09  | SERIAL_NUMBE R_5 | [7:0]  |                  |              |                            | SN5                            |               |                 |                    | 0x00    | R     |
-| 0x0A  | SERIAL_NUMBE R_6 | [7:0]  |                  |              |                            | SN6                            |               |                 |                    | 0x00    | R     |
-| 0x0B  | DEV_DELTA_Q_ X   | [7:0]  |                  |              |                            | DEV_DELTA_Q_X                  |               |                 |                    | 0x00    | R     |
-| 0x0C  | DEV_DELTA_Q_ Y   | [7:0]  |                  |              |                            | DEV_DELTA_Q_Y                  |               |                 |                    | 0x00    | R     |
-| 0x0D  | DEV_DELTA_Q_ Z   | [7:0]  |                  |              |                            | DEV_DELTA_Q_Z                  |               |                 |                    | 0x00    | R     |
-| 0x0E  | DEV_DELTA_F0 _X  | [7:0]  |                  |              |                            | DEV_DELTA_F0_X                 |               |                 |                    | 0x00    | R     |
-| 0x0F  | DEV_DELTA_F0 _Y  | [7:0]  |                  |              |                            | DEV_DELTA_F0_Y                 |               |                 |                    | 0x00    | R     |
-| 0x10  | DEV_DELTA_F0 _Z  | [7:0]  |                  |              |                            | DEV_DELTA_F0_Z                 |               |                 |                    | 0x00    | R     |
-| 0x11  | STATUS0          | [7:0]  | NVM_BUSY _STATUS | NVM_DONE     | EFUSE_BU SY_REGER R_STICKY | FIFO_READ Y FIFO_WATE RMARK    | FIFO_OVER RUN | FIFO_FULL       | PARITY_ER R_STICKY | 0x80    | R     |
-| 0x12  | STATUS1          | [7:0]  | NVM_IRQ          | INACT        | ACT                        | OVER_RAN GE_STICKY OVER_RAN GE | TRIPLE_TA P   | DOUBLE_T AP     | SINGLE_TA P        | 0x00    | R     |
-| 0x13  | STATUS2          | [7:0]  | NVM_ECC_ DONE    | RESERVED     | NVM_ECC_ DET               | NVM_CRC_ DONE NVM_CRC_ ERR     | RESERVED      | UV_FLAG_ STICKY | UV_FLAG            | 0x04    | R     |
-| 0x14  | STATUS3          | [7:0]  |                  |              |                            | RESERVED                       |               |                 | DATA_REA DY        | 0x00    | R     |
-| 0x15  | XDATA_H          | [7:0]  |                  |              |                            | XDATA_H                        |               |                 |                    | 0x00    | R     |
-| 0x16  | XDATA_L          | [7:0]  |                  |              |                            | XDATA_L                        |               |                 |                    | 0x00    | R     |
-| 0x17  | YDATA_H          | [7:0]  |                  |              |                            | YDATA_H                        |               |                 |                    | 0x00    | R     |
-| 0x18  | YDATA_L          | [7:0]  |                  |              |                            | YDATA_L                        |               |                 |                    | 0x00    | R     |
-| 0x19  | ZDATA_H          | [7:0]  |                  |              |                            | ZDATA_H                        |               |                 |                    | 0x00    | R     |
-| 0x1A  | ZDATA_L          | [7:0]  |                  |              |                            | ZDATA_L                        |               |                 |                    | 0x00    | R     |
-| 0x1B  | TDATA_H          | [7:0]  |                  |              |                            | TDATA_H                        |               |                 |                    | 0x00    | R     |
-| 0x1C  | TDATA_L          | [7:0]  | TDATA_L          | TDATA_L      | TDATA_L                    |                                | XSENS_DSM     |                 |                    | 0x00    | R     |
-| 0x1D  | FIFO_DATA        | [7:0]  |                  |              |                            | FIFO_DATA                      |               |                 |                    | 0x00    | R     |
-| 0x1E  | FIFO_STATUS0     | [7:0]  |                  |              |                            | FIFO_ENTRIES[7:0]              |               |                 |                    | 0x00    | R     |
+| Reg | Name | Bits | Bit 7 | Bit 6 | Bit 5 | Bit 4 Bit 3 | Bit 2 | Bit 1 | Bit 0 | Reset | R/W |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| 0x00 | DEVID_AD | [7:0] |  |  |  | DEVID_AD |  |  |  | 0xAD | R |
+| 0x01 | DEVID_MST | [7:0] |  |  |  | DEVID_MST |  |  |  | 0x1D | R |
+| 0x02 | PART_ID | [7:0] |  |  |  | PART_ID[11:4] |  |  |  | 0x17 | R |
+| 0x03 | PART_ID_REV_I D | [7:0] |  | PART_ID[3:0] |  |  |  | REV_ID |  | 0xC3 | R |
+| 0x04 | SERIAL_NUMBE R_0 | [7:0] |  |  |  | SN0 |  |  |  | 0x00 | R |
+| 0x05 | SERIAL_NUMBE R_1 | [7:0] |  |  |  | SN1 |  |  |  | 0x00 | R |
+| 0x06 | SERIAL_NUMBE R_2 | [7:0] |  |  |  | SN2 |  |  |  | 0x00 | R |
+| 0x07 | SERIAL_NUMBE R_3 | [7:0] |  |  |  | SN3 |  |  |  | 0x00 | R |
+| 0x08 | SERIAL_NUMBE R_4 | [7:0] |  |  |  | SN4 |  |  |  | 0x00 | R |
+| 0x09 | SERIAL_NUMBE R_5 | [7:0] |  |  |  | SN5 |  |  |  | 0x00 | R |
+| 0x0A | SERIAL_NUMBE R_6 | [7:0] |  |  |  | SN6 |  |  |  | 0x00 | R |
+| 0x0B | DEV_DELTA_Q_ X | [7:0] |  |  |  | DEV_DELTA_Q_X |  |  |  | 0x00 | R |
+| 0x0C | DEV_DELTA_Q_ Y | [7:0] |  |  |  | DEV_DELTA_Q_Y |  |  |  | 0x00 | R |
+| 0x0D | DEV_DELTA_Q_ Z | [7:0] |  |  |  | DEV_DELTA_Q_Z |  |  |  | 0x00 | R |
+| 0x0E | DEV_DELTA_F0 _X | [7:0] |  |  |  | DEV_DELTA_F0_X |  |  |  | 0x00 | R |
+| 0x0F | DEV_DELTA_F0 _Y | [7:0] |  |  |  | DEV_DELTA_F0_Y |  |  |  | 0x00 | R |
+| 0x10 | DEV_DELTA_F0 _Z | [7:0] |  |  |  | DEV_DELTA_F0_Z |  |  |  | 0x00 | R |
+| 0x11 | STATUS0 | [7:0] | NVM_BUSY _STATUS | NVM_DONE | EFUSE_BU SY_REGER R_STICKY | FIFO_READ Y FIFO_WATE RMARK | FIFO_OVER RUN | FIFO_FULL | PARITY_ER R_STICKY | 0x80 | R |
+| 0x12 | STATUS1 | [7:0] | NVM_IRQ | INACT | ACT | OVER_RAN GE_STICKY OVER_RAN GE | TRIPLE_TA P | DOUBLE_T AP | SINGLE_TA P | 0x00 | R |
+| 0x13 | STATUS2 | [7:0] | NVM_ECC_ DONE | RESERVED | NVM_ECC_ DET | NVM_CRC_ DONE NVM_CRC_ ERR | RESERVED | UV_FLAG_ STICKY | UV_FLAG | 0x04 | R |
+| 0x14 | STATUS3 | [7:0] |  |  |  | RESERVED |  |  | DATA_REA DY | 0x00 | R |
+| 0x15 | XDATA_H | [7:0] |  |  |  | XDATA_H |  |  |  | 0x00 | R |
+| 0x16 | XDATA_L | [7:0] |  |  |  | XDATA_L |  |  |  | 0x00 | R |
+| 0x17 | YDATA_H | [7:0] |  |  |  | YDATA_H |  |  |  | 0x00 | R |
+| 0x18 | YDATA_L | [7:0] |  |  |  | YDATA_L |  |  |  | 0x00 | R |
+| 0x19 | ZDATA_H | [7:0] |  |  |  | ZDATA_H |  |  |  | 0x00 | R |
+| 0x1A | ZDATA_L | [7:0] |  |  |  | ZDATA_L |  |  |  | 0x00 | R |
+| 0x1B | TDATA_H | [7:0] |  |  |  | TDATA_H |  |  |  | 0x00 | R |
+| 0x1C | TDATA_L | [7:0] | TDATA_L | TDATA_L | TDATA_L |  | XSENS_DSM |  |  | 0x00 | R |
+| 0x1D | FIFO_DATA | [7:0] |  |  |  | FIFO_DATA |  |  |  | 0x00 | R |
+| 0x1E | FIFO_STATUS0 | [7:0] |  |  |  | FIFO_ENTRIES[7:0] |  |  |  | 0x00 | R |
 
 ## REGISTER MAP
 
 Table 30. ADXL382 Register Summary (Continued)
 
-| Reg   | Name            | Bits                    | Bit 7                   | Bit 6                   | Bit 5                        | Bit 4                        | Bit 3                           | Bit 2                           | Bit 1                           | Bit 0            | Reset   | R/W   |
-|-------|-----------------|-------------------------|-------------------------|-------------------------|------------------------------|------------------------------|---------------------------------|---------------------------------|---------------------------------|------------------|---------|-------|
-| 0x1F  | FIFO_STATUS1    | [7:0]                   | [7:0]                   | [7:0]                   | [7:0]                        | RESERVED                     | RESERVED                        | RESERVED                        | RESERVED                        | FIFO_ENTR IES[8] | 0x00    | R     |
-| 0x20  | MISC0           | [7:0]                   | XL382                   | PARITY_RE G             | PARITY_ER R                  | GAIN_SCALER_XY               | GAIN_SCALER_XY                  | GAIN_SCALER_XY                  | GAIN_SCALER_XY                  |                  | 0x97 1  | R     |
-| 0x21  | MISC1           | [7:0] RESERVED          | [7:0] RESERVED          | [7:0] RESERVED          | [7:0] RESERVED               | GAIN_SCALER_Z                | GAIN_SCALER_Z                   | GAIN_SCALER_Z                   | GAIN_SCALER_Z                   |                  | 0x0D 1  | R     |
-| 0x24  | SENS_DSM        | [7:0] YSENS_DSM         | [7:0] YSENS_DSM         | [7:0] YSENS_DSM         | [7:0] YSENS_DSM              |                              | ZSENS_DSM                       | ZSENS_DSM                       | ZSENS_DSM                       |                  | 0x00    | R     |
-| 0x25  | CLK_CTRL        | [7:0] EXT_CLK_RATE      | [7:0] EXT_CLK_RATE      | [7:0] EXT_CLK_RATE      | [7:0] EXT_CLK_RATE           | RESERVED                     | RESERVED                        | RESERVED                        | RESERVED                        | CLK_SRC          | 0x00    | R/W   |
-| 0x26  | OP_MODE         | [7:0] RANGE             | [7:0] RANGE             | [7:0] RANGE             | PDM_MOD E                    | AUDIO_MO OP_MODE             | AUDIO_MO OP_MODE                | AUDIO_MO OP_MODE                | AUDIO_MO OP_MODE                |                  | 0x00    | R/W   |
-| 0x27  | DIG_EN          | [7:0] MODE_CHANNEL_EN   | [7:0] MODE_CHANNEL_EN   | [7:0] MODE_CHANNEL_EN   | [7:0] MODE_CHANNEL_EN        | DE                           | FIFO_EN                         | RESERVED                        | INT01_EVE NT                    | PARITY_EN        | 0x00    | R/W   |
-| 0x28  | SAR_I2C         | [7:0]                   | I2C_BYPAS S             | I2C_HSM_E N             | I2C_SDA_S LOW                |                              | RESERVED                        | RESERVED                        | RESERVED                        | DRDY_SEL         | 0x00    | R/W   |
-| 0x29  | NVM_CTL         | [7:0]                   | NVM_CTL_ ECC_CHEC K     | NVM_CTL_ CRC_CHEC K     |                              |                              | RESERVED                        | RESERVED                        | RESERVED                        |                  | 0x00    | R/W   |
-| 0x2A  | REG_RESET       | [7:0] RESERVED          | [7:0] RESERVED          | [7:0] RESERVED          | [7:0] RESERVED               | [7:0] RESERVED               | [7:0] RESERVED                  | [7:0] RESERVED                  | SOFT_RES ET                     | RESERVED         | 0x00    | R/W   |
-| 0x2B  | INT0_MAP0       | [7:0]                   | NVM_BUSY _INT0          | INACT_INT0              | ACT_INT0                     | RESERVED                     | FIFO_WATE RMARK_IN T0           | FIFO_OVER RUN_INT0              | FIFO_FULL _INT0                 | DATA_RDY_ INT0   | 0x80    | R/W   |
-| 0x2C  | INT0_MAP1       | [7:0]                   | NVM_DONE _INT0          | NVM_IRQ_I NT0           | UV_FLAG_I NT0                | OVER_RAN GE_INT0             | PARITY_ER R_INT0                | TRIPLE_TA P_INT0                | DOUBLE_T AP_INT0                | SINGLE_TA P_INT0 | 0x00    | R/W   |
-| 0x2D  | INT1_MAP0       | [7:0]                   | NVM_BUSY _INT1          | INACT_INT1              | ACT_INT1                     | RESERVED                     | FIFO_WATE RMARK_IN T1           | FIFO_OVER RUN_INT1              | FIFO_FULL _INT1                 | DATA_RDY_ INT1   | 0x00    | R/W   |
-| 0x2E  | INT1_MAP1       | [7:0]                   | NVM_DONE _INT1          | NVM_IRQ_I NT1           | UV_FLAG_I NT1                | OVER_RAN GE_INT1             | PARITY_ER R_INT1                | TRIPLE_TA P_INT1                | DOUBLE_T AP_INT1                | SINGLE_TA P_INT1 | 0x80    | R/W   |
-| 0x30  | FIFO_CFG0       | [7:0]                   | FIFO_READ _RESET        | FIFO_CH_I D             | FIFO_MODE                    |                              | FIFO_EXT_ TRIG                  | RESERVED                        | RESERVED                        | FIFO_SAMP LES[8] | 0x00    | R/W   |
-| 0x31  | FIFO_CFG1       | [7:0] FIFO_SAMPLES[7:0] | [7:0] FIFO_SAMPLES[7:0] | [7:0] FIFO_SAMPLES[7:0] | [7:0] FIFO_SAMPLES[7:0]      | [7:0] FIFO_SAMPLES[7:0]      | [7:0] FIFO_SAMPLES[7:0]         | [7:0] FIFO_SAMPLES[7:0]         | [7:0] FIFO_SAMPLES[7:0]         |                  | 0x00    | R/W   |
-| 0x32  | SPT_CFG0        | [7:0] SPT_SLOT_WIDTH    | [7:0] SPT_SLOT_WIDTH    | [7:0] SPT_SLOT_WIDTH    | SPT_BCLK_ POL SPT_FSYN C_POL | SPT_BCLK_ POL SPT_FSYN C_POL | SPT_FSYN C_MODE SPT_DATA_FORMAT | SPT_FSYN C_MODE SPT_DATA_FORMAT | SPT_FSYN C_MODE SPT_DATA_FORMAT |                  | 0x00    | R/W   |
-| 0x33  | SPT_CFG1        | [7:0]                   | SPT_XTRA_ SAMP          | SPT_TRI_S TATE          | SPT_Y_SLOT                   | SPT_Y_SLOT                   | SPT_X_SLOT                      | SPT_X_SLOT                      | SPT_X_SLOT                      |                  | 0x08    | R/W   |
-| 0x34  | SPT_CFG2        | [7:0]                   | SPT_SOUT _SEL           | SPT_DUAL_ MODE          | SPT_TEMP_SLOT                | SPT_TEMP_SLOT                | SPT_Z_SLOT                      | SPT_Z_SLOT                      | SPT_Z_SLOT                      |                  | 0x1A    | R/W   |
-| 0x35  | SYNC_CFG        | [7:0]                   | RESERVED                | SYNC_SRC                | SYNC_MODE                    | SYNC_MODE                    | BCLK_SRC                        | BCLK_SRC                        | FSYNC_SRC                       |                  | 0x00    | R/W   |
-| 0x36  | PDM_CFG         | [7:0]                   | PDM_FSYNC_SLOTB         | PDM_FSYNC_SLOTB         | PDM_FSYNC_SLOTA              | PDM_FSYNC_SLOTA              | PDM_SOUT0_SLOTB                 | PDM_SOUT0_SLOTB                 | PDM_SOUT0_SLOTA                 |                  | 0x00    | R/W   |
-| 0x37  | ACT_INACT_CT L  | [7:0]                   | PDM_POL                 | ACT_INACT _HPF          | LINKLOOP                     | LINKLOOP                     | INACT_EN                        | INACT_EN                        | ACT_EN                          |                  | 0x00    | R/W   |
-| 0x38  | SNSR_AXIS_EN    | [7:0]                   | ST_MODE                 | ST_FORCE                | ST_DIR                       | RESERVED                     | RESERVED                        | ACT_INACT_AXIS_EN               | ACT_INACT_AXIS_EN               |                  | 0x00    | R/W   |
-| 0x39  | THRESH_ACT_H    | [7:0]                   |                         |                         | RESERVED                     |                              |                                 | THRESH_ACT[10:8]                | THRESH_ACT[10:8]                |                  | 0x00    | R/W   |
-| 0x3A  | THRESH_ACT_L    | [7:0]                   |                         |                         |                              | THRESH_ACT[7:0]              | THRESH_ACT[7:0]                 |                                 |                                 |                  | 0x00    | R/W   |
-| 0x3B  | TIME_ACT_H      | [7:0]                   |                         |                         |                              | TIME_ACT[23:16]              | TIME_ACT[23:16]                 |                                 |                                 |                  | 0x00    | R/W   |
-| 0x3C  | TIME_ACT_M      | [7:0]                   |                         |                         |                              | TIME_ACT[15:8]               | TIME_ACT[15:8]                  |                                 |                                 |                  | 0x00    | R/W   |
-| 0x3D  | TIME_ACT_L      | [7:0]                   |                         |                         |                              | TIME_ACT[7:0]                | TIME_ACT[7:0]                   |                                 |                                 |                  | 0x00    | R/W   |
-| 0x3E  | THRESH_INACT _H | [7:0]                   |                         |                         | RESERVED                     |                              |                                 | THRESH_INACT[10:8]              | THRESH_INACT[10:8]              |                  | 0x00    | R/W   |
-| 0x3F  | THRESH_INACT _L | [7:0]                   |                         |                         |                              | THRESH_INACT[7:0]            | THRESH_INACT[7:0]               |                                 |                                 |                  | 0x00    | R/W   |
+| Reg | Name | Bits | Bit 7 | Bit 6 | Bit 5 | Bit 4 | Bit 3 | Bit 2 | Bit 1 | Bit 0 | Reset | R/W |
+| - | - | - | - | - | - | - | - | - | - | - | - | - |
+| 0x1F | FIFO_STATUS1 | [7:0] | [7:0] | [7:0] | [7:0] | RESERVED | RESERVED | RESERVED | RESERVED | FIFO_ENTR IES[8] | 0x00 | R |
+| 0x20 | MISC0 | [7:0] | XL382 | PARITY_RE G | PARITY_ER R | GAIN_SCALER_XY | GAIN_SCALER_XY | GAIN_SCALER_XY | GAIN_SCALER_XY |  | 0x97 1 | R |
+| 0x21 | MISC1 | [7:0] RESERVED | [7:0] RESERVED | [7:0] RESERVED | [7:0] RESERVED | GAIN_SCALER_Z | GAIN_SCALER_Z | GAIN_SCALER_Z | GAIN_SCALER_Z |  | 0x0D 1 | R |
+| 0x24 | SENS_DSM | [7:0] YSENS_DSM | [7:0] YSENS_DSM | [7:0] YSENS_DSM | [7:0] YSENS_DSM |  | ZSENS_DSM | ZSENS_DSM | ZSENS_DSM |  | 0x00 | R |
+| 0x25 | CLK_CTRL | [7:0] EXT_CLK_RATE | [7:0] EXT_CLK_RATE | [7:0] EXT_CLK_RATE | [7:0] EXT_CLK_RATE | RESERVED | RESERVED | RESERVED | RESERVED | CLK_SRC | 0x00 | R/W |
+| 0x26 | OP_MODE | [7:0] RANGE | [7:0] RANGE | [7:0] RANGE | PDM_MOD E | AUDIO_MO OP_MODE | AUDIO_MO OP_MODE | AUDIO_MO OP_MODE | AUDIO_MO OP_MODE |  | 0x00 | R/W |
+| 0x27 | DIG_EN | [7:0] MODE_CHANNEL_EN | [7:0] MODE_CHANNEL_EN | [7:0] MODE_CHANNEL_EN | [7:0] MODE_CHANNEL_EN | DE | FIFO_EN | RESERVED | INT01_EVE NT | PARITY_EN | 0x00 | R/W |
+| 0x28 | SAR_I2C | [7:0] | I2C_BYPAS S | I2C_HSM_E N | I2C_SDA_S LOW |  | RESERVED | RESERVED | RESERVED | DRDY_SEL | 0x00 | R/W |
+| 0x29 | NVM_CTL | [7:0] | NVM_CTL_ ECC_CHEC K | NVM_CTL_ CRC_CHEC K |  |  | RESERVED | RESERVED | RESERVED |  | 0x00 | R/W |
+| 0x2A | REG_RESET | [7:0] RESERVED | [7:0] RESERVED | [7:0] RESERVED | [7:0] RESERVED | [7:0] RESERVED | [7:0] RESERVED | [7:0] RESERVED | SOFT_RES ET | RESERVED | 0x00 | R/W |
+| 0x2B | INT0_MAP0 | [7:0] | NVM_BUSY _INT0 | INACT_INT0 | ACT_INT0 | RESERVED | FIFO_WATE RMARK_IN T0 | FIFO_OVER RUN_INT0 | FIFO_FULL _INT0 | DATA_RDY_ INT0 | 0x80 | R/W |
+| 0x2C | INT0_MAP1 | [7:0] | NVM_DONE _INT0 | NVM_IRQ_I NT0 | UV_FLAG_I NT0 | OVER_RAN GE_INT0 | PARITY_ER R_INT0 | TRIPLE_TA P_INT0 | DOUBLE_T AP_INT0 | SINGLE_TA P_INT0 | 0x00 | R/W |
+| 0x2D | INT1_MAP0 | [7:0] | NVM_BUSY _INT1 | INACT_INT1 | ACT_INT1 | RESERVED | FIFO_WATE RMARK_IN T1 | FIFO_OVER RUN_INT1 | FIFO_FULL _INT1 | DATA_RDY_ INT1 | 0x00 | R/W |
+| 0x2E | INT1_MAP1 | [7:0] | NVM_DONE _INT1 | NVM_IRQ_I NT1 | UV_FLAG_I NT1 | OVER_RAN GE_INT1 | PARITY_ER R_INT1 | TRIPLE_TA P_INT1 | DOUBLE_T AP_INT1 | SINGLE_TA P_INT1 | 0x80 | R/W |
+| 0x30 | FIFO_CFG0 | [7:0] | FIFO_READ _RESET | FIFO_CH_I D | FIFO_MODE |  | FIFO_EXT_ TRIG | RESERVED | RESERVED | FIFO_SAMP LES[8] | 0x00 | R/W |
+| 0x31 | FIFO_CFG1 | [7:0] FIFO_SAMPLES[7:0] | [7:0] FIFO_SAMPLES[7:0] | [7:0] FIFO_SAMPLES[7:0] | [7:0] FIFO_SAMPLES[7:0] | [7:0] FIFO_SAMPLES[7:0] | [7:0] FIFO_SAMPLES[7:0] | [7:0] FIFO_SAMPLES[7:0] | [7:0] FIFO_SAMPLES[7:0] |  | 0x00 | R/W |
+| 0x32 | SPT_CFG0 | [7:0] SPT_SLOT_WIDTH | [7:0] SPT_SLOT_WIDTH | [7:0] SPT_SLOT_WIDTH | SPT_BCLK_ POL SPT_FSYN C_POL | SPT_BCLK_ POL SPT_FSYN C_POL | SPT_FSYN C_MODE SPT_DATA_FORMAT | SPT_FSYN C_MODE SPT_DATA_FORMAT | SPT_FSYN C_MODE SPT_DATA_FORMAT |  | 0x00 | R/W |
+| 0x33 | SPT_CFG1 | [7:0] | SPT_XTRA_ SAMP | SPT_TRI_S TATE | SPT_Y_SLOT | SPT_Y_SLOT | SPT_X_SLOT | SPT_X_SLOT | SPT_X_SLOT |  | 0x08 | R/W |
+| 0x34 | SPT_CFG2 | [7:0] | SPT_SOUT _SEL | SPT_DUAL_ MODE | SPT_TEMP_SLOT | SPT_TEMP_SLOT | SPT_Z_SLOT | SPT_Z_SLOT | SPT_Z_SLOT |  | 0x1A | R/W |
+| 0x35 | SYNC_CFG | [7:0] | RESERVED | SYNC_SRC | SYNC_MODE | SYNC_MODE | BCLK_SRC | BCLK_SRC | FSYNC_SRC |  | 0x00 | R/W |
+| 0x36 | PDM_CFG | [7:0] | PDM_FSYNC_SLOTB | PDM_FSYNC_SLOTB | PDM_FSYNC_SLOTA | PDM_FSYNC_SLOTA | PDM_SOUT0_SLOTB | PDM_SOUT0_SLOTB | PDM_SOUT0_SLOTA |  | 0x00 | R/W |
+| 0x37 | ACT_INACT_CT L | [7:0] | PDM_POL | ACT_INACT _HPF | LINKLOOP | LINKLOOP | INACT_EN | INACT_EN | ACT_EN |  | 0x00 | R/W |
+| 0x38 | SNSR_AXIS_EN | [7:0] | ST_MODE | ST_FORCE | ST_DIR | RESERVED | RESERVED | ACT_INACT_AXIS_EN | ACT_INACT_AXIS_EN |  | 0x00 | R/W |
+| 0x39 | THRESH_ACT_H | [7:0] |  |  | RESERVED |  |  | THRESH_ACT[10:8] | THRESH_ACT[10:8] |  | 0x00 | R/W |
+| 0x3A | THRESH_ACT_L | [7:0] |  |  |  | THRESH_ACT[7:0] | THRESH_ACT[7:0] |  |  |  | 0x00 | R/W |
+| 0x3B | TIME_ACT_H | [7:0] |  |  |  | TIME_ACT[23:16] | TIME_ACT[23:16] |  |  |  | 0x00 | R/W |
+| 0x3C | TIME_ACT_M | [7:0] |  |  |  | TIME_ACT[15:8] | TIME_ACT[15:8] |  |  |  | 0x00 | R/W |
+| 0x3D | TIME_ACT_L | [7:0] |  |  |  | TIME_ACT[7:0] | TIME_ACT[7:0] |  |  |  | 0x00 | R/W |
+| 0x3E | THRESH_INACT _H | [7:0] |  |  | RESERVED |  |  | THRESH_INACT[10:8] | THRESH_INACT[10:8] |  | 0x00 | R/W |
+| 0x3F | THRESH_INACT _L | [7:0] |  |  |  | THRESH_INACT[7:0] | THRESH_INACT[7:0] |  |  |  | 0x00 | R/W |
 
 ## REGISTER MAP
 
 ## Table 30. ADXL382 Register Summary (Continued)
 
-| Reg   | Name              | Bits           | Bit 7                    | Bit 6                 | Bit 5                 | Bit 4 Bit 3           | Bit 2                 | Bit 1             | Bit 0             | Reset   | R/W   |
-|-------|-------------------|----------------|--------------------------|-----------------------|-----------------------|-----------------------|-----------------------|-------------------|-------------------|---------|-------|
-| 0x40  | TIME_INACT_H      | [7:0]          |                          |                       |                       | TIME_INACT[23:16]     |                       |                   |                   | 0x00    | R/W   |
-| 0x41  | TIME_INACT_M      | [7:0]          |                          |                       |                       | TIME_INACT[15:8]      |                       |                   |                   | 0x00    | R/W   |
-| 0x42  | TIME_INACT_L      | [7:0]          |                          |                       |                       | TIME_INACT[7:0]       |                       |                   |                   | 0x00    | R/W   |
-| 0x43  | TAP_THRESH        | [7:0]          |                          |                       |                       | TAP_THRESH_PRESCALE   |                       |                   |                   | 0x00    | R/W   |
-| 0x44  | TAP_DUR           | [7:0]          |                          |                       |                       | TAP_DUR               |                       |                   |                   | 0x00    | R/W   |
-| 0x45  | TAP_LATENT        | [7:0]          |                          |                       |                       | TAP_LATENT            |                       |                   |                   | 0x00    | R/W   |
-| 0x46  | TAP_WINDOW        | [7:0]          |                          |                       |                       | TAP_WINDOW            |                       |                   |                   | 0x00    | R/W   |
-| 0x47  | TAP_CFG           | [7:0]          |                          |                       | RESERVED              |                       | TRIPLE_TA P_EN        | TAP_AXIS          |                   | 0x00    | R/W   |
-| 0x48  | OR_CFG            | [7:0]          | RESERVED                 | RESERVED              | RESERVED              | DIS_UV_DE T           | RESERVED              | DIG_OUT_DURING_OR | DIG_OUT_DURING_OR | 0x00    | R/W   |
-| 0x49  | TRIG_CFG          | [7:0]          | DEC_2X_B YPASS           | SINC_RATE             | IIR1_EN               | RESERVED              | ROUND_M ODE           | TRIG_SRC          | TRIG_MOD E        | 0x00    | R/W   |
-| 0x4A  | X_SAR_OFFSET      | [7:0]          | X_SAR_OFFSET             | X_SAR_OFFSET          | X_SAR_OFFSET          | X_SAR_OFFSET          | X_SAR_OFFSET          | X_SAR_OFFSET      | X_SAR_OFFSET      | 0x00    | R/W   |
-| 0x4B  | Y_SAR_OFFSET      | [7:0]          | Y_SAR_OFFSET             | Y_SAR_OFFSET          | Y_SAR_OFFSET          | Y_SAR_OFFSET          | Y_SAR_OFFSET          | Y_SAR_OFFSET      | Y_SAR_OFFSET      | 0x00    | R/W   |
-| 0x4C  | Z_SAR_OFFSET      | [7:0]          | Z_SAR_OFFSET             | Z_SAR_OFFSET          | Z_SAR_OFFSET          | Z_SAR_OFFSET          | Z_SAR_OFFSET          | Z_SAR_OFFSET      | Z_SAR_OFFSET      | 0x00    | R/W   |
-| 0x4D  | X_DSM_OFFSET      | [7:0]          | X_DSM_OFFSET             | X_DSM_OFFSET          | X_DSM_OFFSET          | X_DSM_OFFSET          | X_DSM_OFFSET          | X_DSM_OFFSET      | X_DSM_OFFSET      | 0x00    | R/W   |
-| 0x4E  | Y_DSM_OFFSET      | [7:0]          | Y_DSM_OFFSET             | Y_DSM_OFFSET          | Y_DSM_OFFSET          | Y_DSM_OFFSET          | Y_DSM_OFFSET          | Y_DSM_OFFSET      | Y_DSM_OFFSET      | 0x00    | R/W   |
-| 0x4F  | Z_DSM_OFFSET      | [7:0]          | Z_DSM_OFFSET             | Z_DSM_OFFSET          | Z_DSM_OFFSET          | Z_DSM_OFFSET          | Z_DSM_OFFSET          | Z_DSM_OFFSET      | Z_DSM_OFFSET      | 0x00    | R/W   |
-| 0x50  | FILTER            | [7:0]          | DCF_BYPA SS              | EQ_BYPAS S            | LPF_MODE              | HPF_PATH              | HPF_CORNER            | HPF_CORNER        | HPF_CORNER        | 0x00    | R/W   |
-| 0x55  | USER_TEMP_S ENS_0 | [7:0] RESERVED | [7:0] RESERVED           | [7:0] RESERVED        | USER_TEMP_OFFSET      | USER_TEMP_OFFSET      | USER_TEMP_OFFSET      | USER_TEMP_OFFSET  | USER_TEMP_OFFSET  | 0x00    | R/W   |
-| 0x56  | USER_TEMP_S ENS_1 | [7:0]          | USER_TEM P_TRIM_EN _TEMP | HIGH_GAIN RESERVED    | USER_TEMP_SENS        | USER_TEMP_SENS        | USER_TEMP_SENS        | USER_TEMP_SENS    | USER_TEMP_SENS    | 0x00    | R/W   |
-| 0x58  | MISO              | [7:0]          | RESERVED ER_BYPAS S      | GAIN_SCAL             | RESERVED              | RESERVED              | RESERVED              | MISO_ASEL 0_PD    | MISO_ASEL 0_DRV   | 0x00    | R/W   |
-| 0x59  | SOUT0             | [7:0] RESERVED | [7:0] RESERVED           | [7:0] RESERVED        | [7:0] RESERVED        | [7:0] RESERVED        | [7:0] RESERVED        | SOUT0_PD          | SOUT0_DR V        | 0x00    | R/W   |
-| 0x5A  | MCLK              | [7:0]          | RESERVED                 | RESERVED              | RESERVED              | RESERVED              | RESERVED              | MCLK_PD           | MCLK_DRV          | 0x00    | R/W   |
-| 0x5B  | BCLK              | [7:0]          | RESERVED                 | RESERVED              | RESERVED              | RESERVED              | RESERVED              | BCLK_PD           | BCLK_DRV          | 0x00    | R/W   |
-| 0x5C  | FSYNC             | [7:0]          | SYNC_RES YNC RESERVED    | SYNC_RES YNC RESERVED | SYNC_RES YNC RESERVED | SYNC_RES YNC RESERVED | SYNC_RES YNC RESERVED | FSYNC_PD          | FSYNC_DR V        | 0x00    | R/W   |
-| 0x5D  | INT0              | [7:0]          | INT0_POL                 | RESERVED              | RESERVED              | RESERVED              | RESERVED              | INT0_PD           | INT0_DRV          | 0x00    | R/W   |
-| 0x5E  | INT1              | [7:0]          | INT1_POL                 | RESERVED              | RESERVED              | RESERVED              | RESERVED              | INT1_PD           | INT1_DRV          | 0x00    | R/W   |
+| Reg | Name | Bits | Bit 7 | Bit 6 | Bit 5 | Bit 4 Bit 3 | Bit 2 | Bit 1 | Bit 0 | Reset | R/W |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| 0x40 | TIME_INACT_H | [7:0] |  |  |  | TIME_INACT[23:16] |  |  |  | 0x00 | R/W |
+| 0x41 | TIME_INACT_M | [7:0] |  |  |  | TIME_INACT[15:8] |  |  |  | 0x00 | R/W |
+| 0x42 | TIME_INACT_L | [7:0] |  |  |  | TIME_INACT[7:0] |  |  |  | 0x00 | R/W |
+| 0x43 | TAP_THRESH | [7:0] |  |  |  | TAP_THRESH_PRESCALE |  |  |  | 0x00 | R/W |
+| 0x44 | TAP_DUR | [7:0] |  |  |  | TAP_DUR |  |  |  | 0x00 | R/W |
+| 0x45 | TAP_LATENT | [7:0] |  |  |  | TAP_LATENT |  |  |  | 0x00 | R/W |
+| 0x46 | TAP_WINDOW | [7:0] |  |  |  | TAP_WINDOW |  |  |  | 0x00 | R/W |
+| 0x47 | TAP_CFG | [7:0] |  |  | RESERVED |  | TRIPLE_TA P_EN | TAP_AXIS |  | 0x00 | R/W |
+| 0x48 | OR_CFG | [7:0] | RESERVED | RESERVED | RESERVED | DIS_UV_DE T | RESERVED | DIG_OUT_DURING_OR | DIG_OUT_DURING_OR | 0x00 | R/W |
+| 0x49 | TRIG_CFG | [7:0] | DEC_2X_B YPASS | SINC_RATE | IIR1_EN | RESERVED | ROUND_M ODE | TRIG_SRC | TRIG_MOD E | 0x00 | R/W |
+| 0x4A | X_SAR_OFFSET | [7:0] | X_SAR_OFFSET | X_SAR_OFFSET | X_SAR_OFFSET | X_SAR_OFFSET | X_SAR_OFFSET | X_SAR_OFFSET | X_SAR_OFFSET | 0x00 | R/W |
+| 0x4B | Y_SAR_OFFSET | [7:0] | Y_SAR_OFFSET | Y_SAR_OFFSET | Y_SAR_OFFSET | Y_SAR_OFFSET | Y_SAR_OFFSET | Y_SAR_OFFSET | Y_SAR_OFFSET | 0x00 | R/W |
+| 0x4C | Z_SAR_OFFSET | [7:0] | Z_SAR_OFFSET | Z_SAR_OFFSET | Z_SAR_OFFSET | Z_SAR_OFFSET | Z_SAR_OFFSET | Z_SAR_OFFSET | Z_SAR_OFFSET | 0x00 | R/W |
+| 0x4D | X_DSM_OFFSET | [7:0] | X_DSM_OFFSET | X_DSM_OFFSET | X_DSM_OFFSET | X_DSM_OFFSET | X_DSM_OFFSET | X_DSM_OFFSET | X_DSM_OFFSET | 0x00 | R/W |
+| 0x4E | Y_DSM_OFFSET | [7:0] | Y_DSM_OFFSET | Y_DSM_OFFSET | Y_DSM_OFFSET | Y_DSM_OFFSET | Y_DSM_OFFSET | Y_DSM_OFFSET | Y_DSM_OFFSET | 0x00 | R/W |
+| 0x4F | Z_DSM_OFFSET | [7:0] | Z_DSM_OFFSET | Z_DSM_OFFSET | Z_DSM_OFFSET | Z_DSM_OFFSET | Z_DSM_OFFSET | Z_DSM_OFFSET | Z_DSM_OFFSET | 0x00 | R/W |
+| 0x50 | FILTER | [7:0] | DCF_BYPA SS | EQ_BYPAS S | LPF_MODE | HPF_PATH | HPF_CORNER | HPF_CORNER | HPF_CORNER | 0x00 | R/W |
+| 0x55 | USER_TEMP_S ENS_0 | [7:0] RESERVED | [7:0] RESERVED | [7:0] RESERVED | USER_TEMP_OFFSET | USER_TEMP_OFFSET | USER_TEMP_OFFSET | USER_TEMP_OFFSET | USER_TEMP_OFFSET | 0x00 | R/W |
+| 0x56 | USER_TEMP_S ENS_1 | [7:0] | USER_TEM P_TRIM_EN _TEMP | HIGH_GAIN RESERVED | USER_TEMP_SENS | USER_TEMP_SENS | USER_TEMP_SENS | USER_TEMP_SENS | USER_TEMP_SENS | 0x00 | R/W |
+| 0x58 | MISO | [7:0] | RESERVED ER_BYPAS S | GAIN_SCAL | RESERVED | RESERVED | RESERVED | MISO_ASEL 0_PD | MISO_ASEL 0_DRV | 0x00 | R/W |
+| 0x59 | SOUT0 | [7:0] RESERVED | [7:0] RESERVED | [7:0] RESERVED | [7:0] RESERVED | [7:0] RESERVED | [7:0] RESERVED | SOUT0_PD | SOUT0_DR V | 0x00 | R/W |
+| 0x5A | MCLK | [7:0] | RESERVED | RESERVED | RESERVED | RESERVED | RESERVED | MCLK_PD | MCLK_DRV | 0x00 | R/W |
+| 0x5B | BCLK | [7:0] | RESERVED | RESERVED | RESERVED | RESERVED | RESERVED | BCLK_PD | BCLK_DRV | 0x00 | R/W |
+| 0x5C | FSYNC | [7:0] | SYNC_RES YNC RESERVED | SYNC_RES YNC RESERVED | SYNC_RES YNC RESERVED | SYNC_RES YNC RESERVED | SYNC_RES YNC RESERVED | FSYNC_PD | FSYNC_DR V | 0x00 | R/W |
+| 0x5D | INT0 | [7:0] | INT0_POL | RESERVED | RESERVED | RESERVED | RESERVED | INT0_PD | INT0_DRV | 0x00 | R/W |
+| 0x5E | INT1 | [7:0] | INT1_POL | RESERVED | RESERVED | RESERVED | RESERVED | INT1_PD | INT1_DRV | 0x00 | R/W |
 
 ## ANALOG DEVICES DEVICE ID REGISTER
 
@@ -1996,9 +1996,9 @@ Address: 0x00, Reset: 0xAD, Name: DEVID\_AD
 
 Table 31. Bit Descriptions for DEVID\_AD
 
-| Bits   | Bit Name   | Settings   | Description                                          | Reset   | Access   |
-|--------|------------|------------|------------------------------------------------------|---------|----------|
-| [7:0]  | DEVID_AD   |            | This register contains the Analog Devices device ID. | 0xAD    | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | DEVID_AD |  | This register contains the Analog Devices device ID. | 0xAD | R |
 
 ## REGISTER MAP
 
@@ -2010,9 +2010,9 @@ Address: 0x01, Reset: 0x1D, Name: DEVID\_MST
 
 Table 32. Bit Descriptions for DEVID\_MST
 
-| Bits   | Bit Name   | Settings   | Description                                               | Reset   | Access   |
-|--------|------------|------------|-----------------------------------------------------------|---------|----------|
-| [7:0]  | DEVID_MST  |            | This register contains the Analog Devices MEMS device ID. | 0x1D    | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | DEVID_MST |  | This register contains the Analog Devices MEMS device ID. | 0x1D | R |
 
 ## PART ID REGISTER
 
@@ -2024,9 +2024,9 @@ Address: 0x02, Reset: 0x17, Name: PART\_ID
 
 <!-- image -->
 
-| Bits   | Bit Name      | Settings   | Description                                        | Reset   | Access   |
-|--------|---------------|------------|----------------------------------------------------|---------|----------|
-| [7:0]  | PART_ID[11:4] |            | This register contains the device ID (17C in hex). | 0x17    | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | PART_ID[11:4] |  | This register contains the device ID (17C in hex). | 0x17 | R |
 
 ## PART ID AND REVISION ID REGISTER
 
@@ -2036,10 +2036,10 @@ Address: 0x03, Reset: 0xC3, Name: PART\_ID\_REV\_ID
 
 Table 34. Bit Descriptions for PART\_ID\_REV\_ID
 
-| Bits   | Bit Name     | Settings   | Description                                        | Reset   | Access   |
-|--------|--------------|------------|----------------------------------------------------|---------|----------|
-| [7:4]  | PART_ID[3:0] |            | This register contains the device ID (17C in hex). | 0xC     | R        |
-| [3:0]  | REV_ID       |            | This register contains the product revision ID.    | 0x3     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:4] | PART_ID[3:0] |  | This register contains the device ID (17C in hex). | 0xC | R |
+| [3:0] | REV_ID |  | This register contains the product revision ID. | 0x3 | R |
 
 ## SERIAL NUMBER 0 REGISTER
 
@@ -2049,9 +2049,9 @@ Address: 0x04, Reset: 0x00, Name: SERIAL\_NUMBER\_0
 
 Table 35. Bit Descriptions for SERIAL\_NUMBER\_0
 
-| Bits   | Bit Name   | Settings   | Description                                                                                   | Reset   | Access   |
-|--------|------------|------------|-----------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | SN0        |            | Serial Number First ASCII Character. This register is part of a 56-bit product serial number. | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | SN0 |  | Serial Number First ASCII Character. This register is part of a 56-bit product serial number. | 0x0 | R |
 
 ## REGISTER MAP
 
@@ -2063,9 +2063,9 @@ Address: 0x05, Reset: 0x00, Name: SERIAL\_NUMBER\_1
 
 ## Table 36. Bit Descriptions for SERIAL\_NUMBER\_1
 
-| Bits   | Bit Name   | Settings   | Description                                                                                    | Reset   | Access   |
-|--------|------------|------------|------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | SN1        |            | Serial Number Second ASCII Character. This register is part of a 56-bit product serial number. | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | SN1 |  | Serial Number Second ASCII Character. This register is part of a 56-bit product serial number. | 0x0 | R |
 
 ## SERIAL NUMBER 2 REGISTER
 
@@ -2075,9 +2075,9 @@ Address: 0x06, Reset: 0x00, Name: SERIAL\_NUMBER\_2
 
 ## Table 37. Bit Descriptions for SERIAL\_NUMBER\_2
 
-| Bits   | Bit Name   | Settings   | Description                                                                                   | Reset   | Access   |
-|--------|------------|------------|-----------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | SN2        |            | Serial Number Third ASCII Character. This register is part of a 56-bit product serial number. | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | SN2 |  | Serial Number Third ASCII Character. This register is part of a 56-bit product serial number. | 0x0 | R |
 
 ## SERIAL NUMBER 3 REGISTER
 
@@ -2085,9 +2085,9 @@ Address: 0x07, Reset: 0x00, Name: SERIAL\_NUMBER\_3
 
 <!-- image -->
 
-| Bits   | Bit Name   | Settings   | Description                                                                                   | Reset   | Access   |
-|--------|------------|------------|-----------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | SN3        |            | Serial Number Forth ASCII Character. This register is part of a 56-bit product serial number. | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | SN3 |  | Serial Number Forth ASCII Character. This register is part of a 56-bit product serial number. | 0x0 | R |
 
 ## Table 38. Bit Descriptions for SERIAL\_NUMBER\_3
 
@@ -2099,9 +2099,9 @@ Address: 0x08, Reset: 0x00, Name: SERIAL\_NUMBER\_4
 
 Table 39. Bit Descriptions for SERIAL\_NUMBER\_4
 
-| Bits   | Bit Name   | Settings   | Description                                                                                   | Reset   | Access   |
-|--------|------------|------------|-----------------------------------------------------------------------------------------------|---------|----------|
-| [7;0]  | SN4        |            | Serial Number Fifth ASCII Character. This register is part of a 56-bit product serial number. | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7;0] | SN4 |  | Serial Number Fifth ASCII Character. This register is part of a 56-bit product serial number. | 0x0 | R |
 
 ## REGISTER MAP
 
@@ -2113,9 +2113,9 @@ Address: 0x09, Reset: 0x00, Name: SERIAL\_NUMBER\_5
 
 Table 40. Bit Descriptions for SERIAL\_NUMBER\_5
 
-| Bits   | Bit Name   | Settings   | Description                                                                                   | Reset   | Access   |
-|--------|------------|------------|-----------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | SN5        |            | Serial Number Sixth ASCII Character. This register is part of a 56-bit product serial number. | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | SN5 |  | Serial Number Sixth ASCII Character. This register is part of a 56-bit product serial number. | 0x0 | R |
 
 ## SERIAL NUMBER 6 REGISTER
 
@@ -2125,9 +2125,9 @@ Address: 0x0A, Reset: 0x00, Name: SERIAL\_NUMBER\_6
 
 ## Table 41. Bit Descriptions for SERIAL\_NUMBER\_6
 
-| Bits   | Bit Name   | Settings   | Description                                                                                     | Reset   | Access   |
-|--------|------------|------------|-------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | SN6        |            | Serial Number Seventh ASCII Character. This register is part of a 56-bit product serial number. | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | SN6 |  | Serial Number Seventh ASCII Character. This register is part of a 56-bit product serial number. | 0x0 | R |
 
 ## DEVICE SENSOR PARAMETER REGISTERS
 
@@ -2137,9 +2137,9 @@ Address: 0x0B, Reset: 0x00, Name: DEV\_DELTA\_Q\_X
 
 Table 42. Bit Descriptions for DEV\_DELTA\_Q\_X
 
-| Bits   | Bit Name      | Settings   | Description                                                                                                                                                                                                                                         | Reset   | Access   |
-|--------|---------------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | DEV_DELTA_Q_X |            | Sensor Parameter. Deviation of X sensor quality factor from the nominal value. Data in twos complement format. Resolution = 0.005. The sensor quality factor at ambient temperature can be calculated by Q_XL382 = Q_NOMINAL + 0.005 × DEV_DELTA_Q. | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | DEV_DELTA_Q_X |  | Sensor Parameter. Deviation of X sensor quality factor from the nominal value. Data in twos complement format. Resolution = 0.005. The sensor quality factor at ambient temperature can be calculated by Q_XL382 = Q_NOMINAL + 0.005 × DEV_DELTA_Q. | 0x0 | R |
 
 Address: 0x0C, Reset: 0x00, Name: DEV\_DELTA\_Q\_Y
 
@@ -2147,9 +2147,9 @@ Address: 0x0C, Reset: 0x00, Name: DEV\_DELTA\_Q\_Y
 
 Table 43. Bit Descriptions for DEV\_DELTA\_Q\_Y
 
-| Bits   | Bit Name      | Settings   | Description                                                                                                                                                                                                                                         | Reset   | Access   |
-|--------|---------------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | DEV_DELTA_Q_Y |            | Sensor Parameter. Deviation of Y sensor quality factor from the nominal value. Data in twos complement format. Resolution = 0.005. The sensor quality factor at ambient temperature can be calculated by Q_XL382 = Q_NOMINAL + 0.005 × DEV_DELTA_Q. | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | DEV_DELTA_Q_Y |  | Sensor Parameter. Deviation of Y sensor quality factor from the nominal value. Data in twos complement format. Resolution = 0.005. The sensor quality factor at ambient temperature can be calculated by Q_XL382 = Q_NOMINAL + 0.005 × DEV_DELTA_Q. | 0x0 | R |
 
 ## REGISTER MAP
 
@@ -2159,9 +2159,9 @@ Table 43. Bit Descriptions for DEV\_DELTA\_Q\_Y
 
 Table 44. Bit Descriptions for DEV\_DELTA\_Q\_Z
 
-| Bits   | Bit Name      | Settings   | Description                                                                                                                                                                                                                                         | Reset   | Access   |
-|--------|---------------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | DEV_DELTA_Q_Z |            | Sensor Parameter. Deviation of Z sensor quality factor from the nominal value. Data in twos complement format. Resolution = 0.004. The sensor quality factor at ambient temperature can be calculated by Q_XL382 = Q_NOMINAL + 0.004 × DEV_DELTA_Q. | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | DEV_DELTA_Q_Z |  | Sensor Parameter. Deviation of Z sensor quality factor from the nominal value. Data in twos complement format. Resolution = 0.004. The sensor quality factor at ambient temperature can be calculated by Q_XL382 = Q_NOMINAL + 0.004 × DEV_DELTA_Q. | 0x0 | R |
 
 Address: 0x0E, Reset: 0x00, Name: DEV\_DELTA\_F0\_X
 
@@ -2169,9 +2169,9 @@ Address: 0x0E, Reset: 0x00, Name: DEV\_DELTA\_F0\_X
 
 Table 45. Bit Descriptions for DEV\_DELTA\_F0\_X
 
-| Bits   | Bit Name       | Settings   | Description                                                                                                                                                                                                                                                                                  | Reset   | Access   |
-|--------|----------------|------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | DEV_DELTA_F0_X |            | Sensor Parameter. Deviation of X sensor resonant frequency from the nominal value. Data in twos complement format. Resolution = 15 Hz. Refer to Table 1 for the Nominal F0 value. The sensor resonant frequency can be calculated by F0_XL382 (Hz) = F0_NOMINAL (Hz) + 15 Hz × DEV_DELTA_F0. | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | DEV_DELTA_F0_X |  | Sensor Parameter. Deviation of X sensor resonant frequency from the nominal value. Data in twos complement format. Resolution = 15 Hz. Refer to Table 1 for the Nominal F0 value. The sensor resonant frequency can be calculated by F0_XL382 (Hz) = F0_NOMINAL (Hz) + 15 Hz × DEV_DELTA_F0. | 0x0 | R |
 
 ## Address: 0x0F, Reset: 0x00, Name: DEV\_DELTA\_F0\_Y
 
@@ -2179,9 +2179,9 @@ Table 45. Bit Descriptions for DEV\_DELTA\_F0\_X
 
 Table 46. Bit Descriptions for DEV\_DELTA\_F0\_Y
 
-| Bits   | Bit Name       | Settings   | Description                                                                                                                                                                                                                                                                                  | Reset   | Access   |
-|--------|----------------|------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | DEV_DELTA_F0_Y |            | Sensor Parameter. Deviation of Y sensor resonant frequency from the nominal value. Data in twos complement format. Resolution = 15 Hz. Refer to Table 1 for the Nominal F0 value. The sensor resonant frequency can be calculated by F0_XL382 (Hz) = F0_NOMINAL (Hz) + 15 Hz × DEV_DELTA_F0. | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | DEV_DELTA_F0_Y |  | Sensor Parameter. Deviation of Y sensor resonant frequency from the nominal value. Data in twos complement format. Resolution = 15 Hz. Refer to Table 1 for the Nominal F0 value. The sensor resonant frequency can be calculated by F0_XL382 (Hz) = F0_NOMINAL (Hz) + 15 Hz × DEV_DELTA_F0. | 0x0 | R |
 
 Address: 0x10, Reset: 0x00, Name: DEV\_DELTA\_F0\_Z
 
@@ -2189,9 +2189,9 @@ Address: 0x10, Reset: 0x00, Name: DEV\_DELTA\_F0\_Z
 
 Table 47. Bit Descriptions for DEV\_DELTA\_F0\_Z
 
-| Bits   | Bit Name       | Settings   | Description                                                                                                                                                                                                                                                                                  | Reset   | Access   |
-|--------|----------------|------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | DEV_DELTA_F0_Z |            | Sensor Parameter. Deviation of Z sensor resonant frequency from the nominal value. Data in twos complement format. Resolution = 10 Hz. Refer to Table 1 for the Nominal F0 value. The sensor resonant frequency can be calculated by F0_XL382 (Hz) = F0_NOMINAL (Hz) + 10 Hz × DEV_DELTA_F0. | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | DEV_DELTA_F0_Z |  | Sensor Parameter. Deviation of Z sensor resonant frequency from the nominal value. Data in twos complement format. Resolution = 10 Hz. Refer to Table 1 for the Nominal F0 value. The sensor resonant frequency can be calculated by F0_XL382 (Hz) = F0_NOMINAL (Hz) + 10 Hz × DEV_DELTA_F0. | 0x0 | R |
 
 ## REGISTER MAP
 
@@ -2203,16 +2203,16 @@ Address: 0x11, Reset: 0x80, Name: STATUS0
 
 Table 48. Bit Descriptions for STATUS0
 
-|   Bits | Bit Name                 | Settings   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | Reset   | Access   |
-|--------|--------------------------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-|      7 | NVM_BUSY_STATUS          |            | NVM EFUSE Busy Status (Read Only). When power-on-reset (POR) or a soft reset occurs, EFUSE is refreshed, which takes about 2.2 ms. When this refresh occurs, EFUSE is busy during refresh right after power is stable. The NVM_BUSY_STATUS bit is high (default) right out of POR or soft reset. It remains high until EFUSE refresh is complete. Once EFUSE refresh is completed, this bit is clear. The NVM_EFUSE_BUSY bit can be monitored at the INT0 pin out of reset. NVM_BUSY_STATUS is set again (default) during POR and soft reset. | 0x1     | R        |
-|      6 | NVM_DONE                 |            | NVM EFUSE Done Status (Sticky). When POR or a soft reset occurs, EFUSE is refreshed which takes about 2.2 ms. When this is completed, it clears NVM_BUSY_STATUS to 0 and sets NVM_DONE to 1. Default value at POR is 1'b0. This NVM_DONE register bit is clear on read.                                                                                                                                                                                                                                                                       | 0x0     | R        |
-|      5 | EFUSE_BUSY_REGERR_STICKY |            | EFUSE BUSY Register Error Sticky Status. When register write occurs during EFUSE_BUSY = 1, an alarm triggers and reports sticky status.                                                                                                                                                                                                                                                                                                                                                                                                       | 0x0     | R        |
-|      4 | FIFO_READY               |            | FIFO Ready (Data Available). 1 indicates that there is at least one sample available in the FIFO output buffer.                                                                                                                                                                                                                                                                                                                                                                                                                               | 0x0     | R        |
-|      3 | FIFO_WATERMARK           |            | FIFO Watermark. 1 indicates that the FIFO contains at least the desired number of samples, as set in the FIFO_SAMPLES register. FIFO_WATERMARK is asserted when the next sample (above the value) is written to the FIFO. FIFO_WATERMARK behaves like an interrupt event which contributes to an interrupt output. It clears on read. If using SPI for the FIFO data read, the CS line must be deasserted as well to clear the FIFO_WATERMARK bit and interrupt (if mapped to an interrupt pin).                                              | 0x0     | R        |
-|      2 | FIFO_OVERRUN             |            | FIFO Overrun Status. In FIFO stream and trigger mode, the assertion of FIFO_OVERRUN indicates FIFO contents are overwritten with most updated motion or thermal sensor data. FIFO read pointer is advanced to first axis of oldest sample set in the FIFO. The first time read after FIFO_OVERRUN assertion always returns the first axis data of the sample set. FIFO_OVERRUN is not specified in FIFO normal mode.                                                                                                                          | 0x0     | R        |
-|      1 | FIFO_FULL                |            | FIFO Full. FIFO_FULL is set when the FIFO collects 320 samples (or 318 samples if exactly three channels are enabled).                                                                                                                                                                                                                                                                                                                                                                                                                        | 0x0     | R        |
-|      0 | PARITY_ERR_STICKY        |            | Parity Error Sticky Status Bit. This bit can be trigger high by a Parity Error Event 0 →1or a parity error to its live status (PARITY_ERR) trigger. (The INT01_EVENT register bit can be used, and the default is to a live status trigger.) A single register read clears the parity error sticky bit.                                                                                                                                                                                                                                       | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| 7 | NVM_BUSY_STATUS |  | NVM EFUSE Busy Status (Read Only). When power-on-reset (POR) or a soft reset occurs, EFUSE is refreshed, which takes about 2.2 ms. When this refresh occurs, EFUSE is busy during refresh right after power is stable. The NVM_BUSY_STATUS bit is high (default) right out of POR or soft reset. It remains high until EFUSE refresh is complete. Once EFUSE refresh is completed, this bit is clear. The NVM_EFUSE_BUSY bit can be monitored at the INT0 pin out of reset. NVM_BUSY_STATUS is set again (default) during POR and soft reset. | 0x1 | R |
+| 6 | NVM_DONE |  | NVM EFUSE Done Status (Sticky). When POR or a soft reset occurs, EFUSE is refreshed which takes about 2.2 ms. When this is completed, it clears NVM_BUSY_STATUS to 0 and sets NVM_DONE to 1. Default value at POR is 1'b0. This NVM_DONE register bit is clear on read. | 0x0 | R |
+| 5 | EFUSE_BUSY_REGERR_STICKY |  | EFUSE BUSY Register Error Sticky Status. When register write occurs during EFUSE_BUSY = 1, an alarm triggers and reports sticky status. | 0x0 | R |
+| 4 | FIFO_READY |  | FIFO Ready (Data Available). 1 indicates that there is at least one sample available in the FIFO output buffer. | 0x0 | R |
+| 3 | FIFO_WATERMARK |  | FIFO Watermark. 1 indicates that the FIFO contains at least the desired number of samples, as set in the FIFO_SAMPLES register. FIFO_WATERMARK is asserted when the next sample (above the value) is written to the FIFO. FIFO_WATERMARK behaves like an interrupt event which contributes to an interrupt output. It clears on read. If using SPI for the FIFO data read, the CS line must be deasserted as well to clear the FIFO_WATERMARK bit and interrupt (if mapped to an interrupt pin). | 0x0 | R |
+| 2 | FIFO_OVERRUN |  | FIFO Overrun Status. In FIFO stream and trigger mode, the assertion of FIFO_OVERRUN indicates FIFO contents are overwritten with most updated motion or thermal sensor data. FIFO read pointer is advanced to first axis of oldest sample set in the FIFO. The first time read after FIFO_OVERRUN assertion always returns the first axis data of the sample set. FIFO_OVERRUN is not specified in FIFO normal mode. | 0x0 | R |
+| 1 | FIFO_FULL |  | FIFO Full. FIFO_FULL is set when the FIFO collects 320 samples (or 318 samples if exactly three channels are enabled). | 0x0 | R |
+| 0 | PARITY_ERR_STICKY |  | Parity Error Sticky Status Bit. This bit can be trigger high by a Parity Error Event 0 →1or a parity error to its live status (PARITY_ERR) trigger. (The INT01_EVENT register bit can be used, and the default is to a live status trigger.) A single register read clears the parity error sticky bit. | 0x0 | R |
 
 ## REGISTER MAP
 
@@ -2224,16 +2224,16 @@ Address: 0x12, Reset: 0x00, Name: STATUS1
 
 Table 49. Bit Descriptions for STATUS1
 
-|   Bits | Bit Name          | Settings   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | Reset   | Access   |
-|--------|-------------------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-|      7 | NVM_IRQ           |            | NVM/EFUSE IRQ Status (Sticky). When uncorrectable error is detected from either EFUSE controller checker or external check enable, this bit is set. The NVM_IRQ register is an accumulation interrupt status of the EFUSE controller error or with User NVM_ECC_DET and User NVM_CRC_ERR interrupts. (A user can invoke an EFUSE refresh, an ECC check, and/or a CRC check using the NVM_CTL register.) A result of any errors can trigger an interrupt alarm in the STATUS0 and STATUS2 registers. | 0x0     | R        |
-|      6 | INACT             |            | Inactivity. 1 indicates that the inactivity detection function has detected inactivity.                                                                                                                                                                                                                                                                                                                                                                                                             | 0x0     | R        |
-|      5 | ACT               |            | Activity. 1 indicates that the activity detection function has detected an over threshold condition.                                                                                                                                                                                                                                                                                                                                                                                                | 0x0     | R        |
-|      4 | OVER_RANGE_STICKY |            | Overrange Sticky Status Bit. Indicates that the acceleration input has exceeded the overrange threshold. The bit is sticky. (The INT01_EVENT register bit can be used, and the default is a live status trigger.) A single register read clears the overrange sticky bit.                                                                                                                                                                                                                           | 0x0     | R        |
-|      3 | OVER_RANGE        |            | Overrange. Indicates that the current acceleration input exceeds the overrange threshold.                                                                                                                                                                                                                                                                                                                                                                                                           | 0x0     | R        |
-|      2 | TRIPLE_TAP        |            | Triple TAP Status. The TRIPLE_TAP bit is set when TRIPLE_TAP_EN is set and three acceleration events that are greater than the value in the TAP_THRESH register occur for less time than is specified in the TAP_DUR register. The third tap starts after the time specified by the TAP_LATENT register plus the 2.5 ms settling time but within the time specified in the TAP_WINDOW register after the double tap is valid.                                                                       | 0x0     | R        |
-|      1 | DOUBLE_TAP        |            | Double TAP Status. The DOUBLE_TAP is set when TAP_WINDOW and TAP_LATENT is greater than 0 and two acceleration events that are greater than the value in the TAP_THRESH register occur for less time than is specified in the TAP_DUR register. The second tap starts after the time specified by the TAP_LATENT register plus TAP settling time of 2.5 ms but within the time specified in the TAP_WINDOW register                                                                                 | 0x0     | R        |
-|      0 | SINGLE_TAP        |            | Single TAP Status. The SINGLE_TAP bit is set when a single acceleration event that is greater than the value in the TAP_THRESH register occurs for less time than is specified in the TAP_DUR register.                                                                                                                                                                                                                                                                                             | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| 7 | NVM_IRQ |  | NVM/EFUSE IRQ Status (Sticky). When uncorrectable error is detected from either EFUSE controller checker or external check enable, this bit is set. The NVM_IRQ register is an accumulation interrupt status of the EFUSE controller error or with User NVM_ECC_DET and User NVM_CRC_ERR interrupts. (A user can invoke an EFUSE refresh, an ECC check, and/or a CRC check using the NVM_CTL register.) A result of any errors can trigger an interrupt alarm in the STATUS0 and STATUS2 registers. | 0x0 | R |
+| 6 | INACT |  | Inactivity. 1 indicates that the inactivity detection function has detected inactivity. | 0x0 | R |
+| 5 | ACT |  | Activity. 1 indicates that the activity detection function has detected an over threshold condition. | 0x0 | R |
+| 4 | OVER_RANGE_STICKY |  | Overrange Sticky Status Bit. Indicates that the acceleration input has exceeded the overrange threshold. The bit is sticky. (The INT01_EVENT register bit can be used, and the default is a live status trigger.) A single register read clears the overrange sticky bit. | 0x0 | R |
+| 3 | OVER_RANGE |  | Overrange. Indicates that the current acceleration input exceeds the overrange threshold. | 0x0 | R |
+| 2 | TRIPLE_TAP |  | Triple TAP Status. The TRIPLE_TAP bit is set when TRIPLE_TAP_EN is set and three acceleration events that are greater than the value in the TAP_THRESH register occur for less time than is specified in the TAP_DUR register. The third tap starts after the time specified by the TAP_LATENT register plus the 2.5 ms settling time but within the time specified in the TAP_WINDOW register after the double tap is valid. | 0x0 | R |
+| 1 | DOUBLE_TAP |  | Double TAP Status. The DOUBLE_TAP is set when TAP_WINDOW and TAP_LATENT is greater than 0 and two acceleration events that are greater than the value in the TAP_THRESH register occur for less time than is specified in the TAP_DUR register. The second tap starts after the time specified by the TAP_LATENT register plus TAP settling time of 2.5 ms but within the time specified in the TAP_WINDOW register | 0x0 | R |
+| 0 | SINGLE_TAP |  | Single TAP Status. The SINGLE_TAP bit is set when a single acceleration event that is greater than the value in the TAP_THRESH register occurs for less time than is specified in the TAP_DUR register. | 0x0 | R |
 
 ## REGISTER MAP
 
@@ -2245,16 +2245,16 @@ Address: 0x13, Reset: 0x04, Name: STATUS2
 
 Table 50. Bit Descriptions for STATUS2
 
-|   Bits | Bit Name       | Settings   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        | Reset   | Access   |
-|--------|----------------|------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-|      7 | NVM_ECC_DONE   |            | EFUSE ECC Done. When the NVM ECC done status bit is set high, it indicates that the NVM controller has completed the ECC check request. Disabling the NVM_CTL_ECC_CHECK bit in Register NVM_CTL, clears the NVM_ECC_DONE bit.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | 0x0     | R        |
-|      6 | RESERVED       |            | Reserved.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          | 0x0     | R        |
-|      5 | NVM_ECC_DET    |            | EFUSE ECC Corrected. When the NVM ECC detect status bit is set high, it indicates that the NVM controller has detected two single event upset (SEU) events, which is uncorrectable. In the event that the ECC error is detected with two SEU events, refresh the shadow registers by using the SOFT_RESET bit (Register REG_RESET). After a SOFT_RESET event, the NVM_ECC_DET is clear.                                                                                                                                                                                                                                                                                                                                                                                            | 0x0     | R        |
-|      4 | NVM_CRC_DONE   |            | EFUSE CRC Done. When the NVM CRC done status bit is set high, it indicates that the NVM controller has completed the CRC check request. A clear of the NVM_CTL_CRC_CHECK bit (Register NVM_CTL), clears the NVM_CRC_DONE bit.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | 0x0     | R        |
-|      3 | NVM_CRC_ERR    |            | EFUSE CRC Error. When the NVM CRC error status bit is set high, it indicates that the NVM controller completed the CRC check with a CRC error event (an error syndrome was found).                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 | 0x0     | R        |
-|      2 | RESERVED       |            | Reserved.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          | 0x1     | R        |
-|      1 | UV_FLAG_STICKY |            | UV Flag Sticky Status Bit. The flag high indicating that a prebrownout event (the V 1P8 pin voltage falls to less than 1.5 V but still above the POR trigger point) has happened. (The INT01_EVENT register bit can be used, and the default is a live status trigger.) A single register read clears the undervoltage sticky bit. The UV flag detect can be disable by enabling the DIS_UV_DET bit (Register OR_CFG). The V1P8 pin (voltage) is the power supply voltage that is supplied to the core analog and digital circuitry (non-IO portion of the chip), nominally 1.8 V and always observable at the V 1P8 pin. In regulator mode, it is regulated down from the voltage supply. In overdrive mode, the 1.8 V core supply voltage is directly supplied by the V 1P8 pin. | 0x0     | R        |
-|      0 | UV_FLAG        |            | UV Flag from Analog. This bit is the UV flag status bit. When the undervoltage detector is enabled, a live status flag is alarmed during a prebrownout event (the V IP8 pin voltage falls to less than 1.5 V; however, it is still more than the POR trigger point). The UV detector feature can be disabled through the DIS_UV_DET bit.                                                                                                                                                                                                                                                                                                                                                                                                                                           | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| 7 | NVM_ECC_DONE |  | EFUSE ECC Done. When the NVM ECC done status bit is set high, it indicates that the NVM controller has completed the ECC check request. Disabling the NVM_CTL_ECC_CHECK bit in Register NVM_CTL, clears the NVM_ECC_DONE bit. | 0x0 | R |
+| 6 | RESERVED |  | Reserved. | 0x0 | R |
+| 5 | NVM_ECC_DET |  | EFUSE ECC Corrected. When the NVM ECC detect status bit is set high, it indicates that the NVM controller has detected two single event upset (SEU) events, which is uncorrectable. In the event that the ECC error is detected with two SEU events, refresh the shadow registers by using the SOFT_RESET bit (Register REG_RESET). After a SOFT_RESET event, the NVM_ECC_DET is clear. | 0x0 | R |
+| 4 | NVM_CRC_DONE |  | EFUSE CRC Done. When the NVM CRC done status bit is set high, it indicates that the NVM controller has completed the CRC check request. A clear of the NVM_CTL_CRC_CHECK bit (Register NVM_CTL), clears the NVM_CRC_DONE bit. | 0x0 | R |
+| 3 | NVM_CRC_ERR |  | EFUSE CRC Error. When the NVM CRC error status bit is set high, it indicates that the NVM controller completed the CRC check with a CRC error event (an error syndrome was found). | 0x0 | R |
+| 2 | RESERVED |  | Reserved. | 0x1 | R |
+| 1 | UV_FLAG_STICKY |  | UV Flag Sticky Status Bit. The flag high indicating that a prebrownout event (the V 1P8 pin voltage falls to less than 1.5 V but still above the POR trigger point) has happened. (The INT01_EVENT register bit can be used, and the default is a live status trigger.) A single register read clears the undervoltage sticky bit. The UV flag detect can be disable by enabling the DIS_UV_DET bit (Register OR_CFG). The V1P8 pin (voltage) is the power supply voltage that is supplied to the core analog and digital circuitry (non-IO portion of the chip), nominally 1.8 V and always observable at the V 1P8 pin. In regulator mode, it is regulated down from the voltage supply. In overdrive mode, the 1.8 V core supply voltage is directly supplied by the V 1P8 pin. | 0x0 | R |
+| 0 | UV_FLAG |  | UV Flag from Analog. This bit is the UV flag status bit. When the undervoltage detector is enabled, a live status flag is alarmed during a prebrownout event (the V IP8 pin voltage falls to less than 1.5 V; however, it is still more than the POR trigger point). The UV detector feature can be disabled through the DIS_UV_DET bit. | 0x0 | R |
 
 ## REGISTER MAP
 
@@ -2266,10 +2266,10 @@ Address: 0x14, Reset: 0x00, Name: STATUS3
 
 Table 51. Bit Descriptions for STATUS3
 
-| Bits   | Bit Name   | Settings   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               | Reset   | Access   |
-|--------|------------|------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:1]  | RESERVED   |            | Reserved.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 | 0x0     | R        |
-| 0      | DATA_READY |            | Data Ready. 1 indicates that a new valid sample is available to be read. This bit clears when a data read is performed. DATA_READY is set again when new valid data is available; if DATA_READY = 0 prior to a register read and new data becomes available after a complete sample is read. During the old sample register read, DATA_READY is set to 1 to indicate a new sample has arrived until the first byte of the new sample is read. If DATA_READY = 1 prior to a register read, but a newer sample has arrived, the newest sample is provided, and it is cleared at the start of the newest register read. The prior new data is discarded silently. When the read is complete, DATA_READY is cleared to 0. DATA_READY is also available at external pin (S OUT ) if the DRDY_SEL bit (Register SAR_I2C) is set to 1. DATA_READY is also available to contribute to an external output (INT0 or INT1) if the DATA_RDY_INT0 bit (Register INT0_MAP0) or the DATA_RDY_INT1 bit (Register INT1_MAP0) are set high. | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:1] | RESERVED |  | Reserved. | 0x0 | R |
+| 0 | DATA_READY |  | Data Ready. 1 indicates that a new valid sample is available to be read. This bit clears when a data read is performed. DATA_READY is set again when new valid data is available; if DATA_READY = 0 prior to a register read and new data becomes available after a complete sample is read. During the old sample register read, DATA_READY is set to 1 to indicate a new sample has arrived until the first byte of the new sample is read. If DATA_READY = 1 prior to a register read, but a newer sample has arrived, the newest sample is provided, and it is cleared at the start of the newest register read. The prior new data is discarded silently. When the read is complete, DATA_READY is cleared to 0. DATA_READY is also available at external pin (S OUT ) if the DRDY_SEL bit (Register SAR_I2C) is set to 1. DATA_READY is also available to contribute to an external output (INT0 or INT1) if the DATA_RDY_INT0 bit (Register INT0_MAP0) or the DATA_RDY_INT1 bit (Register INT1_MAP0) are set high. | 0x0 | R |
 
 ## X AXIS DATA OUTPUT READ (HIGH BYTE, BITS[15:8]) REGISTER
 
@@ -2279,9 +2279,9 @@ Address: 0x15, Reset: 0x00, Name: XDATA\_H
 
 Table 52. Bit Descriptions for XDATA\_H
 
-| Bits   | Bit Name   | Settings   | Description                                                                                                                                                                                                                                             | Reset   | Access   |
-|--------|------------|------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | XDATA_H    |            | X Axis Output Data High Byte. Resolution determined by dynamic range setting (see the Sensitivity specification in Table 1). When using the VLP, ULP, or HS modes, the four LSBs in this register are always zero because these modes use a 12-bit SAR. | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | XDATA_H |  | X Axis Output Data High Byte. Resolution determined by dynamic range setting (see the Sensitivity specification in Table 1). When using the VLP, ULP, or HS modes, the four LSBs in this register are always zero because these modes use a 12-bit SAR. | 0x0 | R |
 
 ## X AXIS DATA OUTPUT READ (LOW BYTE, BITS[7:0]) REGISTER
 
@@ -2289,9 +2289,9 @@ Address: 0x16, Reset: 0x00, Name: XDATA\_L
 
 Table 53. Bit Descriptions for XDATA\_L
 
-| Bits   | Bit Name   | Settings   | Description                                                                                                                                                                                                                                            | Reset   | Access   |
-|--------|------------|------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | XDATA_L    |            | X Axis Output Data Low Byte. Resolution determined by dynamic range setting (see the Sensitivity specification in Table 1). When using the VLP, ULP, or HS modes, the four LSBs in this register are always zero because these modes use a 12-bit SAR. | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | XDATA_L |  | X Axis Output Data Low Byte. Resolution determined by dynamic range setting (see the Sensitivity specification in Table 1). When using the VLP, ULP, or HS modes, the four LSBs in this register are always zero because these modes use a 12-bit SAR. | 0x0 | R |
 
 <!-- image -->
 
@@ -2303,9 +2303,9 @@ Address: 0x17, Reset: 0x00, Name: YDATA\_H
 
 Table 54. Bit Descriptions for YDATA\_H
 
-| Bits   | Bit Name   | Settings   | Description                                                                                                                                                                                                                                             | Reset   | Access   |
-|--------|------------|------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | YDATA_H    |            | Y Axis Output Data High Byte. Resolution determined by dynamic range setting (see the Sensitivity specification in Table 1). When using the VLP, ULP, or HS modes, the four LSBs in this register are always zero because these modes use a 12-bit SAR. | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | YDATA_H |  | Y Axis Output Data High Byte. Resolution determined by dynamic range setting (see the Sensitivity specification in Table 1). When using the VLP, ULP, or HS modes, the four LSBs in this register are always zero because these modes use a 12-bit SAR. | 0x0 | R |
 
 ## Y AXIS DATA OUTPUT READ (LOW BYTE, BITS[7:0]) REGISTER
 
@@ -2315,9 +2315,9 @@ Address: 0x18, Reset: 0x00, Name: YDATA\_L
 
 Table 55. Bit Descriptions for YDATA\_L
 
-| Bits   | Bit Name   | Settings   | Description                                                                                                                                                                                                                                            | Reset   | Access   |
-|--------|------------|------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | YDATA_L    |            | Y Axis Output Data Low Byte. Resolution determined by dynamic range setting (see the Sensitivity specification in Table 1). When using the VLP, ULP, or HS modes, the four LSBs in this register are always zero because these modes use a 12-bit SAR. | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | YDATA_L |  | Y Axis Output Data Low Byte. Resolution determined by dynamic range setting (see the Sensitivity specification in Table 1). When using the VLP, ULP, or HS modes, the four LSBs in this register are always zero because these modes use a 12-bit SAR. | 0x0 | R |
 
 ## Z AXIS DATA OUTPUT READ (HIGH BYTE, BITS[15:8]) REGISTER
 
@@ -2325,9 +2325,9 @@ Address: 0x19, Reset: 0x00, Name: ZDATA\_H
 
 Table 56. Bit Descriptions for ZDATA\_H
 
-| Bits   | Bit Name   | Settings   | Description                                                                                                                                                                                                                                             | Reset   | Access   |
-|--------|------------|------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | ZDATA_H    |            | Z Axis Output Data High Byte. Resolution determined by dynamic range setting (see the Sensitivity specification in Table 1). When using the VLP, ULP, or HS modes, the four LSBs in this register are always zero because these modes use a 12-bit SAR. | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | ZDATA_H |  | Z Axis Output Data High Byte. Resolution determined by dynamic range setting (see the Sensitivity specification in Table 1). When using the VLP, ULP, or HS modes, the four LSBs in this register are always zero because these modes use a 12-bit SAR. | 0x0 | R |
 
 <!-- image -->
 
@@ -2341,9 +2341,9 @@ Address: 0x1A, Reset: 0x00, Name: ZDATA\_L
 
 Table 57. Bit Descriptions for ZDATA\_L
 
-| Bits   | Bit Name   | Settings   | Description                                                                                                                                                                                                                                            | Reset   | Access   |
-|--------|------------|------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | ZDATA_L    |            | Z Axis Output Data Low Byte. Resolution determined by dynamic range setting (see the Sensitivity specification in Table 1). When using the VLP, ULP, or HS modes, the four LSBs in this register are always zero because these modes use a 12-bit SAR. | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | ZDATA_L |  | Z Axis Output Data Low Byte. Resolution determined by dynamic range setting (see the Sensitivity specification in Table 1). When using the VLP, ULP, or HS modes, the four LSBs in this register are always zero because these modes use a 12-bit SAR. | 0x0 | R |
 
 ## TEMPERATURE DATA OUTPUT READ (HIGH BYTE) REGISTER
 
@@ -2351,9 +2351,9 @@ Address: 0x1B, Reset: 0x00, Name: TDATA\_H
 
 Table 58. Bit Descriptions for TDATA\_H
 
-| Bits   | Bit Name   | Settings   | Description                                                                                                                                                                                                       | Reset   | Access   |
-|--------|------------|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | TDATA_H    |            | Temperature Output Data High Byte. Data is in twos complement format. Temperature sensor sensitivity for HIGH_GAIN_TEMP (Register USER_TEMP_SENS_1) = 0 is 10.2 LSB/°C and for HIGH_GAIN_TEMP = 1 is 16.5 LSB/°C. | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | TDATA_H |  | Temperature Output Data High Byte. Data is in twos complement format. Temperature sensor sensitivity for HIGH_GAIN_TEMP (Register USER_TEMP_SENS_1) = 0 is 10.2 LSB/°C and for HIGH_GAIN_TEMP = 1 is 16.5 LSB/°C. | 0x0 | R |
 
 ## TEMPERATURE DATA OUTPUT READ (LOW BYTE) AND SENSOR DSM REGISTER
 
@@ -2363,10 +2363,10 @@ Address: 0x1C, Reset: 0x00, Name: TDATA\_L
 
 Table 59. Bit Descriptions for TDATA\_L
 
-| Bits   | Bit Name   | Settings   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        | Reset   | Access   |
-|--------|------------|------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:4]  | TDATA_L    |            | Temperature Output Data Low Byte. Data is in twos complement format. Temperature sensor sensitivity for HIGH_GAIN_TEMP (Register USER_TEMP_SENS_1) = 0 is 10.2 LSB/°C and for HIGH_GAIN_TEMP = 1) is 16.5 LSB/°C.                                                                                                                                                                                                                                                                                                                  | 0x0     | R        |
-| [3:0]  | XSENS_DSM  |            | Sensitivity Xsens (DSM Path). Read-only X-axis digital sensitivity (fine) trim for low noise signal path (HP, LP, or RBW mode). Data is in unsigned format. This sensitivity trim value is digitally multiplied with the signal path output, and the result is truncated by removing seven LSBs (/128) and then adding them back to the signal path. In PDM mode, this digital fine trim is not applied; therefore, the user must read back this value and apply the same digital multiplication and truncation to the PDM output. | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:4] | TDATA_L |  | Temperature Output Data Low Byte. Data is in twos complement format. Temperature sensor sensitivity for HIGH_GAIN_TEMP (Register USER_TEMP_SENS_1) = 0 is 10.2 LSB/°C and for HIGH_GAIN_TEMP = 1) is 16.5 LSB/°C. | 0x0 | R |
+| [3:0] | XSENS_DSM |  | Sensitivity Xsens (DSM Path). Read-only X-axis digital sensitivity (fine) trim for low noise signal path (HP, LP, or RBW mode). Data is in unsigned format. This sensitivity trim value is digitally multiplied with the signal path output, and the result is truncated by removing seven LSBs (/128) and then adding them back to the signal path. In PDM mode, this digital fine trim is not applied; therefore, the user must read back this value and apply the same digital multiplication and truncation to the PDM output. | 0x0 | R |
 
 <!-- image -->
 
@@ -2382,9 +2382,9 @@ Address: 0x1D, Reset: 0x00, Name: FIFO\_DATA
 
 Table 60. Bit Descriptions for FIFO\_DATA
 
-| Bits   | Bit Name   | Settings   | Description                                                                                                                                                                       | Reset   | Access   |
-|--------|------------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | FIFO_DATA  |            | FIFO Data Value (from FIFO Block). When enabled, data can be stored in the FIFO. When reading the FIFO_DATA register, the data of each axes is provided in 16-bit signed numbers. | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | FIFO_DATA |  | FIFO Data Value (from FIFO Block). When enabled, data can be stored in the FIFO. When reading the FIFO_DATA register, the data of each axes is provided in 16-bit signed numbers. | 0x0 | R |
 
 ## FIFO STATUS REGISTERS
 
@@ -2392,9 +2392,9 @@ Address: 0x1E, Reset: 0x00, Name: FIFO\_STATUS0
 
 Table 61. Bit Descriptions for FIFO\_STATUS0
 
-| Bits   | Bit Name          | Settings   | Description                                                                                                                                                                                                                                     | Reset   | Access   |
-|--------|-------------------|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | FIFO_ENTRIES[7:0] |            | FIFO Current Entries (Write Pointer). FIFO_ENTRIES track the number of entries that the FIFO controller wrote into the FIFO memory. Users read FIFO_ENTRIES to know how many FIFO entries they must read to not overrun the FIFO write pointer. | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | FIFO_ENTRIES[7:0] |  | FIFO Current Entries (Write Pointer). FIFO_ENTRIES track the number of entries that the FIFO controller wrote into the FIFO memory. Users read FIFO_ENTRIES to know how many FIFO entries they must read to not overrun the FIFO write pointer. | 0x0 | R |
 
 Address: 0x1F, Reset: 0x00, Name: FIFO\_STATUS1
 
@@ -2402,10 +2402,10 @@ Address: 0x1F, Reset: 0x00, Name: FIFO\_STATUS1
 
 Table 62. Bit Descriptions for FIFO\_STATUS1
 
-| Bits   | Bit Name        | Settings   | Description                                                                                                                                                                                                                                     | Reset   | Access   |
-|--------|-----------------|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:1]  | RESERVED        |            | Reserved.                                                                                                                                                                                                                                       | 0x0     | R        |
-| 0      | FIFO_ENTRIES[8] |            | FIFO Current Entries (Write Pointer). FIFO_ENTRIES track the number of entries that the FIFO controller wrote into the FIFO memory. Users read FIFO_ENTRIES to know how many FIFO entries they must read to not overrun the FIFO write pointer. | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:1] | RESERVED |  | Reserved. | 0x0 | R |
+| 0 | FIFO_ENTRIES[8] |  | FIFO Current Entries (Write Pointer). FIFO_ENTRIES track the number of entries that the FIFO controller wrote into the FIFO memory. Users read FIFO_ENTRIES to know how many FIFO entries they must read to not overrun the FIFO write pointer. | 0x0 | R |
 
 <!-- image -->
 
@@ -2425,12 +2425,12 @@ Parity Error Register
 
 Table 63. Bit Descriptions for MISC0
 
-| Bits   | Bit Name       | Settings   | Description                                                                                                                                                                                                                                                                                                                     | Reset   | Access   |
-|--------|----------------|------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| 7      | XL382          |            | ADXL380 or ADXL382 Device (Different Sensors). When set, the device indicates the ADXL382 revision.                                                                                                                                                                                                                             | 0x1     | R        |
-| 6      | PARITY_REG     |            | Parity Error Register. When the calculated parity value is not matched against the stored calculated parity value, a register of the parity error is set and remains set until the device is reset or until a register write occurs. The chip generates a start signal periodically if the parity check is enabled by the user. | 0x0     | R        |
-| 5      | PARITY_ERR     |            | Parity Error Register. When the calculated parity value is not matched against the stored calculated parity value, this register of the parity error is set and remains set until the device is reset or until a register write occurs.                                                                                         | 0x0     | R        |
-| [4:0]  | GAIN_SCALER_XY |            | Gain Scaler X and Y Axes. These bits are the Trim Gain Scaler X and Trim Gain Scaler Y axes values. The gain value is calculated by the register value/4. For example, setting these bits to a value of four represents a gain of 1.                                                                                            | 0x17 1  | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| 7 | XL382 |  | ADXL380 or ADXL382 Device (Different Sensors). When set, the device indicates the ADXL382 revision. | 0x1 | R |
+| 6 | PARITY_REG |  | Parity Error Register. When the calculated parity value is not matched against the stored calculated parity value, a register of the parity error is set and remains set until the device is reset or until a register write occurs. The chip generates a start signal periodically if the parity check is enabled by the user. | 0x0 | R |
+| 5 | PARITY_ERR |  | Parity Error Register. When the calculated parity value is not matched against the stored calculated parity value, this register of the parity error is set and remains set until the device is reset or until a register write occurs. | 0x0 | R |
+| [4:0] | GAIN_SCALER_XY |  | Gain Scaler X and Y Axes. These bits are the Trim Gain Scaler X and Trim Gain Scaler Y axes values. The gain value is calculated by the register value/4. For example, setting these bits to a value of four represents a gain of 1. | 0x17 1 | R |
 
 ## MISCELLANEOUS 1 (READ ONLY) REGISTER
 
@@ -2440,10 +2440,10 @@ Address: 0x21, Reset: 0x00, Name: MISC1
 
 Table 64. Bit Descriptions for MISC1
 
-| Bits   | Bit Name      | Settings   | Description                                                                                                                                                                                            | Reset   | Access   |
-|--------|---------------|------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:5]  | RESERVED      |            | Reserved.                                                                                                                                                                                              | 0x0     | R        |
-| [4:0]  | GAIN_SCALER_Z |            | Gain Scaler Z Axis. These bits are the Trim Gain Scaler Z axis value. The gain value is calculated by the register value/4. For example, setting these bits to a value of four represents a gain of 1. | 0xD 1   | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:5] | RESERVED |  | Reserved. | 0x0 | R |
+| [4:0] | GAIN_SCALER_Z |  | Gain Scaler Z Axis. These bits are the Trim Gain Scaler Z axis value. The gain value is calculated by the register value/4. For example, setting these bits to a value of four represents a gain of 1. | 0xD 1 | R |
 
 ## REGISTER MAP
 
@@ -2455,10 +2455,10 @@ Address: 0x24, Reset: 0x00, Name: SENS\_DSM
 
 Table 65. Bit Descriptions for SENS\_DSM
 
-| Bits   | Bit Name   | Settings   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        | Reset   | Access   |
-|--------|------------|------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:4]  | YSENS_DSM  |            | Sensitivity Ysens (DSM Path). Read-only Y-axis digital sensitivity (fine) trim for low noise signal path (HP, LP, or RBW mode). Data is in unsigned format. This sensitivity trim value is digitally multiplied with the signal path output, and the result is truncated by removing seven LSBs (/128) and then adding them back to the signal path. In PDM mode, this digital fine trim is not applied; therefore, the user must read back this value and apply the same digital multiplication and truncation to the PDM output. | 0x0     | R        |
-| [3:0]  | ZSENS_DSM  |            | Sensitivity Zsens (DSM Path). Read-only Z-axis digital sensitivity (fine) trim for low noise signal path (HP, LP, or RBW mode). Data is in unsigned format. This sensitivity trim value is digitally multiplied with the signal path output, and the result is truncated by removing seven LSBs (/128) and then adding them back to the signal path. In PDM mode, this digital fine trim is not applied; therefore, the user must read back this value and apply the same digital multiplication and truncation to the PDM output. | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:4] | YSENS_DSM |  | Sensitivity Ysens (DSM Path). Read-only Y-axis digital sensitivity (fine) trim for low noise signal path (HP, LP, or RBW mode). Data is in unsigned format. This sensitivity trim value is digitally multiplied with the signal path output, and the result is truncated by removing seven LSBs (/128) and then adding them back to the signal path. In PDM mode, this digital fine trim is not applied; therefore, the user must read back this value and apply the same digital multiplication and truncation to the PDM output. | 0x0 | R |
+| [3:0] | ZSENS_DSM |  | Sensitivity Zsens (DSM Path). Read-only Z-axis digital sensitivity (fine) trim for low noise signal path (HP, LP, or RBW mode). Data is in unsigned format. This sensitivity trim value is digitally multiplied with the signal path output, and the result is truncated by removing seven LSBs (/128) and then adding them back to the signal path. In PDM mode, this digital fine trim is not applied; therefore, the user must read back this value and apply the same digital multiplication and truncation to the PDM output. | 0x0 | R |
 
 ## CLOCK CONTROL REGISTER
 
@@ -2468,30 +2468,30 @@ Address: 0x25, Reset: 0x00, Name: CLK\_CTRL
 
 Table 66. Bit Descriptions for CLK\_CTRL
 
-| Bits   | Bit Name     | Settings   | Description                  | Reset   | Access   |
-|--------|--------------|------------|------------------------------|---------|----------|
-| [7:4]  | EXT_CLK_RATE |            | External Clock Rate.         | 0x0     | R/W      |
-|        |              | 0000       | No Division (Direct Drive).  |         |          |
-|        |              | 0001       | Divide External Clock by 2.  |         |          |
-|        |              | 0010       | Divide External Clock by 3.  |         |          |
-|        |              | 0011       | Divide External Clock by 4.  |         |          |
-|        |              | 0100       | Divide External Clock by 6.  |         |          |
-|        |              | 0101       | Divide External Clock by 8.  |         |          |
-|        |              | 0110       | Divide External Clock by 12. |         |          |
-|        |              | 0111       | Divide External Clock by 16. |         |          |
-|        |              | 1000       | Divide External Clock by 24. |         |          |
-| [3:2]  | RESERVED     |            | Reserved.                    | 0x0     | R        |
-| [1:0]  | CLK_SRC      |            | Clock Source.                | 0x0     | R/W      |
-|        |              | 00         | Use Internal Oscillator.     |         |          |
-|        |              | 01         | Use External MCLK Pin.       |         |          |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:4] | EXT_CLK_RATE |  | External Clock Rate. | 0x0 | R/W |
+|  |  | 0000 | No Division (Direct Drive). |  |  |
+|  |  | 0001 | Divide External Clock by 2. |  |  |
+|  |  | 0010 | Divide External Clock by 3. |  |  |
+|  |  | 0011 | Divide External Clock by 4. |  |  |
+|  |  | 0100 | Divide External Clock by 6. |  |  |
+|  |  | 0101 | Divide External Clock by 8. |  |  |
+|  |  | 0110 | Divide External Clock by 12. |  |  |
+|  |  | 0111 | Divide External Clock by 16. |  |  |
+|  |  | 1000 | Divide External Clock by 24. |  |  |
+| [3:2] | RESERVED |  | Reserved. | 0x0 | R |
+| [1:0] | CLK_SRC |  | Clock Source. | 0x0 | R/W |
+|  |  | 00 | Use Internal Oscillator. |  |  |
+|  |  | 01 | Use External MCLK Pin. |  |  |
 
 ## REGISTER MAP
 
 ## Table 66. Bit Descriptions for CLK\_CTRL (Continued)
 
-| Bits   | Bit Name   |   Settings | Description            | Reset   | Access   |
-|--------|------------|------------|------------------------|---------|----------|
-|        |            |         10 | Use External BCLK Pin. |         |          |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+|  |  | 10 | Use External BCLK Pin. |  |  |
 
 ## OP\_MODE REGISTER
 
@@ -2501,36 +2501,36 @@ Address: 0x26, Reset: 0x00, Name: OP\_MODE
 
 Table 67. Bit Descriptions for OP\_MODE
 
-| Bits   | Bit Name   | Settings   | Description                                                                       | Reset   | Access   |
-|--------|------------|------------|-----------------------------------------------------------------------------------|---------|----------|
-| [7:6]  | RANGE      |            | Full Scale Range Settings. Available modes of operation are 15 g , 30 g , or 60 g | 0x0     | R/W      |
-|        |            | 00         | 15 g.                                                                             |         |          |
-|        |            | 01         | 30 g.                                                                             |         |          |
-|        |            | 10         | 60 g.                                                                             |         |          |
-|        |            | 11         | Not applicable.                                                                   |         |          |
-| 5      | PDM_MODE   |            | PDM Mode. PDM mode on/off (active high).                                          | 0x0     | R/W      |
-|        |            | 0          | PDM mode is disabled.                                                             |         |          |
-|        |            | 1          | PDM mode is enabled.                                                              |         |          |
-| 4      | AUDIO_MODE |            | Audio Mode for I 2 S/TDM. Audio mode on/off (I 2 S/TDM) active high.              | 0x0     | R/W      |
-|        |            | 0          | Audio mode is disabled.                                                           |         |          |
-|        |            | 1          | Audio mode is enabled.                                                            |         |          |
-| [3:0]  | OP_MODE    |            | Mode of Operation.                                                                | 0x0     | R/W      |
-|        |            | 0000       | Standby Mode.                                                                     |         |          |
-|        |            | 0001       | Heart Sound Mode.                                                                 |         |          |
-|        |            | 0010       | Ultra Low Power Mode.                                                             |         |          |
-|        |            | 0011       | Very Low Power Mode.                                                              |         |          |
-|        |            | 0100       | Low Power Mode.                                                                   |         |          |
-|        |            | 0101       | Nonvalid.                                                                         |         |          |
-|        |            | 0110       | LP and ULP Mode. LP is on serial port.                                            |         |          |
-|        |            | 0111       | LP and VLP Mode. LP is on serial port.                                            |         |          |
-|        |            | 1000       | RBW Mode.                                                                         |         |          |
-|        |            | 1001       | Nonvalid.                                                                         |         |          |
-|        |            | 1010       | RBW and ULP Mode. RBW is on serial port.                                          |         |          |
-|        |            | 1011       | RBW and VLP Mode. RBW is on serial port.                                          |         |          |
-|        |            | 1100       | High Performance Mode.                                                            |         |          |
-|        |            | 1101       | Nonvalid.                                                                         |         |          |
-|        |            | 1110       | HP and ULP Mode. HP is on serial port.                                            |         |          |
-|        |            | 1111       | HP and VLP Mode. HP is on serial port.                                            |         |          |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:6] | RANGE |  | Full Scale Range Settings. Available modes of operation are 15 g , 30 g , or 60 g | 0x0 | R/W |
+|  |  | 00 | 15 g. |  |  |
+|  |  | 01 | 30 g. |  |  |
+|  |  | 10 | 60 g. |  |  |
+|  |  | 11 | Not applicable. |  |  |
+| 5 | PDM_MODE |  | PDM Mode. PDM mode on/off (active high). | 0x0 | R/W |
+|  |  | 0 | PDM mode is disabled. |  |  |
+|  |  | 1 | PDM mode is enabled. |  |  |
+| 4 | AUDIO_MODE |  | Audio Mode for I 2 S/TDM. Audio mode on/off (I 2 S/TDM) active high. | 0x0 | R/W |
+|  |  | 0 | Audio mode is disabled. |  |  |
+|  |  | 1 | Audio mode is enabled. |  |  |
+| [3:0] | OP_MODE |  | Mode of Operation. | 0x0 | R/W |
+|  |  | 0000 | Standby Mode. |  |  |
+|  |  | 0001 | Heart Sound Mode. |  |  |
+|  |  | 0010 | Ultra Low Power Mode. |  |  |
+|  |  | 0011 | Very Low Power Mode. |  |  |
+|  |  | 0100 | Low Power Mode. |  |  |
+|  |  | 0101 | Nonvalid. |  |  |
+|  |  | 0110 | LP and ULP Mode. LP is on serial port. |  |  |
+|  |  | 0111 | LP and VLP Mode. LP is on serial port. |  |  |
+|  |  | 1000 | RBW Mode. |  |  |
+|  |  | 1001 | Nonvalid. |  |  |
+|  |  | 1010 | RBW and ULP Mode. RBW is on serial port. |  |  |
+|  |  | 1011 | RBW and VLP Mode. RBW is on serial port. |  |  |
+|  |  | 1100 | High Performance Mode. |  |  |
+|  |  | 1101 | Nonvalid. |  |  |
+|  |  | 1110 | HP and ULP Mode. HP is on serial port. |  |  |
+|  |  | 1111 | HP and VLP Mode. HP is on serial port. |  |  |
 
 ## REGISTER MAP
 
@@ -2542,21 +2542,21 @@ Address: 0x27, Reset: 0x00, Name: DIG\_EN
 
 Table 68. Bit Descriptions for DIG\_EN
 
-| Bits   | Bit Name        | Settings   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           | Reset   | Access   |
-|--------|-----------------|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:4]  | MODE_CHANNEL_EN |            | Mode Channel Enable. Bit 4 or mode channel enable, Bit 0: X-axis enable. Bit 5 or mode channel enable, Bit 1: Y-axis enable. Bit 6 or mode channel enable, Bit 2: Z-axis enable. Bit 7 or mode channel enable, Bit 3: Temperature channel enable. These register bits apply to all blocks (including the FIFO block) if settings are valid.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           | 0x0     | R/W      |
-| 3      | FIFO_EN         | 0 1        | FIFO Enable. FIFO Disable (Default). When this bit is disabled, the FIFO is not in an operable mode, and all FIFO and memory clocks are off. FIFO Enable. When this bit is set, the FIFO can operate in normal mode. The FIFO                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | 0x0     | R/W      |
-| 2      | RESERVED        |            | Reserved.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             | 0x0     | R/W      |
-| 1      | INT01_EVENT     | 0          | INT0 and INT1 Event Contribution. When the INT01_EVENT bit is set, all interrupt sticky bits are set when its associated live bit triggers an event status from 0 →1. Otherwise, the interrupt stick bit is always set whenever the live bit is high. (This bit affects UV_FLAG_STICKY bit, OVER_RANGE_STICKY, and PARITY_ERR_STICKY bit in STATUS0, STATUS1, and STATUS2 registers.) Live status is used to contribute to the interrupt status.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | 0x0     | R/W      |
-| 0      | PARITY_EN       |            | Parity Enable. When the parity enable register bit is set high, the SEU detection feature is enabled on all controllable and writable register bits (by iterating through all register addresses to calculate the 1-bit sum of all of the register bit positions). If there is a mismatch between the old (stored and valid) parity bit and the current (calculated and valid) parity bit, an SEU parity error generates. (Either the sticky event bit or live event bit is selected via the INT01_EVENT bit. Default is live event.) An interrupt trigger sets a read only (STATUS0) register bit and/or external pins (INT0 or INT1, if an interrupt contribution is enabled). A read only live (PARITY_ERR bit) register bit and a read only parity value (PARITY register bit) are available for observation. A internal 100 Hz clock is used to generate a periodic SEU detection event. Each of these events triggers a parity calculation if PARITY_EN is set high (that is, it stores both the current and old parity bit and their valid bit for comparison. If there is any mismatch between the valid current parity and the valid old parity, a parity error generates.) When a new register write command occurs, any ongoing parity calculation is aborted, and both the old (stored for comparison) parity and the current parity are invalidated. Their parity bits are set to 0x0. Once the 100 Hz SEU detection event occurs, the current parity value and valid bit are stored in the old parity. Then, the current parity value is set to 0x0 before the iterative calculation through all of the register addresses to generate the new current parity value occurs and sets the | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:4] | MODE_CHANNEL_EN |  | Mode Channel Enable. Bit 4 or mode channel enable, Bit 0: X-axis enable. Bit 5 or mode channel enable, Bit 1: Y-axis enable. Bit 6 or mode channel enable, Bit 2: Z-axis enable. Bit 7 or mode channel enable, Bit 3: Temperature channel enable. These register bits apply to all blocks (including the FIFO block) if settings are valid. | 0x0 | R/W |
+| 3 | FIFO_EN | 0 1 | FIFO Enable. FIFO Disable (Default). When this bit is disabled, the FIFO is not in an operable mode, and all FIFO and memory clocks are off. FIFO Enable. When this bit is set, the FIFO can operate in normal mode. The FIFO | 0x0 | R/W |
+| 2 | RESERVED |  | Reserved. | 0x0 | R/W |
+| 1 | INT01_EVENT | 0 | INT0 and INT1 Event Contribution. When the INT01_EVENT bit is set, all interrupt sticky bits are set when its associated live bit triggers an event status from 0 →1. Otherwise, the interrupt stick bit is always set whenever the live bit is high. (This bit affects UV_FLAG_STICKY bit, OVER_RANGE_STICKY, and PARITY_ERR_STICKY bit in STATUS0, STATUS1, and STATUS2 registers.) Live status is used to contribute to the interrupt status. | 0x0 | R/W |
+| 0 | PARITY_EN |  | Parity Enable. When the parity enable register bit is set high, the SEU detection feature is enabled on all controllable and writable register bits (by iterating through all register addresses to calculate the 1-bit sum of all of the register bit positions). If there is a mismatch between the old (stored and valid) parity bit and the current (calculated and valid) parity bit, an SEU parity error generates. (Either the sticky event bit or live event bit is selected via the INT01_EVENT bit. Default is live event.) An interrupt trigger sets a read only (STATUS0) register bit and/or external pins (INT0 or INT1, if an interrupt contribution is enabled). A read only live (PARITY_ERR bit) register bit and a read only parity value (PARITY register bit) are available for observation. A internal 100 Hz clock is used to generate a periodic SEU detection event. Each of these events triggers a parity calculation if PARITY_EN is set high (that is, it stores both the current and old parity bit and their valid bit for comparison. If there is any mismatch between the valid current parity and the valid old parity, a parity error generates.) When a new register write command occurs, any ongoing parity calculation is aborted, and both the old (stored for comparison) parity and the current parity are invalidated. Their parity bits are set to 0x0. Once the 100 Hz SEU detection event occurs, the current parity value and valid bit are stored in the old parity. Then, the current parity value is set to 0x0 before the iterative calculation through all of the register addresses to generate the new current parity value occurs and sets the | 0x0 | R/W |
 
 ## REGISTER MAP
 
 ## Table 68. Bit Descriptions for DIG\_EN (Continued)
 
-| Bits   | Bit Name   | Settings   | Description                                                                                                                                                                                             | Reset   | Access   |
-|--------|------------|------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-|        |            | 0 1        | current valid at its completion. The SEU detection is conclusive only if both the current parity valid and the old parity valid bits are set high. Disable Parity Check (Default). Enable Parity Check. |         |          |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+|  |  | 0 1 | current valid at its completion. The SEU detection is conclusive only if both the current parity valid and the old parity valid bits are set high. Disable Parity Check (Default). Enable Parity Check. |  |  |
 
 ## DATA READY AND I 2 C COMMUNICATION PORT CONFIGURATION REGISTER
 
@@ -2566,21 +2566,21 @@ Address: 0x28, Reset: 0x00, Name: SAR\_I2C
 
 Table 69. Bit Descriptions for SAR\_I2C
 
-| Bits   | Bit Name     | Settings   | Description                                                                                                                                                                                                                                             | Reset   | Access   |
-|--------|--------------|------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| 7      | I2C_BYPASS   |            | I 2 C Bypass. I 2 C glitch filter bypass. Set this bit to 1 to disable the I 2 C glitch filter. The glitch filter is automatically disabled in the SPI variant.                                                                                         | 0x0     | R/W      |
-|        |              | 0          | Normal Mode (No Bypass).                                                                                                                                                                                                                                |         |          |
-|        |              | 1          | When set to 1, I 2 C is in bypass mode.                                                                                                                                                                                                                 |         |          |
-| 6      | I2C_HSM_EN   |            | I 2 C HSM Register. I 2 C high speed mode enable. Setting this bit to 1 changes the glitch filter configuration (standard/FM/FM+ = 50 ns, HSM = 10 ns) and supports up to 3.4 MHz I 2 C operation.                                                      | 0x0     | R/W      |
-|        |              | 0          | I 2 C Normal Speed Mode.                                                                                                                                                                                                                                |         |          |
-|        |              | 1          | I 2 C High Speed Mode.                                                                                                                                                                                                                                  |         |          |
-| 5      | I2C_SDA_SLOW |            | Adjustment of SDA Fall Slope. Slow down the slope driver, and it is recommended to enable this bit in low V DDIO operation. Adjustment of SDA fall slope by slowing down the output driver. Suggest to enable this bit in high V DDIO operation (>3.3V) | 0x0     | R/W      |
-|        |              | 0          | I 2 C SDA Normal Mode.                                                                                                                                                                                                                                  |         |          |
-|        |              | 1          | I 2 C SDA slow down the slope driver.                                                                                                                                                                                                                   |         |          |
-| [4:1]  | RESERVED     |            | Reserved.                                                                                                                                                                                                                                               | 0x0     | R        |
-| 0      | DRDY_SEL     |            | Data Ready Signal Select. Send DRDY signal to S OUT0 .                                                                                                                                                                                                  | 0x0     | R/W      |
-|        |              |            | Send data ready signal to S OUT0 .                                                                                                                                                                                                                      |         |          |
-|        |              | 1          |                                                                                                                                                                                                                                                         |         |          |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| 7 | I2C_BYPASS |  | I 2 C Bypass. I 2 C glitch filter bypass. Set this bit to 1 to disable the I 2 C glitch filter. The glitch filter is automatically disabled in the SPI variant. | 0x0 | R/W |
+|  |  | 0 | Normal Mode (No Bypass). |  |  |
+|  |  | 1 | When set to 1, I 2 C is in bypass mode. |  |  |
+| 6 | I2C_HSM_EN |  | I 2 C HSM Register. I 2 C high speed mode enable. Setting this bit to 1 changes the glitch filter configuration (standard/FM/FM+ = 50 ns, HSM = 10 ns) and supports up to 3.4 MHz I 2 C operation. | 0x0 | R/W |
+|  |  | 0 | I 2 C Normal Speed Mode. |  |  |
+|  |  | 1 | I 2 C High Speed Mode. |  |  |
+| 5 | I2C_SDA_SLOW |  | Adjustment of SDA Fall Slope. Slow down the slope driver, and it is recommended to enable this bit in low V DDIO operation. Adjustment of SDA fall slope by slowing down the output driver. Suggest to enable this bit in high V DDIO operation (>3.3V) | 0x0 | R/W |
+|  |  | 0 | I 2 C SDA Normal Mode. |  |  |
+|  |  | 1 | I 2 C SDA slow down the slope driver. |  |  |
+| [4:1] | RESERVED |  | Reserved. | 0x0 | R |
+| 0 | DRDY_SEL |  | Data Ready Signal Select. Send DRDY signal to S OUT0 . | 0x0 | R/W |
+|  |  |  | Send data ready signal to S OUT0 . |  |  |
+|  |  | 1 |  |  |  |
 
 ## REGISTER MAP
 
@@ -2592,11 +2592,11 @@ Address: 0x29, Reset: 0x00, Name: NVM\_CTL
 
 Table 70. Bit Descriptions for NVM\_CTL
 
-| Bits   | Bit Name          | Settings   | Description                                                                                                                                                                                                                           | Reset   | Access   |
-|--------|-------------------|------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| 7      | NVM_CTL_ECC_CHECK |            | NVM ECC Check Control Bit. When this bit is set, an NVM/EFUSE ECC checker starts and reports if there is any errors a few clock cycles after at STATUS2 register.                                                                     | 0x0     | R/W      |
-| 6      | NVM_CTL_CRC_CHECK | 0 1        | NVM CRC Check Control Bit. When this bit set, an NVM/EFUSE CRC checker will start and report if there is any errors a few clock cycles after at STATUS2 register The NVM controller waits in the background state. Start CRC checker. | 0x0     | R/W      |
-| [5:0]  | RESERVED          |            | Reserved.                                                                                                                                                                                                                             | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| 7 | NVM_CTL_ECC_CHECK |  | NVM ECC Check Control Bit. When this bit is set, an NVM/EFUSE ECC checker starts and reports if there is any errors a few clock cycles after at STATUS2 register. | 0x0 | R/W |
+| 6 | NVM_CTL_CRC_CHECK | 0 1 | NVM CRC Check Control Bit. When this bit set, an NVM/EFUSE CRC checker will start and report if there is any errors a few clock cycles after at STATUS2 register The NVM controller waits in the background state. Start CRC checker. | 0x0 | R/W |
+| [5:0] | RESERVED |  | Reserved. | 0x0 | R/W |
 
 ## REGISTER MAP
 
@@ -2608,11 +2608,11 @@ Address: 0x2A, Reset: 0x00, Name: REG\_RESET
 
 Table 71. Bit Descriptions for REG\_RESET
 
-| Bits   | Bit Name   | Settings   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             | Reset   | Access   |
-|--------|------------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:2]  | RESERVED   |            | Reserved.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               | 0x0     | R        |
-| 1      | SOFT_RESET | 0 1        | Software Reset. Write Code 0x52 (representing the letter R in ASCII or unicode) to this bit to immediately reset the ADXL382. All register settings are cleared, EFUSE is initialized, and the sensors are placed in standby mode. Interrupt pins are configured to a high output impedance mode. A latency of approximately 0.5 ms is required after soft reset for the initialization. During this time, only the write only bit is available and read data returns 0x0. The device operates in normal mode. When SOFT_RESET is set from 0 to 1, a software reset triggers, and the device is reset without powering down the device. | 0x0     | R/W      |
-| 0      | RESERVED   |            | Reserved.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               | 0x0     | R        |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:2] | RESERVED |  | Reserved. | 0x0 | R |
+| 1 | SOFT_RESET | 0 1 | Software Reset. Write Code 0x52 (representing the letter R in ASCII or unicode) to this bit to immediately reset the ADXL382. All register settings are cleared, EFUSE is initialized, and the sensors are placed in standby mode. Interrupt pins are configured to a high output impedance mode. A latency of approximately 0.5 ms is required after soft reset for the initialization. During this time, only the write only bit is available and read data returns 0x0. The device operates in normal mode. When SOFT_RESET is set from 0 to 1, a software reset triggers, and the device is reset without powering down the device. | 0x0 | R/W |
+| 0 | RESERVED |  | Reserved. | 0x0 | R |
 
 ## INTERRUPT PIN 0 ENABLES MAP0 REGISTER
 
@@ -2622,33 +2622,33 @@ Address: 0x2B, Reset: 0x80, Name: INT0\_MAP0
 
 Table 72. Bit Descriptions for INT0\_MAP0
 
-|   Bits | Bit Name      | Settings   | Description                                                                                                         | Reset   | Access   |
-|--------|---------------|------------|---------------------------------------------------------------------------------------------------------------------|---------|----------|
-|      7 | NVM_BUSY_INT0 | 1 0        | NVM EFUSE Busy Status Interrupt 0. Maps the NVM_BUSY status to the INT0 pin. Enabled interrupt. Disabled interrupt. | 0x1     | R/W      |
-|      6 | INACT_INT0    | 1 0        | Inactivity Interrupt 0. Maps the inactivity status to the INT0 pin. Enabled interrupt. Disabled interrupt.          | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| 7 | NVM_BUSY_INT0 | 1 0 | NVM EFUSE Busy Status Interrupt 0. Maps the NVM_BUSY status to the INT0 pin. Enabled interrupt. Disabled interrupt. | 0x1 | R/W |
+| 6 | INACT_INT0 | 1 0 | Inactivity Interrupt 0. Maps the inactivity status to the INT0 pin. Enabled interrupt. Disabled interrupt. | 0x0 | R/W |
 
 ## REGISTER MAP
 
 ## Table 72. Bit Descriptions for INT0\_MAP0 (Continued)
 
-| Bits   | Bit Name            | Settings   | Description                                                                     | Reset   | Access   |
-|--------|---------------------|------------|---------------------------------------------------------------------------------|---------|----------|
-| 5      | ACT_INT0            |            | Activity Interrupt 0. Enables the activity detected interrupt to the INT0 pin.  | 0x0     | R/W      |
-|        |                     | 1          | Enabled interrupt.                                                              |         |          |
-|        |                     | 0          | Disabled interrupt.                                                             |         |          |
-| 4      | RESERVED            |            | Reserved.                                                                       | 0x0     | R/W      |
-| 3      | FIFO_WATERMARK_INT0 |            | FIFO Watermark Interrupt 0. 1 = maps the FIFO watermark status to the INT0 pin. | 0x0     | R/W      |
-|        |                     | 1          | Enabled interrupt.                                                              |         |          |
-|        |                     | 0          | Disabled interrupt.                                                             |         |          |
-| 2      | FIFO_OVERRUN_INT0   |            | FIFO Overrun Interrupt 0. 1 = maps the FIFO overrun status to the INT0 pin.     | 0x0     | R/W      |
-|        |                     | 1          | Enabled interrupt.                                                              |         |          |
-|        |                     | 0          | Disabled interrupt.                                                             |         |          |
-| 1      | FIFO_FULL_INT0      |            | FIFO Full Interrupt 0.                                                          | 0x0     | R/W      |
-|        |                     | 1          | Enabled interrupt.                                                              |         |          |
-|        |                     | 0          | Disabled interrupt.                                                             |         |          |
-| 0      | DATA_RDY_INT0       |            | DATA_READY Interrupt 0. Set to 1 to map DATA_READY to the INT0 pin.             | 0x0     | R/W      |
-|        |                     | 1          | Enabled interrupt.                                                              |         |          |
-|        |                     | 0          | Disabled interrupt.                                                             |         |          |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| 5 | ACT_INT0 |  | Activity Interrupt 0. Enables the activity detected interrupt to the INT0 pin. | 0x0 | R/W |
+|  |  | 1 | Enabled interrupt. |  |  |
+|  |  | 0 | Disabled interrupt. |  |  |
+| 4 | RESERVED |  | Reserved. | 0x0 | R/W |
+| 3 | FIFO_WATERMARK_INT0 |  | FIFO Watermark Interrupt 0. 1 = maps the FIFO watermark status to the INT0 pin. | 0x0 | R/W |
+|  |  | 1 | Enabled interrupt. |  |  |
+|  |  | 0 | Disabled interrupt. |  |  |
+| 2 | FIFO_OVERRUN_INT0 |  | FIFO Overrun Interrupt 0. 1 = maps the FIFO overrun status to the INT0 pin. | 0x0 | R/W |
+|  |  | 1 | Enabled interrupt. |  |  |
+|  |  | 0 | Disabled interrupt. |  |  |
+| 1 | FIFO_FULL_INT0 |  | FIFO Full Interrupt 0. | 0x0 | R/W |
+|  |  | 1 | Enabled interrupt. |  |  |
+|  |  | 0 | Disabled interrupt. |  |  |
+| 0 | DATA_RDY_INT0 |  | DATA_READY Interrupt 0. Set to 1 to map DATA_READY to the INT0 pin. | 0x0 | R/W |
+|  |  | 1 | Enabled interrupt. |  |  |
+|  |  | 0 | Disabled interrupt. |  |  |
 
 ## INTERRUPT PIN 0 ENABLES MAP1 REGISTER
 
@@ -2658,39 +2658,39 @@ Address: 0x2C, Reset: 0x00, Name: INT0\_MAP1
 
 Table 73. Bit Descriptions for INT0\_MAP1
 
-| Bits   | Bit Name        | Settings   | Description                                                                                             | Reset   | Access   |
-|--------|-----------------|------------|---------------------------------------------------------------------------------------------------------|---------|----------|
-| 7      | NVM_DONE_INT0   |            | NVM Done Interrupt 0. Maps the EFUSE done (NVM_DONE) status to the INT0 pin.                            | 0x0     | R/W      |
-|        |                 | 1          | Enabled interrupt.                                                                                      |         |          |
-|        |                 | 0          | Disabled interrupt.                                                                                     |         |          |
-| 6      | NVM_IRQ_INT0    |            | NVM IRQ Interrupt 0. Maps the NVM/EFUSE IRQ status to the INT0 pin.                                     | 0x0     | R/W      |
-|        |                 | 1          | Enabled interrupt.                                                                                      |         |          |
-|        |                 | 0          | Disabled interrupt.                                                                                     |         |          |
-| 5      | UV_FLAG_INT0    |            | UV Flag Interrupt 0. UV flag interrupt map to INT0. 1 = maps the UV_FLAG_STICKY status to the INT0 pin. | 0x0     | R/W      |
-|        |                 | 1          | Enabled interrupt.                                                                                      |         |          |
-|        |                 | 0          | Disabled interrupt.                                                                                     |         |          |
-| 4      | OVER_RANGE_INT0 |            | Overrange Interrupt 0. 1 = maps the OVER_RANGE_STICKY status to the INT0 pin.                           | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| 7 | NVM_DONE_INT0 |  | NVM Done Interrupt 0. Maps the EFUSE done (NVM_DONE) status to the INT0 pin. | 0x0 | R/W |
+|  |  | 1 | Enabled interrupt. |  |  |
+|  |  | 0 | Disabled interrupt. |  |  |
+| 6 | NVM_IRQ_INT0 |  | NVM IRQ Interrupt 0. Maps the NVM/EFUSE IRQ status to the INT0 pin. | 0x0 | R/W |
+|  |  | 1 | Enabled interrupt. |  |  |
+|  |  | 0 | Disabled interrupt. |  |  |
+| 5 | UV_FLAG_INT0 |  | UV Flag Interrupt 0. UV flag interrupt map to INT0. 1 = maps the UV_FLAG_STICKY status to the INT0 pin. | 0x0 | R/W |
+|  |  | 1 | Enabled interrupt. |  |  |
+|  |  | 0 | Disabled interrupt. |  |  |
+| 4 | OVER_RANGE_INT0 |  | Overrange Interrupt 0. 1 = maps the OVER_RANGE_STICKY status to the INT0 pin. | 0x0 | R/W |
 
 ## REGISTER MAP
 
 ## Table 73. Bit Descriptions for INT0\_MAP1 (Continued)
 
-| Bits   | Bit Name        | Settings   | Description                                                                                               | Reset   | Access   |
-|--------|-----------------|------------|-----------------------------------------------------------------------------------------------------------|---------|----------|
-|        |                 | 1          | Enabled interrupt.                                                                                        |         |          |
-|        |                 | 0          | Disabled interrupt.                                                                                       |         |          |
-| 3      | PARITY_ERR_INT0 |            | Parity Error Interrupt 0. Parity Error Interrupt map to INT0. 1 = maps the PARITY_ERR status to INT0 pin. | 0x0     | R/W      |
-|        |                 | 1          | Enabled interrupt.                                                                                        |         |          |
-|        |                 | 0          | Disabled interrupt.                                                                                       |         |          |
-| 2      | TRIPLE_TAP_INT0 |            | Triple Tap Interrupt 0. Map the triple tap interrupt to the INT0 pin.                                     | 0x0     | R/W      |
-|        |                 | 1          | Enabled interrupt.                                                                                        |         |          |
-|        |                 | 0          | Disabled interrupt.                                                                                       |         |          |
-| 1      | DOUBLE_TAP_INT0 |            | Double Tap Interrupt 0. Map the double tap interrupt to the INT0 pin.                                     | 0x0     | R/W      |
-|        |                 | 1          | Enabled interrupt.                                                                                        |         |          |
-|        |                 | 0          | Disabled interrupt.                                                                                       |         |          |
-| 0      | SINGLE_TAP_INT0 |            | Single Tap Interrupt 0. Map the single tap interrupt to the INT0 pin.                                     | 0x0     | R/W      |
-|        |                 | 1          | Enabled interrupt.                                                                                        |         |          |
-|        |                 | 0          | Disabled interrupt.                                                                                       |         |          |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+|  |  | 1 | Enabled interrupt. |  |  |
+|  |  | 0 | Disabled interrupt. |  |  |
+| 3 | PARITY_ERR_INT0 |  | Parity Error Interrupt 0. Parity Error Interrupt map to INT0. 1 = maps the PARITY_ERR status to INT0 pin. | 0x0 | R/W |
+|  |  | 1 | Enabled interrupt. |  |  |
+|  |  | 0 | Disabled interrupt. |  |  |
+| 2 | TRIPLE_TAP_INT0 |  | Triple Tap Interrupt 0. Map the triple tap interrupt to the INT0 pin. | 0x0 | R/W |
+|  |  | 1 | Enabled interrupt. |  |  |
+|  |  | 0 | Disabled interrupt. |  |  |
+| 1 | DOUBLE_TAP_INT0 |  | Double Tap Interrupt 0. Map the double tap interrupt to the INT0 pin. | 0x0 | R/W |
+|  |  | 1 | Enabled interrupt. |  |  |
+|  |  | 0 | Disabled interrupt. |  |  |
+| 0 | SINGLE_TAP_INT0 |  | Single Tap Interrupt 0. Map the single tap interrupt to the INT0 pin. | 0x0 | R/W |
+|  |  | 1 | Enabled interrupt. |  |  |
+|  |  | 0 | Disabled interrupt. |  |  |
 
 ## INTERRUPT PIN 1 ENABLES MAP0 REGISTER
 
@@ -2700,37 +2700,37 @@ Address: 0x2D, Reset: 0x00, Name: INT1\_MAP0
 
 Table 74. Bit Descriptions for INT1\_MAP0
 
-| Bits   | Bit Name            | Settings   | Description                                                                     | Reset   | Access   |
-|--------|---------------------|------------|---------------------------------------------------------------------------------|---------|----------|
-| 7      | NVM_BUSY_INT1       |            | NVM Busy Interrupt 1. Maps the EFUSE busy status to the INT1 pin.               | 0x0     | R/W      |
-|        |                     | 1          | Enabled interrupt.                                                              |         |          |
-|        |                     | 0          | Disabled interrupt.                                                             |         |          |
-| 6      | INACT_INT1          |            | Inactivity Interrupt 1. Maps the inactivity status to the INT1 pin.             | 0x0     | R/W      |
-|        |                     | 1          | Enabled interrupt.                                                              |         |          |
-|        |                     | 0          | Disabled interrupt.                                                             |         |          |
-| 5      | ACT_INT1            |            | Activity Interrupt 1. Enables the activity detected interrupt to the INT1 pin.  | 0x0     | R/W      |
-|        |                     | 1          | Enabled interrupt.                                                              |         |          |
-|        |                     | 0          | Disabled interrupt.                                                             |         |          |
-| 4      | RESERVED            |            | Reserved.                                                                       | 0x0     | R/W      |
-| 3      | FIFO_WATERMARK_INT1 |            | FIFO Watermark Interrupt 1. Set to 1 to map the FIFO_WATERMARK to the INT1 pin. | 0x0     | R/W      |
-|        |                     | 1          | Enabled interrupt.                                                              |         |          |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| 7 | NVM_BUSY_INT1 |  | NVM Busy Interrupt 1. Maps the EFUSE busy status to the INT1 pin. | 0x0 | R/W |
+|  |  | 1 | Enabled interrupt. |  |  |
+|  |  | 0 | Disabled interrupt. |  |  |
+| 6 | INACT_INT1 |  | Inactivity Interrupt 1. Maps the inactivity status to the INT1 pin. | 0x0 | R/W |
+|  |  | 1 | Enabled interrupt. |  |  |
+|  |  | 0 | Disabled interrupt. |  |  |
+| 5 | ACT_INT1 |  | Activity Interrupt 1. Enables the activity detected interrupt to the INT1 pin. | 0x0 | R/W |
+|  |  | 1 | Enabled interrupt. |  |  |
+|  |  | 0 | Disabled interrupt. |  |  |
+| 4 | RESERVED |  | Reserved. | 0x0 | R/W |
+| 3 | FIFO_WATERMARK_INT1 |  | FIFO Watermark Interrupt 1. Set to 1 to map the FIFO_WATERMARK to the INT1 pin. | 0x0 | R/W |
+|  |  | 1 | Enabled interrupt. |  |  |
 
 ## REGISTER MAP
 
 ## Table 74. Bit Descriptions for INT1\_MAP0 (Continued)
 
-| Bits   | Bit Name          | Settings   | Description                                                                 | Reset   | Access   |
-|--------|-------------------|------------|-----------------------------------------------------------------------------|---------|----------|
-|        |                   | 0          | Disabled interrupt.                                                         |         |          |
-| 2      | FIFO_OVERRUN_INT1 |            | FIFO Overrun Interrupt 1. 1 = maps the FIFO overrun status to the INT1 pin. | 0x0     | R/W      |
-|        |                   | 1          | Enabled interrupt.                                                          |         |          |
-|        |                   | 0          | Disabled interrupt.                                                         |         |          |
-| 1      | FIFO_FULL_INT1    |            | FIFO Full Interrupt 1.                                                      | 0x0     | R/W      |
-|        |                   | 1          | Enabled interrupt.                                                          |         |          |
-|        |                   | 0          | Disabled interrupt.                                                         |         |          |
-| 0      | DATA_RDY_INT1     |            | DATA_READY Interrupt 1. Set to 1 to map DATA_READY to the INT1 pin.         | 0x0     | R/W      |
-|        |                   | 1          | Enabled interrupt.                                                          |         |          |
-|        |                   | 0          | Disabled interrupt.                                                         |         |          |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+|  |  | 0 | Disabled interrupt. |  |  |
+| 2 | FIFO_OVERRUN_INT1 |  | FIFO Overrun Interrupt 1. 1 = maps the FIFO overrun status to the INT1 pin. | 0x0 | R/W |
+|  |  | 1 | Enabled interrupt. |  |  |
+|  |  | 0 | Disabled interrupt. |  |  |
+| 1 | FIFO_FULL_INT1 |  | FIFO Full Interrupt 1. | 0x0 | R/W |
+|  |  | 1 | Enabled interrupt. |  |  |
+|  |  | 0 | Disabled interrupt. |  |  |
+| 0 | DATA_RDY_INT1 |  | DATA_READY Interrupt 1. Set to 1 to map DATA_READY to the INT1 pin. | 0x0 | R/W |
+|  |  | 1 | Enabled interrupt. |  |  |
+|  |  | 0 | Disabled interrupt. |  |  |
 
 ## INTERRUPT PIN 1 ENABLES MAP1 REGISTER
 
@@ -2740,35 +2740,35 @@ Address: 0x2E, Reset: 0x80, Name: INT1\_MAP1
 
 Table 75. Bit Descriptions for INT1\_MAP1
 
-| Bits   | Bit Name        | Settings   | Description                                                                                             | Reset   | Access   |
-|--------|-----------------|------------|---------------------------------------------------------------------------------------------------------|---------|----------|
-| 7      | NVM_DONE_INT1   |            | NVM Done Interrupt 1. Maps the EFUSE done (NVM_DONE) status to the INT1 pin.                            | 0x1     | R/W      |
-|        |                 | 1          | Enabled interrupt.                                                                                      |         |          |
-|        |                 | 0          | Disabled interrupt.                                                                                     |         |          |
-| 6      | NVM_IRQ_INT1    |            | NVM IRQ Interrupt 1. Maps the NVM/EFUSE IRQ status to the INT1 pin.                                     | 0x0     | R/W      |
-|        |                 | 1          | Enabled interrupt.                                                                                      |         |          |
-|        |                 | 0          | Disabled interrupt.                                                                                     |         |          |
-| 5      | UV_FLAG_INT1    |            | UV Flag Interrupt 1. UV flag interrupt map to INT1. 1 = maps the UV_FLAG_STICKY status to the INT1 pin. | 0x0     | R/W      |
-|        |                 | 1          | Enabled interrupt.                                                                                      |         |          |
-|        |                 | 0          | Disabled interrupt.                                                                                     |         |          |
-| 4      | OVER_RANGE_INT1 |            | Overrange Interrupt 1. 1 = maps the OVER_RANGE_STICKY status to the INT1 pin.                           | 0x0     | R/W      |
-|        |                 | 1          | Enabled interrupt.                                                                                      |         |          |
-|        |                 | 0          | Disabled interrupt.                                                                                     |         |          |
-| 3      | PARITY_ERR_INT1 |            | Parity Error Interrupt 1. 1 = maps the PARITY_ERR status to the INT1 pin.                               | 0x0     | R/W      |
-|        |                 | 1          | Enabled interrupt.                                                                                      |         |          |
-|        |                 | 0          | Disabled interrupt.                                                                                     |         |          |
-| 2      | TRIPLE_TAP_INT1 |            | Triple Tap Interrupt 1. Maps the triple tap interrupt to the INT1 pin.                                  | 0x0     | R/W      |
-|        |                 | 1          | Enabled interrupt.                                                                                      |         |          |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| 7 | NVM_DONE_INT1 |  | NVM Done Interrupt 1. Maps the EFUSE done (NVM_DONE) status to the INT1 pin. | 0x1 | R/W |
+|  |  | 1 | Enabled interrupt. |  |  |
+|  |  | 0 | Disabled interrupt. |  |  |
+| 6 | NVM_IRQ_INT1 |  | NVM IRQ Interrupt 1. Maps the NVM/EFUSE IRQ status to the INT1 pin. | 0x0 | R/W |
+|  |  | 1 | Enabled interrupt. |  |  |
+|  |  | 0 | Disabled interrupt. |  |  |
+| 5 | UV_FLAG_INT1 |  | UV Flag Interrupt 1. UV flag interrupt map to INT1. 1 = maps the UV_FLAG_STICKY status to the INT1 pin. | 0x0 | R/W |
+|  |  | 1 | Enabled interrupt. |  |  |
+|  |  | 0 | Disabled interrupt. |  |  |
+| 4 | OVER_RANGE_INT1 |  | Overrange Interrupt 1. 1 = maps the OVER_RANGE_STICKY status to the INT1 pin. | 0x0 | R/W |
+|  |  | 1 | Enabled interrupt. |  |  |
+|  |  | 0 | Disabled interrupt. |  |  |
+| 3 | PARITY_ERR_INT1 |  | Parity Error Interrupt 1. 1 = maps the PARITY_ERR status to the INT1 pin. | 0x0 | R/W |
+|  |  | 1 | Enabled interrupt. |  |  |
+|  |  | 0 | Disabled interrupt. |  |  |
+| 2 | TRIPLE_TAP_INT1 |  | Triple Tap Interrupt 1. Maps the triple tap interrupt to the INT1 pin. | 0x0 | R/W |
+|  |  | 1 | Enabled interrupt. |  |  |
 
 ## REGISTER MAP
 
 Table 75. Bit Descriptions for INT1\_MAP1 (Continued)
 
-| Bits   | Bit Name        | Settings   | Description                                                                                                   | Reset   | Access   |
-|--------|-----------------|------------|---------------------------------------------------------------------------------------------------------------|---------|----------|
-|        |                 | 0          | Disabled interrupt.                                                                                           |         |          |
-| 1      | DOUBLE_TAP_INT1 | 1 0        | Double Tap Interrupt 1. Maps the double tap interrupt to the INT1 pin. Enabled interrupt. Disabled interrupt. | 0x0     | R/W      |
-| 0      | SINGLE_TAP_INT1 | 1 0        | Single Tap Interrupt 1. Maps the single tap interrupt to the INT1 pin. Enabled interrupt. Disabled interrupt. | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+|  |  | 0 | Disabled interrupt. |  |  |
+| 1 | DOUBLE_TAP_INT1 | 1 0 | Double Tap Interrupt 1. Maps the double tap interrupt to the INT1 pin. Enabled interrupt. Disabled interrupt. | 0x0 | R/W |
+| 0 | SINGLE_TAP_INT1 | 1 0 | Single Tap Interrupt 1. Maps the single tap interrupt to the INT1 pin. Enabled interrupt. Disabled interrupt. | 0x0 | R/W |
 
 ## FIFO CONFIGURATION 0 REGISTER
 
@@ -2778,32 +2778,32 @@ Address: 0x30, Reset: 0x00, Name: FIFO\_CFG0
 
 Table 76. Bit Descriptions for FIFO\_CFG0
 
-| Bits   | Bit Name        | Settings   | Description                                                                                                                                                                                                                                                                   | Reset   | Access   |
-|--------|-----------------|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| 7      | FIFO_READ_RESET |            | FIFO Read Reset. This is a debug register bit. When set, read point, write point, and read state machine are reset to default value 0x0.                                                                                                                                      | 0x0     | R/W      |
-|        |                 | 0          | FIFO operates as normal.                                                                                                                                                                                                                                                      |         |          |
-|        |                 | 1          | FIFO resets read pointer and write pointer.                                                                                                                                                                                                                                   |         |          |
-| 6      | FIFO_CH_ID      |            | FIFO Channel ID Enable.                                                                                                                                                                                                                                                       | 0x0     | R/W      |
-|        |                 | 1          | Enables prepending channel ID. When this bit is enabled, FIFO data is prepending 2-bit channel ID on the first prior its 16-bit data.                                                                                                                                         |         |          |
-|        |                 | 0          | FIFO prepending channel ID disables. FIFO_DATA only provides 16-bit signed data for each channel without prepending its channel ID.                                                                                                                                           |         |          |
-| [5:4]  | FIFO_MODE       |            | FIFO Mode.                                                                                                                                                                                                                                                                    | 0x0     | R/W      |
-|        |                 | 00         | FIFO Disable Mode.                                                                                                                                                                                                                                                            |         |          |
-|        |                 | 01         | FIFO Normal Mode.                                                                                                                                                                                                                                                             |         |          |
-|        |                 | 10         | FIFO Stream Mode.                                                                                                                                                                                                                                                             |         |          |
-|        |                 | 11         | FIFO Trigger Mode.                                                                                                                                                                                                                                                            |         |          |
-| 3      | FIFO_EXT_TRIG   |            | FIFO External Trigger. The FIFO external trigger is used to monitor the external activity trigger. When enabled, the FIFO trigger uses the FSYNC input as its activity trigger. When disabled (default), the FIFO trigger monitors the internal activity trigger. This bit is | 0x0     | R/W      |
-|        |                 | 1          | only valid in FIFO trigger mode (FIFO_MODE = 3). Enabled Interrupt. The FIFO monitor external trigger (FSYNC input pin) for an activity trigger in FIFO stream mode.                                                                                                          |         |          |
-|        |                 | 0          | Disabled Interrupt. The FIFO internal trigger from the activity interrupt.                                                                                                                                                                                                    |         |          |
-| [2:1]  | RESERVED        |            | Reserved.                                                                                                                                                                                                                                                                     | 0x0     | R        |
-| 0      | FIFO_SAMPLES[8] |            | FIFO Samples. The FIFO samples are the number of FIFO entries that the FIFO_WATERMARK sets when the FIFO depth is larger or equal to the FIFO_SAMPLES.                                                                                                                        | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| 7 | FIFO_READ_RESET |  | FIFO Read Reset. This is a debug register bit. When set, read point, write point, and read state machine are reset to default value 0x0. | 0x0 | R/W |
+|  |  | 0 | FIFO operates as normal. |  |  |
+|  |  | 1 | FIFO resets read pointer and write pointer. |  |  |
+| 6 | FIFO_CH_ID |  | FIFO Channel ID Enable. | 0x0 | R/W |
+|  |  | 1 | Enables prepending channel ID. When this bit is enabled, FIFO data is prepending 2-bit channel ID on the first prior its 16-bit data. |  |  |
+|  |  | 0 | FIFO prepending channel ID disables. FIFO_DATA only provides 16-bit signed data for each channel without prepending its channel ID. |  |  |
+| [5:4] | FIFO_MODE |  | FIFO Mode. | 0x0 | R/W |
+|  |  | 00 | FIFO Disable Mode. |  |  |
+|  |  | 01 | FIFO Normal Mode. |  |  |
+|  |  | 10 | FIFO Stream Mode. |  |  |
+|  |  | 11 | FIFO Trigger Mode. |  |  |
+| 3 | FIFO_EXT_TRIG |  | FIFO External Trigger. The FIFO external trigger is used to monitor the external activity trigger. When enabled, the FIFO trigger uses the FSYNC input as its activity trigger. When disabled (default), the FIFO trigger monitors the internal activity trigger. This bit is | 0x0 | R/W |
+|  |  | 1 | only valid in FIFO trigger mode (FIFO_MODE = 3). Enabled Interrupt. The FIFO monitor external trigger (FSYNC input pin) for an activity trigger in FIFO stream mode. |  |  |
+|  |  | 0 | Disabled Interrupt. The FIFO internal trigger from the activity interrupt. |  |  |
+| [2:1] | RESERVED |  | Reserved. | 0x0 | R |
+| 0 | FIFO_SAMPLES[8] |  | FIFO Samples. The FIFO samples are the number of FIFO entries that the FIFO_WATERMARK sets when the FIFO depth is larger or equal to the FIFO_SAMPLES. | 0x0 | R/W |
 
 ## REGISTER MAP
 
 ## Table 76. Bit Descriptions for FIFO\_CFG0 (Continued)
 
-| Bits   | Bit Name   | Settings   | Description                                                                                                                                     | Reset   | Access   |
-|--------|------------|------------|-------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-|        |            |            | Note that FIFO_WATERMARK is a clear on read. Once it is set, because the FIFO depth is at or larger than FIFO_SAMPLE, it must be read to clear. |         |          |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+|  |  |  | Note that FIFO_WATERMARK is a clear on read. Once it is set, because the FIFO depth is at or larger than FIFO_SAMPLE, it must be read to clear. |  |  |
 
 ## FIFO CONFIGURATION 1 REGISTER
 
@@ -2811,9 +2811,9 @@ Address: 0x31, Reset: 0x00, Name: FIFO\_CFG1
 
 Table 77. Bit Descriptions for FIFO\_CFG1
 
-| Bits   | Bit Name          | Settings   | Description                                                                                                                                                                                                                                                                                        | Reset   | Access   |
-|--------|-------------------|------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | FIFO_SAMPLES[7:0] |            | FIFO Samples. The FIFO samples are the number of FIFO entries that FIFO_WATERMARK sets when the FIFO depth is larger or equal to the FIFO_SAMPLES. Note that FIFO_WATERMARK is a clear on read. Once it is set, because the FIFO depth is at or larger than FIFO_SAMPLE, it must be read to clear. | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | FIFO_SAMPLES[7:0] |  | FIFO Samples. The FIFO samples are the number of FIFO entries that FIFO_WATERMARK sets when the FIFO depth is larger or equal to the FIFO_SAMPLES. Note that FIFO_WATERMARK is a clear on read. Once it is set, because the FIFO depth is at or larger than FIFO_SAMPLE, it must be read to clear. | 0x0 | R/W |
 
 ## SERIAL PORT CONFIGURATION 0 REGISTER
 
@@ -2823,25 +2823,25 @@ Address: 0x32, Reset: 0x00, Name: SPT\_CFG0
 
 Table 78. Bit Descriptions for SPT\_CFG0
 
-| Bits   | Bit Name        | Settings   | Description                                                                     | Reset   | Access   |
-|--------|-----------------|------------|---------------------------------------------------------------------------------|---------|----------|
-| [7:6]  | SPT_SLOT_WIDTH  |            | Serial Port Slot Width.                                                         | 0x0     | R/W      |
-|        |                 | 00         | 32 BCLKs per Slot.                                                              |         |          |
-|        |                 | 01         | 16 BCLKs per Slot.                                                              |         |          |
-|        |                 | 10         | 24 BCLKs per Slot.                                                              |         |          |
-| 5      | SPT_BCLK_POL    |            | Serial Port Transmit BCLK Polarity.                                             | 0x0     | R/W      |
-|        |                 | 0          | BCLK Normal Polarity.                                                           |         |          |
-|        |                 | 1          | BCLK Inverted Polarity.                                                         |         |          |
-| 4      | SPT_FSYNC_POL   |            | Serial Port FSYNC Polarity.                                                     | 0x0     | R/W      |
-|        |                 | 0          | FSYNC Normal Polarity.                                                          |         |          |
-|        |                 | 1          | FSYNC Inverted Polarity.                                                        |         |          |
-| 3      | SPT_FSYNC_MODE  |            | Serial Port FSYNC Mode                                                          | 0x0     | R/W      |
-|        |                 | 0          | Stereo. 50% duty-cycle frame clock (I 2 S, left justified, or right justified). |         |          |
-|        |                 | 1          | TDM. Frame clock is single bit clock wide pulse.                                |         |          |
-| [2:0]  | SPT_DATA_FORMAT |            | Serial Port Data Format.                                                        | 0x0     | R/W      |
-|        |                 | 000        | Typical I 2 S Mode, Delay by 1.                                                 |         |          |
-|        |                 | 001        | Left Justified, Delay by 0.                                                     |         |          |
-|        |                 | 010        | Delay by 8.                                                                     |         |          |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:6] | SPT_SLOT_WIDTH |  | Serial Port Slot Width. | 0x0 | R/W |
+|  |  | 00 | 32 BCLKs per Slot. |  |  |
+|  |  | 01 | 16 BCLKs per Slot. |  |  |
+|  |  | 10 | 24 BCLKs per Slot. |  |  |
+| 5 | SPT_BCLK_POL |  | Serial Port Transmit BCLK Polarity. | 0x0 | R/W |
+|  |  | 0 | BCLK Normal Polarity. |  |  |
+|  |  | 1 | BCLK Inverted Polarity. |  |  |
+| 4 | SPT_FSYNC_POL |  | Serial Port FSYNC Polarity. | 0x0 | R/W |
+|  |  | 0 | FSYNC Normal Polarity. |  |  |
+|  |  | 1 | FSYNC Inverted Polarity. |  |  |
+| 3 | SPT_FSYNC_MODE |  | Serial Port FSYNC Mode | 0x0 | R/W |
+|  |  | 0 | Stereo. 50% duty-cycle frame clock (I 2 S, left justified, or right justified). |  |  |
+|  |  | 1 | TDM. Frame clock is single bit clock wide pulse. |  |  |
+| [2:0] | SPT_DATA_FORMAT |  | Serial Port Data Format. | 0x0 | R/W |
+|  |  | 000 | Typical I 2 S Mode, Delay by 1. |  |  |
+|  |  | 001 | Left Justified, Delay by 0. |  |  |
+|  |  | 010 | Delay by 8. |  |  |
 
 <!-- image -->
 
@@ -2849,10 +2849,10 @@ Table 78. Bit Descriptions for SPT\_CFG0
 
 ## Table 78. Bit Descriptions for SPT\_CFG0 (Continued)
 
-| Bits   | Bit Name   |   Settings | Description   | Reset   | Access   |
-|--------|------------|------------|---------------|---------|----------|
-|        |            |        011 | Delay by 12.  |         |          |
-|        |            |        100 | Delay by 16.  |         |          |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+|  |  | 011 | Delay by 12. |  |  |
+|  |  | 100 | Delay by 16. |  |  |
 
 ## SERIAL PORT CONFIGURATION 1 REGISTER
 
@@ -2862,16 +2862,16 @@ Address: 0x33, Reset: 0x08, Name: SPT\_CFG1
 
 Table 79. Bit Descriptions for SPT\_CFG1
 
-| Bits   | Bit Name      | Settings   | Description                                                                                                                                                                                                                    | Reset   | Access   |
-|--------|---------------|------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| 7      | SPT_XTRA_SAMP |            | Serial Port Selection for How to Fill Extra Samples.                                                                                                                                                                           | 0x0     | R/W      |
-|        |               | 0          | Serial port outputs fresh data for one FSYNC frame and then sends zeros until the next data is ready.                                                                                                                          |         |          |
-|        |               | 1          | Serial port outputs fresh data for one FSYNC frame and then repeats the same sample until the next data is ready.                                                                                                              |         |          |
-| 6      | SPT_TRI_STATE |            | Serial Port Output, Tristate Enabled.                                                                                                                                                                                          | 0x0     | R/W      |
-|        |               | 0          | Tristate Disabled.                                                                                                                                                                                                             |         |          |
-|        |               | 1          | Tristate Enabled.                                                                                                                                                                                                              |         |          |
-| [5:3]  | SPT_Y_SLOT    |            | Serial Port Time Slot Selection for Y-Axis Data. In I 2 S mode, set to 0/1 for the L/R channel on S OUT0 or 2/3 for the L/R channel on S OUT1 , respectively. In TDM mode, set to 0 to 7 to select the corresponding TDM slot. | 0x1     | R/W      |
-| [2:0]  | SPT_X_SLOT    |            | Serial Port Time Slot Selection for X-Axis Data. In I 2 S mode, set to 0/1 for L/R channel on S OUT0 , or 2/3 for L/R channel on S OUT1 , respectively. In TDM mode, set to 0 to 7 to select the corresponding TDM slot.       | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| 7 | SPT_XTRA_SAMP |  | Serial Port Selection for How to Fill Extra Samples. | 0x0 | R/W |
+|  |  | 0 | Serial port outputs fresh data for one FSYNC frame and then sends zeros until the next data is ready. |  |  |
+|  |  | 1 | Serial port outputs fresh data for one FSYNC frame and then repeats the same sample until the next data is ready. |  |  |
+| 6 | SPT_TRI_STATE |  | Serial Port Output, Tristate Enabled. | 0x0 | R/W |
+|  |  | 0 | Tristate Disabled. |  |  |
+|  |  | 1 | Tristate Enabled. |  |  |
+| [5:3] | SPT_Y_SLOT |  | Serial Port Time Slot Selection for Y-Axis Data. In I 2 S mode, set to 0/1 for the L/R channel on S OUT0 or 2/3 for the L/R channel on S OUT1 , respectively. In TDM mode, set to 0 to 7 to select the corresponding TDM slot. | 0x1 | R/W |
+| [2:0] | SPT_X_SLOT |  | Serial Port Time Slot Selection for X-Axis Data. In I 2 S mode, set to 0/1 for L/R channel on S OUT0 , or 2/3 for L/R channel on S OUT1 , respectively. In TDM mode, set to 0 to 7 to select the corresponding TDM slot. | 0x0 | R/W |
 
 ## SERIAL PORT CONFIGURATION 2 REGISTER
 
@@ -2883,16 +2883,16 @@ Address: 0x34, Reset: 0x1A, Name: SPT\_CFG2
 
 Table 80. Bit Descriptions for SPT\_CFG2
 
-| Bits   | Bit Name      | Settings   | Description                                                                                                                                                                                                                         | Reset   | Access   |
-|--------|---------------|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| 7      | SPT_SOUT_SEL  |            | S OUT Pin Selection for I 2 S/TDM. The S OUT0 or S OUT1 pin selection for I 2 S/TDM output stream. Set to 0 for S OUT0 or 1 for S OUT1 .                                                                                            | 0x0     | R/W      |
-|        |               | 0          | Serial Output on the S OUT0 Pin.                                                                                                                                                                                                    |         |          |
-|        |               | 1          | Serial Output on the S OUT1 Pin.                                                                                                                                                                                                    |         |          |
-| 6      | SPT_DUAL_MODE |            | Dual S OUTx Mode. Dual S OUTx mode for I 2 S/TDM output stream. When enabled, Slot 0 and Slot 1 output on S OUT0 , and Slot 2 and Slot 3 output on S OUT1 .                                                                         | 0x0     | R/W      |
-|        |               | 0          | Standard Operation. Serial audio channels are output on the S OUT0 pin.                                                                                                                                                             |         |          |
-|        |               | 1          | Dual Stereo Operation. In stereo mode, Channel 0 to Channel 1 are output on the S OUT0 pin and Channel 2 to Channel 3 are output on the MCLK pin.                                                                                   |         |          |
-| [5:3]  | SPT_TEMP_SLOT |            | Serial Port Time Slot Selection for Temperature Data. In I 2 S mode, set to 0/1 for the L/R channel on S OUT0 or 2/3 for the L/R channel on S OUT1 , respectively. In TDM mode, set to 0 to 7 to select the corresponding TDM slot. | 0x3     | R/W      |
-| [2:0]  | SPT_Z_SLOT    |            | Serial Port Time Slot Selection for Z-Axis Data. In I 2 S mode, set to 0/1 for the L/R channel on S OUT0 or 2/3 for the L/R channel on S OUT1 , respectively. In TDM mode, set to 0 to 7 to select the corresponding TDM slot.      | 0x2     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| 7 | SPT_SOUT_SEL |  | S OUT Pin Selection for I 2 S/TDM. The S OUT0 or S OUT1 pin selection for I 2 S/TDM output stream. Set to 0 for S OUT0 or 1 for S OUT1 . | 0x0 | R/W |
+|  |  | 0 | Serial Output on the S OUT0 Pin. |  |  |
+|  |  | 1 | Serial Output on the S OUT1 Pin. |  |  |
+| 6 | SPT_DUAL_MODE |  | Dual S OUTx Mode. Dual S OUTx mode for I 2 S/TDM output stream. When enabled, Slot 0 and Slot 1 output on S OUT0 , and Slot 2 and Slot 3 output on S OUT1 . | 0x0 | R/W |
+|  |  | 0 | Standard Operation. Serial audio channels are output on the S OUT0 pin. |  |  |
+|  |  | 1 | Dual Stereo Operation. In stereo mode, Channel 0 to Channel 1 are output on the S OUT0 pin and Channel 2 to Channel 3 are output on the MCLK pin. |  |  |
+| [5:3] | SPT_TEMP_SLOT |  | Serial Port Time Slot Selection for Temperature Data. In I 2 S mode, set to 0/1 for the L/R channel on S OUT0 or 2/3 for the L/R channel on S OUT1 , respectively. In TDM mode, set to 0 to 7 to select the corresponding TDM slot. | 0x3 | R/W |
+| [2:0] | SPT_Z_SLOT |  | Serial Port Time Slot Selection for Z-Axis Data. In I 2 S mode, set to 0/1 for the L/R channel on S OUT0 or 2/3 for the L/R channel on S OUT1 , respectively. In TDM mode, set to 0 to 7 to select the corresponding TDM slot. | 0x2 | R/W |
 
 ## SYNC AND SERIAL PORT CONFIGURATION REGISTER
 
@@ -2902,31 +2902,31 @@ Address: 0x35, Reset: 0x00, Name: SYNC\_CFG
 
 Table 81. Bit Descriptions for SYNC\_CFG
 
-| Bits   | Bit Name   | Settings   | Description                                                                                                   | Reset   | Access   |
-|--------|------------|------------|---------------------------------------------------------------------------------------------------------------|---------|----------|
-| 7      | RESERVED   |            | Reserved.                                                                                                     | 0x0     | R        |
-| 6      | SYNC_SRC   | 0          | SYNC Source. Sync source signal.                                                                              | 0x0     | R/W      |
-|        |            |            | Use FSYNC pin as sync signal.                                                                                 |         |          |
-|        |            | 1          | Use INT1 pin as sync signal.                                                                                  |         |          |
-| [5:4]  | SYNC_MODE  |            | SYNC Mode.                                                                                                    | 0x0     | R/W      |
-|        |            | 00         | No External Synchronization of DSM Path.                                                                      |         |          |
-|        |            | 01         | Synchronizes DSM path operation and ODR to the external synchronization signal.                               |         |          |
-|        |            | 10         | Interpolation mode provides interpolated output of the DSM path based on the external synchronization signal. |         |          |
-| [3:2]  | BCLK_SRC   |            | BCLK Source.                                                                                                  | 0x0     | R/W      |
-|        |            | 00         | External (Default).                                                                                           |         |          |
-|        |            | 01         | Internal 1024 kHz.                                                                                            |         |          |
-|        |            | 10         | Internal 512 kHz.                                                                                             |         |          |
-| [1:0]  | FSYNC_SRC  |            | FSYNC Source.                                                                                                 | 0x0     | R/W      |
-|        |            | 00         | External (Default).                                                                                           |         |          |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| 7 | RESERVED |  | Reserved. | 0x0 | R |
+| 6 | SYNC_SRC | 0 | SYNC Source. Sync source signal. | 0x0 | R/W |
+|  |  |  | Use FSYNC pin as sync signal. |  |  |
+|  |  | 1 | Use INT1 pin as sync signal. |  |  |
+| [5:4] | SYNC_MODE |  | SYNC Mode. | 0x0 | R/W |
+|  |  | 00 | No External Synchronization of DSM Path. |  |  |
+|  |  | 01 | Synchronizes DSM path operation and ODR to the external synchronization signal. |  |  |
+|  |  | 10 | Interpolation mode provides interpolated output of the DSM path based on the external synchronization signal. |  |  |
+| [3:2] | BCLK_SRC |  | BCLK Source. | 0x0 | R/W |
+|  |  | 00 | External (Default). |  |  |
+|  |  | 01 | Internal 1024 kHz. |  |  |
+|  |  | 10 | Internal 512 kHz. |  |  |
+| [1:0] | FSYNC_SRC |  | FSYNC Source. | 0x0 | R/W |
+|  |  | 00 | External (Default). |  |  |
 
 ## REGISTER MAP
 
 ## Table 81. Bit Descriptions for SYNC\_CFG (Continued)
 
-| Bits   | Bit Name   |   Settings | Description      | Reset   | Access   |
-|--------|------------|------------|------------------|---------|----------|
-|        |            |         01 | Internal 16 kHz. |         |          |
-|        |            |         10 | Internal 32 kHz. |         |          |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+|  |  | 01 | Internal 16 kHz. |  |  |
+|  |  | 10 | Internal 32 kHz. |  |  |
 
 ## PDM CONFIGURATION REGISTER
 
@@ -2936,12 +2936,12 @@ Address: 0x36, Reset: 0x00, Name: PDM\_CFG
 
 Table 82. Bit Descriptions for PDM\_CFG
 
-| Bits   | Bit Name        | Settings   | Description                                                                                    | Reset   | Access   |
-|--------|-----------------|------------|------------------------------------------------------------------------------------------------|---------|----------|
-| [7:6]  | PDM_FSYNC_SLOTB |            | PDM Channel Select. 2'b00: empty (zero). 2'b01: Channel X. 2'b10: Channel Y. 2'b11: Channel Z. | 0x0     | R/W      |
-| [5:4]  | PDM_FSYNC_SLOTA |            | PDM Channel Select. 2'b00: empty (zero). 2'b01: Channel X. 2'b10: Channel Y. 2'b11: Channel Z  | 0x0     | R/W      |
-| [3:2]  | PDM_SOUT0_SLOTB |            | PDM Channel Select. 2'b00: empty (zero). 2'b01: Channel X. 2'b10: Channel Y. 2'b11: Channel Z. | 0x0     | R/W      |
-| [1:0]  | PDM_SOUT0_SLOTA |            | PDM Channel Select. 2'b00: empty (zero). 2'b01: Channel X. 2'b10: Channel Y. 2'b11: Channel Z. | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:6] | PDM_FSYNC_SLOTB |  | PDM Channel Select. 2'b00: empty (zero). 2'b01: Channel X. 2'b10: Channel Y. 2'b11: Channel Z. | 0x0 | R/W |
+| [5:4] | PDM_FSYNC_SLOTA |  | PDM Channel Select. 2'b00: empty (zero). 2'b01: Channel X. 2'b10: Channel Y. 2'b11: Channel Z | 0x0 | R/W |
+| [3:2] | PDM_SOUT0_SLOTB |  | PDM Channel Select. 2'b00: empty (zero). 2'b01: Channel X. 2'b10: Channel Y. 2'b11: Channel Z. | 0x0 | R/W |
+| [1:0] | PDM_SOUT0_SLOTA |  | PDM Channel Select. 2'b00: empty (zero). 2'b01: Channel X. 2'b10: Channel Y. 2'b11: Channel Z. | 0x0 | R/W |
 
 ## ACTIVITY, INACTIVITY, AND PDM CONTROL REGISTER
 
@@ -2951,36 +2951,36 @@ Address: 0x37, Reset: 0x00, Name: ACT\_INACT\_CTL
 
 Table 83. Bit Descriptions for ACT\_INACT\_CTL
 
-| Bits   | Bit Name      | Settings   | Description                                                                                                                           | Reset   | Access   |
-|--------|---------------|------------|---------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| 7      | PDM_POL       |            | PDM Polarity. When set to 0, 0 corresponds to positive full scale and 1 corresponds to negative full scale. Set to 1 to invert.       | 0x0     | R/W      |
-|        |               | 0          | PDM Normal Polarity.                                                                                                                  |         |          |
-|        |               | 1          | PDM Inverted Polarity.                                                                                                                |         |          |
-| 6      | ACT_INACT_HPF |            | Activity and Inactivity High-Pass Filter Enable.                                                                                      | 0x0     | R/W      |
-|        |               | 0          | Disable. Unfiltered SAR data enters the activity and inactivity detectors.                                                            |         |          |
-|        |               | 1          | Enable. SAR data passes through the high-pass filter per the FILTER register prior to entering the activity and inactivity detectors. |         |          |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| 7 | PDM_POL |  | PDM Polarity. When set to 0, 0 corresponds to positive full scale and 1 corresponds to negative full scale. Set to 1 to invert. | 0x0 | R/W |
+|  |  | 0 | PDM Normal Polarity. |  |  |
+|  |  | 1 | PDM Inverted Polarity. |  |  |
+| 6 | ACT_INACT_HPF |  | Activity and Inactivity High-Pass Filter Enable. | 0x0 | R/W |
+|  |  | 0 | Disable. Unfiltered SAR data enters the activity and inactivity detectors. |  |  |
+|  |  | 1 | Enable. SAR data passes through the high-pass filter per the FILTER register prior to entering the activity and inactivity detectors. |  |  |
 
 ## REGISTER MAP
 
 ## Table 83. Bit Descriptions for ACT\_INACT\_CTL (Continued)
 
-| Bits   | Bit Name   | Settings   | Description                                                                                                                                                                                                                                       | Reset   | Access   |
-|--------|------------|------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [5:4]  | LINKLOOP   |            | Link Loop. Enable and configuration settings for linking or looping detection modes as well as host microcontroller interrupt handling.                                                                                                           | 0x0     | R/W      |
-|        |            | 00         | Default. Activity and inactivity detectors operate independently. Each detector requires its interrupt to be cleared before a new detection may occur.                                                                                            |         |          |
-|        |            | 01         | Linked. Activity and inactivity detectors are linked sequentially. Each detector requires the other detector's interrupt to be cleared before a new detection may occur. Both detectors must be enabled via ACT_EN and INACT_EN to use this mode. |         |          |
-|        |            | 10         | Default 2. Activity and inactivity detectors operate independently. Each requires its interrupt to be cleared before a new detection may occur.                                                                                                   |         |          |
-|        |            | 11         | Looped. Activity and inactivity detectors are linked sequentially. Interrupts are generated but do not need to be cleared before a new detection may occur. Both detectors must be enabled via ACT_EN and INACT_EN to use this mode.              |         |          |
-| [3:2]  | INACT_EN   |            | Inactivity Enable. Referenced or absolute (default) inactivity mode enable.                                                                                                                                                                       | 0x0     | R/W      |
-|        |            | 00         | No inactivity detection enabled.                                                                                                                                                                                                                  |         |          |
-|        |            | 01         | Inactivity enabled.                                                                                                                                                                                                                               |         |          |
-|        |            | 10         | No inactivity detection enabled (same as 00).                                                                                                                                                                                                     |         |          |
-|        |            | 11         | Referenced inactivity enabled.                                                                                                                                                                                                                    |         |          |
-| [1:0]  | ACT_EN     |            | Activity Enable. This register bit enables the activity block feature. When disable, the activity block is disable, and there is no clock provided to the block.                                                                                  | 0x0     | R/W      |
-|        |            | 00         | No activity detection.                                                                                                                                                                                                                            |         |          |
-|        |            | 01         | Activity enabled.                                                                                                                                                                                                                                 |         |          |
-|        |            | 10         | No activity detection (same as 00).                                                                                                                                                                                                               |         |          |
-|        |            | 11         | Referenced activity enabled.                                                                                                                                                                                                                      |         |          |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [5:4] | LINKLOOP |  | Link Loop. Enable and configuration settings for linking or looping detection modes as well as host microcontroller interrupt handling. | 0x0 | R/W |
+|  |  | 00 | Default. Activity and inactivity detectors operate independently. Each detector requires its interrupt to be cleared before a new detection may occur. |  |  |
+|  |  | 01 | Linked. Activity and inactivity detectors are linked sequentially. Each detector requires the other detector's interrupt to be cleared before a new detection may occur. Both detectors must be enabled via ACT_EN and INACT_EN to use this mode. |  |  |
+|  |  | 10 | Default 2. Activity and inactivity detectors operate independently. Each requires its interrupt to be cleared before a new detection may occur. |  |  |
+|  |  | 11 | Looped. Activity and inactivity detectors are linked sequentially. Interrupts are generated but do not need to be cleared before a new detection may occur. Both detectors must be enabled via ACT_EN and INACT_EN to use this mode. |  |  |
+| [3:2] | INACT_EN |  | Inactivity Enable. Referenced or absolute (default) inactivity mode enable. | 0x0 | R/W |
+|  |  | 00 | No inactivity detection enabled. |  |  |
+|  |  | 01 | Inactivity enabled. |  |  |
+|  |  | 10 | No inactivity detection enabled (same as 00). |  |  |
+|  |  | 11 | Referenced inactivity enabled. |  |  |
+| [1:0] | ACT_EN |  | Activity Enable. This register bit enables the activity block feature. When disable, the activity block is disable, and there is no clock provided to the block. | 0x0 | R/W |
+|  |  | 00 | No activity detection. |  |  |
+|  |  | 01 | Activity enabled. |  |  |
+|  |  | 10 | No activity detection (same as 00). |  |  |
+|  |  | 11 | Referenced activity enabled. |  |  |
 
 ## ACTIVITY AND INACTIVITY AND SELF TEST CONTROL REGISTER
 
@@ -2990,33 +2990,33 @@ Address: 0x38, Reset: 0x00, Name: SNSR\_AXIS\_EN
 
 ## Table 84. Bit Descriptions for SNSR\_AXIS\_EN
 
-| Bits   | Bit Name   | Settings   | Description                                                                                                  | Reset   | Access   |
-|--------|------------|------------|--------------------------------------------------------------------------------------------------------------|---------|----------|
-| 7      | ST_MODE    |            | Self Test Mode. This bit configures the part in self test mode.                                              | 0x0     | R/W      |
-|        |            | 0          | Disables ST_MODE feature.                                                                                    |         |          |
-|        |            | 1          | Enables ST_MODE feature.                                                                                     |         |          |
-| 6      | ST_FORCE   |            | Self Test Force Control Bit. Enables an electrostatic force applied to the mechanical                        | 0x0     | R/W      |
-|        |            |            | sensor; therefore, it induces a change in the output.                                                        |         |          |
-|        |            | 0          | Disables ST_FORCE feature.                                                                                   |         |          |
-|        |            | 1          | Enables ST_FORCE feature.                                                                                    |         |          |
-| 5      | ST_DIR     |            | Self Test Directional Bit. Flip the direction of the self test force being applied to the mechanical sensor. | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| 7 | ST_MODE |  | Self Test Mode. This bit configures the part in self test mode. | 0x0 | R/W |
+|  |  | 0 | Disables ST_MODE feature. |  |  |
+|  |  | 1 | Enables ST_MODE feature. |  |  |
+| 6 | ST_FORCE |  | Self Test Force Control Bit. Enables an electrostatic force applied to the mechanical | 0x0 | R/W |
+|  |  |  | sensor; therefore, it induces a change in the output. |  |  |
+|  |  | 0 | Disables ST_FORCE feature. |  |  |
+|  |  | 1 | Enables ST_FORCE feature. |  |  |
+| 5 | ST_DIR |  | Self Test Directional Bit. Flip the direction of the self test force being applied to the mechanical sensor. | 0x0 | R/W |
 
 ## REGISTER MAP
 
 Table 84. Bit Descriptions for SNSR\_AXIS\_EN (Continued)
 
-| Bits   | Bit Name          | Settings   | Description                                      | Reset   | Access   |
-|--------|-------------------|------------|--------------------------------------------------|---------|----------|
-|        |                   | 0 1        | Disables ST_DIR feature. Enables ST_DIR feature. |         |          |
-| [4:3]  | RESERVED          |            | Reserved.                                        | 0x0     | R        |
-| [2:0]  | ACT_INACT_AXIS_EN |            | Activity and Inactivity Axis Enabled.            | 0x0     | R/W      |
-| [2:0]  |                   | 000        | No axes enabled.                                 |         |          |
-| [2:0]  |                   | 010        | Y axis enabled.                                  |         |          |
-| [2:0]  |                   | 100        | Z axis enabled.                                  |         |          |
-| [2:0]  |                   | 011        | X and Y axes enabled.                            |         |          |
-| [2:0]  |                   | 101        | X and Z axes enabled.                            |         |          |
-| [2:0]  |                   | 110        | Y and Z axes enabled.                            |         |          |
-| [2:0]  |                   | 111        | X, Y, and Z axes enabled.                        |         |          |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+|  |  | 0 1 | Disables ST_DIR feature. Enables ST_DIR feature. |  |  |
+| [4:3] | RESERVED |  | Reserved. | 0x0 | R |
+| [2:0] | ACT_INACT_AXIS_EN |  | Activity and Inactivity Axis Enabled. | 0x0 | R/W |
+| [2:0] |  | 000 | No axes enabled. |  |  |
+| [2:0] |  | 010 | Y axis enabled. |  |  |
+| [2:0] |  | 100 | Z axis enabled. |  |  |
+| [2:0] |  | 011 | X and Y axes enabled. |  |  |
+| [2:0] |  | 101 | X and Z axes enabled. |  |  |
+| [2:0] |  | 110 | Y and Z axes enabled. |  |  |
+| [2:0] |  | 111 | X, Y, and Z axes enabled. |  |  |
 
 ## ACTIVITY THRESHOLD (HIGH BYTE) REGISTER
 
@@ -3026,10 +3026,10 @@ Address: 0x39, Reset: 0x00, Name: THRESH\_ACT\_H
 
 Table 85. Bit Descriptions for THRESH\_ACT\_H
 
-| Bits   | Bit Name         | Settings   | Description                                                                                                                                                                                                                                                                                                                                                                                    | Reset   | Access   |
-|--------|------------------|------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:3]  | RESERVED         |            | Reserved.                                                                                                                                                                                                                                                                                                                                                                                      | 0x0     | R        |
-| [2:0]  | THRESH_ACT[10:8] |            | Threshold Act Value. Activity threshold value. To detect activity, the ADXL382 compares the absolute value of the 12-bit (signed) SAR acceleration data with the 11-bit (unsigned) THRESH_ACT value. THRESH_ACT is set in SAR codes; the value in g depends on the measurement range setting that is selected. The 12-bit (signed) SAR is multiplied by 16 to compare (shift left toward MSB). | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:3] | RESERVED |  | Reserved. | 0x0 | R |
+| [2:0] | THRESH_ACT[10:8] |  | Threshold Act Value. Activity threshold value. To detect activity, the ADXL382 compares the absolute value of the 12-bit (signed) SAR acceleration data with the 11-bit (unsigned) THRESH_ACT value. THRESH_ACT is set in SAR codes; the value in g depends on the measurement range setting that is selected. The 12-bit (signed) SAR is multiplied by 16 to compare (shift left toward MSB). | 0x0 | R/W |
 
 ## ACTIVITY THRESHOLD (LOW BYTE) REGISTER
 
@@ -3039,9 +3039,9 @@ Address: 0x3A, Reset: 0x00, Name: THRESH\_ACT\_L
 
 Table 86. Bit Descriptions for THRESH\_ACT\_L
 
-| Bits   | Bit Name        | Settings   | Description                                                                                                                                                                                                                                                                                                                                                                                    | Reset   | Access   |
-|--------|-----------------|------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | THRESH_ACT[7:0] |            | Threshold Act Value. Activity threshold value. To detect activity, the ADXL382 compares the absolute value of the 12-bit (signed) SAR acceleration data with the 11-bit (unsigned) THRESH_ACT value. THRESH_ACT is set in SAR codes; the value in g depends on the measurement range setting that is selected. The 12-bit (signed) SAR is multiplied by 16 to compare (shift left toward MSB). | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | THRESH_ACT[7:0] |  | Threshold Act Value. Activity threshold value. To detect activity, the ADXL382 compares the absolute value of the 12-bit (signed) SAR acceleration data with the 11-bit (unsigned) THRESH_ACT value. THRESH_ACT is set in SAR codes; the value in g depends on the measurement range setting that is selected. The 12-bit (signed) SAR is multiplied by 16 to compare (shift left toward MSB). | 0x0 | R/W |
 
 ## REGISTER MAP
 
@@ -3053,9 +3053,9 @@ Address: 0x3B, Reset: 0x00, Name: TIME\_ACT\_H
 
 Table 87. Bit Descriptions for TIME\_ACT\_H
 
-| Bits   | Bit Name        | Settings   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                        | Reset   | Access   |
-|--------|-----------------|------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | TIME_ACT[23:16] |            | TIME_ACT Bit. Required activity time. The 24-bit activity timer implements a robust activity detection that minimizes false positive motion triggers. When the timer is used (TIME_ACT > 0), only sustained motion can trigger activity detection. The value in this register sets the amount of time that at least one axis must be greater than the activity threshold (set by THRESH_ACT) for an activity event to be detected. 1 LSB = 500 µs. | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | TIME_ACT[23:16] |  | TIME_ACT Bit. Required activity time. The 24-bit activity timer implements a robust activity detection that minimizes false positive motion triggers. When the timer is used (TIME_ACT > 0), only sustained motion can trigger activity detection. The value in this register sets the amount of time that at least one axis must be greater than the activity threshold (set by THRESH_ACT) for an activity event to be detected. 1 LSB = 500 µs. | 0x0 | R/W |
 
 ## TIMED ACTIVITY (MID BYTE, BITS[15:7]) REGISTER
 
@@ -3065,9 +3065,9 @@ Address: 0x3C, Reset: 0x00, Name: TIME\_ACT\_M
 
 Table 88. Bit Descriptions for TIME\_ACT\_M
 
-| Bits   | Bit Name       | Settings   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                        | Reset   | Access   |
-|--------|----------------|------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | TIME_ACT[15:8] |            | TIME_ACT Bit. Required activity time. The 24-bit activity timer implements a robust activity detection that minimizes false positive motion triggers. When the timer is used (TIME_ACT > 0), only sustained motion can trigger activity detection. The value in this register sets the amount of time that at least one axis must be greater than the activity threshold (set by THRESH_ACT) for an activity event to be detected. 1 LSB = 500 µs. | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | TIME_ACT[15:8] |  | TIME_ACT Bit. Required activity time. The 24-bit activity timer implements a robust activity detection that minimizes false positive motion triggers. When the timer is used (TIME_ACT > 0), only sustained motion can trigger activity detection. The value in this register sets the amount of time that at least one axis must be greater than the activity threshold (set by THRESH_ACT) for an activity event to be detected. 1 LSB = 500 µs. | 0x0 | R/W |
 
 ## TIMED ACTIVITY (LOW BYTE, BITS[7:0]) REGISTER
 
@@ -3077,9 +3077,9 @@ Address: 0x3D, Reset: 0x00, Name: TIME\_ACT\_L
 
 Table 89. Bit Descriptions for TIME\_ACT\_L
 
-| Bits   | Bit Name      | Settings   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                        | Reset   | Access   |
-|--------|---------------|------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | TIME_ACT[7:0] |            | TIME_ACT Bit. Required activity time. The 24-bit activity timer implements a robust activity detection that minimizes false positive motion triggers. When the timer is used (TIME_ACT > 0), only sustained motion can trigger activity detection. The value in this register sets the amount of time that at least one axis must be greater than the activity threshold (set by THRESH_ACT) for an activity event to be detected. 1 LSB = 500 µs. | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | TIME_ACT[7:0] |  | TIME_ACT Bit. Required activity time. The 24-bit activity timer implements a robust activity detection that minimizes false positive motion triggers. When the timer is used (TIME_ACT > 0), only sustained motion can trigger activity detection. The value in this register sets the amount of time that at least one axis must be greater than the activity threshold (set by THRESH_ACT) for an activity event to be detected. 1 LSB = 500 µs. | 0x0 | R/W |
 
 ## REGISTER MAP
 
@@ -3091,10 +3091,10 @@ Address: 0x3E, Reset: 0x00, Name: THRESH\_INACT\_H
 
 Table 90. Bit Descriptions for THRESH\_INACT\_H
 
-| Bits   | Bit Name           | Settings   | Description                                                                                                                                                                                                                                                                                                                                                                                                   | Reset   | Access   |
-|--------|--------------------|------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:3]  | RESERVED           |            | Reserved.                                                                                                                                                                                                                                                                                                                                                                                                     | 0x0     | R        |
-| [2:0]  | THRESH_INACT[10:8] |            | Threshold Inactivity Value. Inactivity threshold value. To detect inactivity, the ADXL382 compares the absolute value of the 12-bit (signed) SAR acceleration data with the 11-bit (unsigned) THRESH_INACT value. THRESH_INACT is set in SAR codes; the value in g depends on the measurement range setting that is selected. The 12-bit (signed) SAR is multiplied by 16 to compare (shift left toward MSB). | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:3] | RESERVED |  | Reserved. | 0x0 | R |
+| [2:0] | THRESH_INACT[10:8] |  | Threshold Inactivity Value. Inactivity threshold value. To detect inactivity, the ADXL382 compares the absolute value of the 12-bit (signed) SAR acceleration data with the 11-bit (unsigned) THRESH_INACT value. THRESH_INACT is set in SAR codes; the value in g depends on the measurement range setting that is selected. The 12-bit (signed) SAR is multiplied by 16 to compare (shift left toward MSB). | 0x0 | R/W |
 
 ## INACTIVITY THRESHOLD (LOW BYTE) REGISTER
 
@@ -3104,9 +3104,9 @@ Address: 0x3F, Reset: 0x00, Name: THRESH\_INACT\_L
 
 Table 91. Bit Descriptions for THRESH\_INACT\_L
 
-| Bits   | Bit Name          | Settings   | Description                                                                                                                                                                                                                                                                                                                                                                                                   | Reset   | Access   |
-|--------|-------------------|------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | THRESH_INACT[7:0] |            | Threshold Inactivity Value. Inactivity threshold value. To detect inactivity, the ADXL382 compares the absolute value of the 12-bit (signed) SAR acceleration data with the 11-bit (unsigned) THRESH_INACT value. THRESH_INACT is set in SAR codes; the value in g depends on the measurement range setting that is selected. The 12-bit (signed) SAR is multiplied by 16 to compare (shift left toward MSB). | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | THRESH_INACT[7:0] |  | Threshold Inactivity Value. Inactivity threshold value. To detect inactivity, the ADXL382 compares the absolute value of the 12-bit (signed) SAR acceleration data with the 11-bit (unsigned) THRESH_INACT value. THRESH_INACT is set in SAR codes; the value in g depends on the measurement range setting that is selected. The 12-bit (signed) SAR is multiplied by 16 to compare (shift left toward MSB). | 0x0 | R/W |
 
 ## TIMED INACTIVITY (HIGH BYTE, BITS[23:16]) REGISTER
 
@@ -3114,9 +3114,9 @@ Address: 0x40, Reset: 0x00, Name: TIME\_INACT\_H
 
 Table 92. Bit Descriptions for TIME\_INACT\_H
 
-| Bits   | Bit Name          | Settings   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                           | Reset   | Access   |
-|--------|-------------------|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | TIME_INACT[23:16] |            | TIME_INACT Bit. Required inactivity time. The 24-bit activity timer implements a robust activity detection that minimizes false positive motion triggers. When the timer is used (TIME_INACT > 0), only sustained motion can trigger inactivity detection. The value in this register sets the amount of time that all axes must be lower than the inactivity threshold (set by THRESH_INACT) for an inactivity event to be detected. 1 LSB = 500 µs. | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | TIME_INACT[23:16] |  | TIME_INACT Bit. Required inactivity time. The 24-bit activity timer implements a robust activity detection that minimizes false positive motion triggers. When the timer is used (TIME_INACT > 0), only sustained motion can trigger inactivity detection. The value in this register sets the amount of time that all axes must be lower than the inactivity threshold (set by THRESH_INACT) for an inactivity event to be detected. 1 LSB = 500 µs. | 0x0 | R/W |
 
 <!-- image -->
 
@@ -3130,9 +3130,9 @@ Address: 0x41, Reset: 0x00, Name: TIME\_INACT\_M
 
 Table 93. Bit Descriptions for TIME\_INACT\_M
 
-| Bits   | Bit Name         | Settings   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                           | Reset   | Access   |
-|--------|------------------|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | TIME_INACT[15:8] |            | TIME_INACT Bit. Required inactivity time. The 24-bit activity timer implements a robust activity detection that minimizes false positive motion triggers. When the timer is used (TIME_INACT > 0), only sustained motion can trigger inactivity detection. The value in this register sets the amount of time that all axes must be lower than the inactivity threshold (set by THRESH_INACT) for an inactivity event to be detected. 1 LSB = 500 µs. | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | TIME_INACT[15:8] |  | TIME_INACT Bit. Required inactivity time. The 24-bit activity timer implements a robust activity detection that minimizes false positive motion triggers. When the timer is used (TIME_INACT > 0), only sustained motion can trigger inactivity detection. The value in this register sets the amount of time that all axes must be lower than the inactivity threshold (set by THRESH_INACT) for an inactivity event to be detected. 1 LSB = 500 µs. | 0x0 | R/W |
 
 ## TIMED INACTIVITY (LOW BYTE, BITS[7:0]) REGISTER
 
@@ -3142,9 +3142,9 @@ Address: 0x42, Reset: 0x00, Name: TIME\_INACT\_L
 
 ## Table 94. Bit Descriptions for TIME\_INACT\_L
 
-| Bits   | Bit Name        | Settings   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                           | Reset   | Access   |
-|--------|-----------------|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | TIME_INACT[7:0] |            | TIME_INACT Bit. Required inactivity time. The 24-bit activity timer implements a robust activity detection that minimizes false positive motion triggers. When the timer is used (TIME_INACT > 0), only sustained motion can trigger inactivity detection. The value in this register sets the amount of time that all axes must be lower than the inactivity threshold (set by THRESH_INACT) for an inactivity event to be detected. 1 LSB = 500 µs. | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | TIME_INACT[7:0] |  | TIME_INACT Bit. Required inactivity time. The 24-bit activity timer implements a robust activity detection that minimizes false positive motion triggers. When the timer is used (TIME_INACT > 0), only sustained motion can trigger inactivity detection. The value in this register sets the amount of time that all axes must be lower than the inactivity threshold (set by THRESH_INACT) for an inactivity event to be detected. 1 LSB = 500 µs. | 0x0 | R/W |
 
 ## TAP THRESHOLD REGISTER
 
@@ -3154,9 +3154,9 @@ Address: 0x43, Reset: 0x00, Name: TAP\_THRESH
 
 Table 95. Bit Descriptions for TAP\_THRESH
 
-| Bits   | Bit Name            | Settings   | Description                                                                                                                                                                                                                                                                                                                                                                                                    | Reset   | Access   |
-|--------|---------------------|------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | TAP_THRESH_PRESCALE |            | TAP Threshold Prescale Register. This register is eight bits and holds the threshold value for tap interrupts. The data format is unsigned; therefore, the magnitude of the tap event is compared with the value in TAP_THRESH for normal tap detection. The scale factor is 500 m g /LSB with a maximum value of 2 times the range value in gravity. A value of 0 disables both tap and double tap detection. | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | TAP_THRESH_PRESCALE |  | TAP Threshold Prescale Register. This register is eight bits and holds the threshold value for tap interrupts. The data format is unsigned; therefore, the magnitude of the tap event is compared with the value in TAP_THRESH for normal tap detection. The scale factor is 500 m g /LSB with a maximum value of 2 times the range value in gravity. A value of 0 disables both tap and double tap detection. | 0x0 | R/W |
 
 ## REGISTER MAP
 
@@ -3168,9 +3168,9 @@ Address: 0x44, Reset: 0x00, Name: TAP\_DUR
 
 Table 96. Bit Descriptions for TAP\_DUR
 
-| Bits   | Bit Name   | Settings   | Description                                                                                                                                                                                                                         | Reset   | Access   |
-|--------|------------|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | TAP_DUR    |            | TAP_DUR Value. The TAP_DUR register is eight bits and contains an unsigned time value representing the maximum time that an event must be above the TAP_THRESH threshold to qualify as a tap event. The scale factor is 625 µs/LSB. | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | TAP_DUR |  | TAP_DUR Value. The TAP_DUR register is eight bits and contains an unsigned time value representing the maximum time that an event must be above the TAP_THRESH threshold to qualify as a tap event. The scale factor is 625 µs/LSB. | 0x0 | R/W |
 
 ## TAP LATENCY WAIT TIME REGISTER
 
@@ -3180,9 +3180,9 @@ Address: 0x45, Reset: 0x00, Name: TAP\_LATENT
 
 ## Table 97. Bit Descriptions for TAP\_LATENT
 
-| Bits   | Bit Name   | Settings   | Description                                                                                                                                                                                                                                                                                                                                                       | Reset   | Access   |
-|--------|------------|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | TAP_LATENT |            | TAP Latent Bit. The TAP_LATENT register is eight bits and contains an unsigned time value representing the wait time from the detection of a tap event to the start of the time window (defined by the window register) during which a possible second tap event can be detected. The scale factor is 1.25 ms/LSB. A value of 0 disables the double tap function. | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | TAP_LATENT |  | TAP Latent Bit. The TAP_LATENT register is eight bits and contains an unsigned time value representing the wait time from the detection of a tap event to the start of the time window (defined by the window register) during which a possible second tap event can be detected. The scale factor is 1.25 ms/LSB. A value of 0 disables the double tap function. | 0x0 | R/W |
 
 ## TAP WINDOW REGISTER
 
@@ -3192,9 +3192,9 @@ Address: 0x46, Reset: 0x00, Name: TAP\_WINDOW
 
 ## Table 98. Bit Descriptions for TAP\_WINDOW
 
-| Bits   | Bit Name   | Settings   | Description                                                                                                                                                                                                                                                                                                                                | Reset   | Access   |
-|--------|------------|------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | TAP_WINDOW |            | TAP Window. The TAP_WINDOW register is eight bits and contains an unsigned time value representing the amount of time after the expiration of the latency time (determined by the latent register) during which a second valid second tap (double tap) must be occur to be considered a valid double tap. The scale factor is 1.25 ms/LSB. | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | TAP_WINDOW |  | TAP Window. The TAP_WINDOW register is eight bits and contains an unsigned time value representing the amount of time after the expiration of the latency time (determined by the latent register) during which a second valid second tap (double tap) must be occur to be considered a valid double tap. The scale factor is 1.25 ms/LSB. | 0x0 | R/W |
 
 ## REGISTER MAP
 
@@ -3206,16 +3206,16 @@ Address: 0x47, Reset: 0x00, Name: TAP\_CFG
 
 Table 99. Bit Descriptions for TAP\_CFG
 
-| Bits   | Bit Name      | Settings   | Description                                                              | Reset   | Access   |
-|--------|---------------|------------|--------------------------------------------------------------------------|---------|----------|
-| [7:3]  | RESERVED      |            | Reserved.                                                                | 0x0     | R        |
-| 2      | TRIPLE_TAP_EN |            | Triple TAP Enable Bit.                                                   | 0x0     | R/W      |
-|        |               | 0          | Disable Tap Enable.                                                      |         |          |
-|        |               | 1          | Enable Triple Tap Feature.                                               |         |          |
-| [1:0]  | TAP_AXIS      |            | TAP Axis Configuration. Selects which axis to look at for tap detection. | 0x0     | R/W      |
-|        |               | 00         | X Axis.                                                                  |         |          |
-|        |               | 01         | Y Axis.                                                                  |         |          |
-|        |               | 10         | Z Axis.                                                                  |         |          |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:3] | RESERVED |  | Reserved. | 0x0 | R |
+| 2 | TRIPLE_TAP_EN |  | Triple TAP Enable Bit. | 0x0 | R/W |
+|  |  | 0 | Disable Tap Enable. |  |  |
+|  |  | 1 | Enable Triple Tap Feature. |  |  |
+| [1:0] | TAP_AXIS |  | TAP Axis Configuration. Selects which axis to look at for tap detection. | 0x0 | R/W |
+|  |  | 00 | X Axis. |  |  |
+|  |  | 01 | Y Axis. |  |  |
+|  |  | 10 | Z Axis. |  |  |
 
 ## REGISTER MAP
 
@@ -3225,17 +3225,17 @@ Address: 0x48, Reset: 0x00, Name: OR\_CFG
 
 Table 100. Bit Descriptions for OR\_CFG
 
-| Bits   | Bit Name          | Settings   | Description                                                                                                                 | Reset   | Access   |
-|--------|-------------------|------------|-----------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:5]  | RESERVED          |            | Reserved.                                                                                                                   | 0x0     | R        |
-| 4      | DIS_UV_DET        |            | Turns off undervoltage detector circuit that flags during prebrownout events. The default value is 0 (UV detector enabled). | 0x0     | R/W      |
-|        |                   | 0          | UV Detect Normal Mode.                                                                                                      |         |          |
-|        |                   | 1          | UV Detect Disabled.                                                                                                         |         |          |
-| [3:2]  | RESERVED          |            | Reserved.                                                                                                                   | 0x0     | R        |
-| [1:0]  | DIG_OUT_DURING_OR |            | Digital Output During an Overrange Event. Configures digital output during overrange event (not valid in PDM mode).         | 0x0     | R/W      |
-|        |                   | 00         | Full-Scale Code with Correct Sign.                                                                                          |         |          |
-|        |                   | 01         | Holds the previous data before overrange event.                                                                             |         |          |
-|        |                   | 10         | Invalid internal value passed to digital output.                                                                            |         |          |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:5] | RESERVED |  | Reserved. | 0x0 | R |
+| 4 | DIS_UV_DET |  | Turns off undervoltage detector circuit that flags during prebrownout events. The default value is 0 (UV detector enabled). | 0x0 | R/W |
+|  |  | 0 | UV Detect Normal Mode. |  |  |
+|  |  | 1 | UV Detect Disabled. |  |  |
+| [3:2] | RESERVED |  | Reserved. | 0x0 | R |
+| [1:0] | DIG_OUT_DURING_OR |  | Digital Output During an Overrange Event. Configures digital output during overrange event (not valid in PDM mode). | 0x0 | R/W |
+|  |  | 00 | Full-Scale Code with Correct Sign. |  |  |
+|  |  | 01 | Holds the previous data before overrange event. |  |  |
+|  |  | 10 | Invalid internal value passed to digital output. |  |  |
 
 ## REGISTER MAP
 
@@ -3247,25 +3247,25 @@ Address: 0x49, Reset: 0x00, Name: TRIG\_CFG
 
 Table 101. Bit Descriptions for TRIG\_CFG
 
-| Bits   | Bit Name      | Settings   | Description                                                                                                                                                                                                                               | Reset   | Access   |
-|--------|---------------|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| 7      | DEC_2X_BYPASS |            | Dec 2× Bypass. The DEC_2X_BYPASS bit controls the second stage 2× decimation filter (increases ODR by a factor of 2).                                                                                                                     | 0x0     | R/W      |
-|        |               | 1          | Disables the second stage 2× decimation filter.                                                                                                                                                                                           |         |          |
-|        |               | 0          | Enables the second stage 2× decimation filter (default).                                                                                                                                                                                  |         |          |
-| 6      | SINC_RATE     |            | SINC Rate. SINC Rate controls the decimation rate of the first stage decimation filter, and the disabling of the second stage 2× decimation filter (increases ODR by a factor of 4).                                                      | 0x0     | R/W      |
-|        |               | 0          | 32× Decimation Rate. 32× decimation rate for the first stage decimation filter, and second stage 2× decimation filter is controlled by DEC_2X_BYPASS (default).                                                                           |         |          |
-|        |               | 1          | 16× Decimation Rate. 16× decimation rate for the first stage decimation filter, disable the second stage decimation filter                                                                                                                |         |          |
-| 5      | IIR1_EN       |            | IIR1 Filter Enable. Enable the optional IIR1 filter. Used when low group delay mode is enabled. Repurpose the EQ filter module as an IIR1 filter. Assuming EQ_BYPASS is set under HP mode, or in RBW or LP mode, and LPF_MODE is not set. | 0x0     | R/W      |
-|        |               | 0          | Disables the IIR1 filter (default).                                                                                                                                                                                                       |         |          |
-|        |               | 1          | Enables the IIR1 filter.                                                                                                                                                                                                                  |         |          |
-| [4:3]  | RESERVED      |            | Reserved.                                                                                                                                                                                                                                 | 0x0     | R        |
-| 2      | ROUND_MODE    |            | Rounding Output Mode. Rounding mode selection for high-pass filter output.                                                                                                                                                                | 0x0     | R/W      |
-|        |               | 0          | Default is truncation mode.                                                                                                                                                                                                               |         |          |
-|        |               | 1          | Floor round the high-pass filter output when it gets truncated to 16 bit to minimize the DC offset introduced, which involves incrementing the data value by 1 if the signal is negative or leaving it alone if it is positive.           |         |          |
-| 1      | TRIG_SRC      | 0          | TRIG Source. FSYNC. Use FSYNC pin as SAR trigger.                                                                                                                                                                                         | 0x0     | R/W      |
-|        |               | 1          | INT1. Use INT1 pin as SAR trigger.                                                                                                                                                                                                        |         |          |
-| 0      | TRIG_MODE     | 0          | Trigger Mode for SAR External Pin. Internal. No external trigger. SAR convert start signal generated internally (default).                                                                                                                | 0x0     | R/W      |
-|        |               | 1          | External Trigger Mode. SAR convert start signal comes from pin specified by the TRIG_SRC register.                                                                                                                                        |         |          |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| 7 | DEC_2X_BYPASS |  | Dec 2× Bypass. The DEC_2X_BYPASS bit controls the second stage 2× decimation filter (increases ODR by a factor of 2). | 0x0 | R/W |
+|  |  | 1 | Disables the second stage 2× decimation filter. |  |  |
+|  |  | 0 | Enables the second stage 2× decimation filter (default). |  |  |
+| 6 | SINC_RATE |  | SINC Rate. SINC Rate controls the decimation rate of the first stage decimation filter, and the disabling of the second stage 2× decimation filter (increases ODR by a factor of 4). | 0x0 | R/W |
+|  |  | 0 | 32× Decimation Rate. 32× decimation rate for the first stage decimation filter, and second stage 2× decimation filter is controlled by DEC_2X_BYPASS (default). |  |  |
+|  |  | 1 | 16× Decimation Rate. 16× decimation rate for the first stage decimation filter, disable the second stage decimation filter |  |  |
+| 5 | IIR1_EN |  | IIR1 Filter Enable. Enable the optional IIR1 filter. Used when low group delay mode is enabled. Repurpose the EQ filter module as an IIR1 filter. Assuming EQ_BYPASS is set under HP mode, or in RBW or LP mode, and LPF_MODE is not set. | 0x0 | R/W |
+|  |  | 0 | Disables the IIR1 filter (default). |  |  |
+|  |  | 1 | Enables the IIR1 filter. |  |  |
+| [4:3] | RESERVED |  | Reserved. | 0x0 | R |
+| 2 | ROUND_MODE |  | Rounding Output Mode. Rounding mode selection for high-pass filter output. | 0x0 | R/W |
+|  |  | 0 | Default is truncation mode. |  |  |
+|  |  | 1 | Floor round the high-pass filter output when it gets truncated to 16 bit to minimize the DC offset introduced, which involves incrementing the data value by 1 if the signal is negative or leaving it alone if it is positive. |  |  |
+| 1 | TRIG_SRC | 0 | TRIG Source. FSYNC. Use FSYNC pin as SAR trigger. | 0x0 | R/W |
+|  |  | 1 | INT1. Use INT1 pin as SAR trigger. |  |  |
+| 0 | TRIG_MODE | 0 | Trigger Mode for SAR External Pin. Internal. No external trigger. SAR convert start signal generated internally (default). | 0x0 | R/W |
+|  |  | 1 | External Trigger Mode. SAR convert start signal comes from pin specified by the TRIG_SRC register. |  |  |
 
 ## REGISTER MAP
 
@@ -3277,9 +3277,9 @@ Address: 0x4A, Reset: 0x00, Name: X\_SAR\_OFFSET
 
 Table 102. Bit Descriptions for X\_SAR\_OFFSET
 
-| Bits   | Bit Name     | Settings   | Description                                                                                                                                                                                                                                                           | Reset   | Access   |
-|--------|--------------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | X_SAR_OFFSET |            | User X-Axis Offset Calibration. User X-axis offset calibration for low power signal path (ULP, VLP, or HS mode). Data is in twos complement format. Resolution (in m g /LSB) is equal to the resolution in the Data Register 0x15 to Data Register 0x1A divided by 8. | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | X_SAR_OFFSET |  | User X-Axis Offset Calibration. User X-axis offset calibration for low power signal path (ULP, VLP, or HS mode). Data is in twos complement format. Resolution (in m g /LSB) is equal to the resolution in the Data Register 0x15 to Data Register 0x1A divided by 8. | 0x0 | R/W |
 
 ## Y-AXIS SAR USER OFFSET REGISTER
 
@@ -3289,9 +3289,9 @@ Address: 0x4B, Reset: 0x00, Name: Y\_SAR\_OFFSET
 
 Table 103. Bit Descriptions for Y\_SAR\_OFFSET
 
-| Bits   | Bit Name     | Settings   | Description                                                                                                                                                                                                                                                           | Reset   | Access   |
-|--------|--------------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | Y_SAR_OFFSET |            | User Y-Axis Offset Calibration. User Y-axis offset calibration for low power signal path (ULP, VLP, or HS mode). Data is in twos complement format. Resolution (in m g /LSB) is equal to the resolution in the Data Register 0x15 to Data Register 0x1A divided by 8. | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | Y_SAR_OFFSET |  | User Y-Axis Offset Calibration. User Y-axis offset calibration for low power signal path (ULP, VLP, or HS mode). Data is in twos complement format. Resolution (in m g /LSB) is equal to the resolution in the Data Register 0x15 to Data Register 0x1A divided by 8. | 0x0 | R/W |
 
 ## Z-AXIS SAR USER OFFSET REGISTER
 
@@ -3301,9 +3301,9 @@ Address: 0x4C, Reset: 0x00, Name: Z\_SAR\_OFFSET
 
 Table 104. Bit Descriptions for Z\_SAR\_OFFSET
 
-| Bits   | Bit Name     | Settings   | Description                                                                                                                                                                                                                                                           | Reset   | Access   |
-|--------|--------------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | Z_SAR_OFFSET |            | User Z-Axis Offset Calibration. User Z-axis offset calibration for low power signal path (ULP, VLP, or HS mode). Data is in twos complement format. Resolution (in m g /LSB) is equal to the resolution in the Data Register 0x15 to Data Register 0x1A divided by 8. | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | Z_SAR_OFFSET |  | User Z-Axis Offset Calibration. User Z-axis offset calibration for low power signal path (ULP, VLP, or HS mode). Data is in twos complement format. Resolution (in m g /LSB) is equal to the resolution in the Data Register 0x15 to Data Register 0x1A divided by 8. | 0x0 | R/W |
 
 ## X-AXIS DSM USER OFFSET REGISTER
 
@@ -3315,9 +3315,9 @@ Address: 0x4D, Reset: 0x00, Name: X\_DSM\_OFFSET
 
 ## Table 105. Bit Descriptions for X\_DSM\_OFFSET
 
-| Bits   | Bit Name     | Settings   | Description                                                                                                                                                                                                                                                           | Reset   | Access   |
-|--------|--------------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | X_DSM_OFFSET |            | User X-Axis Offset Calibration. User X-axis offset calibration for low noise signal path (HP, LP, or RBW mode). Data is in twos complement format. Resolution (in m g /LSB) is equal to the resolution in the Data Register 0x15 to Data Register 0x1A) divided by 8. | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | X_DSM_OFFSET |  | User X-Axis Offset Calibration. User X-axis offset calibration for low noise signal path (HP, LP, or RBW mode). Data is in twos complement format. Resolution (in m g /LSB) is equal to the resolution in the Data Register 0x15 to Data Register 0x1A) divided by 8. | 0x0 | R/W |
 
 ## Y-AXIS DSM USER OFFSET REGISTER
 
@@ -3327,9 +3327,9 @@ Address: 0x4E, Reset: 0x00, Name: Y\_DSM\_OFFSET
 
 ## Table 106. Bit Descriptions for Y\_DSM\_OFFSET
 
-| Bits   | Bit Name     | Settings   | Description                                                                                                                                                                                                                                                          | Reset   | Access   |
-|--------|--------------|------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | Y_DSM_OFFSET |            | User Y-Axis Offset Calibration. User Y-axis offset calibration for low noise signal path (HP, LP, or RBW mode). Data is in twos complement format. Resolution (in m g /LSB) is equal to the resolution in the Data Register 0x15 to Data Register 0x1A divided by 8. | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | Y_DSM_OFFSET |  | User Y-Axis Offset Calibration. User Y-axis offset calibration for low noise signal path (HP, LP, or RBW mode). Data is in twos complement format. Resolution (in m g /LSB) is equal to the resolution in the Data Register 0x15 to Data Register 0x1A divided by 8. | 0x0 | R/W |
 
 ## Z-AXIS DSM USER OFFSET REGISTER
 
@@ -3339,9 +3339,9 @@ Address: 0x4F, Reset: 0x00, Name: Z\_DSM\_OFFSET
 
 ## Table 107. Bit Descriptions for Z\_DSM\_OFFSET
 
-| Bits   | Bit Name     | Settings   | Description                                                                                                                                                                                                                                                          | Reset   | Access   |
-|--------|--------------|------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:0]  | Z_DSM_OFFSET |            | User Z-Axis Offset Calibration. User Z-axis offset calibration for low noise signal path (HP, LP, or RBW mode). Data is in twos complement format. Resolution (in m g /LSB) is equal to the resolution in the Data Register 0x15 to Data Register 0x1A divided by 8. | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:0] | Z_DSM_OFFSET |  | User Z-Axis Offset Calibration. User Z-axis offset calibration for low noise signal path (HP, LP, or RBW mode). Data is in twos complement format. Resolution (in m g /LSB) is equal to the resolution in the Data Register 0x15 to Data Register 0x1A divided by 8. | 0x0 | R/W |
 
 ## DIGITAL FILTER CONFIGURATION REGISTER
 
@@ -3353,28 +3353,28 @@ Address: 0x50, Reset: 0x00, Name: FILTER
 
 ## Table 108. Bit Descriptions for FILTER
 
-| Bits   | Bit Name   | Settings   | Description                                                                                                                                                              | Reset   | Access   |
-|--------|------------|------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| 7      | DCF_BYPASS |            | Droop Compensation Filter Bypass. This filter corrects the drooping effect of the first stage 32× decimation filter.                                                     | 0x0     | R/W      |
-|        |            | 0          | Droop compensation filter is enabled.                                                                                                                                    |         |          |
-|        |            | 1          | Bypass Droop Compensation Filter.                                                                                                                                        |         |          |
-| 6      | EQ_BYPASS  |            | EQ Filter Bypass. Applicable to HP modes for OP_MODE. EQ filter is disabled in RBW or LP mode.                                                                           | 0x0     | R/W      |
-|        |            | 0          | Normal EQ filter is in operation.                                                                                                                                        |         |          |
-|        |            | 1          | Bypass EQ Filter.                                                                                                                                                        |         |          |
-| [5:4]  | LPF_MODE   |            | Low-Pass Filter Mode. Second-order, low-pass filter mode. Repurpose the EQ filter module as a low-pass filter. DSM path only. EQ bypass must be set to 1 to use the LPF. | 0x0     | R/W      |
-|        |            | 00         | No Low-Pass Filtering.                                                                                                                                                   |         |          |
-|        |            | 01         | 1/4 × ODR.                                                                                                                                                               |         |          |
-|        |            | 10         | 1/8 × ODR.                                                                                                                                                               |         |          |
-|        |            | 11         | 1/16 × ODR.                                                                                                                                                              |         |          |
-| 3      | HPF_PATH   |            | High-Pass Filter (HPF) Path Selection. First-order, HPF. Set to 0 to use HPF on SAR path, or 1 to use HPF on DSM path.                                                   | 0x0     | R/W      |
-|        |            | 0          | HPF inserted in SAR Path.                                                                                                                                                |         |          |
-|        |            | 1          | HPF inserted in DSM Path.                                                                                                                                                |         |          |
-| [2:0]  | HPF_CORNER | 000        | High-Pass Filter Corner. First-order, HPF corner. No HPF.                                                                                                                | 0x0     | R/W      |
-|        |            | 001        | 24.7E-4 × ODR                                                                                                                                                            |         |          |
-|        |            | 010        | 6.2084E-4 × ODR                                                                                                                                                          |         |          |
-|        |            | 011        | 1.5545E-4 × ODR                                                                                                                                                          |         |          |
-|        |            | 101        | 0.0954E-4 × ODR                                                                                                                                                          |         |          |
-|        |            | 110        | 0.0238E-4 × ODR                                                                                                                                                          |         |          |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| 7 | DCF_BYPASS |  | Droop Compensation Filter Bypass. This filter corrects the drooping effect of the first stage 32× decimation filter. | 0x0 | R/W |
+|  |  | 0 | Droop compensation filter is enabled. |  |  |
+|  |  | 1 | Bypass Droop Compensation Filter. |  |  |
+| 6 | EQ_BYPASS |  | EQ Filter Bypass. Applicable to HP modes for OP_MODE. EQ filter is disabled in RBW or LP mode. | 0x0 | R/W |
+|  |  | 0 | Normal EQ filter is in operation. |  |  |
+|  |  | 1 | Bypass EQ Filter. |  |  |
+| [5:4] | LPF_MODE |  | Low-Pass Filter Mode. Second-order, low-pass filter mode. Repurpose the EQ filter module as a low-pass filter. DSM path only. EQ bypass must be set to 1 to use the LPF. | 0x0 | R/W |
+|  |  | 00 | No Low-Pass Filtering. |  |  |
+|  |  | 01 | 1/4 × ODR. |  |  |
+|  |  | 10 | 1/8 × ODR. |  |  |
+|  |  | 11 | 1/16 × ODR. |  |  |
+| 3 | HPF_PATH |  | High-Pass Filter (HPF) Path Selection. First-order, HPF. Set to 0 to use HPF on SAR path, or 1 to use HPF on DSM path. | 0x0 | R/W |
+|  |  | 0 | HPF inserted in SAR Path. |  |  |
+|  |  | 1 | HPF inserted in DSM Path. |  |  |
+| [2:0] | HPF_CORNER | 000 | High-Pass Filter Corner. First-order, HPF corner. No HPF. | 0x0 | R/W |
+|  |  | 001 | 24.7E-4 × ODR |  |  |
+|  |  | 010 | 6.2084E-4 × ODR |  |  |
+|  |  | 011 | 1.5545E-4 × ODR |  |  |
+|  |  | 101 | 0.0954E-4 × ODR |  |  |
+|  |  | 110 | 0.0238E-4 × ODR |  |  |
 
 ## REGISTER MAP
 
@@ -3386,21 +3386,21 @@ Address: 0x55, Reset: 0x00, Name: USER\_TEMP\_SENS\_0
 
 Table 109. Bit Descriptions for USER\_TEMP\_SENS\_0
 
-| Bits   | Bit Name         | Settings   | Description                                                                                                                                                                                                                                                                                             | Reset   | Access   |
-|--------|------------------|------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:6]  | RESERVED         |            | Reserved.                                                                                                                                                                                                                                                                                               | 0x0     | R        |
-| [5:0]  | USER_TEMP_OFFSET |            | User Temperature Offset Trim. When USER_TEMP_TRIM_EN is set high, the USER_TEMP_OFFSET overrides the default NVM trim settings. Data is in twos complement format. The significance of USER_TEMP_OFFSET, Bit 0, matches the significance of TDATA_x, Bit 2, so the offset trim step size is 4 LSB/step. | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:6] | RESERVED |  | Reserved. | 0x0 | R |
+| [5:0] | USER_TEMP_OFFSET |  | User Temperature Offset Trim. When USER_TEMP_TRIM_EN is set high, the USER_TEMP_OFFSET overrides the default NVM trim settings. Data is in twos complement format. The significance of USER_TEMP_OFFSET, Bit 0, matches the significance of TDATA_x, Bit 2, so the offset trim step size is 4 LSB/step. | 0x0 | R/W |
 
 Address: 0x56, Reset: 0x00, Name: USER\_TEMP\_SENS\_1
 
 Table 110. Bit Descriptions for USER\_TEMP\_SENS\_1
 
-| Bits   | Bit Name          | Settings   | Description                                                                                                                                                                                                                                                                 | Reset   | Access   |
-|--------|-------------------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| 7      | USER_TEMP_TRIM_EN | 0          | User Temperature Offset Trim. When USER_TEMP_TRIM_EN is set high, the USER_TEMP_OFFSET and USER_TEMP_SENS override the default NVM trim settings. Normal Operation (Temperature Sensitivity and Offset Trim Default Value).                                                 | 0x0     | R/W      |
-| 6      | HIGH_GAIN_TEMP    | 0 1        | High Gain Temp Enable. Set to 1 to configure the temperature sensor to higher sensitivity (LSB/°C) mode. Normal Operation Mode. Temperature sensor sensitivity is 10.2 LSB/°C. Temp Sensor Higher Sensitivity (LSB/°C) Mode. Temperature sensor sensitivity is 16.5 LSB/°C. | 0x0     | R/W      |
-| 5      | RESERVED          |            | Reserved.                                                                                                                                                                                                                                                                   | 0x0     | R        |
-| [4:0]  | USER_TEMP_SENS    |            | User Temperature Sensitivity Trim. When USER_TEMP_TRIM_EN is set high, the USER_TEMP_SENS overrides the default NVM trim settings. Data is in twos complement format. The temperature sensitivity trim step size is 1/128 = 0.78125% per step.                              | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| 7 | USER_TEMP_TRIM_EN | 0 | User Temperature Offset Trim. When USER_TEMP_TRIM_EN is set high, the USER_TEMP_OFFSET and USER_TEMP_SENS override the default NVM trim settings. Normal Operation (Temperature Sensitivity and Offset Trim Default Value). | 0x0 | R/W |
+| 6 | HIGH_GAIN_TEMP | 0 1 | High Gain Temp Enable. Set to 1 to configure the temperature sensor to higher sensitivity (LSB/°C) mode. Normal Operation Mode. Temperature sensor sensitivity is 10.2 LSB/°C. Temp Sensor Higher Sensitivity (LSB/°C) Mode. Temperature sensor sensitivity is 16.5 LSB/°C. | 0x0 | R/W |
+| 5 | RESERVED |  | Reserved. | 0x0 | R |
+| [4:0] | USER_TEMP_SENS |  | User Temperature Sensitivity Trim. When USER_TEMP_TRIM_EN is set high, the USER_TEMP_SENS overrides the default NVM trim settings. Data is in twos complement format. The temperature sensitivity trim step size is 1/128 = 0.78125% per step. | 0x0 | R/W |
 
 ## REGISTER MAP
 
@@ -3412,13 +3412,13 @@ Address: 0x58, Reset: 0x00, Name: MISO
 
 Table 111. Bit Descriptions for MISO
 
-| Bits   | Bit Name           | Settings   | Description                                                                                                              | Reset   | Access   |
-|--------|--------------------|------------|--------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| 7      | RESERVED           |            | Reserved.                                                                                                                | 0x0     | R        |
-| 6      | GAIN_SCALER_BYPASS |            | Bypass Gain Scaler in DSM Path.                                                                                          | 0x0     | R/W      |
-| [5:2]  | RESERVED           |            | Reserved.                                                                                                                | 0x0     | R        |
-| 1      | MISO_ASEL0_PD      | 0 1        | MISO Pad Pull-Down. Enables a weak pull-down path (MΩ) on MISO to avoid pin floating. Normal Mode. Enable Pad Pull-Down. | 0x0     | R/W      |
-| 0      | MISO_ASEL0_DRV     | 0          | MISO Pad Drive. Enables stronger output driver on MISO line. Recommended for high speed SPI operation. Normal Mode.      | 0x0     | R/W      |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| 7 | RESERVED |  | Reserved. | 0x0 | R |
+| 6 | GAIN_SCALER_BYPASS |  | Bypass Gain Scaler in DSM Path. | 0x0 | R/W |
+| [5:2] | RESERVED |  | Reserved. | 0x0 | R |
+| 1 | MISO_ASEL0_PD | 0 1 | MISO Pad Pull-Down. Enables a weak pull-down path (MΩ) on MISO to avoid pin floating. Normal Mode. Enable Pad Pull-Down. | 0x0 | R/W |
+| 0 | MISO_ASEL0_DRV | 0 | MISO Pad Drive. Enables stronger output driver on MISO line. Recommended for high speed SPI operation. Normal Mode. | 0x0 | R/W |
 
 ## REGISTER MAP
 
@@ -3430,15 +3430,15 @@ Address: 0x59, Reset: 0x00, Name: SOUT0
 
 Table 112. Bit Descriptions for SOUT0
 
-| Bits   | Bit Name   | Settings   | Description                                                                                                                                                                                     | Reset   | Access   |
-|--------|------------|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:2]  | RESERVED   |            | Reserved.                                                                                                                                                                                       | 0x0     | R        |
-| 1      | SOUT0_PD   |            | SOUT0 Pad Pull-Up Disable. By default, an internal weak pull-up (MΩ) is enabled to avoid pin floating. Set this bit to 1 to disable the pull-up driver (recommended in I 2 S/TDM tristate mode) | 0x0     | R/W      |
-|        |            | 0          | Normal Operation.                                                                                                                                                                               |         |          |
-|        |            | 1          | Disable Pad Pull-Up.                                                                                                                                                                            |         |          |
-| 0      | SOUT0_DRV  |            | SOUT Pad Drive. Enables stronger output driver on S OUT0 line. Recommended for high speed I 2 S/TDM/PDM operation.                                                                              | 0x0     | R/W      |
-|        |            | 0          | Normal Operation.                                                                                                                                                                               |         |          |
-|        |            | 1          | Enable Strong Pad Drive Strength.                                                                                                                                                               |         |          |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:2] | RESERVED |  | Reserved. | 0x0 | R |
+| 1 | SOUT0_PD |  | SOUT0 Pad Pull-Up Disable. By default, an internal weak pull-up (MΩ) is enabled to avoid pin floating. Set this bit to 1 to disable the pull-up driver (recommended in I 2 S/TDM tristate mode) | 0x0 | R/W |
+|  |  | 0 | Normal Operation. |  |  |
+|  |  | 1 | Disable Pad Pull-Up. |  |  |
+| 0 | SOUT0_DRV |  | SOUT Pad Drive. Enables stronger output driver on S OUT0 line. Recommended for high speed I 2 S/TDM/PDM operation. | 0x0 | R/W |
+|  |  | 0 | Normal Operation. |  |  |
+|  |  | 1 | Enable Strong Pad Drive Strength. |  |  |
 
 ## MCLK PAD REGISTER
 
@@ -3448,15 +3448,15 @@ Address: 0x5A, Reset: 0x00, Name: MCLK
 
 Table 113. Bit Descriptions for MCLK
 
-| Bits   | Bit Name   | Settings   | Description                                                                                                      | Reset   | Access   |
-|--------|------------|------------|------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:2]  | RESERVED   |            | Reserved.                                                                                                        | 0x0     | R        |
-| 1      | MCLK_PD    |            | MCLK Pad Pull-Down. Enables a weak pull-down path (MΩ) on MCLK to avoid pin floating.                            | 0x0     | R/W      |
-|        |            | 0          | Normal Operation.                                                                                                |         |          |
-|        |            | 1          | Enable Pad Pull-Down.                                                                                            |         |          |
-| 0      | MCLK_DRV   |            | MCLK Pad Drive. Enables stronger output driver on MCLK line. Recommended for high speed I 2 S/TDM/PDM operation. | 0x0     | R/W      |
-|        |            | 0          | Normal Operation.                                                                                                |         |          |
-|        |            | 1          | Enable Pad Drive.                                                                                                |         |          |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:2] | RESERVED |  | Reserved. | 0x0 | R |
+| 1 | MCLK_PD |  | MCLK Pad Pull-Down. Enables a weak pull-down path (MΩ) on MCLK to avoid pin floating. | 0x0 | R/W |
+|  |  | 0 | Normal Operation. |  |  |
+|  |  | 1 | Enable Pad Pull-Down. |  |  |
+| 0 | MCLK_DRV |  | MCLK Pad Drive. Enables stronger output driver on MCLK line. Recommended for high speed I 2 S/TDM/PDM operation. | 0x0 | R/W |
+|  |  | 0 | Normal Operation. |  |  |
+|  |  | 1 | Enable Pad Drive. |  |  |
 
 ## REGISTER MAP
 
@@ -3468,15 +3468,15 @@ Address: 0x5B, Reset: 0x00, Name: BCLK
 
 Table 114. Bit Descriptions for BCLK
 
-| Bits   | Bit Name   | Settings   | Description                                                                                                      | Reset   | Access   |
-|--------|------------|------------|------------------------------------------------------------------------------------------------------------------|---------|----------|
-| [7:2]  | RESERVED   |            | Reserved.                                                                                                        | 0x0     | R        |
-| 1      | BCLK _PD   |            | BCLK Pad Pull-Down. Enables a weak pull-down path (MΩ) on BCLK to avoid pin floating.                            | 0x0     | R/W      |
-|        |            | 0          | Normal Operation.                                                                                                |         |          |
-|        |            | 1          | Enable Pad Pull-Down.                                                                                            |         |          |
-| 0      | BCLK_DRV   |            | BCLK Pad Drive. Enables stronger output driver on BCLK line. Recommended for high speed I 2 S/TDM/PDM operation. | 0x0     | R/W      |
-|        |            | 0          | Normal Operation.                                                                                                |         |          |
-|        |            | 1          | Enable Pad Drive.                                                                                                |         |          |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| [7:2] | RESERVED |  | Reserved. | 0x0 | R |
+| 1 | BCLK _PD |  | BCLK Pad Pull-Down. Enables a weak pull-down path (MΩ) on BCLK to avoid pin floating. | 0x0 | R/W |
+|  |  | 0 | Normal Operation. |  |  |
+|  |  | 1 | Enable Pad Pull-Down. |  |  |
+| 0 | BCLK_DRV |  | BCLK Pad Drive. Enables stronger output driver on BCLK line. Recommended for high speed I 2 S/TDM/PDM operation. | 0x0 | R/W |
+|  |  | 0 | Normal Operation. |  |  |
+|  |  | 1 | Enable Pad Drive. |  |  |
 
 ## FSYNC PAD AND RESYNC CONFIGURATION REGISTER
 
@@ -3486,16 +3486,16 @@ Address: 0x5C, Reset: 0x00, Name: FSYNC
 
 Table 115. Bit Descriptions for FSYNC
 
-| Bits   | Bit Name    | Settings   | Description                                                                                                                                                                                                                                                                                  | Reset   | Access   |
-|--------|-------------|------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------|
-| 7      | SYNC_RESYNC |            | Force resync when user must maintain the same phase relationship. Force a resynchronization of the internal datapath logic to ensure consistent phase behavior of data output. Valid when using EXT_SYNC or AUDIO_MODE only. Toggle this bit to 1 then back to 0 to force resynchronization. | 0x0     | R/W      |
-| [6:2]  | RESERVED    |            | Reserved.                                                                                                                                                                                                                                                                                    | 0x0     | R        |
-| 1      | FSYNC_PD    |            | FSYNC Pad Pull-Down. Enables a weak pull-down path (MΩ) on FSYNC to avoid pin floating.                                                                                                                                                                                                      | 0x0     | R/W      |
-|        |             | 0          | Normal Operation.                                                                                                                                                                                                                                                                            |         |          |
-|        |             | 1          | Enable Pad Pull-Down.                                                                                                                                                                                                                                                                        |         |          |
-| 0      | FSYNC_DRV   |            | FSYNC Pad Drive. Enables stronger output driver on FSYNC line. Recommended for high speed I 2 S/TDM/PDM operation.                                                                                                                                                                           | 0x0     | R/W      |
-|        |             | 0          | Normal Operation.                                                                                                                                                                                                                                                                            |         |          |
-|        |             | 1          | Enable Strong Pad Drive Strength.                                                                                                                                                                                                                                                            |         |          |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| 7 | SYNC_RESYNC |  | Force resync when user must maintain the same phase relationship. Force a resynchronization of the internal datapath logic to ensure consistent phase behavior of data output. Valid when using EXT_SYNC or AUDIO_MODE only. Toggle this bit to 1 then back to 0 to force resynchronization. | 0x0 | R/W |
+| [6:2] | RESERVED |  | Reserved. | 0x0 | R |
+| 1 | FSYNC_PD |  | FSYNC Pad Pull-Down. Enables a weak pull-down path (MΩ) on FSYNC to avoid pin floating. | 0x0 | R/W |
+|  |  | 0 | Normal Operation. |  |  |
+|  |  | 1 | Enable Pad Pull-Down. |  |  |
+| 0 | FSYNC_DRV |  | FSYNC Pad Drive. Enables stronger output driver on FSYNC line. Recommended for high speed I 2 S/TDM/PDM operation. | 0x0 | R/W |
+|  |  | 0 | Normal Operation. |  |  |
+|  |  | 1 | Enable Strong Pad Drive Strength. |  |  |
 
 ## REGISTER MAP
 
@@ -3507,18 +3507,18 @@ Address: 0x5D, Reset: 0x00, Name: INT0
 
 ## Table 116. Bit Descriptions for INT0
 
-| Bits   | Bit Name   | Settings   | Description                                                                                                      | Reset   | Access   |
-|--------|------------|------------|------------------------------------------------------------------------------------------------------------------|---------|----------|
-| 7      | INT0_POL   |            | INT0 Polarity. Configures whether the INT0 pin operates in active high (B7 low) or active low (B7 high) mode.    | 0x0     | R/W      |
-|        |            | 0          | INT0 Active High Mode (Default)                                                                                  |         |          |
-|        |            | 1          | INT0 Active Low Mode.                                                                                            |         |          |
-| [6:2]  | RESERVED   |            | Reserved.                                                                                                        | 0x0     | R        |
-| 1      | INT0 _PD   |            | INT0 Pad Pull-Down. Enables a weak pull-down path (MΩ) on INT0 to avoid pin floating.                            | 0x0     | R/W      |
-|        |            | 0          | Normal Operation.                                                                                                |         |          |
-|        |            | 1          | Enable Pad Pull-Down.                                                                                            |         |          |
-| 0      | INT0_DRV   |            | INT0 Pad Drive. Enables stronger output driver on INT0 line. Recommended if the interrupt pin has heavy loading. | 0x0     | R/W      |
-|        |            | 0          | Normal Operation.                                                                                                |         |          |
-|        |            | 1          | Enable Strong Pad Drive Strength.                                                                                |         |          |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| 7 | INT0_POL |  | INT0 Polarity. Configures whether the INT0 pin operates in active high (B7 low) or active low (B7 high) mode. | 0x0 | R/W |
+|  |  | 0 | INT0 Active High Mode (Default) |  |  |
+|  |  | 1 | INT0 Active Low Mode. |  |  |
+| [6:2] | RESERVED |  | Reserved. | 0x0 | R |
+| 1 | INT0 _PD |  | INT0 Pad Pull-Down. Enables a weak pull-down path (MΩ) on INT0 to avoid pin floating. | 0x0 | R/W |
+|  |  | 0 | Normal Operation. |  |  |
+|  |  | 1 | Enable Pad Pull-Down. |  |  |
+| 0 | INT0_DRV |  | INT0 Pad Drive. Enables stronger output driver on INT0 line. Recommended if the interrupt pin has heavy loading. | 0x0 | R/W |
+|  |  | 0 | Normal Operation. |  |  |
+|  |  | 1 | Enable Strong Pad Drive Strength. |  |  |
 
 ## REGISTER MAP
 
@@ -3530,18 +3530,18 @@ Address: 0x5E, Reset: 0x00, Name: INT1
 
 Table 117. Bit Descriptions for INT1
 
-| Bits   | Bit Name   | Settings   | Description                                                                                                      | Reset   | Access   |
-|--------|------------|------------|------------------------------------------------------------------------------------------------------------------|---------|----------|
-| 7      | INT1_POL   |            | INT1 Polarity. Configures whether the INT1 pin operates in active high (B7 low) or active low (B7 high) mode.    | 0x0     | R/W      |
-|        |            | 0          | INT1 Active High Mode (Default).                                                                                 |         |          |
-|        |            | 1          | INT1 Active Low Mode.                                                                                            |         |          |
-| [6:2]  | RESERVED   |            | Reserved.                                                                                                        | 0x0     | R        |
-| 1      | INT1_PD    |            | INT1 Pad Pull-Down. Enables a weak pull-down path (MΩ) on INT1 to avoid pin floating.                            | 0x0     | R/W      |
-|        |            | 0          | Normal Operation.                                                                                                |         |          |
-|        |            | 1          | Enable Pad Pull-Down.                                                                                            |         |          |
-| 0      | INT1_DRV   |            | INT1 Pad Drive. Enables stronger output driver on INT1 line. Recommended if the interrupt pin has heavy loading. | 0x0     | R/W      |
-|        |            | 0          | Normal Operation.                                                                                                |         |          |
-|        |            | 1          | Enable Strong Pad Drive Strength.                                                                                |         |          |
+| Bits | Bit Name | Settings | Description | Reset | Access |
+| - | - | - | - | - | - |
+| 7 | INT1_POL |  | INT1 Polarity. Configures whether the INT1 pin operates in active high (B7 low) or active low (B7 high) mode. | 0x0 | R/W |
+|  |  | 0 | INT1 Active High Mode (Default). |  |  |
+|  |  | 1 | INT1 Active Low Mode. |  |  |
+| [6:2] | RESERVED |  | Reserved. | 0x0 | R |
+| 1 | INT1_PD |  | INT1 Pad Pull-Down. Enables a weak pull-down path (MΩ) on INT1 to avoid pin floating. | 0x0 | R/W |
+|  |  | 0 | Normal Operation. |  |  |
+|  |  | 1 | Enable Pad Pull-Down. |  |  |
+| 0 | INT1_DRV |  | INT1 Pad Drive. Enables stronger output driver on INT1 line. Recommended if the interrupt pin has heavy loading. | 0x0 | R/W |
+|  |  | 0 | Normal Operation. |  |  |
+|  |  | 1 | Enable Strong Pad Drive Strength. |  |  |
 
 ## APPLICATIONS INFORMATION
 
@@ -3792,9 +3792,9 @@ When a certain status condition is detected, the pin that condition is mapped to
 
 Table 118. Interrupt Pin Digital Output
 
-|                                                                                                                                                      |                                                                | Limit 1          | Limit 1           |           |
-|------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------|------------------|-------------------|-----------|
-| Parameter                                                                                                                                            | Test Conditions                                                | Min              | Max               | Unit      |
+|  |  | Limit 1 | Limit 1 |  |
+| - | - | - | - | - |
+| Parameter | Test Conditions | Min | Max | Unit |
 | Digital Output Low Level Output Voltage (V OL ) High Level Output Voltage (V OH ) Low Level Output Current (I OL ) High Level Output Current (I OH ) | I OL = 500 µA I OH = -300 µA V OL = V OL, max V OH = V OH, min | 0.9 × V DDIO 500 | 0.1 × V DDIO -300 | V V µA µA |
 
 high by default so that when it is activated, the pin goes high. However, this configuration can be switched to active low by setting the INTx\_POL bit in Register 0x5D, Bit 7 and Register 0x5E, Bit 7.
@@ -3824,17 +3824,17 @@ The clock must be an integer multiple of the 1024 kHz nominal clock frequency su
 
 Table 119. External Clock Value Input and Corresponding Divider Settings for HP, RBW, or LP Modes (Register 0x25)
 
-|   External Clock Value (MHz) | Divider Value   | EXT_CLK_RATE   |
-|------------------------------|-----------------|----------------|
-|                        1.024 | No Divider      | 4'b0000        |
-|                        2.048 | Divide by 2     | 4'b0001        |
-|                        3.072 | Divide by 3     | 4'b0010        |
-|                        4.096 | Divide by 4     | 4'b0011        |
-|                        6.144 | Divide by 6     | 4'b0100        |
-|                        8.192 | Divide by 8     | 4'b0101        |
-|                       12.288 | Divide by 12    | 4'b0110        |
-|                       16.384 | Divide by 16    | 4'b0111        |
-|                       24.576 | Divide by 24    | 4'b1000        |
+| External Clock Value (MHz) | Divider Value | EXT_CLK_RATE |
+| - | - | - |
+| 1.024 | No Divider | 4'b0000 |
+| 2.048 | Divide by 2 | 4'b0001 |
+| 3.072 | Divide by 3 | 4'b0010 |
+| 4.096 | Divide by 4 | 4'b0011 |
+| 6.144 | Divide by 6 | 4'b0100 |
+| 8.192 | Divide by 8 | 4'b0101 |
+| 12.288 | Divide by 12 | 4'b0110 |
+| 16.384 | Divide by 16 | 4'b0111 |
+| 24.576 | Divide by 24 | 4'b1000 |
 
 ## MECHANICAL CONSIDERATIONS FOR MOUNTING
 
@@ -3858,39 +3858,39 @@ Figure 81. Recommended PCB Footprint, Inner Pads Represent Pads on the ADXL382 P
 
 ## OUTLINE DIMENSIONS
 
-| Package Drawing Option   | Package Type   | Package Description     |
-|--------------------------|----------------|-------------------------|
-| CC-14-3                  | LGA            | 14-Lead Land Grid Array |
+| Package Drawing Option | Package Type | Package Description |
+| - | - | - |
+| CC-14-3 | LGA | 14-Lead Land Grid Array |
 
 For the latest package outline information and land patterns (footprints), go to Package Index.
 
 ## ORDERING GUIDE
 
-| Model 1           | Temperature Range   | Package Description   | Package Quantity   | Package Option   |
-|-------------------|---------------------|-----------------------|--------------------|------------------|
-| ADXL382-1BCCZ-RL  | -40°C to +125°C     | 14-Terminal LGA       | Reel, 5000         | CC-14-3          |
-| ADXL382-1BCCZ-RL7 | -40°C to +125°C     | 14-Terminal LGA       | Reel, 1500         | CC-14-3          |
-| ADXL382-2BCCZ-RL  | -40°C to +125°C     | 14-Terminal LGA       | Reel, 5000         | CC-14-3          |
-| ADXL382-2BCCZ-RL7 | -40°C to +125°C     | 14-Terminal LGA       | Reel, 1500         | CC-14-3          |
+| Model 1 | Temperature Range | Package Description | Package Quantity | Package Option |
+| - | - | - | - | - |
+| ADXL382-1BCCZ-RL | -40°C to +125°C | 14-Terminal LGA | Reel, 5000 | CC-14-3 |
+| ADXL382-1BCCZ-RL7 | -40°C to +125°C | 14-Terminal LGA | Reel, 1500 | CC-14-3 |
+| ADXL382-2BCCZ-RL | -40°C to +125°C | 14-Terminal LGA | Reel, 5000 | CC-14-3 |
+| ADXL382-2BCCZ-RL7 | -40°C to +125°C | 14-Terminal LGA | Reel, 1500 | CC-14-3 |
 
 ## MODELS, MEASUREMENT RANGES, AND COMMUNICATIONS INTERFACE
 
 Table 120. Models, Measurement Ranges, and Communications Interface
 
-| Model 1           | Measurement Range ( g )   | Communications Interface   |
-|-------------------|---------------------------|----------------------------|
-| ADXL382-1BCCZ-RL7 | ±15, ±30, ±60             | SPI                        |
-| ADXL382-1BCCZ-RL  | ±15, ±30, ±60             | SPI                        |
-| ADXL382-2BCCZ-RL7 | ±15, ±30, ±60             | I 2 C                      |
-| ADXL382-2BCCZ-RL  | ±15, ±30, ±60             | I 2 C                      |
+| Model 1 | Measurement Range ( g ) | Communications Interface |
+| - | - | - |
+| ADXL382-1BCCZ-RL7 | ±15, ±30, ±60 | SPI |
+| ADXL382-1BCCZ-RL | ±15, ±30, ±60 | SPI |
+| ADXL382-2BCCZ-RL7 | ±15, ±30, ±60 | I 2 C |
+| ADXL382-2BCCZ-RL | ±15, ±30, ±60 | I 2 C |
 
 ## EVALUATION BOARDS
 
 Table 121. Evaluation Boards
 
-| Model 1         | Description                          |
-|-----------------|--------------------------------------|
-| EVAL-ADXL382-1Z | Breakout Board for the SPI Variant   |
+| Model 1 | Description |
+| - | - |
+| EVAL-ADXL382-1Z | Breakout Board for the SPI Variant |
 | EVAL-ADXL382-2Z | Breakout Board for the I 2 C Variant |
 
 <!-- image -->

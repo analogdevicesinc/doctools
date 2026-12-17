@@ -5,28 +5,28 @@
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_68HC16 Module Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                |
-|---------------|-------|------------------------------------------------------------|
-| C1, C2, C3    |     3 | 1µF ceramic capacitors                                     |
-| C4, C5        |     2 | 22µF, 25V radial-lead electrolytic capacitors              |
-| C6, C7        |     2 | 22pF capacitors                                            |
-| C8            |     1 | 0.01µF capacitor                                           |
-| C9            |     0 | Reference designator, not used                             |
-| C10-C14       |     5 | 0.1µF capacitors                                           |
-| D1            |     1 | 1N4001 diode                                               |
-| J1            |     1 | 40-pin right-angle male connector                          |
-| J2            |     1 | 2-circuit terminal block                                   |
-| J3            |     1 | Right-angle printed circuit board mount, DB9 female socket |
-| J4            |     0 | Open                                                       |
-| JU1           |     0 | Open                                                       |
-| JU2           |     0 | Reference designator, not used                             |
-| JU3           |     0 | Open                                                       |
-| JU4           |     0 | Open                                                       |
-| JU5           |     0 | Open                                                       |
-| L1            |     0 | Open                                                       |
-| L2            |     0 | Open                                                       |
-| LED1          |     1 | Light-emitting diode                                       |
-| R1            |     1 | 10M Ω , 5% resistor                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 1µF ceramic capacitors |
+| C4, C5 | 2 | 22µF, 25V radial-lead electrolytic capacitors |
+| C6, C7 | 2 | 22pF capacitors |
+| C8 | 1 | 0.01µF capacitor |
+| C9 | 0 | Reference designator, not used |
+| C10-C14 | 5 | 0.1µF capacitors |
+| D1 | 1 | 1N4001 diode |
+| J1 | 1 | 40-pin right-angle male connector |
+| J2 | 1 | 2-circuit terminal block |
+| J3 | 1 | Right-angle printed circuit board mount, DB9 female socket |
+| J4 | 0 | Open |
+| JU1 | 0 | Open |
+| JU2 | 0 | Reference designator, not used |
+| JU3 | 0 | Open |
+| JU4 | 0 | Open |
+| JU5 | 0 | Open |
+| L1 | 0 | Open |
+| L2 | 0 | Open |
+| LED1 | 1 | Light-emitting diode |
+| R1 | 1 | 10M Ω , 5% resistor |
 
 ## 68HC16 Module \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_General Description
 
@@ -38,27 +38,27 @@ QSPI is a trademark of Motorola Corp.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                |
-|---------------|-------|------------------------------------------------------------|
-| R2            |     1 | 330k Ω , 5% resistor                                       |
-| R3, R4        |     2 | 10k Ω , 5% resistors                                       |
-| R5            |     1 | 470 Ω , 5% resistor                                        |
-| R6            |     1 | 10k Ω SIP resistor                                         |
-| SW1           |     1 | Slide switch                                               |
-| SW2           |     1 | Momentary pushbutton switch                                |
-| U1            |     1 | 68HC16 µC MC68HC16Z1CFC16 (132-pin plastic quad flat pack) |
-| U2            |     1 | Maxim MAX233CPP                                            |
-| U3            |     1 | 27C256 EPROM containing monitor program                    |
-| U4            |     1 | 7805 regulator, TO-220 size                                |
-| U5            |     1 | 62256 (32K x 8) static RAM                                 |
-| U6            |     1 | 74HCT245 bidirectional buffer                              |
-| U7            |     1 | Maxim MAX707CPA                                            |
-| Y1            |     1 | 32.768kHz watch crystal                                    |
-| None          |     4 | Rubber feet                                                |
-| None          |     1 | 28-pin socket for U3                                       |
-| None          |     1 | 20-pin socket for U6                                       |
-| None          |     1 | 3" x 5" printed circuit board                              |
-| None          |     1 | Heatsink for U4, thermalloy # 6078                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2 | 1 | 330k Ω , 5% resistor |
+| R3, R4 | 2 | 10k Ω , 5% resistors |
+| R5 | 1 | 470 Ω , 5% resistor |
+| R6 | 1 | 10k Ω SIP resistor |
+| SW1 | 1 | Slide switch |
+| SW2 | 1 | Momentary pushbutton switch |
+| U1 | 1 | 68HC16 µC MC68HC16Z1CFC16 (132-pin plastic quad flat pack) |
+| U2 | 1 | Maxim MAX233CPP |
+| U3 | 1 | 27C256 EPROM containing monitor program |
+| U4 | 1 | 7805 regulator, TO-220 size |
+| U5 | 1 | 62256 (32K x 8) static RAM |
+| U6 | 1 | 74HCT245 bidirectional buffer |
+| U7 | 1 | Maxim MAX707CPA |
+| Y1 | 1 | 32.768kHz watch crystal |
+| None | 4 | Rubber feet |
+| None | 1 | 28-pin socket for U3 |
+| None | 1 | 20-pin socket for U6 |
+| None | 1 | 3" x 5" printed circuit board |
+| None | 1 | Heatsink for U4, thermalloy # 6078 |
 
 ## 68HC16 Module \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Detailed Description
 
@@ -100,51 +100,51 @@ The 68HC16 µC generates various enable signals for different address ranges. Th
 
 Table 1.  Serial Communications Port J3
 
-|   PIN | NAME   | FUNCTION                                         |
-|-------|--------|--------------------------------------------------|
-|     1 | DCD    | Handshake; hard-wired to DTR and DSR             |
-|     2 | RXD    | RS-232-compatible data output from 68HC16 module |
-|     3 | TXD    | RS-232-compatible data input to 68HC16 module    |
-|     4 | DTR    | Handshake; hard-wired to DCD and DSR             |
-|     5 | GND    | Signal ground connection                         |
-|     6 | DSR    | Handshake; hard-wired to DCD and DTR             |
-|     7 | RTS    | Handshake; hard-wired to CTS                     |
-|     8 | CTS    | Handshake; hard-wired to RTS                     |
-|     9 | None   | Unused                                           |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | DCD | Handshake; hard-wired to DTR and DSR |
+| 2 | RXD | RS-232-compatible data output from 68HC16 module |
+| 3 | TXD | RS-232-compatible data input to 68HC16 module |
+| 4 | DTR | Handshake; hard-wired to DCD and DSR |
+| 5 | GND | Signal ground connection |
+| 6 | DSR | Handshake; hard-wired to DCD and DTR |
+| 7 | RTS | Handshake; hard-wired to CTS |
+| 8 | CTS | Handshake; hard-wired to RTS |
+| 9 | None | Unused |
 
 ## Table 2.  40-Pin Data-Connector Signals
 
-| PIN   | NAME    | FUNCTION                     |
-|-------|---------|------------------------------|
-| 1-4   | GND     | Ground                       |
-| 5, 6  | VPREREG | Unregulated input voltage    |
-| 7, 8  | VCC     | +5V from on-board regulator  |
-| 9     | RD      | Read strobe                  |
-| 10    | WR      | Write strobe                 |
-| 11    | 7E000   | Chip select for 7E000-7E7FF  |
-| 12    | 7E800   | Chip select for 7E800-7EFFF  |
-| 13    | 7F000   | Chip select for 7F000-7F7FF  |
-| 14    | 7F800   | Chip select for 7F800-7FFFF  |
-| 15    | A00     | Address bit 0 (LSB)          |
-| 16    | A01     | Address bit 1                |
-| 17    | A02     | Address bit 2                |
-| 18    | A03     | Address bit 3                |
-| 19    | EXTD0   | Buffered data bus 0 (LSB)    |
-| 20-26 | EXTD1-7 | Buffered data bus bits 1-7   |
-| 27    | IC1     | General I/O port bit 0 (LSB) |
-| 28    | IC2     | General I/O port bit 1       |
-| 29    | IC3     | General I/O port bit 2       |
-| 30    | OC1     | General I/O port bit 3       |
-| 31    | OC2     | General I/O port bit 4       |
-| 32    | OC3     | General I/O port bit 5       |
-| 33    | OC4     | General I/O port bit 6       |
-| 34    | IC4     | General I/O port bit 7       |
-| 35    | MISO    | QSPI master-in, slave-out    |
-| 36    | MOSI    | QSPI master-out, slave-in    |
-| 37    | SCK     | QSPI serial clock            |
-| 38    | PCS0/SS | QSPI chip-select output      |
-| 39    | CLKOUT  | System clock output          |
-| 40    | PWMA    | Pulse-width-modulator output |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1-4 | GND | Ground |
+| 5, 6 | VPREREG | Unregulated input voltage |
+| 7, 8 | VCC | +5V from on-board regulator |
+| 9 | RD | Read strobe |
+| 10 | WR | Write strobe |
+| 11 | 7E000 | Chip select for 7E000-7E7FF |
+| 12 | 7E800 | Chip select for 7E800-7EFFF |
+| 13 | 7F000 | Chip select for 7F000-7F7FF |
+| 14 | 7F800 | Chip select for 7F800-7FFFF |
+| 15 | A00 | Address bit 0 (LSB) |
+| 16 | A01 | Address bit 1 |
+| 17 | A02 | Address bit 2 |
+| 18 | A03 | Address bit 3 |
+| 19 | EXTD0 | Buffered data bus 0 (LSB) |
+| 20-26 | EXTD1-7 | Buffered data bus bits 1-7 |
+| 27 | IC1 | General I/O port bit 0 (LSB) |
+| 28 | IC2 | General I/O port bit 1 |
+| 29 | IC3 | General I/O port bit 2 |
+| 30 | OC1 | General I/O port bit 3 |
+| 31 | OC2 | General I/O port bit 4 |
+| 32 | OC3 | General I/O port bit 5 |
+| 33 | OC4 | General I/O port bit 6 |
+| 34 | IC4 | General I/O port bit 7 |
+| 35 | MISO | QSPI master-in, slave-out |
+| 36 | MOSI | QSPI master-out, slave-in |
+| 37 | SCK | QSPI serial clock |
+| 38 | PCS0/SS | QSPI chip-select output |
+| 39 | CLKOUT | System clock output |
+| 40 | PWMA | Pulse-width-modulator output |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -152,30 +152,30 @@ Table 1.  Serial Communications Port J3
 
 Table 3. 68HC16 Module Memory Map (all address values are in 20-bit hex)
 
-| PIN         | FUNCTION                                      |
-|-------------|-----------------------------------------------|
-| 00000-07FFF | Boot ROM (U3, strobed by CSBOOT)              |
-| 08000-0FFFF | Shadow of boot ROM                            |
-| 10000-17FFF | User RAM (U5, strobed by CS0 and CS2)         |
-| 18000-1FFFF | Shadow of user RAM                            |
-| 20000-203FF | Internal standby RAM; 1kbyte                  |
-| 20400-7DFFF | Unused                                        |
-| 7E000-7E7FF | External chip select (J1 pin 11) (CS7)        |
-| 7E800-7EFFF | External chip select (J1 pin 12) (CS8)        |
-| 7F000-7F7FF | External chip select (J1 pin 13) (CS9)        |
-| 7F800-7FFFF | External chip select (J1 pin 14) (CS10)       |
-| 80000-F7FFF | Not accessed by the 68HC16                    |
-| F8000-FF6FF | Unused                                        |
-| FF700-FF73F | 68HC16's built-in ADC (not used)              |
-| FF740-FF8FF | Unused                                        |
-| FF900-FF93F | General-purpose timer module (GPT)            |
-| FF940-FF9FF | Unused                                        |
-| FFA00-FFA7F | System integration module (SIM)               |
-| FFA80-FFAFF | Unused                                        |
+| PIN | FUNCTION |
+| - | - |
+| 00000-07FFF | Boot ROM (U3, strobed by CSBOOT) |
+| 08000-0FFFF | Shadow of boot ROM |
+| 10000-17FFF | User RAM (U5, strobed by CS0 and CS2) |
+| 18000-1FFFF | Shadow of user RAM |
+| 20000-203FF | Internal standby RAM; 1kbyte |
+| 20400-7DFFF | Unused |
+| 7E000-7E7FF | External chip select (J1 pin 11) (CS7) |
+| 7E800-7EFFF | External chip select (J1 pin 12) (CS8) |
+| 7F000-7F7FF | External chip select (J1 pin 13) (CS9) |
+| 7F800-7FFFF | External chip select (J1 pin 14) (CS10) |
+| 80000-F7FFF | Not accessed by the 68HC16 |
+| F8000-FF6FF | Unused |
+| FF700-FF73F | 68HC16's built-in ADC (not used) |
+| FF740-FF8FF | Unused |
+| FF900-FF93F | General-purpose timer module (GPT) |
+| FF940-FF9FF | Unused |
+| FFA00-FFA7F | System integration module (SIM) |
+| FFA80-FFAFF | Unused |
 | FFB00-FFB07 | Internal standby RAM (SRAM) control registers |
-| FFB08-FFBFF | Unused                                        |
-| FFC00-FFDFF | Queued serial module (QSM)                    |
-| FFE00-FFFFF | Unused                                        |
+| FFB08-FFBFF | Unused |
+| FFC00-FFDFF | Queued serial module (QSM) |
+| FFE00-FFFFF | Unused |
 
 <!-- image -->
 
@@ -207,19 +207,19 @@ If the LED remains on and does not flash, then the problem is either U3 (the EPR
 
 Figure 1. 68HC16 Module Schematic
 
-| ADDRESS RANGE   | CSBOOT   | CS0   | CS1   | CS2   | CS5   | CS6   | CS7   | CS8   | CS9   | CS10   |
-|-----------------|----------|-------|-------|-------|-------|-------|-------|-------|-------|--------|
-| 0xxxx read      | L        | H     | H     | H     | H     | H     | H     | H     | H     | H      |
-| 1xxxx read      | H        | H     | H     | L     | H     | H     | H     | H     | H     | H      |
-| 1xxxx write     | H        | L     | H     | H     | H     | H     | H     | H     | H     | H      |
-| 7E0xx read      | H        | H     | L     | H     | H     | L     | L     | H     | H     | H      |
-| 7E0xx write     | H        | H     | H     | H     | L     | L     | L     | H     | H     | H      |
-| 7E8xx read      | H        | H     | L     | H     | H     | L     | H     | L     | H     | H      |
-| 7E8xx write     | H        | H     | H     | H     | L     | L     | H     | L     | H     | H      |
-| 7F0xx read      | H        | H     | L     | H     | H     | L     | H     | H     | L     | H      |
-| 7F0xx write     | H        | H     | H     | H     | L     | L     | H     | H     | L     | H      |
-| 7F8xx read      | H        | H     | L     | H     | H     | L     | H     | H     | H     | L      |
-| 7F8xx write     | H        | H     | H     | H     | L     | L     | H     | H     | H     | L      |
+| ADDRESS RANGE | CSBOOT | CS0 | CS1 | CS2 | CS5 | CS6 | CS7 | CS8 | CS9 | CS10 |
+| - | - | - | - | - | - | - | - | - | - | - |
+| 0xxxx read | L | H | H | H | H | H | H | H | H | H |
+| 1xxxx read | H | H | H | L | H | H | H | H | H | H |
+| 1xxxx write | H | L | H | H | H | H | H | H | H | H |
+| 7E0xx read | H | H | L | H | H | L | L | H | H | H |
+| 7E0xx write | H | H | H | H | L | L | L | H | H | H |
+| 7E8xx read | H | H | L | H | H | L | H | L | H | H |
+| 7E8xx write | H | H | H | H | L | L | H | L | H | H |
+| 7F0xx read | H | H | L | H | H | L | H | H | L | H |
+| 7F0xx write | H | H | H | H | L | L | H | H | L | H |
+| 7F8xx read | H | H | L | H | H | L | H | H | H | L |
+| 7F8xx write | H | H | H | H | L | L | H | H | H | L |
 
 <!-- image -->
 

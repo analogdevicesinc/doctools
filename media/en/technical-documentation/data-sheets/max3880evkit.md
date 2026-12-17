@@ -3,22 +3,22 @@
 
 The MAX3880 evaluation kit (EV kit) simplifies evaluation  of  the  MAX3880 2.488Gbps, SDH/SONET 1:16 deserializer with clock recovery. The EV kit requires only a single +3.3V supply and includes all the external components necessary to interface with 3.3V CML inputs and LVDS output logic. The board can be connected to the output of a limiting amplifier circuit (such as the MAX3866) and to the input of an LVDS device (such as an overhead termination circuit). A signal generator or stimulus system can be used with an oscilloscope to evaluate the MAX3880's basic functionality.
 
-| DESIGNATION                                                                                                                                                                 |   QTY | DESCRIPTION                                              |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|----------------------------------------------------------|
-| C1, C2, C3, C6, C8, C15, C16, C17                                                                                                                                           |     8 | 0.1µF, 25V min, 10% ceramic capaci- tors (0603)          |
-| C4, C5, C7, C12, C13, C14, C19, C20, C21                                                                                                                                    |     9 | 100pF, 25V min, 10% ceramic capaci- tors (0603)          |
-| C9                                                                                                                                                                          |     1 | 33µF ±10%, 10V min tantalum caps Sprague 293D336X0010C2  |
-| C10                                                                                                                                                                         |     1 | 2.2µF ±10%, 10V min tantalum caps Sprague 293D225X0010A2 |
-| C11                                                                                                                                                                         |     1 | Not installed                                            |
-| C22                                                                                                                                                                         |     1 | 1µF, 25V min, 10% ceramic capacitor (0805)               |
-| D1                                                                                                                                                                          |     1 | PC mount LED                                             |
-| J1-J4                                                                                                                                                                       |     4 | SMA connectors (PC mount)                                |
-| J5-J40                                                                                                                                                                      |    36 | SMB connectors (PC mount)                                |
-| L1, L2, L3                                                                                                                                                                  |     3 | 56nH inductors Coilcraft 0805CS-560XKBC                  |
-| R1                                                                                                                                                                          |     1 | 2k Ω variable resistor                                   |
-| R2, R3                                                                                                                                                                      |     2 | 1k Ω , 1% resistors (0603)                               |
-| R4                                                                                                                                                                          |     1 | 392 Ω , 1% resistor (0603)                               |
-| R5, R6, R11, R13, R14, R16, R17, R19, R20, R22, R23, R25, R26, R28, R29, R31, R32, R34, R35, R37, R38, R40, R41, R43, R44, R46, R47, R49, R50, R51, R52, R54, R55, R57, R58 |    35 | Not installed                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3, C6, C8, C15, C16, C17 | 8 | 0.1µF, 25V min, 10% ceramic capaci- tors (0603) |
+| C4, C5, C7, C12, C13, C14, C19, C20, C21 | 9 | 100pF, 25V min, 10% ceramic capaci- tors (0603) |
+| C9 | 1 | 33µF ±10%, 10V min tantalum caps Sprague 293D336X0010C2 |
+| C10 | 1 | 2.2µF ±10%, 10V min tantalum caps Sprague 293D225X0010A2 |
+| C11 | 1 | Not installed |
+| C22 | 1 | 1µF, 25V min, 10% ceramic capacitor (0805) |
+| D1 | 1 | PC mount LED |
+| J1-J4 | 4 | SMA connectors (PC mount) |
+| J5-J40 | 36 | SMB connectors (PC mount) |
+| L1, L2, L3 | 3 | 56nH inductors Coilcraft 0805CS-560XKBC |
+| R1 | 1 | 2k Ω variable resistor |
+| R2, R3 | 2 | 1k Ω , 1% resistors (0603) |
+| R4 | 1 | 392 Ω , 1% resistor (0603) |
+| R5, R6, R11, R13, R14, R16, R17, R19, R20, R22, R23, R25, R26, R28, R29, R31, R32, R34, R35, R37, R38, R40, R41, R43, R44, R46, R47, R49, R50, R51, R52, R54, R55, R57, R58 | 35 | Not installed |
 
 - ♦ Single +3.3V Supply
 - ♦ Test Point for Monitoring Loss-of-Lock (LOL)
@@ -26,31 +26,31 @@ The MAX3880 evaluation kit (EV kit) simplifies evaluation  of  the  MAX3880 2.48
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE    | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX3880EVKIT | -40°C to +85°C | 64 TQFP-EP   |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3880EVKIT | -40°C to +85°C | 64 TQFP-EP |
 
 ## Component List
 
-| DESIGNATION                                                                        |   QTY | DESCRIPTION                                   |
-|------------------------------------------------------------------------------------|-------|-----------------------------------------------|
-| R7, R12, R15, R18, R21, R24, R27, R30, R33, R36, R39, R42, R45, R48, R53, R56, R59 |    17 | 100 Ω , 1% resistors                          |
-| U1                                                                                 |     1 | MAX3880ECB (64-pin TQFP-EP)                   |
-| GND, +3.3V                                                                         |     2 | Test points                                   |
-| JH1, JH2                                                                           |     2 | Not installed                                 |
-| JU1-JU5                                                                            |     5 | Not installed                                 |
-| JU6, JU7                                                                           |     2 | Shunts                                        |
-| JU6                                                                                |     1 | 3-pin header (0.1" centers)                   |
-| JU7                                                                                |     1 | 2-pin headers (0.1" centers)                  |
-| None                                                                               |     1 | MAX3880 evaluation kit circuit board (Rev. B) |
-| None                                                                               |     1 | MAX3880 data sheet                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R7, R12, R15, R18, R21, R24, R27, R30, R33, R36, R39, R42, R45, R48, R53, R56, R59 | 17 | 100 Ω , 1% resistors |
+| U1 | 1 | MAX3880ECB (64-pin TQFP-EP) |
+| GND, +3.3V | 2 | Test points |
+| JH1, JH2 | 2 | Not installed |
+| JU1-JU5 | 5 | Not installed |
+| JU6, JU7 | 2 | Shunts |
+| JU6 | 1 | 3-pin header (0.1" centers) |
+| JU7 | 1 | 2-pin headers (0.1" centers) |
+| None | 1 | MAX3880 evaluation kit circuit board (Rev. B) |
+| None | 1 | MAX3880 data sheet |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Sprague    | 603-224-1961 | 603-224-1430 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Sprague | 603-224-1961 | 603-224-1430 |
 
 Note: Please indicate that you are using the MAX3880 when contacting these component suppliers.
 
@@ -96,11 +96,11 @@ The MAX3880's performance can be greatly affected by circuit-board layout and de
 
 ## Table 1. Jumpers and Test Points
 
-| NAME   | TYPE       | DESCRIPTION                                                                                | NORMAL POSITION      |
-|--------|------------|--------------------------------------------------------------------------------------------|----------------------|
-| JU6    | 3-pin      | Selects between the ser- ial-data input and the system loopback func- tion of the MAX3880. | Shorted between 2, 3 |
-| JU7    | 2-pin      | Disables PHADJ (R1)                                                                        | Shorted (disabled)   |
-| LOL    | Test Point | Monitors LOL voltage level                                                                 | -                    |
+| NAME | TYPE | DESCRIPTION | NORMAL POSITION |
+| - | - | - | - |
+| JU6 | 3-pin | Selects between the ser- ial-data input and the system loopback func- tion of the MAX3880. | Shorted between 2, 3 |
+| JU7 | 2-pin | Disables PHADJ (R1) | Shorted (disabled) |
+| LOL | Test Point | Monitors LOL voltage level | - |
 
 ## Applications Information
 

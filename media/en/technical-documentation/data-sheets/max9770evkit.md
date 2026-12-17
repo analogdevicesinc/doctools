@@ -5,20 +5,20 @@ The MAX9770 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX9770EVKIT | 0°C to +70°C | 28 TQFN*     |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX9770EVKIT | 0°C to +70°C | 28 TQFN* |
 
 * Package code is T2855N-1.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                    |
-|---------------|-------|------------------------------------------------------------------------------------------------|
-| C1            |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ106MG or TDK C2012X5R0J106M   |
-| C2, C4-C7     |     5 | 1µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K                                 |
-| C3            |     1 | 0.047µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E473K                              |
-| C8-C11        |     4 | 0.47µF ±10%, 10V X5R ceramic capacitors (0603) Taiyo Yuden LMK107BJ474KA or TDK C1608X5R1A474K |
-| C12           |     1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E104J or TDK C1608X7R1E104K       |
-| C13           |     1 | 100pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRP1555C1H101J or Taiyo Yuden UMK105CG101JW |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ106MG or TDK C2012X5R0J106M |
+| C2, C4-C7 | 5 | 1µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K |
+| C3 | 1 | 0.047µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E473K |
+| C8-C11 | 4 | 0.47µF ±10%, 10V X5R ceramic capacitors (0603) Taiyo Yuden LMK107BJ474KA or TDK C1608X5R1A474K |
+| C12 | 1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E104J or TDK C1608X7R1E104K |
+| C13 | 1 | 100pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRP1555C1H101J or Taiyo Yuden UMK105CG101JW |
 
 <!-- image -->
 
@@ -39,22 +39,22 @@ The MAX9770 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Component List
 
-| DESIGNATION                                     |   QTY | DESCRIPTION                               |
-|-------------------------------------------------|-------|-------------------------------------------|
-| C14, C15, C20                                   |     0 | Not installed, ceramic capacitors (0402)  |
-| C16-C19, C21, C22                               |     0 | Not installed, ceramic capacitors (0603)  |
-| L1, L2                                          |     0 | Not installed, power inductors            |
-| J1                                              |     1 | 3.5mm surface-mount stereo headphone jack |
-| JU1-JU6                                         |     6 | 3-pin headers                             |
-| JU7                                             |     1 | 5-pin header                              |
-| JU8                                             |     1 | 2-pin header                              |
-| OUT+, OUT-, FOUT1+, FOUT1-, HPOUTR, HPOUTL, TP1 |     0 | Not installed, test points                |
-| R1                                              |     1 | 49.9 Ω ±1% resistor (0402)                |
-| R2, R3                                          |     0 | Not installed, resistors (0603)           |
-| T1                                              |     0 | Not installed, common-mode choke          |
-| U1                                              |     1 | MAX9770ETI (28-pin 5mm x 5mm thin QFN)    |
-| None                                            |     8 | Shunts                                    |
-| None                                            |     1 | MAX9770/MAX9771 PC board                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C14, C15, C20 | 0 | Not installed, ceramic capacitors (0402) |
+| C16-C19, C21, C22 | 0 | Not installed, ceramic capacitors (0603) |
+| L1, L2 | 0 | Not installed, power inductors |
+| J1 | 1 | 3.5mm surface-mount stereo headphone jack |
+| JU1-JU6 | 6 | 3-pin headers |
+| JU7 | 1 | 5-pin header |
+| JU8 | 1 | 2-pin header |
+| OUT+, OUT-, FOUT1+, FOUT1-, HPOUTR, HPOUTL, TP1 | 0 | Not installed, test points |
+| R1 | 1 | 49.9 Ω ±1% resistor (0402) |
+| R2, R3 | 0 | Not installed, resistors (0603) |
+| T1 | 0 | Not installed, common-mode choke |
+| U1 | 1 | MAX9770ETI (28-pin 5mm x 5mm thin QFN) |
+| None | 8 | Shunts |
+| None | 1 | MAX9770/MAX9771 PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -72,11 +72,11 @@ Maxim Integrated Products 1
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| Murata      | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9770 when contacting these component suppliers.
 
@@ -106,12 +106,12 @@ The MAX9770 is designed to pass FCC class B emissions without additional filteri
 
 Table 1. Cable Length vs. Suggested Output Components
 
-| CABLE LENGTH X (cm)   | OUTPUT CAPACITORS C14 AND C15   | COMMON-MODE CHOKE T1   | LCR FILTER L1, L2, C16-C19, C21, R2, R3   | OUTPUT SPEAKER CONNECTED BETWEEN   |
-|-----------------------|---------------------------------|------------------------|-------------------------------------------|------------------------------------|
-| X < 10                | -                               | -                      | -                                         | OUT+, OUT-                         |
-| 10 < X < 15           | Required (100pF)                | -                      | -                                         | OUT+, OUT-                         |
-| 15 < X < 30           | Required (100pF)                | Required               | -                                         | FOUT1+, FOUT1-                     |
-| X>30                  | -                               | -                      | Required                                  | FOUT2+, FOUT2-                     |
+| CABLE LENGTH X (cm) | OUTPUT CAPACITORS C14 AND C15 | COMMON-MODE CHOKE T1 | LCR FILTER L1, L2, C16-C19, C21, R2, R3 | OUTPUT SPEAKER CONNECTED BETWEEN |
+| - | - | - | - | - |
+| X < 10 | - | - | - | OUT+, OUT- |
+| 10 < X < 15 | Required (100pF) | - | - | OUT+, OUT- |
+| 15 < X < 30 | Required (100pF) | Required | - | FOUT1+, FOUT1- |
+| X>30 | - | - | Required | FOUT2+, FOUT2- |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -127,17 +127,17 @@ Jumpers JU1 and JU2 control the GAIN1 and GAIN2 pins of the MAX9770 IC. The MAX9
 
 Table 3. JU1 and JU2 Jumpers Selection
 
-| SPEAKER MODE GAIN (HPS = 0) (dB)   | HEADPHONE MODE GAIN (HPS = 1) (dB)   | JU1 SHUNT POSITION   | GAIN1 PIN                                         | JU2 SHUNT POSITION   | GAIN2 PIN                                         |
-|------------------------------------|--------------------------------------|----------------------|---------------------------------------------------|----------------------|---------------------------------------------------|
-| 6                                  | -2                                   | Open                 | GAIN1 = HPS, connect pin 2 of JU1 to pin 1 of JU8 | Pins 2 and 3         | GAIN2 = low                                       |
-| 3                                  | 1                                    | Open                 | GAIN1 = HPS, connect pin 2 of JU1 to pin 1 of JU8 | Pins 1 and 2         | GAIN2 = high                                      |
-| 6                                  | 4                                    | Pins 2 and 3         | GAIN1 = low                                       | Open                 | GAIN2 = HPS, connect pin 2 of JU2 to pin 1 of JU8 |
-| 9                                  | 1                                    | Pins 1 and 2         | GAIN1 = high                                      | Open                 | GAIN2 = HPS, connect pin 2 of JU2 to pin 1 of JU8 |
-| 6                                  | 1                                    | Open                 | GIAN1 = HPS, connect pin 2 of JU1 to pin 1 of JU8 | Open                 | GAIN2 = HPS, connect pin 2 of JU2 to pin 1 of JU8 |
-| 0                                  | 1                                    | Pins 1 and 2         | GAIN1 = high                                      | Pins 1 and 2         | GAIN2 = high                                      |
-| 9 (default)                        | -2 (default)                         | Pins 1 and 2         | GAIN1 = high                                      | Pins 2 and 3         | GAIN2 = low                                       |
-| 3                                  | 4                                    | Pins 2 and 3         | GAIN1 = low                                       | Pins 1 and 2         | GAIN2 = high                                      |
-| 6                                  | 7                                    | Pins 2 and 3         | GAIN1 = low                                       | Pins 2 and 3         | GAIN2 = low                                       |
+| SPEAKER MODE GAIN (HPS = 0) (dB) | HEADPHONE MODE GAIN (HPS = 1) (dB) | JU1 SHUNT POSITION | GAIN1 PIN | JU2 SHUNT POSITION | GAIN2 PIN |
+| - | - | - | - | - | - |
+| 6 | -2 | Open | GAIN1 = HPS, connect pin 2 of JU1 to pin 1 of JU8 | Pins 2 and 3 | GAIN2 = low |
+| 3 | 1 | Open | GAIN1 = HPS, connect pin 2 of JU1 to pin 1 of JU8 | Pins 1 and 2 | GAIN2 = high |
+| 6 | 4 | Pins 2 and 3 | GAIN1 = low | Open | GAIN2 = HPS, connect pin 2 of JU2 to pin 1 of JU8 |
+| 9 | 1 | Pins 1 and 2 | GAIN1 = high | Open | GAIN2 = HPS, connect pin 2 of JU2 to pin 1 of JU8 |
+| 6 | 1 | Open | GIAN1 = HPS, connect pin 2 of JU1 to pin 1 of JU8 | Open | GAIN2 = HPS, connect pin 2 of JU2 to pin 1 of JU8 |
+| 0 | 1 | Pins 1 and 2 | GAIN1 = high | Pins 1 and 2 | GAIN2 = high |
+| 9 (default) | -2 (default) | Pins 1 and 2 | GAIN1 = high | Pins 2 and 3 | GAIN2 = low |
+| 3 | 4 | Pins 2 and 3 | GAIN1 = low | Pins 1 and 2 | GAIN2 = high |
+| 6 | 7 | Pins 2 and 3 | GAIN1 = low | Pins 2 and 3 | GAIN2 = low |
 
 Note:
 
@@ -149,13 +149,13 @@ JU8 is closed.
 
 Table 2. Recommended Filtering Components for Outputs with 8 Ω Load
 
-| COMPONENT   | RECOMMENDED VALUE   |
-|-------------|---------------------|
-| L1, L2      | 15µH                |
-| C16, C17    | 0.033µF             |
-| C18, C19    | 0.068µF             |
-| C21         | 0.15µF              |
-| R2, R3      | 22 Ω                |
+| COMPONENT | RECOMMENDED VALUE |
+| - | - |
+| L1, L2 | 15µH |
+| C16, C17 | 0.033µF |
+| C18, C19 | 0.068µF |
+| C21 | 0.15µF |
+| R2, R3 | 22 Ω |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -169,15 +169,15 @@ See Table 4 for JU3, JU4, and JU5 functions.
 
 ## Table 4. JU3, JU4, and JU5 Jumpers Selection
 
-| JU3 SHUNT POSITION         | JU4 SHUNT POSITION         | JU5 SHUNT POSITION         | INPUT SELECTION                                          |
-|----------------------------|----------------------------|----------------------------|----------------------------------------------------------|
-| Pins 2 and 3 (SEL1 = low)  | Pins 2 and 3 (SEL2 = low)  | Pins 2 and 3 (SELM = low)  | All inputs are disabled                                  |
-| Pins 2 and 3 (SEL1 = low)  | Pins 2 and 3 (SEL2 = low)  | Pins 1 and 2 (SELM = high) | VMONO (mono)                                             |
-| Pins 2 and 3 (SEL1 = low)  | Pins 1 and 2 (SEL2 = high) | Pins 2 and 3 (SELM = low)  | VRIN2/VLIN2 (stereo)                                     |
-| Pins 2 and 3 (SEL1 = low)  | Pins 1 and 2 (SEL2 = high) | Pins 1 and 2 (SELM = high) | VRIN2/VLIN2 (stereo), VMONO (mono)                       |
-| Pins 1 and 2 (SEL1 = high) | Pins 2 and 3 (SEL2 = low)  | Pins 2 and 3 (SELM = low)  | VRIN1/VLIN1 (stereo) (default)                           |
-| Pins 1 and 2 (SEL1 = high) | Pins 2 and 3 (SEL2 = low)  | Pins 1 and 2 (SELM = high) | VRIN1/VLIN1 (stereo), VMONO (mono)                       |
-| Pins 1 and 2 (SEL1 = high) | Pins 1 and 2 (SEL2 = high) | Pins 2 and 3 (SELM = low)  | VRIN1/VLIN1 (stereo), VRIN2/VLIN2 (stereo)               |
+| JU3 SHUNT POSITION | JU4 SHUNT POSITION | JU5 SHUNT POSITION | INPUT SELECTION |
+| - | - | - | - |
+| Pins 2 and 3 (SEL1 = low) | Pins 2 and 3 (SEL2 = low) | Pins 2 and 3 (SELM = low) | All inputs are disabled |
+| Pins 2 and 3 (SEL1 = low) | Pins 2 and 3 (SEL2 = low) | Pins 1 and 2 (SELM = high) | VMONO (mono) |
+| Pins 2 and 3 (SEL1 = low) | Pins 1 and 2 (SEL2 = high) | Pins 2 and 3 (SELM = low) | VRIN2/VLIN2 (stereo) |
+| Pins 2 and 3 (SEL1 = low) | Pins 1 and 2 (SEL2 = high) | Pins 1 and 2 (SELM = high) | VRIN2/VLIN2 (stereo), VMONO (mono) |
+| Pins 1 and 2 (SEL1 = high) | Pins 2 and 3 (SEL2 = low) | Pins 2 and 3 (SELM = low) | VRIN1/VLIN1 (stereo) (default) |
+| Pins 1 and 2 (SEL1 = high) | Pins 2 and 3 (SEL2 = low) | Pins 1 and 2 (SELM = high) | VRIN1/VLIN1 (stereo), VMONO (mono) |
+| Pins 1 and 2 (SEL1 = high) | Pins 1 and 2 (SEL2 = high) | Pins 2 and 3 (SELM = low) | VRIN1/VLIN1 (stereo), VRIN2/VLIN2 (stereo) |
 | Pins 1 and 2 (SEL1 = high) | Pins 1 and 2 (SEL2 = high) | Pins 1 and 2 (SELM = high) | VRIN1/VLIN1 (stereo), VRIN2/VLIN2 (stereo), VMONO (mono) |
 
 Note: Refer to Table 2 of the MAX9770 IC data sheet for the multiplex/mixer settings.
@@ -188,10 +188,10 @@ Jumper JU6 controls the shutdown pin ( SHDN )  of  the MAX9770 IC. See Table 5 f
 
 ## Table 5. JU6 Jumper Selection
 
-| SHUNT POSITION         | SHDN PIN         | EV KIT FUNCTION   |
-|------------------------|------------------|-------------------|
-| Pins 1 and 2 (default) | Connected to VDD | EV kit enabled    |
-| Pins 2 and 3           | Connected to GND | Shutdown mode     |
+| SHUNT POSITION | SHDN PIN | EV KIT FUNCTION |
+| - | - | - |
+| Pins 1 and 2 (default) | Connected to VDD | EV kit enabled |
+| Pins 2 and 3 | Connected to GND | Shutdown mode |
 
 ## Switching Frequency Mode (SYNC)
 
@@ -199,12 +199,12 @@ Jumper JU7 provides an option to select the switching frequency of the MAX9770 I
 
 ## Table 6. JU7 Jumper Selection
 
-| SHUNT POSITION         | SYNC PIN                    | INTERNAL OSCILLATOR SWITCHING FREQUENCY      |
-|------------------------|-----------------------------|----------------------------------------------|
-| Pins 1 and 2           | SYNC = low                  | 1.1MHz                                       |
-| Pins 1 and 3           | SYNC = floating             | 1.45MHZ                                      |
-| Pins 1 and 4 (default) | SYNC = high                 | 1.22MHz ± 120kHz (spread-spectrum mode)      |
-| Pins 1 and 5           | SYNC = external clock input | Synchronized to the incoming clock frequency |
+| SHUNT POSITION | SYNC PIN | INTERNAL OSCILLATOR SWITCHING FREQUENCY |
+| - | - | - |
+| Pins 1 and 2 | SYNC = low | 1.1MHz |
+| Pins 1 and 3 | SYNC = floating | 1.45MHZ |
+| Pins 1 and 4 (default) | SYNC = high | 1.22MHz ± 120kHz (spread-spectrum mode) |
+| Pins 1 and 5 | SYNC = external clock input | Synchronized to the incoming clock frequency |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

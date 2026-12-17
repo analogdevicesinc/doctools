@@ -7,30 +7,30 @@
 
 The MAX1215N evaluation kit (EV kit) is a fully assembled and tested printed-circuit board (PCB) that contains all the components necessary to evaluate the performance of the MAX1215N analog-to-digital converter (ADC). The EV kit features a singled-ended-to-differential conversion circuit to drive the MAX1215N inputs. The digital outputs produced by the ADC can be captured with a userprovided high-speed logic analyzer or data-acquisition system. Additionally, the EV kit includes circuitry that generates a differential clock signal from a user-provided single-ended AC signal.
 
-| DESIGNATION                                            |   QTY | DESCRIPTION                                                                                  |
-|--------------------------------------------------------|-------|----------------------------------------------------------------------------------------------|
-| C1-C9, C13, C15, C16, C18, C19, C20, C35-C39, C49, C52 |    22 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A104K TDK C1005X5R1A104K       |
-| C10, C27, C28, C40                                     |     4 | 220µF ±20%, 6.3V tantalum capacitors (C case) AVX TPSC227M006R0250                           |
-| C11, C30                                               |     2 | 22µF ±10%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J226K                             |
-| C12                                                    |     1 | 1pF ± 0.25pF, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H1R0C TDK C1005C0G1H010C      |
-| C14, C33                                               |     2 | 2.2µF ±10%, 6.3V X5R ceramic capacitors (0603) Taiyo Yuden JMK107BJ225KA TDK C1608X5R0J225K  |
-| C21-C24                                                |     4 | 0.22µF ±10%, 6.3V X5R ceramic capacitors (0402) Taiyo Yuden JMK105BJ224KV TDK C1005X5R0J224K |
-| C25, C26, C51, C53, C54, C55                           |     6 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C9, C13, C15, C16, C18, C19, C20, C35-C39, C49, C52 | 22 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A104K TDK C1005X5R1A104K |
+| C10, C27, C28, C40 | 4 | 220µF ±20%, 6.3V tantalum capacitors (C case) AVX TPSC227M006R0250 |
+| C11, C30 | 2 | 22µF ±10%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J226K |
+| C12 | 1 | 1pF ± 0.25pF, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H1R0C TDK C1005C0G1H010C |
+| C14, C33 | 2 | 2.2µF ±10%, 6.3V X5R ceramic capacitors (0603) Taiyo Yuden JMK107BJ225KA TDK C1608X5R0J225K |
+| C21-C24 | 4 | 0.22µF ±10%, 6.3V X5R ceramic capacitors (0402) Taiyo Yuden JMK105BJ224KV TDK C1005X5R0J224K |
+| C25, C26, C51, C53, C54, C55 | 6 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                             |
-|---------------|-------|-----------------------------------------------------------------------------------------|
-| C29, C41      |     2 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106K TDK C2012X5R0J106M  |
-| C31, C43      |     0 | Not installed, ceramic capacitors (0805)                                                |
-| C32, C42      |     2 | 1.0µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K TDK C1608X5R1A105K  |
-| C34, C44      |     0 | Not installed, ceramic capacitors (0603)                                                |
-| C45-C48       |     0 | Not installed, tantalum capacitors (C case)                                             |
-| C50, C56      |     2 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K TDK C1608X7R1H103K |
-| C58-C71       |     0 | Not installed, ceramic capacitors (0402)                                                |
-| CLK, IN       |     2 | SMA PCB vertical-mount connectors                                                       |
-| J1            |     1 | 2 x 4-pin male header, 2.54mm                                                           |
-| J2-J5         |     4 | 2 x 20-pin male headers, 2.54mm                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C29, C41 | 2 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106K TDK C2012X5R0J106M |
+| C31, C43 | 0 | Not installed, ceramic capacitors (0805) |
+| C32, C42 | 2 | 1.0µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K TDK C1608X5R1A105K |
+| C34, C44 | 0 | Not installed, ceramic capacitors (0603) |
+| C45-C48 | 0 | Not installed, tantalum capacitors (C case) |
+| C50, C56 | 2 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K TDK C1608X7R1H103K |
+| C58-C71 | 0 | Not installed, ceramic capacitors (0402) |
+| CLK, IN | 2 | SMA PCB vertical-mount connectors |
+| J1 | 1 | 2 x 4-pin male header, 2.54mm |
+| J2-J5 | 4 | 2 x 20-pin male headers, 2.54mm |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -50,32 +50,32 @@ Features
 
 ## Ordering Information
 
-| PART           | TEMP RANGE    | IC PACKAGE   |
-|----------------|---------------|--------------|
-| MAX1215NEVKIT# | 0°C to +70°C* | 68 QFN-EP**  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1215NEVKIT# | 0°C to +70°C* | 68 QFN-EP** |
 
 ## MAX1215N Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATION                                           |   QTY | DESCRIPTION                                                                       |
-|-------------------------------------------------------|-------|-----------------------------------------------------------------------------------|
-| JU1, JU2, JU3, JU5                                    |     4 | 3-pin headers                                                                     |
-| JU4                                                   |     0 | Not installed, 2-pin header                                                       |
-| JU6                                                   |     0 | Not installed, 3-pin header                                                       |
-| R1, R11, R13                                          |     0 | Not installed, resistors (0603)                                                   |
-| R2, R4-R7, R10, R12, R14, R15, R38, R39, R41, R43-R79 |    49 | 49.9 Ω ±1% resistors (0402)                                                       |
-| R3, R82                                               |     2 | 0 Ω resistors (0603)                                                              |
-| R8, R9                                                |     2 | 24.9 Ω ± 0.1% resistors (0603) IRC PFC-W0603RLF-02-24R9-B                         |
-| R16, R17                                              |     2 | 10 Ω ±1% resistors (0603)                                                         |
-| R18-R24, R28-R32, R34, R35                            |    14 | 100 Ω ±1% resistors (0603)                                                        |
-| R25, R37                                              |     2 | 510 Ω ±5% resistors (0603)                                                        |
-| R26                                                   |     1 | 10k Ω ±1% resistor (0603)                                                         |
-| R27                                                   |     1 | 5k Ω potentiometer, 19-turn, 3/8in Vishay T93YB-5K-10-D06 or Mouser 72-T93YB-5K   |
-| R33                                                   |     1 | 3.16k Ω ±1% resistor (0603)                                                       |
-| R36                                                   |     1 | 1.82k Ω ±1% resistor (0603)                                                       |
-| R40                                                   |     1 | 100k Ω potentiometer, 12-turn, 1/4in Bourns 3266W-1-104 or Mouser 652-3266W-1-104 |
-| R42                                                   |     1 | 13k Ω ±1% resistor (0603)                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2, JU3, JU5 | 4 | 3-pin headers |
+| JU4 | 0 | Not installed, 2-pin header |
+| JU6 | 0 | Not installed, 3-pin header |
+| R1, R11, R13 | 0 | Not installed, resistors (0603) |
+| R2, R4-R7, R10, R12, R14, R15, R38, R39, R41, R43-R79 | 49 | 49.9 Ω ±1% resistors (0402) |
+| R3, R82 | 2 | 0 Ω resistors (0603) |
+| R8, R9 | 2 | 24.9 Ω ± 0.1% resistors (0603) IRC PFC-W0603RLF-02-24R9-B |
+| R16, R17 | 2 | 10 Ω ±1% resistors (0603) |
+| R18-R24, R28-R32, R34, R35 | 14 | 100 Ω ±1% resistors (0603) |
+| R25, R37 | 2 | 510 Ω ±5% resistors (0603) |
+| R26 | 1 | 10k Ω ±1% resistor (0603) |
+| R27 | 1 | 5k Ω potentiometer, 19-turn, 3/8in Vishay T93YB-5K-10-D06 or Mouser 72-T93YB-5K |
+| R33 | 1 | 3.16k Ω ±1% resistor (0603) |
+| R36 | 1 | 1.82k Ω ±1% resistor (0603) |
+| R40 | 1 | 100k Ω potentiometer, 12-turn, 1/4in Bourns 3266W-1-104 or Mouser 652-3266W-1-104 |
+| R42 | 1 | 13k Ω ±1% resistor (0603) |
 
 ## Quick Start
 
@@ -86,33 +86,33 @@ Before beginning, the following equipment is needed:
 - DC power supplies:
 - One signal generator with low-phase noise and low jitter  for  clock  input  (e.g.,  HP/Agilent  8644B);  bandpass filtering  is  strongly  recommended (e.g., Allen Avionics, K&amp;L Microwave)
 
-| Analog   | (VCC)   | 1.8V, 1A    |
-|----------|---------|-------------|
-| Digital  | (OVCC)  | 1.8V, 200mA |
-| Clock    | (VCLK)  | 3.3V, 200mA |
-| Buffers  | (VPECL) | 3.3V, 400mA |
+| Analog | (VCC) | 1.8V, 1A |
+| - | - | - |
+| Digital | (OVCC) | 1.8V, 200mA |
+| Clock | (VCLK) | 3.3V, 200mA |
+| Buffers | (VPECL) | 3.3V, 400mA |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                   |
-|---------------|-------|---------------------------------------------------------------------------------------------------------------|
-| R80           |     0 | Not installed, resistor-shorted by PC trace (0603)                                                            |
-| R81           |     1 | 0 Ω resistor (0402)                                                                                           |
-| T1            |     1 | 1:1 800MHz RF transformer Mini-Circuits ADT1-1WT+                                                             |
-| T2            |     1 | 1:1 250MHz RF transformer Coilcraft TTWB2010-1LB                                                              |
-| TP1           |     1 | Red test point                                                                                                |
-| U1            |     1 | MAX1215NEGK+D (68-pin QFN-EP, 10mm x 10mm)                                                                    |
-| U2            |     1 | MAX9388EUP+ differential 4:1 multiplexer (20-pin TSSOP)                                                       |
-| U3-U6         |     4 | 3.3V ECL quad differential receivers (20-pin SO) On Semiconductor MC100LVEL17DWG Digi-Key MC100LVEL17DWGOS-NG |
-| Y1            |     0 | Not installed, clock oscillator (9mm x 14mm)                                                                  |
-| -             |     5 | Shunts                                                                                                        |
-| -             |     1 | PCB: MAX1215N Evaluation Kit#                                                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R80 | 0 | Not installed, resistor-shorted by PC trace (0603) |
+| R81 | 1 | 0 Ω resistor (0402) |
+| T1 | 1 | 1:1 800MHz RF transformer Mini-Circuits ADT1-1WT+ |
+| T2 | 1 | 1:1 250MHz RF transformer Coilcraft TTWB2010-1LB |
+| TP1 | 1 | Red test point |
+| U1 | 1 | MAX1215NEGK+D (68-pin QFN-EP, 10mm x 10mm) |
+| U2 | 1 | MAX9388EUP+ differential 4:1 multiplexer (20-pin TSSOP) |
+| U3-U6 | 4 | 3.3V ECL quad differential receivers (20-pin SO) On Semiconductor MC100LVEL17DWG Digi-Key MC100LVEL17DWGOS-NG |
+| Y1 | 0 | Not installed, clock oscillator (9mm x 14mm) |
+| - | 5 | Shunts |
+| - | 1 | PCB: MAX1215N Evaluation Kit# |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| AVX Corp.  | 843-946-0238 | www.avxcorp.com       |
-| IRC        | 361-992-7900 | www.irctt.com         |
-| TDK Corp.  | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corp. | 843-946-0238 | www.avxcorp.com |
+| IRC | 361-992-7900 | www.irctt.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note : Indicate that you are using the MAX1215N when contacting these component suppliers.
 
@@ -178,19 +178,19 @@ The output clock duty cycle at U2 can be set to a fixed 50% duty cycle or can be
 
 Table 1. Clock Duty Cycle (JU5)
 
-| SHUNT POSITION   | U2 D0 PIN                      | FUNCTION                                |
-|------------------|--------------------------------|-----------------------------------------|
-| 1-2              | Connected to potentiometer R27 | Clock duty cycle is adjustable with R27 |
-| 2-3*             | Connected to VBB2              | Clock duty cycle is set to 50%          |
+| SHUNT POSITION | U2 D0 PIN | FUNCTION |
+| - | - | - |
+| 1-2 | Connected to potentiometer R27 | Clock duty cycle is adjustable with R27 |
+| 2-3* | Connected to VBB2 | Clock duty cycle is set to 50% |
 
 The MAX1215N EV kit also provides circuitry so the user can install a crystal oscillator (Y1, Valpey Fisher VF561E series recommended) to generate an on-board differential  clock source. The differential line receiver and multiplexer IC (U2) can be configured to select between the SMA CLK signal and the crystal oscillator Y1 output signal by using jumper JU1. See Table 2 for configuring jumper JU1. Note: The crystal oscillator's duty cycle cannot be adjusted with jumper JU5.
 
 ## Table 2. Selecting Clock Source (JU1)
 
-| SHUNT POSITION   | U2 SEL0 PIN       | CLOCK SOURCE SELECTION        |
-|------------------|-------------------|-------------------------------|
-| 1-2              | Connected to VCLK | Selects crystal oscillator Y1 |
-| 2-3*             | Connected to GND  | Selects SMA CLK input         |
+| SHUNT POSITION | U2 SEL0 PIN | CLOCK SOURCE SELECTION |
+| - | - | - |
+| 1-2 | Connected to VCLK | Selects crystal oscillator Y1 |
+| 2-3* | Connected to GND | Selects SMA CLK input |
 
 ## Clock Divider
 
@@ -198,10 +198,10 @@ The MAX1215N features an internal divide-by-two clock divider. Use jumper JU2 to
 
 Table 3. Clock-Divider Shunt Settings (JU2)
 
-| SHUNT POSITION   | MAX1215N CLKDIV PIN   | DESCRIPTION               |
-|------------------|-----------------------|---------------------------|
-| 1-2*             | Connected to VCC      | Clock signal divided by 1 |
-| 2-3              | Connected to GND      | Clock signal divided by 2 |
+| SHUNT POSITION | MAX1215N CLKDIV PIN | DESCRIPTION |
+| - | - | - |
+| 1-2* | Connected to VCC | Clock signal divided by 1 |
+| 2-3 | Connected to GND | Clock signal divided by 2 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -222,12 +222,12 @@ There are two methods to set the full-scale range (FSR) of the MAX1215N. The MAX
 
 Table 4. Reference Shunt Settings (J1)
 
-| SHUNT POSITION   | DESCRIPTION                                                                       |
-|------------------|-----------------------------------------------------------------------------------|
-| 1-2              | Internal reference disabled. Apply an external reference voltage to the REFIO pad |
-| 3-4*             | Internal reference enabled                                                        |
-| 5-6              | Increases FSR through potentiometer R40                                           |
-| 7-8              | Decreases FSR through potentiometer R40                                           |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2 | Internal reference disabled. Apply an external reference voltage to the REFIO pad |
+| 3-4* | Internal reference enabled |
+| 5-6 | Increases FSR through potentiometer R40 |
+| 7-8 | Decreases FSR through potentiometer R40 |
 
 ## Output Signal
 
@@ -243,45 +243,45 @@ The digital output coding can be chosen to be either in two's-complement or stra
 
 Table 5. Output-Format Shunt Settings (JU3)
 
-| SHUNT POSITION   | MAX1215N T /B PIN   | DESCRIPTION                              |
-|------------------|---------------------|------------------------------------------|
-| 1-2              | Connected to VCC    | Digital output in straight offset binary |
-| 2-3*             | Connected to GND    | Digital output in two's complement       |
+| SHUNT POSITION | MAX1215N T /B PIN | DESCRIPTION |
+| - | - | - |
+| 1-2 | Connected to VCC | Digital output in straight offset binary |
+| 2-3* | Connected to GND | Digital output in two's complement |
 
 *Default position.
 
 ## Table 6. Output Bit Locations
 
-| BIT   | BIT   | UNBUFFERED (LVDS)   | BUFFERED (LVPECL)   | BIT   | BIT   | DESCRIPTION         |
-|-------|-------|---------------------|---------------------|-------|-------|---------------------|
-| D11   | P     | J2-10               | J4-10               | P     | LD11  | MSB                 |
-| D11   | N     | J2-9                | J4-9                | N     | LD11  | MSB                 |
-|       | P     | J2-16               | J4-16               | P     | LD10  |                     |
-|       | N     | J2-15               | J4-15               | N     | LD10  |                     |
-| D9    | P     | J2-22               | J4-22               | P     | LD9   |                     |
-| D9    | N     | J2-21               | J4-21               | N     | LD9   |                     |
-| D8    | P     | J2-28               | J4-28               | P     | LD8   |                     |
-| D8    | N     | J2-27               | J4-27               | N     | LD8   |                     |
-| D7    | P     | J2-34               | J4-34               | P     | LD7   |                     |
-| D7    | N     | J2-33               | J4-33               | N     | LD7   |                     |
-| D6    | P     | J2-40               | J4-40               | P     |       |                     |
-| D6    | N     | J2-39               | J4-39               | N     |       |                     |
-| D5    | P     | J3-8                | J5-8                | P     | LD5   | Data bits           |
-| D5    | N     | J3-7                | J5-7                | N     | LD5   |                     |
-| D4    | P     | J3-14               | J5-14               | P     | LD4   |                     |
-| D4    | N     | J3-13               | J5-13               | N     | LD4   |                     |
-|       | P     | J3-20               | J5-20               | P     |       |                     |
-|       | N     | J3-19               | J5-19               | N     |       |                     |
-| D2    | P     | J3-26               | J5-26               | P     | LD2   |                     |
-| D2    | N     | J3-25               | J5-25               | N     | LD2   |                     |
-| D1    | P     | J3-32               | J5-32               | P     |       |                     |
-| D1    | N     | J3-31               | J5-31               | N     |       |                     |
-| D0    | P     | J3-38               | J5-38               | P     | LD0   | LSB                 |
-| D0    | N     | J3-37               | J5-37               | N     | LD0   | LSB                 |
-| OR    | P     | J2-4                | J4-4                | P     | LOR   | Overrange bit       |
-| OR    | N     | J2-3                | J4-3                | N     | LOR   | Overrange bit       |
-| DCLK  | P     | J3-2                | J5-2                | P     | LDC0  | Clock output signal |
-| DCLK  | N     | J3-1                | J5-1                | N     | LDC0  | Clock output signal |
+| BIT | BIT | UNBUFFERED (LVDS) | BUFFERED (LVPECL) | BIT | BIT | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| D11 | P | J2-10 | J4-10 | P | LD11 | MSB |
+| D11 | N | J2-9 | J4-9 | N | LD11 | MSB |
+|  | P | J2-16 | J4-16 | P | LD10 |  |
+|  | N | J2-15 | J4-15 | N | LD10 |  |
+| D9 | P | J2-22 | J4-22 | P | LD9 |  |
+| D9 | N | J2-21 | J4-21 | N | LD9 |  |
+| D8 | P | J2-28 | J4-28 | P | LD8 |  |
+| D8 | N | J2-27 | J4-27 | N | LD8 |  |
+| D7 | P | J2-34 | J4-34 | P | LD7 |  |
+| D7 | N | J2-33 | J4-33 | N | LD7 |  |
+| D6 | P | J2-40 | J4-40 | P |  |  |
+| D6 | N | J2-39 | J4-39 | N |  |  |
+| D5 | P | J3-8 | J5-8 | P | LD5 | Data bits |
+| D5 | N | J3-7 | J5-7 | N | LD5 |  |
+| D4 | P | J3-14 | J5-14 | P | LD4 |  |
+| D4 | N | J3-13 | J5-13 | N | LD4 |  |
+|  | P | J3-20 | J5-20 | P |  |  |
+|  | N | J3-19 | J5-19 | N |  |  |
+| D2 | P | J3-26 | J5-26 | P | LD2 |  |
+| D2 | N | J3-25 | J5-25 | N | LD2 |  |
+| D1 | P | J3-32 | J5-32 | P |  |  |
+| D1 | N | J3-31 | J5-31 | N |  |  |
+| D0 | P | J3-38 | J5-38 | P | LD0 | LSB |
+| D0 | N | J3-37 | J5-37 | N | LD0 | LSB |
+| OR | P | J2-4 | J4-4 | P | LOR | Overrange bit |
+| OR | N | J2-3 | J4-3 | N | LOR | Overrange bit |
+| DCLK | P | J3-2 | J5-2 | P | LDC0 | Clock output signal |
+| DCLK | N | J3-1 | J5-1 | N | LDC0 | Clock output signal |
 
 <!-- image -->
 

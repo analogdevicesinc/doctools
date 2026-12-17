@@ -66,13 +66,13 @@ The  MAX20800  switching  regulator  performs  MPPT stepping  every  0.4ms.  Thi
 
 The output voltage and current are electronically limited by the switching regulator as described in the table below.
 
-| IC PART   |   OUTPUTVOLTAGE LIMIT (V) |   OUTPUTCURRENT LIMIT (A) |
-|-----------|---------------------------|---------------------------|
-| MAX20800  |                      11.7 |                      11.3 |
-| MAX20800A |                      13.6 |                      11.3 |
-| MAX20801A |                      10.6 |                      11.9 |
-| MAX20801B |                      11.2 |                      11.9 |
-| MAX20801C |                      12.4 |                      11.9 |
+| IC PART | OUTPUTVOLTAGE LIMIT (V) | OUTPUTCURRENT LIMIT (A) |
+| - | - | - |
+| MAX20800 | 11.7 | 11.3 |
+| MAX20800A | 13.6 | 11.3 |
+| MAX20801A | 10.6 | 11.9 |
+| MAX20801B | 11.2 | 11.9 |
+| MAX20801C | 12.4 | 11.9 |
 
 ## Evaluates: MAX20800, MAX20801
 
@@ -104,20 +104,20 @@ Carefully  note  the  connection  order  and  polarity  of  PV input  terminals 
 
 ## Component List
 
-| PART                                                                                                  |   QTY | DESCRIPTION                                  |
-|-------------------------------------------------------------------------------------------------------|-------|----------------------------------------------|
-| U1, U2, U3                                                                                            |     3 | MAX208000 MPPT Regulation IC                 |
-| D2                                                                                                    |     1 | SCHOTTKY RECTIFIER, 10A, 200V, POWERDI5      |
-| L1, L2, L3                                                                                            |     3 | POWER INDUCTOR                               |
-| C21                                                                                                   |     1 | Capacitor, 0.1µF, 100V, X7R, 0603            |
-| C19, C101, C103, C104, C106-C110, C202-C205, C207- C210, C301-C304, C307-C309, C315- C318, C320, C337 |    30 | Capacitor, 10µF ± 10%, 20%, 25V, X6S, 0805   |
-| C111, C211, C311                                                                                      |     3 | Capacitor, 1.0µF ± 10%, 20%, 6.3V, X6S, 0402 |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| U1, U2, U3 | 3 | MAX208000 MPPT Regulation IC |
+| D2 | 1 | SCHOTTKY RECTIFIER, 10A, 200V, POWERDI5 |
+| L1, L2, L3 | 3 | POWER INDUCTOR |
+| C21 | 1 | Capacitor, 0.1µF, 100V, X7R, 0603 |
+| C19, C101, C103, C104, C106-C110, C202-C205, C207- C210, C301-C304, C307-C309, C315- C318, C320, C337 | 30 | Capacitor, 10µF ± 10%, 20%, 25V, X6S, 0805 |
+| C111, C211, C311 | 3 | Capacitor, 1.0µF ± 10%, 20%, 6.3V, X6S, 0402 |
 
 ## Ordering Information
 
-| PART            | TYPE                 |
-|-----------------|----------------------|
-| MAX20800EVKIT#  | EV Kit for MAX20800  |
+| PART | TYPE |
+| - | - |
+| MAX20800EVKIT# | EV Kit for MAX20800 |
 | MAX20800AEVKIT# | EV Kit for MAX20800A |
 | MAX20801AEVKIT# | EV Kit for MAX20801A |
 | MAX20801BEVKIT# | EV Kit for MAX20801B |
@@ -125,13 +125,13 @@ Carefully  note  the  connection  order  and  polarity  of  PV input  terminals 
 
 Evaluates: MAX20800, MAX20801
 
-| PART                                                      |   QTY | DESCRIPTION                                   |
-|-----------------------------------------------------------|-------|-----------------------------------------------|
-| C112, C212, C312                                          |     3 | Capacitor, 0.22µF ± 10%, 20%, 6.3V, X6S, 0402 |
-| C66-C68, C79, C80, C94, C95, C323, C326, C332, C333, C335 |    12 | Capacitor, 0.1µF ± 10%, 20%, 25V, X7R, 0402   |
-| R15                                                       |     1 | Resistor, 10Ω ± 5%, 0.1W, 0402                |
-| C21                                                       |     1 | Capacitor, 0.1µF ± 10%, 20%, 100V, X7R, 0603  |
-|                                                           |     1 | PCB# 35 - 900368 - 03 - 00                    |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C112, C212, C312 | 3 | Capacitor, 0.22µF ± 10%, 20%, 6.3V, X6S, 0402 |
+| C66-C68, C79, C80, C94, C95, C323, C326, C332, C333, C335 | 12 | Capacitor, 0.1µF ± 10%, 20%, 25V, X7R, 0402 |
+| R15 | 1 | Resistor, 10Ω ± 5%, 0.1W, 0402 |
+| C21 | 1 | Capacitor, 0.1µF ± 10%, 20%, 100V, X7R, 0603 |
+|  | 1 | PCB# 35 - 900368 - 03 - 00 |
 
 │
 
@@ -185,10 +185,10 @@ MAX20800 EV Kit-Component Placement
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION       | PAGES CHANGED   |
-|-------------------|-----------------|-------------------|-----------------|
-|                 0 | 2/19            | Initial release   | -               |
-|                 1 | 5/21            | Updated schematic | 4               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/19 | Initial release | - |
+| 1 | 5/21 | Updated schematic | 4 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

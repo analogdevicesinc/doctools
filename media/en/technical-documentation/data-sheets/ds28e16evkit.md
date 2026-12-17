@@ -20,13 +20,13 @@ The DS28E16 evaluation kit (EV kit) provides the hardware and software necessary
 
 ## EV Kit Contents
 
-|   QTY | DESCRIPTION                                               |
-|-------|-----------------------------------------------------------|
-|     5 | DS28E16 DeepCover SHA-3 1-Wire Authenticator (6-pin TDFN) |
-|     5 | DS2477Q+ DeepCover SHA-3 Coprocessor (6-pin TDFN)         |
-|     2 | DS9121BQ+ Socket Board (6-pin TDFN)                       |
-|     1 | DS9481P-300# USB to 1-Wire/I2C Adapter                    |
-|     1 | USB Type-A to Micro-USB Type-B Cable                      |
+| QTY | DESCRIPTION |
+| - | - |
+| 5 | DS28E16 DeepCover SHA-3 1-Wire Authenticator (6-pin TDFN) |
+| 5 | DS2477Q+ DeepCover SHA-3 Coprocessor (6-pin TDFN) |
+| 2 | DS9121BQ+ Socket Board (6-pin TDFN) |
+| 1 | DS9481P-300# USB to 1-Wire/I2C Adapter |
+| 1 | USB Type-A to Micro-USB Type-B Cable |
 
 Windows is a registered trademark and service mark of Microsoft Corporation.
 
@@ -92,44 +92,44 @@ Figure 4. Main Program Screen
 
 ## Table 1. Program Flows
 
-| FLOW                          | DESCRIPTION                                                                                                                     |
-|-------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| Configure Device              | Configure DS28E16 memory page data, memory page protections, and disable device setup.                                          |
-| Read Device                   | Read all available information from the device including memory page data, memory page protections, MAN ID, and device version. |
-| Configure Coprocessor         | Configure DS2477 coprocessor with Master Secret for the Authenticate with Coprocessor flow.                                     |
-| Authenticate with Coprocessor | Authenticate DS28E16 with DS2477 coprocessor used for cryptographic and 1-Wire operations.                                      |
-| Authenticate with Software    | Authenticate DS28E16 with software used for cryptographic operations.                                                           |
-| Decrement Counter             | Decrement the DS28E16 counter. Page 2 must have been set in the Configure Device flow.                                          |
-| Disable Device                | Permanently disable DS28E16 device. The disable device password must have been set in the Configure Device flow.                |
+| FLOW | DESCRIPTION |
+| - | - |
+| Configure Device | Configure DS28E16 memory page data, memory page protections, and disable device setup. |
+| Read Device | Read all available information from the device including memory page data, memory page protections, MAN ID, and device version. |
+| Configure Coprocessor | Configure DS2477 coprocessor with Master Secret for the Authenticate with Coprocessor flow. |
+| Authenticate with Coprocessor | Authenticate DS28E16 with DS2477 coprocessor used for cryptographic and 1-Wire operations. |
+| Authenticate with Software | Authenticate DS28E16 with software used for cryptographic operations. |
+| Decrement Counter | Decrement the DS28E16 counter. Page 2 must have been set in the Configure Device flow. |
+| Disable Device | Permanently disable DS28E16 device. The disable device password must have been set in the Configure Device flow. |
 
 ## Table 2. 1-Wire Communication Legends
 
-| TBD      | TBD                          |
-|----------|------------------------------|
-| HH       | Written byte                 |
-| [HH]     | Read byte                    |
-| RP       | Reset with presence pulse    |
-| RN       | Reset with no presence pulse |
-| <SP_ON>  | Strong pull-up on            |
-| <SP_OFF> | Strong pull-up off           |
-| <STD>    | Standard speed               |
-| <OVR>    | Overdrive speed              |
-| <DELAYn> | Delay for n milliseconds     |
+| TBD | TBD |
+| - | - |
+| HH | Written byte |
+| [HH] | Read byte |
+| RP | Reset with presence pulse |
+| RN | Reset with no presence pulse |
+| <SP_ON> | Strong pull-up on |
+| <SP_OFF> | Strong pull-up off |
+| <STD> | Standard speed |
+| <OVR> | Overdrive speed |
+| <DELAYn> | Delay for n milliseconds |
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | DS28E16EVKIT# | EV Kit |
 
 ## Table 3. I 2 C Communication Legend
 
-| TBD   | TBD             |
-|-------|-----------------|
-| HH    | Written byte    |
-| [HH]  | Read byte       |
-| S     | Start condition |
-| P     | Stop condition  |
+| TBD | TBD |
+| - | - |
+| HH | Written byte |
+| [HH] | Read byte |
+| S | Start condition |
+| P | Stop condition |
 
 │
 
@@ -137,18 +137,18 @@ Evaluates: DS28E16 and DS2477
 
 ## DS28E16 EV Kit Bill of Materials
 
-| DESIGNATOR   |   QTY | DESCRIPTION                           | MANUFACTURER                | PART NUMBER        |
-|--------------|-------|---------------------------------------|-----------------------------|--------------------|
-| J1           |     1 | CONN FEMALE 6POS .100' R/AGOLD        | Sullins Connector Solutions | PPPC061LGBN-RC     |
-| J2           |     1 | CONN HEADER 6 POS RA2.54              | Wurth Electronics Inc.      | 61300611021        |
-| TP1-TP6      |     6 | TEST POINT PC MULTI PURPOSE BLK       | Keystone Electronics        | 5011               |
-| U1           |     1 | SOCKET+, IC TDFN, 3MM, 3x2, CLAMSHELL | PLASTRONICS                 | 06QN10T23030       |
-| C1           |     1 | CAP CER 0.47UF 16V X7R 0603           | KEMET                       | C0603C474K4RACTU   |
-| D1           |     1 | LED GREEN CLEAR 0603 SMD              | Dialight                    | 5988081107F        |
-| JB1-JB5      |     5 | CONN HEADER 2 POS 2.54                | Wurth Electronics Inc.      | 61300211121        |
-| Q1           |     1 | MOSFET N-CH 50V 200MA SOT-23          | ON Semiconductor            | BSS138LT1G         |
-| R1, R3       |     2 | RES SMD 10K OHM 0.1% 1/10W 0603       | Bourns Inc.                 | CRT0603-BY-10R0ELF |
-| R2           |     1 | RES SMD, 3.3K OHM, 1%, 0603           | Yageo                       | RC0402JR-071K5L    |
+| DESIGNATOR | QTY | DESCRIPTION | MANUFACTURER | PART NUMBER |
+| - | - | - | - | - |
+| J1 | 1 | CONN FEMALE 6POS .100' R/AGOLD | Sullins Connector Solutions | PPPC061LGBN-RC |
+| J2 | 1 | CONN HEADER 6 POS RA2.54 | Wurth Electronics Inc. | 61300611021 |
+| TP1-TP6 | 6 | TEST POINT PC MULTI PURPOSE BLK | Keystone Electronics | 5011 |
+| U1 | 1 | SOCKET+, IC TDFN, 3MM, 3x2, CLAMSHELL | PLASTRONICS | 06QN10T23030 |
+| C1 | 1 | CAP CER 0.47UF 16V X7R 0603 | KEMET | C0603C474K4RACTU |
+| D1 | 1 | LED GREEN CLEAR 0603 SMD | Dialight | 5988081107F |
+| JB1-JB5 | 5 | CONN HEADER 2 POS 2.54 | Wurth Electronics Inc. | 61300211121 |
+| Q1 | 1 | MOSFET N-CH 50V 200MA SOT-23 | ON Semiconductor | BSS138LT1G |
+| R1, R3 | 2 | RES SMD 10K OHM 0.1% 1/10W 0603 | Bourns Inc. | CRT0603-BY-10R0ELF |
+| R2 | 1 | RES SMD, 3.3K OHM, 1%, 0603 | Yageo | RC0402JR-071K5L |
 
 ## DS28E16 EV Kit Schematic
 
@@ -160,9 +160,9 @@ Evaluates: DS28E16 and DS2477
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/19            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

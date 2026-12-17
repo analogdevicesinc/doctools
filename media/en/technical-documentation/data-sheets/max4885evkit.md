@@ -5,14 +5,14 @@ The MAX4885 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 VGA input/output connections are provided to easily interface the MAX4885 EV kit with VGA-compatible devices. The EV kit gives the option to use a single 5V DC power supply (V+) or a single 9V battery (VBATT) with 5V regulation for V+. In either power-supply input configuration, 3.3V on-board regulation is provided for VCL.
 
-| DESIGNATION                                                                                                            |   QTY | DESCRIPTION                                                                                  |
-|------------------------------------------------------------------------------------------------------------------------|-------|----------------------------------------------------------------------------------------------|
-| BATT                                                                                                                   |     1 | Vertical 9V PC snap-on connector                                                             |
-| B_0, B_1, B_2, DDCA0, DDCA1, DDCA2, DDCB0, DDCB1, DDCB2, G_0, G_1, G_2, GND (3), H0, H1, H2, R_0, R_1, R_2, V0, V1, V2 |    24 | Test points                                                                                  |
-| C1-C4                                                                                                                  |     4 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K TDK C1608X7R1C104K       |
-| C5                                                                                                                     |     1 | 0.1µF ±10%, 50V X5R ceramic capacitor (0603) Murata GRM188R71H104K TDK C1608X7R1H104K        |
-| C6                                                                                                                     |     1 | 2.2µF ±10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A225K Taiyo Yuden LMK107BJ225KA |
-| D1-D4                                                                                                                  |     4 | Green surface-mount LEDs (0805)                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| BATT | 1 | Vertical 9V PC snap-on connector |
+| B_0, B_1, B_2, DDCA0, DDCA1, DDCA2, DDCB0, DDCB1, DDCB2, G_0, G_1, G_2, GND (3), H0, H1, H2, R_0, R_1, R_2, V0, V1, V2 | 24 | Test points |
+| C1-C4 | 4 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K TDK C1608X7R1C104K |
+| C5 | 1 | 0.1µF ±10%, 50V X5R ceramic capacitor (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| C6 | 1 | 2.2µF ±10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A225K Taiyo Yuden LMK107BJ225KA |
+| D1-D4 | 4 | Green surface-mount LEDs (0805) |
 
 <!-- image -->
 
@@ -29,34 +29,34 @@ VGA input/output connections are provided to easily interface the MAX4885 EV kit
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX4885EVKIT+ | EV Kit |
 
 ## Component List
 
 *EP = Exposed pad.
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                                                       |
-|------------------|-------|-------------------------------------------------------------------------------------------------------------------|
-| D5               |     1 | 3.3V shunt voltage reference (3 SC70) Maxim LM4040AEX3-3.3+ (Top Mark: ANY) Maxim LM4040DEX3-3.3+ (Top Mark: AOB) |
-| JU1-JU5          |     5 | 3-pin headers                                                                                                     |
-| R1-R4            |     4 | 1k Ω ±5% resistors (0603)                                                                                         |
-| R5               |     1 | 470 Ω ±5% resistor (0603)                                                                                         |
-| U1               |     1 | Complete 1:2 or 2:1 VGA multiplexer (32 TQFN-EP*) Maxim MAX4885ETJ+                                               |
-| U2               |     1 | Linear regulator (6 TDFN-EP*) Maxim MAX15006BATT+ (Top Mark: APF)                                                 |
-| U3               |     1 | SPDT analog switch (6 SOT23) Maxim MAX4624EZT+T (Top Mark: AAAE)                                                  |
-| VGA0, VGA1, VGA2 |     3 | 15-pin HD sub-D female VGA ports                                                                                  |
-| -                |     5 | Shunts                                                                                                            |
-| -                |     1 | PCB: MAX4885 Evaluation Kit+                                                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D5 | 1 | 3.3V shunt voltage reference (3 SC70) Maxim LM4040AEX3-3.3+ (Top Mark: ANY) Maxim LM4040DEX3-3.3+ (Top Mark: AOB) |
+| JU1-JU5 | 5 | 3-pin headers |
+| R1-R4 | 4 | 1k Ω ±5% resistors (0603) |
+| R5 | 1 | 470 Ω ±5% resistor (0603) |
+| U1 | 1 | Complete 1:2 or 2:1 VGA multiplexer (32 TQFN-EP*) Maxim MAX4885ETJ+ |
+| U2 | 1 | Linear regulator (6 TDFN-EP*) Maxim MAX15006BATT+ (Top Mark: APF) |
+| U3 | 1 | SPDT analog switch (6 SOT23) Maxim MAX4624EZT+T (Top Mark: AAAE) |
+| VGA0, VGA1, VGA2 | 3 | 15-pin HD sub-D female VGA ports |
+| - | 5 | Shunts |
+| - | 1 | PCB: MAX4885 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLER                                | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX4885 when contacting these component suppliers.
 
@@ -108,10 +108,10 @@ The MAX4885 EV kit gives the flexibility of accepting a single 5V input power su
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT POSITION   | EV KIT INPUT SUPPLY             |
-|------------------|---------------------------------|
-| 1-2*             | VBATT (9V battery/power supply) |
-| 2-3              | V+ (5V supply)                  |
+| SHUNT POSITION | EV KIT INPUT SUPPLY |
+| - | - |
+| 1-2* | VBATT (9V battery/power supply) |
+| 2-3 | V+ (5V supply) |
 
 ## Charge-Pump Enable ( QP )
 
@@ -119,10 +119,10 @@ Jumper JU2 controls an internal charge pump used to enhance RGB switch performan
 
 ## Table 2. Jumper JU2 Functions
 
-| SHUNT POSITION   | QP PIN           | INTERNAL CHARGE PUMP   |
-|------------------|------------------|------------------------|
-| 1-2              | Connected to V+  | Disabled               |
-| 2-3*             | Connected to GND | Enabled                |
+| SHUNT POSITION | QP PIN | INTERNAL CHARGE PUMP |
+| - | - | - |
+| 1-2 | Connected to V+ | Disabled |
+| 2-3* | Connected to GND | Enabled |
 
 ## Enable Input ( EN )
 
@@ -130,10 +130,10 @@ The MAX4885 is enabled or disabled through the EN pin. Jumper JU3 controls the E
 
 ## Table 3. Jumper JU3 Functions
 
-| SHUNT POSITION   | EN PIN           | FUNCTION                       |
-|------------------|------------------|--------------------------------|
-| 1-2              | Connected to V+  | High-impedance mode (disabled) |
-| 2-3*             | Connected to GND | Normal mode (enabled)          |
+| SHUNT POSITION | EN PIN | FUNCTION |
+| - | - | - |
+| 1-2 | Connected to V+ | High-impedance mode (disabled) |
+| 2-3* | Connected to GND | Normal mode (enabled) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -145,10 +145,10 @@ The MAX4885 can be configured as a 1:2 or 2:1 VGA multiplexer by setting JU4 acc
 
 Table 4. Jumper JU4 Functions
 
-| SHUNT POSITION   | M PIN            | FUNCTION   |
-|------------------|------------------|------------|
-| 1-2              | Connected to V+  | 2:1 mode   |
-| 2-3*             | Connected to GND | 1:2 mode   |
+| SHUNT POSITION | M PIN | FUNCTION |
+| - | - | - |
+| 1-2 | Connected to V+ | 2:1 mode |
+| 2-3* | Connected to GND | 1:2 mode |
 
 <!-- image -->
 
@@ -160,10 +160,10 @@ By setting JU5 according to Table 5, the MAX4885 routes the standard VGA signal 
 
 Table 5. Jumper JU5 Functions
 
-| SHUNT POSITION   | SEL PIN          | SIGNAL PATH   |
-|------------------|------------------|---------------|
-| 1-2              | Connected to V+  | VGA0 to VGA2  |
-| 2-3*             | Connected to GND | VGA0 to VGA1  |
+| SHUNT POSITION | SEL PIN | SIGNAL PATH |
+| - | - | - |
+| 1-2 | Connected to V+ | VGA0 to VGA2 |
+| 2-3* | Connected to GND | VGA0 to VGA1 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -225,10 +225,10 @@ Figure 6. MAX4885 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                               | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------|-----------------|
-|                 0 | 1/08            | Initial release                           | -               |
-|                 1 | 5/08            | EV kit revised from Rev A board to Rev B. | 1, 4-9          |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/08 | Initial release | - |
+| 1 | 5/08 | EV kit revised from Rev A board to Rev B. | 1, 4-9 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

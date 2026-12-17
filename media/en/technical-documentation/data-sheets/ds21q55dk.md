@@ -15,8 +15,8 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## ORDERING INFORMATION
 
-| PART      | DESCRIPTION                                                      |
-|-----------|------------------------------------------------------------------|
+| PART | DESCRIPTION |
+| - | - |
 | DS21Q55DK | DS21Q55 Demo Kit Daughter Card (with included DK101 Motherboard) |
 
 ## DS21Q55DK
@@ -45,78 +45,78 @@ ChipView Software DS21Q55DK Data Sheet DK101 Data Sheet DS21Q55 Data Sheet DS21Q
 
 ## TABLE OF CONTENTS
 
-| COMPONENT LIST.....................................................................................................................3                                     |                                                                                                                             |
-|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| BOARD FLOORPLAN.................................................................................................................4                                        |                                                                                                                             |
-| ERRATA......................................................................................................................................4                            |                                                                                                                             |
-| BASIC OPERATION....................................................................................................................4                                     |                                                                                                                             |
-| HARDWARE CONFIGURATION.....................................................................................................................4                             |                                                                                                                             |
-| Using the DK101 Processor Board: .....................................................................................................................                   | 4                                                                                                                           |
-| Using the DK2000 Processor Board: ...................................................................................................................                    | 4                                                                                                                           |
-| General................................................................................................................................................................. | 5                                                                                                                           |
-| Miscellaneous.......................................................................................................................................................     | 5                                                                                                                           |
-| QUICK SETUP (DEMO MODE).....................................................................................................................5                            |                                                                                                                             |
-| QUICK SETUP (REGISTER VIEW)........................................................................................................5                                     |                                                                                                                             |
-| ADDRESS MAP                                                                                                                                                              | ..........................................................................................................................6 |
-| FPGA REGISTER MAP ........................................................................................................................7                              |                                                                                                                             |
-| ID REGISTERS............................................................................................................................7                                |                                                                                                                             |
-| CONTROL REGISTERS..............................................................................................................8                                         |                                                                                                                             |
-| FPGA CONTROL                                                                                                                                                             | EXAMPLES..................................................................................................15                |
-| DS21Q55 INFORMATION.........................................................................................................17                                           |                                                                                                                             |
-| DS21Q55DK INFORMATION....................................................................................................17                                              |                                                                                                                             |
-| TECHNICAL SUPPORT............................................................................................................17                                          |                                                                                                                             |
-| SCHEMATICS...........................................................................................................................17                                  |                                                                                                                             |
-| DOCUMENT REVISION                                                                                                                                                        |                                                                                                                             |
-| HISTORY ...........................................................................................17                                                                    |                                                                                                                             |
-| LIST OF TABLES                                                                                                                                                           | LIST OF TABLES                                                                                                              |
-| Table 1. Daughter Card Address Map........................................................................................................6                              |                                                                                                                             |
-| Table 2. FPGA Register Map                                                                                                                                               | .....................................................................................................................7      |
-| Table 3. TCLKx Source Definition ..............................................................................................................8                         |                                                                                                                             |
-| Table 4. TSYSCLKx Source Definition                                                                                                                                      | .......................................................................................................9                    |
-| Table 5. RSYSCLKx Source Definition.......................................................................................................9                              |                                                                                                                             |
-| Table 6. RSYNCx Function Definition ......................................................................................................11                             |                                                                                                                             |
-| Table 7. TSERx Source Definition............................................................................................................12                           |                                                                                                                             |
-| Table 8. FPGA Configuration for Scenario #1 (Port 1, T1 Mode).............................................................15                                             |                                                                                                                             |
-| Table 9. FPGA Configuration for Scenario #2 (Port 1, T1 Mode).............................................................16                                             |                                                                                                                             |
-| Table 10. DS21Q55 Partial Configuration for Scenario #2 (Port 1, T1 Mode)..........................................16                                                    |                                                                                                                             |
+| COMPONENT LIST.....................................................................................................................3 |  |
+| - | - |
+| BOARD FLOORPLAN.................................................................................................................4 |  |
+| ERRATA......................................................................................................................................4 |  |
+| BASIC OPERATION....................................................................................................................4 |  |
+| HARDWARE CONFIGURATION.....................................................................................................................4 |  |
+| Using the DK101 Processor Board: ..................................................................................................................... | 4 |
+| Using the DK2000 Processor Board: ................................................................................................................... | 4 |
+| General................................................................................................................................................................. | 5 |
+| Miscellaneous....................................................................................................................................................... | 5 |
+| QUICK SETUP (DEMO MODE).....................................................................................................................5 |  |
+| QUICK SETUP (REGISTER VIEW)........................................................................................................5 |  |
+| ADDRESS MAP | ..........................................................................................................................6 |
+| FPGA REGISTER MAP ........................................................................................................................7 |  |
+| ID REGISTERS............................................................................................................................7 |  |
+| CONTROL REGISTERS..............................................................................................................8 |  |
+| FPGA CONTROL | EXAMPLES..................................................................................................15 |
+| DS21Q55 INFORMATION.........................................................................................................17 |  |
+| DS21Q55DK INFORMATION....................................................................................................17 |  |
+| TECHNICAL SUPPORT............................................................................................................17 |  |
+| SCHEMATICS...........................................................................................................................17 |  |
+| DOCUMENT REVISION |  |
+| HISTORY ...........................................................................................17 |  |
+| LIST OF TABLES | LIST OF TABLES |
+| Table 1. Daughter Card Address Map........................................................................................................6 |  |
+| Table 2. FPGA Register Map | .....................................................................................................................7 |
+| Table 3. TCLKx Source Definition ..............................................................................................................8 |  |
+| Table 4. TSYSCLKx Source Definition | .......................................................................................................9 |
+| Table 5. RSYSCLKx Source Definition.......................................................................................................9 |  |
+| Table 6. RSYNCx Function Definition ......................................................................................................11 |  |
+| Table 7. TSERx Source Definition............................................................................................................12 |  |
+| Table 8. FPGA Configuration for Scenario #1 (Port 1, T1 Mode).............................................................15 |  |
+| Table 9. FPGA Configuration for Scenario #2 (Port 1, T1 Mode).............................................................16 |  |
+| Table 10. DS21Q55 Partial Configuration for Scenario #2 (Port 1, T1 Mode)..........................................16 |  |
 
 ## COMPONENT LIST
 
-| DESIGNATION                              | QTY   | DESCRIPTION                                                                    | SUPPLIER             | PART                           |
-|------------------------------------------|-------|--------------------------------------------------------------------------------|----------------------|--------------------------------|
-| C1-C8                                    | 8     | 0.22 μ F, 50V capacitors                                                       | Phycomp              | PCF1150CT-ND                   |
-| C9, C10, C12, C18, C22-C33, C35, C38-C43 | 23    | 0.1 μ F 10%, 16V ceramic capacitors (0603)                                     | Phycomp              | 06032R104K7B20D                |
-| C11, C13-C15                             | 4     | 0.1 μ F 10%, 25V ceramic capacitors (1206)                                     | Panasonic            | ECJ-3VB1E104K                  |
-| C16, C17, C19-C21, C34, C36, C45         | 8     | 1 μ F 10%, 16V ceramic capacitors (1206)                                       | Panasonic            | ECJ-3YB1C105K                  |
-| C37, C44                                 | 2     | 10 μ F 20%, 10V ceramic capacitors (1206)                                      | Panasonic            | ECJ-3YB1A106M                  |
-| CH1                                      | 1     | Quad port choke                                                                | Pulse                | T8132                          |
-| DS1                                      | 1     | LED, red, SMD                                                                  | Panasonic            | LN1251C                        |
-| DS2-DS6                                  | 5     | LED, green, SMD                                                                | Panasonic            | LN1351C                        |
-| F1-F16                                   | 16    | 1.25A, 250V fuse, SMT                                                          | Teccor               | F1250T                         |
-| J1                                       | 1     | 10-pin, dual row, vertical jumper                                              | Digi-Key             | S2012-05-ND                    |
-| J2-J9                                    | 8     | 5-pin connectors, BNC right-angle vertical                                     | Cambridge            | CP-BNCPC-004                   |
-| J10                                      | 1     | 8-pin 4-port jack, right-angle RJ45                                            | Molex                | 43223-8140                     |
-| J11, J12                                 | 2     | 50-pin socket, SMD, dual row, vertical                                         | Samtec               | TFM-125-02-S-D-LC              |
-| J13                                      | 1     | 12-pin connector, dual row, vertical                                           | Digi-Key             | S2012-06-ND                    |
-| R1, R2, R4                               | 3     | 10k Ω 1%, 1/10W resistors (0805)                                               | Panasonic            | ERJ-6ENF1002V                  |
-| R3, R26, R39, R41, R45                   | 5     | 10k Ω 5%, 1/10W resistors (0805)                                               | Panasonic            | ERJ-6GEYJ103V                  |
-| R5-R12, R14-R21, R48                     | 17    | 0 Ω 5%, 1/8W resistors (1206)                                                  | Panasonic            | ERJ-8GEYJ0R00V                 |
-| R13                                      | 1     | 470 Ω 5%, 1/10W resistor                                                       |                      | ERJ-6GEYJ471V                  |
-|                                          |       | (0805)                                                                         | Panasonic            |                                |
-| R22-R25                                  | 4     | 51.1 Ω 1%, 1/10W resistors (0805)                                              | Panasonic            | ERJ-6ENF51R1V                  |
-| R27, R28, R38                            | 3     | 1.0k Ω 1%, 1/10W resistors (0805)                                              | Panasonic            | ERJ-6ENF1001V                  |
-| R29-R36                                  | 8     | 61.9 Ω 1%, 1/8W resistors (1206)                                               | Panasonic            | ERJ-8ENF61R9V                  |
-| R37, R47                                 | 2     | Not populated                                                                  | Panasonic            | Not populated                  |
-| R40, R42-R44, R46, R49                   | 6     | 330 Ω 0.1%, 1/10W MF resistors (0805)                                          | Panasonic            | ERA-6YEB331V                   |
-| SW1-SW4                                  | 4     | 6-PIN TH Switch DPDT XFMR, XMIT/RCV, 1 to 2,                                   | Tyco Pulse           | SSA22                          |
-| T1                                       | 1     | SMT 32-pin                                                                     |                      | TX1473                         |
-| U1                                       | 1     | XILINX spartan 2.5V FPGA 144-pin, 20 x 20 TQFP                                 | Xilinx               | XC2S50-5TQ144C                 |
-| U2                                       | 1     | Quad T1/E1/J1 transceiver 256-pin BGA, 0°C to +70°C multichip module           | Dallas Semiconductor | DS21Q55                        |
-| U3                                       | 1     | 1M PROM for FPGA 44-pin TQFP                                                   | Xilinx               | XC18V01VQ44C_U                 |
-| U4 U20                                   | 1 1   | 8-pin μ MAX, SO 2.5V or ADJ Serial configuration EEPROM for XILINX 65kb, 8-DIP | Maxim Atmel          | MAX1792EUA25 AT17LV65EUA-NOPOP |
-| Z1-Z8                                    | 8     | 50A, 6V Sidactor, DO214 SMD                                                    |                      |                                |
-|                                          |       |                                                                                | Teccor               | P0080SAMC                      |
-| Z9-Z16 Z17-Z32                           | 8 16  | 500A, 25V Sidactor, DO214 SMD 500A, 170V Sidactor, DO214 SMD                   | Teccor Teccor        | P0300SCMC P1800SCMC            |
+| DESIGNATION | QTY | DESCRIPTION | SUPPLIER | PART |
+| - | - | - | - | - |
+| C1-C8 | 8 | 0.22 μ F, 50V capacitors | Phycomp | PCF1150CT-ND |
+| C9, C10, C12, C18, C22-C33, C35, C38-C43 | 23 | 0.1 μ F 10%, 16V ceramic capacitors (0603) | Phycomp | 06032R104K7B20D |
+| C11, C13-C15 | 4 | 0.1 μ F 10%, 25V ceramic capacitors (1206) | Panasonic | ECJ-3VB1E104K |
+| C16, C17, C19-C21, C34, C36, C45 | 8 | 1 μ F 10%, 16V ceramic capacitors (1206) | Panasonic | ECJ-3YB1C105K |
+| C37, C44 | 2 | 10 μ F 20%, 10V ceramic capacitors (1206) | Panasonic | ECJ-3YB1A106M |
+| CH1 | 1 | Quad port choke | Pulse | T8132 |
+| DS1 | 1 | LED, red, SMD | Panasonic | LN1251C |
+| DS2-DS6 | 5 | LED, green, SMD | Panasonic | LN1351C |
+| F1-F16 | 16 | 1.25A, 250V fuse, SMT | Teccor | F1250T |
+| J1 | 1 | 10-pin, dual row, vertical jumper | Digi-Key | S2012-05-ND |
+| J2-J9 | 8 | 5-pin connectors, BNC right-angle vertical | Cambridge | CP-BNCPC-004 |
+| J10 | 1 | 8-pin 4-port jack, right-angle RJ45 | Molex | 43223-8140 |
+| J11, J12 | 2 | 50-pin socket, SMD, dual row, vertical | Samtec | TFM-125-02-S-D-LC |
+| J13 | 1 | 12-pin connector, dual row, vertical | Digi-Key | S2012-06-ND |
+| R1, R2, R4 | 3 | 10k Ω 1%, 1/10W resistors (0805) | Panasonic | ERJ-6ENF1002V |
+| R3, R26, R39, R41, R45 | 5 | 10k Ω 5%, 1/10W resistors (0805) | Panasonic | ERJ-6GEYJ103V |
+| R5-R12, R14-R21, R48 | 17 | 0 Ω 5%, 1/8W resistors (1206) | Panasonic | ERJ-8GEYJ0R00V |
+| R13 | 1 | 470 Ω 5%, 1/10W resistor |  | ERJ-6GEYJ471V |
+|  |  | (0805) | Panasonic |  |
+| R22-R25 | 4 | 51.1 Ω 1%, 1/10W resistors (0805) | Panasonic | ERJ-6ENF51R1V |
+| R27, R28, R38 | 3 | 1.0k Ω 1%, 1/10W resistors (0805) | Panasonic | ERJ-6ENF1001V |
+| R29-R36 | 8 | 61.9 Ω 1%, 1/8W resistors (1206) | Panasonic | ERJ-8ENF61R9V |
+| R37, R47 | 2 | Not populated | Panasonic | Not populated |
+| R40, R42-R44, R46, R49 | 6 | 330 Ω 0.1%, 1/10W MF resistors (0805) | Panasonic | ERA-6YEB331V |
+| SW1-SW4 | 4 | 6-PIN TH Switch DPDT XFMR, XMIT/RCV, 1 to 2, | Tyco Pulse | SSA22 |
+| T1 | 1 | SMT 32-pin |  | TX1473 |
+| U1 | 1 | XILINX spartan 2.5V FPGA 144-pin, 20 x 20 TQFP | Xilinx | XC2S50-5TQ144C |
+| U2 | 1 | Quad T1/E1/J1 transceiver 256-pin BGA, 0°C to +70°C multichip module | Dallas Semiconductor | DS21Q55 |
+| U3 | 1 | 1M PROM for FPGA 44-pin TQFP | Xilinx | XC18V01VQ44C_U |
+| U4 U20 | 1 1 | 8-pin μ MAX, SO 2.5V or ADJ Serial configuration EEPROM for XILINX 65kb, 8-DIP | Maxim Atmel | MAX1792EUA25 AT17LV65EUA-NOPOP |
+| Z1-Z8 | 8 | 50A, 6V Sidactor, DO214 SMD |  |  |
+|  |  |  | Teccor | P0080SAMC |
+| Z9-Z16 Z17-Z32 | 8 16 | 500A, 25V Sidactor, DO214 SMD 500A, 170V Sidactor, DO214 SMD | Teccor Teccor | P0300SCMC P1800SCMC |
 
 ## BOARD FLOORPLAN
 
@@ -194,13 +194,13 @@ All offsets given below are relative to the beginning of the daughter card addre
 
 Table 1. Daughter Card Address Map
 
-| OFFSET           | DEVICE                  | DESCRIPTION                                   |
-|------------------|-------------------------|-----------------------------------------------|
-| 0X0000 to 0X0015 | FPGA                    | Board identification and clock/signal routing |
-| 0X1000 to 0X10ff | T1/E1/J1 Transceiver #1 | DS21Q55 T1/E1/J1 transceiver, port 1          |
-| 0X2000 to 0X20ff | T1/E1/J1 Transceiver #2 | DS21Q55 T1/E1/J1 transceiver, port 2          |
-| 0X3000 to 0X30ff | T1/E1/J1 Transceiver #3 | DS21Q55 T1/E1/J1 transceiver, port 3          |
-| 0X4000 to 0X40ff | T1/E1/J1 Transceiver #4 | DS21Q55 T1/E1/J1 transceiver, port 4          |
+| OFFSET | DEVICE | DESCRIPTION |
+| - | - | - |
+| 0X0000 to 0X0015 | FPGA | Board identification and clock/signal routing |
+| 0X1000 to 0X10ff | T1/E1/J1 Transceiver #1 | DS21Q55 T1/E1/J1 transceiver, port 1 |
+| 0X2000 to 0X20ff | T1/E1/J1 Transceiver #2 | DS21Q55 T1/E1/J1 transceiver, port 2 |
+| 0X3000 to 0X30ff | T1/E1/J1 Transceiver #3 | DS21Q55 T1/E1/J1 transceiver, port 3 |
+| 0X4000 to 0X40ff | T1/E1/J1 Transceiver #4 | DS21Q55 T1/E1/J1 transceiver, port 4 |
 
 Registers in the FPGA may be easily modified using the ChipView host-based user-interface software along with the definition file named 'DS21Q55DC\_FPGA.def.'
 
@@ -208,26 +208,26 @@ Registers in the FPGA may be easily modified using the ChipView host-based user-
 
 ## Table 2. FPGA Register Map
 
-| OFFSET   | REGISTER NAME   | TYPE      | DESCRIPTION                     |
-|----------|-----------------|-----------|---------------------------------|
-| 0X0000   | BID             | Read-Only | Board ID                        |
-| 0X0002   | XBIDH           | Read-Only | High-Nibble Extended Board ID   |
-| 0X0003   | XBIDM           | Read-Only | Middle-Nibble Extended Board ID |
-| 0X0004   | XBIDL           | Read-Only | Low-Nibble Extended Board ID    |
-| 0X0005   | BREV            | Read-Only | Board FAB Revision              |
-| 0X0006   | AREV            | Read-Only | Board Assembly Revision         |
-| 0X0007   | PREV            | Read-Only | PLD Revision                    |
-| 0X0011   | MCSR            | Control   | DS21Q55 MCLK Pin Source         |
-| 0X0012   | TCSR            | Control   | DS21Q55 TCLK Pin Source         |
-| 0X0013   | SYSCLKT         | Control   | DS21Q55 TSYSCLK Pin Setting     |
-| 0X0014   | SYSCLKR         | Control   | DS21Q55 RSYSCLK Pin Setting     |
-| 0X0015   | SYNC1           | Control   | DS21Q55 TSYNC Source            |
-| 0X0016   | SYNC2           | Control   | DS21Q55 TSSYNC Source           |
-| 0X0017   | SYNC3           | Control   | DS21Q55 RSYNC Source            |
-| 0X0018   | TSERS           | Control   | TSER Source                     |
-| 0X0019   | PRSER           | Control   | PCM RSER Source                 |
-| 0X001A   | PSYNC           | Control   | PCM RSYNC/TSYNC Source          |
-| 0X001B   | PCLK            | Control   | PCM RCLK/TCLK Source            |
+| OFFSET | REGISTER NAME | TYPE | DESCRIPTION |
+| - | - | - | - |
+| 0X0000 | BID | Read-Only | Board ID |
+| 0X0002 | XBIDH | Read-Only | High-Nibble Extended Board ID |
+| 0X0003 | XBIDM | Read-Only | Middle-Nibble Extended Board ID |
+| 0X0004 | XBIDL | Read-Only | Low-Nibble Extended Board ID |
+| 0X0005 | BREV | Read-Only | Board FAB Revision |
+| 0X0006 | AREV | Read-Only | Board Assembly Revision |
+| 0X0007 | PREV | Read-Only | PLD Revision |
+| 0X0011 | MCSR | Control | DS21Q55 MCLK Pin Source |
+| 0X0012 | TCSR | Control | DS21Q55 TCLK Pin Source |
+| 0X0013 | SYSCLKT | Control | DS21Q55 TSYSCLK Pin Setting |
+| 0X0014 | SYSCLKR | Control | DS21Q55 RSYSCLK Pin Setting |
+| 0X0015 | SYNC1 | Control | DS21Q55 TSYNC Source |
+| 0X0016 | SYNC2 | Control | DS21Q55 TSSYNC Source |
+| 0X0017 | SYNC3 | Control | DS21Q55 RSYNC Source |
+| 0X0018 | TSERS | Control | TSER Source |
+| 0X0019 | PRSER | Control | PCM RSER Source |
+| 0X001A | PSYNC | Control | PCM RSYNC/TSYNC Source |
+| 0X001B | PCLK | Control | PCM RCLK/TCLK Source |
 
 ## ID REGISTERS
 
@@ -273,10 +273,10 @@ Register Offset:
 
 0x0011
 
-| Bit #   | 7   | 6   | 5   | 4   | 3   | 2   | 1     | 0     |
-|---------|-----|-----|-----|-----|-----|-----|-------|-------|
-| Name    | -   | -   | -   | -   | -   | -   | MSRCB | MSRCA |
-| Default | -   | -   | -   | -   | -   | -   | 1     | 1     |
+| Bit # | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| - | - | - | - | - | - | - | - | - |
+| Name | - | - | - | - | - | - | MSRCB | MSRCA |
+| Default | - | - | - | - | - | - | 1 | 1 |
 
 ## Bit 0: DS21Q55 Port 1 and 3 MCLK Source (MSRCA)
 
@@ -302,10 +302,10 @@ Register Offset:
 
 0x0012
 
-| Bit #   | 7    | 6    | 5    | 4    | 3    | 2    | 1    | 0    |
-|---------|------|------|------|------|------|------|------|------|
-| Name    | T4S1 | T4S0 | T3S1 | T3S0 | T2S1 | T2S0 | T1S1 | T1S0 |
-| Default | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    |
+| Bit # | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| - | - | - | - | - | - | - | - | - |
+| Name | T4S1 | T4S0 | T3S1 | T3S0 | T2S1 | T2S0 | T1S1 | T1S0 |
+| Default | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Bit 0 to 1: DS21Q55 Port 1 TCLK Source (T1S0, T1S1)
 
@@ -325,12 +325,12 @@ The source for TCLK 3 is Defined as shown in Table 3.
 
 Table 3. TCLKx Source Definition
 
-|   TxS1, TxS0 | TCLK CONNECTION                      |
-|--------------|--------------------------------------|
-|           00 | Drive TCLK X with the 1.544MHz clock |
-|           01 | Drive TCLK X with the 2.048MHz clock |
-|           10 | Drive TCLK X with RCLK X             |
-|           11 | N/A                                  |
+| TxS1, TxS0 | TCLK CONNECTION |
+| - | - |
+| 00 | Drive TCLK X with the 1.544MHz clock |
+| 01 | Drive TCLK X with the 2.048MHz clock |
+| 10 | Drive TCLK X with RCLK X |
+| 11 | N/A |
 
 Register Name:
 
@@ -344,10 +344,10 @@ Register Offset:
 
 0x0013
 
-| Bit #   | 7    | 6    | 5    | 4    | 3    | 2    | 1    | 0    |
-|---------|------|------|------|------|------|------|------|------|
-| Name    | R4S1 | R4S0 | R3S1 | R3S0 | R2S1 | R2S0 | R1S1 | R1S0 |
-| Default | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    |
+| Bit # | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| - | - | - | - | - | - | - | - | - |
+| Name | R4S1 | R4S0 | R3S1 | R3S0 | R2S1 | R2S0 | R1S1 | R1S0 |
+| Default | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Bit 0 to 1: DS21Q55 Port 1 TSYSCLK Source (R1S0, R1S1)
 
@@ -367,12 +367,12 @@ The source for TSYSCLK 4 is Defined as shown in Table 4.
 
 Table 4. TSYSCLKx Source Definition
 
-|   RxS1, RxS0 | TSYSCLK X CONNECTION                      |
-|--------------|-------------------------------------------|
-|           00 | Drive TSYSCLK X with the 1.544MHz clock   |
-|           01 | Drive TSYSCLK X with the 2.048MHz clock   |
-|           10 | Drive TSYSCLK X with 8.192MHz clock       |
-|           11 | Drive TSYSCLK X with DS21Q55 Port X BPCLK |
+| RxS1, RxS0 | TSYSCLK X CONNECTION |
+| - | - |
+| 00 | Drive TSYSCLK X with the 1.544MHz clock |
+| 01 | Drive TSYSCLK X with the 2.048MHz clock |
+| 10 | Drive TSYSCLK X with 8.192MHz clock |
+| 11 | Drive TSYSCLK X with DS21Q55 Port X BPCLK |
 
 Register Name:
 
@@ -386,10 +386,10 @@ Register Offset:
 
 0x0014
 
-| Bit #   | 7    | 6    | 5    | 4    | 3    | 2    | 1    | 0    |
-|---------|------|------|------|------|------|------|------|------|
-| Name    | T4S1 | T4S0 | T3S1 | T3S0 | T2S1 | T2S0 | T1S1 | T1S0 |
-| Default | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    |
+| Bit # | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| - | - | - | - | - | - | - | - | - |
+| Name | T4S1 | T4S0 | T3S1 | T3S0 | T2S1 | T2S0 | T1S1 | T1S0 |
+| Default | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Bit 0 to 1: DS21Q55 Port 1 RSYSCLK Source (T1S0, T1S1)
 
@@ -409,12 +409,12 @@ The source for RSYSCLK 4 is Defined as shown in Table 5.
 
 Table 5. RSYSCLKx Source Definition
 
-|   TxS1, TxS0 | RSYSCLK X CONNECTION                      |
-|--------------|-------------------------------------------|
-|           00 | Drive RSYSCLK X with the 1.544MHz clock   |
-|           01 | Drive RSYSCLK X with the 2.048MHz clock   |
-|           10 | Drive RSYSCLK X with 8.192MHz clock       |
-|           11 | Drive RSYSCLK X with DS21Q55 Port X BPCLK |
+| TxS1, TxS0 | RSYSCLK X CONNECTION |
+| - | - |
+| 00 | Drive RSYSCLK X with the 1.544MHz clock |
+| 01 | Drive RSYSCLK X with the 2.048MHz clock |
+| 10 | Drive RSYSCLK X with 8.192MHz clock |
+| 11 | Drive RSYSCLK X with DS21Q55 Port X BPCLK |
 
 Register Name:
 
@@ -428,10 +428,10 @@ Register Offset:
 
 0x0015
 
-| Bit #   | 7   | 6   | 5   | 4   | 3     | 2     | 1     | 0     |
-|---------|-----|-----|-----|-----|-------|-------|-------|-------|
-| Name    | -   | -   | -   | -   | T4SRC | T3SRC | T2SRC | T1SRC |
-| Default | -   | -   | -   | -   | 0     | 0     | 0     | 0     |
+| Bit # | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| - | - | - | - | - | - | - | - | - |
+| Name | - | - | - | - | T4SRC | T3SRC | T2SRC | T1SRC |
+| Default | - | - | - | - | 0 | 0 | 0 | 0 |
 
 ## Bit 0: DS21Q55 Port 1 TSYNC Source (T1SRC)
 
@@ -471,10 +471,10 @@ Register Offset:
 
 0x0016
 
-| Bit #   | 7   | 6   | 5   | 4   | 3     | 2     | 1     | 0     |
-|---------|-----|-----|-----|-----|-------|-------|-------|-------|
-| Name    | -   | -   | -   | -   | T4SRC | T3SRC | T2SRC | T1SRC |
-| Default | -   | -   | -   | -   | 0     | 0     | 0     | 0     |
+| Bit # | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| - | - | - | - | - | - | - | - | - |
+| Name | - | - | - | - | T4SRC | T3SRC | T2SRC | T1SRC |
+| Default | - | - | - | - | 0 | 0 | 0 | 0 |
 
 ## Bit 0: DS21Q55 Port 1 TSSYNC Source (T1SRC)
 
@@ -514,10 +514,10 @@ Register Offset:
 
 0x0017
 
-| Bit #   | 7     | 6     | 5   | 4   | 3    | 2    | 1    | 0    |
-|---------|-------|-------|-----|-----|------|------|------|------|
-| Name    | RSOR1 | RSOR0 | -   | -   | R4IO | R3IO | R2IO | R1IO |
-| Default | 0     | 0     | -   | -   | 0    | 0    | 0    | 0    |
+| Bit # | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| - | - | - | - | - | - | - | - | - |
+| Name | RSOR1 | RSOR0 | - | - | R4IO | R3IO | R2IO | R1IO |
+| Default | 0 | 0 | - | - | 0 | 0 | 0 | 0 |
 
 ## Bit 0: DS21Q55 Port 1 RSYNC Setting (R1IO)
 
@@ -547,12 +547,12 @@ Note: When driving RSYNCy with RSYNCx the corresponding DS21Q55 port should be c
 
 ## Table 6. RSYNCx Function Definition
 
-|   RSOR1, RSOR0 | MASTER RSYNC DESIGNATION                                        |
-|----------------|-----------------------------------------------------------------|
-|             00 | RSYNC1 is used to drive other RSYNC pins (providing R X IO = 1) |
-|             01 | RSYNC2 is used to drive other RSYNC pins (providing R X IO = 1) |
-|             10 | RSYNC3 is used to drive other RSYNC pins (providing R X IO = 1) |
-|             11 | RSYNC4 is used to drive other RSYNC pins (providing R X IO = 1) |
+| RSOR1, RSOR0 | MASTER RSYNC DESIGNATION |
+| - | - |
+| 00 | RSYNC1 is used to drive other RSYNC pins (providing R X IO = 1) |
+| 01 | RSYNC2 is used to drive other RSYNC pins (providing R X IO = 1) |
+| 10 | RSYNC3 is used to drive other RSYNC pins (providing R X IO = 1) |
+| 11 | RSYNC4 is used to drive other RSYNC pins (providing R X IO = 1) |
 
 Register Name:
 
@@ -566,10 +566,10 @@ Register Offset:
 
 0x0018
 
-| Bit #   | 7    | 6    | 5    | 4    | 3    | 2    | 1    | 0    |
-|---------|------|------|------|------|------|------|------|------|
-| Name    | T4S1 | T4S0 | T3S1 | T3S0 | T2S1 | T2S0 | T1S1 | T1S0 |
-| Default | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    |
+| Bit # | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| - | - | - | - | - | - | - | - | - |
+| Name | T4S1 | T4S0 | T3S1 | T3S0 | T2S1 | T2S0 | T1S1 | T1S0 |
+| Default | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Bit 0 to 1: DS21Q55 Port 1 TSER Source (T1S0, T1S1)
 
@@ -589,12 +589,12 @@ The source for TSER 4 is Defined as shown in Table 7.
 
 Table 7. TSERx Source Definition
 
-|   TxS1, TxS0 | TSER X CONNECTION                           |
-|--------------|---------------------------------------------|
-|           00 | Tri-state TSER X (weak pulldown)            |
-|           01 | Drive TSER X with RSER X                    |
-|           10 | Drive TSER X with PCM_TXD bus (DK2000 only) |
-|           11 | N/A                                         |
+| TxS1, TxS0 | TSER X CONNECTION |
+| - | - |
+| 00 | Tri-state TSER X (weak pulldown) |
+| 01 | Drive TSER X with RSER X |
+| 10 | Drive TSER X with PCM_TXD bus (DK2000 only) |
+| 11 | N/A |
 
 Register Name:
 
@@ -608,10 +608,10 @@ Register Offset:
 
 0x0019
 
-| Bit #   | 7   | 6   | 5   | 4   | 3    | 2    | 1    | 0    |
-|---------|-----|-----|-----|-----|------|------|------|------|
-| Name    | -   | -   | -   | -   | R1EN | R1EN | R1EN | R1EN |
-| Default | -   | -   | -   | -   | 0    | 0    | 0    | 0    |
+| Bit # | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| - | - | - | - | - | - | - | - | - |
+| Name | - | - | - | - | R1EN | R1EN | R1EN | R1EN |
+| Default | - | - | - | - | 0 | 0 | 0 | 0 |
 
 ## Bit 0 to 1: PCM RSER Source (R1EN)
 
@@ -653,28 +653,28 @@ Register Offset:
 
 0x001A
 
-| Bit #   | 7   | 6   | 5    | 4    | 3   | 2   | 1    | 0    |
-|---------|-----|-----|------|------|-----|-----|------|------|
-| Name    | -   | -   | T2SR | T1SR | -   | -   | R2SR | R1SR |
-| Default | -   | -   | 0    | 0    | -   | -   | 0    | 0    |
+| Bit # | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| - | - | - | - | - | - | - | - | - |
+| Name | - | - | T2SR | T1SR | - | - | R2SR | R1SR |
+| Default | - | - | 0 | 0 | - | - | 0 | 0 |
 
 Bit 0 to 1: PCM\_RSYNC Source
 
-|   R2SR, R1SR | PCM_RSYNC Source                             |
-|--------------|----------------------------------------------|
-|           00 | PCM_RSYNC is driven by DS21Q55 port 1 RSYNC. |
-|           01 | PCM_RSYNC is driven by DS21Q55 port 2 RSYNC. |
-|           10 | PCM_RSYNC is driven by DS21Q55 port 3 RSYNC. |
-|           11 | PCM_RSYNC is driven by DS21Q55 port 4 RSYNC. |
+| R2SR, R1SR | PCM_RSYNC Source |
+| - | - |
+| 00 | PCM_RSYNC is driven by DS21Q55 port 1 RSYNC. |
+| 01 | PCM_RSYNC is driven by DS21Q55 port 2 RSYNC. |
+| 10 | PCM_RSYNC is driven by DS21Q55 port 3 RSYNC. |
+| 11 | PCM_RSYNC is driven by DS21Q55 port 4 RSYNC. |
 
 Bit 4 to 5: PCM\_TSYNC Source
 
-|   T2SR, T1SR | PCM_TSYNC Source                             |
-|--------------|----------------------------------------------|
-|           00 | PCM_TSYNC is driven by DS21Q55 port 1 TSYNC. |
-|           01 | PCM_TSYNC is driven by DS21Q55 port 2 TSYNC. |
-|           10 | PCM_TSYNC is driven by DS21Q55 port 3 TSYNC. |
-|           11 | PCM_TSYNC is driven by DS21Q55 port 4 TSYNC. |
+| T2SR, T1SR | PCM_TSYNC Source |
+| - | - |
+| 00 | PCM_TSYNC is driven by DS21Q55 port 1 TSYNC. |
+| 01 | PCM_TSYNC is driven by DS21Q55 port 2 TSYNC. |
+| 10 | PCM_TSYNC is driven by DS21Q55 port 3 TSYNC. |
+| 11 | PCM_TSYNC is driven by DS21Q55 port 4 TSYNC. |
 
 Note: PSYNC register is for use with the DK2000 only.
 
@@ -690,36 +690,36 @@ Register Offset:
 
 0x001B
 
-| Bit #   | 7   | 6   | 5    | 4    | 3   | 2   | 1    | 0    |
-|---------|-----|-----|------|------|-----|-----|------|------|
-| Name    | -   | TCM | T2SR | T1SR | -   | RCM | R2SR | R1SR |
-| Default | -   | 0   | 0    | 0    | -   | 0   | 0    | 0    |
+| Bit # | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| - | - | - | - | - | - | - | - | - |
+| Name | - | TCM | T2SR | T1SR | - | RCM | R2SR | R1SR |
+| Default | - | 0 | 0 | 0 | - | 0 | 0 | 0 |
 
 Bit 0 to 2: PCM\_RCLK Source
 
-|   RCM, R2SR, R1SR | PCM_RCLK Source                             |
-|-------------------|---------------------------------------------|
-|               000 | PCM_RCLK is driven by DS21Q55 port 1 RCLK.  |
-|               001 | PCM_RCLK is driven by DS21Q55 port 2 RCLK.  |
-|               010 | PCM_RCLK is driven by DS21Q55 port 3 RCLK.  |
-|               011 | PCM_RCLK is driven by DS21Q55 port 4 RCLK.  |
-|               100 | PCM_RCLK is driven by DS21Q55 port 1 BPCLK. |
-|               101 | PCM_RCLK is driven by DS21Q55 port 2 BPCLK. |
-|               110 | PCM_RCLK is driven by DS21Q55 port 3 BPCLK. |
-|               111 | PCM_RCLK is driven by DS21Q55 port 4 BPCLK. |
+| RCM, R2SR, R1SR | PCM_RCLK Source |
+| - | - |
+| 000 | PCM_RCLK is driven by DS21Q55 port 1 RCLK. |
+| 001 | PCM_RCLK is driven by DS21Q55 port 2 RCLK. |
+| 010 | PCM_RCLK is driven by DS21Q55 port 3 RCLK. |
+| 011 | PCM_RCLK is driven by DS21Q55 port 4 RCLK. |
+| 100 | PCM_RCLK is driven by DS21Q55 port 1 BPCLK. |
+| 101 | PCM_RCLK is driven by DS21Q55 port 2 BPCLK. |
+| 110 | PCM_RCLK is driven by DS21Q55 port 3 BPCLK. |
+| 111 | PCM_RCLK is driven by DS21Q55 port 4 BPCLK. |
 
 Bit 4 to 5: PCM\_TCLK Source
 
-|   TCM, T2SR, T1SR | PCM_TCLK Source                                            |
-|-------------------|------------------------------------------------------------|
-|               000 | PCM_TCLK is driven by source used for DS21Q55 port 1 TCLK. |
-|               001 | PCM_TCLK is driven by source used for DS21Q55 port 2 TCLK. |
-|               010 | PCM_TCLK is driven by source used for DS21Q55 port 3 TCLK. |
-|               011 | PCM_TCLK is driven by source used for DS21Q55 port 4 TCLK. |
-|               100 | PCM_TCLK is driven by DS21Q55 port 1 BPCLK.                |
-|               101 | PCM_TCLK is driven by DS21Q55 port 2 BPCLK.                |
-|               110 | PCM_TCLK is driven by DS21Q55 port 3 BPCLK.                |
-|               111 | PCM_TCLK is driven by DS21Q55 port 4 BPCLK.                |
+| TCM, T2SR, T1SR | PCM_TCLK Source |
+| - | - |
+| 000 | PCM_TCLK is driven by source used for DS21Q55 port 1 TCLK. |
+| 001 | PCM_TCLK is driven by source used for DS21Q55 port 2 TCLK. |
+| 010 | PCM_TCLK is driven by source used for DS21Q55 port 3 TCLK. |
+| 011 | PCM_TCLK is driven by source used for DS21Q55 port 4 TCLK. |
+| 100 | PCM_TCLK is driven by DS21Q55 port 1 BPCLK. |
+| 101 | PCM_TCLK is driven by DS21Q55 port 2 BPCLK. |
+| 110 | PCM_TCLK is driven by DS21Q55 port 3 BPCLK. |
+| 111 | PCM_TCLK is driven by DS21Q55 port 4 BPCLK. |
 
 Note:
 
@@ -731,45 +731,45 @@ PCLK register is for use with the DK2000 only.
 
 Table 8. FPGA Configuration for Scenario #1 (Port 1, T1 Mode)
 
-| REGISTER   | SETTING   | FUNCTION                                                                              |
-|------------|-----------|---------------------------------------------------------------------------------------|
-| MCSR       | 0X01      | Drive DS21Q55 ports 1 and 3 MCLK with 2.048MHz                                        |
-| TCSR       | 0X00      | Drive TCLK with 1.544MHz                                                              |
-| SYSCLKT    | 0X00      | Drive TSYSCLK with 1.544MHz                                                           |
-| SYSCLKR    | 0X00      | Drive RSYSCLK with 1.544MHz                                                           |
-| SYNC1      | 0X00      | Tri-state FPGA driver pin for DS21Q55 TSYNC1                                          |
-| SYNC2      | 0X01      | Drive TSSYNC1 with RSYNC1                                                             |
-| SYNC3      | 0X00      | Tri-state FPGA driver pin for DS21Q55 RSYNC                                           |
-| TSERS      | 0X02      | Drive DS21Q55 TSER1 with data from PCM bus                                            |
-| PRSER      | 0X01      | Drive DS21Q55 RSER1 onto PCM bus                                                      |
-| PSYNC      | 0X00      | PCM RSYNC and PCM TSYNC are provided by DS21Q55 port 1 RSYNC and TSYNC (respectively) |
-| PCLK       | 0X44      | PCM RCLK and TCLK are driven by port 1 BPCLK                                          |
+| REGISTER | SETTING | FUNCTION |
+| - | - | - |
+| MCSR | 0X01 | Drive DS21Q55 ports 1 and 3 MCLK with 2.048MHz |
+| TCSR | 0X00 | Drive TCLK with 1.544MHz |
+| SYSCLKT | 0X00 | Drive TSYSCLK with 1.544MHz |
+| SYSCLKR | 0X00 | Drive RSYSCLK with 1.544MHz |
+| SYNC1 | 0X00 | Tri-state FPGA driver pin for DS21Q55 TSYNC1 |
+| SYNC2 | 0X01 | Drive TSSYNC1 with RSYNC1 |
+| SYNC3 | 0X00 | Tri-state FPGA driver pin for DS21Q55 RSYNC |
+| TSERS | 0X02 | Drive DS21Q55 TSER1 with data from PCM bus |
+| PRSER | 0X01 | Drive DS21Q55 RSER1 onto PCM bus |
+| PSYNC | 0X00 | PCM RSYNC and PCM TSYNC are provided by DS21Q55 port 1 RSYNC and TSYNC (respectively) |
+| PCLK | 0X44 | PCM RCLK and TCLK are driven by port 1 BPCLK |
 
 <!-- image -->
 
 Table 9. FPGA Configuration for Scenario #2 (Port 1, T1 Mode)
 
-| REGISTER   | SETTING   | FUNCTION                                       |
-|------------|-----------|------------------------------------------------|
-| MCSR       | 0X01      | Drive DS21Q55 ports 1 and 3 MCLK with 2.048MHz |
-| TCSR       | 0X02      | Drive TCLK1 with RCLK1                         |
-| SYSCLKT    | 0X00      | Drive TSYSCLK with 1.544MHz                    |
-| SYSCLKR    | 0X00      | Drive RSYSCLK with 1.544MHz                    |
-| SYNC1      | 0X01      | Drive TSYNC1 with RSYNC1                       |
-| SYNC2      | 0X01      | Drive TSSYNC1 with RSYNC1                      |
-| SYNC3      | 0X00      | Tri-state FPGA driver pin for DS21Q55 RSYNC    |
-| TSERS      | 0X01      | Drive DS21Q55 TSER1 with data from RSER1       |
-| PRSER      | N/A       | Unused                                         |
-| PSYNC      | N/A       | Unused                                         |
-| PCLK       | N/A       | Unused                                         |
+| REGISTER | SETTING | FUNCTION |
+| - | - | - |
+| MCSR | 0X01 | Drive DS21Q55 ports 1 and 3 MCLK with 2.048MHz |
+| TCSR | 0X02 | Drive TCLK1 with RCLK1 |
+| SYSCLKT | 0X00 | Drive TSYSCLK with 1.544MHz |
+| SYSCLKR | 0X00 | Drive RSYSCLK with 1.544MHz |
+| SYNC1 | 0X01 | Drive TSYNC1 with RSYNC1 |
+| SYNC2 | 0X01 | Drive TSSYNC1 with RSYNC1 |
+| SYNC3 | 0X00 | Tri-state FPGA driver pin for DS21Q55 RSYNC |
+| TSERS | 0X01 | Drive DS21Q55 TSER1 with data from RSER1 |
+| PRSER | N/A | Unused |
+| PSYNC | N/A | Unused |
+| PCLK | N/A | Unused |
 
 Table 10. DS21Q55 Partial Configuration for Scenario #2 (Port 1, T1 Mode)
 
-| REGISTER   | SETTING              | FUNCTION                              |
-|------------|----------------------|---------------------------------------|
-| IOCR1      | TSIO = 0; RSIO = 0   | TSYNc is an input, RSYNC is an output |
-| ESCR       | TESE = 0; RESE = 0   | Bypass Rx and Tx elastic stores       |
-| CCR1       | TCSS1 = 0; TCSS2 = 0 | TCLK is driven by TCLK pin            |
+| REGISTER | SETTING | FUNCTION |
+| - | - | - |
+| IOCR1 | TSIO = 0; RSIO = 0 | TSYNc is an input, RSYNC is an output |
+| ESCR | TESE = 0; RESE = 0 | Bypass Rx and Tx elastic stores |
+| CCR1 | TCSS1 = 0; TCSS2 = 0 | TCLK is driven by TCLK pin |
 
 ## DS21Q55 INFORMATION
 
@@ -789,11 +789,11 @@ The DS21Q55DK schematics are featured in the following pages.
 
 ## DOCUMENT REVISION HISTORY
 
-|   REVISION DATE | DESCRIPTION                                                             |
-|-----------------|-------------------------------------------------------------------------|
-|          121903 | Initial DS21Q55DK data sheet release.                                   |
-|          012506 | Changed part number for CH1 in Component List from 'TX1473' to 'T8132.' |
-|          110106 | Updated schematics.                                                     |
+| REVISION DATE | DESCRIPTION |
+| - | - |
+| 121903 | Initial DS21Q55DK data sheet release. |
+| 012506 | Changed part number for CH1 in Component List from 'TX1473' to 'T8132.' |
+| 110106 | Updated schematics. |
 
 Maxim/Dallas Semiconductor cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim/Dallas Semiconductor product. No circuit patent licenses are implied. Maxim/Dallas Semiconductor reserves the right to change the circuitry and specifications without notice at any time.
 

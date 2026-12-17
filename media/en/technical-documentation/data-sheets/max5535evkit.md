@@ -7,16 +7,16 @@ The MAX5535 EV kit PCB comes with a MAX5535ETC+ installed.  Contact the factory 
 
 Windows is a registered trademark of Microsoft Corp. SPI is a trademark of Motorola, Inc.
 
-| DESIGNATION                             |   QTY | DESCRIPTION                                                                        |
-|-----------------------------------------|-------|------------------------------------------------------------------------------------|
-| C1, C3-C10, C17, C21-C25, C28, C30, C31 |    18 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K                   |
-| C2, C13, C15, C29, C32                  |     5 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M                   |
-| C11, C12                                |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J                     |
-| C14, C16                                |     2 | 1µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J105K TDK C1608X5R0J105M |
-| C18, C19                                |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J                     |
-| C20                                     |     1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H332K                   |
-| C26                                     |     1 | 2200pF ±10%, 100V C0G ceramic capacitor (0603) Murata GRM188R72A222K               |
-| C27                                     |     1 | 4.7µF ±20%, 16V X7R ceramic capacitor (1206) TDK C3216X7R1C475M                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3-C10, C17, C21-C25, C28, C30, C31 | 18 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C2, C13, C15, C29, C32 | 5 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M |
+| C11, C12 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J |
+| C14, C16 | 2 | 1µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J105K TDK C1608X5R0J105M |
+| C18, C19 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J |
+| C20 | 1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H332K |
+| C26 | 1 | 2200pF ±10%, 100V C0G ceramic capacitor (0603) Murata GRM188R72A222K |
+| C27 | 1 | 4.7µF ±20%, 16V X7R ceramic capacitor (1206) TDK C3216X7R1C475M |
 
 <!-- image -->
 
@@ -35,27 +35,27 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   | PC INTERFACE   |
-|---------------|--------|----------------|
-| MAX5535EVKIT+ | EV Kit | USB            |
+| PART | TYPE | PC INTERFACE |
+| - | - | - |
+| MAX5535EVKIT+ | EV Kit | USB |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                              |
-|---------------|-------|------------------------------------------------------------------------------------------|
-| D1            |     1 | Green LED (0603) Stanley Electric BG1111C-TR Panasonic LNJ314G8TRA Panasonic LNJ308G84RA |
-| FB1           |     1 | 0 Ω ±5% resistor (0603) (use lead- free parts only)                                      |
-| H1            |     1 | 10-pin dual-row header (2 x 5)                                                           |
-| H2            |     1 | 4-pin dual-row header (2 x 2)                                                            |
-| JUA-JUE       |     0 | Not installed, cut-here PCB trace shorts                                                 |
-| JU1-JU5       |     5 | 3-pin headers                                                                            |
-| JU6           |     1 | 2-pin header                                                                             |
-| P1            |     1 | USBtype-Bright-angle female receptacle AssmannElectronics, Inc. AU-Y1007-R               |
-| R1, R8, R10   |     3 | 0 Ω ±5% resistors (0603) (use lead-free parts only)                                      |
-| R2            |     1 | 220 Ω ±5% resistor (0603) (use lead-free parts only)                                     |
-| R3            |     1 | 10k Ω ±5% resistor (0603) (use lead-free parts only)                                     |
-| R4            |     1 | 2.2k Ω ±5% resistor (0603) (use lead-free parts only)                                    |
-| R5            |     1 | 1.5k Ω ±5% resistor (0603) (use lead-free parts only)                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | Green LED (0603) Stanley Electric BG1111C-TR Panasonic LNJ314G8TRA Panasonic LNJ308G84RA |
+| FB1 | 1 | 0 Ω ±5% resistor (0603) (use lead- free parts only) |
+| H1 | 1 | 10-pin dual-row header (2 x 5) |
+| H2 | 1 | 4-pin dual-row header (2 x 2) |
+| JUA-JUE | 0 | Not installed, cut-here PCB trace shorts |
+| JU1-JU5 | 5 | 3-pin headers |
+| JU6 | 1 | 2-pin header |
+| P1 | 1 | USBtype-Bright-angle female receptacle AssmannElectronics, Inc. AU-Y1007-R |
+| R1, R8, R10 | 3 | 0 Ω ±5% resistors (0603) (use lead-free parts only) |
+| R2 | 1 | 220 Ω ±5% resistor (0603) (use lead-free parts only) |
+| R3 | 1 | 10k Ω ±5% resistor (0603) (use lead-free parts only) |
+| R4 | 1 | 2.2k Ω ±5% resistor (0603) (use lead-free parts only) |
+| R5 | 1 | 1.5k Ω ±5% resistor (0603) (use lead-free parts only) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 
@@ -63,38 +63,38 @@ Features
 
 ## MAX5535 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| R6, R7        |     2 | 27 Ω ±5% resistors (0603) (use lead-free parts only)                        |
-| R9, R11       |     0 | Not installed, resistors (0603)                                             |
-| R12-R15       |     0 | Not installed, resistors (through hole)                                     |
-| R16           |     0 | Not installed, resistor (0402) (use lead-free parts only)                   |
-| U1            |     1 | Dual low-power DAC (12 TQFN-EP*) Maxim MAX5535ETC+                          |
-| U2            |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+                            |
-| U3            |     1 | 93C46 type 3-wire EEPROM (8 SO) 16-bit architecture Atmel AT93C46A-10SU-2.7 |
-| U4            |     1 | UART-to-USB converter FTDI FT232BL (32 TQFP)                                |
-| U5            |     1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+T (Top Mark: AEI)                |
-| U6            |     1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+T (Top Mark: ADV)                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R6, R7 | 2 | 27 Ω ±5% resistors (0603) (use lead-free parts only) |
+| R9, R11 | 0 | Not installed, resistors (0603) |
+| R12-R15 | 0 | Not installed, resistors (through hole) |
+| R16 | 0 | Not installed, resistor (0402) (use lead-free parts only) |
+| U1 | 1 | Dual low-power DAC (12 TQFN-EP*) Maxim MAX5535ETC+ |
+| U2 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U3 | 1 | 93C46 type 3-wire EEPROM (8 SO) 16-bit architecture Atmel AT93C46A-10SU-2.7 |
+| U4 | 1 | UART-to-USB converter FTDI FT232BL (32 TQFP) |
+| U5 | 1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+T (Top Mark: AEI) |
+| U6 | 1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+T (Top Mark: ADV) |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5535 when contacting these component suppliers.
 
 ## MAX5535 EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX5535.EXE             | Application program                        |
-| HELPFILE.HTM            | MAX5535 EV kit help file                   |
-| FTD2XX.INF              | USB device driver file                     |
-| UNINST.INI              | Uninstalls the EV kit software             |
-| TROUBLESHOOTING_USB.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX5535.EXE | Application program |
+| HELPFILE.HTM | MAX5535 EV kit help file |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| TROUBLESHOOTING_USB.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -121,16 +121,16 @@ The MAX5535 is fully assembled and tested. Follow the steps below to verify boar
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                         |
-|---------------|-------|-----------------------------------------------------------------------------------------------------|
-| U7            |     1 | Single 1.8V to 5V level translator (6 SOT23) (Top Mark: CT1_) TI SN74LVC1T45DBVT TI SN74LVC1T45DBVR |
-| U8            |     1 | Dual 1.8V to 5V level translators (8 SSOP) (Top Mark: CT2_) TI SN74LVC2T45DCTT TI SN74LVC2T45DCTR   |
-| U9            |     1 | 2.5V voltage reference (8 SO) Maxim MAX6126AASA25+                                                  |
-| Y1            |     1 | 16MHz crystal Citizen HCM49-16.000MABJ-UT                                                           |
-| Y2            |     1 | 6MHz crystal Citizen HCM49-6.000MABJ-UT                                                             |
-| -             |     6 | Shunts                                                                                              |
-| -             |     1 | USB high-speed A-to-B cables, 6ft Assmann Electronics AU-Y1002A-R                                   |
-| -             |     1 | PCB: MAX5535 Evaluation Kit+                                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U7 | 1 | Single 1.8V to 5V level translator (6 SOT23) (Top Mark: CT1_) TI SN74LVC1T45DBVT TI SN74LVC1T45DBVR |
+| U8 | 1 | Dual 1.8V to 5V level translators (8 SSOP) (Top Mark: CT2_) TI SN74LVC2T45DCTT TI SN74LVC2T45DCTR |
+| U9 | 1 | 2.5V voltage reference (8 SO) Maxim MAX6126AASA25+ |
+| Y1 | 1 | 16MHz crystal Citizen HCM49-16.000MABJ-UT |
+| Y2 | 1 | 6MHz crystal Citizen HCM49-6.000MABJ-UT |
+| - | 6 | Shunts |
+| - | 1 | USB high-speed A-to-B cables, 6ft Assmann Electronics AU-Y1002A-R |
+| - | 1 | PCB: MAX5535 Evaluation Kit+ |
 
 - 3) Verify that all jumpers (JU1-JU6) are in their default positions, as shown in Table 1.
 - 4) To measure OUTA, connect the first DVM between H2-1 (OUTA) and H2-2 (GND).
@@ -147,21 +147,21 @@ The MAX5535 is fully assembled and tested. Follow the steps below to verify boar
 
 ## Table 1. MAX5535 EV Kit Jumper Descriptions (JU1-JU6)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                                                  |
-|----------|------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | MAX5535 VDD is set to the on-board 3.3V supply powered from the USB port.                                                                                                                    |
-| JU1      | 2-3              | Connect an external 1.8V to 5V supply to the VDD pad.                                                                                                                                        |
-| JU2      | 1-2              | Connect user-supplied CS signal to the on-board CS pad.                                                                                                                                      |
-| JU2      | 2-3*             | MAX5535 CS signal connected to on-board microcontroller.                                                                                                                                     |
-| JU3      | 1-2              | Connect user-supplied SCLK signal to the on-board SCLK pad.                                                                                                                                  |
-| JU3      | 2-3*             | MAX5535 SCLK signal connected to on-board microcontroller.                                                                                                                                   |
-| JU4      | 1-2              | Connect user-supplied DIN signal to the on-board DIN pad.                                                                                                                                    |
-| JU4      | 2-3*             | MAX5535 DIN signal connected to on-board microcontroller.                                                                                                                                    |
-| JU5      | 1-2              | REFIN = 2.5V from the on-board external reference (MAX6126) for all external reference parts only.                                                                                           |
-| JU5      | 2-3              | REFIN = VDD for external reference parts only.                                                                                                                                               |
-| JU5      | Open*            | Default state for all internal reference parts with a REFOUT pin. Measure REFOUT at pin 2 of JU5. Note: For external reference parts, connect a 0V to VDD reference voltage to pin 2 of JU5. |
-| JU6      | 1-2*             | Normal operation.                                                                                                                                                                            |
-| JU6      | Open             | Measure the MAX5535 supply current by putting a current meter in series with the jumper.                                                                                                     |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | MAX5535 VDD is set to the on-board 3.3V supply powered from the USB port. |
+| JU1 | 2-3 | Connect an external 1.8V to 5V supply to the VDD pad. |
+| JU2 | 1-2 | Connect user-supplied CS signal to the on-board CS pad. |
+| JU2 | 2-3* | MAX5535 CS signal connected to on-board microcontroller. |
+| JU3 | 1-2 | Connect user-supplied SCLK signal to the on-board SCLK pad. |
+| JU3 | 2-3* | MAX5535 SCLK signal connected to on-board microcontroller. |
+| JU4 | 1-2 | Connect user-supplied DIN signal to the on-board DIN pad. |
+| JU4 | 2-3* | MAX5535 DIN signal connected to on-board microcontroller. |
+| JU5 | 1-2 | REFIN = 2.5V from the on-board external reference (MAX6126) for all external reference parts only. |
+| JU5 | 2-3 | REFIN = VDD for external reference parts only. |
+| JU5 | Open* | Default state for all internal reference parts with a REFOUT pin. Measure REFOUT at pin 2 of JU5. Note: For external reference parts, connect a 0V to VDD reference voltage to pin 2 of JU5. |
+| JU6 | 1-2* | Normal operation. |
+| JU6 | Open | Measure the MAX5535 supply current by putting a current meter in series with the jumper. |
 
 <!-- image -->
 
@@ -261,10 +261,10 @@ Figure 6. MAX5535 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                     | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------------|-----------------|
-|                 0 | 6/07            | Initial release                                 | -               |
-|                 1 | 4/08            | Fixed errors in schematics (Figures 3a and 3b). | 6, 7            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/07 | Initial release | - |
+| 1 | 4/08 | Fixed errors in schematics (Figures 3a and 3b). | 6, 7 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

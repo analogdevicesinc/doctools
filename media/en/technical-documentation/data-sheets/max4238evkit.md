@@ -125,16 +125,16 @@ Some applications require driving large capacitive loads. The  EV  kit  provides
 
 ## . Table 1. Jumper Descriptions (JU1-JU3)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                     |
-|----------|------------------|-----------------------------------------------------------------|
-| JU1      | Pin 1            | Disconnects INAM from GND.                                      |
-| JU1      | 1-2*             | Connects INA- to GND through R1 for noninverting configuration. |
-| JU2      | Pin 1*           | Disconnects INAP from GND.                                      |
-| JU2      | 1-2              | Connects INA+ to GND through R2.                                |
-| JU3      | Pin 1            | Disconnects INBM from GND.                                      |
-| JU3      | 1-2*             | Connects INB- to GND through R9 for noninverting configuration. |
-| JU4      | Pin 1*           | Disconnects INBP from GND.                                      |
-| JU4      | 1-2              | Connects INB+ to GND through R10.                               |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Pin 1 | Disconnects INAM from GND. |
+| JU1 | 1-2* | Connects INA- to GND through R1 for noninverting configuration. |
+| JU2 | Pin 1* | Disconnects INAP from GND. |
+| JU2 | 1-2 | Connects INA+ to GND through R2. |
+| JU3 | Pin 1 | Disconnects INBM from GND. |
+| JU3 | 1-2* | Connects INB- to GND through R9 for noninverting configuration. |
+| JU4 | Pin 1* | Disconnects INBP from GND. |
+| JU4 | 1-2 | Connects INB+ to GND through R10. |
 
 * Default position.
 
@@ -152,8 +152,8 @@ Evaluates: MAX4238
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX4238EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -164,9 +164,9 @@ Evaluates: MAX4238
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/16            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -178,35 +178,35 @@ Evaluates: MAX4238
 
 <!-- image -->
 
-| TITLE: Bill of Materials                                | TITLE: Bill of Materials                                | TITLE: Bill of Materials                                | TITLE: Bill of Materials                                                      | TITLE: Bill of Materials                                | TITLE: Bill of Materials                                | TITLE: Bill of Materials                                                                                                | TITLE: Bill of Materials                                |
-|---------------------------------------------------------|---------------------------------------------------------|---------------------------------------------------------|-------------------------------------------------------------------------------|---------------------------------------------------------|---------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------|
-| DATE: 03/08/2016                                        | DATE: 03/08/2016                                        | DATE: 03/08/2016                                        | DATE: 03/08/2016                                                              | DATE: 03/08/2016                                        | DATE: 03/08/2016                                        | DATE: 03/08/2016                                                                                                        | DATE: 03/08/2016                                        |
-| DESIGN: max4238_evkit_a                                 | DESIGN: max4238_evkit_a                                 | DESIGN: max4238_evkit_a                                 | DESIGN: max4238_evkit_a                                                       | DESIGN: max4238_evkit_a                                 | DESIGN: max4238_evkit_a                                 | DESIGN: max4238_evkit_a                                                                                                 | DESIGN: max4238_evkit_a                                 |
-| NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE                       | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE                                                                 | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE |
-| ITEM                                                    | REF_DES                                                 | DNI/D NP                                                | MFG PART #                                                                    | MANUFACTURER                                            | VALUE                                                   | DESCRIPTION                                                                                                             |                                                         |
-| 1 C1,                                                   | C7                                                      | -                                                       | 2 ECJ - 1VB1H104K; GRM188R71H104KA; CGJ3E2X7R1H104K080AA; C1608X7R1H104K080AA | PANASONIC/ MURATA/TDK                                   | 0.1UF                                                   | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG= - 55 DEGC TO +125 DEGC; TC=X7R;                           |                                                         |
-| 2 C2,                                                   | C18                                                     | -                                                       | 2 GRM31CR71H475KA12                                                           | MURATA                                                  | 4.7UF                                                   | CAPACITOR; SMT (1206); CERAMIC CHIP; 4.7UF; 50V; TOL=10%; MODEL=; TG= - 55 DEGC TO +125 DEGC; TC=X7R                    |                                                         |
-| 3                                                       | GND, VCC                                                | -                                                       | 2                                                                             | 5010 KEYSTONE                                           | N/A                                                     | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE;                                                                      |                                                         |
-| 4 GNDD, TP0_GND TP4_GND                                 | -                                                       | -                                                       | 6                                                                             | 5011 ?                                                  | 5011                                                    | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |                                                         |
-| 5 JU1,                                                  | JU2, JU4                                                | -                                                       | 3 PCC02SAAN                                                                   | SULLINS                                                 | PCC02SAAN                                               | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; - 65 DEGC TO +125 DEGC                               |                                                         |
-| 6                                                       | JU3                                                     | -                                                       | 1 PCC03SAAN                                                                   | SULLINS                                                 | PCC03SAAN                                               | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; - 65 DEGC TO +125 DEGC                               |                                                         |
-| 7                                                       | R1                                                      | -                                                       | 1 CRCW06031001FK; ERJ - 3EKF1001V                                             | VISHAY DALE; PANASONIC                                  | 1K                                                      | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM                                                                       |                                                         |
-| 8 R2, R6, R8,                                           | R12                                                     | -                                                       | 4 RC1608J000CS; CR0603 - J/ - 000ELF;RC0603JR - 070RL                         | SAMSUNG ELECTRONICS/ BOURNS/ YAGEO PH                   |                                                         | 0 RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM                                                                  |                                                         |
-| 9 R5                                                    |                                                         | -                                                       | 1 CRCW060310K0FK; 9C06031A1002FK; ERJ - 3EKF1002                              | VISHAY DALE/YAGEO PHICOMP/ PANASONIC                    | 10K                                                     | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM                                                                      |                                                         |
-| 10 S1 - S4                                              |                                                         | -                                                       | 4 STC02SYAN                                                                   | SULLINS ELECTRONICS CORP.                               | STC02SYAN                                               | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |                                                         |
+| TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials |
+| - | - | - | - | - | - | - | - |
+| DATE: 03/08/2016 | DATE: 03/08/2016 | DATE: 03/08/2016 | DATE: 03/08/2016 | DATE: 03/08/2016 | DATE: 03/08/2016 | DATE: 03/08/2016 | DATE: 03/08/2016 |
+| DESIGN: max4238_evkit_a | DESIGN: max4238_evkit_a | DESIGN: max4238_evkit_a | DESIGN: max4238_evkit_a | DESIGN: max4238_evkit_a | DESIGN: max4238_evkit_a | DESIGN: max4238_evkit_a | DESIGN: max4238_evkit_a |
+| NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE |
+| ITEM | REF_DES | DNI/D NP | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |  |
+| 1 C1, | C7 | - | 2 ECJ - 1VB1H104K; GRM188R71H104KA; CGJ3E2X7R1H104K080AA; C1608X7R1H104K080AA | PANASONIC/ MURATA/TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG= - 55 DEGC TO +125 DEGC; TC=X7R; |  |
+| 2 C2, | C18 | - | 2 GRM31CR71H475KA12 | MURATA | 4.7UF | CAPACITOR; SMT (1206); CERAMIC CHIP; 4.7UF; 50V; TOL=10%; MODEL=; TG= - 55 DEGC TO +125 DEGC; TC=X7R |  |
+| 3 | GND, VCC | - | 2 | 5010 KEYSTONE | N/A | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; |  |
+| 4 GNDD, TP0_GND TP4_GND | - | - | 6 | 5011 ? | 5011 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 5 JU1, | JU2, JU4 | - | 3 PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; - 65 DEGC TO +125 DEGC |  |
+| 6 | JU3 | - | 1 PCC03SAAN | SULLINS | PCC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; - 65 DEGC TO +125 DEGC |  |
+| 7 | R1 | - | 1 CRCW06031001FK; ERJ - 3EKF1001V | VISHAY DALE; PANASONIC | 1K | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 8 R2, R6, R8, | R12 | - | 4 RC1608J000CS; CR0603 - J/ - 000ELF;RC0603JR - 070RL | SAMSUNG ELECTRONICS/ BOURNS/ YAGEO PH |  | 0 RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM |  |
+| 9 R5 |  | - | 1 CRCW060310K0FK; 9C06031A1002FK; ERJ - 3EKF1002 | VISHAY DALE/YAGEO PHICOMP/ PANASONIC | 10K | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 10 S1 - S4 |  | - | 4 STC02SYAN | SULLINS ELECTRONICS CORP. | STC02SYAN | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |  |
 
 <!-- image -->
 
-| 11                         | TP1 -   | 1                  | 5000 KEYSTONE               | N/A                                                           | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;   |
-|----------------------------|---------|--------------------|-----------------------------|---------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
-| 12 TP_INM, TP_OUT, TP_INAP | -       | 3 5012 ?           | 3 5012 ?                    | 5012 TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD | HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                     |
-| 13 U1                      | -       | 1 MAX4238AUT+      | MAXIM                       | MAX4238AUT +                                                  | IC; OPAMP; IC; ULTRA - LOW OFFSET/DRIFT; LOW - NOISE; PRECISION SOT23 AMPLIFIER; SOT23 - 6                         |
-| 14 C3, C6, C8              | DNP     | 0 N/A              | N/A                         | OPEN                                                          | PACKAGE OUTLINE 0603 NON - POLAR CAPACITOR                                                                         |
-| 15 C4, C5, C9              | DNP     | 0 N/A              | N/A                         | SHORT                                                         | PACKAGE OUTLINE 0603 NON - POLAR CAPACITOR                                                                         |
-| 16 INM, INP, OUT           | DNP     | 0 CN - BNC - 011PG | FIRST TECH ELECTRONICS, CO. | CN - BNC - 011PG                                              | CONNECTOR; FEMALE; THROUGH HOLE; BNC JACK; STRAIGHT; 5PINS                                                         |
-| 17 R3, R4, R7, R9 - R11    | DNP     | 0 N/A              | N/A                         | OPEN                                                          | PACKAGE OUTLINE 0603 RESISTOR                                                                                      |
-| 18 PCB                     | -       | 1 MAX4238          | MAXIM                       | PCB                                                           | PCB Board:MAX4238 EVALUATION KIT                                                                                   |
-| TOTAL                      |         | 32                 |                             |                                                               |                                                                                                                    |
+| 11 | TP1 - | 1 | 5000 KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| - | - | - | - | - | - |
+| 12 TP_INM, TP_OUT, TP_INAP | - | 3 5012 ? | 3 5012 ? | 5012 TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD | HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 13 U1 | - | 1 MAX4238AUT+ | MAXIM | MAX4238AUT + | IC; OPAMP; IC; ULTRA - LOW OFFSET/DRIFT; LOW - NOISE; PRECISION SOT23 AMPLIFIER; SOT23 - 6 |
+| 14 C3, C6, C8 | DNP | 0 N/A | N/A | OPEN | PACKAGE OUTLINE 0603 NON - POLAR CAPACITOR |
+| 15 C4, C5, C9 | DNP | 0 N/A | N/A | SHORT | PACKAGE OUTLINE 0603 NON - POLAR CAPACITOR |
+| 16 INM, INP, OUT | DNP | 0 CN - BNC - 011PG | FIRST TECH ELECTRONICS, CO. | CN - BNC - 011PG | CONNECTOR; FEMALE; THROUGH HOLE; BNC JACK; STRAIGHT; 5PINS |
+| 17 R3, R4, R7, R9 - R11 | DNP | 0 N/A | N/A | OPEN | PACKAGE OUTLINE 0603 RESISTOR |
+| 18 PCB | - | 1 MAX4238 | MAXIM | PCB | PCB Board:MAX4238 EVALUATION KIT |
+| TOTAL |  | 32 |  |  |  |
 
 <!-- image -->
 

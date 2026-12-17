@@ -27,9 +27,9 @@ ADH554-701LH5
 
 Figure 1 - Functional Block Diagram
 
-| Outline Letter   | Descriptive Designator   | Terminals   | Lead Finish   | Package style              |
-|------------------|--------------------------|-------------|---------------|----------------------------|
-| X                | E-12-5                   | 12 lead     | Gold          | Ceramic Hermetic SMT (LH5) |
+| Outline Letter | Descriptive Designator | Terminals | Lead Finish | Package style |
+| - | - | - | - | - |
+| X | E-12-5 | 12 lead | Gold | Ceramic Hermetic SMT (LH5) |
 
 <!-- image -->
 
@@ -43,23 +43,23 @@ ADH554S
 
 Figure 2 - Terminal Connections
 
-| Package:X      | Package:X       | Package:X   | Package:X                                        | Package:X           |
-|----------------|-----------------|-------------|--------------------------------------------------|---------------------|
-| Pin Number     | Terminal Symbol | Pin Type    | Pin Description                                  | Interface Schematic |
-| 1              | GND             | Power       | RF/DC ground                                     |                     |
-| 2              | LO              | Input       | LO Input 1/                                      |                     |
-| 3              | GND             | Power       | RF/DC ground                                     |                     |
-| 4              | GND             | Power       | RF/DC ground                                     |                     |
-| 5              | IF              | I/O         | IF up converter Input / down converter Output 2/ |                     |
-| 6              | GND             | Power       | RF/DC ground                                     |                     |
-| 7              | GND             | Power       | RF/DC ground                                     |                     |
-| 8              | RF              | I/O         | RF down converter Input / up converter Output 1/ |                     |
-| 9              | GND             | Power       | RF/DC ground                                     |                     |
-| 10             | GND             | Power       | RF/DC ground                                     |                     |
-| 11             | GND             | Power       | RF/DC ground                                     |                     |
-| 12             | GND             | Power       | RF/DC ground                                     |                     |
-| Package Bottom | GND             | Power       | RF/DC ground 3/                                  |                     |
-| Package Lid    | GND             | Power       | RF/DC ground 4/                                  |                     |
+| Package:X | Package:X | Package:X | Package:X | Package:X |
+| - | - | - | - | - |
+| Pin Number | Terminal Symbol | Pin Type | Pin Description | Interface Schematic |
+| 1 | GND | Power | RF/DC ground |  |
+| 2 | LO | Input | LO Input 1/ |  |
+| 3 | GND | Power | RF/DC ground |  |
+| 4 | GND | Power | RF/DC ground |  |
+| 5 | IF | I/O | IF up converter Input / down converter Output 2/ |  |
+| 6 | GND | Power | RF/DC ground |  |
+| 7 | GND | Power | RF/DC ground |  |
+| 8 | RF | I/O | RF down converter Input / up converter Output 1/ |  |
+| 9 | GND | Power | RF/DC ground |  |
+| 10 | GND | Power | RF/DC ground |  |
+| 11 | GND | Power | RF/DC ground |  |
+| 12 | GND | Power | RF/DC ground |  |
+| Package Bottom | GND | Power | RF/DC ground 3/ |  |
+| Package Lid | GND | Power | RF/DC ground 4/ |  |
 
 1/ This pin is DC coupled and matched to 50 Ohms.
 
@@ -71,22 +71,22 @@ Figure 2 - Terminal Connections
 
 ## 4.0 Specifications
 
-| 4.1. Absolute Maximum Ratings 1/ RF / IF Input ..................................................................................                                                                                                                                                                                                                                                                                                                                   | .……. +24 dBm             |
-|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------|
-| LO Drive ........................................................................................ Recommended Operating Conditions                                                                                                                                                                                                                                                                                                                                  | .……. +24 dBm             |
-| IF Source and Sink Current …………...……………….………….…….….                                                                                                                                                                                                                                                                                                                                                                                                                 | ± 2 mA                   |
-| Channel temperature ....................................................................                                                                                                                                                                                                                                                                                                                                                                            | ….…. +150 ° C            |
-| Continuous Pdiss (T A = +85 ° C) (Derate 3.67 mW/ ° C above +85 ° C)                                                                                                                                                                                                                                                                                                                                                                                                | .... 0.238W              |
-| Thermal Resistance (Junction to Package Bottom) ….………............….                                                                                                                                                                                                                                                                                                                                                                                                 | 272.8 ° C/W              |
-| Storage temperature range ..........................................................                                                                                                                                                                                                                                                                                                                                                                                | .……. -65 ° C to +150 ° C |
-| ESD Sensitivity (HBM) ..................................................................                                                                                                                                                                                                                                                                                                                                                                            | .….... Class 1C          |
-| 4.2.                                                                                                                                                                                                                                                                                                                                                                                                                                                                |                          |
-| 4.3.                                                                                                                                                                                                                                                                                                                                                                                                                                                                | dBm 3/ 4/                |
-| Nominal Operating Performance Characteristics 2/ Input Third Order Intercept (IIP3) (11 GHz - 18 GHz) ..................………. 17.5 Input Second Order Intercept (IIP2) (11 GHz - 18 GHz) ..............………. 42 dBm Input Second Order Intercept (IIP2) (12 GHz - 16 GHz) ..............………. 44 dBm 1 dB Gain Compression (IP1dB) (11 GHz - 18 GHz) ...................………. 11 dBm LO to RF Isolation (16 GHz -18GHz)…………………………………….. 30 dB ……………………………….…….... 20 dB | 3/ 4/                    |
-|                                                                                                                                                                                                                                                                                                                                                                                                                                                                     | 3/ 4/                    |
-|                                                                                                                                                                                                                                                                                                                                                                                                                                                                     | 3/                       |
-| LO to IF Isolation (16 GHz - 18 GHz)                                                                                                                                                                                                                                                                                                                                                                                                                                |                          |
-| RF to IF Isolation (16GHz-18GHz)…………………………………….…16dB                                                                                                                                                                                                                                                                                                                                                                                                                |                          |
+| 4.1. Absolute Maximum Ratings 1/ RF / IF Input .................................................................................. | .……. +24 dBm |
+| - | - |
+| LO Drive ........................................................................................ Recommended Operating Conditions | .……. +24 dBm |
+| IF Source and Sink Current …………...……………….………….…….…. | ± 2 mA |
+| Channel temperature .................................................................... | ….…. +150 ° C |
+| Continuous Pdiss (T A = +85 ° C) (Derate 3.67 mW/ ° C above +85 ° C) | .... 0.238W |
+| Thermal Resistance (Junction to Package Bottom) ….………............…. | 272.8 ° C/W |
+| Storage temperature range .......................................................... | .……. -65 ° C to +150 ° C |
+| ESD Sensitivity (HBM) .................................................................. | .….... Class 1C |
+| 4.2. |  |
+| 4.3. | dBm 3/ 4/ |
+| Nominal Operating Performance Characteristics 2/ Input Third Order Intercept (IIP3) (11 GHz - 18 GHz) ..................………. 17.5 Input Second Order Intercept (IIP2) (11 GHz - 18 GHz) ..............………. 42 dBm Input Second Order Intercept (IIP2) (12 GHz - 16 GHz) ..............………. 44 dBm 1 dB Gain Compression (IP1dB) (11 GHz - 18 GHz) ...................………. 11 dBm LO to RF Isolation (16 GHz -18GHz)…………………………………….. 30 dB ……………………………….…….... 20 dB | 3/ 4/ |
+|  | 3/ 4/ |
+|  | 3/ |
+| LO to IF Isolation (16 GHz - 18 GHz) |  |
+| RF to IF Isolation (16GHz-18GHz)…………………………………….…16dB |  |
 
 C
 
@@ -100,42 +100,42 @@ C
 
 ## TABLE I - ELECTRICAL PERFORMANCE CHARACTERISTICS
 
-| Parameter                                     | Symbol                                        | Conditions 1/ Unless otherwise specified      | GroupA                                        | Limits                                        | Limits                                        | Units                                         |
-|-----------------------------------------------|-----------------------------------------------|-----------------------------------------------|-----------------------------------------------|-----------------------------------------------|-----------------------------------------------|-----------------------------------------------|
-| See notes at end of table                     |                                               |                                               | Subgroups                                     | Min                                           | Max                                           |                                               |
+| Parameter | Symbol | Conditions 1/ Unless otherwise specified | GroupA | Limits | Limits | Units |
+| - | - | - | - | - | - | - |
+| See notes at end of table |  |  | Subgroups | Min | Max |  |
 | Frequency = 11.0 GHzContinuous Wave(CW) input | Frequency = 11.0 GHzContinuous Wave(CW) input | Frequency = 11.0 GHzContinuous Wave(CW) input | Frequency = 11.0 GHzContinuous Wave(CW) input | Frequency = 11.0 GHzContinuous Wave(CW) input | Frequency = 11.0 GHzContinuous Wave(CW) input | Frequency = 11.0 GHzContinuous Wave(CW) input |
-| Conversion Loss                               | S21                                           | RF = 11 GHz, LO = 10.9 GHz                    | 4                                             |                                               | 11                                            | dB                                            |
-|                                               | S21                                           | RF = 11 GHz, LO = 10.9 GHz                    | 5, 6                                          |                                               | 12                                            | dB                                            |
-| Noise Figure (SSB) 2/                         | NF                                            | RF = 11 GHz, LO = 10.9 GHz                    | 4                                             |                                               | 11                                            | dB                                            |
-| Noise Figure (SSB) 2/                         | NF                                            | RF = 11 GHz, LO = 10.9 GHz                    | 5, 6                                          |                                               | 12                                            | dB                                            |
-| LO to RF Isolation                            | ISO LO-RF                                     | RF = 11 GHz, LO = 10.9 GHz                    | 4                                             | 40                                            |                                               | dB                                            |
-| LO to RF Isolation                            | ISO LO-RF                                     | RF = 11 GHz, LO = 10.9 GHz                    | 5, 6                                          | 35                                            |                                               | dB                                            |
-| LO to IF Isolation                            | ISO LO-IF                                     | RF = 11 GHz, LO = 10.9 GHz                    | 4                                             | 29                                            |                                               | dB                                            |
-| LO to IF Isolation                            | ISO LO-IF                                     | RF = 11 GHz, LO = 10.9 GHz                    | 5, 6                                          | 26                                            |                                               | dB                                            |
-|                                               | ISO RF-IF                                     | RF = 11 GHz, LO = 10.9 GHz                    | 4                                             | 15                                            |                                               | dB                                            |
-| RF to IF Isolation                            | ISO RF-IF                                     | RF = 11 GHz, LO = 10.9 GHz                    | 5, 6                                          | 13                                            |                                               | dB                                            |
+| Conversion Loss | S21 | RF = 11 GHz, LO = 10.9 GHz | 4 |  | 11 | dB |
+|  | S21 | RF = 11 GHz, LO = 10.9 GHz | 5, 6 |  | 12 | dB |
+| Noise Figure (SSB) 2/ | NF | RF = 11 GHz, LO = 10.9 GHz | 4 |  | 11 | dB |
+| Noise Figure (SSB) 2/ | NF | RF = 11 GHz, LO = 10.9 GHz | 5, 6 |  | 12 | dB |
+| LO to RF Isolation | ISO LO-RF | RF = 11 GHz, LO = 10.9 GHz | 4 | 40 |  | dB |
+| LO to RF Isolation | ISO LO-RF | RF = 11 GHz, LO = 10.9 GHz | 5, 6 | 35 |  | dB |
+| LO to IF Isolation | ISO LO-IF | RF = 11 GHz, LO = 10.9 GHz | 4 | 29 |  | dB |
+| LO to IF Isolation | ISO LO-IF | RF = 11 GHz, LO = 10.9 GHz | 5, 6 | 26 |  | dB |
+|  | ISO RF-IF | RF = 11 GHz, LO = 10.9 GHz | 4 | 15 |  | dB |
+| RF to IF Isolation | ISO RF-IF | RF = 11 GHz, LO = 10.9 GHz | 5, 6 | 13 |  | dB |
 | Frequency = 14.5 GHzContinuous Wave(CW) input | Frequency = 14.5 GHzContinuous Wave(CW) input | Frequency = 14.5 GHzContinuous Wave(CW) input | Frequency = 14.5 GHzContinuous Wave(CW) input | Frequency = 14.5 GHzContinuous Wave(CW) input | Frequency = 14.5 GHzContinuous Wave(CW) input | Frequency = 14.5 GHzContinuous Wave(CW) input |
-| Conversion Loss                               | S21                                           | RF = 14.5 GHz, LO = 14.4 GHz                  | 4                                             |                                               | 9                                             | dB                                            |
-| Conversion Loss                               | S21                                           | RF = 14.5 GHz, LO = 14.4 GHz                  | 5, 6                                          |                                               | 10                                            | dB                                            |
-| Noise Figure (SSB) 2/                         | NF                                            | RF = 14.5 GHz, LO = 14.4 GHz                  | 4                                             |                                               | 9                                             | dB                                            |
-| Noise Figure (SSB) 2/                         | NF                                            | RF = 14.5 GHz, LO = 14.4 GHz                  | 5, 6                                          |                                               | 10                                            | dB                                            |
-| LO to RF Isolation                            | ISO LO-RF                                     | RF = 14.5 GHz, LO = 14.4 GHz                  | 4                                             | 36                                            |                                               | dB                                            |
-| LO to RF Isolation                            | ISO LO-RF                                     | RF = 14.5 GHz, LO = 14.4 GHz                  | 5, 6                                          | 34                                            |                                               | dB                                            |
-| LO to IF Isolation                            | ISO                                           | RF = 14.5 GHz, LO = 14.4 GHz                  | 4                                             | 34                                            |                                               | dB                                            |
-|                                               | LO-IF                                         | RF = 14.5 GHz, LO = 14.4 GHz                  | 5, 6                                          | 31                                            |                                               | dB                                            |
-| RF to IF Isolation                            | ISO RF-IF                                     | RF = 14.5 GHz, LO = 14.4 GHz                  | 4                                             | 18                                            |                                               | dB                                            |
-|                                               | ISO RF-IF                                     | RF = 14.5 GHz, LO = 14.4 GHz                  | 5, 6                                          | 16                                            |                                               | dB                                            |
+| Conversion Loss | S21 | RF = 14.5 GHz, LO = 14.4 GHz | 4 |  | 9 | dB |
+| Conversion Loss | S21 | RF = 14.5 GHz, LO = 14.4 GHz | 5, 6 |  | 10 | dB |
+| Noise Figure (SSB) 2/ | NF | RF = 14.5 GHz, LO = 14.4 GHz | 4 |  | 9 | dB |
+| Noise Figure (SSB) 2/ | NF | RF = 14.5 GHz, LO = 14.4 GHz | 5, 6 |  | 10 | dB |
+| LO to RF Isolation | ISO LO-RF | RF = 14.5 GHz, LO = 14.4 GHz | 4 | 36 |  | dB |
+| LO to RF Isolation | ISO LO-RF | RF = 14.5 GHz, LO = 14.4 GHz | 5, 6 | 34 |  | dB |
+| LO to IF Isolation | ISO | RF = 14.5 GHz, LO = 14.4 GHz | 4 | 34 |  | dB |
+|  | LO-IF | RF = 14.5 GHz, LO = 14.4 GHz | 5, 6 | 31 |  | dB |
+| RF to IF Isolation | ISO RF-IF | RF = 14.5 GHz, LO = 14.4 GHz | 4 | 18 |  | dB |
+|  | ISO RF-IF | RF = 14.5 GHz, LO = 14.4 GHz | 5, 6 | 16 |  | dB |
 | Frequency = 18.0 GHzContinuous Wave(CW) input | Frequency = 18.0 GHzContinuous Wave(CW) input | Frequency = 18.0 GHzContinuous Wave(CW) input | Frequency = 18.0 GHzContinuous Wave(CW) input | Frequency = 18.0 GHzContinuous Wave(CW) input | Frequency = 18.0 GHzContinuous Wave(CW) input | Frequency = 18.0 GHzContinuous Wave(CW) input |
-| Conversion Loss                               | S21                                           | RF = 18 GHz, LO = 17.9 GHz                    | 4                                             |                                               | 12                                            | dB                                            |
-| Conversion Loss                               | S21                                           | RF = 18 GHz, LO = 17.9 GHz                    | 5, 6                                          |                                               | 13                                            | dB                                            |
-| Noise Figure (SSB) 2/                         | NF                                            | RF = 18 GHz, LO = 17.9 GHz                    | 4                                             |                                               | 12                                            | dB                                            |
-| Noise Figure (SSB) 2/                         | NF                                            | RF = 18 GHz, LO = 17.9 GHz                    | 5, 6                                          |                                               | 13                                            | dB                                            |
-| LO to RF Isolation                            | ISO LO-RF                                     | RF = 18 GHz, LO = 17.9 GHz                    | 4                                             | 40                                            |                                               | dB                                            |
-| LO to RF Isolation                            | ISO LO-RF                                     | RF = 18 GHz, LO = 17.9 GHz                    | 5, 6                                          | 35                                            |                                               | dB                                            |
-| LO to IF Isolation                            | ISO LO-IF                                     | RF = 18 GHz, LO = 17.9 GHz                    | 4                                             | 30                                            |                                               | dB                                            |
-| LO to IF Isolation                            | ISO LO-IF                                     | RF = 18 GHz, LO = 17.9 GHz                    | 5, 6                                          | 27                                            |                                               | dB                                            |
-|                                               | ISO                                           | RF = 18 GHz, LO = 17.9 GHz                    | 4                                             | 16                                            |                                               | dB                                            |
-| RF to IF Isolation                            | RF-IF                                         | RF = 18 GHz, LO = 17.9 GHz                    | 5, 6                                          | 14                                            |                                               | dB                                            |
+| Conversion Loss | S21 | RF = 18 GHz, LO = 17.9 GHz | 4 |  | 12 | dB |
+| Conversion Loss | S21 | RF = 18 GHz, LO = 17.9 GHz | 5, 6 |  | 13 | dB |
+| Noise Figure (SSB) 2/ | NF | RF = 18 GHz, LO = 17.9 GHz | 4 |  | 12 | dB |
+| Noise Figure (SSB) 2/ | NF | RF = 18 GHz, LO = 17.9 GHz | 5, 6 |  | 13 | dB |
+| LO to RF Isolation | ISO LO-RF | RF = 18 GHz, LO = 17.9 GHz | 4 | 40 |  | dB |
+| LO to RF Isolation | ISO LO-RF | RF = 18 GHz, LO = 17.9 GHz | 5, 6 | 35 |  | dB |
+| LO to IF Isolation | ISO LO-IF | RF = 18 GHz, LO = 17.9 GHz | 4 | 30 |  | dB |
+| LO to IF Isolation | ISO LO-IF | RF = 18 GHz, LO = 17.9 GHz | 5, 6 | 27 |  | dB |
+|  | ISO | RF = 18 GHz, LO = 17.9 GHz | 4 | 16 |  | dB |
+| RF to IF Isolation | RF-IF | RF = 18 GHz, LO = 17.9 GHz | 5, 6 | 14 |  | dB |
 
 Table I Notes:
 
@@ -145,13 +145,13 @@ Table I Notes:
 
 ## TABLE IIA - ELECTRICAL TEST REQUIREMENTS
 
-| Test Requirements                       | Subgroups (in accordance with MIL-PRF-38535, Table III)   |
-|-----------------------------------------|-----------------------------------------------------------|
-| Interim Electrical Parameters           | 4                                                         |
-| Final Electrical Parameters             | 4 1/ 2/                                                   |
-| Group A Test Requirements               | 4, 5, 6                                                   |
-| Group C end-point electrical parameters | 4 2/                                                      |
-| Group Dend-point electrical parameters  | 4                                                         |
+| Test Requirements | Subgroups (in accordance with MIL-PRF-38535, Table III) |
+| - | - |
+| Interim Electrical Parameters | 4 |
+| Final Electrical Parameters | 4 1/ 2/ |
+| Group A Test Requirements | 4, 5, 6 |
+| Group C end-point electrical parameters | 4 2/ |
+| Group Dend-point electrical parameters | 4 |
 
 Table IIA Notes:
 
@@ -161,9 +161,9 @@ Table IIA Notes:
 
 ## TABLE IIB - BURN-IN/LIFE TEST DELTA LIMITS 1/ 2/
 
-| Parameter       | Test Conditions   | Symbol   | Delta   | Units   |
-|-----------------|-------------------|----------|---------|---------|
-| Conversion Loss | Per Table I       | S21      | ± 1.0   | dB      |
+| Parameter | Test Conditions | Symbol | Delta | Units |
+| - | - | - | - | - |
+| Conversion Loss | Per Table I | S21 | ± 1.0 | dB |
 
 Table IIB Notes:
 
@@ -202,17 +202,17 @@ The LH5 package and outline dimensions can be found at http://www.analog.com or 
 
 ## ORDERING GUIDE
 
-| Model         | Temperature Range   | Package Description          | Package Option   |
-|---------------|---------------------|------------------------------|------------------|
-| ADH554-701LH5 | -40°C to +85°C      | 12 Lead Ceramic Hermetic SMT | LH5 (E-12-5)     |
+| Model | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| ADH554-701LH5 | -40°C to +85°C | 12 Lead Ceramic Hermetic SMT | LH5 (E-12-5) |
 
 LH5 (E-12-5)
 
-| Revision History   | Revision History                                        | Revision History   |
-|--------------------|---------------------------------------------------------|--------------------|
-| Rev                | Description of Change                                   | Date               |
-| A                  | Initial release.                                        | 12/21/18           |
-| B                  | Update Table I, Section 3.0, 4.1, 4.3, 6.0, 7.0 and 8.0 | 05/06/19           |
-| C                  | Revise Section 5.1.1                                    | 10/01/2020         |
+| Revision History | Revision History | Revision History |
+| - | - | - |
+| Rev | Description of Change | Date |
+| A | Initial release. | 12/21/18 |
+| B | Update Table I, Section 3.0, 4.1, 4.3, 6.0, 7.0 and 8.0 | 05/06/19 |
+| C | Revise Section 5.1.1 | 10/01/2020 |
 
 <!-- image -->

@@ -9,37 +9,37 @@ Maxim's line of supervisory circuits offers multiple wafer trimmable options, le
 
 The SUPEVKIT supports the following MAX63XX devices:
 
-| MAX6305   | MAX6315   | MAX6322HP   |
-|-----------|-----------|-------------|
-| MAX6306   | MAX6316L  | MAX6326     |
-| MAX6307   | MAX6316M  | MAX6327     |
-| MAX6308   | MAX6317H  | MAX6328     |
-| MAX6309   | MAX6318LH | MAX6332*    |
-| MAX6310   | MAX6318MH | MAX6333*    |
-| MAX6311   | MAX6319LH | MAX6334*    |
-| MAX6312   | MAX6319MH | MAX6335*    |
-| MAX6313   | MAX6320P  | MAX6336*    |
-| MAX6314   | MAX6321HP | MAX6337*    |
+| MAX6305 | MAX6315 | MAX6322HP |
+| - | - | - |
+| MAX6306 | MAX6316L | MAX6326 |
+| MAX6307 | MAX6316M | MAX6327 |
+| MAX6308 | MAX6317H | MAX6328 |
+| MAX6309 | MAX6318LH | MAX6332* |
+| MAX6310 | MAX6318MH | MAX6333* |
+| MAX6311 | MAX6319LH | MAX6334* |
+| MAX6312 | MAX6319MH | MAX6335* |
+| MAX6313 | MAX6320P | MAX6336* |
+| MAX6314 | MAX6321HP | MAX6337* |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          |
-|-----------------------|--------------|--------------|
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
 | Central Semiconductor | 515-435-1110 | 515-435-1824 |
-| Taiyo Yuden           | 408-573-4150 | 408-573-4159 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                              |
-|---------------|-------|----------------------------------------------------------|
-| C1            |     1 | 470pF, ±20% ceramic capacitor                            |
-| C2            |     0 | Not installed (user supplied)                            |
-| C3, C4        |     0 | Not installed (user supplied)                            |
-| C5            |     1 | 0.01µF, ±20% ceramic capacitor                           |
-| C6            |     1 | 0.068µF, ±20% ceramic capacitor                          |
-| C7            |     1 | 0.47µF, ±10% ceramic capacitor Taiyo Yuden TMK316BJ474KL |
-| JU1, JU2      |     2 | 3-pin jumpers                                            |
-| JU3, JU4, JU5 |     3 | 2-pin jumpers                                            |
-| R1, R8        |     2 | 30k Ω , 5% resistors                                     |
-| R2, R9        |     2 | 39k Ω , 5% resistors                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 470pF, ±20% ceramic capacitor |
+| C2 | 0 | Not installed (user supplied) |
+| C3, C4 | 0 | Not installed (user supplied) |
+| C5 | 1 | 0.01µF, ±20% ceramic capacitor |
+| C6 | 1 | 0.068µF, ±20% ceramic capacitor |
+| C7 | 1 | 0.47µF, ±10% ceramic capacitor Taiyo Yuden TMK316BJ474KL |
+| JU1, JU2 | 2 | 3-pin jumpers |
+| JU3, JU4, JU5 | 3 | 2-pin jumpers |
+| R1, R8 | 2 | 30k Ω , 5% resistors |
+| R2, R9 | 2 | 39k Ω , 5% resistors |
 
 - ' Easy to Configure
 - '
@@ -54,23 +54,23 @@ The SUPEVKIT supports the following MAX63XX devices:
 
 ## Ordering Information
 
-| PART     | TEMPERATURE   |
-|----------|---------------|
-| SUPEVKIT | +25°C         |
+| PART | TEMPERATURE |
+| - | - |
+| SUPEVKIT | +25°C |
 
 ## Component List
 
-| DESIGNATION               |   QTY | DESCRIPTION                                           |
-|---------------------------|-------|-------------------------------------------------------|
-| R3, R4, R5, R10, R13, R16 |     6 | 10k Ω , 5% resistors                                  |
-| R6, R7                    |     2 | 1M Ω , 5% resistors                                   |
-| R11, R12, R14, R15, R17   |     5 | 100k Ω , 5% resistors                                 |
-| R18, R19                  |     2 | 100k Ω trimmer potentiometers                         |
-| Q1                        |     1 | 2N3906 PNP transistor Central Semiconductor CMPT3906  |
-| Q2-Q5                     |     4 | 2N3904 NPN transistors Central Semiconductor CMPT3904 |
-| U1                        |     1 | MAX969EEE                                             |
-| U2                        |     1 | MAX6303CUA                                            |
-| U3                        |     1 | MAX6314US26D1-T                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R3, R4, R5, R10, R13, R16 | 6 | 10k Ω , 5% resistors |
+| R6, R7 | 2 | 1M Ω , 5% resistors |
+| R11, R12, R14, R15, R17 | 5 | 100k Ω , 5% resistors |
+| R18, R19 | 2 | 100k Ω trimmer potentiometers |
+| Q1 | 1 | 2N3906 PNP transistor Central Semiconductor CMPT3906 |
+| Q2-Q5 | 4 | 2N3904 NPN transistors Central Semiconductor CMPT3904 |
+| U1 | 1 | MAX969EEE |
+| U2 | 1 | MAX6303CUA |
+| U3 | 1 | MAX6314US26D1-T |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products 1
 
@@ -152,40 +152,40 @@ Potentiometer R18 sets the undervoltage reset threshold. To enable the undervolt
 
 Table 1.  Devices and Settings
 
-| DEVICE    | DEVICE   | DEVICE   | DEVICE   | DEVICE   | DEVICE   | DEVICE OUTPUTS   | DEVICE OUTPUTS   | DEVICE OUTPUTS   | DEVICE OUTPUTS   | DEVICE OUTPUTS   | USER SETTINGS   | USER SETTINGS   | USER SETTINGS   | USER SETTINGS   | USER SETTINGS   | USER SETTINGS   |
-|-----------|----------|----------|----------|----------|----------|------------------|------------------|------------------|------------------|------------------|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|
-| DEVICE    | RSTIN1   | RSTIN2   | OVERSTIN | MR       | WDI      | RESET            | RESETOD          | RESET            | RESETOD          | RESETBD          | INSTALL         | ADJUST          | JU2             | JU3             | JU4             | JU5             |
-| MAX6305   | X        | X        |          |          |          |                  |                  |                  | X                |                  |                 |                 | 2-3             | closed          | open            | open            |
-| MAX6306   |          | X        |          | X        |          |                  |                  |                  | X                |                  |                 | R18             | 2-3             | closed          | closed          | open            |
-| MAX6307   |          | X        | X        |          |          |                  |                  |                  | X                |                  |                 | R18             | open            | closed          | closed          | open            |
-| MAX6308   | X        | X        |          |          |          |                  |                  | X                |                  |                  |                 |                 | 2-3             | closed          | open            | open            |
-| MAX6309   |          | X        |          | X        |          |                  |                  | X                |                  |                  |                 | R18             | 2-3             | closed          | closed          | open            |
-| MAX6310   |          | X        | X        |          |          |                  |                  | X                |                  |                  |                 | R18             | open            | closed          | closed          | open            |
-| MAX6311   | X        | X        |          |          |          | X                |                  |                  |                  |                  |                 |                 | 2-3             | closed          | open            | open            |
-| MAX6312   |          | X        |          | X        |          | X                |                  |                  |                  |                  |                 | R18             | 2-3             | closed          | closed          | open            |
-| MAX6313   |          | X        | X        |          |          | X                |                  |                  |                  |                  |                 | R18             | open            | closed          | closed          | open            |
-| MAX6314   |          |          |          | X        |          |                  |                  |                  |                  | X                |                 | R18             | 2-3             | closed          | closed          | closed          |
-| MAX6315   |          |          |          | X        |          |                  |                  |                  | X                |                  |                 | R18             | 2-3             | closed          | closed          | closed          |
-| MAX6316L  |          |          |          | X        | X        |                  |                  | X                |                  |                  | C2              | R18             | 2-3             | open            | closed          | closed          |
-| MAX6316M  |          |          |          | X        | X        |                  |                  |                  |                  | X                | C2              | R18             | 2-3             | open            | closed          | closed          |
-| MAX6317H  |          |          |          | X        | X        | X                |                  |                  |                  |                  | C2              | R18             | 2-3             | open            | closed          | closed          |
-| MAX6318LH |          |          |          |          | X        | X                |                  | X                |                  |                  | C2              | R18             | 2-3             | open            | closed          | closed          |
-| MAX6318MH |          |          |          |          | X        | X                |                  |                  |                  | X                | C2              | R18             | 2-3             | open            | closed          | closed          |
-| MAX6319LH |          |          |          | X        |          | X                |                  | X                |                  |                  |                 | R18             | 2-3             | closed          | closed          | closed          |
-| MAX6319MH |          |          |          | X        |          | X                |                  |                  |                  | X                |                 | R18             | 2-3             | closed          | closed          | closed          |
-| MAX6320P  |          |          |          | X        | X        |                  |                  |                  | X                |                  | C2              | R18             | 2-3             | open            | closed          | closed          |
-| MAX6321HP |          |          |          |          | X        | X                |                  |                  | X                |                  | C2              | R18             | 2-3             | open            | closed          | closed          |
-| MAX6322HP |          |          |          | X        |          | X                |                  |                  | X                |                  |                 | R18             | 2-3             | closed          | closed          | closed          |
-| MAX6326   |          |          |          |          |          |                  |                  | X                |                  |                  |                 | R18             | 2-3             | closed          | closed          | closed          |
-| MAX6327   |          |          |          |          |          | X                |                  |                  |                  |                  |                 | R18             | 2-3             | closed          | closed          | closed          |
-| MAX6328   |          |          |          |          |          |                  |                  |                  | X                |                  |                 | R18             | 2-3             | closed          | closed          | closed          |
-| MAX6332   |          |          |          |          |          | X                |                  |                  |                  |                  |                 | R18             | 2-3             | closed          | closed          | closed          |
-| MAX6333   |          |          |          |          |          |                  |                  | X                |                  |                  |                 | R18             | 2-3             | closed          | closed          | closed          |
-| MAX6334   |          |          |          |          |          |                  |                  |                  | X                |                  |                 | R18             | 2-3             | closed          | closed          | closed          |
-|           |          |          |          |          |          |                  |                  |                  |                  |                  |                 |                 | 2-3             | closed          |                 | closed          |
-| MAX6335   |          |          |          | X        |          | X                |                  |                  |                  |                  |                 | R18             |                 |                 | closed          |                 |
-| MAX6336   |          |          |          | X X      |          |                  |                  | X                | X                |                  |                 | R18             | 2-3             | closed closed   | closed closed   | closed closed   |
-| MAX6337   |          |          |          |          |          |                  |                  |                  |                  |                  |                 | R18             | 2-3             |                 |                 |                 |
+| DEVICE | DEVICE | DEVICE | DEVICE | DEVICE | DEVICE | DEVICE OUTPUTS | DEVICE OUTPUTS | DEVICE OUTPUTS | DEVICE OUTPUTS | DEVICE OUTPUTS | USER SETTINGS | USER SETTINGS | USER SETTINGS | USER SETTINGS | USER SETTINGS | USER SETTINGS |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| DEVICE | RSTIN1 | RSTIN2 | OVERSTIN | MR | WDI | RESET | RESETOD | RESET | RESETOD | RESETBD | INSTALL | ADJUST | JU2 | JU3 | JU4 | JU5 |
+| MAX6305 | X | X |  |  |  |  |  |  | X |  |  |  | 2-3 | closed | open | open |
+| MAX6306 |  | X |  | X |  |  |  |  | X |  |  | R18 | 2-3 | closed | closed | open |
+| MAX6307 |  | X | X |  |  |  |  |  | X |  |  | R18 | open | closed | closed | open |
+| MAX6308 | X | X |  |  |  |  |  | X |  |  |  |  | 2-3 | closed | open | open |
+| MAX6309 |  | X |  | X |  |  |  | X |  |  |  | R18 | 2-3 | closed | closed | open |
+| MAX6310 |  | X | X |  |  |  |  | X |  |  |  | R18 | open | closed | closed | open |
+| MAX6311 | X | X |  |  |  | X |  |  |  |  |  |  | 2-3 | closed | open | open |
+| MAX6312 |  | X |  | X |  | X |  |  |  |  |  | R18 | 2-3 | closed | closed | open |
+| MAX6313 |  | X | X |  |  | X |  |  |  |  |  | R18 | open | closed | closed | open |
+| MAX6314 |  |  |  | X |  |  |  |  |  | X |  | R18 | 2-3 | closed | closed | closed |
+| MAX6315 |  |  |  | X |  |  |  |  | X |  |  | R18 | 2-3 | closed | closed | closed |
+| MAX6316L |  |  |  | X | X |  |  | X |  |  | C2 | R18 | 2-3 | open | closed | closed |
+| MAX6316M |  |  |  | X | X |  |  |  |  | X | C2 | R18 | 2-3 | open | closed | closed |
+| MAX6317H |  |  |  | X | X | X |  |  |  |  | C2 | R18 | 2-3 | open | closed | closed |
+| MAX6318LH |  |  |  |  | X | X |  | X |  |  | C2 | R18 | 2-3 | open | closed | closed |
+| MAX6318MH |  |  |  |  | X | X |  |  |  | X | C2 | R18 | 2-3 | open | closed | closed |
+| MAX6319LH |  |  |  | X |  | X |  | X |  |  |  | R18 | 2-3 | closed | closed | closed |
+| MAX6319MH |  |  |  | X |  | X |  |  |  | X |  | R18 | 2-3 | closed | closed | closed |
+| MAX6320P |  |  |  | X | X |  |  |  | X |  | C2 | R18 | 2-3 | open | closed | closed |
+| MAX6321HP |  |  |  |  | X | X |  |  | X |  | C2 | R18 | 2-3 | open | closed | closed |
+| MAX6322HP |  |  |  | X |  | X |  |  | X |  |  | R18 | 2-3 | closed | closed | closed |
+| MAX6326 |  |  |  |  |  |  |  | X |  |  |  | R18 | 2-3 | closed | closed | closed |
+| MAX6327 |  |  |  |  |  | X |  |  |  |  |  | R18 | 2-3 | closed | closed | closed |
+| MAX6328 |  |  |  |  |  |  |  |  | X |  |  | R18 | 2-3 | closed | closed | closed |
+| MAX6332 |  |  |  |  |  | X |  |  |  |  |  | R18 | 2-3 | closed | closed | closed |
+| MAX6333 |  |  |  |  |  |  |  | X |  |  |  | R18 | 2-3 | closed | closed | closed |
+| MAX6334 |  |  |  |  |  |  |  |  | X |  |  | R18 | 2-3 | closed | closed | closed |
+|  |  |  |  |  |  |  |  |  |  |  |  |  | 2-3 | closed |  | closed |
+| MAX6335 |  |  |  | X |  | X |  |  |  |  |  | R18 |  |  | closed |  |
+| MAX6336 |  |  |  | X X |  |  |  | X | X |  |  | R18 | 2-3 | closed closed | closed closed | closed closed |
+| MAX6337 |  |  |  |  |  |  |  |  |  |  |  | R18 | 2-3 |  |  |  |
 
 Note:
 
@@ -211,59 +211,59 @@ The SUPEVKIT is relatively immune to short-duration negative-going transients (g
 
 Table 2.  Selecting the Reset Timeout Period
 
-|   MINIMUM TIMEOUT PERIOD (ms) | CUT TRACE BETWEEN:    |
-|-------------------------------|-----------------------|
-|                             1 | C1 and C5             |
-|                            20 | C5 and C6             |
-|                           140 | C6 and C7             |
-|                          1120 | No cutting necessary* |
+| MINIMUM TIMEOUT PERIOD (ms) | CUT TRACE BETWEEN: |
+| - | - |
+| 1 | C1 and C5 |
+| 20 | C5 and C6 |
+| 140 | C6 and C7 |
+| 1120 | No cutting necessary* |
 
 *Default jumper state.
 
 Table 3. Capacitance Values for Common Watchdog Timeout Periods
 
-| MINIMUM WATCHDOG TIMEOUT (t WD )   | C1 VALUE     | JU1 STATE   |
-|------------------------------------|--------------|-------------|
-| 4.3ms                              | 2200pF ±20%  | 2-3         |
-| 71ms                               | 0.039µF ±20% | 2-3         |
-| 1.12sec                            | 1200pF ±20%  | 1-2         |
-| 17.9sec                            | 0.018µF ±20% | 1-2         |
+| MINIMUM WATCHDOG TIMEOUT (t WD ) | C1 VALUE | JU1 STATE |
+| - | - | - |
+| 4.3ms | 2200pF ±20% | 2-3 |
+| 71ms | 0.039µF ±20% | 2-3 |
+| 1.12sec | 1200pF ±20% | 1-2 |
+| 17.9sec | 0.018µF ±20% | 1-2 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 Table 4.  Undervoltage Setup
 
-| JUMPER   | STATE   |
-|----------|---------|
-| JU2      | 2-3     |
-| JU3      | Closed  |
-| JU4      | Closed  |
-| JU5      | Closed  |
+| JUMPER | STATE |
+| - | - |
+| JU2 | 2-3 |
+| JU3 | Closed |
+| JU4 | Closed |
+| JU5 | Closed |
 
 Table 5.  Overvoltage Setup
 
-| JUMPER   | STATE   |
-|----------|---------|
-| JU2      | 1-2     |
-| JU3      | Closed  |
-| JU4      | Closed  |
-| JU5      | Closed  |
+| JUMPER | STATE |
+| - | - |
+| JU2 | 1-2 |
+| JU3 | Closed |
+| JU4 | Closed |
+| JU5 | Closed |
 
 Table 6.  Jumper Function Table
 
-| JUMPER   | STATE   | FUNCTION                                           |
-|----------|---------|----------------------------------------------------|
-| JU1      | 1-2     | Watchdog-select connected to V CC (extended mode). |
-| JU1      | 2-3*    | Watchdog-select connected to GND (normal mode).    |
-| JU2      | 1-2     | Use R19 to set overvoltage threshold.              |
-| JU2      | 2-3*    | Disable overvoltage comparator.                    |
-| JU2      | Open    | Use OVRSTIN pad.                                   |
-| JU3      | Open    | Use watchdog function (insert C2).                 |
-| JU3      | Closed* | Disable watchdog function.                         |
-| JU4      | Open    | Use RSTIN1 pad.                                    |
-| JU4      | Closed* | Use R18 to set undervoltage threshold.             |
-| JU5      | Open    | Use RSTIN2 pad.                                    |
-| JU5      | Closed* | Disable RSTIN2 undervoltage comparator.            |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| JU1 | 1-2 | Watchdog-select connected to V CC (extended mode). |
+| JU1 | 2-3* | Watchdog-select connected to GND (normal mode). |
+| JU2 | 1-2 | Use R19 to set overvoltage threshold. |
+| JU2 | 2-3* | Disable overvoltage comparator. |
+| JU2 | Open | Use OVRSTIN pad. |
+| JU3 | Open | Use watchdog function (insert C2). |
+| JU3 | Closed* | Disable watchdog function. |
+| JU4 | Open | Use RSTIN1 pad. |
+| JU4 | Closed* | Use R18 to set undervoltage threshold. |
+| JU5 | Open | Use RSTIN2 pad. |
+| JU5 | Closed* | Disable RSTIN2 undervoltage comparator. |
 
 *Default jumper state.
 
@@ -271,20 +271,20 @@ Table 6.  Jumper Function Table
 
 Pad Description
 
-| PAD NAME   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
-|------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| V CC       | Supply Voltage and Reset Threshold Monitor Input (1V to 5.5V)                                                                                                                                                                                                                                                                                                                                                                                                 |
-| GND        | Ground                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| WDI        | Watchdog Input. A rising or falling transition must occur on this input within the selected watchdog timeout period, or a reset will occur.                                                                                                                                                                                                                                                                                                                   |
-| RSTIN1     | Undervoltage Reset Comparator Input. Asserts reset when the monitored voltage falls below the programmed thresh- old. Set the reset threshold with an external resistor-divider.                                                                                                                                                                                                                                                                              |
-| RSTIN2     | Undervoltage Reset Comparator Input. Asserts reset when the monitored voltage falls below the programmed threshold. Set the reset threshold with an external resistor-divider.                                                                                                                                                                                                                                                                                |
-| OVRSTIN    | Overvoltage Reset Comparator Input. Asserts reset when the monitored voltage exceeds the programmed thresh- old. Set the reset threshold with an external resistor-divider.                                                                                                                                                                                                                                                                                   |
-| MR         | Manual Reset Input. A logic low on MR asserts reset. Reset remains asserted as long as MR is low, and for the duration of the reset timeout period (t RP ) after the reset condition is terminated.                                                                                                                                                                                                                                                           |
-| RESET      | Push/Pull, Active-High Reset Output. RESET changes from low to high whenever a reset condition occurs. After the reset condition is terminated, RESET remains high for the duration of the reset timeout period and then goes low.                                                                                                                                                                                                                            |
-| RESETOD    | Open-Drain, Active-High Reset Output. RESETOD is asserted high whenever a reset condition occurs. After the reset condition is terminated, RESETOD remains high for the duration of the reset timeout period.                                                                                                                                                                                                                                                 |
-| RESET      | Push/Pull, Active-Low Reset Output. RESET changes from high to low whenever a reset condition occurs. RESET remains low for the duration of the reset timeout period. After the reset condition is terminated, RESET remains low for the duration of the timeout period and then goes high.                                                                                                                                                                   |
-| RESETOD    | Open-Drain, Active-Low Reset Output. RESETOD is asserted low whenever a reset condition occurs. After the reset condition is terminated, RESETOD remains low for the duration of the reset timeout period.                                                                                                                                                                                                                                                    |
-| RESETBD    | Bidirectional, Active-Low Reset Output. RESETBD changes from high to low whenever a reset condition occurs. After the reset condition is terminated, RESETBD remains low for the duration of the reset timeout period and then goes high. In addition to the normal N-channel pull-down, RESETBD has a P-channel pull-up transistor in parallel with a 4.7k Ω resistor to facilitate connection to µPs with bidirectional resets. See the MAX6314 data sheet. |
+| PAD NAME | DESCRIPTION |
+| - | - |
+| V CC | Supply Voltage and Reset Threshold Monitor Input (1V to 5.5V) |
+| GND | Ground |
+| WDI | Watchdog Input. A rising or falling transition must occur on this input within the selected watchdog timeout period, or a reset will occur. |
+| RSTIN1 | Undervoltage Reset Comparator Input. Asserts reset when the monitored voltage falls below the programmed thresh- old. Set the reset threshold with an external resistor-divider. |
+| RSTIN2 | Undervoltage Reset Comparator Input. Asserts reset when the monitored voltage falls below the programmed threshold. Set the reset threshold with an external resistor-divider. |
+| OVRSTIN | Overvoltage Reset Comparator Input. Asserts reset when the monitored voltage exceeds the programmed thresh- old. Set the reset threshold with an external resistor-divider. |
+| MR | Manual Reset Input. A logic low on MR asserts reset. Reset remains asserted as long as MR is low, and for the duration of the reset timeout period (t RP ) after the reset condition is terminated. |
+| RESET | Push/Pull, Active-High Reset Output. RESET changes from low to high whenever a reset condition occurs. After the reset condition is terminated, RESET remains high for the duration of the reset timeout period and then goes low. |
+| RESETOD | Open-Drain, Active-High Reset Output. RESETOD is asserted high whenever a reset condition occurs. After the reset condition is terminated, RESETOD remains high for the duration of the reset timeout period. |
+| RESET | Push/Pull, Active-Low Reset Output. RESET changes from high to low whenever a reset condition occurs. RESET remains low for the duration of the reset timeout period. After the reset condition is terminated, RESET remains low for the duration of the timeout period and then goes high. |
+| RESETOD | Open-Drain, Active-Low Reset Output. RESETOD is asserted low whenever a reset condition occurs. After the reset condition is terminated, RESETOD remains low for the duration of the reset timeout period. |
+| RESETBD | Bidirectional, Active-Low Reset Output. RESETBD changes from high to low whenever a reset condition occurs. After the reset condition is terminated, RESETBD remains low for the duration of the reset timeout period and then goes high. In addition to the normal N-channel pull-down, RESETBD has a P-channel pull-up transistor in parallel with a 4.7k Ω resistor to facilitate connection to µPs with bidirectional resets. See the MAX6314 data sheet. |
 
 <!-- image -->
 

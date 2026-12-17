@@ -43,8 +43,8 @@ MagJack is a registered trademark of Bel Fuse Inc.
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5974AEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -55,46 +55,46 @@ MagJack is a registered trademark of Bel Fuse Inc.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                          |
-|---------------|-------|--------------------------------------------------------------------------------------|
-| C1            |     1 | 10pF Q 5%, 50V COG ceramic capacitor (0603) Murata GRM1885C1H100H                    |
-| C2            |     1 | 0.1µF Q 10%, 100V X7R ceramic capacitor (1206) KEMET C1206C104K1RACTU                |
-| C3            |     1 | 0.056µF Q 10%, 16V X7R ceramic capacitor (0402) Murata GRM155R61C104K                |
-| C4            |     1 | 22µF Q 10%, 25V X7R ceramic capacitor (1210) Murata GRM32ER61E226K                   |
-| C5            |     1 | 0.047µF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H473K                |
-| C6            |     1 | 1µF Q 10%, 100V X7R ceramic capacitor (1210) AVX 1210C105KAT9A                       |
-| C7            |     1 | 33µF Q 20%, 63V aluminum electrolytic capacitor (8.3mm x 8.3mm) Panasonic EEE1JA330P |
-| C8-C11        |     4 | 47µF Q 10%, 16V X5R ceramic capacitors (1210) Murata GRM32ER61C476K                  |
-| C12           |     1 | 0.1µF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K                  |
-| C13           |     1 | 0.1µF Q 10%, 100V X7S ceramic capacitor (0603) TDK C1608X7S2A104K                    |
-| C14           |     1 | 0.01µF Q 10%, 25V X5R ceramic capacitor (0402) AVX 04023D103KAT2A                    |
-| C15           |     1 | 0.047µF Q 10%, 16V X5R ceramic capacitor (0402) TDK C1005X7R1C473K                   |
-| C16           |     1 | 1500pF Q 10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H152K                 |
-| C17           |     1 | 0.01µF Q 10%, 250V X7R ceramic capacitor (1206) KEMET 12062C103KARACT4               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10pF Q 5%, 50V COG ceramic capacitor (0603) Murata GRM1885C1H100H |
+| C2 | 1 | 0.1µF Q 10%, 100V X7R ceramic capacitor (1206) KEMET C1206C104K1RACTU |
+| C3 | 1 | 0.056µF Q 10%, 16V X7R ceramic capacitor (0402) Murata GRM155R61C104K |
+| C4 | 1 | 22µF Q 10%, 25V X7R ceramic capacitor (1210) Murata GRM32ER61E226K |
+| C5 | 1 | 0.047µF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H473K |
+| C6 | 1 | 1µF Q 10%, 100V X7R ceramic capacitor (1210) AVX 1210C105KAT9A |
+| C7 | 1 | 33µF Q 20%, 63V aluminum electrolytic capacitor (8.3mm x 8.3mm) Panasonic EEE1JA330P |
+| C8-C11 | 4 | 47µF Q 10%, 16V X5R ceramic capacitors (1210) Murata GRM32ER61C476K |
+| C12 | 1 | 0.1µF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K |
+| C13 | 1 | 0.1µF Q 10%, 100V X7S ceramic capacitor (0603) TDK C1608X7S2A104K |
+| C14 | 1 | 0.01µF Q 10%, 25V X5R ceramic capacitor (0402) AVX 04023D103KAT2A |
+| C15 | 1 | 0.047µF Q 10%, 16V X5R ceramic capacitor (0402) TDK C1005X7R1C473K |
+| C16 | 1 | 1500pF Q 10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H152K |
+| C17 | 1 | 0.01µF Q 10%, 250V X7R ceramic capacitor (1206) KEMET 12062C103KARACT4 |
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                     |
-|-----------------|-------|---------------------------------------------------------------------------------|
-| C18             |     1 | 2200pF Q 10%, 250V AC X7R ceram- ic capacitor (2220) Murata GA355QR7GF222KW0IL  |
-| C22             |     1 | 1000pF Q 10%, 1500V X7R ceramic capacitor (1210) AVX LD10SC102KAB1A             |
-| C24             |     1 | 330pF Q 10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H331K             |
-| D1, D2          |     2 | 200V, 1A bridge rectifiers (MiniDIP) Diodes Inc. HD01-T                         |
-| D3              |     1 | 58V, 600W transient voltage suppressor (SMB) Diodes Inc. SMBJ58A (Top Mark: NG) |
-| D4, D5, D8, D10 |     4 | 100mA, 80V diodes (SOD323) Diodes Inc. 1N4148WS                                 |
-| D7              |     1 | 100V, 2A Schottky diode (SMB) Diodes Inc. B2100-13-F                            |
-| D11             |    01 | Not installed, zener diode                                                      |
-| GND, 5V         |     2 | Binding posts                                                                   |
-| J1              |     1 | Modular jack assembly, side entry, 8 position                                   |
-| N1, N2          |     2 | 25V, 20A n-channel MOSFETs (PowerPak, 8 SO) Vishay SiR412DP                     |
-| N3              |     1 | 150V, 4.1A n-channel MOSFET (8 SO) Fairchild FDS86242                           |
-| N4              |     1 | 150V, -0.42V p-channel MOSFET (6 SC70) Vishay Si1411DH                          |
-| Q1              |     0 | Not installed, transistor (SOT23)                                               |
-| Q2              |     1 | 30V, 100mA pnp transistor (SOT23)                                               |
-| R1, R8          |     2 | 30.1k I Q 1% resistors (0603)                                                   |
-| R2              |     1 | 69.8 I Q 1% resistor (0603)                                                     |
-| R3              |     1 | 54.9k I Q 1% resistor (0402)                                                    |
-| R4              |     1 | 30.9 I Q 1% resistor (0805)                                                     |
-| R5              |     1 | 59.0k I Q 1% resistor (0603)                                                    |
-| R6              |     1 | 16.9k I Q 1% resistor (0402)                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C18 | 1 | 2200pF Q 10%, 250V AC X7R ceram- ic capacitor (2220) Murata GA355QR7GF222KW0IL |
+| C22 | 1 | 1000pF Q 10%, 1500V X7R ceramic capacitor (1210) AVX LD10SC102KAB1A |
+| C24 | 1 | 330pF Q 10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H331K |
+| D1, D2 | 2 | 200V, 1A bridge rectifiers (MiniDIP) Diodes Inc. HD01-T |
+| D3 | 1 | 58V, 600W transient voltage suppressor (SMB) Diodes Inc. SMBJ58A (Top Mark: NG) |
+| D4, D5, D8, D10 | 4 | 100mA, 80V diodes (SOD323) Diodes Inc. 1N4148WS |
+| D7 | 1 | 100V, 2A Schottky diode (SMB) Diodes Inc. B2100-13-F |
+| D11 | 01 | Not installed, zener diode |
+| GND, 5V | 2 | Binding posts |
+| J1 | 1 | Modular jack assembly, side entry, 8 position |
+| N1, N2 | 2 | 25V, 20A n-channel MOSFETs (PowerPak, 8 SO) Vishay SiR412DP |
+| N3 | 1 | 150V, 4.1A n-channel MOSFET (8 SO) Fairchild FDS86242 |
+| N4 | 1 | 150V, -0.42V p-channel MOSFET (6 SC70) Vishay Si1411DH |
+| Q1 | 0 | Not installed, transistor (SOT23) |
+| Q2 | 1 | 30V, 100mA pnp transistor (SOT23) |
+| R1, R8 | 2 | 30.1k I Q 1% resistors (0603) |
+| R2 | 1 | 69.8 I Q 1% resistor (0603) |
+| R3 | 1 | 54.9k I Q 1% resistor (0402) |
+| R4 | 1 | 30.9 I Q 1% resistor (0805) |
+| R5 | 1 | 59.0k I Q 1% resistor (0603) |
+| R6 | 1 | 16.9k I Q 1% resistor (0402) |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -104,54 +104,54 @@ MagJack is a registered trademark of Bel Fuse Inc.
 
 ## Component List (continued)
 
-| DESIGNATION        |   QTY | DESCRIPTION                         |
-|--------------------|-------|-------------------------------------|
-| R7, R26            |     2 | 499 I Q 1% resistors (0402)         |
-| R9, R27            |     2 | 100k I Q 1% resistors (0402)        |
-| R10                |     1 | 2k I Q 1% resistor (0402)           |
-| R11                |     1 | 10k I Q 1% resistor (0402)          |
-| R12, R13           |     2 | 10 I Q 5% resistors (0805)          |
-| R14                |     1 | 24.9k I Q 1% resistor (0603)        |
-| R15                |     1 | 14.7k I Q 1% resistor (0402)        |
-| R16                |     1 | 0 I Q 5% resistor (0402)            |
-| R17                |     0 | Not installed, resistor (0402)      |
-| R18                |     1 | 4.02k I Q 1% resistor (0402)        |
-| R19, R23           |     2 | 10 I Q 5% resistors (0603)          |
-| R20                |     1 | 10k I Q 1% resistor (0603)          |
-| R21, R25           |     2 | 0.33 I Q 1%, 1/4 W resistors (1206) |
-| R28                |     1 | 49.9k I Q 1% resistor (0402)        |
-| R38, R39, R44, R45 |     0 | Not installed, resistors (0603)     |
-| R40-R43            |     4 | 75 I Q 5% resistors (0603)          |
-| R46                |     1 | 0 I Q 5% resistor (0603)            |
-| R47                |     1 | 1M I Q 5% resistor (0603)           |
-| R49                |     1 | 100 I Q 1% resistor (0402)          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R7, R26 | 2 | 499 I Q 1% resistors (0402) |
+| R9, R27 | 2 | 100k I Q 1% resistors (0402) |
+| R10 | 1 | 2k I Q 1% resistor (0402) |
+| R11 | 1 | 10k I Q 1% resistor (0402) |
+| R12, R13 | 2 | 10 I Q 5% resistors (0805) |
+| R14 | 1 | 24.9k I Q 1% resistor (0603) |
+| R15 | 1 | 14.7k I Q 1% resistor (0402) |
+| R16 | 1 | 0 I Q 5% resistor (0402) |
+| R17 | 0 | Not installed, resistor (0402) |
+| R18 | 1 | 4.02k I Q 1% resistor (0402) |
+| R19, R23 | 2 | 10 I Q 5% resistors (0603) |
+| R20 | 1 | 10k I Q 1% resistor (0603) |
+| R21, R25 | 2 | 0.33 I Q 1%, 1/4 W resistors (1206) |
+| R28 | 1 | 49.9k I Q 1% resistor (0402) |
+| R38, R39, R44, R45 | 0 | Not installed, resistors (0603) |
+| R40-R43 | 4 | 75 I Q 5% resistors (0603) |
+| R46 | 1 | 0 I Q 5% resistor (0603) |
+| R47 | 1 | 1M I Q 5% resistor (0603) |
+| R49 | 1 | 100 I Q 1% resistor (0402) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                     |
-|---------------|-------|---------------------------------------------------------------------------------|
-| R50           |     1 | 10 I Q 1% resistor (1206)                                                       |
-| RJ45          |     1 | RJ45 MagJack 1G-Ethernet, 802.3af/at standard Bel Fuse Inc. 0826-1X1T-GH-F      |
-| T1            |     1 | 26W forward transformer (EP10) Cooper Bussmann CTX03-18774                      |
-| T2            |     1 | Transformer (EP8) Cooper Bussmann CTX03-18775                                   |
-| TP1           |     1 | Small red test point                                                            |
-| TP2           |     1 | Small black test point                                                          |
-| U1            |     1 | Active-clamp PWM controller (16 TQFN-EP) Maxim MAX5974AETE+ (Top Mark: AHY)     |
-| U2            |     1 | IEEE802.3at-powered device interface controller (10 TDFN-EP) Maxim MAX5969BETB+ |
-| -             |     1 | PCB: MAX5974A EVALUATION KIT                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R50 | 1 | 10 I Q 1% resistor (1206) |
+| RJ45 | 1 | RJ45 MagJack 1G-Ethernet, 802.3af/at standard Bel Fuse Inc. 0826-1X1T-GH-F |
+| T1 | 1 | 26W forward transformer (EP10) Cooper Bussmann CTX03-18774 |
+| T2 | 1 | Transformer (EP8) Cooper Bussmann CTX03-18775 |
+| TP1 | 1 | Small red test point |
+| TP2 | 1 | Small black test point |
+| U1 | 1 | Active-clamp PWM controller (16 TQFN-EP) Maxim MAX5974AETE+ (Top Mark: AHY) |
+| U2 | 1 | IEEE802.3at-powered device interface controller (10 TDFN-EP) Maxim MAX5969BETB+ |
+| - | 1 | PCB: MAX5974A EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corporation                        | 843-946-0238 | www.avxcorp.com             |
-| Bel Fuse Inc.                          | 201-432-0463 | www.belfuse.com             |
-| Cooper Bussmann                        | 916-941-1117 | www.cooperet.com            |
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| KEMET Corp.                            | 864-963-6300 | www.kemet.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
+| Bel Fuse Inc. | 201-432-0463 | www.belfuse.com |
+| Cooper Bussmann | 916-941-1117 | www.cooperet.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp                         | 800-344-2112 | www.panasonic.com           |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Panasonic Corp | 800-344-2112 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -220,14 +220,14 @@ The EV kit features a modular RJ45 jack (J1) to interface with the Ethernet data
 
 ## Table 1. PD Classification Signature Selection
 
-|   CLASS | MAXIMUM POWER USED BY PD (W)   |   RESISTOR R4 ( I ) |
-|---------|--------------------------------|---------------------|
-|       0 | 0.44 to 12.95                  |                 615 |
-|       1 | 0.44 to 3.84                   |                 117 |
-|       2 | 3.84 to 6.49                   |                66.5 |
-|       3 | 6.49 to 12.95                  |                43.7 |
-|       4 | 12.95 to 25.5                  |                30.9 |
-|       5 | > 25.5                         |                22.6 |
+| CLASS | MAXIMUM POWER USED BY PD (W) | RESISTOR R4 ( I ) |
+| - | - | - |
+| 0 | 0.44 to 12.95 | 615 |
+| 1 | 0.44 to 3.84 | 117 |
+| 2 | 3.84 to 6.49 | 66.5 |
+| 3 | 6.49 to 12.95 | 43.7 |
+| 4 | 12.95 to 25.5 | 30.9 |
+| 5 | > 25.5 | 22.6 |
 
 ## MAX5974A Evaluation Kit
 
@@ -303,8 +303,8 @@ Figure10. MAX5974A EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

@@ -5,26 +5,26 @@ The MAX3785 evaluation kit (EV kit) simplifies evaluation  of  the  MAX3785 6.25
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-444-2863 | 843-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Murata     | 415-964-6321 | 415-964-8165 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-444-2863 | 843-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Murata | 415-964-6321 | 415-964-8165 |
 
 Note: Please indicate that you are using the MAX3785 when contacting these component suppliers.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| C1            |     1 | 33µF ± 10% tantalum capacitor, case B AVX TAJB336M010R          |
-| C2, C3        |     2 | 0.1µF ±10%, 10V ceramic capacitors (0402)                       |
-| J1, J2        |     2 | Test points Digi-Key 5000K-ND                                   |
-| J3-J8         |     6 | SMA connectors, edge mount, tab contacts EFJohnson 142-0701-851 |
-| L1            |     1 | 4.7µH inductor Coilcraft 1008CT-040XJBC                         |
-| U1            |     1 | MAX3785UBL                                                      |
-| None          |     1 | MAX3785 evaluation circuit board, rev A                         |
-| None          |     1 | MAX3785 data sheet                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 33µF ± 10% tantalum capacitor, case B AVX TAJB336M010R |
+| C2, C3 | 2 | 0.1µF ±10%, 10V ceramic capacitors (0402) |
+| J1, J2 | 2 | Test points Digi-Key 5000K-ND |
+| J3-J8 | 6 | SMA connectors, edge mount, tab contacts EFJohnson 142-0701-851 |
+| L1 | 1 | 4.7µH inductor Coilcraft 1008CT-040XJBC |
+| U1 | 1 | MAX3785UBL |
+| None | 1 | MAX3785 evaluation circuit board, rev A |
+| None | 1 | MAX3785 data sheet |
 
 <!-- image -->
 
@@ -36,9 +36,9 @@ Note: Please indicate that you are using the MAX3785 when contacting these compo
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | PIN-PACKAGE   |
-|--------------|--------------|---------------|
-| MAX3785EVKIT | 0°C to +85°C | 6 UCSP        |
+| PART | TEMP RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX3785EVKIT | 0°C to +85°C | 6 UCSP |
 
 ## Quick Start
 

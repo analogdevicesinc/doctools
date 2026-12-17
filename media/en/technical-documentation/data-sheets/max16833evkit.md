@@ -20,34 +20,34 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16833EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                      |
-|------------------|-------|----------------------------------------------------------------------------------|
-| C1               |     1 | 22 F F Q 20%, 50V electrolytic capacitor (6.3mm x 7.7mm) SUN Electronic 50CE22PC |
-| C2, C5, C13, C14 |     4 | 4.7 F F Q 10%, 100V X7R ceramic capacitors (2220) Murata GRM55ER72A475K          |
-| C3, C4           |     2 | 1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C05K              |
-| C6, C11, C15     |     3 | 4.7 F F Q 10%, 50V X7R ceramic capacitors (1210) Murata GRM32ER71H475K           |
-| C7, C10          |     2 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K           |
-| C8               |     1 | 680pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H681JA01D           |
-| C9               |     1 | 33000pF Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C333KA01D        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 22 F F Q 20%, 50V electrolytic capacitor (6.3mm x 7.7mm) SUN Electronic 50CE22PC |
+| C2, C5, C13, C14 | 4 | 4.7 F F Q 10%, 100V X7R ceramic capacitors (2220) Murata GRM55ER72A475K |
+| C3, C4 | 2 | 1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C05K |
+| C6, C11, C15 | 3 | 4.7 F F Q 10%, 50V X7R ceramic capacitors (1210) Murata GRM32ER71H475K |
+| C7, C10 | 2 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C8 | 1 | 680pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H681JA01D |
+| C9 | 1 | 33000pF Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C333KA01D |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                              |
-|---------------|-------|--------------------------------------------------------------------------|
-| C12           |     1 | 4.7 F F Q 10%, 25V X7R ceramic capacitor (1206) Murata GRM31CR71E475M    |
-| C16           |     1 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K    |
-| C17           |     1 | 22pF Q 10%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H220J       |
-| C18           |     1 | 1000pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GCM188R71H102KA37D |
-| D1            |     1 | 100V, 3A Schottky diode (SMC) Vishay 30BQ100TRPbF                        |
-| D2            |     1 | 75V, 15mA diode (3 SOT323) Diodes Inc. MMBD4148W                         |
-| D3            |     0 | Not installed, diode (3 SOT323)                                          |
-| D4            |     1 | 40V, 350mA Schottky diode (3 SOD323) Diodes Inc. SD103AWS-7-F            |
-| JU1, JU2      |     2 | 2-pin headers                                                            |
-| JU3           |     1 | 3-pin header                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C12 | 1 | 4.7 F F Q 10%, 25V X7R ceramic capacitor (1206) Murata GRM31CR71E475M |
+| C16 | 1 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K |
+| C17 | 1 | 22pF Q 10%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H220J |
+| C18 | 1 | 1000pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GCM188R71H102KA37D |
+| D1 | 1 | 100V, 3A Schottky diode (SMC) Vishay 30BQ100TRPbF |
+| D2 | 1 | 75V, 15mA diode (3 SOT323) Diodes Inc. MMBD4148W |
+| D3 | 0 | Not installed, diode (3 SOT323) |
+| D4 | 1 | 40V, 350mA Schottky diode (3 SOD323) Diodes Inc. SD103AWS-7-F |
+| JU1, JU2 | 2 | 2-pin headers |
+| JU3 | 1 | 3-pin header |
 
 ## Evaluates:  MAX16833/MAX16833B MAX16833 Evaluation Kit
 
@@ -55,48 +55,48 @@ Features
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| L1            |     1 | 9.5 F H, 8.5A inductor (14.9mm x 14.9mm) Sumida CDEP147NP-9R5MC-95     |
-| M1            |     1 | 100V, 42A n-channel MOSFET (DPAK) International Rectifier IRLR3110ZPbF |
-| M2            |     1 | 100V, 12A p-channel MOSFET (D 2 PAK) Vishay SiHF9530S                  |
-| M3            |     0 | Not installed, MOSFET (DPAK)                                           |
-| R1, R16       |     0 | Not installed, resistors (0603) R1 is shorted by PC trace; R16 is open |
-| R2, R14       |     2 | 0.05 I Q 1% sense resistors (2512) IRC LRC-LR2512LF-01-R050-F          |
-| R3            |     1 | 536k I Q 1% resistor (0603)                                            |
-| R4            |     1 | 0.2 I Q 1% sense resistor (2010) IRC LRC-LR2010LF-01-R200-F            |
-| R5, R8        |     2 | 10k I Q 1% resistors (0603)                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 9.5 F H, 8.5A inductor (14.9mm x 14.9mm) Sumida CDEP147NP-9R5MC-95 |
+| M1 | 1 | 100V, 42A n-channel MOSFET (DPAK) International Rectifier IRLR3110ZPbF |
+| M2 | 1 | 100V, 12A p-channel MOSFET (D 2 PAK) Vishay SiHF9530S |
+| M3 | 0 | Not installed, MOSFET (DPAK) |
+| R1, R16 | 0 | Not installed, resistors (0603) R1 is shorted by PC trace; R16 is open |
+| R2, R14 | 2 | 0.05 I Q 1% sense resistors (2512) IRC LRC-LR2512LF-01-R050-F |
+| R3 | 1 | 536k I Q 1% resistor (0603) |
+| R4 | 1 | 0.2 I Q 1% sense resistor (2010) IRC LRC-LR2010LF-01-R200-F |
+| R5, R8 | 2 | 10k I Q 1% resistors (0603) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                     |
-|---------------|-------|-------------------------------------------------|
-| R6            |     1 | 22 I Q 1% resistor (0603)                       |
-| R7            |     1 | 44.2k I Q 1% resistor (0603)                    |
-| R9            |     1 | 150k I Q 1% resistor (0603)                     |
-| R10           |     1 | 20k I Q 1% resistor (0603)                      |
-| R11           |     1 | 49.9k I Q 1% resistor (0603)                    |
-| R12           |     1 | 2.2 I Q 5% resistor (0603)                      |
-| R13           |     1 | 4.02k I Q 1% resistor (0603)                    |
-| R15           |     1 | 10 I Q 5% resistor (0603)                       |
-| R17           |     1 | 100 I Q 1% resistor (0603)                      |
-| R18           |     1 | 50k I potentiometer (9.53mm x 4.83mm x 10.03mm) |
-| R19           |     1 | 24.9k I Q 1% resistor (0603)                    |
-| R20           |     1 | 220 I Q 1% resistor (0603)                      |
-| U1            |     1 | LED driver (16 TSSOP-EP*) Maxim MAX16833AUE+    |
-| -             |     1 | LED driver (16 TSSOP-EP*) Maxim MAX16833BAUE+   |
-| -             |     3 | Shunts                                          |
-| -             |     1 | PCB: MAX16833 EVALUATION KIT+                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R6 | 1 | 22 I Q 1% resistor (0603) |
+| R7 | 1 | 44.2k I Q 1% resistor (0603) |
+| R9 | 1 | 150k I Q 1% resistor (0603) |
+| R10 | 1 | 20k I Q 1% resistor (0603) |
+| R11 | 1 | 49.9k I Q 1% resistor (0603) |
+| R12 | 1 | 2.2 I Q 5% resistor (0603) |
+| R13 | 1 | 4.02k I Q 1% resistor (0603) |
+| R15 | 1 | 10 I Q 5% resistor (0603) |
+| R17 | 1 | 100 I Q 1% resistor (0603) |
+| R18 | 1 | 50k I potentiometer (9.53mm x 4.83mm x 10.03mm) |
+| R19 | 1 | 24.9k I Q 1% resistor (0603) |
+| R20 | 1 | 220 I Q 1% resistor (0603) |
+| U1 | 1 | LED driver (16 TSSOP-EP*) Maxim MAX16833AUE+ |
+| - | 1 | LED driver (16 TSSOP-EP*) Maxim MAX16833BAUE+ |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX16833 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
-| International Rectifier                | 310-322-3331 | www.irf.com                 |
-| IRC, Inc.                              | 361-992-7900 | www.irctt.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| International Rectifier | 310-322-3331 | www.irf.com |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| SUN Electronic Industries Corporation  | 619-661-8288 | www.sunelec.co.jp           |
-| Sumida Corp.                           | 847-545-6700 | www.sumida.com              |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| SUN Electronic Industries Corporation | 619-661-8288 | www.sunelec.co.jp |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -124,15 +124,15 @@ The  EV  kit  is  fully  assembled  and  tested.  Follow  the steps below to ver
 
 ## Table 1. Jumper Descriptions (JU1, JU2, JU3)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                                                    |
-|----------|------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Connects the ICTRL pin of the MAX16833 to a voltage higher than 1.23V. The LED current level is now using the internal reference. The shunt of JU2 must not be installed for proper operation. |
-| JU1      | Open             | Disconnects the ICTRL pin of the MAX16833 from the external voltage-divider on the VCC pin. Allows the user to apply an external voltage to set the LED current level.                         |
-| JU2      | 1-2              | Used only for the MAX16833B. For the MAX16833, this jumper is open. For the MAX16833B, this allows adjustment of the voltage on the ICTRL pin by adjusting potentiometer R18.                  |
-| JU2      | Open*            | Disconnects the ICTRL pin of the MAX16833/MAX16833B from potentiometer R18. An external voltage between 0 and 5.5V can be applied to the ICTRL pad.                                            |
-| JU3      | 1-2*             | Install for the default position for both the MAX16833 and MAX16833B.                                                                                                                          |
-| JU3      | 2-3              | Allows dithering of the switching frequency to achieve spread spectrum for the MAX16833. The shunt of JU2 must not be installed for proper operation.                                          |
-| JU3      | Open             | The voltage at the ICTRL pin of the MAX16833 is determined by the voltage at the ICTRL pad, or if JU1 is installed, the voltage-divider R7 and R8.                                             |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connects the ICTRL pin of the MAX16833 to a voltage higher than 1.23V. The LED current level is now using the internal reference. The shunt of JU2 must not be installed for proper operation. |
+| JU1 | Open | Disconnects the ICTRL pin of the MAX16833 from the external voltage-divider on the VCC pin. Allows the user to apply an external voltage to set the LED current level. |
+| JU2 | 1-2 | Used only for the MAX16833B. For the MAX16833, this jumper is open. For the MAX16833B, this allows adjustment of the voltage on the ICTRL pin by adjusting potentiometer R18. |
+| JU2 | Open* | Disconnects the ICTRL pin of the MAX16833/MAX16833B from potentiometer R18. An external voltage between 0 and 5.5V can be applied to the ICTRL pad. |
+| JU3 | 1-2* | Install for the default position for both the MAX16833 and MAX16833B. |
+| JU3 | 2-3 | Allows dithering of the switching frequency to achieve spread spectrum for the MAX16833. The shunt of JU2 must not be installed for proper operation. |
+| JU3 | Open | The voltage at the ICTRL pin of the MAX16833 is determined by the voltage at the ICTRL pad, or if JU1 is installed, the voltage-divider R7 and R8. |
 
 - 3) Connect the LED string across the LED+ and LEDpads of the EV kit for buck-boost configuration (for boost configuration, connect the LED string across the  LED+ and PGND pads of the EV kit. The LED string voltage should be higher than the input voltage in this configuration).
 - 4) Clip the current probe on the wire connected to the LED string.
@@ -210,10 +210,10 @@ Figure 5. MAX16833 EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                  | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------|-----------------|
-|                 0 | 6/10            | Initial release                              | -               |
-|                 1 | 10/12           | Changed description for R4 in Component List | 2               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/10 | Initial release | - |
+| 1 | 10/12 | Changed description for R4 in Component List | 2 |
 
 <!-- image -->
 

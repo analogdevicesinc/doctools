@@ -17,11 +17,11 @@ The MAX17291 WLP evaluation kit (EV kit) evaluates the MAX17291 IC packaged in a
 
 ## MAX17291 WLP EV Kit Files
 
-| FILE                       | DESCRIPTION              |
-|----------------------------|--------------------------|
-| MAX17291 WLP EV BOM        | EV Kit Bill of Materials |
-| MAX17291 WLP EV PCB Layout | EV Kit Layout            |
-| MAX17291 WLP EV Schematic  | EV Kit Schematic         |
+| FILE | DESCRIPTION |
+| - | - |
+| MAX17291 WLP EV BOM | EV Kit Bill of Materials |
+| MAX17291 WLP EV PCB Layout | EV Kit Layout |
+| MAX17291 WLP EV Schematic | EV Kit Schematic |
 
 Ordering Information appears at end of data sheet.
 
@@ -66,12 +66,12 @@ The  EV  kit  comes  with  the  MAX17291ANT+  (WLP) installed  and  is  configur
 
 ## Component Suppliers
 
-| SUPPLIER    | WEBSITE             |
-|-------------|---------------------|
-| Murata/TOKO | www.murata.com      |
-| Nexperia    | www.nexperia.com    |
-| Nichicon    | www.nichicon-us.com |
-| Taiyo Yuden | www.ty-top.com      |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata/TOKO | www.murata.com |
+| Nexperia | www.nexperia.com |
+| Nichicon | www.nichicon-us.com |
+| Taiyo Yuden | www.ty-top.com |
 
 Note: Indicate that you are using the MAX17291 when contact- ing these component suppliers.
 
@@ -81,15 +81,15 @@ The  MAX17291  WLP  EV  kit  provides  a  jumper  JU1  to enable  or  disable  t
 
 ## Table 1. EN (JU1) Jumper Settings
 
-| SHUNT POSITION   | DESCRIPTION        |
-|------------------|--------------------|
-| 1-2*             | Enabled. EN = IN*  |
-| 2-3              | Disabled. EN = GND |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2* | Enabled. EN = IN* |
+| 2-3 | Disabled. EN = GND |
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17291EVK#WLP | EV Kit |
 
 #Denotes RoHS compliant.
@@ -100,29 +100,29 @@ The  MAX17291  WLP  EV  kit  provides  a  jumper  JU1  to enable  or  disable  t
 
 ## MAX17291 WLP EV Kit Bill of Materials
 
-| ITEM     | REF_DES              | DNI/DNP   | QTY      | MFG PART #                                                                                 | MANUFACTURER                            | VALUE        | DESCRIPTION                                                                                                                   |
-|----------|----------------------|-----------|----------|--------------------------------------------------------------------------------------------|-----------------------------------------|--------------|-------------------------------------------------------------------------------------------------------------------------------|
-| 1        | C1, C8               | -         | 2        | CL21B106KPQNNN; LMK212AB7106KG; C0805X106K8RACAUTO; GRM21BR71A106KA73; C2012X7R1A106K125AC | SAMSUNG; TAIYO YUDEN; KEMET; MURATA;TDK | 10µF         | CAP; SMT (0805); 10µF; 10%; 10V; X7R; CERAMIC CHIP                                                                            |
-| 2        | C2, C5               | -         | 2        | GRM31CR71H475KA12; GRJ31CR71H475KE11; GXM31CR71H475KA10; UMK316AB7475KL                    | MURATA;MURATA; MURATA; TAIYO YUDEN      | 4.7µF        | CAPACITOR; SMT (1206); CERAMIC CHIP; 4.7µF; 50V; TOL = 10%; MODEL = ; TG = -55°C TO +125°C; TC = X7R                          |
-| 3        | C6                   | -         | 1        | UWJ0J151MCL                                                                                | NICHICON                                | 150µF        | CAP; SMT; 150µF; 20%; 6.3V; ALUMINUM-ELECTROLYTIC                                                                             |
-| 4        | EN, TP3              | -         | 2        | 5012                                                                                       | KEYSTONE                                | N/A          | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| 5        | GND1, TP2, TP4       | -         | 3        | 5011                                                                                       | KEYSTONE                                | N/A          | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| 6        | IN, OUT, PGND, PGND2 | -         | 4        | 108-0740-001                                                                               | EMERSON NETWORK POWER                   | 108-0740-001 | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN                                                                      |
-| 7        | JU1                  | -         | 1        | PEC03SAAN                                                                                  | SULLINS                                 | PEC03SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                     |
-| 8        | L1                   | -         | 1        | FDSD0420-H-100M                                                                            | MURATA                                  | 10µH         | INDUCTOR; SMT; SHIELDED; 10µH; 20%; 1.7A                                                                                      |
-| 9        | LX                   | -         | 1        | 131-4353-00                                                                                | TEKTRONICS                              | 131-4353-00  | CONNECTOR; WIREMOUNT; CIRCUIT BOARD TEST POINT MINIATURE PROBE; STRAIGHT; 4PINS                                               |
-| 10       | MH1-MH4              | -         | 4        | 9032                                                                                       | KEYSTONE                                | 9032         | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                                     |
-| 11       | R1                   | -         | 1        | CRCW06033M48FK                                                                             | VISHAY                                  | 3.48M        | RES; SMT (0603); 3.48M; 1%; ± 100PPM/°K; 0.1W                                                                                 |
-| 12       | R2                   | -         | 1        | CRCW06034023FK; ERJ-3EKF4023                                                               | VISHAY; PANASONIC                       | 402K         | RESISTOR; 0603; 402KΩ; 1%; 100PPM; 0.10W; THICK FILM                                                                          |
-| 13       | R5                   | -         | 1        | ERJ-2GE0R00                                                                                | PANASONIC                               | 0            | RESISTOR; 0402; 0 Ω ; 0%; JUMPER; 0.10W; THICK FILM                                                                           |
-| 14       | SU1                  | -         | 1        | 2SN-BK-G                                                                                   | SAMTEC                                  | 2SN-BK-G     | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.175IN; BLACK; INSULATION = PBT; PHOSPHOR BRONZE CONTACT = GOLD PLATED               |
-| 15       | U1                   | -         | 1        | MAX17291ANT+                                                                               | MAXIM                                   | MAX17291ANT+ | EVKIT PART-IC; MAX17291ANT+; HIGH-VOLTAGE MICROPOWER BOOST CONVERTER; PACKAGE OUTLINE: 21-100128; PACKAGE CODE: N60E1+1; WLP6 |
-| 16       | PCB                  | -         | 1        | MAX17291WLP                                                                                | MAXIM                                   | PCB          | PCB:MAX17291WLP                                                                                                               |
-| 17       | C3, C4               | DNP       | 0        | N/A                                                                                        | N/A                                     | OPEN         | CAPACITOR; SMT (0603); OPEN; FORMFACTOR                                                                                       |
-| 18       | C7                   | DNP       | 0        | N/A                                                                                        | N/A                                     | N/A          | CAPACITOR; 0402 PACKAGE; GENERIC                                                                                              |
-| 19       | R3                   | DNP       | 0        | N/A                                                                                        | N/A                                     | OPEN         | RESISTOR; 0603; OPEN; FORMFACTOR                                                                                              |
-| 20       | R4                   | DNP       | 0        | N/A                                                                                        | N/A                                     | SHORT        | PACKAGE OUTLINE 0603 RESISTOR                                                                                                 |
-| 27 TOTAL | 27 TOTAL             | 27 TOTAL  | 27 TOTAL | 27 TOTAL                                                                                   | 27 TOTAL                                | 27 TOTAL     | 27 TOTAL                                                                                                                      |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1, C8 | - | 2 | CL21B106KPQNNN; LMK212AB7106KG; C0805X106K8RACAUTO; GRM21BR71A106KA73; C2012X7R1A106K125AC | SAMSUNG; TAIYO YUDEN; KEMET; MURATA;TDK | 10µF | CAP; SMT (0805); 10µF; 10%; 10V; X7R; CERAMIC CHIP |
+| 2 | C2, C5 | - | 2 | GRM31CR71H475KA12; GRJ31CR71H475KE11; GXM31CR71H475KA10; UMK316AB7475KL | MURATA;MURATA; MURATA; TAIYO YUDEN | 4.7µF | CAPACITOR; SMT (1206); CERAMIC CHIP; 4.7µF; 50V; TOL = 10%; MODEL = ; TG = -55°C TO +125°C; TC = X7R |
+| 3 | C6 | - | 1 | UWJ0J151MCL | NICHICON | 150µF | CAP; SMT; 150µF; 20%; 6.3V; ALUMINUM-ELECTROLYTIC |
+| 4 | EN, TP3 | - | 2 | 5012 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 5 | GND1, TP2, TP4 | - | 3 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 6 | IN, OUT, PGND, PGND2 | - | 4 | 108-0740-001 | EMERSON NETWORK POWER | 108-0740-001 | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN |
+| 7 | JU1 | - | 1 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 8 | L1 | - | 1 | FDSD0420-H-100M | MURATA | 10µH | INDUCTOR; SMT; SHIELDED; 10µH; 20%; 1.7A |
+| 9 | LX | - | 1 | 131-4353-00 | TEKTRONICS | 131-4353-00 | CONNECTOR; WIREMOUNT; CIRCUIT BOARD TEST POINT MINIATURE PROBE; STRAIGHT; 4PINS |
+| 10 | MH1-MH4 | - | 4 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| 11 | R1 | - | 1 | CRCW06033M48FK | VISHAY | 3.48M | RES; SMT (0603); 3.48M; 1%; ± 100PPM/°K; 0.1W |
+| 12 | R2 | - | 1 | CRCW06034023FK; ERJ-3EKF4023 | VISHAY; PANASONIC | 402K | RESISTOR; 0603; 402KΩ; 1%; 100PPM; 0.10W; THICK FILM |
+| 13 | R5 | - | 1 | ERJ-2GE0R00 | PANASONIC | 0 | RESISTOR; 0402; 0 Ω ; 0%; JUMPER; 0.10W; THICK FILM |
+| 14 | SU1 | - | 1 | 2SN-BK-G | SAMTEC | 2SN-BK-G | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.175IN; BLACK; INSULATION = PBT; PHOSPHOR BRONZE CONTACT = GOLD PLATED |
+| 15 | U1 | - | 1 | MAX17291ANT+ | MAXIM | MAX17291ANT+ | EVKIT PART-IC; MAX17291ANT+; HIGH-VOLTAGE MICROPOWER BOOST CONVERTER; PACKAGE OUTLINE: 21-100128; PACKAGE CODE: N60E1+1; WLP6 |
+| 16 | PCB | - | 1 | MAX17291WLP | MAXIM | PCB | PCB:MAX17291WLP |
+| 17 | C3, C4 | DNP | 0 | N/A | N/A | OPEN | CAPACITOR; SMT (0603); OPEN; FORMFACTOR |
+| 18 | C7 | DNP | 0 | N/A | N/A | N/A | CAPACITOR; 0402 PACKAGE; GENERIC |
+| 19 | R3 | DNP | 0 | N/A | N/A | OPEN | RESISTOR; 0603; OPEN; FORMFACTOR |
+| 20 | R4 | DNP | 0 | N/A | N/A | SHORT | PACKAGE OUTLINE 0603 RESISTOR |
+| 27 TOTAL | 27 TOTAL | 27 TOTAL | 27 TOTAL | 27 TOTAL | 27 TOTAL | 27 TOTAL | 27 TOTAL |
 
 Evaluates: MAX17291 in WLP
 
@@ -160,9 +160,9 @@ Evaluates: MAX17291 in WLP
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/20           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

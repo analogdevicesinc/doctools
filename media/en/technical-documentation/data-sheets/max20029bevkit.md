@@ -65,35 +65,35 @@ Three-pin  headers  J10,  J30,  and  J40  are  provided  for ease-of-loop measur
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20029BEVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
 
 ## MAX20029B EV Kit Bill of Materials
 
-| REFERENCE DESIGNATORS            |   QTY. | DESCRIPTION                                         | MFG. PART NO.              |
-|----------------------------------|--------|-----------------------------------------------------|----------------------------|
-| C1, C2, C3, C4                   |      4 | Capacitor, 2.2µF, 25V, ceramic, X7R, 0805           | Murata GRM21BR71E225KA73   |
-| C5                               |      1 | Capacitor, 0.47µF, 16V, ceramic, X7R, 0603          | Murata GCM188R71C474KA55D  |
-| C6, C7                           |      7 | Capacitor, 22µF, 10V, ceramic, X7R, 1210            | Murata GCM32ER71A226ME12L  |
-| C8, C16, C19, C26, C29, C38, C48 |      7 | not populated                                       | -                          |
-| C17                              |      1 | Capacitor, 68pF, 50V, ceramic, C0G/NP0, 0402        | Murata GCM1555C1H680JA16D  |
-| C18, C28, C39, C49               |      4 | Capacitor, 22µF, 10V, ceramic, X7T, 0805            | Murata GRM21BD71A226ME44   |
-| C37                              |      1 | Capacitor, 15pF, 50V, ceramic, C0G/NP0, 0402        | Murata GCM1555C1H150JA16D  |
-| C47                              |      1 | Capacitor, 15pF, 50V, ceramic, C0G/NP0, 0402        | Murata GCM1555C1H150JA16D  |
-| C50                              |      2 | Capacitor, 220µF, Tant Poly, 6.3V, 2917             | Panasonic 6TPF220M5L       |
-| L1                               |      1 | inductor, 1µH, thin film, 2.5mm x 2.0mm             | TDK TFM252012ALMA1R0MTAA   |
-| L3, L4                           |      2 | inductor, 1.5µH, thin film, 2.5mm x 2.0mm           | TDK TFM252012ALMA1R5MTAA   |
-| R10, R30, R40                    |      4 | Resistor, 20 Ohms, 1%, 0402                         | RC0402FR-0720RL or similar |
-| R11                              |      1 | Resistor, 14.3 kOhm, 1%, 0402                       | ERJ-2RKF1432X or similar   |
-| R12, R32, R42                    |      3 | Resistor, 71.5 kOhm, 1%, 0402                       | ERJ-2RKF7152X or similar   |
-| R14, R24, R34, R44               |      4 | Resistor, 10 kOhm, 1%, 0402                         | RC0402FR-0710KL or similar |
-| R31                              |      1 | Resistor, 57.6 kOhm, 1%, 0402                       | ERJ-2RKF5762X or similar   |
-| R41                              |      1 | Resistor, 165 kOhm, 1%, 0402                        | ERJ-2RKF1653X or similar   |
-| U1                               |      1 | MAX20029B PMIC, quad output, step-down, low voltage | MAX20029BATIA/V+           |
-| -                                |      1 | PCB: MAX20029B EV KIT                               | MAX20029BEVKIT#            |
+| REFERENCE DESIGNATORS | QTY. | DESCRIPTION | MFG. PART NO. |
+| - | - | - | - |
+| C1, C2, C3, C4 | 4 | Capacitor, 2.2µF, 25V, ceramic, X7R, 0805 | Murata GRM21BR71E225KA73 |
+| C5 | 1 | Capacitor, 0.47µF, 16V, ceramic, X7R, 0603 | Murata GCM188R71C474KA55D |
+| C6, C7 | 7 | Capacitor, 22µF, 10V, ceramic, X7R, 1210 | Murata GCM32ER71A226ME12L |
+| C8, C16, C19, C26, C29, C38, C48 | 7 | not populated | - |
+| C17 | 1 | Capacitor, 68pF, 50V, ceramic, C0G/NP0, 0402 | Murata GCM1555C1H680JA16D |
+| C18, C28, C39, C49 | 4 | Capacitor, 22µF, 10V, ceramic, X7T, 0805 | Murata GRM21BD71A226ME44 |
+| C37 | 1 | Capacitor, 15pF, 50V, ceramic, C0G/NP0, 0402 | Murata GCM1555C1H150JA16D |
+| C47 | 1 | Capacitor, 15pF, 50V, ceramic, C0G/NP0, 0402 | Murata GCM1555C1H150JA16D |
+| C50 | 2 | Capacitor, 220µF, Tant Poly, 6.3V, 2917 | Panasonic 6TPF220M5L |
+| L1 | 1 | inductor, 1µH, thin film, 2.5mm x 2.0mm | TDK TFM252012ALMA1R0MTAA |
+| L3, L4 | 2 | inductor, 1.5µH, thin film, 2.5mm x 2.0mm | TDK TFM252012ALMA1R5MTAA |
+| R10, R30, R40 | 4 | Resistor, 20 Ohms, 1%, 0402 | RC0402FR-0720RL or similar |
+| R11 | 1 | Resistor, 14.3 kOhm, 1%, 0402 | ERJ-2RKF1432X or similar |
+| R12, R32, R42 | 3 | Resistor, 71.5 kOhm, 1%, 0402 | ERJ-2RKF7152X or similar |
+| R14, R24, R34, R44 | 4 | Resistor, 10 kOhm, 1%, 0402 | RC0402FR-0710KL or similar |
+| R31 | 1 | Resistor, 57.6 kOhm, 1%, 0402 | ERJ-2RKF5762X or similar |
+| R41 | 1 | Resistor, 165 kOhm, 1%, 0402 | ERJ-2RKF1653X or similar |
+| U1 | 1 | MAX20029B PMIC, quad output, step-down, low voltage | MAX20029BATIA/V+ |
+| - | 1 | PCB: MAX20029B EV KIT | MAX20029BEVKIT# |
 
 ## MAX20029B EV Kit Schematic
 
@@ -133,10 +133,10 @@ MAX20029B EV Kit Component Placement Guide-Bottom Assembly
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                   | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 12/17           | Initial release                                                                               | -               |
-|                 1 | 7/20            | Replaced title MAX20029B with MAX20029B/MAX20029D, updated Evaluating IC Capabilities section | 1-7             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/17 | Initial release | - |
+| 1 | 7/20 | Replaced title MAX20029B with MAX20029B/MAX20029D, updated Evaluating IC Capabilities section | 1-7 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

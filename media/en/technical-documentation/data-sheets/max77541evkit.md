@@ -44,40 +44,40 @@ The MAX77541 EV kit comes with the following default settings:
 
 ## Table 1. EV Kit Default Specifications
 
-| SPECIFICATION       | TEST CONDITIONS                   |   MIN |   TYP |   MAX | UNIT   |
-|---------------------|-----------------------------------|-------|-------|-------|--------|
-| Input Voltage       |                                   |   2.2 |       |   5.5 | V      |
-| Output Voltage      | Configurable by SEL or with I 2 C |   0.3 |       |   5.2 | V      |
-| Output Current      | Per Phase                         |     0 |       |     3 | A      |
-| Switching Frequency |                                   |       |   1.6 |       | MHz    |
-| Current Limit       |                                   |       |   4.6 |       | A      |
+| SPECIFICATION | TEST CONDITIONS | MIN | TYP | MAX | UNIT |
+| - | - | - | - | - | - |
+| Input Voltage |  | 2.2 |  | 5.5 | V |
+| Output Voltage | Configurable by SEL or with I 2 C | 0.3 |  | 5.2 | V |
+| Output Current | Per Phase | 0 |  | 3 | A |
+| Switching Frequency |  |  | 1.6 |  | MHz |
+| Current Limit |  |  | 4.6 |  | A |
 
 ## Table 2. Default Shunt Positions and Jumper Descriptions
 
-| JUMPER   | NODE OR FUNCTION    | SHUNT POSITION   | FUNCTION                                                                 |
-|----------|---------------------|------------------|--------------------------------------------------------------------------|
-| J1       | SEL1                | 1-2*             | Connects SEL1 to fixed 649Ω resistor (0.65V OUT default)                 |
-| J1       | SEL1                | 2-3              | Connects SEL1 to the potentiometer for adjustable default V OUT          |
-| J2       | EN1                 | 1-2              | Connects EN1 to SYS (enables Buck 1)                                     |
-| J2       | EN1                 | 2-3*             | Connects EN1 to GND (disables Buck 1)                                    |
-| J3       | FPWM1               | 1-2              | Connects FPWM1 to VIO (Buck 1 FPWM mode enabled)                         |
-| J3       | FPWM1               | 2-3*             | Connects FPWM1 to GND (Buck 1FPWM mode disabled)                         |
-| J4       | I2C_EN              | 1-2*             | Connects I2C_EN to VIO (enables I 2 C)                                   |
-| J4       | I2C_EN              | 2-3              | Connects I2C_EN to GND (disables I 2 C)                                  |
-| J5       | SEL2                | 2-4              | Connects SEL2 to fixed 2.87kΩ resistor (1.1V OUT default)                |
-| J5       | SEL2                | 3-4*             | Connects SEL2 to GND (enables dual-phase operation)                      |
-| J5       | SEL2                | 4-6              | Connects SEL2 to the potentiometer for adjustable default V OUT          |
-| J6       | EN2                 | 1-2              | Connects EN2 to SYS (enables Buck 2)                                     |
-| J6       | EN2                 | 2-3*             | Connects EN2 to GND (disables Buck 2)                                    |
-| J7       | FPWM2               | 1-2              | Connects FPWM2 to VIO (Buck 2 FPWM mode enabled)                         |
-| J7       | FPWM2               | 2-3*             | Connects FPWM2 to GND (Buck 2 FPWM mode disabled)                        |
-| J8       | CFG                 | 1-2*             | Connects CFG to 64.9kΩ (sets I 2 C address, Mx_ILIM, and Mx_FREQ)        |
-| J8       | CFG                 | 2-3              | Connects CFG to potentiometer (sets I 2 C address, Mx_ILIM, and Mx_FREQ) |
-| J11      | USB Connector (GUI) | N/A              | GUI (MAXUSB_INTERFACE#) connector                                        |
-| J15      | VIO                 | 1-2*             | Powers VIO from the GUI connector                                        |
-| J15      | VIO                 | 2-3              | Powers VIO from the external header J16                                  |
-| J16      | External I 2 C      | N/A              | External header for I 2 C host                                           |
-| R12      | Phase Configuration | N/A              | Remove to separate OUT2 from OUT1                                        |
+| JUMPER | NODE OR FUNCTION | SHUNT POSITION | FUNCTION |
+| - | - | - | - |
+| J1 | SEL1 | 1-2* | Connects SEL1 to fixed 649Ω resistor (0.65V OUT default) |
+| J1 | SEL1 | 2-3 | Connects SEL1 to the potentiometer for adjustable default V OUT |
+| J2 | EN1 | 1-2 | Connects EN1 to SYS (enables Buck 1) |
+| J2 | EN1 | 2-3* | Connects EN1 to GND (disables Buck 1) |
+| J3 | FPWM1 | 1-2 | Connects FPWM1 to VIO (Buck 1 FPWM mode enabled) |
+| J3 | FPWM1 | 2-3* | Connects FPWM1 to GND (Buck 1FPWM mode disabled) |
+| J4 | I2C_EN | 1-2* | Connects I2C_EN to VIO (enables I 2 C) |
+| J4 | I2C_EN | 2-3 | Connects I2C_EN to GND (disables I 2 C) |
+| J5 | SEL2 | 2-4 | Connects SEL2 to fixed 2.87kΩ resistor (1.1V OUT default) |
+| J5 | SEL2 | 3-4* | Connects SEL2 to GND (enables dual-phase operation) |
+| J5 | SEL2 | 4-6 | Connects SEL2 to the potentiometer for adjustable default V OUT |
+| J6 | EN2 | 1-2 | Connects EN2 to SYS (enables Buck 2) |
+| J6 | EN2 | 2-3* | Connects EN2 to GND (disables Buck 2) |
+| J7 | FPWM2 | 1-2 | Connects FPWM2 to VIO (Buck 2 FPWM mode enabled) |
+| J7 | FPWM2 | 2-3* | Connects FPWM2 to GND (Buck 2 FPWM mode disabled) |
+| J8 | CFG | 1-2* | Connects CFG to 64.9kΩ (sets I 2 C address, Mx_ILIM, and Mx_FREQ) |
+| J8 | CFG | 2-3 | Connects CFG to potentiometer (sets I 2 C address, Mx_ILIM, and Mx_FREQ) |
+| J11 | USB Connector (GUI) | N/A | GUI (MAXUSB_INTERFACE#) connector |
+| J15 | VIO | 1-2* | Powers VIO from the GUI connector |
+| J15 | VIO | 2-3 | Powers VIO from the external header J16 |
+| J16 | External I 2 C | N/A | External header for I 2 C host |
+| R12 | Phase Configuration | N/A | Remove to separate OUT2 from OUT1 |
 
 - Skip mode
 - Soft-Start and DVS ramp up rate = 5.0mV/µs
@@ -189,12 +189,12 @@ The  MAX77541  is  rated  for  operation  under  ambient/ junction  temperatures
 
 ## Table 3. Phase Configuration Truth Table
 
-| SEL2   | R12   | PHASE CONFIGURATION    |
-|--------|-------|------------------------|
-| 0Ω     | 0Ω    | Dual Phase (2ϕ)        |
-| 0Ω     | Open  | Mismatch               |
-| >200Ω  | 0Ω    | Mismatch               |
-| >200Ω  | Open  | Single Phase (1ϕ + 1ϕ) |
+| SEL2 | R12 | PHASE CONFIGURATION |
+| - | - | - |
+| 0Ω | 0Ω | Dual Phase (2ϕ) |
+| 0Ω | Open | Mismatch |
+| >200Ω | 0Ω | Mismatch |
+| >200Ω | Open | Single Phase (1ϕ + 1ϕ) |
 
 ## Evaluates: MAX77541 in Wafer-Level Package
 
@@ -212,10 +212,10 @@ Figure 4. Example of Probing Sensitive Node
 
 ## Table 4. Test Point Selection for Measurement
 
-| LOAD TRANSIENT, OUTPUT RIPPLE          | LOAD REGULATION, LINE REGULATION,   | EFFICIENCY     | EFFICIENCY    | SWITCHING NODE   | SWITCHING NODE   |
-|----------------------------------------|-------------------------------------|----------------|---------------|------------------|------------------|
-|                                        | VOUT ACCURACY                       | OUTPUT VOLTAGE | INPUT VOLTAGE | LX1              | LX2              |
-| J10 (VOUT1 SOCKET), J12 (VOUT2 SOCKET) | INxS, OUTxS, PGNDxS                 | OUTxS, PGNDxS  | INxS, OUTxS   | J14              | J13              |
+| LOAD TRANSIENT, OUTPUT RIPPLE | LOAD REGULATION, LINE REGULATION, | EFFICIENCY | EFFICIENCY | SWITCHING NODE | SWITCHING NODE |
+| - | - | - | - | - | - |
+|  | VOUT ACCURACY | OUTPUT VOLTAGE | INPUT VOLTAGE | LX1 | LX2 |
+| J10 (VOUT1 SOCKET), J12 (VOUT2 SOCKET) | INxS, OUTxS, PGNDxS | OUTxS, PGNDxS | INxS, OUTxS | J14 | J13 |
 
 │
 
@@ -279,19 +279,19 @@ Figure 7. Primary Control Portion of Main GUI Window
 
 ## MAX77541 EV Kit Bill of Materials
 
-| REF_DES                                                                                                      | QTY                                                                                                          | MFG PART #                                                                                                   | MANUFACTURER                                                                                                 | VALUE                                                                                                        | DESCRIPTION                                                                                                  |
-|--------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
-| C2                                                                                                           | 2                                                                                                            | C1005X7S1A225K050BC                                                                                          | TDK                                                                                                          | 2.2UF                                                                                                        | CAPACITOR; SMT (0402); CERAMIC CHIP; 2.2UF; 10V; TOL = 10%; TG=-55 DEGC TO +125 DEGC; TC = X7S;              |
-| C3                                                                                                           | 1                                                                                                            | C1005X7S1A105K; GRM155C71A105KE11                                                                            | TDK/MURATA                                                                                                   | 1UF                                                                                                          | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 10V; TOL = 10%; TG=-55 DEGC TO +125 DEGC; TC = X7S;                |
-| C5, C6                                                                                                       | 2                                                                                                            | GRM188R61E106MA73                                                                                            | MURATA                                                                                                       | 10UF                                                                                                         | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 25V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                     |
-| C7                                                                                                           | 1                                                                                                            | GRM188R71A225KE15                                                                                            | MURATA                                                                                                       | 2.2UF                                                                                                        | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2UF; 25V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R           |
-| C8, C9                                                                                                       | 2                                                                                                            | C1005X7R1C104K050BC                                                                                          | TDK                                                                                                          | 0.1UF                                                                                                        | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                   |
-| C10-C21                                                                                                      | 12                                                                                                           | C1608X5R1A226M080A; GRM188R61A226ME15                                                                        | TDK; MURATA                                                                                                  | 22UF                                                                                                         | CAPACITOR; SMT (0603); CERAMIC CHIP; 22UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                     |
-| C22, C23                                                                                                     | 2                                                                                                            | GRM155R71E104KE14; C1005X7R1E104K050BB                                                                       | MURATA; TDK                                                                                                  | 0.1UF                                                                                                        | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |
-| L1, L2                                                                                                       | 2                                                                                                            | GLULMR4701A                                                                                                  | ALPS                                                                                                         | 0.47UH                                                                                                       | INDUCTOR; SMT (1008); METAL; 0.47UH; 20%; 5.6A                                                               |
-| U1                                                                                                           | 1                                                                                                            | MAX77541AAWV+                                                                                                | MAXIM                                                                                                        | MAX77541AAWV+                                                                                                | EVKIT PART-IC; MAX77541AAWV+; PACKAGE OUTLINE:21-100479; PACKAGE CODE: W302R2Z+1; WLP30                      |
+| REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - |
+| C2 | 2 | C1005X7S1A225K050BC | TDK | 2.2UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 2.2UF; 10V; TOL = 10%; TG=-55 DEGC TO +125 DEGC; TC = X7S; |
+| C3 | 1 | C1005X7S1A105K; GRM155C71A105KE11 | TDK/MURATA | 1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 10V; TOL = 10%; TG=-55 DEGC TO +125 DEGC; TC = X7S; |
+| C5, C6 | 2 | GRM188R61E106MA73 | MURATA | 10UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 25V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| C7 | 1 | GRM188R71A225KE15 | MURATA | 2.2UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2UF; 25V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C8, C9 | 2 | C1005X7R1C104K050BC | TDK | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C10-C21 | 12 | C1608X5R1A226M080A; GRM188R61A226ME15 | TDK; MURATA | 22UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 22UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| C22, C23 | 2 | GRM155R71E104KE14; C1005X7R1E104K050BB | MURATA; TDK | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| L1, L2 | 2 | GLULMR4701A | ALPS | 0.47UH | INDUCTOR; SMT (1008); METAL; 0.47UH; 20%; 5.6A |
+| U1 | 1 | MAX77541AAWV+ | MAXIM | MAX77541AAWV+ | EVKIT PART-IC; MAX77541AAWV+; PACKAGE OUTLINE:21-100479; PACKAGE CODE: W302R2Z+1; WLP30 |
 | Components below this line are outside of the immediate MAX77541 evaluation circuit and solution silkscreen. | Components below this line are outside of the immediate MAX77541 evaluation circuit and solution silkscreen. | Components below this line are outside of the immediate MAX77541 evaluation circuit and solution silkscreen. | Components below this line are outside of the immediate MAX77541 evaluation circuit and solution silkscreen. | Components below this line are outside of the immediate MAX77541 evaluation circuit and solution silkscreen. | Components below this line are outside of the immediate MAX77541 evaluation circuit and solution silkscreen. |
-| BST1, BST2, CFG, EN1, EN2, FPWM1, FPWM2, I2C_EN, IRQB, POK1, POK2, SCL, SDA, SEL1, SEL2, VDD, VIO, VL        | 18                                                                                                           | 5002                                                                                                         | KEYSTONE                                                                                                     | N/A                                                                                                          | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER;        |
+| BST1, BST2, CFG, EN1, EN2, FPWM1, FPWM2, I2C_EN, IRQB, POK1, POK2, SCL, SDA, SEL1, SEL2, VDD, VIO, VL | 18 | 5002 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; |
 
 │
 
@@ -303,20 +303,20 @@ Wafer-Level Package
 
 ## MAX77541 EV Kit Bill of Materials (continued)
 
-| REF_DES                                     |   QTY | MFG PART #                          | MANUFACTURER              | VALUE          | DESCRIPTION                                                                                                        |
-|---------------------------------------------|-------|-------------------------------------|---------------------------|----------------|--------------------------------------------------------------------------------------------------------------------|
-| C24, C25                                    |     2 | C0402C101K5GAC; C1005C0G1H101K050BA | KEMET;TDK                 | 100PF          | CAPACITOR; SMT; 0402; CERAMIC; 100pF; 50V; 10%; C0G; -55degC to + 125degC; 0 +/-30PPM/degC                         |
-| C26, C27                                    |     2 | GRM32ED71A476KE15                   | MURATA                    | 47UF           | CAP; SMT (1210); 47UF; 10%; 10V; X7T; CERAMIC CHIP                                                                 |
-| GND, IN1, IN2, OUT1, OUT2, PGND1-PGND6, SYS |    12 | 9020 BUSS                           | WEICO WIRE                | MAXIMPAD       | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                           |
-| IN1S, IN2S, OUT1S, OUT2S                    |     4 | 5000                                | KEYSTONE                  | N/A            | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;   |
-| J1-J4, J6-J8, J15                           |     8 | TSW-103-07-T-S                      | SAMTEC                    | TSW-103-07-T-S | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 3PINS                                                   |
-| J5                                          |     2 | TSW-102-26-T-T                      | SAMTEC                    | TSW-102-26-T-T | CONNECTOR; THROUGH HOLE; TSW SERIES; TRIPLE ROW; STRAIGHT; 6PINS                                                   |
-| J11                                         |     1 | PPPC092LJBN-RC                      | SULLINS ELECTRONICS CORP  | PPPC092LJBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; PPP SERIES; RIGHTANGLE; 18PINS                                                    |
-| J16                                         |     1 | PEC04SAAN                           | SULLINS ELECTRONICS CORP. | PEC04SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS                                                          |
-| J18                                         |     1 | PBC02SAAN                           | SULLINS ELECTRONICS CORP. | PBC02SAAN      | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; -65 DEGC TO +125 DEGC;                       |
-| L3, L4                                      |     2 | GLULMR2201A                         | ALPS                      | 0.22UH         | INDUCTOR; SMT (1008); METAL; 0.22UH; 20%; 7.00A                                                                    |
-| L5, L6                                      |     2 | DFE252012F-1R0M                     | MURATA                    | 1.0UH          | INDUCTOR; SMT (1008); SHIELDED; 1.0UH; 20%; 3.3A                                                                   |
-| PGND1S, PGND2S                              |     2 | 5001                                | KEYSTONE                  | N/A            | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - |
+| C24, C25 | 2 | C0402C101K5GAC; C1005C0G1H101K050BA | KEMET;TDK | 100PF | CAPACITOR; SMT; 0402; CERAMIC; 100pF; 50V; 10%; C0G; -55degC to + 125degC; 0 +/-30PPM/degC |
+| C26, C27 | 2 | GRM32ED71A476KE15 | MURATA | 47UF | CAP; SMT (1210); 47UF; 10%; 10V; X7T; CERAMIC CHIP |
+| GND, IN1, IN2, OUT1, OUT2, PGND1-PGND6, SYS | 12 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |
+| IN1S, IN2S, OUT1S, OUT2S | 4 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| J1-J4, J6-J8, J15 | 8 | TSW-103-07-T-S | SAMTEC | TSW-103-07-T-S | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 3PINS |
+| J5 | 2 | TSW-102-26-T-T | SAMTEC | TSW-102-26-T-T | CONNECTOR; THROUGH HOLE; TSW SERIES; TRIPLE ROW; STRAIGHT; 6PINS |
+| J11 | 1 | PPPC092LJBN-RC | SULLINS ELECTRONICS CORP | PPPC092LJBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; PPP SERIES; RIGHTANGLE; 18PINS |
+| J16 | 1 | PEC04SAAN | SULLINS ELECTRONICS CORP. | PEC04SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS |
+| J18 | 1 | PBC02SAAN | SULLINS ELECTRONICS CORP. | PBC02SAAN | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; -65 DEGC TO +125 DEGC; |
+| L3, L4 | 2 | GLULMR2201A | ALPS | 0.22UH | INDUCTOR; SMT (1008); METAL; 0.22UH; 20%; 7.00A |
+| L5, L6 | 2 | DFE252012F-1R0M | MURATA | 1.0UH | INDUCTOR; SMT (1008); SHIELDED; 1.0UH; 20%; 3.3A |
+| PGND1S, PGND2S | 2 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
 
 │
 
@@ -326,19 +326,19 @@ Wafer-Level Package
 
 ## MAX77541 EV Kit Bill of Materials (continued)
 
-| REF_DES     |   QTY | MFG PART #                       | MANUFACTURER               | VALUE   | DESCRIPTION                                                                  |
-|-------------|-------|----------------------------------|----------------------------|---------|------------------------------------------------------------------------------|
-| R1, R6, R16 |     2 | 3296Y-1-204LF                    | BOURNS                     | 200K    | RESISTOR; THROUGH HOLE-RADIAL LEAD; 3296 SERIES; 200K OHM; 10%; 100PPM; 0.5W |
-| R2, R3      |     2 | CRCW04022K20FK; RC0402FR-072K2L  | VISHAY DALE; YAGEO PHICOMP | 2.2K    | RESISTOR, 0402, 2.2K OHM, 1%, 100PPM, 0.0625W, THICK FILM                    |
-| R4, R8      |     2 | ERJ-2GE0R00                      | PANASONIC                  | 0       | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                         |
-| R5, R7, R9  |     3 | CRCW040210K0FK; RC0402FR-0710KL  | VISHAY DALE; YAGEO PHICOMP | 10K     | RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM                         |
-| R10-R12     |     3 | CRCW25120000ZS                   | VISHAY DALE                | 0       | RESISTOR; 2512; 0 OHM; 1%; JUMPER; 1.0W; METAL FILM                          |
-| R13         |     1 | ERJ-2RKF6490                     | PANASONIC                  | 649     | RESISTOR; 0402; 649 OHM; 1%; 100PPM; 0.1000W;                                |
-| R14         |     1 | CR0402-16W-2871F; CRCW04022K87   | VENKEL LTD.; VISHAY DALE   | 2.87k   | RES; SMT (0402); 2.87K; 1%; +/-100PPM/ DEGC; 0.0630W                         |
-| R17         |     1 | CRCW040264K9FK; RC0402FR-0764K9L | VISHAY; YAGEO              | 64.9K   | RES; SMT (0402); 64.9K; 1%; +/-100PPM/ DEGK; 0.0630W                         |
-| PCB         |     1 | MAX77541                         | MAXIM                      | PCB     | PCB:MAX77541                                                                 |
-| C4          |     0 | KTJ250B107M76BFT00               | UNITED CHEMI-CON           | 100UF   | CAP; SMT (3126); 100UF; 20%; 25V; X7R; CERAMIC CHIP                          |
-| R15         |     0 | N/A                              | N/A                        | OPEN    | RES; SMT (2512); OPEN                                                        |
+| REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - |
+| R1, R6, R16 | 2 | 3296Y-1-204LF | BOURNS | 200K | RESISTOR; THROUGH HOLE-RADIAL LEAD; 3296 SERIES; 200K OHM; 10%; 100PPM; 0.5W |
+| R2, R3 | 2 | CRCW04022K20FK; RC0402FR-072K2L | VISHAY DALE; YAGEO PHICOMP | 2.2K | RESISTOR, 0402, 2.2K OHM, 1%, 100PPM, 0.0625W, THICK FILM |
+| R4, R8 | 2 | ERJ-2GE0R00 | PANASONIC | 0 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |
+| R5, R7, R9 | 3 | CRCW040210K0FK; RC0402FR-0710KL | VISHAY DALE; YAGEO PHICOMP | 10K | RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM |
+| R10-R12 | 3 | CRCW25120000ZS | VISHAY DALE | 0 | RESISTOR; 2512; 0 OHM; 1%; JUMPER; 1.0W; METAL FILM |
+| R13 | 1 | ERJ-2RKF6490 | PANASONIC | 649 | RESISTOR; 0402; 649 OHM; 1%; 100PPM; 0.1000W; |
+| R14 | 1 | CR0402-16W-2871F; CRCW04022K87 | VENKEL LTD.; VISHAY DALE | 2.87k | RES; SMT (0402); 2.87K; 1%; +/-100PPM/ DEGC; 0.0630W |
+| R17 | 1 | CRCW040264K9FK; RC0402FR-0764K9L | VISHAY; YAGEO | 64.9K | RES; SMT (0402); 64.9K; 1%; +/-100PPM/ DEGK; 0.0630W |
+| PCB | 1 | MAX77541 | MAXIM | PCB | PCB:MAX77541 |
+| C4 | 0 | KTJ250B107M76BFT00 | UNITED CHEMI-CON | 100UF | CAP; SMT (3126); 100UF; 20%; 25V; X7R; CERAMIC CHIP |
+| R15 | 0 | N/A | N/A | OPEN | RES; SMT (2512); OPEN |
 
 │
 
@@ -436,9 +436,9 @@ Evaluates: MAX77541 in
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION              | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------|-----------------|
-|                 0 | 5/21            | Release for Market Intro | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/21 | Release for Market Intro | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

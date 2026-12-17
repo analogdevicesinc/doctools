@@ -130,21 +130,21 @@ The  EV  kit  provides  test  points  for  accurate  measurements of  the  input
 
 ## Table 1. Jumper Functions
 
-| REFERENCE DESIGNATOR   | NODE                 | SHUNT POSITION   | FUNCTION                                                     |
-|------------------------|----------------------|------------------|--------------------------------------------------------------|
-| JU1                    | I 2 C Pullup Voltage | 1-2              | I 2 C pullup voltage is supplied from VSYS                   |
-| JU1                    | I 2 C Pullup Voltage | 2-3*             | I 2 C pullup voltage is supplied from on-board 1.8V LDO (U2) |
-| JU2                    | EN                   | 1-2*             | Connects EN to OUT1: IC is enabled                           |
-| JU2                    | EN                   | 2-3              | Connects EN to GND: IC is disabled                           |
-| JU3                    | GPIO                 | 1-2*             | Connects GPIO to GND: GPIO input is logic low                |
-| JU3                    | GPIO                 | 1-3              | Connects a 100KΩ pullup resistor to GPIO: GPIO status output |
-| JU3                    | GPIO                 | 1-4              | Connects GPIO to OUT1: GPIO input is logic high              |
-| JU4                    | LDO Input            | OPEN             | Disconnects on-board LDO input                               |
-| JU4                    | LDO Input            | 1-2*             | On-board LDO is supplied from VIN                            |
-| JU5                    | SDAPullup            | OPEN*            | No pullup on SDAon EV kit (see SDA/SCL Pullup section)       |
-| JU5                    | SDAPullup            | 1-2              | SDApin is pulled up to OUT1/VSYS through 2.2kΩ               |
-| JU6                    | SCL Pullup           | OPEN*            | No pullup on SCL on EV kit (see SDA/SCL Pullup section)      |
-| JU6                    | SCL Pullup           | 1-2              | SCL pin is pulled up to OUT1/VSYS through 2.2kΩ              |
+| REFERENCE DESIGNATOR | NODE | SHUNT POSITION | FUNCTION |
+| - | - | - | - |
+| JU1 | I 2 C Pullup Voltage | 1-2 | I 2 C pullup voltage is supplied from VSYS |
+| JU1 | I 2 C Pullup Voltage | 2-3* | I 2 C pullup voltage is supplied from on-board 1.8V LDO (U2) |
+| JU2 | EN | 1-2* | Connects EN to OUT1: IC is enabled |
+| JU2 | EN | 2-3 | Connects EN to GND: IC is disabled |
+| JU3 | GPIO | 1-2* | Connects GPIO to GND: GPIO input is logic low |
+| JU3 | GPIO | 1-3 | Connects a 100KΩ pullup resistor to GPIO: GPIO status output |
+| JU3 | GPIO | 1-4 | Connects GPIO to OUT1: GPIO input is logic high |
+| JU4 | LDO Input | OPEN | Disconnects on-board LDO input |
+| JU4 | LDO Input | 1-2* | On-board LDO is supplied from VIN |
+| JU5 | SDAPullup | OPEN* | No pullup on SDAon EV kit (see SDA/SCL Pullup section) |
+| JU5 | SDAPullup | 1-2 | SDApin is pulled up to OUT1/VSYS through 2.2kΩ |
+| JU6 | SCL Pullup | OPEN* | No pullup on SCL on EV kit (see SDA/SCL Pullup section) |
+| JU6 | SCL Pullup | 1-2 | SCL pin is pulled up to OUT1/VSYS through 2.2kΩ |
 
 Evaluates: MAX77816
 
@@ -168,34 +168,34 @@ JU3 can be used to bias the GPIO pin as shown in Table 1 and test point GPIO can
 
 ## Component List
 
-| PART          |   QTY | DESCRIPTION                                                              |
-|---------------|-------|--------------------------------------------------------------------------|
-| C1            |     1 | 10μF ±5%, 6.3V X5R ceramic capacitor (0603), TDK CGB3C1X5R0J106M065AC    |
-| C2, C8, C9    |     3 | 1μF ±10%, 6.3V X5R ceramic capacitor (0402), MURATAGRM155R60J105KE19     |
-| C4            |     1 | 47μF ±20%, 6.3V X5R ceramic capacitor (0805), TDK C2012X5R0J476M125AC    |
-| C6            |     1 | 100μF ±20%, 6.3V X5R ceramic capacitor (1210), TDK C3225X5R0J107M250AC   |
-| J1            |     1 | Right angle connector, 20 pins, SULLINS ELECTRONICS CORP. PPTC102LJBN-RC |
-| JU1, JU2      |     2 | Straight connector, 3 pins, SAMTEC TSW-103-07-L-S                        |
-| JU3           |     1 | Straight connector, 4 pins, SAMTEC TSW-104-07-L-S                        |
-| JU4, JU5, JU6 |     3 | Straight connector, 2 pins, SAMTEC TSW-102-07-T-S                        |
-| L1            |     1 | 1μH ±20%, ISAT=8.7A, DCR=13.25mΩ, COILCRAFT XAL4020-102ME                |
-| R1, R4        |     2 | 0kΩ, resistor (0402)                                                     |
-| R2, R3        |     2 | 2.2kΩ ±1%, resistor (0402)                                               |
-| R5            |     1 | 100kΩ ±1%, resistor (0402)                                               |
-| U1            |     1 | BUCK-BOOST (20 WLP), MAX77816AEWP+                                       |
-| U2            |     1 | Voltage regulator, MAX8511EXK18+                                         |
-| -             |     1 | PCB: MAX77816 EVALUATION KIT                                             |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10μF ±5%, 6.3V X5R ceramic capacitor (0603), TDK CGB3C1X5R0J106M065AC |
+| C2, C8, C9 | 3 | 1μF ±10%, 6.3V X5R ceramic capacitor (0402), MURATAGRM155R60J105KE19 |
+| C4 | 1 | 47μF ±20%, 6.3V X5R ceramic capacitor (0805), TDK C2012X5R0J476M125AC |
+| C6 | 1 | 100μF ±20%, 6.3V X5R ceramic capacitor (1210), TDK C3225X5R0J107M250AC |
+| J1 | 1 | Right angle connector, 20 pins, SULLINS ELECTRONICS CORP. PPTC102LJBN-RC |
+| JU1, JU2 | 2 | Straight connector, 3 pins, SAMTEC TSW-103-07-L-S |
+| JU3 | 1 | Straight connector, 4 pins, SAMTEC TSW-104-07-L-S |
+| JU4, JU5, JU6 | 3 | Straight connector, 2 pins, SAMTEC TSW-102-07-T-S |
+| L1 | 1 | 1μH ±20%, ISAT=8.7A, DCR=13.25mΩ, COILCRAFT XAL4020-102ME |
+| R1, R4 | 2 | 0kΩ, resistor (0402) |
+| R2, R3 | 2 | 2.2kΩ ±1%, resistor (0402) |
+| R5 | 1 | 100kΩ ±1%, resistor (0402) |
+| U1 | 1 | BUCK-BOOST (20 WLP), MAX77816AEWP+ |
+| U2 | 1 | Voltage regulator, MAX8511EXK18+ |
+| - | 1 | PCB: MAX77816 EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                  | PHONE        | WEBSITE                     |
-|---------------------------|--------------|-----------------------------|
-| TDK                       | 847-803-6100 | www.comopnent.tdk.com       |
-| MURATA                    | 770-436-1300 | www.murata-northamerica.com |
-| TAIYO-YUDEN               | 603-669-7587 | www.t-yuden.com             |
-| SULLINS ELECTRONICS CORP. | 760-774-0125 | www.sullinselectronics.com  |
-| SAMTEC                    | 800-726-8329 | www.samtec.com              |
-| COILCRAFT                 | 847-639-6400 | www.coilcraft.com           |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| TDK | 847-803-6100 | www.comopnent.tdk.com |
+| MURATA | 770-436-1300 | www.murata-northamerica.com |
+| TAIYO-YUDEN | 603-669-7587 | www.t-yuden.com |
+| SULLINS ELECTRONICS CORP. | 760-774-0125 | www.sullinselectronics.com |
+| SAMTEC | 800-726-8329 | www.samtec.com |
+| COILCRAFT | 847-639-6400 | www.coilcraft.com |
 
 Note:
 
@@ -203,10 +203,10 @@ Indicate that you are using the MAX77816 when contacting these component supplie
 
 ## Ordering Information
 
-| PART           | TYPE           |
-|----------------|----------------|
-| MAX77816EVKIT# | EV Kit         |
-| MINIQUSB+      | Command Module |
+| PART | TYPE |
+| - | - |
+| MAX77816EVKIT# | EV Kit |
+| MINIQUSB+ | Command Module |
 
 Evaluates: MAX77816
 
@@ -248,10 +248,10 @@ MAX77816 EV Kit PCB Layout-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                             | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------------|-----------------|
-|                 0 | 7/17            | Initial release                                         | -               |
-|                 1 | 3/19            | Updated U1 full part number in the Component List table | 7               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/17 | Initial release | - |
+| 1 | 3/19 | Updated U1 full part number in the Component List table | 7 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

@@ -46,54 +46,54 @@ Terms of delivery and rights to technical change reserved. Download newest versi
 
 ## Contents
 
-| 1.1 General . . . . . . . . . . . . . . . . .                 | 1.1 General . . . . . . . . . . . . . . . . .                                                                                       | 1.1 General . . . . . . . . . . . . . . . . .   |
-|---------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------|
-|                                                               | Features of this CoE Implementation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .               | 3 4                                             |
-| 1.2 1.3                                                       | Abbreviations Used in this Manual . . . . . . . . . . .                                                                             | 4                                               |
-|                                                               | Firmware Update . . . . . .                                                                                                         |                                                 |
-| Motor Regulation                                              | .                                                                                                                                   | 5                                               |
-| 2 2.1                                                         | Structure of Motor Control Regulation Modes . . . . . . . . Current Regulation . . . . . . . . . . . . . . . . . . . . . . . .      | 5                                               |
-| 2.2                                                           | . . . . . . . . . . . .                                                                                                             | 5 6                                             |
-|                                                               | 2.2.1 Structure of the Current Regulator Velocity Regulation . . . . . . . . . . . . . . . . . . . .                                | 7                                               |
-| 2.3                                                           | . . . . . Structure of the Velocity Regulator . . . . . . . . . . . . . . . . . . .                                                 | 7                                               |
-| 2.4                                                           | 2.3.1 Velocity Ramp Generator . . . . . . . . . . . . . .                                                                           | 8                                               |
-| 2.5                                                           | Position Regulation . . . . . . . . . . . . . . . . . . 2.5.1                                                                       | 8                                               |
-|                                                               | . . . . . Structure of the Position Regulator 2.5.2                                                                                 | 8                                               |
-|                                                               | . . . . . . . . . . . . . . . . . . . Correlation of Target Position and the Position End Flag . . . . . . .                        |                                                 |
-|                                                               | . . . . . .                                                                                                                         | 9                                               |
-| 3 Ramps . . . . . . . . . . . . . . . . . . . . . . . . . . . | 3 Ramps . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                       | 10                                              |
-| 3.1                                                           | . . . . . . .                                                                                                                       | 10 10                                           |
-|                                                               | Linear Ramp . . . . . . . . . . . . . . . .                                                                                         |                                                 |
-| 3.2                                                           | Sine Shaped Ramp . . . . . . . . . . . . .                                                                                          |                                                 |
-| 4 Module                                                      | Speci/uniFB01c Functions . . . . . .                                                                                                | 12 12                                           |
-| 4.1                                                           | Filters . . . . . . . . . . . . . . . . . . . . . . . . . . Biquad Filter (for Future Use) . . . . . . . . . . . . . . .            | 13                                              |
-| 4.2                                                           | 4.1.1 Mechanical Brake . . . . . . . . . . . . . . . . . . . . . . . . . Brake Chopper . . . . .                                    | 13 14                                           |
-| 4.3                                                           | . . . . . . . . . . . . . . . . . . . . . .                                                                                         | 14                                              |
-| 4.3.1                                                         | PWMBraking . . . . . . . . . . . . . . . . . . .                                                                                    | 14                                              |
-| 4.3.2                                                         | . . . . . Resistive/Shunt Braking . . . . . . . . .                                                                                 |                                                 |
-| 4.4 IIT .                                                     | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .               | 15                                              |
-| 4.5                                                           | Lower Velocity PI . . . . . . . . . .                                                                                               |                                                 |
-| 5 Communication                                               |                                                                                                                                     | 16 17                                           |
-| 5.1 5.2 NMT                                                   | Reference Model . . . . . . . . . . . . . . . . . . . . . . . . . . State Machine . . . . . . . . . . . . . . . . . . . . . . . . . | 17 19                                           |
-| 5.3                                                           | . . . . . . . . . . . . . . . .                                                                                                     | 20                                              |
-|                                                               | Device Model . . . . . . . . . .                                                                                                    |                                                 |
-| 5.4                                                           | . Object Dictionary . . . . . . . . . .                                                                                             | 21                                              |
-| 6 Communication                                               | . . . . . . . . . . . . . . . . . . . . . . Area . . . . . . . . . . . . . . . . . . . . .                                          | 22                                              |
-| 6.1 6.1.1 6.1.2                                               | Detailed Object Speci/uniFB01cations . . .                                                                                          |                                                 |
-|                                                               | Object 1000 h : Device Type . . . . . . . . . . . . . Object 1001 : Error Register .                                                | 22 22                                           |
-|                                                               | . . . h . . . . . . .                                                                                                               | 22                                              |
-| 6.1.3                                                         | . . . . . . . Object 1008 h : Manufacturer Device Name . . . .                                                                      | 23                                              |
-| 6.1.4 6.1.5                                                   | . . . Object 1009 h : Manufacturer Hardware Version . . . . . . . . . .                                                             | 23 24                                           |
-| 6.1.6                                                         | Object 100A h : Manufacturer Software Version . Object 1010 : Store Parameters . . . . . . . . . . . . . . . .                      | 24                                              |
-| 6.1.7                                                         | h . . . . .                                                                                                                         | 25                                              |
-| 6.1.8                                                         | Object 1011 h : Restore Parameters . . Object 1018 : Identity Object . . . . .                                                      | 26                                              |
-| 6.1.9                                                         | h . . . Object 1600 : Receive PDO Mapping                                                                                           | 27                                              |
-| 6.1.10                                                        | . . . . . . . h Parameter . . . Objects 1A00 h : Transmit PDO Mapping Parameter . .                                                 | 28                                              |
-|                                                               | Objects 1C00 h : Sync Manager Communication Type . . .                                                                              | 29                                              |
-|                                                               | . .                                                                                                                                 | 30                                              |
-| 6.1.11 6.1.12                                                 | Objects 1C12 h : Sync Manager 2 PDO Assignment Objects 1C13 : Sync Manager 3 PDO Assignment .                                       | 30                                              |
-| 6.1.13                                                        | h .                                                                                                                                 | 32                                              |
-| 7 Manufacturer                                                | Speci/uniFB01c Area                                                                                                                 |                                                 |
+| 1.1 General . . . . . . . . . . . . . . . . . | 1.1 General . . . . . . . . . . . . . . . . . | 1.1 General . . . . . . . . . . . . . . . . . |
+| - | - | - |
+|  | Features of this CoE Implementation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 3 4 |
+| 1.2 1.3 | Abbreviations Used in this Manual . . . . . . . . . . . | 4 |
+|  | Firmware Update . . . . . . |  |
+| Motor Regulation | . | 5 |
+| 2 2.1 | Structure of Motor Control Regulation Modes . . . . . . . . Current Regulation . . . . . . . . . . . . . . . . . . . . . . . . | 5 |
+| 2.2 | . . . . . . . . . . . . | 5 6 |
+|  | 2.2.1 Structure of the Current Regulator Velocity Regulation . . . . . . . . . . . . . . . . . . . . | 7 |
+| 2.3 | . . . . . Structure of the Velocity Regulator . . . . . . . . . . . . . . . . . . . | 7 |
+| 2.4 | 2.3.1 Velocity Ramp Generator . . . . . . . . . . . . . . | 8 |
+| 2.5 | Position Regulation . . . . . . . . . . . . . . . . . . 2.5.1 | 8 |
+|  | . . . . . Structure of the Position Regulator 2.5.2 | 8 |
+|  | . . . . . . . . . . . . . . . . . . . Correlation of Target Position and the Position End Flag . . . . . . . |  |
+|  | . . . . . . | 9 |
+| 3 Ramps . . . . . . . . . . . . . . . . . . . . . . . . . . . | 3 Ramps . . . . . . . . . . . . . . . . . . . . . . . . . . . | 10 |
+| 3.1 | . . . . . . . | 10 10 |
+|  | Linear Ramp . . . . . . . . . . . . . . . . |  |
+| 3.2 | Sine Shaped Ramp . . . . . . . . . . . . . |  |
+| 4 Module | Speci/uniFB01c Functions . . . . . . | 12 12 |
+| 4.1 | Filters . . . . . . . . . . . . . . . . . . . . . . . . . . Biquad Filter (for Future Use) . . . . . . . . . . . . . . . | 13 |
+| 4.2 | 4.1.1 Mechanical Brake . . . . . . . . . . . . . . . . . . . . . . . . . Brake Chopper . . . . . | 13 14 |
+| 4.3 | . . . . . . . . . . . . . . . . . . . . . . | 14 |
+| 4.3.1 | PWMBraking . . . . . . . . . . . . . . . . . . . | 14 |
+| 4.3.2 | . . . . . Resistive/Shunt Braking . . . . . . . . . |  |
+| 4.4 IIT . | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 15 |
+| 4.5 | Lower Velocity PI . . . . . . . . . . |  |
+| 5 Communication |  | 16 17 |
+| 5.1 5.2 NMT | Reference Model . . . . . . . . . . . . . . . . . . . . . . . . . . State Machine . . . . . . . . . . . . . . . . . . . . . . . . . | 17 19 |
+| 5.3 | . . . . . . . . . . . . . . . . | 20 |
+|  | Device Model . . . . . . . . . . |  |
+| 5.4 | . Object Dictionary . . . . . . . . . . | 21 |
+| 6 Communication | . . . . . . . . . . . . . . . . . . . . . . Area . . . . . . . . . . . . . . . . . . . . . | 22 |
+| 6.1 6.1.1 6.1.2 | Detailed Object Speci/uniFB01cations . . . |  |
+|  | Object 1000 h : Device Type . . . . . . . . . . . . . Object 1001 : Error Register . | 22 22 |
+|  | . . . h . . . . . . . | 22 |
+| 6.1.3 | . . . . . . . Object 1008 h : Manufacturer Device Name . . . . | 23 |
+| 6.1.4 6.1.5 | . . . Object 1009 h : Manufacturer Hardware Version . . . . . . . . . . | 23 24 |
+| 6.1.6 | Object 100A h : Manufacturer Software Version . Object 1010 : Store Parameters . . . . . . . . . . . . . . . . | 24 |
+| 6.1.7 | h . . . . . | 25 |
+| 6.1.8 | Object 1011 h : Restore Parameters . . Object 1018 : Identity Object . . . . . | 26 |
+| 6.1.9 | h . . . Object 1600 : Receive PDO Mapping | 27 |
+| 6.1.10 | . . . . . . . h Parameter . . . Objects 1A00 h : Transmit PDO Mapping Parameter . . | 28 |
+|  | Objects 1C00 h : Sync Manager Communication Type . . . | 29 |
+|  | . . | 30 |
+| 6.1.11 6.1.12 | Objects 1C12 h : Sync Manager 2 PDO Assignment Objects 1C13 : Sync Manager 3 PDO Assignment . | 30 |
+| 6.1.13 | h . | 32 |
+| 7 Manufacturer | Speci/uniFB01c Area |  |
 
 3
 
@@ -183,60 +183,60 @@ h
 
 32
 
-|                                                                                | . . . . . . . . . .                                                                                |       |
-|--------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|-------|
-| 7.1.1                                                                          | Object 2000 h : Motor Settings                                                                     | 32    |
-| 7.1.2                                                                          | Object 2003 h : Drive Settings . . . . . . . . . .                                                 | 33 34 |
-| 7.1.3                                                                          | Object 2005 h : ADC Settings . . . . . . . .                                                       |       |
-| 7.1.4                                                                          | . . . Object 200A h : Open Loop Settings . . . . . . .                                             | 35    |
-| 7.1.5                                                                          | Object 200F h : Digital Hall Settings . . . . .                                                    | 35    |
-| 7.1.6                                                                          | . . Object 2014 h : ABN Encoder Settings . . . . Object 2015 : ABN Encoder 2 Settings              | 37    |
-| 7.1.7                                                                          | . h . . . . Object 2019 : Absolute Encoder                                                         | 39 40 |
-| 7.1.8                                                                          | h Settings . . . . . . . . .                                                                       |       |
-| 7.1.9                                                                          | Object 201E h : Torque Mode . . . . Mode                                                           | 42    |
-| 7.1.10                                                                         | Object 2023 h : Velocity . . . . . . . . . . Mode                                                  | 42 43 |
-| 7.1.11 7.1.12                                                                  | Object 2028 h : Position . . . . . . . . . . Object 202B : Gearbox . .                             |       |
-|                                                                                | h . . . . . . . . . . . Object 202D : IIT . . .                                                    | 44 45 |
-| 7.1.13 7.1.14                                                                  | h . . . . . . . . . . . . .                                                                        | 46    |
-|                                                                                | . Object 2032 h : Windows . . . . . . . . . . . . . . .                                            |       |
-| 7.1.15 7.1.16                                                                  | Object 2037 h : Ramp . . . . . . . . . . . . .                                                     | 47 47 |
-|                                                                                | Object 203C h : Homing . . . . . . . .                                                             |       |
-| 7.1.17 7.1.18                                                                  | . . . . . . Object 2041 h : Filter target torque . . . . . . . Object 2046 : Filter Actual Torque  | 48 49 |
-|                                                                                | h . . . . .                                                                                        |       |
-| 7.1.19 7.1.20                                                                  | . . Object 204B h : Filter Target Velocity . . . . . . Object 2050 : Filter Actual Velocity .      | 50    |
-|                                                                                | h . . . . . Object 2055 : Filter Target Position                                                   | 50    |
-| 7.1.21 7.1.22                                                                  | h . . . . . . Brake . . .                                                                          | 51    |
-| 7.1.23                                                                         | Object 205A h : Mechanical . . . . . Object 205F : Brake Chopper .                                 | 52    |
-| 7.1.24                                                                         | h . . . . . . . .                                                                                  | 53 54 |
-| 7.1.25                                                                         | . Object 2064 h : Reference Switch . . . . . . . . Object 2069 : Monitoring . . . .                |       |
-| 7.1.26                                                                         | h . . . . . . . .                                                                                  | 55    |
-| 7.1.27                                                                         | Object 206B h : Lower Velocity PI . . . . . . . . Object 206C : Linear Drive Settings . . . . . .  | 55 56 |
-|                                                                                | h . . . . . . . .                                                                                  | 56    |
-| 7.1.28 7.1.29                                                                  | Object 206D h : Driver Status . . Object 206E : Controller                                         |       |
-| 7.1.30                                                                         | . h Initialize . . . . . . . Object 207D : Switch                                                  | 57 57 |
-| 7.1.31                                                                         | h Parameters . . . . . . . Object 2082 : Home Offset Display . . . . . .                           | 57    |
-| 7.1.32                                                                         | h . . . . . .                                                                                      |       |
-|                                                                                | Object 2702 h : Device Digital Inputs Inputs                                                       | 58    |
-| 7.1.33                                                                         | Object 270E h : Device Analog . . . . . .                                                          | 58    |
-| 8 Pro/uniFB01le Speci/uniFB01c Area 8.1 Detailed Object Speci/uniFB01cations . | 8 Pro/uniFB01le Speci/uniFB01c Area 8.1 Detailed Object Speci/uniFB01cations .                     | 60    |
-| . .                                                                            | . . . .                                                                                            | 60    |
-| 8.1.1                                                                          | . . . . . . Object 605A h : Quick Stop Option Code . . . Object 605B : Shutdown Option Code        | 60 61 |
-| 8.1.2                                                                          | . h .                                                                                              | 61    |
-| 8.1.3                                                                          | . . . Object 605C h : Disable Operation Option Code Object 605D : Halt Option Code . . . . . . . . |       |
-| 8.1.4                                                                          | h                                                                                                  | 62    |
-| 8.1.5                                                                          | Object 605E h : Fault Reaction Option Code . . . . .                                               | 62    |
-| 8.1.6 8.1.7                                                                    | Object 6060 h : Modes of Operation . . .                                                           | 63 64 |
-|                                                                                | Object 6061 h : Modes of Operation Display . . . . . . . . . .                                     |       |
-| 8.1.8                                                                          | Object 60FD h : Digital Inputs . .                                                                 | 65 65 |
-| 8.1.9                                                                          | Object 6502 h : Supported Drive Modes . . . . . . .                                                |       |
-|                                                                                | . . . . .                                                                                          | 66    |
-| 8.1.10                                                                         | Object 67FF h : Single Device Type                                                                 |       |
-| Pro/uniFB01le Position Mode 9.1                                                | Pro/uniFB01le Position Mode 9.1                                                                    | 68    |
-| Detailed Object Speci/uniFB01cations . Object 6040 : Controlword               | . . . . . . . . . . . .                                                                            |       |
-| 9.1.1                                                                          | . . . . . . . . . . .                                                                              | 68 69 |
-| 9.1.2                                                                          | h Object 6041 h : Statusword . . . . . .                                                           | 70    |
-| 9.1.3                                                                          | . . . . . . Object 6062 h : Position Demand Value . . . .                                          | 71 72 |
-| 9.1.4                                                                          | Object 6063 : Position Actual Internal Value .                                                     |       |
+|  | . . . . . . . . . . |  |
+| - | - | - |
+| 7.1.1 | Object 2000 h : Motor Settings | 32 |
+| 7.1.2 | Object 2003 h : Drive Settings . . . . . . . . . . | 33 34 |
+| 7.1.3 | Object 2005 h : ADC Settings . . . . . . . . |  |
+| 7.1.4 | . . . Object 200A h : Open Loop Settings . . . . . . . | 35 |
+| 7.1.5 | Object 200F h : Digital Hall Settings . . . . . | 35 |
+| 7.1.6 | . . Object 2014 h : ABN Encoder Settings . . . . Object 2015 : ABN Encoder 2 Settings | 37 |
+| 7.1.7 | . h . . . . Object 2019 : Absolute Encoder | 39 40 |
+| 7.1.8 | h Settings . . . . . . . . . |  |
+| 7.1.9 | Object 201E h : Torque Mode . . . . Mode | 42 |
+| 7.1.10 | Object 2023 h : Velocity . . . . . . . . . . Mode | 42 43 |
+| 7.1.11 7.1.12 | Object 2028 h : Position . . . . . . . . . . Object 202B : Gearbox . . |  |
+|  | h . . . . . . . . . . . Object 202D : IIT . . . | 44 45 |
+| 7.1.13 7.1.14 | h . . . . . . . . . . . . . | 46 |
+|  | . Object 2032 h : Windows . . . . . . . . . . . . . . . |  |
+| 7.1.15 7.1.16 | Object 2037 h : Ramp . . . . . . . . . . . . . | 47 47 |
+|  | Object 203C h : Homing . . . . . . . . |  |
+| 7.1.17 7.1.18 | . . . . . . Object 2041 h : Filter target torque . . . . . . . Object 2046 : Filter Actual Torque | 48 49 |
+|  | h . . . . . |  |
+| 7.1.19 7.1.20 | . . Object 204B h : Filter Target Velocity . . . . . . Object 2050 : Filter Actual Velocity . | 50 |
+|  | h . . . . . Object 2055 : Filter Target Position | 50 |
+| 7.1.21 7.1.22 | h . . . . . . Brake . . . | 51 |
+| 7.1.23 | Object 205A h : Mechanical . . . . . Object 205F : Brake Chopper . | 52 |
+| 7.1.24 | h . . . . . . . . | 53 54 |
+| 7.1.25 | . Object 2064 h : Reference Switch . . . . . . . . Object 2069 : Monitoring . . . . |  |
+| 7.1.26 | h . . . . . . . . | 55 |
+| 7.1.27 | Object 206B h : Lower Velocity PI . . . . . . . . Object 206C : Linear Drive Settings . . . . . . | 55 56 |
+|  | h . . . . . . . . | 56 |
+| 7.1.28 7.1.29 | Object 206D h : Driver Status . . Object 206E : Controller |  |
+| 7.1.30 | . h Initialize . . . . . . . Object 207D : Switch | 57 57 |
+| 7.1.31 | h Parameters . . . . . . . Object 2082 : Home Offset Display . . . . . . | 57 |
+| 7.1.32 | h . . . . . . |  |
+|  | Object 2702 h : Device Digital Inputs Inputs | 58 |
+| 7.1.33 | Object 270E h : Device Analog . . . . . . | 58 |
+| 8 Pro/uniFB01le Speci/uniFB01c Area 8.1 Detailed Object Speci/uniFB01cations . | 8 Pro/uniFB01le Speci/uniFB01c Area 8.1 Detailed Object Speci/uniFB01cations . | 60 |
+| . . | . . . . | 60 |
+| 8.1.1 | . . . . . . Object 605A h : Quick Stop Option Code . . . Object 605B : Shutdown Option Code | 60 61 |
+| 8.1.2 | . h . | 61 |
+| 8.1.3 | . . . Object 605C h : Disable Operation Option Code Object 605D : Halt Option Code . . . . . . . . |  |
+| 8.1.4 | h | 62 |
+| 8.1.5 | Object 605E h : Fault Reaction Option Code . . . . . | 62 |
+| 8.1.6 8.1.7 | Object 6060 h : Modes of Operation . . . | 63 64 |
+|  | Object 6061 h : Modes of Operation Display . . . . . . . . . . |  |
+| 8.1.8 | Object 60FD h : Digital Inputs . . | 65 65 |
+| 8.1.9 | Object 6502 h : Supported Drive Modes . . . . . . . |  |
+|  | . . . . . | 66 |
+| 8.1.10 | Object 67FF h : Single Device Type |  |
+| Pro/uniFB01le Position Mode 9.1 | Pro/uniFB01le Position Mode 9.1 | 68 |
+| Detailed Object Speci/uniFB01cations . Object 6040 : Controlword | . . . . . . . . . . . . |  |
+| 9.1.1 | . . . . . . . . . . . | 68 69 |
+| 9.1.2 | h Object 6041 h : Statusword . . . . . . | 70 |
+| 9.1.3 | . . . . . . Object 6062 h : Position Demand Value . . . . | 71 72 |
+| 9.1.4 | Object 6063 : Position Actual Internal Value . |  |
 
 <!-- image -->
 
@@ -310,54 +310,54 @@ h
 
 72
 
-| 9.1.6                                                                                                                                                 | Object 6067 : Position Window                                                                                                                                    | . . . .                                                                                                                                               | 73         |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
-| 9.1.7                                                                                                                                                 |                                                                                                                                                                  | . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                             |            |
-|                                                                                                                                                       | Object 6068                                                                                                                                                      | h . . . . h : Position Window Time . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                            | 73 74      |
-|                                                                                                                                                       | 9.1.8                                                                                                                                                            | Object 606C h : Velocity Actual Value . . . . . . . . . . . . . . . . . . . . . . Object . . .                                                        | .          |
-|                                                                                                                                                       | 9.1.9 9.1.10                                                                                                                                                     | 607A h : Target Position . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                        | . 74       |
-| 9.1.11                                                                                                                                                |                                                                                                                                                                  | . Object 607D h : Software Position Limit . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                   | . 75       |
-|                                                                                                                                                       | Object 6081 h :                                                                                                                                                  | Pro/uniFB01le Velocity . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                      | . 75       |
-| 9.1.12 9.1.13                                                                                                                                         |                                                                                                                                                                  | Object 6083 h : Pro/uniFB01le Acceleration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Object 6084 : Pro/uniFB01le Deceleration         | . 76 76    |
-| 9.1.14                                                                                                                                                |                                                                                                                                                                  | h . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                           | .          |
-|                                                                                                                                                       | How to                                                                                                                                                           | Object 6085 h : Quick Stop Deceleration . . . . . . . . . . . . . . . . . . . Move a Motor in pp Mode . . .                                           | . 76       |
-| 9.2                                                                                                                                                   | . . . . . . . . . . . . . . . . . .                                                                                                                              | . . . . . . . . . . . . . . . . . . .                                                                                                                 | . 77       |
-| 10 Pro/uniFB01le Velocity Mode 10.0.1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                             | 10 Pro/uniFB01le Velocity Mode 10.0.1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                        | 10 Pro/uniFB01le Velocity Mode 10.0.1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                             | 78         |
-|                                                                                                                                                       |                                                                                                                                                                  | Object 6040 h : Controlword .                                                                                                                         | 78 79      |
-|                                                                                                                                                       | 10.0.2                                                                                                                                                           | Object 6041 h : Statusword . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                    | .          |
-|                                                                                                                                                       | 10.0.3                                                                                                                                                           | . . . . . Object 6062 h : Position Demand Value . . . . . . . . . . . . . . . . . . . . . . . .                                                       | . 81       |
-|                                                                                                                                                       | 10.0.4                                                                                                                                                           | . . Object 6063 h : Position Actual Internal Value . . . . . . . . . . . . . . . . . . . . . . Object 6064 : Position Actual Value . . .              | . 81       |
-|                                                                                                                                                       | 10.0.5                                                                                                                                                           | . h . . . . . . . . . . . . . . . . . . . . . . .                                                                                                     | . 82 82    |
-|                                                                                                                                                       | 10.0.6 10.0.7                                                                                                                                                    | . . Object 606C h : Velocity Actual Value . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                           | . 82       |
-|                                                                                                                                                       |                                                                                                                                                                  | Object 607D h : Software Position Limit . . . . . . . . . . . . . . . . . . . . . .                                                                   | .          |
-|                                                                                                                                                       | 10.0.8                                                                                                                                                           | Object 6083 h : Pro/uniFB01le Acceleration . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6085 : Quick Stop Deceleration .                   | . 83       |
-|                                                                                                                                                       | 10.0.9 10.0.10                                                                                                                                                   | Object h . . . . Object 60FF : Target Velocity . . . . . . .                                                                                          | . 83 84    |
-|                                                                                                                                                       | . . . . . . . . . . . . . . . . . . . . . h . . . . . . . . . . . . . . . . . . . . .                                                                            | . . . . . . . . . . . . . . . . . . . . . h . . . . . . . . . . . . . . . . . . . . .                                                                 |            |
-| . . . . . 10.1 How to Move a Motor in pv Mode . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Mode                                | . . . . . 10.1 How to Move a Motor in pv Mode . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Mode                                           | . . . . . 10.1 How to Move a Motor in pv Mode . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Mode                                | 84         |
-| 11 Homing 11.1 Homing                                                                                                                                 | . . . . . . . .                                                                                                                                                  | . . . . . . . . .                                                                                                                                     | 86 . 87 87 |
-|                                                                                                                                                       | 11.1.1                                                                                                                                                           | Methods . . . . . . . . . . . . . . . . . . . . . . . . . . Homing Method 17: Homing on Negative Limit Switch . . . . . . . . . . . . . . .           | . 87       |
-|                                                                                                                                                       | 11.1.2                                                                                                                                                           | . . Homing Method 18: Homing on Positive Limit Switch . . . . . . . . . . . . . . . . . Homing Method 19: Homing on Positive Home Switch . .          | .          |
-|                                                                                                                                                       | 11.1.3 11.1.4                                                                                                                                                    | . . . . . . . . . . . . . . .                                                                                                                         | . 88 88    |
-|                                                                                                                                                       | 11.1.5                                                                                                                                                           | Homing Method 21: Homing on Negative Home Switch . . . . . . . . . . . . . . . . Homing Method 35: Current Position as Home Position                  | .          |
-| 11.2                                                                                                                                                  | Detailed                                                                                                                                                         | . . . . Object Speci/uniFB01cations . . . . . . . . . . . . . . . . . . . .                                                                           | . 89 90    |
-| 11.2.1                                                                                                                                                | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                  | . . . .                                                                                                                                               | .          |
-|                                                                                                                                                       |                                                                                                                                                                  | Object 6040 h : Controlword . . . . . . . . . . . . . . . . . . . . . . . . Object 6041 : Statusword .                                                | . 90       |
-|                                                                                                                                                       | 11.2.2 11.2.3                                                                                                                                                    | h . . . . . . . . . . . . . . . . . . . . . . . . . Object                                                                                            | . 91 92    |
-| 11.2.4                                                                                                                                                |                                                                                                                                                                  | . . . . . . . . 606C h : Velocity Actual Value . . . . . . . . . . . . . . . . . . . . . . . . . . . . Home Offset . . . . . . . .                    | . 93       |
-|                                                                                                                                                       | Object 607C h : Object 6098 :                                                                                                                                    | . . . . . . . . . . . . . . . . . . . . . . . . . Homing Method . . . . . . . . . . . . . . . . . . . . . . . . . . . .                               | . . 94     |
-| 11.2.5 11.2.6                                                                                                                                         |                                                                                                                                                                  | h . . . Object 6099 : Homing Speeds . . . . . . . . . . . . . . . . .                                                                                 | . 94       |
-|                                                                                                                                                       |                                                                                                                                                                  | h . . . . . . . . . . . . . .                                                                                                                         | . 94       |
-| 11.2.7 11.3                                                                                                                                           | . . . . . . . . . . . . . . Object 609A h : Homing Acceleration . . . . . . . . . . . . . . How to Start a Homing in hm Mode . . . . . . . . . . . . . . . . . . | . . . . . . . . . . . . . .                                                                                                                           | . 95       |
-| 12 Cyclic Synchronous Position Mode 12.1 Detailed Object Speci/uniFB01cations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 12 Cyclic Synchronous Position Mode 12.1 Detailed Object Speci/uniFB01cations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            | 12 Cyclic Synchronous Position Mode 12.1 Detailed Object Speci/uniFB01cations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 96 96      |
-| 12.1.1                                                                                                                                                |                                                                                                                                                                  | Object 6040 h : Controlword . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                         | . 96       |
-|                                                                                                                                                       | 12.1.2                                                                                                                                                           | Object 6041 h : Statusword . . . . . . . . . . . . . . . . . . . . . . . . . . . . Object 6062 : Position                                             | . 97 99    |
-|                                                                                                                                                       | 12.1.3                                                                                                                                                           | . . . . . . h Demand Value . . . . . . . . . . . . . . . . . . . . . . . Object 6063 : Position Actual                                                | .          |
-|                                                                                                                                                       | 12.1.4                                                                                                                                                           | . . . h Internal Value . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                        | . 99       |
-|                                                                                                                                                       | 12.1.5 12.1.6                                                                                                                                                    | Object 6064 h : Position Actual Value . . . . . . . . . . . . . . . . . . . . . . . Value . . . . . . . . . . . . . . . . . . . . . . . . . . . .     | . 99 .100  |
-|                                                                                                                                                       | 12.1.7                                                                                                                                                           | Object 606C h : Velocity Actual Object 607A h : Target Position . . . . . . . . . . . . . . . . . . . . . . . . . . .                                 | .100       |
-|                                                                                                                                                       | 12.1.8                                                                                                                                                           | . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                     | . 101      |
-|                                                                                                                                                       |                                                                                                                                                                  | . . . . Object 607D h : Software Position Limit . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                               |            |
-|                                                                                                                                                       | 12.1.9 12.1.10                                                                                                                                                   | Object 60B0 h : Position Offset . . . . . Object 60C2 : Interpolation Time Period . . . . . . . . . . . . . . . . . . . . . . . . .                   | . 101 .102 |
+| 9.1.6 | Object 6067 : Position Window | . . . . | 73 |
+| - | - | - | - |
+| 9.1.7 |  | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |
+|  | Object 6068 | h . . . . h : Position Window Time . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 73 74 |
+|  | 9.1.8 | Object 606C h : Velocity Actual Value . . . . . . . . . . . . . . . . . . . . . . Object . . . | . |
+|  | 9.1.9 9.1.10 | 607A h : Target Position . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 74 |
+| 9.1.11 |  | . Object 607D h : Software Position Limit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 75 |
+|  | Object 6081 h : | Pro/uniFB01le Velocity . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 75 |
+| 9.1.12 9.1.13 |  | Object 6083 h : Pro/uniFB01le Acceleration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Object 6084 : Pro/uniFB01le Deceleration | . 76 76 |
+| 9.1.14 |  | h . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . |
+|  | How to | Object 6085 h : Quick Stop Deceleration . . . . . . . . . . . . . . . . . . . Move a Motor in pp Mode . . . | . 76 |
+| 9.2 | . . . . . . . . . . . . . . . . . . | . . . . . . . . . . . . . . . . . . . | . 77 |
+| 10 Pro/uniFB01le Velocity Mode 10.0.1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 10 Pro/uniFB01le Velocity Mode 10.0.1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 10 Pro/uniFB01le Velocity Mode 10.0.1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 78 |
+|  |  | Object 6040 h : Controlword . | 78 79 |
+|  | 10.0.2 | Object 6041 h : Statusword . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . |
+|  | 10.0.3 | . . . . . Object 6062 h : Position Demand Value . . . . . . . . . . . . . . . . . . . . . . . . | . 81 |
+|  | 10.0.4 | . . Object 6063 h : Position Actual Internal Value . . . . . . . . . . . . . . . . . . . . . . Object 6064 : Position Actual Value . . . | . 81 |
+|  | 10.0.5 | . h . . . . . . . . . . . . . . . . . . . . . . . | . 82 82 |
+|  | 10.0.6 10.0.7 | . . Object 606C h : Velocity Actual Value . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 82 |
+|  |  | Object 607D h : Software Position Limit . . . . . . . . . . . . . . . . . . . . . . | . |
+|  | 10.0.8 | Object 6083 h : Pro/uniFB01le Acceleration . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6085 : Quick Stop Deceleration . | . 83 |
+|  | 10.0.9 10.0.10 | Object h . . . . Object 60FF : Target Velocity . . . . . . . | . 83 84 |
+|  | . . . . . . . . . . . . . . . . . . . . . h . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . . . . . . . . . . . . . h . . . . . . . . . . . . . . . . . . . . . |  |
+| . . . . . 10.1 How to Move a Motor in pv Mode . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Mode | . . . . . 10.1 How to Move a Motor in pv Mode . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Mode | . . . . . 10.1 How to Move a Motor in pv Mode . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Mode | 84 |
+| 11 Homing 11.1 Homing | . . . . . . . . | . . . . . . . . . | 86 . 87 87 |
+|  | 11.1.1 | Methods . . . . . . . . . . . . . . . . . . . . . . . . . . Homing Method 17: Homing on Negative Limit Switch . . . . . . . . . . . . . . . | . 87 |
+|  | 11.1.2 | . . Homing Method 18: Homing on Positive Limit Switch . . . . . . . . . . . . . . . . . Homing Method 19: Homing on Positive Home Switch . . | . |
+|  | 11.1.3 11.1.4 | . . . . . . . . . . . . . . . | . 88 88 |
+|  | 11.1.5 | Homing Method 21: Homing on Negative Home Switch . . . . . . . . . . . . . . . . Homing Method 35: Current Position as Home Position | . |
+| 11.2 | Detailed | . . . . Object Speci/uniFB01cations . . . . . . . . . . . . . . . . . . . . | . 89 90 |
+| 11.2.1 | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . . | . |
+|  |  | Object 6040 h : Controlword . . . . . . . . . . . . . . . . . . . . . . . . Object 6041 : Statusword . | . 90 |
+|  | 11.2.2 11.2.3 | h . . . . . . . . . . . . . . . . . . . . . . . . . Object | . 91 92 |
+| 11.2.4 |  | . . . . . . . . 606C h : Velocity Actual Value . . . . . . . . . . . . . . . . . . . . . . . . . . . . Home Offset . . . . . . . . | . 93 |
+|  | Object 607C h : Object 6098 : | . . . . . . . . . . . . . . . . . . . . . . . . . Homing Method . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 94 |
+| 11.2.5 11.2.6 |  | h . . . Object 6099 : Homing Speeds . . . . . . . . . . . . . . . . . | . 94 |
+|  |  | h . . . . . . . . . . . . . . | . 94 |
+| 11.2.7 11.3 | . . . . . . . . . . . . . . Object 609A h : Homing Acceleration . . . . . . . . . . . . . . How to Start a Homing in hm Mode . . . . . . . . . . . . . . . . . . | . . . . . . . . . . . . . . | . 95 |
+| 12 Cyclic Synchronous Position Mode 12.1 Detailed Object Speci/uniFB01cations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 12 Cyclic Synchronous Position Mode 12.1 Detailed Object Speci/uniFB01cations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 12 Cyclic Synchronous Position Mode 12.1 Detailed Object Speci/uniFB01cations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 96 96 |
+| 12.1.1 |  | Object 6040 h : Controlword . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 96 |
+|  | 12.1.2 | Object 6041 h : Statusword . . . . . . . . . . . . . . . . . . . . . . . . . . . . Object 6062 : Position | . 97 99 |
+|  | 12.1.3 | . . . . . . h Demand Value . . . . . . . . . . . . . . . . . . . . . . . Object 6063 : Position Actual | . |
+|  | 12.1.4 | . . . h Internal Value . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 99 |
+|  | 12.1.5 12.1.6 | Object 6064 h : Position Actual Value . . . . . . . . . . . . . . . . . . . . . . . Value . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 99 .100 |
+|  | 12.1.7 | Object 606C h : Velocity Actual Object 607A h : Target Position . . . . . . . . . . . . . . . . . . . . . . . . . . . | .100 |
+|  | 12.1.8 | . . . . . . . . . . . . . . . . . . . . . . . . . | . 101 |
+|  |  | . . . . Object 607D h : Software Position Limit . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |
+|  | 12.1.9 12.1.10 | Object 60B0 h : Position Offset . . . . . Object 60C2 : Interpolation Time Period . . . . . . . . . . . . . . . . . . . . . . . . . | . 101 .102 |
 
 <!-- image -->
 
@@ -365,47 +365,47 @@ h
 
 103
 
-| . .                                                                                | . .                                                                                                         |             |
-|------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|-------------|
-| 13.1 Detailed Object Speci/uniFB01cations . . . 13.1.1 Object 6040 : Controlword . | . . . . . . .                                                                                               | .103 .103   |
-|                                                                                    | h . . . . . . . . .                                                                                         |             |
-| 13.1.2                                                                             | Object 6041 h : Statusword . . . . . . . Object 606C : Velocity                                             | . 104 .106  |
-| 13.1.3                                                                             | . . . . h Actual Value . . . . . Velocity . . .                                                             |             |
-| 13.1.4 13.1.5                                                                      | Object 60FF h : Target . . . . Object 607D : Software                                                       | .106 . 107  |
-| 13.1.6                                                                             | . . h Position Limit . . . Object 60B1 : Velocity Offset . . . . .                                          | 107         |
-| 13.1.7                                                                             | h . . .                                                                                                     | .           |
-|                                                                                    | . Object 60C2 h : Interpolation Time Period . .                                                             | .108        |
-| 14 Cyclic Synchronous Torque Mode 14.1                                             | 14 Cyclic Synchronous Torque Mode 14.1                                                                      | 109 .109    |
-| Detailed Object Speci/uniFB01cations 14.1.1 Object 6040 :                          | . . . . . . . . . . .                                                                                       |             |
-|                                                                                    | . h Controlword . . . . . . . . . . Statusword                                                              | .109 .110   |
-| 14.1.2 14.1.3                                                                      | Object 6041 h : . .                                                                                         |             |
-|                                                                                    | . . . . . . . . . Object 6062 h : Position Demand Value .                                                   | . 111       |
-| 14.1.4 14.1.5                                                                      | . . Object 6063 h : Position Actual Internal Value . .                                                      | .112 .112   |
-|                                                                                    | Object 6064 h : Position Actual Value . . . . . . . . . .                                                   |             |
-| 14.1.6                                                                             | Object 6071 h : Target Torque . .                                                                           | .113 .113   |
-| 14.1.7                                                                             | Object 6077 h : Torque Actual Value . . .                                                                   | .113        |
-| 14.1.8                                                                             | . . Object 607D h : Software Position Limit . . . Object 60B2 : Torque Offset . . . . . . .                 |             |
-| 14.1.9                                                                             | h . .                                                                                                       | . 114 . 114 |
-| 14.1.10                                                                            | Object 60C2 h : Interpolation Time Period . .                                                               |             |
-| 15 Emergency Messages (EMCY)                                                       | 15 Emergency Messages (EMCY)                                                                                | 116         |
-| 16 SDO Abort Codes                                                                 | 16 SDO Abort Codes                                                                                          | 117         |
-| 17 Firmware Update 17.1 Over RS232 . . . . . .                                     | 17 Firmware Update 17.1 Over RS232 . . . . . .                                                              | 119 .119    |
-| 17.2                                                                               | . . . . . . . . . . . . . . . . . Over FoE . .                                                              |             |
-|                                                                                    | . . . . Updating                                                                                            | .119        |
-| 17.3                                                                               | . . . . . . . . . . . . . . . . . . . the SII EEPROM Using TwinCAT 3 . . . .                                | .119        |
-| 18 Figures Index                                                                   | 18 Figures Index                                                                                            | 122         |
-| 19 Tables Index                                                                    | 19 Tables Index                                                                                             | 123         |
-| 20 Supplemental Directives 20.1 Producer Information                               | 20 Supplemental Directives 20.1 Producer Information                                                        | 124 . 124   |
-|                                                                                    | . . . . . . . . . . . . . . . . . Copyright . . . . . .                                                     |             |
-| 20.2                                                                               | . . . . . . .                                                                                               | 124 124     |
-| 20.3                                                                               | . . . . . . . . . . . Trademark Designations and Symbols . . . . . . . User . . . . . . . . . . . . . . . . | . . . 124   |
-| 20.4 20.5                                                                          | Target . . . . . . . Disclaimer:                                                                            | . 124       |
-|                                                                                    | Life Support Systems . . . . . . . . . . . . . .                                                            | 124         |
-| 20.6                                                                               | Disclaimer: Intended Use . . . . . . . . . . .                                                              | . .125      |
-| 20.7                                                                               | Collateral Documents and Tools . . . . . . . . . . .                                                        |             |
-| 21 Revision History                                                                | 21 Revision History                                                                                         | 126         |
-| 21.1                                                                               | Firmware Revision . . . . . . . . . . . . . . . . . . . Document Revision                                   | .126 .126   |
-| 21.2                                                                               | . . . . . . . . . . . . . . . . . .                                                                         |             |
+| . . | . . |  |
+| - | - | - |
+| 13.1 Detailed Object Speci/uniFB01cations . . . 13.1.1 Object 6040 : Controlword . | . . . . . . . | .103 .103 |
+|  | h . . . . . . . . . |  |
+| 13.1.2 | Object 6041 h : Statusword . . . . . . . Object 606C : Velocity | . 104 .106 |
+| 13.1.3 | . . . . h Actual Value . . . . . Velocity . . . |  |
+| 13.1.4 13.1.5 | Object 60FF h : Target . . . . Object 607D : Software | .106 . 107 |
+| 13.1.6 | . . h Position Limit . . . Object 60B1 : Velocity Offset . . . . . | 107 |
+| 13.1.7 | h . . . | . |
+|  | . Object 60C2 h : Interpolation Time Period . . | .108 |
+| 14 Cyclic Synchronous Torque Mode 14.1 | 14 Cyclic Synchronous Torque Mode 14.1 | 109 .109 |
+| Detailed Object Speci/uniFB01cations 14.1.1 Object 6040 : | . . . . . . . . . . . |  |
+|  | . h Controlword . . . . . . . . . . Statusword | .109 .110 |
+| 14.1.2 14.1.3 | Object 6041 h : . . |  |
+|  | . . . . . . . . . Object 6062 h : Position Demand Value . | . 111 |
+| 14.1.4 14.1.5 | . . Object 6063 h : Position Actual Internal Value . . | .112 .112 |
+|  | Object 6064 h : Position Actual Value . . . . . . . . . . |  |
+| 14.1.6 | Object 6071 h : Target Torque . . | .113 .113 |
+| 14.1.7 | Object 6077 h : Torque Actual Value . . . | .113 |
+| 14.1.8 | . . Object 607D h : Software Position Limit . . . Object 60B2 : Torque Offset . . . . . . . |  |
+| 14.1.9 | h . . | . 114 . 114 |
+| 14.1.10 | Object 60C2 h : Interpolation Time Period . . |  |
+| 15 Emergency Messages (EMCY) | 15 Emergency Messages (EMCY) | 116 |
+| 16 SDO Abort Codes | 16 SDO Abort Codes | 117 |
+| 17 Firmware Update 17.1 Over RS232 . . . . . . | 17 Firmware Update 17.1 Over RS232 . . . . . . | 119 .119 |
+| 17.2 | . . . . . . . . . . . . . . . . . Over FoE . . |  |
+|  | . . . . Updating | .119 |
+| 17.3 | . . . . . . . . . . . . . . . . . . . the SII EEPROM Using TwinCAT 3 . . . . | .119 |
+| 18 Figures Index | 18 Figures Index | 122 |
+| 19 Tables Index | 19 Tables Index | 123 |
+| 20 Supplemental Directives 20.1 Producer Information | 20 Supplemental Directives 20.1 Producer Information | 124 . 124 |
+|  | . . . . . . . . . . . . . . . . . Copyright . . . . . . |  |
+| 20.2 | . . . . . . . | 124 124 |
+| 20.3 | . . . . . . . . . . . Trademark Designations and Symbols . . . . . . . User . . . . . . . . . . . . . . . . | . . . 124 |
+| 20.4 20.5 | Target . . . . . . . Disclaimer: | . 124 |
+|  | Life Support Systems . . . . . . . . . . . . . . | 124 |
+| 20.6 | Disclaimer: Intended Use . . . . . . . . . . . | . .125 |
+| 20.7 | Collateral Documents and Tools . . . . . . . . . . . |  |
+| 21 Revision History | 21 Revision History | 126 |
+| 21.1 | Firmware Revision . . . . . . . . . . . . . . . . . . . Document Revision | .126 .126 |
+| 21.2 | . . . . . . . . . . . . . . . . . . |  |
 
 <!-- image -->
 
@@ -462,30 +462,30 @@ Abbreviations
 
 Table 1: Abbreviations Used in this Manual
 
-| CAN   | Controller area network      |
-|-------|------------------------------|
-| CoE   | CANopen over EtherCAT        |
-| CHGND | Chassis Ground/Earth ground  |
-| COB   | Communication object         |
-| FoE   | File transfer over EtherCAT  |
-| FSA   | Finite state automaton       |
-| FSM   | Finite state machine         |
-| NMT   | Network management           |
-| ID    | Identi/uniFB01er             |
-| LSB   | Least signi/uniFB01cant bit  |
-| MSB   | Most signi/uniFB01cant bit   |
-| PDO   | Process data object          |
-| PDS   | Power drive system           |
-| RPDO  | Receive process data object  |
-| SDO   | Service data object          |
-| TPDO  | Transmit process data object |
-| EMCY  | Emergency object             |
-| rw    | Read and write               |
-| ro    | Read only                    |
-| hm    | Homing mode                  |
-| pp    | Pro/uniFB01le position mode  |
-| pv    | Pro/uniFB01le velocity mode  |
-| vm    | Velocity mode                |
+| CAN | Controller area network |
+| - | - |
+| CoE | CANopen over EtherCAT |
+| CHGND | Chassis Ground/Earth ground |
+| COB | Communication object |
+| FoE | File transfer over EtherCAT |
+| FSA | Finite state automaton |
+| FSM | Finite state machine |
+| NMT | Network management |
+| ID | Identi/uniFB01er |
+| LSB | Least signi/uniFB01cant bit |
+| MSB | Most signi/uniFB01cant bit |
+| PDO | Process data object |
+| PDS | Power drive system |
+| RPDO | Receive process data object |
+| SDO | Service data object |
+| TPDO | Transmit process data object |
+| EMCY | Emergency object |
+| rw | Read and write |
+| ro | Read only |
+| hm | Homing mode |
+| pp | Pro/uniFB01le position mode |
+| pv | Pro/uniFB01le velocity mode |
+| vm | Velocity mode |
 
 The software running on the microprocessor consists of two parts, a bootloader and the CoE /uniFB01rmware itself. Whereas the boot loader is installed during production and testing at TRINAMIC and remains untouched throughout the whole lifetime, the CoE /uniFB01rmware can easily be updated. The new /uniFB01rmware can either be loaded into the module through /uniFB01le transfer over EtherCAT (FoE) or through the /uniFB01rmware update function of the TMCL-IDE, using the RS-232 interface of the module.
 
@@ -521,14 +521,14 @@ Current Regulation Parameters
 
 Table 2: Current Regulation Parameters
 
-| Parameter   | Description                                                       |
-|-------------|-------------------------------------------------------------------|
-| I ACTUAL    | Actual current (object 6077 h )                                   |
-| I TARGET    | Target current (object 6071 h )                                   |
-| I Max       | Max. target current (object 2003 h , sub-object Maximum current ) |
-| e SUM       | Error sum for integral calculation                                |
-| P PARAM     | Current P parameter (object 201E h , sub-object P )               |
-| I PARAM     | Current I parameter (object 201E h , sub-object I )               |
+| Parameter | Description |
+| - | - |
+| I ACTUAL | Actual current (object 6077 h ) |
+| I TARGET | Target current (object 6071 h ) |
+| I Max | Max. target current (object 2003 h , sub-object Maximum current ) |
+| e SUM | Error sum for integral calculation |
+| P PARAM | Current P parameter (object 201E h , sub-object P ) |
+| I PARAM | Current I parameter (object 201E h , sub-object I ) |
 
 ## 2.2.1.1 Parametrizing the Current Regulator Set
 
@@ -558,15 +558,15 @@ Velocity Regulation Parameters
 
 Table 3: Velocity Regulation Parameters
 
-| Parameter   | Description                                                       |
-|-------------|-------------------------------------------------------------------|
-| V ACTUAL    | Actual motor velocity (object 606C h )                            |
-| V RAMPGEN   | Target velocity of ramp generator (object 60FF h )                |
-| V Max       | Max. target velocity (object 607F h )                             |
-| e SUM       | Error sum for integral calculation                                |
-| P PARAM     | Velocity P parameter (object 2023 h , sub-object P )              |
-| I PARAM     | Velocity I parameter (object 2023 h , sub-object I )              |
-| I Max       | Max. target current (object 2003 h , sub-object Maximum current ) |
+| Parameter | Description |
+| - | - |
+| V ACTUAL | Actual motor velocity (object 606C h ) |
+| V RAMPGEN | Target velocity of ramp generator (object 60FF h ) |
+| V Max | Max. target velocity (object 607F h ) |
+| e SUM | Error sum for integral calculation |
+| P PARAM | Velocity P parameter (object 2023 h , sub-object P ) |
+| I PARAM | Velocity I parameter (object 2023 h , sub-object I ) |
+| I Max | Max. target current (object 2003 h , sub-object Maximum current ) |
 
 ## 2.3.1.1 Parametrizing the Velocity Regulator Set
 
@@ -601,13 +601,13 @@ Position Regulation Parameters
 
 Table 4: Position Regulation Parameters
 
-| Parameter   | Description                                          |
-|-------------|------------------------------------------------------|
-| n ACTUAL    | Actual motor position (object 6064 h )               |
-| n TARGET    | Target motor position (object 607A h )               |
-| P PARAM     | Position P parameter (object 2028 h , sub-object P ) |
-| V MAX       | Max. allowed velocity (object 607F h )               |
-| V TARGET    | New target velocity for the ramp generator           |
+| Parameter | Description |
+| - | - |
+| n ACTUAL | Actual motor position (object 6064 h ) |
+| n TARGET | Target motor position (object 607A h ) |
+| P PARAM | Position P parameter (object 2028 h , sub-object P ) |
+| V MAX | Max. allowed velocity (object 607F h ) |
+| V TARGET | New target velocity for the ramp generator |
 
 ## 2.5.1.1 Parametrizing the Position Regulation
 
@@ -796,12 +796,12 @@ Service Primitives
 
 Table 5: Service Primitives
 
-| Primitive          | De/uniFB01nition                                                                                                                                          |
-|--------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Request            | Issued by the application to the application layer to request a service.                                                                                  |
-| Indication         | Issued by the application layer to the application to report an internal event detected by the application layer or indicate that a service is requested. |
-| Response           | Issued by the application to the application layer to respond to a previous received indication.                                                          |
-| Con/uniFB01rmation | Issued by the application layer to the application to report the result of a previously issued request.                                                   |
+| Primitive | De/uniFB01nition |
+| - | - |
+| Request | Issued by the application to the application layer to request a service. |
+| Indication | Issued by the application layer to the application to report an internal event detected by the application layer or indicate that a service is requested. |
+| Response | Issued by the application to the application layer to respond to a previous received indication. |
+| Con/uniFB01rmation | Issued by the application layer to the application to report the result of a previously issued request. |
 
 A service type de/uniFB01nes the primitives exchanged between the application layer and the cooperating applications for a particular service of a service object. Uncon/uniFB01rmed and con/uniFB01rmed services are collectively called remote services.
 
@@ -809,12 +809,12 @@ A service type de/uniFB01nes the primitives exchanged between the application la
 
 Service Types
 
-| Type                       | De/uniFB01nition                                                                                                                                                                                                                                                                                                                                                                             |
-|----------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Local service              | Involves only the local service object. The application issues a request to its local service object that executes the requested service withoutcommu- nicating with peer service object(s).                                                                                                                                                                                                 |
-| Uncon/uniFB01rmed service  | Involves oneormorepeerservice objects. The application issues a request to its local service object. This request is transferred to the peer service object(s) that each passes it to their application as an indication. The result is not con/uniFB01rmed back.                                                                                                                            |
-| Con/uniFB01rmed service    | Can involve only one peer service object. The application issues a request to its local service object. This request is transferred to the peer service object that passes it to the other application as an indication. The other application issues a response that is transferred to the originating service object that passes it as a con/uniFB01rmation to the requesting application. |
-| Provider initiated service | Involves only the local service object. The service object (being the service provider) detects an event not solicited by a requested service. This event is then indicated to the application.                                                                                                                                                                                              |
+| Type | De/uniFB01nition |
+| - | - |
+| Local service | Involves only the local service object. The application issues a request to its local service object that executes the requested service withoutcommu- nicating with peer service object(s). |
+| Uncon/uniFB01rmed service | Involves oneormorepeerservice objects. The application issues a request to its local service object. This request is transferred to the peer service object(s) that each passes it to their application as an indication. The result is not con/uniFB01rmed back. |
+| Con/uniFB01rmed service | Can involve only one peer service object. The application issues a request to its local service object. This request is transferred to the peer service object that passes it to the other application as an indication. The other application issues a response that is transferred to the originating service object that passes it as a con/uniFB01rmation to the requesting application. |
+| Provider initiated service | Involves only the local service object. The service object (being the service provider) detects an event not solicited by a requested service. This event is then indicated to the application. |
 
 Table 6: Service Types
 
@@ -869,20 +869,20 @@ Object Dictionary
 
 Table 7: Object Dictionary
 
-| Index           | Object                                                  |
-|-----------------|---------------------------------------------------------|
-| 0000 h          | Not used.                                               |
-| 0001 h - 001F h | Static data types.                                      |
-| 0020 h - 003F h | Complex data types.                                     |
-| 0040 h - 005F h | Manufacturer speci/uniFB01c complex data types.         |
-| 0060 h - 007F h | Device pro/uniFB01le speci/uniFB01c static data types.  |
+| Index | Object |
+| - | - |
+| 0000 h | Not used. |
+| 0001 h - 001F h | Static data types. |
+| 0020 h - 003F h | Complex data types. |
+| 0040 h - 005F h | Manufacturer speci/uniFB01c complex data types. |
+| 0060 h - 007F h | Device pro/uniFB01le speci/uniFB01c static data types. |
 | 0080 h - 009F h | Device pro/uniFB01le speci/uniFB01c complex data types. |
-| 00A0 h - 0FFF h | Reserved for further use.                               |
-| 1000 h - 1FFF h | Communication pro/uniFB01le area.                       |
-| 2000 h - 5FFF h | Manufacturer speci/uniFB01c pro/uniFB01le area.         |
-| 6000 h - 9FFF h | Standardized device pro/uniFB01le area.                 |
-| A000 h - BFFF h | Standardized interface pro/uniFB01le area.              |
-| C000 h - FFFF h | Reserved for further use.                               |
+| 00A0 h - 0FFF h | Reserved for further use. |
+| 1000 h - 1FFF h | Communication pro/uniFB01le area. |
+| 2000 h - 5FFF h | Manufacturer speci/uniFB01c pro/uniFB01le area. |
+| 6000 h - 9FFF h | Standardized device pro/uniFB01le area. |
+| A000 h - BFFF h | Standardized interface pro/uniFB01le area. |
+| C000 h - FFFF h | Reserved for further use. |
 
 The communication pro/uniFB01le area at indices 1000 h through 1FFF h contains the communication speci/uniFB01c parameters for the CAN network. These entries are common to all devices.
 
@@ -906,17 +906,17 @@ Object Description
 
 Table 8: Object Description (1000h)
 
-| Index   | Name        | Object Type   | Data Type   |
-|---------|-------------|---------------|-------------|
-| 1000 h  | Device Type | Variable      | UNSIGNED32  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 1000 h | Device Type | Variable | UNSIGNED32 |
 
 Entry Description
 
 Table 9: Entry Description (1000h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   | Default Value   |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | ro       | no            | UNSIGNED32    | FFFC0192 h      |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | ro | no | UNSIGNED32 | FFFC0192 h |
 
 ## 6.1.2 Object 1001 h : Error Register
 
@@ -926,15 +926,15 @@ Object Description
 
 Table 10: Object Description (1001h)
 
-| Index   | Name           | Object Type   | Data Type   |
-|---------|----------------|---------------|-------------|
-| 1001 h  | Error register | Variable      | UNSIGNED8   |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 1001 h | Error register | Variable | UNSIGNED8 |
 
 Entry Description
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | ro       | no            | UNSIGNED8     |               0 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | ro | no | UNSIGNED8 | 0 |
 
 Table 11: Entry Description (1001h)
 
@@ -944,16 +944,16 @@ Error Register Bits
 
 Table 12: Error Register Bits
 
-|   Bit | De/uniFB01nition                    |
-|-------|-------------------------------------|
-|     0 | Generic error                       |
-|     1 | Current                             |
-|     2 | Voltage                             |
-|     3 | Temperature                         |
-|     4 | Communication error                 |
-|     5 | Device pro/uniFB01le speci/uniFB01c |
-|     6 | Reserved (always 0)                 |
-|     7 | Manufacturer speci/uniFB01c         |
+| Bit | De/uniFB01nition |
+| - | - |
+| 0 | Generic error |
+| 1 | Current |
+| 2 | Voltage |
+| 3 | Temperature |
+| 4 | Communication error |
+| 5 | Device pro/uniFB01le speci/uniFB01c |
+| 6 | Reserved (always 0) |
+| 7 | Manufacturer speci/uniFB01c |
 
 ## 6.1.3 Object 1008 h : Manufacturer Device Name
 
@@ -963,17 +963,17 @@ Object Description
 
 Table 13: Object Description (1008h)
 
-| Index   | Name                     | Object Type   | Data Type      |
-|---------|--------------------------|---------------|----------------|
-| 1008 h  | Manufacturer Device Name | Variable      | Visible String |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 1008 h | Manufacturer Device Name | Variable | Visible String |
 
 Entry Description
 
 Table 14: Entry Description (1008h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   | Default Value   |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | ro       | no            | -             | TMCM-1690       |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | ro | no | - | TMCM-1690 |
 
 ## 6.1.4 Object 1009 h : Manufacturer Hardware Version
 
@@ -981,9 +981,9 @@ This object contains the hardware version description.
 
 Object Description
 
-| Index   | Name                          | Object Type   | Data Type      |
-|---------|-------------------------------|---------------|----------------|
-| 1009 h  | Manufacturer Hardware Version | Variable      | Visible String |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 1009 h | Manufacturer Hardware Version | Variable | Visible String |
 
 Table 15: Object Description (1009h)
 
@@ -993,9 +993,9 @@ Entry Description
 
 Table 16: Entry Description (1009h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   | Default Value                    |
-|-------------|----------|---------------|---------------|----------------------------------|
-|           0 | ro       | no            | -             | Depends on device. Example: 1.00 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | ro | no | - | Depends on device. Example: 1.00 |
 
 ## 6.1.5 Object 100A h : Manufacturer Software Version
 
@@ -1005,17 +1005,17 @@ Object Description
 
 Table 17: Object Description (100Ah)
 
-| Index   | Name                          | Object Type   | Data Type      |
-|---------|-------------------------------|---------------|----------------|
-| 100A h  | Manufacturer Software Version | Variable      | Visible String |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 100A h | Manufacturer Software Version | Variable | Visible String |
 
 Entry Description
 
 Table 18: Entry Description (100Ah)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   | Default Value                    |
-|-------------|----------|---------------|---------------|----------------------------------|
-|           0 | ro       | no            | -             | Depends on device. Example: 1.00 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | ro | no | - | Depends on device. Example: 1.00 |
 
 ## 6.1.6 Object 1010 h : Store Parameters
 
@@ -1039,8 +1039,8 @@ Save Signature
 
 Table 19: Save Signature
 
-| e    | v    | a    | s    |
-|------|------|------|------|
+| e | v | a | s |
+| - | - | - | - |
 | 65 h | 76 h | 61 h | 73 h |
 
 On reception of the correct signature in the appropriate subindex, the device stores the parameter and then con/uniFB01rms the SDO transmission (initiate download response). If the storing failed, the device responds with an abort SDO transfer (abort code: 06060000 h ). If a wrong signature is written, the device refuses to store and responds with abort SDO transfer (abort code: 0800002x h ).
@@ -1051,22 +1051,22 @@ Object Description
 
 Table 20: Object Description (1010h)
 
-| Index   | Name             | Object Type   | Data Type   |
-|---------|------------------|---------------|-------------|
-| 1010 h  | Store Parameters | Array         | UNSIGNED32  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 1010 h | Store Parameters | Array | UNSIGNED32 |
 
 Entry Description
 
 Table 21: Entry Description (1010h)
 
-|   Sub-index | Description                          | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|--------------------------------------|----------|---------------|---------------|-----------------|
-|           0 | Highest supported sub-index          | ro       | no            | UNSIGNED8     |               5 |
-|           1 | Save all parameters                  | rw       | no            | UNSIGNED32    |               1 |
-|           2 | Save communication parameters        | rw       | no            | UNSIGNED32    |               1 |
-|           3 | Save device pro/uniFB01le parameters | rw       | no            | UNSIGNED32    |               0 |
-|           4 | Save motor 0 parameters              | rw       | no            | UNSIGNED32    |               1 |
-|           5 | Save device parameters               | rw       | no            | UNSIGNED32    |               1 |
+| Sub-index | Description | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - | - |
+| 0 | Highest supported sub-index | ro | no | UNSIGNED8 | 5 |
+| 1 | Save all parameters | rw | no | UNSIGNED32 | 1 |
+| 2 | Save communication parameters | rw | no | UNSIGNED32 | 1 |
+| 3 | Save device pro/uniFB01le parameters | rw | no | UNSIGNED32 | 0 |
+| 4 | Save motor 0 parameters | rw | no | UNSIGNED32 | 1 |
+| 5 | Save device parameters | rw | no | UNSIGNED32 | 1 |
 
 ## 6.1.7 Object 1011 h : Restore Parameters
 
@@ -1090,8 +1090,8 @@ To avoid restoring the parameters by mistake, restoring is only executed when a 
 
 Table 22: Load Signature
 
-| d    | a    | o    | l    |
-|------|------|------|------|
+| d | a | o | l |
+| - | - | - | - |
 | 64 h | 61 h | 6F h | 6C h |
 
 Onreception of the correct signature in the appropriate subindex, the device restores the parameter and then con/uniFB01rms the SDO transmission (initiate download response). If the restoring failed, the device responds with an abort SDO transfer (abort code: 06060000 h ). If a wrong signature is written, the device refuses to restore and responds with abort SDO transfer (abort code: 0800002x h ).
@@ -1104,22 +1104,22 @@ Object Description
 
 Table 23: Object Description (1011h)
 
-| Index   | Name               | Object Type   | Data Type   |
-|---------|--------------------|---------------|-------------|
-| 1011 h  | Restore Parameters | Array         | UNSIGNED32  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 1011 h | Restore Parameters | Array | UNSIGNED32 |
 
 Entry Description
 
 Table 24: Entry Description (1011h)
 
-|   Sub-index | Description                             | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|-----------------------------------------|----------|---------------|---------------|-----------------|
-|           0 | Highest supported sub-index             | ro       | no            | UNSIGNED8     |               5 |
-|           1 | Restore all parameters                  | rw       | no            | UNSIGNED32    |               1 |
-|           2 | Restore communication parameters        | rw       | no            | UNSIGNED32    |               1 |
-|           3 | Restore device pro/uniFB01le parameters | rw       | no            | UNSIGNED32    |               0 |
-|           4 | Restore motor 0 parameters              | rw       | no            | UNSIGNED32    |               1 |
-|           5 | Restore device parameters               | rw       | no            | UNSIGNED32    |               1 |
+| Sub-index | Description | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - | - |
+| 0 | Highest supported sub-index | ro | no | UNSIGNED8 | 5 |
+| 1 | Restore all parameters | rw | no | UNSIGNED32 | 1 |
+| 2 | Restore communication parameters | rw | no | UNSIGNED32 | 1 |
+| 3 | Restore device pro/uniFB01le parameters | rw | no | UNSIGNED32 | 0 |
+| 4 | Restore motor 0 parameters | rw | no | UNSIGNED32 | 1 |
+| 5 | Restore device parameters | rw | no | UNSIGNED32 | 1 |
 
 ## 6.1.8 Object 1018 h : Identity Object
 
@@ -1135,21 +1135,21 @@ Object Description
 
 Table 25: Object Description (1018h)
 
-| Index   | Name            | Object Type   | Data Type   |
-|---------|-----------------|---------------|-------------|
-| 1018 h  | Identity Object | Record        | Identity    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 1018 h | Identity Object | Record | Identity |
 
 Entry Description
 
 Table 26: Entry Description (1018h)
 
-|   Sub-index | Description       | Access   | PDO Mapping   | Value Range   | Default Value                |
-|-------------|-------------------|----------|---------------|---------------|------------------------------|
-|           0 | Number of entries | ro       | no            | 0...3         | 3                            |
-|           1 | Vendor ID         | ro       | no            | UNSIGNED32    | 0286 h                       |
-|           2 | Product code      | ro       | no            | UNSIGNED32    | 1690                         |
-|           3 | Revision number   | ro       | no            | UNSIGNED32    | e.g. 20003 h for version 2.3 |
-|           4 | Serial number     | ro       | no            | UNSIGNED32    | depends on module            |
+| Sub-index | Description | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - | - |
+| 0 | Number of entries | ro | no | 0...3 | 3 |
+| 1 | Vendor ID | ro | no | UNSIGNED32 | 0286 h |
+| 2 | Product code | ro | no | UNSIGNED32 | 1690 |
+| 3 | Revision number | ro | no | UNSIGNED32 | e.g. 20003 h for version 2.3 |
+| 4 | Serial number | ro | no | UNSIGNED32 | depends on module |
 
 ## 6.1.9 Object 1600 h : Receive PDO Mapping Parameter
 
@@ -1157,9 +1157,9 @@ This object contains the mapping parameters for the RPDO the device is able to r
 
 Object Description
 
-| Index   | Name                          | Object Type   | Data Type   |
-|---------|-------------------------------|---------------|-------------|
-| 1600 h  | Receive PDO mapping parameter | RECORD        | PDO Mapping |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 1600 h | Receive PDO mapping parameter | RECORD | PDO Mapping |
 
 Table 27: Object Description (1600h)
 
@@ -1169,18 +1169,18 @@ Entry Description
 
 Table 28: Entry Description (1600h)
 
-| Sub-index   | Description                                   | Access   | Value Range   | Default Value    |
-|-------------|-----------------------------------------------|----------|---------------|------------------|
-| 00 h        | Number of mapped appli- cation objects in PDO | rw       | 0...9         | Index 1600 h : 4 |
-| 01 h        | Mapping entry 1                               | rw       | UNSIGNED32    | 60400010 h       |
-| 02 h        | Mapping entry 3                               | rw       | UNSIGNED32    | 607A0020 h       |
-| 03 h        | Mapping entry 4                               | rw       | UNSIGNED32    | 60710010 h       |
-| 04 h        | Mapping entry 5                               | rw       | UNSIGNED32    | 60FF0020 h       |
-| 05 h        | Mapping entry 2                               | rw       | UNSIGNED32    | 0 h              |
-| 06 h        | Mapping entry 6                               | rw       | UNSIGNED32    | 0 h              |
-| 07 h        | Mapping entry 7                               | rw       | UNSIGNED32    | 0 h              |
-| 08 h        | Mapping entry 8                               | rw       | UNSIGNED32    | 0 h              |
-| 09 h        | Mapping entry 9                               | rw       | UNSIGNED32    | 0 h              |
+| Sub-index | Description | Access | Value Range | Default Value |
+| - | - | - | - | - |
+| 00 h | Number of mapped appli- cation objects in PDO | rw | 0...9 | Index 1600 h : 4 |
+| 01 h | Mapping entry 1 | rw | UNSIGNED32 | 60400010 h |
+| 02 h | Mapping entry 3 | rw | UNSIGNED32 | 607A0020 h |
+| 03 h | Mapping entry 4 | rw | UNSIGNED32 | 60710010 h |
+| 04 h | Mapping entry 5 | rw | UNSIGNED32 | 60FF0020 h |
+| 05 h | Mapping entry 2 | rw | UNSIGNED32 | 0 h |
+| 06 h | Mapping entry 6 | rw | UNSIGNED32 | 0 h |
+| 07 h | Mapping entry 7 | rw | UNSIGNED32 | 0 h |
+| 08 h | Mapping entry 8 | rw | UNSIGNED32 | 0 h |
+| 09 h | Mapping entry 9 | rw | UNSIGNED32 | 0 h |
 
 ## 6.1.10 Objects 1A00 h : Transmit PDO Mapping Parameter
 
@@ -1188,9 +1188,9 @@ This object contains the mapping parameters for the TPDO the device is able to t
 
 Object Description
 
-| Index   | Name                           | Object Type   | Data Type   |
-|---------|--------------------------------|---------------|-------------|
-| 1A00 h  | Transmit PDO mapping parameter | RECORD        | PDO Mapping |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 1A00 h | Transmit PDO mapping parameter | RECORD | PDO Mapping |
 
 Table 29: Object Description (1A00h)
 
@@ -1200,18 +1200,18 @@ Entry Description
 
 Table 30: Entry Description (1A00h)
 
-| Sub-index   | Description                                   | Access   | Value Range   | Default Value   |
-|-------------|-----------------------------------------------|----------|---------------|-----------------|
-| 00 h        | Number of mapped aapli- cation objects in PDO | rw       | 0...9         | 6               |
-| 01 h        | Mapping entry 1                               | rw       | UNSIGNED32    | 60410010 h      |
-| 02 h        | Mapping entry 2                               | rw       | UNSIGNED32    | 60610008 h      |
-| 03 h        | Mapping entry 3                               | rw       | UNSIGNED32    | 60640020 h      |
-| 04 h        | Mapping entry 4                               | rw       | UNSIGNED32    | 60770010 h      |
-| 05 h        | Mapping entry 5                               | rw       | UNSIGNED32    | 606C0020 h      |
-| 06 h        | Mapping entry 6                               | rw       | UNSIGNED32    | 60FD0020 h      |
-| 07 h        | Mapping entry 7                               | rw       | UNSIGNED32    | 0 h             |
-| 08 h        | Mapping entry 8                               | rw       | UNSIGNED32    | 0 h             |
-| 09 h        | Mapping entry 9                               | rw       | UNSIGNED32    | 0 h             |
+| Sub-index | Description | Access | Value Range | Default Value |
+| - | - | - | - | - |
+| 00 h | Number of mapped aapli- cation objects in PDO | rw | 0...9 | 6 |
+| 01 h | Mapping entry 1 | rw | UNSIGNED32 | 60410010 h |
+| 02 h | Mapping entry 2 | rw | UNSIGNED32 | 60610008 h |
+| 03 h | Mapping entry 3 | rw | UNSIGNED32 | 60640020 h |
+| 04 h | Mapping entry 4 | rw | UNSIGNED32 | 60770010 h |
+| 05 h | Mapping entry 5 | rw | UNSIGNED32 | 606C0020 h |
+| 06 h | Mapping entry 6 | rw | UNSIGNED32 | 60FD0020 h |
+| 07 h | Mapping entry 7 | rw | UNSIGNED32 | 0 h |
+| 08 h | Mapping entry 8 | rw | UNSIGNED32 | 0 h |
+| 09 h | Mapping entry 9 | rw | UNSIGNED32 | 0 h |
 
 ## 6.1.11 Objects 1C00 h : Sync Manager Communication Type
 
@@ -1221,18 +1221,18 @@ Sync Manager Communication Types
 
 Table 31: Sync Manager Communication Types
 
-|   Type | Description         |
-|--------|---------------------|
-|      1 | Mailbox receive     |
-|      2 | Mailbox send        |
-|      3 | Process data input  |
-|      4 | Process data output |
+| Type | Description |
+| - | - |
+| 1 | Mailbox receive |
+| 2 | Mailbox send |
+| 3 | Process data input |
+| 4 | Process data output |
 
 Object Description
 
-| Index   | Name                            | Object Type   | Data Type   |
-|---------|---------------------------------|---------------|-------------|
-| 1C00 h  | Sync manager communication type | RECORD        | UNSIGNED8   |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 1C00 h | Sync manager communication type | RECORD | UNSIGNED8 |
 
 Table 32: Object Description (1C00h)
 
@@ -1242,13 +1242,13 @@ Entry Description
 
 Table 33: Entry Description (1C00h)
 
-| Sub-index   | Description                       | Access   | Value Range   |   Default Value |
-|-------------|-----------------------------------|----------|---------------|-----------------|
-| 00 h        | Number of entries                 | rw       | 0...3         |               4 |
-| 01 h        | Communication type sync manager 1 | rw       | UNSIGNED8     |               1 |
-| 02 h        | Communication type sync manager 2 | rw       | UNSIGNED8     |               2 |
-| 03 h        | Communictaion type sync manager 3 | rw       | UNSIGNED8     |               3 |
-| 04 h        | Communictaion type sync manager 4 | rw       | UNSIGNED8     |               4 |
+| Sub-index | Description | Access | Value Range | Default Value |
+| - | - | - | - | - |
+| 00 h | Number of entries | rw | 0...3 | 4 |
+| 01 h | Communication type sync manager 1 | rw | UNSIGNED8 | 1 |
+| 02 h | Communication type sync manager 2 | rw | UNSIGNED8 | 2 |
+| 03 h | Communictaion type sync manager 3 | rw | UNSIGNED8 | 3 |
+| 04 h | Communictaion type sync manager 4 | rw | UNSIGNED8 | 4 |
 
 ## 6.1.12 Objects 1C12 h : Sync Manager 2 PDO Assignment
 
@@ -1258,18 +1258,18 @@ Object Description
 
 Table 34: Object Description (1C12h)
 
-| Index   | Name                          | Object Type   | Data Type      |
-|---------|-------------------------------|---------------|----------------|
-| 1C12 h  | Sync manager 2 PDO assignment | RECORD        | PDO assignment |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 1C12 h | Sync manager 2 PDO assignment | RECORD | PDO assignment |
 
 Entry Description
 
 Table 35: Entry Description (1C12h)
 
-| Sub-index   | Description                        | Access   | Value Range   | Default Value   |
-|-------------|------------------------------------|----------|---------------|-----------------|
-| 00 h        | Number of assigned PDOs            | rw       | 0...1         | 1               |
-| 01 h        | PDO mapping index of assigned RPDO | rw       | UNSIGNED16    | 1600 h          |
+| Sub-index | Description | Access | Value Range | Default Value |
+| - | - | - | - | - |
+| 00 h | Number of assigned PDOs | rw | 0...1 | 1 |
+| 01 h | PDO mapping index of assigned RPDO | rw | UNSIGNED16 | 1600 h |
 
 ## 6.1.13 Objects 1C13 h : Sync Manager 3 PDO Assignment
 
@@ -1277,9 +1277,9 @@ This object contains the index of the PDO de/uniFB01niton object assigned to syn
 
 Object Description
 
-| Index   | Name                          | Object Type   | Data Type      |
-|---------|-------------------------------|---------------|----------------|
-| 1C13 h  | Sync manager 3 PDO assignment | RECORD        | PDO assignment |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 1C13 h | Sync manager 3 PDO assignment | RECORD | PDO assignment |
 
 Table 36: Object Description (1C13h)
 
@@ -1287,10 +1287,10 @@ Table 36: Object Description (1C13h)
 
 Entry Description
 
-| Sub-index   | Description                        | Access   | Value Range   | Default Value   |
-|-------------|------------------------------------|----------|---------------|-----------------|
-| 00 h        | Number of assigned PDOs            | rw       | 0...1         | 1               |
-| 01 h        | PDO mapping index of assigned TPDO | rw       | UNSIGNED16    | 1A00 h          |
+| Sub-index | Description | Access | Value Range | Default Value |
+| - | - | - | - | - |
+| 00 h | Number of assigned PDOs | rw | 0...1 | 1 |
+| 01 h | PDO mapping index of assigned TPDO | rw | UNSIGNED16 | 1A00 h |
 
 Table 37: Entry Description (1C13h)
 
@@ -1310,24 +1310,24 @@ Object Description
 
 Table 38: Object Description (2000h)
 
-| Index   | Name           | Object Type   | Data Type   |
-|---------|----------------|---------------|-------------|
-| 2000 h  | Motor settings | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 2000 h | Motor settings | Variable | Record |
 
 Entry Description
 
-|   Sub- index | Name                    | PDO Mapping   |   Min |   Max |   Default | Unit   | Access   |
-|--------------|-------------------------|---------------|-------|-------|-----------|--------|----------|
-|            1 | Motor type              | no            |     0 |     1 |         0 | -      | RW       |
-|            2 | Motor family            | no            |     0 |     1 |         0 | -      | RW       |
-|            3 | Pole pairs              | no            |     0 |   255 |         4 | -      | RW       |
-|            4 | Pole pair distance      | no            |     1 | 65535 |        10 | µ m    | RW       |
-|            5 | Nominal current         | no            |     0 | 10000 |      3470 | mA     | RW       |
-|            6 | Peak current            | no            |     0 | 10000 |     10000 | mA     | RW       |
-|            7 | Line to line resistance | no            |     1 | 65535 |       720 | mΩ     | RW       |
-|            8 | Line to line inductance | no            |     1 | 65535 |      1200 | µ H    | RW       |
-|            9 | Torque constant         | no            |     1 | 65535 |        30 | mNm/A  | RW       |
-|           10 | Inertia                 | no            |     1 | 65535 |       480 | gcm 2  | RW       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | Motor type | no | 0 | 1 | 0 | - | RW |
+| 2 | Motor family | no | 0 | 1 | 0 | - | RW |
+| 3 | Pole pairs | no | 0 | 255 | 4 | - | RW |
+| 4 | Pole pair distance | no | 1 | 65535 | 10 | µ m | RW |
+| 5 | Nominal current | no | 0 | 10000 | 3470 | mA | RW |
+| 6 | Peak current | no | 0 | 10000 | 10000 | mA | RW |
+| 7 | Line to line resistance | no | 1 | 65535 | 720 | mΩ | RW |
+| 8 | Line to line inductance | no | 1 | 65535 | 1200 | µ H | RW |
+| 9 | Torque constant | no | 1 | 65535 | 30 | mNm/A | RW |
+| 10 | Inertia | no | 1 | 65535 | 480 | gcm 2 | RW |
 
 Table 39: Entry Description (2000h)
 
@@ -1339,9 +1339,9 @@ Description
 
 Table 40: Parameter Description (2000h)
 
-| Motor type   | Select a motor type connected to the module 0. 3-phase BLDC 1. DC motor   |
-|--------------|---------------------------------------------------------------------------|
-| Motor family | Select the motor family 0. Rotary 1. Linear                               |
+| Motor type | Select a motor type connected to the module 0. 3-phase BLDC 1. DC motor |
+| - | - |
+| Motor family | Select the motor family 0. Rotary 1. Linear |
 
 ## 7.1.2 Object 2003 h : Drive Settings
 
@@ -1351,23 +1351,23 @@ Object Description
 
 Table 41: Object Description (2003h)
 
-| Index   | Name           | Object Type   | Data Type   |
-|---------|----------------|---------------|-------------|
-| 2003 h  | Drive settings | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 2003 h | Drive settings | Variable | Record |
 
 Entry Description
 
-|   Sub- index | Name                     | PDO Mapping   |   Min |   Max |   Default | Unit   | Access   |
-|--------------|--------------------------|---------------|-------|-------|-----------|--------|----------|
-|            1 | Ramp type                | no            |     0 |     1 |         0 | -      | RW       |
-|            2 | Motor direction          | no            |     0 |     1 |         0 | -      | RW       |
-|            3 | Commutation mode         | no            |     0 |     5 |         0 | -      | RW       |
-|            4 | Peripherals              | no            |     0 |    63 |        34 | -      | RW       |
-|            5 | Current sensor selection | no            |     0 |     0 |         0 | -      | RO       |
-|            6 | Maximum current          | no            |     0 | 10000 |      4000 | mA     | RW       |
-|            7 | PWMscheme                | no            |     0 |     1 |         0 | -      | RW       |
-|            8 | PWMfrquency              | no            |     0 |     5 |         0 | -      | RW       |
-|            9 | PWMdead time             | no            |     0 |   255 |         1 | ms     | RW       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | Ramp type | no | 0 | 1 | 0 | - | RW |
+| 2 | Motor direction | no | 0 | 1 | 0 | - | RW |
+| 3 | Commutation mode | no | 0 | 5 | 0 | - | RW |
+| 4 | Peripherals | no | 0 | 63 | 34 | - | RW |
+| 5 | Current sensor selection | no | 0 | 0 | 0 | - | RO |
+| 6 | Maximum current | no | 0 | 10000 | 4000 | mA | RW |
+| 7 | PWMscheme | no | 0 | 1 | 0 | - | RW |
+| 8 | PWMfrquency | no | 0 | 5 | 0 | - | RW |
+| 9 | PWMdead time | no | 0 | 255 | 1 | ms | RW |
 
 Table 42: Entry Description (2003h)
 
@@ -1379,12 +1379,12 @@ Description
 
 Table 43: Parameter Description (2003h)
 
-| Ramp type        | Select a ramp type between linear and s shaped ramp 0. Linear ramp 1. S-shaped ramp                                                                       |
-|------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Motor direction  | Used for reversing motor shaft direction 0. Rotate clockwise 1. Rotate counter clockwise                                                                  |
+| Ramp type | Select a ramp type between linear and s shaped ramp 0. Linear ramp 1. S-shaped ramp |
+| - | - |
+| Motor direction | Used for reversing motor shaft direction 0. Rotate clockwise 1. Rotate counter clockwise |
 | Commutation mode | Select commutation mode based on the sensor used 0: Disabled 1: Open loop 2: Digital hall(foc) 3: Digital hall (Block) 4: ABN encoder 5: Absolute encoder |
-| PWMscheme        | Select the PWMscheme 0. Center alligned 1. Down counting                                                                                                  |
-| PWMfrequency     | Select the desired PWMfrequency(Hz) 0. 20000 1. 40000 2. 60000 3. 80000 4. 100000 5. 120000                                                               |
+| PWMscheme | Select the PWMscheme 0. Center alligned 1. Down counting |
+| PWMfrequency | Select the desired PWMfrequency(Hz) 0. 20000 1. 40000 2. 60000 3. 80000 4. 100000 5. 120000 |
 
 ## 7.1.3 Object 2005 h : ADC Settings
 
@@ -1392,9 +1392,9 @@ Using this object, the ADC offsets for the coil current measurement can be con/u
 
 Object Description
 
-| Index   | Name         | Object Type   | Data Type   |
-|---------|--------------|---------------|-------------|
-| 2005 h  | ADC settings | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 2005 h | ADC settings | Variable | Record |
 
 Table 44: Object Description (2005h)
 
@@ -1404,17 +1404,17 @@ Entry Description
 
 Table 45: Entry Description (2005h)
 
-|   Sub- index | Name         | PDO Mapping   |    Min |   Max |   Default | Unit   | Access   |
-|--------------|--------------|---------------|--------|-------|-----------|--------|----------|
-|            1 | ADC_u_raw    | no            |      0 |  4095 |         0 | -      | RO       |
-|            2 | ADC_v_raw    | no            |      0 |  4095 |         0 | -      | RO       |
-|            3 | ADC_w_raw    | no            |      0 |  4095 |         0 | -      | RO       |
-|            4 | ADC_u_offset | no            |      0 |  4095 |      2047 | -      | RW       |
-|            5 | ADC_v_offset | no            |      0 |  4095 |      2047 | -      | RW       |
-|            6 | ADC_w_offset | no            |      0 |  4095 |      2047 | -      | RW       |
-|            7 | ADC_u        | no            | -32768 | 32767 |         0 | -      | RO       |
-|            8 | ADC_v        | no            | -32768 | 32767 |         0 | -      | RO       |
-|            9 | ADC_w        | no            | -32768 | 32767 |         0 | -      | RO       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | ADC_u_raw | no | 0 | 4095 | 0 | - | RO |
+| 2 | ADC_v_raw | no | 0 | 4095 | 0 | - | RO |
+| 3 | ADC_w_raw | no | 0 | 4095 | 0 | - | RO |
+| 4 | ADC_u_offset | no | 0 | 4095 | 2047 | - | RW |
+| 5 | ADC_v_offset | no | 0 | 4095 | 2047 | - | RW |
+| 6 | ADC_w_offset | no | 0 | 4095 | 2047 | - | RW |
+| 7 | ADC_u | no | -32768 | 32767 | 0 | - | RO |
+| 8 | ADC_v | no | -32768 | 32767 | 0 | - | RO |
+| 9 | ADC_w | no | -32768 | 32767 | 0 | - | RO |
 
 ## 7.1.4 Object 200A h : Open Loop Settings
 
@@ -1424,20 +1424,20 @@ Object Description
 
 Table 46: Object Description (200Ah)
 
-| Index   | Name               | Object Type   | Data Type   |
-|---------|--------------------|---------------|-------------|
-| 200A h  | Open loop settings | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 200A h | Open loop settings | Variable | Record |
 
 Entry Description
 
 Table 47: Entry Description (200Ah)
 
-|   Sub- index | Name              | PDO Mapping   |         Min |        Max |   Default | Unit   | Access   |
-|--------------|-------------------|---------------|-------------|------------|-----------|--------|----------|
-|            1 | Commutation angle | no            |      -32768 |      32767 |         0 | -      | RO       |
-|            2 | Current           | no            |           0 |      10000 |      2000 | mA     | RW       |
-|            3 | Velocity          | no            | -2147483648 | 2147483648 |         0 | -      | RO       |
-|            4 | Position          | no            | -2147483648 | 2147483648 |         0 | -      | RW       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | Commutation angle | no | -32768 | 32767 | 0 | - | RO |
+| 2 | Current | no | 0 | 10000 | 2000 | mA | RW |
+| 3 | Velocity | no | -2147483648 | 2147483648 | 0 | - | RO |
+| 4 | Position | no | -2147483648 | 2147483648 | 0 | - | RW |
 
 ## 7.1.5 Object 200F h : Digital Hall Settings
 
@@ -1449,24 +1449,24 @@ Object Description
 
 Table 48: Object Description (200Fh)
 
-| Index   | Name                  | Object Type   | Data Type   |
-|---------|-----------------------|---------------|-------------|
-| 200F h  | Digital hall settings | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 200F h | Digital hall settings | Variable | Record |
 
 Entry Description
 
-|   Sub- index | Name                                 | PDO Mapping   |         Min |        Max |   Default | Unit   | Access   |
-|--------------|--------------------------------------|---------------|-------------|------------|-----------|--------|----------|
-|            1 | Sector offset                        | no            |           0 |          5 |         0 | -      | RW       |
-|            2 | Direction                            | no            |           0 |          1 |         0 | -      | RW       |
-|            3 | Interpolation                        | no            |           0 |          1 |         0 | -      | RW       |
-|            4 | Offset                               | no            |      -32768 |      32767 |         0 | -      | RW       |
-|            5 | Inputs                               | no            |           0 |          7 |         0 | -      | RO       |
-|            6 | Identify trigger con/uniFB01guration | no            |           0 |          2 |         0 | -      | RW       |
-|            7 | Commutation angle                    | no            |      -32768 |      32767 |         0 | -      | RO       |
-|            8 | Open Loop angle difference           | no            |      -32768 |      32767 |         0 | -      | RO       |
-|            9 | Velocity                             | no            | -2147483648 | 2147483648 |         0 | -      | RO       |
-|           10 | Position                             | no            | -2147483648 | 2147483648 |         0 | -      | RW       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | Sector offset | no | 0 | 5 | 0 | - | RW |
+| 2 | Direction | no | 0 | 1 | 0 | - | RW |
+| 3 | Interpolation | no | 0 | 1 | 0 | - | RW |
+| 4 | Offset | no | -32768 | 32767 | 0 | - | RW |
+| 5 | Inputs | no | 0 | 7 | 0 | - | RO |
+| 6 | Identify trigger con/uniFB01guration | no | 0 | 2 | 0 | - | RW |
+| 7 | Commutation angle | no | -32768 | 32767 | 0 | - | RO |
+| 8 | Open Loop angle difference | no | -32768 | 32767 | 0 | - | RO |
+| 9 | Velocity | no | -2147483648 | 2147483648 | 0 | - | RO |
+| 10 | Position | no | -2147483648 | 2147483648 | 0 | - | RW |
 
 Table 49: Entry Description (200Fh)
 
@@ -1478,10 +1478,10 @@ Description
 
 Table 50: Parameter Description (200Fh)
 
-| Sector offset                        | Select the sector offset for con/uniFB01guring hall sensor (degrees) 0. 0 1. 60 2. 120 3. 180                                               |
-|--------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
-| Direction                            | 5. 300 Hall sensor direction 0. Standard 1. Inverted                                                                                        |
-| Interpolation                        | Hall sensor interpolation 0. Off 1. On                                                                                                      |
+| Sector offset | Select the sector offset for con/uniFB01guring hall sensor (degrees) 0. 0 1. 60 2. 120 3. 180 |
+| - | - |
+| Direction | 5. 300 Hall sensor direction 0. Standard 1. Inverted |
+| Interpolation | Hall sensor interpolation 0. Off 1. On |
 | Identify trigger con/uniFB01guration | Select the method for identifying trigger con/uniFB01guration of hall sensor 0: Standby 1: Direction estimation 2: Sector offset estimation |
 
 ## 7.1.6 Object 2014 h : ABN Encoder Settings
@@ -1490,9 +1490,9 @@ This object relates to the ABN encoder settings. It has parameters to initialize
 
 Object Description
 
-| Index   | Name                 | Object Type   | Data Type   |
-|---------|----------------------|---------------|-------------|
-| 2014 h  | ABN encoder settings | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 2014 h | ABN encoder settings | Variable | Record |
 
 Table 51: Object Description (2014h)
 
@@ -1500,25 +1500,25 @@ Table 51: Object Description (2014h)
 
 Entry Description
 
-|   Sub- index | Name                       | PDO Mapping   |         Min |        Max |   Default | Unit   | Access   |
-|--------------|----------------------------|---------------|-------------|------------|-----------|--------|----------|
-|            1 | Steps                      | no            |           0 |    1050000 |      4096 | -      | RW       |
-|            2 | Direction                  | no            |           0 |          1 |         0 | -      | RW       |
-|            3 | Offset                     | no            |           0 |    1050000 |         0 | -      | RW       |
-|            4 | Clear on null              | no            |           0 |          1 |         0 | -      | WO       |
-|            5 | Clear once                 | no            |           0 |          1 |         0 | -      | WO       |
-|            6 | Init mode                  | no            |           0 |          5 |         0 | -      | RW       |
-|            7 | Init state                 | no            |           0 |          3 |         0 | -      | RO       |
-|            8 | Init delay                 | no            |           0 |      10000 |      1000 | ms     | RW       |
-|            9 | Init velocity              | no            |     -200000 |     200000 |         0 | rpm    | RW       |
-|           10 | Inputs                     | no            |           0 |          7 |         0 | -      | RO       |
-|           11 | Encoder value              | no            | -2147483648 | 2147483648 |         0 | -      | RO       |
-|           12 | Sensor side                | no            |           0 |          1 |         0 | -      | RW       |
-|           13 | Commutation angle          | no            |      -32768 |      32767 |         0 | -      | RO       |
-|           14 | Open loop angle difference | no            |      -32768 |      32767 |         0 | -      | RO       |
-|           15 | Velocity                   | no            | -2147483648 | 2147483648 |         0 | -      | RO       |
-|           16 | Position                   | no            | -2147483648 | 2147483648 |         0 | -      | RW       |
-|           17 | Linear resolution          | no            |           1 |      65535 |       500 | nm     | RW       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | Steps | no | 0 | 1050000 | 4096 | - | RW |
+| 2 | Direction | no | 0 | 1 | 0 | - | RW |
+| 3 | Offset | no | 0 | 1050000 | 0 | - | RW |
+| 4 | Clear on null | no | 0 | 1 | 0 | - | WO |
+| 5 | Clear once | no | 0 | 1 | 0 | - | WO |
+| 6 | Init mode | no | 0 | 5 | 0 | - | RW |
+| 7 | Init state | no | 0 | 3 | 0 | - | RO |
+| 8 | Init delay | no | 0 | 10000 | 1000 | ms | RW |
+| 9 | Init velocity | no | -200000 | 200000 | 0 | rpm | RW |
+| 10 | Inputs | no | 0 | 7 | 0 | - | RO |
+| 11 | Encoder value | no | -2147483648 | 2147483648 | 0 | - | RO |
+| 12 | Sensor side | no | 0 | 1 | 0 | - | RW |
+| 13 | Commutation angle | no | -32768 | 32767 | 0 | - | RO |
+| 14 | Open loop angle difference | no | -32768 | 32767 | 0 | - | RO |
+| 15 | Velocity | no | -2147483648 | 2147483648 | 0 | - | RO |
+| 16 | Position | no | -2147483648 | 2147483648 | 0 | - | RW |
+| 17 | Linear resolution | no | 1 | 65535 | 500 | nm | RW |
 
 Table 52: Entry Description (2014h)
 
@@ -1530,10 +1530,10 @@ Description
 
 Table 53: Parameter Description (2014h)
 
-| Direction   | ABN encoder direction 0. Standard 1. Inverted                                                                                                                                   |
-|-------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Init mode   | Select the method for initialization of ABN encoder 0. Estimate offset 1. Estimate offset (Shake) 2. Use offset 3. Use hall 4. Estimate offset (OL) 5. Estimate offset (Linear) |
-| Sensor side | Select where the encoder is connected 0: Disabled 1: Motor side                                                                                                                 |
+| Direction | ABN encoder direction 0. Standard 1. Inverted |
+| - | - |
+| Init mode | Select the method for initialization of ABN encoder 0. Estimate offset 1. Estimate offset (Shake) 2. Use offset 3. Use hall 4. Estimate offset (OL) 5. Estimate offset (Linear) |
+| Sensor side | Select where the encoder is connected 0: Disabled 1: Motor side |
 
 ## 7.1.7 Object 2015 h : ABN Encoder 2 Settings
 
@@ -1541,9 +1541,9 @@ This object relates to the second ABN encoder settings. It has parameters used t
 
 Object Description
 
-| Index   | Name                   | Object Type   | Data Type   |
-|---------|------------------------|---------------|-------------|
-| 2015 h  | ABN encoder 2 settings | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 2015 h | ABN encoder 2 settings | Variable | Record |
 
 Table 54: Object Description (2015h)
 
@@ -1553,22 +1553,22 @@ Entry Description
 
 Table 55: Entry Description (2015h)
 
-|   Sub- index | Name              | PDO Mapping   |         Min |        Max |   Default | Unit   | Access   |
-|--------------|-------------------|---------------|-------------|------------|-----------|--------|----------|
-|            1 | Steps             | no            |           0 |      65535 |      4096 | -      | RW       |
-|            2 | Direction         | no            |           0 |          1 |         0 | -      | RW       |
-|            3 | Inputs            | no            |           0 |          7 |         0 | -      | RO       |
-|            4 | Sensor side       | no            |           0 |          2 |         0 | -      | RW       |
-|            5 | Commutation angle | no            |      -32768 |      32767 |         0 | -      | RO       |
-|            6 | Velocity          | no            | -2147483648 | 2147483648 |         0 | -      | RO       |
-|            7 | Position          | no            | -2147483648 | 2147483648 |         0 | -      | RW       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | Steps | no | 0 | 65535 | 4096 | - | RW |
+| 2 | Direction | no | 0 | 1 | 0 | - | RW |
+| 3 | Inputs | no | 0 | 7 | 0 | - | RO |
+| 4 | Sensor side | no | 0 | 2 | 0 | - | RW |
+| 5 | Commutation angle | no | -32768 | 32767 | 0 | - | RO |
+| 6 | Velocity | no | -2147483648 | 2147483648 | 0 | - | RO |
+| 7 | Position | no | -2147483648 | 2147483648 | 0 | - | RW |
 
 Description
 
 Table 56: Parameter Description (2015h)
 
-| Direction   | ABN 2 encoder direction 0. Standard 1. Inverted                              |
-|-------------|------------------------------------------------------------------------------|
+| Direction | ABN 2 encoder direction 0. Standard 1. Inverted |
+| - | - |
 | Sensor side | Select where the encoder is connected 0: Disabled 1: Motor side 2: Load side |
 
 ## 7.1.8 Object 2019 h : Absolute Encoder Settings
@@ -1579,9 +1579,9 @@ Object Description
 
 Table 57: Object Description (2019h)
 
-| Index   | Name                      | Object Type   | Data Type   |
-|---------|---------------------------|---------------|-------------|
-| 2019 h  | Absolute encoder settings | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 2019 h | Absolute encoder settings | Variable | Record |
 
 Parameter
 
@@ -1591,27 +1591,27 @@ Entry Description
 
 Table 58: Entry Description (2019h)
 
-|   Sub- index | Name                       | PDO Mapping   |         Min |        Max |   Default | Unit   | Access   |
-|--------------|----------------------------|---------------|-------------|------------|-----------|--------|----------|
-|            1 | Type                       | no            |           0 |          2 |         0 | -      | RW       |
-|            2 | Init mode                  | no            |           0 |          2 |         0 | -      | RW       |
-|            3 | Direction                  | no            |           0 |          1 |         0 | -      | RW       |
-|            4 | Offset                     | no            |      -32768 |      32767 |         0 | -      | RW       |
-|            5 | Sensor side                | no            |           0 |          2 |         0 | -      | RW       |
-|            6 | Commutation angle          | no            |      -32768 |      32767 |         0 | -      | RO       |
-|            7 | Open loop angle difference | no            |      -32768 |      32767 |         0 | -      | RO       |
-|            8 | Velocity                   | no            | -2147483648 | 2147483648 |         0 | -      | RO       |
-|            9 | Position                   | no            | -2147483648 | 2147483648 |         0 | -      | RW       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | Type | no | 0 | 2 | 0 | - | RW |
+| 2 | Init mode | no | 0 | 2 | 0 | - | RW |
+| 3 | Direction | no | 0 | 1 | 0 | - | RW |
+| 4 | Offset | no | -32768 | 32767 | 0 | - | RW |
+| 5 | Sensor side | no | 0 | 2 | 0 | - | RW |
+| 6 | Commutation angle | no | -32768 | 32767 | 0 | - | RO |
+| 7 | Open loop angle difference | no | -32768 | 32767 | 0 | - | RO |
+| 8 | Velocity | no | -2147483648 | 2147483648 | 0 | - | RO |
+| 9 | Position | no | -2147483648 | 2147483648 | 0 | - | RW |
 
 Description
 
 Table 59: Parameter Description (2019h)
 
-| Type        | Select the absolute encoder connected 0. Disabled 1. AM4096 2. IC MU_150                                             |
-|-------------|----------------------------------------------------------------------------------------------------------------------|
-| Direction   | Absolute encoder direction 0. Standard 1. Inverted                                                                   |
-| Init mode   | Select the method for initialization of absolute encoder 0. Estimate offset 1. Estimate offset (shake) 2. Use offset |
-| Sensor side | Select where the encoder is connected 0: Disabled 1: Motor side 2: Load side                                         |
+| Type | Select the absolute encoder connected 0. Disabled 1. AM4096 2. IC MU_150 |
+| - | - |
+| Direction | Absolute encoder direction 0. Standard 1. Inverted |
+| Init mode | Select the method for initialization of absolute encoder 0. Estimate offset 1. Estimate offset (shake) 2. Use offset |
+| Sensor side | Select where the encoder is connected 0: Disabled 1: Motor side 2: Load side |
 
 Parameter
 
@@ -1623,32 +1623,32 @@ Object Description
 
 Table 60: Object Description (201Eh)
 
-| Index   | Name                 | Object Type   | Data Type   |
-|---------|----------------------|---------------|-------------|
-| 201E h  | Torque mode settings | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 201E h | Torque mode settings | Variable | Record |
 
 Entry Description
 
 Table 61: Entry Description (201Eh)
 
-|   Sub- index | Name                | PDO Mapping   |         Min |        Max |   Default | Unit   | Access   |
-|--------------|---------------------|---------------|-------------|------------|-----------|--------|----------|
-|            1 | Target /uniFB02ux   | no            |      -10000 |      10000 |         0 | mA     | RW       |
-|            2 | Actual /uniFB02ux   | no            | -2147483648 | 2147483647 |         0 | mA     | RO       |
-|            3 | P                   | no            |           0 |      32767 |       300 | -      | RW       |
-|            4 | I                   | no            |           0 |      32767 |       600 | -      | RW       |
-|            5 | Torque PI error sum | no            | -2147483648 | 2147483647 |         0 | -      | RO       |
-|            6 | Flux PI error sum   | no            | -2147483648 | 2147483647 |         0 | -      | RO       |
-|            7 | Torque PI error     | no            | -2147483648 | 2147483647 |         0 | -      | RO       |
-|            8 | Flux PI error       | no            | -2147483648 | 2147483647 |         0 | -      | RO       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | Target /uniFB02ux | no | -10000 | 10000 | 0 | mA | RW |
+| 2 | Actual /uniFB02ux | no | -2147483648 | 2147483647 | 0 | mA | RO |
+| 3 | P | no | 0 | 32767 | 300 | - | RW |
+| 4 | I | no | 0 | 32767 | 600 | - | RW |
+| 5 | Torque PI error sum | no | -2147483648 | 2147483647 | 0 | - | RO |
+| 6 | Flux PI error sum | no | -2147483648 | 2147483647 | 0 | - | RO |
+| 7 | Torque PI error | no | -2147483648 | 2147483647 | 0 | - | RO |
+| 8 | Flux PI error | no | -2147483648 | 2147483647 | 0 | - | RO |
 
 Description
 
 Table 62: Parameter Description (201Eh)
 
-| P   | P parameter for the torque PI controller.   |
-|-----|---------------------------------------------|
-| I   | I parameter for the torque PI controller.   |
+| P | P parameter for the torque PI controller. |
+| - | - |
+| I | I parameter for the torque PI controller. |
 
 ## 7.1.10 Object 2023 h : Velocity Mode
 
@@ -1656,9 +1656,9 @@ Object Description
 
 Table 63: Object Description (2023h)
 
-| Index   | Name          | Object Type   | Data Type   |
-|---------|---------------|---------------|-------------|
-| 2023 h  | Velocity mode | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 2023 h | Velocity mode | Variable | Record |
 
 Parameter
 
@@ -1668,34 +1668,34 @@ Entry Description
 
 Table 64: Entry Description (2023h)
 
-|   Sub- index | Name             | PDO Mapping   |         Min |        Max |   Default | Unit   | Access   |
-|--------------|------------------|---------------|-------------|------------|-----------|--------|----------|
-|            1 | Sensor selection | no            |           0 |          4 |         0 | -      | RW       |
-|            2 | Unit selection   | no            |           0 |          1 |         0 | -      | RW       |
-|            3 | Halted velocity  | no            |           0 |     200000 |         0 | rpm    | RW       |
-|            4 | P                | no            |           0 |      32767 |       600 | -      | RW       |
-|            5 | I                | no            |           0 |      32767 |       300 | -      | RW       |
-|            6 | PI error sum     | no            | -2147483648 | 2147483647 |         0 | -      | RO       |
-|            7 | PI error         | no            | -2147483648 | 2147483647 |         0 | -      | RO       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | Sensor selection | no | 0 | 4 | 0 | - | RW |
+| 2 | Unit selection | no | 0 | 1 | 0 | - | RW |
+| 3 | Halted velocity | no | 0 | 200000 | 0 | rpm | RW |
+| 4 | P | no | 0 | 32767 | 600 | - | RW |
+| 5 | I | no | 0 | 32767 | 300 | - | RW |
+| 6 | PI error sum | no | -2147483648 | 2147483647 | 0 | - | RO |
+| 7 | PI error | no | -2147483648 | 2147483647 | 0 | - | RO |
 
 Description
 
 Table 65: Parameter Descritption (2023h)
 
-| P                | P parameter for the velocity PI controller.                                                                                                                      |
-|------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| I                | I parameter for the velocity PI controller.                                                                                                                      |
+| P | P parameter for the velocity PI controller. |
+| - | - |
+| I | I parameter for the velocity PI controller. |
 | Sensor selection | Select a commutation mode that /uniFB01ts best to the motor's sensors. 0: Same as commutation 1: Hall sensor 2. ABN encoder 3. ABN encoder 2 4. Absolute encoder |
-| Unit selection   | Select mechanical or electrical velocity unit. 0. Mechanical rpm 1. Electrical rpm                                                                               |
-| Halted velocity  | If the actual velocity is below this value, the motor halted /uniFB02ag is set.                                                                                  |
+| Unit selection | Select mechanical or electrical velocity unit. 0. Mechanical rpm 1. Electrical rpm |
+| Halted velocity | If the actual velocity is below this value, the motor halted /uniFB02ag is set. |
 
 ## 7.1.11 Object 2028 h : Position Mode
 
 Object Description
 
-| Index   | Name          | Object Type   | Data Type   |
-|---------|---------------|---------------|-------------|
-| 2028 h  | Position mode | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 2028 h | Position mode | Variable | Record |
 
 Table 66: Object Description (2028h)
 
@@ -1707,19 +1707,19 @@ Entry Description
 
 Table 67: Entry Description (2028h)
 
-|   Sub- index | Name                      | PDO Mapping   |         Min |        Max |   Default | Unit   | Access   |
-|--------------|---------------------------|---------------|-------------|------------|-----------|--------|----------|
-|            1 | Sensor selection          | no            |           0 |          4 |         0 | -      | RW       |
-|            2 | Position reached distance | no            |           0 |     100000 |         0 | -      | RW       |
-|            3 | P                         | no            |           0 |      32767 |        20 | -      | RW       |
-|            4 | PI error                  | no            | -2147483648 | 2147483647 |         0 | -      | RO       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | Sensor selection | no | 0 | 4 | 0 | - | RW |
+| 2 | Position reached distance | no | 0 | 100000 | 0 | - | RW |
+| 3 | P | no | 0 | 32767 | 20 | - | RW |
+| 4 | PI error | no | -2147483648 | 2147483647 | 0 | - | RO |
 
 Description
 
 Table 68: Parameter Description (2028h)
 
-| P                | P parameter for the velocity PI controller.                                                                                                                      |
-|------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| P | P parameter for the velocity PI controller. |
+| - | - |
 | Sensor selection | Select a commutation mode that /uniFB01ts best to the motor's sensors. 0: Same as commutation 1: Hall sensor 2. ABN encoder 3. ABN encoder 2 4. Absolute encoder |
 
 ## 7.1.12 Object 202B h : Gearbox
@@ -1730,9 +1730,9 @@ Object Description
 
 Table 69: Object Description (202Bh)
 
-| Index   | Name    | Object Type   | Data Type   |
-|---------|---------|---------------|-------------|
-| 202B h  | Gearbox | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 202B h | Gearbox | Variable | Record |
 
 Parameter
 
@@ -1742,20 +1742,20 @@ Entry Description
 
 Table 70: Entry Description (202Bh)
 
-|   Sub- index | Name               | PDO Mapping   |   Min |        Max |   Default | Unit   | Access   |
-|--------------|--------------------|---------------|-------|------------|-----------|--------|----------|
-|            1 | Transmission type  | no            |     0 |          1 |         0 | -      | RW       |
-|            2 | Motor displacement | no            |     1 | 2147483647 |         1 | -      | RW       |
-|            3 | Load displacement  | no            |     1 | 2147483647 |         1 | -      | RW       |
-|            4 | Invert direction   | no            |     0 |          1 |         0 | -      | RW       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | Transmission type | no | 0 | 1 | 0 | - | RW |
+| 2 | Motor displacement | no | 1 | 2147483647 | 1 | - | RW |
+| 3 | Load displacement | no | 1 | 2147483647 | 1 | - | RW |
+| 4 | Invert direction | no | 0 | 1 | 0 | - | RW |
 
 Description
 
 Table 71: Parameter Description (202Bh)
 
-| Transmission type   | Select the transmission type from rotary to linear or rotary 0: Rotary to rotary 1: Rotary to linear   |
-|---------------------|--------------------------------------------------------------------------------------------------------|
-| Invert direction    | Use this sub object to invert the direction of gearbox 0. Off 1. On                                    |
+| Transmission type | Select the transmission type from rotary to linear or rotary 0: Rotary to rotary 1: Rotary to linear |
+| - | - |
+| Invert direction | Use this sub object to invert the direction of gearbox 0. Off 1. On |
 
 Parameter
 
@@ -1763,9 +1763,9 @@ Parameter
 
 Object Description
 
-| Index   | Name   | Object Type   | Data Type   |
-|---------|--------|---------------|-------------|
-| 202D h  | IIT    | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 202D h | IIT | Variable | Record |
 
 Table 72: Object Description (202Dh)
 
@@ -1775,15 +1775,15 @@ Entry Description
 
 Table 73: Entry Description (202Dh)
 
-|   Sub- index | Name                            | PDO Mapping   |   Min |        Max |   Default | Unit   | Access   |
-|--------------|---------------------------------|---------------|-------|------------|-----------|--------|----------|
-|            1 | Thermal winding time constant 1 | no            |  1000 |      60000 |     30000 | ms     | RW       |
-|            2 | Limit 1                         | no            |     0 |   54000000 |  10300000 | -      | RW       |
-|            3 | Sum 1                           | no            |     0 | 4294967295 |         0 | -      | RO       |
-|            4 | Thermal winding time constant 2 | no            |  1000 |      60000 |     30000 | ms     | RW       |
-|            5 | Limit 2                         | no            |     0 |   54000000 |  10300000 | -      | RW       |
-|            6 | Sum 2                           | no            |     0 | 4294967295 |         0 | -      | RO       |
-|            7 | Clear exceeded /uniFB02ags      | no            |     0 |          1 |         0 | -      | RW       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | Thermal winding time constant 1 | no | 1000 | 60000 | 30000 | ms | RW |
+| 2 | Limit 1 | no | 0 | 54000000 | 10300000 | - | RW |
+| 3 | Sum 1 | no | 0 | 4294967295 | 0 | - | RO |
+| 4 | Thermal winding time constant 2 | no | 1000 | 60000 | 30000 | ms | RW |
+| 5 | Limit 2 | no | 0 | 54000000 | 10300000 | - | RW |
+| 6 | Sum 2 | no | 0 | 4294967295 | 0 | - | RO |
+| 7 | Clear exceeded /uniFB02ags | no | 0 | 1 | 0 | - | RW |
 
 This object is used to set the position and velocity windows and to clear the windows in case of an error.
 
@@ -1793,18 +1793,18 @@ Object Description
 
 Table 74: Object Description (2032h)
 
-| Index   | Name    | Object Type   | Data Type   |
-|---------|---------|---------------|-------------|
-| 2032 h  | Windows | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 2032 h | Windows | Variable | Record |
 
 Entry Description
 
-|   Sub- index | Name                        | PDO Mapping   |   Min |        Max |   Default | Unit   | Access   |
-|--------------|-----------------------------|---------------|-------|------------|-----------|--------|----------|
-|            1 | Velocity window             | no            |     0 |     200000 |       500 | -      | RW       |
-|            2 | Clear velocity window error | no            |     0 |          1 |         0 | -      | RW       |
-|            3 | Position window             | no            |     0 | 2147483647 |   1638400 | -      | RW       |
-|            4 | Clear position window error | no            |     0 |          1 |         0 | -      | RW       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | Velocity window | no | 0 | 200000 | 500 | - | RW |
+| 2 | Clear velocity window error | no | 0 | 1 | 0 | - | RW |
+| 3 | Position window | no | 0 | 2147483647 | 1638400 | - | RW |
+| 4 | Clear position window error | no | 0 | 1 | 0 | - | RW |
 
 Table 75: Entry Description (2032h)
 
@@ -1816,22 +1816,22 @@ Object Description
 
 Table 76: Object Description (2037h)
 
-| Index   | Name   | Object Type   | Data Type   |
-|---------|--------|---------------|-------------|
-| 2037 h  | Ramp   | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 2037 h | Ramp | Variable | Record |
 
 Entry Description
 
 Table 77: Entry Description (2037h)
 
-| Sub- index   | Name            | PDO Mapping   | Min         | Max        | Default   | Unit   | Access   |
-|--------------|-----------------|---------------|-------------|------------|-----------|--------|----------|
-| 1            | Enable          | no            | 0           | 1          | 0         | -      | RW       |
-| 2            | Enable velocity | no            | 0           | 1          | 0         | -      | RW       |
-|              | feed forward    |               |             |            |           |        |          |
-| 3            | Acceleration    | no            | 0           | 200000     | 0         | rpm/s  | RO       |
-| 4            | Velocity        | no            | -200000     | 200000     | 0         | rpm    | RO       |
-| 5            | Position        | no            | -2147483648 | 2147483647 | 0         | -      | RO       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | Enable | no | 0 | 1 | 0 | - | RW |
+| 2 | Enable velocity | no | 0 | 1 | 0 | - | RW |
+|  | feed forward |  |  |  |  |  |  |
+| 3 | Acceleration | no | 0 | 200000 | 0 | rpm/s | RO |
+| 4 | Velocity | no | -200000 | 200000 | 0 | rpm | RO |
+| 5 | Position | no | -2147483648 | 2147483647 | 0 | - | RO |
 
 This object deals with the homing routine.
 
@@ -1839,9 +1839,9 @@ This object deals with the homing routine.
 
 Object Description
 
-| Index   | Name   | Object Type   | Data Type   |
-|---------|--------|---------------|-------------|
-| 203C h  | Homing | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 203C h | Homing | Variable | Record |
 
 Table 78: Object Description (203Ch)
 
@@ -1851,13 +1851,13 @@ Entry Description
 
 Table 79: Entry Description (203Ch)
 
-|   Sub- index | Name                 | PDO Mapping   |   Min |        Max |   Default | Unit   | Access   |
-|--------------|----------------------|---------------|-------|------------|-----------|--------|----------|
-|            1 | State                | no            |     0 |        255 |         0 | -      | RO       |
-|            2 | Position offset CW   | no            |     0 | 4294967295 |     40000 | -      | RW       |
-|            3 | Position offset CCW  | no            |     0 | 4294967295 |     40000 | -      | RW       |
-|            4 | Current threshold    | no            |     0 |      10000 |      2000 | mA     | RW       |
-|            5 | Teach position limit | no            |     0 |          3 |         0 | -      | RW       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | State | no | 0 | 255 | 0 | - | RO |
+| 2 | Position offset CW | no | 0 | 4294967295 | 40000 | - | RW |
+| 3 | Position offset CCW | no | 0 | 4294967295 | 40000 | - | RW |
+| 4 | Current threshold | no | 0 | 10000 | 2000 | mA | RW |
+| 5 | Teach position limit | no | 0 | 3 | 0 | - | RW |
 
 ## 7.1.17 Object 2041 h : Filter target torque
 
@@ -1867,21 +1867,21 @@ Object Description
 
 Table 80: Object Description (2041h)
 
-| Index   | Name                 | Object Type   | Data Type   |
-|---------|----------------------|---------------|-------------|
-| 2041 h  | Filter target torque | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 2041 h | Filter target torque | Variable | Record |
 
 Entry Description
 
-|   Sub- index | Name                      | PDO Mapping   |         Min |        Max |   Default | Unit   | Access   |
-|--------------|---------------------------|---------------|-------------|------------|-----------|--------|----------|
-|            1 | Filter type               | no            |           0 |          2 |         1 | -      | RW       |
-|            2 | Average /uniFB01lter size | no            |           1 |          8 |         1 | -      | RW       |
-|            3 | Biquad coeff a1           | no            | -2147483648 | 2147483647 |         0 | -      | RW       |
-|            4 | Biquad coeff a2           | no            | -2147483648 | 2147483647 |         0 | -      | RW       |
-|            5 | Biquad coeff b0           | no            | -2147483648 | 2147483647 |         0 | -      | RW       |
-|            6 | Biquad coeff b1           | no            | -2147483648 | 2147483647 |         0 | -      | RW       |
-|            7 | Biquad coeff b2           | no            | -2147483648 | 2147483647 |         0 | -      | RW       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | Filter type | no | 0 | 2 | 1 | - | RW |
+| 2 | Average /uniFB01lter size | no | 1 | 8 | 1 | - | RW |
+| 3 | Biquad coeff a1 | no | -2147483648 | 2147483647 | 0 | - | RW |
+| 4 | Biquad coeff a2 | no | -2147483648 | 2147483647 | 0 | - | RW |
+| 5 | Biquad coeff b0 | no | -2147483648 | 2147483647 | 0 | - | RW |
+| 6 | Biquad coeff b1 | no | -2147483648 | 2147483647 | 0 | - | RW |
+| 7 | Biquad coeff b2 | no | -2147483648 | 2147483647 | 0 | - | RW |
 
 Table 81: Entry Description (2041h)
 
@@ -1893,8 +1893,8 @@ Description
 
 Table 82: Parameter Description (2041h)
 
-| Filter type   | Select the /uniFB01lter type 0: Disabled 1: Average 2. Biquad   |
-|---------------|-----------------------------------------------------------------|
+| Filter type | Select the /uniFB01lter type 0: Disabled 1: Average 2. Biquad |
+| - | - |
 
 ## 7.1.18 Object 2046 h : Filter Actual Torque
 
@@ -1904,28 +1904,28 @@ Object Description
 
 Table 83: Object Description (2046h)
 
-| Index   | Name                 | Object Type   | Data Type   |
-|---------|----------------------|---------------|-------------|
-| 2046 h  | Filter actual torque | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 2046 h | Filter actual torque | Variable | Record |
 
 Entry Description
 
 Table 84: Entry Description (2046h)
 
-|   Sub- index | Name                      | PDO Mapping   |         Min |        Max |   Default | Unit   | Access   |
-|--------------|---------------------------|---------------|-------------|------------|-----------|--------|----------|
-|            1 | Filter type               | no            |           0 |          2 |         1 | -      | RW       |
-|            2 | Average /uniFB01lter size | no            |           1 |          8 |         1 | -      | RW       |
-|            3 | Biquad coeff a1           | no            | -2147483648 | 2147483647 |         0 | -      | RW       |
-|            4 | Biquad coeff a2           | no            | -2147483648 | 2147483647 |         0 | -      | RW       |
-|            5 | Biquad coeff b0           | no            | -2147483648 | 2147483647 |         0 | -      | RW       |
-|            6 | Biquad coeff b1           | no            | -2147483648 | 2147483647 |         0 | -      | RW       |
-|            7 | Biquad coeff b2           | no            | -2147483648 | 2147483647 |         0 | -      | RW       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | Filter type | no | 0 | 2 | 1 | - | RW |
+| 2 | Average /uniFB01lter size | no | 1 | 8 | 1 | - | RW |
+| 3 | Biquad coeff a1 | no | -2147483648 | 2147483647 | 0 | - | RW |
+| 4 | Biquad coeff a2 | no | -2147483648 | 2147483647 | 0 | - | RW |
+| 5 | Biquad coeff b0 | no | -2147483648 | 2147483647 | 0 | - | RW |
+| 6 | Biquad coeff b1 | no | -2147483648 | 2147483647 | 0 | - | RW |
+| 7 | Biquad coeff b2 | no | -2147483648 | 2147483647 | 0 | - | RW |
 
 Table 85: Parameter Description (2046h)
 
-| Filter type   | Select the /uniFB01lter type 0: Disabled 1: Average 2. Biquad   |
-|---------------|-----------------------------------------------------------------|
+| Filter type | Select the /uniFB01lter type 0: Disabled 1: Average 2. Biquad |
+| - | - |
 
 Parameter
 
@@ -1941,28 +1941,28 @@ Object Description
 
 Table 86: Object Description (204Bh)
 
-| Index   | Name                   | Object Type   | Data Type   |
-|---------|------------------------|---------------|-------------|
-| 204B h  | Filter target velocity | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 204B h | Filter target velocity | Variable | Record |
 
 Entry Description
 
 Table 87: Entry Description (204Bh)
 
-|   Sub- index | Name                      | PDO Mapping   |         Min |        Max |   Default | Unit   | Access   |
-|--------------|---------------------------|---------------|-------------|------------|-----------|--------|----------|
-|            1 | Filter type               | no            |           0 |          2 |         1 | -      | RW       |
-|            2 | Average /uniFB01lter size | no            |           1 |          8 |         1 | -      | RW       |
-|            3 | Biquad coeff a1           | no            | -2147483648 | 2147483647 |         0 | -      | RW       |
-|            4 | Biquad coeff a2           | no            | -2147483648 | 2147483647 |         0 | -      | RW       |
-|            5 | Biquad coeff b0           | no            | -2147483648 | 2147483647 |         0 | -      | RW       |
-|            6 | Biquad coeff b1           | no            | -2147483648 | 2147483647 |         0 | -      | RW       |
-|            7 | Biquad coeff b2           | no            | -2147483648 | 2147483647 |         0 | -      | RW       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | Filter type | no | 0 | 2 | 1 | - | RW |
+| 2 | Average /uniFB01lter size | no | 1 | 8 | 1 | - | RW |
+| 3 | Biquad coeff a1 | no | -2147483648 | 2147483647 | 0 | - | RW |
+| 4 | Biquad coeff a2 | no | -2147483648 | 2147483647 | 0 | - | RW |
+| 5 | Biquad coeff b0 | no | -2147483648 | 2147483647 | 0 | - | RW |
+| 6 | Biquad coeff b1 | no | -2147483648 | 2147483647 | 0 | - | RW |
+| 7 | Biquad coeff b2 | no | -2147483648 | 2147483647 | 0 | - | RW |
 
 Table 88: Parameter Description (204Bh)
 
-| Filter type   | Select the /uniFB01lter type 0: Disabled 1: Average 2. Biquad   |
-|---------------|-----------------------------------------------------------------|
+| Filter type | Select the /uniFB01lter type 0: Disabled 1: Average 2. Biquad |
+| - | - |
 
 ## 7.1.20 Object 2050 h : Filter Actual Velocity
 
@@ -1972,9 +1972,9 @@ Object Description
 
 Table 89: Object Description (2050h)
 
-| Index   | Name                   | Object Type   | Data Type   |
-|---------|------------------------|---------------|-------------|
-| 2050 h  | Filter actual velocity | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 2050 h | Filter actual velocity | Variable | Record |
 
 Parameter
 
@@ -1986,20 +1986,20 @@ Entry Description
 
 Table 90: Entry Description (2050h)
 
-|   Sub- index | Name                      | PDO Mapping   |         Min |        Max |   Default | Unit   | Access   |
-|--------------|---------------------------|---------------|-------------|------------|-----------|--------|----------|
-|            1 | Filter type               | no            |           0 |          2 |         1 | -      | RW       |
-|            2 | Average /uniFB01lter size | no            |           1 |          8 |         1 | -      | RW       |
-|            3 | Biquad coeff a1           | no            | -2147483648 | 2147483647 |         0 | -      | RW       |
-|            4 | Biquad coeff a2           | no            | -2147483648 | 2147483647 |         0 | -      | RW       |
-|            5 | Biquad coeff b0           | no            | -2147483648 | 2147483647 |         0 | -      | RW       |
-|            6 | Biquad coeff b1           | no            | -2147483648 | 2147483647 |         0 | -      | RW       |
-|            7 | Biquad coeff b2           | no            | -2147483648 | 2147483647 |         0 | -      | RW       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | Filter type | no | 0 | 2 | 1 | - | RW |
+| 2 | Average /uniFB01lter size | no | 1 | 8 | 1 | - | RW |
+| 3 | Biquad coeff a1 | no | -2147483648 | 2147483647 | 0 | - | RW |
+| 4 | Biquad coeff a2 | no | -2147483648 | 2147483647 | 0 | - | RW |
+| 5 | Biquad coeff b0 | no | -2147483648 | 2147483647 | 0 | - | RW |
+| 6 | Biquad coeff b1 | no | -2147483648 | 2147483647 | 0 | - | RW |
+| 7 | Biquad coeff b2 | no | -2147483648 | 2147483647 | 0 | - | RW |
 
 Table 91: Parameter Description (2050h)
 
-| Filter type   | Select the /uniFB01lter type 0: Disabled 1: Average 2. Biquad   |
-|---------------|-----------------------------------------------------------------|
+| Filter type | Select the /uniFB01lter type 0: Disabled 1: Average 2. Biquad |
+| - | - |
 
 ## 7.1.21 Object 2055 h : Filter Target Position
 
@@ -2009,9 +2009,9 @@ Object Description
 
 Table 92: Object Description (2055h)
 
-| Index   | Name                   | Object Type   | Data Type   |
-|---------|------------------------|---------------|-------------|
-| 2055 h  | Filter target position | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 2055 h | Filter target position | Variable | Record |
 
 Parameter
 
@@ -2023,22 +2023,22 @@ Entry Description
 
 Table 93: Entry Description (2055h)
 
-|   Sub- index | Name                      | PDO Mapping   |         Min |        Max |   Default | Unit   | Access   |
-|--------------|---------------------------|---------------|-------------|------------|-----------|--------|----------|
-|            1 | Filter type               | no            |           0 |          2 |         1 | -      | RW       |
-|            2 | Average /uniFB01lter size | no            |           1 |          8 |         1 | -      | RW       |
-|            3 | Biquad coeff a1           | no            | -2147483648 | 2147483647 |         0 | -      | RW       |
-|            4 | Biquad coeff a2           | no            | -2147483648 | 2147483647 |         0 | -      | RW       |
-|            5 | Biquad coeff b0           | no            | -2147483648 | 2147483647 |         0 | -      | RW       |
-|            6 | Biquad coeff b1           | no            | -2147483648 | 2147483647 |         0 | -      | RW       |
-|            7 | Biquad coeff b2           | no            | -2147483648 | 2147483647 |         0 | -      | RW       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | Filter type | no | 0 | 2 | 1 | - | RW |
+| 2 | Average /uniFB01lter size | no | 1 | 8 | 1 | - | RW |
+| 3 | Biquad coeff a1 | no | -2147483648 | 2147483647 | 0 | - | RW |
+| 4 | Biquad coeff a2 | no | -2147483648 | 2147483647 | 0 | - | RW |
+| 5 | Biquad coeff b0 | no | -2147483648 | 2147483647 | 0 | - | RW |
+| 6 | Biquad coeff b1 | no | -2147483648 | 2147483647 | 0 | - | RW |
+| 7 | Biquad coeff b2 | no | -2147483648 | 2147483647 | 0 | - | RW |
 
 Description
 
 Parameter
 
-| Filter type   | Select the /uniFB01lter type 0: Disabled 1: Average 2. Biquad   |
-|---------------|-----------------------------------------------------------------|
+| Filter type | Select the /uniFB01lter type 0: Disabled 1: Average 2. Biquad |
+| - | - |
 
 ## 7.1.22 Object 205A h : Mechanical Brake
 
@@ -2046,9 +2046,9 @@ This object is used to set up and use the mechanical brake.
 
 Object Description
 
-| Index   | Name             | Object Type   | Data Type   |
-|---------|------------------|---------------|-------------|
-| 205A h  | Mechanical brake | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 205A h | Mechanical brake | Variable | Record |
 
 Table 94: Object Description (205Ah)
 
@@ -2058,24 +2058,24 @@ Entry Description
 
 Table 95: Entry Description (205Ah)
 
-|   Sub- index | Name                 | PDO Mapping   |   Min |   Max |   Default | Unit   | Access   |
-|--------------|----------------------|---------------|-------|-------|-----------|--------|----------|
-|            1 | Release brake        | no            |     0 |     1 |         0 | -      | RW       |
-|            2 | Releasing duty cycle | no            |     0 |   100 |        75 | %      | RW       |
-|            3 | Holding duty cycle   | no            |     0 |   100 |        11 | %      | RW       |
-|            4 | Releasing duration   | no            |     0 | 65535 |      1000 | ms     | RW       |
-|            5 | Enable brake output  | no            |     0 |     1 |         0 | -      | RW       |
-|            6 | Invert brake output  | no            |     0 |     1 |         0 | -      | RW       |
-|            7 | Supply voltage       | no            |     0 | 65535 |       240 | 0.1V   | RW       |
-|            8 | Resistance           | no            |     0 | 65535 |       440 | mΩ     | RW       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | Release brake | no | 0 | 1 | 0 | - | RW |
+| 2 | Releasing duty cycle | no | 0 | 100 | 75 | % | RW |
+| 3 | Holding duty cycle | no | 0 | 100 | 11 | % | RW |
+| 4 | Releasing duration | no | 0 | 65535 | 1000 | ms | RW |
+| 5 | Enable brake output | no | 0 | 1 | 0 | - | RW |
+| 6 | Invert brake output | no | 0 | 1 | 0 | - | RW |
+| 7 | Supply voltage | no | 0 | 65535 | 240 | 0.1V | RW |
+| 8 | Resistance | no | 0 | 65535 | 440 | mΩ | RW |
 
 Description
 
 Table 96: Parameter Description (205Ah)
 
-| Release brake       | Use this sub object to switch the brake PWMfunctionality 0. Brake PWMdeactivated 1. Brake PWMactivated   |
-|---------------------|----------------------------------------------------------------------------------------------------------|
-| Enable brake output | Use this sub object to switch the brake functionality 0. Brake deactivated 1. Brake activated            |
+| Release brake | Use this sub object to switch the brake PWMfunctionality 0. Brake PWMdeactivated 1. Brake PWMactivated |
+| - | - |
+| Enable brake output | Use this sub object to switch the brake functionality 0. Brake deactivated 1. Brake activated |
 
 ## 7.1.23 Object 205F h : Brake Chopper
 
@@ -2085,9 +2085,9 @@ Object Description
 
 Table 97: Object Description (205Fh)
 
-| Index   | Name          | Object Type   | Data Type   |
-|---------|---------------|---------------|-------------|
-| 205F h  | Brake chopper | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 205F h | Brake chopper | Variable | Record |
 
 Parameter
 
@@ -2095,20 +2095,20 @@ Parameter
 
 Entry Description
 
-|   Sub- index | Name           | PDO Mapping   |   Min |   Max |   Default | Unit   | Access   |
-|--------------|----------------|---------------|-------|-------|-----------|--------|----------|
-|            1 | Enable         | no            |     0 |     1 |         0 | -      | RW       |
-|            2 | Voltage limit  | no            |    50 |  1000 |       300 | 0.1V   | RW       |
-|            3 | Hysterisis     | no            |     0 |    50 |         5 | 0.1V   | RW       |
-|            4 | Type           | no            |     0 |     1 |         0 | -      | RW       |
-|            5 | Active         | no            |     0 |     1 |         0 | -      | RW       |
-|            6 | Supply voltage | no            |     0 | 65535 |       240 | 0.1V   | RW       |
-|            7 | Resistance     | no            |     0 | 65535 |     22000 | mΩ     | RW       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | Enable | no | 0 | 1 | 0 | - | RW |
+| 2 | Voltage limit | no | 50 | 1000 | 300 | 0.1V | RW |
+| 3 | Hysterisis | no | 0 | 50 | 5 | 0.1V | RW |
+| 4 | Type | no | 0 | 1 | 0 | - | RW |
+| 5 | Active | no | 0 | 1 | 0 | - | RW |
+| 6 | Supply voltage | no | 0 | 65535 | 240 | 0.1V | RW |
+| 7 | Resistance | no | 0 | 65535 | 22000 | mΩ | RW |
 
 Table 98: Entry Description (205Fh)
 
-| Type   | Select the brake chopper type 0. PWMbraking 1. Shunt braking   |
-|--------|----------------------------------------------------------------|
+| Type | Select the brake chopper type 0. PWMbraking 1. Shunt braking |
+| - | - |
 
 Description
 
@@ -2120,18 +2120,18 @@ Object Description
 
 Table 100: Object Description (2064h)
 
-| Index   | Name             | Object Type   | Data Type   |
-|---------|------------------|---------------|-------------|
-| 2064 h  | Reference switch | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 2064 h | Reference switch | Variable | Record |
 
 Entry Description
 
 Table 101: Entry Description (2064h)
 
-|   Sub- index | Name     | PDO Mapping   |   Min |   Max |   Default | Unit   | Access   |
-|--------------|----------|---------------|-------|-------|-----------|--------|----------|
-|            1 | Enable   | no            |     0 |     3 |         0 | -      | RW       |
-|            2 | Polarity | no            |     0 |     3 |         0 | -      | RW       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | Enable | no | 0 | 3 | 0 | - | RW |
+| 2 | Polarity | no | 0 | 3 | 0 | - | RW |
 
 Parameter
 
@@ -2143,21 +2143,21 @@ Object Description
 
 Table 102: Object Description (2069h)
 
-| Index   | Name       | Object Type   | Data Type   |
-|---------|------------|---------------|-------------|
-| 2069 h  | Monitoring | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 2069 h | Monitoring | Variable | Record |
 
 Entry Description
 
 Table 103: Entry Description (2069h)
 
-|   Sub- index | Name                         | PDO Mapping   |   Min |        Max |   Default | Unit   | Access   |
-|--------------|------------------------------|---------------|-------|------------|-----------|--------|----------|
-|            1 | Status /uniFB02ags           | no            |     0 | 4294967295 |         0 | -      | RO       |
-|            2 | Supply voltage               | no            |     0 |       1000 |         0 | 0.1V   | RO       |
-|            3 | Supply voltage threshold     | no            |     0 |       1000 |       480 | 0.1V   | RW       |
-|            4 | Driver temperature           | no            |   -20 |        150 |         0 | ° C    | RO       |
-|            5 | Driver temperature threshold | no            |   -20 |        150 |         0 | ° C    | RW       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | Status /uniFB02ags | no | 0 | 4294967295 | 0 | - | RO |
+| 2 | Supply voltage | no | 0 | 1000 | 0 | 0.1V | RO |
+| 3 | Supply voltage threshold | no | 0 | 1000 | 480 | 0.1V | RW |
+| 4 | Driver temperature | no | -20 | 150 | 0 | ° C | RO |
+| 5 | Driver temperature threshold | no | -20 | 150 | 0 | ° C | RW |
 
 ## 7.1.26 Object 206B h : Lower Velocity PI
 
@@ -2165,17 +2165,17 @@ Object Description
 
 Table 104: Object Description (206Bh)
 
-| Index   | Name              | Object Type   | Data Type   |
-|---------|-------------------|---------------|-------------|
-| 206B h  | Lower velocity PI | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 206B h | Lower velocity PI | Variable | Record |
 
 Entry Description
 
-|   Sub- index | Name                | PDO Mapping   |   Min |   Max |   Default | Unit   | Access   |
-|--------------|---------------------|---------------|-------|-------|-----------|--------|----------|
-|            1 | Switchover velocity | no            |     0 | 32767 |         0 | rpm    | RW       |
-|            2 | Lower velocity P    | no            |     0 | 32767 |       600 | -      | RW       |
-|            3 | Lower velocity I    | no            |     0 | 32767 |       300 | -      | RW       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | Switchover velocity | no | 0 | 32767 | 0 | rpm | RW |
+| 2 | Lower velocity P | no | 0 | 32767 | 600 | - | RW |
+| 3 | Lower velocity I | no | 0 | 32767 | 300 | - | RW |
 
 Table 105: Entry Description (206Bh)
 
@@ -2187,21 +2187,21 @@ Object Description
 
 Table 106: Object Description (206Ch)
 
-| Index   | Name                  | Object Type   | Data Type   |
-|---------|-----------------------|---------------|-------------|
-| 206C h  | Linear drive settings | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 206C h | Linear drive settings | Variable | Record |
 
 Entry Description
 
 Table 107: Entry Description (206Ch)
 
-|   Sub- index | Name             | PDO Mapping   |         Min |        Max |   Default | Unit   | Access   |
-|--------------|------------------|---------------|-------------|------------|-----------|--------|----------|
-|            1 | Ramp velocity    | no            | -2147483647 | 2147483647 |         0 | µ m/s  | RO       |
-|            2 | Ramp position    | no            | -2147483647 | 2147483647 |         0 | µ m    | RW       |
-|            3 | Velocity window  | no            |           0 |   10000000 |    125000 | µ m/s  | RW       |
-|            4 | Position window  | no            |           0 | 4294967295 |    500000 | µ m    | RW       |
-|            5 | Catchup velocity | no            |           0 |   10000000 |         0 | µ m/s  | RW       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | Ramp velocity | no | -2147483647 | 2147483647 | 0 | µ m/s | RO |
+| 2 | Ramp position | no | -2147483647 | 2147483647 | 0 | µ m | RW |
+| 3 | Velocity window | no | 0 | 10000000 | 125000 | µ m/s | RW |
+| 4 | Position window | no | 0 | 4294967295 | 500000 | µ m | RW |
+| 5 | Catchup velocity | no | 0 | 10000000 | 0 | µ m/s | RW |
 
 ## 7.1.28 Object 206D h : Driver Status
 
@@ -2211,16 +2211,16 @@ Object Description
 
 Table 108: Object Description (206Dh)
 
-| Index   | Name          | Object Type   | Data Type   |
-|---------|---------------|---------------|-------------|
-| 206D h  | Driver status | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 206D h | Driver status | Variable | Record |
 
 Entry Description
 
-|   Sub- index | Name                          | PDO Mapping   |   Min |   Max |   Default | Unit   | Access   |
-|--------------|-------------------------------|---------------|-------|-------|-----------|--------|----------|
-|            1 | Driver status /uniFB02ag      | no            |     0 | 65535 |         0 | -      | RO       |
-|            2 | Clear driver error /uniFB02ag | no            |     0 |     1 |         0 | -      | RW       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | Driver status /uniFB02ag | no | 0 | 65535 | 0 | - | RO |
+| 2 | Clear driver error /uniFB02ag | no | 0 | 1 | 0 | - | RW |
 
 Table 109: Entry Description (206Dh)
 
@@ -2232,17 +2232,17 @@ Object Description
 
 Table 110: Object Description (206Eh)
 
-| Index   | Name                  | Object Type   | Data Type   |
-|---------|-----------------------|---------------|-------------|
-| 206E h  | Controller initialize | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 206E h | Controller initialize | Variable | Record |
 
 Entry Description
 
 Table 111: Entry Description (206Eh)
 
-|   Sub- index | Name                  | PDO Mapping   |   Min |   Max |   Default | Unit   | Access   |
-|--------------|-----------------------|---------------|-------|-------|-----------|--------|----------|
-|            0 | Controller initialize | no            |     0 |     1 |         0 | -      | RW       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 0 | Controller initialize | no | 0 | 1 | 0 | - | RW |
 
 ## 7.1.30 Object 207D h : Switch Parameters
 
@@ -2250,25 +2250,25 @@ Object Description
 
 Table 112: Object Description (207Dh)
 
-| Index   | Name              | Object Type   | Data Type   |
-|---------|-------------------|---------------|-------------|
-| 207D h  | Switch parameters | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 207D h | Switch parameters | Variable | Record |
 
 Entry Description
 
 Table 113: Entry Description (207Dh)
 
-|   Sub- index | Name              | PDO Mapping   |   Min |        Max |   Default | Unit   | Access   |
-|--------------|-------------------|---------------|-------|------------|-----------|--------|----------|
-|            0 | Switch parameters | no            |     0 | 4294967295 |         0 | -      | RW       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 0 | Switch parameters | no | 0 | 4294967295 | 0 | - | RW |
 
 ## 7.1.31 Object 2082 h : Home Offset Display
 
 Object Description
 
-| Index   | Name                | Object Type   | Data Type   |
-|---------|---------------------|---------------|-------------|
-| 2082 h  | Home offset display | Variable      | INTEGER32   |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 2082 h | Home offset display | Variable | INTEGER32 |
 
 Table 114: Object Description (2082h)
 
@@ -2278,9 +2278,9 @@ Entry Description
 
 Table 115: Entry Description (2082h)
 
-|   Sub- index | Name                | PDO Mapping   |         Min |        Max |   Default | Unit   | Access   |
-|--------------|---------------------|---------------|-------------|------------|-----------|--------|----------|
-|            0 | Home offset display | no            | -2147483648 | 2147483647 |         0 | -      | RW       |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 0 | Home offset display | no | -2147483648 | 2147483647 | 0 | - | RW |
 
 ## 7.1.32 Object 2702 h : Device Digital Inputs
 
@@ -2288,34 +2288,34 @@ Bit De/uniFB01nitions
 
 Table 116: Bit De/uniFB01nitions (2702 h )
 
-|   Bit | Description   |
-|-------|---------------|
-|     0 | REF_R         |
-|     1 | REF_L         |
+| Bit | Description |
+| - | - |
+| 0 | REF_R |
+| 1 | REF_L |
 
 Object Description
 
 Table 117: Object Description (2702h)
 
-| Index   | Name                  | Object Type   | Data Type   |
-|---------|-----------------------|---------------|-------------|
-| 2702 h  | Device digital inputs | Variable      | UNSIGNED32  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 2702 h | Device digital inputs | Variable | UNSIGNED32 |
 
 Entry Description
 
 Table 118: Entry Description (2702h)
 
-|   Sub- index | Name                  | PDO Mapping   |   Min |   Max |   Default | Unit   | Access   |
-|--------------|-----------------------|---------------|-------|-------|-----------|--------|----------|
-|            0 | Device digital inputs | no            |     0 |     3 |         0 | -      | R        |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 0 | Device digital inputs | no | 0 | 3 | 0 | - | R |
 
 ## 7.1.33 Object 270E h : Device Analog Inputs
 
 Object Description
 
-| Index   | Name                 | Object Type   | Data Type   |
-|---------|----------------------|---------------|-------------|
-| 270E h  | Device analog inputs | Variable      | Record      |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 270E h | Device analog inputs | Variable | Record |
 
 Table 119: Object Description (270Eh)
 
@@ -2325,14 +2325,14 @@ Entry Description
 
 Table 120: Entry Description (270Eh)
 
-|   Sub- index | Name            | PDO Mapping   |   Min |   Max |   Default | Unit   | Access   |
-|--------------|-----------------|---------------|-------|-------|-----------|--------|----------|
-|            1 | ADC_u           | no            |     0 |  4095 |         0 |        | R        |
-|            2 | ADC_v           | no            |     0 |  4095 |         0 |        | R        |
-|            3 | ADC_w           | no            |     0 |  4095 |         0 |        | R        |
-|            4 | ADC voltage     | no            |     0 |  4095 |         0 |        | R        |
-|            5 | ADC temperature | no            |     0 |  4095 |         0 |        | R        |
-|            6 | ADC ain         | no            |     0 |  4095 |         0 |        | R        |
+| Sub- index | Name | PDO Mapping | Min | Max | Default | Unit | Access |
+| - | - | - | - | - | - | - | - |
+| 1 | ADC_u | no | 0 | 4095 | 0 |  | R |
+| 2 | ADC_v | no | 0 | 4095 | 0 |  | R |
+| 3 | ADC_w | no | 0 | 4095 | 0 |  | R |
+| 4 | ADC voltage | no | 0 | 4095 | 0 |  | R |
+| 5 | ADC temperature | no | 0 | 4095 | 0 |  | R |
+| 6 | ADC ain | no | 0 | 4095 | 0 |  | R |
 
 ADC value of the analog input pins AIN0 to AIN2, as well as ADC values of some on-board voltages.
 
@@ -2361,18 +2361,18 @@ Value De/uniFB01nition
 
 Table 121: Value Description (605Ah)
 
-|   Value | De/uniFB01nition                                                 |
-|---------|------------------------------------------------------------------|
-|       1 | Slow down on slow down ramp and transit into switch on disabled  |
-|       2 | Slow down on quick stop ramp and transit into switch on disabled |
-|       5 | Slow down on slow down ramp and stay in quick stop active        |
-|       6 | Slow down on quick stop ramp and stay in quick stop active       |
+| Value | De/uniFB01nition |
+| - | - |
+| 1 | Slow down on slow down ramp and transit into switch on disabled |
+| 2 | Slow down on quick stop ramp and transit into switch on disabled |
+| 5 | Slow down on slow down ramp and stay in quick stop active |
+| 6 | Slow down on quick stop ramp and stay in quick stop active |
 
 Object Description
 
-| Index   | Name                   | Object Type   | Data Type   |
-|---------|------------------------|---------------|-------------|
-| 605A h  | Quick Stop Option Code | Variable      | SIGNED16    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 605A h | Quick Stop Option Code | Variable | SIGNED16 |
 
 Table 122: Object Description (605Ah)
 
@@ -2382,9 +2382,9 @@ Entry Description
 
 Table 123: Entry Description (605Ah)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | rw       | no            | 1/2/5/6       |               2 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | no | 1/2/5/6 | 2 |
 
 ## 8.1.2 Object 605B h : Shutdown Option Code
 
@@ -2394,25 +2394,25 @@ Value De/uniFB01nition
 
 Table 124: Value Description (605Bh)
 
-|   Value | De/uniFB01nition                                    |
-|---------|-----------------------------------------------------|
-|       0 | Disable drive function (switch off the power stage) |
+| Value | De/uniFB01nition |
+| - | - |
+| 0 | Disable drive function (switch off the power stage) |
 
 Object Description
 
 Table 125: Object Description (605Bh)
 
-| Index   | Name                 | Object Type   | Data Type   |
-|---------|----------------------|---------------|-------------|
-| 605B h  | Shutdown Option Code | Variable      | SIGNED16    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 605B h | Shutdown Option Code | Variable | SIGNED16 |
 
 Entry Description
 
 Table 126: Entry Description (605Bh)
 
-|   Sub-index | Access   | PDO Mapping   |   Value Range |   Default Value |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | rw       | no            |             0 |               0 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | no | 0 | 0 |
 
 ## 8.1.3 Object 605C h : Disable Operation Option Code
 
@@ -2420,9 +2420,9 @@ This object indicates what action is performed if there is a transition from ope
 
 Value De/uniFB01nition
 
-|   Value | De/uniFB01nition            |
-|---------|-----------------------------|
-|       1 | Slow down on slow down ramp |
+| Value | De/uniFB01nition |
+| - | - |
+| 1 | Slow down on slow down ramp |
 
 Table 127: Value Description (605Ch)
 
@@ -2432,17 +2432,17 @@ Object Description
 
 Table 128: Object Description (605Ch)
 
-| Index   | Name                          | Object Type   | Data Type   |
-|---------|-------------------------------|---------------|-------------|
-| 605C h  | Disable Operation Option Code | Variable      | SIGNED16    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 605C h | Disable Operation Option Code | Variable | SIGNED16 |
 
 Entry Description
 
 Table 129: Entry Description (605Ch)
 
-|   Sub-index | Access   | PDO Mapping   |   Value Range |   Default Value |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | rw       | no            |             1 |               1 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | no | 1 | 1 |
 
 ## 8.1.4 Object 605D h : Halt Option Code
 
@@ -2452,25 +2452,25 @@ Value De/uniFB01nition
 
 Table 130: Value Description (605Dh)
 
-|   Value | De/uniFB01nition                                          |
-|---------|-----------------------------------------------------------|
-|       1 | Slow down on slow down ramp and stay in operation enabled |
+| Value | De/uniFB01nition |
+| - | - |
+| 1 | Slow down on slow down ramp and stay in operation enabled |
 
 Object Description
 
 Table 131: Object Description (605Dh)
 
-| Index   | Name             | Object Type   | Data Type   |
-|---------|------------------|---------------|-------------|
-| 605D h  | Halt Option Code | Variable      | SIGNED16    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 605D h | Halt Option Code | Variable | SIGNED16 |
 
 Entry Description
 
 Table 132: Entry Description (605Dh)
 
-|   Sub-index | Access   | PDO Mapping   |   Value Range |   Default Value |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | rw       | no            |             1 |               1 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | no | 1 | 1 |
 
 ## 8.1.5 Object 605E h : Fault Reaction Option Code
 
@@ -2482,25 +2482,25 @@ Value De/uniFB01nition
 
 Table 133: Value Description (605Eh)
 
-|   Value | De/uniFB01nition             |
-|---------|------------------------------|
-|       2 | Slow down on quick stop ramp |
+| Value | De/uniFB01nition |
+| - | - |
+| 2 | Slow down on quick stop ramp |
 
 Object Description
 
 Table 134: Object Description (605Eh)
 
-| Index   | Name                       | Object Type   | Data Type   |
-|---------|----------------------------|---------------|-------------|
-| 605E h  | Fault Reaction Option Code | Variable      | SIGNED16    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 605E h | Fault Reaction Option Code | Variable | SIGNED16 |
 
 Entry Description
 
 Table 135: Entry Description (605Eh)
 
-|   Sub-index | Access   | PDO Mapping   |   Value Range |   Default Value |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | rw       | no            |             2 |               2 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | no | 2 | 2 |
 
 ## 8.1.6 Object 6060 h : Modes of Operation
 
@@ -2510,15 +2510,15 @@ Value De/uniFB01nition
 
 Table 136: Value Description (6060h)
 
-|   Value | Mode                                   |
-|---------|----------------------------------------|
-|       0 | No mode                                |
-|       1 | Pro/uniFB01le position mode (pp)       |
-|       3 | Pro/uniFB01le velocity mode (pv)       |
-|       6 | Homing mode (hm)                       |
-|       8 | Cyclic synchronous position mode (csp) |
-|       9 | Cyclic synchronous velocity mode (csv) |
-|      10 | Cyclic synchronous torque mode (cst)   |
+| Value | Mode |
+| - | - |
+| 0 | No mode |
+| 1 | Pro/uniFB01le position mode (pp) |
+| 3 | Pro/uniFB01le velocity mode (pv) |
+| 6 | Homing mode (hm) |
+| 8 | Cyclic synchronous position mode (csp) |
+| 9 | Cyclic synchronous velocity mode (csv) |
+| 10 | Cyclic synchronous torque mode (cst) |
 
 The motor does not run when the operating mode is set to 0. It is stopped when the motor is running in one of the supported operating modes and the operating mode is then switched to 0.
 
@@ -2528,17 +2528,17 @@ Object Description
 
 Table 137: Object Description (6060h)
 
-| Index   | Name               | Object Type   | Data Type   |
-|---------|--------------------|---------------|-------------|
-| 6060 h  | Modes of Operation | Variable      | SIGNED8     |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6060 h | Modes of Operation | Variable | SIGNED8 |
 
 Entry Description
 
 Table 138: Entry Description (6060h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | rw       | yes           | See Table 136 |               0 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | yes | See Table 136 | 0 |
 
 ## 8.1.7 Object 6061 h : Modes of Operation Display
 
@@ -2548,23 +2548,23 @@ Value De/uniFB01nition
 
 Table 139: Value Description (6061h)
 
-|   Value | Mode                                   |
-|---------|----------------------------------------|
-|       0 | No mode                                |
-|       1 | Pro/uniFB01le position mode (pp)       |
-|       3 | Pro/uniFB01le velocity mode (pv)       |
-|       6 | Homing mode (hm)                       |
-|       8 | Cyclic synchronous position mode (csp) |
-|       9 | Cyclic synchronous velocity mode (csv) |
-|      10 | Cyclic synchronous torque mode (cst)   |
+| Value | Mode |
+| - | - |
+| 0 | No mode |
+| 1 | Pro/uniFB01le position mode (pp) |
+| 3 | Pro/uniFB01le velocity mode (pv) |
+| 6 | Homing mode (hm) |
+| 8 | Cyclic synchronous position mode (csp) |
+| 9 | Cyclic synchronous velocity mode (csv) |
+| 10 | Cyclic synchronous torque mode (cst) |
 
 The motor does not run when the operating mode is set to 0. It is stopped when the motor is running in one of the supported operating modes and the operating mode is then switched to 0.
 
 Object Description
 
-| Index   | Name                       | Object Type   | Data Type   |
-|---------|----------------------------|---------------|-------------|
-| 6061 h  | Modes of Operation Display | Variable      | SIGNED8     |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6061 h | Modes of Operation Display | Variable | SIGNED8 |
 
 Table 140: Object Description (6061h)
 
@@ -2574,9 +2574,9 @@ Entry Description
 
 Table 141: Entry Description (6061h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | rw       | yes           | See Table 139 |               0 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | yes | See Table 139 | 0 |
 
 ## 8.1.8 Object 60FD h : Digital Inputs
 
@@ -2586,17 +2586,17 @@ This object contains the states of the digital inputs of the module. Starting fr
 
 Table 142: Object Description (60FDh)
 
-| Index   | Name           | Object Type   | Data Type   |
-|---------|----------------|---------------|-------------|
-| 60FD h  | Digital Inputs | Variable      | UNSIGNED32  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 60FD h | Digital Inputs | Variable | UNSIGNED32 |
 
 Entry Description
 
 Table 143: Entry Description (60FDh)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | ro       | yes           | UNSIGNED32    |               0 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | ro | yes | UNSIGNED32 | 0 |
 
 ## 8.1.9 Object 6502 h : Supported Drive Modes
 
@@ -2608,34 +2608,34 @@ Value De/uniFB01nition
 
 Table 144: Value De/uniFB01nition (6502 h )
 
-|   Bit | Mode                                   |
-|-------|----------------------------------------|
-|     0 | Pro/uniFB01le position mode (pp)       |
-|     1 | Velocity mode (vl)                     |
-|     2 | Pro/uniFB01le velocity mode (pv)       |
-|     3 | Torque mode (tq)                       |
-|     4 | Reserved                               |
-|     5 | Homing mode (hm)                       |
-|     6 | Interpolated position mode (ip)        |
-|     7 | Cyclic synchronous position mode (csp) |
-|     8 | Cyclic synchronous velocity mode (csv) |
-|     9 | Cyclic synchronous torque mode (cst)   |
+| Bit | Mode |
+| - | - |
+| 0 | Pro/uniFB01le position mode (pp) |
+| 1 | Velocity mode (vl) |
+| 2 | Pro/uniFB01le velocity mode (pv) |
+| 3 | Torque mode (tq) |
+| 4 | Reserved |
+| 5 | Homing mode (hm) |
+| 6 | Interpolated position mode (ip) |
+| 7 | Cyclic synchronous position mode (csp) |
+| 8 | Cyclic synchronous velocity mode (csv) |
+| 9 | Cyclic synchronous torque mode (cst) |
 
 Object Description
 
 Table 145: Object Description (6502h)
 
-| Index   | Name                  | Object Type   | Data Type   |
-|---------|-----------------------|---------------|-------------|
-| 6502 h  | Supported Drive Modes | Variable      | UNSIGNED32  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6502 h | Supported Drive Modes | Variable | UNSIGNED32 |
 
 Entry Description
 
 Table 146: Entry Description (6502h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   | Default Value               |
-|-------------|----------|---------------|---------------|-----------------------------|
-|           0 | ro       | no            | UNSIGNED32    | Depends on supported modes. |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | ro | no | UNSIGNED32 | Depends on supported modes. |
 
 ## 8.1.10 Object 67FF h : Single Device Type
 
@@ -2647,30 +2647,30 @@ Value De/uniFB01nition
 
 Table 147: Value De/uniFB01nition (67FF h )
 
-| Bit     | Meaning                                            |
-|---------|----------------------------------------------------|
-| 0...15  | Device pro/uniFB01le number                        |
-| 16      | Frequency converter (0 = no, 1 = yes)              |
-| 17      | Servo drive (0 = no, 1 = yes)                      |
-| 18      | Stepper motor (0 = no, 1 = yes)                    |
-| 19...21 | Reserved                                           |
-| 22      | PDO set for generic drive device (0 = yes, 1 = no) |
-| 23      | Multi device module (0 = no, 1 = yes)              |
-| 24...31 | Reserved                                           |
+| Bit | Meaning |
+| - | - |
+| 0...15 | Device pro/uniFB01le number |
+| 16 | Frequency converter (0 = no, 1 = yes) |
+| 17 | Servo drive (0 = no, 1 = yes) |
+| 18 | Stepper motor (0 = no, 1 = yes) |
+| 19...21 | Reserved |
+| 22 | PDO set for generic drive device (0 = yes, 1 = no) |
+| 23 | Multi device module (0 = no, 1 = yes) |
+| 24...31 | Reserved |
 
 Object Description
 
 Table 148: Object Description (67FFh)
 
-| Index   | Name               | Object Type   | Data Type   |
-|---------|--------------------|---------------|-------------|
-| 67ff h  | Single Device Type | Variable      | UNSIGNED32  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 67ff h | Single Device Type | Variable | UNSIGNED32 |
 
 Entry Description
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   | Default Value               |
-|-------------|----------|---------------|---------------|-----------------------------|
-|           0 | ro       | no            | UNSIGNED32    | Depends on individual axis. |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | ro | no | UNSIGNED32 | Depends on individual axis. |
 
 Table 149: Entry Description (67FFh)
 
@@ -2710,36 +2710,36 @@ Legend: nu = not used; r = reserved; oms = operation mode speci/uniFB01c; h = ha
 
 Table 150: Structure of the Controlword in pp Mode
 
-| 15   | 11 10   | 9   | 8   | 7   | 6   | 4   | 3   | 2   | 1   | 0   |
-|------|---------|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-| nu   | nu      | r   | oms | h   | fr  | oms | eo  | qs  | ev  | so  |
-| MSB  | MSB     |     |     |     |     |     |     |     |     | LSB |
+| 15 | 11 10 | 9 | 8 | 7 | 6 | 4 | 3 | 2 | 1 | 0 |
+| - | - | - | - | - | - | - | - | - | - | - |
+| nu | nu | r | oms | h | fr | oms | eo | qs | ev | so |
+| MSB | MSB |  |  |  |  |  |  |  |  | LSB |
 
 Operation Mode Speci/uniFB01c Bits in pp Mode
 
 Table 151: Operation Mode Speci/uniFB01c Bits in pp Mode
 
-|   Bit | Name               | De/uniFB01nition                                          |
-|-------|--------------------|-----------------------------------------------------------|
-|     4 | New set point      | 0-to-1: the next positioning is started.                  |
-|     5 | Change immediately | Not supported.                                            |
-|     6 | Absolute/relative  | 0: New position is absolute. 1: New position is relative. |
-|     9 | Change set point   | Not supported.                                            |
+| Bit | Name | De/uniFB01nition |
+| - | - | - |
+| 4 | New set point | 0-to-1: the next positioning is started. |
+| 5 | Change immediately | Not supported. |
+| 6 | Absolute/relative | 0: New position is absolute. 1: New position is relative. |
+| 9 | Change set point | Not supported. |
 
 Command Coding
 
-| Controlword                    | Controlword   | Controlword   | Controlword   | Controlword   | Controlword   | Controlword   |
-|--------------------------------|---------------|---------------|---------------|---------------|---------------|---------------|
-| Command                        | Bits of       | Bits of       | Bits of       | Bits of       | Bits of       | Transitions   |
-|                                | Bit 7         | Bit 3         | Bit 2         | Bit 1         | Bit 0         |               |
-| Shutdown                       | 0             | x             | 1             | 1             | 0             | 2, 6, 8       |
-| Switch on                      | 0             | 0             | 1             | 1             | 1             | 3             |
-| Switch on and enable operation | 0             | 1             | 1             | 1             | 1             | 3, 4          |
-| Disable voltage                | 0             | x             | x             | 0             | x             | 7, 9, 10, 12  |
-| Quick stop                     | 0             | x             | 0             | 1             | x             | 7, 10, 11     |
-| Disable operation              | 0             | 0             | 1             | 1             | 1             | 5             |
-| Enable operation               | 0             | 1             | 1             | 1             | 1             | 4, 16         |
-| Fault reset                    | 0-to-1        | x             | x             | x             | x             | 15            |
+| Controlword | Controlword | Controlword | Controlword | Controlword | Controlword | Controlword |
+| - | - | - | - | - | - | - |
+| Command | Bits of | Bits of | Bits of | Bits of | Bits of | Transitions |
+|  | Bit 7 | Bit 3 | Bit 2 | Bit 1 | Bit 0 |  |
+| Shutdown | 0 | x | 1 | 1 | 0 | 2, 6, 8 |
+| Switch on | 0 | 0 | 1 | 1 | 1 | 3 |
+| Switch on and enable operation | 0 | 1 | 1 | 1 | 1 | 3, 4 |
+| Disable voltage | 0 | x | x | 0 | x | 7, 9, 10, 12 |
+| Quick stop | 0 | x | 0 | 1 | x | 7, 10, 11 |
+| Disable operation | 0 | 0 | 1 | 1 | 1 | 5 |
+| Enable operation | 0 | 1 | 1 | 1 | 1 | 4, 16 |
+| Fault reset | 0-to-1 | x | x | x | x | 15 |
 
 Table 152: Command Coding
 
@@ -2749,17 +2749,17 @@ Object Description
 
 Table 153: Object Description (6040h in pp Mode)
 
-| Index   | Name        | Object Type   | Data Type   |
-|---------|-------------|---------------|-------------|
-| 6040 h  | Controlword | Variable      | UNSIGNED16  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6040 h | Controlword | Variable | UNSIGNED16 |
 
 Entry Description
 
 Table 154: Entry Description (6040h in pp Mode)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range               | Default Value             |
-|-------------|----------|---------------|---------------------------|---------------------------|
-|           0 | rw       | yes           | See command coding above. | See command coding above. |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | yes | See command coding above. | See command coding above. |
 
 ## 9.1.2 Object 6041 h : Statusword
 
@@ -2773,17 +2773,17 @@ Legend: nu = not used; r = reserved; oms = operation mode speci/uniFB01c; h = ha
 
 Table 155: Structure of the Statusword in pp Mode
 
-| 15   | 14   | 13   | 12   | 11   | 10   | 9   | 8   | 7   | 6   | 5   | 4   | 3   | 2   | 1   | 0    |
-|------|------|------|------|------|------|-----|-----|-----|-----|-----|-----|-----|-----|-----|------|
-| dir  | mot  | oms  |      | ila  | tr   | rm  | ms  | w   | sod | qs  | ve  | f   | oe  | so  | rtso |
-| MSB  |      |      |      |      |      |     |     |     |     |     |     |     |     |     | LSB  |
+| 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| dir | mot | oms |  | ila | tr | rm | ms | w | sod | qs | ve | f | oe | so | rtso |
+| MSB |  |  |  |  |  |  |  |  |  |  |  |  |  |  | LSB |
 
 Manufacturer Speci/uniFB01c Bits
 
-|   Bit | Name                  | De/uniFB01nition                          |
-|-------|-----------------------|-------------------------------------------|
-|    14 | Motor activity        | 0: Motor stands still. 1: Motor rotates.  |
-|    15 | Direction of rotation | This bit shows the direction of rotation. |
+| Bit | Name | De/uniFB01nition |
+| - | - | - |
+| 14 | Motor activity | 0: Motor stands still. 1: Motor rotates. |
+| 15 | Direction of rotation | This bit shows the direction of rotation. |
 
 Table 156: Manufacturer Speci/uniFB01c Bits
 
@@ -2793,42 +2793,42 @@ Operation Mode Speci/uniFB01c Bits in pp Mode
 
 Table 157: Operation Mode Speci/uniFB01c Bits in pp Mode
 
-|   Bit | Name                   | De/uniFB01nition                                       |
-|-------|------------------------|--------------------------------------------------------|
-|    10 | Target reached         | Set when the motor is within the position window.      |
-|    12 | Set point acknowledged | 0: Set point processed. 1: Set point still in process. |
-|    13 | Following error        | Not supported.                                         |
+| Bit | Name | De/uniFB01nition |
+| - | - | - |
+| 10 | Target reached | Set when the motor is within the position window. |
+| 12 | Set point acknowledged | 0: Set point processed. 1: Set point still in process. |
+| 13 | Following error | Not supported. |
 
 State Coding
 
 Object Description
 
-| Statusword            | FSA State              |
-|-----------------------|------------------------|
+| Statusword | FSA State |
+| - | - |
 | xxxx xxxx x0xx 0000 h | Not ready to switch on |
-| xxxx xxxx x1xx 0000 h | Switch on disabled     |
-| xxxx xxxx x01x 0001 h | Ready to switch on     |
-| xxxx xxxx x01x 0011 h | Switched on            |
-| xxxx xxxx x01x 0111 h | Operation enabled      |
-| xxxx xxxx x00x 0111 h | Quick stop active      |
-| xxxx xxxx x0xx 1111 h | Fault reaction active  |
-| xxxx xxxx x0xx 1000 h | Fault                  |
+| xxxx xxxx x1xx 0000 h | Switch on disabled |
+| xxxx xxxx x01x 0001 h | Ready to switch on |
+| xxxx xxxx x01x 0011 h | Switched on |
+| xxxx xxxx x01x 0111 h | Operation enabled |
+| xxxx xxxx x00x 0111 h | Quick stop active |
+| xxxx xxxx x0xx 1111 h | Fault reaction active |
+| xxxx xxxx x0xx 1000 h | Fault |
 
 Table 158: State Coding
 
 Table 159: Object Description (6041h in pp Mode)
 
-| Index   | Name        | Object Type   | Data Type   |
-|---------|-------------|---------------|-------------|
-| 6041 h  | Controlword | Variable      | UNSIGNED16  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6041 h | Controlword | Variable | UNSIGNED16 |
 
 Entry Description
 
 Table 160: Entry Description (6041h in pp Mode)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range             | Default Value           |
-|-------------|----------|---------------|-------------------------|-------------------------|
-|           0 | rw       | yes           | See state coding above. | See state coding above. |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | yes | See state coding above. | See state coding above. |
 
 ## 9.1.3 Object 6062 h : Position Demand Value
 
@@ -2840,17 +2840,17 @@ Object Description
 
 Table 161: Object Description (6062h)
 
-| Index   | Name                  | Object Type   | Data Type   |
-|---------|-----------------------|---------------|-------------|
-| 6062 h  | Position Demand Value | Variable      | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6062 h | Position Demand Value | Variable | SIGNED32 |
 
 Entry Description
 
 Table 162: Entry Description (6062h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   | Default Value   |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | ro       | yes           | SIGNED32      | no              |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | ro | yes | SIGNED32 | no |
 
 ## 9.1.4 Object 6063 h : Position Actual Internal Value
 
@@ -2860,17 +2860,17 @@ Object Description
 
 Table 163: Object Description (6063h)
 
-| Index   | Name                           | Object Type   | Data Type   |
-|---------|--------------------------------|---------------|-------------|
-| 6063 h  | Position Actual Internal Value | Variable      | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6063 h | Position Actual Internal Value | Variable | SIGNED32 |
 
 Entry Description
 
 Table 164: Entry Description (6063h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   | Default Value   |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | ro       | yes           | SIGNED32      | no              |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | ro | yes | SIGNED32 | no |
 
 ## 9.1.5 Object 6064 h : Position Actual Value
 
@@ -2878,9 +2878,9 @@ This object provides the actual value of the position measurement device. It alw
 
 Object Description
 
-| Index   | Name                  | Object Type   | Data Type   |
-|---------|-----------------------|---------------|-------------|
-| 6064 h  | Position Actual Value | Variable      | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6064 h | Position Actual Value | Variable | SIGNED32 |
 
 Table 165: Object Description (6064h)
 
@@ -2890,9 +2890,9 @@ Entry Description
 
 Table 166: Entry Description (6064h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   | Default Value   |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | ro       | yes           | SIGNED32      | no              |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | ro | yes | SIGNED32 | no |
 
 ## 9.1.6 Object 6067 h : Position Window
 
@@ -2902,17 +2902,17 @@ Object Description
 
 Table 167: Object Description (6067h)
 
-| Index   | Name            | Object Type   | Data Type   |
-|---------|-----------------|---------------|-------------|
-| 6067 h  | Position Window | Variable      | UNSIGNED32  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6067 h | Position Window | Variable | UNSIGNED32 |
 
 Entry Description
 
 Table 168: Entry Description (6067h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   | Default Value   |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | rw       | no            | UNSIGNED32    | FFFFFFFF h      |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | no | UNSIGNED32 | FFFFFFFF h |
 
 ## 9.1.7 Object 6068 h : Position Window Time
 
@@ -2920,9 +2920,9 @@ This object indicates the con/uniFB01gured time, during which the actual positio
 
 Object Description
 
-| Index   | Name                 | Object Type   | Data Type   |
-|---------|----------------------|---------------|-------------|
-| 6068 h  | Position Window Time | Variable      | UNSIGNED16  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6068 h | Position Window Time | Variable | UNSIGNED16 |
 
 Table 169: Object Description (6068h)
 
@@ -2932,9 +2932,9 @@ Entry Description
 
 Table 170: Entry Description (6068h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | rw       | no            | UNSIGNED16    |               0 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | no | UNSIGNED16 | 0 |
 
 ## 9.1.8 Object 606C h : Velocity Actual Value
 
@@ -2944,17 +2944,17 @@ Object Description
 
 Table 171: Object Description (606Ch)
 
-| Index   | Name                  | Object Type   | Data Type   |
-|---------|-----------------------|---------------|-------------|
-| 606C h  | Velocity Actual Value | Variable      | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 606C h | Velocity Actual Value | Variable | SIGNED32 |
 
 Entry Description
 
 Table 172: Entry Description (606Ch)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   | Default Value   |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | ro       | yes           | SIGNED32      | no              |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | ro | yes | SIGNED32 | no |
 
 ## 9.1.9 Object 607A h : Target Position
 
@@ -2964,15 +2964,15 @@ Object Description
 
 Table 173: Object Description (607Ah in pp Mode)
 
-| Index   | Name            | Object Type   | Data Type   |
-|---------|-----------------|---------------|-------------|
-| 607A h  | Target Position | Variable      | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 607A h | Target Position | Variable | SIGNED32 |
 
 Entry Description
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | rw       | yes           | SIGNED32      |               0 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | yes | SIGNED32 | 0 |
 
 Table 174: Entry Description (607Ah in pp Mode)
 
@@ -2988,18 +2988,18 @@ Object Description
 
 Table 175: Object Description (607Dh)
 
-| Index   | Name                    | Object Type   | Data Type   |
-|---------|-------------------------|---------------|-------------|
-| 607D h  | Software Position Limit | Array         | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 607D h | Software Position Limit | Array | SIGNED32 |
 
 Entry Description
 
 Table 176: Entry Description (607Dh)
 
-|   Sub-index | Description            | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|------------------------|----------|---------------|---------------|-----------------|
-|           1 | Minimum Position Limit | rw       | no            | SIGNED32      |     -2147483648 |
-|           2 | Maximum Position Limit | rw       | no            | SIGNED32      |      2147483647 |
+| Sub-index | Description | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - | - |
+| 1 | Minimum Position Limit | rw | no | SIGNED32 | -2147483648 |
+| 2 | Maximum Position Limit | rw | no | SIGNED32 | 2147483647 |
 
 ## 9.1.11 Object 6081 h : Pro/uniFB01le Velocity
 
@@ -3009,15 +3009,15 @@ Object Description
 
 Table 177: Object Description (6081h)
 
-| Index   | Name                   | Object Type   | Data Type   |
-|---------|------------------------|---------------|-------------|
-| 6081 h  | Pro/uniFB01le Velocity | Variable      | UNSIGNED32  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6081 h | Pro/uniFB01le Velocity | Variable | UNSIGNED32 |
 
 Entry Description
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | rw       | yes           | UNSIGNED32    |               0 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | yes | UNSIGNED32 | 0 |
 
 Table 178: Entry Description (6081h)
 
@@ -3033,17 +3033,17 @@ Object Description
 
 Table 179: Object Description (6083h)
 
-| Index   | Name                       | Object Type   | Data Type   |
-|---------|----------------------------|---------------|-------------|
-| 6083 h  | Pro/uniFB01le Acceleration | Variable      | UNSIGNED32  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6083 h | Pro/uniFB01le Acceleration | Variable | UNSIGNED32 |
 
 Entry Description
 
 Table 180: Entry Description (6083h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | rw       | yes           | UNSIGNED32    |               0 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | yes | UNSIGNED32 | 0 |
 
 ## 9.1.13 Object 6084 h : Pro/uniFB01le Deceleration
 
@@ -3053,17 +3053,17 @@ Object Description
 
 Table 181: Object Description (6084h)
 
-| Index   | Name                       | Object Type   | Data Type   |
-|---------|----------------------------|---------------|-------------|
-| 6084 h  | Pro/uniFB01le Deceleration | Variable      | UNSIGNED32  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6084 h | Pro/uniFB01le Deceleration | Variable | UNSIGNED32 |
 
 Entry Description
 
 Table 182: Entry Description (6084h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | ro       | no            | UNSIGNED32    |               0 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | ro | no | UNSIGNED32 | 0 |
 
 ## 9.1.14 Object 6085 h : Quick Stop Deceleration
 
@@ -3075,17 +3075,17 @@ Object Description
 
 Table 183: Object Description (6085h)
 
-| Index   | Name                    | Object Type   | Data Type   |
-|---------|-------------------------|---------------|-------------|
-| 6085 h  | Quick Stop Deceleration | Variable      | UNSIGNED32  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6085 h | Quick Stop Deceleration | Variable | UNSIGNED32 |
 
 Entry Description
 
 Table 184: Entry Description (6085h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | rw       | no            | UNSIGNED32    |           51200 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | no | UNSIGNED32 | 51200 |
 
 ## 9.2 How to Move a Motor in pp Mode
 
@@ -3128,11 +3128,11 @@ Structure of the Controlword
 
 Legend: nu = not used; r = reserved; h = halt; fr = fault reset; eo = enable operation; qs = quick stop; ev = enable voltage; so = switch on.
 
-| 10   | 10   | 10   | 10   | 10   | 10   | 10   | 10   | 10   | 10   | 10   |
-|------|------|------|------|------|------|------|------|------|------|------|
-| 15   | 11   | 9    | 8    | 7    | 6    | 4    | 3    | 2    | 1    | 0    |
-| nu   | r    | r    | h    | fr   |      | r    | eo   | qs   | ev   | so   |
-| MSB  |      |      |      |      |      |      |      |      |      | LSB  |
+| 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 |
+| - | - | - | - | - | - | - | - | - | - | - |
+| 15 | 11 | 9 | 8 | 7 | 6 | 4 | 3 | 2 | 1 | 0 |
+| nu | r | r | h | fr |  | r | eo | qs | ev | so |
+| MSB |  |  |  |  |  |  |  |  |  | LSB |
 
 Table 185: Structure of the Controlword in pv Mode
 
@@ -3140,24 +3140,24 @@ Table 185: Structure of the Controlword in pv Mode
 
 Command Coding
 
-| Controlword                    | Controlword   | Controlword   | Controlword   | Controlword   | Controlword   | Controlword   |
-|--------------------------------|---------------|---------------|---------------|---------------|---------------|---------------|
-| Command                        | Bits of       | Bits of       | Bits of       | Bits of       | Bits of       | Transitions   |
-|                                | Bit 7         | Bit 3         | Bit 2         | Bit 1         | Bit 0         |               |
-| Shutdown                       | 0             | x             | 1             | 1             | 0             | 2,6,8         |
-| Switch on                      | 0             | 0             | 1             | 1             | 1             | 3             |
-| Switch on and enable operation | 0             | 1             | 1             | 1             | 1             | 3, 4          |
-| Disable voltage                | 0             | x             | x             | 0             | x             | 7,9,10,12     |
-| Quick stop                     | 0             | x             | 0             | 1             | x             | 7,10,11       |
-| Disable operation              | 0             | 0             | 1             | 1             | 1             | 5             |
-| Enable operation               | 0             | 1             | 1             | 1             | 1             | 4, 16         |
-| Fault reset                    | 0-to-1        | x             | x             | x             | x             | 15            |
+| Controlword | Controlword | Controlword | Controlword | Controlword | Controlword | Controlword |
+| - | - | - | - | - | - | - |
+| Command | Bits of | Bits of | Bits of | Bits of | Bits of | Transitions |
+|  | Bit 7 | Bit 3 | Bit 2 | Bit 1 | Bit 0 |  |
+| Shutdown | 0 | x | 1 | 1 | 0 | 2,6,8 |
+| Switch on | 0 | 0 | 1 | 1 | 1 | 3 |
+| Switch on and enable operation | 0 | 1 | 1 | 1 | 1 | 3, 4 |
+| Disable voltage | 0 | x | x | 0 | x | 7,9,10,12 |
+| Quick stop | 0 | x | 0 | 1 | x | 7,10,11 |
+| Disable operation | 0 | 0 | 1 | 1 | 1 | 5 |
+| Enable operation | 0 | 1 | 1 | 1 | 1 | 4, 16 |
+| Fault reset | 0-to-1 | x | x | x | x | 15 |
 
 Table 186: Command Coding
 
-| Index   | Name        | Object Type   | Data Type   |
-|---------|-------------|---------------|-------------|
-| 6040 h  | Controlword | Variable      | UNSIGNED16  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6040 h | Controlword | Variable | UNSIGNED16 |
 
 Object Description
 
@@ -3167,9 +3167,9 @@ Entry Description
 
 Table 188: Entry Description (6040h in pv Mode)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range               | Default Value             |
-|-------------|----------|---------------|---------------------------|---------------------------|
-|           0 | rw       | yes           | See command coding above. | See command coding above. |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | yes | See command coding above. | See command coding above. |
 
 ## 10.0.2 Object 6041 h : Statusword
 
@@ -3185,42 +3185,42 @@ Legend: nu = not used; r = reserved; oms = operation mode speci/uniFB01c; h = ha
 
 Table 189: Structure of the Statusword in pv Mode
 
-| 15   | 14   | 13   | 12   | 11   | 10   | 9   | 8   | 7   | 6   | 5   | 4   | 3   | 2   | 1   | 0    |
-|------|------|------|------|------|------|-----|-----|-----|-----|-----|-----|-----|-----|-----|------|
-| dir  | mot  | oms  |      | ila  | tr   | rm  | ms  | w   | sod | qs  | ve  | f   | oe  | so  | rtso |
-| MSB  |      |      |      |      |      |     |     |     |     |     |     |     |     |     | LSB  |
+| 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| dir | mot | oms |  | ila | tr | rm | ms | w | sod | qs | ve | f | oe | so | rtso |
+| MSB |  |  |  |  |  |  |  |  |  |  |  |  |  |  | LSB |
 
 Manufacturer Speci/uniFB01c Bits
 
 Table 190: Manufacturer Speci/uniFB01c Bits
 
-|   Bit | Name                  | De/uniFB01nition                          |
-|-------|-----------------------|-------------------------------------------|
-|    14 | Motor activity        | 0: Motor stands still. 1: Motor rotates.  |
-|    15 | Direction of rotation | This bit shows the direction of rotation. |
+| Bit | Name | De/uniFB01nition |
+| - | - | - |
+| 14 | Motor activity | 0: Motor stands still. 1: Motor rotates. |
+| 15 | Direction of rotation | This bit shows the direction of rotation. |
 
 Operation Mode Speci/uniFB01c Bits in pv Mode
 
 Table 191: Operation Mode Speci/uniFB01c Bits in pv Mode
 
-|   Bit | Name                | De/uniFB01nition                       |
-|-------|---------------------|----------------------------------------|
-|    10 | Target reached      | Indicates the target speed is reached. |
-|    12 | Speed               | Not supported.                         |
-|    13 | Max. slippage error | Not supported.                         |
+| Bit | Name | De/uniFB01nition |
+| - | - | - |
+| 10 | Target reached | Indicates the target speed is reached. |
+| 12 | Speed | Not supported. |
+| 13 | Max. slippage error | Not supported. |
 
 State Coding
 
-| Statusword            | FSA State              |
-|-----------------------|------------------------|
+| Statusword | FSA State |
+| - | - |
 | xxxx xxxx x0xx 0000 h | Not ready to switch on |
-| xxxx xxxx x1xx 0000 h | Switch on disabled     |
-| xxxx xxxx x01x 0001 h | Ready to switch on     |
-| xxxx xxxx x01x 0011 h | Switched on            |
-| xxxx xxxx x01x 0111 h | Operation enabled      |
-| xxxx xxxx x00x 0111 h | Quick stop active      |
-| xxxx xxxx x0xx 1111 h | Fault reaction active  |
-| xxxx xxxx x0xx 1000 h | Fault                  |
+| xxxx xxxx x1xx 0000 h | Switch on disabled |
+| xxxx xxxx x01x 0001 h | Ready to switch on |
+| xxxx xxxx x01x 0011 h | Switched on |
+| xxxx xxxx x01x 0111 h | Operation enabled |
+| xxxx xxxx x00x 0111 h | Quick stop active |
+| xxxx xxxx x0xx 1111 h | Fault reaction active |
+| xxxx xxxx x0xx 1000 h | Fault |
 
 Table 192: State Coding
 
@@ -3230,17 +3230,17 @@ Object Description
 
 Table 193: Object Description (6041h in pv Mode)
 
-| Index   | Name        | Object Type   | Data Type   |
-|---------|-------------|---------------|-------------|
-| 6041 h  | Controlword | Variable      | UNSIGNED16  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6041 h | Controlword | Variable | UNSIGNED16 |
 
 Entry Description
 
 Table 194: Entry Description (6041h in pv Mode)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range            | Default Value          |
-|-------------|----------|---------------|------------------------|------------------------|
-|           0 | rw       | yes           | See state coding above | See state coding above |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | yes | See state coding above | See state coding above |
 
 ## 10.0.3 Object 6062 h : Position Demand Value
 
@@ -3250,17 +3250,17 @@ Object Description
 
 Table 195: Object Description (6062h)
 
-| Index   | Name                  | Object Type   | Data Type   |
-|---------|-----------------------|---------------|-------------|
-| 6062 h  | Position Demand Value | Variable      | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6062 h | Position Demand Value | Variable | SIGNED32 |
 
 Entry Description
 
 Table 196: Entry Description (6062h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   | Default Value   |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | ro       | yes           | SIGNED32      | no              |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | ro | yes | SIGNED32 | no |
 
 ## 10.0.4 Object 6063 h : Position Actual Internal Value
 
@@ -3268,9 +3268,9 @@ This object provides the demanded position value. The value is given in encoder 
 
 Object Description
 
-| Index   | Name                           | Object Type   | Data Type   |
-|---------|--------------------------------|---------------|-------------|
-| 6063 h  | Position Actual Internal Value | Variable      | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6063 h | Position Actual Internal Value | Variable | SIGNED32 |
 
 Table 197: Object Description (6063h)
 
@@ -3280,9 +3280,9 @@ Entry Description
 
 Table 198: Entry Description (6063h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   | Default Value   |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | ro       | yes           | SIGNED32      | no              |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | ro | yes | SIGNED32 | no |
 
 ## 10.0.5 Object 6064 h : Position Actual Value
 
@@ -3292,17 +3292,17 @@ Object Description
 
 Table 199: Object Description (6064h)
 
-| Index   | Name                  | Object Type   | Data Type   |
-|---------|-----------------------|---------------|-------------|
-| 6064 h  | Position Actual Value | Variable      | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6064 h | Position Actual Value | Variable | SIGNED32 |
 
 Entry Description
 
 Table 200: Entry Description (6064h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   | Default Value   |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | ro       | yes           | SIGNED32      | no              |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | ro | yes | SIGNED32 | no |
 
 ## 10.0.6 Object 606C h : Velocity Actual Value
 
@@ -3312,17 +3312,17 @@ Object Description
 
 Table 201: Object Description (606Ch)
 
-| Index   | Name                  | Object Type   | Data Type   |
-|---------|-----------------------|---------------|-------------|
-| 606C h  | Velocity Actual Value | Variable      | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 606C h | Velocity Actual Value | Variable | SIGNED32 |
 
 Entry Description
 
 Table 202: Entry Description (606Ch)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   | Default Value   |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | ro       | yes           | SIGNED32      | no              |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | ro | yes | SIGNED32 | no |
 
 ## 10.0.7 Object 607D h : Software Position Limit
 
@@ -3338,18 +3338,18 @@ Object Description
 
 Table 203: Object Description (607Dh)
 
-| Index   | Name                    | Object Type   | Data Type   |
-|---------|-------------------------|---------------|-------------|
-| 607D h  | Software Position Limit | Array         | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 607D h | Software Position Limit | Array | SIGNED32 |
 
 Entry Description
 
 Table 204: Entry Description (607Dh)
 
-|   Sub-index | Description            | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|------------------------|----------|---------------|---------------|-----------------|
-|           1 | Minimum Position Limit | rw       | no            | SIGNED32      |     -2147483648 |
-|           2 | Maximum Position Limit | rw       | no            | SIGNED32      |      2147483647 |
+| Sub-index | Description | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - | - |
+| 1 | Minimum Position Limit | rw | no | SIGNED32 | -2147483648 |
+| 2 | Maximum Position Limit | rw | no | SIGNED32 | 2147483647 |
 
 ## 10.0.8 Object 6083 h : Pro/uniFB01le Acceleration
 
@@ -3361,17 +3361,17 @@ Object Description
 
 Table 205: Object Description (6083h)
 
-| Index   | Name                       | Object Type   | Data Type   |
-|---------|----------------------------|---------------|-------------|
-| 6083 h  | Pro/uniFB01le Acceleration | Variable      | UNSIGNED32  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6083 h | Pro/uniFB01le Acceleration | Variable | UNSIGNED32 |
 
 Entry Description
 
 Table 206: Entry Description (6083h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | rw       | yes           | UNSIGNED32    |               0 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | yes | UNSIGNED32 | 0 |
 
 ## 10.0.9 Object 6085 h : Quick Stop Deceleration
 
@@ -3383,17 +3383,17 @@ Object Description
 
 Table 207: Object Description (6085h)
 
-| Index   | Name                    | Object Type   | Data Type   |
-|---------|-------------------------|---------------|-------------|
-| 6085 h  | Quick Stop Deceleration | Variable      | UNSIGNED32  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6085 h | Quick Stop Deceleration | Variable | UNSIGNED32 |
 
 Entry Description
 
 Table 208: Entry Description (6085h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | rw       | no            | UNSIGNED32    |           51200 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | no | UNSIGNED32 | 51200 |
 
 ## 10.0.10 Object 60FF h : Target Velocity
 
@@ -3401,9 +3401,9 @@ This object indicates the con/uniFB01gured target velocity and is used as input 
 
 Object Description
 
-| Index   | Name            | Object Type   | Data Type   |
-|---------|-----------------|---------------|-------------|
-| 60FF h  | Target Velocity | Variable      | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 60FF h | Target Velocity | Variable | SIGNED32 |
 
 Table 209: Object Description (60FFh)
 
@@ -3411,9 +3411,9 @@ Entry Description
 
 Table 210: Entry Description (60FFh)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | rw       | yes           | SIGNED32      |               0 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | yes | SIGNED32 | 0 |
 
 ## 10.1 How to Move a Motor in pv Mode
 
@@ -3472,14 +3472,14 @@ Supported Homing Methods
 
 Table 211: Supported CANopen Homing Methods
 
-|   Method | Description                                                                                                                                       |
-|----------|---------------------------------------------------------------------------------------------------------------------------------------------------|
-|        0 | No homing (default value for object 6098 h ).                                                                                                     |
-|       17 | Search the left end switch.                                                                                                                       |
-|       18 | Search the right end switch.                                                                                                                      |
-|       19 | Search the positive edge of the home switch.                                                                                                      |
-|       21 | Search the negative edge of the home switch.                                                                                                      |
-|       35 | The actual position is used as home position. All position values (objects 6062h, 6063h, and 6064h) are set to zero, but the motor does not move. |
+| Method | Description |
+| - | - |
+| 0 | No homing (default value for object 6098 h ). |
+| 17 | Search the left end switch. |
+| 18 | Search the right end switch. |
+| 19 | Search the positive edge of the home switch. |
+| 21 | Search the negative edge of the home switch. |
+| 35 | The actual position is used as home position. All position values (objects 6062h, 6063h, and 6064h) are set to zero, but the motor does not move. |
 
 When using homing methods that need end switch inputs or home switch inputs, take care of their con/uniFB01guration (object 2005 h , section 7.1.3).
 
@@ -3537,34 +3537,34 @@ Legend: nu = not used; r = reserved; oms = operation mode speci/uniFB01c; h = ha
 
 Table 212: Structure of the Controlword in hm Mode
 
-| 8 7   | 8 7   | 8 7   | 8 7   | 8 7   | 8 7   | 8 7   | 8 7   | 8 7   | 8 7   | 8 7   |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| 15    | 10 r  | 9     |       | 6     | 4     | 3     | 2     | 1     | 0     |       |
-| nu    | oms   | h     | fr    | oms   |       | eo    | qs    | ev    | so    |       |
-| MSB   |       |       |       |       |       |       |       |       | LSB   |       |
+| 8 7 | 8 7 | 8 7 | 8 7 | 8 7 | 8 7 | 8 7 | 8 7 | 8 7 | 8 7 | 8 7 |
+| - | - | - | - | - | - | - | - | - | - | - |
+| 15 | 10 r | 9 |  | 6 | 4 | 3 | 2 | 1 | 0 |  |
+| nu | oms | h | fr | oms |  | eo | qs | ev | so |  |
+| MSB |  |  |  |  |  |  |  |  | LSB |  |
 
 Operation Mode Speci/uniFB01c Bits in hm Mode
 
 Table 213: Operation Mode Speci/uniFB01c Bits in hm Mode
 
-|   Bit | Name                   | De/uniFB01nition                |
-|-------|------------------------|---------------------------------|
-|     4 | Homing operation start | 1: start homing; 0: stop homing |
-|     8 | Halt                   | Not supported.                  |
+| Bit | Name | De/uniFB01nition |
+| - | - | - |
+| 4 | Homing operation start | 1: start homing; 0: stop homing |
+| 8 | Halt | Not supported. |
 
 Command Coding
 
-| Command                        | Bits of Controlword   | Bits of Controlword   | Bits of Controlword   | Bits of Controlword   | Bits of Controlword   | Transitions   |
-|--------------------------------|-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|---------------|
-|                                | Bit 7                 | Bit 3                 | Bit 2                 | Bit 1                 | Bit 0                 |               |
-| Shutdown                       | 0                     | x                     | 1                     | 1                     | 0                     | 2, 6, 8       |
-| Switch on                      | 0                     | 0                     | 1                     | 1                     | 1                     | 3             |
-| Switch on and enable operation | 0                     | 1                     | 1                     | 1                     | 1                     | 3, 4          |
-| Disable voltage                | 0                     | x                     | x                     | 0                     | x                     | 7, 9, 10, 12  |
-| Quick stop                     | 0                     | x                     | 0                     | 1                     | x                     | 7, 10, 11     |
-| Disable operation              | 0                     | 0                     | 1                     | 1                     | 1                     | 5             |
-| Enable operation               | 0                     | 1                     | 1                     | 1                     | 1                     | 4, 16         |
-| Fault reset                    | 0-to-1                | x                     | x                     | x                     | x                     | 15            |
+| Command | Bits of Controlword | Bits of Controlword | Bits of Controlword | Bits of Controlword | Bits of Controlword | Transitions |
+| - | - | - | - | - | - | - |
+|  | Bit 7 | Bit 3 | Bit 2 | Bit 1 | Bit 0 |  |
+| Shutdown | 0 | x | 1 | 1 | 0 | 2, 6, 8 |
+| Switch on | 0 | 0 | 1 | 1 | 1 | 3 |
+| Switch on and enable operation | 0 | 1 | 1 | 1 | 1 | 3, 4 |
+| Disable voltage | 0 | x | x | 0 | x | 7, 9, 10, 12 |
+| Quick stop | 0 | x | 0 | 1 | x | 7, 10, 11 |
+| Disable operation | 0 | 0 | 1 | 1 | 1 | 5 |
+| Enable operation | 0 | 1 | 1 | 1 | 1 | 4, 16 |
+| Fault reset | 0-to-1 | x | x | x | x | 15 |
 
 Table 214: Command Coding
 
@@ -3574,17 +3574,17 @@ Object Description
 
 Table 215: Object Description (6040h in hm Mode)
 
-| Index   | Name        | Object Type   | Data Type   |
-|---------|-------------|---------------|-------------|
-| 6040 h  | Controlword | Variable      | UNSIGNED16  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6040 h | Controlword | Variable | UNSIGNED16 |
 
 Entry Description
 
 Table 216: Entry Description (6040h in hm Mode)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range               | Default Value             |
-|-------------|----------|---------------|---------------------------|---------------------------|
-|           0 | rw       | yes           | See command coding above. | See command coding above. |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | yes | See command coding above. | See command coding above. |
 
 ## 11.2.2 Object 6041 h : Statusword
 
@@ -3598,17 +3598,17 @@ Legend: nu = not used; r = reserved; oms = operation mode speci/uniFB01c; h = ha
 
 Table 217: Structure of the Statusword in hm Mode
 
-| 15   | 14   | 13   | 12   | 11   | 10   | 9   | 8   | 7   | 6   | 5   | 4   | 3   | 2   | 1   | 0    |
-|------|------|------|------|------|------|-----|-----|-----|-----|-----|-----|-----|-----|-----|------|
-| dir  | mot  | oms  |      | ila  | tr   | rm  | ms  | w   | sod | qs  | ve  | f   | oe  | so  | rtso |
-| MSB  |      |      |      |      |      |     |     |     |     |     |     |     |     |     | LSB  |
+| 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| dir | mot | oms |  | ila | tr | rm | ms | w | sod | qs | ve | f | oe | so | rtso |
+| MSB |  |  |  |  |  |  |  |  |  |  |  |  |  |  | LSB |
 
 Manufacturer Speci/uniFB01c Bits
 
-|   Bit | Name                  | De/uniFB01nition                          |
-|-------|-----------------------|-------------------------------------------|
-|    14 | Motor activity        | 0: Motor stands still. 1: Motor rotates.  |
-|    15 | Direction of rotation | This bit shows the direction of rotation. |
+| Bit | Name | De/uniFB01nition |
+| - | - | - |
+| 14 | Motor activity | 0: Motor stands still. 1: Motor rotates. |
+| 15 | Direction of rotation | This bit shows the direction of rotation. |
 
 Table 218: Manufacturer Speci/uniFB01c Bits
 
@@ -3618,42 +3618,42 @@ Operation Mode Speci/uniFB01c Bits in hm Mode
 
 Table 219: Operation Mode Speci/uniFB01c Bits in hm Mode
 
-|   Bit | Name           | De/uniFB01nition                                                                               |
-|-------|----------------|------------------------------------------------------------------------------------------------|
-|    10 | Target reached | Set when the zero position is found or homing is stopped by setting controlword bit 4 to zero. |
-|    12 | Home attained  | Set when zero position is found.                                                               |
-|    13 | Homing error   | Not supported.                                                                                 |
+| Bit | Name | De/uniFB01nition |
+| - | - | - |
+| 10 | Target reached | Set when the zero position is found or homing is stopped by setting controlword bit 4 to zero. |
+| 12 | Home attained | Set when zero position is found. |
+| 13 | Homing error | Not supported. |
 
 State Coding
 
 Object Description
 
-| Statusword            | FSA State              |
-|-----------------------|------------------------|
+| Statusword | FSA State |
+| - | - |
 | xxxx xxxx x0xx 0000 h | Not ready to switch on |
-| xxxx xxxx x1xx 0000 h | Switch on disabled     |
-| xxxx xxxx x01x 0001 h | Ready to switch on     |
-| xxxx xxxx x01x 0011 h | Switched on            |
-| xxxx xxxx x01x 0111 h | Operation enabled      |
-| xxxx xxxx x00x 0111 h | Quick stop active      |
-| xxxx xxxx x0xx 1111 h | Fault reaction active  |
-| xxxx xxxx x0xx 1000 h | Fault                  |
+| xxxx xxxx x1xx 0000 h | Switch on disabled |
+| xxxx xxxx x01x 0001 h | Ready to switch on |
+| xxxx xxxx x01x 0011 h | Switched on |
+| xxxx xxxx x01x 0111 h | Operation enabled |
+| xxxx xxxx x00x 0111 h | Quick stop active |
+| xxxx xxxx x0xx 1111 h | Fault reaction active |
+| xxxx xxxx x0xx 1000 h | Fault |
 
 Table 220: State Coding
 
 Table 221: Object Description (6041h in hm Mode)
 
-| Index   | Name        | Object Type   | Data Type   |
-|---------|-------------|---------------|-------------|
-| 6041 h  | Controlword | Variable      | UNSIGNED16  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6041 h | Controlword | Variable | UNSIGNED16 |
 
 Entry Description
 
 Table 222: Entry Description (6041h in hm Mode)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range             | Default Value           |
-|-------------|----------|---------------|-------------------------|-------------------------|
-|           0 | rw       | yes           | See state coding above. | See state coding above. |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | yes | See state coding above. | See state coding above. |
 
 ## 11.2.3 Object 606C h : Velocity Actual Value
 
@@ -3665,17 +3665,17 @@ Object Description
 
 Table 223: Object Description (606Ch)
 
-| Index   | Name                  | Object Type   | Data Type   |
-|---------|-----------------------|---------------|-------------|
-| 606C h  | Velocity Actual Value | Variable      | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 606C h | Velocity Actual Value | Variable | SIGNED32 |
 
 Entry Description
 
 Table 224: Entry Description (606Ch)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   | Default Value   |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | ro       | yes           | SIGNED32      | no              |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | ro | yes | SIGNED32 | no |
 
 ## 11.2.4 Object 607C h : Home Offset
 
@@ -3685,9 +3685,9 @@ This object indicates the con/uniFB01gured difference between the zero position 
 
 Figure 19: Home Offset
 
-| Index   | Name        | Object Type   | Data Type   |
-|---------|-------------|---------------|-------------|
-| 607C h  | Home Offset | Variable      | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 607C h | Home Offset | Variable | SIGNED32 |
 
 Object Description
 
@@ -3695,9 +3695,9 @@ Table 225: Object Description (607Ch)
 
 Entry Description
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | rw       | no            | SIGNED32      |               0 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | no | SIGNED32 | 0 |
 
 Table 226: Entry Description (607Ch)
 
@@ -3711,17 +3711,17 @@ Object Description
 
 Table 227: Object Description (6098h)
 
-| Index   | Name          | Object Type   | Data Type   |
-|---------|---------------|---------------|-------------|
-| 6098 h  | Homing Method | Variable      | SIGNED8     |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6098 h | Homing Method | Variable | SIGNED8 |
 
 Entry Description
 
 Table 228: Entry Description (6098h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | rw       | no            | SIGNED8       |               0 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | no | SIGNED8 | 0 |
 
 ## 11.2.6 Object 6099 h : Homing Speeds
 
@@ -3731,18 +3731,18 @@ Object Description
 
 Table 229: Object Description (6099h)
 
-| Index   | Name          | Object Type   | Data Type   |
-|---------|---------------|---------------|-------------|
-| 6099 h  | Homing Speeds | Array         | UNSIGNED32  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6099 h | Homing Speeds | Array | UNSIGNED32 |
 
 Entry Description
 
 Table 230: Entry Description (6099h)
 
-|   Sub-index | Description       | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|-------------------|----------|---------------|---------------|-----------------|
-|           1 | Fast homing speed | rw       | no            | UNSIGNED32    |               0 |
-|           2 | Slow homing speed | rw       | no            | UNSIGNED32    |               0 |
+| Sub-index | Description | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - | - |
+| 1 | Fast homing speed | rw | no | UNSIGNED32 | 0 |
+| 2 | Slow homing speed | rw | no | UNSIGNED32 | 0 |
 
 ## 11.2.7 Object 609A h : Homing Acceleration
 
@@ -3754,17 +3754,17 @@ Object Description
 
 Table 231: Object Description (609Ah)
 
-| Index   | Name                | Object Type   | Data Type   |
-|---------|---------------------|---------------|-------------|
-| 609A h  | Homing Acceleration | Variable      | UNSIGNED32  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 609A h | Homing Acceleration | Variable | UNSIGNED32 |
 
 Entry Description
 
 Table 232: Entry Description (609Ah)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | rw       | no            | UNSIGNED32    |               0 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | no | UNSIGNED32 | 0 |
 
 ## 11.3 How to Start a Homing in hm Mode
 
@@ -3804,11 +3804,11 @@ Structure of the Controlword
 
 Legend: nu = not used; h = halt; fr = fault reset; eo = enable operation; qs = quick stop; ev = enable voltage; so = switch on.
 
-| 4   | 4   | 4   | 4   | 4   | 4   | 4   | 4   | 4   |
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-| 15  | 9   | 8   | 7   | 6   | 3   | 2   | 1   | 0   |
-| nu  | nu  | h   | fr  | nu  | eo  | qs  | ev  | so  |
-| MSB | MSB |     |     |     |     |     |     | LSB |
+| 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
+| - | - | - | - | - | - | - | - | - |
+| 15 | 9 | 8 | 7 | 6 | 3 | 2 | 1 | 0 |
+| nu | nu | h | fr | nu | eo | qs | ev | so |
+| MSB | MSB |  |  |  |  |  |  | LSB |
 
 Table 233: Structure of the Controlword in csp Mode
 
@@ -3816,24 +3816,24 @@ Table 233: Structure of the Controlword in csp Mode
 
 Command Coding
 
-| Controlword                    | Controlword   | Controlword   | Controlword   | Controlword   | Controlword   | Controlword   |
-|--------------------------------|---------------|---------------|---------------|---------------|---------------|---------------|
-| Command                        | Bits of       | Bits of       | Bits of       | Bits of       | Bits of       | Transitions   |
-|                                | Bit 7         | Bit 3         | Bit 2         | Bit 1         | Bit 0         |               |
-| Shutdown                       | 0             | x             | 1             | 1             | 0             | 2, 6, 8       |
-| Switch on                      | 0             | 0             | 1             | 1             | 1             | 3             |
-| Switch on and enable operation | 0             | 1             | 1             | 1             | 1             | 3, 4          |
-| Disable voltage                | 0             | x             | x             | 0             | x             | 7, 9, 10, 12  |
-| Quick stop                     | 0             | x             | 0             | 1             | x             | 7, 10, 11     |
-| Disable operation              | 0             | 0             | 1             | 1             | 1             | 5             |
-| Enable operation               | 0             | 1             | 1             | 1             | 1             | 4, 16         |
-| Fault reset                    | 0-to-1        | x             | x             | x             | x             | 15            |
+| Controlword | Controlword | Controlword | Controlword | Controlword | Controlword | Controlword |
+| - | - | - | - | - | - | - |
+| Command | Bits of | Bits of | Bits of | Bits of | Bits of | Transitions |
+|  | Bit 7 | Bit 3 | Bit 2 | Bit 1 | Bit 0 |  |
+| Shutdown | 0 | x | 1 | 1 | 0 | 2, 6, 8 |
+| Switch on | 0 | 0 | 1 | 1 | 1 | 3 |
+| Switch on and enable operation | 0 | 1 | 1 | 1 | 1 | 3, 4 |
+| Disable voltage | 0 | x | x | 0 | x | 7, 9, 10, 12 |
+| Quick stop | 0 | x | 0 | 1 | x | 7, 10, 11 |
+| Disable operation | 0 | 0 | 1 | 1 | 1 | 5 |
+| Enable operation | 0 | 1 | 1 | 1 | 1 | 4, 16 |
+| Fault reset | 0-to-1 | x | x | x | x | 15 |
 
 Table 234: Command Coding
 
-| Index   | Name        | Object Type   | Data Type   |
-|---------|-------------|---------------|-------------|
-| 6040 h  | Controlword | Variable      | UNSIGNED16  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6040 h | Controlword | Variable | UNSIGNED16 |
 
 Object Description
 
@@ -3843,9 +3843,9 @@ Entry Description
 
 Table 236: Entry Description (6040h in csp Mode)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range               | Default Value             |
-|-------------|----------|---------------|---------------------------|---------------------------|
-|           0 | rw       | yes           | See command coding above. | See command coding above. |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | yes | See command coding above. | See command coding above. |
 
 ## 12.1.2 Object 6041 h : Statusword
 
@@ -3857,10 +3857,10 @@ Structure of the Statusword
 
 Legend: nu = not used; r = reserved; oms = operation mode speci/uniFB01c; h = halt; fr = fault reset; oe = operation enable; qs = quick stop; ve = voltage enable; so = switch on.
 
-| 15   | 14   | 13   | 12   | 11   | 10   | 9   | 8   | 7   | 6   | 5   | 4   | 3   | 2   | 1   | 0    |
-|------|------|------|------|------|------|-----|-----|-----|-----|-----|-----|-----|-----|-----|------|
-| dir  | mot  | oms  |      | ila  | r    | rm  | ms  | w   | sod | qs  | ve  | f   | oe  | so  | rtso |
-| MSB  |      |      |      |      |      |     |     |     |     |     |     |     |     |     | LSB  |
+| 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| dir | mot | oms |  | ila | r | rm | ms | w | sod | qs | ve | f | oe | so | rtso |
+| MSB |  |  |  |  |  |  |  |  |  |  |  |  |  |  | LSB |
 
 Table 237: Structure of the Statusword in csp Mode
 
@@ -3870,41 +3870,41 @@ Manufacturer Speci/uniFB01c Bits
 
 Table 238: Manufacturer Speci/uniFB01c Bits
 
-|   Bit | Name                  | De/uniFB01nition                          |
-|-------|-----------------------|-------------------------------------------|
-|    14 | Motor activity        | 0: Motor stands still. 1: Motor rotates.  |
-|    15 | Direction of rotation | This bit shows the direction of rotation. |
+| Bit | Name | De/uniFB01nition |
+| - | - | - |
+| 14 | Motor activity | 0: Motor stands still. 1: Motor rotates. |
+| 15 | Direction of rotation | This bit shows the direction of rotation. |
 
 Operation Mode Speci/uniFB01c Bits in csp Mode
 
 Table 239: Operation Mode Speci/uniFB01c Bits in csp Mode
 
-|   Bit | Name                    | De/uniFB01nition                                                                     |
-|-------|-------------------------|--------------------------------------------------------------------------------------|
-|    10 | Reserved                | Not used.                                                                            |
-|    12 | Target position ignored | 0: Target position ignored. 1: Target position used as input to position controller. |
-|    13 | Following error         | 0: No following error. 1: Following error.                                           |
+| Bit | Name | De/uniFB01nition |
+| - | - | - |
+| 10 | Reserved | Not used. |
+| 12 | Target position ignored | 0: Target position ignored. 1: Target position used as input to position controller. |
+| 13 | Following error | 0: No following error. 1: Following error. |
 
 State Coding
 
 Object Description
 
-| Statusword            | FSA State              |
-|-----------------------|------------------------|
+| Statusword | FSA State |
+| - | - |
 | xxxx xxxx x0xx 0000 h | Not ready to switch on |
-| xxxx xxxx x1xx 0000 h | Switch on disabled     |
-| xxxx xxxx x01x 0001 h | Ready to switch on     |
-| xxxx xxxx x01x 0011 h | Switched on            |
-| xxxx xxxx x01x 0111 h | Operation enabled      |
-| xxxx xxxx x00x 0111 h | Quick stop active      |
-| xxxx xxxx x0xx 1111 h | Fault reaction active  |
-| xxxx xxxx x0xx 1000 h | Fault                  |
+| xxxx xxxx x1xx 0000 h | Switch on disabled |
+| xxxx xxxx x01x 0001 h | Ready to switch on |
+| xxxx xxxx x01x 0011 h | Switched on |
+| xxxx xxxx x01x 0111 h | Operation enabled |
+| xxxx xxxx x00x 0111 h | Quick stop active |
+| xxxx xxxx x0xx 1111 h | Fault reaction active |
+| xxxx xxxx x0xx 1000 h | Fault |
 
 Table 240: State Coding
 
-| Index   | Name        | Object Type   | Data Type   |
-|---------|-------------|---------------|-------------|
-| 6041 h  | Controlword | Variable      | UNSIGNED16  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6041 h | Controlword | Variable | UNSIGNED16 |
 
 Table 241: Object Description (6041h in csp Mode)
 
@@ -3914,9 +3914,9 @@ Entry Description
 
 Table 242: Entry Description (6041h in csp Mode)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range            | Default Value          |
-|-------------|----------|---------------|------------------------|------------------------|
-|           0 | rw       | yes           | See state coding above | See state coding above |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | yes | See state coding above | See state coding above |
 
 ## 12.1.3 Object 6062 h : Position Demand Value
 
@@ -3926,17 +3926,17 @@ Object Description
 
 Table 243: Object Description (6062h)
 
-| Index   | Name                  | Object Type   | Data Type   |
-|---------|-----------------------|---------------|-------------|
-| 6062 h  | Position Demand Value | Variable      | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6062 h | Position Demand Value | Variable | SIGNED32 |
 
 Entry Description
 
 Table 244: Entry Description (6062h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   | Default Value   |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | ro       | yes           | SIGNED32      | no              |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | ro | yes | SIGNED32 | no |
 
 ## 12.1.4 Object 6063 h : Position Actual Internal Value
 
@@ -3946,17 +3946,17 @@ Object Description
 
 Table 245: Object Description (6063h)
 
-| Index   | Name                           | Object Type   | Data Type   |
-|---------|--------------------------------|---------------|-------------|
-| 6063 h  | Position Actual Internal Value | Variable      | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6063 h | Position Actual Internal Value | Variable | SIGNED32 |
 
 Entry Description
 
 Table 246: Entry Description (6063h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   | Default Value   |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | ro       | yes           | SIGNED32      | no              |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | ro | yes | SIGNED32 | no |
 
 ## 12.1.5 Object 6064 h : Position Actual Value
 
@@ -3968,17 +3968,17 @@ Object Description
 
 Table 247: Object Description (6064h)
 
-| Index   | Name                  | Object Type   | Data Type   |
-|---------|-----------------------|---------------|-------------|
-| 6064 h  | Position Actual Value | Variable      | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6064 h | Position Actual Value | Variable | SIGNED32 |
 
 Entry Description
 
 Table 248: Entry Description (6064h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   | Default Value   |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | ro       | yes           | SIGNED32      | no              |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | ro | yes | SIGNED32 | no |
 
 ## 12.1.6 Object 606C h : Velocity Actual Value
 
@@ -3988,17 +3988,17 @@ Object Description
 
 Table 249: Object Description (606Ch)
 
-| Index   | Name                  | Object Type   | Data Type   |
-|---------|-----------------------|---------------|-------------|
-| 606C h  | Velocity Actual Value | Variable      | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 606C h | Velocity Actual Value | Variable | SIGNED32 |
 
 Entry Description
 
 Table 250: Entry Description (606Ch)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   | Default Value   |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | ro       | yes           | SIGNED32      | no              |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | ro | yes | SIGNED32 | no |
 
 ## 12.1.7 Object 607A h : Target Position
 
@@ -4006,9 +4006,9 @@ The target position is the position the drive should move to in cyclic synchrono
 
 Object Description
 
-| Index   | Name            | Object Type   | Data Type   |
-|---------|-----------------|---------------|-------------|
-| 607A h  | Target Position | Variable      | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 607A h | Target Position | Variable | SIGNED32 |
 
 Table 251: Object Description (607Ah in csp Mode)
 
@@ -4018,9 +4018,9 @@ Entry Description
 
 Table 252: Entry Description (607Ah in csp Mode)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | rw       | yes           | SIGNED32      |               0 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | yes | SIGNED32 | 0 |
 
 ## 12.1.8 Object 607D h : Software Position Limit
 
@@ -4032,18 +4032,18 @@ Object Description
 
 Table 253: Object Description (607Dh)
 
-| Index   | Name                    | Object Type   | Data Type   |
-|---------|-------------------------|---------------|-------------|
-| 607D h  | Software Position Limit | Array         | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 607D h | Software Position Limit | Array | SIGNED32 |
 
 Entry Description
 
 Table 254: Entry Description (607Dh)
 
-|   Sub-index | Description            | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|------------------------|----------|---------------|---------------|-----------------|
-|           1 | Minimum Position Limit | rw       | no            | SIGNED32      |     -2147483648 |
-|           2 | Maximum Position Limit | rw       | no            | SIGNED32      |      2147483647 |
+| Sub-index | Description | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - | - |
+| 1 | Minimum Position Limit | rw | no | SIGNED32 | -2147483648 |
+| 2 | Maximum Position Limit | rw | no | SIGNED32 | 2147483647 |
 
 ## 12.1.9 Object 60B0 h : Position Offset
 
@@ -4051,9 +4051,9 @@ This object provides an offset to the target position (object 607A h , see secti
 
 Object Description
 
-| Index   | Name            | Object Type   | Data Type   |
-|---------|-----------------|---------------|-------------|
-| 60B0 h  | Position Offset | Variable      | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 60B0 h | Position Offset | Variable | SIGNED32 |
 
 Table 255: Object Description (60B0h)
 
@@ -4063,9 +4063,9 @@ Entry Description
 
 Table 256: Entry Description (60B0h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range              |   Default Value |
-|-------------|----------|---------------|--------------------------|-----------------|
-|           0 | rw       | yes           | -2147483648...2147483647 |               0 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | yes | -2147483648...2147483647 | 0 |
 
 ## 12.1.10 Object 60C2 h : Interpolation Time Period
 
@@ -4075,17 +4075,17 @@ Object Description
 
 Table 257: Object Description (60C2h)
 
-| Index   | Name                      | Object Type   | Data Type                                  |
-|---------|---------------------------|---------------|--------------------------------------------|
-| 60C2 h  | Interpolation Time Period | Record        | Interpolation time period record (0080 h ) |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 60C2 h | Interpolation Time Period | Record | Interpolation time period record (0080 h ) |
 
 Entry Description
 
-|   Sub-index | Description                     | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|---------------------------------|----------|---------------|---------------|-----------------|
-|           0 | Highest sub-index supported     | ro       | no            | UNSIGNED8     |               2 |
-|           1 | Interpolation Time Period Value | rw       | no            | UNSIGNED8     |               1 |
-|           2 | Interpolation Time Index        | rw       | no            | -3...3        |              -3 |
+| Sub-index | Description | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - | - |
+| 0 | Highest sub-index supported | ro | no | UNSIGNED8 | 2 |
+| 1 | Interpolation Time Period Value | rw | no | UNSIGNED8 | 1 |
+| 2 | Interpolation Time Index | rw | no | -3...3 | -3 |
 
 Table 258: Entry Description (60C2h)
 
@@ -4113,11 +4113,11 @@ Structure of the Controlword
 
 Legend: nu = not used; h = halt; fr = fault reset; eo = enable operation; qs = quick stop; ev = enable voltage; so = switch on.
 
-| 4   | 4   | 4   | 4   | 4   | 4   | 4   | 4   | 4   |
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-| 15  | 9   | 8   | 7   | 6   | 3   | 2   | 1   | 0   |
-| nu  | nu  | h   | fr  | nu  | eo  | qs  | ev  | so  |
-| MSB | MSB |     |     |     |     |     |     | LSB |
+| 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
+| - | - | - | - | - | - | - | - | - |
+| 15 | 9 | 8 | 7 | 6 | 3 | 2 | 1 | 0 |
+| nu | nu | h | fr | nu | eo | qs | ev | so |
+| MSB | MSB |  |  |  |  |  |  | LSB |
 
 Table 259: Structure of the Controlword in csv Mode
 
@@ -4125,24 +4125,24 @@ Table 259: Structure of the Controlword in csv Mode
 
 Command Coding
 
-| Controlword                    | Controlword   | Controlword   | Controlword   | Controlword   | Controlword   | Controlword   |
-|--------------------------------|---------------|---------------|---------------|---------------|---------------|---------------|
-| Command                        | Bits of       | Bits of       | Bits of       | Bits of       | Bits of       | Transitions   |
-|                                | Bit 7         | Bit 3         | Bit 2         | Bit 1         | Bit 0         |               |
-| Shutdown                       | 0             | x             | 1             | 1             | 0             | 2, 6, 8       |
-| Switch on                      | 0             | 0             | 1             | 1             | 1             | 3             |
-| Switch on and enable operation | 0             | 1             | 1             | 1             | 1             | 3, 4          |
-| Disable voltage                | 0             | x             | x             | 0             | x             | 7, 9, 10, 12  |
-| Quick stop                     | 0             | x             | 0             | 1             | x             | 7, 10, 11     |
-| Disable operation              | 0             | 0             | 1             | 1             | 1             | 5             |
-| Enable operation               | 0             | 1             | 1             | 1             | 1             | 4, 16         |
-| Fault reset                    | 0-to-1        | x             | x             | x             | x             | 15            |
+| Controlword | Controlword | Controlword | Controlword | Controlword | Controlword | Controlword |
+| - | - | - | - | - | - | - |
+| Command | Bits of | Bits of | Bits of | Bits of | Bits of | Transitions |
+|  | Bit 7 | Bit 3 | Bit 2 | Bit 1 | Bit 0 |  |
+| Shutdown | 0 | x | 1 | 1 | 0 | 2, 6, 8 |
+| Switch on | 0 | 0 | 1 | 1 | 1 | 3 |
+| Switch on and enable operation | 0 | 1 | 1 | 1 | 1 | 3, 4 |
+| Disable voltage | 0 | x | x | 0 | x | 7, 9, 10, 12 |
+| Quick stop | 0 | x | 0 | 1 | x | 7, 10, 11 |
+| Disable operation | 0 | 0 | 1 | 1 | 1 | 5 |
+| Enable operation | 0 | 1 | 1 | 1 | 1 | 4, 16 |
+| Fault reset | 0-to-1 | x | x | x | x | 15 |
 
 Table 260: Command Coding
 
-| Index   | Name        | Object Type   | Data Type   |
-|---------|-------------|---------------|-------------|
-| 6040 h  | Controlword | Variable      | UNSIGNED16  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6040 h | Controlword | Variable | UNSIGNED16 |
 
 Object Description
 
@@ -4152,9 +4152,9 @@ Entry Description
 
 Table 262: Entry Description (6040h in csv Mode)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range               | Default Value             |
-|-------------|----------|---------------|---------------------------|---------------------------|
-|           0 | rw       | yes           | See command coding above. | See command coding above. |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | yes | See command coding above. | See command coding above. |
 
 ## 13.1.2 Object 6041 h : Statusword
 
@@ -4170,42 +4170,42 @@ Legend: nu = not used; r = reserved; oms = operation mode speci/uniFB01c; h = ha
 
 Table 263: Structure of the Statusword in csv Mode
 
-| 15   | 14   | 13   | 12   | 11   | 10   | 9   | 8   | 7   | 6   | 5   | 4   | 3   | 2   | 1   | 0    |
-|------|------|------|------|------|------|-----|-----|-----|-----|-----|-----|-----|-----|-----|------|
-| dir  | mot  | oms  |      | ila  | r    | rm  | ms  | w   | sod | qs  | ve  | f   | oe  | so  | rtso |
-| MSB  |      |      |      |      |      |     |     |     |     |     |     |     |     |     | LSB  |
+| 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| dir | mot | oms |  | ila | r | rm | ms | w | sod | qs | ve | f | oe | so | rtso |
+| MSB |  |  |  |  |  |  |  |  |  |  |  |  |  |  | LSB |
 
 Manufacturer Speci/uniFB01c Bits
 
 Table 264: Manufacturer Speci/uniFB01c Bits
 
-|   Bit | Name                  | De/uniFB01nition                          |
-|-------|-----------------------|-------------------------------------------|
-|    14 | Motor activity        | 0: Motor stands still. 1: Motor rotates.  |
-|    15 | Direction of rotation | This bit shows the direction of rotation. |
+| Bit | Name | De/uniFB01nition |
+| - | - | - |
+| 14 | Motor activity | 0: Motor stands still. 1: Motor rotates. |
+| 15 | Direction of rotation | This bit shows the direction of rotation. |
 
 Operation Mode Speci/uniFB01c Bits in csv Mode
 
 Table 265: Operation Mode Speci/uniFB01c Bits in csv Mode
 
-|   Bit | Name                    | De/uniFB01nition                                                                     |
-|-------|-------------------------|--------------------------------------------------------------------------------------|
-|    10 | Reserved                | Not used.                                                                            |
-|    12 | Target position ignored | 0: Target velocity ignored. 1: Target velocity used as input to velocity controller. |
-|    13 | Reserved                | Not used.                                                                            |
+| Bit | Name | De/uniFB01nition |
+| - | - | - |
+| 10 | Reserved | Not used. |
+| 12 | Target position ignored | 0: Target velocity ignored. 1: Target velocity used as input to velocity controller. |
+| 13 | Reserved | Not used. |
 
 State Coding
 
-| Statusword            | FSA State              |
-|-----------------------|------------------------|
+| Statusword | FSA State |
+| - | - |
 | xxxx xxxx x0xx 0000 h | Not ready to switch on |
-| xxxx xxxx x1xx 0000 h | Switch on disabled     |
-| xxxx xxxx x01x 0001 h | Ready to switch on     |
-| xxxx xxxx x01x 0011 h | Switched on            |
-| xxxx xxxx x01x 0111 h | Operation enabled      |
-| xxxx xxxx x00x 0111 h | Quick stop active      |
-| xxxx xxxx x0xx 1111 h | Fault reaction active  |
-| xxxx xxxx x0xx 1000 h | Fault                  |
+| xxxx xxxx x1xx 0000 h | Switch on disabled |
+| xxxx xxxx x01x 0001 h | Ready to switch on |
+| xxxx xxxx x01x 0011 h | Switched on |
+| xxxx xxxx x01x 0111 h | Operation enabled |
+| xxxx xxxx x00x 0111 h | Quick stop active |
+| xxxx xxxx x0xx 1111 h | Fault reaction active |
+| xxxx xxxx x0xx 1000 h | Fault |
 
 Table 266: State Coding
 
@@ -4215,17 +4215,17 @@ Object Description
 
 Table 267: Object Description (6041h in csv Mode)
 
-| Index   | Name        | Object Type   | Data Type   |
-|---------|-------------|---------------|-------------|
-| 6041 h  | Controlword | Variable      | UNSIGNED16  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6041 h | Controlword | Variable | UNSIGNED16 |
 
 Entry Description
 
 Table 268: Entry Description (6041h in csv Mode)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range            | Default Value          |
-|-------------|----------|---------------|------------------------|------------------------|
-|           0 | rw       | yes           | See state coding above | See state coding above |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | yes | See state coding above | See state coding above |
 
 ## 13.1.3 Object 606C h : Velocity Actual Value
 
@@ -4235,17 +4235,17 @@ Object Description
 
 Table 269: Object Description (606Ch)
 
-| Index   | Name                  | Object Type   | Data Type   |
-|---------|-----------------------|---------------|-------------|
-| 606C h  | Velocity Actual Value | Variable      | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 606C h | Velocity Actual Value | Variable | SIGNED32 |
 
 Entry Description
 
 Table 270: Entry Description (606Ch)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   | Default Value   |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | ro       | yes           | SIGNED32      | no              |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | ro | yes | SIGNED32 | no |
 
 ## 13.1.4 Object 60FF h : Target Velocity
 
@@ -4253,9 +4253,9 @@ In csv mode, the target velocity speci/uniFB01es the velocity to be reached with
 
 Object Description
 
-| Index   | Name            | Object Type   | Data Type   |
-|---------|-----------------|---------------|-------------|
-| 60FF h  | Target Velocity | Variable      | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 60FF h | Target Velocity | Variable | SIGNED32 |
 
 Table 271: Object Description (60FFh)
 
@@ -4265,9 +4265,9 @@ Entry Description
 
 Table 272: Entry Description (60FFh)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | rw       | yes           | SIGNED32      |               0 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | yes | SIGNED32 | 0 |
 
 ## 13.1.5 Object 607D h : Software Position Limit
 
@@ -4279,18 +4279,18 @@ Object Description
 
 Table 273: Object Description (607Dh)
 
-| Index   | Name                    | Object Type   | Data Type   |
-|---------|-------------------------|---------------|-------------|
-| 607D h  | Software Position Limit | Array         | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 607D h | Software Position Limit | Array | SIGNED32 |
 
 Entry Description
 
 Table 274: Entry Description (607Dh)
 
-|   Sub-index | Description            | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|------------------------|----------|---------------|---------------|-----------------|
-|           1 | Minimum Position Limit | rw       | no            | SIGNED32      |     -2147483648 |
-|           2 | Maximum Position Limit | rw       | no            | SIGNED32      |      2147483647 |
+| Sub-index | Description | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - | - |
+| 1 | Minimum Position Limit | rw | no | SIGNED32 | -2147483648 |
+| 2 | Maximum Position Limit | rw | no | SIGNED32 | 2147483647 |
 
 ## 13.1.6 Object 60B1 h : Velocity Offset
 
@@ -4298,9 +4298,9 @@ This object provides an offset to the target velocity (object 60FF h , see secti
 
 Object Description
 
-| Index   | Name            | Object Type   | Data Type   |
-|---------|-----------------|---------------|-------------|
-| 60B1 h  | Velocity Offset | Variable      | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 60B1 h | Velocity Offset | Variable | SIGNED32 |
 
 Table 275: Object Description (60B1h)
 
@@ -4310,9 +4310,9 @@ Entry Description
 
 Table 276: Entry Description (60B1h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range              |   Default Value |
-|-------------|----------|---------------|--------------------------|-----------------|
-|           0 | rw       | yes           | -2147483648...2147483647 |               0 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | yes | -2147483648...2147483647 | 0 |
 
 ## 13.1.7 Object 60C2 h : Interpolation Time Period
 
@@ -4322,17 +4322,17 @@ Object Description
 
 Table 277: Object Description (60C2h)
 
-| Index   | Name                      | Object Type   | Data Type                                  |
-|---------|---------------------------|---------------|--------------------------------------------|
-| 60C2 h  | Interpolation Time Period | Record        | Interpolation time period record (0080 h ) |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 60C2 h | Interpolation Time Period | Record | Interpolation time period record (0080 h ) |
 
 Entry Description
 
-|   Sub-index | Description                     | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|---------------------------------|----------|---------------|---------------|-----------------|
-|           0 | Highest sub-index supported     | ro       | no            | UNSIGNED8     |               2 |
-|           1 | Interpolation Time Period Value | rw       | no            | UNSIGNED8     |               1 |
-|           2 | Interpolation Time Index        | rw       | no            | -3...3        |              -3 |
+| Sub-index | Description | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - | - |
+| 0 | Highest sub-index supported | ro | no | UNSIGNED8 | 2 |
+| 1 | Interpolation Time Period Value | rw | no | UNSIGNED8 | 1 |
+| 2 | Interpolation Time Index | rw | no | -3...3 | -3 |
 
 Table 278: Entry Description (60C2h)
 
@@ -4360,26 +4360,26 @@ Legend: nu = not used; h = halt; fr = fault reset; eo = enable operation; qs = q
 
 Table 279: Structure of the Controlword in cst Mode
 
-| 4   | 4   | 4   | 4   | 4   | 4   | 4   | 4   | 4   |
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-| 15  | 9   | 8   | 7   | 6   | 3   | 2   | 1   | 0   |
-| nu  | nu  | h   | fr  | nu  | eo  | qs  | ev  | so  |
-| MSB | MSB |     |     |     |     |     |     | LSB |
+| 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
+| - | - | - | - | - | - | - | - | - |
+| 15 | 9 | 8 | 7 | 6 | 3 | 2 | 1 | 0 |
+| nu | nu | h | fr | nu | eo | qs | ev | so |
+| MSB | MSB |  |  |  |  |  |  | LSB |
 
 Command Coding
 
-| Controlword                    | Controlword   | Controlword   | Controlword   | Controlword   | Controlword   | Controlword   |
-|--------------------------------|---------------|---------------|---------------|---------------|---------------|---------------|
-| Command                        | Bits of       | Bits of       | Bits of       | Bits of       | Bits of       | Transitions   |
-|                                | Bit 7         | Bit 3         | Bit 2         | Bit 1         | Bit 0         |               |
-| Shutdown                       | 0             | x             | 1             | 1             | 0             | 2, 6, 8       |
-| Switch on                      | 0             | 0             | 1             | 1             | 1             | 3             |
-| Switch on and enable operation | 0             | 1             | 1             | 1             | 1             | 3, 4          |
-| Disable voltage                | 0             | x             | x             | 0             | x             | 7, 9, 10, 12  |
-| Quick stop                     | 0             | x             | 0             | 1             | x             | 7, 10, 11     |
-| Disable operation              | 0             | 0             | 1             | 1             | 1             | 5             |
-| Enable operation               | 0             | 1             | 1             | 1             | 1             | 4, 16         |
-| Fault reset                    | 0-to-1        | x             | x             | x             | x             | 15            |
+| Controlword | Controlword | Controlword | Controlword | Controlword | Controlword | Controlword |
+| - | - | - | - | - | - | - |
+| Command | Bits of | Bits of | Bits of | Bits of | Bits of | Transitions |
+|  | Bit 7 | Bit 3 | Bit 2 | Bit 1 | Bit 0 |  |
+| Shutdown | 0 | x | 1 | 1 | 0 | 2, 6, 8 |
+| Switch on | 0 | 0 | 1 | 1 | 1 | 3 |
+| Switch on and enable operation | 0 | 1 | 1 | 1 | 1 | 3, 4 |
+| Disable voltage | 0 | x | x | 0 | x | 7, 9, 10, 12 |
+| Quick stop | 0 | x | 0 | 1 | x | 7, 10, 11 |
+| Disable operation | 0 | 0 | 1 | 1 | 1 | 5 |
+| Enable operation | 0 | 1 | 1 | 1 | 1 | 4, 16 |
+| Fault reset | 0-to-1 | x | x | x | x | 15 |
 
 Table 280: Command Coding
 
@@ -4389,17 +4389,17 @@ Object Description
 
 Table 281: Object Description (6040h in cst Mode)
 
-| Index   | Name        | Object Type   | Data Type   |
-|---------|-------------|---------------|-------------|
-| 6040 h  | Controlword | Variable      | UNSIGNED16  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6040 h | Controlword | Variable | UNSIGNED16 |
 
 Entry Description
 
 Table 282: Entry Description (6040h in cst Mode)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range               | Default Value             |
-|-------------|----------|---------------|---------------------------|---------------------------|
-|           0 | rw       | yes           | See command coding above. | See command coding above. |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | yes | See command coding above. | See command coding above. |
 
 ## 14.1.2 Object 6041 h : Statusword
 
@@ -4413,17 +4413,17 @@ Legend: nu = not used; r = reserved; oms = operation mode speci/uniFB01c; h = ha
 
 Table 283: Structure of the Statusword in cst Mode
 
-| 15   | 14   | 13   | 12   | 11   | 10   | 9   | 8   | 7   | 6   | 5   | 4   | 3   | 2   | 1   | 0    |
-|------|------|------|------|------|------|-----|-----|-----|-----|-----|-----|-----|-----|-----|------|
-| dir  | mot  | oms  |      | ila  | r    | rm  | ms  | w   | sod | qs  | ve  | f   | oe  | so  | rtso |
-| MSB  |      |      |      |      |      |     |     |     |     |     |     |     |     |     | LSB  |
+| 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| dir | mot | oms |  | ila | r | rm | ms | w | sod | qs | ve | f | oe | so | rtso |
+| MSB |  |  |  |  |  |  |  |  |  |  |  |  |  |  | LSB |
 
 Manufacturer Speci/uniFB01c Bits
 
-|   Bit | Name                  | De/uniFB01nition                          |
-|-------|-----------------------|-------------------------------------------|
-|    14 | Motor activity        | 0: Motor stands still. 1: Motor rotates.  |
-|    15 | Direction of rotation | This bit shows the direction of rotation. |
+| Bit | Name | De/uniFB01nition |
+| - | - | - |
+| 14 | Motor activity | 0: Motor stands still. 1: Motor rotates. |
+| 15 | Direction of rotation | This bit shows the direction of rotation. |
 
 Table 284: Manufacturer Speci/uniFB01c Bits
 
@@ -4433,42 +4433,42 @@ Operation Mode Speci/uniFB01c Bits in cst Mode
 
 Table 285: Operation Mode Speci/uniFB01c Bits in cst Mode
 
-|   Bit | Name                  | De/uniFB01nition                                                          |
-|-------|-----------------------|---------------------------------------------------------------------------|
-|    10 | Reserved              | Not used.                                                                 |
-|    12 | Target torque ignored | 0: Target torque ignored. 1: Target torque used as input to control loop. |
-|    13 | Reserved              | Not used.                                                                 |
+| Bit | Name | De/uniFB01nition |
+| - | - | - |
+| 10 | Reserved | Not used. |
+| 12 | Target torque ignored | 0: Target torque ignored. 1: Target torque used as input to control loop. |
+| 13 | Reserved | Not used. |
 
 State Coding
 
 Object Description
 
-| Statusword            | FSA State              |
-|-----------------------|------------------------|
+| Statusword | FSA State |
+| - | - |
 | xxxx xxxx x0xx 0000 h | Not ready to switch on |
-| xxxx xxxx x1xx 0000 h | Switch on disabled     |
-| xxxx xxxx x01x 0001 h | Ready to switch on     |
-| xxxx xxxx x01x 0011 h | Switched on            |
-| xxxx xxxx x01x 0111 h | Operation enabled      |
-| xxxx xxxx x00x 0111 h | Quick stop active      |
-| xxxx xxxx x0xx 1111 h | Fault reaction active  |
-| xxxx xxxx x0xx 1000 h | Fault                  |
+| xxxx xxxx x1xx 0000 h | Switch on disabled |
+| xxxx xxxx x01x 0001 h | Ready to switch on |
+| xxxx xxxx x01x 0011 h | Switched on |
+| xxxx xxxx x01x 0111 h | Operation enabled |
+| xxxx xxxx x00x 0111 h | Quick stop active |
+| xxxx xxxx x0xx 1111 h | Fault reaction active |
+| xxxx xxxx x0xx 1000 h | Fault |
 
 Table 286: State Coding
 
 Table 287: Object Description (6041h in cst Mode)
 
-| Index   | Name        | Object Type   | Data Type   |
-|---------|-------------|---------------|-------------|
-| 6041 h  | Controlword | Variable      | UNSIGNED16  |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6041 h | Controlword | Variable | UNSIGNED16 |
 
 Entry Description
 
 Table 288: Entry Description (6041h in cst Mode)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range            | Default Value          |
-|-------------|----------|---------------|------------------------|------------------------|
-|           0 | rw       | yes           | See state coding above | See state coding above |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | yes | See state coding above | See state coding above |
 
 ## 14.1.3 Object 6062 h : Position Demand Value
 
@@ -4480,17 +4480,17 @@ Object Description
 
 Table 289: Object Description (6062h)
 
-| Index   | Name                  | Object Type   | Data Type   |
-|---------|-----------------------|---------------|-------------|
-| 6062 h  | Position Demand Value | Variable      | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6062 h | Position Demand Value | Variable | SIGNED32 |
 
 Entry Description
 
 Table 290: Entry Description (6062h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   | Default Value   |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | ro       | yes           | SIGNED32      | no              |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | ro | yes | SIGNED32 | no |
 
 ## 14.1.4 Object 6063 h : Position Actual Internal Value
 
@@ -4500,17 +4500,17 @@ Object Description
 
 Table 291: Object Description (6063h)
 
-| Index   | Name                           | Object Type   | Data Type   |
-|---------|--------------------------------|---------------|-------------|
-| 6063 h  | Position Actual Internal Value | Variable      | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6063 h | Position Actual Internal Value | Variable | SIGNED32 |
 
 Entry Description
 
 Table 292: Entry Description (6063h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   | Default Value   |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | ro       | yes           | SIGNED32      | no              |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | ro | yes | SIGNED32 | no |
 
 ## 14.1.5 Object 6064 h : Position Actual Value
 
@@ -4518,9 +4518,9 @@ This object provides the actual value of the position measurement device. It alw
 
 Object Description
 
-| Index   | Name                  | Object Type   | Data Type   |
-|---------|-----------------------|---------------|-------------|
-| 6064 h  | Position Actual Value | Variable      | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6064 h | Position Actual Value | Variable | SIGNED32 |
 
 Table 293: Object Description (6064h)
 
@@ -4530,9 +4530,9 @@ Entry Description
 
 Table 294: Entry Description (6064h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range   | Default Value   |
-|-------------|----------|---------------|---------------|-----------------|
-|           0 | ro       | yes           | SIGNED32      | no              |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | ro | yes | SIGNED32 | no |
 
 ## 14.1.6 Object 6071 h : Target Torque
 
@@ -4542,17 +4542,17 @@ Object Description
 
 Table 295: Object Description (6071h)
 
-| Index   | Name          | Object Type   | Data Type   |
-|---------|---------------|---------------|-------------|
-| 6071 h  | Target torque | Variable      | INTEGER16   |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6071 h | Target torque | Variable | INTEGER16 |
 
 Entry Description
 
 Table 296: Entry Description (6071h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range    |   Default Value |
-|-------------|----------|---------------|----------------|-----------------|
-|           0 | rw       | yes           | -32768...32767 |               0 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | yes | -32768...32767 | 0 |
 
 ## 14.1.7 Object 6077 h : Torque Actual Value
 
@@ -4562,17 +4562,17 @@ Object Description
 
 Table 297: Object Description (6077h)
 
-| Index   | Name                | Object Type   | Data Type   |
-|---------|---------------------|---------------|-------------|
-| 6077 h  | Torque actual value | Variable      | INTEGER16   |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 6077 h | Torque actual value | Variable | INTEGER16 |
 
 Entry Description
 
 Table 298: Entry Description (6077h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range    |   Default Value |
-|-------------|----------|---------------|----------------|-----------------|
-|           0 | ro       | yes           | -32768...32767 |               0 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | ro | yes | -32768...32767 | 0 |
 
 ## 14.1.8 Object 607D h : Software Position Limit
 
@@ -4588,18 +4588,18 @@ Object Description
 
 Table 299: Object Description (607Dh)
 
-| Index   | Name                    | Object Type   | Data Type   |
-|---------|-------------------------|---------------|-------------|
-| 607D h  | Software Position Limit | Array         | SIGNED32    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 607D h | Software Position Limit | Array | SIGNED32 |
 
 Entry Description
 
 Table 300: Entry Description (607Dh)
 
-|   Sub-index | Description            | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|------------------------|----------|---------------|---------------|-----------------|
-|           1 | Minimum Position Limit | rw       | no            | SIGNED32      |     -2147483648 |
-|           2 | Maximum Position Limit | rw       | no            | SIGNED32      |      2147483647 |
+| Sub-index | Description | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - | - |
+| 1 | Minimum Position Limit | rw | no | SIGNED32 | -2147483648 |
+| 2 | Maximum Position Limit | rw | no | SIGNED32 | 2147483647 |
 
 ## 14.1.9 Object 60B2 h : Torque Offset
 
@@ -4609,17 +4609,17 @@ Object Description
 
 Table 301: Object Description (60B2h)
 
-| Index   | Name          | Object Type   | Data Type   |
-|---------|---------------|---------------|-------------|
-| 60B2 h  | Torque Offset | Variable      | SIGNED16    |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 60B2 h | Torque Offset | Variable | SIGNED16 |
 
 Entry Description
 
 Table 302: Entry Description (60B2h)
 
-|   Sub-index | Access   | PDO Mapping   | Value Range    |   Default Value |
-|-------------|----------|---------------|----------------|-----------------|
-|           0 | rw       | yes           | -32768...32767 |               0 |
+| Sub-index | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - |
+| 0 | rw | yes | -32768...32767 | 0 |
 
 ## 14.1.10 Object 60C2 h : Interpolation Time Period
 
@@ -4631,17 +4631,17 @@ Object Description
 
 Table 303: Object Description (60C2h)
 
-| Index   | Name                      | Object Type   | Data Type                                  |
-|---------|---------------------------|---------------|--------------------------------------------|
-| 60C2 h  | Interpolation Time Period | Record        | Interpolation time period record (0080 h ) |
+| Index | Name | Object Type | Data Type |
+| - | - | - | - |
+| 60C2 h | Interpolation Time Period | Record | Interpolation time period record (0080 h ) |
 
 Entry Description
 
-|   Sub-index | Description                     | Access   | PDO Mapping   | Value Range   |   Default Value |
-|-------------|---------------------------------|----------|---------------|---------------|-----------------|
-|           0 | Highest sub-index supported     | ro       | no            | UNSIGNED8     |               2 |
-|           1 | Interpolation Time Period Value | rw       | no            | UNSIGNED8     |               1 |
-|           2 | Interpolation Time Index        | rw       | no            | -3...3        |              -3 |
+| Sub-index | Description | Access | PDO Mapping | Value Range | Default Value |
+| - | - | - | - | - | - |
+| 0 | Highest sub-index supported | ro | no | UNSIGNED8 | 2 |
+| 1 | Interpolation Time Period Value | rw | no | UNSIGNED8 | 1 |
+| 2 | Interpolation Time Index | rw | no | -3...3 | -3 |
 
 Table 304: Entry Description (60C2h)
 
@@ -4653,19 +4653,19 @@ The module sends an emergency message if an error occurs. The message contains i
 
 Emergency Messages (EMCY) of the TMCM-1690
 
-| Error code   |   Additional byte |   Additional byte |   Additional byte |   Additional byte |   Additional byte | Description                                                                                                                    |
-|--------------|-------------------|-------------------|-------------------|-------------------|-------------------|--------------------------------------------------------------------------------------------------------------------------------|
-| Error code   |                 1 |                 2 |                 3 |                 4 |                 5 | Description                                                                                                                    |
-| 0000 h       |                 0 |                 0 |                 0 |                 0 |                 0 | Fault reset The fault reset command is executed.                                                                               |
-| 4310 h       |                 2 |                 0 |                 0 |                 0 |                 0 | Overtemperature error Themotordriveris switched off becausethetemperaturelimit is exceeded.                                    |
-| 5441 h       |                 0 |               255 |                 0 |                 0 |                 0 | Shutdown switch active The enable signal is missing (due to the shutdown switch) and the motor driver has been switched off.   |
-| 6320 h       |                 0 |               255 |                 0 |                 0 |                 0 | Parameter error The data in the received PDO is either wrong or cannot be ac- cepted due to the internal state of the drive.   |
-| 8611 h       |                 0 |                 0 |                 0 |                 0 |                 0 | Following error The deviation between motor position counter and encoder position counter exceeded the following error window. |
-| ff00 h       |                 0 |                 0 |                 0 |                 0 |                 0 | Undervoltage The supply voltage is too low to drive a motor.                                                                   |
-| ff01 h       |                 1 |                 0 |                 0 |                 0 |                 0 | Positive software limit The actual position is outside the range de/uniFB01ned by object 607d h .                              |
-| ff01 h       |                 2 |                 0 |                 0 |                 0 |                 0 | Negative software limit The actual position is outside the range de/uniFB01ned by object 607d h .                              |
-| ff01 h       |                 3 |                 0 |                 0 |                 0 |                 0 | Positive limit switch Thepositive limit switch is touched outside of the homingfunc- tion.                                     |
-| ff01 h       |                 4 |                 0 |                 0 |                 0 |                 0 | Negative limit switch The negative limit switch is touched outside of the homing function.                                     |
+| Error code | Additional byte | Additional byte | Additional byte | Additional byte | Additional byte | Description |
+| - | - | - | - | - | - | - |
+| Error code | 1 | 2 | 3 | 4 | 5 | Description |
+| 0000 h | 0 | 0 | 0 | 0 | 0 | Fault reset The fault reset command is executed. |
+| 4310 h | 2 | 0 | 0 | 0 | 0 | Overtemperature error Themotordriveris switched off becausethetemperaturelimit is exceeded. |
+| 5441 h | 0 | 255 | 0 | 0 | 0 | Shutdown switch active The enable signal is missing (due to the shutdown switch) and the motor driver has been switched off. |
+| 6320 h | 0 | 255 | 0 | 0 | 0 | Parameter error The data in the received PDO is either wrong or cannot be ac- cepted due to the internal state of the drive. |
+| 8611 h | 0 | 0 | 0 | 0 | 0 | Following error The deviation between motor position counter and encoder position counter exceeded the following error window. |
+| ff00 h | 0 | 0 | 0 | 0 | 0 | Undervoltage The supply voltage is too low to drive a motor. |
+| ff01 h | 1 | 0 | 0 | 0 | 0 | Positive software limit The actual position is outside the range de/uniFB01ned by object 607d h . |
+| ff01 h | 2 | 0 | 0 | 0 | 0 | Negative software limit The actual position is outside the range de/uniFB01ned by object 607d h . |
+| ff01 h | 3 | 0 | 0 | 0 | 0 | Positive limit switch Thepositive limit switch is touched outside of the homingfunc- tion. |
+| ff01 h | 4 | 0 | 0 | 0 | 0 | Negative limit switch The negative limit switch is touched outside of the homing function. |
 
 Table 305: Emergency Messages (EMCY)
 
@@ -4677,36 +4677,36 @@ Trying to access an object through SDO read or SDO write may result in an error.
 
 SDO Abort Codes
 
-| Abort code   | Description                                                                                 |
-|--------------|---------------------------------------------------------------------------------------------|
-| 05030000 h   | Toggle bit not alternated.                                                                  |
-| 05040000 h   | SDO protocol timed out.                                                                     |
-| 05040001 h   | Client/server command speci/uniFB01er not valid or unknown.                                 |
-| 05040005 h   | Out of memory.                                                                              |
-| 06010000 h   | Unsupported access to an object.                                                            |
-| 06010001 h   | Attempt to read a write only object.                                                        |
-| 06010002 h   | Attempt to write a read only object.                                                        |
-| 06010003 h   | Subindex cannot be written, SI0 must be 0 for write access.                                 |
-| 06010004 h   | SDO complete access not supported for objects of variable length such as ENUM object types. |
-| 06010005 h   | Object length exceeds mailbox size.                                                         |
-| 06010006 h   | Object mapped to RPDO, SDO download blocked.                                                |
-| 06020000 h   | Object does not exist in object dictionary.                                                 |
-| 06040041 h   | Object cannot be mapped to the PDO.                                                         |
-| 06040042 h   | The number and length of the objects to be mapped exceeds the PDO length.                   |
-| 06040043 h   | General parameter incompatibility reason.                                                   |
-| 06040047 h   | General internal incompatibility in the device.                                             |
-| 06060000 h   | Access failed due to a hardware error.                                                      |
-| 06070010 h   | Data type does not match, length of service parameter does not match.                       |
-| 06070012 h   | Data type does not match, length of service parameter too high.                             |
-| 06070013 h   | Data type does not match, length of service parameter too low.                              |
-| 06090011 h   | Sub-index does not exist.                                                                   |
-| 06090030 h   | Value range of parameter exceeded.                                                          |
-| 06090031 h   | Value of parameter too high.                                                                |
-| 06090032 h   | Value of parameter too low.                                                                 |
-| 06090036 h   | Maximum value is less than minimum value.                                                   |
-| 08000000 h   | General error.                                                                              |
-| 08000020 h   | Data cannot be transferred or stored to the application.                                    |
-| 08000021 h   | Data cannot be transferred or stored to the application because of local control.           |
+| Abort code | Description |
+| - | - |
+| 05030000 h | Toggle bit not alternated. |
+| 05040000 h | SDO protocol timed out. |
+| 05040001 h | Client/server command speci/uniFB01er not valid or unknown. |
+| 05040005 h | Out of memory. |
+| 06010000 h | Unsupported access to an object. |
+| 06010001 h | Attempt to read a write only object. |
+| 06010002 h | Attempt to write a read only object. |
+| 06010003 h | Subindex cannot be written, SI0 must be 0 for write access. |
+| 06010004 h | SDO complete access not supported for objects of variable length such as ENUM object types. |
+| 06010005 h | Object length exceeds mailbox size. |
+| 06010006 h | Object mapped to RPDO, SDO download blocked. |
+| 06020000 h | Object does not exist in object dictionary. |
+| 06040041 h | Object cannot be mapped to the PDO. |
+| 06040042 h | The number and length of the objects to be mapped exceeds the PDO length. |
+| 06040043 h | General parameter incompatibility reason. |
+| 06040047 h | General internal incompatibility in the device. |
+| 06060000 h | Access failed due to a hardware error. |
+| 06070010 h | Data type does not match, length of service parameter does not match. |
+| 06070012 h | Data type does not match, length of service parameter too high. |
+| 06070013 h | Data type does not match, length of service parameter too low. |
+| 06090011 h | Sub-index does not exist. |
+| 06090030 h | Value range of parameter exceeded. |
+| 06090031 h | Value of parameter too high. |
+| 06090032 h | Value of parameter too low. |
+| 06090036 h | Maximum value is less than minimum value. |
+| 08000000 h | General error. |
+| 08000020 h | Data cannot be transferred or stored to the application. |
+| 08000021 h | Data cannot be transferred or stored to the application because of local control. |
 
 <!-- image -->
 
@@ -4714,9 +4714,9 @@ Abort code
 
 Description
 
-| 08000022 h   | Data cannot be transferred or stored to the application because of the present device state.   |
-|--------------|------------------------------------------------------------------------------------------------|
-| 08000023 h   | Object dictionary dynamic generation failed or no object dictionary is present.                |
+| 08000022 h | Data cannot be transferred or stored to the application because of the present device state. |
+| - | - |
+| 08000023 h | Object dictionary dynamic generation failed or no object dictionary is present. |
 
 Table 306: SDO Abort Codes
 
@@ -4775,17 +4775,17 @@ To check if the revision number in the SII EEPROM is in sync with the /uniFB01rm
 
 ## 18 Figures Index
 
-|     | . . . . . . . . . . .                                                                           | 6     | 11    | NMT . . . . .                              |       |
-|-----|-------------------------------------------------------------------------------------------------|-------|-------|--------------------------------------------|-------|
-| 2 3 | Current Regulation Regulation . . . . . . . . .                                                 |       |       | State Machine Model . . .                  | 19    |
-| 4   | Velocity                                                                                        | 7 8   | 12    | Device Finite                              | 20 68 |
-| 5   | . . Positioning Regulation . . . . . . . . . Algorithm                                          |       | 13 14 | . . . . . DS402 State Machine Function . . | 86    |
-| 6   | Positioning                                                                                     | 9     | 15    | Homing Mode Homing Method 17 . .           | 87    |
-|     | . . . . . . . . . Linear Shaped Ramp (Left) S Shaped Ramp (Right) . . . . . . . . . . . . . . . |       |       | . . . Homing Method 18                     |       |
-| 7   | . . . . . . .                                                                                   | 10    | 16 17 | . . . . . Homing Method 19 . . . . .       | 88    |
-|     | Filter Blocks Mechanical                                                                        | 12 14 | 18    | Homing Method 21                           | 88 88 |
-| 8   | . . . . . . . . Brake Settings .                                                                |       |       | . . . . . . . . .                          |       |
-| 9   | . . . . . . Brake Chopper Example Schematic .                                                   | 15    | 19    | Home Offset . . . . .                      | 93    |
+|  | . . . . . . . . . . . | 6 | 11 | NMT . . . . . |  |
+| - | - | - | - | - | - |
+| 2 3 | Current Regulation Regulation . . . . . . . . . |  |  | State Machine Model . . . | 19 |
+| 4 | Velocity | 7 8 | 12 | Device Finite | 20 68 |
+| 5 | . . Positioning Regulation . . . . . . . . . Algorithm |  | 13 14 | . . . . . DS402 State Machine Function . . | 86 |
+| 6 | Positioning | 9 | 15 | Homing Mode Homing Method 17 . . | 87 |
+|  | . . . . . . . . . Linear Shaped Ramp (Left) S Shaped Ramp (Right) . . . . . . . . . . . . . . . |  |  | . . . Homing Method 18 |  |
+| 7 | . . . . . . . | 10 | 16 17 | . . . . . Homing Method 19 . . . . . | 88 |
+|  | Filter Blocks Mechanical | 12 14 | 18 | Homing Method 21 | 88 88 |
+| 8 | . . . . . . . . Brake Settings . |  |  | . . . . . . . . . |  |
+| 9 | . . . . . . Brake Chopper Example Schematic . | 15 | 19 | Home Offset . . . . . | 93 |
 
 .
 
@@ -4847,58 +4847,58 @@ IIt Monitor Windows
 
 ## 19 Tables Index
 
-|       | Current Regulation Parameters . .                                       |       |         | h Description (2015 ) . .                                      |       |
-|-------|-------------------------------------------------------------------------|-------|---------|----------------------------------------------------------------|-------|
-| 2     | .                                                                       | 6     | 54      | Object h                                                       | 39    |
-| 3     | Velocity Regulation Parameters . Parameters                             | 7     | 55      | Entry Description (2015 h ) . . (2015                          | 40    |
-| 4     | Position Regulation . . . . . . . . .                                   | 8     | 56      | Parameter Description h ) .                                    | 40    |
-| 5     | Service Primitives . . . .                                              | 17    | 57      | Object Description (2019 h .                                   | 40    |
-| 6     | Service Types . . . . . . . . . .                                       | 18    | 58      | Entry Description (2019 h ) .                                  | 41    |
-| 7     | Object Dictionary . . . . . .                                           | 21    | 59      | . Parameter Description (2019 h .                              | 41    |
-| 8     | . . . . Object Description (1000 ) . . . . .                            | 22    | 60      | Object Description (201E h ) . Entry Description (201E )       | 42    |
-| 9     | h Entry Description (1000 h ) . . . . . Object Description (1001        | 22    | 61      | h . Parameter Description                                      | 42 42 |
-| 10    | h ) . . . . . )                                                         | 22    | 62      | . (201E h (2023 h ) .                                          |       |
-| 11 12 | Entry Description (1001 h . . . . . Bits . . . .                        | 22    | 63      | Object Description . Entry Description (2023                   | 42    |
-| 13    | Error Register . . . . . .                                              | 23 23 | 64 65   | h ) . Parameter Descritption                                   | 43 43 |
-|       | Object Description (1008 h . . . . . Entry Description (1008 )          |       |         | . (2023 Object Description (2028 ) .                           | 43    |
-| 14 15 | ) h . . . . .                                                           | 23 23 | 66      | h . Entry Description (2028 )                                  |       |
-|       | Object Description (1009 h . . . . .                                    |       | 67      | h .                                                            | 44    |
-| 16 17 | ) Entry Description (1009 h ) . . . . . )                               | 24 24 | 68      | . Parameter Description (2028 h Object Description (202B )     | 44    |
-|       | Object Description (100A h . . . .                                      |       | 69      | h . )                                                          | 44    |
-| 18    | Entry Description (100A h ) . . . . . . . . . . . .                     | 24    | 70      | Entry Description (202B h .                                    | 45    |
-| 19 20 | Save Signature . . . . . Object                                         | 25    | 71 72   | . Parameter Description (202B Object Description (202D )       | 45 45 |
-|       | Description (1010 h . . . . . Entry                                     | 25    |         | h . )                                                          | 46    |
-| 21 22 | ) Description (1010 h ) . . . . . Signature . . . . . .                 | 25 26 | 73 74   | Entry Description (202D h . . Object Description (2032         | 46    |
-|       | Load . . . . . Object                                                   |       |         | h ) . . )                                                      |       |
-| 23 24 | Description (1011 h ) . . . . . Entry Description (1011 )               | 26    | 75 76   | Entry Description (2032 h . . Object Description (2037         | 46    |
-| 25    | h . . . . . Object Description (1018                                    | 26    |         | . .                                                            | 47    |
-| 26    | h ) . . . . .                                                           | 27 27 | 77      | h ) Entry Description (2037 h ) . .                            | 47    |
-|       | Entry Description (1018 h ) . . . . .                                   |       | 78      | Object Description (203C h ) . Entry )                         | 47 48 |
-| 27 28 | Object Description (1600 h ) . . . . .                                  | 27 28 | 79      | Description (203C h . . Description                            |       |
-|       | Entry Description (1600 h ) . . . .                                     |       | 80      | Object (2041 h ) . .                                           | 48    |
-| 29    | . Object Description (1A00 h ) . . . .                                  | 28 29 | 81      | Entry Description (2041 h ) .                                  | 48 49 |
-| 30    | Entry Description (1A00 h ) . . .                                       |       | 82      | . Parameter Description (2041 h .                              | 49    |
-| 31 32 | . . Sync Manager Communication Types (1C00 h ) .                        | 29 29 | 83 84   | Object Description (2046 h ) . Entry Description (2046 )       |       |
-|       | Object Description . . .                                                |       |         | h .                                                            | 49    |
-| 33    | Entry Description (1C00 h ) . . . . . )                                 | 30    | 85      | . Parameter Description (2046 h ) .                            | 49    |
-| 34    | Object Description (1C12 h . . . . Entry Description (1C12 )            | 30    | 86      | Object Description (204B h Entry Description (204B )           | 50 50 |
-| 35    | h . . . . . )                                                           | 30    | 87      | h . .                                                          |       |
-| 36    | Object Description (1C13 h . . . .                                      | 30    | 88      | Parameter Description (204B )                                  | 50    |
-| 37    | Entry Description (1C13 h ) . . . . . )                                 | 31    | 89      | Object Description (2050 . .                                   | 50 51 |
-| 38    | Object Description (2000 h . . . . .                                    | 32    | 90 91   | h Entry Description (2050 h ) . .                              |       |
-| 39    | Entry Description (2000 h ) . . . .                                     | 32    |         | Parameter Description (2050 h )                                | 51    |
-| 40    | . Parameter Description (2000 h ) . . (2003 ) .                         | 33    | 92      | Object Description (2055 h . . )                               | 51    |
-| 41    | Object Description . . . .                                              | 33    | 93      | Entry Description (2055 h . . Object Description               | 52 52 |
-| 42    | h Entry Description (2003 h ) . . . . . (2003                           | 33 34 | 94      | (205A h ) .                                                    |       |
-| 43    | Parameter Description h ) . .                                           |       | 95      | Entry Description (205A h ) .                                  | 53    |
-| 44    | Object Description (2005 h ) . . . . . )                                | 34 35 | 96      | . Parameter Description (205A ) .                              | 53    |
-| 45    | Entry Description (2005 . . . . .                                       |       | 97      | Object Description (205F h . )                                 | 53    |
-| 46    | h Object Description (200A h ) . . . . )                                | 35 35 | 98      | Entry Description (205F . Parameter Description                | 54    |
-| 47 48 | Entry Description (200A h . . . . .                                     | 36    | 99      | h . (205F h Object Description (2064 ) .                       | 54 54 |
-|       | Object Description (200F h ) . . . . .                                  |       | 100     | h .                                                            |       |
+|  | Current Regulation Parameters . . |  |  | h Description (2015 ) . . |  |
+| - | - | - | - | - | - |
+| 2 | . | 6 | 54 | Object h | 39 |
+| 3 | Velocity Regulation Parameters . Parameters | 7 | 55 | Entry Description (2015 h ) . . (2015 | 40 |
+| 4 | Position Regulation . . . . . . . . . | 8 | 56 | Parameter Description h ) . | 40 |
+| 5 | Service Primitives . . . . | 17 | 57 | Object Description (2019 h . | 40 |
+| 6 | Service Types . . . . . . . . . . | 18 | 58 | Entry Description (2019 h ) . | 41 |
+| 7 | Object Dictionary . . . . . . | 21 | 59 | . Parameter Description (2019 h . | 41 |
+| 8 | . . . . Object Description (1000 ) . . . . . | 22 | 60 | Object Description (201E h ) . Entry Description (201E ) | 42 |
+| 9 | h Entry Description (1000 h ) . . . . . Object Description (1001 | 22 | 61 | h . Parameter Description | 42 42 |
+| 10 | h ) . . . . . ) | 22 | 62 | . (201E h (2023 h ) . |  |
+| 11 12 | Entry Description (1001 h . . . . . Bits . . . . | 22 | 63 | Object Description . Entry Description (2023 | 42 |
+| 13 | Error Register . . . . . . | 23 23 | 64 65 | h ) . Parameter Descritption | 43 43 |
+|  | Object Description (1008 h . . . . . Entry Description (1008 ) |  |  | . (2023 Object Description (2028 ) . | 43 |
+| 14 15 | ) h . . . . . | 23 23 | 66 | h . Entry Description (2028 ) |  |
+|  | Object Description (1009 h . . . . . |  | 67 | h . | 44 |
+| 16 17 | ) Entry Description (1009 h ) . . . . . ) | 24 24 | 68 | . Parameter Description (2028 h Object Description (202B ) | 44 |
+|  | Object Description (100A h . . . . |  | 69 | h . ) | 44 |
+| 18 | Entry Description (100A h ) . . . . . . . . . . . . | 24 | 70 | Entry Description (202B h . | 45 |
+| 19 20 | Save Signature . . . . . Object | 25 | 71 72 | . Parameter Description (202B Object Description (202D ) | 45 45 |
+|  | Description (1010 h . . . . . Entry | 25 |  | h . ) | 46 |
+| 21 22 | ) Description (1010 h ) . . . . . Signature . . . . . . | 25 26 | 73 74 | Entry Description (202D h . . Object Description (2032 | 46 |
+|  | Load . . . . . Object |  |  | h ) . . ) |  |
+| 23 24 | Description (1011 h ) . . . . . Entry Description (1011 ) | 26 | 75 76 | Entry Description (2032 h . . Object Description (2037 | 46 |
+| 25 | h . . . . . Object Description (1018 | 26 |  | . . | 47 |
+| 26 | h ) . . . . . | 27 27 | 77 | h ) Entry Description (2037 h ) . . | 47 |
+|  | Entry Description (1018 h ) . . . . . |  | 78 | Object Description (203C h ) . Entry ) | 47 48 |
+| 27 28 | Object Description (1600 h ) . . . . . | 27 28 | 79 | Description (203C h . . Description |  |
+|  | Entry Description (1600 h ) . . . . |  | 80 | Object (2041 h ) . . | 48 |
+| 29 | . Object Description (1A00 h ) . . . . | 28 29 | 81 | Entry Description (2041 h ) . | 48 49 |
+| 30 | Entry Description (1A00 h ) . . . |  | 82 | . Parameter Description (2041 h . | 49 |
+| 31 32 | . . Sync Manager Communication Types (1C00 h ) . | 29 29 | 83 84 | Object Description (2046 h ) . Entry Description (2046 ) |  |
+|  | Object Description . . . |  |  | h . | 49 |
+| 33 | Entry Description (1C00 h ) . . . . . ) | 30 | 85 | . Parameter Description (2046 h ) . | 49 |
+| 34 | Object Description (1C12 h . . . . Entry Description (1C12 ) | 30 | 86 | Object Description (204B h Entry Description (204B ) | 50 50 |
+| 35 | h . . . . . ) | 30 | 87 | h . . |  |
+| 36 | Object Description (1C13 h . . . . | 30 | 88 | Parameter Description (204B ) | 50 |
+| 37 | Entry Description (1C13 h ) . . . . . ) | 31 | 89 | Object Description (2050 . . | 50 51 |
+| 38 | Object Description (2000 h . . . . . | 32 | 90 91 | h Entry Description (2050 h ) . . |  |
+| 39 | Entry Description (2000 h ) . . . . | 32 |  | Parameter Description (2050 h ) | 51 |
+| 40 | . Parameter Description (2000 h ) . . (2003 ) . | 33 | 92 | Object Description (2055 h . . ) | 51 |
+| 41 | Object Description . . . . | 33 | 93 | Entry Description (2055 h . . Object Description | 52 52 |
+| 42 | h Entry Description (2003 h ) . . . . . (2003 | 33 34 | 94 | (205A h ) . |  |
+| 43 | Parameter Description h ) . . |  | 95 | Entry Description (205A h ) . | 53 |
+| 44 | Object Description (2005 h ) . . . . . ) | 34 35 | 96 | . Parameter Description (205A ) . | 53 |
+| 45 | Entry Description (2005 . . . . . |  | 97 | Object Description (205F h . ) | 53 |
+| 46 | h Object Description (200A h ) . . . . ) | 35 35 | 98 | Entry Description (205F . Parameter Description | 54 |
+| 47 48 | Entry Description (200A h . . . . . | 36 | 99 | h . (205F h Object Description (2064 ) . | 54 54 |
+|  | Object Description (200F h ) . . . . . |  | 100 | h . |  |
 | 49 50 | Entry Description (200F h ) . . . . . Parameter Description (200F ) . . | 36 37 | 101 102 | Entry Description (2064 h ) . . Object Description (2069 ) . . | 54 55 |
-| 51    | h Object Description (2014 h ) . . . . .                                | 37    | 103     | h Entry Description (2069 h ) . . h                            | 55    |
-| 52    | Entry Description (2014 h ) . . . . .                                   | 38    | 104     | Object Description (206B ) .                                   | 55    |
+| 51 | h Object Description (2014 h ) . . . . . | 37 | 103 | h Entry Description (2069 h ) . . h | 55 |
+| 52 | Entry Description (2014 h ) . . . . . | 38 | 104 | Object Description (206B ) . | 55 |
 
 Parameter Description (2014
 
@@ -4954,59 +4954,59 @@ Entry Description (206B
 
 Operation Mode Speci/uniFB01c
 
-| 106     | h Object Description (206C h ) . . . . . . .                                        | 56    |         | Mode . . . . . . . . . . . . . . . . . . . .                                       | 71 71   |
-|---------|-------------------------------------------------------------------------------------|-------|---------|------------------------------------------------------------------------------------|---------|
-| 107     | Entry . . . . . .                                                                   |       |         |                                                                                    |         |
-| 108     | Description (206C h ) h                                                             | 56    | 158 159 | State Coding . . . . . . . . . . . . . . Object Description (6041 in pp            |         |
-| 109     | Object Description (206D ) . . . . . . Entry                                        | 56    |         | h Mode) Mode)                                                                      | 71 71   |
-|         | Description (206D h ) . . . . . . . (206E                                           | 56    | 160     | Entry Description (6041 h in pp ) . . . .                                          | 72      |
-| 110     | Object Description ) . . . . . . .                                                  | 57 57 | 161 162 | Object Description (6062 h . . . Entry Description (6062 )                         |         |
-| 111 112 | h Entry Description (206E h ) . . . . . . . Description (207D                       | 57    |         | h . . . . . . . Object Description (6063 ) .                                       | 72 72   |
-| 113     | Object h ) . . . . . . Entry Description (207D )                                    |       | 163 164 | h . . . . . . Entry Description (6063 )                                            |         |
-| 114     | h . . . . . . . Object Description (2082 h )                                        | 57    |         | h . . . . . . . Object Description (6064 ) .                                       | 72 72   |
-|         | . . . . . . . Entry                                                                 | 57    | 165 166 | h . . . . . .                                                                      |         |
-| 115     | Description (2082 h ) . . . . . . . .                                               | 58    | 167     | Entry Description (6064 h ) . . . . . . . ) .                                      | 73      |
-| 116 117 | Bit De/uniFB01nitions (2702 h ) . . . . . . Description                             | 58 58 |         | Object Description (6067 h . . . . . .                                             | 73 73   |
-|         | . . Object (2702 h ) . . . . . . . Entry Description (2702 ) .                      | 58    | 168     | Entry Description (6067 h ) . . . . . . . ) .                                      |         |
-| 118     | h . . . . . . Description (270E                                                     |       | 169     | Object Description (6068 h . . . . . . Entry Description (6068 )                   | 73      |
-| 119     | Object h ) . . . . . . . .                                                          | 58    | 170     | h . . . . . . .                                                                    | 74      |
-| 120 121 | Entry Description (270E h ) . . . . . . Description (605A )                         | 59 60 | 171 172 | Object Description (606C h ) . . . . . .                                           | 74 74   |
-| 122     | Value h . . . . . . . )                                                             |       |         | Entry Description (606C h ) . . .                                                  | 74      |
-|         | Object Description (605A h . . . . . .                                              | 60    | 173 174 | . . . . Object Description (607A h in pp Mode) Mode)                               |         |
-| 123 124 | Entry Description (605A h ) . . . . . . . Value Description (605B )                 | 61    |         | Entry Description (607A h in pp Object Description (607D h ) . . .                 | 74 75   |
-|         | h . . . . . . . Object Description (605B                                            | 61 61 | 175 176 | . . . Entry Description (607D                                                      |         |
-| 125     | h ) . . . . . .                                                                     |       |         | h ) . . . . . . . (6081 h                                                          | 75      |
-| 126     | Entry Description (605B h ) . . . . . . . Value Description (605C )                 | 61 61 | 177 178 | Object Description ) . . . . . . . )                                               | 75 75   |
-| 127 128 | h . . . . . . . Object                                                              |       |         | Entry Description (6081 h . . . . . . .                                            |         |
-|         | Description (605C h ) . . . . . . Description (605C )                               | 62 62 | 179     | Object Description (6083 h ) . . . . . . . Entry Description (6083 )               | 76      |
-| 129 130 | Entry h . . . . . . . Value Description (605D                                       | 62    | 180 181 | h . . . . . . .                                                                    | 76      |
-|         | h ) . . . . .                                                                       |       | 182     | Object Description (6084 h . . . . . .                                             | 76      |
-| 131     | . . Object Description (605D h ) . . . . . . Entry . .                              | 62    |         | ) . Entry Description (6084 h ) . . . . . . .                                      | 76      |
-| 132     | Description (605D h ) . . . . . Value )                                             | 62    | 183 184 | Object Description (6085 h ) . . . . .                                             | 77      |
-| 133     | Description (605E h . . . . . .                                                     | 63    |         | . . Entry Description (6085 h ) . . . . . .                                        |         |
-| 134 135 | . . . . . .                                                                         | 63    |         | . in pv .                                                                          | 77      |
-|         | . Object Description (605E h ) . Entry Description (605E h ) . . . . . . .          | 63    | 185     | Structure of the Controlword Mode . . . . . . . . . . . . . . . . . .              | 78 79   |
-| 136 137 | Value Description (6060 h ) . . . . . . . Object Description (6060 ) . . . . . . .  | 63 64 | 186 187 | Command Coding . . . . . . . . . . . . Object Description (6040 h in pv Mode)      |         |
-| 138     | h Entry Description (6060 h ) . . . . . . .                                         | 64    |         | Entry Description (6040 h in pv Mode) Structure of the Statusword in pv            | 79      |
-| 139     | Value Description (6061 ) . . . . . .                                               |       | 188 189 | Mode .                                                                             | 79 80   |
-|         | h . . . . . .                                                                       | 64    |         | . .                                                                                |         |
-| 140 141 | . Object Description (6061 h ) . Entry Description (6061 ) . . . . . . .            | 64 65 | 190 191 | Manufacturer Speci/uniFB01c Bits . . . . Operation Mode Speci/uniFB01c Bits in pv  | 80      |
-| 142     | h Object Description (60FD h ) . . . . . . )                                        | 65    | 192     | Mode . . . . . . . . . . . . . . . . . . . State Coding . . . . . . . . . . .      | 80 80   |
-| 143     | Entry Description (60FD h . . . . . . .                                             | 65    |         | . .                                                                                |         |
-| 144 145 | Value De/uniFB01nition (6502 h ) . . . . . . . . Object Description (6502           | 66    | 193     | . . Object Description (6041 h in pv Mode) Entry Description (6041 in pv Mode) . . | 81      |
-| 146     | h ) . . . . . . . Description (6502 )                                               | 66 66 | 194     | h Object Description (6062 ) . . . .                                               | 81      |
-|         | Entry h . . . . . . . .                                                             |       | 195     | h . .                                                                              | 81      |
-| 147     | Value De/uniFB01nition (67FF h ) . . . . . .                                        | 67    | 196 197 | Entry Description (6062 h ) . . . . . . Object Description (6063 )                 | 81 81   |
-| 148     | . Object Description (67FF h ) . . . . . . . .                                      | 67    |         | h . . . . . . . .                                                                  |         |
-| 149 150 | Entry Description (67FF h )                                                         | 67    | 198     | Entry Description (6063 h ) . . . . . .                                            | 82      |
-|         | . . . . .                                                                           |       | 199     | Object Description (6064 h ) . . . . . . .                                         | 82      |
-|         | . Structure of the Controlword in pp Mode . . . . . . . . . . . . . . . . . . .     | 69    | 200 201 | Entry Description (6064 h ) . . . . . . . Object Description (606C . . . . . .     | 82      |
-| 151     | Operation Mode Speci/uniFB01c Bits in pp Mode . . . . . . . . . . . . . . . . . . . | 69 69 | 202 203 | h ) Entry Description (606C h ) . . . . . .                                        | 82 82   |
-| 152     | Command Coding . . . . . . . . . . .                                                |       |         | . . . . . . . .                                                                    | 83      |
-| 153     | . Object Description (6040 in pp Mode)                                              | 70 70 | 204     | Object Description (607D h ) Entry Description (607D ) . . . . . .                 | 83      |
-| 154     | h Entry Description (6040 in pp Mode)                                               |       | 205     | h Object Description (6083 ) . . . . . . .                                         | 83      |
-| 155     | h Structure of the Statusword in pp Mode                                            | 70    | 206 207 | h Entry Description (6083 h ) . . . . . . . )                                      | 83      |
-| 156     | Manufacturer Speci/uniFB01c Bits . . . . . . .                                      | 70    |         | Object Description (6085 h . . . . . . .                                           | 84      |
+| 106 | h Object Description (206C h ) . . . . . . . | 56 |  | Mode . . . . . . . . . . . . . . . . . . . . | 71 71 |
+| - | - | - | - | - | - |
+| 107 | Entry . . . . . . |  |  |  |  |
+| 108 | Description (206C h ) h | 56 | 158 159 | State Coding . . . . . . . . . . . . . . Object Description (6041 in pp |  |
+| 109 | Object Description (206D ) . . . . . . Entry | 56 |  | h Mode) Mode) | 71 71 |
+|  | Description (206D h ) . . . . . . . (206E | 56 | 160 | Entry Description (6041 h in pp ) . . . . | 72 |
+| 110 | Object Description ) . . . . . . . | 57 57 | 161 162 | Object Description (6062 h . . . Entry Description (6062 ) |  |
+| 111 112 | h Entry Description (206E h ) . . . . . . . Description (207D | 57 |  | h . . . . . . . Object Description (6063 ) . | 72 72 |
+| 113 | Object h ) . . . . . . Entry Description (207D ) |  | 163 164 | h . . . . . . Entry Description (6063 ) |  |
+| 114 | h . . . . . . . Object Description (2082 h ) | 57 |  | h . . . . . . . Object Description (6064 ) . | 72 72 |
+|  | . . . . . . . Entry | 57 | 165 166 | h . . . . . . |  |
+| 115 | Description (2082 h ) . . . . . . . . | 58 | 167 | Entry Description (6064 h ) . . . . . . . ) . | 73 |
+| 116 117 | Bit De/uniFB01nitions (2702 h ) . . . . . . Description | 58 58 |  | Object Description (6067 h . . . . . . | 73 73 |
+|  | . . Object (2702 h ) . . . . . . . Entry Description (2702 ) . | 58 | 168 | Entry Description (6067 h ) . . . . . . . ) . |  |
+| 118 | h . . . . . . Description (270E |  | 169 | Object Description (6068 h . . . . . . Entry Description (6068 ) | 73 |
+| 119 | Object h ) . . . . . . . . | 58 | 170 | h . . . . . . . | 74 |
+| 120 121 | Entry Description (270E h ) . . . . . . Description (605A ) | 59 60 | 171 172 | Object Description (606C h ) . . . . . . | 74 74 |
+| 122 | Value h . . . . . . . ) |  |  | Entry Description (606C h ) . . . | 74 |
+|  | Object Description (605A h . . . . . . | 60 | 173 174 | . . . . Object Description (607A h in pp Mode) Mode) |  |
+| 123 124 | Entry Description (605A h ) . . . . . . . Value Description (605B ) | 61 |  | Entry Description (607A h in pp Object Description (607D h ) . . . | 74 75 |
+|  | h . . . . . . . Object Description (605B | 61 61 | 175 176 | . . . Entry Description (607D |  |
+| 125 | h ) . . . . . . |  |  | h ) . . . . . . . (6081 h | 75 |
+| 126 | Entry Description (605B h ) . . . . . . . Value Description (605C ) | 61 61 | 177 178 | Object Description ) . . . . . . . ) | 75 75 |
+| 127 128 | h . . . . . . . Object |  |  | Entry Description (6081 h . . . . . . . |  |
+|  | Description (605C h ) . . . . . . Description (605C ) | 62 62 | 179 | Object Description (6083 h ) . . . . . . . Entry Description (6083 ) | 76 |
+| 129 130 | Entry h . . . . . . . Value Description (605D | 62 | 180 181 | h . . . . . . . | 76 |
+|  | h ) . . . . . |  | 182 | Object Description (6084 h . . . . . . | 76 |
+| 131 | . . Object Description (605D h ) . . . . . . Entry . . | 62 |  | ) . Entry Description (6084 h ) . . . . . . . | 76 |
+| 132 | Description (605D h ) . . . . . Value ) | 62 | 183 184 | Object Description (6085 h ) . . . . . | 77 |
+| 133 | Description (605E h . . . . . . | 63 |  | . . Entry Description (6085 h ) . . . . . . |  |
+| 134 135 | . . . . . . | 63 |  | . in pv . | 77 |
+|  | . Object Description (605E h ) . Entry Description (605E h ) . . . . . . . | 63 | 185 | Structure of the Controlword Mode . . . . . . . . . . . . . . . . . . | 78 79 |
+| 136 137 | Value Description (6060 h ) . . . . . . . Object Description (6060 ) . . . . . . . | 63 64 | 186 187 | Command Coding . . . . . . . . . . . . Object Description (6040 h in pv Mode) |  |
+| 138 | h Entry Description (6060 h ) . . . . . . . | 64 |  | Entry Description (6040 h in pv Mode) Structure of the Statusword in pv | 79 |
+| 139 | Value Description (6061 ) . . . . . . |  | 188 189 | Mode . | 79 80 |
+|  | h . . . . . . | 64 |  | . . |  |
+| 140 141 | . Object Description (6061 h ) . Entry Description (6061 ) . . . . . . . | 64 65 | 190 191 | Manufacturer Speci/uniFB01c Bits . . . . Operation Mode Speci/uniFB01c Bits in pv | 80 |
+| 142 | h Object Description (60FD h ) . . . . . . ) | 65 | 192 | Mode . . . . . . . . . . . . . . . . . . . State Coding . . . . . . . . . . . | 80 80 |
+| 143 | Entry Description (60FD h . . . . . . . | 65 |  | . . |  |
+| 144 145 | Value De/uniFB01nition (6502 h ) . . . . . . . . Object Description (6502 | 66 | 193 | . . Object Description (6041 h in pv Mode) Entry Description (6041 in pv Mode) . . | 81 |
+| 146 | h ) . . . . . . . Description (6502 ) | 66 66 | 194 | h Object Description (6062 ) . . . . | 81 |
+|  | Entry h . . . . . . . . |  | 195 | h . . | 81 |
+| 147 | Value De/uniFB01nition (67FF h ) . . . . . . | 67 | 196 197 | Entry Description (6062 h ) . . . . . . Object Description (6063 ) | 81 81 |
+| 148 | . Object Description (67FF h ) . . . . . . . . | 67 |  | h . . . . . . . . |  |
+| 149 150 | Entry Description (67FF h ) | 67 | 198 | Entry Description (6063 h ) . . . . . . | 82 |
+|  | . . . . . |  | 199 | Object Description (6064 h ) . . . . . . . | 82 |
+|  | . Structure of the Controlword in pp Mode . . . . . . . . . . . . . . . . . . . | 69 | 200 201 | Entry Description (6064 h ) . . . . . . . Object Description (606C . . . . . . | 82 |
+| 151 | Operation Mode Speci/uniFB01c Bits in pp Mode . . . . . . . . . . . . . . . . . . . | 69 69 | 202 203 | h ) Entry Description (606C h ) . . . . . . | 82 82 |
+| 152 | Command Coding . . . . . . . . . . . |  |  | . . . . . . . . | 83 |
+| 153 | . Object Description (6040 in pp Mode) | 70 70 | 204 | Object Description (607D h ) Entry Description (607D ) . . . . . . | 83 |
+| 154 | h Entry Description (6040 in pp Mode) |  | 205 | h Object Description (6083 ) . . . . . . . | 83 |
+| 155 | h Structure of the Statusword in pp Mode | 70 | 206 207 | h Entry Description (6083 h ) . . . . . . . ) | 83 |
+| 156 | Manufacturer Speci/uniFB01c Bits . . . . . . . | 70 |  | Object Description (6085 h . . . . . . . | 84 |
 
 Bits in pp
 
@@ -5038,56 +5038,56 @@ Entry Description (6085
 
 Entry Description (60C2
 
-|         | h Object Description (60FF h ) . . . . . . .                                                                             | 84      | 259     | h Structure of the csv                                                            |              |
-|---------|--------------------------------------------------------------------------------------------------------------------------|---------|---------|-----------------------------------------------------------------------------------|--------------|
-| 209 210 | Entry Description (60FF h                                                                                                | 84      |         | Controlword in Mode . . . . . . . . . . . . . . . . . . . . . . . . . . .         | 103          |
-| 211     | ) . . . . . . . Supported CANopen Homing Methods                                                                         | 87      | 260     | Command Coding . .                                                                | 104          |
-| 212     | Structure of the Controlword in hm Mode . . . . . . . . . . . . . . . . . . .                                            | 90      | 261 262 | Object Description (6040 h in csv Mode)104 Entry Description (6040 h in csv Mode) | 104          |
-|         | Operation Mode Speci/uniFB01c Bits in hm . .                                                                             |         | 263     | Structure of the Statusword in csv Mode105 . .                                    |              |
-| 213     | Mode . . . . . . . . . . . . . . . . . . Coding . . . . . . . . . . .                                                    | 90      | 264     | Manufacturer Speci/uniFB01c Bits . . . . Bits in                                  | 105          |
-| 214     | Command                                                                                                                  | 90      | 265     | Operation Mode Speci/uniFB01c csv Mode . . . . . . . . . . . . .                  |              |
-| 215     | Object Description (6040 h in hm Mode)                                                                                   | 91      |         | . . . .                                                                           | 105          |
-| 216 217 | Entry Description (6040 h in hm Mode)                                                                                    | 91      | 266 267 | . State Coding . . . . . . . . . . . Object                                       | 105          |
-|         | StructureoftheStatuswordinhmMode Manufacturer Speci/uniFB01c Bits . . . . . . .                                          | 91      |         | . . . Description (6041 h in csv Description (6041 in csv Mode)                   | Mode)106 106 |
-| 218     |                                                                                                                          | 91      | 268 269 | Entry h Object Description (606C h ) . . . . .                                    | 106          |
-| 219     | Operation Mode Speci/uniFB01c Bits in hm Mode . . . . . . . . . . . . . . . . . . . Coding . . . . . . . . . . . . . . . | 92 92   | 270     | Entry Description (606C h ) . . . . . . Object Description (60FF                  | 106          |
-| 220 221 | State                                                                                                                    | 92      | 271     | . . . . . .                                                                       | 106          |
-|         | Object Description (6041 h in hm Mode) Entry Description (6041 in hm Mode)                                               |         | 272     | h ) Entry Description (60FF h ) . . . . . . Object Description (607D h            | 107 107      |
-| 222 223 | h Object Description (606C ) . . . . . .                                                                                 | 92      | 273     | ) . . . . .                                                                       |              |
-|         | h Description (606C ) . . . .                                                                                            | 93      | 274 275 | Entry Description (607D h ) . . . . . .                                           | 107 107      |
-| 224 225 | Entry h . . . Object                                                                                                     | 93      |         | Object Description (60B1 ) . . . . . Entry Description (60B1                      |              |
-|         | Description (607C h ) . . . . . . . .                                                                                    | 93      | 276     | h h ) . . . . . . Object Description (60C2                                        | 108 108      |
-| 226 227 | Entry Description (607C h ) . . . . . Object                                                                             | 93      | 277     | h . . . .                                                                         |              |
-|         | Description (6098 h ) . . . . . . . . . . . . . .                                                                        | 94      | 278 279 | ) . Entry Description (60C2 h ) . . . . . . Controlword in cst                    | 108          |
-| 228 229 | Entry Description (6098 h ) Object Description (6099 h ) . . . . . . .                                                   | 94 94   |         | Structure of the Mode . . . . . . . . . . . . . . . . . .                         | 109          |
-| 230 231 | Entry Description (6099 h ) . . . . . . Object Description (609A ) . .                                                   | 94 95   | 280 281 | Command Coding . . . . . Object Description (6040                                 | 109 110      |
-|         | . h .                                                                                                                    |         |         | . . . . . . h in cst Mode)                                                        |              |
-| 232     | . . . Entry Description (609A h ) . . . . . Structure of the Controlword in                                              | 95      | 282 283 | Entry Description (6040 h in cst Mode) Structure of the Statusword in cst .       | 110 Mode110  |
-| 233     | . . csp Mode . . . . . . . . . . . . . . . . . . .                                                                       | 96      | 284     | Manufacturer Speci/uniFB01c Bits . . . . . Operation Mode Speci/uniFB01c Bits in  | 110          |
-| 234     | Command Coding . . . . . . . . . . . . Object Description (6040 in csp Mode)                                             | 97 97   | 285     | cst Mode . . . . . . . . . . . . . . . . . . .                                    | 111          |
-| 235     | h Entry Description (6040 in csp Mode)                                                                                   | 97      | 286     | State Coding . . . . . . . . . . . . . Object Description (6041 in cst            | 111          |
-| 236 237 | h StructureoftheStatuswordincspMode                                                                                      | 97      | 287     | h Mode) Entry Description (6041 in cst Mode) .                                    | 111          |
-| 238     | Manufacturer Speci/uniFB01c Bits . . . . . . .                                                                           | 98      | 288     | h ) . . .                                                                         | 111          |
-| 239     | Operation Mode Speci/uniFB01c Bits in csp Mode . . . . . . . . . . . . . . . . . . . .                                   | 98      | 289 290 | Object Description (6062 h . . Entry Description (6062 h ) . . . . . .            | 112 112      |
-|         | State Coding . . . . . . . . . . . . . .                                                                                 | 98      | 291     | Object Description (6063 ) . . . . . .                                            | 112          |
-| 240 241 | Object                                                                                                                   | 98      | 292     | h Entry Description (6063 ) . . . . . .                                           | 112          |
-| 242     | Description (6041 h in csp Mode) Entry Description (6041 h in csp Mode)                                                  | 99      | 293 294 | h Object Description (6064 ) . . . . . .                                          | 112 113      |
-| 243     | Object Description (6062 ) . . . . . . . . . . .                                                                         |         |         | h . . . . . .                                                                     |              |
-| 244     | h Entry Description (6062 ) . . . . . .                                                                                  | 99 99   | 295     | Entry Description (6064 h ) . . . . . .                                           | 113          |
-|         | h . . . .                                                                                                                |         |         | Object Description (6071 h ) . . . . . .                                          |              |
-| 245     | Object Description (6063 h ) . . . . . .                                                                                 | 99 99   | 296 297 | Entry Description (6071 h ) ) . . . . . .                                         | 113 113      |
-| 246     | Entry Description (6063 h ) . . . . . .                                                                                  |         | 298     | Object Description (6077 h . . . . . .                                            | 113          |
-| 247 248 | . Object Description (6064 h ) . Entry Description (6064 ) . . . . . .                                                   | 100 100 | 299     | Entry Description (6077 h ) Object Description (607D . . . . .                    | 114          |
-| 249     | h Object Description (606C ) . . . . .                                                                                   | 100     | 300     | h Entry Description (607D ) . . . . . .                                           | 114          |
-| 250     | . h . Entry Description (606C ) . .                                                                                      | 100     | 301     | ) h Object Description (60B2 ) . . . . .                                          | 114          |
-| 251     | h . . . . Object Description (607A h in csp Mode)100                                                                     |         | 302     | h Entry Description (60B2 h ) . . . . . .                                         | 114          |
-|         | . Mode) .                                                                                                                | 101     | 303     | ) . . . . .                                                                       | 115          |
-| 252 253 | Entry Description (607A h in csp Object Description (607D ) . . . . . . . . . .                                          | 101     | 304     | Object Description (60C2 h Entry Description (60C2 ) . . . . . .                  | 115          |
-| 254     | h . .                                                                                                                    | 101     | 305     | h Emergency Messages (EMCY) . . . . . .                                           | 116          |
-| 255     | Entry Description (607D h ) . . . . . .                                                                                  | 101     | 306     | SDO Abort Codes . . . . . . . . . . .                                             | 118          |
-|         | Object Description (60B0 h ) Entry Description (60B0 ) .                                                                 | 102     | 307     |                                                                                   |              |
-| 256     | h . . . . . . Object Description (60C2 )                                                                                 | 102     | 308     | Firmware Revision . . . . . . . . Revision                                        | 126          |
-| 257     | h . . . . . .                                                                                                            |         |         | Document . . . . . . . . . .                                                      | 126          |
+|  | h Object Description (60FF h ) . . . . . . . | 84 | 259 | h Structure of the csv |  |
+| - | - | - | - | - | - |
+| 209 210 | Entry Description (60FF h | 84 |  | Controlword in Mode . . . . . . . . . . . . . . . . . . . . . . . . . . . | 103 |
+| 211 | ) . . . . . . . Supported CANopen Homing Methods | 87 | 260 | Command Coding . . | 104 |
+| 212 | Structure of the Controlword in hm Mode . . . . . . . . . . . . . . . . . . . | 90 | 261 262 | Object Description (6040 h in csv Mode)104 Entry Description (6040 h in csv Mode) | 104 |
+|  | Operation Mode Speci/uniFB01c Bits in hm . . |  | 263 | Structure of the Statusword in csv Mode105 . . |  |
+| 213 | Mode . . . . . . . . . . . . . . . . . . Coding . . . . . . . . . . . | 90 | 264 | Manufacturer Speci/uniFB01c Bits . . . . Bits in | 105 |
+| 214 | Command | 90 | 265 | Operation Mode Speci/uniFB01c csv Mode . . . . . . . . . . . . . |  |
+| 215 | Object Description (6040 h in hm Mode) | 91 |  | . . . . | 105 |
+| 216 217 | Entry Description (6040 h in hm Mode) | 91 | 266 267 | . State Coding . . . . . . . . . . . Object | 105 |
+|  | StructureoftheStatuswordinhmMode Manufacturer Speci/uniFB01c Bits . . . . . . . | 91 |  | . . . Description (6041 h in csv Description (6041 in csv Mode) | Mode)106 106 |
+| 218 |  | 91 | 268 269 | Entry h Object Description (606C h ) . . . . . | 106 |
+| 219 | Operation Mode Speci/uniFB01c Bits in hm Mode . . . . . . . . . . . . . . . . . . . Coding . . . . . . . . . . . . . . . | 92 92 | 270 | Entry Description (606C h ) . . . . . . Object Description (60FF | 106 |
+| 220 221 | State | 92 | 271 | . . . . . . | 106 |
+|  | Object Description (6041 h in hm Mode) Entry Description (6041 in hm Mode) |  | 272 | h ) Entry Description (60FF h ) . . . . . . Object Description (607D h | 107 107 |
+| 222 223 | h Object Description (606C ) . . . . . . | 92 | 273 | ) . . . . . |  |
+|  | h Description (606C ) . . . . | 93 | 274 275 | Entry Description (607D h ) . . . . . . | 107 107 |
+| 224 225 | Entry h . . . Object | 93 |  | Object Description (60B1 ) . . . . . Entry Description (60B1 |  |
+|  | Description (607C h ) . . . . . . . . | 93 | 276 | h h ) . . . . . . Object Description (60C2 | 108 108 |
+| 226 227 | Entry Description (607C h ) . . . . . Object | 93 | 277 | h . . . . |  |
+|  | Description (6098 h ) . . . . . . . . . . . . . . | 94 | 278 279 | ) . Entry Description (60C2 h ) . . . . . . Controlword in cst | 108 |
+| 228 229 | Entry Description (6098 h ) Object Description (6099 h ) . . . . . . . | 94 94 |  | Structure of the Mode . . . . . . . . . . . . . . . . . . | 109 |
+| 230 231 | Entry Description (6099 h ) . . . . . . Object Description (609A ) . . | 94 95 | 280 281 | Command Coding . . . . . Object Description (6040 | 109 110 |
+|  | . h . |  |  | . . . . . . h in cst Mode) |  |
+| 232 | . . . Entry Description (609A h ) . . . . . Structure of the Controlword in | 95 | 282 283 | Entry Description (6040 h in cst Mode) Structure of the Statusword in cst . | 110 Mode110 |
+| 233 | . . csp Mode . . . . . . . . . . . . . . . . . . . | 96 | 284 | Manufacturer Speci/uniFB01c Bits . . . . . Operation Mode Speci/uniFB01c Bits in | 110 |
+| 234 | Command Coding . . . . . . . . . . . . Object Description (6040 in csp Mode) | 97 97 | 285 | cst Mode . . . . . . . . . . . . . . . . . . . | 111 |
+| 235 | h Entry Description (6040 in csp Mode) | 97 | 286 | State Coding . . . . . . . . . . . . . Object Description (6041 in cst | 111 |
+| 236 237 | h StructureoftheStatuswordincspMode | 97 | 287 | h Mode) Entry Description (6041 in cst Mode) . | 111 |
+| 238 | Manufacturer Speci/uniFB01c Bits . . . . . . . | 98 | 288 | h ) . . . | 111 |
+| 239 | Operation Mode Speci/uniFB01c Bits in csp Mode . . . . . . . . . . . . . . . . . . . . | 98 | 289 290 | Object Description (6062 h . . Entry Description (6062 h ) . . . . . . | 112 112 |
+|  | State Coding . . . . . . . . . . . . . . | 98 | 291 | Object Description (6063 ) . . . . . . | 112 |
+| 240 241 | Object | 98 | 292 | h Entry Description (6063 ) . . . . . . | 112 |
+| 242 | Description (6041 h in csp Mode) Entry Description (6041 h in csp Mode) | 99 | 293 294 | h Object Description (6064 ) . . . . . . | 112 113 |
+| 243 | Object Description (6062 ) . . . . . . . . . . . |  |  | h . . . . . . |  |
+| 244 | h Entry Description (6062 ) . . . . . . | 99 99 | 295 | Entry Description (6064 h ) . . . . . . | 113 |
+|  | h . . . . |  |  | Object Description (6071 h ) . . . . . . |  |
+| 245 | Object Description (6063 h ) . . . . . . | 99 99 | 296 297 | Entry Description (6071 h ) ) . . . . . . | 113 113 |
+| 246 | Entry Description (6063 h ) . . . . . . |  | 298 | Object Description (6077 h . . . . . . | 113 |
+| 247 248 | . Object Description (6064 h ) . Entry Description (6064 ) . . . . . . | 100 100 | 299 | Entry Description (6077 h ) Object Description (607D . . . . . | 114 |
+| 249 | h Object Description (606C ) . . . . . | 100 | 300 | h Entry Description (607D ) . . . . . . | 114 |
+| 250 | . h . Entry Description (606C ) . . | 100 | 301 | ) h Object Description (60B2 ) . . . . . | 114 |
+| 251 | h . . . . Object Description (607A h in csp Mode)100 |  | 302 | h Entry Description (60B2 h ) . . . . . . | 114 |
+|  | . Mode) . | 101 | 303 | ) . . . . . | 115 |
+| 252 253 | Entry Description (607A h in csp Object Description (607D ) . . . . . . . . . . | 101 | 304 | Object Description (60C2 h Entry Description (60C2 ) . . . . . . | 115 |
+| 254 | h . . | 101 | 305 | h Emergency Messages (EMCY) . . . . . . | 116 |
+| 255 | Entry Description (607D h ) . . . . . . | 101 | 306 | SDO Abort Codes . . . . . . . . . . . | 118 |
+|  | Object Description (60B0 h ) Entry Description (60B0 ) . | 102 | 307 |  |  |
+| 256 | h . . . . . . Object Description (60C2 ) | 102 | 308 | Firmware Revision . . . . . . . . Revision | 126 |
+| 257 | h . . . . . . |  |  | Document . . . . . . . . . . | 126 |
 
 )
 
@@ -5169,10 +5169,10 @@ Description
 
 Table 307: Firmware Revision
 
-|   1.00 | 06/23   | First release                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-|--------|---------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|   1.01 | 07/23   | New release: • Fixed on the /uniFB02y change of motion parameters • Fixed issue with the block hall                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-|   1.03 | 10/24   | Bug/uniFB01x and update release • Fixed overshoot in ramp position for linear ramp. • Added support for 12 bits axis parameters. • Added support for IC MU_150 absolute encoder. • Added initialization routines for abn encoder for linear drive. • Increased resolution of abn encoder upto 1050000. • Added a catchup velocity object which is used in positionmode for actual position to jump up to ramp position. • Added sub objects for linear stage velocity and position win- dow. • Removed redundant linear drive parameters to merge them with the pro/uniFB01le speci/uniFB01c area parameters. • Increased linear stage acceleration and velocity maximum lim- its. |
+| 1.00 | 06/23 | First release |
+| - | - | - |
+| 1.01 | 07/23 | New release: • Fixed on the /uniFB02y change of motion parameters • Fixed issue with the block hall |
+| 1.03 | 10/24 | Bug/uniFB01x and update release • Fixed overshoot in ramp position for linear ramp. • Added support for 12 bits axis parameters. • Added support for IC MU_150 absolute encoder. • Added initialization routines for abn encoder for linear drive. • Increased resolution of abn encoder upto 1050000. • Added a catchup velocity object which is used in positionmode for actual position to jump up to ramp position. • Added sub objects for linear stage velocity and position win- dow. • Removed redundant linear drive parameters to merge them with the pro/uniFB01le speci/uniFB01c area parameters. • Increased linear stage acceleration and velocity maximum lim- its. |
 
 ## 21.2 Document Revision
 
@@ -5182,9 +5182,9 @@ Description
 
 Table 308: Document Revision
 
-|   0 | 02/24   | First release         |
-|-----|---------|-----------------------|
-|   1 | 04/25   | Firmware update v1.03 |
+| 0 | 02/24 | First release |
+| - | - | - |
+| 1 | 04/25 | Firmware update v1.03 |
 
 Date
 

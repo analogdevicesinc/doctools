@@ -50,22 +50,22 @@ Additional application and technical information can be found in the HMC8411LP2F
 
 ## TABLE OF CONTENTS
 
-| Features................................................................ 1                                                                                     | Absolute Maximum Ratings...................................5                                                                                                   |
-|----------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Enhanced Product Features..................................1                                                                                                   | Thermal Resistance........................................... 5                                                                                                |
-| Applications........................................................... 1                                                                                      | Power Derating Curves......................................5                                                                                                   |
-| Functional Block Diagram......................................1                                                                                                | ESD Caution.......................................................5                                                                                            |
-| General Description...............................................1                                                                                            | Pin Configuration and Function Descriptions........ 6                                                                                                          |
-| Specifications........................................................ 3                                                                                       | Interface Schematics..........................................6                                                                                                |
-| 0.01 GHz to 1 GHz Frequency Range............... 3                                                                                                             | Typical Performance Characteristics.....................7                                                                                                      |
-| 1 GHz to 6 GHz Frequency Range.................... 3                                                                                                           | Outline Dimensions..............................................11                                                                                             |
-| 6 GHz to 10 GHz Frequency Range.................. 3                                                                                                            | Ordering Guide.................................................11                                                                                              |
-| REVISION HISTORY                                                                                                                                               |                                                                                                                                                                |
-| 10/2021-Rev. 0 to Rev. A                                                                                                                                       |                                                                                                                                                                |
-| Changes to Output Power for 1 dB Compression Parameter, Table 3.............................................................3                                  | Changes to Output Power for 1 dB Compression Parameter, Table 3.............................................................3                                  |
-| Changes to Continuous Power Dissipation, P DIS Parameter, Table 4............................................................. 5                               | Changes to Continuous Power Dissipation, P DIS Parameter, Table 4............................................................. 5                               |
+| Features................................................................ 1 | Absolute Maximum Ratings...................................5 |
+| - | - |
+| Enhanced Product Features..................................1 | Thermal Resistance........................................... 5 |
+| Applications........................................................... 1 | Power Derating Curves......................................5 |
+| Functional Block Diagram......................................1 | ESD Caution.......................................................5 |
+| General Description...............................................1 | Pin Configuration and Function Descriptions........ 6 |
+| Specifications........................................................ 3 | Interface Schematics..........................................6 |
+| 0.01 GHz to 1 GHz Frequency Range............... 3 | Typical Performance Characteristics.....................7 |
+| 1 GHz to 6 GHz Frequency Range.................... 3 | Outline Dimensions..............................................11 |
+| 6 GHz to 10 GHz Frequency Range.................. 3 | Ordering Guide.................................................11 |
+| REVISION HISTORY |  |
+| 10/2021-Rev. 0 to Rev. A |  |
+| Changes to Output Power for 1 dB Compression Parameter, Table 3.............................................................3 | Changes to Output Power for 1 dB Compression Parameter, Table 3.............................................................3 |
+| Changes to Continuous Power Dissipation, P DIS Parameter, Table 4............................................................. 5 | Changes to Continuous Power Dissipation, P DIS Parameter, Table 4............................................................. 5 |
 | Change to Table 5............................................................................................................................................5 | Change to Table 5............................................................................................................................................5 |
-| Changes to Figure 2........................................................................................................................................ 5  | Changes to Figure 2........................................................................................................................................ 5  |
+| Changes to Figure 2........................................................................................................................................ 5 | Changes to Figure 2........................................................................................................................................ 5 |
 
 7/2019-Revision 0: Initial Version
 
@@ -77,23 +77,23 @@ VDD  = 5 V, supply current (I DQ ) = 55 mA, and T A = 25°C, unless otherwise no
 
 Table 1.
 
-| Parameter                         | Symbol   |   Min |   Typ |   Max | Unit   | Test Conditions/Comments                                    |
-|-----------------------------------|----------|-------|-------|-------|--------|-------------------------------------------------------------|
-| FREQUENCY RANGE                   |          |  0.01 |       |     1 | GHz    |                                                             |
-| GAIN                              |          |  12.5 |  15.5 |       | dB     |                                                             |
-| Gain Variation over Temperature   |          |       | 0.005 |       | dB/°C  |                                                             |
-| NOISE FIGURE                      |          |       |   1.8 |       | dB     |                                                             |
-| RETURN LOSS Input                 |          |       |       |       |        |                                                             |
-|                                   |          |       |    22 |       | dB     |                                                             |
-| Output                            |          |       |    17 |       | dB     |                                                             |
-| OUTPUT                            |          |       |       |       |        |                                                             |
-| Output Power for 1 dB Compression | P1dB     |    17 |    20 |       | dBm    |                                                             |
-| Saturated Output Power            | P SAT    |       |  20.5 |       | dBm    |                                                             |
-| Output Third-Order Intercept      | OIP3     |       |  33.5 |       | dBm    | Measurement taken at output power (P OUT ) per tone = 6 dBm |
-| Output Second-Order Intercept     | OIP2     |       |    43 |       | dBm    | Measurement taken at P OUT per tone = 6 dBm                 |
-| POWER ADDED EFFICIENCY            | PAE      |       |    30 |       | %      | Measured at P SAT                                           |
-| SUPPLY CURRENT                    | I DQ     |       |    55 |       | mA     |                                                             |
-| SUPPLY VOLTAGE                    | V DD     |     2 |     5 |     6 | V      |                                                             |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| FREQUENCY RANGE |  | 0.01 |  | 1 | GHz |  |
+| GAIN |  | 12.5 | 15.5 |  | dB |  |
+| Gain Variation over Temperature |  |  | 0.005 |  | dB/°C |  |
+| NOISE FIGURE |  |  | 1.8 |  | dB |  |
+| RETURN LOSS Input |  |  |  |  |  |  |
+|  |  |  | 22 |  | dB |  |
+| Output |  |  | 17 |  | dB |  |
+| OUTPUT |  |  |  |  |  |  |
+| Output Power for 1 dB Compression | P1dB | 17 | 20 |  | dBm |  |
+| Saturated Output Power | P SAT |  | 20.5 |  | dBm |  |
+| Output Third-Order Intercept | OIP3 |  | 33.5 |  | dBm | Measurement taken at output power (P OUT ) per tone = 6 dBm |
+| Output Second-Order Intercept | OIP2 |  | 43 |  | dBm | Measurement taken at P OUT per tone = 6 dBm |
+| POWER ADDED EFFICIENCY | PAE |  | 30 |  | % | Measured at P SAT |
+| SUPPLY CURRENT | I DQ |  | 55 |  | mA |  |
+| SUPPLY VOLTAGE | V DD | 2 | 5 | 6 | V |  |
 
 ## 1 GHZ TO 6 GHZ FREQUENCY RANGE
 
@@ -101,23 +101,23 @@ VDD  = 5 V, I DQ = 55 mA, and T A = 25°C, unless otherwise noted.
 
 ## Table 2.
 
-| Parameter                         | Symbol   |   Min |   Typ |   Max | Unit   | Test Conditions/Comments                    |
-|-----------------------------------|----------|-------|-------|-------|--------|---------------------------------------------|
-| FREQUENCY RANGE                   |          |     1 |       |     6 | GHz    |                                             |
-| GAIN                              |          |    12 |    15 |       | dB     |                                             |
-| Gain Variation over Temperature   |          |       | 0.010 |       | dB/°C  |                                             |
-| NOISE FIGURE                      |          |       |   1.7 |       | dB     |                                             |
-| RETURN LOSS                       |          |       |       |       |        |                                             |
-| Input                             |          |       |    25 |       | dB     |                                             |
-| Output                            |          |       |    18 |       | dB     |                                             |
-| OUTPUT                            |          |       |       |       |        |                                             |
-| Output Power for 1 dB Compression | P1dB     |    17 |    20 |       | dBm    |                                             |
-| Saturated Output Power            | P SAT    |       |    21 |       | dBm    |                                             |
-| Output Third-Order Intercept      | OIP3     |       |    34 |       | dBm    | Measurement taken at P OUT per tone = 6 dBm |
-| Output Second-Order Intercept     | OIP2     |       |    39 |       | dBm    | Measurement taken at P OUT per tone = 6 dBm |
-| POWER ADDED EFFICIENCY            | PAE      |       |    34 |       | %      | Measured at P SAT                           |
-| SUPPLY CURRENT                    | I DQ     |       |    55 |       | mA     |                                             |
-| SUPPLY VOLTAGE                    | V DD     |     2 |     5 |     6 | V      |                                             |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| FREQUENCY RANGE |  | 1 |  | 6 | GHz |  |
+| GAIN |  | 12 | 15 |  | dB |  |
+| Gain Variation over Temperature |  |  | 0.010 |  | dB/°C |  |
+| NOISE FIGURE |  |  | 1.7 |  | dB |  |
+| RETURN LOSS |  |  |  |  |  |  |
+| Input |  |  | 25 |  | dB |  |
+| Output |  |  | 18 |  | dB |  |
+| OUTPUT |  |  |  |  |  |  |
+| Output Power for 1 dB Compression | P1dB | 17 | 20 |  | dBm |  |
+| Saturated Output Power | P SAT |  | 21 |  | dBm |  |
+| Output Third-Order Intercept | OIP3 |  | 34 |  | dBm | Measurement taken at P OUT per tone = 6 dBm |
+| Output Second-Order Intercept | OIP2 |  | 39 |  | dBm | Measurement taken at P OUT per tone = 6 dBm |
+| POWER ADDED EFFICIENCY | PAE |  | 34 |  | % | Measured at P SAT |
+| SUPPLY CURRENT | I DQ |  | 55 |  | mA |  |
+| SUPPLY VOLTAGE | V DD | 2 | 5 | 6 | V |  |
 
 ## 6 GHZ TO 10 GHZ FREQUENCY RANGE
 
@@ -125,45 +125,45 @@ VDD  = 5 V, I DQ = 55 mA, and T A = 25°C, unless otherwise noted.
 
 Table 3.
 
-| Parameter                       | Symbol   |   Min |   Typ |   Max | Unit   | Test Conditions/Comments   |
-|---------------------------------|----------|-------|-------|-------|--------|----------------------------|
-| FREQUENCY RANGE                 |          |     6 |       |    10 | GHz    |                            |
-| GAIN                            |          |    11 |    14 |       | dB     |                            |
-| Gain Variation over Temperature |          |       | 0.013 |       | dB/°C  |                            |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| FREQUENCY RANGE |  | 6 |  | 10 | GHz |  |
+| GAIN |  | 11 | 14 |  | dB |  |
+| Gain Variation over Temperature |  |  | 0.013 |  | dB/°C |  |
 
 ## SPECIFICATIONS
 
 ## Table 3.
 
-| Parameter                         | Symbol   | Min    | Typ    | Max    | Unit   | Test Conditions/Comments                    |
-|-----------------------------------|----------|--------|--------|--------|--------|---------------------------------------------|
-| NOISE FIGURE                      |          |        | 2      |        | dB     |                                             |
-| RETURN LOSS Input                 |          |        | 15     |        | dB     |                                             |
-| Output                            |          |        | 17     |        | dB     |                                             |
-| OUTPUT                            | OUTPUT   | OUTPUT | OUTPUT | OUTPUT | OUTPUT | OUTPUT                                      |
-| Output Power for 1 dB Compression | P1dB     | 13     | 16     |        | dBm    |                                             |
-| Saturated Output Power            | P SAT    |        | 19.5   |        | dBm    |                                             |
-| Output Third-Order Intercept      | OIP3     |        | 33     |        | dBm    | Measurement taken at P OUT per tone = 6 dBm |
-| Output Second-Order Intercept     | OIP2     |        | 40     |        | dBm    | Measurement taken at P OUT per tone = 6 dBm |
-| POWER ADDED EFFICIENCY            | PAE      |        | 23     |        | %      | Measured at P SAT                           |
-| SUPPLY CURRENT                    | I DQ     |        | 55     |        | mA     |                                             |
-| SUPPLY VOLTAGE                    | V DD     | 2      | 5      | 6      | V      |                                             |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| NOISE FIGURE |  |  | 2 |  | dB |  |
+| RETURN LOSS Input |  |  | 15 |  | dB |  |
+| Output |  |  | 17 |  | dB |  |
+| OUTPUT | OUTPUT | OUTPUT | OUTPUT | OUTPUT | OUTPUT | OUTPUT |
+| Output Power for 1 dB Compression | P1dB | 13 | 16 |  | dBm |  |
+| Saturated Output Power | P SAT |  | 19.5 |  | dBm |  |
+| Output Third-Order Intercept | OIP3 |  | 33 |  | dBm | Measurement taken at P OUT per tone = 6 dBm |
+| Output Second-Order Intercept | OIP2 |  | 40 |  | dBm | Measurement taken at P OUT per tone = 6 dBm |
+| POWER ADDED EFFICIENCY | PAE |  | 23 |  | % | Measured at P SAT |
+| SUPPLY CURRENT | I DQ |  | 55 |  | mA |  |
+| SUPPLY VOLTAGE | V DD | 2 | 5 | 6 | V |  |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| Table 4.                                                      |                 |
-|---------------------------------------------------------------|-----------------|
-| Drain Bias Voltage (V DD )                                    | 7 V             |
-| Radio Frequency Input (RF IN ) Power                          | 20 dBm          |
-| Channel Temperature                                           | 175°C           |
-| Continuous Power Dissipation, P DIS 2                         |                 |
-| T CASE = 85°C                                                 | 0.78W           |
-| T CASE = 125°C                                                | 0.43W           |
-| Storage Temperature Range                                     | -65°C to +150°C |
-| Operating Temperature Range                                   | -55°C to +125°  |
-| Peak Reflow Temperature Moisture Sensitivity Level 1 (MSL1) 3 | 260°C           |
-| Electrostatic Discharge (ESD) Sensitivity Human Body          | 500 V,          |
-| Model (HBM)                                                   | Class 1B passed |
+| Table 4. |  |
+| - | - |
+| Drain Bias Voltage (V DD ) | 7 V |
+| Radio Frequency Input (RF IN ) Power | 20 dBm |
+| Channel Temperature | 175°C |
+| Continuous Power Dissipation, P DIS 2 |  |
+| T CASE = 85°C | 0.78W |
+| T CASE = 125°C | 0.43W |
+| Storage Temperature Range | -65°C to +150°C |
+| Operating Temperature Range | -55°C to +125° |
+| Peak Reflow Temperature Moisture Sensitivity Level 1 (MSL1) 3 | 260°C |
+| Electrostatic Discharge (ESD) Sensitivity Human Body | 500 V, |
+| Model (HBM) | Class 1B passed |
 
 - 1 When referring to a single function of a multifunction pin in the parameters, only the portion of the pin name that is relevant to the specification is listed. For full pin names of multifunction pins, refer to the Pin Configuration and Function Descriptions section.
 - 2 For maximum power dissipation vs. case temperature, see Figure 2.
@@ -179,9 +179,9 @@ Thermal performance is directly linked to printed circuit board (PCB) design and
 
 Table 5. Thermal Resistance
 
-| Package Type   |   θ JC | Unit   |
-|----------------|--------|--------|
-| CP-6-12        | 115.35 | °C/W   |
+| Package Type | θ JC | Unit |
+| - | - | - |
+| CP-6-12 | 115.35 | °C/W |
 
 ## POWER DERATING CURVES
 
@@ -205,13 +205,13 @@ Figure 3. Pin Configuration
 
 Table 6. Pin Function Descriptions
 
-| Pin No.   | Mnemonic     | Description                                                                                                                                                    |
-|-----------|--------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1         | R BIAS       | Current Mirror Bias Resistor Pin. Use this pin to set the current to the internal resistor by the external resistor. See Figure 4 for the interface schematic. |
-| 2         | RF IN        | RF Input. This pin is ac-coupled and matched to 50 Ω. See Figure 5 for the interface schematic.                                                                |
-| 3, 4      | NIC          | Not Internally Connected. This pin is not connected internally. This pin must be connected to the RF and dc ground.                                            |
-| 5         | RF OUT /V DD | Radio Frequency Output (RF OUT ). This pin is ac-coupled and matched to 50 Ω. See Figure 6 for the interface schematic.                                        |
-| 6         | GND          | Ground. This pin must be connected to the RF and dc ground. See Figure 7 for the interface schematic.                                                          |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1 | R BIAS | Current Mirror Bias Resistor Pin. Use this pin to set the current to the internal resistor by the external resistor. See Figure 4 for the interface schematic. |
+| 2 | RF IN | RF Input. This pin is ac-coupled and matched to 50 Ω. See Figure 5 for the interface schematic. |
+| 3, 4 | NIC | Not Internally Connected. This pin is not connected internally. This pin must be connected to the RF and dc ground. |
+| 5 | RF OUT /V DD | Radio Frequency Output (RF OUT ). This pin is ac-coupled and matched to 50 Ω. See Figure 6 for the interface schematic. |
+| 6 | GND | Ground. This pin must be connected to the RF and dc ground. See Figure 7 for the interface schematic. |
 
 ## INTERFACE SCHEMATICS
 
@@ -323,10 +323,10 @@ Figure 27. OIP2 vs. Frequency, 1 GHz to 12 GHz, for Various Temperatures, VDD  =
 
 ## ORDERING GUIDE
 
-| Model 1           | Temperature Range   | MSL Rating 2   | Package Description 3                        | Package Option   |
-|-------------------|---------------------|----------------|----------------------------------------------|------------------|
-| HMC8411TCPZ-EP-PT | -55°C to +125°C     | MSL1           | 6-Lead Lead Frame Chip Scale Package [LFCSP] | CP-6-12          |
-| HMC8411TCPZ-EP-R7 | -55°C to +125°C     | MSL1           | 6-Lead Lead Frame Chip Scale Package [LFCSP] | CP-6-12          |
+| Model 1 | Temperature Range | MSL Rating 2 | Package Description 3 | Package Option |
+| - | - | - | - | - |
+| HMC8411TCPZ-EP-PT | -55°C to +125°C | MSL1 | 6-Lead Lead Frame Chip Scale Package [LFCSP] | CP-6-12 |
+| HMC8411TCPZ-EP-R7 | -55°C to +125°C | MSL1 | 6-Lead Lead Frame Chip Scale Package [LFCSP] | CP-6-12 |
 
 <!-- image -->
 

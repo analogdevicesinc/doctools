@@ -7,15 +7,15 @@ The MAX9924U evaluation kit (EV kit) is a fully assembled and tested PCB that co
 
 The MAX9924U EV kit circuit can be configured to demonstrate the MAX9924U IC's operation with internal adaptive peak threshold and zero-crossing detection modes. It can also interface to a microcontroller PWM signal for evaluating external thresholds. Additionally, a configurable on-board triangle-wave generator using a MAX9000 IC provides a 5Hz, 55Hz, 2.5kHz, or 24kHz triangle-wave signal if no external VR signal is available for evaluation.
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                         |
-|--------------------|-------|---------------------------------------------------------------------|
-| C1                 |     1 | 4.7µF ±20%, 25V X7R ceramic capacitor (1206) Murata GCM31CR71E475M  |
-| C2, C7, C8         |     3 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GCM188R71C104K |
-| C3, C9             |     2 | 1µF ±10%, 16V X7R ceramic capacitors (0805) Murata GCM219R71C105K   |
-| C4, C10            |     2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0805) Murata GCM21BR71H104K |
-| C5                 |     1 | 1000pF ±10%, 50V X7R ceramic capacitor (0805) Murata GCM216R71H102K |
-| C6                 |     1 | 220pF ±5%, 50V C0G ceramic capacitor (0603) Murata GCM1885C1H221J   |
-| JU1, JU3, JU7-JU10 |     6 | 2-pin headers                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 4.7µF ±20%, 25V X7R ceramic capacitor (1206) Murata GCM31CR71E475M |
+| C2, C7, C8 | 3 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GCM188R71C104K |
+| C3, C9 | 2 | 1µF ±10%, 16V X7R ceramic capacitors (0805) Murata GCM219R71C105K |
+| C4, C10 | 2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0805) Murata GCM21BR71H104K |
+| C5 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0805) Murata GCM216R71H102K |
+| C6 | 1 | 220pF ±5%, 50V C0G ceramic capacitor (0603) Murata GCM1885C1H221J |
+| JU1, JU3, JU7-JU10 | 6 | 2-pin headers |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -32,41 +32,41 @@ The MAX9924U EV kit circuit can be configured to demonstrate the MAX9924U IC's o
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9924UEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                                            |
-|--------------------------|-------|----------------------------------------------------------------------------------------|
-| JU2, JU5                 |     2 | 3-pin headers                                                                          |
-| JU4                      |     1 | 4-pin header                                                                           |
-| JU6                      |     0 | Not installed, 2-pin header, 0.1in centers                                             |
-| R1, R2, R9-R12, R20, R21 |     0 | Not installed, resistors (0805) R1, R2, R9-R12 are open; R20, R21 are short (PC trace) |
-| R3, R4                   |     2 | 1k Ω ±1% resistors (0805)                                                              |
-| R5-R8                    |     4 | 4.99k Ω ±1% resistors (1206) Panasonic ERJ-8ENF4991V                                   |
-| R13                      |     1 | 10k Ω ±1% resistor (0805)                                                              |
-| R14                      |     1 | 10k Ω ±5% resistor (0805)                                                              |
-| R15                      |     1 | 54.9k Ω ±1% resistor (0805)                                                            |
-| R16                      |     1 | 464k Ω ±1% resistor (0805)                                                             |
-| R17                      |     1 | 100k Ω ±1% resistor (0805)                                                             |
-| R18                      |     1 | 68.1k Ω ±1% resistor (0805)                                                            |
-| R19                      |     1 | 39.2k Ω ±1% resistor (0805)                                                            |
-| TP1, TP2                 |     2 | PC mini test points, yellow                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU2, JU5 | 2 | 3-pin headers |
+| JU4 | 1 | 4-pin header |
+| JU6 | 0 | Not installed, 2-pin header, 0.1in centers |
+| R1, R2, R9-R12, R20, R21 | 0 | Not installed, resistors (0805) R1, R2, R9-R12 are open; R20, R21 are short (PC trace) |
+| R3, R4 | 2 | 1k Ω ±1% resistors (0805) |
+| R5-R8 | 4 | 4.99k Ω ±1% resistors (1206) Panasonic ERJ-8ENF4991V |
+| R13 | 1 | 10k Ω ±1% resistor (0805) |
+| R14 | 1 | 10k Ω ±5% resistor (0805) |
+| R15 | 1 | 54.9k Ω ±1% resistor (0805) |
+| R16 | 1 | 464k Ω ±1% resistor (0805) |
+| R17 | 1 | 100k Ω ±1% resistor (0805) |
+| R18 | 1 | 68.1k Ω ±1% resistor (0805) |
+| R19 | 1 | 39.2k Ω ±1% resistor (0805) |
+| TP1, TP2 | 2 | PC mini test points, yellow |
 
 ## MAX9924U Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| TP3, TP5      |     2 | PC mini test points, red                                        |
-| TP4, TP6      |     2 | PC test points, black                                           |
-| U1            |     1 | VR sensor interface (10 µMAX) Maxim MAX9924UAUB+                |
-| U2            |     1 | High-speed op amp comparator reference (8 SO) Maxim MAX9000ESA+ |
-| -             |     9 | Shunts (JU1-JU5, JU7-JU10)                                      |
-| -             |     1 | PCB: MAX9924U Evaluation Kit+                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| TP3, TP5 | 2 | PC mini test points, red |
+| TP4, TP6 | 2 | PC test points, black |
+| U1 | 1 | VR sensor interface (10 µMAX) Maxim MAX9924UAUB+ |
+| U2 | 1 | High-speed op amp comparator reference (8 SO) Maxim MAX9000ESA+ |
+| - | 9 | Shunts (JU1-JU5, JU7-JU10) |
+| - | 1 | PCB: MAX9924U Evaluation Kit+ |
 
 ## Quick Start
 
@@ -80,10 +80,10 @@ Before beginning, the following equipment is needed:
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
 
 Note: Indicate that you are using the MAX9924U or MAX9925 when contacting these component suppliers.
 
@@ -135,29 +135,29 @@ The MAX9924U EV kit features jumpers JU8 and JU9 to set the EV kit's triangle-wa
 
 Table 1. Sensor Source Configuration (JU7, JU10)
 
-| JU7       | JU10      | MAX9924U IN+ PIN                                     | MAX9924U IN- PIN                                    | SENSOR SOURCE                   |
-|-----------|-----------|------------------------------------------------------|-----------------------------------------------------|---------------------------------|
-| Installed | Installed | Connected to triangle-wave generator                 | Connected to VCC/2                                  | EV kit triangle-wave generator* |
-| Open      | Open      | Connected to SENSE+ PCB pad through resistors R5, R6 | Connected to SENSE- PC pad through resistors R7, R8 | External differential VR sensor |
-| Installed | Open      | Connected to SENSE+ PCB pad through resistors R5, R6 | Connected to VCC/2                                  | External single-ended VR sensor |
+| JU7 | JU10 | MAX9924U IN+ PIN | MAX9924U IN- PIN | SENSOR SOURCE |
+| - | - | - | - | - |
+| Installed | Installed | Connected to triangle-wave generator | Connected to VCC/2 | EV kit triangle-wave generator* |
+| Open | Open | Connected to SENSE+ PCB pad through resistors R5, R6 | Connected to SENSE- PC pad through resistors R7, R8 | External differential VR sensor |
+| Installed | Open | Connected to SENSE+ PCB pad through resistors R5, R6 | Connected to VCC/2 | External single-ended VR sensor |
 
 Table 2. Triangle-Wave Generator Frequency Configuration (JU8, JU9)
 
-| JU8       | JU9       | FREQUENCY   |
-|-----------|-----------|-------------|
-| Installed | Open      | 5Hz         |
-| Installed | Installed | 55Hz        |
-| Open      | Open      | 2.5kHz      |
-| Open      | Installed | 24kHz       |
+| JU8 | JU9 | FREQUENCY |
+| - | - | - |
+| Installed | Open | 5Hz |
+| Installed | Installed | 55Hz |
+| Open | Open | 2.5kHz |
+| Open | Installed | 24kHz |
 
 <!-- image -->
 
 Table 3. Triangle-Wave Generator Enable Configuration (JU6)
 
-| JU6 PC TRACE SHORT   | U2, PIN 8        | GENERATOR OPERATION   |
-|----------------------|------------------|-----------------------|
-| Installed            | Connected to VCC | Enabled               |
-| Cut open             | Open             | Disabled, not powered |
+| JU6 PC TRACE SHORT | U2, PIN 8 | GENERATOR OPERATION |
+| - | - | - |
+| Installed | Connected to VCC | Enabled |
+| Cut open | Open | Disabled, not powered |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -165,12 +165,12 @@ Table 3. Triangle-Wave Generator Enable Configuration (JU6)
 
 ## Table 4. MODE A1, A2, B, and C Configuration (JU1-JU5, JU7)
 
-| MODE   | JU1 (R1, R2)   | JU2 (BIAS)   | JU3 (ZERO_EN)   | JU4 (EXT)   | JU5 (INT_THRS)   | JU7 (SENSOR)   | MODE   |
-|--------|----------------|--------------|-----------------|-------------|------------------|----------------|--------|
-| A1     | Open           | 1&2          | Open            | 1-2         | 1-2              | Installed*     | A1     |
-| A2     | Open           | 2&3          | Installed       | 1-2         | 2-3              | Installed*     | A2     |
-| B      | Open           | 1&2          | Open            | 1-3         | 2-3              | Installed*     | B      |
-| C      | Installed      | 1&2          | Installed       | 1-4         | 2-3              | Installed*     | C      |
+| MODE | JU1 (R1, R2) | JU2 (BIAS) | JU3 (ZERO_EN) | JU4 (EXT) | JU5 (INT_THRS) | JU7 (SENSOR) | MODE |
+| - | - | - | - | - | - | - | - |
+| A1 | Open | 1&2 | Open | 1-2 | 1-2 | Installed* | A1 |
+| A2 | Open | 2&3 | Installed | 1-2 | 2-3 | Installed* | A2 |
+| B | Open | 1&2 | Open | 1-3 | 2-3 | Installed* | B |
+| C | Installed | 1&2 | Installed | 1-4 | 2-3 | Installed* | C |
 
 ## MAX9924U MODE A1, A2, B, and C Operation
 

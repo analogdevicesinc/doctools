@@ -13,24 +13,24 @@ Video signals are DC-coupled to the input of the MAX9517 and AC-coupled to the i
 
 ## Part Selection Table
 
-| PART        | INPUT COUPLING         | OUTPUT COUPLING   |
-|-------------|------------------------|-------------------|
-| MAX9517ATC+ | DC                     | DC                |
-| MAX9524ATC+ | AC with sync-tip clamp | DC                |
+| PART | INPUT COUPLING | OUTPUT COUPLING |
+| - | - | - |
+| MAX9517ATC+ | DC | DC |
+| MAX9524ATC+ | AC with sync-tip clamp | DC |
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                                        |
-|-------------------------------|-------|--------------------------------------------------------------------|
-| C1                            |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106M |
-| C2                            |     1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104K    |
-| C3                            |     1 | See the EV Kit-Specific Component List                             |
-| COM1, COM2, IN, NO1, NO2, OUT |     6 | 75 Ω BNC PCB mount connectors                                      |
-| JU1, JU2, JU3                 |     3 | 3-pin headers                                                      |
-| R1, R2                        |     2 | 75 Ω ±1% resistors (0603)                                          |
-| R3                            |     1 | See the EV Kit-Specific Component List                             |
-| R4-R7                         |     0 | Not installed, resistors (0603)                                    |
-| U1                            |     1 | See the EV Kit-Specific Component List                             |
-| -                             |     3 | Shunts                                                             |
-| -                             |     1 | PCB: MAX9517/MAX9524 Evaluation Kits+                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106M |
+| C2 | 1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104K |
+| C3 | 1 | See the EV Kit-Specific Component List |
+| COM1, COM2, IN, NO1, NO2, OUT | 6 | 75 Ω BNC PCB mount connectors |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| R1, R2 | 2 | 75 Ω ±1% resistors (0603) |
+| R3 | 1 | See the EV Kit-Specific Component List |
+| R4-R7 | 0 | Not installed, resistors (0603) |
+| U1 | 1 | See the EV Kit-Specific Component List |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX9517/MAX9524 Evaluation Kits+ |
 
 ## Features
 
@@ -45,8 +45,8 @@ Video signals are DC-coupled to the input of the MAX9517 and AC-coupled to the i
 
 ## Ordering Information
 
-| PART          | TEMP RANGE                   | IC PACKAGE     |
-|---------------|------------------------------|----------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | 0°C to +70°C* | 12 Thin QFN-EP** (3mm x 3mm) | MAX9517EVKIT + |
 | 0°C to +70°C* | 12 Thin QFN-EP** (3mm x 3mm) | MAX9524EVKIT + |
 
@@ -54,14 +54,14 @@ Video signals are DC-coupled to the input of the MAX9517 and AC-coupled to the i
 
 ## EV Kit-Specific Component List
 
-| EV KIT        | REFERENCE DESIGNATOR   | DESCRIPTION                                                      |
-|---------------|------------------------|------------------------------------------------------------------|
-| MAX9517EVKIT+ | C3                     | Not installed, capacitor (0603)                                  |
-| MAX9517EVKIT+ | R3                     | 0 Ω ±5% resistor (0603)                                          |
-| MAX9517EVKIT+ | U1                     | MAX9517ATC+ (12-pin, 3mm x 3mm Thin QFN with EP)                 |
-| MAX9524EVKIT+ | C3                     | 0.1µF ±10%, 25V X7R, ceramic capacitor (0603) TDK C1608X7R1E104K |
-| MAX9524EVKIT+ | R3                     | Not installed, resistor (0603)                                   |
-| MAX9524EVKIT+ | U1                     | MAX9524ATC+ (12-pin, 3mm x 3mm Thin QFN with EP)                 |
+| EV KIT | REFERENCE DESIGNATOR | DESCRIPTION |
+| - | - | - |
+| MAX9517EVKIT+ | C3 | Not installed, capacitor (0603) |
+| MAX9517EVKIT+ | R3 | 0 Ω ±5% resistor (0603) |
+| MAX9517EVKIT+ | U1 | MAX9517ATC+ (12-pin, 3mm x 3mm Thin QFN with EP) |
+| MAX9524EVKIT+ | C3 | 0.1µF ±10%, 25V X7R, ceramic capacitor (0603) TDK C1608X7R1E104K |
+| MAX9524EVKIT+ | R3 | Not installed, resistor (0603) |
+| MAX9524EVKIT+ | U1 | MAX9524ATC+ (12-pin, 3mm x 3mm Thin QFN with EP) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -69,10 +69,10 @@ Video signals are DC-coupled to the input of the MAX9517 and AC-coupled to the i
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com        |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9517 or MAX9524 when contacting these component suppliers.
 
@@ -117,10 +117,10 @@ Jumper JU1 controls the shutdown mode ( SHDN ) of the MAX9517 or MAX9524 ICs. Th
 
 ## Table 1. JU1 Jumper Selection ( SHDN )
 
-| SHUNT POSITION   | SHDN PIN   | EV KIT FUNCTION   |
-|------------------|------------|-------------------|
-| 1-2*             | High       | Enabled           |
-| 2-3              | Low        | Disabled          |
+| SHUNT POSITION | SHDN PIN | EV KIT FUNCTION |
+| - | - | - |
+| 1-2* | High | Enabled |
+| 2-3 | Low | Disabled |
 
 <!-- image -->
 
@@ -132,19 +132,19 @@ The ICs feature a logic input, IN1, to control analog switch 1. Jumper JU2 on th
 
 Table 2. JU2 Jumper Selection (IN1)
 
-| SHUNT POSITION   | IN1 CONNECTED TO              | ANALOG SWITCH 1                                | EV KIT FUNCTION                                                        |
-|------------------|-------------------------------|------------------------------------------------|------------------------------------------------------------------------|
-| 1-2              | VDD                           | On                                             | NO1 connected to COM1                                                  |
-| 2-3              | GND                           | Off                                            | NO1 not connected to COM1                                              |
-| None             | External logic control source | Controlled by an external logic control source | Logic-high: NO1 connected to COM1 Logic-low: NO1 not connected to COM1 |
+| SHUNT POSITION | IN1 CONNECTED TO | ANALOG SWITCH 1 | EV KIT FUNCTION |
+| - | - | - | - |
+| 1-2 | VDD | On | NO1 connected to COM1 |
+| 2-3 | GND | Off | NO1 not connected to COM1 |
+| None | External logic control source | Controlled by an external logic control source | Logic-high: NO1 connected to COM1 Logic-low: NO1 not connected to COM1 |
 
 Table 3. JU3 Jumper Selection (IN2)
 
-| SHUNT POSITION   | IN2 CONNECTED TO              | ANALOG SWITCH 2                                | EV KIT FUNCTION                                                        |
-|------------------|-------------------------------|------------------------------------------------|------------------------------------------------------------------------|
-| 1-2              | VDD                           | On                                             | NO2 connected to COM2                                                  |
-| 2-3              | GND                           | Off                                            | NO2 not connected to COM2                                              |
-| None             | External logic control source | Controlled by an external logic control source | Logic-high: NO2 connected to COM2 Logic-low: NO2 not connected to COM2 |
+| SHUNT POSITION | IN2 CONNECTED TO | ANALOG SWITCH 2 | EV KIT FUNCTION |
+| - | - | - | - |
+| 1-2 | VDD | On | NO2 connected to COM2 |
+| 2-3 | GND | Off | NO2 not connected to COM2 |
+| None | External logic control source | Controlled by an external logic control source | Logic-high: NO2 connected to COM2 Logic-low: NO2 not connected to COM2 |
 
 <!-- image -->
 

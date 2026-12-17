@@ -85,27 +85,27 @@ For robust operation, the GMSL receiver requires configuration through register 
 
 Perform the register writes in the table below.  After the writes complete, perform a one-shot reset by writing bit RESET\_ONESHOT=1 in register 0x10 for Link A and register 0x12 for Link B.
 
-| Register   | Write Data   | Bit(s) Being Changed   | Purpose                    |
-|------------|--------------|------------------------|----------------------------|
-| RLMS3F     | 0x3D         | ErrChPhPri             | modify error channel phase |
-| RLMS3E     | 0xFD         | ErrChPhSec             | modify error channel phase |
-| RLMSAD     | 0x68         | ErrChPhPriFR3G         | modify error channel phase |
-| RLMSAC     | 0xA8         | ErrChPhSecFR3G         | modify error channel phase |
+| Register | Write Data | Bit(s) Being Changed | Purpose |
+| - | - | - | - |
+| RLMS3F | 0x3D | ErrChPhPri | modify error channel phase |
+| RLMS3E | 0xFD | ErrChPhSec | modify error channel phase |
+| RLMSAD | 0x68 | ErrChPhPriFR3G | modify error channel phase |
+| RLMSAC | 0xA8 | ErrChPhSecFR3G | modify error channel phase |
 
 ## MAX96716A/F ERRATA SHEET
 
-| RLMS18   | 0x07   | VGAHiGain          | enable VGAHiGain (Note 1)          |
-|----------|--------|--------------------|------------------------------------|
-| RLMS1F   | 0xC2   | AGCInit            | modify initial gain (Note 1)       |
-| RLMS8C   | 0x20   | cap_pre_out_rlms   | modify transmit edge rate (Note 2) |
-| RLMS98   | 0xC0   | cal_cap_pre_out_en | enable transmit edge rate control  |
-| RLMS46   | 0x01   | CRULpCtrl          | modify CRU bandwidth               |
-| RLMS45   | 0x81   | CRULpCtrlSREn      | enable CRU bandwidth control       |
-| RLMS0B   | 0x44   | AGCacqDly          | modify acquisition delay           |
-| RLMS0A   | 0x08   | DFEAdpDly          | modify DFE delay                   |
-| RLMS31   | 0x18   | OSNMuH             | modify OSN Mu                      |
-| RLMS21   | 0x08   | BSTMuH             | modify BST Mu                      |
-| RLMSA5   | 0x70   | PHYC_WBLOCK_DLY    | modify PHYC_WBLOCK_DLY             |
+| RLMS18 | 0x07 | VGAHiGain | enable VGAHiGain (Note 1) |
+| - | - | - | - |
+| RLMS1F | 0xC2 | AGCInit | modify initial gain (Note 1) |
+| RLMS8C | 0x20 | cap_pre_out_rlms | modify transmit edge rate (Note 2) |
+| RLMS98 | 0xC0 | cal_cap_pre_out_en | enable transmit edge rate control |
+| RLMS46 | 0x01 | CRULpCtrl | modify CRU bandwidth |
+| RLMS45 | 0x81 | CRULpCtrlSREn | enable CRU bandwidth control |
+| RLMS0B | 0x44 | AGCacqDly | modify acquisition delay |
+| RLMS0A | 0x08 | DFEAdpDly | modify DFE delay |
+| RLMS31 | 0x18 | OSNMuH | modify OSN Mu |
+| RLMS21 | 0x08 | BSTMuH | modify BST Mu |
+| RLMSA5 | 0x70 | PHYC_WBLOCK_DLY | modify PHYC_WBLOCK_DLY |
 
 Note 1: This write is required only for 6Gbps operation.  For 3Gbps operation, do not modify this register.
 
@@ -125,10 +125,10 @@ For 6Gbps applications on channels with insertion loss greater than 11dB at 3GHz
 
 Perform the register writes in the table below.  After the writes complete, perform a one-shot reset by writing bit RESET\_ONESHOT=1 in register 0x10 for Link A and register 0x12 for Link B.
 
-| Register   | Write Data   | Bit(s)   | Purpose              |
-|------------|--------------|----------|----------------------|
-| RLMS1F     | 0x8C         | AGCInit  | modify initial gain  |
-| RLMS23     | 0x58         | BSTInit  | modify initial boost |
+| Register | Write Data | Bit(s) | Purpose |
+| - | - | - | - |
+| RLMS1F | 0x8C | AGCInit | modify initial gain |
+| RLMS23 | 0x58 | BSTInit | modify initial boost |
 
 ## Resolution
 
@@ -188,11 +188,11 @@ No silicon fix is planned.
 
 There are internal circuits (Error Channel) that are, by default, periodically power cycled to perform receiver optimization functions. This power cycling can degrade performance (e.g., link performance, video integrity, etc.) under certain conditions (higher VDD voltages; low temperatures). This problem is prevented by disabling the power cycling function, so the Error Channel is powered on continuously.
 
-|   Gbps | Mode of operation    | Workaround Requirement                    |
-|--------|----------------------|-------------------------------------------|
-|      6 | Single Link          | Recommended at next software update cycle |
-|      6 | Multiple Link        | Required                                  |
-|      3 | Single/Multiple Link | Not needed                                |
+| Gbps | Mode of operation | Workaround Requirement |
+| - | - | - |
+| 6 | Single Link | Recommended at next software update cycle |
+| 6 | Multiple Link | Required |
+| 3 | Single/Multiple Link | Not needed |
 
 ## MAX96716A/F ERRATA SHEET
 
@@ -202,20 +202,20 @@ The Error Channel must be forced to remain on (not power cycled) via register wr
 
 ## RLMS49 (0x1449, 0x1549)
 
-| Bit         | 7           | 6           | 5           | 4           | 3           | 2           | 1           | 0           |
-|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|
-| Field       | RSVD        | RSVD        | RSVD        | RSVD        | RSVD        | ErrChPwrUp  | RSVD        | RSVD        |
-| Reset       | 1           | 1           | 1           | 1           | 0           | 0           | 0           | 1           |
+| Bit | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| - | - | - | - | - | - | - | - | - |
+| Field | RSVD | RSVD | RSVD | RSVD | RSVD | ErrChPwrUp | RSVD | RSVD |
+| Reset | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 1 |
 | Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
-| Bitfield   |   Bits | Decode                                      |
-|------------|--------|---------------------------------------------|
-| ErrChPwrUp |      2 | 0x0: Automatic control 0x1: Force always on |
+| Bitfield | Bits | Decode |
+| - | - | - |
+| ErrChPwrUp | 2 | 0x0: Automatic control 0x1: Force always on |
 
-| Register   | Default   | Workaround   | Description                             |
-|------------|-----------|--------------|-----------------------------------------|
-| 0x1449     | 0xF1      | 0xF5         | Force Channel A Error Channel always on |
-| 0x1549     | 0xF1      | 0xF5         | Force Channel B Error Channel always on |
+| Register | Default | Workaround | Description |
+| - | - | - | - |
+| 0x1449 | 0xF1 | 0xF5 | Force Channel A Error Channel always on |
+| 0x1549 | 0xF1 | 0xF5 | Force Channel B Error Channel always on |
 
 These register writes must be performed immediately after every power-up and device reset. Receiver optimization and all other functions are not impacted by this workaround. Total current increase is insignificant and does not impact the EC table values.
 
@@ -241,18 +241,18 @@ No silicon fix is planned.
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE      | DESCRIPTION                                                                                                                                                                                                           |
-|-------------------|--------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|                 1 | February 26, 2020  | Initial release                                                                                                                                                                                                       |
-|                 2 | March 9, 2020      | Removed unneeded errata                                                                                                                                                                                               |
-|                 3 | March 31, 2020     | Differentiated between 3Gbps and 6Gbps PHY operation                                                                                                                                                                  |
-|                 4 | August 11, 2021    | Added 'After executing Sleep/Wake sequence, RESET_ALL puts part into Sleep state'                                                                                                                                     |
-|                 5 | September 21, 2021 | Added' Video transmission does not automatically restart after the GMSL link loses lock and relocks during video transmission in tunneling mode'                                                                      |
-|                 6 | July, 2022         | Corrected bit field for register RLMS45                                                                                                                                                                               |
-|                 7 | July 20, 2022      | 1) Removed unused part numbers from header. 2) Updated datasheet reference numbers 3) Clarified wording in item #5 register table 4) Added PHYB RESET_ONESHOT for items 5,6 5) Added voltage regulator item #9 errata |
-|                 8 | September, 2022    | Updated RLMS45 0x81, from CRUSSCSelSREn to CRULpCtrlSREn                                                                                                                                                              |
-|                 9 | December, 2023     | Added errata 'GMSL2 Link requires register write for robust operation'.                                                                                                                                               |
-|                10 | April, 2024        | Added errata ' MIPI Tx Pins glitch on Release of PWDNB pin or chip supply power up'. Updated RLMS8C write data from 0x10 to 0x20 in errata item #5.                                                                   |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION |
+| - | - | - |
+| 1 | February 26, 2020 | Initial release |
+| 2 | March 9, 2020 | Removed unneeded errata |
+| 3 | March 31, 2020 | Differentiated between 3Gbps and 6Gbps PHY operation |
+| 4 | August 11, 2021 | Added 'After executing Sleep/Wake sequence, RESET_ALL puts part into Sleep state' |
+| 5 | September 21, 2021 | Added' Video transmission does not automatically restart after the GMSL link loses lock and relocks during video transmission in tunneling mode' |
+| 6 | July, 2022 | Corrected bit field for register RLMS45 |
+| 7 | July 20, 2022 | 1) Removed unused part numbers from header. 2) Updated datasheet reference numbers 3) Clarified wording in item #5 register table 4) Added PHYB RESET_ONESHOT for items 5,6 5) Added voltage regulator item #9 errata |
+| 8 | September, 2022 | Updated RLMS45 0x81, from CRUSSCSelSREn to CRULpCtrlSREn |
+| 9 | December, 2023 | Added errata 'GMSL2 Link requires register write for robust operation'. |
+| 10 | April, 2024 | Added errata ' MIPI Tx Pins glitch on Release of PWDNB pin or chip supply power up'. Updated RLMS8C write data from 0x10 to 0x20 in errata item #5. |
 
 Information furnished by Analog Devices is believed to be accurate and reliable. However, no responsibility is assumed by Analog Devices for its use, nor for any infringements of patents or other rights of third parties that may result from its use. Specifications subject to change without notice. No license is granted by implication or otherwise under any patent or patent rights of Analog Devices. Trademarks and registered trademarks are the property of their respective owners.
 

@@ -5,28 +5,28 @@ The MAX3680 evaluation kit (EV kit) simplifies evaluation of the MAX3680 622Mbps
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                            |
-|---------------------|-------|------------------------------------------------------------------------|
-| C1-C4               |     4 | 0.1µF ceramic capacitors                                               |
-| C5                  |     1 | 33µF, 10V tantalum capacitor AVX TAJC336K010 or Sprague 293D336X0010C2 |
-| C6                  |     1 | 2.2µF tantalum capacitor AVX TAJA225K010 or Sprague 293D225X0010A2     |
-| C7-C12              |     6 | 100pF ceramic capacitors                                               |
-| J3-J16              |    14 | SMA connectors (PC edge mount)                                         |
-| L1                  |     1 | 56nH inductor Coilcraft 0805CS-560-XKBC                                |
-| R1, R3, R5, R7      |     4 | 82 Ω , 5% resistors                                                    |
-| R2, R4, R6, R8      |     4 | 130 Ω , 5% resistors                                                   |
-| R9-R17              |     9 | 2.4k Ω , 5% resistors                                                  |
-| +3.3V, GND JR9-JR17 |    11 | 2-pin headers                                                          |
-| U1                  |     1 | MAX3680EAI                                                             |
-| None                |     1 | MAX3680 data sheet                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 0.1µF ceramic capacitors |
+| C5 | 1 | 33µF, 10V tantalum capacitor AVX TAJC336K010 or Sprague 293D336X0010C2 |
+| C6 | 1 | 2.2µF tantalum capacitor AVX TAJA225K010 or Sprague 293D225X0010A2 |
+| C7-C12 | 6 | 100pF ceramic capacitors |
+| J3-J16 | 14 | SMA connectors (PC edge mount) |
+| L1 | 1 | 56nH inductor Coilcraft 0805CS-560-XKBC |
+| R1, R3, R5, R7 | 4 | 82 Ω , 5% resistors |
+| R2, R4, R6, R8 | 4 | 130 Ω , 5% resistors |
+| R9-R17 | 9 | 2.4k Ω , 5% resistors |
+| +3.3V, GND JR9-JR17 | 11 | 2-pin headers |
+| U1 | 1 | MAX3680EAI |
+| None | 1 | MAX3680 data sheet |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER   | PHONE          | FAX            |
-|------------|----------------|----------------|
-| AVX        | (803) 946-0690 | (803) 626-3123 |
-| Coilcraft  | (847) 639-6400 | (847) 639-1469 |
-| Sprague    | (603) 224-1961 | (603) 224-1430 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | (803) 946-0690 | (803) 626-3123 |
+| Coilcraft | (847) 639-6400 | (847) 639-1469 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
 
 Please indicate that you are using the MAX3680 when contacting the above component suppliers.
 
@@ -41,8 +41,8 @@ Please indicate that you are using the MAX3680 when contacting the above compone
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART            | TEMP. RANGE    | BOARD TYPE    |
-|-----------------|----------------|---------------|
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
 | MAX3680EVKIT-SO | -40°C to +85°C | Surface Mount |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Detailed Description

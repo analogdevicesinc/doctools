@@ -7,14 +7,14 @@ The positive linear regulator is configured for a +25V output (VPOS) using two c
 
 The MAX1518 EV kit demonstrates low-quiescent current and high efficiency for maximum battery life. Operation at 1.2MHz allows the use of tiny surfacemount components.
 
-| DESIGNATION                        |   QTY | DESCRIPTION                                                                            |
-|------------------------------------|-------|----------------------------------------------------------------------------------------|
-| C1                                 |     1 | 100µF ± 20%, 16V aluminum electrolytic capacitor Sanyo 16MV100UAX                      |
-| C2, C3                             |     2 | 10µF ± 20%, 6.3V X5R ceramic capacitors (1206) TDK C3216X5R0J106M-0.85                 |
-| C4, C5, C6                         |     3 | 4.7µF ± 20%, 16V X5R ceramic capacitors (1210) TDK C3225X5R1C475M-1.15                 |
-| C7, C8, C9, C14, C16, C17, C24-C29 |    12 | 0.1µF ± 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K                      |
-| C10                                |     1 | 0.47µF ± 10%, 25V X5R ceramic capacitor (1206) TDK C3216X5R1E474KT-0.90                |
-| C11, C31, C32                      |     3 | 0.22µF, 50V X7R ceramic capacitors (0805) Taiyo Yuden UMK212BJ224MG TDK C2012X7R1H224M |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 100µF ± 20%, 16V aluminum electrolytic capacitor Sanyo 16MV100UAX |
+| C2, C3 | 2 | 10µF ± 20%, 6.3V X5R ceramic capacitors (1206) TDK C3216X5R0J106M-0.85 |
+| C4, C5, C6 | 3 | 4.7µF ± 20%, 16V X5R ceramic capacitors (1210) TDK C3225X5R1C475M-1.15 |
+| C7, C8, C9, C14, C16, C17, C24-C29 | 12 | 0.1µF ± 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K |
+| C10 | 1 | 0.47µF ± 10%, 25V X5R ceramic capacitor (1206) TDK C3216X5R1E474KT-0.90 |
+| C11, C31, C32 | 3 | 0.22µF, 50V X7R ceramic capacitors (0805) Taiyo Yuden UMK212BJ224MG TDK C2012X7R1H224M |
 
 - ♦ +4.5V to +5.5V Input Range
 - ♦ Output Voltages
@@ -29,21 +29,21 @@ The MAX1518 EV kit demonstrates low-quiescent current and high efficiency for ma
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE        |
-|--------------|--------------|-------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1518EVKIT | 0°C to +70°C | 32 TQFN 5mm x 5mm |
 
 ## Component List
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                                              |
-|-------------------------|-------|------------------------------------------------------------------------------------------|
-| C12                     |     1 | 220pF ± 10%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H221K                         |
-| C13, C19, C20, C21, C30 |     0 | Not installed (0603)                                                                     |
-| C15                     |     1 | 0.22µF ± 10%, 10V X7R ceramic capacitor (0603) Taiyo Yuden LMK107BJ224KA                 |
-| C18                     |     1 | 0.47µF ± 10%, 16V X7R ceramic capacitor (0805) TDK C2012X7R1C474K-0.60                   |
-| C22                     |     0 | Not installed (1210)                                                                     |
-| C23                     |     1 | 0.033µF ± 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K TDK C1608X7R1E333K |
-| C33                     |     1 | 10pF ± 5%, 50V COG ceramic capacitor (0603) Murata GRM1885C1H100J TDK C1608COG1H100J     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C12 | 1 | 220pF ± 10%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H221K |
+| C13, C19, C20, C21, C30 | 0 | Not installed (0603) |
+| C15 | 1 | 0.22µF ± 10%, 10V X7R ceramic capacitor (0603) Taiyo Yuden LMK107BJ224KA |
+| C18 | 1 | 0.47µF ± 10%, 16V X7R ceramic capacitor (0805) TDK C2012X7R1C474K-0.60 |
+| C22 | 0 | Not installed (1210) |
+| C23 | 1 | 0.033µF ± 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K TDK C1608X7R1E333K |
+| C33 | 1 | 10pF ± 5%, 50V COG ceramic capacitor (0603) Murata GRM1885C1H100J TDK C1608COG1H100J |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -57,45 +57,45 @@ Features
 
 ## MAX1518 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                              |
-|---------------|-------|--------------------------------------------------------------------------------------------------------------------------|
-| D1            |     1 | 3A 30V Schottky diode (M-flat) Toshiba CMS02 2.2A, 30V Schottky diode Nihon EC20QS03L                                    |
-| D2, D3, D4    |     3 | 200mA, 100V, dual, ultra-fast diodes (SOT23) Central Semiconductor CMPD6001S (top mark ULS)                              |
-| D5            |     0 | Not installed (SOT23) 200mA, 100V, dual, ultra-fast diode (SOT23) Central Semiconductor CMPD6001S (top mark ULS)         |
-| JU4           |     1 | 2-pin header                                                                                                             |
-| L1            |     1 | 3.3µH, 3A inductor Sumida CDRH6D28-3R3                                                                                   |
-| Q1            |     1 | 200mA, 40V pnp bipolar transistor (SOT23) Central Semiconductor CMPT3906 (top mark C2A) Fairchild MMBT3906 (top mark 2A) |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | 3A 30V Schottky diode (M-flat) Toshiba CMS02 2.2A, 30V Schottky diode Nihon EC20QS03L |
+| D2, D3, D4 | 3 | 200mA, 100V, dual, ultra-fast diodes (SOT23) Central Semiconductor CMPD6001S (top mark ULS) |
+| D5 | 0 | Not installed (SOT23) 200mA, 100V, dual, ultra-fast diode (SOT23) Central Semiconductor CMPD6001S (top mark ULS) |
+| JU4 | 1 | 2-pin header |
+| L1 | 1 | 3.3µH, 3A inductor Sumida CDRH6D28-3R3 |
+| Q1 | 1 | 200mA, 40V pnp bipolar transistor (SOT23) Central Semiconductor CMPT3906 (top mark C2A) Fairchild MMBT3906 (top mark 2A) |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                              |
-|---------------|-------|--------------------------------------------------------------------------------------------------------------------------|
-| Q2            |     1 | 200mA, 40V npn bipolar transistor (SOT23) Central Semiconductor CMPT3904 (top mark C1A) Fairchild MMBT3904 (top mark 1A) |
-| R1            |     1 | 95.3k Ω ± 1% resistor (0603)                                                                                             |
-| R2, R4        |     2 | 10.2k Ω ± 1% resistors (0603)                                                                                            |
-| R3            |     1 | 191k Ω ± 1% resistor (0603)                                                                                              |
-| R5, R6        |     2 | 6.8k Ω ± 5% resistors (0603)                                                                                             |
-| R7            |     1 | 332k Ω ± 1% resistor (0603)                                                                                              |
-| R8            |     1 | 40.2k Ω ± 1% resistor (0603)                                                                                             |
-| R9            |     1 | 180k Ω ± 5% resistor (0603)                                                                                              |
-| R10-R20       |    11 | 100k Ω ± 5% resistors (0603)                                                                                             |
-| R21           |     1 | 10 Ω ± 5% resistor (0603)                                                                                                |
-| R22-R26       |     5 | Not installed (short PC trace) (0603)                                                                                    |
-| U1            |     1 | MAX1518ETJ (32-pin TQFN 5mm x 5mm)                                                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q2 | 1 | 200mA, 40V npn bipolar transistor (SOT23) Central Semiconductor CMPT3904 (top mark C1A) Fairchild MMBT3904 (top mark 1A) |
+| R1 | 1 | 95.3k Ω ± 1% resistor (0603) |
+| R2, R4 | 2 | 10.2k Ω ± 1% resistors (0603) |
+| R3 | 1 | 191k Ω ± 1% resistor (0603) |
+| R5, R6 | 2 | 6.8k Ω ± 5% resistors (0603) |
+| R7 | 1 | 332k Ω ± 1% resistor (0603) |
+| R8 | 1 | 40.2k Ω ± 1% resistor (0603) |
+| R9 | 1 | 180k Ω ± 5% resistor (0603) |
+| R10-R20 | 11 | 100k Ω ± 5% resistors (0603) |
+| R21 | 1 | 10 Ω ± 5% resistor (0603) |
+| R22-R26 | 5 | Not installed (short PC trace) (0603) |
+| U1 | 1 | MAX1518ETJ (32-pin TQFN 5mm x 5mm) |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE               |
-|-----------------------|--------------|--------------|-----------------------|
-| Central Semiconductor | 516-435-1110 | 516-435-1824 | www.centralsemi.com   |
-| Fairchild             | 408-822-2000 | 408-822-2102 | www.fairchildsemi.com |
-| Murata                | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Nihon                 | 661-867-2555 | 661-867-2698 | www.niec.co.jp        |
-| Sanyo                 | 619-661-6322 | 619-661-1055 | www.sanyovideo.com    |
-| Sumida                | 708-956-0666 | 708-956-0702 | www.sumida.com        |
-| Taiyo Yuden           | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK                   | 847-390-4373 | 847-390-4428 | www.component.tdk.com |
-| Toshiba               | 949-455-2000 | 949-859-3963 | www.toshiba.com/taec  |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | 516-435-1110 | 516-435-1824 | www.centralsemi.com |
+| Fairchild | 408-822-2000 | 408-822-2102 | www.fairchildsemi.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Nihon | 661-867-2555 | 661-867-2698 | www.niec.co.jp |
+| Sanyo | 619-661-6322 | 619-661-1055 | www.sanyovideo.com |
+| Sumida | 708-956-0666 | 708-956-0702 | www.sumida.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-390-4373 | 847-390-4428 | www.component.tdk.com |
+| Toshiba | 949-455-2000 | 949-859-3963 | www.toshiba.com/taec |
 
 Note: Indicate that you are using the MAX1518 when contacting these component suppliers.
 
@@ -118,10 +118,10 @@ The MAX1518 EV kit is fully assembled and tested. Follow these steps to verify b
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | POSITIVE CHARGE-PUMP INPUT VOLTAGE                    |
-|------------------|-------------------------------------------------------|
-| 1-2              | 1st stage of a two-stage charge pump powered by VMAIN |
-| 2-3 (default)    | 1st stage of a 2-stage charge pump powered by VIN     |
+| SHUNT LOCATION | POSITIVE CHARGE-PUMP INPUT VOLTAGE |
+| - | - |
+| 1-2 | 1st stage of a two-stage charge pump powered by VMAIN |
+| 2-3 (default) | 1st stage of a 2-stage charge pump powered by VIN |
 
 ## Detailed Description
 
@@ -143,11 +143,11 @@ The negative charge pump can be connected to VIN or PGND. Jumper JU2 selects the
 
 ## Table 2. Jumper JU2 Functions
 
-| SHUNT LOCATION   | NEGATIVE CHARGE-PUMP INPUT VOLTAGE           |
-|------------------|----------------------------------------------|
-| 1-2 (default)    | Charge pump connected to PGND                |
-| 1-3              | Charge pump connected to another charge pump |
-| 1-4              | Charge pump connected to VIN                 |
+| SHUNT LOCATION | NEGATIVE CHARGE-PUMP INPUT VOLTAGE |
+| - | - |
+| 1-2 (default) | Charge pump connected to PGND |
+| 1-3 | Charge pump connected to another charge pump |
+| 1-4 | Charge pump connected to VIN |
 
 ## Output Voltage Selection
 

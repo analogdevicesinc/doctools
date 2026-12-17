@@ -5,23 +5,23 @@ The MAX7312 evaluation kit (EV kit) provides a proven design to evaluate the MAX
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX7312EVKIT+ | EV Kit |
 
 +Denotes lead-free and RoHS-compliant.
 
-| DESIGNATION                        |   QTY | DESCRIPTION                                                              |
-|------------------------------------|-------|--------------------------------------------------------------------------|
-| C1, C12, C14                       |     3 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M       |
-| C2, C3                             |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J        |
-| C4                                 |     1 | 0.033µF ±10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
-| C5-C10, C17, C18, C20              |     9 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K         |
-| C11, C13, C19                      |     3 | 1µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K           |
-| C15, C16                           |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J        |
-| D1, D3, D5, D7, D9, D11, D13, D15  |     8 | Green LEDs (0603)                                                        |
-| D2, D4, D6, D8, D10, D12, D14, D16 |     8 | Red LEDs (0603)                                                          |
-| J1                                 |     1 | USB series type-B right-angle PC- mount receptacle                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C12, C14 | 3 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M |
+| C2, C3 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C4 | 1 | 0.033µF ±10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
+| C5-C10, C17, C18, C20 | 9 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C11, C13, C19 | 3 | 1µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K |
+| C15, C16 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| D1, D3, D5, D7, D9, D11, D13, D15 | 8 | Green LEDs (0603) |
+| D2, D4, D6, D8, D10, D12, D14, D16 | 8 | Red LEDs (0603) |
+| J1 | 1 | USB series type-B right-angle PC- mount receptacle |
 
 Windows Vista is a registered trademark of Microsoft Corp.
 
@@ -41,23 +41,23 @@ Windows Vista is a registered trademark of Microsoft Corp.
 
 ## Component List
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                 |
-|-------------------|-------|-------------------------------------------------------------|
-| JU0, JU1, JU2     |     3 | 5-pin headers                                               |
-| JU3, JU4, JU5     |     3 | 3-pin headers                                               |
-| L1                |     1 | Ferrite bead                                                |
-| R1, R2            |     2 | 27 Ω ±5% resistors (0603)                                   |
-| R3, R17, R18, R19 |     4 | 1.5k Ω ±5% resistors (0603)                                 |
-| R4, R20-R35       |    17 | 470 Ω ±5% resistors (0603)                                  |
-| R5                |     1 | 2.2k Ω ±5% resistor (0603)                                  |
-| R6, R36, R37      |     3 | 10k Ω ±5% resistors (0603)                                  |
-| R10               |     1 | 169k Ω ±1% resistor (0603)                                  |
-| R11               |     1 | 100k Ω ±1% resistor (0603)                                  |
-| R12-R16           |     0 | Not installed; resistors-short (PC trace) (0603)            |
-| S1, S2            |     2 | Pushbutton switches                                         |
-| U1                |     1 | I 2 C port expander (24 thin QFN-EP*) Maxim MAX7312ATG+     |
-| U2                |     1 | Adjustable output LDO regulator (5 SC70) Maxim MAX8512EXK+T |
-| U3                |     1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+T                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU0, JU1, JU2 | 3 | 5-pin headers |
+| JU3, JU4, JU5 | 3 | 3-pin headers |
+| L1 | 1 | Ferrite bead |
+| R1, R2 | 2 | 27 Ω ±5% resistors (0603) |
+| R3, R17, R18, R19 | 4 | 1.5k Ω ±5% resistors (0603) |
+| R4, R20-R35 | 17 | 470 Ω ±5% resistors (0603) |
+| R5 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R6, R36, R37 | 3 | 10k Ω ±5% resistors (0603) |
+| R10 | 1 | 169k Ω ±1% resistor (0603) |
+| R11 | 1 | 100k Ω ±1% resistor (0603) |
+| R12-R16 | 0 | Not installed; resistors-short (PC trace) (0603) |
+| S1, S2 | 2 | Pushbutton switches |
+| U1 | 1 | I 2 C port expander (24 thin QFN-EP*) Maxim MAX7312ATG+ |
+| U2 | 1 | Adjustable output LDO regulator (5 SC70) Maxim MAX8512EXK+T |
+| U3 | 1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+T |
 
 1
 
@@ -65,17 +65,17 @@ Windows Vista is a registered trademark of Microsoft Corp.
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                         |
-|---------------|-------|-----------------------------------------------------|
-| U4            |     1 | UART-to-USB converter (32 TQFP) FTDI FT232BL        |
-| U5            |     1 | 93C46 type3-wireEEPROM(8SO) Atmel AT93C46A-10SU-2.7 |
-| U6            |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+    |
-| Y1            |     1 | 16MHz crystal (HCM49)                               |
-| Y2            |     1 | 6MHz crystal (HCM49)                                |
-| Y3            |     0 | Not installed, 32.768kHz crystal                    |
-| -             |     6 | Shunts                                              |
-| -             |     1 | USB high-speed A-to-B cables, 6ft                   |
-| -             |     1 | PCB: MAX7312 Evaluation Kit+                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U4 | 1 | UART-to-USB converter (32 TQFP) FTDI FT232BL |
+| U5 | 1 | 93C46 type3-wireEEPROM(8SO) Atmel AT93C46A-10SU-2.7 |
+| U6 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| Y1 | 1 | 16MHz crystal (HCM49) |
+| Y2 | 1 | 6MHz crystal (HCM49) |
+| Y3 | 0 | Not installed, 32.768kHz crystal |
+| - | 6 | Shunts |
+| - | 1 | USB high-speed A-to-B cables, 6ft |
+| - | 1 | PCB: MAX7312 Evaluation Kit+ |
 
 ## Quick Start
 
@@ -99,23 +99,23 @@ The MAX7312 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                      |
-|----------------------------------------|--------------|------------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata- northamerica.com |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com              |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com        |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX7312 when contacting these component suppliers.
 
 ## MAX7312 EV Kit Files
 
-| FILE                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX7312.EXE         | Application program                        |
-| FTD2XX.INF          | USB device driver file                     |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX7312.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 in  addition to a New Hardware Found message when installing the USB driver for the first time. If you do not see a window that is similar to the one described above after 30s, remove the USB cable from the board and reconnect it. Administrator privileges are required to install the USB device driver on Windows 2000/XP/Vista.
 
@@ -209,26 +209,26 @@ To use the MAX7312 EV kit with a user-supplied I 2 C interface,  install  shunts
 
 Table 1. MAX7312 EV Kit Jumper Descriptions (JU0-JU5)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                             |
-|----------|------------------|-------------------------------------------------------------------------|
-| JU0      | 1-2              | Connects AD0 to VCC                                                     |
-| JU0      | 1-3*             | Connects AD0 to GND                                                     |
-| JU0      | 1-4              | Connects AD0 to SDA signal                                              |
-| JU0      | 1-5              | Connects AD0 to SCL signal                                              |
-| JU1      | 1-2              | Connects AD1 to VCC                                                     |
-| JU1      | 1-3*             | Connects AD1 to GND                                                     |
-| JU1      | 1-4              | Connects AD1 to SDA signal                                              |
-| JU1      | 1-5              | Connects AD1 to SCL signal                                              |
-| JU2      | 1-2              | Connects AD2 to VCC                                                     |
-| JU2      | 1-3*             | Connects AD2 to GND                                                     |
-| JU2      | 1-4              | Connects AD2 to SDA signal                                              |
-| JU2      | 1-5              | Connects AD2 to SCL signal                                              |
-| JU3      | 1-2*             | MAX7312 SCL signal connected to on-board microcontroller                |
-| JU3      | 2-3              | Connects user-supplied SCL signal to the on-board SCL pad               |
-| JU4      | 1-2*             | MAX7312 SDA signal connected to on-board microcontroller                |
-| JU4      | 2-3              | Connects user-supplied SDA signal to the on-board SDA pad               |
-| JU5      | 1-2*             | MAX7312 V+ is set to the on-board 3.3V supply powered from the USB port |
-| JU5      | 2-3              | Connects user-supplied external supply to the VCC pad                   |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU0 | 1-2 | Connects AD0 to VCC |
+| JU0 | 1-3* | Connects AD0 to GND |
+| JU0 | 1-4 | Connects AD0 to SDA signal |
+| JU0 | 1-5 | Connects AD0 to SCL signal |
+| JU1 | 1-2 | Connects AD1 to VCC |
+| JU1 | 1-3* | Connects AD1 to GND |
+| JU1 | 1-4 | Connects AD1 to SDA signal |
+| JU1 | 1-5 | Connects AD1 to SCL signal |
+| JU2 | 1-2 | Connects AD2 to VCC |
+| JU2 | 1-3* | Connects AD2 to GND |
+| JU2 | 1-4 | Connects AD2 to SDA signal |
+| JU2 | 1-5 | Connects AD2 to SCL signal |
+| JU3 | 1-2* | MAX7312 SCL signal connected to on-board microcontroller |
+| JU3 | 2-3 | Connects user-supplied SCL signal to the on-board SCL pad |
+| JU4 | 1-2* | MAX7312 SDA signal connected to on-board microcontroller |
+| JU4 | 2-3 | Connects user-supplied SDA signal to the on-board SDA pad |
+| JU5 | 1-2* | MAX7312 V+ is set to the on-board 3.3V supply powered from the USB port |
+| JU5 | 2-3 | Connects user-supplied external supply to the VCC pad |
 
 *Default position.
 

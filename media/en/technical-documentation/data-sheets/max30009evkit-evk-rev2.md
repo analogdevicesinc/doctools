@@ -38,11 +38,11 @@ Click here to ask an associate for production status of specific part numbers.
 
 ## MAX30009EVKIT# EV Kit Files
 
-| FILE                         | DESCRIPTION                          |
-|------------------------------|--------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX30009GUISetupVxxx_Web.zip | Setup file to install PC GUI program |
-| MAXSENSORBLE_EVKIT_B.zip     | Schematic, BOM, layout               |
-| MAX30009_EVKIT_B.zip         | Schematic, BOM, layout               |
+| MAXSENSORBLE_EVKIT_B.zip | Schematic, BOM, layout |
+| MAX30009_EVKIT_B.zip | Schematic, BOM, layout |
 
 ## Note:
 
@@ -599,16 +599,16 @@ The MAX30009 supports both SPI and I 2 C serial  interfaces.  However,  the  pro
 
 ## Table 1. Description of Jumpers
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                               |
-|----------|------------------|-----------------------------------------------------------|
-| J5       | 1-2              | Connects EL1 (DRVP) to EL2B (BIP) for bipolar measurement |
-| J9       | 1-2              | Connects EL4 (DRVN) to EL3B (BIN) for bipolar measurement |
-| J6       | 1-2              | Bypasses DC blocking capacitor on EL1 (DRVP)              |
-| J4       | 1-2              | Bypasses DC blocking capacitor on EL2B (BIP)              |
-| J7       | 1-2              | Bypasses DC blocking capacitor on EL3B (BIN)              |
-| J8       | 1-2              | Bypasses DC blocking capacitor on EL4 (DRVN)              |
-| J11      | 1-2*             | Selects I 2 C address 1 during I 2 C mode                 |
-| J11      | 2-3              | Selects I 2 C address 0 during I 2 C mode                 |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J5 | 1-2 | Connects EL1 (DRVP) to EL2B (BIP) for bipolar measurement |
+| J9 | 1-2 | Connects EL4 (DRVN) to EL3B (BIN) for bipolar measurement |
+| J6 | 1-2 | Bypasses DC blocking capacitor on EL1 (DRVP) |
+| J4 | 1-2 | Bypasses DC blocking capacitor on EL2B (BIP) |
+| J7 | 1-2 | Bypasses DC blocking capacitor on EL3B (BIN) |
+| J8 | 1-2 | Bypasses DC blocking capacitor on EL4 (DRVN) |
+| J11 | 1-2* | Selects I 2 C address 1 during I 2 C mode |
+| J11 | 2-3 | Selects I 2 C address 0 during I 2 C mode |
 
 *Default shunt position
 
@@ -657,14 +657,14 @@ Figure 18. Command prompt display when firmware has successfully been flashed.
 
 ## Component List
 
-| PART                  |   QTY | DESCRIPTION                                  |
-|-----------------------|-------|----------------------------------------------|
-| MAXSENSORBLE_EVKIT_B  |     1 | MAX30009EVKIT# EV kit Data Acquisition Board |
-| MAX30009_EVKIT_B      |     1 | MAX30009 Evaluation Board                    |
-| 101181XX-000XXX       |     1 | USB-C to USB-A Cable, 3ft.                   |
-| LP-401320             |     1 | 105mAh LiPo battery                          |
-| MAXDAP-TYPE-C         |     1 | Programmer board                             |
-| AK67421-1-r 2 USB 2.0 |     1 | USB-A to micro USB-B cable                   |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAXSENSORBLE_EVKIT_B | 1 | MAX30009EVKIT# EV kit Data Acquisition Board |
+| MAX30009_EVKIT_B | 1 | MAX30009 Evaluation Board |
+| 101181XX-000XXX | 1 | USB-C to USB-A Cable, 3ft. |
+| LP-401320 | 1 | 105mAh LiPo battery |
+| MAXDAP-TYPE-C | 1 | Programmer board |
+| AK67421-1-r 2 USB 2.0 | 1 | USB-A to micro USB-B cable |
 
 Note: Indicate that you are using MAX30009EVKIT# EV kit when contacting these component suppliers.
 
@@ -672,8 +672,8 @@ Note: Indicate that you are using MAX30009EVKIT# EV kit when contacting these co
 
 #Denotes RoHS compliant.
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX30009EVKIT# | EV Kit |
 
 │
@@ -684,50 +684,50 @@ Note: Indicate that you are using MAX30009EVKIT# EV kit when contacting these co
 
 ## MAXSENSORBLE\_EVKIT\_B
 
-| ITEM   | REF_DES                             | DNI/DNP    | QTY   | MFG PART #                                            | MANUFACTURER                          | VALUE ANTENNA;                  | DESCRIPTION 2450AT SERIES; BOARDMOUNT; MINI 2.45 GHZ                                                                                        | COMMENTS   |
-|--------|-------------------------------------|------------|-------|-------------------------------------------------------|---------------------------------------|---------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|------------|
-| 1 2    | A1 BAT                              | - -        | 1 1   | 2450AT18A100 B2B-PH-K-S(LF)(SN)                       | JOHANSON TECHNOLOGY JST MANUFACTURING | 2450AT18A100 B2B-PH-K-S(LF)(SN) | ANTENNA; 2450MHZ CONNECTOR; MALE; THROUGH HOLE; PH CONNECTOR; 2MM PITCH; SHROUDED HEADER; STRAIGHT; 2PINS                                   |            |
-| 3      | C1, C22, C26, C30-C37               | -          | 11    | GRM033R61A104KE15; LMK063BJ104KP                      | MURATA;TAIYO YUDEN                    | 0.1UF                           | CAPACITOR; SMT (0201); CERAMIC CHIP; 0.1UF; 10V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X5R                                          |            |
-| 4      | C2, C15, C25, C38-C43               | -          | 9     | GRM033R61A105ME15                                     | MURATA                                | 1UF                             | CAPACITOR; SMT (0201); CERAMIC CHIP; 1UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                                                     |            |
-| 5      | C3, C4, C8, C9, C12, C16, C27       | -          | 7     | ZRB15XR61A475ME01; CL05A475MP5NRN; GRM155R61A475MEAA; | MURATA;SAMSUNG;MURATA;TDK             | 4.7UF                           | CAPACITOR; SMT (0402); CERAMIC CHIP; 4.7UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                                                   |            |
-| 6      | C5-C7, C10, C13, C14, C47           | -          | 7     | C1005X5R1A475M050BC GRM155R60J226ME11                 | MURATA                                | 22UF                            | CAPACITOR; SMT (0402); CERAMIC CHIP; 22UF; 6.3V; TOL=20%; TC=X5R ;                                                                          |            |
-| 7      | C19                                 | -          | 1     | GJM0335C1E1R0WB01                                     | MURATA                                | 1PF                             | CAPACITOR; SMT (0201); CERAMIC CHIP; 1PF; 25V; TOL=0.05PF; TG=-55 DEGC TO +125 DEGC; TC=C0G                                                 |            |
-| 8      | C20, C21, C28, C29, C45, C46, Z44   | -          | 7     | GRM0335C1H120GA01                                     | MURATA                                | 12PF                            | CAPACITOR; SMT (0201); CERAMIC CHIP; 12PF; 50V; TOL=2%; TG=-55 DEGC TO +125 DEGC; TC=C0G                                                    |            |
-| 9      | C23, C24                            | -          | 2     | GRM0335C1H101JA01                                     | MURATA                                | 100PF                           | CAPACITOR; SMT (0201); CERAMIC CHIP; 100PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G                                                   |            |
-| 10     | CN1                                 | -          | 1     | DX07S024JJ3R1300                                      | JAE ELECTRONIC INDUSTRY               | DX07S024JJ3                     | CONNECTOR; FEMALE; SMT; USB TYPE-C CONNECTOR; DX07 SERIES RECEPTACLE; RIGHT ANGLE; 24PINS                                                   |            |
-| 11     | DS1, DS2                            | -          | 2     | SML-P11UTT86                                          | ROHM                                  | SML-P11UTT86                    | DIODE; LED; SMT; PIV=1.8V; IF=0.02A                                                                                                         |            |
-| 12     | J3                                  | -          | 1     | 5035662500                                            | MOLEX                                 | 5035662500                      | CONNECTOR; FEMALE; SMT; EASY-ON TYPE HOUSING ASSEMBLY; RIGHT ANGLE; 25PINS                                                                  |            |
-| 13     | L1, L2                              | -          | 2     | DFE18SBN2R2MELL                                       | MURATA                                | 2.2UH                           | EVKIT PART - INDUCTOR; SMT (0603); SHIELDED; 2.2UH; 20%; 1.2A                                                                               |            |
-| 14     | L3                                  | -          | 1     | DFE201610E-4R7M=P2                                    | MURATA                                | 4.7UH                           | INDUCTOR; SMT (2016); METAL ALLOY CHIP; 4.7UH; TOL=+/-20%; 1.3A                                                                             |            |
-| 15     | L4                                  | -          | 1     | LQP03HQ3N3B02                                         | MURATA                                | 3.3NH                           | INDUCTOR; SMT (0201); FILM TYPE; 3.3NH; TOL=+/-0.1nH; 0.5A                                                                                  |            |
-| 16     | LED                                 | -          | 1     | SML-LX0404SIUPGUSB                                    | LUMEX OPTOCOMPONENTS INC              | SML-LX0404SIUPGUSB              | DIODE; LED; SML; FULL COLOR; WATER CLEAR LENS; RED-GREEN-BLUE; SMT; VF=2.95V; IF=0.1A                                                       |            |
-| 17     | R2, R3, R11, R15, R24, R27-R31, R34 | -          | 11    | ERJ-2GE0R00                                           | PANASONIC                             |                                 | 0 RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                                                      |            |
-| 18     | R5, R9                              | -          | 2     | ERJ-1GEF1002                                          | PANASONIC                             | 10K                             | RESISTOR; 0201; 10K OHM; 1%; 200PPM; 0.05W; THICK FILM                                                                                      |            |
-| 19     | R6, R7, R16, R17, R23, R25, R26     | -          | 7     | ERJ-1GEF4701C                                         | PANASONIC                             | 4.7K                            | RESISTOR; 0201; 4.7K OHM; 1%; 100PPM; 0.05W; THICK FILM 3-LAYER ELECTRODE                                                                   |            |
-| 20     | R8                                  | -          | 1     | ERJ-1GEF3902                                          | PANASONIC                             | 39K                             | RESISTOR; 0201; 39K OHM; 1%; 100PPM; 0.05W; THICK FILM 3-LAYER ELECTRODE                                                                    |            |
-| 21     | R10                                 | -          | 1     | NCP15XH103F03                                         | MURATA                                | 10K                             | THERMISTOR; SMT (0402); THICK FILM (NICKEL PLATED); 10K; TOL=+/-1%                                                                          |            |
-| 22     | R13                                 | -          | 1     | ERJ-1GEF2613C                                         | PANASONIC                             | 261K                            | RESISTOR; 0201; 261K OHM; 1%; 200PPM; 0.05W; THICK FILM                                                                                     |            |
-| 23     | R14                                 | -          | 1     | CRCW0201100KFK                                        | VISHAY DALE                           | 100K                            | RESISTOR; 0201; 100K OHM; 1%; 100PPM; 0.05W; THICK FILM                                                                                     |            |
-| 24     | R18, R19                            | -          | 2     | ERJ-1GEF2000C                                         | PANASONIC                             | 200                             | RESISTOR; 0201; 200 OHM; 1%; 200PPM; 0.05W; THICK FILM                                                                                      |            |
-| 25     | RA1-RA4                             | -          | 4     | ERJ-1GEF33R0C                                         | PANASONIC                             | 33                              | RESISTOR; 0201; 33 OHM; 1%; 100PPM; 0.05W; THICK FILM 3-LAYER ELECTRODE                                                                     |            |
-| 26     | SW                                  | -          | 1     | EVP-AWCD2A                                            | PANASONIC                             | EVP-AWCD2A                      | SWITCH; SPST; SMT; STRAIGHT; 15V; 0.02A; EVP-AW SERIES                                                                                      |            |
-| 27     | U1                                  | -          | 1     | MAX20303KEWN+                                         | ANALOG DEVICES                        | MAX20303KEWN+                   | EVKIT PART- IC; WEARABLE POWER NAMAGEMENT SOLUTION; PACKAGE OUTLINE; WLP 56 PINS; 0.5MM PITCH; PKG. CODE: W563A4+1; PKG. OUTLINE: 21-100104 |            |
-| 28     | U2                                  | -          | 1     | NRF52832-CIAA                                         | NORDIC SEMICONDUCTOR                  | NRF52832-CIAA                   | IC; SOC; MULTIPROTOCOL BLUETOOTH LOW ENERGY; ANT; 2.4GHZ RF SOC; WLCSP50                                                                    |            |
-| 29     | U3-U6, U9                           | -          | 5     | MAX14689EWL+                                          | ANALOG DEVICES                        | MAX14689EWL+                    | IC; ASW; 0.125A; FREQUENCY-SELECTSBLE; SWITCHED- CAPACITOR VOLTAGE CONVERTER; WLP9 1.2X1.2                                                  |            |
-| 30     | U7                                  | -          | 1     | IP4221CZ6-S                                           | NXP                                   | IP4221CZ6-S                     | IC; PROT; ESD PROTECTION FOR HIGH-SPEED INTERFACE; XSON6                                                                                    |            |
-| 31     | U8                                  | -          | 1     | S25FS256SAGNFI001                                     | SPANSION                              | S25FS256SAGNFI001               | IC; MMRY; MIRRORBIT FLASH; NON-VOLATILE MEMORY; 1.8V SINGLE SUPPLY WITH CMOS I/O; SERIAL PERIPHERAL INTERFACE WITH MULTI-I/O; WSON8-EP      |            |
-| 32     | U10, U11                            | -          | 2     | MAX9062EBS+G45                                        | ANALOG DEVICES                        | MAX9062EBS+G45                  | IC; COMP; ULTRA-SMALL; LOW-POWER SINGLE COMPARATOR; UCSP4                                                                                   |            |
-| 33     | U12                                 | -          | 1     | MAX32620IWG+                                          | ANALOG DEVICES                        | MAX32620IWG+                    | IC; UCON; HIGH-PERFORMANCE; ULTRA-LOW POWER CORTEX-M4F MICROCONTROLLER FOR RECHARGEABLE DEVICES; WLP81                                      |            |
-| 34     | U13                                 | -          | 1     | 74AUP1G97GF                                           | NXP                                   | 74AUP1G97GF                     | IC; LOGC; LOW-POWER CONFIGURABLE MULTIPLE FUNCTION GATE; XSON6                                                                              |            |
-| 35     | U29                                 | -          | 1     | MAX1819EBL33+                                         | ANALOG DEVICES                        | MAX1819EBL33+                   | IC; VREG; 500MA LOW-DROPOUT LINEAR REGULATOR IN UCSP; UCSP6                                                                                 |            |
-| 36     | X2, Y2                              | -          | 2     | ECS-.327-6-12                                         | ECS INC                               | 32.768KHZ                       | CRYSTAL; SMT 2.0MM X 1.2 MM; 6PF; 32.768KHZ; +/- 20PPM; -0.03PPM/DEGC2                                                                      |            |
-| 37     | Y1                                  | -          | 1     | US3200005Z                                            | PERICOM SEMICONDUCTOR                 | 32MHZ                           | CRYSTAL; SMT 1.6MM X 1.2MM; 8PF; 32MHZ; +/-10PPM; +/- 10PPM                                                                                 |            |
-| 38     | PCB                                 | -          | 1     | MAXSENSORBLE                                          | ANALOG DEVICES                        | PCB                             | PCB:MAXSENSORBLE                                                                                                                            | -          |
-| 39     | MISC1                               | DNI        | 1     | 101181XX-000XXX                                       | N/A                                   | 101181XX-000XXX                 | CONNECTOR; MALE; PALETTE SERIES 3.0 USB-C TO USB- A; 3FT BLACK                                                                              |            |
-| 40     | R1, R4, R12, R20-R22, R32, R33      | DNP        | 0 0   | ERJ-2GE0R00 GJM0335C1E1R0WB01                         | PANASONIC                             |                                 | 0 RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                                                      |            |
-| 41     | Z17                                 | DNP        |       | 250R05L1R8AV4                                         | MURATA                                | 1PF                             | CAPACITOR; SMT (0201); CERAMIC CHIP; 1PF; 25V; TOL=0.05PF; TG=-55 DEGC TO +125 DEGC; TC=C0G                                                 |            |
-| 42     | Z18                                 | DNP        | 0     |                                                       | JOHANSON TECHNOLOGY                   | 1.8PF                           | CAPACITOR; SMT (0201); MICROWAVE; 1.8PF; 25V; TOL=0.05PF; TG=-55 DEGC TO +125 DEGC; TC=C0G                                                  |            |
-| 43     |                                     | Jan-36 DNP | 0     | N/A                                                   | N/A                                   | N/A                             | TEST POINT; PAD DIA=0.762MM; BOARD HOLE=0.381MM                                                                                             |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE ANTENNA; | DESCRIPTION 2450AT SERIES; BOARDMOUNT; MINI 2.45 GHZ | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 2 | A1 BAT | - - | 1 1 | 2450AT18A100 B2B-PH-K-S(LF)(SN) | JOHANSON TECHNOLOGY JST MANUFACTURING | 2450AT18A100 B2B-PH-K-S(LF)(SN) | ANTENNA; 2450MHZ CONNECTOR; MALE; THROUGH HOLE; PH CONNECTOR; 2MM PITCH; SHROUDED HEADER; STRAIGHT; 2PINS |  |
+| 3 | C1, C22, C26, C30-C37 | - | 11 | GRM033R61A104KE15; LMK063BJ104KP | MURATA;TAIYO YUDEN | 0.1UF | CAPACITOR; SMT (0201); CERAMIC CHIP; 0.1UF; 10V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X5R |  |
+| 4 | C2, C15, C25, C38-C43 | - | 9 | GRM033R61A105ME15 | MURATA | 1UF | CAPACITOR; SMT (0201); CERAMIC CHIP; 1UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R |  |
+| 5 | C3, C4, C8, C9, C12, C16, C27 | - | 7 | ZRB15XR61A475ME01; CL05A475MP5NRN; GRM155R61A475MEAA; | MURATA;SAMSUNG;MURATA;TDK | 4.7UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 4.7UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R |  |
+| 6 | C5-C7, C10, C13, C14, C47 | - | 7 | C1005X5R1A475M050BC GRM155R60J226ME11 | MURATA | 22UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 22UF; 6.3V; TOL=20%; TC=X5R ; |  |
+| 7 | C19 | - | 1 | GJM0335C1E1R0WB01 | MURATA | 1PF | CAPACITOR; SMT (0201); CERAMIC CHIP; 1PF; 25V; TOL=0.05PF; TG=-55 DEGC TO +125 DEGC; TC=C0G |  |
+| 8 | C20, C21, C28, C29, C45, C46, Z44 | - | 7 | GRM0335C1H120GA01 | MURATA | 12PF | CAPACITOR; SMT (0201); CERAMIC CHIP; 12PF; 50V; TOL=2%; TG=-55 DEGC TO +125 DEGC; TC=C0G |  |
+| 9 | C23, C24 | - | 2 | GRM0335C1H101JA01 | MURATA | 100PF | CAPACITOR; SMT (0201); CERAMIC CHIP; 100PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G |  |
+| 10 | CN1 | - | 1 | DX07S024JJ3R1300 | JAE ELECTRONIC INDUSTRY | DX07S024JJ3 | CONNECTOR; FEMALE; SMT; USB TYPE-C CONNECTOR; DX07 SERIES RECEPTACLE; RIGHT ANGLE; 24PINS |  |
+| 11 | DS1, DS2 | - | 2 | SML-P11UTT86 | ROHM | SML-P11UTT86 | DIODE; LED; SMT; PIV=1.8V; IF=0.02A |  |
+| 12 | J3 | - | 1 | 5035662500 | MOLEX | 5035662500 | CONNECTOR; FEMALE; SMT; EASY-ON TYPE HOUSING ASSEMBLY; RIGHT ANGLE; 25PINS |  |
+| 13 | L1, L2 | - | 2 | DFE18SBN2R2MELL | MURATA | 2.2UH | EVKIT PART - INDUCTOR; SMT (0603); SHIELDED; 2.2UH; 20%; 1.2A |  |
+| 14 | L3 | - | 1 | DFE201610E-4R7M=P2 | MURATA | 4.7UH | INDUCTOR; SMT (2016); METAL ALLOY CHIP; 4.7UH; TOL=+/-20%; 1.3A |  |
+| 15 | L4 | - | 1 | LQP03HQ3N3B02 | MURATA | 3.3NH | INDUCTOR; SMT (0201); FILM TYPE; 3.3NH; TOL=+/-0.1nH; 0.5A |  |
+| 16 | LED | - | 1 | SML-LX0404SIUPGUSB | LUMEX OPTOCOMPONENTS INC | SML-LX0404SIUPGUSB | DIODE; LED; SML; FULL COLOR; WATER CLEAR LENS; RED-GREEN-BLUE; SMT; VF=2.95V; IF=0.1A |  |
+| 17 | R2, R3, R11, R15, R24, R27-R31, R34 | - | 11 | ERJ-2GE0R00 | PANASONIC |  | 0 RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |  |
+| 18 | R5, R9 | - | 2 | ERJ-1GEF1002 | PANASONIC | 10K | RESISTOR; 0201; 10K OHM; 1%; 200PPM; 0.05W; THICK FILM |  |
+| 19 | R6, R7, R16, R17, R23, R25, R26 | - | 7 | ERJ-1GEF4701C | PANASONIC | 4.7K | RESISTOR; 0201; 4.7K OHM; 1%; 100PPM; 0.05W; THICK FILM 3-LAYER ELECTRODE |  |
+| 20 | R8 | - | 1 | ERJ-1GEF3902 | PANASONIC | 39K | RESISTOR; 0201; 39K OHM; 1%; 100PPM; 0.05W; THICK FILM 3-LAYER ELECTRODE |  |
+| 21 | R10 | - | 1 | NCP15XH103F03 | MURATA | 10K | THERMISTOR; SMT (0402); THICK FILM (NICKEL PLATED); 10K; TOL=+/-1% |  |
+| 22 | R13 | - | 1 | ERJ-1GEF2613C | PANASONIC | 261K | RESISTOR; 0201; 261K OHM; 1%; 200PPM; 0.05W; THICK FILM |  |
+| 23 | R14 | - | 1 | CRCW0201100KFK | VISHAY DALE | 100K | RESISTOR; 0201; 100K OHM; 1%; 100PPM; 0.05W; THICK FILM |  |
+| 24 | R18, R19 | - | 2 | ERJ-1GEF2000C | PANASONIC | 200 | RESISTOR; 0201; 200 OHM; 1%; 200PPM; 0.05W; THICK FILM |  |
+| 25 | RA1-RA4 | - | 4 | ERJ-1GEF33R0C | PANASONIC | 33 | RESISTOR; 0201; 33 OHM; 1%; 100PPM; 0.05W; THICK FILM 3-LAYER ELECTRODE |  |
+| 26 | SW | - | 1 | EVP-AWCD2A | PANASONIC | EVP-AWCD2A | SWITCH; SPST; SMT; STRAIGHT; 15V; 0.02A; EVP-AW SERIES |  |
+| 27 | U1 | - | 1 | MAX20303KEWN+ | ANALOG DEVICES | MAX20303KEWN+ | EVKIT PART- IC; WEARABLE POWER NAMAGEMENT SOLUTION; PACKAGE OUTLINE; WLP 56 PINS; 0.5MM PITCH; PKG. CODE: W563A4+1; PKG. OUTLINE: 21-100104 |  |
+| 28 | U2 | - | 1 | NRF52832-CIAA | NORDIC SEMICONDUCTOR | NRF52832-CIAA | IC; SOC; MULTIPROTOCOL BLUETOOTH LOW ENERGY; ANT; 2.4GHZ RF SOC; WLCSP50 |  |
+| 29 | U3-U6, U9 | - | 5 | MAX14689EWL+ | ANALOG DEVICES | MAX14689EWL+ | IC; ASW; 0.125A; FREQUENCY-SELECTSBLE; SWITCHED- CAPACITOR VOLTAGE CONVERTER; WLP9 1.2X1.2 |  |
+| 30 | U7 | - | 1 | IP4221CZ6-S | NXP | IP4221CZ6-S | IC; PROT; ESD PROTECTION FOR HIGH-SPEED INTERFACE; XSON6 |  |
+| 31 | U8 | - | 1 | S25FS256SAGNFI001 | SPANSION | S25FS256SAGNFI001 | IC; MMRY; MIRRORBIT FLASH; NON-VOLATILE MEMORY; 1.8V SINGLE SUPPLY WITH CMOS I/O; SERIAL PERIPHERAL INTERFACE WITH MULTI-I/O; WSON8-EP |  |
+| 32 | U10, U11 | - | 2 | MAX9062EBS+G45 | ANALOG DEVICES | MAX9062EBS+G45 | IC; COMP; ULTRA-SMALL; LOW-POWER SINGLE COMPARATOR; UCSP4 |  |
+| 33 | U12 | - | 1 | MAX32620IWG+ | ANALOG DEVICES | MAX32620IWG+ | IC; UCON; HIGH-PERFORMANCE; ULTRA-LOW POWER CORTEX-M4F MICROCONTROLLER FOR RECHARGEABLE DEVICES; WLP81 |  |
+| 34 | U13 | - | 1 | 74AUP1G97GF | NXP | 74AUP1G97GF | IC; LOGC; LOW-POWER CONFIGURABLE MULTIPLE FUNCTION GATE; XSON6 |  |
+| 35 | U29 | - | 1 | MAX1819EBL33+ | ANALOG DEVICES | MAX1819EBL33+ | IC; VREG; 500MA LOW-DROPOUT LINEAR REGULATOR IN UCSP; UCSP6 |  |
+| 36 | X2, Y2 | - | 2 | ECS-.327-6-12 | ECS INC | 32.768KHZ | CRYSTAL; SMT 2.0MM X 1.2 MM; 6PF; 32.768KHZ; +/- 20PPM; -0.03PPM/DEGC2 |  |
+| 37 | Y1 | - | 1 | US3200005Z | PERICOM SEMICONDUCTOR | 32MHZ | CRYSTAL; SMT 1.6MM X 1.2MM; 8PF; 32MHZ; +/-10PPM; +/- 10PPM |  |
+| 38 | PCB | - | 1 | MAXSENSORBLE | ANALOG DEVICES | PCB | PCB:MAXSENSORBLE | - |
+| 39 | MISC1 | DNI | 1 | 101181XX-000XXX | N/A | 101181XX-000XXX | CONNECTOR; MALE; PALETTE SERIES 3.0 USB-C TO USB- A; 3FT BLACK |  |
+| 40 | R1, R4, R12, R20-R22, R32, R33 | DNP | 0 0 | ERJ-2GE0R00 GJM0335C1E1R0WB01 | PANASONIC |  | 0 RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |  |
+| 41 | Z17 | DNP |  | 250R05L1R8AV4 | MURATA | 1PF | CAPACITOR; SMT (0201); CERAMIC CHIP; 1PF; 25V; TOL=0.05PF; TG=-55 DEGC TO +125 DEGC; TC=C0G |  |
+| 42 | Z18 | DNP | 0 |  | JOHANSON TECHNOLOGY | 1.8PF | CAPACITOR; SMT (0201); MICROWAVE; 1.8PF; 25V; TOL=0.05PF; TG=-55 DEGC TO +125 DEGC; TC=C0G |  |
+| 43 |  | Jan-36 DNP | 0 | N/A | N/A | N/A | TEST POINT; PAD DIA=0.762MM; BOARD HOLE=0.381MM |  |
 
 Evaluates: MAX30009
 
@@ -737,29 +737,29 @@ Evaluates: MAX30009
 
 ## MAX30009EVKIT#
 
-|   ITEM | REF_DES     | DNI   |   QTY | MFG PART #                                                                 | MANUFACTURER                          | VALUE                       | DESCRIPTION                                                                                                             |
-|--------|-------------|-------|-------|----------------------------------------------------------------------------|---------------------------------------|-----------------------------|-------------------------------------------------------------------------------------------------------------------------|
-|      1 | C5-C8, C14  | -     |     5 | C1005X7R1E473K050BC; GRM155R71E473K; GCM155R71E473KA55                     | TDK; MURATA; MURATA                   | 0.047UF                     | CAP; SMT (0402); 0.047UF; 10%; 25V; X7R; CERAMIC                                                                        |
-|      2 | C9          | -     |     1 | C0402C105K8PAC; CC0402KRX5R6BB105                                          | KEMET; YAGEO                          | 1UF                         | CAP; SMT (0402); 1UF; 10%; 10V; X5R; CERAMIC                                                                            |
-|      3 | C10, C11    | -     |     2 | GRM155R61A106ME44; GRM155R61A106ME11; 0402ZD106MAT2A; CL05A106MP5NUNC      | MURATA; MURATA; AVX; SAMSUNG          | 10UF                        | CAP; SMT (0402); 10UF; 20%; 10V; X5R; CERAMIC                                                                           |
-|      4 | C12, C13    | -     |     2 | C0201C104K9PAC; GRM033R60J104KE19; C0603X5R0J104K030BC; C0201X5R6R3-104KNP | KEMET; MURATA; VENKEL; TDK            | 0.1UF                       | CAP; SMT (0201); 0.1UF; 10%; 6.3V; X5R; CERAMIC                                                                         |
-|      5 | J1          | -     |     1 | PPPC161LFBN-RC                                                             | SULLINS ELECTRONICS CORP.             | PPPC161LFBN-RC              | CONNECTOR; FEMALE; THROUGH HOLE; LFB SERIES; 2.54MM CONTACT CENTER; STRAIGHT; 16PINS                                    |
-|      6 | J2          | -     |     1 | PPPC121LFBN-RC                                                             | SULLINS ELECTRONICS CORP              | PPPC121LFBN-RC              | CONNECTOR; FEMALE; THROUGH HOLE; HEADER FEMALE; STRAIGHT; 12PINS                                                        |
-|      7 | J3          | -     |     1 | FH26W-25S-0.3SHW(60)                                                       | HIROSE ELECTRIC CO. LTD.              | FH26W-25S-0.3SHW(60)        | CONNECTOR; FEMALE; SMT; FPC CONNECTOR; RIGHT ANGLE; 25PINS                                                              |
-|      8 | J4-J9       | -     |     6 | PCC02SAAN                                                                  | SULLINS                               | PCC02SAAN                   | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC                                |
-|      9 | J10         | -     |     1 | PPPC081LFBN-RC                                                             | SULLINS ELECTRONICS CORP              | PPPC081LFBN-RC              | CONNECTOR; FEMALE; THROUGH HOLE; 0.100INCH CONTACT CENTER 2.54MM FEMALE HEADER; STRAIGHT; 8PINS                         |
-|     10 | J11         | -     |     1 | PCC03SAAN                                                                  | SULLINS                               | PCC03SAAN                   | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC                                |
-|     11 | J12-J14     | -     |     3 | PBC01SAAN                                                                  | SULLINS ELECTRONICS CORP              | PBC01SAAN                   | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 1PIN                                                                |
-|     12 | J21-J24     | -     |     4 | 41828-50                                                                   | PLASTICS ONE                          | 41828-50                    | CONNECTOR; FEMALE; THROUGH HOLE; JACK; PCB; 1.5MM; TOUCHPROOF WAVE SOLDER VERSION WITH STAMPING; RIGHT ANGLE; 3PINS     |
-|     13 | MH1-MH4     | -     |     4 | 9032                                                                       | KEYSTONE                              | 9032                        | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                               |
-|     14 | R1A-R4A,R11 | -     |     5 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL                             | SAMSUNG ELECTRONICS; BOURNS; YAGEO PH | 0                           | RES; SMT (0603); 0; 5%; JUMPER; 0.1000W                                                                                 |
-|     15 | R5-R10      | -     |     6 | ERJ-2RKF1002                                                               | PANASONIC                             | 10K                         | RES; SMT (0402); 10K; 1%; +/-100PPM/DEGC; 0.1000W                                                                       |
-|     16 | TP1-TP11    | -     |    11 | 5011                                                                       | KEYSTONE                              | N/A                         | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-|     17 | U1          | -     |     1 | MAX30009ENA+                                                               | ANALOG DEVICES                        | MAX30009ENA+                | EVKIT PART -IC; AFEC; LOW POWER; HIGH PERFORMANCE BIOIMPEDANCE AFE; WLP25                                               |
-|     18 | Y1          | -     |     1 | SIT1572AI-J3-18E-DCC-32.768                                                | SITIME CORPORATION                    | SIT1572AI-J3-18E-DCC-32.768 | OSCILLATOR; CSP 1.5MM X 0.8 MM; 15PF; 32.768KHZ ; +/-10PPM                                                              |
-|     19 | PCB         | -     |     1 | MAX30009                                                                   | ANALOG DEVICES                        | PCB                         | PCB:MAX30009                                                                                                            |
-|     20 | R1B-R4B     | DNI   |     0 | ERJ-2GE0R00                                                                | PANASONIC                             | 0                           | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W                                                                             |
-|     21 | R13         | DNI   |     0 | ERJ-2GE0R00                                                                | PANASONIC                             | 0                           | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W                                                                             |
+| ITEM | REF_DES | DNI | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C5-C8, C14 | - | 5 | C1005X7R1E473K050BC; GRM155R71E473K; GCM155R71E473KA55 | TDK; MURATA; MURATA | 0.047UF | CAP; SMT (0402); 0.047UF; 10%; 25V; X7R; CERAMIC |
+| 2 | C9 | - | 1 | C0402C105K8PAC; CC0402KRX5R6BB105 | KEMET; YAGEO | 1UF | CAP; SMT (0402); 1UF; 10%; 10V; X5R; CERAMIC |
+| 3 | C10, C11 | - | 2 | GRM155R61A106ME44; GRM155R61A106ME11; 0402ZD106MAT2A; CL05A106MP5NUNC | MURATA; MURATA; AVX; SAMSUNG | 10UF | CAP; SMT (0402); 10UF; 20%; 10V; X5R; CERAMIC |
+| 4 | C12, C13 | - | 2 | C0201C104K9PAC; GRM033R60J104KE19; C0603X5R0J104K030BC; C0201X5R6R3-104KNP | KEMET; MURATA; VENKEL; TDK | 0.1UF | CAP; SMT (0201); 0.1UF; 10%; 6.3V; X5R; CERAMIC |
+| 5 | J1 | - | 1 | PPPC161LFBN-RC | SULLINS ELECTRONICS CORP. | PPPC161LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; LFB SERIES; 2.54MM CONTACT CENTER; STRAIGHT; 16PINS |
+| 6 | J2 | - | 1 | PPPC121LFBN-RC | SULLINS ELECTRONICS CORP | PPPC121LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; HEADER FEMALE; STRAIGHT; 12PINS |
+| 7 | J3 | - | 1 | FH26W-25S-0.3SHW(60) | HIROSE ELECTRIC CO. LTD. | FH26W-25S-0.3SHW(60) | CONNECTOR; FEMALE; SMT; FPC CONNECTOR; RIGHT ANGLE; 25PINS |
+| 8 | J4-J9 | - | 6 | PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC |
+| 9 | J10 | - | 1 | PPPC081LFBN-RC | SULLINS ELECTRONICS CORP | PPPC081LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; 0.100INCH CONTACT CENTER 2.54MM FEMALE HEADER; STRAIGHT; 8PINS |
+| 10 | J11 | - | 1 | PCC03SAAN | SULLINS | PCC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC |
+| 11 | J12-J14 | - | 3 | PBC01SAAN | SULLINS ELECTRONICS CORP | PBC01SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 1PIN |
+| 12 | J21-J24 | - | 4 | 41828-50 | PLASTICS ONE | 41828-50 | CONNECTOR; FEMALE; THROUGH HOLE; JACK; PCB; 1.5MM; TOUCHPROOF WAVE SOLDER VERSION WITH STAMPING; RIGHT ANGLE; 3PINS |
+| 13 | MH1-MH4 | - | 4 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| 14 | R1A-R4A,R11 | - | 5 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL | SAMSUNG ELECTRONICS; BOURNS; YAGEO PH | 0 | RES; SMT (0603); 0; 5%; JUMPER; 0.1000W |
+| 15 | R5-R10 | - | 6 | ERJ-2RKF1002 | PANASONIC | 10K | RES; SMT (0402); 10K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 16 | TP1-TP11 | - | 11 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 17 | U1 | - | 1 | MAX30009ENA+ | ANALOG DEVICES | MAX30009ENA+ | EVKIT PART -IC; AFEC; LOW POWER; HIGH PERFORMANCE BIOIMPEDANCE AFE; WLP25 |
+| 18 | Y1 | - | 1 | SIT1572AI-J3-18E-DCC-32.768 | SITIME CORPORATION | SIT1572AI-J3-18E-DCC-32.768 | OSCILLATOR; CSP 1.5MM X 0.8 MM; 15PF; 32.768KHZ ; +/-10PPM |
+| 19 | PCB | - | 1 | MAX30009 | ANALOG DEVICES | PCB | PCB:MAX30009 |
+| 20 | R1B-R4B | DNI | 0 | ERJ-2GE0R00 | PANASONIC | 0 | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W |
+| 21 | R13 | DNI | 0 | ERJ-2GE0R00 | PANASONIC | 0 | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W |
 
 Evaluates: MAX30009
 
@@ -981,11 +981,11 @@ Evaluates: MAX30009
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                  | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 12/21           | Initial release                                                                                                                                                              | -               |
-|                 1 | 07/22           | Updated General Description , EV Kit Contents , Quick Start , Detailed Description of Software sections. Updated Figure 3. Connect To Device window and Component List table | 1-5, 20         |
-|                 2 | 3/24            | Added notes, updated Quick Start section, added MAXSENSORBLE_EVKIT_B Bill of Materials , Schematics , and PCB Layout Diagrams                                                | 1, 2, 21-36     |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/21 | Initial release | - |
+| 1 | 07/22 | Updated General Description , EV Kit Contents , Quick Start , Detailed Description of Software sections. Updated Figure 3. Connect To Device window and Component List table | 1-5, 20 |
+| 2 | 3/24 | Added notes, updated Quick Start section, added MAXSENSORBLE_EVKIT_B Bill of Materials , Schematics , and PCB Layout Diagrams | 1, 2, 21-36 |
 
 <!-- image -->
 

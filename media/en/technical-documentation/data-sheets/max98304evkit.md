@@ -19,35 +19,35 @@ The MAX98304 evaluation kit (EV kit) is a fully assembled and tested circuit boa
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX98304EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 10µF Q 20%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106M                                                                       |
-| C2            |     1 | 0.1µF Q 10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K                                                                       |
-| C3, C4        |     2 | 0.47µF Q 10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A474K                                                                     |
-| C5, C6        |     0 | Not installed, ceramic capacitors (0603)                                                                                                  |
-| C7-C11        |     0 | Not installed, ceramic capacitors (0603); provided with the EV kit: 0.22µF Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E224K |
-| FB1, FB2      |     2 | 0 I Q 5% resistors (0603)                                                                                                                 |
-| INPUT         |     1 | Black RCA jack                                                                                                                            |
-| JU1           |     1 | 2-pin header                                                                                                                              |
-| JU2           |     1 | 3-pin header                                                                                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF Q 20%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106M |
+| C2 | 1 | 0.1µF Q 10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K |
+| C3, C4 | 2 | 0.47µF Q 10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A474K |
+| C5, C6 | 0 | Not installed, ceramic capacitors (0603) |
+| C7-C11 | 0 | Not installed, ceramic capacitors (0603); provided with the EV kit: 0.22µF Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E224K |
+| FB1, FB2 | 2 | 0 I Q 5% resistors (0603) |
+| INPUT | 1 | Black RCA jack |
+| JU1 | 1 | 2-pin header |
+| JU2 | 1 | 3-pin header |
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                                                                           |
-|--------------------------|-------|-----------------------------------------------------------------------------------------------------------------------|
-| JU3                      |     1 | 5-pin, 4-way header                                                                                                   |
-| L1, L2                   |     0 | Not installed, inductors- shorted with PCB trace; provided with the EV kit: 22µH Q 20%, 1A inductors TOKO A916CY-220M |
-| FOUT+, FOUT-, PVDD, PGND |     4 | Binding posts                                                                                                         |
-| OUT+, OUT-               |     2 | 1-pin headers                                                                                                         |
-| R1, R2                   |     2 | 100k I Q 5% resistors (0402)                                                                                          |
-| R3, R4                   |     0 | Not installed, resistors (0603); provided with the EV kit: 22 I Q 5% resistors (0603)                                 |
-| U1                       |     1 | Mono Class D amplifier (9 WLP) Maxim MAX98304EWL+ (Top Mark: AIR)                                                     |
-| -                        |     3 | Shunts                                                                                                                |
-| -                        |     1 | PCB: MAX98304 EVALUATION KIT+                                                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU3 | 1 | 5-pin, 4-way header |
+| L1, L2 | 0 | Not installed, inductors- shorted with PCB trace; provided with the EV kit: 22µH Q 20%, 1A inductors TOKO A916CY-220M |
+| FOUT+, FOUT-, PVDD, PGND | 4 | Binding posts |
+| OUT+, OUT- | 2 | 1-pin headers |
+| R1, R2 | 2 | 100k I Q 5% resistors (0402) |
+| R3, R4 | 0 | Not installed, resistors (0603); provided with the EV kit: 22 I Q 5% resistors (0603) |
+| U1 | 1 | Mono Class D amplifier (9 WLP) Maxim MAX98304EWL+ (Top Mark: AIR) |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX98304 EVALUATION KIT+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -57,10 +57,10 @@ The MAX98304 evaluation kit (EV kit) is a fully assembled and tested circuit boa
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TOKO America, Inc.                     | 847-297-0070 | www.tokoam.com              |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX98304EWL + when contacting these component suppliers.
 
@@ -80,10 +80,10 @@ JU1 provides the option to select between a differential or single-ended input m
 
 ## Table 1. Input Mode (JU1)
 
-| SHUNT POSITION   | IN- PCB PAD                                              | INPUT MODE         |
-|------------------|----------------------------------------------------------|--------------------|
-| Installed*       | Connected to PGND                                        | Single-ended input |
-| Not installed    | Connected to a user-supplied negative differential input | Differential input |
+| SHUNT POSITION | IN- PCB PAD | INPUT MODE |
+| - | - | - |
+| Installed* | Connected to PGND | Single-ended input |
+| Not installed | Connected to a user-supplied negative differential input | Differential input |
 
 *Default position.
 
@@ -134,10 +134,10 @@ Audio  analyzers  typically  cannot  accept  pulse-widthmodulated (PWM) signals 
 
 ## Table 2. Shutdown (JU2)
 
-| SHUNT POSITION   | SHDN PIN          | AMPLIFIER   |
-|------------------|-------------------|-------------|
-| 1-2*             | Connected to PVDD | Enabled     |
-| 2-3              | Connected to PGND | Disabled    |
+| SHUNT POSITION | SHDN PIN | AMPLIFIER |
+| - | - | - |
+| 1-2* | Connected to PVDD | Enabled |
+| 2-3 | Connected to PGND | Disabled |
 
 <!-- image -->
 
@@ -147,13 +147,13 @@ The EV kit's filterless outputs (OUT+ and OUT-) can be connected directly to a s
 
 ## Table 3. Gain Setting (JU3)
 
-| SHUNT POSITION   | GAIN PIN                     |   MAXIMUM GAIN (dB) |
-|------------------|------------------------------|---------------------|
-| Open             | Not connected                |                   0 |
-| 1-2              | Connected to PVDD through R1 |                  +3 |
-| 1-3              | Connected to PVDD            |                  +6 |
-| 1-4              | Connected to PGND through R2 |                  +9 |
-| 1-5*             | Connected to PGND            |                 +12 |
+| SHUNT POSITION | GAIN PIN | MAXIMUM GAIN (dB) |
+| - | - | - |
+| Open | Not connected | 0 |
+| 1-2 | Connected to PVDD through R1 | +3 |
+| 1-3 | Connected to PVDD | +6 |
+| 1-4 | Connected to PGND through R2 | +9 |
+| 1-5* | Connected to PGND | +12 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    3
 
@@ -189,9 +189,9 @@ Figure 4. MAX98304 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/10           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

@@ -5,18 +5,18 @@ The MAX8627 evaluation kit (EV kit) is a fully assembled and tested circuit for 
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                      |
-|---------------|-------|------------------------------------------------------------------|
-| C1-C4         |     4 | 22µF ±20%, 6.3V X5R ceramic capacitors (1206) TDK C3216X5R0J226M |
-| JU1           |     1 | 3-pin header                                                     |
-| L1            |     1 | 1µH inductor TOKO A918CY-1R0M (D62LCB)                           |
-| R1            |     1 | 2M Ω ±1% resistor (0402)                                         |
-| R2            |     1 | 499k Ω ±1% resistor (0402)                                       |
-| R3            |     0 | Not installed, (0402) PCB short resistor                         |
-| R4            |     0 | Not installed, (0402) resistor                                   |
-| U1            |     1 | MAX8627ETD (14-pin TDFN, 3mm x 3mm)                              |
-| -             |     1 | Shunt, 2 position                                                |
-| -             |     1 | MAX8627 EV kit PCB                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 22µF ±20%, 6.3V X5R ceramic capacitors (1206) TDK C3216X5R0J226M |
+| JU1 | 1 | 3-pin header |
+| L1 | 1 | 1µH inductor TOKO A918CY-1R0M (D62LCB) |
+| R1 | 1 | 2M Ω ±1% resistor (0402) |
+| R2 | 1 | 499k Ω ±1% resistor (0402) |
+| R3 | 0 | Not installed, (0402) PCB short resistor |
+| R4 | 0 | Not installed, (0402) resistor |
+| U1 | 1 | MAX8627ETD (14-pin TDFN, 3mm x 3mm) |
+| - | 1 | Shunt, 2 position |
+| - | 1 | MAX8627 EV kit PCB |
 
 ## Quick Start
 
@@ -51,8 +51,8 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE          |
-|--------------|--------------|---------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8627EVKIT | 0°C to +70°C | 14 TDFN (3mm x 3mm) |
 
 - 3) Connect the positive power-supply lead to the EV kit  pad  labeled  BATT. Connect the power-supply ground to the EV kit pad labeled GND (located next to BATT).
@@ -64,11 +64,11 @@ Features
 
 ## Table 1. JU1 Functions
 
-| SHUNT POSITION   | FUNCTION                                                                                      |
-|------------------|-----------------------------------------------------------------------------------------------|
-| 1-2              | Shutdown                                                                                      |
-| 2-3              | Enable                                                                                        |
-| Open             | Enable function is driven externally by a logic signal connected to the ON pad of the EV kit. |
+| SHUNT POSITION | FUNCTION |
+| - | - |
+| 1-2 | Shutdown |
+| 2-3 | Enable |
+| Open | Enable function is driven externally by a logic signal connected to the ON pad of the EV kit. |
 
 ## Detailed Description
 

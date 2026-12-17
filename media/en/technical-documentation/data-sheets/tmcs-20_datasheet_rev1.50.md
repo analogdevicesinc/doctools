@@ -33,27 +33,27 @@ TMCS-20 is a low-cost and small-size optical incremental encoder for use with st
 
 ## Contents
 
-| 1 Order Codes   | 1 Order Codes                      | 1 Order Codes                                                                                          | 3     |
-|-----------------|------------------------------------|--------------------------------------------------------------------------------------------------------|-------|
-| 2               | Technical Speci/uniFB01cations 2.1 | Technical Speci/uniFB01cations 2.1                                                                     | 4 4   |
-|                 |                                    | Mechanical and Electrical Parameters . . . . . . . . .                                                 |       |
-|                 | 2.2 2.3                            | Signals and Connection . Wave Form . . . . . . . .                                                     | 5 6   |
-|                 |                                    | . . . . . . . . .                                                                                      |       |
-|                 | 2.4                                | Mechanical Drawings . . . . . . . . . . . Motor Assembly . . .                                         | 6     |
-|                 | 2.5                                | . . . . . . . . . . .                                                                                  | 7     |
-| 3               | Figures Index                      | Figures Index                                                                                          | 8     |
-| 4               | Tables Index                       | Tables Index                                                                                           | 9     |
-| 5               | Supplemental Directives 5.1        | Supplemental Directives 5.1                                                                            | 10 10 |
-|                 |                                    | Producer Information . . . . . . . . . . Copyright . . . . . . .                                       |       |
-|                 | 5.2                                |                                                                                                        | 10    |
-|                 | 5.3 5.4                            | . . . . . . . . . . . Trademark Designations and Symbols . Target User . . . . . . . . . . . . . . . . | 10    |
-|                 |                                    | Disclaimer:                                                                                            | 10 10 |
-|                 | 5.5 5.6                            | Life Support Systems . . . . Disclaimer: Intended Use . . . .                                          |       |
-|                 | 5.7                                | . . . . Documents & Tools . . . . . .                                                                  | 10 11 |
-|                 | Collateral Revision History        | Collateral Revision History                                                                            |       |
-| 6               | 6.1                                | . . . . . . . . . .                                                                                    | 12    |
-|                 | Hardware Revision                  | Hardware Revision                                                                                      | 12 12 |
-|                 | . . 6.2 Document Revision . .      | . . . . . . . . . .                                                                                    |       |
+| 1 Order Codes | 1 Order Codes | 1 Order Codes | 3 |
+| - | - | - | - |
+| 2 | Technical Speci/uniFB01cations 2.1 | Technical Speci/uniFB01cations 2.1 | 4 4 |
+|  |  | Mechanical and Electrical Parameters . . . . . . . . . |  |
+|  | 2.2 2.3 | Signals and Connection . Wave Form . . . . . . . . | 5 6 |
+|  |  | . . . . . . . . . |  |
+|  | 2.4 | Mechanical Drawings . . . . . . . . . . . Motor Assembly . . . | 6 |
+|  | 2.5 | . . . . . . . . . . . | 7 |
+| 3 | Figures Index | Figures Index | 8 |
+| 4 | Tables Index | Tables Index | 9 |
+| 5 | Supplemental Directives 5.1 | Supplemental Directives 5.1 | 10 10 |
+|  |  | Producer Information . . . . . . . . . . Copyright . . . . . . . |  |
+|  | 5.2 |  | 10 |
+|  | 5.3 5.4 | . . . . . . . . . . . Trademark Designations and Symbols . Target User . . . . . . . . . . . . . . . . | 10 |
+|  |  | Disclaimer: | 10 10 |
+|  | 5.5 5.6 | Life Support Systems . . . . Disclaimer: Intended Use . . . . |  |
+|  | 5.7 | . . . . Documents & Tools . . . . . . | 10 11 |
+|  | Collateral Revision History | Collateral Revision History |  |
+| 6 | 6.1 | . . . . . . . . . . | 12 |
+|  | Hardware Revision | Hardware Revision | 12 12 |
+|  | . . 6.2 Document Revision . . | . . . . . . . . . . |  |
 
 <!-- image -->
 
@@ -61,9 +61,9 @@ TMCS-20 is a low-cost and small-size optical incremental encoder for use with st
 
 Order Code
 
-| TMCS-20-4-8k-AT-01   | TMCS-20-4-8192-AT-01   | Encoder Module 20mmm diameter, Resolution of 512lpr (32.768cpr), ABN, 4mm shaft diameter, TTL     | 20mm x 20mm x 13mm   |
-|----------------------|------------------------|---------------------------------------------------------------------------------------------------|----------------------|
-| TMCS-20-8k-KIT       | TMCS-20-KIT            | TRINAMIC TMCS-20- 8k-AT-01 encoder kit including encoder hous- ing, cable loom and assembly tools | 100mm x 150mm x 30mm |
+| TMCS-20-4-8k-AT-01 | TMCS-20-4-8192-AT-01 | Encoder Module 20mmm diameter, Resolution of 512lpr (32.768cpr), ABN, 4mm shaft diameter, TTL | 20mm x 20mm x 13mm |
+| - | - | - | - |
+| TMCS-20-8k-KIT | TMCS-20-KIT | TRINAMIC TMCS-20- 8k-AT-01 encoder kit including encoder hous- ing, cable loom and assembly tools | 100mm x 150mm x 30mm |
 
 Description
 
@@ -95,37 +95,37 @@ Max
 
 Unit
 
-| Supply voltage       | 4.5   | 5      | 5.5   | V                                    |
-|----------------------|-------|--------|-------|--------------------------------------|
-| Supply current       |       |        | 90    | mA                                   |
-| Rise/fall time       |       |        | 10    | ns                                   |
-| Frequency            |       |        | 1500  | kHz                                  |
-| Output Voltage "'H"' | 2.4   |        |       | V                                    |
-| Input Voltage "'L"'  |       |        | 0.4   | V                                    |
-| Max. output current  |       |        | 5     | mA                                   |
-| Resolution lpr       |       | 512    |       | lpr (lines per rotation)             |
-| Resolution cpr       |       | 32.768 |       | increments (increments per rotation) |
+| Supply voltage | 4.5 | 5 | 5.5 | V |
+| - | - | - | - | - |
+| Supply current |  |  | 90 | mA |
+| Rise/fall time |  |  | 10 | ns |
+| Frequency |  |  | 1500 | kHz |
+| Output Voltage "'H"' | 2.4 |  |  | V |
+| Input Voltage "'L"' |  |  | 0.4 | V |
+| Max. output current |  |  | 5 | mA |
+| Resolution lpr |  | 512 |  | lpr (lines per rotation) |
+| Resolution cpr |  | 32.768 |  | increments (increments per rotation) |
 
 Table 2: Electrical Characteristics
 
 Table 3: Mechanical Speci/uniFB01cations
 
-| Hollow Diameter (Symbol D in Drawings)   | 4   |      | mm   |
-|------------------------------------------|-----|------|------|
-| Shaft Loading Axial                      |     | 25   | N    |
-| Shaft Loading Radial                     |     | 40   | N    |
-| Max. RPM                                 |     | 6000 | rpm  |
-| Net weight                               | 30  |      | g    |
+| Hollow Diameter (Symbol D in Drawings) | 4 |  | mm |
+| - | - | - | - |
+| Shaft Loading Axial |  | 25 | N |
+| Shaft Loading Radial |  | 40 | N |
+| Max. RPM |  | 6000 | rpm |
+| Net weight | 30 |  | g |
 
 Table 4: Environmental Speci/uniFB01cations
 
-| Operating Temperature   | -20 - +85°C                |
-|-------------------------|----------------------------|
-| Storage Temperature     | -20 - +85°C                |
-| Operating Humidityl     | RH 85% max, non collecting |
-| Shock                   | 490 m/s 2 , 3Dx2 times     |
-| Vibration               | 1.2mm, 10-55kHz, 3Dx30min  |
-| Protection              | IP40                       |
+| Operating Temperature | -20 - +85°C |
+| - | - |
+| Storage Temperature | -20 - +85°C |
+| Operating Humidityl | RH 85% max, non collecting |
+| Shock | 490 m/s 2 , 3Dx2 times |
+| Vibration | 1.2mm, 10-55kHz, 3Dx30min |
+| Protection | IP40 |
 
 Min
 
@@ -149,16 +149,16 @@ Signal Name
 
 Table 5: Connector and cable pinning and signals
 
-|   1 | Red          | VCC    |
-|-----|--------------|--------|
-|   2 | Black        | GND    |
-|   3 | White        | A+     |
-|   4 | White/Black  | A-     |
-|   5 | Green        | B+     |
-|   6 | Green/Black  | B-     |
-|   7 | Yellow       | Z+     |
-|   8 | Yellow/Black | Z-     |
-|   9 | Blue         | Shield |
+| 1 | Red | VCC |
+| - | - | - |
+| 2 | Black | GND |
+| 3 | White | A+ |
+| 4 | White/Black | A- |
+| 5 | Green | B+ |
+| 6 | Green/Black | B- |
+| 7 | Yellow | Z+ |
+| 8 | Yellow/Black | Z- |
+| 9 | Blue | Shield |
 
 Connector type on the hub and for the encoder cable is:
 
@@ -196,9 +196,9 @@ Figure 4: Required dimensions for motor assembly (units = mm) / D = 4mm
 
 ## 3 Figures Index
 
-|    | driver outputs . . . . . . . . . 5   | cut view (units = mm) . . . . . . . . . .                       |
-|----|--------------------------------------|-----------------------------------------------------------------|
-|  2 | Example wave form for CCW rotation 6 | Required dimensions for motor as- sembly (units=mm)/D=4mm . . . |
+|  | driver outputs . . . . . . . . . 5 | cut view (units = mm) . . . . . . . . . . |
+| - | - | - |
+| 2 | Example wave form for CCW rotation 6 | Required dimensions for motor as- sembly (units=mm)/D=4mm . . . |
 
 - 3 Bottom view, top view, side view, and cut view (units = mm) . . . . . . . . . .
 
@@ -210,11 +210,11 @@ Figure 4: Required dimensions for motor assembly (units = mm) / D = 4mm
 
 ## 4 Tables Index
 
-| 2   | Electrical . .                                  | 4 5                                                                                 |
-|-----|-------------------------------------------------|-------------------------------------------------------------------------------------|
-|     | Characteristics                                 | 4 nals . . . . . . . . . . . . . . . . . . . . 12                                   |
-| 3   | . Mechanical Speci/uniFB01cations Environmental | 6 Hardware Revision . . . . . . . . . . . 7 Document Revision . . . . . . . . . . . |
-| 4   | . . Speci/uniFB01cations                        | 4 12                                                                                |
+| 2 | Electrical . . | 4 5 |
+| - | - | - |
+|  | Characteristics | 4 nals . . . . . . . . . . . . . . . . . . . . 12 |
+| 3 | . Mechanical Speci/uniFB01cations Environmental | 6 Hardware Revision . . . . . . . . . . . 7 Document Revision . . . . . . . . . . . |
+| 4 | . . Speci/uniFB01cations | 4 12 |
 
 Connector and cable pinning and sig-
 
@@ -324,23 +324,23 @@ Date
 
 Author
 
-|   1.00 | 22.02.2017   | SK   | Initial release.                                                                                                   |
-|--------|--------------|------|--------------------------------------------------------------------------------------------------------------------|
-|   1.1  | 11.09.2017   | SK   | Electrical ratings updated.                                                                                        |
-|   1.2  | 06.11.2017   | SK   | Added connector speci/uniFB01cation.                                                                               |
-|   1.21 | 21.12.2017   | OK   | Resolution entries clari/uniFB01ed.                                                                                |
-|   1.22 | 27.08.2018   | SK   | Information on required shaft diameter D added.                                                                    |
-|   1.23 | 29.11.2018   | SK   | Waveform image description updated.                                                                                |
-|   1.3  | 01.07.2019   | SK   | Removed Start Torque Parameter since it is not needed/de/uniFB01ned for simply encoder kit without bearing inside. |
-|   1.4  | 10.08.2020   | SK   | Corrected the lpr value.                                                                                           |
-|   1.5  | 16.04.2021   | SK   | Order codes updated.                                                                                               |
+| 1.00 | 22.02.2017 | SK | Initial release. |
+| - | - | - | - |
+| 1.1 | 11.09.2017 | SK | Electrical ratings updated. |
+| 1.2 | 06.11.2017 | SK | Added connector speci/uniFB01cation. |
+| 1.21 | 21.12.2017 | OK | Resolution entries clari/uniFB01ed. |
+| 1.22 | 27.08.2018 | SK | Information on required shaft diameter D added. |
+| 1.23 | 29.11.2018 | SK | Waveform image description updated. |
+| 1.3 | 01.07.2019 | SK | Removed Start Torque Parameter since it is not needed/de/uniFB01ned for simply encoder kit without bearing inside. |
+| 1.4 | 10.08.2020 | SK | Corrected the lpr value. |
+| 1.5 | 16.04.2021 | SK | Order codes updated. |
 
 Description
 
 Table 6: Hardware Revision
 
-| 1.00   | 01.03.2017   | TMC   | Initial release   |
-|--------|--------------|-------|-------------------|
+| 1.00 | 01.03.2017 | TMC | Initial release |
+| - | - | - | - |
 
 Description
 

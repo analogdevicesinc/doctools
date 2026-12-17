@@ -27,38 +27,38 @@ The TMCC160 is a ready to use PMSM/ BLDC motor controller in a miniaturized 12x1
 
 ## 1 Table of Contents
 
-| TMCC160 DATASHEET .........................................1         | TMCC160 DATASHEET .........................................1         | TMCC160 DATASHEET .........................................1         |
-|----------------------------------------------------------------------|----------------------------------------------------------------------|----------------------------------------------------------------------|
+| TMCC160 DATASHEET .........................................1 | TMCC160 DATASHEET .........................................1 | TMCC160 DATASHEET .........................................1 |
+| - | - | - |
 | Applications.......................................................1 | Applications.......................................................1 | Applications.......................................................1 |
-| Features & Benefits..........................................1       | Features & Benefits..........................................1       | Features & Benefits..........................................1       |
+| Features & Benefits..........................................1 | Features & Benefits..........................................1 | Features & Benefits..........................................1 |
 | Description........................................................1 | Description........................................................1 | Description........................................................1 |
-| Block Diagram...................................................1    | Block Diagram...................................................1    | Block Diagram...................................................1    |
-| Table of Contents .........................................2         | Table of Contents .........................................2         | Table of Contents .........................................2         |
-| Pin Assignments ...........................................1         | Pin Assignments ...........................................1         | Pin Assignments ...........................................1         |
-| 2.1                                                                  | Package Pin Numbering.......................1                        | Package Pin Numbering.......................1                        |
-| 2.2                                                                  | Package Pin Description.......................2                      | Package Pin Description.......................2                      |
-| 2.3                                                                  | Wide Range of Control Algorithms .....3                              | Wide Range of Control Algorithms .....3                              |
-| System Overview ..........................................5          | System Overview ..........................................5          | System Overview ..........................................5          |
-| 3.1                                                                  | Block Diagram .......................................5               | Block Diagram .......................................5               |
-| 3.2                                                                  | System Architecture .............................5                   | System Architecture .............................5                   |
-| 3.3                                                                  | Hall-Sensor Configuration ...................6                       | Hall-Sensor Configuration ...................6                       |
-| 3.4                                                                  | Encoder Configuration .........................7                     | Encoder Configuration .........................7                     |
-| External Components..................................8               | External Components..................................8               | External Components..................................8               |
-| 4.1                                                                  | Gate Driver Charge Pump (TMC6130)                                    | 8                                                                    |
-| 4.2                                                                  | DC/DC Converter (3.3V)......................10                       | DC/DC Converter (3.3V)......................10                       |
-| 4.3                                                                  | CORTEX M4 Crystal .............................12                    | CORTEX M4 Crystal .............................12                    |
-| 4.4                                                                  | Supply Filter .........................................12            | Supply Filter .........................................12            |
-| 4.5                                                                  | Power MOSFET Bridge........................15                        | Power MOSFET Bridge........................15                        |
-| 4.5.1                                                                | 4.5.1                                                                | Direct Coil Current Measurement15                                    |
-| 4.5.2                                                                | 4.5.2                                                                | RecommendedSchematic for Direct                                      |
-| Coil Measurement......................................15             | Coil Measurement......................................15             | Coil Measurement......................................15             |
-| 4.5.3                                                                | 4.5.3                                                                | Sense Resistor Selection...............16                            |
-| 4.5.4                                                                | 4.5.4                                                                | Calculating Power Losses .............17                             |
-| 4.5.5                                                                | 4.5.5                                                                | Current Amplifier...........................17                       |
-| 4.5.6                                                                | 4.5.6                                                                | Single Shunt Measurement..........17                                 |
-| 4.5.7                                                                | 4.5.7                                                                | Sense Resistor Selection...............18                            |
-| 4.5.8                                                                | 4.5.8                                                                | Dead Time Logic.............................18                       |
-| 4.5.9                                                                | 4.5.9                                                                | Power MOSFET Selection..............18                               |
+| Block Diagram...................................................1 | Block Diagram...................................................1 | Block Diagram...................................................1 |
+| Table of Contents .........................................2 | Table of Contents .........................................2 | Table of Contents .........................................2 |
+| Pin Assignments ...........................................1 | Pin Assignments ...........................................1 | Pin Assignments ...........................................1 |
+| 2.1 | Package Pin Numbering.......................1 | Package Pin Numbering.......................1 |
+| 2.2 | Package Pin Description.......................2 | Package Pin Description.......................2 |
+| 2.3 | Wide Range of Control Algorithms .....3 | Wide Range of Control Algorithms .....3 |
+| System Overview ..........................................5 | System Overview ..........................................5 | System Overview ..........................................5 |
+| 3.1 | Block Diagram .......................................5 | Block Diagram .......................................5 |
+| 3.2 | System Architecture .............................5 | System Architecture .............................5 |
+| 3.3 | Hall-Sensor Configuration ...................6 | Hall-Sensor Configuration ...................6 |
+| 3.4 | Encoder Configuration .........................7 | Encoder Configuration .........................7 |
+| External Components..................................8 | External Components..................................8 | External Components..................................8 |
+| 4.1 | Gate Driver Charge Pump (TMC6130) | 8 |
+| 4.2 | DC/DC Converter (3.3V)......................10 | DC/DC Converter (3.3V)......................10 |
+| 4.3 | CORTEX M4 Crystal .............................12 | CORTEX M4 Crystal .............................12 |
+| 4.4 | Supply Filter .........................................12 | Supply Filter .........................................12 |
+| 4.5 | Power MOSFET Bridge........................15 | Power MOSFET Bridge........................15 |
+| 4.5.1 | 4.5.1 | Direct Coil Current Measurement15 |
+| 4.5.2 | 4.5.2 | RecommendedSchematic for Direct |
+| Coil Measurement......................................15 | Coil Measurement......................................15 | Coil Measurement......................................15 |
+| 4.5.3 | 4.5.3 | Sense Resistor Selection...............16 |
+| 4.5.4 | 4.5.4 | Calculating Power Losses .............17 |
+| 4.5.5 | 4.5.5 | Current Amplifier...........................17 |
+| 4.5.6 | 4.5.6 | Single Shunt Measurement..........17 |
+| 4.5.7 | 4.5.7 | Sense Resistor Selection...............18 |
+| 4.5.8 | 4.5.8 | Dead Time Logic.............................18 |
+| 4.5.9 | 4.5.9 | Power MOSFET Selection..............18 |
 
 4.5.11
 
@@ -194,66 +194,66 @@ Figure 1 TMCC160 pin assignments / bottom view
 
 ## 2.2 Package Pin Description
 
-| Package Pin Description   | Package Pin Description   | Package Pin Description   | Package Pin Description                                                                                                                      |
-|---------------------------|---------------------------|---------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
-| Pad Number                | Type                      | Name                      | Function                                                                                                                                     |
-| 1                         | Out (D)                   | RS485_DIR                 | RS485 transceiver direction output.                                                                                                          |
-| 2                         | In (D)                    | CSN_SPI1                  | SPI1 chip select input (low active) (slave interface).                                                                                       |
-| 3                         | In (D)                    | SCLK_SPI1                 | SPI1 serial clock input (slave interface).                                                                                                   |
-| 4                         | In (D)                    | MOSI_SPI1                 | SPI1 serial input (slave interface).                                                                                                         |
-| 5                         | Out (D)                   | MISO_SPI1                 | SPI1 serial output (slave interface).                                                                                                        |
-| 6                         | In (A)                    | I_V                       | Analog current sense amplifier input for PMSM phase V.                                                                                       |
-| 7                         | In (A)                    | I_U                       | Analog current sense amplifier input for PMSM phase U.                                                                                       |
-| 8                         | In (A)                    | TEMP                      | Analog input for temperature measurement.                                                                                                    |
-| 9                         | In (A)                    | AIN                       | General purpose analog input.                                                                                                                |
-| 10                        | Out (D)                   | Brake                     | PWMoutput for brake chopper circuit.                                                                                                         |
-| 11                        | In (D)                    | REFL                      | Left reference switch input.                                                                                                                 |
-| 12                        | In (D)                    | REFR                      | Right reference switch input.                                                                                                                |
-| 13                        | Out                       | DA                        | 3.3V switch regulator diode anode.                                                                                                           |
-| 14                        | Out                       | SW                        | 3.3V switch regulator switch cathode.                                                                                                        |
-| 15                        | Out                       | LS1                       | Low side N-channel MOSFET gate output phase 1 (U).                                                                                           |
-| 16                        | In                        | BM1                       | MOSFET bridge output phase 1 (U).                                                                                                            |
-| 17                        | Out                       | HS1                       | High side N-channel MOSFET gate output phase 1 (U).                                                                                          |
-| 18                        | Out                       | HS3                       | High side N-channel MOSFET gate output phase 3 (W).                                                                                          |
-| 19                        | In                        | BM3                       | MOSFET bridge output phase 3 (W).                                                                                                            |
-| 20                        | Out                       | LS3                       | Low side N-channel MOSFET gate output phase 3 (W).                                                                                           |
-| 21                        | Out                       | VCP_REG                   | Gate driver linear regulator output. Connect 4.7µF capacitor.                                                                                |
-| 22                        | In                        | VCP                       | Gate driver charge pump input.                                                                                                               |
-| 23                        | Out                       | VCP_SW                    | Gate driver charge pump output.                                                                                                              |
-| 24                        | In (D)                    | HALL_1                    | Hall sensor 1 input.                                                                                                                         |
-| 25                        | In (D)                    | HALL_2                    | Hall sensor 2 input.                                                                                                                         |
-| 26                        | In (D)                    | HALL_3                    | Hall sensor 3 input.                                                                                                                         |
-| 27                        | In (D)                    | ENC_N                     | Encoder N (index) input.                                                                                                                     |
-| 28                        | In (D)                    | ENC_B                     | Encoder B input.                                                                                                                             |
-| 29                        | In (D)                    | ENC_A                     | Encoder A input.                                                                                                                             |
-| 30                        | Out (D)                   | MOSI_SPI0                 | SPI0 serial output (EEPROM master).                                                                                                          |
-| 31                        | In (D)                    | MISO_SPI0                 | SPI0 serial input (EEPROM master).                                                                                                           |
-| 32                        | Out (D)                   | SCLK_SPI0                 | SPI0 serial clock output (EEPROM master).                                                                                                    |
-| 33                        | Out (D)                   | CSN_SPI0                  | SPI0 chip select output (low active) (EEPROM master).                                                                                        |
-| 34                        | IO (D)                    | ENABLE                    | Motor driver enable (high active). ENABLE signal is also connected to the internal µC. Please connect ENABLE pin only to open drain outputs. |
-| 35                        | Out                       | XTAL                      | Crystal oscillator output.                                                                                                                   |
-| 36                        | In                        | EXTAL                     | Crystal oscillator input.                                                                                                                    |
-| 37                        | Out (D)                   | CAN_TXD                   | CAN interface output. Connect to CAN transceiver.                                                                                            |
+| Package Pin Description | Package Pin Description | Package Pin Description | Package Pin Description |
+| - | - | - | - |
+| Pad Number | Type | Name | Function |
+| 1 | Out (D) | RS485_DIR | RS485 transceiver direction output. |
+| 2 | In (D) | CSN_SPI1 | SPI1 chip select input (low active) (slave interface). |
+| 3 | In (D) | SCLK_SPI1 | SPI1 serial clock input (slave interface). |
+| 4 | In (D) | MOSI_SPI1 | SPI1 serial input (slave interface). |
+| 5 | Out (D) | MISO_SPI1 | SPI1 serial output (slave interface). |
+| 6 | In (A) | I_V | Analog current sense amplifier input for PMSM phase V. |
+| 7 | In (A) | I_U | Analog current sense amplifier input for PMSM phase U. |
+| 8 | In (A) | TEMP | Analog input for temperature measurement. |
+| 9 | In (A) | AIN | General purpose analog input. |
+| 10 | Out (D) | Brake | PWMoutput for brake chopper circuit. |
+| 11 | In (D) | REFL | Left reference switch input. |
+| 12 | In (D) | REFR | Right reference switch input. |
+| 13 | Out | DA | 3.3V switch regulator diode anode. |
+| 14 | Out | SW | 3.3V switch regulator switch cathode. |
+| 15 | Out | LS1 | Low side N-channel MOSFET gate output phase 1 (U). |
+| 16 | In | BM1 | MOSFET bridge output phase 1 (U). |
+| 17 | Out | HS1 | High side N-channel MOSFET gate output phase 1 (U). |
+| 18 | Out | HS3 | High side N-channel MOSFET gate output phase 3 (W). |
+| 19 | In | BM3 | MOSFET bridge output phase 3 (W). |
+| 20 | Out | LS3 | Low side N-channel MOSFET gate output phase 3 (W). |
+| 21 | Out | VCP_REG | Gate driver linear regulator output. Connect 4.7µF capacitor. |
+| 22 | In | VCP | Gate driver charge pump input. |
+| 23 | Out | VCP_SW | Gate driver charge pump output. |
+| 24 | In (D) | HALL_1 | Hall sensor 1 input. |
+| 25 | In (D) | HALL_2 | Hall sensor 2 input. |
+| 26 | In (D) | HALL_3 | Hall sensor 3 input. |
+| 27 | In (D) | ENC_N | Encoder N (index) input. |
+| 28 | In (D) | ENC_B | Encoder B input. |
+| 29 | In (D) | ENC_A | Encoder A input. |
+| 30 | Out (D) | MOSI_SPI0 | SPI0 serial output (EEPROM master). |
+| 31 | In (D) | MISO_SPI0 | SPI0 serial input (EEPROM master). |
+| 32 | Out (D) | SCLK_SPI0 | SPI0 serial clock output (EEPROM master). |
+| 33 | Out (D) | CSN_SPI0 | SPI0 chip select output (low active) (EEPROM master). |
+| 34 | IO (D) | ENABLE | Motor driver enable (high active). ENABLE signal is also connected to the internal µC. Please connect ENABLE pin only to open drain outputs. |
+| 35 | Out | XTAL | Crystal oscillator output. |
+| 36 | In | EXTAL | Crystal oscillator input. |
+| 37 | Out (D) | CAN_TXD | CAN interface output. Connect to CAN transceiver. |
 
 Table Key: (D): digital IO ,
 
-| Package Pin Description   | Package Pin Description   | Package Pin Description   | Package Pin Description                                    |
-|---------------------------|---------------------------|---------------------------|------------------------------------------------------------|
-| Pad Number                | Type                      | Name                      | Function                                                   |
-| 38                        | In (D)                    | CAN_RXD                   | CAN interface input. Connect to CAN transceiver.           |
-| 39                        | Out (D)                   | TXD                       | UART output. Connect to RS232/RS485 transceiver.           |
-| 40                        | In (D)                    | RXD                       | UART input. Connect to RS232/RS485 transceiver.            |
-| 41                        | In (D)                    | SWDCLK                    | Please do not connect.                                     |
-| 42                        | IO (D)                    | SWDIO                     | Please do not connect.                                     |
-| 43                        |                           | VM                        | Motor supply voltage.                                      |
-| 44                        | In                        | VCC                       | 3.3V digital supply voltage.                               |
-| 45                        |                           | GND                       | System ground connection.                                  |
-| 46                        |                           | GND                       | System ground connection.                                  |
-| 47                        | Out                       | LS2                       | Low side N-channel MOSFET gate output phase 2 (V).         |
-| 48                        | In                        | BM2                       | MOSFET bridge output phase 2 (V).                          |
-| 49                        | Out                       | HS2                       | High side N-channel MOSFET gate output phase 2 (V).        |
-| 50                        | In (A)                    | RS+                       | Positive current sense input for single shunt measurement. |
-| 51                        | In (A)                    | RS-                       | Negative current sense input for single shunt measurement. |
+| Package Pin Description | Package Pin Description | Package Pin Description | Package Pin Description |
+| - | - | - | - |
+| Pad Number | Type | Name | Function |
+| 38 | In (D) | CAN_RXD | CAN interface input. Connect to CAN transceiver. |
+| 39 | Out (D) | TXD | UART output. Connect to RS232/RS485 transceiver. |
+| 40 | In (D) | RXD | UART input. Connect to RS232/RS485 transceiver. |
+| 41 | In (D) | SWDCLK | Please do not connect. |
+| 42 | IO (D) | SWDIO | Please do not connect. |
+| 43 |  | VM | Motor supply voltage. |
+| 44 | In | VCC | 3.3V digital supply voltage. |
+| 45 |  | GND | System ground connection. |
+| 46 |  | GND | System ground connection. |
+| 47 | Out | LS2 | Low side N-channel MOSFET gate output phase 2 (V). |
+| 48 | In | BM2 | MOSFET bridge output phase 2 (V). |
+| 49 | Out | HS2 | High side N-channel MOSFET gate output phase 2 (V). |
+| 50 | In (A) | RS+ | Positive current sense input for single shunt measurement. |
+| 51 | In (A) | RS- | Negative current sense input for single shunt measurement. |
 
 (A): analog IO
 
@@ -345,17 +345,17 @@ Figure 5: Charge Pump Example Schematic
 
 Table 1: Charge Pump Component List Example
 
-| Charge Pump Component List Example   | Charge Pump Component List Example   | Charge Pump Component List Example   | Charge Pump Component List Example   |
-|--------------------------------------|--------------------------------------|--------------------------------------|--------------------------------------|
-| COMPONENT                            | DESCRIPTION                          | VENDOR                               | ORDER CODE                           |
-| C1                                   | 2 X 4.7µF/35V ceramic capacitor      | Murata Electronics                   | GRM219R6YA475MA73D                   |
-|                                      |                                      | TDK                                  | C2012X7R1V475K125AC                  |
-| C2                                   | 33nF/50V ceramic capacitor           | Multicomp                            | MC0603B333J500CT                     |
-|                                      |                                      | AVX Corporation                      | 06035C333JAT2A                       |
-| C3                                   | 4.7µF/25V ceramic capacitor          | Kemet                                | C0805C475K3PACTU                     |
-|                                      |                                      | Murata Electronics                   | GRM21BR61E475KA12L                   |
-|                                      |                                      | TDK                                  | CGA4J1X7R1E475K125AC                 |
-| D1, D2                               | 60V/1A                               | Vishay                               | MSS1P6 (assembled on EVAL board)     |
+| Charge Pump Component List Example | Charge Pump Component List Example | Charge Pump Component List Example | Charge Pump Component List Example |
+| - | - | - | - |
+| COMPONENT | DESCRIPTION | VENDOR | ORDER CODE |
+| C1 | 2 X 4.7µF/35V ceramic capacitor | Murata Electronics | GRM219R6YA475MA73D |
+|  |  | TDK | C2012X7R1V475K125AC |
+| C2 | 33nF/50V ceramic capacitor | Multicomp | MC0603B333J500CT |
+|  |  | AVX Corporation | 06035C333JAT2A |
+| C3 | 4.7µF/25V ceramic capacitor | Kemet | C0805C475K3PACTU |
+|  |  | Murata Electronics | GRM21BR61E475KA12L |
+|  |  | TDK | CGA4J1X7R1E475K125AC |
+| D1, D2 | 60V/1A | Vishay | MSS1P6 (assembled on EVAL board) |
 
 © 2015 TRINAMIC Motion Control GmbH &amp; Co. KG, Hamburg, Germany
 
@@ -373,18 +373,18 @@ Figure 6: DC/DC Converter Example Schematic
 
 Table 2:DC/DC Component List Example
 
-| DC/DC Component List Example   | DC/DC Component List Example   | DC/DC Component List Example   | DC/DC Component List Example     |
-|--------------------------------|--------------------------------|--------------------------------|----------------------------------|
-| COMPONENT                      | DESCRIPTION                    | VENDOR                         | Series                           |
-| C1                             | 100nF/16V ceramic capacitor    |                                |                                  |
-| C2                             | 10µF/16V ceramic capacitor     |                                |                                  |
-| L1                             | 6.8µH/700mA                    | Murata Electronics             | LQH43C (assembled on EVAL board) |
-|                                |                                | Würth Elektronik               | WE-TPC, WE-PD2                   |
-|                                |                                | Toko                           | A916CY                           |
-| D1                             | 40V/500mA low capacitance      | Vishay                         | MSS1P6 (assembled on EVAL board) |
-|                                |                                | Diodes Inc.                    | SBR1U40LP                        |
-|                                |                                | ON Semi                        | MBRM140                          |
-|                                |                                | Diodes Inc.                    | DFLS140                          |
+| DC/DC Component List Example | DC/DC Component List Example | DC/DC Component List Example | DC/DC Component List Example |
+| - | - | - | - |
+| COMPONENT | DESCRIPTION | VENDOR | Series |
+| C1 | 100nF/16V ceramic capacitor |  |  |
+| C2 | 10µF/16V ceramic capacitor |  |  |
+| L1 | 6.8µH/700mA | Murata Electronics | LQH43C (assembled on EVAL board) |
+|  |  | Würth Elektronik | WE-TPC, WE-PD2 |
+|  |  | Toko | A916CY |
+| D1 | 40V/500mA low capacitance | Vishay | MSS1P6 (assembled on EVAL board) |
+|  |  | Diodes Inc. | SBR1U40LP |
+|  |  | ON Semi | MBRM140 |
+|  |  | Diodes Inc. | DFLS140 |
 
 © 2015 TRINAMIC Motion Control GmbH &amp; Co. KG, Hamburg, Germany
 
@@ -402,12 +402,12 @@ Figure 7: Crystal Example Schematic
 
 Table 3: Crystal Component List Example
 
-| Crystal Component List Example   | Crystal Component List Example   | Crystal Component List Example   | Crystal Component List Example   |
-|----------------------------------|----------------------------------|----------------------------------|----------------------------------|
-| COMPONENT                        | DESCRIPTION                      | VENDOR                           | Series                           |
-| C1                               | 15pF/50V ceramic capacitor       |                                  |                                  |
-| C2                               | 15pF/50V ceramic capacitor       |                                  |                                  |
-| Q1                               | 16MHz crystal                    | NDK                              | NX3225SA                         |
+| Crystal Component List Example | Crystal Component List Example | Crystal Component List Example | Crystal Component List Example |
+| - | - | - | - |
+| COMPONENT | DESCRIPTION | VENDOR | Series |
+| C1 | 15pF/50V ceramic capacitor |  |  |
+| C2 | 15pF/50V ceramic capacitor |  |  |
+| Q1 | 16MHz crystal | NDK | NX3225SA |
 
 ## 4.4 Supply Filter
 
@@ -433,15 +433,15 @@ Figure 8: Supply Filter Example Schematic
 
 Table 4: Supply Filter Component List Example
 
-| Supply Filter Component List Example   | Supply Filter Component List Example   | Supply Filter Component List Example   | Supply Filter Component List Example   |
-|----------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|
-| COMPONENT                              | DESCRIPTION                            | VENDOR                                 | Series                                 |
-| C1                                     | 100nF/16V ceramic capacitor            |                                        |                                        |
-| C2                                     | 10µF/16V ceramic capacitor             |                                        |                                        |
-| C3                                     | 4.7µF/35V ceramic capacitor            | Murata Electronics                     | GRM219R6YA475MA73D                     |
-|                                        |                                        | TDK                                    | C2012X7R1V475K125AC                    |
-| C4                                     | 4.7µF/35V ceramic capacitor            | Murata Electronics                     | GRM219R6YA475MA73D                     |
-|                                        |                                        | TDK                                    | C2012X7R1V475K125AC                    |
+| Supply Filter Component List Example | Supply Filter Component List Example | Supply Filter Component List Example | Supply Filter Component List Example |
+| - | - | - | - |
+| COMPONENT | DESCRIPTION | VENDOR | Series |
+| C1 | 100nF/16V ceramic capacitor |  |  |
+| C2 | 10µF/16V ceramic capacitor |  |  |
+| C3 | 4.7µF/35V ceramic capacitor | Murata Electronics | GRM219R6YA475MA73D |
+|  |  | TDK | C2012X7R1V475K125AC |
+| C4 | 4.7µF/35V ceramic capacitor | Murata Electronics | GRM219R6YA475MA73D |
+|  |  | TDK | C2012X7R1V475K125AC |
 
 © 2015 TRINAMIC Motion Control GmbH &amp; Co. KG, Hamburg, Germany
 
@@ -510,11 +510,11 @@ Formulae 2: Direct Coil Current Sense Resistor Losses
 
 ## 4.5.5 Current Amplifier
 
-| Current Amplifier   | Current Amplifier   | Current Amplifier   | Current Amplifier   |
-|---------------------|---------------------|---------------------|---------------------|
-| COMPONENT           | DESCRIPTION         | VENDOR              | Series              |
-|                     | AD8418              | ANALOG DEVICES      |                     |
-|                     | AD8206              | ANALOG DEVICES      |                     |
+| Current Amplifier | Current Amplifier | Current Amplifier | Current Amplifier |
+| - | - | - | - |
+| COMPONENT | DESCRIPTION | VENDOR | Series |
+|  | AD8418 | ANALOG DEVICES |  |
+|  | AD8206 | ANALOG DEVICES |  |
 
 ## 4.5.6 Single Shunt Measurement
 
@@ -593,12 +593,12 @@ The negative voltage oscillation roots from the recovery effect of the MOSFETs b
 
 Table 5: Gate Charge Resistor and Clamp Diode Recommendation
 
-| Gate Charge Resistors Table   | Gate Charge Resistors Table    | Gate Charge Resistors Table   |
-|-------------------------------|--------------------------------|-------------------------------|
-| GATE CHARGE:                  | MIN GATE SERIES RESISTOR [Ω] : | LOW SIDE CLAMP DIODE:         |
-| <50nC                         | 10R                            | optional                      |
-| 50..100nC                     | 4.7R                           | recommended                   |
-| >100nC                        | 2.2R                           | required                      |
+| Gate Charge Resistors Table | Gate Charge Resistors Table | Gate Charge Resistors Table |
+| - | - | - |
+| GATE CHARGE: | MIN GATE SERIES RESISTOR [Ω] : | LOW SIDE CLAMP DIODE: |
+| <50nC | 10R | optional |
+| 50..100nC | 4.7R | recommended |
+| >100nC | 2.2R | required |
 
 ## NOTE:
 
@@ -737,9 +737,9 @@ To store and execute TMCL programs a EEPROM is needed. Interconnection between T
 
 Figure 20: EEPROM Connection Schematic
 
-| COMPONENT   | DESCRIPTION   | VENDOR   | Series   |
-|-------------|---------------|----------|----------|
-|             | AT25128B-SSHL | Atmel    |          |
+| COMPONENT | DESCRIPTION | VENDOR | Series |
+| - | - | - | - |
+|  | AT25128B-SSHL | Atmel |  |
 
 IC1
 
@@ -787,11 +787,11 @@ Figure 22: Supply Voltage Monitoring (Activated Brake Chopper)
 
 Table 6: TMCC160 Absolute Maximum Ratings
 
-| Absolute Maximum Ratings   | Absolute Maximum Ratings   | Absolute Maximum Ratings   | Absolute Maximum Ratings   | Absolute Maximum Ratings   | Absolute Maximum Ratings   |
-|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|
-| Parameter                  | SYMBOL                     | MIN                        | TYP                        | MAX                        | U ni t                     |
-| Supply voltage, t<200ms    | VM                         | -0.3                       |                            | 35                         | V                          |
-| Logic supply voltage       | VCC                        | -0.3                       |                            | 3.8                        | V                          |
+| Absolute Maximum Ratings | Absolute Maximum Ratings | Absolute Maximum Ratings | Absolute Maximum Ratings | Absolute Maximum Ratings | Absolute Maximum Ratings |
+| - | - | - | - | - | - |
+| Parameter | SYMBOL | MIN | TYP | MAX | U ni t |
+| Supply voltage, t<200ms | VM | -0.3 |  | 35 | V |
+| Logic supply voltage | VCC | -0.3 |  | 3.8 | V |
 
 © 2015 TRINAMIC Motion Control GmbH &amp; Co. KG, Hamburg, Germany
 
@@ -803,48 +803,48 @@ The operational ratings show the intended - or the characteristic - ranges and s
 
 - → The maximum values must NOT be exceeded; under no circumstance.
 
-| Operational Ratings                                                                                                    | Operational Ratings   | Operational Ratings   | Operational Ratings                     | Operational Ratings   | Operational Ratings   |
-|------------------------------------------------------------------------------------------------------------------------|-----------------------|-----------------------|-----------------------------------------|-----------------------|-----------------------|
-| Parameter                                                                                                              | SYMBOL                | MIN                   | TYP                                     | MAX                   | Unit                  |
-| Supply voltage                                                                                                         | VM                    | 7V                    | 24                                      | 28                    | V                     |
-| Logic supply voltage                                                                                                   | VCC                   | 3.0                   | 3.3                                     | 3.6                   | V                     |
-| Logic                                                                                                                  |                       |                       |                                         |                       |                       |
-| Logic input voltage                                                                                                    | V I                   | -0.3                  |                                         | VCC+0.3               | V                     |
-| Logic input high                                                                                                       | V IH                  | 0.7*VCC               |                                         |                       | V                     |
-| Logic input low                                                                                                        | V IL                  |                       |                                         | 0.35*VCC              |                       |
-| Analog input voltage (pin: I_V, I_U, TEMP, AIN)                                                                        | V IA                  | -0.3                  |                                         | VCC+0.3               | V                     |
-| Gate Driver                                                                                                            |                       |                       |                                         |                       |                       |
-| Gate driver supply (internal generated)                                                                                | V CP_REG              | 10                    | 12                                      | 13                    | V                     |
-| Voltages on low side driver pins high (LSx)                                                                            | V OLSH                | 10                    | 12                                      | 13                    | V                     |
-| Voltages on low side driver pins low (LSx)                                                                             | V OLSL                | -0.3                  | 0                                       |                       | V                     |
-| Voltages on high side driver pins high (HSx)                                                                           | V OHSH                | VM+10                 | VM+12                                   | VM+13                 | V                     |
-| Voltages on high side driver pins low (HSx)                                                                            | V OHSL                |                       | VBM                                     |                       |                       |
-| Pull-up ON resistance high-side gate driver                                                                            | R ONHS                | 2.0                   | 4.0                                     | 9.2                   | Ω                     |
-| Pull-up ON resistance low-side gate driver                                                                             | R ONLS                | 2.4                   | 4.0                                     | 7.0                   | Ω                     |
-| Pull-down ON resistance high-side gate driver (excluding 2R2 BM resistor)                                              | R OFFHS               | 2.0                   | 5.0                                     | 9.2                   | Ω                     |
-| Pull-down ON resistance low-side gate driver                                                                           | R OFFLS               | 1.5                   | 4.0                                     | 5.7                   | Ω                     |
-| Turn ONgate driver peak current                                                                                        | I ONP                 |                       | -1                                      | -1.4                  | A                     |
-| Turn OFF gate driver peak current                                                                                      | I OFFP                |                       | 1                                       | 1.6                   | A                     |
-| Rise time (C=1nF, output 20% to 80%)                                                                                   | t r                   | 6                     | 7                                       | 15                    | ns                    |
-| Fall time (C=1nF, output 20% to 80%)                                                                                   | t f                   | 4                     | 7                                       | 15                    | ns                    |
-| Programmable dead time: DEAD_TIME [2:0]: [011] = 1.10µs default value. [000] [001] [010] [011] [100] [101] [110] [111] | t dead                | -25%                  | 0.00 0.51 0.80 1.10 1.67 2.30 3.40 6.90 | +25%                  | µs                    |
-| Gate Driver, continued                                                                                                 | V VDS_MON             |                       |                                         |                       | V                     |
-| Programmable drain-source voltage used for short to GND detection: VDSMON [2:0]: [111] = 2V default value.             |                       |                       |                                         |                       |                       |
+| Operational Ratings | Operational Ratings | Operational Ratings | Operational Ratings | Operational Ratings | Operational Ratings |
+| - | - | - | - | - | - |
+| Parameter | SYMBOL | MIN | TYP | MAX | Unit |
+| Supply voltage | VM | 7V | 24 | 28 | V |
+| Logic supply voltage | VCC | 3.0 | 3.3 | 3.6 | V |
+| Logic |  |  |  |  |  |
+| Logic input voltage | V I | -0.3 |  | VCC+0.3 | V |
+| Logic input high | V IH | 0.7*VCC |  |  | V |
+| Logic input low | V IL |  |  | 0.35*VCC |  |
+| Analog input voltage (pin: I_V, I_U, TEMP, AIN) | V IA | -0.3 |  | VCC+0.3 | V |
+| Gate Driver |  |  |  |  |  |
+| Gate driver supply (internal generated) | V CP_REG | 10 | 12 | 13 | V |
+| Voltages on low side driver pins high (LSx) | V OLSH | 10 | 12 | 13 | V |
+| Voltages on low side driver pins low (LSx) | V OLSL | -0.3 | 0 |  | V |
+| Voltages on high side driver pins high (HSx) | V OHSH | VM+10 | VM+12 | VM+13 | V |
+| Voltages on high side driver pins low (HSx) | V OHSL |  | VBM |  |  |
+| Pull-up ON resistance high-side gate driver | R ONHS | 2.0 | 4.0 | 9.2 | Ω |
+| Pull-up ON resistance low-side gate driver | R ONLS | 2.4 | 4.0 | 7.0 | Ω |
+| Pull-down ON resistance high-side gate driver (excluding 2R2 BM resistor) | R OFFHS | 2.0 | 5.0 | 9.2 | Ω |
+| Pull-down ON resistance low-side gate driver | R OFFLS | 1.5 | 4.0 | 5.7 | Ω |
+| Turn ONgate driver peak current | I ONP |  | -1 | -1.4 | A |
+| Turn OFF gate driver peak current | I OFFP |  | 1 | 1.6 | A |
+| Rise time (C=1nF, output 20% to 80%) | t r | 6 | 7 | 15 | ns |
+| Fall time (C=1nF, output 20% to 80%) | t f | 4 | 7 | 15 | ns |
+| Programmable dead time: DEAD_TIME [2:0]: [011] = 1.10µs default value. [000] [001] [010] [011] [100] [101] [110] [111] | t dead | -25% | 0.00 0.51 0.80 1.10 1.67 2.30 3.40 6.90 | +25% | µs |
+| Gate Driver, continued | V VDS_MON |  |  |  | V |
+| Programmable drain-source voltage used for short to GND detection: VDSMON [2:0]: [111] = 2V default value. |  |  |  |  |  |
 
 Table 7: Operational Ratings
 
-| Operational Ratings                                                                                                            | Operational Ratings   | Operational Ratings                | Operational Ratings                     | Operational Ratings                | Operational Ratings   |
-|--------------------------------------------------------------------------------------------------------------------------------|-----------------------|------------------------------------|-----------------------------------------|------------------------------------|-----------------------|
-| [000] [001] [010] [011] [100] [101] [110] [111]                                                                                |                       | 0.40 0.60 0.85 1.05 1.25 1.50 1.70 | dis. 0.50 0.75 1.00 1.25 1.50 1.75 2.00 | 0.60 0.90 1.15 1.45 1.75 2.00 2.30 |                       |
-| Programmable drain-source voltage monitor blanking time: VDS_BLANK_TIME [1:0]: [10] = 3,4µs default value. [00] [01] [10] [11] | T VDS_BL              | 0.60 1.28 2.55 5.10                | 0.80 1.70 3.40 6.80                     | 1.00 2.13 4.25 8.50                | µs                    |
-| 3.3V Switch Regulator                                                                                                          |                       |                                    |                                         |                                    |                       |
-| Switch regulator output voltage                                                                                                | U 3.3VOUT             | 3.14                               | 3.3                                     | 3.47                               | V                     |
-| 3.3V switch regulator output current                                                                                           | I 3.3VOUT             |                                    |                                         | 500                                | mA                    |
-| 3.3V switch regulator frequency                                                                                                | f                     | 1.8                                | 2.25                                    | 2.8                                | MHz                   |
-| Temperature                                                                                                                    |                       |                                    |                                         |                                    |                       |
-| Ambient temperature (limited by CPU Flash memory upper die junction temperature limit of 95°C)                                 | T J                   | -40                                |                                         | 85                                 | °C                    |
-| Storage temperature                                                                                                            | T STG                 | -40                                |                                         | 95                                 | °C                    |
-| ESD-Protection (Human body model, HBM)                                                                                         | V ESD                 |                                    |                                         | 2 (tbd)                            | kV                    |
+| Operational Ratings | Operational Ratings | Operational Ratings | Operational Ratings | Operational Ratings | Operational Ratings |
+| - | - | - | - | - | - |
+| [000] [001] [010] [011] [100] [101] [110] [111] |  | 0.40 0.60 0.85 1.05 1.25 1.50 1.70 | dis. 0.50 0.75 1.00 1.25 1.50 1.75 2.00 | 0.60 0.90 1.15 1.45 1.75 2.00 2.30 |  |
+| Programmable drain-source voltage monitor blanking time: VDS_BLANK_TIME [1:0]: [10] = 3,4µs default value. [00] [01] [10] [11] | T VDS_BL | 0.60 1.28 2.55 5.10 | 0.80 1.70 3.40 6.80 | 1.00 2.13 4.25 8.50 | µs |
+| 3.3V Switch Regulator |  |  |  |  |  |
+| Switch regulator output voltage | U 3.3VOUT | 3.14 | 3.3 | 3.47 | V |
+| 3.3V switch regulator output current | I 3.3VOUT |  |  | 500 | mA |
+| 3.3V switch regulator frequency | f | 1.8 | 2.25 | 2.8 | MHz |
+| Temperature |  |  |  |  |  |
+| Ambient temperature (limited by CPU Flash memory upper die junction temperature limit of 95°C) | T J | -40 |  | 85 | °C |
+| Storage temperature | T STG | -40 |  | 95 | °C |
+| ESD-Protection (Human body model, HBM) | V ESD |  |  | 2 (tbd) | kV |
 
 © 2015 TRINAMIC Motion Control GmbH &amp; Co. KG, Hamburg, Germany
 
@@ -866,44 +866,44 @@ Figure 23: TMCC160 LGA51 Package Drawing
 
 Table 8 Package Dimensions
 
-| TMCC160 Package Dimension   | TMCC160 Package Dimension   | TMCC160 Package Dimension   | TMCC160 Package Dimension   | TMCC160 Package Dimension   |
-|-----------------------------|-----------------------------|-----------------------------|-----------------------------|-----------------------------|
-| Attribute                   | SYMBOL                      | DIMENSION [mm]              | DIMENSION [mm]              | DIMENSION [mm]              |
-| Attribute                   | SYMBOL                      | MIN                         | TYP                         | MAX                         |
-| Total Thickness             | A                           | -                           | -                           | 1.4                         |
-| Body Size                   | D                           | 17                          | 17                          | 17                          |
-| Body Size                   | E                           | 12                          | 12                          | 12                          |
-| Lead Width                  | W                           | 0.38                        | 0.43                        | 0.48                        |
-| Lead Length                 | L                           | 0.38                        | 0.43                        | 0.48                        |
+| TMCC160 Package Dimension | TMCC160 Package Dimension | TMCC160 Package Dimension | TMCC160 Package Dimension | TMCC160 Package Dimension |
+| - | - | - | - | - |
+| Attribute | SYMBOL | DIMENSION [mm] | DIMENSION [mm] | DIMENSION [mm] |
+| Attribute | SYMBOL | MIN | TYP | MAX |
+| Total Thickness | A | - | - | 1.4 |
+| Body Size | D | 17 | 17 | 17 |
+| Body Size | E | 12 | 12 | 12 |
+| Lead Width | W | 0.38 | 0.43 | 0.48 |
+| Lead Length | L | 0.38 | 0.43 | 0.48 |
 
-| Lead Pitch                  | e   | 1    |
-|-----------------------------|-----|------|
-| Lead Count                  | n   | 51   |
-| Edge Ball Center to Center  | D1  | 16   |
-| Edge Ball Center to Center  | E1  | 5    |
-| Body Center to Contact Ball | SD  | -    |
-| Body Center to Contact Ball | SE  | 0.5  |
-| Package Edge Tolerance      | aaa | 0.1  |
-| Mold Flatness               | bbb | 0.2  |
-| Coplanarity                 | ddd | 0.08 |
+| Lead Pitch | e | 1 |
+| - | - | - |
+| Lead Count | n | 51 |
+| Edge Ball Center to Center | D1 | 16 |
+| Edge Ball Center to Center | E1 | 5 |
+| Body Center to Contact Ball | SD | - |
+| Body Center to Contact Ball | SE | 0.5 |
+| Package Edge Tolerance | aaa | 0.1 |
+| Mold Flatness | bbb | 0.2 |
+| Coplanarity | ddd | 0.08 |
 
 ## Package Code
 
 Table 9: Package Code
 
-| Package Code   | Package Code   | Package Code      | Package Code   |
-|----------------|----------------|-------------------|----------------|
-| Type           | Package        | Temperature range | Code & marking |
-| TMCC160-LC     | LGA-51 (RoHS)  | -40 °C …+8 5°C    | TMCC160-LC     |
+| Package Code | Package Code | Package Code | Package Code |
+| - | - | - | - |
+| Type | Package | Temperature range | Code & marking |
+| TMCC160-LC | LGA-51 (RoHS) | -40 °C …+8 5°C | TMCC160-LC |
 
 ## Marking Code
 
 Table 10 Marking Code
 
-| Marking Code   | Marking Code   | Marking Code      | Marking Code     |
-|----------------|----------------|-------------------|------------------|
-| Type           | Picture        | Date code         | Lot number       |
-| TMCC160-LC     |                | WW: week YY: year | LLLL: Lot number |
+| Marking Code | Marking Code | Marking Code | Marking Code |
+| - | - | - | - |
+| Type | Picture | Date code | Lot number |
+| TMCC160-LC |  | WW: week YY: year | LLLL: Lot number |
 
 ## 6.1.1 Soldering Profile
 
@@ -957,30 +957,30 @@ Failure to do so can result in defects, damages and decreased reliability.
 
 Table 11 Document revision
 
-|   Version | Date           | Author JM   | Description                                                                                                                                  |
-|-----------|----------------|-------------|----------------------------------------------------------------------------------------------------------------------------------------------|
-|      0.9  | 2015-APRIL- 09 | JM          | Initial version.                                                                                                                             |
-|      0.91 | 2015-APRIL- 10 | JM          | Add periphery sample schematics.                                                                                                             |
-|      0.92 | 2015-MAY-26    | JM          |                                                                                                                                              |
-|      0.93 | 2015-JULY-15   | JM          | Add brake chopper, revise gate driver parameters                                                                                             |
-|      0.94 | 2015-AUG-15    | JM          | Add chapter soldering profile Add chapter software revision Add chapter ESD Sensitive Device Add chapter Disclaimer Add chapter Package Code |
-|      0.95 | 2015-SEPT-03   | JM          | Add chapter Clamp Diode                                                                                                                      |
-|      0.96 | 2015-OCT-30    | JP          | Formatting and Short Specification                                                                                                           |
-|      1    | 2015-NOV-11    | BD, JM      | Final Edits                                                                                                                                  |
+| Version | Date | Author JM | Description |
+| - | - | - | - |
+| 0.9 | 2015-APRIL- 09 | JM | Initial version. |
+| 0.91 | 2015-APRIL- 10 | JM | Add periphery sample schematics. |
+| 0.92 | 2015-MAY-26 | JM |  |
+| 0.93 | 2015-JULY-15 | JM | Add brake chopper, revise gate driver parameters |
+| 0.94 | 2015-AUG-15 | JM | Add chapter soldering profile Add chapter software revision Add chapter ESD Sensitive Device Add chapter Disclaimer Add chapter Package Code |
+| 0.95 | 2015-SEPT-03 | JM | Add chapter Clamp Diode |
+| 0.96 | 2015-OCT-30 | JP | Formatting and Short Specification |
+| 1 | 2015-NOV-11 | BD, JM | Final Edits |
 
 ## 8.2 Hardware Revision
 
 Table 12 Hardware revision
 
-| Version         | Date       | Description           |
-|-----------------|------------|-----------------------|
+| Version | Date | Description |
+| - | - | - |
 | TMCC160-ES V1.0 | 2015-APRIL | Initial Prototype Lot |
 
 ## 8.3 Software Revision
 
 Table 13 Hardware revision
 
-| Version   | Date         | Description                     |
-|-----------|--------------|---------------------------------|
-| V2.07     | 2015-JUN-11  | Initial TMCC160 Firmware        |
-| V2.08     | 2015-SEPT-21 | Changes Brake Chopper Algorithm |
+| Version | Date | Description |
+| - | - | - |
+| V2.07 | 2015-JUN-11 | Initial TMCC160 Firmware |
+| V2.08 | 2015-SEPT-21 | Changes Brake Chopper Algorithm |

@@ -99,19 +99,19 @@ Evaluate: MAXM17625/MAXM17626 Modules in
 
 ## Table 1. EN Jumper Description (JU101, JU201)
 
-| SHUNT POSITION   | EN PIN            | OUTPUT   |
-|------------------|-------------------|----------|
-| 1-2*             | Connected to V IN | Enabled  |
-| 2-3              | Connected to GND  | Disabled |
+| SHUNT POSITION | EN PIN | OUTPUT |
+| - | - | - |
+| 1-2* | Connected to V IN | Enabled |
+| 2-3 | Connected to GND | Disabled |
 
 *Default Position
 
 ## Table 2. MODE Jumper Description (JU102, JU202)
 
-| SHUNT POSITION   | MODE PIN         | OUTPUT                                        |
-|------------------|------------------|-----------------------------------------------|
-| 1-2              | Connected to GND | Operates in PWM Mode in all load conditions   |
-| Not Installed*   | Unconnected      | Operates in PFM Mode in light load conditions |
+| SHUNT POSITION | MODE PIN | OUTPUT |
+| - | - | - |
+| 1-2 | Connected to GND | Operates in PWM Mode in all load conditions |
+| Not Installed* | Unconnected | Operates in PFM Mode in light load conditions |
 
 ## MAXM17625/MAXM17626 EV Kits Performance Report
 
@@ -165,31 +165,31 @@ Evaluate: MAXM17625/MAXM17626 Modules in
 
 ## MAXM17625 EV Kit Bill of Materials
 
-|   ITEM |   QTY | DESIGNATOR   | DESCRIPTION                                   | MANUFACTURER PART NUMBER   |
-|--------|-------|--------------|-----------------------------------------------|----------------------------|
-|      1 |     2 | C101, C106   | 0.1μF±10%, 10V, X7R, Ceramic Capacitor (0402) | TDK C1005X5R1A104K         |
-|      2 |     1 | C102         | 47μF±20%, 8V, Tantalum Capacitor (3528)       | Kemet T520B476M008ATE035   |
-|      3 |     1 | C103         | 2.2μF±10%, 10V, X7R, Ceramic Capacitor (0603) | Murata GRM188R71A225KE15   |
-|      4 |     1 | C104         | 22μF±10%, 6.3V, X7R, Ceramic Capacitor (0805) | Murata GRM21BZ70J226ME44   |
-|      5 |     1 | R101         | 100kΩ±1%, Resistor (0402)                     | Panasonic ERJ-2RKF1003     |
-|      6 |     1 | R102         | 33.2kΩ±1%, Resistor (0402)                    | Vishay CRCW04023322FK      |
-|      7 |     1 | R103         | 37.4kΩ±1%, Resistor (0402)                    | Vishay CRCW040237K4FK      |
-|      8 |     1 | U101         | MAXM17625 10pin u-SLIC Power Module           | Maxim MAXM17625AMB+        |
-|      9 |     1 | C105         | Package Outline 0805 Capacitor                | OPEN                       |
+| ITEM | QTY | DESIGNATOR | DESCRIPTION | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | 2 | C101, C106 | 0.1μF±10%, 10V, X7R, Ceramic Capacitor (0402) | TDK C1005X5R1A104K |
+| 2 | 1 | C102 | 47μF±20%, 8V, Tantalum Capacitor (3528) | Kemet T520B476M008ATE035 |
+| 3 | 1 | C103 | 2.2μF±10%, 10V, X7R, Ceramic Capacitor (0603) | Murata GRM188R71A225KE15 |
+| 4 | 1 | C104 | 22μF±10%, 6.3V, X7R, Ceramic Capacitor (0805) | Murata GRM21BZ70J226ME44 |
+| 5 | 1 | R101 | 100kΩ±1%, Resistor (0402) | Panasonic ERJ-2RKF1003 |
+| 6 | 1 | R102 | 33.2kΩ±1%, Resistor (0402) | Vishay CRCW04023322FK |
+| 7 | 1 | R103 | 37.4kΩ±1%, Resistor (0402) | Vishay CRCW040237K4FK |
+| 8 | 1 | U101 | MAXM17625 10pin u-SLIC Power Module | Maxim MAXM17625AMB+ |
+| 9 | 1 | C105 | Package Outline 0805 Capacitor | OPEN |
 
 ## MAXM17626 EV Kit Bill of Materials
 
-|   ITEM |   QTY | DESIGNATOR   | DESCRIPTION                                   | MANUFACTURER PART NUMBER   |
-|--------|-------|--------------|-----------------------------------------------|----------------------------|
-|      1 |     2 | C201, C206   | 0.1μF±10%, 10V, X7R, Ceramic Capacitor (0402) | TDK C1005X5R1A104K         |
-|      2 |     1 | C202         | 47μF±20%, 8V, Tantalum Capacitor (3528)       | Kemet T520B476M008ATE035   |
-|      3 |     1 | C203         | 2.2μF±10%, 10V, X7R, Ceramic Capacitor (0603) | Murata GRM188R71A225KE15   |
-|      4 |     1 | C204         | 10μF±10%, 10V, X7R, Ceramic Capacitor (0603)  | Murata GRM188Z71A106KA73   |
-|      5 |     1 | R201         | 100kΩ±1%, Resistor (0402)                     | Panasonic ERJ-2RKF1003     |
-|      6 |     1 | R202         | 118kΩ±1%, Resistor (0402)                     | Panasonic ERJ-2RKF1183     |
-|      7 |     1 | R203         | 37.4kΩ±1%, Resistor (0402)                    | Vishay CRCW040237K4FK      |
-|      8 |     1 | U201         | MAXM17626 10pin u-SLIC Power Module           | Maxim MAXM17626AMB+        |
-|      9 |     1 | C205         | Package Outline 0805 Capacitor                | OPEN                       |
+| ITEM | QTY | DESIGNATOR | DESCRIPTION | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | 2 | C201, C206 | 0.1μF±10%, 10V, X7R, Ceramic Capacitor (0402) | TDK C1005X5R1A104K |
+| 2 | 1 | C202 | 47μF±20%, 8V, Tantalum Capacitor (3528) | Kemet T520B476M008ATE035 |
+| 3 | 1 | C203 | 2.2μF±10%, 10V, X7R, Ceramic Capacitor (0603) | Murata GRM188R71A225KE15 |
+| 4 | 1 | C204 | 10μF±10%, 10V, X7R, Ceramic Capacitor (0603) | Murata GRM188Z71A106KA73 |
+| 5 | 1 | R201 | 100kΩ±1%, Resistor (0402) | Panasonic ERJ-2RKF1003 |
+| 6 | 1 | R202 | 118kΩ±1%, Resistor (0402) | Panasonic ERJ-2RKF1183 |
+| 7 | 1 | R203 | 37.4kΩ±1%, Resistor (0402) | Vishay CRCW040237K4FK |
+| 8 | 1 | U201 | MAXM17626 10pin u-SLIC Power Module | Maxim MAXM17626AMB+ |
+| 9 | 1 | C205 | Package Outline 0805 Capacitor | OPEN |
 
 ## MAXM17625 EV Kit Schematic
 
@@ -239,20 +239,20 @@ MAXM17625/MAXM17626 EV Kits PCB Layout-Bottom Layer
 
 ## Ordering Information
 
-| PART NUMBER     | TYPE   |
-|-----------------|--------|
+| PART NUMBER | TYPE |
+| - | - |
 | MAXM17625EVKIT# | EV Kit |
 | MAXM17626EVKIT# | EV Kit |
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE           |
-|-----------------|-------------------|
-| Murata Americas | www.murata.com    |
-| Vishay          | www.vishay.com    |
-| Panasonic       | www.panasonic.com |
-| TDK Corp.       | www.tdk.com       |
-| Kemet           | www.kemet.com     |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
+| Vishay | www.vishay.com |
+| Panasonic | www.panasonic.com |
+| TDK Corp. | www.tdk.com |
+| Kemet | www.kemet.com |
 
 Evaluate: MAXM17625/MAXM17626 Modules in
 
@@ -262,9 +262,9 @@ MAXM17625/MAXM17626
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 04/21           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 04/21 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

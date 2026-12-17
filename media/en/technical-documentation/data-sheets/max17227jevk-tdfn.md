@@ -18,11 +18,11 @@ The MAX17227J TDFN evaluation kit (EV kit) evaluates the MAX17227J IC in a TDFN 
 
 ## MAX17227J TDFN EV Kit Files
 
-| FILE                         | DESCRIPTION             |
-|------------------------------|-------------------------|
-| MAX17227J TDFN EV BOM        | EV Kit Bill of Material |
-| MAX17227J TDFN EV PCB Layout | EV Kit PCB Layout       |
-| MAX17227J TDFN EV Schematic  | EV Kit Schematic        |
+| FILE | DESCRIPTION |
+| - | - |
+| MAX17227J TDFN EV BOM | EV Kit Bill of Material |
+| MAX17227J TDFN EV PCB Layout | EV Kit PCB Layout |
+| MAX17227J TDFN EV Schematic | EV Kit Schematic |
 
 Ordering Information appears at end of data sheet.
 
@@ -72,11 +72,11 @@ The MAX17227J TDFN EV kit provides a jumper JU1 to enable or disable the MAX1722
 
 ## Table 1. EN (JU1)
 
-| SHUNT POSITION   | DESCRIPTION                                                                                                                                          |
-|------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1-2*             | EN = IN (EV kit enabled)                                                                                                                             |
-| 2-3              | EN = GND (EV kit disabled)                                                                                                                           |
-| Not Installed    | EN is driven by an external TTL voltage source connected between the EN and GND test point • EN = High (EV kit enabled) • EN = Low (EV kit disabled) |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2* | EN = IN (EV kit enabled) |
+| 2-3 | EN = GND (EV kit disabled) |
+| Not Installed | EN is driven by an external TTL voltage source connected between the EN and GND test point • EN = High (EV kit enabled) • EN = Low (EV kit disabled) |
 
 ## Output Voltage Selection
 
@@ -84,25 +84,25 @@ The MAX17227J TDFN EV kit provides a jumper JU2 to select the output voltage of 
 
 ## Table 2. Output Voltage Selection (JU2)
 
-| SHUNT POSITION   | DESCRIPTION                                                                                                                                                        |
-|------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1-2              | OUT = 2.5V                                                                                                                                                         |
-| 1-3              | OUT = 3.0V                                                                                                                                                         |
-| 1-4              | OUT = 4.0V                                                                                                                                                         |
-| 1-5*             | OUT = 5.0V                                                                                                                                                         |
-| Not Installed    | Output voltage is configured by resistor R1. Refer to the MAX17227J IC Data Sheet RSEL Selection Table to select the resistor value for the desired output voltage |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2 | OUT = 2.5V |
+| 1-3 | OUT = 3.0V |
+| 1-4 | OUT = 4.0V |
+| 1-5* | OUT = 5.0V |
+| Not Installed | Output voltage is configured by resistor R1. Refer to the MAX17227J IC Data Sheet RSEL Selection Table to select the resistor value for the desired output voltage |
 
 ## Ordering Information
 
-| PART              | TYPE   |
-|-------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17227JEVK#TDFN | EV Kit |
 
 ## Component Supplier
 
-| SUPPLIER          | WEBSITE           |
-|-------------------|-------------------|
-| Murata/TOKO       | www.murata.com    |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata/TOKO | www.murata.com |
 | Wurth Electronics | www.we-online.com |
 
 Note: indicate that you are using the MAX17227J when contacting these component suppliers.
@@ -111,25 +111,25 @@ Evaluates: MAX17227J
 
 ## MAX17227J TDFN EV Kit Bill of Materials
 
-|   ITEM | REF_DES             |   QTY | MFG PART #                                                    | MANUFACTURER                            | DESCRIPTION                                                                                                        |
-|--------|---------------------|-------|---------------------------------------------------------------|-----------------------------------------|--------------------------------------------------------------------------------------------------------------------|
-|      1 | C1, C2*             |     2 | GRM188Z71A106KA73 GRM21BR71A106KA73L                          | MURATA MURATA                           | CAP; SMT (0603); 10UF; 10%; 10V; X7R; CERAMIC; CAP; SMT (0805); 10UF; 10%; 10V; X7R; CERAMIC;                      |
-|      2 | EN, RSEL            |     2 | 5002                                                          | KEYSTONE                                | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER;              |
-|      3 | GND, GND2, IN, OUT1 |     4 | 108-0740-001                                                  | EMERSON NETWORK POWER                   | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN                                                           |
-|      4 | GND3, GND4          |     2 | 5001                                                          | KEYSTONE                                | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-|      5 | JU1                 |     1 | PEC03SAAN                                                     | SULLINS                                 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                          |
-|      6 | JU2                 |     1 | PBC05SAAN                                                     | SULLINS ELECTRONICS CORP.               | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 5PINS; -65 DEGC TO +125 DEGC                                   |
-|      7 | L1                  |     1 | 74479276222                                                   | WURTH ELECTRONICS INC.                  | INDUCTOR; SMT (0806); MOLDED CHIP; 2.2UH; 30%; 1.40A                                                               |
-|      8 | LX, OUT             |     2 | 131-4353-00                                                   | TEKTRONICS                              | CONNECTOR; WIREMOUNT; CIRCUIT BOARD TEST POINT MINIATURE PROBE; STRAIGHT; 4PINS;                                   |
-|      9 | R2                  |     1 | CRCW0603768KFK                                                | VISHAY DALE                             | RES; SMT (0603); 768K; 1%; +/- 100PPM/DEGC; 0.1000W                                                                |
-|     10 | R3                  |     1 | CRCW0603324KFK                                                | VISHAY DALE                             | RES; SMT (0603); 324K; 1%; +/- 100PPM/DEGC; 0.1000W                                                                |
-|     11 | R4                  |     1 | CRCW060356K2FK; ERJ-3EKF5622                                  | VISHAY; PANASONIC                       | RES; SMT (0603); 56.2K; 1%; +/- 100PPM/DEGC; 0.1000W                                                               |
-|     12 | R5                  |     1 | CRCW060310K0FK; ERJ-3EKF1002; AC0603FR-0710KL; RMCF0603FT10K0 | VISHAY DALE; PANASONIC; YAGEO           | RES; SMT (0603); 10K; 1%; +/- 100PPM/DEGC; 0.1000W                                                                 |
-|     13 | R6                  |     1 | ERJ-2GE0R00                                                   | PANASONIC                               | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W                                                                        |
-|     14 | SU1, SU2            |     2 | S1100-B;SX1100-B; STC02SYAN                                   | KYCON; KYCON; SULLINS ELECTRONICS CORP. | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED            |
-|     15 | U1                  |     1 | MAX17227JATA+                                                 | MAXIM                                   | IC; CONV; NANOPOWER BOOST CONVERTER WITH SHORT-CIRCUIT PROTECTION AND AUTOMATIC PASS-THROUGH MODE; TDFN8-EP        |
-|     16 | PCB                 |     1 | MAX17227JTDFN                                                 | MAXIM                                   | PCB:MAX17227JTDFN                                                                                                  |
-|     17 | C3                  |     0 | N/A                                                           | N/A                                     | CAPACITOR; SMT, 0402; OPEN; FORMFACTOR                                                                             |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | DESCRIPTION |
+| - | - | - | - | - | - |
+| 1 | C1, C2* | 2 | GRM188Z71A106KA73 GRM21BR71A106KA73L | MURATA MURATA | CAP; SMT (0603); 10UF; 10%; 10V; X7R; CERAMIC; CAP; SMT (0805); 10UF; 10%; 10V; X7R; CERAMIC; |
+| 2 | EN, RSEL | 2 | 5002 | KEYSTONE | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; |
+| 3 | GND, GND2, IN, OUT1 | 4 | 108-0740-001 | EMERSON NETWORK POWER | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN |
+| 4 | GND3, GND4 | 2 | 5001 | KEYSTONE | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 5 | JU1 | 1 | PEC03SAAN | SULLINS | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 6 | JU2 | 1 | PBC05SAAN | SULLINS ELECTRONICS CORP. | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 5PINS; -65 DEGC TO +125 DEGC |
+| 7 | L1 | 1 | 74479276222 | WURTH ELECTRONICS INC. | INDUCTOR; SMT (0806); MOLDED CHIP; 2.2UH; 30%; 1.40A |
+| 8 | LX, OUT | 2 | 131-4353-00 | TEKTRONICS | CONNECTOR; WIREMOUNT; CIRCUIT BOARD TEST POINT MINIATURE PROBE; STRAIGHT; 4PINS; |
+| 9 | R2 | 1 | CRCW0603768KFK | VISHAY DALE | RES; SMT (0603); 768K; 1%; +/- 100PPM/DEGC; 0.1000W |
+| 10 | R3 | 1 | CRCW0603324KFK | VISHAY DALE | RES; SMT (0603); 324K; 1%; +/- 100PPM/DEGC; 0.1000W |
+| 11 | R4 | 1 | CRCW060356K2FK; ERJ-3EKF5622 | VISHAY; PANASONIC | RES; SMT (0603); 56.2K; 1%; +/- 100PPM/DEGC; 0.1000W |
+| 12 | R5 | 1 | CRCW060310K0FK; ERJ-3EKF1002; AC0603FR-0710KL; RMCF0603FT10K0 | VISHAY DALE; PANASONIC; YAGEO | RES; SMT (0603); 10K; 1%; +/- 100PPM/DEGC; 0.1000W |
+| 13 | R6 | 1 | ERJ-2GE0R00 | PANASONIC | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W |
+| 14 | SU1, SU2 | 2 | S1100-B;SX1100-B; STC02SYAN | KYCON; KYCON; SULLINS ELECTRONICS CORP. | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| 15 | U1 | 1 | MAX17227JATA+ | MAXIM | IC; CONV; NANOPOWER BOOST CONVERTER WITH SHORT-CIRCUIT PROTECTION AND AUTOMATIC PASS-THROUGH MODE; TDFN8-EP |
+| 16 | PCB | 1 | MAX17227JTDFN | MAXIM | PCB:MAX17227JTDFN |
+| 17 | C3 | 0 | N/A | N/A | CAPACITOR; SMT, 0402; OPEN; FORMFACTOR |
 
 www.analog.com
 
@@ -137,9 +137,9 @@ Evaluates: MAX17227J
 
 Evaluates: MAX17227J
 
-| 18    | R1   |   0 | N/A   | N/A   | RESISTOR; SMT, 0402; OPEN; FORMFACTOR   |
-|-------|------|-----|-------|-------|-----------------------------------------|
-| Total |      |  24 |       |       |                                         |
+| 18 | R1 | 0 | N/A | N/A | RESISTOR; SMT, 0402; OPEN; FORMFACTOR |
+| - | - | - | - | - | - |
+| Total |  | 24 |  |  |  |
 
 ## MAX17227J TDFN EV Kit Schematic
 
@@ -167,9 +167,9 @@ MAX17227J TDFN EV Kit PCB Layout-Top
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/22            | Initial Release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/22 | Initial Release | - |
 
 <!-- image -->
 

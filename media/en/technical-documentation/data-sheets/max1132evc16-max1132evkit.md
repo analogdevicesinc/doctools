@@ -9,26 +9,26 @@ The MAX1132 evaluation system (EV system) is a complete, single-channel data-acq
 
 ## MAX1132EVKIT Parts List
 
-| REFERENCE     |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| C1, C2        |     2 | 10µF 10V B-size tantalum capacitors                          |
-| C3            |     1 | 2.2µF 10V X7R ceramic capacitor                              |
-| C4            |     1 | 0.22µF X 7R cer am i c cap aci tor ( 1206)                   |
-| C5, C6, C8    |     3 | 0.1µF X7R ceramic capacitors (1206)                          |
-| C7            |     1 | 1µF X7R ceramic capacitor (1206)                             |
-| FB1, FB2      |     2 | Ferrite beads                                                |
-| J1            |     1 | 2 x 20 right-angle socket SamTec SSW-120-02-S-D-RA           |
-| JU1, JU5      |     2 | 3-pin headers                                                |
-| JU2, JU3, JU4 |     2 | 2-pin headers                                                |
-| R1            |     1 | 100k Ω ±1% 1206 resistor                                     |
-| TB1, TB2      |     2 | 0.200in screw terminal blocks                                |
-| TP1           |     1 | 9-pin header                                                 |
-| U1            |     1 | MAX1132BCAP                                                  |
-| U2            |     1 | 74HC04 (14-pin SO) hex inverter                              |
-| -             |     1 | PCB: MAX1132EVKIT                                            |
-| -             |     1 | 3.5in software disk, MAX1132 EV kit                          |
-| -             |     1 | MAX1132 EV kit data sheet (includes 68HC16MODULE-DIP manual) |
-| -             |     1 | MAX1132 data sheet                                           |
+| REFERENCE | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 10µF 10V B-size tantalum capacitors |
+| C3 | 1 | 2.2µF 10V X7R ceramic capacitor |
+| C4 | 1 | 0.22µF X 7R cer am i c cap aci tor ( 1206) |
+| C5, C6, C8 | 3 | 0.1µF X7R ceramic capacitors (1206) |
+| C7 | 1 | 1µF X7R ceramic capacitor (1206) |
+| FB1, FB2 | 2 | Ferrite beads |
+| J1 | 1 | 2 x 20 right-angle socket SamTec SSW-120-02-S-D-RA |
+| JU1, JU5 | 2 | 3-pin headers |
+| JU2, JU3, JU4 | 2 | 2-pin headers |
+| R1 | 1 | 100k Ω ±1% 1206 resistor |
+| TB1, TB2 | 2 | 0.200in screw terminal blocks |
+| TP1 | 1 | 9-pin header |
+| U1 | 1 | MAX1132BCAP |
+| U2 | 1 | 74HC04 (14-pin SO) hex inverter |
+| - | 1 | PCB: MAX1132EVKIT |
+| - | 1 | 3.5in software disk, MAX1132 EV kit |
+| - | 1 | MAX1132 EV kit data sheet (includes 68HC16MODULE-DIP manual) |
+| - | 1 | MAX1132 data sheet |
 
 ## MAXIM
 
@@ -42,28 +42,28 @@ The MAX1132 evaluation system (EV system) is a complete, single-channel data-acq
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | INTERFACE        |
-|--------------|--------------|------------------|
-| MAX1132EVKIT | 0°C to +70°C | User supplied    |
+| PART | TEMP RANGE | INTERFACE |
+| - | - | - |
+| MAX1132EVKIT | 0°C to +70°C | User supplied |
 | MAX1132EVC16 | 0°C to +70°C | Windows software |
 
 Note: The MAX1132 EV kit software is included with the MAX1132 EV kit, but is designed for use with the complete EV system. The EV system includes the Maxim 68HC16MODULEDIP µC module, a USBTO232+ USB-to-COM port adapter board, and the EV kit. If the Windows software will not be used, the MAX1132 EV kit board can be purchased by itself, without the µC and adapter board.
 
 ## MAX1132EVC16 System Component List
 
-| PART             |   QTY | DESCRIPTION                   |
-|------------------|-------|-------------------------------|
-| MAX1132EVKIT     |     1 | MAX1132 EV kit                |
-| 68HC16MODULE-DIP |     1 | 68HC16 µC module              |
-| USBTO232+        |     1 | USB-to-COM port adapter board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1132EVKIT | 1 | MAX1132 EV kit |
+| 68HC16MODULE-DIP | 1 | 68HC16 µC module |
+| USBTO232+ | 1 | USB-to-COM port adapter board |
 
 ## List of Files in MAX1132 EV Kit
 
-| FILE        | DESCRIPTION                           |
-|-------------|---------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | INSTALL.EXE | Installs the EV kit files on computer |
-| MAX1132.EXE | Application program                   |
-| KIT1132.C16 | Software loaded into 68HC16 µC        |
+| MAX1132.EXE | Application program |
+| KIT1132.C16 | Software loaded into 68HC16 µC |
 
 Windows is a registered trademark of Microsoft Corp.
 
@@ -149,20 +149,20 @@ The evaluation software main window controls the active control word bits, seria
 
 Table 1. Jumper Functions
 
-| JUMPER   | POSITION   | FUNCTION                                                  |
-|----------|------------|-----------------------------------------------------------|
-| -        | 1-2        | Operate                                                   |
-| JU1      | Open       | SHDN is controlled by 68HC16 module                       |
-| -        | 2-3        | Shutdown                                                  |
-| JU2      | Closed     | Measure short circuit (zero volts)                        |
-| -        | Open       | Apply input signal at JU2                                 |
-| JU3      | Closed     | Illegal                                                   |
-| -        | Open*      | Enable internal reference, or apply an external reference |
-| JU4      | Closed     | Disable internal reference                                |
-| -        | Open*      | Enable internal reference                                 |
-| -        | 1          | User-programmable output pin P2                           |
-| JU5      | 2          | User-programmable output pin P1                           |
-| -        | 3          | User-programmable output pin P0                           |
+| JUMPER | POSITION | FUNCTION |
+| - | - | - |
+| - | 1-2 | Operate |
+| JU1 | Open | SHDN is controlled by 68HC16 module |
+| - | 2-3 | Shutdown |
+| JU2 | Closed | Measure short circuit (zero volts) |
+| - | Open | Apply input signal at JU2 |
+| JU3 | Closed | Illegal |
+| - | Open* | Enable internal reference, or apply an external reference |
+| JU4 | Closed | Disable internal reference |
+| - | Open* | Enable internal reference |
+| - | 1 | User-programmable output pin P2 |
+| JU5 | 2 | User-programmable output pin P1 |
+| - | 3 | User-programmable output pin P0 |
 
 <!-- image -->
 

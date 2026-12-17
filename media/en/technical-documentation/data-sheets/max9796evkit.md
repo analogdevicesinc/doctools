@@ -5,18 +5,18 @@ The MAX9796 evaluation kit (EV kit) is a fully assembled and tested printed-circ
 
 Windows Vista is a registered trademark of Microsoft Corp.
 
-| DESIGNATION                                        |   QTY | DESCRIPTION                                                        |
-|----------------------------------------------------|-------|--------------------------------------------------------------------|
-| C1-C6                                              |     6 | 100pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H101J    |
-| C7, C8, C12, C27, C28, C31, C36-C39, C41, C43, C48 |    13 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K   |
-| C9, C10, C42, C45, C47                             |     5 | 10µF ±10%, 10V X5R ceramic capacitors (0805) Murata GRM21BR61A106K |
-| C11                                                |     1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H103K   |
-| C13-C23, C44, C46                                  |    13 | 1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C105K     |
-| C24, C25                                           |     0 | Not installed, ceramic capacitors (0603)                           |
-| C26                                                |     1 | 0.47µF ± 10% 16V X7R ceramic capacitor (0603) TDK C1608X7R1C474K   |
-| C29, C30                                           |     2 | 0.033µF ±10% 50V X7R ceramic capacitors (0603) TDK C1608X7R1H333K  |
-| C32, C33                                           |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J     |
-| C34, C35                                           |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C6 | 6 | 100pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H101J |
+| C7, C8, C12, C27, C28, C31, C36-C39, C41, C43, C48 | 13 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K |
+| C9, C10, C42, C45, C47 | 5 | 10µF ±10%, 10V X5R ceramic capacitors (0805) Murata GRM21BR61A106K |
+| C11 | 1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H103K |
+| C13-C23, C44, C46 | 13 | 1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C105K |
+| C24, C25 | 0 | Not installed, ceramic capacitors (0603) |
+| C26 | 1 | 0.47µF ± 10% 16V X7R ceramic capacitor (0603) TDK C1608X7R1C474K |
+| C29, C30 | 2 | 0.033µF ±10% 50V X7R ceramic capacitors (0603) TDK C1608X7R1H333K |
+| C32, C33 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J |
+| C34, C35 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J |
 
 <!-- image -->
 
@@ -32,35 +32,35 @@ Windows Vista is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9796EVKIT+ | EV Kit |
 
 +Denotes lead-free and RoHS-compliant.
 
 ## Component List
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                                  |
-|------------------------|-------|------------------------------------------------------------------------------|
-| C40                    |     1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H332K             |
-| D1                     |     1 | Green LED (0603)                                                             |
-| FB1-FB6                |     6 | 50mA ferrite beads (0603) Murata BLM18HK102SN1                               |
-| FB7, FB8               |     0 | Not installed, ferrite beads-short (PCB trace) (0603)                        |
-| FB9, FB10              |     2 | 3A ferrite beads (1206) Fair-Rite 2512067007Y3                               |
-| HPJK                   |     1 | 3.5mm surface-mount stereo headphone jack                                    |
-| HPL, HPR, OUTL+, OUTL- |     0 | Not installed, test points                                                   |
-| J1 USB                 |     1 | USB series type B right-angle PC- mount receptacle                           |
-| JU1-JU5                |     5 | Single-row, 2-pin headers                                                    |
-| JU6                    |     1 | Single-row, 3-pin header                                                     |
-| L1, L2                 |     0 | Not installed, inductors                                                     |
-| R1, R2, R14            |     0 | Not installed, resistors (0603) R1 and R2 are open; R14 is short (PCB trace) |
-| R3, R4                 |     2 | 22 Ω ± 5% resistors (0603)                                                   |
-| R5, R6, R13            |     3 | 1.5k Ω ±5% resistors (0603)                                                  |
-| R7                     |     1 | 2.2k Ω ±5% resistor (0603)                                                   |
-| R8                     |     1 | 10k Ω ±5% resistor (0603)                                                    |
-| R9, R10                |     2 | 27 Ω ±5% resistors (0603)                                                    |
-| R11                    |     1 | 220 Ω ±5% resistor (0603)                                                    |
-| R12                    |     1 | 470 Ω ±5% resistor (0603)                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C40 | 1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H332K |
+| D1 | 1 | Green LED (0603) |
+| FB1-FB6 | 6 | 50mA ferrite beads (0603) Murata BLM18HK102SN1 |
+| FB7, FB8 | 0 | Not installed, ferrite beads-short (PCB trace) (0603) |
+| FB9, FB10 | 2 | 3A ferrite beads (1206) Fair-Rite 2512067007Y3 |
+| HPJK | 1 | 3.5mm surface-mount stereo headphone jack |
+| HPL, HPR, OUTL+, OUTL- | 0 | Not installed, test points |
+| J1 USB | 1 | USB series type B right-angle PC- mount receptacle |
+| JU1-JU5 | 5 | Single-row, 2-pin headers |
+| JU6 | 1 | Single-row, 3-pin header |
+| L1, L2 | 0 | Not installed, inductors |
+| R1, R2, R14 | 0 | Not installed, resistors (0603) R1 and R2 are open; R14 is short (PCB trace) |
+| R3, R4 | 2 | 22 Ω ± 5% resistors (0603) |
+| R5, R6, R13 | 3 | 1.5k Ω ±5% resistors (0603) |
+| R7 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R8 | 1 | 10k Ω ±5% resistor (0603) |
+| R9, R10 | 2 | 27 Ω ±5% resistors (0603) |
+| R11 | 1 | 220 Ω ±5% resistor (0603) |
+| R12 | 1 | 470 Ω ±5% resistor (0603) |
 
 1
 
@@ -70,42 +70,42 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component List (continued)
 
-| DESIGNATION                | QTY                        | DESCRIPTION                                                                                                                   |
-|----------------------------|----------------------------|-------------------------------------------------------------------------------------------------------------------------------|
-| U1                         | 1                          | 2.3W, high-power class D audio subsystem with DirectDrive headphone amplifiers (36-bump* UCSP™, 3mm x 3mm) Maxim MAX9796EBX+T |
-| U2                         | 1                          | 16-bit RISC microcontroller (68-pin QFN-EP**) Maxim MAXQ2000-RAX+                                                             |
-| U3                         | 1                          | 93C46 type (8-pin SOIC) 3-wire EEPROM                                                                                         |
-| U4                         | 1                          | UART-to-USB converter (32-pin TQFP, 7mm x 7mm) FTDI FT232BL                                                                   |
-| U5                         | 1                          | 3.3V, 120mA LDO regulator (5-pin SC70) Maxim MAX8511EXK33+T                                                                   |
-| U6                         | 1                          | 2.5V, 120mA LDO regulator (5-pin SC70) Maxim MAX8511EXK25+T                                                                   |
-| Y1                         | 1                          | 16MHz crystal                                                                                                                 |
-| Y2                         | 1                          | 6MHz crystal                                                                                                                  |
-| -                          | 6                          | Shunts (JU1-JU6)                                                                                                              |
-| -                          | 1                          | PCB: MAX9796 Evaluation Kit+                                                                                                  |
-| OPTIONAL FILTER COMPONENTS | OPTIONAL FILTER COMPONENTS | OPTIONAL FILTER COMPONENTS                                                                                                    |
-| C24, C25                   | 2                          | 1000pF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H102K                                                             |
-| FB7, FB8                   | 2                          | 2A ferrite beads (0603) TDK MPZ1608S221A                                                                                      |
-| L1, L2                     | 2                          | 33µH ± 20%, 1.4A inductors TOKO B1000AS-330M                                                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | 2.3W, high-power class D audio subsystem with DirectDrive headphone amplifiers (36-bump* UCSP™, 3mm x 3mm) Maxim MAX9796EBX+T |
+| U2 | 1 | 16-bit RISC microcontroller (68-pin QFN-EP**) Maxim MAXQ2000-RAX+ |
+| U3 | 1 | 93C46 type (8-pin SOIC) 3-wire EEPROM |
+| U4 | 1 | UART-to-USB converter (32-pin TQFP, 7mm x 7mm) FTDI FT232BL |
+| U5 | 1 | 3.3V, 120mA LDO regulator (5-pin SC70) Maxim MAX8511EXK33+T |
+| U6 | 1 | 2.5V, 120mA LDO regulator (5-pin SC70) Maxim MAX8511EXK25+T |
+| Y1 | 1 | 16MHz crystal |
+| Y2 | 1 | 6MHz crystal |
+| - | 6 | Shunts (JU1-JU6) |
+| - | 1 | PCB: MAX9796 Evaluation Kit+ |
+| OPTIONAL FILTER COMPONENTS | OPTIONAL FILTER COMPONENTS | OPTIONAL FILTER COMPONENTS |
+| C24, C25 | 2 | 1000pF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H102K |
+| FB7, FB8 | 2 | 2A ferrite beads (0603) TDK MPZ1608S221A |
+| L1, L2 | 2 | 33µH ± 20%, 1.4A inductors TOKO B1000AS-330M |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com        |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com |
-| TOKO America, Inc.    | 847-297-0070 | www.tokoam.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX9796 when contacting these component suppliers.
 
 ## MAX9796 EV Kit Files
 
-| FILE                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX9796.EXE         | Application program                        |
-| FTD2XX.INF          | USB device driver file                     |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX9796.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -129,13 +129,13 @@ Do not turn on the power supply until all connections are made:
 - 2) Install  the  MAX9796 evaluation software on your computer by running the INSTALL.EXE program. The program files are copied and icons are created in the Windows Start | Programs menu.
 - 3) Make sure the shunts of all jumpers on the MAX9796 EV kit are in the following default positions:
 
-| JU1:   | (Open)   | INA2 input active                          |
-|--------|----------|--------------------------------------------|
-| JU2:   | (Open)   | INB2 input active                          |
-| JU3:   | (Open)   | INC2 input active                          |
-| JU4:   | (1-2)    | SDA connected to on- board microcontroller |
-| JU5:   | (1-2)    | SCL connected to on-board microcontroller  |
-| JU6:   | (1-2)    | Normal operation                           |
+| JU1: | (Open) | INA2 input active |
+| - | - | - |
+| JU2: | (Open) | INB2 input active |
+| JU3: | (Open) | INC2 input active |
+| JU4: | (1-2) | SDA connected to on- board microcontroller |
+| JU5: | (1-2) | SCL connected to on-board microcontroller |
+| JU6: | (1-2) | Normal operation |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -221,14 +221,14 @@ The audio input terminals on the MAX9796 EV kit are flexible  and  can  be  conf
 
 Table 1. Input Signal Connection (Jumpers JU1, JU2, JU3)
 
-| JUMPER   | SHUNT POSITION   | IN_2 PCB PAD CONNECTION          | EV KIT FUNCTION                                                               |
-|----------|------------------|----------------------------------|-------------------------------------------------------------------------------|
-| JU1      | Installed        | INA2 PCB pad connected to ground | Connect a mono single-ended signal to INA1                                    |
-| JU1      | Not installed    | INA2 PCB pad unconnected         | Connect stereo single-ended signals or a differential signal to INA1 and INA2 |
-| JU2      | Installed        | INB2 PCB pad connected to ground | Connect a mono single-ended signal to INB1                                    |
-| JU2      | Not installed    | INB2 PCB pad unconnected         | Connect stereo single-ended signals or a differential signal to INB1 and INB2 |
-| JU3      | Installed        | INC2 PCB pad connected to ground | Connect a mono single-ended signal to INC1                                    |
-| JU3      | Not installed    | INC2 PCB pad unconnected         | Connect stereo single-ended signals or a differential signal to INC1 and INC2 |
+| JUMPER | SHUNT POSITION | IN_2 PCB PAD CONNECTION | EV KIT FUNCTION |
+| - | - | - | - |
+| JU1 | Installed | INA2 PCB pad connected to ground | Connect a mono single-ended signal to INA1 |
+| JU1 | Not installed | INA2 PCB pad unconnected | Connect stereo single-ended signals or a differential signal to INA1 and INA2 |
+| JU2 | Installed | INB2 PCB pad connected to ground | Connect a mono single-ended signal to INB1 |
+| JU2 | Not installed | INB2 PCB pad unconnected | Connect stereo single-ended signals or a differential signal to INB1 and INB2 |
+| JU3 | Installed | INC2 PCB pad connected to ground | Connect a mono single-ended signal to INC1 |
+| JU3 | Not installed | INC2 PCB pad unconnected | Connect stereo single-ended signals or a differential signal to INC1 and INC2 |
 
 ## Outputs
 
@@ -256,10 +256,10 @@ Jumper JU6 controls the hardware shutdown function of  the  MAX9796 EV kit. This
 
 Table 2. Hardware Shutdown (Jumper JU6)
 
-| SHUNT POSITION   | SHDN PIN                 | EV KIT FUNCTION   |
-|------------------|--------------------------|-------------------|
-| 1-2              | Connected to VDD         | Normal operation  |
-| 2-3              | Connected to FGND ground | Power-down mode   |
+| SHUNT POSITION | SHDN PIN | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | Connected to VDD | Normal operation |
+| 2-3 | Connected to FGND ground | Power-down mode |
 
 ## User-Supplied I 2 C Interface
 
@@ -267,10 +267,10 @@ To use the MAX9796 EV kit with a user-supplied I 2 C interface,  remove the shun
 
 ## Table 3. I 2 C Signal Connection (Jumpers JU4, JU5)
 
-| SHUNT POSITION   | EV KIT FUNCTION                                                    |
-|------------------|--------------------------------------------------------------------|
-| Installed        | I 2C communication controlled through USB and on-board circuitry   |
-| Not installed    | Connect user-supplied I 2C interface to SCL, SDA, and GND PCB pads |
+| SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| Installed | I 2C communication controlled through USB and on-board circuitry |
+| Not installed | Connect user-supplied I 2C interface to SCL, SDA, and GND PCB pads |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

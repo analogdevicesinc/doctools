@@ -5,17 +5,17 @@ The MAX6791 evaluation kit (EV kit) provides a proven PC board layout that facil
 
 This EV kit includes an on-board p-channel FET for reverse-battery protection, a button to allow testing of the regulator hold feature, and connections to both regulators, the windowed watchdog timer, and the µP reset line. Two LEDs indicate the status of both voltage regulators. Jumpers provide control over all major features of the MAX6791. The EV kit operates at temperatures ranging from -40°C to +105°C, although the MAX6791 itself can withstand temperatures up to +125°C.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| C1**          |     0 | Optional switch debounce capacitor                                |
-| C2**          |     0 | Optional OUT1 capacitor (1812)                                    |
-| C3, C8        |     2 | 10µF ±20%,16V X7R ceramic capacitors (1210) TDK C3225X7R1C106M    |
-| C4            |     1 | 1500pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H152K  |
-| C5            |     1 | 0.022µF ±10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1H223K |
-| C6            |     1 | 1µF ±20%, 100V X7R ceramic capacitor (1812) TDK C4532X7R2A105M    |
-| C7**          |     0 | Optional input capacitor (10µF, 100V) Vishay 222215369109         |
-| C9**          |     0 | Optional OUT2 capacitor (1812)                                    |
-| D1**          |     0 | Optional transient voltage suppressor Vishay SMBJ51A              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1** | 0 | Optional switch debounce capacitor |
+| C2** | 0 | Optional OUT1 capacitor (1812) |
+| C3, C8 | 2 | 10µF ±20%,16V X7R ceramic capacitors (1210) TDK C3225X7R1C106M |
+| C4 | 1 | 1500pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H152K |
+| C5 | 1 | 0.022µF ±10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1H223K |
+| C6 | 1 | 1µF ±20%, 100V X7R ceramic capacitor (1812) TDK C4532X7R2A105M |
+| C7** | 0 | Optional input capacitor (10µF, 100V) Vishay 222215369109 |
+| C9** | 0 | Optional OUT2 capacitor (1812) |
+| D1** | 0 | Optional transient voltage suppressor Vishay SMBJ51A |
 
 <!-- image -->
 
@@ -32,39 +32,39 @@ This EV kit includes an on-board p-channel FET for reverse-battery protection, a
 
 * EP = Exposed pad.
 
-| PART         | TEMP RANGE      | IC PACKAGE   |
-|--------------|-----------------|--------------|
-| MAX6791EVKIT | -40°C to +105°C | 20 TQFN-EP*  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX6791EVKIT | -40°C to +105°C | 20 TQFN-EP* |
 
 ## Component List
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                 |
-|------------------------|-------|-------------------------------------------------------------|
-| LED1, LED2             |     2 | Green LEDs (1206)                                           |
-| J1, J2, J4, J5, J8-J12 |     9 | 2-pin headers                                               |
-| J3, J6, J7             |     3 | 3-pin headers                                               |
-| Q1                     |     1 | p-channel FET IRF IRFR9110                                  |
-| R1, R6                 |     2 | 150 Ω ±1% resistors (0805)                                  |
-| R2                     |     1 | 39.2k Ω ±1% resistor (0805)                                 |
-| R3                     |     1 | 64.9k Ω ±1% resistor (0805)                                 |
-| R4                     |     1 | 76.8k Ω ±1% resistor (0805)                                 |
-| R5                     |     1 | 301k Ω ±1% resistor (0805)                                  |
-| R7, R8, R9             |     3 | 100k Ω ±1% resistors (0805)                                 |
-| R10                    |     1 | 475 Ω ±1% resistor (1206)                                   |
-| S1                     |     1 | Momentary tact switch, SPST                                 |
-| U1                     |     1 | MAX6791TPLD2+                                               |
-| -                      |    12 | Shunts, 2-position (see the Jumper Function Tables section) |
-| -                      |     1 | MAX6791 EV kit PC board                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| LED1, LED2 | 2 | Green LEDs (1206) |
+| J1, J2, J4, J5, J8-J12 | 9 | 2-pin headers |
+| J3, J6, J7 | 3 | 3-pin headers |
+| Q1 | 1 | p-channel FET IRF IRFR9110 |
+| R1, R6 | 2 | 150 Ω ±1% resistors (0805) |
+| R2 | 1 | 39.2k Ω ±1% resistor (0805) |
+| R3 | 1 | 64.9k Ω ±1% resistor (0805) |
+| R4 | 1 | 76.8k Ω ±1% resistor (0805) |
+| R5 | 1 | 301k Ω ±1% resistor (0805) |
+| R7, R8, R9 | 3 | 100k Ω ±1% resistors (0805) |
+| R10 | 1 | 475 Ω ±1% resistor (1206) |
+| S1 | 1 | Momentary tact switch, SPST |
+| U1 | 1 | MAX6791TPLD2+ |
+| - | 12 | Shunts, 2-position (see the Jumper Function Tables section) |
+| - | 1 | MAX6791 EV kit PC board |
 
 ** Optional; not installed.
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | FAX          | WEBSITE               |
-|-------------------------|--------------|--------------|-----------------------|
-| International Rectifier | 310-322-3331 | 310-322-3332 | www.irf.com           |
-| TDK                     | 847-390-4373 | 847-390-4428 | www.component.tdk.com |
-| Vishay                  | 402-563-6866 | 402-563-6296 | www.vishay.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| International Rectifier | 310-322-3331 | 310-322-3332 | www.irf.com |
+| TDK | 847-390-4373 | 847-390-4428 | www.component.tdk.com |
+| Vishay | 402-563-6866 | 402-563-6296 | www.vishay.com |
 
 Note:
 
@@ -153,39 +153,39 @@ where VTHRESH = 1.231V. Refer to the MAX6791MAX6796 data sheet for more informat
 
 Table 1. Jumper Function Table (J1-J5, J8-J12)
 
-| JUMPER   | POSITION   | FUNCTION                                                                              |
-|----------|------------|---------------------------------------------------------------------------------------|
-| J1       | Open       | OUT1 disabled                                                                         |
-| J1       | Closed*    | OUT1 enabled                                                                          |
-| J2       | Open       | OUT1 LED disabled (may also disable the watchdog timer-see text for more information) |
-| J2       | Closed*    | OUT1 LED enabled                                                                      |
-| J3       | 1-2        | OUT1 voltage set by R2 and R3 (3.3V)                                                  |
-| J3       | 2-3*       | OUT1 is 5.0V                                                                          |
-| J4       | Open       | Watchdog timeout set by C4 (233ms)                                                    |
-| J4       | Closed*    | Watchdog timeout is 400ms                                                             |
-| J5       | Open       | Reset timeout set by C5 (26.8ms)                                                      |
-| J5       | Closed*    | Reset timeout is 12.5ms                                                               |
-| J8       | Open       | PFI disabled                                                                          |
-| J8       | Closed*    | PFI threshold set at 6V                                                               |
-| J9       | Open       | RESET pullup resistor disconnected                                                    |
-| J9       | Closed*    | RESET pullup resistor connected                                                       |
-| J10      | Open       | PFO pullup resistor disconnected                                                      |
-| J10      | Closed*    | PFO pullup resistor connected                                                         |
-| J11      | Open       | OUT2 disabled                                                                         |
-| J11      | Closed*    | OUT2 enabled                                                                          |
-| J12      | Open       | OUT2 LED disabled                                                                     |
-| J12      | Closed*    | OUT2 LED enabled                                                                      |
+| JUMPER | POSITION | FUNCTION |
+| - | - | - |
+| J1 | Open | OUT1 disabled |
+| J1 | Closed* | OUT1 enabled |
+| J2 | Open | OUT1 LED disabled (may also disable the watchdog timer-see text for more information) |
+| J2 | Closed* | OUT1 LED enabled |
+| J3 | 1-2 | OUT1 voltage set by R2 and R3 (3.3V) |
+| J3 | 2-3* | OUT1 is 5.0V |
+| J4 | Open | Watchdog timeout set by C4 (233ms) |
+| J4 | Closed* | Watchdog timeout is 400ms |
+| J5 | Open | Reset timeout set by C5 (26.8ms) |
+| J5 | Closed* | Reset timeout is 12.5ms |
+| J8 | Open | PFI disabled |
+| J8 | Closed* | PFI threshold set at 6V |
+| J9 | Open | RESET pullup resistor disconnected |
+| J9 | Closed* | RESET pullup resistor connected |
+| J10 | Open | PFO pullup resistor disconnected |
+| J10 | Closed* | PFO pullup resistor connected |
+| J11 | Open | OUT2 disabled |
+| J11 | Closed* | OUT2 enabled |
+| J12 | Open | OUT2 LED disabled |
+| J12 | Closed* | OUT2 LED enabled |
 
 * Default configuration.
 
 Table 2. Jumper Function Table (J6, J7)
 
-| J7 SHUNT POSITION   | J6 SHUNT POSITION   | MIN/MAX WATCHDOG RATIO   |
-|---------------------|---------------------|--------------------------|
-| 2-3*                | 2-3*                | 8                        |
-| 2-3                 | 1-2                 | 16                       |
-| 1-2                 | 2-3                 | Watchdog disabled        |
-| 1-2                 | 1-2                 | 64                       |
+| J7 SHUNT POSITION | J6 SHUNT POSITION | MIN/MAX WATCHDOG RATIO |
+| - | - | - |
+| 2-3* | 2-3* | 8 |
+| 2-3 | 1-2 | 16 |
+| 1-2 | 2-3 | Watchdog disabled |
+| 1-2 | 1-2 | 64 |
 
 * Default configuration.
 

@@ -38,20 +38,20 @@ The HMC907APM5E is a GaAs MMIC pHEMT Distributed Power Amplifier which operates 
 
 ## Electrical Specifications, T A = +25° C, Vdd = +10 V, Idd = 350 mA
 
-| Parameter                                | Min.   | Typ.     | Max.   | Min.   | Typ.    | Max.   | Min.   | Typ.    | Max.   | Units   |
-|------------------------------------------|--------|----------|--------|--------|---------|--------|--------|---------|--------|---------|
-| Frequency Range                          |        | 0.2 - 10 |        |        | 10 - 18 |        |        | 18 - 22 |        | GHz     |
-| Gain                                     | 11     | 13       |        | 11     | 13      |        | 12     | 14      |        | dB      |
-| Gain Flatness                            |        | ±0.7     |        |        | ±0.6    |        |        | ±0.7    |        | dB      |
-| Gain Variation Over Temperature          |        | 0.01     |        |        | 0.013   |        |        | 0.014   |        | dB/ °C  |
-| Input Return Loss                        |        | 15       |        |        | 15      |        |        | 18      |        | dB      |
-| Output Return Loss                       |        | 14       |        |        | 16      |        |        | 18      |        | dB      |
-| Output Power for 1 dB Compression (P1dB) | 25     | 27       |        | 25.5   | 28      |        | 24.5   | 27.5    |        | dBm     |
-| Saturated Output Power (Psat)            |        | 29       |        |        | 28.5    |        |        | 29      |        | dBm     |
-| Output Third Order Intercept (IP3)       |        | 38.5     |        |        | 40      |        |        | 40      |        | dBm     |
-| Noise Figure                             |        | 6        |        |        | 3       |        |        | 3.5     |        | dB      |
-| Quiescent Current (Idq) at (Vdd= 10V)    |        | 350      | 430    |        | 350     | 430    |        | 350     | 430    | mA      |
-| Supply Voltage (Vdd)                     | 8      | 10       | 11     | 8      | 10      | 11     | 8      | 10      | 11     | V       |
+| Parameter | Min. | Typ. | Max. | Min. | Typ. | Max. | Min. | Typ. | Max. | Units |
+| - | - | - | - | - | - | - | - | - | - | - |
+| Frequency Range |  | 0.2 - 10 |  |  | 10 - 18 |  |  | 18 - 22 |  | GHz |
+| Gain | 11 | 13 |  | 11 | 13 |  | 12 | 14 |  | dB |
+| Gain Flatness |  | ±0.7 |  |  | ±0.6 |  |  | ±0.7 |  | dB |
+| Gain Variation Over Temperature |  | 0.01 |  |  | 0.013 |  |  | 0.014 |  | dB/ °C |
+| Input Return Loss |  | 15 |  |  | 15 |  |  | 18 |  | dB |
+| Output Return Loss |  | 14 |  |  | 16 |  |  | 18 |  | dB |
+| Output Power for 1 dB Compression (P1dB) | 25 | 27 |  | 25.5 | 28 |  | 24.5 | 27.5 |  | dBm |
+| Saturated Output Power (Psat) |  | 29 |  |  | 28.5 |  |  | 29 |  | dBm |
+| Output Third Order Intercept (IP3) |  | 38.5 |  |  | 40 |  |  | 40 |  | dBm |
+| Noise Figure |  | 6 |  |  | 3 |  |  | 3.5 |  | dB |
+| Quiescent Current (Idq) at (Vdd= 10V) |  | 350 | 430 |  | 350 | 430 |  | 350 | 430 | mA |
+| Supply Voltage (Vdd) | 8 | 10 | 11 | 8 | 10 | 11 | 8 | 10 | 11 | V |
 
 <!-- image -->
 
@@ -253,14 +253,14 @@ OIP2 vs. Vdd @ Pout/tone = +16 dBm
 
 ## Absolute Maximum Ratings
 
-| Nominal Drain Supply to GND                               | +12.0 V               |
-|-----------------------------------------------------------|-----------------------|
-| Continuous Pdiss (T= 85 °C) (derate 60 mW/°C above 85 °C) | 5.4W                  |
-| RF Input Power                                            | +25 dBm               |
-| Output Load VSWR                                          | 7:1                   |
-| Storage Temperature                                       | -65 to 150 °C         |
-| Max Peak Reflow Temperature                               | 260 °C                |
-| ESD Sensitivity (HBM)                                     | Class 1A, passed 250V |
+| Nominal Drain Supply to GND | +12.0 V |
+| - | - |
+| Continuous Pdiss (T= 85 °C) (derate 60 mW/°C above 85 °C) | 5.4W |
+| RF Input Power | +25 dBm |
+| Output Load VSWR | 7:1 |
+| Storage Temperature | -65 to 150 °C |
+| Max Peak Reflow Temperature | 260 °C |
+| ESD Sensitivity (HBM) | Class 1A, passed 250V |
 
 ## HMC907APM5E
 
@@ -274,11 +274,11 @@ v04.0823
 
 ## Reliability Information
 
-| Maximum Junction Temperature                       | 175 °C        |
-|----------------------------------------------------|---------------|
-| Nominal Junction Temperature (T=85 °C, Vdd = 10 V) | 143.45 °C     |
-| Thermal Resistance (channel to ground paddle)      | 16.7 °C/W     |
-| Operating Temperature                              | -40 to +85 °C |
+| Maximum Junction Temperature | 175 °C |
+| - | - |
+| Nominal Junction Temperature (T=85 °C, Vdd = 10 V) | 143.45 °C |
+| Thermal Resistance (channel to ground paddle) | 16.7 °C/W |
+| Operating Temperature | -40 to +85 °C |
 
 <!-- image -->
 
@@ -312,19 +312,19 @@ Dimensions shown in millimeters
 
 ## Package Information
 
-| Part Number   | Package Body Material                        | Lead Finish   | MSL Rating   | Package Marking   |
-|---------------|----------------------------------------------|---------------|--------------|-------------------|
-| HMC907APM5E   | RoHS-compliant Low Stress Pre-Molded Plastic | NiPdAu        | MSL3 [1]     | HMC907A           |
-| HMC907APM5ETR | RoHS-compliant Low Stress Pre-Molded Plastic | NiPdAu        | MSL3 [1]     | HMC907A           |
+| Part Number | Package Body Material | Lead Finish | MSL Rating | Package Marking |
+| - | - | - | - | - |
+| HMC907APM5E | RoHS-compliant Low Stress Pre-Molded Plastic | NiPdAu | MSL3 [1] | HMC907A |
+| HMC907APM5ETR | RoHS-compliant Low Stress Pre-Molded Plastic | NiPdAu | MSL3 [1] | HMC907A |
 
 ## Pin Descriptions
 
-| Pin Number                                               | Function    | Description                                                                                                            | Interface Schematic   |
-|----------------------------------------------------------|-------------|------------------------------------------------------------------------------------------------------------------------|-----------------------|
-| 1, 4, 6, 8, 9, 16, 17, 20, 22, 24, 25, 32 Package Bottom | GND         | These pins & exposed ground paddle must be connected to RF/DC ground.                                                  |                       |
-| 2 - 3, 7, 10 - 15, 18 - 19, 23, 26 - 31                  | N/C         | No connection required. These pins may be connected to RF/DC ground without affecting performance.                     |                       |
-| 5                                                        | RFIN        | This pad is AC coupled and matched to 50 Ohms.                                                                         |                       |
-| 21                                                       | RFOUT & VDD | RF output for amplifier. Connect DC bias (Vdd) network to provide drain current (Idd). See application circuit herein. |                       |
+| Pin Number | Function | Description | Interface Schematic |
+| - | - | - | - |
+| 1, 4, 6, 8, 9, 16, 17, 20, 22, 24, 25, 32 Package Bottom | GND | These pins & exposed ground paddle must be connected to RF/DC ground. |  |
+| 2 - 3, 7, 10 - 15, 18 - 19, 23, 26 - 31 | N/C | No connection required. These pins may be connected to RF/DC ground without affecting performance. |  |
+| 5 | RFIN | This pad is AC coupled and matched to 50 Ohms. |  |
+| 21 | RFOUT & VDD | RF output for amplifier. Connect DC bias (Vdd) network to provide drain current (Idd). See application circuit herein. |  |
 
 04-19-2017-A
 
@@ -342,17 +342,17 @@ v04.0823
 
 ## Evaluation Order Information
 
-| Item                                                        | Contents                                                    | Part Number                                                 |
-|-------------------------------------------------------------|-------------------------------------------------------------|-------------------------------------------------------------|
-| Evaluation PCB only                                         | HMC907APM5E Evaluation PCB                                  | EV1HMC907APM5 [1]                                           |
+| Item | Contents | Part Number |
+| - | - | - |
+| Evaluation PCB only | HMC907APM5E Evaluation PCB | EV1HMC907APM5 [1] |
 | [1] Reference this number when ordering Evaluation PCB Only | [1] Reference this number when ordering Evaluation PCB Only | [1] Reference this number when ordering Evaluation PCB Only |
 
 ## List of Materials for Evaluation Board EV1HMC907APM5
 
-| Item    | Description                 |
-|---------|-----------------------------|
-| J1, J2  | PCB Mount K Connectors      |
-| U1      | HMC907APM5E Power Amplifier |
+| Item | Description |
+| - | - |
+| J1, J2 | PCB Mount K Connectors |
+| U1 | HMC907APM5E Power Amplifier |
 | PCB [1] | 600-01711-00 Evaluation PCB |
 
 The  circuit  board  used  in  the  application  should use  RF  circuit  design  techniques.  Signal  lines should have 50 Ohm impedance while the package ground leads and exposed paddle should be connected directly to the ground plane similar to that shown. A sufficient number of via holes should be used to connect the top and bottom ground planes. The  evaluation  board  should  be  mounted  to  an appropriate heat sink. The evaluation circuit board shown is available from Analog Devices, Inc.

@@ -36,21 +36,21 @@ The HMC907A is a GaAs MMIC pHEMT Distributed Power Amplifier die which operates 
 
 ## Electrical Specifications, T A = +25 °C, Vdd = +10V, Idd = 350mA
 
-| Parameter                                               | Min.   | Typ.    | Max.   | Min.   | Typ.   | Max.   | Min.   | Typ.    | Max.   | Units   |
-|---------------------------------------------------------|--------|---------|--------|--------|--------|--------|--------|---------|--------|---------|
-| Frequency Range                                         |        | 0.2 - 8 |        |        | 8 - 16 |        |        | 16 - 22 |        | GHz     |
-| Gain                                                    | 12     | 13.5    |        | 12     | 13.5   |        | 12.5   | 14      |        | dB      |
-| Gain Flatness                                           |        | ±0.7    |        |        | ±0.6   |        |        | ±0.3    |        | dB      |
-| Gain Variation Over Temperature                         |        | 0.005   |        |        | 0.004  |        |        | 0.007   |        | dB/ °C  |
-| Input Return Loss                                       |        | 14      |        |        | 15     |        |        | 15      |        | dB      |
-| Output Return Loss                                      |        | 13      |        |        | 16     |        |        | 16      |        | dB      |
-| Output Power for 1 dB Compression (P1dB)                | 25     | 28      |        | 25.5   | 28.5   |        | 25     | 28      |        | dBm     |
-| Saturated Output Power (Psat)                           |        | 30      |        |        | 30     |        |        | 29      |        | dBm     |
-| Output Third Order Intercept (IP3) Pout / tone = +16dBm |        | 40      |        |        | 41     |        |        | 41      |        | dBm     |
-| Output Second Order Intercept (IP2) Pout / tone =+16dBm |        | 41      |        |        | 41     |        |        | 42      |        | dBm     |
-| Noise Figure                                            |        | 6       |        |        | 3      |        |        | 4       |        | dB      |
-| Supply Current (Idd) (Vdd= 10V)                         |        | 350     |        |        | 350    |        |        | 350     |        | mA      |
-| Supply Voltage                                          | 8      | 10      | 11     | 8      | 10     | 11     | 8      | 10      | 11     | V       |
+| Parameter | Min. | Typ. | Max. | Min. | Typ. | Max. | Min. | Typ. | Max. | Units |
+| - | - | - | - | - | - | - | - | - | - | - |
+| Frequency Range |  | 0.2 - 8 |  |  | 8 - 16 |  |  | 16 - 22 |  | GHz |
+| Gain | 12 | 13.5 |  | 12 | 13.5 |  | 12.5 | 14 |  | dB |
+| Gain Flatness |  | ±0.7 |  |  | ±0.6 |  |  | ±0.3 |  | dB |
+| Gain Variation Over Temperature |  | 0.005 |  |  | 0.004 |  |  | 0.007 |  | dB/ °C |
+| Input Return Loss |  | 14 |  |  | 15 |  |  | 15 |  | dB |
+| Output Return Loss |  | 13 |  |  | 16 |  |  | 16 |  | dB |
+| Output Power for 1 dB Compression (P1dB) | 25 | 28 |  | 25.5 | 28.5 |  | 25 | 28 |  | dBm |
+| Saturated Output Power (Psat) |  | 30 |  |  | 30 |  |  | 29 |  | dBm |
+| Output Third Order Intercept (IP3) Pout / tone = +16dBm |  | 40 |  |  | 41 |  |  | 41 |  | dBm |
+| Output Second Order Intercept (IP2) Pout / tone =+16dBm |  | 41 |  |  | 41 |  |  | 42 |  | dBm |
+| Noise Figure |  | 6 |  |  | 3 |  |  | 4 |  | dB |
+| Supply Current (Idd) (Vdd= 10V) |  | 350 |  |  | 350 |  |  | 350 |  | mA |
+| Supply Voltage | 8 | 10 | 11 | 8 | 10 | 11 | 8 | 10 | 11 | V |
 
 v05.0823
 
@@ -256,21 +256,21 @@ GaAs pHEMT MMIC
 
 ## Absolute Maximum Ratings
 
-| Drain Bias Voltage (Vdd)                                  | +12 Vdc              |
-|-----------------------------------------------------------|----------------------|
-| RF Input Power (RFIN)(Vdd = +10V)                         | +25 dBm              |
-| Output Load VSWR                                          | 7:1                  |
-| Continuous Pdiss (T= 85 °C) (derate 62 mW/°C above 85 °C) | 5.6W                 |
-| Storage Temperature                                       | -65 to 150°C         |
-| Operating Temperature                                     | -55 to 85 °C         |
-| ESD Sensitivity (HBM)                                     | Class1A, Passed 250V |
+| Drain Bias Voltage (Vdd) | +12 Vdc |
+| - | - |
+| RF Input Power (RFIN)(Vdd = +10V) | +25 dBm |
+| Output Load VSWR | 7:1 |
+| Continuous Pdiss (T= 85 °C) (derate 62 mW/°C above 85 °C) | 5.6W |
+| Storage Temperature | -65 to 150°C |
+| Operating Temperature | -55 to 85 °C |
+| ESD Sensitivity (HBM) | Class1A, Passed 250V |
 
 <!-- image -->
 
 ## Reliabilty Information
 
-| Maximum Channel Temperature                | 175 °C   |
-|--------------------------------------------|----------|
+| Maximum Channel Temperature | 175 °C |
+| - | - |
 | Thermal Resistance (channel to die bottom) | 16.2°C/W |
 
 Stresses at or above those listed in the Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only, functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating condition for extended periods may affect product reliability.
@@ -291,9 +291,9 @@ This die utilizes fragile air bridges. Any pick-up tools used must not contact t
 
 ## Die Packaging Information [1]
 
-| Standard        | Alternate   |
-|-----------------|-------------|
-| GP-2 (Gel Pack) | [2]         |
+| Standard | Alternate |
+| - | - |
+| GP-2 (Gel Pack) | [2] |
 
 [1] Refer to the 'Packaging Information' section for die packaging dimensions.
 
@@ -301,11 +301,11 @@ This die utilizes fragile air bridges. Any pick-up tools used must not contact t
 
 ## Pad Descriptions
 
-| Pad Number   | Function    | Description                                                                                                            | Interface Schematic   |
-|--------------|-------------|------------------------------------------------------------------------------------------------------------------------|-----------------------|
-| 1            | RFIN        | This pad is AC coupled and matched to 50 Ohms.                                                                         |                       |
-| 2            | RFOUT & Vdd | RF output for amplifier. Connect DC bias (Vdd) network to provide drain current (Idd). See application circuit herein. |                       |
-| Die Bottom   | GND         | Die bottom must be connected to RF/DC ground.                                                                          |                       |
+| Pad Number | Function | Description | Interface Schematic |
+| - | - | - | - |
+| 1 | RFIN | This pad is AC coupled and matched to 50 Ohms. |  |
+| 2 | RFOUT & Vdd | RF output for amplifier. Connect DC bias (Vdd) network to provide drain current (Idd). See application circuit herein. |  |
+| Die Bottom | GND | Die bottom must be connected to RF/DC ground. |  |
 
 ## NOTES:
 

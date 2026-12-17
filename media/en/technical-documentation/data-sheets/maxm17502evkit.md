@@ -83,10 +83,10 @@ The EV kit is preset for 5V and offers an adjustable output voltage range as low
 
 ## Table 1. UVLO Enable/Disable Configuration (JU1)
 
-| SHUNT POSITION   | EN PIN           | MAXM17502_OUTPUT   |
-|------------------|------------------|--------------------|
-| Installed        | Connected to GND | Disable            |
-| Not installed*   | Connected to VIN | Enable             |
+| SHUNT POSITION | EN PIN | MAXM17502_OUTPUT |
+| - | - | - |
+| Installed | Connected to GND | Disable |
+| Not installed* | Connected to VIN | Enable |
 
 * Default position.
 
@@ -114,33 +114,33 @@ The EV kit is preset for 5V and offers an adjustable output voltage range as low
 
 ## Component Suppliers
 
-| SUPPLIER                 | WEBSITE                  |
-|--------------------------|--------------------------|
-| Murata Americas          | www.murata.com           |
-| NEC TOKIN America, Inc.  | www.nec-tokinamerica.com |
-| Panasonic Corp.          | www.panasonic.com        |
-| SANYO Electric Co., Ltd. | www.sanyodevice.com      |
-| TDK Corp.                | www.component.tdk.com    |
-| TOKOAmerica, Inc.        | www.tokoam.com           |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
+| NEC TOKIN America, Inc. | www.nec-tokinamerica.com |
+| Panasonic Corp. | www.panasonic.com |
+| SANYO Electric Co., Ltd. | www.sanyodevice.com |
+| TDK Corp. | www.component.tdk.com |
+| TOKOAmerica, Inc. | www.tokoam.com |
 
 Note: Indicate that you are using the MAXM17502 when contacting these component suppliers.
 
 ## MAXM17502 EV Kit Bill of Materials
 
-|   S.NO | Designation                    | VALUE     |   QTY | DESCRIPTION                                                                                                                                                  | MFG PART #                           | MANUFACTURER              |
-|--------|--------------------------------|-----------|-------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------|---------------------------|
-|      1 | C1                             | 2.2UF     |     1 | CAPACITOR; SMT (1206); CERAMIC CHIP; 2.2UF; 100V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                | GRM31CR72A225KA73; KRM31KR72A225KH01 | MURATA                    |
-|      2 | C2                             | 10UF      |     1 | CAPACITOR; SMT (1210); CERAMIC CHIP; 10UF; 25V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                            | C1210C106K3RAC; GRM32DR71E106K       | KEMET/MURATA              |
-|      3 | C51                            | 33UF      |     1 | CAPACITOR; SMT (CASE_F); ALUMINUM-ELECTROLYTIC; 33UF; 80V; TOL=20%; MODEL=FK SERIES                                                                          | EEE-FK1K330P                         | PANASONIC                 |
-|      4 | GND, VOUT, PGND1, PGND2, PVIN1 | MAXIMPAD  |     5 | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                                                                     | 9020 BUSS                            | WEICO WIRE                |
-|      5 | JU1                            | PEC02SAAN |     1 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                                                                    | PEC02SAAN                            | SULLINS                   |
-|      6 | R1                             | 75K       |     1 | RESISTOR; 0603; 75K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                                                       | ERJ-3EKF7502V                        | PANASONIC                 |
-|      7 | R2                             | 16.5K     |     1 | RESISTOR; 0603; 16.5K OHM; 1%; 100PPM; 0.10W; METAL FILM                                                                                                     | CRCW060316K5FK                       | VISHAY DALE               |
-|      8 | R55                            | 3.3M      |     1 | RESISTOR, 0603, 3.3M OHM, 1%, 100PPM, 0.10W, THICK FILM                                                                                                      | CRCW06033M30FK                       | VISHAY DALE               |
-|      9 | SH1                            | STC02SYAN |     1 | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL                                      | STC02SYAN                            | SULLINS ELECTRONICS CORP. |
-|     10 | TP1, TP3-TP5                   | N/A       |     4 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN | 5005                                 | KEYSTONE                  |
-|     11 | U1                             | MAXM17502 |     1 | EVKIT PART-MODULE; PWRM; HIGH VOLTAGE; HIGH-EFFICIENCY STEP-DOWN POWER MODULE; LGA28-3EP                                                                     | MAXM17502ALI+T                       | MAXIM                     |
-|     12 |                                | PCB       |     1 | PCB: MAXM17502                                                                                                                                               | MAXM17502                            | MAXIM                     |
+| S.NO | Designation | VALUE | QTY | DESCRIPTION | MFG PART # | MANUFACTURER |
+| - | - | - | - | - | - | - |
+| 1 | C1 | 2.2UF | 1 | CAPACITOR; SMT (1206); CERAMIC CHIP; 2.2UF; 100V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R | GRM31CR72A225KA73; KRM31KR72A225KH01 | MURATA |
+| 2 | C2 | 10UF | 1 | CAPACITOR; SMT (1210); CERAMIC CHIP; 10UF; 25V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R | C1210C106K3RAC; GRM32DR71E106K | KEMET/MURATA |
+| 3 | C51 | 33UF | 1 | CAPACITOR; SMT (CASE_F); ALUMINUM-ELECTROLYTIC; 33UF; 80V; TOL=20%; MODEL=FK SERIES | EEE-FK1K330P | PANASONIC |
+| 4 | GND, VOUT, PGND1, PGND2, PVIN1 | MAXIMPAD | 5 | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG | 9020 BUSS | WEICO WIRE |
+| 5 | JU1 | PEC02SAAN | 1 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS | PEC02SAAN | SULLINS |
+| 6 | R1 | 75K | 1 | RESISTOR; 0603; 75K OHM; 1%; 100PPM; 0.10W; THICK FILM | ERJ-3EKF7502V | PANASONIC |
+| 7 | R2 | 16.5K | 1 | RESISTOR; 0603; 16.5K OHM; 1%; 100PPM; 0.10W; METAL FILM | CRCW060316K5FK | VISHAY DALE |
+| 8 | R55 | 3.3M | 1 | RESISTOR, 0603, 3.3M OHM, 1%, 100PPM, 0.10W, THICK FILM | CRCW06033M30FK | VISHAY DALE |
+| 9 | SH1 | STC02SYAN | 1 | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL | STC02SYAN | SULLINS ELECTRONICS CORP. |
+| 10 | TP1, TP3-TP5 | N/A | 4 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN | 5005 | KEYSTONE |
+| 11 | U1 | MAXM17502 | 1 | EVKIT PART-MODULE; PWRM; HIGH VOLTAGE; HIGH-EFFICIENCY STEP-DOWN POWER MODULE; LGA28-3EP | MAXM17502ALI+T | MAXIM |
+| 12 |  | PCB | 1 | PCB: MAXM17502 | MAXM17502 | MAXIM |
 
 TOTAL
 
@@ -152,8 +152,8 @@ Output-Voltage Application
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXM17502EVKIT# | EV Kit |
 
 # Denotes lead(Pb)-free and RoHS compliant.
@@ -180,9 +180,9 @@ MAXM17502 EV Kit-Top
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/17            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-8-629-4642, or visit Maxim Integrated's website at w.maximintegrated.com.
 

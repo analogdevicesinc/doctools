@@ -5,36 +5,36 @@ The MAX5089 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 The MAX5089 IC features a SYNC input to provide external frequency synchronization for noise-sensitive applications and a PGOOD output signal that can be used as a system reset signal during power-up. The EV kit  provides PC pads to evaluate the SYNC and PGOOD features. The MAX5089 can operate over the -40°C to +125°C automotive temperature range.
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                          |
-|------------------|-------|----------------------------------------------------------------------|
-| C1               |     1 | 47µF, 35V electrolytic capacitor (6.3mm x 6.0mm) Sanyo 35CE47KX      |
-| C2               |     1 | 10µF ±20%, 25V X5R ceramic capacitor (1210) Taiyo Yuden TMK325BJ106M |
-| C3               |     1 | 1200pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H122J   |
-| C4               |     1 | 22pF ±5%, 100V C0G ceramic capacitor (0603) Murata GRM1885C2A220J    |
-| C5               |     1 | 330pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H331J    |
-| C6, C8, C10, C12 |     4 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K  |
-| C7               |     1 | 0.22µF ±10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A224K  |
-| C9               |     1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 47µF, 35V electrolytic capacitor (6.3mm x 6.0mm) Sanyo 35CE47KX |
+| C2 | 1 | 10µF ±20%, 25V X5R ceramic capacitor (1210) Taiyo Yuden TMK325BJ106M |
+| C3 | 1 | 1200pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H122J |
+| C4 | 1 | 22pF ±5%, 100V C0G ceramic capacitor (0603) Murata GRM1885C2A220J |
+| C5 | 1 | 330pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H331J |
+| C6, C8, C10, C12 | 4 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K |
+| C7 | 1 | 0.22µF ±10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A224K |
+| C9 | 1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
 
 <!-- image -->
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| C11           |     1 | 22µF ±20%, 6.3V X5R ceramic capacitor (1206) Murata GRM31CR60J226M |
-| D1            |     1 | 500mA, 40V Schottky diode (SOD-123) Central Semiconductor CMHSH5-4 |
-| D2            |     1 | 1A, 20V Schottky diode (SOD-123F) Central Semiconductor CMMSH1-20  |
-| D3            |     1 | Not installed, Schottky diode (SMB) Diodes Inc B340LB recommended  |
-| JU1           |     1 | 2-pin header                                                       |
-| L1            |     1 | 4.7µH, 3.4A inductor Sumida CDRH8D28-4R7                           |
-| N1            |     1 | 30V, 5.1A n-channel MOSFET (SuperSOT-6) Fairchild Si3456DV         |
-| R1            |     1 | 27.4k Ω ±1% resistor (0603)                                        |
-| R2, R5        |     2 | 6.04k Ω ±1% resistors (0603)                                       |
-| R3            |     1 | 750 Ω ±1% resistor (0603)                                          |
-| R4            |     1 | 10k Ω ±1% resistor (0603)                                          |
-| R6            |     1 | 4.7 Ω ±5% resistor (0603)                                          |
-| R7            |     1 | 15 Ω ±5% resistor (0603)                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C11 | 1 | 22µF ±20%, 6.3V X5R ceramic capacitor (1206) Murata GRM31CR60J226M |
+| D1 | 1 | 500mA, 40V Schottky diode (SOD-123) Central Semiconductor CMHSH5-4 |
+| D2 | 1 | 1A, 20V Schottky diode (SOD-123F) Central Semiconductor CMMSH1-20 |
+| D3 | 1 | Not installed, Schottky diode (SMB) Diodes Inc B340LB recommended |
+| JU1 | 1 | 2-pin header |
+| L1 | 1 | 4.7µH, 3.4A inductor Sumida CDRH8D28-4R7 |
+| N1 | 1 | 30V, 5.1A n-channel MOSFET (SuperSOT-6) Fairchild Si3456DV |
+| R1 | 1 | 27.4k Ω ±1% resistor (0603) |
+| R2, R5 | 2 | 6.04k Ω ±1% resistors (0603) |
+| R3 | 1 | 750 Ω ±1% resistor (0603) |
+| R4 | 1 | 10k Ω ±1% resistor (0603) |
+| R6 | 1 | 4.7 Ω ±5% resistor (0603) |
+| R7 | 1 | 15 Ω ±5% resistor (0603) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -57,21 +57,21 @@ Maxim Integrated Products
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX5089EVKIT | 0°C to 70°C* | 16 TQFN      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX5089EVKIT | 0°C to 70°C* | 16 TQFN |
 
 ## MAX5089 Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                 |
-|---------------|-------|---------------------------------------------|
-| R8, R9        |     2 | 10k Ω ±5% resistors (0603)                  |
-| R10           |     1 | 0 Ω ±5% resistor (0603)                     |
-| U1            |     1 | MAX5089ATE+ (16-pin TQFN with EP 5mm x 5mm) |
-| -             |     1 | Shunt                                       |
-| -             |     1 | MAX5089 EV kit board                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R8, R9 | 2 | 10k Ω ±5% resistors (0603) |
+| R10 | 1 | 0 Ω ±5% resistor (0603) |
+| U1 | 1 | MAX5089ATE+ (16-pin TQFN with EP 5mm x 5mm) |
+| - | 1 | Shunt |
+| - | 1 | MAX5089 EV kit board |
 
 ## Quick Start
 
@@ -112,15 +112,15 @@ where, VOUT is the desired output voltage in volts and R1 is typically 27.4k Ω
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
-| Central Semiconductor   | 631-435-1110 | www.centralsemi.com   |
-| Diodes Inc.             | 805-446-4800 | www.diodes.com        |
-| Fairchild               | 888-522-5372 | www.fairchildsemi.com |
-| Murata                  | 770-436-1300 | www.murata.com        |
-| Sanyo Electronic Device | 619-661-6322 | www.sanyovideo.com    |
-| Sumida                  | 847-545-6700 | www.sumida.com        |
-| Taiyo Yuden             | 800-348-2496 | www.t-yuden.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| Diodes Inc. | 805-446-4800 | www.diodes.com |
+| Fairchild | 888-522-5372 | www.fairchildsemi.com |
+| Murata | 770-436-1300 | www.murata.com |
+| Sanyo Electronic Device | 619-661-6322 | www.sanyovideo.com |
+| Sumida | 847-545-6700 | www.sumida.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
 
 Note:
 
@@ -138,10 +138,10 @@ The MAX5089 EN input can be used to enable the MAX5089 IC. The MAX5089 EV kit fe
 
 ## Table 1. EN Jumper JU1 Function
 
-| SHUNT LOCATION   | EN PIN           | EV KIT FUNCTION   |
-|------------------|------------------|-------------------|
-| Not installed    | Connected to VL  | U1 is enabled     |
-| Installed        | Connected to GND | U1 is disabled    |
+| SHUNT LOCATION | EN PIN | EV KIT FUNCTION |
+| - | - | - |
+| Not installed | Connected to VL | U1 is enabled |
+| Installed | Connected to GND | U1 is disabled |
 
 ## Power-Good Output (PGOOD)
 
@@ -175,12 +175,12 @@ The MAX5089 EV kit can also evaluate the MAX5088 in a buck converter configurati
 
 ## Table 2. Component Replacement for Evaluating the MAX5088
 
-| COMPONENT DESIGNATION   | DESCRIPTION               |
-|-------------------------|---------------------------|
-| R6                      | Not installed-remove      |
-| N1                      | Not installed-remove      |
-| D2                      | Not installed-remove      |
-| D3                      | Diodes Inc B340LB-install |
+| COMPONENT DESIGNATION | DESCRIPTION |
+| - | - |
+| R6 | Not installed-remove |
+| N1 | Not installed-remove |
+| D2 | Not installed-remove |
+| D3 | Diodes Inc B340LB-install |
 
 ## MAX5089 Evaluation Kit
 

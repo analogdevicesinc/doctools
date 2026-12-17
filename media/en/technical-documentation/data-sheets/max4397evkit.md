@@ -15,12 +15,12 @@ The EV kit comes with the MAX4397SCTM installed. Contact the factory for free sa
 
 Windows is a registered trademark of Microsoft Corp.
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                      |
-|-------------------------|-------|------------------------------------------------------------------|
-| C1, C2                  |     2 | 10µF ±20%, 16V X7R ceramic capacitors (1210) TDK C3225X7R1C106M  |
-| C3                      |     1 | 0.47µF ±20%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A474M |
-| C4-C8, C14-C21, C23-C27 |    18 | 0.1µF ±20%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104M |
-| C9                      |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 10µF ±20%, 16V X7R ceramic capacitors (1210) TDK C3225X7R1C106M |
+| C3 | 1 | 0.47µF ±20%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A474M |
+| C4-C8, C14-C21, C23-C27 | 18 | 0.1µF ±20%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104M |
+| C9 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M |
 
 ## Features
 
@@ -33,21 +33,21 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART                            | TEMP RANGE       | IC PACKAGE       |
-|---------------------------------|------------------|------------------|
-| MAX4397EVKIT                    | 0 o C to +70 o C | 48 Thin QFN-EP** |
-| MAX4397EVCMODU 0 o C to +70 o C | 48 Thin          | QFN-EP**         |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX4397EVKIT | 0 o C to +70 o C | 48 Thin QFN-EP** |
+| MAX4397EVCMODU 0 o C to +70 o C | 48 Thin | QFN-EP** |
 
 Note: The MAX4397EVKIT includes only the EV kit. The MAX4397EVCMODU includes both the EV kit and the CMODUSB command module. The MAX4397 EV kit software is provided with the MAX4397EVKIT; however, the Maxim CMODUSB command module is required when using the included software.
 
 ## Component List
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                                                |
-|-----------------------------|-------|----------------------------------------------------------------------------|
-| C10, C12, C29, C31, C36     |     5 | 10µF ±20%, 10V 900m Ω ESR tantalum capacitors (A-case) AVX TPSA106M010-900 |
-| C11, C13, C28, C30, C32-C35 |     8 | 0.1µF ±10%, 20V tantalum capacitors (R-case) AVX TAJR104K020               |
-| C22                         |     1 | 47µF ±20%, 6.3V X5R ceramic capacitor (1206) TDK C3216X5R0J476M            |
-| J1, J2                      |     2 | SCART connectors (side-entry PC board mount) Kycon K-SCART-021             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C10, C12, C29, C31, C36 | 5 | 10µF ±20%, 10V 900m Ω ESR tantalum capacitors (A-case) AVX TPSA106M010-900 |
+| C11, C13, C28, C30, C32-C35 | 8 | 0.1µF ±10%, 20V tantalum capacitors (R-case) AVX TAJR104K020 |
+| C22 | 1 | 47µF ±20%, 6.3V X5R ceramic capacitor (1206) TDK C3216X5R0J476M |
+| J1, J2 | 2 | SCART connectors (side-entry PC board mount) Kycon K-SCART-021 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -59,36 +59,36 @@ Maxim Integrated Products
 
 ## Component List
 
-| DESIGNATION                                                                                            |   QTY | DESCRIPTION                                                                                                            |
-|--------------------------------------------------------------------------------------------------------|-------|------------------------------------------------------------------------------------------------------------------------|
-| R3, R4, R5, R8, R9, R10, R49, R50, R51, R54, R55, R56,                                                 |    12 | 3.32k Ω ±1% resistors (0402)                                                                                           |
-| R13, R47                                                                                               |     0 | Not installed, resistors (0402)                                                                                        |
-| R34                                                                                                    |     1 | 100k Ω ±5% resistor (0402)                                                                                             |
-| R59, R60                                                                                               |     0 | Not installed, resistors (0603)                                                                                        |
-| R61-R68                                                                                                |     8 | 4.75k Ω ±1% resistors (0402)                                                                                           |
-| U1                                                                                                     |     1 | AV SCART multiplexer, MAX4397SCTM (48-pin 7mm x 7mm x 0.8mm Thin QFN)                                                  |
-| VCR_R/C_IN ENCIN_FS ENC_C_IN ENC_Y_IN ENC_B_IN ENC_G_IN ENC_Y/CVBS_IN ENC_R/C_IN TV_R/C_IN RF_CVBS_OUT |    10 | 75 Ω BNC female jacks, 4-pin 0.250in. spacing (top mount) A/D Electronics 580-072-10 Cambridge Products CP-BNC-PC- 004 |
-| N/A                                                                                                    |     7 | Shunts                                                                                                                 |
-| N/A                                                                                                    |     1 | MAX4397 PC board                                                                                                       |
-| N/A                                                                                                    |     1 | MAX4397 evaluation kit software, CD-ROM                                                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R3, R4, R5, R8, R9, R10, R49, R50, R51, R54, R55, R56, | 12 | 3.32k Ω ±1% resistors (0402) |
+| R13, R47 | 0 | Not installed, resistors (0402) |
+| R34 | 1 | 100k Ω ±5% resistor (0402) |
+| R59, R60 | 0 | Not installed, resistors (0603) |
+| R61-R68 | 8 | 4.75k Ω ±1% resistors (0402) |
+| U1 | 1 | AV SCART multiplexer, MAX4397SCTM (48-pin 7mm x 7mm x 0.8mm Thin QFN) |
+| VCR_R/C_IN ENCIN_FS ENC_C_IN ENC_Y_IN ENC_B_IN ENC_G_IN ENC_Y/CVBS_IN ENC_R/C_IN TV_R/C_IN RF_CVBS_OUT | 10 | 75 Ω BNC female jacks, 4-pin 0.250in. spacing (top mount) A/D Electronics 580-072-10 Cambridge Products CP-BNC-PC- 004 |
+| N/A | 7 | Shunts |
+| N/A | 1 | MAX4397 PC board |
+| N/A | 1 | MAX4397 evaluation kit software, CD-ROM |
 
 ## Selector Guide
 
 ## MAX4397EVCMODU EV SYSTEM
 
-| PART         |   QTY | DESCRIPTION            |
-|--------------|-------|------------------------|
-| MAX4397EVKIT |     1 | MAX4397 EV Kit         |
-| CMODUSB      |     1 | CMODUSB Command Module |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX4397EVKIT | 1 | MAX4397 EV Kit |
+| CMODUSB | 1 | CMODUSB Command Module |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| API Delevan | 408-865-0344 | 408-865-0343 | www.delevan.com       |
-| AVX         | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Kycon       | 888-592-6622 | 408-494-0325 | www.kycon.com         |
-| TDK         | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| API Delevan | 408-865-0344 | 408-865-0343 | www.delevan.com |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Kycon | 888-592-6622 | 408-494-0325 | www.kycon.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX4397 when contacting these component suppliers.
 
@@ -96,18 +96,18 @@ Note: Indicate that you are using the MAX4397 when contacting these component su
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION                                                 |   QTY | DESCRIPTION                                                                                                            |
-|-------------------------------------------------------------|-------|------------------------------------------------------------------------------------------------------------------------|
-| J3                                                          |     1 | 2 x 10 right-angle female receptacle SamTec # SSW-110-02-S-D-RA Methode Electronics # RS2R-20-G Adam Tech # RS2R-20-SG |
-| J4                                                          |     1 | Phono jack (side-entry PC board mount) white CUI Inc. RCJ-043                                                          |
-| J5                                                          |     1 | Phono jack (side-entry PC board mount) red CUI Inc. RCJ-042                                                            |
-| J6                                                          |     1 | Phono jack (side-entry PC board mount) black CUI Inc. RCJ-041                                                          |
-| JU1, JU2                                                    |     0 | Not installed, shorted PC board traces                                                                                 |
-| JU3-JU8                                                     |     6 | 2-pin headers                                                                                                          |
-| JU9                                                         |     1 | 3-pin header                                                                                                           |
-| L1                                                          |     1 | 220nH ±20%, 0.67A chip inductor (1206) Coilcraft 1206CS-221XMB                                                         |
-| R1, R6, R53, R58, R71                                       |     5 | 1M Ω ±5% resistors (0402)                                                                                              |
-| R2, R7, R11, R12, R14-R33, R35-R46, R48, R52, R57, R69, R70 |    41 | 75 Ω ±5% resistors (0402)                                                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J3 | 1 | 2 x 10 right-angle female receptacle SamTec # SSW-110-02-S-D-RA Methode Electronics # RS2R-20-G Adam Tech # RS2R-20-SG |
+| J4 | 1 | Phono jack (side-entry PC board mount) white CUI Inc. RCJ-043 |
+| J5 | 1 | Phono jack (side-entry PC board mount) red CUI Inc. RCJ-042 |
+| J6 | 1 | Phono jack (side-entry PC board mount) black CUI Inc. RCJ-041 |
+| JU1, JU2 | 0 | Not installed, shorted PC board traces |
+| JU3-JU8 | 6 | 2-pin headers |
+| JU9 | 1 | 3-pin header |
+| L1 | 1 | 220nH ±20%, 0.67A chip inductor (1206) Coilcraft 1206CS-221XMB |
+| R1, R6, R53, R58, R71 | 5 | 1M Ω ±5% resistors (0402) |
+| R2, R7, R11, R12, R14-R33, R35-R46, R48, R52, R57, R69, R70 | 41 | 75 Ω ±5% resistors (0402) |
 
 ## MAX4397 Evaluation System/Evaluation Kit
 
@@ -258,14 +258,14 @@ Monitor the RF modulator mono audio output through the RF MONO RCA connector. Mo
 
 Table 1. Audio Encoder Input Circuitry (JU3-JU8)
 
-| JUMPER   | MAX4397S SINGLE-ENDED (DEFAULT)   | MAX4397D DIFFERENTIAL   |
-|----------|-----------------------------------|-------------------------|
-| JU3      | Open                              | 1-2                     |
-| JU4      | 1-2                               | Open                    |
-| JU5      | 1-2                               | 1-2                     |
-| JU6      | Open                              | 1-2                     |
-| JU7      | 1-2                               | Open                    |
-| JU8      | 1-2                               | 1-2                     |
+| JUMPER | MAX4397S SINGLE-ENDED (DEFAULT) | MAX4397D DIFFERENTIAL |
+| - | - | - |
+| JU3 | Open | 1-2 |
+| JU4 | 1-2 | Open |
+| JU5 | 1-2 | 1-2 |
+| JU6 | Open | 1-2 |
+| JU7 | 1-2 | Open |
+| JU8 | 1-2 | 1-2 |
 
 <!-- image -->
 
@@ -279,11 +279,11 @@ Jumper JU9 sets the MAX4397 slave address. The default address is 1001 011Y (DEV
 
 Table 2. Shunts Settings for SMBus Address (JU9)
 
-| SHUNT POSITION   | MAX4397 ADDRESS PIN   | MAX4397 ADDRESS   | MAX4397 ADDRESS   |
-|------------------|-----------------------|-------------------|-------------------|
-| SHUNT POSITION   | MAX4397 ADDRESS PIN   | BINARY            | HEXADECIMAL       |
-| 1-2*             | V_DIG                 | 1001 011Y         | 0x96              |
-| 2-3              | G_DIG                 | 1001 010Y         | 0x94              |
+| SHUNT POSITION | MAX4397 ADDRESS PIN | MAX4397 ADDRESS | MAX4397 ADDRESS |
+| - | - | - | - |
+| SHUNT POSITION | MAX4397 ADDRESS PIN | BINARY | HEXADECIMAL |
+| 1-2* | V_DIG | 1001 011Y | 0x96 |
+| 2-3 | G_DIG | 1001 010Y | 0x94 |
 
 Note: The first 7 bits shown are the address. Y (bit 0) is the I 2 C read/write bit. This bit is a 1 for a read operation or a zero for a write.
 

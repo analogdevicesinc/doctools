@@ -5,13 +5,13 @@ The MAX1702 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 The EV kit operates with a 2.6V to 5.5V input voltage range, allowing the use of batteries or a regulated DC power supply at the input.
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                                     |
-|-----------------|-------|-------------------------------------------------------------------------------------------------|
-| C1              |     1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J475KT or Taiyo Yuden JMK212BJ475MG  |
-| C2, C3, C4, C17 |     4 | 10µF ±10%, 6.3V X5R ceramic capacitors (1206) TDK C3216X5R0J106KT or Taiyo Yuden JMK316BJ106KL  |
-| C5, C7          |     2 | 1000pF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H102KT or Taiyo Yuden UMK107CG102KZ |
-| C6              |     1 | 680pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H681KT or Taiyo Yuden UMK107CG681KZ   |
-| C8              |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C104KT or Taiyo Yuden EMK107BJ104KA   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J475KT or Taiyo Yuden JMK212BJ475MG |
+| C2, C3, C4, C17 | 4 | 10µF ±10%, 6.3V X5R ceramic capacitors (1206) TDK C3216X5R0J106KT or Taiyo Yuden JMK316BJ106KL |
+| C5, C7 | 2 | 1000pF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H102KT or Taiyo Yuden UMK107CG102KZ |
+| C6 | 1 | 680pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H681KT or Taiyo Yuden UMK107CG681KZ |
+| C8 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C104KT or Taiyo Yuden EMK107BJ104KA |
 
 ## MXI
 
@@ -33,25 +33,25 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE          |
-|--------------|--------------|---------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1702EVKIT | 0°C TO +70°C | 36 QFN (6mm × 6 mm) |
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                  |
-|--------------------|-------|----------------------------------------------------------------------------------------------|
-| C9                 |     0 | Not installed, capacitor (1210)                                                              |
-| C10, C12, C14      |     3 | 1.0µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K                             |
-| C11, C13, C15, C16 |     0 | Not installed, capacitors (0603)                                                             |
-| C18, C19, C20      |     3 | 33pF ±5%, 50V COG ceramic capacitors (0603) TDK C1608COG1H330JT or Taiyo Yuden UMK107CG330JZ |
-| JU1                |     1 | 3-pin header                                                                                 |
-| JU2                |     1 | 4-pin header                                                                                 |
-| L1, L3             |     2 | 4.7µH, 1.32A inductors Sumida CDRH4D28-4R7                                                   |
-| L2                 |     1 | 4.7µH, 900mA inductor Sumida CDRH3D16-4R7NC                                                  |
-| R1                 |     1 | 267k Ω ± 1% resistor (0603)                                                                  |
-| R2                 |     1 | 90.9k Ω ± 1% resistor (0603)                                                                 |
-| R3                 |     1 | 137k Ω ± 1% resistor (0603)                                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C9 | 0 | Not installed, capacitor (1210) |
+| C10, C12, C14 | 3 | 1.0µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K |
+| C11, C13, C15, C16 | 0 | Not installed, capacitors (0603) |
+| C18, C19, C20 | 3 | 33pF ±5%, 50V COG ceramic capacitors (0603) TDK C1608COG1H330JT or Taiyo Yuden UMK107CG330JZ |
+| JU1 | 1 | 3-pin header |
+| JU2 | 1 | 4-pin header |
+| L1, L3 | 2 | 4.7µH, 1.32A inductors Sumida CDRH4D28-4R7 |
+| L2 | 1 | 4.7µH, 900mA inductor Sumida CDRH3D16-4R7NC |
+| R1 | 1 | 267k Ω ± 1% resistor (0603) |
+| R2 | 1 | 90.9k Ω ± 1% resistor (0603) |
+| R3 | 1 | 137k Ω ± 1% resistor (0603) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -63,21 +63,21 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                         |
-|---------------|-------|-------------------------------------|
-| R4            |     1 | 33k Ω ± 5% resistor (0603)          |
-| R5            |     1 | 8.06k Ω ± 1% resistor (0603)        |
-| R6            |     1 | 14k Ω ± 1% resistor (0603)          |
-| R7            |     1 | 18k Ω ± 5% resistor (0603)          |
-| R8            |     1 | 22k Ω ± 5% resistor (0603)          |
-| R9-R12        |     4 | 100k Ω ± 5% resistors (0603)        |
-| R13           |     1 | 1 Ω ± 5% resistor (0603)            |
-| SW1           |     1 | Momentary contact switch            |
-| U1            |     1 | MAX1702BEGX (36-pin QFN, 6mm x 6mm) |
-| -             |     2 | Shunts (JU1, JU2)                   |
-| -             |     1 | MAX1702 PC board                    |
-| -             |     1 | MAX1702B data sheet                 |
-| -             |     1 | MAX1702 EV kit data sheet           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R4 | 1 | 33k Ω ± 5% resistor (0603) |
+| R5 | 1 | 8.06k Ω ± 1% resistor (0603) |
+| R6 | 1 | 14k Ω ± 1% resistor (0603) |
+| R7 | 1 | 18k Ω ± 5% resistor (0603) |
+| R8 | 1 | 22k Ω ± 5% resistor (0603) |
+| R9-R12 | 4 | 100k Ω ± 5% resistors (0603) |
+| R13 | 1 | 1 Ω ± 5% resistor (0603) |
+| SW1 | 1 | Momentary contact switch |
+| U1 | 1 | MAX1702BEGX (36-pin QFN, 6mm x 6mm) |
+| - | 2 | Shunts (JU1, JU2) |
+| - | 1 | MAX1702 PC board |
+| - | 1 | MAX1702B data sheet |
+| - | 1 | MAX1702 EV kit data sheet |
 
 ## Quick Start
 
@@ -108,11 +108,11 @@ The MAX1702B contains two low-battery detection thresholds, dead battery (DBI) a
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| Sumida      | 847-545-6700 | 847-545-6720 | www.sumida.com        |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Sumida | 847-545-6700 | 847-545-6720 | www.sumida.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Please indicate that you are using the MAX1702 when contacting these component suppliers.
 
@@ -122,11 +122,11 @@ Note: Please indicate that you are using the MAX1702 when contacting these compo
 
 Table 1. VMEM Output Settings (JU2)
 
-| SHUNT STATUS   | PIN CONNECTION        |   VMEM OUTPUT (V) |
-|----------------|-----------------------|-------------------|
-| 1 and 2        | PGM3 connected to VIN |               3.3 |
-| 1 and 3        | PGM3 connected to REF |               2.5 |
-| 1 and 4        | PGM3 connected to GND |               1.8 |
+| SHUNT STATUS | PIN CONNECTION | VMEM OUTPUT (V) |
+| - | - | - |
+| 1 and 2 | PGM3 connected to VIN | 3.3 |
+| 1 and 3 | PGM3 connected to REF | 2.5 |
+| 1 and 4 | PGM3 connected to GND | 1.8 |
 
 LBI threshold is set to 3.6V with resistors R1, R2, and R3. If the input source falls below the LBI threshold, the low-battery LBO output is pulled low. The EV kit enters shutdown mode when the input source falls below the DBI threshold. Replace resistors R1, R2, and R3 with different values to reconfigure the DBI and LBI thresholds. Refer to the MAX1702B data sheet to select new resistor values for R1, R2, and R3.
 
@@ -144,11 +144,11 @@ The MAX1702 EV kit features three (VCORE, VMEM, and VI/O) step-down DC-DC conver
 
 Table 2. Normal/Sleep Mode (JU1)
 
-| SHUNT STATUS   | PIN CONNECTION                       | EV KIT OPERATION                                          |
-|----------------|--------------------------------------|-----------------------------------------------------------|
-| 1 and 2        | ON2 connected to VIN                 | Normal mode                                               |
-| 2 and 3        | ON2 connected to GND                 | Sleep mode (VCORE disabled, VI/O and VMEM remain enabled) |
-| None           | ON2 connected to external controller | External controller determines operation mode             |
+| SHUNT STATUS | PIN CONNECTION | EV KIT OPERATION |
+| - | - | - |
+| 1 and 2 | ON2 connected to VIN | Normal mode |
+| 2 and 3 | ON2 connected to GND | Sleep mode (VCORE disabled, VI/O and VMEM remain enabled) |
+| None | ON2 connected to external controller | External controller determines operation mode |
 
 data sheet for instructions on selecting resistors R5 and R6. VMEM can supply 800mA at an output voltage of 3.3V, 2.5V, or 1.8V and can be set by configuring JU2. See Table 1 for JU2 configuration. VI/O output voltage is fixed to 3.3V and can supply 900mA.
 

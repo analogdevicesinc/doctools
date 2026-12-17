@@ -13,13 +13,13 @@ Order the MAX1668EVSYS for complete PC-based evaluation of the MAX1668. Order th
 
 SMBus is a trademark of Intel Corp. Windows is a registered trademark of Microsoft Corp. I 2 C is a trademark of Philips Corp.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C1            |     1 | 0.1 µ F, 16V X7R ceramic capacitor Taiyo Yuden EMK107BJ104KA or Murata GRM39X7R104K016 |
-| C2-C5         |     4 | 2200pF, 50V X7R ceramic capacitors                                                     |
-| J1            |     1 | 2x10 right-angle female receptacle                                                     |
-| JU1, JU2, JU3 |     3 | 3-pin headers                                                                          |
-| JU4           |     0 | Not installed                                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1 µ F, 16V X7R ceramic capacitor Taiyo Yuden EMK107BJ104KA or Murata GRM39X7R104K016 |
+| C2-C5 | 4 | 2200pF, 50V X7R ceramic capacitors |
+| J1 | 1 | 2x10 right-angle female receptacle |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| JU4 | 0 | Not installed |
 
 ## Features
 
@@ -33,29 +33,29 @@ SMBus is a trademark of Intel Corp. Windows is a registered trademark of Microso
 
 ## Ordering Information
 
-| PART         | SMBUS INTERFACE TYPE   | IC PACKAGE   |
-|--------------|------------------------|--------------|
-| MAX1668EVKIT | User Supplied          | 16 QSOP      |
-| MAX1668EVSYS | MAXSMBUS               | 16 QSOP      |
+| PART | SMBUS INTERFACE TYPE | IC PACKAGE |
+| - | - | - |
+| MAX1668EVKIT | User Supplied | 16 QSOP |
+| MAX1668EVSYS | MAXSMBUS | 16 QSOP |
 
 Note: The MAX1668 EV kit software is provided with the MAX1668EVKIT. However, to use the software, the MAXSMBUS board is required to interface the EV kit to the computer.
 
 ## EV System Component List
 
-| PART         |   QTY | DESCRIPTION            |
-|--------------|-------|------------------------|
-| MAX1668EVKIT |     1 | MAX1668 evaluation kit |
-| MAXSMBUS     |     1 | SMBus interface board  |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1668EVKIT | 1 | MAX1668 evaluation kit |
+| MAXSMBUS | 1 | SMBus interface board |
 
 ## EV Kit Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                               |
-|---------------|-------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Q1-Q4         |     4 | PNP bipolar transistors Fairchild MMBT3906, Motorola MMBT3906, Vishay/Lite-On MMBT3906, General Semiconductor MMBT3906, or Central Semiconductor CMPT3906 |
-| SW1           |     1 | Slide switch                                                                                                                                              |
-| U1            |     1 | MAX1668MEE                                                                                                                                                |
-| None          |     1 | 3.5in software disk (MAX1668 EV kit)                                                                                                                      |
-| None          |     3 | Shunts                                                                                                                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q1-Q4 | 4 | PNP bipolar transistors Fairchild MMBT3906, Motorola MMBT3906, Vishay/Lite-On MMBT3906, General Semiconductor MMBT3906, or Central Semiconductor CMPT3906 |
+| SW1 | 1 | Slide switch |
+| U1 | 1 | MAX1668MEE |
+| None | 1 | 3.5in software disk (MAX1668 EV kit) |
+| None | 3 | Shunts |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -69,13 +69,13 @@ For price, delivery, and to place orders, please contact Maxim Distribution at 1
 
 ## Component Suppliers
 
-| SUPPLIER                  | PHONE        | FAX          |
-|---------------------------|--------------|--------------|
-| Central Semiconductor     | 515-435-1110 | 515-435-1824 |
-| Fairchild                 | 408-822-2000 | 408-822-2102 |
-| General Semiconductor     | 631-847-3000 | 631-847-3236 |
-| Motorola                  | 303-675-2140 | 303-675-2150 |
-| Taiyo Yuden               | 408-573-4150 | 408-573-4159 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Central Semiconductor | 515-435-1110 | 515-435-1824 |
+| Fairchild | 408-822-2000 | 408-822-2102 |
+| General Semiconductor | 631-847-3000 | 631-847-3236 |
+| Motorola | 303-675-2140 | 303-675-2150 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 | Vishay Liteon/Diodes Inc. | 805-446-4800 | 805-446-4850 |
 
 Note: Please indicate you are using the MAX1668 when contacting these component suppliers.
@@ -138,18 +138,18 @@ Check the Data Logging checkbox to activate data logging. Data logging saves tem
 
 Table 1. JU1 and JU2 Shunt Settings for SMBus Address
 
-| SHUNT LOCATION   | SHUNT LOCATION   | MAX1668 ADDRESS   | MAX1668 ADDRESS   |
-|------------------|------------------|-------------------|-------------------|
-| JU1              | JU2              | BINARY            | HEX               |
-| 2-3              | 2-3              | 0011 000          | 0x30              |
-| 2-3              | Open             | 0011 001          | 0x32              |
-| 2-3              | 1-2              | 0011 010          | 0x34              |
-| Open             | 2-3              | 0101 001          | 0x52              |
-| Open             | Open             | 0101 010          | 0x54              |
-| Open             | 1-2              | 0101 011          | 0x56              |
-| 1-2              | 2-3              | 1001 100          | 0x98              |
-| 1-2              | Open             | 1001 101          | 0x9A              |
-| 1-2*             | 1-2*             | 1001 110          | 0x9C              |
+| SHUNT LOCATION | SHUNT LOCATION | MAX1668 ADDRESS | MAX1668 ADDRESS |
+| - | - | - | - |
+| JU1 | JU2 | BINARY | HEX |
+| 2-3 | 2-3 | 0011 000 | 0x30 |
+| 2-3 | Open | 0011 001 | 0x32 |
+| 2-3 | 1-2 | 0011 010 | 0x34 |
+| Open | 2-3 | 0101 001 | 0x52 |
+| Open | Open | 0101 010 | 0x54 |
+| Open | 1-2 | 0101 011 | 0x56 |
+| 1-2 | 2-3 | 1001 100 | 0x98 |
+| 1-2 | Open | 1001 101 | 0x9A |
+| 1-2* | 1-2* | 1001 110 | 0x9C |
 
 *Default is  sampled at 4Hz; however, the data is logged to the file only if either the temperature or status change. This slows the growth of the data-logging file. When Automatic Read is disabled, the data is logged each time the Read All button is clicked. To stop data logging, uncheck the Data Logging checkbox.
 
@@ -169,11 +169,11 @@ A slide switch, SW1, is provided as a means to force a power-on reset of the MAX
 
 Table 2. JU3 Shunt Settings for STBY
 
-| SHUNT LOCATION   | STBY PIN                               | FUNCTION          |
-|------------------|----------------------------------------|-------------------|
-| 1-2*             | Connected to VCC                       | In operating mode |
-| Open             | Connect an external signal to STBY pin |                   |
-| 2-3              | Connected to GND                       | In standby mode   |
+| SHUNT LOCATION | STBY PIN | FUNCTION |
+| - | - | - |
+| 1-2* | Connected to VCC | In operating mode |
+| Open | Connect an external signal to STBY pin |  |
+| 2-3 | Connected to GND | In standby mode |
 
 *Default
 

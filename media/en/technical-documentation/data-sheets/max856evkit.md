@@ -9,18 +9,18 @@ A movable jumper on the EV kit selects either a 3.3V or 5.0V output voltage. Add
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                    |
-|--------------------|-------|----------------------------------------------------------------|
-| C1                 |     1 | 0.1µF ceramic capacitor                                        |
-| C2, C3             |     2 | 68µF, 10V, low-ESR tantalum capacitors; Sprague 595D686X0010D7 |
-| R1, R2, R3, R4, R5 |     0 | Open                                                           |
-| L1                 |     1 | 47µH power inductor; Coilcraft D01608-473 or Sumida CD43-470   |
-| D1                 |     1 | 20V, 500mA Schottky diode; Motorola MBRS0530                   |
-| U1                 |     1 | MAX856CUA (8-pin µMAX)                                         |
-| None               |     2 | 3-pin headers                                                  |
-| None               |     2 | Shunts                                                         |
-| None               |     1 | 2.00" x 2.00" PC board                                         |
-| None               |     1 | MAX856 data sheet                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ceramic capacitor |
+| C2, C3 | 2 | 68µF, 10V, low-ESR tantalum capacitors; Sprague 595D686X0010D7 |
+| R1, R2, R3, R4, R5 | 0 | Open |
+| L1 | 1 | 47µH power inductor; Coilcraft D01608-473 or Sumida CD43-470 |
+| D1 | 1 | 20V, 500mA Schottky diode; Motorola MBRS0530 |
+| U1 | 1 | MAX856CUA (8-pin µMAX) |
+| None | 2 | 3-pin headers |
+| None | 2 | Shunts |
+| None | 1 | 2.00" x 2.00" PC board |
+| None | 1 | MAX856 data sheet |
 
 To  contact  Sprague,  phone  (603)  224-1961  or  fax (603) 224-1430.  To contact Murata Erie, phone (404) 436-1300. Refer to MAX856-MAX859 data sheet for other component suppliers' phone numbers.
 
@@ -42,9 +42,9 @@ To  contact  Sprague,  phone  (603)  224-1961  or  fax (603) 224-1430.  To conta
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART           | TEMP. RANGE   | BOARD TYPE    |
-|----------------|---------------|---------------|
-| MAX856EVKIT-MM | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX856EVKIT-MM | 0°C to +70°C | Surface Mount |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
 
@@ -93,12 +93,12 @@ Two 3-pin headers select the shutdown mode and output voltage.  Table 1 lists th
 
 ## Table 1.  Jumper Selection
 
-| J1 Shunt Location   | J2 Shunt Location   | Pin Connection   | 3V/ Pin Connection   | MAX856 Output   |
-|---------------------|---------------------|------------------|----------------------|-----------------|
-| 1 & 2               | 1 & 2               | VOUT             | GND                  | 5.0V            |
-| 1 & 2               | 2 & 3               | VOUT             | VOUT                 | 3.3V            |
-| 2 & 3               | 1 & 2               | GND              | GND                  | VIN - 0.3V      |
-| 2 & 3               | 2 & 3               | GND              | VOUT                 | VIN - 0.3V      |
+| J1 Shunt Location | J2 Shunt Location | Pin Connection | 3V/ Pin Connection | MAX856 Output |
+| - | - | - | - | - |
+| 1 & 2 | 1 & 2 | VOUT | GND | 5.0V |
+| 1 & 2 | 2 & 3 | VOUT | VOUT | 3.3V |
+| 2 & 3 | 1 & 2 | GND | GND | VIN - 0.3V |
+| 2 & 3 | 2 & 3 | GND | VOUT | VIN - 0.3V |
 
 ## Using the Low-Battery Indicator
 

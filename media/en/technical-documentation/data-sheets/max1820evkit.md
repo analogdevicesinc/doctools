@@ -7,22 +7,22 @@ The MAX1820/MAX1821 feature an internal MOSFET switch and synchronous rectifier.
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | FAX          |
-|-------------------------|--------------|--------------|
-| Murata                  | 770-436-1300 | 770-436-3030 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Murata | 770-436-1300 | 770-436-3030 |
 | Sanyo Electronic Device | 619-661-6835 | 619-661-1055 |
-| Sumida                  | 708-956-0666 | 708-956-0702 |
-| Taiyo Yuden             | 408-573-4150 | 408-573-4159 |
+| Sumida | 708-956-0666 | 708-956-0702 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| C1, C12       |     2 | 10µF, 6.3V POSCAP capacitors (D1) Sanyo 6APD10M                     |
-| C2            |     1 | 4.7µF, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ475KG  |
-| C3, C7        |     2 | 330pF, 50V X7R ceramic capacitors (0603) Murata GRM188R71H331K      |
-| C4, C8        |     2 | 12pF, 200V C0G ceramic capacitors (0805) Murata GRM2195C2D120J      |
-| C5            |     1 | 0.01µF, 50V X7R ceramic capacitor (0603) Murata GRM188R71H103K      |
-| C6            |     1 | 10µF, 6.3V X5R ceramic capacitor (1206) Taiyo Yuden LMK316BJ106KL   |
-| C9            |     1 | 0.047µF, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107BJ473KA |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C12 | 2 | 10µF, 6.3V POSCAP capacitors (D1) Sanyo 6APD10M |
+| C2 | 1 | 4.7µF, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ475KG |
+| C3, C7 | 2 | 330pF, 50V X7R ceramic capacitors (0603) Murata GRM188R71H331K |
+| C4, C8 | 2 | 12pF, 200V C0G ceramic capacitors (0805) Murata GRM2195C2D120J |
+| C5 | 1 | 0.01µF, 50V X7R ceramic capacitor (0603) Murata GRM188R71H103K |
+| C6 | 1 | 10µF, 6.3V X5R ceramic capacitor (1206) Taiyo Yuden LMK316BJ106KL |
+| C9 | 1 | 0.047µF, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107BJ473KA |
 
 - ♦ +2.7V to +5.5V Input Range
 - ♦
@@ -40,33 +40,33 @@ The MAX1820/MAX1821 feature an internal MOSFET switch and synchronous rectifier.
 
 ## Ordering Information
 
-| PART         | TEMPRANGE    | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX1820EVKIT | 0°C to +70°C | 10 µMAX®     |
+| PART | TEMPRANGE | IC PACKAGE |
+| - | - | - |
+| MAX1820EVKIT | 0°C to +70°C | 10 µMAX® |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                       |
-|--------------------|-------|-------------------------------------------------------------------|
-| C10, C11           |     2 | 1µF, 6.3V X5R ceramic capacitors (0603) Taiyo Yuden JMK107BJ105KA |
-| J1, J2             |     0 | Not installed scope probe connectors                              |
-| J3, J4             |     2 | BNC connectors                                                    |
-| JU1, JU2, JU4, JU5 |     4 | 3-pin headers                                                     |
-| JU3, JU6           |     2 | 2-pin headers                                                     |
-| L1, L2             |     2 | 4.1µH, 1.95A shielded inductors Sumida CDRH5D18-4R1NC             |
-| R1                 |     1 | 43k Ω ± 5% resistor (0805)                                        |
-| R2                 |     1 | 150k Ω ± 5% resistor (0805)                                       |
-| R3                 |     1 | 20k Ω ± 1% resistor (0805)                                        |
-| R4                 |     1 | 100k Ω ± 1% resistor (0805)                                       |
-| R5, R6, R7         |     3 | 51 Ω ± 5% resistors (0805)                                        |
-| U1                 |     1 | MAX1820ZEUB (10-pin µMAX)                                         |
-| U2                 |     1 | MAX1821EUB (10-pin µMAX)                                          |
-| None               |     4 | Shunts (JU1-JU6)                                                  |
-| None               |     1 | MAX1820 PC board                                                  |
-| None               |     1 | MAX1820 data sheet                                                |
-| None               |     1 | MAX1820EVKIT data sheet                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C10, C11 | 2 | 1µF, 6.3V X5R ceramic capacitors (0603) Taiyo Yuden JMK107BJ105KA |
+| J1, J2 | 0 | Not installed scope probe connectors |
+| J3, J4 | 2 | BNC connectors |
+| JU1, JU2, JU4, JU5 | 4 | 3-pin headers |
+| JU3, JU6 | 2 | 2-pin headers |
+| L1, L2 | 2 | 4.1µH, 1.95A shielded inductors Sumida CDRH5D18-4R1NC |
+| R1 | 1 | 43k Ω ± 5% resistor (0805) |
+| R2 | 1 | 150k Ω ± 5% resistor (0805) |
+| R3 | 1 | 20k Ω ± 1% resistor (0805) |
+| R4 | 1 | 100k Ω ± 1% resistor (0805) |
+| R5, R6, R7 | 3 | 51 Ω ± 5% resistors (0805) |
+| U1 | 1 | MAX1820ZEUB (10-pin µMAX) |
+| U2 | 1 | MAX1821EUB (10-pin µMAX) |
+| None | 4 | Shunts (JU1-JU6) |
+| None | 1 | MAX1820 PC board |
+| None | 1 | MAX1820 data sheet |
+| None | 1 | MAX1820EVKIT data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -123,11 +123,11 @@ The MAX1820 EV kit features a shutdown mode that reduces the MAX1820/MAX1821 qui
 
 ## Table 1. Jumpers JU1 and JU4 Functions
 
-| SHUNT LOCATION   | SHDN PIN                                  | MAX1820/MAX1821 OUTPUT                    |
-|------------------|-------------------------------------------|-------------------------------------------|
-| 1, 2             | Connected to VIN                          | MAX1820, MAX1821 enabled                  |
-| 2, 3             | Connected to GND                          | Shutdown mode, disabled                   |
-| None             | External controller connected to SHDN pad | Logic high = enabled Logic low = disabled |
+| SHUNT LOCATION | SHDN PIN | MAX1820/MAX1821 OUTPUT |
+| - | - | - |
+| 1, 2 | Connected to VIN | MAX1820, MAX1821 enabled |
+| 2, 3 | Connected to GND | Shutdown mode, disabled |
+| None | External controller connected to SHDN pad | Logic high = enabled Logic low = disabled |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -141,10 +141,10 @@ Caution: Do not connect an external controller to the SHDN pad while a shunt is 
 
 Table 2. Jumpers JU2 and JU5 Functions
 
-| SHUNT LOCATION   | SKIP PIN         | OPERATING MODE                                                  |
-|------------------|------------------|-----------------------------------------------------------------|
-| 1, 2             | Connected to VIN | Forced PWM mode: PWM operation at all loads                     |
-| 2, 3             | Connected to GND | Normal mode: pulse skipping at light load and PWM at heavy load |
+| SHUNT LOCATION | SKIP PIN | OPERATING MODE |
+| - | - | - |
+| 1, 2 | Connected to VIN | Forced PWM mode: PWM operation at all loads |
+| 2, 3 | Connected to GND | Normal mode: pulse skipping at light load and PWM at heavy load |
 
 ## Clock Select (Top and Bottom Circuits)
 
@@ -152,10 +152,10 @@ The MAX1820 EV kit features a selectable clock input. The MAX1820/MAX1821's inte
 
 Table 3. Jumpers JU3 and JU6 Functions
 
-| SHUNT LOCATION   | SYNC PIN                             | OPERATING MODE                                                         |
-|------------------|--------------------------------------|------------------------------------------------------------------------|
-| Installed        | Connected to VIN                     | Internal 1MHz clock used                                               |
-| None             | Connected to SYNC pad through C4, C8 | External 13MHz sine- wave generator used to synchronize internal clock |
+| SHUNT LOCATION | SYNC PIN | OPERATING MODE |
+| - | - | - |
+| Installed | Connected to VIN | Internal 1MHz clock used |
+| None | Connected to SYNC pad through C4, C8 | External 13MHz sine- wave generator used to synchronize internal clock |
 
 <!-- image -->
 

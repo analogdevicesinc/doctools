@@ -11,12 +11,12 @@ The EV kit offers an option to select between fixed-frequency modulation (FFM) m
 
 The MAX9706 EV kit gain is jumper selectable. The EV kit  also  features  an  option  to  select  the  crossover  frequency between the stereo highpass outputs and the mono lowpass output. The MAX9706 shutdown supply current is only 0.5µA (typ).
 
-| DESIGNATION                    |   QTY | DESCRIPTION                                                       |
-|--------------------------------|-------|-------------------------------------------------------------------|
-| C3, C5                         |     2 | 0.1µF ±10%, 10V X7R ceramic capacitors (0402) TDK C1005X7R1A104K  |
-| C4, C6, C7, C10, C12, C13, C14 |     7 | 1µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K    |
-| C8, C9, C11                    |     3 | 0.47µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A474K |
-| U1                             |     1 | MAX9706ETX (36-pin TQFN-EP, 6mm x 6mm)                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C3, C5 | 2 | 0.1µF ±10%, 10V X7R ceramic capacitors (0402) TDK C1005X7R1A104K |
+| C4, C6, C7, C10, C12, C13, C14 | 7 | 1µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K |
+| C8, C9, C11 | 3 | 0.47µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A474K |
+| U1 | 1 | MAX9706ETX (36-pin TQFN-EP, 6mm x 6mm) |
 
 Component List continued on next page.
 
@@ -40,30 +40,30 @@ Component List continued on next page.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE    | IC PACKAGE                       |
-|--------------|---------------|----------------------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX9706EVKIT | 0°C to +70°C* | 36-TQFN-EP** (6mm x 6mm x 0.8mm) |
 
 ## Component List
 
-| DESIGNATION                                 | QTY                                         | DESCRIPTION                                                       |
-|---------------------------------------------|---------------------------------------------|-------------------------------------------------------------------|
-| OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION | OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION | OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION                       |
-| C1, C36                                     | 2                                           | 1000pF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H102K |
-| C2 †                                        | 1                                           | 100µF ±20%, 6.3V X5R ceramic capacitor (1210) TDK C3225X5R0J107M  |
-| C15-C35                                     | 0                                           | Not installed, capacitors (0603)                                  |
-| C37, C38                                    | 2                                           | 100pF ±10%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H101K  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION | OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION | OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION |
+| C1, C36 | 2 | 1000pF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H102K |
+| C2 † | 1 | 100µF ±20%, 6.3V X5R ceramic capacitor (1210) TDK C3225X5R0J107M |
+| C15-C35 | 0 | Not installed, capacitors (0603) |
+| C37, C38 | 2 | 100pF ±10%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H101K |
 
 ## MAX9706 Evaluation Kit
 
-| DESIGNATION                                 | QTY                                         | DESCRIPTION                                                           |
-|---------------------------------------------|---------------------------------------------|-----------------------------------------------------------------------|
-| OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION | OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION | OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION                           |
-| J1                                          | 1                                           | 3.5mm switched stereo jack                                            |
-| JU1-JU7                                     | 7                                           | 3-pin headers                                                         |
-| JU8                                         | 1                                           | 2-pin header                                                          |
-| L1                                          | 1                                           | Ferrite bead, 30 Ω at 100MHz, 10m Ω DCR, 5A (0805) TDK MPZ2012S300A   |
-| L2, L3, L10                                 | 3                                           | Ferrite beads, 100 Ω at 100MHz, 50m Ω DCR, 3A (0603) TDK MPZ1608S101A |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION | OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION | OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION |
+| J1 | 1 | 3.5mm switched stereo jack |
+| JU1-JU7 | 7 | 3-pin headers |
+| JU8 | 1 | 2-pin header |
+| L1 | 1 | Ferrite bead, 30 Ω at 100MHz, 10m Ω DCR, 5A (0805) TDK MPZ2012S300A |
+| L2, L3, L10 | 3 | Ferrite beads, 100 Ω at 100MHz, 50m Ω DCR, 3A (0603) TDK MPZ1608S101A |
 
 ## Procedures
 
@@ -78,21 +78,21 @@ The MAX9706 EV kit is fully assembled and tested. Follow the steps listed below 
 
 ## Component List (continued)
 
-| DESIGNATION                                 | QTY                                         | DESCRIPTION                                                                                       |
-|---------------------------------------------|---------------------------------------------|---------------------------------------------------------------------------------------------------|
-| OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION | OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION | OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION                                                       |
-| L4-L9                                       | 0                                           | Not installed, inductors Sumida CDRH6D38 series recommended                                       |
-| R1-R6                                       | 0                                           | Not installed, resistors (0603)                                                                   |
-| T1, T2, T3                                  | 0                                           | Not installed, common-mode chokes 50VDC, 1.5ADC, 600 Ω at 100MHz TDK ACM4532-601-2P-X recommended |
-| -                                           | 8                                           | Shunts                                                                                            |
-| -                                           | 1                                           | MAX9706 EV kit PC board                                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION | OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION | OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION |
+| L4-L9 | 0 | Not installed, inductors Sumida CDRH6D38 series recommended |
+| R1-R6 | 0 | Not installed, resistors (0603) |
+| T1, T2, T3 | 0 | Not installed, common-mode chokes 50VDC, 1.5ADC, 600 Ω at 100MHz TDK ACM4532-601-2P-X recommended |
+| - | 8 | Shunts |
+| - | 1 | MAX9706 EV kit PC board |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| Sumida USA | 847-545-6700 | 847-545-6720 | www.sumida.com        |
-| TDK        | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Sumida USA | 847-545-6700 | 847-545-6720 | www.sumida.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9706 EV kit when contacting these component suppliers.
 
@@ -134,13 +134,13 @@ The MAX9706 EV kit features an option to select the crossover frequency between 
 
 ## Table 1. Suggested Filtering Components for a 4 Ω Load with a 30kHz Cutoff Frequency
 
-| COMPONENT     | DESCRIPTION                                                        |
-|---------------|--------------------------------------------------------------------|
-| C21-C26       | 0.033µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E333K |
-| C27, C28, C29 | 0.15µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E154K  |
-| C30-C35       | 0.068µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E683K |
-| L4-L9         | 22µH ±20%, 1.3A inductors Sumida CDRH6D38-220                      |
-| R1-R6         | 22 Ω ±5% resistors (0603)                                          |
+| COMPONENT | DESCRIPTION |
+| - | - |
+| C21-C26 | 0.033µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E333K |
+| C27, C28, C29 | 0.15µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E154K |
+| C30-C35 | 0.068µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E683K |
+| L4-L9 | 22µH ±20%, 1.3A inductors Sumida CDRH6D38-220 |
+| R1-R6 | 22 Ω ±5% resistors (0603) |
 
 ## MAX9706 Evaluation Kit
 
@@ -160,10 +160,10 @@ The MAX9706/MAX9707 are designed to pass FCC Class B RF emissions without additi
 
 ## Table 2. Recommended EMI Filter Components
 
-| COMPONENT   | DESCRIPTION                                                             |
-|-------------|-------------------------------------------------------------------------|
-| C15-C20     | 100pF ±10%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H101K        |
-| T1, T2, T3  | Common-mode chokes, 50VDC, 1.5ADC, 600 Ω at 100MHz TDK ACM4532-601-2P-X |
+| COMPONENT | DESCRIPTION |
+| - | - |
+| C15-C20 | 100pF ±10%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H101K |
+| T1, T2, T3 | Common-mode chokes, 50VDC, 1.5ADC, 600 Ω at 100MHz TDK ACM4532-601-2P-X |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -185,10 +185,10 @@ Jumpers JU3 and JU4 provide an option to set the speaker and headphone amplifier
 
 ## Table 3. JU1 Jumper Selection ( SHDN )
 
-| SHUNT POSITION                                         | SHDN PIN                          | EV KIT FUNCTION                                                   |
-|--------------------------------------------------------|-----------------------------------|-------------------------------------------------------------------|
-| 1-2 (Default)                                          | High                              | Enabled                                                           |
-| 2-3                                                    | Low                               | Disabled                                                          |
+| SHUNT POSITION | SHDN PIN | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 (Default) | High | Enabled |
+| 2-3 | Low | Disabled |
 | None. External logic controller connected to SHDN pad. | Connected to external controller. | SHDN driven by external logic controller. Shutdown is active low. |
 
 See Table 5 for shunt positions. Note that the stereo speaker outputs are highpass-filtered by the crossover circuitry.  The  mono  speaker output is lowpass-filtered by the crossover circuitry while the stereo headphone output has full bandwidth.
@@ -203,21 +203,21 @@ The MAX9706 EV kit provides a SYNCIN PC board pad that allows the MAX9706/MAX970
 
 ## Table 4. JU2 Jumper Selection (MGAIN Offset)
 
-| SHUNT POSITION   | MGAIN PIN   |   MONO AMPLIFIER GAIN OFFSET (dB) |
-|------------------|-------------|-----------------------------------|
-| 1-2*             | High        |                              -7.5 |
-| Not Installed*   | Unconnected |                              -6.0 |
-| 2-3*             | Low         |                              -4.5 |
+| SHUNT POSITION | MGAIN PIN | MONO AMPLIFIER GAIN OFFSET (dB) |
+| - | - | - |
+| 1-2* | High | -7.5 |
+| Not Installed* | Unconnected | -6.0 |
+| 2-3* | Low | -4.5 |
 
 ## Table 5. JU3 and JU4 Jumper Selection (GAIN)
 
-| SHUNT POSITION   | SHUNT POSITION   | SPEAKER GAIN (dB) JU8 INSTALLED JU2 NOT INSTALLED   | HEADPHONE GAIN (dB) JU8 NOT INSTALLED   |
-|------------------|------------------|-----------------------------------------------------|-----------------------------------------|
-| JU3 (GAIN2)      | JU4 (GAIN1)      | SPEAKER GAIN (dB) JU8 INSTALLED JU2 NOT INSTALLED   | HEADPHONE GAIN (dB) JU8 NOT INSTALLED   |
-| 2-3 (Low)        | 2-3 (Low)        | +9.0                                                | 0                                       |
-| 2-3 (Low)        | 1-2 (High)       | +10.5                                               | 0                                       |
-| 1-2 (High)       | 2-3 (Low)        | +12.0                                               | +3                                      |
-| 1-2 (High)       | 1-2 (High)       | +13.5                                               | +3                                      |
+| SHUNT POSITION | SHUNT POSITION | SPEAKER GAIN (dB) JU8 INSTALLED JU2 NOT INSTALLED | HEADPHONE GAIN (dB) JU8 NOT INSTALLED |
+| - | - | - | - |
+| JU3 (GAIN2) | JU4 (GAIN1) | SPEAKER GAIN (dB) JU8 INSTALLED JU2 NOT INSTALLED | HEADPHONE GAIN (dB) JU8 NOT INSTALLED |
+| 2-3 (Low) | 2-3 (Low) | +9.0 | 0 |
+| 2-3 (Low) | 1-2 (High) | +10.5 | 0 |
+| 1-2 (High) | 2-3 (Low) | +12.0 | +3 |
+| 1-2 (High) | 1-2 (High) | +13.5 | +3 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -229,21 +229,21 @@ Jumper JU8 selects between the speaker mode and the headphone mode for the MAX97
 
 ## Table 6. JU5 and JU6 Jumper Selection (Crossover Frequency)
 
-| SHUNT POSITION   | SHUNT POSITION   |                          |
-|------------------|------------------|--------------------------|
-| JU5 (FS0)        | JU6 (FS1)        | CROSSOVER FREQUENCY (Hz) |
-| 2-3 (Low)        | 2-3 (Low)        | 800                      |
-| 2-3 (Low)        | 1-2 (High)       | 1066.7                   |
-| 1-2 (High)       | 2-3 (Low)        | 1600                     |
-| 1-2 (High)       | 1-2 (High)       | 2133.3                   |
+| SHUNT POSITION | SHUNT POSITION |  |
+| - | - | - |
+| JU5 (FS0) | JU6 (FS1) | CROSSOVER FREQUENCY (Hz) |
+| 2-3 (Low) | 2-3 (Low) | 800 |
+| 2-3 (Low) | 1-2 (High) | 1066.7 |
+| 1-2 (High) | 2-3 (Low) | 1600 |
+| 1-2 (High) | 1-2 (High) | 2133.3 |
 
 ## Table 7. JU7 Jumper Selection (Switching Frequency)
 
-| SHUNT POSITION                                                | SYNC_IN CONNECTED TO                       | OPERATING MODE                             |
-|---------------------------------------------------------------|--------------------------------------------|--------------------------------------------|
-| 1-2 (Default)                                                 | VDD                                        | SSM with f OSC = 1150kHz ± 50kHz           |
-| Not Installed                                                 | Unconnected                                | FFM with f OSC = 1340kHz                   |
-| 2-3                                                           | GND                                        | FFM with f OSC = 1100kHz                   |
+| SHUNT POSITION | SYNC_IN CONNECTED TO | OPERATING MODE |
+| - | - | - |
+| 1-2 (Default) | VDD | SSM with f OSC = 1150kHz ± 50kHz |
+| Not Installed | Unconnected | FFM with f OSC = 1340kHz |
+| 2-3 | GND | FFM with f OSC = 1100kHz |
 | Not Installed. External clock source connected to SYNCIN pad. | External clock source from 1MHz to 1.5MHz. | FFM with f OSC = external clock frequency. |
 
 <!-- image -->
@@ -258,11 +258,11 @@ To evaluate the MAX9707, replace the MAX9706 IC with the MAX9707 IC. Refer to th
 
 ## Table 8. JU8 Jumper Selection (SPKR/HP)
 
-| SHUNT POSITION                           | EV KIT FUNCTION       |
-|------------------------------------------|-----------------------|
-| Not Installed                            | Forced headphone mode |
-| Installed (No headphone plugged into J1) | Speaker mode          |
-| Installed (Headphone plugged into J1)    | Headphone mode        |
+| SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| Not Installed | Forced headphone mode |
+| Installed (No headphone plugged into J1) | Speaker mode |
+| Installed (Headphone plugged into J1) | Headphone mode |
 
 ## MAX9706 Evaluation Kit
 

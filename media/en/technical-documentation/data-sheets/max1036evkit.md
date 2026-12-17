@@ -7,14 +7,14 @@ The provided Windows 95/98 ® software uses the parallel (printer) port of an IB
 
 Order the MAX1036EVKIT for comprehensive evaluation of the MAX1036, using a PC with an available parallel port.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| C1-C4         |     4 | 0.22µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A224KT          |
-| C5            |     1 | 100pF ±5%, 50V COG ceramic capacitor (0603) TDK C1608C0G1H101JT             |
-| C6, C7        |     2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104KT           |
-| D1-D4         |     4 | Zener diodes, Vz = 5.1V (3-pin SOT23) Diodes Inc. BZX84C5V1 Top mark KZ2/Z2 |
-| J1            |     1 | Male DB25 right-angle plug                                                  |
-| R1-R4         |     4 | 14 Ω ±1% resistors (0603)                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 0.22µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A224KT |
+| C5 | 1 | 100pF ±5%, 50V COG ceramic capacitor (0603) TDK C1608C0G1H101JT |
+| C6, C7 | 2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104KT |
+| D1-D4 | 4 | Zener diodes, Vz = 5.1V (3-pin SOT23) Diodes Inc. BZX84C5V1 Top mark KZ2/Z2 |
+| J1 | 1 | Male DB25 right-angle plug |
+| R1-R4 | 4 | 14 Ω ±1% resistors (0603) |
 
 Windows 95/98 is a registered trademark of Microsoft Corp.
 
@@ -31,39 +31,39 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX1036EVKIT | 0°C to +70°C | 8 SOT23      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1036EVKIT | 0°C to +70°C | 8 SOT23 |
 
 ## MAX1036 EV Kit Files
 
-| FILE        | FUNCTION                                   |
-|-------------|--------------------------------------------|
+| FILE | FUNCTION |
+| - | - |
 | INSTALL.EXE | Installs the EV kit files on your computer |
-| MAX1036.EXE | Application program                        |
+| MAX1036.EXE | Application program |
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                   |
-|--------------------|-------|-----------------------------------------------|
-| R5, R7             |     2 | Open (1206) (not installed)                   |
-| R6, R8, R9, R13    |     4 | 47k Ω ±5% resistors (1206)                    |
-| R10, R12, R14, R16 |     4 | 100 Ω ±5% resistors (1206)                    |
-| R11, R15           |     2 | 4.7k Ω ±5% resistors (0603)                   |
-| U1                 |     1 | MAX1036EKA (8-pin SOT23) Top mark: AAJE       |
-| U2                 |     1 | Logic inverter (14-pin SO), open drain 74HC05 |
-| None               |     1 | PC board, MAX1036 EV kit                      |
-| None               |     1 | 3.5in software disk, MAX1036 EV kit           |
-| None               |     1 | MAX1036 data sheet                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R5, R7 | 2 | Open (1206) (not installed) |
+| R6, R8, R9, R13 | 4 | 47k Ω ±5% resistors (1206) |
+| R10, R12, R14, R16 | 4 | 100 Ω ±5% resistors (1206) |
+| R11, R15 | 2 | 4.7k Ω ±5% resistors (0603) |
+| U1 | 1 | MAX1036EKA (8-pin SOT23) Top mark: AAJE |
+| U2 | 1 | Logic inverter (14-pin SO), open drain 74HC05 |
+| None | 1 | PC board, MAX1036 EV kit |
+| None | 1 | 3.5in software disk, MAX1036 EV kit |
+| None | 1 | MAX1036 data sheet |
 
 ## MAX1036 Evaluation Kit
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | WEBSITE               |
-|-------------|--------------|-----------------------|
-| Diodes Inc. | 805-446-4800 | www.diodes.com        |
-| TDK         | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Inc. | 805-446-4800 | www.diodes.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Please indicate you are using the MAX1036 when contacting these component suppliers.
 

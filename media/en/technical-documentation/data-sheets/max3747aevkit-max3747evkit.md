@@ -11,21 +11,21 @@ The  EV  kit  provides  input  and  output  test  points  and jumpers for all TT
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Component List
 
-| DESIGNATION       |   QTY | DESCRIPTION                            |
-|-------------------|-------|----------------------------------------|
-| C4, C14, C15      |     3 | 0.1 µ F 10% Ceramic Capacitor (0402)   |
-| C6- C13           |     8 | 0.1 µ F 10% Ceramic Capacitor (0201)   |
-| C3                |     1 | 0.1 µ F 10% Ceramic Capacitor (0603)   |
-| C1                |     1 | 33 µ F 10% Tantalum Capacitor (B CASE) |
-| C2                |     1 | 10 µ F 10% Tantalum Capacitor (B CASE) |
-| C5                |     1 | 100pF 10% Ceramic Capacitor (0201)     |
-| C16               |     1 | OPEN                                   |
-| D1                |     1 | LED                                    |
-| J10-J11, TP1- TP4 |     6 | Test Point DIGIKEY 5000K- ND           |
-| J1-J8             |     8 | SMA EDGE MOUNT, Round Contact          |
-| J9                |     1 | SMB PC MOUNT                           |
-| JU1               |     1 | Jumper Block 3 pins + 1 0.1'           |
-| JU2, JU3          |     2 | Jumper Block 3 pins 0.1'               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C4, C14, C15 | 3 | 0.1 µ F 10% Ceramic Capacitor (0402) |
+| C6- C13 | 8 | 0.1 µ F 10% Ceramic Capacitor (0201) |
+| C3 | 1 | 0.1 µ F 10% Ceramic Capacitor (0603) |
+| C1 | 1 | 33 µ F 10% Tantalum Capacitor (B CASE) |
+| C2 | 1 | 10 µ F 10% Tantalum Capacitor (B CASE) |
+| C5 | 1 | 100pF 10% Ceramic Capacitor (0201) |
+| C16 | 1 | OPEN |
+| D1 | 1 | LED |
+| J10-J11, TP1- TP4 | 6 | Test Point DIGIKEY 5000K- ND |
+| J1-J8 | 8 | SMA EDGE MOUNT, Round Contact |
+| J9 | 1 | SMB PC MOUNT |
+| JU1 | 1 | Jumper Block 3 pins + 1 0.1' |
+| JU2, JU3 | 2 | Jumper Block 3 pins 0.1' |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -38,29 +38,29 @@ Features
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_ Ordering Information
 
-| PART TEMP. RANGE                       | IC PACKAGE   |
-|----------------------------------------|--------------|
-| MAX3747/3747A EVKIT -40 ° C to +85 ° C | 10 µ MAX     |
+| PART TEMP. RANGE | IC PACKAGE |
+| - | - |
+| MAX3747/3747A EVKIT -40 ° C to +85 ° C | 10 µ MAX |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_ Component List (cont.)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                 |
-|---------------|-------|---------------------------------------------|
-| L1            |     1 | 47nH Inductor                               |
-| Ro, R1        |     2 | 49.9 Ω , 1% resistor (0402)                 |
-| R10           |     1 | 442 Ω , 1% resistor (0402)                  |
-| R11           |     1 | 4.53k Ω , 1% resistor (0402)                |
-| R12           |     1 | 2.37k Ω , 1% resistor (0402)                |
-| R13           |     1 | 768 Ω , 1% resistor (0402)                  |
-| R2            |     1 | 5k Ω , variable resistor BOURNS 3296W-1-502 |
-| R3, R4        |     2 | OPEN                                        |
-| R5            |     1 | 4.75k Ω , 1% resistor (0402)                |
-| R6            |     1 | 10.0k Ω , 1% resistor (0402)                |
-| R8            |     1 | 4.99k Ω , 1% resistor (0402)                |
-| R9            |     1 | 2.61k Ω , 1% resistor (0402)                |
-| U1            |     1 | MAX3747/MAX3747AEUB                         |
-| U2            |     1 | SMT 0.5 pitch SMT dipswitch (8 position)    |
-| U3            |     1 | MAX4429ESA                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 47nH Inductor |
+| Ro, R1 | 2 | 49.9 Ω , 1% resistor (0402) |
+| R10 | 1 | 442 Ω , 1% resistor (0402) |
+| R11 | 1 | 4.53k Ω , 1% resistor (0402) |
+| R12 | 1 | 2.37k Ω , 1% resistor (0402) |
+| R13 | 1 | 768 Ω , 1% resistor (0402) |
+| R2 | 1 | 5k Ω , variable resistor BOURNS 3296W-1-502 |
+| R3, R4 | 2 | OPEN |
+| R5 | 1 | 4.75k Ω , 1% resistor (0402) |
+| R6 | 1 | 10.0k Ω , 1% resistor (0402) |
+| R8 | 1 | 4.99k Ω , 1% resistor (0402) |
+| R9 | 1 | 2.61k Ω , 1% resistor (0402) |
+| U1 | 1 | MAX3747/MAX3747AEUB |
+| U2 | 1 | SMT 0.5 pitch SMT dipswitch (8 position) |
+| U3 | 1 | MAX4429ESA |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -74,12 +74,12 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_ Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| Digi-Key   | 218-681-6674 | 218-681-3380 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Murata     | 814-237-1431 | 814-238-0490 |
-| AVX        | 803-946-0690 | 803-626-3123 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Digi-Key | 218-681-6674 | 218-681-3380 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| AVX | 803-946-0690 | 803-626-3123 |
 
 Note: Please indicate that you are using the MAX3747/MAX3474A when ordering from these suppliers.
 

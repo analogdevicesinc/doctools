@@ -7,30 +7,30 @@ The MAX4104 EV kit can also be used to evaluate the MAX4105, MAX4304, and MAX430
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE    | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX4104EVKIT | -40°C to +85°C | 8 SO         |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX4104EVKIT | -40°C to +85°C | 8 SO |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| C1, C3        |     2 | 10µF, 10V, 20% tantalum capacitors AVX TAJB106M010 or Sprague 293D106X0010B |
-| C2, C4        |     2 | 0.1µF 10% ceramic capacitors                                                |
-| IN, OUT       |     2 | SMA connectors                                                              |
-| R1, R2        |     2 | 49.9 Ω , 1% resistors                                                       |
-| R F           |     1 | 22 Ω , 5% resistor                                                          |
-| R G           |     0 | Open                                                                        |
-| U1            |     1 | MAX4104ESA                                                                  |
-| None          |     1 | MAX4104 PC board                                                            |
-| None          |     1 | MAX4104/MAX4105/MAX4304/ MAX4305 data sheet                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 10µF, 10V, 20% tantalum capacitors AVX TAJB106M010 or Sprague 293D106X0010B |
+| C2, C4 | 2 | 0.1µF 10% ceramic capacitors |
+| IN, OUT | 2 | SMA connectors |
+| R1, R2 | 2 | 49.9 Ω , 1% resistors |
+| R F | 1 | 22 Ω , 5% resistor |
+| R G | 0 | Open |
+| U1 | 1 | MAX4104ESA |
+| None | 1 | MAX4104 PC board |
+| None | 1 | MAX4104/MAX4105/MAX4304/ MAX4305 data sheet |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 803-946-0690 | 803-626-3123 |
-| Sprague    | 603-224-1961 | 603-224-1430 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Sprague | 603-224-1961 | 603-224-1430 |
 
 Note: Please indicate that you are using the MAX4104 when contacting these component suppliers.
 

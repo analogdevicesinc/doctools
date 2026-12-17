@@ -9,12 +9,12 @@ The MAX4090 can also be used to drive DC-coupled, 150 Ω back-terminated video l
 
 The MAX4090  EV  kit PCB  comes  with the MAX4090AAUT+ installed. The MAX4090 EV kit can also be used to evaluate the MAX4090EUT+. Contact the factory for free samples of the pin-compatible MAX4090EUT+ device.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| C1, C2        |     2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K   |
-| C3, C4        |     2 | 22µF ±10%, 16V X5R ceramic capacitors (1210) Murata GRM32ER61C226K |
-| C5            |     1 | Not installed, capacitor (6.3mm x 6mm)                             |
-| C6            |     1 | 10µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C3, C4 | 2 | 22µF ±10%, 16V X5R ceramic capacitors (1210) Murata GRM32ER61C226K |
+| C5 | 1 | Not installed, capacitor (6.3mm x 6mm) |
+| C6 | 1 | 10µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106K |
 
 <!-- image -->
 
@@ -32,27 +32,27 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX4090EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                   |
-|---------------|-------|---------------------------------------------------------------|
-| IN, OUT       |     2 | 75 Ω BNC female jacks                                         |
-| JU1           |     1 | 3-pin header                                                  |
-| R1, R2        |     2 | 75 Ω ±1% resistors (0603)                                     |
-| U1            |     1 | Video buffer with sync-tip clamp (6 SOT23) Maxim MAX4090AAUT+ |
-| -             |     1 | Shunt                                                         |
-| -             |     1 | MAX4090 Evaluation Kit+                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| IN, OUT | 2 | 75 Ω BNC female jacks |
+| JU1 | 1 | 3-pin header |
+| R1, R2 | 2 | 75 Ω ±1% resistors (0603) |
+| U1 | 1 | Video buffer with sync-tip clamp (6 SOT23) Maxim MAX4090AAUT+ |
+| - | 1 | Shunt |
+| - | 1 | MAX4090 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -103,10 +103,10 @@ Jumper JU1 controls the shutdown pin ( SHDN )  of  the MAX4090A IC. See Table 1 
 
 ## Table 1. JU1 Jumper Selection ( SHDN )
 
-| SHUNT POSITION   | DESCRIPTION                                         |
-|------------------|-----------------------------------------------------|
-| 1-2*             | SHDN pin connected to VCC MAX4090A enabled          |
-| 2-3              | SHDN pin connected to GND MAX4090A in shutdown mode |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2* | SHDN pin connected to VCC MAX4090A enabled |
+| 2-3 | SHDN pin connected to GND MAX4090A in shutdown mode |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -7,20 +7,20 @@ This EV kit is a fully assembled and tested surfacemount circuit board. Addition
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| C1            |     1 | 68µF, 20V tantalum capacitor Sprague 593D686X0020E2W AVX TPSE686M020R0150   |
-| C2, C3        |     2 | 100µF, 16V tantalum capacitors Sprague 593D107X0016E2W AVX TPSE107M016R0100 |
-| C4, C5        |     2 | 0.1µF ceramic capacitors Vitramon VT1206Y104KXA                             |
-| D1            |     1 | 3A, 40V Schottky diode Nihon NSQ03A04 Motorola MBRU340T3                    |
-| L1            |     1 | 22µH inductor Sumida CDRH125-220                                            |
-| N1            |     1 | N-channel MOSFET (SOT-223) Motorola MMFT3055EL                              |
-| R1            |     1 | 0.050 Ω , 1% resistor (SMT) Dale WSL-2010-R050-F IRC LR2010-01-R050-F       |
-| U1            |     1 | Maxim MAX608ESA (SO-8)                                                      |
-| JU1           |     1 | 3-pin header                                                                |
-| None          |     1 | Shunt                                                                       |
-| None          |     1 | Printed circuit board                                                       |
-| None          |     1 | MAX608 data sheet                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 68µF, 20V tantalum capacitor Sprague 593D686X0020E2W AVX TPSE686M020R0150 |
+| C2, C3 | 2 | 100µF, 16V tantalum capacitors Sprague 593D107X0016E2W AVX TPSE107M016R0100 |
+| C4, C5 | 2 | 0.1µF ceramic capacitors Vitramon VT1206Y104KXA |
+| D1 | 1 | 3A, 40V Schottky diode Nihon NSQ03A04 Motorola MBRU340T3 |
+| L1 | 1 | 22µH inductor Sumida CDRH125-220 |
+| N1 | 1 | N-channel MOSFET (SOT-223) Motorola MMFT3055EL |
+| R1 | 1 | 0.050 Ω , 1% resistor (SMT) Dale WSL-2010-R050-F IRC LR2010-01-R050-F |
+| U1 | 1 | Maxim MAX608ESA (SO-8) |
+| JU1 | 1 | 3-pin header |
+| None | 1 | Shunt |
+| None | 1 | Printed circuit board |
+| None | 1 | MAX608 data sheet |
 
 <!-- image -->
 
@@ -37,21 +37,21 @@ This EV kit is a fully assembled and tested surfacemount circuit board. Addition
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART           | TEMP. RANGE   | BOARD TYPE    |
-|----------------|---------------|---------------|
-| MAX608EVKIT-SO | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX608EVKIT-SO | 0°C to +70°C | Surface Mount |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER        | PHONE          | FAX            |
-|-----------------|----------------|----------------|
-| AVX             | (803) 946-0690 | (803) 626-3123 |
-| Dale            | (402) 564-3131 | (402) 563-6418 |
-| IRC             | (512) 992-7900 | (512) 992-3377 |
-| Motorola        | (602) 303-5454 | (602) 994-6430 |
-| Nihon           | (805) 867-2555 | (805) 867-2698 |
-| Sprague         | (603) 224-1961 | (603) 224-1430 |
-| Sumida          | (708) 956-0666 | (708) 956-0702 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | (803) 946-0690 | (803) 626-3123 |
+| Dale | (402) 564-3131 | (402) 563-6418 |
+| IRC | (512) 992-7900 | (512) 992-3377 |
+| Motorola | (602) 303-5454 | (602) 994-6430 |
+| Nihon | (805) 867-2555 | (805) 867-2698 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
+| Sumida | (708) 956-0666 | (708) 956-0702 |
 | Vishay/Vitramon | (203) 268-6261 | (203) 452-5670 |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
@@ -72,10 +72,10 @@ The 3-pin header JU1 selects shutdown mode. Table 1 lists the selectable jumper 
 
 ## Table 1.  Jumper JU1 Functions
 
-| SHUNT LOCATION   | SHDN PIN         | MAX608 OUTPUT                      |
-|------------------|------------------|------------------------------------|
-| 2 & 3            | Connected to VIN | Shutdown mode, V OUT = V IN - 0.4V |
-| 1 & 2            | Connected to GND | MAX608 enabled, V OUT = 5.0V       |
+| SHUNT LOCATION | SHDN PIN | MAX608 OUTPUT |
+| - | - | - |
+| 2 & 3 | Connected to VIN | Shutdown mode, V OUT = V IN - 0.4V |
+| 1 & 2 | Connected to GND | MAX608 enabled, V OUT = 5.0V |
 
 ## Inductor Selection
 

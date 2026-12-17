@@ -39,8 +39,8 @@ Three High-Current Op Amps (±50mA)
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17106EVKIT+ | EV Kit |
 
 Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Corp.
@@ -51,34 +51,34 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## Component List
 
-| DESIGNATION                                                 |   QTY | DESCRIPTION                                                                                   |
-|-------------------------------------------------------------|-------|-----------------------------------------------------------------------------------------------|
-| C1, C2                                                      |     2 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M or TDK C1608X5R0J106M  |
-| C3, C4                                                      |     2 | 4.7 F F Q 10%, 16V X5R ceramic capacitors (1206) Murata GRM319R61C475KA or TDK C3216X5R1C475K |
-| C5                                                          |     1 | 1 F F Q 20%, 50V X5R ceramic capacitor (1206) Murata GRM31MR61H105M or TDK C3216X5R1H105M     |
-| C6, C7, C10, C114, C116, C121-C124, C214, C216, C221, C222, |    15 | 1 F F Q 10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K or TDK C1608X5R1A105K    |
-| C8                                                          |     1 | 1 F F Q 20%, 10V X5R ceramic capacitor (0805) Murata GRM219R61A105M or TDK C2012X5R1A105M     |
-| C9, C11-C19                                                 |    10 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K or TDK C1608X7R1H104K  |
-| C20, C120, C220                                             |     3 | 3300pF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H332K or TDK C1608X7R1H332K   |
-| C21                                                         |     1 | 220pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H221K or TDK C1608X7R1H221K     |
-| C22                                                         |     1 | 47pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H470J or TDK C1608C0G1H470J       |
-| C23-C26                                                     |     0 | Not installed, ceramic capacitors (0603)                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M or TDK C1608X5R0J106M |
+| C3, C4 | 2 | 4.7 F F Q 10%, 16V X5R ceramic capacitors (1206) Murata GRM319R61C475KA or TDK C3216X5R1C475K |
+| C5 | 1 | 1 F F Q 20%, 50V X5R ceramic capacitor (1206) Murata GRM31MR61H105M or TDK C3216X5R1H105M |
+| C6, C7, C10, C114, C116, C121-C124, C214, C216, C221, C222, | 15 | 1 F F Q 10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K or TDK C1608X5R1A105K |
+| C8 | 1 | 1 F F Q 20%, 10V X5R ceramic capacitor (0805) Murata GRM219R61A105M or TDK C2012X5R1A105M |
+| C9, C11-C19 | 10 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K or TDK C1608X7R1H104K |
+| C20, C120, C220 | 3 | 3300pF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H332K or TDK C1608X7R1H332K |
+| C21 | 1 | 220pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H221K or TDK C1608X7R1H221K |
+| C22 | 1 | 47pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H470J or TDK C1608C0G1H470J |
+| C23-C26 | 0 | Not installed, ceramic capacitors (0603) |
 
-| DESIGNATION                                    |   QTY | DESCRIPTION                                                                                                   |
-|------------------------------------------------|-------|---------------------------------------------------------------------------------------------------------------|
-| C27                                            |     0 | Not installed, ceramic capacitor (1206)                                                                       |
-| C28, C118, C119, C218, C219                    |     5 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J or TDK C1608C0G1H220J                      |
-| C29                                            |     1 | 100pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J or TDK C1608C0G1H101J                      |
-| C101, C103- C110, C117, C201, C203- C210, C217 |    20 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K or TDK C1608X7R1C104K                  |
-| C102, C113, C115, C202, C213, C215             |     6 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106M or TDK C2012X5R0J106M                  |
-| C111, C112, C211, C212                         |     4 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J or TDK C1608C0G1H100J                      |
-| D1                                             |     1 | 3A, 30V Schottky diode (M-Flat) Toshiba CMS02(TE12L,Q)                                                        |
-| D2                                             |     1 | 1A, 60V Schottky diode (SOD123F) Central Semi CMMSH1-60+ (Top Mark: CS60F)                                    |
-| D3, D4                                         |     2 | 200mA, 100V dual diodes (SOT23) Fairchild MMBD4148SE or (Top Mark: D4) Central Semi CMPD7000+ (Top Mark: C5C) |
-| D101, D201                                     |     2 | Green LEDs (0603)                                                                                             |
-| FB101, FB201                                   |     0 | Not installed, ferrite beads (0603)                                                                           |
-| JU1-JU8                                        |     8 | 2-pin headers                                                                                                 |
-| JU101                                          |     1 | 3-pin header                                                                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C27 | 0 | Not installed, ceramic capacitor (1206) |
+| C28, C118, C119, C218, C219 | 5 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J or TDK C1608C0G1H220J |
+| C29 | 1 | 100pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J or TDK C1608C0G1H101J |
+| C101, C103- C110, C117, C201, C203- C210, C217 | 20 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K or TDK C1608X7R1C104K |
+| C102, C113, C115, C202, C213, C215 | 6 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106M or TDK C2012X5R0J106M |
+| C111, C112, C211, C212 | 4 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J or TDK C1608C0G1H100J |
+| D1 | 1 | 3A, 30V Schottky diode (M-Flat) Toshiba CMS02(TE12L,Q) |
+| D2 | 1 | 1A, 60V Schottky diode (SOD123F) Central Semi CMMSH1-60+ (Top Mark: CS60F) |
+| D3, D4 | 2 | 200mA, 100V dual diodes (SOT23) Fairchild MMBD4148SE or (Top Mark: D4) Central Semi CMPD7000+ (Top Mark: C5C) |
+| D101, D201 | 2 | Green LEDs (0603) |
+| FB101, FB201 | 0 | Not installed, ferrite beads (0603) |
+| JU1-JU8 | 8 | 2-pin headers |
+| JU101 | 1 | 3-pin header |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -88,34 +88,34 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## Component List (continued)
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                          |
-|-------------------------------|-------|------------------------------------------------------|
-| L1                            |     1 | 3.6 F H, 1.8A power inductor Sumida CMD6D11BNP-3R6MC |
-| L2                            |     1 | 3.3 F H, 0.86A power inductor Sumida CDRH4D11-3R3MC  |
-| R1, R21                       |     2 | 100k I Q 5% resistors (0603)                         |
-| R2, R23-R27                   |     0 | Not installed, resistors (0603)                      |
-| R3-R6, R108, R109, R208, R209 |     8 | 2k I Q 5% resistors (0603)                           |
-| R7, R8                        |     2 | 200 I Q 5% resistors (0603)                          |
-| R9                            |     1 | 20k I Q 5% resistor (0603)                           |
-| R10                           |     1 | 118k I Q 1% resistor (0603)                          |
-| R11                           |     1 | 187k I Q 1% resistor (0603)                          |
-| R12                           |     1 | 34k I Q 1% resistor (0603)                           |
-| R13                           |     1 | 237k I Q 1% resistor (0603)                          |
-| R14                           |     1 | 10k I Q 1% resistor (0603)                           |
-| R15-R20                       |     6 | 200k I Q 1% resistors (0603)                         |
-| R22                           |     1 | 24.9k I Q 1% resistor (0603)                         |
-| R28                           |     1 | 6.19k I Q 1% resistor (0603)                         |
-| R29                           |     1 | 12.1k I Q 1% resistor (0603)                         |
-| R30                           |     1 | 4.02k I Q 1% resistor (0603)                         |
-| R31                           |     1 | 4.99k I Q 1% resistor (0603)                         |
-| R32                           |     1 | 49.9k I Q 1% resistor (0603)                         |
-| R101, R201                    |     2 | 0 I Q 5% resistors (0603)                            |
-| R102, R202                    |     2 | 220 I Q 5% resistors (0603)                          |
-| R103, R203                    |     2 | 10k I Q 5% resistors (0603)                          |
-| R104, R204                    |     2 | 2.2k I Q 5% resistors (0603)                         |
-| R105, R205                    |     2 | 1.5k I Q 5% resistors (0603)                         |
-| R106, R107, R206, R207        |     4 | 27 I Q 5% resistors (0603)                           |
-| RT1                           |     1 | 10k I Q 5% thermistor (0603) Murata NCP18XH103J03    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 3.6 F H, 1.8A power inductor Sumida CMD6D11BNP-3R6MC |
+| L2 | 1 | 3.3 F H, 0.86A power inductor Sumida CDRH4D11-3R3MC |
+| R1, R21 | 2 | 100k I Q 5% resistors (0603) |
+| R2, R23-R27 | 0 | Not installed, resistors (0603) |
+| R3-R6, R108, R109, R208, R209 | 8 | 2k I Q 5% resistors (0603) |
+| R7, R8 | 2 | 200 I Q 5% resistors (0603) |
+| R9 | 1 | 20k I Q 5% resistor (0603) |
+| R10 | 1 | 118k I Q 1% resistor (0603) |
+| R11 | 1 | 187k I Q 1% resistor (0603) |
+| R12 | 1 | 34k I Q 1% resistor (0603) |
+| R13 | 1 | 237k I Q 1% resistor (0603) |
+| R14 | 1 | 10k I Q 1% resistor (0603) |
+| R15-R20 | 6 | 200k I Q 1% resistors (0603) |
+| R22 | 1 | 24.9k I Q 1% resistor (0603) |
+| R28 | 1 | 6.19k I Q 1% resistor (0603) |
+| R29 | 1 | 12.1k I Q 1% resistor (0603) |
+| R30 | 1 | 4.02k I Q 1% resistor (0603) |
+| R31 | 1 | 4.99k I Q 1% resistor (0603) |
+| R32 | 1 | 49.9k I Q 1% resistor (0603) |
+| R101, R201 | 2 | 0 I Q 5% resistors (0603) |
+| R102, R202 | 2 | 220 I Q 5% resistors (0603) |
+| R103, R203 | 2 | 10k I Q 5% resistors (0603) |
+| R104, R204 | 2 | 2.2k I Q 5% resistors (0603) |
+| R105, R205 | 2 | 1.5k I Q 5% resistors (0603) |
+| R106, R107, R206, R207 | 4 | 27 I Q 5% resistors (0603) |
+| RT1 | 1 | 10k I Q 5% thermistor (0603) Murata NCP18XH103J03 |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -125,48 +125,48 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 * EP = Exposed pad.
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                   |
-|------------------------|-------|---------------------------------------------------------------|
-| RT2                    |     0 | Not installed, thermistor (0603)                              |
-| U1                     |     1 | TFT LCD power system (56 TQFN-EP*) Maxim MAX17106ETN+         |
-| U101, U201             |     2 | 32-bit microcontrollers (68 QFN-EP*) Maxim MAXQ2000-RAX+      |
-| U102, U202             |     2 | 93C46 type 3-wire E 2 PROMs (8 SO)                            |
-| U103, U203             |     2 | UART-to-USB converters (32 TQFP)                              |
-| U104, U204             |     2 | 3.3V regulators (5 SC70) Maxim MAX8511EXK33+T (Top Mark: AEI) |
-| U105, U205             |     2 | 2.5V regulators (5 SC70) Maxim MAX8511EXK25+T (Top Mark: ADV) |
-| U106, U107, U206, U207 |     4 | Low-voltage level translators (10 F MAX M ) Maxim MAX1840EUB+ |
-| USB1, USB2             |     2 | USB type-B right-angle female receptacles                     |
-| Y101, Y201             |     2 | 16MHz crystals Hong Kong X'tals SSM1600000E18FAF              |
-| Y102, Y202             |     2 | 6MHz crystals Hong Kong X'tals SSL6000000E18FAF               |
-| -                      |     2 | USB type-A male to USB type-B male receptacle, 6ft, beige     |
-| -                      |     9 | Shunts (JU1-JU8, JU101)                                       |
-| -                      |     1 | PCB: MAX17106 EVALUATION KIT+                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| RT2 | 0 | Not installed, thermistor (0603) |
+| U1 | 1 | TFT LCD power system (56 TQFN-EP*) Maxim MAX17106ETN+ |
+| U101, U201 | 2 | 32-bit microcontrollers (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U102, U202 | 2 | 93C46 type 3-wire E 2 PROMs (8 SO) |
+| U103, U203 | 2 | UART-to-USB converters (32 TQFP) |
+| U104, U204 | 2 | 3.3V regulators (5 SC70) Maxim MAX8511EXK33+T (Top Mark: AEI) |
+| U105, U205 | 2 | 2.5V regulators (5 SC70) Maxim MAX8511EXK25+T (Top Mark: ADV) |
+| U106, U107, U206, U207 | 4 | Low-voltage level translators (10 F MAX M ) Maxim MAX1840EUB+ |
+| USB1, USB2 | 2 | USB type-B right-angle female receptacles |
+| Y101, Y201 | 2 | 16MHz crystals Hong Kong X'tals SSM1600000E18FAF |
+| Y102, Y202 | 2 | 6MHz crystals Hong Kong X'tals SSL6000000E18FAF |
+| - | 2 | USB type-A male to USB type-B male receptacle, 6ft, beige |
+| - | 9 | Shunts (JU1-JU8, JU101) |
+| - | 1 | PCB: MAX17106 EVALUATION KIT+ |
 
 ## MAX17106 Evaluation Kit
 
 ## Component Suppliers
 
-| SUPPLIER                                    | PHONE        | WEBSITE                     |
-|---------------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.                 | 631-435-1110 | www.centralsemi.com         |
-| Fairchild Semiconductor                     | 888-522-5372 | www.fairchildsemi.com       |
-| Hong Kong X'tals Ltd.                       | 852-35112388 | www.hongkongcrystal.com     |
-| Murata Electronics North America, Inc.      | 770-436-1300 | www.murata-northamerica.com |
-| Sumida Corp.                                | 847-545-6700 | www.sumida.com              |
-| TDK Corp.                                   | 847-803-6100 | www.component.tdk.com       |
-| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec |
 
 Note: Indicate that you are using the MAX17106 when contacting these component suppliers.
 
 ## MAX17106 EV Kit DVR Software Files
 
-| FILE                | DESCRIPTION                               |
-|---------------------|-------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on the computer |
-| MAX17106DVR.EXE     | Application program                       |
-| FTD2XX.INF          | USB driver file                           |
-| UNINST.INI          | Uninstalls the EV kit software            |
-| USB_Driver_Help.PDF | USB driver installation help file         |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on the computer |
+| MAX17106DVR.EXE | Application program |
+| FTD2XX.INF | USB driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
 
@@ -189,13 +189,13 @@ The  MAX17106  EV  kit  is  fully  assembled  and  tested.  Follow  the  steps  
 
 ## MAX17106 EV Kit TCON Software Files
 
-| FILE                | DESCRIPTION                               |
-|---------------------|-------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on the computer |
-| MAX17106TCON.EXE    | Application program                       |
-| FTD2XX.INF          | USB driver file                           |
-| UNINST.INI          | Uninstalls the EV kit software            |
-| USB_Driver_Help.PDF | USB driver installation help file         |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on the computer |
+| MAX17106TCON.EXE | Application program |
+| FTD2XX.INF | USB driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 - software  (17106DVRRxx.ZIP)  to  the  first  PC.  Save the EV kit software to a temporary folder and uncompress the ZIP files.
 - 2) Download the latest version of the MAX17106 EV kit TCON software (17106TCONRxx.ZIP) to the second PC (or the first PC if a second PC is not available). Save the EV kit software to a temporary folder and uncompress the ZIP files.
@@ -207,17 +207,17 @@ The  MAX17106  EV  kit  is  fully  assembled  and  tested.  Follow  the  steps  
 
 ## MAX17106 Evaluation Kit
 
-| JUMPER   | SHUNT POSITION   | EV KIT FUNCTION                                                                      |
-|----------|------------------|--------------------------------------------------------------------------------------|
-| JU1      | Installed        | Device enabled                                                                       |
-| JU2      | Installed        | Write protect disabled                                                               |
-| JU3      | Installed        | SCL receives clock signal from the VCOM and EDID EEPROM USB interface circuit (USB1) |
-| JU4      | Installed        | SDA receives data signal from the VCOM and EDID EEPROM USB interface circuit (USB1)  |
-| JU5      | Installed        | SCLT receives clock signal from the TCON EEPROM USB inter- face circuit (USB2)       |
-| JU6      | Installed        | SDAT receives data signal from the TCON EEPROM USB inter- face circuit (USB2)        |
-| JU7      | Not installed    | HVS disabled                                                                         |
-| JU8      | Installed        | VDD supplied by VIN                                                                  |
-| JU101    | Pins 1-2         | I 2 C logic level supplied by the MAX17106 power supply                              |
+| JUMPER | SHUNT POSITION | EV KIT FUNCTION |
+| - | - | - |
+| JU1 | Installed | Device enabled |
+| JU2 | Installed | Write protect disabled |
+| JU3 | Installed | SCL receives clock signal from the VCOM and EDID EEPROM USB interface circuit (USB1) |
+| JU4 | Installed | SDA receives data signal from the VCOM and EDID EEPROM USB interface circuit (USB1) |
+| JU5 | Installed | SCLT receives clock signal from the TCON EEPROM USB inter- face circuit (USB2) |
+| JU6 | Installed | SDAT receives data signal from the TCON EEPROM USB inter- face circuit (USB2) |
+| JU7 | Not installed | HVS disabled |
+| JU8 | Installed | VDD supplied by VIN |
+| JU101 | Pins 1-2 | I 2 C logic level supplied by the MAX17106 power supply |
 
 - 6) Turn  on  the  power  supply  and  set  the  supply  to +3.3V; disable the power supply.
 - 7) Connect the positive  terminal  of  the  power  supply to the VIN pad on the EV kit. Connect the negative terminal of the power supply to the PGND pad next to the VIN pad.
@@ -469,26 +469,26 @@ The MAX17106 features HVS mode, which can increase the  output-voltage  magnitud
 
 ## Table 1. JU1 Jumper Selection ( SHDN )
 
-| SHUNT POSITION                                         | SHDN PIN CONNECTED TO     | EV KIT FUNCTION                                                  |
-|--------------------------------------------------------|---------------------------|------------------------------------------------------------------|
-| Installed*                                             | VIN                       | Enabled                                                          |
-| Not installed                                          | GND (through resistor R1) | Shutdown mode                                                    |
+| SHUNT POSITION | SHDN PIN CONNECTED TO | EV KIT FUNCTION |
+| - | - | - |
+| Installed* | VIN | Enabled |
+| Not installed | GND (through resistor R1) | Shutdown mode |
 | None (external logic controller connected to SHDN pad) | External logic controller | SHDN driven by external logic control- ler ( SHDN is active low) |
 
 ## Table 2. JU2 Jumper Selection (WPN)
 
-| SHUNT POSITION                                        | WPN PIN CONNECTED TO           | EV KIT FUNCTION                                                   |
-|-------------------------------------------------------|--------------------------------|-------------------------------------------------------------------|
-| Installed*                                            | VDD                            | Write protect disabled                                            |
-| Not installed                                         | GND (240k W internal pulldown) | Write protect enabled (I 2 C commands at SCL and SDA are ignored) |
-| None (external logic controller connected to WPN pad) | External logic controller      | WPN driven by external logic control- ler (WPN is active low)     |
+| SHUNT POSITION | WPN PIN CONNECTED TO | EV KIT FUNCTION |
+| - | - | - |
+| Installed* | VDD | Write protect disabled |
+| Not installed | GND (240k W internal pulldown) | Write protect enabled (I 2 C commands at SCL and SDA are ignored) |
+| None (external logic controller connected to WPN pad) | External logic controller | WPN driven by external logic control- ler (WPN is active low) |
 
 Table 3. JU3, JU4 Jumper VCOM and EDID E2PROM Functions (SCL, SDA)
 
-| SHUNT POSITION   | I 2 C INTERFACE CONTROL SIGNALS CONNECTED TO        | I 2 C INTERFACE SIGNALS CONTROLLED BY                                                                       |
-|------------------|-----------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
-| Installed*       | On-board VCOM and EDID EEPROM USB interface circuit | On-board VCOM and EDID EEPROM USB interface circuit through connector USB1 and MAX17106 EV kit DVR software |
-| Not installed    | PCB pads                                            | User-supplied external I 2 C interface signals**                                                            |
+| SHUNT POSITION | I 2 C INTERFACE CONTROL SIGNALS CONNECTED TO | I 2 C INTERFACE SIGNALS CONTROLLED BY |
+| - | - | - |
+| Installed* | On-board VCOM and EDID EEPROM USB interface circuit | On-board VCOM and EDID EEPROM USB interface circuit through connector USB1 and MAX17106 EV kit DVR software |
+| Not installed | PCB pads | User-supplied external I 2 C interface signals** |
 
 14      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -516,24 +516,24 @@ The  MAX17106  features  clock  and  data  pins  for  I 2 Ccompatible  communica
 
 Table 4. JU5, JU6 Jumper TCON E 2 PROM Functions (SCLT, SDAT)
 
-| SHUNT POSITION   | I 2 C INTERFACE CONTROL SIGNALS CONNECTED TO   | I 2 C INTERFACE SIGNALS CONTROLLED BY                                                                 |
-|------------------|------------------------------------------------|-------------------------------------------------------------------------------------------------------|
-| Installed*       | On-board TCON EEPROM USB interface circuit     | On-board TCON EEPROM USB interface circuit through con- nector USB2 and MAX17106 EV kit TCON software |
-| Not installed    | PCB pads                                       | User-supplied external I 2 C interface signals**                                                      |
+| SHUNT POSITION | I 2 C INTERFACE CONTROL SIGNALS CONNECTED TO | I 2 C INTERFACE SIGNALS CONTROLLED BY |
+| - | - | - |
+| Installed* | On-board TCON EEPROM USB interface circuit | On-board TCON EEPROM USB interface circuit through con- nector USB2 and MAX17106 EV kit TCON software |
+| Not installed | PCB pads | User-supplied external I 2 C interface signals** |
 
 Table 5. JU7 Jumper Selection (HVS)
 
-| SHUNT POSITION   | HVS PIN CONNECTED TO   | OPERATING MODE   |
-|------------------|------------------------|------------------|
-| Installed        | VIN                    | HVS mode         |
-| Not installed*   | Not connected          | Normal mode      |
+| SHUNT POSITION | HVS PIN CONNECTED TO | OPERATING MODE |
+| - | - | - |
+| Installed | VIN | HVS mode |
+| Not installed* | Not connected | Normal mode |
 
 Table 6. JU8 Jumper Selection (VDD)
 
-| SHUNT POSITION   | VDDS/VDDE/VDDT PINS CONNECTED TO                                 | VIN VOLTAGE RANGE    |
-|------------------|------------------------------------------------------------------|----------------------|
-| Installed*       | VIN                                                              | VIN = +2.4V to +3.6V |
-| Not installed    | External VDD supply (+2.4V to +3.6V) across VDD and GND PCB pads | VIN = +2.4V to +5.5V |
+| SHUNT POSITION | VDDS/VDDE/VDDT PINS CONNECTED TO | VIN VOLTAGE RANGE |
+| - | - | - |
+| Installed* | VIN | VIN = +2.4V to +3.6V |
+| Not installed | External VDD supply (+2.4V to +3.6V) across VDD and GND PCB pads | VIN = +2.4V to +5.5V |
 
 <!-- image -->
 
@@ -551,10 +551,10 @@ The  MAX17106  EV  kit  features  an  option  to  select  the input  source  for
 
 ## Table 7. JU101 Jumper Function (VDDIO)
 
-| SHUNT POSITION   | MAX17106 I 2 C SIGNALS PULL UP TO   | VOLTAGE RANGE   |
-|------------------|-------------------------------------|-----------------|
-| 1-2*             | VDD                                 | +2.4V to +3.6V  |
-| 2-3              | VDDIO (external DC power supply)    | +1.7V to +3.6V  |
+| SHUNT POSITION | MAX17106 I 2 C SIGNALS PULL UP TO | VOLTAGE RANGE |
+| - | - | - |
+| 1-2* | VDD | +2.4V to +3.6V |
+| 2-3 | VDDIO (external DC power supply) | +1.7V to +3.6V |
 
 16      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

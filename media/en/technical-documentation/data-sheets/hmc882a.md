@@ -33,29 +33,29 @@ smaller alternative to physically large switched filter banks and cavity tuned f
 
 ## TABLE OF CONTENTS
 
-| Features .............................................................................................. 1   |
-|-------------------------------------------------------------------------------------------------------------|
-| Applications....................................................................................... 1       |
-| Functional BlockDiagram ............................................................... 1                   |
-| General Description......................................................................... 1              |
-| Revision History ............................................................................... 2          |
-| Specifications..................................................................................... 3       |
-| Absolute Maximum Ratings............................................................ 4                      |
-| ESD Caution.................................................................................. 4             |
-| Pin Configuration and Function Descriptions............................. 5                                  |
+| Features .............................................................................................. 1 |
+| - |
+| Applications....................................................................................... 1 |
+| Functional BlockDiagram ............................................................... 1 |
+| General Description......................................................................... 1 |
+| Revision History ............................................................................... 2 |
+| Specifications..................................................................................... 3 |
+| Absolute Maximum Ratings............................................................ 4 |
+| ESD Caution.................................................................................. 4 |
+| Pin Configuration and Function Descriptions............................. 5 |
 
 ## REVISION HISTORY
 
 2/2019-Revision 0: Initial Version
 
-| Typical Performance Characteristics ..............................................6            |
-|------------------------------------------------------------------------------------------------|
+| Typical Performance Characteristics ..............................................6 |
+| - |
 | Theory of Operation .........................................................................9 |
-| Applications Information.............................................................. 10      |
-| Typical Application Circuit....................................................... 10          |
-| Evaluation Printed Circuit Board (PCB)................................. 10                     |
-| Outline Dimensions....................................................................... 11   |
-| Ordering Guide .......................................................................... 11   |
+| Applications Information.............................................................. 10 |
+| Typical Application Circuit....................................................... 10 |
+| Evaluation Printed Circuit Board (PCB)................................. 10 |
+| Outline Dimensions....................................................................... 11 |
+| Ordering Guide .......................................................................... 11 |
 
 ## SPECIFICATIONS
 
@@ -63,27 +63,27 @@ TA = 25°C, with cutoff frequency control voltage (VFCTL) varying from 0 V to 14
 
 ## Table 1.
 
-| Parameter                                  |   Min | Typ          | Max   | Unit   | Test Conditions/Comments                                                          |
-|--------------------------------------------|-------|--------------|-------|--------|-----------------------------------------------------------------------------------|
-| FREQUENCY RANGE                            |       |              |       |        |                                                                                   |
-| Passband                                   |     0 |              | 6.9   | GHz    |                                                                                   |
-| Cutoff Frequency (f 3dB )                  |  3.95 |              | 6.9   | GHz    |                                                                                   |
-| REJECTION                                  |       |              |       |        |                                                                                   |
-| Stopband Frequency                         |       | 1.28 × f 3dB |       | GHz    | ≥20 dB                                                                            |
-| Re-Entry Frequency                         |       | ≥30          |       | GHz    | ≥35 dB wideband rejection                                                         |
-| LOSS                                       |       |              |       |        |                                                                                   |
-| Insertion Loss                             |       | 3            |       | dB     |                                                                                   |
-| Return Loss                                |       | 13           |       | dB     |                                                                                   |
-| DYNAMIC PERFORMANCE                        |       |              |       |        |                                                                                   |
-| Maximum Input Power for Linear Operation   |       |              | 10    | dBm    |                                                                                   |
-| Input Third-Order Intercept                |       | 41           |       | dBm    | Input power (P IN ) = 20 dBm, two-tone                                            |
-| Group Delay                                |       | 0.4          |       | ns     |                                                                                   |
-| Amplitude Settling                         |       | 200          |       | ns     | Time to settle to minimum insertion loss, within ≤0.5 dB of static insertion loss |
-| Drift Rate                                 |       | 0.3          |       | MHz/°C |                                                                                   |
-| RESIDUAL PHASE NOISE 1MHzOffset            |       | -165         |       | dBc/Hz |                                                                                   |
-| TUNING                                     |       |              |       |        |                                                                                   |
-| Voltage (V FCTL )                          |     0 |              | 14    | V      |                                                                                   |
-| Cutoff Frequency Control Current (I FCTL ) |       |              | ±1    | µA     | Rated current for pin                                                             |
+| Parameter | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| FREQUENCY RANGE |  |  |  |  |  |
+| Passband | 0 |  | 6.9 | GHz |  |
+| Cutoff Frequency (f 3dB ) | 3.95 |  | 6.9 | GHz |  |
+| REJECTION |  |  |  |  |  |
+| Stopband Frequency |  | 1.28 × f 3dB |  | GHz | ≥20 dB |
+| Re-Entry Frequency |  | ≥30 |  | GHz | ≥35 dB wideband rejection |
+| LOSS |  |  |  |  |  |
+| Insertion Loss |  | 3 |  | dB |  |
+| Return Loss |  | 13 |  | dB |  |
+| DYNAMIC PERFORMANCE |  |  |  |  |  |
+| Maximum Input Power for Linear Operation |  |  | 10 | dBm |  |
+| Input Third-Order Intercept |  | 41 |  | dBm | Input power (P IN ) = 20 dBm, two-tone |
+| Group Delay |  | 0.4 |  | ns |  |
+| Amplitude Settling |  | 200 |  | ns | Time to settle to minimum insertion loss, within ≤0.5 dB of static insertion loss |
+| Drift Rate |  | 0.3 |  | MHz/°C |  |
+| RESIDUAL PHASE NOISE 1MHzOffset |  | -165 |  | dBc/Hz |  |
+| TUNING |  |  |  |  |  |
+| Voltage (V FCTL ) | 0 |  | 14 | V |  |
+| Cutoff Frequency Control Current (I FCTL ) |  |  | ±1 | µA | Rated current for pin |
 
 <!-- image -->
 
@@ -91,21 +91,21 @@ TA = 25°C, with cutoff frequency control voltage (VFCTL) varying from 0 V to 14
 
 Table 2.
 
-| Parameter                                                                           | Rating          |
-|-------------------------------------------------------------------------------------|-----------------|
-| Tuning                                                                              |                 |
-| Voltage (V FCTL )                                                                   | -0.5V to +15V   |
-| Current (I FCTL )                                                                   | ±1mA            |
-| RF Input Power                                                                      | 27dBm           |
-| Temperature                                                                         |                 |
-| Operating Temperature Range                                                         | -40°C to +85°C  |
-| Storage Temperature Range                                                           | -65°C to +150°C |
-| Junction Temperature for 1 Million Mean Time to Failure (MTTF)                      | 175°C           |
-| Nominal Junction Temperature (Exposed PadTemperature, T EPAD = 85°C, P IN = 10 dBm) | 90              |
-| Electrostatic Discharge (ESD) Rating                                                |                 |
-| Human Body Model (HBM)                                                              | 1000V           |
-| Field Induced Charge Device Model (FICDM)                                           | 1250V           |
-| Moisture Sensitivity Level (MSL) Rating                                             | MSL3            |
+| Parameter | Rating |
+| - | - |
+| Tuning |  |
+| Voltage (V FCTL ) | -0.5V to +15V |
+| Current (I FCTL ) | ±1mA |
+| RF Input Power | 27dBm |
+| Temperature |  |
+| Operating Temperature Range | -40°C to +85°C |
+| Storage Temperature Range | -65°C to +150°C |
+| Junction Temperature for 1 Million Mean Time to Failure (MTTF) | 175°C |
+| Nominal Junction Temperature (Exposed PadTemperature, T EPAD = 85°C, P IN = 10 dBm) | 90 |
+| Electrostatic Discharge (ESD) Rating |  |
+| Human Body Model (HBM) | 1000V |
+| Field Induced Charge Device Model (FICDM) | 1250V |
+| Moisture Sensitivity Level (MSL) Rating | MSL3 |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -130,14 +130,14 @@ Stresses at or above those listed under Absolute Maximum Ratings may cause perma
 
 Figure 2. Pin Configuration
 
-| Pin No.                        | Mnemonic   | Description                                                                                                                                                     |
-|--------------------------------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1to 4, 7to 13,15to 18, 21to 32 | NIC        | Not Internally Connected. These pins are not connected internally. All data shown herein was measured with these pins connected to RF and dc ground externally. |
-| 5, 20                          | GND        | Ground. Connect these pins to RF and dc ground.                                                                                                                 |
-| 6                              | RFIN       | Radio Frequency Input. This pin is dc-coupled and matched to 50 Ω. Do not apply an external voltage to this pin.                                                |
-| 14                             | V FCTL     | Cutoff Frequency Control Voltage. This pin controls the cutoff frequency of the device.                                                                         |
-| 19                             | RFOUT      | Radio Frequency Output. This pin is dc-coupled and matched at 50 Ω. Do not apply an external voltage to this pin.                                               |
-|                                | EPAD       | Exposed Pad. The package bottom has an exposed metal pad that must be connected to RF and dc ground.                                                            |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1to 4, 7to 13,15to 18, 21to 32 | NIC | Not Internally Connected. These pins are not connected internally. All data shown herein was measured with these pins connected to RF and dc ground externally. |
+| 5, 20 | GND | Ground. Connect these pins to RF and dc ground. |
+| 6 | RFIN | Radio Frequency Input. This pin is dc-coupled and matched to 50 Ω. Do not apply an external voltage to this pin. |
+| 14 | V FCTL | Cutoff Frequency Control Voltage. This pin controls the cutoff frequency of the device. |
+| 19 | RFOUT | Radio Frequency Output. This pin is dc-coupled and matched at 50 Ω. Do not apply an external voltage to this pin. |
+|  | EPAD | Exposed Pad. The package bottom has an exposed metal pad that must be connected to RF and dc ground. |
 
 <!-- image -->
 
@@ -259,13 +259,13 @@ The PCB in this application uses RF circuit design techniques. Signal lines must
 
 ## Table 4. Bill of Materials for the EV1HMC882ALP5
 
-| Item     | Description                                          |
-|----------|------------------------------------------------------|
+| Item | Description |
+| - | - |
 | J1 to J2 | PCB mount SRI Subminiature Version A (SMA) connector |
-| J3 to J4 | PCB mount Johnson SMAconnector                       |
-| C1, C2   | Capacitor, 100 pF, 0402                              |
-| U1       | HMC882A                                              |
-| PCB 1    | 08-049598 2 evaluation PCB                           |
+| J3 to J4 | PCB mount Johnson SMAconnector |
+| C1, C2 | Capacitor, 100 pF, 0402 |
+| U1 | HMC882A |
+| PCB 1 | 08-049598 2 evaluation PCB |
 
 - 1 Circuit board material is Arlon 25FR or Rogers 25FR.
 - 2  08-049598 is the raw, bare PCB identifier. Reference the EV1HMC882ALP5 when ordering the complete evaluation PCB.
@@ -288,11 +288,11 @@ Dimensions shown in millimeters
 
 ## ORDERING GUIDE
 
-| Model 1       | Temperature Range   | Package Description                           | Package Option   |
-|---------------|---------------------|-----------------------------------------------|------------------|
-| HMC882ALP5E   | -40°C to +85°C      | 32-Lead Lead Frame Chip Scale Package [LFCSP] | CP-32-12         |
-| HMC882ALP5ETR | -40°C to +85°C      | 32-Lead Lead Frame Chip Scale Package [LFCSP] | CP-32-12         |
-| EV1HMC882ALP5 |                     | Evaluation PCB                                |                  |
+| Model 1 | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| HMC882ALP5E | -40°C to +85°C | 32-Lead Lead Frame Chip Scale Package [LFCSP] | CP-32-12 |
+| HMC882ALP5ETR | -40°C to +85°C | 32-Lead Lead Frame Chip Scale Package [LFCSP] | CP-32-12 |
+| EV1HMC882ALP5 |  | Evaluation PCB |  |
 
 PKG-004570
 

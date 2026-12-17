@@ -37,30 +37,30 @@ Figure 1.
 
 ## TABLE OF CONTENTS
 
-| Features ..............................................................................................                                                                                               | 1                                        |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------|
-| General Description.........................................................................                                                                                                          | 1                                        |
-| Functional Block Diagram ..............................................................                                                                                                               | 1                                        |
-| Revision History ...............................................................................                                                                                                      | 2                                        |
-| Specifications.....................................................................................                                                                                                   | 3                                        |
-| Electrical Characteristics.............................................................                                                                                                               | 3                                        |
-| Dice Characteristics .....................................................................                                                                                                            | 8                                        |
-| Wafer Test Limits (AMP01NBC)...............................................                                                                                                                           | 9                                        |
-| Absolute Maximum Ratings..........................................................                                                                                                                    | 10                                       |
-| Thermal Resistance ....................................................................                                                                                                               | 10                                       |
-| ESD Caution................................................................................                                                                                                           | 10                                       |
-| Pin Configurations and Function Descriptions                                                                                                                                                          | ......................... 11             |
-| Typical Performance Characteristics ...........................................                                                                                                                       | 13                                       |
-| Theory of Operation ......................................................................                                                                                                            | 18                                       |
-| Input and Output Offset Voltages ............................................                                                                                                                         | 18                                       |
-| REVISION HISTORY                                                                                                                                                                                      |                                          |
-| 12/2019-Rev. E to Rev. F Changes to Table 7..........................................................................                                                                                 | 10                                       |
-| Changes to Ordering Guide..........................................................                                                                                                                   | 29                                       |
-| 1/2017-Rev. Dto Rev. E Updated Format..................................................................Universal Deleted E-28A Package......................................................Universal |                                          |
-| Changed R-20 Package to RW-20 Deleted Pin Connections Section and Figure 1 to Figure 3; Renumbered Sequentially................................................................                       | Package......................Universal 1 |
-| Added Functional Block Diagram Section and Figure 1;                                                                                                                                                  |                                          |
-| Renumbered Sequentially................................................................                                                                                                               | 1                                        |
-| Changes to Figure 2.......................................................................... Changes to Table 5............................................................................          | 8 9                                      |
+| Features .............................................................................................. | 1 |
+| - | - |
+| General Description......................................................................... | 1 |
+| Functional Block Diagram .............................................................. | 1 |
+| Revision History ............................................................................... | 2 |
+| Specifications..................................................................................... | 3 |
+| Electrical Characteristics............................................................. | 3 |
+| Dice Characteristics ..................................................................... | 8 |
+| Wafer Test Limits (AMP01NBC)............................................... | 9 |
+| Absolute Maximum Ratings.......................................................... | 10 |
+| Thermal Resistance .................................................................... | 10 |
+| ESD Caution................................................................................ | 10 |
+| Pin Configurations and Function Descriptions | ......................... 11 |
+| Typical Performance Characteristics ........................................... | 13 |
+| Theory of Operation ...................................................................... | 18 |
+| Input and Output Offset Voltages ............................................ | 18 |
+| REVISION HISTORY |  |
+| 12/2019-Rev. E to Rev. F Changes to Table 7.......................................................................... | 10 |
+| Changes to Ordering Guide.......................................................... | 29 |
+| 1/2017-Rev. Dto Rev. E Updated Format..................................................................Universal Deleted E-28A Package......................................................Universal |  |
+| Changed R-20 Package to RW-20 Deleted Pin Connections Section and Figure 1 to Figure 3; Renumbered Sequentially................................................................ | Package......................Universal 1 |
+| Added Functional Block Diagram Section and Figure 1; |  |
+| Renumbered Sequentially................................................................ | 1 |
+| Changes to Figure 2.......................................................................... Changes to Table 5............................................................................ | 8 9 |
 
 Input Bias and Offset Currents  ................................................. 18
 
@@ -118,65 +118,65 @@ VS = ±15 V, RS = 10 kΩ, RL = 2 kΩ, TA = 25°C, unless otherwise noted.
 
 Table 1.
 
-|                                              |         |                                | AMP01A   | AMP01A   | AMP01A   | AMP01B   | AMP01B   | AMP01B   |       |
-|----------------------------------------------|---------|--------------------------------|----------|----------|----------|----------|----------|----------|-------|
-| Parameter                                    | Symbol  | Test Conditions/Comments       | Min      | Typ      | Max      | Min      | Typ      | Max      | Unit  |
-| OFFSET VOLTAGE                               |         |                                |          |          |          |          |          |          |       |
-| Input Offset Voltage                         | V IOS   | T A = 25°C                     |          | 20       | 50       |          | 40       | 100      | µV    |
-|                                              |         | -55°C ≤T A ≤ +125°C            |          | 40       | 80       |          | 60       | 150      | µV    |
-| Input Offset Voltage Drift                   | TCV IOS | -55°C ≤T A ≤ +125°C            |          | 0.15     | 0.3      |          | 0.3      | 1.0      | µV°C  |
-| Output Offset Voltage                        | V OOS   | T A = 25°C                     |          | 1        | 3        |          | 2        | 6        | mV    |
-|                                              |         | -55°C ≤T A ≤ +125°C            |          | 3        | 6        |          | 6        | 10       | mV    |
-| Output Offset Voltage Drift                  | TCV OOS | R G =∞ -55°C ≤T A ≤ +125°C     |          | 20       | 50       |          | 50       | 120      | µV/°C |
-| Offset Referred to Input vs. Positive Supply | PSR     | V+ = +5V to +15V               |          |          |          |          |          |          |       |
-|                                              |         | G = 1000                       | 120      | 130      |          | 110      | 120      |          | dB    |
-|                                              |         | G = 100                        | 110      | 130      |          | 100      | 120      |          | dB    |
-|                                              |         | G = 10                         | 95       | 110      |          | 90       | 100      |          | dB    |
-|                                              |         | G = 1                          | 75       | 90       |          | 70       | 80       |          | dB    |
-|                                              |         | -55°C ≤T A ≤ +125°C G = 1000   | 120      | 130      |          | 110      | 120      |          | dB    |
-|                                              |         | G = 100                        | 110      | 130      |          | 100      | 120      |          | dB    |
-|                                              |         | G = 10                         | 95       | 110      |          | 90       | 100      |          | dB    |
-|                                              |         | G = 1                          | 75       | 90       |          | 70       | 80       |          | dB    |
-| Offset Referred to Input vs. Negative Supply | PSR     | V- = -5V to -15V               |          |          |          |          |          |          |       |
-|                                              |         | G = 1000                       | 105      | 125      |          | 105      | 115      |          | dB    |
-|                                              |         | G = 100                        | 90       | 105      |          | 90       | 95       |          | dB    |
-|                                              |         | G = 10                         | 70       | 85       |          | 70       | 75       |          | dB    |
-|                                              |         | G = 1                          | 50       | 65       |          | 50       | 60       |          | dB    |
-|                                              |         | -55°C ≤T A ≤ +125°C            |          |          |          |          |          |          |       |
-|                                              |         | G = 1000                       | 105      | 125      |          | 105      | 115      |          | dB    |
-|                                              |         | G = 100                        | 90       | 105      |          | 90       | 95       |          | dB    |
-|                                              |         | G = 10                         | 70       | 85       |          | 70       | 75       |          | dB    |
-|                                              |         | G = 1                          | 50       | 85       |          | 50       | 60       |          | dB    |
-| Input Offset Voltage Trim Range              |         | V S = ±4.5V to ±18V 1          |          | ±6       |          |          | ±6       |          | mV    |
-| Output Offset Voltage Trim Range             |         | V S = ±4.5V to ±18V 1          |          | ±100     |          |          | ±100     |          | mV    |
-| INPUT CURRENT                                |         |                                |          |          |          |          |          |          |       |
-| Input Bias Current                           | I B     | T A = 25°C                     |          | 1        | 4        |          | 2        | 6        | nA    |
-|                                              |         | -55°C ≤T A ≤ +125°C            |          | 4        | 10       |          | 6        | 15       | nA    |
-| Input Bias Current Drift                     | TCI B   | -55°C ≤T A ≤ +125°C            |          | 40       |          |          | 50       |          | pA/°C |
-| Input Offset Current                         | I OS    | T A = 25°C -55°C ≤T A ≤ +125°C |          | 0.2 0.5  | 1.0 3.0  |          | 0.5 1.0  | 2.0 6.0  | nA nA |
-| Input Offset Current Drift                   | TCI OS  | -55°C ≤T A ≤ +125°C            |          | 3        |          |          | 5        |          | pA/°C |
+|  |  |  | AMP01A | AMP01A | AMP01A | AMP01B | AMP01B | AMP01B |  |
+| - | - | - | - | - | - | - | - | - | - |
+| Parameter | Symbol | Test Conditions/Comments | Min | Typ | Max | Min | Typ | Max | Unit |
+| OFFSET VOLTAGE |  |  |  |  |  |  |  |  |  |
+| Input Offset Voltage | V IOS | T A = 25°C |  | 20 | 50 |  | 40 | 100 | µV |
+|  |  | -55°C ≤T A ≤ +125°C |  | 40 | 80 |  | 60 | 150 | µV |
+| Input Offset Voltage Drift | TCV IOS | -55°C ≤T A ≤ +125°C |  | 0.15 | 0.3 |  | 0.3 | 1.0 | µV°C |
+| Output Offset Voltage | V OOS | T A = 25°C |  | 1 | 3 |  | 2 | 6 | mV |
+|  |  | -55°C ≤T A ≤ +125°C |  | 3 | 6 |  | 6 | 10 | mV |
+| Output Offset Voltage Drift | TCV OOS | R G =∞ -55°C ≤T A ≤ +125°C |  | 20 | 50 |  | 50 | 120 | µV/°C |
+| Offset Referred to Input vs. Positive Supply | PSR | V+ = +5V to +15V |  |  |  |  |  |  |  |
+|  |  | G = 1000 | 120 | 130 |  | 110 | 120 |  | dB |
+|  |  | G = 100 | 110 | 130 |  | 100 | 120 |  | dB |
+|  |  | G = 10 | 95 | 110 |  | 90 | 100 |  | dB |
+|  |  | G = 1 | 75 | 90 |  | 70 | 80 |  | dB |
+|  |  | -55°C ≤T A ≤ +125°C G = 1000 | 120 | 130 |  | 110 | 120 |  | dB |
+|  |  | G = 100 | 110 | 130 |  | 100 | 120 |  | dB |
+|  |  | G = 10 | 95 | 110 |  | 90 | 100 |  | dB |
+|  |  | G = 1 | 75 | 90 |  | 70 | 80 |  | dB |
+| Offset Referred to Input vs. Negative Supply | PSR | V- = -5V to -15V |  |  |  |  |  |  |  |
+|  |  | G = 1000 | 105 | 125 |  | 105 | 115 |  | dB |
+|  |  | G = 100 | 90 | 105 |  | 90 | 95 |  | dB |
+|  |  | G = 10 | 70 | 85 |  | 70 | 75 |  | dB |
+|  |  | G = 1 | 50 | 65 |  | 50 | 60 |  | dB |
+|  |  | -55°C ≤T A ≤ +125°C |  |  |  |  |  |  |  |
+|  |  | G = 1000 | 105 | 125 |  | 105 | 115 |  | dB |
+|  |  | G = 100 | 90 | 105 |  | 90 | 95 |  | dB |
+|  |  | G = 10 | 70 | 85 |  | 70 | 75 |  | dB |
+|  |  | G = 1 | 50 | 85 |  | 50 | 60 |  | dB |
+| Input Offset Voltage Trim Range |  | V S = ±4.5V to ±18V 1 |  | ±6 |  |  | ±6 |  | mV |
+| Output Offset Voltage Trim Range |  | V S = ±4.5V to ±18V 1 |  | ±100 |  |  | ±100 |  | mV |
+| INPUT CURRENT |  |  |  |  |  |  |  |  |  |
+| Input Bias Current | I B | T A = 25°C |  | 1 | 4 |  | 2 | 6 | nA |
+|  |  | -55°C ≤T A ≤ +125°C |  | 4 | 10 |  | 6 | 15 | nA |
+| Input Bias Current Drift | TCI B | -55°C ≤T A ≤ +125°C |  | 40 |  |  | 50 |  | pA/°C |
+| Input Offset Current | I OS | T A = 25°C -55°C ≤T A ≤ +125°C |  | 0.2 0.5 | 1.0 3.0 |  | 0.5 1.0 | 2.0 6.0 | nA nA |
+| Input Offset Current Drift | TCI OS | -55°C ≤T A ≤ +125°C |  | 3 |  |  | 5 |  | pA/°C |
 
 ## AMP01
 
-|                       |        |                                     | AMP01A   | AMP01A   | AMP01A   | AMP01B   | AMP01B   | AMP01B   |      |
-|-----------------------|--------|-------------------------------------|----------|----------|----------|----------|----------|----------|------|
-| Parameter             | Symbol | Test Conditions/Comments            | Min      | Typ      | Max      | Min      | Typ      | Max      | Unit |
-| INPUT                 |        |                                     |          |          |          |          |          |          |      |
-| Input Resistance      | R IN   | Differential, G = 1000              |          | 1        |          |          | 1        |          | GΩ   |
-|                       |        | Differential, G ≤ 100               |          | 10       |          |          | 10       |          | GΩ   |
-|                       |        | Commonmode, G = 1000                |          | 20       |          |          | 20       |          | GΩ   |
-| Input Voltage Range   | IVR    | T A = 25°C 2                        | ±10.5    |          |          | ±10.5    |          |          | V    |
-|                       |        | -55°C ≤T A ≤ +125°C                 | ±10.0    |          |          | ±10.0    |          |          | V    |
-| Common-Mode Rejection | CMR    | V CM = ±10 V, 1 kΩ source imbalance |          |          |          |          |          |          |      |
-|                       |        | G = 1000                            | 125      | 130      |          | 115      | 125      |          | dB   |
-|                       |        | G = 100                             | 120      | 130      |          | 110      | 125      |          | dB   |
-|                       |        | G = 10                              | 100      | 120      |          | 95       | 110      |          | dB   |
-|                       |        | G = 1                               | 85       | 100      |          | 75       | 90       |          | dB   |
-|                       |        | -55°C ≤T A ≤ +125°C                 |          |          |          |          |          |          |      |
-|                       |        | G = 1000                            | 120      | 125      |          | 110      | 120      |          | dB   |
-|                       |        | G = 100                             | 115      | 125      |          | 105      | 120      |          | dB   |
-|                       |        | G = 10                              | 95       | 115      |          | 90       | 105      |          | dB   |
-|                       |        | G = 1                               | 80       | 95       |          | 75       | 90       |          | dB   |
+|  |  |  | AMP01A | AMP01A | AMP01A | AMP01B | AMP01B | AMP01B |  |
+| - | - | - | - | - | - | - | - | - | - |
+| Parameter | Symbol | Test Conditions/Comments | Min | Typ | Max | Min | Typ | Max | Unit |
+| INPUT |  |  |  |  |  |  |  |  |  |
+| Input Resistance | R IN | Differential, G = 1000 |  | 1 |  |  | 1 |  | GΩ |
+|  |  | Differential, G ≤ 100 |  | 10 |  |  | 10 |  | GΩ |
+|  |  | Commonmode, G = 1000 |  | 20 |  |  | 20 |  | GΩ |
+| Input Voltage Range | IVR | T A = 25°C 2 | ±10.5 |  |  | ±10.5 |  |  | V |
+|  |  | -55°C ≤T A ≤ +125°C | ±10.0 |  |  | ±10.0 |  |  | V |
+| Common-Mode Rejection | CMR | V CM = ±10 V, 1 kΩ source imbalance |  |  |  |  |  |  |  |
+|  |  | G = 1000 | 125 | 130 |  | 115 | 125 |  | dB |
+|  |  | G = 100 | 120 | 130 |  | 110 | 125 |  | dB |
+|  |  | G = 10 | 100 | 120 |  | 95 | 110 |  | dB |
+|  |  | G = 1 | 85 | 100 |  | 75 | 90 |  | dB |
+|  |  | -55°C ≤T A ≤ +125°C |  |  |  |  |  |  |  |
+|  |  | G = 1000 | 120 | 125 |  | 110 | 120 |  | dB |
+|  |  | G = 100 | 115 | 125 |  | 105 | 120 |  | dB |
+|  |  | G = 10 | 95 | 115 |  | 90 | 105 |  | dB |
+|  |  | G = 1 | 80 | 95 |  | 75 | 90 |  | dB |
 
 ## Data Sheet
 
@@ -186,134 +186,134 @@ VS = ±15 V , RS = 10 kΩ, RL = 2 kΩ, TA = 25°C, -25°C ≤ TA ≤ +85°C fo
 
 ## Table 2.
 
-|                                              |         |                              | AMP01E   | AMP01E   | AMP01E   | AMP01F/AMP01G   | AMP01F/AMP01G   | AMP01F/AMP01G   |       |
-|----------------------------------------------|---------|------------------------------|----------|----------|----------|-----------------|-----------------|-----------------|-------|
-| Parameter                                    | Symbol  | Test Conditions/Comments     | Min      | Typ      | Max      | Min             | Typ             | Max             | Unit  |
-| OFFSET VOLTAGE                               |         |                              |          |          |          |                 |                 |                 |       |
-| Input Offset Voltage                         | V IOS   | T A = 25°C                   |          | 20       | 50       |                 | 40              | 100             | µV    |
-|                                              |         | T MIN ≤T A ≤T MAX            |          | 40       | 80       |                 | 60              | 150             | µV    |
-| Input Offset Voltage Drift                   | TCV IOS | T MIN ≤T A ≤T MAX 1          |          | 0.15     | 0.3      |                 | 0.3             | 1.0             | µV°C  |
-| Output Offset Voltage                        | V OOS   | T A = 25°C                   |          | 1        | 3        |                 | 2               | 6               | mV    |
-|                                              |         | T MIN ≤T A ≤T MAX            |          | 3        | 6        |                 | 6               | 10              | mV    |
-| Output Offset Voltage Drift                  | TCV OOS | R G =∞ 1 -55°C ≤T A ≤ +125°C |          | 20       | 100      |                 | 50              | 120             | µV/°C |
-| Offset Referred to Input vs. Positive Supply | PSR     | V+ = +5V to +15V             |          |          |          |                 |                 |                 |       |
-|                                              |         | G = 1000                     | 120      | 130      |          | 110             | 120             |                 | dB    |
-|                                              |         | G = 100                      | 110      | 130      |          | 100             | 120             |                 | dB    |
-|                                              |         | G = 10                       | 95       | 110      |          | 90              | 100             |                 | dB    |
-|                                              |         | G = 1                        | 75       | 90       |          | 70              | 80              |                 | dB    |
-|                                              |         | T MIN ≤T A ≤T MAX            |          |          |          |                 |                 |                 |       |
-|                                              |         | G = 1000                     | 120      | 130      |          | 110             | 120             |                 | dB    |
-|                                              |         | G = 100                      | 110      | 130      |          | 100             | 120             |                 | dB    |
-|                                              |         | G = 10                       | 95       | 110      |          | 90              | 100             |                 | dB    |
-|                                              |         | G = 1                        | 75       | 90       |          | 70              | 80              |                 | dB    |
-| Offset Referred to Input vs. Negative Supply | PSR     | V- = -5V to -15V             |          |          |          |                 |                 |                 |       |
-|                                              |         | G = 1000                     | 110      | 125      |          | 105             | 115             |                 | dB    |
-|                                              |         | G = 100                      | 95       | 105      |          | 90              | 95              |                 | dB    |
-|                                              |         | G = 10                       | 75       | 85       |          | 70              | 75              |                 | dB    |
-|                                              |         | G = 1                        | 55       | 65       |          | 50              | 60              |                 | dB    |
-|                                              |         | T MIN ≤T A ≤T MAX            |          |          |          |                 |                 |                 |       |
-|                                              |         | G = 1000                     | 110      | 125      |          | 105             | 115             |                 | dB    |
-|                                              |         | G = 100                      | 95       | 105      |          | 90              | 95              |                 | dB    |
-|                                              |         | G = 10                       | 75       | 85       |          | 70              | 75              |                 | dB    |
-|                                              |         | G = 1                        | 55       | 85       |          | 50              | 60              |                 | dB    |
-| Input Offset Voltage Trim Range              |         | V S = ±4.5V to ±18V 2        |          | ±6       |          |                 | ±6              |                 | mV    |
-| Output Offset Voltage Trim Range             |         | V S = ±4.5V to ±18V 2        |          | ±100     |          |                 | ±100            |                 | mV    |
-| INPUT CURRENT                                |         |                              |          |          |          |                 |                 |                 |       |
-| Input Bias Current                           | I B     | T A = 25°C                   |          | 1        | 4        |                 | 2               | 6               | nA    |
-|                                              |         | T MIN ≤T A ≤T MAX            |          | 4        | 10       |                 | 6               | 15              | nA    |
-| Input Bias Current Drift                     | TCI B   | T MIN ≤T A ≤T MAX            |          | 40       |          |                 | 50              |                 | pA/°C |
-|                                              |         | T MIN ≤T A ≤T MAX            |          | 0.5      | 3.0      |                 | 1.0             | 6.0             | nA    |
-| Input Offset Current Drift                   | TCI OS  | T MIN ≤T A ≤T MAX            |          | 3        |          | 5               |                 |                 | pA/°C |
+|  |  |  | AMP01E | AMP01E | AMP01E | AMP01F/AMP01G | AMP01F/AMP01G | AMP01F/AMP01G |  |
+| - | - | - | - | - | - | - | - | - | - |
+| Parameter | Symbol | Test Conditions/Comments | Min | Typ | Max | Min | Typ | Max | Unit |
+| OFFSET VOLTAGE |  |  |  |  |  |  |  |  |  |
+| Input Offset Voltage | V IOS | T A = 25°C |  | 20 | 50 |  | 40 | 100 | µV |
+|  |  | T MIN ≤T A ≤T MAX |  | 40 | 80 |  | 60 | 150 | µV |
+| Input Offset Voltage Drift | TCV IOS | T MIN ≤T A ≤T MAX 1 |  | 0.15 | 0.3 |  | 0.3 | 1.0 | µV°C |
+| Output Offset Voltage | V OOS | T A = 25°C |  | 1 | 3 |  | 2 | 6 | mV |
+|  |  | T MIN ≤T A ≤T MAX |  | 3 | 6 |  | 6 | 10 | mV |
+| Output Offset Voltage Drift | TCV OOS | R G =∞ 1 -55°C ≤T A ≤ +125°C |  | 20 | 100 |  | 50 | 120 | µV/°C |
+| Offset Referred to Input vs. Positive Supply | PSR | V+ = +5V to +15V |  |  |  |  |  |  |  |
+|  |  | G = 1000 | 120 | 130 |  | 110 | 120 |  | dB |
+|  |  | G = 100 | 110 | 130 |  | 100 | 120 |  | dB |
+|  |  | G = 10 | 95 | 110 |  | 90 | 100 |  | dB |
+|  |  | G = 1 | 75 | 90 |  | 70 | 80 |  | dB |
+|  |  | T MIN ≤T A ≤T MAX |  |  |  |  |  |  |  |
+|  |  | G = 1000 | 120 | 130 |  | 110 | 120 |  | dB |
+|  |  | G = 100 | 110 | 130 |  | 100 | 120 |  | dB |
+|  |  | G = 10 | 95 | 110 |  | 90 | 100 |  | dB |
+|  |  | G = 1 | 75 | 90 |  | 70 | 80 |  | dB |
+| Offset Referred to Input vs. Negative Supply | PSR | V- = -5V to -15V |  |  |  |  |  |  |  |
+|  |  | G = 1000 | 110 | 125 |  | 105 | 115 |  | dB |
+|  |  | G = 100 | 95 | 105 |  | 90 | 95 |  | dB |
+|  |  | G = 10 | 75 | 85 |  | 70 | 75 |  | dB |
+|  |  | G = 1 | 55 | 65 |  | 50 | 60 |  | dB |
+|  |  | T MIN ≤T A ≤T MAX |  |  |  |  |  |  |  |
+|  |  | G = 1000 | 110 | 125 |  | 105 | 115 |  | dB |
+|  |  | G = 100 | 95 | 105 |  | 90 | 95 |  | dB |
+|  |  | G = 10 | 75 | 85 |  | 70 | 75 |  | dB |
+|  |  | G = 1 | 55 | 85 |  | 50 | 60 |  | dB |
+| Input Offset Voltage Trim Range |  | V S = ±4.5V to ±18V 2 |  | ±6 |  |  | ±6 |  | mV |
+| Output Offset Voltage Trim Range |  | V S = ±4.5V to ±18V 2 |  | ±100 |  |  | ±100 |  | mV |
+| INPUT CURRENT |  |  |  |  |  |  |  |  |  |
+| Input Bias Current | I B | T A = 25°C |  | 1 | 4 |  | 2 | 6 | nA |
+|  |  | T MIN ≤T A ≤T MAX |  | 4 | 10 |  | 6 | 15 | nA |
+| Input Bias Current Drift | TCI B | T MIN ≤T A ≤T MAX |  | 40 |  |  | 50 |  | pA/°C |
+|  |  | T MIN ≤T A ≤T MAX |  | 0.5 | 3.0 |  | 1.0 | 6.0 | nA |
+| Input Offset Current Drift | TCI OS | T MIN ≤T A ≤T MAX |  | 3 |  | 5 |  |  | pA/°C |
 
 ## AMP01
 
-|                       |        |                                     | AMP01E   | AMP01E   | AMP01E   | AMP01F/AMP01G   | AMP01F/AMP01G   | AMP01F/AMP01G   |      |
-|-----------------------|--------|-------------------------------------|----------|----------|----------|-----------------|-----------------|-----------------|------|
-| Parameter             | Symbol | Test Conditions/Comments            | Min      | Typ      | Max      | Min             | Typ             | Max             | Unit |
-| INPUT                 |        |                                     |          |          |          |                 |                 |                 |      |
-| Input Resistance      | R IN   | Differential, G = 1000              |          | 1        |          |                 | 1               |                 | GΩ   |
-|                       |        | Differential, G ≤ 100               |          | 10       |          |                 | 10              |                 | GΩ   |
-|                       |        | Commonmode, G = 1000                |          | 20       |          |                 | 20              |                 | GΩ   |
-| Input Voltage Range   | IVR    | T A = 25°C 3                        | ±10.5    |          |          | ±10.5           |                 |                 | V    |
-|                       |        | T MIN ≤T A ≤T MAX                   | ±10.0    |          |          | ±10.0           |                 |                 | V    |
-| Common-Mode Rejection | CMR    | V CM = ±10 V, 1 kΩ source imbalance |          |          |          |                 |                 |                 |      |
-|                       |        | G = 1000                            | 125      | 130      |          | 115             | 125             |                 | dB   |
-|                       |        | G = 100                             | 120      | 130      |          | 110             | 125             |                 | dB   |
-|                       |        | G = 10                              | 100      | 120      |          | 95              | 110             |                 | dB   |
-|                       |        | G = 1                               | 85       | 100      |          | 75              | 90              |                 | dB   |
-|                       |        | T MIN ≤T A ≤T MAX                   |          |          |          |                 |                 |                 |      |
-|                       |        | G = 1000                            | 120      | 125      |          | 110             | 120             |                 | dB   |
-|                       |        | G = 100                             | 115      | 125      |          | 105             | 120             |                 | dB   |
-|                       |        | G = 10                              | 95       | 115      |          | 90              | 105             |                 | dB   |
-|                       |        | G = 1                               | 80       | 95       |          | 75              | 90              |                 | dB   |
+|  |  |  | AMP01E | AMP01E | AMP01E | AMP01F/AMP01G | AMP01F/AMP01G | AMP01F/AMP01G |  |
+| - | - | - | - | - | - | - | - | - | - |
+| Parameter | Symbol | Test Conditions/Comments | Min | Typ | Max | Min | Typ | Max | Unit |
+| INPUT |  |  |  |  |  |  |  |  |  |
+| Input Resistance | R IN | Differential, G = 1000 |  | 1 |  |  | 1 |  | GΩ |
+|  |  | Differential, G ≤ 100 |  | 10 |  |  | 10 |  | GΩ |
+|  |  | Commonmode, G = 1000 |  | 20 |  |  | 20 |  | GΩ |
+| Input Voltage Range | IVR | T A = 25°C 3 | ±10.5 |  |  | ±10.5 |  |  | V |
+|  |  | T MIN ≤T A ≤T MAX | ±10.0 |  |  | ±10.0 |  |  | V |
+| Common-Mode Rejection | CMR | V CM = ±10 V, 1 kΩ source imbalance |  |  |  |  |  |  |  |
+|  |  | G = 1000 | 125 | 130 |  | 115 | 125 |  | dB |
+|  |  | G = 100 | 120 | 130 |  | 110 | 125 |  | dB |
+|  |  | G = 10 | 100 | 120 |  | 95 | 110 |  | dB |
+|  |  | G = 1 | 85 | 100 |  | 75 | 90 |  | dB |
+|  |  | T MIN ≤T A ≤T MAX |  |  |  |  |  |  |  |
+|  |  | G = 1000 | 120 | 125 |  | 110 | 120 |  | dB |
+|  |  | G = 100 | 115 | 125 |  | 105 | 120 |  | dB |
+|  |  | G = 10 | 95 | 115 |  | 90 | 105 |  | dB |
+|  |  | G = 1 | 80 | 95 |  | 75 | 90 |  | dB |
 
 VS = ±15 V , RS = 10 kΩ, RL = 2 kΩ, TA = 25°C, unless otherwise noted.
 
 ## Table 3.
 
-|                                         |         |                                                     | AMP01A/AMP01E   | AMP01A/AMP01E   | AMP01A/AMP01E   | AMP01B/AMP01F/AMP01G   | AMP01B/AMP01F/AMP01G   | AMP01B/AMP01F/AMP01G   |         |
-|-----------------------------------------|---------|-----------------------------------------------------|-----------------|-----------------|-----------------|------------------------|------------------------|------------------------|---------|
-| Parameter                               | Symbol  | Test Conditions/Comments                            | Min             | Typ             | Max             | Min                    | Typ                    | Max                    | Unit    |
-| GAIN                                    |         |                                                     |                 |                 |                 |                        |                        |                        |         |
-| Gain Equation Accuracy                  |         | G=(20 × R S )/R G , accuracy measured from G=1to100 |                 | 0.3             | 0.6             |                        | 0.5                    | 0.8                    | %       |
-| Gain Range                              | G       |                                                     | 0.1             |                 | 10,000          | 0.1                    |                        | 10,000                 | V/V     |
-| Nonlinearity                            |         | G=1000 1                                            |                 | 0.0007          | 0.005           |                        | 0.0007                 | 0.005                  | %       |
-|                                         |         | G=100 1                                             |                 |                 | 0.005           |                        |                        | 0.005                  | %       |
-|                                         |         | G=10 1                                              |                 |                 | 0.005           |                        |                        | 0.007                  | %       |
-|                                         |         | G=1 1                                               |                 |                 | 0.010           |                        |                        | 0.015                  | %       |
-| Temperature Coefficient                 | G TC    | 1 ≤ G≤1000 1, 2                                     |                 | 5               | 10              |                        | 5                      | 15                     | ppm°C   |
-| OUTPUT RATING                           |         |                                                     |                 |                 |                 |                        |                        |                        |         |
-| Output Voltage Swing                    | V OUT   | R L = 2 kΩ                                          | ±13.0           | ±13.8           |                 | ±13.0                  | ±13.8                  |                        | V       |
-|                                         |         | R L = 500 kΩ                                        | ±13.0           | ±13.5           |                 | ±13.0                  | ±13.5                  |                        | V       |
-|                                         |         | R L = 50 kΩ                                         | ±2.5            | ±4.0            |                 | ±2.5                   | ±4.0                   |                        | V       |
-|                                         |         | R L = 2 kΩ over temperature                         | ±12.0           | ±13.8           |                 | ±12.0                  | ±13.8                  |                        | V       |
-|                                         |         | R L = 500 kΩ 3                                      | ±12.0           | ±13.5           |                 | ±12.0                  | ±13.5                  |                        | V       |
-| Positive Current Limit                  |         | Output to ground short                              | 60              | 100             | 120             | 60                     | 100                    | 120                    | mA      |
-| Negative Current Limit                  |         | Output to ground short                              | 60              | 90              | 120             | 60                     | 90                     | 120                    | mA      |
-| Capacitive Load Stability               |         | 1 ≤ G≤1000, no oscillations 1                       | 0.1             | 1               |                 | 0.1                    | 1                      |                        | µF      |
-| Thermal Shutdown Temperature            |         | Junction temperature                                |                 | 165             |                 |                        | 165                    |                        | °C      |
-| NOISE                                   |         |                                                     |                 |                 |                 |                        |                        |                        |         |
-| Voltage Density, RTI                    | e n     | f O = 1 kHz G=1000                                  |                 | 5               |                 |                        | 5                      |                        | nV/√Hz  |
-|                                         |         | G=100                                               |                 | 10              |                 |                        | 10                     |                        | nV/√Hz  |
-|                                         |         | G=10                                                |                 | 59              |                 |                        | 59                     |                        | nV/√Hz  |
-|                                         |         | G=1                                                 |                 | 540             |                 |                        | 540                    |                        | nV/√Hz  |
-| Noise Current Density, RTI              | i n     | f O = 1 kHz, G=1000                                 |                 | 0.15            |                 |                        | 0.15                   |                        | pV/√Hz  |
-| Input Noise Voltage                     | e n p-p | 0.1 Hz to 10 Hz G = 1000                            |                 | 0.12            |                 |                        | 0.12                   |                        | µV p-p  |
-|                                         |         | G = 100                                             |                 | 0.16            |                 |                        | 0.16                   |                        | µV p-p  |
-|                                         |         | G = 10                                              |                 | 1.4             |                 |                        | 1.4                    |                        | µV p-p  |
-|                                         |         | G=1                                                 |                 | 13              |                 |                        | 13                     |                        | µV p-p  |
-|                                         | i n     | 0.1                                                 |                 |                 |                 |                        |                        |                        |         |
-| Input Noise Current                     | p-p     | Hz to 10 Hz,G = 1000                                |                 | 2               |                 |                        | 2                      |                        | pV p-p  |
-| DYNAMIC RESPONSE Small-Signal Bandwidth | BW      | G = 1                                               |                 | 570             |                 |                        | 570                    |                        | kHz     |
-|                                         |         | G=10                                                |                 | 100             |                 |                        | 100                    |                        | kHz     |
-|                                         |         | G=100 G=1000                                        |                 | 82 26           |                 |                        | 82 26                  |                        | kHz kHz |
-| Slew Rate                               |         | G=10                                                |                 |                 |                 | 3.0                    | 4.5                    |                        | V/µs    |
-|                                         |         | 20V step                                            | 3.5             | 4.5             |                 |                        |                        |                        |         |
-| Settling Time                           |         | To 0.01%, G=1 G = 10                                |                 | 12 13           |                 |                        | 12 13                  |                        | µs µs   |
-|                                         |         | G = 100                                             |                 | 15              |                 |                        | 15                     |                        | µs      |
-|                                         |         | G = 1000                                            |                 | 50              |                 |                        | 50                     |                        | µs      |
+|  |  |  | AMP01A/AMP01E | AMP01A/AMP01E | AMP01A/AMP01E | AMP01B/AMP01F/AMP01G | AMP01B/AMP01F/AMP01G | AMP01B/AMP01F/AMP01G |  |
+| - | - | - | - | - | - | - | - | - | - |
+| Parameter | Symbol | Test Conditions/Comments | Min | Typ | Max | Min | Typ | Max | Unit |
+| GAIN |  |  |  |  |  |  |  |  |  |
+| Gain Equation Accuracy |  | G=(20 × R S )/R G , accuracy measured from G=1to100 |  | 0.3 | 0.6 |  | 0.5 | 0.8 | % |
+| Gain Range | G |  | 0.1 |  | 10,000 | 0.1 |  | 10,000 | V/V |
+| Nonlinearity |  | G=1000 1 |  | 0.0007 | 0.005 |  | 0.0007 | 0.005 | % |
+|  |  | G=100 1 |  |  | 0.005 |  |  | 0.005 | % |
+|  |  | G=10 1 |  |  | 0.005 |  |  | 0.007 | % |
+|  |  | G=1 1 |  |  | 0.010 |  |  | 0.015 | % |
+| Temperature Coefficient | G TC | 1 ≤ G≤1000 1, 2 |  | 5 | 10 |  | 5 | 15 | ppm°C |
+| OUTPUT RATING |  |  |  |  |  |  |  |  |  |
+| Output Voltage Swing | V OUT | R L = 2 kΩ | ±13.0 | ±13.8 |  | ±13.0 | ±13.8 |  | V |
+|  |  | R L = 500 kΩ | ±13.0 | ±13.5 |  | ±13.0 | ±13.5 |  | V |
+|  |  | R L = 50 kΩ | ±2.5 | ±4.0 |  | ±2.5 | ±4.0 |  | V |
+|  |  | R L = 2 kΩ over temperature | ±12.0 | ±13.8 |  | ±12.0 | ±13.8 |  | V |
+|  |  | R L = 500 kΩ 3 | ±12.0 | ±13.5 |  | ±12.0 | ±13.5 |  | V |
+| Positive Current Limit |  | Output to ground short | 60 | 100 | 120 | 60 | 100 | 120 | mA |
+| Negative Current Limit |  | Output to ground short | 60 | 90 | 120 | 60 | 90 | 120 | mA |
+| Capacitive Load Stability |  | 1 ≤ G≤1000, no oscillations 1 | 0.1 | 1 |  | 0.1 | 1 |  | µF |
+| Thermal Shutdown Temperature |  | Junction temperature |  | 165 |  |  | 165 |  | °C |
+| NOISE |  |  |  |  |  |  |  |  |  |
+| Voltage Density, RTI | e n | f O = 1 kHz G=1000 |  | 5 |  |  | 5 |  | nV/√Hz |
+|  |  | G=100 |  | 10 |  |  | 10 |  | nV/√Hz |
+|  |  | G=10 |  | 59 |  |  | 59 |  | nV/√Hz |
+|  |  | G=1 |  | 540 |  |  | 540 |  | nV/√Hz |
+| Noise Current Density, RTI | i n | f O = 1 kHz, G=1000 |  | 0.15 |  |  | 0.15 |  | pV/√Hz |
+| Input Noise Voltage | e n p-p | 0.1 Hz to 10 Hz G = 1000 |  | 0.12 |  |  | 0.12 |  | µV p-p |
+|  |  | G = 100 |  | 0.16 |  |  | 0.16 |  | µV p-p |
+|  |  | G = 10 |  | 1.4 |  |  | 1.4 |  | µV p-p |
+|  |  | G=1 |  | 13 |  |  | 13 |  | µV p-p |
+|  | i n | 0.1 |  |  |  |  |  |  |  |
+| Input Noise Current | p-p | Hz to 10 Hz,G = 1000 |  | 2 |  |  | 2 |  | pV p-p |
+| DYNAMIC RESPONSE Small-Signal Bandwidth | BW | G = 1 |  | 570 |  |  | 570 |  | kHz |
+|  |  | G=10 |  | 100 |  |  | 100 |  | kHz |
+|  |  | G=100 G=1000 |  | 82 26 |  |  | 82 26 |  | kHz kHz |
+| Slew Rate |  | G=10 |  |  |  | 3.0 | 4.5 |  | V/µs |
+|  |  | 20V step | 3.5 | 4.5 |  |  |  |  |  |
+| Settling Time |  | To 0.01%, G=1 G = 10 |  | 12 13 |  |  | 12 13 |  | µs µs |
+|  |  | G = 100 |  | 15 |  |  | 15 |  | µs |
+|  |  | G = 1000 |  | 50 |  |  | 50 |  | µs |
 
 VS = ±15 V , RS = 10 kΩ, RL = 2 kΩ, TA = 25°C, unless otherwise noted.
 
 ## Table 4.
 
-|                      |        |                                      | AMP01A/AMP01E   | AMP01A/AMP01E   | AMP01A/AMP01E   | AMP01B/AMP01F/AMP01G   | AMP01B/AMP01F/AMP01G   | AMP01B/AMP01F/AMP01G   |       |
-|----------------------|--------|--------------------------------------|-----------------|-----------------|-----------------|------------------------|------------------------|------------------------|-------|
-| Parameter            | Symbol | Test Conditions/Comments             | Min             | Typ             | Max             | Min                    | Typ                    | Max                    | Unit  |
-| SENSE INPUT          |        |                                      |                 |                 |                 |                        |                        |                        |       |
-| Input Resistance     | R IN   | Referenced toV-                      | 35              | 50              | 65              | 35                     | 50                     | 65                     | kΩ µA |
-| Input Current        | I IN   |                                      |                 | 280             |                 |                        | 280                    |                        |       |
-| Voltage Range 1      |        |                                      | -10.5           |                 | +15             | -10.5                  |                        | +15                    | V     |
-| REFERENCE INPUT      |        |                                      |                 |                 |                 |                        |                        |                        |       |
-| Input Resistance     | R IN   |                                      | 35              | 50              | 65              | 35                     | 50                     | 65                     | kΩ    |
-| Input Current        | I IN   | Referenced toV-                      |                 | 280             |                 |                        | 280                    |                        | µA    |
-| Voltage Range 1      |        |                                      | -10.5           |                 | +15             | -10.5                  |                        | +15                    | V     |
-| Gain to Output       |        |                                      |                 | 1               |                 |                        | 1                      |                        | V/V   |
-| POWER SUPPLY         |        | -25°C≤T A ≤+85°C for E and F grades, |                 |                 |                 |                        |                        |                        |       |
-| Supply Voltage Range | V S    | +V linked to +V OP                   | ±4.5            |                 | ±18             | ±4.5                   |                        | ±18                    | V     |
-|                      |        | -V linked to -V OP                   | ±4.5            |                 | ±18             | ±4.5                   |                        | ±18                    | V     |
-| Quiescent Current    | I Q    | +V linked to +V OP                   |                 | 3.0             | 4.8             |                        | 3.0                    | 4.8                    | mA    |
-|                      |        | -V linked to -V OP                   |                 | 3.4             | 4.8             |                        | 3.4                    | 4.8                    | mA    |
+|  |  |  | AMP01A/AMP01E | AMP01A/AMP01E | AMP01A/AMP01E | AMP01B/AMP01F/AMP01G | AMP01B/AMP01F/AMP01G | AMP01B/AMP01F/AMP01G |  |
+| - | - | - | - | - | - | - | - | - | - |
+| Parameter | Symbol | Test Conditions/Comments | Min | Typ | Max | Min | Typ | Max | Unit |
+| SENSE INPUT |  |  |  |  |  |  |  |  |  |
+| Input Resistance | R IN | Referenced toV- | 35 | 50 | 65 | 35 | 50 | 65 | kΩ µA |
+| Input Current | I IN |  |  | 280 |  |  | 280 |  |  |
+| Voltage Range 1 |  |  | -10.5 |  | +15 | -10.5 |  | +15 | V |
+| REFERENCE INPUT |  |  |  |  |  |  |  |  |  |
+| Input Resistance | R IN |  | 35 | 50 | 65 | 35 | 50 | 65 | kΩ |
+| Input Current | I IN | Referenced toV- |  | 280 |  |  | 280 |  | µA |
+| Voltage Range 1 |  |  | -10.5 |  | +15 | -10.5 |  | +15 | V |
+| Gain to Output |  |  |  | 1 |  |  | 1 |  | V/V |
+| POWER SUPPLY |  | -25°C≤T A ≤+85°C for E and F grades, |  |  |  |  |  |  |  |
+| Supply Voltage Range | V S | +V linked to +V OP | ±4.5 |  | ±18 | ±4.5 |  | ±18 | V |
+|  |  | -V linked to -V OP | ±4.5 |  | ±18 | ±4.5 |  | ±18 | V |
+| Quiescent Current | I Q | +V linked to +V OP |  | 3.0 | 4.8 |  | 3.0 | 4.8 | mA |
+|  |  | -V linked to -V OP |  | 3.4 | 4.8 |  | 3.4 | 4.8 | mA |
 
 ## DICE CHARACTERISTICS
 
@@ -329,75 +329,75 @@ VS = ±15 V, RS = 10 kΩ, RL = 2 kΩ, TA = 25°C, unless otherwise noted. Elec
 
 ## Table 5.
 
-| Parameter                                    | Symbol   | Test Conditions/Comments   |   Min |    Typ | Max   | Unit   |
-|----------------------------------------------|----------|----------------------------|-------|--------|-------|--------|
-| OFFSETVOLTAGE                                |          |                            |       |        |       |        |
-| Input Offset Voltage                         | V IOS    |                            |       |        | 60    | µV     |
-| Input Offset Voltage Drift                   | TCV IOS  |                            |       |   0.15 |       | µV/°C  |
-| Output Offset Voltage                        | V OOS    |                            |       |        | 4     | mV     |
-| Output Offset Voltage Drift                  | TCV OOS  | R G =∞                     |       |     20 |       | µV/°C  |
-| Offset Referred to Input vs. Positive        | PSR      | V+=5Vto15V                 |       |        |       |        |
-| Supply                                       |          | G=1000                     |   120 |        |       | dB     |
-|                                              |          | G=100                      |   110 |        |       | dB     |
-|                                              |          | G=10                       |    95 |        |       | dB     |
-|                                              |          | G=1                        |    75 |        |       | dB     |
-| Offset Referred to Input vs. Negative Supply | PSR      | V-=-5Vto-15V               |       |        |       |        |
-|                                              |          | G=1000                     |   105 |        |       | dB     |
-|                                              |          | G=100                      |    90 |        |       | dB     |
-|                                              |          |                            |       |        |       | dB     |
-|                                              |          | G=10                       |    70 |        |       |        |
-|                                              |          | G=1                        |    50 |        |       | dB     |
-| INPUT CURRENT                                |          |                            |       |        |       |        |
-| Input Bias Current                           | I B      |                            |       |        | 4     | nA     |
-| Input Bias Current Drift                     | TCI B    |                            |       |     40 |       | pA/°C  |
-| Input Offset Current                         | I OS     |                            |       |        | 1     | nA     |
-| Input Offset Current Drift                   | TCI OS   |                            |       |      3 |       | pA/°C  |
-| INPUT                                        |          |                            |       |        |       |        |
-| Input Voltage Range                          | IVR      | Guaranteed by CMRtests     |       |        | ±10   | V min  |
-| Common-ModeRejection                         | CMR      | V CM =±10V                 |       |        |       |        |
-|                                              |          | G=1000                     |   125 |        |       | dB     |
-|                                              |          | G=100                      |   120 |        |       | dB     |
-|                                              |          | G=10                       |   100 |        |       | dB     |
-|                                              |          | G=1                        |       |        |       |        |
-|                                              |          |                            |    85 |        |       | dB     |
-| GAIN                                         |          |                            |       |        |       |        |
-| Gain Equation Accuracy                       |          | G=(20×R S )/R G            |       |        | 0.6   | %      |
-| OUTPUTRATING                                 |          |                            |       |        |       |        |
-| OutputVoltage Swing                          | V OUT    | R L =2kΩ                   |   -13 |        | +13   | V      |
-|                                              |          | R L =500 kΩ                |   -13 |        | +13   | V      |
-|                                              |          | R L =50kΩ                  |  -2.5 |        | +2.5  | V      |
-| Output Current Limit                         |          | Output to ground short     |   -60 |        | +60   | mA     |
-|                                              |          | Output to ground short     |  -120 |        | +120  | mA     |
-| Quiescent Current                            | I Q      | +V linked to+V OP          |       |        | 4.8   | mA     |
-|                                              |          | -V linked to-V OP          |       |        | 4.8   | mA     |
-| NOISE                                        |          |                            |       |        |       |        |
-| Nonlinearity                                 | e n      | G = 1000                   |       | 0.0007 |       | %      |
-| Voltage Noise Density                        | i n      | G=1000, f O = 1 kHz        |       |      5 |       | nV/√Hz |
-| Current Noise Density                        | e n p-p  | G = 1000, f O = 1 kHz      |       |   0.15 |       | pA/√Hz |
-| Voltage Noise                                | i n p-p  | G = 1000, 0.1 Hz to 10 Hz  |       |   0.12 |       | µV p-p |
-| Current Noise                                | BW       | G = 1000, 0.1 Hz to 10 Hz  |       |      2 |       | pA p-p |
-| DYNAMIC RESPONSE                             |          |                            |       |        |       |        |
-| Small-Signal Bandwidth (-3 dB)               | SR       | G=1000                     |       |     26 |       | kHz    |
-| Slew Rate                                    | t S      | G=10                       |       |    4.5 |       | V/µs   |
-| Settling Time                                |          | To 0.01%, 20V step, G=1000 |       |     50 |       | µs     |
+| Parameter | Symbol | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| OFFSETVOLTAGE |  |  |  |  |  |  |
+| Input Offset Voltage | V IOS |  |  |  | 60 | µV |
+| Input Offset Voltage Drift | TCV IOS |  |  | 0.15 |  | µV/°C |
+| Output Offset Voltage | V OOS |  |  |  | 4 | mV |
+| Output Offset Voltage Drift | TCV OOS | R G =∞ |  | 20 |  | µV/°C |
+| Offset Referred to Input vs. Positive | PSR | V+=5Vto15V |  |  |  |  |
+| Supply |  | G=1000 | 120 |  |  | dB |
+|  |  | G=100 | 110 |  |  | dB |
+|  |  | G=10 | 95 |  |  | dB |
+|  |  | G=1 | 75 |  |  | dB |
+| Offset Referred to Input vs. Negative Supply | PSR | V-=-5Vto-15V |  |  |  |  |
+|  |  | G=1000 | 105 |  |  | dB |
+|  |  | G=100 | 90 |  |  | dB |
+|  |  |  |  |  |  | dB |
+|  |  | G=10 | 70 |  |  |  |
+|  |  | G=1 | 50 |  |  | dB |
+| INPUT CURRENT |  |  |  |  |  |  |
+| Input Bias Current | I B |  |  |  | 4 | nA |
+| Input Bias Current Drift | TCI B |  |  | 40 |  | pA/°C |
+| Input Offset Current | I OS |  |  |  | 1 | nA |
+| Input Offset Current Drift | TCI OS |  |  | 3 |  | pA/°C |
+| INPUT |  |  |  |  |  |  |
+| Input Voltage Range | IVR | Guaranteed by CMRtests |  |  | ±10 | V min |
+| Common-ModeRejection | CMR | V CM =±10V |  |  |  |  |
+|  |  | G=1000 | 125 |  |  | dB |
+|  |  | G=100 | 120 |  |  | dB |
+|  |  | G=10 | 100 |  |  | dB |
+|  |  | G=1 |  |  |  |  |
+|  |  |  | 85 |  |  | dB |
+| GAIN |  |  |  |  |  |  |
+| Gain Equation Accuracy |  | G=(20×R S )/R G |  |  | 0.6 | % |
+| OUTPUTRATING |  |  |  |  |  |  |
+| OutputVoltage Swing | V OUT | R L =2kΩ | -13 |  | +13 | V |
+|  |  | R L =500 kΩ | -13 |  | +13 | V |
+|  |  | R L =50kΩ | -2.5 |  | +2.5 | V |
+| Output Current Limit |  | Output to ground short | -60 |  | +60 | mA |
+|  |  | Output to ground short | -120 |  | +120 | mA |
+| Quiescent Current | I Q | +V linked to+V OP |  |  | 4.8 | mA |
+|  |  | -V linked to-V OP |  |  | 4.8 | mA |
+| NOISE |  |  |  |  |  |  |
+| Nonlinearity | e n | G = 1000 |  | 0.0007 |  | % |
+| Voltage Noise Density | i n | G=1000, f O = 1 kHz |  | 5 |  | nV/√Hz |
+| Current Noise Density | e n p-p | G = 1000, f O = 1 kHz |  | 0.15 |  | pA/√Hz |
+| Voltage Noise | i n p-p | G = 1000, 0.1 Hz to 10 Hz |  | 0.12 |  | µV p-p |
+| Current Noise | BW | G = 1000, 0.1 Hz to 10 Hz |  | 2 |  | pA p-p |
+| DYNAMIC RESPONSE |  |  |  |  |  |  |
+| Small-Signal Bandwidth (-3 dB) | SR | G=1000 |  | 26 |  | kHz |
+| Slew Rate | t S | G=10 |  | 4.5 |  | V/µs |
+| Settling Time |  | To 0.01%, 20V step, G=1000 |  | 50 |  | µs |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
 Table 6.
 
-| Parameter                                  | Rating          |
-|--------------------------------------------|-----------------|
-| Supply Voltage                             | ±18V            |
-| Internal Power Dissipation 1               | 500mW           |
-| Common-Mode Input Voltage                  | Supply voltage  |
-| Differential Input Voltage R G ≥ 2 kΩ      | ±20V            |
-| R G ≤ 2 kΩ                                 | ±10V            |
-| Output Short-Circuit Duration              | Indefinite      |
-| Storage Temperature Range                  | -65°C to +150°C |
+| Parameter | Rating |
+| - | - |
+| Supply Voltage | ±18V |
+| Internal Power Dissipation 1 | 500mW |
+| Common-Mode Input Voltage | Supply voltage |
+| Differential Input Voltage R G ≥ 2 kΩ | ±20V |
+| R G ≤ 2 kΩ | ±10V |
+| Output Short-Circuit Duration | Indefinite |
+| Storage Temperature Range | -65°C to +150°C |
 | Operating Temperature Range AMP01A, AMP01B | -55°C to +125°C |
-| AMP01E, AMP01F                             | -25°C to +85°C  |
-| Lead Temperature (Soldering, 60 sec)       | 300°C           |
-| Dice Junction Temperature (T J )           | -65°C to +150°C |
+| AMP01E, AMP01F | -25°C to +85°C |
+| Lead Temperature (Soldering, 60 sec) | 300°C |
+| Dice Junction Temperature (T J ) | -65°C to +150°C |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -407,10 +407,10 @@ Stresses at or above those listed under Absolute Maximum Ratings may cause perma
 
 ## Table 7. Thermal Resistance
 
-| PackageType                  |   θ JA |   θ JC | Unit   |
-|------------------------------|--------|--------|--------|
-| Q-18 (100°C Maximum Ambient) |   70.4 |   10.2 | °C/W   |
-| RW-20                        |   73.7 |   23.9 | °C/W   |
+| PackageType | θ JA | θ JC | Unit |
+| - | - | - | - |
+| Q-18 (100°C Maximum Ambient) | 70.4 | 10.2 | °C/W |
+| RW-20 | 73.7 | 23.9 | °C/W |
 
 ## ESD CAUTION
 
@@ -424,53 +424,53 @@ Figure 3. 18-Lead CERDIP
 
 ## Table 8. 18-Lead CERDIP Pin Function Descriptions
 
-|   Pin No. | Mnemonic   | Description                                                                                                        |
-|-----------|------------|--------------------------------------------------------------------------------------------------------------------|
-|         1 | R G        | Gain Resistor Pin. Install a resistor between 200 kΩ and 100 Ωto Pin 2.                                            |
-|         2 | R G        | Gain Resistor Pin. Install a resistor between 200 kΩ and 100 Ωto Pin 1.                                            |
-|         3 | -IN        | Inverting Signal Input.                                                                                            |
-|         4 | V OOS NULL | Output Offset Voltage Null. Connect a 100 kΩ trimmer across Pin 4 and Pin 5 with wiper to negative supply voltage. |
-|         5 | V OOS NULL | Output Offset Voltage Null. Connect a 100 kΩ trimmer across Pin 4 and Pin 5 with wiper to negative supply voltage. |
-|         6 | TEST PIN   | Test Pin. Pin 6 is reserved for factory test. Do not connect.                                                      |
-|         7 | SENSE      | This pin completes the feedback loop for the inverting input amplifier. Normally connected to the output.          |
-|         8 | REFERENCE  | This pin shifts the output CMV. Normally connected to ground.                                                      |
-|         9 | OUTPUT     | Output of the In-Amp.                                                                                              |
-|        10 | -V OP      | Negative Supply Voltage for Output Amplifier.                                                                      |
-|        11 | V-         | Negative Supply Voltage for Input Amplifiers.                                                                      |
-|        12 | V+         | Positive Supply Voltage for Input Amplifiers.                                                                      |
-|        13 | +V OP      | Positive Supply Voltage for Output Amplifier.                                                                      |
-|        14 | R S        | Scale Resistor. See the Gain section and Figure 32 for value.                                                      |
-|        15 | R S        | Scale Resistor. See the Gain section and Figure 32 for value.                                                      |
-|        16 | V IOS NULL | Input Offset Voltage Null. Connect a 100 kΩtrimmer across Pin 16 and Pin 17 with wiper to negative supply voltage. |
-|        17 | V IOS NULL | Input Offset Voltage Null. Connect a 100 kΩtrimmer across Pin 16 and Pin 17 with wiper to negative supply voltage. |
-|        18 | +IN        | Noninverting Signal Input.                                                                                         |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1 | R G | Gain Resistor Pin. Install a resistor between 200 kΩ and 100 Ωto Pin 2. |
+| 2 | R G | Gain Resistor Pin. Install a resistor between 200 kΩ and 100 Ωto Pin 1. |
+| 3 | -IN | Inverting Signal Input. |
+| 4 | V OOS NULL | Output Offset Voltage Null. Connect a 100 kΩ trimmer across Pin 4 and Pin 5 with wiper to negative supply voltage. |
+| 5 | V OOS NULL | Output Offset Voltage Null. Connect a 100 kΩ trimmer across Pin 4 and Pin 5 with wiper to negative supply voltage. |
+| 6 | TEST PIN | Test Pin. Pin 6 is reserved for factory test. Do not connect. |
+| 7 | SENSE | This pin completes the feedback loop for the inverting input amplifier. Normally connected to the output. |
+| 8 | REFERENCE | This pin shifts the output CMV. Normally connected to ground. |
+| 9 | OUTPUT | Output of the In-Amp. |
+| 10 | -V OP | Negative Supply Voltage for Output Amplifier. |
+| 11 | V- | Negative Supply Voltage for Input Amplifiers. |
+| 12 | V+ | Positive Supply Voltage for Input Amplifiers. |
+| 13 | +V OP | Positive Supply Voltage for Output Amplifier. |
+| 14 | R S | Scale Resistor. See the Gain section and Figure 32 for value. |
+| 15 | R S | Scale Resistor. See the Gain section and Figure 32 for value. |
+| 16 | V IOS NULL | Input Offset Voltage Null. Connect a 100 kΩtrimmer across Pin 16 and Pin 17 with wiper to negative supply voltage. |
+| 17 | V IOS NULL | Input Offset Voltage Null. Connect a 100 kΩtrimmer across Pin 16 and Pin 17 with wiper to negative supply voltage. |
+| 18 | +IN | Noninverting Signal Input. |
 
 <!-- image -->
 
 ## Table 9. 20-Lead SOIC Pin Function Descriptions
 
-|   Pin No. | Mnemonic   | Description                                                                                                        |
-|-----------|------------|--------------------------------------------------------------------------------------------------------------------|
-|         1 | R G        | Gain Resistor Pin. Install a resistor between 200 kΩ and 100 Ωto Pin 20.                                           |
-|         2 | TEST PIN   | Test Pin. Pin 2 is reserved for factory test. Do not connect.                                                      |
-|         3 | -IN        | Inverting Signal Input                                                                                             |
-|         4 | V OOS NULL | Output Offset Voltage Null. Connect a 100 kΩ trimmer across Pin 4 and Pin 5 with wiper to negative supply voltage. |
-|         5 | V OOS NULL | Output Offset Voltage Null. Connect a 100 kΩ trimmer across Pin 4 and Pin 5 with wiper to negative supply voltage. |
-|         6 | TEST PIN   | Test Pin. Pin 6 is reserved for factory test. Do not connect.                                                      |
-|         7 | SENSE      | This pin completes the feedback loop for the inverting input amplifier. Normally connected to the output.          |
-|         8 | REFERENCE  | This pin shifts the output CMV. Normally connected to ground.                                                      |
-|         9 | OUTPUT     | Output of the In-Amp.                                                                                              |
-|        10 | -V OP      | Negative Supply Voltage for Output Amplifier.                                                                      |
-|        11 | V-         | Negative Supply Voltage for Input Amplifiers.                                                                      |
-|        12 | V+         | Positive Supply Voltage for Input Amplifiers.                                                                      |
-|        13 | +V OP      | Positive Supply Voltage for Output Amplifier.                                                                      |
-|        14 | R S        | Scale Resistor. See the Gain section and Figure 32 for value.                                                      |
-|        15 | R S        | Scale Resistor. See the Gain section and Figure 32 for value.                                                      |
-|        16 | V IOS NULL | Input Offset Voltage Null. Connect a 100 kΩtrimmer across Pin 16 and Pin 17 with wiper to negative supply voltage. |
-|        17 | V IOS NULL | Input Offset Voltage Null. Connect a 100 kΩtrimmer across Pin 16 and Pin 17 with wiper to negative supply voltage. |
-|        18 | +IN        | Noninverting Signal Input.                                                                                         |
-|        19 | TEST PIN   | Test Pin. Pin 19 is reserved for factory test. Do not connect.                                                     |
-|        20 | R G        | Gain Resistor Pin. Install a resistor between 200 kΩ and 100 Ωto Pin 1.                                            |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1 | R G | Gain Resistor Pin. Install a resistor between 200 kΩ and 100 Ωto Pin 20. |
+| 2 | TEST PIN | Test Pin. Pin 2 is reserved for factory test. Do not connect. |
+| 3 | -IN | Inverting Signal Input |
+| 4 | V OOS NULL | Output Offset Voltage Null. Connect a 100 kΩ trimmer across Pin 4 and Pin 5 with wiper to negative supply voltage. |
+| 5 | V OOS NULL | Output Offset Voltage Null. Connect a 100 kΩ trimmer across Pin 4 and Pin 5 with wiper to negative supply voltage. |
+| 6 | TEST PIN | Test Pin. Pin 6 is reserved for factory test. Do not connect. |
+| 7 | SENSE | This pin completes the feedback loop for the inverting input amplifier. Normally connected to the output. |
+| 8 | REFERENCE | This pin shifts the output CMV. Normally connected to ground. |
+| 9 | OUTPUT | Output of the In-Amp. |
+| 10 | -V OP | Negative Supply Voltage for Output Amplifier. |
+| 11 | V- | Negative Supply Voltage for Input Amplifiers. |
+| 12 | V+ | Positive Supply Voltage for Input Amplifiers. |
+| 13 | +V OP | Positive Supply Voltage for Output Amplifier. |
+| 14 | R S | Scale Resistor. See the Gain section and Figure 32 for value. |
+| 15 | R S | Scale Resistor. See the Gain section and Figure 32 for value. |
+| 16 | V IOS NULL | Input Offset Voltage Null. Connect a 100 kΩtrimmer across Pin 16 and Pin 17 with wiper to negative supply voltage. |
+| 17 | V IOS NULL | Input Offset Voltage Null. Connect a 100 kΩtrimmer across Pin 16 and Pin 17 with wiper to negative supply voltage. |
+| 18 | +IN | Noninverting Signal Input. |
+| 19 | TEST PIN | Test Pin. Pin 19 is reserved for factory test. Do not connect. |
+| 20 | R G | Gain Resistor Pin. Install a resistor between 200 kΩ and 100 Ωto Pin 1. |
 
 ## TYPICAL PERFORMANCE CHARACTERISTICS
 
@@ -846,15 +846,15 @@ Dimensions shown in millimeters and (inches)
 
 ## ORDERING GUIDE
 
-| Model 1       | Temperature Range   | Package Description                                               | Package Option   |
-|---------------|---------------------|-------------------------------------------------------------------|------------------|
-| AMP01AX       | -55°C to +125°C     | 18-Lead Ceramic Dual In-Line Package [CERDIP]                     | Q-18             |
-| AMP01BX       | -55°C to +125°C     | 18-Lead Ceramic Dual In-Line Package [CERDIP]                     | Q-18             |
-| AMP01EX       | -25°C to +85°C      | 18-Lead Ceramic Dual In-Line Package [CERDIP]                     | Q-18             |
-| AMP01FX       | -25°C to +85°C      | 18-Lead Ceramic Dual In-Line Package [CERDIP]                     | Q-18             |
-| AMP01GSZ      | 0°C to 70°C         | 20-Lead Standard Small Outline Package [SOIC_W]                   | RW-20            |
-| AMP01GSZ-REEL | 0°C to 70°C         | 20-Lead Standard Small Outline Package [SOIC_W], 13'Tape and Reel | RW-20            |
-| AMP01NBC      |                     | Die                                                               |                  |
+| Model 1 | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| AMP01AX | -55°C to +125°C | 18-Lead Ceramic Dual In-Line Package [CERDIP] | Q-18 |
+| AMP01BX | -55°C to +125°C | 18-Lead Ceramic Dual In-Line Package [CERDIP] | Q-18 |
+| AMP01EX | -25°C to +85°C | 18-Lead Ceramic Dual In-Line Package [CERDIP] | Q-18 |
+| AMP01FX | -25°C to +85°C | 18-Lead Ceramic Dual In-Line Package [CERDIP] | Q-18 |
+| AMP01GSZ | 0°C to 70°C | 20-Lead Standard Small Outline Package [SOIC_W] | RW-20 |
+| AMP01GSZ-REEL | 0°C to 70°C | 20-Lead Standard Small Outline Package [SOIC_W], 13'Tape and Reel | RW-20 |
+| AMP01NBC |  | Die |  |
 
 <!-- image -->
 

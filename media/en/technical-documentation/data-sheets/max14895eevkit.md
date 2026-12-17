@@ -11,16 +11,16 @@ The MAX14895E evaluation kit (EV kit) provides a proven design to evaluate the M
 
 The MAX14895E EV kit comes with the MAX14895EETE+ installed.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C1            |     1 | 10 F F Q 10%, 16V X5R ceramic capacitor (0805) Murata GRM21BR61C106K    |
-| C2-C10, C17   |    10 | 0.1 F F Q 10%, 16V X5R ceramic capacitors (00603) Murata GRM188R61C104K |
-| C11-C16       |     0 | Not installed, ceramic capacitors (0603)                                |
-| D1, D2        |     2 | Green LEDs (0603)                                                       |
-| D3, D4        |     2 | 40V, 500mA Schottky diodes (SOD123) Central Semi CMHSH5-4               |
-| GND           |     1 | Black test point                                                        |
-| JU1           |     1 | 3-pin header                                                            |
-| JU2           |     1 | 2-pin header                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10 F F Q 10%, 16V X5R ceramic capacitor (0805) Murata GRM21BR61C106K |
+| C2-C10, C17 | 10 | 0.1 F F Q 10%, 16V X5R ceramic capacitors (00603) Murata GRM188R61C104K |
+| C11-C16 | 0 | Not installed, ceramic capacitors (0603) |
+| D1, D2 | 2 | Green LEDs (0603) |
+| D3, D4 | 2 | 40V, 500mA Schottky diodes (SOD123) Central Semi CMHSH5-4 |
+| GND | 1 | Black test point |
+| JU1 | 1 | 3-pin header |
+| JU2 | 1 | 2-pin header |
 
 ## Features
 
@@ -33,23 +33,23 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| L1, L2, L3    |     0 | Not installed, inductors-short (PC trace) (0603)             |
-| P1, P2        |     2 | 15-pin VGA, HD sub-D female connectors                       |
-| R1, R2        |     2 | 39 I Q 5% resistors (0603)                                   |
-| R3            |     1 | 47k I Q 5% resistor (0603)                                   |
-| R4, R5        |     2 | 560 I Q 5% resistors (0603)                                  |
-| U1            |     1 | Enhanced VGA port protector (16 TQFN-EP) Maxim MAX14895EETE+ |
-| VCC           |     1 | Red test point                                               |
-| -             |     2 | Shunts                                                       |
-| -             |     1 | PCB: MAX14895E EVALUATION KIT                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1, L2, L3 | 0 | Not installed, inductors-short (PC trace) (0603) |
+| P1, P2 | 2 | 15-pin VGA, HD sub-D female connectors |
+| R1, R2 | 2 | 39 I Q 5% resistors (0603) |
+| R3 | 1 | 47k I Q 5% resistor (0603) |
+| R4, R5 | 2 | 560 I Q 5% resistors (0603) |
+| U1 | 1 | Enhanced VGA port protector (16 TQFN-EP) Maxim MAX14895EETE+ |
+| VCC | 1 | Red test point |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX14895E EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX14895E when contacting these component suppliers.
@@ -103,12 +103,12 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 Table 1. Jumper Descriptions (JU1, JU2)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                      |
-|----------|------------------|----------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2              | Enables the device for normal operation.                                                                                         |
-| JU1      | 2-3*             | Disables the device if a shunt is not installed on jumper JU2. If the JU2 shunt is installed, the device is in normal operation. |
-| JU2      | Not installed    | Disables the device if a shunt is installed in the 2-3 position on jumper JU1.                                                   |
-| JU2      | 1-2*             | Enables the device for automatic operation.                                                                                      |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | Enables the device for normal operation. |
+| JU1 | 2-3* | Disables the device if a shunt is not installed on jumper JU2. If the JU2 shunt is installed, the device is in normal operation. |
+| JU2 | Not installed | Disables the device if a shunt is installed in the 2-3 position on jumper JU1. |
+| JU2 | 1-2* | Enables the device for automatic operation. |
 
 <!-- image -->
 
@@ -162,8 +162,8 @@ Figure 6. MAX14895E EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14895EEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -174,8 +174,8 @@ Figure 6. MAX14895E EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

@@ -18,11 +18,11 @@ The MAX38911 WLP evaluation kit (EV kit) evaluates the MAX38911 in a WLP package
 
 ## MAX38911 WLP EV Kit Files
 
-| FILE                                        | DECRIPTION                |
-|---------------------------------------------|---------------------------|
-| MAX38911 WLP EV BOM                         | EV Kit Bill of Material   |
-| MAX38911 WLP EV PCB Layout                  | EV Kit Layout             |
-| MAX38911 WLP EV Schematic                   | EV Kit Schematic          |
+| FILE | DECRIPTION |
+| - | - |
+| MAX38911 WLP EV BOM | EV Kit Bill of Material |
+| MAX38911 WLP EV PCB Layout | EV Kit Layout |
+| MAX38911 WLP EV Schematic | EV Kit Schematic |
 | MAX38911 WLP EV Minimal Component Schematic | Minimal Component Circuit |
 
 Ordering Information appears at end of data sheet.
@@ -63,17 +63,17 @@ The  MAX38911  WLP  EV  kit  operates  over  an  input range  of  1.7V  to  5.5V
 
 ## Table 1. EN (JU1)
 
-| JU1 SHUNT POSITION   | DESCRIPTION        |
-|----------------------|--------------------|
-| 1-2*                 | Enabled. EN = IN   |
-| 2-3                  | Disabled. EN = GND |
+| JU1 SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2* | Enabled. EN = IN |
+| 2-3 | Disabled. EN = GND |
 
 ## Component Suppliers
 
-| SUPPLIER                                | WEBSITE            |
-|-----------------------------------------|--------------------|
-| Murata/TOKO                             | www.murata.com     |
-| TDK                                     | www.tdk.com        |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata/TOKO | www.murata.com |
+| TDK | www.tdk.com |
 | Samsung Electro-Mechanics America. Inc. | www.samsungsem.com |
 
 Note: Indicate that you are using the MAX38911 when contact- ing these component suppliers.
@@ -92,15 +92,15 @@ The MAX38911 WLP EV kit can evaluate the MAX38911 in  other  output  voltages  a
 
 ## Table 2. MODE (JU2)
 
-| JU101 SHUNT POSITION   | DESCRIPTION                                     |
-|------------------------|-------------------------------------------------|
-| 1-2*                   | Normal. MODE = IN. (Output Current up to 500mA) |
-| 2-3                    | LPM. MODE = GND. (Output Current up to 20mA)    |
+| JU101 SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2* | Normal. MODE = IN. (Output Current up to 500mA) |
+| 2-3 | LPM. MODE = GND. (Output Current up to 20mA) |
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX38911EVK#WLP | EV Kit |
 
 #Denotes RoHS
@@ -111,19 +111,19 @@ Evaluates: MAX38911
 
 ## MAX38911 WLP EV Kit Bill of Materials
 
-| ITEM   | REF_DES      |       |   QTY | MFGPART #                                                                             | MANUFACTURER                                                | VALUE          | DESCRIPTION                                                                                                                   |
-|--------|--------------|-------|-------|---------------------------------------------------------------------------------------|-------------------------------------------------------------|----------------|-------------------------------------------------------------------------------------------------------------------------------|
-| 1      | C1           |       |     1 | C0402C103K5RAC; GRM155R71H103KA88; C1005X7R1H103K050BE; CL05B103KB5NNN; UMK105B7103KV | KEMET; MURATA; TDK; SAMSUNGELECTRONIC; TAIYO YUDEN          | 0.01µF         | CAPACITOR;SMT (0402); CERAMIC CHIP; 0.01µF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R                                    |
-| 2      | C2, C3       |       |     2 | GMC10X7R475K6R3NT; CL10B475KQ8NQN; JMK107BB7475KA; CL10B475KQ8NQNC; 06036C475KAT2A    | CAL-CHIP ELECTRONIC INC.; SAMSUNG; TAIYO YUDEN; SAMSUNG;AVX | 4.7µF          | CAPACITOR;SMT (0603); CERAMIC CHIP; 4.7µF; 6.3V; TOL = 10%; MODEL=; TG = -55°C TO +125°C; TC=X7R;                             |
-| 3      | GND, IN, OUT |       |     3 | 108-0740-001                                                                          | EMERSON NETWORKPOWER                                        | 108-0740-001   | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN                                                                      |
-| 4      | JU1, JU2     |       |     2 | PEC03SAAN                                                                             | SULLINS                                                     | PEC03SAAN      | CONNECTOR; MALE;THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                      |
-| 5      | SU1, SU2     |       |     2 | SNT-100-BK-G                                                                          | SAMTEC                                                      | SNT-100-BK-G   | TEST POINT; SHUNT AND JUMPER; STR; TOTAL LENGTH = 6.10MM; BLACK; INSULATION=GLASS FILLED POLYESTER; CONTACT = PHOSPHOR BRONZE |
-| 6      | U1           |       |     1 | MAX38911ANT+                                                                          | MAXIM                                                       | MAX38911ANT+   | EVKIT PART - IC; MAX38911ANT+;500MALOW NOISE PMOS LDO WITHLOW POWERMODE;TEMPORARY FOOTPRINT                                   |
-| 7      | PCB          |       |     1 | MAX38911WLP                                                                           | MAXIM                                                       | PCB            | PCB:MAX38911WLP                                                                                                               |
-| 8      | BUMP1-BUMP4  | DNI   |     4 | SJ-5003(BLACK)                                                                        | 3M ELECTRONIC SOLUTIONS DIVISION                            | SJ-5003(BLACK) | BUMPER; BLACK-HEMISPHERICAL SHAPE EVKIT EH0231; 0.44D/0.2BH; RESILIENT ELASTOMER POLYURETHANE                                 |
-| 9      | R5           | DNP   |     0 | N/A                                                                                   | N/A                                                         | SHORT          | PACKAGE OUTLINE 0603 RESISTOR                                                                                                 |
-| 10     | C4, C5       | DNP   |     0 | N/A                                                                                   | N/A                                                         | OPEN           | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                                                                                      |
-| TOTAL  | TOTAL        | TOTAL |    16 |                                                                                       |                                                             |                |                                                                                                                               |
+| ITEM | REF_DES |  | QTY | MFGPART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1 |  | 1 | C0402C103K5RAC; GRM155R71H103KA88; C1005X7R1H103K050BE; CL05B103KB5NNN; UMK105B7103KV | KEMET; MURATA; TDK; SAMSUNGELECTRONIC; TAIYO YUDEN | 0.01µF | CAPACITOR;SMT (0402); CERAMIC CHIP; 0.01µF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R |
+| 2 | C2, C3 |  | 2 | GMC10X7R475K6R3NT; CL10B475KQ8NQN; JMK107BB7475KA; CL10B475KQ8NQNC; 06036C475KAT2A | CAL-CHIP ELECTRONIC INC.; SAMSUNG; TAIYO YUDEN; SAMSUNG;AVX | 4.7µF | CAPACITOR;SMT (0603); CERAMIC CHIP; 4.7µF; 6.3V; TOL = 10%; MODEL=; TG = -55°C TO +125°C; TC=X7R; |
+| 3 | GND, IN, OUT |  | 3 | 108-0740-001 | EMERSON NETWORKPOWER | 108-0740-001 | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN |
+| 4 | JU1, JU2 |  | 2 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE;THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 5 | SU1, SU2 |  | 2 | SNT-100-BK-G | SAMTEC | SNT-100-BK-G | TEST POINT; SHUNT AND JUMPER; STR; TOTAL LENGTH = 6.10MM; BLACK; INSULATION=GLASS FILLED POLYESTER; CONTACT = PHOSPHOR BRONZE |
+| 6 | U1 |  | 1 | MAX38911ANT+ | MAXIM | MAX38911ANT+ | EVKIT PART - IC; MAX38911ANT+;500MALOW NOISE PMOS LDO WITHLOW POWERMODE;TEMPORARY FOOTPRINT |
+| 7 | PCB |  | 1 | MAX38911WLP | MAXIM | PCB | PCB:MAX38911WLP |
+| 8 | BUMP1-BUMP4 | DNI | 4 | SJ-5003(BLACK) | 3M ELECTRONIC SOLUTIONS DIVISION | SJ-5003(BLACK) | BUMPER; BLACK-HEMISPHERICAL SHAPE EVKIT EH0231; 0.44D/0.2BH; RESILIENT ELASTOMER POLYURETHANE |
+| 9 | R5 | DNP | 0 | N/A | N/A | SHORT | PACKAGE OUTLINE 0603 RESISTOR |
+| 10 | C4, C5 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR |
+| TOTAL | TOTAL | TOTAL | 16 |  |  |  |  |
 
 ## MAX38911 WLP EV Kit Schematic Diagram
 
@@ -153,9 +153,9 @@ MAX38911 WLP EV Kit-Bottom View
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/20            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

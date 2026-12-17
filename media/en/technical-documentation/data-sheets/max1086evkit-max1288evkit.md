@@ -5,21 +5,21 @@ The MAX1286 evaluation system (EV system) is a complete 12-bit, 2-channel data-a
 
 ## MAX1286EVC16 System
 
-| PART             |   QTY | DESCRIPTION      |
-|------------------|-------|------------------|
-| MAX1286EVKIT     |     1 | MAX1286 EV kit   |
-| 68HC16MODULE-DIP |     1 | 68HC16 µC module |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1286EVKIT | 1 | MAX1286 EV kit |
+| 68HC16MODULE-DIP | 1 | 68HC16 µC module |
 
 ## MAX1286EVKIT
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| C1, C4        |     2 | 0.1µF ceramic capacitors (0603)                              |
-| C2, C3        |     2 | 100pF ceramic capacitors (0603)                              |
-| C5            |     0 | Open (0603)                                                  |
-| J1            |     1 | 2 ✕ 20 right-angle female connector Samtec SSW-120-02-S-D-RA |
-| TP1           |     1 | 5-pin header                                                 |
-| U1            |     1 | MAX1286EKA-T (SOT23-8)                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4 | 2 | 0.1µF ceramic capacitors (0603) |
+| C2, C3 | 2 | 100pF ceramic capacitors (0603) |
+| C5 | 0 | Open (0603) |
+| J1 | 1 | 2 ✕ 20 right-angle female connector Samtec SSW-120-02-S-D-RA |
+| TP1 | 1 | 5-pin header |
+| U1 | 1 | MAX1286EKA-T (SOT23-8) |
 
 Windows 95/98 is a registered trademark of Microsoft Corp.
 
@@ -38,22 +38,22 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | INTERFACE     |
-|--------------|------------------|---------------|
+| PART | TEMP RANGE | INTERFACE |
+| - | - | - |
 | MAX1286EVKIT | 0 ° C to +70 ° C | User Supplied |
-| MAX1286EVC16 | 0 ° C to +70 ° C | Windows       |
+| MAX1286EVC16 | 0 ° C to +70 ° C | Windows |
 
 Note: The MAX1286 software is designed for use with the complete EV system. It includes both a µC module and the EV kit. If the Windows software will not be used, the EV kit board can be purchased by itself, without the µC module.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| U2            |     1 | MAX6064AEUR-T (SOT23-3)                                      |
-| None          |     1 | PC board, 'MAX1286 Evaluation Kit'                           |
-| None          |     1 | 3.5in software disk, 'MAX1286 Evaluation Kit'                |
-| None          |     1 | MAX1286 EV kit data sheet (includes 68HC16MODULE-DIP manual) |
-| None          |     1 | MAX1286 data sheet                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U2 | 1 | MAX6064AEUR-T (SOT23-3) |
+| None | 1 | PC board, 'MAX1286 Evaluation Kit' |
+| None | 1 | 3.5in software disk, 'MAX1286 Evaluation Kit' |
+| None | 1 | MAX1286 EV kit data sheet (includes 68HC16MODULE-DIP manual) |
+| None | 1 | MAX1286 data sheet |
 
 Maxim Integrated Products
 

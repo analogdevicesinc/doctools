@@ -13,18 +13,18 @@ Ordering Information appears at end of data sheet.
 
 ## MAX77840 EV Kit Files
 
-| FILE                              | DESCRIPTION                     |
-|-----------------------------------|---------------------------------|
-| MAX77840GUISetupx.x.x.            | Installs the EV kit files on PC |
-| Maxim_VID_FTDI_xxx_CDM_x.x.xx.zip | Installs MINIQUSB driver on PC  |
+| FILE | DESCRIPTION |
+| - | - |
+| MAX77840GUISetupx.x.x. | Installs the EV kit files on PC |
+| Maxim_VID_FTDI_xxx_CDM_x.x.xx.zip | Installs MINIQUSB driver on PC |
 
 ## MAX77840 EV Kit Component List
 
-| FILE                            |   QTY | DESCRIPTION               |
-|---------------------------------|-------|---------------------------|
-| MAX77840EVKIT                   |     1 | MAX77840 evaluation board |
-| MAXIM MINIQUSB                  |     1 | MINIQUSB interface board  |
-| USB HIGH-SPEED A-TO-B CABLE 6FT |     1 | MINIQUSB cable            |
+| FILE | QTY | DESCRIPTION |
+| - | - | - |
+| MAX77840EVKIT | 1 | MAX77840 evaluation board |
+| MAXIM MINIQUSB | 1 | MINIQUSB interface board |
+| USB HIGH-SPEED A-TO-B CABLE 6FT | 1 | MINIQUSB cable |
 
 Evaluates: MAX77840
 
@@ -43,12 +43,12 @@ Table  1  summarizes  all  jumper  headers  included  in  the MAX77840  EV  kit 
 
 ## Table 1. Jumper Header Summary
 
-| JUMPER NUMBER   | NODE    | DEFAULT POSITION   | FUNCTION                                                                                       |
-|-----------------|---------|--------------------|------------------------------------------------------------------------------------------------|
-| J4              | V IO    | 2-3                | 1-2: Connect V IO to external I 2 C pullup 2-3: Connect V IO to V SYS                          |
-| J6              | SLAVE   | 2-3                | 1-2: Enable SLAVE charger 2-3: Disable SLAVE charger (or SLAVE not present)                    |
-| J8              | DETBATB | 2-3                | 1-2: Connect to V IO 2-3: Connect to GND                                                       |
-| J9              | V CC    | 1-2                | 1-2: Connect voltage translator to V SYS 2-3: Connect voltage translator to I 2 C V DD (+3.3V) |
+| JUMPER NUMBER | NODE | DEFAULT POSITION | FUNCTION |
+| - | - | - | - |
+| J4 | V IO | 2-3 | 1-2: Connect V IO to external I 2 C pullup 2-3: Connect V IO to V SYS |
+| J6 | SLAVE | 2-3 | 1-2: Enable SLAVE charger 2-3: Disable SLAVE charger (or SLAVE not present) |
+| J8 | DETBATB | 2-3 | 1-2: Connect to V IO 2-3: Connect to GND |
+| J9 | V CC | 1-2 | 1-2: Connect voltage translator to V SYS 2-3: Connect voltage translator to I 2 C V DD (+3.3V) |
 
 * Indicates default jumper position.
 
@@ -144,8 +144,8 @@ Evaluates: MAX77840
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX77840EVKIT# | EV Kit |
 
 # Denotes RoHS compliant
@@ -158,19 +158,19 @@ Note: The MAX77840 EV kit software is included with the EV kit, but is designed 
 
 ## MAX77840 EV Kit Bill of Materials
 
-| REF_DES                                                                                                                                                                     |   QTY | MFG PART #                                                                   | DESCRIPTION                                                                                                        |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
-| AVL, PVL, SAFEOUT, VBFG, VIO                                                                                                                                                |     5 | 5010                                                                         | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;              |
-| BATT, BATTGND, CHGGND, CHGIN, GND1-GND4, VBUS, VSYS                                                                                                                         |    10 | 9020 BUSS                                                                    | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                           |
-| BST, BYP, BYPS, CHGIND, CHGINS, CHGINS-, CHGLX, CSP, DETBATB, DM, DP, ENU_EN, INOKB, INTB, ONKEY, OVPENB, SCL, SCLLS, SDA, SDALS, SW1, SW2, SYSS, SYSS-, THM, THMB, VBUSDET |    27 | 5000                                                                         | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;   |
-| C3                                                                                                                                                                          |     1 | C0603H102J1GAC                                                               | CAPACITOR; SMT (0603); CERAMIC CHIP; 1000PF; 100V; TOL=5%; MODEL=HT SERIES; TG=-55 DEGC TO +200 DEGC; TC=C0G       |
-| C4                                                                                                                                                                          |     1 | ATC520L103KT16T                                                              | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 16V; TOL=10%; MODEL=ULTRA-BROADBAND; TG=-55 DEGC TO +125 DEGC; TC=X7R |
-| C1, C2, C5, C21, C22                                                                                                                                                        |     5 | ANY                                                                          | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 6.3V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R;                  |
-| C6                                                                                                                                                                          |     1 | ZRB157R61A225KE11; GRM155R61A225KE95; CL05A225KP5NSN                         | CAPACITOR; SMT (0402); CERAMIC CHIP; 2.2UF; 10V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R                          |
-| C7                                                                                                                                                                          |     1 | C1608X5R1E225K; TMK107ABJ225KA; TMK107BJ225KA; GRM188R61E225KA12             | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2UF; 25V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R                  |
-| C9                                                                                                                                                                          |     1 | GRM155R61A106ME44; GRM155R61A106ME11; 0402ZD106MAT2A; CL05A106MP5NUNC        | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                           |
-| C10                                                                                                                                                                         |     1 | GRM155R61C104KA88                                                            | CAPACITOR; SMT (0402); CERAMIC; 0.1UF; 16V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC to +85 DEGC; TC=X5R             |
-| C11, C20                                                                                                                                                                    |     2 | GRM155R71E104KE14; C1005X7R1E104K050BB; TMK105B7104KVH; CGJ2B3X7R1E104K050BB | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R       |
+| REF_DES | QTY | MFG PART # | DESCRIPTION |
+| - | - | - | - |
+| AVL, PVL, SAFEOUT, VBFG, VIO | 5 | 5010 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| BATT, BATTGND, CHGGND, CHGIN, GND1-GND4, VBUS, VSYS | 10 | 9020 BUSS | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |
+| BST, BYP, BYPS, CHGIND, CHGINS, CHGINS-, CHGLX, CSP, DETBATB, DM, DP, ENU_EN, INOKB, INTB, ONKEY, OVPENB, SCL, SCLLS, SDA, SDALS, SW1, SW2, SYSS, SYSS-, THM, THMB, VBUSDET | 27 | 5000 | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| C3 | 1 | C0603H102J1GAC | CAPACITOR; SMT (0603); CERAMIC CHIP; 1000PF; 100V; TOL=5%; MODEL=HT SERIES; TG=-55 DEGC TO +200 DEGC; TC=C0G |
+| C4 | 1 | ATC520L103KT16T | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 16V; TOL=10%; MODEL=ULTRA-BROADBAND; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C1, C2, C5, C21, C22 | 5 | ANY | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 6.3V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R; |
+| C6 | 1 | ZRB157R61A225KE11; GRM155R61A225KE95; CL05A225KP5NSN | CAPACITOR; SMT (0402); CERAMIC CHIP; 2.2UF; 10V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| C7 | 1 | C1608X5R1E225K; TMK107ABJ225KA; TMK107BJ225KA; GRM188R61E225KA12 | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2UF; 25V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| C9 | 1 | GRM155R61A106ME44; GRM155R61A106ME11; 0402ZD106MAT2A; CL05A106MP5NUNC | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| C10 | 1 | GRM155R61C104KA88 | CAPACITOR; SMT (0402); CERAMIC; 0.1UF; 16V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC to +85 DEGC; TC=X5R |
+| C11, C20 | 2 | GRM155R71E104KE14; C1005X7R1E104K050BB; TMK105B7104KVH; CGJ2B3X7R1E104K050BB | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |
 
 Evaluates: MAX77840
 
@@ -178,25 +178,25 @@ Evaluates: MAX77840
 
 ## MAX77840 EV Kit Bill of Materials (continued)
 
-| REF_DES        |   QTY | MFG PART #                                                                                    | DESCRIPTION                                                                                                           |
-|----------------|-------|-----------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|
-| C12            |     1 | GRM188R61C106MA73                                                                             | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 16V; TOL=20%; MODEL=GRM SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R            |
-| C13, C14, C16  |     3 | C1608X5R1E106M080AC; CL10A106MA8NRNC; GRM188R61E106MA73; ZRB18AR61E106ME01; GRT188R61E106ME13 | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 25V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                              |
-| C15            |     1 | ANY                                                                                           | CAPACITOR; SMT (0603); CERAMIC CHIP; 22UF; 10V; TOL=20%; MODEL=CL SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R; FORMFACTOR |
-| C17            |     1 | ANY                                                                                           | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 6.3V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R ; FORMFACTOR |
-| C18            |     1 | ANY                                                                                           | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 25V; TOL=20%; MODEL=M SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R; FORMFACTOR   |
-| C23            |     1 | TCJB107M006R0070                                                                              | CAPACITOR; SMT (3528); TANTALUM CHIP; 100UF; 6.3V; TOL=20%; MODEL=TCJ SERIES                                          |
-| D1, D2         |     2 | RCLAMP0521P                                                                                   | DIODE; TVS; SMT (0402); PIV=5V; IF=4A                                                                                 |
-| DS3            |     1 | LTST-C190GKT                                                                                  | DIODE; LED; WATER CLEAR GREEN; SMT (0603); VF=2.1V; IF=0.03A; -55 DEGC TO +85 DEGC                                    |
-| J1             |     1 | 10118193-0001LF                                                                               | CONNECTOR; FEMALE; SMT; MICRO USB B TYPE RECEPTACLE; RIGHTANGLE; 5PINS                                                |
-| J2             |     1 | PPTC102LJBN-RC                                                                                | CONNECTOR; FEMALE; THROUGH HOLE; BREAKAWAY HEADER; RIGHTANGLE; 20PINS                                                 |
-| J4, J6, J8, J9 |     4 | TSW-103-07-T-S                                                                                | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 3PINS                                                      |
-| L1             |     1 | CIGT252010EH1R0M                                                                              | INDUCTOR; SMT (1008); MAGNETICALLY SHIELDED; 1UH; TOL=+/-20%; 4.3A                                                    |
-| R4, R8         |     2 | ANY                                                                                           | RESISTOR, 0402, 4.7K OHM, 1%, 100PPM, 0.0625W, THICK FILM; FORMFACTOR                                                 |
-| R6             |     1 | RK73H1ETTP1204F                                                                               | RESISTOR, 0402, 1.2M OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                             |
-| R7             |     1 | CRCW0402120KFK                                                                                | RESISTOR, 0402, 120K OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                             |
-| R10, R12       |     2 | CRCW0402200KFK; RF73H1ELTP2003                                                                | RESISTOR; 0402; 200K; 1%; 100PPM; 0.0625W; THICK FILM                                                                 |
-| R13, R14       |     2 | CRCW04022K21FK                                                                                | RESISTOR; 0402; 2.21K; 1%; 100PPM; 0.0625W; THICK FILM                                                                |
+| REF_DES | QTY | MFG PART # | DESCRIPTION |
+| - | - | - | - |
+| C12 | 1 | GRM188R61C106MA73 | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 16V; TOL=20%; MODEL=GRM SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| C13, C14, C16 | 3 | C1608X5R1E106M080AC; CL10A106MA8NRNC; GRM188R61E106MA73; ZRB18AR61E106ME01; GRT188R61E106ME13 | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 25V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| C15 | 1 | ANY | CAPACITOR; SMT (0603); CERAMIC CHIP; 22UF; 10V; TOL=20%; MODEL=CL SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R; FORMFACTOR |
+| C17 | 1 | ANY | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 6.3V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R ; FORMFACTOR |
+| C18 | 1 | ANY | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 25V; TOL=20%; MODEL=M SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R; FORMFACTOR |
+| C23 | 1 | TCJB107M006R0070 | CAPACITOR; SMT (3528); TANTALUM CHIP; 100UF; 6.3V; TOL=20%; MODEL=TCJ SERIES |
+| D1, D2 | 2 | RCLAMP0521P | DIODE; TVS; SMT (0402); PIV=5V; IF=4A |
+| DS3 | 1 | LTST-C190GKT | DIODE; LED; WATER CLEAR GREEN; SMT (0603); VF=2.1V; IF=0.03A; -55 DEGC TO +85 DEGC |
+| J1 | 1 | 10118193-0001LF | CONNECTOR; FEMALE; SMT; MICRO USB B TYPE RECEPTACLE; RIGHTANGLE; 5PINS |
+| J2 | 1 | PPTC102LJBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; BREAKAWAY HEADER; RIGHTANGLE; 20PINS |
+| J4, J6, J8, J9 | 4 | TSW-103-07-T-S | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 3PINS |
+| L1 | 1 | CIGT252010EH1R0M | INDUCTOR; SMT (1008); MAGNETICALLY SHIELDED; 1UH; TOL=+/-20%; 4.3A |
+| R4, R8 | 2 | ANY | RESISTOR, 0402, 4.7K OHM, 1%, 100PPM, 0.0625W, THICK FILM; FORMFACTOR |
+| R6 | 1 | RK73H1ETTP1204F | RESISTOR, 0402, 1.2M OHM, 1%, 100PPM, 0.0625W, THICK FILM |
+| R7 | 1 | CRCW0402120KFK | RESISTOR, 0402, 120K OHM, 1%, 100PPM, 0.0625W, THICK FILM |
+| R10, R12 | 2 | CRCW0402200KFK; RF73H1ELTP2003 | RESISTOR; 0402; 200K; 1%; 100PPM; 0.0625W; THICK FILM |
+| R13, R14 | 2 | CRCW04022K21FK | RESISTOR; 0402; 2.21K; 1%; 100PPM; 0.0625W; THICK FILM |
 
 │
 
@@ -206,26 +206,26 @@ Evaluates: MAX77840
 
 ## MAX77840 EV Kit Bill of Materials (continued)
 
-| REF_DES            |   QTY | MFG PART #                        | DESCRIPTION                                                                                                            |
-|--------------------|-------|-----------------------------------|------------------------------------------------------------------------------------------------------------------------|
-| R15                |     1 | CRCW0402470RJN                    | RESISTOR; 0402; 470 OHM; 5%; 200PPM; 0.063W; METAL FILM                                                                |
-| R16, R17, R22, R23 |     4 | CRCW04020000Z0EDHP; RCS04020000Z0 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.2W; THICK FILM                                                                    |
-| R18, R21, R25      |     3 | ANY                               | RESISTOR; 0402; 0 OHM; 1%; 100PPM; 0.0625W; THICK FILM; FORMFACTOR                                                     |
-| R19                |     1 | ERJ-2GEJ103                       | RESISTOR; 0402; 10K OHM; 5%; 200PPM; 0.10W; THICK FILM                                                                 |
-| R24                |     1 | RLM-0816-4F-R005-FNH              | RESISTOR; 0603; 0.005 OHM; 1%; 200PPM; 0.5W; METAL FOIL                                                                |
-| R26                |     1 | 3214W-1-104E                      | RESISTOR; ; 100K OHM; 10%; 100PPM; 0.25W; MOLDER CERAMIC OVER METAL FILM                                               |
-| SW4                |     1 | EVQ-Q2K03W                        | SWITCH; SPST; SMT; 15V; 0.02A; LIGHT TOUCH SWITCH; RCOIL= OHM; RINSULATION= OHM; PANASONIC                             |
-| U1                 |     1 | MAX77840EWG+                      | EVKIT PART - IC; CHGR; INTEGRATED CHARGER WITH FUEL GAUGE CHARGER; WLP81; PKG CODE: W813C3+1; PKG OUTLINE NO.: 21-0775 |
-| U2                 |     1 | MAX8511EXK18+                     | IC; VREG; ULTRA-LOW-NOISE; HIGH PSRR; LOW=DROPOUT; LINEAR REGULATOR; SC70-5                                            |
-| U3                 |     1 | MAX14681EWC+                      | IC; PROT; HIGH ACCURACY; SURGE-PROTECTED OVERVOLTAGE PROTECTOR; WLP12                                                  |
-| U4                 |     1 | MAX3395EETC+                      | IC; TRANS; 15KV ESD-PROTECTED HIGH-DRIVE CURRENT QUAD-LEVEL TRANSLATOR WITH SPEED-UP CIRCUITRY; TQFN12 4X4             |
-| PACK-OUT           |     1 | MINIQUSB+                         | ASSEMBLED BOARD                                                                                                        |
-| PCB                |     1 | MAX77840                          | PCB:MAX77840                                                                                                           |
-| BATT1              |     0 | 7006                              | CONNECTOR; PANELMOUNT; BINDING POST; STRAIGHT THROUGH; 1PIN; RED                                                       |
-| BATTGND1           |     0 | 7007                              | CONNECTOR; PANELMOUNT; BINDING POST; STRAIGHT THROUGH; 1PIN; BLACK                                                     |
-| RT1                |     0 | NCP15XH103F03                     | THERMISTOR; SMT (0402); THICK FILM (NICKEL PLATED); 10K; TOL=+/-1%                                                     |
-| C19                |     0 | N/A                               | CAPACITOR; SMT (0805); OPEN; IPC MAXIMUM LAND PATTERN                                                                  |
-| R20                |     0 | N/A                               | RESISTOR; 0603; OPEN; FORMFACTOR                                                                                       |
+| REF_DES | QTY | MFG PART # | DESCRIPTION |
+| - | - | - | - |
+| R15 | 1 | CRCW0402470RJN | RESISTOR; 0402; 470 OHM; 5%; 200PPM; 0.063W; METAL FILM |
+| R16, R17, R22, R23 | 4 | CRCW04020000Z0EDHP; RCS04020000Z0 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.2W; THICK FILM |
+| R18, R21, R25 | 3 | ANY | RESISTOR; 0402; 0 OHM; 1%; 100PPM; 0.0625W; THICK FILM; FORMFACTOR |
+| R19 | 1 | ERJ-2GEJ103 | RESISTOR; 0402; 10K OHM; 5%; 200PPM; 0.10W; THICK FILM |
+| R24 | 1 | RLM-0816-4F-R005-FNH | RESISTOR; 0603; 0.005 OHM; 1%; 200PPM; 0.5W; METAL FOIL |
+| R26 | 1 | 3214W-1-104E | RESISTOR; ; 100K OHM; 10%; 100PPM; 0.25W; MOLDER CERAMIC OVER METAL FILM |
+| SW4 | 1 | EVQ-Q2K03W | SWITCH; SPST; SMT; 15V; 0.02A; LIGHT TOUCH SWITCH; RCOIL= OHM; RINSULATION= OHM; PANASONIC |
+| U1 | 1 | MAX77840EWG+ | EVKIT PART - IC; CHGR; INTEGRATED CHARGER WITH FUEL GAUGE CHARGER; WLP81; PKG CODE: W813C3+1; PKG OUTLINE NO.: 21-0775 |
+| U2 | 1 | MAX8511EXK18+ | IC; VREG; ULTRA-LOW-NOISE; HIGH PSRR; LOW=DROPOUT; LINEAR REGULATOR; SC70-5 |
+| U3 | 1 | MAX14681EWC+ | IC; PROT; HIGH ACCURACY; SURGE-PROTECTED OVERVOLTAGE PROTECTOR; WLP12 |
+| U4 | 1 | MAX3395EETC+ | IC; TRANS; 15KV ESD-PROTECTED HIGH-DRIVE CURRENT QUAD-LEVEL TRANSLATOR WITH SPEED-UP CIRCUITRY; TQFN12 4X4 |
+| PACK-OUT | 1 | MINIQUSB+ | ASSEMBLED BOARD |
+| PCB | 1 | MAX77840 | PCB:MAX77840 |
+| BATT1 | 0 | 7006 | CONNECTOR; PANELMOUNT; BINDING POST; STRAIGHT THROUGH; 1PIN; RED |
+| BATTGND1 | 0 | 7007 | CONNECTOR; PANELMOUNT; BINDING POST; STRAIGHT THROUGH; 1PIN; BLACK |
+| RT1 | 0 | NCP15XH103F03 | THERMISTOR; SMT (0402); THICK FILM (NICKEL PLATED); 10K; TOL=+/-1% |
+| C19 | 0 | N/A | CAPACITOR; SMT (0805); OPEN; IPC MAXIMUM LAND PATTERN |
+| R20 | 0 | N/A | RESISTOR; 0603; OPEN; FORMFACTOR |
 
 │
 
@@ -305,9 +305,9 @@ MAX77840 EV Kit PCB Layout Diagram-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION              | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------|-----------------|
-|                 0 | 4/21            | Release for Market Intro | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/21 | Release for Market Intro | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

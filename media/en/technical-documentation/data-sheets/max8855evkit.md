@@ -9,8 +9,8 @@ Programmable soft-start reduces input inrush current. Two enable inputs allow th
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8855EVKIT+ | EV Kit |
 
 <!-- image -->
@@ -37,42 +37,42 @@ Programmable soft-start reduces input inrush current. Two enable inputs allow th
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| TOKO America, Inc.                     | 847-297-0070 | www.tokoam.com              |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX8855 when contacting these component suppliers.
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                                                            |
-|-------------------------------|-------|----------------------------------------------------------------------------------------|
-| C1, C23                       |     2 | 22µF ±20%, 6.3V X5R ceramic capacitors (1206) TDK C3216X5R0J226M Murata GRM31CR60J226K |
-| C2, C3, C4, C6, C16, C17, C20 |     7 | 0.1µF ±10%, 16V X7R ceramic capacitors (0402) TDK C1005X7R1C104K Murata GRM155R71C104K |
-| C5                            |     1 | Not installed, capacitor                                                               |
-| C12                           |     1 | 0.022µF ±10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E223K                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C23 | 2 | 22µF ±20%, 6.3V X5R ceramic capacitors (1206) TDK C3216X5R0J226M Murata GRM31CR60J226K |
+| C2, C3, C4, C6, C16, C17, C20 | 7 | 0.1µF ±10%, 16V X7R ceramic capacitors (0402) TDK C1005X7R1C104K Murata GRM155R71C104K |
+| C5 | 1 | Not installed, capacitor |
+| C12 | 1 | 0.022µF ±10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E223K |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                             |
-|---------------|-------|-----------------------------------------------------------------------------------------|
-| C7            |     1 | 2200pF ±10%, 50V X7R ceramic capacitor (0402) TDK C1005X7R1H222K Murata GRM155R71H222K  |
-| C8            |     1 | 0.22µF ±10%, 16V X5R ceramic capacitor (0402) TDK C1005X5R1C224K                        |
-| C9, C15       |     2 | 680pF ±10%, 50V X7R ceramic capacitors (0402) TDK C1005X7R1H681K Murata GRM1555R71H681K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C7 | 1 | 2200pF ±10%, 50V X7R ceramic capacitor (0402) TDK C1005X7R1H222K Murata GRM155R71H222K |
+| C8 | 1 | 0.22µF ±10%, 16V X5R ceramic capacitor (0402) TDK C1005X5R1C224K |
+| C9, C15 | 2 | 680pF ±10%, 50V X7R ceramic capacitors (0402) TDK C1005X7R1H681K Murata GRM1555R71H681K |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim's website at www.maxim-ic.com.
 
 ## MAX8855 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                             |
-|---------------|-------|-----------------------------------------------------------------------------------------|
-| C10, C14      |     2 | 47pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H470J Murata GRM1555C1H470J    |
-| C11, C13      |     2 | 560pF ±10%, 50V X7R ceramic capacitors (0402) Murata GRM155R71H561K                     |
-| C18, C19      |     2 | 47µF ±20%, 6.3V X5R ceramic capacitors (1206) TDK C3216X5R0J476M Murata GRM31CR60J476K  |
-| C21, C22      |     2 | 1000pF ±10%, 50V X7R ceramic capacitors (0402) TDK C1005X7R1H102K Murata GRM155R71H102K |
-| FSYNC         |     0 | Not installed, BNC connector                                                            |
-| JU1, JU3      |     2 | 3-pin headers                                                                           |
-| JU2           |     1 | 2-pin header                                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C10, C14 | 2 | 47pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H470J Murata GRM1555C1H470J |
+| C11, C13 | 2 | 560pF ±10%, 50V X7R ceramic capacitors (0402) Murata GRM155R71H561K |
+| C18, C19 | 2 | 47µF ±20%, 6.3V X5R ceramic capacitors (1206) TDK C3216X5R0J476M Murata GRM31CR60J476K |
+| C21, C22 | 2 | 1000pF ±10%, 50V X7R ceramic capacitors (0402) TDK C1005X7R1H102K Murata GRM155R71H102K |
+| FSYNC | 0 | Not installed, BNC connector |
+| JU1, JU3 | 2 | 3-pin headers |
+| JU2 | 1 | 2-pin header |
 
 ## Quick Start
 
@@ -98,21 +98,21 @@ The EV kit is fully assembled and tested. Follow these steps to verify board ope
 
 *EP = Exposed pad.
 
-| DESIGNATION               |   QTY | DESCRIPTION                                              |
-|---------------------------|-------|----------------------------------------------------------|
-| L1, L2                    |     2 | 0.47µH ±20% inductors TOKO FDV0630-R47M                  |
-| R1, R19                   |     0 | Not installed, resistors (0402)                          |
-| R2                        |     1 | 0 Ω resistor (0402)                                      |
-| R3, R4, R5, R12, R13, R18 |     6 | 10k Ω ±1% resistors (0402)                               |
-| R6                        |     1 | 4.99k Ω ±1% resistor (0402)                              |
-| R7, R10                   |     2 | 8.06k Ω ±1% resistors (0402)                             |
-| R8, R9                    |     2 | 210 Ω ±1% resistors (0402)                               |
-| R11                       |     1 | 10 Ω ±1% resistor (0402)                                 |
-| R14, R15                  |     2 | 20k Ω ±1% resistors (0402)                               |
-| R16                       |     1 | 49.9 Ω ±1% resistor (1206)                               |
-| U1                        |     1 | Dual step-down regulator (32 TQFN-EP*) Maxim MAX8855ETJ+ |
-| -                         |     2 | Shunts, 2-position                                       |
-| -                         |     1 | PCB: MAX8855 EVALUATION KIT+                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1, L2 | 2 | 0.47µH ±20% inductors TOKO FDV0630-R47M |
+| R1, R19 | 0 | Not installed, resistors (0402) |
+| R2 | 1 | 0 Ω resistor (0402) |
+| R3, R4, R5, R12, R13, R18 | 6 | 10k Ω ±1% resistors (0402) |
+| R6 | 1 | 4.99k Ω ±1% resistor (0402) |
+| R7, R10 | 2 | 8.06k Ω ±1% resistors (0402) |
+| R8, R9 | 2 | 210 Ω ±1% resistors (0402) |
+| R11 | 1 | 10 Ω ±1% resistor (0402) |
+| R14, R15 | 2 | 20k Ω ±1% resistors (0402) |
+| R16 | 1 | 49.9 Ω ±1% resistor (1206) |
+| U1 | 1 | Dual step-down regulator (32 TQFN-EP*) Maxim MAX8855ETJ+ |
+| - | 2 | Shunts, 2-position |
+| - | 1 | PCB: MAX8855 EVALUATION KIT+ |
 
 - 5) Connect the positive lead of a voltmeter to the OUT1 pad and the negative lead of the voltmeter to the PGND1 pad of the EV kit.
 - 6) Connect the positive lead of the other voltmeter to the OUT2 pad and the negative lead of the voltmeter to the PGND2 pad of the EV kit.
@@ -189,18 +189,18 @@ VDL is the low-side gate-drive supply for the device. The high-side gate drive (
 
 Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION          | EN1 CONNECTED TO             | REGULATOR 1                                            |
-|-------------------------|------------------------------|--------------------------------------------------------|
-| Not installed (default) | Pulled up to V DD through R3 | Enabled                                                |
-| 1-2                     | PWRGD2                       | Sequencing: OUT1 is enabled when OUT2 is in regulation |
-| 2-3                     | GND                          | Disabled                                               |
+| SHUNT LOCATION | EN1 CONNECTED TO | REGULATOR 1 |
+| - | - | - |
+| Not installed (default) | Pulled up to V DD through R3 | Enabled |
+| 1-2 | PWRGD2 | Sequencing: OUT1 is enabled when OUT2 is in regulation |
+| 2-3 | GND | Disabled |
 
 Table 2. Jumper JU2 Functions
 
-| SHUNT LOCATION          | EN2 CONNECTED TO              | REGULATOR 2   |
-|-------------------------|-------------------------------|---------------|
-| Not installed (default) | Pulled up to V DD through R18 | Enabled       |
-| 1-2                     | GND                           | Disabled      |
+| SHUNT LOCATION | EN2 CONNECTED TO | REGULATOR 2 |
+| - | - | - |
+| Not installed (default) | Pulled up to V DD through R18 | Enabled |
+| 1-2 | GND | Disabled |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -208,11 +208,11 @@ single input supply between 2.35V and 3.6V. VDL can optionally be powered separa
 
 Table 3. Jumper JU3 Functions
 
-| SHUNT LOCATION   | REFIN CONNECTED TO   | FUNCTION                                                      |
-|------------------|----------------------|---------------------------------------------------------------|
-| 1-2 (default)    | SS1                  | Internal reference (0.6V)                                     |
-| 2-3              | OUT2 through R1      | OUT1 tracks V OUT2                                            |
-| Not installed    | -                    | External reference (0V to V DD - 1.6V) connected to REFIN pad |
+| SHUNT LOCATION | REFIN CONNECTED TO | FUNCTION |
+| - | - | - |
+| 1-2 (default) | SS1 | Internal reference (0.6V) |
+| 2-3 | OUT2 through R1 | OUT1 tracks V OUT2 |
+| Not installed | - | External reference (0V to V DD - 1.6V) connected to REFIN pad |
 
 <!-- image -->
 
@@ -274,9 +274,9 @@ Figure 6. MAX8855 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/10           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

@@ -21,9 +21,9 @@ Low Cost 10-Bit Monolithic D/A Converter
 
 ## Die Information
 
-| Die Size          | Die Thickness   | Bond Pad Metalization   |
-|-------------------|-----------------|-------------------------|
-| 106 mil x 153 mil | 19 mil ± 2 mil  | Al/Cu                   |
+| Die Size | Die Thickness | Bond Pad Metalization |
+| - | - | - |
+| 106 mil x 153 mil | 19 mil ± 2 mil | Al/Cu |
 
 ## 3.2 Die Picture
 
@@ -58,15 +58,15 @@ AD561
 
 ## 3.3
 
-| Digital Input Voltage (V IN ) ..........................................................   | V CC to Ground      |
-|--------------------------------------------------------------------------------------------|---------------------|
-| Output Voltage Compliance (V OUT ) .............................................           | -2V to +10V         |
-| 10V Span Resistor to Ground ...................................................            | V CC to V EE        |
-| Bipolar Offset Resistor To Ground ............................................             | V CC to V EE        |
-| Operating Temperature Range .................................................              | -55  C to +125  C |
-| Storage Temperature Range ....................................................             | -65  C to +150  C |
-| Supply Voltage ..........................................................................  | ±16.5V              |
-| Junction Temperature (T J )………………………………... ............                                    | 175°C               |
+| Digital Input Voltage (V IN ) .......................................................... | V CC to Ground |
+| - | - |
+| Output Voltage Compliance (V OUT ) ............................................. | -2V to +10V |
+| 10V Span Resistor to Ground ................................................... | V CC to V EE |
+| Bipolar Offset Resistor To Ground ............................................ | V CC to V EE |
+| Operating Temperature Range ................................................. | -55  C to +125  C |
+| Storage Temperature Range .................................................... | -65  C to +150  C |
+| Supply Voltage .......................................................................... | ±16.5V |
+| Junction Temperature (T J )………………………………... ............ | 175°C |
 
 ## Absolute Maximum Ratings Notes
 
@@ -79,53 +79,53 @@ In accordance with class-K version of MIL-PRF-38534, Appendix C, Table C-II, exc
 - (b)  Qual Sample Package - Sidebrazed DIP
 - (c)  Pre-screen electrical test over temperature performed post-assembly prior to die qualification.
 
-|    |
-|-----|
-|    |
-|    |
-|    |
-|    |
-|    |
+|  |
+| - |
+|  |
+|  |
+|  |
+|  |
+|  |
 
 ## 4.0
 
-| AD561   |
-|---------|
+| AD561 |
+| - |
 
-|    |    |
-|-----|----|
-|    |   |
+|  |  |
+| - | - |
+|  |  |
 
 Table I Notes:
 
 - 1/ VCC = +5V, VEE = -15V, TA = 25  C, unless otherwise specified.
 - 2/ Also tested in CMOS mode. VCC = +15V, VEE = -15V, VIH = 10.5V, VIL = 4.5V.
 
-|    |    |
-|-----|----|
-|    |    |
-|    |    |
-|    |   |
-|    |    |
-|    |   |
-|    |   |
-|    |    |
-|    |    |
-|    |    |
-|    |   |
+|  |  |
+| - | - |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 
 ## Table II Notes:
 
 - 1/ VCC = +5V, VEE = -15V, unless otherwise specified.
 - 2/ Also tested in CMOS mode. VCC = +15V, VEE = -15V, VIH = 10.5V, VIL = 4.5V.
 
-| Table III - Life Test Endpoint and Delta Parameter (Product is tested in accordance with Table Il with the following exceptions)   | Table III - Life Test Endpoint and Delta Parameter (Product is tested in accordance with Table Il with the following exceptions)   | Table III - Life Test Endpoint and Delta Parameter (Product is tested in accordance with Table Il with the following exceptions)   | Table III - Life Test Endpoint and Delta Parameter (Product is tested in accordance with Table Il with the following exceptions)   | Table III - Life Test Endpoint and Delta Parameter (Product is tested in accordance with Table Il with the following exceptions)   | Table III - Life Test Endpoint and Delta Parameter (Product is tested in accordance with Table Il with the following exceptions)   | Table III - Life Test Endpoint and Delta Parameter (Product is tested in accordance with Table Il with the following exceptions)   | Table III - Life Test Endpoint and Delta Parameter (Product is tested in accordance with Table Il with the following exceptions)   | Table III - Life Test Endpoint and Delta Parameter (Product is tested in accordance with Table Il with the following exceptions)   |
-|------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
-| Parameter                                                                                                                          | Symbol                                                                                                                             | Sub- groups                                                                                                                        |                                                                                                                                    |                                                                                                                                    | Post Burn In LimitPost Life Test Limit                                                                                             | Post Burn In LimitPost Life Test Limit                                                                                             | Life Test Delta                                                                                                                    | Units                                                                                                                              |
-| Parameter                                                                                                                          | Symbol                                                                                                                             | Sub- groups                                                                                                                        | Min                                                                                                                                | Max                                                                                                                                | Min                                                                                                                                | Max                                                                                                                                | Life Test Delta                                                                                                                    | Units                                                                                                                              |
-| Power Supply Current                                                                                                               | lcc                                                                                                                                | 1                                                                                                                                  |                                                                                                                                    | 10                                                                                                                                 |                                                                                                                                    | 13                                                                                                                                 | ±3                                                                                                                                 | mA                                                                                                                                 |
-| Power Supply Current                                                                                                               | lEE                                                                                                                                | 1                                                                                                                                  |                                                                                                                                    | 16                                                                                                                                 |                                                                                                                                    | 19                                                                                                                                 | ±3                                                                                                                                 | mA                                                                                                                                 |
-| Output Current                                                                                                                     | loun                                                                                                                               | 1                                                                                                                                  | 1.5                                                                                                                                | 2.4                                                                                                                                | 1.4                                                                                                                                | 2.5                                                                                                                                | ±5                                                                                                                                 | mA                                                                                                                                 |
+| Table III - Life Test Endpoint and Delta Parameter (Product is tested in accordance with Table Il with the following exceptions) | Table III - Life Test Endpoint and Delta Parameter (Product is tested in accordance with Table Il with the following exceptions) | Table III - Life Test Endpoint and Delta Parameter (Product is tested in accordance with Table Il with the following exceptions) | Table III - Life Test Endpoint and Delta Parameter (Product is tested in accordance with Table Il with the following exceptions) | Table III - Life Test Endpoint and Delta Parameter (Product is tested in accordance with Table Il with the following exceptions) | Table III - Life Test Endpoint and Delta Parameter (Product is tested in accordance with Table Il with the following exceptions) | Table III - Life Test Endpoint and Delta Parameter (Product is tested in accordance with Table Il with the following exceptions) | Table III - Life Test Endpoint and Delta Parameter (Product is tested in accordance with Table Il with the following exceptions) | Table III - Life Test Endpoint and Delta Parameter (Product is tested in accordance with Table Il with the following exceptions) |
+| - | - | - | - | - | - | - | - | - |
+| Parameter | Symbol | Sub- groups |  |  | Post Burn In LimitPost Life Test Limit | Post Burn In LimitPost Life Test Limit | Life Test Delta | Units |
+| Parameter | Symbol | Sub- groups | Min | Max | Min | Max | Life Test Delta | Units |
+| Power Supply Current | lcc | 1 |  | 10 |  | 13 | ±3 | mA |
+| Power Supply Current | lEE | 1 |  | 16 |  | 19 | ±3 | mA |
+| Output Current | loun | 1 | 1.5 | 2.4 | 1.4 | 2.5 | ±5 | mA |
 
 ## 5.0 Life Test/Burn-In Information
 
@@ -137,14 +137,14 @@ Table I Notes:
 
 ## AD561
 
-| Rev   | Description of Change                                                           | Date           |
-|-------|---------------------------------------------------------------------------------|----------------|
-| A     | Initiate                                                                        | 4-Nov-111      |
-| B     | Update web address                                                              | Jan. 25, 2002  |
-| C     | Update web address. Change lOUT delta from 5 to 0.5.                            | Aug. 14, 2003  |
-| D     | Update header/footer and add to 1.0 Scope description.                          | Feb. 26, 2008  |
-| E     | Add Junction Temperature (Tj)....175C to 3.3 Absolute Max. Ratings              | March 28, 2008 |
-| F     | Updated Section 4.0c note to indicated pre-screen temp testing being performed. | June 6 2009    |
-| G     | Updated Fonts and Sizes to ADI Standards                                        | 22-Sept-2011   |
+| Rev | Description of Change | Date |
+| - | - | - |
+| A | Initiate | 4-Nov-111 |
+| B | Update web address | Jan. 25, 2002 |
+| C | Update web address. Change lOUT delta from 5 to 0.5. | Aug. 14, 2003 |
+| D | Update header/footer and add to 1.0 Scope description. | Feb. 26, 2008 |
+| E | Add Junction Temperature (Tj)....175C to 3.3 Absolute Max. Ratings | March 28, 2008 |
+| F | Updated Section 4.0c note to indicated pre-screen temp testing being performed. | June 6 2009 |
+| G | Updated Fonts and Sizes to ADI Standards | 22-Sept-2011 |
 
 <!-- image -->

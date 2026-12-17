@@ -5,33 +5,33 @@ The MAX6495 evaluation kit (EV kit) demonstrates a high-voltage overvoltage prot
 
 This  EV  kit  supports  high  output  currents  of  up  to  5A, operates at voltages up to 72V, and withstands temperatures ranging from -40°C to +105°C. Two alternate voltage inputs implement two different schemes for reverse-battery protection.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                              |
-|---------------|-------|------------------------------------------------------------------------------------------|
-| C1, C7        |     2 | 22µF, 100V aluminum electrolytic capacitors Vishay 222215369229                          |
-| C2, C8-C12    |     0 | Not installed, capacitors                                                                |
-| C3            |     1 | Not installed, capacitor (1206)                                                          |
-| C6            |     1 | 0.1µF, 100V X7R ceramic capacitor TDK C3216X7R2A104K or AVX 12061C104KAT2A               |
-| C13           |     1 | Not installed, electrolytic capacitor                                                    |
-| D1            |     1 | 8A/100V Schottky diode International Rectifier 8TQ100S or ST Microelectronics STPS8H100G |
-| D2            |     1 | 60V, 600W TVS diode Diodes SMBJ54A or Fairchild SMBJ54A                                  |
-| D3            |     1 | 18V zener diode Central Semi CMPZ5248B or Diodes MMBZ5248BT                              |
-| D4            |     1 | Not installed, optional TVS diode (DO-15)                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C7 | 2 | 22µF, 100V aluminum electrolytic capacitors Vishay 222215369229 |
+| C2, C8-C12 | 0 | Not installed, capacitors |
+| C3 | 1 | Not installed, capacitor (1206) |
+| C6 | 1 | 0.1µF, 100V X7R ceramic capacitor TDK C3216X7R2A104K or AVX 12061C104KAT2A |
+| C13 | 1 | Not installed, electrolytic capacitor |
+| D1 | 1 | 8A/100V Schottky diode International Rectifier 8TQ100S or ST Microelectronics STPS8H100G |
+| D2 | 1 | 60V, 600W TVS diode Diodes SMBJ54A or Fairchild SMBJ54A |
+| D3 | 1 | 18V zener diode Central Semi CMPZ5248B or Diodes MMBZ5248BT |
+| D4 | 1 | Not installed, optional TVS diode (DO-15) |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                        |
-|---------------|-------|------------------------------------------------------------------------------------|
-| J1            |     0 | Not installed, 2-pin header                                                        |
-| J2, J3, J4    |     3 | 3-pin headers                                                                      |
-| M1            |     1 | 100V, 33A n-channel MOSFET International Rectifier IRF540NS or Fairchild FQB33N10  |
-| M2            |     1 | 100V, 23A p-channel MOSFET International Rectifier IRF9540NS or Fairchild FQB22P10 |
-| R1            |     1 | 649k Ω ±1% resistor (0805)                                                         |
-| R2            |     1 | 49.9k Ω ±1% resistor (0805)                                                        |
-| R4            |     1 | Not installed, resistor (0805)                                                     |
-| R5            |     1 | 100k Ω ±1% resistor (0805)                                                         |
-| R6            |     1 | 2.2M Ω ±1% resistor                                                                |
-| U1            |     1 | MAX6495ATT (6-pin TDFN)                                                            |
-| -             |     1 | PCB: MAX6495EVKIT                                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 0 | Not installed, 2-pin header |
+| J2, J3, J4 | 3 | 3-pin headers |
+| M1 | 1 | 100V, 33A n-channel MOSFET International Rectifier IRF540NS or Fairchild FQB33N10 |
+| M2 | 1 | 100V, 23A p-channel MOSFET International Rectifier IRF9540NS or Fairchild FQB22P10 |
+| R1 | 1 | 649k Ω ±1% resistor (0805) |
+| R2 | 1 | 49.9k Ω ±1% resistor (0805) |
+| R4 | 1 | Not installed, resistor (0805) |
+| R5 | 1 | 100k Ω ±1% resistor (0805) |
+| R6 | 1 | 2.2M Ω ±1% resistor |
+| U1 | 1 | MAX6495ATT (6-pin TDFN) |
+| - | 1 | PCB: MAX6495EVKIT |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -49,9 +49,9 @@ This  EV  kit  supports  high  output  currents  of  up  to  5A, operates at vol
 
 ## Ordering Information
 
-| PART         | TEMP RANGE      | IC PACKAGE   |
-|--------------|-----------------|--------------|
-| MAX6495EVKIT | -40°C to +105°C | 6 TDFN-EP*   |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX6495EVKIT | -40°C to +105°C | 6 TDFN-EP* |
 
 ## MAX6495 Evaluation Kit
 
@@ -89,18 +89,18 @@ In overvoltage limiter mode, the MAX6495 monitors the output voltage instead of 
 
 ## Component Suppliers
 
-| SUPPLIER                           | PHONE        | FAX          | WEBSITE               |
-|------------------------------------|--------------|--------------|-----------------------|
-| AVX Corp.                          | 602-678-0384 | 602-678-0385 | www.avx.com           |
-| Central Semiconductor Corp.        | 516-435-1110 | 516-435-1824 | www.centralsemi.com   |
-| Diodes Inc.                        | 805-446-4800 | 805-446-4850 | www.diodes.com        |
-| Electronic Connector Service, Inc. | 714-895-6351 | 714-894-1858 | www.ecsconn.com       |
-| EPCOS                              | 732-906-4300 | 732-603-5935 | www.epcos.com         |
-| International Rectifier            | 310-322-3331 | 310-322-3332 | www.irf.com           |
-| Murata Mfg. Co., Ltd.              | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| STMicroelectronics                 | 408-452-8585 | 408-452-1549 | www.st.com            |
-| TDK Corp.                          | 847-390-4373 | 847-390-4428 | www.component.tdk.com |
-| Vishay                             | 402-563-6866 | 402-563-6296 | www.vishay.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX Corp. | 602-678-0384 | 602-678-0385 | www.avx.com |
+| Central Semiconductor Corp. | 516-435-1110 | 516-435-1824 | www.centralsemi.com |
+| Diodes Inc. | 805-446-4800 | 805-446-4850 | www.diodes.com |
+| Electronic Connector Service, Inc. | 714-895-6351 | 714-894-1858 | www.ecsconn.com |
+| EPCOS | 732-906-4300 | 732-603-5935 | www.epcos.com |
+| International Rectifier | 310-322-3331 | 310-322-3332 | www.irf.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | 770-436-3030 | www.murata.com |
+| STMicroelectronics | 408-452-8585 | 408-452-1549 | www.st.com |
+| TDK Corp. | 847-390-4373 | 847-390-4428 | www.component.tdk.com |
+| Vishay | 402-563-6866 | 402-563-6296 | www.vishay.com |
 
 Note: Indicate that you are using the MAX6495 when contacting these component suppliers.
 
@@ -126,13 +126,13 @@ Three-pin jumper J2 selects between overvoltage mode and overvoltage limiter mod
 
 ## Table 1. Jumper Function
 
-| JUMPER   | SHUNT POSITION AND FUNCTION        | SHUNT POSITION AND FUNCTION        |
-|----------|------------------------------------|------------------------------------|
-| JUMPER   | 1-2                                | 2-3                                |
-| J1       | Shorted: RC input filter disabled* | Shorted: RC input filter disabled* |
-| J2       | Overvoltage mode*                  | Overvoltage limiter mode           |
-| J3       | M2 gate drive is disabled*         | M2 gate drive is enabled           |
-| J4       | U1 is enabled*                     | U1 is disabled                     |
+| JUMPER | SHUNT POSITION AND FUNCTION | SHUNT POSITION AND FUNCTION |
+| - | - | - |
+| JUMPER | 1-2 | 2-3 |
+| J1 | Shorted: RC input filter disabled* | Shorted: RC input filter disabled* |
+| J2 | Overvoltage mode* | Overvoltage limiter mode |
+| J3 | M2 gate drive is disabled* | M2 gate drive is enabled |
+| J4 | U1 is enabled* | U1 is disabled |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

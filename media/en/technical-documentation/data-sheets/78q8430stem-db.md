@@ -15,48 +15,48 @@ Teridian Semiconductor Corp., 6440 Oak Canyon, Suite 100, Irvine, CA 92618 TEL (
 
 ## Table of Contents
 
-|   1 Introduction .........................................................................................................................................5 | 1 Introduction .........................................................................................................................................5                                                                                             |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|                                                                                                                                                             | Hardware Setup...................................................................................................................................8                                                                                                    |
-|                                                                                                                                                             | Development (Host) PC Environment Setup..............................................................................11 Video Server PC Environment Setup .........................................................................................11 |
-|                                                                                                                                                         1.3 | System Hardware Requirements..................................................................................................7                                                                                                                       |
-|                                                                                                                                                             | 1.4 System Software Requirements ...................................................................................................7                                                                                                                 |
-|                                                                                                                                                           2 | 2.1 Jumper and Dip Switch Settings...................................................................................................8                                                                                                                |
-|                                                                                                                                                           3 | Software Setup..................................................................................................................................11 3.1                                                                                                |
-|                                                                                                                                                             | 3.2                                                                                                                                                                                                                                                   |
-|                                                                                                                                                           4 | 78Q8430 STEM Demo Board Schematic, BOM and PCB Layout                                                                                                                                                                                                 |
-|                                                                                                                                                             | .................................................12                                                                                                                                                                                                   |
-|                                                                                                                                                             | 3.3 ST Microconnect Target Configuration.......................................................................................11                                                                                                                     |
-|                                                                                                                                                             | 3.4 78Q8430 Software Device Driver ...............................................................................................11                                                                                                                  |
-|                                                                                                                                                           5 | Ordering Information........................................................................................................................23                                                                                                        |
-|                                                                                                                                                           6 | Related Documentation....................................................................................................................23                                                                                                           |
-|                                                                                                                                                           7 | Contact Information..........................................................................................................................23                                                                                                       |
+| 1 Introduction .........................................................................................................................................5 | 1 Introduction .........................................................................................................................................5 |
+| - | - |
+|  | Hardware Setup...................................................................................................................................8 |
+|  | Development (Host) PC Environment Setup..............................................................................11 Video Server PC Environment Setup .........................................................................................11 |
+| 1.3 | System Hardware Requirements..................................................................................................7 |
+|  | 1.4 System Software Requirements ...................................................................................................7 |
+| 2 | 2.1 Jumper and Dip Switch Settings...................................................................................................8 |
+| 3 | Software Setup..................................................................................................................................11 3.1 |
+|  | 3.2 |
+| 4 | 78Q8430 STEM Demo Board Schematic, BOM and PCB Layout |
+|  | .................................................12 |
+|  | 3.3 ST Microconnect Target Configuration.......................................................................................11 |
+|  | 3.4 78Q8430 Software Device Driver ...............................................................................................11 |
+| 5 | Ordering Information........................................................................................................................23 |
+| 6 | Related Documentation....................................................................................................................23 |
+| 7 | Contact Information..........................................................................................................................23 |
 
 ## Figures
 
-| Figure 1: 78Q8430 System Interface Diagram .............................................................................................6            |
-|------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Figure 2: 78Q8430 STEM Demo Board Jumper and Dip Switch Locations.................................................8                                  |
-| Figure 3: Demo System Hardware Connections...........................................................................................9               |
-| Figure 4: STEM EMI Bus Interface Block Diagram.....................................................................................12                |
-| Figure 5: STEM EMI Bus Interface Schematic ...........................................................................................13             |
-| Figure 6: STEM IO Bus Interface Schematic..............................................................................................14            |
-| Figure 7: MICTOR Diagnostic Connectors Schematic ...............................................................................15                   |
-| Figure 8: 78Q8430 MAC Interface Schematic............................................................................................16              |
-| Figure 9: 78Q8430 PHY Interface Schematic.............................................................................................17             |
-| Figure 10: Top Silkscreen Layout ...............................................................................................................19   |
+| Figure 1: 78Q8430 System Interface Diagram .............................................................................................6 |
+| - |
+| Figure 2: 78Q8430 STEM Demo Board Jumper and Dip Switch Locations.................................................8 |
+| Figure 3: Demo System Hardware Connections...........................................................................................9 |
+| Figure 4: STEM EMI Bus Interface Block Diagram.....................................................................................12 |
+| Figure 5: STEM EMI Bus Interface Schematic ...........................................................................................13 |
+| Figure 6: STEM IO Bus Interface Schematic..............................................................................................14 |
+| Figure 7: MICTOR Diagnostic Connectors Schematic ...............................................................................15 |
+| Figure 8: 78Q8430 MAC Interface Schematic............................................................................................16 |
+| Figure 9: 78Q8430 PHY Interface Schematic.............................................................................................17 |
+| Figure 10: Top Silkscreen Layout ...............................................................................................................19 |
 | Figure 11: Top Layer Layout.......................................................................................................................19 |
-| Figure 12: Ground Layer Layout.................................................................................................................20    |
-| Figure 13: Inner Layer 1 Layout..................................................................................................................20  |
-| Figure 14: Inner Layer 2 Layout..................................................................................................................21  |
-| Figure 15: VCC Layer Layout .....................................................................................................................21  |
-| Figure 16: Bottom Layer Layout..................................................................................................................22   |
-| Figure 17: Bottom Silkscreen Layout..........................................................................................................22      |
-| Tables                                                                                                                                               |
-| Table 1: Demo Board Jumper Options .........................................................................................................8        |
-| Table 2: Demo Board Dip Switch Options ....................................................................................................8         |
-| Table 3: STEM Demo Board Bill of Materials .............................................................................................18           |
-| Table 4: Order Numbers and Description ...................................................................................................23         |
+| Figure 12: Ground Layer Layout.................................................................................................................20 |
+| Figure 13: Inner Layer 1 Layout..................................................................................................................20 |
+| Figure 14: Inner Layer 2 Layout..................................................................................................................21 |
+| Figure 15: VCC Layer Layout .....................................................................................................................21 |
+| Figure 16: Bottom Layer Layout..................................................................................................................22 |
+| Figure 17: Bottom Silkscreen Layout..........................................................................................................22 |
+| Tables |
+| Table 1: Demo Board Jumper Options .........................................................................................................8 |
+| Table 2: Demo Board Dip Switch Options ....................................................................................................8 |
+| Table 3: STEM Demo Board Bill of Materials .............................................................................................18 |
+| Table 4: Order Numbers and Description ...................................................................................................23 |
 
 ## 1 Introduction
 
@@ -143,30 +143,30 @@ Figure 2: 78Q8430 STEM Demo Board Jumper and Dip Switch Locations
 
 Table 1: Demo Board Jumper Options
 
-| Jumper   | Name                | Setting   | Description                                                          |
-|----------|---------------------|-----------|----------------------------------------------------------------------|
-| J5       | Chip Select Source  | notCS0    | Selects STEM notCS0 for 78Q8430 chip select signal source.           |
-| J5       | Chip Select Source  | notCS1    | Selects STEM notCS1 for 78Q8430 chip select signal source (default). |
-| J6       | Interrupt Selection | notINTR0  | Connects 78Q8430 interrupt output to STEM notINTR0 signal.           |
-| J6       | Interrupt Selection | notINTR1  | Connects 78Q8430 interrupt output to STEM notINTR1 signal (default). |
-| J8       | PMEB Selection      | notINTR1  | Connects 78Q8430 PMEB output to STEM notINTR1 signal.                |
-| J8       | PMEB Selection      | PMEB      | Connects 78Q8430 PMEB output to board PMEB signal.                   |
+| Jumper | Name | Setting | Description |
+| - | - | - | - |
+| J5 | Chip Select Source | notCS0 | Selects STEM notCS0 for 78Q8430 chip select signal source. |
+| J5 | Chip Select Source | notCS1 | Selects STEM notCS1 for 78Q8430 chip select signal source (default). |
+| J6 | Interrupt Selection | notINTR0 | Connects 78Q8430 interrupt output to STEM notINTR0 signal. |
+| J6 | Interrupt Selection | notINTR1 | Connects 78Q8430 interrupt output to STEM notINTR1 signal (default). |
+| J8 | PMEB Selection | notINTR1 | Connects 78Q8430 PMEB output to STEM notINTR1 signal. |
+| J8 | PMEB Selection | PMEB | Connects 78Q8430 PMEB output to board PMEB signal. |
 
 Table 2: Demo Board Dip Switch Options
 
-| S3 - Device Mode Configuration Dip Switch ( 1 = open, 0 = closed)   | S3 - Device Mode Configuration Dip Switch ( 1 = open, 0 = closed)                                                                                                                                                       |
-|---------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Position 1 (ENDIAN1)                                                | Position 1, 2: 0, 0 (default) = big endian (MSB at high bit positions) 0, 1 = bytes are little endian inside 16 bit words 1, 0 = word endian (MSW at low bit positions) 1, 1 = little endian (MSB at low bit positions) |
-| Position 2 (ENDIAN0)                                                | Position 1, 2: 0, 0 (default) = big endian (MSB at high bit positions) 0, 1 = bytes are little endian inside 16 bit words 1, 0 = word endian (MSW at low bit positions) 1, 1 = little endian (MSB at low bit positions) |
+| S3 - Device Mode Configuration Dip Switch ( 1 = open, 0 = closed) | S3 - Device Mode Configuration Dip Switch ( 1 = open, 0 = closed) |
+| - | - |
+| Position 1 (ENDIAN1) | Position 1, 2: 0, 0 (default) = big endian (MSB at high bit positions) 0, 1 = bytes are little endian inside 16 bit words 1, 0 = word endian (MSW at low bit positions) 1, 1 = little endian (MSB at low bit positions) |
+| Position 2 (ENDIAN0) | Position 1, 2: 0, 0 (default) = big endian (MSB at high bit positions) 0, 1 = bytes are little endian inside 16 bit words 1, 0 = word endian (MSW at low bit positions) 1, 1 = little endian (MSB at low bit positions) |
 
-| S3 - Device Mode Configuration Dip Switch ( 1 = open, 0 = closed)   | S3 - Device Mode Configuration Dip Switch ( 1 = open, 0 = closed)                                                                                                                                                                                                                                                                                                             |
-|---------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Position 3 (BUSMODE)                                                | Position 3, 5, 4: 0, 0, 0 = sync bus, external system clock, memwait act low 0, 0, 1 = sync bus, external system clock, memwait act high 0, 1, 0 = reserved 0, 1, 1 = reserved 1, 0, 0 = async bus, external system clock, memwait act low 1, 0, 1 (default) = async bus, external system clock, memwait act high 1, 1, 0 = async bus, internal system clock, memwait act low |
-| Position 5 (CLCKMODE)                                               | Position 3, 5, 4: 0, 0, 0 = sync bus, external system clock, memwait act low 0, 0, 1 = sync bus, external system clock, memwait act high 0, 1, 0 = reserved 0, 1, 1 = reserved 1, 0, 0 = async bus, external system clock, memwait act low 1, 0, 1 (default) = async bus, external system clock, memwait act high 1, 1, 0 = async bus, internal system clock, memwait act low |
-| Position 4 (WAITMODE)                                               | Position 3, 5, 4: 0, 0, 0 = sync bus, external system clock, memwait act low 0, 0, 1 = sync bus, external system clock, memwait act high 0, 1, 0 = reserved 0, 1, 1 = reserved 1, 0, 0 = async bus, external system clock, memwait act low 1, 0, 1 (default) = async bus, external system clock, memwait act high 1, 1, 0 = async bus, internal system clock, memwait act low |
-| Position 6 (BTZ0)                                                   | Position 6, 7: 0, 0 = 32 bit bus width 0, 1 (default) 16 bit bus width (only DATA[15:0] are used) 1, 0 = 8 bit bus width (only DATA [7:0] are used) 1, 1 = reserved                                                                                                                                                                                                           |
-| Position 7 (BTZ1)                                                   | Position 6, 7: 0, 0 = 32 bit bus width 0, 1 (default) 16 bit bus width (only DATA[15:0] are used) 1, 0 = 8 bit bus width (only DATA [7:0] are used) 1, 1 = reserved                                                                                                                                                                                                           |
-| Position 8 (NC)                                                     | No Connection                                                                                                                                                                                                                                                                                                                                                                 |
+| S3 - Device Mode Configuration Dip Switch ( 1 = open, 0 = closed) | S3 - Device Mode Configuration Dip Switch ( 1 = open, 0 = closed) |
+| - | - |
+| Position 3 (BUSMODE) | Position 3, 5, 4: 0, 0, 0 = sync bus, external system clock, memwait act low 0, 0, 1 = sync bus, external system clock, memwait act high 0, 1, 0 = reserved 0, 1, 1 = reserved 1, 0, 0 = async bus, external system clock, memwait act low 1, 0, 1 (default) = async bus, external system clock, memwait act high 1, 1, 0 = async bus, internal system clock, memwait act low |
+| Position 5 (CLCKMODE) | Position 3, 5, 4: 0, 0, 0 = sync bus, external system clock, memwait act low 0, 0, 1 = sync bus, external system clock, memwait act high 0, 1, 0 = reserved 0, 1, 1 = reserved 1, 0, 0 = async bus, external system clock, memwait act low 1, 0, 1 (default) = async bus, external system clock, memwait act high 1, 1, 0 = async bus, internal system clock, memwait act low |
+| Position 4 (WAITMODE) | Position 3, 5, 4: 0, 0, 0 = sync bus, external system clock, memwait act low 0, 0, 1 = sync bus, external system clock, memwait act high 0, 1, 0 = reserved 0, 1, 1 = reserved 1, 0, 0 = async bus, external system clock, memwait act low 1, 0, 1 (default) = async bus, external system clock, memwait act high 1, 1, 0 = async bus, internal system clock, memwait act low |
+| Position 6 (BTZ0) | Position 6, 7: 0, 0 = 32 bit bus width 0, 1 (default) 16 bit bus width (only DATA[15:0] are used) 1, 0 = 8 bit bus width (only DATA [7:0] are used) 1, 1 = reserved |
+| Position 7 (BTZ1) | Position 6, 7: 0, 0 = 32 bit bus width 0, 1 (default) 16 bit bus width (only DATA[15:0] are used) 1, 0 = 8 bit bus width (only DATA [7:0] are used) 1, 1 = reserved |
+| Position 8 (NC) | No Connection |
 
 ## 2.2 Connections
 
@@ -280,31 +280,31 @@ Figure 9: 78Q8430 PHY Interface Schematic
 
 Table 3: STEM Demo Board Bill of Materials
 
-|   Item |   Quantity | Reference                                   | Part                  | PCB Footprint        | Part Number          | Vendor                   |
-|--------|------------|---------------------------------------------|-----------------------|----------------------|----------------------|--------------------------|
-|      1 |          2 | C30,C31                                     | CAP, 27pF, 50V        | C_0603               | C1608C0G1H270J       | TDK                      |
-|      2 |         15 | C9-C18,C20-C24                              | CAP, 0.1uF, 16V       | C_0603               | ECJ-1VB1E104K        | Panasonic                |
-|      3 |          6 | C3-C6,C19,C25                               | CAP,10uF,10V          | C_0805               | GRM21BR61A106K E19L  | Murata                   |
-|      4 |          0 | GND1,GND2                                   | MTHOLE                | MTHOLE               |                      |                          |
-|      5 |          3 | J5,J6,J8                                    | CON3                  | SIP\3P               | PBC03SAAN            | Sullins Electronics Corp |
-|      6 |          2 | TP4,TP8                                     | CON2                  | SIP\2P               | PBC02SAAN            | Sullins Electronics Corp |
-|      7 |          1 | J9                                          | CON10                 | SIP\10P              | PBC10SAAN            | Sullins Electronics Corp |
-|      8 |          2 | J1,J4                                       | STEM connector        | STEM CON 5-5179010-6 | STEM CON 5-5179010-6 | AMP                      |
-|      9 |          1 | J16                                         | Integrated RJ45       | RJ45-INT             | J1011F01P            | Pulse Eng                |
-|     10 |          1 | Y1                                          | 25MHz Crystal         | XTAL-SMD             | ABMM-25MHz           | Abracon                  |
-|     11 |          1 | L1 (USE 0-ohm)                              | Ferrite Bead          | L_0805               | MMZ2012S181A         | TDK                      |
-|     12 |         14 | R19,R65,R67-R69, R71,R72,R89-R95            | RES, 10k, 5%          | R_0603               | ERJ-3GEYJ103V        | Panasonic                |
-|     13 |          1 | SW1                                         | Switch, PB            | PB                   | EVQ-PJX05M           | Panasonic                |
-|     14 |          1 | S3                                          | 8-Position DIP Switch | DIPSW-16             | 90HBJ08PT            | Grayhill, Inc            |
-|     15 |          4 | R44-R47                                     | RES, 49.9, 1%         | R_0603               | ERJ-3EKF49R9V        | Panasonic                |
-|     16 |         47 | R1,R2,R4-R18, R20-R38, R53, R54,R70,R81-R88 | RES, 33, 5%           | R_0603               | ERJ-3GEYJ330V        | Panasonic                |
-|     17 |          1 | R3                                          | RES,100,5%            | R_0603               | ERJ-3GEYJ101V        | Panasonic                |
-|     18 |          2 | R63,R64                                     | RES, 680, 5%          | R_0603               | ERJ-3GEYJ681V        | Panasonic                |
-|     19 |          1 | TP1                                         | CON17                 | SIP\17P              | PBC17SAAN            | Sullins Electronics Corp |
-|     20 |          2 | TP2,TP5                                     | Mictor 38-pin         | MICTOR               | 2-767004-2           | Tyco                     |
-|     21 |          1 | U1                                          | 78Q8430               | 100 LQFP             | 78Q8430              | Teridian Semiconductor   |
-|     22 |          1 | U2                                          | 93LC46                | SOIC8                | 93LC46BT-I/SN        | Microchip                |
-|     23 |          4 | UX1-UX4                                     | Spare - not installed |                      |                      |                          |
+| Item | Quantity | Reference | Part | PCB Footprint | Part Number | Vendor |
+| - | - | - | - | - | - | - |
+| 1 | 2 | C30,C31 | CAP, 27pF, 50V | C_0603 | C1608C0G1H270J | TDK |
+| 2 | 15 | C9-C18,C20-C24 | CAP, 0.1uF, 16V | C_0603 | ECJ-1VB1E104K | Panasonic |
+| 3 | 6 | C3-C6,C19,C25 | CAP,10uF,10V | C_0805 | GRM21BR61A106K E19L | Murata |
+| 4 | 0 | GND1,GND2 | MTHOLE | MTHOLE |  |  |
+| 5 | 3 | J5,J6,J8 | CON3 | SIP\3P | PBC03SAAN | Sullins Electronics Corp |
+| 6 | 2 | TP4,TP8 | CON2 | SIP\2P | PBC02SAAN | Sullins Electronics Corp |
+| 7 | 1 | J9 | CON10 | SIP\10P | PBC10SAAN | Sullins Electronics Corp |
+| 8 | 2 | J1,J4 | STEM connector | STEM CON 5-5179010-6 | STEM CON 5-5179010-6 | AMP |
+| 9 | 1 | J16 | Integrated RJ45 | RJ45-INT | J1011F01P | Pulse Eng |
+| 10 | 1 | Y1 | 25MHz Crystal | XTAL-SMD | ABMM-25MHz | Abracon |
+| 11 | 1 | L1 (USE 0-ohm) | Ferrite Bead | L_0805 | MMZ2012S181A | TDK |
+| 12 | 14 | R19,R65,R67-R69, R71,R72,R89-R95 | RES, 10k, 5% | R_0603 | ERJ-3GEYJ103V | Panasonic |
+| 13 | 1 | SW1 | Switch, PB | PB | EVQ-PJX05M | Panasonic |
+| 14 | 1 | S3 | 8-Position DIP Switch | DIPSW-16 | 90HBJ08PT | Grayhill, Inc |
+| 15 | 4 | R44-R47 | RES, 49.9, 1% | R_0603 | ERJ-3EKF49R9V | Panasonic |
+| 16 | 47 | R1,R2,R4-R18, R20-R38, R53, R54,R70,R81-R88 | RES, 33, 5% | R_0603 | ERJ-3GEYJ330V | Panasonic |
+| 17 | 1 | R3 | RES,100,5% | R_0603 | ERJ-3GEYJ101V | Panasonic |
+| 18 | 2 | R63,R64 | RES, 680, 5% | R_0603 | ERJ-3GEYJ681V | Panasonic |
+| 19 | 1 | TP1 | CON17 | SIP\17P | PBC17SAAN | Sullins Electronics Corp |
+| 20 | 2 | TP2,TP5 | Mictor 38-pin | MICTOR | 2-767004-2 | Tyco |
+| 21 | 1 | U1 | 78Q8430 | 100 LQFP | 78Q8430 | Teridian Semiconductor |
+| 22 | 1 | U2 | 93LC46 | SOIC8 | 93LC46BT-I/SN | Microchip |
+| 23 | 4 | UX1-UX4 | Spare - not installed |  |  |  |
 
 &lt;
 
@@ -346,8 +346,8 @@ Table 4 lists the order number and description for the 78Q8430 STEM Demo Board.
 
 Table 4: Order Numbers and Description
 
-| Part Description                        | Order Number   |
-|-----------------------------------------|----------------|
+| Part Description | Order Number |
+| - | - |
 | 78Q8430 STEM Demo Board (D8430T3B_STEM) | 78Q8430STEM-DB |
 
 ## 6 Related Documentation
@@ -384,6 +384,6 @@ For a complete list of worldwide sales offices, go to http://www.teridian.com.
 
 ## Revision History
 
-|   Revision | Date       | Description        |
-|------------|------------|--------------------|
-|        1.0 | 03/20/2008 | First publication. |
+| Revision | Date | Description |
+| - | - | - |
+| 1.0 | 03/20/2008 | First publication. |

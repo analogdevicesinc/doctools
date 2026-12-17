@@ -15,16 +15,16 @@ For  complete electrical  specifications  and  performance curves see the OP-27/
 
 ## A U G W A W U W RA BSOLUTE XI TI S
 
-| Supply Voltage .....................................................   | ± 22V                |
-|------------------------------------------------------------------------|----------------------|
-| Internal Power Dissipation................................             | 500mW                |
-| Input Voltage ........................... Equal to                     | Supply Voltage       |
-| Output Short-Circuit Duration .........................                | Indefinite           |
-| Differential Input Current (Note 8) .....................              | ± 25mA               |
-| Operating Temperature Range ............. -55                          | ° C to 125 ° C       |
-| Junction Temperature Range...............                              | -55 ° C to 150 ° C ° |
-| Storage Temperature Range ................                             | -65 C to 150 ° C     |
-| Lead Temperature (Soldering, 10 sec).................                  | 300 ° C              |
+| Supply Voltage ..................................................... | ± 22V |
+| - | - |
+| Internal Power Dissipation................................ | 500mW |
+| Input Voltage ........................... Equal to | Supply Voltage |
+| Output Short-Circuit Duration ......................... | Indefinite |
+| Differential Input Current (Note 8) ..................... | ± 25mA |
+| Operating Temperature Range ............. -55 | ° C to 125 ° C |
+| Junction Temperature Range............... | -55 ° C to 150 ° C ° |
+| Storage Temperature Range ................ | -65 C to 150 ° C |
+| Lead Temperature (Soldering, 10 sec)................. | 300 ° C |
 
 All registered trademarks and trademarks are the property of their respective owners.
 
@@ -34,49 +34,49 @@ All registered trademarks and trademarks are the property of their respective ow
 
 ## TABLE 1: ELECTRICAL CHARACTERISTICS (Preirradiation) (Note 9)
 
-|               |                                          | CONDITIONS   |       | T A = 25 ° C   | T A = 25 ° C   | T A = 25 ° C   | SUB-   | TYP -55 ° C ≤ T A ≤ 125 ° C   | TYP -55 ° C ≤ T A ≤ 125 ° C   | SUB-   |           |
-|---------------|------------------------------------------|--------------|-------|----------------|----------------|----------------|--------|-------------------------------|-------------------------------|--------|-----------|
-| SYMBOL        | PARAMETER                                |              | NOTES | MIN            | TYP            | MAX            | GROUP  | MIN                           | MAX                           | GROUP  | UNITS     |
-| V OS          | Input Offset Voltage                     |              | 1     |                |                | 100            | 4      |                               | 300                           | 2, 3   | µ V       |
-| ∆ V OS ∆ Temp | Average Offset Drift                     |              | 4, 7  |                |                |                |        |                               | 1.8                           |        | µ V/ ° C  |
-| ∆ V OS ∆ Time | Long-Term Input Offset Voltage Stability |              | 2, 4  |                |                | 2              |        |                               |                               |        | µ V/Month |
-| I OS          | Input Offset Current                     |              |       |                |                | 75             | 1      |                               | 135                           | 2, 3   | nA        |
-| I B           | Input Bias Current                       |              |       |                |                | ± 80           | 1      |                               | ± 150                         | 2, 3   | nA        |
+|  |  | CONDITIONS |  | T A = 25 ° C | T A = 25 ° C | T A = 25 ° C | SUB- | TYP -55 ° C ≤ T A ≤ 125 ° C | TYP -55 ° C ≤ T A ≤ 125 ° C | SUB- |  |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| SYMBOL | PARAMETER |  | NOTES | MIN | TYP | MAX | GROUP | MIN | MAX | GROUP | UNITS |
+| V OS | Input Offset Voltage |  | 1 |  |  | 100 | 4 |  | 300 | 2, 3 | µ V |
+| ∆ V OS ∆ Temp | Average Offset Drift |  | 4, 7 |  |  |  |  |  | 1.8 |  | µ V/ ° C |
+| ∆ V OS ∆ Time | Long-Term Input Offset Voltage Stability |  | 2, 4 |  |  | 2 |  |  |  |  | µ V/Month |
+| I OS | Input Offset Current |  |  |  |  | 75 | 1 |  | 135 | 2, 3 | nA |
+| I B | Input Bias Current |  |  |  |  | ± 80 | 1 |  | ± 150 | 2, 3 | nA |
 
 TABLE 1: ELECTRICAL CHARACTERISTICS (Preirradiation) (Note 9)
 
-| SYMBOL   | PARAMETER                    | CONDITIONS                                                | NOTES   | T A = 25 MIN TYP   | ° C MAX     | SUB- GROUP   | MIN TYP -55 ° C ≤ T A   | SUB- GROUP UNITS   |                            |
-|----------|------------------------------|-----------------------------------------------------------|---------|--------------------|-------------|--------------|-------------------------|--------------------|----------------------------|
-| e n      | Input Noise Voltage          | 0.1Hz to 10Hz                                             | 4, 5    |                    | 0.25        |              |                         |                    | µ V P-P                    |
-|          | Input Noise Voltage Density  | f O = 10Hz f O = 30Hz f O = 1000Hz                        | 3 4 4   |                    | 8.0 5.6 4.5 |              |                         |                    | nV/ √ Hz nV/ √ Hz nV/ √ Hz |
-| i n      | Input Noise Current Density  | f O = 1000Hz                                              | 4, 6    |                    | 0.6         |              |                         |                    | pV/ √ Hz                   |
-|          | Input Resistance Common Mode |                                                           |         |                    | 2           |              |                         |                    | G Ω                        |
-|          | Input Voltage Range          |                                                           | 4       | ± 11               |             |              | ± 10.2                  |                    | V                          |
-| CMRR     | Common Mode Rejection Ratio  | V CM = ± 11V V CM = ± 10V                                 |         | 100                |             | 1            | 94                      | 2, 3               | dB dB                      |
-| PSRR     | Power Supply Rejection Ratio | V S = ± 4V to ± 18V V S = ± 4.5V to ± 18V                 |         | 94                 |             | 1            | 86                      | 2, 3               | dB dB                      |
-| A VOL    | Large-Signal Voltage Gain    | R L ≥ 2k, V O = ± 10V R L ≥ 600 Ω , V O = ± 1V V S = ± 4V | 4       | 700 200            |             | 4            | 300                     | 5, 6               | V/mV V/mV                  |
-| V OUT    | Maximum Output Voltage Swing | R L = 2k R L = 600 Ω                                      |         | ± 11.5 ± 10.0      |             | 4 4          | ± 10.5                  | 5, 6               | V V                        |
-| SR       | Slew Rate                    | R L = 2k, A VCL ≥ 5                                       |         | 11                 |             | 7            |                         |                    | V/ µ s                     |
-| GBW      | Gain-Bandwidth Product       | f O =10kHz(A VCL ≥ 5) f O =1MHz(A VCL ≥ 5)                | 4       | 45                 | 40          |              |                         |                    | MHz MHz                    |
-| Z O      | Open-Loop Output Resistance  | V O =0, I O =0                                            |         |                    | 470         |              |                         |                    | Ω                          |
-| P D      | Power Dissipation            |                                                           |         |                    | 170         | 1            |                         |                    | mW                         |
+| SYMBOL | PARAMETER | CONDITIONS | NOTES | T A = 25 MIN TYP | ° C MAX | SUB- GROUP | MIN TYP -55 ° C ≤ T A | SUB- GROUP UNITS |  |
+| - | - | - | - | - | - | - | - | - | - |
+| e n | Input Noise Voltage | 0.1Hz to 10Hz | 4, 5 |  | 0.25 |  |  |  | µ V P-P |
+|  | Input Noise Voltage Density | f O = 10Hz f O = 30Hz f O = 1000Hz | 3 4 4 |  | 8.0 5.6 4.5 |  |  |  | nV/ √ Hz nV/ √ Hz nV/ √ Hz |
+| i n | Input Noise Current Density | f O = 1000Hz | 4, 6 |  | 0.6 |  |  |  | pV/ √ Hz |
+|  | Input Resistance Common Mode |  |  |  | 2 |  |  |  | G Ω |
+|  | Input Voltage Range |  | 4 | ± 11 |  |  | ± 10.2 |  | V |
+| CMRR | Common Mode Rejection Ratio | V CM = ± 11V V CM = ± 10V |  | 100 |  | 1 | 94 | 2, 3 | dB dB |
+| PSRR | Power Supply Rejection Ratio | V S = ± 4V to ± 18V V S = ± 4.5V to ± 18V |  | 94 |  | 1 | 86 | 2, 3 | dB dB |
+| A VOL | Large-Signal Voltage Gain | R L ≥ 2k, V O = ± 10V R L ≥ 600 Ω , V O = ± 1V V S = ± 4V | 4 | 700 200 |  | 4 | 300 | 5, 6 | V/mV V/mV |
+| V OUT | Maximum Output Voltage Swing | R L = 2k R L = 600 Ω |  | ± 11.5 ± 10.0 |  | 4 4 | ± 10.5 | 5, 6 | V V |
+| SR | Slew Rate | R L = 2k, A VCL ≥ 5 |  | 11 |  | 7 |  |  | V/ µ s |
+| GBW | Gain-Bandwidth Product | f O =10kHz(A VCL ≥ 5) f O =1MHz(A VCL ≥ 5) | 4 | 45 | 40 |  |  |  | MHz MHz |
+| Z O | Open-Loop Output Resistance | V O =0, I O =0 |  |  | 470 |  |  |  | Ω |
+| P D | Power Dissipation |  |  |  | 170 | 1 |  |  | mW |
 
 ## TABLE 1A: ELECTRICAL CHARACTERISTICS (Postirradiation) (Note 10 , 11 )
 
-| SYMBOL   | PARAMETER                    | CONDITIONS            | NOTES   | MIN MAX 10KRAD(Si)   | MIN MAX 20KRAD(Si)   | MIN MAX 50KRAD(Si)   | MIN MAX 100KRAD(Si)   | MIN MAX 200KRAD(Si)   | UNITS   |
-|----------|------------------------------|-----------------------|---------|----------------------|----------------------|----------------------|-----------------------|-----------------------|---------|
-| V OS     | Input Offset Voltage         |                       | 1       | 100                  | 130                  | 180                  | 280                   | 400                   | µ V     |
-| I OS     | Input Offset Current         |                       |         | 75                   | 75                   | 90                   | 120                   | 180                   | nA      |
-| I B      | Input Bias Current           |                       |         | ± 80                 | ± 80                 | ± 125                | ± 200                 | ± 400                 | nA      |
-|          | Input Resistance Common Mode |                       |         | 2 (Typ)              | 2 (Typ)              | 2 (Typ)              | 2 (Typ)               | 2 (Typ)               | G Ω     |
-|          | Input Voltage Range          |                       | 4       | ± 11                 | ± 11                 | ± 11                 | ± 11                  | ± 11                  | V       |
-| CMRR     | Common Mode Rejection Ratio  | V CM = ± 11V          |         | 100                  | 100                  | 97                   | 94                    | 90                    | dB      |
-| PSRR     | Power Supply Rejection Ratio | V S = ± 4V to ± 18V   |         | 94                   | 94                   | 92                   | 90                    | 86                    | dB      |
-| A VOL    | Large-Signal Voltage Gain    | R L ≥ 2k, V O = ± 10V |         | 700                  | 700                  | 700                  | 700                   | 400                   | V/mV    |
-| V OUT    | Maximum Output Voltage Swing | R L ≥ 10k R L ≥ 600 Ω |         | ± 11.5 ± 10.0        | ± 11.5 ± 10.0        | ± 11.5 ± 10.0        | ± 11.5 ± 10.0         | ± 11.5 ± 10.0         | V V     |
-| SR       | Slew Rate                    | R L ≥ 2k              |         | 1.7                  | 1.7                  | 1.7                  | 1.5                   | 1                     | V/ µ s  |
-| Z O      | Open-Loop Output Resistance  | V O = 0, I O = 0      |         | 70 (Typ)             | 70 (Typ)             | 70 (Typ)             | 70 (Typ)              | 70 (Typ)              | Ω       |
-| P D      | Power Dissipation            |                       |         | 170                  | 170                  | 170                  | 170                   | 170                   | mW      |
+| SYMBOL | PARAMETER | CONDITIONS | NOTES | MIN MAX 10KRAD(Si) | MIN MAX 20KRAD(Si) | MIN MAX 50KRAD(Si) | MIN MAX 100KRAD(Si) | MIN MAX 200KRAD(Si) | UNITS |
+| - | - | - | - | - | - | - | - | - | - |
+| V OS | Input Offset Voltage |  | 1 | 100 | 130 | 180 | 280 | 400 | µ V |
+| I OS | Input Offset Current |  |  | 75 | 75 | 90 | 120 | 180 | nA |
+| I B | Input Bias Current |  |  | ± 80 | ± 80 | ± 125 | ± 200 | ± 400 | nA |
+|  | Input Resistance Common Mode |  |  | 2 (Typ) | 2 (Typ) | 2 (Typ) | 2 (Typ) | 2 (Typ) | G Ω |
+|  | Input Voltage Range |  | 4 | ± 11 | ± 11 | ± 11 | ± 11 | ± 11 | V |
+| CMRR | Common Mode Rejection Ratio | V CM = ± 11V |  | 100 | 100 | 97 | 94 | 90 | dB |
+| PSRR | Power Supply Rejection Ratio | V S = ± 4V to ± 18V |  | 94 | 94 | 92 | 90 | 86 | dB |
+| A VOL | Large-Signal Voltage Gain | R L ≥ 2k, V O = ± 10V |  | 700 | 700 | 700 | 700 | 400 | V/mV |
+| V OUT | Maximum Output Voltage Swing | R L ≥ 10k R L ≥ 600 Ω |  | ± 11.5 ± 10.0 | ± 11.5 ± 10.0 | ± 11.5 ± 10.0 | ± 11.5 ± 10.0 | ± 11.5 ± 10.0 | V V |
+| SR | Slew Rate | R L ≥ 2k |  | 1.7 | 1.7 | 1.7 | 1.5 | 1 | V/ µ s |
+| Z O | Open-Loop Output Resistance | V O = 0, I O = 0 |  | 70 (Typ) | 70 (Typ) | 70 (Typ) | 70 (Typ) | 70 (Typ) | Ω |
+| P D | Power Dissipation |  |  | 170 | 170 | 170 | 170 | 170 | mW |
 
 ## TABLE 1A: ELECTRICAL CHARACTERISTICS
 
@@ -132,13 +132,13 @@ Input Offset Current
 
 ## TABLE 2: ELECTRICAL TEST REQUIRE   E  TSGLYPH&lt;13&gt; UGLYPH&lt;13&gt; W
 
-| MIL-PRF-38535 TEST REQUIREMENTS         | SUBGROUP       |
-|-----------------------------------------|----------------|
-| Final Electrical Test Requirements      | 1*,2,3,4,5,6,7 |
-| Group A Test Requirements               | 1,2,3,4,5,6,7  |
-| Group C End Point Electrical Parameters | 1              |
-| Group D End Point Electrical Parameters | 1              |
-| Group E End Point Electrical Parameters | 1              |
+| MIL-PRF-38535 TEST REQUIREMENTS | SUBGROUP |
+| - | - |
+| Final Electrical Test Requirements | 1*,2,3,4,5,6,7 |
+| Group A Test Requirements | 1,2,3,4,5,6,7 |
+| Group C End Point Electrical Parameters | 1 |
+| Group D End Point Electrical Parameters | 1 |
+| Group E End Point Electrical Parameters | 1 |
 
 ## PDA Test Notes
 
@@ -184,10 +184,10 @@ W10 (GLASS) 0603
 
 ## REVISION HISTORY (Revision history begins at Rev C)
 
-| REV   | DATE        | DESCRIPTION                                       | PAGE NUMBER   |
-|-------|-------------|---------------------------------------------------|---------------|
-| C C   | 07/24 07/24 | Update s to Table 2: Electrical Test Requirements | 4 4           |
-| D     | 07/2 5      | Update s to Table 1A: E lectrical                 | 3             |
-|       |             | Added Package Outline Drawings                    | 5-7           |
+| REV | DATE | DESCRIPTION | PAGE NUMBER |
+| - | - | - | - |
+| C C | 07/24 07/24 | Update s to Table 2: Electrical Test Requirements | 4 4 |
+| D | 07/2 5 | Update s to Table 1A: E lectrical | 3 |
+|  |  | Added Package Outline Drawings | 5-7 |
 
 <!-- image -->

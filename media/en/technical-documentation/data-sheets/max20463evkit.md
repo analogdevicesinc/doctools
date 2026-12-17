@@ -123,10 +123,10 @@ DIP switch SW1 provides pulldown resistors (Ra and Rd) on  CC1  and  CC2,  respe
 
 Table 1. External Header
 
-| JUMPER POSITION   | DESCRIPTION          |
-|-------------------|----------------------|
-| 1-2               | 3A current setting   |
-| 2-3               | 1.5A current setting |
+| JUMPER POSITION | DESCRIPTION |
+| - | - |
+| 1-2 | 3A current setting |
+| 2-3 | 1.5A current setting |
 
 Refer to the MAX20037 EV Kit datasheet for information on the MAX20037 EV kit interface.
 
@@ -138,17 +138,17 @@ A  good  PCB  layout  is  critical  for  proper  system  performance.  A  low-im
 
 Table 2. SW1 Switch Positions
 
-| SWITCH   | DESCRIPTION                                                  |
-|----------|--------------------------------------------------------------|
-| 1 = ON   | CC1 pulled down to ground through a 5.1kΩ resistor (R3 - Rd) |
-| 2 = ON   | CC1 pulled down to ground through a 1.2kΩ resistor (R4 - Ra) |
-| 3 = ON   | CC2 pulled down to ground through a 5.1kΩ resistor (R5 - Rd) |
-| 4 = ON   | CC2 pulled down to ground through a 1.2kΩ resistor (R6 - Ra) |
+| SWITCH | DESCRIPTION |
+| - | - |
+| 1 = ON | CC1 pulled down to ground through a 5.1kΩ resistor (R3 - Rd) |
+| 2 = ON | CC1 pulled down to ground through a 1.2kΩ resistor (R4 - Ra) |
+| 3 = ON | CC2 pulled down to ground through a 5.1kΩ resistor (R5 - Rd) |
+| 4 = ON | CC2 pulled down to ground through a 1.2kΩ resistor (R6 - Ra) |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20463EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -157,28 +157,28 @@ Table 2. SW1 Switch Positions
 
 ## MAX20463 EV Kit Bill of Materials
 
-|   QTY | REFERENCE   | DESCRIPTION                                         | MANUFACTURER        | MANUFACTURER PART NUMBER   |
-|-------|-------------|-----------------------------------------------------|---------------------|----------------------------|
-|     2 | C1, C7      | CERAMIC CAPACITOR (0603) 0.1µF 50V 10% X7R          | MURATA              | GCM188R71H104K             |
-|     1 | C2          | CERAMIC CAPACITOR (0805) 47µF 10V 20% X5R           | MURATA              | GRM21BR61A476ME15          |
-|     1 | C3          | CERAMIC CAPACITOR (0603) 2.2µF 25V 10% X5R          | MURATA              | GRM188R61E225KA12          |
-|     1 | C4          | DNI                                                 |                     |                            |
-|     1 | C5          | CERAMIC CAPACITOR (0402) 0.015µF 50V 10% X7R        | MURATA              | GRM155R71H153KA12          |
-|     1 | C6          | CERAMIC CAPACITOR (0805) 1µF 50V 10% X7R            | MURATA              | GRM21BR71H105KA12          |
-|     1 | D1          | DNI                                                 |                     |                            |
-|     1 | D2          | ZENER DIODE (SOT-23); VZ = 2.4V; IZ = 0.005A        | DIODES INCORPORATED | BZX84C2V4-7-F              |
-|     1 | J1          | MALE USB 2.0 TYPE A CONNECTOR                       | TE CONNECTIVITY     | 1734028-1                  |
-|     4 | J2-J5       | TEST POINT                                          | KEYSTONE            | 5024                       |
-|     1 | J6          | HEADER 3PINS                                        | SAMTEC              | TSW-103-23-G-S             |
-|     1 | Q1          | N-CH POWER MOSFET 102A 30V                          | ON SEMICONDUCTOR    | NVTFS4C05NTAG              |
-|     1 | R1          | RESISTOR (0402) 4.7K 1% 0.10W                       | PANASONIC           | ERJ-2RKF4701               |
-|     1 | R2          | RESISTOR (1206) 0.01 Ω 1% 1W                        | ROHM SEMICONDUCTOR  | PMR18EZPFU10L0             |
-|     2 | R3, R5      | RESISTOR (0402) 5.1K Ω 5% 0.063W                    | VISHAY DALE         | CRCW04025K10JN             |
-|     2 | R4, R6      | RESISTOR (0402) 1.2K 1% 0.063W                      | VISHAY DALE         | CRCW04021K20FK             |
-|     1 | SW1         | QUAD SWITCH SPST 24V 0.025A                         | C&K COMPONENTS      | TDA04H0SB1                 |
-|     1 | T1          | FEMALE USB 2.0 TYPE-C CONNECTOR 16 PINS             | HIROSE              | CX90M-16P                  |
-|     1 | U1          | USB TYPE-A TO TYPE-C PORT CONVERTER WITH PROTECTION | MAXIM               | MAX20463GTCA/V+            |
-|     1 | PCB         | MAX20463 revD                                       | MAXIM               | MAX20463                   |
+| QTY | REFERENCE | DESCRIPTION | MANUFACTURER | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 2 | C1, C7 | CERAMIC CAPACITOR (0603) 0.1µF 50V 10% X7R | MURATA | GCM188R71H104K |
+| 1 | C2 | CERAMIC CAPACITOR (0805) 47µF 10V 20% X5R | MURATA | GRM21BR61A476ME15 |
+| 1 | C3 | CERAMIC CAPACITOR (0603) 2.2µF 25V 10% X5R | MURATA | GRM188R61E225KA12 |
+| 1 | C4 | DNI |  |  |
+| 1 | C5 | CERAMIC CAPACITOR (0402) 0.015µF 50V 10% X7R | MURATA | GRM155R71H153KA12 |
+| 1 | C6 | CERAMIC CAPACITOR (0805) 1µF 50V 10% X7R | MURATA | GRM21BR71H105KA12 |
+| 1 | D1 | DNI |  |  |
+| 1 | D2 | ZENER DIODE (SOT-23); VZ = 2.4V; IZ = 0.005A | DIODES INCORPORATED | BZX84C2V4-7-F |
+| 1 | J1 | MALE USB 2.0 TYPE A CONNECTOR | TE CONNECTIVITY | 1734028-1 |
+| 4 | J2-J5 | TEST POINT | KEYSTONE | 5024 |
+| 1 | J6 | HEADER 3PINS | SAMTEC | TSW-103-23-G-S |
+| 1 | Q1 | N-CH POWER MOSFET 102A 30V | ON SEMICONDUCTOR | NVTFS4C05NTAG |
+| 1 | R1 | RESISTOR (0402) 4.7K 1% 0.10W | PANASONIC | ERJ-2RKF4701 |
+| 1 | R2 | RESISTOR (1206) 0.01 Ω 1% 1W | ROHM SEMICONDUCTOR | PMR18EZPFU10L0 |
+| 2 | R3, R5 | RESISTOR (0402) 5.1K Ω 5% 0.063W | VISHAY DALE | CRCW04025K10JN |
+| 2 | R4, R6 | RESISTOR (0402) 1.2K 1% 0.063W | VISHAY DALE | CRCW04021K20FK |
+| 1 | SW1 | QUAD SWITCH SPST 24V 0.025A | C&K COMPONENTS | TDA04H0SB1 |
+| 1 | T1 | FEMALE USB 2.0 TYPE-C CONNECTOR 16 PINS | HIROSE | CX90M-16P |
+| 1 | U1 | USB TYPE-A TO TYPE-C PORT CONVERTER WITH PROTECTION | MAXIM | MAX20463GTCA/V+ |
+| 1 | PCB | MAX20463 revD | MAXIM | MAX20463 |
 
 Evaluates: MAX20463
 
@@ -218,10 +218,10 @@ MAX20463 EV Kit PCB Layout - Bottom View
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                              | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 2/19            | Initial release                                                                                                                                                          | -               |
-|                 1 | 4/19            | Removed 0.5A mode, updated Quick Start section, updated Table 2 for addition of DIP switch, added all s etup diagrams and procedures , updated BOM/Schematic/ PCB Layout | 1-8             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/19 | Initial release | - |
+| 1 | 4/19 | Removed 0.5A mode, updated Quick Start section, updated Table 2 for addition of DIP switch, added all s etup diagrams and procedures , updated BOM/Schematic/ PCB Layout | 1-8 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

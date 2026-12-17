@@ -11,14 +11,14 @@ The EV kit also includes Windows ® 2000/XP- and Windows Vista ® -compatible so
 
 The MAX6639 EV kit also evaluates the MAX6640. The MAX6640 is not recommended for new designs.
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                        |
-|------------------------|-------|--------------------------------------------------------------------|
-| C1, C12, C14           |     3 | 10µF ±10%, 16V X5R ceramic capacitors (0805) Murata GRM21BR61C106K |
-| C2, C3                 |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J  |
-| C4                     |     1 | 0.033µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E333K  |
-| C5-C10 , C17, C18, C19 |     9 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K   |
-| C11, C13, C22          |     3 | 1µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K     |
-| C15, C16               |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C12, C14 | 3 | 10µF ±10%, 16V X5R ceramic capacitors (0805) Murata GRM21BR61C106K |
+| C2, C3 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C4 | 1 | 0.033µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E333K |
+| C5-C10 , C17, C18, C19 | 9 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C11, C13, C22 | 3 | 1µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K |
+| C15, C16 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
 
 - ♦ Two Thermal-Diode Inputs
 - ♦ Local Temperature Sensor
@@ -36,8 +36,8 @@ The MAX6639 EV kit also evaluates the MAX6640. The MAX6640 is not recommended fo
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX6639EVKIT+ | EV Kit |
 
 Windows and Windows Vista are registered trademarks of Microsoft Corp.
@@ -46,17 +46,17 @@ SMBus is a trademark of Intel Corp.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| C20, C21      |     2 | 2200pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H222K |
-| D1, D2, D3    |     3 | Red LEDs (0603)                                                      |
-| D4            |     1 | Green LED (0603)                                                     |
-| H1            |     0 | Not installed, dual-row (2 x 5) 10-pin JTAG header                   |
-| J1, J2        |     2 | 3-pin headers, 0.1in pitch, vertical, friction lock                  |
-| J3, J4        |     2 | 4-pin headers, 0.1in pitch, vertical, friction lock                  |
-| JU1-JU7       |     7 | 3-pin headers                                                        |
-| JU8-JU13      |     0 | Not installed, 2-pin headers-shorted by PCB trace                    |
-| L1            |     1 | Ferrite bead (0603) TDK MMZ1608R301A                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C20, C21 | 2 | 2200pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H222K |
+| D1, D2, D3 | 3 | Red LEDs (0603) |
+| D4 | 1 | Green LED (0603) |
+| H1 | 0 | Not installed, dual-row (2 x 5) 10-pin JTAG header |
+| J1, J2 | 2 | 3-pin headers, 0.1in pitch, vertical, friction lock |
+| J3, J4 | 2 | 4-pin headers, 0.1in pitch, vertical, friction lock |
+| JU1-JU7 | 7 | 3-pin headers |
+| JU8-JU13 | 0 | Not installed, 2-pin headers-shorted by PCB trace |
+| L1 | 1 | Ferrite bead (0603) TDK MMZ1608R301A |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 
@@ -70,51 +70,51 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## MAX6639 Evaluation Kit
 
-| DESIGNATION             |   QTY | DESCRIPTION                                               |
-|-------------------------|-------|-----------------------------------------------------------|
-| N1, N2                  |     2 | n-channel MOSFET, 1.4A, 30V (3 SOT23) Fairchild NDS351AN  |
-| P1                      |     1 | USB type-B right-angle PC-mount receptacle                |
-| Q1, Q2                  |     2 | 2N3906-type pnp transistors (SOT23) Central Semi CMPT3906 |
-| R1, R2                  |     2 | 27 Ω ±5% resistors (0603)                                 |
-| R3, R19, R20, R21       |     4 | 1.5k Ω ±5% resistors (0603)                               |
-| R4                      |     1 | 470 Ω ±5% resistor (0603)                                 |
-| R5                      |     1 | 2.2k Ω ±5% resistor (0603)                                |
-| R6, R16, R18            |     3 | 10k Ω ±5% resistors (0603)                                |
-| R7                      |     1 | 169k Ω ±1% resistor (0603)                                |
-| R8                      |     1 | 100k Ω ±1% resistor (0603)                                |
-| R9-R13                  |     0 | Not installed, resistors-shorted by PCB trace (0402)      |
-| R14                     |     1 | 47 Ω ±5% resistor (0603)                                  |
-| R15, R17, R22, R23, R24 |     5 | 4.7k Ω ±5% resistors (0603)                               |
-| R25, R26, R27           |     0 | Not installed, resistors (0603)                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| N1, N2 | 2 | n-channel MOSFET, 1.4A, 30V (3 SOT23) Fairchild NDS351AN |
+| P1 | 1 | USB type-B right-angle PC-mount receptacle |
+| Q1, Q2 | 2 | 2N3906-type pnp transistors (SOT23) Central Semi CMPT3906 |
+| R1, R2 | 2 | 27 Ω ±5% resistors (0603) |
+| R3, R19, R20, R21 | 4 | 1.5k Ω ±5% resistors (0603) |
+| R4 | 1 | 470 Ω ±5% resistor (0603) |
+| R5 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R6, R16, R18 | 3 | 10k Ω ±5% resistors (0603) |
+| R7 | 1 | 169k Ω ±1% resistor (0603) |
+| R8 | 1 | 100k Ω ±1% resistor (0603) |
+| R9-R13 | 0 | Not installed, resistors-shorted by PCB trace (0402) |
+| R14 | 1 | 47 Ω ±5% resistor (0603) |
+| R15, R17, R22, R23, R24 | 5 | 4.7k Ω ±5% resistors (0603) |
+| R25, R26, R27 | 0 | Not installed, resistors (0603) |
 
 ## Component List (continued)
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                |
-|---------------|-------|------------------------------------------------------------|
-| R28           |     1 | 220 Ω ±5% resistor (0603)                                  |
-| U1            |     1 | Temp sensor fan controller (16 QSOP) Maxim MAX6639AEE+     |
-| U2            |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+           |
-| U3            |     1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+                 |
-| U4            |     1 | Adjustable output LDO regulator (5 SC70) Maxim MAX8512EXK+ |
-| U5            |     1 | UART-to-USB converter (32 TQFP)                            |
-| U6            |     1 | 93C46 EEPROM (8 SO)                                        |
-| Y1            |     1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM1600000E18FAF    |
-| Y2            |     1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL600000E18FAF      |
-| -             |     7 | Shunts                                                     |
-| -             |     1 | USB high-speed A-to-B cable, 6ft                           |
-| -             |     1 | PCB: MAX6639 Evaluation Kit+                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R28 | 1 | 220 Ω ±5% resistor (0603) |
+| U1 | 1 | Temp sensor fan controller (16 QSOP) Maxim MAX6639AEE+ |
+| U2 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U3 | 1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+ |
+| U4 | 1 | Adjustable output LDO regulator (5 SC70) Maxim MAX8512EXK+ |
+| U5 | 1 | UART-to-USB converter (32 TQFP) |
+| U6 | 1 | 93C46 EEPROM (8 SO) |
+| Y1 | 1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM1600000E18FAF |
+| Y2 | 1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL600000E18FAF |
+| - | 7 | Shunts |
+| - | 1 | USB high-speed A-to-B cable, 6ft |
+| - | 1 | PCB: MAX6639 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -122,13 +122,13 @@ Indicate that you are using the MAX6639 when contacting these component supplier
 
 ## MAX6639 EV Kit Files
 
-| FILE                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX6639.EXE         | Application program                        |
-| FTD2XX.INF          | USB driver file                            |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX6639.EXE | Application program |
+| FTD2XX.INF | USB driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -158,23 +158,23 @@ The MAX6639 EV kit is fully assembled and tested. Follow the steps below to veri
 
 Table 1. MAX6639 EV Kit Jumper Description Table (JU1-JU7)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                 |
-|----------|------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Connects the MAX6639 to the on-board 3.3V supply                                                                            |
-| JU1      | 2-3              | Connects the MAX6639 to the user-supplied 3.0V to 3.6V supply                                                               |
-| JU2      | 1-2*             | Connects the MAX6639 to the on-board SCL                                                                                    |
-| JU2      | 2-3              | Connects the MAX6639 to the user-supplied SCL                                                                               |
-| JU3      | 1-2*             | Connects the MAX6639 to the on-board SDA                                                                                    |
-| JU3      | 2-3              | Connects the MAX6639 to the user-supplied SDA                                                                               |
-| JU4      | 1-2*             | Connects the MAX6639 to the on-board ALERT                                                                                  |
-| JU4      | 2-3              | Connects the MAX6639 to the user-supplied ALERT                                                                             |
-| JU5      | 1-2*             | Connects pin ADD of the MAX6639 to VCC. Address = 0x5E. If the MAX6640 is used, always use this jumper in the 1-2 position. |
-| JU5      | Open             | Pin ADD of the MAX6639 left unconnected. Address = 0x5C.                                                                    |
-| JU5      | 2-3              | Connects pin ADD of the MAX6639 to ground. Address = 0x58. Not allowed on the MAX6640.                                      |
-| JU6      | 1-2*             | Connects the pullup resistor for the TACH1 signal to the voltage VFAN, which is used for 3-wire fans                        |
-| JU6      | 2-3              | Connects the pullup resistor for the TACH1 signal of the MAX6639 to the voltage VIN, which is used for 4-wire fans          |
-| JU7      | 1-2*             | Connects the pullup resistor for the TACH2 signal of the MAX6639 to the voltage VFAN, which is used for 3-wire fans         |
-| JU7      | 2-3              | Connects the pullup resistor for the TACH2 signal of the MAX6639 to the voltage VIN, which is used for 4-wire fans          |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connects the MAX6639 to the on-board 3.3V supply |
+| JU1 | 2-3 | Connects the MAX6639 to the user-supplied 3.0V to 3.6V supply |
+| JU2 | 1-2* | Connects the MAX6639 to the on-board SCL |
+| JU2 | 2-3 | Connects the MAX6639 to the user-supplied SCL |
+| JU3 | 1-2* | Connects the MAX6639 to the on-board SDA |
+| JU3 | 2-3 | Connects the MAX6639 to the user-supplied SDA |
+| JU4 | 1-2* | Connects the MAX6639 to the on-board ALERT |
+| JU4 | 2-3 | Connects the MAX6639 to the user-supplied ALERT |
+| JU5 | 1-2* | Connects pin ADD of the MAX6639 to VCC. Address = 0x5E. If the MAX6640 is used, always use this jumper in the 1-2 position. |
+| JU5 | Open | Pin ADD of the MAX6639 left unconnected. Address = 0x5C. |
+| JU5 | 2-3 | Connects pin ADD of the MAX6639 to ground. Address = 0x58. Not allowed on the MAX6640. |
+| JU6 | 1-2* | Connects the pullup resistor for the TACH1 signal to the voltage VFAN, which is used for 3-wire fans |
+| JU6 | 2-3 | Connects the pullup resistor for the TACH1 signal of the MAX6639 to the voltage VIN, which is used for 4-wire fans |
+| JU7 | 1-2* | Connects the pullup resistor for the TACH2 signal of the MAX6639 to the voltage VFAN, which is used for 3-wire fans |
+| JU7 | 2-3 | Connects the pullup resistor for the TACH2 signal of the MAX6639 to the voltage VIN, which is used for 4-wire fans |
 
 *Default position.
 
@@ -246,21 +246,21 @@ Figure 2. MAX6639 EV Kit Software Main Window (Global Configuration Tab)
 
 ## Table 2. Global Configuration Register Checkboxes
 
-|   BIT | NAME                             | STATE      | DESCRIPTION                                                                                                                                                               |
-|-------|----------------------------------|------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     7 | STOP                             | Checked    | Places the MAX6639 in software standby mode                                                                                                                               |
-|     7 | STOP                             | Unchecked* | Places the MAX6639 in operational mode                                                                                                                                    |
-|     6 | POR                              | Checked    | Resets all registers to their default values, including the global configuration register. After selecting the POR checkbox, the checkbox returns to the unchecked state. |
-|     6 | POR                              | Unchecked* | Normal operation                                                                                                                                                          |
-|     5 | SMB Timeout Enabled              | Checked*   | Enables the SMBus timeout                                                                                                                                                 |
-|     5 | SMB Timeout Enabled              | Unchecked  | Disables the SMBus timeout, as well as the alert response, thus providing true I 2 C compatibility                                                                        |
-|     4 | Channel 2 Source = Local         | Checked*   | The local sensor on the MAX6639 is the source for channel 2                                                                                                               |
-|     4 | Channel 2 Source = Local         | Unchecked  | The remote sensor connected to DXP2 and DXN is the source for channel 2                                                                                                   |
-|     3 | High-Freq Enabled (MAX6639 only) | Checked    | Enables high-frequency PWM output on the MAX6639                                                                                                                          |
-|     3 | High-Freq Enabled (MAX6639 only) | Unchecked* | Enables low-frequency PWM output                                                                                                                                          |
-|     2 | Reserved                         | N/A        | Not used                                                                                                                                                                  |
-|     1 | Reserved                         | N/A        | Not used                                                                                                                                                                  |
-|     0 | Reserved                         | N/A        | Not used                                                                                                                                                                  |
+| BIT | NAME | STATE | DESCRIPTION |
+| - | - | - | - |
+| 7 | STOP | Checked | Places the MAX6639 in software standby mode |
+| 7 | STOP | Unchecked* | Places the MAX6639 in operational mode |
+| 6 | POR | Checked | Resets all registers to their default values, including the global configuration register. After selecting the POR checkbox, the checkbox returns to the unchecked state. |
+| 6 | POR | Unchecked* | Normal operation |
+| 5 | SMB Timeout Enabled | Checked* | Enables the SMBus timeout |
+| 5 | SMB Timeout Enabled | Unchecked | Disables the SMBus timeout, as well as the alert response, thus providing true I 2 C compatibility |
+| 4 | Channel 2 Source = Local | Checked* | The local sensor on the MAX6639 is the source for channel 2 |
+| 4 | Channel 2 Source = Local | Unchecked | The remote sensor connected to DXP2 and DXN is the source for channel 2 |
+| 3 | High-Freq Enabled (MAX6639 only) | Checked | Enables high-frequency PWM output on the MAX6639 |
+| 3 | High-Freq Enabled (MAX6639 only) | Unchecked* | Enables low-frequency PWM output |
+| 2 | Reserved | N/A | Not used |
+| 1 | Reserved | N/A | Not used |
+| 0 | Reserved | N/A | Not used |
 
 ## Fan-Start Temperature
 
@@ -324,24 +324,24 @@ The Positive PWM Polarity checkbox sets the PWM output polarity. Checking the Po
 
 Table 3. Mask Register Checkboxes
 
-|   BIT | NAME                 | STATE      | DESCRIPTION                                             |
-|-------|----------------------|------------|---------------------------------------------------------|
-|     7 | Channel 1 ALERT Mask | Checked    | Disables the channel 1 ALERT interrupts                 |
-|     7 | Channel 1 ALERT Mask | Unchecked* | Enables the channel 1 ALERT interrupts                  |
-|     6 | Channel 2 ALERT Mask | Checked    | Disables the channel 2 ALERT interrupts                 |
-|     6 | Channel 2 ALERT Mask | Unchecked* | Enables the channel 2 ALERT interrupts                  |
-|     5 | Channel 1 OT Mask    | Checked    | Prevents OT from being asserted by channel 1 fault      |
-|     5 | Channel 1 OT Mask    | Unchecked* | Allows OT to be asserted by channel 1 fault             |
-|     4 | Channel 2 OT Mask    | Checked    | Prevents OT from being asserted by channel 2 fault      |
-|     4 | Channel 2 OT Mask    | Unchecked* | Allows OT to be asserted by channel 2 fault             |
-|     3 | Channel 1 THERM Mask | Checked    | Prevents THERM from being asserted by channel 1 fault   |
-|     3 | Channel 1 THERM Mask | Unchecked* | Allows THERM to be asserted by channel 1 fault          |
-|     2 | Channel 2 THERM Mask | Checked    | Prevents THERM from being asserted by channel 2 fault   |
-|     2 | Channel 2 THERM Mask | Unchecked* | Allows THERM to be asserted by channel 2 fault          |
-|     1 | FAN 1 Fault Mask     | Checked*   | Prevents FANFAIL from being asserted by channel 1 fault |
-|     1 | FAN 1 Fault Mask     | Unchecked  | Allows FANFAIL to be asserted by channel 1 fault        |
-|     0 | FAN 2 Fault Mask     | Checked*   | Prevents FANFAIL from being asserted by channel 2 fault |
-|     0 | FAN 2 Fault Mask     | Unchecked  | Allows FANFAIL to be asserted by channel 2 fault        |
+| BIT | NAME | STATE | DESCRIPTION |
+| - | - | - | - |
+| 7 | Channel 1 ALERT Mask | Checked | Disables the channel 1 ALERT interrupts |
+| 7 | Channel 1 ALERT Mask | Unchecked* | Enables the channel 1 ALERT interrupts |
+| 6 | Channel 2 ALERT Mask | Checked | Disables the channel 2 ALERT interrupts |
+| 6 | Channel 2 ALERT Mask | Unchecked* | Enables the channel 2 ALERT interrupts |
+| 5 | Channel 1 OT Mask | Checked | Prevents OT from being asserted by channel 1 fault |
+| 5 | Channel 1 OT Mask | Unchecked* | Allows OT to be asserted by channel 1 fault |
+| 4 | Channel 2 OT Mask | Checked | Prevents OT from being asserted by channel 2 fault |
+| 4 | Channel 2 OT Mask | Unchecked* | Allows OT to be asserted by channel 2 fault |
+| 3 | Channel 1 THERM Mask | Checked | Prevents THERM from being asserted by channel 1 fault |
+| 3 | Channel 1 THERM Mask | Unchecked* | Allows THERM to be asserted by channel 1 fault |
+| 2 | Channel 2 THERM Mask | Checked | Prevents THERM from being asserted by channel 2 fault |
+| 2 | Channel 2 THERM Mask | Unchecked* | Allows THERM to be asserted by channel 2 fault |
+| 1 | FAN 1 Fault Mask | Checked* | Prevents FANFAIL from being asserted by channel 1 fault |
+| 1 | FAN 1 Fault Mask | Unchecked | Allows FANFAIL to be asserted by channel 1 fault |
+| 0 | FAN 2 Fault Mask | Checked* | Prevents FANFAIL from being asserted by channel 2 fault |
+| 0 | FAN 2 Fault Mask | Unchecked | Allows FANFAIL to be asserted by channel 2 fault |
 
 checkbox results in the PWM output being high at 100% duty cycle. Unchecking the Positive PWM Polarity checkbox results in the PWM output being low at 100% duty cycle.
 
@@ -375,16 +375,16 @@ Figure 4. MAX6639 EV Kit Software Main Window (Fan Controls | Fan 1 | Configurat
 
 ## Table 4. Status Register
 
-|   BIT | NAME            | DESCRIPTION                                                                                                                                                                                          |
-|-------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     7 | Channel 1 ALERT | The temperature of channel 1 is above the value set in the channel 1 ALERT limit register.                                                                                                           |
-|     6 | Channel 2 ALERT | The temperature of channel 2 is above the value set in the channel 2 ALERT limit register.                                                                                                           |
-|     5 | Channel 1 OT    | The temperature of channel 1 has exceeded the value set in the channel 1 OT limit register. This bit returns to zero when the temperature of channel 1 drops 5°C below the channel 1 OT limit.       |
-|     4 | Channel 2 OT    | The temperature of channel 2 has exceeded the value set in the channel 2 OT limit register. This bit returns to zero when the temperature of channel 2 drops 5°C below the channel 2 OT limit.       |
-|     3 | Channel 1 THERM | The temperature of channel 1 has exceeded the value set in the channel 1 THERM limit register. This bit returns to zero when the temperature of channel 1 drops 5°C below the channel 1 THERM limit. |
-|     2 | Channel 2 THERM | The temperature of channel 2 has exceeded the value set in the channel 2 THERM limit register. This bit returns to zero when the temperature of channel 2 drops 5°C below the channel 2 THERM limit. |
-|     1 | Fan 1 Fault     | A fault has been detected on fan 1. Refer to the MAX6639 IC data sheet for a detailed description.                                                                                                   |
-|     0 | Fan 2 Fault     | A fault has been detected on fan 2. Refer to the MAX6639 IC data sheet for a detailed description.                                                                                                   |
+| BIT | NAME | DESCRIPTION |
+| - | - | - |
+| 7 | Channel 1 ALERT | The temperature of channel 1 is above the value set in the channel 1 ALERT limit register. |
+| 6 | Channel 2 ALERT | The temperature of channel 2 is above the value set in the channel 2 ALERT limit register. |
+| 5 | Channel 1 OT | The temperature of channel 1 has exceeded the value set in the channel 1 OT limit register. This bit returns to zero when the temperature of channel 1 drops 5°C below the channel 1 OT limit. |
+| 4 | Channel 2 OT | The temperature of channel 2 has exceeded the value set in the channel 2 OT limit register. This bit returns to zero when the temperature of channel 2 drops 5°C below the channel 2 OT limit. |
+| 3 | Channel 1 THERM | The temperature of channel 1 has exceeded the value set in the channel 1 THERM limit register. This bit returns to zero when the temperature of channel 1 drops 5°C below the channel 1 THERM limit. |
+| 2 | Channel 2 THERM | The temperature of channel 2 has exceeded the value set in the channel 2 THERM limit register. This bit returns to zero when the temperature of channel 2 drops 5°C below the channel 2 THERM limit. |
+| 1 | Fan 1 Fault | A fault has been detected on fan 1. Refer to the MAX6639 IC data sheet for a detailed description. |
+| 0 | Fan 2 Fault | A fault has been detected on fan 2. Refer to the MAX6639 IC data sheet for a detailed description. |
 
 <!-- image -->
 

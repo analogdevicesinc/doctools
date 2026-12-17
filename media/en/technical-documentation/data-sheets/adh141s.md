@@ -21,9 +21,9 @@ MMIC Mixer, 6-18GHz Die
 
 ## 3.1 Die Dimensions
 
-| Die Size        | DieThickness    | Bond Pad and Backside Metalization   |
-|-----------------|-----------------|--------------------------------------|
-| 60 mil x 60 mil | 4 mil ± 0.5 mil | Au                                   |
+| Die Size | DieThickness | Bond Pad and Backside Metalization |
+| - | - | - |
+| 60 mil x 60 mil | 4 mil ± 0.5 mil | Au |
 
 ## 3.2 Die Picture
 
@@ -47,14 +47,14 @@ Backside (must be connected to RF/DC GND) No connection required for unlabeled b
 
 ## 3.3 Absolute Maximum Ratings 1/
 
-| RF/IF Input........................................................................................................+20 dBm   |
-|------------------------------------------------------------------------------------------------------------------------------|
-| LO Drive............................................................................................................+27 dBm  |
-| Channel Temperature...........................................................................................150  C        |
-| IF DC Current .......................................................................................................±2 mA   |
-| Thermal Resistance (Junction to Die Bottom)...............................................101.7  C/W                        |
-| Ambient Operating Temperature Range (T A ) .........................................-40  C to +85  C                       |
-| Storage Temperature ...........................................................................-65  C to +150  C           |
+| RF/IF Input........................................................................................................+20 dBm |
+| - |
+| LO Drive............................................................................................................+27 dBm |
+| Channel Temperature...........................................................................................150  C |
+| IF DC Current .......................................................................................................±2 mA |
+| Thermal Resistance (Junction to Die Bottom)...............................................101.7  C/W |
+| Ambient Operating Temperature Range (T A ) .........................................-40  C to +85  C |
+| Storage Temperature ...........................................................................-65  C to +150  C |
 
 Absolute Maximum Ratings Notes:
 
@@ -68,13 +68,13 @@ In accordance with class-K version of MIL-PRF-38534, Appendix C, Table C-II, exc
 - (b) Mechanical Shock or Constant Acceleration not performed; die qualification is performed in an open carrier.
 - (c) Interim and post burn-in electrical tests will include static tests screened at +25  C only.
 
-| Table I - Dice Electrical Characteristics   | Table I - Dice Electrical Characteristics   | Table I - Dice Electrical Characteristics                                                                                                             | Table I - Dice Electrical Characteristics   | Table I - Dice Electrical Characteristics   | Table I - Dice Electrical Characteristics   |
-|---------------------------------------------|---------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------|---------------------------------------------|---------------------------------------------|
-| Parameter                                   | Symbol                                      | Conditions 1/, 2/, 3/, 50 ΩSystem, IF=DC-6GHz                                                                                                         | Limit Min                                   | Limit Max                                   | Units                                       |
-| Conversion Loss                             | CL                                          | RF&LO = 6-16 GHz, IF = 0.1 & 1.0 GHz RF&LO = 6-16 GHz, IF = 3.0 & 6.0 GHz RF&LO = 16-18 GHz, IF = 0.1 & 1.0 GHz RF&LO = 16-18 GHz, IF = 3.0 & 6.0 GHz |                                             | 11 13 12 14                                 | dB                                          |
-| LO to RF Isolation                          | Iso LO-RF                                   | RF&LO = 6-16 GHz RF&LO = 16-18 GHz                                                                                                                    | 27 25                                       |                                             | dB                                          |
-| LO to IF Isolation                          | Iso LO-IF                                   | RF&LO = 6-16 GHz RF&LO = 16-18 GHz                                                                                                                    | 20 13                                       |                                             | dB                                          |
-| RF to IF Isolation                          | Iso RF-IF                                   | RF&LO = 6-16 GHz RF&LO = 16-18 GHz                                                                                                                    | 8 15                                        |                                             | dB                                          |
+| Table I - Dice Electrical Characteristics | Table I - Dice Electrical Characteristics | Table I - Dice Electrical Characteristics | Table I - Dice Electrical Characteristics | Table I - Dice Electrical Characteristics | Table I - Dice Electrical Characteristics |
+| - | - | - | - | - | - |
+| Parameter | Symbol | Conditions 1/, 2/, 3/, 50 ΩSystem, IF=DC-6GHz | Limit Min | Limit Max | Units |
+| Conversion Loss | CL | RF&LO = 6-16 GHz, IF = 0.1 & 1.0 GHz RF&LO = 6-16 GHz, IF = 3.0 & 6.0 GHz RF&LO = 16-18 GHz, IF = 0.1 & 1.0 GHz RF&LO = 16-18 GHz, IF = 3.0 & 6.0 GHz |  | 11 13 12 14 | dB |
+| LO to RF Isolation | Iso LO-RF | RF&LO = 6-16 GHz RF&LO = 16-18 GHz | 27 25 |  | dB |
+| LO to IF Isolation | Iso LO-IF | RF&LO = 6-16 GHz RF&LO = 16-18 GHz | 20 13 |  | dB |
+| RF to IF Isolation | Iso RF-IF | RF&LO = 6-16 GHz RF&LO = 16-18 GHz | 8 15 |  | dB |
 
 ## Table I Notes:
 
@@ -100,26 +100,26 @@ C
 
 ## ADH141S
 
-| Table II - Electrical Characteristics for Qual Samples   | Table II - Electrical Characteristics for Qual Samples   | Table II - Electrical Characteristics for Qual Samples                                       | Table II - Electrical Characteristics for Qual Samples   | Table II - Electrical Characteristics for Qual Samples   | Table II - Electrical Characteristics for Qual Samples   | Table II - Electrical Characteristics for Qual Samples   |
-|----------------------------------------------------------|----------------------------------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------|----------------------------------------------------------|----------------------------------------------------------|----------------------------------------------------------|
-| Parameter                                                | Symbol                                                   | Conditions 1/ 2/ 3/ 4/ -40°C ≤ T A ≤ 85°C unless otherwise specified,50Ohm System,IF=DC-6GHz | Sub- groups                                              | Min Limit                                                | MaxLimit                                                 | Units                                                    |
-| Conversion Loss                                          | CL                                                       | RF&LO = 6-16 GHz                                                                             | 4                                                        |                                                          | 11                                                       | dB                                                       |
-| Conversion Loss                                          | CL                                                       | RF&LO = 6-16 GHz                                                                             | 5,6                                                      |                                                          | 12                                                       | dB                                                       |
-| Conversion Loss                                          | CL                                                       | RF&LO = 16-18 GHz                                                                            | 4                                                        |                                                          | 12                                                       | dB                                                       |
-| Conversion Loss                                          | CL                                                       | RF&LO = 16-18 GHz                                                                            | 5,6                                                      |                                                          | 12.5                                                     | dB                                                       |
-| LO to RF Isolation                                       | Iso LO-RF                                                | RF&LO = 6-16 GHz                                                                             | 4,5,6                                                    | 27                                                       |                                                          | dB                                                       |
-| LO to RF Isolation                                       | Iso LO-RF                                                | RF&LO = 16-18 GHz                                                                            | 4                                                        | 25                                                       |                                                          | dB                                                       |
-| LO to RF Isolation                                       | Iso LO-RF                                                | RF&LO = 16-18 GHz                                                                            | 5,6                                                      | 23                                                       |                                                          | dB                                                       |
-| LO to IF Isolation Iso                                   | LO-IF                                                    | RF&LO = 6-16 GHz                                                                             | 4,5,6                                                    | 20                                                       |                                                          | dB                                                       |
-| LO to IF Isolation Iso                                   | LO-IF                                                    | RF&LO = 16-18 GHz                                                                            | 4,5,6                                                    | 13                                                       |                                                          | dB                                                       |
-| RF to IF Isolation Iso                                   | RF-IF                                                    | RF&LO = 6-16 GHz                                                                             | 4,5,6                                                    | 8                                                        |                                                          | dB                                                       |
-| RF to IF Isolation Iso                                   | RF-IF                                                    | RF&LO = 16-18 GHz                                                                            | 4,5,6                                                    | 15                                                       |                                                          | dB                                                       |
-| Input Third Order Intercept Point                        | IIP3                                                     | RF&LO = 6-16 GHz                                                                             | 4,5,6                                                    | 15                                                       |                                                          | dBm                                                      |
-| Input Third Order Intercept Point                        | IIP3                                                     | RF&LO = 16-18 GHz                                                                            | 4,5,6                                                    | 20                                                       |                                                          | dBm                                                      |
-| Input 1dB Compression                                    | IP1dB                                                    | RF&LO = 6-16 GHz                                                                             | 4                                                        | 11                                                       |                                                          | dBm                                                      |
-| Input 1dB Compression                                    | IP1dB                                                    | RF&LO = 6-16 GHz                                                                             | 5,6                                                      | 10                                                       |                                                          | dBm                                                      |
-| Input 1dB Compression                                    | IP1dB                                                    | RF&LO = 16-18 GHz                                                                            | 4                                                        | 13                                                       |                                                          | dBm                                                      |
-| Input 1dB Compression                                    | IP1dB                                                    |                                                                                              | 5,6                                                      | 12                                                       |                                                          | dBm                                                      |
+| Table II - Electrical Characteristics for Qual Samples | Table II - Electrical Characteristics for Qual Samples | Table II - Electrical Characteristics for Qual Samples | Table II - Electrical Characteristics for Qual Samples | Table II - Electrical Characteristics for Qual Samples | Table II - Electrical Characteristics for Qual Samples | Table II - Electrical Characteristics for Qual Samples |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions 1/ 2/ 3/ 4/ -40°C ≤ T A ≤ 85°C unless otherwise specified,50Ohm System,IF=DC-6GHz | Sub- groups | Min Limit | MaxLimit | Units |
+| Conversion Loss | CL | RF&LO = 6-16 GHz | 4 |  | 11 | dB |
+| Conversion Loss | CL | RF&LO = 6-16 GHz | 5,6 |  | 12 | dB |
+| Conversion Loss | CL | RF&LO = 16-18 GHz | 4 |  | 12 | dB |
+| Conversion Loss | CL | RF&LO = 16-18 GHz | 5,6 |  | 12.5 | dB |
+| LO to RF Isolation | Iso LO-RF | RF&LO = 6-16 GHz | 4,5,6 | 27 |  | dB |
+| LO to RF Isolation | Iso LO-RF | RF&LO = 16-18 GHz | 4 | 25 |  | dB |
+| LO to RF Isolation | Iso LO-RF | RF&LO = 16-18 GHz | 5,6 | 23 |  | dB |
+| LO to IF Isolation Iso | LO-IF | RF&LO = 6-16 GHz | 4,5,6 | 20 |  | dB |
+| LO to IF Isolation Iso | LO-IF | RF&LO = 16-18 GHz | 4,5,6 | 13 |  | dB |
+| RF to IF Isolation Iso | RF-IF | RF&LO = 6-16 GHz | 4,5,6 | 8 |  | dB |
+| RF to IF Isolation Iso | RF-IF | RF&LO = 16-18 GHz | 4,5,6 | 15 |  | dB |
+| Input Third Order Intercept Point | IIP3 | RF&LO = 6-16 GHz | 4,5,6 | 15 |  | dBm |
+| Input Third Order Intercept Point | IIP3 | RF&LO = 16-18 GHz | 4,5,6 | 20 |  | dBm |
+| Input 1dB Compression | IP1dB | RF&LO = 6-16 GHz | 4 | 11 |  | dBm |
+| Input 1dB Compression | IP1dB | RF&LO = 6-16 GHz | 5,6 | 10 |  | dBm |
+| Input 1dB Compression | IP1dB | RF&LO = 16-18 GHz | 4 | 13 |  | dBm |
+| Input 1dB Compression | IP1dB |  | 5,6 | 12 |  | dBm |
 
 Table II Notes:
 
@@ -134,11 +134,11 @@ Table II Notes:
 - -LO: 7 - 21 GHz, 2 GHz steps, Pin = +20 dBm
 - -IF: 1 GHz
 
-| Table III - Endpoint and Delta Limits (+25°C) (Product is tested in accordance with Table II with the following exceptions)   | Table III - Endpoint and Delta Limits (+25°C) (Product is tested in accordance with Table II with the following exceptions)   | Table III - Endpoint and Delta Limits (+25°C) (Product is tested in accordance with Table II with the following exceptions)   | Table III - Endpoint and Delta Limits (+25°C) (Product is tested in accordance with Table II with the following exceptions)   | Table III - Endpoint and Delta Limits (+25°C) (Product is tested in accordance with Table II with the following exceptions)   | Table III - Endpoint and Delta Limits (+25°C) (Product is tested in accordance with Table II with the following exceptions)   | Table III - Endpoint and Delta Limits (+25°C) (Product is tested in accordance with Table II with the following exceptions)   |
-|-------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
-| Parameter                                                                                                                     | Symbol                                                                                                                        | Sub- groups                                                                                                                   | End-point                                                                                                                     | End-point                                                                                                                     | Delta                                                                                                                         | Units                                                                                                                         |
-| Parameter                                                                                                                     | Symbol                                                                                                                        | Sub- groups                                                                                                                   |                                                                                                                               | Max                                                                                                                           | Delta                                                                                                                         | Units                                                                                                                         |
-| Conversion Loss                                                                                                               | CL                                                                                                                            | 4                                                                                                                             |                                                                                                                               | 11                                                                                                                            | ±0.5                                                                                                                          | dB                                                                                                                            |
+| Table III - Endpoint and Delta Limits (+25°C) (Product is tested in accordance with Table II with the following exceptions) | Table III - Endpoint and Delta Limits (+25°C) (Product is tested in accordance with Table II with the following exceptions) | Table III - Endpoint and Delta Limits (+25°C) (Product is tested in accordance with Table II with the following exceptions) | Table III - Endpoint and Delta Limits (+25°C) (Product is tested in accordance with Table II with the following exceptions) | Table III - Endpoint and Delta Limits (+25°C) (Product is tested in accordance with Table II with the following exceptions) | Table III - Endpoint and Delta Limits (+25°C) (Product is tested in accordance with Table II with the following exceptions) | Table III - Endpoint and Delta Limits (+25°C) (Product is tested in accordance with Table II with the following exceptions) |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Sub- groups | End-point | End-point | Delta | Units |
+| Parameter | Symbol | Sub- groups |  | Max | Delta | Units |
+| Conversion Loss | CL | 4 |  | 11 | ±0.5 | dB |
 
 Table III Notes:
 
@@ -166,10 +166,10 @@ Table III Notes:
 -  For applications not requiring operation to DC, port should be DC blocked externally using series capacitor with value chosen to pass necessary IF frequency range
 -  For operation to DC, pin must not source/sink more than 2mA else malfunction or possible failure will result
 
-| Rev   | Description of Change                                                                                  | Date            |
-|-------|--------------------------------------------------------------------------------------------------------|-----------------|
-| A     | Initiate                                                                                               | 27-October-2015 |
-| B     | Add note to exceptions list to clarify test temperatures for interim and post burn-in electrical tests | 4-June-2019     |
+| Rev | Description of Change | Date |
+| - | - | - |
+| A | Initiate | 27-October-2015 |
+| B | Add note to exceptions list to clarify test temperatures for interim and post burn-in electrical tests | 4-June-2019 |
 
 <!-- image -->
 

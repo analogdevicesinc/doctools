@@ -7,15 +7,15 @@ The MAX11500 evaluation kit (EV kit) is a fully assembled and tested surface-mou
 
 The MAX11500 EV kit can be configured for both ACand DC-coupled inputs and outputs. The MAX11500 video inputs have 75 Ω termination to ground and the outputs are 75 Ω back terminated. The EV kit operates from a single 5V power supply.
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                         |
-|----------------|-------|-------------------------------------------------------------------------------------|
-| C1, C2, C3, C5 |     4 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K                 |
-| C4             |     1 | 1µF ±10%, 25V X7R ceramic capacitor (0805) Murata GRM21BR71E105K                    |
-| C6, C7, C8     |     3 | 220µF ±20%, 6.3V aluminum electrolytic capacitors (8.3mm x 8.3mm) SANYO 6SVPA220MAA |
-| JU1-JU9        |     9 | 2-pin headers                                                                       |
-| R1, R4, R7     |     3 | 820k Ω ±5% resistors (0603)                                                         |
-| R2, R5, R8     |     3 | 120k Ω ±5% resistors (0603)                                                         |
-| R3, R6, R9-R12 |     6 | 75 Ω ±1% resistors (0603)                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3, C5 | 4 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K |
+| C4 | 1 | 1µF ±10%, 25V X7R ceramic capacitor (0805) Murata GRM21BR71E105K |
+| C6, C7, C8 | 3 | 220µF ±20%, 6.3V aluminum electrolytic capacitors (8.3mm x 8.3mm) SANYO 6SVPA220MAA |
+| JU1-JU9 | 9 | 2-pin headers |
+| R1, R4, R7 | 3 | 820k Ω ±5% resistors (0603) |
+| R2, R5, R8 | 3 | 120k Ω ±5% resistors (0603) |
+| R3, R6, R9-R12 | 6 | 75 Ω ±1% resistors (0603) |
 
 ## Features
 
@@ -29,26 +29,26 @@ The MAX11500 EV kit can be configured for both ACand DC-coupled inputs and outpu
 
 ## Ordering Information
 
-| PART           | TEMP RANGE    | IC PACKAGE   |
-|----------------|---------------|--------------|
-| MAX11500EVKIT+ | 0°C to +70°C* | 8 SO         |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX11500EVKIT+ | 0°C to +70°C* | 8 SO |
 
 ## Component List
 
-| DESIGNATION                                       |   QTY | DESCRIPTION                        |
-|---------------------------------------------------|-------|------------------------------------|
-| U1                                                |     1 | MAX11500USA+ (8-pin SO)            |
-| GND, GND                                          |     2 | PC mini-black test points          |
-| IN1, IN2, IN3, OUT1, OUT2, OUT3                   |     6 | PC mini-red test points            |
-| VIDIN1, VIDIN2, VIDIN3, VIDOUT1, VIDOUT2, VIDOUT3 |     6 | 75 Ω BNC PCB-mount jack connectors |
-| -                                                 |     9 | Shunts (JU1-JU9)                   |
-| -                                                 |     1 | PCB: MAX11500 Evaluation Kit+      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | MAX11500USA+ (8-pin SO) |
+| GND, GND | 2 | PC mini-black test points |
+| IN1, IN2, IN3, OUT1, OUT2, OUT3 | 6 | PC mini-red test points |
+| VIDIN1, VIDIN2, VIDIN3, VIDOUT1, VIDOUT2, VIDOUT3 | 6 | 75 Ω BNC PCB-mount jack connectors |
+| - | 9 | Shunts (JU1-JU9) |
+| - | 1 | PCB: MAX11500 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                  | PHONE        | WEBSITE             |
-|---------------------------|--------------|---------------------|
-| Murata Mfg. Co., Ltd.     | 770-436-1300 | www.murata.com      |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
 | SANYO North America Corp. | 619-661-6835 | www.sanyodevice.com |
 
 Note: Indicate that you are using the MAX11500 when contacting these component suppliers.
@@ -100,10 +100,10 @@ Jumpers JU1, JU3, and JU5 set the MAX11500 EV kit video inputs for AC- or DC-cou
 
 ## Table 1. AC-/DC-Coupled Input Operation (JU1, JU3, and JU5)
 
-| SHUNT POSITION   | EV KIT INPUTS        |
-|------------------|----------------------|
-| Not installed    | AC-coupled operation |
-| Installed        | DC-coupled operation |
+| SHUNT POSITION | EV KIT INPUTS |
+| - | - |
+| Not installed | AC-coupled operation |
+| Installed | DC-coupled operation |
 
 ## DC Bias for YPBPR Signals
 
@@ -111,10 +111,10 @@ When configuring the EV kit video inputs for ACcoupled operation, the correct DC
 
 ## Table 2. Input Clamp Operation (JU2, JU4, and JU6)
 
-| SHUNT POSITION   | EV KIT FUNCTION                              |
-|------------------|----------------------------------------------|
-| Installed        | DC bias enabled: Use for P B , P R signals   |
-| Not installed    | DC bias disabled: Use for R, G, B, Y signals |
+| SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| Installed | DC bias enabled: Use for P B , P R signals |
+| Not installed | DC bias disabled: Use for R, G, B, Y signals |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -126,10 +126,10 @@ When configuring the EV kit video inputs for ACcoupled operation, the correct DC
 
 Jumpers JU7, JU8, and JU9 configure the MAX11500 EV kit video outputs for AC- or DC-coupled operation. To configure the outputs for AC-coupled operation, remove shunts from jumpers JU7, JU8, and JU9. To configure the outputs for DC-coupled operation, install shunts across jumpers JU7, JU8, and JU9. See Table 3 for the EV kit output configuration.
 
-| SHUNT POSITION   | EV KIT OUTPUTS       |
-|------------------|----------------------|
-| Not installed    | AC-coupled operation |
-| Installed        | DC-coupled operation |
+| SHUNT POSITION | EV KIT OUTPUTS |
+| - | - |
+| Not installed | AC-coupled operation |
+| Installed | DC-coupled operation |
 
 Table 3. AC-/DC-Coupled Output Operation (JU7, JU8, and JU9)
 

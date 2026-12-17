@@ -5,22 +5,22 @@ The MAX6972 evaluation kit (EV kit) is an assembled and tested circuit board tha
 
 Windows is a registered trademark of Microsoft Corp.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                               |
-|---------------|-------|-----------------------------------------------------------|
-| C1            |     1 | 100µF ±20%, 10V X5R capacitor (1812) TDK C4532X5R1A107M   |
-| C2            |     1 | 100µF ±20%, 6.3V X5R capacitor (1210) TDK C3225X5R0J107M  |
-| C3-C6, C30    |     5 | 10µF ±10%, 6.3V X5R capacitors (0603) TDK C1608X5R0J106K  |
-| C7-C12        |     6 | 0.47µF±10%, 6.3V X5R capacitors (0402) TDKC1005X5R0J474K  |
-| C13-C19       |     7 | 0.1µF ±10%, 6.3V X5R capacitors (0402) TDK C1005X5R0J104K |
-| C20, C21      |     2 | 0.001µF ±10%,25VX5Rcapacitors(0402) TDKC1005X5R1E102K     |
-| C22-C27       |     6 | 120pF ±5%, 25V C0G capacitors (0402) TDK C1005C0G1E121J   |
-| C28, C29      |     2 | 10pF ±5%, 25V C0Gcapacitors (0402) TDK C1005C0G1E100J     |
-| C31           |     1 | 0.01µF ±10%, 6.3V X5R capacitor (0402) TDK C1005X5R1E103K |
-| D1-D32        |    32 | RGB LED modules Stanley URGB1308B                         |
-| J1            |     0 | Not installed                                             |
-| J2            |     1 | 2 x 5 right-angle receptacle (0.1in)                      |
-| J3            |     1 | 2 x 5 right-angle male header (0.1in)                     |
-| J4            |     0 | Not installed                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 100µF ±20%, 10V X5R capacitor (1812) TDK C4532X5R1A107M |
+| C2 | 1 | 100µF ±20%, 6.3V X5R capacitor (1210) TDK C3225X5R0J107M |
+| C3-C6, C30 | 5 | 10µF ±10%, 6.3V X5R capacitors (0603) TDK C1608X5R0J106K |
+| C7-C12 | 6 | 0.47µF±10%, 6.3V X5R capacitors (0402) TDKC1005X5R0J474K |
+| C13-C19 | 7 | 0.1µF ±10%, 6.3V X5R capacitors (0402) TDK C1005X5R0J104K |
+| C20, C21 | 2 | 0.001µF ±10%,25VX5Rcapacitors(0402) TDKC1005X5R1E102K |
+| C22-C27 | 6 | 120pF ±5%, 25V C0G capacitors (0402) TDK C1005C0G1E121J |
+| C28, C29 | 2 | 10pF ±5%, 25V C0Gcapacitors (0402) TDK C1005C0G1E100J |
+| C31 | 1 | 0.01µF ±10%, 6.3V X5R capacitor (0402) TDK C1005X5R1E103K |
+| D1-D32 | 32 | RGB LED modules Stanley URGB1308B |
+| J1 | 0 | Not installed |
+| J2 | 1 | 2 x 5 right-angle receptacle (0.1in) |
+| J3 | 1 | 2 x 5 right-angle male header (0.1in) |
+| J4 | 0 | Not installed |
 
 - ♦ Proven PC Board Layout
 - ♦ Complete Evaluation System
@@ -30,29 +30,29 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART         | TYPE   | INTERFACE REQUIREMENTS             |
-|--------------|--------|------------------------------------|
+| PART | TYPE | INTERFACE REQUIREMENTS |
+| - | - | - |
 | MAX6972EVKIT | EV kit | Windows PC with RS-232 serial port |
 
 ## Component List
 
-| DESIGNATION                |   QTY | DESCRIPTION                                                               |
-|----------------------------|-------|---------------------------------------------------------------------------|
-| JU1-JU13, JU22, JU23, JU24 |    16 | 2-pin headers                                                             |
-| JU14-JU21                  |     8 | 3-pin headers                                                             |
-| P1                         |     1 | Female DB9 connector                                                      |
-| Q1-Q6                      |     6 | pnp transistors Zetex FMMTL717 (SOT23)                                    |
-| R1-R10                     |    10 | 200 Ω ±1% resistors (0603)                                                |
-| R11-R16                    |     6 | 182 Ω ±1% resistors (0603)                                                |
-| R17-R22                    |     6 | 562 Ω ±1% resistors (0603)                                                |
-| R23                        |     1 | 4.99k Ω ±1% resistor (0402)                                               |
-| R24                        |     1 | 9.53k Ω ±1% resistor (0402)                                               |
-| R25                        |     1 | 267k Ω ±1% resistor (0402)                                                |
-| R26                        |     1 | 249k Ω ±1% resistor (0402)                                                |
-| TP1-TP10                   |     0 | Not installed                                                             |
-| U1, U2, U3                 |     3 | 16-output LED drivers Maxim MAX6972ATJ+ (32-pin TQFN, 5mm x 5mm EP)       |
-| U4                         |     1 | Low-power microcontroller Maxim MAXQ2000-RAX (68-pin QFN, 10mm x 10mm EP) |
-| U5                         |     1 | Dual LVDS line driver Maxim MAX9112EKA (8-pin SOT23)                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1-JU13, JU22, JU23, JU24 | 16 | 2-pin headers |
+| JU14-JU21 | 8 | 3-pin headers |
+| P1 | 1 | Female DB9 connector |
+| Q1-Q6 | 6 | pnp transistors Zetex FMMTL717 (SOT23) |
+| R1-R10 | 10 | 200 Ω ±1% resistors (0603) |
+| R11-R16 | 6 | 182 Ω ±1% resistors (0603) |
+| R17-R22 | 6 | 562 Ω ±1% resistors (0603) |
+| R23 | 1 | 4.99k Ω ±1% resistor (0402) |
+| R24 | 1 | 9.53k Ω ±1% resistor (0402) |
+| R25 | 1 | 267k Ω ±1% resistor (0402) |
+| R26 | 1 | 249k Ω ±1% resistor (0402) |
+| TP1-TP10 | 0 | Not installed |
+| U1, U2, U3 | 3 | 16-output LED drivers Maxim MAX6972ATJ+ (32-pin TQFN, 5mm x 5mm EP) |
+| U4 | 1 | Low-power microcontroller Maxim MAXQ2000-RAX (68-pin QFN, 10mm x 10mm EP) |
+| U5 | 1 | Dual LVDS line driver Maxim MAX9112EKA (8-pin SOT23) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -66,12 +66,12 @@ Maxim Integrated Products
 
 ## MAX6972 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                            |
-|---------------|-------|--------------------------------------------------------|
-| U6            |     1 | Dual LVDS line receiver Maxim MAX9113EKA (8-pin SOT23) |
-| U7            |     1 | RS-232 transceiver Maxim MAX3311EUB (10-pin µMAX ® )   |
-| U8, U9        |     2 | LDO linear regulators Maxim MAX1658ESA (8-pin SO)      |
-| U10           |     1 | LDO linear regulator Maxim MAX1659ESA (8-pin SO)       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U6 | 1 | Dual LVDS line receiver Maxim MAX9113EKA (8-pin SOT23) |
+| U7 | 1 | RS-232 transceiver Maxim MAX3311EUB (10-pin µMAX ® ) |
+| U8, U9 | 2 | LDO linear regulators Maxim MAX1658ESA (8-pin SO) |
+| U10 | 1 | LDO linear regulator Maxim MAX1659ESA (8-pin SO) |
 
 ## Procedure
 
@@ -84,21 +84,21 @@ Maxim Integrated Products
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                             |
-|---------------|-------|-----------------------------------------|
-| Y1            |     1 | 20MHz crystal Citizen HCM49-20.000MABJ  |
-| Y2            |     1 | 32MHz oscillator ECS ECS-3953M-320-B-TR |
-| -             |     1 | MAX6972 EV kit PC board                 |
-| -             |    24 | Shunts                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Y1 | 1 | 20MHz crystal Citizen HCM49-20.000MABJ |
+| Y2 | 1 | 32MHz oscillator ECS ECS-3953M-320-B-TR |
+| - | 1 | MAX6972 EV kit PC board |
+| - | 24 | Shunts |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| TDK        | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Zetex USA  | 631-543-7100 | 631-864-7630 | www.zetex.com         |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Zetex USA | 631-543-7100 | 631-864-7630 | www.zetex.com |
 
 Note: Indicate that you are using the MAX6972 when contacting these component suppliers.
 
@@ -193,31 +193,31 @@ The MAX6972 precision current-sinking, 16-output PWM LED drivers (U1, U2, and U3
 
 ## Table 1. LED Nonmultiplexing
 
-| IC/PORT   | LED DEVICES DRIVEN   | COLORS   |
-|-----------|----------------------|----------|
-| U1 port Y | D1 to D8             | Red      |
-| U1 port Z | D1 to D8             | Green    |
-| U2 port Y | D9 to D16            | Red      |
-| U2 port Z | D9 to D16            | Green    |
-| U3 port Y | D1 to D8             | Blue     |
-| U3 port Z | D9 to D16            | Blue     |
+| IC/PORT | LED DEVICES DRIVEN | COLORS |
+| - | - | - |
+| U1 port Y | D1 to D8 | Red |
+| U1 port Z | D1 to D8 | Green |
+| U2 port Y | D9 to D16 | Red |
+| U2 port Z | D9 to D16 | Green |
+| U3 port Y | D1 to D8 | Blue |
+| U3 port Z | D9 to D16 | Blue |
 
 ## Table 2. LED Multiplexing
 
-| IC/PORT   | LED DEVICES DRIVEN   | COLORS   |
-|-----------|----------------------|----------|
-| U1 port Y | D1 to D8             | Red      |
-| U1 port Y | D17 to D24           | Red      |
-| U1 port Z | D1 to D8             | Green    |
-| U1 port Z | D17 to D24           | Green    |
-| U2 port Y | D9 to D16            | Red      |
-| U2 port Y | D25 to D32           | Red      |
-| U2 port Z | D9 to D16            | Green    |
-| U2 port Z | D25 to D32           | Green    |
-| U3 port Y | D1 to D8             | Blue     |
-| U3 port Y | D9 to D16            | Blue     |
-| U3 port Z | D17 to D24           | Blue     |
-| U3 port Z | D25 to D32           | Blue     |
+| IC/PORT | LED DEVICES DRIVEN | COLORS |
+| - | - | - |
+| U1 port Y | D1 to D8 | Red |
+| U1 port Y | D17 to D24 | Red |
+| U1 port Z | D1 to D8 | Green |
+| U1 port Z | D17 to D24 | Green |
+| U2 port Y | D9 to D16 | Red |
+| U2 port Y | D25 to D32 | Red |
+| U2 port Z | D9 to D16 | Green |
+| U2 port Z | D25 to D32 | Green |
+| U3 port Y | D1 to D8 | Blue |
+| U3 port Y | D9 to D16 | Blue |
+| U3 port Z | D17 to D24 | Blue |
+| U3 port Z | D25 to D32 | Blue |
 
 User-supplied DC power between 5V and 7V, applied between the VLED and GND pads, is regulated by three MAX1658/MAX1659 low-dropout linear regulators (U8, U9, and U10) to produce 5V, 3.3V, and 2.5V supply rails.
 
@@ -239,15 +239,15 @@ The MAX6972 EV kit's software and firmware are only capable of driving 12-bit PW
 
 ## Table 3. Device ComparisonNonmultiplexed Operation
 
-| MAX6972   | MAX6973   | OPERATION                                                 |
-|-----------|-----------|-----------------------------------------------------------|
-| 7 bits    | 5 bits    | Global-intensity control PWMresolution                    |
-| 2 (Y, Z)  | 2 (Y, Z)  | Number of LED current calibration registers               |
-| 8 bits    | 8 bits    | LED current calibration resolution                        |
-| 55mA      | 55mA      | Maximum LED drive current (LED current calibration = 255) |
-| 11mA      | 11mA      | LED drive current (LED current calibration = 0)           |
-| 16        | 16        | Number of pixels                                          |
-| 12 bits   | 14 bits   | Individual pixel PWM-intensity-control resolution         |
+| MAX6972 | MAX6973 | OPERATION |
+| - | - | - |
+| 7 bits | 5 bits | Global-intensity control PWMresolution |
+| 2 (Y, Z) | 2 (Y, Z) | Number of LED current calibration registers |
+| 8 bits | 8 bits | LED current calibration resolution |
+| 55mA | 55mA | Maximum LED drive current (LED current calibration = 255) |
+| 11mA | 11mA | LED drive current (LED current calibration = 0) |
+| 16 | 16 | Number of pixels |
+| 12 bits | 14 bits | Individual pixel PWM-intensity-control resolution |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -255,42 +255,42 @@ The MAX6972 EV kit's software and firmware are only capable of driving 12-bit PW
 
 Table 4. Device ComparisonMultiplexed Operation
 
-| MAX6972   | MAX6973   | OPERATION                                                 |
-|-----------|-----------|-----------------------------------------------------------|
-| 6 bits    | 4 bits    | Global-intensity control PWMresolution                    |
-| 2 (Y, Z)  | 2 (Y, Z)  | Number of LED current calibration registers               |
-| 8 bits    | 8 bits    | LED current calibration resolution                        |
-| 55mA      | 55mA      | Maximum LED drive current (LED current calibration = 255) |
-| 11mA      | 11mA      | LED drive current (LED current calibration = 0)           |
-| 32        | 32        | Number of pixels                                          |
-| 12 bits   | 14 bits   | Individual pixel PWM-intensity-control resolution         |
+| MAX6972 | MAX6973 | OPERATION |
+| - | - | - |
+| 6 bits | 4 bits | Global-intensity control PWMresolution |
+| 2 (Y, Z) | 2 (Y, Z) | Number of LED current calibration registers |
+| 8 bits | 8 bits | LED current calibration resolution |
+| 55mA | 55mA | Maximum LED drive current (LED current calibration = 255) |
+| 11mA | 11mA | LED drive current (LED current calibration = 0) |
+| 32 | 32 | Number of pixels |
+| 12 bits | 14 bits | Individual pixel PWM-intensity-control resolution |
 
 Table 5. Jumper Functions Table
 
-| JUMPER   | PINS    | FUNCTION                                                       |
-|----------|---------|----------------------------------------------------------------|
-| JU1      | Closed* | Enables LED multiplexing.                                      |
-| JU1      | Open    | Disables LED multiplexing.                                     |
-| JU2      | Closed* | Enables LED multiplexing.                                      |
-| JU2      | Open    | Disables LED multiplexing.                                     |
-| JU3      | Closed* | Enables LED multiplexing.                                      |
-| JU3      | Open    | Disables LED multiplexing.                                     |
-| JU4      | Closed* | Enables LED multiplexing.                                      |
-| JU4      | Open    | Disables LED multiplexing.                                     |
-| JU5      | Closed* | Enables LED multiplexing.                                      |
-| JU5      | Open    | Disables LED multiplexing.                                     |
-| JU6      | Closed* | Enables LED multiplexing.                                      |
-| JU6      | Open    | Disables LED multiplexing.                                     |
-| JU7      | Closed* | Normal operation.                                              |
-| JU7      | Open    | Force LED D1 red open fault condition.                         |
-| JU8      | Closed* | Normal operation.                                              |
-| JU8      | Open    | Force LED D1 green open fault condition.                       |
-| JU9      | Closed* | Normal operation.                                              |
-| JU9      | Open    | Force LED D1 blue open fault condition.                        |
-| JU10     | Closed* | Single board mode: R9 terminates CLKO; nothing connects to J3. |
-| JU10     | Open    | No CLKO termination, allowing slave board to connect to J3.    |
-| JU11     | Closed* | Single board mode: R9 terminates CLKO; nothing connects to J3. |
-| JU11     | Open    | No CLKO termination, allowing slave board to connect to J3.    |
+| JUMPER | PINS | FUNCTION |
+| - | - | - |
+| JU1 | Closed* | Enables LED multiplexing. |
+| JU1 | Open | Disables LED multiplexing. |
+| JU2 | Closed* | Enables LED multiplexing. |
+| JU2 | Open | Disables LED multiplexing. |
+| JU3 | Closed* | Enables LED multiplexing. |
+| JU3 | Open | Disables LED multiplexing. |
+| JU4 | Closed* | Enables LED multiplexing. |
+| JU4 | Open | Disables LED multiplexing. |
+| JU5 | Closed* | Enables LED multiplexing. |
+| JU5 | Open | Disables LED multiplexing. |
+| JU6 | Closed* | Enables LED multiplexing. |
+| JU6 | Open | Disables LED multiplexing. |
+| JU7 | Closed* | Normal operation. |
+| JU7 | Open | Force LED D1 red open fault condition. |
+| JU8 | Closed* | Normal operation. |
+| JU8 | Open | Force LED D1 green open fault condition. |
+| JU9 | Closed* | Normal operation. |
+| JU9 | Open | Force LED D1 blue open fault condition. |
+| JU10 | Closed* | Single board mode: R9 terminates CLKO; nothing connects to J3. |
+| JU10 | Open | No CLKO termination, allowing slave board to connect to J3. |
+| JU11 | Closed* | Single board mode: R9 terminates CLKO; nothing connects to J3. |
+| JU11 | Open | No CLKO termination, allowing slave board to connect to J3. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -300,42 +300,42 @@ Table 5. Jumper Functions Table
 
 ## Table 5. Jumper Functions Table (continued)
 
-| JUMPER   | PINS    | FUNCTION                                                        |
-|----------|---------|-----------------------------------------------------------------|
-| JU12     | Closed* | Single board mode: R10 terminates DOUT; nothing connects to J3. |
-| JU12     | Open    | No DOUT termination, allowing slave board to connect to J3.     |
-| JU13     | Closed* | Single board mode: R10 terminates DOUT; nothing connects to J3. |
-| JU13     | Open    | No DOUT termination, allowing slave board to connect to J3.     |
-| JU14     | 1-2*    | Master mode; nothing connects to J2.                            |
-| JU14     | 2-3     | Slave mode; driven by another MAX6972 EV kit connected to J2.   |
-| JU14     | Open    | Not valid. Do not use.                                          |
-| JU15     | 1-2*    | Master mode; nothing connects to J2.                            |
-| JU15     | 2-3     | Slave mode; driven by another MAX6972 EV kit connected to J2.   |
-| JU15     | Open    | Not valid. Do not use.                                          |
-| JU16     | 1-2*    | Master mode; nothing connects to J2.                            |
-| JU16     | 2-3     | Slave mode; driven by another MAX6972 EV kit connected to J2.   |
-| JU16     | Open    | Not valid. Do not use.                                          |
-| JU17     | 1-2*    | Master mode; nothing connects to J2.                            |
-| JU17     | 2-3     | Slave mode; driven by another MAX6972 EV kit connected to J2.   |
-| JU17     | Open    | Not valid. Do not use.                                          |
-| JU18     | 1-2*    | Master mode; nothing connects to J2.                            |
-| JU18     | 2-3     | Slave mode; driven by another MAX6972 EV kit connected to J2.   |
-| JU18     | Open    | Not valid. Do not use.                                          |
-| JU19     | 1-2*    | Enables LED multiplexing.                                       |
-| JU19     | 2-3     | Disables LED multiplexing.                                      |
-| JU19     | Open    | Not valid. Do not use.                                          |
-| JU20     | 1-2*    | Enables LED multiplexing.                                       |
-| JU20     | 2-3     | Disables LED multiplexing.                                      |
-| JU20     | Open    | Not valid. Do not use.                                          |
-| JU21     | 1-2*    | Enables LED multiplexing.                                       |
-| JU21     | 2-3     | Disables LED multiplexing.                                      |
-| JU21     | Open    | Not valid. Do not use.                                          |
-| JU22     | Closed* | Enables LED multiplexing.                                       |
-| JU22     | Open    | Disables LED multiplexing.                                      |
-| JU23     | Closed* | Enables LED multiplexing.                                       |
-| JU23     | Open    | Disables LED multiplexing.                                      |
-| JU24     | Closed* | Enables LED multiplexing.                                       |
-| JU24     | Open    | Disables LED multiplexing.                                      |
+| JUMPER | PINS | FUNCTION |
+| - | - | - |
+| JU12 | Closed* | Single board mode: R10 terminates DOUT; nothing connects to J3. |
+| JU12 | Open | No DOUT termination, allowing slave board to connect to J3. |
+| JU13 | Closed* | Single board mode: R10 terminates DOUT; nothing connects to J3. |
+| JU13 | Open | No DOUT termination, allowing slave board to connect to J3. |
+| JU14 | 1-2* | Master mode; nothing connects to J2. |
+| JU14 | 2-3 | Slave mode; driven by another MAX6972 EV kit connected to J2. |
+| JU14 | Open | Not valid. Do not use. |
+| JU15 | 1-2* | Master mode; nothing connects to J2. |
+| JU15 | 2-3 | Slave mode; driven by another MAX6972 EV kit connected to J2. |
+| JU15 | Open | Not valid. Do not use. |
+| JU16 | 1-2* | Master mode; nothing connects to J2. |
+| JU16 | 2-3 | Slave mode; driven by another MAX6972 EV kit connected to J2. |
+| JU16 | Open | Not valid. Do not use. |
+| JU17 | 1-2* | Master mode; nothing connects to J2. |
+| JU17 | 2-3 | Slave mode; driven by another MAX6972 EV kit connected to J2. |
+| JU17 | Open | Not valid. Do not use. |
+| JU18 | 1-2* | Master mode; nothing connects to J2. |
+| JU18 | 2-3 | Slave mode; driven by another MAX6972 EV kit connected to J2. |
+| JU18 | Open | Not valid. Do not use. |
+| JU19 | 1-2* | Enables LED multiplexing. |
+| JU19 | 2-3 | Disables LED multiplexing. |
+| JU19 | Open | Not valid. Do not use. |
+| JU20 | 1-2* | Enables LED multiplexing. |
+| JU20 | 2-3 | Disables LED multiplexing. |
+| JU20 | Open | Not valid. Do not use. |
+| JU21 | 1-2* | Enables LED multiplexing. |
+| JU21 | 2-3 | Disables LED multiplexing. |
+| JU21 | Open | Not valid. Do not use. |
+| JU22 | Closed* | Enables LED multiplexing. |
+| JU22 | Open | Disables LED multiplexing. |
+| JU23 | Closed* | Enables LED multiplexing. |
+| JU23 | Open | Disables LED multiplexing. |
+| JU24 | Closed* | Enables LED multiplexing. |
+| JU24 | Open | Disables LED multiplexing. |
 
 6
 
@@ -387,8 +387,8 @@ Figure 5. MAX6972 EV Kit Schematic (Sheet 3 of 5)
 
 <!-- image -->
 
-| D19-A PY2_A PVMUX1_A D19-B PZ2_A PVMUX1_A D19-C PY2_C PVMUX1_C D13-A PY4_B D13-B PZ4_B D13-C PZ4_C   | D22-A PY5_A PVMUX1_A D22-B PZ5_A PVMUX1_A D22-C PY5_C PVMUX1_C D23-A PY6_A PVMUX1_A D23-B PZ6_A PVMUX1_A D23-C PY6_C PVMUX1_C D26-A PY1_B PVMUX1_B D26-B PZ1_B PVMUX1_B D26-C PZ1_C PVMUX1_C D27-A PY2_B PVMUX1_B D27-B PZ2_B PVMUX1_B D27-C PZ2_C PVMUX1_C D16-A PY7_B D16-B PZ7_B D16-C PZ7_C D17-A PY0_A D17-B PZ0_A D17-C PY0_C D18-A PY1_A D18-B   |
-|------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| D19-A PY2_A PVMUX1_A D19-B PZ2_A PVMUX1_A D19-C PY2_C PVMUX1_C D13-A PY4_B D13-B PZ4_B D13-C PZ4_C | D22-A PY5_A PVMUX1_A D22-B PZ5_A PVMUX1_A D22-C PY5_C PVMUX1_C D23-A PY6_A PVMUX1_A D23-B PZ6_A PVMUX1_A D23-C PY6_C PVMUX1_C D26-A PY1_B PVMUX1_B D26-B PZ1_B PVMUX1_B D26-C PZ1_C PVMUX1_C D27-A PY2_B PVMUX1_B D27-B PZ2_B PVMUX1_B D27-C PZ2_C PVMUX1_C D16-A PY7_B D16-B PZ7_B D16-C PZ7_C D17-A PY0_A D17-B PZ0_A D17-C PY0_C D18-A PY1_A D18-B |
+| - | - |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -17,11 +17,11 @@ The MAX6692 EV kit can also evaluate the MAX6648 and MAX6649. Order free samples
 
 SMBus is a trademark of Intel Corp. Windows is a registered trademark of Microsoft Corp.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                        |
-|---------------|-------|------------------------------------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 0.1µF, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107BJ104KA Murata GRM188R71C104KA01, TDK C1608X7R1C104K, TDK C1608X7R1E104K |
-| C2            |     1 | 2200pF, 50V X7R ceramic capacitor (0603)                                                                                           |
-| J1            |     1 | 2 ✕ 10 right-angle female receptacle                                                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107BJ104KA Murata GRM188R71C104KA01, TDK C1608X7R1C104K, TDK C1608X7R1E104K |
+| C2 | 1 | 2200pF, 50V X7R ceramic capacitor (0603) |
+| J1 | 1 | 2 ✕ 10 right-angle female receptacle |
 
 ## Features
 
@@ -37,30 +37,30 @@ SMBus is a trademark of Intel Corp. Windows is a registered trademark of Microso
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | SMBus INTERFACE TYPE   |
-|--------------|--------------|------------------------|
-| MAX6692EVKIT | 0°C to +70°C | Not included           |
-| MAX6692EVSYS | 0°C to +70°C | MAXSMBUS               |
+| PART | TEMP RANGE | SMBus INTERFACE TYPE |
+| - | - | - |
+| MAX6692EVKIT | 0°C to +70°C | Not included |
+| MAX6692EVSYS | 0°C to +70°C | MAXSMBUS |
 
 Note: The MAX6692 EV kit software is provided with the MAX6692EVKIT. However, the MAXSMBUS board is required to interface the EV kit to the computer when using the software.
 
 ## MAX6692EVSYS Component List
 
-| PART         |   QTY | DESCRIPTION           |
-|--------------|-------|-----------------------|
-| MAX6692EVKIT |     1 | MAX6692 EV kit        |
-| MAXSMBUS     |     1 | SMBus interface board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX6692EVKIT | 1 | MAX6692 EV kit |
+| MAXSMBUS | 1 | SMBus interface board |
 
 ## MAX6692EVKIT Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                         |
-|---------------|-------|---------------------------------------------------------------------------------------------------------------------|
-| JU1           |     0 | Not installed                                                                                                       |
-| Q1            |     1 | PNP bipolar transistor (SOT23) Central Semiconductor CMPT3906, Diodes Inc. MMBT3906, General Semiconductor MMBT3906 |
-| R1            |     1 | 200 Ω ± 5% resistor (0603)                                                                                          |
-| R2, R3, R4    |     3 | 10k Ω ± 5% resistors (0603)                                                                                         |
-| R5            |     1 | 100k Ω ± 5% resistor (0603)                                                                                         |
-| U1            |     1 | MAX6692MUA (8-pin µMAX)                                                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1 | 0 | Not installed |
+| Q1 | 1 | PNP bipolar transistor (SOT23) Central Semiconductor CMPT3906, Diodes Inc. MMBT3906, General Semiconductor MMBT3906 |
+| R1 | 1 | 200 Ω ± 5% resistor (0603) |
+| R2, R3, R4 | 3 | 10k Ω ± 5% resistors (0603) |
+| R5 | 1 | 100k Ω ± 5% resistor (0603) |
+| U1 | 1 | MAX6692MUA (8-pin µMAX) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -72,14 +72,14 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE               |
-|-----------------------|--------------|--------------|-----------------------|
-| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Diodes Inc.           | 805-446-4800 | 805-381-3899 | www.diodes.com        |
-| General Semiconductor | 760-804-9258 | 760-804-9259 | www.gensemi.com       |
-| Murata                | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Taiyo Yuden           | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK                   | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Diodes Inc. | 805-446-4800 | 805-381-3899 | www.diodes.com |
+| General Semiconductor | 760-804-9258 | 760-804-9259 | www.gensemi.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Please indicate you are using the MAX6692 when contacting these manufacturers.
 

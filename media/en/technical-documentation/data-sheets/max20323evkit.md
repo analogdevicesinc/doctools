@@ -65,19 +65,19 @@ VENCC can be powered from J3 USB, TP14, or test point TP11. Use jumper JU1 to co
 
 ## Table 1. JU1 Jumper Setting
 
-| JUMPER   | SHUNT POSITION           | DESCRIPTION                                   |
-|----------|--------------------------|-----------------------------------------------|
-| JU1      | Installed Not installed* | VENCC power from J3/TP14 VENCC not power from |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Installed Not installed* | VENCC power from J3/TP14 VENCC not power from |
 
 ## Table 2. LDO Output Setting
 
-| JUMPER   | JUMPER   | LDO Output   |
-|----------|----------|--------------|
-| JU2      | JU3      | LDO Output   |
-| Open     | Open     | 1.257V       |
-| Close    | Open     | 3.06V        |
-| Open     | Close    | 2.5V         |
-| Close*   | Close*   | 4.3V         |
+| JUMPER | JUMPER | LDO Output |
+| - | - | - |
+| JU2 | JU3 | LDO Output |
+| Open | Open | 1.257V |
+| Close | Open | 3.06V |
+| Open | Close | 2.5V |
+| Close* | Close* | 4.3V |
 
 │
 
@@ -85,30 +85,30 @@ VENCC can be powered from J3 USB, TP14, or test point TP11. Use jumper JU1 to co
 
 ## MAX20323 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                 | DNI/DNP   |   QTY | MFG PART #                                                   | MANUFACTURER                        | VALUE         | DESCRIPTION                                                                                                                    |
-|--------|-------------------------|-----------|-------|--------------------------------------------------------------|-------------------------------------|---------------|--------------------------------------------------------------------------------------------------------------------------------|
-|      1 | C1                      | -         |     1 | GCJ188R71H104KA12; GCM188R71H104K; CGA3E2X7R1H104K080AA      | MURATA; TDK                         | 0.1µF         | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R; AUTO                               |
-|      2 | C2, C4                  | -         |     2 | EMK212BJ105KG                                                | TAIYO YUDEN                         | 1µF           | CAPACITOR; SMT (0805); CERAMIC CHIP; 1µF; 16V; TOL = 10%; MODEL = MSERIES; TG = -55°C TO +85°C; TC = X5R                       |
-|      3 | C3                      | -         |     1 | C3216X7R1E475K160AC                                          | TDK                                 | 4.7µF         | CAPACITOR; SMT (1206); CERAMIC CHIP; 4.7µF; 25V; TOL = 10%; MODEL = C SERIES; TG = -55°C TO +125°C; TC = X7R                   |
-|      4 | J1, J2                  | -         |     2 | 12401548E4#2A                                                | AMPHENOL                            | 12401548E4#2A | CONNECTOR; FEMALE; THROUGH HOLE; USB TYPE C CONNECTOR; RIGHT ANGLE HYBRID; 24PINS                                              |
-|      5 | J3                      | -         |     1 | 61729-0010BLF                                                | FCI CONNECT                         | 61729-0010BLF | CONNECTOR; FEMALE; THROUGH-HOLE; UNIVERSAL SERIES BUS B-TYPE CONNECTOR; RIGHT ANGLE; 4PINS                                     |
-|      6 | JU1-JU3                 | -         |     3 | PEC02SAAN                                                    | SULLINS                             | PEC02SAAN     | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                                      |
-|      7 | LED1                    | -         |     1 | LTST-C150KGKT                                                | LITE-ON ELECTRONICS; INC.           | LTST-C150KGKT | DIODE; LED; STANDARD; GREEN; SMT (1206); PIV = 2V; IF = 0.02A; -55°C TO +85°C                                                  |
-|      8 | R1, R7                  | -         |     2 | CRCW08050000Z0EAHP                                           | VISHAY DRALORIC                     | 0             | RESISTOR; 0805; 0Ω; 0%; JUMPER; 0.5W; THICK FILM                                                                               |
-|      9 | R2                      | -         |     1 | CRCW08051K00FK; ERJ-6ENF1001V; MCR10EZHF1001; RC0805FR-071KL | VISHAY DALE; PANASONIC; ROHM; YAGEO | 1K            | RESISTOR; 0805; 1K; 1%; 100PPM; 0.125W; THICK FILM                                                                             |
-|     10 | R3                      | -         |     1 | CRCW080521K0FK                                               | VISHAY DALE                         | 21K           | RESISTOR; 0805; 21KΩ; 1%; 100PPM; 0.125W; THICK FILM                                                                           |
-|     11 | R4, R6                  | -         |     2 | CRCW080530K1FK                                               | VISHAY DALE                         | 30.1K         | RESISTOR; 0805; 30.1K; 1%; 100PPM; 0.125W; THICK FILM                                                                          |
-|     12 | R5                      | -         |     1 | CRCW0805100KFK; RK73H2ATTD1003; ERJ-6ENF1003V                | VISHAY DALE/ KOA SPEER/PANASONIC    | 100K          | RESISTOR; 0805; 100K; 1%; 100PPM; 0.125W; THICK FILM                                                                           |
-|     13 | TP1, TP2, TP5-TP8, TP13 | -         |     7 | 5011                                                         | KEYSTONE                            | N/A           | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |
-|     14 | TP3, TP4                | -         |     2 | 5013                                                         | KEYSTONE                            | N/A           | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-|     15 | TP9, TP10               | -         |     2 | 5126                                                         | KEYSTONE                            | N/A           | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; GREEN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |
-|     16 | TP11                    | -         |     1 | 5010                                                         | KEYSTONE                            | N/A           | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE;                                                                             |
-|     17 | TP12                    | -         |     1 | 5012                                                         | KEYSTONE                            | N/A           | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |
-|     18 | TP14                    | -         |     1 | 5014                                                         | KEYSTONE                            | N/A           | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-|     19 | U1                      | -         |     1 | MAX20323ENC+                                                 | MAXIM                               | MAX20323ENC+  | EVKIT PART - IC; USB TYPE-C CC-PIN OVERVOLTAGE PROTECTOR; PACKAGE OUTLINE DRAWING: 21-100167; PACKAGE CODE: N121M1+1           |
-|     20 | U2                      | -         |     1 | MAX8880EUT+                                                  | MAXIM                               | MAX8880EUT+   | IC; VREG; ULTRA-LOW-IQ LOW-DROPOUT LINEAR REGULATOR WITH POK; SOT23-6                                                          |
-|     21 | PCB                     | -         |     1 | MAX20323                                                     | MAXIM                               | PCB           | PCB:MAX20323                                                                                                                   |
-|     22 | JP1-JP3                 | DNI       |     3 | STC02SYAN                                                    | SULLINS ELECTRONICS CORP.           | STC02SYAN     | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.256IN; BLACK; INSULATION = PBT CONTACT = PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL  |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1 | - | 1 | GCJ188R71H104KA12; GCM188R71H104K; CGA3E2X7R1H104K080AA | MURATA; TDK | 0.1µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R; AUTO |
+| 2 | C2, C4 | - | 2 | EMK212BJ105KG | TAIYO YUDEN | 1µF | CAPACITOR; SMT (0805); CERAMIC CHIP; 1µF; 16V; TOL = 10%; MODEL = MSERIES; TG = -55°C TO +85°C; TC = X5R |
+| 3 | C3 | - | 1 | C3216X7R1E475K160AC | TDK | 4.7µF | CAPACITOR; SMT (1206); CERAMIC CHIP; 4.7µF; 25V; TOL = 10%; MODEL = C SERIES; TG = -55°C TO +125°C; TC = X7R |
+| 4 | J1, J2 | - | 2 | 12401548E4#2A | AMPHENOL | 12401548E4#2A | CONNECTOR; FEMALE; THROUGH HOLE; USB TYPE C CONNECTOR; RIGHT ANGLE HYBRID; 24PINS |
+| 5 | J3 | - | 1 | 61729-0010BLF | FCI CONNECT | 61729-0010BLF | CONNECTOR; FEMALE; THROUGH-HOLE; UNIVERSAL SERIES BUS B-TYPE CONNECTOR; RIGHT ANGLE; 4PINS |
+| 6 | JU1-JU3 | - | 3 | PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| 7 | LED1 | - | 1 | LTST-C150KGKT | LITE-ON ELECTRONICS; INC. | LTST-C150KGKT | DIODE; LED; STANDARD; GREEN; SMT (1206); PIV = 2V; IF = 0.02A; -55°C TO +85°C |
+| 8 | R1, R7 | - | 2 | CRCW08050000Z0EAHP | VISHAY DRALORIC | 0 | RESISTOR; 0805; 0Ω; 0%; JUMPER; 0.5W; THICK FILM |
+| 9 | R2 | - | 1 | CRCW08051K00FK; ERJ-6ENF1001V; MCR10EZHF1001; RC0805FR-071KL | VISHAY DALE; PANASONIC; ROHM; YAGEO | 1K | RESISTOR; 0805; 1K; 1%; 100PPM; 0.125W; THICK FILM |
+| 10 | R3 | - | 1 | CRCW080521K0FK | VISHAY DALE | 21K | RESISTOR; 0805; 21KΩ; 1%; 100PPM; 0.125W; THICK FILM |
+| 11 | R4, R6 | - | 2 | CRCW080530K1FK | VISHAY DALE | 30.1K | RESISTOR; 0805; 30.1K; 1%; 100PPM; 0.125W; THICK FILM |
+| 12 | R5 | - | 1 | CRCW0805100KFK; RK73H2ATTD1003; ERJ-6ENF1003V | VISHAY DALE/ KOA SPEER/PANASONIC | 100K | RESISTOR; 0805; 100K; 1%; 100PPM; 0.125W; THICK FILM |
+| 13 | TP1, TP2, TP5-TP8, TP13 | - | 7 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 14 | TP3, TP4 | - | 2 | 5013 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 15 | TP9, TP10 | - | 2 | 5126 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; GREEN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 16 | TP11 | - | 1 | 5010 | KEYSTONE | N/A | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; |
+| 17 | TP12 | - | 1 | 5012 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 18 | TP14 | - | 1 | 5014 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 19 | U1 | - | 1 | MAX20323ENC+ | MAXIM | MAX20323ENC+ | EVKIT PART - IC; USB TYPE-C CC-PIN OVERVOLTAGE PROTECTOR; PACKAGE OUTLINE DRAWING: 21-100167; PACKAGE CODE: N121M1+1 |
+| 20 | U2 | - | 1 | MAX8880EUT+ | MAXIM | MAX8880EUT+ | IC; VREG; ULTRA-LOW-IQ LOW-DROPOUT LINEAR REGULATOR WITH POK; SOT23-6 |
+| 21 | PCB | - | 1 | MAX20323 | MAXIM | PCB | PCB:MAX20323 |
+| 22 | JP1-JP3 | DNI | 3 | STC02SYAN | SULLINS ELECTRONICS CORP. | STC02SYAN | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.256IN; BLACK; INSULATION = PBT CONTACT = PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
 
 38
 
@@ -174,9 +174,9 @@ MAX20323 EV-Bottom
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
-| MAX20323EVKIT# | EVKIT  |
+| PART | TYPE |
+| - | - |
+| MAX20323EVKIT# | EVKIT |
 
 #Denotes RoHS compliant.
 
@@ -184,9 +184,9 @@ MAX20323 EV-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/17            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

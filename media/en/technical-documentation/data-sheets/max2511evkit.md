@@ -5,12 +5,12 @@ The MAX2511 Evaluation Kit (EV kit) simplifies testing of the MAX2511 low-power 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER         | PHONE/ FAX                     | INTERNET                 |
-|------------------|--------------------------------|--------------------------|
-| Alpha Industries | (617) 935-5150/ (617) 933-0159 | http://www.alphaind.com  |
-| AVX              | (803) 946-0690/ (803) 626-3123 | http://www.avxcorp.com   |
-| Coilcraft        | (847) 639-6400/ (847) 639-1469 | http://www.coilcraft.com |
-| Murata           | (814) 237-1431/ (814) 238-0490 | http://www.murata.com    |
+| SUPPLIER | PHONE/ FAX | INTERNET |
+| - | - | - |
+| Alpha Industries | (617) 935-5150/ (617) 933-0159 | http://www.alphaind.com |
+| AVX | (803) 946-0690/ (803) 626-3123 | http://www.avxcorp.com |
+| Coilcraft | (847) 639-6400/ (847) 639-1469 | http://www.coilcraft.com |
+| Murata | (814) 237-1431/ (814) 238-0490 | http://www.murata.com |
 
 <!-- image -->
 
@@ -26,42 +26,42 @@ The MAX2511 Evaluation Kit (EV kit) simplifies testing of the MAX2511 low-power 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART            | TEMP. RANGE    | BOARD TYPE    |
-|-----------------|----------------|---------------|
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
 | MAX2511EVKIT-SO | -40°C to +85°C | Surface Mount |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION                                         |   QTY | DESCRIPTION                                |
-|-----------------------------------------------------|-------|--------------------------------------------|
-| C1, C3                                              |     2 | 10nF ceramic capacitors                    |
-| C2                                                  |     1 | 100pF ceramic capacitor                    |
-| C4, C8, C10, C11, C13, C14, C15, C20, C22, C25, C26 |    10 | 47nF ceramic capacitors (C11 not supplied) |
-| C5                                                  |     1 | 10pF ceramic capacitor                     |
-| C6, C7                                              |     2 | 47pF ceramic capacitors                    |
-| C9, C16, C17, C18, C19                              |     5 | 470pF capacitors                           |
-| C12                                                 |     0 | 47nF ceramic capacitor (not installed)     |
-| C21, C23                                            |     2 | 100nF ceramic capacitors                   |
-| C24                                                 |     1 | 10µF tantalum capacitor AVX TAJC106K016    |
-| C27, C28                                            |     0 | 47pF ceramic capacitors (not installed)    |
-| D1                                                  |     1 | Dual varactor diode Alpha SMV1204-199      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 10nF ceramic capacitors |
+| C2 | 1 | 100pF ceramic capacitor |
+| C4, C8, C10, C11, C13, C14, C15, C20, C22, C25, C26 | 10 | 47nF ceramic capacitors (C11 not supplied) |
+| C5 | 1 | 10pF ceramic capacitor |
+| C6, C7 | 2 | 47pF ceramic capacitors |
+| C9, C16, C17, C18, C19 | 5 | 470pF capacitors |
+| C12 | 0 | 47nF ceramic capacitor (not installed) |
+| C21, C23 | 2 | 100nF ceramic capacitors |
+| C24 | 1 | 10µF tantalum capacitor AVX TAJC106K016 |
+| C27, C28 | 0 | 47pF ceramic capacitors (not installed) |
+| D1 | 1 | Dual varactor diode Alpha SMV1204-199 |
 
-| DESIGNATION                                                 |   QTY | DESCRIPTION                                                    |
-|-------------------------------------------------------------|-------|----------------------------------------------------------------|
-| IF, IF , LIMIN, LIMOUT, LIMOUT , MIXOUT, OSCOUT, TXIN, TXIN |     8 | 50 Ω edge-mount SMA connectors ( TXIN connector not installed) |
-| L1                                                          |     1 | 8.2nH inductor Coilcraft 0805CS-080XMBC                        |
-| L2, L3                                                      |     2 | 220nH inductors Coilcraft 0805CS-221XMBC                       |
-| LOP, LON                                                    |     0 | 50 Ω top-mount SMA connectors (not installed)                  |
-| R1, R10                                                     |     2 | 270 Ω resistors                                                |
-| R2, R4                                                      |     2 | 1k Ω resistors                                                 |
-| R3                                                          |     1 | 10k Ω resistor                                                 |
-| R5, R6                                                      |     2 | 953 Ω , 1% resistors                                           |
-| R7, R8, R11, R13                                            |     4 | 51 Ω resistors                                                 |
-| U1                                                          |     1 | MAX2511EEI (28 QSOP)                                           |
-| JU5                                                         |     1 | 10.7MHz ceramic bandpass filter Murata SFE10.7MA5-A            |
-| None                                                        |     2 | Shunts                                                         |
-| None                                                        |     8 | 2-pin headers                                                  |
-| None                                                        |     2 | 3-pin headers                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| IF, IF , LIMIN, LIMOUT, LIMOUT , MIXOUT, OSCOUT, TXIN, TXIN | 8 | 50 Ω edge-mount SMA connectors ( TXIN connector not installed) |
+| L1 | 1 | 8.2nH inductor Coilcraft 0805CS-080XMBC |
+| L2, L3 | 2 | 220nH inductors Coilcraft 0805CS-221XMBC |
+| LOP, LON | 0 | 50 Ω top-mount SMA connectors (not installed) |
+| R1, R10 | 2 | 270 Ω resistors |
+| R2, R4 | 2 | 1k Ω resistors |
+| R3 | 1 | 10k Ω resistor |
+| R5, R6 | 2 | 953 Ω , 1% resistors |
+| R7, R8, R11, R13 | 4 | 51 Ω resistors |
+| U1 | 1 | MAX2511EEI (28 QSOP) |
+| JU5 | 1 | 10.7MHz ceramic bandpass filter Murata SFE10.7MA5-A |
+| None | 2 | Shunts |
+| None | 8 | 2-pin headers |
+| None | 2 | 3-pin headers |
 
 1
 
@@ -116,13 +116,13 @@ This section describes how to connect and use the MAX2511's receiver section.
 
 Table 1.  Operating Modes
 
-| MODE     | JUMPER SETTING   | JUMPER SETTING   |
-|----------|------------------|------------------|
-| MODE     | RXEN             | TXEN             |
-| Shutdown | 2-3              | 2-3              |
-| Transmit | 2-3              | 1-2              |
-| Receive  | 1-2              | 2-3              |
-| Standby  | 1-2              | 1-2              |
+| MODE | JUMPER SETTING | JUMPER SETTING |
+| - | - | - |
+| MODE | RXEN | TXEN |
+| Shutdown | 2-3 | 2-3 |
+| Transmit | 2-3 | 1-2 |
+| Receive | 1-2 | 2-3 |
+| Standby | 1-2 | 1-2 |
 
 - 2) Switch the part into Rx mode by moving the RXEN jumper to the '1' position and the TXEN jumper to the '3' position (Table 1). Verify that the GC voltage is 2V.
 - 3) Connect the spectrum analyzer to the OSCOUT pin,  and verify that LO is still at the correct frequency (435.7MHz). Adjust the FADJ pin voltage, if necessary. Set the RF generator to 425MHz at -30dBm. Connect the generator to the IF connector. Terminate the IF with a 50 Ω SMA terminator. Optionally, the RF generator's signal can be split using a 180° balun connected to IF and IF .  This connection is the same as the optional balun connection for Tx mode, but the balun is used in the reverse direction.

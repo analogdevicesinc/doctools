@@ -7,22 +7,22 @@ The MAX14670 evaluation kit (EV kit) is a fully assembled and tested circuit boa
 
 ## Component List
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                             |
-|------------------------|-------|-------------------------------------------------------------------------|
-| C1, C2                 |     2 | 1µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J105KA01D  |
-| C3                     |     1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475M080AB   |
-| C4, C5                 |     2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104KA93D |
-| C6, C7                 |     2 | 1µF ±10%, 25V X5R ceramic capacitors (0603) Murata GRM188R61E105KA12D   |
-| C8                     |     1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E104KA01D  |
-| J1                     |     1 | USB-B connector FCI 61729-0010BLF                                       |
-| J2-J4                  |     3 | Power terminals Phoenix Contact 1729018                                 |
-| JU1-JU3, JU5, JU7, JU8 |     6 | 2-pin single-row headers                                                |
-| JU4, JU6               |     2 | 3-pin single-row headers                                                |
-| LED1                   |     1 | Red LED Lite-On LTST-C150EKT                                            |
-| LED2, LED3             |     2 | Green LEDs OSRAM Opto LG N971-KN-1                                      |
-| R1, R11, R12, R15, R16 |     5 | 1kΩ ±1% resistors (0805)                                                |
-| R2, R18, R20           |     3 | 100kΩ ±1% resistors (0805)                                              |
-| R3, R13, R14           |     3 | 10kΩ ±1% resistors (0805)                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 1µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J105KA01D |
+| C3 | 1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475M080AB |
+| C4, C5 | 2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104KA93D |
+| C6, C7 | 2 | 1µF ±10%, 25V X5R ceramic capacitors (0603) Murata GRM188R61E105KA12D |
+| C8 | 1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E104KA01D |
+| J1 | 1 | USB-B connector FCI 61729-0010BLF |
+| J2-J4 | 3 | Power terminals Phoenix Contact 1729018 |
+| JU1-JU3, JU5, JU7, JU8 | 6 | 2-pin single-row headers |
+| JU4, JU6 | 2 | 3-pin single-row headers |
+| LED1 | 1 | Red LED Lite-On LTST-C150EKT |
+| LED2, LED3 | 2 | Green LEDs OSRAM Opto LG N971-KN-1 |
+| R1, R11, R12, R15, R16 | 5 | 1kΩ ±1% resistors (0805) |
+| R2, R18, R20 | 3 | 100kΩ ±1% resistors (0805) |
+| R3, R13, R14 | 3 | 10kΩ ±1% resistors (0805) |
 
 ## Benefits and Features
 
@@ -33,25 +33,25 @@ The MAX14670 evaluation kit (EV kit) is a fully assembled and tested circuit boa
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION                |   QTY | DESCRIPTION                                                     |
-|----------------------------|-------|-----------------------------------------------------------------|
-| R4                         |     1 | 23.2kΩ ±1% resistor (0805)                                      |
-| R5                         |     1 | 9.31kΩ ±1% resistor (0805)                                      |
-| R6                         |     1 | 20kΩ potentiometer Bourns 3266W-1-203LF                         |
-| R7-R10                     |     0 | Not installed, resistors (0805)                                 |
-| R17, R19                   |     2 | 22kΩ ±5% resistors (0805)                                       |
-| TP1, TP8, TP10, TP11, TP18 |     5 | Red test points                                                 |
-| TP2, TP3, TP9, TP12, TP13  |     5 | Black test points                                               |
-| TP4, TP14                  |     2 | White test points                                               |
-| TP5, TP15                  |     2 | Yellow test points                                              |
-| TP6, TP16                  |     2 | Orange test points                                              |
-| TP7, TP17                  |     2 | Green test points                                               |
-| U1                         |     1 | Bidirectional overvoltage protector (15 WLP) Maxim MAX14670EWL+ |
-| U2                         |     1 | Bidirectional overvoltage protector (15 WLP) Maxim MAX14671EWL+ |
-| U3                         |     1 | Dual inverter (6 SC70) Fairchild NC7WZ04P6X                     |
-| U4                         |     1 | LDO linear regulator (6 SOT23) Maxim MAX8880EUT+                |
-| -                          |     8 | Shunts                                                          |
-| -                          |     1 | PCB: MAX14670 EVKIT                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R4 | 1 | 23.2kΩ ±1% resistor (0805) |
+| R5 | 1 | 9.31kΩ ±1% resistor (0805) |
+| R6 | 1 | 20kΩ potentiometer Bourns 3266W-1-203LF |
+| R7-R10 | 0 | Not installed, resistors (0805) |
+| R17, R19 | 2 | 22kΩ ±5% resistors (0805) |
+| TP1, TP8, TP10, TP11, TP18 | 5 | Red test points |
+| TP2, TP3, TP9, TP12, TP13 | 5 | Black test points |
+| TP4, TP14 | 2 | White test points |
+| TP5, TP15 | 2 | Yellow test points |
+| TP6, TP16 | 2 | Orange test points |
+| TP7, TP17 | 2 | Green test points |
+| U1 | 1 | Bidirectional overvoltage protector (15 WLP) Maxim MAX14670EWL+ |
+| U2 | 1 | Bidirectional overvoltage protector (15 WLP) Maxim MAX14671EWL+ |
+| U3 | 1 | Dual inverter (6 SC70) Fairchild NC7WZ04P6X |
+| U4 | 1 | LDO linear regulator (6 SOT23) Maxim MAX8880EUT+ |
+| - | 8 | Shunts |
+| - | 1 | PCB: MAX14670 EVKIT |
 
 <!-- image -->
 
@@ -59,15 +59,15 @@ Ordering Information appears at end of data sheet.
 
 ## Component Suppliers
 
-| SUPPLIER                                  | PHONE        | WEBSITE                |
-|-------------------------------------------|--------------|------------------------|
-| Bourns, Inc.                              | 408-496-0706 | www.bourns.com         |
-| FCI Electronics Interconnection Solutions | 800-237-2374 | www.fciconnect.com     |
-| Lite-On, Inc.                             | 408-946-4873 | www.us.liteon.com      |
-| Murata Americas                           | 800-241-6574 | www.murataamericas.com |
-| OSRAM Opto Semiconductors                 | 888-446-7726 | www.osram-os.com       |
-| Phoenix Contact, Inc.                     | 800-888-7388 | www.phoenixcontact.com |
-| TDK Corp.                                 | 847-803-6100 | www.component.tdk.com  |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Bourns, Inc. | 408-496-0706 | www.bourns.com |
+| FCI Electronics Interconnection Solutions | 800-237-2374 | www.fciconnect.com |
+| Lite-On, Inc. | 408-946-4873 | www.us.liteon.com |
+| Murata Americas | 800-241-6574 | www.murataamericas.com |
+| OSRAM Opto Semiconductors | 888-446-7726 | www.osram-os.com |
+| Phoenix Contact, Inc. | 800-888-7388 | www.phoenixcontact.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX14670 when contacting these component suppliers.
 
@@ -95,22 +95,22 @@ The	EV	kit	is	fully	assembled	and	tested.	Follow	the	steps below	to	verify	board
 
 ## Table 1. LED Indicator (LED1-LED3)
 
-| LED   | DESCRIPTION                                               |
-|-------|-----------------------------------------------------------|
-| LED1  | LED1 is on when VBUS/5V supply for logic pins is powered. |
-| LED2  | LED2 is on when MAX14670 ACOK is asserted.                |
-| LED3  | LED3 is on when MAX14671 ACOK is asserted.                |
+| LED | DESCRIPTION |
+| - | - |
+| LED1 | LED1 is on when VBUS/5V supply for logic pins is powered. |
+| LED2 | LED2 is on when MAX14670 ACOK is asserted. |
+| LED3 | LED3 is on when MAX14671 ACOK is asserted. |
 
 ## Table 2. Pullup Voltage (JU1-JU3)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                        |
-|----------|------------------|------------------------------------|
-| JU1      | Installed*       | V CC is set to 1.8V through R4.    |
-| JU1      | Not installed    | V CC is not set through R4.        |
-| JU2      | Installed        | V CC is set to 2.6V through R5.    |
-| JU2      | Not installed*   | V CC is not set through R5.        |
-| JU3      | Installed        | V CC is set through R6 (variable). |
-| JU3      | Not installed*   | V CC is not set through R6.        |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Installed* | V CC is set to 1.8V through R4. |
+| JU1 | Not installed | V CC is not set through R4. |
+| JU2 | Installed | V CC is set to 2.6V through R5. |
+| JU2 | Not installed* | V CC is not set through R5. |
+| JU3 | Installed | V CC is set through R6 (variable). |
+| JU3 | Not installed* | V CC is not set through R6. |
 
 ## Detailed Description of Hardware
 
@@ -138,21 +138,21 @@ Use	 these	 equations	 to	 calculate	 the	 external	 OVLO threshold:
 
 ## Table 3. OVLO Threshold (JU4, JU6)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                     |
-|----------|------------------|---------------------------------------------------------------------------------|
-| JU4      | 1-2              | MAX14670 OVLO is connected to R7/R8 voltage divider (external OVLO threshold).  |
-| JU4      | 2-3*             | MAX14670 OVLO is connected to ground (internal OVLO threshold).                 |
-| JU6      | 1-2              | MAX14671 OVLO is connected to R9/R10 voltage divider (external OVLO threshold). |
-| JU6      | 2-3*             | MAX14671 OVLO is connected to ground (internal OVLO threshold).                 |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU4 | 1-2 | MAX14670 OVLO is connected to R7/R8 voltage divider (external OVLO threshold). |
+| JU4 | 2-3* | MAX14670 OVLO is connected to ground (internal OVLO threshold). |
+| JU6 | 1-2 | MAX14671 OVLO is connected to R9/R10 voltage divider (external OVLO threshold). |
+| JU6 | 2-3* | MAX14671 OVLO is connected to ground (internal OVLO threshold). |
 
 ## Table 4. OTG Enable Input (JU5, JU7)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                            |
-|----------|------------------|----------------------------------------|
-| JU5      | Installed        | MAX14670 OTG_EN is connected to V CC   |
-| JU5      | Not installed*   | MAX14670 OTG_EN is connected to ground |
-| JU7      | Installed        | MAX14671 OTG_EN is connected to V CC   |
-| JU7      | Not Installed*   | MAX14671 OTG_EN is connected to ground |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU5 | Installed | MAX14670 OTG_EN is connected to V CC |
+| JU5 | Not installed* | MAX14670 OTG_EN is connected to ground |
+| JU7 | Installed | MAX14671 OTG_EN is connected to V CC |
+| JU7 | Not Installed* | MAX14671 OTG_EN is connected to ground |
 
 ## Evaluates: MAX14670/MAX1467
 
@@ -166,10 +166,10 @@ The	EV	kit	features	jumper	JU8,	which	can	be	set	to	dem -onstrate using two devi
 
 ## Table 5. Two Inputs (JU8)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                    |
-|----------|------------------|------------------------------------------------|
-| JU8      | Installed        | MAX14671ACOK is connected to device's OVLO     |
-| JU8      | Not installed*   | MAX14671ACOK is not connected to device's OVLO |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU8 | Installed | MAX14671ACOK is connected to device's OVLO |
+| JU8 | Not installed* | MAX14671ACOK is not connected to device's OVLO |
 
 Figure 1. MAX14670 EV Kit Schematic
 
@@ -199,8 +199,8 @@ Figure 6. MAX14670 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14670EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -209,9 +209,9 @@ Evaluates: MAX14670/MAX1467
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-8-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

@@ -5,14 +5,14 @@ The MAX8858 evaluation kit (EV kit) is a fully assembled and tested PCB for eval
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8858EVKIT+ | EV Kit |
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                                                                                       |
-|---------------------------|-------|-----------------------------------------------------------------------------------------------------------------------------------|
-| C1-C4, C6, C7             |     6 | 22µF ±10%, 6.3V X5R ceramic capacitors (1206) AVX 12066D226K KEMET C1206C226K9 Taiyo Yuden JMK316BJ226KL or equivalent            |
-| C5, C8, C9, C10, C12, C13 |     6 | 10µF ±10%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106KE Taiyo Yuden JMK212BJ106KG-T TDK C2012X5R0J106K or equivalent |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4, C6, C7 | 6 | 22µF ±10%, 6.3V X5R ceramic capacitors (1206) AVX 12066D226K KEMET C1206C226K9 Taiyo Yuden JMK316BJ226KL or equivalent |
+| C5, C8, C9, C10, C12, C13 | 6 | 10µF ±10%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106KE Taiyo Yuden JMK212BJ106KG-T TDK C2012X5R0J106K or equivalent |
 
 True Shutdown is a trademark of Maxim Integrated Products, Inc.
 
@@ -42,58 +42,58 @@ Features
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                               |
-|---------------|-------|-----------------------------------------------------------------------------------------------------------|
-| C11, C14, C16 |     3 | 1µF ±10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J105K or equivalent                          |
-| C15           |     1 | 2.2µF ±10%, 25V X5R ceramic capacitor (0805) Taiyo Yuden TMK212BJ225K or equivalent                       |
-| C17           |     1 | 4.7µF ±10%, 16V X5R ceramic capacitor (0805) TDK C2012X5R1C475K Taiyo Yuden EMK212BJ475KG-T or equivalent |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C11, C14, C16 | 3 | 1µF ±10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J105K or equivalent |
+| C15 | 1 | 2.2µF ±10%, 25V X5R ceramic capacitor (0805) Taiyo Yuden TMK212BJ225K or equivalent |
+| C17 | 1 | 4.7µF ±10%, 16V X5R ceramic capacitor (0805) TDK C2012X5R1C475K Taiyo Yuden EMK212BJ475KG-T or equivalent |
 
 ## MAX8858 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C18           |     1 | 0.22µF ±10%, 16V X5R ceramic capacitor (0402) TDK C1005X5R1C224K or equivalent         |
-| C19           |     1 | 100pF ±10%, 50V C0G ceramic capacitor (0402) Taiyo Yuden UMK105CG101KV                 |
-| D1, D2        |     2 | 40V, 500mA Schottky diodes (SOD123) Central Semi CMHSH5-4                              |
-| JU1, JU4, JU6 |     0 | Not installed, jumpers                                                                 |
-| JU2, JU3, JU5 |     0 | Not installed, jumpers-short (PCB trace)                                               |
-| JU7-JU12      |     6 | 2-pin headers, 0.1in center Sullins PEC36SAAN Digi-Key S1012E-36-ND                    |
-| L1            |     1 | 2µH, 2.47A power inductor (6.3mm x 6.2mm x 2mm) TOKO A918CY-2R0M (D62LCB series)       |
-| L2            |     1 | 1µH, 2.30A power inductor (4.1mm x 4.1mm x 1.2mm) TOKO A1101AS-1R0N (DEA4012CK series) |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C18 | 1 | 0.22µF ±10%, 16V X5R ceramic capacitor (0402) TDK C1005X5R1C224K or equivalent |
+| C19 | 1 | 100pF ±10%, 50V C0G ceramic capacitor (0402) Taiyo Yuden UMK105CG101KV |
+| D1, D2 | 2 | 40V, 500mA Schottky diodes (SOD123) Central Semi CMHSH5-4 |
+| JU1, JU4, JU6 | 0 | Not installed, jumpers |
+| JU2, JU3, JU5 | 0 | Not installed, jumpers-short (PCB trace) |
+| JU7-JU12 | 6 | 2-pin headers, 0.1in center Sullins PEC36SAAN Digi-Key S1012E-36-ND |
+| L1 | 1 | 2µH, 2.47A power inductor (6.3mm x 6.2mm x 2mm) TOKO A918CY-2R0M (D62LCB series) |
+| L2 | 1 | 1µH, 2.30A power inductor (4.1mm x 4.1mm x 1.2mm) TOKO A1101AS-1R0N (DEA4012CK series) |
 
 ## Component List (continued)
 
 *EP = Exposed pad.
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                                            |
-|----------------------|-------|----------------------------------------------------------------------------------------|
-| L3, L4, L6           |     3 | 4.7µH, 0.95A power inductors (3.2mm x 3.0mm x 1.8mm) TOKO 1072AS-4R7M (DE2818C series) |
-| L5                   |     1 | 2.2µH, 1.35A power inductor (3.2mm x 3.0mm x 1.8mm) TOKO 1072AS-2R2M (DE2818C series)  |
-| R1                   |     1 | 402k Ω ±1% resistor (0402)                                                             |
-| R2, R6, R8, R10, R12 |     5 | 100k Ω ±1% resistors (0402)                                                            |
-| R3                   |     1 | 23.2k Ω ±1% resistor (0402)                                                            |
-| R4                   |     1 | 10.0k Ω ±1% resistor (0402)                                                            |
-| R5                   |     1 | 80.6k Ω ±1% resistor (0402)                                                            |
-| R7                   |     1 | 150k Ω ±1% resistor (0402)                                                             |
-| R9                   |     1 | 1.4M Ω ±5% resistor (0402)                                                             |
-| R11                  |     1 | 604k Ω ±1% resistor (0402)                                                             |
-| R13                  |     1 | 100 Ω ±1% resistor (0402)                                                              |
-| U1                   |     1 | Power-management IC (32 thin QFN-EP*) Maxim MAX8858ETJ+                                |
-| -                    |     1 | PCB: MAX8858 Evaluation Kit+                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L3, L4, L6 | 3 | 4.7µH, 0.95A power inductors (3.2mm x 3.0mm x 1.8mm) TOKO 1072AS-4R7M (DE2818C series) |
+| L5 | 1 | 2.2µH, 1.35A power inductor (3.2mm x 3.0mm x 1.8mm) TOKO 1072AS-2R2M (DE2818C series) |
+| R1 | 1 | 402k Ω ±1% resistor (0402) |
+| R2, R6, R8, R10, R12 | 5 | 100k Ω ±1% resistors (0402) |
+| R3 | 1 | 23.2k Ω ±1% resistor (0402) |
+| R4 | 1 | 10.0k Ω ±1% resistor (0402) |
+| R5 | 1 | 80.6k Ω ±1% resistor (0402) |
+| R7 | 1 | 150k Ω ±1% resistor (0402) |
+| R9 | 1 | 1.4M Ω ±5% resistor (0402) |
+| R11 | 1 | 604k Ω ±1% resistor (0402) |
+| R13 | 1 | 100 Ω ±1% resistor (0402) |
+| U1 | 1 | Power-management IC (32 thin QFN-EP*) Maxim MAX8858ETJ+ |
+| - | 1 | PCB: MAX8858 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corporation                        | 843-946-0238 | www.avxcorp.com             |
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
-| Digi-Key Corp.                         | 800-344-4539 | www.digikey.com             |
-| KEMET Corp.                            | 864-963-6300 | www.kemet.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Digi-Key Corp. | 800-344-4539 | www.digikey.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Sullins Electronics Corp.              | 760-744-0125 | www.sullinselectronics.com  |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| TOKO America, Inc.                     | 847-297-0070 | www.tokoam.com              |
+| Sullins Electronics Corp. | 760-744-0125 | www.sullinselectronics.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX8858 when contacting these component suppliers.
 
@@ -103,20 +103,20 @@ Note: Indicate that you are using the MAX8858 when contacting these component su
 
 Table 1. Jumper Settings (JU1-JU12)
 
-| JUMPER   | INPUT/OUTPUT   | SHUNT ON         | SHUNT OFF           |
-|----------|----------------|------------------|---------------------|
-| JU1      | PVSD source    | VSU connected    | VSU disconnected*   |
-| JU2      | PVSD source    | VBATT connected* | VBATT disconnected  |
-| JU3      | PVZ source     | VSU connected*   | VSU disconnected    |
-| JU4      | PVZ source     | VBATT connected  | VBATT disconnected* |
-| JU5      | PVINV source   | VBATT connected* | VBATT disconnected  |
-| JU6      | PVINV source   | VSU connected    | VSU disconnected*   |
-| JU7      | SD enable      | Enabled*         | Disabled            |
-| JU8      | SDZ enable     | Enabled*         | Disabled            |
-| JU9      | CCDINV enable  | Enabled*         | Disabled            |
-| JU10     | CCDBST enable  | Enabled*         | Disabled            |
-| JU11     | SU enable      | Enabled*         | Disabled            |
-| JU12     | MAIN enable    | Enabled*         | Disabled            |
+| JUMPER | INPUT/OUTPUT | SHUNT ON | SHUNT OFF |
+| - | - | - | - |
+| JU1 | PVSD source | VSU connected | VSU disconnected* |
+| JU2 | PVSD source | VBATT connected* | VBATT disconnected |
+| JU3 | PVZ source | VSU connected* | VSU disconnected |
+| JU4 | PVZ source | VBATT connected | VBATT disconnected* |
+| JU5 | PVINV source | VBATT connected* | VBATT disconnected |
+| JU6 | PVINV source | VSU connected | VSU disconnected* |
+| JU7 | SD enable | Enabled* | Disabled |
+| JU8 | SDZ enable | Enabled* | Disabled |
+| JU9 | CCDINV enable | Enabled* | Disabled |
+| JU10 | CCDBST enable | Enabled* | Disabled |
+| JU11 | SU enable | Enabled* | Disabled |
+| JU12 | MAIN enable | Enabled* | Disabled |
 
 ## Quick Start
 
@@ -147,14 +147,14 @@ The MAX8858 EV kit is a fully assembled and tested surface-mount board. Follow t
 
 ## Table 2. Default MAX8858 EV Kit Output Voltages and Typical Output Currents
 
-| OUTPUT   |   VOLTAGE (V) |   CURRENT (mA) |
-|----------|---------------|----------------|
-| VSU      |             5 |            500 |
-| VMAIN    |           3.3 |            300 |
-| VSDZ     |           2.5 |            200 |
-| VSD      |           1.8 |            250 |
-| VCCDBST  |            15 |             30 |
-| VCCDINV  |          -7.5 |             80 |
+| OUTPUT | VOLTAGE (V) | CURRENT (mA) |
+| - | - | - |
+| VSU | 5 | 500 |
+| VMAIN | 3.3 | 300 |
+| VSDZ | 2.5 | 200 |
+| VSD | 1.8 | 250 |
+| VCCDBST | 15 | 30 |
+| VCCDINV | -7.5 | 80 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

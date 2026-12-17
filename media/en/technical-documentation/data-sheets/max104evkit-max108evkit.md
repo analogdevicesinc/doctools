@@ -11,14 +11,14 @@ Connectors for the power supplies (VCCA/VCCI, VCCD, VCCO, VEE), SMA connectors f
 
 The EV kits come with a MAX104/MAX106/MAX108 installed on the board with a heatsink attached for operation over the full commercial temperature range.
 
-| DESIGNATION                                                               |   QTY | DESCRIPTION                                                         |
-|---------------------------------------------------------------------------|-------|---------------------------------------------------------------------|
-| C1, C13, C20, C31, C40, C46, C48                                          |     7 | 10µF ±10%, 16V tantalum caps AVX TAJD106D016                        |
-| C2, C7-C12, C14, C17, C18, C19, C21, C26-C30, C32, C41, C47, C49, C51-C59 |    30 | 0.01µF ±10% ceramic capacitors (0603)                               |
-| C3-C6, C15, C16, C22-C25, C33-C37, C42-C45, C50                           |    20 | 47pF ±10% ceramic capacitors (0402)                                 |
-| D1                                                                        |     1 | 1N5819 Schottky diode                                               |
-| R2                                                                        |     1 | 10k Ω potentiometer                                                 |
-| R3, R4                                                                    |     2 | Not populated; see text for descrip- tion of reset input operation. |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C13, C20, C31, C40, C46, C48 | 7 | 10µF ±10%, 16V tantalum caps AVX TAJD106D016 |
+| C2, C7-C12, C14, C17, C18, C19, C21, C26-C30, C32, C41, C47, C49, C51-C59 | 30 | 0.01µF ±10% ceramic capacitors (0603) |
+| C3-C6, C15, C16, C22-C25, C33-C37, C42-C45, C50 | 20 | 47pF ±10% ceramic capacitors (0402) |
+| D1 | 1 | 1N5819 Schottky diode |
+| R2 | 1 | 10k Ω potentiometer |
+| R3, R4 | 2 | Not populated; see text for descrip- tion of reset input operation. |
 
 GETek is trademark of GE Electromaterials.
 
@@ -37,22 +37,22 @@ Features
 
 ## Ordering Information
 
-| PART          | TEMP. RANGE   | PIN- PACKAGE   | SAMPLING RATE   |
-|---------------|---------------|----------------|-----------------|
-| MAX104 EVKIT  | 0°C to +70°C  | 192 ESBGA      | 1Gsps           |
-| MAX106 EVKIT  | 0°C to +70°C  | 192 ESBGA      | 600Msps         |
-| MAX108 EVKIT* | 0°C to +70°C  | 192 ESBGA      | 1.5Gsps         |
+| PART | TEMP. RANGE | PIN- PACKAGE | SAMPLING RATE |
+| - | - | - | - |
+| MAX104 EVKIT | 0°C to +70°C | 192 ESBGA | 1Gsps |
+| MAX106 EVKIT | 0°C to +70°C | 192 ESBGA | 600Msps |
+| MAX108 EVKIT* | 0°C to +70°C | 192 ESBGA | 1.5Gsps |
 
 ## Component List
 
-| DESIGNATION                                                                                                             |   QTY | DESCRIPTION                   |
-|-------------------------------------------------------------------------------------------------------------------------|-------|-------------------------------|
-| R5-R38, R44-R47                                                                                                         |    38 | 49.9 Ω ±1% resistors (0603)   |
-| R51, R53                                                                                                                |     2 | 243 Ω ±1% resistors (0603)    |
-| R52, R54                                                                                                                |     2 | 158 Ω ±1% resistors (0603)    |
-| J1-J10                                                                                                                  |    10 | SMA connectors (edge mounted) |
-| JU3, JU6-JU9                                                                                                            |     5 | 3-pin headers                 |
-| JU2, JU4, JU5, JUA0- to JUA7-, JUA0+ to JUA7+, JUP0- to JUP7-, JUP0+ to JUP7+, JUOR+, JUOR-, JUDR-, JUDR+, JURO-, JURO+ |    41 | 2-pin headers                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R5-R38, R44-R47 | 38 | 49.9 Ω ±1% resistors (0603) |
+| R51, R53 | 2 | 243 Ω ±1% resistors (0603) |
+| R52, R54 | 2 | 158 Ω ±1% resistors (0603) |
+| J1-J10 | 10 | SMA connectors (edge mounted) |
+| JU3, JU6-JU9 | 5 | 3-pin headers |
+| JU2, JU4, JU5, JUA0- to JUA7-, JUA0+ to JUA7+, JUP0- to JUP7-, JUP0+ to JUP7+, JUOR+, JUOR-, JUDR-, JUDR+, JURO-, JURO+ | 41 | 2-pin headers |
 
 1
 
@@ -62,16 +62,16 @@ For free samples &amp; the latest literature: http://www.maxim-ic.com, or phone 
 
 ## Component List (continued)
 
-| DESIGNATION                                                                 |   QTY | DESCRIPTION                                                    |
-|-----------------------------------------------------------------------------|-------|----------------------------------------------------------------|
-| None                                                                        |     4 | Protective feet                                                |
-| V CC O, V CC D, GNDD, PECLV TT , GNDA, V CC A, V CC I, GNDI, V EE , ECLV TT |    24 | Test points                                                    |
-| None                                                                        |     7 | Shunts                                                         |
-| None                                                                        |     1 | Heatsink International Electronic Research Corp. BDN09-3CB/A01 |
-| U1                                                                          |     1 | MAX104CHC, MAX106CHC, or MAX108CHC (192-contact ESBGA™)        |
-| U3, U4                                                                      |     2 | LM2991S, low-dropout adjustable linear regulator               |
-| None                                                                        |     1 | MAX104EVKIT circuit board                                      |
-| None                                                                        |     1 | MAX104, MAX106, or MAX108 data sheet                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| None | 4 | Protective feet |
+| V CC O, V CC D, GNDD, PECLV TT , GNDA, V CC A, V CC I, GNDI, V EE , ECLV TT | 24 | Test points |
+| None | 7 | Shunts |
+| None | 1 | Heatsink International Electronic Research Corp. BDN09-3CB/A01 |
+| U1 | 1 | MAX104CHC, MAX106CHC, or MAX108CHC (192-contact ESBGA™) |
+| U3, U4 | 2 | LM2991S, low-dropout adjustable linear regulator |
+| None | 1 | MAX104EVKIT circuit board |
+| None | 1 | MAX104, MAX106, or MAX108 data sheet |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
 
@@ -138,13 +138,13 @@ The analog inputs to the ADC on the EV board are provided by two side-launch SMA
 
 Table 1. Input Setup and Output Code Results for Single-Ended Analog Inputs
 
-| VIN+          | VIN-   |   OVERRANGE BIT | OUTPUT CODE               |
-|---------------|--------|-----------------|---------------------------|
-| +250mV        | 0V     |               1 | 11111111 (full scale)     |
-| +250mV - 1LSB | 0V     |               0 | 11111111                  |
-| 0V            | 0V     |               0 | 01111111 toggles 10000000 |
-| -250mV + 1LSB | 0V     |               0 | 00000001                  |
-| -250mV        | 0V     |               0 | 00000000 (zero scale)     |
+| VIN+ | VIN- | OVERRANGE BIT | OUTPUT CODE |
+| - | - | - | - |
+| +250mV | 0V | 1 | 11111111 (full scale) |
+| +250mV - 1LSB | 0V | 0 | 11111111 |
+| 0V | 0V | 0 | 01111111 toggles 10000000 |
+| -250mV + 1LSB | 0V | 0 | 00000001 |
+| -250mV | 0V | 0 | 00000000 (zero scale) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -152,13 +152,13 @@ Table 1. Input Setup and Output Code Results for Single-Ended Analog Inputs
 
 Table 2. Input Setup and Output Code Results for Differential Analog Inputs
 
-| VIN+            | VIN-            |   OVERRANGE BIT | OUTPUT CODE               |
-|-----------------|-----------------|-----------------|---------------------------|
-| +125mV          | -125mV          |               1 | 11111111 (full scale)     |
-| +125mV - 0.5LSB | -125mV + 0.5LSB |               0 | 11111111                  |
-| 0V              | 0V              |               0 | 01111111 toggles 10000000 |
-| -125mV + 0.5LSB | +125mV - 0.5LSB |               0 | 00000001                  |
-| -125mV          | +125mV          |               0 | 00000000 (zero scale)     |
+| VIN+ | VIN- | OVERRANGE BIT | OUTPUT CODE |
+| - | - | - | - |
+| +125mV | -125mV | 1 | 11111111 (full scale) |
+| +125mV - 0.5LSB | -125mV + 0.5LSB | 0 | 11111111 |
+| 0V | 0V | 0 | 01111111 toggles 10000000 |
+| -125mV + 0.5LSB | +125mV - 0.5LSB | 0 | 00000001 |
+| -125mV | +125mV | 0 | 00000000 (zero scale) |
 
 ## Internal Reference
 
@@ -196,14 +196,14 @@ It  is  also  possible  to  use  the  DREADY-  output  for  the acquisition cloc
 
 Table 3. PECL Outputs and Functions
 
-| PECL OUTPUT SIGNALS    | EV KIT JUMPER LOCATION         | FUNCTION                                                                                                                      |
-|------------------------|--------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
-| P0+ to P7+, P0- to P7- | JUP0+ to JUP7+, JUP0- to JUP7- | Primary Port Differential Outputs from LSB to MSB. A '+' indicates the true value; a '-' denotes the complementary outputs.   |
+| PECL OUTPUT SIGNALS | EV KIT JUMPER LOCATION | FUNCTION |
+| - | - | - |
+| P0+ to P7+, P0- to P7- | JUP0+ to JUP7+, JUP0- to JUP7- | Primary Port Differential Outputs from LSB to MSB. A '+' indicates the true value; a '-' denotes the complementary outputs. |
 | A0+ to A7+, A0- to A7- | JUA0+ to JUA7+, JUA0- to JUA7- | Auxiliary Port Differential Outputs from LSB to MSB. A '+' indicates the true value; a '-' denotes the complementary outputs. |
-| OR+, OR-               | JUOR+, JUOR-                   | Overrange's True and Complementary Outputs.                                                                                   |
-| DREADY+, DREADY-       | JUDR+, JUDR-                   | Data-Ready PECL Output Latch Clock. Output data changes on the rising edge of DREADY+.                                        |
-| RSTIN+, RSTIN-         | J5, J6 (SMA connectors)        | Demux Reset Input Signals. Resets the internal demux when asserted.                                                           |
-| RSTOUT+, RSTOUT-       | JURO+, JURO-                   | Reset Outputs-for resetting additional external demux devices.                                                                |
+| OR+, OR- | JUOR+, JUOR- | Overrange's True and Complementary Outputs. |
+| DREADY+, DREADY- | JUDR+, JUDR- | Data-Ready PECL Output Latch Clock. Output data changes on the rising edge of DREADY+. |
+| RSTIN+, RSTIN- | J5, J6 (SMA connectors) | Demux Reset Input Signals. Resets the internal demux when asserted. |
+| RSTOUT+, RSTOUT- | JURO+, JURO- | Reset Outputs-for resetting additional external demux devices. |
 
 ## Demultiplexer Settings
 
@@ -213,35 +213,35 @@ This mode reduces the output data rate to one-half the sample clock rate. The de
 
 ## NOTE: Each EV kit is shipped with jumpers JU7, JU8, and JU9 installed in the ON position and JU6 set to 2.
 
-| DEMUXEN (JU7)   | •   | •   |
-|-----------------|-----|-----|
-| OFF             |     | ON  |
-| AUXEN2 (JU8)    |     |     |
-|                 | •   | •   |
-| OFF             |     | ON  |
-| AUXEN1 (JU9)    |     |     |
-|                 | •   | •   |
-| OFF             |     | ON  |
-| DIVSELECT (JU6) |     |     |
-| •               | •   |     |
-| 2               |     | 4   |
+| DEMUXEN (JU7) | • | • |
+| - | - | - |
+| OFF |  | ON |
+| AUXEN2 (JU8) |  |  |
+|  | • | • |
+| OFF |  | ON |
+| AUXEN1 (JU9) |  |  |
+|  | • | • |
+| OFF |  | ON |
+| DIVSELECT (JU6) |  |  |
+| • | • |  |
+| 2 |  | 4 |
 
 ## Non-Demultiplexed DIV1 Mode
 
 It is also possible to operate the ADC in a non-demultiplexed mode. In this mode, the internal demultiplexer is disabled and the sampled data is presented to the primary output port only. To consume less power, the auxiliary  port  can  be  shut  down by two separate inputs (AUXEN1 and AUXEN2). To enter this mode, place jumpers JU7 (DEMUXEN), JU8 (AUXEN2), and JU9 (AUXEN1) in the OFF position. The position of the DIVSELECT (JU6) jumper is a don't care. To save additional power, remove all the 50 Ω pull-down resistors (R5-R20) on the auxiliary output port. It is not necessary to remove the resistors; however, both the true and complementary PECL outputs will pull up to the VOH level.
 
-| DEMUXEN (JU7) •                | •   |    |
-|--------------------------------|-----|----|
-| OFF                            |     | ON |
-| AUXEN2 (JU8)                   |     |    |
-| •                              | •   |    |
-| OFF                            |     | ON |
-| AUXEN1 (JU9)                   |     |    |
-| •                              | •   |    |
-| OFF                            |     | ON |
-| DIVSELECT (JU6)                |     |    |
-| X                              | X   | X  |
-| 2 X = Leave open or don't care |     | 4  |
+| DEMUXEN (JU7) • | • |  |
+| - | - | - |
+| OFF |  | ON |
+| AUXEN2 (JU8) |  |  |
+| • | • |  |
+| OFF |  | ON |
+| AUXEN1 (JU9) |  |  |
+| • | • |  |
+| OFF |  | ON |
+| DIVSELECT (JU6) |  |  |
+| X | X | X |
+| 2 X = Leave open or don't care |  | 4 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -253,17 +253,17 @@ It is also possible to operate the ADC in a non-demultiplexed mode. In this mode
 
 In this special decimated, demultiplexed output mode, the ADC discards every other input sample and outputs data at one-quarter the input sampling rate. This mode is  useful  for  system  debugging at the resulting slower output data rates, and may be required to capture data successfully when testing the MAX108. To activate the EV board's DIV4 mode, jumpers JU7 (DEMUXEN), JU8 (AUXEN2), and JU9 (AUXEN1) have to be in the ON position, and DIVSEL has to be in position 4. Since every other sample at the input is discarded, the converter's effective sample rate will be fSAMPLE/2.
 
-| DEMUXEN   | •   | •   |
-|-----------|-----|-----|
-| OFF       |     | ON  |
-| AUXEN2    |     |     |
-|           | •   | •   |
-| OFF       |     | ON  |
-| AUXEN1    |     |     |
-|           | •   | •   |
-| OFF       |     | ON  |
-| DIVSELECT |     |     |
-|           | •   | •   |
+| DEMUXEN | • | • |
+| - | - | - |
+| OFF |  | ON |
+| AUXEN2 |  |  |
+|  | • | • |
+| OFF |  | ON |
+| AUXEN1 |  |  |
+|  | • | • |
+| OFF |  | ON |
+| DIVSELECT |  |  |
+|  | • | • |
 
 ## Overrange Operation
 
@@ -279,11 +279,11 @@ A detailed description of the reset circuitry and its operation is located in ea
 
 X = Don't care
 
-| DEMUXEN   | DIVSELECT   | DEMUX MODE   | OVERRANGE BIT OUTPUT MODE                     |
-|-----------|-------------|--------------|-----------------------------------------------|
-| OFF       | X           | DIV1         | Only primary port active (auxiliary port off) |
-| ON        | 2           | DIV2         | Primary OR auxiliary port                     |
-| ON        | 4           | DIV4         | Primary OR auxiliary port                     |
+| DEMUXEN | DIVSELECT | DEMUX MODE | OVERRANGE BIT OUTPUT MODE |
+| - | - | - | - |
+| OFF | X | DIV1 | Only primary port active (auxiliary port off) |
+| ON | 2 | DIV2 | Primary OR auxiliary port |
+| ON | 4 | DIV4 | Primary OR auxiliary port |
 
 The signals associated with the demultiplexer reset operation and the control of this section are listed in Table 5. Consult the data sheet for a more detailed description of the demultiplexer reset function, including timing diagrams.
 
@@ -301,21 +301,21 @@ NOTE: Do not install the 50 Ω RSTIN termination resistors R3 and R4 unless the
 
 Table 5. Demultiplexer Operation and Reset Control Signals
 
-| SIGNAL NAME      | EV KIT JUMPER LOCATION   | FUNCTION                                                                   |
-|------------------|--------------------------|----------------------------------------------------------------------------|
-| CLK+, CLK-       | J3, J4                   | Master ADC Timing Signal. The ADC samples on the rising edge of CLK+.      |
-| DREADY+, DREADY- | JUDR+, JUDR-             | Data-Ready PECL Output. Output data changes on the rising edge of DREADY+. |
-| RSTIN+, RSTIN-   | J5, J6                   | Demux Reset Input Signal. Resets the internal demux when asserted.         |
-| RSTOUT+, RSTOUT- | JURO+, JURO-             | Reset Output-for resetting additional external demux devices.              |
+| SIGNAL NAME | EV KIT JUMPER LOCATION | FUNCTION |
+| - | - | - |
+| CLK+, CLK- | J3, J4 | Master ADC Timing Signal. The ADC samples on the rising edge of CLK+. |
+| DREADY+, DREADY- | JUDR+, JUDR- | Data-Ready PECL Output. Output data changes on the rising edge of DREADY+. |
+| RSTIN+, RSTIN- | J5, J6 | Demux Reset Input Signal. Resets the internal demux when asserted. |
+| RSTOUT+, RSTOUT- | JURO+, JURO- | Reset Output-for resetting additional external demux devices. |
 
 Table 6. Power-Supply and Ground Requirements and Location
 
-| POWER SUPPLY          | EV KIT JUMPER LOCATION   | GROUND REFERENCE   | EV KIT JUMPER LOCATION   |
-|-----------------------|--------------------------|--------------------|--------------------------|
-| V EE = -5V            | J17                      | GNDI               | J16                      |
-| V CC A = V CC I = +5V | J13, J15                 | GNDA/GNDI          | J14, J16                 |
-| V CCD = +5V           | J11                      | GNDD               | J12                      |
-| V CCO = +3.0V to +5V  | J18                      | GNDD               | J12                      |
+| POWER SUPPLY | EV KIT JUMPER LOCATION | GROUND REFERENCE | EV KIT JUMPER LOCATION |
+| - | - | - | - |
+| V EE = -5V | J17 | GNDI | J16 |
+| V CC A = V CC I = +5V | J13, J15 | GNDA/GNDI | J14, J16 |
+| V CCD = +5V | J11 | GNDD | J12 |
+| V CCO = +3.0V to +5V | J18 | GNDD | J12 |
 
 ## Reset Outputs
 
@@ -349,12 +349,12 @@ Each EV kit is a four-layer board design, optimized for high-speed signals. The 
 
 ## Table 7. EV Kit PCB Layers
 
-| LAYER                  | DESCRIPTION                                                                                                         |
-|------------------------|---------------------------------------------------------------------------------------------------------------------|
-| Layer I, top layer     | Components, jumpers, connectors, test pads, V CC O, GNDD, GNDI, analog 50 Ω microstrip lines, de-embedding fixtures |
-| Layer II, ground plane | Ground for analog 50 Ω microstrips, GNDA, GNDD, GNDI, V CCD                                                         |
-| Layer III, power plane | V EE , PECLV TT (V CCO - 2V), GNDD                                                                                  |
-| Layer IV, bottom layer | V CC A, V CC O, GNDI, digital 50 Ω microstrip lines, 50 Ω termination resistors                                     |
+| LAYER | DESCRIPTION |
+| - | - |
+| Layer I, top layer | Components, jumpers, connectors, test pads, V CC O, GNDD, GNDI, analog 50 Ω microstrip lines, de-embedding fixtures |
+| Layer II, ground plane | Ground for analog 50 Ω microstrips, GNDA, GNDD, GNDI, V CCD |
+| Layer III, power plane | V EE , PECLV TT (V CCO - 2V), GNDD |
+| Layer IV, bottom layer | V CC A, V CC O, GNDI, digital 50 Ω microstrip lines, 50 Ω termination resistors |
 
 transmission lines. The line width for 50 Ω microstrip is 18 mils with a ground plane height of 10 mils, which is a standard GETek core thickness. Figure 3 shows a cross-section of the EV kit layer profile.
 

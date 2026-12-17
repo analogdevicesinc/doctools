@@ -21,11 +21,11 @@ The stand-alone MAX194 Evaluation Kit (MAX194 EVKIT-DIP) is an assembled and tes
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART            | TEMP. RANGE   | BOARD TYPE   |
-|-----------------|---------------|--------------|
-| MAX194EVC16-DIP | 0°C to +70°C  | Through-Hole |
-| MAX194EVKIT-DIP | 0°C to +70°C  | Through-Hole |
-| 68HC16MODULE    | 0°C to +70°C  | Through-Hole |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX194EVC16-DIP | 0°C to +70°C | Through-Hole |
+| MAX194EVKIT-DIP | 0°C to +70°C | Through-Hole |
+| 68HC16MODULE | 0°C to +70°C | Through-Hole |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_EV System
 
@@ -39,10 +39,10 @@ The stand-alone MAX194 Evaluation Kit (MAX194 EVKIT-DIP) is an assembled and tes
 
 ## \_\_\_\_\_\_\_\_EV System Component List
 
-|   QUANTITY | DESCRIPTION                             |
-|------------|-----------------------------------------|
-|          1 | MAX194 Evaluation Kit (MAX194EVKIT-DIP) |
-|          1 | 68HC16 C Module (68HC16MODULE)          |
+| QUANTITY | DESCRIPTION |
+| - | - |
+| 1 | MAX194 Evaluation Kit (MAX194EVKIT-DIP) |
+| 1 | 68HC16 C Module (68HC16MODULE) |
 
 ## \_\_\_MAX194 EV System Quick Start
 
@@ -56,14 +56,14 @@ This section applies only to the use of the MAX194 EV kit with the 68HC16 module
 
 ## Table 1.  Jumper Configuration when Used with 68HC16 Module
 
-| JUMPER   | STATE   | FUNCTION                                                                                                                         |
-|----------|---------|----------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | Closed  | Ground the SCLK pin                                                                                                              |
-| JU3      | QSPI    | Conversion clock comes from QSPI clock                                                                                           |
-| JU4      | QSPI    | Chip-select is driven by QSPI PCS0                                                                                               |
-| JU5      | QSPI    | Conversion start is driven by QSPI PCS0                                                                                          |
-| JU6      | Open    | Open = Normal Operation. Closed = Reset; do not close this jumper when using the µC module, because the µC drives the reset pin. |
-| JU7      | AUTO    | 68HC16 module selects bipolar/ unipolar/shutdown modes                                                                           |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| JU1 | Closed | Ground the SCLK pin |
+| JU3 | QSPI | Conversion clock comes from QSPI clock |
+| JU4 | QSPI | Chip-select is driven by QSPI PCS0 |
+| JU5 | QSPI | Conversion start is driven by QSPI PCS0 |
+| JU6 | Open | Open = Normal Operation. Closed = Reset; do not close this jumper when using the µC module, because the µC drives the reset pin. |
+| JU7 | AUTO | 68HC16 module selects bipolar/ unipolar/shutdown modes |
 
 - available serial port uses a 25-pin connector, use a standard 25-pin to 9-pin adapter.
 - 6) To start up the MAX194 software on the IBM PC, set the current directory to match the directory where the Maxim software is stored, and then type the program name 'MAX194'.
@@ -77,20 +77,20 @@ To evaluate the MAX195, replace U1 with the MAX195.
 
 ## Table 2.  List of Commands Available in KIT194.S19
 
-| COMMAND   | FUNCTION                                                                                                                      |
-|-----------|-------------------------------------------------------------------------------------------------------------------------------|
-| ?         | List available commands.                                                                                                      |
-| R         | Read the MAX194.                                                                                                              |
-| -         | Perform continuous conversions.                                                                                               |
-| O         | Oscilloscope demonstration-observe system timing relationships by operating the MAX194 at full speed without processing data. |
-| !         | Reset the MAX194.                                                                                                             |
-| B         | Select bipolar mode.                                                                                                          |
-| U         | Select unipolar mode.                                                                                                         |
-| H         | Select hexadecimal output.                                                                                                    |
-| D         | Select decimal output.                                                                                                        |
-| L         | Toggle low-power mode on/off.                                                                                                 |
-| T         | Set power-up delay and sleep time.                                                                                            |
-| S         | Collect a fixed number of samples.                                                                                            |
+| COMMAND | FUNCTION |
+| - | - |
+| ? | List available commands. |
+| R | Read the MAX194. |
+| - | Perform continuous conversions. |
+| O | Oscilloscope demonstration-observe system timing relationships by operating the MAX194 at full speed without processing data. |
+| ! | Reset the MAX194. |
+| B | Select bipolar mode. |
+| U | Select unipolar mode. |
+| H | Select hexadecimal output. |
+| D | Select decimal output. |
+| L | Toggle low-power mode on/off. |
+| T | Set power-up delay and sleep time. |
+| S | Collect a fixed number of samples. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -100,35 +100,35 @@ To evaluate the MAX195, replace U1 with the MAX195.
 
 ## Stand-Alone EV Kit \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION                            |   QTY | DESCRIPTION                                      |
-|----------------------------------------|-------|--------------------------------------------------|
-| C1, C2, C4, C5, C19, C20, C23-C26, C29 |    11 | 0.1µF ceramic capacitors                         |
-| C3                                     |     1 | 1µF ceramic capacitor                            |
-| C6, C7                                 |     2 | 15µF, 20V low-ESR capacitors Sanyo OS-CON 20SA14 |
-| C8-C11, C13-C16, C21                   |     9 | 10µF, 25V tantalum capaci- tors                  |
-| C12, C18, C27                          |     3 | 100µF, 25V electrolytic capacitors               |
-| C17, C171                              |     2 | 0.01µF ceramic capacitors                        |
-| C22                                    |     1 | 47µF low-ESR capacitor Sanyo OS-CON 6SA47M       |
-| D1, D2                                 |     2 | 1N5819 Schottky diodes                           |
-| J1                                     |     1 | 2x20 female data connector                       |
-| J2                                     |     1 | 10-pin header                                    |
-| JU1, JU6                               |     2 | 2-pin headers                                    |
-| JU3, JU7                               |     2 | 3-way headers                                    |
-| JU4, JU5                               |     2 | 3-pin headers                                    |
-| R1, R2                                 |     2 | 10 Ω , 5% resistors                              |
-| R3, R8                                 |     2 | 680 Ω , 5% resistors                             |
-| R4, R41                                |     2 | 22 Ω , 5% resistors                              |
-| R5, R51                                |     2 | 47k Ω , 5% resistors                             |
-| R6, R10, R11, R13, R61                 |     5 | 1k Ω , 5% resistors                              |
-| R7                                     |     1 | 10k Ω , 5% resistor                              |
-| R9                                     |     1 | 10M Ω , 5% resistor                              |
-| U1                                     |     1 | Maxim MAX194                                     |
-| U2                                     |     1 | Maxim MAX874                                     |
-| U3                                     |     1 | 79L05 negative linear regulator                  |
-| U4                                     |     1 | Optional crystal oscillator                      |
-| U5, U8                                 |     2 | Maxim MAX400                                     |
-| U6                                     |     1 | 78L05 positive linear regulator                  |
-| U7                                     |     1 | ICL7662 inverter                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C4, C5, C19, C20, C23-C26, C29 | 11 | 0.1µF ceramic capacitors |
+| C3 | 1 | 1µF ceramic capacitor |
+| C6, C7 | 2 | 15µF, 20V low-ESR capacitors Sanyo OS-CON 20SA14 |
+| C8-C11, C13-C16, C21 | 9 | 10µF, 25V tantalum capaci- tors |
+| C12, C18, C27 | 3 | 100µF, 25V electrolytic capacitors |
+| C17, C171 | 2 | 0.01µF ceramic capacitors |
+| C22 | 1 | 47µF low-ESR capacitor Sanyo OS-CON 6SA47M |
+| D1, D2 | 2 | 1N5819 Schottky diodes |
+| J1 | 1 | 2x20 female data connector |
+| J2 | 1 | 10-pin header |
+| JU1, JU6 | 2 | 2-pin headers |
+| JU3, JU7 | 2 | 3-way headers |
+| JU4, JU5 | 2 | 3-pin headers |
+| R1, R2 | 2 | 10 Ω , 5% resistors |
+| R3, R8 | 2 | 680 Ω , 5% resistors |
+| R4, R41 | 2 | 22 Ω , 5% resistors |
+| R5, R51 | 2 | 47k Ω , 5% resistors |
+| R6, R10, R11, R13, R61 | 5 | 1k Ω , 5% resistors |
+| R7 | 1 | 10k Ω , 5% resistor |
+| R9 | 1 | 10M Ω , 5% resistor |
+| U1 | 1 | Maxim MAX194 |
+| U2 | 1 | Maxim MAX874 |
+| U3 | 1 | 79L05 negative linear regulator |
+| U4 | 1 | Optional crystal oscillator |
+| U5, U8 | 2 | Maxim MAX400 |
+| U6 | 1 | 78L05 positive linear regulator |
+| U7 | 1 | ICL7662 inverter |
 
 <!-- image -->
 
@@ -144,14 +144,14 @@ This section applies only to the use of the MAX194 EV kit by itself, without the
 
 ## Table 3.  Jumper Configuration for StandAlone MAX194 EV Kit
 
-| JUMPER   | STATE   | FUNCTION                                              |
-|----------|---------|-------------------------------------------------------|
-| JU1      | Closed  | Ground the SCLK pin                                   |
-| JU3      | OSC     | Conversion clock comes from crystal oscillator module |
-| JU4      | GND     | Tie CS to GND, enabling data output on DOUT           |
-| JU5      | CONT    | Tie CONV to EOC , continuous-conver- sion mode        |
-| JU6      | Open    | Open = Normal Operation Closed = Reset                |
-| JU7      | UNI     | Select unipolar mode                                  |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| JU1 | Closed | Ground the SCLK pin |
+| JU3 | OSC | Conversion clock comes from crystal oscillator module |
+| JU4 | GND | Tie CS to GND, enabling data output on DOUT |
+| JU5 | CONT | Tie CONV to EOC , continuous-conver- sion mode |
+| JU6 | Open | Open = Normal Operation Closed = Reset |
+| JU7 | UNI | Select unipolar mode |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -177,19 +177,19 @@ The MAX194.EXE program can store the text of a terminal session in a log file. T
 
 ## Table 4.  Commands Available in MAX194.EXE Terminal Program
 
-| KEY   | COMMAND                               |
-|-------|---------------------------------------|
+| KEY | COMMAND |
+| - | - |
 | ALT+L | Load and run resident code on 68HC16. |
-| ALT+X | Exit to DOS.                          |
-| ALT+P | Change port (COM1, COM2).             |
-| ALT+R | Send RESET command to 68HC16.         |
-| ALT+O | Open a log file.                      |
-| ALT+C | Close the log file.                   |
-| ALT+B | Display baud rate menu.               |
-| ALT+1 | 1200 baud                             |
-| ALT+4 | 4800 baud                             |
-| ALT+9 | 9600 baud                             |
-| ALT+2 | 19200 baud                            |
+| ALT+X | Exit to DOS. |
+| ALT+P | Change port (COM1, COM2). |
+| ALT+R | Send RESET command to 68HC16. |
+| ALT+O | Open a log file. |
+| ALT+C | Close the log file. |
+| ALT+B | Display baud rate menu. |
+| ALT+1 | 1200 baud |
+| ALT+4 | 4800 baud |
+| ALT+9 | 9600 baud |
+| ALT+2 | 19200 baud |
 
 name already exists, the old file will be erased. To close the file, press ALT+C. The log file will contain the complete text of the terminal session from the time the file is opened until it is closed.
 
@@ -203,17 +203,17 @@ The 68HC16 module uses its Queued Serial Peripheral Interface  (QSPI)  in  maste
 - 4) Wait until QSPI transfer is complete. The CPU may perform other tasks while waiting.
 - 5) Extract the significant bits from QSPI RAM. Bits B13-B06 are located in QSPI receive RAM entry RR0 bits 7-0, and bits B05-B00 are located in entry RR1 bits 9-4. RR1 bits 3-2 are the sub-LSB bits of the MAX194 (see Table 5).
 
-| PARAMETER   | VALUE   | EXPLANATION                                                                                |
-|-------------|---------|--------------------------------------------------------------------------------------------|
-| SPBR        | 5       | 1.68MHz serial clock                                                                       |
-| CPOL        | 0       | Serial clock is low when idle                                                              |
-| CPHA        | 1       | CPOL ≠ CPHA, data valid on falling clock edge                                              |
-| BITS        | $0A     | Ten bits per QSPI transfer. Use two consecutive QSPI transfers to read the MAX194.         |
-| DSCKL       | 2       | Delay 119ns between CS and first clock in the first QSPI transfer to satisfy MAX194 t DA . |
-| COMD.0      | $D0     | Control RAM for first QSPI trans- fer: CONT = 1, BITSE = 1, DTL = 0, DSCK = 1, PSC0 = 0    |
-| COMD.1      | $40     | Control RAM for second QSPI transfer: CONT = 0, BITSE = 1, DTL = 0, DSCK = 0, PSC0 = 0     |
-| NEWQP       | 0       | Index of first queue entry to execute                                                      |
-| ENDQP       | 1       | Index of last valid queue entry                                                            |
+| PARAMETER | VALUE | EXPLANATION |
+| - | - | - |
+| SPBR | 5 | 1.68MHz serial clock |
+| CPOL | 0 | Serial clock is low when idle |
+| CPHA | 1 | CPOL ≠ CPHA, data valid on falling clock edge |
+| BITS | $0A | Ten bits per QSPI transfer. Use two consecutive QSPI transfers to read the MAX194. |
+| DSCKL | 2 | Delay 119ns between CS and first clock in the first QSPI transfer to satisfy MAX194 t DA . |
+| COMD.0 | $D0 | Control RAM for first QSPI trans- fer: CONT = 1, BITSE = 1, DTL = 0, DSCK = 1, PSC0 = 0 |
+| COMD.1 | $40 | Control RAM for second QSPI transfer: CONT = 0, BITSE = 1, DTL = 0, DSCK = 0, PSC0 = 0 |
+| NEWQP | 0 | Index of first queue entry to execute |
+| ENDQP | 1 | Index of last valid queue entry |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -265,10 +265,10 @@ For best accuracy, a typical application circuit should allow time for the power
 
 ## Table 5.  QSPI Receive Format for MAX194
 
-| ADDR   | 15   | 14   | 13   | 12   | 11   | 10   | 9   | 8   | 7   | 6   | 5   | 4   | 3   | 2   | 1   | 0   |
-|--------|------|------|------|------|------|------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-| RR0    | x    | x    | x    | x    | x    | x    | x   | x   | B13 | B12 | B11 | B10 | B9  | B8  | B7  | B6  |
-| RR1    | x    | x    | x    | x    | x    | x    | B5  | B4  | B3  | B2  | B1  | B0  | sub | sub | x   | x   |
+| ADDR | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| RR0 | x | x | x | x | x | x | x | x | B13 | B12 | B11 | B10 | B9 | B8 | B7 | B6 |
+| RR1 | x | x | x | x | x | x | B5 | B4 | B3 | B2 | B1 | B0 | sub | sub | x | x |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -282,23 +282,23 @@ Several jumper blocks allow different configurations of the MAX194. Jumper funct
 
 ## Table 6.  Jumper Settings
 
-| JUMPER   | POSITION   | FUNCTION                                                                                                       |
-|----------|------------|----------------------------------------------------------------------------------------------------------------|
-| JU1      | Closed     | Ground the SCLK pin.                                                                                           |
-| JU1      | Open       | Allows the SCLK pin to be driven by the user.                                                                  |
-| JU3      | 'OSC'      | Conversion clock is driven by crystal oscillator U4.                                                           |
-| JU3      | 'EXT'      | Conversion clock is driven by the EXTCLK input pad.                                                            |
-| JU3      | 'QSPI'     | Conversion clock is driven by the QSPI serial clock.                                                           |
-| JU4      | 'QSPI'     | Connects CS to QSPI chip-select PCS0.                                                                          |
-| JU4      | 'GND'      | Connects CS to ground; data output is always enabled.                                                          |
-| JU5      | 'QSPI'     | Connects CONV to QSPI chip-select PCS0.                                                                        |
-| JU5      | 'CONT'     | Connects CONV to EOC for continu- ous conversion mode.                                                         |
-| JU6      | Open       | Normal operating mode.                                                                                         |
-| JU6      | Closed     | Momentary closure resets and re-calibrates the MAX194. Do not close this jumper if the µC module is connected. |
-| JU7      | 'SHDN'     | Select shutdown mode.                                                                                          |
-| JU7      | 'AUTO'     | Lets 68HC16 drive the BP/UP/ SHDN pin. If no µC is connected, bipolar input mode is selected.                  |
-| JU7      | 'UNI'      | Select unipolar mode.                                                                                          |
-| JU7      | Open       | Select bipolar mode.                                                                                           |
+| JUMPER | POSITION | FUNCTION |
+| - | - | - |
+| JU1 | Closed | Ground the SCLK pin. |
+| JU1 | Open | Allows the SCLK pin to be driven by the user. |
+| JU3 | 'OSC' | Conversion clock is driven by crystal oscillator U4. |
+| JU3 | 'EXT' | Conversion clock is driven by the EXTCLK input pad. |
+| JU3 | 'QSPI' | Conversion clock is driven by the QSPI serial clock. |
+| JU4 | 'QSPI' | Connects CS to QSPI chip-select PCS0. |
+| JU4 | 'GND' | Connects CS to ground; data output is always enabled. |
+| JU5 | 'QSPI' | Connects CONV to QSPI chip-select PCS0. |
+| JU5 | 'CONT' | Connects CONV to EOC for continu- ous conversion mode. |
+| JU6 | Open | Normal operating mode. |
+| JU6 | Closed | Momentary closure resets and re-calibrates the MAX194. Do not close this jumper if the µC module is connected. |
+| JU7 | 'SHDN' | Select shutdown mode. |
+| JU7 | 'AUTO' | Lets 68HC16 drive the BP/UP/ SHDN pin. If no µC is connected, bipolar input mode is selected. |
+| JU7 | 'UNI' | Select unipolar mode. |
+| JU7 | Open | Select bipolar mode. |
 
 ## Data Connector Interface
 
@@ -322,22 +322,22 @@ The reference input to the MAX194 may be buffered by U5. The MAX400 op amp is us
 
 Table 7.  Data-Interface Connections
 
-| PIN NO.    | 68HC16 SIGNAL   | MAX194 SIGNAL   | FUNCTION                                          |
-|------------|-----------------|-----------------|---------------------------------------------------|
-| 1-4        | GND             | GND             | Ground                                            |
-| 5, 6       | +12V            | +12V            | Unregulated 12V DC Supply                         |
-| 7, 8       | +5V             | VDDD            | Regulated +5V DC from 68HC16 Module               |
-| 9-26       | Reserved        | Reserved        | Reserved                                          |
-| 27         | IC1             | EOC             | End-of-Conversion Output from MAX194              |
-| 28, 29, 30 | Reserved        | Reserved        | Reserved                                          |
-| 31         | OC2             | RESET           | Active-Low RESET to MAX194                        |
-| 32         | OC3             | BP/UP/ SHDN     | Shutdown/Bipolar/Unipolar Input to MAX194         |
-| 33, 34     | Reserved        | Reserved        | Reserved                                          |
-| 35         | MISO            | DOUT            | QSPI Master Input; Serial Data Output from MAX194 |
-| 36         | Reserved        | Reserved        | Reserved                                          |
-| 37         | SCK             | CLK             | QSPI Serial Clock from 68HC16                     |
-| 38         | PCS0            | CS              | QSPI Chip-Select from 68HC16                      |
-| 39, 40     | Reserved        | Reserved        | Reserved                                          |
+| PIN NO. | 68HC16 SIGNAL | MAX194 SIGNAL | FUNCTION |
+| - | - | - | - |
+| 1-4 | GND | GND | Ground |
+| 5, 6 | +12V | +12V | Unregulated 12V DC Supply |
+| 7, 8 | +5V | VDDD | Regulated +5V DC from 68HC16 Module |
+| 9-26 | Reserved | Reserved | Reserved |
+| 27 | IC1 | EOC | End-of-Conversion Output from MAX194 |
+| 28, 29, 30 | Reserved | Reserved | Reserved |
+| 31 | OC2 | RESET | Active-Low RESET to MAX194 |
+| 32 | OC3 | BP/UP/ SHDN | Shutdown/Bipolar/Unipolar Input to MAX194 |
+| 33, 34 | Reserved | Reserved | Reserved |
+| 35 | MISO | DOUT | QSPI Master Input; Serial Data Output from MAX194 |
+| 36 | Reserved | Reserved | Reserved |
+| 37 | SCK | CLK | QSPI Serial Clock from 68HC16 |
+| 38 | PCS0 | CS | QSPI Chip-Select from 68HC16 |
+| 39, 40 | Reserved | Reserved | Reserved |
 
 <!-- image -->
 
@@ -367,12 +367,12 @@ To measure the supply current drawn by the MAX194, turn  off  the  power  and  p
 
 Table 8.  Current-Sense Jumpers
 
-| JUMPER   | POWER SUPPLY   | DESCRIPTION   |
-|----------|----------------|---------------|
-| IS1      | VDDA           | Analog +5V    |
-| IS2      | VSSA           | Analog -5V    |
-| IS3      | VSSD           | Digital -5V   |
-| IS4      | VDDD           | Digital +5V   |
+| JUMPER | POWER SUPPLY | DESCRIPTION |
+| - | - | - |
+| IS1 | VDDA | Analog +5V |
+| IS2 | VSSA | Analog -5V |
+| IS3 | VSSD | Digital -5V |
+| IS4 | VDDD | Digital +5V |
 
 Each supply may be measured by replacing the corresponding shunt with a current-meter connection. For example, to measure the current drawn by the +5V digital  supply,  replace the shunt at IS4 with a current meter. The direction of current flow is marked with arrows on the silkscreen. Do not connect or disconnect the current meter while the power is on.
 
@@ -446,28 +446,28 @@ Figure 4.  MAX194 EV Kit PC Board Layout-Solder Side
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_68HC16 Module Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                |
-|---------------|-------|------------------------------------------------------------|
-| C1, C2, C3    |     3 | 1µF ceramic capacitors                                     |
-| C4, C5        |     2 | 22µF, 25V radial-lead electrolytic capacitors              |
-| C6, C7        |     2 | 22pF capacitors                                            |
-| C8            |     1 | 0.01µF capacitor                                           |
-| C9            |     0 | Reference designator, not used                             |
-| C10-C14       |     5 | 0.1µF capacitors                                           |
-| D1            |     1 | 1N4001 diode                                               |
-| J1            |     1 | 40-pin right-angle male connector                          |
-| J2            |     1 | 2-circuit terminal block                                   |
-| J3            |     1 | Right-angle printed circuit board mount, DB9 female socket |
-| J4            |     0 | Empty                                                      |
-| JU1           |     0 | Empty                                                      |
-| JU2           |     0 | Reference designator, not used                             |
-| JU3           |     0 | Empty                                                      |
-| JU4           |     0 | Empty                                                      |
-| JU5           |     0 | Empty                                                      |
-| L1            |     0 | Empty                                                      |
-| L2            |     0 | Empty                                                      |
-| LED1          |     1 | Light-emitting diode                                       |
-| R1            |     1 | 10M Ω , 5% resistor                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 1µF ceramic capacitors |
+| C4, C5 | 2 | 22µF, 25V radial-lead electrolytic capacitors |
+| C6, C7 | 2 | 22pF capacitors |
+| C8 | 1 | 0.01µF capacitor |
+| C9 | 0 | Reference designator, not used |
+| C10-C14 | 5 | 0.1µF capacitors |
+| D1 | 1 | 1N4001 diode |
+| J1 | 1 | 40-pin right-angle male connector |
+| J2 | 1 | 2-circuit terminal block |
+| J3 | 1 | Right-angle printed circuit board mount, DB9 female socket |
+| J4 | 0 | Empty |
+| JU1 | 0 | Empty |
+| JU2 | 0 | Reference designator, not used |
+| JU3 | 0 | Empty |
+| JU4 | 0 | Empty |
+| JU5 | 0 | Empty |
+| L1 | 0 | Empty |
+| L2 | 0 | Empty |
+| LED1 | 1 | Light-emitting diode |
+| R1 | 1 | 10M Ω , 5% resistor |
 
 ## 68HC16 Module \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_General Description
 
@@ -481,28 +481,28 @@ Maxim's 68HC16 module is provided to allow customers to evaluate selected Maxim 
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                |
-|---------------|-------|------------------------------------------------------------|
-| C1, C2, C3    |     3 | 1µF ceramic capacitors                                     |
-| C4, C5        |     2 | 22µF, 25V radial-lead electrolytic capacitors              |
-| C6, C7        |     2 | 22pF capacitors                                            |
-| C8            |     1 | 0.01µF capacitor                                           |
-| C9            |     0 | Reference designator, not used                             |
-| C10-C14       |     5 | 0.1µF capacitors                                           |
-| D1            |     1 | 1N4001 diode                                               |
-| J1            |     1 | 40-pin right-angle male connector                          |
-| J2            |     1 | 2-circuit terminal block                                   |
-| J3            |     1 | Right-angle printed circuit board mount, DB9 female socket |
-| J4            |     0 | Empty                                                      |
-| JU1           |     0 | Empty                                                      |
-| JU2           |     0 | Reference designator, not used                             |
-| JU3           |     0 | Empty                                                      |
-| JU4           |     0 | Empty                                                      |
-| JU5           |     0 | Empty                                                      |
-| L1            |     0 | Empty                                                      |
-| L2            |     0 | Empty                                                      |
-| LED1          |     1 | Light-emitting diode                                       |
-| R1            |     1 | 10M Ω , 5% resistor                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 1µF ceramic capacitors |
+| C4, C5 | 2 | 22µF, 25V radial-lead electrolytic capacitors |
+| C6, C7 | 2 | 22pF capacitors |
+| C8 | 1 | 0.01µF capacitor |
+| C9 | 0 | Reference designator, not used |
+| C10-C14 | 5 | 0.1µF capacitors |
+| D1 | 1 | 1N4001 diode |
+| J1 | 1 | 40-pin right-angle male connector |
+| J2 | 1 | 2-circuit terminal block |
+| J3 | 1 | Right-angle printed circuit board mount, DB9 female socket |
+| J4 | 0 | Empty |
+| JU1 | 0 | Empty |
+| JU2 | 0 | Reference designator, not used |
+| JU3 | 0 | Empty |
+| JU4 | 0 | Empty |
+| JU5 | 0 | Empty |
+| L1 | 0 | Empty |
+| L2 | 0 | Empty |
+| LED1 | 1 | Light-emitting diode |
+| R1 | 1 | 10M Ω , 5% resistor |
 
 ## 68HC16 Module \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Detailed Description
 
@@ -540,51 +540,51 @@ The 68HC16 µC generates various enable signals for different  address ranges. T
 
 Table 9.  Serial Communications Port J3
 
-|   PIN | NAME   | FUNCTION                                         |
-|-------|--------|--------------------------------------------------|
-|     1 | DCD    | Handshake; hard-wired to DTR and DSR             |
-|     2 | RXD    | RS-232-compatible data output from 68HC16 module |
-|     3 | TXD    | RS-232-compatible data input to 68HC16 module    |
-|     4 | DTR    | Handshake; hard-wired to DCD and DSR             |
-|     5 | GND    | Signal ground connection                         |
-|     6 | DSR    | Handshake; hard-wired to DCD and DTR             |
-|     7 | RTS    | Handshake; hard-wired to CTS                     |
-|     8 | CTS    | Handshake; hard-wired to RTS                     |
-|     9 | None   | Unused                                           |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | DCD | Handshake; hard-wired to DTR and DSR |
+| 2 | RXD | RS-232-compatible data output from 68HC16 module |
+| 3 | TXD | RS-232-compatible data input to 68HC16 module |
+| 4 | DTR | Handshake; hard-wired to DCD and DSR |
+| 5 | GND | Signal ground connection |
+| 6 | DSR | Handshake; hard-wired to DCD and DTR |
+| 7 | RTS | Handshake; hard-wired to CTS |
+| 8 | CTS | Handshake; hard-wired to RTS |
+| 9 | None | Unused |
 
 ## Table 10.  40-Pin Data-Connector Signals
 
-| PIN   | NAME    | FUNCTION                     |
-|-------|---------|------------------------------|
-| 1-4   | GND     | Ground                       |
-| 5, 6  | VPREREG | Unregulated input voltage    |
-| 7, 8  | VCC     | +5V from on-board regulator  |
-| 9     | RD      | Read strobe                  |
-| 10    | WR      | Write strobe                 |
-| 11    | 7E000   | Chip select for 7E000-7E7FF  |
-| 12    | 7E800   | Chip select for 7E800-7EFFF  |
-| 13    | 7F000   | Chip select for 7F000-7F7FF  |
-| 14    | 7F800   | Chip select for 7F800-7FFFF  |
-| 15    | A00     | Address bit 0 (LSB)          |
-| 16    | A01     | Address bit 1                |
-| 17    | A02     | Address bit 2                |
-| 18    | A03     | Address bit 3                |
-| 19    | EXTD0   | Buffered data bus 0 (LSB)    |
-| 20-26 | EXTD1-7 | Buffered data bus bits 1-7   |
-| 27    | IC1     | General I/O port bit 0 (LSB) |
-| 28    | IC2     | General I/O port bit 1       |
-| 29    | IC3     | General I/O port bit 2       |
-| 30    | OC1     | General I/O port bit 3       |
-| 31    | OC2     | General I/O port bit 4       |
-| 32    | OC3     | General I/O port bit 5       |
-| 33    | OC4     | General I/O port bit 6       |
-| 34    | IC4     | General I/O port bit 7       |
-| 35    | MISO    | QSPI master-in, slave-out    |
-| 36    | MOSI    | QSPI master-out, slave-in    |
-| 37    | SCK     | QSPI serial clock            |
-| 38    | PCS0/SS | QSPI chip-select output      |
-| 39    | CLKOUT  | System clock output          |
-| 40    | PWMA    | Pulse-width-modulator output |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1-4 | GND | Ground |
+| 5, 6 | VPREREG | Unregulated input voltage |
+| 7, 8 | VCC | +5V from on-board regulator |
+| 9 | RD | Read strobe |
+| 10 | WR | Write strobe |
+| 11 | 7E000 | Chip select for 7E000-7E7FF |
+| 12 | 7E800 | Chip select for 7E800-7EFFF |
+| 13 | 7F000 | Chip select for 7F000-7F7FF |
+| 14 | 7F800 | Chip select for 7F800-7FFFF |
+| 15 | A00 | Address bit 0 (LSB) |
+| 16 | A01 | Address bit 1 |
+| 17 | A02 | Address bit 2 |
+| 18 | A03 | Address bit 3 |
+| 19 | EXTD0 | Buffered data bus 0 (LSB) |
+| 20-26 | EXTD1-7 | Buffered data bus bits 1-7 |
+| 27 | IC1 | General I/O port bit 0 (LSB) |
+| 28 | IC2 | General I/O port bit 1 |
+| 29 | IC3 | General I/O port bit 2 |
+| 30 | OC1 | General I/O port bit 3 |
+| 31 | OC2 | General I/O port bit 4 |
+| 32 | OC3 | General I/O port bit 5 |
+| 33 | OC4 | General I/O port bit 6 |
+| 34 | IC4 | General I/O port bit 7 |
+| 35 | MISO | QSPI master-in, slave-out |
+| 36 | MOSI | QSPI master-out, slave-in |
+| 37 | SCK | QSPI serial clock |
+| 38 | PCS0/SS | QSPI chip-select output |
+| 39 | CLKOUT | System clock output |
+| 40 | PWMA | Pulse-width-modulator output |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -594,30 +594,30 @@ Table 9.  Serial Communications Port J3
 
 Table 11.  68HC16 Module Memory Map (all address values are in 20-bit hex)
 
-| PIN         | FUNCTION                                      |
-|-------------|-----------------------------------------------|
-| 00000-07FFF | Boot ROM (U3, strobed by CSBOOT)              |
-| 08000-0FFFF | Shadow of boot ROM                            |
-| 10000-17FFF | User RAM (U5, strobed by CS0 and CS2)         |
-| 18000-1FFFF | Shadow of user RAM                            |
-| 20000-203FF | Internal standby RAM; 1kbyte                  |
-| 20400-7DFFF | Unused                                        |
-| 7E000-7E7FF | External chip select (J1 pin 11) (CS7)        |
-| 7E800-7EFFF | External chip select (J1 pin 12) (CS8)        |
-| 7F000-7F7FF | External chip select (J1 pin 13) (CS9)        |
-| 7F800-7FFFF | External chip select (J1 pin 14) (CS10)       |
-| 80000-F7FFF | Not accessed by the 68HC16                    |
-| F8000-FF6FF | Unused                                        |
-| FF700-FF73F | 68HC16's built-in ADC (not used)              |
-| FF740-FF8FF | Unused                                        |
-| FF900-FF93F | General-purpose timer module (GPT)            |
-| FF940-FF9FF | Unused                                        |
-| FFA00-FFA7F | System integration module (SIM)               |
-| FFA80-FFAFF | Unused                                        |
+| PIN | FUNCTION |
+| - | - |
+| 00000-07FFF | Boot ROM (U3, strobed by CSBOOT) |
+| 08000-0FFFF | Shadow of boot ROM |
+| 10000-17FFF | User RAM (U5, strobed by CS0 and CS2) |
+| 18000-1FFFF | Shadow of user RAM |
+| 20000-203FF | Internal standby RAM; 1kbyte |
+| 20400-7DFFF | Unused |
+| 7E000-7E7FF | External chip select (J1 pin 11) (CS7) |
+| 7E800-7EFFF | External chip select (J1 pin 12) (CS8) |
+| 7F000-7F7FF | External chip select (J1 pin 13) (CS9) |
+| 7F800-7FFFF | External chip select (J1 pin 14) (CS10) |
+| 80000-F7FFF | Not accessed by the 68HC16 |
+| F8000-FF6FF | Unused |
+| FF700-FF73F | 68HC16's built-in ADC (not used) |
+| FF740-FF8FF | Unused |
+| FF900-FF93F | General-purpose timer module (GPT) |
+| FF940-FF9FF | Unused |
+| FFA00-FFA7F | System integration module (SIM) |
+| FFA80-FFAFF | Unused |
 | FFB00-FFB07 | Internal standby RAM (SRAM) control registers |
-| FFB08-FFBFF | Unused                                        |
-| FFC00-FFDFF | Queued serial module (QSM)                    |
-| FFE00-FFFFF | Unused                                        |
+| FFB08-FFBFF | Unused |
+| FFC00-FFDFF | Queued serial module (QSM) |
+| FFE00-FFFFF | Unused |
 
 <!-- image -->
 
@@ -647,19 +647,19 @@ If  the  LED  remains on and does not flash, then the problem is either U3 (the 
 
 Figure 5.  68HC16 Module Schematic
 
-| ADDRESS RANGE   | CSBOOT   | CS0   | CS1   | CS2   | CS5   | CS6   | CS7   | CS8   | CS9   | CS10   |
-|-----------------|----------|-------|-------|-------|-------|-------|-------|-------|-------|--------|
-| 0xxxx read      | L        | H     | H     | H     | H     | H     | H     | H     | H     | H      |
-| 1xxxx read      | H        | H     | H     | L     | H     | H     | H     | H     | H     | H      |
-| 1xxxx write     | H        | L     | H     | H     | H     | H     | H     | H     | H     | H      |
-| 7E0xx read      | H        | H     | L     | H     | H     | L     | L     | H     | H     | H      |
-| 7E0xx write     | H        | H     | H     | H     | L     | L     | L     | H     | H     | H      |
-| 7E8xx read      | H        | H     | L     | H     | H     | L     | H     | L     | H     | H      |
-| 7E8xx write     | H        | H     | H     | H     | L     | L     | H     | L     | H     | H      |
-| 7F0xx read      | H        | H     | L     | H     | H     | L     | H     | H     | L     | H      |
-| 7F0xx write     | H        | H     | H     | H     | L     | L     | H     | H     | L     | H      |
-| 7F8xx read      | H        | H     | L     | H     | H     | L     | H     | H     | H     | L      |
-| 7F8xx write     | H        | H     | H     | H     | L     | L     | H     | H     | H     | L      |
+| ADDRESS RANGE | CSBOOT | CS0 | CS1 | CS2 | CS5 | CS6 | CS7 | CS8 | CS9 | CS10 |
+| - | - | - | - | - | - | - | - | - | - | - |
+| 0xxxx read | L | H | H | H | H | H | H | H | H | H |
+| 1xxxx read | H | H | H | L | H | H | H | H | H | H |
+| 1xxxx write | H | L | H | H | H | H | H | H | H | H |
+| 7E0xx read | H | H | L | H | H | L | L | H | H | H |
+| 7E0xx write | H | H | H | H | L | L | L | H | H | H |
+| 7E8xx read | H | H | L | H | H | L | H | L | H | H |
+| 7E8xx write | H | H | H | H | L | L | H | L | H | H |
+| 7F0xx read | H | H | L | H | H | L | H | H | L | H |
+| 7F0xx write | H | H | H | H | L | L | H | H | L | H |
+| 7F8xx read | H | H | L | H | H | L | H | H | H | L |
+| 7F8xx write | H | H | H | H | L | L | H | H | H | L |
 
 <!-- image -->
 

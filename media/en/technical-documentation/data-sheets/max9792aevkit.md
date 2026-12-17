@@ -7,17 +7,17 @@ The MAX9792A evaluation kit (EV kit) demonstrates the MAX9792A IC, which combine
 
 The EV kit is configured for a 12dB speaker amplifier gain and a 0dB headphone amplifier gain. It is designed to operate from a 4.5V to 5.5V speaker supply  and  an  optional  separate  2.7V  to  5.5V  headphone supply. The EV kit is capable of delivering up to 3W into a 3 Ω speaker and 180mW into a 32 Ω headphone load.
 
-| DESIGNATION         | QTY                 | DESCRIPTION                                                                |
-|---------------------|---------------------|----------------------------------------------------------------------------|
-| REQUIRED COMPONENTS | REQUIRED COMPONENTS | REQUIRED COMPONENTS                                                        |
-| C1, C5, C6, C25-C28 | 7                   | 1µF ±10%, 10V X7R ceramic capacitors (0603) Murata GRM188R71A105K          |
-| C3, C4, C29         | 3                   | 1µF ±10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H105K          |
-| C7, C8, C9          | 3                   | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K        |
-| C10, C30, C31       | 3                   | 10µF ±10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71A106K         |
-| R1                  | 1                   | 20k Ω ±1% resistor (0603)                                                  |
-| R3, R4, R13         | 3                   | 40.2k Ω ±1% resistors (0603)                                               |
-| U1                  | 1                   | Speaker and headphone amplifiers with LDO (28 TQFN-EP*) Maxim MAX9792AETI+ |
-| -                   | 1                   | PCB: MAX9792A Evaluation Kit+                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| REQUIRED COMPONENTS | REQUIRED COMPONENTS | REQUIRED COMPONENTS |
+| C1, C5, C6, C25-C28 | 7 | 1µF ±10%, 10V X7R ceramic capacitors (0603) Murata GRM188R71A105K |
+| C3, C4, C29 | 3 | 1µF ±10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H105K |
+| C7, C8, C9 | 3 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C10, C30, C31 | 3 | 10µF ±10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71A106K |
+| R1 | 1 | 20k Ω ±1% resistor (0603) |
+| R3, R4, R13 | 3 | 40.2k Ω ±1% resistors (0603) |
+| U1 | 1 | Speaker and headphone amplifiers with LDO (28 TQFN-EP*) Maxim MAX9792AETI+ |
+| - | 1 | PCB: MAX9792A Evaluation Kit+ |
 
 DirectDrive is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -32,28 +32,28 @@ DirectDrive is a registered trademark of Maxim Integrated Products, Inc.
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9792AEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                       | QTY                 | DESCRIPTION                                    |
-|-----------------------------------|---------------------|------------------------------------------------|
-| OPTIONAL COMPONENTS               | OPTIONAL COMPONENTS | OPTIONAL COMPONENTS                            |
-| AVDD, HPVDD, PGND, SPOUT+, SPOUT- | 5                   | Binding posts                                  |
-| C13, C14, C19, C20, C23, C24, C33 | 0                   | Not installed, ceramic capacitors (0603)       |
-| C16                               | 0                   | Not installed, ceramic capacitor (0805)        |
-| HPINL                             | 1                   | White side-entry phono jack                    |
-| HPINR, SPIN                       | 2                   | Red side-entry phono jacks                     |
-| HPL, HPR, PGND, SENSE, SPO+, SPO- | 0                   | Not installed, small PCB test points           |
-| HPOUT                             | 1                   | 3.5mm stereo headphone jack                    |
-| JU1, JU2, JU3                     | 3                   | 3-pin headers                                  |
-| JU4, JU5                          | 2                   | 2-pin headers                                  |
-| L3, L4                            | 0                   | Not installed, inductors (6.4mm x 6mm x 1.5mm) |
-| R7, R8                            | 2                   | 0 Ω ±5% resistors (0805)                       |
-| R11, R12, R15                     | 0                   | Not installed, resistors (0603)                |
-| -                                 | 5                   | Shunts (JU1-JU5)                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| OPTIONAL COMPONENTS | OPTIONAL COMPONENTS | OPTIONAL COMPONENTS |
+| AVDD, HPVDD, PGND, SPOUT+, SPOUT- | 5 | Binding posts |
+| C13, C14, C19, C20, C23, C24, C33 | 0 | Not installed, ceramic capacitors (0603) |
+| C16 | 0 | Not installed, ceramic capacitor (0805) |
+| HPINL | 1 | White side-entry phono jack |
+| HPINR, SPIN | 2 | Red side-entry phono jacks |
+| HPL, HPR, PGND, SENSE, SPO+, SPO- | 0 | Not installed, small PCB test points |
+| HPOUT | 1 | 3.5mm stereo headphone jack |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| JU4, JU5 | 2 | 2-pin headers |
+| L3, L4 | 0 | Not installed, inductors (6.4mm x 6mm x 1.5mm) |
+| R7, R8 | 2 | 0 Ω ±5% resistors (0805) |
+| R11, R12, R15 | 0 | Not installed, resistors (0603) |
+| - | 5 | Shunts (JU1-JU5) |
 
 1
 
@@ -92,8 +92,8 @@ The MAX9792A EV kit is fully assembled and tested. Follow the steps below to ver
 
 ## Component Supplier
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX9792A when contacting this component supplier.
@@ -134,44 +134,44 @@ Jumper JU5 controls the MAX9792A EV kit's wake-onbeep feature. A qualified BEEP 
 
 ## Table 1. Speaker Amplifier (JU1)
 
-| SHUNT POSITION   | SPKR_EN PIN       | SPEAKER AMPLIFIER   |
-|------------------|-------------------|---------------------|
-| 1-2              | Connected to AVDD | Disabled            |
-| 2-3*             | Connected to PGND | Enabled             |
+| SHUNT POSITION | SPKR_EN PIN | SPEAKER AMPLIFIER |
+| - | - | - |
+| 1-2 | Connected to AVDD | Disabled |
+| 2-3* | Connected to PGND | Enabled |
 
 <!-- image -->
 
-| SHUNT POSITION   | HP_EN PIN         | HEADPHONE AMPLIFIER   |
-|------------------|-------------------|-----------------------|
-| 1-2*             | Connected to AVDD | Enabled               |
-| 2-3              | Connected to PGND | Disabled              |
+| SHUNT POSITION | HP_EN PIN | HEADPHONE AMPLIFIER |
+| - | - | - |
+| 1-2* | Connected to AVDD | Enabled |
+| 2-3 | Connected to PGND | Disabled |
 
 *Default position.
 
 ## Table 3. LDO (JU3)
 
-| SHUNT POSITION   | LDO_EN PIN        | 4.75V LDO   |
-|------------------|-------------------|-------------|
-| 1-2*             | Connected to AVDD | Enabled     |
-| 2-3              | Connected to PGND | Disabled    |
+| SHUNT POSITION | LDO_EN PIN | 4.75V LDO |
+| - | - | - |
+| 1-2* | Connected to AVDD | Enabled |
+| 2-3 | Connected to PGND | Disabled |
 
 *Default position.
 
 ## Table 4. Headphone Supply (JU4)
 
-| SHUNT POSITION   | HPVDD PIN                       | HPVDD POWER- SUPPLY SOURCE            |
-|------------------|---------------------------------|---------------------------------------|
-| Installed*       | Connected to AVDD               | AVDD supply                           |
-| Not installed    | Connected to HPVDD binding post | Optional separate 2.7V to 5.5V supply |
+| SHUNT POSITION | HPVDD PIN | HPVDD POWER- SUPPLY SOURCE |
+| - | - | - |
+| Installed* | Connected to AVDD | AVDD supply |
+| Not installed | Connected to HPVDD binding post | Optional separate 2.7V to 5.5V supply |
 
 *Default position.
 
 ## Table 5. Wake-on-Beep (JU5)
 
-| SHUNT POSITION   | BEEP PIN                  | WAKE-ON-BEEP FEATURE                                                             |
-|------------------|---------------------------|----------------------------------------------------------------------------------|
-| Installed*       | Connected to PGND         | Disabled                                                                         |
-| Not installed    | Connected to BEEP PCB pad | Enabled with a user- supplied BEEP output; the LDO must be enabled (see Table 4) |
+| SHUNT POSITION | BEEP PIN | WAKE-ON-BEEP FEATURE |
+| - | - | - |
+| Installed* | Connected to PGND | Disabled |
+| Not installed | Connected to BEEP PCB pad | Enabled with a user- supplied BEEP output; the LDO must be enabled (see Table 4) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -193,11 +193,11 @@ where AVHP is the desired headphone voltage gain and RINHP is the headphone ampl
 
 Table 6. Component Function
 
-| CHANNEL         | RIN   |
-|-----------------|-------|
-| Speaker         | R1    |
-| Headphone right | R3    |
-| Headphone left  | R4    |
+| CHANNEL | RIN |
+| - | - |
+| Speaker | R1 |
+| Headphone right | R3 |
+| Headphone left | R4 |
 
 <!-- image -->
 

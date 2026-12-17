@@ -72,8 +72,8 @@ Information  about  the  source  code  and  how  to  build, program, and debug i
 
 ## Ordering Information
 
-| PART          | TYPE           |
-|---------------|----------------|
+| PART | TYPE |
+| - | - |
 | MAXNANOPWRBD# | Evaluation Kit |
 
 # Denotes RoHS compliance.
@@ -84,24 +84,24 @@ Information  about  the  source  code  and  how  to  build, program, and debug i
 
 ## MAXNANOPWRBD# EV Bill of Materials
 
-| REFDES          |   QTY | MANUFACTURER                  | PART NUMBER                                                                  | DESCRIPTION                                                                                 |
-|-----------------|-------|-------------------------------|------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|
-| BT1             |     1 | KEYSTONE                      | 2996                                                                         | BATTERY HOLDER; SMT; 11.6MM BUTTON CELL RETAINER; 0.25MM PHOSPHOR BRONZE; TIN NICKEL PLATED |
-| C1, C3          |     2 | TDK                           | C1608X5R1A106K080AC                                                          | CAPACITOR; SMT (0603); CERAMIC CHIP; 10µF; 10V; TOL = 10%; TG = -55°C TO +85°C; TC = X5R    |
-| C2, C10, C12    |     3 | MURATA; TDK; TAIYO YUDEN; TDK | GRM155R71E104KE14; C1005X7R1E104K050BB; TMK105B7104KVH; CGJ2B3X7R1E104K050BB | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1µF; 25V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R  |
-| C4-C7, C11, C14 |     8 | KEMET; YAGEO                  | C0402C105K8PAC; CC0402KRX5R6BB105                                            | CAPACITOR; SMT (0402); CERAMIC CHIP; 1µF; 10V; TOL = 10%; TG = -55°C TO +85°C; TC = X5R     |
-| J1              |     1 | JST MANUFACTURING             | SM04B-SRSS-TB(LF)(SN)                                                        | CONNECTOR; MALE; SMT; DISCONNECTABLE CRIMP STYLE; RIGHTANGLE; 4PINS                         |
-| J2              |     1 | PHOENIX CONTACT               | 1725656                                                                      | CONNECTOR; FEMALE; THROUGH HOLE; PCB TERMINAL BLOCK; RIGHTANGLE; 2PINS                      |
-| J3              |     1 | MOLEX                         | 51441-1093                                                                   | CONNECTOR; FEMALE; SMT; 0.5MM FPC CONNECTOR; RIGHTANGLE; 10PINS                             |
-| J7              |     1 | SAMTEC                        | FTSH-105-01-L-DV-K                                                           | CONNECTOR; MALE; SMT; 0.05 (1.27MM) SMT MICRO HEADER; STRAIGHT; 10PINS                      |
-| L1              |     1 | WURTH ELECTRONICS INC.        | 74479276222                                                                  | INDUCTOR; SMT (0806); MOLDED CHIP; 2.2µH; 30%; 1.40A                                        |
-| MH1-MH4         |     4 | KEYSTONE                      | 9032                                                                         | ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                       |
-| MOD1            |     1 | SHARP                         | LS013B7DH03                                                                  | LCD MODULE; 30.3MM X 26.6MM X 0.851MM; SMT;                                                 |
-| R1, R4, R12     |     3 | VISHAY DALE; YAGEO PHICOMP    | CRCW040210K0FK; RC0402FR-0710KL                                              | RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM                                        |
-| R2, R3          |     2 | VENKEL LTD.; PANASONIC        | CR0402-16W-3091FT; ERJ-2RKF309                                               | RESISTOR; 0402; 3.09KΩ; 1%; 100PPM; 0.063W; THICK FILM                                      |
-| R7              |     1 | VISHAY; PANASONIC             | CRCW060380K6FK; ERJ-3EKF8062                                                 | RESISTOR; 0603; 80.6K Ω ; 1%; 100PPM; 0.10W; METAL FILM                                     |
-| R9              |     1 | KOASPEER                      | SR732BTTDR390F                                                               | RES; SMT (1206); 0.390; 1%; ±100PPM/°C; 0.33W                                               |
-| R10             |     1 | PANASONIC                     | ERJ-3EKF1133                                                                 | RES; SMT (0603); 113K; 1%; ±100PPM/°C; 0.1W                                                 |
+| REFDES | QTY | MANUFACTURER | PART NUMBER | DESCRIPTION |
+| - | - | - | - | - |
+| BT1 | 1 | KEYSTONE | 2996 | BATTERY HOLDER; SMT; 11.6MM BUTTON CELL RETAINER; 0.25MM PHOSPHOR BRONZE; TIN NICKEL PLATED |
+| C1, C3 | 2 | TDK | C1608X5R1A106K080AC | CAPACITOR; SMT (0603); CERAMIC CHIP; 10µF; 10V; TOL = 10%; TG = -55°C TO +85°C; TC = X5R |
+| C2, C10, C12 | 3 | MURATA; TDK; TAIYO YUDEN; TDK | GRM155R71E104KE14; C1005X7R1E104K050BB; TMK105B7104KVH; CGJ2B3X7R1E104K050BB | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1µF; 25V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R |
+| C4-C7, C11, C14 | 8 | KEMET; YAGEO | C0402C105K8PAC; CC0402KRX5R6BB105 | CAPACITOR; SMT (0402); CERAMIC CHIP; 1µF; 10V; TOL = 10%; TG = -55°C TO +85°C; TC = X5R |
+| J1 | 1 | JST MANUFACTURING | SM04B-SRSS-TB(LF)(SN) | CONNECTOR; MALE; SMT; DISCONNECTABLE CRIMP STYLE; RIGHTANGLE; 4PINS |
+| J2 | 1 | PHOENIX CONTACT | 1725656 | CONNECTOR; FEMALE; THROUGH HOLE; PCB TERMINAL BLOCK; RIGHTANGLE; 2PINS |
+| J3 | 1 | MOLEX | 51441-1093 | CONNECTOR; FEMALE; SMT; 0.5MM FPC CONNECTOR; RIGHTANGLE; 10PINS |
+| J7 | 1 | SAMTEC | FTSH-105-01-L-DV-K | CONNECTOR; MALE; SMT; 0.05 (1.27MM) SMT MICRO HEADER; STRAIGHT; 10PINS |
+| L1 | 1 | WURTH ELECTRONICS INC. | 74479276222 | INDUCTOR; SMT (0806); MOLDED CHIP; 2.2µH; 30%; 1.40A |
+| MH1-MH4 | 4 | KEYSTONE | 9032 | ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| MOD1 | 1 | SHARP | LS013B7DH03 | LCD MODULE; 30.3MM X 26.6MM X 0.851MM; SMT; |
+| R1, R4, R12 | 3 | VISHAY DALE; YAGEO PHICOMP | CRCW040210K0FK; RC0402FR-0710KL | RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM |
+| R2, R3 | 2 | VENKEL LTD.; PANASONIC | CR0402-16W-3091FT; ERJ-2RKF309 | RESISTOR; 0402; 3.09KΩ; 1%; 100PPM; 0.063W; THICK FILM |
+| R7 | 1 | VISHAY; PANASONIC | CRCW060380K6FK; ERJ-3EKF8062 | RESISTOR; 0603; 80.6K Ω ; 1%; 100PPM; 0.10W; METAL FILM |
+| R9 | 1 | KOASPEER | SR732BTTDR390F | RES; SMT (1206); 0.390; 1%; ±100PPM/°C; 0.33W |
+| R10 | 1 | PANASONIC | ERJ-3EKF1133 | RES; SMT (0603); 113K; 1%; ±100PPM/°C; 0.1W |
 
 │
 
@@ -121,19 +121,19 @@ MAX9634, MAX17222
 
 ## MAXNANOPWRBD# EV Bill of Materials (continued)
 
-| REFDES   |   QTY | MANUFACTURER              | PART NUMBER     | DESCRIPTION                                                                                                           |
-|----------|-------|---------------------------|-----------------|-----------------------------------------------------------------------------------------------------------------------|
-| R11      |     1 | PANASONIC                 | ERJ-2RKF1004    | RESISTOR; 0402; 1MΩ;1%; 100PPM; 0.10W; THICK FILM                                                                     |
-| R13      |     1 | STACKPOLE ELECTRONICS INC | HMC0402JT33M0   | RESISTOR; 0402; 33MΩ; 5%; 400PPM; 0.063W; THICK FILM                                                                  |
-| SW1-SW3  |     3 | C&K COMPONENTS            | KSR231GLFS      | SWITCH; SPST; SMT; 32V; 0.05A; KSR SERIES; SUBMINIATURE TACT SWITCH; RCOIL = 0.1Ω; RINSULATION = 10GΩ; C&K COMPONENTS |
-| SW4      |     1 | ALPS                      | SSSS211900      | SWITCH; SP3T; THROUGH HOLE; 6V; 0.3A                                                                                  |
-| U1       |     1 | MAXIM                     | MAX32660GTP+    | IC; UCON; ULTRA-LOW POWER ARM CORTEX-M4 WITH FPU-BASED MICROCONTROLLER FOR WEARABLEAND IOT SENSORS; TQFN20-EP         |
-| U3       |     1 | MAXIM                     | MAX11615EWE+    | IC; ADC; LOW-POWER; 8-CHANNEL; I 2 C; 12-BIT ADC; WLP16                                                               |
-| U4       |     1 | MAXIM                     | MAX40007AUT+    | IC; OPAMP; NANOPOWER OPAMP; GAIN = 1; SOT23-6                                                                         |
-| U6       |     1 | MAXIM                     | MAX9119EXK+     | IC; COMP; NANOPOWER; BEYOND-THE-RAILS COMPARATORS WITH/WITHOUT REFERENCE; SC70-5                                      |
-| U7, U8   |     2 | MAXIM                     | MAX9634TEUK+    | IC; AMP; PRECISION CURRENT-SENSE AMPLIFIER; SOT23-5                                                                   |
-| U9       |     1 | MAXIM                     | MAX17222ELT+    | IC; VCON; 0.4V TO 5.5V INPUT; NANOPOWER SYNCHRONOUS; BOOST CONVERTER WITH TRUE SHUTDOWN; UDFN6                        |
-| Y1       |     1 | CITIZEN                   | CM1610H32768DZB | CRYSTAL; SMT 1.6MMX1MM; 6PF; 32.7680KHZ; ±20PPM                                                                       |
+| REFDES | QTY | MANUFACTURER | PART NUMBER | DESCRIPTION |
+| - | - | - | - | - |
+| R11 | 1 | PANASONIC | ERJ-2RKF1004 | RESISTOR; 0402; 1MΩ;1%; 100PPM; 0.10W; THICK FILM |
+| R13 | 1 | STACKPOLE ELECTRONICS INC | HMC0402JT33M0 | RESISTOR; 0402; 33MΩ; 5%; 400PPM; 0.063W; THICK FILM |
+| SW1-SW3 | 3 | C&K COMPONENTS | KSR231GLFS | SWITCH; SPST; SMT; 32V; 0.05A; KSR SERIES; SUBMINIATURE TACT SWITCH; RCOIL = 0.1Ω; RINSULATION = 10GΩ; C&K COMPONENTS |
+| SW4 | 1 | ALPS | SSSS211900 | SWITCH; SP3T; THROUGH HOLE; 6V; 0.3A |
+| U1 | 1 | MAXIM | MAX32660GTP+ | IC; UCON; ULTRA-LOW POWER ARM CORTEX-M4 WITH FPU-BASED MICROCONTROLLER FOR WEARABLEAND IOT SENSORS; TQFN20-EP |
+| U3 | 1 | MAXIM | MAX11615EWE+ | IC; ADC; LOW-POWER; 8-CHANNEL; I 2 C; 12-BIT ADC; WLP16 |
+| U4 | 1 | MAXIM | MAX40007AUT+ | IC; OPAMP; NANOPOWER OPAMP; GAIN = 1; SOT23-6 |
+| U6 | 1 | MAXIM | MAX9119EXK+ | IC; COMP; NANOPOWER; BEYOND-THE-RAILS COMPARATORS WITH/WITHOUT REFERENCE; SC70-5 |
+| U7, U8 | 2 | MAXIM | MAX9634TEUK+ | IC; AMP; PRECISION CURRENT-SENSE AMPLIFIER; SOT23-5 |
+| U9 | 1 | MAXIM | MAX17222ELT+ | IC; VCON; 0.4V TO 5.5V INPUT; NANOPOWER SYNCHRONOUS; BOOST CONVERTER WITH TRUE SHUTDOWN; UDFN6 |
+| Y1 | 1 | CITIZEN | CM1610H32768DZB | CRYSTAL; SMT 1.6MMX1MM; 6PF; 32.7680KHZ; ±20PPM |
 
 │
 
@@ -181,12 +181,12 @@ MAX9634, MAX17222
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                     | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 8/19            | Initial release                                                                                                                                 | -               |
-|                 1 | 10/19           | Updated part number, Firmware section, MAXNANOPWRBD# EV Bill of Materials MAXNANOPWRBD# EV Schematic , and MAXNANOPWRBD# EV PCB Layout Diagrams | 1-7             |
-|                 2 | 10/19           | Updated Benefits and Features , Detailed Description , Figure 1, and MAXNANOPWRBD# EV Bill of Materials                                         | 1-4             |
-|                 3 | 12/19           | Updated Detailed Description section                                                                                                            | 2               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/19 | Initial release | - |
+| 1 | 10/19 | Updated part number, Firmware section, MAXNANOPWRBD# EV Bill of Materials MAXNANOPWRBD# EV Schematic , and MAXNANOPWRBD# EV PCB Layout Diagrams | 1-7 |
+| 2 | 10/19 | Updated Benefits and Features , Detailed Description , Figure 1, and MAXNANOPWRBD# EV Bill of Materials | 1-4 |
+| 3 | 12/19 | Updated Detailed Description section | 2 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

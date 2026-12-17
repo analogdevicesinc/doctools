@@ -5,13 +5,13 @@ The MAX4336 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 The MAX4336 EV kit can also be used to evaluate the MAX4231 high-output-drive, Rail-to-Rail ® op amp.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                  |
-|---------------|-------|----------------------------------------------------------------------------------------------|
-| C1            |     1 | 0.47µF ±10%, 20V tantalum capacitor (R-Case) AVX TAJR474M020R                                |
-| C2            |     1 | 100pF ±10% C0G, 50V ceramic capacitor (0402) TDK C1005C0G1H101K                              |
-| C3            |     1 | 0.1µF ±10%, 10V X5R ceramic capacitor (0402) TDK C1005X5R1A104K                              |
-| C4            |     1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105K                                |
-| C5, C7        |     2 | 220µF ±10%, 10V tantalum capacitors (Y-CASE) AVX TPSY227M010R0200 or Sprague 592D227X0010V2T |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.47µF ±10%, 20V tantalum capacitor (R-Case) AVX TAJR474M020R |
+| C2 | 1 | 100pF ±10% C0G, 50V ceramic capacitor (0402) TDK C1005C0G1H101K |
+| C3 | 1 | 0.1µF ±10%, 10V X5R ceramic capacitor (0402) TDK C1005X5R1A104K |
+| C4 | 1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105K |
+| C5, C7 | 2 | 220µF ±10%, 10V tantalum capacitors (Y-CASE) AVX TPSY227M010R0200 or Sprague 592D227X0010V2T |
 
 Rail-to-Rail is a registered trademark of Nippon Motorola, Ltd.
 
@@ -35,28 +35,28 @@ Rail-to-Rail is a registered trademark of Nippon Motorola, Ltd.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX4336EVKIT | 0°C to +70°C | 6 SC70-6     |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX4336EVKIT | 0°C to +70°C | 6 SC70-6 |
 
 Note: To evaluate the MAX4231, request a MAX4231AXT free sample with the MAX4336EVKIT.
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                  |
-|----------------|-------|----------------------------------------------|
-| C6             |     0 | Through-hole capacitor (not installed)       |
-| J1             |     1 | Phono jack (side-entry PC board mount) black |
-| J2             |     1 | Stereo headphone jack (3.5mm dia)            |
-| JU1, JU2       |     2 | 2-pin headers                                |
-| R1             |     1 | 22.1k Ω ±1% resistor (0603)                  |
-| R2             |     1 | 47.5k Ω ±1% resistor (0603)                  |
-| R3, R4, R5, R7 |     4 | 100k Ω ±5% resistors (0603)                  |
-| R6             |     1 | Through-hole resistor (not installed)        |
-| U1             |     1 | MAX4336EXT, 6-pin SC70                       |
-| None           |     2 | Shunts                                       |
-| None           |     1 | MAX4336 EV kit PC board                      |
-| None           |     1 | MAX4335-MAX4338 data sheet                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C6 | 0 | Through-hole capacitor (not installed) |
+| J1 | 1 | Phono jack (side-entry PC board mount) black |
+| J2 | 1 | Stereo headphone jack (3.5mm dia) |
+| JU1, JU2 | 2 | 2-pin headers |
+| R1 | 1 | 22.1k Ω ±1% resistor (0603) |
+| R2 | 1 | 47.5k Ω ±1% resistor (0603) |
+| R3, R4, R5, R7 | 4 | 100k Ω ±5% resistors (0603) |
+| R6 | 1 | Through-hole resistor (not installed) |
+| U1 | 1 | MAX4336EXT, 6-pin SC70 |
+| None | 2 | Shunts |
+| None | 1 | MAX4336 EV kit PC board |
+| None | 1 | MAX4335-MAX4338 data sheet |
 
 Maxim Integrated Products
 
@@ -91,10 +91,10 @@ The MAX4336 EV kit provides a SHDN pin to disable the output. Table 1 lists the 
 
 ## Table 1. Shutdown Jumper Table
 
-| JUMPER   | SHUNT POSITION   | FUNCTION               |
-|----------|------------------|------------------------|
-| JU1      | Installed        | Shutdown mode enabled  |
-| JU1      | Not installed    | Shutdown mode disabled |
+| JUMPER | SHUNT POSITION | FUNCTION |
+| - | - | - |
+| JU1 | Installed | Shutdown mode enabled |
+| JU1 | Not installed | Shutdown mode disabled |
 
 ## Shutdown Current Measurement
 
@@ -116,11 +116,11 @@ Jumper JU2 removes the output DC-blocking capacitor (C5) from the circuit. Inser
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| AVX        | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Sprague    | 402-563-6866 | 402-563-6296 | www.vishay.com        |
-| TDK        | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Sprague | 402-563-6866 | 402-563-6296 | www.vishay.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Please indicate that you are using the MAX4336 when contacting these component suppliers.
 
@@ -128,10 +128,10 @@ Note: Please indicate that you are using the MAX4336 when contacting these compo
 
 ## Table 2. DC-Blocking Capacitor Jumper
 
-| JUMPER   | SHUNT POSITION   | FUNCTION                |
-|----------|------------------|-------------------------|
-| JU2      | Installed        | C5 removed from circuit |
-| JU2      | Not Installed    | C5 remains in circuit   |
+| JUMPER | SHUNT POSITION | FUNCTION |
+| - | - | - |
+| JU2 | Installed | C5 removed from circuit |
+| JU2 | Not Installed | C5 remains in circuit |
 
 ## MAX4336 Evaluation Kit
 

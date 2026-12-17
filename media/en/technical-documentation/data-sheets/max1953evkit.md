@@ -7,18 +7,18 @@ This EV kit comes with the MAX1953 and MAX1954 evaluation circuits fully assembl
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                              |
-|---------------|-------|--------------------------------------------------------------------------|
-| C1, C12       |     2 | 1µF, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K                |
-| C2            |     1 | 0.22µF, 10V X7R ceramic capacitor (0603) Kemet C0603C224M8RAC            |
-| C3            |     1 | 22µF, 16V X5R ceramic capacitor (1210) TDK C3225X5R1C226K                |
-| C4            |     1 | Not installed                                                            |
-| C5            |     1 | 180µF, 2V, 9m Ω SP capacitor Panasonic EEFSX0D181R                       |
-| C6            |     1 | 18pF ± 5%, 50V C0H ceramic capacitor (0402) Taiyo Yuden UMK105CH180JW    |
-| C7            |     1 | 470pF ± 10%, 50V X7R ceramic capacitor (0402) Taiyo Yuden UMK105BJ471KW  |
-| C8, C18       |     2 | 0.1µF ± 10%, 16V X5R ceramic capacitors (0603) Taiyo Yuden EMK107BJ104KA |
-| C9, C19       |     2 | Not installed (0603)                                                     |
-| C10           |     1 | 1500pF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H152K        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C12 | 2 | 1µF, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K |
+| C2 | 1 | 0.22µF, 10V X7R ceramic capacitor (0603) Kemet C0603C224M8RAC |
+| C3 | 1 | 22µF, 16V X5R ceramic capacitor (1210) TDK C3225X5R1C226K |
+| C4 | 1 | Not installed |
+| C5 | 1 | 180µF, 2V, 9m Ω SP capacitor Panasonic EEFSX0D181R |
+| C6 | 1 | 18pF ± 5%, 50V C0H ceramic capacitor (0402) Taiyo Yuden UMK105CH180JW |
+| C7 | 1 | 470pF ± 10%, 50V X7R ceramic capacitor (0402) Taiyo Yuden UMK105BJ471KW |
+| C8, C18 | 2 | 0.1µF ± 10%, 16V X5R ceramic capacitors (0603) Taiyo Yuden EMK107BJ104KA |
+| C9, C19 | 2 | Not installed (0603) |
+| C10 | 1 | 1500pF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H152K |
 
 Component List continued on next page.
 
@@ -49,9 +49,9 @@ Component List continued on next page.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX1953EVKIT | 0°C to +70°C | 10 µMAX      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1953EVKIT | 0°C to +70°C | 10 µMAX |
 
 ## Recommended Equipment
 
@@ -68,47 +68,47 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## MAX1953 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| C11           |     1 | 22µF ± 20%, 6.3V X5R ceramic capacitor (1206) Taiyo Yuden JMK316 BJ226ML  |
-| C14           |     1 | Not installed (0402)                                                      |
-| C15           |     1 | 270pF ± 5%, 50V C0G ceramic capacitor (0402) Taiyo Yuden UMK105 CG271JW   |
-| C16, C17      |     2 | 10µF ± 10%, 6.3V X5R ceramic capacitors (0805) Taiyo Yuden JMK212 BJ106KG |
-| C20           |     1 | 4700pF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H472K         |
-| D1, D2        |     2 | Schottky diodes (SOT23-F) Central Semiconductor CMPSH1-4                  |
-| JU1, JU2, JU4 |     3 | 2-pin headers Sullins PTC36SAAN (36-pin strip, cut to size as needed)     |
-| JU3           |     1 | 3-pin header Sullins PTC36SAAN (36-pin strip, cut to size as needed)      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C11 | 1 | 22µF ± 20%, 6.3V X5R ceramic capacitor (1206) Taiyo Yuden JMK316 BJ226ML |
+| C14 | 1 | Not installed (0402) |
+| C15 | 1 | 270pF ± 5%, 50V C0G ceramic capacitor (0402) Taiyo Yuden UMK105 CG271JW |
+| C16, C17 | 2 | 10µF ± 10%, 6.3V X5R ceramic capacitors (0805) Taiyo Yuden JMK212 BJ106KG |
+| C20 | 1 | 4700pF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H472K |
+| D1, D2 | 2 | Schottky diodes (SOT23-F) Central Semiconductor CMPSH1-4 |
+| JU1, JU2, JU4 | 3 | 2-pin headers Sullins PTC36SAAN (36-pin strip, cut to size as needed) |
+| JU3 | 1 | 3-pin header Sullins PTC36SAAN (36-pin strip, cut to size as needed) |
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| L1            |     1 | 2.7µH, 6.6A, 12m Ω inductor Coilcraft DO3316P-272HC                  |
-| L2            |     1 | 1µH, 3.6A, 20m Ω inductor TOKO 817FY-1R0M                            |
-| N1, N2        |     2 | Dual n-channel MOSFETs, 20V, 7.5A, 0.018 Ω (SO-8) Fairchild FDS6890A |
-| R1            |     1 | 7.15k Ω ± 1% resistor (0603)                                         |
-| R2, R7        |     2 | 8.06k Ω ± 1% resistors (0603)                                        |
-| R3            |     1 | 82k Ω ± 5% resistor (0603)                                           |
-| R4, R9        |     2 | Not installed (0603)                                                 |
-| R5, R10       |     2 | 2 Ω ± 5% resistors (0603)                                            |
-| R6            |     1 | 10.2k Ω ± 1% resistor (0603)                                         |
-| R8            |     1 | 27k Ω ± 5% resistor (0603)                                           |
-| U1            |     1 | Maxim MAX1954EUB                                                     |
-| U2            |     1 | Maxim MAX1953EUB                                                     |
-| -             |     4 | Shunts Sullins STC02SYAN Digi-key S9000-ND                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 2.7µH, 6.6A, 12m Ω inductor Coilcraft DO3316P-272HC |
+| L2 | 1 | 1µH, 3.6A, 20m Ω inductor TOKO 817FY-1R0M |
+| N1, N2 | 2 | Dual n-channel MOSFETs, 20V, 7.5A, 0.018 Ω (SO-8) Fairchild FDS6890A |
+| R1 | 1 | 7.15k Ω ± 1% resistor (0603) |
+| R2, R7 | 2 | 8.06k Ω ± 1% resistors (0603) |
+| R3 | 1 | 82k Ω ± 5% resistor (0603) |
+| R4, R9 | 2 | Not installed (0603) |
+| R5, R10 | 2 | 2 Ω ± 5% resistors (0603) |
+| R6 | 1 | 10.2k Ω ± 1% resistor (0603) |
+| R8 | 1 | 27k Ω ± 5% resistor (0603) |
+| U1 | 1 | Maxim MAX1954EUB |
+| U2 | 1 | Maxim MAX1953EUB |
+| - | 4 | Shunts Sullins STC02SYAN Digi-key S9000-ND |
 
 ## Component Suppliers
 
-| SUPPLIER                | COMPONENT   | PHONE        | WEBSITE               |
-|-------------------------|-------------|--------------|-----------------------|
-| Central Semiconductor   | Diodes      | 516-435-1110 | www.centralsemi.com   |
-| Coiltronics             | Inductors   | 561-752-5000 | www.coiltronics.com   |
-| Fairchild Semiconductor | MOSFETs     | 408-721-2181 | www.fairchildsemi.com |
-| Kemet                   | Capacitors  | 864-963-6300 | www.kemet.com         |
-| Murata                  | Capacitors  | 770-436-1300 | www.murata.com        |
-| Taiyo Yuden             | Capacitors  | 408-573-4150 | www.t-yuden.com       |
-| TOKO                    | Inductors   | 800-745-8656 | www.toko.com          |
-| TDK                     | Capacitors  | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | COMPONENT | PHONE | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | Diodes | 516-435-1110 | www.centralsemi.com |
+| Coiltronics | Inductors | 561-752-5000 | www.coiltronics.com |
+| Fairchild Semiconductor | MOSFETs | 408-721-2181 | www.fairchildsemi.com |
+| Kemet | Capacitors | 864-963-6300 | www.kemet.com |
+| Murata | Capacitors | 770-436-1300 | www.murata.com |
+| Taiyo Yuden | Capacitors | 408-573-4150 | www.t-yuden.com |
+| TOKO | Inductors | 800-745-8656 | www.toko.com |
+| TDK | Capacitors | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate you are using the MAX1953/MAX1954 when contacting these component suppliers.
 
@@ -185,11 +185,11 @@ An oscillation may occur in the input voltage when using the MAX1953 EV kit that
 
 ## Table 1. JU3 Positions
 
-| SHUNT LOCATION   | ILIM             |   V CS (mV) |
-|------------------|------------------|-------------|
-| Between 1 and 2  | Connected to GND |         105 |
-| None             | Unconnected      |         210 |
-| Between 2 and 3  | Connected to IN  |         320 |
+| SHUNT LOCATION | ILIM | V CS (mV) |
+| - | - | - |
+| Between 1 and 2 | Connected to GND | 105 |
+| None | Unconnected | 210 |
+| Between 2 and 3 | Connected to IN | 320 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -11,21 +11,21 @@ The MAX9725E EV kit can also be used to evaluate the MAX9725A, MAX9725B, MAX9725
 
 ## Part Selection Table
 
-| PART         | GAIN       |
-|--------------|------------|
-| MAX9725AEBC+ | -2         |
-| MAX9725BEBC+ | -1.5       |
-| MAX9725CEBC+ | -1         |
-| MAX9725DEBC+ | -4         |
+| PART | GAIN |
+| - | - |
+| MAX9725AEBC+ | -2 |
+| MAX9725BEBC+ | -1.5 |
+| MAX9725CEBC+ | -1 |
+| MAX9725DEBC+ | -4 |
 | MAX9725EEBC+ | Adjustable |
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                              |
-|--------------------|-------|--------------------------------------------------------------------------|
-| C1, C2, C3, C5, C6 |     5 | 1µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K        |
-| C4                 |     1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K      |
-| FB1, FB2, FB3      |     3 | 120 Ω at 100MHz, 25m Ω DCR, 3A ferrite beads (0603) Murata BLM18SG121TN1 |
-| JU1                |     1 | 2-pin header                                                             |
-| OUT                |     1 | Stereo headphone jack (3.5mm)                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3, C5, C6 | 5 | 1µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K |
+| C4 | 1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
+| FB1, FB2, FB3 | 3 | 120 Ω at 100MHz, 25m Ω DCR, 3A ferrite beads (0603) Murata BLM18SG121TN1 |
+| JU1 | 1 | 2-pin header |
+| OUT | 1 | Stereo headphone jack (3.5mm) |
 
 ## Features
 
@@ -38,25 +38,25 @@ The MAX9725E EV kit can also be used to evaluate the MAX9725A, MAX9725B, MAX9725
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9725EEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                                        |
-|------------------|-------|----------------------------------------------------------------------------------------------------|
-| OUTL, OUTR, SGND |     0 | Not installed, test points                                                                         |
-| R1, R2, R5       |     3 | 10k Ω ±1% resistors (0603)                                                                         |
-| R3, R4           |     2 | 18.2k Ω ±1% resistors (0603)                                                                       |
-| U1               |     1 | Fixed-gain, stereo headphone amplifier (12-bump UCSP™, 1.54mm x 2.02mm x 0.6mm) Maxim MAX9725EEBC+ |
-| -                |     1 | Shunt (JU1)                                                                                        |
-| -                |     1 | PCB: MAX9725E Evaluation Kit+                                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| OUTL, OUTR, SGND | 0 | Not installed, test points |
+| R1, R2, R5 | 3 | 10k Ω ±1% resistors (0603) |
+| R3, R4 | 2 | 18.2k Ω ±1% resistors (0603) |
+| U1 | 1 | Fixed-gain, stereo headphone amplifier (12-bump UCSP™, 1.54mm x 2.02mm x 0.6mm) Maxim MAX9725EEBC+ |
+| - | 1 | Shunt (JU1) |
+| - | 1 | PCB: MAX9725E Evaluation Kit+ |
 
 ## Component Supplier
 
-| SUPPLIER              | PHONE        | WEBSITE        |
-|-----------------------|--------------|----------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
 
 Note: Indicate that you are using the MAX9725E when contacting this component supplier.
@@ -109,10 +109,10 @@ Jumper JU1 controls the shutdown pin ( SHDN )  of  the MAX9725E that enables and
 
 ## Table 1. Jumper JU1 Shutdown Selection
 
-| SHUNT POSITION   | SHDN PIN                    | MAX9725E FUNCTION   |
-|------------------|-----------------------------|---------------------|
-| Installed        | Connected to VDD            | Enabled             |
-| Not installed    | Connected to GND through R5 | Disabled            |
+| SHUNT POSITION | SHDN PIN | MAX9725E FUNCTION |
+| - | - | - |
+| Installed | Connected to VDD | Enabled |
+| Not installed | Connected to GND through R5 | Disabled |
 
 ## Gain Setting
 
@@ -120,10 +120,10 @@ The default gain-setting resistors (R1-R4) configure the gain for both left and 
 
 ## Table 2. Component Function
 
-| CHANNEL   | RIN   | RFB   | CIN   |
-|-----------|-------|-------|-------|
-| Right     | R2    | R3    | C6    |
-| Left      | R1    | R4    | C5    |
+| CHANNEL | RIN | RFB | CIN |
+| - | - | - | - |
+| Right | R2 | R3 | C6 |
+| Left | R1 | R4 | C5 |
 
 <!-- formula-not-decoded -->
 

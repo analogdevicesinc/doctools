@@ -5,15 +5,15 @@ The MAX9814 evaluation kit (EV kit) is a fully assembled and tested PCB that is 
 
 The MAX9814 EV kit operates over a 2.7V to 5.5V range. The EV kit also features low quiescent current, and shutdown control to minimize power consumption. The MAX9814 IC is available in a 14-pin TDFN (3mm x 3mm x 0.8mm) exposed paddle package.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| C1            |     1 | 0.22µF ±10%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J224K |
-| C2, C7, C9    |     3 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K  |
-| C3            |     1 | 0.047µF ±10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E223K |
-| C4            |     1 | 0.022µF ±10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E223K |
-| C5            |     1 | 2.2µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225K  |
-| C6            |     1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R1A105KB   |
-| C8            |     1 | 0.47µF ±10%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J474K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.22µF ±10%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J224K |
+| C2, C7, C9 | 3 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K |
+| C3 | 1 | 0.047µF ±10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E223K |
+| C4 | 1 | 0.022µF ±10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E223K |
+| C5 | 1 | 2.2µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225K |
+| C6 | 1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R1A105KB |
+| C8 | 1 | 0.47µF ±10%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J474K |
 
 <!-- image -->
 
@@ -29,30 +29,30 @@ Features
 
 ## Ordering Information
 
-| PART          | TEMP RANGE    | IC PACKAGE   |
-|---------------|---------------|--------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX9814EVKIT+ | 0°C to +70°C* | 14 TDFN-EP** |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                          |
-|---------------|-------|--------------------------------------|
-| J1            |     1 | Nonswitched PC-mount RCA jack, black |
-| J2            |     1 | Nonswitched PC-mount RCA jack, red   |
-| JU1, JU2, JU3 |     3 | 3-pin headers                        |
-| JU4, JU5, JU6 |     3 | 2-pin headers                        |
-| R1            |     1 | 150k Ω ±1% resistor (0402)           |
-| R2            |     1 | 100k Ω ±1% resistor (0402)           |
-| R3            |     1 | 2.21k Ω ±1% resistor (0402)          |
-| U1            |     1 | MAX9814ETD+ (14-pin TDFN)            |
-| -             |     6 | Shunts (JU1-JU6)                     |
-| -             |     1 | PCB: MAX9814 Evaluation Kit          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | Nonswitched PC-mount RCA jack, black |
+| J2 | 1 | Nonswitched PC-mount RCA jack, red |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| JU4, JU5, JU6 | 3 | 2-pin headers |
+| R1 | 1 | 150k Ω ±1% resistor (0402) |
+| R2 | 1 | 100k Ω ±1% resistor (0402) |
+| R3 | 1 | 2.21k Ω ±1% resistor (0402) |
+| U1 | 1 | MAX9814ETD+ (14-pin TDFN) |
+| - | 6 | Shunts (JU1-JU6) |
+| - | 1 | PCB: MAX9814 Evaluation Kit |
 
 ## Component Supplier
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| TDK Corp.  | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9814 when contacting this component supplier.
 
@@ -117,11 +117,11 @@ removing the shunt on jumper JU1 and connecting an external controller to the SH
 
 Table 1. Shutdown Configuration (JU1)
 
-| SHUNT POSITION   | SHDN PIN         | EV KIT FUNCTION                    |
-|------------------|------------------|------------------------------------|
-| 1-2              | Connected to VCC | MAX9814 enabled                    |
-| 2-3              | Connected to GND | MAX9814 disabled                   |
-| -                | Not connected    | SHDN driven by external controller |
+| SHUNT POSITION | SHDN PIN | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | Connected to VCC | MAX9814 enabled |
+| 2-3 | Connected to GND | MAX9814 disabled |
+| - | Not connected | SHDN driven by external controller |
 
 ## Gain Control
 
@@ -129,11 +129,11 @@ The MAX9814 maximum signal gain can be configured to 40dB, 50dB, or 60dB. Jumper
 
 Table 2. Gain Control Configuration (JU2)
 
-| SHUNT POSITION   | GAIN PIN         |   MAXIMUM GAIN (dB) |
-|------------------|------------------|---------------------|
-| 1-2              | Connected to VCC |                  40 |
-| 2-3              | Connected to GND |                  50 |
-| -                | Not connected    |                  60 |
+| SHUNT POSITION | GAIN PIN | MAXIMUM GAIN (dB) |
+| - | - | - |
+| 1-2 | Connected to VCC | 40 |
+| 2-3 | Connected to GND | 50 |
+| - | Not connected | 60 |
 
 ## MAX9814 Evaluation Kit
 
@@ -143,11 +143,11 @@ Jumper JU3 sets the ratio of the attack time to the release time of the MAX9814 
 
 ## Table 3. Attack/Release Ratio Configuration (JU3)
 
-| SHUNT POSITION   | ATTACK/RELEASE PIN   | ATTACK/RELEASE RATIO   |
-|------------------|----------------------|------------------------|
-| 2-3              | Connected to GND     | 1:500                  |
-| 1-2              | Connected to VCC     | 1:2000                 |
-| -                | Not connected        | 1:4000                 |
+| SHUNT POSITION | ATTACK/RELEASE PIN | ATTACK/RELEASE RATIO |
+| - | - | - |
+| 2-3 | Connected to GND | 1:500 |
+| 1-2 | Connected to VCC | 1:2000 |
+| - | Not connected | 1:4000 |
 
 Jumpers JU4, JU5, and JU6 configure the attack time. Capacitor C4 sets the attack time to 53µs. To increase the attack time, configure the shunts on JU4, JU5, and/or JU6, which change the total capacitance connected at the MAX9814 CT pin. See Table 4 for jumpers JU4, JU5, and JU6 configurations. Table 5 lists the attack/release times. The attack time can be estimated using the following equation:
 
@@ -157,22 +157,22 @@ where CCT is in farads and the total connected capacitance.
 
 Table 4. Attack Time Configuration (JU4, JU5, and JU6)
 
-| JU4 SHUNT POSITION   | JU5 SHUNT POSITION   | JU6 SHUNT POSITION   |   CT PIN CAPACITANCE (µF) |   ATTACK TIME (µs) |
-|----------------------|----------------------|----------------------|---------------------------|--------------------|
-| Not installed        | Not installed        | Not installed        |                     0.022 |                 53 |
-| Installed            | Not installed        | Not installed        |                     0.069 |                166 |
-| Installed            | Installed            | Not installed        |                     0.169 |                406 |
-| Installed            | Installed            | Installed            |                     0.389 |                937 |
+| JU4 SHUNT POSITION | JU5 SHUNT POSITION | JU6 SHUNT POSITION | CT PIN CAPACITANCE (µF) | ATTACK TIME (µs) |
+| - | - | - | - | - |
+| Not installed | Not installed | Not installed | 0.022 | 53 |
+| Installed | Not installed | Not installed | 0.069 | 166 |
+| Installed | Installed | Not installed | 0.169 | 406 |
+| Installed | Installed | Installed | 0.389 | 937 |
 
 Table 5. Attack/Release Times
 
-| ATTACK TIME (µs)   | RELEASE TIMES (ms)   | RELEASE TIMES (ms)   | RELEASE TIMES (ms)   |
-|--------------------|----------------------|----------------------|----------------------|
-| ATTACK TIME (µs)   | 1:500                | 1:2000               | 1:4000               |
-| 53                 | 26.4                 | 105.6                | 211.2                |
-| 166                | 83                   | 332                  | 664                  |
-| 406                | 203                  | 812                  | 1624                 |
-| 937                | 468                  | 1874                 | 3748                 |
+| ATTACK TIME (µs) | RELEASE TIMES (ms) | RELEASE TIMES (ms) | RELEASE TIMES (ms) |
+| - | - | - | - |
+| ATTACK TIME (µs) | 1:500 | 1:2000 | 1:4000 |
+| 53 | 26.4 | 105.6 | 211.2 |
+| 166 | 83 | 332 | 664 |
+| 406 | 203 | 812 | 1624 |
+| 937 | 468 | 1874 | 3748 |
 
 <!-- image -->
 

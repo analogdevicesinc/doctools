@@ -43,20 +43,20 @@ The  HmC994Apm5e  is  a  GaAs  pHemT  mmiC Distributed wideband power Amplifier 
 
 ## Electrical Specifications, T A = +25° C, Vdd = +10V, Vgg2=3.5V Idd = 250 mA  [1]
 
-| parameter                                             | min.   | Typ.    | max.   | min.   | Typ.    | max.   | min.   | Typ..   | max.   | Units   |
-|-------------------------------------------------------|--------|---------|--------|--------|---------|--------|--------|---------|--------|---------|
-| frequency range                                       |        | DC - 10 |        |        | 10 - 20 |        |        | 20 - 28 |        | GHz     |
-| Gain                                                  | 12     | 14      |        | 12     | 15      |        | 13     | 16      |        | dB      |
-| Gain flatness                                         |        | ±0.5    |        |        | ±0.5    |        |        | ±0.5    |        | dB      |
-| Gain Variation over Temperature                       |        | 0.008   |        |        | 0.011   |        |        | 1.016   |        | dB/ °C  |
-| input return loss                                     |        | 12      |        |        | 12      |        |        | 12      |        | dB      |
-| output return loss                                    |        | 25      |        |        | 22      |        |        | 20      |        | dB      |
-| output power for 1 dB Compression (p1dB)              | 26     | 28      |        | 26     | 28      |        | 25     | 27      |        | dBm     |
-| saturated output power (psat)                         |        | 30      |        |        | 29.5    |        |        | 28      |        | dBm     |
-| output Third order intercept (ip3) pout/tone = +16dBm |        | 40      |        |        | 38      |        |        | 36      |        | dBm     |
-| noise figure                                          |        | 4       |        |        | 3.5     |        |        | 4       |        | dB      |
-| supply Current (idd)                                  |        | 250     |        |        | 250     |        |        | 250     |        | mA      |
-| supply Voltage (Vdd)                                  | 8      | 10      | 11     | 8      | 10      | 11     | 8      | 10      | 11     | V       |
+| parameter | min. | Typ. | max. | min. | Typ. | max. | min. | Typ.. | max. | Units |
+| - | - | - | - | - | - | - | - | - | - | - |
+| frequency range |  | DC - 10 |  |  | 10 - 20 |  |  | 20 - 28 |  | GHz |
+| Gain | 12 | 14 |  | 12 | 15 |  | 13 | 16 |  | dB |
+| Gain flatness |  | ±0.5 |  |  | ±0.5 |  |  | ±0.5 |  | dB |
+| Gain Variation over Temperature |  | 0.008 |  |  | 0.011 |  |  | 1.016 |  | dB/ °C |
+| input return loss |  | 12 |  |  | 12 |  |  | 12 |  | dB |
+| output return loss |  | 25 |  |  | 22 |  |  | 20 |  | dB |
+| output power for 1 dB Compression (p1dB) | 26 | 28 |  | 26 | 28 |  | 25 | 27 |  | dBm |
+| saturated output power (psat) |  | 30 |  |  | 29.5 |  |  | 28 |  | dBm |
+| output Third order intercept (ip3) pout/tone = +16dBm |  | 40 |  |  | 38 |  |  | 36 |  | dBm |
+| noise figure |  | 4 |  |  | 3.5 |  |  | 4 |  | dB |
+| supply Current (idd) |  | 250 |  |  | 250 |  |  | 250 |  | mA |
+| supply Voltage (Vdd) | 8 | 10 | 11 | 8 | 10 | 11 | 8 | 10 | 11 | V |
 
 [1] Adjust Vgg1 to achieve idd = 250 mA typical; Vgg1 = -0.50V typical.
 
@@ -304,16 +304,16 @@ Igg2 vs Input Power
 
 ## Absolute Maximum Ratings
 
-| Drain Bias Voltage (Vdd)                                    | +12 Vdc                     |
-|-------------------------------------------------------------|-----------------------------|
-| Gate Bias Voltage (Vgg1)                                    | -3 to 0 Vdc                 |
-| Gate Bias Voltage (Vgg2)                                    | 2.5V min up to (Vdd - 5.5V) |
-| rf input power (rfin)                                       | +25 dBm                     |
-| Continuous pdiss (T= 85 °C) (derate 38.9 mw/°C above 85 °C) | 3.5w                        |
-| output load Vswr                                            | 7:1                         |
-| storage Temperature                                         | -65 to 150°C                |
-| operating Temperature                                       | -40 to 85 °C                |
-| esD sensitivity (HBm)                                       | Class 0B, passed 150V.      |
+| Drain Bias Voltage (Vdd) | +12 Vdc |
+| - | - |
+| Gate Bias Voltage (Vgg1) | -3 to 0 Vdc |
+| Gate Bias Voltage (Vgg2) | 2.5V min up to (Vdd - 5.5V) |
+| rf input power (rfin) | +25 dBm |
+| Continuous pdiss (T= 85 °C) (derate 38.9 mw/°C above 85 °C) | 3.5w |
+| output load Vswr | 7:1 |
+| storage Temperature | -65 to 150°C |
+| operating Temperature | -40 to 85 °C |
+| esD sensitivity (HBm) | Class 0B, passed 150V. |
 
 ## Outline Drawing
 
@@ -323,9 +323,9 @@ PKG-005068
 
 ## Package Information
 
-| part number   | package Body material                        | lead finish   | msl rating [1]   | package marking   |
-|---------------|----------------------------------------------|---------------|------------------|-------------------|
-| HmC994Apm5e   | roHs-compliant low stress pre-molded plastic | nipdAu        | msl3             | HmC994A           |
+| part number | package Body material | lead finish | msl rating [1] | package marking |
+| - | - | - | - | - |
+| HmC994Apm5e | roHs-compliant low stress pre-molded plastic | nipdAu | msl3 | HmC994A |
 
 ## HMC994APM5E
 
@@ -335,8 +335,8 @@ v05.0823
 
 ## Reliability Information
 
-| maximum Channel Temperature                   | 175 °C    |
-|-----------------------------------------------|-----------|
+| maximum Channel Temperature | 175 °C |
+| - | - |
 | Thermal resistance (channel to ground paddle) | 25.7 °C/w |
 
 <!-- image -->
@@ -351,17 +351,17 @@ Dimensions shown in millimeters
 
 ## Pin Descriptions
 
-| pin number                                                  | function    | Description                                                                                                                                               | interface schematic   |
-|-------------------------------------------------------------|-------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------|
-| 1, 4, 6, 8, 9, 14, 16, 17, 20, 22, 24,25, 32 package Bottom | GnD         | These pins & exposed ground paddle must be con- nected to rf/DC ground.                                                                                   |                       |
-| 2                                                           | VGG2        | Gate control 2 for amplifier. Attach bypass capacitor per application circuit herein. for nominal operation +3.5V should be applied to Vgg2               |                       |
-| 3, 7, 10, 11, 12, 18, 19, 23, 26, 27, 28, 31                | n/C         | no connection required. These pins may be con- nected to rf/DC ground without affecting perfor- mance.                                                    |                       |
-| 5                                                           | rfin        | This pin is DC coupled and matched to 50 ohms. Blocking capacitor is required.                                                                            |                       |
-| 13                                                          | Vgg1        | Gate control 1 for amplifier. Attach bypass capacitor per application circuit herein. please follow 'mmiC Amplifier Biasing proceedure' application note. |                       |
-| 15                                                          | ACG3        | low frequency termination. Attach bypass capacitor per application circuit herein.                                                                        |                       |
-| 21                                                          | rfoUT & Vdd | rf output for amplifier. Connect DC bias (Vdd) net- work to provide drain current (idd). see application circuit herein.                                  |                       |
-| 29                                                          | ACG2        | low frequency termination. Attach bypass capacitor per application circuit herein                                                                         |                       |
-| 30                                                          | ACG1        | low frequency termination. Attach bypass capacitor per application circuit herein                                                                         |                       |
+| pin number | function | Description | interface schematic |
+| - | - | - | - |
+| 1, 4, 6, 8, 9, 14, 16, 17, 20, 22, 24,25, 32 package Bottom | GnD | These pins & exposed ground paddle must be con- nected to rf/DC ground. |  |
+| 2 | VGG2 | Gate control 2 for amplifier. Attach bypass capacitor per application circuit herein. for nominal operation +3.5V should be applied to Vgg2 |  |
+| 3, 7, 10, 11, 12, 18, 19, 23, 26, 27, 28, 31 | n/C | no connection required. These pins may be con- nected to rf/DC ground without affecting perfor- mance. |  |
+| 5 | rfin | This pin is DC coupled and matched to 50 ohms. Blocking capacitor is required. |  |
+| 13 | Vgg1 | Gate control 1 for amplifier. Attach bypass capacitor per application circuit herein. please follow 'mmiC Amplifier Biasing proceedure' application note. |  |
+| 15 | ACG3 | low frequency termination. Attach bypass capacitor per application circuit herein. |  |
+| 21 | rfoUT & Vdd | rf output for amplifier. Connect DC bias (Vdd) net- work to provide drain current (idd). see application circuit herein. |  |
+| 29 | ACG2 | low frequency termination. Attach bypass capacitor per application circuit herein |  |
+| 30 | ACG1 | low frequency termination. Attach bypass capacitor per application circuit herein |  |
 
 ## HMC994APM5E
 
@@ -393,22 +393,22 @@ CTNL  =  VGG2
 
 ## Evaluation Order Information
 
-| item                | Contents                   | part number       |
-|---------------------|----------------------------|-------------------|
+| item | Contents | part number |
+| - | - | - |
 | evaluation pCB only | HmC994Apm5e evaluation pCB | eV1HmC994Apm5 [1] |
 
 ## List of Materials for Evaluation Board EV1HMC994APM5
 
-| item     | Description                  |
-|----------|------------------------------|
-| J1, J2   | pCB mount K Connector        |
-| J3, J4   | DC pins Connector            |
-| C1 - C4  | 100 pf Capacitor, 0402 pkg.  |
-| C5 - C8  | 0.01uf Capacitor, 0402 pkg.  |
-| C9 - C11 | 4.7 uf Capacitor, Tantalum.  |
-| r1       | 0 ohm resistor, 0402 pkg.    |
-| U1       | HmC994Apm5e                  |
-| pCB [1]  | 600-01711-00 evaluation pCB. |
+| item | Description |
+| - | - |
+| J1, J2 | pCB mount K Connector |
+| J3, J4 | DC pins Connector |
+| C1 - C4 | 100 pf Capacitor, 0402 pkg. |
+| C5 - C8 | 0.01uf Capacitor, 0402 pkg. |
+| C9 - C11 | 4.7 uf Capacitor, Tantalum. |
+| r1 | 0 ohm resistor, 0402 pkg. |
+| U1 | HmC994Apm5e |
+| pCB [1] | 600-01711-00 evaluation pCB. |
 
 The circuit board used in the application should use rf circuit  design  techniques.  signal  lines  should have 50 ohm impedance while the package ground leads  and  exposed  paddle  should  be  connected directly to the ground plane similar to that shown. A sufficient number of via holes should be used to connect  the  top  and  bottom  ground  planes.  The evaluation  circuit  board  shown  is  available  from Analog Devices upon request.
 

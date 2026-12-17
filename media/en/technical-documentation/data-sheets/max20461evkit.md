@@ -171,28 +171,28 @@ Switch  SW1  allows  the  user  to  set  the  voltage  on  the HVEN, ENBUCK, SYN
 
 ## Table 1. Stand-Alone Configuration Example
 
-| PIN NAME   | RESISTOR   | VALUE   | DESCRIPTION                                                                                                              |
-|------------|------------|---------|--------------------------------------------------------------------------------------------------------------------------|
-| CONFIG1    | R2         | 0Ω      | Spread Spectrum: ON; SYNC as Input; fSW = 2.2MHz Note: If Sync is an Input, tie SYNC to GND if no external clock is used |
-| CONFIG2    | R3         | 15kΩ    | GAIN[3:0] = 1100                                                                                                         |
-| CONFIG3    | R4         | 3.9kΩ   | GAIN[4] = 1; ILIM = 3.04A (min); CC Pullup Mode = 3.0A Note: Gain programmed with this configuration is 28               |
+| PIN NAME | RESISTOR | VALUE | DESCRIPTION |
+| - | - | - | - |
+| CONFIG1 | R2 | 0Ω | Spread Spectrum: ON; SYNC as Input; fSW = 2.2MHz Note: If Sync is an Input, tie SYNC to GND if no external clock is used |
+| CONFIG2 | R3 | 15kΩ | GAIN[3:0] = 1100 |
+| CONFIG3 | R4 | 3.9kΩ | GAIN[4] = 1; ILIM = 3.04A (min); CC Pullup Mode = 3.0A Note: Gain programmed with this configuration is 28 |
 
 ## Table 2. External Header
 
-|   J1 PIN | NAME           | DESCRIPTION                                                                                   |
-|----------|----------------|-----------------------------------------------------------------------------------------------|
-|        1 | 3V3            | 3.3V Supply (Input)                                                                           |
-|        2 | SYNC           | Buck Regulator Synchronization Pin (Input/Output)                                             |
-|        3 | CDP/DCP        | Charge Detection Configuration Pin (Input)                                                    |
-|        4 | HVEN           | IC Enable (Active High, Input)                                                                |
-|        5 | ENBUCK         | DC-DC Enable (Active High, Input)                                                             |
-|        6 | FAULT          | FAULT indicator (Active Low, Open Drain, Output)                                              |
-|        7 | INT ( ATTACH ) | I 2C interrupt (Active Low, Open Drain, Output)                                               |
-|        8 | CC_POL(SHIELD) | CC Polarity Output Pin (Open Drain, Output) Logic-low for Rd on CC2, logic-high for Rd on CC1 |
-|        9 | SCL            | I 2C Clock                                                                                    |
-|       10 | SDA            | I 2C Data                                                                                     |
-|       11 | GND            | EV Kit Ground                                                                                 |
-|       12 | GND            | EV Kit Ground                                                                                 |
+| J1 PIN | NAME | DESCRIPTION |
+| - | - | - |
+| 1 | 3V3 | 3.3V Supply (Input) |
+| 2 | SYNC | Buck Regulator Synchronization Pin (Input/Output) |
+| 3 | CDP/DCP | Charge Detection Configuration Pin (Input) |
+| 4 | HVEN | IC Enable (Active High, Input) |
+| 5 | ENBUCK | DC-DC Enable (Active High, Input) |
+| 6 | FAULT | FAULT indicator (Active Low, Open Drain, Output) |
+| 7 | INT ( ATTACH ) | I 2C interrupt (Active Low, Open Drain, Output) |
+| 8 | CC_POL(SHIELD) | CC Polarity Output Pin (Open Drain, Output) Logic-low for Rd on CC2, logic-high for Rd on CC1 |
+| 9 | SCL | I 2C Clock |
+| 10 | SDA | I 2C Data |
+| 11 | GND | EV Kit Ground |
+| 12 | GND | EV Kit Ground |
 
 Evaluates: MAX20461
 
@@ -204,16 +204,16 @@ Connect a battery voltage supply between V BAT and GND test loops, and connect a
 
 ## Table 3. External Switch
 
-| SW1 PIN   |   POSITION | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-|-----------|------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| HVEN      |          0 | Device Disabled                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| HVEN      |          1 | Device Enabled                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| ENBUCK    |          0 | Buck Output Disabled                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| ENBUCK    |          1 | Buck Output Enabled                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| SYNC      |          0 | SYNC Pin Functions: 1) The primary function is synchronization with another DC/DC converter. In this case, leave SYNC in the 0 position (100kΩ to GND) and connect the SYNC signal to another DC/DC converter synchronization signal, if needed. For instance, another MAX20461 EVKIT can be used. 2) The second function on the SYNC pin is to configure MAX20461 when operating as a Type-A source only (Type-A mode only is achieved by setting CC_ENB = 1 through I 2 C, which disables Type-C detection). This option is rarely used because MAX20461 targets Type-C ports; however, it can be used for debugging. Leave in this position when SYNC is an output (default). When SYNC is an input and set to logic-low with CC_ENB = 1, SKIP mode operation of the DC/DC converter in light-load/no-load conditions is enabled. |
-| SYNC      |          1 | When SYNC is an input and is in this position with CC_ENB = 1, forced-PWM operation is enabled                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| CDP/DCP   |          0 | Preload CD[1:0] = b00 (SDP mode) on startup                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| CDP/DCP   |          1 | Override CD[1:0] to auto-CDP mod e                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| SW1 PIN | POSITION | DESCRIPTION |
+| - | - | - |
+| HVEN | 0 | Device Disabled |
+| HVEN | 1 | Device Enabled |
+| ENBUCK | 0 | Buck Output Disabled |
+| ENBUCK | 1 | Buck Output Enabled |
+| SYNC | 0 | SYNC Pin Functions: 1) The primary function is synchronization with another DC/DC converter. In this case, leave SYNC in the 0 position (100kΩ to GND) and connect the SYNC signal to another DC/DC converter synchronization signal, if needed. For instance, another MAX20461 EVKIT can be used. 2) The second function on the SYNC pin is to configure MAX20461 when operating as a Type-A source only (Type-A mode only is achieved by setting CC_ENB = 1 through I 2 C, which disables Type-C detection). This option is rarely used because MAX20461 targets Type-C ports; however, it can be used for debugging. Leave in this position when SYNC is an output (default). When SYNC is an input and set to logic-low with CC_ENB = 1, SKIP mode operation of the DC/DC converter in light-load/no-load conditions is enabled. |
+| SYNC | 1 | When SYNC is an input and is in this position with CC_ENB = 1, forced-PWM operation is enabled |
+| CDP/DCP | 0 | Preload CD[1:0] = b00 (SDP mode) on startup |
+| CDP/DCP | 1 | Override CD[1:0] to auto-CDP mod e |
 
 ## Type-C Functionality
 
@@ -225,17 +225,17 @@ The CC\_POL pin is an open-drain output that asserts high when Rd is detected on
 
 ## Table 4. J5 Jumper Positions
 
-| JUMPER POSITION   | DESCRIPTION                                        |
-|-------------------|----------------------------------------------------|
-| 1-2               | CC2 pulled to ground through a 1.2kΩ resistor (Ra) |
-| 2-3               | CC2 pulled to ground through a 5.1kΩ resistor (Rd) |
+| JUMPER POSITION | DESCRIPTION |
+| - | - |
+| 1-2 | CC2 pulled to ground through a 1.2kΩ resistor (Ra) |
+| 2-3 | CC2 pulled to ground through a 5.1kΩ resistor (Rd) |
 
 ## Table 5. J6 Jumper Positions
 
-| JUMPER POSITION   | DESCRIPTION                                        |
-|-------------------|----------------------------------------------------|
-| 1-2               | CC1 pulled to ground through a 1.2kΩ resistor (Ra) |
-| 2-3               | CC1 pulled to ground through a 5.1kΩ resistor (Rd) |
+| JUMPER POSITION | DESCRIPTION |
+| - | - |
+| 1-2 | CC1 pulled to ground through a 1.2kΩ resistor (Ra) |
+| 2-3 | CC1 pulled to ground through a 5.1kΩ resistor (Rd) |
 
 Evaluates: MAX20461
 
@@ -255,57 +255,57 @@ USB traces must be routed as a 90Ω differential pair with an appropriate keep-o
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
-| MAX20461EVKIT# | EVKIT  |
+| PART | TYPE |
+| - | - |
+| MAX20461EVKIT# | EVKIT |
 
 # denotes RoHS-compliant.
 
 ## MAX20461 EV Kit Bill of Materials
 
-| REFERENCE              |   QTY | DESCRIPTION                                  | MANUFACTURER NUMBER   | MANUFACTURER         |
-|------------------------|-------|----------------------------------------------|-----------------------|----------------------|
-| C1                     |     1 | Ceramic Capacitor (0402) 2200PF 50V X7R 0402 | Murata                | GCM155R71H222KA37D   |
-| C2                     |     1 | Electrolytic Capacitor (SMD) 47uF 25V 20%    | Panasonic             | EEE-HC1E470XP        |
-| C3                     |     1 | Ceramic Capacitor (0402) 0.22uF 35V 10% X7R  | TDK                   | CGA2B1X7R1V224KC     |
-| C4, C15                |     2 | Ceramic Capacitor (0603) 1uF 16V 10% X7R     | TDK                   | CGA3E1X7R1C105K080AC |
-| C5                     |     1 | Ceramic Capacitor (1206)10uF 50V 10% X7R     | TDK                   | CGA5L1X7R1H106K      |
-| C6                     |     1 | DNI                                          | DNI                   | DNI                  |
-| C7                     |     1 | Ceramic Capacitor (1210) 22uF 25V 10% X7R    | Murata                | GRM32ER71E226KE5L    |
-| C8                     |     1 | Ceramic Capacitor (0603) 2.2uF 16V 10% X7S   | TDK                   | CGA3E1X7S1C225K080AC |
-| C10-11                 |     2 | DNI                                          | DNI                   | DNI                  |
-| C12, C20               |     2 | Ceramic Capacitor (0402) 0.1uF 50V 10% X7R   | TDK                   | CGA2B3X7R1H104K050BB |
-| C13-14                 |     2 | DNI                                          | DNI                   | DNI                  |
-| C17                    |     4 | DNI                                          | DNI                   | DNI                  |
-| C19                    |     1 | Ceramic Capacitor (0805) 1uF 25V 10% X7R     | Murata                | GCM21BR71E105KA56L   |
-| D1                     |     1 | Schottky Diode (SMB) 3A 60V                  | Diodes Inc            | B360B-13-F           |
-| USB_5V, GND, VBAT, GND |     4 | Loop Testpoints                              | Keystone              | 5024                 |
-| VCONN                  |     1 | Mini Test Point                              | Keystone              | 5002                 |
-| J1                     |     1 | 1 row, 12 pos, .100" Gold Header             | TE Connectivity       | 5-146858-1           |
-| J2                     |     1 | USB Type C Receptical                        | Wurth                 | 632723x00011         |
-| J3                     |     1 | USB-A Plug                                   | Kycon                 | KUSBX-SMT2AP5S-B     |
-| J5, J6                 |     2 | 1 row, 3 pos, .100" Gold Header              | TE Connectivity       | 5-146858-1           |
-| L1                     |     1 | Ferrite Bead (1206) 3A                       | Wurth                 | 742792121            |
-| L2                     |     1 | Ferrite Bead (1806) 6A                       | Murata                | BLM41P600S           |
-| L3-4, L6-L7            |     4 | Resistor (0402) SHORT                        | Panasonic             | ERJ-2GE0R00X         |
-| L5                     |     1 | Inductor, 1.5uH, 8.5A Isat                   | Coilcraft             | XEL4030-152MEB       |
-| R1                     |     1 | Resistor (1206) .033 Ω 1%, 0.75W, 50ppm      | Susumu                | KRL1632E-M-R033-F-T5 |
-| R2, R8-14              |     8 | Resistor (0402) 100k Ohm 5%                  | Vishay Dale           | CRCW0402100KJNED     |
-| R3-4, R15-16           |     5 | DNI                                          | DNI                   | DNI                  |
-| R18, R20               |     2 | Resistor (0402) 5.1k Ohm 1% 1/16W            | Vishay Dale           | CRCW04025K10FKED     |
-| R19, R21               |     2 | Resistor (0402) 1.2k Ohm 1% 1/16W            | Vishay Dale           | CRCW04021K20FKED     |
-| R22                    |     1 | DNI                                          | DNI                   | DNI                  |
-| R23                    |     1 | Resistor (1206) SHORT 1/4W                   | Vishay Dale           | CRCW12060000Z0EC     |
-| SW1                    |     1 | 1.27mm Pitch DIP Switch                      | C&K Components        | TDA04H0SB1R          |
-| Q1                     |     1 | 30V, 3.5A NMOS                               | ON Semi               | NTGS4141NT1G         |
-| U1                     |     1 | USB Type-C DFP Controller and Buck Converter | Maxim Integrated      | MAX20461ATJA/V+      |
-| PACK-OUT               |     1 | USB Type-C to Type-A adapter                 | Tripp Lite            | U428-000-F           |
-| PACK-OUT               |     1 | 2m USB-A Extension Cable                     | Qualtek               | 3021057-02M          |
-| PACK-OUT               |     1 | USB-A Plug                                   | Kycon                 | KUSBX-SMT2AP5S-B     |
-| PACK-OUT               |     2 | 3.5Ω 10W 1% Resistor                         | Vishay Dale           | RS0103R500FE12       |
-| PACK-OUT               |     1 | USB to I2C Interface                         | Maxim Integrated      | MINIQUSB+            |
-| PACK-OUT               |     2 | Shunt Jumper 0.1"                            | 3M                    | 969102-0000-DA       |
-| PACK-OUT               |     1 | Jumper Wires F-F 15cm 10PK                   | MikroElektronika      | MIKROE-511           |
+| REFERENCE | QTY | DESCRIPTION | MANUFACTURER NUMBER | MANUFACTURER |
+| - | - | - | - | - |
+| C1 | 1 | Ceramic Capacitor (0402) 2200PF 50V X7R 0402 | Murata | GCM155R71H222KA37D |
+| C2 | 1 | Electrolytic Capacitor (SMD) 47uF 25V 20% | Panasonic | EEE-HC1E470XP |
+| C3 | 1 | Ceramic Capacitor (0402) 0.22uF 35V 10% X7R | TDK | CGA2B1X7R1V224KC |
+| C4, C15 | 2 | Ceramic Capacitor (0603) 1uF 16V 10% X7R | TDK | CGA3E1X7R1C105K080AC |
+| C5 | 1 | Ceramic Capacitor (1206)10uF 50V 10% X7R | TDK | CGA5L1X7R1H106K |
+| C6 | 1 | DNI | DNI | DNI |
+| C7 | 1 | Ceramic Capacitor (1210) 22uF 25V 10% X7R | Murata | GRM32ER71E226KE5L |
+| C8 | 1 | Ceramic Capacitor (0603) 2.2uF 16V 10% X7S | TDK | CGA3E1X7S1C225K080AC |
+| C10-11 | 2 | DNI | DNI | DNI |
+| C12, C20 | 2 | Ceramic Capacitor (0402) 0.1uF 50V 10% X7R | TDK | CGA2B3X7R1H104K050BB |
+| C13-14 | 2 | DNI | DNI | DNI |
+| C17 | 4 | DNI | DNI | DNI |
+| C19 | 1 | Ceramic Capacitor (0805) 1uF 25V 10% X7R | Murata | GCM21BR71E105KA56L |
+| D1 | 1 | Schottky Diode (SMB) 3A 60V | Diodes Inc | B360B-13-F |
+| USB_5V, GND, VBAT, GND | 4 | Loop Testpoints | Keystone | 5024 |
+| VCONN | 1 | Mini Test Point | Keystone | 5002 |
+| J1 | 1 | 1 row, 12 pos, .100" Gold Header | TE Connectivity | 5-146858-1 |
+| J2 | 1 | USB Type C Receptical | Wurth | 632723x00011 |
+| J3 | 1 | USB-A Plug | Kycon | KUSBX-SMT2AP5S-B |
+| J5, J6 | 2 | 1 row, 3 pos, .100" Gold Header | TE Connectivity | 5-146858-1 |
+| L1 | 1 | Ferrite Bead (1206) 3A | Wurth | 742792121 |
+| L2 | 1 | Ferrite Bead (1806) 6A | Murata | BLM41P600S |
+| L3-4, L6-L7 | 4 | Resistor (0402) SHORT | Panasonic | ERJ-2GE0R00X |
+| L5 | 1 | Inductor, 1.5uH, 8.5A Isat | Coilcraft | XEL4030-152MEB |
+| R1 | 1 | Resistor (1206) .033 Ω 1%, 0.75W, 50ppm | Susumu | KRL1632E-M-R033-F-T5 |
+| R2, R8-14 | 8 | Resistor (0402) 100k Ohm 5% | Vishay Dale | CRCW0402100KJNED |
+| R3-4, R15-16 | 5 | DNI | DNI | DNI |
+| R18, R20 | 2 | Resistor (0402) 5.1k Ohm 1% 1/16W | Vishay Dale | CRCW04025K10FKED |
+| R19, R21 | 2 | Resistor (0402) 1.2k Ohm 1% 1/16W | Vishay Dale | CRCW04021K20FKED |
+| R22 | 1 | DNI | DNI | DNI |
+| R23 | 1 | Resistor (1206) SHORT 1/4W | Vishay Dale | CRCW12060000Z0EC |
+| SW1 | 1 | 1.27mm Pitch DIP Switch | C&K Components | TDA04H0SB1R |
+| Q1 | 1 | 30V, 3.5A NMOS | ON Semi | NTGS4141NT1G |
+| U1 | 1 | USB Type-C DFP Controller and Buck Converter | Maxim Integrated | MAX20461ATJA/V+ |
+| PACK-OUT | 1 | USB Type-C to Type-A adapter | Tripp Lite | U428-000-F |
+| PACK-OUT | 1 | 2m USB-A Extension Cable | Qualtek | 3021057-02M |
+| PACK-OUT | 1 | USB-A Plug | Kycon | KUSBX-SMT2AP5S-B |
+| PACK-OUT | 2 | 3.5Ω 10W 1% Resistor | Vishay Dale | RS0103R500FE12 |
+| PACK-OUT | 1 | USB to I2C Interface | Maxim Integrated | MINIQUSB+ |
+| PACK-OUT | 2 | Shunt Jumper 0.1" | 3M | 969102-0000-DA |
+| PACK-OUT | 1 | Jumper Wires F-F 15cm 10PK | MikroElektronika | MIKROE-511 |
 
 Evaluates: MAX20461
 
@@ -353,9 +353,9 @@ MAX20461 EV Kit Component Placement Guide-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/19            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html .
 

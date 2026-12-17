@@ -90,21 +90,21 @@ The  device  offers  an  adjustable-input,  undervoltagelockout  level.  For  no
 
 ## Table 1. Regulator Enable (EN/UVLO) Description (JU1)
 
-| SHUNT POSITION   | EN/UVLO PIN                                                | MAX17546_ OUTPUT                                        |
-|------------------|------------------------------------------------------------|---------------------------------------------------------|
-| 1-2*             | Connected to VIN                                           | Enabled                                                 |
-| Not installed    | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
-| 2-3              | Connected to SGND                                          | Disabled                                                |
+| SHUNT POSITION | EN/UVLO PIN | MAX17546_ OUTPUT |
+| - | - | - |
+| 1-2* | Connected to VIN | Enabled |
+| Not installed | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
+| 2-3 | Connected to SGND | Disabled |
 
 *Default position.
 
 ## Table 2. MODE Description (JU2)
 
-| SHUNT POSITION   | MODE PIN          | MAX17546_ MODE        |
-|------------------|-------------------|-----------------------|
-| Not installed*   | Unconnected       | PFM mode of operation |
-| 1-2              | Connected to SGND | PWM mode of operation |
-| 2-3              | Connected to VCC  | DCM mode of operation |
+| SHUNT POSITION | MODE PIN | MAX17546_ MODE |
+| - | - | - |
+| Not installed* | Unconnected | PFM mode of operation |
+| 1-2 | Connected to SGND | PWM mode of operation |
+| 2-3 | Connected to VCC | DCM mode of operation |
 
 *Default position.
 
@@ -142,13 +142,13 @@ LOAD CURRENT STEPPED FROM NO LOAD TO 2.5A 5V OUTPUT, PWM MODE
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE            |
-|-----------------|--------------------|
-| Coilcraft, Inc. | www.coilcraft.com  |
-| TDK Corp.       | www.tdk.com        |
-| MurataAmericas  | www.murata.com     |
-| NICHICON        | www.nichicon.co.jp |
-| Vishay          | www.vishay.com     |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft, Inc. | www.coilcraft.com |
+| TDK Corp. | www.tdk.com |
+| MurataAmericas | www.murata.com |
+| NICHICON | www.nichicon.co.jp |
+| Vishay | www.vishay.com |
 
 Note: Indicate that you are using the MAX17546 when contact- ing these component suppliers.
 
@@ -160,44 +160,44 @@ Note: Indicate that you are using the MAX17546 when contact- ing these component
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17546EVKITB# | EV Kit |
 
 #Denotes RoHS compliant.
 
 ## MAX17546 5V Output Evaluation Kit Bill of Materials
 
-|   Serial No. | Description                                    |   Quantity | Designator       | Part Number                       |
-|--------------|------------------------------------------------|------------|------------------|-----------------------------------|
-|            1 | 2.2μF ±10%, 50V X7R ceramic capacitor (1210)   |          2 | C1, C2           | TDK C3225X7R1H225K                |
-|            2 | 0.1μF ±10%, 50V X7R ceramic capacitor (0603)   |          3 | C3,C4,C13        | MURATA GCM188R71H104K             |
-|            3 | 47uF 50V aluminum electrolytic (D=10mm)        |          1 | C5               | NICHICON UUD1H470MCL              |
-|            4 | 2.2μF ±10%, 10V X7R ceramic capacitor (0603)   |          1 | C6               | MURATA GRM188R71A225K             |
-|            5 | 22000pF ±10%, 50V X7R ceramic capacitor (0402) |          1 | C7               | MURATA GRM155R71H223K             |
-|            6 | 22uF ±10%, 10V X7R ceramic capacitor (1210)    |          3 | C8, C9, C10      | MURATA GRM32ER71A226K             |
-|            7 | 0.1μF ±10%, 50V X7R ceramic capacitor (0402)   |          1 | C11              | MURATA GRM155R71H104KE14          |
-|            8 | Not installed, OPEN (0402)                     |          0 | C12              |                                   |
-|            9 | 0.1μF ±10%, 50V X7R ceramic capacitor (0402)   |          1 | C13              | TDK C1005X7R1H104K050BB           |
-|           10 | 3-pin header (36-pin header 0.1' centers )     |          2 | JU1, JU2         | Sullins: PTC36SAAN                |
-|           11 | 4.7uH Inductor (8.1mm x 8.6mm x 8mm)           |          1 | L1               | Coilcraft XAL8080-472             |
-|           12 | MOSFET (80V, 30A)                              |          1 | N1               | VISHAY SILICONIX -SIS468DN-T1-GE3 |
-|           13 | 3.32M ohm ±1%, resistor (0603)                 |          1 | R1               |                                   |
-|           14 | 604k ohm ±1%, resistor (0603)                  |          1 | R2               |                                   |
-|           15 | 158k ohm ±1%, resistor (0402)                  |          1 | R3               |                                   |
-|           16 | 34.8k ohm ±1%, resistor (0402)                 |          1 | R4               |                                   |
-|           17 | Not installed, OPEN (0402)                     |          0 | R5               |                                   |
-|           18 | 10k ohm ±1%, resistor (0402)                   |          1 | R6               |                                   |
-|           19 | Not installed, OPEN (0402)                     |          0 | R7               |                                   |
-|           20 | 4.7 ohm ±1%, resistor (0402)                   |          2 | R8,R9            |                                   |
-|           21 | Buck Converter MAX17546ATP+                    |          1 | U1               | MAX17546ATP+                      |
-|           22 | Shunt                                          |          2 | See Jumper Table | SULLINS STC02SYAN                 |
+| Serial No. | Description | Quantity | Designator | Part Number |
+| - | - | - | - | - |
+| 1 | 2.2μF ±10%, 50V X7R ceramic capacitor (1210) | 2 | C1, C2 | TDK C3225X7R1H225K |
+| 2 | 0.1μF ±10%, 50V X7R ceramic capacitor (0603) | 3 | C3,C4,C13 | MURATA GCM188R71H104K |
+| 3 | 47uF 50V aluminum electrolytic (D=10mm) | 1 | C5 | NICHICON UUD1H470MCL |
+| 4 | 2.2μF ±10%, 10V X7R ceramic capacitor (0603) | 1 | C6 | MURATA GRM188R71A225K |
+| 5 | 22000pF ±10%, 50V X7R ceramic capacitor (0402) | 1 | C7 | MURATA GRM155R71H223K |
+| 6 | 22uF ±10%, 10V X7R ceramic capacitor (1210) | 3 | C8, C9, C10 | MURATA GRM32ER71A226K |
+| 7 | 0.1μF ±10%, 50V X7R ceramic capacitor (0402) | 1 | C11 | MURATA GRM155R71H104KE14 |
+| 8 | Not installed, OPEN (0402) | 0 | C12 |  |
+| 9 | 0.1μF ±10%, 50V X7R ceramic capacitor (0402) | 1 | C13 | TDK C1005X7R1H104K050BB |
+| 10 | 3-pin header (36-pin header 0.1' centers ) | 2 | JU1, JU2 | Sullins: PTC36SAAN |
+| 11 | 4.7uH Inductor (8.1mm x 8.6mm x 8mm) | 1 | L1 | Coilcraft XAL8080-472 |
+| 12 | MOSFET (80V, 30A) | 1 | N1 | VISHAY SILICONIX -SIS468DN-T1-GE3 |
+| 13 | 3.32M ohm ±1%, resistor (0603) | 1 | R1 |  |
+| 14 | 604k ohm ±1%, resistor (0603) | 1 | R2 |  |
+| 15 | 158k ohm ±1%, resistor (0402) | 1 | R3 |  |
+| 16 | 34.8k ohm ±1%, resistor (0402) | 1 | R4 |  |
+| 17 | Not installed, OPEN (0402) | 0 | R5 |  |
+| 18 | 10k ohm ±1%, resistor (0402) | 1 | R6 |  |
+| 19 | Not installed, OPEN (0402) | 0 | R7 |  |
+| 20 | 4.7 ohm ±1%, resistor (0402) | 2 | R8,R9 |  |
+| 21 | Buck Converter MAX17546ATP+ | 1 | U1 | MAX17546ATP+ |
+| 22 | Shunt | 2 | See Jumper Table | SULLINS STC02SYAN |
 
-| JUMPER TABLE   | JUMPER TABLE   |
-|----------------|----------------|
-| JUMPER         | SHUNT POSITION |
-| JU1            | 1-2            |
-| JU2            | 1              |
+| JUMPER TABLE | JUMPER TABLE |
+| - | - |
+| JUMPER | SHUNT POSITION |
+| JU1 | 1-2 |
+| JU2 | 1 |
 
 Evaluates: MAX17546
 
@@ -241,11 +241,11 @@ MAX17546 5V Output Evaluation Kit PCB Layout-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                              | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 6/15            | Initial release                                                                                                                                                                          | -               |
-|                 1 | 8/17            | Updated the Quick Start and Soft-Start Input (SS) sections, and C omponent Suppliers table. Added a note to and updated Table 2. Replaced Bill of Materials, Schematic, and PCB Layout . | 1-2, 4-9        |
-|                 2 | 4/18            | Updated the Title, Quick Start section, Table 2, Component Suppliers table and Jumper table, and replaced TOC10.                                                                         | 1-10            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/15 | Initial release | - |
+| 1 | 8/17 | Updated the Quick Start and Soft-Start Input (SS) sections, and C omponent Suppliers table. Added a note to and updated Table 2. Replaced Bill of Materials, Schematic, and PCB Layout . | 1-2, 4-9 |
+| 2 | 4/18 | Updated the Title, Quick Start section, Table 2, Component Suppliers table and Jumper table, and replaced TOC10. | 1-10 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at w.maximintegrated.com.
 

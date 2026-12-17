@@ -239,28 +239,28 @@ The MAX11131 is a 12-bit, 3Msps, 16-channel, ADC with SampleSet.  Connect  analo
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | STATE   | FUNCTION                                                                      |
-|----------|---------|-------------------------------------------------------------------------------|
-| J2       | 1-2*    | Analog input AIN0 connects to Arduino pin A0                                  |
-| J3       | 1-2*    | Analog input AIN1 connects to Arduino pin A1                                  |
-| J4       | 1-2*    | Analog input AIN2 connects to Arduino pin A2                                  |
-| J5       | 1-2*    | Analog input AIN3 connects to Arduino pin A3                                  |
-| J6       | 1-2*    | Analog input AIN4 connects to Arduino pin A4                                  |
-| J7       | 1-2*    | Analog input AIN5 connects to Arduino pin A5                                  |
-| J16      | 1-2*    | Analog input pin AIN14 is used for CNVST conversion start command             |
-| J15      | 1-2*    | Analog input pin AIN15 is used for REF(-) reference negative input            |
-| J8       | 1-2*    | Analog reference input REF(+) is driven by on-board +2.5V reference (MAX6126) |
-| J13      | 1-2*    | VDD supply is provided by on-board +3.3V regulator (MAX8511)                  |
-| J1       | 1-2*    | OVDD supply is provided by on-board +3.3V regulator (MAX8511)                 |
-| J14      | 1-2*    | 2.5V reference force/sense connection point                                   |
-| J17      | 1-2*    | MAX14850 GNDA-GNDB connection point                                           |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| J2 | 1-2* | Analog input AIN0 connects to Arduino pin A0 |
+| J3 | 1-2* | Analog input AIN1 connects to Arduino pin A1 |
+| J4 | 1-2* | Analog input AIN2 connects to Arduino pin A2 |
+| J5 | 1-2* | Analog input AIN3 connects to Arduino pin A3 |
+| J6 | 1-2* | Analog input AIN4 connects to Arduino pin A4 |
+| J7 | 1-2* | Analog input AIN5 connects to Arduino pin A5 |
+| J16 | 1-2* | Analog input pin AIN14 is used for CNVST conversion start command |
+| J15 | 1-2* | Analog input pin AIN15 is used for REF(-) reference negative input |
+| J8 | 1-2* | Analog reference input REF(+) is driven by on-board +2.5V reference (MAX6126) |
+| J13 | 1-2* | VDD supply is provided by on-board +3.3V regulator (MAX8511) |
+| J1 | 1-2* | OVDD supply is provided by on-board +3.3V regulator (MAX8511) |
+| J14 | 1-2* | 2.5V reference force/sense connection point |
+| J17 | 1-2* | MAX14850 GNDA-GNDB connection point |
 
 *Default
 
 ## Ordering Information
 
-| PART         | TYPE           |
-|--------------|----------------|
+| PART | TYPE |
+| - | - |
 | MAX11131BOB# | Breakout Board |
 
 #Denotes RoHS compliant.
@@ -279,25 +279,25 @@ Analog input pin REF-/AIN15 is initially configured to support REF-. To configur
 
 ## MAX11131 Breakout Board Bill of Materials
 
-| ITEM   | REF_DES                  | DNI/DNP   |   QTY | MFG PART #                                                                                                  | MANUFACTURER                             | VALUE                                                    | DESCRIPTION                                                                                                                          | COMMENTS   |
-|--------|--------------------------|-----------|-------|-------------------------------------------------------------------------------------------------------------|------------------------------------------|----------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|------------|
-| 1      | C1, C5                   | -         |     2 | C0603C105K4RAC;GRM188R71C105KA12; C1608X7R1C105K080AC;EMK107B7105KA; GCM188R71C105KA64;CGA3E1X7R1C105K080AC | KEMET;MURATA;TDK; TAIYO YUDEN;MURATA;TDK | 1UF                                                      | CAPACITOR; SMT (0603); CERAMIC CHIP;1UF; 16V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R                                      |            |
-| 2      | C2-C4, C6, C7, C10, C19  | -         |     7 | CC0603KRX7R0BB104;GRM188R72A104KA35; GCJ188R72A104KA01;HMK107B7104KA; 06031C104KAT2A                        | YAGEO;MURATA;MURATA; TAIYO YUDEN;AVX     | 0.1UF                                                    | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                          |            |
-| 3      | C8, C9, C11-C18, C20-C25 | -         |    16 | C0603C102K1GAC                                                                                              | KEMET                                    | 1000PF                                                   | CAPACITOR; SMT (0603); CERAMIC CHIP; 1000PF; 100V; TOL=10%; MODEL=C0G; TG=-55 DEGC TO +125 DEGC; TC=                                 |            |
-| 4      | GND                      | -         |     1 | 5001                                                                                                        | KEYSTONE                                 | N/A                                                      | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                   |            |
-| 5      | H1-H4                    | -         |     4 | PEC07SAAN                                                                                                   | SULLINS ELECTRONICS CORP.                | PEC07SAAN                                                | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 7PINS; -65 DEGC TO +125 DEGC                                                     |            |
-| 6      | J9                       | -         |     1 | SSQ-106-03-G-S                                                                                              | SAMTEC                                   | SSQ-106-03-G-S                                           | CONNECTOR; MALE; THROUGH HOLE; THROUGH-HOLE .025 SQ POST SOCKET; STRAIGHT; 6PINS                                                     |            |
-| 7      | J10, J12                 | -         |     2 | SSQ-108-03-G-S                                                                                              | SAMTEC                                   | SSQ-108-03-G-S                                           | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 8PINS                                                              |            |
-| 8      | J11                      | -         |     1 | SSQ-110-03-G-S                                                                                              | SAMTEC                                   | SSQ-110-03-G-S                                           | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 10PINS                                                             |            |
-| 9      | J21                      | -         |     1 | TSW-106-08-S-D-RA                                                                                           | SAMTEC                                   | TSW-106-08-S-D-RA                                        | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS                                                                             |            |
-| 10     | R1-R16                   | -         |    16 | CRCW060310R0FK; MCR03EZPFX10R0; ERJ-3EKF10R0                                                                | VISHAY DALE;ROHM                         | 10 RESISTOR; 0603; 10 OHM; 1%; 100PPM; 0.10W; THICK FILM | 10 RESISTOR; 0603; 10 OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                             |            |
-| 11     | R17, R18                 | -         |     2 | CRCW06031K00FK;ERJ-3EKF1001                                                                                 | VISHAY DALE;PANASONIC                    | 1K                                                       | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM                                                                                    |            |
-| 12     | U1                       | -         |     1 | MAX11131ATI+                                                                                                | MAXIM                                    | MAX11131ATI+                                             | IC; ADC; 3MSPS; LOW-POWER; SERIAL 12-BIT; 16-CHANNEL ADCS; TQFN28-EP                                                                 |            |
-| 13     | U2                       | -         |     1 | MAX8511EXK33+                                                                                               | MAXIM                                    | MAX8511EXK33                                             | IC; VREG; ULTRA-LOW-NOISE, HIGH PSRR, LOW-DROPOUT, LINEAR REGULATOR; SC70-5 ; -40 DEGC TO +85 DEGC                                   |            |
-| 14     | U3                       | -         |     1 | MAX14850ASE+                                                                                                | MAXIM                                    | MAX14850ASE+                                             | IC; DISO; SIX CHANNEL DIGITAL ISOLATOR; NSOIC16 150MIL; -40 DEGC TO +125 DEGC                                                        |            |
-| 15     | U4                       | -         |     1 | MAX6126AASA25+                                                                                              | MAXIM                                    | MAX6126AASA25                                            | IC; SERIES VOLTAGE REFERENCE; ULTRA HIGH PRECISION; ULTRA LOW NOISE VOLTAGE REFERENCE; SOIC8 150MIL; Vout=2.5V, 3ppm/degC max TEMPCO |            |
-| 16     | PCB                      | -         |     1 | 11131_BREAKOUT_DEMO_A                                                                                       | MAXIM                                    | PCB                                                      | PCB:11131_BREAKOUT_DEMO_A                                                                                                            | -          |
-| TOTAL  |                          |           |    58 |                                                                                                             |                                          |                                                          |                                                                                                                                      |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | C1, C5 | - | 2 | C0603C105K4RAC;GRM188R71C105KA12; C1608X7R1C105K080AC;EMK107B7105KA; GCM188R71C105KA64;CGA3E1X7R1C105K080AC | KEMET;MURATA;TDK; TAIYO YUDEN;MURATA;TDK | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP;1UF; 16V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 2 | C2-C4, C6, C7, C10, C19 | - | 7 | CC0603KRX7R0BB104;GRM188R72A104KA35; GCJ188R72A104KA01;HMK107B7104KA; 06031C104KAT2A | YAGEO;MURATA;MURATA; TAIYO YUDEN;AVX | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 3 | C8, C9, C11-C18, C20-C25 | - | 16 | C0603C102K1GAC | KEMET | 1000PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1000PF; 100V; TOL=10%; MODEL=C0G; TG=-55 DEGC TO +125 DEGC; TC= |  |
+| 4 | GND | - | 1 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 5 | H1-H4 | - | 4 | PEC07SAAN | SULLINS ELECTRONICS CORP. | PEC07SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 7PINS; -65 DEGC TO +125 DEGC |  |
+| 6 | J9 | - | 1 | SSQ-106-03-G-S | SAMTEC | SSQ-106-03-G-S | CONNECTOR; MALE; THROUGH HOLE; THROUGH-HOLE .025 SQ POST SOCKET; STRAIGHT; 6PINS |  |
+| 7 | J10, J12 | - | 2 | SSQ-108-03-G-S | SAMTEC | SSQ-108-03-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 8PINS |  |
+| 8 | J11 | - | 1 | SSQ-110-03-G-S | SAMTEC | SSQ-110-03-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 10PINS |  |
+| 9 | J21 | - | 1 | TSW-106-08-S-D-RA | SAMTEC | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS |  |
+| 10 | R1-R16 | - | 16 | CRCW060310R0FK; MCR03EZPFX10R0; ERJ-3EKF10R0 | VISHAY DALE;ROHM | 10 RESISTOR; 0603; 10 OHM; 1%; 100PPM; 0.10W; THICK FILM | 10 RESISTOR; 0603; 10 OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 11 | R17, R18 | - | 2 | CRCW06031K00FK;ERJ-3EKF1001 | VISHAY DALE;PANASONIC | 1K | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 12 | U1 | - | 1 | MAX11131ATI+ | MAXIM | MAX11131ATI+ | IC; ADC; 3MSPS; LOW-POWER; SERIAL 12-BIT; 16-CHANNEL ADCS; TQFN28-EP |  |
+| 13 | U2 | - | 1 | MAX8511EXK33+ | MAXIM | MAX8511EXK33 | IC; VREG; ULTRA-LOW-NOISE, HIGH PSRR, LOW-DROPOUT, LINEAR REGULATOR; SC70-5 ; -40 DEGC TO +85 DEGC |  |
+| 14 | U3 | - | 1 | MAX14850ASE+ | MAXIM | MAX14850ASE+ | IC; DISO; SIX CHANNEL DIGITAL ISOLATOR; NSOIC16 150MIL; -40 DEGC TO +125 DEGC |  |
+| 15 | U4 | - | 1 | MAX6126AASA25+ | MAXIM | MAX6126AASA25 | IC; SERIES VOLTAGE REFERENCE; ULTRA HIGH PRECISION; ULTRA LOW NOISE VOLTAGE REFERENCE; SOIC8 150MIL; Vout=2.5V, 3ppm/degC max TEMPCO |  |
+| 16 | PCB | - | 1 | 11131_BREAKOUT_DEMO_A | MAXIM | PCB | PCB:11131_BREAKOUT_DEMO_A | - |
+| TOTAL |  |  | 58 |  |  |  |  |  |
 
 ## MAX11131 Breakout Board Schematics
 
@@ -343,9 +343,9 @@ MAX11131 EV Kit Component Placement Guide-Silk\_Bot
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 12/19           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

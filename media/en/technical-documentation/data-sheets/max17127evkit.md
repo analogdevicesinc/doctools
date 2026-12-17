@@ -19,35 +19,35 @@ The MAX17127 evaluation kit (EV kit) is a fully assembled and tested surface-mou
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17127EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                                                   |
-|---------------------|-------|-----------------------------------------------------------------------------------------------|
-| C1                  |     1 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K TDK C1608X7R1H104K      |
-| C2-C8, C10-C16, C24 |     0 | Not installed, ceramic capacitors (0603)                                                      |
-| C9                  |     1 | 510pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H511J AVX 06035A511JA12A         |
-| C17                 |     1 | 1 F F Q 10%, 10V X7R ceramic capacitor (0603) Taiyo Yuden LMK107BJ105KA Murata GRM188R71A105K |
-| C18, C22, C23       |     0 | Not installed, ceramic capacitors (1206)                                                      |
-| C19, C21            |     2 | 2.2 F F Q 20%, 50V X7R ceramic capacitors (1206) Murata GRM31CR71H225K                        |
-| C20                 |     1 | 4.7 F F Q 10%, 25V X5R ceramic capacitor (1206) Murata GRM319R61E475K                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| C2-C8, C10-C16, C24 | 0 | Not installed, ceramic capacitors (0603) |
+| C9 | 1 | 510pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H511J AVX 06035A511JA12A |
+| C17 | 1 | 1 F F Q 10%, 10V X7R ceramic capacitor (0603) Taiyo Yuden LMK107BJ105KA Murata GRM188R71A105K |
+| C18, C22, C23 | 0 | Not installed, ceramic capacitors (1206) |
+| C19, C21 | 2 | 2.2 F F Q 20%, 50V X7R ceramic capacitors (1206) Murata GRM31CR71H225K |
+| C20 | 1 | 4.7 F F Q 10%, 25V X5R ceramic capacitor (1206) Murata GRM319R61E475K |
 
-| DESIGNATION                |   QTY | DESCRIPTION                                                              |
-|----------------------------|-------|--------------------------------------------------------------------------|
-| D1                         |     1 | 0.7A, 60V Schottky diode (US Flat) Toshiba CUS04                         |
-| D2-D61                     |    60 | White LEDs Nichia NSSW008CT-P1 OPTEK OVSRWACR6                           |
-| JU1, JU6, JU8-JU12         |     7 | 3-pin headers                                                            |
-| JU2                        |     0 | Not installed, 2-pin header- short PC trace                              |
-| JU7                        |     0 | Not installed, 3-pin header (pins 2-3-short PC trace)                    |
-| JU4, JU13-JU19, JU20, JU21 |    10 | 2-pin headers                                                            |
-| L1                         |     1 | 10 F H, 1.2A power inductor Sumida CR6D09HPNP-100MC TDK VLP6810T-100M1R2 |
-| R1, R8, R10                |     3 | 100k I Q 5% resistors (0603)                                             |
-| R2                         |     1 | 1M I Q 5% resistor (0603)                                                |
-| R3                         |     1 | 0 I Q 5% resistor (0603)                                                 |
-| R4                         |     1 | 10k I Q 5% resistor (0603)                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | 0.7A, 60V Schottky diode (US Flat) Toshiba CUS04 |
+| D2-D61 | 60 | White LEDs Nichia NSSW008CT-P1 OPTEK OVSRWACR6 |
+| JU1, JU6, JU8-JU12 | 7 | 3-pin headers |
+| JU2 | 0 | Not installed, 2-pin header- short PC trace |
+| JU7 | 0 | Not installed, 3-pin header (pins 2-3-short PC trace) |
+| JU4, JU13-JU19, JU20, JU21 | 10 | 2-pin headers |
+| L1 | 1 | 10 F H, 1.2A power inductor Sumida CR6D09HPNP-100MC TDK VLP6810T-100M1R2 |
+| R1, R8, R10 | 3 | 100k I Q 5% resistors (0603) |
+| R2 | 1 | 1M I Q 5% resistor (0603) |
+| R3 | 1 | 0 I Q 5% resistor (0603) |
+| R4 | 1 | 10k I Q 5% resistor (0603) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -59,33 +59,33 @@ The MAX17127 evaluation kit (EV kit) is a fully assembled and tested surface-mou
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                            |
-|---------------|-------|----------------------------------------|
-| R5            |     1 | 82.5k I Q 1% resistor (0603)           |
-| R6            |     1 | 2.21M I Q 1% resistor (0603)           |
-| R7            |     1 | 71.5k I Q 1% resistor (0603)           |
-| R11           |     0 | Not installed, resistor (0603)         |
-| R12           |     0 | Not installed, multiturn potentiometer |
-| R14           |     2 | 500k I multiturn potentiometer         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R5 | 1 | 82.5k I Q 1% resistor (0603) |
+| R6 | 1 | 2.21M I Q 1% resistor (0603) |
+| R7 | 1 | 71.5k I Q 1% resistor (0603) |
+| R11 | 0 | Not installed, resistor (0603) |
+| R12 | 0 | Not installed, multiturn potentiometer |
+| R14 | 2 | 500k I multiturn potentiometer |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                             |
-|---------------|-------|---------------------------------------------------------|
-| U1            |     1 | Six-string WLED driver (20 TQFN-EP*) Maxim MAX17127ETP+ |
-| -             |    17 | Shunts                                                  |
-| -             |     1 | PCB: MAX17127 EVALUATION KIT+                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | Six-string WLED driver (20 TQFN-EP*) Maxim MAX17127ETP+ |
+| - | 17 | Shunts |
+| - | 1 | PCB: MAX17127 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                                    | PHONE        | WEBSITE                     |
-|---------------------------------------------|--------------|-----------------------------|
-| AVX Corporation                             | 843-946-0238 | www.avxcorp.com             |
-| Murata Electronics North America, Inc.      | 770-436-1300 | www.murata-northamerica.com |
-| Nichia Corp.                                | 248-352-6575 | www.nichia.com              |
-| OPTEK Technologies                          | 972-323-2200 | www.optekinc.com            |
-| Sumida Corp.                                | 847-545-6700 | www.sumida.com              |
-| Taiyo Yuden                                 | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                                   | 847-803-6100 | www.component.tdk.com       |
-| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| Nichia Corp. | 248-352-6575 | www.nichia.com |
+| OPTEK Technologies | 972-323-2200 | www.optekinc.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec |
 
 Note: Indicate that you are using the MAX17127 when contacting these component suppliers.
 
@@ -98,11 +98,11 @@ Note: Indicate that you are using the MAX17127 when contacting these component s
 
 ## Table 1. Default Shunt Positions
 
-| JUMPER                           | SHUNT POSITION   |
-|----------------------------------|------------------|
-| JU1, JU6, JU8-JU12               | 1-2              |
-| JU4, JU14, JU15, JU17-JU20, JU21 | Not installed    |
-| JU13, JU16                       | Installed        |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| JU1, JU6, JU8-JU12 | 1-2 |
+| JU4, JU14, JU15, JU17-JU20, JU21 | Not installed |
+| JU13, JU16 | Installed |
 
 ## Detailed Description of Hardware
 
@@ -137,20 +137,20 @@ The EV kit features 2-pin jumper JU16 to control the activelow shutdown input. D
 
 ## Table 2. Jumper Function (JU1, JU8-JU12)
 
-| SHUNT POSITION   | FB_ PIN                             | STRING_                       |
-|------------------|-------------------------------------|-------------------------------|
-| 1-2*             | Connected to cathode of WLED string | Enabled                       |
-| 2-3              | Connected to AGND                   | Disabled                      |
-| Not installed    | Connect to an external WLED string  | On-board WLED string not used |
+| SHUNT POSITION | FB_ PIN | STRING_ |
+| - | - | - |
+| 1-2* | Connected to cathode of WLED string | Enabled |
+| 2-3 | Connected to AGND | Disabled |
+| Not installed | Connect to an external WLED string | On-board WLED string not used |
 
 * Default position.
 
 ## Table 3. Jumper Function (JU13)
 
-| SHUNT POSITION   | VOUT                                         |
-|------------------|----------------------------------------------|
-| Installed*       | Connected to anodes of on-board WLED strings |
-| Not installed    | Connect to anodes of off-board WLED strings  |
+| SHUNT POSITION | VOUT |
+| - | - |
+| Installed* | Connected to anodes of on-board WLED strings |
+| Not installed | Connect to anodes of off-board WLED strings |
 
 <!-- image -->
 
@@ -180,10 +180,10 @@ Changing the switching frequency might require different  converter  components 
 
 ## Table 4. Jumper Function (JU16)
 
-| SHUNT POSITION   | EN PIN                       | MAX17127   |
-|------------------|------------------------------|------------|
-| Installed*       | Connected to VDDIO           | Enabled    |
-| Not installed    | Internally connected to AGND | Disabled   |
+| SHUNT POSITION | EN PIN | MAX17127 |
+| - | - | - |
+| Installed* | Connected to VDDIO | Enabled |
+| Not installed | Internally connected to AGND | Disabled |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    3
 
@@ -191,11 +191,11 @@ Changing the switching frequency might require different  converter  components 
 
 Table 5. Jumper Function (JU20)
 
-| SHUNT POSITION   | PWM PIN                                               | PWM DUTY CYCLE OF LED CURRENT         |
-|------------------|-------------------------------------------------------|---------------------------------------|
-| Installed        | Connected to AGND                                     | Zero                                  |
-| Not installed*   | Connected to VDDIO through R2                         | Maximum (100%)                        |
-| Not installed    | Connect to an exter- nal PWM signal (0.1kHz to 25kHz) | Follows the signal applied at PWM pad |
+| SHUNT POSITION | PWM PIN | PWM DUTY CYCLE OF LED CURRENT |
+| - | - | - |
+| Installed | Connected to AGND | Zero |
+| Not installed* | Connected to VDDIO through R2 | Maximum (100%) |
+| Not installed | Connect to an exter- nal PWM signal (0.1kHz to 25kHz) | Follows the signal applied at PWM pad |
 
 * Default position.
 
@@ -203,10 +203,10 @@ Table 5. Jumper Function (JU20)
 
 Table 6. Jumper Function (JU6)
 
-| SHUNT POSITION   | ISET PIN                             | I LED(MAX)                   |
-|------------------|--------------------------------------|------------------------------|
-| 1-2*             | Connected to AGND through R8 and R14 | Adjustable from 10mA to 30mA |
-| 2-3              | Connected to AGND                    | 0.3mA (typ)                  |
+| SHUNT POSITION | ISET PIN | I LED(MAX) |
+| - | - | - |
+| 1-2* | Connected to AGND through R8 and R14 | Adjustable from 10mA to 30mA |
+| 2-3 | Connected to AGND | 0.3mA (typ) |
 
 * Default position.
 
@@ -254,9 +254,9 @@ Figure 4. MAX17127 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/10            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

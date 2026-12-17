@@ -7,19 +7,19 @@ The MAX9727 EV kit operates from a 2.7V to 5.5VDC power supply. The DirectDrive 
 
 ## Component List
 
-| DESIGNATION               | QTY                 | DESCRIPTION                                                                                                         |
-|---------------------------|---------------------|---------------------------------------------------------------------------------------------------------------------|
-| REQUIRED COMPONENTS       | REQUIRED COMPONENTS | REQUIRED COMPONENTS                                                                                                 |
-| C8, C9, C12               | 3                   | 1µF ±20%, 10V X7R ceramic capacitors (0603) Murata GRM185R61A105KE36B Taiyo Yuden LMK107BJ105KA-B TDK C1608JB1A105M |
-| U1                        | 1                   | MAX9727EEP+ 20-Pin QSOP                                                                                             |
-| OPTIONAL COMPONENTS       | OPTIONAL COMPONENTS | OPTIONAL COMPONENTS                                                                                                 |
-| C1, C2, C15, C16          | 4                   | 100pF ±5%, 50V COG ceramic capacitors (0603) Murata GQM1885C1H101JB Taiyo Yuden UMK107CG101JZ TDK C1608CH1H101J     |
-| C3-C6, C10, C11, C13, C14 | 8                   | 2.2µF ±20%, 10V X5R ceramic capacitors (0805) Murata GRM21BR61A225KA Taiyo Yuden LMK212BJ225KG TDK C2012X5R1A225KB  |
-| C7, C17                   | 2                   | 100nF ±20%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104KA Taiyo Yuden EMK107BJ104KA TDK C1608JB1E104M    |
-| JU1                       | 1                   | 3-pin header                                                                                                        |
-| R1-R16                    | 16                  | 4.99k Ω ±1% resistors (0603)                                                                                        |
-| -                         | 1                   | Shunts                                                                                                              |
-| -                         | 1                   | MAX9727 PCB                                                                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| REQUIRED COMPONENTS | REQUIRED COMPONENTS | REQUIRED COMPONENTS |
+| C8, C9, C12 | 3 | 1µF ±20%, 10V X7R ceramic capacitors (0603) Murata GRM185R61A105KE36B Taiyo Yuden LMK107BJ105KA-B TDK C1608JB1A105M |
+| U1 | 1 | MAX9727EEP+ 20-Pin QSOP |
+| OPTIONAL COMPONENTS | OPTIONAL COMPONENTS | OPTIONAL COMPONENTS |
+| C1, C2, C15, C16 | 4 | 100pF ±5%, 50V COG ceramic capacitors (0603) Murata GQM1885C1H101JB Taiyo Yuden UMK107CG101JZ TDK C1608CH1H101J |
+| C3-C6, C10, C11, C13, C14 | 8 | 2.2µF ±20%, 10V X5R ceramic capacitors (0805) Murata GRM21BR61A225KA Taiyo Yuden LMK212BJ225KG TDK C2012X5R1A225KB |
+| C7, C17 | 2 | 100nF ±20%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104KA Taiyo Yuden EMK107BJ104KA TDK C1608JB1E104M |
+| JU1 | 1 | 3-pin header |
+| R1-R16 | 16 | 4.99k Ω ±1% resistors (0603) |
+| - | 1 | Shunts |
+| - | 1 | MAX9727 PCB |
 
 ## Procedure
 
@@ -47,19 +47,19 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Ordering Information
 
-| PART          | TEMP RANGE   | IC PACKAGE   |
-|---------------|--------------|--------------|
-| MAX9727EVKIT+ | 0°C to +70°C | 20 QSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX9727EVKIT+ | 0°C to +70°C | 20 QSOP |
 
 +Denotes a lead-free and RoHS-compliant EV kit.
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | WEBSITE               |
-|-------------|--------------|-----------------------|
-| Murata      | 770-436-1300 | www.murata.com        |
-| Taiyo Yuden | 800-348-1496 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata | 770-436-1300 | www.murata.com |
+| Taiyo Yuden | 800-348-1496 | www.t-yuden.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9727 when contacting these component suppliers.
 
@@ -116,12 +116,12 @@ The MAX9727 EV kit is configured with capacitors on both the VDD pin and the VSS
 
 Table 1. Common Amplifier Functions for the MAX9727 EV Kit
 
-| IN_+ CONNECTION       | IN_- CONNECTION       | FUNCTION               |   GAIN (dB) | NOTE                                                       |
-|-----------------------|-----------------------|------------------------|-------------|------------------------------------------------------------|
-| Unconnected           | Input signal          | Inverting amplifier    |          -1 | -                                                          |
-| Input signal          | Unconnected           | Unity gain buffer      |          +1 | R7, R8, R11, and R12 open, OUT swing limited by V CM range |
-| Input signal          | Ground                | Noninverting amplifier |          +2 | R7, R8, R11, and R12 open                                  |
-| Positive input signal | Negative input signal | Difference amplifier   |          +1 | V OUT = V IN_+ - V IN_ -                                   |
+| IN_+ CONNECTION | IN_- CONNECTION | FUNCTION | GAIN (dB) | NOTE |
+| - | - | - | - | - |
+| Unconnected | Input signal | Inverting amplifier | -1 | - |
+| Input signal | Unconnected | Unity gain buffer | +1 | R7, R8, R11, and R12 open, OUT swing limited by V CM range |
+| Input signal | Ground | Noninverting amplifier | +2 | R7, R8, R11, and R12 open |
+| Positive input signal | Negative input signal | Difference amplifier | +1 | V OUT = V IN_+ - V IN_ - |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -135,10 +135,10 @@ The MAX9727 EV kit has a jumper to select the operational modes of the MAX9727 I
 
 ## Table 2. JU1 Jumper Selection
 
-| SHUNT POSITION   | EV KIT FUNCTION     |
-|------------------|---------------------|
-| Pins 1-2*        | EV kit enabled      |
-| Pins 2-3         | MAX9727 in shutdown |
+| SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| Pins 1-2* | EV kit enabled |
+| Pins 2-3 | MAX9727 in shutdown |
 
 <!-- image -->
 

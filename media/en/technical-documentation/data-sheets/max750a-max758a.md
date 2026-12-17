@@ -38,14 +38,14 @@ Computer Peripherals
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART        | TEMP. RANGE     | PIN-PACKAGE   |
-|-------------|-----------------|---------------|
-| MAX750A CPA | 0°C to +70°C    | 8 Plastic DIP |
-| MAX750ACSA  | 0°C to +70°C    | 8 SO          |
-| MAX750AC/D  | 0°C to +70°C    | Dice*         |
-| MAX750AEPA  | -40°C to +85°C  | 8 Plastic DIP |
-| MAX750AESA  | -40°C to +85°C  | 8 SO          |
-| MAX750AMJA  | -55°C to +125°C | 8 CERDIP**    |
+| PART | TEMP. RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX750A CPA | 0°C to +70°C | 8 Plastic DIP |
+| MAX750ACSA | 0°C to +70°C | 8 SO |
+| MAX750AC/D | 0°C to +70°C | Dice* |
+| MAX750AEPA | -40°C to +85°C | 8 Plastic DIP |
+| MAX750AESA | -40°C to +85°C | 8 SO |
+| MAX750AMJA | -55°C to +125°C | 8 CERDIP** |
 
 ## Ordering Information continued on last page.
 
@@ -64,28 +64,28 @@ Call toll free 1-800-998-8800 for free samples or literature.
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| Pin Voltages                                                                           |
-|----------------------------------------------------------------------------------------|
-| V+ (MAX750A).........................................................+12V, -0.3V       |
-| V+ (MAX758A).........................................................+18V, -0.3V       |
-| LX (MAX750A)....................................(V+ - 12V) to (V+ + 0.3V)              |
-| LX (MAX758A)....................................(V+ - 21V) to (V+ + 0.3V)              |
-| SS, CC, SHDN .............................................-0.3V to (V+ + 0.3V)         |
+| Pin Voltages |
+| - |
+| V+ (MAX750A).........................................................+12V, -0.3V |
+| V+ (MAX758A).........................................................+18V, -0.3V |
+| LX (MAX750A)....................................(V+ - 12V) to (V+ + 0.3V) |
+| LX (MAX758A)....................................(V+ - 21V) to (V+ + 0.3V) |
+| SS, CC, SHDN .............................................-0.3V to (V+ + 0.3V) |
 | Peak Switch Current (I LX ).........................................................2A |
-| Reference Current (I REF ) ...................................................2.5mA    |
-| Power Dissipation (T A = +70°C)                                                        |
-| 8-Pin Plastic DIP (derate 9.09mW/°C above +70°C) .....727mW                            |
-| 8-Pin SO (derate 5.88mW/°C above +70°C)..................471mW                         |
-| 16-Pin Wide SO (derate 9.52mW/°C above +70°C) ......762mW                              |
+| Reference Current (I REF ) ...................................................2.5mA |
+| Power Dissipation (T A = +70°C) |
+| 8-Pin Plastic DIP (derate 9.09mW/°C above +70°C) .....727mW |
+| 8-Pin SO (derate 5.88mW/°C above +70°C)..................471mW |
+| 16-Pin Wide SO (derate 9.52mW/°C above +70°C) ......762mW |
 
-| Operating Temperature Ranges: MAX75_AC_ _.......................................................0°C   | to +70°C                                                           |
-|-------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------|
-| MAX75_AE_ _                                                                                           | ....................................................-40°C to +85°C |
-| MAX75_AMJA..................................................-55°C                                     | to +125°C                                                          |
-| Junction Temperatures: MAX75_AC_ _/AE_                                                                | _......................................................+150°C      |
-| MAX75_AMJA................................................................+175°C                      |                                                                    |
-| Storage Temperature                                                                                   | Range.............................-65°C to +160°C                  |
-| Lead Temperature (soldering, 10sec)                                                                   | .............................+300°C                                |
+| Operating Temperature Ranges: MAX75_AC_ _.......................................................0°C | to +70°C |
+| - | - |
+| MAX75_AE_ _ | ....................................................-40°C to +85°C |
+| MAX75_AMJA..................................................-55°C | to +125°C |
+| Junction Temperatures: MAX75_AC_ _/AE_ | _......................................................+150°C |
+| MAX75_AMJA................................................................+175°C |  |
+| Storage Temperature | Range.............................-65°C to +160°C |
+| Lead Temperature (soldering, 10sec) | .............................+300°C |
 
 Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanent damage to the device. These are stress ratings only, and functional operation of the device at these or any other conditions beyond those indicated in the operational sections of the specifications is not implied. Exposure to absolute maximum rating conditions for extended periods may affect device reliability.
 
@@ -93,24 +93,24 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (Circuit of Figure 3, V+ = 9V for the MAX750A, V+ = 12V for the MAX758A, VOUT = 5V, R2 = 40.20k Ω , R3 = 13.0k Ω , I LOAD = 0mA, TA = TMIN to TMAX, unless otherwise noted.)
 
-| PARAMETER                        | CONDITIONS                                                                                                                  |   MIN |   MAX750A TYP |   MAX |   MIN |   MAX758A TYP |   MAX | UNITS   |
-|----------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-------|---------------|-------|-------|---------------|-------|---------|
-| Output Voltage (Note 1)          | V+ = 6.0V to 11.0V; 0mA < I LOAD < 450mA for MAX750AC, 0mA < I LOAD < 450mA for MAX750AE, 0mA < I LOAD < 300mA for MAX750AM |  4.75 |          5.00 |  5.25 |       |               |       | V       |
-| Output Voltage (Note 1)          | V+ = 6.0V to 16.0V; 0mA < I LOAD < 450mA for MAX758AC/AE, 0mA < I LOAD < 350mA for MAX758AM                                 |       |               |       |  4.75 |          5.00 |  5.25 | V       |
-| Output Voltage (Note 1)          | V+ = 10.2V to 16.0V, 0mA < I LOAD < 750mA                                                                                   |       |               |       |  4.75 |          5.00 |  5.25 | V       |
-| Input Voltage Range              |                                                                                                                             |   4.0 |               |  11.0 |   4.0 |               |  16.0 | V       |
-| Line Regulation                  | V+ = 4.0V to 11.0V                                                                                                          |       |          0.15 |       |       |               |       | %/V     |
-| Line Regulation                  | V+ = 4.0V to 16.0V                                                                                                          |       |               |       |       |          0.15 |       |         |
-| Load Regulation                  | I LOAD = 0mA to 450mA                                                                                                       |       |        0.0005 |       |       |               |       | %/mA    |
-| Load Regulation                  | I LOAD = 0mA to 750mA                                                                                                       |       |               |       |       |        0.0005 |       | %/mA    |
-| Efficiency                       | V+ = 9.0V, I LOAD = 300mA                                                                                                   |       |            92 |       |       |            90 |       | %       |
-| Efficiency                       | V+ = 12V, I LOAD = 750mA                                                                                                    |       |               |       |       |            87 |       | %       |
-| Supply Current                   |                                                                                                                             |       |           1.7 |   3.0 |       |           1.7 |   3.0 | mA      |
-| Shutdown Supply Current (Note 2) | SHDN = 0V                                                                                                                   |       |           6.0 | 100.0 |       |           6.0 | 100.0 | µA      |
-| Shutdown Input Threshold         | V IH                                                                                                                        |   2.0 |               |       |   2.0 |               |       | V       |
-| Shutdown Input Threshold         | V IL                                                                                                                        |       |               |  0.25 |       |               |  0.25 | V       |
-| Shutdown Input Leakage Current   |                                                                                                                             |       |               |   1.0 |       |               |   1.0 | µA      |
-| Short-Circuit Current            |                                                                                                                             |       |           1.5 |       |       |           1.5 |       | A       |
+| PARAMETER | CONDITIONS | MIN | MAX750A TYP | MAX | MIN | MAX758A TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - | - |
+| Output Voltage (Note 1) | V+ = 6.0V to 11.0V; 0mA < I LOAD < 450mA for MAX750AC, 0mA < I LOAD < 450mA for MAX750AE, 0mA < I LOAD < 300mA for MAX750AM | 4.75 | 5.00 | 5.25 |  |  |  | V |
+| Output Voltage (Note 1) | V+ = 6.0V to 16.0V; 0mA < I LOAD < 450mA for MAX758AC/AE, 0mA < I LOAD < 350mA for MAX758AM |  |  |  | 4.75 | 5.00 | 5.25 | V |
+| Output Voltage (Note 1) | V+ = 10.2V to 16.0V, 0mA < I LOAD < 750mA |  |  |  | 4.75 | 5.00 | 5.25 | V |
+| Input Voltage Range |  | 4.0 |  | 11.0 | 4.0 |  | 16.0 | V |
+| Line Regulation | V+ = 4.0V to 11.0V |  | 0.15 |  |  |  |  | %/V |
+| Line Regulation | V+ = 4.0V to 16.0V |  |  |  |  | 0.15 |  |  |
+| Load Regulation | I LOAD = 0mA to 450mA |  | 0.0005 |  |  |  |  | %/mA |
+| Load Regulation | I LOAD = 0mA to 750mA |  |  |  |  | 0.0005 |  | %/mA |
+| Efficiency | V+ = 9.0V, I LOAD = 300mA |  | 92 |  |  | 90 |  | % |
+| Efficiency | V+ = 12V, I LOAD = 750mA |  |  |  |  | 87 |  | % |
+| Supply Current |  |  | 1.7 | 3.0 |  | 1.7 | 3.0 | mA |
+| Shutdown Supply Current (Note 2) | SHDN = 0V |  | 6.0 | 100.0 |  | 6.0 | 100.0 | µA |
+| Shutdown Input Threshold | V IH | 2.0 |  |  | 2.0 |  |  | V |
+| Shutdown Input Threshold | V IL |  |  | 0.25 |  |  | 0.25 | V |
+| Shutdown Input Leakage Current |  |  |  | 1.0 |  |  | 1.0 | µA |
+| Short-Circuit Current |  |  | 1.5 |  |  | 1.5 |  | A |
 
 ## 2 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -120,16 +120,16 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (Circuit of Figure 3, V+ = 9V for the MAX750A, V+ = 12V for the MAX758A, VOUT = 5V, R2 = 40.20k Ω , R3 = 13.0k Ω , I LOAD = 0mA, TA = TMIN to TMAX, unless otherwise noted.)
 
-| PARAMETER                  | CONDITIONS   |   MIN |   MAX750A TYP |   MAX |   MIN |   MAX758A TYP |   MAX | UNITS   |
-|----------------------------|--------------|-------|---------------|-------|-------|---------------|-------|---------|
-| Undervoltage Lockout       | V+ rising    |       |          3.75 |  4.00 |       |          3.75 |  4.00 | V       |
-| Undervoltage Lockout       | V+ falling   |       |           3.5 |       |       |           3.5 |       | V       |
-| LX On Resistance           | I LX = 500mA |       |           0.5 |       |       |           0.5 |       | Ω       |
-| LX Leakage Current         |              |       |           1.0 |       |       |           1.0 |       | µA      |
-| Reference Voltage          | T A = +25°C  |  1.15 |          1.22 |  1.30 |  1.15 |          1.22 |  1.30 | V       |
-| Reference Drift            |              |       |            50 |       |       |            50 |       | ppm/°C  |
-| Oscillator Frequency       |              |   130 |           170 |   210 |   130 |           160 |   190 | kHz     |
-| Compensation Pin Impedance |              |       |          7500 |       |       |          7500 |       | Ω       |
+| PARAMETER | CONDITIONS | MIN | MAX750A TYP | MAX | MIN | MAX758A TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - | - |
+| Undervoltage Lockout | V+ rising |  | 3.75 | 4.00 |  | 3.75 | 4.00 | V |
+| Undervoltage Lockout | V+ falling |  | 3.5 |  |  | 3.5 |  | V |
+| LX On Resistance | I LX = 500mA |  | 0.5 |  |  | 0.5 |  | Ω |
+| LX Leakage Current |  |  | 1.0 |  |  | 1.0 |  | µA |
+| Reference Voltage | T A = +25°C | 1.15 | 1.22 | 1.30 | 1.15 | 1.22 | 1.30 | V |
+| Reference Drift |  |  | 50 |  |  | 50 |  | ppm/°C |
+| Oscillator Frequency |  | 130 | 170 | 210 | 130 | 160 | 190 | kHz |
+| Compensation Pin Impedance |  |  | 7500 |  |  | 7500 |  | Ω |
 
 Note 1:
 
@@ -255,18 +255,18 @@ Note 6: Operation beyond the specifications listed in the Electrical Characteris
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Pin Description
 
-| PIN          | PIN            |      |                                                                                                                                                                                                                                                                       |
-|--------------|----------------|------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 8-PIN DIP/SO | 16-PIN WIDE SO | NAME | FUNCTION                                                                                                                                                                                                                                                              |
-| 1            | 2              | SHDN | Shutdown-active low. Ground to power-down chip, tie to V+ for normal operation. Output voltage falls to 0V when SHDN is low.                                                                                                                                          |
-| 2            | 3              | REF  | Reference Voltage Output (+1.22V) supplies up to 100µA for external loads. Bypass to GND with a capacitor that does not exceed 0.047µF.                                                                                                                               |
-| 3            | 7              | SS   | Soft-Start. Capacitor between SS and GND provides soft-start and short-circuit protec- tion. 510k Ω resistor from SS to SHDN provides current boost.                                                                                                                  |
-| 4            | 8              | CC   | External voltage divider feedback point. When an external voltage divider is connected from the output voltage to CC and GND, this pin becomes the feedback input for adjusting the output voltage. Connect a 330pF compensation capacitor between the output and CC. |
-| 5            | 9              | I.C. | Internal Connection. Make no external connection to this pin.                                                                                                                                                                                                         |
-| 6            | 10, 11         | GND  | Ground*                                                                                                                                                                                                                                                               |
-| 7            | 12, 13, 14     | LX   | Drain of internal P-channel power MOSFET*                                                                                                                                                                                                                             |
-| 8            | 1, 15, 16      | V+   | Supply Voltage Input. Bypass to GNDwith 1.0µF ceramic and large-value electrolytic capaci- tors in parallel. The 1µF capacitor must be as close to the V+ and GNDpins are possible.*                                                                                  |
-| -            | 4, 5, 6        | N.C. | No Connect-not internally connected.                                                                                                                                                                                                                                  |
+| PIN | PIN |  |  |
+| - | - | - | - |
+| 8-PIN DIP/SO | 16-PIN WIDE SO | NAME | FUNCTION |
+| 1 | 2 | SHDN | Shutdown-active low. Ground to power-down chip, tie to V+ for normal operation. Output voltage falls to 0V when SHDN is low. |
+| 2 | 3 | REF | Reference Voltage Output (+1.22V) supplies up to 100µA for external loads. Bypass to GND with a capacitor that does not exceed 0.047µF. |
+| 3 | 7 | SS | Soft-Start. Capacitor between SS and GND provides soft-start and short-circuit protec- tion. 510k Ω resistor from SS to SHDN provides current boost. |
+| 4 | 8 | CC | External voltage divider feedback point. When an external voltage divider is connected from the output voltage to CC and GND, this pin becomes the feedback input for adjusting the output voltage. Connect a 330pF compensation capacitor between the output and CC. |
+| 5 | 9 | I.C. | Internal Connection. Make no external connection to this pin. |
+| 6 | 10, 11 | GND | Ground* |
+| 7 | 12, 13, 14 | LX | Drain of internal P-channel power MOSFET* |
+| 8 | 1, 15, 16 | V+ | Supply Voltage Input. Bypass to GNDwith 1.0µF ceramic and large-value electrolytic capaci- tors in parallel. The 1µF capacitor must be as close to the V+ and GNDpins are possible.* |
+| - | 4, 5, 6 | N.C. | No Connect-not internally connected. |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Detailed Description
 
@@ -358,35 +358,35 @@ The primary criterion for selecting the output filter capacitor is low equivalen
 
 Table 1.  Typical Soft-Start Times
 
-| MAX750A CIRCUIT CONDITIONS   | MAX750A CIRCUIT CONDITIONS   | MAX750A CIRCUIT CONDITIONS   | MAX750A CIRCUIT CONDITIONS   | SOFT-START TIME (ms) vs. C1 (µF)   | SOFT-START TIME (ms) vs. C1 (µF)   | SOFT-START TIME (ms) vs. C1 (µF)   | SOFT-START TIME (ms) vs. C1 (µF)   |
-|------------------------------|------------------------------|------------------------------|------------------------------|------------------------------------|------------------------------------|------------------------------------|------------------------------------|
-| R1 (k Ω )                    | V+ (V)                       | I OUT (mA)                   | C4 (µF)                      | C1 = 0.01                          | C1 = 0.047                         | C1 = 0.1                           | C1 = 0.47                          |
-| 510                          | 6                            | 0                            | 100                          | 2                                  | 6                                  | 11                                 | 28                                 |
-| 510                          | 9                            | 0                            | 100                          | 1                                  | 4                                  | 6                                  | 15                                 |
-| 510                          | 11                           | 0                            | 100                          | 1                                  | 2                                  | 4                                  | 11                                 |
-| 510                          | 9                            | 150                          | 100                          | 1                                  | 4                                  | 8                                  | 21                                 |
-| 510                          | 9                            | 300                          | 100                          | 1                                  | 5                                  | 9                                  | 27                                 |
-| 510                          | 9                            | 150                          | 390                          | 3                                  | 6                                  | 9                                  | 23                                 |
-| 510                          | 9                            | 150                          | 680                          | 4                                  | 6                                  | 9                                  | 24                                 |
-| None                         | 6                            | 0                            | 100                          | 16                                 | 34                                 | 51                                 | 125                                |
-| None                         | 9                            | 0                            | 100                          | 10                                 | 22                                 | 34                                 | 82                                 |
-| None                         | 11                           | 0                            | 100                          | 8                                  | 18                                 | 28                                 | 66                                 |
-| None                         | 9                            | 150                          | 100                          | 34                                 | 134                                | 270                                | 1263                               |
-| None                         | 9                            | 150                          | 390                          | 39                                 | 147                                | 280                                | 1275                               |
-| None                         | 9                            | 150                          | 680                          | 40                                 | 152                                | 285                                | 1280                               |
+| MAX750A CIRCUIT CONDITIONS | MAX750A CIRCUIT CONDITIONS | MAX750A CIRCUIT CONDITIONS | MAX750A CIRCUIT CONDITIONS | SOFT-START TIME (ms) vs. C1 (µF) | SOFT-START TIME (ms) vs. C1 (µF) | SOFT-START TIME (ms) vs. C1 (µF) | SOFT-START TIME (ms) vs. C1 (µF) |
+| - | - | - | - | - | - | - | - |
+| R1 (k Ω ) | V+ (V) | I OUT (mA) | C4 (µF) | C1 = 0.01 | C1 = 0.047 | C1 = 0.1 | C1 = 0.47 |
+| 510 | 6 | 0 | 100 | 2 | 6 | 11 | 28 |
+| 510 | 9 | 0 | 100 | 1 | 4 | 6 | 15 |
+| 510 | 11 | 0 | 100 | 1 | 2 | 4 | 11 |
+| 510 | 9 | 150 | 100 | 1 | 4 | 8 | 21 |
+| 510 | 9 | 300 | 100 | 1 | 5 | 9 | 27 |
+| 510 | 9 | 150 | 390 | 3 | 6 | 9 | 23 |
+| 510 | 9 | 150 | 680 | 4 | 6 | 9 | 24 |
+| None | 6 | 0 | 100 | 16 | 34 | 51 | 125 |
+| None | 9 | 0 | 100 | 10 | 22 | 34 | 82 |
+| None | 11 | 0 | 100 | 8 | 18 | 28 | 66 |
+| None | 9 | 150 | 100 | 34 | 134 | 270 | 1263 |
+| None | 9 | 150 | 390 | 39 | 147 | 280 | 1275 |
+| None | 9 | 150 | 680 | 40 | 152 | 285 | 1280 |
 
-| MAX750A CIRCUIT CONDITIONS   | MAX750A CIRCUIT CONDITIONS   | MAX750A CIRCUIT CONDITIONS   | MAX750A CIRCUIT CONDITIONS   | SOFT-START TIME (ms) vs. C1 (µF)   | SOFT-START TIME (ms) vs. C1 (µF)   | SOFT-START TIME (ms) vs. C1 (µF)   | SOFT-START TIME (ms) vs. C1 (µF)   |
-|------------------------------|------------------------------|------------------------------|------------------------------|------------------------------------|------------------------------------|------------------------------------|------------------------------------|
-| R1 (k Ω )                    | V+ (V)                       | I OUT (mA)                   | C4 (µF)                      | C1 = 0.01                          | C1 = 0.047                         | C1 = 0.1                           | C1 = 0.47                          |
-| 510                          | 7                            | 0                            | 100                          | 1                                  | 4                                  | 6                                  | 18                                 |
-| 510                          | 12                           | 0                            | 100                          | 1                                  | 2                                  | 3                                  | 8                                  |
-| 510                          | 16                           | 0                            | 100                          | 1                                  | 1                                  | 2                                  | 6                                  |
-| 510                          | 12                           | 300                          | 100                          | 1                                  | 3                                  | 5                                  | 3                                  |
-| 510                          | 12                           | 750                          | 100                          | 1                                  | 5                                  | 8                                  | 21                                 |
-| None                         | 7                            | 0                            | 100                          | 12                                 | 27                                 | 40                                 | 100                                |
-| None                         | 12                           | 0                            | 100                          | 7                                  | 16                                 | 25                                 | 54                                 |
-| None                         | 16                           | 0                            | 100                          | 6                                  | 13                                 | 20                                 | 68                                 |
-| None                         | 12                           | 300                          | 100                          | 27                                 | 112                                | 215                                | 1114                               |
+| MAX750A CIRCUIT CONDITIONS | MAX750A CIRCUIT CONDITIONS | MAX750A CIRCUIT CONDITIONS | MAX750A CIRCUIT CONDITIONS | SOFT-START TIME (ms) vs. C1 (µF) | SOFT-START TIME (ms) vs. C1 (µF) | SOFT-START TIME (ms) vs. C1 (µF) | SOFT-START TIME (ms) vs. C1 (µF) |
+| - | - | - | - | - | - | - | - |
+| R1 (k Ω ) | V+ (V) | I OUT (mA) | C4 (µF) | C1 = 0.01 | C1 = 0.047 | C1 = 0.1 | C1 = 0.47 |
+| 510 | 7 | 0 | 100 | 1 | 4 | 6 | 18 |
+| 510 | 12 | 0 | 100 | 1 | 2 | 3 | 8 |
+| 510 | 16 | 0 | 100 | 1 | 1 | 2 | 6 |
+| 510 | 12 | 300 | 100 | 1 | 3 | 5 | 3 |
+| 510 | 12 | 750 | 100 | 1 | 5 | 8 | 21 |
+| None | 7 | 0 | 100 | 12 | 27 | 40 | 100 |
+| None | 12 | 0 | 100 | 7 | 16 | 25 | 54 |
+| None | 16 | 0 | 100 | 6 | 13 | 20 | 68 |
+| None | 12 | 300 | 100 | 27 | 112 | 215 | 1114 |
 
 as the temperature falls, and excessive ESR is the most likely  cause of trouble at temperatures below 0°C. Sanyo OS-CON series through-hole and surface-mount tantalum capacitors exhibit low ESR at temperatures below 0°C.  Refer to Table 2 for recommended capacitor values and suggested capacitor suppliers.
 
@@ -402,11 +402,11 @@ A good layout is essential for clean, stable operation. The layouts and componen
 
 ## Adjustable, Step-Down, Current-Mode PWM Regulators
 
-| PART    | INPUT SUPPLY RANGE (V)   |   GUARANTEED OUTPUT CURRENT AT 5V OUTPUT (mA) |
-|---------|--------------------------|-----------------------------------------------|
-| MAX750A | 6.0 to 11.0              |                                           450 |
-| MAX758A | 6.0 to 16.0              |                                           450 |
-| MAX758A | 10.2 to 16.0             |                                           750 |
+| PART | INPUT SUPPLY RANGE (V) | GUARANTEED OUTPUT CURRENT AT 5V OUTPUT (mA) |
+| - | - | - |
+| MAX750A | 6.0 to 11.0 | 450 |
+| MAX758A | 6.0 to 16.0 | 450 |
+| MAX758A | 10.2 to 16.0 | 750 |
 
 Figure 3.  Standard Step-Down Circuit
 
@@ -426,12 +426,12 @@ A simple lowpass pi-filter (Figure 3) can be added to the output to reduce outpu
 
 ## Table 2.  Component Values and Suppliers
 
-| ASSEMBLY METHOD         | MAX750AC/MAX758AC COMMERCIAL TEMPERATURE RANGE                                                                                 | MAX750AC/MAX758AC COMMERCIAL TEMPERATURE RANGE                                                            | MAX750AE/M, MAX758AE/M WIDE TEMPERATURE RANGE                                                                        | MAX750AE/M, MAX758AE/M WIDE TEMPERATURE RANGE                                                                                                                                                                                |
-|-------------------------|--------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|                         | INDUCTORS                                                                                                                      | CAPACITORS                                                                                                | INDUCTORS                                                                                                            | CAPACITORS                                                                                                                                                                                                                   |
-| Surface Mount           | L1 = 33µH to 100µH Sumida (708) 956-0666 CD54-101KC (MAX750AC) CD105-101KC (MAX758AC) Coiltronics (305) 781-8900 CTX100 series | C3 = 68µF, 16V C4 = 100µF, 6.3V Matsuo (714) 969-2491 267 series Sprague (603) 224-1961 595D/293D series  | L1 = 33µH Sumida (708) 956-0666 CD54-33ON (MAX750AC) CD105-33ON (MAX758AE/M) Coiltronics (305) 781-8900 CTX50 series | C3 = 68µF, 16V C4 = 100µF, 6.3V Matsuo (714) 969-2491 267 series Sprague (603) 224-1961 595D/295D series                                                                                                                     |
-| Miniature Through- Hole | L1 = 33µH to 100µH Sumida (708) 956-0666 RCH654-101K (MAX750A) RCH895-101K (MAX758A)                                           | C3 = 150µF, 16V C4 = 150µF, 16V or 390µF, 6.3V Nichicon (708) 843-7500 PL series Low-ESR electrolytics    | L1 = 33µH Sumida (708) 956-0666 RCH654-330M (MAX750A) RCH895-330M (MAX758A)                                          | C3 = 150µF, 16V C4 = 220µF, 10V Sanyo (619) 661-6322 OS-CON series Low-ESR organic semiconductor (Rated from -55°C to +105°C) Mallory (317) 273-0090 THF series C3 = 100µF, 20V C4 = 220µF, 10V (Rated from -55°C to +125°C) |
-| Low-Cost Through- Hole  | L1 = 100µH Maxim MAXL001 100µH iron-powder toroid Renco (516) 586-5566 RL1284-100                                              | C3 = 150µF, 16V C4 = 390µF, 6.3V Maxim MAXC001 150µF, low-ESR electrolytic United Chemicon (708) 843-7500 |                                                                                                                      |                                                                                                                                                                                                                              |
+| ASSEMBLY METHOD | MAX750AC/MAX758AC COMMERCIAL TEMPERATURE RANGE | MAX750AC/MAX758AC COMMERCIAL TEMPERATURE RANGE | MAX750AE/M, MAX758AE/M WIDE TEMPERATURE RANGE | MAX750AE/M, MAX758AE/M WIDE TEMPERATURE RANGE |
+| - | - | - | - | - |
+|  | INDUCTORS | CAPACITORS | INDUCTORS | CAPACITORS |
+| Surface Mount | L1 = 33µH to 100µH Sumida (708) 956-0666 CD54-101KC (MAX750AC) CD105-101KC (MAX758AC) Coiltronics (305) 781-8900 CTX100 series | C3 = 68µF, 16V C4 = 100µF, 6.3V Matsuo (714) 969-2491 267 series Sprague (603) 224-1961 595D/293D series | L1 = 33µH Sumida (708) 956-0666 CD54-33ON (MAX750AC) CD105-33ON (MAX758AE/M) Coiltronics (305) 781-8900 CTX50 series | C3 = 68µF, 16V C4 = 100µF, 6.3V Matsuo (714) 969-2491 267 series Sprague (603) 224-1961 595D/295D series |
+| Miniature Through- Hole | L1 = 33µH to 100µH Sumida (708) 956-0666 RCH654-101K (MAX750A) RCH895-101K (MAX758A) | C3 = 150µF, 16V C4 = 150µF, 16V or 390µF, 6.3V Nichicon (708) 843-7500 PL series Low-ESR electrolytics | L1 = 33µH Sumida (708) 956-0666 RCH654-330M (MAX750A) RCH895-330M (MAX758A) | C3 = 150µF, 16V C4 = 220µF, 10V Sanyo (619) 661-6322 OS-CON series Low-ESR organic semiconductor (Rated from -55°C to +105°C) Mallory (317) 273-0090 THF series C3 = 100µF, 20V C4 = 220µF, 10V (Rated from -55°C to +125°C) |
+| Low-Cost Through- Hole | L1 = 100µH Maxim MAXL001 100µH iron-powder toroid Renco (516) 586-5566 RL1284-100 | C3 = 150µF, 16V C4 = 390µF, 6.3V Maxim MAXC001 150µF, low-ESR electrolytic United Chemicon (708) 843-7500 |  |  |
 
 ## 12 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -465,14 +465,14 @@ Figure 7.  DIP PC Layout, Drill Guide (1x Scale)
 
 \_\_Ordering Information (continued)
 
-| PART        | TEMP. RANGE     | PIN-PACKAGE   |
-|-------------|-----------------|---------------|
-| MAX758A CPA | 0°C to +70°C    | 8 Plastic DIP |
-| MAX758ACWE  | 0°C to +70°C    | 16 Wide SO    |
-| MAX758AC/D  | 0°C to +70°C    | Dice*         |
-| MAX758AEPA  | -40°C to +85°C  | 8 Plastic DIP |
-| MAX758AEWE  | -40°C to +85°C  | 16 Wide SO    |
-| MAX758AMJA  | -55°C to +125°C | 8 CERDIP**    |
+| PART | TEMP. RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX758A CPA | 0°C to +70°C | 8 Plastic DIP |
+| MAX758ACWE | 0°C to +70°C | 16 Wide SO |
+| MAX758AC/D | 0°C to +70°C | Dice* |
+| MAX758AEPA | -40°C to +85°C | 8 Plastic DIP |
+| MAX758AEWE | -40°C to +85°C | 16 Wide SO |
+| MAX758AMJA | -55°C to +125°C | 8 CERDIP** |
 
 *  Contact factory for dice specifications.
 

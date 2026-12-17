@@ -11,19 +11,19 @@ The synchronous step-down outputs provide 3.3V/4A and 1.5V/2A, and can be config
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX15022EVKIT+ | EV Kit |
 
-| DESIGNATION                |   QTY | DESCRIPTION                                                                           |
-|----------------------------|-------|---------------------------------------------------------------------------------------|
-| C1                         |     1 | 150µF ±20%, 10V aluminum electrolytic capacitor (6.6mm x 6.6mm) Panasonic EEEFK1A151P |
-| C2, C4, C9, C10, C14, C18  |     6 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K                   |
-| C3, C8, C11, C12, C19, C21 |     6 | 10µF ±10%, 6.3V X7R ceramic capacitors (0805) Murata GRM21BR70J106K                   |
-| C5                         |     1 | 180pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H181J                     |
-| C6                         |     1 | 390pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H391J                     |
-| C7, C16                    |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J                     |
-| C13, C23, C24              |     0 | Not installed, capacitors (0805)                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 150µF ±20%, 10V aluminum electrolytic capacitor (6.6mm x 6.6mm) Panasonic EEEFK1A151P |
+| C2, C4, C9, C10, C14, C18 | 6 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C3, C8, C11, C12, C19, C21 | 6 | 10µF ±10%, 6.3V X7R ceramic capacitors (0805) Murata GRM21BR70J106K |
+| C5 | 1 | 180pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H181J |
+| C6 | 1 | 390pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H391J |
+| C7, C16 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| C13, C23, C24 | 0 | Not installed, capacitors (0805) |
 
 <!-- image -->
 
@@ -41,16 +41,16 @@ Features
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| C15           |     1 | 68pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H680J     |
-| C17           |     1 | 270pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H271J    |
-| C20, C22      |     2 | 1µF ±10%, 10V X7R ceramic capacitors (0805) TDK C2012X7R1A105K       |
-| C25, C26      |     0 | Not installed, ceramic capacitors (0603)                             |
-| C27, C28      |     2 | 2200pF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C222K |
-| JU1-JU4       |     4 | 3-pin headers                                                        |
-| L1            |     1 | 0.47µH, 5A inductor Vishay IHLP-1616BZ-ER-R47-M-01                   |
-| L2            |     1 | 1µH, 4A inductor Vishay IHLP-1616BZ-ER-1R0-M-01                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C15 | 1 | 68pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H680J |
+| C17 | 1 | 270pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H271J |
+| C20, C22 | 2 | 1µF ±10%, 10V X7R ceramic capacitors (0805) TDK C2012X7R1A105K |
+| C25, C26 | 0 | Not installed, ceramic capacitors (0603) |
+| C27, C28 | 2 | 2200pF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C222K |
+| JU1-JU4 | 4 | 3-pin headers |
+| L1 | 1 | 0.47µH, 5A inductor Vishay IHLP-1616BZ-ER-R47-M-01 |
+| L2 | 1 | 1µH, 4A inductor Vishay IHLP-1616BZ-ER-1R0-M-01 |
 
 ## MAX15022 Evaluation Kit
 
@@ -58,34 +58,34 @@ Features
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| Q1, Q2        |     2 | -20V, 1.5A pnp transistors (SOT223-4) Fairchild Semiconductor BCP69 |
-| R1, R7        |     2 | 120 Ω ±5% resistors (0603)                                          |
-| R2            |     1 | 100 Ω ±1% resistor (0603)                                           |
-| R3            |     1 | 23.7k Ω ±1% resistor (0603)                                         |
-| R4            |     1 | 7.5k Ω ±1% resistor (0603)                                          |
-| R5            |     1 | 15.8k Ω ±1% resistor (0603)                                         |
-| R6, R9, R10   |     3 | 11.5k Ω ±1% resistors (0603)                                        |
-| R11           |     1 | 1.5k Ω ±1% resistor (0603)                                          |
-| R12           |     1 | 18.7k Ω ±1% resistor (0603)                                         |
-| R13           |     1 | 15 Ω ±1% resistor (0603)                                            |
-| R14, R18      |     2 | 24.9k Ω ±1% resistors (0603)                                        |
-| R15, R19, R24 |     3 | 16.5k Ω ±1% resistors (0603)                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q1, Q2 | 2 | -20V, 1.5A pnp transistors (SOT223-4) Fairchild Semiconductor BCP69 |
+| R1, R7 | 2 | 120 Ω ±5% resistors (0603) |
+| R2 | 1 | 100 Ω ±1% resistor (0603) |
+| R3 | 1 | 23.7k Ω ±1% resistor (0603) |
+| R4 | 1 | 7.5k Ω ±1% resistor (0603) |
+| R5 | 1 | 15.8k Ω ±1% resistor (0603) |
+| R6, R9, R10 | 3 | 11.5k Ω ±1% resistors (0603) |
+| R11 | 1 | 1.5k Ω ±1% resistor (0603) |
+| R12 | 1 | 18.7k Ω ±1% resistor (0603) |
+| R13 | 1 | 15 Ω ±1% resistor (0603) |
+| R14, R18 | 2 | 24.9k Ω ±1% resistors (0603) |
+| R15, R19, R24 | 3 | 16.5k Ω ±1% resistors (0603) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                    |
-|---------------|-------|----------------------------------------------------------------|
-| R16           |     1 | 1k Ω ±1% resistor (0603)                                       |
-| R17, R21      |     2 | 15k Ω ±1% resistors (0603)                                     |
-| R20           |     1 | 2.55k Ω ±1% resistor (0603)                                    |
-| R22           |     1 | 47.5k Ω ±1% resistor (0603)                                    |
-| R23           |     1 | 10.5k Ω ±1% resistor (0603)                                    |
-| R25           |     1 | 18.2k Ω ±1% resistor (0603)                                    |
-| R26           |     1 | 10k Ω ±1% resistor (0603)                                      |
-| R27, R28      |     0 | Not installed, resistors (1206)                                |
-| U1            |     1 | Dual regulator/LDO controller (28 TQFN-EP*) Maxim MAX15022ATI+ |
-| -             |     4 | Shunts (JU1-JU4)                                               |
-| -             |     1 | PCB: MAX15022 Evaluation Kit+                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R16 | 1 | 1k Ω ±1% resistor (0603) |
+| R17, R21 | 2 | 15k Ω ±1% resistors (0603) |
+| R20 | 1 | 2.55k Ω ±1% resistor (0603) |
+| R22 | 1 | 47.5k Ω ±1% resistor (0603) |
+| R23 | 1 | 10.5k Ω ±1% resistor (0603) |
+| R25 | 1 | 18.2k Ω ±1% resistor (0603) |
+| R26 | 1 | 10k Ω ±1% resistor (0603) |
+| R27, R28 | 0 | Not installed, resistors (1206) |
+| U1 | 1 | Dual regulator/LDO controller (28 TQFN-EP*) Maxim MAX15022ATI+ |
+| - | 4 | Shunts (JU1-JU4) |
+| - | 1 | PCB: MAX15022 Evaluation Kit+ |
 
 ## Procedure
 
@@ -95,13 +95,13 @@ The MAX15022 EV kit is fully assembled and tested. Follow the steps below to ver
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 714-373-7366 | www.panasonic.com           |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 203-268-6261 | www.vishay.com              |
+| Panasonic Corp. | 714-373-7366 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 203-268-6261 | www.vishay.com |
 
 Note: Indicate that you are using the MAX15022 when contacting these component suppliers.
 
@@ -146,12 +146,12 @@ The MAX15022 IC operates with either regulator output as the master or slave dur
 
 ## Table 1. VOUT1/VOUT2 Tracking/ Sequencing Operation (JU3, JU4)
 
-| SHUNT POSITION   | SHUNT POSITION   | EV KIT CIRCUIT MODIFICATION   | EV KIT VOUT1/VOUT2 OPERATION                          |
-|------------------|------------------|-------------------------------|-------------------------------------------------------|
-| JU3              | JU4              | EV KIT CIRCUIT MODIFICATION   | EV KIT VOUT1/VOUT2 OPERATION                          |
-| 1-2              | 1-2              | -                             | Sequence mode                                         |
-| 2-3              | 2-3              | -                             | Coincident-tracking mode (VOUT1 master, VOUT2 slave)  |
-| 2-3              | 2-3              | Resistor R14 must be removed  | Ratiometric-tracking mode (VOUT1 master, VOUT2 slave) |
+| SHUNT POSITION | SHUNT POSITION | EV KIT CIRCUIT MODIFICATION | EV KIT VOUT1/VOUT2 OPERATION |
+| - | - | - | - |
+| JU3 | JU4 | EV KIT CIRCUIT MODIFICATION | EV KIT VOUT1/VOUT2 OPERATION |
+| 1-2 | 1-2 | - | Sequence mode |
+| 2-3 | 2-3 | - | Coincident-tracking mode (VOUT1 master, VOUT2 slave) |
+| 2-3 | 2-3 | Resistor R14 must be removed | Ratiometric-tracking mode (VOUT1 master, VOUT2 slave) |
 
 The EV kit's VOUT1 and VOUT2 outputs are configured for  coincident-tracking operation by default. VOUT2 output voltage ramps up, tracking the VOUT1 voltage using resistor pairs R14/R15 and R18/R19, which sets the resistor-divider ratios. Place shunts across pins 2-3 of jumpers JU3 and JU4 to operate VOUT1 and VOUT2 in coincident tracking mode.
 
@@ -181,11 +181,11 @@ The VOUT3 LDO output is set to 2.5V by feedback resistors R3 and R4 and provide 
 
 Table 2. VOUT3 Input Power Source (JU1)
 
-| SHUNT POSITION   | VOUT3 INPUT POWER SOURCE   | EV KIT OPERATION   |
-|------------------|----------------------------|--------------------|
-| 1-2              | VIN                        | VOUT3 enabled      |
-| 2-3              | VOUT1                      | VOUT3 enabled      |
-| Not installed    | -                          | VOUT3 disabled     |
+| SHUNT POSITION | VOUT3 INPUT POWER SOURCE | EV KIT OPERATION |
+| - | - | - |
+| 1-2 | VIN | VOUT3 enabled |
+| 2-3 | VOUT1 | VOUT3 enabled |
+| Not installed | - | VOUT3 disabled |
 
 To reconfigure VOUT3 to different output voltages, refer to the Output 3 and Output 4 Voltage Selection section in the MAX15022 IC data sheet for additional information.
 
@@ -197,11 +197,11 @@ VOUT4 LDO output is set to 1.2V by feedback resistors R9 and R10 and provides up
 
 Table 3. VOUT4 Input Power Source (JU2)
 
-| SHUNT POSITION   | VOUT4 INPUT POWER SOURCE   | EV KIT OPERATION   |
-|------------------|----------------------------|--------------------|
-| 1-2              | VIN                        | VOUT4 enabled      |
-| 2-3              | VOUT2                      | VOUT4 enabled      |
-| Not installed    | -                          | VOUT4 disabled     |
+| SHUNT POSITION | VOUT4 INPUT POWER SOURCE | EV KIT OPERATION |
+| - | - | - |
+| 1-2 | VIN | VOUT4 enabled |
+| 2-3 | VOUT2 | VOUT4 enabled |
+| Not installed | - | VOUT4 disabled |
 
 To reconfigure VOUT4 to different output voltages, refer to the Output 3 and Output 4 Voltage Selection section in the MAX15022 IC data sheet for additional information.
 

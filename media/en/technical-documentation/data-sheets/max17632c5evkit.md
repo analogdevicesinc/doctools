@@ -67,11 +67,11 @@ The soft-start time (t SS) is related to the soft-start capaci -tor C3 by the fo
 
 ## Table 1. Regulator Enable (EN/UVLO) Description (JU1)
 
-| SHUNT POSITION   | EN/UVLO PIN                                                | MAX17632C OUTPUT                                                        |
-|------------------|------------------------------------------------------------|-------------------------------------------------------------------------|
-| 1-2*             | Connected to VIN                                           | Enabled                                                                 |
-| Not installed    | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level is set by the resistor-divider between VIN and SGND |
-| 2-3              | Connected to SGND                                          | Disabled                                                                |
+| SHUNT POSITION | EN/UVLO PIN | MAX17632C OUTPUT |
+| - | - | - |
+| 1-2* | Connected to VIN | Enabled |
+| Not installed | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level is set by the resistor-divider between VIN and SGND |
+| 2-3 | Connected to SGND | Disabled |
 
 * Default position.
 
@@ -105,11 +105,11 @@ Three  key  inductor  parameters  must  be  specified  for operation with the de
 
 ## Table 2. MODE/SYNC Description (JU2)
 
-| SHUNT POSITION   | MODE/SYNC PIN     | MAX17632C OUTPUT      |
-|------------------|-------------------|-----------------------|
-| 1-2              | Connected to V CC | DCM mode of operation |
-| 2-3*             | Connected to SGND | PWM mode of operation |
-| Not installed    | Unconnected       | PFM mode of operation |
+| SHUNT POSITION | MODE/SYNC PIN | MAX17632C OUTPUT |
+| - | - | - |
+| 1-2 | Connected to V CC | DCM mode of operation |
+| 2-3* | Connected to SGND | PWM mode of operation |
+| Not installed | Unconnected | PFM mode of operation |
 
 * Default position.
 
@@ -491,15 +491,15 @@ V IN
 
 ## Component Suppliers
 
-| SUPPLIER       | WEBSITE             |
-|----------------|---------------------|
-| Coilcraft      | www.coilcraft.com   |
-| MurataAmericas | www.murata.com      |
-| Panasonic      | www.panasonic.com   |
-| Vishay Dale    | www.vishay.com      |
-| TDK Corp.      | www.tdk.com         |
-| Venkel Ltd.    | www.venkel.com      |
-| SullinsCorp    | www.sullinscorp.com |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft | www.coilcraft.com |
+| MurataAmericas | www.murata.com |
+| Panasonic | www.panasonic.com |
+| Vishay Dale | www.vishay.com |
+| TDK Corp. | www.tdk.com |
+| Venkel Ltd. | www.venkel.com |
+| SullinsCorp | www.sullinscorp.com |
 
 Note:
 
@@ -507,38 +507,38 @@ Indicate that you are using the MAX17632C when contacting these component suppli
 
 ## Ordering Information
 
-| PART             | TYPE   |
-|------------------|--------|
-| MAX17632C5EVKIT# | EVKIT  |
+| PART | TYPE |
+| - | - |
+| MAX17632C5EVKIT# | EVKIT |
 
 ## MAX17632C EV System Bill of Materials
 
-|   No. | Description                                                 |   Quantity | Designator   | Part Number                                                                     |
-|-------|-------------------------------------------------------------|------------|--------------|---------------------------------------------------------------------------------|
-|     1 | 2.2µF, 10%, 50V, X7R,Ceramic capacitor (1206)               |          1 | C1           | MURATA GRM31CR71H225KA88                                                        |
-|     2 | 2.2µF, 10%, 6.3V, X7R, Ceramic capacitor (0603)             |          1 | C2           | TDK CGA3E1X7R0J225K080AC                                                        |
-|     3 | 5600pF, 10%, 25V, X7R, Ceramic capacitor (0402)             |          1 | C3           | MURATA GRM155R71E562KA01                                                        |
-|     4 | 22µF, 10%, 10V, X7R,Ceramic capacitor (1210)                |          1 | C4           | MURATA GRM32ER71A226K                                                           |
-|     5 | 0.1µF, 10%, 16V, X7R,Ceramic capacitor (0402)               |          1 | C5           | TDK CGA2B1X7R1C104K050BC                                                        |
-|     6 | 47uF, 20%, 50V, Electrolytic capacitor                      |          1 | C6           | PANASONIC EEE-TG1H470UP                                                         |
-|     7 | 0.1µF, 10%, 50V, X7R,Ceramic capacitor (0402)               |          2 | C7,C11       | MURRATA GRM155R71H104KE14                                                       |
-|     8 | 0.1µF, 10%, 10V, X7R,Ceramic capacitor (0402)               |          1 | C9           | MURRATA GRM155R71A104KA01                                                       |
-|     9 | 3-pin header (36-pin header 0.1' centers)                   |          2 | JU1, JU2     | SULLINS PEC03SAAN                                                               |
-|    10 | INDUCTOR- 10µH, 4.9A forPWM/DCM modes 15uH, 6A for PFM mode |          1 | L1           | COILCRAFT XAL5050-103ME for PWM/DCM modes, COILCRAFT XAL6060-153ME for PFM mode |
-|    11 | 3.32MΩ, ±1%, 1/16W, resistor (0402)                         |          1 | R1           | Any                                                                             |
-|    12 | 768kΩ, ±1%, 1/10W, resistor (0402)                          |          1 | R2           | Any                                                                             |
-|    13 | 243kΩ , ±1%, 1/16W, resistor (0402)                         |          1 | R3           | Any                                                                             |
-|    14 | 52.3kΩ , ±1%, 1/16W, resistor (0402)                        |          1 | R4           | Any                                                                             |
-|    15 | 100kΩ, ±1%, 1/16W, resistor (0402)                          |          1 | R6           | Any                                                                             |
-|    16 | 0 Ω , ±1%, 1/10W, resistor (0402)                           |          1 | R7           | Any                                                                             |
-|    17 | Buck Converter, MAX17632C                                   |          1 | U1           | MAXIM MAX17632CATE+                                                             |
-|    18 | Shunts                                                      |          2 | -            | SULLINS STC02SYAN                                                               |
+| No. | Description | Quantity | Designator | Part Number |
+| - | - | - | - | - |
+| 1 | 2.2µF, 10%, 50V, X7R,Ceramic capacitor (1206) | 1 | C1 | MURATA GRM31CR71H225KA88 |
+| 2 | 2.2µF, 10%, 6.3V, X7R, Ceramic capacitor (0603) | 1 | C2 | TDK CGA3E1X7R0J225K080AC |
+| 3 | 5600pF, 10%, 25V, X7R, Ceramic capacitor (0402) | 1 | C3 | MURATA GRM155R71E562KA01 |
+| 4 | 22µF, 10%, 10V, X7R,Ceramic capacitor (1210) | 1 | C4 | MURATA GRM32ER71A226K |
+| 5 | 0.1µF, 10%, 16V, X7R,Ceramic capacitor (0402) | 1 | C5 | TDK CGA2B1X7R1C104K050BC |
+| 6 | 47uF, 20%, 50V, Electrolytic capacitor | 1 | C6 | PANASONIC EEE-TG1H470UP |
+| 7 | 0.1µF, 10%, 50V, X7R,Ceramic capacitor (0402) | 2 | C7,C11 | MURRATA GRM155R71H104KE14 |
+| 8 | 0.1µF, 10%, 10V, X7R,Ceramic capacitor (0402) | 1 | C9 | MURRATA GRM155R71A104KA01 |
+| 9 | 3-pin header (36-pin header 0.1' centers) | 2 | JU1, JU2 | SULLINS PEC03SAAN |
+| 10 | INDUCTOR- 10µH, 4.9A forPWM/DCM modes 15uH, 6A for PFM mode | 1 | L1 | COILCRAFT XAL5050-103ME for PWM/DCM modes, COILCRAFT XAL6060-153ME for PFM mode |
+| 11 | 3.32MΩ, ±1%, 1/16W, resistor (0402) | 1 | R1 | Any |
+| 12 | 768kΩ, ±1%, 1/10W, resistor (0402) | 1 | R2 | Any |
+| 13 | 243kΩ , ±1%, 1/16W, resistor (0402) | 1 | R3 | Any |
+| 14 | 52.3kΩ , ±1%, 1/16W, resistor (0402) | 1 | R4 | Any |
+| 15 | 100kΩ, ±1%, 1/16W, resistor (0402) | 1 | R6 | Any |
+| 16 | 0 Ω , ±1%, 1/10W, resistor (0402) | 1 | R7 | Any |
+| 17 | Buck Converter, MAX17632C | 1 | U1 | MAXIM MAX17632CATE+ |
+| 18 | Shunts | 2 | - | SULLINS STC02SYAN |
 
-| JUMPER TABLE   | JUMPER TABLE   |
-|----------------|----------------|
-| JUMPER         | SHUNT POSITION |
-| JU1            | 1, 2 short     |
-| JU2            | 2, 3 short     |
+| JUMPER TABLE | JUMPER TABLE |
+| - | - |
+| JUMPER | SHUNT POSITION |
+| JU1 | 1, 2 short |
+| JU2 | 2, 3 short |
 
 Evaluates: MAX17632
 
@@ -582,10 +582,10 @@ Evaluates: MAX17632
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/17           | Initial release | -               |
-|               0.5 |                 | Corrected typos | 2               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/17 | Initial release | - |
+| 0.5 |  | Corrected typos | 2 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at w.maximintegrated.com.
 

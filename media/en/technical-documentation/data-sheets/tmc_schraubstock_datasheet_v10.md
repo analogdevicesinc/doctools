@@ -22,12 +22,12 @@ Document Revision V1.00 • 2018-Mar-28
 
 ## Bill of Materials (for typical full board population)
 
-|   Pcs. | MPN              | Value              | Footprint                    | Description                    |
-|--------|------------------|--------------------|------------------------------|--------------------------------|
-|      1 | TMC-Schraubstock | bare PCB, 2 layers | 72mm x 85mm                  | TRINAMIC                       |
-|      1 | SL 1X36G 2,54    | 1x36, 2.54mm pitch | Male header pins             | various manufacturers          |
-|     12 | MPE 115-1-015    | 1x15, 2.54mm pitch | Female Socket                | MPE Garry or similar           |
-|      6 | ED10567-ND       | 1x10, 2.54mm pitch | Wire to board screw terminal | On Shore Technology or similar |
+| Pcs. | MPN | Value | Footprint | Description |
+| - | - | - | - | - |
+| 1 | TMC-Schraubstock | bare PCB, 2 layers | 72mm x 85mm | TRINAMIC |
+| 1 | SL 1X36G 2,54 | 1x36, 2.54mm pitch | Male header pins | various manufacturers |
+| 12 | MPE 115-1-015 | 1x15, 2.54mm pitch | Female Socket | MPE Garry or similar |
+| 6 | ED10567-ND | 1x10, 2.54mm pitch | Wire to board screw terminal | On Shore Technology or similar |
 
 ## What is included in the package?
 

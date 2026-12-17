@@ -5,13 +5,13 @@ The MAX8597 evaluation kit (EV kit) demonstrates the MAX8597/MAX8598/MAX8599 ste
 
 The MAX8597 circuit switches at 600kHz and has up to 97% efficiency with the supplied components. The MAX8598/MAX8599 circuit comes with the MAX8599 installed. It switches at 500kHz and has up to 87% efficiency with the supplied components. This circuit can be used to evaluate the MAX8598 with no external component changes. This EV kit comes fully assembled and tested.
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                                            |
-|------------------------|-------|----------------------------------------------------------------------------------------|
-| C1, C15, C18, C19, C24 |     0 | Not installed, capacitors                                                              |
-| C2, C3                 |     2 | 10µF, 35V X5R ceramic capacitors (1210) Taiyo Yuden GDK325BJ106KN or equivalent        |
-| C4, C5                 |     2 | 47µF ±20%, 25V X5S ceramic capacitors (1812) Taiyo Yuden TMK432C476MM or equivalent    |
-| C6, C33                |     2 | 4.7µF ±10%, 6.3V X5R ceramic capacitors (0805) Taiyo Yuden JMK212BJ475KG or equivalent |
-| C7, C11, C34           |     3 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H103K or equivalent        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C15, C18, C19, C24 | 0 | Not installed, capacitors |
+| C2, C3 | 2 | 10µF, 35V X5R ceramic capacitors (1210) Taiyo Yuden GDK325BJ106KN or equivalent |
+| C4, C5 | 2 | 47µF ±20%, 25V X5S ceramic capacitors (1812) Taiyo Yuden TMK432C476MM or equivalent |
+| C6, C33 | 2 | 4.7µF ±10%, 6.3V X5R ceramic capacitors (0805) Taiyo Yuden JMK212BJ475KG or equivalent |
+| C7, C11, C34 | 3 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H103K or equivalent |
 
 <!-- image -->
 
@@ -29,21 +29,21 @@ The MAX8597 circuit switches at 600kHz and has up to 97% efficiency with the sup
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE                                                      |
-|--------------|--------------|-----------------------------------------------------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8597EVKIT | 0°C to +70°C | 20 Thin QFN 4mm x 4mm (MAX8597) 16 Thin QFN 4mm x 4mm (MAX8599) |
 
 Note: To evaluate the MAX8598, request a free MAX8598ETE sample when ordering the MAX8597EVKIT.
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                             |
-|--------------------|-------|-----------------------------------------------------------------------------------------|
-| C8                 |     1 | 100pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H101J or equivalent            |
-| C9                 |     1 | 1500pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H152K or equivalent          |
-| C10                |     1 | 8.2pF ±0.5pF, 50V C0H ceramic capacitor (0603) Taiyo Yuden UMK107CH8R2DZ or equivalent  |
-| C12                |     1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) Taiyo Yuden C1608X5R1A105K or equivalent     |
-| C13, C16, C23, C30 |     4 | 0.22µF ±10%, 10V X7R ceramic capacitors (0603) Taiyo Yuden LMK107 BJ224KA or equivalent |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C8 | 1 | 100pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H101J or equivalent |
+| C9 | 1 | 1500pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H152K or equivalent |
+| C10 | 1 | 8.2pF ±0.5pF, 50V C0H ceramic capacitor (0603) Taiyo Yuden UMK107CH8R2DZ or equivalent |
+| C12 | 1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) Taiyo Yuden C1608X5R1A105K or equivalent |
+| C13, C16, C23, C30 | 4 | 0.22µF ±10%, 10V X7R ceramic capacitors (0603) Taiyo Yuden LMK107 BJ224KA or equivalent |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -53,55 +53,55 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## MAX8597 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                             |
-|---------------|-------|-----------------------------------------------------------------------------------------|
-| C14           |     1 | 1µF ±20%, 35V X7R ceramic capacitor (1206) Taiyo Yuden GMK316BJ105ML or equivalent      |
-| C17, C32      |     2 | 0.033µF ±10%, 16V X7R ceramic capacitors (0603) Taiyo Yuden EMK107BJ333KA or equivalent |
-| C20, C21, C22 |     3 | 10µF, 16V X5R ceramic capacitors (1210) Taiyo Yuden EMK325BJ106MN or equivalent         |
-| C25, C26      |     2 | 470µF, 2V, 5m Ω polymer capacitors Panasonic EEFSE0D471R                                |
-| C27           |     1 | 1800pF ±10%, 50V X7R ceramic capacitor (0603) Taiyo Yuden UMK107B182KZ or equivalent    |
-| C28           |     1 | 6800pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H682K or equivalent          |
-| C29           |     1 | 39pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H390J or equivalent          |
-| C31           |     1 | 1µF ±10%, 16V X7R ceramic capacitor (0805) Taiyo Yuden EMK212BJ105KG or equivalent      |
-| C35, C36      |     2 | 2200pF ±10%, 50V X7R ceramic capacitors (0603) Taiyo Yuden UMK107B222KZ or equivalent   |
-| D1, D3        |     2 | 30V, 100mA Schottky diodes (SOD-323) Central Semiconductor CMDSH-3                      |
-| D2            |     0 | Not installed                                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C14 | 1 | 1µF ±20%, 35V X7R ceramic capacitor (1206) Taiyo Yuden GMK316BJ105ML or equivalent |
+| C17, C32 | 2 | 0.033µF ±10%, 16V X7R ceramic capacitors (0603) Taiyo Yuden EMK107BJ333KA or equivalent |
+| C20, C21, C22 | 3 | 10µF, 16V X5R ceramic capacitors (1210) Taiyo Yuden EMK325BJ106MN or equivalent |
+| C25, C26 | 2 | 470µF, 2V, 5m Ω polymer capacitors Panasonic EEFSE0D471R |
+| C27 | 1 | 1800pF ±10%, 50V X7R ceramic capacitor (0603) Taiyo Yuden UMK107B182KZ or equivalent |
+| C28 | 1 | 6800pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H682K or equivalent |
+| C29 | 1 | 39pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H390J or equivalent |
+| C31 | 1 | 1µF ±10%, 16V X7R ceramic capacitor (0805) Taiyo Yuden EMK212BJ105KG or equivalent |
+| C35, C36 | 2 | 2200pF ±10%, 50V X7R ceramic capacitors (0603) Taiyo Yuden UMK107B222KZ or equivalent |
+| D1, D3 | 2 | 30V, 100mA Schottky diodes (SOD-323) Central Semiconductor CMDSH-3 |
+| D2 | 0 | Not installed |
 
 ## Component List (continued)
 
-| DESIGNATION                         |   QTY | DESCRIPTION                                                                   |
-|-------------------------------------|-------|-------------------------------------------------------------------------------|
-| JU1, JU2, JU3                       |     3 | 3-pin headers                                                                 |
-| L1                                  |     1 | 1µH, 16A, 1.2m Ω inductor Sumida CEP125H-1R0                                  |
-| L2                                  |     1 | 0.7µH, 23A, 1.04m Ω inductor Panasonic ETQP2H0R7BFA                           |
-| N1, N4                              |     2 | 30V,14An-channelMOSFETs(SO-8) International Rectifier IRF7821 Vishay Si4390DY |
-| N2, N3, N5                          |     0 | Not installed (SO-8)                                                          |
-| N6                                  |     1 | Hitachi HAT2168H                                                              |
-| N7, N8                              |     2 | Hitachi HAT2165H                                                              |
-| R1, R26                             |     2 | 10 Ω ±5% resistors (0603)                                                     |
-| R2                                  |     1 | 33.2k Ω ±1% resistor (0603)                                                   |
-| R3                                  |     1 | 1.21k Ω ±1% resistor (0603)                                                   |
-| R4, R5, R13, R16-R20, R30, R31, R35 |     0 | Not installed                                                                 |
-| R6                                  |     1 | 5.11k Ω ±1% resistor (0603)                                                   |
-| R7                                  |     1 | 93.1k Ω ±1% resistor (0603)                                                   |
-| R8                                  |     1 | 6.04k Ω ±1% resistor (0603)                                                   |
-| R9                                  |     1 | 24k Ω ±5% resistor (0603)                                                     |
-| R10                                 |     1 | 24.9k Ω ±1% resistor (0603)                                                   |
-| R11                                 |     1 | 32.4k Ω ±1% resistor (0603)                                                   |
-| R12, R27                            |     2 | 100k Ω ±5% resistors (0603)                                                   |
-| R14, R15                            |     2 | 48.7k Ω ±1% resistors (0603)                                                  |
-| R21, R32                            |     2 | 3 Ω ±5% resistors (0603)                                                      |
-| R22, R37                            |     2 | 1.2k Ω ±5% resistors (0603)                                                   |
-| R23, R24                            |     2 | 12.1k Ω ±1% resistors (0603)                                                  |
-| R25                                 |     1 | 16k Ω ±5% resistor (0603)                                                     |
-| R28                                 |     1 | 40.2k Ω ±1% resistor (0603)                                                   |
-| R29                                 |     1 | 2.10k Ω ±1% resistor (0603)                                                   |
-| R33                                 |     1 | 3 Ω ±5% resistor (1206)                                                       |
-| R34                                 |     1 | 2 Ω ±5% resistor (1206)                                                       |
-| U1                                  |     1 | MAX8597ETP (20-pin Thin QFN)                                                  |
-| U2                                  |     1 | MAX8599ETE (16-pin Thin QFN)                                                  |
-| -                                   |     3 | Shunts                                                                        |
-| -                                   |     1 | MAX8597 EV kit PC board                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| L1 | 1 | 1µH, 16A, 1.2m Ω inductor Sumida CEP125H-1R0 |
+| L2 | 1 | 0.7µH, 23A, 1.04m Ω inductor Panasonic ETQP2H0R7BFA |
+| N1, N4 | 2 | 30V,14An-channelMOSFETs(SO-8) International Rectifier IRF7821 Vishay Si4390DY |
+| N2, N3, N5 | 0 | Not installed (SO-8) |
+| N6 | 1 | Hitachi HAT2168H |
+| N7, N8 | 2 | Hitachi HAT2165H |
+| R1, R26 | 2 | 10 Ω ±5% resistors (0603) |
+| R2 | 1 | 33.2k Ω ±1% resistor (0603) |
+| R3 | 1 | 1.21k Ω ±1% resistor (0603) |
+| R4, R5, R13, R16-R20, R30, R31, R35 | 0 | Not installed |
+| R6 | 1 | 5.11k Ω ±1% resistor (0603) |
+| R7 | 1 | 93.1k Ω ±1% resistor (0603) |
+| R8 | 1 | 6.04k Ω ±1% resistor (0603) |
+| R9 | 1 | 24k Ω ±5% resistor (0603) |
+| R10 | 1 | 24.9k Ω ±1% resistor (0603) |
+| R11 | 1 | 32.4k Ω ±1% resistor (0603) |
+| R12, R27 | 2 | 100k Ω ±5% resistors (0603) |
+| R14, R15 | 2 | 48.7k Ω ±1% resistors (0603) |
+| R21, R32 | 2 | 3 Ω ±5% resistors (0603) |
+| R22, R37 | 2 | 1.2k Ω ±5% resistors (0603) |
+| R23, R24 | 2 | 12.1k Ω ±1% resistors (0603) |
+| R25 | 1 | 16k Ω ±5% resistor (0603) |
+| R28 | 1 | 40.2k Ω ±1% resistor (0603) |
+| R29 | 1 | 2.10k Ω ±1% resistor (0603) |
+| R33 | 1 | 3 Ω ±5% resistor (1206) |
+| R34 | 1 | 2 Ω ±5% resistor (1206) |
+| U1 | 1 | MAX8597ETP (20-pin Thin QFN) |
+| U2 | 1 | MAX8599ETE (16-pin Thin QFN) |
+| - | 3 | Shunts |
+| - | 1 | MAX8597 EV kit PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -175,18 +175,18 @@ Note that VOUT cannot exceed VIN and is limited by the maximum duty cycle of the
 
 ## Component Suppliers
 
-| SUPPLIER                | COMPONENT            | PHONE           | WEBSITE               |
-|-------------------------|----------------------|-----------------|-----------------------|
-| Central Semiconductor   | Diodes               | 516-435-1110    | www.centralsemi.com   |
-| Hitachi/ Renesas        | MOSFETs              | 800-448-2244    | www.renesas.com       |
-| International Rectifier | MOSFETs              | 310-252-7105    | www.irf.com           |
-| Kemet                   | Capacitors           | 864-963-6300    | www.kemet.com         |
-| Murata                  | Capacitors           | 770-436-1300    | www.murata.com        |
-| Panasonic               | Inductors/capacitors | 714-373-7366    | www.panasonic.com     |
-| Sumida                  | Inductors            | 81-03-3667-3381 | www.sumida.com        |
-| Taiyo Yuden             | Capacitors           | 408-573-4150    | www.t-yuden.com       |
-| TDK                     | Capacitors           | 847-803-6100    | www.component.tdk.com |
-| Vishay                  | Resistors            | 402-563-6866    | www.vishay.com        |
+| SUPPLIER | COMPONENT | PHONE | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | Diodes | 516-435-1110 | www.centralsemi.com |
+| Hitachi/ Renesas | MOSFETs | 800-448-2244 | www.renesas.com |
+| International Rectifier | MOSFETs | 310-252-7105 | www.irf.com |
+| Kemet | Capacitors | 864-963-6300 | www.kemet.com |
+| Murata | Capacitors | 770-436-1300 | www.murata.com |
+| Panasonic | Inductors/capacitors | 714-373-7366 | www.panasonic.com |
+| Sumida | Inductors | 81-03-3667-3381 | www.sumida.com |
+| Taiyo Yuden | Capacitors | 408-573-4150 | www.t-yuden.com |
+| TDK | Capacitors | 847-803-6100 | www.component.tdk.com |
+| Vishay | Resistors | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX8597/MAX8598/MAX8599 when ordering external components.
 

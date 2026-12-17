@@ -35,8 +35,8 @@ Windows and Windows XP are registered trademarks and registered service marks of
 
 ## MAX31856 EV Kit Files
 
-| FILE                      | DESCRIPTION         |
-|---------------------------|---------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX31856EVSystemSetup.EXE | Application Program |
 
 Note:
@@ -151,12 +151,12 @@ A thermocouple is connected to the MAX31856 through the  screw  terminal  J1  on
 
 ## Table 1. Troubleshooting
 
-| SYMPTOM                                           | CHECK                   | SOLUTION                                                                                                                                                                                       |
-|---------------------------------------------------|-------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| GUI says USB2PMB1 not Detected!                   | USB on USB2PMB1         | Exit the GUI and check the USB connection on the USB2PMB1 board. Connect to another USB port on the PC and launch the GUI. If the GUI still does not find the hardware, try another USB cable. |
-| Temperature changes in the wrong direction        | J1 on MAX31856PMB1      | The thermocouple may be connected backwards to J1. Disconnect the thermocouple from J1 and reconnect with the wires switched.                                                                  |
-| Data is read back as all FFs                      | H1 on MAX31856PMB1      | Check that the pins on H1 are properly connected to the female header on USB2PMB1.                                                                                                             |
-| FAULT LED does not light up when there is a fault | FAULT Pin Mask settings | On the Configuration tab in the FAULT Pin Mask group box, uncheck the fault occurring to see the FAULT LED turn on.                                                                            |
+| SYMPTOM | CHECK | SOLUTION |
+| - | - | - |
+| GUI says USB2PMB1 not Detected! | USB on USB2PMB1 | Exit the GUI and check the USB connection on the USB2PMB1 board. Connect to another USB port on the PC and launch the GUI. If the GUI still does not find the hardware, try another USB cable. |
+| Temperature changes in the wrong direction | J1 on MAX31856PMB1 | The thermocouple may be connected backwards to J1. Disconnect the thermocouple from J1 and reconnect with the wires switched. |
+| Data is read back as all FFs | H1 on MAX31856PMB1 | Check that the pins on H1 are properly connected to the female header on USB2PMB1. |
+| FAULT LED does not light up when there is a fault | FAULT Pin Mask settings | On the Configuration tab in the FAULT Pin Mask group box, uncheck the fault occurring to see the FAULT LED turn on. |
 
 │
 
@@ -190,35 +190,35 @@ Figure 5. MAX31856PMB1 PCB Layout-Bottom
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                |
-|---------------|-------|------------------------------------------------------------|
-| C1, C2        |     2 | 0.1µF ceramic capacitors (0603)                            |
-| C3, C4, C5    |     3 | 0.01µF ceramic capacitors (0603)                           |
-| D1            |     1 | Red LED (0805)                                             |
-| H1            |     1 | 12-pin (2x6) right-angle header, 2.54mm pitch              |
-| J1            |     1 | 2-pin screw terminal, 2.54mm pitch Phoenix Contact 1725656 |
-| R1            |     1 | 20kΩ ±1% resistor (0603)                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 0.1µF ceramic capacitors (0603) |
+| C3, C4, C5 | 3 | 0.01µF ceramic capacitors (0603) |
+| D1 | 1 | Red LED (0805) |
+| H1 | 1 | 12-pin (2x6) right-angle header, 2.54mm pitch |
+| J1 | 1 | 2-pin screw terminal, 2.54mm pitch Phoenix Contact 1725656 |
+| R1 | 1 | 20kΩ ±1% resistor (0603) |
 
 ## Ordering Information
 
-| PART           | TYPE      |
-|----------------|-----------|
+| PART | TYPE |
+| - | - |
 | MAX31856EVSYS# | EV System |
 
 #Denotes RoHS compliant.
 
 Evaluates: MAX31856
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| R2, R3        |     2 | 0Ω ±1% resistors (0603)                                         |
-| R4            |     1 | 330Ω ±1% resistor (0603)                                        |
-| R5-R10        |     6 | 150Ω ±1% resistors (0603)                                       |
-| U1            |     1 | Thermocouple-to-digital converter (14 TSSOP) Maxim MAX31856MUD+ |
-| -             |     1 | PCB: MAX31856PMB1#                                              |
-| -             |     1 | PCB: USB2PMB1#                                                  |
-| -             |     1 | K-type thermocouple Omega 5TC-GG-K-24-36                        |
-| -             |     1 | Mini-USB cable                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2, R3 | 2 | 0Ω ±1% resistors (0603) |
+| R4 | 1 | 330Ω ±1% resistor (0603) |
+| R5-R10 | 6 | 150Ω ±1% resistors (0603) |
+| U1 | 1 | Thermocouple-to-digital converter (14 TSSOP) Maxim MAX31856MUD+ |
+| - | 1 | PCB: MAX31856PMB1# |
+| - | 1 | PCB: USB2PMB1# |
+| - | 1 | K-type thermocouple Omega 5TC-GG-K-24-36 |
+| - | 1 | Mini-USB cable |
 
 │
 
@@ -226,9 +226,9 @@ Evaluates: MAX31856
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

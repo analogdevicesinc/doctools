@@ -7,17 +7,17 @@ The  MAX14653-MAX14655  evaluation  kits  (EV  kits) are fully  assembled  and  
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| C1            |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H104K     |
-| C2            |     1 | 1.0µF ±10%, 35V X7R ceramic capacitor (0805) Taiyo Yuden GMK212B7105KG |
-| C3            |     1 | 0.1µF, 16V X7R ceramic capacitor (0805) Murata GRM219R71C104K          |
-| H5            |     0 | Not installed, test point                                              |
-| J1            |     1 | 3-pin header, 0.1in centers                                            |
-| J2            |     1 | 2-pin header, 0.1in centers                                            |
-| LED1          |     1 | Green LED (0805) Lumex SML-LXT0805GW-TR                                |
-| R1            |     1 | 1MΩ ±1% resistor (0805)                                                |
-| R2, R5        |     0 | Not installed, resistors (0805)                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H104K |
+| C2 | 1 | 1.0µF ±10%, 35V X7R ceramic capacitor (0805) Taiyo Yuden GMK212B7105KG |
+| C3 | 1 | 0.1µF, 16V X7R ceramic capacitor (0805) Murata GRM219R71C104K |
+| H5 | 0 | Not installed, test point |
+| J1 | 1 | 3-pin header, 0.1in centers |
+| J2 | 1 | 2-pin header, 0.1in centers |
+| LED1 | 1 | Green LED (0805) Lumex SML-LXT0805GW-TR |
+| R1 | 1 | 1MΩ ±1% resistor (0805) |
+| R2, R5 | 0 | Not installed, resistors (0805) |
 
 ## Evaluate: MAX14653-MAX14655
 
@@ -28,39 +28,39 @@ The  MAX14653-MAX14655  evaluation  kits  (EV  kits) are fully  assembled  and  
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                    |
-|---------------|-------|------------------------------------------------|
-| R3            |     1 | 1kΩ ±5% resistor (0805)                        |
-| R4            |     1 | 100kΩ ±5% resistor (0805)                      |
-| R6            |     1 | 10kΩ ±5% resistor (0805)                       |
-| TP1, TP3, TP8 |     3 | Red test points                                |
-| TP2, TP4, TP7 |     3 | Black test points                              |
-| TP5, TP6      |     2 | White test points                              |
-| TP9, TP11     |     2 | Red insulated binding posts                    |
-| TP10, TP12    |     2 | Black insulated binding posts                  |
-| U1            |     1 | See the EV Kit-Specific Component List         |
-| U2            |     1 | Dual, high-speed inverter Fairchild NC7WZ04P6X |
-| -             |     2 | Shunts                                         |
-| -             |     1 | PCB: MAX14653/4/5 EVKIT                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R3 | 1 | 1kΩ ±5% resistor (0805) |
+| R4 | 1 | 100kΩ ±5% resistor (0805) |
+| R6 | 1 | 10kΩ ±5% resistor (0805) |
+| TP1, TP3, TP8 | 3 | Red test points |
+| TP2, TP4, TP7 | 3 | Black test points |
+| TP5, TP6 | 2 | White test points |
+| TP9, TP11 | 2 | Red insulated binding posts |
+| TP10, TP12 | 2 | Black insulated binding posts |
+| U1 | 1 | See the EV Kit-Specific Component List |
+| U2 | 1 | Dual, high-speed inverter Fairchild NC7WZ04P6X |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX14653/4/5 EVKIT |
 
 <!-- image -->
 
 ## EV Kit-Specific Component List
 
-| PART           | DESIGNATION   | DESCRIPTION                                                                    |
-|----------------|---------------|--------------------------------------------------------------------------------|
-| MAX14653EVKIT# | U1            | High-current overvoltage protector (12 WLP) Maxim MAX14653EWC+ (Top Mark: ACS) |
-| MAX14654EVKIT# | U1            | High-current overvoltage protector (12 WLP) Maxim MAX14654EWC+ (Top Mark: ACT) |
-| MAX14655EVKIT# | U1            | High-current overvoltage protector (12 WLP) Maxim MAX14655EWC+ (Top Mark: ACU) |
+| PART | DESIGNATION | DESCRIPTION |
+| - | - | - |
+| MAX14653EVKIT# | U1 | High-current overvoltage protector (12 WLP) Maxim MAX14653EWC+ (Top Mark: ACS) |
+| MAX14654EVKIT# | U1 | High-current overvoltage protector (12 WLP) Maxim MAX14654EWC+ (Top Mark: ACT) |
+| MAX14655EVKIT# | U1 | High-current overvoltage protector (12 WLP) Maxim MAX14655EWC+ (Top Mark: ACU) |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE                |
-|-------------------------|--------------|------------------------|
-| Fairchild Semiconductor | 888-522-5372 | www.fairchild.com      |
-| Lumex Inc.              | 800-278-5666 | www.lumex.com          |
-| Murata Americas         | 800-241-6574 | www.murataamericas.com |
-| Taiyo Yuden             | 800-348-2496 | www.t-yuden.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchild.com |
+| Lumex Inc. | 800-278-5666 | www.lumex.com |
+| Murata Americas | 800-241-6574 | www.murataamericas.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
 
 Note: Indicate that you are using the MAX14653-MAX14655 when contacting these component suppliers.
 
@@ -104,12 +104,12 @@ Each EV kit features a jumper to change the overvoltage threshold  of  the  devi
 
 ## Table 1. Jumper Settings (J1, J2)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                             |
-|----------|------------------|-------------------------------------------------------------------------|
-| J1       | 1-2              | Adjustable external OVLO threshold                                      |
-| J1       | 2-3*             | Preset internal OVLO threshold                                          |
-| J2       | 1-2*             | Connects the LED peripheral circuit to the ACOK output of the device    |
-| J2       | Not installed    | Disconnects the LED peripheral circuit to the ACOK output of the device |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J1 | 1-2 | Adjustable external OVLO threshold |
+| J1 | 2-3* | Preset internal OVLO threshold |
+| J2 | 1-2* | Connects the LED peripheral circuit to the ACOK output of the device |
+| J2 | Not installed | Disconnects the LED peripheral circuit to the ACOK output of the device |
 
 ## Evaluate: MAX14653-MAX14655
 
@@ -145,8 +145,8 @@ Figure 4. MAX14653-MAX14655 EV Kit PCB LayoutSolder Side
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14653EVKIT # | EV Kit |
 | MAX14654EVKIT # | EV Kit |
 | MAX14655EVKIT # | EV Kit |
@@ -157,9 +157,9 @@ Figure 4. MAX14653-MAX14655 EV Kit PCB LayoutSolder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

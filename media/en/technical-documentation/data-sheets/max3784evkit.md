@@ -5,16 +5,16 @@ The  MAX3784  evaluation  kit  (EV  kit)  simplifies evaluation  of  the  MAX378
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                                                                                 |
-|--------------------|-------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| C1                 |     1 | 33 µ F tantalum capacitor AVX TAJC336K010                                                                                                                   |
-| C2-C9              |     8 | 0.1 µ F 10%, 10V min ceramic capacitors (0402)                                                                                                              |
-| L1                 |     1 | 4.7 µ H inductor Coilcraft 1008CT040XJBC                                                                                                                    |
-| J3-J6              |     4 | SMA connectors, edge mount, tab contact EFJohnson 142-0701-851                                                                                              |
-| J9                 |     1 | 2-pin header, 0.1in center                                                                                                                                  |
-| TP1, TP2, TP7, TP8 |     4 | Test points Digi-Key 5000K-ND                                                                                                                               |
-| U1                 |     1 | MAX3784, 16-pin QFN Note: U1 has an exposed pad, which requires that it be solder-attached to the circuit board to ensure proper functionality of the part. |
-| None               |     1 | MAX3784/MAX3784A EV kit circuit board, rev B                                                                                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 33 µ F tantalum capacitor AVX TAJC336K010 |
+| C2-C9 | 8 | 0.1 µ F 10%, 10V min ceramic capacitors (0402) |
+| L1 | 1 | 4.7 µ H inductor Coilcraft 1008CT040XJBC |
+| J3-J6 | 4 | SMA connectors, edge mount, tab contact EFJohnson 142-0701-851 |
+| J9 | 1 | 2-pin header, 0.1in center |
+| TP1, TP2, TP7, TP8 | 4 | Test points Digi-Key 5000K-ND |
+| U1 | 1 | MAX3784, 16-pin QFN Note: U1 has an exposed pad, which requires that it be solder-attached to the circuit board to ensure proper functionality of the part. |
+| None | 1 | MAX3784/MAX3784A EV kit circuit board, rev B |
 
 <!-- image -->
 
@@ -27,17 +27,17 @@ The  MAX3784  evaluation  kit  (EV  kit)  simplifies evaluation  of  the  MAX378
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX3784EVKIT | 0 C to +85 C | 16 QFN       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3784EVKIT | 0 C to +85 C | 16 QFN |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_ Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-444-2863 | 843-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Murata     | 415-964-6321 | 415-964-8165 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-444-2863 | 843-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Murata | 415-964-6321 | 415-964-8165 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

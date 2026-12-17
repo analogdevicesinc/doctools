@@ -15,13 +15,13 @@ Under severe fault or failure conditions, this EV kit may dissipate large amount
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| C1, C12       |     2 | 0.1 F F Q 10%, 630V film capacitors Panasonic ECQ-E6104KF                   |
-| C2, C3        |     2 | 100 F F, 400V electrolytic capacitors (25mm x 25mm) Panasonic ECO-S2GP101CA |
-| C4            |     1 | 2.2 F F Q 10%, 50V X7R ceramic capacitor (1206) Murata GRM31CR71H225K       |
-| C5            |     1 | 0.47 F F Q 10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H474K      |
-| C6            |     1 | 0.047 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H473K     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C12 | 2 | 0.1 F F Q 10%, 630V film capacitors Panasonic ECQ-E6104KF |
+| C2, C3 | 2 | 100 F F, 400V electrolytic capacitors (25mm x 25mm) Panasonic ECO-S2GP101CA |
+| C4 | 1 | 2.2 F F Q 10%, 50V X7R ceramic capacitor (1206) Murata GRM31CR71H225K |
+| C5 | 1 | 0.47 F F Q 10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H474K |
+| C6 | 1 | 0.047 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H473K |
 
 ## Features
 
@@ -38,13 +38,13 @@ Under severe fault or failure conditions, this EV kit may dissipate large amount
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C7            |     1 | 2.2 F F Q 10%, 16V X7R ceramic capacitor (0805) Murata GRM21BR71C225K   |
-| C8            |     1 | 330pF Q 20%, 100V X7R ceramic capacitor (0603) Murata GRM188R72A331M    |
-| C9            |     1 | 0.022 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E223K |
-| C10           |     1 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K   |
-| C11           |     1 | 10 F F Q 10%, 16V X7R ceramic capacitor (1206) Murata GRM31CR71C106K    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C7 | 1 | 2.2 F F Q 10%, 16V X7R ceramic capacitor (0805) Murata GRM21BR71C225K |
+| C8 | 1 | 330pF Q 20%, 100V X7R ceramic capacitor (0603) Murata GRM188R72A331M |
+| C9 | 1 | 0.022 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E223K |
+| C10 | 1 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K |
+| C11 | 1 | 10 F F Q 10%, 16V X7R ceramic capacitor (1206) Murata GRM31CR71C106K |
 
 <!-- image -->
 
@@ -54,34 +54,34 @@ Evaluates: MAX1749A
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| C13           |     1 | 22 F F Q 10%, 25V X7R ceramic capacitor (1210) Murata GRM32ER71E226K |
-| C14           |     0 | Not installed, ceramic capacitor (1210)                              |
-| C15           |     1 | 10 F F Q 10%, 25V X7R ceramic capacitor (1206) Murata GRM31CR71E106K |
-| D1            |     1 | 1000V, 1A diode (41 DO1) Fairchild 1N4007                            |
-| D2            |     1 | 100V, 300mA diode (SOD123) Diodes Inc. 1N4148W-7-F                   |
-| D3            |     1 | 800V, 1A diode (SMA) Diodes Inc. US1K-TP                             |
-| D4            |     1 | 18V zener diode (SOD123) Rohm BZT52C18-7-F                           |
-| D5            |     1 | 200V, 1A Schottky diode (SMA) Micro Comm SS1200-LTP                  |
-| D6            |     1 | 200V zener diode (SMA) Micro Comm 3SMAJ5956B                         |
-| L1            |     1 | 1000 F H, 120mA inductor (6.5mm x 6.5mm) Bourns SRR0604-102KL        |
-| L2            |     1 | 15 F H, 1A inductor (4mm x 4mm) Coilcraft LPS4018-153ML              |
-| N1            |     1 | 800V, 1A n-channel MOSFET (DPAK) Fairchild FQD1N80TM                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C13 | 1 | 22 F F Q 10%, 25V X7R ceramic capacitor (1210) Murata GRM32ER71E226K |
+| C14 | 0 | Not installed, ceramic capacitor (1210) |
+| C15 | 1 | 10 F F Q 10%, 25V X7R ceramic capacitor (1206) Murata GRM31CR71E106K |
+| D1 | 1 | 1000V, 1A diode (41 DO1) Fairchild 1N4007 |
+| D2 | 1 | 100V, 300mA diode (SOD123) Diodes Inc. 1N4148W-7-F |
+| D3 | 1 | 800V, 1A diode (SMA) Diodes Inc. US1K-TP |
+| D4 | 1 | 18V zener diode (SOD123) Rohm BZT52C18-7-F |
+| D5 | 1 | 200V, 1A Schottky diode (SMA) Micro Comm SS1200-LTP |
+| D6 | 1 | 200V zener diode (SMA) Micro Comm 3SMAJ5956B |
+| L1 | 1 | 1000 F H, 120mA inductor (6.5mm x 6.5mm) Bourns SRR0604-102KL |
+| L2 | 1 | 15 F H, 1A inductor (4mm x 4mm) Coilcraft LPS4018-153ML |
+| N1 | 1 | 800V, 1A n-channel MOSFET (DPAK) Fairchild FQD1N80TM |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Bourns, Inc.                           | 408-496-0706 | www.bourns.com              |
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
-| EPCOS AG                               | 732-906-4300 | www.epcos.com               |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Bourns, Inc. | 408-496-0706 | www.bourns.com |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| EPCOS AG | 732-906-4300 | www.epcos.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| NXP Semiconductors                     | 408-474-8142 | www.nxp.com                 |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| ROHM Co., Ltd.                         | 858-625-3630 | www.rohm.com                |
+| NXP Semiconductors | 408-474-8142 | www.nxp.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| ROHM Co., Ltd. | 858-625-3630 | www.rohm.com |
 
 Note: Indicate that you are using the MAX17497A when contacting these component suppliers.
 
@@ -89,26 +89,26 @@ Evaluates: MAX1749A
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                   |
-|---------------|-------|-------------------------------------------------------------------------------|
-| N2            |     1 | 800V, 200mA n-channel MOSFET (SOT223) Fairchild FQT1N80TF-WS                  |
-| Q1            |     1 | 30V, 100mA BJT transistor (SOT23) NXP Semi BC849W.115                         |
-| R1-R4         |     4 | 1.2M I Q 5% resistors (1206)                                                  |
-| R5-R8         |     4 | 3M I Q 5% resistors (1206)                                                    |
-| R9-R12        |     4 | 845K I Q 1% resistors (1206)                                                  |
-| R13           |     1 | 44.2K I Q 1% resistor (0603)                                                  |
-| R14, R20, R22 |     3 | 10K I Q 0.1% resistors (0603)                                                 |
-| R15           |     1 | 27.4K I Q 1% resistor (0603)                                                  |
-| R16           |     1 | 49.9K I Q 0.5% resistor (0603)                                                |
-| R17           |     1 | 442K I Q 1% resistor (0603)                                                   |
-| R18           |     1 | 3.32K I Q 1% resistor (0603)                                                  |
-| R19           |     1 | 10 I Q 1% resistor (0603)                                                     |
-| R21           |     0 | Not installed, resistor (0603)                                                |
-| R23           |     1 | 220 I Q 1% resistor (0603)                                                    |
-| RT1           |     1 | 10 I current-limiting thermistor EPCOS B57153S0100M000                        |
-| T1            |     1 | 1:0.25 transformer (15 EFD) Coilcraft CR8076-AL                               |
-| U1            |     1 | Offline 250kHz peak-current- mode converter (16 TQFN-EP*) Maxim MAX17497AATE+ |
-| -             |     1 | PCB: MAX17497A EVALUATION KIT                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| N2 | 1 | 800V, 200mA n-channel MOSFET (SOT223) Fairchild FQT1N80TF-WS |
+| Q1 | 1 | 30V, 100mA BJT transistor (SOT23) NXP Semi BC849W.115 |
+| R1-R4 | 4 | 1.2M I Q 5% resistors (1206) |
+| R5-R8 | 4 | 3M I Q 5% resistors (1206) |
+| R9-R12 | 4 | 845K I Q 1% resistors (1206) |
+| R13 | 1 | 44.2K I Q 1% resistor (0603) |
+| R14, R20, R22 | 3 | 10K I Q 0.1% resistors (0603) |
+| R15 | 1 | 27.4K I Q 1% resistor (0603) |
+| R16 | 1 | 49.9K I Q 0.5% resistor (0603) |
+| R17 | 1 | 442K I Q 1% resistor (0603) |
+| R18 | 1 | 3.32K I Q 1% resistor (0603) |
+| R19 | 1 | 10 I Q 1% resistor (0603) |
+| R21 | 0 | Not installed, resistor (0603) |
+| R23 | 1 | 220 I Q 1% resistor (0603) |
+| RT1 | 1 | 10 I current-limiting thermistor EPCOS B57153S0100M000 |
+| T1 | 1 | 1:0.25 transformer (15 EFD) Coilcraft CR8076-AL |
+| U1 | 1 | Offline 250kHz peak-current- mode converter (16 TQFN-EP*) Maxim MAX17497AATE+ |
+| - | 1 | PCB: MAX17497A EVALUATION KIT |
 
 ## Quick Start
 
@@ -215,8 +215,8 @@ Figure 5. MAX17497A EV Kit Component Placement GuideSolder Side
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17497AEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -227,11 +227,11 @@ Evaluates: MAX1749A
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                  | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------|-----------------|
-|                 0 | 5/12            | Initial release                                              | -               |
-|                 1 | 11/12           | Revised Component List , EV kit specifications, and Figure 1 | 1-6             |
-|                 2 | 8/15            | Updated General Description                                  | 1, 3            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/12 | Initial release | - |
+| 1 | 11/12 | Revised Component List , EV kit specifications, and Figure 1 | 1-6 |
+| 2 | 8/15 | Updated General Description | 1, 3 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-8-629-462, or visit Maxim Integrated's website at www.maximintegrated.com.
 

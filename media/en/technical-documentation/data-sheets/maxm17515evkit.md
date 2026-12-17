@@ -78,11 +78,11 @@ where V FB  = 0.75V. Output capacitance selection changes are required for eithe
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT (JU1) POSITION   | V IN /V CC RANGE                                              | REGULATOR OUTPUT   |
-|------------------------|---------------------------------------------------------------|--------------------|
-| Installed              | V IN = 4.5V to 5.5V VCC = VIN                                 | Enabled            |
-| Installed              | V IN = 2.4V to 5.5V Require an additional V CC = 4.5V to 5.5V | Enabled            |
-| Not installed*         | V IN = 2.4V to 5.5V V CC = V IN                               | Disabled           |
+| SHUNT (JU1) POSITION | V IN /V CC RANGE | REGULATOR OUTPUT |
+| - | - | - |
+| Installed | V IN = 4.5V to 5.5V VCC = VIN | Enabled |
+| Installed | V IN = 2.4V to 5.5V Require an additional V CC = 4.5V to 5.5V | Enabled |
+| Not installed* | V IN = 2.4V to 5.5V V CC = V IN | Disabled |
 
 ## Evaluates: MAXM17515, 5A Integrated Power Module
 
@@ -114,13 +114,13 @@ Module
 
 ## Component Suppliers
 
-| SUPPLIER                   | WEBSITE               |
-|----------------------------|-----------------------|
-| Keystone Electronics Corp. | www.keyelco.com       |
-| Lite-On, Inc.              | www.liteon.com        |
-| Murata Americas            | www.murata.com        |
-| Panasonic Corp.            | www.panasonic.com     |
-| TDK Corp.                  | www.component.tdk.com |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Keystone Electronics Corp. | www.keyelco.com |
+| Lite-On, Inc. | www.liteon.com |
+| Murata Americas | www.murata.com |
+| Panasonic Corp. | www.panasonic.com |
+| TDK Corp. | www.component.tdk.com |
 
 Note:
 
@@ -161,8 +161,8 @@ Figure 6. MAXM17515 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXM17515EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -171,9 +171,9 @@ Figure 6. MAXM17515 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

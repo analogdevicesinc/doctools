@@ -109,11 +109,11 @@ where, RUVL\_BOT is in ohms. For more details about setting the input UVLO level
 
 ## Table 1. Converter EN/UVLO Jumper (JU101, JU201) Settings
 
-| SHUNT POSITION   | EN/UVLO PIN                                                                                 | OUTPUT                                                                 |
-|------------------|---------------------------------------------------------------------------------------------|------------------------------------------------------------------------|
-| 1-2              | Connected to IN                                                                             | Enabled                                                                |
-| Not installed*   | Connected to the center node of respective resistor-dividers (R101 and R102; R201 and R202) | Enabled, UVLO level is set by the resistor-divider between IN and SGND |
-| 2-3              | Connected to SGND                                                                           | Disabled                                                               |
+| SHUNT POSITION | EN/UVLO PIN | OUTPUT |
+| - | - | - |
+| 1-2 | Connected to IN | Enabled |
+| Not installed* | Connected to the center node of respective resistor-dividers (R101 and R102; R201 and R202) | Enabled, UVLO level is set by the resistor-divider between IN and SGND |
+| 2-3 | Connected to SGND | Disabled |
 
 *Default position
 
@@ -185,19 +185,19 @@ The MAX17571EVKITA# and MAX17571EVKITB#  PCBs have designated footprints for the
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE                |
-|-----------------|------------------------|
-| Coilcraft       | www.coilcraft.com      |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft | www.coilcraft.com |
 | Murata Americas | www.murataamericas.com |
-| Panasonic Corp  | www.panasonic.com      |
-| Vishay          | www.vishay.com         |
-| TDK Corp        | www.tdk.com            |
-| SullinsCorp     | www.sullinscorp.com    |
+| Panasonic Corp | www.panasonic.com |
+| Vishay | www.vishay.com |
+| TDK Corp | www.tdk.com |
+| SullinsCorp | www.sullinscorp.com |
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17571EVKITA# | EV Kit |
 | MAX17571EVKITB# | EV Kit |
 
@@ -213,49 +213,49 @@ The MAX17571EVKITA# and MAX17571EVKITB#  PCBs have designated footprints for the
 
 ## MAX17571 EV Kit Bill of Materials
 
-|   S.No | Designator                     | Description                                                                  |   Quantity | Manufacturer Part Number      |
-|--------|--------------------------------|------------------------------------------------------------------------------|------------|-------------------------------|
-|      1 | C102, C202                     | 100pF±10%; 50V; C0G; Ceramic Capacitor (0402)                                |          2 | TDK C1005C0G1H101K050BA       |
-|      2 | C103, C203                     | 47pF±5%; 50V; C0G; Ceramic Capacitor (0402)                                  |          2 | MURATA GCM1555C1H470JA16      |
-|      3 | C104                           | 0Ω, 0.1W, Resistor (0402)                                                    |          1 | PANASONIC ERJ-2GE0R005        |
-|      4 | C107, C204, C207, CO103, CO203 | 0.1µF±10%; 16V; X7R; Ceramic Capacitor (0402)                                |          5 | TDK C1005X7R1C104K050BC       |
-|      5 | C108, C208                     | 2.2µF± 10%; 10V; X7R; Ceramic Capacitor (0603)                               |          2 | MURATA GRM188R71A225KE15      |
-|      6 | C110, C210                     | 5600pF± 2%; 50V; C0G; Ceramic Capacitor (0402)                               |          2 | MURATA GRM1555C1H562GE01      |
-|      7 | CIN101, CIN106, CIN201, CIN206 | 0.1µF±10%; 100V; X7R; Ceramic Capacitor (0603)                               |          4 | MURATA GRM188R72A104KA35      |
-|      8 | CIN102, CIN202                 | 4.7µF±10%; 100V; X7R; Ceramic Capacitor (1206)                               |          2 | MURATA GRM31CZ72A475KE11      |
-|      9 | CIN105, CIN205                 | 33µF±20%, 80V, Electrolytic capacitor                                        |          2 | PANASONIC EEE-FK1K330P        |
-|     10 | CO101                          | 22µF± 20%; 16V; X7R; Ceramic Capacitor (1210)                                |          1 | TDK C3225X7R1C226M250AC       |
-|     11 | CO201                          | 22µF± 15%; 16V; X7R; Ceramic Capacitor (1210)                                |          1 | MURATA GRM32ER71C226KEA8      |
-|     12 | D101, D201                     | Shottky Diode, SOD-323, PIV=30V, IF=0.2A                                     |          2 | VISHAY BAT54WS-E3             |
-|     13 | JU101, JU201                   | 3- pin header (0.1' centers)                                                 |          2 | SULLINS PBC03SAAN             |
-|     14 | L102, L202                     | Inductor, 15μH, 3.9A (5.48mm x 5.28mm)                                       |          2 | COILCRAFT XGL5050-153ME       |
-|     15 | R101, R201                     | 3.32MΩ, ±1%, 1/10W, Resistor (0603)                                          |          2 |                               |
-|     16 | R102                           | 1.6MΩ, ±1%, 1/10W, Resistor (0603)                                           |          1 |                               |
-|     17 | R103, R203                     | 40.2kΩ, ±1%, 1/16W, Resistor (0402)                                          |          2 |                               |
-|     18 | R104                           | 90.9kΩ, ±1%, 1/10W, Resistor (0402)                                          |          1 |                               |
-|     19 | R105                           | 34kΩ, ±1%, 1/16W, Resistor (0402)                                            |          1 |                               |
-|     20 | R106, R206                     | 10kΩ, ±1%, 1/16W, Resistor (0402)                                            |          2 |                               |
-|     21 | R107, R207                     | 1kΩ, ±1%, 1/12.5W, Resistor (0402)                                           |          2 |                               |
-|     22 | R202                           | 1.15MΩ, ±1%, 1/10W, Resistor (0603)                                          |          1 |                               |
-|     23 | R204                           | 130kΩ, ±1%, 1/16W, Resistor (0402)                                           |          1 |                               |
-|     24 | R205                           | 28.7kΩ, ±1%, 1/16W, Resistor (0402)                                          |          1 |                               |
-|     25 | R208                           | 4.7Ω, ±1%, 1/16W, Resistor (0402)                                            |          1 |                               |
-|     26 | U1, U2                         | High-Efficiency, Synchronous, Step-Down DC-DC Converter (TD1233+1C, 3mmx3mm) |          2 | MAXIM INTEGRATED MAX17571ATC+ |
-|     27 | -                              | Shunts                                                                       |          2 | SULLINS STC02SYAN             |
-|     28 | MH1-MH4                        | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON    |          4 | KEYSTONE 9032                 |
-|     29 | C201                           | Optional: 4.7μF, 10%, 100V, X7R, Ceramic capacitor (1206)                    |          1 | MURATA GRM31CZ72A475KE11      |
-|     30 | L201                           | Optional: Inductor, 15µH, 3.6A (4mm x 4mm)                                   |          1 | COILCRAFT XGL4040-153ME       |
-|     31 | C101, CIN103, CIN203           | OPEN: Capacitor (1206)                                                       |          0 |                               |
-|     32 | CIN104, CIN204                 | OPEN: Capacitor (0603)                                                       |          0 |                               |
-|     33 | CO102, CO202                   | OPEN: Capacitor (1210)                                                       |          0 |                               |
-|     34 | L101                           | OPEN: Inductor (4mm x 4mm)                                                   |          0 |                               |
-|     35 | R108                           | OPEN: Resistor (0402)                                                        |          0 |                               |
+| S.No | Designator | Description | Quantity | Manufacturer Part Number |
+| - | - | - | - | - |
+| 1 | C102, C202 | 100pF±10%; 50V; C0G; Ceramic Capacitor (0402) | 2 | TDK C1005C0G1H101K050BA |
+| 2 | C103, C203 | 47pF±5%; 50V; C0G; Ceramic Capacitor (0402) | 2 | MURATA GCM1555C1H470JA16 |
+| 3 | C104 | 0Ω, 0.1W, Resistor (0402) | 1 | PANASONIC ERJ-2GE0R005 |
+| 4 | C107, C204, C207, CO103, CO203 | 0.1µF±10%; 16V; X7R; Ceramic Capacitor (0402) | 5 | TDK C1005X7R1C104K050BC |
+| 5 | C108, C208 | 2.2µF± 10%; 10V; X7R; Ceramic Capacitor (0603) | 2 | MURATA GRM188R71A225KE15 |
+| 6 | C110, C210 | 5600pF± 2%; 50V; C0G; Ceramic Capacitor (0402) | 2 | MURATA GRM1555C1H562GE01 |
+| 7 | CIN101, CIN106, CIN201, CIN206 | 0.1µF±10%; 100V; X7R; Ceramic Capacitor (0603) | 4 | MURATA GRM188R72A104KA35 |
+| 8 | CIN102, CIN202 | 4.7µF±10%; 100V; X7R; Ceramic Capacitor (1206) | 2 | MURATA GRM31CZ72A475KE11 |
+| 9 | CIN105, CIN205 | 33µF±20%, 80V, Electrolytic capacitor | 2 | PANASONIC EEE-FK1K330P |
+| 10 | CO101 | 22µF± 20%; 16V; X7R; Ceramic Capacitor (1210) | 1 | TDK C3225X7R1C226M250AC |
+| 11 | CO201 | 22µF± 15%; 16V; X7R; Ceramic Capacitor (1210) | 1 | MURATA GRM32ER71C226KEA8 |
+| 12 | D101, D201 | Shottky Diode, SOD-323, PIV=30V, IF=0.2A | 2 | VISHAY BAT54WS-E3 |
+| 13 | JU101, JU201 | 3- pin header (0.1' centers) | 2 | SULLINS PBC03SAAN |
+| 14 | L102, L202 | Inductor, 15μH, 3.9A (5.48mm x 5.28mm) | 2 | COILCRAFT XGL5050-153ME |
+| 15 | R101, R201 | 3.32MΩ, ±1%, 1/10W, Resistor (0603) | 2 |  |
+| 16 | R102 | 1.6MΩ, ±1%, 1/10W, Resistor (0603) | 1 |  |
+| 17 | R103, R203 | 40.2kΩ, ±1%, 1/16W, Resistor (0402) | 2 |  |
+| 18 | R104 | 90.9kΩ, ±1%, 1/10W, Resistor (0402) | 1 |  |
+| 19 | R105 | 34kΩ, ±1%, 1/16W, Resistor (0402) | 1 |  |
+| 20 | R106, R206 | 10kΩ, ±1%, 1/16W, Resistor (0402) | 2 |  |
+| 21 | R107, R207 | 1kΩ, ±1%, 1/12.5W, Resistor (0402) | 2 |  |
+| 22 | R202 | 1.15MΩ, ±1%, 1/10W, Resistor (0603) | 1 |  |
+| 23 | R204 | 130kΩ, ±1%, 1/16W, Resistor (0402) | 1 |  |
+| 24 | R205 | 28.7kΩ, ±1%, 1/16W, Resistor (0402) | 1 |  |
+| 25 | R208 | 4.7Ω, ±1%, 1/16W, Resistor (0402) | 1 |  |
+| 26 | U1, U2 | High-Efficiency, Synchronous, Step-Down DC-DC Converter (TD1233+1C, 3mmx3mm) | 2 | MAXIM INTEGRATED MAX17571ATC+ |
+| 27 | - | Shunts | 2 | SULLINS STC02SYAN |
+| 28 | MH1-MH4 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON | 4 | KEYSTONE 9032 |
+| 29 | C201 | Optional: 4.7μF, 10%, 100V, X7R, Ceramic capacitor (1206) | 1 | MURATA GRM31CZ72A475KE11 |
+| 30 | L201 | Optional: Inductor, 15µH, 3.6A (4mm x 4mm) | 1 | COILCRAFT XGL4040-153ME |
+| 31 | C101, CIN103, CIN203 | OPEN: Capacitor (1206) | 0 |  |
+| 32 | CIN104, CIN204 | OPEN: Capacitor (0603) | 0 |  |
+| 33 | CO102, CO202 | OPEN: Capacitor (1210) | 0 |  |
+| 34 | L101 | OPEN: Inductor (4mm x 4mm) | 0 |  |
+| 35 | R108 | OPEN: Resistor (0402) | 0 |  |
 
-| DEFAULT JUMPER SETTINGS   | DEFAULT JUMPER SETTINGS   |
-|---------------------------|---------------------------|
-| Jumper                    | Shunt Position            |
-| JU101                     | OPEN                      |
-| JU201                     | OPEN                      |
+| DEFAULT JUMPER SETTINGS | DEFAULT JUMPER SETTINGS |
+| - | - |
+| Jumper | Shunt Position |
+| JU101 | OPEN |
+| JU201 | OPEN |
 
 ## MAX17571 Evaluation Kit
 
@@ -315,9 +315,9 @@ MAX17571 EV Kit Component Placement Guide -Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/22           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/22 | Initial release | - |
 
 <!-- image -->
 

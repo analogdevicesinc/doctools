@@ -52,20 +52,20 @@ The EV kit is fully assembled and tested. Follow the steps below  to  verify  bo
 
 ## Table 1. Jumper Settings
 
-| JUMPER   | NODE OR FUNCTION      | SHUNT POSITION   | FUCNTION                                                                        |
-|----------|-----------------------|------------------|---------------------------------------------------------------------------------|
-| JU1      | VIO                   | 1-2*             | VIO is supplied from an onboard 1.8V LDO (U1)                                   |
-| JU1      | VIO                   | 2-3              | VIO is supplied from MINIQUSB board                                             |
-| JU2      | EN                    | 1-2              | Connecting EN to VIO (MAX77813 is enabled)                                      |
-| JU2      | EN                    | 2-3*             | Connecting EN to GND (MAX77813 is disabled)                                     |
-| JU3      | ILIM                  | 1-2              | Connecting ILIM to VIO, inductor current is limited by high current limit level |
-| JU3      | ILIM                  | 2-3*             | Connecting ILIM to VIO, inductor current is limited by low current limit level  |
-| JU4      | Input for Onboard LDO | OPEN             | Disconnect onboard LDO input                                                    |
-| JU4      | Input for Onboard LDO | 1-2*             | Inboard LDO is supplied from VIN                                                |
-| JU5      | SDAPull Up            | OPEN*            | No pull-up for SDA                                                              |
-| JU5      | SDAPull Up            | 1-2              | SDApin is pulled up to VIO through 2.2kΩ                                        |
-| JU6      | SCL Pull Up           | OPEN*            | No pull-up for SCL                                                              |
-| JU6      | SCL Pull Up           | 1-2              | SCL pin is pulled up to VIO through 2.2kΩ                                       |
+| JUMPER | NODE OR FUNCTION | SHUNT POSITION | FUCNTION |
+| - | - | - | - |
+| JU1 | VIO | 1-2* | VIO is supplied from an onboard 1.8V LDO (U1) |
+| JU1 | VIO | 2-3 | VIO is supplied from MINIQUSB board |
+| JU2 | EN | 1-2 | Connecting EN to VIO (MAX77813 is enabled) |
+| JU2 | EN | 2-3* | Connecting EN to GND (MAX77813 is disabled) |
+| JU3 | ILIM | 1-2 | Connecting ILIM to VIO, inductor current is limited by high current limit level |
+| JU3 | ILIM | 2-3* | Connecting ILIM to VIO, inductor current is limited by low current limit level |
+| JU4 | Input for Onboard LDO | OPEN | Disconnect onboard LDO input |
+| JU4 | Input for Onboard LDO | 1-2* | Inboard LDO is supplied from VIN |
+| JU5 | SDAPull Up | OPEN* | No pull-up for SDA |
+| JU5 | SDAPull Up | 1-2 | SDApin is pulled up to VIO through 2.2kΩ |
+| JU6 | SCL Pull Up | OPEN* | No pull-up for SCL |
+| JU6 | SCL Pull Up | 1-2 | SCL pin is pulled up to VIO through 2.2kΩ |
 
 Evaluates: MAX77813
 
@@ -104,33 +104,33 @@ Figure 3. MAX77813 Evaluation Kit Software Window (CHIPID/STATUS/CONFIG Tab)
 
 ## Component List
 
-| PART          |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| C1            |     1 | 10μF ±5%, 6.3V X5R ceramic capacitor (0603), TDK CGB3C1X5R0J106M065AC     |
-| C2, C8, C9    |     3 | 1μF ±10%, 6.3V X5R ceramic capacitor (0402), MURATAGRM155R60J105KE19      |
-| C3            |     1 | 0.1μF ±10%, 10V X5R ceramic capacitor (0402), TAIYO-YUDEN LMK105BJ104KV-F |
-| C4            |     1 | 47μF ±20%, 6.3V X5R ceramic capacitor (0805), TDK C2012X5R0J476M125AC     |
-| J1            |     1 | Right angle connector, 20-pins, SULLINS ELECTRONICS CORP. PPTC102LJBN-RC  |
-| JU1, JU2, JU3 |     3 | Straight connector, 3-pins, SAMTEC TSW-103-07-L-S                         |
-| JU4, JU5, JU6 |     3 | Straight connector, 2-pins, SAMTEC TSW-102-07-T-S                         |
-| L1            |     1 | 1μH ±20%, ISAT = 8.7A, DCR = 13.25mΩ, COILCRAFT XAL4020-102ME             |
-| R1            |     1 | 100kΩ ±1%, resistor (0402)                                                |
-| R2, R3        |     2 | 2.2kΩ ±1%, resistor (0402)                                                |
-| R4            |     1 | 0Ω, resistor (0402)                                                       |
-| U1            |     1 | Buck-boost (20-WLP), MAX77813EWP33+                                       |
-| U2            |     1 | Voltage regulator, MAX8511EXK18+                                          |
-| -             |     1 | PCB: MAX77813 EVALUATION KIT                                              |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10μF ±5%, 6.3V X5R ceramic capacitor (0603), TDK CGB3C1X5R0J106M065AC |
+| C2, C8, C9 | 3 | 1μF ±10%, 6.3V X5R ceramic capacitor (0402), MURATAGRM155R60J105KE19 |
+| C3 | 1 | 0.1μF ±10%, 10V X5R ceramic capacitor (0402), TAIYO-YUDEN LMK105BJ104KV-F |
+| C4 | 1 | 47μF ±20%, 6.3V X5R ceramic capacitor (0805), TDK C2012X5R0J476M125AC |
+| J1 | 1 | Right angle connector, 20-pins, SULLINS ELECTRONICS CORP. PPTC102LJBN-RC |
+| JU1, JU2, JU3 | 3 | Straight connector, 3-pins, SAMTEC TSW-103-07-L-S |
+| JU4, JU5, JU6 | 3 | Straight connector, 2-pins, SAMTEC TSW-102-07-T-S |
+| L1 | 1 | 1μH ±20%, ISAT = 8.7A, DCR = 13.25mΩ, COILCRAFT XAL4020-102ME |
+| R1 | 1 | 100kΩ ±1%, resistor (0402) |
+| R2, R3 | 2 | 2.2kΩ ±1%, resistor (0402) |
+| R4 | 1 | 0Ω, resistor (0402) |
+| U1 | 1 | Buck-boost (20-WLP), MAX77813EWP33+ |
+| U2 | 1 | Voltage regulator, MAX8511EXK18+ |
+| - | 1 | PCB: MAX77813 EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                  | PHONE        | WEBSITE                     |
-|---------------------------|--------------|-----------------------------|
-| TDK                       | 847-803-6100 | www.comopnent.tdk.com       |
-| MURATA                    | 770-436-1300 | www.murata-northamerica.com |
-| TAIYO-YUDEN               | 603-669-7587 | www.t-yuden.com             |
-| SULLINS ELECTRONICS CORP. | 760-774-0125 | www.sullinselectronics.com  |
-| SAMTEC                    | 800-726-8329 | www.samtec.com              |
-| COILCRAFT                 | 847-639-6400 | www.coilcraft.com           |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| TDK | 847-803-6100 | www.comopnent.tdk.com |
+| MURATA | 770-436-1300 | www.murata-northamerica.com |
+| TAIYO-YUDEN | 603-669-7587 | www.t-yuden.com |
+| SULLINS ELECTRONICS CORP. | 760-774-0125 | www.sullinselectronics.com |
+| SAMTEC | 800-726-8329 | www.samtec.com |
+| COILCRAFT | 847-639-6400 | www.coilcraft.com |
 
 Note:
 
@@ -138,8 +138,8 @@ Indicate that you are using the MAX77813 when contacting these component supplie
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX77813EVKIT# | EV Kit |
 
 # Denotes a RoHS-compliant device that may include lead(Pb) that is exempt under the RoHS requirements.
@@ -198,9 +198,9 @@ MAX77813 EV Kit PCB Layout-Silk Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 12/18           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

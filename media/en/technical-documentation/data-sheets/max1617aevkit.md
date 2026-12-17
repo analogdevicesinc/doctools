@@ -13,23 +13,23 @@ The software runs under Windows™ 95, 98, or 2000. This user-friendly program i
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                              |
-|---------------|-------|------------------------------------------|
-| C1, C11, C13  |     3 | 0.1µF, X7R ceramic capacitors            |
-| C2            |     1 | 2200pF, X7R ceramic capacitor            |
-| C12           |     1 | 4.7µF, 10V tantalum capacitor            |
-| J1            |     1 | DB25 male right-angle connector          |
-| JU1, JU2      |     2 | 3-pin headers                            |
-| Q1            |     1 | NPN transistor On Semiconductor MMBT3904 |
-| R1            |     1 | 6-pin SIP socket strip                   |
-| R1            |     1 | 10k Ω , 6-pin SIP resistor pack          |
-| R2            |     1 | 200 Ω , 5% resistor                      |
-| R11, R12      |     2 | 4.7k Ω , 5% resistors                    |
-| R13, R14, R15 |     3 | 47k Ω , 5% resistors                     |
-| SW1           |     1 | Slide switch, 0,150" pitch               |
-| U1            |     1 | MAX1617AMEE                              |
-| U11           |     1 | MAX1615EUK SOT top mark = ABZD           |
-| U12           |     1 | 74HCT05 open-drain hex inverter          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C11, C13 | 3 | 0.1µF, X7R ceramic capacitors |
+| C2 | 1 | 2200pF, X7R ceramic capacitor |
+| C12 | 1 | 4.7µF, 10V tantalum capacitor |
+| J1 | 1 | DB25 male right-angle connector |
+| JU1, JU2 | 2 | 3-pin headers |
+| Q1 | 1 | NPN transistor On Semiconductor MMBT3904 |
+| R1 | 1 | 6-pin SIP socket strip |
+| R1 | 1 | 10k Ω , 6-pin SIP resistor pack |
+| R2 | 1 | 200 Ω , 5% resistor |
+| R11, R12 | 2 | 4.7k Ω , 5% resistors |
+| R13, R14, R15 | 3 | 47k Ω , 5% resistors |
+| SW1 | 1 | Slide switch, 0,150" pitch |
+| U1 | 1 | MAX1617AMEE |
+| U11 | 1 | MAX1615EUK SOT top mark = ABZD |
+| U12 | 1 | 74HCT05 open-drain hex inverter |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Features
 
@@ -42,9 +42,9 @@ The software runs under Windows™ 95, 98, or 2000. This user-friendly program i
 
 ## Ordering Information
 
-| PART          | TEMP RANGE   | IC PACKAGE   |
-|---------------|--------------|--------------|
-| MAX1617AEVKIT | 0°C to +70°C | 16 QSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1617AEVKIT | 0°C to +70°C | 16 QSOP |
 
 ## Quick Start
 
@@ -116,26 +116,26 @@ The operating temperature range of this kit is 0°C to +70°C, although the MAX1
 
 Table 1. Troubleshooting Guide
 
-| SYMPTOM                                                                                                         | POSSIBLE PROBLEM                                           | SOLUTION                                                                                                                              |
-|-----------------------------------------------------------------------------------------------------------------|------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------|
-| No SMBus Hardware Detected message                                                                              | Bad connections                                            | Check the parallel cable. If it is a straight-through type, try a different cable or connect directly to the port with no cable.      |
-| No SMBus Hardware Detected message                                                                              | Power supply                                               | Check the supply voltage setting for correct polarity. Use a DMM to check the voltage directly at the board.                          |
-| Question marks displayed in status and temperature data fields                                                  | No MAX1617A connected                                      | Check the connections to the device. The SMBus interface is working, but the MAX1617A is not. Check the position of the slide switch. |
-| SMB Clock Stuck Low or SMB Data Stuck Low message                                                               | Short circuit                                              | Use a DMM to monitor the SMBCLK and SMBDATA terminals. They may be accidentally shorted.                                              |
-| Both channels always read 0°C, or new limits are not accepted, or ALERT interrupts are not seen by the program. | Bad power supply                                           | Check the 9V supply. The board may be parasitically deriving power from the parallel-port logic signals.                              |
-| The supply voltage at VCC is too low (<4.5V) but is higher than 1V.                                             | Bad power supply                                           | Check the 9V supply. The board may be parasitically deriving power from the parallel-port logic signals.                              |
-| Remote diode always reads 0°C.                                                                                  | DXP and DXN are shorted together, or DXP is shorted to GND | Check remote diode connections.                                                                                                       |
-| Remote diode always reads +127°C.                                                                               | DXP open                                                   | Check remote diode connections.                                                                                                       |
-| Remote diode reads a value that is too high.                                                                    | Excess resistance                                          | Check resistance in diode path.                                                                                                       |
-| Remote diode reads a value that is too high.                                                                    | Excess capacitance                                         | Check capacitance from DXP to DXN.                                                                                                    |
-| Remote diode reads a value that is too high.                                                                    | Poor-quality diode                                         | Use a good-quality, diode-connected, small-signal                                                                                     |
+| SYMPTOM | POSSIBLE PROBLEM | SOLUTION |
+| - | - | - |
+| No SMBus Hardware Detected message | Bad connections | Check the parallel cable. If it is a straight-through type, try a different cable or connect directly to the port with no cable. |
+| No SMBus Hardware Detected message | Power supply | Check the supply voltage setting for correct polarity. Use a DMM to check the voltage directly at the board. |
+| Question marks displayed in status and temperature data fields | No MAX1617A connected | Check the connections to the device. The SMBus interface is working, but the MAX1617A is not. Check the position of the slide switch. |
+| SMB Clock Stuck Low or SMB Data Stuck Low message | Short circuit | Use a DMM to monitor the SMBCLK and SMBDATA terminals. They may be accidentally shorted. |
+| Both channels always read 0°C, or new limits are not accepted, or ALERT interrupts are not seen by the program. | Bad power supply | Check the 9V supply. The board may be parasitically deriving power from the parallel-port logic signals. |
+| The supply voltage at VCC is too low (<4.5V) but is higher than 1V. | Bad power supply | Check the 9V supply. The board may be parasitically deriving power from the parallel-port logic signals. |
+| Remote diode always reads 0°C. | DXP and DXN are shorted together, or DXP is shorted to GND | Check remote diode connections. |
+| Remote diode always reads +127°C. | DXP open | Check remote diode connections. |
+| Remote diode reads a value that is too high. | Excess resistance | Check resistance in diode path. |
+| Remote diode reads a value that is too high. | Excess capacitance | Check capacitance from DXP to DXN. |
+| Remote diode reads a value that is too high. | Poor-quality diode | Use a good-quality, diode-connected, small-signal |
 
 ## Component Suppliers
 
-| SUPPLIER         | PHONE        | FAX          | WEBSITE        |
-|------------------|--------------|--------------|----------------|
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
 | On Semiconductor | 602-244-6600 | 602-244-4545 | www.onsemi.com |
-| Sprague          | 402-563-6866 | 402-563-6296 | www.vishay.com |
+| Sprague | 402-563-6866 | 402-563-6296 | www.vishay.com |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

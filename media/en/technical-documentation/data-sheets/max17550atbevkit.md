@@ -71,21 +71,21 @@ Additionally, resistors R1 and R2 are included to set the UVLO to a desired turn
 
 ## Table 1. Enable Control (EN/UVLO) (JU1, JU2)
 
-| SHUNT POSITION   | SHUNT POSITION   |                                                  |                     |
-|------------------|------------------|--------------------------------------------------|---------------------|
-| JU1              | JU2              | EN/UVLO PIN                                      | VOUT OUTPUT         |
-| 1-2              | Open             | Connected to VIN                                 | Enabled             |
-| Open             | 1-2              | Connected to GND                                 | Disabled            |
-| 1-2*             | 1-2              | Connected to midpoint of R1, R2 resistor-divider | Enabled at VIN ≥ 6V |
+| SHUNT POSITION | SHUNT POSITION |  |  |
+| - | - | - | - |
+| JU1 | JU2 | EN/UVLO PIN | VOUT OUTPUT |
+| 1-2 | Open | Connected to VIN | Enabled |
+| Open | 1-2 | Connected to GND | Disabled |
+| 1-2* | 1-2 | Connected to midpoint of R1, R2 resistor-divider | Enabled at VIN ≥ 6V |
 
 * Default position.
 
 ## Table 2. MODE Control (JU3)
 
-| SHUNT POSITION   | MODE PIN         | MODE OF OPERATION   |
-|------------------|------------------|---------------------|
-| 1-2              | Connected to GND | Forced PWM          |
-| Open*            | Unconnected      | PFM                 |
+| SHUNT POSITION | MODE PIN | MODE OF OPERATION |
+| - | - | - |
+| 1-2 | Connected to GND | Forced PWM |
+| Open* | Unconnected | PFM |
 
 * Default position.
 
@@ -149,11 +149,11 @@ The EV kit provides a PCB pad to synchronize the EV kit  switching  frequency  t
 
 ## Component Suppliers
 
-| SUPPLIER        | PHONE        | WEBSITE                |
-|-----------------|--------------|------------------------|
-| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com      |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
 | Murata Americas | 770-436-1300 | www.murataamericas.com |
-| Panasonic Corp. | 800-344-2112 | www.panasonic.com      |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
 
 Note: Indicate that you are using the MAX17550ATB when contacting these component suppliers.
 
@@ -185,8 +185,8 @@ Figure 3. MAX17550 5V EV Kit (TDFN) PCB LayoutSolder Side
 
 ## Ordering Information
 
-| PART              | TYPE   |
-|-------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17550ATBEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -199,9 +199,9 @@ Evaluates: MAX17550 (TDFN)  in
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/15 | Initial release | - |
 
 Maxim Integrated cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim Integrated product. No circuit patent licenses aUe LPSlLed  0a[LP InteJUated UeVeUYeV tKe ULJKt tR FKanJe tKe FLUFXLtU\ and VSeFL¿FatLRnV ZLtKRXt nRtLFe at an\ tL
 

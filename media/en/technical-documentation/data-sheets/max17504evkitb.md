@@ -9,16 +9,16 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                |
-|---------------|-------|----------------------------------------------------------------------------|
-| C1, C8        |     2 | 2.2µF ±10%, 100V X7R ceramic capacitors (1210) Murata GRM32ER72A225KA35    |
-| C2            |     1 | 2.2µF ±10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A225K         |
-| C3            |     1 | 12000pF ±10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C123K       |
-| C4, C9        |     2 | 22µF ±10%, 10V X7R ceramic capacitors (1210) Murata GRM32ER71A226K         |
-| C5            |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K         |
-| C6            |     0 | Not installed, ceramic capacitor (0402)                                    |
-| C7            |     1 | 47µF, 80V aluminum electrolytic capacitor (D = 10mm) Panasonic EEEFK1K470P |
-| JU1-JU3       |     3 | 3-pin headers                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C8 | 2 | 2.2µF ±10%, 100V X7R ceramic capacitors (1210) Murata GRM32ER72A225KA35 |
+| C2 | 1 | 2.2µF ±10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A225K |
+| C3 | 1 | 12000pF ±10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C123K |
+| C4, C9 | 2 | 22µF ±10%, 10V X7R ceramic capacitors (1210) Murata GRM32ER71A226K |
+| C5 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K |
+| C6 | 0 | Not installed, ceramic capacitor (0402) |
+| C7 | 1 | 47µF, 80V aluminum electrolytic capacitor (D = 10mm) Panasonic EEEFK1K470P |
+| JU1-JU3 | 3 | 3-pin headers |
 
 ## Evaluates: MAX17504 in
 
@@ -41,19 +41,19 @@ Ordering Information appears at end of data sheet.
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| L1            |     1 | 10µH, 5.5A inductor TDK SLF12575T-100M5R4-H Taiyo Yuden NS10165T100MNA |
-| R1            |     1 | 3.32MΩ ±1% resistor (0402)                                             |
-| R2            |     1 | 604kΩ ±1% resistor (0402)                                              |
-| R3            |     1 | 100kΩ ±1% resistor (0402)                                              |
-| R4            |     1 | 22.1kΩ ±1% resistor (0402)                                             |
-| R5            |     0 | Not installed, resistor (0402)                                         |
-| R6            |     1 | 10kΩ ±1% resistor (0402)                                               |
-| TP1, TP2      |     2 | Test pads                                                              |
-| U1            |     1 | Buck converter (20 TQFN-EP*) Maxim MAX17504ATP+                        |
-| -             |     3 | Shunts (JU1-JU3)                                                       |
-| -             |     1 | PCB: MAX17504 - 5V Output EVKIT                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 10µH, 5.5A inductor TDK SLF12575T-100M5R4-H Taiyo Yuden NS10165T100MNA |
+| R1 | 1 | 3.32MΩ ±1% resistor (0402) |
+| R2 | 1 | 604kΩ ±1% resistor (0402) |
+| R3 | 1 | 100kΩ ±1% resistor (0402) |
+| R4 | 1 | 22.1kΩ ±1% resistor (0402) |
+| R5 | 0 | Not installed, resistor (0402) |
+| R6 | 1 | 10kΩ ±1% resistor (0402) |
+| TP1, TP2 | 2 | Test pads |
+| U1 | 1 | Buck converter (20 TQFN-EP*) Maxim MAX17504ATP+ |
+| - | 3 | Shunts (JU1-JU3) |
+| - | 1 | PCB: MAX17504 - 5V Output EVKIT |
 
 Note: C7,  R1,  and  R2  are  optional  components;  R1  and  R2 are not needed if the EN/UVLO pin is permanently connected to  VIN.  The  electrolytic  capacitor  (C7)  is  required  only  when the VIN power supply is situated far from the MAX17504-based circuit. When R5 is open, the device switches at 500kHz switching frequency. The SLF12575 inductor has been used to prepare the EV kit test report.
 
@@ -63,12 +63,12 @@ Note: C7,  R1,  and  R2  are  optional  components;  R1  and  R2 are not needed 
 
 ## Component Suppliers
 
-| SUPPLIER        | PHONE        | WEBSITE                |
-|-----------------|--------------|------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Americas | 800-241-6574 | www.murataamericas.com |
-| Panasonic Corp. | 800-344-2112 | www.panasonic.com      |
-| Taiyo Yuden     | 800-348-2496 | www.t-yuden.com        |
-| TDK Corporation | 847-699-2299 | www.tdk.com            |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corporation | 847-699-2299 | www.tdk.com |
 
 Note: Indicate that you are using the MAX17504 when contacting these component suppliers.
 
@@ -136,11 +136,11 @@ The  device's  MODE  pin  can  be  used  to  select  among PWM, PFM, or DCM mode
 
 ## Table 1. Regulator Enable (EN/UVLO) Description (JU1)
 
-| SHUNT POSITION   | EN/UVLO PIN                                                | MAX17504_ OUTPUT                                        |
-|------------------|------------------------------------------------------------|---------------------------------------------------------|
-| 1-2*             | Connected to VIN                                           | Enabled                                                 |
-| Not installed    | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
-| 2-3              | Connected to SGND                                          | Disabled                                                |
+| SHUNT POSITION | EN/UVLO PIN | MAX17504_ OUTPUT |
+| - | - | - |
+| 1-2* | Connected to VIN | Enabled |
+| Not installed | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
+| 2-3 | Connected to SGND | Disabled |
 
 ## Evaluates: MAX17504 in 5V Output-Voltage Application
 
@@ -150,18 +150,18 @@ The internal oscillator of the device can be synchronized to an external clock s
 
 ## Table 2. MODE Description (JU2)
 
-| SHUNT POSITION   | MODE PIN          | MAX17504_ MODE        |
-|------------------|-------------------|-----------------------|
-| Not installed*   | Unconnected       | PFM mode of operation |
-| 1-2              | Connected to SGND | PWM mode of operation |
-| 2-3              | Connected to VCC  | DCM mode of operation |
+| SHUNT POSITION | MODE PIN | MAX17504_ MODE |
+| - | - | - |
+| Not installed* | Unconnected | PFM mode of operation |
+| 1-2 | Connected to SGND | PWM mode of operation |
+| 2-3 | Connected to VCC | DCM mode of operation |
 
 ## Table 3. SYNC Description (JU3)
 
-| SHUNT POSITION   | SYNC PIN                      | MAX17504_ SYNC                                       |
-|------------------|-------------------------------|------------------------------------------------------|
-| 1-2              | Connected to test loop on PCB | Frequency can be synchronized with an external clock |
-| 2-3*             | Connected to SGND             | SYNC feature unused                                  |
+| SHUNT POSITION | SYNC PIN | MAX17504_ SYNC |
+| - | - | - |
+| 1-2 | Connected to test loop on PCB | Frequency can be synchronized with an external clock |
+| 2-3* | Connected to SGND | SYNC feature unused |
 
 │
 
@@ -273,8 +273,8 @@ Figure 18. MAX17504 5V Output EV Kit Component Placement Guide-Bottom Solder Mas
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17504EVKITB# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -283,10 +283,10 @@ Figure 18. MAX17504 5V Output EV Kit Component Placement Guide-Bottom Solder Mas
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION            | PAGES CHANGED   |
-|-------------------|-----------------|------------------------|-----------------|
-|                 0 | 12/13           | Initial release        | -               |
-|                 1 | 2/14            | Fixed typo in Figure 6 | 5               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/13 | Initial release | - |
+| 1 | 2/14 | Fixed typo in Figure 6 | 5 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

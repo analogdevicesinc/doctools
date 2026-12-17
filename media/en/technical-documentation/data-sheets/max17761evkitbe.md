@@ -95,22 +95,22 @@ The mode of operation cannot be changed on-the-fly after power-up.
 
 ## Table 1. Converter EN/UVLO Jumper (JU1) Settings
 
-| JUMPER   | SHUNT POSITION   | EN/UVLO PIN                                                | MAX17761 OUTPUT                                         |
-|----------|------------------|------------------------------------------------------------|---------------------------------------------------------|
-| JU1      | 1-2*             | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
-| JU1      | Not installed    | Floating                                                   | Always On                                               |
-| JU1      | 2-3              | Connected to GND                                           | Disabled                                                |
+| JUMPER | SHUNT POSITION | EN/UVLO PIN | MAX17761 OUTPUT |
+| - | - | - | - |
+| JU1 | 1-2* | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
+| JU1 | Not installed | Floating | Always On |
+| JU1 | 2-3 | Connected to GND | Disabled |
 
 *Default position.
 
 ## Table 2. RILIM Resistor vs. Modes of Operation and Peak Current Limit
 
-| R9 (KΩ)   | MODE OF OPERATION   |   PEAK CURRENT LIMIT (A) |
-|-----------|---------------------|--------------------------|
-| OPEN*     | PFM                 |                      1.6 |
-| 422       | PFM                 |                     1.14 |
-| 243       | PWM                 |                      1.6 |
-| 121       | PWM                 |                     1.14 |
+| R9 (KΩ) | MODE OF OPERATION | PEAK CURRENT LIMIT (A) |
+| - | - | - |
+| OPEN* | PFM | 1.6 |
+| 422 | PFM | 1.14 |
+| 243 | PWM | 1.6 |
+| 121 | PWM | 1.14 |
 
 *Default position.
 
@@ -130,12 +130,12 @@ The EV kit  provides  a RESET PCB  pad  to  monitor  the status  of  the  conver
 
 Table 3. Switching Frequency vs. RT Resistor
 
-|   R5 (KΩ) | SWITCHING FREQUENCY (KHZ)   |
-|-----------|-----------------------------|
-|       210 | 200                         |
-|       140 | 300                         |
-|       105 | 400*                        |
-|      69.8 | 600                         |
+| R5 (KΩ) | SWITCHING FREQUENCY (KHZ) |
+| - | - |
+| 210 | 200 |
+| 140 | 300 |
+| 105 | 400* |
+| 69.8 | 600 |
 
 ## MAX17761EVKITBE# Performance Report
 
@@ -201,21 +201,21 @@ TUV Rheinland
 
 ## Component Suppliers
 
-| SUPPLIER          | WEBSITE             |
-|-------------------|---------------------|
-| Murata Americas   | www.murata.com      |
-| Panasonic Corp.   | www.panasonic.com   |
-| TDK Corp.         | www.tdk.com         |
-| SULLINS           | www.sullinscorp.com |
-| Wurth Electronics | www.we-online.com   |
-| Taiyo Yuden       | www.ty-top.com      |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
+| Panasonic Corp. | www.panasonic.com |
+| TDK Corp. | www.tdk.com |
+| SULLINS | www.sullinscorp.com |
+| Wurth Electronics | www.we-online.com |
+| Taiyo Yuden | www.ty-top.com |
 
 Note: Indicate that you are using the MAX17761 when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART             | TYPE   |
-|------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17761EVKITBE# | EV Kit |
 
 Evaluates: MAX17761 in
@@ -224,39 +224,39 @@ Evaluates: MAX17761 in
 
 ## MAX17761EVKITBE# Bill of Materials
 
-|   S. No. | Designator   | Description                                                               |   Quantity | Part Number                 |
-|----------|--------------|---------------------------------------------------------------------------|------------|-----------------------------|
-|        1 | C1           | 22uF, 20%, 100V, Electrolytic capacitor                                   |          1 | PANASONIC EEE-TG2A220UP     |
-|        2 | C2           | 4.7µF, 10%, 100V, X7R, Ceramic capacitor (1206)                           |          1 | MURATA GRM31CZ72A475KE11    |
-|        3 | C4, C14      | 150pF, 5%, 100V, C0G, Ceramic capacitor (0402)                            |          2 | TDK C1005C0G2A151J050BA     |
-|        4 | C5           | 47pF, 5%, 25V, C0G, Ceramic capacitor (0402)                              |          1 | MURATA GRM1555C1E470JA01    |
-|        5 | C6           | 33nF, 10%, 25V, X7R, Ceramic capacitor (0402)                             |          1 | MURATA GRM155R71E333KA88    |
-|        6 | C7           | 0.1uF, 10%, 50V, X7R, Ceramic capacitor (0402)                            |          1 | MURATA GRM155R71H104KE14    |
-|        7 | C8           | 1uF, 10%, 6.3V, X7R, Ceramic capacitor (0603)                             |          1 | MURATA GRM188R70J105KA01    |
-|        8 | C9           | 22uF, 10%, 10V, X7R, Ceramic capacitor (1210)                             |          1 | MURATA GRM32ER71A226K       |
-|        9 | C11          | 0.1uF, 10%, 16V, X7R, Ceramic capacitor (0402)                            |          1 | TAIYO YUDEN EMK105B7104KV-F |
-|       10 | C13          | 0.1uF, 10%, 100V, X7R, Ceramic capacitor (0603)                           |          1 | TAIYO YUDEN HMK107B7104KA-T |
-|       11 | C17          | 4700pF, 10%, 50V, X7R, Ceramic capacitor (0402)                           |          1 | MURATA GRM155R71H472KA01    |
-|       12 | JU1          | 3-pin header                                                              |          1 | SULLINS PEC03SAAN           |
-|       13 | JU2, JU3     | 2-pin header                                                              |          2 | SULLINS PEC02SAAN           |
-|       14 | L1           | INDUCTOR, 33uH, 1.45A                                                     |          1 | WURTH 74404064330           |
-|       15 | R1           | 649kΩ ±1%, 1/10W, resistor (0603)                                         |          1 | VISHAY DALE CRCW0603649KFK  |
-|       16 | R2           | 105kΩ ±1%, 1/10W, resistor (0603)                                         |          1 | VISHAY DALE CRCW0603127KFK  |
-|       17 | R3           | 95.3kΩ ±1%, 1/16W, resistor (0402)                                        |          1 | VISHAY DALE CRCW040295K3FK  |
-|       18 | R4           | 18.2kΩ ±1%, 1/16W, resistor (0402)                                        |          1 | VISHAY DALE CRCW040218K2FK  |
-|       19 | R5           | 105kΩ, 1%, 1/16W, resistor (0402)                                         |          1 | VISHAY DALE CRCW0402105KFK  |
-|       20 | R6           | 10kΩ ±1%, 1/10W, resistor (0402)                                          |          1 | PANASONIC ERJ-2GEJ103       |
-|       21 | R7           | 4.7Ω, ±1%, 1/16W, resistor (0402)                                         |          1 | VISHAY DALE CRCW04024R70FK  |
-|       22 | R8           | 16.9kΩ ±1%, 1/10W, resistor (0402)                                        |          1 | VISHAY DALE CRCW040216K9FK  |
-|       23 |              | Shunts                                                                    |          3 | SULLINS STC02SYAN           |
-|       24 | U1           | Buck Converter, MAX17761 (TDFN12-EP 3X3)                                  |          1 | MAXIM MAX17761ATC+          |
-|       25 | MH1-MH4      | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |          4 | KEYSTONE 9032               |
-|       26 | C15, C16     | OPTIONAL: 4.7μF, 10%, 100V, X7R, Ceramic capacitor (1206)                 |          1 | MURATA GRM31CZ72A475KE11    |
-|       27 | L2           | OPTIONAL: INDUCTOR, 10µH, 1A (2.8mm x 2.8mm)                              |          1 | WURTH ELECTRONICS 744025100 |
-|       28 | C3           | OPEN: Capacitor (0603)                                                    |          0 |                             |
-|       29 | C10          | OPEN: Capacitor (0805)                                                    |          0 |                             |
-|       30 | C12          | OPEN: Capacitor (0402)                                                    |          0 |                             |
-|       31 | R9           | OPEN: Resistor (0402)                                                     |          0 |                             |
+| S. No. | Designator | Description | Quantity | Part Number |
+| - | - | - | - | - |
+| 1 | C1 | 22uF, 20%, 100V, Electrolytic capacitor | 1 | PANASONIC EEE-TG2A220UP |
+| 2 | C2 | 4.7µF, 10%, 100V, X7R, Ceramic capacitor (1206) | 1 | MURATA GRM31CZ72A475KE11 |
+| 3 | C4, C14 | 150pF, 5%, 100V, C0G, Ceramic capacitor (0402) | 2 | TDK C1005C0G2A151J050BA |
+| 4 | C5 | 47pF, 5%, 25V, C0G, Ceramic capacitor (0402) | 1 | MURATA GRM1555C1E470JA01 |
+| 5 | C6 | 33nF, 10%, 25V, X7R, Ceramic capacitor (0402) | 1 | MURATA GRM155R71E333KA88 |
+| 6 | C7 | 0.1uF, 10%, 50V, X7R, Ceramic capacitor (0402) | 1 | MURATA GRM155R71H104KE14 |
+| 7 | C8 | 1uF, 10%, 6.3V, X7R, Ceramic capacitor (0603) | 1 | MURATA GRM188R70J105KA01 |
+| 8 | C9 | 22uF, 10%, 10V, X7R, Ceramic capacitor (1210) | 1 | MURATA GRM32ER71A226K |
+| 9 | C11 | 0.1uF, 10%, 16V, X7R, Ceramic capacitor (0402) | 1 | TAIYO YUDEN EMK105B7104KV-F |
+| 10 | C13 | 0.1uF, 10%, 100V, X7R, Ceramic capacitor (0603) | 1 | TAIYO YUDEN HMK107B7104KA-T |
+| 11 | C17 | 4700pF, 10%, 50V, X7R, Ceramic capacitor (0402) | 1 | MURATA GRM155R71H472KA01 |
+| 12 | JU1 | 3-pin header | 1 | SULLINS PEC03SAAN |
+| 13 | JU2, JU3 | 2-pin header | 2 | SULLINS PEC02SAAN |
+| 14 | L1 | INDUCTOR, 33uH, 1.45A | 1 | WURTH 74404064330 |
+| 15 | R1 | 649kΩ ±1%, 1/10W, resistor (0603) | 1 | VISHAY DALE CRCW0603649KFK |
+| 16 | R2 | 105kΩ ±1%, 1/10W, resistor (0603) | 1 | VISHAY DALE CRCW0603127KFK |
+| 17 | R3 | 95.3kΩ ±1%, 1/16W, resistor (0402) | 1 | VISHAY DALE CRCW040295K3FK |
+| 18 | R4 | 18.2kΩ ±1%, 1/16W, resistor (0402) | 1 | VISHAY DALE CRCW040218K2FK |
+| 19 | R5 | 105kΩ, 1%, 1/16W, resistor (0402) | 1 | VISHAY DALE CRCW0402105KFK |
+| 20 | R6 | 10kΩ ±1%, 1/10W, resistor (0402) | 1 | PANASONIC ERJ-2GEJ103 |
+| 21 | R7 | 4.7Ω, ±1%, 1/16W, resistor (0402) | 1 | VISHAY DALE CRCW04024R70FK |
+| 22 | R8 | 16.9kΩ ±1%, 1/10W, resistor (0402) | 1 | VISHAY DALE CRCW040216K9FK |
+| 23 |  | Shunts | 3 | SULLINS STC02SYAN |
+| 24 | U1 | Buck Converter, MAX17761 (TDFN12-EP 3X3) | 1 | MAXIM MAX17761ATC+ |
+| 25 | MH1-MH4 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON | 4 | KEYSTONE 9032 |
+| 26 | C15, C16 | OPTIONAL: 4.7μF, 10%, 100V, X7R, Ceramic capacitor (1206) | 1 | MURATA GRM31CZ72A475KE11 |
+| 27 | L2 | OPTIONAL: INDUCTOR, 10µH, 1A (2.8mm x 2.8mm) | 1 | WURTH ELECTRONICS 744025100 |
+| 28 | C3 | OPEN: Capacitor (0603) | 0 |  |
+| 29 | C10 | OPEN: Capacitor (0805) | 0 |  |
+| 30 | C12 | OPEN: Capacitor (0402) | 0 |  |
+| 31 | R9 | OPEN: Resistor (0402) | 0 |  |
 
 ## Evaluates: MAX17761 in 5V Output-Voltage Application
 
@@ -300,9 +300,9 @@ MAX17761EVKITBE# PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/19            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https:/w.maximintegrated.com/en/storefront/storefront.html.
 

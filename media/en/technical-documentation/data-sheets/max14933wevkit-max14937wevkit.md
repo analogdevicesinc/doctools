@@ -73,10 +73,10 @@ Figure 1. Simplified Schematic
 
 ## Table 1. MAX14933/MAX14937 Connections for Isolated I 2 C Evaluation
 
-| MAX14933/MAX14937 PIN   | TEST POINT CONNECTION   | DESCRIPTION   |
-|-------------------------|-------------------------|---------------|
-| I/OA1                   | TPA1                    | SDA           |
-| I/OA2                   | TPA2                    | SCLK          |
+| MAX14933/MAX14937 PIN | TEST POINT CONNECTION | DESCRIPTION |
+| - | - | - |
+| I/OA1 | TPA1 | SDA |
+| I/OA2 | TPA2 | SCLK |
 
 │
 
@@ -92,8 +92,8 @@ Evaluates: MAX14933, MAX14937
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14933WEVKIT# | EV Kit |
 | MAX14937WEVKIT# | EV Kit |
 
@@ -105,9 +105,9 @@ Evaluates: MAX14933, MAX14937
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-8-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -621,19 +621,19 @@ A
 
 ## BILL OF MATERIALS (BOM)
 
-|   ITEM |   QTY | REF DES                | DESCRIPTION                                                                    | MFG PART #        |
-|--------|-------|------------------------|--------------------------------------------------------------------------------|-------------------|
-|      1 |     4 | A1, A2, B1, B2         | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS;    | 142-0701-801      |
-|      2 |     2 | C3, C6                 | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 10V;                                | LMK212F106ZG-T    |
-|      3 |     2 | C4, C5                 | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 16V;                               | EMK107BJ104KAH    |
-|      4 |     4 | D1-D4                  | DIODE; SCH; SCHOTTKY POWER RECTIFIER; SMT (SOD-123); PIV=30V; IF=1.0A          | MBR130T1G         |
-|      5 |     2 | J4, J6                 | CONNECTOR; FEMALE; BOARDMOUNT; MICRO USB B-TYPE MID- MOUNT; RIGHT ANGLE; 5PINS | 10103593-0001LF   |
-|      6 |     2 | J5, J7                 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                      | 961102-6404-AR    |
-|      7 |     2 | JP1, JP2               | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS                      | 961104-6804-AR    |
-|      8 |     4 | R1, R2, R11, R12       | RESISTOR; 0805; 0 OHM; 5%; JUMPER; 0.125W; THICK FILM                          | AC0805FR-070RL    |
-|      9 |     4 | R3, R4, R9, R10        | RESISTOR; 0805; 4.7K OHM; 5%; 200PPM; 0.25W; THICK FILM                        | ERJ-P06J472V      |
-|     10 |     4 | TP1, TP2, TP9, TP10    | TEST POINT                                                                     | 5000              |
-|     11 |     4 | TP5-TP8                | TEST POINT                                                                     | 5001              |
-|     12 |     4 | TPA1, TPA2, TPB1, TPB2 | TEST POINT                                                                     | 5004              |
-|     14 |     4 | C1, C2, C7, C8         | CAPACITOR; SMT; 0805; CERAMIC; 0.01uF; 50V; 5%;                                | GRM2195C1H103JA01 |
-|     15 |     4 | R5-R8                  | RESISTOR; 0805; 4.7K OHM; 5%; 200PPM; 0.25W; THICK FILM                        | ERJ-P06J472V      |
+| ITEM | QTY | REF DES | DESCRIPTION | MFG PART # |
+| - | - | - | - | - |
+| 1 | 4 | A1, A2, B1, B2 | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS; | 142-0701-801 |
+| 2 | 2 | C3, C6 | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 10V; | LMK212F106ZG-T |
+| 3 | 2 | C4, C5 | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 16V; | EMK107BJ104KAH |
+| 4 | 4 | D1-D4 | DIODE; SCH; SCHOTTKY POWER RECTIFIER; SMT (SOD-123); PIV=30V; IF=1.0A | MBR130T1G |
+| 5 | 2 | J4, J6 | CONNECTOR; FEMALE; BOARDMOUNT; MICRO USB B-TYPE MID- MOUNT; RIGHT ANGLE; 5PINS | 10103593-0001LF |
+| 6 | 2 | J5, J7 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS | 961102-6404-AR |
+| 7 | 2 | JP1, JP2 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS | 961104-6804-AR |
+| 8 | 4 | R1, R2, R11, R12 | RESISTOR; 0805; 0 OHM; 5%; JUMPER; 0.125W; THICK FILM | AC0805FR-070RL |
+| 9 | 4 | R3, R4, R9, R10 | RESISTOR; 0805; 4.7K OHM; 5%; 200PPM; 0.25W; THICK FILM | ERJ-P06J472V |
+| 10 | 4 | TP1, TP2, TP9, TP10 | TEST POINT | 5000 |
+| 11 | 4 | TP5-TP8 | TEST POINT | 5001 |
+| 12 | 4 | TPA1, TPA2, TPB1, TPB2 | TEST POINT | 5004 |
+| 14 | 4 | C1, C2, C7, C8 | CAPACITOR; SMT; 0805; CERAMIC; 0.01uF; 50V; 5%; | GRM2195C1H103JA01 |
+| 15 | 4 | R5-R8 | RESISTOR; 0805; 4.7K OHM; 5%; 200PPM; 0.25W; THICK FILM | ERJ-P06J472V |

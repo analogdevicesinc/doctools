@@ -45,13 +45,13 @@ Pentium is a trademark of Intel. PowerPC is a trademark of IBM.
 
 Ordering Information continued at end of data sheet. * Contact factory for dice specifications.
 
-| PART       | TEMP. RANGE   | PIN- PACKAGE   | REF TOL   | V OUT (V)   |
-|------------|---------------|----------------|-----------|-------------|
-| MAX767CAP  | 0°C to +70°C  | 20 SSOP        | ±1.8%     | 3.3         |
-| MAX767RCAP | 0°C to +70°C  | 20 SSOP        | ±1.8%     | 3.45        |
-| MAX767SCAP | 0°C to +70°C  | 20 SSOP        | ±1.8%     | 3.6         |
-| MAX767TCAP | 0°C to +70°C  | 20 SSOP        | ±1.2%     | 3.3         |
-| MAX767C/D  | 0°C to +70°C  | Dice*          | -         | -           |
+| PART | TEMP. RANGE | PIN- PACKAGE | REF TOL | V OUT (V) |
+| - | - | - | - | - |
+| MAX767CAP | 0°C to +70°C | 20 SSOP | ±1.8% | 3.3 |
+| MAX767RCAP | 0°C to +70°C | 20 SSOP | ±1.8% | 3.45 |
+| MAX767SCAP | 0°C to +70°C | 20 SSOP | ±1.8% | 3.6 |
+| MAX767TCAP | 0°C to +70°C | 20 SSOP | ±1.2% | 3.3 |
+| MAX767C/D | 0°C to +70°C | Dice* | - | - |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Pin Configuration
 
@@ -87,13 +87,13 @@ DL to PGND.....................................................-0.3V, VCC + 0.3V
 
 DH to LX...........................................................-0.3V, BST + 0.3V
 
-| REF Short to GND.......................................................Momentary                      |
-|-------------------------------------------------------------------------------------------------------|
-| REF Current.........................................................................20mA              |
+| REF Short to GND.......................................................Momentary |
+| - |
+| REF Current.........................................................................20mA |
 | Continuous Power Dissipation (T A = +70°C) 20-Pin SSOP (derate 8.00mW/°C above +70°C) ..........640mW |
-| Operating Temperature Ranges: MAX767CAP/MAX767_CAP.................................0°C to +70°C       |
-| MAX767EAP/MAX767_EAP ..............................-40°C to +85°C                                     |
-| Lead Temperature (soldering, 10s) .................................+300°C                             |
+| Operating Temperature Ranges: MAX767CAP/MAX767_CAP.................................0°C to +70°C |
+| MAX767EAP/MAX767_EAP ..............................-40°C to +85°C |
+| Lead Temperature (soldering, 10s) .................................+300°C |
 
 Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanent damage to the device. These are stress ratings only, and functional operation of the device at these or any other conditions beyond those indicated in the operational sections of the specifications is not implied. Exposure to absolute maximum rating conditions for extended periods may affect device reliability.
 
@@ -101,38 +101,38 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = ON = 5V, GND = PGND = SYNC = 0V, IREF = 0mA, TA = TMIN to TMAX, unless otherwise noted. Typical values are at TA = +25°C.)
 
-| PARAMETER                     | CONDITIONS                                                                     | CONDITIONS                     | MIN        |   TYP | MAX   | UNITS   |
-|-------------------------------|--------------------------------------------------------------------------------|--------------------------------|------------|-------|-------|---------|
-| V CC Input Supply Range       |                                                                                |                                | 4.5        |       | 5.5   | V       |
-| Output Voltage (FB)           | 0mV < (CS - FB) < 80mV, 4.5V < V CC < 5.5V (includes load and line regulation) | MAX767, MAX767T                | 3.17       |  3.35 | 3.46  | V       |
-| Output Voltage (FB)           | 0mV < (CS - FB) < 80mV, 4.5V < V CC < 5.5V (includes load and line regulation) | MAX767R                        | 3.32       |  3.50 | 3.60  | V       |
-| Output Voltage (FB)           | 0mV < (CS - FB) < 80mV, 4.5V < V CC < 5.5V (includes load and line regulation) | MAX767S                        | 3.46       |  3.65 | 3.75  | V       |
-| Load Regulation               | (CS - FB) = 0mV to 80mV                                                        | (CS - FB) = 0mV to 80mV        |            |   2.5 |       | %       |
-| Line Regulation               | V CC = 4.5V to 5.5V                                                            | V CC = 4.5V to 5.5V            |            |   0.1 |       | %       |
-| V CC Fault Lockout Voltage    | Falling edge, hysteresis = 1%                                                  | Falling edge, hysteresis = 1%  | 3.80       |       | 4.20  | V       |
-| Current-Limit Voltage         | CS - FB                                                                        | CS - FB                        | 80         |   100 | 120   | mV      |
-| SS Source Current             |                                                                                |                                | 2.50       |     4 | 6.5   | µA      |
-| SS Fault Sink Current         |                                                                                |                                | 2          |       |       | mA      |
-| Reference Voltage (REF)       | MAX767, MAX767R, MAX767S                                                       | MAX767, MAX767R, MAX767S       | 3.24       |  3.30 | 3.36  | V       |
-| Reference Voltage (REF)       | MAX767T                                                                        | MAX767T                        | 3.26       |  3.30 | 3.34  | V       |
-| V CC Standby Current          | ON = 0V, V CC = 5.5V                                                           | ON = 0V, V CC = 5.5V           |            |   120 | 200   | µA      |
-| V CC Quiescent Current        | FB = CS = 3.5V                                                                 | FB = CS = 3.5V                 |            |   0.7 | 1.0   | mA      |
-| Oscillator Frequency          | SYNC = 3.3V                                                                    | SYNC = 3.3V                    | 260        |   300 | 340   | kHz     |
-| Oscillator Frequency          | SYNC = 0V or 5V                                                                | SYNC = 0V or 5V                |            |   200 |       | kHz     |
-| Oscillator SYNC Range         |                                                                                |                                | 240        |       | 350   | kHz     |
-| SYNC High Pulse Width         |                                                                                |                                | 200        |       |       | ns      |
-| SYNC Low Pulse Width          |                                                                                |                                | 200        |       |       | ns      |
-| SYNC Rise/Fall Time           | Not tested                                                                     | Not tested                     |            |       | 200   | ns      |
-| Oscillator Maximum Duty Cycle | SYNC = 3.3V                                                                    | SYNC = 3.3V                    | 89         |    92 |       | %       |
-| Oscillator Maximum Duty Cycle | SYNC = 0V                                                                      | SYNC = 0V                      |            |    95 |       | %       |
-| Input Low Voltage             | SYNC, ON                                                                       | SYNC, ON                       |            |       | 0.8   | V       |
-| Input High Voltage            | ON                                                                             | ON                             | 2.40       |       |       | V       |
-|                               | SYNC                                                                           | SYNC                           | V CC - 0.5 |       |       |         |
-| Input Current                 | SYNC, ON = 0V or 5V                                                            | SYNC, ON = 0V or 5V            |            |       | ±1    | µA      |
-| DL Sink/Source Current        | DL = 2V                                                                        | DL = 2V                        |            |     1 |       | A       |
-| DH Sink/Source Current        | (BST - LX) = 4.5V, DH = 2V                                                     | (BST - LX) = 4.5V, DH = 2V     |            |     1 |       | A       |
-| DL On Resistance              | High or low                                                                    | High or low                    |            |       | 7     | Ω       |
-| DH On Resistance              | High or low, (BST - LX) = 4.5V                                                 | High or low, (BST - LX) = 4.5V |            |       | 7     | Ω       |
+| PARAMETER | CONDITIONS | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| V CC Input Supply Range |  |  | 4.5 |  | 5.5 | V |
+| Output Voltage (FB) | 0mV < (CS - FB) < 80mV, 4.5V < V CC < 5.5V (includes load and line regulation) | MAX767, MAX767T | 3.17 | 3.35 | 3.46 | V |
+| Output Voltage (FB) | 0mV < (CS - FB) < 80mV, 4.5V < V CC < 5.5V (includes load and line regulation) | MAX767R | 3.32 | 3.50 | 3.60 | V |
+| Output Voltage (FB) | 0mV < (CS - FB) < 80mV, 4.5V < V CC < 5.5V (includes load and line regulation) | MAX767S | 3.46 | 3.65 | 3.75 | V |
+| Load Regulation | (CS - FB) = 0mV to 80mV | (CS - FB) = 0mV to 80mV |  | 2.5 |  | % |
+| Line Regulation | V CC = 4.5V to 5.5V | V CC = 4.5V to 5.5V |  | 0.1 |  | % |
+| V CC Fault Lockout Voltage | Falling edge, hysteresis = 1% | Falling edge, hysteresis = 1% | 3.80 |  | 4.20 | V |
+| Current-Limit Voltage | CS - FB | CS - FB | 80 | 100 | 120 | mV |
+| SS Source Current |  |  | 2.50 | 4 | 6.5 | µA |
+| SS Fault Sink Current |  |  | 2 |  |  | mA |
+| Reference Voltage (REF) | MAX767, MAX767R, MAX767S | MAX767, MAX767R, MAX767S | 3.24 | 3.30 | 3.36 | V |
+| Reference Voltage (REF) | MAX767T | MAX767T | 3.26 | 3.30 | 3.34 | V |
+| V CC Standby Current | ON = 0V, V CC = 5.5V | ON = 0V, V CC = 5.5V |  | 120 | 200 | µA |
+| V CC Quiescent Current | FB = CS = 3.5V | FB = CS = 3.5V |  | 0.7 | 1.0 | mA |
+| Oscillator Frequency | SYNC = 3.3V | SYNC = 3.3V | 260 | 300 | 340 | kHz |
+| Oscillator Frequency | SYNC = 0V or 5V | SYNC = 0V or 5V |  | 200 |  | kHz |
+| Oscillator SYNC Range |  |  | 240 |  | 350 | kHz |
+| SYNC High Pulse Width |  |  | 200 |  |  | ns |
+| SYNC Low Pulse Width |  |  | 200 |  |  | ns |
+| SYNC Rise/Fall Time | Not tested | Not tested |  |  | 200 | ns |
+| Oscillator Maximum Duty Cycle | SYNC = 3.3V | SYNC = 3.3V | 89 | 92 |  | % |
+| Oscillator Maximum Duty Cycle | SYNC = 0V | SYNC = 0V |  | 95 |  | % |
+| Input Low Voltage | SYNC, ON | SYNC, ON |  |  | 0.8 | V |
+| Input High Voltage | ON | ON | 2.40 |  |  | V |
+|  | SYNC | SYNC | V CC - 0.5 |  |  |  |
+| Input Current | SYNC, ON = 0V or 5V | SYNC, ON = 0V or 5V |  |  | ±1 | µA |
+| DL Sink/Source Current | DL = 2V | DL = 2V |  | 1 |  | A |
+| DH Sink/Source Current | (BST - LX) = 4.5V, DH = 2V | (BST - LX) = 4.5V, DH = 2V |  | 1 |  | A |
+| DL On Resistance | High or low | High or low |  |  | 7 | Ω |
+| DH On Resistance | High or low, (BST - LX) = 4.5V | High or low, (BST - LX) = 4.5V |  |  | 7 | Ω |
 
 2
 
@@ -192,22 +192,22 @@ AC-COUPLED
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Pin Description
 
-| PIN        | NAME   | FUNCTION                                                                                                                                                                                                                        |
-|------------|--------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1          | CS     | Current-sense input: +100mV = nominal current-limit level referred to FB.                                                                                                                                                       |
-| 2          | SS     | Soft-start input. Ramp time to full current limit is 1ms/nF of capacitance to GND.                                                                                                                                              |
-| 3          | ON     | ON/O - F - F - control input to disable the PWM. Tie directly to V CC for automatic start-up.                                                                                                                                   |
-| 4-7, 11    | GND    | Low-current analog ground. Feedback reference point for the output.                                                                                                                                                             |
-| 8          | REF    | 3.3V internal reference output. Bypass to GND with 0.22µF minimum capacitor.                                                                                                                                                    |
-| 9          | SYNC   | Oscillator control/synchronization input. Connect to V CC or GND for 200kHz; connect to REF for 300kHz. For external clock synchronization in the 240kHz to 350kHz range, a high-to-low transition causes a new cycle to start. |
-| 10, 14, 15 | V CC   | Supply voltage input: 4.5V to 5.5V                                                                                                                                                                                              |
-| 12         | N.C.   | No internal connection                                                                                                                                                                                                          |
-| 13         | PGND   | Power ground                                                                                                                                                                                                                    |
-| 16         | DL     | Gate-drive output for the low-side synchronous rectifier MOSFET                                                                                                                                                                 |
-| 17         | BST    | Boost capacitor connection (0.1µF)                                                                                                                                                                                              |
-| 18         | LX     | Inductor connection. Can swing 2V below GND without latchup.                                                                                                                                                                    |
-| 19         | DH     | Gate-drive output for the high-side MOSFET                                                                                                                                                                                      |
-| 20         | FB     | Feedback and current-sense input for the PWM                                                                                                                                                                                    |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | CS | Current-sense input: +100mV = nominal current-limit level referred to FB. |
+| 2 | SS | Soft-start input. Ramp time to full current limit is 1ms/nF of capacitance to GND. |
+| 3 | ON | ON/O - F - F - control input to disable the PWM. Tie directly to V CC for automatic start-up. |
+| 4-7, 11 | GND | Low-current analog ground. Feedback reference point for the output. |
+| 8 | REF | 3.3V internal reference output. Bypass to GND with 0.22µF minimum capacitor. |
+| 9 | SYNC | Oscillator control/synchronization input. Connect to V CC or GND for 200kHz; connect to REF for 300kHz. For external clock synchronization in the 240kHz to 350kHz range, a high-to-low transition causes a new cycle to start. |
+| 10, 14, 15 | V CC | Supply voltage input: 4.5V to 5.5V |
+| 12 | N.C. | No internal connection |
+| 13 | PGND | Power ground |
+| 16 | DL | Gate-drive output for the low-side synchronous rectifier MOSFET |
+| 17 | BST | Boost capacitor connection (0.1µF) |
+| 18 | LX | Inductor connection. Can swing 2V below GND without latchup. |
+| 19 | DH | Gate-drive output for the high-side MOSFET |
+| 20 | FB | Feedback and current-sense input for the PWM |
 
 <!-- image -->
 
@@ -260,32 +260,32 @@ The PWM regulator is a direct-summing type, lacking a traditional integrator-typ
 
 ## Table 1.  Component Values
 
-| Part                                                                                        | 1.5A Circuit                                                                                       | 3A Circuit                                                               | 5A Circuit                                                       | 7A Circuit                                                                   | 10A Circuit   |
-|---------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------------------|---------------|
-| 10µH Sumida CDR74B-100                                                                      | 5µH Sumida CDR125 DRG# 4722-JPS-001                                                                | 3.3µH Coilcraft DO3316-332                                               | 2.1µH, 5m Ω Coiltronics CTX03-12338-1                            | 1.5µH, 3.5m Ω Coiltronics CTX03-12357-1                                      | L1            |
-| 0.04 Ω IRC LR2010-01-R040 or DD WSL-2512-R040                                               | 0.02 Ω IRC LR2010-01-R020 or DD WSL-2512-R020                                                      | 0.012 Ω DD WSL-2512-R012 or 2 x 0.025 Ω IRC LR2010-01-R025 (in parallel) | 3 x 0.025 Ω IRC LR2010-01-R025 or DD WSL-2512-R025 (in parallel) | 3 x 0.020 Ω IRC LR2010-01-R020 or 2 x 0.012 Ω DD WSL-2512-R012 (in parallel) | R1            |
-| International Rectifier IRF7101, Siliconix Si9936DY or Motorola MMDF3N03HD (dual N-channel) | Siliconix Si9410DY, International Rectifier IRF7101 or Motorola MMDF3N03HD (both FETs in parallel) | Motorola MTD20N03HDL                                                     | Motorola MTD75N03HDL (N1) MTD20N03HDL (N2)                       | Motorola MTD75N03HDL                                                         | N1, N2        |
-| 47µF, 20V AVX TPSD476K020R                                                                  | 2 x 47µF, 20V AVX TPSD476K020R                                                                     | 220µF, 10V Sanyo OS-CON 10SA220M                                         | 2 x 100µF, 10V Sanyo OS-CON 10SA100M                             | 2 x 220µF, 10V Sanyo OS-CON 10SA220M                                         | C1            |
-| 220µF, 6.3V Sprague 595D227X06R3D2B                                                         | 2 x 150µF, 10V Sprague 595D157X0010D7T                                                             | 2 x 220µF, 10V Sanyo OS-CON 10SA220M                                     | 2 x 220µF, 10V Sanyo OS-CON 10SA220M                             | 4 x 220µF, 10V Sanyo OS-CON 10SA220M                                         | C2            |
-| 1N5817 Nihon EC10QS02, or Motorola MBRS120T3                                                | 1N5817 Nihon EC10QS02, or Motorola MBRS120T3                                                       | 1N5820 Nihon NSQ03A02, or Motorola MBRS340T3                             | 1N5820 Nihon NSQ03A02, or Motorola MBRS340T3                     | 1N5820 Nihon NSQ03A02, or Motorola MBRS340T3                                 | D2            |
-| to +85°C                                                                                    | to +85°C                                                                                           | to +85°C                                                                 | to +85°C                                                         | to +85°C                                                                     | Temp. Range   |
+| Part | 1.5A Circuit | 3A Circuit | 5A Circuit | 7A Circuit | 10A Circuit |
+| - | - | - | - | - | - |
+| 10µH Sumida CDR74B-100 | 5µH Sumida CDR125 DRG# 4722-JPS-001 | 3.3µH Coilcraft DO3316-332 | 2.1µH, 5m Ω Coiltronics CTX03-12338-1 | 1.5µH, 3.5m Ω Coiltronics CTX03-12357-1 | L1 |
+| 0.04 Ω IRC LR2010-01-R040 or DD WSL-2512-R040 | 0.02 Ω IRC LR2010-01-R020 or DD WSL-2512-R020 | 0.012 Ω DD WSL-2512-R012 or 2 x 0.025 Ω IRC LR2010-01-R025 (in parallel) | 3 x 0.025 Ω IRC LR2010-01-R025 or DD WSL-2512-R025 (in parallel) | 3 x 0.020 Ω IRC LR2010-01-R020 or 2 x 0.012 Ω DD WSL-2512-R012 (in parallel) | R1 |
+| International Rectifier IRF7101, Siliconix Si9936DY or Motorola MMDF3N03HD (dual N-channel) | Siliconix Si9410DY, International Rectifier IRF7101 or Motorola MMDF3N03HD (both FETs in parallel) | Motorola MTD20N03HDL | Motorola MTD75N03HDL (N1) MTD20N03HDL (N2) | Motorola MTD75N03HDL | N1, N2 |
+| 47µF, 20V AVX TPSD476K020R | 2 x 47µF, 20V AVX TPSD476K020R | 220µF, 10V Sanyo OS-CON 10SA220M | 2 x 100µF, 10V Sanyo OS-CON 10SA100M | 2 x 220µF, 10V Sanyo OS-CON 10SA220M | C1 |
+| 220µF, 6.3V Sprague 595D227X06R3D2B | 2 x 150µF, 10V Sprague 595D157X0010D7T | 2 x 220µF, 10V Sanyo OS-CON 10SA220M | 2 x 220µF, 10V Sanyo OS-CON 10SA220M | 4 x 220µF, 10V Sanyo OS-CON 10SA220M | C2 |
+| 1N5817 Nihon EC10QS02, or Motorola MBRS120T3 | 1N5817 Nihon EC10QS02, or Motorola MBRS120T3 | 1N5820 Nihon NSQ03A02, or Motorola MBRS340T3 | 1N5820 Nihon NSQ03A02, or Motorola MBRS340T3 | 1N5820 Nihon NSQ03A02, or Motorola MBRS340T3 | D2 |
+| to +85°C | to +85°C | to +85°C | to +85°C | to +85°C | Temp. Range |
 
 ## Table 2.  Component Suppliers
 
-| Company                 | Factory Fax [Country Code]   | USA Telephone                 |
-|-------------------------|------------------------------|-------------------------------|
-| AVX                     | [1] (803) 626-3123           | (803) 946-0690 (800) 282-4975 |
-| Coilcraft               | [1] (847) 639-1469           | (847) 639-6400                |
-| Coiltronics             | [1] (561) 241-9339           | (561) 241-7876                |
-| DD                      | [1] (402) 563-6418           | (402) 564-3131                |
-| IRC                     | [1] (512) 992-3377           | (512) 992-7900                |
-| International Rectifier | [1] (310) 322-3332           | (310) 322-3331                |
-| Motorola                | [1] (602) 994-6430           | (602) 303-5454                |
-| Nihon                   | [81] 3-3494-7414             | (805) 867-2555                |
-| Sanyo                   | [81] 7-2070-1174             | (619) 661-6835                |
-| Siliconix               | [1] (408) 970-3950           | (408) 988-8000                |
-| Sprague                 | [1] (603) 224-1430           | (603) 224-1961                |
-| Sumida                  | [81] 3-3607-5144             | (847) 956-0666                |
+| Company | Factory Fax [Country Code] | USA Telephone |
+| - | - | - |
+| AVX | [1] (803) 626-3123 | (803) 946-0690 (800) 282-4975 |
+| Coilcraft | [1] (847) 639-1469 | (847) 639-6400 |
+| Coiltronics | [1] (561) 241-9339 | (561) 241-7876 |
+| DD | [1] (402) 563-6418 | (402) 564-3131 |
+| IRC | [1] (512) 992-3377 | (512) 992-7900 |
+| International Rectifier | [1] (310) 322-3332 | (310) 322-3331 |
+| Motorola | [1] (602) 994-6430 | (602) 303-5454 |
+| Nihon | [81] 3-3494-7414 | (805) 867-2555 |
+| Sanyo | [81] 7-2070-1174 | (619) 661-6835 |
+| Siliconix | [1] (408) 970-3950 | (408) 988-8000 |
+| Sprague | [1] (603) 224-1430 | (603) 224-1961 |
+| Sumida | [81] 3-3607-5144 | (847) 956-0666 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -672,12 +672,12 @@ Figure 6.  High-Accuracy CPU Power Supply with External Reference
 
 Ordering Information (continued)
 
-| PART       | TEMP. RANGE    | PIN- PACKAGE   | REF TOL   |   V OUT (V) |
-|------------|----------------|----------------|-----------|-------------|
-| MAX767EAP  | -40°C to +85°C | 20 SSOP        | ±1.8%     |         3.3 |
-| MAX767REAP | -40°C to +85°C | 20 SSOP        | ±1.8%     |        3.45 |
-| MAX767SEAP | -40°C to +85°C | 20 SSOP        | ±1.8%     |         3.6 |
-| MAX767TEAP | -40°C to +85°C | 20 SSOP        | ±1.2%     |         3.3 |
+| PART | TEMP. RANGE | PIN- PACKAGE | REF TOL | V OUT (V) |
+| - | - | - | - | - |
+| MAX767EAP | -40°C to +85°C | 20 SSOP | ±1.8% | 3.3 |
+| MAX767REAP | -40°C to +85°C | 20 SSOP | ±1.8% | 3.45 |
+| MAX767SEAP | -40°C to +85°C | 20 SSOP | ±1.8% | 3.6 |
+| MAX767TEAP | -40°C to +85°C | 20 SSOP | ±1.2% | 3.3 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Chip Topography
 
@@ -689,19 +689,19 @@ TRANSISTOR COUNT: 1294 SUBSTRATE CONNECTED TO GND
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Package Information
 
-| DIM   | INCHES     | INCHES     | MILLIMETERS   | MILLIMETERS   |
-|-------|------------|------------|---------------|---------------|
-| DIM   | MIN        | MAX        | MIN           | MAX           |
-| A     | 0.068      | 0.078      | 1.73          | 1.99          |
-| A1    | 0.002      | 0.008      | 0.05          | 0.21          |
-| B     | 0.010      | 0.015      | 0.25          | 0.38          |
-| C     | 0.005      | 0.009      | 0.13          | 0.22          |
-| D     | 0.278      | 0.289      | 7.07          | 7.33          |
-| E     | 0.205      | 0.212      | 5.20          | 5.38          |
-| e     | 0.0256 BSC | 0.0256 BSC | 0.65 BSC      | 0.65 BSC      |
-| H     | 0.301      | 0.311      | 7.65          | 7.90          |
-| L     | 0.022      | 0.037      | 0.55          | 0.95          |
-| α     | 0˚         | 8˚         | 0˚            | 8˚            |
+| DIM | INCHES | INCHES | MILLIMETERS | MILLIMETERS |
+| - | - | - | - | - |
+| DIM | MIN | MAX | MIN | MAX |
+| A | 0.068 | 0.078 | 1.73 | 1.99 |
+| A1 | 0.002 | 0.008 | 0.05 | 0.21 |
+| B | 0.010 | 0.015 | 0.25 | 0.38 |
+| C | 0.005 | 0.009 | 0.13 | 0.22 |
+| D | 0.278 | 0.289 | 7.07 | 7.33 |
+| E | 0.205 | 0.212 | 5.20 | 5.38 |
+| e | 0.0256 BSC | 0.0256 BSC | 0.65 BSC | 0.65 BSC |
+| H | 0.301 | 0.311 | 7.65 | 7.90 |
+| L | 0.022 | 0.037 | 0.55 | 0.95 |
+| α | 0˚ | 8˚ | 0˚ | 8˚ |
 
 <!-- image -->
 

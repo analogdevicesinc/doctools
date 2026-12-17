@@ -13,23 +13,23 @@ The MAX7358 EV kit PCB comes with a MAX7358EUG+ installed.  The  EV  kit  can  a
 
 ## Component List
 
-| DESIGNATION                                |   QTY | DESCRIPTION                                                          |
-|--------------------------------------------|-------|----------------------------------------------------------------------|
-| C1, C2, C4, C6, C8-C11, C15, C18, C19, C20 |    12 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K  |
-| C3, C5, C7, C21                            |     4 | 10µF ±10%, 10V X5R ceramic capacitors (0805) Murata GRM21BR61A106K   |
-| C12                                        |     1 | 0.033µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K |
-| C13, C14                                   |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J    |
-| C16, C17                                   |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J    |
-| D1, D2                                     |     2 | Red LEDs (0603)                                                      |
-| D3                                         |     1 | Green LED (0603)                                                     |
-| FB1, FB2                                   |     2 | 220Ω, 200mA ferrite beads (0603) Murata BLM18AG221SN1D               |
-| J1, J2                                     |     2 | Single-row (1 x 12) 12-pin headers                                   |
-| J3                                         |     1 | USB type-B female receptacle                                         |
-| JU1-JU16                                   |    16 | 4-pin headers                                                        |
-| JU17, JU18, JU19                           |     3 | 3-pin headers                                                        |
-| JU20-JU24                                  |     5 | 2-pin headers                                                        |
-| Q1                                         |     1 | n-channel MOSFET (SOT23)                                             |
-| R1-R18, R28                                |    19 | 4.7kΩ ±5% resistors (0603)                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C4, C6, C8-C11, C15, C18, C19, C20 | 12 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C3, C5, C7, C21 | 4 | 10µF ±10%, 10V X5R ceramic capacitors (0805) Murata GRM21BR61A106K |
+| C12 | 1 | 0.033µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K |
+| C13, C14 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C16, C17 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| D1, D2 | 2 | Red LEDs (0603) |
+| D3 | 1 | Green LED (0603) |
+| FB1, FB2 | 2 | 220Ω, 200mA ferrite beads (0603) Murata BLM18AG221SN1D |
+| J1, J2 | 2 | Single-row (1 x 12) 12-pin headers |
+| J3 | 1 | USB type-B female receptacle |
+| JU1-JU16 | 16 | 4-pin headers |
+| JU17, JU18, JU19 | 3 | 3-pin headers |
+| JU20-JU24 | 5 | 2-pin headers |
+| Q1 | 1 | n-channel MOSFET (SOT23) |
+| R1-R18, R28 | 19 | 4.7kΩ ±5% resistors (0603) |
 
 Windows and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -44,32 +44,32 @@ Windows and Windows Vista are registered trademarks of Microsoft Corp.
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX7358EVKIT# | EV Kit |
 
 # Denotes RoHS compliant
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                      |
-|---------------|-------|------------------------------------------------------------------|
-| R19, R25      |     2 | 130Ω ±5% resistors (0603)                                        |
-| R20, R21      |     2 | 27Ω ±5% resistors (0603)                                         |
-| R22           |     1 | 1.5kΩ ±5% resistor (0603)                                        |
-| R23           |     1 | 2.2kΩ ±5% resistor (0603)                                        |
-| R24           |     1 | 10kΩ ±5% resistor (0603)                                         |
-| R26           |     1 | 100Ω ±5% resistor (0603)                                         |
-| R27           |     1 | 470Ω ±5% resistor (0603)                                         |
-| U1            |     1 | 1-to-8 I 2 C bus switch/multiplexer (24 TSSOP) Maxim MAX7358EUG+ |
-| U2-U9         |     8 | Digital temperature sensors (8 SO) Maxim MAX6634MSA+             |
-| U10           |     1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+                       |
-| U11           |     1 | LDO regulator (5 SC70) Maxim MAX8511EXK33+                       |
-| U12           |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+                 |
-| U13           |     1 | USB-to-UART converter (32 TQFP)                                  |
-| U14           |     1 | 93C46 type 3-wire EEPROM (8 SO)                                  |
-| Y1            |     1 | 6MHz crystal Citizen Finedevice Crystals HCM4916000000ABJT       |
-| Y2            |     1 | 16MHz crystal Citizen Finedevice Crystals HCM496000000ABJT       |
-| -             |    24 | Shunts                                                           |
-| -             |     1 | PCB: MAX7358 Evaluation Kit#                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R19, R25 | 2 | 130Ω ±5% resistors (0603) |
+| R20, R21 | 2 | 27Ω ±5% resistors (0603) |
+| R22 | 1 | 1.5kΩ ±5% resistor (0603) |
+| R23 | 1 | 2.2kΩ ±5% resistor (0603) |
+| R24 | 1 | 10kΩ ±5% resistor (0603) |
+| R26 | 1 | 100Ω ±5% resistor (0603) |
+| R27 | 1 | 470Ω ±5% resistor (0603) |
+| U1 | 1 | 1-to-8 I 2 C bus switch/multiplexer (24 TSSOP) Maxim MAX7358EUG+ |
+| U2-U9 | 8 | Digital temperature sensors (8 SO) Maxim MAX6634MSA+ |
+| U10 | 1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+ |
+| U11 | 1 | LDO regulator (5 SC70) Maxim MAX8511EXK33+ |
+| U12 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U13 | 1 | USB-to-UART converter (32 TQFP) |
+| U14 | 1 | 93C46 type 3-wire EEPROM (8 SO) |
+| Y1 | 1 | 6MHz crystal Citizen Finedevice Crystals HCM4916000000ABJT |
+| Y2 | 1 | 16MHz crystal Citizen Finedevice Crystals HCM496000000ABJT |
+| - | 24 | Shunts |
+| - | 1 | PCB: MAX7358 Evaluation Kit# |
 
 * EP = Exposed pad.
 
@@ -77,10 +77,10 @@ Windows and Windows Vista are registered trademarks of Microsoft Corp.
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE           | WEBSITE                     |
-|----------------------------------------|-----------------|-----------------------------|
-| Citizen Finedevice Co Ltd (Crystal)    | +81-267-31-1111 | cfd.citizen.co.jp/english/  |
-| Murata Electronics North America, Inc. | 770-436-1300    | www.murata-northamerica.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Citizen Finedevice Co Ltd (Crystal) | +81-267-31-1111 | cfd.citizen.co.jp/english/ |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note:
 
@@ -88,13 +88,13 @@ Indicate that you are using the MAX7358, MAX7357, or MAX7356 when contacting the
 
 ## MAX7358 EV Kit Files
 
-| SUPPLIER            | WEBSITE                                    |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX7358.EXE         | Application program                        |
-| FTD2XX.INF          | USB device driver file                     |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| SUPPLIER | WEBSITE |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX7358.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -194,27 +194,27 @@ To  operate  the  MAX7358  EV  kit  with  a  user-supplied I 2 C  interface,  co
 
 Table 1. MAX7358 EV Kit Jumper Descriptions (JU1-JU24)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                       |
-|----------|------------------|-----------------------------------------------------------------------------------|
-| JU1-JU16 | 1-2              | MAX7358 SC_ and SD_ connected to VDD                                              |
-| JU1-JU16 | 1-3*             | MAX7358 SC_ and SD_ connected to the on-board temp sensor I 2 C buses             |
-| JU1-JU16 | 1-4              | MAX7358 SC_ and SD_ connected to GND                                              |
-| JU17     | 1-2              | MAX7358 A0 connected to VDD                                                       |
-| JU17     | 2-3*             | MAX7358 A0 connected to GND                                                       |
-| JU18     | 1-2              | MAX7358 A1 connected to VDD                                                       |
-| JU18     | 2-3*             | MAX7358 A1 connected to GND                                                       |
-| JU19     | 1-2              | MAX7358 A2 connected to VDD                                                       |
-| JU19     | 2-3*             | MAX7358 A2 connected to GND                                                       |
-| JU20     | 1-2*             | MAX7358 VDD provided by the on-board 3.3V power supply                            |
-| JU20     | Open             | MAX7358 VDD applied externally through VDD pad                                    |
-| JU21     | 1-2*             | Temp sensor VS provided by the on-board 3.3V power supply                         |
-| JU21     | Open             | Temp sensor VS applied externally through VS pad                                  |
-| JU22     | 1-2*             | MAX7358 SDA connected to the on-board I 2 C master SDA line                       |
-| JU22     | Open             | MAX7358 SDA disconnected from the on-board I 2 C master SDA line                  |
-| JU23     | 1-2*             | MAX7358 SCL connected to the on-board I 2 C master SCL line                       |
-| JU23     | Open             | MAX7358 SCL disconnected from the on-board I 2 C master SCL line                  |
-| JU24     | 1-2*             | MAX7358 RST / INT connected to the on-board microcontroller GPIO pin              |
-| JU24     | Open             | MAX7358 RST /ArialOverbar disconnected from the on-board microcontroller GPIO pin |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1-JU16 | 1-2 | MAX7358 SC_ and SD_ connected to VDD |
+| JU1-JU16 | 1-3* | MAX7358 SC_ and SD_ connected to the on-board temp sensor I 2 C buses |
+| JU1-JU16 | 1-4 | MAX7358 SC_ and SD_ connected to GND |
+| JU17 | 1-2 | MAX7358 A0 connected to VDD |
+| JU17 | 2-3* | MAX7358 A0 connected to GND |
+| JU18 | 1-2 | MAX7358 A1 connected to VDD |
+| JU18 | 2-3* | MAX7358 A1 connected to GND |
+| JU19 | 1-2 | MAX7358 A2 connected to VDD |
+| JU19 | 2-3* | MAX7358 A2 connected to GND |
+| JU20 | 1-2* | MAX7358 VDD provided by the on-board 3.3V power supply |
+| JU20 | Open | MAX7358 VDD applied externally through VDD pad |
+| JU21 | 1-2* | Temp sensor VS provided by the on-board 3.3V power supply |
+| JU21 | Open | Temp sensor VS applied externally through VS pad |
+| JU22 | 1-2* | MAX7358 SDA connected to the on-board I 2 C master SDA line |
+| JU22 | Open | MAX7358 SDA disconnected from the on-board I 2 C master SDA line |
+| JU23 | 1-2* | MAX7358 SCL connected to the on-board I 2 C master SCL line |
+| JU23 | Open | MAX7358 SCL disconnected from the on-board I 2 C master SCL line |
+| JU24 | 1-2* | MAX7358 RST / INT connected to the on-board microcontroller GPIO pin |
+| JU24 | Open | MAX7358 RST /ArialOverbar disconnected from the on-board microcontroller GPIO pin |
 
 │
 
@@ -242,10 +242,10 @@ Figure 6. MAX7358 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                   | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 10/08           | Initial release                                                                               | -               |
-|                 1 | 10/20           | Updated Ordering Information , Features , Component List , Component Suppliers , and Figure 4 | 1, 2, 8         |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/08 | Initial release | - |
+| 1 | 10/20 | Updated Ordering Information , Features , Component List , Component Suppliers , and Figure 4 | 1, 2, 8 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

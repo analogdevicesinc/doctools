@@ -3,38 +3,38 @@
 
 The MAX3881 evaluation kit (EV kit) is an assembled demonstration board that provides easy evaluation of the MAX3881 2.488Gbps SDH/SONET 1:16 deserializer with clock recovery. The EV kit requires only one +3.3V supply and includes all the external components necessary to interface with CML inputs and PECL outputs. The board can be connected to the output of a limiting amplifier circuit (such as the MAX3866) and to the input of a PECL device (such as an overhead termination circuit).  A  signal  generator  or  stimulus  system can be used with an oscilloscope to evaluate the MAX3881's basic functionality.
 
-| DESIGNATION                                                                             |   QTY | DESCRIPTION                                              |
-|-----------------------------------------------------------------------------------------|-------|----------------------------------------------------------|
-| C1, C2, C3, C6, C8, C15-C18, C23-C39                                                    |    26 | 0.1µF ±10% ceramic capacitors (0603)                     |
-| C22                                                                                     |     1 | 0.1µF ±10% ceramic capacitor (0805)                      |
-| C4, C5, C7, C12, C13, C14, C19, C20, C21                                                |     9 | 100pF ±10% ceramic capacitors (0402)                     |
-| C9                                                                                      |     1 | 33µF ±10%, 10V tantalum capacitor Sprague 293D336X0010C2 |
-| C10                                                                                     |     1 | 2.2µF ±10%, 10V tantalum capacitor AVX TAJB225K035       |
-| C11                                                                                     |     1 | Leave site open                                          |
-| R1                                                                                      |     1 | 2k Ω variable resistor                                   |
-| R2, R3                                                                                  |     2 | 1k Ω ± 1% resistors (0402)                               |
-| R4                                                                                      |     1 | 392 Ω ± 1% resistor (0402)                               |
-| R5, R8, R15, R30, R33, R36, R39, R42, R46, R49, R51, R54, R57, R60, R63, R66, R69, R72  |    18 | 127 Ω ± 1% resistors (0402)                              |
-| R7, R10, R17, R32, R35, R38, R41, R44, R45, R48, R53, R56, R59, R62, R65, R68, R71, R74 |    18 | 49.9 Ω ± 1% resistors (0402)                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3, C6, C8, C15-C18, C23-C39 | 26 | 0.1µF ±10% ceramic capacitors (0603) |
+| C22 | 1 | 0.1µF ±10% ceramic capacitor (0805) |
+| C4, C5, C7, C12, C13, C14, C19, C20, C21 | 9 | 100pF ±10% ceramic capacitors (0402) |
+| C9 | 1 | 33µF ±10%, 10V tantalum capacitor Sprague 293D336X0010C2 |
+| C10 | 1 | 2.2µF ±10%, 10V tantalum capacitor AVX TAJB225K035 |
+| C11 | 1 | Leave site open |
+| R1 | 1 | 2k Ω variable resistor |
+| R2, R3 | 2 | 1k Ω ± 1% resistors (0402) |
+| R4 | 1 | 392 Ω ± 1% resistor (0402) |
+| R5, R8, R15, R30, R33, R36, R39, R42, R46, R49, R51, R54, R57, R60, R63, R66, R69, R72 | 18 | 127 Ω ± 1% resistors (0402) |
+| R7, R10, R17, R32, R35, R38, R41, R44, R45, R48, R53, R56, R59, R62, R65, R68, R71, R74 | 18 | 49.9 Ω ± 1% resistors (0402) |
 
 ## Component List
 
-| DESIGNATION                                                                            |   QTY | DESCRIPTION                                  |
-|----------------------------------------------------------------------------------------|-------|----------------------------------------------|
-| R12, R13, R14, R18-R29, R75, R76, R77                                                  |    18 | 49.9 Ω termination resistors (not installed) |
-| R6, R9, R16, R31, R34, R37, R40, R43, R47, R50, R52, R55, R58, R61, R64, R67, R70, R73 |    18 | 475 Ω ± 1% resistors (0402)                  |
-| R11                                                                                    |     1 | Leave site open                              |
-| D1                                                                                     |     1 | PC-mount LED                                 |
-| J9, J10, J20, J22, J24, J25, J27, J29, J31, J33, J35, J37, J39, J41-J45                |    18 | SMB connectors (PC mount)                    |
-| J1-J4                                                                                  |     4 | SMA connectors (side mount)                  |
-| L1, L2, L3                                                                             |     3 | 56nH inductors Coilcraft 0805CS-560XKBC      |
-| GND, +3.3V, TP1                                                                        |     3 | Test points                                  |
-| U1                                                                                     |     1 | MAX3881ECB 64-pin TQFP                       |
-| JU6                                                                                    |     1 | 3-pin header (0.1in centers)                 |
-| JU7                                                                                    |     1 | 2-pin header (0.1in centers)                 |
-| JU6, JU7                                                                               |     2 | Shunts                                       |
-| None                                                                                   |     1 | MAX3881 EV kit circuit board, Rev C          |
-| None                                                                                   |     1 | MAX3881 data sheet                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R12, R13, R14, R18-R29, R75, R76, R77 | 18 | 49.9 Ω termination resistors (not installed) |
+| R6, R9, R16, R31, R34, R37, R40, R43, R47, R50, R52, R55, R58, R61, R64, R67, R70, R73 | 18 | 475 Ω ± 1% resistors (0402) |
+| R11 | 1 | Leave site open |
+| D1 | 1 | PC-mount LED |
+| J9, J10, J20, J22, J24, J25, J27, J29, J31, J33, J35, J37, J39, J41-J45 | 18 | SMB connectors (PC mount) |
+| J1-J4 | 4 | SMA connectors (side mount) |
+| L1, L2, L3 | 3 | 56nH inductors Coilcraft 0805CS-560XKBC |
+| GND, +3.3V, TP1 | 3 | Test points |
+| U1 | 1 | MAX3881ECB 64-pin TQFP |
+| JU6 | 1 | 3-pin header (0.1in centers) |
+| JU7 | 1 | 2-pin header (0.1in centers) |
+| JU6, JU7 | 2 | Shunts |
+| None | 1 | MAX3881 EV kit circuit board, Rev C |
+| None | 1 | MAX3881 data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -52,9 +52,9 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE    | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX3881EVKIT | -40°C to +85°C | 64 TQFP-EP*  |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3881EVKIT | -40°C to +85°C | 64 TQFP-EP* |
 
 *Exposed pad
 
@@ -62,11 +62,11 @@ Features
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 803-946-0690 | 803-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Sprague    | 650-526-8393 | 650-965-1644 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Sprague | 650-526-8393 | 650-965-1644 |
 
 Note: Please indicate that you are using the MAX3881 when contacting these component suppliers.
 

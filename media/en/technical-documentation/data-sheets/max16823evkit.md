@@ -9,24 +9,24 @@ The MAX16823 EV kit features pulse-width modulation (PWM) dimming-control inputs
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                        |
-|---------------|-------|------------------------------------------------------------------------------------|
-| C1            |     0 | Not installed, ceramic capacitor (1206)                                            |
-| C2, C3        |     2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K                |
-| C4            |     1 | 0.015µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H153K               |
-| D1-D9         |     9 | Red LEDs (4-PLCC) OSRAM LR E6SF-AABB-1-1                                           |
-| JU1-JU4       |     4 | 3-pin headers                                                                      |
-| JU5, JU6, JU7 |     3 | 2-pin headers                                                                      |
-| Q1            |     1 | 80V, 3A npn transistor (D-PAK) Fairchild Semiconductor MJD31CTF                    |
-| R1            |     0 | Not installed, resistor (0805)                                                     |
-| R2, R3, R4    |     3 | 4.02 Ω ±1% resistors (0805)                                                        |
-| R5            |     1 | 0.4 Ω ±1%, 500mWsense resistor (1206) IRC/TT Electronics LRC-LRF- 1206LF-01-R400-F |
-| R6            |     1 | 10k Ω ±5% resistor (0603)                                                          |
-| R7            |     1 | 0 Ω ±5% resistor (1206)                                                            |
-| TP1           |     1 | PC mini red test point                                                             |
-| U1            |     1 | MAX16823ATE+ (16-pin TQFN, 5mm x 5mm x 0.8mm)                                      |
-| -             |     7 | Shunts (JU1-JU7)                                                                   |
-| -             |     1 | PCB: MAX16823 Evaluation Kit+                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 0 | Not installed, ceramic capacitor (1206) |
+| C2, C3 | 2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K |
+| C4 | 1 | 0.015µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H153K |
+| D1-D9 | 9 | Red LEDs (4-PLCC) OSRAM LR E6SF-AABB-1-1 |
+| JU1-JU4 | 4 | 3-pin headers |
+| JU5, JU6, JU7 | 3 | 2-pin headers |
+| Q1 | 1 | 80V, 3A npn transistor (D-PAK) Fairchild Semiconductor MJD31CTF |
+| R1 | 0 | Not installed, resistor (0805) |
+| R2, R3, R4 | 3 | 4.02 Ω ±1% resistors (0805) |
+| R5 | 1 | 0.4 Ω ±1%, 500mWsense resistor (1206) IRC/TT Electronics LRC-LRF- 1206LF-01-R400-F |
+| R6 | 1 | 10k Ω ±5% resistor (0603) |
+| R7 | 1 | 0 Ω ±5% resistor (1206) |
+| TP1 | 1 | PC mini red test point |
+| U1 | 1 | MAX16823ATE+ (16-pin TQFN, 5mm x 5mm x 0.8mm) |
+| - | 7 | Shunts (JU1-JU7) |
+| - | 1 | PCB: MAX16823 Evaluation Kit+ |
 
 Features
 
@@ -40,18 +40,18 @@ Features
 
 ## Ordering Information
 
-| PART           | TEMP RANGE    | IC PACKAGE   |
-|----------------|---------------|--------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX16823EVKIT+ | 0°C to +70°C* | 16 TQFN-EP † |
 
 ## Component Suppliers
 
-| SUPPLIER                  | PHONE        | WEBSITE               |
-|---------------------------|--------------|-----------------------|
-| Fairchild Semiconductor   | 888-522-5372 | www.fairchildsemi.com |
-| IRC/TT Electronics        | 361-992-7900 | www.irctt.com         |
-| Murata Mfg. Co., Ltd.     | 770-436-1300 | www.murata.com        |
-| OSRAM Opto Semiconductors | 888-446-7726 | www.osram-os.com      |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| IRC/TT Electronics | 361-992-7900 | www.irctt.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| OSRAM Opto Semiconductors | 888-446-7726 | www.osram-os.com |
 
 Note: Indicate that you are using the MAX16823 when contacting these component suppliers.
 
@@ -109,11 +109,11 @@ The MAX16823 EV kit features PWM input PCB pads (DIM1, DIM2, and DIM3) that can 
 
 ## Table 1. PWM Configuration (JU1, JU2, and JU3)
 
-| SHUNT POSITION   | DIM1, DIM2, DIM3 PINS     | EV KIT FUNCTION   |
-|------------------|---------------------------|-------------------|
-| 1-2              | REG                       | LEDs on           |
-| 2-3              | GND                       | LEDs off          |
-| Not installed    | Driven by external source | PWM operation     |
+| SHUNT POSITION | DIM1, DIM2, DIM3 PINS | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | REG | LEDs on |
+| 2-3 | GND | LEDs off |
+| Not installed | Driven by external source | PWM operation |
 
 To operate the MAX16823 EV kit in PWM operation, remove the shunts at jumpers JU1, JU2, or JU3 for individual PWM control of the respective channels. Connect digital PWM signals at the DIM1, DIM2, and DIM3 pads with a 2.8V to VIN logic level and squarewave frequencies from DC to 3kHz. Vary the duty cycle to adjust the LED brightness. LED brightness increases when the duty cycle increases and vice versa. When the PWM signal duty cycle at DIM\_ is 100%, the LEDs are fully on.
 
@@ -137,10 +137,10 @@ The MAX16823 EV kit can be used to evaluate external LEDs rated up to 70mA at OU
 
 Table 2. OUT1 and OUT2 LED Operation (JU6 and JU7)
 
-| SHUNT POSITION   | EV KIT FUNCTION        |
-|------------------|------------------------|
-| Installed        | On-board LED operation |
-| Uninstalled*     | External LED operation |
+| SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| Installed | On-board LED operation |
+| Uninstalled* | External LED operation |
 
 Evaluating Higher Current LEDs at OUT\_3 The MAX16823 EV kit OUT\_3 PCB pad can be used to evaluate LEDs rated for 550mA (typ). A single BJT (Q1) and resistor R5 provide increased output current capabilities for external LEDs connected at OUT\_3.
 
@@ -154,20 +154,20 @@ To operate the MAX16823 EV kit OUT\_3 with external LEDs, install a shunt across
 
 Table 3. OUT\_3 LED Operation (JU4)
 
-| SHUNT POSITION   | OUT3 PIN       | EV KIT FUNCTION                 |
-|------------------|----------------|---------------------------------|
-| 1-2              | Connects to Q1 | External LED operation at OUT_3 |
-| 2-3*             | Connects to D1 | On-board LED operation          |
-| Uninstalled*     | Open           | LEDGOOD = low                   |
+| SHUNT POSITION | OUT3 PIN | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | Connects to Q1 | External LED operation at OUT_3 |
+| 2-3* | Connects to D1 | On-board LED operation |
+| Uninstalled* | Open | LEDGOOD = low |
 
 *LEDGOOD is low when a shunt is installed at pins 2-3 and external LEDs are not connected at OUT\_3.
 
 Table 4. On-Board or External LED Current Setting (JU5)
 
-| SHUNT POSITION   | CURRENT SETTING                | EV KIT FUNCTION        |
-|------------------|--------------------------------|------------------------|
-| Not installed    | 50mA through resistor R2       | On-board LED operation |
-| Installed        | 550mA through resistors R2, R5 | External LED operation |
+| SHUNT POSITION | CURRENT SETTING | EV KIT FUNCTION |
+| - | - | - |
+| Not installed | 50mA through resistor R2 | On-board LED operation |
+| Installed | 550mA through resistors R2, R5 | External LED operation |
 
 For proper operation when using higher current external LEDs at OUT\_3, the minimum input voltage must be:
 

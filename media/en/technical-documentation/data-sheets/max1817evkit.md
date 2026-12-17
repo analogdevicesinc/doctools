@@ -5,25 +5,25 @@ The MAX1817 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                 |
-|---------------|-------|---------------------------------------------------------------------------------------------|
-| C1            |     1 | 10 µ F, 6.3V, X5R ceramic capacitor (1206) Taiyo Yuden JMK316BJ106ML or TDK C3216X5R0J106KT |
-| C2            |     1 | 1 µ F, 35V, X7R ceramic capacitor (1206) Taiyo Yuden GMK316BJ105ML or equivalent            |
-| C3            |     1 | 22 µ F, 6.3V, X5R ceramic capacitor (1210) Taiyo Yuden JMK325BJ226MM                        |
-| C4            |     1 | 5.0pF, 50V ceramic capacitor (0603) Murata GRM39COG050B050 or Taiyo Yuden UMK107CH050CZ     |
-| C5, C6        |     0 | Not installed (0603)                                                                        |
-| R1            |     1 | 1M Ω ± 1% resistor (0805)                                                                   |
-| R2            |     1 | 75k Ω ± 1% resistor (0805)                                                                  |
-| R3, R4        |     0 | Not installed (0805)                                                                        |
-| D1            |     1 | 200mA, 75V junction diode (SOT-23) Central Semiconductor CMPD4448                           |
-| D2            |     1 | 0.5A, 30V Schottky diode (SOD-123) Nihon EP05Q03L                                           |
-| L1, L2        |     2 | 10 µ H, 1A inductors Sumida CR43-100MC                                                      |
-| U1            |     1 | MAX1817EUB (10-pin µ MAX)                                                                   |
-| JU1, JU2      |     2 | 3-pin headers                                                                               |
-| None          |     2 | Shunts (JU1, JU2)                                                                           |
-| None          |     1 | MAX1817 PC board                                                                            |
-| None          |     1 | MAX1817 data sheet                                                                          |
-| None          |     1 | MAX1817 EV kit data sheet                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10 µ F, 6.3V, X5R ceramic capacitor (1206) Taiyo Yuden JMK316BJ106ML or TDK C3216X5R0J106KT |
+| C2 | 1 | 1 µ F, 35V, X7R ceramic capacitor (1206) Taiyo Yuden GMK316BJ105ML or equivalent |
+| C3 | 1 | 22 µ F, 6.3V, X5R ceramic capacitor (1210) Taiyo Yuden JMK325BJ226MM |
+| C4 | 1 | 5.0pF, 50V ceramic capacitor (0603) Murata GRM39COG050B050 or Taiyo Yuden UMK107CH050CZ |
+| C5, C6 | 0 | Not installed (0603) |
+| R1 | 1 | 1M Ω ± 1% resistor (0805) |
+| R2 | 1 | 75k Ω ± 1% resistor (0805) |
+| R3, R4 | 0 | Not installed (0805) |
+| D1 | 1 | 200mA, 75V junction diode (SOT-23) Central Semiconductor CMPD4448 |
+| D2 | 1 | 0.5A, 30V Schottky diode (SOD-123) Nihon EP05Q03L |
+| L1, L2 | 2 | 10 µ H, 1A inductors Sumida CR43-100MC |
+| U1 | 1 | MAX1817EUB (10-pin µ MAX) |
+| JU1, JU2 | 2 | 3-pin headers |
+| None | 2 | Shunts (JU1, JU2) |
+| None | 1 | MAX1817 PC board |
+| None | 1 | MAX1817 data sheet |
+| None | 1 | MAX1817 EV kit data sheet |
 
 - ♦
 - Dual Output Voltages +3.3V Main Output
@@ -38,20 +38,20 @@ The MAX1817 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX1817EVKIT | 0°C to +70°C  | 10 µMAX      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1817EVKIT | 0°C to +70°C | 10 µMAX |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          |
-|-----------------------|--------------|--------------|
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
 | Central Semiconductor | 631-435-1110 | 631-435-3388 |
-| Murata                | 814-237-1431 | 814-238-0490 |
-| Nihon                 | 661-867-2555 | 661-867-2698 |
-| Sumida                | 847-956-0666 | 847-956-0702 |
-| Taiyo Yuden           | 408-573-4150 | 408-573-4159 |
-| TDK                   | 847-803-6100 | 847-803-6296 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| Nihon | 661-867-2555 | 661-867-2698 |
+| Sumida | 847-956-0666 | 847-956-0702 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
+| TDK | 847-803-6100 | 847-803-6296 |
 
 Note: Please indicate that you are using the MAX1817 when contacting these component suppliers.
 
@@ -91,12 +91,12 @@ The VOM output voltage is set to +3.3V by a PCB short from FB to ground. The out
 
 ## Table 1. Jumper JU1 Functions
 
-| JUMPER   | STATUS   | PIN CONNECTION         | EV KIT OPERATION      |
-|----------|----------|------------------------|-----------------------|
-| JU1      | 1 and 2  | ON connected to VOM    | VOM output enabled    |
-| JU1      | 2 and 3  | ON connected to GND    | VOM output disabled   |
-| JU2      | 1 and 2  | ONLCD connected to VOM | VOLCD output enabled  |
-| JU2      | 2 and 3  | ONLCD connected to GND | VOLCD output disabled |
+| JUMPER | STATUS | PIN CONNECTION | EV KIT OPERATION |
+| - | - | - | - |
+| JU1 | 1 and 2 | ON connected to VOM | VOM output enabled |
+| JU1 | 2 and 3 | ON connected to GND | VOM output disabled |
+| JU2 | 1 and 2 | ONLCD connected to VOM | VOLCD output enabled |
+| JU2 | 2 and 3 | ONLCD connected to GND | VOLCD output disabled |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

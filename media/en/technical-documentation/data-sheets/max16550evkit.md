@@ -80,41 +80,41 @@ Evaluates: MAX16550/
 
 Note 1: For electronic circuit breaker operation, add desired input capacitors C IN .
 
-| Parameter                                                                | Component/Setting                               |
-|--------------------------------------------------------------------------|-------------------------------------------------|
-| Integrated Protection IC on 12V Bus                                      | MAX16550                                        |
-| Input Capacitors                                                         | (Note 1)                                        |
-| Output Capacitors                                                        | 2 x 330µF (OS-CON) 1 x 10µF 1 x 2.2µF 1 x 0.1µF |
-| PMBus Address Programming Resistor (R23)                                 | 1.78kΩ                                          |
-| PMBus Address                                                            | 40h                                             |
-| Input Transient Voltage Suppressor                                       | 20V, 600W                                       |
-| Output Schottky Diode                                                    | 30V, 2A                                         |
-| Pullup Resistors (FAULTB, PWRGD, SMBUS_DATA, SMBUS_CLOCK, SMBUS_ALERTB)  | 5 x 10kΩ (0402)                                 |
-| EN/UVLO Voltage Divider (R15, R16)                                       | 1 x 20kΩ 1 x 2.26kΩ                             |
-| Input UVLO Threshold                                                     | 9.85V                                           |
-| Bootstrap Capacitor                                                      | 0.22µF                                          |
-| Soft-Start Capacitor C SS (C2)                                           | 47nF (0402, 25V)                                |
-| Soft-Start Time                                                          | 19ms                                            |
-| R OCP (R9 + R10/R11). Moderate/Severe OCP Threshold Programming Resistor | 1 x 158kΩ 1 x 237kΩ                             |
-| Moderate OCP Threshold                                                   | 34A/20A                                         |
-| Severe OCP Threshold (Default)                                           | 44A/26A                                         |
-| R ILOAD (R13). Current Reporting Resistor                                | 8.66kΩ                                          |
-| I LOAD Reporting Range                                                   | 0 - 31.2A                                       |
-| PMBus Settings                                                           |                                                 |
-| Severe OCP Threshold                                                     | 130% of Moderate/Reference OCP                  |
-| Severe OCP Timeout                                                       | 0µs                                             |
-| Input OVP Protection                                                     | 14V (Disabled by default)                       |
-| Startup Delay                                                            | 0µs                                             |
-| Output PWRGD Threshold                                                   | 11V                                             |
-| Self-Test Threshold                                                      | 9V                                              |
-| Overtemperature Warning/Fault Thresholds                                 | Disabled/135°C                                  |
-| Input Overpower Warning Threshold                                        | Disabled                                        |
-| Reporting and Warning Averaging Size                                     | 1 Sample                                        |
-| Output Overcurrent Warning                                               | Disabled                                        |
-| Input/Output Undervoltage Warning                                        | Disabled                                        |
-| Current Hysteresis                                                       | Disabled                                        |
-| Startup OCP                                                              | 8A                                              |
-| Moderate OCP Timeout                                                     | 100µs                                           |
+| Parameter | Component/Setting |
+| - | - |
+| Integrated Protection IC on 12V Bus | MAX16550 |
+| Input Capacitors | (Note 1) |
+| Output Capacitors | 2 x 330µF (OS-CON) 1 x 10µF 1 x 2.2µF 1 x 0.1µF |
+| PMBus Address Programming Resistor (R23) | 1.78kΩ |
+| PMBus Address | 40h |
+| Input Transient Voltage Suppressor | 20V, 600W |
+| Output Schottky Diode | 30V, 2A |
+| Pullup Resistors (FAULTB, PWRGD, SMBUS_DATA, SMBUS_CLOCK, SMBUS_ALERTB) | 5 x 10kΩ (0402) |
+| EN/UVLO Voltage Divider (R15, R16) | 1 x 20kΩ 1 x 2.26kΩ |
+| Input UVLO Threshold | 9.85V |
+| Bootstrap Capacitor | 0.22µF |
+| Soft-Start Capacitor C SS (C2) | 47nF (0402, 25V) |
+| Soft-Start Time | 19ms |
+| R OCP (R9 + R10/R11). Moderate/Severe OCP Threshold Programming Resistor | 1 x 158kΩ 1 x 237kΩ |
+| Moderate OCP Threshold | 34A/20A |
+| Severe OCP Threshold (Default) | 44A/26A |
+| R ILOAD (R13). Current Reporting Resistor | 8.66kΩ |
+| I LOAD Reporting Range | 0 - 31.2A |
+| PMBus Settings |  |
+| Severe OCP Threshold | 130% of Moderate/Reference OCP |
+| Severe OCP Timeout | 0µs |
+| Input OVP Protection | 14V (Disabled by default) |
+| Startup Delay | 0µs |
+| Output PWRGD Threshold | 11V |
+| Self-Test Threshold | 9V |
+| Overtemperature Warning/Fault Thresholds | Disabled/135°C |
+| Input Overpower Warning Threshold | Disabled |
+| Reporting and Warning Averaging Size | 1 Sample |
+| Output Overcurrent Warning | Disabled |
+| Input/Output Undervoltage Warning | Disabled |
+| Current Hysteresis | Disabled |
+| Startup OCP | 8A |
+| Moderate OCP Timeout | 100µs |
 
 ## MAX16550 Evaluation Kit
 
@@ -353,8 +353,8 @@ The MAX16550 performs pass FET V GS  UVLO test at restart to avoid startup in fa
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16550EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -368,63 +368,63 @@ The MAX16550 performs pass FET V GS  UVLO test at restart to avoid startup in fa
 
 ## MAX16550 EV Kit Bill of Materials
 
-|   QTY | REF DES                          | MFG PART #                                                                         | MANUFACTURER                             | VALUE           | DESCRIPTION                                        |
-|-------|----------------------------------|------------------------------------------------------------------------------------|------------------------------------------|-----------------|----------------------------------------------------|
-|     6 | BST, SMB_CLK SS,SMB_DAT VIN,VOUT | 5000                                                                               | KEYSTONE                                 | N/A             | TEST POINT; RED; DIA=0.1IN; LENGTH=0.3IN           |
-|     1 | C1                               | C1005X6S1E224K050BC                                                                | TDK                                      | 0.22UF          | CAP; SMT (0402); 0.22UF; 10%; 25V; X6S; CERAMIC    |
-|     1 | C2                               | C1005X7R1E473K050BC GRM155R71E473K GCM155R71E473KA55                               | TDK MURATA MURATA                        | 0.047UF         | CAP; SMT (0402); 0.047UF; 10%; 25V; X7R; CERAMIC   |
-|     1 | C3                               | C0402C103K5RAC GRM155R71H103KA88 C1005X7R1H103K050BE CL05B103KB5NNN UMK105B7103KV  | KEMET MURATA TDK SAMSUNG TAIYO YUDEN     | 0.01UF          | CAP; SMT (0402); 0.01UF; 10%; 50V; X7R; CERAMIC    |
-|     2 | C4, C5                           | 16SEP330M                                                                          | PANASONIC                                | 330UF           | CAP; THRU HOLE-RADIAL LEAD; 330UF; 20%; 16V        |
-|     1 | C16                              | EMK212BJ106KG                                                                      | TAIYO YUDEN                              | 10UF            | CAP; SMT (0805); 10UF; 10%; 16V; X5R; CERAMIC      |
-|     1 | C18                              | 08053C225KAT2A TMK212B7225KG GRM21BR71E225KA73 GRT21BR71E225KE13 GRM21BR71E225KE11 | AVX TAIYO YUDEN MURATA MURATA MURATA     | 2.2UF           | CAP; SMT (0805); 2.2UF; 10%; 25V; X7R; CERAMIC     |
-|     4 | C19, C28, C29, C33               | C1005X7R1C104K050BC 0402YC104KAT2A CL05B104KO5NNNC GRM155R71C104KA88 EMK105B7104KV | TDK AVK SAMSUNG MURATA TAIYO YUDEN       | 0.1UF           | CAP; SMT (0402); 0.1UF; 10%; 16V; X7R; CERAMIC     |
-|     1 | C25                              | GRM32ER71E226KE15 CL32B226KAJNFN CL32B226KAJNNW TMK325B7226KM C1210C226K3RAC7210   | MURATA SAMSUNG SAMSUNG TAIYO YUDEN KEMET | 22UF            | CAP; SMT (1210); 22UF; 10%; 25V; X7R; CERAMIC      |
-|     3 | C26, C27, C41                    | C0603Y5V160-105ZN                                                                  | VENKEL                                   | 1UF             | CAP; SMT (0603); 1UF; +80%/-20%; 16V; Y5V; CERAMIC |
-|     1 | C34                              | UMK107BJ105KA C1608X5R1H105K080AB CL10A105KB8NNN GRM188R61H105KAAL                 | TAIYO YUDEN TDK SAMSUNG MURATA           | 1UF             | CAP; SMT (0603); 1UF; 10%; 50V; X5R; CERAMIC       |
-|     1 | C45                              | CC0402KRX7R9BB102 C1005X7R1H102K050BA                                              | YAGEO TDK                                | 1000PF          | CAP; SMT (0402); 1000PF; 10%; 50V; X7R; CERAMIC    |
-|     1 | C46                              | C1005X5R1A104K050BA LMK105BJ104KV                                                  | TDK TAIYO YUDEN                          | 0.1UF           | CAP; SMT (0402); 0.1UF; 10%; 10V; X5R; CERAMIC     |
-|     1 | D1                               | 20BQ030                                                                            | INT. RECTIFIER                           | 20BQ030         | DIODE; SCH; SMB (DO-214AA); PIV=30V; IF=2A         |
-|     1 | D2                               | SMBJ20A                                                                            | BOURNS INC                               | 20V             | DIODE; TVS; SMB (DO-214AA); VRM=20V; IPP=18.6A     |
-|     1 | D3                               | HSMH-C650                                                                          | AVAGO TECH                               | HSMH-C650       | DIODE; LED; RED; SMT (1206); PIV=1.8V; IF=0.025A   |
-|     1 | D4                               | CMD15-21VYC/TR8                                                                    | CHICAGO MINIA                            | CMD15-21VYC/TR8 | DIODE; LED; YELLOW; SMT (1206); PIV=2.0V; IF=0.02A |
-|     1 | D5                               | HSMG-C650                                                                          | AVAGO TECHN                              | HSMG-C650       | DIODE; LED; GREEN; SMT (1206); PIV=2.2V; IF=0.025A |
-|     2 | J2, J16                          | BP30R                                                                              | SUPERIOR ELECTRIC                        | BP30R           | CONNECTOR; FEMALE; RED; STRAIGHT; 1PIN             |
-|     2 | J3, J17                          | BP30B                                                                              | SUPERIOR ELECTRIC                        | BP30B           | CONNECTOR; FEMALE; BLACK; STRAIGHT; 1PIN           |
-|     1 | J4                               | ED120/2DS                                                                          | ON-SHORE TECH.                           | ED120/2DS       | CONNECTOR; FEMALE; THRU HOLE; BLUE; 2PINS          |
-|     1 | J9                               | TSW-107-07-L-D                                                                     | SAMTEC                                   | TSW-107-07-L-D  | CONNECTOR; MALE; THRU HOLE; 14PINS                 |
+| QTY | REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - |
+| 6 | BST, SMB_CLK SS,SMB_DAT VIN,VOUT | 5000 | KEYSTONE | N/A | TEST POINT; RED; DIA=0.1IN; LENGTH=0.3IN |
+| 1 | C1 | C1005X6S1E224K050BC | TDK | 0.22UF | CAP; SMT (0402); 0.22UF; 10%; 25V; X6S; CERAMIC |
+| 1 | C2 | C1005X7R1E473K050BC GRM155R71E473K GCM155R71E473KA55 | TDK MURATA MURATA | 0.047UF | CAP; SMT (0402); 0.047UF; 10%; 25V; X7R; CERAMIC |
+| 1 | C3 | C0402C103K5RAC GRM155R71H103KA88 C1005X7R1H103K050BE CL05B103KB5NNN UMK105B7103KV | KEMET MURATA TDK SAMSUNG TAIYO YUDEN | 0.01UF | CAP; SMT (0402); 0.01UF; 10%; 50V; X7R; CERAMIC |
+| 2 | C4, C5 | 16SEP330M | PANASONIC | 330UF | CAP; THRU HOLE-RADIAL LEAD; 330UF; 20%; 16V |
+| 1 | C16 | EMK212BJ106KG | TAIYO YUDEN | 10UF | CAP; SMT (0805); 10UF; 10%; 16V; X5R; CERAMIC |
+| 1 | C18 | 08053C225KAT2A TMK212B7225KG GRM21BR71E225KA73 GRT21BR71E225KE13 GRM21BR71E225KE11 | AVX TAIYO YUDEN MURATA MURATA MURATA | 2.2UF | CAP; SMT (0805); 2.2UF; 10%; 25V; X7R; CERAMIC |
+| 4 | C19, C28, C29, C33 | C1005X7R1C104K050BC 0402YC104KAT2A CL05B104KO5NNNC GRM155R71C104KA88 EMK105B7104KV | TDK AVK SAMSUNG MURATA TAIYO YUDEN | 0.1UF | CAP; SMT (0402); 0.1UF; 10%; 16V; X7R; CERAMIC |
+| 1 | C25 | GRM32ER71E226KE15 CL32B226KAJNFN CL32B226KAJNNW TMK325B7226KM C1210C226K3RAC7210 | MURATA SAMSUNG SAMSUNG TAIYO YUDEN KEMET | 22UF | CAP; SMT (1210); 22UF; 10%; 25V; X7R; CERAMIC |
+| 3 | C26, C27, C41 | C0603Y5V160-105ZN | VENKEL | 1UF | CAP; SMT (0603); 1UF; +80%/-20%; 16V; Y5V; CERAMIC |
+| 1 | C34 | UMK107BJ105KA C1608X5R1H105K080AB CL10A105KB8NNN GRM188R61H105KAAL | TAIYO YUDEN TDK SAMSUNG MURATA | 1UF | CAP; SMT (0603); 1UF; 10%; 50V; X5R; CERAMIC |
+| 1 | C45 | CC0402KRX7R9BB102 C1005X7R1H102K050BA | YAGEO TDK | 1000PF | CAP; SMT (0402); 1000PF; 10%; 50V; X7R; CERAMIC |
+| 1 | C46 | C1005X5R1A104K050BA LMK105BJ104KV | TDK TAIYO YUDEN | 0.1UF | CAP; SMT (0402); 0.1UF; 10%; 10V; X5R; CERAMIC |
+| 1 | D1 | 20BQ030 | INT. RECTIFIER | 20BQ030 | DIODE; SCH; SMB (DO-214AA); PIV=30V; IF=2A |
+| 1 | D2 | SMBJ20A | BOURNS INC | 20V | DIODE; TVS; SMB (DO-214AA); VRM=20V; IPP=18.6A |
+| 1 | D3 | HSMH-C650 | AVAGO TECH | HSMH-C650 | DIODE; LED; RED; SMT (1206); PIV=1.8V; IF=0.025A |
+| 1 | D4 | CMD15-21VYC/TR8 | CHICAGO MINIA | CMD15-21VYC/TR8 | DIODE; LED; YELLOW; SMT (1206); PIV=2.0V; IF=0.02A |
+| 1 | D5 | HSMG-C650 | AVAGO TECHN | HSMG-C650 | DIODE; LED; GREEN; SMT (1206); PIV=2.2V; IF=0.025A |
+| 2 | J2, J16 | BP30R | SUPERIOR ELECTRIC | BP30R | CONNECTOR; FEMALE; RED; STRAIGHT; 1PIN |
+| 2 | J3, J17 | BP30B | SUPERIOR ELECTRIC | BP30B | CONNECTOR; FEMALE; BLACK; STRAIGHT; 1PIN |
+| 1 | J4 | ED120/2DS | ON-SHORE TECH. | ED120/2DS | CONNECTOR; FEMALE; THRU HOLE; BLUE; 2PINS |
+| 1 | J9 | TSW-107-07-L-D | SAMTEC | TSW-107-07-L-D | CONNECTOR; MALE; THRU HOLE; 14PINS |
 
 ## Evaluates: MAX16550/ MAX16550A/MAX16550B
 
 ## MAX16550 EV Kit Bill of Materials (continued)
 
-|   QTY | REF DES                | MFG PART #                  | MANUFACTURER          | VALUE          | DESCRIPTION                                             |
-|-------|------------------------|-----------------------------|-----------------------|----------------|---------------------------------------------------------|
-|     7 | J10-J13, J15, J20, J22 | TSW-101-07-L-D              | SAMTEC                | TSW-101-07-L-D | CONNECTOR; MALE; THRU HOLE; 2 ROW; 2PINS                |
-|     1 | J14                    | TSW-102-07-L-D              | SAMTEC                | TSW-102-07-L-D | CONNECTOR; MALE; THRU HOLE; STRAIGHT; 4PINS             |
-|     1 | J18                    | AWHW16G-0202-T              | ASSMANN               | AWHW16G-0202-T | CONNECTOR; MALE; THRU HOLE; STRAIGHT; 16PINS            |
-|     1 | J19                    | TSW-103-07-L-S              | SAMTEC                | TSW-103-07-L-S | CONNECTOR; THRU HOLE; 1 ROW; STRAIGHT; 3PINS            |
-|     4 | SPACER1-3              | 9032                        | KEYSTONE              | 9032           | SPACER; ROUND-THRU HOLE; M3.5; 5/8IN; NYLON             |
-|     1 | Q1                     | BSS138                      | ON SEMICOND           | BSS138         | TRANSISTOR; NCH; SOT-23; PD-(0.36W); I-(0.22A); V-(50V) |
-|     3 | Q4-Q6                  | FDS6699S                    | FAIRCHILD             | FDS6699S       | TRANSISTOR; NCH; 30V; SO-8; PD-(2.5W); I-(21A); V-(30V) |
-|     1 | R9                     | ERJ-2RKF1583                | PANASONIC             | 158K           | RES; SMT (0402); 158K; 1%; +/-100PPM/DEGC; 0.1000W      |
-|     1 | R10                    | ERJ-2RKF2373                | PANASONIC             | 237K           | RES; SMT (0402); 237K; 1%; +/-100PPM/DEGC; 0.1000W      |
-|     1 | R13                    | ERJ-2RKF8661                | PANASONIC             | 8.66K          | RES; SMT (0402); 8.66K; 1%; +/-100PPM/DEGC; 0.1000W     |
-|     1 | R14                    | CRCW08051K02FK              | VISHAY DALE           | 1.02K          | RES; SMT (0805); 1.02K; 1%; +/-100PPM/DEGC; 0.1250W     |
-|     1 | R15                    | CRCW040220K0FK              | VISHAY DALE           | 20K            | RES; SMT (0402); 20K; 1%; +/-100PPM/DEGC; 0.0630W       |
-|     1 | R16                    | ERJ-2RKF2261                | PANASONIC             | 2.26K          | RES; SMT (0402); 2.26K; 1%; +/-100PPM/DEGC; 0.1000W     |
-|     5 | R19, R20 R24-R26       | ERJ-2RKF1002                | PANASONIC             | 10K            | RES; SMT (0402); 10K; 1%; +/-100PPM/DEGC; 0.1000W       |
-|     1 | R23                    | ERJ-2RKF1781                | PANASONIC             | 1.78K          | RES; SMT (0402); 1.78K; 1%; +/-100PPM/DEGC; 0.1000W     |
-|     2 | R30, R31               | ERJ-8GEY0R00                | TE CONNECTIVITY       | 0              | RES; SMT (1206); 0; JUMPER; JUMPER; 0.2500W             |
-|     2 | R32, R33               | CRCW0603280RFK ERJ-3EKF2800 | VISHAY DALE PANASONIC | 280            | RES; SMT (0603); 280; 1%; +/-100PPM/DEGC; 0.1000W       |
-|     1 | R34                    | CRCW060310K0JN ERJ-3GEYJ103 | VISHAY PANASONIC      | 10K            | RES; SMT (0603); 10K; 5%; +/-200PPM/DEGK; 0.1000W       |
-|     2 | R35, R36               | CRCW0603100RFK ERJ-3EKF1000 | VISHAY PANASONIC      | 100            | RES; SMT (0603); 100; 1%; +/-100PPM/DEGK; 0.1000W       |
-|     3 | R44-R46                | ERJ-2GE0R00                 | PANASONIC             | 0              | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W             |
-|     3 | SW1, SW2, SW4          | GT21MCBE                    | C&K COMPONENT         | GT21MCBE       | SWITCH; DPDT; THROUGH HOLE; 20V; 0.4VA                  |
-|     2 | GND, TP1               | 5011                        | KEYSTONE              | N/A            | TESTPOINT;BLACK; DIA=0.125IN;LENGTH=0.445IN             |
-|     1 | U1                     | MAX16550GPN+                | ANALOG                | MAX16550GPN+   | IC; PROT; INTEGRATED 30A PROTECTION IC ON 12V           |
-|     1 | U2                     | TS3480CX33 RFG              | TAIWAN SEMI           | TS3480CX33 RFG | IC; VOLT REGULATOR; SOT23; 10 WEEKS LEAD TIME           |
-|     1 | U5                     | MIC4422YM                   | MICREL                | MIC4422YM      | IC; MOSFET DRIVER; 9A; NSOIC8 ; 52 WEEKS LEAD TIME      |
-|     1 | PCB                    | MAX16550                    | ANALOG                | PCB            | PCB:MAX16550                                            |
+| QTY | REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - |
+| 7 | J10-J13, J15, J20, J22 | TSW-101-07-L-D | SAMTEC | TSW-101-07-L-D | CONNECTOR; MALE; THRU HOLE; 2 ROW; 2PINS |
+| 1 | J14 | TSW-102-07-L-D | SAMTEC | TSW-102-07-L-D | CONNECTOR; MALE; THRU HOLE; STRAIGHT; 4PINS |
+| 1 | J18 | AWHW16G-0202-T | ASSMANN | AWHW16G-0202-T | CONNECTOR; MALE; THRU HOLE; STRAIGHT; 16PINS |
+| 1 | J19 | TSW-103-07-L-S | SAMTEC | TSW-103-07-L-S | CONNECTOR; THRU HOLE; 1 ROW; STRAIGHT; 3PINS |
+| 4 | SPACER1-3 | 9032 | KEYSTONE | 9032 | SPACER; ROUND-THRU HOLE; M3.5; 5/8IN; NYLON |
+| 1 | Q1 | BSS138 | ON SEMICOND | BSS138 | TRANSISTOR; NCH; SOT-23; PD-(0.36W); I-(0.22A); V-(50V) |
+| 3 | Q4-Q6 | FDS6699S | FAIRCHILD | FDS6699S | TRANSISTOR; NCH; 30V; SO-8; PD-(2.5W); I-(21A); V-(30V) |
+| 1 | R9 | ERJ-2RKF1583 | PANASONIC | 158K | RES; SMT (0402); 158K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 1 | R10 | ERJ-2RKF2373 | PANASONIC | 237K | RES; SMT (0402); 237K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 1 | R13 | ERJ-2RKF8661 | PANASONIC | 8.66K | RES; SMT (0402); 8.66K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 1 | R14 | CRCW08051K02FK | VISHAY DALE | 1.02K | RES; SMT (0805); 1.02K; 1%; +/-100PPM/DEGC; 0.1250W |
+| 1 | R15 | CRCW040220K0FK | VISHAY DALE | 20K | RES; SMT (0402); 20K; 1%; +/-100PPM/DEGC; 0.0630W |
+| 1 | R16 | ERJ-2RKF2261 | PANASONIC | 2.26K | RES; SMT (0402); 2.26K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 5 | R19, R20 R24-R26 | ERJ-2RKF1002 | PANASONIC | 10K | RES; SMT (0402); 10K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 1 | R23 | ERJ-2RKF1781 | PANASONIC | 1.78K | RES; SMT (0402); 1.78K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 2 | R30, R31 | ERJ-8GEY0R00 | TE CONNECTIVITY | 0 | RES; SMT (1206); 0; JUMPER; JUMPER; 0.2500W |
+| 2 | R32, R33 | CRCW0603280RFK ERJ-3EKF2800 | VISHAY DALE PANASONIC | 280 | RES; SMT (0603); 280; 1%; +/-100PPM/DEGC; 0.1000W |
+| 1 | R34 | CRCW060310K0JN ERJ-3GEYJ103 | VISHAY PANASONIC | 10K | RES; SMT (0603); 10K; 5%; +/-200PPM/DEGK; 0.1000W |
+| 2 | R35, R36 | CRCW0603100RFK ERJ-3EKF1000 | VISHAY PANASONIC | 100 | RES; SMT (0603); 100; 1%; +/-100PPM/DEGK; 0.1000W |
+| 3 | R44-R46 | ERJ-2GE0R00 | PANASONIC | 0 | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W |
+| 3 | SW1, SW2, SW4 | GT21MCBE | C&K COMPONENT | GT21MCBE | SWITCH; DPDT; THROUGH HOLE; 20V; 0.4VA |
+| 2 | GND, TP1 | 5011 | KEYSTONE | N/A | TESTPOINT;BLACK; DIA=0.125IN;LENGTH=0.445IN |
+| 1 | U1 | MAX16550GPN+ | ANALOG | MAX16550GPN+ | IC; PROT; INTEGRATED 30A PROTECTION IC ON 12V |
+| 1 | U2 | TS3480CX33 RFG | TAIWAN SEMI | TS3480CX33 RFG | IC; VOLT REGULATOR; SOT23; 10 WEEKS LEAD TIME |
+| 1 | U5 | MIC4422YM | MICREL | MIC4422YM | IC; MOSFET DRIVER; 9A; NSOIC8 ; 52 WEEKS LEAD TIME |
+| 1 | PCB | MAX16550 | ANALOG | PCB | PCB:MAX16550 |
 
 ## MAX16550 Evaluation Kit
 
@@ -504,12 +504,12 @@ Evaluates: MAX16550/
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                            | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 4/19            | Initial release                                                                                        | -               |
-|                 1 | 7/20            | Updated title; general cleanup and clarification                                                       | All             |
-|                 2 | 8/20            | Removed MAX16551                                                                                       | All             |
-|                 3 | 7/23            | Added board photos; updated PMBus Communication section, Bill of Materials, PCB Layouts, and Schematic | 4, 8-11         |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/19 | Initial release | - |
+| 1 | 7/20 | Updated title; general cleanup and clarification | All |
+| 2 | 8/20 | Removed MAX16551 | All |
+| 3 | 7/23 | Added board photos; updated PMBus Communication section, Bill of Materials, PCB Layouts, and Schematic | 4, 8-11 |
 
 <!-- image -->
 

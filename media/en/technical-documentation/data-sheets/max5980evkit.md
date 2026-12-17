@@ -42,23 +42,23 @@ IEEE is a registered service mark of the Institute of Electrical and Electronics
 
 Windows, Windows XP, and Windows Vista are registered trademarks and registered service marks of Microsoft Corporation.
 
-| DESIGNATION                           |   QTY | DESCRIPTION                                                                  |
-|---------------------------------------|-------|------------------------------------------------------------------------------|
-| C1                                    |     1 | 220 F F Q 20%, 100V electrolytic capacitor (18 x 16.5) Panasonic EEVFK2A221M |
-| C3, C214                              |     2 | 1 F F Q 10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K         |
-| C6                                    |     1 | 1 F F Q 10%, 100V X7R ceramic capacitor (1210) AVX 12101C105KAT9A            |
-| C7                                    |     1 | 1000pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K         |
-| C8                                    |     1 | 10 F F Q 20%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106M        |
-| C9                                    |     1 | 0.033 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C333K      |
-| C10, C11, C12, C17                    |     0 | Not installed, ceramic capacitors (0805)                                     |
-| C13, C18, C26-C29                     |     6 | 0.1 F F Q 10%, 100V X7R ceramic capacitors (0805) AVX 08051C104KA            |
-| C36, C38, C201, C203-C210, C217, C221 |    13 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K       |
-| C202, C213, C215                      |     3 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106M       |
-| C211, C212                            |     2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J           |
-| C216                                  |     1 | 2.2 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J225K       |
-| C218, C219                            |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J           |
-| C220                                  |     1 | 3300pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K         |
-| D9-D12                                |     4 | 60V, 600W transient voltage suppressors (SMB) Fairchild SMBJ54A              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 220 F F Q 20%, 100V electrolytic capacitor (18 x 16.5) Panasonic EEVFK2A221M |
+| C3, C214 | 2 | 1 F F Q 10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K |
+| C6 | 1 | 1 F F Q 10%, 100V X7R ceramic capacitor (1210) AVX 12101C105KAT9A |
+| C7 | 1 | 1000pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K |
+| C8 | 1 | 10 F F Q 20%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106M |
+| C9 | 1 | 0.033 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C333K |
+| C10, C11, C12, C17 | 0 | Not installed, ceramic capacitors (0805) |
+| C13, C18, C26-C29 | 6 | 0.1 F F Q 10%, 100V X7R ceramic capacitors (0805) AVX 08051C104KA |
+| C36, C38, C201, C203-C210, C217, C221 | 13 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C202, C213, C215 | 3 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106M |
+| C211, C212 | 2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| C216 | 1 | 2.2 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J225K |
+| C218, C219 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C220 | 1 | 3300pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K |
+| D9-D12 | 4 | 60V, 600W transient voltage suppressors (SMB) Fairchild SMBJ54A |
 
 MagJack is a registered trademark of Bel Fuse Inc.
 
@@ -66,48 +66,48 @@ MagJack is a registered trademark of Bel Fuse Inc.
 
 ## Component List
 
-| DESIGNATION                                         |   QTY | DESCRIPTION                                                                                                                                                                               |
-|-----------------------------------------------------|-------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| D13-D16                                             |     4 | Green surface-mount LEDs (1206)                                                                                                                                                           |
-| D22                                                 |     1 | 60V, 6.2A transient voltage- suppressor diode (SMB) Diodes Incorporated SMBJ60A-13-F                                                                                                      |
-| D201                                                |     1 | Green LED (0603)                                                                                                                                                                          |
-| FB201                                               |     0 | Not installed, ferrite bead (0603)                                                                                                                                                        |
-| GND, VEE                                            |     2 | Uninsulated banana jacks                                                                                                                                                                  |
-| GND                                                 |     4 | Red miniature PC test point                                                                                                                                                               |
-| J2                                                  |     1 | RJ45 2 x 4 gigabit MagJack M , 1000 Base-T, 2 x 4 ports, voice- over-IP magnetics (720mA DC) Bel Fuse Inc. 08542x4RZ5AF or Pulse Engineering J0B-306NL-Rev MX1 or Delta Electronics, Inc. |
-| JU1-JU6                                             |     6 | 3-pin headers                                                                                                                                                                             |
-| JU8                                                 |     1 | 2-pin header                                                                                                                                                                              |
-| JU9                                                 |     0 | Not installed, 10-pin (2 x 5) header                                                                                                                                                      |
-| JU10, JU23-JU27, JU29, JU31-JU40                    |     0 | Not installed, 2-pin headers                                                                                                                                                              |
-| JU11-JU14                                           |     0 | Not installed, 4-pin (2 x 2) headers                                                                                                                                                      |
-| JU28, JU30                                          |     0 | Not installed, 3-pin headers                                                                                                                                                              |
-| N1-N4                                               |     4 | 100V, 3.3A n-channel MOSFETs (Power 33) Fairchild FDMC3612                                                                                                                                |
-| N5-N8                                               |     4 | 100V, 0.17A n-channel MOSFETs (SOT23) Fairchild BSS123                                                                                                                                    |
-| P201                                                |     1 | -20V, -2.4A, p-channel MOSFET (3 SuperSOT) Fairchild FDN304P                                                                                                                              |
-| R1-R4                                               |     4 | 0.250 I Q 1%, 1W resistors (1206) IRC LRC-LR1206LF-01-R250-F                                                                                                                              |
-| R5, R24, R27, R32, R64                              |     5 | 10 I Q 5% resistors (0603)                                                                                                                                                                |
-| R6                                                  |     1 | 1.8k I Q 5% resistor (0603)                                                                                                                                                               |
-| R9-R15, R17, R29, R30, R51, R53, R54, R77, R95, R96 |    16 | 3k I Q 5% resistors (0603)                                                                                                                                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D13-D16 | 4 | Green surface-mount LEDs (1206) |
+| D22 | 1 | 60V, 6.2A transient voltage- suppressor diode (SMB) Diodes Incorporated SMBJ60A-13-F |
+| D201 | 1 | Green LED (0603) |
+| FB201 | 0 | Not installed, ferrite bead (0603) |
+| GND, VEE | 2 | Uninsulated banana jacks |
+| GND | 4 | Red miniature PC test point |
+| J2 | 1 | RJ45 2 x 4 gigabit MagJack M , 1000 Base-T, 2 x 4 ports, voice- over-IP magnetics (720mA DC) Bel Fuse Inc. 08542x4RZ5AF or Pulse Engineering J0B-306NL-Rev MX1 or Delta Electronics, Inc. |
+| JU1-JU6 | 6 | 3-pin headers |
+| JU8 | 1 | 2-pin header |
+| JU9 | 0 | Not installed, 10-pin (2 x 5) header |
+| JU10, JU23-JU27, JU29, JU31-JU40 | 0 | Not installed, 2-pin headers |
+| JU11-JU14 | 0 | Not installed, 4-pin (2 x 2) headers |
+| JU28, JU30 | 0 | Not installed, 3-pin headers |
+| N1-N4 | 4 | 100V, 3.3A n-channel MOSFETs (Power 33) Fairchild FDMC3612 |
+| N5-N8 | 4 | 100V, 0.17A n-channel MOSFETs (SOT23) Fairchild BSS123 |
+| P201 | 1 | -20V, -2.4A, p-channel MOSFET (3 SuperSOT) Fairchild FDN304P |
+| R1-R4 | 4 | 0.250 I Q 1%, 1W resistors (1206) IRC LRC-LR1206LF-01-R250-F |
+| R5, R24, R27, R32, R64 | 5 | 10 I Q 5% resistors (0603) |
+| R6 | 1 | 1.8k I Q 5% resistor (0603) |
+| R9-R15, R17, R29, R30, R51, R53, R54, R77, R95, R96 | 16 | 3k I Q 5% resistors (0603) |
 
-| DESIGNATION                        |   QTY | DESCRIPTION                                                                         |
-|------------------------------------|-------|-------------------------------------------------------------------------------------|
-| R16, R19, R26, R28, R31, R34, R201 |     7 | 0 I Q 5% resistors (0603)                                                           |
-| R25, R33, R36, R57                 |     0 | Not installed, resistors (0603) 2k I Q 5% recommended                               |
-| R55                                |     1 | 75 I Q 5% resistor (0603)                                                           |
-| R56, R71, R94, R97                 |     4 | 200 I Q 5% resistors (0603)                                                         |
-| R58-R61                            |     4 | 5.1k I Q 5% resistors (0603)                                                        |
-| R62, R63, R66, R67, R208           |     5 | 1k I Q 5% resistors (0603)                                                          |
-| R68                                |     1 | 0 I Q 5% resistor (0805)                                                            |
-| R73-R76                            |     4 | 300k I Q 5% resistors (0603)                                                        |
-| R202                               |     1 | 220 I Q 5% resistor (0603)                                                          |
-| R203                               |     1 | 10k I Q 5% resistor (0603)                                                          |
-| R204                               |     1 | 2.2k I Q 5% resistor (0603)                                                         |
-| R205                               |     1 | 1.5k I Q 5% resistor (0603)                                                         |
-| R206, R207                         |     2 | 27 I Q 5% resistors (0603)                                                          |
-| SW1                                |     1 | Micro-miniature pushbutton switch                                                   |
-| U1                                 |     1 | High-power quad PSE controller (32 TQFN-EP*) Maxim MAX5980GTJ+                      |
-| U7, U8                             |     2 | High-speed 15Mbps logic-gate optocouplers (8 SO) CEL/NEC PS9821-2-AX                |
-| U9                                 |     1 | TinyLogic UHS dual buffer with Schmitt trigger inputs (6 SC70) Fairchild NC7WZ17P6X |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R16, R19, R26, R28, R31, R34, R201 | 7 | 0 I Q 5% resistors (0603) |
+| R25, R33, R36, R57 | 0 | Not installed, resistors (0603) 2k I Q 5% recommended |
+| R55 | 1 | 75 I Q 5% resistor (0603) |
+| R56, R71, R94, R97 | 4 | 200 I Q 5% resistors (0603) |
+| R58-R61 | 4 | 5.1k I Q 5% resistors (0603) |
+| R62, R63, R66, R67, R208 | 5 | 1k I Q 5% resistors (0603) |
+| R68 | 1 | 0 I Q 5% resistor (0805) |
+| R73-R76 | 4 | 300k I Q 5% resistors (0603) |
+| R202 | 1 | 220 I Q 5% resistor (0603) |
+| R203 | 1 | 10k I Q 5% resistor (0603) |
+| R204 | 1 | 2.2k I Q 5% resistor (0603) |
+| R205 | 1 | 1.5k I Q 5% resistor (0603) |
+| R206, R207 | 2 | 27 I Q 5% resistors (0603) |
+| SW1 | 1 | Micro-miniature pushbutton switch |
+| U1 | 1 | High-power quad PSE controller (32 TQFN-EP*) Maxim MAX5980GTJ+ |
+| U7, U8 | 2 | High-speed 15Mbps logic-gate optocouplers (8 SO) CEL/NEC PS9821-2-AX |
+| U9 | 1 | TinyLogic UHS dual buffer with Schmitt trigger inputs (6 SC70) Fairchild NC7WZ17P6X |
 
 ## MAX5980 Evaluation Kit Evaluates: MAX5980
 
@@ -115,55 +115,55 @@ MagJack is a registered trademark of Bel Fuse Inc.
 
 * EP = Exposed pad.
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                     |
-|---------------------|-------|-----------------------------------------------------------------|
-| U10                 |     1 | High-voltage linear regulator (6 TDFN-EP*) Maxim MAX6765TTSD2+T |
-| U201                |     1 | 32-bit microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+         |
-| U202                |     1 | 93C46 type 3-wire EEPROM (8 SO)                                 |
-| U203                |     1 | UART-to-USB converter (32 TQFP, 7mm x 7mm)                      |
-| U204                |     1 | 3.3V, 300mA regulator (5 SOT23) Maxim MAX8888EZK33+T            |
-| U205                |     1 | 2.5V, 120mA regulator (5 SC70) Maxim MAX8511EXK25+T             |
-| USB                 |     1 | USB type-B right-angle female connector                         |
-| VDIG                |     1 | Yellow miniature PC test point                                  |
-| VEE (2x), DGND (4x) |     6 | Black miniature PC test points                                  |
-| Y201                |     1 | 16MHz crystal Hong Kong X'tals SSM1600000E18FAF                 |
-| Y202                |     1 | 6MHz crystal Hong Kong X'tals SSL6000000E18FAF                  |
-| -                   |     7 | Shunts (JU1-JU6, JU8)                                           |
-| -                   |     1 | USB-A male to USB-B male connector, 6ft (beige)                 |
-| -                   |     1 | PCB: MAX5980 EVALUATION KIT                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U10 | 1 | High-voltage linear regulator (6 TDFN-EP*) Maxim MAX6765TTSD2+T |
+| U201 | 1 | 32-bit microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U202 | 1 | 93C46 type 3-wire EEPROM (8 SO) |
+| U203 | 1 | UART-to-USB converter (32 TQFP, 7mm x 7mm) |
+| U204 | 1 | 3.3V, 300mA regulator (5 SOT23) Maxim MAX8888EZK33+T |
+| U205 | 1 | 2.5V, 120mA regulator (5 SC70) Maxim MAX8511EXK25+T |
+| USB | 1 | USB type-B right-angle female connector |
+| VDIG | 1 | Yellow miniature PC test point |
+| VEE (2x), DGND (4x) | 6 | Black miniature PC test points |
+| Y201 | 1 | 16MHz crystal Hong Kong X'tals SSM1600000E18FAF |
+| Y202 | 1 | 6MHz crystal Hong Kong X'tals SSL6000000E18FAF |
+| - | 7 | Shunts (JU1-JU6, JU8) |
+| - | 1 | USB-A male to USB-B male connector, 6ft (beige) |
+| - | 1 | PCB: MAX5980 EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                                 | PHONE        | WEBSITE                     |
-|------------------------------------------|--------------|-----------------------------|
-| AVX Corporation                          | 843-946-0238 | www.avxcorp.com             |
-| Bel Fuse Inc                             | 201-432-0463 | www.belfuse.com             |
-| CEL/NEC; California Eastern Laboratories | 800-997-5227 | www.cel.com                 |
-| Delta Electronics, Inc.                  | 510-668-5164 | www.delta.com.tw            |
-| Diodes Incorporated                      | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                  | 888-522-5372 | www.fairchildsemi.com       |
-| Hong Kong X'tals Ltd.                    | 852-35112388 | www.hongkongcrystal.com     |
-| IRC Inc.                                 | 361-992-7900 | www.irctt.com               |
-| Murata Electronics North America, Inc.   | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                          | 800-344-2112 | www.panasonic.com           |
-| Pulse Engineering                        | 858-674-8100 | www.pulseeng.com            |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
+| Bel Fuse Inc | 201-432-0463 | www.belfuse.com |
+| CEL/NEC; California Eastern Laboratories | 800-997-5227 | www.cel.com |
+| Delta Electronics, Inc. | 510-668-5164 | www.delta.com.tw |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
+| IRC Inc. | 361-992-7900 | www.irctt.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Pulse Engineering | 858-674-8100 | www.pulseeng.com |
 
 Note: Indicate that you are using the MAX5980 when contacting these component suppliers.
 
 ## MAX5980 EV Kit Files
 
-| FILE                     | DESCRIPTION                                |
-|--------------------------|--------------------------------------------|
-| INSTALL.EXE              | Installs the EV kit files on your computer |
-| MAX5980.EXE              | Application program                        |
-| FTD2XX.INF               | USB device driver file                     |
-| POWER_ON.SMB             | Bitmap macro routine                       |
-| TEST#1_MANUAL_MODE.SMB   | Bitmap macro routine                       |
-| TEST#2_AUTO_MODE_DC.SMB  | Bitmap macro routine                       |
-| TEST#3_AUTO_MODE_AC.SMB  | Bitmap macro routine                       |
-| TEST#4_SEMIAUTO_MODE.SMB | Bitmap macro routine                       |
-| UNINST.INI               | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF      | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX5980.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| POWER_ON.SMB | Bitmap macro routine |
+| TEST#1_MANUAL_MODE.SMB | Bitmap macro routine |
+| TEST#2_AUTO_MODE_DC.SMB | Bitmap macro routine |
+| TEST#3_AUTO_MODE_AC.SMB | Bitmap macro routine |
+| TEST#4_SEMIAUTO_MODE.SMB | Bitmap macro routine |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -344,41 +344,41 @@ The EV kit features several 3-pin jumpers (JU1-JU4) to set  the  slave  address 
 
 Table 1. Slave Address Selections (JU1-JU4)
 
-| SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   |                  |            |
-|------------------|------------------|------------------|------------------|------------------|------------|
-| JU4 (BIT A3)     | JU3 (BIT A2)     | JU2 (BIT A1)     | JU1 (BIT A0)     | IC SLAVE ADDRESS | READ/WRITE |
-| 2-3              | 2-3              | 2-3              | 2-3              | 0x40             | Read       |
-| 2-3              | 2-3              | 2-3              | 2-3              | 0x41             | Write      |
-| 2-3              | 2-3              | 2-3              | 1-2              | 0x42             | Read       |
-| 2-3              | 2-3              | 2-3              | 1-2              | 0x43             | Write      |
-| 2-3              | 2-3              | 1-2              | 2-3              | 0x44             | Read       |
-| 2-3              | 2-3              | 1-2              | 2-3              | 0x45             | Write      |
-| 2-3              | 2-3              | 1-2              | 1-2              | 0x46             | Read       |
-| 2-3              | 2-3              | 1-2              | 1-2              | 0x47             | Write      |
-| 2-3              | 1-2              | 2-3              | 2-3              | 0x48 0x49        | Read Write |
-| 2-3              | 1-2              | 2-3              | 2-3              | 0x4A             | Read       |
-| 2-3              | 1-2              | 2-3              | 1-2              |                  |            |
-| 2-3              | 1-2              | 2-3              | 1-2              | 0x4B             | Write      |
-| 2-3              | 1-2              | 1-2              | 2-3              | 0x4C 0x4D        | Read Write |
-| 2-3              | 1-2              | 1-2              | 2-3              | 0x4E             | Read       |
-| 2-3              | 1-2              | 1-2              | 1-2              | 0x4F             | Write      |
-| 2-3              | 1-2              | 1-2              | 1-2              | 0x50             | Read       |
-| 1-2              | 2-3              | 2-3              | 2-3              | 0x51             | Write      |
-| 1-2              | 2-3              | 2-3              | 2-3              | 0x52             | Read       |
-| 1-2              | 2-3              | 2-3              | 1-2              |                  | Write      |
-| 1-2              | 2-3              | 2-3              | 1-2              | 0x53 0x54        | Read       |
-| 1-2              | 2-3              | 1-2              | 2-3              | 0x55             | Write      |
-| 1-2              | 2-3              | 1-2              | 2-3              | 0x56             | Read       |
-| 1-2              | 2-3              | 1-2              | 1-2              |                  |            |
-| 1-2              | 2-3              | 1-2              | 1-2              | 0x57             | Write      |
-| 1-2              | 1-2              | 2-3              | 2-3              | 0x58 0x59        | Read Write |
-| 1-2              | 1-2              | 2-3              | 2-3              | 0x5A             | Read       |
-| 1-2              | 1-2              | 2-3              | 1-2              |                  |            |
-| 1-2              | 1-2              | 2-3              | 1-2              | 0x5B             | Write      |
-| 1-2              | 1-2              | 1-2              | 2-3              | 0x5C 0x5D        | Read Write |
-| 1-2              | 1-2              | 1-2              | 1-2              | 0x5E             | Read       |
-| 1-2              | 1-2              | 1-2              | 1-2              | 0x5F             | Write      |
-| X                | X                | X                | X                | 0x60* 0x61*      | Read Write |
+| SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | SHUNT POSITION |  |  |
+| - | - | - | - | - | - |
+| JU4 (BIT A3) | JU3 (BIT A2) | JU2 (BIT A1) | JU1 (BIT A0) | IC SLAVE ADDRESS | READ/WRITE |
+| 2-3 | 2-3 | 2-3 | 2-3 | 0x40 | Read |
+| 2-3 | 2-3 | 2-3 | 2-3 | 0x41 | Write |
+| 2-3 | 2-3 | 2-3 | 1-2 | 0x42 | Read |
+| 2-3 | 2-3 | 2-3 | 1-2 | 0x43 | Write |
+| 2-3 | 2-3 | 1-2 | 2-3 | 0x44 | Read |
+| 2-3 | 2-3 | 1-2 | 2-3 | 0x45 | Write |
+| 2-3 | 2-3 | 1-2 | 1-2 | 0x46 | Read |
+| 2-3 | 2-3 | 1-2 | 1-2 | 0x47 | Write |
+| 2-3 | 1-2 | 2-3 | 2-3 | 0x48 0x49 | Read Write |
+| 2-3 | 1-2 | 2-3 | 2-3 | 0x4A | Read |
+| 2-3 | 1-2 | 2-3 | 1-2 |  |  |
+| 2-3 | 1-2 | 2-3 | 1-2 | 0x4B | Write |
+| 2-3 | 1-2 | 1-2 | 2-3 | 0x4C 0x4D | Read Write |
+| 2-3 | 1-2 | 1-2 | 2-3 | 0x4E | Read |
+| 2-3 | 1-2 | 1-2 | 1-2 | 0x4F | Write |
+| 2-3 | 1-2 | 1-2 | 1-2 | 0x50 | Read |
+| 1-2 | 2-3 | 2-3 | 2-3 | 0x51 | Write |
+| 1-2 | 2-3 | 2-3 | 2-3 | 0x52 | Read |
+| 1-2 | 2-3 | 2-3 | 1-2 |  | Write |
+| 1-2 | 2-3 | 2-3 | 1-2 | 0x53 0x54 | Read |
+| 1-2 | 2-3 | 1-2 | 2-3 | 0x55 | Write |
+| 1-2 | 2-3 | 1-2 | 2-3 | 0x56 | Read |
+| 1-2 | 2-3 | 1-2 | 1-2 |  |  |
+| 1-2 | 2-3 | 1-2 | 1-2 | 0x57 | Write |
+| 1-2 | 1-2 | 2-3 | 2-3 | 0x58 0x59 | Read Write |
+| 1-2 | 1-2 | 2-3 | 2-3 | 0x5A | Read |
+| 1-2 | 1-2 | 2-3 | 1-2 |  |  |
+| 1-2 | 1-2 | 2-3 | 1-2 | 0x5B | Write |
+| 1-2 | 1-2 | 1-2 | 2-3 | 0x5C 0x5D | Read Write |
+| 1-2 | 1-2 | 1-2 | 1-2 | 0x5E | Read |
+| 1-2 | 1-2 | 1-2 | 1-2 | 0x5F | Write |
+| X | X | X | X | 0x60* 0x61* | Read Write |
 
 X = Don't care.
 
@@ -406,24 +406,24 @@ The EV kit features PCB pads and a jumper to interface directly with a microcont
 
 ## Table 2. Jumper JU5 Functions
 
-| SHUNT POSITION   | MIDSPAN PIN                            | MODE    |
-|------------------|----------------------------------------|---------|
-| 1-2              | Connected to VDIG through resistor R14 | Midspan |
-| 2-3              | Connected to DGND through resistor R14 | Signal  |
+| SHUNT POSITION | MIDSPAN PIN | MODE |
+| - | - | - |
+| 1-2 | Connected to VDIG through resistor R14 | Midspan |
+| 2-3 | Connected to DGND through resistor R14 | Signal |
 
 ## Table 3. Initial Startup Operational Mode (JU6)
 
-| SHUNT POSITION   | AUTO PIN                               | OPERATING MODE REGISTER (R12h) STATUS BITS   | OPERATION MODE   |
-|------------------|----------------------------------------|----------------------------------------------|------------------|
-| 1-2              | Connected to VDIG through resistor R15 | 0x00                                         | Automatic        |
-| 2-3              | Connected to DGND through resistor R15 | 0xFF                                         | Shutdown         |
+| SHUNT POSITION | AUTO PIN | OPERATING MODE REGISTER (R12h) STATUS BITS | OPERATION MODE |
+| - | - | - | - |
+| 1-2 | Connected to VDIG through resistor R15 | 0x00 | Automatic |
+| 2-3 | Connected to DGND through resistor R15 | 0xFF | Shutdown |
 
 ## Table 4. Class 5 Enable (JU8)
 
-| SHUNT POSITION   | EN_CL5 PIN                   | CLASS 5   |
-|------------------|------------------------------|-----------|
-| Installed        | Connected to VDIG            | Enabled   |
-| Not installed    | Connected to DGND internally | Disabled  |
+| SHUNT POSITION | EN_CL5 PIN | CLASS 5 |
+| - | - | - |
+| Installed | Connected to VDIG | Enabled |
+| Not installed | Connected to DGND internally | Disabled |
 
 ## MAX5980 Evaluation Kit Evaluates: MAX5980
 
@@ -443,45 +443,45 @@ The EV kit includes jumpers JU27-JU30 to disconnect each port's -48V/-54V power 
 
 Table 5. Jumper JU9 and Microcontroller PCB Pad Functions
 
-| SHUNT POSITION   | ISOLATION MODE   | EV KIT PCB PAD TO MICROCONTROLLER CONNECTION                                |
-|------------------|------------------|-----------------------------------------------------------------------------|
-| 1-2 (Shorted*)   | Isolated         | OPTO_VCC PCB pad connects to the microcontroller's +3.3V power supply.      |
-| 3-4 (Shorted*)   | Isolated         | OPTO_SCL_IN PCB pad connects to the microcontroller's serial-clock line.    |
-| 5-6 (Shorted*)   | Isolated         | OPTO_SDA PCB pad connects to the microcontroller's SDA data line.           |
-| 7-8 (Shorted*)   | Isolated         | OPTO_SDA PCB pad connects to the microcontroller's SDA data line.           |
-| 9-10 (Shorted*)  | Isolated         | INT _OUT PCB pad connects to the microcontroller's INT pin.                 |
-| -                | Isolated         | OPTO_GND PCB pad connects to the microcontroller's power-supply ground.     |
-| 1-2 (Cut open)   | Nonisolated      | JU9-2 VDIG pin supplies power to the microcontroller from the VDIG voltage. |
-| 3-4 (Cut open)   | Nonisolated      | JU9-4 SCL pin connects to the microcontroller's serial-clock line.          |
-| 5-6 (Cut open)   | Nonisolated      | JU9-6 SDAIN pin connects to the microcontroller's SDA data line.            |
-| 7-8 (Cut open)   | Nonisolated      | JU9-8 SDAOUT pin connects to the microcontroller's SDA data line.           |
-| 9-10 (Cut open)  | Nonisolated      | JU9-10 INT pin connects to the microcontroller's INT pin.                   |
-| -                | Nonisolated      | TP DGND connects to the microcontroller's power-supply ground.              |
+| SHUNT POSITION | ISOLATION MODE | EV KIT PCB PAD TO MICROCONTROLLER CONNECTION |
+| - | - | - |
+| 1-2 (Shorted*) | Isolated | OPTO_VCC PCB pad connects to the microcontroller's +3.3V power supply. |
+| 3-4 (Shorted*) | Isolated | OPTO_SCL_IN PCB pad connects to the microcontroller's serial-clock line. |
+| 5-6 (Shorted*) | Isolated | OPTO_SDA PCB pad connects to the microcontroller's SDA data line. |
+| 7-8 (Shorted*) | Isolated | OPTO_SDA PCB pad connects to the microcontroller's SDA data line. |
+| 9-10 (Shorted*) | Isolated | INT _OUT PCB pad connects to the microcontroller's INT pin. |
+| - | Isolated | OPTO_GND PCB pad connects to the microcontroller's power-supply ground. |
+| 1-2 (Cut open) | Nonisolated | JU9-2 VDIG pin supplies power to the microcontroller from the VDIG voltage. |
+| 3-4 (Cut open) | Nonisolated | JU9-4 SCL pin connects to the microcontroller's serial-clock line. |
+| 5-6 (Cut open) | Nonisolated | JU9-6 SDAIN pin connects to the microcontroller's SDA data line. |
+| 7-8 (Cut open) | Nonisolated | JU9-8 SDAOUT pin connects to the microcontroller's SDA data line. |
+| 9-10 (Cut open) | Nonisolated | JU9-10 INT pin connects to the microcontroller's INT pin. |
+| - | Nonisolated | TP DGND connects to the microcontroller's power-supply ground. |
 
 * Default set by PCB trace.
 
 Table 6. -48V/-54V Port Power Interface Jumper Functions
 
-| PORT   | JUMPER   | PCB TRACE SHORT                        | EV KIT OPERATION                      |
-|--------|----------|----------------------------------------|---------------------------------------|
-| Port 1 | JU27     | Trace shorted at pins 1-2              | Normal operation (30W) or (60W)       |
-| Port 1 | JU27     | Cut open                               | -48V_1 power available at pin 1 only  |
-| Port 1 | JU31     | Open                                   | Normal operation (30W)                |
-| Port 1 | JU31     | Trace shorted at pins 1-2              | GND feeds to port 1 (60W)*            |
-| Port 2 | JU28     | Trace shorted at pins 1-2              | Normal operation (30W)                |
-| Port 2 | JU28     | Cut open                               | GND* power not available at pin 1     |
-| Port 2 | JU32     | Trace shorted at pins 1-2              | Normal operation (30W)                |
-| Port 2 | JU32     | Cut open                               | -48V_2 power available at pin 2 only  |
-| Port 2 | JU32     | Cut open and install short at pins 2-3 | -48V_2 power feeds to port 1 (60W)*   |
-| Port 3 | JU29     | Trace shorted at pins 1-2              | Normal operation (30W or 60W)         |
-| Port 3 | JU29     | Cut open                               | -48V_3 power available at pin 1 only  |
-| Port 3 | JU33     | Open                                   | Normal operation (30W)                |
-| Port 3 | JU33     | Trace shorted at pins 1-2              | GND feeds to port 3 (60W)*            |
-| Port 4 | JU30     | Trace shorted at pins 1-2              | Normal operation (30W)                |
-| Port 4 | JU30     | Cut open                               | -48V_4 power available at pin 2 only  |
-| Port 4 | JU30     | Cut open and install short at pins 2-3 | -48V_4 power feeds to port 3 (60W)*   |
-| Port 4 | JU34     | Trace shorted at pins 1-2              | Normal operation (30W)                |
-| Port 4 | JU34     | Cut open                               | -48V_4 power available at pin 2 only* |
+| PORT | JUMPER | PCB TRACE SHORT | EV KIT OPERATION |
+| - | - | - | - |
+| Port 1 | JU27 | Trace shorted at pins 1-2 | Normal operation (30W) or (60W) |
+| Port 1 | JU27 | Cut open | -48V_1 power available at pin 1 only |
+| Port 1 | JU31 | Open | Normal operation (30W) |
+| Port 1 | JU31 | Trace shorted at pins 1-2 | GND feeds to port 1 (60W)* |
+| Port 2 | JU28 | Trace shorted at pins 1-2 | Normal operation (30W) |
+| Port 2 | JU28 | Cut open | GND* power not available at pin 1 |
+| Port 2 | JU32 | Trace shorted at pins 1-2 | Normal operation (30W) |
+| Port 2 | JU32 | Cut open | -48V_2 power available at pin 2 only |
+| Port 2 | JU32 | Cut open and install short at pins 2-3 | -48V_2 power feeds to port 1 (60W)* |
+| Port 3 | JU29 | Trace shorted at pins 1-2 | Normal operation (30W or 60W) |
+| Port 3 | JU29 | Cut open | -48V_3 power available at pin 1 only |
+| Port 3 | JU33 | Open | Normal operation (30W) |
+| Port 3 | JU33 | Trace shorted at pins 1-2 | GND feeds to port 3 (60W)* |
+| Port 4 | JU30 | Trace shorted at pins 1-2 | Normal operation (30W) |
+| Port 4 | JU30 | Cut open | -48V_4 power available at pin 2 only |
+| Port 4 | JU30 | Cut open and install short at pins 2-3 | -48V_4 power feeds to port 3 (60W)* |
+| Port 4 | JU34 | Trace shorted at pins 1-2 | Normal operation (30W) |
+| Port 4 | JU34 | Cut open | -48V_4 power available at pin 2 only* |
 
 ## EN Signal
 
@@ -503,16 +503,16 @@ The EV kit's on-board +3.3V LDO circuit can be reconfigured to operate the EV ki
 
 Table 7. PHY-Side Ethernet Connections Jumper Functions (JU35-JU38)
 
-| PORT   | JUMPER   | PCB TRACE SHORT       | EV KIT OPERATION               |
-|--------|----------|-----------------------|--------------------------------|
-| Port 1 | JU35     | Open                  | Isolate PHY and PoE            |
-| Port 1 | JU35     | Install short         | PHY and PoE share the same GND |
-| Port 2 | JU36     | Open                  | Isolate PHY and PoE            |
-| Port 2 | JU36     | Install short         | PHY and PoE share the same GND |
-| Port 3 | JU37     | Shorting trace intact | Isolate PHY and PoE            |
-| Port 3 | JU37     | Cut open              | PHY and PoE share the same GND |
-| Port 4 | JU38     | Open                  | Isolate PHY and PoE            |
-| Port 4 | JU38     | Install short         | PHY and PoE share the same GND |
+| PORT | JUMPER | PCB TRACE SHORT | EV KIT OPERATION |
+| - | - | - | - |
+| Port 1 | JU35 | Open | Isolate PHY and PoE |
+| Port 1 | JU35 | Install short | PHY and PoE share the same GND |
+| Port 2 | JU36 | Open | Isolate PHY and PoE |
+| Port 2 | JU36 | Install short | PHY and PoE share the same GND |
+| Port 3 | JU37 | Shorting trace intact | Isolate PHY and PoE |
+| Port 3 | JU37 | Cut open | PHY and PoE share the same GND |
+| Port 4 | JU38 | Open | Isolate PHY and PoE |
+| Port 4 | JU38 | Install short | PHY and PoE share the same GND |
 
 ## MAX5980 Evaluation Kit Evaluates: MAX5980
 
@@ -582,8 +582,8 @@ Figure 11. MAX5980 EV Kit Component Placement Guide-Solder Side
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5980EVKIT# | EV KIT |
 
 # Denotes RoHS compliant.
@@ -594,9 +594,9 @@ Figure 11. MAX5980 EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/12 | Initial release | - |
 
 <!-- image -->
 

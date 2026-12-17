@@ -14,34 +14,34 @@ The kit includes a 5MHz oscillator, shift register, and LED display;the onlyexte
 
 ## Ordering Information
 
-| PART            | TEMP. RANGE   | BOARD TYPE   |
-|-----------------|---------------|--------------|
-| MAX121EVKIT-DIP | 0℃ to +70℃    | Through-Hole |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX121EVKIT-DIP | 0℃ to +70℃ | Through-Hole |
 
 ## Component List
 
-| DESIGNATION              |   QTY | DESCRIPTION                                   |
-|--------------------------|-------|-----------------------------------------------|
-| C1                       |     1 | 0.01μF 50V ceramic capacitor (optional)       |
-| C2, C4, C8               |     3 | 10μF 16V radial electrolytic capacitors       |
-| C3, C5, C6, C9, C10, C11 |     6 | 0.1uF 50V ceramic capacitors                  |
-| C7                       |     1 | 22uF50V low-ESRradial electrolytic capacitor* |
-| D1-D14                   |    14 | Red LEDs                                      |
-| IC1                      |     1 | MAX121CPE                                     |
-| IC2, IC3                 |     2 | 74HC595shift registers                        |
-| IC4                      |     1 | 5.0MHz crystal oscillator                     |
-| R1                       |     1 | 0Ω 5% resistor                                |
-| R2-R15                   |    14 | 620Ω 5%resistors                              |
-| J1-J3                    |     3 | BNC connectors                                |
-| JU1-JU6                  |     6 | 3-pin jumper headers                          |
-| JU7                      |     1 | 2-pin jumper header                           |
-| None                     |     7 | Shunts                                        |
-| None                     |     1 | 3-pin power connector                         |
-| None                     |     1 | 26-pin ribbon cable connector                 |
-| None                     |     1 | 5.00"x 5.00"PC board                          |
-| None                     |     4 | Rubberfeet                                    |
-| None                     |     1 | MAX121data sheet                              |
-| None                     |     1 | MAX121EVkit manual                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.01μF 50V ceramic capacitor (optional) |
+| C2, C4, C8 | 3 | 10μF 16V radial electrolytic capacitors |
+| C3, C5, C6, C9, C10, C11 | 6 | 0.1uF 50V ceramic capacitors |
+| C7 | 1 | 22uF50V low-ESRradial electrolytic capacitor* |
+| D1-D14 | 14 | Red LEDs |
+| IC1 | 1 | MAX121CPE |
+| IC2, IC3 | 2 | 74HC595shift registers |
+| IC4 | 1 | 5.0MHz crystal oscillator |
+| R1 | 1 | 0Ω 5% resistor |
+| R2-R15 | 14 | 620Ω 5%resistors |
+| J1-J3 | 3 | BNC connectors |
+| JU1-JU6 | 6 | 3-pin jumper headers |
+| JU7 | 1 | 2-pin jumper header |
+| None | 7 | Shunts |
+| None | 1 | 3-pin power connector |
+| None | 1 | 26-pin ribbon cable connector |
+| None | 1 | 5.00"x 5.00"PC board |
+| None | 4 | Rubberfeet |
+| None | 1 | MAX121data sheet |
+| None | 1 | MAX121EVkit manual |
 
 ## MANUFACTURER
 
@@ -82,34 +82,34 @@ Seven jumpers on the evaluation board configure the kit for various modes of ope
 
 Table 1. Jumper Functions
 
-| JUMPER   | CONNECTION   | FUNCTION                                                         |
-|----------|--------------|------------------------------------------------------------------|
-| JU1      | 1&2 2&3      | SCLK output noninverted SCLK output inverted                     |
-| JU2      | 1&2 2&3      | SFRM output noninverted SFRM output inverted                     |
-| JU3*     | uedo         | MODE pin open(single conversion, BUSY output)                    |
-| JU3*     | 1& 2         | MODE pin connected to VDD (Single conversion, INT output)        |
-| JU3*     | 2&3          | MODE pin connected to GND(continuous conver- sions, BUSY output) |
-| JU4      | 1&2          | External clock source connected to CKLIN                         |
-| JU4      | 2&3          | On-board crystal oscillator connected to CLKIN                   |
-| JU5      | 1&2          | External CS signal                                               |
-| JU5      | 2&3          | CS connected to GND                                              |
-| 9nr      | 1&2          | External CONVST signal                                           |
-| 9nr      | 2&3          | CONVST connected to GND                                          |
-| JU7      | Open         | LED display disabled                                             |
-| JU7      | Shorted      | LED display enabled                                              |
+| JUMPER | CONNECTION | FUNCTION |
+| - | - | - |
+| JU1 | 1&2 2&3 | SCLK output noninverted SCLK output inverted |
+| JU2 | 1&2 2&3 | SFRM output noninverted SFRM output inverted |
+| JU3* | uedo | MODE pin open(single conversion, BUSY output) |
+| JU3* | 1& 2 | MODE pin connected to VDD (Single conversion, INT output) |
+| JU3* | 2&3 | MODE pin connected to GND(continuous conver- sions, BUSY output) |
+| JU4 | 1&2 | External clock source connected to CKLIN |
+| JU4 | 2&3 | On-board crystal oscillator connected to CLKIN |
+| JU5 | 1&2 | External CS signal |
+| JU5 | 2&3 | CS connected to GND |
+| 9nr | 1&2 | External CONVST signal |
+| 9nr | 2&3 | CONVST connected to GND |
+| JU7 | Open | LED display disabled |
+| JU7 | Shorted | LED display enabled |
 
 *NOTE: The MODE pin must be set before power is applied to the device. To change the mode, turn power off, move the shunt,andrestore power.
 
 Table 2. Jumper Configuration for ContinuousConversion Mode
 
-| JUMPER   | CONNNECTION   | FUNCTION                        |
-|----------|---------------|---------------------------------|
-| JU1      | 2&3           | SCLK output inverted            |
-| snr      | 2&3           | MODE pin connected to GND       |
-| JU4      | 2&3           | oscillator Use on-board crystal |
-| JU5      | 2&3           | CS connected to GND             |
-| JU6      | 2&3           | CONVST connected to GND         |
-| JU7      | Shorted       | LED display enabled             |
+| JUMPER | CONNNECTION | FUNCTION |
+| - | - | - |
+| JU1 | 2&3 | SCLK output inverted |
+| snr | 2&3 | MODE pin connected to GND |
+| JU4 | 2&3 | oscillator Use on-board crystal |
+| JU5 | 2&3 | CS connected to GND |
+| JU6 | 2&3 | CONVST connected to GND |
+| JU7 | Shorted | LED display enabled |
 
 NOTE: TheSFRM signal isnotused,so thepositionofJU2 has no effect.
 

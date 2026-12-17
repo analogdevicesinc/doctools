@@ -99,11 +99,11 @@ The  MAX17501GTEVKITE#  PCB  layout  provides  an optional  electrolytic  capaci
 
 Table 1. Converter EN/UVLO Jumper (JU1) Settings
 
-| JUMPER   | SHUNT POSITION   | EN/UVLO PIN                                                | MAX17501 OUTPUT                                                       |
-|----------|------------------|------------------------------------------------------------|-----------------------------------------------------------------------|
-| JU1      | 1-2*             | Connected to VIN                                           | Enabled                                                               |
-| JU1      | Not installed    | Connected to the center node of resistor-divider R1 and R2 | Programmed to startup at desired input voltage level set by R1 and R2 |
-| JU1      | 2-3              | Connected to GND                                           | Disabled                                                              |
+| JUMPER | SHUNT POSITION | EN/UVLO PIN | MAX17501 OUTPUT |
+| - | - | - | - |
+| JU1 | 1-2* | Connected to VIN | Enabled |
+| JU1 | Not installed | Connected to the center node of resistor-divider R1 and R2 | Programmed to startup at desired input voltage level set by R1 and R2 |
+| JU1 | 2-3 | Connected to GND | Disabled |
 
 * Default position.
 
@@ -161,15 +161,15 @@ TDFN Package
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE               |
-|-----------------|-----------------------|
-| Coilcraft, Inc. | www.coilcraft.com     |
-| Murata Americas | www.murata.com        |
-| Panasonic Corp. | www.panasonic.com     |
-| TDK Corp.       | www.component.tdk.com |
-| SullinsCorp     | www.sullinscorp.com   |
-| AVX             | www.avx.com           |
-| Taiyo Yuden     | www.ty-top.com        |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft, Inc. | www.coilcraft.com |
+| Murata Americas | www.murata.com |
+| Panasonic Corp. | www.panasonic.com |
+| TDK Corp. | www.component.tdk.com |
+| SullinsCorp | www.sullinscorp.com |
+| AVX | www.avx.com |
+| Taiyo Yuden | www.ty-top.com |
 
 Note:
 
@@ -177,8 +177,8 @@ Indicate that you are using the MAX17501 when contacting these component supplie
 
 ## Ordering Information
 
-| PART              | TYPE   |
-|-------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17501GTEVKITE# | EV Kit |
 
 #Denotes RoHS compliance.
@@ -191,41 +191,41 @@ TDFN Package
 
 ## MAX17501GTEVKITE# Bill of Materials
 
-| S.No                 | DESIGNATOR           | DESCRIPTION                                                                              | QUANTITY             | MANUFACTURER PART NUMBER       |
-|----------------------|----------------------|------------------------------------------------------------------------------------------|----------------------|--------------------------------|
-| 1                    | CIN1, CIN7           | 0.1µF, 10%, 100V, X7R, Ceramic capacitor (0603)                                          | 2                    | TAIYO YUDEN HMK107B7104KA-T    |
-| 2                    | CIN2                 | 2.2µF, 10%, 100V, X7R, Ceramic capacitor (1210)                                          | 1                    | MURATA GRM32ER72A225KA35       |
-| 3                    | CIN4                 | ALUMINUM-ELECTROLYTIC; 33UF; 80V; TOL=20%; MODEL=FK SERIES                               | 1                    | PANASONIC EEE-FK1K330P         |
-| 4                    | CIN5                 | 0.47µF, 10%, 100V, X7R, Ceramic capacitor (0805)                                         | 1                    | MURATA GRM21BR72A474KA73       |
-| 5                    | CIN6                 | 220pF, 5%, 100V, COG, Ceramic capacitor (0603)                                           | 1                    | TDK C1608C0G2A221J080AA        |
-| 6                    | C8                   | 1µF, 10%, 25V, X7R, Ceramic capacitor (0603)                                             | 1                    | TDK C1608X7R1E105K080AE        |
-| 7                    | C10                  | 3300pF, 2%, 50V, COG, Ceramic capacitor (0402)                                           | 1                    | MURATA GRM1555C1H332GE01       |
-| 8                    | C11                  | 1500pF, 2%, 50V, COG, Ceramic capacitor (0402)                                           | 1                    | MURATA GRM1555C1H152JA01       |
-| 9                    | C12                  | 27pF, 5%, 50V, X7R, Ceramic capacitor (0402)                                             | 1                    | TAIYO YUDEN TMK042CG270JC-W    |
-| 10                   | CO1                  | 10µF, 10%, 10V, X7R, Ceramic capacitor (1210)                                            | 1                    | TAIYO YUDEN LMK325B7106KN-T    |
-| 11                   | CO6, CO7             | 0.1µF, 10%, 16V, X7R, Ceramic capacitor (0402)                                           | 2                    | TAIYO YUDEN EMK105B7104KV-F    |
-| 12                   | CO9                  | 2.2µF, 10%, 10V, X7R, Ceramic capacitor (0603)                                           | 1                    | MURATA GRM188R71A225KE15       |
-| 13                   | L1                   | RES+, 0 ΩOHM , 1W, (0805)                                                                | 1                    | VISHAY CRCW08050000Z0EAHP      |
-| 14                   | L3                   | INDUCTOR, 47µH, 1.2A (6mm x 6mm)                                                         | 1                    | COILCRAFT LPS6235-473ML        |
-| 15                   | R1                   | RES+, 3.32M Ω , 1% (0402)                                                                | 1                    | VISHAY DALE CRCW04023M32FK     |
-| 16                   | R2                   | RES+, 787K Ω, 1% (0402)                                                                  | 1                    | VISHAY DALE CRCW0402787KFK     |
-| 17                   | R3                   | RES+, 17.4K Ω, 1% (0402)                                                                 | 1                    | PANASONIC ERA-2AEB1742X        |
-| 18                   | R4                   | RES+, 68.1K Ω , 1% (0402)                                                                | 1                    | VISHAY DALE CRCW040268K1FK     |
-| 19                   | R5                   | RES+, 10K Ω , 1% (0402)                                                                  | 1                    | VISHAY DALE CRCW040210K0FK     |
-| 20                   | R6                   | RES+, 15K Ω , 1% (0402)                                                                  | 1                    | VISHAY DALE CRCW040215K0FK     |
-| 21                   | U1                   | ULTRA-SMALL; HIGH-EFFICIENCY; SYNCHRONOUS STEP-DOWN DC-DC CONVERTER; ( TDFN10-EP3mmx2mm) | 1                    | MAX17501GATB+                  |
-| 22                   | JU1                  | 3-pin header (36-pin header 0.1' centers )                                               | 1                    | Sullins: PEC03SAAN             |
-| 23                   | -                    | Shunts                                                                                   | 1                    | SULLINS STC02SYAN              |
-| 24                   | MH1-MH4              | MACHINE SCREW; SLOTTED                                                                   | 4                    | EAGLE PLASTIC DEVICES P440.375 |
-| 25                   | MH1-MH4              | HEX STANDOFF #4-40 NYLON 3/8"                                                            | 4                    | KEYSTONE ELECTRONICS 1902B     |
-| 26                   | C1                   | OPTIONAL: 4.7μF, 10%, 80V, X7R, Ceramic capacitor (1210)                                 | 1                    | MURATA GRM32ER71K475KE14       |
-| 27                   | L1                   | OPTIONAL: INDUCTOR, 10µH, 0.75A (2.95mm x 2.95mm)                                        | 1                    | COILCRAFT LPS3015-103MR        |
-| 28                   | CIN3, CO2            | OPEN: Capacitor (1210)                                                                   | 0                    |                                |
-| 29                   | CO3, CO4, CO5        | OPEN: Capacitor (0805)                                                                   | 0                    |                                |
-| 30                   | CO8                  | OPEN: Capacitor (0603)                                                                   | 0                    |                                |
-| DEFAULT JUMPER TABLE | DEFAULT JUMPER TABLE | DEFAULT JUMPER TABLE                                                                     | DEFAULT JUMPER TABLE | DEFAULT JUMPER TABLE           |
-| JUMPER               | JUMPER               | JUMPER                                                                                   | SHUNT POSITION       | SHUNT POSITION                 |
-| JU1                  | JU1                  | JU1                                                                                      |                      |                                |
+| S.No | DESIGNATOR | DESCRIPTION | QUANTITY | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | CIN1, CIN7 | 0.1µF, 10%, 100V, X7R, Ceramic capacitor (0603) | 2 | TAIYO YUDEN HMK107B7104KA-T |
+| 2 | CIN2 | 2.2µF, 10%, 100V, X7R, Ceramic capacitor (1210) | 1 | MURATA GRM32ER72A225KA35 |
+| 3 | CIN4 | ALUMINUM-ELECTROLYTIC; 33UF; 80V; TOL=20%; MODEL=FK SERIES | 1 | PANASONIC EEE-FK1K330P |
+| 4 | CIN5 | 0.47µF, 10%, 100V, X7R, Ceramic capacitor (0805) | 1 | MURATA GRM21BR72A474KA73 |
+| 5 | CIN6 | 220pF, 5%, 100V, COG, Ceramic capacitor (0603) | 1 | TDK C1608C0G2A221J080AA |
+| 6 | C8 | 1µF, 10%, 25V, X7R, Ceramic capacitor (0603) | 1 | TDK C1608X7R1E105K080AE |
+| 7 | C10 | 3300pF, 2%, 50V, COG, Ceramic capacitor (0402) | 1 | MURATA GRM1555C1H332GE01 |
+| 8 | C11 | 1500pF, 2%, 50V, COG, Ceramic capacitor (0402) | 1 | MURATA GRM1555C1H152JA01 |
+| 9 | C12 | 27pF, 5%, 50V, X7R, Ceramic capacitor (0402) | 1 | TAIYO YUDEN TMK042CG270JC-W |
+| 10 | CO1 | 10µF, 10%, 10V, X7R, Ceramic capacitor (1210) | 1 | TAIYO YUDEN LMK325B7106KN-T |
+| 11 | CO6, CO7 | 0.1µF, 10%, 16V, X7R, Ceramic capacitor (0402) | 2 | TAIYO YUDEN EMK105B7104KV-F |
+| 12 | CO9 | 2.2µF, 10%, 10V, X7R, Ceramic capacitor (0603) | 1 | MURATA GRM188R71A225KE15 |
+| 13 | L1 | RES+, 0 ΩOHM , 1W, (0805) | 1 | VISHAY CRCW08050000Z0EAHP |
+| 14 | L3 | INDUCTOR, 47µH, 1.2A (6mm x 6mm) | 1 | COILCRAFT LPS6235-473ML |
+| 15 | R1 | RES+, 3.32M Ω , 1% (0402) | 1 | VISHAY DALE CRCW04023M32FK |
+| 16 | R2 | RES+, 787K Ω, 1% (0402) | 1 | VISHAY DALE CRCW0402787KFK |
+| 17 | R3 | RES+, 17.4K Ω, 1% (0402) | 1 | PANASONIC ERA-2AEB1742X |
+| 18 | R4 | RES+, 68.1K Ω , 1% (0402) | 1 | VISHAY DALE CRCW040268K1FK |
+| 19 | R5 | RES+, 10K Ω , 1% (0402) | 1 | VISHAY DALE CRCW040210K0FK |
+| 20 | R6 | RES+, 15K Ω , 1% (0402) | 1 | VISHAY DALE CRCW040215K0FK |
+| 21 | U1 | ULTRA-SMALL; HIGH-EFFICIENCY; SYNCHRONOUS STEP-DOWN DC-DC CONVERTER; ( TDFN10-EP3mmx2mm) | 1 | MAX17501GATB+ |
+| 22 | JU1 | 3-pin header (36-pin header 0.1' centers ) | 1 | Sullins: PEC03SAAN |
+| 23 | - | Shunts | 1 | SULLINS STC02SYAN |
+| 24 | MH1-MH4 | MACHINE SCREW; SLOTTED | 4 | EAGLE PLASTIC DEVICES P440.375 |
+| 25 | MH1-MH4 | HEX STANDOFF #4-40 NYLON 3/8" | 4 | KEYSTONE ELECTRONICS 1902B |
+| 26 | C1 | OPTIONAL: 4.7μF, 10%, 80V, X7R, Ceramic capacitor (1210) | 1 | MURATA GRM32ER71K475KE14 |
+| 27 | L1 | OPTIONAL: INDUCTOR, 10µH, 0.75A (2.95mm x 2.95mm) | 1 | COILCRAFT LPS3015-103MR |
+| 28 | CIN3, CO2 | OPEN: Capacitor (1210) | 0 |  |
+| 29 | CO3, CO4, CO5 | OPEN: Capacitor (0805) | 0 |  |
+| 30 | CO8 | OPEN: Capacitor (0603) | 0 |  |
+| DEFAULT JUMPER TABLE | DEFAULT JUMPER TABLE | DEFAULT JUMPER TABLE | DEFAULT JUMPER TABLE | DEFAULT JUMPER TABLE |
+| JUMPER | JUMPER | JUMPER | SHUNT POSITION | SHUNT POSITION |
+| JU1 | JU1 | JU1 |  |  |
 
 Evaluates: MAX17501 in
 
@@ -283,10 +283,10 @@ TDFN Package
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------|-----------------|
-|                 0 | 4/19            | Initial release            | -               |
-|                 1 | 9/19            | Updated title on all pages | 1-10            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/19 | Initial release | - |
+| 1 | 9/19 | Updated title on all pages | 1-10 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

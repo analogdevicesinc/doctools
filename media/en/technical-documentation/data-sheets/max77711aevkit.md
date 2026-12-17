@@ -67,23 +67,23 @@ Evaluates: MAX77511/MAX77711
 
 Table 1. Default Shunt Positions and Jumper Descriptions
 
-| REFERENCE DESIGNATOR   | DEFAULT POSITION   | FUNCTION                                                                                                                                                                                                                                                                                  |
-|------------------------|--------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J101                   | 2-3                | 1-2: Connects VLOGIC to the 3.3V EV kit logic rail 2-3: Connects VLOGIC to the 1.8V EV kit logic rail (V LOGIC connects to V IO through a 0Ω resistor)                                                                                                                                    |
-| J200                   | 1-2                | Use pin 2 to access the gate of the Q200 transient load MOSFET (LOADA).                                                                                                                                                                                                                   |
-| J210                   | 1-2                | Use pin 2 to access the gate of the Q2 transient load MOSFET (LOADB).                                                                                                                                                                                                                     |
-| J5                     | 1-2                | Use pin 2 to access the gate of the Q1 transient load MOSFET (LOADF).                                                                                                                                                                                                                     |
-| J100                   | Open               | Evaluation header. Do not connect shunts to J100.                                                                                                                                                                                                                                         |
-| J7 (critical)          | 1-2                | 1-2: Connects PHCFG0 to V DD (logic-high). 2-3: Connects PHCFG0 to GND (logic-low). OPEN: PHCFG0 = OPEN (high-Z). Sets phase/channel configuration and I 2 C device address along with PHCFG1. Phase- connecting 0Ω resistors must populate to match selected configuration. See Table 2. |
-| J11 (critical)         | 1-2                | 1-2: Connects PHCFG1 to V DD (logic-high). 2-3: Connects PHCFG1 to GND (logic-low). OPEN: PHCFG1 = OPEN (high-Z). Sets phase/channel configuration and I 2 C device address along with PHCFG0. Phase- connecting 0Ω resistors must populate to match selected configuration. See Table 2. |
-| J8                     | 2-3                | 1-2: Connects GPIO1 to V IO 2-3: Connects GPIO1 to GND                                                                                                                                                                                                                                    |
-| J12                    | 2-3                | 1-2: Connects GPIO2 to V IO 2-3: Connects GPIO2 to GND                                                                                                                                                                                                                                    |
-| J9                     | 2-3                | 1-2: Connects GPIO3 to V IO 2-3: Connects GPIO3 to GND                                                                                                                                                                                                                                    |
-| J13                    | 2-3                | 1-2: Connects GPIO4 to V IO 2-3: Connects GPIO4 to GND                                                                                                                                                                                                                                    |
-| J10                    | 2-3                | 1-2: Connects GPIO5 to V IO 2-3: Connects GPIO5 to GND                                                                                                                                                                                                                                    |
-| J14                    | 2-3                | 1-2: Connects GPIO6 to V IO 2-3: Connects GPIO6 to GND                                                                                                                                                                                                                                    |
-| J6                     | 2-3                | 1-2: Connects ENSEQ to SYS 2-3: Connects ENSEQ to GND                                                                                                                                                                                                                                     |
-| J1 (critical)          | 1-2                | 1-2: Pulls nRSTIO up to V DD through R29. 2-3: Pulls nRSTIO up to V LOGIC through R29. Do not leave open. R29 is a 100kΩ pullup. V LOGIC connects to V IO through a 0Ω resistor.                                                                                                          |
+| REFERENCE DESIGNATOR | DEFAULT POSITION | FUNCTION |
+| - | - | - |
+| J101 | 2-3 | 1-2: Connects VLOGIC to the 3.3V EV kit logic rail 2-3: Connects VLOGIC to the 1.8V EV kit logic rail (V LOGIC connects to V IO through a 0Ω resistor) |
+| J200 | 1-2 | Use pin 2 to access the gate of the Q200 transient load MOSFET (LOADA). |
+| J210 | 1-2 | Use pin 2 to access the gate of the Q2 transient load MOSFET (LOADB). |
+| J5 | 1-2 | Use pin 2 to access the gate of the Q1 transient load MOSFET (LOADF). |
+| J100 | Open | Evaluation header. Do not connect shunts to J100. |
+| J7 (critical) | 1-2 | 1-2: Connects PHCFG0 to V DD (logic-high). 2-3: Connects PHCFG0 to GND (logic-low). OPEN: PHCFG0 = OPEN (high-Z). Sets phase/channel configuration and I 2 C device address along with PHCFG1. Phase- connecting 0Ω resistors must populate to match selected configuration. See Table 2. |
+| J11 (critical) | 1-2 | 1-2: Connects PHCFG1 to V DD (logic-high). 2-3: Connects PHCFG1 to GND (logic-low). OPEN: PHCFG1 = OPEN (high-Z). Sets phase/channel configuration and I 2 C device address along with PHCFG0. Phase- connecting 0Ω resistors must populate to match selected configuration. See Table 2. |
+| J8 | 2-3 | 1-2: Connects GPIO1 to V IO 2-3: Connects GPIO1 to GND |
+| J12 | 2-3 | 1-2: Connects GPIO2 to V IO 2-3: Connects GPIO2 to GND |
+| J9 | 2-3 | 1-2: Connects GPIO3 to V IO 2-3: Connects GPIO3 to GND |
+| J13 | 2-3 | 1-2: Connects GPIO4 to V IO 2-3: Connects GPIO4 to GND |
+| J10 | 2-3 | 1-2: Connects GPIO5 to V IO 2-3: Connects GPIO5 to GND |
+| J14 | 2-3 | 1-2: Connects GPIO6 to V IO 2-3: Connects GPIO6 to GND |
+| J6 | 2-3 | 1-2: Connects ENSEQ to SYS 2-3: Connects ENSEQ to GND |
+| J1 (critical) | 1-2 | 1-2: Pulls nRSTIO up to V DD through R29. 2-3: Pulls nRSTIO up to V LOGIC through R29. Do not leave open. R29 is a 100kΩ pullup. V LOGIC connects to V IO through a 0Ω resistor. |
 
 │
 
@@ -149,17 +149,17 @@ This concludes the Quick Start procedure. Users are now encouraged to explore th
 
 ## Table 2. EV Kit Buck Phase Configuration
 
-| PHCFG1 (J7)   | PHCFG0 (J11)   | PHASE (Ф) CONFIGURATION       | R38   | R39   | R40   | R49   | R41 1               | R42 1               | R43 2                    | R44 2                    |
-|---------------|----------------|-------------------------------|-------|-------|-------|-------|---------------------|---------------------|--------------------------|--------------------------|
-| 0             | 0              | 4Ф (1 output)                 | 0Ω    | 0Ω    | 0Ω    | 0Ω    | 0Ω                  | 0Ω                  | 0Ω                       | 0Ω                       |
-| 0             | 1              | 3Ф + 1Ф (2 outputs)           | 0Ω    | OPEN  | OPEN  | 0Ω    | 0Ω                  | 0Ω                  | 0Ω in either, not both 2 | 0Ω in either, not both 2 |
-| 0             | OPEN           | 2Ф + 2Ф (2 outputs)           | 0Ω    | OPEN  | 0Ω    | OPEN  | 0Ω                  | 0Ω                  | 0Ω                       | 0Ω                       |
-| 1             | 0              | 2Ф + 1Ф + 1Ф                  | 0Ω    | OPEN  | OPEN  | OPEN  | 0Ω                  | 0Ω                  | 0Ω in either, not        | 0Ω in either, not        |
-| 1             | 1              | (3 outputs)                   | 0Ω    | OPEN  | OPEN  | OPEN  | 0Ω                  | 0Ω                  | both 2                   | both 2                   |
-| 1             | OPEN           | 1Ф + 1Ф + 1Ф + 1Ф (4 outputs) | OPEN  | OPEN  | OPEN  | OPEN  | 0Ω in either, not 1 | 0Ω in either, not 1 | 0Ω in either, not        | 0Ω in either, not        |
-| OPEN          | 0              | 1Ф + 1Ф + 1Ф + 1Ф (4 outputs) | OPEN  | OPEN  | OPEN  | OPEN  |                     |                     |                          |                          |
-| OPEN          | 1              | 1Ф + 1Ф + 1Ф + 1Ф (4 outputs) | OPEN  | OPEN  | OPEN  | OPEN  | both both 2         | both both 2         | both both 2              | both both 2              |
-| OPEN          | OPEN           | 1Ф + 1Ф + 1Ф + 1Ф (4 outputs) | OPEN  | OPEN  | OPEN  | OPEN  |                     |                     |                          |                          |
+| PHCFG1 (J7) | PHCFG0 (J11) | PHASE (Ф) CONFIGURATION | R38 | R39 | R40 | R49 | R41 1 | R42 1 | R43 2 | R44 2 |
+| - | - | - | - | - | - | - | - | - | - | - |
+| 0 | 0 | 4Ф (1 output) | 0Ω | 0Ω | 0Ω | 0Ω | 0Ω | 0Ω | 0Ω | 0Ω |
+| 0 | 1 | 3Ф + 1Ф (2 outputs) | 0Ω | OPEN | OPEN | 0Ω | 0Ω | 0Ω | 0Ω in either, not both 2 | 0Ω in either, not both 2 |
+| 0 | OPEN | 2Ф + 2Ф (2 outputs) | 0Ω | OPEN | 0Ω | OPEN | 0Ω | 0Ω | 0Ω | 0Ω |
+| 1 | 0 | 2Ф + 1Ф + 1Ф | 0Ω | OPEN | OPEN | OPEN | 0Ω | 0Ω | 0Ω in either, not | 0Ω in either, not |
+| 1 | 1 | (3 outputs) | 0Ω | OPEN | OPEN | OPEN | 0Ω | 0Ω | both 2 | both 2 |
+| 1 | OPEN | 1Ф + 1Ф + 1Ф + 1Ф (4 outputs) | OPEN | OPEN | OPEN | OPEN | 0Ω in either, not 1 | 0Ω in either, not 1 | 0Ω in either, not | 0Ω in either, not |
+| OPEN | 0 | 1Ф + 1Ф + 1Ф + 1Ф (4 outputs) | OPEN | OPEN | OPEN | OPEN |  |  |  |  |
+| OPEN | 1 | 1Ф + 1Ф + 1Ф + 1Ф (4 outputs) | OPEN | OPEN | OPEN | OPEN | both both 2 | both both 2 | both both 2 | both both 2 |
+| OPEN | OPEN | 1Ф + 1Ф + 1Ф + 1Ф (4 outputs) | OPEN | OPEN | OPEN | OPEN |  |  |  |  |
 
 Note 1: Populating both R41 and R42 connects OUT1 to OUT2. Do not install both when buck 1 is single-phase.
 
@@ -211,20 +211,20 @@ The EV kit uses additional 0Ω resistors to modify the feed -back routing betwe
 
 Table 3. Buck Output Naming Convention and Feedback
 
-| PHASE (Ф) CONFIGURATION   | NAMING CONVENTION AND PHASES USED     | FEEDBACK INPUTS   |
-|---------------------------|---------------------------------------|-------------------|
-| 4Ф                        | Buck 1 (4Ф) uses ALL (L1, L2, L3, L4) | SNS1±             |
-| 3Ф + 1Ф                   | Buck 1 (3Ф) uses L1, L2, L3           | SNS1±             |
-| 3Ф + 1Ф                   | Buck 4 (1Ф) uses L4                   | SNS4±             |
-| 2Ф + 2Ф                   | Buck 1 (2Ф) uses L1, L2               | SNS1±             |
-| 2Ф + 2Ф                   | Buck 3 (2Ф) uses L3, L4               | SNS3±             |
-| 2Ф + 1Ф + 1Ф              | Buck 1 (2Ф) uses L1, L2               | SNS1±             |
-| 2Ф + 1Ф + 1Ф              | Buck 3 (1Ф) uses L3                   | SNS3±             |
-| 2Ф + 1Ф + 1Ф              | Buck 4 (1Ф) uses L4                   | SNS4±             |
-| 1Ф + 1Ф + 1Ф + 1Ф         | Buck 1 (1Ф) uses L1                   | SNS1±             |
-| 1Ф + 1Ф + 1Ф + 1Ф         | Buck 2 (1Ф) uses L2                   | SNS2±             |
-| 1Ф + 1Ф + 1Ф + 1Ф         | Buck 3 (1Ф) uses L3                   | SNS3±             |
-| 1Ф + 1Ф + 1Ф + 1Ф         | Buck 4 (1Ф) uses L4                   | SNS4±             |
+| PHASE (Ф) CONFIGURATION | NAMING CONVENTION AND PHASES USED | FEEDBACK INPUTS |
+| - | - | - |
+| 4Ф | Buck 1 (4Ф) uses ALL (L1, L2, L3, L4) | SNS1± |
+| 3Ф + 1Ф | Buck 1 (3Ф) uses L1, L2, L3 | SNS1± |
+| 3Ф + 1Ф | Buck 4 (1Ф) uses L4 | SNS4± |
+| 2Ф + 2Ф | Buck 1 (2Ф) uses L1, L2 | SNS1± |
+| 2Ф + 2Ф | Buck 3 (2Ф) uses L3, L4 | SNS3± |
+| 2Ф + 1Ф + 1Ф | Buck 1 (2Ф) uses L1, L2 | SNS1± |
+| 2Ф + 1Ф + 1Ф | Buck 3 (1Ф) uses L3 | SNS3± |
+| 2Ф + 1Ф + 1Ф | Buck 4 (1Ф) uses L4 | SNS4± |
+| 1Ф + 1Ф + 1Ф + 1Ф | Buck 1 (1Ф) uses L1 | SNS1± |
+| 1Ф + 1Ф + 1Ф + 1Ф | Buck 2 (1Ф) uses L2 | SNS2± |
+| 1Ф + 1Ф + 1Ф + 1Ф | Buck 3 (1Ф) uses L3 | SNS3± |
+| 1Ф + 1Ф + 1Ф + 1Ф | Buck 4 (1Ф) uses L4 | SNS4± |
 
 ## MAX77511/MAX77711 Evaluation Kit
 
@@ -246,20 +246,20 @@ The  on-board  transient  loads  can  be  used  to  generate fast  load  transie
 
 Figure 6. Transient Load Simplified Diagram
 
-| MULTIPHASE BUCK   | PHASE CONFIGURATION   | INSTALL FEEDBACK ROUTING RESISTORS   |
-|-------------------|-----------------------|--------------------------------------|
-| Buck 1            | 4Ф                    | R30, R45                             |
-| Buck 1            | 3Ф                    | R30, R45                             |
-| Buck 1            | 2Ф                    | R51, R50                             |
-| Buck 1            | 1Ф                    | R30, R45                             |
-| Buck 3            | 2Ф                    | R52, R53                             |
-| Buck 3            | 1Ф                    | R32, R47                             |
+| MULTIPHASE BUCK | PHASE CONFIGURATION | INSTALL FEEDBACK ROUTING RESISTORS |
+| - | - | - |
+| Buck 1 | 4Ф | R30, R45 |
+| Buck 1 | 3Ф | R30, R45 |
+| Buck 1 | 2Ф | R51, R50 |
+| Buck 1 | 1Ф | R30, R45 |
+| Buck 3 | 2Ф | R52, R53 |
+| Buck 3 | 1Ф | R32, R47 |
 
-| E-LOAD   | JUMPER X   | RESISTOR X            | SENSE   | TRANSFER FUNCTION*   |
-|----------|------------|-----------------------|---------|----------------------|
-| LOADA    | J200       | R41, R42              | VLSA    | 100mV/A              |
-| LOADB    | J5         | R43, R44              | VLSB    | 100mV/A              |
-| LOADF    | J210       | NONE, TEST POINT ONLY | VLSF    | 1V/A                 |
+| E-LOAD | JUMPER X | RESISTOR X | SENSE | TRANSFER FUNCTION* |
+| - | - | - | - | - |
+| LOADA | J200 | R41, R42 | VLSA | 100mV/A |
+| LOADB | J5 | R43, R44 | VLSB | 100mV/A |
+| LOADF | J210 | NONE, TEST POINT ONLY | VLSF | 1V/A |
 
 <!-- image -->
 
@@ -309,17 +309,17 @@ Figure 8. EV Kit GUI Window after 'Connecting'
 
 ## Table 5. I 2 C Address Selection
 
-| [PHCFG1, PHCFG0]   | PHASE (Ф) CONFIGURATION   | 7-BIT SLAVE ADDRESS   | 8-BIT WRITE ADDRESS   | 8-BIT READ ADDRESS   |
-|--------------------|---------------------------|-----------------------|-----------------------|----------------------|
-| [0, 0]             | 4Ф                        | 0x71 0b 111 0001      | 0xE2 0b 1110 0010     | 0xE3 0b 1110 0011    |
-| [0, 1]             | 3Ф + 1Ф                   | 0x72 0b 111 0010      | 0xE4 0b 1110 0100     | 0xE5 0b 1110 0101    |
-| [0, OPEN]          | 2Ф + 2Ф                   | 0x73 0b 111 0011      | 0xE6 0b 1110 0110     | 0xE7 0b 1110 0111    |
-| [1, 0]             | 2Ф + 1Ф + 1Ф              | 0x74 0b 111 0100      | 0xE8 0b 1110 1000     | 0xE9 0b 1110 1001    |
-| [1, 1]             | 2Ф + 1Ф + 1Ф              | 0x75 0b 111 0101      | 0xEA 0b 1110 1010     | 0xEB 0b 1110 1011    |
-| [1, OPEN]          | 1Ф + 1Ф + 1Ф+ 1Ф          | 0x76 0b 111 0110      | 0xEC 0b 1110 1100     | 0xED 0b 1110 1101    |
-| [OPEN, 0]          | 1Ф + 1Ф + 1Ф+ 1Ф          | 0x77 0b 111 0111      | 0xEE 0b 1110 1110     | 0xEF 0b 1110 1111    |
-| [OPEN, 1]          | 1Ф + 1Ф + 1Ф+ 1Ф          | 0x4E 0b 100 1110      | 0x9C 0b 1001 1100     | 0x9D 0b 1001 1101    |
-| [OPEN, OPEN]       | 1Ф + 1Ф + 1Ф+ 1Ф          | 0x4F 0b 100 1111      | 0x9E 0b 1001 1110     | 0x9F 0b 1001 1111    |
+| [PHCFG1, PHCFG0] | PHASE (Ф) CONFIGURATION | 7-BIT SLAVE ADDRESS | 8-BIT WRITE ADDRESS | 8-BIT READ ADDRESS |
+| - | - | - | - | - |
+| [0, 0] | 4Ф | 0x71 0b 111 0001 | 0xE2 0b 1110 0010 | 0xE3 0b 1110 0011 |
+| [0, 1] | 3Ф + 1Ф | 0x72 0b 111 0010 | 0xE4 0b 1110 0100 | 0xE5 0b 1110 0101 |
+| [0, OPEN] | 2Ф + 2Ф | 0x73 0b 111 0011 | 0xE6 0b 1110 0110 | 0xE7 0b 1110 0111 |
+| [1, 0] | 2Ф + 1Ф + 1Ф | 0x74 0b 111 0100 | 0xE8 0b 1110 1000 | 0xE9 0b 1110 1001 |
+| [1, 1] | 2Ф + 1Ф + 1Ф | 0x75 0b 111 0101 | 0xEA 0b 1110 1010 | 0xEB 0b 1110 1011 |
+| [1, OPEN] | 1Ф + 1Ф + 1Ф+ 1Ф | 0x76 0b 111 0110 | 0xEC 0b 1110 1100 | 0xED 0b 1110 1101 |
+| [OPEN, 0] | 1Ф + 1Ф + 1Ф+ 1Ф | 0x77 0b 111 0111 | 0xEE 0b 1110 1110 | 0xEF 0b 1110 1111 |
+| [OPEN, 1] | 1Ф + 1Ф + 1Ф+ 1Ф | 0x4E 0b 100 1110 | 0x9C 0b 1001 1100 | 0x9D 0b 1001 1101 |
+| [OPEN, OPEN] | 1Ф + 1Ф + 1Ф+ 1Ф | 0x4F 0b 100 1111 | 0x9E 0b 1001 1110 | 0x9F 0b 1001 1111 |
 
 │
 
@@ -410,13 +410,13 @@ Refer  to  the  device  data  sheet  for  full  descriptions  of the  GPIO  and 
 
 ## Table 6. MAX77711AEWB Default GPIO Function Map
 
-| GPIO1   | Buck 1 Enable Input with Pulldown, No Debounce, No Interrupt   |
-|---------|----------------------------------------------------------------|
-| GPIO2   | Buck 2 Enable Input with Pulldown, No Debounce, No Interrupt   |
-| GPIO3   | Buck 3 Enable Input with Pulldown, No Debounce, No Interrupt   |
-| GPIO4   | Buck 4 Enable Input with Pulldown, No Debounce, No Interrupt   |
-| GPIO5   | LDO Enable Input with Pulldown, No Debounce, No Interrupt      |
-| GPIO6   | Flexible Power Sequencer Open-Drain Digital Output (Slot 12)   |
+| GPIO1 | Buck 1 Enable Input with Pulldown, No Debounce, No Interrupt |
+| - | - |
+| GPIO2 | Buck 2 Enable Input with Pulldown, No Debounce, No Interrupt |
+| GPIO3 | Buck 3 Enable Input with Pulldown, No Debounce, No Interrupt |
+| GPIO4 | Buck 4 Enable Input with Pulldown, No Debounce, No Interrupt |
+| GPIO5 | LDO Enable Input with Pulldown, No Debounce, No Interrupt |
+| GPIO6 | Flexible Power Sequencer Open-Drain Digital Output (Slot 12) |
 
 Note:
 
@@ -424,54 +424,54 @@ GPIO function map can be reprogrammed through I 2 C (if GPIOLOCK = 0).
 
 ## Ordering Information
 
-| PART NUMBER     | U1 IC         | DEFAULT PHASE CONFIGURATION   |
-|-----------------|---------------|-------------------------------|
-| MAX77711AEVKIT# | MAX77711AEWB+ | 2Ф+1Ф+1Ф                      |
+| PART NUMBER | U1 IC | DEFAULT PHASE CONFIGURATION |
+| - | - | - |
+| MAX77711AEVKIT# | MAX77711AEWB+ | 2Ф+1Ф+1Ф |
 
 │
 
 ## MAX77511/MAX77711 EV Kit Bill of Materials
 
-| REF_DES                                             |   QTY* | MFG PART #                                     | MANUFACTURER   | VALUE   | DESCRIPTION                                                                                                                                     |
-|-----------------------------------------------------|--------|------------------------------------------------|----------------|---------|-------------------------------------------------------------------------------------------------------------------------------------------------|
-| U1                                                  |      1 | MAX777511/MAX77711 (see Ordering Information ) | MAXIM          | VARIES  | EVKIT PART-IC; 10V INPUT QUAD PHASE CONFIGURABLE 3A PHASE HIGH EFFICIENCY BUCK REGULATOR; PACKAGE OUTLINE 21-100211; PACKAGE CODE W643D3+1      |
-| L1, L2                                              |      2 | DFE252012F-R47M                                | MURATA         | 0.47UH  | INDUCTOR; SMT (1008); METAL; 0.47UH; 20%; 6.7A                                                                                                  |
-| L3, L4                                              |      2 | DFE252012F-1R5M                                | MURATA         | 1.5UH   | INDUCTOR; SMT (1008); SHIELDED; 1.5UH; 20%; 3.8A                                                                                                |
-| C10, C12, C34, C35, C37, C39, C40, C47              |      8 | GRM188R60J476ME15                              | MURATA         | 47UF    | CAPACITOR; SMT (0603); CERAMIC CHIP; 47UF; 6.3V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                                                       |
-| R26, R27, R38, R41-R43                              |      6 | CRCW25120000ZS                                 | VISHAY DALE    | 0       | RESISTOR; 2512; 0 OHM; 1%; JUMPER; 1.0W; METAL FILM                                                                                             |
-| R39, R40, R44, R49                                  |      0 | N/A                                            | N/A            | OPEN    | RES; SMT (2512); OPEN (USE ADDITIONAL CRCW25120000ZS TO EVALUATE MULTIPHASE CONFIGURATIONS)                                                     |
-| C13, C14, C206                                      |      3 | ANY                                            | ANY            | 1UF     | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 6.3V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R ; FORMFACTOR                           |
-| C15                                                 |      1 | ANY                                            | ANY            | 0.1UF   | CAPACITOR; SMT; 0402; CERAMIC; 0.1uF; 10V; 10%; X5R; -55degC to + 125degC; 0 +/-30PPM/degC; FORMFACTOR ;                                        |
-| C16, C27, C30, C31, C33, C36, C38, C41-C45, C59-C62 |     16 | ANY                                            | ANY            | 22UF    | CAPACITOR; SMT (0603); CERAMIC CHIP; 22UF; 10V; TOL=20%; MODEL=CL SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R; FORMFACTOR                           |
-| C18, C24                                            |      2 | ANY                                            | ANY            | 2.2UF   | CAPACITOR; SMT (0402); CERAMIC; 2.2UF; 6.3V; TOL=[10%]; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R                                         |
-| C19-C22                                             |      4 | ANY                                            | ANY            | 10UF    | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 16V; TOL=20%; MODEL=GRM SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R; FORMFACTOR                          |
-| C23                                                 |      1 | GRM155R61A106ME44                              | MURATA         | 10UF    | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R;                                                       |
-| C25                                                 |      1 | ANY                                            | ANY            | 1UF     | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 16V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R; FORMFACTOR                             |
-| C26, C28, C32, C46, C52-C55, C67                    |      9 | ANY                                            | ANY            | 0.1UF   | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R-                                             |
-| C29, C48, C49, C51                                  |      4 | ANY                                            | ANY            | 0.01UF  | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 16V; TOL=10%; MODEL=CHIP MONOLITHIC CERAMIC CAPACITOR; TG=-55 DEGC TO +85 DEGC; TC=X7R; FORMFACTOR |
-| C63, C64                                            |      2 | EMK325ABJ107MM                                 | TAIYO YUDEN    | 100UF   | CAPACITOR; SMT (1210); CERAMIC CHIP; 100UF; 16V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                                                       |
+| REF_DES | QTY* | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - |
+| U1 | 1 | MAX777511/MAX77711 (see Ordering Information ) | MAXIM | VARIES | EVKIT PART-IC; 10V INPUT QUAD PHASE CONFIGURABLE 3A PHASE HIGH EFFICIENCY BUCK REGULATOR; PACKAGE OUTLINE 21-100211; PACKAGE CODE W643D3+1 |
+| L1, L2 | 2 | DFE252012F-R47M | MURATA | 0.47UH | INDUCTOR; SMT (1008); METAL; 0.47UH; 20%; 6.7A |
+| L3, L4 | 2 | DFE252012F-1R5M | MURATA | 1.5UH | INDUCTOR; SMT (1008); SHIELDED; 1.5UH; 20%; 3.8A |
+| C10, C12, C34, C35, C37, C39, C40, C47 | 8 | GRM188R60J476ME15 | MURATA | 47UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 47UF; 6.3V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| R26, R27, R38, R41-R43 | 6 | CRCW25120000ZS | VISHAY DALE | 0 | RESISTOR; 2512; 0 OHM; 1%; JUMPER; 1.0W; METAL FILM |
+| R39, R40, R44, R49 | 0 | N/A | N/A | OPEN | RES; SMT (2512); OPEN (USE ADDITIONAL CRCW25120000ZS TO EVALUATE MULTIPHASE CONFIGURATIONS) |
+| C13, C14, C206 | 3 | ANY | ANY | 1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 6.3V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R ; FORMFACTOR |
+| C15 | 1 | ANY | ANY | 0.1UF | CAPACITOR; SMT; 0402; CERAMIC; 0.1uF; 10V; 10%; X5R; -55degC to + 125degC; 0 +/-30PPM/degC; FORMFACTOR ; |
+| C16, C27, C30, C31, C33, C36, C38, C41-C45, C59-C62 | 16 | ANY | ANY | 22UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 22UF; 10V; TOL=20%; MODEL=CL SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R; FORMFACTOR |
+| C18, C24 | 2 | ANY | ANY | 2.2UF | CAPACITOR; SMT (0402); CERAMIC; 2.2UF; 6.3V; TOL=[10%]; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| C19-C22 | 4 | ANY | ANY | 10UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 16V; TOL=20%; MODEL=GRM SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R; FORMFACTOR |
+| C23 | 1 | GRM155R61A106ME44 | MURATA | 10UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R; |
+| C25 | 1 | ANY | ANY | 1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 16V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R; FORMFACTOR |
+| C26, C28, C32, C46, C52-C55, C67 | 9 | ANY | ANY | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R- |
+| C29, C48, C49, C51 | 4 | ANY | ANY | 0.01UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 16V; TOL=10%; MODEL=CHIP MONOLITHIC CERAMIC CAPACITOR; TG=-55 DEGC TO +85 DEGC; TC=X7R; FORMFACTOR |
+| C63, C64 | 2 | EMK325ABJ107MM | TAIYO YUDEN | 100UF | CAPACITOR; SMT (1210); CERAMIC CHIP; 100UF; 16V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
 
 Evaluates: MAX77511/MAX77711
 
 ## MAX77511/MAX77711 EV Kit Bill of Materials (continued)
 
-| REF_DES                                                      |   QTY* | MFG PART #                                                                                | MANUFACTURER                                    | VALUE        | DESCRIPTION                                                                                                              |
-|--------------------------------------------------------------|--------|-------------------------------------------------------------------------------------------|-------------------------------------------------|--------------|--------------------------------------------------------------------------------------------------------------------------|
-| C65                                                          |      1 | GRM155R60J475ME87; GRM153R60J475ME15                                                      | MURATA; MURATA                                  | 4.7UF        | CAPACITOR; SMT (0402); CERAMIC CHIP; 4.7UF; 6.3V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                               |
-| C66                                                          |      1 | GRM155R60J106ME44; GRM155R60J106ME47; C1005X5R0J106M050BC; CL05A106MQ5NUN; C0402C106M9PAC | MURATA; MURATA; TDK; SAMSUNG ELECTRONICS; KEMET | 10UF         | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 6.3V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                                |
-| C108, C135, C150, C151, C155-C157, C159                      |      8 | ANY                                                                                       | ANY                                             | 0.1UF        | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; MODEL=CGA SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R; FORMFACTOR |
-| C110-C113, C115, C118, C120, C158                            |      8 | ANY                                                                                       | ANY                                             | 1UF          | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 6.3V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R;                        |
-| C114                                                         |      1 | ANY                                                                                       | ANY                                             | 0.47UF       | CAPACITOR; SMT; 0603; CERAMIC; 0.47uF; 10V; 10%; X5R; -55degC to + 125degC, ; FORMFACTOR                                 |
-| C152, C153                                                   |      2 | C0402C0G500-150JNP; GRM1555C1H150JA01; GCM1555C1H150JA16                                  | VENKEL LTD.; MURATA; MURATA                     | 15PF         | CAPACITOR; SMT (0402); CERAMIC CHIP; 15PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G                                 |
-| C154                                                         |      1 | ANY                                                                                       | ANY                                             | 4.7UF        | CAPACITOR; SMT (0402); CERAMIC CHIP; 4.7UF; 10V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R; FORMFACTOR    |
-| D100, D101                                                   |      2 | LTST-C190YKT                                                                              | LITE-ON ELECTRONICS INC.                        | LTST-C190YKT | DIODE; LED; STANDARD; YELLOW; SMT (0603); PIV=5.0V; IF=0.02A; -55 DEGC TO +85 DEGC                                       |
-| D102, D103                                                   |      2 | LTST-C190CKT                                                                              | LITE-ON ELECTRONICS INC.                        | LTST-C190CKT | DIODE; LED; STANDARD; RED; SMT (0603); PIV=5.0V; IF=0.04A; -55 DEGC TO +85 DEGC                                          |
-| FB100                                                        |      1 | BLM18PG221SN1                                                                             | MURATA                                          | 220          | INDUCTOR; SMT (0603); FERRITE-BEAD; 220; TOL=+/-25%; 1.4A; -55 DEGC TO +125 DEGC                                         |
-| GND5, GND6                                                   |      2 | 5011                                                                                      | KEYSTONE                                        | N/A          | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |
-| GND7, GND8                                                   |      2 | 9020 BUSS                                                                                 | WEICO WIRE                                      | MAXIMPAD     | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                                 |
-| IN12, IN34, INLDO, LDO, LOADA, LOADB, LOADF                  |      7 | 5010                                                                                      | KEYSTONE                                        | N/A          | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                    |
-| IN12S, IN34S, LDOS, OUT1S- OUT4S, VDD, VIO, VLSA, VLSB, VLSF |     12 | 5000                                                                                      | KEYSTONE                                        | N/A          | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;         |
-| J1, J6-J14                                                   |     10 | PEC03SAAN                                                                                 | SULLINS ELECTRONICS CORP.                       | PEC03SAAN    | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC;                             |
+| REF_DES | QTY* | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - |
+| C65 | 1 | GRM155R60J475ME87; GRM153R60J475ME15 | MURATA; MURATA | 4.7UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 4.7UF; 6.3V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| C66 | 1 | GRM155R60J106ME44; GRM155R60J106ME47; C1005X5R0J106M050BC; CL05A106MQ5NUN; C0402C106M9PAC | MURATA; MURATA; TDK; SAMSUNG ELECTRONICS; KEMET | 10UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 6.3V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| C108, C135, C150, C151, C155-C157, C159 | 8 | ANY | ANY | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; MODEL=CGA SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R; FORMFACTOR |
+| C110-C113, C115, C118, C120, C158 | 8 | ANY | ANY | 1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 6.3V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R; |
+| C114 | 1 | ANY | ANY | 0.47UF | CAPACITOR; SMT; 0603; CERAMIC; 0.47uF; 10V; 10%; X5R; -55degC to + 125degC, ; FORMFACTOR |
+| C152, C153 | 2 | C0402C0G500-150JNP; GRM1555C1H150JA01; GCM1555C1H150JA16 | VENKEL LTD.; MURATA; MURATA | 15PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 15PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G |
+| C154 | 1 | ANY | ANY | 4.7UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 4.7UF; 10V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R; FORMFACTOR |
+| D100, D101 | 2 | LTST-C190YKT | LITE-ON ELECTRONICS INC. | LTST-C190YKT | DIODE; LED; STANDARD; YELLOW; SMT (0603); PIV=5.0V; IF=0.02A; -55 DEGC TO +85 DEGC |
+| D102, D103 | 2 | LTST-C190CKT | LITE-ON ELECTRONICS INC. | LTST-C190CKT | DIODE; LED; STANDARD; RED; SMT (0603); PIV=5.0V; IF=0.04A; -55 DEGC TO +85 DEGC |
+| FB100 | 1 | BLM18PG221SN1 | MURATA | 220 | INDUCTOR; SMT (0603); FERRITE-BEAD; 220; TOL=+/-25%; 1.4A; -55 DEGC TO +125 DEGC |
+| GND5, GND6 | 2 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| GND7, GND8 | 2 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |
+| IN12, IN34, INLDO, LDO, LOADA, LOADB, LOADF | 7 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| IN12S, IN34S, LDOS, OUT1S- OUT4S, VDD, VIO, VLSA, VLSB, VLSF | 12 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| J1, J6-J14 | 10 | PEC03SAAN | SULLINS ELECTRONICS CORP. | PEC03SAAN | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC; |
 
 │
 
@@ -479,28 +479,28 @@ Evaluates: MAX77511/MAX77711
 
 ## MAX77511/MAX77711 EV Kit Bill of Materials (continued)
 
-| REF_DES                                                                          |   QTY* | MFG PART #                       | MANUFACTURER               | VALUE            | DESCRIPTION                                                                                                        |
-|----------------------------------------------------------------------------------|--------|----------------------------------|----------------------------|------------------|--------------------------------------------------------------------------------------------------------------------|
-| J5, J200, J210                                                                   |      3 | TSW-102-07-T-S                   | SAMTEC                     | TSW-102- 07-T-S  | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 2PINS; -55 DEGC TO +105 DEGC                            |
-| J100                                                                             |      1 | PBC06SAAN                        | SULLINS ELECTRONICS CORP.  | PBC06SAAN        | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 6PINS; -65 DEGC TO +125 DEGC                                   |
-| J101                                                                             |      1 | PBC03SABN                        | SULLINS                    | PBC03SABN        | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                          |
-| J102                                                                             |      1 | 10118193-0001LF                  | FCI CONNECT                | 10118193- 0001LF | CONNECTOR; FEMALE; SMT; MICRO USB B TYPE RECEPTACLE; RIGHT ANGLE; 5PINS                                            |
-| PGND1S-PGND4S                                                                    |      4 | 5001                             | KEYSTONE                   | N/A              | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| Q1, Q200                                                                         |      2 | IRFR8314TRPBF                    | INTERNATIONAL RECTIFIER    | IRFR8314T RPBF   | TRAN; HEXFET POWER MOSFET; NCH; DPAK; PD- (125W); I-(179A); V-(30V)                                                |
-| Q2                                                                               |      1 | DMG3420U                         | DIODES INCORPORATED        | DMG3420U         | TRAN; N-CHANNEL ENHANCEMENT MODE MOSFET; NCH; SOT-23; PD-(0.74W); I-(5.47A); V-(20V)                               |
-| R1, R24                                                                          |      2 | WSR5R1000F                       | VISHAY DALE                | 0.1              | RES; SMT (4527); 0.1; 1%; +/-75PPM/DEGC;5W                                                                         |
-| R18, R19, R206                                                                   |      3 | CRCW04021M00FK                   | VISHAY DALE                | 1M               | RESISTOR; 0402; 1M; 1%; 100PPM; 0.0625W; THICK FILM                                                                |
-| R25                                                                              |      1 | CSR1206FT1R00                    | STACKPOLE ELECTRONICS INC. | 1                | RESISTOR; 1206; 1 OHM; 1%; 100PPM; 0.5W; THICK FILM                                                                |
-| R100, R118                                                                       |      2 | ANY                              | ANY                        | 4.7K             | RESISTOR, 0402, 4.7K OHM, 1%, 100PPM, 0.0625W, THICK FILM; FORMFACTOR                                              |
-| R103, R123                                                                       |      2 | ANY                              | ANY                        | 22               | RESISTOR, 0402, 22 OHM, 1%, 100PPM, 0.0625W, THICK FILM; FORMFACTOR                                                |
-| R107, R108                                                                       |      2 | ANY                              | ANY                        | 2.2K             | RESISTOR, 0402, 2.2K OHM, 1%, 100PPM, 0.0625W, THICK FILM; FORMFACTOR                                              |
-| R109, R111                                                                       |      2 | ANY                              | ANY                        | 100              | RESISTOR; 0402; 100 OHM; 1%; 100PPM; 0.0625W; THICK FILM; FORMFACTOR                                               |
-| R110, R117                                                                       |      2 | CRCW0402470RFK                   | VISHAY DALE                | 470              | RESISTOR, 0402, 470 OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                           |
-| R29, R115, R157, R159, R161, R113                                                |      6 | CRCW0402100KFK; RC0402FR-07100KL | VISHAY; YAGEO              | 100K             | RESISTOR;0402;100K;1%;100PPM;0.0625W;TH ICKFILM                                                                    |
-| R114                                                                             |      1 | CRCW040210K0FK; RC0402FR-0710KL  | VISHAY DALE; YAGEO PHICOMP | 10K              | RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM                                                               |
-| R28, R30-R33, R45-R48, R116, R135, R136, R140, R143, R148, R155, R162-R164, R166 |     20 | ERJ-2GE0R00                      | PANASONIC                  | 0                | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                               |
-| R122                                                                             |      1 | ANY                              | ANY                        | 1M               | RESISTOR; 0603; 1M; 1%; 100PPM; 0.10W; THICK FILM; FORMFACTOR                                                      |
-| R142                                                                             |      1 | CRCW06030000Z0                   | VISHAY DALE                | 0                | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.1W; THICK FILM                                                                |
+| REF_DES | QTY* | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - |
+| J5, J200, J210 | 3 | TSW-102-07-T-S | SAMTEC | TSW-102- 07-T-S | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 2PINS; -55 DEGC TO +105 DEGC |
+| J100 | 1 | PBC06SAAN | SULLINS ELECTRONICS CORP. | PBC06SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 6PINS; -65 DEGC TO +125 DEGC |
+| J101 | 1 | PBC03SABN | SULLINS | PBC03SABN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| J102 | 1 | 10118193-0001LF | FCI CONNECT | 10118193- 0001LF | CONNECTOR; FEMALE; SMT; MICRO USB B TYPE RECEPTACLE; RIGHT ANGLE; 5PINS |
+| PGND1S-PGND4S | 4 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| Q1, Q200 | 2 | IRFR8314TRPBF | INTERNATIONAL RECTIFIER | IRFR8314T RPBF | TRAN; HEXFET POWER MOSFET; NCH; DPAK; PD- (125W); I-(179A); V-(30V) |
+| Q2 | 1 | DMG3420U | DIODES INCORPORATED | DMG3420U | TRAN; N-CHANNEL ENHANCEMENT MODE MOSFET; NCH; SOT-23; PD-(0.74W); I-(5.47A); V-(20V) |
+| R1, R24 | 2 | WSR5R1000F | VISHAY DALE | 0.1 | RES; SMT (4527); 0.1; 1%; +/-75PPM/DEGC;5W |
+| R18, R19, R206 | 3 | CRCW04021M00FK | VISHAY DALE | 1M | RESISTOR; 0402; 1M; 1%; 100PPM; 0.0625W; THICK FILM |
+| R25 | 1 | CSR1206FT1R00 | STACKPOLE ELECTRONICS INC. | 1 | RESISTOR; 1206; 1 OHM; 1%; 100PPM; 0.5W; THICK FILM |
+| R100, R118 | 2 | ANY | ANY | 4.7K | RESISTOR, 0402, 4.7K OHM, 1%, 100PPM, 0.0625W, THICK FILM; FORMFACTOR |
+| R103, R123 | 2 | ANY | ANY | 22 | RESISTOR, 0402, 22 OHM, 1%, 100PPM, 0.0625W, THICK FILM; FORMFACTOR |
+| R107, R108 | 2 | ANY | ANY | 2.2K | RESISTOR, 0402, 2.2K OHM, 1%, 100PPM, 0.0625W, THICK FILM; FORMFACTOR |
+| R109, R111 | 2 | ANY | ANY | 100 | RESISTOR; 0402; 100 OHM; 1%; 100PPM; 0.0625W; THICK FILM; FORMFACTOR |
+| R110, R117 | 2 | CRCW0402470RFK | VISHAY DALE | 470 | RESISTOR, 0402, 470 OHM, 1%, 100PPM, 0.0625W, THICK FILM |
+| R29, R115, R157, R159, R161, R113 | 6 | CRCW0402100KFK; RC0402FR-07100KL | VISHAY; YAGEO | 100K | RESISTOR;0402;100K;1%;100PPM;0.0625W;TH ICKFILM |
+| R114 | 1 | CRCW040210K0FK; RC0402FR-0710KL | VISHAY DALE; YAGEO PHICOMP | 10K | RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM |
+| R28, R30-R33, R45-R48, R116, R135, R136, R140, R143, R148, R155, R162-R164, R166 | 20 | ERJ-2GE0R00 | PANASONIC | 0 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |
+| R122 | 1 | ANY | ANY | 1M | RESISTOR; 0603; 1M; 1%; 100PPM; 0.10W; THICK FILM; FORMFACTOR |
+| R142 | 1 | CRCW06030000Z0 | VISHAY DALE | 0 | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.1W; THICK FILM |
 
 │
 
@@ -508,46 +508,46 @@ Evaluates: MAX77511/MAX77711
 
 ## MAX77511/MAX77711 EV Kit Bill of Materials (continued)
 
-| REF_DES                    |   QTY* | MFG PART #                                        | MANUFACTURER                         | VALUE          | DESCRIPTION                                                                                                            |
-|----------------------------|--------|---------------------------------------------------|--------------------------------------|----------------|------------------------------------------------------------------------------------------------------------------------|
-| R156                       |      1 | CRCW0402105KFK                                    | VISHAY DALE                          | 105K           | RESISTOR; 0402; 105K OHM; 1%; 100PPM; 0.063W ; THICK FILM                                                              |
-| R158                       |      1 | CRCW0402169KFK                                    | VISHAY DALE                          | 169K           | RESISTOR; 0402; 169K OHM; 1%; 100PPM; 0.063W; THICK FILM                                                               |
-| R160                       |      1 | CRCW04024752FK; 9C04021A4752FLHF3; CRCW040247K5FK | VISHAY DALE; YAGEO; VISHAY DALE      | 47.5K          | RESISTOR; 0402; 47.5K; 1%; 100PPM; 0.0625W; THICK FILM                                                                 |
-| U100                       |      1 | MAXQ2000-RBX+                                     | MAXIM                                | MAXQ2000- RBX+ | IC; CTRL; LOW-POWER LCD MICROCONTROLLER; TQFN56-EP 8X8                                                                 |
-| U101                       |      1 | FT232RQ                                           | FUTURE TECHNOLOGY DEVICES INTL LTD.  | FT232RQ        | IC; INFC; UART INTERFACE IC USB TO SERIAL; QFN32-EP 5X5                                                                |
-| U102-U104                  |      3 | MAX8512EXK+                                       | MAXIM                                | MAX8512E XK    | IC, VREG, Ultra-Low-Noise, High PSRR, Adjustable Vout, SC70-5                                                          |
-| U107                       |      1 | MAX3395EETC+                                      | MAXIM                                | MAX3395E ETC   | IC; TRANS; 15KV ESD-PROTECTED HIGH-DRIVE CURRENT QUAD-LEVEL TRANSLATOR WITH SPEED-UP CIRCUITRY; TQFN12 4X4             |
-| U108                       |      1 | 24AA02T-I/OT                                      | MICROCHIP                            | 24AA02T-I/OT   | IC; EPROM; 2K I2C SERIAL EEPROM; SOT23-5                                                                               |
-| Y101                       |      1 | CX3225SB16000D0FLJZZ                              | KYOCERA-KINSEKI                      | 16MHZ          | CRYSTAL; SMT (3225) 3.2X2.5; 8PF; 16MHZ; +/- 10PPM; +/-15PPM                                                           |
-| C1, C2, C200               |      0 | GRM155R71E472KA01                                 | MURATA                               | 4700PF         | CAPACITOR; SMT (0402); CERAMIC CHIP; 4700PF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                            |
-| C3, C4, C201               |      0 | N/A                                               | N/A                                  | 1000PF         | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 50V; TOL=10%; MODEL=C0G; TG=-55 DEGC TO +125 DEGC; TC=+; FORMFACTOR       |
-| C5, C6, C202, C228-C230    |      0 | N/A                                               | N/A                                  | 0.1UF          | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R; FORMFACTOR |
-| C7-C9, C11, C204, C205     |      0 | ECJ-0EB1H101K; CC0402KRX7R9BB101                  | PANASONIC; YAGEO PHYCOMP             | 100PF          | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 50V; TOL=10%; MODEL=ECJ SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R           |
-| C17                        |      0 | 594D337X0016R2                                    | VISHAY SPRAGUE                       | 330UF          | CAPACITOR; SMT (CASE_R); TANTALUM CHIP; 330UF; 16V; TOL=20%; TG=-55 DEGC TO +125 DEGC; LOW ESR                         |
-| R2, R3, R200               |      0 | CRCW040220K0FK                                    | VISHAY DALE                          | 20K            | RESISTOR; 0402; 20K OHM; 1%; 100PPM; 0.063W; THICK FILM                                                                |
-| R4, R5, R201               |      0 | CRCW0402100RFK; 9C04021A1000FL; RC0402FR-07100RL  | VISHAY DALE;PANASONIC; YAGEO PHYCOMP | 100            | RESISTOR; 0402; 100 OHM; 1%; 100PPM; 0.063W; THICK FILM                                                                |
-| R6, R7, R202               |      0 | CRCW0402680RFK; RC0402FR-07680RL                  | VISHAY DALE;YAGEO PHICOMP            | 680            | RESISTOR, 0402, 680 OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                               |
-| R8, R10, R204, R205        |      0 | CRCW04024K02FK; ERJ-2RKF4021                      | VISHAY DALE;PANASONIC                | 4.02K          | RESISTOR; 0402; 4.02K; 1%; 100PPM; 0.0625W; THICK FILM                                                                 |
-| R9, R11                    |      0 | CRCW040276K8FK                                    | VISHAY DALE                          | 76.8K          | RESISTOR; 0402; 76.8K OHM; 1%; 100PPM; 0.063W; THICK FILM                                                              |
-| R12, R13, R203, R260, R261 |      0 | ERJ-2GE0R00                                       | PANASONIC                            | 0              | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                                   |
+| REF_DES | QTY* | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - |
+| R156 | 1 | CRCW0402105KFK | VISHAY DALE | 105K | RESISTOR; 0402; 105K OHM; 1%; 100PPM; 0.063W ; THICK FILM |
+| R158 | 1 | CRCW0402169KFK | VISHAY DALE | 169K | RESISTOR; 0402; 169K OHM; 1%; 100PPM; 0.063W; THICK FILM |
+| R160 | 1 | CRCW04024752FK; 9C04021A4752FLHF3; CRCW040247K5FK | VISHAY DALE; YAGEO; VISHAY DALE | 47.5K | RESISTOR; 0402; 47.5K; 1%; 100PPM; 0.0625W; THICK FILM |
+| U100 | 1 | MAXQ2000-RBX+ | MAXIM | MAXQ2000- RBX+ | IC; CTRL; LOW-POWER LCD MICROCONTROLLER; TQFN56-EP 8X8 |
+| U101 | 1 | FT232RQ | FUTURE TECHNOLOGY DEVICES INTL LTD. | FT232RQ | IC; INFC; UART INTERFACE IC USB TO SERIAL; QFN32-EP 5X5 |
+| U102-U104 | 3 | MAX8512EXK+ | MAXIM | MAX8512E XK | IC, VREG, Ultra-Low-Noise, High PSRR, Adjustable Vout, SC70-5 |
+| U107 | 1 | MAX3395EETC+ | MAXIM | MAX3395E ETC | IC; TRANS; 15KV ESD-PROTECTED HIGH-DRIVE CURRENT QUAD-LEVEL TRANSLATOR WITH SPEED-UP CIRCUITRY; TQFN12 4X4 |
+| U108 | 1 | 24AA02T-I/OT | MICROCHIP | 24AA02T-I/OT | IC; EPROM; 2K I2C SERIAL EEPROM; SOT23-5 |
+| Y101 | 1 | CX3225SB16000D0FLJZZ | KYOCERA-KINSEKI | 16MHZ | CRYSTAL; SMT (3225) 3.2X2.5; 8PF; 16MHZ; +/- 10PPM; +/-15PPM |
+| C1, C2, C200 | 0 | GRM155R71E472KA01 | MURATA | 4700PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 4700PF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C3, C4, C201 | 0 | N/A | N/A | 1000PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 50V; TOL=10%; MODEL=C0G; TG=-55 DEGC TO +125 DEGC; TC=+; FORMFACTOR |
+| C5, C6, C202, C228-C230 | 0 | N/A | N/A | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R; FORMFACTOR |
+| C7-C9, C11, C204, C205 | 0 | ECJ-0EB1H101K; CC0402KRX7R9BB101 | PANASONIC; YAGEO PHYCOMP | 100PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 50V; TOL=10%; MODEL=ECJ SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C17 | 0 | 594D337X0016R2 | VISHAY SPRAGUE | 330UF | CAPACITOR; SMT (CASE_R); TANTALUM CHIP; 330UF; 16V; TOL=20%; TG=-55 DEGC TO +125 DEGC; LOW ESR |
+| R2, R3, R200 | 0 | CRCW040220K0FK | VISHAY DALE | 20K | RESISTOR; 0402; 20K OHM; 1%; 100PPM; 0.063W; THICK FILM |
+| R4, R5, R201 | 0 | CRCW0402100RFK; 9C04021A1000FL; RC0402FR-07100RL | VISHAY DALE;PANASONIC; YAGEO PHYCOMP | 100 | RESISTOR; 0402; 100 OHM; 1%; 100PPM; 0.063W; THICK FILM |
+| R6, R7, R202 | 0 | CRCW0402680RFK; RC0402FR-07680RL | VISHAY DALE;YAGEO PHICOMP | 680 | RESISTOR, 0402, 680 OHM, 1%, 100PPM, 0.0625W, THICK FILM |
+| R8, R10, R204, R205 | 0 | CRCW04024K02FK; ERJ-2RKF4021 | VISHAY DALE;PANASONIC | 4.02K | RESISTOR; 0402; 4.02K; 1%; 100PPM; 0.0625W; THICK FILM |
+| R9, R11 | 0 | CRCW040276K8FK | VISHAY DALE | 76.8K | RESISTOR; 0402; 76.8K OHM; 1%; 100PPM; 0.063W; THICK FILM |
+| R12, R13, R203, R260, R261 | 0 | ERJ-2GE0R00 | PANASONIC | 0 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |
 
 │
 
 ## MAX77511/MAX77711 EV Kit Bill of Materials (continued)
 
-| REF_DES                |   QTY* | MFG PART #                                    | MANUFACTURER                                 | VALUE         | DESCRIPTION                                                                                                         |
-|------------------------|--------|-----------------------------------------------|----------------------------------------------|---------------|---------------------------------------------------------------------------------------------------------------------|
-| R14                    |      0 | ERJ-2RKF4703                                  | PANASONIC                                    | 470K          | RESISTOR, 0402, 470K OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                           |
-| R15, R16, R275, R276   |      0 | ERJ-2RKF1004                                  | PANASONIC                                    | 1M            | RESISTOR; 0402; 1M OHM;1%; 100PPM; 0.10W; THICK FILM                                                                |
-| R17                    |      0 | CRCW0402649KFK                                | VISHAY DALE                                  | 649K          | RESISTOR; 0402; 649K OHM; 1%; 100PPM; 0.063W; THICK FILM                                                            |
-| R20, R23, R207, R208   |      0 | CRCW04021K20FK; 9C04021A1201LF; MCR01MZPF1201 | VISHAY DALE; VISHAY DALE; ROHM SEMICONDUCTOR | 1.2K          | RESISTOR; 0402; 1.2K; 1%; 100PPM; 0.0625W; THICK FILM                                                               |
-| R21, R22               |      0 | N/A                                           | N/A                                          | 1K            | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM; FORMFACTOR                                                     |
-| R262, R263             |      0 | N/A                                           | N/A                                          | 100K          | RESISTOR; 0402; 100K; 1%; 100PPM; 0.0625W; THICK FILM; FORMFACTOR                                                   |
-| U200-U202              |      0 | MAX44251AUA+                                  | MAXIM                                        | MAX44251A UA+ | IC; OPAMP; ULTRA-PRECISION; LOW-NOISE OP AMP; UMAX8                                                                 |
-| U206                   |      0 | MAX5815BAUD+                                  | MAXIM                                        | MAX5815B AUD+ | IC; DAC; ULTRA-SMALL; QUAD-CHANNEL; 12- BIT BUFFERED OUTPUT DACS WITH INTERNAL REFERENCE AND I2C INTERFACE; TSSOP14 |
-| C50, C56-C58           |      0 | N/A                                           | N/A                                          | OPEN          | CAPACITOR; SMT (0603); OPEN; FORMFACTOR                                                                             |
-| C129, C134             |      0 | N/A                                           | N/A                                          | OPEN          | CAPACITOR; SMT (0402); OPEN; FORMFACTOR                                                                             |
-| R34-R37, R50-R53, R165 |      0 | N/A                                           | N/A                                          | OPEN          | RESISTOR; 0402; OPEN; FORMFACTOR                                                                                    |
+| REF_DES | QTY* | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - |
+| R14 | 0 | ERJ-2RKF4703 | PANASONIC | 470K | RESISTOR, 0402, 470K OHM, 1%, 100PPM, 0.0625W, THICK FILM |
+| R15, R16, R275, R276 | 0 | ERJ-2RKF1004 | PANASONIC | 1M | RESISTOR; 0402; 1M OHM;1%; 100PPM; 0.10W; THICK FILM |
+| R17 | 0 | CRCW0402649KFK | VISHAY DALE | 649K | RESISTOR; 0402; 649K OHM; 1%; 100PPM; 0.063W; THICK FILM |
+| R20, R23, R207, R208 | 0 | CRCW04021K20FK; 9C04021A1201LF; MCR01MZPF1201 | VISHAY DALE; VISHAY DALE; ROHM SEMICONDUCTOR | 1.2K | RESISTOR; 0402; 1.2K; 1%; 100PPM; 0.0625W; THICK FILM |
+| R21, R22 | 0 | N/A | N/A | 1K | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM; FORMFACTOR |
+| R262, R263 | 0 | N/A | N/A | 100K | RESISTOR; 0402; 100K; 1%; 100PPM; 0.0625W; THICK FILM; FORMFACTOR |
+| U200-U202 | 0 | MAX44251AUA+ | MAXIM | MAX44251A UA+ | IC; OPAMP; ULTRA-PRECISION; LOW-NOISE OP AMP; UMAX8 |
+| U206 | 0 | MAX5815BAUD+ | MAXIM | MAX5815B AUD+ | IC; DAC; ULTRA-SMALL; QUAD-CHANNEL; 12- BIT BUFFERED OUTPUT DACS WITH INTERNAL REFERENCE AND I2C INTERFACE; TSSOP14 |
+| C50, C56-C58 | 0 | N/A | N/A | OPEN | CAPACITOR; SMT (0603); OPEN; FORMFACTOR |
+| C129, C134 | 0 | N/A | N/A | OPEN | CAPACITOR; SMT (0402); OPEN; FORMFACTOR |
+| R34-R37, R50-R53, R165 | 0 | N/A | N/A | OPEN | RESISTOR; 0402; OPEN; FORMFACTOR |
 
 │
 
@@ -605,9 +605,9 @@ MAX77511/MAX77711 EV Kit Component Placement GuideBottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/19           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

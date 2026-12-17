@@ -115,11 +115,11 @@ The MAX5725 supply (VDD) is powered by USB and regulated to 3.3V by default when
 
 ## Ordering Information
 
-| PART         | TYPE              |
-|--------------|-------------------|
-| MAX5725SYS1# | EV System         |
-| MAX5725PMB#  | Peripheral Module |
-| USBPMB2#     | Adapter Board     |
+| PART | TYPE |
+| - | - |
+| MAX5725SYS1# | EV System |
+| MAX5725PMB# | Peripheral Module |
+| USBPMB2# | Adapter Board |
 
 # Denotes RoHS compliant.
 
@@ -135,25 +135,25 @@ The MAX5725PMB comes with an on-board MAX6173, 2.5V voltage reference. To use th
 
 ## MAX5725 EV Kit Bill of Materials
 
-| ITEM   | REF_DES                    | DNI/DNP   |   QTY | MFG PART #                                                                            | MANUFACTURER                         | VALUE             | DESCRIPTION                                                                                                             | COMMENTS   |
-|--------|----------------------------|-----------|-------|---------------------------------------------------------------------------------------|--------------------------------------|-------------------|-------------------------------------------------------------------------------------------------------------------------|------------|
-| 1      | REF, TP1, VDD, /IRQ, VDDIO | -         |     5 | 5010                                                                                  | KEYSTONE                             | N/A               | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE;                                                                      |            |
-| 2      | C1                         | -         |     1 | GRM21BR71A106KE51                                                                     | MURATA                               | 10UF              | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 10V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R             |            |
-| 3      | C2-C4, C36                 | -         |     4 | C0603C104K4RAC; GCM188R71C104KA37; C1608X7R1C104K; GRM188R71C104K; C0603X7R160-104KNE | KEMET/MURATA/TDK/VENKEL LTD.         | 0.1UF             | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;                             |            |
-| 4      | C5                         | -         |     1 | C0603C101J5GAC; ECJ-1VC1H101J; C1608C0G1H101J080AA; GRM1885C1H101JA01                 | KEMET/PANASONIC/TDK/MURATA           | 100PF             | CAPACITOR; SMT (0603); CERAMIC CHIP; 100PF; 50V; TOL=5%; MODEL=C0G; TG=-55 DEGC TO +125 DEGC; TC=COG                    |            |
-| 5      | GND                        | -         |     1 | 5011                                                                                  | KEYSTONE                             | N/A               | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |            |
-| 6      | J2                         | -         |     1 | TSW-106-08-S-D-RA                                                                     | SAMTEC                               | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS;                                                               |            |
-| 7      | J3                         | -         |     1 | PEC08DAAN                                                                             | SULLINS ELECTRONICS CORP.            | PEC08DAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 16PINS; -65 DEGC TO +125 DEGC                                       |            |
-| 8      | JU1-JU3                    | -         |     3 | PEC02SAAN                                                                             | SULLINS                              | PEC02SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                               |            |
-| 9      | R3                         | -         |     1 | CRCW06031M00FK; MCR03EZPFX1004                                                        | VISHAY DALE/ROHM                     | 1M                | RESISTOR, 0603, 1M OHM, 1%, 100PPM, 0.10W, THICK FILM                                                                   |            |
-| 10     | R28                        | -         |     1 | CRCW06034K70FK                                                                        | VISHAY DALE                          | 4.7K              | RESISTOR; 0603; 4.7K; 1%; 100PPM; 0.10W; THICK FILM                                                                     |            |
-| 11     | R29                        | -         |     1 | ERJ3EKF1003                                                                           | PANASONIC                            | 100K              | RESISTOR; 0603; 100K OHM; 1%; 100PPM; 0.1W; THICK FILM                                                                  |            |
-| 12     | U1                         | -         |     1 | MAX5725AWP+                                                                           | MAXIM                                | MAX5725AWP+       | IC; DAC; ULTRA-SMALL; OCTAL-CHANNEL; 12-BIT BUFFERED OUTPUT DAC WITH INTERNAL REFERENCE AND SPI INTERFACE; WLP20        |            |
-| 13     | U7                         | -         |     1 | MAX6173AASA+                                                                          | MAXIM                                | MAX6173AASA       | IC; VREF; HIGH-PRECISION VOLTAGE REFERENCE WITH TEMPERATURE SENSOR; NSOIC8 150MIL                                       |            |
-| 14     | PCB                        | -         |     1 | MAX5725PMB_APPS_A                                                                     | MAXIM                                | PCB               | PCB:MAX5725PMB_APPS_A                                                                                                   |            |
-| 15     | R4                         | DNP       |     0 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL                                        | SAMSUNG ELECTRONICS/ BOURNS/YAGEO PH | 0                 | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM                                                                    |            |
-| 16     | C6-C9, C37-C40             | DNP       |     0 | N/A                                                                                   | N/A                                  | OPEN              | CAPACITOR; SMT (0603); OPEN; FORMFACTOR                                                                                 |            |
-| TOTAL  |                            |           |    23 |                                                                                       |                                      |                   |                                                                                                                         |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | REF, TP1, VDD, /IRQ, VDDIO | - | 5 | 5010 | KEYSTONE | N/A | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; |  |
+| 2 | C1 | - | 1 | GRM21BR71A106KE51 | MURATA | 10UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 10V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 3 | C2-C4, C36 | - | 4 | C0603C104K4RAC; GCM188R71C104KA37; C1608X7R1C104K; GRM188R71C104K; C0603X7R160-104KNE | KEMET/MURATA/TDK/VENKEL LTD. | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; |  |
+| 4 | C5 | - | 1 | C0603C101J5GAC; ECJ-1VC1H101J; C1608C0G1H101J080AA; GRM1885C1H101JA01 | KEMET/PANASONIC/TDK/MURATA | 100PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 100PF; 50V; TOL=5%; MODEL=C0G; TG=-55 DEGC TO +125 DEGC; TC=COG |  |
+| 5 | GND | - | 1 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 6 | J2 | - | 1 | TSW-106-08-S-D-RA | SAMTEC | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS; |  |
+| 7 | J3 | - | 1 | PEC08DAAN | SULLINS ELECTRONICS CORP. | PEC08DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 16PINS; -65 DEGC TO +125 DEGC |  |
+| 8 | JU1-JU3 | - | 3 | PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |  |
+| 9 | R3 | - | 1 | CRCW06031M00FK; MCR03EZPFX1004 | VISHAY DALE/ROHM | 1M | RESISTOR, 0603, 1M OHM, 1%, 100PPM, 0.10W, THICK FILM |  |
+| 10 | R28 | - | 1 | CRCW06034K70FK | VISHAY DALE | 4.7K | RESISTOR; 0603; 4.7K; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 11 | R29 | - | 1 | ERJ3EKF1003 | PANASONIC | 100K | RESISTOR; 0603; 100K OHM; 1%; 100PPM; 0.1W; THICK FILM |  |
+| 12 | U1 | - | 1 | MAX5725AWP+ | MAXIM | MAX5725AWP+ | IC; DAC; ULTRA-SMALL; OCTAL-CHANNEL; 12-BIT BUFFERED OUTPUT DAC WITH INTERNAL REFERENCE AND SPI INTERFACE; WLP20 |  |
+| 13 | U7 | - | 1 | MAX6173AASA+ | MAXIM | MAX6173AASA | IC; VREF; HIGH-PRECISION VOLTAGE REFERENCE WITH TEMPERATURE SENSOR; NSOIC8 150MIL |  |
+| 14 | PCB | - | 1 | MAX5725PMB_APPS_A | MAXIM | PCB | PCB:MAX5725PMB_APPS_A |  |
+| 15 | R4 | DNP | 0 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL | SAMSUNG ELECTRONICS/ BOURNS/YAGEO PH | 0 | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM |  |
+| 16 | C6-C9, C37-C40 | DNP | 0 | N/A | N/A | OPEN | CAPACITOR; SMT (0603); OPEN; FORMFACTOR |  |
+| TOTAL |  |  | 23 |  |  |  |  |  |
 
 Evaluates: MAX5725
 
@@ -189,9 +189,9 @@ Silk Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/21            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/21 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

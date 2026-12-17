@@ -67,16 +67,16 @@ The  EV  kit  provides  a  power-good  output  test  point (PGOOD) to monitor th
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER        | DEFAULT SHUNT POSITION   | FUNCTIONS                                                                                                                            |
-|---------------|--------------------------|--------------------------------------------------------------------------------------------------------------------------------------|
-| J1 (EN)       | ON-Middle                | Buck-Boost enabled                                                                                                                   |
-| J4 (PGOOD PU) | Installed                | PGOOD pulls up to VBIAS when OUT is in regulation                                                                                    |
-| J3 (SYNC)     | Not Installed            | MAX25431ATGA (Default): Apply the external clock input on center pin. MAX25431ATGB: The SYNCOUT signal can be measured on center pin |
+| JUMPER | DEFAULT SHUNT POSITION | FUNCTIONS |
+| - | - | - |
+| J1 (EN) | ON-Middle | Buck-Boost enabled |
+| J4 (PGOOD PU) | Installed | PGOOD pulls up to VBIAS when OUT is in regulation |
+| J3 (SYNC) | Not Installed | MAX25431ATGA (Default): Apply the external clock input on center pin. MAX25431ATGB: The SYNCOUT signal can be measured on center pin |
 
 ## Ordering Information
 
-| PART           | TYPE                     |
-|----------------|--------------------------|
+| PART | TYPE |
+| - | - |
 | MAX25431EVKIT# | 12V Output/420kHz EV kit |
 
 # Denotes RoHS-compliance.
@@ -109,39 +109,39 @@ EV  kit  provides  a  proven  layout  that  is  compliant  with CISPR-25 require
 
 ## MAX25431 EV Kit Bill of Materials
 
-| REF DES                             | MFG PART #           | MANUFACTURER         | DESCRIPTION                                                                                                 |
-|-------------------------------------|----------------------|----------------------|-------------------------------------------------------------------------------------------------------------|
-| C1, C2, C3                          | CGA6P3X7S1H106M      | TDK                  | CAP CER 10UF 50V X7S 1210                                                                                   |
-| C4                                  | EEH-ZE1H680P         | Panasonic            | CAP ALUM POLY 68UF 20% 50V SMD                                                                              |
-| C5, C6, C17                         | CGA2B3X7R1H104M050BB | TDK                  | CAP CER 0.1UF 50V X7R 0402                                                                                  |
-| C7                                  | CGA4J1X7R1V475K125AE | TDK                  | CAP CER 4.7UF 35V X7R 0805                                                                                  |
-| C8                                  | CGA2B2X7R1E103K050BA | TDK                  | CAP CER 10000PF 25V X7R 0402                                                                                |
-| C9                                  | CGA1A2X7R1H101K030BA | TDK                  | CAP CER 100PF 50V X7R 0201                                                                                  |
-| L2                                  | -                    | -                    | Do Not Install                                                                                              |
-| C10, C11, C15                       | CKG57NX7R1E107M500JH | TDK                  | CAP CER 100uF, 25V, 2220, X7R                                                                               |
-| C12, C13, C14                       | CGA3E3X7R1H474K080AE | TDK                  | CAP CER 0.47UF 50V X7R 0603                                                                                 |
-| C16                                 | CGA4J1X7R1V225M125AC | TDK                  | CAP CER 2.2UF 35V X7R 0805                                                                                  |
-| C18, C19                            | -                    | -                    | Do Not Install                                                                                              |
-| D1                                  | BAT54AWFILMY         | ST Microelectronics  | DIODE ARRAY SCHOTTKY 40V SOT323                                                                             |
-| L1                                  | XAL1060-222E         | Coilcraft            | Inductor, 2.2uH                                                                                             |
-| R1                                  | PMR18EZPFV3L00       | ROHM                 | RES 0.003 OHM1%1W1206                                                                                       |
-| R2                                  | PMR18EZPFV4L00       | ROHM                 | RES 0.004 OHM1%1W1206                                                                                       |
-| R3                                  | CRCW040247K0JNED     | Vishay Dale          | RES SMD 47K OHM5%1/16W 0402                                                                                 |
-| R5                                  | CRCW040273K2FKED     | Vishay Dale          | RES SMD 73.2K OHM1%1/16W 0402                                                                               |
-| R6, R10                             | ERA-2AEB103X         | Panasonic            | RES SMD 10K OHM0.1% 1/16W 0402                                                                              |
-| R11, R14, R15, R16                  | CRCW04022R00JN       | Vishay Dale          | RES SMD 2 OHM5%1/16W 0402                                                                                   |
-| R7, R12, R13                        | RC0402JR-070RL       | Yageo                | RES SMD 0 OHMJUMPER 1/16W 0402                                                                              |
-| R8                                  | CRCW040220R0JNED     | Vishay Dale          | RES SMD 20 OHM5%1/16W 0402                                                                                  |
-| R9                                  | CRCW040286K6FK       | Vishay Dale          | RES SMD 86.6K OHM1%1/16W 0402                                                                               |
-| R17                                 | CRCW060310K0JNEAC    | Vishay Dale          | RES SMD 10K OHM5%1/10W 0603                                                                                 |
-| R4                                  | -                    | -                    | Do Not Install                                                                                              |
-| R18, R19, R20, R21                  | -                    | -                    | Do Not Install                                                                                              |
-| U1                                  | MAX25431ATGA/VY+     | Maxim Integrated     | EVKIT PART - IC; CTRL; AUTOMOTIVE 40V; 55 MICROAMPERE IQ; 2.2MHZ; H-BRIDGE BUCK-BOOST CONTROLLER; TQFN24-EP |
-| Q1, Q2, Q3, Q4                      | NVMFS5C460NL         | ON Semiconductor     | MOSFET N-CH 40V 21A 78A 5DFN                                                                                |
-| IN_FILTER, IN, OUT, GND, GND2, GND3 | 5020                 | Keystone Electronics | TEST POINT PC LOW PRO W/OUT BASE                                                                            |
-| FBR, PGOOD, VCC                     | 5012                 | Keystone Electronics | TEST POINT PC MULTI PURPOSE WHT                                                                             |
-| ENABLE, SYNC                        | PEC03SAAN            | Sullins              | CONN HEADER .100 SINGL STR 3POS                                                                             |
-| J4                                  | PEC02SAAN            | Sullins              | CONN HEADER .100 SINGL STR 2POS                                                                             |
+| REF DES | MFG PART # | MANUFACTURER | DESCRIPTION |
+| - | - | - | - |
+| C1, C2, C3 | CGA6P3X7S1H106M | TDK | CAP CER 10UF 50V X7S 1210 |
+| C4 | EEH-ZE1H680P | Panasonic | CAP ALUM POLY 68UF 20% 50V SMD |
+| C5, C6, C17 | CGA2B3X7R1H104M050BB | TDK | CAP CER 0.1UF 50V X7R 0402 |
+| C7 | CGA4J1X7R1V475K125AE | TDK | CAP CER 4.7UF 35V X7R 0805 |
+| C8 | CGA2B2X7R1E103K050BA | TDK | CAP CER 10000PF 25V X7R 0402 |
+| C9 | CGA1A2X7R1H101K030BA | TDK | CAP CER 100PF 50V X7R 0201 |
+| L2 | - | - | Do Not Install |
+| C10, C11, C15 | CKG57NX7R1E107M500JH | TDK | CAP CER 100uF, 25V, 2220, X7R |
+| C12, C13, C14 | CGA3E3X7R1H474K080AE | TDK | CAP CER 0.47UF 50V X7R 0603 |
+| C16 | CGA4J1X7R1V225M125AC | TDK | CAP CER 2.2UF 35V X7R 0805 |
+| C18, C19 | - | - | Do Not Install |
+| D1 | BAT54AWFILMY | ST Microelectronics | DIODE ARRAY SCHOTTKY 40V SOT323 |
+| L1 | XAL1060-222E | Coilcraft | Inductor, 2.2uH |
+| R1 | PMR18EZPFV3L00 | ROHM | RES 0.003 OHM1%1W1206 |
+| R2 | PMR18EZPFV4L00 | ROHM | RES 0.004 OHM1%1W1206 |
+| R3 | CRCW040247K0JNED | Vishay Dale | RES SMD 47K OHM5%1/16W 0402 |
+| R5 | CRCW040273K2FKED | Vishay Dale | RES SMD 73.2K OHM1%1/16W 0402 |
+| R6, R10 | ERA-2AEB103X | Panasonic | RES SMD 10K OHM0.1% 1/16W 0402 |
+| R11, R14, R15, R16 | CRCW04022R00JN | Vishay Dale | RES SMD 2 OHM5%1/16W 0402 |
+| R7, R12, R13 | RC0402JR-070RL | Yageo | RES SMD 0 OHMJUMPER 1/16W 0402 |
+| R8 | CRCW040220R0JNED | Vishay Dale | RES SMD 20 OHM5%1/16W 0402 |
+| R9 | CRCW040286K6FK | Vishay Dale | RES SMD 86.6K OHM1%1/16W 0402 |
+| R17 | CRCW060310K0JNEAC | Vishay Dale | RES SMD 10K OHM5%1/10W 0603 |
+| R4 | - | - | Do Not Install |
+| R18, R19, R20, R21 | - | - | Do Not Install |
+| U1 | MAX25431ATGA/VY+ | Maxim Integrated | EVKIT PART - IC; CTRL; AUTOMOTIVE 40V; 55 MICROAMPERE IQ; 2.2MHZ; H-BRIDGE BUCK-BOOST CONTROLLER; TQFN24-EP |
+| Q1, Q2, Q3, Q4 | NVMFS5C460NL | ON Semiconductor | MOSFET N-CH 40V 21A 78A 5DFN |
+| IN_FILTER, IN, OUT, GND, GND2, GND3 | 5020 | Keystone Electronics | TEST POINT PC LOW PRO W/OUT BASE |
+| FBR, PGOOD, VCC | 5012 | Keystone Electronics | TEST POINT PC MULTI PURPOSE WHT |
+| ENABLE, SYNC | PEC03SAAN | Sullins | CONN HEADER .100 SINGL STR 3POS |
+| J4 | PEC02SAAN | Sullins | CONN HEADER .100 SINGL STR 2POS |
 
 Evaluates: MAX25431
 
@@ -183,9 +183,9 @@ MAX25431 EV Kit Component Placement Guide-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/20            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

@@ -9,21 +9,21 @@ The MAX2640 EV kits are assembled with the MAX2640 and incorporate input and out
 
 ## Component Suppliers
 
-| SUPPLIER           | PHONE        | FAX          |
-|--------------------|--------------|--------------|
-| Coilcraft          | 847-639-6400 | 847-639-1469 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
 | Murata Electronics | 800-831-9172 | 814-238-0490 |
 
-| DESIGNATION    | DESIGNATION    | QTY   |                                                       |
-|----------------|----------------|-------|-------------------------------------------------------|
-| MAX2640 EV Kit | MAX2641 EV Kit | QTY   | DESCRIPTION                                           |
-| C1, C4         | C1, C4         | 2     | 470pF 5% ceramic caps (0805) Murata GRM40COG471J50V   |
-| C2             | -              | 1     | 3pF ±0.1pF ceramic cap (0805) Murata GRM40COG3R0B50V  |
-| -              | C2             | 1     | 100pF 5% ceramic cap (0805) Murata GRM40COG101J50V    |
-| C3             | C3             | 1     | 10µF ceramic cap (1206) AVX TAJA106K010R              |
-| Z M1           | -              | 1     | 2pF ±0.1pF ceramic cap (0805) Murata GRM40COG2R0B50V  |
-| -              | Z M1 , Z M2    | 2     | 1pF ±0.1pF ceramic caps (0603) Murata GRM39COG1R0B50V |
-| Z M2           | -              |       | Not installed                                         |
+| DESIGNATION | DESIGNATION | QTY |  |
+| - | - | - | - |
+| MAX2640 EV Kit | MAX2641 EV Kit | QTY | DESCRIPTION |
+| C1, C4 | C1, C4 | 2 | 470pF 5% ceramic caps (0805) Murata GRM40COG471J50V |
+| C2 | - | 1 | 3pF ±0.1pF ceramic cap (0805) Murata GRM40COG3R0B50V |
+| - | C2 | 1 | 100pF 5% ceramic cap (0805) Murata GRM40COG101J50V |
+| C3 | C3 | 1 | 10µF ceramic cap (1206) AVX TAJA106K010R |
+| Z M1 | - | 1 | 2pF ±0.1pF ceramic cap (0805) Murata GRM40COG2R0B50V |
+| - | Z M1 , Z M2 | 2 | 1pF ±0.1pF ceramic caps (0603) Murata GRM39COG1R0B50V |
+| Z M2 | - |  | Not installed |
 
 Features
 
@@ -35,23 +35,23 @@ Features
 
 ## Ordering Information
 
-| PART          | TEMP. RANGE    | IC PACKAGE   | SOT TOP MARK   |
-|---------------|----------------|--------------|----------------|
-| MAX2640 EVKIT | -40°C to +85°C | SOT23-6      | AAAV           |
-| MAX2641 EVKIT | -40°C to +85°C | SOT23-6      | AAAW           |
+| PART | TEMP. RANGE | IC PACKAGE | SOT TOP MARK |
+| - | - | - | - |
+| MAX2640 EVKIT | -40°C to +85°C | SOT23-6 | AAAV |
+| MAX2641 EVKIT | -40°C to +85°C | SOT23-6 | AAAW |
 
 ## Component List
 
-| DESIGNATION    | DESIGNATION    | QTY   |                                                        |
-|----------------|----------------|-------|--------------------------------------------------------|
-| MAX2640 EV Kit | MAX2641 EV Kit | QTY   | DESCRIPTION                                            |
-| Z1             | -              | 1     | 9.85nH 5% air-core inductor Coilcraft 1606-9-5         |
-| -              | Z1             | 1     | 2.55nH 5% air-core inductor Coilcraft 0906-3-5         |
-| RFIN, RFOUT    | RFIN, RFOUT    | 2     | SMA connectors (PC edge mount) EF Johnson 142-0701-801 |
-| U1             | -              | 1     | MAX2640EUT-T (topmark: AAAV), 6-pin SOT23-6            |
-| -              | U1             | 1     | MAX2641EUT-T (topmark: AAAW), 6-pin SOT23-6            |
-| None           | -              | 1     | MAX2640 EV kit PC board                                |
-| -              | None           | 1     | MAX2641 EV kit PC board                                |
+| DESIGNATION | DESIGNATION | QTY |  |
+| - | - | - | - |
+| MAX2640 EV Kit | MAX2641 EV Kit | QTY | DESCRIPTION |
+| Z1 | - | 1 | 9.85nH 5% air-core inductor Coilcraft 1606-9-5 |
+| - | Z1 | 1 | 2.55nH 5% air-core inductor Coilcraft 0906-3-5 |
+| RFIN, RFOUT | RFIN, RFOUT | 2 | SMA connectors (PC edge mount) EF Johnson 142-0701-801 |
+| U1 | - | 1 | MAX2640EUT-T (topmark: AAAV), 6-pin SOT23-6 |
+| - | U1 | 1 | MAX2641EUT-T (topmark: AAAW), 6-pin SOT23-6 |
+| None | - | 1 | MAX2640 EV kit PC board |
+| - | None | 1 | MAX2641 EV kit PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -111,13 +111,13 @@ The MAX2640/MAX2641 are designed for AC-coupled operation. When determining matc
 
 Table 1.  MAX2640/MAX2641 EV Kit Board and Component Losses and Matching Component Values
 
-| FREQUENCY (MHz)   | FREQUENCY (MHz)   | C1 VALUE (pF)   | C2 VALUE (pF)   | C5    | Z1* VALUE (nH)   | Z MI VALUE (pF)   | Z M1 POSITION   | Z M2 VALUE   | Z M2 POSITION   | INPUT LOSS (dB)   | OUTPUT LOSS (dB)   |
-|-------------------|-------------------|-----------------|-----------------|-------|------------------|-------------------|-----------------|--------------|-----------------|-------------------|--------------------|
-| MAX2640           | MAX2641           | C1 VALUE (pF)   | C2 VALUE (pF)   | C5    | Z1* VALUE (nH)   | Z MI VALUE (pF)   | Z M1 POSITION   | Z M2 VALUE   | Z M2 POSITION   | INPUT LOSS (dB)   | OUTPUT LOSS (dB)   |
-| 900               | -                 | 470             | 3               | Open  | 9.85             | 2                 | 22              | -            | -               | 0.25              | 0.15               |
-| -                 | 1575              | 100             | 100             | Open  | 5.6              | 1                 | 9.5             | 6.8nH †      | 11.5            | 0.37              | 0.30               |
-| -                 | 1900              | 470             | 100             | Open  | 2.55             | 1                 | 9.5             | 1pF          | 25.5            | 0.41              | 0.30               |
-| -                 | 2450              | 470             | 100             | 100pF | 1.65             | 1                 | 4               | 1pF          | 12              | 0.56              | 0.50               |
+| FREQUENCY (MHz) | FREQUENCY (MHz) | C1 VALUE (pF) | C2 VALUE (pF) | C5 | Z1* VALUE (nH) | Z MI VALUE (pF) | Z M1 POSITION | Z M2 VALUE | Z M2 POSITION | INPUT LOSS (dB) | OUTPUT LOSS (dB) |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| MAX2640 | MAX2641 | C1 VALUE (pF) | C2 VALUE (pF) | C5 | Z1* VALUE (nH) | Z MI VALUE (pF) | Z M1 POSITION | Z M2 VALUE | Z M2 POSITION | INPUT LOSS (dB) | OUTPUT LOSS (dB) |
+| 900 | - | 470 | 3 | Open | 9.85 | 2 | 22 | - | - | 0.25 | 0.15 |
+| - | 1575 | 100 | 100 | Open | 5.6 | 1 | 9.5 | 6.8nH † | 11.5 | 0.37 | 0.30 |
+| - | 1900 | 470 | 100 | Open | 2.55 | 1 | 9.5 | 1pF | 25.5 | 0.41 | 0.30 |
+| - | 2450 | 470 | 100 | 100pF | 1.65 | 1 | 4 | 1pF | 12 | 0.56 | 0.50 |
 
 <!-- image -->
 

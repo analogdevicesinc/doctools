@@ -7,15 +7,15 @@ The low-current negative charge-pump circuit is configured for a -7V output; the
 
 The MAX1747 EV kit demonstrates an inductorless and low profile (1.1mm max) solution. Operation up to 1.23MHz allows the use of tiny surface-mount components and provides fast transient response.
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                                         |
-|-----------------------------|-------|---------------------------------------------------------------------|
-| C1, C2, C3, C17             |     4 | 4.7µF, 6.3V X7R ceramic capacitors (1210) Taiyo Yuden LMK325BJ475MD |
-| C5, C7, C20, C21, C22       |     5 | 1µF, 16V X5R ceramic capacitors (1206) Murata GRM42-6X5R105K016     |
-| C6, C8, C14                 |     3 | 0.47µF, 25V X7R ceramic capacitors (1206) Murata GRM42-6X7R474K025  |
-| C9, C11, C12, C15, C16, C19 |     6 | 0.1µF, 16V X7R ceramic capacitors (0603) Taiyo Yuden EMK107BJ104KA  |
-| C10                         |     1 | 1500pF, 50V X7R ceramic capacitor (0603) Taiyo Yuden UMK107BJ152KZ  |
-| C13                         |     1 | 0.22µF, 10V X7R ceramic capacitor (0603) Taiyo Yuden LMK107BJ224KA  |
-| C4, C18                     |     0 | Not installed (1210)                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3, C17 | 4 | 4.7µF, 6.3V X7R ceramic capacitors (1210) Taiyo Yuden LMK325BJ475MD |
+| C5, C7, C20, C21, C22 | 5 | 1µF, 16V X5R ceramic capacitors (1206) Murata GRM42-6X5R105K016 |
+| C6, C8, C14 | 3 | 0.47µF, 25V X7R ceramic capacitors (1206) Murata GRM42-6X7R474K025 |
+| C9, C11, C12, C15, C16, C19 | 6 | 0.1µF, 16V X7R ceramic capacitors (0603) Taiyo Yuden EMK107BJ104KA |
+| C10 | 1 | 1500pF, 50V X7R ceramic capacitor (0603) Taiyo Yuden UMK107BJ152KZ |
+| C13 | 1 | 0.22µF, 10V X7R ceramic capacitor (0603) Taiyo Yuden LMK107BJ224KA |
+| C4, C18 | 0 | Not installed (1210) |
 
 <!-- image -->
 
@@ -34,29 +34,29 @@ The MAX1747 EV kit demonstrates an inductorless and low profile (1.1mm max) solu
 
 ## Ordering Information
 
-| PART         | TEMP.RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX1747EVKIT | 0°C to +70°C | 20 TSSOP     |
+| PART | TEMP.RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1747EVKIT | 0°C to +70°C | 20 TSSOP |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                         |
-|---------------|-------|-----------------------------------------------------|
-| D1-D4         |     4 | 200mA, 25V Schottky diodes (SOT23) Fairchild BAT54S |
-| R1            |     1 | 150k Ω ±1% resistor (0805)                          |
-| R2, R4, R6    |     3 | 49.9k Ω ±1% resistors (0805)                        |
-| R3            |     1 | 432k Ω ±1% resistor (0805)                          |
-| R5            |     1 | 280k Ω ±1% resistor (0805)                          |
-| R7            |     0 | Not installed (0805)                                |
-| R8            |     1 | 107k Ω ±1% resistor (0805)                          |
-| R10           |     1 | 1M Ω ±5% resistor (0805)                            |
-| U1            |     1 | MAX1747EUP (20 TSSOP)                               |
-| JU1           |     1 | 2-pin header                                        |
-| JU2, JU3      |     2 | 3-pin headers                                       |
-| None          |     3 | Shunts (JU1, JU2, JU3)                              |
-| None          |     1 | MAX1747 PC board                                    |
-| None          |     1 | MAX1747 data sheet                                  |
-| None          |     1 | MAX1747 EV kit data sheet                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1-D4 | 4 | 200mA, 25V Schottky diodes (SOT23) Fairchild BAT54S |
+| R1 | 1 | 150k Ω ±1% resistor (0805) |
+| R2, R4, R6 | 3 | 49.9k Ω ±1% resistors (0805) |
+| R3 | 1 | 432k Ω ±1% resistor (0805) |
+| R5 | 1 | 280k Ω ±1% resistor (0805) |
+| R7 | 0 | Not installed (0805) |
+| R8 | 1 | 107k Ω ±1% resistor (0805) |
+| R10 | 1 | 1M Ω ±5% resistor (0805) |
+| U1 | 1 | MAX1747EUP (20 TSSOP) |
+| JU1 | 1 | 2-pin header |
+| JU2, JU3 | 2 | 3-pin headers |
+| None | 3 | Shunts (JU1, JU2, JU3) |
+| None | 1 | MAX1747 PC board |
+| None | 1 | MAX1747 data sheet |
+| None | 1 | MAX1747 EV kit data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -68,11 +68,11 @@ For price, delivery, and to place orders, please contact Maxim Distribution at 1
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
-| Fairchild   | 408-822-2000 | 408-822-2102 |
-| Murata      | 814-237-1431 | 814-238-0490 |
-| Nihon       | 661-867-2555 | 661-867-2698 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Fairchild | 408-822-2000 | 408-822-2102 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| Nihon | 661-867-2555 | 661-867-2698 |
 | Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 
 Note: Please indicate that you are using the MAX1747 when contacting these component suppliers.
@@ -115,10 +115,10 @@ The MAX1747 EV kit features a shutdown mode that reduces the EV kit's quiescent 
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | SHDN PIN                | OUTPUT                                   |
-|------------------|-------------------------|------------------------------------------|
-| None             | Connected to VIN via R8 | MAX1747 enabled, operation up to 1.23MHz |
-| Installed        | Connected to GND        | Shutdown mode, VOUT = 0                  |
+| SHUNT LOCATION | SHDN PIN | OUTPUT |
+| - | - | - |
+| None | Connected to VIN via R8 | MAX1747 enabled, operation up to 1.23MHz |
+| Installed | Connected to GND | Shutdown mode, VOUT = 0 |
 
 A CMOS open-drain or bipolar open-collector transistor can be connected to the EV kit SHDN pad and ground to  control  the  shutdown mode. The shunt for jumper JU1 must be removed for this feature to function.
 
@@ -132,10 +132,10 @@ The MAX1747 EV kit features an option to choose which voltage source feeds the l
 
 Table 2. Jumper JU2 Functions
 
-| SHUNT LOCATION   | SUPN PIN          | OPERATING MODE                                             |
-|------------------|-------------------|------------------------------------------------------------|
-| 1, 2             | Connected to VOUT | VOUT voltage source feeds low-current negative input       |
-| 2, 3             | Connected to VIN  | Input voltage source, VIN feeds low-current negative input |
+| SHUNT LOCATION | SUPN PIN | OPERATING MODE |
+| - | - | - |
+| 1, 2 | Connected to VOUT | VOUT voltage source feeds low-current negative input |
+| 2, 3 | Connected to VIN | Input voltage source, VIN feeds low-current negative input |
 
 ## Low-Current Positive Voltage Efficiency
 
@@ -143,10 +143,10 @@ The MAX1747 EV kit features an option to improve the low-current positive charge
 
 Table 3. Jumper JU3 Functions
 
-| SHUNT LOCATION   | DIODE D1          | OPERATING MODE          |
-|------------------|-------------------|-------------------------|
-| 1, 2             | Connected to VOUT | VP > 10V; VOUT feeds D1 |
-| 2, 3             | Connected to VIN  | VP < 10V; VIN feeds D1  |
+| SHUNT LOCATION | DIODE D1 | OPERATING MODE |
+| - | - | - |
+| 1, 2 | Connected to VOUT | VP > 10V; VOUT feeds D1 |
+| 2, 3 | Connected to VIN | VP < 10V; VIN feeds D1 |
 
 ## Evaluating Other Output Voltages
 

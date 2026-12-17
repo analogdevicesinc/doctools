@@ -27,9 +27,9 @@ The case outline is as follows:
 
 Figure 1 - Functional Block Diagram
 
-| Outline Letter   | Descriptive Designator   | Terminals   | Lead Finish   | Package style                         |
-|------------------|--------------------------|-------------|---------------|---------------------------------------|
-| X                | FR-16-2                  | 16 Lead     | Gold          | Glass/Metal Hermetic Leaded SMT (G16) |
+| Outline Letter | Descriptive Designator | Terminals | Lead Finish | Package style |
+| - | - | - | - | - |
+| X | FR-16-2 | 16 Lead | Gold | Glass/Metal Hermetic Leaded SMT (G16) |
 
 <!-- image -->
 
@@ -43,45 +43,45 @@ ADH244S
 
 Figure 2 - Terminal Connections
 
-| Package:X      | Package:X       | Package:X   | Package:X                                                                     | Package:X           |
-|----------------|-----------------|-------------|-------------------------------------------------------------------------------|---------------------|
-| Pin Number     | Terminal Symbol | Pin Type    | Pin Description                                                               | Interface Schematic |
-| 1              | GND             | Power       | RF/DC Ground 1/                                                               |                     |
-| 2              | RF4             | RF Output   | This pin is DC coupled and matched to 50 Ohms. Blocking capacitor is required |                     |
-| 3              | GND             | Power       | RF/DC Ground 1/                                                               |                     |
-| 4              | RF3             | RF Output   | This pin is DC coupled and matched to 50 Ohms. Blocking capacitor is required |                     |
-| 5              | GND             | Power       | RF/DC Ground 1/                                                               |                     |
-| 6              | VDD             | Power       | Supply Voltage. Typical: +5.0 Vdc ± 10%                                       |                     |
-| 7              | B               | Power       | Control Inputs                                                                |                     |
-| 8              | A               | Power       | See Truth Table (Table III) and TTL/CMOS Control Voltages Table (Table IV)    |                     |
-| 9              | RF2             | RF Output   | This pin is DC coupled and matched to 50 Ohms. Blocking capacitor is required |                     |
-| 10             | GND             | Power       | RF/DC Ground 1/                                                               |                     |
-| 11             | RF1             | RF Output   | This pin is DC coupled and matched to 50 Ohms. Blocking capacitor is required |                     |
-| 12             | GND             | Power       | RF/DC Ground 1/                                                               |                     |
-| 13             | GND             | Power       | RF/DC Ground 1/                                                               |                     |
-| 14             | GND             | Power       | RF/DC Ground 1/                                                               |                     |
-| 15             | RFC             | RF Input    | This pin is DC coupled and matched to 50 Ohms. Blocking capacitor is required |                     |
-| 16             | GND             | Power       | RF/DC Ground 1/                                                               |                     |
-| Package Bottom | GND             | Power       | RF/DC Ground 1/                                                               |                     |
-| Package Lid    |                 | NIC         | No Internal Connection. Package Lid is not connected to RF/DC Ground          |                     |
+| Package:X | Package:X | Package:X | Package:X | Package:X |
+| - | - | - | - | - |
+| Pin Number | Terminal Symbol | Pin Type | Pin Description | Interface Schematic |
+| 1 | GND | Power | RF/DC Ground 1/ |  |
+| 2 | RF4 | RF Output | This pin is DC coupled and matched to 50 Ohms. Blocking capacitor is required |  |
+| 3 | GND | Power | RF/DC Ground 1/ |  |
+| 4 | RF3 | RF Output | This pin is DC coupled and matched to 50 Ohms. Blocking capacitor is required |  |
+| 5 | GND | Power | RF/DC Ground 1/ |  |
+| 6 | VDD | Power | Supply Voltage. Typical: +5.0 Vdc ± 10% |  |
+| 7 | B | Power | Control Inputs |  |
+| 8 | A | Power | See Truth Table (Table III) and TTL/CMOS Control Voltages Table (Table IV) |  |
+| 9 | RF2 | RF Output | This pin is DC coupled and matched to 50 Ohms. Blocking capacitor is required |  |
+| 10 | GND | Power | RF/DC Ground 1/ |  |
+| 11 | RF1 | RF Output | This pin is DC coupled and matched to 50 Ohms. Blocking capacitor is required |  |
+| 12 | GND | Power | RF/DC Ground 1/ |  |
+| 13 | GND | Power | RF/DC Ground 1/ |  |
+| 14 | GND | Power | RF/DC Ground 1/ |  |
+| 15 | RFC | RF Input | This pin is DC coupled and matched to 50 Ohms. Blocking capacitor is required |  |
+| 16 | GND | Power | RF/DC Ground 1/ |  |
+| Package Bottom | GND | Power | RF/DC Ground 1/ |  |
+| Package Lid |  | NIC | No Internal Connection. Package Lid is not connected to RF/DC Ground |  |
 
 1/ The package bottom has an exposed metal paddle that must also be connected to RF/DC ground.
 
 ## 4.0 Specifications
 
-| Bias Voltage Range (VDD)………………………………………………………….….+7.0Vdc Control Input Voltage Range (A& B) ………………………………………………….-0.5Vdcto(VDD + 1 ChannelTemperature……………………………………………………...……………150°C Thermal Resistance (Insertion Loss Path) …………………………...………….……137.8 ° C/W Thermal Resistance (Terminated Path)…………………………………………….….295.7 ° C/W StorageTemperature…………………………………………………………………….-65°Cto+150°C Maximum Input Power (VDD = +5 Vdc & 0.05 GHz - 0.5 GHz) …………………….+20dBm Maximum Input Power (VDD = +5 Vdc & 0.5 GHz - 4 GHz) …………………...…… +27 dBm   |
-|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Recommended Operating Conditions                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| ESD Sensitivity(HBM)……………………………………………………………………Class0(<250V)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| Positive Supply Voltage(VDD)………………………………………………………….+5.0Vdc                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| Ambient Operating Temperature Range (T ) …………………………………….……-40°Cto+85 °C                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| A                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| Positive Supply Current(IDD)…………………………………………………….……+3.0mA                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-| Return Loss 'On-State' (RL ON ) (DC - 3.5 GHz)………………………………….….18dB                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| Return Loss 'On-State' (RL ON ) (DC - 4.0 GHz)………………………….………….13dB                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| Return Loss RF1-RF4 'Off-State' (RL OFF ) (0.2 GHz - 4.0 GHz) ……....……...…. 10 dB                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| tRISE, tFALL (10/90% RF) (DC - 4.0GHz)……………………………………….….40ns                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| tON, tOFF (50% A/B to 10/90% RF) (DC - 4.0 GHz)……………………………….150ns                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| Bias Voltage Range (VDD)………………………………………………………….….+7.0Vdc Control Input Voltage Range (A& B) ………………………………………………….-0.5Vdcto(VDD + 1 ChannelTemperature……………………………………………………...……………150°C Thermal Resistance (Insertion Loss Path) …………………………...………….……137.8 ° C/W Thermal Resistance (Terminated Path)…………………………………………….….295.7 ° C/W StorageTemperature…………………………………………………………………….-65°Cto+150°C Maximum Input Power (VDD = +5 Vdc & 0.05 GHz - 0.5 GHz) …………………….+20dBm Maximum Input Power (VDD = +5 Vdc & 0.5 GHz - 4 GHz) …………………...…… +27 dBm |
+| - |
+| Recommended Operating Conditions |
+| ESD Sensitivity(HBM)……………………………………………………………………Class0(<250V) |
+| Positive Supply Voltage(VDD)………………………………………………………….+5.0Vdc |
+| Ambient Operating Temperature Range (T ) …………………………………….……-40°Cto+85 °C |
+| A |
+| Positive Supply Current(IDD)…………………………………………………….……+3.0mA |
+| Return Loss 'On-State' (RL ON ) (DC - 3.5 GHz)………………………………….….18dB |
+| Return Loss 'On-State' (RL ON ) (DC - 4.0 GHz)………………………….………….13dB |
+| Return Loss RF1-RF4 'Off-State' (RL OFF ) (0.2 GHz - 4.0 GHz) ……....……...…. 10 dB |
+| tRISE, tFALL (10/90% RF) (DC - 4.0GHz)……………………………………….….40ns |
+| tON, tOFF (50% A/B to 10/90% RF) (DC - 4.0 GHz)……………………………….150ns |
 
 1/ Stresses above those listed under Absolute Maximum Ratings may cause permanent damage to the device.  This is a stress rating only; functional operation of the device at these or any other conditions outside of those indicated in the operation sections of this specification is not implied.  Exposure to absolute maximum ratings for extended periods may affect device reliability.
 
@@ -89,27 +89,27 @@ Figure 2 - Terminal Connections
 
 ## TABLE I - ELECTRICAL PERFORMANCE CHARACTERISTICS
 
-| Parameter                                    | Symbol                                       | Conditions 1/ Unless otherwise specified     | GroupA Subgroups                             | Limits                                       | Limits                                       | Units                                        |
-|----------------------------------------------|----------------------------------------------|----------------------------------------------|----------------------------------------------|----------------------------------------------|----------------------------------------------|----------------------------------------------|
-| See notes at end of table                    |                                              |                                              |                                              | Min                                          | Max                                          |                                              |
+| Parameter | Symbol | Conditions 1/ Unless otherwise specified | GroupA Subgroups | Limits | Limits | Units |
+| - | - | - | - | - | - | - |
+| See notes at end of table |  |  |  | Min | Max |  |
 | Frequency = 0.1 GHzContinuous Wave(CW) Input | Frequency = 0.1 GHzContinuous Wave(CW) Input | Frequency = 0.1 GHzContinuous Wave(CW) Input | Frequency = 0.1 GHzContinuous Wave(CW) Input | Frequency = 0.1 GHzContinuous Wave(CW) Input | Frequency = 0.1 GHzContinuous Wave(CW) Input | Frequency = 0.1 GHzContinuous Wave(CW) Input |
-| Insertion Loss                               | IL                                           | RFC P IN = -25 dBm                           | 4, 5, 6                                      |                                              | 1.1                                          | dB                                           |
-| Isolation                                    | ISO                                          | RFC P IN = -25 dBm                           | 4, 5, 6                                      | 40                                           |                                              | dB                                           |
-| Input Power for 1dB Compression 2/           | IP1dB                                        |                                              | 7, 8A, 8B                                    | 21                                           |                                              | dBm                                          |
+| Insertion Loss | IL | RFC P IN = -25 dBm | 4, 5, 6 |  | 1.1 | dB |
+| Isolation | ISO | RFC P IN = -25 dBm | 4, 5, 6 | 40 |  | dB |
+| Input Power for 1dB Compression 2/ | IP1dB |  | 7, 8A, 8B | 21 |  | dBm |
 | Frequency = 0.5 GHzContinuous Wave(CW) Input | Frequency = 0.5 GHzContinuous Wave(CW) Input | Frequency = 0.5 GHzContinuous Wave(CW) Input | Frequency = 0.5 GHzContinuous Wave(CW) Input | Frequency = 0.5 GHzContinuous Wave(CW) Input | Frequency = 0.5 GHzContinuous Wave(CW) Input | Frequency = 0.5 GHzContinuous Wave(CW) Input |
-| Input Third Order Intercept 3/4/             | IIP3                                         |                                              | 4                                            | 43                                           |                                              | dBm                                          |
+| Input Third Order Intercept 3/4/ | IIP3 |  | 4 | 43 |  | dBm |
 | Frequency = 2.0 GHzContinuous Wave(CW) Input | Frequency = 2.0 GHzContinuous Wave(CW) Input | Frequency = 2.0 GHzContinuous Wave(CW) Input | Frequency = 2.0 GHzContinuous Wave(CW) Input | Frequency = 2.0 GHzContinuous Wave(CW) Input | Frequency = 2.0 GHzContinuous Wave(CW) Input | Frequency = 2.0 GHzContinuous Wave(CW) Input |
-| Insertion Loss                               | IL                                           | RFC P IN = -25 dBm                           | 4, 5, 6                                      |                                              | 1.2                                          | dB                                           |
-| Isolation                                    | ISO                                          | RFC P IN = -25 dBm                           | 4, 5, 6                                      | 35                                           |                                              | dB                                           |
-| Input Power for 1dB Compression 2/           | IP1dB                                        |                                              | 7, 8A, 8B                                    | 21                                           |                                              | dBm                                          |
-| Input Third Order Intercept 3/4/             | IIP3                                         |                                              | 4                                            | 43                                           |                                              | dBm                                          |
+| Insertion Loss | IL | RFC P IN = -25 dBm | 4, 5, 6 |  | 1.2 | dB |
+| Isolation | ISO | RFC P IN = -25 dBm | 4, 5, 6 | 35 |  | dB |
+| Input Power for 1dB Compression 2/ | IP1dB |  | 7, 8A, 8B | 21 |  | dBm |
+| Input Third Order Intercept 3/4/ | IIP3 |  | 4 | 43 |  | dBm |
 | Frequency = 4.0 GHzContinuous Wave(CW) Input | Frequency = 4.0 GHzContinuous Wave(CW) Input | Frequency = 4.0 GHzContinuous Wave(CW) Input | Frequency = 4.0 GHzContinuous Wave(CW) Input | Frequency = 4.0 GHzContinuous Wave(CW) Input | Frequency = 4.0 GHzContinuous Wave(CW) Input | Frequency = 4.0 GHzContinuous Wave(CW) Input |
-| Insertion Loss                               | IL                                           | RFC P IN = -25 dBm                           | 4, 5, 6                                      |                                              | 2                                            | dB                                           |
-| Isolation                                    | ISO                                          | RFC P IN = -25 dBm                           | 4, 5, 6                                      | 22                                           |                                              | dB                                           |
-| Input Power for 1dB Compression 2/           | IP1dB                                        |                                              | 7, 8A, 8B                                    | 21                                           |                                              | dBm                                          |
-| Input Third Order Intercept 3/4/             | IIP3                                         |                                              | 4                                            | 40                                           |                                              | dBm                                          |
-| Power Supplies                               | Power Supplies                               | Power Supplies                               | Power Supplies                               | Power Supplies                               | Power Supplies                               | Power Supplies                               |
-| VDD Supply Current                           | IDD                                          | No Signal at RFC, RF1 - RF4                  | 1, 2, 3                                      |                                              | 7                                            | mA                                           |
+| Insertion Loss | IL | RFC P IN = -25 dBm | 4, 5, 6 |  | 2 | dB |
+| Isolation | ISO | RFC P IN = -25 dBm | 4, 5, 6 | 22 |  | dB |
+| Input Power for 1dB Compression 2/ | IP1dB |  | 7, 8A, 8B | 21 |  | dBm |
+| Input Third Order Intercept 3/4/ | IIP3 |  | 4 | 40 |  | dBm |
+| Power Supplies | Power Supplies | Power Supplies | Power Supplies | Power Supplies | Power Supplies | Power Supplies |
+| VDD Supply Current | IDD | No Signal at RFC, RF1 - RF4 | 1, 2, 3 |  | 7 | mA |
 
 TABLE I Notes:
 
@@ -123,13 +123,13 @@ TABLE I Notes:
 
 ## TABLE IIA - ELECTRICAL TEST REQUIREMENTS
 
-| Test Requirements                       | Subgroups (in accordance with MIL- PRF-38535, Table III)   |
-|-----------------------------------------|------------------------------------------------------------|
-| Interim Electrical Parameters           | 1, 4                                                       |
-| Final Electrical Parameters             | 1, 4 1/ 2/                                                 |
-| Group A Test Requirements               | 1, 2, 3, 4, 5, 6                                           |
-| Group C end-point electrical parameters | 1, 4 2/                                                    |
-| Group Dend-point electrical parameters  | 1, 4                                                       |
+| Test Requirements | Subgroups (in accordance with MIL- PRF-38535, Table III) |
+| - | - |
+| Interim Electrical Parameters | 1, 4 |
+| Final Electrical Parameters | 1, 4 1/ 2/ |
+| Group A Test Requirements | 1, 2, 3, 4, 5, 6 |
+| Group C end-point electrical parameters | 1, 4 2/ |
+| Group Dend-point electrical parameters | 1, 4 |
 
 TABLE IIA Notes:
 
@@ -139,10 +139,10 @@ TABLE IIA Notes:
 
 ## TABLE IIB - BURN-IN/LIFE TEST DELTA LIMITS 1/2/
 
-| Parameter          | Test Conditions   | Symbol   | Delta   | Units   |
-|--------------------|-------------------|----------|---------|---------|
-| Insertion Loss     | 3/                | IL       | ± 1     | dB      |
-| VDD Supply Current | 4/                | IDD      | ± 10    | %       |
+| Parameter | Test Conditions | Symbol | Delta | Units |
+| - | - | - | - | - |
+| Insertion Loss | 3/ | IL | ± 1 | dB |
+| VDD Supply Current | 4/ | IDD | ± 10 | % |
 
 TABLE IIB Notes:
 
@@ -156,20 +156,20 @@ TABLE IIB Notes:
 
 TABLE III - TRUTH TABLE
 
-| Control Input   | Control Input   | Signal Path State   |
-|-----------------|-----------------|---------------------|
-| A               | B               | RFC to:             |
-| Low             | Low             | RF1                 |
-| High            | Low             | RF2                 |
-| Low             | High            | RF3                 |
-| High            | High            | RF4                 |
+| Control Input | Control Input | Signal Path State |
+| - | - | - |
+| A | B | RFC to: |
+| Low | Low | RF1 |
+| High | Low | RF2 |
+| Low | High | RF3 |
+| High | High | RF4 |
 
 TABLE IV - TTL/CMOS CONTROL VOLTAGES
 
-| State   | Bias Condition                 |
-|---------|--------------------------------|
-| Low     | 0 Vdc to +0.8 Vdc @5µATyp.     |
-| High    | +2.0 Vdc to +5.0 Vdc @70µATyp. |
+| State | Bias Condition |
+| - | - |
+| Low | 0 Vdc to +0.8 Vdc @5µATyp. |
+| High | +2.0 Vdc to +5.0 Vdc @70µATyp. |
 
 ## 5.0 Burn-In Life Test, and Radiation
 
@@ -202,13 +202,13 @@ The G16 package and outline dimensions can be found at http://www.analog.com or 
 
 ## ORDERING GUIDE
 
-| Model         | Temperature Range   | Package Description              | Package Option   |
-|---------------|---------------------|----------------------------------|------------------|
-| ADH244-701G16 | -40 °C to +85 °C    | 16 Lead Glass/Metal Hermetic SMT | G16 (FR-16-2)    |
+| Model | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| ADH244-701G16 | -40 °C to +85 °C | 16 Lead Glass/Metal Hermetic SMT | G16 (FR-16-2) |
 
-| Revision History   | Revision History      | Revision History   |
-|--------------------|-----------------------|--------------------|
-| Rev                | Description of Change | Date               |
-| A                  | Initial Release       | 03/24/2021         |
+| Revision History | Revision History | Revision History |
+| - | - | - |
+| Rev | Description of Change | Date |
+| A | Initial Release | 03/24/2021 |
 
 <!-- image -->

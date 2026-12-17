@@ -38,52 +38,52 @@ Hardware Version V1.0 | Document Revision V1.00 • 2021-Feb-04
 
 ## Contents
 
-| Order Codes                                                                                                                                                                                                                                                                                  |                                                                                                                                                                                                                                                                                              | 6      |
-|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|
-|                                                                                                                                                                                                                                                                                              |                                                                                                                                                                                                                                                                                              | 7      |
-| Principles of Operation / Key Concepts General Device Architecture . . .                                                                                                                                                                                                                     | . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                                                                                                            | 7 7    |
-| . EtherCAT Slave Controller . . . . .                                                                                                                                                                                                                                                        | . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                                                                                                                  |        |
-| . . . Microcontroller and Firmware Stack . . . . . . . . . . . .                                                                                                                                                                                                                             | . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                                                                                                                  | 7      |
-| Servo/FOC Controller . Flexible Sensor Engine                                                                                                                                                                                                                                                | . . . . . . . . . . . . . . . . . .                                                                                                                                                                                                                                                          | 8      |
-| . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                                                                                                    | . . . . . . . . . . . . . . . . . .                                                                                                                                                                                                                                                          | 8      |
-| Communication Interfaces                                                                                                                                                                                                                                                                     | . . . . . . . . . . . . . . . . . .                                                                                                                                                                                                                                                          | 9      |
-| Software- and Tool-Support . . . Device Pin De/uniFB01nitions                                                                                                                                                                                                                                | . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                                                                                                          | 9      |
-|                                                                                                                                                                                                                                                                                              |                                                                                                                                                                                                                                                                                              | 12 12  |
-|                                                                                                                                                                                                                                                                                              | . . . . . . . . . . . . . . . . . .                                                                                                                                                                                                                                                          |        |
-| Pinout and Pin Coordinates of Pin Numbers and Signal Descriptions . .                                                                                                                                                                                                                        | . . . . . . . . . . . . . . . . . .                                                                                                                                                                                                                                                          |        |
-| TMC8670-BA . . . .                                                                                                                                                                                                                                                                           | TMC8670-BA . . . .                                                                                                                                                                                                                                                                           | 12     |
-|                                                                                                                                                                                                                                                                                              |                                                                                                                                                                                                                                                                                              | 20 20  |
-| Device Usage and Handling Reference Clock . . . . . . . . . . . . . . . . . . . . . . . . . . . Ethernet PHY Connection . . . . . . . . . . . . . . . . . . . . .                                                                                                                            | . . . . . . . . .                                                                                                                                                                                                                                                                            |        |
-|                                                                                                                                                                                                                                                                                              | . . .                                                                                                                                                                                                                                                                                        | 20     |
-| . . . . . . External Circuitry and Applications Examples . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                   | . . .                                                                                                                                                                                                                                                                                        | 22     |
-| 5.3.1                                                                                                                                                                                                                                                                                        | Supply and Filtering . . . Status LED Circuit . .                                                                                                                                                                                                                                            | 22 22  |
-| 5.3.2 5.3.3                                                                                                                                                                                                                                                                                  | . . . . . . . . . . . . . . . . . . . . . . . . . . . . SII EEPROM Circuit . . . . . . . . . . . . . . . . .                                                                                                                                                                                 | 23     |
-| . . . . . . . . . . . . Incremental Encoder Connection . . . . . . . . . Incremental ABN Encoder . . . . . . . .                                                                                                                                                                             | . . . . . . . . . . . . . . . . .                                                                                                                                                                                                                                                            | 24     |
-| 5.4.1                                                                                                                                                                                                                                                                                        | . . . . . . . . . . . . . . . . .                                                                                                                                                                                                                                                            | 24     |
-| 5.4.2                                                                                                                                                                                                                                                                                        | Secondary Incremental ABN Encoder . . . . . . . . . . . . . . . . . . Open Loop Encoder . . . . . . . . . .                                                                                                                                                                                  | 26 26  |
-| 5.4.3 Hall                                                                                                                                                                                                                                                                                   | . . . . . . . . . . . . . . . . . .                                                                                                                                                                                                                                                          |        |
-| Signal Connection . . . . . . . . . . Digital Hall Sensor Interface                                                                                                                                                                                                                          | . .                                                                                                                                                                                                                                                                                          | 27     |
-| 5.5.1                                                                                                                                                                                                                                                                                        | . . . . . . . . . . . . . . . . . . . . with optional Interim Position Interpolation Digital Hall Sensor - Interim Position Interpolation . . . . . . . .                                                                                                                                    | 27 28  |
-| 5.5.2                                                                                                                                                                                                                                                                                        | . . Filtering . . . . .                                                                                                                                                                                                                                                                      |        |
-| 5.5.3                                                                                                                                                                                                                                                                                        | Digital Hall Sensors - Masking and . . . . . . . . . Digital                                                                                                                                                                                                                                 | 28     |
-| 5.5.4                                                                                                                                                                                                                                                                                        | . Hall Sensors together with Incremental Encoder . . . . . . . . . .                                                                                                                                                                                                                         | 28     |
-| ADC Interfaces . . . . . . . . . . . . . . . . . . . . . . . . . 5.6.1 ADC Interface - Delta Sigma Modulator . . . . .                                                                                                                                                                       | . . . . . . . . .                                                                                                                                                                                                                                                                            | 29     |
-|                                                                                                                                                                                                                                                                                              | . . . . . . . . . . . . ADC . . . . . . . .                                                                                                                                                                                                                                                  | 29 30  |
-| 5.6.2                                                                                                                                                                                                                                                                                        | ADC Interface - SPI                                                                                                                                                                                                                                                                          | 30     |
-| 5.6.3 5.6.4                                                                                                                                                                                                                                                                                  | . . . . . . . . . . . . . . . . . . Analog Hall and Analog Encoder Interface (SinCos of 0°90° or 0°120°240°) Analog Position Decoder (SinCos of 0°90° or 0°120°240°) . . . . . .                                                                                                             | 31     |
-| Brake Chopper Connection . Interfaces . . . . . . . .                                                                                                                                                                                                                                        | . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                                                                                                      | 31     |
-| UART UART                                                                                                                                                                                                                                                                                    | . . . . . . . . . . . . . . . .                                                                                                                                                                                                                                                              | 32     |
-| . . . . . . . . . . . . 5.8.1 Software Interface for TMCL-IDE . . . . .                                                                                                                                                                                                                      | . . . . . . . . . . . . . . . .                                                                                                                                                                                                                                                              | 32     |
-| 5.8.2                                                                                                                                                                                                                                                                                        | UART Hardware Register Interface . . . . . . . . . . . . . . . .                                                                                                                                                                                                                             | 32     |
-|                                                                                                                                                                                                                                                                                              |                                                                                                                                                                                                                                                                                              | 34 34  |
-| FOC Basics Why FOC? . . . . . . . . . . . . What                                                                                                                                                                                                                                             | . . . . . . . . . . . . . . . . . . . .                                                                                                                                                                                                                                                      | 34     |
-| . . . . . . . is FOC? . . . . . . . . . . . . . . . . . . Why .                                                                                                                                                                                                                              | . . . . . . . . . . . . . . . . . . . .                                                                                                                                                                                                                                                      |        |
-| FOC as pure Hardware Solution? . . . . . . .                                                                                                                                                                                                                                                 | . . . . . . . . . . . . . . . . . . . .                                                                                                                                                                                                                                                      | 34     |
-| How does FOC work? . . . . . . . What .                                                                                                                                                                                                                                                      | . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                                                                                                                    | 35     |
-| is required for FOC? . . .                                                                                                                                                                                                                                                                   | is required for FOC? . . .                                                                                                                                                                                                                                                                   | 35 36  |
-| . . . . . . . . . . . . . . . . . . . . . . . . . . 6.5.1 Coordinate Transformations - Clarke, Park, iClarke iPark . . . . . . . 6.5.2 Measurement of Stator Coil Currents . . . . . . . . . . . . . . . . . . 6.5.3 Stator Coil Currents I_U, I_V, I_W and Association to Terminal Voltages | . . . . . . . . . . . . . . . . . . . . . . . . . . 6.5.1 Coordinate Transformations - Clarke, Park, iClarke iPark . . . . . . . 6.5.2 Measurement of Stator Coil Currents . . . . . . . . . . . . . . . . . . 6.5.3 Stator Coil Currents I_U, I_V, I_W and Association to Terminal Voltages | 36     |
-|                                                                                                                                                                                                                                                                                              | . . . . . . .                                                                                                                                                                                                                                                                                | U_W 36 |
-| 6.5.4                                                                                                                                                                                                                                                                                        | Measurement of Rotor Angle . . . . . . . . . . . . . . . .                                                                                                                                                                                                                                   | 37     |
+| Order Codes |  | 6 |
+| - | - | - |
+|  |  | 7 |
+| Principles of Operation / Key Concepts General Device Architecture . . . | . . . . . . . . . . . . . . . . . . . . . . . . . | 7 7 |
+| . EtherCAT Slave Controller . . . . . | . . . . . . . . . . . . . . . . . . . . . . |  |
+| . . . Microcontroller and Firmware Stack . . . . . . . . . . . . | . . . . . . . . . . . . . . . . . . . . . . | 7 |
+| Servo/FOC Controller . Flexible Sensor Engine | . . . . . . . . . . . . . . . . . . | 8 |
+| . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . . . . . . . . . . | 8 |
+| Communication Interfaces | . . . . . . . . . . . . . . . . . . | 9 |
+| Software- and Tool-Support . . . Device Pin De/uniFB01nitions | . . . . . . . . . . . . . . . . . . . . . . . . . . | 9 |
+|  |  | 12 12 |
+|  | . . . . . . . . . . . . . . . . . . |  |
+| Pinout and Pin Coordinates of Pin Numbers and Signal Descriptions . . | . . . . . . . . . . . . . . . . . . |  |
+| TMC8670-BA . . . . | TMC8670-BA . . . . | 12 |
+|  |  | 20 20 |
+| Device Usage and Handling Reference Clock . . . . . . . . . . . . . . . . . . . . . . . . . . . Ethernet PHY Connection . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . |  |
+|  | . . . | 20 |
+| . . . . . . External Circuitry and Applications Examples . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . | 22 |
+| 5.3.1 | Supply and Filtering . . . Status LED Circuit . . | 22 22 |
+| 5.3.2 5.3.3 | . . . . . . . . . . . . . . . . . . . . . . . . . . . . SII EEPROM Circuit . . . . . . . . . . . . . . . . . | 23 |
+| . . . . . . . . . . . . Incremental Encoder Connection . . . . . . . . . Incremental ABN Encoder . . . . . . . . | . . . . . . . . . . . . . . . . . | 24 |
+| 5.4.1 | . . . . . . . . . . . . . . . . . | 24 |
+| 5.4.2 | Secondary Incremental ABN Encoder . . . . . . . . . . . . . . . . . . Open Loop Encoder . . . . . . . . . . | 26 26 |
+| 5.4.3 Hall | . . . . . . . . . . . . . . . . . . |  |
+| Signal Connection . . . . . . . . . . Digital Hall Sensor Interface | . . | 27 |
+| 5.5.1 | . . . . . . . . . . . . . . . . . . . . with optional Interim Position Interpolation Digital Hall Sensor - Interim Position Interpolation . . . . . . . . | 27 28 |
+| 5.5.2 | . . Filtering . . . . . |  |
+| 5.5.3 | Digital Hall Sensors - Masking and . . . . . . . . . Digital | 28 |
+| 5.5.4 | . Hall Sensors together with Incremental Encoder . . . . . . . . . . | 28 |
+| ADC Interfaces . . . . . . . . . . . . . . . . . . . . . . . . . 5.6.1 ADC Interface - Delta Sigma Modulator . . . . . | . . . . . . . . . | 29 |
+|  | . . . . . . . . . . . . ADC . . . . . . . . | 29 30 |
+| 5.6.2 | ADC Interface - SPI | 30 |
+| 5.6.3 5.6.4 | . . . . . . . . . . . . . . . . . . Analog Hall and Analog Encoder Interface (SinCos of 0°90° or 0°120°240°) Analog Position Decoder (SinCos of 0°90° or 0°120°240°) . . . . . . | 31 |
+| Brake Chopper Connection . Interfaces . . . . . . . . | . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 31 |
+| UART UART | . . . . . . . . . . . . . . . . | 32 |
+| . . . . . . . . . . . . 5.8.1 Software Interface for TMCL-IDE . . . . . | . . . . . . . . . . . . . . . . | 32 |
+| 5.8.2 | UART Hardware Register Interface . . . . . . . . . . . . . . . . | 32 |
+|  |  | 34 34 |
+| FOC Basics Why FOC? . . . . . . . . . . . . What | . . . . . . . . . . . . . . . . . . . . | 34 |
+| . . . . . . . is FOC? . . . . . . . . . . . . . . . . . . Why . | . . . . . . . . . . . . . . . . . . . . |  |
+| FOC as pure Hardware Solution? . . . . . . . | . . . . . . . . . . . . . . . . . . . . | 34 |
+| How does FOC work? . . . . . . . What . | . . . . . . . . . . . . . . . . . . . . . | 35 |
+| is required for FOC? . . . | is required for FOC? . . . | 35 36 |
+| . . . . . . . . . . . . . . . . . . . . . . . . . . 6.5.1 Coordinate Transformations - Clarke, Park, iClarke iPark . . . . . . . 6.5.2 Measurement of Stator Coil Currents . . . . . . . . . . . . . . . . . . 6.5.3 Stator Coil Currents I_U, I_V, I_W and Association to Terminal Voltages | . . . . . . . . . . . . . . . . . . . . . . . . . . 6.5.1 Coordinate Transformations - Clarke, Park, iClarke iPark . . . . . . . 6.5.2 Measurement of Stator Coil Currents . . . . . . . . . . . . . . . . . . 6.5.3 Stator Coil Currents I_U, I_V, I_W and Association to Terminal Voltages | 36 |
+|  | . . . . . . . | U_W 36 |
+| 6.5.4 | Measurement of Rotor Angle . . . . . . . . . . . . . . . . | 37 |
 
 5
 
@@ -107,54 +107,54 @@ Measured Rotor Angle vs. Magnetic Axis of Rotor vs. Magnetic Axis ot Stator
 
 37
 
-| 6.5.6                                                                                                                                                                                                                          | Knowledge of Relevant Motor Parameters and Position Sensor (Encoder) Parameters Proportional Integral (PI) Controllers for Closed Loop Current Control . . . . . . . .                                                         | 38         |
-|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
-| 6.5.7 6.5.8                                                                                                                                                                                                                    |                                                                                                                                                                                                                                | 38 38      |
-|                                                                                                                                                                                                                                | Pulse Width Modulation (PWM) and Space Vector Pulse Width Modulation (SVPWM) Orientations, Models of Motors, and Coordinate Transformations . . . . . . . . .                                                                  | 39         |
-| 6.5.9                                                                                                                                                                                                                          | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                  | . 39       |
-| 6.6 FOC23 Engine                                                                                                                                                                                                               | . . . . . . . .                                                                                                                                                                                                                | .          |
-| 6.6.1                                                                                                                                                                                                                          | PI Controllers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                     | . 40       |
-| 6.6.2 6.6.3                                                                                                                                                                                                                    | . . . . . . . . . . . PI Controller Calculations - Classic . . . . . . . . . . . . . . . . . . . . . . PI Controller Calculations -                                                                                            | . 40       |
-| 6.6.4                                                                                                                                                                                                                          | Structure . Advanced Structure . . . . . . . . . . . . . . . . . . . . . PI Controller - Clipping . . . . . . . . . . . . . .                                                                                                  | . 40       |
-|                                                                                                                                                                                                                                | . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                                                    | . 41       |
-| 6.6.5                                                                                                                                                                                                                          | PI Flux & PI Torque Controller . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . PI Velocity Controller . . . . .                                                                                                  | . 42       |
-| 6.6.6                                                                                                                                                                                                                          | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . P Position Controller .                                                                                                                                        | . 42       |
-| 6.6.7 6.6.8                                                                                                                                                                                                                    | . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                                          | . 43 43    |
-|                                                                                                                                                                                                                                | . . . . . . . . . Inner FOC Control Loop - Flux & Torque . . . . . . . . . . . . .                                                                                                                                             | .          |
-| 6.6.9 6.6.10                                                                                                                                                                                                                   | . . . . . . . . . . . . FOC Transformations and PI(D) for control of Flux & Torque . . . . . . . . . . . . . Motion Modes . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                              | . 43       |
-| EtherCAT                                                                                                                                                                                                                       | . . . . . . . . . . . . .                                                                                                                                                                                                      | . 44       |
-|                                                                                                                                                                                                                                |                                                                                                                                                                                                                                | 46 46      |
-| Slave Controller Description General EtherCAT Information . . . . . . . . . . . . . . . . . . . . . . . . . . . . EtherCAT Register Overview . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                         | . . . . . . . .                                                                                                                                                                                                                | . 47       |
-|                                                                                                                                                                                                                                | . . . . . . . .                                                                                                                                                                                                                | .          |
-| . EtherCAT Register Set . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                        | . . . . . . . .                                                                                                                                                                                                                | . 53       |
-| 7.3.1                                                                                                                                                                                                                          | ESC Information . . . . . . . . Station                                                                                                                                                                                        | . 53 57    |
-| 7.3.2                                                                                                                                                                                                                          | Address . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                        | .          |
-| 7.3.3 7.3.4                                                                                                                                                                                                                    | Write Protection . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                               | . 58 60    |
-| 7.3.5                                                                                                                                                                                                                          | Data Link Layer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Application Layer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                  | . . 64     |
-| 7.3.6                                                                                                                                                                                                                          | PDI . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Interrupts                                                                                                                   | . 67 71    |
-| 7.3.7                                                                                                                                                                                                                          | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                | .          |
-|                                                                                                                                                                                                                                | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                            | .          |
-| 7.3.8 7.3.9                                                                                                                                                                                                                    | . Error Counters Watchdogs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                     | 74 . 77    |
-| 7.3.10                                                                                                                                                                                                                         | . . . SII EEPROM Interface . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                               | . 80 84    |
-|                                                                                                                                                                                                                                | . . MII Management Interface . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                               | .          |
-| 7.3.11 7.3.12                                                                                                                                                                                                                  | FMMUs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                          | . 88       |
-| 7.3.13                                                                                                                                                                                                                         | SyncManagers . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                           | . 91       |
-| 7.3.14                                                                                                                                                                                                                         | . . . . . . . . Distributed Clocks Receive Times . . . . . . . . . . . . . . . . . . . . . . . . . Distributed Clocks Time Loop                                                                                                | . 95       |
-| 7.3.15 7.3.16                                                                                                                                                                                                                  | . . . . Control Unit . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                       | . 96       |
-|                                                                                                                                                                                                                                | Distributed Clocks Cyclic Unit Control . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                           | .100 . 101 |
-| 7.3.17 7.3.18                                                                                                                                                                                                                  | Distributed Clocks SYNC Out Unit . Distributed Clocks LATCH In Unit . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                    |            |
-| 7.3.19                                                                                                                                                                                                                         | Distributed Clocks SyncManager Event Times . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                         | .105 .109  |
-|                                                                                                                                                                                                                                | . . . . .                                                                                                                                                                                                                      |            |
-| 7.3.20                                                                                                                                                                                                                         | ESC Speci/uniFB01c . . . . . . .                                                                                                                                                                                               | .110 . 111 |
-| . . . . . . . . . . . . . . . . . . . . . . . . . . 7.3.21 Process Data RAM . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Electrical Ratings . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . . . . . . . . . . . . . . . . . . 7.3.21 Process Data RAM . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Electrical Ratings . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 112        |
-| Absolute Maximum Ratings . . . . Operational Ratings . . . . . . . .                                                                                                                                                           | . . . .                                                                                                                                                                                                                        | .112       |
-|                                                                                                                                                                                                                                | . . . . . . . . . . . . . . . .                                                                                                                                                                                                | .112       |
-| . . . . . . . . . . . . . . . . . . Digital I/Os . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                               | . . . . . . . . . . . . . .                                                                                                                                                                                                    | .113 .113  |
-| . . Power Consumption . . . . . . . . . . . . . . . . . . . . . . . . . . . . Package Thermal Behavior . . . . . . . . . . . . . . . . . . . . . . . .                                                                         | . . . . . . . . . . . . . .                                                                                                                                                                                                    | . 114      |
-|                                                                                                                                                                                                                                | . . . . . . . . . . . . . .                                                                                                                                                                                                    |            |
-| Manufacturing Data Package Dimensions . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                            | Manufacturing Data Package Dimensions . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                            | 115        |
-| . . . . . . . . Marking . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                          | . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                                                    | .115 . 117 |
-| Board and Layout Considerations .                                                                                                                                                                                              | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                              | . 117      |
+| 6.5.6 | Knowledge of Relevant Motor Parameters and Position Sensor (Encoder) Parameters Proportional Integral (PI) Controllers for Closed Loop Current Control . . . . . . . . | 38 |
+| - | - | - |
+| 6.5.7 6.5.8 |  | 38 38 |
+|  | Pulse Width Modulation (PWM) and Space Vector Pulse Width Modulation (SVPWM) Orientations, Models of Motors, and Coordinate Transformations . . . . . . . . . | 39 |
+| 6.5.9 | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 39 |
+| 6.6 FOC23 Engine | . . . . . . . . | . |
+| 6.6.1 | PI Controllers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 40 |
+| 6.6.2 6.6.3 | . . . . . . . . . . . PI Controller Calculations - Classic . . . . . . . . . . . . . . . . . . . . . . PI Controller Calculations - | . 40 |
+| 6.6.4 | Structure . Advanced Structure . . . . . . . . . . . . . . . . . . . . . PI Controller - Clipping . . . . . . . . . . . . . . | . 40 |
+|  | . . . . . . . . . . . . . . . . . . . . . . | . 41 |
+| 6.6.5 | PI Flux & PI Torque Controller . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . PI Velocity Controller . . . . . | . 42 |
+| 6.6.6 | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . P Position Controller . | . 42 |
+| 6.6.7 6.6.8 | . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 43 43 |
+|  | . . . . . . . . . Inner FOC Control Loop - Flux & Torque . . . . . . . . . . . . . | . |
+| 6.6.9 6.6.10 | . . . . . . . . . . . . FOC Transformations and PI(D) for control of Flux & Torque . . . . . . . . . . . . . Motion Modes . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 43 |
+| EtherCAT | . . . . . . . . . . . . . | . 44 |
+|  |  | 46 46 |
+| Slave Controller Description General EtherCAT Information . . . . . . . . . . . . . . . . . . . . . . . . . . . . EtherCAT Register Overview . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . | . 47 |
+|  | . . . . . . . . | . |
+| . EtherCAT Register Set . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . | . 53 |
+| 7.3.1 | ESC Information . . . . . . . . Station | . 53 57 |
+| 7.3.2 | Address . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . |
+| 7.3.3 7.3.4 | Write Protection . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 58 60 |
+| 7.3.5 | Data Link Layer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Application Layer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 64 |
+| 7.3.6 | PDI . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Interrupts | . 67 71 |
+| 7.3.7 | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . |
+|  | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . |
+| 7.3.8 7.3.9 | . Error Counters Watchdogs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 74 . 77 |
+| 7.3.10 | . . . SII EEPROM Interface . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 80 84 |
+|  | . . MII Management Interface . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . |
+| 7.3.11 7.3.12 | FMMUs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 88 |
+| 7.3.13 | SyncManagers . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 91 |
+| 7.3.14 | . . . . . . . . Distributed Clocks Receive Times . . . . . . . . . . . . . . . . . . . . . . . . . Distributed Clocks Time Loop | . 95 |
+| 7.3.15 7.3.16 | . . . . Control Unit . . . . . . . . . . . . . . . . . . . . . . . . . . | . 96 |
+|  | Distributed Clocks Cyclic Unit Control . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | .100 . 101 |
+| 7.3.17 7.3.18 | Distributed Clocks SYNC Out Unit . Distributed Clocks LATCH In Unit . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |
+| 7.3.19 | Distributed Clocks SyncManager Event Times . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | .105 .109 |
+|  | . . . . . |  |
+| 7.3.20 | ESC Speci/uniFB01c . . . . . . . | .110 . 111 |
+| . . . . . . . . . . . . . . . . . . . . . . . . . . 7.3.21 Process Data RAM . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Electrical Ratings . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . . . . . . . . . . . . . . . . . . 7.3.21 Process Data RAM . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Electrical Ratings . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 112 |
+| Absolute Maximum Ratings . . . . Operational Ratings . . . . . . . . | . . . . | .112 |
+|  | . . . . . . . . . . . . . . . . | .112 |
+| . . . . . . . . . . . . . . . . . . Digital I/Os . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . . . . . . | .113 .113 |
+| . . Power Consumption . . . . . . . . . . . . . . . . . . . . . . . . . . . . Package Thermal Behavior . . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . . . . . . | . 114 |
+|  | . . . . . . . . . . . . . . |  |
+| Manufacturing Data Package Dimensions . . . . . . . . . . . . . . . . . . . . . . . | Manufacturing Data Package Dimensions . . . . . . . . . . . . . . . . . . . . . . . | 115 |
+| . . . . . . . . Marking . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . . . . . . . . . . . . . . | .115 . 117 |
+| Board and Layout Considerations . | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 117 |
 
 <!-- image -->
 
@@ -162,12 +162,12 @@ Measured Rotor Angle vs. Magnetic Axis of Rotor vs. Magnetic Axis ot Stator
 
 118
 
-| 11 Figures Index               |     120 |
-|--------------------------------|---------|
-| 12 Tables Index                | 121     |
-| 13 Revision History .          | 123     |
-| 13.1 IC Revision 13.2 Document |   0.123 |
-| . . . . Revision               |   0.123 |
+| 11 Figures Index | 120 |
+| - | - |
+| 12 Tables Index | 121 |
+| 13 Revision History . | 123 |
+| 13.1 IC Revision 13.2 Document | 0.123 |
+| . . . . Revision | 0.123 |
 
 <!-- image -->
 
@@ -207,9 +207,9 @@ Description
 
 ## Trademark and Patents
 
-| TMC8670-BI   | TMC8670 Advanced EtherCAT ® Servo Controller in 325-pin BGA chip scale package with 0.5mm pitch                         | 11mm x 11mm   |
-|--------------|-------------------------------------------------------------------------------------------------------------------------|---------------|
-| TMC8670-EVAL | Evaluation Board for TMC8670-BI, compatible with the modular Landungsbruecke system, RJ45 twisted pair copper interface | 79mm x 85mm   |
+| TMC8670-BI | TMC8670 Advanced EtherCAT ® Servo Controller in 325-pin BGA chip scale package with 0.5mm pitch | 11mm x 11mm |
+| - | - | - |
+| TMC8670-EVAL | Evaluation Board for TMC8670-BI, compatible with the modular Landungsbruecke system, RJ45 twisted pair copper interface | 79mm x 85mm |
 
 Table 1: TMC8670 order codes
 
@@ -346,11 +346,11 @@ Type
 
 Function
 
-| General Signals   | General Signals   | General Signals   | General Signals                                                                                                                   |
-|-------------------|-------------------|-------------------|-----------------------------------------------------------------------------------------------------------------------------------|
-| NRESET            | M9                | I                 | Lowactive system reset, pulluptoVDD_3V3with10K                                                                                    |
-| CLK_25MHZ         | P1                | I                 | 25MHz Reference Clock Input, connect to clock source with <25ppm or better, typically same clock source as used for the ETH PHYs. |
-| CLKOUT_25MHZ      | H17               | O                 |                                                                                                                                   |
+| General Signals | General Signals | General Signals | General Signals |
+| - | - | - | - |
+| NRESET | M9 | I | Lowactive system reset, pulluptoVDD_3V3with10K |
+| CLK_25MHZ | P1 | I | 25MHz Reference Clock Input, connect to clock source with <25ppm or better, typically same clock source as used for the ETH PHYs. |
+| CLKOUT_25MHZ | H17 | O |  |
 
 <!-- image -->
 
@@ -360,27 +360,27 @@ Pin
 
 Type
 
-| EtherCAT SII EEPROM IOs   | EtherCAT SII EEPROM IOs   | EtherCAT SII EEPROM IOs   | EtherCAT SII EEPROM IOs                                                                                                                                                                                                                                              |
-|---------------------------|---------------------------|---------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| PROM_CLK                  | F1                        | O                         | External IIC SII EEPROM clock signal, use 1K pull up resistor to VDD_3V3                                                                                                                                                                                             |
-| PROM_DATA                 | F2                        | I/O                       | External IIC SII EEPROM data signal, use 1k pull up resistor to VDD_3V3                                                                                                                                                                                              |
-| PROM_SIZE                 | K1                        | I, PU                     | Selects between two different EEPROM sizes since the communication protocol for SII EEPROM access changes if a size > 16kBit is used (an additional ad- dress byte is required then). 0 = up to 16kBit EEP- ROM, 1 = 32 kBit-4Mbit EEPROM, has weak internal pull-up |
+| EtherCAT SII EEPROM IOs | EtherCAT SII EEPROM IOs | EtherCAT SII EEPROM IOs | EtherCAT SII EEPROM IOs |
+| - | - | - | - |
+| PROM_CLK | F1 | O | External IIC SII EEPROM clock signal, use 1K pull up resistor to VDD_3V3 |
+| PROM_DATA | F2 | I/O | External IIC SII EEPROM data signal, use 1k pull up resistor to VDD_3V3 |
+| PROM_SIZE | K1 | I, PU | Selects between two different EEPROM sizes since the communication protocol for SII EEPROM access changes if a size > 16kBit is used (an additional ad- dress byte is required then). 0 = up to 16kBit EEP- ROM, 1 = 32 kBit-4Mbit EEPROM, has weak internal pull-up |
 
 EtherCAT Status LEDs
 
 Function
 
-| LED_RUN      | D1   | O   | ESM Run Status LED, connect to green LED (Anode) 0 = LED off, 1 = LED on                    |
-|--------------|------|-----|---------------------------------------------------------------------------------------------|
-| LED_ERR      | D2   | O   | ESM Error Status LED, connect to red LED (Anode) 0 = LED off, 1 = LED on                    |
-| LED_LINK_IN  | E1   | O   | ETH Link In Port Status and Activity, connect to green LED (Anode) 0 = LED off, 1 = LED on  |
-| LED_LINK_OUT | F3   | O   | ETH Link Out Port Status and Activity, connect to green LED (Anode) 0 = LED off, 1 = LED on |
+| LED_RUN | D1 | O | ESM Run Status LED, connect to green LED (Anode) 0 = LED off, 1 = LED on |
+| - | - | - | - |
+| LED_ERR | D2 | O | ESM Error Status LED, connect to red LED (Anode) 0 = LED off, 1 = LED on |
+| LED_LINK_IN | E1 | O | ETH Link In Port Status and Activity, connect to green LED (Anode) 0 = LED off, 1 = LED on |
+| LED_LINK_OUT | F3 | O | ETH Link Out Port Status and Activity, connect to green LED (Anode) 0 = LED off, 1 = LED on |
 
 Distributed Clocks Synchronization
 
-| LATCH_IN0   | K2   | I, PD   | Distributed Clocks Latch Input, has weak internal pull-down   |
-|-------------|------|---------|---------------------------------------------------------------|
-| SYNC_OUT0   | K4   | O       | Distributed Clocks Synchronization Output                     |
+| LATCH_IN0 | K2 | I, PD | Distributed Clocks Latch Input, has weak internal pull-down |
+| - | - | - | - |
+| SYNC_OUT0 | K4 | O | Distributed Clocks Synchronization Output |
 
 <!-- image -->
 
@@ -394,39 +394,39 @@ Function
 
 MII Interface to external ETH PHY (EtherCAT IN Port)
 
-| MII1_LINK   | F18   | I   | Link indication input     |
-|-------------|-------|-----|---------------------------|
-| MII1_RXCLK  | G18   | I   | Receive clock             |
-| MII1_RXD[0] | F19   | I   | Receive data bit 0        |
-| MII1_RXD[1] | F20   | I   | Receive data bit 1        |
-| MII1_RXD[2] | E21   | I   | Receive data bit 2        |
-| MII1_RXD[3] | E20   | I   | Receive data bit 3        |
-| MII1_RXDV   | G21   | I   | Receive data valid signal |
-| MII1_RXER   | G20   | I   | Receive error signal      |
-| MII1_TXCLK  | E18   | I   | Transmit clock            |
-| MII1_TXD[0] | D21   | O   | Transmit data bit 0       |
-| MII1_TXD[1] | C21   | O   | Transmit data bit 1       |
-| MII1_TXD[2] | C20   | O   | Transmit data bit 2       |
-| MII1_TXD[3] | B21   | O   | Transmit data bit 3       |
-| MII1_TX_EN  | E17   | O   | Transmit enable           |
+| MII1_LINK | F18 | I | Link indication input |
+| - | - | - | - |
+| MII1_RXCLK | G18 | I | Receive clock |
+| MII1_RXD[0] | F19 | I | Receive data bit 0 |
+| MII1_RXD[1] | F20 | I | Receive data bit 1 |
+| MII1_RXD[2] | E21 | I | Receive data bit 2 |
+| MII1_RXD[3] | E20 | I | Receive data bit 3 |
+| MII1_RXDV | G21 | I | Receive data valid signal |
+| MII1_RXER | G20 | I | Receive error signal |
+| MII1_TXCLK | E18 | I | Transmit clock |
+| MII1_TXD[0] | D21 | O | Transmit data bit 0 |
+| MII1_TXD[1] | C21 | O | Transmit data bit 1 |
+| MII1_TXD[2] | C20 | O | Transmit data bit 2 |
+| MII1_TXD[3] | B21 | O | Transmit data bit 3 |
+| MII1_TX_EN | E17 | O | Transmit enable |
 
 MII Interface to external ETH PHY (EtherCAT OUT Port)
 
-| MII2_LINK   | K18   | I   | Link indication input     |
-|-------------|-------|-----|---------------------------|
-| MII2_RXCLK  | L18   | I   | Receive clock             |
-| MII2_RXD[0] | N21   | I   | Receive data bit 0        |
-| MII2_RXD[1] | M20   | I   | Receive data bit 1        |
-| MII2_RXD[2] | L20   | I   | Receive data bit 2        |
-| MII2_RXD[3] | L21   | I   | Receive data bit 3        |
-| MII2_RXDV   | N20   | I   | Receive data valid signal |
-| MII2_RXER   | M18   | I   | Receive error signal      |
-| MII2_TXCLK  | J17   | I   | Transmit clock            |
-| MII2_TXD[0] | L19   | O   | Transmit data bit 0       |
-| MII2_TXD[1] | K21   | O   | Transmit data bit 1       |
-| MII2_TXD[2] | J20   | O   | Transmit data bit 2       |
-| MII2_TXD[3] | J21   | O   | Transmit data bit 3       |
-| MII2_TX_EN  | J18   | O   | Transmit enable           |
+| MII2_LINK | K18 | I | Link indication input |
+| - | - | - | - |
+| MII2_RXCLK | L18 | I | Receive clock |
+| MII2_RXD[0] | N21 | I | Receive data bit 0 |
+| MII2_RXD[1] | M20 | I | Receive data bit 1 |
+| MII2_RXD[2] | L20 | I | Receive data bit 2 |
+| MII2_RXD[3] | L21 | I | Receive data bit 3 |
+| MII2_RXDV | N20 | I | Receive data valid signal |
+| MII2_RXER | M18 | I | Receive error signal |
+| MII2_TXCLK | J17 | I | Transmit clock |
+| MII2_TXD[0] | L19 | O | Transmit data bit 0 |
+| MII2_TXD[1] | K21 | O | Transmit data bit 1 |
+| MII2_TXD[2] | J20 | O | Transmit data bit 2 |
+| MII2_TXD[3] | J21 | O | Transmit data bit 3 |
+| MII2_TX_EN | J18 | O | Transmit enable |
 
 <!-- image -->
 
@@ -434,28 +434,28 @@ Name
 
 Pin
 
-| ETH PHY Interface Con/uniFB01guration Pins and Management Interface   | ETH PHY Interface Con/uniFB01guration Pins and Management Interface   | ETH PHY Interface Con/uniFB01guration Pins and Management Interface   | ETH PHY Interface Con/uniFB01guration Pins and Management Interface                             |
-|-----------------------------------------------------------------------|-----------------------------------------------------------------------|-----------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|
-| LINK_POLARITY                                                         | R9                                                                    | I, PD                                                                 | selects polarity of the ETH PHYs link signal: 0 = low active, 1 = high active                   |
-| MII1_TX_SHIFT[0]                                                      | K15                                                                   | I                                                                     | Used for clock shift compensation on TX port                                                    |
-| MII1_TX_SHIFT[1]                                                      | K17                                                                   | I                                                                     | Used for clock shift compensation on TX port                                                    |
-| MII2_TX_SHIFT[0]                                                      | L15                                                                   | I                                                                     | Used for clock shift compensation on TX port                                                    |
-| MII2_TX_SHIFT[1]                                                      | L17                                                                   | I                                                                     | Used for clock shift compensation on TX port                                                    |
-| MCLK                                                                  | H20                                                                   | O                                                                     | PHY management clock, connect all ETH PHYs to this bus                                          |
-| MDIO                                                                  | H21                                                                   | I/O                                                                   | PHY management data, connect all ETH PHYs to this busif required, use4K7pullupresistortoVDD_3V3 |
-| Motor Position Feedback Signals                                       | Motor Position Feedback Signals                                       | Motor Position Feedback Signals                                       | Motor Position Feedback Signals                                                                 |
-| ENC_A                                                                 | N1                                                                    | I, PU                                                                 | incremental encoder signal A                                                                    |
-| ENC_B                                                                 | N2                                                                    | I, PU                                                                 | incremental encoder signal B                                                                    |
-| ENC_N                                                                 | P2                                                                    | I, PU                                                                 | incremental encoder null pulse N                                                                |
-| ENC_2_A                                                               | V6                                                                    | I, PU                                                                 | 2nd incremental encoder signal A                                                                |
-| ENC_2_B                                                               | V7                                                                    | I, PU                                                                 | 2nd incremental encoder signal B                                                                |
-| ENC_2_N                                                               | W6                                                                    | I, PU                                                                 | 2nd incremental encoder null pulse N                                                            |
-| HALL_UX                                                               | M4                                                                    | I, PU                                                                 | digital Hall signal associated to U (H1)                                                        |
-| HALL_V                                                                | N4                                                                    | I, PU                                                                 | digital Hall signal associated to V (H2)                                                        |
-| HALL_WY                                                               | P4                                                                    | I, PU                                                                 | digital Hall signal associated to W(H1)                                                         |
-| ENC_ADC_CSN                                                           | L3                                                                    | O                                                                     | analog encoder SPI ADC LTC2351 CONV                                                             |
-| ENC_ADC_MISO                                                          | L1                                                                    | I                                                                     | analog encoder SPI ADC LTC2351 SDO                                                              |
-| ENC_ADC_SCK                                                           | L2                                                                    | O                                                                     | analog encoder SPI ADC LTC2351 SCK                                                              |
+| ETH PHY Interface Con/uniFB01guration Pins and Management Interface | ETH PHY Interface Con/uniFB01guration Pins and Management Interface | ETH PHY Interface Con/uniFB01guration Pins and Management Interface | ETH PHY Interface Con/uniFB01guration Pins and Management Interface |
+| - | - | - | - |
+| LINK_POLARITY | R9 | I, PD | selects polarity of the ETH PHYs link signal: 0 = low active, 1 = high active |
+| MII1_TX_SHIFT[0] | K15 | I | Used for clock shift compensation on TX port |
+| MII1_TX_SHIFT[1] | K17 | I | Used for clock shift compensation on TX port |
+| MII2_TX_SHIFT[0] | L15 | I | Used for clock shift compensation on TX port |
+| MII2_TX_SHIFT[1] | L17 | I | Used for clock shift compensation on TX port |
+| MCLK | H20 | O | PHY management clock, connect all ETH PHYs to this bus |
+| MDIO | H21 | I/O | PHY management data, connect all ETH PHYs to this busif required, use4K7pullupresistortoVDD_3V3 |
+| Motor Position Feedback Signals | Motor Position Feedback Signals | Motor Position Feedback Signals | Motor Position Feedback Signals |
+| ENC_A | N1 | I, PU | incremental encoder signal A |
+| ENC_B | N2 | I, PU | incremental encoder signal B |
+| ENC_N | P2 | I, PU | incremental encoder null pulse N |
+| ENC_2_A | V6 | I, PU | 2nd incremental encoder signal A |
+| ENC_2_B | V7 | I, PU | 2nd incremental encoder signal B |
+| ENC_2_N | W6 | I, PU | 2nd incremental encoder null pulse N |
+| HALL_UX | M4 | I, PU | digital Hall signal associated to U (H1) |
+| HALL_V | N4 | I, PU | digital Hall signal associated to V (H2) |
+| HALL_WY | P4 | I, PU | digital Hall signal associated to W(H1) |
+| ENC_ADC_CSN | L3 | O | analog encoder SPI ADC LTC2351 CONV |
+| ENC_ADC_MISO | L1 | I | analog encoder SPI ADC LTC2351 SDO |
+| ENC_ADC_SCK | L2 | O | analog encoder SPI ADC LTC2351 SCK |
 
 Reference Switch Signals
 
@@ -463,10 +463,10 @@ Type
 
 Function
 
-| REF_SW_H   | H5   | I, PU   | Home Reference Switch   |
-|------------|------|---------|-------------------------|
-| REF_SW_L   | H4   | I, PU   | Left Reference Switch   |
-| REF_SW_R   | J4   | I, PU   | Right Reference Switch  |
+| REF_SW_H | H5 | I, PU | Home Reference Switch |
+| - | - | - | - |
+| REF_SW_L | H4 | I, PU | Left Reference Switch |
+| REF_SW_R | J4 | I, PU | Right Reference Switch |
 
 <!-- image -->
 
@@ -478,30 +478,30 @@ Type
 
 Function
 
-| Motor and Supply Current Measurement Signals   | Motor and Supply Current Measurement Signals   | Motor and Supply Current Measurement Signals   | Motor and Supply Current Measurement Signals                        |
-|------------------------------------------------|------------------------------------------------|------------------------------------------------|---------------------------------------------------------------------|
-| SPI_ADC_CSN                                    | U8                                             | O                                              | analog current measurement SPI ADC LTC2351 CONV                     |
-| SPI_ADC_SCK                                    | U9                                             | O                                              | analog current measurement SPI ADC LTC2351 SCK                      |
-| SPI_ADC_MISO                                   | U10                                            | I, PU                                          | analog current measurement SPI ADC LTC2351 SDO                      |
-| ADC_PHASE_MISO_2ND                             | U11                                            | I, PU                                          | analog current measurement SPI ADC LTC2351 SDO                      |
-| MCLK_AENC_UX                                   | P5                                             | IO                                             | DS-Mod Clock analog encoder/analog Hall U or X                      |
-| MCLK_AENC_VN                                   | R4                                             | IO                                             | DS-Mod Clock analog encoder/analog Hall V or N                      |
-| MCLK_AENC_WY                                   | U4                                             | IO                                             | DS-Mod Clock analog encoder/analog Hall Wor Y                       |
-| MCLK_AGPI_A                                    | T2                                             | IO                                             | DS-Mod Clock for Analog General Purpose Input AGPI_A                |
-| MCLK_AGPI_B                                    | U2                                             | IO                                             | DS-Mod Clock for Analog General Purpose Input AGPI_B                |
-| MCLK_I_UX                                      | V1                                             | IO                                             | DS-Mod Clock for Analog Current Sense Voltage of I_U or I_X         |
-| MCLK_I_WY                                      | AA2                                            | IO                                             | DS-Mod Clock for Analog Current Sense Voltage of I_W or I_Y         |
-| MCLK_VM                                        | T3                                             | IO                                             | DS-Mod Clock for (down-divided) motor supply volt- age of V_M       |
-| MDAT_AENC_UX                                   | R5                                             | I                                              | DS-Mod Data Stream for analog encoder/analog Hall U or X            |
-| MDAT_AENC_VN                                   | T5                                             | I                                              | DS-Mod Data Stream for analog encoder/analog Hall V or N            |
-| MDAT_AENC_WY                                   | U5                                             | I                                              | DS-Mod Data Stream for analog encoder/analog Hall Wor Y             |
-| MDAT_AGPI_A                                    | T1                                             | I                                              | DS-Mod Data Stream for Analog General Purpose In- put AGPI_A        |
-| MDAT_AGPI_B                                    | U1                                             | I                                              | DS-Mod Data Stream for Analog General Purpose In- put AGPI_B        |
-| MDAT_I_UX                                      | W1                                             | I                                              | DS-Mod Data Stream for Analog Current Sense Volt- age of I_U or I_X |
-| MDAT_I_WY                                      | W2                                             | I                                              | DS-Mod Clock for Analog Current Sense Voltage of I_W or I_Y         |
-| MDAT_I_UX_2ND                                  | Y1                                             | I, PU                                          | DS-Mod Data stream for Analog Current Sense Volt- age of I_U or I_X |
-| MDAT_I_WY_2ND                                  | Y2                                             | I, PU                                          | DS-Mod Data stream for Analog Current Sense Volt- age of I_W or I_Y |
-| MDAT_VM                                        | R2                                             | I                                              | DS-Mod Data stream for (down-divided) motor sup- ply voltage of V_M |
+| Motor and Supply Current Measurement Signals | Motor and Supply Current Measurement Signals | Motor and Supply Current Measurement Signals | Motor and Supply Current Measurement Signals |
+| - | - | - | - |
+| SPI_ADC_CSN | U8 | O | analog current measurement SPI ADC LTC2351 CONV |
+| SPI_ADC_SCK | U9 | O | analog current measurement SPI ADC LTC2351 SCK |
+| SPI_ADC_MISO | U10 | I, PU | analog current measurement SPI ADC LTC2351 SDO |
+| ADC_PHASE_MISO_2ND | U11 | I, PU | analog current measurement SPI ADC LTC2351 SDO |
+| MCLK_AENC_UX | P5 | IO | DS-Mod Clock analog encoder/analog Hall U or X |
+| MCLK_AENC_VN | R4 | IO | DS-Mod Clock analog encoder/analog Hall V or N |
+| MCLK_AENC_WY | U4 | IO | DS-Mod Clock analog encoder/analog Hall Wor Y |
+| MCLK_AGPI_A | T2 | IO | DS-Mod Clock for Analog General Purpose Input AGPI_A |
+| MCLK_AGPI_B | U2 | IO | DS-Mod Clock for Analog General Purpose Input AGPI_B |
+| MCLK_I_UX | V1 | IO | DS-Mod Clock for Analog Current Sense Voltage of I_U or I_X |
+| MCLK_I_WY | AA2 | IO | DS-Mod Clock for Analog Current Sense Voltage of I_W or I_Y |
+| MCLK_VM | T3 | IO | DS-Mod Clock for (down-divided) motor supply volt- age of V_M |
+| MDAT_AENC_UX | R5 | I | DS-Mod Data Stream for analog encoder/analog Hall U or X |
+| MDAT_AENC_VN | T5 | I | DS-Mod Data Stream for analog encoder/analog Hall V or N |
+| MDAT_AENC_WY | U5 | I | DS-Mod Data Stream for analog encoder/analog Hall Wor Y |
+| MDAT_AGPI_A | T1 | I | DS-Mod Data Stream for Analog General Purpose In- put AGPI_A |
+| MDAT_AGPI_B | U1 | I | DS-Mod Data Stream for Analog General Purpose In- put AGPI_B |
+| MDAT_I_UX | W1 | I | DS-Mod Data Stream for Analog Current Sense Volt- age of I_U or I_X |
+| MDAT_I_WY | W2 | I | DS-Mod Clock for Analog Current Sense Voltage of I_W or I_Y |
+| MDAT_I_UX_2ND | Y1 | I, PU | DS-Mod Data stream for Analog Current Sense Volt- age of I_U or I_X |
+| MDAT_I_WY_2ND | Y2 | I, PU | DS-Mod Data stream for Analog Current Sense Volt- age of I_W or I_Y |
+| MDAT_VM | R2 | I | DS-Mod Data stream for (down-divided) motor sup- ply voltage of V_M |
 
 <!-- image -->
 
@@ -511,38 +511,38 @@ Pin
 
 Type
 
-| PWMSignals   | PWMSignals   | PWMSignals   | PWMSignals                                                               |
-|--------------|--------------|--------------|--------------------------------------------------------------------------|
-| PWM_UX1_H    | Y7           | O            | Digital gate control signal for High Side of Phase U (FOC3) or X1 (FOC2) |
-| PWM_UX1_L    | AA7          | O            | Digital gate control signal for Low Side of Phase U (FOC3) or X1 (FOC2)  |
-| PWM_VX2_H    | Y8           | O            | Digital gate control signal for High Side of Phase V (FOC3) or X2 (FOC2) |
-| PWM_VX2_L    | AA8          | O            | Digital gate control signal for Low Side of Phase V (FOC3) or X2 (FOC2)  |
-| PWM_WY1_H    | Y10          | O            | Digital gate control signal for High Side of Phase W (FOC3) or Y1 (FOC2) |
-| PWM_WY1_L    | AA10         | O            | Digital gate control signal for Low Side of Phase W (FOC3) or Y1 (FOC2)  |
-| PWM_Y2_H     | AA11         | O            | Digital gate control signal for High Side of Phase Y2 (FOC2)             |
-| PWM_Y2_L     | Y11          | O            | Digital gate control signal for Low Side of Phase Y2 (FOC2)              |
+| PWMSignals | PWMSignals | PWMSignals | PWMSignals |
+| - | - | - | - |
+| PWM_UX1_H | Y7 | O | Digital gate control signal for High Side of Phase U (FOC3) or X1 (FOC2) |
+| PWM_UX1_L | AA7 | O | Digital gate control signal for Low Side of Phase U (FOC3) or X1 (FOC2) |
+| PWM_VX2_H | Y8 | O | Digital gate control signal for High Side of Phase V (FOC3) or X2 (FOC2) |
+| PWM_VX2_L | AA8 | O | Digital gate control signal for Low Side of Phase V (FOC3) or X2 (FOC2) |
+| PWM_WY1_H | Y10 | O | Digital gate control signal for High Side of Phase W (FOC3) or Y1 (FOC2) |
+| PWM_WY1_L | AA10 | O | Digital gate control signal for Low Side of Phase W (FOC3) or Y1 (FOC2) |
+| PWM_Y2_H | AA11 | O | Digital gate control signal for High Side of Phase Y2 (FOC2) |
+| PWM_Y2_L | Y11 | O | Digital gate control signal for Low Side of Phase Y2 (FOC2) |
 
 Additional Control Signals
 
 Function
 
-| ENABLE_OUT    | W11   | O   | enable output                |
-|---------------|-------|-----|------------------------------|
-| BRAKE_CHOPPER | Y9    | O   | brake chopper control signal |
+| ENABLE_OUT | W11 | O | enable output |
+| - | - | - | - |
+| BRAKE_CHOPPER | Y9 | O | brake chopper control signal |
 
 Debug UART Interfaces and Debug I/Os
 
-| STATUS_OUT   | M5   | O     | status signal output                               |
-|--------------|------|-------|----------------------------------------------------|
-| RXD_HWI      | G5   | I, PU | HWdebug UART, RxD input                            |
-| TXD_HWO      | G4   | O     | HWdebug UART, TxD output                           |
-| RXD_MCU      | G2   | I, PU | MCU debug UART, RxD input                          |
-| TXD_MCU      | G1   | O     | MCU debug UART, TxD output                         |
-| MCU_GPO_15   | V8   | O     | reserved, keep open                                |
-| MCU_GPO_16   | V10  | O     | reserved, keep open                                |
-| MCU_GPO_17   | V11  | O     | reserved, keep open                                |
-| MCU_GPO_18   | U12  | O     | reserved, keep open                                |
-| PDI_IRQ      | K5   | O     | reserved, keep open (GPIO_3 on TMC8670 EVAL V.1.1) |
+| STATUS_OUT | M5 | O | status signal output |
+| - | - | - | - |
+| RXD_HWI | G5 | I, PU | HWdebug UART, RxD input |
+| TXD_HWO | G4 | O | HWdebug UART, TxD output |
+| RXD_MCU | G2 | I, PU | MCU debug UART, RxD input |
+| TXD_MCU | G1 | O | MCU debug UART, TxD output |
+| MCU_GPO_15 | V8 | O | reserved, keep open |
+| MCU_GPO_16 | V10 | O | reserved, keep open |
+| MCU_GPO_17 | V11 | O | reserved, keep open |
+| MCU_GPO_18 | U12 | O | reserved, keep open |
+| PDI_IRQ | K5 | O | reserved, keep open (GPIO_3 on TMC8670 EVAL V.1.1) |
 
 <!-- image -->
 
@@ -550,11 +550,11 @@ Name
 
 Pin
 
-| Device Supply and Ground   | Device Supply and Ground                                                                                                                                                                                                                                                                      | Device Supply and Ground                                                      | Device Supply and Ground   |
-|----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------|----------------------------|
-| VDD_1V2                    | K10, K11, L10, L11, M12, M13, N12, N13, R12, R13, U14, V14, V16, W16                                                                                                                                                                                                                          | 1.2V DC Core supply voltage, use 100nF /uniFB01lter capacitors                |                            |
-| VDD_3V3                    | M7, U15, V12, K9, H7, G15, R14, E2, J5, M2, N5, V2, V5, AA9, R10, V9, D20, F17, J15, K20                                                                                                                                                                                                      | 3.3V supply voltage for I/Os, PLL, and NVM, use 100nF /uniFB01lter capacitors |                            |
-| GND                        | G7, H15, R15, A1, A11, A16, A21, A6, AA1, AA12, AA14, AA15, AA16, AA18, AA19, AA20, D12, D17, D7, F21, F4, G14, H1, H18, J10, J11, J7, K12, K13, L12, L13, L4, M10, M11, M17, M21, N10, N11, P15, P7, R1, T21, T4, U13, U16, U17, U6, U7, V13, V15, Y12, Y14, Y15, Y16, Y18, Y19, Y20, Y6, J9 | Supply Ground                                                                 |                            |
+| Device Supply and Ground | Device Supply and Ground | Device Supply and Ground | Device Supply and Ground |
+| - | - | - | - |
+| VDD_1V2 | K10, K11, L10, L11, M12, M13, N12, N13, R12, R13, U14, V14, V16, W16 | 1.2V DC Core supply voltage, use 100nF /uniFB01lter capacitors |  |
+| VDD_3V3 | M7, U15, V12, K9, H7, G15, R14, E2, J5, M2, N5, V2, V5, AA9, R10, V9, D20, F17, J15, K20 | 3.3V supply voltage for I/Os, PLL, and NVM, use 100nF /uniFB01lter capacitors |  |
+| GND | G7, H15, R15, A1, A11, A16, A21, A6, AA1, AA12, AA14, AA15, AA16, AA18, AA19, AA20, D12, D17, D7, F21, F4, G14, H1, H18, J10, J11, J7, K12, K13, L12, L13, L4, M10, M11, M17, M21, N10, N11, P15, P7, R1, T21, T4, U13, U16, U17, U6, U7, V13, V15, Y12, Y14, Y15, Y16, Y18, Y19, Y20, Y6, J9 | Supply Ground |  |
 
 Explicitly Not Connected Pins
 
@@ -562,8 +562,8 @@ Type
 
 Function
 
-| R11, Y4, V17, V18, not connected Y13, Y17, Y5, D18, G12, G8, AA5, AA4,   |
-|--------------------------------------------------------------------------|
+| R11, Y4, V17, V18, not connected Y13, Y17, Y5, D18, G12, G8, AA5, AA4, |
+| - |
 
 <!-- image -->
 
@@ -575,15 +575,15 @@ Type
 
 Function
 
-| Test Pins only   | Test Pins only   | Test Pins only   | Test Pins only                               |
-|------------------|------------------|------------------|----------------------------------------------|
-| DUMMY_OUT        | G17              | O                | reserved, keep open                          |
-| JTAG_TCK         | L9               | I                | JTAG test clock, pull up to VDD_3V3 with 1K  |
-| JTAG_TDI         | N9               | I                | JTAG Test data, N.C.                         |
-| JTAG_TDO         | R7               | O                | JTAG Test data, N.C.                         |
-| JTAG_TMS         | AA3              | I                | JTAG Test mode select, N.C.                  |
-| JTAG_TRSTB       | Y3               | I                | JTAG Test reset, pull down to GND with 1K    |
-| JTAGSEL          | V4               | I                | JTAG Select line, pull up to VDD_3V3 with 1K |
+| Test Pins only | Test Pins only | Test Pins only | Test Pins only |
+| - | - | - | - |
+| DUMMY_OUT | G17 | O | reserved, keep open |
+| JTAG_TCK | L9 | I | JTAG test clock, pull up to VDD_3V3 with 1K |
+| JTAG_TDI | N9 | I | JTAG Test data, N.C. |
+| JTAG_TDO | R7 | O | JTAG Test data, N.C. |
+| JTAG_TMS | AA3 | I | JTAG Test mode select, N.C. |
+| JTAG_TRSTB | Y3 | I | JTAG Test reset, pull down to GND with 1K |
+| JTAGSEL | V4 | I | JTAG Select line, pull up to VDD_3V3 with 1K |
 
 Table 2: Pin and Signal description for TMC8670-BA
 
@@ -617,19 +617,19 @@ Description
 
 Table 3: MII signal description
 
-| MIIx_LINK          | Active link input signal, active high/active low determined by LINK_POLARITY pin   |
-|--------------------|------------------------------------------------------------------------------------|
-| MIIx_RXCLK         | Receive clock input                                                                |
-| MIIx_RXD[3:0]      | Receive data inputs (4 bit wide)                                                   |
-| MIIx_RXDV          | Receive data valid input                                                           |
-| MIIx_RXER          | Receive error input                                                                |
-| MIIx_TX_EN         | Transmit enable output                                                             |
-| MIIx_TXCLK         | Transmit clock input, optional for automatic phase compensation                    |
-| MIIx_TXD[3:0]      | Transmit data output (4 bit wide)                                                  |
-| MCLK               | PHY MI con/uniFB01guration clock output                                            |
-| MDIO               | PHY MI con/uniFB01guration data in-/output                                         |
-| MIIx_TX_SHIFT[1:0] | Phase compensation of MII TX signals, tie either to GND or VDD_3V3                 |
-| LINK_POLARITY      | Active level of MIIx_LINK signal, tie either to GND or VDD_3V3                     |
+| MIIx_LINK | Active link input signal, active high/active low determined by LINK_POLARITY pin |
+| - | - |
+| MIIx_RXCLK | Receive clock input |
+| MIIx_RXD[3:0] | Receive data inputs (4 bit wide) |
+| MIIx_RXDV | Receive data valid input |
+| MIIx_RXER | Receive error input |
+| MIIx_TX_EN | Transmit enable output |
+| MIIx_TXCLK | Transmit clock input, optional for automatic phase compensation |
+| MIIx_TXD[3:0] | Transmit data output (4 bit wide) |
+| MCLK | PHY MI con/uniFB01guration clock output |
+| MDIO | PHY MI con/uniFB01guration data in-/output |
+| MIIx_TX_SHIFT[1:0] | Phase compensation of MII TX signals, tie either to GND or VDD_3V3 |
+| LINK_POLARITY | Active level of MIIx_LINK signal, tie either to GND or VDD_3V3 |
 
 TMC8670 requires Ethernet PHYs with MII interface. The MII interface of TMC8670 is optimized for low additional delays by omitting a transmit FIFO. Additional requirements to Ethernet PHYs exist and not every Ethernet PHY is suited. Please see the Ethernet PHY Selection Guide provided by the ETG: ❤/a116/a116♣✿✴✴ ❞♦✇♥❧♦❛❞✳❜❡❝❦❤♦❢❢✳❝♦♠✴❞♦✇♥❧♦❛❞✴❉♦❝✉♠❡♥/a116✴❊/a116❤❡/a114❈❆❚✴❉❡✈❡❧♦♣♠❡♥/a116❴♣/a114♦❞✉❝/a116/a115✴❆◆❴/a80❍❨❴❙❡❧❡❝/a116✐♦♥❴●✉✐❞❡❱✷✳ ✻✳♣❞❢ .
 
@@ -737,9 +737,9 @@ The polarity of N pulse, A pulse and B pulse are programmable. The N pulse is fo
 
 Incremental encoders are available with N pulse and without N pulse.
 
-| Note   |                                                                                                        |
-|--------|--------------------------------------------------------------------------------------------------------|
-| Note   | The ABN encoder interface has a direction bit to set once the direction of motion for the application. |
+| Note |  |
+| - | - |
+| Note | The ABN encoder interface has a direction bit to set once the direction of motion for the application. |
 
 Logical ABN = A and B and N might be useful for incremental encoders with low resolution N pulse to enhance the resolution. On the other hand, for incremental encoders with high resolution n pulse a logical abn = a and b and n might totally suppress the resulting n pulse.
 
@@ -1299,40 +1299,40 @@ Address
 
 Length
 
-|               | (Byte)   |                        |
-|---------------|----------|------------------------|
-|               |          | ESC Information        |
-| ✵①✵✵✵✵        | 1        | Type                   |
-| ✵①✵✵✵✶        | 1        | Revision               |
-| ✵①✵✵✵✷✿✵①✵✵✵✸ | 2        | Build                  |
-| ✵①✵✵✵✹        | 1        | FMMUs supported        |
-| ✵①✵✵✵✺        | 1        | SyncManagers supported |
-| ✵①✵✵✵✻        | 1        | RAM Size               |
-| ✵①✵✵✵✼        | 1        | Port Descriptor        |
-| ✵①✵✵✵✽✿✵①✵✵✵✾ | 2        | ESC Features supported |
+|  | (Byte) |  |
+| - | - | - |
+|  |  | ESC Information |
+| ✵①✵✵✵✵ | 1 | Type |
+| ✵①✵✵✵✶ | 1 | Revision |
+| ✵①✵✵✵✷✿✵①✵✵✵✸ | 2 | Build |
+| ✵①✵✵✵✹ | 1 | FMMUs supported |
+| ✵①✵✵✵✺ | 1 | SyncManagers supported |
+| ✵①✵✵✵✻ | 1 | RAM Size |
+| ✵①✵✵✵✼ | 1 | Port Descriptor |
+| ✵①✵✵✵✽✿✵①✵✵✵✾ | 2 | ESC Features supported |
 
 Description
 
 Station Address
 
-| ✵①✵✵✶✵✿✵①✵✵✶✶   |   2 | Con/uniFB01gured Station Address   |
-|-----------------|-----|------------------------------------|
-| ✵①✵✵✶✷✿✵①✵✵✶✸   |   2 | Con/uniFB01gured Station Alias     |
+| ✵①✵✵✶✵✿✵①✵✵✶✶ | 2 | Con/uniFB01gured Station Address |
+| - | - | - |
+| ✵①✵✵✶✷✿✵①✵✵✶✸ | 2 | Con/uniFB01gured Station Alias |
 
 Write Protection
 
-| ✵①✵✵✷✵   |   1 | Write Register Enable     |
-|----------|-----|---------------------------|
-| ✵①✵✵✷✶   |   1 | Write Register Protection |
-| ✵①✵✵✸✵   |   1 | ESC Write Enable          |
-| ✵①✵✵✸✶   |   1 | ESC Write Protection      |
+| ✵①✵✵✷✵ | 1 | Write Register Enable |
+| - | - | - |
+| ✵①✵✵✷✶ | 1 | Write Register Protection |
+| ✵①✵✵✸✵ | 1 | ESC Write Enable |
+| ✵①✵✵✸✶ | 1 | ESC Write Protection |
 
 Data Link Layer
 
-| ✵①✵✶✵✵✿✵①✵✶✵✸   |   4 | ESC DL Control             |
-|-----------------|-----|----------------------------|
-| ✵①✵✶✵✽✿✵①✵✶✵✾   |   2 | Physical Read/Write Offset |
-| ✵①✵✶✶✵✿✵①✵✶✶✶   |   2 | ESC DL Status              |
+| ✵①✵✶✵✵✿✵①✵✶✵✸ | 4 | ESC DL Control |
+| - | - | - |
+| ✵①✵✶✵✽✿✵①✵✶✵✾ | 2 | Physical Read/Write Offset |
+| ✵①✵✶✶✵✿✵①✵✶✶✶ | 2 | ESC DL Status |
 
 <!-- image -->
 
@@ -1372,14 +1372,14 @@ Address
 
 Length
 
-|               | (Byte)   |                   |
-|---------------|----------|-------------------|
-|               |          | Application Layer |
-| ✵①✵✶✷✵✿✵①✵✶✷✶ | 2        | AL Control        |
-| ✵①✵✶✸✵✿✵①✵✶✸✶ | 2        | AL Status         |
-| ✵①✵✶✸✹✿✵①✵✶✸✺ | 2        | AL Status Code    |
-| ✵①✵✶✸✽        | 1        | RUN LED Override  |
-| ✵①✵✶✸✾        | 1        | ERR LED Override  |
+|  | (Byte) |  |
+| - | - | - |
+|  |  | Application Layer |
+| ✵①✵✶✷✵✿✵①✵✶✷✶ | 2 | AL Control |
+| ✵①✵✶✸✵✿✵①✵✶✸✶ | 2 | AL Status |
+| ✵①✵✶✸✹✿✵①✵✶✸✺ | 2 | AL Status Code |
+| ✵①✵✶✸✽ | 1 | RUN LED Override |
+| ✵①✵✶✸✾ | 1 | ERR LED Override |
 
 1
 
@@ -1483,15 +1483,15 @@ Address
 
 Length
 
-|               | (Byte)   |                               |
-|---------------|----------|-------------------------------|
-|               |          | Watchdogs                     |
-| ✵①✵✹✵✵✿✵①✵✹✵✶ | 2        | Watchdog Divider              |
-| ✵①✵✹✶✵✿✵①✵✹✶✶ | 2        | Watchdog Time PDI             |
-| ✵①✵✹✷✵✿✵①✵✹✷✶ | 2        | Watchdog Time Process Data    |
-| ✵①✵✹✹✵✿✵①✵✹✹✶ | 2        | Watchdog Status Process Data  |
-| ✵①✵✹✹✷        | 1        | Watchdog Counter Process Data |
-| ✵①✵✹✹✸        | 1        | Watchdog Counter PDI          |
+|  | (Byte) |  |
+| - | - | - |
+|  |  | Watchdogs |
+| ✵①✵✹✵✵✿✵①✵✹✵✶ | 2 | Watchdog Divider |
+| ✵①✵✹✶✵✿✵①✵✹✶✶ | 2 | Watchdog Time PDI |
+| ✵①✵✹✷✵✿✵①✵✹✷✶ | 2 | Watchdog Time Process Data |
+| ✵①✵✹✹✵✿✵①✵✹✹✶ | 2 | Watchdog Status Process Data |
+| ✵①✵✹✹✷ | 1 | Watchdog Counter Process Data |
+| ✵①✵✹✹✸ | 1 | Watchdog Counter PDI |
 
 1
 
@@ -1551,18 +1551,18 @@ PHY Port Status
 
 Address
 
-|               | (Byte)   |                        |
-|---------------|----------|------------------------|
-| 0x0600:0x06FF | 16x16    | FMMU[15:0]             |
-| ✰✵①✵✿✵①✸      | 4        | Logical Start Address  |
-| ✰✵①✹✿✵①✺      | 2        | Length                 |
-| ✰✵①✻          | 1        | Logical Start bit      |
-| ✰✵①✼          | 1        | Logical Stop bit       |
-| ✰✵①✽✿✵①✾      | 2        | Physical Start Address |
-| ✰✵①❆          | 1        | Physical Start bit     |
-| ✰✵①❇          | 1        | Type                   |
-| ✰✵①❈          | 1        | Activate               |
-| ✰✵①❉✿✵①❋      | 3        | Reserved               |
+|  | (Byte) |  |
+| - | - | - |
+| 0x0600:0x06FF | 16x16 | FMMU[15:0] |
+| ✰✵①✵✿✵①✸ | 4 | Logical Start Address |
+| ✰✵①✹✿✵①✺ | 2 | Length |
+| ✰✵①✻ | 1 | Logical Start bit |
+| ✰✵①✼ | 1 | Logical Stop bit |
+| ✰✵①✽✿✵①✾ | 2 | Physical Start Address |
+| ✰✵①❆ | 1 | Physical Start bit |
+| ✰✵①❇ | 1 | Type |
+| ✰✵①❈ | 1 | Activate |
+| ✰✵①❉✿✵①❋ | 3 | Reserved |
 
 0x0800:0x087F
 
@@ -1574,24 +1574,24 @@ Description
 
 SyncManager[15:0]
 
-| ✰✵①✵✿✵①✶   |   2 | Physical Start Address   |
-|------------|-----|--------------------------|
-| ✰✵①✷✿✵①✸   |   2 | Length                   |
-| ✰✵①✹       |   1 | Control Register         |
-| ✰✵①✺       |   1 | Status Register          |
-| ✰✵①✻       |   1 | Activate                 |
-| ✰✵①✼       |   1 | PDI Control              |
+| ✰✵①✵✿✵①✶ | 2 | Physical Start Address |
+| - | - | - |
+| ✰✵①✷✿✵①✸ | 2 | Length |
+| ✰✵①✹ | 1 | Control Register |
+| ✰✵①✺ | 1 | Status Register |
+| ✰✵①✻ | 1 | Activate |
+| ✰✵①✼ | 1 | PDI Control |
 
 0x0900:0x09FF
 
 Distributed Clocks (DC)
 
-|               |    | DC Receive Times    |
-|---------------|----|---------------------|
-| ✵①✵✾✵✵✿✵①✵✾✵✸ |  4 | Receive Time Port 0 |
-| ✵①✵✾✵✹✿✵①✵✾✵✼ |  4 | Receive Time Port 1 |
-| ✵①✵✾✵✽✿✵①✵✾✵❇ |  4 | Receive Time Port 2 |
-| ✵①✵✾✵❈✿✵①✵✾✵❋ |  4 | Receive Time Port 3 |
+|  |  | DC Receive Times |
+| - | - | - |
+| ✵①✵✾✵✵✿✵①✵✾✵✸ | 4 | Receive Time Port 0 |
+| ✵①✵✾✵✹✿✵①✵✾✵✼ | 4 | Receive Time Port 1 |
+| ✵①✵✾✵✽✿✵①✵✾✵❇ | 4 | Receive Time Port 2 |
+| ✵①✵✾✵❈✿✵①✵✾✵❋ | 4 | Receive Time Port 3 |
 
 <!-- image -->
 
@@ -1619,18 +1619,18 @@ Address
 
 Length
 
-|               | (Byte)   |                                     |
-|---------------|----------|-------------------------------------|
-|               |          | DC Time Loop Control Unit           |
-| ✵①✵✾✶✵✿✵①✵✾✶✼ | 4/8      | System Time                         |
-| ✵①✵✾✶✽✿✵①✵✾✶❋ | 4/8      | Receive Time ECAT Processing Unit   |
-| ✵①✵✾✷✵✿✵①✵✾✷✼ | 4/8      | System Time Offset                  |
-| ✵①✵✾✷✽✿✵①✵✾✷❇ | 4        | System Time Delay                   |
-| ✵①✵✾✷❈✿✵①✵✾✷❋ | 4        | System Time Difference              |
-| ✵①✵✾✸✵✿✵①✵✾✸✶ | 2        | Speed Counter Start                 |
-| ✵①✵✾✸✷✿✵①✵✾✸✸ | 2        | Speed Counter Diff                  |
-| ✵①✵✾✸✹        | 1        | System Time Difference Filter Depth |
-| ✵①✵✾✸✺        | 1        | Speed Counter Filter Depth          |
+|  | (Byte) |  |
+| - | - | - |
+|  |  | DC Time Loop Control Unit |
+| ✵①✵✾✶✵✿✵①✵✾✶✼ | 4/8 | System Time |
+| ✵①✵✾✶✽✿✵①✵✾✶❋ | 4/8 | Receive Time ECAT Processing Unit |
+| ✵①✵✾✷✵✿✵①✵✾✷✼ | 4/8 | System Time Offset |
+| ✵①✵✾✷✽✿✵①✵✾✷❇ | 4 | System Time Delay |
+| ✵①✵✾✷❈✿✵①✵✾✷❋ | 4 | System Time Difference |
+| ✵①✵✾✸✵✿✵①✵✾✸✶ | 2 | Speed Counter Start |
+| ✵①✵✾✸✷✿✵①✵✾✸✸ | 2 | Speed Counter Diff |
+| ✵①✵✾✸✹ | 1 | System Time Difference Filter Depth |
+| ✵①✵✾✸✺ | 1 | Speed Counter Filter Depth |
 
 1
 
@@ -1692,28 +1692,28 @@ Address
 
 Length
 
-|               | (Byte)   |                                   |
-|---------------|----------|-----------------------------------|
-|               |          | DC LATCH In Unit                  |
-| ✵①✵✾❆✽        | 1        | Latch0 Control                    |
-| ✵①✵✾❆✾        | 1        | Latch1 Control                    |
-| ✵①✵✾❆❊        | 1        | Latch0 Status                     |
-| ✵①✵✾❆❋        | 1        | Latch1 Status                     |
-| ✵①✵✾❇✵✿✵①✵✾❇✼ | 4/8      | Latch0 Time Positive Edge         |
-| ✵①✵✾❇✽✿✵①✵✾❇❋ | 4/8      | Latch0 Time Negative Edge         |
-| ✵①✵✾❈✵✿✵①✵✾❈✼ | 4/8      | Latch1 Time Positive Edge         |
-| ✵①✵✾❈✽✿✵①✵✾❈❋ | 4/8      | Latch1 Time Negative Edge         |
-|               |          | DC SyncManager Event Times        |
-| ✵①✵✾❋✵✿✵①✵✾❋✸ | 4        | EtherCAT Buffer Change Event Time |
-| ✵①✵✾❋✽✿✵①✵✾❋❇ | 4        | PDI Buffer Start Event Time       |
-| ✵①✵✾❋❈✿✵①✵✾❋❋ | 4        | PDI Buffer Change Event Time      |
-| 0x0E00:0x0EFF | 256      | ESC Speci/uniFB01c                |
-| 0x0E00:0x0E07 | 8        | Product ID                        |
-| 0x0E08:0x0E0F | 8        | Vendor ID                         |
-| 0x0F80:0x0FFF | 128      | User RAM                          |
-| ✵①✵❋✽✵✿✵①✵❋❋❋ | 20       | reserved                          |
-|               |          | Process Data RAM                  |
-| ✵①✶✵✵✵✿✵①✶❋❋❋ | 4KB      | TMC8670                           |
+|  | (Byte) |  |
+| - | - | - |
+|  |  | DC LATCH In Unit |
+| ✵①✵✾❆✽ | 1 | Latch0 Control |
+| ✵①✵✾❆✾ | 1 | Latch1 Control |
+| ✵①✵✾❆❊ | 1 | Latch0 Status |
+| ✵①✵✾❆❋ | 1 | Latch1 Status |
+| ✵①✵✾❇✵✿✵①✵✾❇✼ | 4/8 | Latch0 Time Positive Edge |
+| ✵①✵✾❇✽✿✵①✵✾❇❋ | 4/8 | Latch0 Time Negative Edge |
+| ✵①✵✾❈✵✿✵①✵✾❈✼ | 4/8 | Latch1 Time Positive Edge |
+| ✵①✵✾❈✽✿✵①✵✾❈❋ | 4/8 | Latch1 Time Negative Edge |
+|  |  | DC SyncManager Event Times |
+| ✵①✵✾❋✵✿✵①✵✾❋✸ | 4 | EtherCAT Buffer Change Event Time |
+| ✵①✵✾❋✽✿✵①✵✾❋❇ | 4 | PDI Buffer Start Event Time |
+| ✵①✵✾❋❈✿✵①✵✾❋❋ | 4 | PDI Buffer Change Event Time |
+| 0x0E00:0x0EFF | 256 | ESC Speci/uniFB01c |
+| 0x0E00:0x0E07 | 8 | Product ID |
+| 0x0E08:0x0E0F | 8 | Vendor ID |
+| 0x0F80:0x0FFF | 128 | User RAM |
+| ✵①✵❋✽✵✿✵①✵❋❋❋ | 20 | reserved |
+|  |  | Process Data RAM |
+| ✵①✶✵✵✵✿✵①✶❋❋❋ | 4KB | TMC8670 |
 
 Description
 
@@ -1745,15 +1745,15 @@ Bit
 
 Description
 
-| ✶✺✿✵   | Actual build of EtherCAT controller, minor version, maintenance version   | r/-   | r/-   | TMC8460: ✵①✶✵ TMC8461: ✵①✶✶ TMC8462: ✵①✶✶ TMC8670: ✵①✶✵   |
-|--------|---------------------------------------------------------------------------|-------|-------|-----------------------------------------------------------|
+| ✶✺✿✵ | Actual build of EtherCAT controller, minor version, maintenance version | r/- | r/- | TMC8460: ✵①✶✵ TMC8461: ✵①✶✶ TMC8462: ✵①✶✶ TMC8670: ✵①✶✵ |
+| - | - | - | - | - |
 
 ECAT
 
 Table 5: Register 0x0000 (Type)
 
-| ✼✿✵   | Type of EtherCAT controller   | r/-   | r/-   | TMC8460: ✵①❉✵ TMC8461: ✵①❉✵ TMC8462: ✵①❉✵ TMC8670: ✵①❉✵   |
-|-------|-------------------------------|-------|-------|-----------------------------------------------------------|
+| ✼✿✵ | Type of EtherCAT controller | r/- | r/- | TMC8460: ✵①❉✵ TMC8461: ✵①❉✵ TMC8462: ✵①❉✵ TMC8670: ✵①❉✵ |
+| - | - | - | - | - |
 
 ECAT
 
@@ -1763,8 +1763,8 @@ PDI
 
 Table 6: Register 0x0001 (Revision)
 
-| ✼✿✵   | Revision of EtherCAT controller   | r/-   | r/-   | TMC8460: ✵①✻✵ TMC8461: ✵①✻✶ TMC8462: ✵①✻✶ TMC8670: ✵①✼✵   |
-|-------|-----------------------------------|-------|-------|-----------------------------------------------------------|
+| ✼✿✵ | Revision of EtherCAT controller | r/- | r/- | TMC8460: ✵①✻✵ TMC8461: ✵①✻✶ TMC8462: ✵①✻✶ TMC8670: ✵①✼✵ |
+| - | - | - | - | - |
 
 ECAT
 
@@ -1792,8 +1792,8 @@ PDI
 
 Table 8: Register 0x0004 (FMMUs)
 
-| ✼✿✵   | Number of supported FMMU channels (or en- tities) of the EtherCAT slave controlller.   | r/-   | r/-   | TMC8460: 6 TMC8461: 8 TMC8462: 8 TMC8670: 4   |
-|-------|----------------------------------------------------------------------------------------|-------|-------|-----------------------------------------------|
+| ✼✿✵ | Number of supported FMMU channels (or en- tities) of the EtherCAT slave controlller. | r/- | r/- | TMC8460: 6 TMC8461: 8 TMC8462: 8 TMC8670: 4 |
+| - | - | - | - | - |
 
 ## 7.3.1.5 SyncManagers supported ( ✵①✵✵✵✺ )
 
@@ -1807,15 +1807,15 @@ Bit
 
 Description
 
-| ✼✿✵   | Process Data RAMsize supported by the Ether- CAT Slave Controller in KByte   | r/-   | r/-   | TMC8460: 16 TMC8461: 16 TMC8462: 16 TMC8670: 4   |
-|-------|------------------------------------------------------------------------------|-------|-------|--------------------------------------------------|
+| ✼✿✵ | Process Data RAMsize supported by the Ether- CAT Slave Controller in KByte | r/- | r/- | TMC8460: 16 TMC8461: 16 TMC8462: 16 TMC8670: 4 |
+| - | - | - | - | - |
 
 ECAT
 
 Table 9: Register 0x0005 (SMs)
 
-| ✼✿✵   | Number of supported SyncManager channels (or entities) of the EtherCAT Slave Controller   | r/-   | r/-   | TMC8460: 6 TMC8461: 8 TMC8462: 8 TMC8670: 4   |
-|-------|-------------------------------------------------------------------------------------------|-------|-------|-----------------------------------------------|
+| ✼✿✵ | Number of supported SyncManager channels (or entities) of the EtherCAT Slave Controller | r/- | r/- | TMC8460: 6 TMC8461: 8 TMC8462: 8 TMC8670: 4 |
+| - | - | - | - | - |
 
 ECAT
 
@@ -1845,11 +1845,11 @@ PDI
 
 Table 11: Register 0x0007 (Port Descriptor)
 
-|     | Port con/uniFB01guration: 00: Not implemented 01: Not con/uniFB01gured (SII EEPROM) 10: EBUS 11: MII RMII RGMII   |     |     |                                                 |
-|-----|-------------------------------------------------------------------------------------------------------------------|-----|-----|-------------------------------------------------|
-| ✶✿✵ | Port 0                                                                                                            | r/- | r/- | TMC8460: 11 TMC8461: 11 TMC8462: 11 TMC8670: 11 |
-| ✸✿✷ | Port 1                                                                                                            | r/- | r/- | TMC8460: 11 TMC8461: 11 TMC8462: 11 TMC8670: 11 |
-| ✼✿✹ | not supported                                                                                                     | r/- | r/- | 0                                               |
+|  | Port con/uniFB01guration: 00: Not implemented 01: Not con/uniFB01gured (SII EEPROM) 10: EBUS 11: MII RMII RGMII |  |  |  |
+| - | - | - | - | - |
+| ✶✿✵ | Port 0 | r/- | r/- | TMC8460: 11 TMC8461: 11 TMC8462: 11 TMC8670: 11 |
+| ✸✿✷ | Port 1 | r/- | r/- | TMC8460: 11 TMC8461: 11 TMC8462: 11 TMC8670: 11 |
+| ✼✿✹ | not supported | r/- | r/- | 0 |
 
 ## 7.3.1.8 ESC Features supported ( ✵①✵✵✵✽✿✵①✵✵✵✾ )
 
@@ -1857,14 +1857,14 @@ Bit
 
 Description
 
-| ✵   | FMMU Operation: 0: Bit oriented 1: Byte oriented                                  |     | r/- r/-     |
-|-----|-----------------------------------------------------------------------------------|-----|-------------|
-| ✶   | Reserved                                                                          | r/- | r/-         |
-| ✷   | Distributed Clocks: 0: Not available 1: Available                                 |     | r/- r/-     |
-| ✸   | Distributed Clocks (width): 0: 32 bit 1: 64 bit                                   |     | r/- r/- r/- |
-| ✹   | Low Jitter EBUS: 0: Not available, standard jitter 1: Available, jitter minimized | r/- | 0           |
-| ✺   | Enhanced Link Detection EBUS: 0: Not available 1: Available                       | r/- | 0           |
-| ✻   | Enhanced Link Detection MII 0: Not available 1: Available                         |     | r/- r/-     |
+| ✵ | FMMU Operation: 0: Bit oriented 1: Byte oriented |  | r/- r/- |
+| - | - | - | - |
+| ✶ | Reserved | r/- | r/- |
+| ✷ | Distributed Clocks: 0: Not available 1: Available |  | r/- r/- |
+| ✸ | Distributed Clocks (width): 0: 32 bit 1: 64 bit |  | r/- r/- r/- |
+| ✹ | Low Jitter EBUS: 0: Not available, standard jitter 1: Available, jitter minimized | r/- | 0 |
+| ✺ | Enhanced Link Detection EBUS: 0: Not available 1: Available | r/- | 0 |
+| ✻ | Enhanced Link Detection MII 0: Not available 1: Available |  | r/- r/- |
 
 <!-- image -->
 
@@ -1886,13 +1886,13 @@ PDI
 
 Table 12: Register 0x0008:0x0009 (ESC Features)
 
-| ✼     | Separate Handling of FCS Errors: 0: Not supported 1: Supported, frames with wrong FCS and addi- tional nibble will be counted separately in For- warded RX Error Counter   | r/-   | r/-   |
-|-------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|
-| ✽     | Enhanced DCSYNC Activation 0: Not available 1: Available NOTE: This feature refers to registers ✵①✾✽✶✳✭✼✿✸✮ , ✵①✵✾✽✹                                                       | r/-   | r/-   |
-| ✾     | EtherCAT LRW command support: 0: Supported 1: Not Supported                                                                                                                | r/-   | r/-   |
-| ✶✵    | EtherCAT read/write command support 0: Supported 1: Not Supported                                                                                                          | r/-   | r/-   |
-| ✶✶    | Fixed FMMU/SyncManager con/uniFB01guration 0: Variable con/uniFB01guration 1: Fixed con/uniFB01guration (refer to documentation of supporting ESCs)                        | r/-   | r/-   |
-| ✶✺✿✶✷ | Reserved                                                                                                                                                                   | r/-   | r/-   |
+| ✼ | Separate Handling of FCS Errors: 0: Not supported 1: Supported, frames with wrong FCS and addi- tional nibble will be counted separately in For- warded RX Error Counter | r/- | r/- |
+| - | - | - | - |
+| ✽ | Enhanced DCSYNC Activation 0: Not available 1: Available NOTE: This feature refers to registers ✵①✾✽✶✳✭✼✿✸✮ , ✵①✵✾✽✹ | r/- | r/- |
+| ✾ | EtherCAT LRW command support: 0: Supported 1: Not Supported | r/- | r/- |
+| ✶✵ | EtherCAT read/write command support 0: Supported 1: Not Supported | r/- | r/- |
+| ✶✶ | Fixed FMMU/SyncManager con/uniFB01guration 0: Variable con/uniFB01guration 1: Fixed con/uniFB01guration (refer to documentation of supporting ESCs) | r/- | r/- |
+| ✶✺✿✶✷ | Reserved | r/- | r/- |
 
 Reset Value
 
@@ -1906,8 +1906,8 @@ Bit
 
 Description
 
-| ✶✺✿✵   | Address used for node addressing (FPxx com- mands)   | r/w   | r/-   |
-|--------|------------------------------------------------------|-------|-------|
+| ✶✺✿✵ | Address used for node addressing (FPxx com- mands) | r/w | r/- |
+| - | - | - | - |
 
 ECAT
 
@@ -1921,8 +1921,8 @@ Bit
 
 Description
 
-| ✶✺✿✵   | Alias Address used for node addressing (FPxx commands) The use of this alias is activated by Register DL Control Bit 24 ( ✵①✵✶✵✵✳✷✹ / ✵①✵✶✵✸✳✵ ) NOTE: EEPROM value is only taken over at /uniFB01rst EEPROM load after power-on reset.   | r/-   | r/w   |
-|--------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|
+| ✶✺✿✵ | Alias Address used for node addressing (FPxx commands) The use of this alias is activated by Register DL Control Bit 24 ( ✵①✵✶✵✵✳✷✹ / ✵①✵✶✵✸✳✵ ) NOTE: EEPROM value is only taken over at /uniFB01rst EEPROM load after power-on reset. | r/- | r/w |
+| - | - | - | - |
 
 ECAT
 
@@ -1944,9 +1944,9 @@ Bit
 
 Description
 
-| ✵   | If write register protection is enabled, this register has to be written in the same Ether- net frame (value does not care) before other writes to this station are allowed. Write pro- tection is still active after this frame (if Write Register Protection register is not changed).   | r/w   | r/-   |
-|-----|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|
-| ✼✿✶ | Reserved, wirte 0                                                                                                                                                                                                                                                                          | r/-   | r/-   |
+| ✵ | If write register protection is enabled, this register has to be written in the same Ether- net frame (value does not care) before other writes to this station are allowed. Write pro- tection is still active after this frame (if Write Register Protection register is not changed). | r/w | r/- |
+| - | - | - | - |
+| ✼✿✶ | Reserved, wirte 0 | r/- | r/- |
 
 ECAT
 
@@ -1960,9 +1960,9 @@ Bit
 
 Description
 
-| ✵   | Write register protection: 0: Protection disabled 1: Protection enabled Registers ✵①✵✵✵✵✲✵①✵✶✸✼ , ✵①✵✶✸❆✲✵①✵❋✵❋ are write protected, except for ✵①✵✵✸✵   | r/w   | r/-   |
-|-----|----------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|
-| ✼✿✶ | Reserved, write 0                                                                                                                                        | r/-   | r/-   |
+| ✵ | Write register protection: 0: Protection disabled 1: Protection enabled Registers ✵①✵✵✵✵✲✵①✵✶✸✼ , ✵①✵✶✸❆✲✵①✵❋✵❋ are write protected, except for ✵①✵✵✸✵ | r/w | r/- |
+| - | - | - | - |
+| ✼✿✶ | Reserved, write 0 | r/- | r/- |
 
 ECAT
 
@@ -1982,9 +1982,9 @@ PDI
 
 Table 17: Register 0x0030 (ESC Write Enable)
 
-| ✵   | If ESC write protection is enabled, this register has to be written in the same Ethernet frame (value does not care) before other writes to this station are allowed. ESC write protection is still active after this frame (if ESC Write Pro- tection register is not changed).   | r/w   | r/-   |
-|-----|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|
-| ✼✿✶ | Reserved, write 0                                                                                                                                                                                                                                                                  | r/-   | r/-   |
+| ✵ | If ESC write protection is enabled, this register has to be written in the same Ethernet frame (value does not care) before other writes to this station are allowed. ESC write protection is still active after this frame (if ESC Write Pro- tection register is not changed). | r/w | r/- |
+| - | - | - | - |
+| ✼✿✶ | Reserved, write 0 | r/- | r/- |
 
 Reset Value
 
@@ -2006,9 +2006,9 @@ PDI
 
 Table 18: Register 0x0031 (ESC Write Prot.)
 
-| ✶✺✿✵   | Write protect: 0: Protection disabled 1: Protection enabled All areas are write protected, except ✵①✵✵✸✵ .   | r/w   | r/-   |
-|--------|--------------------------------------------------------------------------------------------------------------|-------|-------|
-| ✼✿✶    | Reserved, write 0                                                                                            | r/-   | r/-   |
+| ✶✺✿✵ | Write protect: 0: Protection disabled 1: Protection enabled All areas are write protected, except ✵①✵✵✸✵ . | r/w | r/- |
+| - | - | - | - |
+| ✼✿✶ | Reserved, write 0 | r/- | r/- |
 
 Reset Value
 
@@ -2022,14 +2022,14 @@ Bit
 
 Description
 
-| ✵     | Forwarding rule: 0: EtherCAT frames are processed, Non-EtherCAT frames are forwarded without processing 1: EtherCAT frames are processed, Non- EtherCAT frames are destroyed The source MAC address is changed for every frame (SOURCE_MAC[1] is set to 1 - locally ad- ministered address) regardless of the forward- ing rule.                                                                                                                                                                               | r/-   | r/-   |
-|-------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|
-| ✶     | Temporary use of settings in Register ✵①✶✵✶ : 0: permanent use 1: use for about 1 second, then revert to previ- ous settings                                                                                                                                                                                                                                                                                                                                                                                   | r/-   | r/-   |
-| ✼✿✷   | Reserved, write 0                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              | r/-   | r/-   |
-| ✾✿✽   | Loop Port 0: 00: Auto 01: Auto Close 10: Open 11: Closed NoteLoopopenmeanssending/receivingover this port is enabled, loop closed means send- ing/receiving is disabled and frames are for- warded to the next open port internally. Auto: loop closed at link down, opened at link up Auto Close: loop closed at link down, opened with writing 01 again after link up (or receiving avalidEthernetframeattheclosedport)Open: loop open regardless of link state Closed: loop closed regardless of link state | r/w*  | r/-   |
-| ✶✶✿✶✵ | Loop Port 1: 00: Auto 01: Auto Close 10: Open 11: Closed                                                                                                                                                                                                                                                                                                                                                                                                                                                       | r/w*  | r/-   |
-| ✶✸✿✶✷ | Loop Port 2: 00: Auto 01: Auto Close 10: Open 11: Closed                                                                                                                                                                                                                                                                                                                                                                                                                                                       | r/w*  | r/-   |
-| ✶✺✿✶✹ | Loop Port 3: 00: Auto 01: Auto Close 10: Open 11: Closed                                                                                                                                                                                                                                                                                                                                                                                                                                                       | r/w*  | r/-   |
+| ✵ | Forwarding rule: 0: EtherCAT frames are processed, Non-EtherCAT frames are forwarded without processing 1: EtherCAT frames are processed, Non- EtherCAT frames are destroyed The source MAC address is changed for every frame (SOURCE_MAC[1] is set to 1 - locally ad- ministered address) regardless of the forward- ing rule. | r/- | r/- |
+| - | - | - | - |
+| ✶ | Temporary use of settings in Register ✵①✶✵✶ : 0: permanent use 1: use for about 1 second, then revert to previ- ous settings | r/- | r/- |
+| ✼✿✷ | Reserved, write 0 | r/- | r/- |
+| ✾✿✽ | Loop Port 0: 00: Auto 01: Auto Close 10: Open 11: Closed NoteLoopopenmeanssending/receivingover this port is enabled, loop closed means send- ing/receiving is disabled and frames are for- warded to the next open port internally. Auto: loop closed at link down, opened at link up Auto Close: loop closed at link down, opened with writing 01 again after link up (or receiving avalidEthernetframeattheclosedport)Open: loop open regardless of link state Closed: loop closed regardless of link state | r/w* | r/- |
+| ✶✶✿✶✵ | Loop Port 1: 00: Auto 01: Auto Close 10: Open 11: Closed | r/w* | r/- |
+| ✶✸✿✶✷ | Loop Port 2: 00: Auto 01: Auto Close 10: Open 11: Closed | r/w* | r/- |
+| ✶✺✿✶✹ | Loop Port 3: 00: Auto 01: Auto Close 10: Open 11: Closed | r/w* | r/- |
 
 <!-- image -->
 
@@ -2049,14 +2049,14 @@ PDI
 
 Table 19: Register 0x0100:0x0103 (DL Control)
 
-| ✶✽✿✶✻   | RX FIFO Size (ESC delays start of forwarding until FIFO is at least half full). RX FIFO Size/RX delay reduction** : Value (for MII): 0: -40 ns 1: -40 ns 2: -40 ns 3: -40 ns 4: no change 5: no change 6: no change 7: default default NOTE: EEPROM value is only taken over at /uniFB01rst EEPROM load after power-on or reset   | r/w   | r/-   |
-|---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|
-| ✶✾      | EBUS Low Jitter: 0: Normal jitter / 1: Reduced jitter                                                                                                                                                                                                                                                                             | r/w   | r/-   |
-| ✷✶✿✷✵   | Reserved, write 0                                                                                                                                                                                                                                                                                                                 | r/w   | r/-   |
-| ✷✷      | EBUS remote link down signaling time: 0: Default ( ≈ 660 ms) 1: Reduced ( ≈ 80 µ s)                                                                                                                                                                                                                                               | r/w   | r/-   |
-| ✷✸      | Reserved, write 0                                                                                                                                                                                                                                                                                                                 | r/w   | r/-   |
-| ✷✹      | Station alias: 0: Ignore Station Alias 1: Alias can be used for all con/uniFB01gured address command types (FPRD, FPWR, . . . )                                                                                                                                                                                                   | r/w   | r/-   |
-| ✸✶✿✷✺   | Reserved, write 0                                                                                                                                                                                                                                                                                                                 | r/-   | r/-   |
+| ✶✽✿✶✻ | RX FIFO Size (ESC delays start of forwarding until FIFO is at least half full). RX FIFO Size/RX delay reduction** : Value (for MII): 0: -40 ns 1: -40 ns 2: -40 ns 3: -40 ns 4: no change 5: no change 6: no change 7: default default NOTE: EEPROM value is only taken over at /uniFB01rst EEPROM load after power-on or reset | r/w | r/- |
+| - | - | - | - |
+| ✶✾ | EBUS Low Jitter: 0: Normal jitter / 1: Reduced jitter | r/w | r/- |
+| ✷✶✿✷✵ | Reserved, write 0 | r/w | r/- |
+| ✷✷ | EBUS remote link down signaling time: 0: Default ( ≈ 660 ms) 1: Reduced ( ≈ 80 µ s) | r/w | r/- |
+| ✷✸ | Reserved, write 0 | r/w | r/- |
+| ✷✹ | Station alias: 0: Ignore Station Alias 1: Alias can be used for all con/uniFB01gured address command types (FPRD, FPWR, . . . ) | r/w | r/- |
+| ✸✶✿✷✺ | Reserved, write 0 | r/- | r/- |
 
 * Loop con/uniFB01guration changes are delayed until end of currently received or transmitted frame at the port. ** The possibility of RX FIFO Size reduction depends on the clock source accuracy of the ESC and of every connected EtherCAT/Ethernet devices (master, slave, etc.). RX FIFO Size of 7 is su/uniFB03cient for 100ppm accuracy, FIFO Size 0 is possible with 25ppm accuracy (frame size of 1518/1522 Byte).
 
@@ -2066,8 +2066,8 @@ Bit
 
 Description
 
-| ✶✺✿✵   | Offset of R/W Commands (FPRW, APRW) between Read address and Write address. RD_ADR = ADR and WR_ADR = ADR + R/W- Offset 0   | r/w   | r/-   |
-|--------|-----------------------------------------------------------------------------------------------------------------------------|-------|-------|
+| ✶✺✿✵ | Offset of R/W Commands (FPRW, APRW) between Read address and Write address. RD_ADR = ADR and WR_ADR = ADR + R/W- Offset 0 | r/w | r/- |
+| - | - | - | - |
 
 ECAT
 
@@ -2087,21 +2087,21 @@ Bit
 
 Description
 
-| ✵   | PDI operational/EEPROM loaded correctly: 0: EEPROMnotloaded, PDI not operational (no access to Process Data RAM) 1: EEPROM loaded correctly, PDI operational (access to Process Data RAM)   | r*/-   | r/-   |    |
-|-----|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|-------|----|
-| ✶   | PDI Watchdog Status: 0: Watchdog expired 1: Watchdog reloaded                                                                                                                               | r*/-   | r/-   |    |
-| ✷   | Enhanced Link detection: 0: Deactivated for all ports 1: Activated for at least one port NOTE: EEPROM value is only taken over at /uniFB01rst EEPROM load after power-on or reset           | r*/-   | r/-   |    |
-| ✸   | Reserved                                                                                                                                                                                    | r*/-   | r/-   |    |
-| ✹   | Physical link on Port 0: 0: No link 1: Link detected                                                                                                                                        | r*/-   | r/-   |    |
-| ✺   | Physical link on Port 1: 0: No link 1: Link detected                                                                                                                                        | r*/-   | r/-   |    |
-| ✻   | Physical link on Port 2: 0: No link 1: Link detected                                                                                                                                        | r*/-   | r/-   |    |
-| ✼   | Physical link on Port 3: 0: No link 1: Link detected                                                                                                                                        | r*/-   | r/-   |    |
-| ✽   | Loop Port 0: 0: Open 1: Closed                                                                                                                                                              | r*/-   | r/-   |    |
-| ✾   | Communication on Port 0: 0: No stable communication 1: Communication established                                                                                                            | r*/-   | r/-   |    |
-|     | Loop Port 1: 0: Open 1: Closed                                                                                                                                                              | r*/-   | r/-   | ✶✵ |
-|     | Communication on Port 1: 0: No stable communication 1: Communication established                                                                                                            | r*/-   | r/-   | ✶✶ |
-| ✶✷  | Loop Port 2: Open 1: Closed                                                                                                                                                                 | r*/-   | r/-   | 0: |
-| ✶✸  | Communication on Port 2: No stable communication 1: Communication established                                                                                                               | r*/-   | r/-   | 0: |
+| ✵ | PDI operational/EEPROM loaded correctly: 0: EEPROMnotloaded, PDI not operational (no access to Process Data RAM) 1: EEPROM loaded correctly, PDI operational (access to Process Data RAM) | r*/- | r/- |  |
+| - | - | - | - | - |
+| ✶ | PDI Watchdog Status: 0: Watchdog expired 1: Watchdog reloaded | r*/- | r/- |  |
+| ✷ | Enhanced Link detection: 0: Deactivated for all ports 1: Activated for at least one port NOTE: EEPROM value is only taken over at /uniFB01rst EEPROM load after power-on or reset | r*/- | r/- |  |
+| ✸ | Reserved | r*/- | r/- |  |
+| ✹ | Physical link on Port 0: 0: No link 1: Link detected | r*/- | r/- |  |
+| ✺ | Physical link on Port 1: 0: No link 1: Link detected | r*/- | r/- |  |
+| ✻ | Physical link on Port 2: 0: No link 1: Link detected | r*/- | r/- |  |
+| ✼ | Physical link on Port 3: 0: No link 1: Link detected | r*/- | r/- |  |
+| ✽ | Loop Port 0: 0: Open 1: Closed | r*/- | r/- |  |
+| ✾ | Communication on Port 0: 0: No stable communication 1: Communication established | r*/- | r/- |  |
+|  | Loop Port 1: 0: Open 1: Closed | r*/- | r/- | ✶✵ |
+|  | Communication on Port 1: 0: No stable communication 1: Communication established | r*/- | r/- | ✶✶ |
+| ✶✷ | Loop Port 2: Open 1: Closed | r*/- | r/- | 0: |
+| ✶✸ | Communication on Port 2: No stable communication 1: Communication established | r*/- | r/- | 0: |
 
 <!-- image -->
 
@@ -2123,34 +2123,34 @@ PDI
 
 Table 21: Register 0x0110:0x0111 (DL Status)
 
-| ✶✹   | Loop Port 3: 0: Open 1: Closed                                                   | r*/-   | r/-   |
-|------|----------------------------------------------------------------------------------|--------|-------|
-| ✶✺   | Communication on Port 3: 0: No stable communication 1: Communication established | r*/-   | r/-   |
+| ✶✹ | Loop Port 3: 0: Open 1: Closed | r*/- | r/- |
+| - | - | - | - |
+| ✶✺ | Communication on Port 3: 0: No stable communication 1: Communication established | r*/- | r/- |
 
 * Reading DL Status register from ECAT clears ECAT Event Request ✵①✵✷✶✵✳✷ .
 
-| ✵①✵✶✶✶   |                 |                 |                 |                 |
-|----------|-----------------|-----------------|-----------------|-----------------|
-| ✵①✺✺     | No link, closed | No link, closed | No link, closed | No link, closed |
-| ✵①✺✻     | No link, closed | No link, closed | No link, closed | Link, open      |
-| ✵①✺✾     | No link, closed | No link, closed | Link, open      | No link, closed |
-| ✵①✺❆     | No link, closed | No link, closed | Link, open      | Link, open      |
-| ✵①✻✺     | No link, closed | Link, open      | No link, closed | No link, closed |
-| ✵①✻✻     | No link, closed | Link, open      | No link, closed | Link, open      |
-| ✵①✻✾     | No link, closed | Link, open      | Link, open      | No link, closed |
-| ✵①✻❆     | No link, closed | Link, open      | Link, open      | Link, open      |
-| ✵①✾✺     | Link, open      | No link, closed | No link, closed | No link, closed |
-| ✵①✾✻     | Link, open      | No link, closed | No link, closed | Link, open      |
-| ✵①✾✾     | Link, open      | No link, closed | Link, open      | No link, closed |
-| ✵①✾❆     | Link, open      | No link, closed | Link, open      | Link, open      |
-| ✵①❆✺     | Link, open      | Link, open      | No link, closed | No link, closed |
-| ✵①❆✻     | Link, open      | Link, open      | No link, closed | Link, open      |
-| ✵①❆✾     | Link, open      | Link, open      | Link, open      | No link, closed |
-| ✵①❆❆     | Link, open      | Link, open      | Link, open      | Link, open      |
-| ✵①❉✺     | Link, closed    | No link, closed | No link, closed | No link, closed |
-| ✵①❉✻     | Link, closed    | No link, closed | No link, closed | Link, open      |
-| ✵①❉✾     | Link, closed    | No link, closed | Link, open      | No link, closed |
-| ✵①❉❆     | Link, closed    | No link, closed | Link, open      | Link, open      |
+| ✵①✵✶✶✶ |  |  |  |  |
+| - | - | - | - | - |
+| ✵①✺✺ | No link, closed | No link, closed | No link, closed | No link, closed |
+| ✵①✺✻ | No link, closed | No link, closed | No link, closed | Link, open |
+| ✵①✺✾ | No link, closed | No link, closed | Link, open | No link, closed |
+| ✵①✺❆ | No link, closed | No link, closed | Link, open | Link, open |
+| ✵①✻✺ | No link, closed | Link, open | No link, closed | No link, closed |
+| ✵①✻✻ | No link, closed | Link, open | No link, closed | Link, open |
+| ✵①✻✾ | No link, closed | Link, open | Link, open | No link, closed |
+| ✵①✻❆ | No link, closed | Link, open | Link, open | Link, open |
+| ✵①✾✺ | Link, open | No link, closed | No link, closed | No link, closed |
+| ✵①✾✻ | Link, open | No link, closed | No link, closed | Link, open |
+| ✵①✾✾ | Link, open | No link, closed | Link, open | No link, closed |
+| ✵①✾❆ | Link, open | No link, closed | Link, open | Link, open |
+| ✵①❆✺ | Link, open | Link, open | No link, closed | No link, closed |
+| ✵①❆✻ | Link, open | Link, open | No link, closed | Link, open |
+| ✵①❆✾ | Link, open | Link, open | Link, open | No link, closed |
+| ✵①❆❆ | Link, open | Link, open | Link, open | Link, open |
+| ✵①❉✺ | Link, closed | No link, closed | No link, closed | No link, closed |
+| ✵①❉✻ | Link, closed | No link, closed | No link, closed | Link, open |
+| ✵①❉✾ | Link, closed | No link, closed | Link, open | No link, closed |
+| ✵①❉❆ | Link, closed | No link, closed | Link, open | Link, open |
 
 Port 3
 
@@ -2174,11 +2174,11 @@ Bit
 
 Description
 
-| ✸✿✵   | Initiate State Transition of the Device State Ma- chine: 1: Request Init State 3: Request Bootstrap State 2: Request Pre-Operational State 4: Request Safe-Operational State 8: Request Operational State   | r/(w)   | r/ (wack)*   |
-|-------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|--------------|
-| ✹     | Error Ind Ack: 0: No Ack of Error Ind in AL status register 1: Ack of Error Ind in AL status register                                                                                                       | r/(w)   | r/ (wack)*   |
-| ✹     | Device Identi/uniFB01cation: 0: No request 1: Device Identi/uniFB01cation request                                                                                                                           | r/(w)   | r/ (wack)*   |
-| ✶✺✿✻  | Reserved, write 0                                                                                                                                                                                           | r/(w)   | r/ (wack)*   |
+| ✸✿✵ | Initiate State Transition of the Device State Ma- chine: 1: Request Init State 3: Request Bootstrap State 2: Request Pre-Operational State 4: Request Safe-Operational State 8: Request Operational State | r/(w) | r/ (wack)* |
+| - | - | - | - |
+| ✹ | Error Ind Ack: 0: No Ack of Error Ind in AL status register 1: Ack of Error Ind in AL status register | r/(w) | r/ (wack)* |
+| ✹ | Device Identi/uniFB01cation: 0: No request 1: Device Identi/uniFB01cation request | r/(w) | r/ (wack)* |
+| ✶✺✿✻ | Reserved, write 0 | r/(w) | r/ (wack)* |
 
 ECAT
 
@@ -2186,8 +2186,8 @@ PDI
 
 Table 23: Register 0x0120:0x0121 (AL Cntrl)
 
-| Note   | ✵①✵✶✹✵✳✽ The PDI has to read/write* the AL Control register after ECAT has written it. Otherwise ECAT cannot write again to the AL Control register. After Reset, AL Control register can be written by ECAT. (Regarding mailbox functionality, both registers ✵①✵✶✷✵ and ✵①✵✶✷✶ are equivalent, e.g. reading ✵①✵✶✷✶ is su/uniFB03cient to make this register writeable again.) If Device Emulation is on, the AL Control register can always be written, its content is copied to the AL Status register. * PDI register function acknowledge by Write command is disabled: Reading AL Control from PDI clears AL Event Request ✵①✵✷✷✵✳✵ . Writing to this register from PDI is not possible. PDI register function acknowledge by Write commandisenabled: Writing AL Con- trol from PDI clears AL Event Request ✵①✵✷✷✵✳✵ . Writing to this register from PDI is possible; write value is ignored (write 0).   |
-|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Note | ✵①✵✶✹✵✳✽ The PDI has to read/write* the AL Control register after ECAT has written it. Otherwise ECAT cannot write again to the AL Control register. After Reset, AL Control register can be written by ECAT. (Regarding mailbox functionality, both registers ✵①✵✶✷✵ and ✵①✵✶✷✶ are equivalent, e.g. reading ✵①✵✶✷✶ is su/uniFB03cient to make this register writeable again.) If Device Emulation is on, the AL Control register can always be written, its content is copied to the AL Status register. * PDI register function acknowledge by Write command is disabled: Reading AL Control from PDI clears AL Event Request ✵①✵✷✷✵✳✵ . Writing to this register from PDI is not possible. PDI register function acknowledge by Write commandisenabled: Writing AL Con- trol from PDI clears AL Event Request ✵①✵✷✷✵✳✵ . Writing to this register from PDI is possible; write value is ignored (write 0). |
+| - | - |
 
 <!-- image -->
 
@@ -2209,11 +2209,11 @@ PDI
 
 Table 24: Register 0x0130:0x0131 (AL Status)
 
-| ✸✿✵   | Actual State of the Device State Machine: 1: Init State 3: Request Bootstrap State 2: Pre-Operational State 4: Safe-Operational State 8: Operational State      | r*/-   | r/(w)   |
-|-------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|---------|
-| ✹     | Error Ind: 0: Device is in State as requested or Flag cleared by command 1: Device has not entered requested State or changed State as result of a local action | r*/-   | r/(w)   |
-| ✺     | Device Identi/uniFB01cation: 0: Device Identi/uniFB01cation not valid 1: Device Identi/uniFB01cation loaded                                                     | r*/-   | r/(w)   |
-| ✶✺✿✻  | Reserved, write 0                                                                                                                                               | r*/-   | r/(w)   |
+| ✸✿✵ | Actual State of the Device State Machine: 1: Init State 3: Request Bootstrap State 2: Pre-Operational State 4: Safe-Operational State 8: Operational State | r*/- | r/(w) |
+| - | - | - | - |
+| ✹ | Error Ind: 0: Device is in State as requested or Flag cleared by command 1: Device has not entered requested State or changed State as result of a local action | r*/- | r/(w) |
+| ✺ | Device Identi/uniFB01cation: 0: Device Identi/uniFB01cation not valid 1: Device Identi/uniFB01cation loaded | r*/- | r/(w) |
+| ✶✺✿✻ | Reserved, write 0 | r*/- | r/(w) |
 
 AL Status register is only writable from PDI if Device Emulation is off ( ✵①✵✶✹✵✳✽ =0), otherwise AL Status register will re/uniFB02ect AL Control register values.
 
@@ -2229,8 +2229,8 @@ PDI
 
 Table 25: Register 0x0134:0x0135 (AL Status Code)
 
-| ✶✺✿✵   | AL Status Code   | r/-   | r/w   |
-|--------|------------------|-------|-------|
+| ✶✺✿✵ | AL Status Code | r/- | r/w |
+| - | - | - | - |
 
 Reset Value
 
@@ -2252,10 +2252,10 @@ PDI
 
 Table 26: Register 0x0138 (RUN LED Override)
 
-| ✸✿✵   | LED code: (FSM State) ✵①✵ : Off (1-Init) ✵①✶✲✵①❈ : Flash 1x - 12x (4-SafeOp 1x) ✵①❉ : Blinking (2-PreOp) ✵①❊ : Flickering (3-Bootrap) ✵①❋ : On   | r/w   | r/w   |
-|-------|--------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|
-| ✹     | Enable Override: 0: Override disabled 1: Override enabled                                                                                        | r/w   | r/w   |
-| ✼✿✺   | Reserved, write 0                                                                                                                                | r/w   | r/w   |
+| ✸✿✵ | LED code: (FSM State) ✵①✵ : Off (1-Init) ✵①✶✲✵①❈ : Flash 1x - 12x (4-SafeOp 1x) ✵①❉ : Blinking (2-PreOp) ✵①❊ : Flickering (3-Bootrap) ✵①❋ : On | r/w | r/w |
+| - | - | - | - |
+| ✹ | Enable Override: 0: Override disabled 1: Override enabled | r/w | r/w |
+| ✼✿✺ | Reserved, write 0 | r/w | r/w |
 
 ChangestoALStatusregister ( ✵①✵✶✸✵ ) with valid values will disable RUN LED Override ( ✵①✵✶✸✽✳✹ =0). The value read in this register always re/uniFB02ects current LED output.
 
@@ -2273,10 +2273,10 @@ PDI
 
 Table 27: Register 0x0139 (ERR LED Override)
 
-| ✸✿✵   | LED code: ✵①✵ : Off ✵①✶✲✵①❈ : Flash 1x - 12x ✵①❉ : Blinking ✵①❊ : Flickering ✵①❋ : On   | r/w   | r/w   |
-|-------|-----------------------------------------------------------------------------------------|-------|-------|
-| ✹     | Enable Override: 0: Override disabled 1: Override enabled                               | r/w   | r/w   |
-| ✼✿✺   | Reserved, write 0                                                                       | r/w   | r/w   |
+| ✸✿✵ | LED code: ✵①✵ : Off ✵①✶✲✵①❈ : Flash 1x - 12x ✵①❉ : Blinking ✵①❊ : Flickering ✵①❋ : On | r/w | r/w |
+| - | - | - | - |
+| ✹ | Enable Override: 0: Override disabled 1: Override enabled | r/w | r/w |
+| ✼✿✺ | Reserved, write 0 | r/w | r/w |
 
 Newerror conditions will disable ERR LED Override ( ✵①✵✶✸✾✳✹ =0). The value read in this register always re/uniFB02ects current LED output.
 
@@ -2294,8 +2294,8 @@ Bit
 
 Description
 
-| ✼✿✵   | Process data interface: ✵①✵✵ : Interface deactivated (no PDI) . . . ✵①✵✺ : SPI Slave . . . ✵①✽✵ : On-chip bus Others: Reserved   | r/-   | r/-   | TMC8460, TMC8461, TMC8462, TMC8670: ✵①✵✵ later EEPROM ADR ✵①✵✵✵✵ only SPI Slave ( ✵①✵✺ ) is supported in the hard- ware   |
-|-------|----------------------------------------------------------------------------------------------------------------------------------|-------|-------|---------------------------------------------------------------------------------------------------------------------------|
+| ✼✿✵ | Process data interface: ✵①✵✵ : Interface deactivated (no PDI) . . . ✵①✵✺ : SPI Slave . . . ✵①✽✵ : On-chip bus Others: Reserved | r/- | r/- | TMC8460, TMC8461, TMC8462, TMC8670: ✵①✵✵ later EEPROM ADR ✵①✵✵✵✵ only SPI Slave ( ✵①✵✺ ) is supported in the hard- ware |
+| - | - | - | - | - |
 
 ECAT
 
@@ -2315,15 +2315,15 @@ PDI
 
 Table 29: Register 0x0141 (ESC Con/uniFB01g)
 
-| ✵   | Device emulation (control of AL status): 0: AL status register has to be set by PDI 1: AL status register will be set to value written to AL control register   | r/w   | r/-   |
-|-----|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|
-| ✶   | Enhanced Link detection all ports: 0: disabled (if bits [7:4]=0) 1: enabled at all ports (overrides bits [7:4])                                                 | r/-   | r/-   |
-| ✷   | Distributed Clocks SYNC Out Unit: 0: disabled (power saving) / 1: enabled                                                                                       | r/-   | r/-   |
-| ✸   | Distributed Clocks Latch In Unit: 0: disabled (power saving) / 1: enabled                                                                                       | r/-   | r/-   |
-| ✹   | Enhanced Link port 0: 0: disabled (if bit 1=0) / 1: enabled                                                                                                     | r/-   | r/-   |
-| ✺   | Enhanced Link port 1: 0: disabled (if bit 1=0) / 1: enabled                                                                                                     | r/-   | r/-   |
-| ✻   | Enhanced Link port 2: 0: disabled (if bit 1=0) / 1: enabled                                                                                                     | r/-   | r/-   |
-| ✼   | Enhanced Link port 3: 0: disabled (if bit 1=0) / 1: enabled                                                                                                     | r/-   | r/-   |
+| ✵ | Device emulation (control of AL status): 0: AL status register has to be set by PDI 1: AL status register will be set to value written to AL control register | r/w | r/- |
+| - | - | - | - |
+| ✶ | Enhanced Link detection all ports: 0: disabled (if bits [7:4]=0) 1: enabled at all ports (overrides bits [7:4]) | r/- | r/- |
+| ✷ | Distributed Clocks SYNC Out Unit: 0: disabled (power saving) / 1: enabled | r/- | r/- |
+| ✸ | Distributed Clocks Latch In Unit: 0: disabled (power saving) / 1: enabled | r/- | r/- |
+| ✹ | Enhanced Link port 0: 0: disabled (if bit 1=0) / 1: enabled | r/- | r/- |
+| ✺ | Enhanced Link port 1: 0: disabled (if bit 1=0) / 1: enabled | r/- | r/- |
+| ✻ | Enhanced Link port 2: 0: disabled (if bit 1=0) / 1: enabled | r/- | r/- |
+| ✼ | Enhanced Link port 3: 0: disabled (if bit 1=0) / 1: enabled | r/- | r/- |
 
 Reset Value
 
@@ -2337,12 +2337,12 @@ Bit
 
 Description
 
-| ✵   | PDI register function acknowledge by write: 0: Disabled 1: Enabled                                | r/w   | r/-   |   Depends on con/uniFB01guration |
-|-----|---------------------------------------------------------------------------------------------------|-------|-------|----------------------------------|
-| ✶   | PDI con/uniFB01gured: 0: PDI not con/uniFB01gured 1: PDI con/uniFB01gured (EEPROM loaded)         | r/w   | r/-   |                                0 |
-| ✷   | PDI active: 0: PDI not active 1: PDI active                                                       | r/w   | r/-   |                                0 |
-| ✸   | PDI con/uniFB01guration invalid: 0: PDI con/uniFB01guration ok 1: PDI con/uniFB01guration invalid | r/w   | r/-   |                                0 |
-| ✼✿✹ | Reserved                                                                                          | r/w   | r/-   |                                0 |
+| ✵ | PDI register function acknowledge by write: 0: Disabled 1: Enabled | r/w | r/- | Depends on con/uniFB01guration |
+| - | - | - | - | - |
+| ✶ | PDI con/uniFB01gured: 0: PDI not con/uniFB01gured 1: PDI con/uniFB01gured (EEPROM loaded) | r/w | r/- | 0 |
+| ✷ | PDI active: 0: PDI not active 1: PDI active | r/w | r/- | 0 |
+| ✸ | PDI con/uniFB01guration invalid: 0: PDI con/uniFB01guration ok 1: PDI con/uniFB01guration invalid | r/w | r/- | 0 |
+| ✼✿✹ | Reserved | r/w | r/- | 0 |
 
 ECAT
 
@@ -2362,12 +2362,12 @@ Description
 
 The PDI con/uniFB01guration register ✵①✵✶✺✵ and the extended PDI con/uniFB01guration registers ✵①✵✶✺✷✿✵①✵✶✺✸ depend on the selected PDI. The Sync/Latch[1:0] PDI con/uniFB01guration register ✵①✵✶✺✶ is independent of the selected PDI. The TMC8460, TMC8461, TMC8462, and TMC8670 devices support SPI Slave PDI only.
 
-| ✶✿✵   | SPI mode: 00: SPI mode 0 01: SPI mode 1 10: SPI mode 2 11: SPI mode 3 NOTE: SPI mode 3 is recommended for Slave Sample Code NOTE: SPI status /uniFB02ag is not available in SPI modes 0 and 2 with normal data out sample.   | r/-   | r/-   |
-|-------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|
-| ✸✿✷   | SPI_IRQ output driver/polarity: 00: Push-Pull active low 01: Open Drain (active low) 10: Push-Pull active high 11: Open Source (active high)                                                                                 | r/-   | r/-   |
-| ✹     | SPI_CSNL polarity: 0: Active low 1: Active high                                                                                                                                                                              | r/-   | r/-   |
-| ✺     | Data Out sample mode: 0: Normalsample(SPI_MISO andSPI_MOSI are sampled at the same SPI_CLK edge) 1: Late sample (SPI_MISO and SPI_MOSI are sampled at different SPI_CLK edges)                                               | r/-   | r/-   |
-| ✼✿✻   | Reserved, set EEPROM value 0                                                                                                                                                                                                 | r/-   | r/-   |
+| ✶✿✵ | SPI mode: 00: SPI mode 0 01: SPI mode 1 10: SPI mode 2 11: SPI mode 3 NOTE: SPI mode 3 is recommended for Slave Sample Code NOTE: SPI status /uniFB02ag is not available in SPI modes 0 and 2 with normal data out sample. | r/- | r/- |
+| - | - | - | - |
+| ✸✿✷ | SPI_IRQ output driver/polarity: 00: Push-Pull active low 01: Open Drain (active low) 10: Push-Pull active high 11: Open Source (active high) | r/- | r/- |
+| ✹ | SPI_CSNL polarity: 0: Active low 1: Active high | r/- | r/- |
+| ✺ | Data Out sample mode: 0: Normalsample(SPI_MISO andSPI_MOSI are sampled at the same SPI_CLK edge) 1: Late sample (SPI_MISO and SPI_MOSI are sampled at different SPI_CLK edges) | r/- | r/- |
+| ✼✿✻ | Reserved, set EEPROM value 0 | r/- | r/- |
 
 ECAT
 
@@ -2381,10 +2381,10 @@ Bit
 
 Description
 
-| ✶✿✵   | SYNC0 output driver/polarity: 00: Push-Pull active low 01: Open Drain (active low) 10: Push-Pull active high 11: Open Source (active high)   | r/-   | r/-   | TMC8461: 10 TMC8462: 10                            |
-|-------|----------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|----------------------------------------------------|
-| ✷     | SYNC0/LATCH0 con/uniFB01guration: 0: LATCH0 Input 1: SYNC0 Output                                                                            | r/-   | r/-   | TMC8461: 1 TMC8462: 1                              |
-| ✸     | SYNC0 mapped to AL Event Request register ✵①✵✷✷✵✳✷ : 0: Disabled 1: Enabled                                                                  | r/-   | r/-   | TMC8461, TMC8462: de- pends on con/uniFB01guration |
+| ✶✿✵ | SYNC0 output driver/polarity: 00: Push-Pull active low 01: Open Drain (active low) 10: Push-Pull active high 11: Open Source (active high) | r/- | r/- | TMC8461: 10 TMC8462: 10 |
+| - | - | - | - | - |
+| ✷ | SYNC0/LATCH0 con/uniFB01guration: 0: LATCH0 Input 1: SYNC0 Output | r/- | r/- | TMC8461: 1 TMC8462: 1 |
+| ✸ | SYNC0 mapped to AL Event Request register ✵①✵✷✷✵✳✷ : 0: Disabled 1: Enabled | r/- | r/- | TMC8461, TMC8462: de- pends on con/uniFB01guration |
 
 <!-- image -->
 
@@ -2406,10 +2406,10 @@ PDI
 
 Table 32: Register 0x0151 (SYNC/LATCH CFG)
 
-| ✺✿✹   | SYNC1 output driver/polarity: 00: Push-Pull active low 01: Open Drain (active low) 10: Push-Pull active high 11: Open Source (active high)   | r/-   | r/-   | TMC8461: 10 TMC8462: 10                            |
-|-------|----------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|----------------------------------------------------|
-| ✻     | SYNC1/LATCH1 con/uniFB01guration*: 0: LATCH1 input 1: SYNC1 output                                                                           | r/-   | r/-   | TMC8461: 1 TMC8462: 1                              |
-| ✼     | SYNC1 mapped to AL Event Request register ✵①✵✷✷✵✳✸ : 0: Disabled 1: Enabled                                                                  | r/-   | r/-   | TMC8461, TMC8462: de- pends on con/uniFB01guration |
+| ✺✿✹ | SYNC1 output driver/polarity: 00: Push-Pull active low 01: Open Drain (active low) 10: Push-Pull active high 11: Open Source (active high) | r/- | r/- | TMC8461: 10 TMC8462: 10 |
+| - | - | - | - | - |
+| ✻ | SYNC1/LATCH1 con/uniFB01guration*: 0: LATCH1 input 1: SYNC1 output | r/- | r/- | TMC8461: 1 TMC8462: 1 |
+| ✼ | SYNC1 mapped to AL Event Request register ✵①✵✷✷✵✳✸ : 0: Disabled 1: Enabled | r/- | r/- | TMC8461, TMC8462: de- pends on con/uniFB01guration |
 
 ## 7.3.6.6 PDI SPI Slave Extended Con/uniFB01guration ( ✵①✵✶✺✷✿✵①✵✶✺✸ )
 
@@ -2423,8 +2423,8 @@ PDI
 
 Table 33: Register 0x0152:0x0153 (PDI SPI extCFG)
 
-| ✶✺✿✵   | Reserved, set EEPROM value 0   | r/-   | r/-   | TMC8461: 0 TMC8462: 0   |
-|--------|--------------------------------|-------|-------|-------------------------|
+| ✶✺✿✵ | Reserved, set EEPROM value 0 | r/- | r/- | TMC8461: 0 TMC8462: 0 |
+| - | - | - | - | - |
 
 Reset Value
 
@@ -2440,8 +2440,8 @@ Bit
 
 Description
 
-| ✶✺✿✵   | ECATEventmaskingoftheECATEventRequest Events for mapping into ECAT event /uniFB01eld of EtherCAT frames: 0: Corresponding ECAT Event Request register bit is not mapped 1: Corresponding ECAT Event Request register bit is mapped   | r/w   | r/-   |
-|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|
+| ✶✺✿✵ | ECATEventmaskingoftheECATEventRequest Events for mapping into ECAT event /uniFB01eld of EtherCAT frames: 0: Corresponding ECAT Event Request register bit is not mapped 1: Corresponding ECAT Event Request register bit is mapped | r/w | r/- |
+| - | - | - | - |
 
 ECAT
 
@@ -2463,8 +2463,8 @@ PDI
 
 Table 35: Register 0x0204:0x0207 (AL Event Mask)
 
-| ✸✶✿✵   | AL Event masking of the AL Event Request reg- ister Events for mapping to PDI IRQ signal: 0: Corresponding AL Event Request register bit is not mapped 1: Corresponding AL Event Request register bit is mapped   | r/-   | r/w   |
-|--------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|
+| ✸✶✿✵ | AL Event masking of the AL Event Request reg- ister Events for mapping to PDI IRQ signal: 0: Corresponding AL Event Request register bit is not mapped 1: Corresponding AL Event Request register bit is mapped | r/- | r/w |
+| - | - | - | - |
 
 ## 7.3.7.3 ECAT Event Request ( ✵①✵✷✶✵✿✵①✵✷✶✶ )
 
@@ -2472,10 +2472,10 @@ Bit
 
 Description
 
-| ✵   | DC Latch event: 0: No change on DC Latch Inputs 1: AtleastonechangeonDCLatchInputs(Bitis cleared by reading DC Latch event times from ECAT for ECAT controlled Latch Units, so that Latch 0/1 Status ✵①✵✾❆❊✿✵①✵✾❆❋ indicates no event)   | r/-   | r/-   |
-|-----|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|
-| ✶   | Reserved                                                                                                                                                                                                                                 | r/-   | r/-   |
-| ✷   | DL Status event: 0: No change in DL Status 1: DL Status change (Bit is cleared by reading out DL Status ✵①✵✶✶✵✿✵①✵✶✶✶ from ECAT)                                                                                                         | r/-   | r/-   |
+| ✵ | DC Latch event: 0: No change on DC Latch Inputs 1: AtleastonechangeonDCLatchInputs(Bitis cleared by reading DC Latch event times from ECAT for ECAT controlled Latch Units, so that Latch 0/1 Status ✵①✵✾❆❊✿✵①✵✾❆❋ indicates no event) | r/- | r/- |
+| - | - | - | - |
+| ✶ | Reserved | r/- | r/- |
+| ✷ | DL Status event: 0: No change in DL Status 1: DL Status change (Bit is cleared by reading out DL Status ✵①✵✶✶✵✿✵①✵✶✶✶ from ECAT) | r/- | r/- |
 
 <!-- image -->
 
@@ -2499,10 +2499,10 @@ PDI
 
 Table 36: Register 0x0210:0x0211 (ECAT Event R.)
 
-| ✸     | AL Status event: 0: No change in AL Status 1: AL Status change (Bit is cleared by reading out AL Status ✵①✵✶✸✵✿✵①✵✶✸✶ from ECAT)                                                                                                  | r/-   | r/-   |     |
-|-------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|-----|
-| ✹ ✺   | Mirrors values of each SyncManager Status: 0: No Sync Channel 0 event 1: Sync Channel 0 event pending 0: No Sync Channel 1 event 1: Sync Channel 1 event pending . . . 0: No Sync Channel 7 event 1: Sync Channel 7 event pending | r/w   | r/-   | ✳✳✳ |
-| ✶✺✿✶✷ | Reserved                                                                                                                                                                                                                          | r/-   | r/-   |     |
+| ✸ | AL Status event: 0: No change in AL Status 1: AL Status change (Bit is cleared by reading out AL Status ✵①✵✶✸✵✿✵①✵✶✸✶ from ECAT) | r/- | r/- |  |
+| - | - | - | - | - |
+| ✹ ✺ | Mirrors values of each SyncManager Status: 0: No Sync Channel 0 event 1: Sync Channel 0 event pending 0: No Sync Channel 1 event 1: Sync Channel 1 event pending . . . 0: No Sync Channel 7 event 1: Sync Channel 7 event pending | r/w | r/- | ✳✳✳ |
+| ✶✺✿✶✷ | Reserved | r/- | r/- |  |
 
 ## 7.3.7.4 AL Event Request ( ✵①✵✷✷✵✿✵①✵✷✷✸ )
 
@@ -2518,11 +2518,11 @@ Reset Value
 
 Reset Value
 
-| ✵   | AL Control event: 0: No AL Control Register change 1: AL Control Register has been written 1 (Bit is cleared by reading AL Control register ✵①✵✶✷✵✿✵①✵✶✷✶ from PDI)                                                                                       | r/-   | r/-   |
-|-----|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|
-| ✶   | DC Latch event: 0: No change on DC Latch Inputs 1: At least one change on DC Latch Inputs (Bit is cleared by reading DC Latch event times from PDI, so that Latch 0/1 Status ✵①✵✾❆❊✿✵①✵✾❆❋ indicates no event. Available if Latch Unit is PDI controlled) | r/-   | r/-   |
-| ✷   | State of DC SYNC0 (if register ✵①✵✶✺✶✳✸ =1): (Bit is cleared by reading SYNC0 status ✵①✵✾✽❊ from PDI, use only in Acknowledge mode)                                                                                                                       | r/-   | r/-   |
-| ✸   | State of DC SYNC1 (if register ✵①✵✶✺✶✳✼ =1): (Bit is cleared by reading of SYNC1 status ✵①✵✾✽❋ from PDI, use only in Acknowledge mode)                                                                                                                    | r/-   | r/-   |
+| ✵ | AL Control event: 0: No AL Control Register change 1: AL Control Register has been written 1 (Bit is cleared by reading AL Control register ✵①✵✶✷✵✿✵①✵✶✷✶ from PDI) | r/- | r/- |
+| - | - | - | - |
+| ✶ | DC Latch event: 0: No change on DC Latch Inputs 1: At least one change on DC Latch Inputs (Bit is cleared by reading DC Latch event times from PDI, so that Latch 0/1 Status ✵①✵✾❆❊✿✵①✵✾❆❋ indicates no event. Available if Latch Unit is PDI controlled) | r/- | r/- |
+| ✷ | State of DC SYNC0 (if register ✵①✵✶✺✶✳✸ =1): (Bit is cleared by reading SYNC0 status ✵①✵✾✽❊ from PDI, use only in Acknowledge mode) | r/- | r/- |
+| ✸ | State of DC SYNC1 (if register ✵①✵✶✺✶✳✼ =1): (Bit is cleared by reading of SYNC1 status ✵①✵✾✽❋ from PDI, use only in Acknowledge mode) | r/- | r/- |
 
 <!-- image -->
 
@@ -2536,13 +2536,13 @@ PDI
 
 Table 37: Register 0x0220:0x0223 (AL Event R.)
 
-| ✹     | SyncManager activation register (SyncMan- ager register offset ✵①✻ ) changed: 0: No change in any SyncManager 1: At least one SyncManager changed (Bit is cleared by reading SyncManager Activa- tion registers ✵①✵✽✵✻ etc. from PDI)                                                  | r/-   | r/-   |        |
-|-------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|--------|
-| ✺     | EEPROM Emulation: 0: No command pending 1: EEPROM command pending (Bit is cleared by acknowledging the command in EEPROM command register ✵①✵✺✵✷ from PDI)                                                                                                                             | r/-   | r/-   |        |
-| ✻     | Watchdog Process Data: 0: Has not expired 1: Has expired (Bit is cleared by reading Watchdog Status Pro- cess Data ✵①✵✹✹✵ from PDI)                                                                                                                                                    | r/-   | r/-   |        |
-| ✼     | Reserved                                                                                                                                                                                                                                                                               | r/-   | r/-   |        |
-| ✽ ✾   | SyncManager interrupts (SyncManager regis- ter offset 0x5, bit [0] or [1]): 0: No SyncManager 0 interrupt 1: SyncManager 0 interrupt pending 0: No SyncManager 1 interrupt 1: SyncManager 1 interrupt pending . . . 0: No SyncManager 15 interrupt 1: SyncManager 15 interrupt pending | r/-   | r/-   | ✳✳✳ ✷✸ |
-| ✸✶✿✷✹ | Reserved                                                                                                                                                                                                                                                                               | r/-   | r/-   |        |
+| ✹ | SyncManager activation register (SyncMan- ager register offset ✵①✻ ) changed: 0: No change in any SyncManager 1: At least one SyncManager changed (Bit is cleared by reading SyncManager Activa- tion registers ✵①✵✽✵✻ etc. from PDI) | r/- | r/- |  |
+| - | - | - | - | - |
+| ✺ | EEPROM Emulation: 0: No command pending 1: EEPROM command pending (Bit is cleared by acknowledging the command in EEPROM command register ✵①✵✺✵✷ from PDI) | r/- | r/- |  |
+| ✻ | Watchdog Process Data: 0: Has not expired 1: Has expired (Bit is cleared by reading Watchdog Status Pro- cess Data ✵①✵✹✹✵ from PDI) | r/- | r/- |  |
+| ✼ | Reserved | r/- | r/- |  |
+| ✽ ✾ | SyncManager interrupts (SyncManager regis- ter offset 0x5, bit [0] or [1]): 0: No SyncManager 0 interrupt 1: SyncManager 0 interrupt pending 0: No SyncManager 1 interrupt 1: SyncManager 1 interrupt pending . . . 0: No SyncManager 15 interrupt 1: SyncManager 15 interrupt pending | r/- | r/- | ✳✳✳ ✷✸ |
+| ✸✶✿✷✹ | Reserved | r/- | r/- |  |
 
 Reset Value
 
@@ -2558,9 +2558,9 @@ Bit
 
 Description
 
-| ✼✿✵   | Invalid frame counter of Port y (counting is stopped when ✵①❋❋ is reached).                                                 | r/ w(clr)   | r/-   |
-|-------|-----------------------------------------------------------------------------------------------------------------------------|-------------|-------|
-| ✶✺✿✽  | RX Error counter of Port y (counting is stopped when ✵①❋❋ is reached). This is coupled directly to RX ERR of MII interface. | r/ w(clr)   | r/-   |
+| ✼✿✵ | Invalid frame counter of Port y (counting is stopped when ✵①❋❋ is reached). | r/ w(clr) | r/- |
+| - | - | - | - |
+| ✶✺✿✽ | RX Error counter of Port y (counting is stopped when ✵①❋❋ is reached). This is coupled directly to RX ERR of MII interface. | r/ w(clr) | r/- |
 
 ECAT
 
@@ -2580,13 +2580,13 @@ PDI
 
 Table 39: Register 0x0308:0x030B (FW RX Err Cnt)
 
-| ✼✿✵   | Forwarded error counter of Port y (counting is stopped when 0xFF is reached).   | r/ w(clr)   | r/-   |
-|-------|---------------------------------------------------------------------------------|-------------|-------|
+| ✼✿✵ | Forwarded error counter of Port y (counting is stopped when 0xFF is reached). | r/ w(clr) | r/- |
+| - | - | - | - |
 
 Error Counters ✵①✵✸✵✵ -✵①✵✸✵❇ are cleared if one of the RX Error counters ✵①✵✸✵✵ -✵①✵✸✵❇ is written. Write value is ignored (write 0).
 
-| Note   | ✵①✵✸✵✵ ✵①✵✸✵❇ ✵①✵✸✵✵ ✵①✵✸✵❇ is written. Write value is ignored (write 0).   |
-|--------|-----------------------------------------------------------------------------|
+| Note | ✵①✵✸✵✵ ✵①✵✸✵❇ ✵①✵✸✵✵ ✵①✵✸✵❇ is written. Write value is ignored (write 0). |
+| - | - |
 
 ## 7.3.8.3 ECAT Processing Unit Error Counter ( ✵①✵✸✵❈ )
 
@@ -2596,8 +2596,8 @@ Note
 
 Description
 
-| ✼✿✵   | ECAT Processing Unit error counter (counting is stopped when ✵①❋❋ is reached). Counts errors of frames passing the Processing Unit (e.g., FCS is wrong or datagram structure is wrong).   | r/ w(clr)   | r/-   |
-|-------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|-------|
+| ✼✿✵ | ECAT Processing Unit error counter (counting is stopped when ✵①❋❋ is reached). Counts errors of frames passing the Processing Unit (e.g., FCS is wrong or datagram structure is wrong). | r/ w(clr) | r/- |
+| - | - | - | - |
 
 ECAT
 
@@ -2629,8 +2629,8 @@ PDI
 
 Table 41: Register 0x030D (PDI Err Cnt)
 
-| ✼✿✵   | PDI Error counter (counting is stopped when ✵①❋❋ is reached). Counts if a PDI access has an interface error.   | r/ w(clr)   | r/-   |
-|-------|----------------------------------------------------------------------------------------------------------------|-------------|-------|
+| ✼✿✵ | PDI Error counter (counting is stopped when ✵①❋❋ is reached). Counts if a PDI access has an interface error. | r/ w(clr) | r/- |
+| - | - | - | - |
 
 Error Counter ✵①✵✸✵❉ and Error Code ✵①✵✸✵❊ are cleared if error counter ✵①✵✸✵❉ is written. Write value is ignored (write 0).
 
@@ -2646,18 +2646,18 @@ PDI
 
 Table 42: Register 0x030E (PDI Err Code)
 
-|     | SPI access which caused last PDI Error. Cleared if register ✵①✵✸✵❉ is written.   | r/-   | r/-   |     |
-|-----|----------------------------------------------------------------------------------|-------|-------|-----|
-|     | Number of SPI clock cycles of whole access (modulo 8)                            | r/-   | r/-   | ✷✿✵ |
-| ✸   | Busy violation during read access                                                | r/-   | r/-   |     |
-| ✹   | Read termination missing                                                         | r/-   | r/-   |     |
-| ✺   | Access continued after read termination byte                                     | r/-   | r/-   |     |
-| ✼✿✻ | SPI command CMD[2:1]                                                             | r/-   | r/-   |     |
+|  | SPI access which caused last PDI Error. Cleared if register ✵①✵✸✵❉ is written. | r/- | r/- |  |
+| - | - | - | - | - |
+|  | Number of SPI clock cycles of whole access (modulo 8) | r/- | r/- | ✷✿✵ |
+| ✸ | Busy violation during read access | r/- | r/- |  |
+| ✹ | Read termination missing | r/- | r/- |  |
+| ✺ | Access continued after read termination byte | r/- | r/- |  |
+| ✼✿✻ | SPI command CMD[2:1] | r/- | r/- |  |
 
 Error Counter ✵①✵✸✵❉ and Error Code ✵①✵✸✵❊ are cleared if error counter ✵①✵✸✵❉ is written. Write value is ignored (write 0).
 
-| Note   | ✵①✵✸✵❉ ✵①✵✸✵❊ ✵①✵✸✵❉ is written. Write value is ignored (write 0).   |
-|--------|----------------------------------------------------------------------|
+| Note | ✵①✵✸✵❉ ✵①✵✸✵❊ ✵①✵✸✵❉ is written. Write value is ignored (write 0). |
+| - | - |
 
 <!-- image -->
 
@@ -2673,8 +2673,8 @@ Note
 
 Description
 
-| ✼✿✵   | Lost Link counter of Port y (counting is stopped when ✵①❢❢ is reached). Counts only if port loop is Auto.   | r/w(clr)   | r/-   |
-|-------|-------------------------------------------------------------------------------------------------------------|------------|-------|
+| ✼✿✵ | Lost Link counter of Port y (counting is stopped when ✵①❢❢ is reached). Counts only if port loop is Auto. | r/w(clr) | r/- |
+| - | - | - | - |
 
 ECAT
 
@@ -2696,8 +2696,8 @@ Bit
 
 Description
 
-| ✶✺✿✵   | Watchdog Time PDI: number or basic watch- dog increments (Default value with Watchdog divider 100 µ s means 100ms Watchdog)   | r/w   | r/-   |
-|--------|-------------------------------------------------------------------------------------------------------------------------------|-------|-------|
+| ✶✺✿✵ | Watchdog Time PDI: number or basic watch- dog increments (Default value with Watchdog divider 100 µ s means 100ms Watchdog) | r/w | r/- |
+| - | - | - | - |
 
 ECAT
 
@@ -2711,8 +2711,8 @@ Bit
 
 Description
 
-| ✶✺✿✵   | Watchdog Time PDI: number or basic watch- dog increments (Default value with Watchdog divider 100 µ s means 100ms Watchdog)   | r/w   | r/-   |
-|--------|-------------------------------------------------------------------------------------------------------------------------------|-------|-------|
+| ✶✺✿✵ | Watchdog Time PDI: number or basic watch- dog increments (Default value with Watchdog divider 100 µ s means 100ms Watchdog) | r/w | r/- |
+| - | - | - | - |
 
 ECAT
 
@@ -2722,8 +2722,8 @@ Table 45: Register 0x0410:0x0411 (WD Time PDI)
 
 Watchdog is disabled if Watchdog time is set to ✵①✵✵✵✵ . Watchdog is restarted with every PDI access.
 
-| Note   | ✵①✵✵✵✵ with every PDI access.   |
-|--------|---------------------------------|
+| Note | ✵①✵✵✵✵ with every PDI access. |
+| - | - |
 
 ## 7.3.9.3 Watchdog Time Process Data ( ✵①✵✹✷✵✿✵①✵✹✷✶ )
 
@@ -2731,8 +2731,8 @@ Bit
 
 Description
 
-| ✶✺✿✵   | Watchdog Time Process Data: numberofbasic watchdog increments (Default value with Watchdog divider 100 µ s means 100ms Watchdog)   | r/w   | r/-   |
-|--------|------------------------------------------------------------------------------------------------------------------------------------|-------|-------|
+| ✶✺✿✵ | Watchdog Time Process Data: numberofbasic watchdog increments (Default value with Watchdog divider 100 µ s means 100ms Watchdog) | r/w | r/- |
+| - | - | - | - |
 
 ECAT
 
@@ -2740,8 +2740,8 @@ PDI
 
 Table 46: Register 0x0420:0x0421 (WD Time PD)
 
-| Note   | time is set to ✵①✵✵✵✵ . Watchdog is restarted with every write access to SyncMan- agers with Watchdog Trigger Enable Bit set.   |
-|--------|---------------------------------------------------------------------------------------------------------------------------------|
+| Note | time is set to ✵①✵✵✵✵ . Watchdog is restarted with every write access to SyncMan- agers with Watchdog Trigger Enable Bit set. |
+| - | - |
 
 <!-- image -->
 
@@ -2757,9 +2757,9 @@ Bit
 
 Description
 
-| ✶✺✿✵   | Watchdog Status of Process Data (triggered by SyncManagers) 0: Watchdog Process Data expired 1: Watchdog Process Data is active or disabled   | r/-   | r/ (w ack)*   |
-|--------|-----------------------------------------------------------------------------------------------------------------------------------------------|-------|---------------|
-| ✵      | Reserved                                                                                                                                      | r/-   | r/ (w ack)*   |
+| ✶✺✿✵ | Watchdog Status of Process Data (triggered by SyncManagers) 0: Watchdog Process Data expired 1: Watchdog Process Data is active or disabled | r/- | r/ (w ack)* |
+| - | - | - | - |
+| ✵ | Reserved | r/- | r/ (w ack)* |
 
 ECAT
 
@@ -2779,8 +2779,8 @@ Note
 
 Description
 
-| ✼✿✵   | Watchdog Counter Process Data (counting is stopped when ✵①❋❋ is reached). Counts if Pro- cess Data Watchdog expires.   | r/ w(clr)   | r/-   |
-|-------|------------------------------------------------------------------------------------------------------------------------|-------------|-------|
+| ✼✿✵ | Watchdog Counter Process Data (counting is stopped when ✵①❋❋ is reached). Counts if Pro- cess Data Watchdog expires. | r/ w(clr) | r/- |
+| - | - | - | - |
 
 ECAT
 
@@ -2804,8 +2804,8 @@ Note
 
 Description
 
-| ✼✿✵   | Watchdog PDI counter (counting is stopped when ✵①❋❋ is reached). Counts if PDI Watchdog expires.   | r/ w(clr)   | r/-   |
-|-------|----------------------------------------------------------------------------------------------------|-------------|-------|
+| ✼✿✵ | Watchdog PDI counter (counting is stopped when ✵①❋❋ is reached). Counts if PDI Watchdog expires. | r/ w(clr) | r/- |
+| - | - | - | - |
 
 ECAT
 
@@ -2825,14 +2825,14 @@ Address
 
 Length
 
-|               | (Byte)   |                            |
-|---------------|----------|----------------------------|
-|               |          | SII EEPROM Interface       |
-| ✵①✵✺✵✵        | 1        | EEPROM Con/uniFB01guration |
-| ✵①✵✺✵✶        | 1        | EEPROM PDI Access State    |
-| ✵①✵✺✵✷✿✵①✵✺✵✸ | 2        | EEPROM Control/Status      |
-| ✵①✵✺✵✹✿✵①✵✺✵✼ | 4        | EEPROM Address             |
-| ✵①✵✺✵✽✿✵①✵✺✵❋ | 4/8      | EEPROM Data                |
+|  | (Byte) |  |
+| - | - | - |
+|  |  | SII EEPROM Interface |
+| ✵①✵✺✵✵ | 1 | EEPROM Con/uniFB01guration |
+| ✵①✵✺✵✶ | 1 | EEPROM PDI Access State |
+| ✵①✵✺✵✷✿✵①✵✺✵✸ | 2 | EEPROM Control/Status |
+| ✵①✵✺✵✹✿✵①✵✺✵✼ | 4 | EEPROM Address |
+| ✵①✵✺✵✽✿✵①✵✺✵❋ | 4/8 | EEPROM Data |
 
 Description
 
@@ -2844,10 +2844,10 @@ Bit
 
 Description
 
-| ✵   | EEPROM control is offered to PDI: 0: no 1: yes (PDI has EEPROM control)     | r/w   | r/-   |
-|-----|-----------------------------------------------------------------------------|-------|-------|
-| ✶   | Force ECAT access: 0: Do not change Bit ✵①✵✺✵✶✳✵ 1: Reset Bit ✵①✵✺✵✶✳✵ to 0 | r/w   | r/-   |
-| ✼✿✷ | Reserved, write 0                                                           | r/w   | r/-   |
+| ✵ | EEPROM control is offered to PDI: 0: no 1: yes (PDI has EEPROM control) | r/w | r/- |
+| - | - | - | - |
+| ✶ | Force ECAT access: 0: Do not change Bit ✵①✵✺✵✶✳✵ 1: Reset Bit ✵①✵✺✵✶✳✵ to 0 | r/w | r/- |
+| ✼✿✷ | Reserved, write 0 | r/w | r/- |
 
 ECAT
 
@@ -2863,9 +2863,9 @@ Bit
 
 Description
 
-| ✵   | Access to EEPROM: 0: PDI releases EEPROM access 1: PDI takes EEPROM access (PDI has EEPROM control)   | r/-   | r/(w)   |
-|-----|-------------------------------------------------------------------------------------------------------|-------|---------|
-| ✼✿✶ | Reserved, write 0                                                                                     | r/-   | r/-     |
+| ✵ | Access to EEPROM: 0: PDI releases EEPROM access 1: PDI takes EEPROM access (PDI has EEPROM control) | r/- | r/(w) |
+| - | - | - | - |
+| ✼✿✶ | Reserved, write 0 | r/- | r/- |
 
 ECAT
 
@@ -2887,16 +2887,16 @@ Bit
 
 Description
 
-| ✵    | ECAT write enable ∗ 2 : Write requests are disabled Write requests are enabled This bit is always 1 if PDI has EEPROM control.                                                                                                                                                                                             | r/(w)   | r/-         | 0: 1:   |
-|------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|-------------|---------|
-| ✹✿✶  | Reserved, write 0                                                                                                                                                                                                                                                                                                          | r/-     | r/-         |         |
-| ✺    | EEPROM emulation: 0: Normal operation (I2C interface used) 1: PDI emulates EEPROM (I2C not used)                                                                                                                                                                                                                           | r/-     | r/-         |         |
-| ✻    | Supported number of EEPROM read bytes: 0: 4 Bytes 1: 8 Bytes                                                                                                                                                                                                                                                               | r/-     | r/-         |         |
-| ✼    | Selected EEPROM Algorithm: 0: 1 address byte (1KBit ...16KBit EEPROMs) 1: 2 address bytes (32KBit ...4 MBit EEPROMs)                                                                                                                                                                                                       | r/-     | r/- r/[w]   |         |
-| ✶✵✿✽ | Command register ∗ 1 : Write: Initiate command. Read: Currently executed command Commands: 000: No command/EEPROM idle (clear error bits) 001: Read 010: Write 100: Reload Others: Reserved/invalidcommands(donotis- sue) EEPROM emulation only: after execution, PDI writes command value to indicate operation is ready. | r/(w)   | r/(w) r/[w] |         |
-| ✶✶   | Checksum Error at in ESC Con/uniFB01guration Area: 0: Checksum ok 1: Checksum error                                                                                                                                                                                                                                        | r/-     | r/-         |         |
-| ✶✷   | EEPROM loading status: 0: EEPROM loaded, device information ok 1: EEPROM not loaded, device information not available (EEPROM loading in progress or /uniFB01n- ished with a failure)                                                                                                                                      | r/-     | r/-         |         |
-| ✶✸   | Error Acknowledge/Command ∗ 2 : 0: No error 1: Missing EEPROM acknowledge or invalid command EEPROM emulation only: PDI writes 1 if a tem- porary failure has occurred.                                                                                                                                                    | r/-     | r/- r/[w]   |         |
+| ✵ | ECAT write enable ∗ 2 : Write requests are disabled Write requests are enabled This bit is always 1 if PDI has EEPROM control. | r/(w) | r/- | 0: 1: |
+| - | - | - | - | - |
+| ✹✿✶ | Reserved, write 0 | r/- | r/- |  |
+| ✺ | EEPROM emulation: 0: Normal operation (I2C interface used) 1: PDI emulates EEPROM (I2C not used) | r/- | r/- |  |
+| ✻ | Supported number of EEPROM read bytes: 0: 4 Bytes 1: 8 Bytes | r/- | r/- |  |
+| ✼ | Selected EEPROM Algorithm: 0: 1 address byte (1KBit ...16KBit EEPROMs) 1: 2 address bytes (32KBit ...4 MBit EEPROMs) | r/- | r/- r/[w] |  |
+| ✶✵✿✽ | Command register ∗ 1 : Write: Initiate command. Read: Currently executed command Commands: 000: No command/EEPROM idle (clear error bits) 001: Read 010: Write 100: Reload Others: Reserved/invalidcommands(donotis- sue) EEPROM emulation only: after execution, PDI writes command value to indicate operation is ready. | r/(w) | r/(w) r/[w] |  |
+| ✶✶ | Checksum Error at in ESC Con/uniFB01guration Area: 0: Checksum ok 1: Checksum error | r/- | r/- |  |
+| ✶✷ | EEPROM loading status: 0: EEPROM loaded, device information ok 1: EEPROM not loaded, device information not available (EEPROM loading in progress or /uniFB01n- ished with a failure) | r/- | r/- |  |
+| ✶✸ | Error Acknowledge/Command ∗ 2 : 0: No error 1: Missing EEPROM acknowledge or invalid command EEPROM emulation only: PDI writes 1 if a tem- porary failure has occurred. | r/- | r/- r/[w] |  |
 
 <!-- image -->
 
@@ -2914,15 +2914,15 @@ ECAT
 
 PDI
 
-| ✶✹   | Error Write Enable ∗ 2 : 0: No error 1: Write Command without Write enable   | r/-   | r/-   |
-|------|------------------------------------------------------------------------------|-------|-------|
-| ✶✺   | Busy: 0: EEPROM Interface is idle 1: EEPROM Interface is busy                | r/-   | r/-   |
+| ✶✹ | Error Write Enable ∗ 2 : 0: No error 1: Write Command without Write enable | r/- | r/- |
+| - | - | - | - |
+| ✶✺ | Busy: 0: EEPROM Interface is idle 1: EEPROM Interface is busy | r/- | r/- |
 
 Table 53: Register 0x0502:0x0503 (PROM Cntrl)
 
-| Note   | (ECAT/PDI). Write access is generally blocked if EEPROM interface is busy ( ✵①✵✺✵✷✳✶✺ =1).                                                                                                                                                                                                                                               |
-|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Note   | r/[w]: EEPROM emulation only: write access is possible if EEPROM interface is busy ( ✵①✵✺✵✷✳✶✺ =1). PDI acknowledges pending commands by writing a 1 into the corresponding command register bits ( ✵①✵✺✵✷✳✶✵✿✽ ). Errors can beindicated by writing a 1 into the error bit ✵①✵✺✵✷✳✶✸ . Acknowledging clears AL Event Request ✵①✵✷✷✵✳✺ . |
+| Note | (ECAT/PDI). Write access is generally blocked if EEPROM interface is busy ( ✵①✵✺✵✷✳✶✺ =1). |
+| - | - |
+| Note | r/[w]: EEPROM emulation only: write access is possible if EEPROM interface is busy ( ✵①✵✺✵✷✳✶✺ =1). PDI acknowledges pending commands by writing a 1 into the corresponding command register bits ( ✵①✵✺✵✷✳✶✵✿✽ ). Errors can beindicated by writing a 1 into the error bit ✵①✵✺✵✷✳✶✸ . Acknowledging clears AL Event Request ✵①✵✷✷✵✳✺ . |
 
 ## 7.3.10.4 EEPROM Address ( ✵①✵✺✵✹✿✵①✵✺✵✼ )
 
@@ -2930,8 +2930,8 @@ Bit
 
 Description
 
-| ✸✶✿✵   | EEPROM Address 0: First word (= 16 bit) 1: Second word . . . Actually used EEPROM Address bits: [9:0]: EEPROM size up to 16 kBit [17:0]: EEPROM size 32 kBit ...4 Mbit [32:0]: EEPROM Emulation   | r/(w)   | r/(w)   |
-|--------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|---------|
+| ✸✶✿✵ | EEPROM Address 0: First word (= 16 bit) 1: Second word . . . Actually used EEPROM Address bits: [9:0]: EEPROM size up to 16 kBit [17:0]: EEPROM size 32 kBit ...4 Mbit [32:0]: EEPROM Emulation | r/(w) | r/(w) |
+| - | - | - | - |
 
 ECAT
 
@@ -2939,8 +2939,8 @@ PDI
 
 Table 54: Register 0x0504:0x0507 (PROM Address)
 
-| Note   | (ECAT/PDI). Write access is generally blocked if EEPROM interface is busy ( ✵①✵✺✵✷✳✶✺ =1).   |
-|--------|----------------------------------------------------------------------------------------------|
+| Note | (ECAT/PDI). Write access is generally blocked if EEPROM interface is busy ( ✵①✵✺✵✷✳✶✺ =1). |
+| - | - |
 
 <!-- image -->
 
@@ -2958,15 +2958,15 @@ ECAT
 
 PDI
 
-| ✶✺✿✵   | EEPROM Write data (data to be written to EEP- ROM) or EEPROM Read data (data read from EEPROM,. lower bytes)   | r/(w)   | r/[w]    |
-|--------|----------------------------------------------------------------------------------------------------------------|---------|----------|
-| ✻✸✿✶✻  | EEPROM Read data (data read from EEPROM, higher bytes)                                                         | r/-     | r/- r[w] |
+| ✶✺✿✵ | EEPROM Write data (data to be written to EEP- ROM) or EEPROM Read data (data read from EEPROM,. lower bytes) | r/(w) | r/[w] |
+| - | - | - | - |
+| ✻✸✿✶✻ | EEPROM Read data (data read from EEPROM, higher bytes) | r/- | r/- r[w] |
 
 Table 55: Register 0x0508:0x050F (PROM Data)
 
-| Note   | (ECAT/PDI). Write access is generally blocked if EEPROM interface is busy ( ✵①✵✺✵✷✳✶✺ =1).   |
-|--------|----------------------------------------------------------------------------------------------|
-| Note   | r/[w]: write access for EEPROM emulation if read or reload command is pending.               |
+| Note | (ECAT/PDI). Write access is generally blocked if EEPROM interface is busy ( ✵①✵✺✵✷✳✶✺ =1). |
+| - | - |
+| Note | r/[w]: write access for EEPROM emulation if read or reload command is pending. |
 
 <!-- image -->
 
@@ -2978,16 +2978,16 @@ Address
 
 Length
 
-|               | (Byte)   |                                  |
-|---------------|----------|----------------------------------|
-|               |          | MII Management Interface         |
-| ✵①✵✺✶✵✿✵①✵✺✶✶ | 2        | MII Management Control/Status    |
-| ✵①✵✺✶✷        | 1        | PHY Address                      |
-| ✵①✵✺✶✸        | 1        | PHY Register Address             |
-| ✵①✵✺✶✹✿✵①✵✺✶✺ | 2        | PHY Data                         |
-| ✵①✵✺✶✻        | 1        | MII Management ECAT Access State |
-| ✵①✵✺✶✼        | 1        | MII Management PDI Access State  |
-| ✵①✵✺✶✽✿✵①✵✺✶❇ | 4        | PHY Port Status                  |
+|  | (Byte) |  |
+| - | - | - |
+|  |  | MII Management Interface |
+| ✵①✵✺✶✵✿✵①✵✺✶✶ | 2 | MII Management Control/Status |
+| ✵①✵✺✶✷ | 1 | PHY Address |
+| ✵①✵✺✶✸ | 1 | PHY Register Address |
+| ✵①✵✺✶✹✿✵①✵✺✶✺ | 2 | PHY Data |
+| ✵①✵✺✶✻ | 1 | MII Management ECAT Access State |
+| ✵①✵✺✶✼ | 1 | MII Management PDI Access State |
+| ✵①✵✺✶✽✿✵①✵✺✶❇ | 4 | PHY Port Status |
 
 Description
 
@@ -3005,13 +3005,13 @@ PDI
 
 Reset Value
 
-| ✵     | Write enable*: 0: Write disabled 1: Write enabled This bit is always 1 if PDI has MI control.                                                                                                      | r/(w)   | r/-   |
-|-------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|-------|
-| ✶     | Management Interface can be controlled by PDI (registers ✵①✵✺✶✻✿✵①✵✺✶✼ ): 0: Only ECAT control 1: PDI control possible                                                                             | r/-     | r/-   |
-| ✷     | MI link detection (link con/uniFB01guration, link detec- tion, registers ✵①✵✺✶✽✿✵①✵✺✶❇ ): 0: Not available 1: MI link detection active                                                             | r/-     | r/-   |
-| ✼✿✸   | PHY address of port 0                                                                                                                                                                              | r/-     | r/-   |
-| ✾✿✽   | Command register*: Write: Initiate command. Read: Currently executed command Commands: 00: No command/MI idle (clear error bits) 01: Read 10: Write Others: Reserved/invalidcommands(donotis- sue) | r/(w)   | r/(w) |
-| ✶✷✿✶✵ | Reserved, write 0                                                                                                                                                                                  | r/-     | r/-   |
+| ✵ | Write enable*: 0: Write disabled 1: Write enabled This bit is always 1 if PDI has MI control. | r/(w) | r/- |
+| - | - | - | - |
+| ✶ | Management Interface can be controlled by PDI (registers ✵①✵✺✶✻✿✵①✵✺✶✼ ): 0: Only ECAT control 1: PDI control possible | r/- | r/- |
+| ✷ | MI link detection (link con/uniFB01guration, link detec- tion, registers ✵①✵✺✶✽✿✵①✵✺✶❇ ): 0: Not available 1: MI link detection active | r/- | r/- |
+| ✼✿✸ | PHY address of port 0 | r/- | r/- |
+| ✾✿✽ | Command register*: Write: Initiate command. Read: Currently executed command Commands: 00: No command/MI idle (clear error bits) 01: Read 10: Write Others: Reserved/invalidcommands(donotis- sue) | r/(w) | r/(w) |
+| ✶✷✿✶✵ | Reserved, write 0 | r/- | r/- |
 
 <!-- image -->
 
@@ -3027,10 +3027,10 @@ PDI
 
 Table 57: Register 0x0510:0x0511 (MI Cntrl/State)
 
-| ✶✸   | Read error: 0: No read error 1: Read error occurred (PHY or register not available) Cleared by writing to this register.                                                                   | r/(w)   | r/(w)   |
-|------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|---------|
-| ✶✹   | Command error: 0: Last Command was successful 1: Invalid command or write command with- out Write Enable Cleared with a valid command or by writing "'00"' to Command register bits [9:8]. | r/-     | r/-     |
-| ✶✺   | Busy: 0: MI control state machine is idle 1: MI control state machine is active                                                                                                            | r/-     | r/-     |
+| ✶✸ | Read error: 0: No read error 1: Read error occurred (PHY or register not available) Cleared by writing to this register. | r/(w) | r/(w) |
+| - | - | - | - |
+| ✶✹ | Command error: 0: Last Command was successful 1: Invalid command or write command with- out Write Enable Cleared with a valid command or by writing "'00"' to Command register bits [9:8]. | r/- | r/- |
+| ✶✺ | Busy: 0: MI control state machine is idle 1: MI control state machine is active | r/- | r/- |
 
 r/ (w): write access depends on assignment of MI (ECAT/PDI). Write access is generally blocked if Management interface is busy ( ✵①✵✺✶✵✳✶✺ =1).
 
@@ -3042,10 +3042,10 @@ Description
 
 Note
 
-| ✵✿✹   | PHY Address                                                                                                                                                                                                           | r/(w)   | r/(w)   |     |
-|-------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|---------|-----|
-|       | Reserved, write 0                                                                                                                                                                                                     | r/-     | r/-     | ✻✿✺ |
-| ✼     | Show con/uniFB01gured PHY address of port 0-3 in register ✵①✵✺✶✵✳✼✿✸ . Select port x with bits [4:0] of this register (valid values are 0-3): 0: Show address of port 0 (offset) 1: Show individual address of port x | r/(w)   | r/(w)   |     |
+| ✵✿✹ | PHY Address | r/(w) | r/(w) |  |
+| - | - | - | - | - |
+|  | Reserved, write 0 | r/- | r/- | ✻✿✺ |
+| ✼ | Show con/uniFB01gured PHY address of port 0-3 in register ✵①✵✺✶✵✳✼✿✸ . Select port x with bits [4:0] of this register (valid values are 0-3): 0: Show address of port 0 (offset) 1: Show individual address of port x | r/(w) | r/(w) |  |
 
 ECAT
 
@@ -3077,9 +3077,9 @@ PDI
 
 Table 59: Register 0x0513 (PHY Register Address)
 
-| ✹✿✵   | Address of PHYRegister that shall beread/writ- ten   | r/(w)   | r/(w)   |
-|-------|------------------------------------------------------|---------|---------|
-| ✼✿✺   | Reserved, write 0                                    | r/(w)   | r/(w)   |
+| ✹✿✵ | Address of PHYRegister that shall beread/writ- ten | r/(w) | r/(w) |
+| - | - | - | - |
+| ✼✿✺ | Reserved, write 0 | r/(w) | r/(w) |
 
 r/ (w): write access depends on assignment of MI (ECAT/PDI). Write access is generally blocked if Management interface is busy ( ✵①✵✺✶✵✳✶✺ =1).
 
@@ -3097,8 +3097,8 @@ PDI
 
 Table 60: Register 0x0514:0x0515 (PHY Data)
 
-| ✶✺✿✵   | PHY Read/Write Data   | r/(w)   | r/(w)   |
-|--------|-----------------------|---------|---------|
+| ✶✺✿✵ | PHY Read/Write Data | r/(w) | r/(w) |
+| - | - | - | - |
 
 r/ (w): write access depends on assignment of MI (ECAT/PDI). Access is generally blocked if Management interface is busy ( ✵①✵✺✶✵✳✶✺ =1).
 
@@ -3110,9 +3110,9 @@ Note
 
 Description
 
-| ✸✶✿✵   | Access to MII management: 0: ECAT enables PDI takeover of MII manage- ment control 1: ECAT claims exclusive access to MII manage- ment   | r/(w)   | r/-   |
-|--------|------------------------------------------------------------------------------------------------------------------------------------------|---------|-------|
-| ✸✶✿✵   | Reserved, write 0                                                                                                                        | r/-     | r/-   |
+| ✸✶✿✵ | Access to MII management: 0: ECAT enables PDI takeover of MII manage- ment control 1: ECAT claims exclusive access to MII manage- ment | r/(w) | r/- |
+| - | - | - | - |
+| ✸✶✿✵ | Reserved, write 0 | r/- | r/- |
 
 ECAT
 
@@ -3136,10 +3136,10 @@ Bit
 
 Description
 
-| ✵   | Access to MII management: 0: ECAT has access to MII management 1: PDI has access to MII management   | r/-   | r/(w)   |
-|-----|------------------------------------------------------------------------------------------------------|-------|---------|
-| ✶   | Force PDI Access State: 0: Do not change Bit ✵①✵✺✶✼✳✵ 1: Reset Bit ✵①✵✺✶✼✳✵ to 0                     | r/w   | r/-     |
-| ✼✿✷ | Reserved, write 0                                                                                    | r/-   | r/-     |
+| ✵ | Access to MII management: 0: ECAT has access to MII management 1: PDI has access to MII management | r/- | r/(w) |
+| - | - | - | - |
+| ✶ | Force PDI Access State: 0: Do not change Bit ✵①✵✺✶✼✳✵ 1: Reset Bit ✵①✵✺✶✼✳✵ to 0 | r/w | r/- |
+| ✼✿✷ | Reserved, write 0 | r/- | r/- |
 
 ECAT
 
@@ -3155,14 +3155,14 @@ Bit
 
 Description
 
-| ✵    | Physical link status (PHY status register 1.2): 0: No physical link / 1: Physical link detected                                                                     | r/-        | r/-        |
-|------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|------------|
-| ✶    | Link status (100 Mbit/s, Full Duplex, Autonego- tiation): 0: No link / 1: Link detected                                                                             | r/-        | r/-        |
-| ✷    | Link status error: 0: No error 1: Link error, link inhibited                                                                                                        | r/-        | r/-        |
-| ✸    | Read error: 0: No read error occurred 1: A read error has occurred Cleared by writing any value to at least one of the PHY Status Port registers.                   | r/ (w/clr) | r/ (w/clr) |
-| ✹    | Link partner error: 0: No error detected / 1: Link partner error                                                                                                    | r/-        | r/-        |
-| ✺    | PHY con/uniFB01guration updated: 0: No update 1: PHY con/uniFB01guration was updated Cleared by writing any value to at least one of the PHY Status Port registers. | r/ (w/clr) | r/ (w/clr) |
-| ✸✶✿✵ | Reserved                                                                                                                                                            | r/-        | r/-        |
+| ✵ | Physical link status (PHY status register 1.2): 0: No physical link / 1: Physical link detected | r/- | r/- |
+| - | - | - | - |
+| ✶ | Link status (100 Mbit/s, Full Duplex, Autonego- tiation): 0: No link / 1: Link detected | r/- | r/- |
+| ✷ | Link status error: 0: No error 1: Link error, link inhibited | r/- | r/- |
+| ✸ | Read error: 0: No read error occurred 1: A read error has occurred Cleared by writing any value to at least one of the PHY Status Port registers. | r/ (w/clr) | r/ (w/clr) |
+| ✹ | Link partner error: 0: No error detected / 1: Link partner error | r/- | r/- |
+| ✺ | PHY con/uniFB01guration updated: 0: No update 1: PHY con/uniFB01guration was updated Cleared by writing any value to at least one of the PHY Status Port registers. | r/ (w/clr) | r/ (w/clr) |
+| ✸✶✿✵ | Reserved | r/- | r/- |
 
 ECAT
 
@@ -3182,18 +3182,18 @@ r/(w): write access depends on assignment of MI (ECAT/PDI).
 
 Address
 
-|               | (Byte)   |                        |
-|---------------|----------|------------------------|
-| 0x0600:0x06FF | 16x16    | FMMU[15:0]             |
-| ✰✵①✵✿✵①✸      | 4        | Logical Start Address  |
-| ✰✵①✹✿✵①✺      | 2        | Length                 |
-| ✰✵①✻          | 1        | Logical Start bit      |
-| ✰✵①✼          | 1        | Logical Stop bit       |
-| ✰✵①✽✿✵①✾      | 2        | Physical Start Address |
-| ✰✵①❆          | 1        | Physical Start bit     |
-| ✰✵①❇          | 1        | Type                   |
-| ✰✵①❈          | 1        | Activate               |
-| ✰✵①❉✿✵①❋      | 3        | Reserved               |
+|  | (Byte) |  |
+| - | - | - |
+| 0x0600:0x06FF | 16x16 | FMMU[15:0] |
+| ✰✵①✵✿✵①✸ | 4 | Logical Start Address |
+| ✰✵①✹✿✵①✺ | 2 | Length |
+| ✰✵①✻ | 1 | Logical Start bit |
+| ✰✵①✼ | 1 | Logical Stop bit |
+| ✰✵①✽✿✵①✾ | 2 | Physical Start Address |
+| ✰✵①❆ | 1 | Physical Start bit |
+| ✰✵①❇ | 1 | Type |
+| ✰✵①❈ | 1 | Activate |
+| ✰✵①❉✿✵①❋ | 3 | Reserved |
 
 Length
 
@@ -3211,8 +3211,8 @@ Bit
 
 Description
 
-| ✸✶✿✵   | Logical start address within the EtherCAT Ad- dress Space.   | r/w   | r/-   |
-|--------|--------------------------------------------------------------|-------|-------|
+| ✸✶✿✵ | Logical start address within the EtherCAT Ad- dress Space. | r/w | r/- |
+| - | - | - | - |
 
 ECAT
 
@@ -3226,8 +3226,8 @@ Bit
 
 Description
 
-| ✶✺✿✵   | Offset from the /uniFB01rst logical FMMU Byte to the last FMMU Byte + 1 (e.g., if two bytes are used then this parameter shall contain 2)   | r/w   | r/-   |
-|--------|---------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|
+| ✶✺✿✵ | Offset from the /uniFB01rst logical FMMU Byte to the last FMMU Byte + 1 (e.g., if two bytes are used then this parameter shall contain 2) | r/w | r/- |
+| - | - | - | - |
 
 ECAT
 
@@ -3253,9 +3253,9 @@ PDI
 
 Table 67: Register 0x06y6 (Log. Start Bit)
 
-| ✷✿✵   | Logical starting bit that shall be mapped (bits are counted from least signi/uniFB01cant bit (=0) to most signi/uniFB01cant bit(=7)   | r/w   | r/-   |
-|-------|---------------------------------------------------------------------------------------------------------------------------------------|-------|-------|
-| ✼✿✸   | Reserved, write 0                                                                                                                     | r/-   | r/-   |
+| ✷✿✵ | Logical starting bit that shall be mapped (bits are counted from least signi/uniFB01cant bit (=0) to most signi/uniFB01cant bit(=7) | r/w | r/- |
+| - | - | - | - |
+| ✼✿✸ | Reserved, write 0 | r/- | r/- |
 
 ## 7.3.12.4 Logical Stop bit ( ✰✵①✼ )
 
@@ -3269,9 +3269,9 @@ PDI
 
 Table 68: Register 0x06y7 (Log. Stop Bit))
 
-| ✷✿✵   | Last logical bit that shall be mapped (bits are counted from least signi/uniFB01cant bit (=0) to most signi/uniFB01cant bit(=7)   | r/w   | r/-   |
-|-------|-----------------------------------------------------------------------------------------------------------------------------------|-------|-------|
-| ✼✿✸   | Reserved, write 0                                                                                                                 | r/-   | r/-   |
+| ✷✿✵ | Last logical bit that shall be mapped (bits are counted from least signi/uniFB01cant bit (=0) to most signi/uniFB01cant bit(=7) | r/w | r/- |
+| - | - | - | - |
+| ✼✿✸ | Reserved, write 0 | r/- | r/- |
 
 ## 7.3.12.5 Physical Start Address ( ✰✵①✽✿✵①✾ )
 
@@ -3279,8 +3279,8 @@ Bit
 
 Description
 
-| Physical Start Address (mapped to logical Start address)   | r/w   | r/-   |
-|------------------------------------------------------------|-------|-------|
+| Physical Start Address (mapped to logical Start address) | r/w | r/- |
+| - | - | - |
 
 ECAT
 
@@ -3300,9 +3300,9 @@ PDI
 
 Table 70: Register 0x06yA (Phy. Start Bit)
 
-| ✷✿✵   | Physical starting bit as target of logical start bit mapping (bits are counted from least signi/uniFB01- cant bit (=0) to most signi/uniFB01cant bit(=7)   | r/w   | r/-   |
-|-------|------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|
-| ✼✿✸   | Reserved, write 0                                                                                                                                          | r/-   | r/-   |
+| ✷✿✵ | Physical starting bit as target of logical start bit mapping (bits are counted from least signi/uniFB01- cant bit (=0) to most signi/uniFB01cant bit(=7) | r/w | r/- |
+| - | - | - | - |
+| ✼✿✸ | Reserved, write 0 | r/- | r/- |
 
 Reset Value
 
@@ -3338,10 +3338,10 @@ PDI
 
 Table 71: Register 0x06yB (FMMU Type)
 
-| ✵   | 0: Ignore mapping for read accesses 1: Use mapping for read accesses   | r/w   | r/-   |
-|-----|------------------------------------------------------------------------|-------|-------|
-| ✶   | 0: Ignore mapping for write accesses 1: Use mapping for write accesses | r/w   | r/-   |
-| ✼✿✷ | Reserved, write 0                                                      | r/-   | r/-   |
+| ✵ | 0: Ignore mapping for read accesses 1: Use mapping for read accesses | r/w | r/- |
+| - | - | - | - |
+| ✶ | 0: Ignore mapping for write accesses 1: Use mapping for write accesses | r/w | r/- |
+| ✼✿✷ | Reserved, write 0 | r/- | r/- |
 
 ECAT
 
@@ -3349,9 +3349,9 @@ PDI
 
 Table 72: Register 0x06yC (FMMU Activate)
 
-| ✵   | 0: FMMU deactivated 1: FMMU activated. FMMU checks logical ad- dressed blocks to be mapped according to mapping con/uniFB01gured   | r/w   | r/-   |
-|-----|------------------------------------------------------------------------------------------------------------------------------------|-------|-------|
-| ✼✿✶ | Reserved, write 0                                                                                                                  | r/-   | r/-   |
+| ✵ | 0: FMMU deactivated 1: FMMU activated. FMMU checks logical ad- dressed blocks to be mapped according to mapping con/uniFB01gured | r/w | r/- |
+| - | - | - | - |
+| ✼✿✶ | Reserved, write 0 | r/- | r/- |
 
 ECAT
 
@@ -3359,8 +3359,8 @@ PDI
 
 Table 73: Register 0x06yD:0x06yF (Reserved)
 
-| ✷✸✿✵   | Reserved, write 0   | r/-   | r/-   |
-|--------|---------------------|-------|-------|
+| ✷✸✿✵ | Reserved, write 0 | r/- | r/- |
+| - | - | - | - |
 
 Reset Value
 
@@ -3374,15 +3374,15 @@ Reset Value
 
 Address
 
-|               | (Byte)   |                        |
-|---------------|----------|------------------------|
-| 0x0800:0x087F | 16x8     | SyncManager[15:0]      |
-| ✰✵①✵✿✵①✶      | 2        | Physical Start Address |
-| ✰✵①✷✿✵①✸      | 2        | Length                 |
-| ✰✵①✹          | 1        | Control Register       |
-| ✰✵①✺          | 1        | Status Register        |
-| ✰✵①✻          | 1        | Activate               |
-| ✰✵①✼          | 1        | PDI Control            |
+|  | (Byte) |  |
+| - | - | - |
+| 0x0800:0x087F | 16x8 | SyncManager[15:0] |
+| ✰✵①✵✿✵①✶ | 2 | Physical Start Address |
+| ✰✵①✷✿✵①✸ | 2 | Length |
+| ✰✵①✹ | 1 | Control Register |
+| ✰✵①✺ | 1 | Status Register |
+| ✰✵①✻ | 1 | Activate |
+| ✰✵①✼ | 1 | PDI Control |
 
 Length
 
@@ -3408,8 +3408,8 @@ Reset Value
 
 Table 75: Register 0x0800+y*8:0x0801+y*8 (Phy. Start Addr)
 
-| ✶✺✿✵   | Speci/uniFB01es /uniFB01rst byte that will be handled by Sync- Manager   | r/(w)   | r/-   |
-|--------|--------------------------------------------------------------------------|---------|-------|
+| ✶✺✿✵ | Speci/uniFB01es /uniFB01rst byte that will be handled by Sync- Manager | r/(w) | r/- |
+| - | - | - | - |
 
 r/(w): Register can only be written if SyncManager is disabled (+ ✵①✻✳✵ = 0).
 
@@ -3429,8 +3429,8 @@ Reset Value
 
 Table 76: Register 0x0802+y*8:0x0803+y*8 (SM Length)
 
-| ✶✺✿✵   | Number of bytes assigned to SyncManager (shall be greater 1, otherwise SyncManager is not activated. If set to 1, only WatchdogTrigger is generated if con/uniFB01gured)   | r/(w)   | r/-   |
-|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|-------|
+| ✶✺✿✵ | Number of bytes assigned to SyncManager (shall be greater 1, otherwise SyncManager is not activated. If set to 1, only WatchdogTrigger is generated if con/uniFB01gured) | r/(w) | r/- |
+| - | - | - | - |
 
 r/(w): Register can only be written if SyncManager is disabled ( ✰✵①✻✳✵ = 0).
 
@@ -3452,13 +3452,13 @@ PDI
 
 Table 77: Register 0x0804+y*8 (SM Control)
 
-| ✶✿✵   | Operation Mode: 00: Buffered (3 buffer mode) 01: Reserved 10: Mailbox (Single buffer mode) 11: Reserved                           | r/(w)   | r/-   |
-|-------|-----------------------------------------------------------------------------------------------------------------------------------|---------|-------|
-| ✸✿✷   | Direction: 00: Read: ECAT read access, PDI write access. 01: Write: ECAT write access, PDI read access. 10: Reserved 11: Reserved | r/(w)   | r/-   |
-| ✹     | Interrupt in ECAT Event Request Register: 0: Disabled 1: Enabled                                                                  | r/(w)   | r/-   |
-| ✺     | Interrupt in PDI Event Request Register: 0: Disabled 1: Enabled                                                                   | r/(w)   | r/-   |
-| ✻     | Watchdog Trigger Enable: 0: Disabled 1: Enabled                                                                                   | r/w     | r/-   |
-| ✼     | Reserved, write 0                                                                                                                 | r/-     | r/-   |
+| ✶✿✵ | Operation Mode: 00: Buffered (3 buffer mode) 01: Reserved 10: Mailbox (Single buffer mode) 11: Reserved | r/(w) | r/- |
+| - | - | - | - |
+| ✸✿✷ | Direction: 00: Read: ECAT read access, PDI write access. 01: Write: ECAT write access, PDI read access. 10: Reserved 11: Reserved | r/(w) | r/- |
+| ✹ | Interrupt in ECAT Event Request Register: 0: Disabled 1: Enabled | r/(w) | r/- |
+| ✺ | Interrupt in PDI Event Request Register: 0: Disabled 1: Enabled | r/(w) | r/- |
+| ✻ | Watchdog Trigger Enable: 0: Disabled 1: Enabled | r/w | r/- |
+| ✼ | Reserved, write 0 | r/- | r/- |
 
 r/(w): Register can only be written if SyncManager is disabled ( ✰✵①✻✳✵ = 0).
 
@@ -3468,9 +3468,9 @@ Bit
 
 Description
 
-| ✵   | Interrupt Write: 1: Interrupt after buffer was completely and successfully written 0: Interrupt cleared after /uniFB01rst byte of buffer was read NOTE: This interrupt is signaled to the reading side if enabled in the SM Control register.   | r/-   | r/-   |
-|-----|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|
-| ✶   | Interrupt Read: 1: Interrupt after buffer was completely and successful read 0: Interrupt cleared after /uniFB01rst byte of buffer was written NOTE: This interrupt is signaled to the writing side if enabled in the SM Control register.      | r/-   | r/-   |
+| ✵ | Interrupt Write: 1: Interrupt after buffer was completely and successfully written 0: Interrupt cleared after /uniFB01rst byte of buffer was read NOTE: This interrupt is signaled to the reading side if enabled in the SM Control register. | r/- | r/- |
+| - | - | - | - |
+| ✶ | Interrupt Read: 1: Interrupt after buffer was completely and successful read 0: Interrupt cleared after /uniFB01rst byte of buffer was written NOTE: This interrupt is signaled to the writing side if enabled in the SM Control register. | r/- | r/- |
 
 <!-- image -->
 
@@ -3492,12 +3492,12 @@ Bit
 
 Description
 
-| ✵   | SyncManager Enable/Disable: 0: Disable: Access to Memory without Sync- Manager control 1: Enable: SyncManager is active and controls Memory area set in con/uniFB01guration   | r/w   | r/ (w ack)*   |
-|-----|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|---------------|
-| ✶   | Repeat Request: A toggle of Repeat Request means that a mail- box retry is needed (primarily used in conjunc- tion with ECAT Read Mailbox)                                    | r/w   | r/-           |
-| ✺✿✷ | Reserved, write 0                                                                                                                                                             | r/-   | r/ (w ack)*   |
-| ✻   | Latch Event ECAT: 0: No 1: Generate Latch event if EtherCAT master is- sues a buffer exchange                                                                                 | r/w   | r/ (w ack)*   |
-| ✼   | Latch Event PDI: 0: No 1: Generate Latch events if PDI issues a buffer exchange or if PDI accesses buffer start address                                                       | r/w   | r/ (w ack)*   |
+| ✵ | SyncManager Enable/Disable: 0: Disable: Access to Memory without Sync- Manager control 1: Enable: SyncManager is active and controls Memory area set in con/uniFB01guration | r/w | r/ (w ack)* |
+| - | - | - | - |
+| ✶ | Repeat Request: A toggle of Repeat Request means that a mail- box retry is needed (primarily used in conjunc- tion with ECAT Read Mailbox) | r/w | r/- |
+| ✺✿✷ | Reserved, write 0 | r/- | r/ (w ack)* |
+| ✻ | Latch Event ECAT: 0: No 1: Generate Latch event if EtherCAT master is- sues a buffer exchange | r/w | r/ (w ack)* |
+| ✼ | Latch Event PDI: 0: No 1: Generate Latch events if PDI issues a buffer exchange or if PDI accesses buffer start address | r/w | r/ (w ack)* |
 
 ECAT
 
@@ -3505,12 +3505,12 @@ PDI
 
 Table 78: Register 0x0805+y*8 (SM Status)
 
-| ✷   | Reserved                                                                                                                                     | r/-   | r/-   |
-|-----|----------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|
-| ✸   | Mailbox mode: mailbox status: 0: Mailbox empty 1: Mailbox full Buffered mode: reserved                                                       | r/-   | r/-   |
-| ✺✿✹ | Buffered mode: buffer status (last written buffer): 00: 1. buffer 01: 2. buffer 10: 3. buffer 11: (no buffer written) Mailbox mode: reserved | r/-   | r/-   |
-| ✻   | Read buffer in use (opened)                                                                                                                  | r/-   | r/-   |
-| ✼   | Write buffer in use (opened)                                                                                                                 | r/-   | r/-   |
+| ✷ | Reserved | r/- | r/- |
+| - | - | - | - |
+| ✸ | Mailbox mode: mailbox status: 0: Mailbox empty 1: Mailbox full Buffered mode: reserved | r/- | r/- |
+| ✺✿✹ | Buffered mode: buffer status (last written buffer): 00: 1. buffer 01: 2. buffer 10: 3. buffer 11: (no buffer written) Mailbox mode: reserved | r/- | r/- |
+| ✻ | Read buffer in use (opened) | r/- | r/- |
+| ✼ | Write buffer in use (opened) | r/- | r/- |
 
 ECAT
 
@@ -3536,10 +3536,10 @@ Bit
 
 Description
 
-| ✵   | Deactivate SyncManager: Read: 0: Normal operation, SyncManager activated. 1: SyncManager deactivated and reset Sync- Manager locks access to Memory area. Write: 0: Activate SyncManager 1: Request SyncManager deactivation NOTE: Writing 1 is delayed until the end of a frame which is currently processed.   | r/-   | r/w   |
-|-----|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|
-| ✶   | Repeat Ack: If this is set to the same value as set by Repeat Request, the PDI acknowledges the execution of a previous set Repeat request.                                                                                                                                                                      | r/-   | r/w   |
-| ✼✿✷ | Reserved, write 0                                                                                                                                                                                                                                                                                                | r/-   | r/-   |
+| ✵ | Deactivate SyncManager: Read: 0: Normal operation, SyncManager activated. 1: SyncManager deactivated and reset Sync- Manager locks access to Memory area. Write: 0: Activate SyncManager 1: Request SyncManager deactivation NOTE: Writing 1 is delayed until the end of a frame which is currently processed. | r/- | r/w |
+| - | - | - | - |
+| ✶ | Repeat Ack: If this is set to the same value as set by Repeat Request, the PDI acknowledges the execution of a previous set Repeat request. | r/- | r/w |
+| ✼✿✷ | Reserved, write 0 | r/- | r/- |
 
 ECAT
 
@@ -3567,8 +3567,8 @@ PDI
 
 Table 81: Register 0x0900:0x0903 (Rcv Time P0)
 
-| ✸✶✿✵   | Write: A write access to register ✵①✵✾✵✵ with BWR or FPWRlatches the local time of the beginning of the receive frame (start /uniFB01rst bit of preamble) at each port. Read: Local time of the beginning of the last receive framecontaining awrite access to this register.   | r/w (special func- tion)   | r/-   |
-|--------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------|-------|
+| ✸✶✿✵ | Write: A write access to register ✵①✵✾✵✵ with BWR or FPWRlatches the local time of the beginning of the receive frame (start /uniFB01rst bit of preamble) at each port. Read: Local time of the beginning of the last receive framecontaining awrite access to this register. | r/w (special func- tion) | r/- |
+| - | - | - | - |
 
 The time stamps cannot be read in the same frame in which this register was written.
 
@@ -3578,8 +3578,8 @@ Bit
 
 Description
 
-| ✸✶✿✵   | Local time of the beginning of a frame (start /uniFB01rst bit of preamble) received at port 1 contain- ing a BWR or FPWR to Register ✵①✵✾✵✵ .   | r/-   | r/-   |
-|--------|-------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|
+| ✸✶✿✵ | Local time of the beginning of a frame (start /uniFB01rst bit of preamble) received at port 1 contain- ing a BWR or FPWR to Register ✵①✵✾✵✵ . | r/- | r/- |
+| - | - | - | - |
 
 ECAT
 
@@ -3611,16 +3611,16 @@ PDI
 
 Table 83: Register 0x0910:0x0917 (System Time)
 
-| ✵✿✻✸   | ECAT read access: Local copy of System Time whenframe passed the reference clock (i.e., in- cluding System Time Delay). Time latched at beginning of the frame (Ethernet SOF delim- iter)                                                                                                                          | r                          | -                          |
-|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------|----------------------------|
-| ✻✸✿✵   | PDIreadaccess: LocalcopyoftheSystemTime. Time latched when reading /uniFB01rst byte ( ✵①✵✾✶✵ )                                                                                                                                                                                                                     | -                          | r                          |
-| ✸✶✿✵   | Write access: Written value will be compared with the local copy of the System time. The re- sult is an input to the time control loop. NOTE: written value will be compared at the end of the frame with the latched (SOF) local copy of the System time if at least the /uniFB01rst byte ( ✵①✵✾✶✵ ) was written. | (w) (spe- cial func- tion) | r/-                        |
-| ✸✶✿✵   | Write access: Written value will be compared with Latch0 Time Positive Edge time. The re- sult is an input to the time control loop. NOTE: written value will be compared at the end of the access with Latch0 Time Positive Edge ( ✵①✵✾❇✵✿✵①✵✾❇✸ ) if at least the last byte ( ✵①✵✾✶✸ ) was written.              | -                          | (w) (spe- cial func- tion) |
+| ✵✿✻✸ | ECAT read access: Local copy of System Time whenframe passed the reference clock (i.e., in- cluding System Time Delay). Time latched at beginning of the frame (Ethernet SOF delim- iter) | r | - |
+| - | - | - | - |
+| ✻✸✿✵ | PDIreadaccess: LocalcopyoftheSystemTime. Time latched when reading /uniFB01rst byte ( ✵①✵✾✶✵ ) | - | r |
+| ✸✶✿✵ | Write access: Written value will be compared with the local copy of the System time. The re- sult is an input to the time control loop. NOTE: written value will be compared at the end of the frame with the latched (SOF) local copy of the System time if at least the /uniFB01rst byte ( ✵①✵✾✶✵ ) was written. | (w) (spe- cial func- tion) | r/- |
+| ✸✶✿✵ | Write access: Written value will be compared with Latch0 Time Positive Edge time. The re- sult is an input to the time control loop. NOTE: written value will be compared at the end of the access with Latch0 Time Positive Edge ( ✵①✵✾❇✵✿✵①✵✾❇✸ ) if at least the last byte ( ✵①✵✾✶✸ ) was written. | - | (w) (spe- cial func- tion) |
 
 Write access to this register depends upon ESC con/uniFB01guration (typically ECAT, PDI only with explicit ESC con/uniFB01guration: System Time PDI controlled).
 
-| Note   | only with explicit ESC con/uniFB01guration: System Time PDI controlled).   |
-|--------|----------------------------------------------------------------------------|
+| Note | only with explicit ESC con/uniFB01guration: System Time PDI controlled). |
+| - | - |
 
 ## 7.3.15.2 Receive Time ECAT Processing Unit ( ✵①✵✾✶✽✿✵①✵✾✶❋ )
 
@@ -3630,8 +3630,8 @@ Description
 
 ECAT
 
-| ✻✸✿✵   | Local time of the beginning of a frame (start /uniFB01rst bit of preamble) received at the ECAT Pro- cessing Unit containing a write access to Regis- ter ✵①✵✾✵✵ NOTE: E.g., if port 0 is open, this register re- /uniFB02ects the Receive Time Port 0 as a 64 Bit value.   | r/-   | r/-   |
-|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|
+| ✻✸✿✵ | Local time of the beginning of a frame (start /uniFB01rst bit of preamble) received at the ECAT Pro- cessing Unit containing a write access to Regis- ter ✵①✵✾✵✵ NOTE: E.g., if port 0 is open, this register re- /uniFB02ects the Receive Time Port 0 as a 64 Bit value. | r/- | r/- |
+| - | - | - | - |
 
 <!-- image -->
 
@@ -3663,8 +3663,8 @@ PDI
 
 Table 85: Register 0x0920:0x0927 (Sys Time Offset)
 
-| ✻✸✿✵   | Difference between local time and System Time. Offset is added to the local time.   | r/(w)   | r/(w)   |
-|--------|-------------------------------------------------------------------------------------|---------|---------|
+| ✻✸✿✵ | Difference between local time and System Time. Offset is added to the local time. | r/(w) | r/(w) |
+| - | - | - | - |
 
 Write access to this register depends upon ESC con/uniFB01guration (typically ECAT, PDI only with explicit ESC con/uniFB01guration: System Time PDI controlled). Reset internal system time difference /uniFB01lter and speed counter /uniFB01lter by writing Speed Counter Start ( ✵①✵✾✸✵✿✵①✵✾✸✶ ) after changing this value.
 
@@ -3680,8 +3680,8 @@ PDI
 
 Table 86: Register 0x0928:0x092B (Sys Time Delay)
 
-| ✸✶✿✵   | Delay between Reference Clock and the ESC   | r/(w)   | r/(w)   |
-|--------|---------------------------------------------|---------|---------|
+| ✸✶✿✵ | Delay between Reference Clock and the ESC | r/(w) | r/(w) |
+| - | - | - | - |
 
 Write access to this register depends upon ESC con/uniFB01guration (typically ECAT, PDI only with explicit ESC con/uniFB01guration: System Time PDI controlled). Reset internal system time difference /uniFB01lter and speed counter /uniFB01lter by writing Speed Counter Start ( ✵①✵✾✸✵✿✵①✵✾✸✶ ) after changing this value.
 
@@ -3691,9 +3691,9 @@ Bit
 
 Description
 
-| ✸✵✿✵   | Meandifference between local copy of System Time and received System Time values                                                         | r/-   | r/-   |
-|--------|------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|
-| ✸✶     | 0: Local copy of System Time greater than or equal received System Time 1: Local copy of System Time smaller than re- ceived System Time | r/-   | r/-   |
+| ✸✵✿✵ | Meandifference between local copy of System Time and received System Time values | r/- | r/- |
+| - | - | - | - |
+| ✸✶ | 0: Local copy of System Time greater than or equal received System Time 1: Local copy of System Time smaller than re- ceived System Time | r/- | r/- |
 
 ECAT
 
@@ -3727,9 +3727,9 @@ PDI
 
 Table 88: Register 0x0930:0x931 (Speed Cnt Start)
 
-| ✶✹✿✵   | Bandwidth for adjustment of local copy of Sys- tem Time (larger values → smaller bandwidth and smoother adjustment) A write access resets System Time Differ- ence ( ✵①✵✾✷❈✿✵①✵✾✷❋ ) and Speed Counter Diff ( ✵①✵✾✸✷✿✵①✵✾✸✸ ). Minimum value: ✵①✵✵✽✵ to ✵①✸❋❋❋   | r/(w)   | r/(w)   |
-|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|---------|
-| ✶✺     | Reserved, write 0                                                                                                                                                                                                                                                | r/(w)   | r/-     |
+| ✶✹✿✵ | Bandwidth for adjustment of local copy of Sys- tem Time (larger values → smaller bandwidth and smoother adjustment) A write access resets System Time Differ- ence ( ✵①✵✾✷❈✿✵①✵✾✷❋ ) and Speed Counter Diff ( ✵①✵✾✸✷✿✵①✵✾✸✸ ). Minimum value: ✵①✵✵✽✵ to ✵①✸❋❋❋ | r/(w) | r/(w) |
+| - | - | - | - |
+| ✶✺ | Reserved, write 0 | r/(w) | r/- |
 
 Write access to this register depends upon ESC con/uniFB01guration (typically ECAT, PDI only with explicit ESC con/uniFB01guration: System Time PDI controlled).
 
@@ -3739,8 +3739,8 @@ Bit
 
 Description
 
-| ✶✺✿✵   | Representation of the deviation between local clock period and reference clock's clock period (representation: two's complement) Range: ± (Speed Counter Start - ✵①✼❋ )   | r/-   | r/-   |
-|--------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|
+| ✶✺✿✵ | Representation of the deviation between local clock period and reference clock's clock period (representation: two's complement) Range: ± (Speed Counter Start - ✵①✼❋ ) | r/- | r/- |
+| - | - | - | - |
 
 ECAT
 
@@ -3776,9 +3776,9 @@ PDI
 
 Table 90: Register 0x0934 (Sys Time Diff Filter)
 
-| ✸✿✵   | Filter depth for averaging the received System Time deviation. A write access resets System Time Difference ( ✵①✵✾✷❈✿✵①✵✾✷❋ )   | r/(w)   | r/(w)   |
-|-------|---------------------------------------------------------------------------------------------------------------------------------|---------|---------|
-| ✼✿✹   | Reserved, write 0                                                                                                               | r/-     | r/-     |
+| ✸✿✵ | Filter depth for averaging the received System Time deviation. A write access resets System Time Difference ( ✵①✵✾✷❈✿✵①✵✾✷❋ ) | r/(w) | r/(w) |
+| - | - | - | - |
+| ✼✿✹ | Reserved, write 0 | r/- | r/- |
 
 Write access to this register depends upon ESC con/uniFB01guration (typically ECAT, PDI only with explicit ESC con/uniFB01guration: System Time PDI controlled).
 
@@ -3788,9 +3788,9 @@ Bit
 
 Description
 
-| ✸✿✵   | Filter depth for averaging the clock period devi- ation. A write access resets the internal speed counter /uniFB01lter.   | r/(w)   | r/(w)   |
-|-------|---------------------------------------------------------------------------------------------------------------------------|---------|---------|
-| ✼✿✹   | Reserved, write 0                                                                                                         | r/-     | r/-     |
+| ✸✿✵ | Filter depth for averaging the clock period devi- ation. A write access resets the internal speed counter /uniFB01lter. | r/(w) | r/(w) |
+| - | - | - | - |
+| ✼✿✹ | Reserved, write 0 | r/- | r/- |
 
 ECAT
 
@@ -3814,12 +3814,12 @@ Bit
 
 Description
 
-| ✵   | SYNC out unit control: 0: ECAT controlled 1: PDI controlled                                                                                                                             | r/w   | r/-   |
-|-----|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|
-| ✸✿✶ | Reserved, write 0                                                                                                                                                                       | r/-   | r/-   |
-| ✹   | Latch In unit 0: 0: ECAT controlled 1: PDI controlled NOTE: Always 1 (PDI controlled) if System Time is PDI controlled. Latch interrupt is routed to ECAT/PDI depending on this setting | r/w   | r/-   |
-| ✺   | Latch In unit 1: 0: ECAT controlled 1: PDI controlled NOTE: Latch interrupt is routed to ECAT/PDI depending on this setting                                                             | r/w   | r/-   |
-| ✼✿✻ | Reserved, write 0                                                                                                                                                                       | r/-   | r/-   |
+| ✵ | SYNC out unit control: 0: ECAT controlled 1: PDI controlled | r/w | r/- |
+| - | - | - | - |
+| ✸✿✶ | Reserved, write 0 | r/- | r/- |
+| ✹ | Latch In unit 0: 0: ECAT controlled 1: PDI controlled NOTE: Always 1 (PDI controlled) if System Time is PDI controlled. Latch interrupt is routed to ECAT/PDI depending on this setting | r/w | r/- |
+| ✺ | Latch In unit 1: 0: ECAT controlled 1: PDI controlled NOTE: Latch interrupt is routed to ECAT/PDI depending on this setting | r/w | r/- |
+| ✼✿✻ | Reserved, write 0 | r/- | r/- |
 
 ECAT
 
@@ -3841,15 +3841,15 @@ Note
 
 Description
 
-| ✵   | Sync Out Unit activation: 0: Deactivated 1: Activated                                                                                                                                    | r/(w)   | r/(w)   |   0 |
-|-----|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|---------|-----|
-| ✶   | SYNC0 generation: 0: Deactivated 1: SYNC0 pulse is generated                                                                                                                             | r/(w)   | r/(w)   |   0 |
-| ✷   | SYNC1 generation: 0: Deactivated 1: SYNC1 pulse is generated                                                                                                                             | r/(w)   | r/(w)   |   0 |
-| ✸   | Auto-activation by writing Start Time Cyclic Op- eration (0x0990:0x0997): 0: Disabled 1: Auto-activation enabled. ✵①✵✾✽✶✳✵ is set au- tomatically after Start Time is written.           | r/(w)   | r/(w)   |   0 |
-| ✹   | Extension of Start Time Cyclic Operation ( ✵①✵✾✾✵✿✵①✵✾✾✸ ): 0: No extension 1: Extend 32 bit written Start Time to 64 bit                                                                | r/(w)   | r/(w)   |   0 |
-| ✺   | Start Time plausibility check: 0: Disabled. SyncSignal generation if Start Time is reached. 1: Immediate SyncSignal generation if Start Time is outside near future (see ✵①✵✾✽✶✳✻ )      | r/(w)   | r/(w)   |   0 |
-| ✻   | Near future con/uniFB01guration (approx.): 0: 1 / 2 DC width future ( 2 31 ns or 2 63 ns) 1: 2.1 sec. future ( 2 31 ns)                                                                  | r/(w)   | r/(w)   |   0 |
-| ✼   | SyncSignal debug pulse (Vasily bit): 0: Deactivated 1: Immediately generate one ping only on SYNC0-1 according to ✵①✵✾✽✶✳✭✷✿✶✮ for debug- ging This bit is self-clearing, always read 0. | r/(w)   | r/(w)   |   0 |
+| ✵ | Sync Out Unit activation: 0: Deactivated 1: Activated | r/(w) | r/(w) | 0 |
+| - | - | - | - | - |
+| ✶ | SYNC0 generation: 0: Deactivated 1: SYNC0 pulse is generated | r/(w) | r/(w) | 0 |
+| ✷ | SYNC1 generation: 0: Deactivated 1: SYNC1 pulse is generated | r/(w) | r/(w) | 0 |
+| ✸ | Auto-activation by writing Start Time Cyclic Op- eration (0x0990:0x0997): 0: Disabled 1: Auto-activation enabled. ✵①✵✾✽✶✳✵ is set au- tomatically after Start Time is written. | r/(w) | r/(w) | 0 |
+| ✹ | Extension of Start Time Cyclic Operation ( ✵①✵✾✾✵✿✵①✵✾✾✸ ): 0: No extension 1: Extend 32 bit written Start Time to 64 bit | r/(w) | r/(w) | 0 |
+| ✺ | Start Time plausibility check: 0: Disabled. SyncSignal generation if Start Time is reached. 1: Immediate SyncSignal generation if Start Time is outside near future (see ✵①✵✾✽✶✳✻ ) | r/(w) | r/(w) | 0 |
+| ✻ | Near future con/uniFB01guration (approx.): 0: 1 / 2 DC width future ( 2 31 ns or 2 63 ns) 1: 2.1 sec. future ( 2 31 ns) | r/(w) | r/(w) | 0 |
+| ✼ | SyncSignal debug pulse (Vasily bit): 0: Deactivated 1: Immediately generate one ping only on SYNC0-1 according to ✵①✵✾✽✶✳✭✷✿✶✮ for debug- ging This bit is self-clearing, always read 0. | r/(w) | r/(w) | 0 |
 
 ECAT
 
@@ -3869,8 +3869,8 @@ Bit
 
 Description
 
-| ✵   | Pulse length of SyncSignals (in Units of 10ns) 0: Acknowledge mode: SyncSignal will be cleared by reading SYNC[1:0] Status register   | r/-   | r/-   | 0, later EEPROM ADR ✵①✵✵✵✷   |
-|-----|---------------------------------------------------------------------------------------------------------------------------------------|-------|-------|------------------------------|
+| ✵ | Pulse length of SyncSignals (in Units of 10ns) 0: Acknowledge mode: SyncSignal will be cleared by reading SYNC[1:0] Status register | r/- | r/- | 0, later EEPROM ADR ✵①✵✵✵✷ |
+| - | - | - | - | - |
 
 ECAT
 
@@ -3892,11 +3892,11 @@ PDI
 
 Table 95: Register 0x0984 (Activation Status)
 
-| ✵   | SYNC0 activation state: 0: First SYNC0 pulse is not pending 1: First SYNC0 pulse is pending                                                                                                      | r/-   | r/-   |   0 |
-|-----|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|-----|
-| ✶   | SYNC1 activation state: 0: First SYNC1 pulse is not pending 1: First SYNC1 pulse is pending                                                                                                      | r/-   | r/-   |   0 |
-| ✷   | Start Time Cyclic Operation ( ✵①✵✾✾✵✿✵①✵✾✾✼ ) plausibility check result when Sync Out Unit was activated: 0: Start Time was within near future 1: Start Time was out of near future ( ✵①✵✾✽✶✳✻ ) | r/-   | r/-   |   0 |
-| ✼✿✸ | Reserved                                                                                                                                                                                         | r/-   | r/-   |   0 |
+| ✵ | SYNC0 activation state: 0: First SYNC0 pulse is not pending 1: First SYNC0 pulse is pending | r/- | r/- | 0 |
+| - | - | - | - | - |
+| ✶ | SYNC1 activation state: 0: First SYNC1 pulse is not pending 1: First SYNC1 pulse is pending | r/- | r/- | 0 |
+| ✷ | Start Time Cyclic Operation ( ✵①✵✾✾✵✿✵①✵✾✾✼ ) plausibility check result when Sync Out Unit was activated: 0: Start Time was within near future 1: Start Time was out of near future ( ✵①✵✾✽✶✳✻ ) | r/- | r/- | 0 |
+| ✼✿✸ | Reserved | r/- | r/- | 0 |
 
 ## 7.3.17.4 SYNC0 Status ( ✵①✵✾✽❊ )
 
@@ -3910,9 +3910,9 @@ PDI
 
 Table 96: Register 0x098E (SYNC0 Status)
 
-| ✵   | SYNC0 activation state: 0: First SYNC0 pulse is not pending 1: First SYNC0 pulse is pending   | r/-   | r/ (w ack)*   |   0 |
-|-----|-----------------------------------------------------------------------------------------------|-------|---------------|-----|
-| ✼✿✶ | Reserved                                                                                      | r/-   | r/ (w ack)*   |   0 |
+| ✵ | SYNC0 activation state: 0: First SYNC0 pulse is not pending 1: First SYNC0 pulse is pending | r/- | r/ (w ack)* | 0 |
+| - | - | - | - | - |
+| ✼✿✶ | Reserved | r/- | r/ (w ack)* | 0 |
 
 * PDI register function acknowledge by Write command is disabled: Reading this register from PDI clears AL Event Request ✵①✵✷✷✵✳✷ . Writing to this register from PDI is not possible.
 
@@ -3936,9 +3936,9 @@ PDI
 
 Table 97: Register 0x098F (SYNC1 Status)
 
-| ✵   | SYNC1 activation state: 0: First SYNC1 pulse is not pending 1: First SYNC1 pulse is pending   | r/-   | r/ (w ack)*   |   0 |
-|-----|-----------------------------------------------------------------------------------------------|-------|---------------|-----|
-| ✼✿✶ | Reserved                                                                                      | r/-   | r/ (w ack)*   |   0 |
+| ✵ | SYNC1 activation state: 0: First SYNC1 pulse is not pending 1: First SYNC1 pulse is pending | r/- | r/ (w ack)* | 0 |
+| - | - | - | - | - |
+| ✼✿✶ | Reserved | r/- | r/ (w ack)* | 0 |
 
 * PDI register function acknowledge by Write command is disabled: Reading this register from PDI clears AL Event Request ✵①✵✷✷✵✳✸ . Writing to this register from PDI is not possible.
 
@@ -3960,8 +3960,8 @@ Reset Value
 
 Table 98: Register 0x0990:0x0997 (Start Time Cyclic Operation)
 
-| ✻✸✿✵   | Write: Start time (System time) of cyclic opera- tion in ns Read: System time of next SYNC0 pulse in ns   | r/(w)   | r/(w)   | 0   |
-|--------|-----------------------------------------------------------------------------------------------------------|---------|---------|-----|
+| ✻✸✿✵ | Write: Start time (System time) of cyclic opera- tion in ns Read: System time of next SYNC0 pulse in ns | r/(w) | r/(w) | 0 |
+| - | - | - | - | - |
 
 Write to this register depends upon setting of ✵①✵✾✽✵✳✵ . Only writable if ✵①✵✾✽✶✳✵ =0. Auto-activation ( ✵①✵✾✽✶✳✸ =1): upper 32 bits are automatically extended if only lower 32 bits are written within one frame.
 
@@ -3971,8 +3971,8 @@ Bit
 
 Description
 
-| ✻✸✿✵   | System time of next SYNC1 pulse in ns   | r/-   | r/-   | 0   |
-|--------|-----------------------------------------|-------|-------|-----|
+| ✻✸✿✵ | System time of next SYNC1 pulse in ns | r/- | r/- | 0 |
+| - | - | - | - | - |
 
 ECAT
 
@@ -4000,8 +4000,8 @@ Reset Value
 
 Table 100: Register 0x09A0:0x09A3 (SYNC0 Cycle Time)
 
-| ✸✶✿✵   | WTime between two consecutive SYNC0 pulses in ns. 0: Single shot mode, generate only one SYNC0 pulse.   | r/(w)   | r/(w)   | 0   |
-|--------|---------------------------------------------------------------------------------------------------------|---------|---------|-----|
+| ✸✶✿✵ | WTime between two consecutive SYNC0 pulses in ns. 0: Single shot mode, generate only one SYNC0 pulse. | r/(w) | r/(w) | 0 |
+| - | - | - | - | - |
 
 Write to this register depends upon setting of ✵①✵✾✽✵✳✵ .
 
@@ -4013,8 +4013,8 @@ Note
 
 Description
 
-| ✸✶✿✵   | Time between SYNC1 pulses and SYNC0 pulse in ns   | r/(w)   | r/(w)   | 0   |
-|--------|---------------------------------------------------|---------|---------|-----|
+| ✸✶✿✵ | Time between SYNC1 pulses and SYNC0 pulse in ns | r/(w) | r/(w) | 0 |
+| - | - | - | - | - |
 
 ECAT
 
@@ -4044,10 +4044,10 @@ PDI
 
 Table 102: Register 0x09A8 (Latch0 Control)
 
-| ✵   | Latch0 positive edge: 0: Continuous Latch active 1: Single event (only /uniFB01rst event active)   | r/(w)   | r/(w)   |   0 |
-|-----|----------------------------------------------------------------------------------------------------|---------|---------|-----|
-| ✶   | Latch0 negative edge: 0: Continuous Latch active 1: Single event (only /uniFB01rst event active)   | r/(w)   | r/(w)   |   0 |
-| ✼✿✷ | Reserved, write 0                                                                                  | r/-     | r/-     |   0 |
+| ✵ | Latch0 positive edge: 0: Continuous Latch active 1: Single event (only /uniFB01rst event active) | r/(w) | r/(w) | 0 |
+| - | - | - | - | - |
+| ✶ | Latch0 negative edge: 0: Continuous Latch active 1: Single event (only /uniFB01rst event active) | r/(w) | r/(w) | 0 |
+| ✼✿✷ | Reserved, write 0 | r/- | r/- | 0 |
 
 Write access depends upon setting of ✵①✵✾✽✵✳✹ .
 
@@ -4065,10 +4065,10 @@ PDI
 
 Table 103: Register 0x09A9 (Latch1 Control)
 
-| ✵   | Latch1 positive edge: 0: Continuous Latch active 1: Single event (only /uniFB01rst event active)   | r/(w)   | r/(w)   |   0 |
-|-----|----------------------------------------------------------------------------------------------------|---------|---------|-----|
-| ✶   | Latch01 negative edge: 0: Continuous Latch active 1: Single event (only /uniFB01rst event active)  | r/(w)   | r/(w)   |   0 |
-| ✼✿✷ | Reserved, write 0                                                                                  | r/-     | r/-     |   0 |
+| ✵ | Latch1 positive edge: 0: Continuous Latch active 1: Single event (only /uniFB01rst event active) | r/(w) | r/(w) | 0 |
+| - | - | - | - | - |
+| ✶ | Latch01 negative edge: 0: Continuous Latch active 1: Single event (only /uniFB01rst event active) | r/(w) | r/(w) | 0 |
+| ✼✿✷ | Reserved, write 0 | r/- | r/- | 0 |
 
 Write access depends upon setting of ✵①✵✾✽✵✳✺ .
 
@@ -4092,11 +4092,11 @@ PDI
 
 Table 104: Register 0x09AE (Latch0 Status)
 
-| ✵   | Event Latch0 positive edge. 0: Positive edge not detected or continuous mode 1: Positive edge detected in single event mode only. Flag cleared by reading out Latch0 Time Posi- tive Edge.   | r/-   | r/-   |   0 |
-|-----|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|-----|
-| ✶   | Event Latch0 negative edge. 0: Negative edge not detected or continuous mode 1: Negative edge detected in single event mode only. Flag cleared by reading out Latch0 Time Nega- tive Edge.   | r/-   | r/-   |   0 |
-| ✷   | Latch0 pin state                                                                                                                                                                             | r/-   | r/-   |   0 |
-| ✼✿✸ | Reserved                                                                                                                                                                                     | r/-   | r/-   |   0 |
+| ✵ | Event Latch0 positive edge. 0: Positive edge not detected or continuous mode 1: Positive edge detected in single event mode only. Flag cleared by reading out Latch0 Time Posi- tive Edge. | r/- | r/- | 0 |
+| - | - | - | - | - |
+| ✶ | Event Latch0 negative edge. 0: Negative edge not detected or continuous mode 1: Negative edge detected in single event mode only. Flag cleared by reading out Latch0 Time Nega- tive Edge. | r/- | r/- | 0 |
+| ✷ | Latch0 pin state | r/- | r/- | 0 |
+| ✼✿✸ | Reserved | r/- | r/- | 0 |
 
 ## 7.3.18.4 Latch1 Status ( ✵①✵✾❆❋ )
 
@@ -4110,11 +4110,11 @@ PDI
 
 Table 105: Register 0x09AF (Latch1 Status)
 
-| ✵   | Event Latch1 positive edge. 0: Positive edge not detected or continuous mode 1: Positive edge detected in single event mode only. Flag cleared by reading out Latch1 Time Posi- tive Edge.   | r/-   | r/-   |   0 |
-|-----|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|-----|
-| ✶   | Event Latch1 negative edge. 0: Negative edge not detected or continuous mode 1: Negative edge detected in single event mode only. Flag cleared by reading out Latch1 Time Nega- tive Edge.   | r/-   | r/-   |   0 |
-| ✷   | Latch1 pin state                                                                                                                                                                             | r/-   | r/-   |   0 |
-| ✼✿✸ | Reserved                                                                                                                                                                                     | r/-   | r/-   |   0 |
+| ✵ | Event Latch1 positive edge. 0: Positive edge not detected or continuous mode 1: Positive edge detected in single event mode only. Flag cleared by reading out Latch1 Time Posi- tive Edge. | r/- | r/- | 0 |
+| - | - | - | - | - |
+| ✶ | Event Latch1 negative edge. 0: Negative edge not detected or continuous mode 1: Negative edge detected in single event mode only. Flag cleared by reading out Latch1 Time Nega- tive Edge. | r/- | r/- | 0 |
+| ✷ | Latch1 pin state | r/- | r/- | 0 |
+| ✼✿✸ | Reserved | r/- | r/- | 0 |
 
 Reset Value
 
@@ -4136,8 +4136,8 @@ PDI
 
 Reset Value
 
-| ✻✸✿✵   | Register captures System time at the positive edge of the Latch0 signal.   | r(ack)/-   | r/ (w ack)*   | 0   |
-|--------|----------------------------------------------------------------------------|------------|---------------|-----|
+| ✻✸✿✵ | Register captures System time at the positive edge of the Latch0 signal. | r(ack)/- | r/ (w ack)* | 0 |
+| - | - | - | - | - |
 
 Table 106: Register 0x09B0:0x09B7 (Latch0 Time Pos Edge)
 
@@ -4161,8 +4161,8 @@ Reset Value
 
 Table 107: Register 0x09B8:0x09BF (Latch0 Time Neg Edge)
 
-| ✻✸✿✵   | Register captures System time at the negative edge of the Latch0 signal.   | r(ack)/-   | r/ (w ack)*   | 0   |
-|--------|----------------------------------------------------------------------------|------------|---------------|-----|
+| ✻✸✿✵ | Register captures System time at the negative edge of the Latch0 signal. | r(ack)/- | r/ (w ack)* | 0 |
+| - | - | - | - | - |
 
 Register bits [63:8] are internally latched (ECAT/PDI independently) when bits [7:0] are read, which guarantees reading a consistent value. Reading this register from ECAT clears Latch0 Status ✵①✵✾❆❊✳✶ if ✵①✵✾✽✵✳✹ =0. Writing to this register from ECAT is not possible.
 
@@ -4188,8 +4188,8 @@ Reset Value
 
 Table 108: Register 0x09C0:0x09C7 (Latch1 Time Pos Edge)
 
-| ✻✸✿✵   | Register captures System time at the positive edge of the Latch1 signal.   | r(ack)/-   | r/ (w ack)*   | 0   |
-|--------|----------------------------------------------------------------------------|------------|---------------|-----|
+| ✻✸✿✵ | Register captures System time at the positive edge of the Latch1 signal. | r(ack)/- | r/ (w ack)* | 0 |
+| - | - | - | - | - |
 
 Register bits [63:8] are internally latched (ECAT/PDI independently) when bits [7:0] are read, which guarantees reading a consistent value. Reading this register from ECAT clears Latch1 Status ✵①✵✾❆❋✳✵ if ✵①✵✾✽✵✳✺ =0. Writing to this register from ECAT is not possible.
 
@@ -4211,8 +4211,8 @@ Reset Value
 
 Table 109: Register 0x09C8:0x09CF (Latch1 Time Neg Edge)
 
-| ✻✸✿✵   | Register captures System time at the negative edge of the Latch1 signal.   | r(ack)/-   | r/ (w ack)*   | 0   |
-|--------|----------------------------------------------------------------------------|------------|---------------|-----|
+| ✻✸✿✵ | Register captures System time at the negative edge of the Latch1 signal. | r(ack)/- | r/ (w ack)* | 0 |
+| - | - | - | - | - |
 
 Register bits [63:8] are internally latched (ECAT/PDI independently) when bits [7:0] are read, which guarantees reading a consistent value. Reading this register from ECAT clears Latch1 Status ✵①✵✾❆❋✳✵ if ✵①✵✾✽✵✳✺ =0. Writing to this register from ECAT is not possible.
 
@@ -4242,8 +4242,8 @@ Reset Value
 
 Table 110: Register 0x09F0:0x09F3 (ECAT Buffer Change Event Time)
 
-| ✸✶✿✵   | Register captures local time of the beginning of the frame which causes at least one SM to assert an ECAT event   | r/-   | r/-   | 0   |
-|--------|-------------------------------------------------------------------------------------------------------------------|-------|-------|-----|
+| ✸✶✿✵ | Register captures local time of the beginning of the frame which causes at least one SM to assert an ECAT event | r/- | r/- | 0 |
+| - | - | - | - | - |
 
 Register bits [31:8] are internally latched (ECAT/PDI independently) when bits [7:0] are read, which guarantees reading a consistent value.
 
@@ -4263,8 +4263,8 @@ Reset Value
 
 Table 111: Register 0x09F8:0x09FB (PDI Buffer Start Event Time)
 
-| ✸✶✿✵   | Register captures local time when at least one SyncManager asserts an PDI buffer start event   | r/-   | r/-   | 0   |
-|--------|------------------------------------------------------------------------------------------------|-------|-------|-----|
+| ✸✶✿✵ | Register captures local time when at least one SyncManager asserts an PDI buffer start event | r/- | r/- | 0 |
+| - | - | - | - | - |
 
 Register bits [31:8] are internally latched (ECAT/PDI independently) when bits [7:0] are read, which guarantees reading a consistent value.
 
@@ -4282,13 +4282,13 @@ Reset Value
 
 Table 112: Register 0x09FC:0x09FF (PDI Buffer Change Event Time)
 
-| ✸✶✿✵   | Register captures local time when at least one SyncManager asserts an PDI buffer start event   | r/-   | r/-   | 0   |
-|--------|------------------------------------------------------------------------------------------------|-------|-------|-----|
+| ✸✶✿✵ | Register captures local time when at least one SyncManager asserts an PDI buffer start event | r/- | r/- | 0 |
+| - | - | - | - | - |
 
 Register bits [31:8] are internally latched (ECAT/PDI independently) when bits [7:0] are read, which guarantees reading a consistent value.
 
-| Note   | [7:0] are read, which guarantees reading a consistent value.   |
-|--------|----------------------------------------------------------------|
+| Note | [7:0] are read, which guarantees reading a consistent value. |
+| - | - |
 
 <!-- image -->
 
@@ -4300,8 +4300,8 @@ Bit
 
 Description
 
-| ✻✸✿✵   | Product ID   | r/-   | r/-   | TMC8460: ✵①✵✵✵✵✵✵✵✵✵✶✵✵✽✹✻✵ TMC8461: ✵①✵✵✵✵✵✵✵✵✵✶✶✵✽✹✻✶ TMC8462: ✵①✵✵✵✵✵✵✵✵✵✶✶✵✽✹✻✶ TMC8670: ✵①✵✵✵✵✵✵✵✵✵✶✵✵✽✻✼✵   |
-|--------|--------------|-------|-------|-------------------------------------------------------------------------------------------------------------------|
+| ✻✸✿✵ | Product ID | r/- | r/- | TMC8460: ✵①✵✵✵✵✵✵✵✵✵✶✵✵✽✹✻✵ TMC8461: ✵①✵✵✵✵✵✵✵✵✵✶✶✵✽✹✻✶ TMC8462: ✵①✵✵✵✵✵✵✵✵✵✶✶✵✽✹✻✶ TMC8670: ✵①✵✵✵✵✵✵✵✵✵✶✵✵✽✻✼✵ |
+| - | - | - | - | - |
 
 ECAT
 
@@ -4323,8 +4323,8 @@ PDI
 
 Reset Value
 
-| ✻✸✿✵   | Vendor ID: [23:0] Company [31:24] Department NOTE: Test Vendor IDs [31:28]= ✵①❊   | r/-   | r/-   | TMC8460: ✵①✵✵✵✵✵✵✵✶✵✵✵✵✵✷✽✻ TMC8461: ✵①✵✵✵✵✵✵✵✶✵✵✵✵✵✷✽✻ TMC8462: ✵①✵✵✵✵✵✵✵✶✵✵✵✵✵✷✽✻ TMC8670: ✵①✵✵✵✵✵✵✵✶✵✵✵✵✵✷✽✻   |
-|--------|-----------------------------------------------------------------------------------|-------|-------|-------------------------------------------------------------------------------------------------------------------|
+| ✻✸✿✵ | Vendor ID: [23:0] Company [31:24] Department NOTE: Test Vendor IDs [31:28]= ✵①❊ | r/- | r/- | TMC8460: ✵①✵✵✵✵✵✵✵✶✵✵✵✵✵✷✽✻ TMC8461: ✵①✵✵✵✵✵✵✵✶✵✵✵✵✵✷✽✻ TMC8462: ✵①✵✵✵✵✵✵✵✶✵✵✵✵✵✷✽✻ TMC8670: ✵①✵✵✵✵✵✵✵✶✵✵✵✵✵✷✽✻ |
+| - | - | - | - | - |
 
 Table 114: Register 0x0E08:0x0E0F (Vendor ID)
 
@@ -4338,8 +4338,8 @@ The Process Data RAM starts at address ✵①✶✵✵✵ .
 
 The size of the Process Data RAM depends on the device.
 
-| - - -   | Process Data RAM   | (r/w)   | (r/w)   | Random/unde/uniFB01ned   |
-|---------|--------------------|---------|---------|--------------------------|
+| - - - | Process Data RAM | (r/w) | (r/w) | Random/unde/uniFB01ned |
+| - | - | - | - | - |
 
 ECAT
 
@@ -4357,11 +4357,11 @@ Upper RAM Address
 
 Table 116: Process Data RAM Size
 
-| TMC8460   | 16kBytes   | ✵①✹❋❋❋   |
-|-----------|------------|----------|
-| TMC8461   | 16kBytes   | ✵①✹❋❋❋   |
-| TMC8462   | 16kBytes   | ✵①✹❋❋❋   |
-| TMC8670   | 4kBytes    | ✵①✶❋❋❋   |
+| TMC8460 | 16kBytes | ✵①✹❋❋❋ |
+| - | - | - |
+| TMC8461 | 16kBytes | ✵①✹❋❋❋ |
+| TMC8462 | 16kBytes | ✵①✹❋❋❋ |
+| TMC8670 | 4kBytes | ✵①✶❋❋❋ |
 
 Bytes
 
@@ -4377,8 +4377,8 @@ Reset Value
 
 ## 8.1 Absolute Maximum Ratings
 
-| Note   | the circuit at or near more than one maximum rating at a time for extended periods shall be avoided by application design.   |
-|--------|------------------------------------------------------------------------------------------------------------------------------|
+| Note | the circuit at or near more than one maximum rating at a time for extended periods shall be avoided by application design. |
+| - | - |
 
 Parameter
 
@@ -4386,24 +4386,24 @@ Symbol
 
 Table 117: Absolute Maximum Ratings for TMC8670-BI
 
-| DC supply              | VDD_3V3   |   -0.3 |   3.63 | V   |
-|------------------------|-----------|--------|--------|-----|
-| DC core supply voltage | VDD_1V2   |   -0.3 |   1.32 | V   |
-| IO supply voltage      | VDD_3V3   |   -0.3 |   3.63 | V   |
-| PLL supply voltage     | VDD_3V3   |   -0.3 |   3.63 | V   |
-| Junction temperature   | TJ        |  -55   | 125    | °C  |
-| Storage temperature    | TSTG      |  -65   | 150    | °C  |
+| DC supply | VDD_3V3 | -0.3 | 3.63 | V |
+| - | - | - | - | - |
+| DC core supply voltage | VDD_1V2 | -0.3 | 1.32 | V |
+| IO supply voltage | VDD_3V3 | -0.3 | 3.63 | V |
+| PLL supply voltage | VDD_3V3 | -0.3 | 3.63 | V |
+| Junction temperature | TJ | -55 | 125 | °C |
+| Storage temperature | TSTG | -65 | 150 | °C |
 
 ## 8.2 Operational Ratings
 
 Parameter
 
-| DC supply                      | VDD_3V3   |   3.15 |   3.3 |   3.45 | V   |
-|--------------------------------|-----------|--------|-------|--------|-----|
-| DC core supply voltage         | VDD_1V2   |   1.14 |   1.2 |   1.26 | V   |
-| IO supply voltage              | VDD_3V3   |   3.15 |   3.3 |   3.45 | V   |
-| PLL supply voltage             | VDD_3V3   |   3.15 |   3.3 |   3.45 | V   |
-| Operating Junction temperature | TJ        | -40    |  25   | 100    | °C  |
+| DC supply | VDD_3V3 | 3.15 | 3.3 | 3.45 | V |
+| - | - | - | - | - | - |
+| DC core supply voltage | VDD_1V2 | 1.14 | 1.2 | 1.26 | V |
+| IO supply voltage | VDD_3V3 | 3.15 | 3.3 | 3.45 | V |
+| PLL supply voltage | VDD_3V3 | 3.15 | 3.3 | 3.45 | V |
+| Operating Junction temperature | TJ | -40 | 25 | 100 | °C |
 
 Symbol
 
@@ -4441,17 +4441,17 @@ Min
 
 Table 119: Digital I/Os DC Characteristics
 
-| Input voltage low level         | VIL      | VDD_3V3 = 3.3V   | -0.3        |    | 0.8   | V    |
-|---------------------------------|----------|------------------|-------------|----|-------|------|
-| Input voltage high level        | VIH      | VDD_3V3 = 3.3V   | 2.0         |    | 3.45  | V    |
-| Weak pull-down                  | RPD      | at VOL           | 9.9         |    | 14.5  | kOhm |
-| Weak pull-up                    | RPU      | at VOH           | 9.98        |    | 14.9  | kOhm |
-| Input low current               | IIL      | V IN = 0V        | -           |    | 10    | µ A  |
-| Input high current              | IIL      | V IN = VDD_3V3   | -           |    | 10    | µ A  |
-| Output voltage low level        | VOL      | VDD_3V3 = 3.3V   | -           |    | 0.4   | V    |
-| Output voltage high level       | VOH      | VDD_3V3 = 3.3V   | VDD_3V3-0.4 |    | -     | V    |
-| Output driver strength standard | IOUT_DRV |                  |             | 8  |       | mA   |
-| Output capacitance              | COUT     |                  |             | 10 |       | pF   |
+| Input voltage low level | VIL | VDD_3V3 = 3.3V | -0.3 |  | 0.8 | V |
+| - | - | - | - | - | - | - |
+| Input voltage high level | VIH | VDD_3V3 = 3.3V | 2.0 |  | 3.45 | V |
+| Weak pull-down | RPD | at VOL | 9.9 |  | 14.5 | kOhm |
+| Weak pull-up | RPU | at VOH | 9.98 |  | 14.9 | kOhm |
+| Input low current | IIL | V IN = 0V | - |  | 10 | µ A |
+| Input high current | IIL | V IN = VDD_3V3 | - |  | 10 | µ A |
+| Output voltage low level | VOL | VDD_3V3 = 3.3V | - |  | 0.4 | V |
+| Output voltage high level | VOH | VDD_3V3 = 3.3V | VDD_3V3-0.4 |  | - | V |
+| Output driver strength standard | IOUT_DRV |  |  | 8 |  | mA |
+| Output capacitance | COUT |  |  | 10 |  | pF |
 
 The values given here are typical values only. The real values depend on con/uniFB01guration, activity, and temperature.
 
@@ -4463,10 +4463,10 @@ Symbol
 
 Table 120: TMC8670 power consumption
 
-| Total power consumption   | P TOTAL   |   562 | mW   |   100 | P S + P D   |
-|---------------------------|-----------|-------|------|-------|-------------|
-| Static power consumption  | P S       |    28 | mW   |     5 |             |
-| Dynamic power consumption | P D       |   534 | mW   |    95 |             |
+| Total power consumption | P TOTAL | 562 | mW | 100 | P S + P D |
+| - | - | - | - | - | - |
+| Static power consumption | P S | 28 | mW | 5 |  |
+| Dynamic power consumption | P D | 534 | mW | 95 |  |
 
 Symbol
 
@@ -4476,9 +4476,9 @@ Voltage (V)
 
 Table 121: TMC8670 power consumption by rail
 
-| DC core supply voltage      | VDD_1V2   |   470 |   1.2 |   392 |
-|-----------------------------|-----------|-------|-------|-------|
-| Supply voltage I/Os and PLL | VDD_3V3   |    92 |   3.3 |    28 |
+| DC core supply voltage | VDD_1V2 | 470 | 1.2 | 392 |
+| - | - | - | - | - |
+| Supply voltage I/Os and PLL | VDD_3V3 | 92 | 3.3 | 28 |
 
 Typical
 
@@ -4532,12 +4532,12 @@ Theta JC = Junction-to-case thermal resistance measures the ability of a device 
 
 <!-- image -->
 
-|                                        |          |   27.03 | °C/W   | at still air   |
-|----------------------------------------|----------|---------|--------|----------------|
-| Junction-to-ambient thermal resistance | Theta JA |   22.91 | °C/W   | at 1.0 m/s     |
-|                                        |          |   21.25 | °C/W   | at 2.5 m/s     |
-| Junction-to-board thermal resistance   | Theta JB |   12.33 | °C/W   |                |
-| Junction-to-case thermal resistance    | Theta JC |    1.54 | °C/W   |                |
+|  |  | 27.03 | °C/W | at still air |
+| - | - | - | - | - |
+| Junction-to-ambient thermal resistance | Theta JA | 22.91 | °C/W | at 1.0 m/s |
+|  |  | 21.25 | °C/W | at 2.5 m/s |
+| Junction-to-board thermal resistance | Theta JB | 12.33 | °C/W |  |
+| Junction-to-case thermal resistance | Theta JC | 1.54 | °C/W |  |
 
 Symbol
 
@@ -4565,17 +4565,17 @@ Normal
 
 Max
 
-| A   |           |           | 1.01      |
-|-----|-----------|-----------|-----------|
-| A1  | 0.15      | 0.21      |           |
-| A2  | 0.40      | 0.45      | 0.50      |
-| aaa | 0.08      | 0.08      | 0.08      |
-| b   | 0.25      | 0.30      | 0.35      |
-| bbb | n.a.      | n.a.      | n.a.      |
-| c   | 0.21      | 0.25      | 0.29      |
-| ccc | 0.10      | 0.10      | 0.10      |
-| D   | 11.00     | 11.00     | 11.00     |
-| D1  | 10.00 BSC | 10.00 BSC | 10.00 BSC |
+| A |  |  | 1.01 |
+| - | - | - | - |
+| A1 | 0.15 | 0.21 |  |
+| A2 | 0.40 | 0.45 | 0.50 |
+| aaa | 0.08 | 0.08 | 0.08 |
+| b | 0.25 | 0.30 | 0.35 |
+| bbb | n.a. | n.a. | n.a. |
+| c | 0.21 | 0.25 | 0.29 |
+| ccc | 0.10 | 0.10 | 0.10 |
+| D | 11.00 | 11.00 | 11.00 |
+| D1 | 10.00 BSC | 10.00 BSC | 10.00 BSC |
 
 <!-- image -->
 
@@ -4587,12 +4587,12 @@ Normal
 
 Table 123: Dimensions of TMC8670-BI (BSC = Basic Spacing between Centers)
 
-| E   | 11.00     | 11.00     | 11.00     |
-|-----|-----------|-----------|-----------|
-| ddd | 0.15      | 0.15      | 0.15      |
-| E1  | 10.00 BSC | 10.00 BSC | 10.00 BSC |
-| e   | 0.5 TYP   | 0.5 TYP   | 0.5 TYP   |
-| eee | 0.15      | 0.15      | 0.15      |
+| E | 11.00 | 11.00 | 11.00 |
+| - | - | - | - |
+| ddd | 0.15 | 0.15 | 0.15 |
+| E1 | 10.00 BSC | 10.00 BSC | 10.00 BSC |
+| e | 0.5 TYP | 0.5 TYP | 0.5 TYP |
+| eee | 0.15 | 0.15 | 0.15 |
 
 Max
 
@@ -4622,39 +4622,39 @@ Abbreviation
 
 Description
 
-| MCU      | Microcontroller unit, application controller                                            |
-|----------|-----------------------------------------------------------------------------------------|
-| AL       | Application Layer                                                                       |
-| ASIC     | Application Speci/uniFB01c Integrated Circuit                                           |
-| CoE      | CAN application protocol over EtherCAT                                                  |
-| COMM     | Common Anode or common cathode                                                          |
-| CPU      | Central Processing Unit                                                                 |
-| DC       | Distributed Clocks                                                                      |
-| DPRAM    | Dual Ported Random Access Memory                                                        |
-| DS-Mod   | Delta Sigma Modulator                                                                   |
-| ECAT     | EtherCAT                                                                                |
-| ENI      | EtherCAT Network Information (Information on Network con/uniFB01guration in XML format) |
-| EOF      | End of Frame                                                                            |
-| ESC      | EtherCAT Slave Controller                                                               |
-| ESI      | EtherCAT Slave Information (device description/con/uniFB01guration data in XML format)  |
-| ESM      | EtherCAT State Machine                                                                  |
-| ETG      | EtherCAT Technology Group                                                               |
-| EtherCAT | Ethernet for Control Automation Technology Unit                                         |
-| FMMU     | Fieldbus Memory Management                                                              |
-| FoE      | File Access over EtherCAT                                                               |
-| GPIO     | General Purpose I/O                                                                     |
-| GPI      | General Purpose Input                                                                   |
-| GPO      | General Purpose Output                                                                  |
-| IDE      | Integrated Development Environment                                                      |
-| IEC      | International Electrotechnical Commission                                               |
-| IRQ      | Interrupt Request                                                                       |
-| LED      | Light Emitting Diode                                                                    |
-| MI       | (PHY) Management Interface                                                              |
-| MII      | Media Independent Interface                                                             |
-| MISO     | Master In - Slave Out                                                                   |
-| MOSI     | Master Out - Slave In                                                                   |
-| PDI      | Process Data Interface                                                                  |
-| PDO      | Process Data Object                                                                     |
+| MCU | Microcontroller unit, application controller |
+| - | - |
+| AL | Application Layer |
+| ASIC | Application Speci/uniFB01c Integrated Circuit |
+| CoE | CAN application protocol over EtherCAT |
+| COMM | Common Anode or common cathode |
+| CPU | Central Processing Unit |
+| DC | Distributed Clocks |
+| DPRAM | Dual Ported Random Access Memory |
+| DS-Mod | Delta Sigma Modulator |
+| ECAT | EtherCAT |
+| ENI | EtherCAT Network Information (Information on Network con/uniFB01guration in XML format) |
+| EOF | End of Frame |
+| ESC | EtherCAT Slave Controller |
+| ESI | EtherCAT Slave Information (device description/con/uniFB01guration data in XML format) |
+| ESM | EtherCAT State Machine |
+| ETG | EtherCAT Technology Group |
+| EtherCAT | Ethernet for Control Automation Technology Unit |
+| FMMU | Fieldbus Memory Management |
+| FoE | File Access over EtherCAT |
+| GPIO | General Purpose I/O |
+| GPI | General Purpose Input |
+| GPO | General Purpose Output |
+| IDE | Integrated Development Environment |
+| IEC | International Electrotechnical Commission |
+| IRQ | Interrupt Request |
+| LED | Light Emitting Diode |
+| MI | (PHY) Management Interface |
+| MII | Media Independent Interface |
+| MISO | Master In - Slave Out |
+| MOSI | Master Out - Slave In |
+| PDI | Process Data Interface |
+| PDO | Process Data Object |
 
 <!-- image -->
 
@@ -4662,19 +4662,19 @@ PDRAM
 
 Process Data Random Access Memory
 
-| POF   | Plastic/polymer Optical Fiber               |
-|-------|---------------------------------------------|
-| RMS   | Root Mean Square value                      |
-| SII   | Slave Information Interface                 |
-| SM    | SyncManager                                 |
-| SOF   | Start of Frame                              |
-| SPI   | Serial Peripheral Interface                 |
-| TMCL  | TRINAMIC Motion Control Language            |
-| TTAP  | TRINAMIC Technology Access Package          |
-| TTL   | Transistor Transistor Logic                 |
-| UART  | Universal Asynchronous Receiver Transmitter |
-| USB   | Universal Serial Bus                        |
-| XML   | Extended Mark-up Language                   |
+| POF | Plastic/polymer Optical Fiber |
+| - | - |
+| RMS | Root Mean Square value |
+| SII | Slave Information Interface |
+| SM | SyncManager |
+| SOF | Start of Frame |
+| SPI | Serial Peripheral Interface |
+| TMCL | TRINAMIC Motion Control Language |
+| TTAP | TRINAMIC Technology Access Package |
+| TTL | Transistor Transistor Logic |
+| UART | Universal Asynchronous Receiver Transmitter |
+| USB | Universal Serial Bus |
+| XML | Extended Mark-up Language |
 
 Table 124: Abbreviations used in this Manual
 
@@ -4682,22 +4682,22 @@ Table 124: Abbreviations used in this Manual
 
 ## 11 Figures Index
 
-|     |                                                                                                                                                                                       |       |          | tion . . . . . . . . . . . . . . . . . . . .                                                                           |         |
-|-----|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|----------|------------------------------------------------------------------------------------------------------------------------|---------|
-| 2   | TMC8670 Sensor Engine maps posi-                                                                                                                                                      | 8     | 16       | TMC8670 con/uniFB01guration for LTC2351 SPI ADCs . . . . . . . . . . . . . . . . .                                     | 29 30   |
-| 3   | tion sensor signals to mechanical an- gels and electrical angels as direct in- put for the FOC engine. . . . . . . . . TMC8670 Evaluation Board . . . . . . . . . . . . . . . . . . . | 10    | 17       | LTC2351 with input /uniFB01lter elements for noise reduction . . . . . . . . . . . . nPolePairsNumberOfPolePairs . . . | 30      |
-| 4   | TMCL-IDE . . . .                                                                                                                                                                      | 11 12 | 18       | . .                                                                                                                    | 31      |
-| 5   | TMC8670-BI Pinout top view . . . . . MII interface . . . . . . . . .                                                                                                                  | 20    | 19       | TMC8670 Brake Chopper Connector . UartDatagramSingleRead . . . . .                                                     | 32 33   |
-| 6   | . . . . . . /uniFB01lter . . . . .                                                                                                                                                    |       | 20 21    | . . . . . .                                                                                                            |         |
-| 7 8 | PLL supply . . . . . . . . Status LED                                                                                                                                                 | 22 23 |          | UartDatagramSingleWrite . . . . .                                                                                      | 33 34   |
-|     | circuit . . . . . . . . . . . .                                                                                                                                                       |       | 22       | FOC Basic Principle . . . .                                                                                            |         |
-| 9   |                                                                                                                                                                                       | 23    | 23       | . . . . . PID Architectures and Motion Modes . .                                                                       | 35 39   |
-|     | SII EEPROM circuit                                                                                                                                                                    |       | 24       | Compass Motor w/ 3 Phases . . .                                                                                        |         |
-| 10  | . . . . . . . . . . . Example circuit for connecting an in- cremental encoder with level shifters from typically 5V to 3.3V . . . . . . . .                                           | 24    | 25 26 27 | Compass Motor w/ 3 Phases . . . . . Advanced PI Controller Structure . . .                                             | 39 41   |
-| 11  | ABN Incremental Encoder N Pulse anywhere between 0° and 360° . . . Encoder ABN Timing . . . . . . . . .                                                                               | 25 26 | 28 29    | PI Architectures and Motion Modes . Inner FOC Control Loop . . . . . . . . FOC Transformations . . . . . . . . .       | 42 43   |
-| 12  | . Example circuit for connecting Hall                                                                                                                                                 |       |          | .                                                                                                                      | 44 44   |
-| 13  | sensor signals with level shifters from typically 5V to 3.3V . . . . . . . . . .                                                                                                      |       | 30 31    | . Motion Modes . . . . . . . . . . . . . TMC8670-BI package outline drawing . . .                                      |         |
-| 14  | . Hall Sensor Angles . . . . . . . . . . .                                                                                                                                            | 27 27 | 32       | (dimensions are in millimeter) . . TMC8670-BI device marking . . . . .                                                 | 115 117 |
+|  |  |  |  | tion . . . . . . . . . . . . . . . . . . . . |  |
+| - | - | - | - | - | - |
+| 2 | TMC8670 Sensor Engine maps posi- | 8 | 16 | TMC8670 con/uniFB01guration for LTC2351 SPI ADCs . . . . . . . . . . . . . . . . . | 29 30 |
+| 3 | tion sensor signals to mechanical an- gels and electrical angels as direct in- put for the FOC engine. . . . . . . . . TMC8670 Evaluation Board . . . . . . . . . . . . . . . . . . . | 10 | 17 | LTC2351 with input /uniFB01lter elements for noise reduction . . . . . . . . . . . . nPolePairsNumberOfPolePairs . . . | 30 |
+| 4 | TMCL-IDE . . . . | 11 12 | 18 | . . | 31 |
+| 5 | TMC8670-BI Pinout top view . . . . . MII interface . . . . . . . . . | 20 | 19 | TMC8670 Brake Chopper Connector . UartDatagramSingleRead . . . . . | 32 33 |
+| 6 | . . . . . . /uniFB01lter . . . . . |  | 20 21 | . . . . . . |  |
+| 7 8 | PLL supply . . . . . . . . Status LED | 22 23 |  | UartDatagramSingleWrite . . . . . | 33 34 |
+|  | circuit . . . . . . . . . . . . |  | 22 | FOC Basic Principle . . . . |  |
+| 9 |  | 23 | 23 | . . . . . PID Architectures and Motion Modes . . | 35 39 |
+|  | SII EEPROM circuit |  | 24 | Compass Motor w/ 3 Phases . . . |  |
+| 10 | . . . . . . . . . . . Example circuit for connecting an in- cremental encoder with level shifters from typically 5V to 3.3V . . . . . . . . | 24 | 25 26 27 | Compass Motor w/ 3 Phases . . . . . Advanced PI Controller Structure . . . | 39 41 |
+| 11 | ABN Incremental Encoder N Pulse anywhere between 0° and 360° . . . Encoder ABN Timing . . . . . . . . . | 25 26 | 28 29 | PI Architectures and Motion Modes . Inner FOC Control Loop . . . . . . . . FOC Transformations . . . . . . . . . | 42 43 |
+| 12 | . Example circuit for connecting Hall |  |  | . | 44 44 |
+| 13 | sensor signals with level shifters from typically 5V to 3.3V . . . . . . . . . . |  | 30 31 | . Motion Modes . . . . . . . . . . . . . TMC8670-BI package outline drawing . . . |  |
+| 14 | . Hall Sensor Angles . . . . . . . . . . . | 27 27 | 32 | (dimensions are in millimeter) . . TMC8670-BI device marking . . . . . | 115 117 |
 
 TMC8670 Delta Sigma ADC Con/uniFB01gura-
 
@@ -4725,35 +4725,35 @@ General device architecture
 
 ## 12 Tables Index
 
-| 2                                         | Pin and Signal TMC8670-BA . . . . .                                                                                                                                                                                                                                                                                                                                                                            | description                                                                                                                                                                                                                                          |
-|-------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|                                           | for . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                                                                                                                                                                                                                              | 19                                                                                                                                                                                                                                                   |
-| 3 4                                       | MII signal description                                                                                                                                                                                                                                                                                                                                                                                         | 21                                                                                                                                                                                                                                                   |
-|                                           | TMC8670 EtherCAT Registers . . Register 0x0000 (Type) . . . . . .                                                                                                                                                                                                                                                                                                                                              | 52 53                                                                                                                                                                                                                                                |
-| 5 6                                       | . . .                                                                                                                                                                                                                                                                                                                                                                                                          | . . .                                                                                                                                                                                                                                                |
-| 7                                         | Register 0x0001 (Revision) Register 0x0002 (Build) . .                                                                                                                                                                                                                                                                                                                                                         | . . . . 53 53                                                                                                                                                                                                                                        |
-|                                           | . . Register 0x0004 (FMMUs) . .                                                                                                                                                                                                                                                                                                                                                                                | . . . . .                                                                                                                                                                                                                                            |
-| 8                                         |                                                                                                                                                                                                                                                                                                                                                                                                                | . . . . . 54 54                                                                                                                                                                                                                                      |
-| 9                                         | Register 0x0005 (SMs) . . . Size)                                                                                                                                                                                                                                                                                                                                                                              | . . . . . . 54                                                                                                                                                                                                                                       |
-| 10                                        | Register 0x0006 (RAM                                                                                                                                                                                                                                                                                                                                                                                           | . . .                                                                                                                                                                                                                                                |
-| 11 12                                     | . . . Register 0x0007 (Port Descriptor)                                                                                                                                                                                                                                                                                                                                                                        | 55                                                                                                                                                                                                                                                   |
-|                                           | . . Features) Addr)                                                                                                                                                                                                                                                                                                                                                                                            | 56 57                                                                                                                                                                                                                                                |
-| 13                                        | Register 0x0008:0x0009 (ESC                                                                                                                                                                                                                                                                                                                                                                                    |                                                                                                                                                                                                                                                      |
-|                                           | Register 0x0010:0x0011 (Station                                                                                                                                                                                                                                                                                                                                                                                |                                                                                                                                                                                                                                                      |
-| 14                                        | Register 0x0012:0x0013 (Station Alias) Enable)                                                                                                                                                                                                                                                                                                                                                                 |                                                                                                                                                                                                                                                      |
-| 15                                        | Register 0x0020 (Write Register Register 0x0021 (Write Register Prot.) Register 0x0030 (ESC Write Enable)                                                                                                                                                                                                                                                                                                      | 57 58 58 . 58                                                                                                                                                                                                                                        |
+| 2 | Pin and Signal TMC8670-BA . . . . . | description |
+| - | - | - |
+|  | for . . . . . . . . . . . . . . . . . . . . . . . | 19 |
+| 3 4 | MII signal description | 21 |
+|  | TMC8670 EtherCAT Registers . . Register 0x0000 (Type) . . . . . . | 52 53 |
+| 5 6 | . . . | . . . |
+| 7 | Register 0x0001 (Revision) Register 0x0002 (Build) . . | . . . . 53 53 |
+|  | . . Register 0x0004 (FMMUs) . . | . . . . . |
+| 8 |  | . . . . . 54 54 |
+| 9 | Register 0x0005 (SMs) . . . Size) | . . . . . . 54 |
+| 10 | Register 0x0006 (RAM | . . . |
+| 11 12 | . . . Register 0x0007 (Port Descriptor) | 55 |
+|  | . . Features) Addr) | 56 57 |
+| 13 | Register 0x0008:0x0009 (ESC |  |
+|  | Register 0x0010:0x0011 (Station |  |
+| 14 | Register 0x0012:0x0013 (Station Alias) Enable) |  |
+| 15 | Register 0x0020 (Write Register Register 0x0021 (Write Register Prot.) Register 0x0030 (ESC Write Enable) | 57 58 58 . 58 |
 | 16 17 18 19 20 21 22 23 24 25 26 27 28 29 | Register 0x0031 (ESC Register 0x0100:0x0103 Register 0x0108:0x0109 Register 0x0110:0x0111 Decoding port state register 0x0111 (typical Register 0x0120:0x0121 Register 0x0130:0x0131 Register 0x0134:0x0135 Code) . . . . . . . . Register 0x0138 (RUN Register 0x0139 (ERR Register 0x0140 (PDI Register 0x0141 (ESC Err Cnt) Cnt) Register 0x030D (PDI Err Cnt) . . . . Register 0x030E (PDI Err Code) . . . | Write Prot.) . . . 59 (DL Control) 61 (R/W Offset) 61 (DL Status) . 63 in ESC DL Status modes only) . (AL Cntrl) . . (AL Status) . (AL Status . . . . . . . . . . . LED Override) . LED Override) . Control) . . . . . Con/uniFB01g) . . . . . 71 72 |
-| 30 31 32 34 35 36 37                      | Register 0x0300:0x0307 (RX Err Register 0x0308:0x030B (FW RX Register 0x030C (Proc. Unit Err                                                                                                                                                                                                                                                                                                                   | 63 64 . .                                                                                                                                                                                                                                            |
-| 39 40 41 42                               | Register 0x014E (PDI Information)) Register 0x0150 (PDI SPI CFG) . Register 0x0151 (SYNC/LATCH Register 0x0204:0x0207                                                                                                                                                                                                                                                                                          | 70 71 (AL Event Mask)                                                                                                                                                                                                                                |
-|                                           | Register 0x0410:0x0411 (WD Time PDI)                                                                                                                                                                                                                                                                                                                                                                           | 76 77                                                                                                                                                                                                                                                |
-| 43 44                                     | Register 0x0310:0x0313 (LL Counter) Register 0x0400:0x0401 (WD Divider)                                                                                                                                                                                                                                                                                                                                        | 77                                                                                                                                                                                                                                                   |
-|                                           |                                                                                                                                                                                                                                                                                                                                                                                                                | 77                                                                                                                                                                                                                                                   |
-| 33 45                                     | Register 0x0420:0x0421 (WD Time PD)                                                                                                                                                                                                                                                                                                                                                                            | 65 65                                                                                                                                                                                                                                                |
-| 46 47                                     | . . . . CFG) . Register 0x0152:0x0153 (PDI SPI extCFG) . . . . . . . . . . . . . . . . . . Register 0x0200:0x0201 (ECAT Event M.) Register 0x0210:0x0211 Register 0x0220:0x0223                                                                                                                                                                                                                                | 66 66 67 67 (ECAT Event R.) (AL Event R.) 73                                                                                                                                                                                                         |
-| 38                                        | Register 0x0440:0x0441 (WD Status PD) Register 0x0442 (WD Counter PD) . .                                                                                                                                                                                                                                                                                                                                      | 68 69 70 Cnt) . 74 74 . 74 . 75 . 75                                                                                                                                                                                                                 |
-|                                           |                                                                                                                                                                                                                                                                                                                                                                                                                | 78                                                                                                                                                                                                                                                   |
-| 48                                        |                                                                                                                                                                                                                                                                                                                                                                                                                |                                                                                                                                                                                                                                                      |
-|                                           |                                                                                                                                                                                                                                                                                                                                                                                                                | 78                                                                                                                                                                                                                                                   |
+| 30 31 32 34 35 36 37 | Register 0x0300:0x0307 (RX Err Register 0x0308:0x030B (FW RX Register 0x030C (Proc. Unit Err | 63 64 . . |
+| 39 40 41 42 | Register 0x014E (PDI Information)) Register 0x0150 (PDI SPI CFG) . Register 0x0151 (SYNC/LATCH Register 0x0204:0x0207 | 70 71 (AL Event Mask) |
+|  | Register 0x0410:0x0411 (WD Time PDI) | 76 77 |
+| 43 44 | Register 0x0310:0x0313 (LL Counter) Register 0x0400:0x0401 (WD Divider) | 77 |
+|  |  | 77 |
+| 33 45 | Register 0x0420:0x0421 (WD Time PD) | 65 65 |
+| 46 47 | . . . . CFG) . Register 0x0152:0x0153 (PDI SPI extCFG) . . . . . . . . . . . . . . . . . . Register 0x0200:0x0201 (ECAT Event M.) Register 0x0210:0x0211 Register 0x0220:0x0223 | 66 66 67 67 (ECAT Event R.) (AL Event R.) 73 |
+| 38 | Register 0x0440:0x0441 (WD Status PD) Register 0x0442 (WD Counter PD) . . | 68 69 70 Cnt) . 74 74 . 74 . 75 . 75 |
+|  |  | 78 |
+| 48 |  |  |
+|  |  | 78 |
 
 1
 
@@ -5383,23 +5383,23 @@ Register 0x0982:0x0983 (SYNC Pulse
 
 Register 0x09F0:0x09F3 (ECAT Buffer
 
-|         | Length) . . . . . . . . . . . . . . . . . . Register 0x0984 (Activation Status) .                                        | 102     |         | Change Event Time) . . . . . . . . . . Register 0x09F8:0x09FB (PDI                                              | 109     |
-|---------|--------------------------------------------------------------------------------------------------------------------------|---------|---------|-----------------------------------------------------------------------------------------------------------------|---------|
-| 95 96   | . . . . .                                                                                                                | 102     | 111     | . Buffer Start Event Time) . . . . . . . . . . .                                                                |         |
-|         | Register 0x098E (SYNC0 Status) .                                                                                         | 102     | 112     | . Register 0x09FC:0x09FF (PDI Buffer Change Event Time) . . . . . . . . . . Register 0x0E00:0x0E07 (Product ID) | 109     |
-| 97 98   | Register 0x098F (SYNC1 Status) . . . Register 0x0990:0x0997 (Start Time Cyclic Operation) . . . . . . . . . . .          | 103     |         | . .                                                                                                             | 109 110 |
-| 99      | . Register 0x0998:0x099F (Next SYNC1)                                                                                    | 103 103 | 113 114 | Register 0x0E08:0x0E0F (Vendor ID) . .                                                                          | 110     |
-|         | Register 0x09A0:0x09A3 (SYNC0 Cycle                                                                                      |         | 115 116 | Process Data RAM (0x1000:0xFFFF) Process Data RAM Size . . . . . . .                                            | 111     |
-| 100     | Time) . . . . . . . . . . . . . . . . . .                                                                                | 104     | 117     | . . Absolute Maximum Ratings                                                                                    | 111     |
-| 101     | . Register 0x09A4:0x09A7 (SYNC1 Cycle Time) . . . . . . . . . . . . . . . . . . . Register 0x09A8 (Latch0 Control) . . . | 104 105 |         | for TMC8670-BI . . . . . . . . . . . . . . . Operational Ratings for TMC8670-BI . .                             | 112 112 |
-| 102     | Register 0x09A9 (Latch1 Control)                                                                                         | 105     | 118     | Digital I/Os DC Characteristics . . .                                                                           | 113     |
-| 103 104 | . . .                                                                                                                    | 106     | 119 120 |                                                                                                                 |         |
-| 105     | Register 0x09AE (Latch0 Status) . . . Register 0x09AF (Latch1 Status) .                                                  |         | 121     | TMC8670 power consumption . . .                                                                                 | 113 113 |
-|         | . .                                                                                                                      | 106     |         | . TMC8670 power consumption by rail .                                                                           | 114     |
-| 106     | . . Register 0x09B0:0x09B7 (Latch0 Time Pos Edge) . . . . . . . . . . . . . . . . .                                      | 107     | 122 123 | TMC8670 package thermal behavior Dimensions of TMC8670-BI (BSC = Ba- sic Spacing between Centers) . . . . . .   |         |
-| 107     | Register 0x09B8:0x09BF (Latch0 Time Neg Edge) . . . . . . . . . . . . . . . .                                            | 107     | 124     | Abbreviations used in this Manual . .                                                                           | 116 119 |
-| 108     | Register 0x09C0:0x09C7 (Latch1 Time Pos Edge) . . . . . . . . . . . . . . . . .                                          | 108     | 125 126 | IC Revision . . . . . . . . . . . . . . . Document Revision . . . . . . . . . . .                               | 123 123 |
-| 109     | Register 0x09C8:0x09CF (Latch1 Time Neg Edge) . . . . . . . . . . . . . . . .                                            | 108     |         |                                                                                                                 |         |
+|  | Length) . . . . . . . . . . . . . . . . . . Register 0x0984 (Activation Status) . | 102 |  | Change Event Time) . . . . . . . . . . Register 0x09F8:0x09FB (PDI | 109 |
+| - | - | - | - | - | - |
+| 95 96 | . . . . . | 102 | 111 | . Buffer Start Event Time) . . . . . . . . . . . |  |
+|  | Register 0x098E (SYNC0 Status) . | 102 | 112 | . Register 0x09FC:0x09FF (PDI Buffer Change Event Time) . . . . . . . . . . Register 0x0E00:0x0E07 (Product ID) | 109 |
+| 97 98 | Register 0x098F (SYNC1 Status) . . . Register 0x0990:0x0997 (Start Time Cyclic Operation) . . . . . . . . . . . | 103 |  | . . | 109 110 |
+| 99 | . Register 0x0998:0x099F (Next SYNC1) | 103 103 | 113 114 | Register 0x0E08:0x0E0F (Vendor ID) . . | 110 |
+|  | Register 0x09A0:0x09A3 (SYNC0 Cycle |  | 115 116 | Process Data RAM (0x1000:0xFFFF) Process Data RAM Size . . . . . . . | 111 |
+| 100 | Time) . . . . . . . . . . . . . . . . . . | 104 | 117 | . . Absolute Maximum Ratings | 111 |
+| 101 | . Register 0x09A4:0x09A7 (SYNC1 Cycle Time) . . . . . . . . . . . . . . . . . . . Register 0x09A8 (Latch0 Control) . . . | 104 105 |  | for TMC8670-BI . . . . . . . . . . . . . . . Operational Ratings for TMC8670-BI . . | 112 112 |
+| 102 | Register 0x09A9 (Latch1 Control) | 105 | 118 | Digital I/Os DC Characteristics . . . | 113 |
+| 103 104 | . . . | 106 | 119 120 |  |  |
+| 105 | Register 0x09AE (Latch0 Status) . . . Register 0x09AF (Latch1 Status) . |  | 121 | TMC8670 power consumption . . . | 113 113 |
+|  | . . | 106 |  | . TMC8670 power consumption by rail . | 114 |
+| 106 | . . Register 0x09B0:0x09B7 (Latch0 Time Pos Edge) . . . . . . . . . . . . . . . . . | 107 | 122 123 | TMC8670 package thermal behavior Dimensions of TMC8670-BI (BSC = Ba- sic Spacing between Centers) . . . . . . |  |
+| 107 | Register 0x09B8:0x09BF (Latch0 Time Neg Edge) . . . . . . . . . . . . . . . . | 107 | 124 | Abbreviations used in this Manual . . | 116 119 |
+| 108 | Register 0x09C0:0x09C7 (Latch1 Time Pos Edge) . . . . . . . . . . . . . . . . . | 108 | 125 126 | IC Revision . . . . . . . . . . . . . . . Document Revision . . . . . . . . . . . | 123 123 |
+| 109 | Register 0x09C8:0x09CF (Latch1 Time Neg Edge) . . . . . . . . . . . . . . . . | 108 |  |  |  |
 
 <!-- image -->
 
@@ -5421,20 +5421,20 @@ Date
 
 Author
 
-| V1.0   | 2017-OCT-31   | SK, LL   | Initial version                                                |
-|--------|---------------|----------|----------------------------------------------------------------|
-| V1.0   | 2018-JUN-06   | LL       | pin names updated, ADC front-end part (LM339, LTC2351) updated |
-| V1.0   | 2018-JUN-12   | SK       | typos /uniFB01xed                                              |
-| V1.0   | 2019-MAR-20   | LL       | IC version time stamp updated                                  |
-| V1.0   | 2019-AUG-21   | LL       | UART interface description for TMCL-IDE updated                |
+| V1.0 | 2017-OCT-31 | SK, LL | Initial version |
+| - | - | - | - |
+| V1.0 | 2018-JUN-06 | LL | pin names updated, ADC front-end part (LM339, LTC2351) updated |
+| V1.0 | 2018-JUN-12 | SK | typos /uniFB01xed |
+| V1.0 | 2019-MAR-20 | LL | IC version time stamp updated |
+| V1.0 | 2019-AUG-21 | LL | UART interface description for TMCL-IDE updated |
 
 Description
 
 Table 125: IC Revision
 
-| V1.00   | 2017-OCT-30   | LL/SL/ED   | First IC version engineering samples.   |
-|---------|---------------|------------|-----------------------------------------|
-| V1.00   | 2018-MAY-31   | LL         | First IC version.                       |
+| V1.00 | 2017-OCT-30 | LL/SL/ED | First IC version engineering samples. |
+| - | - | - | - |
+| V1.00 | 2018-MAY-31 | LL | First IC version. |
 
 Description
 

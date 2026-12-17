@@ -54,13 +54,13 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Table 1. Jumper Descriptions
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                   |
-|----------|------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | Not installed*   | Internal reference when using SHDN pin. External reference when SHDN pin is unconnected. Disconnects MAX6126 from the REF pin of the MAX1240. |
-| JU1      | Installed        | External reference only. Connects MAX6126 to the REF pin of the MAX1240.                                                                      |
-| JU2      | 1-2*             | Connects SHDN pin of MAX1240 to VDD for normal operation.                                                                                     |
-| JU2      | 1-3              | Connects SHDN pin of MAX1240 to GND to place part into shutdown.                                                                              |
-| JU2      | Not Installed    | SHDN pin of MAX1240 is unconnected to allow external reference                                                                                |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Not installed* | Internal reference when using SHDN pin. External reference when SHDN pin is unconnected. Disconnects MAX6126 from the REF pin of the MAX1240. |
+| JU1 | Installed | External reference only. Connects MAX6126 to the REF pin of the MAX1240. |
+| JU2 | 1-2* | Connects SHDN pin of MAX1240 to VDD for normal operation. |
+| JU2 | 1-3 | Connects SHDN pin of MAX1240 to GND to place part into shutdown. |
+| JU2 | Not Installed | SHDN pin of MAX1240 is unconnected to allow external reference |
 
 ## Evaluates: MAX1240, MAX1241
 
@@ -94,11 +94,11 @@ To evaluate the EV kit with a user-supplied SPI bus, the connector  J1  is  a  c
 
 # Denotes RoHS compliant.
 
-| PART          | TYPE              |
-|---------------|-------------------|
-| MAX1240EVKIT# | EV KIT            |
-| MAX1240PMB#   | Peripheral Module |
-| USB2PMB2#     | Adapter Board     |
+| PART | TYPE |
+| - | - |
+| MAX1240EVKIT# | EV KIT |
+| MAX1240PMB# | Peripheral Module |
+| USB2PMB2# | Adapter Board |
 
 ## User-Supplied VDD
 
@@ -112,20 +112,20 @@ The internal reference is set at 2.5V. The MAX1240PMB comes with an on-board MAX
 
 ## MAX1240 EV Kit Bill of Materials
 
-| ITEM   |   QTY | REF DES                               | MFG PART #                                                              | MANUFACTURER                         | VALUE          | DESCRIPTION                                                                                                                                                                        | COMMENTS   |
-|--------|-------|---------------------------------------|-------------------------------------------------------------------------|--------------------------------------|----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
-| 1      |     7 | AIN, CSB, REF, VDD, DOUT, SCLK, SHDNB | 5010 KEYSTONE                                                           | 5010 KEYSTONE                        | N/A            | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; NOT FOR COLD TEST                                                                                                               |            |
-| 2      |     4 | C1, C4, C6, C7                        | C0603C104K5RAC; C1608X7R1H104K                                          | KEMET; TDK                           | 0.1UF          | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;NOTE: NOT RECOMMENDED FOR NEW DESIGN USE 20-000u1-01                                    |            |
-| 3      |     2 | C2, C3                                | C1608X5R0J475M080AB; GRM188R60J475ME19; JMK107BJ475MA-T                 | TDK/MURATA/TAIYO YUDEN               | 4.7UF          | CAPACITOR; SMT (0603); CERAMIC; 4.7UF; 6.3V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R                                                                              |            |
-| 4      |     1 | C5                                    | UMK107BJ105KA-T; C1608X5R1H105K080AB; CL10A105KB8NNN; GRM188R61H105KAAL | TAIYO YUDEN; TDK; SAMSUNG; MURATA    | 1UF            | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 50V; TOL=10%; MODEL=_MK SERIES; TG=-55 DEGC TO +85 DEGC                                                                                  |            |
-| 5      |     1 | GND                                   | 5011                                                                    | KEYSTONE                             | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |            |
-| 6      |     1 | J1                                    | PBC06SBAN                                                               | SULLINS ELECTRONICS CORP.            | PBC06SBAN      | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; RIGHT ANGLE; 6PINS; NOTE: RE-ARRANGED PIN SEQUENCE; PIN 1 ON THE RIGHT                                                        |            |
-| 7      |     1 | JU1                                   | PEC02SAAN                                                               | SULLINS                              | PEC02SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                                                                                          |            |
-| 8      |     1 | JU2                                   | PEC03SAAN                                                               | SULLINS                              | PEC03SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                                                                          |            |
-| 9      |     1 | R1                                    | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL                          | SAMSUNG ELECTRONICS/ BOURNS/YAGEO PH | 0              | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM                                                                                                                               |            |
-| 10     |     1 | U1                                    | MAX1240BESA/V+                                                          | MAXIM                                | MAX1240BESA/V+ | IC; ADC; +2.7V; LOWER-POWER; 12-BIT SERIAL ADC; NSOIC8                                                                                                                             |            |
-| 11     |     1 | U2                                    | MAX6126A21+                                                             | MAXIM                                | MAX6126A21+    | IC; VREF; ULTRA-HIGH PRECISION; ULTRA-LOW NOISE; SERIES VOLTAGE REFERENCE; UMAX8                                                                                                   |            |
-| TOTAL  |    21 |                                       |                                                                         |                                      |                |                                                                                                                                                                                    |            |
+| ITEM | QTY | REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - |
+| 1 | 7 | AIN, CSB, REF, VDD, DOUT, SCLK, SHDNB | 5010 KEYSTONE | 5010 KEYSTONE | N/A | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; NOT FOR COLD TEST |  |
+| 2 | 4 | C1, C4, C6, C7 | C0603C104K5RAC; C1608X7R1H104K | KEMET; TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;NOTE: NOT RECOMMENDED FOR NEW DESIGN USE 20-000u1-01 |  |
+| 3 | 2 | C2, C3 | C1608X5R0J475M080AB; GRM188R60J475ME19; JMK107BJ475MA-T | TDK/MURATA/TAIYO YUDEN | 4.7UF | CAPACITOR; SMT (0603); CERAMIC; 4.7UF; 6.3V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R |  |
+| 4 | 1 | C5 | UMK107BJ105KA-T; C1608X5R1H105K080AB; CL10A105KB8NNN; GRM188R61H105KAAL | TAIYO YUDEN; TDK; SAMSUNG; MURATA | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 50V; TOL=10%; MODEL=_MK SERIES; TG=-55 DEGC TO +85 DEGC |  |
+| 5 | 1 | GND | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |  |
+| 6 | 1 | J1 | PBC06SBAN | SULLINS ELECTRONICS CORP. | PBC06SBAN | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; RIGHT ANGLE; 6PINS; NOTE: RE-ARRANGED PIN SEQUENCE; PIN 1 ON THE RIGHT |  |
+| 7 | 1 | JU1 | PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |  |
+| 8 | 1 | JU2 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |  |
+| 9 | 1 | R1 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL | SAMSUNG ELECTRONICS/ BOURNS/YAGEO PH | 0 | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM |  |
+| 10 | 1 | U1 | MAX1240BESA/V+ | MAXIM | MAX1240BESA/V+ | IC; ADC; +2.7V; LOWER-POWER; 12-BIT SERIAL ADC; NSOIC8 |  |
+| 11 | 1 | U2 | MAX6126A21+ | MAXIM | MAX6126A21+ | IC; VREF; ULTRA-HIGH PRECISION; ULTRA-LOW NOISE; SERIES VOLTAGE REFERENCE; UMAX8 |  |
+| TOTAL | 21 |  |  |  |  |  |  |
 
 Evaluates: MAX1240, MAX1241
 
@@ -165,11 +165,11 @@ MAX1240 EV Kit-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                        | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------|-----------------|
-|                 0 | 12/17           | Initial release                    | -               |
-|                 1 | 2/18            | Updated Ordering Information table | 3               |
-|                 2 | 3/18            | Updated references to USB2PMB2     | 1-8             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/17 | Initial release | - |
+| 1 | 2/18 | Updated Ordering Information table | 3 |
+| 2 | 3/18 | Updated references to USB2PMB2 | 1-8 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

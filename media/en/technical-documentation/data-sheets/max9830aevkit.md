@@ -20,36 +20,36 @@ The MAX9830A evaluation kit (EV kit) is a fully assembled and tested circuit boa
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9830AEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION         | QTY                 | DESCRIPTION                                                                                |
-|---------------------|---------------------|--------------------------------------------------------------------------------------------|
-| REQUIRED COMPONENTS | REQUIRED COMPONENTS | REQUIRED COMPONENTS                                                                        |
-| C1                  | 1                   | 0.1 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E104K TDK C1608X7R1E104K   |
-| C2                  | 1                   | 10 F F Q 20%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106M TDK C1608X5R0J106M   |
-| C3, C4              | 0                   | Not installed, ceramic capacitors (0603)                                                   |
-| C5, C6              | 2                   | 0.47 F F Q 10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A474K Murata GRM188R61A474K |
-| C7-C11              | 5                   | 0.22 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E224K TDK C1608X7R1E224K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| REQUIRED COMPONENTS | REQUIRED COMPONENTS | REQUIRED COMPONENTS |
+| C1 | 1 | 0.1 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E104K TDK C1608X7R1E104K |
+| C2 | 1 | 10 F F Q 20%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106M TDK C1608X5R0J106M |
+| C3, C4 | 0 | Not installed, ceramic capacitors (0603) |
+| C5, C6 | 2 | 0.47 F F Q 10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A474K Murata GRM188R61A474K |
+| C7-C11 | 5 | 0.22 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E224K TDK C1608X7R1E224K |
 
-| DESIGNATION         | QTY                 | DESCRIPTION                                                          |
-|---------------------|---------------------|----------------------------------------------------------------------|
-| REQUIRED COMPONENTS | REQUIRED COMPONENTS | REQUIRED COMPONENTS                                                  |
-| JU1                 | 1                   | 3-pin header                                                         |
-| JU2                 | 1                   | 2-pin header                                                         |
-| L1, L2              | 0                   | Not installed, inductors                                             |
-| L3, L4              | 2                   | 0 I resistors (0805)                                                 |
-| L5                  | 1                   | Ferrite bead, 100 I at 100MHz, 50m I DCR, 3A (0603) TDK MPZ16085101A |
-| OUT-, OUT+,         | 2                   | Test points                                                          |
-| R1, R2              | 2                   | 22 I Q 5% resistors (0603)                                           |
-| U1                  | 1                   | Mono Class D amplifier (8 TDFN) Maxim MAX9830AETA+                   |
-| -                   | 2                   | Shunts                                                               |
-| -                   | 1                   | PCB: MAX9830A EVALUATION KIT+                                        |
-| OPTIONAL COMPONENTS | OPTIONAL COMPONENTS | OPTIONAL COMPONENTS                                                  |
-| L1, L2              | 2                   | 22 F H Q 20%, 0.7A inductors TOKO A915AY-220M                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| REQUIRED COMPONENTS | REQUIRED COMPONENTS | REQUIRED COMPONENTS |
+| JU1 | 1 | 3-pin header |
+| JU2 | 1 | 2-pin header |
+| L1, L2 | 0 | Not installed, inductors |
+| L3, L4 | 2 | 0 I resistors (0805) |
+| L5 | 1 | Ferrite bead, 100 I at 100MHz, 50m I DCR, 3A (0603) TDK MPZ16085101A |
+| OUT-, OUT+, | 2 | Test points |
+| R1, R2 | 2 | 22 I Q 5% resistors (0603) |
+| U1 | 1 | Mono Class D amplifier (8 TDFN) Maxim MAX9830AETA+ |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX9830A EVALUATION KIT+ |
+| OPTIONAL COMPONENTS | OPTIONAL COMPONENTS | OPTIONAL COMPONENTS |
+| L1, L2 | 2 | 22 F H Q 20%, 0.7A inductors TOKO A915AY-220M |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -57,11 +57,11 @@ The MAX9830A evaluation kit (EV kit) is a fully assembled and tested circuit boa
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| TOKO America, Inc.                     | 847-297-0070 | www.tokoam.com              |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX9830A when contacting these component suppliers.
 
@@ -89,19 +89,19 @@ Jumper JU2 provides the option to select between a differential or single-ended 
 
 ## Table 1. Shutdown Input (JU1)
 
-| SHUNT POSITION   | SHDN PIN         | AMPLIFIER   |
-|------------------|------------------|-------------|
-| 1-2*             | Connected to VDD | Enabled     |
-| 2-3              | Connected to GND | Disabled    |
+| SHUNT POSITION | SHDN PIN | AMPLIFIER |
+| - | - | - |
+| 1-2* | Connected to VDD | Enabled |
+| 2-3 | Connected to GND | Disabled |
 
 * Default position.
 
 ## Table 2. JU2 Settings
 
-| SHUNT POSITION   | IN- PIN                                                | INPUT MODE          |
-|------------------|--------------------------------------------------------|---------------------|
-| Installed*       | Connected to GND                                       | Single- ended input |
-| Not installed    | Connected to user-supplied negative differential input | Differential input  |
+| SHUNT POSITION | IN- PIN | INPUT MODE |
+| - | - | - |
+| Installed* | Connected to GND | Single- ended input |
+| Not installed | Connected to user-supplied negative differential input | Differential input |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -84,12 +84,12 @@ The  EV  Kit  includes  an  EN/UVLO  PCB  pad  to  monitor and program the EN/UV
 
 Table 1. Enable Control (EN/UVLO) (J1) Jumper Settings
 
-| SHUNT POSITION   | EN/UVLO PIN                                      | VOUT                    |
-|------------------|--------------------------------------------------|-------------------------|
-| J1               |                                                  |                         |
-| 1-2              | Connected to V IN                                | Always Enabled          |
-| 2-3              | Connected to GND                                 | Always Disabled         |
-| Open*            | Connected to midpoint of R1, R2 resistor-divider | Enabled at V IN ≥ 15.5V |
+| SHUNT POSITION | EN/UVLO PIN | VOUT |
+| - | - | - |
+| J1 |  |  |
+| 1-2 | Connected to V IN | Always Enabled |
+| 2-3 | Connected to GND | Always Disabled |
+| Open* | Connected to midpoint of R1, R2 resistor-divider | Enabled at V IN ≥ 15.5V |
 
 *Default position.
 
@@ -113,11 +113,11 @@ Table 1. Enable Control (EN/UVLO) (J1) Jumper Settings
 
 ## Component Suppliers
 
-| SUPPLIER         | WEBSITE           |
-|------------------|-------------------|
+| SUPPLIER | WEBSITE |
+| - | - |
 | Wurth Electronik | www.we-online.com |
-| Murata Americas  | www.murata.com    |
-| Panasonic Corp.  | www.panasonic.com |
+| Murata Americas | www.murata.com |
+| Panasonic Corp. | www.panasonic.com |
 
 Note: Indicate that you are using the MAX17681A when contacting these component suppliers.
 
@@ -125,9 +125,9 @@ Note: Indicate that you are using the MAX17681A when contacting these component 
 
 ## Ordering Information
 
-| PART             | TYPE   |
-|------------------|--------|
-| MAX17681AEVKITD# | EVKIT  |
+| PART | TYPE |
+| - | - |
+| MAX17681AEVKITD# | EVKIT |
 
 #Denotes RoHS compliant.
 
@@ -135,15 +135,15 @@ Note: Indicate that you are using the MAX17681A when contacting these component 
 
 ## MAX17681A EV Kit Bill of Materials
 
-| Mfctr PN-4          |                                             | TAIYO YUDEN EMK107B7105KA                  |                                                   |                                                   |                                                                                                                                           |                                                   |                                                                                                       |                                                                    |                                                                                 |                                                               |                                                         |                                                                                           |                         |                                                                     |                                               |                                 |                            |                             |                                                                                                              |                               |                         |
-|---------------------|---------------------------------------------|--------------------------------------------|---------------------------------------------------|---------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------|-------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------|---------------------------------------------------------------------------------|---------------------------------------------------------------|---------------------------------------------------------|-------------------------------------------------------------------------------------------|-------------------------|---------------------------------------------------------------------|-----------------------------------------------|---------------------------------|----------------------------|-----------------------------|--------------------------------------------------------------------------------------------------------------|-------------------------------|-------------------------|
-| Mfctr PN-3          | Murata GRM31MR71H105KA88                    | TDK C1608X7R1C105K                         |                                                   |                                                   |                                                                                                                                           |                                                   |                                                                                                       |                                                                    |                                                                                 |                                                               |                                                         |                                                                                           |                         |                                                                     |                                               |                                 |                            |                             |                                                                                                              |                               |                         |
-| Mfctr PN-2          | KEMET C1206C105K5RAC                        | KEMET C0603C105K4RAC                       |                                                   | KEMET C0402C823K4RAC                              | 681JNP                                                                                                                                    | TAIYO YUDEN UMK316B7225K                          |                                                                                                       | KEMET C0402C103K5RAC                                               |                                                                                 |                                                               |                                                         | CRCW040278K7FK                                                                            | PANASONIC ERJ-2RKF4021X |                                                                     |                                               |                                 |                            | VENKEL LTD CR0402-16W-      | 5902FT SUMIDA CEP810-10348- T050                                                                             |                               |                         |
-| Mfctr PN-1          | Murata GRM31CR71H105KA61                    | Murata GRM188R71C105KA12                   | Murata GRM155R71E333KA88                          | Murata GRM155R71C823K                             | Murata GRM1555C1H681JA01 Murata GRM31CR71C106KAC7                                                                                         | Murata GRM31CR71H475KA12 Murata GRM31CR71H225KA88 | Murata GRM155R71E104KE14                                                                              | Murata GRM155R71H103KA88                                           | Panasonic EEEFK1H220P AVX 1206SC102KAT Diode Inc. DFLS2100                      | SULLINS ELECTRONICS CORP PEC03SAAN VISHAY DALE CRCW04023M01FK | VISHAY DALE CRCW0402261KFK                              | VISHAY DALE PANASONIC ERJ-2RKF1052 VISHAY CRCW04024K02FK                                  | PANASONIC ERJ-2GEJ104X  | VISHAY DALE CRCW0402115KFK                                          | VISHAY DALE CRCW040222K0FK                    | VISHAY DALE CRCW040222R0FK      | VISHAY DALE CRCW0402232KFK | VISHAY DALE CRCW0402432KFK  | VISHAY DALE CRCW040259K0FK WURTH ELECTRONICS INC. 750342878                                                  | MAX17681AATB+ MAX17651AZT+    | Diode Inc. TL431BW5     |
-| Des Qty Description | 1 1µF±10%, 50V,X7R Ceramic capacitor (1206) | 1 1µF±10% 16V X7R Ceramic capacitor (0603) | 1 0.033UFnF±10%,25V, X7R ceramic capacitor (0402) | 1 0.082UFnF±10%,16V, X7R ceramic capacitor (0402) | 1 680pF±5%,50V,COG ceramic capacitor (0402) 1 10uF±10%,16V, X7R ceramic capacitor (1206) C8 2 4.7uF±10%,50V, X7R ceramic capacitor (1206) | 1 2.2uF±10%,50V, X7R ceramic capacitor (1206)     | C10 1 0.1uF±10%, 25V, X7R ceramic capacitor(0402) C11 1 0.01uF±10%, 50V, X7R ceramic capacitor (0402) | C12 1 22uF, 20%, 50V, ALUMINUM ELECTROLYTIC CAPACITOR 6.60*6.60mm, | C13 1 1000pF±10%, 1500V, X7R ceramic capacitor (1206) D1 1 100V/2A, PowerDI®123 | 3-pin headers                                                 | R1 Ohm±1% resistor (0402) 1 261K Ohm±1% resistor (0402) | 1 78.7K Ohm±1% resistor (0402) 1 10.5kΩ ±1% resistor (0402) 1 4.025kΩ ±1% resistor (0402) |                         | 100kΩ ±5% resistor (0402) 1 OPEN (0402) 1 115kΩ ±1% resistor (0402) | ±1% resistor (0402) 1 22Ω ±1% resistor (0402) | R11 1 232kΩ ±1% resistor (0402) |                            | 1 432kΩ ±1% resistor (0402) | ±1% resistor (0402) 1 EP7, 8-pin SMT, 50μH,1.2A,(4-1):(6-7):(5-8)=1:1:1 MAX17681 TDFN10 3*2mm Iso buck DC-DC | converter 1 MAX17651 TSOT LDO | 1 Shunt regulator SOT25 |
-|                     |                                             |                                            |                                                   |                                                   |                                                                                                                                           |                                                   |                                                                                                       |                                                                    |                                                                                 | 1                                                             | 1 3.01M                                                 |                                                                                           |                         | 1                                                                   | 1 22kΩ                                        |                                 |                            |                             | 1 59kΩ                                                                                                       | 1                             |                         |
-|                     | C1                                          | C2                                         | C3                                                | C4                                                | C5 C6 C7,                                                                                                                                 | C9                                                |                                                                                                       |                                                                    |                                                                                 | J1                                                            | R2                                                      | R3 R4                                                                                     | R5                      | R6 R7                                                               | R8 R9                                         | R10                             |                            | R12                         | R13 T1                                                                                                       | U1                            | U2 U3                   |
-| S NO                | 1                                           | 2                                          | 3                                                 | 4                                                 | 5 6 7                                                                                                                                     | 8                                                 |                                                                                                       | 9 10                                                               | 11 12 13                                                                        | 14 15                                                         | 16                                                      | 17 18                                                                                     | 19                      | 20 21 22                                                            | 23                                            | 24                              | 25                         | 26                          | 27 28                                                                                                        | 29                            | 30 31                   |
+| Mfctr PN-4 |  | TAIYO YUDEN EMK107B7105KA |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Mfctr PN-3 | Murata GRM31MR71H105KA88 | TDK C1608X7R1C105K |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Mfctr PN-2 | KEMET C1206C105K5RAC | KEMET C0603C105K4RAC |  | KEMET C0402C823K4RAC | 681JNP | TAIYO YUDEN UMK316B7225K |  | KEMET C0402C103K5RAC |  |  |  | CRCW040278K7FK | PANASONIC ERJ-2RKF4021X |  |  |  |  | VENKEL LTD CR0402-16W- | 5902FT SUMIDA CEP810-10348- T050 |  |  |
+| Mfctr PN-1 | Murata GRM31CR71H105KA61 | Murata GRM188R71C105KA12 | Murata GRM155R71E333KA88 | Murata GRM155R71C823K | Murata GRM1555C1H681JA01 Murata GRM31CR71C106KAC7 | Murata GRM31CR71H475KA12 Murata GRM31CR71H225KA88 | Murata GRM155R71E104KE14 | Murata GRM155R71H103KA88 | Panasonic EEEFK1H220P AVX 1206SC102KAT Diode Inc. DFLS2100 | SULLINS ELECTRONICS CORP PEC03SAAN VISHAY DALE CRCW04023M01FK | VISHAY DALE CRCW0402261KFK | VISHAY DALE PANASONIC ERJ-2RKF1052 VISHAY CRCW04024K02FK | PANASONIC ERJ-2GEJ104X | VISHAY DALE CRCW0402115KFK | VISHAY DALE CRCW040222K0FK | VISHAY DALE CRCW040222R0FK | VISHAY DALE CRCW0402232KFK | VISHAY DALE CRCW0402432KFK | VISHAY DALE CRCW040259K0FK WURTH ELECTRONICS INC. 750342878 | MAX17681AATB+ MAX17651AZT+ | Diode Inc. TL431BW5 |
+| Des Qty Description | 1 1µF±10%, 50V,X7R Ceramic capacitor (1206) | 1 1µF±10% 16V X7R Ceramic capacitor (0603) | 1 0.033UFnF±10%,25V, X7R ceramic capacitor (0402) | 1 0.082UFnF±10%,16V, X7R ceramic capacitor (0402) | 1 680pF±5%,50V,COG ceramic capacitor (0402) 1 10uF±10%,16V, X7R ceramic capacitor (1206) C8 2 4.7uF±10%,50V, X7R ceramic capacitor (1206) | 1 2.2uF±10%,50V, X7R ceramic capacitor (1206) | C10 1 0.1uF±10%, 25V, X7R ceramic capacitor(0402) C11 1 0.01uF±10%, 50V, X7R ceramic capacitor (0402) | C12 1 22uF, 20%, 50V, ALUMINUM ELECTROLYTIC CAPACITOR 6.60*6.60mm, | C13 1 1000pF±10%, 1500V, X7R ceramic capacitor (1206) D1 1 100V/2A, PowerDI®123 | 3-pin headers | R1 Ohm±1% resistor (0402) 1 261K Ohm±1% resistor (0402) | 1 78.7K Ohm±1% resistor (0402) 1 10.5kΩ ±1% resistor (0402) 1 4.025kΩ ±1% resistor (0402) |  | 100kΩ ±5% resistor (0402) 1 OPEN (0402) 1 115kΩ ±1% resistor (0402) | ±1% resistor (0402) 1 22Ω ±1% resistor (0402) | R11 1 232kΩ ±1% resistor (0402) |  | 1 432kΩ ±1% resistor (0402) | ±1% resistor (0402) 1 EP7, 8-pin SMT, 50μH,1.2A,(4-1):(6-7):(5-8)=1:1:1 MAX17681 TDFN10 3*2mm Iso buck DC-DC | converter 1 MAX17651 TSOT LDO | 1 Shunt regulator SOT25 |
+|  |  |  |  |  |  |  |  |  |  | 1 | 1 3.01M |  |  | 1 | 1 22kΩ |  |  |  | 1 59kΩ | 1 |  |
+|  | C1 | C2 | C3 | C4 | C5 C6 C7, | C9 |  |  |  | J1 | R2 | R3 R4 | R5 | R6 R7 | R8 R9 | R10 |  | R12 | R13 T1 | U1 | U2 U3 |
+| S NO | 1 | 2 | 3 | 4 | 5 6 7 | 8 |  | 9 10 | 11 12 13 | 14 15 | 16 | 17 18 | 19 | 20 21 22 | 23 | 24 | 25 | 26 | 27 28 | 29 | 30 31 |
 
 ## Evaluates: MAX17681A for Isolated +7V or +5V Output Configuration
 
@@ -171,10 +171,10 @@ MAX17681A EV Kit-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION               | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------|-----------------|
-|                 0 | 3/17            | Initial release           | -               |
-|                 1 | 6/17            | Updated Bill of Materials |                 |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/17 | Initial release | - |
+| 1 | 6/17 | Updated Bill of Materials |  |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at w.maximintegrated.com.
 

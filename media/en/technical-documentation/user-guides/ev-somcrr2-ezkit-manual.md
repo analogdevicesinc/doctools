@@ -31,59 +31,59 @@ The EV-SOMCRR2-EZKIT evaluation board contains ESD (electrostatic discharge) sen
 
 ## Contents
 
-| Preface                                                                                                                                                                                                                                                                                                         |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Purpose of This Manual.................................................................................................................................1-1                                                                                                                                                      |
-| Manual Contents ...........................................................................................................................................1-1                                                                                                                                                  |
-| Technical Support ..........................................................................................................................................1-2                                                                                                                                                 |
-| Supported Tools.............................................................................................................................................1-2                                                                                                                                                 |
-| Product Information......................................................................................................................................1-3                                                                                                                                                    |
-| Analog Devices Website..............................................................................................................................1-3                                                                                                                                                         |
-| EngineerZone .............................................................................................................................................1-3                                                                                                                                                   |
-| Using the Board                                                                                                                                                                                                                                                                                                 |
-| Product Overview..........................................................................................................................................2-1                                                                                                                                                   |
-| Package Contents...........................................................................................................................................2-2                                                                                                                                                  |
-| Default Configuration ...................................................................................................................................2-3                                                                                                                                                    |
-| CrossCore Embedded Studio (CCES) Setup ..................................................................................................2-3                                                                                                                                                                    |
-| Debug Agent..................................................................................................................................................2-3                                                                                                                                                |
-| Power-On-Self Test........................................................................................................................................2-4                                                                                                                                                   |
-| Reference Design Information .......................................................................................................................2-4                                                                                                                                                         |
-| Automotive Audio Bus A 2 B Interface.............................................................................................................2-4                                                                                                                                                            |
-| 25LC010AT - 1K SPI Serial EEPROM .........................................................................................................2-4                                                                                                                                                                   |
-| ADAU1966A - 16 Channel, High Performance, 192kHz, 24-Bit DAC .........................................................2-5                                                                                                                                                                                       |
-| ADAU1979 - Quad Analog-to-Digital Converter ..........................................................................................2-5                                                                                                                                                                       |
-| ADM3056E - Signal and Power Isolated CAN Transceiver............................................................................2-5                                                                                                                                                                             |
-| ADIN1300CCPZ- 10/100/1000 Ethernet Physical Layer .............................................................................2-6                                                                                                                                                                              |
-| IS25LX256 - 256M-bit Serial Octal Flash Memory .......................................................................................2-6                                                                                                                                                                       |
-| Hardware Reference                                                                                                                                                                                                                                                                                              |
+| Preface |
+| - |
+| Purpose of This Manual.................................................................................................................................1-1 |
+| Manual Contents ...........................................................................................................................................1-1 |
+| Technical Support ..........................................................................................................................................1-2 |
+| Supported Tools.............................................................................................................................................1-2 |
+| Product Information......................................................................................................................................1-3 |
+| Analog Devices Website..............................................................................................................................1-3 |
+| EngineerZone .............................................................................................................................................1-3 |
+| Using the Board |
+| Product Overview..........................................................................................................................................2-1 |
+| Package Contents...........................................................................................................................................2-2 |
+| Default Configuration ...................................................................................................................................2-3 |
+| CrossCore Embedded Studio (CCES) Setup ..................................................................................................2-3 |
+| Debug Agent..................................................................................................................................................2-3 |
+| Power-On-Self Test........................................................................................................................................2-4 |
+| Reference Design Information .......................................................................................................................2-4 |
+| Automotive Audio Bus A 2 B Interface.............................................................................................................2-4 |
+| 25LC010AT - 1K SPI Serial EEPROM .........................................................................................................2-4 |
+| ADAU1966A - 16 Channel, High Performance, 192kHz, 24-Bit DAC .........................................................2-5 |
+| ADAU1979 - Quad Analog-to-Digital Converter ..........................................................................................2-5 |
+| ADM3056E - Signal and Power Isolated CAN Transceiver............................................................................2-5 |
+| ADIN1300CCPZ- 10/100/1000 Ethernet Physical Layer .............................................................................2-6 |
+| IS25LX256 - 256M-bit Serial Octal Flash Memory .......................................................................................2-6 |
+| Hardware Reference |
 | System Architecture .......................................................................................................................................3-1 Software-Controlled Switches (SoftConfig)....................................................................................................3-3 |
 
-| Overview of SoftConfig..............................................................................................................................3-3                                                                                     |
-|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| SoftConfig on the Board.............................................................................................................................3-6                                                                                     |
-| Programming SoftConfig Switches .............................................................................................................3-6                                                                                            |
-| Switches.........................................................................................................................................................3-9                                                                        |
-| Reset Pushbutton ( RESET) .....................................................................................................................3-10                                                                                         |
-| GPIO Pushbuttons ( PB1, PB2, PB3, PB4) ....................................................................................3-10                                                                                                             |
-| JTAG Interface ( S11)..............................................................................................................................3-10                                                                                     |
-| Jumpers .......................................................................................................................................................3-11                                                                         |
-| DAC Clock( P36) ....................................................................................................................................3-11                                                                                    |
-| HADC ( P4 and P5)............................................................................................................................3-11                                                                                           |
-| LEDs ...........................................................................................................................................................3-12                                                                        |
-| A 2 B Interface LEDs ( DS7, DS8, DS9, DS10, DS11, DS12) ....................................................3-12                                                                                                                            |
+| Overview of SoftConfig..............................................................................................................................3-3 |
+| - |
+| SoftConfig on the Board.............................................................................................................................3-6 |
+| Programming SoftConfig Switches .............................................................................................................3-6 |
+| Switches.........................................................................................................................................................3-9 |
+| Reset Pushbutton ( RESET) .....................................................................................................................3-10 |
+| GPIO Pushbuttons ( PB1, PB2, PB3, PB4) ....................................................................................3-10 |
+| JTAG Interface ( S11)..............................................................................................................................3-10 |
+| Jumpers .......................................................................................................................................................3-11 |
+| DAC Clock( P36) ....................................................................................................................................3-11 |
+| HADC ( P4 and P5)............................................................................................................................3-11 |
+| LEDs ...........................................................................................................................................................3-12 |
+| A 2 B Interface LEDs ( DS7, DS8, DS9, DS10, DS11, DS12) ....................................................3-12 |
 | GPIO ( DS1, DS2, DS3, DS4, DS5, DS6, PB1_LED, PB2_LED, PB3_LED, PB4_LED ).. ...........................................................................................................................................................3-12 |
-| Reset ( DS23) ...........................................................................................................................................3-13                                                                               |
-| Connectors ..................................................................................................................................................3-13                                                                           |
-| SoM 2.0 Interface Connection ( SOMA, SOMB) .....................................................................................3-14                                                                                                        |
-| Audio Input/Output ( P13, P15, P16)..............................................................................................3-16                                                                                                       |
-| Audio Output ( P11, P12, P13, P14) ............................................................................................3-17                                                                                                         |
-| S/PDIF Digital ( J1, J2) ......................................................................................................................3-17                                                                                         |
-| S/PDIF Optical Tx/RX ( M1, M2)..........................................................................................................3-17                                                                                                |
-| MLB ( P38, P42) .................................................................................................................................3-17                                                                                       |
-| Sigma Studio ( P30, P31) .....................................................................................................................3-17                                                                                          |
-| A 2 B ( J4, J5, P3, P4) .....................................................................................................................3-17                                                                                           |
-| Ethernet 10/100/1000 ( P1, P2) ...........................................................................................................3-18                                                                                              |
-| Power Plug ( P7) ......................................................................................................................................3-18                                                                                 |
+| Reset ( DS23) ...........................................................................................................................................3-13 |
+| Connectors ..................................................................................................................................................3-13 |
+| SoM 2.0 Interface Connection ( SOMA, SOMB) .....................................................................................3-14 |
+| Audio Input/Output ( P13, P15, P16)..............................................................................................3-16 |
+| Audio Output ( P11, P12, P13, P14) ............................................................................................3-17 |
+| S/PDIF Digital ( J1, J2) ......................................................................................................................3-17 |
+| S/PDIF Optical Tx/RX ( M1, M2)..........................................................................................................3-17 |
+| MLB ( P38, P42) .................................................................................................................................3-17 |
+| Sigma Studio ( P30, P31) .....................................................................................................................3-17 |
+| A 2 B ( J4, J5, P3, P4) .....................................................................................................................3-17 |
+| Ethernet 10/100/1000 ( P1, P2) ...........................................................................................................3-18 |
+| Power Plug ( P7) ......................................................................................................................................3-18 |
 
 ## 1 Preface
 
@@ -379,16 +379,16 @@ The Default Processor Interface Availability table lists the processor and board
 
 Table 3-1: Default Processor Interface Availability
 
-| Interface            | Availability by Default   |
-|----------------------|---------------------------|
-| SPDIF Analog         | Disabled                  |
-| SPDIF Digital        | Disabled                  |
-| ADAU1966 Reset       | Enabled                   |
-| ADAU19179_A Reset    | Enabled                   |
-| ADAU19179_B Reset    | Enabled                   |
-| ADC1 Route           | Connected to SOM A        |
-| ADC2 Route           | Connected to SOM A        |
-| Push Buttons Enabled | Enabled                   |
+| Interface | Availability by Default |
+| - | - |
+| SPDIF Analog | Disabled |
+| SPDIF Digital | Disabled |
+| ADAU1966 Reset | Enabled |
+| ADAU19179_A Reset | Enabled |
+| ADAU19179_B Reset | Enabled |
+| ADC1 Route | Connected to SOM A |
+| ADC2 Route | Connected to SOM A |
+| Push Buttons Enabled | Enabled |
 
 ## Programming SoftConfig Switches
 
@@ -404,59 +404,59 @@ Table below Output Signals of ADP5587-1 GPIO Expander (U8) show the output signa
 
 Table 3-2: Output Signals of ADP5587-1 GPIO Extender (U8) for SOM A
 
-| Con- nec- tion   | Signal Name               | Description                     | FET           | Processor Signal (if applicable)   | Connected   | Default   |
-|------------------|---------------------------|---------------------------------|---------------|------------------------------------|-------------|-----------|
-| R0               | ETH0_RESET*               | ADIN1300 Reset                  |               | None                               | U1          | High      |
-| R1               | SPDIF1_EN                 | SPDIF1 Enable                   | U67           | None                               | M1          | High      |
-| R2               | ADAU1966A_R ESET_SOM_A    | ADAU1966A DAC Reset             |               | None                               | U33         | High      |
-| R3               | ADAU1979_A_ RESET_SOM_A   | ADAU1979 A Reset                |               | None                               | U18         | High      |
-| R4               | ADAU19179_B _RESET_SOM_ A | ADAU1979 B Reset                |               | None                               | U19         | High      |
-| R5               | PUSHBUTTON_ A_EN          | Enable Pushbuttons on SOM A     | U7            |                                    |             | High      |
-| R6               | SPDIF1_OPT_ EN            | Enables SPDIF Optical on SOM A  | U74           |                                    | M1          | High      |
-| R0               | SPDIF1_COAX _EN           | Enables SPDIF COAX on SOM A     | U74           |                                    | U70         | High      |
-| C0               | ADC1_ROUTE                | Sets which SOM ADC1 is rout- ed | U34, U35      |                                    | U18         | High      |
-| C1               | ADC2_ROUTE                | Sets which SOM ADC2 is rout- ed | U36, U37      |                                    | U19         | High      |
-| C2               | DAC Route                 | Sets which SOM DAC is routed    | U38, U39, U40 |                                    | U33         | High      |
+| Con- nec- tion | Signal Name | Description | FET | Processor Signal (if applicable) | Connected | Default |
+| - | - | - | - | - | - | - |
+| R0 | ETH0_RESET* | ADIN1300 Reset |  | None | U1 | High |
+| R1 | SPDIF1_EN | SPDIF1 Enable | U67 | None | M1 | High |
+| R2 | ADAU1966A_R ESET_SOM_A | ADAU1966A DAC Reset |  | None | U33 | High |
+| R3 | ADAU1979_A_ RESET_SOM_A | ADAU1979 A Reset |  | None | U18 | High |
+| R4 | ADAU19179_B _RESET_SOM_ A | ADAU1979 B Reset |  | None | U19 | High |
+| R5 | PUSHBUTTON_ A_EN | Enable Pushbuttons on SOM A | U7 |  |  | High |
+| R6 | SPDIF1_OPT_ EN | Enables SPDIF Optical on SOM A | U74 |  | M1 | High |
+| R0 | SPDIF1_COAX _EN | Enables SPDIF COAX on SOM A | U74 |  | U70 | High |
+| C0 | ADC1_ROUTE | Sets which SOM ADC1 is rout- ed | U34, U35 |  | U18 | High |
+| C1 | ADC2_ROUTE | Sets which SOM ADC2 is rout- ed | U36, U37 |  | U19 | High |
+| C2 | DAC Route | Sets which SOM DAC is routed | U38, U39, U40 |  | U33 | High |
 
 Table 3-2: Output Signals of ADP5587-1 GPIO Extender (U8) for SOM A (Continued)
 
-| Con- nec- tion   | Signal Name   | Description                                                               | FET      | Processor Signal (if applicable)               | Connected                             | Default   |
-|------------------|---------------|---------------------------------------------------------------------------|----------|------------------------------------------------|---------------------------------------|-----------|
-| C3               | DAI1_ROUTE    | Route DAI1 signals between A2B connectors or between SOM A and B modules. | U45, U47 | DAI1_PIN17, DAI1_PIN18, DAI1_PIN19, DAI1_PIN20 | SOM A2B Connector s or SOM A to SOM B | High      |
-| C4               | QSPI_ROUTE    | Route SQPI signals between A2B connectors or between SOM A and B modules. | U46, U48 | QSPI_CLK, QSPI_CITO, QSPI_COTI, QSPI_SEL1      | SOM A2B Connector s or SOM A to SOM B | High      |
-| C5               | A2B1_IO1      | A2B1 IO1 Signal.                                                          |          |                                                |                                       | High      |
-| C6               | A2B1_IO1      | A2B1 IO2 Signal.                                                          |          |                                                |                                       | High      |
-| C7               | A2B1_IO7      | A2B1 IO7 Signal.                                                          |          |                                                |                                       | High      |
-| C8               | A2B2_IO1      | A2B2 IO1 Signal.                                                          |          |                                                |                                       | High      |
-| C9               | A2B2_IO2      | A2B2 IO2 Signal.                                                          |          |                                                |                                       | High      |
+| Con- nec- tion | Signal Name | Description | FET | Processor Signal (if applicable) | Connected | Default |
+| - | - | - | - | - | - | - |
+| C3 | DAI1_ROUTE | Route DAI1 signals between A2B connectors or between SOM A and B modules. | U45, U47 | DAI1_PIN17, DAI1_PIN18, DAI1_PIN19, DAI1_PIN20 | SOM A2B Connector s or SOM A to SOM B | High |
+| C4 | QSPI_ROUTE | Route SQPI signals between A2B connectors or between SOM A and B modules. | U46, U48 | QSPI_CLK, QSPI_CITO, QSPI_COTI, QSPI_SEL1 | SOM A2B Connector s or SOM A to SOM B | High |
+| C5 | A2B1_IO1 | A2B1 IO1 Signal. |  |  |  | High |
+| C6 | A2B1_IO1 | A2B1 IO2 Signal. |  |  |  | High |
+| C7 | A2B1_IO7 | A2B1 IO7 Signal. |  |  |  | High |
+| C8 | A2B2_IO1 | A2B2 IO1 Signal. |  |  |  | High |
+| C9 | A2B2_IO2 | A2B2 IO2 Signal. |  |  |  | High |
 
 Table 3-3: Output Signals of ADP5587-1 GPIO Extender (U51) for SOM B
 
-| Con- nec- tion   | Signal Name               | Description                    | FET   | Processor Signal (if applicable)   | Connected   | Default   |
-|------------------|---------------------------|--------------------------------|-------|------------------------------------|-------------|-----------|
-| R0               | ETH0_RESET*               | ADIN1300 Reset                 |       | None                               | U2          | High      |
-| R1               | SPDIF2_EN                 | SPDIF2 Enable                  | U69   | None                               | M2          | High      |
-| R2               | ADAU1966A_R ESET_SOM_B    | ADAU1966A DAC Reset            |       | None                               | U33         | High      |
-| R3               | ADAU1979_A_ RESET_SOM_B   | ADAU1979 B Reset               |       | None                               | U18         | High      |
-| R4               | ADAU19179_B _RESET_SOM_ B | ADAU1979 B Reset               |       | None                               | U19         | High      |
-| R5               | PUSHBUTTON_ B_EN          | Enable Pushbuttons on SOM B    | U7    |                                    |             | High      |
-| R6               | SPDIF2_OPT_ EN            | Enables SPDIF Optical on SOM B | U75   | DAI0_PIN19, DAI0_PIN20             | M2          | High      |
-| R0               | SPDIF2_COAX _EN           | Enables SPDIF COAX on SOM B    | U75   | DAI0_PIN19, DAI0_PIN20             | U72         | High      |
-| C0               |                           |                                |       |                                    |             |           |
+| Con- nec- tion | Signal Name | Description | FET | Processor Signal (if applicable) | Connected | Default |
+| - | - | - | - | - | - | - |
+| R0 | ETH0_RESET* | ADIN1300 Reset |  | None | U2 | High |
+| R1 | SPDIF2_EN | SPDIF2 Enable | U69 | None | M2 | High |
+| R2 | ADAU1966A_R ESET_SOM_B | ADAU1966A DAC Reset |  | None | U33 | High |
+| R3 | ADAU1979_A_ RESET_SOM_B | ADAU1979 B Reset |  | None | U18 | High |
+| R4 | ADAU19179_B _RESET_SOM_ B | ADAU1979 B Reset |  | None | U19 | High |
+| R5 | PUSHBUTTON_ B_EN | Enable Pushbuttons on SOM B | U7 |  |  | High |
+| R6 | SPDIF2_OPT_ EN | Enables SPDIF Optical on SOM B | U75 | DAI0_PIN19, DAI0_PIN20 | M2 | High |
+| R0 | SPDIF2_COAX _EN | Enables SPDIF COAX on SOM B | U75 | DAI0_PIN19, DAI0_PIN20 | U72 | High |
+| C0 |  |  |  |  |  |  |
 
 Table 3-3: Output Signals of ADP5587-1 GPIO Extender (U51) for SOM B (Continued)
 
-| Con- nec- tion   | Signal Name   | Description      | FET   | Processor Signal (if applicable)   | Connected   | Default   |
-|------------------|---------------|------------------|-------|------------------------------------|-------------|-----------|
-| C1               |               |                  |       |                                    |             |           |
-| C2               |               |                  |       |                                    |             |           |
-| C3               |               |                  |       |                                    |             |           |
-| C4               |               |                  |       |                                    |             |           |
-| C5               | A2B1_IO1      | A2B1 IO1 Signal. |       |                                    |             | High      |
-| C6               | A2B1_IO1      | A2B1 IO2 Signal. |       |                                    |             | High      |
-| C7               | A2B1_IO7      | A2B1 IO7 Signal. |       |                                    |             | High      |
-| C8               | A2B2_IO1      | A2B2 IO1 Signal. |       |                                    |             | High      |
-| C9               | A2B2_IO2      | A2B2 IO2 Signal. |       |                                    |             | High      |
+| Con- nec- tion | Signal Name | Description | FET | Processor Signal (if applicable) | Connected | Default |
+| - | - | - | - | - | - | - |
+| C1 |  |  |  |  |  |  |
+| C2 |  |  |  |  |  |  |
+| C3 |  |  |  |  |  |  |
+| C4 |  |  |  |  |  |  |
+| C5 | A2B1_IO1 | A2B1 IO1 Signal. |  |  |  | High |
+| C6 | A2B1_IO1 | A2B1 IO2 Signal. |  |  |  | High |
+| C7 | A2B1_IO7 | A2B1 IO7 Signal. |  |  |  | High |
+| C8 | A2B2_IO1 | A2B2 IO1 Signal. |  |  |  | High |
+| C9 | A2B2_IO2 | A2B2 IO2 Signal. |  |  |  | High |
 
 ## Switches
 
@@ -482,52 +482,52 @@ The JTAG Interface switch enables/disables the on-board debug agent. When in the
 
 Table 3-4: Debug Agent Enable
 
-| Location   | Position   |
-|------------|------------|
-| SW11.1     | ON         |
-| SW11.2     | ON         |
-| SW11.3     | ON         |
-| SW11.4     | ON         |
-| SW11.5     | ON         |
-| SW11.6     | ON         |
-| SW11.7     | OFF        |
-| SW11.8     | OFF        |
+| Location | Position |
+| - | - |
+| SW11.1 | ON |
+| SW11.2 | ON |
+| SW11.3 | ON |
+| SW11.4 | ON |
+| SW11.5 | ON |
+| SW11.6 | ON |
+| SW11.7 | OFF |
+| SW11.8 | OFF |
 
 Table 3-5: Debug Agent Disable
 
-| Location   | Position   |
-|------------|------------|
-| SW11.1     | OFF        |
-| SW11.2     | OFF        |
-| SW11.3     | OFF        |
-| SW11.4     | OFF        |
-| SW11.5     | OFF        |
-| SW11.6     | OFF        |
-| SW11.7     | OFF        |
-| SW11.8     | OFF        |
+| Location | Position |
+| - | - |
+| SW11.1 | OFF |
+| SW11.2 | OFF |
+| SW11.3 | OFF |
+| SW11.4 | OFF |
+| SW11.5 | OFF |
+| SW11.6 | OFF |
+| SW11.7 | OFF |
+| SW11.8 | OFF |
 
 The EV-SOMCRR2-EZKIT has a JTAG routing circuit that can routing the Debug Agent (or emulator) to SOM A or SOM B, or Daisy Chain them both into the same route.
 
 Table 3-6: JTAG Routing Direct to SOM A
 
-| Location   | Position   |
-|------------|------------|
-| S1         | 1-2        |
-| S2         | 1-2        |
+| Location | Position |
+| - | - |
+| S1 | 1-2 |
+| S2 | 1-2 |
 
 Table 3-7: JTAG Routing Direct to SOM B
 
-| Location   | Position   |
-|------------|------------|
-| S1         | 1-2        |
-| S2         | 2-3        |
+| Location | Position |
+| - | - |
+| S1 | 1-2 |
+| S2 | 2-3 |
 
 Table 3-8: JTAG Routing Daisy Chain
 
-| Location   | Position   |
-|------------|------------|
-| S1         | 2-3        |
-| S2         | 1-2        |
+| Location | Position |
+| - | - |
+| S1 | 2-3 |
+| S2 | 1-2 |
 
 ## Jumpers
 
@@ -541,19 +541,19 @@ The DAC Clock jumper connects 24.576 MHz to the MCLKI of the ADAU1966A DAC. This
 
 The HADC jumper is used to connect the HADC of the processor to various voltages using jumper wires.
 
-| P4 Jumper   | Voltage   |
-|-------------|-----------|
-| 1 and 2     | GND       |
-| 3 and 4     | GND       |
-| 5 and 6     | GND       |
-| 7 and 8     | GND       |
-| 9 and 10    | GND       |
+| P4 Jumper | Voltage |
+| - | - |
+| 1 and 2 | GND |
+| 3 and 4 | GND |
+| 5 and 6 | GND |
+| 7 and 8 | GND |
+| 9 and 10 | GND |
 
-| P4 Jumper   | Voltage   |
-|-------------|-----------|
-| 11 and 12   | GND       |
-| 13 and 14   | GND       |
-| 15 and 16   | GND       |
+| P4 Jumper | Voltage |
+| - | - |
+| 11 and 12 | GND |
+| 13 and 14 | GND |
+| 15 and 16 | GND |
 
 ## LEDs
 
@@ -573,18 +573,18 @@ The A 2 B Interface LEDs are driven by the connected A2B daughter card on the A2
 
 Table 3-9: GPIO LEDs
 
-| Reference Designator   | Programmable Flag Pin   |
-|------------------------|-------------------------|
-| DS1                    | MLB_CLK_SOM_A           |
-| DS2                    | MLB_SIG_SOM_A           |
-| DS3                    | MLB_DAT_SOM_A           |
-| PB1_LED                | PB1_LED                 |
-| PB2_LED                | PB2_LED                 |
-| DS4                    | MLB_CLK_SOM_B           |
-| DS5                    | MLB_SIG_SOM_B           |
-| DS6                    | MLB_DAT_SOM_B           |
-| PB3_LED                | PB3_LED                 |
-| PB4_LED                | PB4_LED                 |
+| Reference Designator | Programmable Flag Pin |
+| - | - |
+| DS1 | MLB_CLK_SOM_A |
+| DS2 | MLB_SIG_SOM_A |
+| DS3 | MLB_DAT_SOM_A |
+| PB1_LED | PB1_LED |
+| PB2_LED | PB2_LED |
+| DS4 | MLB_CLK_SOM_B |
+| DS5 | MLB_SIG_SOM_B |
+| DS6 | MLB_DAT_SOM_B |
+| PB3_LED | PB3_LED |
+| PB4_LED | PB4_LED |
 
 ## Reset ( DS23)
 
@@ -608,94 +608,94 @@ The SoM 2.0 Interface Connector is a PCB Finger Edge connector designs to connec
 
 Table 3-10: SoM 2.0 Interface (Finger Edge)
 
-| Pin   | Signal           |   Pin | Signal     |   Pin | Signal   |   Pin | Signal   |   Pin | Signal   |
-|-------|------------------|-------|------------|-------|----------|-------|----------|-------|----------|
-| E1    | VDD_SOM +5V      |    57 | DAI1_PIN04 |   117 | PC_07    |   177 |          |   237 | PG_14    |
-| E2    | VDD_SOM +5V      |    58 | DAI1_PIN14 |   118 | PC_12    |   178 | PD_06    |   238 | GND      |
-| E3    | GND              |    59 | DAI1_PIN05 |   119 | PB_09    |   179 |          |   239 | PG_15    |
-| E4    | GND              |    60 | DAI1_PIN15 |   120 | PC_14    |   180 | GND      |   240 |          |
-| 1     | TRACE0_CLK       |    61 | DAI1_PIN06 |   121 | GND      |   181 | GND      |   241 | PH_00    |
-| 2     | XSPI1_DQS_RW DS* |    62 | DAI1_PIN16 |   122 | PC_13    |   182 | PD_09    |   242 |          |
-| 3     | TRACE0_D00       |    63 | DAI1_PIN07 |   123 | PG_01    |   183 |          |   243 | BMODE0   |
-| 4     | XSPI1_COTI_D0    |    64 | DAI1_PIN17 |   124 | GND      |   184 | PD_08    |   244 |          |
-| 5     | TRACE0_D01       |    65 | DAI1_PIN08 |   125 | PG_00    |   185 |          |   245 | BMODE1   |
-| 6     | XSPI1_CITO_D1    |    66 | DAI1_PIN18 |   126 | N/A      |   186 | GND      |   246 |          |
-| 7     | TRACE0_D02       |    67 | DAI1_PIN09 |   127 | N/A      |   187 |          |   247 | BMODE2   |
-| 8     | XSPI1_D2         |    68 | DAI1_PIN19 |   128 | N/A      |   188 | PA_00    |   248 |          |
+| Pin | Signal | Pin | Signal | Pin | Signal | Pin | Signal | Pin | Signal |
+| - | - | - | - | - | - | - | - | - | - |
+| E1 | VDD_SOM +5V | 57 | DAI1_PIN04 | 117 | PC_07 | 177 |  | 237 | PG_14 |
+| E2 | VDD_SOM +5V | 58 | DAI1_PIN14 | 118 | PC_12 | 178 | PD_06 | 238 | GND |
+| E3 | GND | 59 | DAI1_PIN05 | 119 | PB_09 | 179 |  | 239 | PG_15 |
+| E4 | GND | 60 | DAI1_PIN15 | 120 | PC_14 | 180 | GND | 240 |  |
+| 1 | TRACE0_CLK | 61 | DAI1_PIN06 | 121 | GND | 181 | GND | 241 | PH_00 |
+| 2 | XSPI1_DQS_RW DS* | 62 | DAI1_PIN16 | 122 | PC_13 | 182 | PD_09 | 242 |  |
+| 3 | TRACE0_D00 | 63 | DAI1_PIN07 | 123 | PG_01 | 183 |  | 243 | BMODE0 |
+| 4 | XSPI1_COTI_D0 | 64 | DAI1_PIN17 | 124 | GND | 184 | PD_08 | 244 |  |
+| 5 | TRACE0_D01 | 65 | DAI1_PIN08 | 125 | PG_00 | 185 |  | 245 | BMODE1 |
+| 6 | XSPI1_CITO_D1 | 66 | DAI1_PIN18 | 126 | N/A | 186 | GND | 246 |  |
+| 7 | TRACE0_D02 | 67 | DAI1_PIN09 | 127 | N/A | 187 |  | 247 | BMODE2 |
+| 8 | XSPI1_D2 | 68 | DAI1_PIN19 | 128 | N/A | 188 | PA_00 | 248 |  |
 
 Table 3-10: SoM 2.0 Interface (Finger Edge) (Continued)
 
-|   Pin | Signal      |   Pin | Signal     |   Pin | Signal          |   Pin | Signal   |   Pin | Signal            |
-|-------|-------------|-------|------------|-------|-----------------|-------|----------|-------|-------------------|
-|     9 | TRACE0_D03  |    69 | DAI1_PIN10 |   129 | N/A             |   189 |          |   249 | BMODE3            |
-|    10 | XSPI1_D3    |    70 | DAI1_PIN20 |   130 | N/A             |   190 | PA_01    |   250 |                   |
-|    11 | TRACE0_D04  |    71 | GND        |   131 | N/A             |   191 | GND      |   251 | GND               |
-|    12 | XSPI1_D4    |    72 | GND        |   132 | N/A             |   192 | PA_02    |   252 |                   |
-|    13 | TRACE0_D05  |    73 | GND        |   133 | GND             |   193 | GND      |   253 | PF_04             |
-|    14 | XSPI1_D5    |    74 | HADC_VIN0  |   134 | GND             |   194 | PA_03    |   254 |                   |
-|    15 | TRACE0_D06  |    75 | PH_01      |   135 |                 |   195 |          |   255 | PF_05             |
-|    16 | XSPI1_D6    |    76 | HADC_VIN1  |   136 | JTG_TMS         |   196 | GND      |   256 |                   |
-|    17 | TRACE0_D07  |    77 | PG_02      |   137 |                 |   197 |          |   257 | PF_06             |
-|    18 | XSPI1_D7    |    78 | HADC_VIN2  |   138 | JTG_TCK         |   198 | PA_05    |   258 |                   |
-|    19 |             |    79 | PG_03      |   139 |                 |   199 |          |   259 | PF_07             |
-|    20 | XSPI1_SEL1* |    80 | HADC_VIN3  |   140 | JTG_TDO         |   200 | PA_04    |   260 |                   |
-|    21 | PD_04       |    81 | PG_08      |   141 |                 |   201 |          |   261 | PF_08             |
-|    22 | XSPI1_SEL2* |    82 | HADC_VIN4  |   142 | JTG_TDI         |   202 | PA_06    |   262 | CARRIER_DE- TECT* |
-|    23 | PB_07       |    83 | PG_09      |   143 |                 |   203 | GND      |   263 | PF_09             |
-|    24 | XSPI1_CLK*  |    84 | HADC_VIN5  |   144 | JTG_TRST*       |   204 | PA_07    |   264 | EEPROM_ID0        |
-|    25 | PB_08       |    85 | GND        |   145 | GND             |   205 |          |   265 | GND               |
-|    26 | XSPI1_CLK   |    86 | HADC_VIN6  |   146 | TARGET_RE- SET* |   206 | GND      |   266 | EEPROM_ID1        |
-|    27 | GND         |    87 | PG_04      |   147 |                 |   207 |          |   267 | PF_10             |
-|    28 | GND         |    88 | HADC_VIN7  |   148 | GND             |   208 | PH_07    |   268 | GND               |
-|    29 | DAI0_PIN01  |    89 | PG_06      |   149 |                 |   209 |          |   269 | PF_11             |
-|    30 | DAI0_PIN11  |    90 | GND        |   150 | PA_09           |   210 | PH_06    |   270 |                   |
-|    31 | DAI0_PIN02  |    91 | PG_07      |   151 |                 |   211 |          |   271 | PF_12             |
-|    32 | DAI0_OIN12  |    92 | PC_04      |   152 | PA_08           |   212 | PH_08    |   272 | GND               |
-|    33 | DAI0_PIN03  |    93 | PG_12      |   153 |                 |   213 | GND      |   273 | PF_13             |
-|    34 | DAI0_PIN13  |    94 | PC_00      |   154 | GND             |   214 | PH_09    |   274 | TARGET_RE- SET*   |
-|    35 | DAI0_PIN04  |    95 | PG_13      |   155 |                 |   215 |          |   275 | PF_14             |
-|    36 | DAI0_PIN14  |    96 | PC_01      |   156 | PA_11           |   216 | GND      |   276 | SYS_FAULT*        |
-|    37 | DAI0_PIN05  |    97 | GND        |   157 | GND             |   217 |          |   277 | PF_15             |
+| Pin | Signal | Pin | Signal | Pin | Signal | Pin | Signal | Pin | Signal |
+| - | - | - | - | - | - | - | - | - | - |
+| 9 | TRACE0_D03 | 69 | DAI1_PIN10 | 129 | N/A | 189 |  | 249 | BMODE3 |
+| 10 | XSPI1_D3 | 70 | DAI1_PIN20 | 130 | N/A | 190 | PA_01 | 250 |  |
+| 11 | TRACE0_D04 | 71 | GND | 131 | N/A | 191 | GND | 251 | GND |
+| 12 | XSPI1_D4 | 72 | GND | 132 | N/A | 192 | PA_02 | 252 |  |
+| 13 | TRACE0_D05 | 73 | GND | 133 | GND | 193 | GND | 253 | PF_04 |
+| 14 | XSPI1_D5 | 74 | HADC_VIN0 | 134 | GND | 194 | PA_03 | 254 |  |
+| 15 | TRACE0_D06 | 75 | PH_01 | 135 |  | 195 |  | 255 | PF_05 |
+| 16 | XSPI1_D6 | 76 | HADC_VIN1 | 136 | JTG_TMS | 196 | GND | 256 |  |
+| 17 | TRACE0_D07 | 77 | PG_02 | 137 |  | 197 |  | 257 | PF_06 |
+| 18 | XSPI1_D7 | 78 | HADC_VIN2 | 138 | JTG_TCK | 198 | PA_05 | 258 |  |
+| 19 |  | 79 | PG_03 | 139 |  | 199 |  | 259 | PF_07 |
+| 20 | XSPI1_SEL1* | 80 | HADC_VIN3 | 140 | JTG_TDO | 200 | PA_04 | 260 |  |
+| 21 | PD_04 | 81 | PG_08 | 141 |  | 201 |  | 261 | PF_08 |
+| 22 | XSPI1_SEL2* | 82 | HADC_VIN4 | 142 | JTG_TDI | 202 | PA_06 | 262 | CARRIER_DE- TECT* |
+| 23 | PB_07 | 83 | PG_09 | 143 |  | 203 | GND | 263 | PF_09 |
+| 24 | XSPI1_CLK* | 84 | HADC_VIN5 | 144 | JTG_TRST* | 204 | PA_07 | 264 | EEPROM_ID0 |
+| 25 | PB_08 | 85 | GND | 145 | GND | 205 |  | 265 | GND |
+| 26 | XSPI1_CLK | 86 | HADC_VIN6 | 146 | TARGET_RE- SET* | 206 | GND | 266 | EEPROM_ID1 |
+| 27 | GND | 87 | PG_04 | 147 |  | 207 |  | 267 | PF_10 |
+| 28 | GND | 88 | HADC_VIN7 | 148 | GND | 208 | PH_07 | 268 | GND |
+| 29 | DAI0_PIN01 | 89 | PG_06 | 149 |  | 209 |  | 269 | PF_11 |
+| 30 | DAI0_PIN11 | 90 | GND | 150 | PA_09 | 210 | PH_06 | 270 |  |
+| 31 | DAI0_PIN02 | 91 | PG_07 | 151 |  | 211 |  | 271 | PF_12 |
+| 32 | DAI0_OIN12 | 92 | PC_04 | 152 | PA_08 | 212 | PH_08 | 272 | GND |
+| 33 | DAI0_PIN03 | 93 | PG_12 | 153 |  | 213 | GND | 273 | PF_13 |
+| 34 | DAI0_PIN13 | 94 | PC_00 | 154 | GND | 214 | PH_09 | 274 | TARGET_RE- SET* |
+| 35 | DAI0_PIN04 | 95 | PG_13 | 155 |  | 215 |  | 275 | PF_14 |
+| 36 | DAI0_PIN14 | 96 | PC_01 | 156 | PA_11 | 216 | GND | 276 | SYS_FAULT* |
+| 37 | DAI0_PIN05 | 97 | GND | 157 | GND | 217 |  | 277 | PF_15 |
 
 Table 3-10: SoM 2.0 Interface (Finger Edge) (Continued)
 
-|   Pin | Signal     |   Pin | Signal   |   Pin | Signal   |   Pin | Signal   |   Pin | Signal   |
-|-------|------------|-------|----------|-------|----------|-------|----------|-------|----------|
-|    38 | DAI0_PIN15 |    98 | PC_02    |   158 | PA_10    |   218 |          |   278 | GND      |
-|    39 | DAI0_PIN06 |    99 | PG_05    |   159 |          |   219 |          |   279 | GND      |
-|    40 | DAI0_PIN16 |   100 | PC_03    |   160 | GND      |   220 |          |   280 | GND      |
-|    41 | DAI0_PIN07 |   101 | PG_11    |   161 |          |   221 |          |   281 | GND      |
-|    42 | DAI0_PIN17 |   102 | PC_05    |   162 | PA_13    |   222 |          |       |          |
-|    43 | DAI0_PIN08 |   103 | PG_10    |   163 |          |   223 | GND      |       |          |
-|    44 | DAI0_PIN18 |   104 | PC_06    |   164 | PA_12    |   224 |          |       |          |
-|    45 | DAI0_PIN09 |   105 | PH_02    |   165 |          |   225 | PA_15    |       |          |
-|    46 | DAI0_PIN19 |   106 | PC_07    |   166 | GND      |   226 |          |       |          |
-|    47 | DAI0_PIN10 |   107 | PH_03    |   167 |          |   227 | PA_14    |       |          |
-|    48 | DAI0_PIN20 |   108 | PC_08    |   168 | PB_06    |   228 |          |       |          |
-|    49 | GND        |   109 | GND      |   169 | GND      |   229 | GND      |       |          |
-|    50 | GND        |   110 | GND      |   170 | PB_05    |   230 |          |       |          |
-|    51 | DAI1_PIN01 |   111 | PH_05    |   171 |          |   231 | PB_01    |       |          |
-|    52 | DAI1_PIN11 |   112 | PC_09    |   172 | PB_04    |   232 |          |       |          |
-|    53 | DAI1_PIN02 |   113 | PH_04    |   173 |          |   233 | PB_00    |       |          |
-|    54 | DAI1_PIN12 |   114 | PC_10    |   174 | GND      |   234 |          |       |          |
-|    55 | DAI1_PIN03 |   115 | PC_06    |   175 |          |   235 | GND      |       |          |
-|    56 | DAI1_PIN13 |   116 | PC_11    |   176 | PD_07    |   236 |          |       |          |
+| Pin | Signal | Pin | Signal | Pin | Signal | Pin | Signal | Pin | Signal |
+| - | - | - | - | - | - | - | - | - | - |
+| 38 | DAI0_PIN15 | 98 | PC_02 | 158 | PA_10 | 218 |  | 278 | GND |
+| 39 | DAI0_PIN06 | 99 | PG_05 | 159 |  | 219 |  | 279 | GND |
+| 40 | DAI0_PIN16 | 100 | PC_03 | 160 | GND | 220 |  | 280 | GND |
+| 41 | DAI0_PIN07 | 101 | PG_11 | 161 |  | 221 |  | 281 | GND |
+| 42 | DAI0_PIN17 | 102 | PC_05 | 162 | PA_13 | 222 |  |  |  |
+| 43 | DAI0_PIN08 | 103 | PG_10 | 163 |  | 223 | GND |  |  |
+| 44 | DAI0_PIN18 | 104 | PC_06 | 164 | PA_12 | 224 |  |  |  |
+| 45 | DAI0_PIN09 | 105 | PH_02 | 165 |  | 225 | PA_15 |  |  |
+| 46 | DAI0_PIN19 | 106 | PC_07 | 166 | GND | 226 |  |  |  |
+| 47 | DAI0_PIN10 | 107 | PH_03 | 167 |  | 227 | PA_14 |  |  |
+| 48 | DAI0_PIN20 | 108 | PC_08 | 168 | PB_06 | 228 |  |  |  |
+| 49 | GND | 109 | GND | 169 | GND | 229 | GND |  |  |
+| 50 | GND | 110 | GND | 170 | PB_05 | 230 |  |  |  |
+| 51 | DAI1_PIN01 | 111 | PH_05 | 171 |  | 231 | PB_01 |  |  |
+| 52 | DAI1_PIN11 | 112 | PC_09 | 172 | PB_04 | 232 |  |  |  |
+| 53 | DAI1_PIN02 | 113 | PH_04 | 173 |  | 233 | PB_00 |  |  |
+| 54 | DAI1_PIN12 | 114 | PC_10 | 174 | GND | 234 |  |  |  |
+| 55 | DAI1_PIN03 | 115 | PC_06 | 175 |  | 235 | GND |  |  |
+| 56 | DAI1_PIN13 | 116 | PC_11 | 176 | PD_07 | 236 |  |  |  |
 
 Table 3-11: Mating Connector
 
-| Part Description    | Manufacturer     | Part Number      |
-|---------------------|------------------|------------------|
-| 314 Pin MXM 3.0     |                  | PCB Edge         |
-| Mating Connector    | Mating Connector | Mating Connector |
-| 314 Pin PCI Express | Amphenol         | 10151114-001TLF  |
+| Part Description | Manufacturer | Part Number |
+| - | - | - |
+| 314 Pin MXM 3.0 |  | PCB Edge |
+| Mating Connector | Mating Connector | Mating Connector |
+| 314 Pin PCI Express | Amphenol | 10151114-001TLF |
 
 ## Audio Input/Output ( P13, P15, P16)
 
-| Part Description    | Manufacturer   | Part Number      |
-|---------------------|----------------|------------------|
-| 3.5mm Stereo female | Kycon, Inc.    | STX-4335-5BGP-S1 |
-| DB25 connector      | NorComp, Inc.  | 178-025-513R571  |
-| Mating Cable        | Mating Cable   | Mating Cable     |
+| Part Description | Manufacturer | Part Number |
+| - | - | - |
+| 3.5mm Stereo female | Kycon, Inc. | STX-4335-5BGP-S1 |
+| DB25 connector | NorComp, Inc. | 178-025-513R571 |
+| Mating Cable | Mating Cable | Mating Cable |
 
 Part Description
 
@@ -731,9 +731,9 @@ Standard TOSLINK optical digital cable Mating Cable
 
 ## MLB ( P38, P42)
 
-| Part Description   | Manufacturer   | Part Number     |
-|--------------------|----------------|-----------------|
-| 4 Pin              | Samtec         | TSM-104-01-T-SV |
+| Part Description | Manufacturer | Part Number |
+| - | - | - |
+| 4 Pin | Samtec | TSM-104-01-T-SV |
 
 ## Sigma Studio ( P30, P31)
 
@@ -741,24 +741,24 @@ This connector interfaces with SigmaStudio ® through the EVAL-ADUSB2EBZ board. 
 
 ## A 2 B ( J4, J5, P3, P4)
 
-| Part Description   | Manufacturer     | Part Number         |
-|--------------------|------------------|---------------------|
-| 100-pin, 0.64mm    | SAMTEC           | LSS-150-01-L-DV-A-K |
-| Mating Connector   | Mating Connector | Mating Connector    |
-| 100-pin, 0.64mm    | SAMTEC           | LSS-150-01-L-DV-A-K |
+| Part Description | Manufacturer | Part Number |
+| - | - | - |
+| 100-pin, 0.64mm | SAMTEC | LSS-150-01-L-DV-A-K |
+| Mating Connector | Mating Connector | Mating Connector |
+| 100-pin, 0.64mm | SAMTEC | LSS-150-01-L-DV-A-K |
 
 ## Ethernet 10/100/1000 ( P1, P2)
 
-| Part Description              | Manufacturer                  | Part Number                   |
-|-------------------------------|-------------------------------|-------------------------------|
-| RJ45                          | WURTH                         | 7499511440                    |
-| Mating Cable                  | Mating Cable                  | Mating Cable                  |
+| Part Description | Manufacturer | Part Number |
+| - | - | - |
+| RJ45 | WURTH | 7499511440 |
+| Mating Cable | Mating Cable | Mating Cable |
 | Standard CAT5e Ethernet cable | Standard CAT5e Ethernet cable | Standard CAT5e Ethernet cable |
 
 ## Power Plug ( P7)
 
-| Part Description          | Manufacturer   | Part Number        |
-|---------------------------|----------------|--------------------|
-| 2.1 mm power jack         | CUI            | PJ-102AH           |
-| Mating Cable              | Mating Cable   | Mating Cable       |
-| 12.0VDC@1.5A power supply | CUI            | EMSA120150-P5RP-SZ |
+| Part Description | Manufacturer | Part Number |
+| - | - | - |
+| 2.1 mm power jack | CUI | PJ-102AH |
+| Mating Cable | Mating Cable | Mating Cable |
+| 12.0VDC@1.5A power supply | CUI | EMSA120150-P5RP-SZ |

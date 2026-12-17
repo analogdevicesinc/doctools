@@ -7,18 +7,18 @@ The MAX3345E evaluation kit (EV kit) is a fully assembled and tested surface-mou
 
 UCSP is a trademark of Maxim Integrated Products, Inc.
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                       |
-|--------------------|-------|-----------------------------------------------------------------------------------|
-| C1, C3             |     2 | 10µF ± 20%, 20V tantalum capacitors (B case) AVX TAJB106M020                      |
-| C2, C4             |     2 | 10µF ± 20%, 10V tantalum capacitors (B case) AVX TAJB106M010 or AVX TAJB106M016   |
-| C5-C14             |    10 | 1.0µF, 10V X7R ceramic capacitors (0603) TDK C1608X5R1A105K or TDK C1608X7R1A105K |
-| D1                 |     1 | Green surface-mount LED                                                           |
-| J1, J3             |     2 | 16-pin headers                                                                    |
-| J2                 |     1 | USB A connector Assmann Electronics AU-Y1006                                      |
-| J4                 |     1 | USB B connector Assmann Electronics AU-Y1007                                      |
-| JU1, JU2, JU3, JU6 |     4 | 2-pin headers                                                                     |
-| JU4, JU5, JU7-JU14 |    10 | 3-pin headers                                                                     |
-| R1, R2             |     2 | 15k Ω ± 5% resistors (0603)                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 10µF ± 20%, 20V tantalum capacitors (B case) AVX TAJB106M020 |
+| C2, C4 | 2 | 10µF ± 20%, 10V tantalum capacitors (B case) AVX TAJB106M010 or AVX TAJB106M016 |
+| C5-C14 | 10 | 1.0µF, 10V X7R ceramic capacitors (0603) TDK C1608X5R1A105K or TDK C1608X7R1A105K |
+| D1 | 1 | Green surface-mount LED |
+| J1, J3 | 2 | 16-pin headers |
+| J2 | 1 | USB A connector Assmann Electronics AU-Y1006 |
+| J4 | 1 | USB B connector Assmann Electronics AU-Y1007 |
+| JU1, JU2, JU3, JU6 | 4 | 2-pin headers |
+| JU4, JU5, JU7-JU14 | 10 | 3-pin headers |
+| R1, R2 | 2 | 15k Ω ± 5% resistors (0603) |
 
 ## Features
 
@@ -33,32 +33,32 @@ UCSP is a trademark of Maxim Integrated Products, Inc.
 
 ## Ordering Information
 
-| PART          | TEMP RANGE   | IC PACKAGE        |
-|---------------|--------------|-------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX3345EEVKIT | 0°C to +70°C | 16 TSSOP, 16 UCSP |
 
 Note: To evaluate the MAX3344E, request a MAX3344EEUD and a MAX3344EEBE free sample with the MAX3345EEVKIT.
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                   |
-|--------------------|-------|-----------------------------------------------------------------------------------------------|
-| R3-R6              |     4 | 23.7 Ω ± 1% resistors (0603)                                                                  |
-| R7                 |     1 | 620 Ω ± 5% resistor (1206)                                                                    |
-| R8                 |     1 | 374k Ω ± 1% resistor (0603)                                                                   |
-| R9                 |     1 | 750k Ω ± 1% resistor (0603)                                                                   |
-| U1                 |     1 | MAX3345EEUE (16-pin TSSOP)                                                                    |
-| U2                 |     1 | MAX3345EEBE (16-pin UCSP)                                                                     |
-| U3                 |     1 | MAX603ESA (8-pin SO)                                                                          |
-| U4                 |     1 | MAX604ESA (8-pin SO)                                                                          |
-| U5                 |     1 | Fairchild NC7SZ14P5 (5-pin SC70)                                                              |
-| U6                 |     1 | Fairchild NC7WZ17P6 (6-pin SC70)                                                              |
-| U7                 |     1 | Fairchild NC7SZ05M5 (5-pin SOT23)                                                             |
-| Y1                 |     1 | 6.000MHz crystal oscillator module                                                            |
-| D+M, D-M, D+S, D-S |     4 | Scope probe connectors (3.5mm diameter) Tektronics 131-4244-00 [Qty 100] 131-5031-00 [Qty 25] |
-| None               |    14 | Shunts (for JU1-JU14)                                                                         |
-| None               |     1 | USB A-B cable (5ft or 1.5m)                                                                   |
-| None               |     1 | MAX3345E EV kit PC board                                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R3-R6 | 4 | 23.7 Ω ± 1% resistors (0603) |
+| R7 | 1 | 620 Ω ± 5% resistor (1206) |
+| R8 | 1 | 374k Ω ± 1% resistor (0603) |
+| R9 | 1 | 750k Ω ± 1% resistor (0603) |
+| U1 | 1 | MAX3345EEUE (16-pin TSSOP) |
+| U2 | 1 | MAX3345EEBE (16-pin UCSP) |
+| U3 | 1 | MAX603ESA (8-pin SO) |
+| U4 | 1 | MAX604ESA (8-pin SO) |
+| U5 | 1 | Fairchild NC7SZ14P5 (5-pin SC70) |
+| U6 | 1 | Fairchild NC7WZ17P6 (6-pin SC70) |
+| U7 | 1 | Fairchild NC7SZ05M5 (5-pin SOT23) |
+| Y1 | 1 | 6.000MHz crystal oscillator module |
+| D+M, D-M, D+S, D-S | 4 | Scope probe connectors (3.5mm diameter) Tektronics 131-4244-00 [Qty 100] 131-5031-00 [Qty 25] |
+| None | 14 | Shunts (for JU1-JU14) |
+| None | 1 | USB A-B cable (5ft or 1.5m) |
+| None | 1 | MAX3345E EV kit PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -104,13 +104,13 @@ The MAX3345E EV kit is fully assembled and tested. Follow the steps below to ver
 
 ## Component Suppliers
 
-| SUPPLIER            | PHONE        | FAX          | WEBSITE               |
-|---------------------|--------------|--------------|-----------------------|
-| 3M                  | 888-364-3577 | 800-321-6329 | www.3m.com            |
-| Assmann Electronics | 877-277-6266 | 480-897-7255 | www.usa-assmann.com   |
-| AVX                 | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Fairchild           | 888-522-5372 | 408-721-1635 | www.fairchildsemi.com |
-| TDK                 | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| 3M | 888-364-3577 | 800-321-6329 | www.3m.com |
+| Assmann Electronics | 877-277-6266 | 480-897-7255 | www.usa-assmann.com |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Fairchild | 888-522-5372 | 408-721-1635 | www.fairchildsemi.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX3345E when contacting these component suppliers.
 
@@ -120,22 +120,22 @@ Note: Indicate that you are using the MAX3345E when contacting these component s
 
 ## Table 1. Default Shunt Positions (Slave Driving Master)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                      |
-|----------|------------------|------------------------------------------------------------------|
-| JU1      | ON               | 15k Ω resistor on D- line enabled                                |
-| JU2      | ON               | 15k Ω resistor on D+ line enabled                                |
-| JU3      | OFF              | Driver disconnected from VPO line of master (U1)                 |
-| JU4      | OFF              | Driver disconnected from VMO line of master (U1)                 |
-| JU5      | 1-2              | Secondary power supply set to 1.8V                               |
-| JU6      | ON               | Secondary power supply connected to circuit                      |
-| JU7      | 1-2              | Master receive selected                                          |
-| JU8      | 2-3              | Internal 1.5k Ω resistor is disconnected from the master D+ line |
-| JU9      | 1-2              | Master inputs in differential mode                               |
-| JU10     | 2-3              | Master suspend disabled                                          |
-| JU11     | 2-3              | Slave transmit selected                                          |
-| JU12     | 1-2              | Internal 1.5k Ω resistor is disconnected from the slave D+ line  |
-| JU13     | 2-3              | Slave inputs in single-ended mode                                |
-| JU14     | 2-3              | Slave suspend disabled                                           |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | ON | 15k Ω resistor on D- line enabled |
+| JU2 | ON | 15k Ω resistor on D+ line enabled |
+| JU3 | OFF | Driver disconnected from VPO line of master (U1) |
+| JU4 | OFF | Driver disconnected from VMO line of master (U1) |
+| JU5 | 1-2 | Secondary power supply set to 1.8V |
+| JU6 | ON | Secondary power supply connected to circuit |
+| JU7 | 1-2 | Master receive selected |
+| JU8 | 2-3 | Internal 1.5k Ω resistor is disconnected from the master D+ line |
+| JU9 | 1-2 | Master inputs in differential mode |
+| JU10 | 2-3 | Master suspend disabled |
+| JU11 | 2-3 | Slave transmit selected |
+| JU12 | 1-2 | Internal 1.5k Ω resistor is disconnected from the slave D+ line |
+| JU13 | 2-3 | Slave inputs in single-ended mode |
+| JU14 | 2-3 | Slave suspend disabled |
 
 ## Master Driving Slave
 
@@ -157,22 +157,22 @@ The MAX3345E EV kit provides a proven PC board layout to evaluate the MAX3345E. 
 
 ## Table 2. Shunt Positions (Master Driving Slave)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                      |
-|----------|------------------|------------------------------------------------------------------|
-| JU1      | ON               | 15k Ω resistor on D- line enabled                                |
-| JU2      | ON               | 15k Ω resistor on D+ line enabled                                |
-| JU3      | OFF              | Driver disconnected from VPO line of master (U1)                 |
-| JU4      | OFF              | Driver disconnected from VMO line of master (U1)                 |
-| JU5      | 1-2              | Secondary power supply set to 1.8V                               |
-| JU6      | ON               | Secondary power supply connected to circuit                      |
-| JU7      | 1-2              | Master receive selected                                          |
-| JU8      | 2-3              | Internal 1.5k Ω resistor is disconnected from the master D+ line |
-| JU9      | 1-2              | Master inputs in differential mode                               |
-| JU10     | 2-3              | Master suspend disabled                                          |
-| JU11     | 2-3              | Slave transmit selected                                          |
-| JU12     | 1-2              | Internal 1.5k Ω resistor is disconnected from the slave D+ line  |
-| JU13     | 2-3              | Slave inputs in single-ended mode                                |
-| JU14     | 2-3              | Slave suspend disabled                                           |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | ON | 15k Ω resistor on D- line enabled |
+| JU2 | ON | 15k Ω resistor on D+ line enabled |
+| JU3 | OFF | Driver disconnected from VPO line of master (U1) |
+| JU4 | OFF | Driver disconnected from VMO line of master (U1) |
+| JU5 | 1-2 | Secondary power supply set to 1.8V |
+| JU6 | ON | Secondary power supply connected to circuit |
+| JU7 | 1-2 | Master receive selected |
+| JU8 | 2-3 | Internal 1.5k Ω resistor is disconnected from the master D+ line |
+| JU9 | 1-2 | Master inputs in differential mode |
+| JU10 | 2-3 | Master suspend disabled |
+| JU11 | 2-3 | Slave transmit selected |
+| JU12 | 1-2 | Internal 1.5k Ω resistor is disconnected from the slave D+ line |
+| JU13 | 2-3 | Slave inputs in single-ended mode |
+| JU14 | 2-3 | Slave suspend disabled |
 
 <!-- image -->
 
@@ -190,13 +190,13 @@ The MAX3345E EV kit contains two on-board power supplies, that take an unregulat
 
 Table 3. On-Board Driver Jumper
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                        |
-|----------|------------------|----------------------------------------------------|
-| JU3 JU4  | OFF OFF          | Driver is disconnected from circuit                |
-| JU3 JU4  | OFF 2-3          | VPO is left for the user to drive, VMO is grounded |
-| JU3 JU4  | OFF 1-2          | Invalid jumper setting                             |
-| JU3 JU4  | ON 1-2           | Driver is operating in differential mode           |
-| JU3 JU4  | ON 2-3           | Driver is operating in single-ended mode           |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU3 JU4 | OFF OFF | Driver is disconnected from circuit |
+| JU3 JU4 | OFF 2-3 | VPO is left for the user to drive, VMO is grounded |
+| JU3 JU4 | OFF 1-2 | Invalid jumper setting |
+| JU3 JU4 | ON 1-2 | Driver is operating in differential mode |
+| JU3 JU4 | ON 2-3 | Driver is operating in single-ended mode |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -204,12 +204,12 @@ Table 3. On-Board Driver Jumper
 
 ## Table 4. 1.8V/3.3V Power-Supply Jumper
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                    |
-|----------|------------------|----------------------------------------------------------------------------------------------------------------|
-| JU5      | 1-2              | Output voltage is +1.8V                                                                                        |
-| JU5      | 2-3              | Output voltage is +3.3V                                                                                        |
-| JU6      | ON               | Power supply connected to circuit                                                                              |
-| JU6      | OFF              | Power supply disconnected from circuit. NOTE: User must supply power through the user pads marked VUP and GND. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU5 | 1-2 | Output voltage is +1.8V |
+| JU5 | 2-3 | Output voltage is +3.3V |
+| JU6 | ON | Power supply connected to circuit |
+| JU6 | OFF | Power supply disconnected from circuit. NOTE: User must supply power through the user pads marked VUP and GND. |
 
 ## On-Board Resistive Loads
 
@@ -217,10 +217,10 @@ The MAX3345E EV kit also contains two built-in 15k Ω loads, which are located 
 
 Table 5. Resistive Load Jumper
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                    |
-|----------|------------------|--------------------------------|
-| JU1, JU2 | ON               | Master resistive load enabled  |
-| JU1, JU2 | OFF              | Master resistive load disabled |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1, JU2 | ON | Master resistive load enabled |
+| JU1, JU2 | OFF | Master resistive load disabled |
 
 ## IC Control Jumpers
 
@@ -232,12 +232,12 @@ Jumpers JU10 and JU14 control the suspend function on the master and slave. See 
 
 ## Table 6. Suspend Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                             |
-|----------|------------------|-----------------------------------------|
-| JU10     | 1-2              | Suspend function on master enabled      |
-| JU10     | 2-3              | Suspend function on master disabled     |
-| JU14     | 1-2              | Suspend function mode on slave enabled  |
-| JU14     | 2-3              | Suspend function mode on slave disabled |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU10 | 1-2 | Suspend function on master enabled |
+| JU10 | 2-3 | Suspend function on master disabled |
+| JU14 | 1-2 | Suspend function mode on slave enabled |
+| JU14 | 2-3 | Suspend function mode on slave disabled |
 
 ## Mode Select
 
@@ -245,12 +245,12 @@ Jumpers JU9 and JU13 control the mode functions on the master and slave. See Tab
 
 ## Table 7. Mode Select Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                   |
-|----------|------------------|-----------------------------------------------|
-| JU9      | 1-2              | Master inputs (VPO and VMO) differential mode |
-| JU9      | 2-3              | Master inputs (VPO and VMO) single-ended mode |
-| JU13     | 1-2              | Slave inputs (VPO and VMO) differential mode  |
-| JU13     | 2-3              | Slave inputs (VPO and VMO) single-ended mode  |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU9 | 1-2 | Master inputs (VPO and VMO) differential mode |
+| JU9 | 2-3 | Master inputs (VPO and VMO) single-ended mode |
+| JU13 | 1-2 | Slave inputs (VPO and VMO) differential mode |
+| JU13 | 2-3 | Slave inputs (VPO and VMO) single-ended mode |
 
 ## Enumerate Jumper Settings
 
@@ -258,12 +258,12 @@ Jumper JU8 connects an internal 1.5k Ω pullup resistor from the master D+ line
 
 ## Table 8. Enumerate Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                              |
-|----------|------------------|--------------------------------------------------------------------------|
-| JU8      | 1-2              | 1.5k Ω resistor is connected to the master D+ line                       |
-| JU8      | 2-3              | 1.5k Ω resistor is disconnected from the master D+ line                  |
-| JU12     | 1-2              | 1.5k Ω resistor is connected to the slave D+ line (full-speed operation) |
-| JU12     | 2-3              | 1.5k Ω resistor is disconnected from the slave D+ line                   |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU8 | 1-2 | 1.5k Ω resistor is connected to the master D+ line |
+| JU8 | 2-3 | 1.5k Ω resistor is disconnected from the master D+ line |
+| JU12 | 1-2 | 1.5k Ω resistor is connected to the slave D+ line (full-speed operation) |
+| JU12 | 2-3 | 1.5k Ω resistor is disconnected from the slave D+ line |
 
 Note:
 
@@ -291,31 +291,31 @@ The MAX3345E EV kit contains two 16-pin headers for interfacing with an ASIC or 
 
 ## Table 10. J1, J3 Data Connector
 
-| PIN   | SIGNAL    | I/O   | FUNCTION                                                                                                                         |
-|-------|-----------|-------|----------------------------------------------------------------------------------------------------------------------------------|
-| 1     | SUSPEND   | I     | 0 = normal operation 1 = suspend operation                                                                                       |
-| 2     | RCV       | O     | Receiver output (single-ended)                                                                                                   |
-| 3     | VPI       | O     | Single-ended output (D+)                                                                                                         |
-| 4     | VMI       | O     | Single-ended output (D-)                                                                                                         |
-| 5     | USB_DET   | O     | USB detect: 0 = device is not connected to the USB bus 1 = device is connected to the USB bus                                    |
-| 6     | MODE      | I     | Mode: 0 = VPO/VMO operate as single-ended inputs 1 = VPO/VMO operate as differential inputs                                      |
-| 7     | ENUMERATE | I     | Enumerate: 0 = 1.5k Ω resistor disconnected from the D+ line 1 = 1.5k Ω resistor connected to the D+ line (full-speed operation) |
-| 8     | VPO       | I     | Single-ended input (D+)                                                                                                          |
-| 9     | VMO       | I     | Single-ended input (D-)                                                                                                          |
-| 10    | OE        | I     | Output enable: 0 = transmitter enabled 1 = transmitter disabled                                                                  |
-| 11    | V L       | -     | +1.8V/+3.3V on-board power supply                                                                                                |
-| 12-16 | GND       | -     | Ground                                                                                                                           |
+| PIN | SIGNAL | I/O | FUNCTION |
+| - | - | - | - |
+| 1 | SUSPEND | I | 0 = normal operation 1 = suspend operation |
+| 2 | RCV | O | Receiver output (single-ended) |
+| 3 | VPI | O | Single-ended output (D+) |
+| 4 | VMI | O | Single-ended output (D-) |
+| 5 | USB_DET | O | USB detect: 0 = device is not connected to the USB bus 1 = device is connected to the USB bus |
+| 6 | MODE | I | Mode: 0 = VPO/VMO operate as single-ended inputs 1 = VPO/VMO operate as differential inputs |
+| 7 | ENUMERATE | I | Enumerate: 0 = 1.5k Ω resistor disconnected from the D+ line 1 = 1.5k Ω resistor connected to the D+ line (full-speed operation) |
+| 8 | VPO | I | Single-ended input (D+) |
+| 9 | VMO | I | Single-ended input (D-) |
+| 10 | OE | I | Output enable: 0 = transmitter enabled 1 = transmitter disabled |
+| 11 | V L | - | +1.8V/+3.3V on-board power supply |
+| 12-16 | GND | - | Ground |
 
 <!-- image -->
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION              |
-|----------|------------------|--------------------------|
-| JU7      | 1-2              | Master receive selected  |
-| JU7      | 2-3              | Master transmit selected |
-| JU11     | 1-2              | Slave receive selected   |
-| JU11     | 2-3              | Slave transmit selected  |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU7 | 1-2 | Master receive selected |
+| JU7 | 2-3 | Master transmit selected |
+| JU11 | 1-2 | Slave receive selected |
+| JU11 | 2-3 | Slave transmit selected |
 
 ## MAX3345E Evaluation Kit
 

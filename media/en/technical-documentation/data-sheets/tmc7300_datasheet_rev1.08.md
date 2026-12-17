@@ -67,13 +67,13 @@ UART INTERFACE FOR CONTROL OF 1 DC MOTOR (UP TO 2.4A)
 
 ## ORDER CODES
 
-| Order code       | Description                                                            | Size [mm 2 ]   |
-|------------------|------------------------------------------------------------------------|----------------|
-| TMC7300-LA       | Low Voltage DC Motor Driver IC, 2-11V, 1.2A, QFN20, Tray               | 3 x 3          |
-| TMC7300-LA-T     | Low Voltage BLDC Motor/PMSM Driver IC, 2-11V, 1.2A, QFN20, Tape & Reel | 3 x 3          |
-| TMC7300-EVAL-KIT | Full Evaluation Kit for TMC7300                                        | 126 x 85       |
-| TMC7300-EVAL     | Evaluation Board for TMC7300 (excl. Landungsbrücke and Eselsbrücke)    | 85 x 55        |
-| TMC7300-BOB      | Break out Board with TMC7300                                           | 25 x 20        |
+| Order code | Description | Size [mm 2 ] |
+| - | - | - |
+| TMC7300-LA | Low Voltage DC Motor Driver IC, 2-11V, 1.2A, QFN20, Tray | 3 x 3 |
+| TMC7300-LA-T | Low Voltage BLDC Motor/PMSM Driver IC, 2-11V, 1.2A, QFN20, Tape & Reel | 3 x 3 |
+| TMC7300-EVAL-KIT | Full Evaluation Kit for TMC7300 | 126 x 85 |
+| TMC7300-EVAL | Evaluation Board for TMC7300 (excl. Landungsbrücke and Eselsbrücke) | 85 x 55 |
+| TMC7300-BOB | Break out Board with TMC7300 | 25 x 20 |
 
 A CPU operates the driver via its UART interface. It configures motor direction and  velocity  as  well  as  current  limit, and accesses diagnostic information via  the  UART  interface.  The  TMC7300 takes care for voltage and current regulation  and  overcurrent  protection. With  single  motor  operation,  output current is increased, and power dissipation is reduced.
 
@@ -83,63 +83,63 @@ The TMC7300-EVAL is part of TRINAMICs  universal  evaluation  board system  whic
 
 ## Table of Contents
 
-| 1                                                                  | PRINCIPLES OF OPERATION .........................4                 | PRINCIPLES OF OPERATION .........................4                 |                                                |
-|--------------------------------------------------------------------|--------------------------------------------------------------------|--------------------------------------------------------------------|------------------------------------------------|
-| 1.1                                                                |                                                                    | CONTROL I NTERFACES .....................................5         |                                                |
-|                                                                    | 1.2                                                                | MOVING AND CONTROLLING THE MOTOR ........6                         |                                                |
-| 1.3                                                                |                                                                    | MECHANICAL LOAD SENSING ..........................6                |                                                |
-| 1.4                                                                |                                                                    | PROTECTION AND DIAGNOSTICS                                         | .....................6                         |
-| 2                                                                  | PIN ASSIGNMENTS ...........................................7       | PIN ASSIGNMENTS ...........................................7       |                                                |
-| 2.1                                                                | PACKAGE OUTLINE TMC7300 (UART MODE)                                |                                                                    | .7                                             |
-| 2.2                                                                |                                                                    | SIGNAL DESCRIPTIONS / UART MODE ............7                      |                                                |
-| 2.3                                                                |                                                                    | PACKAGE OUTLINE / HALFBRIDGE MODE                                  | .........8                                     |
-|                                                                    | 2.4                                                                | SIGNAL DESCRIPTIONS / HALFBRIDGE MODE                              | ..8                                            |
-| 3                                                                  | SAMPLE CIRCUITS ..........................................10       | SAMPLE CIRCUITS ..........................................10       |                                                |
-| 3.1                                                                |                                                                    | DC MOTOR OPERATION                                                 | ................................10             |
-|                                                                    | 3.2                                                                | HALFBRIDGE DRIVER MODE                                             | ..........................12                   |
-|                                                                    | 3.3                                                                | HIGHLY EFFICIENT DRIVER                                            | ............................13                 |
-|                                                                    | 3.4                                                                | LOW POWER STANDBY                                                  | .................................14            |
-| 3.5                                                                |                                                                    | VERY LOW I/O VOLTAGE OPERATION                                     | ...........14                                  |
-| 4 UART SINGLE WIRE INTERFACE ................15                    | 4 UART SINGLE WIRE INTERFACE ................15                    | 4 UART SINGLE WIRE INTERFACE ................15                    |                                                |
-| 4.1                                                                |                                                                    | DATAGRAM STRUCTURE                                                 | .................................15            |
-| 4.2                                                                |                                                                    | CRC CALCULATION                                                    | .......................................17      |
-| 4.3                                                                |                                                                    | UART SIGNALS                                                       | ............................................17 |
-|                                                                    | 4.4                                                                | ADDRESSING MULTIPLE SLAVES                                         | ....................18                         |
-| 5 REGISTER MAP .................................................19 | 5 REGISTER MAP .................................................19 | 5 REGISTER MAP .................................................19 |                                                |
-| 5.1                                                                |                                                                    | GENERAL REGISTERS                                                  | .....................................20        |
-| 5.2                                                                |                                                                    | MOTOR CONTROL                                                      | ..........................................22   |
-|                                                                    | 5.3                                                                | CHOPPER CONTROL REGISTERS                                          | .....................23                        |
-| CHOPPER OPTIONS ........................................27         | CHOPPER OPTIONS ........................................27         | CHOPPER OPTIONS ........................................27         |                                                |
-| 6.1                                                                | LOAD I NDICATOR FLAGS ...............................27            | LOAD I NDICATOR FLAGS ...............................27            |                                                |
-|                                                                    | 6.2                                                                | FREEWHEELING AND PASSIVE BRAKING                                   | ........27                                     |
-| 7 SELECTING SENSE RESISTORS                                        | 7 SELECTING SENSE RESISTORS                                        | 7 SELECTING SENSE RESISTORS                                        | ....................28                         |
+| 1 | PRINCIPLES OF OPERATION .........................4 | PRINCIPLES OF OPERATION .........................4 |  |
+| - | - | - | - |
+| 1.1 |  | CONTROL I NTERFACES .....................................5 |  |
+|  | 1.2 | MOVING AND CONTROLLING THE MOTOR ........6 |  |
+| 1.3 |  | MECHANICAL LOAD SENSING ..........................6 |  |
+| 1.4 |  | PROTECTION AND DIAGNOSTICS | .....................6 |
+| 2 | PIN ASSIGNMENTS ...........................................7 | PIN ASSIGNMENTS ...........................................7 |  |
+| 2.1 | PACKAGE OUTLINE TMC7300 (UART MODE) |  | .7 |
+| 2.2 |  | SIGNAL DESCRIPTIONS / UART MODE ............7 |  |
+| 2.3 |  | PACKAGE OUTLINE / HALFBRIDGE MODE | .........8 |
+|  | 2.4 | SIGNAL DESCRIPTIONS / HALFBRIDGE MODE | ..8 |
+| 3 | SAMPLE CIRCUITS ..........................................10 | SAMPLE CIRCUITS ..........................................10 |  |
+| 3.1 |  | DC MOTOR OPERATION | ................................10 |
+|  | 3.2 | HALFBRIDGE DRIVER MODE | ..........................12 |
+|  | 3.3 | HIGHLY EFFICIENT DRIVER | ............................13 |
+|  | 3.4 | LOW POWER STANDBY | .................................14 |
+| 3.5 |  | VERY LOW I/O VOLTAGE OPERATION | ...........14 |
+| 4 UART SINGLE WIRE INTERFACE ................15 | 4 UART SINGLE WIRE INTERFACE ................15 | 4 UART SINGLE WIRE INTERFACE ................15 |  |
+| 4.1 |  | DATAGRAM STRUCTURE | .................................15 |
+| 4.2 |  | CRC CALCULATION | .......................................17 |
+| 4.3 |  | UART SIGNALS | ............................................17 |
+|  | 4.4 | ADDRESSING MULTIPLE SLAVES | ....................18 |
+| 5 REGISTER MAP .................................................19 | 5 REGISTER MAP .................................................19 | 5 REGISTER MAP .................................................19 |  |
+| 5.1 |  | GENERAL REGISTERS | .....................................20 |
+| 5.2 |  | MOTOR CONTROL | ..........................................22 |
+|  | 5.3 | CHOPPER CONTROL REGISTERS | .....................23 |
+| CHOPPER OPTIONS ........................................27 | CHOPPER OPTIONS ........................................27 | CHOPPER OPTIONS ........................................27 |  |
+| 6.1 | LOAD I NDICATOR FLAGS ...............................27 | LOAD I NDICATOR FLAGS ...............................27 |  |
+|  | 6.2 | FREEWHEELING AND PASSIVE BRAKING | ........27 |
+| 7 SELECTING SENSE RESISTORS | 7 SELECTING SENSE RESISTORS | 7 SELECTING SENSE RESISTORS | ....................28 |
 
-|                                                                  | 7.1                                                              | MOTOR TORQUE L IMIT .................................29             |                                                                     |
-|------------------------------------------------------------------|------------------------------------------------------------------|---------------------------------------------------------------------|---------------------------------------------------------------------|
-| 8                                                                | DRIVER DIAGNOSTIC FLAGS                                          | DRIVER DIAGNOSTIC FLAGS                                             | ......................30                                            |
-| 8.1                                                              | TEMPERATURE MEASUREMENT .......................30                | TEMPERATURE MEASUREMENT .......................30                   |                                                                     |
-|                                                                  | 8.2 SHORT PROTECTION ......................................30    | 8.2 SHORT PROTECTION ......................................30       |                                                                     |
-|                                                                  | 8.3 DIAGNOSTIC OUTPUT                                            | 8.3 DIAGNOSTIC OUTPUT                                               | ...................................31                               |
-| 9                                                                | QUICK CONFIGURATION GUIDE ................32                     | QUICK CONFIGURATION GUIDE ................32                        |                                                                     |
-| 10                                                               | EXTERNAL RESET .............................................33   | EXTERNAL RESET .............................................33      |                                                                     |
-| 11                                                               | CLOCK OSCILLATOR .......................................33       | CLOCK OSCILLATOR .......................................33          |                                                                     |
-| 12                                                               | ABSOLUTE MAXIMUM RATINGS .................34                     | ABSOLUTE MAXIMUM RATINGS .................34                        |                                                                     |
-| 13                                                               | ELECTRICAL CHARACTERISTICS .................34                   | ELECTRICAL CHARACTERISTICS .................34                      |                                                                     |
-| 13.1 OPERATIONAL RANGE ...................................34     | 13.1 OPERATIONAL RANGE ...................................34     | 13.1 OPERATIONAL RANGE ...................................34        |                                                                     |
-| 13.2 DC AND TIMING CHARACTERISTICS                               | 13.2 DC AND TIMING CHARACTERISTICS                               | 13.2 DC AND TIMING CHARACTERISTICS                                  | ..............35                                                    |
-| 13.3 THERMAL CHARACTERISTICS                                     | 13.3 THERMAL CHARACTERISTICS                                     | 13.3 THERMAL CHARACTERISTICS                                        | ..........................37                                        |
-| 14 LAYOUT CONSIDERATIONS .........................38             | 14 LAYOUT CONSIDERATIONS .........................38             | 14 LAYOUT CONSIDERATIONS .........................38                |                                                                     |
-| 14.1 EXPOSED DIE PAD ........................................38  | 14.1 EXPOSED DIE PAD ........................................38  | 14.1 EXPOSED DIE PAD ........................................38     |                                                                     |
-| 14.2 WIRING GND ..............................................38 | 14.2 WIRING GND ..............................................38 | 14.2 WIRING GND ..............................................38    |                                                                     |
-| 14.3 SUPPLY FILTERING                                            | 14.3 SUPPLY FILTERING                                            | 14.3 SUPPLY FILTERING                                               | ........................................38                          |
-| 14.4 LAYOUT EXAMPLE                                              | 14.4 LAYOUT EXAMPLE                                              | 14.4 LAYOUT EXAMPLE                                                 | .........................................39                         |
-| 15 PACKAGE MECHANICAL DATA ....................40                | 15 PACKAGE MECHANICAL DATA ....................40                | 15 PACKAGE MECHANICAL DATA ....................40                   |                                                                     |
-| 15.1 DIMENSIONAL DRAWINGS QFN20                                  | 15.1 DIMENSIONAL DRAWINGS QFN20                                  | 15.1 DIMENSIONAL DRAWINGS QFN20                                     | ...............40                                                   |
-| 15.2 PACKAGE CODES ...........................................41 | 15.2 PACKAGE CODES ...........................................41 | 15.2 PACKAGE CODES ...........................................41    |                                                                     |
-| 16                                                               | 16                                                               | DESIGNED FOR SUSTAINABILITY .............42                         | DESIGNED FOR SUSTAINABILITY .............42                         |
-| 17                                                               | 17                                                               | TABLE OF FIGURES .........................................42        | TABLE OF FIGURES .........................................42        |
-| 18                                                               | 18                                                               | REVISION HISTORY .......................................43          | REVISION HISTORY .......................................43          |
-| 19                                                               | 19                                                               | REFERENCES ......................................................43 | REFERENCES ......................................................43 |
+|  | 7.1 | MOTOR TORQUE L IMIT .................................29 |  |
+| - | - | - | - |
+| 8 | DRIVER DIAGNOSTIC FLAGS | DRIVER DIAGNOSTIC FLAGS | ......................30 |
+| 8.1 | TEMPERATURE MEASUREMENT .......................30 | TEMPERATURE MEASUREMENT .......................30 |  |
+|  | 8.2 SHORT PROTECTION ......................................30 | 8.2 SHORT PROTECTION ......................................30 |  |
+|  | 8.3 DIAGNOSTIC OUTPUT | 8.3 DIAGNOSTIC OUTPUT | ...................................31 |
+| 9 | QUICK CONFIGURATION GUIDE ................32 | QUICK CONFIGURATION GUIDE ................32 |  |
+| 10 | EXTERNAL RESET .............................................33 | EXTERNAL RESET .............................................33 |  |
+| 11 | CLOCK OSCILLATOR .......................................33 | CLOCK OSCILLATOR .......................................33 |  |
+| 12 | ABSOLUTE MAXIMUM RATINGS .................34 | ABSOLUTE MAXIMUM RATINGS .................34 |  |
+| 13 | ELECTRICAL CHARACTERISTICS .................34 | ELECTRICAL CHARACTERISTICS .................34 |  |
+| 13.1 OPERATIONAL RANGE ...................................34 | 13.1 OPERATIONAL RANGE ...................................34 | 13.1 OPERATIONAL RANGE ...................................34 |  |
+| 13.2 DC AND TIMING CHARACTERISTICS | 13.2 DC AND TIMING CHARACTERISTICS | 13.2 DC AND TIMING CHARACTERISTICS | ..............35 |
+| 13.3 THERMAL CHARACTERISTICS | 13.3 THERMAL CHARACTERISTICS | 13.3 THERMAL CHARACTERISTICS | ..........................37 |
+| 14 LAYOUT CONSIDERATIONS .........................38 | 14 LAYOUT CONSIDERATIONS .........................38 | 14 LAYOUT CONSIDERATIONS .........................38 |  |
+| 14.1 EXPOSED DIE PAD ........................................38 | 14.1 EXPOSED DIE PAD ........................................38 | 14.1 EXPOSED DIE PAD ........................................38 |  |
+| 14.2 WIRING GND ..............................................38 | 14.2 WIRING GND ..............................................38 | 14.2 WIRING GND ..............................................38 |  |
+| 14.3 SUPPLY FILTERING | 14.3 SUPPLY FILTERING | 14.3 SUPPLY FILTERING | ........................................38 |
+| 14.4 LAYOUT EXAMPLE | 14.4 LAYOUT EXAMPLE | 14.4 LAYOUT EXAMPLE | .........................................39 |
+| 15 PACKAGE MECHANICAL DATA ....................40 | 15 PACKAGE MECHANICAL DATA ....................40 | 15 PACKAGE MECHANICAL DATA ....................40 |  |
+| 15.1 DIMENSIONAL DRAWINGS QFN20 | 15.1 DIMENSIONAL DRAWINGS QFN20 | 15.1 DIMENSIONAL DRAWINGS QFN20 | ...............40 |
+| 15.2 PACKAGE CODES ...........................................41 | 15.2 PACKAGE CODES ...........................................41 | 15.2 PACKAGE CODES ...........................................41 |  |
+| 16 | 16 | DESIGNED FOR SUSTAINABILITY .............42 | DESIGNED FOR SUSTAINABILITY .............42 |
+| 17 | 17 | TABLE OF FIGURES .........................................42 | TABLE OF FIGURES .........................................42 |
+| 18 | 18 | REVISION HISTORY .......................................43 | REVISION HISTORY .......................................43 |
+| 19 | 19 | REFERENCES ......................................................43 | REFERENCES ......................................................43 |
 
 ## 1 Principles of Operation
 
@@ -239,32 +239,32 @@ Figure 2.1 TMC7300 Pinning Top View UART Motor Driver -QFN20, 3x3mm², 0.4mm pit
 
 ## 2.2 Signal Descriptions / UART mode
 
-| Pin        |   Number | Type   | Function                                                                                                                                                                                                              |
-|------------|----------|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| OA2        |        1 |        | DC motor 1 output 2                                                                                                                                                                                                   |
-| VCP        |        2 |        | Charge pump voltage. Optionally tie to VS using 1nF to 100nF capacitor. May be left unconnected.                                                                                                                      |
-| A1         |        3 | DI     | A1 input not used in UART mode (tie to GND or VCC_IO)                                                                                                                                                                 |
-| A2         |        4 | DI     | A2 input not used in UART mode (tie to GND or VCC_IO)                                                                                                                                                                 |
-| B1_AD0     |        5 | DI     | S election of UART Address 0…3 (AD0=LSB, AD1=MSB)                                                                                                                                                                     |
-| B2_AD1     |        6 | DI     |                                                                                                                                                                                                                       |
-| EN         |        7 | DI     | Enable input. The power stage becomes switched off (all motor outputs floating) when this pin becomes driven to a low level. Also used to clear error flags.                                                          |
-| ENUART     |        8 | DI     | Mode selection input. ENUART, MODE: 01: 4 Halfbridge 10: UART enabled                                                                                                                                                 |
-| MODE       |        9 | DI     | (CLK, TST input in factory test mode)                                                                                                                                                                                 |
-| PWM_UART   |       10 | DIO    | UART Input/Output.                                                                                                                                                                                                    |
-| VIO/NSTDBY |       11 |        | 1.8V to 5V IO supply voltage for all digital pins. IC goes to standby mode and resets when this pin is pulled to GND.                                                                                                 |
-| DIAG       |       12 | DO     | Diagnostic output. High level upon driver error or stall. Reset by EN=low.                                                                                                                                            |
-| 1.8VOUT    |       13 |        | Output of internal 1.8V regulator. Attach 100nF ceramic capacitor to GND near to pin for best performance. Provide the shortest possible loop to the GND pad. The regulator becomes shut down when VIO is pulled low. |
-| GND        |       14 |        | GND. Connect to GND plane near pin.                                                                                                                                                                                   |
-| OB2        |       15 |        | DC motor 2 output 2                                                                                                                                                                                                   |
-| BRB        |       16 |        | Sense resistor connection for coil B or DC motor 2. Place sense resistor to GND near pin.                                                                                                                             |
+| Pin | Number | Type | Function |
+| - | - | - | - |
+| OA2 | 1 |  | DC motor 1 output 2 |
+| VCP | 2 |  | Charge pump voltage. Optionally tie to VS using 1nF to 100nF capacitor. May be left unconnected. |
+| A1 | 3 | DI | A1 input not used in UART mode (tie to GND or VCC_IO) |
+| A2 | 4 | DI | A2 input not used in UART mode (tie to GND or VCC_IO) |
+| B1_AD0 | 5 | DI | S election of UART Address 0…3 (AD0=LSB, AD1=MSB) |
+| B2_AD1 | 6 | DI |  |
+| EN | 7 | DI | Enable input. The power stage becomes switched off (all motor outputs floating) when this pin becomes driven to a low level. Also used to clear error flags. |
+| ENUART | 8 | DI | Mode selection input. ENUART, MODE: 01: 4 Halfbridge 10: UART enabled |
+| MODE | 9 | DI | (CLK, TST input in factory test mode) |
+| PWM_UART | 10 | DIO | UART Input/Output. |
+| VIO/NSTDBY | 11 |  | 1.8V to 5V IO supply voltage for all digital pins. IC goes to standby mode and resets when this pin is pulled to GND. |
+| DIAG | 12 | DO | Diagnostic output. High level upon driver error or stall. Reset by EN=low. |
+| 1.8VOUT | 13 |  | Output of internal 1.8V regulator. Attach 100nF ceramic capacitor to GND near to pin for best performance. Provide the shortest possible loop to the GND pad. The regulator becomes shut down when VIO is pulled low. |
+| GND | 14 |  | GND. Connect to GND plane near pin. |
+| OB2 | 15 |  | DC motor 2 output 2 |
+| BRB | 16 |  | Sense resistor connection for coil B or DC motor 2. Place sense resistor to GND near pin. |
 
-| Pin             | Number   | Type   | Function                                                                                                     |
-|-----------------|----------|--------|--------------------------------------------------------------------------------------------------------------|
-| OB1             | 17       |        | DC motor 2 output 1                                                                                          |
-| VS              | 18       |        | Motor supply voltage. Provide filtering capacity >10µF near pin with shortest possible loop to GND pad.      |
-| OA1             | 19       |        | DC motor 1 output 2                                                                                          |
-| BRA             | 20       |        | Sense resistor connection for coil A or DC motor 1. Place sense resistor to GND near pin.                    |
-| Exposed die pad | -        |        | Connect the exposed die pad to a GND plane. Provide as many as possible vias for heat transfer to GND plane. |
+| Pin | Number | Type | Function |
+| - | - | - | - |
+| OB1 | 17 |  | DC motor 2 output 1 |
+| VS | 18 |  | Motor supply voltage. Provide filtering capacity >10µF near pin with shortest possible loop to GND pad. |
+| OA1 | 19 |  | DC motor 1 output 2 |
+| BRA | 20 |  | Sense resistor connection for coil A or DC motor 1. Place sense resistor to GND near pin. |
+| Exposed die pad | - |  | Connect the exposed die pad to a GND plane. Provide as many as possible vias for heat transfer to GND plane. |
 
 ## 2.3 Package Outline / Halfbridge mode
 
@@ -274,32 +274,32 @@ Figure 2.2 TMC7300 Pinning Top View Halfbridge Driver -QFN20, 3x3mm², 0.4mm pit
 
 ## 2.4 Signal Descriptions / Halfbridge mode
 
-| Pin        |   Number | Type   | Function                                                                                                                                                                       |
-|------------|----------|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| OA2        |        1 |        | Bridge A output 2                                                                                                                                                              |
-| VCP        |        2 |        | Charge pump voltage. Optionally tie to VS using 1nF to 100nF capacitor. May be left unconnected if maximum 2 pins change at a time.                                            |
-| A1         |        3 | DI     | Bridge A output 1 polarity                                                                                                                                                     |
-| A2         |        4 | DI     | Bridge A output 2 polarity                                                                                                                                                     |
-| B1         |        5 | DI     | Bridge B output 1 polarity                                                                                                                                                     |
-| B2         |        6 | DI     | Bridge B output 2 polarity                                                                                                                                                     |
-| EN         |        7 | DI     | Enable input. The power stage becomes switched off (all motor outputs floating) when this pin becomes driven to a low level. Also used to release driver after fault shutdown. |
-| ENUART     |        8 | DI     | tie to GND                                                                                                                                                                     |
-| MODE       |        9 | DI     | tie to VIO                                                                                                                                                                     |
-| PWM        |       10 | DI     | Common PWM for high-side drivers. Tie high to enable high-side drivers as controlled by A and B inputs. Influences high-side driver, only.                                     |
-| VIO/NSTDBY |       11 |        | 1.8V to 5V IO supply voltage for all digital pins. IC goes to standby mode and resets when this pin is pulled to GND.                                                          |
-| DIAG       |       12 | DO     | Diagnostic output. High level upon driver error. Reset by EN=low.                                                                                                              |
+| Pin | Number | Type | Function |
+| - | - | - | - |
+| OA2 | 1 |  | Bridge A output 2 |
+| VCP | 2 |  | Charge pump voltage. Optionally tie to VS using 1nF to 100nF capacitor. May be left unconnected if maximum 2 pins change at a time. |
+| A1 | 3 | DI | Bridge A output 1 polarity |
+| A2 | 4 | DI | Bridge A output 2 polarity |
+| B1 | 5 | DI | Bridge B output 1 polarity |
+| B2 | 6 | DI | Bridge B output 2 polarity |
+| EN | 7 | DI | Enable input. The power stage becomes switched off (all motor outputs floating) when this pin becomes driven to a low level. Also used to release driver after fault shutdown. |
+| ENUART | 8 | DI | tie to GND |
+| MODE | 9 | DI | tie to VIO |
+| PWM | 10 | DI | Common PWM for high-side drivers. Tie high to enable high-side drivers as controlled by A and B inputs. Influences high-side driver, only. |
+| VIO/NSTDBY | 11 |  | 1.8V to 5V IO supply voltage for all digital pins. IC goes to standby mode and resets when this pin is pulled to GND. |
+| DIAG | 12 | DO | Diagnostic output. High level upon driver error. Reset by EN=low. |
 
-| Pin             | Number   | Type   | Function                                                                                                                                                                                                              |
-|-----------------|----------|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1.8VOUT         | 13       |        | Output of internal 1.8V regulator. Attach 100nF ceramic capacitor to GND near to pin for best performance. Provide the shortest possible loop to the GND pad. The regulator becomes shut down when VIO is pulled low. |
-| GND             | 14       |        | GND. Connect to GND plane near pin.                                                                                                                                                                                   |
-| OB2             | 15       |        | Bridge B output 2                                                                                                                                                                                                     |
-| BRB             | 16       |        | Foot point of bridge B. Connect to GND directly, or via a sense resistor, if external current measurement is desired.                                                                                                 |
-| OB1             | 17       |        | Bridge B output 1                                                                                                                                                                                                     |
-| VS              | 18       |        | Bridge supply voltage. Provide filtering capacity >10µF near pin with shortest possible loop to GND pad.                                                                                                              |
-| OA1             | 19       |        | Bridge A output 1                                                                                                                                                                                                     |
-| BRA             | 20       |        | Foot point of bridge A. Connect to GND directly, or via a sense resistor.                                                                                                                                             |
-| Exposed die pad | -        |        | Connect the exposed die pad to a GND plane. Provide as many as possible vias for heat transfer to GND plane.                                                                                                          |
+| Pin | Number | Type | Function |
+| - | - | - | - |
+| 1.8VOUT | 13 |  | Output of internal 1.8V regulator. Attach 100nF ceramic capacitor to GND near to pin for best performance. Provide the shortest possible loop to the GND pad. The regulator becomes shut down when VIO is pulled low. |
+| GND | 14 |  | GND. Connect to GND plane near pin. |
+| OB2 | 15 |  | Bridge B output 2 |
+| BRB | 16 |  | Foot point of bridge B. Connect to GND directly, or via a sense resistor, if external current measurement is desired. |
+| OB1 | 17 |  | Bridge B output 1 |
+| VS | 18 |  | Bridge supply voltage. Provide filtering capacity >10µF near pin with shortest possible loop to GND pad. |
+| OA1 | 19 |  | Bridge A output 1 |
+| BRA | 20 |  | Foot point of bridge A. Connect to GND directly, or via a sense resistor. |
+| Exposed die pad | - |  | Connect the exposed die pad to a GND plane. Provide as many as possible vias for heat transfer to GND plane. |
 
 ## 3 Sample Circuits
 
@@ -341,26 +341,26 @@ Figure 3.3 Halfbridge Driver Mode
 
 Table 3.1 Truth table for DC motor in half bridge mode
 
-| EN   | Input 1   | Input 2   | PWM   | Output 1   | Output 2   | Mode (with motor)    |
-|------|-----------|-----------|-------|------------|------------|----------------------|
-| L    | x         | x         | x     | high-Z     | high-Z     | Free-Wheeling        |
-| H    | H         | L         | H     | VM         | GND        | CW                   |
-| H    | H         | L         | L     | high-Z     | GND        | CW coast / CCW brake |
-| H    | L         | H         | H     | GND        | VM         | CCW                  |
-| H    | L         | H         | L     | GND        | high-Z     | CCW coast / CW brake |
-| H    | H         | H         | H     | VM         | VM         | Braking (high side)  |
-| H    | H         | H         | L     | high-Z     | high-Z     | Free-Wheeling        |
-| H    | L         | L         | x     | GND        | GND        | Braking (low side)   |
+| EN | Input 1 | Input 2 | PWM | Output 1 | Output 2 | Mode (with motor) |
+| - | - | - | - | - | - | - |
+| L | x | x | x | high-Z | high-Z | Free-Wheeling |
+| H | H | L | H | VM | GND | CW |
+| H | H | L | L | high-Z | GND | CW coast / CCW brake |
+| H | L | H | H | GND | VM | CCW |
+| H | L | H | L | GND | high-Z | CCW coast / CW brake |
+| H | H | H | H | VM | VM | Braking (high side) |
+| H | H | H | L | high-Z | high-Z | Free-Wheeling |
+| H | L | L | x | GND | GND | Braking (low side) |
 
 Table 3.2 Truth table for each bridge
 
-| EN   | PWM   | Input   | Output   |
-|------|-------|---------|----------|
-| L    | x     | x       | high-Z   |
-| H    | H     | L       | GND      |
-| H    | H     | H       | VM       |
-| H    | L     | H       | high-Z   |
-| H    | L     | L       | GND      |
+| EN | PWM | Input | Output |
+| - | - | - | - |
+| L | x | x | high-Z |
+| H | H | L | GND |
+| H | H | H | VM |
+| H | L | H | high-Z |
+| H | L | L | GND |
 
 ## 3.3 Highly Efficient Driver
 
@@ -402,13 +402,13 @@ The UART single wire interface allows control of the TMC7300 with any microcontr
 
 ## 4.1.1 Write Access
 
-| UART WRITE ACCESS DATAGRAM STRUCTURE                        | UART WRITE ACCESS DATAGRAM STRUCTURE                        | UART WRITE ACCESS DATAGRAM STRUCTURE                        | UART WRITE ACCESS DATAGRAM STRUCTURE                        | UART WRITE ACCESS DATAGRAM STRUCTURE                        | UART WRITE ACCESS DATAGRAM STRUCTURE                        | UART WRITE ACCESS DATAGRAM STRUCTURE                        | UART WRITE ACCESS DATAGRAM STRUCTURE                        | UART WRITE ACCESS DATAGRAM STRUCTURE                        | UART WRITE ACCESS DATAGRAM STRUCTURE                        | UART WRITE ACCESS DATAGRAM STRUCTURE                        | UART WRITE ACCESS DATAGRAM STRUCTURE                        | UART WRITE ACCESS DATAGRAM STRUCTURE                        | UART WRITE ACCESS DATAGRAM STRUCTURE                        | UART WRITE ACCESS DATAGRAM STRUCTURE                        | UART WRITE ACCESS DATAGRAM STRUCTURE                        | UART WRITE ACCESS DATAGRAM STRUCTURE                        | UART WRITE ACCESS DATAGRAM STRUCTURE                        | UART WRITE ACCESS DATAGRAM STRUCTURE                        | UART WRITE ACCESS DATAGRAM STRUCTURE                        |
-|-------------------------------------------------------------|-------------------------------------------------------------|-------------------------------------------------------------|-------------------------------------------------------------|-------------------------------------------------------------|-------------------------------------------------------------|-------------------------------------------------------------|-------------------------------------------------------------|-------------------------------------------------------------|-------------------------------------------------------------|-------------------------------------------------------------|-------------------------------------------------------------|-------------------------------------------------------------|-------------------------------------------------------------|-------------------------------------------------------------|-------------------------------------------------------------|-------------------------------------------------------------|-------------------------------------------------------------|-------------------------------------------------------------|-------------------------------------------------------------|
+| UART WRITE ACCESS DATAGRAM STRUCTURE | UART WRITE ACCESS DATAGRAM STRUCTURE | UART WRITE ACCESS DATAGRAM STRUCTURE | UART WRITE ACCESS DATAGRAM STRUCTURE | UART WRITE ACCESS DATAGRAM STRUCTURE | UART WRITE ACCESS DATAGRAM STRUCTURE | UART WRITE ACCESS DATAGRAM STRUCTURE | UART WRITE ACCESS DATAGRAM STRUCTURE | UART WRITE ACCESS DATAGRAM STRUCTURE | UART WRITE ACCESS DATAGRAM STRUCTURE | UART WRITE ACCESS DATAGRAM STRUCTURE | UART WRITE ACCESS DATAGRAM STRUCTURE | UART WRITE ACCESS DATAGRAM STRUCTURE | UART WRITE ACCESS DATAGRAM STRUCTURE | UART WRITE ACCESS DATAGRAM STRUCTURE | UART WRITE ACCESS DATAGRAM STRUCTURE | UART WRITE ACCESS DATAGRAM STRUCTURE | UART WRITE ACCESS DATAGRAM STRUCTURE | UART WRITE ACCESS DATAGRAM STRUCTURE | UART WRITE ACCESS DATAGRAM STRUCTURE |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | each byte is LSB…MSB, highest byte transmitted first 0 … 63 | each byte is LSB…MSB, highest byte transmitted first 0 … 63 | each byte is LSB…MSB, highest byte transmitted first 0 … 63 | each byte is LSB…MSB, highest byte transmitted first 0 … 63 | each byte is LSB…MSB, highest byte transmitted first 0 … 63 | each byte is LSB…MSB, highest byte transmitted first 0 … 63 | each byte is LSB…MSB, highest byte transmitted first 0 … 63 | each byte is LSB…MSB, highest byte transmitted first 0 … 63 | each byte is LSB…MSB, highest byte transmitted first 0 … 63 | each byte is LSB…MSB, highest byte transmitted first 0 … 63 | each byte is LSB…MSB, highest byte transmitted first 0 … 63 | each byte is LSB…MSB, highest byte transmitted first 0 … 63 | each byte is LSB…MSB, highest byte transmitted first 0 … 63 | each byte is LSB…MSB, highest byte transmitted first 0 … 63 | each byte is LSB…MSB, highest byte transmitted first 0 … 63 | each byte is LSB…MSB, highest byte transmitted first 0 … 63 | each byte is LSB…MSB, highest byte transmitted first 0 … 63 | each byte is LSB…MSB, highest byte transmitted first 0 … 63 | each byte is LSB…MSB, highest byte transmitted first 0 … 63 | each byte is LSB…MSB, highest byte transmitted first 0 … 63 |
-| sync + reserved                                             | sync + reserved                                             | sync + reserved                                             | sync + reserved                                             | sync + reserved                                             | sync + reserved                                             | sync + reserved                                             | sync + reserved                                             | 8 bit slave address                                         | 8 bit slave address                                         | 8 bit slave address                                         | RW + 7 bit register addr.                                   | RW + 7 bit register addr.                                   | RW + 7 bit register addr.                                   | 32 bit data                                                 | 32 bit data                                                 | 32 bit data                                                 | CRC                                                         | CRC                                                         | CRC                                                         |
-| 0…7                                                         | 0…7                                                         | 0…7                                                         | 0…7                                                         | 0…7                                                         | 0…7                                                         | 0…7                                                         | 0…7                                                         | 8…15                                                        | 8…15                                                        | 8…15                                                        | 16…23                                                       | 16…23                                                       | 16…23                                                       | 24…55                                                       | 24…55                                                       | 24…55                                                       | 56…63                                                       | 56…63                                                       | 56…63                                                       |
-| 1                                                           | 0                                                           | 1                                                           | 0                                                           | Reserved (don't cares but included in CRC)                  | Reserved (don't cares but included in CRC)                  | Reserved (don't cares but included in CRC)                  | Reserved (don't cares but included in CRC)                  | SLAVEADDR =(AD0, AD1)                                       | SLAVEADDR =(AD0, AD1)                                       | SLAVEADDR =(AD0, AD1)                                       | register address                                            | register address                                            | 1                                                           | data bytes 3, 2, 1, 0 (high to low byte)                    | data bytes 3, 2, 1, 0 (high to low byte)                    | data bytes 3, 2, 1, 0 (high to low byte)                    | CRC                                                         | CRC                                                         | CRC                                                         |
-| 0                                                           | 1                                                           | 2                                                           | 3                                                           | 4                                                           | 5                                                           | 6                                                           | 7                                                           | 8                                                           | …                                                           | 15                                                          | 16                                                          | …                                                           | 23                                                          | 24                                                          | …                                                           | 55                                                          | 56                                                          | …                                                           | 63                                                          |
+| sync + reserved | sync + reserved | sync + reserved | sync + reserved | sync + reserved | sync + reserved | sync + reserved | sync + reserved | 8 bit slave address | 8 bit slave address | 8 bit slave address | RW + 7 bit register addr. | RW + 7 bit register addr. | RW + 7 bit register addr. | 32 bit data | 32 bit data | 32 bit data | CRC | CRC | CRC |
+| 0…7 | 0…7 | 0…7 | 0…7 | 0…7 | 0…7 | 0…7 | 0…7 | 8…15 | 8…15 | 8…15 | 16…23 | 16…23 | 16…23 | 24…55 | 24…55 | 24…55 | 56…63 | 56…63 | 56…63 |
+| 1 | 0 | 1 | 0 | Reserved (don't cares but included in CRC) | Reserved (don't cares but included in CRC) | Reserved (don't cares but included in CRC) | Reserved (don't cares but included in CRC) | SLAVEADDR =(AD0, AD1) | SLAVEADDR =(AD0, AD1) | SLAVEADDR =(AD0, AD1) | register address | register address | 1 | data bytes 3, 2, 1, 0 (high to low byte) | data bytes 3, 2, 1, 0 (high to low byte) | data bytes 3, 2, 1, 0 (high to low byte) | CRC | CRC | CRC |
+| 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | … | 15 | 16 | … | 23 | 24 | … | 55 | 56 | … | 63 |
 
 A sync nibble precedes each transmission to and from the TMC7300 and is embedded into the first transmitted  byte,  followed  by  an  addressing  byte  (0  to  3,  selected  by  pins  AD0  (LSB)  and  AD1  for TMC7300). Each transmission allows a synchronization of the internal baud rate divider to the master clock. The actual baud rate is adapted, and variations of the internal clock frequency are compensated. Thus, the baud rate can be freely chosen within the valid range. Each transmitted byte starts with a start bit (logic 0, low level on UART pin) and ends with a stop bit (logic 1, high level on UART pin). The bit time is calculated by measuring the time from the beginning of start bit (1 to 0 transition) to the end of the sync frame (1 to 0 transition from bit 2 to bit 3). All data is transmitted bytewise. The 32-bit data words are transmitted with the highest byte first.
 
@@ -424,25 +424,25 @@ The UART line must be logic high during idle state.
 
 ## 4.1.2 Read Access
 
-| UART READ ACCESS REQUEST DATAGRAM STRUCTURE          | UART READ ACCESS REQUEST DATAGRAM STRUCTURE          | UART READ ACCESS REQUEST DATAGRAM STRUCTURE          | UART READ ACCESS REQUEST DATAGRAM STRUCTURE          | UART READ ACCESS REQUEST DATAGRAM STRUCTURE          | UART READ ACCESS REQUEST DATAGRAM STRUCTURE          | UART READ ACCESS REQUEST DATAGRAM STRUCTURE          | UART READ ACCESS REQUEST DATAGRAM STRUCTURE          | UART READ ACCESS REQUEST DATAGRAM STRUCTURE          | UART READ ACCESS REQUEST DATAGRAM STRUCTURE          | UART READ ACCESS REQUEST DATAGRAM STRUCTURE          | UART READ ACCESS REQUEST DATAGRAM STRUCTURE          | UART READ ACCESS REQUEST DATAGRAM STRUCTURE          | UART READ ACCESS REQUEST DATAGRAM STRUCTURE          | UART READ ACCESS REQUEST DATAGRAM STRUCTURE          | UART READ ACCESS REQUEST DATAGRAM STRUCTURE          |
-|------------------------------------------------------|------------------------------------------------------|------------------------------------------------------|------------------------------------------------------|------------------------------------------------------|------------------------------------------------------|------------------------------------------------------|------------------------------------------------------|------------------------------------------------------|------------------------------------------------------|------------------------------------------------------|------------------------------------------------------|------------------------------------------------------|------------------------------------------------------|------------------------------------------------------|------------------------------------------------------|
+| UART READ ACCESS REQUEST DATAGRAM STRUCTURE | UART READ ACCESS REQUEST DATAGRAM STRUCTURE | UART READ ACCESS REQUEST DATAGRAM STRUCTURE | UART READ ACCESS REQUEST DATAGRAM STRUCTURE | UART READ ACCESS REQUEST DATAGRAM STRUCTURE | UART READ ACCESS REQUEST DATAGRAM STRUCTURE | UART READ ACCESS REQUEST DATAGRAM STRUCTURE | UART READ ACCESS REQUEST DATAGRAM STRUCTURE | UART READ ACCESS REQUEST DATAGRAM STRUCTURE | UART READ ACCESS REQUEST DATAGRAM STRUCTURE | UART READ ACCESS REQUEST DATAGRAM STRUCTURE | UART READ ACCESS REQUEST DATAGRAM STRUCTURE | UART READ ACCESS REQUEST DATAGRAM STRUCTURE | UART READ ACCESS REQUEST DATAGRAM STRUCTURE | UART READ ACCESS REQUEST DATAGRAM STRUCTURE | UART READ ACCESS REQUEST DATAGRAM STRUCTURE |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | each byte is LSB…MSB, highest byte transmitted first | each byte is LSB…MSB, highest byte transmitted first | each byte is LSB…MSB, highest byte transmitted first | each byte is LSB…MSB, highest byte transmitted first | each byte is LSB…MSB, highest byte transmitted first | each byte is LSB…MSB, highest byte transmitted first | each byte is LSB…MSB, highest byte transmitted first | each byte is LSB…MSB, highest byte transmitted first | each byte is LSB…MSB, highest byte transmitted first | each byte is LSB…MSB, highest byte transmitted first | each byte is LSB…MSB, highest byte transmitted first | each byte is LSB…MSB, highest byte transmitted first | each byte is LSB…MSB, highest byte transmitted first | each byte is LSB…MSB, highest byte transmitted first | each byte is LSB…MSB, highest byte transmitted first | each byte is LSB…MSB, highest byte transmitted first |
-| sync + reserved 8 bit                                | sync + reserved 8 bit                                | sync + reserved 8 bit                                | sync + reserved 8 bit                                | sync + reserved 8 bit                                | sync + reserved 8 bit                                | sync + reserved 8 bit                                | sync + reserved 8 bit                                | slave address                                        | slave address                                        | RW + 7 bit register address                          | RW + 7 bit register address                          | RW + 7 bit register address                          | CRC                                                  | CRC                                                  |                                                      |
-| 0...7                                                | 0...7                                                | 0...7                                                | 0...7                                                | 0...7                                                | 0...7                                                | 0...7                                                | 0...7                                                | 8…15                                                 | 8…15                                                 | 16…23                                                | 16…23                                                | 16…23                                                | 24…31                                                | 24…31                                                |                                                      |
-| 1                                                    | 0                                                    | 1                                                    | 0                                                    | Reserved (don't cares but included in CRC)           | Reserved (don't cares but included in CRC)           | Reserved (don't cares but included in CRC)           | Reserved (don't cares but included in CRC)           | SLAVEADDR =(AD0, AD1)                                | SLAVEADDR =(AD0, AD1)                                | register address                                     | register address                                     | 0                                                    | CRC                                                  | CRC                                                  |                                                      |
-| 0                                                    | 1                                                    | 2                                                    | 3                                                    | 4                                                    | 5                                                    | 6                                                    | 7                                                    | 8                                                    | 15                                                   | 16                                                   | …                                                    | 23 24                                                | …                                                    | 31                                                   |                                                      |
+| sync + reserved 8 bit | sync + reserved 8 bit | sync + reserved 8 bit | sync + reserved 8 bit | sync + reserved 8 bit | sync + reserved 8 bit | sync + reserved 8 bit | sync + reserved 8 bit | slave address | slave address | RW + 7 bit register address | RW + 7 bit register address | RW + 7 bit register address | CRC | CRC |  |
+| 0...7 | 0...7 | 0...7 | 0...7 | 0...7 | 0...7 | 0...7 | 0...7 | 8…15 | 8…15 | 16…23 | 16…23 | 16…23 | 24…31 | 24…31 |  |
+| 1 | 0 | 1 | 0 | Reserved (don't cares but included in CRC) | Reserved (don't cares but included in CRC) | Reserved (don't cares but included in CRC) | Reserved (don't cares but included in CRC) | SLAVEADDR =(AD0, AD1) | SLAVEADDR =(AD0, AD1) | register address | register address | 0 | CRC | CRC |  |
+| 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 15 | 16 | … | 23 24 | … | 31 |  |
 
 The read access request datagram structure is  identical  to  the  write  access  datagram  structure  but uses a lower number of user bits. Its function is the addressing of the slave and the transmission of the desired register address for the read access. The TMC2300 responds with the same baud rate as the master uses for the read request.
 
 In  order  to  ensure  a  clean  bus  transition  from  the  master  to  the  slave,  the  TMC2300  does  not immediately send the reply to a read access, but it uses a programmable delay time after which the first  reply  byte  becomes  sent  following  a  read  request.  This  delay  time  can  be  set  in  multiples  of eight  bit  times  using SENDDELAY time  setting  (default=8  bit  times)  according  to  the  needs  of  the master. In a multi-slave system, set SENDDELAY to min. 2 for all slaves. Otherwise, a non-addressed slave might detect a transmission error upon read access to a different slave.
 
-| UART READ ACCESS REPLY DATAGRAM STRUCTURE                        | UART READ ACCESS REPLY DATAGRAM STRUCTURE                        | UART READ ACCESS REPLY DATAGRAM STRUCTURE                        | UART READ ACCESS REPLY DATAGRAM STRUCTURE                        | UART READ ACCESS REPLY DATAGRAM STRUCTURE                        | UART READ ACCESS REPLY DATAGRAM STRUCTURE                        | UART READ ACCESS REPLY DATAGRAM STRUCTURE                        | UART READ ACCESS REPLY DATAGRAM STRUCTURE                        | UART READ ACCESS REPLY DATAGRAM STRUCTURE                        | UART READ ACCESS REPLY DATAGRAM STRUCTURE                        | UART READ ACCESS REPLY DATAGRAM STRUCTURE                        | UART READ ACCESS REPLY DATAGRAM STRUCTURE                        | UART READ ACCESS REPLY DATAGRAM STRUCTURE                        | UART READ ACCESS REPLY DATAGRAM STRUCTURE                        | UART READ ACCESS REPLY DATAGRAM STRUCTURE                        | UART READ ACCESS REPLY DATAGRAM STRUCTURE                        | UART READ ACCESS REPLY DATAGRAM STRUCTURE                        | UART READ ACCESS REPLY DATAGRAM STRUCTURE                        | UART READ ACCESS REPLY DATAGRAM STRUCTURE                        | UART READ ACCESS REPLY DATAGRAM STRUCTURE                        |
-|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|
+| UART READ ACCESS REPLY DATAGRAM STRUCTURE | UART READ ACCESS REPLY DATAGRAM STRUCTURE | UART READ ACCESS REPLY DATAGRAM STRUCTURE | UART READ ACCESS REPLY DATAGRAM STRUCTURE | UART READ ACCESS REPLY DATAGRAM STRUCTURE | UART READ ACCESS REPLY DATAGRAM STRUCTURE | UART READ ACCESS REPLY DATAGRAM STRUCTURE | UART READ ACCESS REPLY DATAGRAM STRUCTURE | UART READ ACCESS REPLY DATAGRAM STRUCTURE | UART READ ACCESS REPLY DATAGRAM STRUCTURE | UART READ ACCESS REPLY DATAGRAM STRUCTURE | UART READ ACCESS REPLY DATAGRAM STRUCTURE | UART READ ACCESS REPLY DATAGRAM STRUCTURE | UART READ ACCESS REPLY DATAGRAM STRUCTURE | UART READ ACCESS REPLY DATAGRAM STRUCTURE | UART READ ACCESS REPLY DATAGRAM STRUCTURE | UART READ ACCESS REPLY DATAGRAM STRUCTURE | UART READ ACCESS REPLY DATAGRAM STRUCTURE | UART READ ACCESS REPLY DATAGRAM STRUCTURE | UART READ ACCESS REPLY DATAGRAM STRUCTURE |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | each byte is LSB…MSB, highest byte transmitted first 0 ...... 63 | each byte is LSB…MSB, highest byte transmitted first 0 ...... 63 | each byte is LSB…MSB, highest byte transmitted first 0 ...... 63 | each byte is LSB…MSB, highest byte transmitted first 0 ...... 63 | each byte is LSB…MSB, highest byte transmitted first 0 ...... 63 | each byte is LSB…MSB, highest byte transmitted first 0 ...... 63 | each byte is LSB…MSB, highest byte transmitted first 0 ...... 63 | each byte is LSB…MSB, highest byte transmitted first 0 ...... 63 | each byte is LSB…MSB, highest byte transmitted first 0 ...... 63 | each byte is LSB…MSB, highest byte transmitted first 0 ...... 63 | each byte is LSB…MSB, highest byte transmitted first 0 ...... 63 | each byte is LSB…MSB, highest byte transmitted first 0 ...... 63 | each byte is LSB…MSB, highest byte transmitted first 0 ...... 63 | each byte is LSB…MSB, highest byte transmitted first 0 ...... 63 | each byte is LSB…MSB, highest byte transmitted first 0 ...... 63 | each byte is LSB…MSB, highest byte transmitted first 0 ...... 63 | each byte is LSB…MSB, highest byte transmitted first 0 ...... 63 | each byte is LSB…MSB, highest byte transmitted first 0 ...... 63 | each byte is LSB…MSB, highest byte transmitted first 0 ...... 63 | each byte is LSB…MSB, highest byte transmitted first 0 ...... 63 |
-| sync + reserved                                                  | sync + reserved                                                  | sync + reserved                                                  | sync + reserved                                                  | sync + reserved                                                  | sync + reserved                                                  | sync + reserved                                                  | sync + reserved                                                  | 8 bit master address                                             | 8 bit master address                                             | RW + 7 bit register addr.                                        | RW + 7 bit register addr.                                        | 32 bit data                                                      | 32 bit data                                                      | 32 bit data                                                      | CRC                                                              | CRC                                                              | CRC                                                              |                                                                  |                                                                  |
-| 0…7                                                              | 0…7                                                              | 0…7                                                              | 0…7                                                              | 0…7                                                              | 0…7                                                              | 0…7                                                              | 0…7                                                              | 8…15                                                             | 8…15                                                             | 16…23                                                            | 16…23                                                            | 24…55                                                            | 24…55                                                            | 24…55                                                            | 56…63                                                            | 56…63                                                            | 56…63                                                            |                                                                  |                                                                  |
-| 1                                                                | 0                                                                | 1                                                                | 0                                                                |                                                                  | reserved (0)                                                     | reserved (0)                                                     | reserved (0)                                                     | 0xFF                                                             | 0xFF                                                             | register address                                                 | 0                                                                | data bytes 3, 2, 1, 0 (high to low byte)                         | data bytes 3, 2, 1, 0 (high to low byte)                         | data bytes 3, 2, 1, 0 (high to low byte)                         | CRC                                                              | CRC                                                              | CRC                                                              |                                                                  |                                                                  |
-| 0                                                                | 1                                                                | 2                                                                | 3                                                                | 4                                                                | 5                                                                | 6                                                                | 7                                                                | 8                                                                | 15                                                               | 16                                                               | 23                                                               | 24                                                               | …                                                                | 55                                                               | 56                                                               | …                                                                | 63                                                               |                                                                  |                                                                  |
+| sync + reserved | sync + reserved | sync + reserved | sync + reserved | sync + reserved | sync + reserved | sync + reserved | sync + reserved | 8 bit master address | 8 bit master address | RW + 7 bit register addr. | RW + 7 bit register addr. | 32 bit data | 32 bit data | 32 bit data | CRC | CRC | CRC |  |  |
+| 0…7 | 0…7 | 0…7 | 0…7 | 0…7 | 0…7 | 0…7 | 0…7 | 8…15 | 8…15 | 16…23 | 16…23 | 24…55 | 24…55 | 24…55 | 56…63 | 56…63 | 56…63 |  |  |
+| 1 | 0 | 1 | 0 |  | reserved (0) | reserved (0) | reserved (0) | 0xFF | 0xFF | register address | 0 | data bytes 3, 2, 1, 0 (high to low byte) | data bytes 3, 2, 1, 0 (high to low byte) | data bytes 3, 2, 1, 0 (high to low byte) | CRC | CRC | CRC |  |  |
+| 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 15 | 16 | 23 | 24 | … | 55 | 56 | … | 63 |  |  |
 
 The  read  response  is  sent  to  the  master  using  address  code  %11111111.  The  transmitter  becomes switched inactive four bit times after the last bit is sent.
 
@@ -474,11 +474,11 @@ C-CODE EXAMPLE FOR CRC CALCULATION void swuart_calcCRC(UCHAR* datagram, UCHAR da
 
 The UART interface on the TMC7300 uses a single bi-direction pin:
 
-| UART I NTERFACE SIGNAL   | UART I NTERFACE SIGNAL                                                         |
-|--------------------------|--------------------------------------------------------------------------------|
-| UART                     | Non-inverted data input and output. I/O with Schmitt Trigger and VCC_IO level. |
-| AD0                      | IC UART address bit 0 (LSB)                                                    |
-| AD1                      | IC UART address bit 1                                                          |
+| UART I NTERFACE SIGNAL | UART I NTERFACE SIGNAL |
+| - | - |
+| UART | Non-inverted data input and output. I/O with Schmitt Trigger and VCC_IO level. |
+| AD0 | IC UART address bit 0 (LSB) |
+| AD1 | IC UART address bit 1 |
 
 The IC checks PDN\_UART for correctly received datagrams with its own address continuously. It adapts to the baud rate based on the sync nibble, as described before. In case of a read access, it switches on its output drivers and sends its response using the same baud rate. The output becomes switched off four bit times after transfer of the last stop bit.
 
@@ -520,186 +520,186 @@ This chapter gives an overview of the complete register set. Some of the registe
 - -Reset default : All registers become reset to 0 upon power up, unless otherwise noted.
 - Add 0x80 to the address Addr for write accesses!
 
-| NOTATION OF HEXADECIMAL AND BINARY NUMBERS   | NOTATION OF HEXADECIMAL AND BINARY NUMBERS    |
-|----------------------------------------------|-----------------------------------------------|
-| 0x                                           | precedes a hexadecimal number, e.g. 0x04      |
-| %                                            | precedes a multi-bit binary number, e.g. %100 |
+| NOTATION OF HEXADECIMAL AND BINARY NUMBERS | NOTATION OF HEXADECIMAL AND BINARY NUMBERS |
+| - | - |
+| 0x | precedes a hexadecimal number, e.g. 0x04 |
+| % | precedes a multi-bit binary number, e.g. %100 |
 
-| NOTATION OF R/W FIELD   |                                            |
-|-------------------------|--------------------------------------------|
-| R                       | Read only                                  |
-| W                       | Write only                                 |
-| R/W                     | Read- and writable register                |
-| R+WC                    | Status register. Write 1-bit to clear flag |
+| NOTATION OF R/W FIELD |  |
+| - | - |
+| R | Read only |
+| W | Write only |
+| R/W | Read- and writable register |
+| R+WC | Status register. Write 1-bit to clear flag |
 
 ## OVERVIEW REGISTER MAPPING
 
-| REGISTER                        | DESCRIPTION                                                                                                                                                         |
-|---------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| General Configuration Registers | These registers contain - global configuration - global status flags - interface configuration                                                                      |
-| Chopper Register Set            | This register set offers registers for - chopper settings, e.g. frequency - passive braking and freewheeling options - driver diagnostics - driver enable / disable |
-| Motor Control Registers         | Register set for actual control of motor operation                                                                                                                  |
+| REGISTER | DESCRIPTION |
+| - | - |
+| General Configuration Registers | These registers contain - global configuration - global status flags - interface configuration |
+| Chopper Register Set | This register set offers registers for - chopper settings, e.g. frequency - passive braking and freewheeling options - driver diagnostics - driver enable / disable |
+| Motor Control Registers | Register set for actual control of motor operation |
 
 ## 5.1 General Registers
 
-| GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)   | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)   | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)   | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)                                                                                                                                                                                                                                                                                    | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)   |
-|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------|
-| R/W                                             | Addr                                            | n                                               | Description / bit names                                                                                                                                                                                                                                                                                                          |                                                 |
-|                                                 |                                                 | Register                                        | Bit GCONF - Global configuration                                                                                                                                                                                                                                                                                                 |                                                 |
-|                                                 |                                                 |                                                 | flags 0 PWM_direct ( Reset default=0 ) 0: Do not use this mode. 1: Normal DC-motor operation Attention : Do not enable driver prior to setting                                                                                                                                                                                   |                                                 |
-|                                                 |                                                 |                                                 | this flag. Motors 1 would start running. 1 extcap ( Reset default=0 ) 0: Operation without external capacitor on VCP.                                                                                                                                                                                                            |                                                 |
-|                                                 |                                                 |                                                 | 1: External capacitor available. No switching delays. 2 par_mode ( Reset default=0 ) 0: normal operation (dual motor) 1: Single DC-motor operation: Parallel operation                                                                                                                                                           |                                                 |
-| RW                                              | 0x00                                            | 10 GCONF                                        | for single motor. Bridge OA1 and OB1, OA2 and OB2 output identical signals. Control is by bridge A, only. Externally bridge the outputs and the sense resistor connection. Attention : Do not enable driver prior to setting this flag, if outputs are bridged!                                                                  |                                                 |
-|                                                 |                                                 |                                                 | 3 reserved / set to 0                                                                                                                                                                                                                                                                                                            |                                                 |
-|                                                 |                                                 |                                                 | 4 / set to 0                                                                                                                                                                                                                                                                                                                     |                                                 |
-|                                                 |                                                 |                                                 | reserved 5 reserved to 0                                                                                                                                                                                                                                                                                                         |                                                 |
-|                                                 |                                                 |                                                 | / set 6 reserved / set to 0                                                                                                                                                                                                                                                                                                      |                                                 |
-|                                                 |                                                 |                                                 | 7                                                                                                                                                                                                                                                                                                                                |                                                 |
-|                                                 |                                                 |                                                 | test_mode 0: Normal operation 1: Enable analog test output on pin A1 CURRENT_LIMIT [1..0] selects the function of A1: 0: T120; 1: DAC Attention: Not for user, set to 0 for normal operation!                                                                                                                                    |                                                 |
-|                                                 |                                                 |                                                 | Bit GSTAT - Global status flags (Re- Write with '1' bit to clear respective flags) 0 reset                                                                                                                                                                                                                                       |                                                 |
-|                                                 |                                                 |                                                 | cleared to reset values. 1 drv_err                                                                                                                                                                                                                                                                                               |                                                 |
-| R+ WC                                           | 0x01                                            | 3 GSTAT                                         | 1: Indicates, that the driver has been shut down due to overtemperature or short circuit detection since the last read access. Read DRV_STATUS for details. The flag can only be cleared when all error conditions are cleared. 2 u3v5 1: Actual state of the supply voltage comparator. high value means that the voltage sinks |                                                 |
-|                                                 |                                                 |                                                 | 3.5V. This flag is not latched and thus does                                                                                                                                                                                                                                                                                     |                                                 |
-|                                                 | 0x02                                            |                                                 | A need to be cleared.                                                                                                                                                                                                                                                                                                            |                                                 |
-| R                                               |                                                 |                                                 | below not Interface transmission counter. This register becomes incremented with each successful UART interface write                                                                                                                                                                                                            |                                                 |
-|                                                 |                                                 |                                                 | 1: Indicates that the IC has been reset since the last read access to GSTAT . All registers have been                                                                                                                                                                                                                            |                                                 |
-|                                                 |                                                 |                                                 | access. Read out to check the serial transmission for                                                                                                                                                                                                                                                                            |                                                 |
-|                                                 |                                                 |                                                 | lost data. Read accesses do                                                                                                                                                                                                                                                                                                      |                                                 |
-|                                                 |                                                 |                                                 | not change the content.                                                                                                                                                                                                                                                                                                          |                                                 |
-|                                                 |                                                 |                                                 | The counter wraps around from 255 to 0.                                                                                                                                                                                                                                                                                          |                                                 |
-| 8 IFCNT                                         | 8 IFCNT                                         | 8 IFCNT                                         | 8 IFCNT                                                                                                                                                                                                                                                                                                                          | 8 IFCNT                                         |
+| GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) |
+| - | - | - | - | - |
+| R/W | Addr | n | Description / bit names |  |
+|  |  | Register | Bit GCONF - Global configuration |  |
+|  |  |  | flags 0 PWM_direct ( Reset default=0 ) 0: Do not use this mode. 1: Normal DC-motor operation Attention : Do not enable driver prior to setting |  |
+|  |  |  | this flag. Motors 1 would start running. 1 extcap ( Reset default=0 ) 0: Operation without external capacitor on VCP. |  |
+|  |  |  | 1: External capacitor available. No switching delays. 2 par_mode ( Reset default=0 ) 0: normal operation (dual motor) 1: Single DC-motor operation: Parallel operation |  |
+| RW | 0x00 | 10 GCONF | for single motor. Bridge OA1 and OB1, OA2 and OB2 output identical signals. Control is by bridge A, only. Externally bridge the outputs and the sense resistor connection. Attention : Do not enable driver prior to setting this flag, if outputs are bridged! |  |
+|  |  |  | 3 reserved / set to 0 |  |
+|  |  |  | 4 / set to 0 |  |
+|  |  |  | reserved 5 reserved to 0 |  |
+|  |  |  | / set 6 reserved / set to 0 |  |
+|  |  |  | 7 |  |
+|  |  |  | test_mode 0: Normal operation 1: Enable analog test output on pin A1 CURRENT_LIMIT [1..0] selects the function of A1: 0: T120; 1: DAC Attention: Not for user, set to 0 for normal operation! |  |
+|  |  |  | Bit GSTAT - Global status flags (Re- Write with '1' bit to clear respective flags) 0 reset |  |
+|  |  |  | cleared to reset values. 1 drv_err |  |
+| R+ WC | 0x01 | 3 GSTAT | 1: Indicates, that the driver has been shut down due to overtemperature or short circuit detection since the last read access. Read DRV_STATUS for details. The flag can only be cleared when all error conditions are cleared. 2 u3v5 1: Actual state of the supply voltage comparator. high value means that the voltage sinks |  |
+|  |  |  | 3.5V. This flag is not latched and thus does |  |
+|  | 0x02 |  | A need to be cleared. |  |
+| R |  |  | below not Interface transmission counter. This register becomes incremented with each successful UART interface write |  |
+|  |  |  | 1: Indicates that the IC has been reset since the last read access to GSTAT . All registers have been |  |
+|  |  |  | access. Read out to check the serial transmission for |  |
+|  |  |  | lost data. Read accesses do |  |
+|  |  |  | not change the content. |  |
+|  |  |  | The counter wraps around from 255 to 0. |  |
+| 8 IFCNT | 8 IFCNT | 8 IFCNT | 8 IFCNT | 8 IFCNT |
 
-| GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)   | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)   | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)   | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)   | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)   | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)                                                                                                                                    |
-|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| R/W                                             | Addr                                            | n                                               | Register                                        | Description / bit names                         | Description / bit names                                                                                                                                                          |
-| W                                               | 0x03                                            | 4                                               | SLAVECONF                                       | Bit 11..8                                       | SLAVECONF SENDDELAY for read access (time until reply is sent): 0, 1: 8 bit times ( Attention: Don't use 0 or 1 in multi-slave systems ) 2, 3: 3*8 bit times 4, 5: 5*8 bit times |
-| R                                               | 0x06                                            | 10 + 8                                          | IOIN                                            | Bit                                             | INPUT (Reads the state of all input pins available)                                                                                                                              |
-| R                                               | 0x06                                            | 10 + 8                                          | IOIN                                            | 0                                               | EN (1=enable driver)                                                                                                                                                             |
-| R                                               | 0x06                                            | 10 + 8                                          | IOIN                                            | 1                                               | NSTDBY (0=standby, 1=enable)                                                                                                                                                     |
-| R                                               | 0x06                                            | 10 + 8                                          | IOIN                                            | 2                                               | AD0                                                                                                                                                                              |
-| R                                               | 0x06                                            | 10 + 8                                          | IOIN                                            | 3                                               | AD1                                                                                                                                                                              |
-| R                                               | 0x06                                            | 10 + 8                                          | IOIN                                            | 4 5                                             | DIAG                                                                                                                                                                             |
-| R                                               | 0x06                                            | 10 + 8                                          | IOIN                                            |                                                 | 1: UART interface on                                                                                                                                                             |
-| R                                               | 0x06                                            | 10 + 8                                          | IOIN                                            | 6 7                                             | UART input MODE input                                                                                                                                                            |
-| R                                               | 0x06                                            | 10 + 8                                          | IOIN                                            | 8                                               | 0: UART controlled operation A2                                                                                                                                                  |
-| R                                               | 0x06                                            | 10 + 8                                          | IOIN                                            | 9                                               | A1                                                                                                                                                                               |
-| R                                               | 0x06                                            | 10 + 8                                          | IOIN                                            | 10                                              | COMP_A1A2 1: during LS passive braking: A1 voltage > A2 voltage                                                                                                                  |
-| R                                               | 0x06                                            | 10 + 8                                          | IOIN                                            | 11                                              | COMP_B1B2 1: during LS passive braking: B1 voltage > B2 voltage                                                                                                                  |
-| R                                               | 0x06                                            | 10 + 8                                          | IOIN                                            | 31.. 24                                         | VERSION : 0x40=first version of the IC Identical numbers mean full digital compatibility.                                                                                        |
+| GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) |
+| - | - | - | - | - | - |
+| R/W | Addr | n | Register | Description / bit names | Description / bit names |
+| W | 0x03 | 4 | SLAVECONF | Bit 11..8 | SLAVECONF SENDDELAY for read access (time until reply is sent): 0, 1: 8 bit times ( Attention: Don't use 0 or 1 in multi-slave systems ) 2, 3: 3*8 bit times 4, 5: 5*8 bit times |
+| R | 0x06 | 10 + 8 | IOIN | Bit | INPUT (Reads the state of all input pins available) |
+| R | 0x06 | 10 + 8 | IOIN | 0 | EN (1=enable driver) |
+| R | 0x06 | 10 + 8 | IOIN | 1 | NSTDBY (0=standby, 1=enable) |
+| R | 0x06 | 10 + 8 | IOIN | 2 | AD0 |
+| R | 0x06 | 10 + 8 | IOIN | 3 | AD1 |
+| R | 0x06 | 10 + 8 | IOIN | 4 5 | DIAG |
+| R | 0x06 | 10 + 8 | IOIN |  | 1: UART interface on |
+| R | 0x06 | 10 + 8 | IOIN | 6 7 | UART input MODE input |
+| R | 0x06 | 10 + 8 | IOIN | 8 | 0: UART controlled operation A2 |
+| R | 0x06 | 10 + 8 | IOIN | 9 | A1 |
+| R | 0x06 | 10 + 8 | IOIN | 10 | COMP_A1A2 1: during LS passive braking: A1 voltage > A2 voltage |
+| R | 0x06 | 10 + 8 | IOIN | 11 | COMP_B1B2 1: during LS passive braking: B1 voltage > B2 voltage |
+| R | 0x06 | 10 + 8 | IOIN | 31.. 24 | VERSION : 0x40=first version of the IC Identical numbers mean full digital compatibility. |
 
 ## 5.2 Motor Control
 
-| MOTOR CONTROL REGISTER SET (0X 10…0 X1F)   | MOTOR CONTROL REGISTER SET (0X 10…0 X1F)   | MOTOR CONTROL REGISTER SET (0X 10…0 X1F)   | MOTOR CONTROL REGISTER SET (0X 10…0 X1F)   | MOTOR CONTROL REGISTER SET (0X 10…0 X1F)   | MOTOR CONTROL REGISTER SET (0X 10…0 X1F)                                                                                                                                                                                                                                                                                                                                                  |
-|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| R/W                                        | Addr                                       | n                                          | Register                                   | Description / bit names                    | Description / bit names                                                                                                                                                                                                                                                                                                                                                                   |
-| W                                          | 0x10                                       | 1 + 5                                      | CURRENT_ LIMIT                             | Bit                                        | CURRENT_LIMIT - Driver current control 0 motorrun ( Reset default=1 )                                                                                                                                                                                                                                                                                                                     |
-| W                                          | 0x10                                       | 1 + 5                                      | CURRENT_ LIMIT                             | 12..8                                      | selected ( PWM_CONF ). IRUN ( Reset default=31 ) Run current limit for both motors (0=1/32 … 31=32/32) Set a current value to limit motor torque. Each full bridge current is individually cycle by cycle limited by IRUN setting. When current limiting is not active, OLA resp. OLB become set. Hint: Choose sense resistors in a way, that IRUN limit is 8 to 31 for best performance. |
-| W                                          | 0x22                                       | 9 + 9                                      | PWM_AB                                     | Bit                                        | PWM_DIRECT - Driver duty cycle control                                                                                                                                                                                                                                                                                                                                                    |
-| W                                          | 0x22                                       | 9 + 9                                      | PWM_AB                                     | 8..0                                       | PWM_A , signed: Bridge A PWM duty cycle (-255 to +255 => -100% to +100%)                                                                                                                                                                                                                                                                                                                  |
-| W                                          | 0x22                                       | 9 + 9                                      | PWM_AB                                     | 24..16                                     | PWM_B , signed: Bridge B PWM duty cycle (-255 to +255 => -100% to +100%)                                                                                                                                                                                                                                                                                                                  |
+| MOTOR CONTROL REGISTER SET (0X 10…0 X1F) | MOTOR CONTROL REGISTER SET (0X 10…0 X1F) | MOTOR CONTROL REGISTER SET (0X 10…0 X1F) | MOTOR CONTROL REGISTER SET (0X 10…0 X1F) | MOTOR CONTROL REGISTER SET (0X 10…0 X1F) | MOTOR CONTROL REGISTER SET (0X 10…0 X1F) |
+| - | - | - | - | - | - |
+| R/W | Addr | n | Register | Description / bit names | Description / bit names |
+| W | 0x10 | 1 + 5 | CURRENT_ LIMIT | Bit | CURRENT_LIMIT - Driver current control 0 motorrun ( Reset default=1 ) |
+| W | 0x10 | 1 + 5 | CURRENT_ LIMIT | 12..8 | selected ( PWM_CONF ). IRUN ( Reset default=31 ) Run current limit for both motors (0=1/32 … 31=32/32) Set a current value to limit motor torque. Each full bridge current is individually cycle by cycle limited by IRUN setting. When current limiting is not active, OLA resp. OLB become set. Hint: Choose sense resistors in a way, that IRUN limit is 8 to 31 for best performance. |
+| W | 0x22 | 9 + 9 | PWM_AB | Bit | PWM_DIRECT - Driver duty cycle control |
+| W | 0x22 | 9 + 9 | PWM_AB | 8..0 | PWM_A , signed: Bridge A PWM duty cycle (-255 to +255 => -100% to +100%) |
+| W | 0x22 | 9 + 9 | PWM_AB | 24..16 | PWM_B , signed: Bridge B PWM duty cycle (-255 to +255 => -100% to +100%) |
 
 ## 5.3 Chopper Control Registers
 
-| CHOPPER CONTROL REGISTER SET (0X 6C…0 X7F)   | CHOPPER CONTROL REGISTER SET (0X 6C…0 X7F)   | CHOPPER CONTROL REGISTER SET (0X 6C…0 X7F)   | CHOPPER CONTROL REGISTER SET (0X 6C…0 X7F)   | CHOPPER CONTROL REGISTER SET (0X 6C…0 X7F)                          | CHOPPER CONTROL REGISTER SET (0X 6C…0 X7F)   |
-|----------------------------------------------|----------------------------------------------|----------------------------------------------|----------------------------------------------|---------------------------------------------------------------------|----------------------------------------------|
-| R/W                                          | Addr                                         | n                                            | Register                                     | Description / bit names                                             | Range [Unit]                                 |
-| RW                                           | 0x6C                                         | 32                                           | CHOPCONF                                     | Chopper and driver configuration See separate table!                | Reset default= 0x13008001                    |
-| R                                            | 0x6F                                         | 32                                           | DRV_ STATUS                                  | Driver status flags and current level read back See separate table! |                                              |
-| RW                                           | 0x70                                         | 22                                           | PWMCONF                                      | StealthChop PWM chopper configuration See separate table!           | Reset default= 0xC40D1024                    |
+| CHOPPER CONTROL REGISTER SET (0X 6C…0 X7F) | CHOPPER CONTROL REGISTER SET (0X 6C…0 X7F) | CHOPPER CONTROL REGISTER SET (0X 6C…0 X7F) | CHOPPER CONTROL REGISTER SET (0X 6C…0 X7F) | CHOPPER CONTROL REGISTER SET (0X 6C…0 X7F) | CHOPPER CONTROL REGISTER SET (0X 6C…0 X7F) |
+| - | - | - | - | - | - |
+| R/W | Addr | n | Register | Description / bit names | Range [Unit] |
+| RW | 0x6C | 32 | CHOPCONF | Chopper and driver configuration See separate table! | Reset default= 0x13008001 |
+| R | 0x6F | 32 | DRV_ STATUS | Driver status flags and current level read back See separate table! |  |
+| RW | 0x70 | 22 | PWMCONF | StealthChop PWM chopper configuration See separate table! | Reset default= 0xC40D1024 |
 
 ## 5.3.1 CHOPCONF -Chopper Configuration
 
-| 0X6C: CHOPCONF - CHOPPER CONFIGURATION   | 0X6C: CHOPCONF - CHOPPER CONFIGURATION   | 0X6C: CHOPCONF - CHOPPER CONFIGURATION   | 0X6C: CHOPCONF - CHOPPER CONFIGURATION                                                                                             |
-|------------------------------------------|------------------------------------------|------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
-| Bit                                      | Name                                     | Function                                 | Comment                                                                                                                            |
-| 31                                       | diss2vs                                  | Low side short protection disable        | 0: Short protection low side is on 1: Short protection low side is disabled                                                        |
-| 30                                       | diss2g                                   | short to GND protection disable          | 0: Short to GND protection is on 1: Short to GND protection is disabled                                                            |
-| 29                                       | -                                        | reserved                                 | set to 0 or leave unmodified                                                                                                       |
-| 28                                       |                                          |                                          |                                                                                                                                    |
-| 27                                       |                                          |                                          |                                                                                                                                    |
-| 26                                       |                                          |                                          |                                                                                                                                    |
-| 25                                       |                                          |                                          |                                                                                                                                    |
-| 24                                       |                                          |                                          |                                                                                                                                    |
-| 23                                       | -                                        | reserved                                 | set to 0 or leave unmodified                                                                                                       |
-| 22                                       |                                          |                                          |                                                                                                                                    |
-| 21                                       |                                          |                                          |                                                                                                                                    |
-| 20                                       |                                          |                                          |                                                                                                                                    |
-| 19                                       |                                          |                                          |                                                                                                                                    |
-| 18                                       |                                          |                                          |                                                                                                                                    |
-| 17                                       |                                          |                                          |                                                                                                                                    |
-| 16                                       | tbl1                                     | TBL                                      | %00 … %11:                                                                                                                         |
-| 15                                       | tbl0                                     | blank time select                        | Set current comparator blank time to 16, 24, 32 or 40 clocks Hint : %00 or %01 is recommended for most applications (Default: %01) |
-| 14                                       | -                                        | reserved                                 | set to 0                                                                                                                           |
-| 13                                       |                                          |                                          |                                                                                                                                    |
-| 12                                       |                                          |                                          |                                                                                                                                    |
-| 11                                       |                                          |                                          |                                                                                                                                    |
-| 10                                       |                                          |                                          |                                                                                                                                    |
-| 9                                        |                                          |                                          |                                                                                                                                    |
-| 8                                        |                                          |                                          |                                                                                                                                    |
-| 7                                        |                                          |                                          |                                                                                                                                    |
-| 6                                        |                                          |                                          |                                                                                                                                    |
-| 5                                        |                                          |                                          |                                                                                                                                    |
-| 4                                        |                                          |                                          |                                                                                                                                    |
-| 3                                        |                                          |                                          |                                                                                                                                    |
-| 2                                        |                                          |                                          |                                                                                                                                    |
-| 1                                        |                                          |                                          |                                                                                                                                    |
-| 0                                        | enabledrv                                | driver enable                            | 1: Enable driver (Default: 1, enable)                                                                                              |
+| 0X6C: CHOPCONF - CHOPPER CONFIGURATION | 0X6C: CHOPCONF - CHOPPER CONFIGURATION | 0X6C: CHOPCONF - CHOPPER CONFIGURATION | 0X6C: CHOPCONF - CHOPPER CONFIGURATION |
+| - | - | - | - |
+| Bit | Name | Function | Comment |
+| 31 | diss2vs | Low side short protection disable | 0: Short protection low side is on 1: Short protection low side is disabled |
+| 30 | diss2g | short to GND protection disable | 0: Short to GND protection is on 1: Short to GND protection is disabled |
+| 29 | - | reserved | set to 0 or leave unmodified |
+| 28 |  |  |  |
+| 27 |  |  |  |
+| 26 |  |  |  |
+| 25 |  |  |  |
+| 24 |  |  |  |
+| 23 | - | reserved | set to 0 or leave unmodified |
+| 22 |  |  |  |
+| 21 |  |  |  |
+| 20 |  |  |  |
+| 19 |  |  |  |
+| 18 |  |  |  |
+| 17 |  |  |  |
+| 16 | tbl1 | TBL | %00 … %11: |
+| 15 | tbl0 | blank time select | Set current comparator blank time to 16, 24, 32 or 40 clocks Hint : %00 or %01 is recommended for most applications (Default: %01) |
+| 14 | - | reserved | set to 0 |
+| 13 |  |  |  |
+| 12 |  |  |  |
+| 11 |  |  |  |
+| 10 |  |  |  |
+| 9 |  |  |  |
+| 8 |  |  |  |
+| 7 |  |  |  |
+| 6 |  |  |  |
+| 5 |  |  |  |
+| 4 |  |  |  |
+| 3 |  |  |  |
+| 2 |  |  |  |
+| 1 |  |  |  |
+| 0 | enabledrv | driver enable | 1: Enable driver (Default: 1, enable) |
 
 ## 5.3.2 PWMCONF -Voltage PWM Mode StealthChop
 
-| 0X70: PWMCONF - VOLTAGE MODE PWM STEALTHCHOP   | 0X70: PWMCONF - VOLTAGE MODE PWM STEALTHCHOP   | 0X70: PWMCONF - VOLTAGE MODE PWM STEALTHCHOP   | 0X70: PWMCONF - VOLTAGE MODE PWM STEALTHCHOP                                                                                                                                                       |
-|------------------------------------------------|------------------------------------------------|------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Bit                                            | Name                                           | Function                                       | Comment                                                                                                                                                                                            |
-| 31                                             | -                                              | reserved                                       | set to 0 or leave unmodified                                                                                                                                                                       |
-| 30                                             |                                                |                                                |                                                                                                                                                                                                    |
-| 29                                             |                                                |                                                |                                                                                                                                                                                                    |
-| 28                                             |                                                |                                                |                                                                                                                                                                                                    |
-| 27                                             |                                                |                                                |                                                                                                                                                                                                    |
-| 26                                             |                                                |                                                |                                                                                                                                                                                                    |
-| 25                                             |                                                |                                                |                                                                                                                                                                                                    |
-| 24                                             |                                                |                                                |                                                                                                                                                                                                    |
-| 23                                             | -                                              | reserved                                       | set to 0                                                                                                                                                                                           |
-| 22                                             | -                                              | reserved                                       | set to 0                                                                                                                                                                                           |
-| 21                                             | freewheel1                                     | Allows different                               | Stand still option when motor current setting is zero                                                                                                                                              |
-| 20                                             | freewheel0                                     | standstill modes                               | ( I_HOLD =0). %00: Normal operation (always selected with motorrun =1) %01: Freewheeling %10: Coil shorted using LS drivers (passive braking) %11: Coil shorted using HS drivers (passive braking) |
-| 19                                             | -                                              | reserved                                       | set to 0 or leave unmodified                                                                                                                                                                       |
-| 18                                             | -                                              | reserved                                       | set to 0 or leave unmodified                                                                                                                                                                       |
-| 17                                             | pwm_freq1                                      | PWM frequency                                  | %00: f PWM =2/1024 f CLK                                                                                                                                                                           |
-| 16                                             | pwm_freq0                                      | selection                                      | %01: f PWM =2/683 f CLK %10: f PWM =2/512 f CLK %11: f PWM =2/410 f CLK                                                                                                                            |
-| 15                                             | -                                              | reserved                                       | set to 0 or leave unmodified                                                                                                                                                                       |
-| 14                                             |                                                |                                                |                                                                                                                                                                                                    |
-| 13                                             |                                                |                                                |                                                                                                                                                                                                    |
-| 12                                             |                                                |                                                |                                                                                                                                                                                                    |
-| 11                                             |                                                |                                                |                                                                                                                                                                                                    |
-| 10                                             |                                                |                                                |                                                                                                                                                                                                    |
-| 9                                              |                                                |                                                |                                                                                                                                                                                                    |
-| 8                                              |                                                |                                                |                                                                                                                                                                                                    |
-| 7                                              | -                                              | reserved                                       | set to 0 or leave unmodified                                                                                                                                                                       |
-| 6                                              |                                                |                                                |                                                                                                                                                                                                    |
-| 5                                              |                                                |                                                |                                                                                                                                                                                                    |
-| 4                                              |                                                |                                                |                                                                                                                                                                                                    |
-| 3                                              |                                                |                                                |                                                                                                                                                                                                    |
-| 2                                              |                                                |                                                |                                                                                                                                                                                                    |
-| 1                                              |                                                |                                                |                                                                                                                                                                                                    |
-| 0                                              |                                                |                                                |                                                                                                                                                                                                    |
+| 0X70: PWMCONF - VOLTAGE MODE PWM STEALTHCHOP | 0X70: PWMCONF - VOLTAGE MODE PWM STEALTHCHOP | 0X70: PWMCONF - VOLTAGE MODE PWM STEALTHCHOP | 0X70: PWMCONF - VOLTAGE MODE PWM STEALTHCHOP |
+| - | - | - | - |
+| Bit | Name | Function | Comment |
+| 31 | - | reserved | set to 0 or leave unmodified |
+| 30 |  |  |  |
+| 29 |  |  |  |
+| 28 |  |  |  |
+| 27 |  |  |  |
+| 26 |  |  |  |
+| 25 |  |  |  |
+| 24 |  |  |  |
+| 23 | - | reserved | set to 0 |
+| 22 | - | reserved | set to 0 |
+| 21 | freewheel1 | Allows different | Stand still option when motor current setting is zero |
+| 20 | freewheel0 | standstill modes | ( I_HOLD =0). %00: Normal operation (always selected with motorrun =1) %01: Freewheeling %10: Coil shorted using LS drivers (passive braking) %11: Coil shorted using HS drivers (passive braking) |
+| 19 | - | reserved | set to 0 or leave unmodified |
+| 18 | - | reserved | set to 0 or leave unmodified |
+| 17 | pwm_freq1 | PWM frequency | %00: f PWM =2/1024 f CLK |
+| 16 | pwm_freq0 | selection | %01: f PWM =2/683 f CLK %10: f PWM =2/512 f CLK %11: f PWM =2/410 f CLK |
+| 15 | - | reserved | set to 0 or leave unmodified |
+| 14 |  |  |  |
+| 13 |  |  |  |
+| 12 |  |  |  |
+| 11 |  |  |  |
+| 10 |  |  |  |
+| 9 |  |  |  |
+| 8 |  |  |  |
+| 7 | - | reserved | set to 0 or leave unmodified |
+| 6 |  |  |  |
+| 5 |  |  |  |
+| 4 |  |  |  |
+| 3 |  |  |  |
+| 2 |  |  |  |
+| 1 |  |  |  |
+| 0 |  |  |  |
 
 ## 5.3.3 DRV\_STATUS -Driver Status Flags
 
-| 0X6F: DRV_STATUS - DRIVER STATUS FLAGS AND CURRENT LEVEL READ BACK   | 0X6F: DRV_STATUS - DRIVER STATUS FLAGS AND CURRENT LEVEL READ BACK   | 0X6F: DRV_STATUS - DRIVER STATUS FLAGS AND CURRENT LEVEL READ BACK   | 0X6F: DRV_STATUS - DRIVER STATUS FLAGS AND CURRENT LEVEL READ BACK                                                                                                                                                                       |
-|----------------------------------------------------------------------|----------------------------------------------------------------------|----------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Bit                                                                  | Name                                                                 | Function                                                             | Comment                                                                                                                                                                                                                                  |
-| 31..                                                                 | -                                                                    | 0                                                                    | Ignore these bits                                                                                                                                                                                                                        |
-| 10                                                                   | -                                                                    | 0                                                                    | Ignore these bits                                                                                                                                                                                                                        |
-| 9                                                                    | t150                                                                 | 150°C comparator                                                     | 1: Temperature threshold is exceeded, driver is off                                                                                                                                                                                      |
-| 8                                                                    | t120                                                                 | 120°C comparator                                                     | 1: Temperature prewarning threshold is exceeded                                                                                                                                                                                          |
-| 7                                                                    | lib                                                                  | load indicator phase B                                               | 1: Current for motor cannot be reached. 0: Respective motor goes into current / torque limit Hint: This is just an informative flag. The driver takes no action upon it. False detection may occur in fast motion                        |
-| 6                                                                    | lia                                                                  | load indicator phase A                                               | 1: Current for motor cannot be reached. 0: Respective motor goes into current / torque limit Hint: This is just an informative flag. The driver takes no action upon it. False detection may occur in fast motion                        |
-| 5                                                                    | s 2vsb                                                               | low side short indicator phase B                                     | and standstill. Check during slow motion, only. 1: Short on low-side MOSFET detected on bridge A or B. The driver becomes disabled. The flags stay active, until the driver is disabled by software ( enabledrv =0) or by the ENN input. |
-| 4                                                                    | s 2vsa                                                               | low side short indicator phase A                                     | and standstill. Check during slow motion, only. 1: Short on low-side MOSFET detected on bridge A or B. The driver becomes disabled. The flags stay active, until the driver is disabled by software ( enabledrv =0) or by the ENN input. |
-| 3                                                                    | s 2gb                                                                | short to ground indicator phase B                                    | 1: Short to GND detected on bridge A or B. The driver becomes disabled. The flags stay active, until the driver is disabled by software ( enabledrv =0) or by the ENN input.                                                             |
-| 2                                                                    | s 2ga                                                                | short to ground indicator phase A                                    | 1: Short to GND detected on bridge A or B. The driver becomes disabled. The flags stay active, until the driver is disabled by software ( enabledrv =0) or by the ENN input.                                                             |
-| 1                                                                    | ot                                                                   | overtemperature flag                                                 | 1: The overtemperature limit has been reached. Drivers become disabled until otpw is also cleared due to cooling down of the IC. The overtemperature flag is common for both bridges.                                                    |
-| 0                                                                    | otpw                                                                 | overtemperature pre- warning flag                                    | 1: The overtemperature pre-warning threshold is exceeded. The overtemperature pre-warning flag is common for both bridges.                                                                                                               |
+| 0X6F: DRV_STATUS - DRIVER STATUS FLAGS AND CURRENT LEVEL READ BACK | 0X6F: DRV_STATUS - DRIVER STATUS FLAGS AND CURRENT LEVEL READ BACK | 0X6F: DRV_STATUS - DRIVER STATUS FLAGS AND CURRENT LEVEL READ BACK | 0X6F: DRV_STATUS - DRIVER STATUS FLAGS AND CURRENT LEVEL READ BACK |
+| - | - | - | - |
+| Bit | Name | Function | Comment |
+| 31.. | - | 0 | Ignore these bits |
+| 10 | - | 0 | Ignore these bits |
+| 9 | t150 | 150°C comparator | 1: Temperature threshold is exceeded, driver is off |
+| 8 | t120 | 120°C comparator | 1: Temperature prewarning threshold is exceeded |
+| 7 | lib | load indicator phase B | 1: Current for motor cannot be reached. 0: Respective motor goes into current / torque limit Hint: This is just an informative flag. The driver takes no action upon it. False detection may occur in fast motion |
+| 6 | lia | load indicator phase A | 1: Current for motor cannot be reached. 0: Respective motor goes into current / torque limit Hint: This is just an informative flag. The driver takes no action upon it. False detection may occur in fast motion |
+| 5 | s 2vsb | low side short indicator phase B | and standstill. Check during slow motion, only. 1: Short on low-side MOSFET detected on bridge A or B. The driver becomes disabled. The flags stay active, until the driver is disabled by software ( enabledrv =0) or by the ENN input. |
+| 4 | s 2vsa | low side short indicator phase A | and standstill. Check during slow motion, only. 1: Short on low-side MOSFET detected on bridge A or B. The driver becomes disabled. The flags stay active, until the driver is disabled by software ( enabledrv =0) or by the ENN input. |
+| 3 | s 2gb | short to ground indicator phase B | 1: Short to GND detected on bridge A or B. The driver becomes disabled. The flags stay active, until the driver is disabled by software ( enabledrv =0) or by the ENN input. |
+| 2 | s 2ga | short to ground indicator phase A | 1: Short to GND detected on bridge A or B. The driver becomes disabled. The flags stay active, until the driver is disabled by software ( enabledrv =0) or by the ENN input. |
+| 1 | ot | overtemperature flag | 1: The overtemperature limit has been reached. Drivers become disabled until otpw is also cleared due to cooling down of the IC. The overtemperature flag is common for both bridges. |
+| 0 | otpw | overtemperature pre- warning flag | 1: The overtemperature pre-warning threshold is exceeded. The overtemperature pre-warning flag is common for both bridges. |
 
 ## 6 Chopper Options
 
@@ -711,10 +711,10 @@ The  Chopper  PWM  frequency  can  be  chosen  in  four  steps  to  adapt  the  
 
 Table 6.1 Choice of PWM frequency -green / light green: recommended
 
-| CHOICE OF PWM FREQUENCY   | CHOICE OF PWM FREQUENCY          | CHOICE OF PWM FREQUENCY                   | CHOICE OF PWM FREQUENCY         | CHOICE OF PWM FREQUENCY         |
-|---------------------------|----------------------------------|-------------------------------------------|---------------------------------|---------------------------------|
-| Clock frequency f CLK     | PWM_FREQ=%00 f PWM =2/1024 f CLK | PWM_FREQ=%01 f PWM =2/683 f CLK (default) | PWM_FREQ=%10 f PWM =2/512 f CLK | PWM_FREQ=%11 f PWM =2/410 f CLK |
-| 12MHz (typ. value)        | 23.4kHz                          | 35.1kHz                                   | 46.9kHz                         | 58.5kHz                         |
+| CHOICE OF PWM FREQUENCY | CHOICE OF PWM FREQUENCY | CHOICE OF PWM FREQUENCY | CHOICE OF PWM FREQUENCY | CHOICE OF PWM FREQUENCY |
+| - | - | - | - | - |
+| Clock frequency f CLK | PWM_FREQ=%00 f PWM =2/1024 f CLK | PWM_FREQ=%01 f PWM =2/683 f CLK (default) | PWM_FREQ=%10 f PWM =2/512 f CLK | PWM_FREQ=%11 f PWM =2/410 f CLK |
+| 12MHz (typ. value) | 23.4kHz | 35.1kHz | 46.9kHz | 58.5kHz |
 
 ## 6.1 Load Indicator Flags
 
@@ -724,48 +724,48 @@ lia and lib indicate, if the original duty cycle is driven, or if current regula
 
 The chopper unit provides different  options  for  motor  standstill.  These  options  can  be  enabled  by setting CURRENT\_LIMIT . motorrun to  zero  and  choosing  the  desired  option  using  via FREEWHEEL setting. The PWM and current regulator become disabled in freewheeling and coil short modes. This way,  either  freewheeling,  or  passive  braking  can  be  realized.  Passive  braking  is  an  effective  eddy current  motor braking, which consumes a minimum of energy, because no active current is driven into the coils.
 
-| PARAMETERS RELATED TO CHOPPER   | PARAMETERS RELATED TO CHOPPER                                                                                                                                                                                                           | PARAMETERS RELATED TO CHOPPER   | PARAMETERS RELATED TO CHOPPER   |
-|---------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------|---------------------------------|
-| Parameter                       | Description                                                                                                                                                                                                                             | Setting                         | Comment                         |
-| PWM_FREQ                        | PWM frequency selection. Use the lowest setting giving good results. The frequency measured at each of the chopper outputs is half of the effective chopper frequency f PWM .                                                           | 0                               | f PWM =2/1024 f CLK             |
-| PWM_FREQ                        | PWM frequency selection. Use the lowest setting giving good results. The frequency measured at each of the chopper outputs is half of the effective chopper frequency f PWM .                                                           | 1                               | f PWM =2/683 f CLK              |
-| PWM_FREQ                        | PWM frequency selection. Use the lowest setting giving good results. The frequency measured at each of the chopper outputs is half of the effective chopper frequency f PWM .                                                           | 2                               | f PWM =2/512 f CLK              |
-| PWM_FREQ                        | PWM frequency selection. Use the lowest setting giving good results. The frequency measured at each of the chopper outputs is half of the effective chopper frequency f PWM .                                                           | 3                               | f PWM =2/410 f CLK              |
-| FREEWHEEL                       | Stand still option for both motors, when motorrun flag is cleared ( motorrun =0). The freewheeling option makes the motor easy movable, while coil short options realize a passive braking.                                             | 0                               | Normal operation                |
-| FREEWHEEL                       | Stand still option for both motors, when motorrun flag is cleared ( motorrun =0). The freewheeling option makes the motor easy movable, while coil short options realize a passive braking.                                             | 1                               | Freewheeling                    |
-| FREEWHEEL                       | Stand still option for both motors, when motorrun flag is cleared ( motorrun =0). The freewheeling option makes the motor easy movable, while coil short options realize a passive braking.                                             | 2                               | Coil short via LS drivers       |
-| FREEWHEEL                       | Stand still option for both motors, when motorrun flag is cleared ( motorrun =0). The freewheeling option makes the motor easy movable, while coil short options realize a passive braking.                                             | 3                               | Coil short cia HS drivers       |
-| enabledrv                       | General enable for the motor driver                                                                                                                                                                                                     | 0                               | Driver off, all outputs hi-Z    |
-| enabledrv                       | General enable for the motor driver                                                                                                                                                                                                     | 1                               | Driver enabled                  |
-| TBL                             | Comparator blank time . This time needs to safely cover the switching event and the duration of the ringing on the sense resistor. Choose a setting of 1 or 2 for typical applications. For higher capacitive loads, 3 may be required. | 0                               | 16 t CLK                        |
-| TBL                             | Comparator blank time . This time needs to safely cover the switching event and the duration of the ringing on the sense resistor. Choose a setting of 1 or 2 for typical applications. For higher capacitive loads, 3 may be required. | 1                               | 24 t CLK                        |
-| TBL                             | Comparator blank time . This time needs to safely cover the switching event and the duration of the ringing on the sense resistor. Choose a setting of 1 or 2 for typical applications. For higher capacitive loads, 3 may be required. | 2                               | 32 t CLK                        |
-| TBL                             | Comparator blank time . This time needs to safely cover the switching event and the duration of the ringing on the sense resistor. Choose a setting of 1 or 2 for typical applications. For higher capacitive loads, 3 may be required. | 3                               | 40 t CLK                        |
+| PARAMETERS RELATED TO CHOPPER | PARAMETERS RELATED TO CHOPPER | PARAMETERS RELATED TO CHOPPER | PARAMETERS RELATED TO CHOPPER |
+| - | - | - | - |
+| Parameter | Description | Setting | Comment |
+| PWM_FREQ | PWM frequency selection. Use the lowest setting giving good results. The frequency measured at each of the chopper outputs is half of the effective chopper frequency f PWM . | 0 | f PWM =2/1024 f CLK |
+| PWM_FREQ | PWM frequency selection. Use the lowest setting giving good results. The frequency measured at each of the chopper outputs is half of the effective chopper frequency f PWM . | 1 | f PWM =2/683 f CLK |
+| PWM_FREQ | PWM frequency selection. Use the lowest setting giving good results. The frequency measured at each of the chopper outputs is half of the effective chopper frequency f PWM . | 2 | f PWM =2/512 f CLK |
+| PWM_FREQ | PWM frequency selection. Use the lowest setting giving good results. The frequency measured at each of the chopper outputs is half of the effective chopper frequency f PWM . | 3 | f PWM =2/410 f CLK |
+| FREEWHEEL | Stand still option for both motors, when motorrun flag is cleared ( motorrun =0). The freewheeling option makes the motor easy movable, while coil short options realize a passive braking. | 0 | Normal operation |
+| FREEWHEEL | Stand still option for both motors, when motorrun flag is cleared ( motorrun =0). The freewheeling option makes the motor easy movable, while coil short options realize a passive braking. | 1 | Freewheeling |
+| FREEWHEEL | Stand still option for both motors, when motorrun flag is cleared ( motorrun =0). The freewheeling option makes the motor easy movable, while coil short options realize a passive braking. | 2 | Coil short via LS drivers |
+| FREEWHEEL | Stand still option for both motors, when motorrun flag is cleared ( motorrun =0). The freewheeling option makes the motor easy movable, while coil short options realize a passive braking. | 3 | Coil short cia HS drivers |
+| enabledrv | General enable for the motor driver | 0 | Driver off, all outputs hi-Z |
+| enabledrv | General enable for the motor driver | 1 | Driver enabled |
+| TBL | Comparator blank time . This time needs to safely cover the switching event and the duration of the ringing on the sense resistor. Choose a setting of 1 or 2 for typical applications. For higher capacitive loads, 3 may be required. | 0 | 16 t CLK |
+| TBL | Comparator blank time . This time needs to safely cover the switching event and the duration of the ringing on the sense resistor. Choose a setting of 1 or 2 for typical applications. For higher capacitive loads, 3 may be required. | 1 | 24 t CLK |
+| TBL | Comparator blank time . This time needs to safely cover the switching event and the duration of the ringing on the sense resistor. Choose a setting of 1 or 2 for typical applications. For higher capacitive loads, 3 may be required. | 2 | 32 t CLK |
+| TBL | Comparator blank time . This time needs to safely cover the switching event and the duration of the ringing on the sense resistor. Choose a setting of 1 or 2 for typical applications. For higher capacitive loads, 3 may be required. | 3 | 40 t CLK |
 
 ## 7 Selecting Sense Resistors
 
 Set the desired maximum motor current by selecting an appropriate value for the sense resistor. The following  table  shows  the  RMS  current  values  which  can  be  reached  using  standard  resistors  and motor  types  fitting  without  additional  motor  current  scaling.  Additional 15mΩ  PCB  resistance is included in the calculation.
 
-| CHOICE OF R SENSE AND RESULTING MAX. MOTOR CURRENT   | CHOICE OF R SENSE AND RESULTING MAX. MOTOR CURRENT   |
-|------------------------------------------------------|------------------------------------------------------|
-| R SENSE [Ω]                                          | current limit [A] IRUN =31                           |
-| 1.50                                                 | 0.21                                                 |
-| 1.20                                                 | 0.26                                                 |
-| 1.00                                                 | 0.31                                                 |
-| 0.82                                                 | 0.38                                                 |
-| 0.75                                                 | 0.41                                                 |
-| 0.68                                                 | 0.45                                                 |
-| 0.50                                                 | 0.60                                                 |
-| 470m                                                 | 0.63                                                 |
-| 390m                                                 | 0.75                                                 |
-| 330m                                                 | 0.87                                                 |
-| 270m                                                 | 1.03                                                 |
-| 220m                                                 | 1.23                                                 |
-| 180m                                                 | 1.44                                                 |
-| 150m                                                 | 1.67                                                 |
-| 120m                                                 | 1.97                                                 |
-| 100m                                                 | 2.24 (single motor, parallel operation)              |
-| 82m                                                  | 2.56 (single motor, parallel operation)              |
+| CHOICE OF R SENSE AND RESULTING MAX. MOTOR CURRENT | CHOICE OF R SENSE AND RESULTING MAX. MOTOR CURRENT |
+| - | - |
+| R SENSE [Ω] | current limit [A] IRUN =31 |
+| 1.50 | 0.21 |
+| 1.20 | 0.26 |
+| 1.00 | 0.31 |
+| 0.82 | 0.38 |
+| 0.75 | 0.41 |
+| 0.68 | 0.45 |
+| 0.50 | 0.60 |
+| 470m | 0.63 |
+| 390m | 0.75 |
+| 330m | 0.87 |
+| 270m | 1.03 |
+| 220m | 1.23 |
+| 180m | 1.44 |
+| 150m | 1.67 |
+| 120m | 1.97 |
+| 100m | 2.24 (single motor, parallel operation) |
+| 82m | 2.56 (single motor, parallel operation) |
 
 Sense resistors should be carefully selected. The full motor current flows through the sense resistors. Due to chopper operation the sense resistors see pulsed current from the MOSFET bridges. Therefore, a  low-inductance  type  such  as  film  or  composition  resistors  is  required  to  prevent  voltage  spikes causing ringing on the sense voltage inputs leading to unstable measurement results. Also, a lowinductance, low-resistance PCB layout is essential. Any common GND path for the two sense resistors must  be  avoided,  because  this  would  lead  to  coupling  between  the  two  current  sense  signals.  A massive ground plane is best. Please also refer to layout considerations in chapter 14.
 
@@ -789,10 +789,10 @@ MOTOR CURRENT CALCULATION WITH UART CONTROL OPTION:
 
 VFS is the full-scale voltage (please refer to electrical characteristics, VSRT). Typical value is 325mV.
 
-| PARAMETERS FOR MOTOR CURRENT CONTROL   | PARAMETERS FOR MOTOR CURRENT CONTROL       | PARAMETERS FOR MOTOR CURRENT CONTROL   | PARAMETERS FOR MOTOR CURRENT CONTROL   |
-|----------------------------------------|--------------------------------------------|----------------------------------------|----------------------------------------|
-| Parameter                              | Description                                | Setting                                | Comment                                |
-| IRUN                                   | Current limit scale when motor is running. | 0 … 31                                 | scaling factor 1/32, 2/32, … 32/32     |
+| PARAMETERS FOR MOTOR CURRENT CONTROL | PARAMETERS FOR MOTOR CURRENT CONTROL | PARAMETERS FOR MOTOR CURRENT CONTROL | PARAMETERS FOR MOTOR CURRENT CONTROL |
+| - | - | - | - |
+| Parameter | Description | Setting | Comment |
+| IRUN | Current limit scale when motor is running. | 0 … 31 | scaling factor 1/32, 2/32, … 32/32 |
 
 ## 8 Driver Diagnostic Flags
 
@@ -802,11 +802,11 @@ The TMC7300 drivers supply a complete set of diagnostic and protection capabilit
 
 The  driver  integrates  a  two-level  temperature  sensor  (pre-warning  and  thermal  shutdown)  for diagnostics and for protection of the IC against excess heat. Heat is mainly generated by the motor driver stages. Most critical situations, where the driver MOSFETs could be overheated, are avoided by the short to GND protection. For many applications, the overtemperature pre-warning will indicate an abnormal operation situation and can be used to initiate user warning or power reduction measures like motor current reduction. The thermal shutdown is just an emergency measure and temperature rising to the shutdown level should be prevented by design.
 
-| TEMPERATURE THRESHOLDS   | TEMPERATURE THRESHOLDS                                                                                                                                                                                                                                                                                                       |
-|--------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Temperature Level        | Comment                                                                                                                                                                                                                                                                                                                      |
-| 150°C                    | This value is relatively safe to switch off the driver stage before the IC can be destroyed by overheating. On a large PCB, the power MOSFETs reach roughly 150°C peak temperature when the temperature detector is triggered with this setting.                                                                             |
-| 120°C                    | Temperature level for pre-warning. In most applications, reaching this level is a sign for abnormal heat accumulation. The overtemperature pre-warning threshold of 120°C gives lots of headroom to react to high driver temperature, e.g., by reducing motor current, or increasing waiting-time in between of two motions. |
+| TEMPERATURE THRESHOLDS | TEMPERATURE THRESHOLDS |
+| - | - |
+| Temperature Level | Comment |
+| 150°C | This value is relatively safe to switch off the driver stage before the IC can be destroyed by overheating. On a large PCB, the power MOSFETs reach roughly 150°C peak temperature when the temperature detector is triggered with this setting. |
+| 120°C | Temperature level for pre-warning. In most applications, reaching this level is a sign for abnormal heat accumulation. The overtemperature pre-warning threshold of 120°C gives lots of headroom to react to high driver temperature, e.g., by reducing motor current, or increasing waiting-time in between of two motions. |
 
 ## Attention
 
@@ -854,117 +854,117 @@ The clock is the timing  reference for the  chopper frequency and the blank time
 
 The maximum ratings may not be exceeded under any circumstances. Operating the circuit at or near more  than  one  maximum  rating  at  a  time  for  extended  periods  shall  be  avoided  by  application design.
 
-| Parameter                                                                                               | Symbol   | Min   | Max        | Unit   |
-|---------------------------------------------------------------------------------------------------------|----------|-------|------------|--------|
-| Supply voltage operating with inductive load *)                                                         | V VS     | -0.5  | 11.2       | V      |
-| Supply and bridge voltage max. *)                                                                       | V VMAX   |       | 13         | V      |
-| I/O supply voltage                                                                                      | V VIO    | -0.5  | 5.5        | V      |
-| digital supply voltage                                                                                  | V 1V8OUT | -0.5  | 1.95       | V      |
-| Logic input voltage                                                                                     | V I      | -0.5  | V VIO +0.5 | V      |
-| MODE input voltage (Do not exceed both, VCC_IO and 5VOUT by more than 10%, as this enables a test mode) | V VREF   | -0.5  | 6          | V      |
-| Maximum current to / from digital pins and analog low voltage I/Os                                      | I IO     |       | +/-10      | mA     |
-| 1.8V regulator output current (internal plus external load)                                             | I 5VOUT  |       | 20         | mA     |
-| Maximum mean or DC current per bridge MOS at T J <110°C                                                 | I OxDC   |       | 1.0        | A      |
-| Power bridge repetitive output current                                                                  | I Ox     |       | 2.0        | A      |
-| Maximum VS current (both bridges operating)                                                             | I VS     |       | 2.8        | A      |
-| Maximum BRx current                                                                                     | I Ox     |       | 2.0        | A      |
-| Junction temperature                                                                                    | T J      | -50   | 150        | °C     |
-| Storage temperature                                                                                     | T STG    | -55   | 150        | °C     |
-| ESD-Protection for handling (Human body model, HBM)                                                     | V ESD    |       | 2          | kV     |
+| Parameter | Symbol | Min | Max | Unit |
+| - | - | - | - | - |
+| Supply voltage operating with inductive load *) | V VS | -0.5 | 11.2 | V |
+| Supply and bridge voltage max. *) | V VMAX |  | 13 | V |
+| I/O supply voltage | V VIO | -0.5 | 5.5 | V |
+| digital supply voltage | V 1V8OUT | -0.5 | 1.95 | V |
+| Logic input voltage | V I | -0.5 | V VIO +0.5 | V |
+| MODE input voltage (Do not exceed both, VCC_IO and 5VOUT by more than 10%, as this enables a test mode) | V VREF | -0.5 | 6 | V |
+| Maximum current to / from digital pins and analog low voltage I/Os | I IO |  | +/-10 | mA |
+| 1.8V regulator output current (internal plus external load) | I 5VOUT |  | 20 | mA |
+| Maximum mean or DC current per bridge MOS at T J <110°C | I OxDC |  | 1.0 | A |
+| Power bridge repetitive output current | I Ox |  | 2.0 | A |
+| Maximum VS current (both bridges operating) | I VS |  | 2.8 | A |
+| Maximum BRx current | I Ox |  | 2.0 | A |
+| Junction temperature | T J | -50 | 150 | °C |
+| Storage temperature | T STG | -55 | 150 | °C |
+| ESD-Protection for handling (Human body model, HBM) | V ESD |  | 2 | kV |
 
 ## 13 Electrical Characteristics
 
 ## 13.1 Operational Range
 
-| Parameter                                                                                 | Symbol   | Conditions             | Min   | Max   | Unit   |
-|-------------------------------------------------------------------------------------------|----------|------------------------|-------|-------|--------|
-| Junction temperature                                                                      | T J      |                        | -40   | 125   | °C     |
-| Supply voltage                                                                            | V VS     |                        | 2     | 11    | V      |
-| Supply & IO voltage battery empty limit                                                   | V VS     |                        | 1.8   |       | V      |
-| I/O supply voltage                                                                        | V VIO    |                        | 2     | 5.25  | V      |
-| Mean current per full bridge output for continuous operation (value for design guideline) | I RMS    | V VS <2.1V             |       | 0.6   | A      |
-| Mean current per full bridge output for continuous operation (value for design guideline) | I RMS    | V VS ≥2.1V             |       | 0.8   | A      |
-| Mean current per full bridge output for continuous operation (value for design guideline) | I RMS    | V VS ≥2.2V             |       | 1.0   | A      |
-| RMS motor current per fullbridge, duty cycle limited operation                            | I RMS    | V VS ≥2.5V T J < 110°C |       | 1.2   | A      |
-| Peak output current per fullbridge output                                                 | I Ox     | T J < 110°C            |       | 1.7   | A      |
-| Sum of output current (VS supply pin current)                                             | I VS     |                        |       | 2.4   | A      |
+| Parameter | Symbol | Conditions | Min | Max | Unit |
+| - | - | - | - | - | - |
+| Junction temperature | T J |  | -40 | 125 | °C |
+| Supply voltage | V VS |  | 2 | 11 | V |
+| Supply & IO voltage battery empty limit | V VS |  | 1.8 |  | V |
+| I/O supply voltage | V VIO |  | 2 | 5.25 | V |
+| Mean current per full bridge output for continuous operation (value for design guideline) | I RMS | V VS <2.1V |  | 0.6 | A |
+| Mean current per full bridge output for continuous operation (value for design guideline) | I RMS | V VS ≥2.1V |  | 0.8 | A |
+| Mean current per full bridge output for continuous operation (value for design guideline) | I RMS | V VS ≥2.2V |  | 1.0 | A |
+| RMS motor current per fullbridge, duty cycle limited operation | I RMS | V VS ≥2.5V T J < 110°C |  | 1.2 | A |
+| Peak output current per fullbridge output | I Ox | T J < 110°C |  | 1.7 | A |
+| Sum of output current (VS supply pin current) | I VS |  |  | 2.4 | A |
 
 ## 13.2 DC and Timing Characteristics
 
 DC characteristics contain the spread of values guaranteed within the specified supply voltage range unless otherwise specified. Typical values represent the average value of all parts measured at +25°C. Temperature variation also causes stray to some values. A device with typical values will not leave Min/Max range within the full temperature range.
 
-| Power supply current                          | DC-Characteristics V VS = 8.0V, V VIO =3.3V   | DC-Characteristics V VS = 8.0V, V VIO =3.3V   | DC-Characteristics V VS = 8.0V, V VIO =3.3V   | DC-Characteristics V VS = 8.0V, V VIO =3.3V   | DC-Characteristics V VS = 8.0V, V VIO =3.3V   | DC-Characteristics V VS = 8.0V, V VIO =3.3V   |
-|-----------------------------------------------|-----------------------------------------------|-----------------------------------------------|-----------------------------------------------|-----------------------------------------------|-----------------------------------------------|-----------------------------------------------|
-| Parameter                                     | Symbol                                        | Conditions                                    | Min                                           | Typ                                           | Max                                           | Unit                                          |
-| Total supply current, driver disabled         | I VS                                          | disable via UART                              |                                               | 4                                             | 8                                             | mA                                            |
-|                                               |                                               | disable via EN=0                              |                                               | 1.5                                           | 3                                             | mA                                            |
-| Total supply current, operating, I VS         | I VS                                          | default chopper, no load                      |                                               | 7                                             | 12                                            | mA                                            |
-| IO supply current operating                   | I VIO                                         | no load on outputs, inputs at V IO or GND     |                                               | 60                                            | 200                                           | µA                                            |
-| Total supply current, low-power standby, I VS | I VS                                          | V VIO < 0.2V                                  |                                               | 0.03                                          | 1                                             | µA                                            |
+| Power supply current | DC-Characteristics V VS = 8.0V, V VIO =3.3V | DC-Characteristics V VS = 8.0V, V VIO =3.3V | DC-Characteristics V VS = 8.0V, V VIO =3.3V | DC-Characteristics V VS = 8.0V, V VIO =3.3V | DC-Characteristics V VS = 8.0V, V VIO =3.3V | DC-Characteristics V VS = 8.0V, V VIO =3.3V |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| Total supply current, driver disabled | I VS | disable via UART |  | 4 | 8 | mA |
+|  |  | disable via EN=0 |  | 1.5 | 3 | mA |
+| Total supply current, operating, I VS | I VS | default chopper, no load |  | 7 | 12 | mA |
+| IO supply current operating | I VIO | no load on outputs, inputs at V IO or GND |  | 60 | 200 | µA |
+| Total supply current, low-power standby, I VS | I VS | V VIO < 0.2V |  | 0.03 | 1 | µA |
 
-| Motor driver section                         | DC- and Timing-Characteristics V VS = 8.0V, V VIO =3.3V   | DC- and Timing-Characteristics V VS = 8.0V, V VIO =3.3V   | DC- and Timing-Characteristics V VS = 8.0V, V VIO =3.3V   | DC- and Timing-Characteristics V VS = 8.0V, V VIO =3.3V   | DC- and Timing-Characteristics V VS = 8.0V, V VIO =3.3V   | DC- and Timing-Characteristics V VS = 8.0V, V VIO =3.3V   |
-|----------------------------------------------|-----------------------------------------------------------|-----------------------------------------------------------|-----------------------------------------------------------|-----------------------------------------------------------|-----------------------------------------------------------|-----------------------------------------------------------|
-| Parameter                                    | Symbol                                                    | Conditions                                                | Min                                                       | Typ                                                       | Max                                                       | Unit                                                      |
-| RDS ON lowside MOSFET                        | R ONL                                                     | measure at 100mA, 25°C, V VS ≥ 3.2V                       |                                                           | 0.17                                                      | 0.25                                                      | Ω                                                         |
-| RDS ON highside MOSFET                       | R ONH                                                     | measure at 100mA, 25°C, V VS ≥ 3.2V                       |                                                           | 0.17                                                      | 0.25                                                      | Ω                                                         |
-| slope, rising                                | t SLPRISE                                                 | value for reference                                       |                                                           | 20                                                        |                                                           | ns                                                        |
-| slope, falling                               | t SLPFALL                                                 | value for reference                                       |                                                           | 7                                                         |                                                           | ns                                                        |
-| Current sourcing, driver off                 | I OIDLE                                                   | O XX pulled to GND                                        | 6                                                         | 13                                                        | 30                                                        | µA                                                        |
-| Recommended / max. VS power- up slope to >5V | VS RAMP                                                   | Hint: Normally satisfied due to ext. capacitor on VS.     |                                                           | <0.33 rcd.                                                | 1                                                         | V/µS                                                      |
+| Motor driver section | DC- and Timing-Characteristics V VS = 8.0V, V VIO =3.3V | DC- and Timing-Characteristics V VS = 8.0V, V VIO =3.3V | DC- and Timing-Characteristics V VS = 8.0V, V VIO =3.3V | DC- and Timing-Characteristics V VS = 8.0V, V VIO =3.3V | DC- and Timing-Characteristics V VS = 8.0V, V VIO =3.3V | DC- and Timing-Characteristics V VS = 8.0V, V VIO =3.3V |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| RDS ON lowside MOSFET | R ONL | measure at 100mA, 25°C, V VS ≥ 3.2V |  | 0.17 | 0.25 | Ω |
+| RDS ON highside MOSFET | R ONH | measure at 100mA, 25°C, V VS ≥ 3.2V |  | 0.17 | 0.25 | Ω |
+| slope, rising | t SLPRISE | value for reference |  | 20 |  | ns |
+| slope, falling | t SLPFALL | value for reference |  | 7 |  | ns |
+| Current sourcing, driver off | I OIDLE | O XX pulled to GND | 6 | 13 | 30 | µA |
+| Recommended / max. VS power- up slope to >5V | VS RAMP | Hint: Normally satisfied due to ext. capacitor on VS. |  | <0.33 rcd. | 1 | V/µS |
 
-| Charge pump                       | DC-Characteristics   | DC-Characteristics   | DC-Characteristics   | DC-Characteristics   | DC-Characteristics   | DC-Characteristics   |
-|-----------------------------------|----------------------|----------------------|----------------------|----------------------|----------------------|----------------------|
-| Parameter                         | Symbol               | Conditions           | Min                  | Typ                  | Max                  | Unit                 |
-| Charge pump output voltage (mean) | V VCP -V VS          | V VS ≥ 3.5V          | 4.2                  | 5.1                  | 5.7                  | V                    |
+| Charge pump | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| Charge pump output voltage (mean) | V VCP -V VS | V VS ≥ 3.5V | 4.2 | 5.1 | 5.7 | V |
 
-| Linear regulator   | DC-Characteristics V VS = 8.0V, V VIO =3.3V   | DC-Characteristics V VS = 8.0V, V VIO =3.3V   | DC-Characteristics V VS = 8.0V, V VIO =3.3V   | DC-Characteristics V VS = 8.0V, V VIO =3.3V   | DC-Characteristics V VS = 8.0V, V VIO =3.3V   | DC-Characteristics V VS = 8.0V, V VIO =3.3V   |
-|--------------------|-----------------------------------------------|-----------------------------------------------|-----------------------------------------------|-----------------------------------------------|-----------------------------------------------|-----------------------------------------------|
-| Parameter          | Symbol                                        | Conditions                                    | Min                                           | Typ                                           | Max                                           | Unit                                          |
-| Output voltage     | V 5VOUT                                       | I 1V8OUT = 0mA; T J =25°C                     | 1.65                                          | 1.8                                           | 1.95                                          | V                                             |
+| Linear regulator | DC-Characteristics V VS = 8.0V, V VIO =3.3V | DC-Characteristics V VS = 8.0V, V VIO =3.3V | DC-Characteristics V VS = 8.0V, V VIO =3.3V | DC-Characteristics V VS = 8.0V, V VIO =3.3V | DC-Characteristics V VS = 8.0V, V VIO =3.3V | DC-Characteristics V VS = 8.0V, V VIO =3.3V |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| Output voltage | V 5VOUT | I 1V8OUT = 0mA; T J =25°C | 1.65 | 1.8 | 1.95 | V |
 
-| Clock oscillator and input   | Timing-Characteristics   | Timing-Characteristics   | Timing-Characteristics   | Timing-Characteristics   | Timing-Characteristics   | Timing-Characteristics   |
-|------------------------------|--------------------------|--------------------------|--------------------------|--------------------------|--------------------------|--------------------------|
-| Parameter                    | Symbol                   | Conditions               | Min                      | Typ                      | Max                      | Unit                     |
-| Clock oscillator frequency   | f CLKOSC                 | T J =-50°C               |                          | 11.7                     |                          | MHz                      |
-|                              | f CLKOSC                 | T J = 25°C               | 9                        | 12.0                     | 15                       | MHz                      |
-|                              | f CLKOSC                 | T J =150°C               |                          | 12.1                     |                          | MHz                      |
+| Clock oscillator and input | Timing-Characteristics | Timing-Characteristics | Timing-Characteristics | Timing-Characteristics | Timing-Characteristics | Timing-Characteristics |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| Clock oscillator frequency | f CLKOSC | T J =-50°C |  | 11.7 |  | MHz |
+|  | f CLKOSC | T J = 25°C | 9 | 12.0 | 15 | MHz |
+|  | f CLKOSC | T J =150°C |  | 12.1 |  | MHz |
 
-| Detector levels                                                         | DC-Characteristics V VS = 8.0V, V VIO =3.3V   | DC-Characteristics V VS = 8.0V, V VIO =3.3V   | DC-Characteristics V VS = 8.0V, V VIO =3.3V   | DC-Characteristics V VS = 8.0V, V VIO =3.3V   | DC-Characteristics V VS = 8.0V, V VIO =3.3V   | DC-Characteristics V VS = 8.0V, V VIO =3.3V   |
-|-------------------------------------------------------------------------|-----------------------------------------------|-----------------------------------------------|-----------------------------------------------|-----------------------------------------------|-----------------------------------------------|-----------------------------------------------|
-| Parameter                                                               | Symbol                                        | Conditions                                    | Min                                           | Typ                                           | Max                                           | Unit                                          |
-| V VS undervoltage threshold for                                         | V UV_VS                                       | V VS rising                                   |                                               | 1.8                                           | 2.1                                           | V                                             |
-| RESET                                                                   | V UV_VS                                       | V VS falling                                  | 1.5                                           | 1.7                                           | 1.85                                          | V                                             |
-| V VIO undervoltage threshold for RESET                                  | V UV_VIO                                      | V VIO rising                                  |                                               | 1.8                                           | 1.9                                           | V                                             |
-| V VIO undervoltage threshold for RESET                                  | V UV_VIO                                      | V VIO falling                                 | 1.5                                           | 1.7                                           |                                               |                                               |
-| V VIO low power standby input voltage                                   | V UV_VIOHYST                                  |                                               |                                               |                                               | 0.4                                           | V                                             |
-| V VIO threshold for enable of 1.8V regulator                            | V VIO                                         | V VIO rising                                  | 0.6                                           | 1                                             | 1.4                                           | V                                             |
-| Worst case power-up delay time                                          |                                               | V VS = 2.0V, V VIO =2.0V                      |                                               |                                               | 500                                           | µs                                            |
-| Short to GND detector threshold (V VS - V Ox )                          | V OS2G                                        | V VS ≥ 3.5V required for operation            | 0.5                                           | 0.8                                           |                                               | V                                             |
-| Short to VS detector threshold (V Ox )                                  | V OS2G                                        |                                               | 1.0                                           | 1.2                                           | 1.6                                           | V                                             |
-| Short detector delay (high side / low side switch on to short detected) | t S2G                                         |                                               |                                               | 1                                             |                                               | µs                                            |
-| Overtemperature prewarning 120°C                                        | t OTPW                                        | Temperature rising                            | 100                                           | 120                                           | 140                                           | °C                                            |
-| Overtemperature shutdown 150°C                                          | t OT150                                       | Temperature rising                            | 135                                           | 150                                           | 170                                           | °C                                            |
-| 3.5V Detector Threshold U3V5                                            | V VS3V5                                       | VS falling                                    | 3.15                                          | 3.5                                           |                                               | V                                             |
-| 3.5V Detector Threshold U3V5                                            | V VS3V5                                       | VS rising                                     |                                               | 3.7                                           | 4.1                                           | V                                             |
-| COMPA1A2, COMPB1B2 Offset Voltage                                       | V CABOFS                                      | Lowside MOSFETs ON                            |                                               |                                               | +-10                                          | mV                                            |
+| Detector levels | DC-Characteristics V VS = 8.0V, V VIO =3.3V | DC-Characteristics V VS = 8.0V, V VIO =3.3V | DC-Characteristics V VS = 8.0V, V VIO =3.3V | DC-Characteristics V VS = 8.0V, V VIO =3.3V | DC-Characteristics V VS = 8.0V, V VIO =3.3V | DC-Characteristics V VS = 8.0V, V VIO =3.3V |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| V VS undervoltage threshold for | V UV_VS | V VS rising |  | 1.8 | 2.1 | V |
+| RESET | V UV_VS | V VS falling | 1.5 | 1.7 | 1.85 | V |
+| V VIO undervoltage threshold for RESET | V UV_VIO | V VIO rising |  | 1.8 | 1.9 | V |
+| V VIO undervoltage threshold for RESET | V UV_VIO | V VIO falling | 1.5 | 1.7 |  |  |
+| V VIO low power standby input voltage | V UV_VIOHYST |  |  |  | 0.4 | V |
+| V VIO threshold for enable of 1.8V regulator | V VIO | V VIO rising | 0.6 | 1 | 1.4 | V |
+| Worst case power-up delay time |  | V VS = 2.0V, V VIO =2.0V |  |  | 500 | µs |
+| Short to GND detector threshold (V VS - V Ox ) | V OS2G | V VS ≥ 3.5V required for operation | 0.5 | 0.8 |  | V |
+| Short to VS detector threshold (V Ox ) | V OS2G |  | 1.0 | 1.2 | 1.6 | V |
+| Short detector delay (high side / low side switch on to short detected) | t S2G |  |  | 1 |  | µs |
+| Overtemperature prewarning 120°C | t OTPW | Temperature rising | 100 | 120 | 140 | °C |
+| Overtemperature shutdown 150°C | t OT150 | Temperature rising | 135 | 150 | 170 | °C |
+| 3.5V Detector Threshold U3V5 | V VS3V5 | VS falling | 3.15 | 3.5 |  | V |
+| 3.5V Detector Threshold U3V5 | V VS3V5 | VS rising |  | 3.7 | 4.1 | V |
+| COMPA1A2, COMPB1B2 Offset Voltage | V CABOFS | Lowside MOSFETs ON |  |  | +-10 | mV |
 
-| Sense resistor voltage levels                                                                 | DC-Characteristics   | DC-Characteristics                  | DC-Characteristics   | DC-Characteristics   | DC-Characteristics   | DC-Characteristics   |
-|-----------------------------------------------------------------------------------------------|----------------------|-------------------------------------|----------------------|----------------------|----------------------|----------------------|
-| Parameter                                                                                     | Symbol               | Conditions                          | Min                  | Typ                  | Max                  | Unit                 |
-| Sense input peak threshold voltage (low sensitivity)                                          | V SRT                | csactual =31 CUR_A/B =248 I BRxy =0 |                      | 325                  |                      | mV                   |
-| Sense input tolerance / motor current full-scale tolerance                                    | I COIL               |                                     | -5                   |                      | +5                   | %                    |
-| Internal resistance from pin BRxy to internal sense comparator (additional to sense resistor) | R BRxy               |                                     |                      | 30                   |                      | mΩ                   |
+| Sense resistor voltage levels | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| Sense input peak threshold voltage (low sensitivity) | V SRT | csactual =31 CUR_A/B =248 I BRxy =0 |  | 325 |  | mV |
+| Sense input tolerance / motor current full-scale tolerance | I COIL |  | -5 |  | +5 | % |
+| Internal resistance from pin BRxy to internal sense comparator (additional to sense resistor) | R BRxy |  |  | 30 |  | mΩ |
 
-| Digital pins                     | DC-Characteristics V VIO =3.3V   | DC-Characteristics V VIO =3.3V   | DC-Characteristics V VIO =3.3V   | DC-Characteristics V VIO =3.3V   | DC-Characteristics V VIO =3.3V   | DC-Characteristics V VIO =3.3V   |
-|----------------------------------|----------------------------------|----------------------------------|----------------------------------|----------------------------------|----------------------------------|----------------------------------|
-| Parameter                        | Symbol                           | Conditions                       | Min                              | Typ                              | Max                              | Unit                             |
-| Input voltage low level          | V INLO                           |                                  | -0.3                             |                                  | 0.3 V VIO                        | V                                |
-| Input voltage high level         | V INHI                           |                                  | 0.7 V VIO                        |                                  | V VIO +0.3                       | V                                |
-| Input Schmitt trigger hysteresis | V INHYST                         |                                  |                                  | 0.12 V VIO                       |                                  | V                                |
-| Output voltage low level         | V OUTLO                          | I OUTLO = 2mA                    |                                  |                                  | 0.2                              | V                                |
-| Output voltage high level        | V OUTHI                          | I OUTHI = -2mA                   | V VIO -0.2                       |                                  |                                  | V                                |
-| Input leakage current            | I ILEAK                          |                                  | -1                               |                                  | 1                                | µA                               |
-| Digital pin capacitance          | C                                |                                  |                                  | 3.5                              |                                  | pF                               |
+| Digital pins | DC-Characteristics V VIO =3.3V | DC-Characteristics V VIO =3.3V | DC-Characteristics V VIO =3.3V | DC-Characteristics V VIO =3.3V | DC-Characteristics V VIO =3.3V | DC-Characteristics V VIO =3.3V |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| Input voltage low level | V INLO |  | -0.3 |  | 0.3 V VIO | V |
+| Input voltage high level | V INHI |  | 0.7 V VIO |  | V VIO +0.3 | V |
+| Input Schmitt trigger hysteresis | V INHYST |  |  | 0.12 V VIO |  | V |
+| Output voltage low level | V OUTLO | I OUTLO = 2mA |  |  | 0.2 | V |
+| Output voltage high level | V OUTHI | I OUTHI = -2mA | V VIO -0.2 |  |  | V |
+| Input leakage current | I ILEAK |  | -1 |  | 1 | µA |
+| Digital pin capacitance | C |  |  | 3.5 |  | pF |
 
 ## 13.3 Thermal Characteristics
 
@@ -974,12 +974,12 @@ A thermal resistance of 40K/W for a typical board means, that the package is cap
 
 Table 13.1 Thermal characteristics
 
-| Parameter                                                    | Symbol   | Conditions                                                                                                                                |   Typ | Unit   |
-|--------------------------------------------------------------|----------|-------------------------------------------------------------------------------------------------------------------------------------------|-------|--------|
-| Typical power dissipation                                    | P D      | 1A RMS in two motors (or single motor with 2A RMS in parallel circuit), 35kHz chopper, 11V, 60°C peak surface of package                  |   1   | W      |
-| Typical power dissipation                                    | P D      | 0.7A RMS in two motors (or single motor with 1.4A RMS in parallel circuit), sinewave, 35kHz chopper, 11V, 45°C peak surface of package    |   0.5 | W      |
-| Thermal resistance junction to ambient on a multilayer board | R TMJA   | Dual signal and two internal power plane board (2s2p) as defined in JEDEC EIA JESD51-5 and JESD51-7 (FR4, 35µm CU, 70mm x 133mm, d=1.5mm) |  40   | K/W    |
-| Thermal resistance junction to case                          | R TJC    | Junction to heat slug of package                                                                                                          |   7   | K/W    |
+| Parameter | Symbol | Conditions | Typ | Unit |
+| - | - | - | - | - |
+| Typical power dissipation | P D | 1A RMS in two motors (or single motor with 2A RMS in parallel circuit), 35kHz chopper, 11V, 60°C peak surface of package | 1 | W |
+| Typical power dissipation | P D | 0.7A RMS in two motors (or single motor with 1.4A RMS in parallel circuit), sinewave, 35kHz chopper, 11V, 45°C peak surface of package | 0.5 | W |
+| Thermal resistance junction to ambient on a multilayer board | R TMJA | Dual signal and two internal power plane board (2s2p) as defined in JEDEC EIA JESD51-5 and JESD51-7 (FR4, 35µm CU, 70mm x 133mm, d=1.5mm) | 40 | K/W |
+| Thermal resistance junction to case | R TJC | Junction to heat slug of package | 7 | K/W |
 
 ## Note
 
@@ -1037,30 +1037,30 @@ Figure 15.1 Dimensional drawings QFN20
 
 <!-- image -->
 
-| Parameter [mm]         | Ref   | Min   | Nom   | Max   |
-|------------------------|-------|-------|-------|-------|
-| total thickness        | A     | 0.8   | 0.85  | 0.9   |
-| stand off              | A1    | 0     | 0.035 | 0.05  |
-| mold thickness         | A2    |       | 0.65  | 0.67  |
-| lead frame thickness   | A3    |       | 0.203 |       |
-| Lead width             | b     | 0.15  | 0.2   | 0.25  |
-| body size X            | D     |       | 3.0   |       |
-| body size Y            | E     |       | 3.0   |       |
-| lead pitch             | e     |       | 0.4   |       |
-| exposed die pad size X | J     | 1.6   | 1.7   | 1.8   |
-| exposed die pad size Y | K     | 1.6   | 1.7   | 1.8   |
-| lead length            | L     | 0.35  | 0.4   | 0.45  |
-| package edge tolerance | aaa   |       |       | 0.1   |
-| mold flatness          | bbb   |       |       | 0.1   |
-| coplanarity            | ccc   |       |       | 0.08  |
-| lead offset            | ddd   |       |       | 0.1   |
-| exposed pad offset     | eee   |       |       | 0.1   |
+| Parameter [mm] | Ref | Min | Nom | Max |
+| - | - | - | - | - |
+| total thickness | A | 0.8 | 0.85 | 0.9 |
+| stand off | A1 | 0 | 0.035 | 0.05 |
+| mold thickness | A2 |  | 0.65 | 0.67 |
+| lead frame thickness | A3 |  | 0.203 |  |
+| Lead width | b | 0.15 | 0.2 | 0.25 |
+| body size X | D |  | 3.0 |  |
+| body size Y | E |  | 3.0 |  |
+| lead pitch | e |  | 0.4 |  |
+| exposed die pad size X | J | 1.6 | 1.7 | 1.8 |
+| exposed die pad size Y | K | 1.6 | 1.7 | 1.8 |
+| lead length | L | 0.35 | 0.4 | 0.45 |
+| package edge tolerance | aaa |  |  | 0.1 |
+| mold flatness | bbb |  |  | 0.1 |
+| coplanarity | ccc |  |  | 0.08 |
+| lead offset | ddd |  |  | 0.1 |
+| exposed pad offset | eee |  |  | 0.1 |
 
 ## 15.2 Package Codes
 
-| Type       | Package      | Temperature range   | Code & marking   |
-|------------|--------------|---------------------|------------------|
-| TMC7300-LA | QFN20 (RoHS) | -40°C ... +125°C    | (TMC logo) 7300  |
+| Type | Package | Temperature range | Code & marking |
+| - | - | - | - |
+| TMC7300-LA | QFN20 (RoHS) | -40°C ... +125°C | (TMC logo) 7300 |
 
 ## 16 Designed for Sustainability
 
@@ -1070,39 +1070,39 @@ Please help and design efficient and durable products made for a sustainable wor
 
 ## 17 Table of Figures
 
-| FIGURE 1.1 TMC7300 BASIC APPLICATION BLOCK DIAGRAM FOR TWO DC MOTORS ..................................................................4                                          |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| FIGURE 1.2 UART CONTROLLED SINGLE OR DUAL DC MOTOR DRIVER ........................................................................................5                               |
-| FIGURE 1.3 PERIPHERAL POWER DRIVER ....................................................................................................................................5          |
-| FIGURE 2.1 TMC7300 PINNING TOP VIEW UART MOTOR DRIVER - QFN20, 3X3MM², 0.4MM PITCH ....................................7                                                          |
-| FIGURE 2.2 TMC7300 PINNING TOP VIEW HALFBRIDGE DRIVER - QFN20, 3X3MM², 0.4MM PITCH .......................................8                                                       |
-| FIGURE 3.1 OPERATION OF TWO DC-MOTORS FOR 1.8V TO 11V SUPPLY ................................................................................10                                   |
-| FIGURE 3.2 OPERATION OF A SINGLE DC-MOTOR (DOUBLE CURRENT ) ......................................................................................11                              |
-| FIGURE 3.3 HALFBRIDGE DRIVER MODE ...................................................................................................................................12           |
-| FIGURE 3.4 RDSON VARIATION OVER SUPPLY VOLTAGE ...........................................................................................................13                      |
-| FIGURE 3.5 SWITCHING TO STANDBY AND BACK ON ................................................................................................................14                    |
-| FIGURE 3.6 ADDITIONAL CIRCUIT FOR I/O VOLTAGE <1.80V ...................................................................................................14                        |
-| FIGURE 4.1 ATTACHING THE TMC7300 TO A MICROCONTROLLER UART ..................................................................................17                                   |
-| FIGURE 4.2 ADDRESSING MULTIPLE TMC7300 VIA SINGLE WIRE INTERFACE USING ANALOG SWITCHES ..................................18                                                       |
+| FIGURE 1.1 TMC7300 BASIC APPLICATION BLOCK DIAGRAM FOR TWO DC MOTORS ..................................................................4 |
+| - |
+| FIGURE 1.2 UART CONTROLLED SINGLE OR DUAL DC MOTOR DRIVER ........................................................................................5 |
+| FIGURE 1.3 PERIPHERAL POWER DRIVER ....................................................................................................................................5 |
+| FIGURE 2.1 TMC7300 PINNING TOP VIEW UART MOTOR DRIVER - QFN20, 3X3MM², 0.4MM PITCH ....................................7 |
+| FIGURE 2.2 TMC7300 PINNING TOP VIEW HALFBRIDGE DRIVER - QFN20, 3X3MM², 0.4MM PITCH .......................................8 |
+| FIGURE 3.1 OPERATION OF TWO DC-MOTORS FOR 1.8V TO 11V SUPPLY ................................................................................10 |
+| FIGURE 3.2 OPERATION OF A SINGLE DC-MOTOR (DOUBLE CURRENT ) ......................................................................................11 |
+| FIGURE 3.3 HALFBRIDGE DRIVER MODE ...................................................................................................................................12 |
+| FIGURE 3.4 RDSON VARIATION OVER SUPPLY VOLTAGE ...........................................................................................................13 |
+| FIGURE 3.5 SWITCHING TO STANDBY AND BACK ON ................................................................................................................14 |
+| FIGURE 3.6 ADDITIONAL CIRCUIT FOR I/O VOLTAGE <1.80V ...................................................................................................14 |
+| FIGURE 4.1 ATTACHING THE TMC7300 TO A MICROCONTROLLER UART ..................................................................................17 |
+| FIGURE 4.2 ADDRESSING MULTIPLE TMC7300 VIA SINGLE WIRE INTERFACE USING ANALOG SWITCHES ..................................18 |
 | FIGURE 8.1 DIAG OUTPUT ........................................................................................................................................................31 |
-| FIGURE 9.1 CONFIGURATION AND MOTOR OPERATION ..............................................................................................................32                     |
-| FIGURE 15.1 DIMENSIONAL DRAWINGS QFN20 .......................................................................................................................40                  |
+| FIGURE 9.1 CONFIGURATION AND MOTOR OPERATION ..............................................................................................................32 |
+| FIGURE 15.1 DIMENSIONAL DRAWINGS QFN20 .......................................................................................................................40 |
 
 ## 18 Revision History
 
-| Version   | Date        | Author BD= Bernhard Dwersteg   | Description                                                                                                                                          |
-|-----------|-------------|--------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
-| V0.9      | 2019-Jun-24 | BD                             | Edited electrical data based on prototype measurements, first version of datasheet                                                                   |
-| V0.91     | 2019-Jul-18 | BD                             | Added RDSon measurement of power stage                                                                                                               |
-| V1.00     | 2019-Aug-02 | BD                             | Minor changes                                                                                                                                        |
-| V1.01     | 2019-Nov-06 | BD                             | Minor wording, added chapter on sustainability, added chapter on low I/O voltage operation                                                           |
-| V1.02     | 2019-Nov-10 | BD                             | Minor wording IRUN limit                                                                                                                             |
-| V1.03     | 2020-May-19 | BD                             | Updated Logo                                                                                                                                         |
-| V1.04     | 2020-Jun-02 | BD                             | Complemented operational range                                                                                                                       |
-| V1.05     | 2020-Jul-03 | BD                             | Added truth table for half bridge mode                                                                                                               |
-| V1.06     | 2021-Apr-20 | BD                             | Use SENDDELAY>1 for multiple slaves, some minor fixes Corrected & improved truth table for half bridge mode                                          |
-| V1.07     | 2022-Jan-12 | BD                             | p1: Updated company logo. Adapted order codes. Some minor wording.                                                                                   |
-| V1.08     | 2022-Apr-14 | BD                             | Improved chapter on operation at 1.8V I/O voltage; Increased ESD rating. ESD has now been tested for 2kV; Added VVIO power up threshold; Minor fixes |
+| Version | Date | Author BD= Bernhard Dwersteg | Description |
+| - | - | - | - |
+| V0.9 | 2019-Jun-24 | BD | Edited electrical data based on prototype measurements, first version of datasheet |
+| V0.91 | 2019-Jul-18 | BD | Added RDSon measurement of power stage |
+| V1.00 | 2019-Aug-02 | BD | Minor changes |
+| V1.01 | 2019-Nov-06 | BD | Minor wording, added chapter on sustainability, added chapter on low I/O voltage operation |
+| V1.02 | 2019-Nov-10 | BD | Minor wording IRUN limit |
+| V1.03 | 2020-May-19 | BD | Updated Logo |
+| V1.04 | 2020-Jun-02 | BD | Complemented operational range |
+| V1.05 | 2020-Jul-03 | BD | Added truth table for half bridge mode |
+| V1.06 | 2021-Apr-20 | BD | Use SENDDELAY>1 for multiple slaves, some minor fixes Corrected & improved truth table for half bridge mode |
+| V1.07 | 2022-Jan-12 | BD | p1: Updated company logo. Adapted order codes. Some minor wording. |
+| V1.08 | 2022-Apr-14 | BD | Improved chapter on operation at 1.8V I/O voltage; Increased ESD rating. ESD has now been tested for 2kV; Added VVIO power up threshold; Minor fixes |
 
 Table 18.1 Document Revisions
 

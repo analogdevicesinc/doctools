@@ -33,15 +33,15 @@ The  HMC-AUH318  is  a  high  dynamic  range,  three stage  GaAs  HEMT  MMIC  Me
 
 ## Electrical Specifications [1] , T A = +25° C, Vdd1 = Vdd2 = 4V, Idd1 = Idd2 = 80 mA [2]
 
-| Parameter                                | Min.   | Typ.    | Max.   | Units   |
-|------------------------------------------|--------|---------|--------|---------|
-| Frequency Range                          |        | 71 - 76 |        | GHz     |
-| Gain                                     | 21     | 24      |        | dB      |
-| Input Return Loss                        |        | 7       |        | dB      |
-| Output Return Loss                       |        | 4       |        | dB      |
-| Output power for 1 dB Compression (P1dB) |        | 17.5    |        | dBm     |
-| Saturated Output Power (Psat)            |        | 20      |        | dBm     |
-| Supply Current (Idd1+Idd2)               |        | 160     |        | mA      |
+| Parameter | Min. | Typ. | Max. | Units |
+| - | - | - | - | - |
+| Frequency Range |  | 71 - 76 |  | GHz |
+| Gain | 21 | 24 |  | dB |
+| Input Return Loss |  | 7 |  | dB |
+| Output Return Loss |  | 4 |  | dB |
+| Output power for 1 dB Compression (P1dB) |  | 17.5 |  | dBm |
+| Saturated Output Power (Psat) |  | 20 |  | dBm |
+| Supply Current (Idd1+Idd2) |  | 160 |  | mA |
 
 Products and product information are subject to change without notice.
 
@@ -69,12 +69,12 @@ v08.0823
 
 ## Absolute Maximum Ratings
 
-| Nominal 4.0V Supply to GND   | 0.0V to +4.5V   |
-|------------------------------|-----------------|
-| Gate Bias Voltage            | -0.8V to +0.3V  |
-| RF Input Power (Vdd = +4.0V) | +3 dBm          |
-| Storage Temperature          | -65 to +150 °C  |
-| Max Peak Reflow Temperature  | 260 °C          |
+| Nominal 4.0V Supply to GND | 0.0V to +4.5V |
+| - | - |
+| Gate Bias Voltage | -0.8V to +0.3V |
+| RF Input Power (Vdd = +4.0V) | +3 dBm |
+| Storage Temperature | -65 to +150 °C |
+| Max Peak Reflow Temperature | 260 °C |
 
 <!-- image -->
 
@@ -86,9 +86,9 @@ ELECTROSTATIC SENSITIVE DEVICE OBSERVE HANDLING PRECAUTIONS
 
 ## Die Packaging Information [1]
 
-| Standard        | Alternate   |
-|-----------------|-------------|
-| GP-1 (Gel Pack) | [2]         |
+| Standard | Alternate |
+| - | - |
+| GP-1 (Gel Pack) | [2] |
 
 [1] Refer to the 'Packaging Information' section for die packaging dimensions.
 
@@ -109,13 +109,13 @@ ELECTROSTATIC SENSITIVE DEVICE OBSERVE HANDLING PRECAUTIONS
 
 ## Reliability Information
 
-| Maximum Junction Temperature                | 180 °C        |
-|---------------------------------------------|---------------|
-| Nominal Junction Temperature (T = 85 °C)    | 156.5 °C      |
-| Thermal Resistance (Junction to Die Bottom) | 111.7 °C/W    |
-| Operating Temperature                       | -55 to +85 °C |
-| Drain Bias Current (Idd1)                   | 100 mA        |
-| Drain Bias Current (Idd2)                   | 100 mA        |
+| Maximum Junction Temperature | 180 °C |
+| - | - |
+| Nominal Junction Temperature (T = 85 °C) | 156.5 °C |
+| Thermal Resistance (Junction to Die Bottom) | 111.7 °C/W |
+| Operating Temperature | -55 to +85 °C |
+| Drain Bias Current (Idd1) | 100 mA |
+| Drain Bias Current (Idd2) | 100 mA |
 
 DO NOT EXPOSE PRODUCT TO CONDENSING MOISTURE WHILE UNDER OPERATION.
 
@@ -123,13 +123,13 @@ DO NOT EXPOSE PRODUCT TO CONDENSING MOISTURE WHILE UNDER OPERATION.
 
 ## Pad Descriptions
 
-| Pad Number   | Function   | Description                                                                                                                                   | Interface Schematic   |
-|--------------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------|-----------------------|
-| 1            | RFIN       | This pad is AC coupled and matched to 50 Ohms.                                                                                                |                       |
-| 2, 3         | Vgg1, Vgg2 | Gate control for amplifier. Please follow 'MMIC Amplifier Biasing Procedure' application note. See assembly for required external components. |                       |
-| 4            | RFOUT      | This pad is AC coupled and matched to 50 Ohms.                                                                                                |                       |
-| 5, 6         | Vdd1, Vdd2 | Power Supply Voltage for the amplifier. See assembly for required external components.                                                        |                       |
-| Die Bottom   | GND        | Die bottom must be connected to RF/DC ground.                                                                                                 |                       |
+| Pad Number | Function | Description | Interface Schematic |
+| - | - | - | - |
+| 1 | RFIN | This pad is AC coupled and matched to 50 Ohms. |  |
+| 2, 3 | Vgg1, Vgg2 | Gate control for amplifier. Please follow 'MMIC Amplifier Biasing Procedure' application note. See assembly for required external components. |  |
+| 4 | RFOUT | This pad is AC coupled and matched to 50 Ohms. |  |
+| 5, 6 | Vdd1, Vdd2 | Power Supply Voltage for the amplifier. See assembly for required external components. |  |
+| Die Bottom | GND | Die bottom must be connected to RF/DC ground. |  |
 
 ## Application Circuit
 

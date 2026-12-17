@@ -24,36 +24,36 @@ For complete GMSL evaluation, order both the MAX9268 EV kit and its companion bo
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9268EVKIT+ | EV Kit |
 
 Note: The MAX9268 EV kit should be ordered with its companion board, the MAX9249 EV kit or the MAX9259 EV kit.
 
 ## Component List
 
-| DESIGNATION                                                            |   QTY | DESCRIPTION                                                             |
-|------------------------------------------------------------------------|-------|-------------------------------------------------------------------------|
-| C1-C7                                                                  |     7 | 0.01 F F Q 10%, 25V X7R ceramic capacitors (0402) Murata GRM155R71E103K |
-| C8-C14, C101-C105, C121, C131, C141, C151, C257, C258, C259, C291-C294 |    23 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K  |
-| C19, C20                                                               |     2 | 0.22 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H224K |
-| C21                                                                    |     1 | 4.7 F F Q 20%, 25V X7R ceramic capacitor (1206) Murata GCM31CR71E475M   |
-| C22, C24, C25, C26, C109                                               |     5 | 10 F F Q 20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M   |
-| C23                                                                    |     0 | Not installed, capacitor (1206)                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C7 | 7 | 0.01 F F Q 10%, 25V X7R ceramic capacitors (0402) Murata GRM155R71E103K |
+| C8-C14, C101-C105, C121, C131, C141, C151, C257, C258, C259, C291-C294 | 23 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C19, C20 | 2 | 0.22 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H224K |
+| C21 | 1 | 4.7 F F Q 20%, 25V X7R ceramic capacitor (1206) Murata GCM31CR71E475M |
+| C22, C24, C25, C26, C109 | 5 | 10 F F Q 20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M |
+| C23 | 0 | Not installed, capacitor (1206) |
 
 Windows is a registered trademark of Microsoft Corp.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                                             |
-|-----------------------------|-------|-------------------------------------------------------------------------|
-| C106, C107, C122, C123      |     4 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J         |
-| C108                        |     1 | 1 F F Q 10%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C105K        |
-| C110                        |     1 | 0.033 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K |
-| C111                        |     0 | Not installed, capacitor (0603)                                         |
-| C200, C203-C209, C216, C217 |    10 | 1 F F Q 10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J105K   |
-| C201                        |     1 | 2.2 F F Q 20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225M     |
-| C202                        |     1 | 0.47 F F Q 20%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C474M     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C106, C107, C122, C123 | 4 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J |
+| C108 | 1 | 1 F F Q 10%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C105K |
+| C110 | 1 | 0.033 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K |
+| C111 | 0 | Not installed, capacitor (0603) |
+| C200, C203-C209, C216, C217 | 10 | 1 F F Q 10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J105K |
+| C201 | 1 | 2.2 F F Q 20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225M |
+| C202 | 1 | 0.47 F F Q 20%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C474M |
 
 1
 
@@ -61,50 +61,50 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Component List (continued)
 
-| DESIGNATION                                                                               |   QTY | DESCRIPTION                                                                   |
-|-------------------------------------------------------------------------------------------|-------|-------------------------------------------------------------------------------|
-| C210, C211                                                                                |     2 | 220 F F Q 20%, 6.3V low-ESR tantalum capacitors (C case) AVX TPSC227M006R0070 |
-| C212, C213                                                                                |     0 | Not installed, capacitors (C case)                                            |
-| C214, C215                                                                                |     2 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M           |
-| C250                                                                                      |     1 | 100pF Q 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H101J               |
-| C251-C254                                                                                 |     4 | 1 F F Q 10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J105K            |
-| C255                                                                                      |     0 | Not installed, capacitor (0805)                                               |
-| C256                                                                                      |     1 | 10 F F Q 10%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J106K         |
-| H1                                                                                        |     1 | 10-pin header (2 x 5)                                                         |
-| H20                                                                                       |     1 | 8-pin header                                                                  |
-| J1                                                                                        |     1 | High-speed automotive connector Rosenberger D4S20F-40MA5-Z                    |
-| J10                                                                                       |     1 | USB type-B, right-angle female receptacle                                     |
-| J201-J204                                                                                 |     4 | Phono jacks                                                                   |
-| J206                                                                                      |     1 | 3.5mm stereo headphone jack                                                   |
-| JU1-JU6, JU9, JU11, JU121, JU151, JU152, JU252, JU253, JU254, JU206, JU290-JU293, SW1     |    20 | 3-pin headers                                                                 |
-| JU7, JU8                                                                                  |     2 | 4-pin headers                                                                 |
-| JU10, JU21, JU22, JU23, JU153, JU154, JU191-JU194, JU202-JU205, JUCNTL0, JUCNTL1, JUCNTL2 |    17 | 2-pin headers                                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C210, C211 | 2 | 220 F F Q 20%, 6.3V low-ESR tantalum capacitors (C case) AVX TPSC227M006R0070 |
+| C212, C213 | 0 | Not installed, capacitors (C case) |
+| C214, C215 | 2 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M |
+| C250 | 1 | 100pF Q 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H101J |
+| C251-C254 | 4 | 1 F F Q 10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J105K |
+| C255 | 0 | Not installed, capacitor (0805) |
+| C256 | 1 | 10 F F Q 10%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J106K |
+| H1 | 1 | 10-pin header (2 x 5) |
+| H20 | 1 | 8-pin header |
+| J1 | 1 | High-speed automotive connector Rosenberger D4S20F-40MA5-Z |
+| J10 | 1 | USB type-B, right-angle female receptacle |
+| J201-J204 | 4 | Phono jacks |
+| J206 | 1 | 3.5mm stereo headphone jack |
+| JU1-JU6, JU9, JU11, JU121, JU151, JU152, JU252, JU253, JU254, JU206, JU290-JU293, SW1 | 20 | 3-pin headers |
+| JU7, JU8 | 2 | 4-pin headers |
+| JU10, JU21, JU22, JU23, JU153, JU154, JU191-JU194, JU202-JU205, JUCNTL0, JUCNTL1, JUCNTL2 | 17 | 2-pin headers |
 
-| DESIGNATION                                   |   QTY | DESCRIPTION                                                                     |
-|-----------------------------------------------|-------|---------------------------------------------------------------------------------|
-| JU101-JU108, JU141-JU144, JU255, JU256, JU294 |     0 | Not installed, 2-pin headers- shorted with PCB trace                            |
-| JU201                                         |     1 | 6-pin header (2 x 3)                                                            |
-| JU251                                         |     1 | 5-pin header                                                                    |
-| L21, L22, L23, L101                           |     4 | Ferrite beads (0603) TDK MMZ1608R301A                                           |
-| L251-L255                                     |     5 | 100ω, 3A ferrite beads (0603) TDK MPZ1608S101A                                  |
-| LED1, LED3, LED4, LED120, LED151- LED158      |    12 | Red LEDs (0805)                                                                 |
-| LED2                                          |     1 | Green LED (0805)                                                                |
-| Q1-Q5                                         |     5 | n-channel MOSFETs (SOT23 Central Semi 2N7002                                    |
-| R1, R2                                        |     2 | 49.9kω Q 1% resistors (0603)                                                    |
-| R3-R8                                         |     6 | 2.2kω Q 5% resistors (0603)                                                     |
-| R11-R15, R123, R151-R158, R201, R202          |    16 | 1kω Q 5% resistors (0603)                                                       |
-| R101, R102                                    |     2 | 27ω Q 5% resistors (0603)                                                       |
-| R103                                          |     1 | 1.5kω Q 5% resistor (0603)                                                      |
-| R104                                          |     1 | 470ω Q 5% resistor (0603)                                                       |
-| R111, R112                                    |     0 | Not installed, resistors (0603)                                                 |
-| R121                                          |     1 | 1.1kω Q 5% resistor (0603)                                                      |
-| R122                                          |     1 | 10kω Q 5% resistor (0603)                                                       |
-| R191, R192                                    |     2 | 4.7kω Q 5% resistors (0603)                                                     |
-| R251                                          |     1 | 49.9ω Q 1% resistor (0603)                                                      |
-| RT100-RT104                                   |     0 | Not installed, 100 W Q 5% resistors (0402)                                      |
-| SW122, SW150-SW157                            |     9 | Momentary pushbutton switches (6mm)                                             |
-| U1                                            |     1 | Gigabit multimedia serial link, LVDS outputs (48 TQFP-EP*) Maxim MAX9268GCM/V+  |
-| U2                                            |     1 | 3.3V, 500mA LDO regulator (8 F MAX M -EP*) Maxim MAX1792EUA33+ (Top Mark: AAAC) |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU101-JU108, JU141-JU144, JU255, JU256, JU294 | 0 | Not installed, 2-pin headers- shorted with PCB trace |
+| JU201 | 1 | 6-pin header (2 x 3) |
+| JU251 | 1 | 5-pin header |
+| L21, L22, L23, L101 | 4 | Ferrite beads (0603) TDK MMZ1608R301A |
+| L251-L255 | 5 | 100ω, 3A ferrite beads (0603) TDK MPZ1608S101A |
+| LED1, LED3, LED4, LED120, LED151- LED158 | 12 | Red LEDs (0805) |
+| LED2 | 1 | Green LED (0805) |
+| Q1-Q5 | 5 | n-channel MOSFETs (SOT23 Central Semi 2N7002 |
+| R1, R2 | 2 | 49.9kω Q 1% resistors (0603) |
+| R3-R8 | 6 | 2.2kω Q 5% resistors (0603) |
+| R11-R15, R123, R151-R158, R201, R202 | 16 | 1kω Q 5% resistors (0603) |
+| R101, R102 | 2 | 27ω Q 5% resistors (0603) |
+| R103 | 1 | 1.5kω Q 5% resistor (0603) |
+| R104 | 1 | 470ω Q 5% resistor (0603) |
+| R111, R112 | 0 | Not installed, resistors (0603) |
+| R121 | 1 | 1.1kω Q 5% resistor (0603) |
+| R122 | 1 | 10kω Q 5% resistor (0603) |
+| R191, R192 | 2 | 4.7kω Q 5% resistors (0603) |
+| R251 | 1 | 49.9ω Q 1% resistor (0603) |
+| RT100-RT104 | 0 | Not installed, 100 W Q 5% resistors (0402) |
+| SW122, SW150-SW157 | 9 | Momentary pushbutton switches (6mm) |
+| U1 | 1 | Gigabit multimedia serial link, LVDS outputs (48 TQFP-EP*) Maxim MAX9268GCM/V+ |
+| U2 | 1 | 3.3V, 500mA LDO regulator (8 F MAX M -EP*) Maxim MAX1792EUA33+ (Top Mark: AAAC) |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -116,40 +116,40 @@ Windows is a registered trademark of Microsoft Corp.
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                             |
-|---------------|-------|-----------------------------------------------------------------------------------------|
-| U10           |     1 | UART-to-USB converter (32 TQFP)                                                         |
-| U11           |     0 | Not installed, 93C46-type 3-wire EEPROM 16-bit architecture (8 SO)                      |
-| U12           |     1 | Ultra-high-speed microcontroller (44 TQFP) Maxim DS89C450-ENL+                          |
-| U13           |     1 | Three-state quad buffer (14 SO) Fairchild 74AC125SC                                     |
-| U14           |     1 | Level translator (14 TSSOP) Maxim MAX3378EEUD+                                          |
-| U15           |     1 | I 2 C I/O expander (24 QSOP) Maxim MAX7324AEG+                                          |
-| U19           |     1 | Dual bidirectional level translator (8 SOT23) Maxim MAX3373EEKA+ (Top Mark: AAKS)       |
-| U20           |     1 | Stereo audio DAC with DirectDrive M headphone amplifier (28 TQFN-EP*) Maxim MAX9850ETI+ |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U10 | 1 | UART-to-USB converter (32 TQFP) |
+| U11 | 0 | Not installed, 93C46-type 3-wire EEPROM 16-bit architecture (8 SO) |
+| U12 | 1 | Ultra-high-speed microcontroller (44 TQFP) Maxim DS89C450-ENL+ |
+| U13 | 1 | Three-state quad buffer (14 SO) Fairchild 74AC125SC |
+| U14 | 1 | Level translator (14 TSSOP) Maxim MAX3378EEUD+ |
+| U15 | 1 | I 2 C I/O expander (24 QSOP) Maxim MAX7324AEG+ |
+| U19 | 1 | Dual bidirectional level translator (8 SOT23) Maxim MAX3373EEKA+ (Top Mark: AAKS) |
+| U20 | 1 | Stereo audio DAC with DirectDrive M headphone amplifier (28 TQFN-EP*) Maxim MAX9850ETI+ |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                             |
-|---------------|-------|---------------------------------------------------------------------------------------------------------|
-| U25           |     1 | 1.3W filterless, stereo Class D audio power amplifier (24 TQFN-EP*) Maxim MAX9701ETG+                   |
-| U29           |     0 | Not installed, multiple-output clock generator with dual PLLs and OTP (20 TQFN-EP*) Maxim MAX9471ETP4X+ |
-| Y10           |     1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL60000N1HK188F0-0                                               |
-| Y12           |     1 | 14.7456MHz crystal (HCM49) Hong Kong X'tals SSM14745N1HK188F0-0                                         |
-| -             |     1 | USB high-speed A-to-B cable, 6ft                                                                        |
-| -             |     1 | Cable assembly (2m) MD Electronik PT1482                                                                |
-| -             |    37 | Shunts                                                                                                  |
-| -             |     1 | PCB: MAX9268 EVALUATION KIT+                                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U25 | 1 | 1.3W filterless, stereo Class D audio power amplifier (24 TQFN-EP*) Maxim MAX9701ETG+ |
+| U29 | 0 | Not installed, multiple-output clock generator with dual PLLs and OTP (20 TQFN-EP*) Maxim MAX9471ETP4X+ |
+| Y10 | 1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL60000N1HK188F0-0 |
+| Y12 | 1 | 14.7456MHz crystal (HCM49) Hong Kong X'tals SSM14745N1HK188F0-0 |
+| - | 1 | USB high-speed A-to-B cable, 6ft |
+| - | 1 | Cable assembly (2m) MD Electronik PT1482 |
+| - | 37 | Shunts |
+| - | 1 | PCB: MAX9268 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE              | WEBSITE                     |
-|----------------------------------------|--------------------|-----------------------------|
-| AVX Corporation                        | 843-946-0238       | www.avxcorp.com             |
-| Central Semiconductor Corp.            | 631-435-1110       | www.centralsemi.com         |
-| Fairchild Semiconductor                | 888-522-5372       | www.fairchildsemi.com       |
-| Hong Kong X'tals Ltd.                  | 852-35112388       | www.hongkongcrystal.com     |
-| MD Elektronik GmbH                     | 011-49-86-38-604-0 | www.md-elektronik-gmbh.de   |
-| Murata Electronics North America, Inc. | 770-436-1300       | www.murata-northamerica.com |
-| Rosenberger Hochfrequenztechnik GmbH   | 011-49-86 84-18-0  | www.rosenberger.de          |
-| TDK Corp.                              | 847-803-6100       | www.component.tdk.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
+| MD Elektronik GmbH | 011-49-86-38-604-0 | www.md-elektronik-gmbh.de |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| Rosenberger Hochfrequenztechnik GmbH | 011-49-86 84-18-0 | www.rosenberger.de |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9268 when contacting these component suppliers.
 
@@ -163,13 +163,13 @@ Note: Indicate that you are using the MAX9268 when contacting these component su
 
 ## MAX9268 EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX9268.EXE             | Application program                        |
-| CDM20600.EXE            | Installs the USB device driver             |
-| UNINSTALL.EXE           | Uninstalls the EV kit software             |
-| USB_Driver_Help_200.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX9268.EXE | Application program |
+| CDM20600.EXE | Installs the USB device driver |
+| UNINSTALL.EXE | Uninstalls the EV kit software |
+| USB_Driver_Help_200.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -301,34 +301,34 @@ Firmware command 'T' supports waking up the MAX9249 from the MAX9268 side of the
 
 ## Table 1. MAX9268 EV Kit Jumper Descriptions
 
-| JUMPER   | SIGNAL    | SHUNT POSITION            | DESCRIPTION                                                                                                        |
-|----------|-----------|---------------------------|--------------------------------------------------------------------------------------------------------------------|
-| JU1      | CDS       | 1-2                       | CDS = high; ECU attached to MAX9268; connects the USB to the MAX9268 EV kit                                        |
-| JU1      | CDS       | 2-3*                      | CDS = low; optional peripheral attached to the MAX9268                                                             |
-| JU1      | CDS       | Open                      | Reserved                                                                                                           |
-| SW1      | MS        | 1-2 (toggle switch up)    | MS = high; full-duplex bypass mode; device registers not accessible                                                |
-| SW1      | MS        | 2-3* (toggle switch down) | MS = low; half-duplex base mode; required when writing to device registers or when using external I 2 C peripheral |
-| JU2      | BWS       | 1-2*                      | BWS = high                                                                                                         |
-| JU2      | BWS       | 2-3                       | BWS = low                                                                                                          |
-| JU3      | EQS       | 1-2*                      | EQS = high                                                                                                         |
-| JU3      | EQS       | 2-3                       | EQS = low                                                                                                          |
-| JU4      | DRS       | 1-2*                      | DRS = high                                                                                                         |
-| JU4      | DRS       | 2-3                       | DRS = low                                                                                                          |
-| JU5      | SSEN      | 1-2*                      | SSEN = high                                                                                                        |
-| JU5      | SSEN      | 2-3                       | SSEN = low                                                                                                         |
-| JU6      | PWDN      | 1-2*                      | PWDN = high                                                                                                        |
-| JU6      | PWDN      | 2-3                       | PWDN = low                                                                                                         |
-| JU7      | ADD1      | 1-2                       | ADD1 = IOVDD (see Table 2)                                                                                         |
-| JU7      | ADD1      | 1-3                       | ADD1 = Open (see Table 2)                                                                                          |
-| JU7      | ADD1      | 1-4*                      | ADD1 = GND (see Table 2)                                                                                           |
-| JU8      | ADD0      | 1-2                       | ADD0 = IOVDD (see Table 2)                                                                                         |
-| JU8      | ADD0      | 1-3                       | ADD0 = Open (see Table 2)                                                                                          |
-| JU8      | ADD0      | 1-4*                      | ADD0 = GND (see Table 2)                                                                                           |
-| JU9      | Bus power | 1-2*                      | J1 pin 4 connects to VIN                                                                                           |
-| JU9      | Bus power | 2-3                       | J1 pin 4 connects to GND                                                                                           |
-| JU9      | Bus power | Open                      | J1 pin 4 unconnected                                                                                               |
-| JU10     | Bus power | 1-2*                      | J1 pin 1 connects to USB+5V                                                                                        |
-| JU10     | Bus power | Open                      | USB power is not connected to link cable power                                                                     |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU1 | CDS | 1-2 | CDS = high; ECU attached to MAX9268; connects the USB to the MAX9268 EV kit |
+| JU1 | CDS | 2-3* | CDS = low; optional peripheral attached to the MAX9268 |
+| JU1 | CDS | Open | Reserved |
+| SW1 | MS | 1-2 (toggle switch up) | MS = high; full-duplex bypass mode; device registers not accessible |
+| SW1 | MS | 2-3* (toggle switch down) | MS = low; half-duplex base mode; required when writing to device registers or when using external I 2 C peripheral |
+| JU2 | BWS | 1-2* | BWS = high |
+| JU2 | BWS | 2-3 | BWS = low |
+| JU3 | EQS | 1-2* | EQS = high |
+| JU3 | EQS | 2-3 | EQS = low |
+| JU4 | DRS | 1-2* | DRS = high |
+| JU4 | DRS | 2-3 | DRS = low |
+| JU5 | SSEN | 1-2* | SSEN = high |
+| JU5 | SSEN | 2-3 | SSEN = low |
+| JU6 | PWDN | 1-2* | PWDN = high |
+| JU6 | PWDN | 2-3 | PWDN = low |
+| JU7 | ADD1 | 1-2 | ADD1 = IOVDD (see Table 2) |
+| JU7 | ADD1 | 1-3 | ADD1 = Open (see Table 2) |
+| JU7 | ADD1 | 1-4* | ADD1 = GND (see Table 2) |
+| JU8 | ADD0 | 1-2 | ADD0 = IOVDD (see Table 2) |
+| JU8 | ADD0 | 1-3 | ADD0 = Open (see Table 2) |
+| JU8 | ADD0 | 1-4* | ADD0 = GND (see Table 2) |
+| JU9 | Bus power | 1-2* | J1 pin 4 connects to VIN |
+| JU9 | Bus power | 2-3 | J1 pin 4 connects to GND |
+| JU9 | Bus power | Open | J1 pin 4 unconnected |
+| JU10 | Bus power | 1-2* | J1 pin 1 connects to USB+5V |
+| JU10 | Bus power | Open | USB power is not connected to link cable power |
 
 <!-- image -->
 
@@ -338,45 +338,45 @@ Firmware command 'T' supports waking up the MAX9249 from the MAX9268 side of the
 
 ## Table 1. MAX9268 EV Kit Jumper Descriptions (continued)
 
-| JUMPER   | SIGNAL    | SHUNT POSITION   | DESCRIPTION                                                                                                |
-|----------|-----------|------------------|------------------------------------------------------------------------------------------------------------|
-| JU11     | INT       | 1-2              | INT = high                                                                                                 |
-| JU11     | INT       | 2-3              | INT = low                                                                                                  |
-| JU21     | AVDD      | 1-2*             | AVDD power from 3.3V LDO U2, powered by VIN                                                                |
-| JU21     | AVDD      | Open             | AVDD must be provided from an external source                                                              |
-| JU22     | DVDD      | 1-2*             | DVDD power from 3.3V LDO U2, powered by VIN                                                                |
-| JU22     | DVDD      | Open             | DVDD must be provided from an external source                                                              |
-| JU23     | IOVDD     | 1-2*             | IOVDD power from 3.3V LDO U2, powered by VIN                                                               |
-| JU23     | IOVDD     | Open             | IOVDD must be provided from an external source                                                             |
-| JU121    | Reserved  | Not installed*   | Reserved for factory diagnostic tests                                                                      |
-| JU141    | TX/SCL    | Not installed*   | Connects U1-U12 through level translator U14                                                               |
-| JU142    | RX/SDA    | Not installed*   | Connects U1-U12 through level translator U14                                                               |
-| JU143    | LFLT      | Not installed*   | Connects U1 to the USB through level translator U14                                                        |
-| JU144    | INT       | Not installed*   | Connects U1 to the USB through level translator U14                                                        |
-| JU151    | U15 AD2   | 1-2*             | Selects U15 I 2 C device address                                                                           |
-| JU151    | U15 AD2   | 2-3              | Selects U15 I 2 C device address                                                                           |
-| JU151    | U15 AD2   | Open             | Reserved for factory diagnostic tests                                                                      |
-| JU152    | U15 AD0   | 1-2*             | Selects U15 I 2 C device address                                                                           |
-| JU152    | U15 AD0   | 2-3              | Selects U15 I 2 C device address                                                                           |
-| JU152    | U15 AD0   | Open             | Reserved for factory diagnostic tests                                                                      |
-| JU153    | U15 SDA   | 1-2*             | Connects U15 MAX7324 to the I 2 C bus; MS must be low (SW1) and CDS must be low (JU1 = 2-3 on both boards) |
-| JU153    | U15 SDA   | Open             | Disconnects U15 MAX7324 from the I 2 C bus; MS can be high (SW1)                                           |
-| JU154    | U15 SCL   | 1-2*             | Connects U15 MAX7324 to the I 2 C bus; MS must be low (SW1) and CDS must be low (JU1 = 2-3 on both boards) |
-| JU154    | U15 SCL   | Open             | Disconnects U15 MAX7324 from the I 2 C bus; MS can be high (SW1)                                           |
-| JU191    | AUDIO_SCL | 1-2*             | U12 sends I 2 C initialization commands to audio chip U20                                                  |
-| JU191    | AUDIO_SCL | Open             | Disconnects the audio I 2 C bus pullup resistor                                                            |
-| JU192    | AUDIO_SCL | 1-2*             | U12 sends the I 2 C initialization commands to audio chip U20                                              |
-| JU192    | AUDIO_SCL | Open             | Disconnects the audio I 2 C bus                                                                            |
-| JU193    | AUDIO_SDA | 1-2*             | U12 sends the I 2 C initialization commands to audio chip U20                                              |
-| JU193    | AUDIO_SDA | Open             | Disconnects the audio I 2 C bus pullup resistor                                                            |
-| JU194    | AUDIO_SDA | 1-2*             | U12 sends the I 2 C initialization commands to audio chip U20                                              |
-| JU194    | AUDIO_SDA | Open             | Disconnects the audio I 2 C bus                                                                            |
-| JU201    | U20 ADD   | 1-2*             | U20 ADD = GND Selects U20 device address 0010 000x (0x20) (on audio I 2 C bus)                             |
-| JU201    | U20 ADD   | 3-4              | U20 ADD = IOVDD Selects U20 device address 0010 001x (0x22) (on audio I 2 C bus)                           |
-| JU201    | U20 ADD   | 5-6              | U20 ADD = AUDIO_SDA Selects U20 device address 0010 011x (0x26) (on audio I 2 C bus)                       |
-| JU201    | U20 ADD   | Open             | Reserved                                                                                                   |
-| JU202    | HPS       | 1-2*             | U20 MAX9850 headphone sense controlled by the insertion of headphones                                      |
-| JU202    | HPS       | Open             | U20 MAX9850 headphone sense switch forced open                                                             |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU11 | INT | 1-2 | INT = high |
+| JU11 | INT | 2-3 | INT = low |
+| JU21 | AVDD | 1-2* | AVDD power from 3.3V LDO U2, powered by VIN |
+| JU21 | AVDD | Open | AVDD must be provided from an external source |
+| JU22 | DVDD | 1-2* | DVDD power from 3.3V LDO U2, powered by VIN |
+| JU22 | DVDD | Open | DVDD must be provided from an external source |
+| JU23 | IOVDD | 1-2* | IOVDD power from 3.3V LDO U2, powered by VIN |
+| JU23 | IOVDD | Open | IOVDD must be provided from an external source |
+| JU121 | Reserved | Not installed* | Reserved for factory diagnostic tests |
+| JU141 | TX/SCL | Not installed* | Connects U1-U12 through level translator U14 |
+| JU142 | RX/SDA | Not installed* | Connects U1-U12 through level translator U14 |
+| JU143 | LFLT | Not installed* | Connects U1 to the USB through level translator U14 |
+| JU144 | INT | Not installed* | Connects U1 to the USB through level translator U14 |
+| JU151 | U15 AD2 | 1-2* | Selects U15 I 2 C device address |
+| JU151 | U15 AD2 | 2-3 | Selects U15 I 2 C device address |
+| JU151 | U15 AD2 | Open | Reserved for factory diagnostic tests |
+| JU152 | U15 AD0 | 1-2* | Selects U15 I 2 C device address |
+| JU152 | U15 AD0 | 2-3 | Selects U15 I 2 C device address |
+| JU152 | U15 AD0 | Open | Reserved for factory diagnostic tests |
+| JU153 | U15 SDA | 1-2* | Connects U15 MAX7324 to the I 2 C bus; MS must be low (SW1) and CDS must be low (JU1 = 2-3 on both boards) |
+| JU153 | U15 SDA | Open | Disconnects U15 MAX7324 from the I 2 C bus; MS can be high (SW1) |
+| JU154 | U15 SCL | 1-2* | Connects U15 MAX7324 to the I 2 C bus; MS must be low (SW1) and CDS must be low (JU1 = 2-3 on both boards) |
+| JU154 | U15 SCL | Open | Disconnects U15 MAX7324 from the I 2 C bus; MS can be high (SW1) |
+| JU191 | AUDIO_SCL | 1-2* | U12 sends I 2 C initialization commands to audio chip U20 |
+| JU191 | AUDIO_SCL | Open | Disconnects the audio I 2 C bus pullup resistor |
+| JU192 | AUDIO_SCL | 1-2* | U12 sends the I 2 C initialization commands to audio chip U20 |
+| JU192 | AUDIO_SCL | Open | Disconnects the audio I 2 C bus |
+| JU193 | AUDIO_SDA | 1-2* | U12 sends the I 2 C initialization commands to audio chip U20 |
+| JU193 | AUDIO_SDA | Open | Disconnects the audio I 2 C bus pullup resistor |
+| JU194 | AUDIO_SDA | 1-2* | U12 sends the I 2 C initialization commands to audio chip U20 |
+| JU194 | AUDIO_SDA | Open | Disconnects the audio I 2 C bus |
+| JU201 | U20 ADD | 1-2* | U20 ADD = GND Selects U20 device address 0010 000x (0x20) (on audio I 2 C bus) |
+| JU201 | U20 ADD | 3-4 | U20 ADD = IOVDD Selects U20 device address 0010 001x (0x22) (on audio I 2 C bus) |
+| JU201 | U20 ADD | 5-6 | U20 ADD = AUDIO_SDA Selects U20 device address 0010 011x (0x26) (on audio I 2 C bus) |
+| JU201 | U20 ADD | Open | Reserved |
+| JU202 | HPS | 1-2* | U20 MAX9850 headphone sense controlled by the insertion of headphones |
+| JU202 | HPS | Open | U20 MAX9850 headphone sense switch forced open |
 
 8      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -386,50 +386,50 @@ Firmware command 'T' supports waking up the MAX9249 from the MAX9268 side of the
 
 Table 1. MAX9268 EV Kit Jumper Descriptions (continued)
 
-| JUMPER   | SIGNAL    | SHUNT POSITION   | DESCRIPTION                                                                              |
-|----------|-----------|------------------|------------------------------------------------------------------------------------------|
-| JU203    | I2S SD    | 1-2*             | U1 I 2 S audio drives U20 MAX9850 audio DAC                                              |
-| JU203    | I2S SD    | Open             | Disconnects the I 2 S signals                                                            |
-| JU204    | I2S SCK   | 1-2*             | U1 I 2 S audio drives U20 MAX9850 audio DAC                                              |
-| JU204    | I2S SCK   | Open             | Disconnects the I 2 S signals                                                            |
-| JU205    | I2S WS    | 1-2*             | U1 I 2 S audio drives U20 MAX9850 audio DAC                                              |
-| JU205    | I2S WS    | Open             | Disconnects the I 2 S signals                                                            |
-| JU206    | MCLK      | 1-2*             | U20 MCLK = PLL_OUT_MCLK from 4x PLL U29                                                  |
-| JU206    | MCLK      | 2-3              | U20 MCLK = CNTL2/MCLK from U1                                                            |
-| JU251    | U25 SYNC  | 1-2*             | U25 operates in spread-spectrum mode with fOSC = 1200kHz Q 60kHz                         |
-| JU251    | U25 SYNC  | 1-3              | U25 operates in fixed-frequency mode with fOSC = 1400kHz                                 |
-| JU251    | U25 SYNC  | 1-4              | U25 operates in fixed-frequency mode with fOSC = external TTL-compatible clock frequency |
-| JU251    | U25 SYNC  | 1-5              | U25 operates in fixed-frequency mode with fOSC = 1100kHz                                 |
-| JU251    | U25 SYNC  | Open             | Reserved                                                                                 |
-| JU252    | U25 SHDN  | 1-2*             | U25 SHDN = high, enables speaker driver                                                  |
-| JU252    | U25 SHDN  | 2-3              | U25 SHDN = low, disables speaker driver                                                  |
-| JU252    | U25 SHDN  | Open             | Reserved                                                                                 |
-| JU253    | U25 GAIN2 | 1-2*             | JU253 and JU254 set the gain of U25                                                      |
-| JU253    | U25 GAIN2 | 2-3              | JU253 and JU254 set the gain of U25                                                      |
-| JU253    | U25 GAIN2 | Open             | Reserved                                                                                 |
-| JU254    | U25 GAIN1 | 1-2*             | JU253 and JU254 set the gain of U25                                                      |
-| JU254    | U25 GAIN1 | 2-3              | JU253 and JU254 set the gain of U25                                                      |
-| JU254    | U25 GAIN1 | Open             | Reserved                                                                                 |
-| JU255    | U25 INL-  | Not installed*   | U25 input INL is ground referenced                                                       |
-| JU255    | U25 INL-  | Open             | Reserved                                                                                 |
-| JU256    | U25 INR-  | Not installed*   | U25 input INR is ground referenced                                                       |
-| JU256    | U25 INR-  | Open             | Reserved                                                                                 |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU203 | I2S SD | 1-2* | U1 I 2 S audio drives U20 MAX9850 audio DAC |
+| JU203 | I2S SD | Open | Disconnects the I 2 S signals |
+| JU204 | I2S SCK | 1-2* | U1 I 2 S audio drives U20 MAX9850 audio DAC |
+| JU204 | I2S SCK | Open | Disconnects the I 2 S signals |
+| JU205 | I2S WS | 1-2* | U1 I 2 S audio drives U20 MAX9850 audio DAC |
+| JU205 | I2S WS | Open | Disconnects the I 2 S signals |
+| JU206 | MCLK | 1-2* | U20 MCLK = PLL_OUT_MCLK from 4x PLL U29 |
+| JU206 | MCLK | 2-3 | U20 MCLK = CNTL2/MCLK from U1 |
+| JU251 | U25 SYNC | 1-2* | U25 operates in spread-spectrum mode with fOSC = 1200kHz Q 60kHz |
+| JU251 | U25 SYNC | 1-3 | U25 operates in fixed-frequency mode with fOSC = 1400kHz |
+| JU251 | U25 SYNC | 1-4 | U25 operates in fixed-frequency mode with fOSC = external TTL-compatible clock frequency |
+| JU251 | U25 SYNC | 1-5 | U25 operates in fixed-frequency mode with fOSC = 1100kHz |
+| JU251 | U25 SYNC | Open | Reserved |
+| JU252 | U25 SHDN | 1-2* | U25 SHDN = high, enables speaker driver |
+| JU252 | U25 SHDN | 2-3 | U25 SHDN = low, disables speaker driver |
+| JU252 | U25 SHDN | Open | Reserved |
+| JU253 | U25 GAIN2 | 1-2* | JU253 and JU254 set the gain of U25 |
+| JU253 | U25 GAIN2 | 2-3 | JU253 and JU254 set the gain of U25 |
+| JU253 | U25 GAIN2 | Open | Reserved |
+| JU254 | U25 GAIN1 | 1-2* | JU253 and JU254 set the gain of U25 |
+| JU254 | U25 GAIN1 | 2-3 | JU253 and JU254 set the gain of U25 |
+| JU254 | U25 GAIN1 | Open | Reserved |
+| JU255 | U25 INL- | Not installed* | U25 input INL is ground referenced |
+| JU255 | U25 INL- | Open | Reserved |
+| JU256 | U25 INR- | Not installed* | U25 input INR is ground referenced |
+| JU256 | U25 INR- | Open | Reserved |
 
 * Default position.
 
 Table 2. Address-Select Jumpers (JU7, JU8)
 
-| JU7 SHUNT POSITION   | ADD1   | JU8 SHUNT POSITION   | ADD0   | MAX9268 ADDRESS   |
-|----------------------|--------|----------------------|--------|-------------------|
-| 1-2                  | IOVDD  | 1-2                  | IOVDD  | 0xD4              |
-| 1-2                  | IOVDD  | 1-3                  | Open   | 0xD8              |
-| 1-2                  | IOVDD  | 1-4                  | GND    | 0xD0              |
-| 1-3                  | Open   | 1-2                  | IOVDD  | 0x54              |
-| 1-3                  | Open   | 1-3                  | Open   | 0x58              |
-| 1-3                  | Open   | 1-4                  | GND    | 0x50              |
-| 1-4*                 | GND    | 1-2                  | IOVDD  | 0x94              |
-| 1-4*                 | GND    | 1-3                  | Open   | 0x98              |
-| 1-4*                 | GND    | 1-4*                 | GND    | 0x90              |
+| JU7 SHUNT POSITION | ADD1 | JU8 SHUNT POSITION | ADD0 | MAX9268 ADDRESS |
+| - | - | - | - | - |
+| 1-2 | IOVDD | 1-2 | IOVDD | 0xD4 |
+| 1-2 | IOVDD | 1-3 | Open | 0xD8 |
+| 1-2 | IOVDD | 1-4 | GND | 0xD0 |
+| 1-3 | Open | 1-2 | IOVDD | 0x54 |
+| 1-3 | Open | 1-3 | Open | 0x58 |
+| 1-3 | Open | 1-4 | GND | 0x50 |
+| 1-4* | GND | 1-2 | IOVDD | 0x94 |
+| 1-4* | GND | 1-3 | Open | 0x98 |
+| 1-4* | GND | 1-4* | GND | 0x90 |
 
 *Device address is determined when power is applied.
 
@@ -601,9 +601,9 @@ Figure 14. MAX9268 EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/10            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

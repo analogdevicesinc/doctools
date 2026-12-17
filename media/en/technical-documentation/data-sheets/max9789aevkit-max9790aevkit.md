@@ -15,15 +15,15 @@ The MAX9789A EV kit can be used to evaluate the MAX9790A. See the Evaluating the
 
 Windows Vista is a trademark of Microsoft Corp.
 
-| DESIGNATION             | QTY                 | DESCRIPTION                                                       |
-|-------------------------|---------------------|-------------------------------------------------------------------|
-| REQUIRED COMPONENTS     | REQUIRED COMPONENTS | REQUIRED COMPONENTS                                               |
-| C1, C2, C3, C9, C11-C14 | 8                   | 1.0µF ±10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105K |
-| C4                      | 1                   | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M   |
-| C5, C6                  | 2                   | 1.0µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K  |
-| C7, C8                  | 2                   | 1.0µF ±10%, 25V X7R ceramic capacitors (1206) TDK C3216X7R1E105K  |
-| C10, C15, C17           | 3                   | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K  |
-| C16*, C18*              | 2                   | 33µF ±20%, 6.3V X5R ceramic capacitors (1206) TDK C3216X5R0J336M  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| REQUIRED COMPONENTS | REQUIRED COMPONENTS | REQUIRED COMPONENTS |
+| C1, C2, C3, C9, C11-C14 | 8 | 1.0µF ±10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105K |
+| C4 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M |
+| C5, C6 | 2 | 1.0µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K |
+| C7, C8 | 2 | 1.0µF ±10%, 25V X7R ceramic capacitors (1206) TDK C3216X7R1E105K |
+| C10, C15, C17 | 3 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K |
+| C16*, C18* | 2 | 33µF ±20%, 6.3V X5R ceramic capacitors (1206) TDK C3216X5R0J336M |
 
 ## Features
 
@@ -36,24 +36,24 @@ Windows Vista is a trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART           | TEMP RANGE    | IC PACKAGE   |
-|----------------|---------------|--------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX9789AEVKIT+ | 0°C to +70°C* | 32 TQFN-EP** |
 
 ## Component List
 
-| DESIGNATION         | QTY                 | DESCRIPTION                                   |
-|---------------------|---------------------|-----------------------------------------------|
-| U1                  | 1                   | MAX9789AETJ+ (32-pin TQFN, 5mm x 5mm x 0.8mm) |
-| -                   | 1                   | MAX9789A EV kit PCB                           |
-| OPTIONAL COMPONENTS | OPTIONAL COMPONENTS | OPTIONAL COMPONENTS                           |
-| C19                 | 1                   | Not installed, ceramic capacitor (0402)       |
-| J1-J4, J6, J7, J8   | 7                   | 3-pin headers                                 |
-| J5                  | 1                   | 2-pin header                                  |
-| J9                  | 1                   | 3.5mm stereo jack                             |
-| R1                  | 1                   | 47k Ω ±1% resistor (0402)                     |
-| R2                  | 1                   | 27k Ω ±1% resistor (0402)                     |
-| -                   | 8                   | Shunts                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | MAX9789AETJ+ (32-pin TQFN, 5mm x 5mm x 0.8mm) |
+| - | 1 | MAX9789A EV kit PCB |
+| OPTIONAL COMPONENTS | OPTIONAL COMPONENTS | OPTIONAL COMPONENTS |
+| C19 | 1 | Not installed, ceramic capacitor (0402) |
+| J1-J4, J6, J7, J8 | 7 | 3-pin headers |
+| J5 | 1 | 2-pin header |
+| J9 | 1 | 3.5mm stereo jack |
+| R1 | 1 | 47k Ω ±1% resistor (0402) |
+| R2 | 1 | 27k Ω ±1% resistor (0402) |
+| - | 8 | Shunts |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -105,9 +105,9 @@ The EV kit is shipped with the MAX9789AETJ+ installed. The EV kit can also evalu
 
 ## Component Supplier
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| TDK        | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note:
 
@@ -127,22 +127,22 @@ Jumpers J7 and J8 control the independent shutdown pins ( SPKR\_EN and HP\_EN, r
 
 Table 1. J7 and J8 Jumper Selection
 
-| J7 SHUNT POSITION   | J8 SHUNT POSITION   | EV KIT FUNCTION   | EV KIT FUNCTION   |
-|---------------------|---------------------|-------------------|-------------------|
-|                     |                     | SPKR              | HP                |
-| 1-2                 | 2-3                 | Disabled          | Disabled          |
-| 1-2                 | 1-2                 | Disabled          | Enabled           |
-| 2-3                 | 2-3                 | Enabled           | Disabled          |
-| 2-3*                | 1-2*                | Enabled           | Enabled           |
+| J7 SHUNT POSITION | J8 SHUNT POSITION | EV KIT FUNCTION | EV KIT FUNCTION |
+| - | - | - | - |
+|  |  | SPKR | HP |
+| 1-2 | 2-3 | Disabled | Disabled |
+| 1-2 | 1-2 | Disabled | Enabled |
+| 2-3 | 2-3 | Enabled | Disabled |
+| 2-3* | 1-2* | Enabled | Enabled |
 
 Jumper J1 enables/disables the linear regulator. See Table 2 for shunt positions.
 
 Table 2. J1 Jumper Selection
 
-| J1 SHUNT POSITION   | EV KIT FUNCTION   |
-|---------------------|-------------------|
-| 1-2*                | LDO enabled       |
-| 2-3                 | LDO disabled      |
+| J1 SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| 1-2* | LDO enabled |
+| 2-3 | LDO disabled |
 
 * Default setting.
 
@@ -152,12 +152,12 @@ Jumpers J3 and J4 set the speaker amplifier gain on the EV kit. See Table 4 for 
 
 ## Table 4. J3 and J4 Jumper Selection
 
-| J3 SHUNT POSITION   | J4 SHUNT POSITION   |   SPEAKER AMPLIFIER GAIN (dB) |   HEADPHONE AMPLIFIER GAIN** (dB) |
-|---------------------|---------------------|-------------------------------|-----------------------------------|
-| 2-3                 | 2-3                 |                             6 |                               3.5 |
-| 2-3*                | 1-2*                |                            10 |                               3.5 |
-| 1-2                 | 2-3                 |                          15.6 |                               3.5 |
-| 1-2                 | 1-2                 |                          21.6 |                               3.5 |
+| J3 SHUNT POSITION | J4 SHUNT POSITION | SPEAKER AMPLIFIER GAIN (dB) | HEADPHONE AMPLIFIER GAIN** (dB) |
+| - | - | - | - |
+| 2-3 | 2-3 | 6 | 3.5 |
+| 2-3* | 1-2* | 10 | 3.5 |
+| 1-2 | 2-3 | 15.6 | 3.5 |
+| 1-2 | 1-2 | 21.6 | 3.5 |
 
 ## Power-Supply Control (J5)
 
@@ -165,10 +165,10 @@ Jumper J5 connects VDD to HPVDD. See Table 5 for shunt positions.
 
 ## Table 5. J5 Jumper Selection
 
-| J5 SHUNT POSITION   | EV KIT FUNCTION                                                           |
-|---------------------|---------------------------------------------------------------------------|
-| Installed*          | VDD = HPVDD                                                               |
-| Not installed       | Provide a separate, external 3.0V to 5.5V potential between HPVDD and GND |
+| J5 SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| Installed* | VDD = HPVDD |
+| Not installed | Provide a separate, external 3.0V to 5.5V potential between HPVDD and GND |
 
 * Default setting.
 
@@ -180,10 +180,10 @@ Jumper J2 connects the regulator's feedback input (LDO\_SET) to either GND or th
 
 Table 6. J1 Jumper Selection
 
-| J1 SHUNT POSITION   | EV KIT FUNCTION   |
-|---------------------|-------------------|
-| 1-2*                | LDO enabled       |
-| 2-3                 | LDO disabled      |
+| J1 SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| 1-2* | LDO enabled |
+| 2-3 | LDO disabled |
 
 * Default setting.
 
@@ -195,10 +195,10 @@ Jumper J6 controls the mute pin ( MUTE )  of  the  speaker and headphone amplifi
 
 Table 3. J6 Jumper Selection
 
-| J6 SHUNT POSITION   | EV KIT FUNCTION     |
-|---------------------|---------------------|
-| 1-2*                | SPKR and HP unmuted |
-| 2-3                 | SPKR and HP muted   |
+| J6 SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| 1-2* | SPKR and HP unmuted |
+| 2-3 | SPKR and HP muted |
 
 * Default setting.
 
@@ -210,10 +210,10 @@ Table 3. J6 Jumper Selection
 
 * Default setting.
 
-| J2 SHUNT POSITION   | EV KIT FUNCTION                                                                                                                                              |
-|---------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1-2                 | The regulator's feedback input (LDO_SET) is connected to resistor-divider R1/R2. Note: The resistors installed on the EV kit set the output voltage to 3.3V. |
-| 2-3*                | The regulator's feedback input (LDO_SET) is connected to GND. The output voltage is 4.75V.                                                                   |
+| J2 SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| 1-2 | The regulator's feedback input (LDO_SET) is connected to resistor-divider R1/R2. Note: The resistors installed on the EV kit set the output voltage to 3.3V. |
+| 2-3* | The regulator's feedback input (LDO_SET) is connected to GND. The output voltage is 4.75V. |
 
 See Table 7 for shunt positions.
 

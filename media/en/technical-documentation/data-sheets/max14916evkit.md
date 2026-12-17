@@ -58,8 +58,8 @@ One  Analog  Way,  Wilmington,  MA  0187  U.S.A.    |      Tel:  781.329.4700   
 
 ## MAX14916 EV Kit Files
 
-| FILE                            | DESCRIPTION               |
-|---------------------------------|---------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX14915_6_7EVKITSetupV1.14.exe | Application Program (GUI) |
 
 ## Quick Start
@@ -125,18 +125,18 @@ On-board diagnostics provide VDD status through VDDOK LED (DS9), communication e
 
 Table 1. MAX14916 Board Shunt Positions &amp; Settings
 
-| HEADER   | SHUNT POSITION   | DESCIPTION                                                                                                                                           |
-|----------|------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J9       | 1-2*             | V LED supplied from V DD .                                                                                                                           |
-| J9       | Open             | Use an external V LED source. Apply V LED power between V LED test point TP8 and GND (TP9).                                                          |
-| J6       | 1-2              | Select 3.3V logic level (V L = V A ).                                                                                                                |
-| J6       | Open*            | Logic voltage (V L ) supplied from USB2GPIO board (3.3V). Use an external source between V L (TP6) and GND (TP5) if another host controller is used. |
-| J8       | Open*            | Internal 3.3V V A regulator enabled.                                                                                                                 |
-| J8       | 1-2              | Internal V A regulator disabled (REGEN = GND). Use an external V A source between V A test point (TP7) and GND (TP4).                                |
-| J4       | 1-2              | Set address bit A0 = 1.                                                                                                                              |
-| J4       | 2-3*             | Set address bit A0 = 0.                                                                                                                              |
-| J5       | 1-2              | Set address bit A1 = 1.                                                                                                                              |
-| J5       | 2-3*             | Set address bit A1 = 0.                                                                                                                              |
+| HEADER | SHUNT POSITION | DESCIPTION |
+| - | - | - |
+| J9 | 1-2* | V LED supplied from V DD . |
+| J9 | Open | Use an external V LED source. Apply V LED power between V LED test point TP8 and GND (TP9). |
+| J6 | 1-2 | Select 3.3V logic level (V L = V A ). |
+| J6 | Open* | Logic voltage (V L ) supplied from USB2GPIO board (3.3V). Use an external source between V L (TP6) and GND (TP5) if another host controller is used. |
+| J8 | Open* | Internal 3.3V V A regulator enabled. |
+| J8 | 1-2 | Internal V A regulator disabled (REGEN = GND). Use an external V A source between V A test point (TP7) and GND (TP4). |
+| J4 | 1-2 | Set address bit A0 = 1. |
+| J4 | 2-3* | Set address bit A0 = 0. |
+| J5 | 1-2 | Set address bit A1 = 1. |
+| J5 | 2-3* | Set address bit A1 = 0. |
 
 │
 
@@ -200,10 +200,10 @@ Figure 4. Register Settings Tab
 
 <!-- image -->
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14916EVKIT# | EV Kit |
-| USB2GPIO#      | EV Kit |
+| USB2GPIO# | EV Kit |
 
 #Denotes RoHS compliance.
 
@@ -215,40 +215,40 @@ Note: MAX14916EVKIT# comes with MAX14916AFM+. In order to evaluate the MAX14916A
 
 ## MAX14916 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                      |   QTY | MFG PART #                                                                          | MANUFACTURER                                        | VALUE                                                                              | DESCRIPTION                                                                                                              | COMMENTS                                                                           |
-|--------|------------------------------|-------|-------------------------------------------------------------------------------------|-----------------------------------------------------|------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------|
-|      1 | C1                           |     1 | GRM32EC72A106KE05                                                                   | MURATA                                              | 10UF                                                                               | CAP; SMT (1210); 10UF; 10%; 100V; X7S; CERAMIC                                                                           |                                                                                    |
-|      2 | C2, C6                       |     2 | GMK212B7105KG; GRM219R7YA105KA12                                                    | TAIYO YUDEN;MURATA                                  | 1.0UF                                                                              | CAP; SMT (0805); 1.0UF; 10%; 35V; X7R; CERAMIC                                                                           |                                                                                    |
-|      3 | C3                           |     1 | CGA4J1X7S1C106K125; GCM21BC71C106KE35                                               | TDK;MURATA                                          | 10UF                                                                               | CAP; SMT (0805); 10UF; 10%; 16V; X7S; CERAMIC                                                                            |                                                                                    |
-|      4 | C4, C5                       |     2 | CC0603KRX7R0BB104; GRM188R72A104KA35; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K | YAGEO;MURATA;TAIYO YUDEN; AVX;MURATA                | 0.1UF                                                                              | CAP; SMT (0603); 0.1UF; 10%; 100V; X7R; CERAMIC                                                                          |                                                                                    |
-|      5 | C7-C10                       |     4 | CGA3EANP02A103J080AC                                                                | TDK                                                 | 0.01UF                                                                             | CAP; SMT (0603); 0.01UF; 5%; 100V; C0G; CERAMIC                                                                          |                                                                                    |
-|      6 | D1                           |     1 | SMCJ36A                                                                             | LITTEL FUSE                                         | 36V                                                                                | DIODE; TVS; SMC (DO-214AB); VRM=36V; IPP=25.9A                                                                           |                                                                                    |
-|      7 | D2-D5                        |     4 | MURA205T3G                                                                          | ON SEMICONDUCTOR                                    | MURA205T3G                                                                         | DIODE; RECT; SMA (DO-214AC); PIV=50V; IF=2A                                                                              |                                                                                    |
-|      8 | D6                           |     1 | SM30T15AY                                                                           | ST MICROELECTRONICS                                 | 15V                                                                                | DIODE; TVS; SMC (DO-214AB); VRM=15V; IPP=140A                                                                            |                                                                                    |
-|      9 | DS1-DS4                      |     4 | LGL29K-G2J1-24-Z                                                                    | OSRAM                                               | LGL29K-G2J1-24-Z                                                                   | DIODE; LED; SMARTLED; GREEN; SMT; PIV=1.7V; IF=0.02A                                                                     |                                                                                    |
-|     10 | DS5-DS8, DS18, DS19          |     6 | LS L29K-G1J2-1-Z                                                                    | OSRAM                                               | LS L29K-G1J2-1-Z                                                                   | DIODE; LED; SMART; RED; SMT (0603); PIV=1.8V; IF=0.02A; -40 DEGC TO +100 DEGC                                            |                                                                                    |
-|     11 | DS9                          |     1 | LTST-C171GKT                                                                        | LITE-ON ELECTRONICS INC.                            | LTST-C171GKT                                                                       | DIODE; LED; STANDARD; GREEN; SMT (0805); PIV=5.0V; IF=0.12A; -55 DEGC TO +85 DEGC                                        |                                                                                    |
-|     12 | J1, J2                       |     2 | 3267                                                                                | POMONA ELECTRONICS                                  | 3267 CONNECTOR; MALE; PANELMOUNT; STANDARD UNINSULATED BANANA JACK; STRAIGHT; 1PIN | 3267 CONNECTOR; MALE; PANELMOUNT; STANDARD UNINSULATED BANANA JACK; STRAIGHT; 1PIN                                       | 3267 CONNECTOR; MALE; PANELMOUNT; STANDARD UNINSULATED BANANA JACK; STRAIGHT; 1PIN |
-|     13 | J3                           |     1 | 68021-220HLF                                                                        | AMPHENOL ICC                                        | 68021-220HLF                                                                       | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BERGSTIK II BREAKAWAY HEADER; RIGHT ANGLE; 20PINS;                             |                                                                                    |
-|     14 | J4, J5                       |     2 | PCC03SAAN                                                                           | SULLINS                                             | PCC03SAAN                                                                          | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC                                 |                                                                                    |
-|     15 | J6, J8, J9                   |     3 | PCC02SAAN                                                                           | SULLINS                                             | PCC02SAAN                                                                          | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC                                 |                                                                                    |
-|     16 | J7                           |     1 | PBC08DAAN                                                                           | SULLINS ELECTRONICS CORP.                           | PBC08DAAN                                                                          | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 16PINS; -65 DEGC TO +125 DEGC                                        |                                                                                    |
-|     17 | J10                          |     1 | OSTTE080104                                                                         | ON-SHORE TECHNOLOGY INC.                            | OSTTE080104                                                                        | CONNECTOR; MALE; THROUGH HOLE; TERMINAL BLOCKS- WIRE TO BOARD; STRAIGHT; 8PINS                                           |                                                                                    |
-|     18 | J11-J14                      |     4 | 9032                                                                                | KEYSTONE                                            | 9032 MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON     | 9032 MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                           |                                                                                    |
-|     19 | OUT1-OUT4                    |     4 | 5013                                                                                | KEYSTONE                                            | N/A                                                                                | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |                                                                                    |
-|     20 | R1, R3, R5-R9, R14, R16, R17 |    10 | CRCW06031K00FK; ERJ-3EKF1001; CR0603AFX-1001ELF; RMCF0603FT1K00                     | VISHAY;PANASONIC;BOURNS; STACKPOLE ELECTRONICS INC. | 1K                                                                                 | RES; SMT (0603); 1K; 1%; +/-100PPM/DEGC; 0.1000W                                                                         |                                                                                    |
-|     21 | R2                           |     1 | ERJ-3EKF28R0                                                                        | PANASONIC                                           | 28 RES; SMT (0603); 28; 1%; +/-100PPM/DEGC;                                        | 0.1000W                                                                                                                  |                                                                                    |
-|     22 | R4                           |     1 | CRCW0603162KFK                                                                      | VISHAY DALE                                         | 162K                                                                               | RES; SMT (0603); 162K; 1%; +/-100PPM/DEGC; 0.1000W                                                                       |                                                                                    |
-|     23 | R10, R11, R13, R15           |     4 | CRCW06035K60FK                                                                      | VISHAY DALE                                         | 5.6K                                                                               | RES; SMT (0603); 5.6K; 1%; +/-100PPM/DEGC; 0.1000W                                                                       |                                                                                    |
-|     24 | R12                          |     1 | CRCW060324K9FK; ERJ-3EKF2492                                                        | VISHAY DALE;PANASONIC                               | 24.9K                                                                              | RES; SMT (0603); 24.9K; 1%; +/-100PPM/DEGC; 0.1000W                                                                      |                                                                                    |
-|     25 | R18, R19                     |     2 | 301-10K-RC                                                                          | XICON                                               | 10K                                                                                | RES; SMT (0603); 10K; 5%; +/-200PPM/DEGC; 0.0630W                                                                        |                                                                                    |
-|     26 | R20-R23                      |     4 | CRCW0603499KFK; ERJ-3EKF4993; RC0603FR-07499KL                                      | VISHAY DALE;PANASONIC;YAGEO                         | 499K                                                                               | RES; SMT (0603); 499K; 1%; +/-100PPM/DEGC; 0.1000W                                                                       |                                                                                    |
-|     27 | SU1-SU5                      |     5 | S1100-B;SX1100-B; STC02SYAN                                                         | KYCON;KYCON;SULLINS ELECTRONICS CORP.               | SX1100-B                                                                           | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED                  |                                                                                    |
-|     28 | TP1, TP5, TP9-TP11           |     5 | 5011                                                                                | KEYSTONE                                            | N/A                                                                                | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |                                                                                    |
-|     29 | TP2, TP6-TP8                 |     4 | 5010                                                                                | KEYSTONE                                            | N/A                                                                                | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                    |                                                                                    |
-|     30 | TP3, TP4                     |     2 | 5009                                                                                | KEYSTONE                                            | N/A                                                                                | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |                                                                                    |
-|     31 | U1                           |     1 | MAX14916AFM+                                                                        | MAXIM                                               | MAX14916AFM+                                                                       | IC; HSSWTCH; COMPACT INDUSTRIAL OCTAL 1A/QUAD 2A; HIGH-SIDE SWITCH WITH DIAGNOSTICS; FCQFN48-EP                          |                                                                                    |
-|     32 | PCB                          |     1 | MAX14916                                                                            | MAXIM                                               | PCB                                                                                | PCB:MAX14916 -                                                                                                           |                                                                                    |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - |
+| 1 | C1 | 1 | GRM32EC72A106KE05 | MURATA | 10UF | CAP; SMT (1210); 10UF; 10%; 100V; X7S; CERAMIC |  |
+| 2 | C2, C6 | 2 | GMK212B7105KG; GRM219R7YA105KA12 | TAIYO YUDEN;MURATA | 1.0UF | CAP; SMT (0805); 1.0UF; 10%; 35V; X7R; CERAMIC |  |
+| 3 | C3 | 1 | CGA4J1X7S1C106K125; GCM21BC71C106KE35 | TDK;MURATA | 10UF | CAP; SMT (0805); 10UF; 10%; 16V; X7S; CERAMIC |  |
+| 4 | C4, C5 | 2 | CC0603KRX7R0BB104; GRM188R72A104KA35; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K | YAGEO;MURATA;TAIYO YUDEN; AVX;MURATA | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 100V; X7R; CERAMIC |  |
+| 5 | C7-C10 | 4 | CGA3EANP02A103J080AC | TDK | 0.01UF | CAP; SMT (0603); 0.01UF; 5%; 100V; C0G; CERAMIC |  |
+| 6 | D1 | 1 | SMCJ36A | LITTEL FUSE | 36V | DIODE; TVS; SMC (DO-214AB); VRM=36V; IPP=25.9A |  |
+| 7 | D2-D5 | 4 | MURA205T3G | ON SEMICONDUCTOR | MURA205T3G | DIODE; RECT; SMA (DO-214AC); PIV=50V; IF=2A |  |
+| 8 | D6 | 1 | SM30T15AY | ST MICROELECTRONICS | 15V | DIODE; TVS; SMC (DO-214AB); VRM=15V; IPP=140A |  |
+| 9 | DS1-DS4 | 4 | LGL29K-G2J1-24-Z | OSRAM | LGL29K-G2J1-24-Z | DIODE; LED; SMARTLED; GREEN; SMT; PIV=1.7V; IF=0.02A |  |
+| 10 | DS5-DS8, DS18, DS19 | 6 | LS L29K-G1J2-1-Z | OSRAM | LS L29K-G1J2-1-Z | DIODE; LED; SMART; RED; SMT (0603); PIV=1.8V; IF=0.02A; -40 DEGC TO +100 DEGC |  |
+| 11 | DS9 | 1 | LTST-C171GKT | LITE-ON ELECTRONICS INC. | LTST-C171GKT | DIODE; LED; STANDARD; GREEN; SMT (0805); PIV=5.0V; IF=0.12A; -55 DEGC TO +85 DEGC |  |
+| 12 | J1, J2 | 2 | 3267 | POMONA ELECTRONICS | 3267 CONNECTOR; MALE; PANELMOUNT; STANDARD UNINSULATED BANANA JACK; STRAIGHT; 1PIN | 3267 CONNECTOR; MALE; PANELMOUNT; STANDARD UNINSULATED BANANA JACK; STRAIGHT; 1PIN | 3267 CONNECTOR; MALE; PANELMOUNT; STANDARD UNINSULATED BANANA JACK; STRAIGHT; 1PIN |
+| 13 | J3 | 1 | 68021-220HLF | AMPHENOL ICC | 68021-220HLF | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BERGSTIK II BREAKAWAY HEADER; RIGHT ANGLE; 20PINS; |  |
+| 14 | J4, J5 | 2 | PCC03SAAN | SULLINS | PCC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC |  |
+| 15 | J6, J8, J9 | 3 | PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC |  |
+| 16 | J7 | 1 | PBC08DAAN | SULLINS ELECTRONICS CORP. | PBC08DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 16PINS; -65 DEGC TO +125 DEGC |  |
+| 17 | J10 | 1 | OSTTE080104 | ON-SHORE TECHNOLOGY INC. | OSTTE080104 | CONNECTOR; MALE; THROUGH HOLE; TERMINAL BLOCKS- WIRE TO BOARD; STRAIGHT; 8PINS |  |
+| 18 | J11-J14 | 4 | 9032 | KEYSTONE | 9032 MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON | 9032 MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |  |
+| 19 | OUT1-OUT4 | 4 | 5013 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 20 | R1, R3, R5-R9, R14, R16, R17 | 10 | CRCW06031K00FK; ERJ-3EKF1001; CR0603AFX-1001ELF; RMCF0603FT1K00 | VISHAY;PANASONIC;BOURNS; STACKPOLE ELECTRONICS INC. | 1K | RES; SMT (0603); 1K; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 21 | R2 | 1 | ERJ-3EKF28R0 | PANASONIC | 28 RES; SMT (0603); 28; 1%; +/-100PPM/DEGC; | 0.1000W |  |
+| 22 | R4 | 1 | CRCW0603162KFK | VISHAY DALE | 162K | RES; SMT (0603); 162K; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 23 | R10, R11, R13, R15 | 4 | CRCW06035K60FK | VISHAY DALE | 5.6K | RES; SMT (0603); 5.6K; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 24 | R12 | 1 | CRCW060324K9FK; ERJ-3EKF2492 | VISHAY DALE;PANASONIC | 24.9K | RES; SMT (0603); 24.9K; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 25 | R18, R19 | 2 | 301-10K-RC | XICON | 10K | RES; SMT (0603); 10K; 5%; +/-200PPM/DEGC; 0.0630W |  |
+| 26 | R20-R23 | 4 | CRCW0603499KFK; ERJ-3EKF4993; RC0603FR-07499KL | VISHAY DALE;PANASONIC;YAGEO | 499K | RES; SMT (0603); 499K; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 27 | SU1-SU5 | 5 | S1100-B;SX1100-B; STC02SYAN | KYCON;KYCON;SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |  |
+| 28 | TP1, TP5, TP9-TP11 | 5 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 29 | TP2, TP6-TP8 | 4 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |  |
+| 30 | TP3, TP4 | 2 | 5009 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 31 | U1 | 1 | MAX14916AFM+ | MAXIM | MAX14916AFM+ | IC; HSSWTCH; COMPACT INDUSTRIAL OCTAL 1A/QUAD 2A; HIGH-SIDE SWITCH WITH DIAGNOSTICS; FCQFN48-EP |  |
+| 32 | PCB | 1 | MAX14916 | MAXIM | PCB | PCB:MAX14916 - |  |
 
 ## MAX14916 and MAX14916A Evaluation Kit
 
@@ -302,10 +302,10 @@ MAX14916 EV Kit PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                   | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 9/19            | Initial release                                                                                                                                                                                                                                                                                                                                                                               | -               |
-|                 1 | 7/23            | Updated EV kit title , General Description , Features , MAX14916 EV Kit Photo , System Block Diagram , MAX14916 EV Kit Files , Quick Start , Figure 1 , Figure 2 , Detailed Description of Hardware , Table 1 , Detailed Description of Software , Figure 3 , Ordering Information , MAX14916 EV Kit Bill of Materials , MAX14916 EV Kit Schematic , and MAX14916 EV Kit PCB Layout Diagrams. | 1-13            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/19 | Initial release | - |
+| 1 | 7/23 | Updated EV kit title , General Description , Features , MAX14916 EV Kit Photo , System Block Diagram , MAX14916 EV Kit Files , Quick Start , Figure 1 , Figure 2 , Detailed Description of Hardware , Table 1 , Detailed Description of Software , Figure 3 , Ordering Information , MAX14916 EV Kit Bill of Materials , MAX14916 EV Kit Schematic , and MAX14916 EV Kit PCB Layout Diagrams. | 1-13 |
 
 <!-- image -->
 

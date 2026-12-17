@@ -9,24 +9,24 @@ The MAX5926 EV kit was conveniently designed with jumpers to activate the enable
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| C1, C4        |     2 | 150µF, 16V through-hole electrolytic capacitors Sanyo 16MV150AX |
-| C2A, C3       |     1 | 0.1µF, 50V X7R ceramic capacitors (0805) TDK C2012X7R1H104K     |
-| C2B           |     1 | 1µF, 25V X7R ceramic capacitor (0805) TDK C2012X7R1E105K        |
-| D1            |     1 | 5A, 40V Schottky diode (SMC) Central Semiconductor CMSH5-40     |
-| JU1-JU7       |     7 | 3-pin headers                                                   |
-| JU8           |     1 | 2-pin header                                                    |
-| N1            |     1 | 5m Ω n-channel MOSFET International Rectifier IRF7822           |
-| R1            |     1 | 0 Ω resistor (2512) IRC LRC-LRZ-2512-R000                       |
-| R2            |     1 | 750 Ω ±1% resistor (0805)                                       |
-| R3            |     1 | 0 Ω resistor (0805)                                             |
-| R4, R5        |     2 | 20k Ω ±5% resistors (0805)                                      |
-| R6            |     1 | 5k Ω ±5% resistor (0805)                                        |
-| R7, R8, R9    |     0 | Not installed, resistors (0603)                                 |
-| U1            |     1 | MAX5926EEE (16-pin QSOP-EP)                                     |
-| -             |     8 | Shunts                                                          |
-| -             |     1 | PCB: MAX5926 Evaluation Kit                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4 | 2 | 150µF, 16V through-hole electrolytic capacitors Sanyo 16MV150AX |
+| C2A, C3 | 1 | 0.1µF, 50V X7R ceramic capacitors (0805) TDK C2012X7R1H104K |
+| C2B | 1 | 1µF, 25V X7R ceramic capacitor (0805) TDK C2012X7R1E105K |
+| D1 | 1 | 5A, 40V Schottky diode (SMC) Central Semiconductor CMSH5-40 |
+| JU1-JU7 | 7 | 3-pin headers |
+| JU8 | 1 | 2-pin header |
+| N1 | 1 | 5m Ω n-channel MOSFET International Rectifier IRF7822 |
+| R1 | 1 | 0 Ω resistor (2512) IRC LRC-LRZ-2512-R000 |
+| R2 | 1 | 750 Ω ±1% resistor (0805) |
+| R3 | 1 | 0 Ω resistor (0805) |
+| R4, R5 | 2 | 20k Ω ±5% resistors (0805) |
+| R6 | 1 | 5k Ω ±5% resistor (0805) |
+| R7, R8, R9 | 0 | Not installed, resistors (0603) |
+| U1 | 1 | MAX5926EEE (16-pin QSOP-EP) |
+| - | 8 | Shunts |
+| - | 1 | PCB: MAX5926 Evaluation Kit |
 
 ## Recommended Equipment
 
@@ -72,8 +72,8 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE    | IC PACKAGE   |
-|--------------|---------------|--------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX5926EVKIT | 0°C to +70°C* | 16 QSOP-EP** |
 
 ## Quick Start
@@ -82,13 +82,13 @@ Features
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
-| Central Semiconductor   | 631-435-1110 | www. centralsemi.com  |
-| IRC                     | 361-992-7900 | www.irctt.com         |
-| International Rectifier | 310-322-3331 | www.irf.com           |
-| SANYO Electronic Device | 619-661-6835 | www. sanyodevice.com  |
-| TDK Corp.               | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www. centralsemi.com |
+| IRC | 361-992-7900 | www.irctt.com |
+| International Rectifier | 310-322-3331 | www.irf.com |
+| SANYO Electronic Device | 619-661-6835 | www. sanyodevice.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -129,46 +129,46 @@ By default, the MAX5926 EV kit connects the hotswapped supply (VS) to the device
 
 Table 1. EN1 Control Input
 
-| JUMPER   | PCB SILKSCREEN   | SHUNT POSITION   | DESCRIPTION                                                     |
-|----------|------------------|------------------|-----------------------------------------------------------------|
-| JU1      | On               | 1-2              | MAX5926 is enabled only when JU2 is also connected to pins 2-3. |
-| JU1      | Off              | 2-3*             | MAX5926 is disabled.                                            |
+| JUMPER | PCB SILKSCREEN | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU1 | On | 1-2 | MAX5926 is enabled only when JU2 is also connected to pins 2-3. |
+| JU1 | Off | 2-3* | MAX5926 is disabled. |
 
 * Default position.
 
 ## Table 2. EN2 Control Input
 
-| JUMPER   | PCB SILKSCREEN   | SHUNT POSITION   | DESCRIPTION                                                     |
-|----------|------------------|------------------|-----------------------------------------------------------------|
-| JU2      | Off              | 1-2              | MAX5926 is disabled                                             |
-| JU2      | On               | 2-3*             | MAX5926 is enabled only when JU1 is also connected to pins 1-2. |
+| JUMPER | PCB SILKSCREEN | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU2 | Off | 1-2 | MAX5926 is disabled |
+| JU2 | On | 2-3* | MAX5926 is enabled only when JU1 is also connected to pins 1-2. |
 
 * Default position.
 
 Table 3. Latch/Autoretry Input
 
-| JUMPER   | PCB SILKSCREEN   | SHUNT POSITION   | DESCRIPTION                                                                                      |
-|----------|------------------|------------------|--------------------------------------------------------------------------------------------------|
-| JU3      | LATCH            | 1-2*             | Enable latch mode. The on-board MOSFET is latched off after the current trip setting is reached. |
-| JU3      | AUTO             | 2-3              | Enable autoretry mode.                                                                           |
+| JUMPER | PCB SILKSCREEN | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU3 | LATCH | 1-2* | Enable latch mode. The on-board MOSFET is latched off after the current trip setting is reached. |
+| JU3 | AUTO | 2-3 | Enable autoretry mode. |
 
 * Default position.
 
 Table 4. Temperature Coefficient Selection Input
 
-| JUMPER   | PCB SILKSCREEN   | SHUNT POSITION   | DESCRIPTION                              |
-|----------|------------------|------------------|------------------------------------------|
-| JU4      | 0ppm             | 1-2              | MAX5926 temp coefficient = 0ppm/ ° C.    |
-| JU4      | 3300ppm          | 2-3*             | MAX5926 temp coefficient = 3300ppm/ ° C. |
+| JUMPER | PCB SILKSCREEN | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU4 | 0ppm | 1-2 | MAX5926 temp coefficient = 0ppm/ ° C. |
+| JU4 | 3300ppm | 2-3* | MAX5926 temp coefficient = 3300ppm/ ° C. |
 
 * Default position.
 
 Table 5. Sense Resistor Mode (SENSE)
 
-| JUMPER   | PCB SILKSCREEN   | SHUNT POSITION   | DESCRIPTION                                                                                          |
-|----------|------------------|------------------|------------------------------------------------------------------------------------------------------|
-| JU5      | No R SENSE       | 1-2*             | The R DS(ON) of the MOSFET is being used as the sense resistor. No external sense resistor required. |
-| JU5      | With R SENSE     | 2-3              | Install a sense resistor in the R1 component location.                                               |
+| JUMPER | PCB SILKSCREEN | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU5 | No R SENSE | 1-2* | The R DS(ON) of the MOSFET is being used as the sense resistor. No external sense resistor required. |
+| JU5 | With R SENSE | 2-3 | Install a sense resistor in the R1 component location. |
 
 <!-- image -->
 
@@ -180,26 +180,26 @@ Table 5. Sense Resistor Mode (SENSE)
 
 ## Table 6. Slew-Rate Adjustment (SLEW)
 
-| JUMPER   | PCB SILKSCREEN   | SHUNT POSITION   | DESCRIPTION           |
-|----------|------------------|------------------|-----------------------|
-| JU6      | 3V/ms            | 1-2*             | Slew rate = 3V/ms.    |
-| JU6      | 0.33V/ms         | 2-3              | Slew rate = 0.33V/ms. |
+| JUMPER | PCB SILKSCREEN | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU6 | 3V/ms | 1-2* | Slew rate = 3V/ms. |
+| JU6 | 0.33V/ms | 2-3 | Slew rate = 0.33V/ms. |
 
 ## Table 7. Short-Circuit Detection Mode (SC\_DET)
 
-| JUMPER   | PCB SILKSCREEN   | SHUNT POSITION   | DESCRIPTION                                                    |
-|----------|------------------|------------------|----------------------------------------------------------------|
-| JU7      | SCD OFF          | 1-2              | Disable short-circuit detection mode (with R SENSE ).          |
-| JU7      | SCD ON           | 2-3*             | Enable short-circuit detection mode at power-up (no R SENSE ). |
+| JUMPER | PCB SILKSCREEN | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU7 | SCD OFF | 1-2 | Disable short-circuit detection mode (with R SENSE ). |
+| JU7 | SCD ON | 2-3* | Enable short-circuit detection mode at power-up (no R SENSE ). |
 
 * Default position.
 
 ## Table 8. Connecting VS to VCC
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                |
-|----------|------------------|--------------------------------------------|
-| JU8      | 1-2              | VS = VCC. Electrically connected together. |
-| JU8      | Open             | VS and VCC are electrically separated.     |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU8 | 1-2 | VS = VCC. Electrically connected together. |
+| JU8 | Open | VS and VCC are electrically separated. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

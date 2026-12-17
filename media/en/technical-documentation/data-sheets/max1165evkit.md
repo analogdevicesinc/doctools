@@ -5,28 +5,28 @@ The MAX1165 evaluation kit (EV kit) is an assembled and tested circuit board tha
 
 ## Component List
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                |
-|-------------------------|-------|------------------------------------------------------------|
-| C1, C2, C11, C12        |     4 | 10µF, 10V X7R ceramic capacitors Taiyo Yuden LMK325BJ106MN |
-| C3, C4, C5, C8, C9, C10 |     6 | 0.1µF, 10V X7R ceramic capacitors                          |
-| C6                      |     1 | 4.7µF, 10V X7R ceramic capacitor Taiyo Yuden JMK212BJ475KG |
-| C7                      |     1 | 0.01µF ceramic capacitor                                   |
-| C7, R2                  |     4 | Socket-pin receptacles                                     |
-| H1                      |     1 | 2 × 16 dual-row vertical header                            |
-| JU1-JU6                 |     6 | 2-pin headers                                              |
-| R1                      |     1 | 100k Ω ±5% resistor                                        |
-| R2                      |     1 | 4.7 Ω ±5% resistor                                         |
-| U1                      |     1 | MAX1165BEUI                                                |
-| U2                      |     1 | Hex Schmitt trigger buffer 74HC14                          |
-| U3                      |     1 | MAX4430ESA                                                 |
-| None                    |     1 | MAX1165 EV kit PC board                                    |
-| None                    |     1 | MAX1165 data sheet                                         |
-| None                    |     1 | MAX1165 EV kit data sheet                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C11, C12 | 4 | 10µF, 10V X7R ceramic capacitors Taiyo Yuden LMK325BJ106MN |
+| C3, C4, C5, C8, C9, C10 | 6 | 0.1µF, 10V X7R ceramic capacitors |
+| C6 | 1 | 4.7µF, 10V X7R ceramic capacitor Taiyo Yuden JMK212BJ475KG |
+| C7 | 1 | 0.01µF ceramic capacitor |
+| C7, R2 | 4 | Socket-pin receptacles |
+| H1 | 1 | 2 × 16 dual-row vertical header |
+| JU1-JU6 | 6 | 2-pin headers |
+| R1 | 1 | 100k Ω ±5% resistor |
+| R2 | 1 | 4.7 Ω ±5% resistor |
+| U1 | 1 | MAX1165BEUI |
+| U2 | 1 | Hex Schmitt trigger buffer 74HC14 |
+| U3 | 1 | MAX4430ESA |
+| None | 1 | MAX1165 EV kit PC board |
+| None | 1 | MAX1165 data sheet |
+| None | 1 | MAX1165 EV kit data sheet |
 
 ## Component Supplier
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE         |
-|-------------|--------------|--------------|-----------------|
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
 | Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
 
 Note: Please indicate that you are using the MAX1165 when contacting these component suppliers.
@@ -41,9 +41,9 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX1165EVKIT | 0°C to +70°C | 28 TSSOP     |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1165EVKIT | 0°C to +70°C | 28 TSSOP |
 
 ## Quick Start
 
@@ -131,38 +131,38 @@ Check for ground loops in your system.
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | FUNCTION                                                                                                                                                   |
-|----------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | Leave JU1 open to enable the internal reference. Short JU1 when applying an external reference at REF.                                                     |
-| JU2      | Momentarily short JU2 to reset U1 (MAX1165/MAX1065 only). Leave JU2 open and apply high-byte enable signal (HBEN) at the RESET pad (MAX1166/MAX1066 only). |
-| JU3      | Short JU3 to drive analog input from MAX4430 buffer U3. Leave JU3 open when driving AIN directly through R2.                                               |
-| JU4      | Apply conversion start signal ( CS ) across JU4                                                                                                            |
-| JU5      | Apply read/convert signal (R/ C ) across JU5                                                                                                               |
-| JU6      | Obtain end-of-conversion ( EOC ) signal from JU6                                                                                                           |
+| JUMPER | FUNCTION |
+| - | - |
+| JU1 | Leave JU1 open to enable the internal reference. Short JU1 when applying an external reference at REF. |
+| JU2 | Momentarily short JU2 to reset U1 (MAX1165/MAX1065 only). Leave JU2 open and apply high-byte enable signal (HBEN) at the RESET pad (MAX1166/MAX1066 only). |
+| JU3 | Short JU3 to drive analog input from MAX4430 buffer U3. Leave JU3 open when driving AIN directly through R2. |
+| JU4 | Apply conversion start signal ( CS ) across JU4 |
+| JU5 | Apply read/convert signal (R/ C ) across JU5 |
+| JU6 | Obtain end-of-conversion ( EOC ) signal from JU6 |
 
 ## Table 2. Device Comparison
 
-| PART            | MAX1165   | MAX1166   | MAX1065   | MAX1066   |
-|-----------------|-----------|-----------|-----------|-----------|
-| RESOLUTION      | 16 bit    | 16 bit    | 14 bit    | 14 bit    |
-| INTERFACE WIDTH | 16 bit    | 8 bit     | 16 bit    | 8 bit     |
-| H1-1 signal     | D0        | D0/D8     | Not used  | D0/D8     |
-| H1-3 signal     | D1        | D1/D9     | Not used  | D1/D9     |
-| H1-5 signal     | D2        | D2/D10    | D0        | D2/D10    |
-| H1-7 signal     | D3        | D3/D11    | D1        | D3/D11    |
-| H1-9 signal     | D4        | Not used  | D2        | Not used  |
-| H1-11 signal    | D5        | Not used  | D3        | Not used  |
-| H1-13 signal    | D6        | Not used  | D4        | Not used  |
-| H1-15 signal    | D7        | Not used  | D5        | Not used  |
-| H1-17 signal    | D8        | Not used  | D6        | Not used  |
-| H1-19 signal    | D9        | Not used  | D7        | Not used  |
-| H1-21 signal    | D10       | Not used  | D8        | Not used  |
-| H1-23 signal    | D11       | Not used  | D9        | Not used  |
-| H1-25 signal    | D12       | D4/D12    | D10       | D4/D12    |
-| H1-27 signal    | D13       | D5/D13    | D11       | D5/D13    |
-| H1-29 signal    | D14       | D6/D14    | D12       | D6/0      |
-| H1-31 signal    | D15       | D7/D15    | D13       | D7/0      |
-| RESET pad       | RESET     | HBEN      | RESET     | HBEN      |
+| PART | MAX1165 | MAX1166 | MAX1065 | MAX1066 |
+| - | - | - | - | - |
+| RESOLUTION | 16 bit | 16 bit | 14 bit | 14 bit |
+| INTERFACE WIDTH | 16 bit | 8 bit | 16 bit | 8 bit |
+| H1-1 signal | D0 | D0/D8 | Not used | D0/D8 |
+| H1-3 signal | D1 | D1/D9 | Not used | D1/D9 |
+| H1-5 signal | D2 | D2/D10 | D0 | D2/D10 |
+| H1-7 signal | D3 | D3/D11 | D1 | D3/D11 |
+| H1-9 signal | D4 | Not used | D2 | Not used |
+| H1-11 signal | D5 | Not used | D3 | Not used |
+| H1-13 signal | D6 | Not used | D4 | Not used |
+| H1-15 signal | D7 | Not used | D5 | Not used |
+| H1-17 signal | D8 | Not used | D6 | Not used |
+| H1-19 signal | D9 | Not used | D7 | Not used |
+| H1-21 signal | D10 | Not used | D8 | Not used |
+| H1-23 signal | D11 | Not used | D9 | Not used |
+| H1-25 signal | D12 | D4/D12 | D10 | D4/D12 |
+| H1-27 signal | D13 | D5/D13 | D11 | D5/D13 |
+| H1-29 signal | D14 | D6/D14 | D12 | D6/0 |
+| H1-31 signal | D15 | D7/D15 | D13 | D7/0 |
+| RESET pad | RESET | HBEN | RESET | HBEN |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

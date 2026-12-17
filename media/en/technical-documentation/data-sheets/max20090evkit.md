@@ -45,18 +45,18 @@ Evaluates: MAX20090
 
 Table 1. MAX20090 EV Kit Jumper Descriptions (J1-J4)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                                                                         |
-|----------|------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J1       | 1-2*             | Connects the PWMDIM pin of the device to VCC through a 4.99kΩ resistor. The LEDs turn on when the input voltage goes above the UVLO level if J4 is open.                                                            |
-| J1       | 2-3              | Connects the PWMDIM pin to ground through a 4.99kΩ resistor. Need to apply an external PWM signal or a DC voltage on the PWMDIM PCB pad to turn on the LEDs when the input voltage on IN is in the operating range. |
-| J1       | Open             | Connects the PWMDIM pin to ground if J4 is installed; otherwise, PWMDIM pin is unconnected.                                                                                                                         |
-| J2       | 1-2              | Connects VCC to the ICTRL pin. LED current is at the maximum value of 1.1A in this configuration.                                                                                                                   |
-| J2       | 2-3*             | ICTRL pin is now connected to a voltage-divider from VCC to ground. Adjusting R2 allows programming the LED current from 0 to 1.1A.                                                                                 |
-| J2       | Open             | Disconnects the ICTRL pin of the device from the external voltage-divider on the VCC pin. Allows the user to apply an external voltage to set the LED current level.                                                |
-| J3       | 1-2*             | Connects the FLT pin to VCC through a 10kΩ resistor.                                                                                                                                                                |
-| J3       | Open             | No pullup on FLT pin.                                                                                                                                                                                               |
-| J4       | Open*            | PWMDIM pin is controlled by the jumper J1 setting only.                                                                                                                                                             |
-| J4       | 1-2*             | Analog voltage on PWMDIM pin controlled by the voltage-divider of R13 and R18. Adjust R18 to vary the analog voltage on PWMDIM. Jumper J1 should be in default position.                                            |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J1 | 1-2* | Connects the PWMDIM pin of the device to VCC through a 4.99kΩ resistor. The LEDs turn on when the input voltage goes above the UVLO level if J4 is open. |
+| J1 | 2-3 | Connects the PWMDIM pin to ground through a 4.99kΩ resistor. Need to apply an external PWM signal or a DC voltage on the PWMDIM PCB pad to turn on the LEDs when the input voltage on IN is in the operating range. |
+| J1 | Open | Connects the PWMDIM pin to ground if J4 is installed; otherwise, PWMDIM pin is unconnected. |
+| J2 | 1-2 | Connects VCC to the ICTRL pin. LED current is at the maximum value of 1.1A in this configuration. |
+| J2 | 2-3* | ICTRL pin is now connected to a voltage-divider from VCC to ground. Adjusting R2 allows programming the LED current from 0 to 1.1A. |
+| J2 | Open | Disconnects the ICTRL pin of the device from the external voltage-divider on the VCC pin. Allows the user to apply an external voltage to set the LED current level. |
+| J3 | 1-2* | Connects the FLT pin to VCC through a 10kΩ resistor. |
+| J3 | Open | No pullup on FLT pin. |
+| J4 | Open* | PWMDIM pin is controlled by the jumper J1 setting only. |
+| J4 | 1-2* | Analog voltage on PWMDIM pin controlled by the voltage-divider of R13 and R18. Adjust R18 to vary the analog voltage on PWMDIM. Jumper J1 should be in default position. |
 
 * Default position.
 
@@ -84,8 +84,8 @@ Alternatively, PWM dimming can be achieved by applying a  DC voltage between 0.2
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20090EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -94,41 +94,41 @@ Alternatively, PWM dimming can be achieved by applying a  DC voltage between 0.2
 
 ## MAX20090 EV Kit Component List
 
-| PART                 |   QTY | DESCRIPTION                                                              |
-|----------------------|-------|--------------------------------------------------------------------------|
-| C1, C6, C9           |     3 | 1uF ±10%, 16V X7R ceramic capacitors (0603)                              |
-| C2, C7, C8, C10      |     4 | 0.1uF ±10%, 50V X7R ceramic capacitors (0603)                            |
-| C3, C14              |     2 | 0.01uF ±10%, 100V X7R ceramic capacitors (0603)                          |
-| C4, C5, C11-C13, C15 |     6 | 4.7uF ±10% 100V X7R ceramic capacitors (1210) TDK CGA6M3X7S2A475K200AE   |
-| C16                  |     1 | 0.022uF ±10%, 100V X7R ceramic capacitors (0603)                         |
-| C17                  |     1 | 1000pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H102FA01    |
-| C18                  |     0 | Not installed capacitor (0603)                                           |
-| D1                   |     1 | 100V, 3A Schottky diode (SMC) Diodes Inc. B3100-13-F                     |
-| D2                   |     0 | Not installed diode                                                      |
-| J1, J2               |     2 | 3 pin headers                                                            |
-| J3, J4               |     2 | 2 pin headers                                                            |
-| L1                   |     1 | 10uH, 5.7A ferrite core inductor Coilcraft MSS1278-103ML                 |
-| Q1                   |     1 | 100V, 42A n-channel MOSFET (DPAK) International Rectifier IRLR3110ZPbF   |
-| Q2                   |     1 | 80V, 2.1A p-channel MOSFET (SSOT-6) Fairchild Semiconductor FDC3535      |
-| Q3                   |     1 | Small signal pnp transistor (SOT23) Fairchild Semiconductor MMBT2907A    |
-| R1                   |     1 | 24.9k ±1% resistor (0603)                                                |
-| R2, R18              |     2 | 10k potentiometers (9.53mmx4.83mmx10.03mm)                               |
-| R3                   |     1 | 40.2k ±1% resistor (0603)                                                |
-| R4                   |     1 | 12.4k ±1% resistor (0603)                                                |
-| R5                   |     1 | 86.6k ±1% resistor (0603)                                                |
-| R6                   |     1 | 18.2 ±1% resistor (0603)                                                 |
-| R7                   |     1 | 2.49k ±1% resistor (0603)                                                |
-| R8, R16, R17         |     3 | 0ohm jumpers (0603)                                                      |
-| R9                   |     1 | 0.025 ±1% sense resistor (2512) Vishay Dale WSL2512R0250F                |
-| R10                  |     1 | 475k ±1% resistor (0603)                                                 |
-| R11, R12             |     2 | 10.0k ±1% resistors (0603)                                               |
-| R13                  |     1 | 4.99k ±1% resistor (0603)                                                |
-| R14                  |     1 | 0.2 ±1% sense resistor (2512) Vishay Dale WSL2512R2000F                  |
-| R15                  |     1 | 1.00k ±1% resistor (0603)                                                |
-| R19, R20             |     2 | 499k ±1% resistors (0603)                                                |
-| U1                   |     1 | Automotive High Voltage LED Controller (20 TQFN-EP) Maxim MAX20090ATP/V+ |
-| -                    |     3 | Shunts                                                                   |
-| -                    |     1 | PCB: MAX20090 EVALUATION KIT                                             |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C6, C9 | 3 | 1uF ±10%, 16V X7R ceramic capacitors (0603) |
+| C2, C7, C8, C10 | 4 | 0.1uF ±10%, 50V X7R ceramic capacitors (0603) |
+| C3, C14 | 2 | 0.01uF ±10%, 100V X7R ceramic capacitors (0603) |
+| C4, C5, C11-C13, C15 | 6 | 4.7uF ±10% 100V X7R ceramic capacitors (1210) TDK CGA6M3X7S2A475K200AE |
+| C16 | 1 | 0.022uF ±10%, 100V X7R ceramic capacitors (0603) |
+| C17 | 1 | 1000pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H102FA01 |
+| C18 | 0 | Not installed capacitor (0603) |
+| D1 | 1 | 100V, 3A Schottky diode (SMC) Diodes Inc. B3100-13-F |
+| D2 | 0 | Not installed diode |
+| J1, J2 | 2 | 3 pin headers |
+| J3, J4 | 2 | 2 pin headers |
+| L1 | 1 | 10uH, 5.7A ferrite core inductor Coilcraft MSS1278-103ML |
+| Q1 | 1 | 100V, 42A n-channel MOSFET (DPAK) International Rectifier IRLR3110ZPbF |
+| Q2 | 1 | 80V, 2.1A p-channel MOSFET (SSOT-6) Fairchild Semiconductor FDC3535 |
+| Q3 | 1 | Small signal pnp transistor (SOT23) Fairchild Semiconductor MMBT2907A |
+| R1 | 1 | 24.9k ±1% resistor (0603) |
+| R2, R18 | 2 | 10k potentiometers (9.53mmx4.83mmx10.03mm) |
+| R3 | 1 | 40.2k ±1% resistor (0603) |
+| R4 | 1 | 12.4k ±1% resistor (0603) |
+| R5 | 1 | 86.6k ±1% resistor (0603) |
+| R6 | 1 | 18.2 ±1% resistor (0603) |
+| R7 | 1 | 2.49k ±1% resistor (0603) |
+| R8, R16, R17 | 3 | 0ohm jumpers (0603) |
+| R9 | 1 | 0.025 ±1% sense resistor (2512) Vishay Dale WSL2512R0250F |
+| R10 | 1 | 475k ±1% resistor (0603) |
+| R11, R12 | 2 | 10.0k ±1% resistors (0603) |
+| R13 | 1 | 4.99k ±1% resistor (0603) |
+| R14 | 1 | 0.2 ±1% sense resistor (2512) Vishay Dale WSL2512R2000F |
+| R15 | 1 | 1.00k ±1% resistor (0603) |
+| R19, R20 | 2 | 499k ±1% resistors (0603) |
+| U1 | 1 | Automotive High Voltage LED Controller (20 TQFN-EP) Maxim MAX20090ATP/V+ |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX20090 EVALUATION KIT |
 
 Evaluates: MAX20090
 
@@ -162,9 +162,9 @@ PCB Layout-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 12/16           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

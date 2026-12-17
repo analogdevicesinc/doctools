@@ -11,14 +11,14 @@ The VIN input accepts voltages from 9V to 20V and VDD requires a 5V bias supply.
 
 The EV kit comes with the MAX8550 installed. Contact the factory for free samples of the MAX8550A or MAX8551 to evaluate these parts.
 
-| DESIGNATION                      |   QTY | DESCRIPTION                                                                                |
-|----------------------------------|-------|--------------------------------------------------------------------------------------------|
-| C1                               |     1 | 0.1µF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K                           |
-| C2, C4A, C4B, C4C, C4D, C4E, C4F |     7 | 10µF ± 10%, 6.3V X5R ceramic capacitors (1206) TDK C3216X5R0J106K or TDK C3216X5R0J106M    |
-| C3, C6, C13                      |     3 | 1µF ± 10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K                            |
-| C5                               |     1 | 4.7µF ± 20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J475M                          |
-| C7, C10                          |     2 | 0.22µF ± 20%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C224M                         |
-| C8A, C8B, C8C                    |     3 | 10µF ± 20%, 25V X5R ceramic capacitors (1210) Taiyo Yuden TMK325BJ106MM TDK C3225X5R1E106M |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K |
+| C2, C4A, C4B, C4C, C4D, C4E, C4F | 7 | 10µF ± 10%, 6.3V X5R ceramic capacitors (1206) TDK C3216X5R0J106K or TDK C3216X5R0J106M |
+| C3, C6, C13 | 3 | 1µF ± 10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K |
+| C5 | 1 | 4.7µF ± 20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J475M |
+| C7, C10 | 2 | 0.22µF ± 20%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C224M |
+| C8A, C8B, C8C | 3 | 10µF ± 20%, 25V X5R ceramic capacitors (1210) Taiyo Yuden TMK325BJ106MM TDK C3225X5R1E106M |
 
 - ♦ VDDQ Preset to 2.5V/12A
 - ♦ VTT 1.25V Source/Sink 1.5A Continuous/3A Peak
@@ -32,24 +32,24 @@ The EV kit comes with the MAX8550 installed. Contact the factory for free sample
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE            |
-|--------------|--------------|-----------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8550EVKIT | 0°C to +70°C | 28 Thin QFN 5mm x 5mm |
 
 Note: To evaluate the MAX8550A, request a free sample of the MAX8550AETI when ordering the MAX8550 EV kit. To evaluate the MAX8551, request a free sample of the MAX8551ETI when ordering the MAX8550 EV kit.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                  |
-|---------------|-------|----------------------------------------------------------------------------------------------|
-| C8D           |     0 | Not installed 470µF ± 20%, 25V aluminum electrolytic capacitor (10mm x 16mm) Sanyo 25MV470WX |
-| C9            |     1 | 3900pF, 50V X7R ceramic capacitor (0603) Kemet C0603C392K5RAC                                |
-| C11, C12      |     2 | 150µF, 4V, 25m Ω low-ESR POS capacitors (D2E) Sanyo 4TPE150M                                 |
-| C14           |     1 | 470pF ± 5%, 50V COG ceramic capacitor (0603) TDK C1608COG1H471J                              |
-| C15, C16      |     2 | Not installed (0603)                                                                         |
-| D1            |     1 | Schottky diode, 30V, 100mA (SOD-323) Central CMDSH-3                                         |
-| JU1, JU2      |     2 | 4-pin headers                                                                                |
-| JU3-JU6       |     4 | 3-pin headers                                                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C8D | 0 | Not installed 470µF ± 20%, 25V aluminum electrolytic capacitor (10mm x 16mm) Sanyo 25MV470WX |
+| C9 | 1 | 3900pF, 50V X7R ceramic capacitor (0603) Kemet C0603C392K5RAC |
+| C11, C12 | 2 | 150µF, 4V, 25m Ω low-ESR POS capacitors (D2E) Sanyo 4TPE150M |
+| C14 | 1 | 470pF ± 5%, 50V COG ceramic capacitor (0603) TDK C1608COG1H471J |
+| C15, C16 | 2 | Not installed (0603) |
+| D1 | 1 | Schottky diode, 30V, 100mA (SOD-323) Central CMDSH-3 |
+| JU1, JU2 | 2 | 4-pin headers |
+| JU3-JU6 | 4 | 3-pin headers |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -67,33 +67,33 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                   |
-|---------------|-------|-------------------------------------------------------------------------------|
-| L1            |     1 | 1.0µH, 20A, 1.6m Ω power inductor (12.6mm x 12.6mm x 5.2mm) TOKO FDA1254-1R0M |
-| Q1            |     1 | n-channel MOSFET 30V, 9m Ω (SO-8) International Rectifier IRF7821             |
-| Q2            |     1 | n-channel MOSFET 30V, 5m Ω (SO-8) International Rectifier IRF7832             |
-| R1            |     1 | 10 Ω ± 5% resistor (0603)                                                     |
-| R2, R3        |     2 | 100k Ω ± 5% resistors (0603)                                                  |
-| R4            |     1 | 75k Ω ± 1% resistor (0603)                                                    |
-| R5            |     1 | 124k Ω ± 1% resistor (0603)                                                   |
-| R6, R7, R8    |     2 | Not installed (0603)                                                          |
-| R9, R10, R11  |     3 | 0 Ω resistors (0603)                                                          |
-| R12           |     1 | Not installed (1812)                                                          |
-| R13           |     1 | 20 Ω ± 5% resistor (0603)                                                     |
-| U1            |     1 | MAX8550ETI (28-pin 5mm x 5mm Thin QFN)                                        |
-| None          |     6 | Shunts                                                                        |
-| None          |     1 | MAX8550 EV kit PC board                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 1.0µH, 20A, 1.6m Ω power inductor (12.6mm x 12.6mm x 5.2mm) TOKO FDA1254-1R0M |
+| Q1 | 1 | n-channel MOSFET 30V, 9m Ω (SO-8) International Rectifier IRF7821 |
+| Q2 | 1 | n-channel MOSFET 30V, 5m Ω (SO-8) International Rectifier IRF7832 |
+| R1 | 1 | 10 Ω ± 5% resistor (0603) |
+| R2, R3 | 2 | 100k Ω ± 5% resistors (0603) |
+| R4 | 1 | 75k Ω ± 1% resistor (0603) |
+| R5 | 1 | 124k Ω ± 1% resistor (0603) |
+| R6, R7, R8 | 2 | Not installed (0603) |
+| R9, R10, R11 | 3 | 0 Ω resistors (0603) |
+| R12 | 1 | Not installed (1812) |
+| R13 | 1 | 20 Ω ± 5% resistor (0603) |
+| U1 | 1 | MAX8550ETI (28-pin 5mm x 5mm Thin QFN) |
+| None | 6 | Shunts |
+| None | 1 | MAX8550 EV kit PC board |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
-| Central Semiconductor   | 631-435-1110 | www.centralsemi.com   |
-| International Rectifier | 310-322-3331 | www.irf.com           |
-| Kemet                   | 864-963-6300 | www.kemet.com         |
-| Sanyo USA               | 619-661-6835 | www.sanyo.com         |
-| TDK                     | 847-803-6100 | www.component.tdk.com |
-| TOKO America            | 847-297-0070 | www.tokoam.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| International Rectifier | 310-322-3331 | www.irf.com |
+| Kemet | 864-963-6300 | www.kemet.com |
+| Sanyo USA | 619-661-6835 | www.sanyo.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| TOKO America | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX8550 when contacting these component suppliers.
 
@@ -126,12 +126,12 @@ The MAX8550 EV kit is fully assembled and tested. Follow these steps to verify b
 
 ## Table 1. Overvoltage/Undervoltage Control Input (OVP/UVP)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION              |
-|----------|------------------|--------------------------|
-| JU1      | 1-2              | Disable OVP and UVP.     |
-| JU1      | 1-3              | Enable UVP. Disable OVP. |
-| JU1      | 1-4*             | Enable OVP and UVP.      |
-| JU1      | Open             | Enable OVP. Disable UVP. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | Disable OVP and UVP. |
+| JU1 | 1-3 | Enable UVP. Disable OVP. |
+| JU1 | 1-4* | Enable OVP and UVP. |
+| JU1 | Open | Enable OVP. Disable UVP. |
 
 Note: Refer to the MAX8550/MAX8551 or MAX8550A data sheet for additional information on OVP/UVP. This mode does not directly apply to the MAX8551.
 
@@ -141,21 +141,21 @@ Note: Refer to the MAX8550/MAX8551 or MAX8550A data sheet for additional informa
 
 Table 2. On-Time Selection Input (TON)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                |
-|----------|------------------|----------------------------|
-| JU2      | 1-2*             | 600kHz switching frequency |
-| JU2      | 1-3              | 450kHz switching frequency |
-| JU2      | 1-4              | 200kHz switching frequency |
-| JU2      | Open             | 300kHz switching frequency |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 | 1-2* | 600kHz switching frequency |
+| JU2 | 1-3 | 450kHz switching frequency |
+| JU2 | 1-4 | 200kHz switching frequency |
+| JU2 | Open | 300kHz switching frequency |
 
 Note: Refer to the MAX8550/MAX8551 or MAX8550A data sheet for additional information on TON.
 
 Table 3. Pulse-Skipping Control Input ( SKIP )
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                              |
-|----------|------------------|--------------------------------------------------------------------------|
-| JU3      | 1-2*             | Low-noise PWM mode.                                                      |
-| JU3      | 2-3              | Pulse-skipping mode. Use only this position when evaluating the MAX8551. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU3 | 1-2* | Low-noise PWM mode. |
+| JU3 | 2-3 | Pulse-skipping mode. Use only this position when evaluating the MAX8551. |
 
 Note: Refer to the MAX8550/MAX8551 or MAX8550A data sheet for additional information on SKIP .
 
@@ -163,10 +163,10 @@ Caution: Do not connect an external controller to the SKIP pad while a shunt is 
 
 Table 4. Shutdown Control Input A ( SHDNA )
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                        |
-|----------|------------------|------------------------------------|
-| JU4      | 1-2              | The VDDQ buck output is enabled.   |
-| JU4      | 2-3*             | The VDDQ buck output is shut down. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU4 | 1-2 | The VDDQ buck output is enabled. |
+| JU4 | 2-3* | The VDDQ buck output is shut down. |
 
 Note: Refer to the MAX8550/MAX8551 or MAX8550A data sheet for additional information on SHDNA . SHDNA is SHDN on the MAX8550A.
 
@@ -178,10 +178,10 @@ Caution: Do not connect an external controller to the SHDNA pad while a shunt is
 
 Table 5. Shutdown Control Input B ( SHDNB )
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                             |
-|----------|------------------|-----------------------------------------|
-| JU5      | 1-2*             | The VTT and VTTR outputs are enabled.   |
-| JU5      | 2-3              | The VTT and VTTR outputs are shut down. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU5 | 1-2* | The VTT and VTTR outputs are enabled. |
+| JU5 | 2-3 | The VTT and VTTR outputs are shut down. |
 
 Note: Refer to the MAX8550/MAX8551 or MAX8550A data sheet for additional information on SHDNB . SHDNB is TP0 on the MAX8550A.
 
@@ -189,10 +189,10 @@ Caution: Do not connect an external controller to the SHDNB pad while a shunt is
 
 Table 6. Standby Control Input (STBY)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                  |
-|----------|------------------|------------------------------|
-| JU6      | 1-2              | The VTT output is shut down. |
-| JU6      | 2-3*             | Normal operation.            |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU6 | 1-2 | The VTT output is shut down. |
+| JU6 | 2-3* | Normal operation. |
 
 Note: Refer to the MAX8550/MAX8551 or MAX8550A data sheet for additional information on STBY. STBY is STBY on the MAX8550A.
 

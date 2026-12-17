@@ -72,15 +72,15 @@ To quickly test the CC/CV battery-charging functionality, power  supplies  and  
 
 ## Table 1. MAX20094/MAX20095 EV Kits Default Jumper Settings
 
-| JUMPER   | DEFAULT SHUNT POSITION   | FUNCTION                                        |
-|----------|--------------------------|-------------------------------------------------|
-| JU1      | -                        | MINIQUSB socket                                 |
-| JU2      | -                        | -                                               |
-| JU3      | Open                     | Disables (shorts EN1B to VDDIO)                 |
-| JU4      | Installed                | Shorts MINIQUSB's VDD to VDDIO                  |
-| JU5      | Installed                | Shorts SDA to MINIQUSB's SDA                    |
-| JU6      | Installed                | Shorts SCL to MINIQUSB's SCL                    |
-| JU7      | Installed                | Connects STATUSB to VDDIO through 10kΩ resistor |
+| JUMPER | DEFAULT SHUNT POSITION | FUNCTION |
+| - | - | - |
+| JU1 | - | MINIQUSB socket |
+| JU2 | - | - |
+| JU3 | Open | Disables (shorts EN1B to VDDIO) |
+| JU4 | Installed | Shorts MINIQUSB's VDD to VDDIO |
+| JU5 | Installed | Shorts SDA to MINIQUSB's SDA |
+| JU6 | Installed | Shorts SCL to MINIQUSB's SCL |
+| JU7 | Installed | Connects STATUSB to VDDIO through 10kΩ resistor |
 
 Windows is a registered trademark and registered service mark of Microsoft Corporation.
 
@@ -183,12 +183,12 @@ The  default  mode  of  operation  for  the  MAX20094/ MAX20095  is  skip  mode,
 
 ## Ordering Information
 
-| PART            | TYPE      |
-|-----------------|-----------|
-| MAX20094 EVKIT# | EV Kit    |
-| MAX20094EVSYS#  | EV System |
-| MAX20095 EVKIT# | EV Kit    |
-| MAX20095EVSYS#  | EV System |
+| PART | TYPE |
+| - | - |
+| MAX20094 EVKIT# | EV Kit |
+| MAX20094EVSYS# | EV System |
+| MAX20095 EVKIT# | EV Kit |
+| MAX20095EVSYS# | EV System |
 
 # Denotes RoHS compliant.
 
@@ -200,46 +200,46 @@ Note: The EV system includes both the EV kit and the MINIQUSB command module.
 
 ## MAX20094/MAX20095 EV Kits Bill of Materials
 
-| REF DESIGNATORS                                                                              |   QTY | VALUE    | DESCRIPTION                                                                                                                                                                 | MFG PART NO.                                            |
-|----------------------------------------------------------------------------------------------|-------|----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------|
-| AVB, AVI, NTC, SCL, SDA, EN1B, IMON, VBIAS, BUBTRIG, STATUSB, MINIQ_VL, MINIQ_SCL, MINIQ_SDA |    13 | -        | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST | 5000                                                    |
-| C1, C22                                                                                      |     2 | 1.0UF    | CAPACITOR; SMT (0603); CERAMIC; 1UF; 6.3V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R; NOT RECOMMENDED FOR NEW DESIGN-USE 20-0001u-63                      | GRM188R70J105KA01; CL10B105KQ8NNNC                      |
-| C2                                                                                           |     1 | 3900PF   | CAPACITOR; SMT (0402); CERAMIC CHIP; 3900PF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                                 | C0402X7R500-392KNE; GRM155R71H392KA01                   |
-| C3                                                                                           |     1 | 100PF    | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 50V; TOL=2%; TG=-55 DEGC TO +125 DEGC; TC=C0G                                                                                   | C1005C0G1H101G050                                       |
-| C4, C13, C17, C21                                                                            |     4 | 0.1UF    | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                                  | CGA2B3X7R1H104K; C1005X7R1H104K050BB; GRM155R71H104KE14 |
-| C5-C8                                                                                        |     4 | 4.7UF    | CAPACITOR; SMT (1206); CERAMIC CHIP; 4.7UF; 50V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                          | GRM31CR71H475KA12                                       |
-| C9,10                                                                                        |     2 | 330UF    | CAPACITOR; SMT; ALUMINUM-ELECTROLYTIC; 330UF; 35V; TOL=20%                                                                                                                  | EEE-FK1V331GP                                           |
-| C11                                                                                          |     1 | 2.2UF    | CAPACITOR; SMT (0805); CERAMIC CHIP; 2.2UF; 50V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                          | C2012X7R1H225K                                          |
-| C12                                                                                          |     1 | 10UF     | CAPACITOR; SMT (1206); CERAMIC CHIP; 10UF; 16V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                   | C3216X7R1C106M160AC                                     |
-| C14, C23                                                                                     |     1 | 2.2UF    | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S                                                                                  | GRM188C71E225KE11                                       |
-| C15                                                                                          |     1 | Open     | -                                                                                                                                                                           | -                                                       |
-| C16                                                                                          |     1 | 2.2UF    | CAPACITOR; SMT (0603); CERAMIC; 2.2UF; 6.3V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO                                                                                | CGA3E1X7R0J225K080AC                                    |
-| C18, C19                                                                                     |     2 | Open     | -                                                                                                                                                                           | -                                                       |
-| C20                                                                                          |     1 | 680PF    | CAPACITOR; SMT (0402); CERAMIC CHIP; 680PF; 50V; TOL=2%; TG=-55 DEGC TO +125 DEGC; TC=C0G                                                                                   | GRM1555C1H681GA01 C1005C0G1H681G050                     |
-| D1                                                                                           |     1 | -        | DIODE; SCH; SCHOTTKY DIODE; SMT (SOD-323); PIV=30V; IF=0.2A                                                                                                                 | BAT54H                                                  |
-| D2                                                                                           |     1 | -        | DIODE; RECT; SMC; PIV=600V; IF=4A                                                                                                                                           | MURS360T3G                                              |
-| GND1-GND5, BBAT+, VDDIO, VSUP1, MBATT1, MBATT2                                               |    10 | -        | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                                                                                    | 9020 BUSS                                               |
-| JU1                                                                                          |     1 | -        | CONNECTOR; FEMALE; THROUGH HOLE; BREAKAWAY HEADER; RIGHT ANGLE; 20PINS                                                                                                      | PPTC102LJBN-RC                                          |
-| JU2                                                                                          |     1 | -        | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 10PINS; -65 DEGC TO +125 DEGC                                                                                           | PBC10SAAN                                               |
-| JU3-JU7                                                                                      |     5 | -        | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 2PINS; -55 DEGC TO +105 DEGC                                                                                     | TSW-102-07-T-S                                          |
-| L1                                                                                           |     1 | 680NH    | INDUCTOR; SMT; SHIELDED; 680NH; TOL=+/-20%; 25A                                                                                                                             | IHLP2525CZERR68M01                                      |
-| L2                                                                                           |     1 | 10UH     | INDUCTOR; SMT; SHIELDED; 10UH; TOL=+/-20%; 5.4A                                                                                                                             | IHLP3232DZER100M11                                      |
-| M1                                                                                           |     1 | -        | TRAN; AUTOMOTIVE DUAL N-CHANNEL 40V (D-S) 175 DEGC MOSFET; NCH; SO-8L; PD-(48W); I-(30A); V-(40V)                                                                           | SQJ912AEP-T1_GE3                                        |
-| M2                                                                                           |     1 | -        | CONNECTOR; FEMALE; SMT; MICRO FIT 3.0 VERTICAL HEADER; 3MM PITCH; SINGLE ROW; WITH PCB PRESSFIT METAL RETENTION CLIP; STRAIGHT; 3PINS                                       | 43650-0322                                              |
-| M3                                                                                           |     1 | -        | TRAN; AUTOMOTIVE P-CHANNEL TRENCHFET POWER MOSFET; PCH; POWERPAK1212-8; PD-(62.5W); I-(-16A); V-(-40V)                                                                      | SQS401EN-T1-GE3                                         |
-| M4                                                                                           |     1 | -        | TRAN; AUTOMOTIVE P-CHANNEL TRENCHFET POWER MOSFET; PCH; SO-8; PD-(83W); I-(-40A); V-(-40V)                                                                                  | SQJ443EP-T1-GE3                                         |
-| R1                                                                                           |     1 | 49.9k    | RESISTOR; 0402; 49.9K; 1%; 100PPM; 0.0625W; THICK FILM                                                                                                                      | CRCW040249K9FK; 9C04021A4992FLHF3                       |
-| R2                                                                                           |     1 | 499      | RESISTOR; 0402; 499 OHM; 1%; 100PPM; 0.0625W; THICK FILM                                                                                                                    | CRCW0402499RFK                                          |
-| R3, R4                                                                                       |     2 | 100      | RESISTOR; 0402; 100 OHM; 0%; JUMPER; 0.2W; THICK FILM                                                                                                                       | CRCW0402100RFK; 9C04021A1000FL; RC0402FR-07100RL        |
-| R5                                                                                           |     1 | 0.003    | RESISTOR; 1206; 0.003 OHM; 1%; 150PPM; 1W; METAL FILM                                                                                                                       | WSLP12063L000F                                          |
-| R6, R13                                                                                      |     2 | 1K       | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM                                                                                                                         | CRCW04021K00FK; RC0402FR-071KL                          |
-| R7, R8, R14                                                                                  |     3 | 0        | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.2W; THICK FILM                                                                                                                         | CRCW04020000Z0EDHP                                      |
-| R9                                                                                           |     1 | Open     | -                                                                                                                                                                           | -                                                       |
-| R10                                                                                          |     1 | 0.2      | RESISTOR; 0603; 0.2 OHM; 1%; 200PPM; 0.10W; THICK FILM                                                                                                                      | CRL0603-FW-R200ELF                                      |
-| R11, R12                                                                                     |     2 | 10K      | RESISTOR; 0402; 10K OHM; 5%; 200PPM; 0.063W; THICK FILM                                                                                                                     | CRCW040210K0JN                                          |
-| U1                                                                                           |     1 | MAX20094 | EVKIT PART-IC; CTRL; BACKUP BATTERY CHARGER AND BOOST CONTROLLER; QFN28-EP; PACKAGE CODE: T2855Y-5C, 2.2MHz                                                                 | MAX20094ATIA/VY+                                        |
-| U1                                                                                           |     1 | MAX20095 | EVKIT PART-IC; CTRL; BACKUP BATTERY CHARGER AND BOOST CONTROLLER; QFN28-EP; PACKAGE CODE: T2855Y-5C, 2.2MHz                                                                 | MAX20095ATIC/VY+                                        |
-| -                                                                                            |     1 | -        | PCB: MAX20094 EVKIT#                                                                                                                                                        | MAX20094EVKIT#                                          |
+| REF DESIGNATORS | QTY | VALUE | DESCRIPTION | MFG PART NO. |
+| - | - | - | - | - |
+| AVB, AVI, NTC, SCL, SDA, EN1B, IMON, VBIAS, BUBTRIG, STATUSB, MINIQ_VL, MINIQ_SCL, MINIQ_SDA | 13 | - | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST | 5000 |
+| C1, C22 | 2 | 1.0UF | CAPACITOR; SMT (0603); CERAMIC; 1UF; 6.3V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R; NOT RECOMMENDED FOR NEW DESIGN-USE 20-0001u-63 | GRM188R70J105KA01; CL10B105KQ8NNNC |
+| C2 | 1 | 3900PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 3900PF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R | C0402X7R500-392KNE; GRM155R71H392KA01 |
+| C3 | 1 | 100PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 50V; TOL=2%; TG=-55 DEGC TO +125 DEGC; TC=C0G | C1005C0G1H101G050 |
+| C4, C13, C17, C21 | 4 | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R | CGA2B3X7R1H104K; C1005X7R1H104K050BB; GRM155R71H104KE14 |
+| C5-C8 | 4 | 4.7UF | CAPACITOR; SMT (1206); CERAMIC CHIP; 4.7UF; 50V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R | GRM31CR71H475KA12 |
+| C9,10 | 2 | 330UF | CAPACITOR; SMT; ALUMINUM-ELECTROLYTIC; 330UF; 35V; TOL=20% | EEE-FK1V331GP |
+| C11 | 1 | 2.2UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 2.2UF; 50V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R | C2012X7R1H225K |
+| C12 | 1 | 10UF | CAPACITOR; SMT (1206); CERAMIC CHIP; 10UF; 16V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R | C3216X7R1C106M160AC |
+| C14, C23 | 1 | 2.2UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S | GRM188C71E225KE11 |
+| C15 | 1 | Open | - | - |
+| C16 | 1 | 2.2UF | CAPACITOR; SMT (0603); CERAMIC; 2.2UF; 6.3V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO | CGA3E1X7R0J225K080AC |
+| C18, C19 | 2 | Open | - | - |
+| C20 | 1 | 680PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 680PF; 50V; TOL=2%; TG=-55 DEGC TO +125 DEGC; TC=C0G | GRM1555C1H681GA01 C1005C0G1H681G050 |
+| D1 | 1 | - | DIODE; SCH; SCHOTTKY DIODE; SMT (SOD-323); PIV=30V; IF=0.2A | BAT54H |
+| D2 | 1 | - | DIODE; RECT; SMC; PIV=600V; IF=4A | MURS360T3G |
+| GND1-GND5, BBAT+, VDDIO, VSUP1, MBATT1, MBATT2 | 10 | - | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG | 9020 BUSS |
+| JU1 | 1 | - | CONNECTOR; FEMALE; THROUGH HOLE; BREAKAWAY HEADER; RIGHT ANGLE; 20PINS | PPTC102LJBN-RC |
+| JU2 | 1 | - | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 10PINS; -65 DEGC TO +125 DEGC | PBC10SAAN |
+| JU3-JU7 | 5 | - | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 2PINS; -55 DEGC TO +105 DEGC | TSW-102-07-T-S |
+| L1 | 1 | 680NH | INDUCTOR; SMT; SHIELDED; 680NH; TOL=+/-20%; 25A | IHLP2525CZERR68M01 |
+| L2 | 1 | 10UH | INDUCTOR; SMT; SHIELDED; 10UH; TOL=+/-20%; 5.4A | IHLP3232DZER100M11 |
+| M1 | 1 | - | TRAN; AUTOMOTIVE DUAL N-CHANNEL 40V (D-S) 175 DEGC MOSFET; NCH; SO-8L; PD-(48W); I-(30A); V-(40V) | SQJ912AEP-T1_GE3 |
+| M2 | 1 | - | CONNECTOR; FEMALE; SMT; MICRO FIT 3.0 VERTICAL HEADER; 3MM PITCH; SINGLE ROW; WITH PCB PRESSFIT METAL RETENTION CLIP; STRAIGHT; 3PINS | 43650-0322 |
+| M3 | 1 | - | TRAN; AUTOMOTIVE P-CHANNEL TRENCHFET POWER MOSFET; PCH; POWERPAK1212-8; PD-(62.5W); I-(-16A); V-(-40V) | SQS401EN-T1-GE3 |
+| M4 | 1 | - | TRAN; AUTOMOTIVE P-CHANNEL TRENCHFET POWER MOSFET; PCH; SO-8; PD-(83W); I-(-40A); V-(-40V) | SQJ443EP-T1-GE3 |
+| R1 | 1 | 49.9k | RESISTOR; 0402; 49.9K; 1%; 100PPM; 0.0625W; THICK FILM | CRCW040249K9FK; 9C04021A4992FLHF3 |
+| R2 | 1 | 499 | RESISTOR; 0402; 499 OHM; 1%; 100PPM; 0.0625W; THICK FILM | CRCW0402499RFK |
+| R3, R4 | 2 | 100 | RESISTOR; 0402; 100 OHM; 0%; JUMPER; 0.2W; THICK FILM | CRCW0402100RFK; 9C04021A1000FL; RC0402FR-07100RL |
+| R5 | 1 | 0.003 | RESISTOR; 1206; 0.003 OHM; 1%; 150PPM; 1W; METAL FILM | WSLP12063L000F |
+| R6, R13 | 2 | 1K | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM | CRCW04021K00FK; RC0402FR-071KL |
+| R7, R8, R14 | 3 | 0 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.2W; THICK FILM | CRCW04020000Z0EDHP |
+| R9 | 1 | Open | - | - |
+| R10 | 1 | 0.2 | RESISTOR; 0603; 0.2 OHM; 1%; 200PPM; 0.10W; THICK FILM | CRL0603-FW-R200ELF |
+| R11, R12 | 2 | 10K | RESISTOR; 0402; 10K OHM; 5%; 200PPM; 0.063W; THICK FILM | CRCW040210K0JN |
+| U1 | 1 | MAX20094 | EVKIT PART-IC; CTRL; BACKUP BATTERY CHARGER AND BOOST CONTROLLER; QFN28-EP; PACKAGE CODE: T2855Y-5C, 2.2MHz | MAX20094ATIA/VY+ |
+| U1 | 1 | MAX20095 | EVKIT PART-IC; CTRL; BACKUP BATTERY CHARGER AND BOOST CONTROLLER; QFN28-EP; PACKAGE CODE: T2855Y-5C, 2.2MHz | MAX20095ATIC/VY+ |
+| - | 1 | - | PCB: MAX20094 EVKIT# | MAX20094EVKIT# |
 
 Evaluate: MAX20094/MAX20095
 
@@ -313,14 +313,14 @@ MAX20094 EV Kit PCB Layout-Internal 3 (also applies to the MAX20095 EV Kit)
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                           | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------|-----------------|
-|                 0 | 8/17            | Initial release                                                       | -               |
-|                 1 | 8/17            | Added missing Ordering Information table                              | 5               |
-|                 2 | 1/18            | Added MAX20095EVKIT# and MAX20095EVSYS# to Ordering Information table | 5               |
-|                 3 | 1/18            | Added MAX20095 EV kit and MAX20095 EV system to entire data sheet     | 1-13            |
-|                 4 | 3/18            | Replaced MAX20094 and MAX20095 schematics                             | 7, 8            |
-|                 5 | 3/18            | Updated the Ordering Information table                                | 5               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/17 | Initial release | - |
+| 1 | 8/17 | Added missing Ordering Information table | 5 |
+| 2 | 1/18 | Added MAX20095EVKIT# and MAX20095EVSYS# to Ordering Information table | 5 |
+| 3 | 1/18 | Added MAX20095 EV kit and MAX20095 EV system to entire data sheet | 1-13 |
+| 4 | 3/18 | Replaced MAX20094 and MAX20095 schematics | 7, 8 |
+| 5 | 3/18 | Updated the Ordering Information table | 5 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

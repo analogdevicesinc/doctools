@@ -11,25 +11,25 @@ The MAX2651/MAX2652 EV kits are assembled with a MAX2651/MAX2652 and incorporate
 
 ## Ordering Information
 
-| PART          | TEMP. RANGE            | IC PACKAGE   |
-|---------------|------------------------|--------------|
-| MAX2651 EVKIT | -40°C to +85°C 10 µMAX |              |
-| MAX2652 EVKIT | -40°C to +85°C         | 10 µMAX      |
-| MAX2653 EVKIT | -40°C to +85°C         | 8 µMAX       |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2651 EVKIT | -40°C to +85°C 10 µMAX |  |
+| MAX2652 EVKIT | -40°C to +85°C | 10 µMAX |
+| MAX2653 EVKIT | -40°C to +85°C | 8 µMAX |
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                                 |
-|------------------------------|-------|-------------------------------------------------------------|
-| C1                           |     1 | 68pF ±5% ceramic capacitor (0603) Murata GRM39COG680J50     |
-| C2                           |     1 | 15pF ±5% ceramic capacitor (0603) Murata GRM39COG150J50     |
-| C3                           |     1 | 1.5pF ±0.1pF ceramic capacitor (0603) Murata GRM39COG1R5B50 |
-| C4, C5, C11                  |     3 | 220pF ±5% ceramic capacitors (0603) Murata GRM39COG221J50   |
-| C6                           |     1 | 1.2pF ±0.1pF ceramic capacitor (0603) Murata GRM39COG1R2B50 |
-| C7, C8                       |     0 | Not installed                                               |
-| C9                           |     1 | 2.2pF ±0.1pF ceramic capacitor (0603) Murata GRM39COG2R2B50 |
-| C10                          |     1 | 100pF ±5% ceramic capacitor (0603) Murata GRM39COG101J50V   |
-| C12                          |     1 | 0.01µF ±10% ceramic cap (0805)                              |
-| C13                          |     1 | 47pF ±5% ceramic capacitor (0603) Murata GRM39COG470J50     |
-| DCSIN, DCSOUT, GSMIN, GSMOUT |     4 | SMA connectors (PC edge mount) EF Johnson 142-0701-801      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 68pF ±5% ceramic capacitor (0603) Murata GRM39COG680J50 |
+| C2 | 1 | 15pF ±5% ceramic capacitor (0603) Murata GRM39COG150J50 |
+| C3 | 1 | 1.5pF ±0.1pF ceramic capacitor (0603) Murata GRM39COG1R5B50 |
+| C4, C5, C11 | 3 | 220pF ±5% ceramic capacitors (0603) Murata GRM39COG221J50 |
+| C6 | 1 | 1.2pF ±0.1pF ceramic capacitor (0603) Murata GRM39COG1R2B50 |
+| C7, C8 | 0 | Not installed |
+| C9 | 1 | 2.2pF ±0.1pF ceramic capacitor (0603) Murata GRM39COG2R2B50 |
+| C10 | 1 | 100pF ±5% ceramic capacitor (0603) Murata GRM39COG101J50V |
+| C12 | 1 | 0.01µF ±10% ceramic cap (0805) |
+| C13 | 1 | 47pF ±5% ceramic capacitor (0603) Murata GRM39COG470J50 |
+| DCSIN, DCSOUT, GSMIN, GSMOUT | 4 | SMA connectors (PC edge mount) EF Johnson 142-0701-801 |
 
 ## Features
 
@@ -41,29 +41,29 @@ The MAX2651/MAX2652 EV kits are assembled with a MAX2651/MAX2652 and incorporate
 
 ## Component Suppliers
 
-| SUPPLIER           | PHONE        | FAX          | WEB                |
-|--------------------|--------------|--------------|--------------------|
-| Coilcraft          | 847-639-6400 | 847-639-1469 | www. coilcraft.com |
-| EF Johnson         | 800-368-4923 | 507-835-8356 | www. efjohnson.com |
-| Kamaya             | 219-489-1533 | 219-489-2261 | www. kamaya.com    |
-| Murata Electronics | 800-241-6574 | 770-436-3030 | www. murata.com    |
-| Taiyo Yuden        | 408-573-4150 | 408-573-4159 | www. T-Yuden.com   |
+| SUPPLIER | PHONE | FAX | WEB |
+| - | - | - | - |
+| Coilcraft | 847-639-6400 | 847-639-1469 | www. coilcraft.com |
+| EF Johnson | 800-368-4923 | 507-835-8356 | www. efjohnson.com |
+| Kamaya | 219-489-1533 | 219-489-2261 | www. kamaya.com |
+| Murata Electronics | 800-241-6574 | 770-436-3030 | www. murata.com |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 | www. T-Yuden.com |
 
 ## MAX2651 EV Kit Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                             |
-|---------------|-------|---------------------------------------------------------|
-| L1, L5        |     2 | 8.2nH ±5% air-core inductors (0603) Murata LQG11A8N2J00 |
-| L2            |     1 | 3.9nH ±0.3nH inductor (0603) Murata LQG11A3N9S00        |
-| L4            |     1 | 2.2nH ±0.3nH inductor (0603) Murata LQG11A2N2S00        |
-| R1, R4        |     2 | 910 Ω ±5% resistors (0603) Kamaya RMC16911JT            |
-| R2            |     1 | 330 Ω ±5% resistor (0603) Kamaya RMC16331JT             |
-| R3            |     1 | 180 Ω ±5% resistor (0603) Kamaya RMC16181JT             |
-| R5            |     1 | 0 Ω resistor (0402) Kamaya RMC16S000JT                  |
-| U1            |     1 | MAX2651EUB                                              |
-| None          |     1 | MAX2651 EV kit PC board                                 |
-| None          |     1 | MAX2651 data sheet                                      |
-| None          |     1 | MAX2651 EV kit data sheet                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1, L5 | 2 | 8.2nH ±5% air-core inductors (0603) Murata LQG11A8N2J00 |
+| L2 | 1 | 3.9nH ±0.3nH inductor (0603) Murata LQG11A3N9S00 |
+| L4 | 1 | 2.2nH ±0.3nH inductor (0603) Murata LQG11A2N2S00 |
+| R1, R4 | 2 | 910 Ω ±5% resistors (0603) Kamaya RMC16911JT |
+| R2 | 1 | 330 Ω ±5% resistor (0603) Kamaya RMC16331JT |
+| R3 | 1 | 180 Ω ±5% resistor (0603) Kamaya RMC16181JT |
+| R5 | 1 | 0 Ω resistor (0402) Kamaya RMC16S000JT |
+| U1 | 1 | MAX2651EUB |
+| None | 1 | MAX2651 EV kit PC board |
+| None | 1 | MAX2651 data sheet |
+| None | 1 | MAX2651 EV kit data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -75,62 +75,62 @@ For free samples &amp; the latest literature: http://www.maxim-ic.com, or phone 
 
 ## MAX2652 EV Kit Component List
 
-| C14                          |   1 | 47pF ±5% ceramic capacitor (0603) Murata GRM39COG470J050 or Taiyo Yuden UMK107CH470JZ   |
-|------------------------------|-----|-----------------------------------------------------------------------------------------|
-| DCSIN, DCSOUT, GSMIN, GSMOUT |   4 | SMA connectors (PC edge mount) EF Johnson 142-0701-801 or Digi-Key J502-ND              |
-| JU1, JU2, JU3                |   3 | 3-pin headers                                                                           |
-| L1                           |   1 | 6.8nH ±5% inductor (0603) Murata LQG11A6N8J00                                           |
-| L2                           |   1 | 3.3nH ±0.3nH inductor (0603) Murata LQG11A3N3S00                                        |
-| L4                           |   1 | 2.2nH ±0.3nH inductor (0603) Murata LQG11A2N2S00                                        |
-| L5                           |   1 | 8.2nH ±5% inductor (0603) Murata LQG11A8N2J00                                           |
-| R1, R2, R5                   |   3 | 910 Ω ±5% resistors (0603)                                                              |
-| R3                           |   0 | Not installed                                                                           |
-| R4                           |   1 | 240 Ω ±5% resistor (0603)                                                               |
-| R6                           |   1 | 0 Ω ±5% resistor (0402)                                                                 |
-| U1                           |   1 | MAX2652EUB (10 µMAX)                                                                    |
-| None                         |   3 | Shunts (JU1, JU2, JU3)                                                                  |
-| None                         |   1 | MAX2652 EV kit PC board                                                                 |
-| None                         |   1 | MAX2652 data sheet                                                                      |
-| None                         |   1 | MAX2652 EV kit data sheet                                                               |
+| C14 | 1 | 47pF ±5% ceramic capacitor (0603) Murata GRM39COG470J050 or Taiyo Yuden UMK107CH470JZ |
+| - | - | - |
+| DCSIN, DCSOUT, GSMIN, GSMOUT | 4 | SMA connectors (PC edge mount) EF Johnson 142-0701-801 or Digi-Key J502-ND |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| L1 | 1 | 6.8nH ±5% inductor (0603) Murata LQG11A6N8J00 |
+| L2 | 1 | 3.3nH ±0.3nH inductor (0603) Murata LQG11A3N3S00 |
+| L4 | 1 | 2.2nH ±0.3nH inductor (0603) Murata LQG11A2N2S00 |
+| L5 | 1 | 8.2nH ±5% inductor (0603) Murata LQG11A8N2J00 |
+| R1, R2, R5 | 3 | 910 Ω ±5% resistors (0603) |
+| R3 | 0 | Not installed |
+| R4 | 1 | 240 Ω ±5% resistor (0603) |
+| R6 | 1 | 0 Ω ±5% resistor (0402) |
+| U1 | 1 | MAX2652EUB (10 µMAX) |
+| None | 3 | Shunts (JU1, JU2, JU3) |
+| None | 1 | MAX2652 EV kit PC board |
+| None | 1 | MAX2652 data sheet |
+| None | 1 | MAX2652 EV kit data sheet |
 
 ## MAX2653 EV Kit Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                           |
-|---------------|-------|-------------------------------------------------------|
-| DCSIN, DCSOUT |     1 | SMA connector (PC edge mount) EF Johnson 142-0701-801 |
-| L1            |     1 | 3.3nH ±0.3nH inductor (0603) Murata LQG11A3N3S00      |
-| L3            |     1 | 2.7nH ±0.3nH inductor (0603) Murata LQG11A2N7S00      |
-| R1, R3        |     2 | 1k Ω ±5% resistors (0603) Kamaya RMC16102JT           |
-| R2            |     1 | 330 Ω ±5% resistor (0603) Kamaya RMC16331JT           |
-| R4            |     1 | 0 Ω resistor (0603) Kamaya RMC16000JT                 |
-| U1            |     1 | MAX2653EUA                                            |
-| None          |     1 | MAX2653 EV kit PC board                               |
-| None          |     1 | MAX2653 data sheet                                    |
-| None          |     1 | MAX2653 EV kit data sheet                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| DCSIN, DCSOUT | 1 | SMA connector (PC edge mount) EF Johnson 142-0701-801 |
+| L1 | 1 | 3.3nH ±0.3nH inductor (0603) Murata LQG11A3N3S00 |
+| L3 | 1 | 2.7nH ±0.3nH inductor (0603) Murata LQG11A2N7S00 |
+| R1, R3 | 2 | 1k Ω ±5% resistors (0603) Kamaya RMC16102JT |
+| R2 | 1 | 330 Ω ±5% resistor (0603) Kamaya RMC16331JT |
+| R4 | 1 | 0 Ω resistor (0603) Kamaya RMC16000JT |
+| U1 | 1 | MAX2653EUA |
+| None | 1 | MAX2653 EV kit PC board |
+| None | 1 | MAX2653 data sheet |
+| None | 1 | MAX2653 EV kit data sheet |
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                                                              |
-|-----------------------------|-------|------------------------------------------------------------------------------------------|
-| BAND, GAIN, GND, SHDN, VCC, |     5 | Test points Mouser 151-203                                                               |
-| C1, C5, C6, C12             |     4 | 220pF ±5% ceramic capacitors (0603) Murata GRM39COG221J050 or Taiyo Yuden UMK107CH221JZ  |
-| C2                          |     1 | 68pF ±5% ceramic capacitor (0603) Murata GRM39COG680J050 or Taiyo Yuden UMK107CH680JZ    |
-| C3                          |     1 | 5.6pF ±0.25pF ceramic capacitor (0603) Murata GRM39COG5R6C050                            |
-| C4                          |     1 | 1.1pF ±0.1pF ceramic capacitor (0603) Murata GRM40X7R105K010                             |
-| C7                          |     1 | 1.2pF ±0.1pF ceramic capacitor (0603) Murata GRM39COG1R2B050                             |
-| C8, C13                     |     0 | Not installed                                                                            |
-| C9                          |     1 | 1µF ±10% MAX ceramic capacitor (0805) Murata GRM39COG2R2B50 or Taiyo Yuden LMK212BJ105KG |
-| C10                         |     1 | 2.2pF ±0.1pF ceramic capacitor (0603) Murata GRM39COG2R2B050                             |
-| C11                         |     1 | 100pF ±5% ceramic capacitor (0603) Murata GRM39COG101J050 or Taiyo Yuden UMK107CH101JZ   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| BAND, GAIN, GND, SHDN, VCC, | 5 | Test points Mouser 151-203 |
+| C1, C5, C6, C12 | 4 | 220pF ±5% ceramic capacitors (0603) Murata GRM39COG221J050 or Taiyo Yuden UMK107CH221JZ |
+| C2 | 1 | 68pF ±5% ceramic capacitor (0603) Murata GRM39COG680J050 or Taiyo Yuden UMK107CH680JZ |
+| C3 | 1 | 5.6pF ±0.25pF ceramic capacitor (0603) Murata GRM39COG5R6C050 |
+| C4 | 1 | 1.1pF ±0.1pF ceramic capacitor (0603) Murata GRM40X7R105K010 |
+| C7 | 1 | 1.2pF ±0.1pF ceramic capacitor (0603) Murata GRM39COG1R2B050 |
+| C8, C13 | 0 | Not installed |
+| C9 | 1 | 1µF ±10% MAX ceramic capacitor (0805) Murata GRM39COG2R2B50 or Taiyo Yuden LMK212BJ105KG |
+| C10 | 1 | 2.2pF ±0.1pF ceramic capacitor (0603) Murata GRM39COG2R2B050 |
+| C11 | 1 | 100pF ±5% ceramic capacitor (0603) Murata GRM39COG101J050 or Taiyo Yuden UMK107CH101JZ |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                 |
-|---------------|-------|-------------------------------------------------------------|
-| C1, C7        |     2 | 100pF ±5% ceramic capacitors (0603) Murata GRM39COG101J50   |
-| C2            |     1 | 1.5pF ±0.1pF ceramic capacitor (0603) Murata GRM39COG1R5B50 |
-| C3            |     1 | 47pF ±5% ceramic capacitor (0603) Murata GRM39COG470J50     |
-| C4            |     1 | 1.0pF±0.1pF ceramic capacitor (0603) Murata GRM39COG010B50  |
-| C5, C8        |     0 | Not installed                                               |
-| C6            |     1 | 150pF ±5% ceramic capacitor (0805) Murata GRM40COG151J50    |
-| C9            |     1 | 2200pF ±5% ceramic capacitor (0603) Murata GRM39X7R222J50   |
-| C10           |     1 | 0.01µF ±5% ceramic capacitor (0603) Murata GRM39X7R103J50   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C7 | 2 | 100pF ±5% ceramic capacitors (0603) Murata GRM39COG101J50 |
+| C2 | 1 | 1.5pF ±0.1pF ceramic capacitor (0603) Murata GRM39COG1R5B50 |
+| C3 | 1 | 47pF ±5% ceramic capacitor (0603) Murata GRM39COG470J50 |
+| C4 | 1 | 1.0pF±0.1pF ceramic capacitor (0603) Murata GRM39COG010B50 |
+| C5, C8 | 0 | Not installed |
+| C6 | 1 | 150pF ±5% ceramic capacitor (0805) Murata GRM40COG151J50 |
+| C9 | 1 | 2200pF ±5% ceramic capacitor (0603) Murata GRM39X7R222J50 |
+| C10 | 1 | 0.01µF ±5% ceramic capacitor (0603) Murata GRM39X7R103J50 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

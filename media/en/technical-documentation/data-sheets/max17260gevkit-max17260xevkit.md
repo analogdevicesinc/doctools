@@ -20,8 +20,8 @@ The MAX17260G/MAX17260X EV kits include the Maxim DS91230+  USB  interface,  IC 
 
 ## MAX17260 EV Kit Files
 
-| FILE                        | DECRIPTION                                  |
-|-----------------------------|---------------------------------------------|
+| FILE | DECRIPTION |
+| - | - |
 | MAX17260_Vx_x_x_Install.exe | Installs all EV kit files on your computer. |
 
 Ordering Information appears at end of data sheet.
@@ -73,11 +73,11 @@ The RJ-11 connector provides all signal lines necessary for I 2 C communication 
 
 ## Table 1. Communication Line Solder Points
 
-| COMMUNICATION LINE   | CONNECTION POINT   |
-|----------------------|--------------------|
-| SDA                  | J11                |
-| SCL                  | J12                |
-| GND                  | J13                |
+| COMMUNICATION LINE | CONNECTION POINT |
+| - | - |
+| SDA | J11 |
+| SCL | J12 |
+| GND | J13 |
 
 Figure 1. MAX17260 Board Connections
 
@@ -109,12 +109,12 @@ Double click  the  MAX17260\_Vx\_x\_x Install.exe icon and the  installation  pr
 
 Table 2. Sense Resistor Selection for MAX17260
 
-| COMPONENT   | VALUE FOR CHIP SENSE   | VALUE FOR BOARD TRACE SENSE   |
-|-------------|------------------------|-------------------------------|
-| R3          | 0Ω                     | Not populated                 |
-| R4          | Not populated          | 0Ω                            |
-| R5          | Desired sense value    | Not populated                 |
-| R6          | Not populated          | 0Ω (R7 is trace resistor)     |
+| COMPONENT | VALUE FOR CHIP SENSE | VALUE FOR BOARD TRACE SENSE |
+| - | - | - |
+| R3 | 0Ω | Not populated |
+| R4 | Not populated | 0Ω |
+| R5 | Desired sense value | Not populated |
+| R6 | Not populated | 0Ω (R7 is trace resistor) |
 
 ## Program Tabs
 
@@ -264,11 +264,11 @@ Figure 8. New Battery Selector Panel
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE               |
-|----------------------------------------|--------------|-----------------------|
-| Murata Electronics North America, Inc. | 770-436-1300 | www.murata.com/en-us  |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com |
-| Vishay                                 | 402-563-6866 | www.vishay.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata.com/en-us |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX17260 when contacting these component suppliers.
 
@@ -276,8 +276,8 @@ Note: Indicate that you are using the MAX17260 when contacting these component s
 
 # Denotes RoHS compliant.
 
-| PART            | TYPE                 |
-|-----------------|----------------------|
+| PART | TYPE |
+| - | - |
 | MAX17260GEVKIT# | MAX17260SETD+ EV Kit |
 | MAX17260XEVKIT# | MAX17260SEWL+ EV Kit |
 
@@ -287,25 +287,25 @@ Note: Indicate that you are using the MAX17260 when contacting these component s
 
 ## MAX17260G EV Kit Bill of Materials
 
-| REF_DES                                                        | DNI/DNP                                                        | QTY                                                            | MFG PART #                                                     | MANUFACTURER                                                   | VALUE                                                          | DESCRIPTION                                                                                  | COMMENTS                                                       |
-|----------------------------------------------------------------|----------------------------------------------------------------|----------------------------------------------------------------|----------------------------------------------------------------|----------------------------------------------------------------|----------------------------------------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------------|
-| C1                                                             | 0                                                              | 1                                                              | GRM155R71A104JA01                                              | MURATA                                                         | 0.1UF                                                          | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 10V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=X7R    |                                                                |
-| C2                                                             | -                                                              | 1                                                              | GRM155R60J474KE19                                              | MURATA                                                         | 0.47UF                                                         | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.47UF; 6.3V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R  |                                                                |
-| D2                                                             | -                                                              | 1                                                              | LTST-C190CKT                                                   | LITE-ON ELECTRONICS INC.                                       | LTST-C190CKT                                                   | DIODE; LED; STANDARD; RED; SMT (0603); PIV=5.0V; IF=0.04A; -55 DEGC TO +85 DEGC              |                                                                |
-| D3-D5                                                          | -                                                              | 3                                                              | BZX384-C5V6                                                    | NXP                                                            | 5.6V                                                           | DIODE; ZNR; SMT (SOD-323); Vz=5.6V; Izm=0.000001A; -65 DEGC TO +150 DEGC                     |                                                                |
-| J1                                                             | -                                                              | 1                                                              | 95009-7661                                                     | MOLEX                                                          | 95009-7661                                                     | CONNECTOR; FEMALE; THROUGH HOLE; FLUSH MOUNT RJ-11 MODULAR JACK; RIGHT ANGLE; 6PINS          |                                                                |
-| J9                                                             | -                                                              | 1                                                              | PEC03SAAN                                                      | SULLINS ELECTRONICS CORP.                                      | PEC03SAAN                                                      | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC; |                                                                |
-| R3                                                             | -                                                              | 1                                                              | CRCW04020000Z0EDHP; RCS04020000Z0                              | VISHAY DRALORIC;VISHAY DALE                                    | 0                                                              | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.2W; THICK FILM                                          |                                                                |
-| R5, R15                                                        | -                                                              | 2                                                              | KRL1220E-M-R010-F                                              | SUSUMU CO LTD.                                                 | 0.01                                                           | RES; SMT (0805); 0.01; 1%; +/-50PPM/DEGC; 0.5W                                               |                                                                |
-| R11                                                            | -                                                              | 1                                                              | CRCW04021K00FK; RC0402FR-071KL                                 | VISHAY DALE;YAGEO PHICOMP                                      | 1K                                                             | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM                                          |                                                                |
-| R12, R13                                                       | -                                                              | 2                                                              | CRCW0402150RFK; 9C04021A1500FL                                 | VISHAY DALE;YAGEO                                              | 150                                                            | RESISTOR; 0402; 150 OHM; 1%; 100PPM; 0.0625W; THICK FILM                                     |                                                                |
-| RT1                                                            | -                                                              | 1                                                              | NCP15XH103F03RC                                                | MURATA                                                         | 10K                                                            | THERMISTOR; SMT (0402); THICK FILM (NICKEL PLATED); 10K; TOL=+/-1%                           |                                                                |
-| U1                                                             | -                                                              | 1                                                              | MAX17260SETD+                                                  | MAXIM                                                          | MAX17260SETD+                                                  | EVKIT PART - IC; MAX17260SETD+; PACKAGE OUTLINE: 21-0137; LAND PATTERN: 90-0063              |                                                                |
-| PCB                                                            | -                                                              | 1                                                              | MAX17260GTDFN                                                  | MAXIM                                                          | PCB                                                            | PCB:MAX17260GTDFN                                                                            |                                                                |
-| MOD1                                                           | DNI                                                            | 1                                                              | 89-91230+000                                                   | MAXIM                                                          | 89-91230+000                                                   | MODULE; DS91230 CONNECTOR EVAL KIT+                                                          | COMMUNICATION INTERFACE KIT                                    |
-| R4                                                             | DNP                                                            | 0                                                              | CRCW04020000Z0EDHP; RCS04020000Z0                              | VISHAY DRALORIC;VISHAY DALE                                    | 0                                                              | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.2W; THICK FILM                                          |                                                                |
-| R6                                                             | DNP                                                            | 0                                                              | CRCW08050000ZS; ERJ-6GEY0R00V; RC2012J000; RMCF0805ZT0R00      | DIGI-KEY                                                       | 0                                                              | RESISTOR; 0805; 0 OHM; JUMPER; 0.125W; THICK FILM                                            |                                                                |
-| NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE                               | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE |
+| REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - |
+| C1 | 0 | 1 | GRM155R71A104JA01 | MURATA | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 10V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| C2 | - | 1 | GRM155R60J474KE19 | MURATA | 0.47UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.47UF; 6.3V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R |  |
+| D2 | - | 1 | LTST-C190CKT | LITE-ON ELECTRONICS INC. | LTST-C190CKT | DIODE; LED; STANDARD; RED; SMT (0603); PIV=5.0V; IF=0.04A; -55 DEGC TO +85 DEGC |  |
+| D3-D5 | - | 3 | BZX384-C5V6 | NXP | 5.6V | DIODE; ZNR; SMT (SOD-323); Vz=5.6V; Izm=0.000001A; -65 DEGC TO +150 DEGC |  |
+| J1 | - | 1 | 95009-7661 | MOLEX | 95009-7661 | CONNECTOR; FEMALE; THROUGH HOLE; FLUSH MOUNT RJ-11 MODULAR JACK; RIGHT ANGLE; 6PINS |  |
+| J9 | - | 1 | PEC03SAAN | SULLINS ELECTRONICS CORP. | PEC03SAAN | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC; |  |
+| R3 | - | 1 | CRCW04020000Z0EDHP; RCS04020000Z0 | VISHAY DRALORIC;VISHAY DALE | 0 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.2W; THICK FILM |  |
+| R5, R15 | - | 2 | KRL1220E-M-R010-F | SUSUMU CO LTD. | 0.01 | RES; SMT (0805); 0.01; 1%; +/-50PPM/DEGC; 0.5W |  |
+| R11 | - | 1 | CRCW04021K00FK; RC0402FR-071KL | VISHAY DALE;YAGEO PHICOMP | 1K | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM |  |
+| R12, R13 | - | 2 | CRCW0402150RFK; 9C04021A1500FL | VISHAY DALE;YAGEO | 150 | RESISTOR; 0402; 150 OHM; 1%; 100PPM; 0.0625W; THICK FILM |  |
+| RT1 | - | 1 | NCP15XH103F03RC | MURATA | 10K | THERMISTOR; SMT (0402); THICK FILM (NICKEL PLATED); 10K; TOL=+/-1% |  |
+| U1 | - | 1 | MAX17260SETD+ | MAXIM | MAX17260SETD+ | EVKIT PART - IC; MAX17260SETD+; PACKAGE OUTLINE: 21-0137; LAND PATTERN: 90-0063 |  |
+| PCB | - | 1 | MAX17260GTDFN | MAXIM | PCB | PCB:MAX17260GTDFN |  |
+| MOD1 | DNI | 1 | 89-91230+000 | MAXIM | 89-91230+000 | MODULE; DS91230 CONNECTOR EVAL KIT+ | COMMUNICATION INTERFACE KIT |
+| R4 | DNP | 0 | CRCW04020000Z0EDHP; RCS04020000Z0 | VISHAY DRALORIC;VISHAY DALE | 0 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.2W; THICK FILM |  |
+| R6 | DNP | 0 | CRCW08050000ZS; ERJ-6GEY0R00V; RC2012J000; RMCF0805ZT0R00 | DIGI-KEY | 0 | RESISTOR; 0805; 0 OHM; JUMPER; 0.125W; THICK FILM |  |
+| NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE |
 
 Evaluates: MAX17260
 
@@ -343,25 +343,25 @@ MAX17260G EV Kit PCB Layout-Bottom Layer
 
 ## MAX17260X EV Kit Bill of Materials
 
-| REF_DES                                                        | DNI/DNP                                                        | QTY                                                            | MFG PART #                                                     | MANUFACTURER                                                   | VALUE                                                          | DESCRIPTION                                                                                  | COMMENTS                                                       |
-|----------------------------------------------------------------|----------------------------------------------------------------|----------------------------------------------------------------|----------------------------------------------------------------|----------------------------------------------------------------|----------------------------------------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------------|
-| C1                                                             | -                                                              | 1                                                              | GRM155R71A104JA01                                              | MURATA                                                         | 0.1UF                                                          | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 10V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=X7R    |                                                                |
-| C2                                                             | -                                                              | 1                                                              | GRM155R60J474KE19                                              | MURATA                                                         | 0.47UF                                                         | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.47UF; 6.3V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R  |                                                                |
-| D2                                                             | -                                                              | 1                                                              | LTST-C190CKT                                                   | LITE-ON ELECTRONICS INC.                                       | LTST-C190CKT                                                   | DIODE; LED; STANDARD; RED; SMT (0603); PIV=5.0V; IF=0.04A; -55 DEGC TO +85 DEGC              |                                                                |
-| D3-D5                                                          | -                                                              | 3                                                              | BZX384-C5V6                                                    | NXP                                                            | 5.6V                                                           | DIODE; ZNR; SMT (SOD-323); Vz=5.6V; Izm=0.000001A; -65 DEGC TO +150 DEGC                     |                                                                |
-| J1                                                             | -                                                              | 1                                                              | 95009-7661                                                     | MOLEX                                                          | 95009-7661                                                     | CONNECTOR; FEMALE; THROUGH HOLE; FLUSH MOUNT RJ-11 MODULAR JACK; RIGHT ANGLE; 6PINS          |                                                                |
-| J9                                                             | -                                                              | 1                                                              | PEC03SAAN                                                      | SULLINS ELECTRONICS CORP.                                      | PEC03SAAN                                                      | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC; |                                                                |
-| R3                                                             | -                                                              | 1                                                              | CRCW04020000Z0EDHP; RCS04020000Z0                              | VISHAY DRALORIC;VISHAY DALE                                    | 0                                                              | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.2W; THICK FILM                                          |                                                                |
-| R5, R15                                                        | -                                                              | 2                                                              | KRL1220E-M-R010-F                                              | SUSUMU CO LTD.                                                 | 0.01                                                           | RES; SMT (0805); 0.01; 1%; +/-50PPM/DEGC; 0.5W                                               |                                                                |
-| R11                                                            | -                                                              | 1                                                              | CRCW04021K00FK; RC0402FR-071KL                                 | VISHAY DALE;YAGEO PHICOMP                                      | 1K                                                             | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM                                          |                                                                |
-| R12, R13                                                       | -                                                              | 2                                                              | CRCW0402150RFK; 9C04021A1500FL                                 | VISHAY DALE;YAGEO                                              | 150                                                            | RESISTOR; 0402; 150 OHM; 1%; 100PPM; 0.0625W; THICK FILM                                     |                                                                |
-| RT1                                                            | -                                                              | 1                                                              | NCP15XH103F03RC                                                | MURATA                                                         | 10K                                                            | THERMISTOR; SMT (0402); THICK FILM (NICKEL PLATED); 10K; TOL=+/-1%                           |                                                                |
-| U1                                                             | -                                                              | 1                                                              | MAX17260SEWL+                                                  | MAXIM                                                          | MAX17260SEWL+                                                  | EVKIT PART - IC; MAX17260SEWL+; PACKAGE OUTLINE: 21-100168; PACKAGE CODE: W91G1+2            |                                                                |
-| PCB                                                            | -                                                              | 1                                                              | MAX17260X_WLP_REVB                                             | MAXIM                                                          | PCB                                                            | PCB:MAX17260X_WLP_REVB                                                                       |                                                                |
-| MOD1                                                           | DNI                                                            | 1                                                              | 89-91230+000                                                   | MAXIM                                                          | 89-91230+000                                                   | MODULE; DS91230 CONNECTOR EVAL KIT+                                                          | COMMUNICATION INTERFACE KIT                                    |
-| R4                                                             | DNP                                                            | 0                                                              | CRCW04020000Z0EDHP; RCS04020000Z0                              | VISHAY DRALORIC;VISHAY DALE                                    | 0                                                              | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.2W; THICK FILM                                          |                                                                |
-| R6                                                             | DNP                                                            | 0                                                              | CRCW08050000ZS; ERJ-6GEY0R00V; RC2012J000; RMCF0805ZT0R00      | DIGI-KEY                                                       | 0                                                              | RESISTOR; 0805; 0 OHM; JUMPER; 0.125W; THICK FILM                                            |                                                                |
-| NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE                               | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE |
+| REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - |
+| C1 | - | 1 | GRM155R71A104JA01 | MURATA | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 10V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| C2 | - | 1 | GRM155R60J474KE19 | MURATA | 0.47UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.47UF; 6.3V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R |  |
+| D2 | - | 1 | LTST-C190CKT | LITE-ON ELECTRONICS INC. | LTST-C190CKT | DIODE; LED; STANDARD; RED; SMT (0603); PIV=5.0V; IF=0.04A; -55 DEGC TO +85 DEGC |  |
+| D3-D5 | - | 3 | BZX384-C5V6 | NXP | 5.6V | DIODE; ZNR; SMT (SOD-323); Vz=5.6V; Izm=0.000001A; -65 DEGC TO +150 DEGC |  |
+| J1 | - | 1 | 95009-7661 | MOLEX | 95009-7661 | CONNECTOR; FEMALE; THROUGH HOLE; FLUSH MOUNT RJ-11 MODULAR JACK; RIGHT ANGLE; 6PINS |  |
+| J9 | - | 1 | PEC03SAAN | SULLINS ELECTRONICS CORP. | PEC03SAAN | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC; |  |
+| R3 | - | 1 | CRCW04020000Z0EDHP; RCS04020000Z0 | VISHAY DRALORIC;VISHAY DALE | 0 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.2W; THICK FILM |  |
+| R5, R15 | - | 2 | KRL1220E-M-R010-F | SUSUMU CO LTD. | 0.01 | RES; SMT (0805); 0.01; 1%; +/-50PPM/DEGC; 0.5W |  |
+| R11 | - | 1 | CRCW04021K00FK; RC0402FR-071KL | VISHAY DALE;YAGEO PHICOMP | 1K | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM |  |
+| R12, R13 | - | 2 | CRCW0402150RFK; 9C04021A1500FL | VISHAY DALE;YAGEO | 150 | RESISTOR; 0402; 150 OHM; 1%; 100PPM; 0.0625W; THICK FILM |  |
+| RT1 | - | 1 | NCP15XH103F03RC | MURATA | 10K | THERMISTOR; SMT (0402); THICK FILM (NICKEL PLATED); 10K; TOL=+/-1% |  |
+| U1 | - | 1 | MAX17260SEWL+ | MAXIM | MAX17260SEWL+ | EVKIT PART - IC; MAX17260SEWL+; PACKAGE OUTLINE: 21-100168; PACKAGE CODE: W91G1+2 |  |
+| PCB | - | 1 | MAX17260X_WLP_REVB | MAXIM | PCB | PCB:MAX17260X_WLP_REVB |  |
+| MOD1 | DNI | 1 | 89-91230+000 | MAXIM | 89-91230+000 | MODULE; DS91230 CONNECTOR EVAL KIT+ | COMMUNICATION INTERFACE KIT |
+| R4 | DNP | 0 | CRCW04020000Z0EDHP; RCS04020000Z0 | VISHAY DRALORIC;VISHAY DALE | 0 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.2W; THICK FILM |  |
+| R6 | DNP | 0 | CRCW08050000ZS; ERJ-6GEY0R00V; RC2012J000; RMCF0805ZT0R00 | DIGI-KEY | 0 | RESISTOR; 0805; 0 OHM; JUMPER; 0.125W; THICK FILM |  |
+| NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT POPULATE |
 
 │
 
@@ -401,9 +401,9 @@ MAX17260X EV Kit PCB Layout-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 05/18           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 05/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

@@ -85,18 +85,18 @@ The  EN1-EN3  jumpers  are  used  to  enable  or  disable OUT1-OUT3, respectivel
 
 ## Table 1. Operation Mode (SYNC1)
 
-| SHUNT POSITION                                    | MODE                          |
-|---------------------------------------------------|-------------------------------|
-| ON                                                | FPWM                          |
-| OFF                                               | Skip                          |
+| SHUNT POSITION | MODE |
+| - | - |
+| ON | FPWM |
+| OFF | Skip |
 | OFF (an external clock connected to SYNC PCB pad) | Synchronize to external clock |
 
 ## Table 2. Enable Control (EN1 -EN3)
 
-| SHUNT POSITION   | MODE             |
-|------------------|------------------|
-| ON               | Normal operation |
-| OFF              | Shutdown         |
+| SHUNT POSITION | MODE |
+| - | - |
+| ON | Normal operation |
+| OFF | Shutdown |
 
 │
 
@@ -118,15 +118,15 @@ The EV kit features a programmable windowed watchdog that  asserts RESET\_ low  
 
 ## Table 3. Watchdog Control (WDS)
 
-| SHUNT POSITION   | MODE             |
-|------------------|------------------|
-| ON               | Disable watchdog |
-| OFF              | Enable watchdog  |
+| SHUNT POSITION | MODE |
+| - | - |
+| ON | Disable watchdog |
+| OFF | Enable watchdog |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20419EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -137,28 +137,28 @@ The EV kit features a programmable windowed watchdog that  asserts RESET\_ low  
 
 ## MAX20419 EV Kit Component List
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                                                     |
-|--------------------------|-------|-------------------------------------------------------------------------------------------------|
-| C1                       |     1 | 10μF 16V X6S Ceramic Capacitor (0805) Murata GRT21BC81C106KE01L                                 |
-| C2, C3                   |     2 | 47μF 4V X6S Ceramic Capacitor (0805) Murata GRT21BC80G476ME13L                                  |
-| C4                       |     1 | 47μF 16V Aluminum Capacitor Panasonic EEEFC1C470P                                               |
-| C5, C6                   |     2 | 4.7μF 16V X7R Ceramic Capacitor (1206) TDK CGA5L3X7R1C475K160AB                                 |
-| C7                       |     1 | 1μF 16V X7R Ceramic Capacitor (0603) TDK C1608X7R1C105K080AC                                    |
-| C9, C13                  |     2 | Not Installed (0603)                                                                            |
-| C10, C14                 |     1 | Not Installed (0805)                                                                            |
-| C11                      |     1 | 4.7μF 16V X6S Ceramic Capacitor (0603) Murata GRT188C81C475ME13D                                |
-| C12                      |     1 | 1nF 50V X7R Ceramic Capacitor (0603) TDK CGA3E2X7R1H102K080AA                                   |
-| EN1, EN2, EN3, SYNC, WDS |     5 | 2-Pin Header 0.1' Sullins: PEC36SAAN or Equivalent                                              |
-| --                       |     5 | Shunt, 2 POSITION Sullins: STC02SYAN or Equivalent                                              |
-| L1                       |     1 | 2.2μH Inductor TDK TFM252012ALMB2R2MTAA                                                         |
-| L2, L3                   |     2 | 1μH Inductor TDK TFM252012ALMA1R0MTAA                                                           |
-| R1                       |     1 | 10Ω 1% Resistor (0603)                                                                          |
-| R8, R9, R10, R11         |     6 | 20kΩ 1% Resistor (0603)                                                                         |
-| R2, R4, R6, R7           |     2 | 0Ω 1% Resistor (0603)                                                                           |
-| R3, R5, R12              |     0 | Not Installed (0603)                                                                            |
-| U1                       |     1 | 2.2MHz Sync Boost and Dual Step-Down Converter PMIC Maxim MAX20419ATGB/V+ (TQFN 4mm×4mm×0.75mm) |
-| --                       |     1 | PCB: MAX2001419 Evaluation Kit+                                                                 |
-| --                       |    14 | Test Point without Base Keystone Electronics 5020                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10μF 16V X6S Ceramic Capacitor (0805) Murata GRT21BC81C106KE01L |
+| C2, C3 | 2 | 47μF 4V X6S Ceramic Capacitor (0805) Murata GRT21BC80G476ME13L |
+| C4 | 1 | 47μF 16V Aluminum Capacitor Panasonic EEEFC1C470P |
+| C5, C6 | 2 | 4.7μF 16V X7R Ceramic Capacitor (1206) TDK CGA5L3X7R1C475K160AB |
+| C7 | 1 | 1μF 16V X7R Ceramic Capacitor (0603) TDK C1608X7R1C105K080AC |
+| C9, C13 | 2 | Not Installed (0603) |
+| C10, C14 | 1 | Not Installed (0805) |
+| C11 | 1 | 4.7μF 16V X6S Ceramic Capacitor (0603) Murata GRT188C81C475ME13D |
+| C12 | 1 | 1nF 50V X7R Ceramic Capacitor (0603) TDK CGA3E2X7R1H102K080AA |
+| EN1, EN2, EN3, SYNC, WDS | 5 | 2-Pin Header 0.1' Sullins: PEC36SAAN or Equivalent |
+| -- | 5 | Shunt, 2 POSITION Sullins: STC02SYAN or Equivalent |
+| L1 | 1 | 2.2μH Inductor TDK TFM252012ALMB2R2MTAA |
+| L2, L3 | 2 | 1μH Inductor TDK TFM252012ALMA1R0MTAA |
+| R1 | 1 | 10Ω 1% Resistor (0603) |
+| R8, R9, R10, R11 | 6 | 20kΩ 1% Resistor (0603) |
+| R2, R4, R6, R7 | 2 | 0Ω 1% Resistor (0603) |
+| R3, R5, R12 | 0 | Not Installed (0603) |
+| U1 | 1 | 2.2MHz Sync Boost and Dual Step-Down Converter PMIC Maxim MAX20419ATGB/V+ (TQFN 4mm×4mm×0.75mm) |
+| -- | 1 | PCB: MAX2001419 Evaluation Kit+ |
+| -- | 14 | Test Point without Base Keystone Electronics 5020 |
 
 │
 
@@ -196,9 +196,9 @@ MAX20419 EV Kit Component Placement Guide---Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

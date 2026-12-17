@@ -17,29 +17,29 @@ The MAX1110 EV kit and EV system can also be used to evaluate the MAX1112, which
 
 ## MAX1110 EV System \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| PART             |   QTY | DESCRIPTION            |
-|------------------|-------|------------------------|
-| MAX1110EVKIT-DIP |     1 | MAX1110 evaluation kit |
-| 68L11DMODULE     |     1 | 68L11D µC module       |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1110EVKIT-DIP | 1 | MAX1110 evaluation kit |
+| 68L11DMODULE | 1 | 68L11D µC module |
 
 ## MAX1110 EV Kit \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                             |
-|---------------|-------|-----------------------------------------|
-| C1-C8         |     8 | 0.01µF ceramic capacitors               |
-| C9, C11       |     2 | 4.7µF, 10V tantalum capacitors          |
-| C10           |     1 | 0.1µF ceramic capacitor                 |
-| J1            |     1 | 2x20 right-angle socket                 |
-| J2            |     1 | 8-pin header                            |
-| JU1, JU2, JU3 |     3 | 2-pin jumper blocks                     |
-| JU4           |     1 | 3-pin jumper block                      |
-| JU5           |     0 | Open                                    |
-| R1-R8         |     8 | 10k Ω , 5% resistors                    |
-| R9            |     1 | 10 Ω , 5% resistor                      |
-| U1 U1         |     1 | Maxim MAX1110CPP                        |
-| U1 U1         |     1 | 20-pin socket                           |
-| None          |     1 | PC board                                |
-| None          |     1 | Software disk, 'MAX1110 EVALUATION KIT' |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C8 | 8 | 0.01µF ceramic capacitors |
+| C9, C11 | 2 | 4.7µF, 10V tantalum capacitors |
+| C10 | 1 | 0.1µF ceramic capacitor |
+| J1 | 1 | 2x20 right-angle socket |
+| J2 | 1 | 8-pin header |
+| JU1, JU2, JU3 | 3 | 2-pin jumper blocks |
+| JU4 | 1 | 3-pin jumper block |
+| JU5 | 0 | Open |
+| R1-R8 | 8 | 10k Ω , 5% resistors |
+| R9 | 1 | 10 Ω , 5% resistor |
+| U1 U1 | 1 | Maxim MAX1110CPP |
+| U1 U1 | 1 | 20-pin socket |
+| None | 1 | PC board |
+| None | 1 | Software disk, 'MAX1110 EVALUATION KIT' |
 
 Windows is a registered trademark of Microsoft Corp.
 
@@ -51,10 +51,10 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART             | TEMP. RANGE   | BOARD TYPE    |
-|------------------|---------------|---------------|
-| MAX1110EVKIT-DIP | 0°C to +70°C  | Surface Mount |
-| MAX1110EVL11-DIP | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX1110EVKIT-DIP | 0°C to +70°C | Surface Mount |
+| MAX1110EVL11-DIP | 0°C to +70°C | Surface Mount |
 
 ## \_\_\_\_\_MAX1110 Stand-Alone EV Kit
 
@@ -126,19 +126,19 @@ C9 and C11 are 4.7µF bypass capacitors for the reference and the power supply. 
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | STATE   | FUNCTION                                                              |
-|----------|---------|-----------------------------------------------------------------------|
-| JU1      | open    | Use an external user-supplied refer- ence.                            |
-| JU1      | closed  | Use the internal reference (REFIN is connected to REFOUT).            |
-| JU2      | open    | Analog common voltage must be set by user.                            |
-| JU2      | closed  | Analog common (COM) = GND.                                            |
-| JU3      | open    | SHDN is allowed to float or be driven by JU4.                         |
-| JU3      | closed  | SHDN is driven by the µC module.                                      |
-| JU4      | open    | MAX1110 is active with internal reference enabled.                    |
-| JU4      | 1-2     | SHDN = V DD ; MAX1110 is active with internal reference disabled.     |
-| JU4      | 2-3     | SHDN = GND; MAX1110 is inactive.                                      |
-| JU5      | closed  | Current-sense jumper. The MAX1110 draws its power through this trace. |
-| JU5      | open    | Do not operate kit with JU5 open.                                     |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| JU1 | open | Use an external user-supplied refer- ence. |
+| JU1 | closed | Use the internal reference (REFIN is connected to REFOUT). |
+| JU2 | open | Analog common voltage must be set by user. |
+| JU2 | closed | Analog common (COM) = GND. |
+| JU3 | open | SHDN is allowed to float or be driven by JU4. |
+| JU3 | closed | SHDN is driven by the µC module. |
+| JU4 | open | MAX1110 is active with internal reference enabled. |
+| JU4 | 1-2 | SHDN = V DD ; MAX1110 is active with internal reference disabled. |
+| JU4 | 2-3 | SHDN = GND; MAX1110 is inactive. |
+| JU5 | closed | Current-sense jumper. The MAX1110 draws its power through this trace. |
+| JU5 | open | Do not operate kit with JU5 open. |
 
 <!-- image -->
 
@@ -148,13 +148,13 @@ The EV kit has an RC filter on each input with a time constant of approximately 
 
 ## Table 2. Default Jumper Settings
 
-| JUMPER   | STATE   | FUNCTION                                                   |
-|----------|---------|------------------------------------------------------------|
-| JU1      | closed  | Use the internal reference (REFIN is connected to REFOUT). |
-| JU2      | closed  | COM = GND.                                                 |
-| JU3      | open    | SHDN is allowed to float or be driven by JU4.              |
-| JU4      | open    | MAX1110 is active with internal refer- ence enabled.       |
-| JU5      | closed  | The MAX1110 draws its power through this trace.            |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| JU1 | closed | Use the internal reference (REFIN is connected to REFOUT). |
+| JU2 | closed | COM = GND. |
+| JU3 | open | SHDN is allowed to float or be driven by JU4. |
+| JU4 | open | MAX1110 is active with internal refer- ence enabled. |
+| JU5 | closed | The MAX1110 draws its power through this trace. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -5,12 +5,12 @@ The MAX5079 evaluation kit (EV kit) demonstrates the functionality of the MAX507
 
 The MAX5079 controllers on the EV kit monitor the respective input voltages at VIN1 and VIN2 with respect to  the  power bus voltage VBUS. When the VIN\_ voltage rises above the VBUS voltage, the MOSFET is quickly turned on. If either VIN\_ power-supply voltage falls below VBUS, the MAX5079 discharges the MOSFET gate with 2A (typ) sink current and turns off the MOSFET within 200ns (typ), effectively isolating the bus.
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                                   |
-|-----------------|-------|-----------------------------------------------------------------------------------------------|
-| C1, C7, C8      |     3 | 1000µF ± 20%, 16V electrolytic capacitors (12.5mm x 13.5mm) Sanyo 16CV1000FH                  |
-| C2, C6, C9, C13 |     4 | 0.47µF ± 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C474K                            |
-| C3, C10         |     2 | 0.01µF ± 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H103K or Taiyo Yuden UMK107B103K |
-| C4, C11         |     2 | 0.047µF ± 10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E473K or Murata GRM188R71E473K  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C7, C8 | 3 | 1000µF ± 20%, 16V electrolytic capacitors (12.5mm x 13.5mm) Sanyo 16CV1000FH |
+| C2, C6, C9, C13 | 4 | 0.47µF ± 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C474K |
+| C3, C10 | 2 | 0.01µF ± 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H103K or Taiyo Yuden UMK107B103K |
+| C4, C11 | 2 | 0.047µF ± 10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E473K or Murata GRM188R71E473K |
 
 <!-- image -->
 
@@ -28,20 +28,20 @@ The MAX5079 controllers on the EV kit monitor the respective input voltages at V
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX5079EVKIT | 0 ° C to +70 ° C | 14 TSSOP     |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX5079EVKIT | 0 ° C to +70 ° C | 14 TSSOP |
 
 ## Component List
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                 |
-|-----------------|-------|-----------------------------------------------------------------------------|
-| C5, C12         |     2 | 22µF ± 10%, 16V X5R ceramic capacitors (1210) TDK C3225X5R1C226K            |
-| C14, C15        |     2 | 0.22µF ± 10%, 16V X7R ceramic capacitors (0805) Taiyo Yuden EMK212BJ224KG   |
-| J1              |     1 | 5mm oscilloscope jack                                                       |
-| JU1, JU2        |     2 | 3-pin headers                                                               |
-| N1-N4           |     4 | 30V, 75A n-channel MOSFETs (D2PAK) Vishay SUB75N03-04 or Fairchild FDB7045L |
-| R1, R2, R9, R10 |     4 | 10k Ω ± 5% resistors (0603)                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C5, C12 | 2 | 22µF ± 10%, 16V X5R ceramic capacitors (1210) TDK C3225X5R1C226K |
+| C14, C15 | 2 | 0.22µF ± 10%, 16V X7R ceramic capacitors (0805) Taiyo Yuden EMK212BJ224KG |
+| J1 | 1 | 5mm oscilloscope jack |
+| JU1, JU2 | 2 | 3-pin headers |
+| N1-N4 | 4 | 30V, 75A n-channel MOSFETs (D2PAK) Vishay SUB75N03-04 or Fairchild FDB7045L |
+| R1, R2, R9, R10 | 4 | 10k Ω ± 5% resistors (0603) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -51,36 +51,36 @@ Maxim Integrated Products
 
 ## MAX5079 Evaluation Kit
 
-| DESIGNATION      |   QTY | DESCRIPTION                     |
-|------------------|-------|---------------------------------|
-| R3, R11          |     2 | 43.2k Ω ± 1% resistors (0603)   |
-| R4, R6, R12, R14 |     4 | 12.1k Ω ± 1% resistors (0603)   |
-| R5, R13          |     2 | 255k Ω ± 1% resistors (0603)    |
-| R7, R15          |     0 | Not installed, resistors (0603) |
-| R8, R16          |     2 | 3.92k Ω ± 1% resistors (0603)   |
-| R17, R19         |     2 | 0 Ω ± 5% resistors (1206)       |
-| R18, R20         |     2 | 330 Ω ± 5% resistors (1206)     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R3, R11 | 2 | 43.2k Ω ± 1% resistors (0603) |
+| R4, R6, R12, R14 | 4 | 12.1k Ω ± 1% resistors (0603) |
+| R5, R13 | 2 | 255k Ω ± 1% resistors (0603) |
+| R7, R15 | 0 | Not installed, resistors (0603) |
+| R8, R16 | 2 | 3.92k Ω ± 1% resistors (0603) |
+| R17, R19 | 2 | 0 Ω ± 5% resistors (1206) |
+| R18, R20 | 2 | 330 Ω ± 5% resistors (1206) |
 
 ## Component List (continued)
 
-| DESIGNATION                     |   QTY | DESCRIPTION                         |
-|---------------------------------|-------|-------------------------------------|
-| SW1, SW2                        |     2 | Momentary contact switches          |
-| U1, U2                          |     2 | MAX5079EUD (14-pin TSSOP)           |
-| VIN1, VIN2, VBUS, GND, GND, GND |     6 | Noninsulated banana-jack connectors |
-| None                            |     2 | Shunts (JU1, JU2)                   |
-| None                            |     1 | MAX5079 EV kit PC board             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| SW1, SW2 | 2 | Momentary contact switches |
+| U1, U2 | 2 | MAX5079EUD (14-pin TSSOP) |
+| VIN1, VIN2, VBUS, GND, GND, GND | 6 | Noninsulated banana-jack connectors |
+| None | 2 | Shunts (JU1, JU2) |
+| None | 1 | MAX5079 EV kit PC board |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | FAX          | WEBSITE               |
-|-------------------------|--------------|--------------|-----------------------|
-| Fairchild               | 888-522-5372 | -            | www.fairchildsemi.com |
-| Murata                  | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Sanyo Electronic Device | 619-661-6322 | 619-661-1055 | www.sanyodevice.com   |
-| Taiyo Yuden             | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK                     | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Vishay                  | -            | -            | www.vishay.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Fairchild | 888-522-5372 | - | www.fairchildsemi.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Sanyo Electronic Device | 619-661-6322 | 619-661-1055 | www.sanyodevice.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Vishay | - | - | www.vishay.com |
 
 Note: Indicate that you are using the MAX5079 when contacting these component suppliers.
 
@@ -153,10 +153,10 @@ When monitoring AUXIN\_, it is recommended to reconfigure the external undervolt
 
 Table 1. Jumper JU1 Configuration
 
-| SHUNT POSITION   | EV KIT FUNCTION                             |
-|------------------|---------------------------------------------|
-| 1-2              | External UVLO monitors AUXIN1 input voltage |
-| 2-3 (Default)    | External UVLO monitors VIN1 input voltage   |
+| SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| 1-2 | External UVLO monitors AUXIN1 input voltage |
+| 2-3 (Default) | External UVLO monitors VIN1 input voltage |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -164,10 +164,10 @@ Table 1. Jumper JU1 Configuration
 
 ## Table 2. Jumper JU2 Configuration
 
-| SHUNT POSITION   | EV KIT FUNCTION                             |
-|------------------|---------------------------------------------|
-| 1-2              | External UVLO monitors AUXIN2 input voltage |
-| 2-3 (Default)    | External UVLO monitors VIN2 input voltage   |
+| SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| 1-2 | External UVLO monitors AUXIN2 input voltage |
+| 2-3 (Default) | External UVLO monitors VIN2 input voltage |
 
 ## Overvoltage Threshold
 
@@ -199,12 +199,12 @@ The MAX5079 EV kit provides output PGOOD\_ and OVP\_ fault signals to indicate f
 
 Table 3. MAX5079 EV Kit Fault Modes
 
-| FAULT MODE                                                            | EV KIT CONDITIONS (TYPICAL VALUES)                                                          | MOSFET   | PGOOD_ OUPUT   | OVP_ OUTPUT   | OVP_ LATCHING   |
-|-----------------------------------------------------------------------|---------------------------------------------------------------------------------------------|----------|----------------|---------------|-----------------|
-| Undervoltage                                                          | V IN_ ≤ 3.0V and AUXIN_ ≤ 2.75V                                                             | Off      | Low            | V BUS         | No              |
-| Overvoltage                                                           | V BUS ≥ 13.2V and V IN_ > V BUS                                                             | Off      | Low            | Low           | Yes             |
-| Normal Operation After and Overvoltage Condition (No Power Recycling) | V IN_ > 3.0V or AUXIN_>2.75V and V BUS ≤ 12V                                                | On       | V BUS          | Low           | Yes             |
-| Reverse Voltage                                                       | V IN_ - V BUS < -50mV (blanking time >50ns) or V IN_ - V BUS < -12.5mV (blanking time >5ms) | Off      | V BUS          | V BUS         | No              |
+| FAULT MODE | EV KIT CONDITIONS (TYPICAL VALUES) | MOSFET | PGOOD_ OUPUT | OVP_ OUTPUT | OVP_ LATCHING |
+| - | - | - | - | - | - |
+| Undervoltage | V IN_ ≤ 3.0V and AUXIN_ ≤ 2.75V | Off | Low | V BUS | No |
+| Overvoltage | V BUS ≥ 13.2V and V IN_ > V BUS | Off | Low | Low | Yes |
+| Normal Operation After and Overvoltage Condition (No Power Recycling) | V IN_ > 3.0V or AUXIN_>2.75V and V BUS ≤ 12V | On | V BUS | Low | Yes |
+| Reverse Voltage | V IN_ - V BUS < -50mV (blanking time >50ns) or V IN_ - V BUS < -12.5mV (blanking time >5ms) | Off | V BUS | V BUS | No |
 
 <!-- image -->
 

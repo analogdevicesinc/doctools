@@ -60,18 +60,18 @@ The EV kit is a fully assembled and tested surface-mount board. Follow the steps
 
 ## Table 1. Default Jumper Settings (JU1-JU10)
 
-| JUMPER   | SHUNT POSITION   | FUNCTION                                                     |
-|----------|------------------|--------------------------------------------------------------|
-| JU1      | PCB short        | Connects XOUT to the Y1 crystal.                             |
-| JU2      | PCB short        | Connects XIN to the Y1 crystal.                              |
-| JU3      | PCB open         | Connects XOUT to INT_3V3.                                    |
-| JU4      | 1-3              | Selects BUS, SYS, or V DD as the LED indicator power source. |
-| JU5      | PCB short        | Shorts DGND andAGND together. Do not disconnect.             |
-| JU6      | 1-2              | Selects the logic level for ENU_EN_HW .                      |
-| JU7      | 1-2              | Selects the logic level for STDB_EN_HW .                     |
-| JU8      | 1-2              | Selects the logic level for CEN.                             |
-| JU9      | 1-2              | Selects the logic level for IBUS_DEF.                        |
-| JU10     | PCB open         | Connects XIN to AGND.                                        |
+| JUMPER | SHUNT POSITION | FUNCTION |
+| - | - | - |
+| JU1 | PCB short | Connects XOUT to the Y1 crystal. |
+| JU2 | PCB short | Connects XIN to the Y1 crystal. |
+| JU3 | PCB open | Connects XOUT to INT_3V3. |
+| JU4 | 1-3 | Selects BUS, SYS, or V DD as the LED indicator power source. |
+| JU5 | PCB short | Shorts DGND andAGND together. Do not disconnect. |
+| JU6 | 1-2 | Selects the logic level for ENU_EN_HW . |
+| JU7 | 1-2 | Selects the logic level for STDB_EN_HW . |
+| JU8 | 1-2 | Selects the logic level for CEN. |
+| JU9 | 1-2 | Selects the logic level for IBUS_DEF. |
+| JU10 | PCB open | Connects XIN to AGND. |
 
 Windows is a registered trademark and registered service mark of Microsoft Corporation.
 
@@ -161,17 +161,17 @@ The Smart Power Selector seamlessly distributes power between  the  external  ad
 
 ## Table 2. Adapter Types
 
-| ADAPTER TYPE            | OUTPUT VOLTAGE                                                     | OUTPUT CURRENT                                                                                              |
-|-------------------------|--------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
-| Dedicated charger       | 4.75V to 5.25V at I LOAD < 500mA; 2.0V to 5.25V for I LOAD ≥ 500mA | 500mA to 1.8A                                                                                               |
+| ADAPTER TYPE | OUTPUT VOLTAGE | OUTPUT CURRENT |
+| - | - | - |
+| Dedicated charger | 4.75V to 5.25V at I LOAD < 500mA; 2.0V to 5.25V for I LOAD ≥ 500mA | 500mA to 1.8A |
 | Charger downstream port | 4.75V to 5.25V at I LOAD < 500mA; 2.0V to 5.25V for I LOAD ≥ 500mA | 500mA to 900mA for low-speed and full-speed operation; 500mA to 1.5A for low-speed and full-speed operation |
-| Apple 500mA             | 4.75V to 5.25V at I LOAD < 500mA                                   | 500mA (max)                                                                                                 |
-| Apple 1A                | 4.75V to 5.25V at I LOAD < 1A                                      | 1A (max)                                                                                                    |
-| Apple 2A                | 4.75V to 5.25V at I LOAD < 2A                                      | 2A (max)                                                                                                    |
-| Sony 500mA              | 4.75V to 5.25V at I LOAD < 500mA                                   | 500mA (max)                                                                                                 |
-| Sony 500mA type B       | 4.75V to 5.25V at I LOAD < 500mA                                   | 500mA (max)                                                                                                 |
-| USB 2.0 low power       | 4.25V to 5.25V                                                     | 100mA (max)                                                                                                 |
-| USB 2.0 high power      | 4.75V to 5.25V                                                     | 500mA (max)                                                                                                 |
+| Apple 500mA | 4.75V to 5.25V at I LOAD < 500mA | 500mA (max) |
+| Apple 1A | 4.75V to 5.25V at I LOAD < 1A | 1A (max) |
+| Apple 2A | 4.75V to 5.25V at I LOAD < 2A | 2A (max) |
+| Sony 500mA | 4.75V to 5.25V at I LOAD < 500mA | 500mA (max) |
+| Sony 500mA type B | 4.75V to 5.25V at I LOAD < 500mA | 500mA (max) |
+| USB 2.0 low power | 4.25V to 5.25V | 100mA (max) |
+| USB 2.0 high power | 4.75V to 5.25V | 500mA (max) |
 
 │
 
@@ -208,23 +208,23 @@ EXT\_PWRON is  an active-low, open-drain output that is pulled low after a valid
 
 ## Table 3. UVLO/OVLO Thresholds
 
-| FOR                                                | UVLO                       | OVLO                      |
-|----------------------------------------------------|----------------------------|---------------------------|
-| Initial BUS detection                              | 4.0V (typ) rising          | 6.9V (typ) (V BUS rising) |
-| USB 2.0 low power                                  | 3.9V (typ) falling         | 6.9V (typ) (V BUS rising) |
-| USB 2.0 high power, or when ILIM is not set to 111 | 4.1V (typ) falling         | 6.9V (typ) (V BUS rising) |
-| Adaptive (when ILIM is set to 111)                 | V SYS + 50mV (typ) falling | 6.9V (typ) (V BUS rising) |
+| FOR | UVLO | OVLO |
+| - | - | - |
+| Initial BUS detection | 4.0V (typ) rising | 6.9V (typ) (V BUS rising) |
+| USB 2.0 low power | 3.9V (typ) falling | 6.9V (typ) (V BUS rising) |
+| USB 2.0 high power, or when ILIM is not set to 111 | 4.1V (typ) falling | 6.9V (typ) (V BUS rising) |
+| Adaptive (when ILIM is set to 111) | V SYS + 50mV (typ) falling | 6.9V (typ) (V BUS rising) |
 
 ## Table 4. CHG\_STAT Indications
 
-| CHARGER STATUS                                                                          | CHG_STAT BEHAVIOR                                                                       |
-|-----------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|
-| Charge in progress, low (continuous)                                                    | Charge in progress, low (continuous)                                                    |
+| CHARGER STATUS | CHG_STAT BEHAVIOR |
+| - | - |
+| Charge in progress, low (continuous) | Charge in progress, low (continuous) |
 | Charge suspend (due to temperature faults) pulses with 1.5s duration and 50% duty cycle | Charge suspend (due to temperature faults) pulses with 1.5s duration and 50% duty cycle |
 | Charge suspend (due to temperature faults) pulses with 1.5s duration and 50% duty cycle | Charge suspend (due to temperature faults) pulses with 1.5s duration and 50% duty cycle |
-| Timer fault pulses with 0.15s duration and 50% duty cycle                               | Timer fault pulses with 0.15s duration and 50% duty cycle                               |
-| Charge done, high impedance                                                             | Charge done, high impedance                                                             |
-| Battery removed pulses with 0.1s duration                                               | 10% to 20% duty cycle                                                                   |
+| Timer fault pulses with 0.15s duration and 50% duty cycle | Timer fault pulses with 0.15s duration and 50% duty cycle |
+| Charge done, high impedance | Charge done, high impedance |
+| Battery removed pulses with 0.1s duration | 10% to 20% duty cycle |
 
 │
 
@@ -339,54 +339,54 @@ Figure 8. Interrupts Window
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                  |
-|--------------------|-------|----------------------------------------------------------------------------------------------|
-| C1, C3             |     2 | 10µF ±10%, 16V X5R ceramic capacitors (0805) TDK C2012X5R1C106KB Taiyo Yuden EMK212BJ106KG-T |
-| C2, C4, C5, C6, C8 |     0 | Not installed, capacitors                                                                    |
-| C7                 |     1 | 22µF ±10%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J226K                              |
-| C9                 |     1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J105K                               |
-| D1-D5              |     5 | Red LEDs OSRAM LS L296-P2Q2-1-Z                                                              |
-| D6                 |     1 | 5.6V zener diode Micro Commercial Components MMXZ5232B-TP                                    |
-| J1                 |     1 | 20-pin (2 x 10) right-angle receptacle Samtec SSW-110-02-S-D-RA                              |
-| JU1, JU2, JU3, JU5 |     0 | Not installed, 2-pin jumpers JU1, JU2, and JU5 are short (PCB trace); JU3 is open            |
-| JU4                |     1 | 4-pin header Digi-Key S1012E-36-ND                                                           |
-| JU6-JU9            |     4 | 3-pin headers Digi-Key S1012E-36-ND                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 10µF ±10%, 16V X5R ceramic capacitors (0805) TDK C2012X5R1C106KB Taiyo Yuden EMK212BJ106KG-T |
+| C2, C4, C5, C6, C8 | 0 | Not installed, capacitors |
+| C7 | 1 | 22µF ±10%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J226K |
+| C9 | 1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J105K |
+| D1-D5 | 5 | Red LEDs OSRAM LS L296-P2Q2-1-Z |
+| D6 | 1 | 5.6V zener diode Micro Commercial Components MMXZ5232B-TP |
+| J1 | 1 | 20-pin (2 x 10) right-angle receptacle Samtec SSW-110-02-S-D-RA |
+| JU1, JU2, JU3, JU5 | 0 | Not installed, 2-pin jumpers JU1, JU2, and JU5 are short (PCB trace); JU3 is open |
+| JU4 | 1 | 4-pin header Digi-Key S1012E-36-ND |
+| JU6-JU9 | 4 | 3-pin headers Digi-Key S1012E-36-ND |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEB                          |
-|----------------------------------------|--------------|------------------------------|
-| Hirose Electric USA, Inc.              | 805-522-7958 | www.hiroseusa.com            |
-| Micro Commercial Components Corp.      | 818-701-4933 | www.mccsemi.com              |
+| SUPPLIER | PHONE | WEB |
+| - | - | - |
+| Hirose Electric USA, Inc. | 805-522-7958 | www.hiroseusa.com |
+| Micro Commercial Components Corp. | 818-701-4933 | www.mccsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata- northamerica.com |
-| OSRAM AG                               | 978-777-1900 | www.osram.com                |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com              |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com        |
-| Vishay                                 | 402-563-6866 | www.vishay.com               |
+| OSRAM AG | 978-777-1900 | www.osram.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX77301 when contacting these component suppliers.
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                                                                  |
-|----------------------|-------|--------------------------------------------------------------------------------------------------------------|
-| JU10                 |     1 | 2-pin header Digi-Key S1012E-36-ND                                                                           |
-| P1                   |     1 | Micro-B USB receptacle Hirose H11635CT-ND or ZX62-AB-5PA(11)                                                 |
-| R1, R2               |     2 | 33.2Ω ±1% resistors (0402)                                                                                   |
-| R3, R4, R5, R11, R12 |     5 | 270Ω ±5% resistors (0402)                                                                                    |
-| R6, R7               |     0 | Not installed, resistors                                                                                     |
-| R8                   |     1 | 100kΩ NTC thermistor (β = 4250) Murata NCP15WF104F03RC                                                       |
-| R9, R10              |     2 | 2.21kΩ ±1% resistors (0402)                                                                                  |
-| R13-R16, R19         |     5 | 10kΩ ±1% resistors (0402)                                                                                    |
-| R17                  |     1 | 47kΩ ±1% resistor (0402)                                                                                     |
-| R18                  |     1 | 1kΩ ±1% resistor (0402)                                                                                      |
-| U1                   |     1 | Dual-path Li+ charger with USB enumeration (25 WLP) Maxim MAX77301EWA+T                                      |
-| Y1                   |     1 | 12MHz ±2500ppm crystal Murata CSTCE12M0G15L                                                                  |
-| -                    |     1 | USBA-to-Micro-B cable, 3ft (1m) Hirose ZX64-B-5S-1000-STDA Digi-Key H11609-ND or WM17145-ND Molex 68784-0001 |
-| -                    |     1 | PCB: MAX77301EVKIT#                                                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU10 | 1 | 2-pin header Digi-Key S1012E-36-ND |
+| P1 | 1 | Micro-B USB receptacle Hirose H11635CT-ND or ZX62-AB-5PA(11) |
+| R1, R2 | 2 | 33.2Ω ±1% resistors (0402) |
+| R3, R4, R5, R11, R12 | 5 | 270Ω ±5% resistors (0402) |
+| R6, R7 | 0 | Not installed, resistors |
+| R8 | 1 | 100kΩ NTC thermistor (β = 4250) Murata NCP15WF104F03RC |
+| R9, R10 | 2 | 2.21kΩ ±1% resistors (0402) |
+| R13-R16, R19 | 5 | 10kΩ ±1% resistors (0402) |
+| R17 | 1 | 47kΩ ±1% resistor (0402) |
+| R18 | 1 | 1kΩ ±1% resistor (0402) |
+| U1 | 1 | Dual-path Li+ charger with USB enumeration (25 WLP) Maxim MAX77301EWA+T |
+| Y1 | 1 | 12MHz ±2500ppm crystal Murata CSTCE12M0G15L |
+| - | 1 | USBA-to-Micro-B cable, 3ft (1m) Hirose ZX64-B-5S-1000-STDA Digi-Key H11609-ND or WM17145-ND Molex 68784-0001 |
+| - | 1 | PCB: MAX77301EVKIT# |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX77301EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -433,10 +433,10 @@ Figure 15. MAX77301 EV Kit Component Placement GuideSolder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION              | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------|-----------------|
-|                 0 | 2/17            | Initial release          | -               |
-|                 1 | 4/21            | Added MAX77301A to title | All             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/17 | Initial release | - |
+| 1 | 4/21 | Added MAX77301A to title | All |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

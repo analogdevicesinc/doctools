@@ -1,29 +1,29 @@
 <!-- lastmod 2022-08-02 -->
 ✴✵✴✵✴✵✴✵✴✵✴✵✴✵✴✵✴✵✴✵✴✵✴✵✴✵✴✵✴✵✴ ✶✸✷✺✹✻✷✺✼✾✽❀✿❂❁❃✷✺❄❀❅✺✼✾❆❈❇❊❉❋❆❍●✺✹ The MAX3701 evaluation kit (EV-Kit) provides electrical evaluation of the MAX3701  blue  laser driver. The evaluation kit also includes an optical evaluation section but true optical application requires a flex cable assembly.
 
-| DESIGNATION                                                               |   QTY | DESCRIPTION                              |
-|---------------------------------------------------------------------------|-------|------------------------------------------|
-| C1, C4, C6, C17, C29                                                      |     5 | 0.01 µ F ± 10% ceramic capacitor (0402)  |
-| C2, C3, C5, C7, C8, C10, C12, C13, C15, C16, C18, C22, C25, C26, C28, C30 |    16 | 0.1 µ F ± 10% ceramic capacitor (0402)   |
-| C9                                                                        |     1 | 10pF ± 1% ceramic capacitor (0402)       |
-| C11                                                                       |     1 | 18pF ± 5% ceramic capacitor (0402)       |
-| C19                                                                       |     1 | 10pF ± 5% ceramic capacitor (0603)       |
-| C14, C23, C24, C27                                                        |     4 | 22 µ F ± 5% tantalum capacitors (B Case) |
-| D1                                                                        |     1 | User-supplied laser diode                |
-| J1-J5                                                                     |     5 | SMA connectors (edge-mount, tab contact) |
-| JU1-JU15                                                                  |    15 | 2-pin headers (0.1in centers)            |
-| L1                                                                        |     1 | 1.3nH ± 5% inductor                      |
-| L5-L8                                                                     |     4 | 4.7 µ H ± 5% inductors                   |
-| Q1                                                                        |     1 | PNP transistor (SOT23) FMMT591A Zetex    |
-| R1, R12, R13                                                              |     3 | Open                                     |
-| R2-R4, R9                                                                 |     4 | 49.9 Ω ± 1% resistor (0402)              |
-| R5                                                                        |     1 | 20 Ω ± 1% resistor (0402)                |
-| R6                                                                        |     1 | 22.6 Ω ± 1% resistor (0805)              |
-| R7                                                                        |     1 | 90.9 Ω ± 1% resistor (0805)              |
-| R8                                                                        |     1 | 27.4 Ω ± 1% resistor (0805)              |
-| R10, R11, R26- R29, R35                                                   |     7 | 10k Ω potentiometers                     |
-| R14                                                                       |     1 | 10 Ω ± 5% resistor (0603)                |
-| R15, R16, R19, R20, R25, R33                                              |     6 | 100 Ω ± 1% resistors (0402)              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4, C6, C17, C29 | 5 | 0.01 µ F ± 10% ceramic capacitor (0402) |
+| C2, C3, C5, C7, C8, C10, C12, C13, C15, C16, C18, C22, C25, C26, C28, C30 | 16 | 0.1 µ F ± 10% ceramic capacitor (0402) |
+| C9 | 1 | 10pF ± 1% ceramic capacitor (0402) |
+| C11 | 1 | 18pF ± 5% ceramic capacitor (0402) |
+| C19 | 1 | 10pF ± 5% ceramic capacitor (0603) |
+| C14, C23, C24, C27 | 4 | 22 µ F ± 5% tantalum capacitors (B Case) |
+| D1 | 1 | User-supplied laser diode |
+| J1-J5 | 5 | SMA connectors (edge-mount, tab contact) |
+| JU1-JU15 | 15 | 2-pin headers (0.1in centers) |
+| L1 | 1 | 1.3nH ± 5% inductor |
+| L5-L8 | 4 | 4.7 µ H ± 5% inductors |
+| Q1 | 1 | PNP transistor (SOT23) FMMT591A Zetex |
+| R1, R12, R13 | 3 | Open |
+| R2-R4, R9 | 4 | 49.9 Ω ± 1% resistor (0402) |
+| R5 | 1 | 20 Ω ± 1% resistor (0402) |
+| R6 | 1 | 22.6 Ω ± 1% resistor (0805) |
+| R7 | 1 | 90.9 Ω ± 1% resistor (0805) |
+| R8 | 1 | 27.4 Ω ± 1% resistor (0805) |
+| R10, R11, R26- R29, R35 | 7 | 10k Ω potentiometers |
+| R14 | 1 | 10 Ω ± 5% resistor (0603) |
+| R15, R16, R19, R20, R25, R33 | 6 | 100 Ω ± 1% resistors (0402) |
 
 ✑✓✒
 
@@ -41,19 +41,19 @@
 
 - ♦ EV Kit Designed for 50 Ω Interfaces
 
-| R17                                                                        |   1 | 10k Ω ± 1% resistor (0402)    |
-|----------------------------------------------------------------------------|-----|-------------------------------|
-| R18                                                                        |   1 | 8.25k Ω ± 5% resistor (0402)  |
-| R21-R24                                                                    |   4 | 3.32k Ω ± 1% resistors (0402) |
-| R30                                                                        |   1 | 5k Ω potentiometer            |
-| R31                                                                        |   1 | 2k Ω ± 1% resistor (0805)     |
-| R32                                                                        |   1 | 0 Ω ± 5% resistor (0402)      |
-| R34                                                                        |   1 | 10k Ω ± 1% resistor (0805)    |
-| TP1-TP6, TP11- TP17, TP23, TP24, TP26- TP29, TP32, TP33, J10-J13, J18, J19 |  27 | Test points                   |
-| U1                                                                         |   1 | MAX3701CTJ                    |
-| U2                                                                         |   1 | MAX495ESA (8 SO)              |
-| U4, U5                                                                     |   2 | MAX4477AUA                    |
-| U6                                                                         |   1 | User supplied photodiode      |
+| R17 | 1 | 10k Ω ± 1% resistor (0402) |
+| - | - | - |
+| R18 | 1 | 8.25k Ω ± 5% resistor (0402) |
+| R21-R24 | 4 | 3.32k Ω ± 1% resistors (0402) |
+| R30 | 1 | 5k Ω potentiometer |
+| R31 | 1 | 2k Ω ± 1% resistor (0805) |
+| R32 | 1 | 0 Ω ± 5% resistor (0402) |
+| R34 | 1 | 10k Ω ± 1% resistor (0805) |
+| TP1-TP6, TP11- TP17, TP23, TP24, TP26- TP29, TP32, TP33, J10-J13, J18, J19 | 27 | Test points |
+| U1 | 1 | MAX3701CTJ |
+| U2 | 1 | MAX495ESA (8 SO) |
+| U4, U5 | 2 | MAX4477AUA |
+| U6 | 1 | User supplied photodiode |
 
 ❢✵❢✵❢✵❢✵❢✵❢✵❢✵❢✵❢✵❢✵❢✵❢
 
@@ -61,9 +61,9 @@
 
 ⑤✵⑤✵⑤✵⑤✵⑤✵⑤✵⑤✵⑤✵⑤✵⑤✵⑤✵⑤✵⑤✵⑤✵⑤
 
-| PART          | TEMP. RANGE   | IC PACKAGE   |
-|---------------|---------------|--------------|
-| MAX3701 EVKIT | 0°C to +70°C  | 32 - QFN     |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3701 EVKIT | 0°C to +70°C | 32 - QFN |
 
 ➄✵➄✵➄✵➄✵➄✵➄✵➄✵➄✵➄✵➄✵➄✵➄✵➄✵➄
 
@@ -71,13 +71,13 @@
 
 ## ➅❊➆✺➇✰➈❬➆✺➉✻➊✺➉❴➋✐➌❴➍➎➈❀➈❴➏❻➐❍➊✺➑➀➒ PHONE FAX
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-444-2863 | 843-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Digi-Key   | 218-681-6674 | 218-681-3380 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-444-2863 | 843-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Digi-Key | 218-681-6674 | 218-681-3380 |
 | EF Johnson | 402-474-4800 | 402-474-4858 |
-| Murata     | 415-964-6321 | 415-964-8165 |
+| Murata | 415-964-6321 | 415-964-8165 |
 
 Note: Please indicate that you are using the MAX3701 when ordering from these suppliers.
 
@@ -242,31 +242,31 @@ a80
 
 ➤
 
-| COMPONENT   | NAME   | FUNCTION                                                                                                                                                                                    |
-|-------------|--------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1         | -      | Shunting this jumper connects the FREQ pin to the R10 potentiometer. Leaving this jumper open allows the uninstalled R1 fixed resistor to control the FREQ pin. Used for read mode control. |
-| JU2         | -      | Shunting this jumper connects the AMP pin to the R11 potentiometer. Leaving this jumper open allows the uninstalled R12 fixed resistor to control the AMP pin. Used for read mode control.  |
-| JU3         | -      | Shunting this jumper connects the EN pin to GND. When shunted the chip is enabled.                                                                                                          |
-| JU4         | -      | Shunting this jumper connects the RWB pin to GND. When shunted the write function is enabled.                                                                                               |
-| JU5         | -      | Shunting this jumper connects the RWB pin to +3.3V. When shunted the read function is enabled.                                                                                              |
-| JU6         | -      | Shunting this jumper connects the SCLK pin to GND. When shunted a static low is created on the SCLK input.                                                                                  |
-| JU7         | -      | Shunting this jumper connects the SCLK pin to +3.3V. When shunted a static high is created on the SCLK input.                                                                               |
-| JU8         | -      | Shunting this jumper shorts the filter network on the V1 input. Leaving this jumper open implements the filter network on the V1 input.                                                     |
-| JU9         | -      | Shunting this jumper connects the EN pin to +3.3V. When shunted the chip is disabled.                                                                                                       |
-| JU10        | -      | Shunting this jumper connects the V4 pin to the R26 potentiometer. Used for write mode.                                                                                                     |
-| JU11        | -      | Shunting this jumper connects the V3 pin to the R27 potentiometer. Used for write mode.                                                                                                     |
-| JU12        | -      | Shunting this jumper connects the V2 pin to the R28 potentiometer. Used for write mode.                                                                                                     |
-| JU13        | -      | Shunting this jumper connects the V1 pin to the R29 potentiometer.                                                                                                                          |
-| JU14        | -      | Shunting this jumper connects the SEL pin to +3.3V. Leaving this jumper open connects the SEL pin to GND through a 10k resistor.                                                            |
-| JU15        | -      | Shunting this jumper connects the V5 pin to the R35 potentiometer. Used for write mode.                                                                                                     |
-| R10         | FREQ   | Adjusts the frequency of the output while the part is in the read mode.                                                                                                                     |
-| R11         | AMP    | Adjusts the amplitude of the output while the part is in the read mode.                                                                                                                     |
-| R26         | V4     | Adjusts the voltage at the V4 pin, controls the current contributed to the output by this channel.                                                                                          |
-| R27         | V3     | Adjusts the voltage at the V3 pin, controls the current contributed to the output by this channel.                                                                                          |
-| R28         | V2     | Adjusts the voltage at the V2 pin, controls the current contributed to the output by this channel.                                                                                          |
-| R29         | V1     | Adjusts the voltage at the V1 pin, controls the current contributed to the output by this channel.                                                                                          |
-| R30         | -      | Adjusts the biasing voltage at the output to account for the blue laser diode model voltage drop.                                                                                           |
-| R35         | V5     | Adjusts the voltage at the V5 pin, which controls the current contributed to the output by this channel.                                                                                    |
+| COMPONENT | NAME | FUNCTION |
+| - | - | - |
+| JU1 | - | Shunting this jumper connects the FREQ pin to the R10 potentiometer. Leaving this jumper open allows the uninstalled R1 fixed resistor to control the FREQ pin. Used for read mode control. |
+| JU2 | - | Shunting this jumper connects the AMP pin to the R11 potentiometer. Leaving this jumper open allows the uninstalled R12 fixed resistor to control the AMP pin. Used for read mode control. |
+| JU3 | - | Shunting this jumper connects the EN pin to GND. When shunted the chip is enabled. |
+| JU4 | - | Shunting this jumper connects the RWB pin to GND. When shunted the write function is enabled. |
+| JU5 | - | Shunting this jumper connects the RWB pin to +3.3V. When shunted the read function is enabled. |
+| JU6 | - | Shunting this jumper connects the SCLK pin to GND. When shunted a static low is created on the SCLK input. |
+| JU7 | - | Shunting this jumper connects the SCLK pin to +3.3V. When shunted a static high is created on the SCLK input. |
+| JU8 | - | Shunting this jumper shorts the filter network on the V1 input. Leaving this jumper open implements the filter network on the V1 input. |
+| JU9 | - | Shunting this jumper connects the EN pin to +3.3V. When shunted the chip is disabled. |
+| JU10 | - | Shunting this jumper connects the V4 pin to the R26 potentiometer. Used for write mode. |
+| JU11 | - | Shunting this jumper connects the V3 pin to the R27 potentiometer. Used for write mode. |
+| JU12 | - | Shunting this jumper connects the V2 pin to the R28 potentiometer. Used for write mode. |
+| JU13 | - | Shunting this jumper connects the V1 pin to the R29 potentiometer. |
+| JU14 | - | Shunting this jumper connects the SEL pin to +3.3V. Leaving this jumper open connects the SEL pin to GND through a 10k resistor. |
+| JU15 | - | Shunting this jumper connects the V5 pin to the R35 potentiometer. Used for write mode. |
+| R10 | FREQ | Adjusts the frequency of the output while the part is in the read mode. |
+| R11 | AMP | Adjusts the amplitude of the output while the part is in the read mode. |
+| R26 | V4 | Adjusts the voltage at the V4 pin, controls the current contributed to the output by this channel. |
+| R27 | V3 | Adjusts the voltage at the V3 pin, controls the current contributed to the output by this channel. |
+| R28 | V2 | Adjusts the voltage at the V2 pin, controls the current contributed to the output by this channel. |
+| R29 | V1 | Adjusts the voltage at the V1 pin, controls the current contributed to the output by this channel. |
+| R30 | - | Adjusts the biasing voltage at the output to account for the blue laser diode model voltage drop. |
+| R35 | V5 | Adjusts the voltage at the V5 pin, which controls the current contributed to the output by this channel. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

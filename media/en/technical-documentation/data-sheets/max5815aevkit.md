@@ -15,14 +15,14 @@ The  EV  kit  comes  with  the  MAX5815AAUD+  installed, which  is  the  12-bit 
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION                                       |   QTY | DESCRIPTION                                                            |
-|---------------------------------------------------|-------|------------------------------------------------------------------------|
-| C1                                                |     1 | 10 F F Q 10%, 6.3V X7R ceramic capacitor (0805) TDK C2012X7R0J106K     |
-| C2, C3, C5, C10, C17, C19, C20, C24, C26-C29, C36 |    13 | 0.1 F F Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C104K |
-| C4                                                |     1 | 100pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GQM1885C1H101J     |
-| C6-C9, C25                                        |     0 | Not installed, ceramic capacitors (0603)                               |
-| C11, C12                                          |     2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J     |
-| C13, C15, C18                                     |     3 | 10 F F Q 10%, 16V X5R ceramic capacitors (0805) Murata GRM21BR61C106K  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10 F F Q 10%, 6.3V X7R ceramic capacitor (0805) TDK C2012X7R0J106K |
+| C2, C3, C5, C10, C17, C19, C20, C24, C26-C29, C36 | 13 | 0.1 F F Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C104K |
+| C4 | 1 | 100pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GQM1885C1H101J |
+| C6-C9, C25 | 0 | Not installed, ceramic capacitors (0603) |
+| C11, C12 | 2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| C13, C15, C18 | 3 | 10 F F Q 10%, 16V X5R ceramic capacitors (0805) Murata GRM21BR61C106K |
 
 Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -48,34 +48,34 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## Component List
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                          |
-|-------------------|-------|----------------------------------------------------------------------|
-| C14, C16, C30-C35 |     8 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C105K |
-| C21               |     1 | 33000pF Q 10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E333K   |
-| C22, C23          |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J   |
-| DAC_A-DAC_D, REF  |     5 | Red test points                                                      |
-| D1                |     1 | Green LED (0603)                                                     |
-| FB1               |     0 | Not installed, ferrite bead- short (PC trace) (0603)                 |
-| H1                |     1 | 18-pin (2 x 9) header                                                |
-| H2                |     0 | Not installed, 10-pin (5 x 2) JTAG header                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C14, C16, C30-C35 | 8 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C105K |
+| C21 | 1 | 33000pF Q 10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E333K |
+| C22, C23 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| DAC_A-DAC_D, REF | 5 | Red test points |
+| D1 | 1 | Green LED (0603) |
+| FB1 | 0 | Not installed, ferrite bead- short (PC trace) (0603) |
+| H1 | 1 | 18-pin (2 x 9) header |
+| H2 | 0 | Not installed, 10-pin (5 x 2) JTAG header |
 
-| DESIGNATION                     |   QTY | DESCRIPTION                                                              |
-|---------------------------------|-------|--------------------------------------------------------------------------|
-| JU1, JU2, JU9, JU10, JU11, JU13 |     6 | 3-pin headers                                                            |
-| JU3, JU4                        |     2 | 4-pin headers                                                            |
-| JU5-JU8, JU12                   |     5 | 2-pin headers                                                            |
-| R1, R2                          |     2 | 4.7k I Q 5% resistors (0603)                                             |
-| R3, R4                          |     2 | 1M I Q 5% resistors (0603)                                               |
-| R5, R18-R25                     |     9 | 1.5k I Q 5% resistors (0603)                                             |
-| R6, R7                          |     2 | 27 I Q 5% resistors (0603)                                               |
-| R8                              |     1 | 220 I Q 5% resistor (0603)                                               |
-| R9-R13, R16                     |     0 | Not installed, resistors (0402) R9-R13 are short (PC trace); R16 is open |
-| R14, R15                        |     0 | Not installed, resistors (0603)                                          |
-| R17                             |     1 | 0 I Q 5% resistor (0603)                                                 |
-| U1                              |     1 | 12-bit DAC (14 TSSOP) Maxim MAX5815AAUD+                                 |
-| U2                              |     1 | Microcontroller (68 QFN-EP) Maxim MAXQ2000-RAX+                          |
-| U3                              |     0 | Not installed, EEPROM (8 SO)                                             |
-| U4                              |     1 | UART-to-USB converter (32 TQFP)                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2, JU9, JU10, JU11, JU13 | 6 | 3-pin headers |
+| JU3, JU4 | 2 | 4-pin headers |
+| JU5-JU8, JU12 | 5 | 2-pin headers |
+| R1, R2 | 2 | 4.7k I Q 5% resistors (0603) |
+| R3, R4 | 2 | 1M I Q 5% resistors (0603) |
+| R5, R18-R25 | 9 | 1.5k I Q 5% resistors (0603) |
+| R6, R7 | 2 | 27 I Q 5% resistors (0603) |
+| R8 | 1 | 220 I Q 5% resistor (0603) |
+| R9-R13, R16 | 0 | Not installed, resistors (0402) R9-R13 are short (PC trace); R16 is open |
+| R14, R15 | 0 | Not installed, resistors (0603) |
+| R17 | 1 | 0 I Q 5% resistor (0603) |
+| U1 | 1 | 12-bit DAC (14 TSSOP) Maxim MAX5815AAUD+ |
+| U2 | 1 | Microcontroller (68 QFN-EP) Maxim MAXQ2000-RAX+ |
+| U3 | 0 | Not installed, EEPROM (8 SO) |
+| U4 | 1 | UART-to-USB converter (32 TQFP) |
 
 ## MAX5815A Evaluation Kit
 
@@ -83,38 +83,38 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                |
-|---------------|-------|------------------------------------------------------------|
-| U5            |     1 | 3.3V LDO regulator (5 SC70) Maxim MAX8511EXK33+            |
-| U6            |     1 | 2.5V LDO regulator (5 SC70) Maxim MAX8511EXK25+            |
-| U7            |     1 | 2.5V reference (8 SO) Maxim MAX6173AASA+                   |
-| U8, U9, U10   |     3 | Level translators (10 F MAX M ) Maxim MAX1840EUB+          |
-| USB1          |     1 | USB type-B, right-angle PC-mount receptacle                |
-| Y1            |     1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM16000N1HK188F0-0 |
-| Y2            |     1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL60000N1HK188F0-0  |
-| -             |     1 | USB high-speed A-to-B cable (6 ft)                         |
-| -             |    13 | Shunts                                                     |
-| -             |     1 | PCB: MAX5815A EVALUATION KIT                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U5 | 1 | 3.3V LDO regulator (5 SC70) Maxim MAX8511EXK33+ |
+| U6 | 1 | 2.5V LDO regulator (5 SC70) Maxim MAX8511EXK25+ |
+| U7 | 1 | 2.5V reference (8 SO) Maxim MAX6173AASA+ |
+| U8, U9, U10 | 3 | Level translators (10 F MAX M ) Maxim MAX1840EUB+ |
+| USB1 | 1 | USB type-B, right-angle PC-mount receptacle |
+| Y1 | 1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM16000N1HK188F0-0 |
+| Y2 | 1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL60000N1HK188F0-0 |
+| - | 1 | USB high-speed A-to-B cable (6 ft) |
+| - | 13 | Shunts |
+| - | 1 | PCB: MAX5815A EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5815A when contacting these component suppliers.
 
 ## MAX5815A EV Kit Files
 
-| FILES                   | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX5815A.EXE            | Application program                        |
-| CDM20600.EXE            | Installs the USB device driver             |
-| UNINSTALL.EXE           | Uninstalls the EV kit software             |
-| USB_Driver_Help_200.PDF | USB driver installation help file          |
+| FILES | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX5815A.EXE | Application program |
+| CDM20600.EXE | Installs the USB device driver |
+| UNINSTALL.EXE | Uninstalls the EV kit software |
+| USB_Driver_Help_200.PDF | USB driver installation help file |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -276,26 +276,26 @@ The on-board voltage reference (U7) is powered from the USB interface circuit wh
 
 ## Table 1. Jumper Settings (JU1-JU13)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                       |
-|----------|------------------|---------------------------------------------------------------------------------------------------|
-| JU1      | 1-2              | Do not install.                                                                                   |
-| JU1      | 2-3*             | Connects the SDA signal of the on-board microcontroller (U2) to the SDA pin of the device (U1).   |
-| JU1      | Not installed    | User-supplied SDA. Apply the appropriate signal at header pin H1-1.                               |
-| JU2      | 1-2              | Do not install.                                                                                   |
-| JU2      | 2-3*             | Connects the SCL signal of the on-board microcontroller (U2) to the SCL pin of the device (U1).   |
-| JU2      | Not installed    | User-supplied SCL. Apply the appropriate signal at header pin H1-3.                               |
-| JU3      | 1-2*             | Connects the ADDR0 pin of the device (U1) to VDDIO to determine the I 2 C address. See Table 2.   |
-| JU3      | 1-3              | Do not install.                                                                                   |
-| JU3      | 1-4              | Connects the ADDR0 pin of the device (U1) to DGND to determine the I 2 C address. See Table 2.    |
-| JU4      | 1-2*             | Connects the ADDR1 pin of the device (U1) to VDDIO to determine the I 2 C address. See Table 2.   |
-| JU4      | 1-3              | Do not install.                                                                                   |
-| JU4      | 1-4              | Connects the ADDR1 pin of the device (U1) to DGND to determine the I 2 C address. See Table 2.    |
-| JU5      | Installed*       | Connects the LDAC signal of the on-board microcontroller (U2) to the LDAC pin of the device (U1). |
-| JU5      | Not installed    | User-supplied LDAC . Apply the appropriate signal at header pin H1-17.                            |
-| JU6      | Installed*       | Connects the CLR signal of the on-board microcontroller (U2) to the CLR pin of the device (U1).   |
-| JU6      | Not installed    | User-supplied CLR . Apply the appropriate signal at header pin H1-15.                             |
-| JU7      | Installed*       | Connects pullup resistor R1 to the I 2 C SDA signal.                                              |
-| JU7      | Not installed    | Disconnects pullup resistor R1 from the SDA pin of the device (U1).                               |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | Do not install. |
+| JU1 | 2-3* | Connects the SDA signal of the on-board microcontroller (U2) to the SDA pin of the device (U1). |
+| JU1 | Not installed | User-supplied SDA. Apply the appropriate signal at header pin H1-1. |
+| JU2 | 1-2 | Do not install. |
+| JU2 | 2-3* | Connects the SCL signal of the on-board microcontroller (U2) to the SCL pin of the device (U1). |
+| JU2 | Not installed | User-supplied SCL. Apply the appropriate signal at header pin H1-3. |
+| JU3 | 1-2* | Connects the ADDR0 pin of the device (U1) to VDDIO to determine the I 2 C address. See Table 2. |
+| JU3 | 1-3 | Do not install. |
+| JU3 | 1-4 | Connects the ADDR0 pin of the device (U1) to DGND to determine the I 2 C address. See Table 2. |
+| JU4 | 1-2* | Connects the ADDR1 pin of the device (U1) to VDDIO to determine the I 2 C address. See Table 2. |
+| JU4 | 1-3 | Do not install. |
+| JU4 | 1-4 | Connects the ADDR1 pin of the device (U1) to DGND to determine the I 2 C address. See Table 2. |
+| JU5 | Installed* | Connects the LDAC signal of the on-board microcontroller (U2) to the LDAC pin of the device (U1). |
+| JU5 | Not installed | User-supplied LDAC . Apply the appropriate signal at header pin H1-17. |
+| JU6 | Installed* | Connects the CLR signal of the on-board microcontroller (U2) to the CLR pin of the device (U1). |
+| JU6 | Not installed | User-supplied CLR . Apply the appropriate signal at header pin H1-15. |
+| JU7 | Installed* | Connects pullup resistor R1 to the I 2 C SDA signal. |
+| JU7 | Not installed | Disconnects pullup resistor R1 from the SDA pin of the device (U1). |
 
 <!-- image -->
 
@@ -319,36 +319,36 @@ Remove the shunts from jumpers JU5 and JU6. Apply the user-supplied LDAC signal 
 
 ## Table 1. Jumper Settings (JU1-JU13) (continued)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                    |
-|----------|------------------|----------------------------------------------------------------------------------------------------------------|
-| JU8      | Installed*       | Connects pullup resistor R2 to the I 2 C SCL signal.                                                           |
-| JU8      | Not installed    | Disconnects pullup resistor R2 from the SCL pin of the device (U1).                                            |
-| JU9      | 1-2*             | Connects the VDDIO pin of the device (U1) to the on-board +3.3V supply.                                        |
-| JU9      | 2-3              | Connects the VDDIO pin of the device (U1) to a user-supplied power supply between +1.7V and +5.5V (VDDIO_EXT). |
-| JU10     | 1-2*             | Connects the VDD pin of the device (U1) to the on-board +3.3V supply                                           |
-| JU10     | 2-3              | Connects the VDD pin of the device (U1) to a user-supplied power supply between +2.5V and +5.5V (VDD_EXT).     |
-| JU11     | 1-2*             | Connects the on-board voltage reference IC (U7) to the REF pin of the device (U1).                             |
-| JU11     | 2-3              | User-supplied REF. The user must apply a voltage reference at the REF_EXT PCB pad.                             |
-| JU12     | Installed*       | Connects the additional bypass capacitor C36 on the REF pin of the device (U1).                                |
-| JU12     | Not installed    | Disconnect the additional bypass capacitor C36 on the REF pin of the device (U1).                              |
-| JU13     | 1-2*             | Powers the MAX6173 (U7) using the USB supply.                                                                  |
-| JU13     | 2-3              | Powers the MAX6173 (U7) using the user-supplied power supply.                                                  |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU8 | Installed* | Connects pullup resistor R2 to the I 2 C SCL signal. |
+| JU8 | Not installed | Disconnects pullup resistor R2 from the SCL pin of the device (U1). |
+| JU9 | 1-2* | Connects the VDDIO pin of the device (U1) to the on-board +3.3V supply. |
+| JU9 | 2-3 | Connects the VDDIO pin of the device (U1) to a user-supplied power supply between +1.7V and +5.5V (VDDIO_EXT). |
+| JU10 | 1-2* | Connects the VDD pin of the device (U1) to the on-board +3.3V supply |
+| JU10 | 2-3 | Connects the VDD pin of the device (U1) to a user-supplied power supply between +2.5V and +5.5V (VDD_EXT). |
+| JU11 | 1-2* | Connects the on-board voltage reference IC (U7) to the REF pin of the device (U1). |
+| JU11 | 2-3 | User-supplied REF. The user must apply a voltage reference at the REF_EXT PCB pad. |
+| JU12 | Installed* | Connects the additional bypass capacitor C36 on the REF pin of the device (U1). |
+| JU12 | Not installed | Disconnect the additional bypass capacitor C36 on the REF pin of the device (U1). |
+| JU13 | 1-2* | Powers the MAX6173 (U7) using the USB supply. |
+| JU13 | 2-3 | Powers the MAX6173 (U7) using the user-supplied power supply. |
 
 ## Table 2. I 2 C Address Setting
 
-| SHUNT POSITION   | SHUNT POSITION   | DEVICE ADDRESS   | DEVICE ADDRESS   |
-|------------------|------------------|------------------|------------------|
-| JU3 (ADDR0)      | JU4              | (hex)            | (hex)            |
-|                  | (ADDR1)          | WRITE            | READ             |
-| 1-2*             | 1-2*             | 0x20             | 0x21             |
-| 1-2              | Not installed    | 0x24             | 0x25             |
-| 1-2              | 1-4              | 0x26             | 0x27             |
-| Not installed    | 1-2              | 0x30             | 0x31             |
-| Not installed    | Not installed    | 0x34             | 0x35             |
-| Not installed    | 1-4              | 0x36             | 0x37             |
-| 1-4              | 1-2              | 0x38             | 0x39             |
-| 1-4              | Not installed    | 0x3C             | 0x3D             |
-| 1-4              | 1-4              | 0x3E             | 0x3F             |
+| SHUNT POSITION | SHUNT POSITION | DEVICE ADDRESS | DEVICE ADDRESS |
+| - | - | - | - |
+| JU3 (ADDR0) | JU4 | (hex) | (hex) |
+|  | (ADDR1) | WRITE | READ |
+| 1-2* | 1-2* | 0x20 | 0x21 |
+| 1-2 | Not installed | 0x24 | 0x25 |
+| 1-2 | 1-4 | 0x26 | 0x27 |
+| Not installed | 1-2 | 0x30 | 0x31 |
+| Not installed | Not installed | 0x34 | 0x35 |
+| Not installed | 1-4 | 0x36 | 0x37 |
+| 1-4 | 1-2 | 0x38 | 0x39 |
+| 1-4 | Not installed | 0x3C | 0x3D |
+| 1-4 | 1-4 | 0x3E | 0x3F |
 
 <!-- image -->
 
@@ -412,8 +412,8 @@ Figure 7. MAX5815A EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5815AEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -426,8 +426,8 @@ Figure 7. MAX5815A EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/12 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

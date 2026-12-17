@@ -43,8 +43,8 @@ This EV kit is not a medical device.
 
 ## EV Kit Files
 
-| FILE                         | DESCRIPTION                              |
-|------------------------------|------------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX86165GUISetupVxxx_Web.zip | Setup file to install the PC GUI program |
 
 ## Note:

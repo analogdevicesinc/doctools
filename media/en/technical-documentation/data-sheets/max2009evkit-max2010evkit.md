@@ -9,27 +9,27 @@ Each EV kit provides a list of equipment required to evaluate the device, a test
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | WEBSITE                   |
-|------------|--------------|---------------------------|
-| Johnson    | 507-833-8822 | www.johnsoncomponents.com |
-| Murata     | 770-436-1300 | www.murata.com            |
-| Skyworks   | 781-376-3018 | www.alphaind.com          |
-| TOKO       | 800-745-8656 | www.toko.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Johnson | 507-833-8822 | www.johnsoncomponents.com |
+| Murata | 770-436-1300 | www.murata.com |
+| Skyworks | 781-376-3018 | www.alphaind.com |
+| TOKO | 800-745-8656 | www.toko.com |
 
 ## MAX2009 Component List
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                  |
-|-----------------|-------|------------------------------------------------------------------------------|
-| C1, C6, C8, C10 |     4 | 8.2pF ± 0.25pf 50V C0G ceramic capacitors (0402) Murata GRP1555C1H8R2C       |
-| C2, C3          |     2 | 1.5pF ± 0.1pF, 50V C0G ceramic capacitors (0402) Murata GRP1555C1H1R5B       |
-| C4, C5          |     2 | 0.01µF ± 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K        |
-| C7, C9          |     2 | 0.5pF ± 0.1pF, 50V C0G ceramic capacitors (0402) Murata GRP1555C1HR50B       |
-| C11, C12        |     0 | Not installed                                                                |
-| J1, J2, J3, J4  |     4 | PC board edge mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
-| J5              |     1 | 2 x 10 header, 0.100in centers Molex 10-89-1201                              |
-| R1, R2, R3      |     3 | 1k Ω ± 5% resistors (0402)                                                   |
-| U1              |     1 | MAX2009 28-pin thin QFN-EP Maxim MAX2009ETI-T                                |
-| VR1, VR2        |     2 | Hyperabrupt varactor diodes Skyworks SMV1232-079                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C6, C8, C10 | 4 | 8.2pF ± 0.25pf 50V C0G ceramic capacitors (0402) Murata GRP1555C1H8R2C |
+| C2, C3 | 2 | 1.5pF ± 0.1pF, 50V C0G ceramic capacitors (0402) Murata GRP1555C1H1R5B |
+| C4, C5 | 2 | 0.01µF ± 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K |
+| C7, C9 | 2 | 0.5pF ± 0.1pF, 50V C0G ceramic capacitors (0402) Murata GRP1555C1HR50B |
+| C11, C12 | 0 | Not installed |
+| J1, J2, J3, J4 | 4 | PC board edge mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
+| J5 | 1 | 2 x 10 header, 0.100in centers Molex 10-89-1201 |
+| R1, R2, R3 | 3 | 1k Ω ± 5% resistors (0402) |
+| U1 | 1 | MAX2009 28-pin thin QFN-EP Maxim MAX2009ETI-T |
+| VR1, VR2 | 2 | Hyperabrupt varactor diodes Skyworks SMV1232-079 |
 
 - ♦ Fully Assembled and Tested
 - ♦ Frequency Range 1200MHz to 2500MHz (MAX2009) 500MHz to 1100MHz (MAX2010)
@@ -41,26 +41,26 @@ Each EV kit provides a list of equipment required to evaluate the device, a test
 
 ## Ordering Information
 
-| PART         | TEMP RANGE         | PIN-PACKAGE     |
-|--------------|--------------------|-----------------|
+| PART | TEMP RANGE | PIN-PACKAGE |
+| - | - | - |
 | MAX2009EVKIT | -40 ° C to +85 ° C | 28 Thin QFN-EP* |
 | MAX2010EVKIT | -40 ° C to +85 ° C | 28 Thin QFN-EP* |
 
 ## MAX2010 Component List
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                  |
-|-----------------|-------|------------------------------------------------------------------------------|
-| C1, C2, C3, C10 |     4 | 100pF ± 5%, 50V C0G ceramic capacitors (0402) Murata GRP1555C1H101J          |
-| C4, C5          |     2 | 0.01µF ± 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K        |
-| C6, C8          |     2 | 15pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRP1555C1H150J            |
-| C7, C9          |     0 | Not installed                                                                |
-| C11, C12        |     2 | 2.2pF ± 0.1pF, 50V C0G ceramic capacitors (0402) Murata GRP1555C1H2R2B       |
-| J1, J2, J3, J4  |     4 | PC board edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
-| J5              |     1 | 2 x 10 header, 0.100in centers Molex 10-89-1201                              |
-| L1, L2          |     2 | 5.6nH ± 0.3nH chip inductors (0402) TOKO LL1005-FH5N6S                       |
-| R1, R2, R3      |     3 | 1k Ω ± 5% resistors (0402)                                                   |
-| U1              |     1 | MAX2010 28-pin thin QFN-EP Maxim MAX2010ETI-T                                |
-| VR1, VR2        |     2 | Hyperabrupt varactor diodes Skyworks SMV1232-079                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3, C10 | 4 | 100pF ± 5%, 50V C0G ceramic capacitors (0402) Murata GRP1555C1H101J |
+| C4, C5 | 2 | 0.01µF ± 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K |
+| C6, C8 | 2 | 15pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRP1555C1H150J |
+| C7, C9 | 0 | Not installed |
+| C11, C12 | 2 | 2.2pF ± 0.1pF, 50V C0G ceramic capacitors (0402) Murata GRP1555C1H2R2B |
+| J1, J2, J3, J4 | 4 | PC board edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
+| J5 | 1 | 2 x 10 header, 0.100in centers Molex 10-89-1201 |
+| L1, L2 | 2 | 5.6nH ± 0.3nH chip inductors (0402) TOKO LL1005-FH5N6S |
+| R1, R2, R3 | 3 | 1k Ω ± 5% resistors (0402) |
+| U1 | 1 | MAX2010 28-pin thin QFN-EP Maxim MAX2010ETI-T |
+| VR1, VR2 | 2 | Hyperabrupt varactor diodes Skyworks SMV1232-079 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -111,12 +111,12 @@ This section lists  the  recommended test equipment to verify  the  operation of
 
 ## Table 1. Phase Section Control Voltages
 
-| PIN (J5)   |   VOLTAGE (V) |
-|------------|---------------|
-| PB_IN      |             0 |
-| PD_CS1     |             0 |
-| PD_CS2     |             0 |
-| PF_S1*     |             5 |
+| PIN (J5) | VOLTAGE (V) |
+| - | - |
+| PB_IN | 0 |
+| PD_CS1 | 0 |
+| PD_CS2 | 0 |
+| PF_S1* | 5 |
 
 * Note: PF\_S1 is shorted to PF\_S2 on layer 4 of the PC board.
 
@@ -139,11 +139,11 @@ This section lists  the  recommended test equipment to verify  the  operation of
 
 ## Table 2. Gain Section Control Voltages
 
-| PIN (J5)   |   VOLTAGE (V) |
-|------------|---------------|
-| G_BP       |           1.2 |
-| G_FS       |             5 |
-| G_CS       |           1.0 |
+| PIN (J5) | VOLTAGE (V) |
+| - | - |
+| G_BP | 1.2 |
+| G_FS | 5 |
+| G_CS | 1.0 |
 
 ## Detailed Description
 

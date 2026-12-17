@@ -27,41 +27,41 @@ WIXVW
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX4986EVKIT+ | EV Kit |
 
 ## Component List
 
 * EP = Exposed pad.
 
-| DESIGNATION                                  |   QTY | DESCRIPTION                                                            |
-|----------------------------------------------|-------|------------------------------------------------------------------------|
-| C1, C3, C4, C9, C10, C19, C22, C27, C28, C37 |    10 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
-| C2, C25                                      |     2 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
-| C5-C8, C11-C18, C23, C24, C35, C36, C38-C41  |    20 | 0.01 F F Q 5%, 25V X7R ceramic capacitors (0402) Murata GRM155R71E103J |
-| C20, C21, C42                                |     3 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C105K   |
-| C26                                          |     1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K  |
-| D1                                           |     1 | Red LED (0603)                                                         |
-| H1                                           |     1 | Disk drive power connector                                             |
-| J1, J2, J3                                   |     3 | 7-position SATA vertical connectors                                    |
-| JU1                                          |     1 | 2-pin header                                                           |
-| JU2                                          |     1 | 3-pin header                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C4, C9, C10, C19, C22, C27, C28, C37 | 10 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C2, C25 | 2 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
+| C5-C8, C11-C18, C23, C24, C35, C36, C38-C41 | 20 | 0.01 F F Q 5%, 25V X7R ceramic capacitors (0402) Murata GRM155R71E103J |
+| C20, C21, C42 | 3 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C105K |
+| C26 | 1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K |
+| D1 | 1 | Red LED (0603) |
+| H1 | 1 | Disk drive power connector |
+| J1, J2, J3 | 3 | 7-position SATA vertical connectors |
+| JU1 | 1 | 2-pin header |
+| JU2 | 1 | 3-pin header |
 
-| DESIGNATION             |   QTY | DESCRIPTION                                            |
-|-------------------------|-------|--------------------------------------------------------|
-| P1, P2, P11-P18         |    10 | Edge-mount receptacle SMA connectors                   |
-| R1                      |     1 | 300 I Q 5% resistor (0603)                             |
-| R2-R8, R10-R15, R17-R22 |    19 | 10k I Q 5% resistors (0603)                            |
-| R9                      |     1 | 0 I Q 5% resistor (0603)                               |
-| R34, R35                |     2 | 49.9 I Q 1% resistors (0402)                           |
-| SW1, SW2, SW3           |     3 | 8-channel SPST DIP switches                            |
-| TP1                     |     1 | Red multipurpose test point                            |
-| TP2, TP3                |     2 | Black multipurpose test points                         |
-| U1, U2                  |     2 | SAS/SATA multiplexers (42 TQFN-EP*) Maxim MAX4986CTO+  |
-| U3                      |     1 | 500mA linear regulator (8 TDFN-EP*) Maxim MAX8902AATA+ |
-| -                       |     2 | Shunts                                                 |
-| -                       |     1 | PCB: MAX4986 EVALUATION KIT+                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| P1, P2, P11-P18 | 10 | Edge-mount receptacle SMA connectors |
+| R1 | 1 | 300 I Q 5% resistor (0603) |
+| R2-R8, R10-R15, R17-R22 | 19 | 10k I Q 5% resistors (0603) |
+| R9 | 1 | 0 I Q 5% resistor (0603) |
+| R34, R35 | 2 | 49.9 I Q 1% resistors (0402) |
+| SW1, SW2, SW3 | 3 | 8-channel SPST DIP switches |
+| TP1 | 1 | Red multipurpose test point |
+| TP2, TP3 | 2 | Black multipurpose test points |
+| U1, U2 | 2 | SAS/SATA multiplexers (42 TQFN-EP*) Maxim MAX4986CTO+ |
+| U3 | 1 | 500mA linear regulator (8 TDFN-EP*) Maxim MAX8902AATA+ |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX4986 EVALUATION KIT+ |
 
 \_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -69,8 +69,8 @@ WIXVW
 
 ## Component Supplier
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX4986 when contacting this component supplier.
@@ -108,12 +108,12 @@ The  MAX4986  EV  kit  is  fully  assembled  and  tested. Follow the steps below
 
 ## Table 1. Jumper Descriptions (JU1, JU2)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                           |
-|----------|------------------|-----------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Connects the +3.3V regulated supply to the MAX4986. Verify the supply by mea- suring the voltage between TP1 and TP2. |
-| JU1      | Open             | Apply an external +3.3V regulated supply between TP1 and TP2.                                                         |
-| JU2      | 1-2*             | VL is powered by on-board VCC.                                                                                        |
-| JU2      | 2-3              | VL is powered externally by applying a voltage to EXTVL.                                                              |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connects the +3.3V regulated supply to the MAX4986. Verify the supply by mea- suring the voltage between TP1 and TP2. |
+| JU1 | Open | Apply an external +3.3V regulated supply between TP1 and TP2. |
+| JU2 | 1-2* | VL is powered by on-board VCC. |
+| JU2 | 2-3 | VL is powered externally by applying a voltage to EXTVL. |
 
 2    \_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -165,65 +165,65 @@ The lower half of the EV kit provides two sets of calibration  traces  that  can
 
 ## Table 2. SW1 Switch Settings
 
-|   POSITION | NAME   | SETTINGS   | DESCRIPTION                              |
-|------------|--------|------------|------------------------------------------|
-|          1 | SEL    | Low*       | Connects the HOST (J3) to DEVICE A (J1)  |
-|          1 | SEL    | High       | Connects the HOST (J3) to DEVICE B (J2)  |
-|          2 | OAMPB  | Low*       | Drives DEVICE B (J2) with high amplitude |
-|          2 | OAMPB  | High       | Drives DEVICE B (J2) with low amplitude  |
-|          3 | OAMPA  | Low*       | Drives DEVICE A (J1) with high amplitude |
-|          3 | OAMPA  | High       | Drives DEVICE A (J1) with low amplitude  |
-|          4 | MODE   | Low*       | Sets SAS OOB threshold for HOST (J3)     |
-|          4 | MODE   | High       | Sets SATA OOB threshold for HOST (J3)    |
-|          5 | INEQ   | Low*       | Sets no input equalization for HOST (J3) |
-|          5 | INEQ   | High       | Sets input equalization for HOST (J3)    |
-|          6 | PEB    | Low*       | Sets no preemphasis for DEVICE B (J2)    |
-|          6 | PEB    | High       | Sets preemphasis for DEVICE B (J2)       |
-|          7 | PEA    | Low*       | Sets no preemphasis for DEVICE A (J1)    |
-|          7 | PEA    | High       | Sets preemphasis for DEVICE A (J1)       |
-|          8 | -      | -          | -                                        |
+| POSITION | NAME | SETTINGS | DESCRIPTION |
+| - | - | - | - |
+| 1 | SEL | Low* | Connects the HOST (J3) to DEVICE A (J1) |
+| 1 | SEL | High | Connects the HOST (J3) to DEVICE B (J2) |
+| 2 | OAMPB | Low* | Drives DEVICE B (J2) with high amplitude |
+| 2 | OAMPB | High | Drives DEVICE B (J2) with low amplitude |
+| 3 | OAMPA | Low* | Drives DEVICE A (J1) with high amplitude |
+| 3 | OAMPA | High | Drives DEVICE A (J1) with low amplitude |
+| 4 | MODE | Low* | Sets SAS OOB threshold for HOST (J3) |
+| 4 | MODE | High | Sets SATA OOB threshold for HOST (J3) |
+| 5 | INEQ | Low* | Sets no input equalization for HOST (J3) |
+| 5 | INEQ | High | Sets input equalization for HOST (J3) |
+| 6 | PEB | Low* | Sets no preemphasis for DEVICE B (J2) |
+| 6 | PEB | High | Sets preemphasis for DEVICE B (J2) |
+| 7 | PEA | Low* | Sets no preemphasis for DEVICE A (J1) |
+| 7 | PEA | High | Sets preemphasis for DEVICE A (J1) |
+| 8 | - | - | - |
 
 * Default position.
 
 ## Table 3. SW2 Switch Settings
 
-|   POSITION | NAME        | SETTINGS   | DESCRIPTION                                  |
-|------------|-------------|------------|----------------------------------------------|
-|          1 | EQA         | Low*       | Sets no input equalization for DEVICE A (J1) |
-|          1 | EQA         | High       | Sets input equalization for DEVICE A (J1)    |
-|          2 | EQB         | Low*       | Sets no input equalization for DEVICE B (J2) |
-|          2 | EQB         | High       | Sets input equalization for DEVICE B (J2)    |
-|          3 | OUTPE       | Low*       | Sets no preemphasis for HOST (J3)            |
-|          3 | OUTPE       | High       | Sets preemphasis for HOST (J3)               |
-|          4 | OAMP        | Low*       | Drives HOST (J3) with high amplitude         |
-|          4 | OAMP        | High       | Drives HOST (J3) with low amplitude          |
-|          5 | MODEB       | Low*       | Sets SAS OOB threshold for DEVICE B (J2)     |
-|          5 | MODEB       | High       | Sets SATA OOB threshold for DEVICE B (J2)    |
-|          6 | MODEA       | Low*       | Sets SAS OOB threshold for DEVICE A (J1)     |
-|          6 | MODEA       | High       | Sets SATA OOB threshold for DEVICE A (J1)    |
-|          7 | -           | -          | -                                            |
-|          8 | EN (pin 10) | Low*       | MAX4986 (U1) is in shutdown                  |
-|          8 | EN (pin 10) | High       | MAX4986 (U1) is enabled                      |
+| POSITION | NAME | SETTINGS | DESCRIPTION |
+| - | - | - | - |
+| 1 | EQA | Low* | Sets no input equalization for DEVICE A (J1) |
+| 1 | EQA | High | Sets input equalization for DEVICE A (J1) |
+| 2 | EQB | Low* | Sets no input equalization for DEVICE B (J2) |
+| 2 | EQB | High | Sets input equalization for DEVICE B (J2) |
+| 3 | OUTPE | Low* | Sets no preemphasis for HOST (J3) |
+| 3 | OUTPE | High | Sets preemphasis for HOST (J3) |
+| 4 | OAMP | Low* | Drives HOST (J3) with high amplitude |
+| 4 | OAMP | High | Drives HOST (J3) with low amplitude |
+| 5 | MODEB | Low* | Sets SAS OOB threshold for DEVICE B (J2) |
+| 5 | MODEB | High | Sets SATA OOB threshold for DEVICE B (J2) |
+| 6 | MODEA | Low* | Sets SAS OOB threshold for DEVICE A (J1) |
+| 6 | MODEA | High | Sets SATA OOB threshold for DEVICE A (J1) |
+| 7 | - | - | - |
+| 8 | EN (pin 10) | Low* | MAX4986 (U1) is in shutdown |
+| 8 | EN (pin 10) | High | MAX4986 (U1) is enabled |
 
 4    \_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 Table 4. SW3 Switch Settings
 
-|   POSITION | NAME   | SETTINGS   | DESCRIPTION                                   |
-|------------|--------|------------|-----------------------------------------------|
-|          1 | OAMPA2 | Low*       | Drives outputs (P11, P12) with high amplitude |
-|          1 | OAMPA2 | High       | Drives outputs (P11, P12) with low amplitude  |
-|          2 | EN2    | Low*       | MAX4986 (U2) is in shutdown                   |
-|          2 | EN2    | High       | MAX4986 (U2) is enabled                       |
-|          3 | MODE2  | Low*       | Sets SAS OOB threshold                        |
-|          3 | MODE2  | High       | Sets SATA OOB threshold                       |
-|          4 | INEQ2  | Low*       | Sets P1, P2 inputs with no equalization       |
-|          4 | INEQ2  | High       | Sets P1, P2 inputs with equalization          |
-|          5 | PEA2   | Low*       | Sets P11, P12 outputs with no preemphasis     |
-|          5 | PEA2   | High       | Sets P11, P12 outputs with preemphasis        |
-|          6 | -      | -          | -                                             |
-|          7 | -      | -          | -                                             |
-|          8 | -      | -          | -                                             |
+| POSITION | NAME | SETTINGS | DESCRIPTION |
+| - | - | - | - |
+| 1 | OAMPA2 | Low* | Drives outputs (P11, P12) with high amplitude |
+| 1 | OAMPA2 | High | Drives outputs (P11, P12) with low amplitude |
+| 2 | EN2 | Low* | MAX4986 (U2) is in shutdown |
+| 2 | EN2 | High | MAX4986 (U2) is enabled |
+| 3 | MODE2 | Low* | Sets SAS OOB threshold |
+| 3 | MODE2 | High | Sets SATA OOB threshold |
+| 4 | INEQ2 | Low* | Sets P1, P2 inputs with no equalization |
+| 4 | INEQ2 | High | Sets P1, P2 inputs with equalization |
+| 5 | PEA2 | Low* | Sets P11, P12 outputs with no preemphasis |
+| 5 | PEA2 | High | Sets P11, P12 outputs with preemphasis |
+| 6 | - | - | - |
+| 7 | - | - | - |
+| 8 | - | - | - |
 
 ## MAX4986 Evaluation Kit
 

@@ -7,22 +7,22 @@ The IC operates from a +2.4V to +5.5V supply voltage but can boost battery volta
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                        |
-|---------------|-------|------------------------------------------------------------------------------------|
-| C1            |     1 | 10µF, 6.3V,X5Rceramiccap (1206) Taiyo Yuden JMK316BJ106ML or equivalent            |
-| C2            |     1 | 0.1µF, 16V, X7R ceramiccap (0603) Taiyo Yuden EMK107BJ104KA or equivalent          |
-| C3            |     1 | 1.0pF, 25V, X7Rceramiccap (1206) Taiyo Yuden TMK316BJ105KL or equivalent           |
-| C4            |     1 | 10pF, 50V, COGceramiccap(0603) Murata GRM39COG100D050 or Taiyo Yuden UMK107CG100DZ |
-| R1            |     1 | 1.0M Ω ± 1% resistor (0805)                                                        |
-| R2            |     1 | 75k Ω ± 1% resistor (0805)                                                         |
-| D1            |     1 | 0.5A schottky diode (SOD-123) Nihon EP05Q03L                                       |
-| L1            |     1 | 10 µ H, 1.2A inductor Sumida CDRH5D18-100                                          |
-| U1            |     1 | MAX1606EUA (8-pin µ MAX)                                                           |
-| JU1, JU2      |     2 | 3-pin headers                                                                      |
-| None          |     2 | Shunts                                                                             |
-| None          |     1 | MAX1606 PC board                                                                   |
-| None          |     1 | MAX1606 data sheet                                                                 |
-| None          |     1 | MAX1606 EV kit data sheet                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF, 6.3V,X5Rceramiccap (1206) Taiyo Yuden JMK316BJ106ML or equivalent |
+| C2 | 1 | 0.1µF, 16V, X7R ceramiccap (0603) Taiyo Yuden EMK107BJ104KA or equivalent |
+| C3 | 1 | 1.0pF, 25V, X7Rceramiccap (1206) Taiyo Yuden TMK316BJ105KL or equivalent |
+| C4 | 1 | 10pF, 50V, COGceramiccap(0603) Murata GRM39COG100D050 or Taiyo Yuden UMK107CG100DZ |
+| R1 | 1 | 1.0M Ω ± 1% resistor (0805) |
+| R2 | 1 | 75k Ω ± 1% resistor (0805) |
+| D1 | 1 | 0.5A schottky diode (SOD-123) Nihon EP05Q03L |
+| L1 | 1 | 10 µ H, 1.2A inductor Sumida CDRH5D18-100 |
+| U1 | 1 | MAX1606EUA (8-pin µ MAX) |
+| JU1, JU2 | 2 | 3-pin headers |
+| None | 2 | Shunts |
+| None | 1 | MAX1606 PC board |
+| None | 1 | MAX1606 data sheet |
+| None | 1 | MAX1606 EV kit data sheet |
 
 - ♦ Input Voltage
 - +0.8V to +5.5V (VIN)
@@ -40,17 +40,17 @@ The IC operates from a +2.4V to +5.5V supply voltage but can boost battery volta
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE      | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX1606EVKIT | 0 ° C to +70 ° C | 8 µ MAX      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1606EVKIT | 0 ° C to +70 ° C | 8 µ MAX |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
-| Murata      | 814-237-1431 | 814-238-0409 |
-| Nihon USA   | 661-867-2555 | 661-867-2698 |
-| Sumida      | 847-956-0666 | 847-956-0702 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Murata | 814-237-1431 | 814-238-0409 |
+| Nihon USA | 661-867-2555 | 661-867-2698 |
+| Sumida | 847-956-0666 | 847-956-0702 |
 | Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 
 Note: Please indicate that you are using the MAX1606 when contacting these component suppliers.
@@ -122,18 +122,18 @@ The MAX1606 EV kit can be operated from a single power supply. To evaluate the E
 
 ## Table 1. Jumper JU2 Options
 
-| SHUNT LOCATION   | SHDN PIN         | MAX1606 OUTPUT                               |
-|------------------|------------------|----------------------------------------------|
-| 1 and 2          | Connected to VCC | MAX1606 enabled, VOUT = +18V (as configured) |
-| 2 and 3          | Connected to GND | Shutdown mode, VOUT = 0V                     |
+| SHUNT LOCATION | SHDN PIN | MAX1606 OUTPUT |
+| - | - | - |
+| 1 and 2 | Connected to VCC | MAX1606 enabled, VOUT = +18V (as configured) |
+| 2 and 3 | Connected to GND | Shutdown mode, VOUT = 0V |
 
 ## Table 2. Jumper JU1 Options
 
-| SHUNT LOCATION   | LIM PIN          |   INDUCTOR CURRENT LIMIT (mA) |
-|------------------|------------------|-------------------------------|
-| 1 and 2          | Connected to VCC |                           500 |
-| 2 and 3          | Connected to GND |                           125 |
-| None             | Floating         |                           250 |
+| SHUNT LOCATION | LIM PIN | INDUCTOR CURRENT LIMIT (mA) |
+| - | - | - |
+| 1 and 2 | Connected to VCC | 500 |
+| 2 and 3 | Connected to GND | 125 |
+| None | Floating | 250 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -5,17 +5,17 @@ The MAX1737 evaluation kit (EV kit) is an assembled and tested PC board that imp
 
 The MAX1737 detects faulty cells and terminates charging. Two capacitors are used to set the charge termination, prequalification, and fault timeout periods. Three LEDs indicate the charging status. A user-supplied thermistor can be connected to the MAX1737 EV kit  to  monitor battery temperature and suspend charging for over- and undertemperature conditions.
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                                                                                                  |
-|------------------------------|-------|------------------------------------------------------------------------------------------------------------------------------|
-| C1                           |     1 | 4.7 µ F, 10V X5R ceramic capacitor Taiyo Yuden LMK316BJ475ML or Murata GRM42-6X5R475K10                                      |
-| C2, C4, C7, C10, C11         |     5 | 0.1 µ F, 50V X7R ceramic capacitors (0805) MurataGRM40034X7R104K050 or Taiyo Yuden UMK212BJ104KG                             |
-| C3                           |     1 | 0.22 µ F, 50V X7R ceramic capacitor Taiyo Yuden UMK316BJ224ML                                                                |
-| C5, C6                       |     2 | 0.047 µ F, 50V X7R ceramic capacitors                                                                                        |
-| C8, C9                       |     2 | 0.1 µ F, 50V X7R ceramic capacitors (1206)                                                                                   |
-| C12, C13, C14, C21, C22, C23 |     6 | 1000pF, 50V X7R ceramic capacitors                                                                                           |
-| C15                          |     1 | 68 µ F, 20V, 0.150 Ω , low-ESR tantalum capacitor AVX TPSE686M020R0150                                                       |
-| C18, C19                     |     2 | 22 µ F, 35V, 0.300 Ω , low-ESR tantalum capacitors AVX TPSE226M035R0300 or Kemet T495X226M035AS                              |
-| D1, D4                       |     2 | Schottky diodes, 3A, 40V Fairchild MBRS340, General Semiconductor SS34, Motorola MBRS340, or Vishay Liteon/Diodes, Inc. B340 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 4.7 µ F, 10V X5R ceramic capacitor Taiyo Yuden LMK316BJ475ML or Murata GRM42-6X5R475K10 |
+| C2, C4, C7, C10, C11 | 5 | 0.1 µ F, 50V X7R ceramic capacitors (0805) MurataGRM40034X7R104K050 or Taiyo Yuden UMK212BJ104KG |
+| C3 | 1 | 0.22 µ F, 50V X7R ceramic capacitor Taiyo Yuden UMK316BJ224ML |
+| C5, C6 | 2 | 0.047 µ F, 50V X7R ceramic capacitors |
+| C8, C9 | 2 | 0.1 µ F, 50V X7R ceramic capacitors (1206) |
+| C12, C13, C14, C21, C22, C23 | 6 | 1000pF, 50V X7R ceramic capacitors |
+| C15 | 1 | 68 µ F, 20V, 0.150 Ω , low-ESR tantalum capacitor AVX TPSE686M020R0150 |
+| C18, C19 | 2 | 22 µ F, 35V, 0.300 Ω , low-ESR tantalum capacitors AVX TPSE226M035R0300 or Kemet T495X226M035AS |
+| D1, D4 | 2 | Schottky diodes, 3A, 40V Fairchild MBRS340, General Semiconductor SS34, Motorola MBRS340, or Vishay Liteon/Diodes, Inc. B340 |
 
 <!-- image -->
 
@@ -31,32 +31,32 @@ The MAX1737 detects faulty cells and terminates charging. Two capacitors are use
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX1737EVKIT | 0°C to +70°C  | 28 QSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1737EVKIT | 0°C to +70°C | 28 QSOP |
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                                  |
-|--------------------|-------|--------------------------------------------------------------------------------------------------------------|
-| D2, D3             |     2 | Diodes 1N4148-type Fairchild MMSD4148, General Semiconductor 1N4148W, or Vishay Liteon/ Diodes, Inc. 1N4148W |
-| JU1, JU3, JU4      |     5 | 2-pin headers                                                                                                |
-| JU2, JU5           |     2 | 3-pin headers                                                                                                |
-| JU6                |     1 | 4-pin header                                                                                                 |
-| JU7, JU8           |     0 | Not installed                                                                                                |
-| L1                 |     1 | 22 µ H, 2.8A inductor Sumida CDRH124-220                                                                     |
-| LED1, LED2         |     2 | Light-emitting diodes (green)                                                                                |
-| LED3               |     1 | Light-emitting diode (red)                                                                                   |
-| N1 (N1A, N1B)      |     1 | Dual N-channel MOSFET Fairchild FDS6990A                                                                     |
-| R1, R11            |     2 | 10k Ω ± 5% resistors                                                                                         |
-| R2, R3, R4         |     3 | 1k Ω ± 5% resistors                                                                                          |
-| R5 - R10           |     6 | 100k Ω ± 1% resistors                                                                                        |
-| R12                |     1 | 0.05 Ω± 1%,0.5W sense resistor Dale-Vishay WSL-2010-R050F or IRC LRC-LR2010-01-R050-F                        |
-| R13, R14, R19, R20 |     4 | 4.7 Ω ± 5% resistors                                                                                         |
-| R15, R17           |     0 | Not installed                                                                                                |
-| R18                |     1 | 0.1 Ω± 1%,0.5Wsenseresistor Dale-Vishay WSL-2512-R100F or IRC LRC-LR2512-01-R100-F                           |
-| U1                 |     1 | MAX1737EEI                                                                                                   |
-| None               |     5 | Shunts                                                                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D2, D3 | 2 | Diodes 1N4148-type Fairchild MMSD4148, General Semiconductor 1N4148W, or Vishay Liteon/ Diodes, Inc. 1N4148W |
+| JU1, JU3, JU4 | 5 | 2-pin headers |
+| JU2, JU5 | 2 | 3-pin headers |
+| JU6 | 1 | 4-pin header |
+| JU7, JU8 | 0 | Not installed |
+| L1 | 1 | 22 µ H, 2.8A inductor Sumida CDRH124-220 |
+| LED1, LED2 | 2 | Light-emitting diodes (green) |
+| LED3 | 1 | Light-emitting diode (red) |
+| N1 (N1A, N1B) | 1 | Dual N-channel MOSFET Fairchild FDS6990A |
+| R1, R11 | 2 | 10k Ω ± 5% resistors |
+| R2, R3, R4 | 3 | 1k Ω ± 5% resistors |
+| R5 - R10 | 6 | 100k Ω ± 1% resistors |
+| R12 | 1 | 0.05 Ω± 1%,0.5W sense resistor Dale-Vishay WSL-2010-R050F or IRC LRC-LR2010-01-R050-F |
+| R13, R14, R19, R20 | 4 | 4.7 Ω ± 5% resistors |
+| R15, R17 | 0 | Not installed |
+| R18 | 1 | 0.1 Ω± 1%,0.5Wsenseresistor Dale-Vishay WSL-2512-R100F or IRC LRC-LR2512-01-R100-F |
+| U1 | 1 | MAX1737EEI |
+| None | 5 | Shunts |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -121,41 +121,41 @@ Jumper JU5 sets the voltage per cell. Jumper JU6 selects the number of series ce
 
 ## Table 1. Jumper Selection
 
-| JUMPER   | JUMPER POSITION   | FUNCTION                                                                      |
-|----------|-------------------|-------------------------------------------------------------------------------|
-| JU1      | Open              | Open before connecting a thermistor from THERM to GND pads.                   |
-| JU1      | Closed*           | Bypasses THERM with 10k Ω resistor.                                           |
-| JU2      | 1-2*              | SHDN = high. MAX1737 enabled.                                                 |
-| JU2      | 2-3               | SHDN = low. MAX1737 disabled.                                                 |
-| JU2      | Open              | Drive SHDN pad with an external signal.                                       |
-| JU3      | Open              | ISETOUT = REF/2. Charging current limited to 1A.                              |
-| JU3      | Closed*           | ISETOUT = REF. Charging current limited to 2A.                                |
-| JU4      | Open              | ISETIN = REF/2. Input current limited to 1A.                                  |
-| JU4      | Closed*           | ISETIN = REF. Input current limited to 2A.                                    |
-| JU5      | 1-2               | VADJ = REF. Voltage per cell = 4.4V.                                          |
-| JU5      | 2-3               | VADJ = GND. Voltage per cell = 4.0V.                                          |
-| JU5      | Open*             | VADJ = REF/2. Voltage per cell = 4.2V. Set by resistor-dividers R9 and R10. † |
-| JU6      | 1-2*              | CELL = GND. Cell count = 1.                                                   |
-| JU6      | 1-3               | CELL = VL. Cell count = 4.                                                    |
-| JU6      | 1-4               | CELL = REF. Cell count = 3.                                                   |
-| JU6      | Open              | CELL = Float. Cell count = 2.                                                 |
+| JUMPER | JUMPER POSITION | FUNCTION |
+| - | - | - |
+| JU1 | Open | Open before connecting a thermistor from THERM to GND pads. |
+| JU1 | Closed* | Bypasses THERM with 10k Ω resistor. |
+| JU2 | 1-2* | SHDN = high. MAX1737 enabled. |
+| JU2 | 2-3 | SHDN = low. MAX1737 disabled. |
+| JU2 | Open | Drive SHDN pad with an external signal. |
+| JU3 | Open | ISETOUT = REF/2. Charging current limited to 1A. |
+| JU3 | Closed* | ISETOUT = REF. Charging current limited to 2A. |
+| JU4 | Open | ISETIN = REF/2. Input current limited to 1A. |
+| JU4 | Closed* | ISETIN = REF. Input current limited to 2A. |
+| JU5 | 1-2 | VADJ = REF. Voltage per cell = 4.4V. |
+| JU5 | 2-3 | VADJ = GND. Voltage per cell = 4.0V. |
+| JU5 | Open* | VADJ = REF/2. Voltage per cell = 4.2V. Set by resistor-dividers R9 and R10. † |
+| JU6 | 1-2* | CELL = GND. Cell count = 1. |
+| JU6 | 1-3 | CELL = VL. Cell count = 4. |
+| JU6 | 1-4 | CELL = REF. Cell count = 3. |
+| JU6 | Open | CELL = Float. Cell count = 2. |
 
 ## Component Suppliers
 
-| SUPPLIER                          | PHONE        | FAX          |
-|-----------------------------------|--------------|--------------|
-| AVX                               | 803-946-0690 | 803-626-3123 |
-| BC Components                     | 803-772-2500 |              |
-| Dale-Vishay                       | 402-564-3131 | 402-563-6418 |
-| Fairchild                         | 408-822-2000 | 408-822-2102 |
-| General Semiconductor             | 631-847-3000 | 631-847-3236 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| BC Components | 803-772-2500 |  |
+| Dale-Vishay | 402-564-3131 | 402-563-6418 |
+| Fairchild | 408-822-2000 | 408-822-2102 |
+| General Semiconductor | 631-847-3000 | 631-847-3236 |
 | International Resistive Co. (IRC) | 310-322-3331 | 310-322-3332 |
-| Kemet                             | 408-986-0424 | 408-986-1442 |
-| Motorola                          | 303-675-2140 | 303-675-2150 |
-| Murata                            | 814-237-1431 | 814-238-0490 |
-| Sumida                            | 847-956-0666 | 847-956-0702 |
-| Taiyo Yuden                       | 408-573-4150 | 408-573-4159 |
-| Vishay Liteon/Diodes, Inc.        | 805-446-4800 | 805-446-4850 |
+| Kemet | 408-986-0424 | 408-986-1442 |
+| Motorola | 303-675-2140 | 303-675-2150 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| Sumida | 847-956-0666 | 847-956-0702 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
+| Vishay Liteon/Diodes, Inc. | 805-446-4800 | 805-446-4850 |
 
 <!-- image -->
 

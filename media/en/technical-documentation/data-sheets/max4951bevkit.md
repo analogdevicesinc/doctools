@@ -22,38 +22,38 @@ The characterization circuit is provided for eye diagram evaluation  using  SMA 
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX4951BEVKIT+ | EV Kit |
 
 ## Component List
 
 * EP = Exposed pad.
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                                                 |
-|--------------------------|-------|---------------------------------------------------------------------------------------------|
-| C1-C8, C14- C17, C22-C25 |    16 | 0.01 F F Q 10%, 25V X7R ceramic capacitors (0402) Murata GRM155R71E103KA TDK C1005X7R1E103K |
-| C9, C18, C26, C27        |     4 | 1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K TDK C1608X7R1C105K     |
-| C10-C13, C19, C20, C21   |     7 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K TDK C1005X7R1C104K   |
-| C28                      |     1 | 4.7 F F Q 10%, 10V X7R ceramic capacitor (0805) Murata GRM21BR71A475K                       |
-| D1                       |     1 | Green LED (0603)                                                                            |
-| H1                       |     1 | Disk-drive power connector                                                                  |
-| J1, J2                   |     2 | 7-position SATA vertical connectors                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C8, C14- C17, C22-C25 | 16 | 0.01 F F Q 10%, 25V X7R ceramic capacitors (0402) Murata GRM155R71E103KA TDK C1005X7R1E103K |
+| C9, C18, C26, C27 | 4 | 1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K TDK C1608X7R1C105K |
+| C10-C13, C19, C20, C21 | 7 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K TDK C1005X7R1C104K |
+| C28 | 1 | 4.7 F F Q 10%, 10V X7R ceramic capacitor (0805) Murata GRM21BR71A475K |
+| D1 | 1 | Green LED (0603) |
+| H1 | 1 | Disk-drive power connector |
+| J1, J2 | 2 | 7-position SATA vertical connectors |
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                          |
-|-------------------------|-------|----------------------------------------------------------------------|
-| JU1, JU2, JU3, JU5, JU7 |     5 | 3-pin headers, 0.1in centers                                         |
-| JU4                     |     1 | 2-pin header, 0.1in centers                                          |
-| JU6, JU8, JU9           |     0 | Not installed, 3-pin headers                                         |
-| P1-P10                  |    10 | Edge-mount receptacle SMA connectors                                 |
-| R1                      |     1 | 200 I Q 5% resistor (0603)                                           |
-| R2, R3                  |     2 | 49.9 I Q 1% resistors (0603)                                         |
-| R4, R6                  |     2 | 0 I resistors (0603)                                                 |
-| R5                      |     0 | Not installed, resistor (0603)                                       |
-| U1, U2                  |     2 | SATA/eSATA bidirectional redrivers (20 TQFN-EP*) Maxim MAX4951BECTP+ |
-| U3                      |     1 | 3.3V regulator (6 SOT23) Maxim MAX6329TPUT-T+ (Top Mark: AAIP)       |
-| -                       |     6 | Shunts                                                               |
-| -                       |     1 | PCB: MAX4951B EVALUATION KIT+                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2, JU3, JU5, JU7 | 5 | 3-pin headers, 0.1in centers |
+| JU4 | 1 | 2-pin header, 0.1in centers |
+| JU6, JU8, JU9 | 0 | Not installed, 3-pin headers |
+| P1-P10 | 10 | Edge-mount receptacle SMA connectors |
+| R1 | 1 | 200 I Q 5% resistor (0603) |
+| R2, R3 | 2 | 49.9 I Q 1% resistors (0603) |
+| R4, R6 | 2 | 0 I resistors (0603) |
+| R5 | 0 | Not installed, resistor (0603) |
+| U1, U2 | 2 | SATA/eSATA bidirectional redrivers (20 TQFN-EP*) Maxim MAX4951BECTP+ |
+| U3 | 1 | 3.3V regulator (6 SOT23) Maxim MAX6329TPUT-T+ (Top Mark: AAIP) |
+| - | 6 | Shunts |
+| - | 1 | PCB: MAX4951B EVALUATION KIT+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -61,10 +61,10 @@ The characterization circuit is provided for eye diagram evaluation  using  SMA 
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX4951BE when contacting these component suppliers.
 
@@ -107,11 +107,11 @@ The  MAX4951B  EV  kit  is  fully  assembled  and  tested. Follow the steps belo
 
 ## Table 1. Default Shunt Positions
 
-| JUMPER        | SHUNT POSITION   |
-|---------------|------------------|
-| JU1, JU5      | 1-2              |
-| JU2, JU3, JU7 | 2-3              |
-| JU4           | Installed        |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| JU1, JU5 | 1-2 |
+| JU2, JU3, JU7 | 2-3 |
+| JU4 | Installed |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -127,19 +127,19 @@ The user can also connect directly  to  a  +3.3V  supply, which  is  available  
 
 Table 2. Jumper JU4 Function
 
-| SHUNT POSITION   | VCC PIN (U1)                      | DESCRIPTION                                                                                   |
-|------------------|-----------------------------------|-----------------------------------------------------------------------------------------------|
-| Installed*       | Connected to on- board LDO output | U1 powered by LDO output, +3.3V                                                               |
-| Not installed    | Connected to external supply      | U1 powered by +3.3V from an external supply (remove the shunt from JU4 before applying power) |
+| SHUNT POSITION | VCC PIN (U1) | DESCRIPTION |
+| - | - | - |
+| Installed* | Connected to on- board LDO output | U1 powered by LDO output, +3.3V |
+| Not installed | Connected to external supply | U1 powered by +3.3V from an external supply (remove the shunt from JU4 before applying power) |
 
 * Default position.
 
 Table 3. Jumper JU1 Function
 
-| SHUNT POSITION   | EN PIN (U1)        | DESCRIPTION                                                 |
-|------------------|--------------------|-------------------------------------------------------------|
-| 1-2*             | Connected to +3.3V | MAX4951BE redriver enabled for normal operation             |
-| 2-3              | Connected to GND   | MAX4951BE redriver disabled and device is in low-power mode |
+| SHUNT POSITION | EN PIN (U1) | DESCRIPTION |
+| - | - | - |
+| 1-2* | Connected to +3.3V | MAX4951BE redriver enabled for normal operation |
+| 2-3 | Connected to GND | MAX4951BE redriver disabled and device is in low-power mode |
 
 * Default position.
 
@@ -155,21 +155,21 @@ The MAX4951BE host and device can be evaluated with or without  preemphasis.  Co
 
 Table 4. Jumper JU2 Function
 
-| SHUNT POSITION   | PB PIN (U1)        | DESCRIPTION                             |
-|------------------|--------------------|-----------------------------------------|
-| 1-2              | Connected to +3.3V | Channel B output preem- phasis enabled  |
-| 2-3*             | Connected to GND   | Channel B output preem- phasis disabled |
-| Not installed    | Not connected      | Channel B output preem- phasis disabled |
+| SHUNT POSITION | PB PIN (U1) | DESCRIPTION |
+| - | - | - |
+| 1-2 | Connected to +3.3V | Channel B output preem- phasis enabled |
+| 2-3* | Connected to GND | Channel B output preem- phasis disabled |
+| Not installed | Not connected | Channel B output preem- phasis disabled |
 
 * Default position.
 
 Table 5. Jumper JU3 Function
 
-| SHUNT POSITION   | PA PIN (U1)        | DESCRIPTION                           |
-|------------------|--------------------|---------------------------------------|
-| 1-2              | Connected to +3.3V | Channel A output preemphasis enabled  |
-| 2-3*             | Connected to GND   | Channel A output preemphasis disabled |
-| Not installed    | Not connected      | Channel A output preemphasis disabled |
+| SHUNT POSITION | PA PIN (U1) | DESCRIPTION |
+| - | - | - |
+| 1-2 | Connected to +3.3V | Channel A output preemphasis enabled |
+| 2-3* | Connected to GND | Channel A output preemphasis disabled |
+| Not installed | Not connected | Channel A output preemphasis disabled |
 
 * Default position.
 
@@ -191,10 +191,10 @@ The  MAX4951BE  (U2)  is  enabled/disabled  by  configuring  jumper  JU5  (see  
 
 ## Table 6. Jumper JU5 Function
 
-| SHUNT POSITION   | EN PIN (U2)        | DESCRIPTION                                                         |
-|------------------|--------------------|---------------------------------------------------------------------|
-| 1-2*             | Connected to +3.3V | MAX4951BE redriver enabled for normal operation                     |
-| 2-3              | Connected to GND   | MAX4951BE redriver disabled and device is in low-power standby mode |
+| SHUNT POSITION | EN PIN (U2) | DESCRIPTION |
+| - | - | - |
+| 1-2* | Connected to +3.3V | MAX4951BE redriver enabled for normal operation |
+| 2-3 | Connected to GND | MAX4951BE redriver disabled and device is in low-power standby mode |
 
 MAX4951BE buffers are powered down and the part is placed in low-power mode.
 
@@ -208,11 +208,11 @@ The lower half of the MAX4951B EV kit provides two sets of calibration traces th
 
 Table 7. Jumper JU7 Function
 
-| SHUNT POSITION   | PA PIN (U2)        | DESCRIPTION                           |
-|------------------|--------------------|---------------------------------------|
-| 1-2              | Connected to +3.3V | Channel A output preemphasis enabled  |
-| 2-3*             | Connected to GND   | Channel A output preemphasis disabled |
-| Not installed    | Not connected      | Channel A output preemphasis disabled |
+| SHUNT POSITION | PA PIN (U2) | DESCRIPTION |
+| - | - | - |
+| 1-2 | Connected to +3.3V | Channel A output preemphasis enabled |
+| 2-3* | Connected to GND | Channel A output preemphasis disabled |
+| Not installed | Not connected | Channel A output preemphasis disabled |
 
 4      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -288,9 +288,9 @@ Figure 6. MAX4951B EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                       | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 11/09           | Initial release                                                                                                   | -               |
-|                 1 | 4/10            | Revised the Output Preemphasis (JU2, JU3) section (formerly named Output Boost Control (JU2, JU3)) and Tables 3-6 | 3, 4            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/09 | Initial release | - |
+| 1 | 4/10 | Revised the Output Preemphasis (JU2, JU3) section (formerly named Output Boost Control (JU2, JU3)) and Tables 3-6 | 3, 4 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

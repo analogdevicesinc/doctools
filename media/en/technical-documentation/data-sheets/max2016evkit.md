@@ -5,36 +5,36 @@ The MAX2016 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE        |
-|-----------------------|--------------|----------------|
-| AVX Corp.             | 803-946-0690 | www.avx.com    |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corp. | 803-946-0690 | www.avx.com |
 | Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
 
 Note: Indicate that you are using the MAX2016 when contacting these component suppliers.
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                             |
-|------------------|-------|-------------------------------------------------------------------------|
-| C1, C2, C8, C9   |     4 | 680pF ± 5%, 50V C0G ceramic capacitors (0402) Murata GRP1555C1H681J     |
-| C3, C6, C10, C13 |     4 | 33pF ± 5%, 50V C0G ceramic capacitors (0402) Murata GRP1555C1H330J      |
-| C4, C7, C11, C14 |     4 | 0.1µF ± 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K    |
-| C5, C12, C15     |     0 | Not installed, capacitors (0603)                                        |
-| C16, C17         |     0 | Not installed, capacitors (0402)                                        |
-| C18              |     1 | 10µF ± 10%, 16V tantalum capacitor (C case) AVX TAJC106K016R            |
-| J1, J2           |     2 | PCB edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C8, C9 | 4 | 680pF ± 5%, 50V C0G ceramic capacitors (0402) Murata GRP1555C1H681J |
+| C3, C6, C10, C13 | 4 | 33pF ± 5%, 50V C0G ceramic capacitors (0402) Murata GRP1555C1H330J |
+| C4, C7, C11, C14 | 4 | 0.1µF ± 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C5, C12, C15 | 0 | Not installed, capacitors (0603) |
+| C16, C17 | 0 | Not installed, capacitors (0402) |
+| C18 | 1 | 10µF ± 10%, 16V tantalum capacitor (C case) AVX TAJC106K016R |
+| J1, J2 | 2 | PCB edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                 |
-|--------------------|-------|-----------------------------------------------------------------------------|
-| R1-R5              |     5 | 0 Ω resistors (0402) Any                                                    |
-| R6                 |     1 | 0 Ω resistor (1206) Any                                                     |
-| R7-R10             |     0 | Not installed, resistors                                                    |
-| TP1                |     1 | Large test point for 0.062in PCB (red) Mouser 151-107 or equivalent         |
-| TP2, TP4, TP9      |     3 | Large test points for 0.062in PC board (black) Mouser 151-103 or equivalent |
-| TP3, TP5-TP8, TP10 |     6 | Large test points for 0.062in PC board (white) Mouser 151-101 or equivalent |
-| TP11, TP12, TP13   |     0 | Not installed, test points                                                  |
-| U1                 |     1 | MAX2016ETI †                                                                |
-| -                  |     1 | PCB: MAX2016EVKIT                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1-R5 | 5 | 0 Ω resistors (0402) Any |
+| R6 | 1 | 0 Ω resistor (1206) Any |
+| R7-R10 | 0 | Not installed, resistors |
+| TP1 | 1 | Large test point for 0.062in PCB (red) Mouser 151-107 or equivalent |
+| TP2, TP4, TP9 | 3 | Large test points for 0.062in PC board (black) Mouser 151-103 or equivalent |
+| TP3, TP5-TP8, TP10 | 6 | Large test points for 0.062in PC board (white) Mouser 151-101 or equivalent |
+| TP11, TP12, TP13 | 0 | Not installed, test points |
+| U1 | 1 | MAX2016ETI † |
+| - | 1 | PCB: MAX2016EVKIT |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -61,8 +61,8 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Ordering Information
 
-| PART         | TEMP RANGE         | PIN-PACKAGE      |
-|--------------|--------------------|------------------|
+| PART | TEMP RANGE | PIN-PACKAGE |
+| - | - | - |
 | MAX2016EVKIT | -40 ° C to +85 ° C | 28 Thin QFN-EP** |
 
 ## MAX2016 Evaluation Kit

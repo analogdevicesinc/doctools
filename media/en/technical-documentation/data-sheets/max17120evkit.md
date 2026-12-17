@@ -18,36 +18,36 @@ The MAX17120 evaluation kit (EV kit) is  an  assembled and tested circuit board 
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17120EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
-| C3            |     1 | 1 F F Q 10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A105K TDK C1608X5R1A105K    |
-| C4, C5        |     2 | 1 F F Q 10%, 50V X7R ceramic capacitors (1206) Murata GRM31MR71H105KA TDK C3216X7R1H105K  |
-| C6-C11        |     6 | 0.01 F F Q 10%, 100V X7R ceramic capacitors (0603) Murata GRM188R72A103K                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| C3 | 1 | 1 F F Q 10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A105K TDK C1608X5R1A105K |
+| C4, C5 | 2 | 1 F F Q 10%, 50V X7R ceramic capacitors (1206) Murata GRM31MR71H105KA TDK C3216X7R1H105K |
+| C6-C11 | 6 | 0.01 F F Q 10%, 100V X7R ceramic capacitors (0603) Murata GRM188R72A103K |
 
-| DESIGNATION                                             |   QTY | DESCRIPTION                                                           |
-|---------------------------------------------------------|-------|-----------------------------------------------------------------------|
-| C12                                                     |     1 | 4700pF Q 10%, 100V X7R ceramic capacitor (0603) Murata GRM188R72A472K |
-| CKVBCS1, CKVBCS2, CKVBCS3, CKVCS1, CKVCS2, CKVCS3, DISH |     7 | Test points, white                                                    |
-| JU1                                                     |     1 | 2-pin header, 0.1in centers                                           |
-| R1                                                      |     1 | 20k I Q 5% resistor (0603)                                            |
-| R2-R14                                                  |    13 | 200 I Q 5% resistors (1210)                                           |
-| U1                                                      |     1 | High-voltage scan driver (32 TQFN) Maxim MAX17120ETJ+                 |
-| -                                                       |     1 | Shunt                                                                 |
-| -                                                       |     1 | PCB: MAX17120 EVALUATION KIT+                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C12 | 1 | 4700pF Q 10%, 100V X7R ceramic capacitor (0603) Murata GRM188R72A472K |
+| CKVBCS1, CKVBCS2, CKVBCS3, CKVCS1, CKVCS2, CKVCS3, DISH | 7 | Test points, white |
+| JU1 | 1 | 2-pin header, 0.1in centers |
+| R1 | 1 | 20k I Q 5% resistor (0603) |
+| R2-R14 | 13 | 200 I Q 5% resistors (1210) |
+| U1 | 1 | High-voltage scan driver (32 TQFN) Maxim MAX17120ETJ+ |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX17120 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX17120 when contacting these component suppliers.
 
@@ -65,13 +65,13 @@ Note: Indicate that you are using the MAX17120 when contacting these component s
 - Voltmeter
 - 7) Verify the CKV\_ and CKVB\_ logic at the respective test points:
 
-| SIGNAL   | LOGIC STATE   | LOGIC STATE   | LOGIC STATE   | LOGIC STATE   | LOGIC STATE   |
-|----------|---------------|---------------|---------------|---------------|---------------|
-| EN       | H             | H             | H             | H             | L             |
-| STV      | L             | L             | H             | H             | X             |
-| CPV_     | L             | ↑             | L             | H             | X             |
-| CKV_     | Hi-Z (CS)     | Toggle        | VOFF          | VON           | VOFF          |
-| CKVB_    | Hi-Z (CS)     | Toggle        | VON           | VOFF          | VOFF          |
+| SIGNAL | LOGIC STATE | LOGIC STATE | LOGIC STATE | LOGIC STATE | LOGIC STATE |
+| - | - | - | - | - | - |
+| EN | H | H | H | H | L |
+| STV | L | L | H | H | X |
+| CPV_ | L | ↑ | L | H | X |
+| CKV_ | Hi-Z (CS) | Toggle | VOFF | VON | VOFF |
+| CKVB_ | Hi-Z (CS) | Toggle | VON | VOFF | VOFF |
 
 Note: H = VDD, L = GND, ↑ = rising edge, CS = charge-share state, and X = don't care.
 
@@ -83,10 +83,10 @@ The MAX17120 EV kit provides PCB pads to connect the logic inputs and scan-drive
 
 ## Table 1. Jumper JU1 Function
 
-| SHUNT POSITION   | EN PIN              | DESCRIPTION       |
-|------------------|---------------------|-------------------|
-| Installed        | Connected to VDD    | MAX17120 enabled  |
-| Not installed    | Connected to ground | MAX17120 disabled |
+| SHUNT POSITION | EN PIN | DESCRIPTION |
+| - | - | - |
+| Installed | Connected to VDD | MAX17120 enabled |
+| Not installed | Connected to ground | MAX17120 disabled |
 
 ## Procedure
 
@@ -99,12 +99,12 @@ The  MAX17120  EV  kit  is  fully  assembled  and  tested.  Follow  the  steps  
 - 5) Note  that  the  logic  inputs  (STV,  CPV1,  CPV2,  and CPV3) must be set to AGND or VDD.
 - 6) Verify the STVP logic at the respective test points:
 
-| SIGNAL   | LOGIC STATE   | LOGIC STATE   | LOGIC STATE   | LOGIC STATE   |
-|----------|---------------|---------------|---------------|---------------|
-| EN       | H             | H             | H             | L             |
-| STV      | L             | H             | H             | X             |
-| CPV1     | X             | L             | H             | X             |
-| STVP     | VOFF          | VON           | Hi-Z          | VOFF          |
+| SIGNAL | LOGIC STATE | LOGIC STATE | LOGIC STATE | LOGIC STATE |
+| - | - | - | - | - |
+| EN | H | H | H | L |
+| STV | L | H | H | X |
+| CPV1 | X | L | H | X |
+| STVP | VOFF | VON | Hi-Z | VOFF |
 
 Note: H  =  VDD,  L  =  GND,  Hi-Z  =  high  impedance,  and X = don't care .
 

@@ -63,10 +63,10 @@ Related Issues None.
 
 ## ANOMALY STATUS
 
-| ReferenceNumber   | Description                                   | Status   |   Date Code |
-|-------------------|-----------------------------------------------|----------|-------------|
-| er001             | Anomalous start-up behavior                   | Fixed    |        1234 |
-| er002             | Start-up behavior (fixed Rev 1.6 FWor higher) | Fixed    |        1949 |
+| ReferenceNumber | Description | Status | Date Code |
+| - | - | - | - |
+| er001 | Anomalous start-up behavior | Fixed | 1234 |
+| er002 | Start-up behavior (fixed Rev 1.6 FWor higher) | Fixed | 1949 |
 
 ## Silicon Anomaly
 

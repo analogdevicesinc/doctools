@@ -5,27 +5,27 @@ The MAX2510 evaluation kit (EV kit) simplifies testing of the MAX2510 low-power 
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE/ FAX                     | INTERNET                 |
-|-------------|--------------------------------|--------------------------|
-| Coilcraft   | (847) 639-6400/ (847) 639-1469 | http://www.coilcraft.com |
-| Murata-Erie | (814) 237-1431/ (814) 238-0490 | http://www.murata.com    |
-| Sprague     | (603) 224-1961/ (603) 224-1430 | -                        |
+| SUPPLIER | PHONE/ FAX | INTERNET |
+| - | - | - |
+| Coilcraft | (847) 639-6400/ (847) 639-1469 | http://www.coilcraft.com |
+| Murata-Erie | (814) 237-1431/ (814) 238-0490 | http://www.murata.com |
+| Sprague | (603) 224-1961/ (603) 224-1430 | - |
 
-| DESIGNATION                                            |   QTY | DESCRIPTION                                              |
-|--------------------------------------------------------|-------|----------------------------------------------------------|
-| C1, C3                                                 |     2 | 0.01µF capacitors                                        |
-| C2                                                     |     1 | 330pF ceramic capacitor                                  |
-| C4                                                     |     1 | 0.047µF capacitor                                        |
-| C6, C8                                                 |     2 | 47pF capacitors (0603)                                   |
-| C5, C10, C30, C31                                      |     0 | Not installed                                            |
-| C7, C9, C12, C13, C21, C22, C23, C27                   |     8 | 0.1µF capacitors                                         |
-| C14, C15, C17, C19                                     |     4 | 0.001µF capacitors                                       |
-| C18, C25                                               |     2 | 10pF capacitors (0603)                                   |
-| C20, C29                                               |     2 | 0.022µF capacitors                                       |
-| C24                                                    |     1 | 10µF tantalum capacitor Sprague 293D106X0010C2           |
-| L2                                                     |     1 | 82nH inductor Coilcraft 0805HS-820TKBC                   |
-| L3, L4                                                 |     2 | 47nH inductors Coilcraft 0805HS-470TKBC                  |
-| LO IN, I, Q, RXIN, RXIN , TXOUT, TXOUT , MIXOUT, LIMIN |     9 | 50 Ω edge-mount SMA connectors E.F. Johnson 142-0701-801 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 0.01µF capacitors |
+| C2 | 1 | 330pF ceramic capacitor |
+| C4 | 1 | 0.047µF capacitor |
+| C6, C8 | 2 | 47pF capacitors (0603) |
+| C5, C10, C30, C31 | 0 | Not installed |
+| C7, C9, C12, C13, C21, C22, C23, C27 | 8 | 0.1µF capacitors |
+| C14, C15, C17, C19 | 4 | 0.001µF capacitors |
+| C18, C25 | 2 | 10pF capacitors (0603) |
+| C20, C29 | 2 | 0.022µF capacitors |
+| C24 | 1 | 10µF tantalum capacitor Sprague 293D106X0010C2 |
+| L2 | 1 | 82nH inductor Coilcraft 0805HS-820TKBC |
+| L3, L4 | 2 | 47nH inductors Coilcraft 0805HS-470TKBC |
+| LO IN, I, Q, RXIN, RXIN , TXOUT, TXOUT , MIXOUT, LIMIN | 9 | 50 Ω edge-mount SMA connectors E.F. Johnson 142-0701-801 |
 
 <!-- image -->
 
@@ -41,26 +41,26 @@ The MAX2510 evaluation kit (EV kit) simplifies testing of the MAX2510 low-power 
 
 ## Ordering Information
 
-| PART            | TEMP. RANGE    | IC PACKAGE   |
-|-----------------|----------------|--------------|
-| MAX2510EVKIT-SO | -40°C to +85°C | 28 QSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2510EVKIT-SO | -40°C to +85°C | 28 QSOP |
 
 ## Component List
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                                      |
-|-----------------|-------|--------------------------------------------------------------------------------------------------|
-| R3, R11, R17    |     3 | 50 Ω resistors                                                                                   |
-| R4, R7, R8, R14 |     4 | 5k Ω resistors                                                                                   |
-| R1, R5          |     2 | 0 Ω shorts (0603) (can be changed to allow for other matching networks)                          |
-| R9              |     1 | Resistor-not installed (for back- terminating an interstage filter)                              |
-| R10, R15        |     2 | 280 Ω 1% resistors                                                                               |
-| R16             |     1 | Resistor-not installed (for adjusting the RSSI output voltage range)                             |
-| U1              |     1 | MAX2510EEI (28 QSOP)                                                                             |
-| U2              |     1 | 10.7MHz ceramic bandpass filter (Z O = 330 Ω ), 3-pin through-hole footprint Murata SFE10.7MA5-A |
-| RXEN, TXEN      |     2 | 3-pin headers (0.1" center)                                                                      |
-| RXEN, TXEN      |     2 | Shunts                                                                                           |
-| None            |     1 | MAX2510EV-SO circuit board                                                                       |
-| None            |     1 | MAX2510EEI data sheet                                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R3, R11, R17 | 3 | 50 Ω resistors |
+| R4, R7, R8, R14 | 4 | 5k Ω resistors |
+| R1, R5 | 2 | 0 Ω shorts (0603) (can be changed to allow for other matching networks) |
+| R9 | 1 | Resistor-not installed (for back- terminating an interstage filter) |
+| R10, R15 | 2 | 280 Ω 1% resistors |
+| R16 | 1 | Resistor-not installed (for adjusting the RSSI output voltage range) |
+| U1 | 1 | MAX2510EEI (28 QSOP) |
+| U2 | 1 | 10.7MHz ceramic bandpass filter (Z O = 330 Ω ), 3-pin through-hole footprint Murata SFE10.7MA5-A |
+| RXEN, TXEN | 2 | 3-pin headers (0.1" center) |
+| RXEN, TXEN | 2 | Shunts |
+| None | 1 | MAX2510EV-SO circuit board |
+| None | 1 | MAX2510EEI data sheet |
 
 Note: All resistors, capacitors, and inductors are surfacemount components with an 0805 footprint, unless otherwise specified. Filter U2 and the various jumpers are through-hole mounted.
 

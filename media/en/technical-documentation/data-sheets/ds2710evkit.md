@@ -3,17 +3,17 @@
 
 The DS2710 evaluation kit (EV kit) demonstrates operation of the DS2710 single-cell NiMH charger IC. The kit includes an assembled and tested PCB with a AA-size battery socket for easy connection to USB or other power source and a CD with documentation for the kit and device. The DS2710 EV kit fully charges a single NiMH chemistry cell and then provides a maintenance charge current to counteract self-discharging. Safety features include overvoltage protection, thermal protection,  charge timeout, and alkaline-cell rejection by impedance test. An LED output displays the charging state.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                              |
-|---------------|-------|----------------------------------------------------------|
-| C1            |     1 | 1µF ceramic capacitor 490-3903-2                         |
-| C2, C3        |     2 | 10µF ceramic capacitors C2012X5R1A106M                   |
-| D1            |     1 | Green LED diode L62305CT                                 |
-| D2            |     1 | 3A/1W Schottky diode B340A-13                            |
-| J7            |     1 | USB female connector 609-1039                            |
-| L1            |     1 | 15µH SMT inductor Elec & Eltek Magnetics SISCDRH74M-150R |
-| Q1            |     1 | pFET ZXM62P02E6CT                                        |
-| RT1           |     1 | 10k NTC thermistor 103AT-2                               |
-| R1            |     1 | 150 resistor (0603) Digi-Key RHM150GTR                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ceramic capacitor 490-3903-2 |
+| C2, C3 | 2 | 10µF ceramic capacitors C2012X5R1A106M |
+| D1 | 1 | Green LED diode L62305CT |
+| D2 | 1 | 3A/1W Schottky diode B340A-13 |
+| J7 | 1 | USB female connector 609-1039 |
+| L1 | 1 | 15µH SMT inductor Elec & Eltek Magnetics SISCDRH74M-150R |
+| Q1 | 1 | pFET ZXM62P02E6CT |
+| RT1 | 1 | 10k NTC thermistor 103AT-2 |
+| R1 | 1 | 150 resistor (0603) Digi-Key RHM150GTR |
 
 <!-- image -->
 
@@ -29,24 +29,24 @@ Features
 
 ## Ordering Information
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | DS2710EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                       |
-|---------------|-------|---------------------------------------------------|
-| R2, R6        |     2 | 1k resistors (0603) Digi-Key RHM1.0KGTR           |
-| R3            |     1 | 270k resistor (0603) Digi-Key RHM270KGTR          |
-| R4            |     1 | 10k resistor (0603) Digi-Key RHM10KGTR            |
-| R5            |     1 | 0 resistor (0603) Digi-Key RHM0.0GTR              |
-| R7            |     1 | 100k resistor (0603) Digi-Key RHM100KGTR          |
-| R8            |     1 | 47k resistor (0603) Digi-Key RHM47KGTR            |
-| R9            |     1 | 0.100 ±1%, 2512 1W P100MCT                        |
-| U1            |     1 | Single-cell NiMH charger (10 TDFN) Maxim DS2710G+ |
-| -             |     1 | AA battery clip 92K                               |
-| -             |     1 | PCB: DS2710 Evaluation Kit+                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2, R6 | 2 | 1k resistors (0603) Digi-Key RHM1.0KGTR |
+| R3 | 1 | 270k resistor (0603) Digi-Key RHM270KGTR |
+| R4 | 1 | 10k resistor (0603) Digi-Key RHM10KGTR |
+| R5 | 1 | 0 resistor (0603) Digi-Key RHM0.0GTR |
+| R7 | 1 | 100k resistor (0603) Digi-Key RHM100KGTR |
+| R8 | 1 | 47k resistor (0603) Digi-Key RHM47KGTR |
+| R9 | 1 | 0.100 ±1%, 2512 1W P100MCT |
+| U1 | 1 | Single-cell NiMH charger (10 TDFN) Maxim DS2710G+ |
+| - | 1 | AA battery clip 92K |
+| - | 1 | PCB: DS2710 Evaluation Kit+ |
 
 1
 
@@ -68,12 +68,12 @@ Figure 1. Connections to DS2710 EV Kit Evaluation Board
 
 ## Table 1. Charging
 
-|   ORDER | STATE       | RATE                    | LED STATUS   | NORMAL EXIT                   |
-|---------|-------------|-------------------------|--------------|-------------------------------|
-|       1 | Precharge   | 1.13A, 25% duty cycle   | 1Hz blink    | Cell voltage > 1.0V           |
-|       2 | Fast-Charge | 1.13A, 97% duty cycle   | On           | 2mV - V termination           |
-|       3 | Top-Off     | 1.13A, 25% duty cycle   | On           | Timeout based on TMR resistor |
-|       4 | Maintenance | 1.13A, 1.56% duty cycle | Off          | Cell removed from socket      |
+| ORDER | STATE | RATE | LED STATUS | NORMAL EXIT |
+| - | - | - | - | - |
+| 1 | Precharge | 1.13A, 25% duty cycle | 1Hz blink | Cell voltage > 1.0V |
+| 2 | Fast-Charge | 1.13A, 97% duty cycle | On | 2mV - V termination |
+| 3 | Top-Off | 1.13A, 25% duty cycle | On | Timeout based on TMR resistor |
+| 4 | Maintenance | 1.13A, 1.56% duty cycle | Off | Cell removed from socket |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -167,10 +167,10 @@ Figure 5. DS2710 EV Kit PCB Layout
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                             | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------------------------|-----------------|
-|                 0 | 12/08           | Initial release.                                                                        | -               |
-|                 1 | 8/09            | Changed the part number from DS2710K to DS2710EVKIT+ in the Ordering Information table. | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/08 | Initial release. | - |
+| 1 | 8/09 | Changed the part number from DS2710K to DS2710EVKIT+ in the Ordering Information table. | 1 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

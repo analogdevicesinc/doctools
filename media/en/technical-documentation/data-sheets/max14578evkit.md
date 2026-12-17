@@ -9,15 +9,15 @@ The MAX14578 evaluation kit (EV kit) provides a proven design to evaluate the MA
 
 The  EV  kit  uses  Windows  XP M -,  Windows  Vista M -,  and Windows M 7-compatible  software  to  provide  a  simple graphical user interface (GUI) to simplify evaluation. The EV kit GUI enables testing of the IC's features. The EV kit PCBs come with a MAX14578EEWC+ installed.
 
-| DESIGNATION                               |   QTY | DESCRIPTION                                                            |
-|-------------------------------------------|-------|------------------------------------------------------------------------|
-| C1, C4, C6, C7, C11, C12, C100, C102-C109 |    15 | 0.1 F F Q 10%, 25V X5R ceramic capacitors (0603) Murata GRM188R61E104K |
-| C2, C5, C10                               |     3 | 4.7 F F Q 10%, 25V X5R ceramic capacitors (0805) Murata GRM21BR61E475K |
-| C8, C9                                    |     2 | 10uF Q 10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71A106K    |
-| C13                                       |     1 | 2.2 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM185R60J225K |
-| C14, C116                                 |     0 | Not installed, ceramic capacitors (0603)                               |
-| C101                                      |     1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
-| C110, C111                                |     2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4, C6, C7, C11, C12, C100, C102-C109 | 15 | 0.1 F F Q 10%, 25V X5R ceramic capacitors (0603) Murata GRM188R61E104K |
+| C2, C5, C10 | 3 | 4.7 F F Q 10%, 25V X5R ceramic capacitors (0805) Murata GRM21BR61E475K |
+| C8, C9 | 2 | 10uF Q 10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71A106K |
+| C13 | 1 | 2.2 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM185R60J225K |
+| C14, C116 | 0 | Not installed, ceramic capacitors (0603) |
+| C101 | 1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
+| C110, C111 | 2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
 
 Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -42,38 +42,38 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                            |
-|---------------------|-------|------------------------------------------------------------------------|
-| C112, C114          |     2 | 10 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
-| C113, C115          |     2 | 1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K   |
-| C117, C118          |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J     |
-| C119                |     1 | 3300pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K   |
-| CE1, CE2, CEN , INT |     4 | White multipurpose test points                                         |
-| D1-D4               |     4 | Red LEDs (0603) Panasonic LNJ208R8ARA                                  |
-| D100                |     1 | Green LED (0603) Panasonic LNJ314G8TRA                                 |
-| DM, DP              |     0 | Not installed, miniature test points                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C112, C114 | 2 | 10 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
+| C113, C115 | 2 | 1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K |
+| C117, C118 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C119 | 1 | 3300pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K |
+| CE1, CE2, CEN , INT | 4 | White multipurpose test points |
+| D1-D4 | 4 | Red LEDs (0603) Panasonic LNJ208R8ARA |
+| D100 | 1 | Green LED (0603) Panasonic LNJ314G8TRA |
+| DM, DP | 0 | Not installed, miniature test points |
 
-| DESIGNATION                                              |   QTY | DESCRIPTION                                         |
-|----------------------------------------------------------|-------|-----------------------------------------------------|
-| EXT_VBAT, EXTDC, VB, VBAT, VBATTERY, VBUS, VL, VSYS, +5V |     9 | Red multipurpose test points                        |
-| GND                                                      |     6 | Black multipurpose test points                      |
-| JU1, JU2, JU3, JU5-JU8                                   |     7 | 3-pin headers                                       |
-| JU4, JU9, JU10, JU12                                     |     4 | 2-pin headers                                       |
-| L1                                                       |     1 | 1 F H, 2.2A inductor TOKO FDSD0415-1R0M             |
-| NTC                                                      |     1 | 100k I NTC thermistor (0402) Murata NCP15WF104J03RC |
-| P1                                                       |     1 | USB micro-B right-angle PC-mount receptacle         |
-| P2, P3                                                   |     2 | USB type-A right-angle receptacles                  |
-| P100                                                     |     1 | USB type-B right-angle female receptacle            |
-| R1, R2, R4, R5, R11, R14, R101, R102                     |     0 | Not installed, resistors (0603)                     |
-| R6, R7, R8, R19, R20, R21                                |     6 | 2k I Q 5% resistors (0603)                          |
-| R9, R22, R23                                             |     3 | 0 I Q 5% resistors (0603)                           |
-| R10                                                      |     1 | 4.53k I Q 1% resistor (0603)                        |
-| R12, R15                                                 |     0 | Not installed, potentiometers                       |
-| R13                                                      |     1 | 1.2k I Q 1% resistor (0603)                         |
-| R16, R17                                                 |     2 | 10k I Q 5% resistors (0603)                         |
-| R18                                                      |     1 | 100k I Q 1% resistor (0603)                         |
-| R100                                                     |     1 | 220 I Q 5% resistor (0603)                          |
-| R103                                                     |     1 | 1.5k I Q 5% resistor (0603)                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| EXT_VBAT, EXTDC, VB, VBAT, VBATTERY, VBUS, VL, VSYS, +5V | 9 | Red multipurpose test points |
+| GND | 6 | Black multipurpose test points |
+| JU1, JU2, JU3, JU5-JU8 | 7 | 3-pin headers |
+| JU4, JU9, JU10, JU12 | 4 | 2-pin headers |
+| L1 | 1 | 1 F H, 2.2A inductor TOKO FDSD0415-1R0M |
+| NTC | 1 | 100k I NTC thermistor (0402) Murata NCP15WF104J03RC |
+| P1 | 1 | USB micro-B right-angle PC-mount receptacle |
+| P2, P3 | 2 | USB type-A right-angle receptacles |
+| P100 | 1 | USB type-B right-angle female receptacle |
+| R1, R2, R4, R5, R11, R14, R101, R102 | 0 | Not installed, resistors (0603) |
+| R6, R7, R8, R19, R20, R21 | 6 | 2k I Q 5% resistors (0603) |
+| R9, R22, R23 | 3 | 0 I Q 5% resistors (0603) |
+| R10 | 1 | 4.53k I Q 1% resistor (0603) |
+| R12, R15 | 0 | Not installed, potentiometers |
+| R13 | 1 | 1.2k I Q 1% resistor (0603) |
+| R16, R17 | 2 | 10k I Q 5% resistors (0603) |
+| R18 | 1 | 100k I Q 1% resistor (0603) |
+| R100 | 1 | 220 I Q 5% resistor (0603) |
+| R103 | 1 | 1.5k I Q 5% resistor (0603) |
 
 ## MAX14578 Evaluation Kit
 
@@ -81,32 +81,32 @@ Ordering Information appears at end of data sheet.
 
 ## Component List (continued)
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                      |
-|------------------|-------|------------------------------------------------------------------|
-| R104, R105       |     2 | 27 I Q 5% resistors (0603)                                       |
-| R106, R107, R108 |     3 | 1k I Q 5% resistors (0603)                                       |
-| U1               |     1 | USB battery charger detector (12 WLP) Maxim MAX14578EEWC+        |
-| U2               |     1 | 1-cell Li+ charger for USB power (28 TQFN-EP) Maxim MAX8903AETI+ |
-| U100             |     1 | UART-to-USB converter (32 TQFP)                                  |
-| U101             |     1 | 32-bit microcontroller (68 QFN-EP) Maxim MAXQ2000-RAX+           |
-| U102             |     0 | Not installed, 93C46 3-wire EEPROM (8 SO)                        |
-| U103             |     1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+                      |
-| U104             |     1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+                      |
-| Y100             |     1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM1600000E18FAF          |
-| Y101             |     1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL600000018FAF            |
-| -                |     1 | USB high-speed A-to-B cable, 6ft                                 |
-| -                |     1 | USB high-speed A-to-micro-B cable, 1m                            |
-| -                |    11 | Shunts                                                           |
-| -                |     1 | PCB: MAX14578 EVALUATION KIT                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R104, R105 | 2 | 27 I Q 5% resistors (0603) |
+| R106, R107, R108 | 3 | 1k I Q 5% resistors (0603) |
+| U1 | 1 | USB battery charger detector (12 WLP) Maxim MAX14578EEWC+ |
+| U2 | 1 | 1-cell Li+ charger for USB power (28 TQFN-EP) Maxim MAX8903AETI+ |
+| U100 | 1 | UART-to-USB converter (32 TQFP) |
+| U101 | 1 | 32-bit microcontroller (68 QFN-EP) Maxim MAXQ2000-RAX+ |
+| U102 | 0 | Not installed, 93C46 3-wire EEPROM (8 SO) |
+| U103 | 1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+ |
+| U104 | 1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+ |
+| Y100 | 1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM1600000E18FAF |
+| Y101 | 1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL600000018FAF |
+| - | 1 | USB high-speed A-to-B cable, 6ft |
+| - | 1 | USB high-speed A-to-micro-B cable, 1m |
+| - | 11 | Shunts |
+| - | 1 | PCB: MAX14578 EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                             | PHONE        | WEBSITE                     |
-|--------------------------------------|--------------|-----------------------------|
-| Hong Kong X'tals Ltd.                | 852-35112388 | www.hongkongcrystal.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
 | Murata Electronics North America Inc | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                      | 800-344-2112 | www.panasonic.com           |
-| TOKO America, Inc.                   | 847-297-0070 | www.tokoam.com              |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Indicate that you are using the MAX14578 when contacting these component suppliers.
 
@@ -118,13 +118,13 @@ Note:
 
 ## MAX14578 EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX14578.EXE            | Application program                        |
-| CDM20600.EXE            | Installs the USB device driver             |
-| UNINSTALL.EXE           | Uninstalls the EV kit software             |
-| USB_Driver_Help_200.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX14578.EXE | Application program |
+| CDM20600.EXE | Installs the USB device driver |
+| UNINSTALL.EXE | Uninstalls the EV kit software |
+| USB_Driver_Help_200.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -173,30 +173,30 @@ If you see a Windows message stating ready to use , then proceed to the next ste
 
 ## Table 1. Jumper Table (JU1-JU10, JU12)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                   |
-|----------|------------------|-----------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | The VB supply (VBUS detector) is connected to the P1 VBUS line.                               |
-| JU1      | 2-3              | External VB. Apply an external voltage on the EXTDC test point to power the VB supply.        |
-| JU2      | 1-2*             | The VBAT supply is connected to the on-board MAX8903A regulated output supply.                |
-| JU2      | 2-3              | External VBAT. Apply an external voltage on the EXT_VBAT test point to power the VBAT supply. |
-| JU3      | 1-2*             | Connects the P2 VBUS to the VB supply.                                                        |
-| JU3      | 2-3              | Connects the P2 VBUS to the MAX8903A system output supply.                                    |
-| JU4      | Closed*          | On-board interrupt. Connects the on-board interrupt input to the MAX14578's INT signal.       |
-| JU4      | Open             | Disconnects the MAX14578's INT signal (useful when evaluating the device).                    |
-| JU5      | 1-2*             | On-board I 2 C. Connects the on-board SCL signal to the MAX14578.                             |
-| JU5      | 2-3              | User-supplied I 2 C. Apply the SCL signal to the EXT_SCL PCB pad.                             |
-| JU6      | 1-2*             | On-board I 2 C. Connects the on-board SDA signal to the MAX14578.                             |
-| JU6      | 2-3              | User-supplied I 2 C. Apply the SDA signal to the EXT_SDA PCB pad.                             |
-| JU7      | 1-2*             | Connects the MAX8903A USB input supply to the MAX14578 VB supply.                             |
-| JU7      | 2-3              | Connects the MAX8903A USB input supply to the EXTDC test point.                               |
-| JU8      | 1-2*             | Connects the MAX8903A input supply to the internal +5V supply.                                |
-|          | 2-3              | Connects the MAX8903A input supply to the EXTDC test point.                                   |
-| JU9      | Closed*          | Connects the MAX8903A DCM input to the CE1 output on the MAX14578.                            |
-| JU9      | Open             | MAX8903A DCM input is not connected.                                                          |
-| JU10     | Closed*          | Connects the MAX8903A IUSB input to the CE2 output on the MAX14578.                           |
-| JU10     | Open             | MAX8903A IUSB input is not connected.                                                         |
-| JU12     | Closed           | USB shield is grounded by PCB GND.                                                            |
-| JU12     | Open*            | USB shield is not grounded by PCB GND.                                                        |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | The VB supply (VBUS detector) is connected to the P1 VBUS line. |
+| JU1 | 2-3 | External VB. Apply an external voltage on the EXTDC test point to power the VB supply. |
+| JU2 | 1-2* | The VBAT supply is connected to the on-board MAX8903A regulated output supply. |
+| JU2 | 2-3 | External VBAT. Apply an external voltage on the EXT_VBAT test point to power the VBAT supply. |
+| JU3 | 1-2* | Connects the P2 VBUS to the VB supply. |
+| JU3 | 2-3 | Connects the P2 VBUS to the MAX8903A system output supply. |
+| JU4 | Closed* | On-board interrupt. Connects the on-board interrupt input to the MAX14578's INT signal. |
+| JU4 | Open | Disconnects the MAX14578's INT signal (useful when evaluating the device). |
+| JU5 | 1-2* | On-board I 2 C. Connects the on-board SCL signal to the MAX14578. |
+| JU5 | 2-3 | User-supplied I 2 C. Apply the SCL signal to the EXT_SCL PCB pad. |
+| JU6 | 1-2* | On-board I 2 C. Connects the on-board SDA signal to the MAX14578. |
+| JU6 | 2-3 | User-supplied I 2 C. Apply the SDA signal to the EXT_SDA PCB pad. |
+| JU7 | 1-2* | Connects the MAX8903A USB input supply to the MAX14578 VB supply. |
+| JU7 | 2-3 | Connects the MAX8903A USB input supply to the EXTDC test point. |
+| JU8 | 1-2* | Connects the MAX8903A input supply to the internal +5V supply. |
+|  | 2-3 | Connects the MAX8903A input supply to the EXTDC test point. |
+| JU9 | Closed* | Connects the MAX8903A DCM input to the CE1 output on the MAX14578. |
+| JU9 | Open | MAX8903A DCM input is not connected. |
+| JU10 | Closed* | Connects the MAX8903A IUSB input to the CE2 output on the MAX14578. |
+| JU10 | Open | MAX8903A IUSB input is not connected. |
+| JU12 | Closed | USB shield is grounded by PCB GND. |
+| JU12 | Open* | USB shield is not grounded by PCB GND. |
 
 <!-- image -->
 
@@ -320,17 +320,17 @@ The MAX14578 has two supply inputs that it can be powered from. In the EV kit de
 
 Table 2. Power Test Points
 
-| TEST POINTS   | RANGE (V)   | DESCRIPTION                                                                                                                                                                               |
-|---------------|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| EXT_VBAT      | 3 to 5.5    | Externally applied when jumpers are selected for external power. Powers the MAX14578 VBAT supply. Connect the power supply to the EXT_VBAT test point.                                    |
-| EXTDC         | 3 to 16     | Externally applied when jumpers are selected for external power. Powers the MAX14578 and MAX8903A. Connect the power supply to the EXTDC test point near the MAX8903A.                    |
-| VB            | 3 to 16     | VB supply input to the MAX14578. VB can be externally supplied through EXTDC or internally supplied by VBUS5 on the P1 VBUS line. Do not connect a supply to this test point.             |
-| VBAT          | 3 to 5.5    | BAT supply input to the MAX14578. VBAT can be externally supplied through EXT_VBAT or internally supplied by VL. Do not connect a supply to this test point.                              |
-| VBATTERY      | 4 to 4.2    | Internally generated by the MAX8903A BATT output. This is the charger output and also connects to the P3 connector for charging applications. Do not connect a supply to this test point. |
-| VBUS          | 4 to 16     | VBUS is connected to VSYS or VB depending on the jumper settings. The VBUS test point connects to the VBUS voltage line for the P2 connector. Do not connect a supply to this test point. |
-| VL            | 5           | Internally generated by the MAX8903A VL regulator. This can be lower if the EXTDC is below 5V. Do not connect a supply to this test point.                                                |
-| VSYS          | 3 to 4.5    | Internally generated by the MAX8903A SYS output. Do not connect a supply to this test point.                                                                                              |
-| +5V           | 5           | Internally generated when the USB cable is plugged into the P100 connector. Powers the MAX8903A by default. Do not connect a supply to this test point.                                   |
+| TEST POINTS | RANGE (V) | DESCRIPTION |
+| - | - | - |
+| EXT_VBAT | 3 to 5.5 | Externally applied when jumpers are selected for external power. Powers the MAX14578 VBAT supply. Connect the power supply to the EXT_VBAT test point. |
+| EXTDC | 3 to 16 | Externally applied when jumpers are selected for external power. Powers the MAX14578 and MAX8903A. Connect the power supply to the EXTDC test point near the MAX8903A. |
+| VB | 3 to 16 | VB supply input to the MAX14578. VB can be externally supplied through EXTDC or internally supplied by VBUS5 on the P1 VBUS line. Do not connect a supply to this test point. |
+| VBAT | 3 to 5.5 | BAT supply input to the MAX14578. VBAT can be externally supplied through EXT_VBAT or internally supplied by VL. Do not connect a supply to this test point. |
+| VBATTERY | 4 to 4.2 | Internally generated by the MAX8903A BATT output. This is the charger output and also connects to the P3 connector for charging applications. Do not connect a supply to this test point. |
+| VBUS | 4 to 16 | VBUS is connected to VSYS or VB depending on the jumper settings. The VBUS test point connects to the VBUS voltage line for the P2 connector. Do not connect a supply to this test point. |
+| VL | 5 | Internally generated by the MAX8903A VL regulator. This can be lower if the EXTDC is below 5V. Do not connect a supply to this test point. |
+| VSYS | 3 to 4.5 | Internally generated by the MAX8903A SYS output. Do not connect a supply to this test point. |
+| +5V | 5 | Internally generated when the USB cable is plugged into the P100 connector. Powers the MAX8903A by default. Do not connect a supply to this test point. |
 
 <!-- image -->
 
@@ -361,12 +361,12 @@ The  EV  kit  can  be  used  in  stand-alone  operation  to interface  with  a  
 
 ## Table 3. User-Supplied I 2 C Interface
 
-| USER-SUPPLIED SIGNAL   | SIGNAL                                                |
-|------------------------|-------------------------------------------------------|
-| EXT_SCL                | I 2 C clock                                           |
-| EXT_SDA                | I 2 C data                                            |
-| GND                    | Signal ground return, GND nearest the EXT_SCL PCB pad |
-| INT                    | MAX14578 INT                                          |
+| USER-SUPPLIED SIGNAL | SIGNAL |
+| - | - |
+| EXT_SCL | I 2 C clock |
+| EXT_SDA | I 2 C data |
+| GND | Signal ground return, GND nearest the EXT_SCL PCB pad |
+| INT | MAX14578 INT |
 
 ## Interfacing to the MAX14578A (Advanced Users)
 
@@ -446,8 +446,8 @@ Figure 9. MAX14578 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14578EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -456,8 +456,8 @@ Figure 9. MAX14578 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

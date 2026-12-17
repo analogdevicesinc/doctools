@@ -7,15 +7,15 @@ The EV kit provides 10 separate output voltages. The MAX1800 provides one main-s
 
 The EV kit's outputs are adjustable and are suitable for applications running from 2- or 3-cell alkaline, NiCd, or NiMH batteries or from a single lithium-on (Li+) battery.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                          |
-|---------------|-------|--------------------------------------------------------------------------------------|
-| C1, C22       |     2 | 10µF, 10V ceramic capacitors (1210) TDK C3225X5R1A106M                               |
-| C2            |     1 | 100pF, ceramic capacitor (0603)                                                      |
-| C3, C15, C21  |     3 | 0.1µF ceramic capacitors (0603)                                                      |
-| C4, C18       |     2 | 4.7µF, 10V ceramic capacitors (1206) TDK C3216X5R1A475M or Taiyo Yuden LMK316BJ475ML |
-| C5 - C8, C20  |     5 | 1000pF ceramic capacitors (0603)                                                     |
-| C9 - C14      |     6 | 1µF, 25V ceramic capacitors (1206) TDK C3216X7R1E105KT                               |
-| C16           |     1 | 4.7µF, 6.3V ceramic capacitor (0805) TDK C2012X5R0J475K                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C22 | 2 | 10µF, 10V ceramic capacitors (1210) TDK C3225X5R1A106M |
+| C2 | 1 | 100pF, ceramic capacitor (0603) |
+| C3, C15, C21 | 3 | 0.1µF ceramic capacitors (0603) |
+| C4, C18 | 2 | 4.7µF, 10V ceramic capacitors (1206) TDK C3216X5R1A475M or Taiyo Yuden LMK316BJ475ML |
+| C5 - C8, C20 | 5 | 1000pF ceramic capacitors (0603) |
+| C9 - C14 | 6 | 1µF, 25V ceramic capacitors (1206) TDK C3216X7R1E105KT |
+| C16 | 1 | 4.7µF, 6.3V ceramic capacitor (0805) TDK C2012X5R0J475K |
 
 ## MAXIM
 
@@ -35,21 +35,21 @@ One Synchronous Rectified Step-Up Converter Two Step-Up Converters One Low-Dropo
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE       |
-|--------------|------------------|------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1800EVKIT | 0 ° C to +70 ° C | 32 TQFP, 8 SOT23 |
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                     |
-|----------------|-------|---------------------------------------------------------------------------------|
-| C17            |     1 | 220µF, 10V, 100m Ω low-ESR (E case) AVX TPSE227M010R0100                        |
-| C19            |     1 | 47µF, 6.3V, 100m Ω low-ESR (C case) Sanyo 6TPA47M                               |
-| C24            |     1 | 0.01µF ceramic capacitor (0603)                                                 |
-| D1, D4, D6     |     3 | PN junction diodes (SOT323) Central Semiconductor CMSD-4448                     |
-| D2, D3, D5, D9 |     4 | Schottky diodes (SOT323) Central Semiconductor CMSSH-3                          |
-| D7, D8         |     2 | Schottky diodes (SOD-123) Motorola MBR0520L or Fairchild Semiconductor MBR0520L |
-| D10            |     1 | Schottky diode (CASE 403A- 03 SMB) Motorola MBRS130LT3                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C17 | 1 | 220µF, 10V, 100m Ω low-ESR (E case) AVX TPSE227M010R0100 |
+| C19 | 1 | 47µF, 6.3V, 100m Ω low-ESR (C case) Sanyo 6TPA47M |
+| C24 | 1 | 0.01µF ceramic capacitor (0603) |
+| D1, D4, D6 | 3 | PN junction diodes (SOT323) Central Semiconductor CMSD-4448 |
+| D2, D3, D5, D9 | 4 | Schottky diodes (SOT323) Central Semiconductor CMSSH-3 |
+| D7, D8 | 2 | Schottky diodes (SOD-123) Motorola MBR0520L or Fairchild Semiconductor MBR0520L |
+| D10 | 1 | Schottky diode (CASE 403A- 03 SMB) Motorola MBRS130LT3 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -63,22 +63,22 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## MAX1800 Evaluation Kit
 
-| DESIGNATION                            |   QTY | DESCRIPTION                                           |
-|----------------------------------------|-------|-------------------------------------------------------|
-| JU1 - JU6                              |     6 | 3-pin headers                                         |
-| JU7 - JU12                             |     6 | 2-pin headers                                         |
-| L1                                     |     1 | 1.4µH inductor Sumida CR43-1R4                        |
-| L2                                     |     1 | 10µH inductor Sumida CDRH6D38-100                     |
-| L3                                     |     1 | 0.5µH inductor Sumida CR43 Type Sample 4757-T019      |
-| Q1, Q2, Q3, Q5                         |     4 | N-channel MOSFETs Fairchild Semiconductor FDN337N     |
-| Q4                                     |     1 | P-channel MOSFET Fairchild Semiconductor NDS336P      |
-| R37, R38, R42, R43                     |     4 | 200 Ω ± 5% resistors (1206)                           |
-| R1                                     |     1 | 40.2k Ω ± 1% resistor (0603)                          |
-| R2, R29, R31, R33                      |     4 | Shorted in the PC board layout (0402) (not installed) |
-| R3, R12 - R15, R26, R28, R30, R32, R34 |    10 | Open, not installed (0402)                            |
-| R4                                     |     1 | 464k Ω ± 1% resistor (0603)                           |
-| R5, R10, R17, R19, R22, R25            |     6 | 100k Ω ± 1% resistors (0603)                          |
-| R6                                     |     1 | 200k Ω ± 5% resistor (0402)                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1 - JU6 | 6 | 3-pin headers |
+| JU7 - JU12 | 6 | 2-pin headers |
+| L1 | 1 | 1.4µH inductor Sumida CR43-1R4 |
+| L2 | 1 | 10µH inductor Sumida CDRH6D38-100 |
+| L3 | 1 | 0.5µH inductor Sumida CR43 Type Sample 4757-T019 |
+| Q1, Q2, Q3, Q5 | 4 | N-channel MOSFETs Fairchild Semiconductor FDN337N |
+| Q4 | 1 | P-channel MOSFET Fairchild Semiconductor NDS336P |
+| R37, R38, R42, R43 | 4 | 200 Ω ± 5% resistors (1206) |
+| R1 | 1 | 40.2k Ω ± 1% resistor (0603) |
+| R2, R29, R31, R33 | 4 | Shorted in the PC board layout (0402) (not installed) |
+| R3, R12 - R15, R26, R28, R30, R32, R34 | 10 | Open, not installed (0402) |
+| R4 | 1 | 464k Ω ± 1% resistor (0603) |
+| R5, R10, R17, R19, R22, R25 | 6 | 100k Ω ± 1% resistors (0603) |
+| R6 | 1 | 200k Ω ± 5% resistor (0402) |
 
 ## Quick Start
 
@@ -94,22 +94,22 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component List (continued)
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                   |
-|------------------------------|-------|-----------------------------------------------|
-| R7, R8, R9, R27              |     4 | 10k Ω ± 5% resistors (0402)                   |
-| R11, R16, R24                |     3 | 301k Ω ± 1% resistors (0603)                  |
-| R18                          |     1 | 44.2k Ω ± 1% resistor (0603)                  |
-| R20                          |     1 | 4.7 Ω ± 5% resistor (0402)                    |
-| R21                          |     1 | 165k Ω ± 1% resistor (0603)                   |
-| R23                          |     1 | 1M Ω ± 5% resistor (0402)                     |
-| R35, R36, R40, R41, R44, R45 |     6 | 3k Ω ± 5% resistors (1206)                    |
-| R39                          |     1 | 750 Ω ± 5% resistor (1206)                    |
-| R46                          |     1 | 100k Ω ± 5% resistor (0402)                   |
-| T1                           |     1 | Transformer Sumida 'Sample Number': 6333-T330 |
-| T2                           |     1 | Transformer Sumida 'Sample Number': 6333-T329 |
-| U1                           |     1 | MAX1800EHJ (32-pin TQFP)                      |
-| U2                           |     1 | MAX1801EKA (8-pin SOT23)                      |
-| None                         |    12 | Shunts                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R7, R8, R9, R27 | 4 | 10k Ω ± 5% resistors (0402) |
+| R11, R16, R24 | 3 | 301k Ω ± 1% resistors (0603) |
+| R18 | 1 | 44.2k Ω ± 1% resistor (0603) |
+| R20 | 1 | 4.7 Ω ± 5% resistor (0402) |
+| R21 | 1 | 165k Ω ± 1% resistor (0603) |
+| R23 | 1 | 1M Ω ± 5% resistor (0402) |
+| R35, R36, R40, R41, R44, R45 | 6 | 3k Ω ± 5% resistors (1206) |
+| R39 | 1 | 750 Ω ± 5% resistor (1206) |
+| R46 | 1 | 100k Ω ± 5% resistor (0402) |
+| T1 | 1 | Transformer Sumida 'Sample Number': 6333-T330 |
+| T2 | 1 | Transformer Sumida 'Sample Number': 6333-T329 |
+| U1 | 1 | MAX1800EHJ (32-pin TQFP) |
+| U2 | 1 | MAX1801EKA (8-pin SOT23) |
+| None | 12 | Shunts |
 
 - graph in the Typical Operating Characteristics in the MAX1800 data sheet before loading MAIN.
 - 3)  Make sure jumpers JU7-JU12 are connected if no external loads are attached to the OUT1A, OUT1B, OUT1C, OUT2A, OUT2B, and OUT2C outputs.
@@ -128,18 +128,18 @@ To enable MAIN, place jumper JU2 in the 1-2 position. Apply 1.8V to 5.5V between
 
 Table 1. Output Voltage and Current Capability
 
-| LABEL   | VOLTAGE/CURRENT   |
-|---------|-------------------|
-| MAIN    | 3.3V at 400mA     |
-| LDO     | 1.8V at 200mA     |
-| OUT1A   | 14.3V at 10mA     |
-| OUT1B   | 5V at 50mA        |
-| OUT1C   | -8.15V at 10mA    |
-| OUT2A   | 13.85V at 10mA    |
-| OUT2B   | 5V at 50mA        |
-| OUT2C   | -16.23V at 10mA   |
-| OUT3    | 7V at 100mA       |
-| OUT4    | 5V at 500mA       |
+| LABEL | VOLTAGE/CURRENT |
+| - | - |
+| MAIN | 3.3V at 400mA |
+| LDO | 1.8V at 200mA |
+| OUT1A | 14.3V at 10mA |
+| OUT1B | 5V at 50mA |
+| OUT1C | -8.15V at 10mA |
+| OUT2A | 13.85V at 10mA |
+| OUT2B | 5V at 50mA |
+| OUT2C | -16.23V at 10mA |
+| OUT3 | 7V at 100mA |
+| OUT4 | 5V at 500mA |
 
 input voltages below 1.8V but with reduced output current capability. Refer to the MAX1800 data sheet for the minimum allowable input voltage for the part to start at a given load.
 
@@ -213,11 +213,11 @@ On the flyback circuits, only a single output voltage is used to regulate all th
 
 ## Table 2. Flyback Converter Feedback Resistors
 
-| OUTPUT   | OUT1_   | OUT2_   |
-|----------|---------|---------|
-| OUT_A    | R13     | R14     |
-| OUT_B    | R11     | R16     |
-| OUT_C    | R12     | R15     |
+| OUTPUT | OUT1_ | OUT2_ |
+| - | - | - |
+| OUT_A | R13 | R14 |
+| OUT_B | R11 | R16 |
+| OUT_C | R12 | R15 |
 
 the transformer manufacturer for details. Typically the highest power, positive voltage output of the flyback transformer is fed back to the controller. To change the regulated output voltage, use a different resistor in the voltage divider. Table 2 lists the resistors used for each output. Leave the resistors off (open) for unregulated outputs.
 
@@ -267,15 +267,15 @@ For high input voltages, if the power is applied abruptly, the MAIN output capac
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | FAX          |
-|-------------------------|--------------|--------------|
-| AVX                     | 803-946-0690 | 803-626-3123 |
-| Central Semiconductor   | 631-435-1110 | 631-435-1824 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 |
 | Fairchild Semiconductor | 408-721-2181 | 408-721-1635 |
-| Motorola                | 602-303-5454 | 602-994-6430 |
-| Sumida                  | 847-956-0666 | 847-956-0702 |
-| Taiyo Yuden             | 408-573-4150 | 408-573-4159 |
-| TDK                     | 847-803-6100 | 847-803-6296 |
+| Motorola | 602-303-5454 | 602-994-6430 |
+| Sumida | 847-956-0666 | 847-956-0702 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
+| TDK | 847-803-6100 | 847-803-6296 |
 
 Note: Please indicate that you are using the MAX1800/ MAX1801 when contacting these suppliers.
 

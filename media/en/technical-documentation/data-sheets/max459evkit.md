@@ -15,17 +15,17 @@ The kit includes an assembled printed circuit board, a 5 1/4" program disk, and 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| LABEL              |   QTY | COMPONENT DESCRIPTION           |
-|--------------------|-------|---------------------------------|
-| U1                 |     1 | Maxim MAX459CQH                 |
-| C1, C2             |     2 | 10 m F, 10V tantalum capacitors |
-| C3, C4             |     2 | 0.1 m F ceramic capacitors      |
-| R1-R12             |    12 | 75 W , 5% resistors             |
-| R13, R14           |     2 | 50k W , 5% SIP resistors        |
-| R15, R16, R17      |     3 | 500 W , 5% SIP resistors        |
-| SW1                |     1 | 12-position DIP switch          |
-| J1                 |     1 | 26-pin male connector           |
-| IN0-IN7, OUT0-OUT3 |    12 | BNC jacks                       |
+| LABEL | QTY | COMPONENT DESCRIPTION |
+| - | - | - |
+| U1 | 1 | Maxim MAX459CQH |
+| C1, C2 | 2 | 10 m F, 10V tantalum capacitors |
+| C3, C4 | 2 | 0.1 m F ceramic capacitors |
+| R1-R12 | 12 | 75 W , 5% resistors |
+| R13, R14 | 2 | 50k W , 5% SIP resistors |
+| R15, R16, R17 | 3 | 500 W , 5% SIP resistors |
+| SW1 | 1 | 12-position DIP switch |
+| J1 | 1 | 26-pin male connector |
+| IN0-IN7, OUT0-OUT3 | 12 | BNC jacks |
 
 ## MAX459 Evaluation Kit
 
@@ -42,9 +42,9 @@ The kit includes an assembled printed circuit board, a 5 1/4" program disk, and 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART            | TEMP. RANGE   | BOARD TYPE    |
-|-----------------|---------------|---------------|
-| MAX459EVKIT-PLC | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX459EVKIT-PLC | 0°C to +70°C | Surface Mount |
 
 Note: To evaluate the MAX458, request a MAX458CQH sample.
 
@@ -128,27 +128,27 @@ Once the user selects a mode, the program displays a valid list of input command
 
 Table 1.  Cable Pin Assignments
 
-| Parallel Port (LPT1)   | Parallel Port (LPT1)   | EV Kit Board (J1)                  | EV Kit Board (J1)         |
-|------------------------|------------------------|------------------------------------|---------------------------|
-| Pin                    | Signal                 | Pin                                | Signal                    |
-| 1                      | Strobe                 | 1                                  | - W - R -                 |
-| 2                      | Data Bit 0             | 3                                  | D0                        |
-| 3                      | Data Bit 1             | 5                                  | D1                        |
-| 4                      | Data Bit 2             | 7                                  | D2                        |
-| 5                      | Data Bit 3             | 9                                  | D3                        |
-| 6                      | Data Bit 4             | 11                                 | A0                        |
-| 7                      | Data Bit 5             | 13                                 | A1                        |
-| 8                      | Data Bit 6             | 15                                 | DIN                       |
-| 9                      | Data Bit 7             | 17                                 | SCLK                      |
-| 14                     | Auto Feed              | 2                                  | - U - P - D - A - T - E - |
-| 16                     | Init. Prt.             | 6                                  | - C - S -                 |
-| 17                     | Select                 | 8                                  | - C - E -                 |
-| 10                     | Ack                    | 19                                 | No Connect                |
-| 11                     | Busy                   | 21                                 | No Connect                |
-| 12                     | Paper End              | 23                                 | No Connect                |
-| 13                     | Select In              | 25                                 | No Connect                |
-| 15                     | Error                  | 4                                  | No Connect                |
-| 18-25                  | Bit 0-7 GND            | 10, 12, 14, 16, 18, 20, 22, 24, 26 | GND                       |
+| Parallel Port (LPT1) | Parallel Port (LPT1) | EV Kit Board (J1) | EV Kit Board (J1) |
+| - | - | - | - |
+| Pin | Signal | Pin | Signal |
+| 1 | Strobe | 1 | - W - R - |
+| 2 | Data Bit 0 | 3 | D0 |
+| 3 | Data Bit 1 | 5 | D1 |
+| 4 | Data Bit 2 | 7 | D2 |
+| 5 | Data Bit 3 | 9 | D3 |
+| 6 | Data Bit 4 | 11 | A0 |
+| 7 | Data Bit 5 | 13 | A1 |
+| 8 | Data Bit 6 | 15 | DIN |
+| 9 | Data Bit 7 | 17 | SCLK |
+| 14 | Auto Feed | 2 | - U - P - D - A - T - E - |
+| 16 | Init. Prt. | 6 | - C - S - |
+| 17 | Select | 8 | - C - E - |
+| 10 | Ack | 19 | No Connect |
+| 11 | Busy | 21 | No Connect |
+| 12 | Paper End | 23 | No Connect |
+| 13 | Select In | 25 | No Connect |
+| 15 | Error | 4 | No Connect |
+| 18-25 | Bit 0-7 GND | 10, 12, 14, 16, 18, 20, 22, 24, 26 | GND |
 
 ## Parallel Address Mode
 

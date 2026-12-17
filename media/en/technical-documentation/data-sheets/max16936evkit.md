@@ -20,10 +20,10 @@ Ordering Information appears at end of data sheet.
 
 ## Table 1. EN Configuration (JU1)
 
-| SHUNT POSITION   | DESCRIPTION                                                     |
-|------------------|-----------------------------------------------------------------|
-| 1-2*             | Connects the EN pin to the voltage at SUP for normal operation. |
-| 2-3              | Connects the EN pin to ground to enter shutdown mode.           |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2* | Connects the EN pin to the voltage at SUP for normal operation. |
+| 2-3 | Connects the EN pin to ground to enter shutdown mode. |
 
 ## Evaluates: MAX16936/MAX16938/ MAX16939
 
@@ -50,11 +50,11 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Table 2. Mode of Operation (JU2)
 
-| SHUNT POSITION   | MODE PIN                       | MODE                                                 |
-|------------------|--------------------------------|------------------------------------------------------|
-| 1-2*             | Connected to BIAS              | Forced-PWM mode (device syncs to the internal clock) |
-| 2-3              | Connected to AGND              | SKIP mode                                            |
-| Not installed    | Connected to an external clock | Forced-PWM mode (device syncs to an external clock)  |
+| SHUNT POSITION | MODE PIN | MODE |
+| - | - | - |
+| 1-2* | Connected to BIAS | Forced-PWM mode (device syncs to the internal clock) |
+| 2-3 | Connected to AGND | SKIP mode |
+| Not installed | Connected to an external clock | Forced-PWM mode (device syncs to an external clock) |
 
 <!-- image -->
 
@@ -102,26 +102,26 @@ where V FB  = 1V.
 
 ## Component List
 
-| DESIGNATION                                         |   QTY | DESCRIPTION                                                                               |
-|-----------------------------------------------------|-------|-------------------------------------------------------------------------------------------|
-| AGND, PGND (x4)                                     |     5 | Black test points                                                                         |
-| BIAS, EXT_SUP, EXT_VBAT, FSYNC, PGOOD, OUT, SYNCOUT |     7 | Red test points                                                                           |
-| C1                                                  |     1 | 47µF ±20%, 50V aluminum electrolytic capacitor (8.00mm x 10.20mm) Panasonic EEE-TG1H470UP |
-| C2, C4                                              |     2 | 4.7µF ±10%, 50V X7R ceramic capacitors (1210) Murata GCM32ER71H475KA55L                   |
-| C3, C5                                              |     2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GCM188R71H104KA57D                   |
-| C6                                                  |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K                        |
-| C7, C8                                              |     2 | 22µF ±10%, 10V X7R ceramic capacitors (1210) Murata GCM32ER71A226KE12L                    |
-| C10                                                 |     1 | 2.2µF ±10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A225K                        |
-| C12                                                 |     1 | 1000pF ±10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H102K                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| AGND, PGND (x4) | 5 | Black test points |
+| BIAS, EXT_SUP, EXT_VBAT, FSYNC, PGOOD, OUT, SYNCOUT | 7 | Red test points |
+| C1 | 1 | 47µF ±20%, 50V aluminum electrolytic capacitor (8.00mm x 10.20mm) Panasonic EEE-TG1H470UP |
+| C2, C4 | 2 | 4.7µF ±10%, 50V X7R ceramic capacitors (1210) Murata GCM32ER71H475KA55L |
+| C3, C5 | 2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GCM188R71H104KA57D |
+| C6 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K |
+| C7, C8 | 2 | 22µF ±10%, 10V X7R ceramic capacitors (1210) Murata GCM32ER71A226KE12L |
+| C10 | 1 | 2.2µF ±10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A225K |
+| C12 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H102K |
 
 ## Component Suppliers
 
-| SUPPLIER                       | PHONE        | WEBSITE                |
-|--------------------------------|--------------|------------------------|
-| Diodes Incorporated            | 805-446-4800 | www.diodes.com         |
-| Murata Americas                | 770-436-1300 | www.murataamericas.com |
-| Panasonic Corp.                | 800-344-2112 | www.panasonic.com      |
-| Würth Electronik GmbH & Co. KG | 201-785-8800 | www.we-online.com      |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Murata Americas | 770-436-1300 | www.murataamericas.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Würth Electronik GmbH & Co. KG | 201-785-8800 | www.we-online.com |
 
 Note: Indicate that you are using the MAX16936 when contacting these component suppliers.
 
@@ -131,26 +131,26 @@ MAX16939
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                      |
-|---------------|-------|------------------------------------------------------------------|
-| C13           |     1 | 10pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H100J |
-| C14, C15      |     0 | Not installed, ceramic capacitors (0402)                         |
-| D1            |     1 | 3A, 60V Schottky diode (SMB) Diodes Inc. B360B-13-F              |
-| JU1, JU2      |     2 | 3-pin headers                                                    |
-| JU3           |     1 | 2-pin header                                                     |
-| L1            |     1 | 2.2µH, 13A inductor (7mm x 6.9mm) Würth 744311220                |
-| LX            |     0 | Not installed, red test point                                    |
-| R1            |     1 | 20kΩ ±1% resistor (0402)                                         |
-| R2            |     1 | 12.1kΩ ±1% resistor (0402)                                       |
-| R3            |     1 | 10kΩ ±5% resistor (0402)                                         |
-| R4, R6, R7    |     0 | Not installed, resistors (0402)                                  |
-| R5            |     1 | 1kΩ ±5% resistor (0402)                                          |
-| R8            |     1 | 0Ω ±5% resistor (1210)                                           |
-| R9, R10, R12  |     3 | 0Ω ±5% resistors (0402)                                          |
-| R11           |     1 | 100kΩ ±5% resistor (0402)                                        |
-| U1            |     1 | Automotive buck converter (16 TSSOP-EP*) Maxim MAX16936SAUEA/V+  |
-| -             |     3 | Shunts                                                           |
-| -             |     1 | PCB: MAX16936 EVALUATION KIT                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C13 | 1 | 10pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H100J |
+| C14, C15 | 0 | Not installed, ceramic capacitors (0402) |
+| D1 | 1 | 3A, 60V Schottky diode (SMB) Diodes Inc. B360B-13-F |
+| JU1, JU2 | 2 | 3-pin headers |
+| JU3 | 1 | 2-pin header |
+| L1 | 1 | 2.2µH, 13A inductor (7mm x 6.9mm) Würth 744311220 |
+| LX | 0 | Not installed, red test point |
+| R1 | 1 | 20kΩ ±1% resistor (0402) |
+| R2 | 1 | 12.1kΩ ±1% resistor (0402) |
+| R3 | 1 | 10kΩ ±5% resistor (0402) |
+| R4, R6, R7 | 0 | Not installed, resistors (0402) |
+| R5 | 1 | 1kΩ ±5% resistor (0402) |
+| R8 | 1 | 0Ω ±5% resistor (1210) |
+| R9, R10, R12 | 3 | 0Ω ±5% resistors (0402) |
+| R11 | 1 | 100kΩ ±5% resistor (0402) |
+| U1 | 1 | Automotive buck converter (16 TSSOP-EP*) Maxim MAX16936SAUEA/V+ |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX16936 EVALUATION KIT |
 
 │
 
@@ -184,10 +184,10 @@ Figure 7. MAX16936 EV Kit Component Placement GuideSolder Side
 
 ## Ordering Information
 
-| PART            | TYPE   | PACKAGE   |
-|-----------------|--------|-----------|
-| MAX16936EVKIT#  | EV Kit | TSSOP     |
-| MAX16936REVKIT# | EV Kit | TQFN      |
+| PART | TYPE | PACKAGE |
+| - | - | - |
+| MAX16936EVKIT# | EV Kit | TSSOP |
+| MAX16936REVKIT# | EV Kit | TQFN |
 
 # Denotes RoHS compliant.
 
@@ -201,11 +201,11 @@ MAX16939
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                       | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------------------|-----------------|
-|                 0 | 8/13            | Initial release                                                                   | -               |
-|                 1 | 4/16            | Added additional ICs that kit can evaluate and updated Ordering Information       | 1-8             |
-|                 2 | 3/20            | Updated Component List table by replacing with MAX16936SAUEA/V+ in the U1 section | 3               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/13 | Initial release | - |
+| 1 | 4/16 | Added additional ICs that kit can evaluate and updated Ordering Information | 1-8 |
+| 2 | 3/20 | Updated Component List table by replacing with MAX16936SAUEA/V+ in the U1 section | 3 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

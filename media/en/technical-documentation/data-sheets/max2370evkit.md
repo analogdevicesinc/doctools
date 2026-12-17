@@ -11,16 +11,16 @@ MICROWIRE is a trademark of National Semiconductor Corp.
 
 ## Component List
 
-| DESIGNATION                                                                                                |   QTY | DESCRIPTION                                                 |
-|------------------------------------------------------------------------------------------------------------|-------|-------------------------------------------------------------|
-| C1, C2, C16, C20, C39, C65, C66, C80                                                                       |     8 | 100pF ±5% ceramic capacitors (0402) Murata GRM1555C1H101J   |
-| C3, C11, C13, C14, C26, C27, C33, C38, C40, C41, C43, C48, C52, C56, C58, C59, C60, C64, C67, C68, C82-C85 |     0 | Open                                                        |
-| C4, C5, C42, C75, C79, C88, C91, C93, C95, C96, C97                                                        |    11 | 0.1µF ±10% ceramic capacitors (0402) Murata GRM155R61C104K  |
-| C6                                                                                                         |     1 | 4.7pF ±0.1pF ceramic capacitor (0402) Murata GRM1555C1H4R7B |
-| C7, C10, C18, C19, C21, C30, C31, C35, C63, C76, C78, C81                                                  |    12 | 1000pF ±10% ceramic capacitors (0402) Murata GRM155R71H102K |
-| C8, C9, C15, C17, C34, C55, C57                                                                            |     7 | 0.01µF ±10% ceramic capacitors (0402) Murata GRM155R71C103K |
-| C12                                                                                                        |     1 | 1.2pF ±0.1pF ceramic capacitor (0402) Murata GRM1555C1H1R2B |
-| C22, C23                                                                                                   |     2 | 33pF ±5% ceramic capacitors (0402) Murata GRM1555C1H330J    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C16, C20, C39, C65, C66, C80 | 8 | 100pF ±5% ceramic capacitors (0402) Murata GRM1555C1H101J |
+| C3, C11, C13, C14, C26, C27, C33, C38, C40, C41, C43, C48, C52, C56, C58, C59, C60, C64, C67, C68, C82-C85 | 0 | Open |
+| C4, C5, C42, C75, C79, C88, C91, C93, C95, C96, C97 | 11 | 0.1µF ±10% ceramic capacitors (0402) Murata GRM155R61C104K |
+| C6 | 1 | 4.7pF ±0.1pF ceramic capacitor (0402) Murata GRM1555C1H4R7B |
+| C7, C10, C18, C19, C21, C30, C31, C35, C63, C76, C78, C81 | 12 | 1000pF ±10% ceramic capacitors (0402) Murata GRM155R71H102K |
+| C8, C9, C15, C17, C34, C55, C57 | 7 | 0.01µF ±10% ceramic capacitors (0402) Murata GRM155R71C103K |
+| C12 | 1 | 1.2pF ±0.1pF ceramic capacitor (0402) Murata GRM1555C1H1R2B |
+| C22, C23 | 2 | 33pF ±5% ceramic capacitors (0402) Murata GRM1555C1H330J |
 
 ## Quick Start
 
@@ -58,25 +58,25 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Ordering Information
 
-| PART         | TEMP RANGE     | IC PACKAGE      |
-|--------------|----------------|-----------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX2370EVKIT | -40°C to +85°C | 48 Thin QFN-EP* |
 
 ## MAX2370 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| C24, C25      |     2 | 9pF ±0.1pF ceramic capacitors (0402) Murata GRM1555C1H9R0B   |
-| C28           |     1 | 0.033µF ±10% ceramic capacitor (0402) Murata GRM155R71A333K  |
-| C29           |     1 | 0.022µF ±10% ceramic capacitor (0402) Murata GRM155R71C223K  |
-| C32           |     1 | 1.0µF ±10% ceramic capacitor (0805) Murata GRM21BR71C105K    |
-| C36           |     1 | 3300pF ±10% ceramic capacitor (0402) Murata GRM155R71H332K   |
-| C37           |     1 | 0.047µF ±10% ceramic capacitor (0402) Murata GRM155R71A473K  |
-| C44, C45, C46 |     3 | 15pF ±5% ceramic capacitors (0402) Murata GRM1555C1H150J     |
-| C47, C50      |     2 | 9.1pF ±0.1pF ceramic capacitors (0402) Murata GRM1555C1H9R1B |
-| C49           |     1 | 2.7pF ±0.1pF ceramic capacitor (0402) Murata GRM1555C1H2R7B  |
-| C51           |     1 | 1.5pF ±0.1pF ceramic capacitor (0402) Murata GRM1555C1H1R5B  |
-| C53, C54      |     2 | 10pF ±5% ceramic capacitors (0402) Murata GRM1555C1H100J     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C24, C25 | 2 | 9pF ±0.1pF ceramic capacitors (0402) Murata GRM1555C1H9R0B |
+| C28 | 1 | 0.033µF ±10% ceramic capacitor (0402) Murata GRM155R71A333K |
+| C29 | 1 | 0.022µF ±10% ceramic capacitor (0402) Murata GRM155R71C223K |
+| C32 | 1 | 1.0µF ±10% ceramic capacitor (0805) Murata GRM21BR71C105K |
+| C36 | 1 | 3300pF ±10% ceramic capacitor (0402) Murata GRM155R71H332K |
+| C37 | 1 | 0.047µF ±10% ceramic capacitor (0402) Murata GRM155R71A473K |
+| C44, C45, C46 | 3 | 15pF ±5% ceramic capacitors (0402) Murata GRM1555C1H150J |
+| C47, C50 | 2 | 9.1pF ±0.1pF ceramic capacitors (0402) Murata GRM1555C1H9R1B |
+| C49 | 1 | 2.7pF ±0.1pF ceramic capacitor (0402) Murata GRM1555C1H2R7B |
+| C51 | 1 | 1.5pF ±0.1pF ceramic capacitor (0402) Murata GRM1555C1H1R5B |
+| C53, C54 | 2 | 10pF ±5% ceramic capacitors (0402) Murata GRM1555C1H100J |
 
 - I/Q arbitrary waveform generator or CDMA generator (Agilent E4433B or equivalent)
 - PC (486DX33 or better) with Windows ®  95/98/2000/ NT 4.0 or later operating system and an available parallel port
@@ -92,22 +92,22 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Component List (continued)
 
-| DESIGNATION                      |   QTY | DESCRIPTION                                                |
-|----------------------------------|-------|------------------------------------------------------------|
-| C70, C71                         |     2 | 22µF ±10% tantalum capacitors (B-case) AVX TAJB226K010     |
-| C72, C73, C94                    |     3 | 1.0µF ±10% ceramic capacitors (0603) Murata GRM188R61A105K |
-| C74, C77, C86                    |     3 | 10µF ±20% tantalum capacitors (B-case) AVX TAJB106K010     |
-| D1, D2, D4, D5                   |     4 | Varactor diodes Alpha Industries SMV1763-079               |
-| D3                               |     1 | LED                                                        |
-| FL1                              |     0 | Open                                                       |
-| FL2                              |     0 | Open                                                       |
-| J1, J16, J20, J21, J24, J25, J27 |     7 | SMA connectors-edge mount Johnson 142-0701-801             |
-| J2, J6, J22                      |     0 | Open                                                       |
-| J3, J7                           |     2 | BNC connectors A/D Electronics 580-002-00                  |
-| JP1                              |     1 | 2 x 10 header Sullins PTC36DAAN                            |
-| JU1-JU4, JU6, JU7-JU10           |     9 | 1 x 2 headers Sullins PTC36SAAN                            |
-| JU1, JU6-JU10                    |     6 | Shunts Sullins STC02SYAN                                   |
-| JU11-JU16, LOCK TESTPOINT, RBIAS |     8 | Test points Keystone 5000                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C70, C71 | 2 | 22µF ±10% tantalum capacitors (B-case) AVX TAJB226K010 |
+| C72, C73, C94 | 3 | 1.0µF ±10% ceramic capacitors (0603) Murata GRM188R61A105K |
+| C74, C77, C86 | 3 | 10µF ±20% tantalum capacitors (B-case) AVX TAJB106K010 |
+| D1, D2, D4, D5 | 4 | Varactor diodes Alpha Industries SMV1763-079 |
+| D3 | 1 | LED |
+| FL1 | 0 | Open |
+| FL2 | 0 | Open |
+| J1, J16, J20, J21, J24, J25, J27 | 7 | SMA connectors-edge mount Johnson 142-0701-801 |
+| J2, J6, J22 | 0 | Open |
+| J3, J7 | 2 | BNC connectors A/D Electronics 580-002-00 |
+| JP1 | 1 | 2 x 10 header Sullins PTC36DAAN |
+| JU1-JU4, JU6, JU7-JU10 | 9 | 1 x 2 headers Sullins PTC36SAAN |
+| JU1, JU6-JU10 | 6 | Shunts Sullins STC02SYAN |
+| JU11-JU16, LOCK TESTPOINT, RBIAS | 8 | Test points Keystone 5000 |
 
 - 2) Connect the INTF2300 interface cable from the INTF2300 interface board to the MAX2370 EV kit. Pin 1 of the interface cable corresponds to the red wire. Pin 1 of the connectors are designated in the silkscreen on the MAX2370 and INTF2300 boards.
 - 3) Connect a +3V power supply to the headers labeled VBAT and VREG. The INTF2300 board derives its power from the MAX2370 EV kit.
@@ -119,23 +119,23 @@ Windows is a registered trademark of Microsoft Corp.
 
 <!-- image -->
 
-| DESIGNATION                                                                                     |   QTY | DESCRIPTION                                    |
-|-------------------------------------------------------------------------------------------------|-------|------------------------------------------------|
-| L1                                                                                              |     1 | 47nH ±5% inductor (0603)                       |
-| L2, L3                                                                                          |     2 | 100nH ±5% inductors (0603)                     |
-| L4, L6, L7, L11, L16                                                                            |     0 | Open                                           |
-| L5, L19                                                                                         |     2 | 220nH ±5% inductors (0603)                     |
-| L9                                                                                              |     1 | 56nH ±5% inductor (0603)                       |
-| L10                                                                                             |     1 | 11nH ±5% inductor (0603)                       |
-| Q1, Q2                                                                                          |     2 | npn transistors Central Semiconductor CMPT8099 |
-| R1, R2, R7, R19, R24, R47, R52                                                                  |     7 | 47k Ω ±5% resistors (0402)                     |
-| R3                                                                                              |     1 | 51k Ω ±5% resistor (0402)                      |
-| R4, R5, R29, R30                                                                                |     4 | 1k Ω ±5% resistors (0402)                      |
-| R6, R10, R11, R12, R15, R17, R20, R26, R37, R44, R46, R49, R53, R55, R58-R61, R70, R73, R76-R84 |     0 | Open                                           |
-| R8, R16, R28, R48, R50, R51                                                                     |     6 | 511 Ω ±1% resistors (0805)                     |
-| R9, R18                                                                                         |     2 | 39.2 Ω ±1% resistors (0805)                    |
-| R13, R22                                                                                        |     2 | 680 Ω ±5% resistors (0805)                     |
-| R14, R21, R41, R42                                                                              |     4 | 100 Ω ±1% resistors (0402)                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 47nH ±5% inductor (0603) |
+| L2, L3 | 2 | 100nH ±5% inductors (0603) |
+| L4, L6, L7, L11, L16 | 0 | Open |
+| L5, L19 | 2 | 220nH ±5% inductors (0603) |
+| L9 | 1 | 56nH ±5% inductor (0603) |
+| L10 | 1 | 11nH ±5% inductor (0603) |
+| Q1, Q2 | 2 | npn transistors Central Semiconductor CMPT8099 |
+| R1, R2, R7, R19, R24, R47, R52 | 7 | 47k Ω ±5% resistors (0402) |
+| R3 | 1 | 51k Ω ±5% resistor (0402) |
+| R4, R5, R29, R30 | 4 | 1k Ω ±5% resistors (0402) |
+| R6, R10, R11, R12, R15, R17, R20, R26, R37, R44, R46, R49, R53, R55, R58-R61, R70, R73, R76-R84 | 0 | Open |
+| R8, R16, R28, R48, R50, R51 | 6 | 511 Ω ±1% resistors (0805) |
+| R9, R18 | 2 | 39.2 Ω ±1% resistors (0805) |
+| R13, R22 | 2 | 680 Ω ±5% resistors (0805) |
+| R14, R21, R41, R42 | 4 | 100 Ω ±1% resistors (0402) |
 
 - 7) Enable the low-noise signal generator's output; then enable the RF signal generator's output.
 - 8) Install  and  run  Maxim's CDMA control software for the  MAX2370 evaluation kit. This software is available on the web at www.maxim-ic.com/tools/evkit. On the IC selection form, select 2363-P3. Click on the Register View button ( Note: The MAX2363 Register View screen is also used to program the MAX2370.)
@@ -149,26 +149,26 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Component List (continued)
 
-| DESIGNATION                       |   QTY | DESCRIPTION                              |
-|-----------------------------------|-------|------------------------------------------|
-| R23, R45                          |     2 | 1k Ω ±1% resistors (0805)                |
-| R25, R33, R34, R38, R39, R57, R62 |     7 | 0 Ω ±5% resistors (0402)                 |
-| R27, R74                          |     2 | 10k Ω ±5% resistors (0402)               |
-| R31, R32, R35, R36                |     4 | 5.1k Ω ±5% resistors (0402)              |
-| R40                               |     1 | 12k Ω ±5% resistor (0402)                |
-| R43, R54, R56                     |     3 | 470 Ω ±5% resistors (0402)               |
-| R63                               |     1 | 560 Ω ±5% resistor (0402)                |
-| R64                               |     1 | 20k Ω ±5% resistor (0402)                |
-| R71                               |     1 | 130k Ω ±5% resistor (0402)               |
-| R72                               |     1 | 2.4k Ω ±5% resistor (0402)               |
-| T2, T3                            |     2 | Baluns Toko 458DB-1616                   |
-| U1                                |     1 | 450MHz quadrature transmitter MAX2370EGM |
-| U2                                |     1 | +2.8V LDO MAX8867EUK28                   |
-| U3, U4                            |     2 | Dual op amps MAX412ESA                   |
-| U5, U8                            |     2 | +3.0V LDOs MAX8867EUK30                  |
-| V1                                |     0 | Open                                     |
-| V2                                |     0 | Open                                     |
-| V3                                |     0 | Open                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R23, R45 | 2 | 1k Ω ±1% resistors (0805) |
+| R25, R33, R34, R38, R39, R57, R62 | 7 | 0 Ω ±5% resistors (0402) |
+| R27, R74 | 2 | 10k Ω ±5% resistors (0402) |
+| R31, R32, R35, R36 | 4 | 5.1k Ω ±5% resistors (0402) |
+| R40 | 1 | 12k Ω ±5% resistor (0402) |
+| R43, R54, R56 | 3 | 470 Ω ±5% resistors (0402) |
+| R63 | 1 | 560 Ω ±5% resistor (0402) |
+| R64 | 1 | 20k Ω ±5% resistor (0402) |
+| R71 | 1 | 130k Ω ±5% resistor (0402) |
+| R72 | 1 | 2.4k Ω ±5% resistor (0402) |
+| T2, T3 | 2 | Baluns Toko 458DB-1616 |
+| U1 | 1 | 450MHz quadrature transmitter MAX2370EGM |
+| U2 | 1 | +2.8V LDO MAX8867EUK28 |
+| U3, U4 | 2 | Dual op amps MAX412ESA |
+| U5, U8 | 2 | +3.0V LDOs MAX8867EUK30 |
+| V1 | 0 | Open |
+| V2 | 0 | Open |
+| V3 | 0 | Open |
 
 ## IF Modulator Evaluation
 
@@ -201,16 +201,16 @@ Apply a voltage from 0.5V to 2.5V to header VGC to adjust the IF and RF VGA of t
 
 ## Table 1. Register Settings
 
-| REGISTER NAME   | TYPICAL REGISTER SETTINGS   | REGISTER ADDRESS   |
-|-----------------|-----------------------------|--------------------|
-| RFM[17:0]       | 23000 DEC                   | 0000 b             |
-| RFR[12:0]       | 384 DEC                     | 0001 b             |
-| IFM[13:0]       | 4800 DEC                    | 0010 b             |
-| IFR[10:0]       | 384 DEC                     | 0011 b             |
-| OPCTRL[15:0]    | 090F HEX                    | 0100 b             |
-| CONFIG[15:0]    | D03F HEX                    | 0101 b             |
-| I CC CTRL[15:0] | 0C38 HEX                    | 0110 b             |
-| TEST[8:0]       | 100 HEX                     | 0111 b             |
+| REGISTER NAME | TYPICAL REGISTER SETTINGS | REGISTER ADDRESS |
+| - | - | - |
+| RFM[17:0] | 23000 DEC | 0000 b |
+| RFR[12:0] | 384 DEC | 0001 b |
+| IFM[13:0] | 4800 DEC | 0010 b |
+| IFR[10:0] | 384 DEC | 0011 b |
+| OPCTRL[15:0] | 090F HEX | 0100 b |
+| CONFIG[15:0] | D03F HEX | 0101 b |
+| I CC CTRL[15:0] | 0C38 HEX | 0110 b |
+| TEST[8:0] | 100 HEX | 0111 b |
 
 ## Interface Control
 
@@ -268,17 +268,17 @@ Resistor R74 (nominally 10k Ω ) connects from RBIAS to ground and sets the bia
 
 ## Table 2. Jumpers
 
-| JUMPER NUMBER   | ASSOCIATED FUNCTIONAL BLOCK   |
-|-----------------|-------------------------------|
-| JU1             | V CC for VCCDRIVER            |
-| JU2             | Not used                      |
-| JU3             | Not used                      |
-| JU4             | VGC jumper                    |
-| JU6             | V CC for PA predrivers        |
-| JU7             | V CC for RF mixer             |
-| JU8             | V CC for IF modulator         |
-| JU9             | V CC for digital interface    |
-| JU10            | V CC for RF charge pump       |
+| JUMPER NUMBER | ASSOCIATED FUNCTIONAL BLOCK |
+| - | - |
+| JU1 | V CC for VCCDRIVER |
+| JU2 | Not used |
+| JU3 | Not used |
+| JU4 | VGC jumper |
+| JU6 | V CC for PA predrivers |
+| JU7 | V CC for RF mixer |
+| JU8 | V CC for IF modulator |
+| JU9 | V CC for digital interface |
+| JU10 | V CC for RF charge pump |
 
 ## Layout Considerations
 
@@ -294,14 +294,14 @@ The INTF2300 interface board is used to interface 3-wire SPI protocol from a PC'
 
 ## Component Suppliers
 
-| SUPPLIER         | PHONE        | WEBSITE                   |
-|------------------|--------------|---------------------------|
-| Alpha Industries | 617-935-5150 | www.alphaindustries.com   |
-| AVX              | 803-946-0690 | www.avxcorp.com           |
-| Coilcraft        | 847-639-6400 | www.coilcraft.com         |
-| Johnson          | 507-833-8822 | www.johnsoncomponents.com |
-| Murata           | 770-436-1300 | www.murata.com            |
-| Toko             | 708-297-0070 | www.tokoam.com            |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Alpha Industries | 617-935-5150 | www.alphaindustries.com |
+| AVX | 803-946-0690 | www.avxcorp.com |
+| Coilcraft | 847-639-6400 | www.coilcraft.com |
+| Johnson | 507-833-8822 | www.johnsoncomponents.com |
+| Murata | 770-436-1300 | www.murata.com |
+| Toko | 708-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX2370 when contacting these suppliers.
 

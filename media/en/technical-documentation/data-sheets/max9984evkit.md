@@ -9,27 +9,27 @@ Contact MaximDirect sales at 888-629-4642 for pricing and availability on these 
 
 † Appropriate tuning is required for an RF frequency range below 815MHz (LO frequency range below 570MHz). See Tables 1 and 2 for component tuning details.
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                                                  |
-|-------------------------------|-------|------------------------------------------------------------------------------|
-| C1                            |     1 | 10pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H100J             |
-| C2, C4, C7, C8, C10, C11, C12 |     7 | 82pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H820J            |
-| C3, C5, C6, C9, C13, C14      |     6 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K         |
-| C15                           |     1 | 220pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H221J            |
-| J1-J4                         |     4 | PC board edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H100J |
+| C2, C4, C7, C8, C10, C11, C12 | 7 | 82pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H820J |
+| C3, C5, C6, C9, C13, C14 | 6 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K |
+| C15 | 1 | 220pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H221J |
+| J1-J4 | 4 | PC board edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
 
 ## Component List
 
 ## 815MHz to 1000MHz RF Frequency Operation
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                    |
-|---------------|-------|----------------------------------------------------------------|
-| L1, L2        |     2 | 330nH ±5% wire-wound inductors (0805) Coilcraft 0805CS-331XJBC |
-| L3            |     1 | 47nH ±5% wire-wound inductor (0603) Coilcraft 0603CS-47NXJBC   |
-| R1            |     1 | 953 Ω ±1% resistor (0603) Any                                  |
-| R2            |     1 | 619 Ω ±1% resistor (0603) Any                                  |
-| R3            |     1 | 3.57 Ω ±1% resistor (1206) Digi-Key 311-3.57FCT-ND             |
-| R4            |     1 | 47k Ω ± 5% resistor (0603)                                     |
-| T1            |     1 | 4:1 transformer (200:50) Mini-Circuits TC4-1W-7A               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1, L2 | 2 | 330nH ±5% wire-wound inductors (0805) Coilcraft 0805CS-331XJBC |
+| L3 | 1 | 47nH ±5% wire-wound inductor (0603) Coilcraft 0603CS-47NXJBC |
+| R1 | 1 | 953 Ω ±1% resistor (0603) Any |
+| R2 | 1 | 619 Ω ±1% resistor (0603) Any |
+| R3 | 1 | 3.57 Ω ±1% resistor (1206) Digi-Key 311-3.57FCT-ND |
+| R4 | 1 | 47k Ω ± 5% resistor (0603) |
+| T1 | 1 | 4:1 transformer (200:50) Mini-Circuits TC4-1W-7A |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -57,8 +57,8 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE             | IC PACKAGE      |
-|--------------|------------------------|-----------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX9984EVKIT | T C = -40°C to +85°C** | 20 Thin QFN-EP* |
 
 ## MAX9984 Evaluation Kit
@@ -67,40 +67,40 @@ Features
 
 ## 815MHz to 1000MHz RF Frequency Operation (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                |
-|---------------|-------|----------------------------------------------------------------------------|
-| TP1           |     1 | Large test point for 0.062in PC board (red) Mouser 151-107 or equivalent   |
-| TP2           |     1 | Large test point for 0.062in PC board (black) Mouser 151-103 or equivalent |
-| TP3           |     1 | Large test point for 0.062in PC board (white) Mouser 151-101 or equivalent |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| TP1 | 1 | Large test point for 0.062in PC board (red) Mouser 151-107 or equivalent |
+| TP2 | 1 | Large test point for 0.062in PC board (black) Mouser 151-103 or equivalent |
+| TP3 | 1 | Large test point for 0.062in PC board (white) Mouser 151-101 or equivalent |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                                                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| U1            |     1 | Active mixer IC (5mm x 5mm, 20-pin thin QFN, EP) Maxim MAX9984ETP NOTE: U1 HAS AN EXPOSED PADDLE CONDUCTOR THAT REQUIRES IT TO BE SOLDER ATTACHED TO A GROUNDED PAD ON THE CIRCUIT BOARD TO ENSURE A PROPER ELECTRICAL/THERMAL DESIGN. |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | Active mixer IC (5mm x 5mm, 20-pin thin QFN, EP) Maxim MAX9984ETP NOTE: U1 HAS AN EXPOSED PADDLE CONDUCTOR THAT REQUIRES IT TO BE SOLDER ATTACHED TO A GROUNDED PAD ON THE CIRCUIT BOARD TO ENSURE A PROPER ELECTRICAL/THERMAL DESIGN. |
 
 ## Alternate Component List for 450MHz RF Frequency Operation
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                                                  |
-|-------------------------------|-------|------------------------------------------------------------------------------|
-| Cp                            |     1 | 7.0pF ±0.25pF, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H7R0C        |
-| C1                            |     1 | 56pF ±5% 50V, C0G ceramic capacitor (0603) Murata GRM1885C1H560J             |
-| C2, C4, C7, C8, C10, C11, C12 |     7 | 220pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H221J           |
-| C3, C5, C6, C9, C13, C14      |     6 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K         |
-| C15                           |     1 | 220pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H221J            |
-| J1-J4                         |     4 | PC board edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
-| L1, L2                        |     2 | 820nH ±5% wire-wound inductors (0805) Coilcraft 0805CS-821XJBC               |
-| L3                            |     1 | 47nH ±5% wire-wound inductor (0603) Coilcraft 0603CS-47NXJBC                 |
-| R1                            |     1 | 953 Ω ±1% resistor (0603) Any                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Cp | 1 | 7.0pF ±0.25pF, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H7R0C |
+| C1 | 1 | 56pF ±5% 50V, C0G ceramic capacitor (0603) Murata GRM1885C1H560J |
+| C2, C4, C7, C8, C10, C11, C12 | 7 | 220pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H221J |
+| C3, C5, C6, C9, C13, C14 | 6 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K |
+| C15 | 1 | 220pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H221J |
+| J1-J4 | 4 | PC board edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
+| L1, L2 | 2 | 820nH ±5% wire-wound inductors (0805) Coilcraft 0805CS-821XJBC |
+| L3 | 1 | 47nH ±5% wire-wound inductor (0603) Coilcraft 0603CS-47NXJBC |
+| R1 | 1 | 953 Ω ±1% resistor (0603) Any |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                                                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| R2            |     1 | 619 Ω ±1% resistor (0603) Any                                                                                                                                                                                                          |
-| R3            |     1 | 3.57 Ω ±1% resistor (1206) Digi-Key 311-3.57FCT-ND                                                                                                                                                                                     |
-| R4            |     1 | 47k Ω ±5% resistor (0603) Any                                                                                                                                                                                                          |
-| T1            |     1 | 4:1 transformer (200:50) Mini-Circuits TC4-1W-7A                                                                                                                                                                                       |
-| TP1           |     1 | Large test point for 0.062in PC board (red) Mouser 151-107 or equivalent                                                                                                                                                               |
-| TP2           |     1 | Large test point for 0.062in PC board (black) Mouser 151-103 or equivalent                                                                                                                                                             |
-| TP3           |     1 | Large test point for 0.062in PC board (white) Mouser 151-101 or equivalent                                                                                                                                                             |
-| U1            |     1 | Active mixer IC (5mm x 5mm, 20-pin thin QFN, EP) Maxim MAX9984ETP NOTE: U1 HAS AN EXPOSED PADDLE CONDUCTOR THAT REQUIRES IT TO BE SOLDER ATTACHED TO A GROUNDED PAD ON THE CIRCUIT BOARD TO ENSURE A PROPER ELECTRICAL/THERMAL DESIGN. |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2 | 1 | 619 Ω ±1% resistor (0603) Any |
+| R3 | 1 | 3.57 Ω ±1% resistor (1206) Digi-Key 311-3.57FCT-ND |
+| R4 | 1 | 47k Ω ±5% resistor (0603) Any |
+| T1 | 1 | 4:1 transformer (200:50) Mini-Circuits TC4-1W-7A |
+| TP1 | 1 | Large test point for 0.062in PC board (red) Mouser 151-107 or equivalent |
+| TP2 | 1 | Large test point for 0.062in PC board (black) Mouser 151-103 or equivalent |
+| TP3 | 1 | Large test point for 0.062in PC board (white) Mouser 151-101 or equivalent |
+| U1 | 1 | Active mixer IC (5mm x 5mm, 20-pin thin QFN, EP) Maxim MAX9984ETP NOTE: U1 HAS AN EXPOSED PADDLE CONDUCTOR THAT REQUIRES IT TO BE SOLDER ATTACHED TO A GROUNDED PAD ON THE CIRCUIT BOARD TO ENSURE A PROPER ELECTRICAL/THERMAL DESIGN. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -162,13 +162,13 @@ The MAX9984 is a high-linearity downconverter integrated with RF and LO baluns, 
 
 ## Component Suppliers
 
-| SUPPLIER      | PHONE        | WEBSITE                   |
-|---------------|--------------|---------------------------|
-| Coilcraft     | 800-322-2645 | www.coilcraft.com         |
-| Digi-Key      | 800-344-4539 | www.digikey.com           |
-| Johnson       | 507-833-8822 | www.johnsoncomponents.com |
-| Mini-Circuits | 718-934-4500 | www.minicircuits.com      |
-| Murata        | 770-436-1300 | www.murata.com            |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft | 800-322-2645 | www.coilcraft.com |
+| Digi-Key | 800-344-4539 | www.digikey.com |
+| Johnson | 507-833-8822 | www.johnsoncomponents.com |
+| Mini-Circuits | 718-934-4500 | www.minicircuits.com |
+| Murata | 770-436-1300 | www.murata.com |
 
 Note: Indicate that you are using the MAX9984 when contacting these component suppliers.
 

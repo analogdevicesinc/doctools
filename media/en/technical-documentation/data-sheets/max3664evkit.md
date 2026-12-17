@@ -20,44 +20,44 @@ The MAX3664 EV kit has several mounting holes for inserting common photodiodes, 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART            | TEMP. RANGE    | BOARD TYPE    |
-|-----------------|----------------|---------------|
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
 | MAX3664EVKIT-SO | -40°C to +85°C | Surface Mount |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER              | PHONE          | FAX            |
-|-----------------------|----------------|----------------|
-| AVX                   | (803) 946-0690 | (803) 626-3123 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | (803) 946-0690 | (803) 626-3123 |
 | Central Semiconductor | (516) 435-1110 | (516) 435-1824 |
-| Zetex                 | (516) 543-7100 | (516) 864-7630 |
+| Zetex | (516) 543-7100 | (516) 864-7630 |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                    |
-|---------------|-------|------------------------------------------------|
-| C1, C9        |     2 | 33µF, 25V tantalum capacitors AVX TAJE336K025R |
-| C2, C3, C8    |     3 | 0.01µF, 25V ceramic capacitors                 |
-| C4, C5, C6    |     3 | 0.1µF, 25V ceramic capacitors                  |
-| C7            |     1 | 390pF, 25V ceramic capacitor                   |
-| R1            |     1 | 49.9 Ω , 1% resistor                           |
-| R2, R3, R6    |     3 | 200 Ω , 5% resistors                           |
-| R4            |     1 | 2k Ω , 5% resistor                             |
-| R5            |     1 | 2k Ω , 1% resistor                             |
-| R7            |     1 | 10k Ω potentiometer                            |
-| R8            |     1 | 1k Ω , 5% resistor                             |
-| L1            |     1 | 47µH inductor Panasonic ELJ-FA470KF2           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C9 | 2 | 33µF, 25V tantalum capacitors AVX TAJE336K025R |
+| C2, C3, C8 | 3 | 0.01µF, 25V ceramic capacitors |
+| C4, C5, C6 | 3 | 0.1µF, 25V ceramic capacitors |
+| C7 | 1 | 390pF, 25V ceramic capacitor |
+| R1 | 1 | 49.9 Ω , 1% resistor |
+| R2, R3, R6 | 3 | 200 Ω , 5% resistors |
+| R4 | 1 | 2k Ω , 5% resistor |
+| R5 | 1 | 2k Ω , 1% resistor |
+| R7 | 1 | 10k Ω potentiometer |
+| R8 | 1 | 1k Ω , 5% resistor |
+| L1 | 1 | 47µH inductor Panasonic ELJ-FA470KF2 |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                               |
-|---------------|-------|-----------------------------------------------------------|
-| L2, L3        |     2 | 4.7µH inductors Panasonic ELJ-FA4R7KF2                    |
-| Q1, Q2        |     2 | PNP small-signal transistors Zetex BCX71KCT               |
-| D2            |     1 | High-speed switching diode Central Semiconductor CMPD4448 |
-| U1            |     1 | MAX3664ESA                                                |
-| J1, J3, J4    |     3 | SMA connectors (PC edge mount) E.F. Johnson 142-0701-801  |
-| JU1, JU2      |     2 | 2-pin headers                                             |
-| None          |     2 | Shunts on JU1 and JU2                                     |
-| None          |     1 | MAX3664 data sheet                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L2, L3 | 2 | 4.7µH inductors Panasonic ELJ-FA4R7KF2 |
+| Q1, Q2 | 2 | PNP small-signal transistors Zetex BCX71KCT |
+| D2 | 1 | High-speed switching diode Central Semiconductor CMPD4448 |
+| U1 | 1 | MAX3664ESA |
+| J1, J3, J4 | 3 | SMA connectors (PC edge mount) E.F. Johnson 142-0701-801 |
+| JU1, JU2 | 2 | 2-pin headers |
+| None | 2 | Shunts on JU1 and JU2 |
+| None | 1 | MAX3664 data sheet |
 
 1
 

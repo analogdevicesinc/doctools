@@ -7,14 +7,14 @@ The MAX9820 EV kit is configured for a -1V/V gain and is  designed to operate fr
 
 DirectDrive is a registered trademark of Maxim Integrated Products, Inc.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| C1, C2        |     2 | 1µF ±10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H105K  |
-| C3            |     1 | 10µF ±10%, 10V X5R ceramic capacitor (0805) Murata GRM21BR61A106K  |
-| C4            |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104K |
-| C5, C6        |     2 | 1µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K  |
-| C1P, VSS      |     0 | Not installed, miniature PCB test points                           |
-| HPOUT         |     1 | Stereo headphone jack (3.5mm)                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 1µF ±10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H105K |
+| C3 | 1 | 10µF ±10%, 10V X5R ceramic capacitor (0805) Murata GRM21BR61A106K |
+| C4 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104K |
+| C5, C6 | 2 | 1µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K |
+| C1P, VSS | 0 | Not installed, miniature PCB test points |
+| HPOUT | 1 | Stereo headphone jack (3.5mm) |
 
 <!-- image -->
 
@@ -32,28 +32,28 @@ DirectDrive is a registered trademark of Maxim Integrated Products, Inc.
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9820EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                       |
-|---------------|-------|-----------------------------------------------------------------------------------|
-| JU1           |     1 | 2-pin header                                                                      |
-| OUTL          |     1 | White miniature PCB test point                                                    |
-| OUTR          |     1 | Red miniature PCB test point                                                      |
-| PGND          |     1 | Black miniature PCB test point                                                    |
-| R1-R4         |     4 | 40.2k Ω ±1% resistors (0603)                                                      |
-| R5            |     1 | 10k Ω ±5% resistor (0603)                                                         |
-| U1            |     1 | External gain headphone amplifier (10 TDFN-EP*) Maxim MAX9820ETB+ (Top Mark: AAU) |
-| -             |     1 | Shunt (JU1)                                                                       |
-| -             |     1 | PCB: MAX9820 EVALUATION KIT+                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1 | 1 | 2-pin header |
+| OUTL | 1 | White miniature PCB test point |
+| OUTR | 1 | Red miniature PCB test point |
+| PGND | 1 | Black miniature PCB test point |
+| R1-R4 | 4 | 40.2k Ω ±1% resistors (0603) |
+| R5 | 1 | 10k Ω ±5% resistor (0603) |
+| U1 | 1 | External gain headphone amplifier (10 TDFN-EP*) Maxim MAX9820ETB+ (Top Mark: AAU) |
+| - | 1 | Shunt (JU1) |
+| - | 1 | PCB: MAX9820 EVALUATION KIT+ |
 
 ## Component Supplier
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX9820 when contacting this component supplier.
@@ -108,17 +108,17 @@ where RIN is the respective input resistance, CIN is the respective input capaci
 
 ## Table 1. Shutdown Selection (JU1)
 
-| SHUNT POSITION   | SHDN PIN                             | MAX9820 FUNCTION   |
-|------------------|--------------------------------------|--------------------|
-| Installed        | Connected to PGND                    | Disabled           |
-| Not installed    | Connected to VDD through resistor R5 | Enabled            |
+| SHUNT POSITION | SHDN PIN | MAX9820 FUNCTION |
+| - | - | - |
+| Installed | Connected to PGND | Disabled |
+| Not installed | Connected to VDD through resistor R5 | Enabled |
 
 ## Table 2. Component Function
 
-| CHANNEL   | RIN   | RFB   | CIN   |
-|-----------|-------|-------|-------|
-| Right     | R2    | R3    | C2    |
-| Left      | R1    | R4    | C1    |
+| CHANNEL | RIN | RFB | CIN |
+| - | - | - | - |
+| Right | R2 | R3 | C2 |
+| Left | R1 | R4 | C1 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

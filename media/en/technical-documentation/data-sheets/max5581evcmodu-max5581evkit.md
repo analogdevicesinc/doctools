@@ -11,26 +11,26 @@ The EV kit comes with the MAX5581AETP installed. Contact the factory for free sa
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                       |
-|--------------------|-------|-------------------------------------------------------------------|
-| C1, C4             |     2 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M  |
-| C2, C3, C5, C6, C7 |     5 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104KT |
-| FB1                |     1 | Surface-mount ferrite bead (0603) TDK MMZ1608B601C                |
-| J1                 |     1 | 2 x 20 right-angle female connector                               |
-| J2                 |     1 | 10-pin, 2 x 5 header                                              |
-| JU1, JU2, JU6      |     3 | 3-pin headers                                                     |
-| JU3, JU4, JU5      |     0 | Not installed (2-pin headers)                                     |
-| R1-R8              |     8 | 10k Ω ±0.1% resistors (0805)                                      |
-| R9-R16             |     0 | Not installed (thru-hole resistors)                               |
-| R17, R19           |     2 | 100k Ω ±5% resistors (0805)                                       |
-| R18, R20           |     2 | 1k Ω ±5% resistors (0805)                                         |
-| R21                |     1 | 10k Ω ±5% resistor (0805)                                         |
-| SW1, SW2           |     2 | Pushbutton switches, momentary, normally open                     |
-| U1                 |     1 | MAX5581AETP (20-pin thin QFN-EP)                                  |
-| U2                 |     1 | +2.5V voltage reference (8-pin SO) Maxim MAX6126AASA25            |
-| None               |     3 | Shunts                                                            |
-| None               |     1 | MAX5581 EV kit blank PC board                                     |
-| None               |     1 | MAX5581 EV kit software CD                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4 | 2 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M |
+| C2, C3, C5, C6, C7 | 5 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104KT |
+| FB1 | 1 | Surface-mount ferrite bead (0603) TDK MMZ1608B601C |
+| J1 | 1 | 2 x 20 right-angle female connector |
+| J2 | 1 | 10-pin, 2 x 5 header |
+| JU1, JU2, JU6 | 3 | 3-pin headers |
+| JU3, JU4, JU5 | 0 | Not installed (2-pin headers) |
+| R1-R8 | 8 | 10k Ω ±0.1% resistors (0805) |
+| R9-R16 | 0 | Not installed (thru-hole resistors) |
+| R17, R19 | 2 | 100k Ω ±5% resistors (0805) |
+| R18, R20 | 2 | 1k Ω ±5% resistors (0805) |
+| R21 | 1 | 10k Ω ±5% resistor (0805) |
+| SW1, SW2 | 2 | Pushbutton switches, momentary, normally open |
+| U1 | 1 | MAX5581AETP (20-pin thin QFN-EP) |
+| U2 | 1 | +2.5V voltage reference (8-pin SO) Maxim MAX6126AASA25 |
+| None | 3 | Shunts |
+| None | 1 | MAX5581 EV kit blank PC board |
+| None | 1 | MAX5581 EV kit software CD |
 
 SPI is a trademark of Motorola, Inc. Windows is a registered trademark of Microsoft Corporation.
 
@@ -41,10 +41,10 @@ SPI is a trademark of Motorola, Inc. Windows is a registered trademark of Micros
 
 ## Ordering Information
 
-| PART           | INTERFACE TYPE           |
-|----------------|--------------------------|
-| MAX5581EVKIT   | User-supplied SPI master |
-| MAX5581EVCMODU | Windows software         |
+| PART | INTERFACE TYPE |
+| - | - |
+| MAX5581EVKIT | User-supplied SPI master |
+| MAX5581EVCMODU | Windows software |
 
 Note: The MAX5581 software is included with the MAX5581 EV kit but is designed for use with the complete EV system. The EV system includes both the Maxim command module and the EV kit. If the Windows software will not be used, the EV kit board can be purchased without the Maxim command module.
 
@@ -52,27 +52,27 @@ Note: To evaluate the MAX5580\_ETP-MAX5585ETP, request a free sample when orderi
 
 ## MAX5581EVCMODU Component List
 
-| PART         |   QTY | DESCRIPTION            |
-|--------------|-------|------------------------|
-| MAX5581EVKIT |     1 | MAX5581 EV kit         |
-| CMODUSB      |     1 | CMODUSB command module |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX5581EVKIT | 1 | MAX5581 EV kit |
+| CMODUSB | 1 | CMODUSB command module |
 
 ## Component Supplier
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| TDK        | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate you are using the MAX5581 when contacting this component supplier.
 
 ## MAX5581EV Kit Files
 
-| INSTALL.EXE   | Installs the EV kit files on your computer   |
-|---------------|----------------------------------------------|
-| MAX5581.EXE   | Application program                          |
-| HELPFILE.HTM  | MAX5581 EV kit help file                     |
-| FTD2XX.INF    | USB driver file                              |
-| UNINST.INI    | Uninstalls the EV kit software               |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| - | - |
+| MAX5581.EXE | Application program |
+| HELPFILE.HTM | MAX5581 EV kit help file |
+| FTD2XX.INF | USB driver file |
+| UNINST.INI | Uninstalls the EV kit software |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -129,19 +129,19 @@ Figure 1. MAX5581 Evaluation Software-Main Window
 
 ## Table 1. MAX5581 EV Kit Software-Main Window Control Descriptions
 
-| CONTROL   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-|-----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|           | Allows the user to select the active tab.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-|           | Shows the CMODUSB debugging tools.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-|           | Gives access to the help file and the about box.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-|           | Shows the code and voltage for the input register of DAC A-DAC D.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-|           | Shows the code and voltage for the output register of DAC A-DAC D.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-|           | Shows the shutdown mode and shutdown status of DAC A-DAC D.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-|           | Shows the settling time mode of DAC A-DAC D.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-|           | When checked, automatically reads and updates all the register information for the registers that are permanently on the bottom of the software's main window. A flashing asterisk indicates AutoRead All Registers is active.                                                                                                                                                                                                                                                                                                                               |
-|           | Allows the user to enter the actual measured on-board reference value or the actual value of a user- supplied external reference. Pressing the Set Vref button uses the value typed in the edit to calculate the corresponding input and output register voltages.                                                                                                                                                                                                                                                                                           |
-|           | Allows the user to enter the gain of the output amplifier. Pressing the Set Gain button uses the value typed in the edit box to calculate the corresponding input and output register voltages. The MAX5581 EV kit board has on-board resistors that set the default gain to 2. To change the gain, modify the on- board gain-setting resistors by referring to the MAX5581 data sheet before changing the gain in the software. For unity-gain device evaluation, set the gain to 1 and remove the output feedback resistors to prevent loading the output. |
-|           | Resets all the registers and status information that is permanently on the bottom of the software's main window as shown in Figure 1.                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| CONTROL | DESCRIPTION |
+| - | - |
+|  | Allows the user to select the active tab. |
+|  | Shows the CMODUSB debugging tools. |
+|  | Gives access to the help file and the about box. |
+|  | Shows the code and voltage for the input register of DAC A-DAC D. |
+|  | Shows the code and voltage for the output register of DAC A-DAC D. |
+|  | Shows the shutdown mode and shutdown status of DAC A-DAC D. |
+|  | Shows the settling time mode of DAC A-DAC D. |
+|  | When checked, automatically reads and updates all the register information for the registers that are permanently on the bottom of the software's main window. A flashing asterisk indicates AutoRead All Registers is active. |
+|  | Allows the user to enter the actual measured on-board reference value or the actual value of a user- supplied external reference. Pressing the Set Vref button uses the value typed in the edit to calculate the corresponding input and output register voltages. |
+|  | Allows the user to enter the gain of the output amplifier. Pressing the Set Gain button uses the value typed in the edit box to calculate the corresponding input and output register voltages. The MAX5581 EV kit board has on-board resistors that set the default gain to 2. To change the gain, modify the on- board gain-setting resistors by referring to the MAX5581 data sheet before changing the gain in the software. For unity-gain device evaluation, set the gain to 1 and remove the output feedback resistors to prevent loading the output. |
+|  | Resets all the registers and status information that is permanently on the bottom of the software's main window as shown in Figure 1. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -265,11 +265,11 @@ The CMODUSB board uses a MAX1658 linear voltage regulator. Jumper J1 selects bet
 
 ## Table 2. CMODUSB Jumper J1 (System Supply Voltage)
 
-| JUMPER   | SHUNT POSITION   | SYSTEM SUPPLY VOLTAGE (DVDD)                                   |
-|----------|------------------|----------------------------------------------------------------|
-| J1       | 1-2              | 5V                                                             |
-| J1       | 2-3              | 3.3V                                                           |
-| J1       | Open             | DO NOT OPERATE KIT WITH J1 OPEN. PERMANENT DAMAGE WILL RESULT. |
+| JUMPER | SHUNT POSITION | SYSTEM SUPPLY VOLTAGE (DVDD) |
+| - | - | - |
+| J1 | 1-2 | 5V |
+| J1 | 2-3 | 3.3V |
+| J1 | Open | DO NOT OPERATE KIT WITH J1 OPEN. PERMANENT DAMAGE WILL RESULT. |
 
 ## MAX5581 Evaluation Kit/Evaluation System
 
@@ -283,28 +283,28 @@ Jumper JU2 gives the user the flexibility to connect UPIO1 to the CMODUSB comman
 
 Table 3. Power-Up State Select Input (PU)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                  |
-|----------|------------------|----------------------------------------------|
-| JU1      | 1-2              | DAC outputs set to full scale upon power-up. |
-| JU1      | 2-3*             | DAC outputs set to zero upon power-up.       |
-| JU1      | Open             | DAC outputs set to midscale upon power-up.   |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | DAC outputs set to full scale upon power-up. |
+| JU1 | 2-3* | DAC outputs set to zero upon power-up. |
+| JU1 | Open | DAC outputs set to midscale upon power-up. |
 
 * Default configuration.
 
 ## Table 4. UPIO1 Route Selection (DOUT/UPIO1)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                      |
-|----------|------------------|------------------------------------------------------------------|
-| JU2      | 1-2 2-3*         | UPIO1 user pad. CMODUSB's SPI MISO (DOUT). Required for readback |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 | 1-2 2-3* | UPIO1 user pad. CMODUSB's SPI MISO (DOUT). Required for readback |
 
 * Default configuration.
 
 Table 5. Reference Selection (REF)
 
-| JUMPER   | PC BOARD TRACE   | DESCRIPTION                                                    |
-|----------|------------------|----------------------------------------------------------------|
-| JU3      | Short*           | On-board MAX6126 +2.5V reference option.                       |
-| JU3      | Open             | Cut the trace and attach an external reference to the REF pad. |
+| JUMPER | PC BOARD TRACE | DESCRIPTION |
+| - | - | - |
+| JU3 | Short* | On-board MAX6126 +2.5V reference option. |
+| JU3 | Open | Cut the trace and attach an external reference to the REF pad. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -316,17 +316,17 @@ Jumper JU6 allows the user to select the clock edge that latches-in the SPI data
 
 Table 6. Supply Current Measurement (IAVDD/IDVDD)
 
-| JUMPER   | PC BOARD TRACE   | DESCRIPTION                                                                                                                                |
-|----------|------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
-| JU4/JU5  | Short*           | Normal operation.                                                                                                                          |
-| JU4/JU5  | Open             | Cut the trace and attach a current meter in series with the two open terminals to measure the supply current of AVDD (JU4) and DVDD (JU5). |
+| JUMPER | PC BOARD TRACE | DESCRIPTION |
+| - | - | - |
+| JU4/JU5 | Short* | Normal operation. |
+| JU4/JU5 | Open | Cut the trace and attach a current meter in series with the two open terminals to measure the supply current of AVDD (JU4) and DVDD (JU5). |
 
 Table 7. Data Latch-In Clock Edge Select ( DSP )
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                  |
-|----------|------------------|----------------------------------------------|
-| JU6      | 1-2*             | Data latched in on the rising edge of SCLK.  |
-| JU6      | 2-3              | Data latched in on the falling edge of SCLK. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU6 | 1-2* | Data latched in on the rising edge of SCLK. |
+| JU6 | 2-3 | Data latched in on the falling edge of SCLK. |
 
 <!-- image -->
 

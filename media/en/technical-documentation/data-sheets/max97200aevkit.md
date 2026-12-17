@@ -21,34 +21,34 @@ The MAX97200A EV kit provides 3dB gain, is powered from a 1.8V single power supp
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX97200AEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                              |
-|---------------|-------|------------------------------------------------------------------------------------------|
-| C1            |     1 | 10 F F Q 20%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106M TDK C1608X5R0J106M |
-| C2            |     1 | 0.1 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E104K TDK C1608X7R1E104K |
-| C3-C7         |     5 | 1 F F Q 10%, 10V X7R ceramic capacitors (0603) Murata GRM188R71C105K TDK C1608X7R1C105K  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10 F F Q 20%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106M TDK C1608X5R0J106M |
+| C2 | 1 | 0.1 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E104K TDK C1608X7R1E104K |
+| C3-C7 | 5 | 1 F F Q 10%, 10V X7R ceramic capacitors (0603) Murata GRM188R71C105K TDK C1608X7R1C105K |
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                               |
-|-----------------------------|-------|-----------------------------------------------------------|
-| GND, OUTL, OUTR, PVDD, PVSS |     5 | Test points                                               |
-| J1                          |     1 | 3.5mm stereo headphone jack                               |
-| JU1                         |     1 | 2-pin header                                              |
-| R1                          |     1 | 10k I Q 5% resistor (0603)                                |
-| U1                          |     1 | Class G headphone amplifier (12 WLP) Maxim MAX97200AEWC+T |
-| -                           |     1 | Shunt                                                     |
-| -                           |     1 | PCB MAX97200A EVALUATION KIT+                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| GND, OUTL, OUTR, PVDD, PVSS | 5 | Test points |
+| J1 | 1 | 3.5mm stereo headphone jack |
+| JU1 | 1 | 2-pin header |
+| R1 | 1 | 10k I Q 5% resistor (0603) |
+| U1 | 1 | Class G headphone amplifier (12 WLP) Maxim MAX97200AEWC+T |
+| - | 1 | Shunt |
+| - | 1 | PCB MAX97200A EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -84,10 +84,10 @@ Jumper JU1 enables or disables the headphone amplifier. See Table 1 for jumper J
 
 ## Table 1. Shutdown Input (JU1)
 
-| SHUNT POSITION   | SHDN PIN         | AMPLIFIER   |
-|------------------|------------------|-------------|
-| Installed*       | Connected to VIN | Enabled     |
-| Not installed    | Connected to GND | Disabled    |
+| SHUNT POSITION | SHDN PIN | AMPLIFIER |
+| - | - | - |
+| Installed* | Connected to VIN | Enabled |
+| Not installed | Connected to GND | Disabled |
 
 ## Procedure
 

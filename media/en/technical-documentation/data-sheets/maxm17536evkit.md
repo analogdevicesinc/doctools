@@ -95,20 +95,20 @@ Table 2 lists J2 jumper settings that can be used to configure the desired mode 
 
 ## Table 1. EN/UVLO Enable/Disable Configuration (J1)
 
-| SHUNT POSITION   | EN PIN                                                         | MAXM17536_OUTPUT                                            |
-|------------------|----------------------------------------------------------------|-------------------------------------------------------------|
-| 1-2              | Connected to GND                                               | Disabled                                                    |
-| Not installed*   | Connected to the center node of resistor-divider 3.32MΩ and R3 | Enabled, UVLO level set through the 3.32MΩ and R3 resistors |
+| SHUNT POSITION | EN PIN | MAXM17536_OUTPUT |
+| - | - | - |
+| 1-2 | Connected to GND | Disabled |
+| Not installed* | Connected to the center node of resistor-divider 3.32MΩ and R3 | Enabled, UVLO level set through the 3.32MΩ and R3 resistors |
 
 *Default position
 
 ## Table 2. MODE Description (J2)
 
-| SHUNT POSITION   | MODE PIN          | MAXM17536_MODE        |
-|------------------|-------------------|-----------------------|
-| Not installed    | Unconnected       | PFM mode of operation |
-| 1-2              | Connected to V CC | DCM mode of operation |
-| 2-3*             | Connected to GND  | PWM mode of operation |
+| SHUNT POSITION | MODE PIN | MAXM17536_MODE |
+| - | - | - |
+| Not installed | Unconnected | PFM mode of operation |
+| 1-2 | Connected to V CC | DCM mode of operation |
+| 2-3* | Connected to GND | PWM mode of operation |
 
 *Default position
 
@@ -128,11 +128,11 @@ Use  of  EMI  filter  components,  as  shown  in  the  EV  kit schematic,  resul
 
 Table 3. EXTVCC Configuration (J3)
 
-| SHUNT POSITION   | EXTVCC PIN         | EXTVCC FUNCTION       |
-|------------------|--------------------|-----------------------|
-| Not installed    | Unconnected        | V CC Powered by V IN  |
-| 1-2              | Connected to GND   | V CC Powered by V IN  |
-| 2-3*             | Connected to V OUT | V CC Powered by V OUT |
+| SHUNT POSITION | EXTVCC PIN | EXTVCC FUNCTION |
+| - | - | - |
+| Not installed | Unconnected | V CC Powered by V IN |
+| 1-2 | Connected to GND | V CC Powered by V IN |
+| 2-3* | Connected to V OUT | V CC Powered by V OUT |
 
 *Default position
 
@@ -358,8 +358,8 @@ FROM :  MAXM17536EVKIT#
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXM17536EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -368,12 +368,12 @@ Evaluates: MAXM17536 5V Output
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE           |
-|-----------------|-------------------|
-| TDK Corp.       | www.tdk.com       |
-| Murata Americas | www.murata.com    |
+| SUPPLIER | WEBSITE |
+| - | - |
+| TDK Corp. | www.tdk.com |
+| Murata Americas | www.murata.com |
 | Panasonic Corp. | www.panasonic.com |
-| Vishay          | www.vishay.com    |
+| Vishay | www.vishay.com |
 
 Note: Indicate that you are using the MAXM17536 when contacting these component suppliers.
 
@@ -383,28 +383,28 @@ Note: Indicate that you are using the MAXM17536 when contacting these component 
 
 ## MAXM17536EVKIT# Bill of Materials
 
-|   ITEM |   QTY | REF DES          | MFG PART #                 | DESCRIPTION                                              |
-|--------|-------|------------------|----------------------------|----------------------------------------------------------|
-|      1 |     2 | C2, C3           | TDK C1608C0G2A221J080AA    | 220pF ± 5%, 100V, Ceramic Cap, C0G, NP0 (0603)           |
-|      2 |     4 | C4-C7            | MURATA GRM31CZ72A475KE11   | 4.7µF ± 10%, 100V, X7R, CAP (1206)                       |
-|      3 |     4 | C8, C9, C15, C17 | MURATA GCJ188R72A104KA01D  | 0.1µF ± 10%, 100V, Ceramic Cap, X7R (0603)               |
-|      4 |     1 | C10              | MURATA GRM1885C1H2R2CA01D  | 2.2pF ± 0.1pF, 50V, Ceramic CAP (0603)                   |
-|      5 |     1 | C11              | MURATA GCJ188R71H223KA01D  | 0.022µF ± 10%, 50V, Ceramic Cap, X7R (0603)              |
-|      6 |     3 | C12-C14          | MURATA GRM32ER71A476KE15   | 47µF ± 10%, 10V, Ceramic Cap, X7R (1210)                 |
-|      7 |     1 | C16              | TDK C1005C0G2A151J050BA    | 150pF ± 5%, 100V, Ceramic Cap, C0G, NP0 (0402)           |
-|      8 |     1 | C24              | PANASONIC EEE-FK1K470P     | 47μF ± 20%, 80V, Aluminium Electrolytic                  |
-|      9 |     1 | R1               | PANASONIC ERJ-3EKF1743     | 174 kΩ ± 1%, 0.1W, Resistor (0603)                       |
-|     10 |     1 | R2               | PANASONIC ERJ-3EKF3832     | 38.3 kΩ ± 1%, 0.1W, Resistor (0603)                      |
-|     11 |     1 | R3               | VISHAY DALE CRCW0603715KFK | 715 kΩ ± 1%, 0.1W, Resistor (0603)                       |
-|     12 |     1 | R5               | VISHAY DALE CRCW060310K0FK | 10 kΩ ± 1%, 0.1W, Resistor (0603)                        |
-|     13 |     1 | R6               | VISHAY DALE CRCW06030000ZS | 0 Ω ± 1%, 0.1W, Resistor (0603)                          |
-|     14 |     1 | U1               | MAXM17536ALY#              | MAXM17536 DC-DC Module                                   |
-|     15 |     1 | C1               | TDK C1608C0G2A221J080AA    | OPTIONAL : 220pF ± 5% 100V, Ceramic Cap, C0G, NP0 (0603) |
-|     16 |     5 | C18-C22          | MURATA GRM31CZ72A475KE11   | OPTIONAL : 4.7μF ± 10%, 100V, X7R ceramic cap (1206)     |
-|     17 |     1 | C23              | MURATA GCJ188R72A104KA01   | OPTIONAL : 0.1μF ± 10%, 100V, X7R ceramic cap (0603)     |
-|     18 |     1 | L1               | COILCRAFT XAL5050-822ME    | OPTIONAL : 8.2μH ± 20%, Inductor                         |
-|     19 |     1 | R4               |                            | OPTIONAL : OPEN (0603)                                   |
-|     20 |     1 | C25              |                            | OPTIONAL : OPEN (1210)                                   |
+| ITEM | QTY | REF DES | MFG PART # | DESCRIPTION |
+| - | - | - | - | - |
+| 1 | 2 | C2, C3 | TDK C1608C0G2A221J080AA | 220pF ± 5%, 100V, Ceramic Cap, C0G, NP0 (0603) |
+| 2 | 4 | C4-C7 | MURATA GRM31CZ72A475KE11 | 4.7µF ± 10%, 100V, X7R, CAP (1206) |
+| 3 | 4 | C8, C9, C15, C17 | MURATA GCJ188R72A104KA01D | 0.1µF ± 10%, 100V, Ceramic Cap, X7R (0603) |
+| 4 | 1 | C10 | MURATA GRM1885C1H2R2CA01D | 2.2pF ± 0.1pF, 50V, Ceramic CAP (0603) |
+| 5 | 1 | C11 | MURATA GCJ188R71H223KA01D | 0.022µF ± 10%, 50V, Ceramic Cap, X7R (0603) |
+| 6 | 3 | C12-C14 | MURATA GRM32ER71A476KE15 | 47µF ± 10%, 10V, Ceramic Cap, X7R (1210) |
+| 7 | 1 | C16 | TDK C1005C0G2A151J050BA | 150pF ± 5%, 100V, Ceramic Cap, C0G, NP0 (0402) |
+| 8 | 1 | C24 | PANASONIC EEE-FK1K470P | 47μF ± 20%, 80V, Aluminium Electrolytic |
+| 9 | 1 | R1 | PANASONIC ERJ-3EKF1743 | 174 kΩ ± 1%, 0.1W, Resistor (0603) |
+| 10 | 1 | R2 | PANASONIC ERJ-3EKF3832 | 38.3 kΩ ± 1%, 0.1W, Resistor (0603) |
+| 11 | 1 | R3 | VISHAY DALE CRCW0603715KFK | 715 kΩ ± 1%, 0.1W, Resistor (0603) |
+| 12 | 1 | R5 | VISHAY DALE CRCW060310K0FK | 10 kΩ ± 1%, 0.1W, Resistor (0603) |
+| 13 | 1 | R6 | VISHAY DALE CRCW06030000ZS | 0 Ω ± 1%, 0.1W, Resistor (0603) |
+| 14 | 1 | U1 | MAXM17536ALY# | MAXM17536 DC-DC Module |
+| 15 | 1 | C1 | TDK C1608C0G2A221J080AA | OPTIONAL : 220pF ± 5% 100V, Ceramic Cap, C0G, NP0 (0603) |
+| 16 | 5 | C18-C22 | MURATA GRM31CZ72A475KE11 | OPTIONAL : 4.7μF ± 10%, 100V, X7R ceramic cap (1206) |
+| 17 | 1 | C23 | MURATA GCJ188R72A104KA01 | OPTIONAL : 0.1μF ± 10%, 100V, X7R ceramic cap (0603) |
+| 18 | 1 | L1 | COILCRAFT XAL5050-822ME | OPTIONAL : 8.2μH ± 20%, Inductor |
+| 19 | 1 | R4 |  | OPTIONAL : OPEN (0603) |
+| 20 | 1 | C25 |  | OPTIONAL : OPEN (1210) |
 
 │
 
@@ -456,9 +456,9 @@ Figure 6. MAXM17536 5V Output EV Kit PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/19            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

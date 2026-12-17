@@ -15,27 +15,27 @@ The MAX1241 EV kit evaluates both the MAX1241 and the  MAX1240. To evaluate the 
 
 ## \_\_MAX1241 EV Kit Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION       |
-|---------------|-------|-------------------|
-| C1            |     1 | 0.01µF capacitor  |
-| C2, C3, C6    |     3 | 0.1µF capacitors  |
-| C4            |     1 | 4.7µF capacitor   |
-| C5            |     1 | 10µF capacitor    |
-| C7            |     1 | 0.047µF capacitor |
-| J1            |     1 | 2x20 header       |
-| J7            |     1 | 6-pin header      |
-| JU1, JU2      |     2 | 2-pin headers     |
-| R1            |     1 | 1k Ω resistor     |
-| U1            |     1 | MAX1241BCPA       |
-| U2            |     1 | MAX872CPA         |
-| None          |     1 | PC board          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.01µF capacitor |
+| C2, C3, C6 | 3 | 0.1µF capacitors |
+| C4 | 1 | 4.7µF capacitor |
+| C5 | 1 | 10µF capacitor |
+| C7 | 1 | 0.047µF capacitor |
+| J1 | 1 | 2x20 header |
+| J7 | 1 | 6-pin header |
+| JU1, JU2 | 2 | 2-pin headers |
+| R1 | 1 | 1k Ω resistor |
+| U1 | 1 | MAX1241BCPA |
+| U2 | 1 | MAX872CPA |
+| None | 1 | PC board |
 
 ## \_\_MAX1241 EVL11 Component List
 
-|   QTY | DESCRIPTION                       |
-|-------|-----------------------------------|
-|     1 | MAX1241EVKIT-DIP                  |
-|     1 | 68L11D m C Module (68L11D MODULE) |
+| QTY | DESCRIPTION |
+| - | - |
+| 1 | MAX1241EVKIT-DIP |
+| 1 | 68L11D m C Module (68L11D MODULE) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Features
 
@@ -48,10 +48,10 @@ The MAX1241 EV kit evaluates both the MAX1241 and the  MAX1240. To evaluate the 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART             | TEMP. RANGE   | BOARD TYPE   |
-|------------------|---------------|--------------|
-| MAX1241EVKIT-DIP | 0°C to +70°C  | Through-Hole |
-| MAX1241EVL11-DIP | 0°C to +70°C  | Through-Hole |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX1241EVKIT-DIP | 0°C to +70°C | Through-Hole |
+| MAX1241EVL11-DIP | 0°C to +70°C | Through-Hole |
 
 ## MAX1241 EV System \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
 
@@ -97,12 +97,12 @@ The MAX872 is a 2.5V reference. To supply a different external reference, open J
 
 ## Table 1. Jumper Settings
 
-| JUMPER   | STATE            | FUNCTION                                                                                                          |
-|----------|------------------|-------------------------------------------------------------------------------------------------------------------|
-| JU1      | Closed           | The µC module controls the state of SHDN .                                                                        |
-| JU1      | Open (default)   | Force SHDN to float. Disable internal reference (MAX1240).                                                        |
-| JU2      | Closed (default) | Drive VREF with on-board MAX872 reference.                                                                        |
-| JU2      | Open             | Disconnect MAX872 refer- ence. Use internal reference (MAX1240) or drive VREF pad with a user-supplied reference. |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| JU1 | Closed | The µC module controls the state of SHDN . |
+| JU1 | Open (default) | Force SHDN to float. Disable internal reference (MAX1240). |
+| JU2 | Closed (default) | Drive VREF with on-board MAX872 reference. |
+| JU2 | Open | Disconnect MAX872 refer- ence. Use internal reference (MAX1240) or drive VREF pad with a user-supplied reference. |
 
 ## Detailed Description \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ of Software
 
@@ -118,33 +118,33 @@ For  faster  throughput,  download  the  program FAST1241.L11 at step 9 of the M
 
 Table 2. Command Reference
 
-| KEY    | FUNCTION                                                                                                                                                                                                                                   |
-|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| C      | Display the input codes in decimal format.                                                                                                                                                                                                 |
-| D      | Delay between samples. Delays longer than one second are handled by the IBM PC; otherwise, the µC module handles the delay. Timing is approximate and should be verified with an oscilloscope.                                             |
-| L      | Enable or disable data logging. If the -L command-line option was not specified, the L command prompts for a log-file name.                                                                                                                |
-| O      | Oscilloscope demo. Samples are collected and discarded as quickly as possible. Observe waveforms and timing with an oscilloscope.                                                                                                          |
-| P      | Power-up delay. Timing is approximate and should be verified with an oscilloscope. When VREF = V DD, power-up delay is not necessary and should be set to zero. Power-up delay is used regardless of which power-cycling mode is selected. |
-| S      | Sample the input at high speed. The sampling rate is controlled by the P and D delays. Due to program overhead, the Oand S commands operate at different rates. Timing should be veri- fied with an oscilloscope.                          |
-| V      | Display the input voltages.                                                                                                                                                                                                                |
-| F3     | Write a marker into the data-log file.                                                                                                                                                                                                     |
-| F5     | Change the assumed value of VREF.                                                                                                                                                                                                          |
-| › , fl | Select power-down mode.                                                                                                                                                                                                                    |
-| ALT+T  | Switch back to terminal mode.                                                                                                                                                                                                              |
-| ALT+X  | Exit to DOS.                                                                                                                                                                                                                               |
+| KEY | FUNCTION |
+| - | - |
+| C | Display the input codes in decimal format. |
+| D | Delay between samples. Delays longer than one second are handled by the IBM PC; otherwise, the µC module handles the delay. Timing is approximate and should be verified with an oscilloscope. |
+| L | Enable or disable data logging. If the -L command-line option was not specified, the L command prompts for a log-file name. |
+| O | Oscilloscope demo. Samples are collected and discarded as quickly as possible. Observe waveforms and timing with an oscilloscope. |
+| P | Power-up delay. Timing is approximate and should be verified with an oscilloscope. When VREF = V DD, power-up delay is not necessary and should be set to zero. Power-up delay is used regardless of which power-cycling mode is selected. |
+| S | Sample the input at high speed. The sampling rate is controlled by the P and D delays. Due to program overhead, the Oand S commands operate at different rates. Timing should be veri- fied with an oscilloscope. |
+| V | Display the input voltages. |
+| F3 | Write a marker into the data-log file. |
+| F5 | Change the assumed value of VREF. |
+| › , fl | Select power-down mode. |
+| ALT+T | Switch back to terminal mode. |
+| ALT+X | Exit to DOS. |
 
 <!-- image -->
 
 Table 3. Command-Line Options when Starting MAX1241 Software
 
-| COMMAND    | FUNCTION                                                                     |
-|------------|------------------------------------------------------------------------------|
-| 1          | Default to COM1 PC serial port.                                              |
-| 2          | Default to COM2 PC serial port.                                              |
-| MONO       | For use with LCD or monochrome display.                                      |
+| COMMAND | FUNCTION |
+| - | - |
+| 1 | Default to COM1 PC serial port. |
+| 2 | Default to COM2 PC serial port. |
+| MONO | For use with LCD or monochrome display. |
 | -Lfilename | Open file 'filename' for data logging, and enable the data-logging commands. |
-| VREF vvv   | Specify the actual measured voltage at the REF pin (nominally 2.5V).         |
-| ?          | List command-line options.                                                   |
+| VREF vvv | Specify the actual measured voltage at the REF pin (nominally 2.5V). |
+| ? | List command-line options. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -213,38 +213,38 @@ All system components are guaranteed by their various manufacturers over the +3V
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                           |
-|----------------|-------|-------------------------------------------------------|
-| C1, C2         |     2 | 22pF ceramic capacitors                               |
-| C3             |     1 | 0.01µF ceramic capacitor                              |
-| C4-C9, C12-C18 |    13 | 0.1µF ceramic capacitors                              |
-| C10, C11       |     2 | 22µF, 20V tantalum capacitors                         |
-| D1             |     1 | 1N4001 diode                                          |
-| J1             |     1 | 40-pin, right-angle header                            |
-| J2             |     1 | 2-circuit terminal block                              |
-| J3             |     1 | DB9 right-angle socket                                |
-| JU1, JU2       |     2 | Open                                                  |
-| LED1           |     1 | Light-emitting diode                                  |
-| R1             |     1 | 10M Ω , 5% resistor                                   |
-| R2             |     1 | 100k Ω potentiometer                                  |
-| R3             |     1 | 274k Ω , 1% resistor                                  |
-| R4             |     1 | 133k Ω , 1% resistor                                  |
-| R5             |     1 | 200 Ω , 5% resistor                                   |
-| R6             |     1 | 10k Ω SIP resistor pack, pin 1 common                 |
-| SW1            |     1 | Slide switch                                          |
-| SW2            |     1 | Momentary push-button switch                          |
-| U1             |     1 | Motorola MC68L11D0FN2                                 |
-| U2             |     1 | Maxim MAX3232CSE                                      |
-| U3             |     1 | 74HC00                                                |
-| U4             |     1 | Maxim MAX667CSA                                       |
-| U5             |     1 | 32k x 8 static RAM 28-pin socket Motorola MCM6306DJ15 |
-| U10            |     1 | 28-pin socket                                         |
-| U6             |     1 | 74HCT245                                              |
-| U7             |     1 | Maxim MAX708RCSA                                      |
-| U8             |     1 | 74HC573                                               |
-| U9             |     1 | 74HC139                                               |
-| U10            |     1 | 3V, 8k x 8 ROM                                        |
-| Y1             |     1 | 8MHz crystal                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 22pF ceramic capacitors |
+| C3 | 1 | 0.01µF ceramic capacitor |
+| C4-C9, C12-C18 | 13 | 0.1µF ceramic capacitors |
+| C10, C11 | 2 | 22µF, 20V tantalum capacitors |
+| D1 | 1 | 1N4001 diode |
+| J1 | 1 | 40-pin, right-angle header |
+| J2 | 1 | 2-circuit terminal block |
+| J3 | 1 | DB9 right-angle socket |
+| JU1, JU2 | 2 | Open |
+| LED1 | 1 | Light-emitting diode |
+| R1 | 1 | 10M Ω , 5% resistor |
+| R2 | 1 | 100k Ω potentiometer |
+| R3 | 1 | 274k Ω , 1% resistor |
+| R4 | 1 | 133k Ω , 1% resistor |
+| R5 | 1 | 200 Ω , 5% resistor |
+| R6 | 1 | 10k Ω SIP resistor pack, pin 1 common |
+| SW1 | 1 | Slide switch |
+| SW2 | 1 | Momentary push-button switch |
+| U1 | 1 | Motorola MC68L11D0FN2 |
+| U2 | 1 | Maxim MAX3232CSE |
+| U3 | 1 | 74HC00 |
+| U4 | 1 | Maxim MAX667CSA |
+| U5 | 1 | 32k x 8 static RAM 28-pin socket Motorola MCM6306DJ15 |
+| U10 | 1 | 28-pin socket |
+| U6 | 1 | 74HCT245 |
+| U7 | 1 | Maxim MAX708RCSA |
+| U8 | 1 | 74HC573 |
+| U9 | 1 | 74HC139 |
+| U10 | 1 | 3V, 8k x 8 ROM |
+| Y1 | 1 | 8MHz crystal |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 
@@ -288,17 +288,17 @@ J3 is an RS-232 serial port, designed to be compatible with the IBM PC 9-pin ser
 
 ## Table 1. Serial Communications Port J3
 
-|   PIN | NAME   | FUNCTION                                         |
-|-------|--------|--------------------------------------------------|
-|     1 | DCD    | Handshake; hard-wired to DTR and DSR             |
-|     2 | RXD    | RS-232-compatible data output from 68L11D module |
-|     3 | TXD    | RS-232-compatible data input to 68L11D module    |
-|     4 | DTR    | Handshake; hard-wired to DCD and DSR             |
-|     5 | GND    | Signal ground connection                         |
-|     6 | DSR    | Handshake; hard-wired to DCD and DTR             |
-|     7 | RTS    | Handshake; hard-wired to CTS                     |
-|     8 | CTS    | Handshake; hard-wired to RTS                     |
-|     9 | None   | Unused                                           |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | DCD | Handshake; hard-wired to DTR and DSR |
+| 2 | RXD | RS-232-compatible data output from 68L11D module |
+| 3 | TXD | RS-232-compatible data input to 68L11D module |
+| 4 | DTR | Handshake; hard-wired to DCD and DSR |
+| 5 | GND | Signal ground connection |
+| 6 | DSR | Handshake; hard-wired to DCD and DTR |
+| 7 | RTS | Handshake; hard-wired to CTS |
+| 8 | CTS | Handshake; hard-wired to RTS |
+| 9 | None | Unused |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -306,55 +306,55 @@ J3 is an RS-232 serial port, designed to be compatible with the IBM PC 9-pin ser
 
 Table 2. 40-Pin Data-Connector Signals
 
-| PIN   | NAME        | FUNCTION                            |
-|-------|-------------|-------------------------------------|
-| 1-4   | GND         | Ground                              |
-| 5, 6  | V++         | Unregulated input voltage           |
-| 7, 8  | V DD        | V DD from on-board MAX667 regulator |
-| 9     | RD          | Read strobe                         |
-| 10    | WR          | Write strobe                        |
-| 11    | CS0         | Chip select for 8000-8FFF           |
-| 12    | CS1         | Chip select for 9000-9FFF           |
-| 13    | CS2         | Chip select for A000-AFFF           |
-| 14    | CS3         | Chip select for B000-BFFF           |
-| 15    | ADDR0       | Address bit 0 (LSB)                 |
-| 16    | ADDR1       | Address bit 1                       |
-| 17    | ADDR2       | Address bit 2                       |
-| 18    | ADDR3       | Address bit 3                       |
-| 19    | DB0         | Data bus bit 0 (LSB)                |
-| 20-26 | DB1-DB7     | Data bus bits 1-7                   |
-| 27    | PA0/IC3     | General I/O port bit 0 (LSB)        |
-| 28    | PA1/IC2     | General I/O port                    |
-| 29    | PA2/IC1     | General I/O port                    |
-| 30    | PA3/IC4/OC5 | General I/O port                    |
-| 31    | PA4/OC4     | General I/O port                    |
-| 32    | PA5/OC3     | General I/O port                    |
-| 33    | PA6/OC2     | General I/O port                    |
-| 34    | PA7/OC1/PAI | General I/O port MSB                |
-| 35    | MISO        | SPI master-in, slave-out            |
-| 36    | MOSI        | SPI master-out, slave-in            |
-| 37    | SCK         | SPI serial clock                    |
-| 38    | RESERVED    | Reserved for factory use            |
-| 39    | E           | System E-clock output               |
-| 40    | SS          | SPI slave-select input              |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1-4 | GND | Ground |
+| 5, 6 | V++ | Unregulated input voltage |
+| 7, 8 | V DD | V DD from on-board MAX667 regulator |
+| 9 | RD | Read strobe |
+| 10 | WR | Write strobe |
+| 11 | CS0 | Chip select for 8000-8FFF |
+| 12 | CS1 | Chip select for 9000-9FFF |
+| 13 | CS2 | Chip select for A000-AFFF |
+| 14 | CS3 | Chip select for B000-BFFF |
+| 15 | ADDR0 | Address bit 0 (LSB) |
+| 16 | ADDR1 | Address bit 1 |
+| 17 | ADDR2 | Address bit 2 |
+| 18 | ADDR3 | Address bit 3 |
+| 19 | DB0 | Data bus bit 0 (LSB) |
+| 20-26 | DB1-DB7 | Data bus bits 1-7 |
+| 27 | PA0/IC3 | General I/O port bit 0 (LSB) |
+| 28 | PA1/IC2 | General I/O port |
+| 29 | PA2/IC1 | General I/O port |
+| 30 | PA3/IC4/OC5 | General I/O port |
+| 31 | PA4/OC4 | General I/O port |
+| 32 | PA5/OC3 | General I/O port |
+| 33 | PA6/OC2 | General I/O port |
+| 34 | PA7/OC1/PAI | General I/O port MSB |
+| 35 | MISO | SPI master-in, slave-out |
+| 36 | MOSI | SPI master-out, slave-in |
+| 37 | SCK | SPI serial clock |
+| 38 | RESERVED | Reserved for factory use |
+| 39 | E | System E-clock output |
+| 40 | SS | SPI slave-select input |
 
 ## 68L11D Module
 
 Table 3. 68L11D Module Memory Map
 
-| ADDRESS RANGE (HEX)   | FUNCTION                           |
-|-----------------------|------------------------------------|
-| 0000-7FFF             | User RAM area (U5)                 |
-| 8000-8FFF             | External chip-select 0 (J1 pin 11) |
-| 9000-9FFF             | External chip-select 1 (J1 pin 12) |
-| A000-AFFF             | External chip-select 2 (J1 pin 13) |
-| B000-BFFF             | External chip-select 3 (J1 pin 14) |
-| C000-C03F             | Unused                             |
-| C040-C0FF             | Internal RAM (U1)                  |
-| C100-CFFF             | Unused                             |
-| D000-D03F             | Internal register area (U1)        |
-| D040-DFFF             | Unused                             |
-| E000-FFFF             | Boot ROM (U10)                     |
+| ADDRESS RANGE (HEX) | FUNCTION |
+| - | - |
+| 0000-7FFF | User RAM area (U5) |
+| 8000-8FFF | External chip-select 0 (J1 pin 11) |
+| 9000-9FFF | External chip-select 1 (J1 pin 12) |
+| A000-AFFF | External chip-select 2 (J1 pin 13) |
+| B000-BFFF | External chip-select 3 (J1 pin 14) |
+| C000-C03F | Unused |
+| C040-C0FF | Internal RAM (U1) |
+| C100-CFFF | Unused |
+| D000-D03F | Internal register area (U1) |
+| D040-DFFF | Unused |
+| E000-FFFF | Boot ROM (U10) |
 
 Figure 1.  68L11D Module Schematic Diagram
 

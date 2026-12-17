@@ -18,45 +18,45 @@ The EV kit PCB comes with a MAX16974AUE/V+ installed.
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16974EVKIT+ | EV Kit |
 
 ## Component List
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                         |
-|---------------|-------|-------------------------------------------------------------------------------------|
-| CBST          |     1 | 0.1µF Q 10%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J104K                   |
-| CCOMP1        |     1 | 5600pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H562K                |
-| CCOMP2        |     0 | Not installed, 120pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H121J   |
-| CCRES         |     1 | 100pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J                  |
-| CFB1          |     0 | Not installed, ceramic capacitor (0603)                                             |
-| CIN1          |     1 | 47µF Q 20%, 50V electrolytic capacitor (D8) Panasonic EEE-FK1H470XP                 |
-| CIN2, CIN3    |     2 | 0.1µF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K                |
-| CIN4, CIN5    |     2 | 4.7µF Q 10%, 50V X7R ceramic capacitors (1210) Murata GRM32ER71H475K                |
-| COUT, COUT2   |     2 | 22µF Q 20%, 10V X7R ceramic capacitors (1210) Murata GRM32ER71A226K                 |
-| CSNUB         |     0 | Not installed, 1000pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| CBST | 1 | 0.1µF Q 10%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J104K |
+| CCOMP1 | 1 | 5600pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H562K |
+| CCOMP2 | 0 | Not installed, 120pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H121J |
+| CCRES | 1 | 100pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J |
+| CFB1 | 0 | Not installed, ceramic capacitor (0603) |
+| CIN1 | 1 | 47µF Q 20%, 50V electrolytic capacitor (D8) Panasonic EEE-FK1H470XP |
+| CIN2, CIN3 | 2 | 0.1µF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K |
+| CIN4, CIN5 | 2 | 4.7µF Q 10%, 50V X7R ceramic capacitors (1210) Murata GRM32ER71H475K |
+| COUT, COUT2 | 2 | 22µF Q 20%, 10V X7R ceramic capacitors (1210) Murata GRM32ER71A226K |
+| CSNUB | 0 | Not installed, 1000pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K |
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                      |
-|------------------|-------|----------------------------------------------------------------------------------|
-| CVL              |     1 | 2.2µF Q 10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A225K              |
-| D1               |     1 | 3A, 60V Schottky diode Diodes Inc. B360B                                         |
-| JU1              |     1 | 3-pin header                                                                     |
-| JU2, JU7         |     0 | Not installed, 0 I jumpers (0603)                                                |
-| JU3, JU6, RTEST  |     3 | 0 I Q 5% resistors (0603)                                                        |
-| L1               |     1 | 4.7µH Q 20%, 2.8A, 20m I inductor (7.0mm x 7.5mm) Panasonic ETQP5M4R7YFM         |
-| LX               |     0 | Not installed, multipurpose test point                                           |
-| RCOMP            |     1 | 20k I Q 1% resistor (0603)                                                       |
-| RFB1, RFB2, RFB3 |     0 | Not installed, resistors (0603)                                                  |
-| RFOSC            |     1 | 12.1k I Q 1% resistor (0603)                                                     |
-| RFSYNC           |     1 | 20k I Q 5% resistor (0603)                                                       |
-| RRESB            |     1 | 10k I Q 5% resistor (0603)                                                       |
-| RSNUB            |     0 | Not installed, 3 I Q 5% resistor (0603)                                          |
-| U1               |     1 | High-voltage automotive step- down converter (16 TSSOP-EP*) Maxim MAX16974AUE/V+ |
-| -                |     1 | Shunts                                                                           |
-| -                |     1 | PCB: MAX16974 EVALUATION KIT+                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| CVL | 1 | 2.2µF Q 10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A225K |
+| D1 | 1 | 3A, 60V Schottky diode Diodes Inc. B360B |
+| JU1 | 1 | 3-pin header |
+| JU2, JU7 | 0 | Not installed, 0 I jumpers (0603) |
+| JU3, JU6, RTEST | 3 | 0 I Q 5% resistors (0603) |
+| L1 | 1 | 4.7µH Q 20%, 2.8A, 20m I inductor (7.0mm x 7.5mm) Panasonic ETQP5M4R7YFM |
+| LX | 0 | Not installed, multipurpose test point |
+| RCOMP | 1 | 20k I Q 1% resistor (0603) |
+| RFB1, RFB2, RFB3 | 0 | Not installed, resistors (0603) |
+| RFOSC | 1 | 12.1k I Q 1% resistor (0603) |
+| RFSYNC | 1 | 20k I Q 5% resistor (0603) |
+| RRESB | 1 | 10k I Q 5% resistor (0603) |
+| RSNUB | 0 | Not installed, 3 I Q 5% resistor (0603) |
+| U1 | 1 | High-voltage automotive step- down converter (16 TSSOP-EP*) Maxim MAX16974AUE/V+ |
+| - | 1 | Shunts |
+| - | 1 | PCB: MAX16974 EVALUATION KIT+ |
 
 /V denotes an automotive qualified part.
 
@@ -66,12 +66,12 @@ The EV kit PCB comes with a MAX16974AUE/V+ installed.
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX16974 when contacting these component suppliers.
 
@@ -150,18 +150,18 @@ Contact  the  factory  for  assistance  in  selecting  components for other outp
 
 Table 1. Jumper Descriptions (JU1, JU2, JU3, JU6, JU7)
 
-| JUMPER   | SIGNAL   | SHUNT POSITION        | DESCRIPTION                                                                                                                  |
-|----------|----------|-----------------------|------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | EN       | 1-2*                  | EN is tied to VSUP (battery input); normal operation.                                                                        |
-| JU1      | EN       | 2-3                   | EN is tied to GND; shutdown.                                                                                                 |
-| JU2      | FB       | 0 I jumper installed  | Output voltage is determined by RFB1, RFB2, and RFB3. OUT regulates FB to 1.00V at the RFB2/RFB3 junction. JU3 must be open. |
-| JU2      | FB       | Open*                 | JU3 should be installed. See the JU3 description.                                                                            |
-| JU3      | FB       | 0 I jumper installed* | FB is tied to BIAS; the output voltage is preset to 5V. JU2 must be open.                                                    |
-| JU3      | FB       | Open                  | JU2 should be installed. See the JU2 description.                                                                            |
-| JU6      | RESETI   | 0 I jumper installed* | RESETI is tied to GND; the reset threshold is preset to 90% of VOUT. JU7 must be open.                                       |
-| JU6      | RESETI   | Open                  | JU7 should be installed. See the JU7 description.                                                                            |
-| JU7      | RESETI   | 0 I jumper installed  | Reset threshold is determined by RFB1, RFB2, and RFB3. Reset occurs when RESETI drops down to 1.2V. JU6 must be open.        |
-| JU7      | RESETI   | Open*                 | JU6 should be installed. See the JU6 description.                                                                            |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU1 | EN | 1-2* | EN is tied to VSUP (battery input); normal operation. |
+| JU1 | EN | 2-3 | EN is tied to GND; shutdown. |
+| JU2 | FB | 0 I jumper installed | Output voltage is determined by RFB1, RFB2, and RFB3. OUT regulates FB to 1.00V at the RFB2/RFB3 junction. JU3 must be open. |
+| JU2 | FB | Open* | JU3 should be installed. See the JU3 description. |
+| JU3 | FB | 0 I jumper installed* | FB is tied to BIAS; the output voltage is preset to 5V. JU2 must be open. |
+| JU3 | FB | Open | JU2 should be installed. See the JU2 description. |
+| JU6 | RESETI | 0 I jumper installed* | RESETI is tied to GND; the reset threshold is preset to 90% of VOUT. JU7 must be open. |
+| JU6 | RESETI | Open | JU7 should be installed. See the JU7 description. |
+| JU7 | RESETI | 0 I jumper installed | Reset threshold is determined by RFB1, RFB2, and RFB3. Reset occurs when RESETI drops down to 1.2V. JU6 must be open. |
+| JU7 | RESETI | Open* | JU6 should be installed. See the JU6 description. |
 
 <!-- image -->
 
@@ -215,8 +215,8 @@ Figure 7. MAX16974 EV Kit Component Placement GuideSolder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 12/10           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

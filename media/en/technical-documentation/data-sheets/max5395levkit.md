@@ -11,14 +11,14 @@ The EV kit comes with the MAX5395LATA+ (10kΩ end-toend resistance) installed. C
 
 ## Component List
 
-| DESIGNATION                                                                                              |   QTY | DESCRIPTION                                                       |
-|----------------------------------------------------------------------------------------------------------|-------|-------------------------------------------------------------------|
-| BYP, CS &#124;ADDR0&#124;CS/L, DIN&#124;SDA&#124;UD, H, L, QPEDB&#124;ADDR1, SCLK&#124;SCL&#124;INC/L, W |     8 | White test points                                                 |
-| B_INC/L                                                                                                  |     1 | Pushbutton switch                                                 |
-| C1, C3, C23                                                                                              |     3 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K  |
-| C2                                                                                                       |     1 | 100pF ±5%, 50V C0G ceramic capacitor (0603) Murata GQM1885C1H101J |
-| C5-C18, C24                                                                                              |    15 | 1µF ±10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C105K |
-| C19, C20                                                                                                 |     2 | 18pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H180J |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| BYP, CS &#124;ADDR0&#124;CS/L, DIN&#124;SDA&#124;UD, H, L, QPEDB&#124;ADDR1, SCLK&#124;SCL&#124;INC/L, W | 8 | White test points |
+| B_INC/L | 1 | Pushbutton switch |
+| C1, C3, C23 | 3 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C2 | 1 | 100pF ±5%, 50V C0G ceramic capacitor (0603) Murata GQM1885C1H101J |
+| C5-C18, C24 | 15 | 1µF ±10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C105K |
+| C19, C20 | 2 | 18pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H180J |
 
 MAXQ is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -37,22 +37,22 @@ Evaluates: MAX5395L-MAX5395N
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| C21           |     1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K |
-| C25           |     0 | Not installed, ceramic capacitor (0603)                             |
-| GND           |     1 | Black test point                                                    |
-| J1            |     1 | USB type-B right-angle PC-mount receptacle                          |
-| J2            |     0 | Not installed, 10-pin (2 x 5) header                                |
-| J3            |     1 | 4-pin header                                                        |
-| JU1           |     1 | 3-pin header                                                        |
-| JU2           |     1 | 5-pin header                                                        |
-| JU3, JU4      |     2 | 10-pin (2 x 5) headers                                              |
-| JU5           |     1 | 4-pin header                                                        |
-| JU6, JU7      |     2 | 2-pin headers                                                       |
-| JU_ID0-JU_ID3 |     0 | Not installed. 2-pin headers                                        |
-| L1            |     1 | Ferrite bead (0603) TDK MMZ1608R301A                                |
-| R1-R3, R5-R9  |     8 | 4.7kΩ ±5% resistors (0603)                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C21 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K |
+| C25 | 0 | Not installed, ceramic capacitor (0603) |
+| GND | 1 | Black test point |
+| J1 | 1 | USB type-B right-angle PC-mount receptacle |
+| J2 | 0 | Not installed, 10-pin (2 x 5) header |
+| J3 | 1 | 4-pin header |
+| JU1 | 1 | 3-pin header |
+| JU2 | 1 | 5-pin header |
+| JU3, JU4 | 2 | 10-pin (2 x 5) headers |
+| JU5 | 1 | 4-pin header |
+| JU6, JU7 | 2 | 2-pin headers |
+| JU_ID0-JU_ID3 | 0 | Not installed. 2-pin headers |
+| L1 | 1 | Ferrite bead (0603) TDK MMZ1608R301A |
+| R1-R3, R5-R9 | 8 | 4.7kΩ ±5% resistors (0603) |
 
 <!-- image -->
 
@@ -60,23 +60,23 @@ Ordering Information appears at end of data sheet.
 
 ## Component List (continued)
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                    |
-|---------------------|-------|----------------------------------------------------------------|
-| R12                 |     1 | 100Ω ±5% resistor (0603)                                       |
-| R13                 |     1 | 10kΩ ±5% resistor (0603)                                       |
-| SW_A0, SW_A1, SW_UD |     3 | DIP switches                                                   |
-| TP1-TP3             |     0 | Not installed, test points                                     |
-| U1                  |     1 | 50kΩ SPI digital potentiometer (8 TDFN-EP*) Maxim MAX5395LATA+ |
-| U2                  |     0 | Not installed, digital potentiometer (10 µMAX ® )              |
-| U3-U5               |     3 | Level translators (10 µMAX) Maxim MAX1840EUB+                  |
-| U7                  |     1 | Microcontroller (64 LQFP) Maxim MAXQ622G-0000+                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R12 | 1 | 100Ω ±5% resistor (0603) |
+| R13 | 1 | 10kΩ ±5% resistor (0603) |
+| SW_A0, SW_A1, SW_UD | 3 | DIP switches |
+| TP1-TP3 | 0 | Not installed, test points |
+| U1 | 1 | 50kΩ SPI digital potentiometer (8 TDFN-EP*) Maxim MAX5395LATA+ |
+| U2 | 0 | Not installed, digital potentiometer (10 µMAX ® ) |
+| U3-U5 | 3 | Level translators (10 µMAX) Maxim MAX1840EUB+ |
+| U7 | 1 | Microcontroller (64 LQFP) Maxim MAXQ622G-0000+ |
 
 ## Component Suppliers
 
-| SUPPLIER        | PHONE        | WEBSITE                |
-|-----------------|--------------|------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Americas | 800-241-6574 | www.murataamericas.com |
-| TDK Corp.       | 847-803-6100 | www.component.tdk.com  |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -84,12 +84,12 @@ Indicate that you are using the MAX5395L when contacting these component supplie
 
 ## MAX5395L EV Kit Files
 
-| FILES               | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX539XVxx.EXE      | Application program                        |
-| USBConverterDLL.DLL | Application library                        |
-| UNINSTALL.EXE       | Uninstalls the EV kit software             |
+| FILES | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX539XVxx.EXE | Application program |
+| USBConverterDLL.DLL | Application library |
+| UNINSTALL.EXE | Uninstalls the EV kit software |
 
 ## Quick Start
 
@@ -119,16 +119,16 @@ Evaluates: MAX5395L-MAX5395N
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                            |
-|---------------|-------|----------------------------------------|
-| U8            |     1 | 3.3V LDO (5 SC70) Maxim MAX8511EXK33+  |
-| U9            |     1 | 1.8V LDO (5 SC70) Maxim MAX8511EXK18+  |
-| U10           |     0 | Not installed, ESD protector (6 SOT23) |
-| VDD           |     1 | Red test point                         |
-| Y1            |     1 | 12MHz crystal (HCM49)                  |
-| -             |     1 | USB high-speed A-to-B cables, 6ft      |
-| -             |     6 | Shunts                                 |
-| -             |     1 | PCB: MAX5395L EVKIT                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U8 | 1 | 3.3V LDO (5 SC70) Maxim MAX8511EXK33+ |
+| U9 | 1 | 1.8V LDO (5 SC70) Maxim MAX8511EXK18+ |
+| U10 | 0 | Not installed, ESD protector (6 SOT23) |
+| VDD | 1 | Red test point |
+| Y1 | 1 | 12MHz crystal (HCM49) |
+| - | 1 | USB high-speed A-to-B cables, 6ft |
+| - | 6 | Shunts |
+| - | 1 | PCB: MAX5395L EVKIT |
 
 ## MAX5395L Evaluation Kit
 
@@ -190,28 +190,28 @@ Remove the shunts from jumpers JU6 and JU7 and apply a  user-supplied  voltage  
 
 ## Table 1. EV Kit Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                               |
-|----------|------------------|-------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Connects the V DD pin of the U1 device to the on-board 1.8V supply.                                                                       |
-| JU1      | 1-3              | Connects the V DD pin of the U1 device to a user-supplied power supply between 1.7V to 5.5V.                                              |
-| JU2      | 1-2              | Do not install.                                                                                                                           |
-| JU2      | 1-3              | Do not install.                                                                                                                           |
-| JU2      | 1-4              | Connects the ADDR0 pin of the U1 device to a user-supplied ADDR0 signal.                                                                  |
-| JU2      | 1-5*             | Connects the ADDR0 pin of the U1 device to the SW_A0 switch.                                                                              |
-| JU3      | 1-2              | Do not install.                                                                                                                           |
-| JU3      | 3-4*             | Connects the SDA pin of the U1 device to the SDA signal of the on-board microcontroller.                                                  |
-| JU3      | 5-6              | Do not install.                                                                                                                           |
-| JU3      | 7-8              | Connects the SDA pin of the U1 device to a user-supplied SDA signal. Apply appropriate signal to the DIN&#124;SDA&#124;UD test point.     |
-| JU3      | 9-10             | Do not install.                                                                                                                           |
-| JU4      | 1-2              | Do not install.                                                                                                                           |
-| JU4      | 3-4*             | Connects SCL pin of the U1 device to the SCL signal of the on-board microcontroller.                                                      |
-| JU4      | 5-6              | Do not install.                                                                                                                           |
-| JU4      | 7-8              | Connects the SCL pin of the U1 device to a user-supplied SCL signal. Apply appropriate signal to the SCLK&#124;SCL&#124;INC/L test point. |
-| JU4      | 9-10             | Do not install.                                                                                                                           |
-| JU6      | Installed*       | Connects the H pin to the V DD pin of the U1 device.                                                                                      |
-| JU6      | Not installed    | User-supplied H. The user must apply a voltage at the H test point. The voltage range for the H pin is 0 to 5.25V.                        |
-| JU7      | Installed*       | Connects the L pin of the U1 device to ground.                                                                                            |
-| JU7      | Not installed    | User-supplied L. The user must apply a voltage at the L test point. The voltage range for the L pin is 0 to 5.25V.                        |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connects the V DD pin of the U1 device to the on-board 1.8V supply. |
+| JU1 | 1-3 | Connects the V DD pin of the U1 device to a user-supplied power supply between 1.7V to 5.5V. |
+| JU2 | 1-2 | Do not install. |
+| JU2 | 1-3 | Do not install. |
+| JU2 | 1-4 | Connects the ADDR0 pin of the U1 device to a user-supplied ADDR0 signal. |
+| JU2 | 1-5* | Connects the ADDR0 pin of the U1 device to the SW_A0 switch. |
+| JU3 | 1-2 | Do not install. |
+| JU3 | 3-4* | Connects the SDA pin of the U1 device to the SDA signal of the on-board microcontroller. |
+| JU3 | 5-6 | Do not install. |
+| JU3 | 7-8 | Connects the SDA pin of the U1 device to a user-supplied SDA signal. Apply appropriate signal to the DIN&#124;SDA&#124;UD test point. |
+| JU3 | 9-10 | Do not install. |
+| JU4 | 1-2 | Do not install. |
+| JU4 | 3-4* | Connects SCL pin of the U1 device to the SCL signal of the on-board microcontroller. |
+| JU4 | 5-6 | Do not install. |
+| JU4 | 7-8 | Connects the SCL pin of the U1 device to a user-supplied SCL signal. Apply appropriate signal to the SCLK&#124;SCL&#124;INC/L test point. |
+| JU4 | 9-10 | Do not install. |
+| JU6 | Installed* | Connects the H pin to the V DD pin of the U1 device. |
+| JU6 | Not installed | User-supplied H. The user must apply a voltage at the H test point. The voltage range for the H pin is 0 to 5.25V. |
+| JU7 | Installed* | Connects the L pin of the U1 device to ground. |
+| JU7 | Not installed | User-supplied L. The user must apply a voltage at the L test point. The voltage range for the L pin is 0 to 5.25V. |
 
 Evaluates: MAX5395L-MAX5395N
 
@@ -251,8 +251,8 @@ Figure 7. MAX5395L EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5395LEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -261,9 +261,9 @@ Figure 7. MAX5395L EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

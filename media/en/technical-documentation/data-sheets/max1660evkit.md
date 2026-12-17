@@ -3,22 +3,22 @@
 
 The MAX1660 evaluation kit (EV kit) is an assembled surface-mount demonstration board. The EV kit embodies  the  typical  application  circuit  shown  in  Figure  8  of the MAX1660 data sheet. Additional circuitry allows an IBM-compatible personal computer to use its parallel port to emulate an Intel System Management Bus (SMBus™) interface.
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                                       |
-|-------------------|-------|-----------------------------------------------------------------------------------|
-| C1                |     1 | 0.33µF, 6V ceramic capacitor                                                      |
-| C2                |     1 | 10nF, 6V ceramic capacitor                                                        |
-| C3                |     1 | 0.1µF, 6V ceramic capacitor                                                       |
-| C4                |     1 | 4.7nF, 6V ceramic capacitor                                                       |
-| C5                |     1 | 10nF, 6V ceramic capacitor                                                        |
-| C6*               |     0 | 0.33µF ceramic capacitor (option)                                                 |
-| D1, D20, D21, D22 |     4 | 1N4148-type SOT23 signal diodes                                                   |
-| D23-D26           |     4 | 1N5233B-type, 6V, 500mW, axial- leaded zener diodes                               |
-| J1                |     1 | DB25 male right-angle connector                                                   |
-| J2                |     1 | Smart battery connector AMP 787259-1 (10.8V key on left)                          |
-| J3, J4            |     2 | Uninsulated, nickel-plated standard banana jacks E. F. Johnson 108-0740           |
-| JU1               |     1 | Unstuffed                                                                         |
-| LED1              |     1 | Red light-emitting diode                                                          |
-| M1, M2            |     2 | Logic-level, P-channel, SO-8, single power MOSFET International Rectifier IRF7205 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.33µF, 6V ceramic capacitor |
+| C2 | 1 | 10nF, 6V ceramic capacitor |
+| C3 | 1 | 0.1µF, 6V ceramic capacitor |
+| C4 | 1 | 4.7nF, 6V ceramic capacitor |
+| C5 | 1 | 10nF, 6V ceramic capacitor |
+| C6* | 0 | 0.33µF ceramic capacitor (option) |
+| D1, D20, D21, D22 | 4 | 1N4148-type SOT23 signal diodes |
+| D23-D26 | 4 | 1N5233B-type, 6V, 500mW, axial- leaded zener diodes |
+| J1 | 1 | DB25 male right-angle connector |
+| J2 | 1 | Smart battery connector AMP 787259-1 (10.8V key on left) |
+| J3, J4 | 2 | Uninsulated, nickel-plated standard banana jacks E. F. Johnson 108-0740 |
+| JU1 | 1 | Unstuffed |
+| LED1 | 1 | Red light-emitting diode |
+| M1, M2 | 2 | Logic-level, P-channel, SO-8, single power MOSFET International Rectifier IRF7205 |
 
 SMBus is a trademark of Intel Corp.
 
@@ -35,28 +35,28 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX1660EVKIT | 0°C to +70°C  | 16 QSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1660EVKIT | 0°C to +70°C | 16 QSOP |
 
 ## Component List
 
-| DESIGNATION                      |   QTY | DESCRIPTION                                                                   |
-|----------------------------------|-------|-------------------------------------------------------------------------------|
-| Q20, Q21, Q22                    |     3 | 2N3904 NPN equivalent, SOT23                                                  |
-| R1                               |     1 | 0.030 Ω , 1%, 1W sense resistor IRC LR2512-01-R030-F or Dale WSL-2512 0.030 Ω |
-| R2, R30-R33                      |     5 | 100 Ω , 5%, 1/16W resistors                                                   |
-| R3, R5                           |     2 | 910k Ω , 1%, 1/16W resistors                                                  |
-| R4, R6                           |     2 | 75k Ω , 1%, 1/16W resistors                                                   |
-| R7, R8                           |     2 | 470k Ω , 5%, 1/16W resistors                                                  |
-| R9, R10, R20, R21, R24, R25, R26 |     7 | 10k Ω , 5%, 1/16W resistors                                                   |
-| R11                              |     1 | 1M Ω , 5%, 1/16W resistor                                                     |
-| R12*                             |     0 | 51 Ω , 5%, 1/16W resistor (option)                                            |
-| R22, R23, R27, R28, R29, R35     |     6 | 100k Ω , 5%, 1/16W resistors                                                  |
-| R34                              |     1 | 680 Ω , 5%, 1/16W resistor                                                    |
-| SW1                              |     1 | Slide switch                                                                  |
-| U1                               |     1 | Maxim MAX1660EEE                                                              |
-| U2                               |     1 | 74HC14 hex Schmitt trigger, SO-14                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q20, Q21, Q22 | 3 | 2N3904 NPN equivalent, SOT23 |
+| R1 | 1 | 0.030 Ω , 1%, 1W sense resistor IRC LR2512-01-R030-F or Dale WSL-2512 0.030 Ω |
+| R2, R30-R33 | 5 | 100 Ω , 5%, 1/16W resistors |
+| R3, R5 | 2 | 910k Ω , 1%, 1/16W resistors |
+| R4, R6 | 2 | 75k Ω , 1%, 1/16W resistors |
+| R7, R8 | 2 | 470k Ω , 5%, 1/16W resistors |
+| R9, R10, R20, R21, R24, R25, R26 | 7 | 10k Ω , 5%, 1/16W resistors |
+| R11 | 1 | 1M Ω , 5%, 1/16W resistor |
+| R12* | 0 | 51 Ω , 5%, 1/16W resistor (option) |
+| R22, R23, R27, R28, R29, R35 | 6 | 100k Ω , 5%, 1/16W resistors |
+| R34 | 1 | 680 Ω , 5%, 1/16W resistor |
+| SW1 | 1 | Slide switch |
+| U1 | 1 | Maxim MAX1660EEE |
+| U2 | 1 | 74HC14 hex Schmitt trigger, SO-14 |
 
 1
 
@@ -66,11 +66,11 @@ For free samples &amp; the latest literature: http://www.maxim-ic.com, or phone 
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE          | FAX            |
-|-------------------------|----------------|----------------|
-| Dale Sense Resistors    | (402) 564-3131 | (402) 563-6418 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Dale Sense Resistors | (402) 564-3131 | (402) 563-6418 |
 | International Rectifier | (310) 322-3331 | (310) 322-3332 |
-| IRC                     | (512) 992-7900 | (512) 992-3377 |
+| IRC | (512) 992-7900 | (512) 992-3377 |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
 

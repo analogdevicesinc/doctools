@@ -11,15 +11,15 @@ The  MAX17710GB20  evaluation  kit  (EV  kit)  is  a  fully assembled  and  test
 
 The  EV  kit  is  a  self-powered  board.  The  EV  kit  output charges the THINERGY MEC with current as low as 1µA. The EV kit provides test points to monitor the inputs and outputs, and jumpers to test the various settings. An LED is included on the CHG output to indicate if the boost is operating. The IC is available in a 12-pin UTDFN package with an exposed pad.
 
-| DESIGNATION                                           |   QTY | DESCRIPTION                                                            |
-|-------------------------------------------------------|-------|------------------------------------------------------------------------|
-| AC+, AE, BATT+, CHG, FB, LCE, PCKP, REG, SEL2, SOLAR+ |    10 | Red multipurpose test points                                           |
-| AC-, GND (x4)                                         |     5 | Black multipurpose test points                                         |
-| BATT                                                  |     1 | THINERGY1mAh micro-energy cell (MEC) IPS MEC201-10PES or MEC201-10SES  |
-| C1, C24                                               |     0 | Not installed, ceramic capacitors (0603)                               |
-| C2                                                    |     1 | 10 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106M  |
-| C3                                                    |     1 | 1 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C105K    |
-| C4, C7                                                |     2 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| AC+, AE, BATT+, CHG, FB, LCE, PCKP, REG, SEL2, SOLAR+ | 10 | Red multipurpose test points |
+| AC-, GND (x4) | 5 | Black multipurpose test points |
+| BATT | 1 | THINERGY1mAh micro-energy cell (MEC) IPS MEC201-10PES or MEC201-10SES |
+| C1, C24 | 0 | Not installed, ceramic capacitors (0603) |
+| C2 | 1 | 10 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106M |
+| C3 | 1 | 1 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C105K |
+| C4, C7 | 2 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K |
 
 THINERGY is a registered trademark of Infinite Power Solutions, Inc.
 
@@ -42,18 +42,18 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                            |
-|--------------------|-------|------------------------------------------------------------------------|
-| C5                 |     1 | 47 F F Q 20%, 6.3V X7R ceramic capacitor (1210) Murata GRM32ER70J476M  |
-| C6                 |     1 | 1000pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K   |
-| D1                 |     1 | 10V, 570mA Schottky diode (SOD323) Diodes Inc. ZLLS410TA               |
-| D2                 |     1 | Surface-mount Schottky diode array (SOT363) Diodes Inc. BAS70DW-04-7-F |
-| D5                 |     1 | Green LED (0603)                                                       |
-| D6                 |     0 | Not installed, zener diode (SOD123)                                    |
-| J1                 |     1 | 6-pin right-angle male header                                          |
-| JU1                |     1 | 4-pin (1 x 4) header                                                   |
-| JU2, JU4           |     2 | 3-pin headers                                                          |
-| JU3, JU5, JU6, JU7 |     4 | 2-pin headers                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C5 | 1 | 47 F F Q 20%, 6.3V X7R ceramic capacitor (1210) Murata GRM32ER70J476M |
+| C6 | 1 | 1000pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K |
+| D1 | 1 | 10V, 570mA Schottky diode (SOD323) Diodes Inc. ZLLS410TA |
+| D2 | 1 | Surface-mount Schottky diode array (SOT363) Diodes Inc. BAS70DW-04-7-F |
+| D5 | 1 | Green LED (0603) |
+| D6 | 0 | Not installed, zener diode (SOD123) |
+| J1 | 1 | 6-pin right-angle male header |
+| JU1 | 1 | 4-pin (1 x 4) header |
+| JU2, JU4 | 2 | 3-pin headers |
+| JU3, JU5, JU6, JU7 | 4 | 2-pin headers |
 
 - MAX17710GB20 EV kit
 - Oscilloscope
@@ -65,24 +65,24 @@ Ordering Information appears at end of data sheet.
 
 ## Component List (continued)
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                              |
-|------------------------|-------|--------------------------------------------------------------------------|
-| R22                    |     1 | 620 I Q 5% resistor (0603)                                               |
-| S1-S4                  |     4 | Momentary pushbutton switches                                            |
-| SOLAR1, SOLAR2, SOLAR3 |     3 | Amorphous solar cells (single) China Solar KS-2510                       |
-| U1                     |     1 | Energy-harvesting charger and protector (12 UTDFN-EP*) Maxim MAX17710GB+ |
-| -                      |     8 | Shunts                                                                   |
-| -                      |     1 | PCB: MAX17710GB20 EVALUATION KIT                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R22 | 1 | 620 I Q 5% resistor (0603) |
+| S1-S4 | 4 | Momentary pushbutton switches |
+| SOLAR1, SOLAR2, SOLAR3 | 3 | Amorphous solar cells (single) China Solar KS-2510 |
+| U1 | 1 | Energy-harvesting charger and protector (12 UTDFN-EP*) Maxim MAX17710GB+ |
+| - | 8 | Shunts |
+| - | 1 | PCB: MAX17710GB20 EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                              | PHONE            | WEBSITE                        |
-|---------------------------------------|------------------|--------------------------------|
-| China Solar Ltd.                      | 86-755-8351-5659 | www.solar-china.com            |
-| Diodes Incorporated                   | 805-446-4800     | www.diodes.com                 |
-| Fairchild Semiconductor               | 888-522-5372     | www.fairchildsemi.com          |
-| Infinite Power Solutions              | 303-749-4800     | www.infinitepowersolutions.com |
-| Murata Electronics North America, Inc | 770-436-1300     | www.murata-northamerica.com    |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| China Solar Ltd. | 86-755-8351-5659 | www.solar-china.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Infinite Power Solutions | 303-749-4800 | www.infinitepowersolutions.com |
+| Murata Electronics North America, Inc | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX17710GB when contacting these component suppliers.
 
@@ -109,17 +109,17 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION   |   QTY | DESCRIPTION                                 |
-|---------------|-------|---------------------------------------------|
-| L1            |     1 | 1.5 F H, 1.5A inductor Murata LQM2HPN1R5MG0 |
-| LX            |     0 | Not installed, 1-pin header                 |
-| N1            |     1 | N-channel digital FET Fairchild FDV301N     |
-| R1            |     1 | 51k I Q 5% resistor (0603)                  |
-| R2            |     0 | Not installed, resistor (0603)              |
-| R3            |     1 | 10k I Q 5% resistor (0603)                  |
-| R4, R5, R7    |     3 | 1M I Q 5% resistors (0603)                  |
-| R6            |     1 | 10 I Q 5% resistor (0603)                   |
-| R9            |     1 | 150 I Q 5% resistor (0603)                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 1.5 F H, 1.5A inductor Murata LQM2HPN1R5MG0 |
+| LX | 0 | Not installed, 1-pin header |
+| N1 | 1 | N-channel digital FET Fairchild FDV301N |
+| R1 | 1 | 51k I Q 5% resistor (0603) |
+| R2 | 0 | Not installed, resistor (0603) |
+| R3 | 1 | 10k I Q 5% resistor (0603) |
+| R4, R5, R7 | 3 | 1M I Q 5% resistors (0603) |
+| R6 | 1 | 10 I Q 5% resistor (0603) |
+| R9 | 1 | 150 I Q 5% resistor (0603) |
 
 ## MAX17710GB20 Evaluation Kit
 
@@ -127,29 +127,29 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Table 1. Solar Power Options (JU1)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                               | INPUT POWER   |
-|----------|------------------|---------------------------------------------------------------------------|---------------|
-| JU1      | 1-2              | SOLAR1 and SOLAR2 are connected in parallel as the power source.          | Medium        |
-| JU1      | 3-4              | SOLAR2 and SOLAR3 are connected in parallel as the power source.          | Medium        |
-| JU1      | 1-2* and 3-4*    | SOLAR1, SOLAR2, and SOLAR3 are connected in parallel as the power source. | High          |
-| JU1      | 2-3 and Open     | SOLAR2 is connected as the power source.                                  | Low           |
+| JUMPER | SHUNT POSITION | DESCRIPTION | INPUT POWER |
+| - | - | - | - |
+| JU1 | 1-2 | SOLAR1 and SOLAR2 are connected in parallel as the power source. | Medium |
+| JU1 | 3-4 | SOLAR2 and SOLAR3 are connected in parallel as the power source. | Medium |
+| JU1 | 1-2* and 3-4* | SOLAR1, SOLAR2, and SOLAR3 are connected in parallel as the power source. | High |
+| JU1 | 2-3 and Open | SOLAR2 is connected as the power source. | Low |
 
 ## Table 2. Jumper Table (JU2-JU7)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                                                                                               |
-|----------|------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU2      | 1-2              | Connects the IC charger output to the MEC (BATT) directly. To prevent possible IC damage, JU2 must always be the first jumper installed and the last jumper removed.                                                                      |
-| JU2      | 2-3              | Connects the IC charger output to the MEC (BATT) through a 10 I resistor (R6). Use this setting to measure the charger current. To prevent possible IC damage, JU2 must always be the first jumper installed and the last jumper removed. |
-| JU2      | Not installed*   | The IC is not connected to the battery.                                                                                                                                                                                                   |
-| JU3      | Installed        | The on-board solar cells power the EV kit.                                                                                                                                                                                                |
-| JU3      | Not installed*   | For low-voltage DC external energy-harvesting sources, remove this shunt and apply the power source to the SOLAR+ test point.                                                                                                             |
-| JU4      | Not installed*   | See the Regulator Output Voltage (SEL1) section.                                                                                                                                                                                          |
-| JU5      | Installed        | Connects LED D5 to the battery pack output (PCKP test point).                                                                                                                                                                             |
-| JU5      | Not installed*   | Disconnects LED D5 from the PCKP test point. The PCKP output can be used to power an external load.                                                                                                                                       |
-| JU6      | Installed        | Enables the LED indicator.                                                                                                                                                                                                                |
-| JU6      | Not installed*   | Disables the LED indicator.                                                                                                                                                                                                               |
-| JU7      | Installed        | Connects the resistor-divider to FB.                                                                                                                                                                                                      |
-| JU7      | Not installed*   | Does not connect the resistor-divider to FB.                                                                                                                                                                                              |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 | 1-2 | Connects the IC charger output to the MEC (BATT) directly. To prevent possible IC damage, JU2 must always be the first jumper installed and the last jumper removed. |
+| JU2 | 2-3 | Connects the IC charger output to the MEC (BATT) through a 10 I resistor (R6). Use this setting to measure the charger current. To prevent possible IC damage, JU2 must always be the first jumper installed and the last jumper removed. |
+| JU2 | Not installed* | The IC is not connected to the battery. |
+| JU3 | Installed | The on-board solar cells power the EV kit. |
+| JU3 | Not installed* | For low-voltage DC external energy-harvesting sources, remove this shunt and apply the power source to the SOLAR+ test point. |
+| JU4 | Not installed* | See the Regulator Output Voltage (SEL1) section. |
+| JU5 | Installed | Connects LED D5 to the battery pack output (PCKP test point). |
+| JU5 | Not installed* | Disconnects LED D5 from the PCKP test point. The PCKP output can be used to power an external load. |
+| JU6 | Installed | Enables the LED indicator. |
+| JU6 | Not installed* | Disables the LED indicator. |
+| JU7 | Installed | Connects the resistor-divider to FB. |
+| JU7 | Not installed* | Does not connect the resistor-divider to FB. |
 
 ## Detailed Description of Hardware
 
@@ -211,11 +211,11 @@ Table 3 shows the regulator output options. SEL1 is connected  to  jumper  JU4. 
 
 ## Table 3. Regulator Output Voltage (SEL1)
 
-| SEL1        | JU4 SHUNT POSITION   |   REG (V) |
-|-------------|----------------------|-----------|
-| BATT        | 1-2                  |       1.8 |
-| GND         | 2-3                  |       2.3 |
-| Unconnected | Not installed*       |       3.3 |
+| SEL1 | JU4 SHUNT POSITION | REG (V) |
+| - | - | - |
+| BATT | 1-2 | 1.8 |
+| GND | 2-3 | 2.3 |
+| Unconnected | Not installed* | 3.3 |
 
 * Default position.
 
@@ -259,8 +259,8 @@ Figure 6. MAX17710GB20 EV Kit Component Placement Guide-Solder Side
 
 ## Ordering Information
 
-| PART               | TYPE   |
-|--------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17710GB20EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -271,9 +271,9 @@ Figure 6. MAX17710GB20 EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/12 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

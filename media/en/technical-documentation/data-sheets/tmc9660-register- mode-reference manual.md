@@ -46,83 +46,83 @@ Figure 1. TMC9660 Block diagram
 
 <!-- image -->
 
-| TABLEOFCONTENTS                                                                          | TABLEOFCONTENTS   | TABLEOFCONTENTS                                                               |
-|------------------------------------------------------------------------------------------|-------------------|-------------------------------------------------------------------------------|
-| General Description ..............................................................1      |                   | Fault Handling, Enabling, and Reporting..................22                   |
-| Applications ..........................................................................1 |                   | Step-by-Step Setup: Gate Driver ...............................22             |
-| TMC9660 Features.................................................................1       |                   | PWMEngine Setup.....................................................24        |
-| Simplified Block Diagram .....................................................2          |                   | 3-Phase BLDC Motor Configuration...........................24                 |
-| Howto Start ...........................................................7                 |                   | Two-Phase Stepper Motor Configuration .................25                     |
-| Communication interfaces ...................................................8            | DC                | Motor Configuration.............................................26            |
-| UART Interface..................................................................8        |                   | External PWMMode...................................................26         |
-| SPI Interface......................................................................9     |                   | Step-by-Step Setup: PWMEngine .............................27                 |
-| Example Communication...........................................10                       |                   | FIELD ORIENTED CONTROL engine setup..........................28               |
-| First transmission ..................................................10                  |                   | Open-Loop Voltage Mode..........................................28            |
-| Second transmission .............................................10                      |                   | Step-by-Step Setup: Open-Loop Voltage Mode........29                          |
-| Boot Configuration .............................................................11       | Current           | Control..........................................................29           |
-| ABN Encoder 1 ................................................................11         | Current           | scaling...........................................................30          |
-| Hall..................................................................................11 |                   | FOC transformation setup.........................................30           |
-| Encoder setup .....................................................................13    | PI                | controller configuration ........................................31           |
-| Hall Feedback.............................................................13             |                   | Step-by-Step Setup: Current Control........................31                 |
-| Step-by-Step Setup: Hall Feedback...........................13                           |                   | Field weakening.........................................................32    |
-| ABN Encoder...................................................................13         |                   | Torque feedforward...................................................32       |
-| Step-by-Step Setup: ABN Encoder.............................14                           |                   | Open-Loop Current Control.......................................33            |
-| Current sensing and Analog Measurement Setup..............15                             |                   | Step-by-Step Setup: Open-Loop Current Control ....33                          |
-| Basic Current-Sense Amplifier Configuration ...........15                                |                   | Velocity Control .........................................................33  |
-| Measured Current Values ...........................................16                    |                   | Velocity acquisition ...................................................34    |
-| Measured Phase Voltage Values ................................16                         |                   | Velocity scaling ..........................................................36 |
-| Measured Temperature and Supply Voltage Values                                           | .17               | PI controller configuration ........................................37        |
-| Measurement Trigger Point Adaptations ..................17                               |                   | Step-by-Step Setup: Velocity Control .......................38                |
-| ADC_STATUS Bits .......................................................18                |                   | Velocity feedforward .................................................38      |
-| Current Assignment........................................................18             |                   | Position Control.........................................................38   |
-| Gate driver setup ............................................................20         |                   | Position acquisition...................................................39     |
-| Currents and Timings.................................................20                  |                   | Position scaling..........................................................39  |
-| Enabling the Gate Driver ............................................21                  |                   | PI controller configuration ........................................40        |
-| Protection Features....................................................21                |                   | Step-by-Step Setup: Position Control.......................40                 |
-| Overcurrent and Short-Circuit Protection ................21                              |                   | Biquad Filters.............................................................41 |
-| Undervoltage Events .................................................21                  |                   | PRBS Generator .........................................................42    |
+| TABLEOFCONTENTS | TABLEOFCONTENTS | TABLEOFCONTENTS |
+| - | - | - |
+| General Description ..............................................................1 |  | Fault Handling, Enabling, and Reporting..................22 |
+| Applications ..........................................................................1 |  | Step-by-Step Setup: Gate Driver ...............................22 |
+| TMC9660 Features.................................................................1 |  | PWMEngine Setup.....................................................24 |
+| Simplified Block Diagram .....................................................2 |  | 3-Phase BLDC Motor Configuration...........................24 |
+| Howto Start ...........................................................7 |  | Two-Phase Stepper Motor Configuration .................25 |
+| Communication interfaces ...................................................8 | DC | Motor Configuration.............................................26 |
+| UART Interface..................................................................8 |  | External PWMMode...................................................26 |
+| SPI Interface......................................................................9 |  | Step-by-Step Setup: PWMEngine .............................27 |
+| Example Communication...........................................10 |  | FIELD ORIENTED CONTROL engine setup..........................28 |
+| First transmission ..................................................10 |  | Open-Loop Voltage Mode..........................................28 |
+| Second transmission .............................................10 |  | Step-by-Step Setup: Open-Loop Voltage Mode........29 |
+| Boot Configuration .............................................................11 | Current | Control..........................................................29 |
+| ABN Encoder 1 ................................................................11 | Current | scaling...........................................................30 |
+| Hall..................................................................................11 |  | FOC transformation setup.........................................30 |
+| Encoder setup .....................................................................13 | PI | controller configuration ........................................31 |
+| Hall Feedback.............................................................13 |  | Step-by-Step Setup: Current Control........................31 |
+| Step-by-Step Setup: Hall Feedback...........................13 |  | Field weakening.........................................................32 |
+| ABN Encoder...................................................................13 |  | Torque feedforward...................................................32 |
+| Step-by-Step Setup: ABN Encoder.............................14 |  | Open-Loop Current Control.......................................33 |
+| Current sensing and Analog Measurement Setup..............15 |  | Step-by-Step Setup: Open-Loop Current Control ....33 |
+| Basic Current-Sense Amplifier Configuration ...........15 |  | Velocity Control .........................................................33 |
+| Measured Current Values ...........................................16 |  | Velocity acquisition ...................................................34 |
+| Measured Phase Voltage Values ................................16 |  | Velocity scaling ..........................................................36 |
+| Measured Temperature and Supply Voltage Values | .17 | PI controller configuration ........................................37 |
+| Measurement Trigger Point Adaptations ..................17 |  | Step-by-Step Setup: Velocity Control .......................38 |
+| ADC_STATUS Bits .......................................................18 |  | Velocity feedforward .................................................38 |
+| Current Assignment........................................................18 |  | Position Control.........................................................38 |
+| Gate driver setup ............................................................20 |  | Position acquisition...................................................39 |
+| Currents and Timings.................................................20 |  | Position scaling..........................................................39 |
+| Enabling the Gate Driver ............................................21 |  | PI controller configuration ........................................40 |
+| Protection Features....................................................21 |  | Step-by-Step Setup: Position Control.......................40 |
+| Overcurrent and Short-Circuit Protection ................21 |  | Biquad Filters.............................................................41 |
+| Undervoltage Events .................................................21 |  | PRBS Generator .........................................................42 |
 
 Gate Short Protection (VGS)  .......................................  22
 
 RAMP GENERATOR SETUP ......................................... 43
 
-| Real-World Unit Conversion.......................................43                   | Set Prescaler and Sample Count...............................54                       |
-|---------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
-| RAMP_MODE: Positioning ..........................................45                   | Set Number of Pretrigger Samples............................54                        |
-| RAMP_MODE: Velocity ...............................................47                 | Set Up the Channels ..................................................54              |
-| RAMPER_PHI_E generation........................................49                     | Set a Trigger and Start the Measurement .................55                           |
-| Stop and Reference Switch Implications ..................49                           | Get Status...................................................................55       |
-| Motion Control Status Flags.......................................51                  | Get Samples...............................................................55          |
-| STATUS FLAGS............................................................53            | Register Map.......................................................................57 |
-| RAMDebug...........................................................................54 | Revision History................................................................154   |
+| Real-World Unit Conversion.......................................43 | Set Prescaler and Sample Count...............................54 |
+| - | - |
+| RAMP_MODE: Positioning ..........................................45 | Set Number of Pretrigger Samples............................54 |
+| RAMP_MODE: Velocity ...............................................47 | Set Up the Channels ..................................................54 |
+| RAMPER_PHI_E generation........................................49 | Set a Trigger and Start the Measurement .................55 |
+| Stop and Reference Switch Implications ..................49 | Get Status...................................................................55 |
+| Motion Control Status Flags.......................................51 | Get Samples...............................................................55 |
+| STATUS FLAGS............................................................53 | Register Map.......................................................................57 |
+| RAMDebug...........................................................................54 | Revision History................................................................154 |
 
-| LIST OFFIGURES                                                                      | LIST OFFIGURES                                                                      | LIST OFFIGURES                                                           | LIST OFFIGURES                                                           |
-|-------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|--------------------------------------------------------------------------|--------------------------------------------------------------------------|
-| Figure 1.                                                                           | TMC9660 Block diagram ..............................2                               | Figure 10.                                                               | Position control loop............................39                      |
-| Figure 2.                                                                           | Checksum calculation for UART                                                       | Figure 11.                                                               | Controller target generation scheme ..43                                 |
-| communication.....................................................................9 | communication.....................................................................9 | Figure 12.                                                               | Typical positioning ramp structures....45                                |
-| Figure 3.                                                                           | Gate driver timings and currents...............20                                   | Figure 13.                                                               | Adapted positioning ramp examples...47                                   |
-| Figure 4.                                                                           | PWMmodesfor3-phase BLDC motor........24                                             | Figure 14.                                                               | Possible on-the-fly changes adaptions                                    |
-| Figure 5.                                                                           | PWMmodesfor2-phase stepper motor....26                                              | during ramp positioning mode..........................................47 | during ramp positioning mode..........................................47 |
-| Figure 6.                                                                           | Torque and flux control loop.....................29                                 | Figure 15.                                                               | Velocity ramp phases ...........................48                       |
-| Figure 7.                                                                           | Field weakening control loop....................32                                  | Figure 16.                                                               | On-the-fly adaptations during ramp                                       |
-| Figure 8.                                                                           | Velocity control loop..................................34                           | velocity mode                                                            | 49                                                                       |
-| Figure 9.                                                                           | Velocity meter noise performance ............36                                     |                                                                          |                                                                          |
+| LIST OFFIGURES | LIST OFFIGURES | LIST OFFIGURES | LIST OFFIGURES |
+| - | - | - | - |
+| Figure 1. | TMC9660 Block diagram ..............................2 | Figure 10. | Position control loop............................39 |
+| Figure 2. | Checksum calculation for UART | Figure 11. | Controller target generation scheme ..43 |
+| communication.....................................................................9 | communication.....................................................................9 | Figure 12. | Typical positioning ramp structures....45 |
+| Figure 3. | Gate driver timings and currents...............20 | Figure 13. | Adapted positioning ramp examples...47 |
+| Figure 4. | PWMmodesfor3-phase BLDC motor........24 | Figure 14. | Possible on-the-fly changes adaptions |
+| Figure 5. | PWMmodesfor2-phase stepper motor....26 | during ramp positioning mode..........................................47 | during ramp positioning mode..........................................47 |
+| Figure 6. | Torque and flux control loop.....................29 | Figure 15. | Velocity ramp phases ...........................48 |
+| Figure 7. | Field weakening control loop....................32 | Figure 16. | On-the-fly adaptations during ramp |
+| Figure 8. | Velocity control loop..................................34 | velocity mode | 49 |
+| Figure 9. | Velocity meter noise performance ............36 |  |  |
 
 ## LIST OF TABLES
 
-| Table 1.                                                                              | Request format for register read/write access                                         |
-|---------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
+| Table 1. | Request format for register read/write access |
+| - | - |
 | through UART........................................................................8 | through UART........................................................................8 |
-| Table 2.                                                                              | Request format for RAMDebug access through                                            |
-| UART                                                                                  | 8                                                                                     |
-| Table 3.                                                                              | Reply format for register read/write access                                           |
+| Table 2. | Request format for RAMDebug access through |
+| UART | 8 |
+| Table 3. | Reply format for register read/write access |
 | through UART........................................................................9 | through UART........................................................................9 |
-| Table 4.                                                                              | Request format for register access through SPI 9                                      |
-| Table 5.                                                                              | Register Block Number.....................................9                           |
-| Table 6.                                                                              | Reply format for Register read/write access                                           |
-| through SPI10                                                                         | through SPI10                                                                         |
-| Table 7.                                                                              | Boot configuration options for ABN 1 encoder                                          |
+| Table 4. | Request format for register access through SPI 9 |
+| Table 5. | Register Block Number.....................................9 |
+| Table 6. | Reply format for Register read/write access |
+| through SPI10 | through SPI10 |
+| Table 7. | Boot configuration options for ABN 1 encoder |
 
 Table 8.
 
@@ -204,17 +204,17 @@ Every command consists of nine bytes. It starts with one-byte address and sync b
 
 ## Table 1. Request format for register read/write access through UART
 
-| BYTE   | 0        | 0              | 1       | 2               | 3              | 4                         | 5                         | 6                         | 7        | 8     |
-|--------|----------|----------------|---------|-----------------|----------------|---------------------------|---------------------------|---------------------------|----------|-------|
-| Bit    | 0        | 1-7            | 8-15    | 16-26           | 27-31          | 32-63                     | 32-63                     | 32-63                     | 64-71    | 64-71 |
-| Desc.  | Sync bit | Module Address | Command | Register Offset | Register Block | Data (highest byte first) | Data (highest byte first) | Data (highest byte first) | Checksum |       |
+| BYTE | 0 | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| - | - | - | - | - | - | - | - | - | - | - |
+| Bit | 0 | 1-7 | 8-15 | 16-26 | 27-31 | 32-63 | 32-63 | 32-63 | 64-71 | 64-71 |
+| Desc. | Sync bit | Module Address | Command | Register Offset | Register Block | Data (highest byte first) | Data (highest byte first) | Data (highest byte first) | Checksum |  |
 
 ## Table 2. Request format for RAMDebug access through UART
 
-| BYTE   | 0        | 0              | 1       | 2          | 3     | 4 5                       | 6   | 8        |
-|--------|----------|----------------|---------|------------|-------|---------------------------|-----|----------|
-| Bit    | 0        | 1-7            | 8-15    | 16-26      | 27-31 | 32-63                     |     | 64-71    |
-| Desc.  | Sync bit | Module Address | Command | Subcommand | Index | Data (highest byte first) |     | Checksum |
+| BYTE | 0 | 0 | 1 | 2 | 3 | 4 5 | 6 | 8 |
+| - | - | - | - | - | - | - | - | - |
+| Bit | 0 | 1-7 | 8-15 | 16-26 | 27-31 | 32-63 |  | 64-71 |
+| Desc. | Sync bit | Module Address | Command | Subcommand | Index | Data (highest byte first) |  | Checksum |
 
 Command is 146 for writing a register, 148 for reading a register and 142 for accessing RAMDebug.
 
@@ -234,10 +234,10 @@ For each command, a reply is sent back from the TMC9660. The reply also comprise
 
 ## Table 3. Reply format for register read/write access through UART
 
-| BYTE   | 0            | 1        |                | 2            | 3       | 4                         | 5                         | 6                         | 7                         | 8        |
-|--------|--------------|----------|----------------|--------------|---------|---------------------------|---------------------------|---------------------------|---------------------------|----------|
-| Bit    | 0-7          | 8        | 9-15           | 16-23        | 24-31   | 32-63                     | 32-63                     | 32-63                     | 32-63                     | 64-71    |
-| Desc.  | Host Address | Sync bit | Module Address | Reply Status | Command | Data (highest byte first) | Data (highest byte first) | Data (highest byte first) | Data (highest byte first) | Checksum |
+| BYTE | 0 | 1 |  | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| - | - | - | - | - | - | - | - | - | - | - |
+| Bit | 0-7 | 8 | 9-15 | 16-23 | 24-31 | 32-63 | 32-63 | 32-63 | 32-63 | 64-71 |
+| Desc. | Host Address | Sync bit | Module Address | Reply Status | Command | Data (highest byte first) | Data (highest byte first) | Data (highest byte first) | Data (highest byte first) | Checksum |
 
 The sync bit is still present in the reply datagram and is still 1.
 
@@ -251,21 +251,21 @@ The external microcontroller operates as SPI controller. Every SPI command from 
 
 ## Table 4. Request format for register access through SPI
 
-| BYTE   | 0 1            | 0 1                   | 0 1                      |                                                             | 2                                                           |
-|--------|----------------|-----------------------|--------------------------|-------------------------------------------------------------|-------------------------------------------------------------|
-| Bit    | 47..42         | 41                    | 40..32                   | 31..0                                                       | 31..0                                                       |
-| Desc.  | Register block | Write (1) or Read (0) | Register offset in block | Writes: Data to be written (big-endian: highest byte first) | Writes: Data to be written (big-endian: highest byte first) |
+| BYTE | 0 1 | 0 1 | 0 1 |  | 2 |
+| - | - | - | - | - | - |
+| Bit | 47..42 | 41 | 40..32 | 31..0 | 31..0 |
+| Desc. | Register block | Write (1) or Read (0) | Register offset in block | Writes: Data to be written (big-endian: highest byte first) | Writes: Data to be written (big-endian: highest byte first) |
 
 All available registers are grouped into blocks. Within each block, individual registers are selected with the register offset.
 
 ## Table 5. Register Block Number
 
-|   REGISTERBLOCK | PERIPHERAL                |
-|-----------------|---------------------------|
-|               0 | MCC - Motion Control Core |
-|               1 | ADC - ADCConfiguration    |
-|               2 | SYS_CTRL - System Control |
-|              31 | RAMDebug                  |
+| REGISTERBLOCK | PERIPHERAL |
+| - | - |
+| 0 | MCC - Motion Control Core |
+| 1 | ADC - ADCConfiguration |
+| 2 | SYS_CTRL - System Control |
+| 31 | RAMDebug |
 
 For all blocks except RAMDebug, the register offset within a register block is the register number listed in the register map.
 
@@ -273,10 +273,10 @@ For RAMDebug, the register offset is composed of the RAMDebug subcommand in the 
 
 Table 6. Reply format for Register read/write access through SPI
 
-| BYTE   | 0 1      | 0 1              | 0 1      |                                         |                                                      | 2                                                    | 3                                                    | 5                                                    |
-|--------|----------|------------------|----------|-----------------------------------------|------------------------------------------------------|------------------------------------------------------|------------------------------------------------------|------------------------------------------------------|
-| Bit    | 47       | 46..44           | 43..33   | 32                                      | 31..0                                                | 31..0                                                | 31..0                                                | 31..0                                                |
-| Desc.  | Boot bit | Datagram counter | Reserved | Request status. 1: Successful 0: Failed | Register read data. (big-endian: highest byte first) | Register read data. (big-endian: highest byte first) | Register read data. (big-endian: highest byte first) | Register read data. (big-endian: highest byte first) |
+| BYTE | 0 1 | 0 1 | 0 1 |  |  | 2 | 3 | 5 |
+| - | - | - | - | - | - | - | - | - |
+| Bit | 47 | 46..44 | 43..33 | 32 | 31..0 | 31..0 | 31..0 | 31..0 |
+| Desc. | Boot bit | Datagram counter | Reserved | Request status. 1: Successful 0: Failed | Register read data. (big-endian: highest byte first) | Register read data. (big-endian: highest byte first) | Register read data. (big-endian: highest byte first) | Register read data. (big-endian: highest byte first) |
 
 The boot bit is set to 1 on the very first datagram, and 0 on all subsequent datagrams.
 
@@ -316,26 +316,26 @@ This section lists configuration settings for setting up the TMC9660 for registe
 
 ## Table 7. Boot configuration options for ABN 1 encoder
 
-| NAME        |   OFFSET | BITS   | DESCRIPTION                                                                                                                   |
-|-------------|----------|--------|-------------------------------------------------------------------------------------------------------------------------------|
-| ABN1_ENABLE |       32 | 1      | Enables the usage of ABN1. Whenenabled, the following other ABN1 settings take effect, otherwise they are ignored. Default: 0 |
-| ABN1_A      |       32 | 10- 11 | Selects which pin to use for A input: 0: GPIO5 1: GPIO8 2: GPIO17 3: RESERVED                                                 |
-| ABN1_B      |       32 | 12- 13 | Selects which pin to use forB input: 0: GPIO1 1: GPIO13 2: GPIO18 3: RESERVED                                                 |
-| ABN1_N      |       32 | 14- 15 | Selects which pin to use for Ninput: 0: Nchannel disabled 1: GPIO14 2: GPIO16 3: RESERVED                                     |
+| NAME | OFFSET | BITS | DESCRIPTION |
+| - | - | - | - |
+| ABN1_ENABLE | 32 | 1 | Enables the usage of ABN1. Whenenabled, the following other ABN1 settings take effect, otherwise they are ignored. Default: 0 |
+| ABN1_A | 32 | 10- 11 | Selects which pin to use for A input: 0: GPIO5 1: GPIO8 2: GPIO17 3: RESERVED |
+| ABN1_B | 32 | 12- 13 | Selects which pin to use forB input: 0: GPIO1 1: GPIO13 2: GPIO18 3: RESERVED |
+| ABN1_N | 32 | 14- 15 | Selects which pin to use for Ninput: 0: Nchannel disabled 1: GPIO14 2: GPIO16 3: RESERVED |
 
 ## Hall
 
 ## Table 8. Boot configuration options for Hall encoder
 
-| NAME        |   OFFSET | BITS   | DESCRIPTION                                                                                                                               |
-|-------------|----------|--------|-------------------------------------------------------------------------------------------------------------------------------------------|
-| HALL_ENABLE |       32 | 0      | Enables the usage of the Hall encoder. Whenenabled, the following other Hall settings take effect, otherwise they are ignored. Default: 0 |
-| HALL_U      |       32 | 4-5    | Selects which pin to use for Uinput: 0: GPIO2 1: GPIO7 2: GPIO9 3: RESERVED                                                               |
-| HALL_V      |       32 | 6-7    | Selects which pin to use for V input: 0: GPIO3 1: GPIO15 2: RESERVED 3: RESERVED                                                          |
+| NAME | OFFSET | BITS | DESCRIPTION |
+| - | - | - | - |
+| HALL_ENABLE | 32 | 0 | Enables the usage of the Hall encoder. Whenenabled, the following other Hall settings take effect, otherwise they are ignored. Default: 0 |
+| HALL_U | 32 | 4-5 | Selects which pin to use for Uinput: 0: GPIO2 1: GPIO7 2: GPIO9 3: RESERVED |
+| HALL_V | 32 | 6-7 | Selects which pin to use for V input: 0: GPIO3 1: GPIO15 2: RESERVED 3: RESERVED |
 
-| NAME   |   OFFSET | BITS   | DESCRIPTION                                                                  |
-|--------|----------|--------|------------------------------------------------------------------------------|
-| HALL_W |       32 | 8-9    | Selects which pin to use for Winput: 0: GPIO4 1: GPIO8 2: GPIO10 3: RESERVED |
+| NAME | OFFSET | BITS | DESCRIPTION |
+| - | - | - | - |
+| HALL_W | 32 | 8-9 | Selects which pin to use for Winput: 0: GPIO4 1: GPIO8 2: GPIO10 3: RESERVED |
 
 ## ENCODER SETUP
 
@@ -729,22 +729,22 @@ It depends on the configured PWM frequency 𝑓 𝑃𝑊𝑀 and the settling ti
 
 ## Table 9. CSA settling time Tset worst case
 
-| CSA SETTLING TIME   | GAIN x5   | GAIN x10   | GAIN x20   | GAIN x40   |
-|---------------------|-----------|------------|------------|------------|
-| Filter 0            | 0.622 μ s | 0.652 μ s  | 0.708 μ s  | 1.080 μ s  |
-| Filter 1            | 0.593 μ s | 0.838 μ s  | 1.150 μ s  | 1.410 μ s  |
-| Filter 2            | 0.731 μ s | 1.280 μ s  | 1.940 μ s  | 2.230 μ s  |
-| Filter 3            | 0.900 μ s | 1.690 μ s  | 2.760 μ s  | 3.040 μ s  |
+| CSA SETTLING TIME | GAIN x5 | GAIN x10 | GAIN x20 | GAIN x40 |
+| - | - | - | - | - |
+| Filter 0 | 0.622 μ s | 0.652 μ s | 0.708 μ s | 1.080 μ s |
+| Filter 1 | 0.593 μ s | 0.838 μ s | 1.150 μ s | 1.410 μ s |
+| Filter 2 | 0.731 μ s | 1.280 μ s | 1.940 μ s | 2.230 μ s |
+| Filter 3 | 0.900 μ s | 1.690 μ s | 2.760 μ s | 3.040 μ s |
 
 The minimum PWM switch limit is calculated with the equations listed in Table 10 .
 
 ## Table 10. Equations for minimum PWM switch limit
 
-| SV_MODE             | MINIMUM PWMSWITCHLIMIT                                      |   INTERNAL VOLTAGE LIMIT |
-|---------------------|-------------------------------------------------------------|--------------------------|
-| 0: SVPWM disabled   | MCC_PWM_SWITCH_LIMIT 𝑚𝑖𝑛 = 24576 +1.5 ×𝑀𝐶𝐶_𝑃𝐼𝐷_𝑈𝑄_𝑈𝐷_𝐿𝐼𝑀𝐼𝑇𝑆 |                    16383 |
-| 1: SVPWM enabled    | MCC_PWM_SWITCH_LIMIT 𝑚𝑖𝑛 = 32768 +1.5 ×𝑀𝐶𝐶_𝑃𝐼𝐷_𝑈𝑄_𝑈𝐷_𝐿𝐼𝑀𝐼𝑇𝑆 |                    18900 |
-| 2: SVPWMflat bottom | MCC_PWM_SWITCH_LIMIT 𝑚𝑖𝑛 = 3 ×𝑀𝐶𝐶_𝑃𝐼𝐷_𝑈𝑄_𝑈𝐷_𝐿𝐼𝑀𝐼𝑇𝑆          |                    18900 |
+| SV_MODE | MINIMUM PWMSWITCHLIMIT | INTERNAL VOLTAGE LIMIT |
+| - | - | - |
+| 0: SVPWM disabled | MCC_PWM_SWITCH_LIMIT 𝑚𝑖𝑛 = 24576 +1.5 ×𝑀𝐶𝐶_𝑃𝐼𝐷_𝑈𝑄_𝑈𝐷_𝐿𝐼𝑀𝐼𝑇𝑆 | 16383 |
+| 1: SVPWM enabled | MCC_PWM_SWITCH_LIMIT 𝑚𝑖𝑛 = 32768 +1.5 ×𝑀𝐶𝐶_𝑃𝐼𝐷_𝑈𝑄_𝑈𝐷_𝐿𝐼𝑀𝐼𝑇𝑆 | 18900 |
+| 2: SVPWMflat bottom | MCC_PWM_SWITCH_LIMIT 𝑚𝑖𝑛 = 3 ×𝑀𝐶𝐶_𝑃𝐼𝐷_𝑈𝑄_𝑈𝐷_𝐿𝐼𝑀𝐼𝑇𝑆 | 18900 |
 
 The minimum switch limit depends on the selected SV\_MODE and the configured MCC\_PID\_UQ\_UD\_LIMITS. To ensure that there is no point in the waveform when two phases are above the switch limit at the same time it is recommended to set the MCC\_PWM\_SWITCH\_LIMIT register above the calculated minimum value. If it is not possible to set the MCC\_PWM\_SWITCH\_LIMIT register in between the minimum and maximum value, the output voltage limit should be adjusted in the MCC\_PID\_UQ\_UD\_LIMITS register to reduce the minimum switch limit. For this it is important to know that the voltage limit has an internal maximum value that also depends on the selected SV\_MODE as shown in the table. Changing MCC\_PID\_UQ\_UD\_LIMITS above this value has no effect.
 
@@ -1267,21 +1267,21 @@ Current scaling, Velocity scaling , and Position scaling section.
 
 Table 11. Real-world conversion considerations
 
-| PARAMETER SYMBOL   | UNIT        | DESCRIPTION                                                                                                                                                                                    |
-|--------------------|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| f CLK              | [Hz]        | 40MHz default internal clock, usage of precise external clock recommended                                                                                                                      |
-| step_size          | [°]         | Calculate the Step Size using Feedback Engine formulas                                                                                                                                         |
-| pwm_freq           | [Hz]        | PWMFrequency: 𝑝𝑤𝑚_𝑓𝑟𝑒𝑞 = 120𝑀𝐻𝑧 𝑀𝐶𝐶_𝑃𝑊𝑀_𝑀𝐴𝑋𝐶𝑁𝑇                                                                                                                                                 |
-| n_pole_pairs       |             | Number of motor pole pairs such that PHI_E = PHI_M × N_POLE_PAIRS                                                                                                                              |
-| vel_scaling        |             | Factor the user can set in the VELOCITY_SCALING register field (MCC_VELOCITY_SCALING register) to scale the velocity of the Velocity Meter (VM). Only relevant for METER_TYPE = VELOCITY_FREQ. |
-| vel_sampling       |             | Factor the user can set in the VELOCITY_SMPL register field to downsample velocity calculation in the Velocity Meter (VM). Only relevant for METER_TYPE = VELOCITY_FREQ.                       |
-| svm_factor         | [steps / s] | Velocity Meter scaling factor for METER_TYPE = VELOCITY_PER: 2^24 / f clk , multiply by step_size to get [°/s].                                                                                |
-| vm_factor          | [steps / s] | Velocity Meter scaling factor for METER_TYPE = VELOCITY_FREQ: 𝑣𝑚_𝑓𝑎𝑐𝑡𝑜𝑟 = 𝑣𝑒𝑙_𝑠𝑐𝑎𝑙𝑖𝑛𝑔× 𝑝𝑤𝑚_𝑓𝑟𝑒𝑞 𝑣𝑒𝑙_𝑠𝑎𝑚𝑝𝑙𝑖𝑛𝑔+1                                                                                 |
+| PARAMETER SYMBOL | UNIT | DESCRIPTION |
+| - | - | - |
+| f CLK | [Hz] | 40MHz default internal clock, usage of precise external clock recommended |
+| step_size | [°] | Calculate the Step Size using Feedback Engine formulas |
+| pwm_freq | [Hz] | PWMFrequency: 𝑝𝑤𝑚_𝑓𝑟𝑒𝑞 = 120𝑀𝐻𝑧 𝑀𝐶𝐶_𝑃𝑊𝑀_𝑀𝐴𝑋𝐶𝑁𝑇 |
+| n_pole_pairs |  | Number of motor pole pairs such that PHI_E = PHI_M × N_POLE_PAIRS |
+| vel_scaling |  | Factor the user can set in the VELOCITY_SCALING register field (MCC_VELOCITY_SCALING register) to scale the velocity of the Velocity Meter (VM). Only relevant for METER_TYPE = VELOCITY_FREQ. |
+| vel_sampling |  | Factor the user can set in the VELOCITY_SMPL register field to downsample velocity calculation in the Velocity Meter (VM). Only relevant for METER_TYPE = VELOCITY_FREQ. |
+| svm_factor | [steps / s] | Velocity Meter scaling factor for METER_TYPE = VELOCITY_PER: 2^24 / f clk , multiply by step_size to get [°/s]. |
+| vm_factor | [steps / s] | Velocity Meter scaling factor for METER_TYPE = VELOCITY_FREQ: 𝑣𝑚_𝑓𝑎𝑐𝑡𝑜𝑟 = 𝑣𝑒𝑙_𝑠𝑐𝑎𝑙𝑖𝑛𝑔× 𝑝𝑤𝑚_𝑓𝑟𝑒𝑞 𝑣𝑒𝑙_𝑠𝑎𝑚𝑝𝑙𝑖𝑛𝑔+1 |
 
-|                     |                 | Multiply by step_size to get [°/s].                                                                                                                                                                                                                                                     |
-|---------------------|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| openloop_factor     | [rotations / s] | Velocity factor for open-loop rotation of the motor using the ramper internal PHI_E generation. Multiply by N_POLE_PAIRS / 360 to get [°/s]. rotation = one rotation of electrical field, i.e., PHI_E does 360° 2^16 × 2^24 / f CLK                                                     |
-| acceleration_factor |                 | RAMPER_A…=RAMPER_V…×2^17 / time / f CLK where time is the ramp up time in [s] to get to the velocity, velocity is in [steps/s] and acceleration in [steps/s 2 ]. First set up the velocity meters and calculate velocity factors before determining the desired accelerations profiles. |
+|  |  | Multiply by step_size to get [°/s]. |
+| - | - | - |
+| openloop_factor | [rotations / s] | Velocity factor for open-loop rotation of the motor using the ramper internal PHI_E generation. Multiply by N_POLE_PAIRS / 360 to get [°/s]. rotation = one rotation of electrical field, i.e., PHI_E does 360° 2^16 × 2^24 / f CLK |
+| acceleration_factor |  | RAMPER_A…=RAMPER_V…×2^17 / time / f CLK where time is the ramp up time in [s] to get to the velocity, velocity is in [steps/s] and acceleration in [steps/s 2 ]. First set up the velocity meters and calculate velocity factors before determining the desired accelerations profiles. |
 
 ## RAMP\_MODE: Positioning
 
@@ -1295,29 +1295,29 @@ Following register fields are relevant:
 
 ## Table 12. Ramper positioning mode parameters
 
-| REGISTER FIELD              | REGISTER            | SHORT EXPLANATION                                                                                                                                                                                                                                                                                     |
-|-----------------------------|---------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| RAMPER_X_ACTUAL (read only) | MCC_RAMPER_X_ACTUAL | Current position of the ramp generator. It used as a target for the position controller when in MOTION_MODE=position mode. This value is overwritten with PID_POSITION_ACTUAL value by a PID_POSITION_ACTUAL write access.                                                                            |
+| REGISTER FIELD | REGISTER | SHORT EXPLANATION |
+| - | - | - |
+| RAMPER_X_ACTUAL (read only) | MCC_RAMPER_X_ACTUAL | Current position of the ramp generator. It used as a target for the position controller when in MOTION_MODE=position mode. This value is overwritten with PID_POSITION_ACTUAL value by a PID_POSITION_ACTUAL write access. |
 | RAMPER_V_ACTUAL (read only) | MCC_RAMPER_V_ACTUAL | Current velocity of the ramp generator. It is used as a target for the velocity controller when inMOTION_MODE = velocity mode, or as feed forward to the velocity controller (Hint: feed forward is independent from the motion mode. Disable velocity feedforward when in MOTION_MODE=velocity mode) |
 
-| RAMPER_A_ACTUAL (read only)   | MCC_RAMPER_A_ACTUAL    | Current acceleration used by the ramp generator. It can be fed forward to the torque controller.                                                                                                                                                              |
-|-------------------------------|------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| RAMPER_X_TARGET               | MCC_RAMPER_X_TARGET    | Target Position of the Rampgenerator. Driving distance is determined by difference to X_ACTUAL, as well as driving direction (sign (X_TARGET - X_ACTUAL)). This value is overwritten with PID_POSITION_ACTUAL value by a PID_POSITION_ACTUAL write access.    |
-| RAMPER_V_MAX                  | MCC_RAMPER_V_MAX       | Maximum velocity (unsigned)                                                                                                                                                                                                                                   |
-| RAMPER_V_START                | MCC_RAMPER_V_START     | Initial velocity after motion start or change in driving direction (crossing velocity of 0)                                                                                                                                                                   |
-| RAMPER_V1                     | MCC_RAMPER_V1          | Velocity value at which ramp generator switches between RAMPER_A1 and RAMPER_A2 during acceleration phase and between RAMPER_D1 and RAMPER_D2 during deceleration/soft-stop phase.                                                                            |
-| RAMPER_V2                     | MCC_RAMPER_V2          | Velocity value at which ramp generator switches between RAMPER_A1 and RAMPER_A_MAX during acceleration phase and between RAMPER_D1 and RAMPER_D_MAX during deceleration/soft-stop phase.                                                                      |
-| RAMPER_V_STOP                 | MCC_RAMPER_V_STOP      | Velocity value that used when reaching the target or before switching direction. In case &#124;RAMPE_V_ACTUAL&#124; is below RAMPER_V_STOP, RAMPER_V_ACTUAL is set to 0.                                                                                      |
-| RAMPER_A1                     | MCC_RAMPER_A1          | Acceleration value between V_START and V1                                                                                                                                                                                                                     |
-| RAMPER_A2                     | MCC_RAMPER_A2          | Acceleration value between V1 and V2                                                                                                                                                                                                                          |
-| RAMPER_A_MAX                  | MCC_RAMPER_A_MAX       | Acceleration value between V2 and V_MAX                                                                                                                                                                                                                       |
-| RAMPER_D1                     | MCC_RAMPER_D1          | Deceleration value between V_START and V1                                                                                                                                                                                                                     |
-| RAMPER_D2                     | MCC_RAMPER_D2          | Deceleration value between V1 and V2                                                                                                                                                                                                                          |
-| RAMPER_D_MAX                  | MCC_RAMPER_D_MAX       | Deceleration value between V2 and V_MAX                                                                                                                                                                                                                       |
-| TZERO_WAIT                    | MCC_RAMPER_TIME_CONFIG | Forces velocity at 0 until timer runs out. Timer set after reaching target position, if RAMPER_V_ACTUAL is crossing 0 or after a hard stop/soft stop. It delays new motion by TZERO_WAIT × 12.8us.                                                            |
-| T_VMAX                        | MCC_RAMPER_TIME_CONFIG | It forces a constant velocity value after reaching RAMPER_V_ACTUAL = RAMPER_V_MAX, before starting a new de-/acceleration phase, or when the sign of the acceleration RAMPER_A_ACTUAL would change. It delays any ac-/deceleration phase for T_VMAX × 12.8us. |
-| SHIFT                         | MCC_RAMPER_ACC_FF      | Shift factor for acceleration feed forward. See the next row.                                                                                                                                                                                                 |
-| GAIN                          | MCC_RAMPER_ACC_FF      | Gain factor for acceleration feed forward: Result of (RAMPER_A_ACTUAL × GAIN) >> (SHIFT × 4) is used as offset for PIDIN_TORQUE_TARGET.                                                                                                                       |
+| RAMPER_A_ACTUAL (read only) | MCC_RAMPER_A_ACTUAL | Current acceleration used by the ramp generator. It can be fed forward to the torque controller. |
+| - | - | - |
+| RAMPER_X_TARGET | MCC_RAMPER_X_TARGET | Target Position of the Rampgenerator. Driving distance is determined by difference to X_ACTUAL, as well as driving direction (sign (X_TARGET - X_ACTUAL)). This value is overwritten with PID_POSITION_ACTUAL value by a PID_POSITION_ACTUAL write access. |
+| RAMPER_V_MAX | MCC_RAMPER_V_MAX | Maximum velocity (unsigned) |
+| RAMPER_V_START | MCC_RAMPER_V_START | Initial velocity after motion start or change in driving direction (crossing velocity of 0) |
+| RAMPER_V1 | MCC_RAMPER_V1 | Velocity value at which ramp generator switches between RAMPER_A1 and RAMPER_A2 during acceleration phase and between RAMPER_D1 and RAMPER_D2 during deceleration/soft-stop phase. |
+| RAMPER_V2 | MCC_RAMPER_V2 | Velocity value at which ramp generator switches between RAMPER_A1 and RAMPER_A_MAX during acceleration phase and between RAMPER_D1 and RAMPER_D_MAX during deceleration/soft-stop phase. |
+| RAMPER_V_STOP | MCC_RAMPER_V_STOP | Velocity value that used when reaching the target or before switching direction. In case &#124;RAMPE_V_ACTUAL&#124; is below RAMPER_V_STOP, RAMPER_V_ACTUAL is set to 0. |
+| RAMPER_A1 | MCC_RAMPER_A1 | Acceleration value between V_START and V1 |
+| RAMPER_A2 | MCC_RAMPER_A2 | Acceleration value between V1 and V2 |
+| RAMPER_A_MAX | MCC_RAMPER_A_MAX | Acceleration value between V2 and V_MAX |
+| RAMPER_D1 | MCC_RAMPER_D1 | Deceleration value between V_START and V1 |
+| RAMPER_D2 | MCC_RAMPER_D2 | Deceleration value between V1 and V2 |
+| RAMPER_D_MAX | MCC_RAMPER_D_MAX | Deceleration value between V2 and V_MAX |
+| TZERO_WAIT | MCC_RAMPER_TIME_CONFIG | Forces velocity at 0 until timer runs out. Timer set after reaching target position, if RAMPER_V_ACTUAL is crossing 0 or after a hard stop/soft stop. It delays new motion by TZERO_WAIT × 12.8us. |
+| T_VMAX | MCC_RAMPER_TIME_CONFIG | It forces a constant velocity value after reaching RAMPER_V_ACTUAL = RAMPER_V_MAX, before starting a new de-/acceleration phase, or when the sign of the acceleration RAMPER_A_ACTUAL would change. It delays any ac-/deceleration phase for T_VMAX × 12.8us. |
+| SHIFT | MCC_RAMPER_ACC_FF | Shift factor for acceleration feed forward. See the next row. |
+| GAIN | MCC_RAMPER_ACC_FF | Gain factor for acceleration feed forward: Result of (RAMPER_A_ACTUAL × GAIN) >> (SHIFT × 4) is used as offset for PIDIN_TORQUE_TARGET. |
 
 Early ramp termination happens whenever the steps needed for the constant velocity segment selected through T\_VMAX and the steps needed for the deceleration ramp exceed the overall distance given by RAMPER\_X\_TARGET -RAMPER\_X\_ACTUAL.
 
@@ -1347,26 +1347,26 @@ Following register fields are relevant:
 
 ## Table 13. Ramp velocity mode parameters
 
-| REGISTER FIELD              | REGISTER            | SHORTEXPLANATION                                                                                                                                                                                                                                                                                    |
-|-----------------------------|---------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| RAMPER_X_ACTUAL (read only) | MCC_RAMPER_X_ACTUAL | Current position of the ramp generator. It used as a target for the position controller wheninMOTION_MODE= position mode. This value is overwritten with PID_POSITION_ACTUAL value by a PID_POSITION_ACTUAL write access.                                                                           |
+| REGISTER FIELD | REGISTER | SHORTEXPLANATION |
+| - | - | - |
+| RAMPER_X_ACTUAL (read only) | MCC_RAMPER_X_ACTUAL | Current position of the ramp generator. It used as a target for the position controller wheninMOTION_MODE= position mode. This value is overwritten with PID_POSITION_ACTUAL value by a PID_POSITION_ACTUAL write access. |
 | RAMPER_V_ACTUAL (read only) | MCC_RAMPER_V_ACTUAL | Current velocity of the ramp generator. It is used as a target for the velocity controller when in MOTION_MODE=velocity mode, or as feed forward to the velocity controller (Hint: feed forward is independent from the motion mode. Disable velocity feedforward wheninMOTION_MODE= velocity mode) |
-| RAMPER_A_ACTUAL (read only) | MCC_RAMPER_A_ACTUAL | Current acceleration used by the ramp generator. It can be fed forward to the torque controller.                                                                                                                                                                                                    |
-| RAMPER_V_TARGET             | MCC_RAMPER_V_TARGET | Target velocity (signed). Sign sets the target direction.                                                                                                                                                                                                                                           |
-| RAMPER_V1                   | MCC_RAMPER_V1       | Velocity value at which ramp generator switches between RAMPER_A1 andRAMPER_A2 during ac-/deceleration phase and between RAMPER_D1 and RAMPER_D2 during soft stop phase.                                                                                                                            |
-| RAMPER_V2                   | MCC_RAMPER_V2       | Velocity value at which ramp generator switches between RAMPER_A1 and RAMPER_A_MAX during ac-/deceleration phase and between RAMPER_D1 and RAMPER_D_MAX during soft stop phase.                                                                                                                     |
-| RAMPER_A1                   | MCC_RAMPER_A1       | Ac-/Deceleration value between 0 and V1                                                                                                                                                                                                                                                             |
-| RAMPER_A2                   | MCC_RAMPER_A2       | Ac-/Deceleration value between V1 and V2                                                                                                                                                                                                                                                            |
-| RAMPER_A_MAX                | MCC_RAMPER_A_MAX    | Ac-/Deceleration value between V2 and V_MAX                                                                                                                                                                                                                                                         |
-| RAMPER_D1                   | MCC_RAMPER_D1       | Deceleration value between 0 and V1 (soft stop only)                                                                                                                                                                                                                                                |
-| RAMPER_D2                   | MCC_RAMPER_D2       | Deceleration value between V1 and V2 (soft stop only)                                                                                                                                                                                                                                               |
-| RAMPER_D_MAX                | MCC_RAMPER_D_MAX    | Deceleration value between V2 and V_MAX (soft stop only)                                                                                                                                                                                                                                            |
+| RAMPER_A_ACTUAL (read only) | MCC_RAMPER_A_ACTUAL | Current acceleration used by the ramp generator. It can be fed forward to the torque controller. |
+| RAMPER_V_TARGET | MCC_RAMPER_V_TARGET | Target velocity (signed). Sign sets the target direction. |
+| RAMPER_V1 | MCC_RAMPER_V1 | Velocity value at which ramp generator switches between RAMPER_A1 andRAMPER_A2 during ac-/deceleration phase and between RAMPER_D1 and RAMPER_D2 during soft stop phase. |
+| RAMPER_V2 | MCC_RAMPER_V2 | Velocity value at which ramp generator switches between RAMPER_A1 and RAMPER_A_MAX during ac-/deceleration phase and between RAMPER_D1 and RAMPER_D_MAX during soft stop phase. |
+| RAMPER_A1 | MCC_RAMPER_A1 | Ac-/Deceleration value between 0 and V1 |
+| RAMPER_A2 | MCC_RAMPER_A2 | Ac-/Deceleration value between V1 and V2 |
+| RAMPER_A_MAX | MCC_RAMPER_A_MAX | Ac-/Deceleration value between V2 and V_MAX |
+| RAMPER_D1 | MCC_RAMPER_D1 | Deceleration value between 0 and V1 (soft stop only) |
+| RAMPER_D2 | MCC_RAMPER_D2 | Deceleration value between V1 and V2 (soft stop only) |
+| RAMPER_D_MAX | MCC_RAMPER_D_MAX | Deceleration value between V2 and V_MAX (soft stop only) |
 
-| TZERO_WAIT   | MCC_RAMPER_TIME_CONFIG   | Forces velocity at 0 until timer runs out. Timer is only set after hard stop/soft stop. It delays newmotion by TZERO_WAIT × 12.8 us.                                                                                                                           |
-|--------------|--------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| T_VMAX       | MCC_RAMPER_TIME_CONFIG   | It forces a constant velocity value after reaching RAMPER_V_ACTUAL = RAMPER_V_MAX, before starting a new de-/acceleration phase, or when the sign of the acceleration RAMPER_A_ACTUAL would change. It delays any ac-/deceleration phase for T_VMAX × 12.8 us. |
-| SHIFT        | MCC_RAMPER_ACC_FF        | Shift factor for acceleration feed forward. See the next row.                                                                                                                                                                                                  |
-| GAIN         | MCC_RAMPER_ACC_FF        | Gain factor for acceleration feed forward: Result of (RAMPER_A_ACTUAL × GAIN) >> (SHIFT × 4) is used as offset for PIDIN_TORQUE_TARGET.                                                                                                                        |
+| TZERO_WAIT | MCC_RAMPER_TIME_CONFIG | Forces velocity at 0 until timer runs out. Timer is only set after hard stop/soft stop. It delays newmotion by TZERO_WAIT × 12.8 us. |
+| - | - | - |
+| T_VMAX | MCC_RAMPER_TIME_CONFIG | It forces a constant velocity value after reaching RAMPER_V_ACTUAL = RAMPER_V_MAX, before starting a new de-/acceleration phase, or when the sign of the acceleration RAMPER_A_ACTUAL would change. It delays any ac-/deceleration phase for T_VMAX × 12.8 us. |
+| SHIFT | MCC_RAMPER_ACC_FF | Shift factor for acceleration feed forward. See the next row. |
+| GAIN | MCC_RAMPER_ACC_FF | Gain factor for acceleration feed forward: Result of (RAMPER_A_ACTUAL × GAIN) >> (SHIFT × 4) is used as offset for PIDIN_TORQUE_TARGET. |
 
 On-the-fly changes of RAMPER\_V\_TARGET may also lead to different T\_VMAX phases:
 
@@ -1445,26 +1445,26 @@ The ramp generator provides some status flags to indicate certain ramp condition
 
 Table 15. MCC\_RAMPER\_STATUS bit fields
 
-| FLAGNAME (REGISTER FIELD)   |   BIT POSITION | ACCESS   | DESCRIPTION                                                                                                                                                                                                                                                                                 |
-|-----------------------------|----------------|----------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| STATUS_STOP_L               |              0 | R        | Status of left reference switch: 0= inactive, 1= active                                                                                                                                                                                                                                     |
-| STATUS_STOP_R               |              1 | R        | Status of right reference switch: 0= inactive, 1= active                                                                                                                                                                                                                                    |
-| STATUS_STOP_H               |              2 | R        | Status of homereference switch: 0= inactive, 1= active                                                                                                                                                                                                                                      |
-| STATUS_LATCH_L              |              3 | R/WC     | Latching position has been executed by a triggered left reference switch. Write 1 to clear.                                                                                                                                                                                                 |
-| STATUS_LATCH_R              |              4 | R/WC     | Latching position has been executed by a triggered right reference switch. Write 1 to clear.                                                                                                                                                                                                |
-| STATUS_LATCH_H              |              5 | R/WC     | Latching position has been executed by a triggeredhome reference switch. Write 1 to clear.                                                                                                                                                                                                  |
-| EVENT_STOP_L                |              6 | R        | Signals an active stop left condition based on an active left stop switch. *, **                                                                                                                                                                                                            |
-| EVENT_STOP_R                |              7 | R        | Signals an active stop right condition based on an active right stop switch. *, **                                                                                                                                                                                                          |
-| EVENT_STOP_H                |              8 | R        | Signals an active stop homecondition based on an activehome reference switch. *, **                                                                                                                                                                                                         |
-| EVENT_STOP_SG               |              9 | R/WC     | Signals an active stop event, incl. due to velocity and position tracking errors. Writing '1' into this bit field clears the stop condition and the motor may restart motion, unless the motion controller has been stopped. (Flag and interrupt condition is cleared upon writing '1'). ** |
-| EVENT_POS_REACHED           |             10 | R/WC     | Motion ramp has been stopped and target position has been reached (RAMPER_X_ACTUAL == RAMPER_X_TARGET). Write 1 to clear.                                                                                                                                                                   |
-| VELOCITY_REACHED            |             11 | R        | Maximum/target velocity is equal to actual velocity value. Positioning mode: RAMPER_V_ACTUAL == RAMPER_V_MAX Velocity mode: RAMPER_V_ACTUAL= = RAMPER_V_TARGET                                                                                                                              |
-| POSITION_REACHED            |             12 | R        | Actual velocity is equal to 0 and target position is equal to actual position: RAMPER_X_ACTUAL == RAMPER_X_TARGET                                                                                                                                                                           |
-| V_ZERO                      |             13 | R        | Actual velocity value RAMPER_V_ACTUAL is equal to 0.                                                                                                                                                                                                                                        |
-| T_ZEROWAIT_ACTIVE           |             14 | R        | T_ZERO_WAIT phase is active after ramp has been stopped. During this time, motor is in standstill.                                                                                                                                                                                          |
-| SECOND_MOVE                 |             15 | R/WC     | Ramp generator process new ramp that is moving back into opposite direction, e.g., due to on-the-fly target changes. Write 1 to clear.                                                                                                                                                      |
-| STALL_IN_VEL_ERR            |             16 | R        | Ramphasbeen stopped because maximumvelocity deviation (MAX_VEL_DEVIATION) is exceeded.                                                                                                                                                                                                      |
-| STALL_IN_POS_ERR            |             17 | R        | Ramphasbeen stopped because maximumposition deviation (MAX_POS_DEVIATION) is exceeded.                                                                                                                                                                                                      |
+| FLAGNAME (REGISTER FIELD) | BIT POSITION | ACCESS | DESCRIPTION |
+| - | - | - | - |
+| STATUS_STOP_L | 0 | R | Status of left reference switch: 0= inactive, 1= active |
+| STATUS_STOP_R | 1 | R | Status of right reference switch: 0= inactive, 1= active |
+| STATUS_STOP_H | 2 | R | Status of homereference switch: 0= inactive, 1= active |
+| STATUS_LATCH_L | 3 | R/WC | Latching position has been executed by a triggered left reference switch. Write 1 to clear. |
+| STATUS_LATCH_R | 4 | R/WC | Latching position has been executed by a triggered right reference switch. Write 1 to clear. |
+| STATUS_LATCH_H | 5 | R/WC | Latching position has been executed by a triggeredhome reference switch. Write 1 to clear. |
+| EVENT_STOP_L | 6 | R | Signals an active stop left condition based on an active left stop switch. *, ** |
+| EVENT_STOP_R | 7 | R | Signals an active stop right condition based on an active right stop switch. *, ** |
+| EVENT_STOP_H | 8 | R | Signals an active stop homecondition based on an activehome reference switch. *, ** |
+| EVENT_STOP_SG | 9 | R/WC | Signals an active stop event, incl. due to velocity and position tracking errors. Writing '1' into this bit field clears the stop condition and the motor may restart motion, unless the motion controller has been stopped. (Flag and interrupt condition is cleared upon writing '1'). ** |
+| EVENT_POS_REACHED | 10 | R/WC | Motion ramp has been stopped and target position has been reached (RAMPER_X_ACTUAL == RAMPER_X_TARGET). Write 1 to clear. |
+| VELOCITY_REACHED | 11 | R | Maximum/target velocity is equal to actual velocity value. Positioning mode: RAMPER_V_ACTUAL == RAMPER_V_MAX Velocity mode: RAMPER_V_ACTUAL= = RAMPER_V_TARGET |
+| POSITION_REACHED | 12 | R | Actual velocity is equal to 0 and target position is equal to actual position: RAMPER_X_ACTUAL == RAMPER_X_TARGET |
+| V_ZERO | 13 | R | Actual velocity value RAMPER_V_ACTUAL is equal to 0. |
+| T_ZEROWAIT_ACTIVE | 14 | R | T_ZERO_WAIT phase is active after ramp has been stopped. During this time, motor is in standstill. |
+| SECOND_MOVE | 15 | R/WC | Ramp generator process new ramp that is moving back into opposite direction, e.g., due to on-the-fly target changes. Write 1 to clear. |
+| STALL_IN_VEL_ERR | 16 | R | Ramphasbeen stopped because maximumvelocity deviation (MAX_VEL_DEVIATION) is exceeded. |
+| STALL_IN_POS_ERR | 17 | R | Ramphasbeen stopped because maximumposition deviation (MAX_POS_DEVIATION) is exceeded. |
 
 ## Remarks:
 
@@ -1501,12 +1501,12 @@ The RAMDebug frequency is derived from the PWM frequency. The RAMDebug frequency
 
 ## Table 16. PWM frequency vs. RAMDebug frequency
 
-| PWMFREQUENCY           | RAMDEBUGFREQUENCY     |
-|------------------------|-----------------------|
+| PWMFREQUENCY | RAMDEBUGFREQUENCY |
+| - | - |
 | 100𝑘𝐻𝑧 ≥ 𝑓 𝑃𝑊𝑀 > 75𝑘𝐻𝑧 | 𝑓 𝑅𝐴𝑀𝐷𝑒𝑏𝑢𝑔 = 𝑓 𝑃𝑊𝑀 ⁄4 |
-| 75𝑘𝐻𝑧 ≥ 𝑓 𝑃𝑊𝑀 > 50𝑘𝐻𝑧  | 𝑓 𝑅𝐴𝑀𝐷𝑒𝑏𝑢𝑔 = 𝑓 𝑃𝑊𝑀 ⁄3 |
-| 25𝑘𝐻𝑧 ≥ 𝑓 𝑃𝑊𝑀 > 25𝑘𝐻𝑧  | 𝑓 𝑅𝐴𝑀𝐷𝑒𝑏𝑢𝑔 = 𝑓 𝑃𝑊𝑀 ⁄2 |
-| 25𝑘𝐻𝑧 ≥ 𝑓 𝑃𝑊𝑀          | 𝑓 𝑅𝐴𝑀𝐷𝑒𝑏𝑢𝑔 = 𝑓 𝑃𝑊𝑀    |
+| 75𝑘𝐻𝑧 ≥ 𝑓 𝑃𝑊𝑀 > 50𝑘𝐻𝑧 | 𝑓 𝑅𝐴𝑀𝐷𝑒𝑏𝑢𝑔 = 𝑓 𝑃𝑊𝑀 ⁄3 |
+| 25𝑘𝐻𝑧 ≥ 𝑓 𝑃𝑊𝑀 > 25𝑘𝐻𝑧 | 𝑓 𝑅𝐴𝑀𝐷𝑒𝑏𝑢𝑔 = 𝑓 𝑃𝑊𝑀 ⁄2 |
+| 25𝑘𝐻𝑧 ≥ 𝑓 𝑃𝑊𝑀 | 𝑓 𝑅𝐴𝑀𝐷𝑒𝑏𝑢𝑔 = 𝑓 𝑃𝑊𝑀 |
 
 ## Set Number of Pretrigger Samples
 
@@ -1532,13 +1532,13 @@ To get the RAMDebug status, subcommand 10 is used. This allows us to check if th
 
 ## Table 17. List of RAMDebug states
 
-|   NUMBER | NAME       | DESCRIPTION                                                                                                                                                                                                                       |
-|----------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|        0 | Idle       | RAMDebug is not running and can be configured. Use subcommand 0 to enter this state.                                                                                                                                              |
-|        1 | Trigger    | RAMDebug is waiting for the trigger event to happen. Whenupdating a value that RAMDebug is triggering on, ensure this state is reached before updating. Once the trigger event occurs, RAMDebug transitions to the Capture state. |
-|        2 | Capture    | RAMDebug has been triggered and is capturing samples. Once all samples are collected, RAMDebug transitions to the Complete state.                                                                                                 |
-|        3 | Complete   | RAMDebug has finished capturing samples. The data can nowbedownloaded using subcommand 9.                                                                                                                                         |
-|        4 | Pretrigger | RAMDebug is capturing pretrigger samples. Once enough pretrigger samples are collected, RAMDebug transitions to the Trigger state.                                                                                                |
+| NUMBER | NAME | DESCRIPTION |
+| - | - | - |
+| 0 | Idle | RAMDebug is not running and can be configured. Use subcommand 0 to enter this state. |
+| 1 | Trigger | RAMDebug is waiting for the trigger event to happen. Whenupdating a value that RAMDebug is triggering on, ensure this state is reached before updating. Once the trigger event occurs, RAMDebug transitions to the Capture state. |
+| 2 | Capture | RAMDebug has been triggered and is capturing samples. Once all samples are collected, RAMDebug transitions to the Complete state. |
+| 3 | Complete | RAMDebug has finished capturing samples. The data can nowbedownloaded using subcommand 9. |
+| 4 | Pretrigger | RAMDebug is capturing pretrigger samples. Once enough pretrigger samples are collected, RAMDebug transitions to the Trigger state. |
 
 ## Get Samples
 
@@ -1546,22 +1546,22 @@ As soon as the sampling is done (RAMDebug state Complete), samples can be downlo
 
 Table 18. List of RAMDebug subcommands
 
-|   NUMBER | NAME                              | INDEX                                                                                                                                              | VALUE               | DESCRIPTION                                                                                                                                                                                                      |
-|----------|-----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|---------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|        0 | Initialize and reset              | -                                                                                                                                                  | -                   | Initialize and reset RAMDebug.                                                                                                                                                                                   |
-|        1 | Set sample count                  | -                                                                                                                                                  | Sample count        | Sets the number of samples to collect in total (not per channel)                                                                                                                                                 |
-|        3 | Set prescaler                     | -                                                                                                                                                  | Prescale value      | Sets divider for sampling rate. Base frequency is divided by value + 1.                                                                                                                                          |
-|        4 | Set channel                       | Type: 0: Disabled 2: MCCregister                                                                                                                   | MCCregister address | Set what channel to capture. A maximumof 4 channels are available.                                                                                                                                               |
-|        5 | Set trigger channel               | Type: 0: Disabled 2: MCCregister                                                                                                                   | MCCregister address | Set the trigger channel.                                                                                                                                                                                         |
-|        6 | Set trigger mask shift            | Shift value                                                                                                                                        | Mask value          | Set the mask and shift value to be applied to the trigger value.                                                                                                                                                 |
-|        7 | Set trigger and start measurement | Type: 0:No trigger 1: Rising edge signed 2: Falling edge signed 3: Any edge signed 4: Rising edge signed 5: Falling edge signed 6: Any edge signed | Trigger threshold   | Configure the trigger and start the measurement.                                                                                                                                                                 |
-|        8 | Get state                         | -                                                                                                                                                  | -                   | Read out the state of RAMDebug. 0: Idle 1: Trigger 2: Capture 3: Complete 4: Pretrigger See Table 17                                                                                                             |
-|        9 | Read sample                       | Sample number                                                                                                                                      | -                   | Read out a captured sample                                                                                                                                                                                       |
-|       10 | Get info                          | -                                                                                                                                                  | Info selection      | Read out general RAMDebug information: 0: Maximum number of channels 1: Maximum amount of samples 2: RAMDebug frequency in Hz 3: Number of Samples already captured 4: RAMDebug prescaler value on trigger event |
-|       11 | Get channel type                  | Channel number                                                                                                                                     | -                   | Read out the configured channel type.                                                                                                                                                                            |
-|       12 | Get channel address               | Channel number                                                                                                                                     | -                   | Read out the configured channel address.                                                                                                                                                                         |
-|       13 | Set pretrigger sample count       | -                                                                                                                                                  | Number of samples   | Set the total number of pretrigger samples (not per channel).                                                                                                                                                    |
-|       14 | Get pretrigger sample count       | -                                                                                                                                                  | -                   | Read out the total number of pretrigger samples.                                                                                                                                                                 |
+| NUMBER | NAME | INDEX | VALUE | DESCRIPTION |
+| - | - | - | - | - |
+| 0 | Initialize and reset | - | - | Initialize and reset RAMDebug. |
+| 1 | Set sample count | - | Sample count | Sets the number of samples to collect in total (not per channel) |
+| 3 | Set prescaler | - | Prescale value | Sets divider for sampling rate. Base frequency is divided by value + 1. |
+| 4 | Set channel | Type: 0: Disabled 2: MCCregister | MCCregister address | Set what channel to capture. A maximumof 4 channels are available. |
+| 5 | Set trigger channel | Type: 0: Disabled 2: MCCregister | MCCregister address | Set the trigger channel. |
+| 6 | Set trigger mask shift | Shift value | Mask value | Set the mask and shift value to be applied to the trigger value. |
+| 7 | Set trigger and start measurement | Type: 0:No trigger 1: Rising edge signed 2: Falling edge signed 3: Any edge signed 4: Rising edge signed 5: Falling edge signed 6: Any edge signed | Trigger threshold | Configure the trigger and start the measurement. |
+| 8 | Get state | - | - | Read out the state of RAMDebug. 0: Idle 1: Trigger 2: Capture 3: Complete 4: Pretrigger See Table 17 |
+| 9 | Read sample | Sample number | - | Read out a captured sample |
+| 10 | Get info | - | Info selection | Read out general RAMDebug information: 0: Maximum number of channels 1: Maximum amount of samples 2: RAMDebug frequency in Hz 3: Number of Samples already captured 4: RAMDebug prescaler value on trigger event |
+| 11 | Get channel type | Channel number | - | Read out the configured channel type. |
+| 12 | Get channel address | Channel number | - | Read out the configured channel address. |
+| 13 | Set pretrigger sample count | - | Number of samples | Set the total number of pretrigger samples (not per channel). |
+| 14 | Get pretrigger sample count | - | - | Read out the total number of pretrigger samples. |
 
 ## REGISTER MAP
 
@@ -1571,265 +1571,265 @@ The following pages show all the accessible registers of the TMC9660. Note that 
 
 Shows all related registers of the MCC block.
 
-| ADDRESS & NAME             | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   |
-|----------------------------|----------------------------------------|
-| 0x000 MCC_INFO_CHIP        | ID[31:24]                              |
-| 0x000 MCC_INFO_CHIP        | ID[23:16]                              |
-| 0x000 MCC_INFO_CHIP        | ID[15:8]                               |
-| 0x000 MCC_INFO_CHIP        | ID[7:0]                                |
-| 0x020 MCC_ADC_I1_I0_RAW    | I1[15:8]                               |
-| 0x020 MCC_ADC_I1_I0_RAW    | I1[7:0]                                |
-| 0x020 MCC_ADC_I1_I0_RAW    | I0[15:8]                               |
-| 0x020 MCC_ADC_I1_I0_RAW    | I0[7:0]                                |
-| 0x021 MCC_ADC_I3_I2_RAW    | I3[15:8]                               |
-| 0x021 MCC_ADC_I3_I2_RAW    | I3[7:0]                                |
-| 0x021 MCC_ADC_I3_I2_RAW    | I2[15:8]                               |
-| 0x021 MCC_ADC_I3_I2_RAW    | I2[7:0]                                |
-| 0x022 MCC_ADC_U1_U0_ RAW   | U1[15:8]                               |
-| 0x022 MCC_ADC_U1_U0_ RAW   | U1[7:0]                                |
-| 0x022 MCC_ADC_U1_U0_ RAW   | U0[15:8]                               |
-| 0x022 MCC_ADC_U1_U0_ RAW   | U0[7:0]                                |
-| 0x023 MCC_ADC_U3_U2_ RAW   | U3[15:8]                               |
-| 0x023 MCC_ADC_U3_U2_ RAW   | U3[7:0]                                |
-| 0x023 MCC_ADC_U3_U2_ RAW   | U2[15:8]                               |
-| 0x023 MCC_ADC_U3_U2_ RAW   | U2[7:0]                                |
-| 0x024 MCC_ADC_TEMP_VM_ RAW | TEMP[15:8]                             |
-| 0x024 MCC_ADC_TEMP_VM_ RAW | TEMP[7:0]                              |
-| 0x024 MCC_ADC_TEMP_VM_ RAW | VM[15:8]                               |
-| 0x024 MCC_ADC_TEMP_VM_ RAW | VM[7:0]                                |
+| ADDRESS & NAME | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) |
+| - | - |
+| 0x000 MCC_INFO_CHIP | ID[31:24] |
+| 0x000 MCC_INFO_CHIP | ID[23:16] |
+| 0x000 MCC_INFO_CHIP | ID[15:8] |
+| 0x000 MCC_INFO_CHIP | ID[7:0] |
+| 0x020 MCC_ADC_I1_I0_RAW | I1[15:8] |
+| 0x020 MCC_ADC_I1_I0_RAW | I1[7:0] |
+| 0x020 MCC_ADC_I1_I0_RAW | I0[15:8] |
+| 0x020 MCC_ADC_I1_I0_RAW | I0[7:0] |
+| 0x021 MCC_ADC_I3_I2_RAW | I3[15:8] |
+| 0x021 MCC_ADC_I3_I2_RAW | I3[7:0] |
+| 0x021 MCC_ADC_I3_I2_RAW | I2[15:8] |
+| 0x021 MCC_ADC_I3_I2_RAW | I2[7:0] |
+| 0x022 MCC_ADC_U1_U0_ RAW | U1[15:8] |
+| 0x022 MCC_ADC_U1_U0_ RAW | U1[7:0] |
+| 0x022 MCC_ADC_U1_U0_ RAW | U0[15:8] |
+| 0x022 MCC_ADC_U1_U0_ RAW | U0[7:0] |
+| 0x023 MCC_ADC_U3_U2_ RAW | U3[15:8] |
+| 0x023 MCC_ADC_U3_U2_ RAW | U3[7:0] |
+| 0x023 MCC_ADC_U3_U2_ RAW | U2[15:8] |
+| 0x023 MCC_ADC_U3_U2_ RAW | U2[7:0] |
+| 0x024 MCC_ADC_TEMP_VM_ RAW | TEMP[15:8] |
+| 0x024 MCC_ADC_TEMP_VM_ RAW | TEMP[7:0] |
+| 0x024 MCC_ADC_TEMP_VM_ RAW | VM[15:8] |
+| 0x024 MCC_ADC_TEMP_VM_ RAW | VM[7:0] |
 
 ## TMC9660 Register Mode
 
-| ADDRESS & NAME               | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   |
-|------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|
-| 0x025 MCC_ADC_AIN1_AIN0_     | AIN1[15:8]                             | AIN1[15:8]                             | AIN1[15:8]                             |
-| 0x025 MCC_ADC_AIN1_AIN0_     | AIN1[7:0]                              | AIN1[7:0]                              | AIN1[7:0]                              |
-| 0x025 MCC_ADC_AIN1_AIN0_     | AIN0[15:8]                             | AIN0[15:8]                             | AIN0[15:8]                             |
-| 0x025 MCC_ADC_AIN1_AIN0_     | AIN0[7:0]                              | AIN0[7:0]                              | AIN0[7:0]                              |
-| 0x026 MCC_ADC_AIN3_AIN2_ RAW | AIN3[15:8]                             | AIN3[15:8]                             | AIN3[15:8]                             |
-| 0x026 MCC_ADC_AIN3_AIN2_ RAW | AIN3[7:0]                              | AIN3[7:0]                              | AIN3[7:0]                              |
-| 0x026 MCC_ADC_AIN3_AIN2_ RAW | AIN2[15:8]                             | AIN2[15:8]                             | AIN2[15:8]                             |
-| 0x026 MCC_ADC_AIN3_AIN2_ RAW | AIN2[7:0]                              | AIN2[7:0]                              | AIN2[7:0]                              |
-| 0x040 MCC_ADC_I_GEN_ CONFIG  | TRIGGER_POS[15:8]                      | TRIGGER_POS[15:8]                      | TRIGGER_POS[15:8]                      |
-| 0x040 MCC_ADC_I_GEN_ CONFIG  | TRIGGER_POS[7:0]                       | TRIGGER_POS[7:0]                       | TRIGGER_POS[7:0]                       |
-| 0x040 MCC_ADC_I_GEN_ CONFIG  | TRIGGER_ SELECT                        | MEASUREMENT_MODE                       |                                        |
-| 0x040 MCC_ADC_I_GEN_ CONFIG  | WY1_SELECT                             | VX2_SELECT                             | UX1_SELECT                             |
-| 0x041 MCC_ADC_I0_CONFIG      |                                        |                                        |                                        |
-| 0x041 MCC_ADC_I0_CONFIG      | SCALE[7:0]                             | SCALE[7:0]                             | SCALE[7:0]                             |
-| 0x041 MCC_ADC_I0_CONFIG      | OFFSET[15:8]                           | OFFSET[15:8]                           | OFFSET[15:8]                           |
-| 0x041 MCC_ADC_I0_CONFIG      | OFFSET[7:0]                            | OFFSET[7:0]                            | OFFSET[7:0]                            |
-| 0x042                        | SCALE[15:8]                            | SCALE[15:8]                            | SCALE[15:8]                            |
-| 0x042                        | SCALE[7:0]                             | SCALE[7:0]                             | SCALE[7:0]                             |
-| MCC_ADC_I1_CONFIG            | OFFSET[15:8]                           | OFFSET[15:8]                           | OFFSET[15:8]                           |
-| MCC_ADC_I1_CONFIG            | OFFSET[7:0]                            | OFFSET[7:0]                            | OFFSET[7:0]                            |
-|                              | SCALE[15:8]                            | SCALE[15:8]                            | SCALE[15:8]                            |
-| 0x043 MCC_ADC_I2_CONFIG      |                                        |                                        |                                        |
-| 0x043 MCC_ADC_I2_CONFIG      | SCALE[7:0]                             | SCALE[7:0]                             | SCALE[7:0]                             |
-| 0x043 MCC_ADC_I2_CONFIG      | OFFSET[15:8]                           | OFFSET[15:8]                           | OFFSET[15:8]                           |
-| 0x043 MCC_ADC_I2_CONFIG      | OFFSET[7:0]                            | OFFSET[7:0]                            | OFFSET[7:0]                            |
-| 0x044 MCC_ADC_I3_CONFIG      | SCALE[15:8]                            | SCALE[15:8]                            | SCALE[15:8]                            |
-| 0x044 MCC_ADC_I3_CONFIG      | SCALE[7:0]                             | SCALE[7:0]                             | SCALE[7:0]                             |
-| 0x044 MCC_ADC_I3_CONFIG      | OFFSET[15:8]                           | OFFSET[15:8]                           | OFFSET[15:8]                           |
+| ADDRESS & NAME | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) |
+| - | - | - | - |
+| 0x025 MCC_ADC_AIN1_AIN0_ | AIN1[15:8] | AIN1[15:8] | AIN1[15:8] |
+| 0x025 MCC_ADC_AIN1_AIN0_ | AIN1[7:0] | AIN1[7:0] | AIN1[7:0] |
+| 0x025 MCC_ADC_AIN1_AIN0_ | AIN0[15:8] | AIN0[15:8] | AIN0[15:8] |
+| 0x025 MCC_ADC_AIN1_AIN0_ | AIN0[7:0] | AIN0[7:0] | AIN0[7:0] |
+| 0x026 MCC_ADC_AIN3_AIN2_ RAW | AIN3[15:8] | AIN3[15:8] | AIN3[15:8] |
+| 0x026 MCC_ADC_AIN3_AIN2_ RAW | AIN3[7:0] | AIN3[7:0] | AIN3[7:0] |
+| 0x026 MCC_ADC_AIN3_AIN2_ RAW | AIN2[15:8] | AIN2[15:8] | AIN2[15:8] |
+| 0x026 MCC_ADC_AIN3_AIN2_ RAW | AIN2[7:0] | AIN2[7:0] | AIN2[7:0] |
+| 0x040 MCC_ADC_I_GEN_ CONFIG | TRIGGER_POS[15:8] | TRIGGER_POS[15:8] | TRIGGER_POS[15:8] |
+| 0x040 MCC_ADC_I_GEN_ CONFIG | TRIGGER_POS[7:0] | TRIGGER_POS[7:0] | TRIGGER_POS[7:0] |
+| 0x040 MCC_ADC_I_GEN_ CONFIG | TRIGGER_ SELECT | MEASUREMENT_MODE |  |
+| 0x040 MCC_ADC_I_GEN_ CONFIG | WY1_SELECT | VX2_SELECT | UX1_SELECT |
+| 0x041 MCC_ADC_I0_CONFIG |  |  |  |
+| 0x041 MCC_ADC_I0_CONFIG | SCALE[7:0] | SCALE[7:0] | SCALE[7:0] |
+| 0x041 MCC_ADC_I0_CONFIG | OFFSET[15:8] | OFFSET[15:8] | OFFSET[15:8] |
+| 0x041 MCC_ADC_I0_CONFIG | OFFSET[7:0] | OFFSET[7:0] | OFFSET[7:0] |
+| 0x042 | SCALE[15:8] | SCALE[15:8] | SCALE[15:8] |
+| 0x042 | SCALE[7:0] | SCALE[7:0] | SCALE[7:0] |
+| MCC_ADC_I1_CONFIG | OFFSET[15:8] | OFFSET[15:8] | OFFSET[15:8] |
+| MCC_ADC_I1_CONFIG | OFFSET[7:0] | OFFSET[7:0] | OFFSET[7:0] |
+|  | SCALE[15:8] | SCALE[15:8] | SCALE[15:8] |
+| 0x043 MCC_ADC_I2_CONFIG |  |  |  |
+| 0x043 MCC_ADC_I2_CONFIG | SCALE[7:0] | SCALE[7:0] | SCALE[7:0] |
+| 0x043 MCC_ADC_I2_CONFIG | OFFSET[15:8] | OFFSET[15:8] | OFFSET[15:8] |
+| 0x043 MCC_ADC_I2_CONFIG | OFFSET[7:0] | OFFSET[7:0] | OFFSET[7:0] |
+| 0x044 MCC_ADC_I3_CONFIG | SCALE[15:8] | SCALE[15:8] | SCALE[15:8] |
+| 0x044 MCC_ADC_I3_CONFIG | SCALE[7:0] | SCALE[7:0] | SCALE[7:0] |
+| 0x044 MCC_ADC_I3_CONFIG | OFFSET[15:8] | OFFSET[15:8] | OFFSET[15:8] |
 
 ## TMC9660 Register Mode
 
-| ADDRESS & NAME        | FIELDS       | FIELDS       | FIELDS        | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)         | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)         | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)         | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)         | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)         |
-|-----------------------|--------------|--------------|---------------|----------------------------------------------|----------------------------------------------|----------------------------------------------|----------------------------------------------|----------------------------------------------|
-| 0x045 MCC_ADC_I1_I0_  |              |              |               | I1[15:8]                                     | I1[15:8]                                     | I1[15:8]                                     | I1[15:8]                                     | I1[15:8]                                     |
-| 0x045 MCC_ADC_I1_I0_  |              |              |               | I1[7:0]                                      | I1[7:0]                                      | I1[7:0]                                      | I1[7:0]                                      | I1[7:0]                                      |
-| 0x045 MCC_ADC_I1_I0_  |              |              |               | I0[15:8]                                     | I0[15:8]                                     | I0[15:8]                                     | I0[15:8]                                     | I0[15:8]                                     |
-| 0x045 MCC_ADC_I1_I0_  |              |              |               | I0[7:0]                                      | I0[7:0]                                      | I0[7:0]                                      | I0[7:0]                                      | I0[7:0]                                      |
-| SCALED                |              |              |               | I3[15:8]                                     | I3[15:8]                                     | I3[15:8]                                     | I3[15:8]                                     | I3[15:8]                                     |
-| 0x046 MCC_ADC_I3_I2_  |              |              |               | I3[7:0]                                      | I3[7:0]                                      | I3[7:0]                                      | I3[7:0]                                      | I3[7:0]                                      |
-| 0x046 MCC_ADC_I3_I2_  |              |              |               | I2[15:8]                                     | I2[15:8]                                     | I2[15:8]                                     | I2[15:8]                                     | I2[15:8]                                     |
-| 0x046 MCC_ADC_I3_I2_  |              |              |               | I2[7:0]                                      | I2[7:0]                                      | I2[7:0]                                      | I2[7:0]                                      | I2[7:0]                                      |
-| 0x047 MCC_ADC_IWY_IUX |              |              |               | IWY[15:8]                                    | IWY[15:8]                                    | IWY[15:8]                                    | IWY[15:8]                                    | IWY[15:8]                                    |
-| 0x047 MCC_ADC_IWY_IUX |              |              |               | IWY[7:0]                                     | IWY[7:0]                                     | IWY[7:0]                                     | IWY[7:0]                                     | IWY[7:0]                                     |
-| 0x047 MCC_ADC_IWY_IUX |              |              |               | IUX[15:8]                                    | IUX[15:8]                                    | IUX[15:8]                                    | IUX[15:8]                                    | IUX[15:8]                                    |
-| 0x047 MCC_ADC_IWY_IUX | IUX[7:0]     | IUX[7:0]     | IUX[7:0]      | IUX[7:0]                                     | IUX[7:0]                                     | IUX[7:0]                                     | IUX[7:0]                                     | IUX[7:0]                                     |
-| 0x048 MCC_ADC_IV      |              |              |               |                                              |                                              |                                              |                                              |                                              |
-| 0x048 MCC_ADC_IV      |              |              |               | IV[15:8]                                     | IV[15:8]                                     | IV[15:8]                                     | IV[15:8]                                     | IV[15:8]                                     |
-| 0x048 MCC_ADC_IV      | IV[7:0]      | IV[7:0]      | IV[7:0]       | IV[7:0]                                      | IV[7:0]                                      | IV[7:0]                                      | IV[7:0]                                      | IV[7:0]                                      |
-| 0x048 MCC_ADC_IV      | TEMP_        | TEMP_        | TEMP_         | VM_DONE AIN3_DONEAIN2_DONEAIN1_DONEAIN0_DONE | VM_DONE AIN3_DONEAIN2_DONEAIN1_DONEAIN0_DONE | VM_DONE AIN3_DONEAIN2_DONEAIN1_DONEAIN0_DONE | VM_DONE AIN3_DONEAIN2_DONEAIN1_DONEAIN0_DONE | VM_DONE AIN3_DONEAIN2_DONEAIN1_DONEAIN0_DONE |
-| 0x049                 | U3_DONE      | U2_DONE      | U1_DONE       | U0_DONE                                      | I3_DONE                                      | I2_DONE                                      | I1_DONE                                      | I0_DONE                                      |
-| MCC_ADC_STATUS        |              |              | TEMP_ CLIPPED | VM_ CLIPPED                                  | AIN3_ CLIPPED                                | AIN2_ CLIPPED                                | AIN1_ CLIPPED                                | AIN0_ CLIPPED                                |
-| MCC_ADC_STATUS        | U3_ CLIPPED  | U2_ CLIPPED  | U1_ CLIPPED   | U0_ CLIPPED                                  |                                              |                                              |                                              | I3_CLIPPEDI2_CLIPPEDI1_CLIPPEDI0_CLIPPED     |
-| MCC_MOTOR_CONFIG      |              |              |               |                                              |                                              |                                              |                                              |                                              |
-| 0x060                 |              |              |               |                                              |                                              |                                              | TYPE                                         | TYPE                                         |
-| 0x060                 | N_POLE_PAIRS | N_POLE_PAIRS | N_POLE_PAIRS  | N_POLE_PAIRS                                 | N_POLE_PAIRS                                 | N_POLE_PAIRS                                 | N_POLE_PAIRS                                 | N_POLE_PAIRS                                 |
-| 0x061                 |              |              |               |                                              |                                              |                                              |                                              |                                              |
-| MCC_MOTION_CONFIG     |              |              |               |                                              |                                              |                                              |                                              |                                              |
-| MCC_MOTION_CONFIG     | FEEDFORWARD  | FEEDFORWARD  | RAMP_ MODE    | RAMP_ ENABLE                                 | MOTION_MODE                                  | MOTION_MODE                                  | MOTION_MODE                                  | MOTION_MODE                                  |
+| ADDRESS & NAME | FIELDS | FIELDS | FIELDS | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) |
+| - | - | - | - | - | - | - | - | - |
+| 0x045 MCC_ADC_I1_I0_ |  |  |  | I1[15:8] | I1[15:8] | I1[15:8] | I1[15:8] | I1[15:8] |
+| 0x045 MCC_ADC_I1_I0_ |  |  |  | I1[7:0] | I1[7:0] | I1[7:0] | I1[7:0] | I1[7:0] |
+| 0x045 MCC_ADC_I1_I0_ |  |  |  | I0[15:8] | I0[15:8] | I0[15:8] | I0[15:8] | I0[15:8] |
+| 0x045 MCC_ADC_I1_I0_ |  |  |  | I0[7:0] | I0[7:0] | I0[7:0] | I0[7:0] | I0[7:0] |
+| SCALED |  |  |  | I3[15:8] | I3[15:8] | I3[15:8] | I3[15:8] | I3[15:8] |
+| 0x046 MCC_ADC_I3_I2_ |  |  |  | I3[7:0] | I3[7:0] | I3[7:0] | I3[7:0] | I3[7:0] |
+| 0x046 MCC_ADC_I3_I2_ |  |  |  | I2[15:8] | I2[15:8] | I2[15:8] | I2[15:8] | I2[15:8] |
+| 0x046 MCC_ADC_I3_I2_ |  |  |  | I2[7:0] | I2[7:0] | I2[7:0] | I2[7:0] | I2[7:0] |
+| 0x047 MCC_ADC_IWY_IUX |  |  |  | IWY[15:8] | IWY[15:8] | IWY[15:8] | IWY[15:8] | IWY[15:8] |
+| 0x047 MCC_ADC_IWY_IUX |  |  |  | IWY[7:0] | IWY[7:0] | IWY[7:0] | IWY[7:0] | IWY[7:0] |
+| 0x047 MCC_ADC_IWY_IUX |  |  |  | IUX[15:8] | IUX[15:8] | IUX[15:8] | IUX[15:8] | IUX[15:8] |
+| 0x047 MCC_ADC_IWY_IUX | IUX[7:0] | IUX[7:0] | IUX[7:0] | IUX[7:0] | IUX[7:0] | IUX[7:0] | IUX[7:0] | IUX[7:0] |
+| 0x048 MCC_ADC_IV |  |  |  |  |  |  |  |  |
+| 0x048 MCC_ADC_IV |  |  |  | IV[15:8] | IV[15:8] | IV[15:8] | IV[15:8] | IV[15:8] |
+| 0x048 MCC_ADC_IV | IV[7:0] | IV[7:0] | IV[7:0] | IV[7:0] | IV[7:0] | IV[7:0] | IV[7:0] | IV[7:0] |
+| 0x048 MCC_ADC_IV | TEMP_ | TEMP_ | TEMP_ | VM_DONE AIN3_DONEAIN2_DONEAIN1_DONEAIN0_DONE | VM_DONE AIN3_DONEAIN2_DONEAIN1_DONEAIN0_DONE | VM_DONE AIN3_DONEAIN2_DONEAIN1_DONEAIN0_DONE | VM_DONE AIN3_DONEAIN2_DONEAIN1_DONEAIN0_DONE | VM_DONE AIN3_DONEAIN2_DONEAIN1_DONEAIN0_DONE |
+| 0x049 | U3_DONE | U2_DONE | U1_DONE | U0_DONE | I3_DONE | I2_DONE | I1_DONE | I0_DONE |
+| MCC_ADC_STATUS |  |  | TEMP_ CLIPPED | VM_ CLIPPED | AIN3_ CLIPPED | AIN2_ CLIPPED | AIN1_ CLIPPED | AIN0_ CLIPPED |
+| MCC_ADC_STATUS | U3_ CLIPPED | U2_ CLIPPED | U1_ CLIPPED | U0_ CLIPPED |  |  |  | I3_CLIPPEDI2_CLIPPEDI1_CLIPPEDI0_CLIPPED |
+| MCC_MOTOR_CONFIG |  |  |  |  |  |  |  |  |
+| 0x060 |  |  |  |  |  |  | TYPE | TYPE |
+| 0x060 | N_POLE_PAIRS | N_POLE_PAIRS | N_POLE_PAIRS | N_POLE_PAIRS | N_POLE_PAIRS | N_POLE_PAIRS | N_POLE_PAIRS | N_POLE_PAIRS |
+| 0x061 |  |  |  |  |  |  |  |  |
+| MCC_MOTION_CONFIG |  |  |  |  |  |  |  |  |
+| MCC_MOTION_CONFIG | FEEDFORWARD | FEEDFORWARD | RAMP_ MODE | RAMP_ ENABLE | MOTION_MODE | MOTION_MODE | MOTION_MODE | MOTION_MODE |
 
 ## TMC9660 Register Mode
 
-| ADDRESS & NAME              | FIELDS MSB (TOP LEFT) TO LSB   | FIELDS MSB (TOP LEFT) TO LSB   | FIELDS MSB (TOP LEFT) TO LSB   | FIELDS MSB (TOP LEFT) TO LSB   | (BOTTOM RIGHT)          | (BOTTOM RIGHT)          | (BOTTOM RIGHT)          | (BOTTOM RIGHT)          |
-|-----------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|-------------------------|-------------------------|-------------------------|-------------------------|
-| 0x062                       |                                |                                |                                |                                |                         |                         |                         |                         |
-| MCC_PHI_E_                  |                                |                                |                                |                                |                         |                         |                         |                         |
-| MCC_PHI_E_                  | PHI_E_SELECTION                | PHI_E_SELECTION                | PHI_E_SELECTION                | PHI_E_SELECTION                | PHI_E_SELECTION         | PHI_E_SELECTION         | PHI_E_SELECTION         | PHI_E_SELECTION         |
-| 0x063 MCC_PHI_E             |                                |                                |                                |                                |                         |                         |                         |                         |
-| 0x063 MCC_PHI_E             | PHI_E[15:8]                    | PHI_E[15:8]                    | PHI_E[15:8]                    | PHI_E[15:8]                    | PHI_E[15:8]             | PHI_E[15:8]             | PHI_E[15:8]             | PHI_E[15:8]             |
-| 0x080 MCC_PWM_CONFIG        | DUTY_CYCLE_OFFSET[15:8]        | DUTY_CYCLE_OFFSET[15:8]        | DUTY_CYCLE_OFFSET[15:8]        | DUTY_CYCLE_OFFSET[15:8]        | DUTY_CYCLE_OFFSET[15:8] | DUTY_CYCLE_OFFSET[15:8] | DUTY_CYCLE_OFFSET[15:8] | DUTY_CYCLE_OFFSET[15:8] |
-| 0x080 MCC_PWM_CONFIG        | DUTY_CYCLE_OFFSET[7:0]         | DUTY_CYCLE_OFFSET[7:0]         | DUTY_CYCLE_OFFSET[7:0]         | DUTY_CYCLE_OFFSET[7:0]         | DUTY_CYCLE_OFFSET[7:0]  | DUTY_CYCLE_OFFSET[7:0]  | DUTY_CYCLE_OFFSET[7:0]  | DUTY_CYCLE_OFFSET[7:0]  |
-| 0x080 MCC_PWM_CONFIG        | EXT_ ENABLE_Y2                 | EXT_ ENABLE_ WY1               | EXT_ ENABLE_ VX2               | EXT_ ENABLE_ UX1               | ENABLE_Y2               | ENABLE_ WY1             | ENABLE_ VX2             | ENABLE_ UX1             |
-| 0x080 MCC_PWM_CONFIG        | Y2_HS_SRC                      | Y2_HS_SRC                      | SV_MODE                        | SV_MODE                        |                         | CHOP                    | CHOP                    | CHOP                    |
-| 0x081 MCC_PWM_MAXCNT        |                                |                                |                                |                                |                         |                         |                         |                         |
-| 0x081 MCC_PWM_MAXCNT        | PWM_MAXCNT[15:8]               | PWM_MAXCNT[15:8]               | PWM_MAXCNT[15:8]               | PWM_MAXCNT[15:8]               | PWM_MAXCNT[15:8]        | PWM_MAXCNT[15:8]        | PWM_MAXCNT[15:8]        | PWM_MAXCNT[15:8]        |
-| 0x083 MCC_PWM_SWITCH_ LIMIT |                                |                                |                                |                                |                         |                         |                         |                         |
-| 0x083 MCC_PWM_SWITCH_ LIMIT | PWM_SWITCH_LIMIT[15:8]         | PWM_SWITCH_LIMIT[15:8]         | PWM_SWITCH_LIMIT[15:8]         | PWM_SWITCH_LIMIT[15:8]         | PWM_SWITCH_LIMIT[15:8]  | PWM_SWITCH_LIMIT[15:8]  | PWM_SWITCH_LIMIT[15:8]  | PWM_SWITCH_LIMIT[15:8]  |
-| 0x083 MCC_PWM_SWITCH_ LIMIT | PWM_SWITCH_LIMIT[7:0]          | PWM_SWITCH_LIMIT[7:0]          | PWM_SWITCH_LIMIT[7:0]          | PWM_SWITCH_LIMIT[7:0]          | PWM_SWITCH_LIMIT[7:0]   | PWM_SWITCH_LIMIT[7:0]   | PWM_SWITCH_LIMIT[7:0]   | PWM_SWITCH_LIMIT[7:0]   |
-| 0x0A0 MCC_ABN_PHI_E_PHI_ M  | PHI_E[15:8]                    | PHI_E[15:8]                    | PHI_E[15:8]                    | PHI_E[15:8]                    | PHI_E[15:8]             | PHI_E[15:8]             | PHI_E[15:8]             | PHI_E[15:8]             |
-| 0x0A0 MCC_ABN_PHI_E_PHI_ M  | PHI_E[7:0]                     | PHI_E[7:0]                     | PHI_E[7:0]                     | PHI_E[7:0]                     | PHI_E[7:0]              | PHI_E[7:0]              | PHI_E[7:0]              | PHI_E[7:0]              |
-| 0x0A0 MCC_ABN_PHI_E_PHI_ M  | PHI_M[7:0]                     | PHI_M[7:0]                     | PHI_M[7:0]                     | PHI_M[7:0]                     | PHI_M[7:0]              | PHI_M[7:0]              | PHI_M[7:0]              | PHI_M[7:0]              |
-| 0x0A1                       |                                |                                |                                |                                |                         |                         |                         |                         |
-| MCC_ABN_MODE                |                                |                                | DISABLE_ FILTER                | CLEAR_ COUNT_ ON_N             | COMBINED _N             | N_POL                   | B_POL                   | A_POL                   |
+| ADDRESS & NAME | FIELDS MSB (TOP LEFT) TO LSB | FIELDS MSB (TOP LEFT) TO LSB | FIELDS MSB (TOP LEFT) TO LSB | FIELDS MSB (TOP LEFT) TO LSB | (BOTTOM RIGHT) | (BOTTOM RIGHT) | (BOTTOM RIGHT) | (BOTTOM RIGHT) |
+| - | - | - | - | - | - | - | - | - |
+| 0x062 |  |  |  |  |  |  |  |  |
+| MCC_PHI_E_ |  |  |  |  |  |  |  |  |
+| MCC_PHI_E_ | PHI_E_SELECTION | PHI_E_SELECTION | PHI_E_SELECTION | PHI_E_SELECTION | PHI_E_SELECTION | PHI_E_SELECTION | PHI_E_SELECTION | PHI_E_SELECTION |
+| 0x063 MCC_PHI_E |  |  |  |  |  |  |  |  |
+| 0x063 MCC_PHI_E | PHI_E[15:8] | PHI_E[15:8] | PHI_E[15:8] | PHI_E[15:8] | PHI_E[15:8] | PHI_E[15:8] | PHI_E[15:8] | PHI_E[15:8] |
+| 0x080 MCC_PWM_CONFIG | DUTY_CYCLE_OFFSET[15:8] | DUTY_CYCLE_OFFSET[15:8] | DUTY_CYCLE_OFFSET[15:8] | DUTY_CYCLE_OFFSET[15:8] | DUTY_CYCLE_OFFSET[15:8] | DUTY_CYCLE_OFFSET[15:8] | DUTY_CYCLE_OFFSET[15:8] | DUTY_CYCLE_OFFSET[15:8] |
+| 0x080 MCC_PWM_CONFIG | DUTY_CYCLE_OFFSET[7:0] | DUTY_CYCLE_OFFSET[7:0] | DUTY_CYCLE_OFFSET[7:0] | DUTY_CYCLE_OFFSET[7:0] | DUTY_CYCLE_OFFSET[7:0] | DUTY_CYCLE_OFFSET[7:0] | DUTY_CYCLE_OFFSET[7:0] | DUTY_CYCLE_OFFSET[7:0] |
+| 0x080 MCC_PWM_CONFIG | EXT_ ENABLE_Y2 | EXT_ ENABLE_ WY1 | EXT_ ENABLE_ VX2 | EXT_ ENABLE_ UX1 | ENABLE_Y2 | ENABLE_ WY1 | ENABLE_ VX2 | ENABLE_ UX1 |
+| 0x080 MCC_PWM_CONFIG | Y2_HS_SRC | Y2_HS_SRC | SV_MODE | SV_MODE |  | CHOP | CHOP | CHOP |
+| 0x081 MCC_PWM_MAXCNT |  |  |  |  |  |  |  |  |
+| 0x081 MCC_PWM_MAXCNT | PWM_MAXCNT[15:8] | PWM_MAXCNT[15:8] | PWM_MAXCNT[15:8] | PWM_MAXCNT[15:8] | PWM_MAXCNT[15:8] | PWM_MAXCNT[15:8] | PWM_MAXCNT[15:8] | PWM_MAXCNT[15:8] |
+| 0x083 MCC_PWM_SWITCH_ LIMIT |  |  |  |  |  |  |  |  |
+| 0x083 MCC_PWM_SWITCH_ LIMIT | PWM_SWITCH_LIMIT[15:8] | PWM_SWITCH_LIMIT[15:8] | PWM_SWITCH_LIMIT[15:8] | PWM_SWITCH_LIMIT[15:8] | PWM_SWITCH_LIMIT[15:8] | PWM_SWITCH_LIMIT[15:8] | PWM_SWITCH_LIMIT[15:8] | PWM_SWITCH_LIMIT[15:8] |
+| 0x083 MCC_PWM_SWITCH_ LIMIT | PWM_SWITCH_LIMIT[7:0] | PWM_SWITCH_LIMIT[7:0] | PWM_SWITCH_LIMIT[7:0] | PWM_SWITCH_LIMIT[7:0] | PWM_SWITCH_LIMIT[7:0] | PWM_SWITCH_LIMIT[7:0] | PWM_SWITCH_LIMIT[7:0] | PWM_SWITCH_LIMIT[7:0] |
+| 0x0A0 MCC_ABN_PHI_E_PHI_ M | PHI_E[15:8] | PHI_E[15:8] | PHI_E[15:8] | PHI_E[15:8] | PHI_E[15:8] | PHI_E[15:8] | PHI_E[15:8] | PHI_E[15:8] |
+| 0x0A0 MCC_ABN_PHI_E_PHI_ M | PHI_E[7:0] | PHI_E[7:0] | PHI_E[7:0] | PHI_E[7:0] | PHI_E[7:0] | PHI_E[7:0] | PHI_E[7:0] | PHI_E[7:0] |
+| 0x0A0 MCC_ABN_PHI_E_PHI_ M | PHI_M[7:0] | PHI_M[7:0] | PHI_M[7:0] | PHI_M[7:0] | PHI_M[7:0] | PHI_M[7:0] | PHI_M[7:0] | PHI_M[7:0] |
+| 0x0A1 |  |  |  |  |  |  |  |  |
+| MCC_ABN_MODE |  |  | DISABLE_ FILTER | CLEAR_ COUNT_ ON_N | COMBINED _N | N_POL | B_POL | A_POL |
 
 ## Reference Manual
 
 ## TMC9660 Register Mode
 
-| ADDRESS & NAME              | FIELDS                 | FIELDS                 | LSB (BOTTOM            | RIGHT)                 |                        |                        |                        |                        |
-|-----------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|
-| 0x0A2                       |                        |                        |                        |                        |                        |                        |                        |                        |
-| 0x0A2                       | ABN_CPR[23:16]         | ABN_CPR[23:16]         | ABN_CPR[23:16]         | ABN_CPR[23:16]         | ABN_CPR[23:16]         | ABN_CPR[23:16]         | ABN_CPR[23:16]         | ABN_CPR[23:16]         |
-| 0x0A2                       | ABN_CPR[15:8]          | ABN_CPR[15:8]          | ABN_CPR[15:8]          | ABN_CPR[15:8]          | ABN_CPR[15:8]          | ABN_CPR[15:8]          | ABN_CPR[15:8]          | ABN_CPR[15:8]          |
-| 0x0A2                       | ABN_CPR[7:0]           | ABN_CPR[7:0]           | ABN_CPR[7:0]           | ABN_CPR[7:0]           | ABN_CPR[7:0]           | ABN_CPR[7:0]           | ABN_CPR[7:0]           | ABN_CPR[7:0]           |
-| 0x0A3 MCC_ABN_CPR_INV       | ABN_CPR_INV[31:24]     | ABN_CPR_INV[31:24]     | ABN_CPR_INV[31:24]     | ABN_CPR_INV[31:24]     | ABN_CPR_INV[31:24]     | ABN_CPR_INV[31:24]     | ABN_CPR_INV[31:24]     | ABN_CPR_INV[31:24]     |
-| 0x0A3 MCC_ABN_CPR_INV       | ABN_CPR_INV[23:16]     | ABN_CPR_INV[23:16]     | ABN_CPR_INV[23:16]     | ABN_CPR_INV[23:16]     | ABN_CPR_INV[23:16]     | ABN_CPR_INV[23:16]     | ABN_CPR_INV[23:16]     | ABN_CPR_INV[23:16]     |
-| 0x0A3 MCC_ABN_CPR_INV       | ABN_CPR_INV[15:8]      | ABN_CPR_INV[15:8]      | ABN_CPR_INV[15:8]      | ABN_CPR_INV[15:8]      | ABN_CPR_INV[15:8]      | ABN_CPR_INV[15:8]      | ABN_CPR_INV[15:8]      | ABN_CPR_INV[15:8]      |
-| 0x0A3 MCC_ABN_CPR_INV       | ABN_CPR_INV[7:0]       | ABN_CPR_INV[7:0]       | ABN_CPR_INV[7:0]       | ABN_CPR_INV[7:0]       | ABN_CPR_INV[7:0]       | ABN_CPR_INV[7:0]       | ABN_CPR_INV[7:0]       | ABN_CPR_INV[7:0]       |
-| 0x0A4 MCC_ABN_COUNT         |                        |                        |                        |                        |                        |                        |                        |                        |
-| 0x0A4 MCC_ABN_COUNT         | ABN_COUNT[23:16]       | ABN_COUNT[23:16]       | ABN_COUNT[23:16]       | ABN_COUNT[23:16]       | ABN_COUNT[23:16]       | ABN_COUNT[23:16]       | ABN_COUNT[23:16]       | ABN_COUNT[23:16]       |
-| 0x0A4 MCC_ABN_COUNT         | ABN_COUNT[15:8]        | ABN_COUNT[15:8]        | ABN_COUNT[15:8]        | ABN_COUNT[15:8]        | ABN_COUNT[15:8]        | ABN_COUNT[15:8]        | ABN_COUNT[15:8]        | ABN_COUNT[15:8]        |
-| 0x0A4 MCC_ABN_COUNT         | ABN_COUNT[7:0]         | ABN_COUNT[7:0]         | ABN_COUNT[7:0]         | ABN_COUNT[7:0]         | ABN_COUNT[7:0]         | ABN_COUNT[7:0]         | ABN_COUNT[7:0]         | ABN_COUNT[7:0]         |
-| 0x0A5 MCC_ABN_COUNT_N       |                        |                        |                        |                        |                        |                        |                        |                        |
-| 0x0A5 MCC_ABN_COUNT_N       | ABN_COUNT_N[23:16]     | ABN_COUNT_N[23:16]     | ABN_COUNT_N[23:16]     | ABN_COUNT_N[23:16]     | ABN_COUNT_N[23:16]     | ABN_COUNT_N[23:16]     | ABN_COUNT_N[23:16]     | ABN_COUNT_N[23:16]     |
-| 0x0A5 MCC_ABN_COUNT_N       | ABN_COUNT_N[15:8]      | ABN_COUNT_N[15:8]      | ABN_COUNT_N[15:8]      | ABN_COUNT_N[15:8]      | ABN_COUNT_N[15:8]      | ABN_COUNT_N[15:8]      | ABN_COUNT_N[15:8]      | ABN_COUNT_N[15:8]      |
-| 0x0A5 MCC_ABN_COUNT_N       | ABN_COUNT_N[7:0]       | ABN_COUNT_N[7:0]       | ABN_COUNT_N[7:0]       | ABN_COUNT_N[7:0]       | ABN_COUNT_N[7:0]       | ABN_COUNT_N[7:0]       | ABN_COUNT_N[7:0]       | ABN_COUNT_N[7:0]       |
-| 0x0A6 MCC_ABN_PHI_E_ OFFSET |                        |                        |                        |                        |                        |                        |                        |                        |
+| ADDRESS & NAME | FIELDS | FIELDS | LSB (BOTTOM | RIGHT) |  |  |  |  |
+| - | - | - | - | - | - | - | - | - |
+| 0x0A2 |  |  |  |  |  |  |  |  |
+| 0x0A2 | ABN_CPR[23:16] | ABN_CPR[23:16] | ABN_CPR[23:16] | ABN_CPR[23:16] | ABN_CPR[23:16] | ABN_CPR[23:16] | ABN_CPR[23:16] | ABN_CPR[23:16] |
+| 0x0A2 | ABN_CPR[15:8] | ABN_CPR[15:8] | ABN_CPR[15:8] | ABN_CPR[15:8] | ABN_CPR[15:8] | ABN_CPR[15:8] | ABN_CPR[15:8] | ABN_CPR[15:8] |
+| 0x0A2 | ABN_CPR[7:0] | ABN_CPR[7:0] | ABN_CPR[7:0] | ABN_CPR[7:0] | ABN_CPR[7:0] | ABN_CPR[7:0] | ABN_CPR[7:0] | ABN_CPR[7:0] |
+| 0x0A3 MCC_ABN_CPR_INV | ABN_CPR_INV[31:24] | ABN_CPR_INV[31:24] | ABN_CPR_INV[31:24] | ABN_CPR_INV[31:24] | ABN_CPR_INV[31:24] | ABN_CPR_INV[31:24] | ABN_CPR_INV[31:24] | ABN_CPR_INV[31:24] |
+| 0x0A3 MCC_ABN_CPR_INV | ABN_CPR_INV[23:16] | ABN_CPR_INV[23:16] | ABN_CPR_INV[23:16] | ABN_CPR_INV[23:16] | ABN_CPR_INV[23:16] | ABN_CPR_INV[23:16] | ABN_CPR_INV[23:16] | ABN_CPR_INV[23:16] |
+| 0x0A3 MCC_ABN_CPR_INV | ABN_CPR_INV[15:8] | ABN_CPR_INV[15:8] | ABN_CPR_INV[15:8] | ABN_CPR_INV[15:8] | ABN_CPR_INV[15:8] | ABN_CPR_INV[15:8] | ABN_CPR_INV[15:8] | ABN_CPR_INV[15:8] |
+| 0x0A3 MCC_ABN_CPR_INV | ABN_CPR_INV[7:0] | ABN_CPR_INV[7:0] | ABN_CPR_INV[7:0] | ABN_CPR_INV[7:0] | ABN_CPR_INV[7:0] | ABN_CPR_INV[7:0] | ABN_CPR_INV[7:0] | ABN_CPR_INV[7:0] |
+| 0x0A4 MCC_ABN_COUNT |  |  |  |  |  |  |  |  |
+| 0x0A4 MCC_ABN_COUNT | ABN_COUNT[23:16] | ABN_COUNT[23:16] | ABN_COUNT[23:16] | ABN_COUNT[23:16] | ABN_COUNT[23:16] | ABN_COUNT[23:16] | ABN_COUNT[23:16] | ABN_COUNT[23:16] |
+| 0x0A4 MCC_ABN_COUNT | ABN_COUNT[15:8] | ABN_COUNT[15:8] | ABN_COUNT[15:8] | ABN_COUNT[15:8] | ABN_COUNT[15:8] | ABN_COUNT[15:8] | ABN_COUNT[15:8] | ABN_COUNT[15:8] |
+| 0x0A4 MCC_ABN_COUNT | ABN_COUNT[7:0] | ABN_COUNT[7:0] | ABN_COUNT[7:0] | ABN_COUNT[7:0] | ABN_COUNT[7:0] | ABN_COUNT[7:0] | ABN_COUNT[7:0] | ABN_COUNT[7:0] |
+| 0x0A5 MCC_ABN_COUNT_N |  |  |  |  |  |  |  |  |
+| 0x0A5 MCC_ABN_COUNT_N | ABN_COUNT_N[23:16] | ABN_COUNT_N[23:16] | ABN_COUNT_N[23:16] | ABN_COUNT_N[23:16] | ABN_COUNT_N[23:16] | ABN_COUNT_N[23:16] | ABN_COUNT_N[23:16] | ABN_COUNT_N[23:16] |
+| 0x0A5 MCC_ABN_COUNT_N | ABN_COUNT_N[15:8] | ABN_COUNT_N[15:8] | ABN_COUNT_N[15:8] | ABN_COUNT_N[15:8] | ABN_COUNT_N[15:8] | ABN_COUNT_N[15:8] | ABN_COUNT_N[15:8] | ABN_COUNT_N[15:8] |
+| 0x0A5 MCC_ABN_COUNT_N | ABN_COUNT_N[7:0] | ABN_COUNT_N[7:0] | ABN_COUNT_N[7:0] | ABN_COUNT_N[7:0] | ABN_COUNT_N[7:0] | ABN_COUNT_N[7:0] | ABN_COUNT_N[7:0] | ABN_COUNT_N[7:0] |
+| 0x0A6 MCC_ABN_PHI_E_ OFFSET |  |  |  |  |  |  |  |  |
 | 0x0A6 MCC_ABN_PHI_E_ OFFSET | ABN_PHI_E_OFFSET[15:8] | ABN_PHI_E_OFFSET[15:8] | ABN_PHI_E_OFFSET[15:8] | ABN_PHI_E_OFFSET[15:8] | ABN_PHI_E_OFFSET[15:8] | ABN_PHI_E_OFFSET[15:8] | ABN_PHI_E_OFFSET[15:8] | ABN_PHI_E_OFFSET[15:8] |
-| 0x0A6 MCC_ABN_PHI_E_ OFFSET | ABN_PHI_E_OFFSET[7:0]  | ABN_PHI_E_OFFSET[7:0]  | ABN_PHI_E_OFFSET[7:0]  | ABN_PHI_E_OFFSET[7:0]  | ABN_PHI_E_OFFSET[7:0]  | ABN_PHI_E_OFFSET[7:0]  | ABN_PHI_E_OFFSET[7:0]  | ABN_PHI_E_OFFSET[7:0]  |
-| 0x0C0 MCC_HALL_MODE         |                        |                        |                        |                        |                        |                        |                        |                        |
-| 0x0C0 MCC_HALL_MODE         | FILTER                 | FILTER                 | FILTER                 | FILTER                 | FILTER                 | FILTER                 | FILTER                 | FILTER                 |
-| 0x0C0 MCC_HALL_MODE         |                        | ORDER                  | EXTRAPOL ATION         | POLARITY               |                        |                        |                        |                        |
-| 0x0C1                       |                        |                        |                        |                        |                        |                        |                        |                        |
-| MCC_HALL_DPHI_MAX           | HALL_DPHI_MAX[15:8]    | HALL_DPHI_MAX[15:8]    | HALL_DPHI_MAX[15:8]    | HALL_DPHI_MAX[15:8]    | HALL_DPHI_MAX[15:8]    | HALL_DPHI_MAX[15:8]    | HALL_DPHI_MAX[15:8]    | HALL_DPHI_MAX[15:8]    |
-| MCC_HALL_DPHI_MAX           | HALL_DPHI_MAX[7:0]     | HALL_DPHI_MAX[7:0]     | HALL_DPHI_MAX[7:0]     | HALL_DPHI_MAX[7:0]     | HALL_DPHI_MAX[7:0]     | HALL_DPHI_MAX[7:0]     | HALL_DPHI_MAX[7:0]     | HALL_DPHI_MAX[7:0]     |
+| 0x0A6 MCC_ABN_PHI_E_ OFFSET | ABN_PHI_E_OFFSET[7:0] | ABN_PHI_E_OFFSET[7:0] | ABN_PHI_E_OFFSET[7:0] | ABN_PHI_E_OFFSET[7:0] | ABN_PHI_E_OFFSET[7:0] | ABN_PHI_E_OFFSET[7:0] | ABN_PHI_E_OFFSET[7:0] | ABN_PHI_E_OFFSET[7:0] |
+| 0x0C0 MCC_HALL_MODE |  |  |  |  |  |  |  |  |
+| 0x0C0 MCC_HALL_MODE | FILTER | FILTER | FILTER | FILTER | FILTER | FILTER | FILTER | FILTER |
+| 0x0C0 MCC_HALL_MODE |  | ORDER | EXTRAPOL ATION | POLARITY |  |  |  |  |
+| 0x0C1 |  |  |  |  |  |  |  |  |
+| MCC_HALL_DPHI_MAX | HALL_DPHI_MAX[15:8] | HALL_DPHI_MAX[15:8] | HALL_DPHI_MAX[15:8] | HALL_DPHI_MAX[15:8] | HALL_DPHI_MAX[15:8] | HALL_DPHI_MAX[15:8] | HALL_DPHI_MAX[15:8] | HALL_DPHI_MAX[15:8] |
+| MCC_HALL_DPHI_MAX | HALL_DPHI_MAX[7:0] | HALL_DPHI_MAX[7:0] | HALL_DPHI_MAX[7:0] | HALL_DPHI_MAX[7:0] | HALL_DPHI_MAX[7:0] | HALL_DPHI_MAX[7:0] | HALL_DPHI_MAX[7:0] | HALL_DPHI_MAX[7:0] |
 
-| ADDRESS & NAME                      | FIELDS                                                  | FIELDS                                                  | MSB (TOP LEFT) TO LSB                                   | MSB (TOP LEFT) TO LSB                                   | MSB (TOP LEFT) TO LSB                                   | MSB (TOP LEFT) TO LSB                                   |                                                         |                                                         |
-|-------------------------------------|---------------------------------------------------------|---------------------------------------------------------|---------------------------------------------------------|---------------------------------------------------------|---------------------------------------------------------|---------------------------------------------------------|---------------------------------------------------------|---------------------------------------------------------|
-| 0x0C2                               |                                                         |                                                         |                                                         |                                                         |                                                         |                                                         |                                                         |                                                         |
-| MCC_HALL_PHI_E_ OFFSET              |                                                         |                                                         |                                                         |                                                         |                                                         |                                                         |                                                         |                                                         |
-|                                     | HALL_PHI_E_OFFSET[15:8]                                 | HALL_PHI_E_OFFSET[15:8]                                 | HALL_PHI_E_OFFSET[15:8]                                 | HALL_PHI_E_OFFSET[15:8]                                 | HALL_PHI_E_OFFSET[15:8]                                 | HALL_PHI_E_OFFSET[15:8]                                 | HALL_PHI_E_OFFSET[15:8]                                 | HALL_PHI_E_OFFSET[15:8]                                 |
-|                                     | HALL_PHI_E_OFFSET[7:0]                                  | HALL_PHI_E_OFFSET[7:0]                                  | HALL_PHI_E_OFFSET[7:0]                                  | HALL_PHI_E_OFFSET[7:0]                                  | HALL_PHI_E_OFFSET[7:0]                                  | HALL_PHI_E_OFFSET[7:0]                                  | HALL_PHI_E_OFFSET[7:0]                                  | HALL_PHI_E_OFFSET[7:0]                                  |
-| 0x0C3                               |                                                         |                                                         |                                                         |                                                         |                                                         |                                                         |                                                         |                                                         |
-| MCC_HALL_COUNT                      | HALL_COUNT[15:8]                                        | HALL_COUNT[15:8]                                        | HALL_COUNT[15:8]                                        | HALL_COUNT[15:8]                                        | HALL_COUNT[15:8]                                        | HALL_COUNT[15:8]                                        | HALL_COUNT[15:8]                                        | HALL_COUNT[15:8]                                        |
-|                                     | HALL_COUNT[7:0]                                         | HALL_COUNT[7:0]                                         | HALL_COUNT[7:0]                                         | HALL_COUNT[7:0]                                         | HALL_COUNT[7:0]                                         | HALL_COUNT[7:0]                                         | HALL_COUNT[7:0]                                         | HALL_COUNT[7:0]                                         |
-| 0x0C4 MCC_HALL_PHI_E_ E             | PHI_E_EXTRAPOLATED[15:8]                                | PHI_E_EXTRAPOLATED[15:8]                                | PHI_E_EXTRAPOLATED[15:8]                                | PHI_E_EXTRAPOLATED[15:8]                                | PHI_E_EXTRAPOLATED[15:8]                                | PHI_E_EXTRAPOLATED[15:8]                                | PHI_E_EXTRAPOLATED[15:8]                                | PHI_E_EXTRAPOLATED[15:8]                                |
-| EXTRAPOLATED_PHI_                   | PHI_E_EXTRAPOLATED[7:0]                                 | PHI_E_EXTRAPOLATED[7:0]                                 | PHI_E_EXTRAPOLATED[7:0]                                 | PHI_E_EXTRAPOLATED[7:0]                                 | PHI_E_EXTRAPOLATED[7:0]                                 | PHI_E_EXTRAPOLATED[7:0]                                 | PHI_E_EXTRAPOLATED[7:0]                                 | PHI_E_EXTRAPOLATED[7:0]                                 |
-|                                     | PHI_E[15:8]                                             | PHI_E[15:8]                                             | PHI_E[15:8]                                             | PHI_E[15:8]                                             | PHI_E[15:8]                                             | PHI_E[15:8]                                             | PHI_E[15:8]                                             | PHI_E[15:8]                                             |
-|                                     | PHI_E[7:0]                                              | PHI_E[7:0]                                              | PHI_E[7:0]                                              | PHI_E[7:0]                                              | PHI_E[7:0]                                              | PHI_E[7:0]                                              | PHI_E[7:0]                                              | PHI_E[7:0]                                              |
-| 0x0C5 MCC_HALL_POSITION_            | POSITION_060[15:8] POSITION_000[15:8]                   | POSITION_060[15:8] POSITION_000[15:8]                   | POSITION_060[15:8] POSITION_000[15:8]                   | POSITION_060[15:8] POSITION_000[15:8]                   | POSITION_060[15:8] POSITION_000[15:8]                   | POSITION_060[15:8] POSITION_000[15:8]                   | POSITION_060[15:8] POSITION_000[15:8]                   | POSITION_060[15:8] POSITION_000[15:8]                   |
-|                                     | POSITION_060[7:0]                                       | POSITION_060[7:0]                                       | POSITION_060[7:0]                                       | POSITION_060[7:0]                                       | POSITION_060[7:0]                                       | POSITION_060[7:0]                                       | POSITION_060[7:0]                                       | POSITION_060[7:0]                                       |
-|                                     | POSITION_000[7:0]                                       | POSITION_000[7:0]                                       | POSITION_000[7:0]                                       | POSITION_000[7:0]                                       | POSITION_000[7:0]                                       | POSITION_000[7:0]                                       | POSITION_000[7:0]                                       | POSITION_000[7:0]                                       |
-| 0x0C6                               | POSITION_180[15:8] POSITION_180[7:0] POSITION_120[15:8] | POSITION_180[15:8] POSITION_180[7:0] POSITION_120[15:8] | POSITION_180[15:8] POSITION_180[7:0] POSITION_120[15:8] | POSITION_180[15:8] POSITION_180[7:0] POSITION_120[15:8] | POSITION_180[15:8] POSITION_180[7:0] POSITION_120[15:8] | POSITION_180[15:8] POSITION_180[7:0] POSITION_120[15:8] | POSITION_180[15:8] POSITION_180[7:0] POSITION_120[15:8] | POSITION_180[15:8] POSITION_180[7:0] POSITION_120[15:8] |
-| MCC_HALL_POSITION_ 180_POSITION_120 |                                                         |                                                         |                                                         |                                                         |                                                         |                                                         |                                                         |                                                         |
-| 0x0C7 MCC_HALL_POSITION_            | POSITION_300[7:0]                                       |                                                         |                                                         |                                                         |                                                         |                                                         |                                                         |                                                         |
-| 300_POSITION_240                    | POSITION_240[15:8]                                      |                                                         |                                                         |                                                         |                                                         |                                                         |                                                         |                                                         |
-| 0x0E0 MCC_BIQUAD_V_A_1              |                                                         |                                                         |                                                         |                                                         |                                                         |                                                         |                                                         |                                                         |
-|                                     | BIQUAD_V_A_1[23:16]                                     | BIQUAD_V_A_1[7:0]                                       |                                                         |                                                         |                                                         |                                                         |                                                         |                                                         |
-|                                     | BIQUAD_V_A_1[15:8]                                      | BIQUAD_V_A_1[15:8]                                      | BIQUAD_V_A_1[15:8]                                      | BIQUAD_V_A_1[15:8]                                      | BIQUAD_V_A_1[15:8]                                      | BIQUAD_V_A_1[15:8]                                      | BIQUAD_V_A_1[15:8]                                      | BIQUAD_V_A_1[15:8]                                      |
-| 0x0E1 MCC_BIQUAD_V_A_2              | BIQUAD_V_A_2[23:16]                                     |                                                         |                                                         |                                                         |                                                         |                                                         |                                                         |                                                         |
-|                                     | BIQUAD_V_A_2[15:8]                                      | BIQUAD_V_A_2[15:8]                                      | BIQUAD_V_A_2[15:8]                                      | BIQUAD_V_A_2[15:8]                                      | BIQUAD_V_A_2[15:8]                                      | BIQUAD_V_A_2[15:8]                                      | BIQUAD_V_A_2[15:8]                                      | BIQUAD_V_A_2[15:8]                                      |
-|                                     | BIQUAD_V_A_2[7:0]                                       |                                                         |                                                         |                                                         |                                                         |                                                         |                                                         |                                                         |
-
-## Reference Manual
-
-## TMC9660 Register Mode
-
-| ADDRESS &                  | FIELDS                                 | FIELDS                                 | (BOTTOM RIGHT)                         | NAME                                   | NAME                                   | NAME                                   |                                        |                                        |
-|----------------------------|----------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|
-| 0x0E2 MCC_BIQUAD_V_B_0     |                                        |                                        |                                        |                                        |                                        |                                        |                                        |                                        |
-| 0x0E2 MCC_BIQUAD_V_B_0     | BIQUAD_V_B_0[23:16]                    | BIQUAD_V_B_0[23:16]                    | BIQUAD_V_B_0[23:16]                    | BIQUAD_V_B_0[23:16]                    | BIQUAD_V_B_0[23:16]                    | BIQUAD_V_B_0[23:16]                    | BIQUAD_V_B_0[23:16]                    | BIQUAD_V_B_0[23:16]                    |
-| 0x0E2 MCC_BIQUAD_V_B_0     | BIQUAD_V_B_0[15:8]                     | BIQUAD_V_B_0[15:8]                     | BIQUAD_V_B_0[15:8]                     | BIQUAD_V_B_0[15:8]                     | BIQUAD_V_B_0[15:8]                     | BIQUAD_V_B_0[15:8]                     | BIQUAD_V_B_0[15:8]                     | BIQUAD_V_B_0[15:8]                     |
-| 0x0E2 MCC_BIQUAD_V_B_0     | BIQUAD_V_B_0[7:0]                      | BIQUAD_V_B_0[7:0]                      | BIQUAD_V_B_0[7:0]                      | BIQUAD_V_B_0[7:0]                      | BIQUAD_V_B_0[7:0]                      | BIQUAD_V_B_0[7:0]                      | BIQUAD_V_B_0[7:0]                      | BIQUAD_V_B_0[7:0]                      |
-| 0x0E3 MCC_BIQUAD_V_B_1     |                                        |                                        |                                        |                                        |                                        |                                        |                                        |                                        |
-| 0x0E3 MCC_BIQUAD_V_B_1     | BIQUAD_V_B_1[23:16]                    | BIQUAD_V_B_1[23:16]                    | BIQUAD_V_B_1[23:16]                    | BIQUAD_V_B_1[23:16]                    | BIQUAD_V_B_1[23:16]                    | BIQUAD_V_B_1[23:16]                    | BIQUAD_V_B_1[23:16]                    | BIQUAD_V_B_1[23:16]                    |
-| 0x0E3 MCC_BIQUAD_V_B_1     | BIQUAD_V_B_1[15:8]                     | BIQUAD_V_B_1[15:8]                     | BIQUAD_V_B_1[15:8]                     | BIQUAD_V_B_1[15:8]                     | BIQUAD_V_B_1[15:8]                     | BIQUAD_V_B_1[15:8]                     | BIQUAD_V_B_1[15:8]                     | BIQUAD_V_B_1[15:8]                     |
-| 0x0E3 MCC_BIQUAD_V_B_1     | BIQUAD_V_B_1[7:0]                      | BIQUAD_V_B_1[7:0]                      | BIQUAD_V_B_1[7:0]                      | BIQUAD_V_B_1[7:0]                      | BIQUAD_V_B_1[7:0]                      | BIQUAD_V_B_1[7:0]                      | BIQUAD_V_B_1[7:0]                      | BIQUAD_V_B_1[7:0]                      |
-| 0x0E4 MCC_BIQUAD_V_B_2     |                                        |                                        |                                        |                                        |                                        |                                        |                                        |                                        |
-| 0x0E4 MCC_BIQUAD_V_B_2     | BIQUAD_V_B_2[23:16]                    | BIQUAD_V_B_2[23:16]                    | BIQUAD_V_B_2[23:16]                    | BIQUAD_V_B_2[23:16]                    | BIQUAD_V_B_2[23:16]                    | BIQUAD_V_B_2[23:16]                    | BIQUAD_V_B_2[23:16]                    | BIQUAD_V_B_2[23:16]                    |
-| 0x0E4 MCC_BIQUAD_V_B_2     | BIQUAD_V_B_2[15:8]                     | BIQUAD_V_B_2[15:8]                     | BIQUAD_V_B_2[15:8]                     | BIQUAD_V_B_2[15:8]                     | BIQUAD_V_B_2[15:8]                     | BIQUAD_V_B_2[15:8]                     | BIQUAD_V_B_2[15:8]                     | BIQUAD_V_B_2[15:8]                     |
-| 0x0E4 MCC_BIQUAD_V_B_2     | BIQUAD_V_B_2[7:0]                      | BIQUAD_V_B_2[7:0]                      | BIQUAD_V_B_2[7:0]                      | BIQUAD_V_B_2[7:0]                      | BIQUAD_V_B_2[7:0]                      | BIQUAD_V_B_2[7:0]                      | BIQUAD_V_B_2[7:0]                      | BIQUAD_V_B_2[7:0]                      |
-| 0x0E5 MCC_BIQUAD_V_ ENABLE |                                        |                                        |                                        |                                        |                                        |                                        |                                        |                                        |
-| 0x0E5 MCC_BIQUAD_V_ ENABLE |                                        |                                        | BIQUAD_V_ ENABLE                       |                                        |                                        |                                        |                                        |                                        |
-| 0x0E6 MCC_BIQUAD_T_A_1     |                                        |                                        |                                        |                                        |                                        |                                        |                                        |                                        |
-| 0x0E6 MCC_BIQUAD_T_A_1     | BIQUAD_T_A_1[23:16]                    | BIQUAD_T_A_1[23:16]                    | BIQUAD_T_A_1[23:16]                    | BIQUAD_T_A_1[23:16]                    | BIQUAD_T_A_1[23:16]                    | BIQUAD_T_A_1[23:16]                    | BIQUAD_T_A_1[23:16]                    | BIQUAD_T_A_1[23:16]                    |
-| 0x0E6 MCC_BIQUAD_T_A_1     | BIQUAD_T_A_1[15:8]                     | BIQUAD_T_A_1[15:8]                     | BIQUAD_T_A_1[15:8]                     | BIQUAD_T_A_1[15:8]                     | BIQUAD_T_A_1[15:8]                     | BIQUAD_T_A_1[15:8]                     | BIQUAD_T_A_1[15:8]                     | BIQUAD_T_A_1[15:8]                     |
-| 0x0E6 MCC_BIQUAD_T_A_1     | BIQUAD_T_A_1[7:0]                      | BIQUAD_T_A_1[7:0]                      | BIQUAD_T_A_1[7:0]                      | BIQUAD_T_A_1[7:0]                      | BIQUAD_T_A_1[7:0]                      | BIQUAD_T_A_1[7:0]                      | BIQUAD_T_A_1[7:0]                      | BIQUAD_T_A_1[7:0]                      |
-| 0x0E7 MCC_BIQUAD_T_A_2     |                                        |                                        |                                        |                                        |                                        |                                        |                                        |                                        |
-| 0x0E7 MCC_BIQUAD_T_A_2     | BIQUAD_T_A_2[23:16]                    | BIQUAD_T_A_2[23:16]                    | BIQUAD_T_A_2[23:16]                    | BIQUAD_T_A_2[23:16]                    | BIQUAD_T_A_2[23:16]                    | BIQUAD_T_A_2[23:16]                    | BIQUAD_T_A_2[23:16]                    | BIQUAD_T_A_2[23:16]                    |
-| 0x0E7 MCC_BIQUAD_T_A_2     | BIQUAD_T_A_2[7:0]                      | BIQUAD_T_A_2[7:0]                      | BIQUAD_T_A_2[7:0]                      | BIQUAD_T_A_2[7:0]                      | BIQUAD_T_A_2[7:0]                      | BIQUAD_T_A_2[7:0]                      | BIQUAD_T_A_2[7:0]                      | BIQUAD_T_A_2[7:0]                      |
-| 0x0E8 MCC_BIQUAD_T_B_0     |                                        |                                        |                                        |                                        |                                        |                                        |                                        |                                        |
-| 0x0E8 MCC_BIQUAD_T_B_0     | BIQUAD_T_B_0[23:16] BIQUAD_T_B_0[15:8] | BIQUAD_T_B_0[23:16] BIQUAD_T_B_0[15:8] | BIQUAD_T_B_0[23:16] BIQUAD_T_B_0[15:8] | BIQUAD_T_B_0[23:16] BIQUAD_T_B_0[15:8] | BIQUAD_T_B_0[23:16] BIQUAD_T_B_0[15:8] | BIQUAD_T_B_0[23:16] BIQUAD_T_B_0[15:8] | BIQUAD_T_B_0[23:16] BIQUAD_T_B_0[15:8] | BIQUAD_T_B_0[23:16] BIQUAD_T_B_0[15:8] |
-| 0x0E8 MCC_BIQUAD_T_B_0     | BIQUAD_T_B_0[7:0]                      | BIQUAD_T_B_0[7:0]                      | BIQUAD_T_B_0[7:0]                      | BIQUAD_T_B_0[7:0]                      | BIQUAD_T_B_0[7:0]                      | BIQUAD_T_B_0[7:0]                      | BIQUAD_T_B_0[7:0]                      | BIQUAD_T_B_0[7:0]                      |
+| ADDRESS & NAME | FIELDS | FIELDS | MSB (TOP LEFT) TO LSB | MSB (TOP LEFT) TO LSB | MSB (TOP LEFT) TO LSB | MSB (TOP LEFT) TO LSB |  |  |
+| - | - | - | - | - | - | - | - | - |
+| 0x0C2 |  |  |  |  |  |  |  |  |
+| MCC_HALL_PHI_E_ OFFSET |  |  |  |  |  |  |  |  |
+|  | HALL_PHI_E_OFFSET[15:8] | HALL_PHI_E_OFFSET[15:8] | HALL_PHI_E_OFFSET[15:8] | HALL_PHI_E_OFFSET[15:8] | HALL_PHI_E_OFFSET[15:8] | HALL_PHI_E_OFFSET[15:8] | HALL_PHI_E_OFFSET[15:8] | HALL_PHI_E_OFFSET[15:8] |
+|  | HALL_PHI_E_OFFSET[7:0] | HALL_PHI_E_OFFSET[7:0] | HALL_PHI_E_OFFSET[7:0] | HALL_PHI_E_OFFSET[7:0] | HALL_PHI_E_OFFSET[7:0] | HALL_PHI_E_OFFSET[7:0] | HALL_PHI_E_OFFSET[7:0] | HALL_PHI_E_OFFSET[7:0] |
+| 0x0C3 |  |  |  |  |  |  |  |  |
+| MCC_HALL_COUNT | HALL_COUNT[15:8] | HALL_COUNT[15:8] | HALL_COUNT[15:8] | HALL_COUNT[15:8] | HALL_COUNT[15:8] | HALL_COUNT[15:8] | HALL_COUNT[15:8] | HALL_COUNT[15:8] |
+|  | HALL_COUNT[7:0] | HALL_COUNT[7:0] | HALL_COUNT[7:0] | HALL_COUNT[7:0] | HALL_COUNT[7:0] | HALL_COUNT[7:0] | HALL_COUNT[7:0] | HALL_COUNT[7:0] |
+| 0x0C4 MCC_HALL_PHI_E_ E | PHI_E_EXTRAPOLATED[15:8] | PHI_E_EXTRAPOLATED[15:8] | PHI_E_EXTRAPOLATED[15:8] | PHI_E_EXTRAPOLATED[15:8] | PHI_E_EXTRAPOLATED[15:8] | PHI_E_EXTRAPOLATED[15:8] | PHI_E_EXTRAPOLATED[15:8] | PHI_E_EXTRAPOLATED[15:8] |
+| EXTRAPOLATED_PHI_ | PHI_E_EXTRAPOLATED[7:0] | PHI_E_EXTRAPOLATED[7:0] | PHI_E_EXTRAPOLATED[7:0] | PHI_E_EXTRAPOLATED[7:0] | PHI_E_EXTRAPOLATED[7:0] | PHI_E_EXTRAPOLATED[7:0] | PHI_E_EXTRAPOLATED[7:0] | PHI_E_EXTRAPOLATED[7:0] |
+|  | PHI_E[15:8] | PHI_E[15:8] | PHI_E[15:8] | PHI_E[15:8] | PHI_E[15:8] | PHI_E[15:8] | PHI_E[15:8] | PHI_E[15:8] |
+|  | PHI_E[7:0] | PHI_E[7:0] | PHI_E[7:0] | PHI_E[7:0] | PHI_E[7:0] | PHI_E[7:0] | PHI_E[7:0] | PHI_E[7:0] |
+| 0x0C5 MCC_HALL_POSITION_ | POSITION_060[15:8] POSITION_000[15:8] | POSITION_060[15:8] POSITION_000[15:8] | POSITION_060[15:8] POSITION_000[15:8] | POSITION_060[15:8] POSITION_000[15:8] | POSITION_060[15:8] POSITION_000[15:8] | POSITION_060[15:8] POSITION_000[15:8] | POSITION_060[15:8] POSITION_000[15:8] | POSITION_060[15:8] POSITION_000[15:8] |
+|  | POSITION_060[7:0] | POSITION_060[7:0] | POSITION_060[7:0] | POSITION_060[7:0] | POSITION_060[7:0] | POSITION_060[7:0] | POSITION_060[7:0] | POSITION_060[7:0] |
+|  | POSITION_000[7:0] | POSITION_000[7:0] | POSITION_000[7:0] | POSITION_000[7:0] | POSITION_000[7:0] | POSITION_000[7:0] | POSITION_000[7:0] | POSITION_000[7:0] |
+| 0x0C6 | POSITION_180[15:8] POSITION_180[7:0] POSITION_120[15:8] | POSITION_180[15:8] POSITION_180[7:0] POSITION_120[15:8] | POSITION_180[15:8] POSITION_180[7:0] POSITION_120[15:8] | POSITION_180[15:8] POSITION_180[7:0] POSITION_120[15:8] | POSITION_180[15:8] POSITION_180[7:0] POSITION_120[15:8] | POSITION_180[15:8] POSITION_180[7:0] POSITION_120[15:8] | POSITION_180[15:8] POSITION_180[7:0] POSITION_120[15:8] | POSITION_180[15:8] POSITION_180[7:0] POSITION_120[15:8] |
+| MCC_HALL_POSITION_ 180_POSITION_120 |  |  |  |  |  |  |  |  |
+| 0x0C7 MCC_HALL_POSITION_ | POSITION_300[7:0] |  |  |  |  |  |  |  |
+| 300_POSITION_240 | POSITION_240[15:8] |  |  |  |  |  |  |  |
+| 0x0E0 MCC_BIQUAD_V_A_1 |  |  |  |  |  |  |  |  |
+|  | BIQUAD_V_A_1[23:16] | BIQUAD_V_A_1[7:0] |  |  |  |  |  |  |
+|  | BIQUAD_V_A_1[15:8] | BIQUAD_V_A_1[15:8] | BIQUAD_V_A_1[15:8] | BIQUAD_V_A_1[15:8] | BIQUAD_V_A_1[15:8] | BIQUAD_V_A_1[15:8] | BIQUAD_V_A_1[15:8] | BIQUAD_V_A_1[15:8] |
+| 0x0E1 MCC_BIQUAD_V_A_2 | BIQUAD_V_A_2[23:16] |  |  |  |  |  |  |  |
+|  | BIQUAD_V_A_2[15:8] | BIQUAD_V_A_2[15:8] | BIQUAD_V_A_2[15:8] | BIQUAD_V_A_2[15:8] | BIQUAD_V_A_2[15:8] | BIQUAD_V_A_2[15:8] | BIQUAD_V_A_2[15:8] | BIQUAD_V_A_2[15:8] |
+|  | BIQUAD_V_A_2[7:0] |  |  |  |  |  |  |  |
 
 ## Reference Manual
 
 ## TMC9660 Register Mode
 
-| ADDRESS & NAME                               | FIELDS                                                             | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)                               | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)                               | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)                               | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)                               |                                                                    |                                                                    |                                                                    |
-|----------------------------------------------|--------------------------------------------------------------------|--------------------------------------------------------------------|--------------------------------------------------------------------|--------------------------------------------------------------------|--------------------------------------------------------------------|--------------------------------------------------------------------|--------------------------------------------------------------------|--------------------------------------------------------------------|
-| 0x0E9                                        |                                                                    |                                                                    |                                                                    |                                                                    |                                                                    |                                                                    |                                                                    |                                                                    |
-| 0x0E9                                        | BIQUAD_T_B_1[23:16]                                                | BIQUAD_T_B_1[23:16]                                                | BIQUAD_T_B_1[23:16]                                                | BIQUAD_T_B_1[23:16]                                                | BIQUAD_T_B_1[23:16]                                                | BIQUAD_T_B_1[23:16]                                                | BIQUAD_T_B_1[23:16]                                                | BIQUAD_T_B_1[23:16]                                                |
-| MCC_BIQUAD_T_B_1                             | BIQUAD_T_B_1[15:8]                                                 | BIQUAD_T_B_1[15:8]                                                 | BIQUAD_T_B_1[15:8]                                                 | BIQUAD_T_B_1[15:8]                                                 | BIQUAD_T_B_1[15:8]                                                 | BIQUAD_T_B_1[15:8]                                                 | BIQUAD_T_B_1[15:8]                                                 | BIQUAD_T_B_1[15:8]                                                 |
-| MCC_BIQUAD_T_B_1                             | BIQUAD_T_B_1[7:0]                                                  | BIQUAD_T_B_1[7:0]                                                  | BIQUAD_T_B_1[7:0]                                                  | BIQUAD_T_B_1[7:0]                                                  | BIQUAD_T_B_1[7:0]                                                  | BIQUAD_T_B_1[7:0]                                                  | BIQUAD_T_B_1[7:0]                                                  | BIQUAD_T_B_1[7:0]                                                  |
-| 0x0EA MCC_BIQUAD_T_B_2                       |                                                                    |                                                                    |                                                                    |                                                                    |                                                                    |                                                                    |                                                                    |                                                                    |
-| 0x0EA MCC_BIQUAD_T_B_2                       | BIQUAD_T_B_2[23:16]                                                | BIQUAD_T_B_2[23:16]                                                | BIQUAD_T_B_2[23:16]                                                | BIQUAD_T_B_2[23:16]                                                | BIQUAD_T_B_2[23:16]                                                | BIQUAD_T_B_2[23:16]                                                | BIQUAD_T_B_2[23:16]                                                | BIQUAD_T_B_2[23:16]                                                |
-| 0x0EA MCC_BIQUAD_T_B_2                       | BIQUAD_T_B_2[15:8]                                                 | BIQUAD_T_B_2[15:8]                                                 | BIQUAD_T_B_2[15:8]                                                 | BIQUAD_T_B_2[15:8]                                                 | BIQUAD_T_B_2[15:8]                                                 | BIQUAD_T_B_2[15:8]                                                 | BIQUAD_T_B_2[15:8]                                                 | BIQUAD_T_B_2[15:8]                                                 |
-| 0x0EA MCC_BIQUAD_T_B_2                       | BIQUAD_T_B_2[7:0]                                                  | BIQUAD_T_B_2[7:0]                                                  | BIQUAD_T_B_2[7:0]                                                  | BIQUAD_T_B_2[7:0]                                                  | BIQUAD_T_B_2[7:0]                                                  | BIQUAD_T_B_2[7:0]                                                  | BIQUAD_T_B_2[7:0]                                                  | BIQUAD_T_B_2[7:0]                                                  |
-| 0x0EB ENABLE                                 |                                                                    |                                                                    |                                                                    |                                                                    |                                                                    |                                                                    |                                                                    |                                                                    |
-| MCC_BIQUAD_T_                                |                                                                    |                                                                    |                                                                    |                                                                    |                                                                    |                                                                    |                                                                    |                                                                    |
-| MCC_BIQUAD_T_                                |                                                                    |                                                                    | BIQUAD_T_ ENABLE                                                   |                                                                    |                                                                    |                                                                    |                                                                    |                                                                    |
-| 0x100                                        |                                                                    |                                                                    |                                                                    |                                                                    |                                                                    |                                                                    |                                                                    |                                                                    |
-| 0x100                                        | MOVING_AVRG_FILTER_SAMPLES METER_TYPE METER_ SYNC_ PULSE SELECTION | MOVING_AVRG_FILTER_SAMPLES METER_TYPE METER_ SYNC_ PULSE SELECTION | MOVING_AVRG_FILTER_SAMPLES METER_TYPE METER_ SYNC_ PULSE SELECTION | MOVING_AVRG_FILTER_SAMPLES METER_TYPE METER_ SYNC_ PULSE SELECTION | MOVING_AVRG_FILTER_SAMPLES METER_TYPE METER_ SYNC_ PULSE SELECTION | MOVING_AVRG_FILTER_SAMPLES METER_TYPE METER_ SYNC_ PULSE SELECTION | MOVING_AVRG_FILTER_SAMPLES METER_TYPE METER_ SYNC_ PULSE SELECTION | MOVING_AVRG_FILTER_SAMPLES METER_TYPE METER_ SYNC_ PULSE SELECTION |
-| 0x101 MCC_VELOCITY_                          |                                                                    |                                                                    |                                                                    |                                                                    |                                                                    |                                                                    |                                                                    |                                                                    |
-| 0x101 MCC_VELOCITY_                          | VELOCITY_SCALING[15:8]                                             | VELOCITY_SCALING[15:8]                                             | VELOCITY_SCALING[15:8]                                             | VELOCITY_SCALING[15:8]                                             | VELOCITY_SCALING[15:8]                                             | VELOCITY_SCALING[15:8]                                             | VELOCITY_SCALING[15:8]                                             | VELOCITY_SCALING[15:8]                                             |
-| 0x102 MCC_V_MIN_POS_ DEV_TIME_COUNTER_ LIMIT | V_MIN_POS_DEV[14:8]                                                | V_MIN_POS_DEV[14:8]                                                | V_MIN_POS_DEV[14:8]                                                | V_MIN_POS_DEV[14:8]                                                | V_MIN_POS_DEV[14:8]                                                | V_MIN_POS_DEV[14:8]                                                | V_MIN_POS_DEV[14:8]                                                | V_MIN_POS_DEV[14:8]                                                |
-| 0x102 MCC_V_MIN_POS_ DEV_TIME_COUNTER_ LIMIT | V_MIN_POS_DEV[7:0]                                                 | V_MIN_POS_DEV[7:0]                                                 | V_MIN_POS_DEV[7:0]                                                 | V_MIN_POS_DEV[7:0]                                                 | V_MIN_POS_DEV[7:0]                                                 | V_MIN_POS_DEV[7:0]                                                 | V_MIN_POS_DEV[7:0]                                                 | V_MIN_POS_DEV[7:0]                                                 |
-| 0x102 MCC_V_MIN_POS_ DEV_TIME_COUNTER_ LIMIT | TIME_COUNTER_LIMIT[7:0]                                            | TIME_COUNTER_LIMIT[7:0]                                            | TIME_COUNTER_LIMIT[7:0]                                            | TIME_COUNTER_LIMIT[7:0]                                            | TIME_COUNTER_LIMIT[7:0]                                            | TIME_COUNTER_LIMIT[7:0]                                            | TIME_COUNTER_LIMIT[7:0]                                            | TIME_COUNTER_LIMIT[7:0]                                            |
-| 0x103 MCC_MAX_VEL_ DEVIATION                 | MAX_VEL_DEVIATION[30:24]                                           | MAX_VEL_DEVIATION[30:24]                                           | MAX_VEL_DEVIATION[30:24]                                           | MAX_VEL_DEVIATION[30:24]                                           | MAX_VEL_DEVIATION[30:24]                                           | MAX_VEL_DEVIATION[30:24]                                           | MAX_VEL_DEVIATION[30:24]                                           | MAX_VEL_DEVIATION[30:24]                                           |
-| 0x103 MCC_MAX_VEL_ DEVIATION                 | MAX_VEL_DEVIATION[23:16]                                           | MAX_VEL_DEVIATION[23:16]                                           | MAX_VEL_DEVIATION[23:16]                                           | MAX_VEL_DEVIATION[23:16]                                           | MAX_VEL_DEVIATION[23:16]                                           | MAX_VEL_DEVIATION[23:16]                                           | MAX_VEL_DEVIATION[23:16]                                           | MAX_VEL_DEVIATION[23:16]                                           |
+| ADDRESS & | FIELDS | FIELDS | (BOTTOM RIGHT) | NAME | NAME | NAME |  |  |
+| - | - | - | - | - | - | - | - | - |
+| 0x0E2 MCC_BIQUAD_V_B_0 |  |  |  |  |  |  |  |  |
+| 0x0E2 MCC_BIQUAD_V_B_0 | BIQUAD_V_B_0[23:16] | BIQUAD_V_B_0[23:16] | BIQUAD_V_B_0[23:16] | BIQUAD_V_B_0[23:16] | BIQUAD_V_B_0[23:16] | BIQUAD_V_B_0[23:16] | BIQUAD_V_B_0[23:16] | BIQUAD_V_B_0[23:16] |
+| 0x0E2 MCC_BIQUAD_V_B_0 | BIQUAD_V_B_0[15:8] | BIQUAD_V_B_0[15:8] | BIQUAD_V_B_0[15:8] | BIQUAD_V_B_0[15:8] | BIQUAD_V_B_0[15:8] | BIQUAD_V_B_0[15:8] | BIQUAD_V_B_0[15:8] | BIQUAD_V_B_0[15:8] |
+| 0x0E2 MCC_BIQUAD_V_B_0 | BIQUAD_V_B_0[7:0] | BIQUAD_V_B_0[7:0] | BIQUAD_V_B_0[7:0] | BIQUAD_V_B_0[7:0] | BIQUAD_V_B_0[7:0] | BIQUAD_V_B_0[7:0] | BIQUAD_V_B_0[7:0] | BIQUAD_V_B_0[7:0] |
+| 0x0E3 MCC_BIQUAD_V_B_1 |  |  |  |  |  |  |  |  |
+| 0x0E3 MCC_BIQUAD_V_B_1 | BIQUAD_V_B_1[23:16] | BIQUAD_V_B_1[23:16] | BIQUAD_V_B_1[23:16] | BIQUAD_V_B_1[23:16] | BIQUAD_V_B_1[23:16] | BIQUAD_V_B_1[23:16] | BIQUAD_V_B_1[23:16] | BIQUAD_V_B_1[23:16] |
+| 0x0E3 MCC_BIQUAD_V_B_1 | BIQUAD_V_B_1[15:8] | BIQUAD_V_B_1[15:8] | BIQUAD_V_B_1[15:8] | BIQUAD_V_B_1[15:8] | BIQUAD_V_B_1[15:8] | BIQUAD_V_B_1[15:8] | BIQUAD_V_B_1[15:8] | BIQUAD_V_B_1[15:8] |
+| 0x0E3 MCC_BIQUAD_V_B_1 | BIQUAD_V_B_1[7:0] | BIQUAD_V_B_1[7:0] | BIQUAD_V_B_1[7:0] | BIQUAD_V_B_1[7:0] | BIQUAD_V_B_1[7:0] | BIQUAD_V_B_1[7:0] | BIQUAD_V_B_1[7:0] | BIQUAD_V_B_1[7:0] |
+| 0x0E4 MCC_BIQUAD_V_B_2 |  |  |  |  |  |  |  |  |
+| 0x0E4 MCC_BIQUAD_V_B_2 | BIQUAD_V_B_2[23:16] | BIQUAD_V_B_2[23:16] | BIQUAD_V_B_2[23:16] | BIQUAD_V_B_2[23:16] | BIQUAD_V_B_2[23:16] | BIQUAD_V_B_2[23:16] | BIQUAD_V_B_2[23:16] | BIQUAD_V_B_2[23:16] |
+| 0x0E4 MCC_BIQUAD_V_B_2 | BIQUAD_V_B_2[15:8] | BIQUAD_V_B_2[15:8] | BIQUAD_V_B_2[15:8] | BIQUAD_V_B_2[15:8] | BIQUAD_V_B_2[15:8] | BIQUAD_V_B_2[15:8] | BIQUAD_V_B_2[15:8] | BIQUAD_V_B_2[15:8] |
+| 0x0E4 MCC_BIQUAD_V_B_2 | BIQUAD_V_B_2[7:0] | BIQUAD_V_B_2[7:0] | BIQUAD_V_B_2[7:0] | BIQUAD_V_B_2[7:0] | BIQUAD_V_B_2[7:0] | BIQUAD_V_B_2[7:0] | BIQUAD_V_B_2[7:0] | BIQUAD_V_B_2[7:0] |
+| 0x0E5 MCC_BIQUAD_V_ ENABLE |  |  |  |  |  |  |  |  |
+| 0x0E5 MCC_BIQUAD_V_ ENABLE |  |  | BIQUAD_V_ ENABLE |  |  |  |  |  |
+| 0x0E6 MCC_BIQUAD_T_A_1 |  |  |  |  |  |  |  |  |
+| 0x0E6 MCC_BIQUAD_T_A_1 | BIQUAD_T_A_1[23:16] | BIQUAD_T_A_1[23:16] | BIQUAD_T_A_1[23:16] | BIQUAD_T_A_1[23:16] | BIQUAD_T_A_1[23:16] | BIQUAD_T_A_1[23:16] | BIQUAD_T_A_1[23:16] | BIQUAD_T_A_1[23:16] |
+| 0x0E6 MCC_BIQUAD_T_A_1 | BIQUAD_T_A_1[15:8] | BIQUAD_T_A_1[15:8] | BIQUAD_T_A_1[15:8] | BIQUAD_T_A_1[15:8] | BIQUAD_T_A_1[15:8] | BIQUAD_T_A_1[15:8] | BIQUAD_T_A_1[15:8] | BIQUAD_T_A_1[15:8] |
+| 0x0E6 MCC_BIQUAD_T_A_1 | BIQUAD_T_A_1[7:0] | BIQUAD_T_A_1[7:0] | BIQUAD_T_A_1[7:0] | BIQUAD_T_A_1[7:0] | BIQUAD_T_A_1[7:0] | BIQUAD_T_A_1[7:0] | BIQUAD_T_A_1[7:0] | BIQUAD_T_A_1[7:0] |
+| 0x0E7 MCC_BIQUAD_T_A_2 |  |  |  |  |  |  |  |  |
+| 0x0E7 MCC_BIQUAD_T_A_2 | BIQUAD_T_A_2[23:16] | BIQUAD_T_A_2[23:16] | BIQUAD_T_A_2[23:16] | BIQUAD_T_A_2[23:16] | BIQUAD_T_A_2[23:16] | BIQUAD_T_A_2[23:16] | BIQUAD_T_A_2[23:16] | BIQUAD_T_A_2[23:16] |
+| 0x0E7 MCC_BIQUAD_T_A_2 | BIQUAD_T_A_2[7:0] | BIQUAD_T_A_2[7:0] | BIQUAD_T_A_2[7:0] | BIQUAD_T_A_2[7:0] | BIQUAD_T_A_2[7:0] | BIQUAD_T_A_2[7:0] | BIQUAD_T_A_2[7:0] | BIQUAD_T_A_2[7:0] |
+| 0x0E8 MCC_BIQUAD_T_B_0 |  |  |  |  |  |  |  |  |
+| 0x0E8 MCC_BIQUAD_T_B_0 | BIQUAD_T_B_0[23:16] BIQUAD_T_B_0[15:8] | BIQUAD_T_B_0[23:16] BIQUAD_T_B_0[15:8] | BIQUAD_T_B_0[23:16] BIQUAD_T_B_0[15:8] | BIQUAD_T_B_0[23:16] BIQUAD_T_B_0[15:8] | BIQUAD_T_B_0[23:16] BIQUAD_T_B_0[15:8] | BIQUAD_T_B_0[23:16] BIQUAD_T_B_0[15:8] | BIQUAD_T_B_0[23:16] BIQUAD_T_B_0[15:8] | BIQUAD_T_B_0[23:16] BIQUAD_T_B_0[15:8] |
+| 0x0E8 MCC_BIQUAD_T_B_0 | BIQUAD_T_B_0[7:0] | BIQUAD_T_B_0[7:0] | BIQUAD_T_B_0[7:0] | BIQUAD_T_B_0[7:0] | BIQUAD_T_B_0[7:0] | BIQUAD_T_B_0[7:0] | BIQUAD_T_B_0[7:0] | BIQUAD_T_B_0[7:0] |
+
+## Reference Manual
 
 ## TMC9660 Register Mode
 
-| ADDRESS & NAME     | FIELDS                         | FIELDS                         | FIELDS                         | MSB (TOP LEFT) TO LSB (BOTTOM   | MSB (TOP LEFT) TO LSB (BOTTOM   | MSB (TOP LEFT) TO LSB (BOTTOM   | MSB (TOP LEFT) TO LSB (BOTTOM   | MSB (TOP LEFT) TO LSB (BOTTOM   | MSB (TOP LEFT) TO LSB (BOTTOM   | MSB (TOP LEFT) TO LSB (BOTTOM   |
-|--------------------|--------------------------------|--------------------------------|--------------------------------|---------------------------------|---------------------------------|---------------------------------|---------------------------------|---------------------------------|---------------------------------|---------------------------------|
-| 0x120              |                                |                                |                                |                                 |                                 |                                 |                                 |                                 |                                 |                                 |
-| MCC_POSITION_      |                                |                                |                                |                                 |                                 |                                 |                                 |                                 |                                 |                                 |
-| CONFIG             |                                |                                |                                |                                 |                                 |                                 |                                 |                                 |                                 |                                 |
-|                    | SELECTION                      | SELECTION                      | SELECTION                      | SELECTION                       | SELECTION                       | SELECTION                       | SELECTION                       | SELECTION                       | SELECTION                       | SELECTION                       |
-| 0x121 MCC_MAX_POS_ | MAX_POS_DEVIATION[30:24]       | MAX_POS_DEVIATION[30:24]       | MAX_POS_DEVIATION[30:24]       | MAX_POS_DEVIATION[30:24]        | MAX_POS_DEVIATION[30:24]        | MAX_POS_DEVIATION[30:24]        | MAX_POS_DEVIATION[30:24]        | MAX_POS_DEVIATION[30:24]        | MAX_POS_DEVIATION[30:24]        | MAX_POS_DEVIATION[30:24]        |
-| DEVIATION          | MAX_POS_DEVIATION[23:16]       | MAX_POS_DEVIATION[23:16]       | MAX_POS_DEVIATION[23:16]       | MAX_POS_DEVIATION[23:16]        | MAX_POS_DEVIATION[23:16]        | MAX_POS_DEVIATION[23:16]        | MAX_POS_DEVIATION[23:16]        | MAX_POS_DEVIATION[23:16]        | MAX_POS_DEVIATION[23:16]        | MAX_POS_DEVIATION[23:16]        |
-|                    | MAX_POS_DEVIATION[15:8]        | MAX_POS_DEVIATION[15:8]        | MAX_POS_DEVIATION[15:8]        | MAX_POS_DEVIATION[15:8]         | MAX_POS_DEVIATION[15:8]         | MAX_POS_DEVIATION[15:8]         | MAX_POS_DEVIATION[15:8]         | MAX_POS_DEVIATION[15:8]         | MAX_POS_DEVIATION[15:8]         | MAX_POS_DEVIATION[15:8]         |
-|                    | MAX_POS_DEVIATION[7:0]         | MAX_POS_DEVIATION[7:0]         | MAX_POS_DEVIATION[7:0]         | MAX_POS_DEVIATION[7:0]          | MAX_POS_DEVIATION[7:0]          | MAX_POS_DEVIATION[7:0]          | MAX_POS_DEVIATION[7:0]          | MAX_POS_DEVIATION[7:0]          | MAX_POS_DEVIATION[7:0]          | MAX_POS_DEVIATION[7:0]          |
-| 0x140              |                                |                                |                                |                                 |                                 |                                 |                                 | STALL_IN_ VEL_ERR               | STALL_IN_ VEL_ERR               | STALL_IN_ VEL_ERR               |
-| STATUS             |                                |                                |                                |                                 |                                 |                                 | STALL_IN_ POS_ERR               |                                 |                                 |                                 |
-| MCC_RAMPER_        | SECOND_ MOVE                   | T_ ZEROWAIT _ACTIVE            | V_ZERO                         | POSITION_ REACHED               | VELOCITY_ REACHED               | EVENT_ POS_ REACHED             | EVENT_ STOP_SG                  | STOP_H                          | STOP_H                          | STOP_H                          |
-| 0x141              | EVENT_ STOP_R                  | EVENT_ STOP_L                  | STATUS_ LATCH_H                | STATUS_ LATCH_R                 | STATUS_ LATCH_L                 | STATUS_ STOP_H                  | STATUS_ STOP_R                  | STATUS_ STOP_L                  | STATUS_ STOP_L                  | STATUS_ STOP_L                  |
-|                    | RAMPER_A1[22:16]               | RAMPER_A1[22:16]               | RAMPER_A1[22:16]               | RAMPER_A1[22:16]                | RAMPER_A1[22:16]                | RAMPER_A1[22:16]                | RAMPER_A1[22:16]                | RAMPER_A1[22:16]                | RAMPER_A1[22:16]                | RAMPER_A1[22:16]                |
-| MCC_RAMPER_A1      | RAMPER_A1[15:8]                | RAMPER_A1[15:8]                | RAMPER_A1[15:8]                | RAMPER_A1[15:8]                 | RAMPER_A1[15:8]                 | RAMPER_A1[15:8]                 | RAMPER_A1[15:8]                 | RAMPER_A1[15:8]                 | RAMPER_A1[15:8]                 | RAMPER_A1[15:8]                 |
-|                    | RAMPER_A1[7:0]                 | RAMPER_A1[7:0]                 | RAMPER_A1[7:0]                 | RAMPER_A1[7:0]                  | RAMPER_A1[7:0]                  | RAMPER_A1[7:0]                  | RAMPER_A1[7:0]                  | RAMPER_A1[7:0]                  | RAMPER_A1[7:0]                  | RAMPER_A1[7:0]                  |
-| 0x142              |                                |                                |                                |                                 |                                 |                                 |                                 |                                 |                                 |                                 |
-| MCC_RAMPER_A2      |                                |                                |                                |                                 |                                 |                                 |                                 |                                 |                                 |                                 |
-|                    | RAMPER_A2[7:0]                 | RAMPER_A2[7:0]                 | RAMPER_A2[7:0]                 | RAMPER_A2[7:0]                  | RAMPER_A2[7:0]                  | RAMPER_A2[7:0]                  | RAMPER_A2[7:0]                  | RAMPER_A2[7:0]                  | RAMPER_A2[7:0]                  | RAMPER_A2[7:0]                  |
-| 0x143              |                                |                                |                                |                                 |                                 |                                 |                                 |                                 |                                 |                                 |
-|                    | RAMPER_A_MAX[7:0]              | RAMPER_A_MAX[7:0]              | RAMPER_A_MAX[7:0]              | RAMPER_A_MAX[7:0]               | RAMPER_A_MAX[7:0]               | RAMPER_A_MAX[7:0]               | RAMPER_A_MAX[7:0]               | RAMPER_A_MAX[7:0]               | RAMPER_A_MAX[7:0]               | RAMPER_A_MAX[7:0]               |
-| 0x144              |                                |                                |                                |                                 |                                 |                                 |                                 |                                 |                                 |                                 |
-|                    | RAMPER_D1[22:16]               | RAMPER_D1[22:16]               | RAMPER_D1[22:16]               | RAMPER_D1[22:16]                | RAMPER_D1[22:16]                | RAMPER_D1[22:16]                | RAMPER_D1[22:16]                | RAMPER_D1[22:16]                | RAMPER_D1[22:16]                | RAMPER_D1[22:16]                |
-|                    | RAMPER_D1[15:8] RAMPER_D1[7:0] | RAMPER_D1[15:8] RAMPER_D1[7:0] | RAMPER_D1[15:8] RAMPER_D1[7:0] | RAMPER_D1[15:8] RAMPER_D1[7:0]  | RAMPER_D1[15:8] RAMPER_D1[7:0]  | RAMPER_D1[15:8] RAMPER_D1[7:0]  | RAMPER_D1[15:8] RAMPER_D1[7:0]  | RAMPER_D1[15:8] RAMPER_D1[7:0]  | RAMPER_D1[15:8] RAMPER_D1[7:0]  | RAMPER_D1[15:8] RAMPER_D1[7:0]  |
-| MCC_RAMPER_D1      |                                |                                |                                |                                 |                                 |                                 |                                 |                                 |                                 |                                 |
+| ADDRESS & NAME | FIELDS | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) |  |  |  |
+| - | - | - | - | - | - | - | - | - |
+| 0x0E9 |  |  |  |  |  |  |  |  |
+| 0x0E9 | BIQUAD_T_B_1[23:16] | BIQUAD_T_B_1[23:16] | BIQUAD_T_B_1[23:16] | BIQUAD_T_B_1[23:16] | BIQUAD_T_B_1[23:16] | BIQUAD_T_B_1[23:16] | BIQUAD_T_B_1[23:16] | BIQUAD_T_B_1[23:16] |
+| MCC_BIQUAD_T_B_1 | BIQUAD_T_B_1[15:8] | BIQUAD_T_B_1[15:8] | BIQUAD_T_B_1[15:8] | BIQUAD_T_B_1[15:8] | BIQUAD_T_B_1[15:8] | BIQUAD_T_B_1[15:8] | BIQUAD_T_B_1[15:8] | BIQUAD_T_B_1[15:8] |
+| MCC_BIQUAD_T_B_1 | BIQUAD_T_B_1[7:0] | BIQUAD_T_B_1[7:0] | BIQUAD_T_B_1[7:0] | BIQUAD_T_B_1[7:0] | BIQUAD_T_B_1[7:0] | BIQUAD_T_B_1[7:0] | BIQUAD_T_B_1[7:0] | BIQUAD_T_B_1[7:0] |
+| 0x0EA MCC_BIQUAD_T_B_2 |  |  |  |  |  |  |  |  |
+| 0x0EA MCC_BIQUAD_T_B_2 | BIQUAD_T_B_2[23:16] | BIQUAD_T_B_2[23:16] | BIQUAD_T_B_2[23:16] | BIQUAD_T_B_2[23:16] | BIQUAD_T_B_2[23:16] | BIQUAD_T_B_2[23:16] | BIQUAD_T_B_2[23:16] | BIQUAD_T_B_2[23:16] |
+| 0x0EA MCC_BIQUAD_T_B_2 | BIQUAD_T_B_2[15:8] | BIQUAD_T_B_2[15:8] | BIQUAD_T_B_2[15:8] | BIQUAD_T_B_2[15:8] | BIQUAD_T_B_2[15:8] | BIQUAD_T_B_2[15:8] | BIQUAD_T_B_2[15:8] | BIQUAD_T_B_2[15:8] |
+| 0x0EA MCC_BIQUAD_T_B_2 | BIQUAD_T_B_2[7:0] | BIQUAD_T_B_2[7:0] | BIQUAD_T_B_2[7:0] | BIQUAD_T_B_2[7:0] | BIQUAD_T_B_2[7:0] | BIQUAD_T_B_2[7:0] | BIQUAD_T_B_2[7:0] | BIQUAD_T_B_2[7:0] |
+| 0x0EB ENABLE |  |  |  |  |  |  |  |  |
+| MCC_BIQUAD_T_ |  |  |  |  |  |  |  |  |
+| MCC_BIQUAD_T_ |  |  | BIQUAD_T_ ENABLE |  |  |  |  |  |
+| 0x100 |  |  |  |  |  |  |  |  |
+| 0x100 | MOVING_AVRG_FILTER_SAMPLES METER_TYPE METER_ SYNC_ PULSE SELECTION | MOVING_AVRG_FILTER_SAMPLES METER_TYPE METER_ SYNC_ PULSE SELECTION | MOVING_AVRG_FILTER_SAMPLES METER_TYPE METER_ SYNC_ PULSE SELECTION | MOVING_AVRG_FILTER_SAMPLES METER_TYPE METER_ SYNC_ PULSE SELECTION | MOVING_AVRG_FILTER_SAMPLES METER_TYPE METER_ SYNC_ PULSE SELECTION | MOVING_AVRG_FILTER_SAMPLES METER_TYPE METER_ SYNC_ PULSE SELECTION | MOVING_AVRG_FILTER_SAMPLES METER_TYPE METER_ SYNC_ PULSE SELECTION | MOVING_AVRG_FILTER_SAMPLES METER_TYPE METER_ SYNC_ PULSE SELECTION |
+| 0x101 MCC_VELOCITY_ |  |  |  |  |  |  |  |  |
+| 0x101 MCC_VELOCITY_ | VELOCITY_SCALING[15:8] | VELOCITY_SCALING[15:8] | VELOCITY_SCALING[15:8] | VELOCITY_SCALING[15:8] | VELOCITY_SCALING[15:8] | VELOCITY_SCALING[15:8] | VELOCITY_SCALING[15:8] | VELOCITY_SCALING[15:8] |
+| 0x102 MCC_V_MIN_POS_ DEV_TIME_COUNTER_ LIMIT | V_MIN_POS_DEV[14:8] | V_MIN_POS_DEV[14:8] | V_MIN_POS_DEV[14:8] | V_MIN_POS_DEV[14:8] | V_MIN_POS_DEV[14:8] | V_MIN_POS_DEV[14:8] | V_MIN_POS_DEV[14:8] | V_MIN_POS_DEV[14:8] |
+| 0x102 MCC_V_MIN_POS_ DEV_TIME_COUNTER_ LIMIT | V_MIN_POS_DEV[7:0] | V_MIN_POS_DEV[7:0] | V_MIN_POS_DEV[7:0] | V_MIN_POS_DEV[7:0] | V_MIN_POS_DEV[7:0] | V_MIN_POS_DEV[7:0] | V_MIN_POS_DEV[7:0] | V_MIN_POS_DEV[7:0] |
+| 0x102 MCC_V_MIN_POS_ DEV_TIME_COUNTER_ LIMIT | TIME_COUNTER_LIMIT[7:0] | TIME_COUNTER_LIMIT[7:0] | TIME_COUNTER_LIMIT[7:0] | TIME_COUNTER_LIMIT[7:0] | TIME_COUNTER_LIMIT[7:0] | TIME_COUNTER_LIMIT[7:0] | TIME_COUNTER_LIMIT[7:0] | TIME_COUNTER_LIMIT[7:0] |
+| 0x103 MCC_MAX_VEL_ DEVIATION | MAX_VEL_DEVIATION[30:24] | MAX_VEL_DEVIATION[30:24] | MAX_VEL_DEVIATION[30:24] | MAX_VEL_DEVIATION[30:24] | MAX_VEL_DEVIATION[30:24] | MAX_VEL_DEVIATION[30:24] | MAX_VEL_DEVIATION[30:24] | MAX_VEL_DEVIATION[30:24] |
+| 0x103 MCC_MAX_VEL_ DEVIATION | MAX_VEL_DEVIATION[23:16] | MAX_VEL_DEVIATION[23:16] | MAX_VEL_DEVIATION[23:16] | MAX_VEL_DEVIATION[23:16] | MAX_VEL_DEVIATION[23:16] | MAX_VEL_DEVIATION[23:16] | MAX_VEL_DEVIATION[23:16] | MAX_VEL_DEVIATION[23:16] |
+
+## TMC9660 Register Mode
+
+| ADDRESS & NAME | FIELDS | FIELDS | FIELDS | MSB (TOP LEFT) TO LSB (BOTTOM | MSB (TOP LEFT) TO LSB (BOTTOM | MSB (TOP LEFT) TO LSB (BOTTOM | MSB (TOP LEFT) TO LSB (BOTTOM | MSB (TOP LEFT) TO LSB (BOTTOM | MSB (TOP LEFT) TO LSB (BOTTOM | MSB (TOP LEFT) TO LSB (BOTTOM |
+| - | - | - | - | - | - | - | - | - | - | - |
+| 0x120 |  |  |  |  |  |  |  |  |  |  |
+| MCC_POSITION_ |  |  |  |  |  |  |  |  |  |  |
+| CONFIG |  |  |  |  |  |  |  |  |  |  |
+|  | SELECTION | SELECTION | SELECTION | SELECTION | SELECTION | SELECTION | SELECTION | SELECTION | SELECTION | SELECTION |
+| 0x121 MCC_MAX_POS_ | MAX_POS_DEVIATION[30:24] | MAX_POS_DEVIATION[30:24] | MAX_POS_DEVIATION[30:24] | MAX_POS_DEVIATION[30:24] | MAX_POS_DEVIATION[30:24] | MAX_POS_DEVIATION[30:24] | MAX_POS_DEVIATION[30:24] | MAX_POS_DEVIATION[30:24] | MAX_POS_DEVIATION[30:24] | MAX_POS_DEVIATION[30:24] |
+| DEVIATION | MAX_POS_DEVIATION[23:16] | MAX_POS_DEVIATION[23:16] | MAX_POS_DEVIATION[23:16] | MAX_POS_DEVIATION[23:16] | MAX_POS_DEVIATION[23:16] | MAX_POS_DEVIATION[23:16] | MAX_POS_DEVIATION[23:16] | MAX_POS_DEVIATION[23:16] | MAX_POS_DEVIATION[23:16] | MAX_POS_DEVIATION[23:16] |
+|  | MAX_POS_DEVIATION[15:8] | MAX_POS_DEVIATION[15:8] | MAX_POS_DEVIATION[15:8] | MAX_POS_DEVIATION[15:8] | MAX_POS_DEVIATION[15:8] | MAX_POS_DEVIATION[15:8] | MAX_POS_DEVIATION[15:8] | MAX_POS_DEVIATION[15:8] | MAX_POS_DEVIATION[15:8] | MAX_POS_DEVIATION[15:8] |
+|  | MAX_POS_DEVIATION[7:0] | MAX_POS_DEVIATION[7:0] | MAX_POS_DEVIATION[7:0] | MAX_POS_DEVIATION[7:0] | MAX_POS_DEVIATION[7:0] | MAX_POS_DEVIATION[7:0] | MAX_POS_DEVIATION[7:0] | MAX_POS_DEVIATION[7:0] | MAX_POS_DEVIATION[7:0] | MAX_POS_DEVIATION[7:0] |
+| 0x140 |  |  |  |  |  |  |  | STALL_IN_ VEL_ERR | STALL_IN_ VEL_ERR | STALL_IN_ VEL_ERR |
+| STATUS |  |  |  |  |  |  | STALL_IN_ POS_ERR |  |  |  |
+| MCC_RAMPER_ | SECOND_ MOVE | T_ ZEROWAIT _ACTIVE | V_ZERO | POSITION_ REACHED | VELOCITY_ REACHED | EVENT_ POS_ REACHED | EVENT_ STOP_SG | STOP_H | STOP_H | STOP_H |
+| 0x141 | EVENT_ STOP_R | EVENT_ STOP_L | STATUS_ LATCH_H | STATUS_ LATCH_R | STATUS_ LATCH_L | STATUS_ STOP_H | STATUS_ STOP_R | STATUS_ STOP_L | STATUS_ STOP_L | STATUS_ STOP_L |
+|  | RAMPER_A1[22:16] | RAMPER_A1[22:16] | RAMPER_A1[22:16] | RAMPER_A1[22:16] | RAMPER_A1[22:16] | RAMPER_A1[22:16] | RAMPER_A1[22:16] | RAMPER_A1[22:16] | RAMPER_A1[22:16] | RAMPER_A1[22:16] |
+| MCC_RAMPER_A1 | RAMPER_A1[15:8] | RAMPER_A1[15:8] | RAMPER_A1[15:8] | RAMPER_A1[15:8] | RAMPER_A1[15:8] | RAMPER_A1[15:8] | RAMPER_A1[15:8] | RAMPER_A1[15:8] | RAMPER_A1[15:8] | RAMPER_A1[15:8] |
+|  | RAMPER_A1[7:0] | RAMPER_A1[7:0] | RAMPER_A1[7:0] | RAMPER_A1[7:0] | RAMPER_A1[7:0] | RAMPER_A1[7:0] | RAMPER_A1[7:0] | RAMPER_A1[7:0] | RAMPER_A1[7:0] | RAMPER_A1[7:0] |
+| 0x142 |  |  |  |  |  |  |  |  |  |  |
+| MCC_RAMPER_A2 |  |  |  |  |  |  |  |  |  |  |
+|  | RAMPER_A2[7:0] | RAMPER_A2[7:0] | RAMPER_A2[7:0] | RAMPER_A2[7:0] | RAMPER_A2[7:0] | RAMPER_A2[7:0] | RAMPER_A2[7:0] | RAMPER_A2[7:0] | RAMPER_A2[7:0] | RAMPER_A2[7:0] |
+| 0x143 |  |  |  |  |  |  |  |  |  |  |
+|  | RAMPER_A_MAX[7:0] | RAMPER_A_MAX[7:0] | RAMPER_A_MAX[7:0] | RAMPER_A_MAX[7:0] | RAMPER_A_MAX[7:0] | RAMPER_A_MAX[7:0] | RAMPER_A_MAX[7:0] | RAMPER_A_MAX[7:0] | RAMPER_A_MAX[7:0] | RAMPER_A_MAX[7:0] |
+| 0x144 |  |  |  |  |  |  |  |  |  |  |
+|  | RAMPER_D1[22:16] | RAMPER_D1[22:16] | RAMPER_D1[22:16] | RAMPER_D1[22:16] | RAMPER_D1[22:16] | RAMPER_D1[22:16] | RAMPER_D1[22:16] | RAMPER_D1[22:16] | RAMPER_D1[22:16] | RAMPER_D1[22:16] |
+|  | RAMPER_D1[15:8] RAMPER_D1[7:0] | RAMPER_D1[15:8] RAMPER_D1[7:0] | RAMPER_D1[15:8] RAMPER_D1[7:0] | RAMPER_D1[15:8] RAMPER_D1[7:0] | RAMPER_D1[15:8] RAMPER_D1[7:0] | RAMPER_D1[15:8] RAMPER_D1[7:0] | RAMPER_D1[15:8] RAMPER_D1[7:0] | RAMPER_D1[15:8] RAMPER_D1[7:0] | RAMPER_D1[15:8] RAMPER_D1[7:0] | RAMPER_D1[15:8] RAMPER_D1[7:0] |
+| MCC_RAMPER_D1 |  |  |  |  |  |  |  |  |  |  |
 
 ## Reference Manual
 
@@ -1931,1772 +1931,1772 @@ RAMPER\_V\_TARGET[7:0]
 
 ## TMC9660 Register Mode
 
-| ADDRESS & NAME                | FIELDS                               | FIELDS                               | FIELDS                               | FIELDS                               | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   |
-|-------------------------------|--------------------------------------|--------------------------------------|--------------------------------------|--------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|
-| 0x14D MCC_RAMPER_ SWITCH_MODE |                                      |                                      |                                      |                                      |                                        |                                        | STOP_ON_                               |                                        |
-| 0x14D MCC_RAMPER_ SWITCH_MODE |                                      |                                      |                                      |                                      | VELOCITY_ OVERWRIT E                   | STOP_ON_ VEL_ DEVIATION                | POS_ DEVIATION                         | SW_HARD_ STOP                          |
-| 0x14D MCC_RAMPER_ SWITCH_MODE | SOFTSTOP _ENABLE                     | SG_STOP_ ENABLE                      |                                      | LATCH_H_ INACTIVE                    | LATCH_H_ ACTIVE                        | LATCH_R_ INACTIVE                      | LATCH_R_ ACTIVE                        | LATCH_L_ INACTIVE                      |
-| 0x14D MCC_RAMPER_ SWITCH_MODE | LATCH_L_ ACTIVE                      | SWAP_LR                              | STOP_H_ POL                          | STOP_R_ POL                          | STOP_L_ POL                            | STOP_H_ ENABLE                         | STOP_R_ ENABLE                         | STOP_L_ ENABLE                         |
-| 0x14E MCC_RAMPER_TIME_ CONFIG | T_VMAX[15:8]                         | T_VMAX[15:8]                         | T_VMAX[15:8]                         | T_VMAX[15:8]                         | T_VMAX[15:8]                           | T_VMAX[15:8]                           | T_VMAX[15:8]                           | T_VMAX[15:8]                           |
-| 0x14E MCC_RAMPER_TIME_ CONFIG | T_VMAX[7:0]                          | T_VMAX[7:0]                          | T_VMAX[7:0]                          | T_VMAX[7:0]                          | T_VMAX[7:0]                            | T_VMAX[7:0]                            | T_VMAX[7:0]                            | T_VMAX[7:0]                            |
-| 0x14E MCC_RAMPER_TIME_ CONFIG | T_ZEROWAIT[15:8]                     | T_ZEROWAIT[15:8]                     | T_ZEROWAIT[15:8]                     | T_ZEROWAIT[15:8]                     | T_ZEROWAIT[15:8]                       | T_ZEROWAIT[15:8]                       | T_ZEROWAIT[15:8]                       | T_ZEROWAIT[15:8]                       |
-| 0x14E MCC_RAMPER_TIME_ CONFIG | T_ZEROWAIT[7:0]                      | T_ZEROWAIT[7:0]                      | T_ZEROWAIT[7:0]                      | T_ZEROWAIT[7:0]                      | T_ZEROWAIT[7:0]                        | T_ZEROWAIT[7:0]                        | T_ZEROWAIT[7:0]                        | T_ZEROWAIT[7:0]                        |
-| 0x14F MCC_RAMPER_A_ ACTUAL    | RAMPER_A_ACTUAL[23:16]               | RAMPER_A_ACTUAL[23:16]               | RAMPER_A_ACTUAL[23:16]               | RAMPER_A_ACTUAL[23:16]               | RAMPER_A_ACTUAL[23:16]                 | RAMPER_A_ACTUAL[23:16]                 | RAMPER_A_ACTUAL[23:16]                 | RAMPER_A_ACTUAL[23:16]                 |
-| 0x14F MCC_RAMPER_A_ ACTUAL    | RAMPER_X_ACTUAL[31:24]               | RAMPER_X_ACTUAL[31:24]               | RAMPER_X_ACTUAL[31:24]               | RAMPER_X_ACTUAL[31:24]               | RAMPER_X_ACTUAL[31:24]                 | RAMPER_X_ACTUAL[31:24]                 | RAMPER_X_ACTUAL[31:24]                 | RAMPER_X_ACTUAL[31:24]                 |
-| 0x150 MCC_RAMPER_X_ ACTUAL    |                                      |                                      |                                      |                                      |                                        |                                        |                                        |                                        |
-| 0x150 MCC_RAMPER_X_ ACTUAL    | RAMPER_X_ACTUAL[23:16]               | RAMPER_X_ACTUAL[23:16]               | RAMPER_X_ACTUAL[23:16]               | RAMPER_X_ACTUAL[23:16]               | RAMPER_X_ACTUAL[23:16]                 | RAMPER_X_ACTUAL[23:16]                 | RAMPER_X_ACTUAL[23:16]                 | RAMPER_X_ACTUAL[23:16]                 |
-| 0x150 MCC_RAMPER_X_ ACTUAL    | RAMPER_X_ACTUAL[15:8]                | RAMPER_X_ACTUAL[15:8]                | RAMPER_X_ACTUAL[15:8]                | RAMPER_X_ACTUAL[15:8]                | RAMPER_X_ACTUAL[15:8]                  | RAMPER_X_ACTUAL[15:8]                  | RAMPER_X_ACTUAL[15:8]                  | RAMPER_X_ACTUAL[15:8]                  |
-| 0x150 MCC_RAMPER_X_ ACTUAL    | RAMPER_X_ACTUAL[7:0]                 | RAMPER_X_ACTUAL[7:0]                 | RAMPER_X_ACTUAL[7:0]                 | RAMPER_X_ACTUAL[7:0]                 | RAMPER_X_ACTUAL[7:0]                   | RAMPER_X_ACTUAL[7:0]                   | RAMPER_X_ACTUAL[7:0]                   | RAMPER_X_ACTUAL[7:0]                   |
-| 0x151 MCC_RAMPER_V_ ACTUAL    |                                      |                                      |                                      |                                      | RAMPER_V_ACTUAL[27:24]                 | RAMPER_V_ACTUAL[27:24]                 | RAMPER_V_ACTUAL[27:24]                 | RAMPER_V_ACTUAL[27:24]                 |
-| 0x151 MCC_RAMPER_V_ ACTUAL    | RAMPER_V_ACTUAL[23:16]               | RAMPER_V_ACTUAL[23:16]               | RAMPER_V_ACTUAL[23:16]               | RAMPER_V_ACTUAL[23:16]               | RAMPER_V_ACTUAL[23:16]                 | RAMPER_V_ACTUAL[23:16]                 | RAMPER_V_ACTUAL[23:16]                 | RAMPER_V_ACTUAL[23:16]                 |
-| 0x151 MCC_RAMPER_V_ ACTUAL    | RAMPER_V_ACTUAL[15:8]                | RAMPER_V_ACTUAL[15:8]                | RAMPER_V_ACTUAL[15:8]                | RAMPER_V_ACTUAL[15:8]                | RAMPER_V_ACTUAL[15:8]                  | RAMPER_V_ACTUAL[15:8]                  | RAMPER_V_ACTUAL[15:8]                  | RAMPER_V_ACTUAL[15:8]                  |
-| 0x151 MCC_RAMPER_V_ ACTUAL    | RAMPER_V_ACTUAL[7:0]                 | RAMPER_V_ACTUAL[7:0]                 | RAMPER_V_ACTUAL[7:0]                 | RAMPER_V_ACTUAL[7:0]                 | RAMPER_V_ACTUAL[7:0]                   | RAMPER_V_ACTUAL[7:0]                   | RAMPER_V_ACTUAL[7:0]                   | RAMPER_V_ACTUAL[7:0]                   |
-| 0x152 MCC_RAMPER_X_ TARGET    | RAMPER_X_TARGET[31:24]               | RAMPER_X_TARGET[31:24]               | RAMPER_X_TARGET[31:24]               | RAMPER_X_TARGET[31:24]               | RAMPER_X_TARGET[31:24]                 | RAMPER_X_TARGET[31:24]                 | RAMPER_X_TARGET[31:24]                 | RAMPER_X_TARGET[31:24]                 |
-| 0x152 MCC_RAMPER_X_ TARGET    | RAMPER_X_TARGET[23:16]               | RAMPER_X_TARGET[23:16]               | RAMPER_X_TARGET[23:16]               | RAMPER_X_TARGET[23:16]               | RAMPER_X_TARGET[23:16]                 | RAMPER_X_TARGET[23:16]                 | RAMPER_X_TARGET[23:16]                 | RAMPER_X_TARGET[23:16]                 |
-| 0x152 MCC_RAMPER_X_ TARGET    | RAMPER_X_TARGET[15:8]                | RAMPER_X_TARGET[15:8]                | RAMPER_X_TARGET[15:8]                | RAMPER_X_TARGET[15:8]                | RAMPER_X_TARGET[15:8]                  | RAMPER_X_TARGET[15:8]                  | RAMPER_X_TARGET[15:8]                  | RAMPER_X_TARGET[15:8]                  |
-| 0x153                         |                                      |                                      |                                      |                                      |                                        |                                        |                                        |                                        |
-| 0x153                         | RAMPER_PHI_E[15:8] RAMPER_PHI_E[7:0] | RAMPER_PHI_E[15:8] RAMPER_PHI_E[7:0] | RAMPER_PHI_E[15:8] RAMPER_PHI_E[7:0] | RAMPER_PHI_E[15:8] RAMPER_PHI_E[7:0] | RAMPER_PHI_E[15:8] RAMPER_PHI_E[7:0]   | RAMPER_PHI_E[15:8] RAMPER_PHI_E[7:0]   | RAMPER_PHI_E[15:8] RAMPER_PHI_E[7:0]   | RAMPER_PHI_E[15:8] RAMPER_PHI_E[7:0]   |
-| 0x153                         |                                      |                                      |                                      |                                      |                                        |                                        |                                        |                                        |
+| ADDRESS & NAME | FIELDS | FIELDS | FIELDS | FIELDS | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) |
+| - | - | - | - | - | - | - | - | - |
+| 0x14D MCC_RAMPER_ SWITCH_MODE |  |  |  |  |  |  | STOP_ON_ |  |
+| 0x14D MCC_RAMPER_ SWITCH_MODE |  |  |  |  | VELOCITY_ OVERWRIT E | STOP_ON_ VEL_ DEVIATION | POS_ DEVIATION | SW_HARD_ STOP |
+| 0x14D MCC_RAMPER_ SWITCH_MODE | SOFTSTOP _ENABLE | SG_STOP_ ENABLE |  | LATCH_H_ INACTIVE | LATCH_H_ ACTIVE | LATCH_R_ INACTIVE | LATCH_R_ ACTIVE | LATCH_L_ INACTIVE |
+| 0x14D MCC_RAMPER_ SWITCH_MODE | LATCH_L_ ACTIVE | SWAP_LR | STOP_H_ POL | STOP_R_ POL | STOP_L_ POL | STOP_H_ ENABLE | STOP_R_ ENABLE | STOP_L_ ENABLE |
+| 0x14E MCC_RAMPER_TIME_ CONFIG | T_VMAX[15:8] | T_VMAX[15:8] | T_VMAX[15:8] | T_VMAX[15:8] | T_VMAX[15:8] | T_VMAX[15:8] | T_VMAX[15:8] | T_VMAX[15:8] |
+| 0x14E MCC_RAMPER_TIME_ CONFIG | T_VMAX[7:0] | T_VMAX[7:0] | T_VMAX[7:0] | T_VMAX[7:0] | T_VMAX[7:0] | T_VMAX[7:0] | T_VMAX[7:0] | T_VMAX[7:0] |
+| 0x14E MCC_RAMPER_TIME_ CONFIG | T_ZEROWAIT[15:8] | T_ZEROWAIT[15:8] | T_ZEROWAIT[15:8] | T_ZEROWAIT[15:8] | T_ZEROWAIT[15:8] | T_ZEROWAIT[15:8] | T_ZEROWAIT[15:8] | T_ZEROWAIT[15:8] |
+| 0x14E MCC_RAMPER_TIME_ CONFIG | T_ZEROWAIT[7:0] | T_ZEROWAIT[7:0] | T_ZEROWAIT[7:0] | T_ZEROWAIT[7:0] | T_ZEROWAIT[7:0] | T_ZEROWAIT[7:0] | T_ZEROWAIT[7:0] | T_ZEROWAIT[7:0] |
+| 0x14F MCC_RAMPER_A_ ACTUAL | RAMPER_A_ACTUAL[23:16] | RAMPER_A_ACTUAL[23:16] | RAMPER_A_ACTUAL[23:16] | RAMPER_A_ACTUAL[23:16] | RAMPER_A_ACTUAL[23:16] | RAMPER_A_ACTUAL[23:16] | RAMPER_A_ACTUAL[23:16] | RAMPER_A_ACTUAL[23:16] |
+| 0x14F MCC_RAMPER_A_ ACTUAL | RAMPER_X_ACTUAL[31:24] | RAMPER_X_ACTUAL[31:24] | RAMPER_X_ACTUAL[31:24] | RAMPER_X_ACTUAL[31:24] | RAMPER_X_ACTUAL[31:24] | RAMPER_X_ACTUAL[31:24] | RAMPER_X_ACTUAL[31:24] | RAMPER_X_ACTUAL[31:24] |
+| 0x150 MCC_RAMPER_X_ ACTUAL |  |  |  |  |  |  |  |  |
+| 0x150 MCC_RAMPER_X_ ACTUAL | RAMPER_X_ACTUAL[23:16] | RAMPER_X_ACTUAL[23:16] | RAMPER_X_ACTUAL[23:16] | RAMPER_X_ACTUAL[23:16] | RAMPER_X_ACTUAL[23:16] | RAMPER_X_ACTUAL[23:16] | RAMPER_X_ACTUAL[23:16] | RAMPER_X_ACTUAL[23:16] |
+| 0x150 MCC_RAMPER_X_ ACTUAL | RAMPER_X_ACTUAL[15:8] | RAMPER_X_ACTUAL[15:8] | RAMPER_X_ACTUAL[15:8] | RAMPER_X_ACTUAL[15:8] | RAMPER_X_ACTUAL[15:8] | RAMPER_X_ACTUAL[15:8] | RAMPER_X_ACTUAL[15:8] | RAMPER_X_ACTUAL[15:8] |
+| 0x150 MCC_RAMPER_X_ ACTUAL | RAMPER_X_ACTUAL[7:0] | RAMPER_X_ACTUAL[7:0] | RAMPER_X_ACTUAL[7:0] | RAMPER_X_ACTUAL[7:0] | RAMPER_X_ACTUAL[7:0] | RAMPER_X_ACTUAL[7:0] | RAMPER_X_ACTUAL[7:0] | RAMPER_X_ACTUAL[7:0] |
+| 0x151 MCC_RAMPER_V_ ACTUAL |  |  |  |  | RAMPER_V_ACTUAL[27:24] | RAMPER_V_ACTUAL[27:24] | RAMPER_V_ACTUAL[27:24] | RAMPER_V_ACTUAL[27:24] |
+| 0x151 MCC_RAMPER_V_ ACTUAL | RAMPER_V_ACTUAL[23:16] | RAMPER_V_ACTUAL[23:16] | RAMPER_V_ACTUAL[23:16] | RAMPER_V_ACTUAL[23:16] | RAMPER_V_ACTUAL[23:16] | RAMPER_V_ACTUAL[23:16] | RAMPER_V_ACTUAL[23:16] | RAMPER_V_ACTUAL[23:16] |
+| 0x151 MCC_RAMPER_V_ ACTUAL | RAMPER_V_ACTUAL[15:8] | RAMPER_V_ACTUAL[15:8] | RAMPER_V_ACTUAL[15:8] | RAMPER_V_ACTUAL[15:8] | RAMPER_V_ACTUAL[15:8] | RAMPER_V_ACTUAL[15:8] | RAMPER_V_ACTUAL[15:8] | RAMPER_V_ACTUAL[15:8] |
+| 0x151 MCC_RAMPER_V_ ACTUAL | RAMPER_V_ACTUAL[7:0] | RAMPER_V_ACTUAL[7:0] | RAMPER_V_ACTUAL[7:0] | RAMPER_V_ACTUAL[7:0] | RAMPER_V_ACTUAL[7:0] | RAMPER_V_ACTUAL[7:0] | RAMPER_V_ACTUAL[7:0] | RAMPER_V_ACTUAL[7:0] |
+| 0x152 MCC_RAMPER_X_ TARGET | RAMPER_X_TARGET[31:24] | RAMPER_X_TARGET[31:24] | RAMPER_X_TARGET[31:24] | RAMPER_X_TARGET[31:24] | RAMPER_X_TARGET[31:24] | RAMPER_X_TARGET[31:24] | RAMPER_X_TARGET[31:24] | RAMPER_X_TARGET[31:24] |
+| 0x152 MCC_RAMPER_X_ TARGET | RAMPER_X_TARGET[23:16] | RAMPER_X_TARGET[23:16] | RAMPER_X_TARGET[23:16] | RAMPER_X_TARGET[23:16] | RAMPER_X_TARGET[23:16] | RAMPER_X_TARGET[23:16] | RAMPER_X_TARGET[23:16] | RAMPER_X_TARGET[23:16] |
+| 0x152 MCC_RAMPER_X_ TARGET | RAMPER_X_TARGET[15:8] | RAMPER_X_TARGET[15:8] | RAMPER_X_TARGET[15:8] | RAMPER_X_TARGET[15:8] | RAMPER_X_TARGET[15:8] | RAMPER_X_TARGET[15:8] | RAMPER_X_TARGET[15:8] | RAMPER_X_TARGET[15:8] |
+| 0x153 |  |  |  |  |  |  |  |  |
+| 0x153 | RAMPER_PHI_E[15:8] RAMPER_PHI_E[7:0] | RAMPER_PHI_E[15:8] RAMPER_PHI_E[7:0] | RAMPER_PHI_E[15:8] RAMPER_PHI_E[7:0] | RAMPER_PHI_E[15:8] RAMPER_PHI_E[7:0] | RAMPER_PHI_E[15:8] RAMPER_PHI_E[7:0] | RAMPER_PHI_E[15:8] RAMPER_PHI_E[7:0] | RAMPER_PHI_E[15:8] RAMPER_PHI_E[7:0] | RAMPER_PHI_E[15:8] RAMPER_PHI_E[7:0] |
+| 0x153 |  |  |  |  |  |  |  |  |
 
 ## Reference Manual
 
 ## TMC9660 Register Mode
 
-| ADDRESS & NAME                   | FIELDS                          | FIELDS                          | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   |                                 |
-|----------------------------------|---------------------------------|---------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|---------------------------------|
-| 0x154                            |                                 |                                 |                                        |                                        |                                        |                                        |                                        |                                 |
-| 0x154                            | RAMPER_PHI_E_OFFSET[15:8]       | RAMPER_PHI_E_OFFSET[15:8]       | RAMPER_PHI_E_OFFSET[15:8]              | RAMPER_PHI_E_OFFSET[15:8]              | RAMPER_PHI_E_OFFSET[15:8]              | RAMPER_PHI_E_OFFSET[15:8]              | RAMPER_PHI_E_OFFSET[15:8]              | RAMPER_PHI_E_OFFSET[15:8]       |
-| 0x154                            | RAMPER_PHI_E_OFFSET[7:0]        | RAMPER_PHI_E_OFFSET[7:0]        | RAMPER_PHI_E_OFFSET[7:0]               | RAMPER_PHI_E_OFFSET[7:0]               | RAMPER_PHI_E_OFFSET[7:0]               | RAMPER_PHI_E_OFFSET[7:0]               | RAMPER_PHI_E_OFFSET[7:0]               | RAMPER_PHI_E_OFFSET[7:0]        |
-| 0x155 MCC_RAMPER_ACC_ FF         |                                 |                                 |                                        |                                        |                                        |                                        |                                        |                                 |
-| 0x155 MCC_RAMPER_ACC_ FF         | GAIN[15:8]                      | GAIN[15:8]                      | GAIN[15:8]                             | GAIN[15:8]                             | GAIN[15:8]                             | GAIN[15:8]                             | GAIN[15:8]                             | GAIN[15:8]                      |
-| 0x155 MCC_RAMPER_ACC_ FF         | GAIN[7:0]                       | GAIN[7:0]                       | GAIN[7:0]                              | GAIN[7:0]                              | GAIN[7:0]                              | GAIN[7:0]                              | GAIN[7:0]                              | GAIN[7:0]                       |
-| 0x156 MCC_RAMPER_X_ ACTUAL_LATCH | RAMPER_X_ACTUAL_LATCH[31:24]    | RAMPER_X_ACTUAL_LATCH[31:24]    | RAMPER_X_ACTUAL_LATCH[31:24]           | RAMPER_X_ACTUAL_LATCH[31:24]           | RAMPER_X_ACTUAL_LATCH[31:24]           | RAMPER_X_ACTUAL_LATCH[31:24]           | RAMPER_X_ACTUAL_LATCH[31:24]           | RAMPER_X_ACTUAL_LATCH[31:24]    |
-| 0x156 MCC_RAMPER_X_ ACTUAL_LATCH | RAMPER_X_ACTUAL_LATCH[23:16]    | RAMPER_X_ACTUAL_LATCH[23:16]    | RAMPER_X_ACTUAL_LATCH[23:16]           | RAMPER_X_ACTUAL_LATCH[23:16]           | RAMPER_X_ACTUAL_LATCH[23:16]           | RAMPER_X_ACTUAL_LATCH[23:16]           | RAMPER_X_ACTUAL_LATCH[23:16]           | RAMPER_X_ACTUAL_LATCH[23:16]    |
-| 0x157 MCC_POSITION_ ACTUAL_LATCH | POSITION_ACTUAL_LATCH[31:24]    | POSITION_ACTUAL_LATCH[31:24]    | POSITION_ACTUAL_LATCH[31:24]           | POSITION_ACTUAL_LATCH[31:24]           | POSITION_ACTUAL_LATCH[31:24]           | POSITION_ACTUAL_LATCH[31:24]           | POSITION_ACTUAL_LATCH[31:24]           | POSITION_ACTUAL_LATCH[31:24]    |
-| 0x157 MCC_POSITION_ ACTUAL_LATCH | POSITION_ACTUAL_LATCH[23:16]    | POSITION_ACTUAL_LATCH[23:16]    | POSITION_ACTUAL_LATCH[23:16]           | POSITION_ACTUAL_LATCH[23:16]           | POSITION_ACTUAL_LATCH[23:16]           | POSITION_ACTUAL_LATCH[23:16]           | POSITION_ACTUAL_LATCH[23:16]           | POSITION_ACTUAL_LATCH[23:16]    |
-| 0x157 MCC_POSITION_ ACTUAL_LATCH | RAMPER_X_ACTUAL_LATCH[7:0]      | RAMPER_X_ACTUAL_LATCH[7:0]      | RAMPER_X_ACTUAL_LATCH[7:0]             | RAMPER_X_ACTUAL_LATCH[7:0]             | RAMPER_X_ACTUAL_LATCH[7:0]             | RAMPER_X_ACTUAL_LATCH[7:0]             | RAMPER_X_ACTUAL_LATCH[7:0]             | RAMPER_X_ACTUAL_LATCH[7:0]      |
-| 0x160                            |                                 |                                 |                                        |                                        |                                        |                                        |                                        |                                 |
-| 0x160                            | POSITION_ACTUAL_LATCH[7:0]      | POSITION_ACTUAL_LATCH[7:0]      | POSITION_ACTUAL_LATCH[7:0]             | POSITION_ACTUAL_LATCH[7:0]             | POSITION_ACTUAL_LATCH[7:0]             | POSITION_ACTUAL_LATCH[7:0]             | POSITION_ACTUAL_LATCH[7:0]             | POSITION_ACTUAL_LATCH[7:0]      |
-| 0x161                            | PRBS_AMPLITUDE[31:24]           | PRBS_AMPLITUDE[31:24]           | PRBS_AMPLITUDE[31:24]                  | PRBS_AMPLITUDE[31:24]                  | PRBS_AMPLITUDE[31:24]                  | PRBS_AMPLITUDE[31:24]                  | PRBS_AMPLITUDE[31:24]                  | PRBS_AMPLITUDE[31:24]           |
-| 0x161                            | PRBS_AMPLITUDE[23:16]           | PRBS_AMPLITUDE[23:16]           | PRBS_AMPLITUDE[23:16]                  | PRBS_AMPLITUDE[23:16]                  | PRBS_AMPLITUDE[23:16]                  | PRBS_AMPLITUDE[23:16]                  | PRBS_AMPLITUDE[23:16]                  | PRBS_AMPLITUDE[23:16]           |
-| 0x161                            | PRBS_AMPLITUDE[15:8]            | PRBS_AMPLITUDE[15:8]            | PRBS_AMPLITUDE[15:8]                   | PRBS_AMPLITUDE[15:8]                   | PRBS_AMPLITUDE[15:8]                   | PRBS_AMPLITUDE[15:8]                   | PRBS_AMPLITUDE[15:8]                   | PRBS_AMPLITUDE[15:8]            |
-| 0x161                            | PRBS_AMPLITUDE[7:0]             | PRBS_AMPLITUDE[7:0]             | PRBS_AMPLITUDE[7:0]                    | PRBS_AMPLITUDE[7:0]                    | PRBS_AMPLITUDE[7:0]                    | PRBS_AMPLITUDE[7:0]                    | PRBS_AMPLITUDE[7:0]                    | PRBS_AMPLITUDE[7:0]             |
-| MCC_PRBS_DOWN_ SAMPLING_RATIO    |                                 |                                 |                                        |                                        |                                        |                                        |                                        |                                 |
-| MCC_PRBS_DOWN_ SAMPLING_RATIO    | PRBS_DOWN_SAMPLING_RATIO        | PRBS_DOWN_SAMPLING_RATIO        | PRBS_DOWN_SAMPLING_RATIO               | PRBS_DOWN_SAMPLING_RATIO               | PRBS_DOWN_SAMPLING_RATIO               | PRBS_DOWN_SAMPLING_RATIO               | PRBS_DOWN_SAMPLING_RATIO               | PRBS_DOWN_SAMPLING_RATIO        |
-| 0x180 MCC_PID_CONFIG             |                                 |                                 |                                        |                                        |                                        |                                        |                                        |                                 |
-| 0x180 MCC_PID_CONFIG             | POS_SMPL                        | POS_SMPL                        | POS_SMPL                               | POS_SMPL                               | POS_SMPL                               | POS_SMPL                               | POS_SMPL                               | POS_SMPL                        |
-| 0x180 MCC_PID_CONFIG             | POSITION_NORM_I POSITION_NORM_P | POSITION_NORM_I POSITION_NORM_P | POSITION_NORM_I POSITION_NORM_P        | POSITION_NORM_I POSITION_NORM_P        | POSITION_NORM_I POSITION_NORM_P        | POSITION_NORM_I POSITION_NORM_P        | POSITION_NORM_I POSITION_NORM_P        | POSITION_NORM_I POSITION_NORM_P |
-| 0x180 MCC_PID_CONFIG             | VEL_SCALE                       | VELOCITY_NORM_I VELOCITY_NORM_P | VELOCITY_NORM_I VELOCITY_NORM_P        | CURRENT_ NORM_I                        | CURRENT_ NORM_P                        | KEEP_ POS_ TARGET                      |                                        |                                 |
+| ADDRESS & NAME | FIELDS | FIELDS | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) |  |
+| - | - | - | - | - | - | - | - | - |
+| 0x154 |  |  |  |  |  |  |  |  |
+| 0x154 | RAMPER_PHI_E_OFFSET[15:8] | RAMPER_PHI_E_OFFSET[15:8] | RAMPER_PHI_E_OFFSET[15:8] | RAMPER_PHI_E_OFFSET[15:8] | RAMPER_PHI_E_OFFSET[15:8] | RAMPER_PHI_E_OFFSET[15:8] | RAMPER_PHI_E_OFFSET[15:8] | RAMPER_PHI_E_OFFSET[15:8] |
+| 0x154 | RAMPER_PHI_E_OFFSET[7:0] | RAMPER_PHI_E_OFFSET[7:0] | RAMPER_PHI_E_OFFSET[7:0] | RAMPER_PHI_E_OFFSET[7:0] | RAMPER_PHI_E_OFFSET[7:0] | RAMPER_PHI_E_OFFSET[7:0] | RAMPER_PHI_E_OFFSET[7:0] | RAMPER_PHI_E_OFFSET[7:0] |
+| 0x155 MCC_RAMPER_ACC_ FF |  |  |  |  |  |  |  |  |
+| 0x155 MCC_RAMPER_ACC_ FF | GAIN[15:8] | GAIN[15:8] | GAIN[15:8] | GAIN[15:8] | GAIN[15:8] | GAIN[15:8] | GAIN[15:8] | GAIN[15:8] |
+| 0x155 MCC_RAMPER_ACC_ FF | GAIN[7:0] | GAIN[7:0] | GAIN[7:0] | GAIN[7:0] | GAIN[7:0] | GAIN[7:0] | GAIN[7:0] | GAIN[7:0] |
+| 0x156 MCC_RAMPER_X_ ACTUAL_LATCH | RAMPER_X_ACTUAL_LATCH[31:24] | RAMPER_X_ACTUAL_LATCH[31:24] | RAMPER_X_ACTUAL_LATCH[31:24] | RAMPER_X_ACTUAL_LATCH[31:24] | RAMPER_X_ACTUAL_LATCH[31:24] | RAMPER_X_ACTUAL_LATCH[31:24] | RAMPER_X_ACTUAL_LATCH[31:24] | RAMPER_X_ACTUAL_LATCH[31:24] |
+| 0x156 MCC_RAMPER_X_ ACTUAL_LATCH | RAMPER_X_ACTUAL_LATCH[23:16] | RAMPER_X_ACTUAL_LATCH[23:16] | RAMPER_X_ACTUAL_LATCH[23:16] | RAMPER_X_ACTUAL_LATCH[23:16] | RAMPER_X_ACTUAL_LATCH[23:16] | RAMPER_X_ACTUAL_LATCH[23:16] | RAMPER_X_ACTUAL_LATCH[23:16] | RAMPER_X_ACTUAL_LATCH[23:16] |
+| 0x157 MCC_POSITION_ ACTUAL_LATCH | POSITION_ACTUAL_LATCH[31:24] | POSITION_ACTUAL_LATCH[31:24] | POSITION_ACTUAL_LATCH[31:24] | POSITION_ACTUAL_LATCH[31:24] | POSITION_ACTUAL_LATCH[31:24] | POSITION_ACTUAL_LATCH[31:24] | POSITION_ACTUAL_LATCH[31:24] | POSITION_ACTUAL_LATCH[31:24] |
+| 0x157 MCC_POSITION_ ACTUAL_LATCH | POSITION_ACTUAL_LATCH[23:16] | POSITION_ACTUAL_LATCH[23:16] | POSITION_ACTUAL_LATCH[23:16] | POSITION_ACTUAL_LATCH[23:16] | POSITION_ACTUAL_LATCH[23:16] | POSITION_ACTUAL_LATCH[23:16] | POSITION_ACTUAL_LATCH[23:16] | POSITION_ACTUAL_LATCH[23:16] |
+| 0x157 MCC_POSITION_ ACTUAL_LATCH | RAMPER_X_ACTUAL_LATCH[7:0] | RAMPER_X_ACTUAL_LATCH[7:0] | RAMPER_X_ACTUAL_LATCH[7:0] | RAMPER_X_ACTUAL_LATCH[7:0] | RAMPER_X_ACTUAL_LATCH[7:0] | RAMPER_X_ACTUAL_LATCH[7:0] | RAMPER_X_ACTUAL_LATCH[7:0] | RAMPER_X_ACTUAL_LATCH[7:0] |
+| 0x160 |  |  |  |  |  |  |  |  |
+| 0x160 | POSITION_ACTUAL_LATCH[7:0] | POSITION_ACTUAL_LATCH[7:0] | POSITION_ACTUAL_LATCH[7:0] | POSITION_ACTUAL_LATCH[7:0] | POSITION_ACTUAL_LATCH[7:0] | POSITION_ACTUAL_LATCH[7:0] | POSITION_ACTUAL_LATCH[7:0] | POSITION_ACTUAL_LATCH[7:0] |
+| 0x161 | PRBS_AMPLITUDE[31:24] | PRBS_AMPLITUDE[31:24] | PRBS_AMPLITUDE[31:24] | PRBS_AMPLITUDE[31:24] | PRBS_AMPLITUDE[31:24] | PRBS_AMPLITUDE[31:24] | PRBS_AMPLITUDE[31:24] | PRBS_AMPLITUDE[31:24] |
+| 0x161 | PRBS_AMPLITUDE[23:16] | PRBS_AMPLITUDE[23:16] | PRBS_AMPLITUDE[23:16] | PRBS_AMPLITUDE[23:16] | PRBS_AMPLITUDE[23:16] | PRBS_AMPLITUDE[23:16] | PRBS_AMPLITUDE[23:16] | PRBS_AMPLITUDE[23:16] |
+| 0x161 | PRBS_AMPLITUDE[15:8] | PRBS_AMPLITUDE[15:8] | PRBS_AMPLITUDE[15:8] | PRBS_AMPLITUDE[15:8] | PRBS_AMPLITUDE[15:8] | PRBS_AMPLITUDE[15:8] | PRBS_AMPLITUDE[15:8] | PRBS_AMPLITUDE[15:8] |
+| 0x161 | PRBS_AMPLITUDE[7:0] | PRBS_AMPLITUDE[7:0] | PRBS_AMPLITUDE[7:0] | PRBS_AMPLITUDE[7:0] | PRBS_AMPLITUDE[7:0] | PRBS_AMPLITUDE[7:0] | PRBS_AMPLITUDE[7:0] | PRBS_AMPLITUDE[7:0] |
+| MCC_PRBS_DOWN_ SAMPLING_RATIO |  |  |  |  |  |  |  |  |
+| MCC_PRBS_DOWN_ SAMPLING_RATIO | PRBS_DOWN_SAMPLING_RATIO | PRBS_DOWN_SAMPLING_RATIO | PRBS_DOWN_SAMPLING_RATIO | PRBS_DOWN_SAMPLING_RATIO | PRBS_DOWN_SAMPLING_RATIO | PRBS_DOWN_SAMPLING_RATIO | PRBS_DOWN_SAMPLING_RATIO | PRBS_DOWN_SAMPLING_RATIO |
+| 0x180 MCC_PID_CONFIG |  |  |  |  |  |  |  |  |
+| 0x180 MCC_PID_CONFIG | POS_SMPL | POS_SMPL | POS_SMPL | POS_SMPL | POS_SMPL | POS_SMPL | POS_SMPL | POS_SMPL |
+| 0x180 MCC_PID_CONFIG | POSITION_NORM_I POSITION_NORM_P | POSITION_NORM_I POSITION_NORM_P | POSITION_NORM_I POSITION_NORM_P | POSITION_NORM_I POSITION_NORM_P | POSITION_NORM_I POSITION_NORM_P | POSITION_NORM_I POSITION_NORM_P | POSITION_NORM_I POSITION_NORM_P | POSITION_NORM_I POSITION_NORM_P |
+| 0x180 MCC_PID_CONFIG | VEL_SCALE | VELOCITY_NORM_I VELOCITY_NORM_P | VELOCITY_NORM_I VELOCITY_NORM_P | CURRENT_ NORM_I | CURRENT_ NORM_P | KEEP_ POS_ TARGET |  |  |
 
-| ADDRESS & NAME                    |                               | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   |                               |
-|-----------------------------------|-------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|-------------------------------|
-| 0x181 MCC_PID_FLUX_ COEFF         |                               | P[15:8]                                | P[15:8]                                | P[15:8]                                | P[15:8]                                | P[15:8]                                |                               |
-| 0x181 MCC_PID_FLUX_ COEFF         |                               | P[7:0]                                 | P[7:0]                                 | P[7:0]                                 | P[7:0]                                 | P[7:0]                                 |                               |
-| 0x181 MCC_PID_FLUX_ COEFF         |                               | I[15:8]                                | I[15:8]                                | I[15:8]                                | I[15:8]                                | I[15:8]                                |                               |
-| 0x181 MCC_PID_FLUX_ COEFF         |                               | I[7:0]                                 | I[7:0]                                 | I[7:0]                                 | I[7:0]                                 | I[7:0]                                 |                               |
-| 0x182 MCC_PID_TORQUE_ COEFF       |                               | P[15:8]                                | P[15:8]                                | P[15:8]                                | P[15:8]                                | P[15:8]                                |                               |
-| 0x182 MCC_PID_TORQUE_ COEFF       |                               | P[7:0]                                 | P[7:0]                                 | P[7:0]                                 | P[7:0]                                 | P[7:0]                                 |                               |
-| 0x182 MCC_PID_TORQUE_ COEFF       |                               | I[15:8]                                | I[15:8]                                | I[15:8]                                | I[15:8]                                | I[15:8]                                |                               |
-| 0x182 MCC_PID_TORQUE_ COEFF       |                               | I[7:0]                                 | I[7:0]                                 | I[7:0]                                 | I[7:0]                                 | I[7:0]                                 |                               |
-| 0x183 MCC_PID_ FIELDWEAK_COEFF    |                               | P[15:8]                                | P[15:8]                                | P[15:8]                                | P[15:8]                                | P[15:8]                                |                               |
-| 0x183 MCC_PID_ FIELDWEAK_COEFF    |                               | P[7:0]                                 | P[7:0]                                 | P[7:0]                                 | P[7:0]                                 | P[7:0]                                 |                               |
-| 0x183 MCC_PID_ FIELDWEAK_COEFF    |                               | I[15:8]                                | I[15:8]                                | I[15:8]                                | I[15:8]                                | I[15:8]                                |                               |
-| 0x183 MCC_PID_ FIELDWEAK_COEFF    |                               | I[7:0]                                 | I[7:0]                                 | I[7:0]                                 | I[7:0]                                 | I[7:0]                                 |                               |
-| 0x184 MCC_PID_U_S_MAX             |                               |                                        |                                        |                                        |                                        |                                        |                               |
-| 0x184 MCC_PID_U_S_MAX             |                               | U_S_MAX[15:8]                          | U_S_MAX[15:8]                          | U_S_MAX[15:8]                          | U_S_MAX[15:8]                          | U_S_MAX[15:8]                          |                               |
-| 0x184 MCC_PID_U_S_MAX             |                               | U_S_MAX[7:0]                           | U_S_MAX[7:0]                           | U_S_MAX[7:0]                           | U_S_MAX[7:0]                           | U_S_MAX[7:0]                           |                               |
-| 0x185 MCC_PID_VELOCITY_ COEFF     |                               | P[15:8]                                | P[15:8]                                | P[15:8]                                | P[15:8]                                | P[15:8]                                |                               |
-| 0x185 MCC_PID_VELOCITY_ COEFF     |                               | P[7:0]                                 | P[7:0]                                 | P[7:0]                                 | P[7:0]                                 | P[7:0]                                 |                               |
-| 0x185 MCC_PID_VELOCITY_ COEFF     |                               | I[15:8]                                | I[15:8]                                | I[15:8]                                | I[15:8]                                | I[15:8]                                |                               |
-| 0x185 MCC_PID_VELOCITY_ COEFF     |                               | I[7:0]                                 | I[7:0]                                 | I[7:0]                                 | I[7:0]                                 | I[7:0]                                 |                               |
-| 0x186 MCC_PID_POSITION_ COEFF     |                               | P[15:8]                                | P[15:8]                                | P[15:8]                                | P[15:8]                                | P[15:8]                                |                               |
-| 0x186 MCC_PID_POSITION_ COEFF     |                               | P[7:0]                                 | P[7:0]                                 | P[7:0]                                 | P[7:0]                                 | P[7:0]                                 |                               |
-| 0x186 MCC_PID_POSITION_ COEFF     |                               | I[15:8]                                | I[15:8]                                | I[15:8]                                | I[15:8]                                | I[15:8]                                |                               |
-| 0x186 MCC_PID_POSITION_ COEFF     |                               | I[7:0]                                 | I[7:0]                                 | I[7:0]                                 | I[7:0]                                 | I[7:0]                                 |                               |
-| 0x187 MCC_PID_POSITION_ TOLERANCE | PID_POSITION_TOLERANCE[30:24] | PID_POSITION_TOLERANCE[30:24]          | PID_POSITION_TOLERANCE[30:24]          | PID_POSITION_TOLERANCE[30:24]          | PID_POSITION_TOLERANCE[30:24]          | PID_POSITION_TOLERANCE[30:24]          | PID_POSITION_TOLERANCE[30:24] |
-| 0x188 MCC_PID_POSITION_           |                               |                                        |                                        |                                        |                                        |                                        |                               |
-| 0x188 MCC_PID_POSITION_           |                               |                                        |                                        |                                        |                                        |                                        |                               |
-| 0x188 MCC_PID_POSITION_           |                               |                                        |                                        |                                        |                                        |                                        |                               |
+| ADDRESS & NAME |  | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) |  |
+| - | - | - | - | - | - | - | - |
+| 0x181 MCC_PID_FLUX_ COEFF |  | P[15:8] | P[15:8] | P[15:8] | P[15:8] | P[15:8] |  |
+| 0x181 MCC_PID_FLUX_ COEFF |  | P[7:0] | P[7:0] | P[7:0] | P[7:0] | P[7:0] |  |
+| 0x181 MCC_PID_FLUX_ COEFF |  | I[15:8] | I[15:8] | I[15:8] | I[15:8] | I[15:8] |  |
+| 0x181 MCC_PID_FLUX_ COEFF |  | I[7:0] | I[7:0] | I[7:0] | I[7:0] | I[7:0] |  |
+| 0x182 MCC_PID_TORQUE_ COEFF |  | P[15:8] | P[15:8] | P[15:8] | P[15:8] | P[15:8] |  |
+| 0x182 MCC_PID_TORQUE_ COEFF |  | P[7:0] | P[7:0] | P[7:0] | P[7:0] | P[7:0] |  |
+| 0x182 MCC_PID_TORQUE_ COEFF |  | I[15:8] | I[15:8] | I[15:8] | I[15:8] | I[15:8] |  |
+| 0x182 MCC_PID_TORQUE_ COEFF |  | I[7:0] | I[7:0] | I[7:0] | I[7:0] | I[7:0] |  |
+| 0x183 MCC_PID_ FIELDWEAK_COEFF |  | P[15:8] | P[15:8] | P[15:8] | P[15:8] | P[15:8] |  |
+| 0x183 MCC_PID_ FIELDWEAK_COEFF |  | P[7:0] | P[7:0] | P[7:0] | P[7:0] | P[7:0] |  |
+| 0x183 MCC_PID_ FIELDWEAK_COEFF |  | I[15:8] | I[15:8] | I[15:8] | I[15:8] | I[15:8] |  |
+| 0x183 MCC_PID_ FIELDWEAK_COEFF |  | I[7:0] | I[7:0] | I[7:0] | I[7:0] | I[7:0] |  |
+| 0x184 MCC_PID_U_S_MAX |  |  |  |  |  |  |  |
+| 0x184 MCC_PID_U_S_MAX |  | U_S_MAX[15:8] | U_S_MAX[15:8] | U_S_MAX[15:8] | U_S_MAX[15:8] | U_S_MAX[15:8] |  |
+| 0x184 MCC_PID_U_S_MAX |  | U_S_MAX[7:0] | U_S_MAX[7:0] | U_S_MAX[7:0] | U_S_MAX[7:0] | U_S_MAX[7:0] |  |
+| 0x185 MCC_PID_VELOCITY_ COEFF |  | P[15:8] | P[15:8] | P[15:8] | P[15:8] | P[15:8] |  |
+| 0x185 MCC_PID_VELOCITY_ COEFF |  | P[7:0] | P[7:0] | P[7:0] | P[7:0] | P[7:0] |  |
+| 0x185 MCC_PID_VELOCITY_ COEFF |  | I[15:8] | I[15:8] | I[15:8] | I[15:8] | I[15:8] |  |
+| 0x185 MCC_PID_VELOCITY_ COEFF |  | I[7:0] | I[7:0] | I[7:0] | I[7:0] | I[7:0] |  |
+| 0x186 MCC_PID_POSITION_ COEFF |  | P[15:8] | P[15:8] | P[15:8] | P[15:8] | P[15:8] |  |
+| 0x186 MCC_PID_POSITION_ COEFF |  | P[7:0] | P[7:0] | P[7:0] | P[7:0] | P[7:0] |  |
+| 0x186 MCC_PID_POSITION_ COEFF |  | I[15:8] | I[15:8] | I[15:8] | I[15:8] | I[15:8] |  |
+| 0x186 MCC_PID_POSITION_ COEFF |  | I[7:0] | I[7:0] | I[7:0] | I[7:0] | I[7:0] |  |
+| 0x187 MCC_PID_POSITION_ TOLERANCE | PID_POSITION_TOLERANCE[30:24] | PID_POSITION_TOLERANCE[30:24] | PID_POSITION_TOLERANCE[30:24] | PID_POSITION_TOLERANCE[30:24] | PID_POSITION_TOLERANCE[30:24] | PID_POSITION_TOLERANCE[30:24] | PID_POSITION_TOLERANCE[30:24] |
+| 0x188 MCC_PID_POSITION_ |  |  |  |  |  |  |  |
+| 0x188 MCC_PID_POSITION_ |  |  |  |  |  |  |  |
+| 0x188 MCC_PID_POSITION_ |  |  |  |  |  |  |  |
 
-| ADDRESS & NAME                     | FIELDS                                     | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)       | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)       | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)       | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)       |                                            |                                            |
-|------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|
-| 0x189 MCC_PID_UQ_UD_ LIMITS        |                                            |                                            |                                            |                                            |                                            |                                            |                                            |
-| 0x189 MCC_PID_UQ_UD_ LIMITS        | PID_UQ_UD_LIMITS[15:8]                     | PID_UQ_UD_LIMITS[15:8]                     | PID_UQ_UD_LIMITS[15:8]                     | PID_UQ_UD_LIMITS[15:8]                     | PID_UQ_UD_LIMITS[15:8]                     | PID_UQ_UD_LIMITS[15:8]                     | PID_UQ_UD_LIMITS[15:8]                     |
-| 0x189 MCC_PID_UQ_UD_ LIMITS        | PID_UQ_UD_LIMITS[7:0]                      | PID_UQ_UD_LIMITS[7:0]                      | PID_UQ_UD_LIMITS[7:0]                      | PID_UQ_UD_LIMITS[7:0]                      | PID_UQ_UD_LIMITS[7:0]                      | PID_UQ_UD_LIMITS[7:0]                      | PID_UQ_UD_LIMITS[7:0]                      |
-| 0x18A MCC_PID_TORQUE_ FLUX_LIMITS  | PID_TORQUE_LIMIT[14:8]                     | PID_TORQUE_LIMIT[14:8]                     | PID_TORQUE_LIMIT[14:8]                     | PID_TORQUE_LIMIT[14:8]                     | PID_TORQUE_LIMIT[14:8]                     | PID_TORQUE_LIMIT[14:8]                     | PID_TORQUE_LIMIT[14:8]                     |
-| 0x18A MCC_PID_TORQUE_ FLUX_LIMITS  | PID_TORQUE_LIMIT[7:0]                      | PID_TORQUE_LIMIT[7:0]                      | PID_TORQUE_LIMIT[7:0]                      | PID_TORQUE_LIMIT[7:0]                      | PID_TORQUE_LIMIT[7:0]                      | PID_TORQUE_LIMIT[7:0]                      | PID_TORQUE_LIMIT[7:0]                      |
-| 0x18A MCC_PID_TORQUE_ FLUX_LIMITS  | PID_FLUX_LIMIT[14:8]                       | PID_FLUX_LIMIT[14:8]                       | PID_FLUX_LIMIT[14:8]                       | PID_FLUX_LIMIT[14:8]                       | PID_FLUX_LIMIT[14:8]                       | PID_FLUX_LIMIT[14:8]                       | PID_FLUX_LIMIT[14:8]                       |
-| 0x18A MCC_PID_TORQUE_ FLUX_LIMITS  | PID_FLUX_LIMIT[7:0]                        | PID_FLUX_LIMIT[7:0]                        | PID_FLUX_LIMIT[7:0]                        | PID_FLUX_LIMIT[7:0]                        | PID_FLUX_LIMIT[7:0]                        | PID_FLUX_LIMIT[7:0]                        | PID_FLUX_LIMIT[7:0]                        |
-| 0x18B MCC_PID_VELOCITY_ LIMIT      | PID_VELOCITY_LIMIT[30:24]                  | PID_VELOCITY_LIMIT[30:24]                  | PID_VELOCITY_LIMIT[30:24]                  | PID_VELOCITY_LIMIT[30:24]                  | PID_VELOCITY_LIMIT[30:24]                  | PID_VELOCITY_LIMIT[30:24]                  | PID_VELOCITY_LIMIT[30:24]                  |
-| 0x18B MCC_PID_VELOCITY_ LIMIT      | PID_VELOCITY_LIMIT[23:16]                  | PID_VELOCITY_LIMIT[23:16]                  | PID_VELOCITY_LIMIT[23:16]                  | PID_VELOCITY_LIMIT[23:16]                  | PID_VELOCITY_LIMIT[23:16]                  | PID_VELOCITY_LIMIT[23:16]                  | PID_VELOCITY_LIMIT[23:16]                  |
-| 0x18B MCC_PID_VELOCITY_ LIMIT      | PID_VELOCITY_LIMIT[15:8]                   | PID_VELOCITY_LIMIT[15:8]                   | PID_VELOCITY_LIMIT[15:8]                   | PID_VELOCITY_LIMIT[15:8]                   | PID_VELOCITY_LIMIT[15:8]                   | PID_VELOCITY_LIMIT[15:8]                   | PID_VELOCITY_LIMIT[15:8]                   |
-| 0x18B MCC_PID_VELOCITY_ LIMIT      | PID_VELOCITY_LIMIT[7:0]                    | PID_VELOCITY_LIMIT[7:0]                    | PID_VELOCITY_LIMIT[7:0]                    | PID_VELOCITY_LIMIT[7:0]                    | PID_VELOCITY_LIMIT[7:0]                    | PID_VELOCITY_LIMIT[7:0]                    | PID_VELOCITY_LIMIT[7:0]                    |
-| 0x18C MCC_PID_POSITION_            | PID_POSITION_LIMIT_LOW[31:24]              | PID_POSITION_LIMIT_LOW[31:24]              | PID_POSITION_LIMIT_LOW[31:24]              | PID_POSITION_LIMIT_LOW[31:24]              | PID_POSITION_LIMIT_LOW[31:24]              | PID_POSITION_LIMIT_LOW[31:24]              | PID_POSITION_LIMIT_LOW[31:24]              |
-| 0x18C MCC_PID_POSITION_            | PID_POSITION_LIMIT_LOW[23:16]              | PID_POSITION_LIMIT_LOW[23:16]              | PID_POSITION_LIMIT_LOW[23:16]              | PID_POSITION_LIMIT_LOW[23:16]              | PID_POSITION_LIMIT_LOW[23:16]              | PID_POSITION_LIMIT_LOW[23:16]              | PID_POSITION_LIMIT_LOW[23:16]              |
-| 0x18C MCC_PID_POSITION_            | PID_POSITION_LIMIT_LOW[15:8]               | PID_POSITION_LIMIT_LOW[15:8]               | PID_POSITION_LIMIT_LOW[15:8]               | PID_POSITION_LIMIT_LOW[15:8]               | PID_POSITION_LIMIT_LOW[15:8]               | PID_POSITION_LIMIT_LOW[15:8]               | PID_POSITION_LIMIT_LOW[15:8]               |
-| 0x18C MCC_PID_POSITION_            | PID_POSITION_LIMIT_LOW[7:0]                | PID_POSITION_LIMIT_LOW[7:0]                | PID_POSITION_LIMIT_LOW[7:0]                | PID_POSITION_LIMIT_LOW[7:0]                | PID_POSITION_LIMIT_LOW[7:0]                | PID_POSITION_LIMIT_LOW[7:0]                | PID_POSITION_LIMIT_LOW[7:0]                |
-| 0x18D MCC_PID_POSITION_ LIMIT_HIGH | PID_POSITION_LIMIT_HIGH[31:24]             | PID_POSITION_LIMIT_HIGH[31:24]             | PID_POSITION_LIMIT_HIGH[31:24]             | PID_POSITION_LIMIT_HIGH[31:24]             | PID_POSITION_LIMIT_HIGH[31:24]             | PID_POSITION_LIMIT_HIGH[31:24]             | PID_POSITION_LIMIT_HIGH[31:24]             |
-| 0x18D MCC_PID_POSITION_ LIMIT_HIGH | PID_POSITION_LIMIT_HIGH[23:16]             | PID_POSITION_LIMIT_HIGH[23:16]             | PID_POSITION_LIMIT_HIGH[23:16]             | PID_POSITION_LIMIT_HIGH[23:16]             | PID_POSITION_LIMIT_HIGH[23:16]             | PID_POSITION_LIMIT_HIGH[23:16]             | PID_POSITION_LIMIT_HIGH[23:16]             |
-| 0x18D MCC_PID_POSITION_ LIMIT_HIGH | PID_POSITION_LIMIT_HIGH[15:8]              | PID_POSITION_LIMIT_HIGH[15:8]              | PID_POSITION_LIMIT_HIGH[15:8]              | PID_POSITION_LIMIT_HIGH[15:8]              | PID_POSITION_LIMIT_HIGH[15:8]              | PID_POSITION_LIMIT_HIGH[15:8]              | PID_POSITION_LIMIT_HIGH[15:8]              |
-| 0x18D MCC_PID_POSITION_ LIMIT_HIGH | PID_POSITION_LIMIT_HIGH[7:0]               | PID_POSITION_LIMIT_HIGH[7:0]               | PID_POSITION_LIMIT_HIGH[7:0]               | PID_POSITION_LIMIT_HIGH[7:0]               | PID_POSITION_LIMIT_HIGH[7:0]               | PID_POSITION_LIMIT_HIGH[7:0]               | PID_POSITION_LIMIT_HIGH[7:0]               |
-| 0x18E MCC_PID_TORQUE_ FLUX_TARGET  | PID_TORQUE_TARGET[15:8]                    | PID_TORQUE_TARGET[15:8]                    | PID_TORQUE_TARGET[15:8]                    | PID_TORQUE_TARGET[15:8]                    | PID_TORQUE_TARGET[15:8]                    | PID_TORQUE_TARGET[15:8]                    | PID_TORQUE_TARGET[15:8]                    |
-| 0x18E MCC_PID_TORQUE_ FLUX_TARGET  | PID_TORQUE_TARGET[7:0]                     | PID_TORQUE_TARGET[7:0]                     | PID_TORQUE_TARGET[7:0]                     | PID_TORQUE_TARGET[7:0]                     | PID_TORQUE_TARGET[7:0]                     | PID_TORQUE_TARGET[7:0]                     | PID_TORQUE_TARGET[7:0]                     |
-| 0x18E MCC_PID_TORQUE_ FLUX_TARGET  | PID_FLUX_TARGET[15:8]                      | PID_FLUX_TARGET[15:8]                      | PID_FLUX_TARGET[15:8]                      | PID_FLUX_TARGET[15:8]                      | PID_FLUX_TARGET[15:8]                      | PID_FLUX_TARGET[15:8]                      | PID_FLUX_TARGET[15:8]                      |
-| 0x18E MCC_PID_TORQUE_ FLUX_TARGET  | PID_FLUX_TARGET[7:0]                       | PID_FLUX_TARGET[7:0]                       | PID_FLUX_TARGET[7:0]                       | PID_FLUX_TARGET[7:0]                       | PID_FLUX_TARGET[7:0]                       | PID_FLUX_TARGET[7:0]                       | PID_FLUX_TARGET[7:0]                       |
-| 0x18F MCC_PID_TORQUE_ FLUX_OFFSET  | PID_TORQUE_OFFSET[15:8]                    | PID_TORQUE_OFFSET[15:8]                    | PID_TORQUE_OFFSET[15:8]                    | PID_TORQUE_OFFSET[15:8]                    | PID_TORQUE_OFFSET[15:8]                    | PID_TORQUE_OFFSET[15:8]                    | PID_TORQUE_OFFSET[15:8]                    |
-| 0x18F MCC_PID_TORQUE_ FLUX_OFFSET  | PID_TORQUE_OFFSET[7:0]                     | PID_TORQUE_OFFSET[7:0]                     | PID_TORQUE_OFFSET[7:0]                     | PID_TORQUE_OFFSET[7:0]                     | PID_TORQUE_OFFSET[7:0]                     | PID_TORQUE_OFFSET[7:0]                     | PID_TORQUE_OFFSET[7:0]                     |
-| 0x18F MCC_PID_TORQUE_ FLUX_OFFSET  | PID_FLUX_OFFSET[15:8] PID_FLUX_OFFSET[7:0] | PID_FLUX_OFFSET[15:8] PID_FLUX_OFFSET[7:0] | PID_FLUX_OFFSET[15:8] PID_FLUX_OFFSET[7:0] | PID_FLUX_OFFSET[15:8] PID_FLUX_OFFSET[7:0] | PID_FLUX_OFFSET[15:8] PID_FLUX_OFFSET[7:0] | PID_FLUX_OFFSET[15:8] PID_FLUX_OFFSET[7:0] | PID_FLUX_OFFSET[15:8] PID_FLUX_OFFSET[7:0] |
-| 0x190 MCC_PID_VELOCITY_ TARGET     | PID_VELOCITY_TARGET[31:24]                 | PID_VELOCITY_TARGET[31:24]                 | PID_VELOCITY_TARGET[31:24]                 | PID_VELOCITY_TARGET[31:24]                 | PID_VELOCITY_TARGET[31:24]                 | PID_VELOCITY_TARGET[31:24]                 | PID_VELOCITY_TARGET[31:24]                 |
-| 0x190 MCC_PID_VELOCITY_ TARGET     | PID_VELOCITY_TARGET[23:16]                 | PID_VELOCITY_TARGET[23:16]                 | PID_VELOCITY_TARGET[23:16]                 | PID_VELOCITY_TARGET[23:16]                 | PID_VELOCITY_TARGET[23:16]                 | PID_VELOCITY_TARGET[23:16]                 | PID_VELOCITY_TARGET[23:16]                 |
+| ADDRESS & NAME | FIELDS | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) |  |  |
+| - | - | - | - | - | - | - | - |
+| 0x189 MCC_PID_UQ_UD_ LIMITS |  |  |  |  |  |  |  |
+| 0x189 MCC_PID_UQ_UD_ LIMITS | PID_UQ_UD_LIMITS[15:8] | PID_UQ_UD_LIMITS[15:8] | PID_UQ_UD_LIMITS[15:8] | PID_UQ_UD_LIMITS[15:8] | PID_UQ_UD_LIMITS[15:8] | PID_UQ_UD_LIMITS[15:8] | PID_UQ_UD_LIMITS[15:8] |
+| 0x189 MCC_PID_UQ_UD_ LIMITS | PID_UQ_UD_LIMITS[7:0] | PID_UQ_UD_LIMITS[7:0] | PID_UQ_UD_LIMITS[7:0] | PID_UQ_UD_LIMITS[7:0] | PID_UQ_UD_LIMITS[7:0] | PID_UQ_UD_LIMITS[7:0] | PID_UQ_UD_LIMITS[7:0] |
+| 0x18A MCC_PID_TORQUE_ FLUX_LIMITS | PID_TORQUE_LIMIT[14:8] | PID_TORQUE_LIMIT[14:8] | PID_TORQUE_LIMIT[14:8] | PID_TORQUE_LIMIT[14:8] | PID_TORQUE_LIMIT[14:8] | PID_TORQUE_LIMIT[14:8] | PID_TORQUE_LIMIT[14:8] |
+| 0x18A MCC_PID_TORQUE_ FLUX_LIMITS | PID_TORQUE_LIMIT[7:0] | PID_TORQUE_LIMIT[7:0] | PID_TORQUE_LIMIT[7:0] | PID_TORQUE_LIMIT[7:0] | PID_TORQUE_LIMIT[7:0] | PID_TORQUE_LIMIT[7:0] | PID_TORQUE_LIMIT[7:0] |
+| 0x18A MCC_PID_TORQUE_ FLUX_LIMITS | PID_FLUX_LIMIT[14:8] | PID_FLUX_LIMIT[14:8] | PID_FLUX_LIMIT[14:8] | PID_FLUX_LIMIT[14:8] | PID_FLUX_LIMIT[14:8] | PID_FLUX_LIMIT[14:8] | PID_FLUX_LIMIT[14:8] |
+| 0x18A MCC_PID_TORQUE_ FLUX_LIMITS | PID_FLUX_LIMIT[7:0] | PID_FLUX_LIMIT[7:0] | PID_FLUX_LIMIT[7:0] | PID_FLUX_LIMIT[7:0] | PID_FLUX_LIMIT[7:0] | PID_FLUX_LIMIT[7:0] | PID_FLUX_LIMIT[7:0] |
+| 0x18B MCC_PID_VELOCITY_ LIMIT | PID_VELOCITY_LIMIT[30:24] | PID_VELOCITY_LIMIT[30:24] | PID_VELOCITY_LIMIT[30:24] | PID_VELOCITY_LIMIT[30:24] | PID_VELOCITY_LIMIT[30:24] | PID_VELOCITY_LIMIT[30:24] | PID_VELOCITY_LIMIT[30:24] |
+| 0x18B MCC_PID_VELOCITY_ LIMIT | PID_VELOCITY_LIMIT[23:16] | PID_VELOCITY_LIMIT[23:16] | PID_VELOCITY_LIMIT[23:16] | PID_VELOCITY_LIMIT[23:16] | PID_VELOCITY_LIMIT[23:16] | PID_VELOCITY_LIMIT[23:16] | PID_VELOCITY_LIMIT[23:16] |
+| 0x18B MCC_PID_VELOCITY_ LIMIT | PID_VELOCITY_LIMIT[15:8] | PID_VELOCITY_LIMIT[15:8] | PID_VELOCITY_LIMIT[15:8] | PID_VELOCITY_LIMIT[15:8] | PID_VELOCITY_LIMIT[15:8] | PID_VELOCITY_LIMIT[15:8] | PID_VELOCITY_LIMIT[15:8] |
+| 0x18B MCC_PID_VELOCITY_ LIMIT | PID_VELOCITY_LIMIT[7:0] | PID_VELOCITY_LIMIT[7:0] | PID_VELOCITY_LIMIT[7:0] | PID_VELOCITY_LIMIT[7:0] | PID_VELOCITY_LIMIT[7:0] | PID_VELOCITY_LIMIT[7:0] | PID_VELOCITY_LIMIT[7:0] |
+| 0x18C MCC_PID_POSITION_ | PID_POSITION_LIMIT_LOW[31:24] | PID_POSITION_LIMIT_LOW[31:24] | PID_POSITION_LIMIT_LOW[31:24] | PID_POSITION_LIMIT_LOW[31:24] | PID_POSITION_LIMIT_LOW[31:24] | PID_POSITION_LIMIT_LOW[31:24] | PID_POSITION_LIMIT_LOW[31:24] |
+| 0x18C MCC_PID_POSITION_ | PID_POSITION_LIMIT_LOW[23:16] | PID_POSITION_LIMIT_LOW[23:16] | PID_POSITION_LIMIT_LOW[23:16] | PID_POSITION_LIMIT_LOW[23:16] | PID_POSITION_LIMIT_LOW[23:16] | PID_POSITION_LIMIT_LOW[23:16] | PID_POSITION_LIMIT_LOW[23:16] |
+| 0x18C MCC_PID_POSITION_ | PID_POSITION_LIMIT_LOW[15:8] | PID_POSITION_LIMIT_LOW[15:8] | PID_POSITION_LIMIT_LOW[15:8] | PID_POSITION_LIMIT_LOW[15:8] | PID_POSITION_LIMIT_LOW[15:8] | PID_POSITION_LIMIT_LOW[15:8] | PID_POSITION_LIMIT_LOW[15:8] |
+| 0x18C MCC_PID_POSITION_ | PID_POSITION_LIMIT_LOW[7:0] | PID_POSITION_LIMIT_LOW[7:0] | PID_POSITION_LIMIT_LOW[7:0] | PID_POSITION_LIMIT_LOW[7:0] | PID_POSITION_LIMIT_LOW[7:0] | PID_POSITION_LIMIT_LOW[7:0] | PID_POSITION_LIMIT_LOW[7:0] |
+| 0x18D MCC_PID_POSITION_ LIMIT_HIGH | PID_POSITION_LIMIT_HIGH[31:24] | PID_POSITION_LIMIT_HIGH[31:24] | PID_POSITION_LIMIT_HIGH[31:24] | PID_POSITION_LIMIT_HIGH[31:24] | PID_POSITION_LIMIT_HIGH[31:24] | PID_POSITION_LIMIT_HIGH[31:24] | PID_POSITION_LIMIT_HIGH[31:24] |
+| 0x18D MCC_PID_POSITION_ LIMIT_HIGH | PID_POSITION_LIMIT_HIGH[23:16] | PID_POSITION_LIMIT_HIGH[23:16] | PID_POSITION_LIMIT_HIGH[23:16] | PID_POSITION_LIMIT_HIGH[23:16] | PID_POSITION_LIMIT_HIGH[23:16] | PID_POSITION_LIMIT_HIGH[23:16] | PID_POSITION_LIMIT_HIGH[23:16] |
+| 0x18D MCC_PID_POSITION_ LIMIT_HIGH | PID_POSITION_LIMIT_HIGH[15:8] | PID_POSITION_LIMIT_HIGH[15:8] | PID_POSITION_LIMIT_HIGH[15:8] | PID_POSITION_LIMIT_HIGH[15:8] | PID_POSITION_LIMIT_HIGH[15:8] | PID_POSITION_LIMIT_HIGH[15:8] | PID_POSITION_LIMIT_HIGH[15:8] |
+| 0x18D MCC_PID_POSITION_ LIMIT_HIGH | PID_POSITION_LIMIT_HIGH[7:0] | PID_POSITION_LIMIT_HIGH[7:0] | PID_POSITION_LIMIT_HIGH[7:0] | PID_POSITION_LIMIT_HIGH[7:0] | PID_POSITION_LIMIT_HIGH[7:0] | PID_POSITION_LIMIT_HIGH[7:0] | PID_POSITION_LIMIT_HIGH[7:0] |
+| 0x18E MCC_PID_TORQUE_ FLUX_TARGET | PID_TORQUE_TARGET[15:8] | PID_TORQUE_TARGET[15:8] | PID_TORQUE_TARGET[15:8] | PID_TORQUE_TARGET[15:8] | PID_TORQUE_TARGET[15:8] | PID_TORQUE_TARGET[15:8] | PID_TORQUE_TARGET[15:8] |
+| 0x18E MCC_PID_TORQUE_ FLUX_TARGET | PID_TORQUE_TARGET[7:0] | PID_TORQUE_TARGET[7:0] | PID_TORQUE_TARGET[7:0] | PID_TORQUE_TARGET[7:0] | PID_TORQUE_TARGET[7:0] | PID_TORQUE_TARGET[7:0] | PID_TORQUE_TARGET[7:0] |
+| 0x18E MCC_PID_TORQUE_ FLUX_TARGET | PID_FLUX_TARGET[15:8] | PID_FLUX_TARGET[15:8] | PID_FLUX_TARGET[15:8] | PID_FLUX_TARGET[15:8] | PID_FLUX_TARGET[15:8] | PID_FLUX_TARGET[15:8] | PID_FLUX_TARGET[15:8] |
+| 0x18E MCC_PID_TORQUE_ FLUX_TARGET | PID_FLUX_TARGET[7:0] | PID_FLUX_TARGET[7:0] | PID_FLUX_TARGET[7:0] | PID_FLUX_TARGET[7:0] | PID_FLUX_TARGET[7:0] | PID_FLUX_TARGET[7:0] | PID_FLUX_TARGET[7:0] |
+| 0x18F MCC_PID_TORQUE_ FLUX_OFFSET | PID_TORQUE_OFFSET[15:8] | PID_TORQUE_OFFSET[15:8] | PID_TORQUE_OFFSET[15:8] | PID_TORQUE_OFFSET[15:8] | PID_TORQUE_OFFSET[15:8] | PID_TORQUE_OFFSET[15:8] | PID_TORQUE_OFFSET[15:8] |
+| 0x18F MCC_PID_TORQUE_ FLUX_OFFSET | PID_TORQUE_OFFSET[7:0] | PID_TORQUE_OFFSET[7:0] | PID_TORQUE_OFFSET[7:0] | PID_TORQUE_OFFSET[7:0] | PID_TORQUE_OFFSET[7:0] | PID_TORQUE_OFFSET[7:0] | PID_TORQUE_OFFSET[7:0] |
+| 0x18F MCC_PID_TORQUE_ FLUX_OFFSET | PID_FLUX_OFFSET[15:8] PID_FLUX_OFFSET[7:0] | PID_FLUX_OFFSET[15:8] PID_FLUX_OFFSET[7:0] | PID_FLUX_OFFSET[15:8] PID_FLUX_OFFSET[7:0] | PID_FLUX_OFFSET[15:8] PID_FLUX_OFFSET[7:0] | PID_FLUX_OFFSET[15:8] PID_FLUX_OFFSET[7:0] | PID_FLUX_OFFSET[15:8] PID_FLUX_OFFSET[7:0] | PID_FLUX_OFFSET[15:8] PID_FLUX_OFFSET[7:0] |
+| 0x190 MCC_PID_VELOCITY_ TARGET | PID_VELOCITY_TARGET[31:24] | PID_VELOCITY_TARGET[31:24] | PID_VELOCITY_TARGET[31:24] | PID_VELOCITY_TARGET[31:24] | PID_VELOCITY_TARGET[31:24] | PID_VELOCITY_TARGET[31:24] | PID_VELOCITY_TARGET[31:24] |
+| 0x190 MCC_PID_VELOCITY_ TARGET | PID_VELOCITY_TARGET[23:16] | PID_VELOCITY_TARGET[23:16] | PID_VELOCITY_TARGET[23:16] | PID_VELOCITY_TARGET[23:16] | PID_VELOCITY_TARGET[23:16] | PID_VELOCITY_TARGET[23:16] | PID_VELOCITY_TARGET[23:16] |
 
-| ADDRESS & NAME                    |                        | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)                                                                                                                  | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)                                                                                                                  | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)                                                                                                                  | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)                                                                                                                  |
-|-----------------------------------|------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
-|                                   |                        | PID_VELOCITY_OFFSET[31:24]                                                                                                                            | PID_VELOCITY_OFFSET[31:24]                                                                                                                            | PID_VELOCITY_OFFSET[31:24]                                                                                                                            | PID_VELOCITY_OFFSET[31:24]                                                                                                                            |
-| 0x191                             |                        | PID_VELOCITY_OFFSET[23:16]                                                                                                                            | PID_VELOCITY_OFFSET[23:16]                                                                                                                            | PID_VELOCITY_OFFSET[23:16]                                                                                                                            | PID_VELOCITY_OFFSET[23:16]                                                                                                                            |
-| MCC_PID_VELOCITY_ OFFSET          |                        | PID_VELOCITY_OFFSET[15:8]                                                                                                                             | PID_VELOCITY_OFFSET[15:8]                                                                                                                             | PID_VELOCITY_OFFSET[15:8]                                                                                                                             | PID_VELOCITY_OFFSET[15:8]                                                                                                                             |
-|                                   |                        | PID_POSITION_TARGET[31:24]                                                                                                                            | PID_POSITION_TARGET[31:24]                                                                                                                            | PID_POSITION_TARGET[31:24]                                                                                                                            | PID_POSITION_TARGET[31:24]                                                                                                                            |
-| 0x192                             |                        | PID_POSITION_TARGET[23:16]                                                                                                                            | PID_POSITION_TARGET[23:16]                                                                                                                            | PID_POSITION_TARGET[23:16]                                                                                                                            | PID_POSITION_TARGET[23:16]                                                                                                                            |
-| MCC_PID_POSITION_                 |                        | PID_POSITION_TARGET[15:8]                                                                                                                             | PID_POSITION_TARGET[15:8]                                                                                                                             | PID_POSITION_TARGET[15:8]                                                                                                                             | PID_POSITION_TARGET[15:8]                                                                                                                             |
-| TARGET                            |                        |                                                                                                                                                       |                                                                                                                                                       |                                                                                                                                                       |                                                                                                                                                       |
-| 0x193 MCC_PID_TORQUE_ FLUX_ACTUAL |                        | PID_POSITION_TARGET[7:0]                                                                                                                              | PID_POSITION_TARGET[7:0]                                                                                                                              | PID_POSITION_TARGET[7:0]                                                                                                                              | PID_POSITION_TARGET[7:0]                                                                                                                              |
-|                                   |                        | PID_TORQUE_ACTUAL[15:8] PID_TORQUE_ACTUAL[7:0]                                                                                                        | PID_TORQUE_ACTUAL[15:8] PID_TORQUE_ACTUAL[7:0]                                                                                                        | PID_TORQUE_ACTUAL[15:8] PID_TORQUE_ACTUAL[7:0]                                                                                                        | PID_TORQUE_ACTUAL[15:8] PID_TORQUE_ACTUAL[7:0]                                                                                                        |
-|                                   |                        | PID_FLUX_ACTUAL[15:8]                                                                                                                                 | PID_FLUX_ACTUAL[15:8]                                                                                                                                 | PID_FLUX_ACTUAL[15:8]                                                                                                                                 | PID_FLUX_ACTUAL[15:8]                                                                                                                                 |
-|                                   |                        | PID_FLUX_ACTUAL[7:0]                                                                                                                                  | PID_FLUX_ACTUAL[7:0]                                                                                                                                  | PID_FLUX_ACTUAL[7:0]                                                                                                                                  | PID_FLUX_ACTUAL[7:0]                                                                                                                                  |
-| 0x195 MCC_PID_POSITION_ ACTUAL    |                        | PID_VELOCITY_ACTUAL[31:24] PID_VELOCITY_ACTUAL[23:16]                                                                                                 | PID_VELOCITY_ACTUAL[31:24] PID_VELOCITY_ACTUAL[23:16]                                                                                                 | PID_VELOCITY_ACTUAL[31:24] PID_VELOCITY_ACTUAL[23:16]                                                                                                 | PID_VELOCITY_ACTUAL[31:24] PID_VELOCITY_ACTUAL[23:16]                                                                                                 |
-| 0x196                             |                        | PID_VELOCITY_ACTUAL[7:0] PID_POSITION_ACTUAL[31:24] PID_POSITION_ACTUAL[23:16]                                                                        | PID_VELOCITY_ACTUAL[7:0] PID_POSITION_ACTUAL[31:24] PID_POSITION_ACTUAL[23:16]                                                                        | PID_VELOCITY_ACTUAL[7:0] PID_POSITION_ACTUAL[31:24] PID_POSITION_ACTUAL[23:16]                                                                        | PID_VELOCITY_ACTUAL[7:0] PID_POSITION_ACTUAL[31:24] PID_POSITION_ACTUAL[23:16]                                                                        |
-|                                   |                        | PID_POSITION_ACTUAL_OFFSET[31:24]                                                                                                                     | PID_POSITION_ACTUAL_OFFSET[31:24]                                                                                                                     | PID_POSITION_ACTUAL_OFFSET[31:24]                                                                                                                     | PID_POSITION_ACTUAL_OFFSET[31:24]                                                                                                                     |
-| MCC_PID_POSITION_ ACTUAL_OFFSET   |                        | PID_POSITION_ACTUAL[15:8] PID_POSITION_ACTUAL[7:0] PID_POSITION_ACTUAL_OFFSET[23:16] PID_POSITION_ACTUAL_OFFSET[15:8] PID_POSITION_ACTUAL_OFFSET[7:0] | PID_POSITION_ACTUAL[15:8] PID_POSITION_ACTUAL[7:0] PID_POSITION_ACTUAL_OFFSET[23:16] PID_POSITION_ACTUAL_OFFSET[15:8] PID_POSITION_ACTUAL_OFFSET[7:0] | PID_POSITION_ACTUAL[15:8] PID_POSITION_ACTUAL[7:0] PID_POSITION_ACTUAL_OFFSET[23:16] PID_POSITION_ACTUAL_OFFSET[15:8] PID_POSITION_ACTUAL_OFFSET[7:0] | PID_POSITION_ACTUAL[15:8] PID_POSITION_ACTUAL[7:0] PID_POSITION_ACTUAL_OFFSET[23:16] PID_POSITION_ACTUAL_OFFSET[15:8] PID_POSITION_ACTUAL_OFFSET[7:0] |
-| 0x197 MCC_PID_TORQUE_ ERROR       | PID_TORQUE_ERROR[15:8] |                                                                                                                                                       |                                                                                                                                                       |                                                                                                                                                       |                                                                                                                                                       |
-| 0x198                             |                        |                                                                                                                                                       |                                                                                                                                                       |                                                                                                                                                       |                                                                                                                                                       |
-| MCC_PID_FLUX_                     |                        |                                                                                                                                                       |                                                                                                                                                       |                                                                                                                                                       |                                                                                                                                                       |
-| ERROR                             |                        |                                                                                                                                                       |                                                                                                                                                       |                                                                                                                                                       |                                                                                                                                                       |
-|                                   | PID_FLUX_ERROR[7:0]    | PID_FLUX_ERROR[15:8]                                                                                                                                  |                                                                                                                                                       |                                                                                                                                                       |                                                                                                                                                       |
+| ADDRESS & NAME |  | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) |
+| - | - | - | - | - | - |
+|  |  | PID_VELOCITY_OFFSET[31:24] | PID_VELOCITY_OFFSET[31:24] | PID_VELOCITY_OFFSET[31:24] | PID_VELOCITY_OFFSET[31:24] |
+| 0x191 |  | PID_VELOCITY_OFFSET[23:16] | PID_VELOCITY_OFFSET[23:16] | PID_VELOCITY_OFFSET[23:16] | PID_VELOCITY_OFFSET[23:16] |
+| MCC_PID_VELOCITY_ OFFSET |  | PID_VELOCITY_OFFSET[15:8] | PID_VELOCITY_OFFSET[15:8] | PID_VELOCITY_OFFSET[15:8] | PID_VELOCITY_OFFSET[15:8] |
+|  |  | PID_POSITION_TARGET[31:24] | PID_POSITION_TARGET[31:24] | PID_POSITION_TARGET[31:24] | PID_POSITION_TARGET[31:24] |
+| 0x192 |  | PID_POSITION_TARGET[23:16] | PID_POSITION_TARGET[23:16] | PID_POSITION_TARGET[23:16] | PID_POSITION_TARGET[23:16] |
+| MCC_PID_POSITION_ |  | PID_POSITION_TARGET[15:8] | PID_POSITION_TARGET[15:8] | PID_POSITION_TARGET[15:8] | PID_POSITION_TARGET[15:8] |
+| TARGET |  |  |  |  |  |
+| 0x193 MCC_PID_TORQUE_ FLUX_ACTUAL |  | PID_POSITION_TARGET[7:0] | PID_POSITION_TARGET[7:0] | PID_POSITION_TARGET[7:0] | PID_POSITION_TARGET[7:0] |
+|  |  | PID_TORQUE_ACTUAL[15:8] PID_TORQUE_ACTUAL[7:0] | PID_TORQUE_ACTUAL[15:8] PID_TORQUE_ACTUAL[7:0] | PID_TORQUE_ACTUAL[15:8] PID_TORQUE_ACTUAL[7:0] | PID_TORQUE_ACTUAL[15:8] PID_TORQUE_ACTUAL[7:0] |
+|  |  | PID_FLUX_ACTUAL[15:8] | PID_FLUX_ACTUAL[15:8] | PID_FLUX_ACTUAL[15:8] | PID_FLUX_ACTUAL[15:8] |
+|  |  | PID_FLUX_ACTUAL[7:0] | PID_FLUX_ACTUAL[7:0] | PID_FLUX_ACTUAL[7:0] | PID_FLUX_ACTUAL[7:0] |
+| 0x195 MCC_PID_POSITION_ ACTUAL |  | PID_VELOCITY_ACTUAL[31:24] PID_VELOCITY_ACTUAL[23:16] | PID_VELOCITY_ACTUAL[31:24] PID_VELOCITY_ACTUAL[23:16] | PID_VELOCITY_ACTUAL[31:24] PID_VELOCITY_ACTUAL[23:16] | PID_VELOCITY_ACTUAL[31:24] PID_VELOCITY_ACTUAL[23:16] |
+| 0x196 |  | PID_VELOCITY_ACTUAL[7:0] PID_POSITION_ACTUAL[31:24] PID_POSITION_ACTUAL[23:16] | PID_VELOCITY_ACTUAL[7:0] PID_POSITION_ACTUAL[31:24] PID_POSITION_ACTUAL[23:16] | PID_VELOCITY_ACTUAL[7:0] PID_POSITION_ACTUAL[31:24] PID_POSITION_ACTUAL[23:16] | PID_VELOCITY_ACTUAL[7:0] PID_POSITION_ACTUAL[31:24] PID_POSITION_ACTUAL[23:16] |
+|  |  | PID_POSITION_ACTUAL_OFFSET[31:24] | PID_POSITION_ACTUAL_OFFSET[31:24] | PID_POSITION_ACTUAL_OFFSET[31:24] | PID_POSITION_ACTUAL_OFFSET[31:24] |
+| MCC_PID_POSITION_ ACTUAL_OFFSET |  | PID_POSITION_ACTUAL[15:8] PID_POSITION_ACTUAL[7:0] PID_POSITION_ACTUAL_OFFSET[23:16] PID_POSITION_ACTUAL_OFFSET[15:8] PID_POSITION_ACTUAL_OFFSET[7:0] | PID_POSITION_ACTUAL[15:8] PID_POSITION_ACTUAL[7:0] PID_POSITION_ACTUAL_OFFSET[23:16] PID_POSITION_ACTUAL_OFFSET[15:8] PID_POSITION_ACTUAL_OFFSET[7:0] | PID_POSITION_ACTUAL[15:8] PID_POSITION_ACTUAL[7:0] PID_POSITION_ACTUAL_OFFSET[23:16] PID_POSITION_ACTUAL_OFFSET[15:8] PID_POSITION_ACTUAL_OFFSET[7:0] | PID_POSITION_ACTUAL[15:8] PID_POSITION_ACTUAL[7:0] PID_POSITION_ACTUAL_OFFSET[23:16] PID_POSITION_ACTUAL_OFFSET[15:8] PID_POSITION_ACTUAL_OFFSET[7:0] |
+| 0x197 MCC_PID_TORQUE_ ERROR | PID_TORQUE_ERROR[15:8] |  |  |  |  |
+| 0x198 |  |  |  |  |  |
+| MCC_PID_FLUX_ |  |  |  |  |  |
+| ERROR |  |  |  |  |  |
+|  | PID_FLUX_ERROR[7:0] | PID_FLUX_ERROR[15:8] |  |  |  |
 
-| ADDRESS & NAME                     | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   |
-|------------------------------------|----------------------------------------|
-|                                    | PID_VELOCITY_ERROR[31:24]              |
-| 0x199 MCC_PID_VELOCITY_ ERROR      | PID_VELOCITY_ERROR[23:16]              |
-| 0x199 MCC_PID_VELOCITY_ ERROR      | PID_VELOCITY_ERROR[15:8]               |
-| 0x199 MCC_PID_VELOCITY_ ERROR      | PID_VELOCITY_ERROR[7:0]                |
-| 0x19A MCC_PID_POSITION_            | PID_POSITION_ERROR[31:24]              |
-| 0x19A MCC_PID_POSITION_            | PID_POSITION_ERROR[23:16]              |
-| ERROR                              | PID_POSITION_ERROR[15:8]               |
-| 0x19A MCC_PID_POSITION_            | PID_POSITION_ERROR[7:0]                |
-| 0x19B MCC_PID_TORQUE_ INTEGRATOR   | PID_TORQUE_INTEGRATOR[31:24]           |
-| 0x19B MCC_PID_TORQUE_ INTEGRATOR   | PID_TORQUE_INTEGRATOR[23:16]           |
-| 0x19B MCC_PID_TORQUE_ INTEGRATOR   | PID_TORQUE_INTEGRATOR[15:8]            |
-| 0x19B MCC_PID_TORQUE_ INTEGRATOR   | PID_TORQUE_INTEGRATOR[7:0]             |
-|                                    | PID_FLUX_INTEGRATOR[31:24]             |
-| 0x19C MCC_PID_FLUX_ INTEGRATOR     | PID_FLUX_INTEGRATOR[23:16]             |
-| 0x19C MCC_PID_FLUX_ INTEGRATOR     | PID_FLUX_INTEGRATOR[15:8]              |
-| 0x19C MCC_PID_FLUX_ INTEGRATOR     | PID_VELOCITY_INTEGRATOR[31:24]         |
-| 0x19D MCC_PID_VELOCITY_ INTEGRATOR | PID_VELOCITY_INTEGRATOR[23:16]         |
-| 0x19D MCC_PID_VELOCITY_ INTEGRATOR | PID_VELOCITY_INTEGRATOR[15:8]          |
-| 0x19D MCC_PID_VELOCITY_ INTEGRATOR | PID_VELOCITY_INTEGRATOR[7:0]           |
-| 0x19E                              | PID_POSITION_INTEGRATOR[31:24]         |
-| MCC_PID_POSITION_ INTEGRATOR       | PID_POSITION_INTEGRATOR[23:16]         |
-| MCC_PID_POSITION_ INTEGRATOR       | PID_POSITION_INTEGRATOR[15:8]          |
-| MCC_PID_POSITION_ INTEGRATOR       | PID_POSITION_INTEGRATOR[7:0]           |
-|                                    | PIDIN_TORQUE_TARGET[15:8]              |
-| 0x1A0                              | PIDIN_TORQUE_TARGET[7:0]               |
-| MCC_PIDIN_TORQUE_ FLUX_TARGET      | PIDIN_FLUX_TARGET[15:8]                |
-| 0x1A0                              | PIDIN_FLUX_TARGET[7:0]                 |
-|                                    | PIDIN_VELOCITY_TARGET[31:24]           |
-| 0x1A1 MCC_PIDIN_ VELOCITY_TARGET   | PIDIN_VELOCITY_TARGET[23:16]           |
-| 0x1A1 MCC_PIDIN_ VELOCITY_TARGET   | PIDIN_VELOCITY_TARGET[15:8]            |
-| 0x1A1 MCC_PIDIN_ VELOCITY_TARGET   |                                        |
+| ADDRESS & NAME | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) |
+| - | - |
+|  | PID_VELOCITY_ERROR[31:24] |
+| 0x199 MCC_PID_VELOCITY_ ERROR | PID_VELOCITY_ERROR[23:16] |
+| 0x199 MCC_PID_VELOCITY_ ERROR | PID_VELOCITY_ERROR[15:8] |
+| 0x199 MCC_PID_VELOCITY_ ERROR | PID_VELOCITY_ERROR[7:0] |
+| 0x19A MCC_PID_POSITION_ | PID_POSITION_ERROR[31:24] |
+| 0x19A MCC_PID_POSITION_ | PID_POSITION_ERROR[23:16] |
+| ERROR | PID_POSITION_ERROR[15:8] |
+| 0x19A MCC_PID_POSITION_ | PID_POSITION_ERROR[7:0] |
+| 0x19B MCC_PID_TORQUE_ INTEGRATOR | PID_TORQUE_INTEGRATOR[31:24] |
+| 0x19B MCC_PID_TORQUE_ INTEGRATOR | PID_TORQUE_INTEGRATOR[23:16] |
+| 0x19B MCC_PID_TORQUE_ INTEGRATOR | PID_TORQUE_INTEGRATOR[15:8] |
+| 0x19B MCC_PID_TORQUE_ INTEGRATOR | PID_TORQUE_INTEGRATOR[7:0] |
+|  | PID_FLUX_INTEGRATOR[31:24] |
+| 0x19C MCC_PID_FLUX_ INTEGRATOR | PID_FLUX_INTEGRATOR[23:16] |
+| 0x19C MCC_PID_FLUX_ INTEGRATOR | PID_FLUX_INTEGRATOR[15:8] |
+| 0x19C MCC_PID_FLUX_ INTEGRATOR | PID_VELOCITY_INTEGRATOR[31:24] |
+| 0x19D MCC_PID_VELOCITY_ INTEGRATOR | PID_VELOCITY_INTEGRATOR[23:16] |
+| 0x19D MCC_PID_VELOCITY_ INTEGRATOR | PID_VELOCITY_INTEGRATOR[15:8] |
+| 0x19D MCC_PID_VELOCITY_ INTEGRATOR | PID_VELOCITY_INTEGRATOR[7:0] |
+| 0x19E | PID_POSITION_INTEGRATOR[31:24] |
+| MCC_PID_POSITION_ INTEGRATOR | PID_POSITION_INTEGRATOR[23:16] |
+| MCC_PID_POSITION_ INTEGRATOR | PID_POSITION_INTEGRATOR[15:8] |
+| MCC_PID_POSITION_ INTEGRATOR | PID_POSITION_INTEGRATOR[7:0] |
+|  | PIDIN_TORQUE_TARGET[15:8] |
+| 0x1A0 | PIDIN_TORQUE_TARGET[7:0] |
+| MCC_PIDIN_TORQUE_ FLUX_TARGET | PIDIN_FLUX_TARGET[15:8] |
+| 0x1A0 | PIDIN_FLUX_TARGET[7:0] |
+|  | PIDIN_VELOCITY_TARGET[31:24] |
+| 0x1A1 MCC_PIDIN_ VELOCITY_TARGET | PIDIN_VELOCITY_TARGET[23:16] |
+| 0x1A1 MCC_PIDIN_ VELOCITY_TARGET | PIDIN_VELOCITY_TARGET[15:8] |
+| 0x1A1 MCC_PIDIN_ VELOCITY_TARGET |  |
 
-| ADDRESS & NAME                               | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   |
-|----------------------------------------------|----------------------------------------|
-| 0x1A2 MCC_PIDIN_POSITION_ TARGET             | PIDIN_POSITION_TARGET[31:24]           |
-| 0x1A2 MCC_PIDIN_POSITION_ TARGET             | PIDIN_POSITION_TARGET[23:16]           |
-| 0x1A2 MCC_PIDIN_POSITION_ TARGET             | PIDIN_POSITION_TARGET[15:8]            |
-| 0x1A2 MCC_PIDIN_POSITION_ TARGET             | PIDIN_POSITION_TARGET[7:0]             |
-| 0x1A3 MCC_PIDIN_TORQUE_ FLUX_TARGET_ LIMITED | PIDIN_TORQUE_TARGET_LIMITED[15:8]      |
-| 0x1A3 MCC_PIDIN_TORQUE_ FLUX_TARGET_ LIMITED | PIDIN_TORQUE_TARGET_LIMITED[7:0]       |
-| 0x1A3 MCC_PIDIN_TORQUE_ FLUX_TARGET_ LIMITED | PIDIN_FLUX_TARGET_LIMITED[15:8]        |
-| 0x1A3 MCC_PIDIN_TORQUE_ FLUX_TARGET_ LIMITED | PIDIN_FLUX_TARGET_LIMITED[7:0]         |
-| 0x1A4 MCC_PIDIN_ VELOCITY_TARGET_ LIMITED    | PIDIN_VELOCITY_TARGET_LIMITED[31:24]   |
-| 0x1A4 MCC_PIDIN_ VELOCITY_TARGET_ LIMITED    | PIDIN_VELOCITY_TARGET_LIMITED[23:16]   |
-| 0x1A4 MCC_PIDIN_ VELOCITY_TARGET_ LIMITED    | PIDIN_VELOCITY_TARGET_LIMITED[15:8]    |
-| 0x1A4 MCC_PIDIN_ VELOCITY_TARGET_ LIMITED    | PIDIN_VELOCITY_TARGET_LIMITED[7:0]     |
-| 0x1A5 MCC_PIDIN_POSITION_ TARGET_LIMITED     | PIDIN_POSITION_TARGET_LIMITED[31:24]   |
-| 0x1A5 MCC_PIDIN_POSITION_ TARGET_LIMITED     | PIDIN_POSITION_TARGET_LIMITED[23:16]   |
-| 0x1A5 MCC_PIDIN_POSITION_ TARGET_LIMITED     | PIDIN_POSITION_TARGET_LIMITED[15:8]    |
-| 0x1A5 MCC_PIDIN_POSITION_ TARGET_LIMITED     | PIDIN_POSITION_TARGET_LIMITED[7:0]     |
-| 0x1A6 MCC_FOC_IBETA_ IALPHA                  | IBETA[15:8]                            |
-| 0x1A6 MCC_FOC_IBETA_ IALPHA                  | IBETA[7:0]                             |
-| 0x1A6 MCC_FOC_IBETA_ IALPHA                  | IALPHA[15:8]                           |
-| 0x1A6 MCC_FOC_IBETA_ IALPHA                  | IALPHA[7:0]                            |
-| 0x1A7 MCC_FOC_IQ_ID                          | IQ[15:8]                               |
-| 0x1A7 MCC_FOC_IQ_ID                          | IQ[7:0]                                |
-| 0x1A7 MCC_FOC_IQ_ID                          | ID[15:8]                               |
-| 0x1A7 MCC_FOC_IQ_ID                          | ID[7:0]                                |
-| 0x1A8 MCC_FOC_UQ_UD                          | UQ[15:8]                               |
-| 0x1A8 MCC_FOC_UQ_UD                          | UQ[7:0]                                |
-| 0x1A8 MCC_FOC_UQ_UD                          | UD[15:8]                               |
-| 0x1A8 MCC_FOC_UQ_UD                          | UD[7:0]                                |
-| 0x1A9 MCC_FOC_UQ_UD_ LIMITED                 | UQ[15:8]                               |
-| 0x1A9 MCC_FOC_UQ_UD_ LIMITED                 | UQ[7:0]                                |
-| 0x1A9 MCC_FOC_UQ_UD_ LIMITED                 | UD[15:8]                               |
-| 0x1A9 MCC_FOC_UQ_UD_ LIMITED                 | UD[7:0]                                |
+| ADDRESS & NAME | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) |
+| - | - |
+| 0x1A2 MCC_PIDIN_POSITION_ TARGET | PIDIN_POSITION_TARGET[31:24] |
+| 0x1A2 MCC_PIDIN_POSITION_ TARGET | PIDIN_POSITION_TARGET[23:16] |
+| 0x1A2 MCC_PIDIN_POSITION_ TARGET | PIDIN_POSITION_TARGET[15:8] |
+| 0x1A2 MCC_PIDIN_POSITION_ TARGET | PIDIN_POSITION_TARGET[7:0] |
+| 0x1A3 MCC_PIDIN_TORQUE_ FLUX_TARGET_ LIMITED | PIDIN_TORQUE_TARGET_LIMITED[15:8] |
+| 0x1A3 MCC_PIDIN_TORQUE_ FLUX_TARGET_ LIMITED | PIDIN_TORQUE_TARGET_LIMITED[7:0] |
+| 0x1A3 MCC_PIDIN_TORQUE_ FLUX_TARGET_ LIMITED | PIDIN_FLUX_TARGET_LIMITED[15:8] |
+| 0x1A3 MCC_PIDIN_TORQUE_ FLUX_TARGET_ LIMITED | PIDIN_FLUX_TARGET_LIMITED[7:0] |
+| 0x1A4 MCC_PIDIN_ VELOCITY_TARGET_ LIMITED | PIDIN_VELOCITY_TARGET_LIMITED[31:24] |
+| 0x1A4 MCC_PIDIN_ VELOCITY_TARGET_ LIMITED | PIDIN_VELOCITY_TARGET_LIMITED[23:16] |
+| 0x1A4 MCC_PIDIN_ VELOCITY_TARGET_ LIMITED | PIDIN_VELOCITY_TARGET_LIMITED[15:8] |
+| 0x1A4 MCC_PIDIN_ VELOCITY_TARGET_ LIMITED | PIDIN_VELOCITY_TARGET_LIMITED[7:0] |
+| 0x1A5 MCC_PIDIN_POSITION_ TARGET_LIMITED | PIDIN_POSITION_TARGET_LIMITED[31:24] |
+| 0x1A5 MCC_PIDIN_POSITION_ TARGET_LIMITED | PIDIN_POSITION_TARGET_LIMITED[23:16] |
+| 0x1A5 MCC_PIDIN_POSITION_ TARGET_LIMITED | PIDIN_POSITION_TARGET_LIMITED[15:8] |
+| 0x1A5 MCC_PIDIN_POSITION_ TARGET_LIMITED | PIDIN_POSITION_TARGET_LIMITED[7:0] |
+| 0x1A6 MCC_FOC_IBETA_ IALPHA | IBETA[15:8] |
+| 0x1A6 MCC_FOC_IBETA_ IALPHA | IBETA[7:0] |
+| 0x1A6 MCC_FOC_IBETA_ IALPHA | IALPHA[15:8] |
+| 0x1A6 MCC_FOC_IBETA_ IALPHA | IALPHA[7:0] |
+| 0x1A7 MCC_FOC_IQ_ID | IQ[15:8] |
+| 0x1A7 MCC_FOC_IQ_ID | IQ[7:0] |
+| 0x1A7 MCC_FOC_IQ_ID | ID[15:8] |
+| 0x1A7 MCC_FOC_IQ_ID | ID[7:0] |
+| 0x1A8 MCC_FOC_UQ_UD | UQ[15:8] |
+| 0x1A8 MCC_FOC_UQ_UD | UQ[7:0] |
+| 0x1A8 MCC_FOC_UQ_UD | UD[15:8] |
+| 0x1A8 MCC_FOC_UQ_UD | UD[7:0] |
+| 0x1A9 MCC_FOC_UQ_UD_ LIMITED | UQ[15:8] |
+| 0x1A9 MCC_FOC_UQ_UD_ LIMITED | UQ[7:0] |
+| 0x1A9 MCC_FOC_UQ_UD_ LIMITED | UD[15:8] |
+| 0x1A9 MCC_FOC_UQ_UD_ LIMITED | UD[7:0] |
 
-| ADDRESS & NAME                   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   |
-|----------------------------------|----------------------------------------|
-| 0x1AA MCC_FOC_UBETA_ UALPHA      | UBETA[15:8]                            |
-| 0x1AA MCC_FOC_UBETA_ UALPHA      | UBETA[7:0]                             |
-| 0x1AA MCC_FOC_UBETA_ UALPHA      | UALPHA[15:8]                           |
-| 0x1AA MCC_FOC_UBETA_ UALPHA      | UALPHA[7:0]                            |
-| 0x1AB MCC_FOC_UWY_UUX            | UWY[15:8]                              |
-| 0x1AB MCC_FOC_UWY_UUX            | UWY[7:0]                               |
-| 0x1AB MCC_FOC_UWY_UUX            | UUX[15:8]                              |
-| 0x1AB MCC_FOC_UWY_UUX            | UUX[7:0]                               |
-| 0x1AC MCC_FOC_UV                 |                                        |
-| 0x1AC MCC_FOC_UV                 | UV[15:8]                               |
-| 0x1AC MCC_FOC_UV                 | UV[7:0]                                |
-| 0x1AD MCC_PWM_VX2_UX1            | VX2[15:8]                              |
-| 0x1AD MCC_PWM_VX2_UX1            | VX2[7:0]                               |
-| 0x1AD MCC_PWM_VX2_UX1            | UX1[15:8]                              |
-| 0x1AD MCC_PWM_VX2_UX1            | UX1[7:0]                               |
-| 0x1AE MCC_PWM_Y2_WY1             | Y2[15:8]                               |
-| 0x1AE MCC_PWM_Y2_WY1             | Y2[7:0]                                |
-| 0x1AE MCC_PWM_Y2_WY1             | WY1[15:8]                              |
-| 0x1AE MCC_PWM_Y2_WY1             | WY1[7:0]                               |
-| 0x1AF MCC_VELOCITY_FRQ           | VELOCITY_FRQ[31:24]                    |
-| 0x1AF MCC_VELOCITY_FRQ           | VELOCITY_FRQ[23:16]                    |
-| 0x1AF MCC_VELOCITY_FRQ           | VELOCITY_FRQ[15:8]                     |
-| 0x1AF MCC_VELOCITY_FRQ           | VELOCITY_FRQ[7:0]                      |
-| 0x1B0                            | VELOCITY_PER[31:24]                    |
-| 0x1B0                            | VELOCITY_PER[23:16]                    |
-| MCC_VELOCITY_PER                 | VELOCITY_PER[15:8]                     |
-| 0x1B0                            | VELOCITY_PER[7:0]                      |
-| 0x1C0 MCC_U_S_ACTUAL_I_ S_ACTUAL | U_S_ACTUAL[15:8]                       |
-| 0x1C0 MCC_U_S_ACTUAL_I_ S_ACTUAL | U_S_ACTUAL[7:0]                        |
-| 0x1C0 MCC_U_S_ACTUAL_I_ S_ACTUAL | I_S_ACTUAL[15:8]                       |
-| 0x1C0 MCC_U_S_ACTUAL_I_ S_ACTUAL | I_S_ACTUAL[7:0]                        |
+| ADDRESS & NAME | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) |
+| - | - |
+| 0x1AA MCC_FOC_UBETA_ UALPHA | UBETA[15:8] |
+| 0x1AA MCC_FOC_UBETA_ UALPHA | UBETA[7:0] |
+| 0x1AA MCC_FOC_UBETA_ UALPHA | UALPHA[15:8] |
+| 0x1AA MCC_FOC_UBETA_ UALPHA | UALPHA[7:0] |
+| 0x1AB MCC_FOC_UWY_UUX | UWY[15:8] |
+| 0x1AB MCC_FOC_UWY_UUX | UWY[7:0] |
+| 0x1AB MCC_FOC_UWY_UUX | UUX[15:8] |
+| 0x1AB MCC_FOC_UWY_UUX | UUX[7:0] |
+| 0x1AC MCC_FOC_UV |  |
+| 0x1AC MCC_FOC_UV | UV[15:8] |
+| 0x1AC MCC_FOC_UV | UV[7:0] |
+| 0x1AD MCC_PWM_VX2_UX1 | VX2[15:8] |
+| 0x1AD MCC_PWM_VX2_UX1 | VX2[7:0] |
+| 0x1AD MCC_PWM_VX2_UX1 | UX1[15:8] |
+| 0x1AD MCC_PWM_VX2_UX1 | UX1[7:0] |
+| 0x1AE MCC_PWM_Y2_WY1 | Y2[15:8] |
+| 0x1AE MCC_PWM_Y2_WY1 | Y2[7:0] |
+| 0x1AE MCC_PWM_Y2_WY1 | WY1[15:8] |
+| 0x1AE MCC_PWM_Y2_WY1 | WY1[7:0] |
+| 0x1AF MCC_VELOCITY_FRQ | VELOCITY_FRQ[31:24] |
+| 0x1AF MCC_VELOCITY_FRQ | VELOCITY_FRQ[23:16] |
+| 0x1AF MCC_VELOCITY_FRQ | VELOCITY_FRQ[15:8] |
+| 0x1AF MCC_VELOCITY_FRQ | VELOCITY_FRQ[7:0] |
+| 0x1B0 | VELOCITY_PER[31:24] |
+| 0x1B0 | VELOCITY_PER[23:16] |
+| MCC_VELOCITY_PER | VELOCITY_PER[15:8] |
+| 0x1B0 | VELOCITY_PER[7:0] |
+| 0x1C0 MCC_U_S_ACTUAL_I_ S_ACTUAL | U_S_ACTUAL[15:8] |
+| 0x1C0 MCC_U_S_ACTUAL_I_ S_ACTUAL | U_S_ACTUAL[7:0] |
+| 0x1C0 MCC_U_S_ACTUAL_I_ S_ACTUAL | I_S_ACTUAL[15:8] |
+| 0x1C0 MCC_U_S_ACTUAL_I_ S_ACTUAL | I_S_ACTUAL[7:0] |
 
 ## TMC9660 Register Mode
 
-| ADDRESS & NAME         | FIELDS                        | FIELDS                        | FIELDS                        | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   |
-|------------------------|-------------------------------|-------------------------------|-------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|
-| 0x1C1 MCC_P_MOTOR      | P_MOTOR[31:24] P_MOTOR[23:16] | P_MOTOR[31:24] P_MOTOR[23:16] | P_MOTOR[31:24] P_MOTOR[23:16] | P_MOTOR[31:24] P_MOTOR[23:16]          | P_MOTOR[31:24] P_MOTOR[23:16]          | P_MOTOR[31:24] P_MOTOR[23:16]          | P_MOTOR[31:24] P_MOTOR[23:16]          | P_MOTOR[31:24] P_MOTOR[23:16]          |
-| 0x1C1 MCC_P_MOTOR      | P_MOTOR[15:8]                 | P_MOTOR[15:8]                 | P_MOTOR[15:8]                 | P_MOTOR[15:8]                          | P_MOTOR[15:8]                          | P_MOTOR[15:8]                          | P_MOTOR[15:8]                          | P_MOTOR[15:8]                          |
-| 0x1C1 MCC_P_MOTOR      | P_MOTOR[7:0]                  | P_MOTOR[7:0]                  | P_MOTOR[7:0]                  | P_MOTOR[7:0]                           | P_MOTOR[7:0]                           | P_MOTOR[7:0]                           | P_MOTOR[7:0]                           | P_MOTOR[7:0]                           |
-| 0x1C2 MCC_INPUTS_RAW   |                               |                               |                               |                                        |                                        |                                        |                                        |                                        |
-| 0x1C2 MCC_INPUTS_RAW   |                               | HALL_W_ FILT                  | HALL_V_ FILT                  | HALL_U_ FILT                           |                                        |                                        |                                        |                                        |
-| 0x1C2 MCC_INPUTS_RAW   | ENI                           | REF_SW_H                      | REF_SW_L                      | REF_SW_R                               |                                        | HALL_W                                 | HALL_V                                 | HALL_U                                 |
-| 0x1C2 MCC_INPUTS_RAW   |                               |                               |                               |                                        |                                        | ENC_N                                  | ENC_B                                  | ENC_A                                  |
-| 0x1C3 MCC_OUTPUTS_RAW  |                               |                               |                               |                                        |                                        |                                        |                                        |                                        |
-|                        | PWM_Y2_H                      | PWM_Y2_L                      | PWM_WY1_ H                    | PWM_WY1_ L                             | PWM_VX2_ H                             | PWM_VX2_ L                             | PWM_UX1_ H                             | PWM_UX1_ L                             |
-| 0x1C4 MCC_STATUS_FLAGS | ENI                           |                               |                               | ENC_N                                  |                                        | ADC_I_ CLIPPED                         |                                        |                                        |
-| 0x1C4 MCC_STATUS_FLAGS | POSITION_ REACHED             | REF_SW_H                      | REF_SW_R                      | REF_SW_L                               |                                        |                                        | SHORT                                  |                                        |
-| 0x1C4 MCC_STATUS_FLAGS |                               | PID_FW_ OUTPUT_ LIMIT         | VELOCITY_ TRACKING_ ERROR     | POSITION_ TRACKING_ ERROR              | HALL_ ERROR                            |                                        | PWM_ SWITCH_ LIMIT_ ACTIVE             | IPARK_ VOLTLIM_ LIMIT_U                |
-| 0x1C4 MCC_STATUS_FLAGS | PID_IQ_ OUTPUT_ LIMIT         | PID_IQ_ TARGET_ LIMIT         | PID_ID_ OUTPUT_ LIMIT         | PID_ID_ TARGET_ LIMIT                  | PID_V_ OUTPUT_ LIMIT                   | PID_V_ TARGET_ LIMIT                   | PID_X_ OUTPUT_ LIMIT                   | PID_X_ TARGET_ LIMIT                   |
-| 0x1E3 MCC_GDRV_HW      |                               |                               |                               | HS_AS_LS_ Y2                           |                                        |                                        | BIAS_EN                                | CHARGEPU MP_EN                         |
-| 0x1E3 MCC_GDRV_HW      |                               |                               |                               |                                        | BST_SW_ CP_EN                          | BST_ILIM_MAX                           | BST_ILIM_MAX                           | BST_ILIM_MAX                           |
-| 0x1E3 MCC_GDRV_HW      | VS_UVLO_ CMP_EN               | VDRV_ UVLO_ CMP_EN            | HS_OCP_ CMP_EN                | LS_OCP_ CMP_EN                         | BRIDGE_ ENABLE_Y2                      | BRIDGE_ ENABLE_W                       | BRIDGE_ ENABLE_V                       | BRIDGE_ ENABLE_U                       |
+| ADDRESS & NAME | FIELDS | FIELDS | FIELDS | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) |
+| - | - | - | - | - | - | - | - | - |
+| 0x1C1 MCC_P_MOTOR | P_MOTOR[31:24] P_MOTOR[23:16] | P_MOTOR[31:24] P_MOTOR[23:16] | P_MOTOR[31:24] P_MOTOR[23:16] | P_MOTOR[31:24] P_MOTOR[23:16] | P_MOTOR[31:24] P_MOTOR[23:16] | P_MOTOR[31:24] P_MOTOR[23:16] | P_MOTOR[31:24] P_MOTOR[23:16] | P_MOTOR[31:24] P_MOTOR[23:16] |
+| 0x1C1 MCC_P_MOTOR | P_MOTOR[15:8] | P_MOTOR[15:8] | P_MOTOR[15:8] | P_MOTOR[15:8] | P_MOTOR[15:8] | P_MOTOR[15:8] | P_MOTOR[15:8] | P_MOTOR[15:8] |
+| 0x1C1 MCC_P_MOTOR | P_MOTOR[7:0] | P_MOTOR[7:0] | P_MOTOR[7:0] | P_MOTOR[7:0] | P_MOTOR[7:0] | P_MOTOR[7:0] | P_MOTOR[7:0] | P_MOTOR[7:0] |
+| 0x1C2 MCC_INPUTS_RAW |  |  |  |  |  |  |  |  |
+| 0x1C2 MCC_INPUTS_RAW |  | HALL_W_ FILT | HALL_V_ FILT | HALL_U_ FILT |  |  |  |  |
+| 0x1C2 MCC_INPUTS_RAW | ENI | REF_SW_H | REF_SW_L | REF_SW_R |  | HALL_W | HALL_V | HALL_U |
+| 0x1C2 MCC_INPUTS_RAW |  |  |  |  |  | ENC_N | ENC_B | ENC_A |
+| 0x1C3 MCC_OUTPUTS_RAW |  |  |  |  |  |  |  |  |
+|  | PWM_Y2_H | PWM_Y2_L | PWM_WY1_ H | PWM_WY1_ L | PWM_VX2_ H | PWM_VX2_ L | PWM_UX1_ H | PWM_UX1_ L |
+| 0x1C4 MCC_STATUS_FLAGS | ENI |  |  | ENC_N |  | ADC_I_ CLIPPED |  |  |
+| 0x1C4 MCC_STATUS_FLAGS | POSITION_ REACHED | REF_SW_H | REF_SW_R | REF_SW_L |  |  | SHORT |  |
+| 0x1C4 MCC_STATUS_FLAGS |  | PID_FW_ OUTPUT_ LIMIT | VELOCITY_ TRACKING_ ERROR | POSITION_ TRACKING_ ERROR | HALL_ ERROR |  | PWM_ SWITCH_ LIMIT_ ACTIVE | IPARK_ VOLTLIM_ LIMIT_U |
+| 0x1C4 MCC_STATUS_FLAGS | PID_IQ_ OUTPUT_ LIMIT | PID_IQ_ TARGET_ LIMIT | PID_ID_ OUTPUT_ LIMIT | PID_ID_ TARGET_ LIMIT | PID_V_ OUTPUT_ LIMIT | PID_V_ TARGET_ LIMIT | PID_X_ OUTPUT_ LIMIT | PID_X_ TARGET_ LIMIT |
+| 0x1E3 MCC_GDRV_HW |  |  |  | HS_AS_LS_ Y2 |  |  | BIAS_EN | CHARGEPU MP_EN |
+| 0x1E3 MCC_GDRV_HW |  |  |  |  | BST_SW_ CP_EN | BST_ILIM_MAX | BST_ILIM_MAX | BST_ILIM_MAX |
+| 0x1E3 MCC_GDRV_HW | VS_UVLO_ CMP_EN | VDRV_ UVLO_ CMP_EN | HS_OCP_ CMP_EN | LS_OCP_ CMP_EN | BRIDGE_ ENABLE_Y2 | BRIDGE_ ENABLE_W | BRIDGE_ ENABLE_V | BRIDGE_ ENABLE_U |
 
 ## Reference Manual
 
 ## TMC9660 Register Mode
 
-| ADDRESS & NAME         | FIELDS               | FIELDS              | FIELDS              | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   |
-|------------------------|----------------------|---------------------|---------------------|----------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|
-| 0x1E4 MCC_GDRV_CFG     |                      |                     |                     |                                        |                                        |                                        |                                        |                                        |
-| 0x1E4 MCC_GDRV_CFG     | VS_UVLO_LVL          | VS_UVLO_LVL         | VS_UVLO_LVL         | VS_UVLO_LVL                            |                                        |                                        |                                        |                                        |
-| 0x1E4 MCC_GDRV_CFG     | IGATE_SOURCE_Y2      | IGATE_SOURCE_Y2     | IGATE_SOURCE_Y2     | IGATE_SOURCE_Y2                        | IGATE_SINK_Y2                          | IGATE_SINK_Y2                          | IGATE_SINK_Y2                          | IGATE_SINK_Y2                          |
-| 0x1E4 MCC_GDRV_CFG     | IGATE_SOURCE_UVW     | IGATE_SOURCE_UVW    | IGATE_SOURCE_UVW    | IGATE_SOURCE_UVW                       | IGATE_SINK_UVW                         | IGATE_SINK_UVW                         | IGATE_SINK_UVW                         | IGATE_SINK_UVW                         |
-| 0x1E9 MCC_GDRV_TIMING  | T_DRIVE_SOURCE_Y2    | T_DRIVE_SOURCE_Y2   | T_DRIVE_SOURCE_Y2   | T_DRIVE_SOURCE_Y2                      | T_DRIVE_SOURCE_Y2                      | T_DRIVE_SOURCE_Y2                      | T_DRIVE_SOURCE_Y2                      | T_DRIVE_SOURCE_Y2                      |
-| 0x1E9 MCC_GDRV_TIMING  | T_DRIVE_SINK_Y2      | T_DRIVE_SINK_Y2     | T_DRIVE_SINK_Y2     | T_DRIVE_SINK_Y2                        | T_DRIVE_SINK_Y2                        | T_DRIVE_SINK_Y2                        | T_DRIVE_SINK_Y2                        | T_DRIVE_SINK_Y2                        |
-| 0x1E9 MCC_GDRV_TIMING  | T_DRIVE_SOURCE_UVW   | T_DRIVE_SOURCE_UVW  | T_DRIVE_SOURCE_UVW  | T_DRIVE_SOURCE_UVW                     | T_DRIVE_SOURCE_UVW                     | T_DRIVE_SOURCE_UVW                     | T_DRIVE_SOURCE_UVW                     | T_DRIVE_SOURCE_UVW                     |
-| 0x1E9 MCC_GDRV_TIMING  | T_DRIVE_SINK_UVW     | T_DRIVE_SINK_UVW    | T_DRIVE_SINK_UVW    | T_DRIVE_SINK_UVW                       | T_DRIVE_SINK_UVW                       | T_DRIVE_SINK_UVW                       | T_DRIVE_SINK_UVW                       | T_DRIVE_SINK_UVW                       |
-| 0x1EA MCC_GDRV_BBM     | BBM_H_Y2             | BBM_H_Y2            | BBM_H_Y2            | BBM_H_Y2                               | BBM_H_Y2                               | BBM_H_Y2                               | BBM_H_Y2                               | BBM_H_Y2                               |
-| 0x1EA MCC_GDRV_BBM     | BBM_L_Y2             | BBM_L_Y2            | BBM_L_Y2            | BBM_L_Y2                               | BBM_L_Y2                               | BBM_L_Y2                               | BBM_L_Y2                               | BBM_L_Y2                               |
-| 0x1EA MCC_GDRV_BBM     | BBM_H_UVW            | BBM_H_UVW           | BBM_H_UVW           | BBM_H_UVW                              | BBM_H_UVW                              | BBM_H_UVW                              | BBM_H_UVW                              | BBM_H_UVW                              |
-| 0x1EA MCC_GDRV_BBM     | BBM_L_UVW            | BBM_L_UVW           | BBM_L_UVW           | BBM_L_UVW                              | BBM_L_UVW                              | BBM_L_UVW                              | BBM_L_UVW                              | BBM_L_UVW                              |
-| 0x1EB MCC_GDRV_PROT    |                      |                     |                     | TERM_ PWM_ON_ SHORT                    |                                        |                                        |                                        |                                        |
-| 0x1EB MCC_GDRV_PROT    | HS_RETRIES_Y2        | HS_RETRIES_Y2       | LS_RETRIES_Y2       | LS_RETRIES_Y2                          | HS_RETRIES_UVW LS_RETRIES_UVW          | HS_RETRIES_UVW LS_RETRIES_UVW          | HS_RETRIES_UVW LS_RETRIES_UVW          | HS_RETRIES_UVW LS_RETRIES_UVW          |
-| 0x1EB MCC_GDRV_PROT    |                      |                     | VGS_BLANKING_Y2     | VGS_BLANKING_Y2                        |                                        | VGS_DEGLITCH_Y2                        | VGS_DEGLITCH_Y2                        | VGS_DEGLITCH_Y2                        |
-| 0x1EB MCC_GDRV_PROT    |                      |                     | VGS_BLANKING_UVW    | VGS_BLANKING_UVW                       |                                        | VGS_DEGLITCH_UVW                       | VGS_DEGLITCH_UVW                       | VGS_DEGLITCH_UVW                       |
-| 0x1EC MCC_GDRV_OCP_UVW |                      |                     |                     |                                        | HS_OCP_THRES_UVW                       | HS_OCP_THRES_UVW                       | HS_OCP_THRES_UVW                       | HS_OCP_THRES_UVW                       |
-| 0x1EC MCC_GDRV_OCP_UVW | HS_OCP_BLANKING_UVW  | HS_OCP_BLANKING_UVW | HS_OCP_BLANKING_UVW | HS_OCP_BLANKING_UVW                    | HS_OCP_DEGLITCH_UVW                    | HS_OCP_DEGLITCH_UVW                    | HS_OCP_DEGLITCH_UVW                    | HS_OCP_DEGLITCH_UVW                    |
-| 0x1EC MCC_GDRV_OCP_UVW | LS_OCP_ USE_VDS_ UVW |                     |                     |                                        | LS_OCP_THRES_UVW                       | LS_OCP_THRES_UVW                       | LS_OCP_THRES_UVW                       | LS_OCP_THRES_UVW                       |
-|                        |                      | LS_OCP_BLANKING_UVW | LS_OCP_BLANKING_UVW | LS_OCP_BLANKING_UVW                    | LS_OCP_DEGLITCH_UVW                    | LS_OCP_DEGLITCH_UVW                    | LS_OCP_DEGLITCH_UVW                    | LS_OCP_DEGLITCH_UVW                    |
-| 0x1ED MCC_GDRV_OCP_Y2  |                      |                     |                     |                                        | HS_OCP_THRES_Y2                        | HS_OCP_THRES_Y2                        | HS_OCP_THRES_Y2                        | HS_OCP_THRES_Y2                        |
-|                        |                      | HS_OCP_BLANKING_Y2  | HS_OCP_BLANKING_Y2  | HS_OCP_BLANKING_Y2                     | HS_OCP_DEGLITCH_Y2                     | HS_OCP_DEGLITCH_Y2                     | HS_OCP_DEGLITCH_Y2                     | HS_OCP_DEGLITCH_Y2                     |
-|                        | LS_OCP_ USE_VDS_ Y2  |                     |                     |                                        | LS_OCP_THRES_Y2                        | LS_OCP_THRES_Y2                        | LS_OCP_THRES_Y2                        | LS_OCP_THRES_Y2                        |
+| ADDRESS & NAME | FIELDS | FIELDS | FIELDS | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) |
+| - | - | - | - | - | - | - | - | - |
+| 0x1E4 MCC_GDRV_CFG |  |  |  |  |  |  |  |  |
+| 0x1E4 MCC_GDRV_CFG | VS_UVLO_LVL | VS_UVLO_LVL | VS_UVLO_LVL | VS_UVLO_LVL |  |  |  |  |
+| 0x1E4 MCC_GDRV_CFG | IGATE_SOURCE_Y2 | IGATE_SOURCE_Y2 | IGATE_SOURCE_Y2 | IGATE_SOURCE_Y2 | IGATE_SINK_Y2 | IGATE_SINK_Y2 | IGATE_SINK_Y2 | IGATE_SINK_Y2 |
+| 0x1E4 MCC_GDRV_CFG | IGATE_SOURCE_UVW | IGATE_SOURCE_UVW | IGATE_SOURCE_UVW | IGATE_SOURCE_UVW | IGATE_SINK_UVW | IGATE_SINK_UVW | IGATE_SINK_UVW | IGATE_SINK_UVW |
+| 0x1E9 MCC_GDRV_TIMING | T_DRIVE_SOURCE_Y2 | T_DRIVE_SOURCE_Y2 | T_DRIVE_SOURCE_Y2 | T_DRIVE_SOURCE_Y2 | T_DRIVE_SOURCE_Y2 | T_DRIVE_SOURCE_Y2 | T_DRIVE_SOURCE_Y2 | T_DRIVE_SOURCE_Y2 |
+| 0x1E9 MCC_GDRV_TIMING | T_DRIVE_SINK_Y2 | T_DRIVE_SINK_Y2 | T_DRIVE_SINK_Y2 | T_DRIVE_SINK_Y2 | T_DRIVE_SINK_Y2 | T_DRIVE_SINK_Y2 | T_DRIVE_SINK_Y2 | T_DRIVE_SINK_Y2 |
+| 0x1E9 MCC_GDRV_TIMING | T_DRIVE_SOURCE_UVW | T_DRIVE_SOURCE_UVW | T_DRIVE_SOURCE_UVW | T_DRIVE_SOURCE_UVW | T_DRIVE_SOURCE_UVW | T_DRIVE_SOURCE_UVW | T_DRIVE_SOURCE_UVW | T_DRIVE_SOURCE_UVW |
+| 0x1E9 MCC_GDRV_TIMING | T_DRIVE_SINK_UVW | T_DRIVE_SINK_UVW | T_DRIVE_SINK_UVW | T_DRIVE_SINK_UVW | T_DRIVE_SINK_UVW | T_DRIVE_SINK_UVW | T_DRIVE_SINK_UVW | T_DRIVE_SINK_UVW |
+| 0x1EA MCC_GDRV_BBM | BBM_H_Y2 | BBM_H_Y2 | BBM_H_Y2 | BBM_H_Y2 | BBM_H_Y2 | BBM_H_Y2 | BBM_H_Y2 | BBM_H_Y2 |
+| 0x1EA MCC_GDRV_BBM | BBM_L_Y2 | BBM_L_Y2 | BBM_L_Y2 | BBM_L_Y2 | BBM_L_Y2 | BBM_L_Y2 | BBM_L_Y2 | BBM_L_Y2 |
+| 0x1EA MCC_GDRV_BBM | BBM_H_UVW | BBM_H_UVW | BBM_H_UVW | BBM_H_UVW | BBM_H_UVW | BBM_H_UVW | BBM_H_UVW | BBM_H_UVW |
+| 0x1EA MCC_GDRV_BBM | BBM_L_UVW | BBM_L_UVW | BBM_L_UVW | BBM_L_UVW | BBM_L_UVW | BBM_L_UVW | BBM_L_UVW | BBM_L_UVW |
+| 0x1EB MCC_GDRV_PROT |  |  |  | TERM_ PWM_ON_ SHORT |  |  |  |  |
+| 0x1EB MCC_GDRV_PROT | HS_RETRIES_Y2 | HS_RETRIES_Y2 | LS_RETRIES_Y2 | LS_RETRIES_Y2 | HS_RETRIES_UVW LS_RETRIES_UVW | HS_RETRIES_UVW LS_RETRIES_UVW | HS_RETRIES_UVW LS_RETRIES_UVW | HS_RETRIES_UVW LS_RETRIES_UVW |
+| 0x1EB MCC_GDRV_PROT |  |  | VGS_BLANKING_Y2 | VGS_BLANKING_Y2 |  | VGS_DEGLITCH_Y2 | VGS_DEGLITCH_Y2 | VGS_DEGLITCH_Y2 |
+| 0x1EB MCC_GDRV_PROT |  |  | VGS_BLANKING_UVW | VGS_BLANKING_UVW |  | VGS_DEGLITCH_UVW | VGS_DEGLITCH_UVW | VGS_DEGLITCH_UVW |
+| 0x1EC MCC_GDRV_OCP_UVW |  |  |  |  | HS_OCP_THRES_UVW | HS_OCP_THRES_UVW | HS_OCP_THRES_UVW | HS_OCP_THRES_UVW |
+| 0x1EC MCC_GDRV_OCP_UVW | HS_OCP_BLANKING_UVW | HS_OCP_BLANKING_UVW | HS_OCP_BLANKING_UVW | HS_OCP_BLANKING_UVW | HS_OCP_DEGLITCH_UVW | HS_OCP_DEGLITCH_UVW | HS_OCP_DEGLITCH_UVW | HS_OCP_DEGLITCH_UVW |
+| 0x1EC MCC_GDRV_OCP_UVW | LS_OCP_ USE_VDS_ UVW |  |  |  | LS_OCP_THRES_UVW | LS_OCP_THRES_UVW | LS_OCP_THRES_UVW | LS_OCP_THRES_UVW |
+|  |  | LS_OCP_BLANKING_UVW | LS_OCP_BLANKING_UVW | LS_OCP_BLANKING_UVW | LS_OCP_DEGLITCH_UVW | LS_OCP_DEGLITCH_UVW | LS_OCP_DEGLITCH_UVW | LS_OCP_DEGLITCH_UVW |
+| 0x1ED MCC_GDRV_OCP_Y2 |  |  |  |  | HS_OCP_THRES_Y2 | HS_OCP_THRES_Y2 | HS_OCP_THRES_Y2 | HS_OCP_THRES_Y2 |
+|  |  | HS_OCP_BLANKING_Y2 | HS_OCP_BLANKING_Y2 | HS_OCP_BLANKING_Y2 | HS_OCP_DEGLITCH_Y2 | HS_OCP_DEGLITCH_Y2 | HS_OCP_DEGLITCH_Y2 | HS_OCP_DEGLITCH_Y2 |
+|  | LS_OCP_ USE_VDS_ Y2 |  |  |  | LS_OCP_THRES_Y2 | LS_OCP_THRES_Y2 | LS_OCP_THRES_Y2 | LS_OCP_THRES_Y2 |
 
 ## TMC9660 Register Mode
 
-| ADDRESS & NAME            | FIELDS                      | FIELDS                     | FIELDS                     | FIELDS                     | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   |
-|---------------------------|-----------------------------|----------------------------|----------------------------|----------------------------|----------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|
-| 0x1EE MCC_GDRV_PROT_EN    | VS_UVLO_ PROT               |                            | VDRV_ UVLO_ PROT           |                            | HS_VGS_ ON_ SHORT_ PROT_Y2             | HS_VGS_ ON_ SHORT_ PROT_W              | HS_VGS_ ON_ SHORT_ PROT_V              | HS_VGS_ ON_ SHORT_ PROT_U              |
-| 0x1EE MCC_GDRV_PROT_EN    | HS_VGS_ OFF_ SHORT_ PROT_Y2 | HS_VGS_ OFF_ SHORT_ PROT_W | HS_VGS_ OFF_ SHORT_ PROT_V | HS_VGS_ OFF_ SHORT_ PROT_U | HS_ SHORT_ PROT_Y2                     | HS_ SHORT_ PROT_W                      | HS_ SHORT_ PROT_V                      | HS_ SHORT_ PROT_U                      |
-| 0x1EE MCC_GDRV_PROT_EN    | BST_UVLO_ PROT_Y2           | BST_ UVLO_ PROT_W          | BST_ UVLO_ PROT_V          | BST_ UVLO_ PROT_U          | LS_VGS_ ON_ SHORT_ PROT_Y2             | LS_VGS_ ON_ SHORT_ PROT_W              | LS_VGS_ ON_ SHORT_ PROT_V              | LS_VGS_ ON_ SHORT_ PROT_U              |
-| 0x1EE MCC_GDRV_PROT_EN    | LS_VGS_ OFF_ SHORT_ PROT_Y2 | LS_VGS_ OFF_ SHORT_ PROT_W | LS_VGS_ OFF_ SHORT_ PROT_V | LS_VGS_ OFF_ SHORT_ PROT_U | LS_ SHORT_ PROT_Y2                     | LS_ SHORT_ PROT_W                      | LS_ SHORT_ PROT_V                      | LS_ SHORT_ PROT_U                      |
-| 0x1EF MCC_GDRV_STATUS_ EN | VS_UVLO_ EN                 | VDRV_ UVLWRN_ EN           | VDRV_ UVLO_EN              |                            | HS_VGS_ ON_ SHORT_ EN_Y2               | HS_VGS_ ON_ SHORT_ EN_W                | HS_VGS_ ON_ SHORT_ EN_V                | HS_VGS_ ON_ SHORT_ EN_U                |
-| 0x1EF MCC_GDRV_STATUS_ EN | HS_VGS_ OFF_ SHORT_ EN_Y2   | HS_VGS_ OFF_ SHORT_ EN_W   | HS_VGS_ OFF_ SHORT_ EN_V   | HS_VGS_ OFF_ SHORT_ EN_U   | HS_ SHORT_ EN_Y2                       | HS_ SHORT_ EN_W                        | HS_ SHORT_ EN_V                        | HS_ SHORT_ EN_U                        |
-| 0x1EF MCC_GDRV_STATUS_ EN | BST_UVLO_ EN_Y2             | BST_ UVLO_EN_ W            | BST_ UVLO_EN_ V            | BST_ UVLO_EN_ U            | LS_VGS_ ON_ SHORT_ EN_Y2               | LS_VGS_ ON_ SHORT_ EN_W                | LS_VGS_ ON_ SHORT_ EN_V                | LS_VGS_ ON_ SHORT_ EN_U                |
-| 0x1EF MCC_GDRV_STATUS_ EN | LS_VGS_ OFF_ SHORT_ EN_Y2   | LS_VGS_ OFF_ SHORT_ EN_W   | LS_VGS_ OFF_ SHORT_ EN_V   | LS_VGS_ OFF_ SHORT_ EN_U   | LS_ SHORT_ EN_Y2                       | LS_ SHORT_ EN_W                        | LS_ SHORT_ EN_V                        | LS_ SHORT_ EN_U                        |
-| 0x1F0 MCC_GDRV_STATUS     | VS_UVLO                     | VDRV_ UVLWRN               | VDRV_ UVLO                 |                            | HS_VGS_ ON_ SHORT_Y2                   | HS_VGS_ ON_ SHORT_W                    | HS_VGS_ ON_ SHORT_V                    | HS_VGS_ ON_ SHORT_U                    |
-| 0x1F0 MCC_GDRV_STATUS     | HS_VGS_ OFF_ SHORT_Y2       | HS_VGS_ OFF_ SHORT_W       | HS_VGS_ OFF_ SHORT_V       | HS_VGS_ OFF_ SHORT_U       | HS_ SHORT_Y2                           | HS_ SHORT_W                            | HS_ SHORT_V                            | HS_ SHORT_U                            |
-| 0x1F0 MCC_GDRV_STATUS     | BST_UVLO_ Y2                | BST_ UVLO_W                | BST_ UVLO_V                | BST_ UVLO_U                | LS_VGS_ ON_ SHORT_Y2                   | LS_VGS_ ON_ SHORT_W                    | LS_VGS_ ON_ SHORT_V                    | LS_VGS_ ON_ SHORT_U                    |
-| 0x1F0 MCC_GDRV_STATUS     | LS_VGS_ OFF_ SHORT_Y2       | LS_VGS_ OFF_ SHORT_W       | LS_VGS_ OFF_ SHORT_V       | LS_VGS_ OFF_ SHORT_U       | LS_ SHORT_Y2                           | LS_ SHORT_W                            | LS_ SHORT_V                            | LS_ SHORT_U                            |
+| ADDRESS & NAME | FIELDS | FIELDS | FIELDS | FIELDS | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) |
+| - | - | - | - | - | - | - | - | - |
+| 0x1EE MCC_GDRV_PROT_EN | VS_UVLO_ PROT |  | VDRV_ UVLO_ PROT |  | HS_VGS_ ON_ SHORT_ PROT_Y2 | HS_VGS_ ON_ SHORT_ PROT_W | HS_VGS_ ON_ SHORT_ PROT_V | HS_VGS_ ON_ SHORT_ PROT_U |
+| 0x1EE MCC_GDRV_PROT_EN | HS_VGS_ OFF_ SHORT_ PROT_Y2 | HS_VGS_ OFF_ SHORT_ PROT_W | HS_VGS_ OFF_ SHORT_ PROT_V | HS_VGS_ OFF_ SHORT_ PROT_U | HS_ SHORT_ PROT_Y2 | HS_ SHORT_ PROT_W | HS_ SHORT_ PROT_V | HS_ SHORT_ PROT_U |
+| 0x1EE MCC_GDRV_PROT_EN | BST_UVLO_ PROT_Y2 | BST_ UVLO_ PROT_W | BST_ UVLO_ PROT_V | BST_ UVLO_ PROT_U | LS_VGS_ ON_ SHORT_ PROT_Y2 | LS_VGS_ ON_ SHORT_ PROT_W | LS_VGS_ ON_ SHORT_ PROT_V | LS_VGS_ ON_ SHORT_ PROT_U |
+| 0x1EE MCC_GDRV_PROT_EN | LS_VGS_ OFF_ SHORT_ PROT_Y2 | LS_VGS_ OFF_ SHORT_ PROT_W | LS_VGS_ OFF_ SHORT_ PROT_V | LS_VGS_ OFF_ SHORT_ PROT_U | LS_ SHORT_ PROT_Y2 | LS_ SHORT_ PROT_W | LS_ SHORT_ PROT_V | LS_ SHORT_ PROT_U |
+| 0x1EF MCC_GDRV_STATUS_ EN | VS_UVLO_ EN | VDRV_ UVLWRN_ EN | VDRV_ UVLO_EN |  | HS_VGS_ ON_ SHORT_ EN_Y2 | HS_VGS_ ON_ SHORT_ EN_W | HS_VGS_ ON_ SHORT_ EN_V | HS_VGS_ ON_ SHORT_ EN_U |
+| 0x1EF MCC_GDRV_STATUS_ EN | HS_VGS_ OFF_ SHORT_ EN_Y2 | HS_VGS_ OFF_ SHORT_ EN_W | HS_VGS_ OFF_ SHORT_ EN_V | HS_VGS_ OFF_ SHORT_ EN_U | HS_ SHORT_ EN_Y2 | HS_ SHORT_ EN_W | HS_ SHORT_ EN_V | HS_ SHORT_ EN_U |
+| 0x1EF MCC_GDRV_STATUS_ EN | BST_UVLO_ EN_Y2 | BST_ UVLO_EN_ W | BST_ UVLO_EN_ V | BST_ UVLO_EN_ U | LS_VGS_ ON_ SHORT_ EN_Y2 | LS_VGS_ ON_ SHORT_ EN_W | LS_VGS_ ON_ SHORT_ EN_V | LS_VGS_ ON_ SHORT_ EN_U |
+| 0x1EF MCC_GDRV_STATUS_ EN | LS_VGS_ OFF_ SHORT_ EN_Y2 | LS_VGS_ OFF_ SHORT_ EN_W | LS_VGS_ OFF_ SHORT_ EN_V | LS_VGS_ OFF_ SHORT_ EN_U | LS_ SHORT_ EN_Y2 | LS_ SHORT_ EN_W | LS_ SHORT_ EN_V | LS_ SHORT_ EN_U |
+| 0x1F0 MCC_GDRV_STATUS | VS_UVLO | VDRV_ UVLWRN | VDRV_ UVLO |  | HS_VGS_ ON_ SHORT_Y2 | HS_VGS_ ON_ SHORT_W | HS_VGS_ ON_ SHORT_V | HS_VGS_ ON_ SHORT_U |
+| 0x1F0 MCC_GDRV_STATUS | HS_VGS_ OFF_ SHORT_Y2 | HS_VGS_ OFF_ SHORT_W | HS_VGS_ OFF_ SHORT_V | HS_VGS_ OFF_ SHORT_U | HS_ SHORT_Y2 | HS_ SHORT_W | HS_ SHORT_V | HS_ SHORT_U |
+| 0x1F0 MCC_GDRV_STATUS | BST_UVLO_ Y2 | BST_ UVLO_W | BST_ UVLO_V | BST_ UVLO_U | LS_VGS_ ON_ SHORT_Y2 | LS_VGS_ ON_ SHORT_W | LS_VGS_ ON_ SHORT_V | LS_VGS_ ON_ SHORT_U |
+| 0x1F0 MCC_GDRV_STATUS | LS_VGS_ OFF_ SHORT_Y2 | LS_VGS_ OFF_ SHORT_W | LS_VGS_ OFF_ SHORT_V | LS_VGS_ OFF_ SHORT_U | LS_ SHORT_Y2 | LS_ SHORT_W | LS_ SHORT_V | LS_ SHORT_U |
 
-| ADDRESS & NAME          | FIELDS               | FIELDS               | FIELDS               | FIELDS               | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   |
-|-------------------------|----------------------|----------------------|----------------------|----------------------|----------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|
-| 0x1F1                   | VS_UVLO_ STS         | VDRV_ UVLWRN_ STS    | VDRV_ UVLO_STS       |                      |                                        |                                        |                                        |                                        |
-| 0x1F1                   |                      |                      |                      |                      | HS_FAULT_ ACTIVE_Y2                    | HS_FAULT_ ACTIVE_W                     | HS_FAULT_ ACTIVE_V                     | HS_FAULT_ ACTIVE_U                     |
-| MCC_GDRV_FAULT          | BST_UVLO_ STS_Y2     | BST_ UVLO_ STS_W     | BST_ UVLO_ STS_V     | BST_ UVLO_ STS_U     |                                        |                                        |                                        |                                        |
-| 0x1F1                   |                      |                      |                      |                      | LS_FAULT_ ACTIVE_Y2                    | LS_FAULT_ ACTIVE_W                     | LS_FAULT_ ACTIVE_V                     | LS_FAULT_ ACTIVE_U                     |
-| 0x200 MCC_ADC_I1_I0_EXT | I1[15:8]             | I1[15:8]             | I1[15:8]             | I1[15:8]             | I1[15:8]                               | I1[15:8]                               | I1[15:8]                               | I1[15:8]                               |
-| 0x200 MCC_ADC_I1_I0_EXT | I1[7:0]              | I1[7:0]              | I1[7:0]              | I1[7:0]              | I1[7:0]                                | I1[7:0]                                | I1[7:0]                                | I1[7:0]                                |
-| 0x200 MCC_ADC_I1_I0_EXT | I0[15:8]             | I0[15:8]             | I0[15:8]             | I0[15:8]             | I0[15:8]                               | I0[15:8]                               | I0[15:8]                               | I0[15:8]                               |
-| 0x200 MCC_ADC_I1_I0_EXT | I0[7:0]              | I0[7:0]              | I0[7:0]              | I0[7:0]              | I0[7:0]                                | I0[7:0]                                | I0[7:0]                                | I0[7:0]                                |
-| 0x201 MCC_ADC_I2_EXT    |                      |                      |                      |                      |                                        |                                        |                                        |                                        |
-| 0x201 MCC_ADC_I2_EXT    | I2[15:8]             | I2[15:8]             | I2[15:8]             | I2[15:8]             | I2[15:8]                               | I2[15:8]                               | I2[15:8]                               | I2[15:8]                               |
-| 0x202 MCC_PWM_VX2_UX1_  | VX2[15:8]            | VX2[15:8]            | VX2[15:8]            | VX2[15:8]            | VX2[15:8]                              | VX2[15:8]                              | VX2[15:8]                              | VX2[15:8]                              |
-| 0x202 MCC_PWM_VX2_UX1_  | VX2[7:0]             | VX2[7:0]             | VX2[7:0]             | VX2[7:0]             | VX2[7:0]                               | VX2[7:0]                               | VX2[7:0]                               | VX2[7:0]                               |
-| 0x202 MCC_PWM_VX2_UX1_  | UX1[15:8]            | UX1[15:8]            | UX1[15:8]            | UX1[15:8]            | UX1[15:8]                              | UX1[15:8]                              | UX1[15:8]                              | UX1[15:8]                              |
-| 0x202 MCC_PWM_VX2_UX1_  | UX1[7:0]             | UX1[7:0]             | UX1[7:0]             | UX1[7:0]             | UX1[7:0]                               | UX1[7:0]                               | UX1[7:0]                               | UX1[7:0]                               |
-| 0x202 MCC_PWM_VX2_UX1_  | WY1[7:0]             | WY1[7:0]             | WY1[7:0]             | WY1[7:0]             | WY1[7:0]                               | WY1[7:0]                               | WY1[7:0]                               | WY1[7:0]                               |
-| 0x202 MCC_PWM_VX2_UX1_  | PWM_EXT_Y2_ALT[15:8] | PWM_EXT_Y2_ALT[15:8] | PWM_EXT_Y2_ALT[15:8] | PWM_EXT_Y2_ALT[15:8] | PWM_EXT_Y2_ALT[15:8]                   | PWM_EXT_Y2_ALT[15:8]                   | PWM_EXT_Y2_ALT[15:8]                   | PWM_EXT_Y2_ALT[15:8]                   |
-| 0x205 MCC_VOLTAGE_EXT   | UQ[15:8]             | UQ[15:8]             | UQ[15:8]             | UQ[15:8]             | UQ[15:8]                               | UQ[15:8]                               | UQ[15:8]                               | UQ[15:8]                               |
-| 0x205 MCC_VOLTAGE_EXT   | UQ[7:0]              | UQ[7:0]              | UQ[7:0]              | UQ[7:0]              | UQ[7:0]                                | UQ[7:0]                                | UQ[7:0]                                | UQ[7:0]                                |
-| 0x205 MCC_VOLTAGE_EXT   | UD[15:8]             | UD[15:8]             | UD[15:8]             | UD[15:8]             | UD[15:8]                               | UD[15:8]                               | UD[15:8]                               | UD[15:8]                               |
-| 0x205 MCC_VOLTAGE_EXT   | UD[7:0]              | UD[7:0]              | UD[7:0]              | UD[7:0]              | UD[7:0]                                | UD[7:0]                                | UD[7:0]                                | UD[7:0]                                |
-| 0x202 MCC_PWM_VX2_UX1_  |                      |                      |                      |                      |                                        |                                        |                                        |                                        |
-| 0x202 MCC_PWM_VX2_UX1_  |                      |                      |                      |                      |                                        |                                        |                                        |                                        |
-| 0x202 MCC_PWM_VX2_UX1_  |                      |                      |                      |                      |                                        |                                        |                                        |                                        |
+| ADDRESS & NAME | FIELDS | FIELDS | FIELDS | FIELDS | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) |
+| - | - | - | - | - | - | - | - | - |
+| 0x1F1 | VS_UVLO_ STS | VDRV_ UVLWRN_ STS | VDRV_ UVLO_STS |  |  |  |  |  |
+| 0x1F1 |  |  |  |  | HS_FAULT_ ACTIVE_Y2 | HS_FAULT_ ACTIVE_W | HS_FAULT_ ACTIVE_V | HS_FAULT_ ACTIVE_U |
+| MCC_GDRV_FAULT | BST_UVLO_ STS_Y2 | BST_ UVLO_ STS_W | BST_ UVLO_ STS_V | BST_ UVLO_ STS_U |  |  |  |  |
+| 0x1F1 |  |  |  |  | LS_FAULT_ ACTIVE_Y2 | LS_FAULT_ ACTIVE_W | LS_FAULT_ ACTIVE_V | LS_FAULT_ ACTIVE_U |
+| 0x200 MCC_ADC_I1_I0_EXT | I1[15:8] | I1[15:8] | I1[15:8] | I1[15:8] | I1[15:8] | I1[15:8] | I1[15:8] | I1[15:8] |
+| 0x200 MCC_ADC_I1_I0_EXT | I1[7:0] | I1[7:0] | I1[7:0] | I1[7:0] | I1[7:0] | I1[7:0] | I1[7:0] | I1[7:0] |
+| 0x200 MCC_ADC_I1_I0_EXT | I0[15:8] | I0[15:8] | I0[15:8] | I0[15:8] | I0[15:8] | I0[15:8] | I0[15:8] | I0[15:8] |
+| 0x200 MCC_ADC_I1_I0_EXT | I0[7:0] | I0[7:0] | I0[7:0] | I0[7:0] | I0[7:0] | I0[7:0] | I0[7:0] | I0[7:0] |
+| 0x201 MCC_ADC_I2_EXT |  |  |  |  |  |  |  |  |
+| 0x201 MCC_ADC_I2_EXT | I2[15:8] | I2[15:8] | I2[15:8] | I2[15:8] | I2[15:8] | I2[15:8] | I2[15:8] | I2[15:8] |
+| 0x202 MCC_PWM_VX2_UX1_ | VX2[15:8] | VX2[15:8] | VX2[15:8] | VX2[15:8] | VX2[15:8] | VX2[15:8] | VX2[15:8] | VX2[15:8] |
+| 0x202 MCC_PWM_VX2_UX1_ | VX2[7:0] | VX2[7:0] | VX2[7:0] | VX2[7:0] | VX2[7:0] | VX2[7:0] | VX2[7:0] | VX2[7:0] |
+| 0x202 MCC_PWM_VX2_UX1_ | UX1[15:8] | UX1[15:8] | UX1[15:8] | UX1[15:8] | UX1[15:8] | UX1[15:8] | UX1[15:8] | UX1[15:8] |
+| 0x202 MCC_PWM_VX2_UX1_ | UX1[7:0] | UX1[7:0] | UX1[7:0] | UX1[7:0] | UX1[7:0] | UX1[7:0] | UX1[7:0] | UX1[7:0] |
+| 0x202 MCC_PWM_VX2_UX1_ | WY1[7:0] | WY1[7:0] | WY1[7:0] | WY1[7:0] | WY1[7:0] | WY1[7:0] | WY1[7:0] | WY1[7:0] |
+| 0x202 MCC_PWM_VX2_UX1_ | PWM_EXT_Y2_ALT[15:8] | PWM_EXT_Y2_ALT[15:8] | PWM_EXT_Y2_ALT[15:8] | PWM_EXT_Y2_ALT[15:8] | PWM_EXT_Y2_ALT[15:8] | PWM_EXT_Y2_ALT[15:8] | PWM_EXT_Y2_ALT[15:8] | PWM_EXT_Y2_ALT[15:8] |
+| 0x205 MCC_VOLTAGE_EXT | UQ[15:8] | UQ[15:8] | UQ[15:8] | UQ[15:8] | UQ[15:8] | UQ[15:8] | UQ[15:8] | UQ[15:8] |
+| 0x205 MCC_VOLTAGE_EXT | UQ[7:0] | UQ[7:0] | UQ[7:0] | UQ[7:0] | UQ[7:0] | UQ[7:0] | UQ[7:0] | UQ[7:0] |
+| 0x205 MCC_VOLTAGE_EXT | UD[15:8] | UD[15:8] | UD[15:8] | UD[15:8] | UD[15:8] | UD[15:8] | UD[15:8] | UD[15:8] |
+| 0x205 MCC_VOLTAGE_EXT | UD[7:0] | UD[7:0] | UD[7:0] | UD[7:0] | UD[7:0] | UD[7:0] | UD[7:0] | UD[7:0] |
+| 0x202 MCC_PWM_VX2_UX1_ |  |  |  |  |  |  |  |  |
+| 0x202 MCC_PWM_VX2_UX1_ |  |  |  |  |  |  |  |  |
+| 0x202 MCC_PWM_VX2_UX1_ |  |  |  |  |  |  |  |  |
 
 ## TMC9660 Register Mode
 
-| ADDRESS & NAME   | FIELDS              | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   |
-|------------------|---------------------|----------------------------------------|
-| 0x206            | PHI_M_EXT[7:0]      | PHI_M_EXT[15:8]                        |
-| MCC_PHI_EXT      |                     | PHI_E_EXT[15:8]                        |
-|                  | PHI_E_EXT[7:0]      |                                        |
-| 0x208            | VELOCITY_EXT[23:16] | VELOCITY_EXT[31:24]                    |
-| MCC_VELOCITY_EXT |                     | VELOCITY_EXT[15:8]                     |
-| MCC_VELOCITY_EXT | VELOCITY_EXT[7:0]   |                                        |
-| MCC_VELOCITY_EXT |                     |                                        |
+| ADDRESS & NAME | FIELDS | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) |
+| - | - | - |
+| 0x206 | PHI_M_EXT[7:0] | PHI_M_EXT[15:8] |
+| MCC_PHI_EXT |  | PHI_E_EXT[15:8] |
+|  | PHI_E_EXT[7:0] |  |
+| 0x208 | VELOCITY_EXT[23:16] | VELOCITY_EXT[31:24] |
+| MCC_VELOCITY_EXT |  | VELOCITY_EXT[15:8] |
+| MCC_VELOCITY_EXT | VELOCITY_EXT[7:0] |  |
+| MCC_VELOCITY_EXT |  |  |
 
 ## ADC Register Overview
 
 Shows all related registers of the ADC block
 
-| ADDRESS & NAME       | FIELDS MSB (TOP    | FIELDS MSB (TOP    | FIELDS MSB (TOP    | FIELDS MSB (TOP    | LEFT) TO LSB (BOTTOM RIGHT)   | LEFT) TO LSB (BOTTOM RIGHT)   | LEFT) TO LSB (BOTTOM RIGHT)   | LEFT) TO LSB (BOTTOM RIGHT)   |
-|----------------------|--------------------|--------------------|--------------------|--------------------|-------------------------------|-------------------------------|-------------------------------|-------------------------------|
-| 0x001 ADC_SRC_CONFIG | ADC3_ MUX2_ DETOUR |                    | ADC3_MUX2_CFG      | ADC3_MUX2_CFG      | ADC3_MUX1_CFG                 | ADC3_MUX1_CFG                 | ADC3_MUX0_CFG                 | ADC3_MUX0_CFG                 |
-| 0x001 ADC_SRC_CONFIG | ADC2_ MUX2_ DETOUR | ADC2_ MUX3_DIS     | ADC2_MUX2_CFG      | ADC2_MUX2_CFG      | ADC2_MUX1_CFG                 | ADC2_MUX1_CFG                 | ADC2_MUX0_CFG                 | ADC2_MUX0_CFG                 |
-| 0x001 ADC_SRC_CONFIG | ADC1_ MUX2_ DETOUR |                    | ADC1_MUX2_CFG      | ADC1_MUX2_CFG      | ADC1_MUX1_CFG                 | ADC1_MUX1_CFG                 | ADC1_MUX0_CFG                 | ADC1_MUX0_CFG                 |
-| 0x001 ADC_SRC_CONFIG | ADC0_ MUX2_ DETOUR | ADC0_ MUX3_DIS     | ADC0_MUX2_CFG      | ADC0_MUX2_CFG      | ADC0_MUX1_CFG                 | ADC0_MUX1_CFG                 | ADC0_MUX0_CFG                 | ADC0_MUX0_CFG                 |
-| 0x002                |                    |                    |                    |                    |                               |                               |                               |                               |
-| 0x002                |                    |                    |                    |                    | ADC_SHIFT_SAMPLE              | ADC_SHIFT_SAMPLE              | ADC_SHIFT_SAMPLE              | ADC_SHIFT_SAMPLE              |
-| 0x005 ADC_STATUS     | ADC3_ MUXSEQ_ FAIL | ADC2_ MUXSEQ_ FAIL | ADC1_ MUXSEQ_ FAIL | ADC0_ MUXSEQ_ FAIL | ADC3_ WTCHDG_ FAIL            | ADC2_ WTCHDG_ FAIL            | ADC1_ WTCHDG_ FAIL            | ADC0_ WTCHDG_ FAIL            |
-| 0x005 ADC_STATUS     |                    |                    |                    |                    | RDY_ADC_ 3                    | RDY_ADC_ 2                    | RDY_ADC_ 1                    | RDY_ADC_ 0                    |
+| ADDRESS & NAME | FIELDS MSB (TOP | FIELDS MSB (TOP | FIELDS MSB (TOP | FIELDS MSB (TOP | LEFT) TO LSB (BOTTOM RIGHT) | LEFT) TO LSB (BOTTOM RIGHT) | LEFT) TO LSB (BOTTOM RIGHT) | LEFT) TO LSB (BOTTOM RIGHT) |
+| - | - | - | - | - | - | - | - | - |
+| 0x001 ADC_SRC_CONFIG | ADC3_ MUX2_ DETOUR |  | ADC3_MUX2_CFG | ADC3_MUX2_CFG | ADC3_MUX1_CFG | ADC3_MUX1_CFG | ADC3_MUX0_CFG | ADC3_MUX0_CFG |
+| 0x001 ADC_SRC_CONFIG | ADC2_ MUX2_ DETOUR | ADC2_ MUX3_DIS | ADC2_MUX2_CFG | ADC2_MUX2_CFG | ADC2_MUX1_CFG | ADC2_MUX1_CFG | ADC2_MUX0_CFG | ADC2_MUX0_CFG |
+| 0x001 ADC_SRC_CONFIG | ADC1_ MUX2_ DETOUR |  | ADC1_MUX2_CFG | ADC1_MUX2_CFG | ADC1_MUX1_CFG | ADC1_MUX1_CFG | ADC1_MUX0_CFG | ADC1_MUX0_CFG |
+| 0x001 ADC_SRC_CONFIG | ADC0_ MUX2_ DETOUR | ADC0_ MUX3_DIS | ADC0_MUX2_CFG | ADC0_MUX2_CFG | ADC0_MUX1_CFG | ADC0_MUX1_CFG | ADC0_MUX0_CFG | ADC0_MUX0_CFG |
+| 0x002 |  |  |  |  |  |  |  |  |
+| 0x002 |  |  |  |  | ADC_SHIFT_SAMPLE | ADC_SHIFT_SAMPLE | ADC_SHIFT_SAMPLE | ADC_SHIFT_SAMPLE |
+| 0x005 ADC_STATUS | ADC3_ MUXSEQ_ FAIL | ADC2_ MUXSEQ_ FAIL | ADC1_ MUXSEQ_ FAIL | ADC0_ MUXSEQ_ FAIL | ADC3_ WTCHDG_ FAIL | ADC2_ WTCHDG_ FAIL | ADC1_ WTCHDG_ FAIL | ADC0_ WTCHDG_ FAIL |
+| 0x005 ADC_STATUS |  |  |  |  | RDY_ADC_ 3 | RDY_ADC_ 2 | RDY_ADC_ 1 | RDY_ADC_ 0 |
 
 ## TMC9660 Register Mode
 
-| ADDRESS & NAME   | FIELDS    | FIELDS    | FIELDS      | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   |
-|------------------|-----------|-----------|-------------|----------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|
-| 0x007 CSA_SETUP  |           |           |             |                                        |                                        |                                        |                                        |                                        |                                        |
-|                  | CSA3_FILT | CSA3_FILT | CSA012_FILT | CSA012_FILT                            | CSA3_ BYPASS                           | CSA3_GAIN                              | CSA3_GAIN                              | CSA3_GAIN                              | CSA3_GAIN                              |
-|                  |           | CSA012_   | CSA012_GAIN |                                        |                                        |                                        |                                        |                                        |                                        |
-|                  |           | BYPASS    |             |                                        |                                        |                                        |                                        |                                        |                                        |
-|                  |           |           |             |                                        | CSA2_EN                                | CSA1_EN CSA0_EN                        | CSA1_EN CSA0_EN                        | CSA1_EN CSA0_EN                        | CSA1_EN CSA0_EN                        |
-|                  |           |           | CSA3_EN     | CSA3_EN                                |                                        |                                        |                                        |                                        |                                        |
+| ADDRESS & NAME | FIELDS | FIELDS | FIELDS | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) |
+| - | - | - | - | - | - | - | - | - | - |
+| 0x007 CSA_SETUP |  |  |  |  |  |  |  |  |  |
+|  | CSA3_FILT | CSA3_FILT | CSA012_FILT | CSA012_FILT | CSA3_ BYPASS | CSA3_GAIN | CSA3_GAIN | CSA3_GAIN | CSA3_GAIN |
+|  |  | CSA012_ | CSA012_GAIN |  |  |  |  |  |  |
+|  |  | BYPASS |  |  |  |  |  |  |  |
+|  |  |  |  |  | CSA2_EN | CSA1_EN CSA0_EN | CSA1_EN CSA0_EN | CSA1_EN CSA0_EN | CSA1_EN CSA0_EN |
+|  |  |  | CSA3_EN | CSA3_EN |  |  |  |  |  |
 
 ## SYS\_CTRL Register Overview
 
 Shows all related registers of the SYS\_CTRL block
 
-| ADDRESS & NAME      | FIELDS           | FIELDS             | FIELDS         | FIELDS                | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT)   |
-|---------------------|------------------|--------------------|----------------|-----------------------|----------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|
-| 0x008 FAULT_STS     |                  |                    |                |                       |                                        |                                        |                                        |                                        |
-| 0x008 FAULT_STS     |                  |                    |                | LDO2_ READY           | LDO1_ READY                            | VCCIO_ UVLO                            | VDDA_ UVLO                             | VDD_UVLO                               |
-| 0x008 FAULT_STS     | VSA_UVLO         | CHGP_ SHORT        | CHGP_OK        | LDOEXT2_ SHORT        | LDOEXT1_ SHORT                         | LDOEXT_ TSD                            | BCK_ SHORT                             | BCK_UVLO                               |
-| 0x009 FAULT_R_INT   |                  |                    |                |                       |                                        |                                        |                                        |                                        |
-| 0x009 FAULT_R_INT   | UC_FAULT         |                    |                | LDO2_ READY_ RE_LTC   | LDO1_ READY_ RE_LTC                    | VCCIO_ UVLO_LTC                        | VDDA_ UVLO_LTC                         | VDD_ UVLO_LTC                          |
-|                     | VSA_ UVLO_LTC    | CHGP_ SHORT_ LTC   | CHGP_OK_ LTC   | LDOEXT2_ SHORT_ LTC   | LDOEXT1_ SHORT_ LTC                    | LDOEXT_ TSD_LTC                        | BCK_ SHORT_ RE_LTC                     | BCK_ UVLO_LTC                          |
-| 0x00A FAULT_R_ENA_F |                  |                    |                | LDO2_ READY_ RE_ENA_F | LDO1_ READY_ RE_ENA_F                  | VCCIO_ UVLO_ ENA_F                     | VDDA_ UVLO_ ENA_F                      | VDD_ UVLO_ ENA_F                       |
-| 0x00A FAULT_R_ENA_F | VSA_ UVLO_ ENA_F | CHGP_ SHORT_ ENA_F | CHGP_OK_ ENA_F | LDOEXT2_ SHORT_ ENA_F | LDOEXT1_ SHORT_ ENA_F                  | LDOEXT_ TSD_ENA_ F                     | BCK_ SHORT_ RE_ENA_F                   | BCK_ UVLO_ ENA_F                       |
+| ADDRESS & NAME | FIELDS | FIELDS | FIELDS | FIELDS | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) | MSB (TOP LEFT) TO LSB (BOTTOM RIGHT) |
+| - | - | - | - | - | - | - | - | - |
+| 0x008 FAULT_STS |  |  |  |  |  |  |  |  |
+| 0x008 FAULT_STS |  |  |  | LDO2_ READY | LDO1_ READY | VCCIO_ UVLO | VDDA_ UVLO | VDD_UVLO |
+| 0x008 FAULT_STS | VSA_UVLO | CHGP_ SHORT | CHGP_OK | LDOEXT2_ SHORT | LDOEXT1_ SHORT | LDOEXT_ TSD | BCK_ SHORT | BCK_UVLO |
+| 0x009 FAULT_R_INT |  |  |  |  |  |  |  |  |
+| 0x009 FAULT_R_INT | UC_FAULT |  |  | LDO2_ READY_ RE_LTC | LDO1_ READY_ RE_LTC | VCCIO_ UVLO_LTC | VDDA_ UVLO_LTC | VDD_ UVLO_LTC |
+|  | VSA_ UVLO_LTC | CHGP_ SHORT_ LTC | CHGP_OK_ LTC | LDOEXT2_ SHORT_ LTC | LDOEXT1_ SHORT_ LTC | LDOEXT_ TSD_LTC | BCK_ SHORT_ RE_LTC | BCK_ UVLO_LTC |
+| 0x00A FAULT_R_ENA_F |  |  |  | LDO2_ READY_ RE_ENA_F | LDO1_ READY_ RE_ENA_F | VCCIO_ UVLO_ ENA_F | VDDA_ UVLO_ ENA_F | VDD_ UVLO_ ENA_F |
+| 0x00A FAULT_R_ENA_F | VSA_ UVLO_ ENA_F | CHGP_ SHORT_ ENA_F | CHGP_OK_ ENA_F | LDOEXT2_ SHORT_ ENA_F | LDOEXT1_ SHORT_ ENA_F | LDOEXT_ TSD_ENA_ F | BCK_ SHORT_ RE_ENA_F | BCK_ UVLO_ ENA_F |
 
 ## 0x000, Block 0: MCC\_INFO\_CHIP Chip ID
 
-| BITS & NAME   | TYPE & RESET           | DESCRIPTION                                   |
-|---------------|------------------------|-----------------------------------------------|
-| [31:0] ID     | R, unsigned 0x544D0001 | Chip ID, static value, should read 0x544D0001 |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:0] ID | R, unsigned 0x544D0001 | Chip ID, static value, should read 0x544D0001 |
 
 ## 0x020, Block 0: MCC\_ADC\_I1\_I0\_RAW
 
 Raw phase currents I1, I0
 
-| BITS & NAME   | TYPE & RESET     | DESCRIPTION          |
-|---------------|------------------|----------------------|
-| [31:16] I1    | R, signed 0x0000 | Raw phase current I1 |
-| [15:0] I0     | R, signed 0x0000 | Raw phase current I0 |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] I1 | R, signed 0x0000 | Raw phase current I1 |
+| [15:0] I0 | R, signed 0x0000 | Raw phase current I0 |
 
 ## 0x021, Block 0: MCC\_ADC\_I3\_I2\_RAW
 
 Raw phase currents I3, I2
 
-| BITS & NAME   | TYPE & RESET     | DESCRIPTION          |
-|---------------|------------------|----------------------|
-| [31:16] I3    | R, signed 0x0000 | Raw phase current I3 |
-| [15:0] I2     | R, signed 0x0000 | Raw phase current I2 |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] I3 | R, signed 0x0000 | Raw phase current I3 |
+| [15:0] I2 | R, signed 0x0000 | Raw phase current I2 |
 
 ## 0x022, Block 0: MCC\_ADC\_U1\_U0\_RAW
 
 Measured phase voltages U1 and U0
 
-| BITS & NAME   | TYPE & RESET     | DESCRIPTION          |
-|---------------|------------------|----------------------|
-| [31:16] U1    | R, signed 0x0000 | Raw phase voltage U1 |
-| [15:0] U0     | R, signed 0x0000 | Raw phase voltage U0 |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] U1 | R, signed 0x0000 | Raw phase voltage U1 |
+| [15:0] U0 | R, signed 0x0000 | Raw phase voltage U0 |
 
 ## 0x023, Block 0: MCC\_ADC\_U3\_U2\_RAW
 
 Measured phase voltage
 
-| BITS & NAME   | TYPE & RESET     | DESCRIPTION          |
-|---------------|------------------|----------------------|
-| [31:16] U3    | R, signed 0x0000 | Raw phase voltage U3 |
-| [15:0] U2     | R, signed 0x0000 | Raw phase voltage U2 |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] U3 | R, signed 0x0000 | Raw phase voltage U3 |
+| [15:0] U2 | R, signed 0x0000 | Raw phase voltage U2 |
 
 ## 0x024, Block 0: MCC\_ADC\_TEMP\_VM\_RAW
 
 Raw Die temperature voltage and supply voltage monitoring value
 
-| BITS & NAME   | TYPE & RESET     | DESCRIPTION                         |
-|---------------|------------------|-------------------------------------|
-| [31:16] TEMP  | R, signed 0x0000 | Raw Die temperature voltage value   |
-| [15:0] VM     | R, signed 0x0000 | Raw supply voltage monitoring value |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] TEMP | R, signed 0x0000 | Raw Die temperature voltage value |
+| [15:0] VM | R, signed 0x0000 | Raw supply voltage monitoring value |
 
 ## 0x025, Block 0: MCC\_ADC\_AIN1\_AIN0\_RAW
 
 Raw analog values AIN1 and AIN0
 
-| BITS & NAME   | TYPE & RESET     | DESCRIPTION              |
-|---------------|------------------|--------------------------|
-| [31:16] AIN1  | R, signed 0x0000 | Raw analog input 1 value |
-| [15:0] AIN0   | R, signed 0x0000 | Raw analog input 0 value |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] AIN1 | R, signed 0x0000 | Raw analog input 1 value |
+| [15:0] AIN0 | R, signed 0x0000 | Raw analog input 0 value |
 
 ## 0x026, Block 0: MCC\_ADC\_AIN3\_AIN2\_RAW
 
 Raw analog values AIN3 and AIN2
 
-| BITS & NAME   | TYPE & RESET     | DESCRIPTION              |
-|---------------|------------------|--------------------------|
-| [31:16] AIN3  | R, signed 0x0000 | Raw analog input 3 value |
-| [15:0] AIN2   | R, signed 0x0000 | Raw analog input 2 value |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] AIN3 | R, signed 0x0000 | Raw analog input 3 value |
+| [15:0] AIN2 | R, signed 0x0000 | Raw analog input 2 value |
 
 ## 0x040, Block 0: MCC\_ADC\_I\_GEN\_CONFIG
 
 General configuration setup of the current ADCs
 
-| BITS & NAME             | TYPE & RESET                                                                                                          | DESCRIPTION                                                                                                                                                                                                                                                          |
-|-------------------------|-----------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [31:16] TRIGGER_POS     | RW, unsigned 0x0000                                                                                                   | Relative position of ADC trigger event in PWMcycle. Percentage of maxcnt (0 -> PWM_Z, 32768 -> PWM_C)                                                                                                                                                                |
-| [12] TRIGGER_SELECT     | RW 0x1                                                                                                                | Select trigger point to start process of new ADC samples and start next FOC calculation afterwards. Per default, FOC calculation starts after internal ADC current measurement is finished which starts when internal PWM_Z signal triggers.                         |
-| [12] TRIGGER_SELECT     | 0: INLINE Trigger on start of each PWMcycle (PWM_Z). 1: SYNC_TRIGGER Trigger when ADC current measurement is finished | 0: INLINE Trigger on start of each PWMcycle (PWM_Z). 1: SYNC_TRIGGER Trigger when ADC current measurement is finished                                                                                                                                                |
-| [11:9] MEASUREMENT_MODE | RW 0x0                                                                                                                | (default). Configuration of measurement mode                                                                                                                                                                                                                         |
-| [11:9] MEASUREMENT_MODE | 0: INLINE 1: INLINE_VW 2: INLINE_UW 3: INLINE_UV 4: BOTTOM                                                            | 3 channel BLDC/2 channel Stepper Inline Shunt Measurement 2 channels with I_V and I_WY measured (BLDC) 2 channels with I_UX and I_WY measured (BLDC) 2 channels with I_UX and I_V measured (BLDC) 3/4 phase bottom shunt with automatic switching (BLDC and Stepper) |
-| [7:6] Y2_SELECT         | RW 0x3                                                                                                                | Input selection of raw current ADC_I_Y2.                                                                                                                                                                                                                             |
-| [7:6] Y2_SELECT         | 0: ADC_I0 1: ADC_I1 2: ADC_I2 3: ADC_I3                                                                               |                                                                                                                                                                                                                                                                      |
-| [5:4]                   | RW 0x2                                                                                                                | Input selection of raw current ADC_I_WY1                                                                                                                                                                                                                             |
-| WY1_SELECT              | 0: 1: 2: 3:                                                                                                           | ADC_I0 ADC_I1 ADC_I2 ADC_I3                                                                                                                                                                                                                                          |
-| [3:2] VX2_SELECT        | RW 0x1                                                                                                                | Input selection of raw current ADC_I_VX2                                                                                                                                                                                                                             |
-| [3:2] VX2_SELECT        | 0: ADC_I0 1: ADC_I1 2: ADC_I2 3: ADC_I3                                                                               |                                                                                                                                                                                                                                                                      |
-| [1:0] UX1_SELECT        | RW 0x0                                                                                                                | Input selection of raw current ADC_I_UX                                                                                                                                                                                                                              |
-| [1:0] UX1_SELECT        | 0: ADC_I0 1: ADC_I1 2: ADC_I2 3: ADC_I3                                                                               |                                                                                                                                                                                                                                                                      |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] TRIGGER_POS | RW, unsigned 0x0000 | Relative position of ADC trigger event in PWMcycle. Percentage of maxcnt (0 -> PWM_Z, 32768 -> PWM_C) |
+| [12] TRIGGER_SELECT | RW 0x1 | Select trigger point to start process of new ADC samples and start next FOC calculation afterwards. Per default, FOC calculation starts after internal ADC current measurement is finished which starts when internal PWM_Z signal triggers. |
+| [12] TRIGGER_SELECT | 0: INLINE Trigger on start of each PWMcycle (PWM_Z). 1: SYNC_TRIGGER Trigger when ADC current measurement is finished | 0: INLINE Trigger on start of each PWMcycle (PWM_Z). 1: SYNC_TRIGGER Trigger when ADC current measurement is finished |
+| [11:9] MEASUREMENT_MODE | RW 0x0 | (default). Configuration of measurement mode |
+| [11:9] MEASUREMENT_MODE | 0: INLINE 1: INLINE_VW 2: INLINE_UW 3: INLINE_UV 4: BOTTOM | 3 channel BLDC/2 channel Stepper Inline Shunt Measurement 2 channels with I_V and I_WY measured (BLDC) 2 channels with I_UX and I_WY measured (BLDC) 2 channels with I_UX and I_V measured (BLDC) 3/4 phase bottom shunt with automatic switching (BLDC and Stepper) |
+| [7:6] Y2_SELECT | RW 0x3 | Input selection of raw current ADC_I_Y2. |
+| [7:6] Y2_SELECT | 0: ADC_I0 1: ADC_I1 2: ADC_I2 3: ADC_I3 |  |
+| [5:4] | RW 0x2 | Input selection of raw current ADC_I_WY1 |
+| WY1_SELECT | 0: 1: 2: 3: | ADC_I0 ADC_I1 ADC_I2 ADC_I3 |
+| [3:2] VX2_SELECT | RW 0x1 | Input selection of raw current ADC_I_VX2 |
+| [3:2] VX2_SELECT | 0: ADC_I0 1: ADC_I1 2: ADC_I2 3: ADC_I3 |  |
+| [1:0] UX1_SELECT | RW 0x0 | Input selection of raw current ADC_I_UX |
+| [1:0] UX1_SELECT | 0: ADC_I0 1: ADC_I1 2: ADC_I2 3: ADC_I3 |  |
 
 ## 0x041, Block 0: MCC\_ADC\_I0\_CONFIG
 
 Current ADC channel 0 offset and scaling values
 
-| BITS & NAME   | TYPE & RESET      | DESCRIPTION                         |
-|---------------|-------------------|-------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:16] SCALE | RW, signed 0xFC00 | Current ADC channel 0 scaling value |
-| [15:0] OFFSET | RW, signed 0x0000 | Current ADC channel 0 offset value  |
+| [15:0] OFFSET | RW, signed 0x0000 | Current ADC channel 0 offset value |
 
 ## 0x042, Block 0: MCC\_ADC\_I1\_CONFIG
 
 Current ADC channel 1 offset and scaling values
 
-| BITS & NAME   | TYPE & RESET      | DESCRIPTION                         |
-|---------------|-------------------|-------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:16] SCALE | RW, signed 0xFC00 | Current ADC channel 1 scaling value |
-| [15:0] OFFSET | RW, signed 0x0000 | Current ADC channel 1 offset value  |
+| [15:0] OFFSET | RW, signed 0x0000 | Current ADC channel 1 offset value |
 
 ## 0x043, Block 0: MCC\_ADC\_I2\_CONFIG
 
 Current ADC channel 2 offset and scaling values
 
-| BITS & NAME   | TYPE & RESET      | DESCRIPTION                         |
-|---------------|-------------------|-------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:16] SCALE | RW, signed 0xFC00 | Current ADC channel 2 scaling value |
-| [15:0] OFFSET | RW, signed 0x0000 | Current ADC channel 2 offset value  |
+| [15:0] OFFSET | RW, signed 0x0000 | Current ADC channel 2 offset value |
 
 ## 0x044, Block 0: MCC\_ADC\_I3\_CONFIG
 
 Current ADC channel 3 offset and scaling values
 
-| BITS & NAME   | TYPE & RESET      | DESCRIPTION                         |
-|---------------|-------------------|-------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:16] SCALE | RW, signed 0xFC00 | Current ADC channel 3 scaling value |
-| [15:0] OFFSET | RW, signed 0x0000 | Current ADC channel 3 offset value  |
+| [15:0] OFFSET | RW, signed 0x0000 | Current ADC channel 3 offset value |
 
 ## 0x045, Block 0: MCC\_ADC\_I1\_I0\_SCALED
 
 Phase current I1, I0; after applying scaling and offset.
 
-| BITS & NAME   | TYPE & RESET     | DESCRIPTION                                                                          |
-|---------------|------------------|--------------------------------------------------------------------------------------|
-| [31:16] I1    | R, signed 0x0000 | Calculated Phase Current I1 after applying scaling and offset for further processing |
-| [15:0] I0     | R, signed 0x0000 | Calculated Phase Current I0 after applying scaling and offset for further processing |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] I1 | R, signed 0x0000 | Calculated Phase Current I1 after applying scaling and offset for further processing |
+| [15:0] I0 | R, signed 0x0000 | Calculated Phase Current I0 after applying scaling and offset for further processing |
 
 ## 0x046, Block 0: MCC\_ADC\_I3\_I2\_SCALED
 
 Phase current I3, I2; after applying scaling and offset.
 
-| BITS & NAME   | TYPE & RESET     | DESCRIPTION                                                                          |
-|---------------|------------------|--------------------------------------------------------------------------------------|
-| [31:16] I3    | R, signed 0x0000 | Calculated Phase Current I3 after applying scaling and offset for further processing |
-| [15:0] I2     | R, signed 0x0000 | Calculated Phase Current I2 after applying scaling and offset for further processing |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] I3 | R, signed 0x0000 | Calculated Phase Current I3 after applying scaling and offset for further processing |
+| [15:0] I2 | R, signed 0x0000 | Calculated Phase Current I2 after applying scaling and offset for further processing |
 
 ## 0x047, Block 0: MCC\_ADC\_IWY\_IUX
 
 Scaled current ADC value including signed added offset as input for the FOC.
 
-| BITS & NAME   | TYPE & RESET     | DESCRIPTION                                                                            |
-|---------------|------------------|----------------------------------------------------------------------------------------|
-| [31:16] IWY   | R, signed 0x0000 | Scaled current ADC value including signed added offset as input for the FOC phase W/Y. |
-| [15:0] IUX    | R, signed 0x0000 | Scaled current ADC value including signed added offset as input for the FOC phase U/X. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] IWY | R, signed 0x0000 | Scaled current ADC value including signed added offset as input for the FOC phase W/Y. |
+| [15:0] IUX | R, signed 0x0000 | Scaled current ADC value including signed added offset as input for the FOC phase U/X. |
 
 ## 0x048, Block 0: MCC\_ADC\_IV
 
 Scaled current ADC value including signed added offset as input for the FOC.
 
-| BITS & NAME   | TYPE & RESET     | DESCRIPTION                                                                          |
-|---------------|------------------|--------------------------------------------------------------------------------------|
-| [15:0] IV     | R, signed 0x0000 | Scaled current ADC value including signed added offset as input for the FOC phase V. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [15:0] IV | R, signed 0x0000 | Scaled current ADC value including signed added offset as input for the FOC phase V. |
 
 ## 0x049, Block 0: MCC\_ADC\_STATUS
 
 ADC status flags
 
-| BITS & NAME    | TYPE & RESET   | DESCRIPTION                                                                                                  |
-|----------------|----------------|--------------------------------------------------------------------------------------------------------------|
-| [29] TEMP_DONE | RW, W1C 0x0    | ADC temperature voltage measurement finished. Flag is automatically cleared when new measurement is started. |
-| [28] VM_DONE   | RW, W1C 0x0    | ADC supply voltage measurement VM finished. Flag is automatically cleared when new measurement is started.   |
-| [27] AIN3_DONE | RW, W1C 0x0    | ADC measurement AIN3 finished. Flag is automatically cleared when new measurement is started.                |
-| [26] AIN2_DONE | RW, W1C 0x0    | ADC measurement AIN2 finished. Flag is automatically cleared when new measurement is started.                |
-| [25] AIN1_DONE | RW, W1C 0x0    | ADC measurement AIN1 finished. Flag is automatically cleared when new measurement is started.                |
-| [24] AIN0_DONE | RW, W1C 0x0    | ADC measurement AIN0 finished. Flag is automatically cleared when new measurement is started.                |
-| [23] U3_DONE   | RW, W1C 0x0    | ADC voltage measurement U3 finished. Flag is automatically cleared when new measurement is started.          |
-| [22] U2_DONE   | RW, W1C 0x0    | ADC voltage measurement U2 finished. Flag is automatically cleared when new measurement is started.          |
-| [21] U1_DONE   | RW, W1C 0x0    | ADC voltage measurement U1 finished. Flag is automatically cleared when new measurement is started.          |
-| [20] U0_DONE   | RW, W1C 0x0    | ADC voltage measurement U0 finished. Flag is automatically cleared when new measurement is started.          |
-| [19] I3_DONE   | RW, W1C 0x0    | ADC current measurement I3 finished. Flag is automatically cleared when new measurement is started.          |
-| [18] I2_DONE   | RW, W1C 0x0    | ADC current measurement I2 finished. Flag is automatically cleared when new measurement is started.          |
-| [17] I1_DONE   | RW, W1C 0x0    | ADC current measurement I1 finished. Flag is automatically cleared when new measurement is started.          |
-| [16] I0_DONE   | RW, W1C 0x0    | ADC current measurement I0 finished. Flag is automatically cleared when new measurement is started.          |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [29] TEMP_DONE | RW, W1C 0x0 | ADC temperature voltage measurement finished. Flag is automatically cleared when new measurement is started. |
+| [28] VM_DONE | RW, W1C 0x0 | ADC supply voltage measurement VM finished. Flag is automatically cleared when new measurement is started. |
+| [27] AIN3_DONE | RW, W1C 0x0 | ADC measurement AIN3 finished. Flag is automatically cleared when new measurement is started. |
+| [26] AIN2_DONE | RW, W1C 0x0 | ADC measurement AIN2 finished. Flag is automatically cleared when new measurement is started. |
+| [25] AIN1_DONE | RW, W1C 0x0 | ADC measurement AIN1 finished. Flag is automatically cleared when new measurement is started. |
+| [24] AIN0_DONE | RW, W1C 0x0 | ADC measurement AIN0 finished. Flag is automatically cleared when new measurement is started. |
+| [23] U3_DONE | RW, W1C 0x0 | ADC voltage measurement U3 finished. Flag is automatically cleared when new measurement is started. |
+| [22] U2_DONE | RW, W1C 0x0 | ADC voltage measurement U2 finished. Flag is automatically cleared when new measurement is started. |
+| [21] U1_DONE | RW, W1C 0x0 | ADC voltage measurement U1 finished. Flag is automatically cleared when new measurement is started. |
+| [20] U0_DONE | RW, W1C 0x0 | ADC voltage measurement U0 finished. Flag is automatically cleared when new measurement is started. |
+| [19] I3_DONE | RW, W1C 0x0 | ADC current measurement I3 finished. Flag is automatically cleared when new measurement is started. |
+| [18] I2_DONE | RW, W1C 0x0 | ADC current measurement I2 finished. Flag is automatically cleared when new measurement is started. |
+| [17] I1_DONE | RW, W1C 0x0 | ADC current measurement I1 finished. Flag is automatically cleared when new measurement is started. |
+| [16] I0_DONE | RW, W1C 0x0 | ADC current measurement I0 finished. Flag is automatically cleared when new measurement is started. |
 
-| BITS & NAME       | TYPE & RESET   | DESCRIPTION                                       |
-|-------------------|----------------|---------------------------------------------------|
-| [13] TEMP_CLIPPED | RW, W1C 0x0    | ADC temperature voltage measurement value clipped |
-| [12] VM_CLIPPED   | RW, W1C 0x0    | ADC supply voltage measurement VM value clipped   |
-| [11] AIN3_CLIPPED | RW, W1C 0x0    | ADC measurement AIN3 value clipped                |
-| [10] AIN2_CLIPPED | RW, W1C 0x0    | ADC measurement AIN2 value clipped                |
-| [9] AIN1_CLIPPED  | RW, W1C 0x0    | ADC measurement AIN1 value clipped                |
-| [8] AIN0_CLIPPED  | RW, W1C 0x0    | ADC measurement AIN0 value clipped                |
-| [7] U3_CLIPPED    | RW, W1C 0x0    | ADC voltage measurement U3 value clipped          |
-| [6] U2_CLIPPED    | RW, W1C 0x0    | ADC voltage measurement U2 value clipped          |
-| [5] U1_CLIPPED    | RW, W1C 0x0    | ADC voltage measurement U1 value clipped          |
-| [4] U0_CLIPPED    | RW, W1C 0x0    | ADC voltage measurement U0 value clipped          |
-| [3] I3_CLIPPED    | RW, W1C 0x0    | ADC current measurement I3 value clipped          |
-| [2] I2_CLIPPED    | RW, W1C 0x0    | ADC current measurement I2 value clipped          |
-| [1] I1_CLIPPED    | RW, W1C 0x0    | ADC current measurement I1 value clipped          |
-| [0] I0_CLIPPED    | RW, W1C 0x0    | ADC current measurement I0 value clipped          |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [13] TEMP_CLIPPED | RW, W1C 0x0 | ADC temperature voltage measurement value clipped |
+| [12] VM_CLIPPED | RW, W1C 0x0 | ADC supply voltage measurement VM value clipped |
+| [11] AIN3_CLIPPED | RW, W1C 0x0 | ADC measurement AIN3 value clipped |
+| [10] AIN2_CLIPPED | RW, W1C 0x0 | ADC measurement AIN2 value clipped |
+| [9] AIN1_CLIPPED | RW, W1C 0x0 | ADC measurement AIN1 value clipped |
+| [8] AIN0_CLIPPED | RW, W1C 0x0 | ADC measurement AIN0 value clipped |
+| [7] U3_CLIPPED | RW, W1C 0x0 | ADC voltage measurement U3 value clipped |
+| [6] U2_CLIPPED | RW, W1C 0x0 | ADC voltage measurement U2 value clipped |
+| [5] U1_CLIPPED | RW, W1C 0x0 | ADC voltage measurement U1 value clipped |
+| [4] U0_CLIPPED | RW, W1C 0x0 | ADC voltage measurement U0 value clipped |
+| [3] I3_CLIPPED | RW, W1C 0x0 | ADC current measurement I3 value clipped |
+| [2] I2_CLIPPED | RW, W1C 0x0 | ADC current measurement I2 value clipped |
+| [1] I1_CLIPPED | RW, W1C 0x0 | ADC current measurement I1 value clipped |
+| [0] I0_CLIPPED | RW, W1C 0x0 | ADC current measurement I0 value clipped |
 
 ## 0x060, Block 0: MCC\_MOTOR\_CONFIG
 
 Motor type configuration and number of pole pairs
 
-| BITS & NAME        | TYPE & RESET                     | DESCRIPTION                                                                              |
-|--------------------|----------------------------------|------------------------------------------------------------------------------------------|
-| [17:16]            | RW 0x0                           | Motor type                                                                               |
-| TYPE               | 0: NONE 1: DC 2: STEPPER 3: BLDC | No motor Single phase DC motor Two phase Stepper motor Three phase BLDC motor            |
-| [6:0] N_POLE_PAIRS | RW, unsigned 0x1                 | Number n of pole pairs of the motor for calculation phi_e = phi_m / N_POLE_PAIRS. Min: 1 |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [17:16] | RW 0x0 | Motor type |
+| TYPE | 0: NONE 1: DC 2: STEPPER 3: BLDC | No motor Single phase DC motor Two phase Stepper motor Three phase BLDC motor |
+| [6:0] N_POLE_PAIRS | RW, unsigned 0x1 | Number n of pole pairs of the motor for calculation phi_e = phi_m / N_POLE_PAIRS. Min: 1 |
 
 ## 0x061, Block 0: MCC\_MOTION\_CONFIG
 
 Register for selection of ramp mode, motion mode and controller feedforward.
 
-| BITS & NAME       | TYPE & RESET                                                                                                                         | DESCRIPTION                                                                                                                                                                                                                                                          |
-|-------------------|--------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [7:6] FEEDFORWARD | RW 0x0                                                                                                                               | Control of the Feedforward structure. Feedforward for the torque controller is available based on the acceleration of the ramp generator. Feedforward for the velocity controller is available based on the ramp generator velocity.                                 |
-| [7:6] FEEDFORWARD | 0: DISABLED 1: MCC_RAMPER_V_AC TUAL 2: MCC_RAMPER_A_AC TUAL 3: BOTH                                                                  | Disabled MCC_RAMPER_V_ACTUAL used as feedforward input signal for velocity controller. MCC_RAMPER_A_ACTUAL used as feedforward input signal for torque controller. Scaling applied from MCC_RAMPER_ACC_FF. Both feedforward inputs for velocity and torque are used. |
-| [5] RAMP_MODE     | RW 0x0                                                                                                                               | Selection of Ramp Mode.                                                                                                                                                                                                                                              |
-| [5] RAMP_MODE     | 0: POSITION 1: VELOCITY                                                                                                              | Position Mode Velocity Mode                                                                                                                                                                                                                                          |
-| [4] RAMP_ENABLE   | RW 0x0                                                                                                                               | Enable ramp generator                                                                                                                                                                                                                                                |
-| [3:0] MOTION_MODE | RW 0x0                                                                                                                               | Configuration of motion mode.                                                                                                                                                                                                                                        |
-| [3:0] MOTION_MODE | 0: STOPPED 1: TORQUE 2: VELOCITY 3: POSITION 4: PRBS_FLUX 5: PRBS_TORQUE 6: PRBS_VELOCITY 7: PRBS_POSITION 8: VOLTAGE_EXT 9: PRBS_UD | Stopped mode Torque mode Velocity mode Position mode PRBS flux mode PRBStorque mode PRBSvelocity mode PRBSposition mode Voltage external mode PRBSud mode                                                                                                            |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [7:6] FEEDFORWARD | RW 0x0 | Control of the Feedforward structure. Feedforward for the torque controller is available based on the acceleration of the ramp generator. Feedforward for the velocity controller is available based on the ramp generator velocity. |
+| [7:6] FEEDFORWARD | 0: DISABLED 1: MCC_RAMPER_V_AC TUAL 2: MCC_RAMPER_A_AC TUAL 3: BOTH | Disabled MCC_RAMPER_V_ACTUAL used as feedforward input signal for velocity controller. MCC_RAMPER_A_ACTUAL used as feedforward input signal for torque controller. Scaling applied from MCC_RAMPER_ACC_FF. Both feedforward inputs for velocity and torque are used. |
+| [5] RAMP_MODE | RW 0x0 | Selection of Ramp Mode. |
+| [5] RAMP_MODE | 0: POSITION 1: VELOCITY | Position Mode Velocity Mode |
+| [4] RAMP_ENABLE | RW 0x0 | Enable ramp generator |
+| [3:0] MOTION_MODE | RW 0x0 | Configuration of motion mode. |
+| [3:0] MOTION_MODE | 0: STOPPED 1: TORQUE 2: VELOCITY 3: POSITION 4: PRBS_FLUX 5: PRBS_TORQUE 6: PRBS_VELOCITY 7: PRBS_POSITION 8: VOLTAGE_EXT 9: PRBS_UD | Stopped mode Torque mode Velocity mode Position mode PRBS flux mode PRBStorque mode PRBSvelocity mode PRBSposition mode Voltage external mode PRBSud mode |
 
 ## 0x062, Block 0: MCC\_PHI\_E\_SELECTION
 
 Selection of phi resp. encoder source for rotor position angle phi\_e that is used as the input for the FOC for commutation.
 
-| BITS & NAME           | TYPE & RESET                                  | DESCRIPTION                                                                              |
-|-----------------------|-----------------------------------------------|------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [3:0] PHI_E_SELECTION | RW 0x0 0: RESERVED 1: PHI_E_EXT 2: PHI_E_RAMP | Selection of PHI_E for commutation from available sources. Reserved phi_e_ext phi_e_ramp |
 
 ## 0x063, Block 0: MCC\_PHI\_E
 
 Angle used for the inner FOC loop.
 
-| BITS & NAME   | TYPE & RESET     | DESCRIPTION                        |
-|---------------|------------------|------------------------------------|
-| [15:0] PHI_E  | R, signed 0x0000 | Angle used for the inner FOC loop. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [15:0] PHI_E | R, signed 0x0000 | Angle used for the inner FOC loop. |
 
 ## 0x080, Block 0: MCC\_PWM\_CONFIG
 
 PWM Configuration: Chopper Mode, Enable Space Vector, Enable Bridge, Y2 Source, Offset.
 
-| BITS & NAME               | TYPE & RESET        | DESCRIPTION                                                                                      |
-|---------------------------|---------------------|--------------------------------------------------------------------------------------------------|
-| [31:16] DUTY_CYCLE_OFFSET | RW, unsigned 0x0000 | Offset for PWMduty cycle in Flat Bottom Modulation with Offset Mode, Set in SV_MODE              |
-| [15] EXT_ENABLE_Y2        | RW 0x0              | Enable to use PWM_EXT value for channel                                                          |
-| [14] EXT_ENABLE_WY1       | RW 0x0              | Enable to use PWM_EXT value for channel                                                          |
-| [13] EXT_ENABLE_VX2       | RW 0x0              | Enable to use PWM_EXT value for channel                                                          |
-| [12] EXT_ENABLE_UX1       | RW 0x0              | Enable to use PWM_EXT value for channel                                                          |
-| [11] ENABLE_Y2            | RW 0x0              | Enables the PWMstarting with the next PWMcycle. If disabled, high- and low-side are driven low.  |
-| [10] ENABLE_WY1           | RW 0x0              | Enables the PEB starting with the next PWMcycle. If disabled, high- and low-side are driven low. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] DUTY_CYCLE_OFFSET | RW, unsigned 0x0000 | Offset for PWMduty cycle in Flat Bottom Modulation with Offset Mode, Set in SV_MODE |
+| [15] EXT_ENABLE_Y2 | RW 0x0 | Enable to use PWM_EXT value for channel |
+| [14] EXT_ENABLE_WY1 | RW 0x0 | Enable to use PWM_EXT value for channel |
+| [13] EXT_ENABLE_VX2 | RW 0x0 | Enable to use PWM_EXT value for channel |
+| [12] EXT_ENABLE_UX1 | RW 0x0 | Enable to use PWM_EXT value for channel |
+| [11] ENABLE_Y2 | RW 0x0 | Enables the PWMstarting with the next PWMcycle. If disabled, high- and low-side are driven low. |
+| [10] ENABLE_WY1 | RW 0x0 | Enables the PEB starting with the next PWMcycle. If disabled, high- and low-side are driven low. |
 
 ## TMC9660 Register Mode
 
-| BITS & NAME    | TYPE & RESET                                                                                            | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                          |
-|----------------|---------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [9] ENABLE_VX2 | RW 0x0                                                                                                  | Enables the pwm starting with the next PWMcycle. If disabled, high- and low-side are driven low.                                                                                                                                                                                                                                                                     |
-| [8] ENABLE_UX1 | RW 0x0                                                                                                  | Enables the pwm starting with the next PWMcycle. If disabled, high- and low-side are driven low.                                                                                                                                                                                                                                                                     |
-| [7:6]          | RW 0x0                                                                                                  | Source of PWMsignal for Y2 high-side.                                                                                                                                                                                                                                                                                                                                |
-| Y2_HS_SRC      | 0: Y2_HS 1: Y2_ALT 2: TIM_BASIC                                                                         |                                                                                                                                                                                                                                                                                                                                                                      |
-| [5:4] SV_MODE  | RW 0x0 0: DISABLED                                                                                      | Select the modulation mode for the PWM output signals. For a BLDC motor the Space Vector (SV) PWM Mode with third harmonic injection can be enabled. DC or stepper motor: Normal modulation. BLDC motor:                                                                                                                                                             |
-| [2:0]          | 1: HARMONIC 2: BOTTOM 3: BOTTOM_OFFSET RW 0x0 Side (HS)                                                 | SVPWM disabled. DC or stepper motor: Normal modulation. BLDC motor: SVPWM enabled. DC or stepper motor: Flat bottom modulation. BLDC motor: SVPWM enabled flat bottom. DC or stepper motor: Normal modulation. BLDC motor: SVPWM enabled flat bottom with offset (DUTY_CYCLE_OFFSET). PWM chopper mode, defining how to chopper for Low-Side (LS) and High- outputs. |
-| CHOP           | 0: OFF_FREE 1: OFF_LSON 2: OFF_HSON 3: OFF_FREE2 4: OFF_FREE3 5: LSPWM_HSOFF 6: HSPWM_LSOFF 7: CENTERED | PWM off, LS and HS permanently off PWM off, LS permanently on, HS off PWM off, HS permanently on, LS off PWM off, LS and HS permanently off PWM off, LS and HS permanently off PWM on, LS PWM, HS off PWM on, HS PWM, LS off PWM on, centered PWM for FOC                                                                                                            |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [9] ENABLE_VX2 | RW 0x0 | Enables the pwm starting with the next PWMcycle. If disabled, high- and low-side are driven low. |
+| [8] ENABLE_UX1 | RW 0x0 | Enables the pwm starting with the next PWMcycle. If disabled, high- and low-side are driven low. |
+| [7:6] | RW 0x0 | Source of PWMsignal for Y2 high-side. |
+| Y2_HS_SRC | 0: Y2_HS 1: Y2_ALT 2: TIM_BASIC |  |
+| [5:4] SV_MODE | RW 0x0 0: DISABLED | Select the modulation mode for the PWM output signals. For a BLDC motor the Space Vector (SV) PWM Mode with third harmonic injection can be enabled. DC or stepper motor: Normal modulation. BLDC motor: |
+| [2:0] | 1: HARMONIC 2: BOTTOM 3: BOTTOM_OFFSET RW 0x0 Side (HS) | SVPWM disabled. DC or stepper motor: Normal modulation. BLDC motor: SVPWM enabled. DC or stepper motor: Flat bottom modulation. BLDC motor: SVPWM enabled flat bottom. DC or stepper motor: Normal modulation. BLDC motor: SVPWM enabled flat bottom with offset (DUTY_CYCLE_OFFSET). PWM chopper mode, defining how to chopper for Low-Side (LS) and High- outputs. |
+| CHOP | 0: OFF_FREE 1: OFF_LSON 2: OFF_HSON 3: OFF_FREE2 4: OFF_FREE3 5: LSPWM_HSOFF 6: HSPWM_LSOFF 7: CENTERED | PWM off, LS and HS permanently off PWM off, LS permanently on, HS off PWM off, HS permanently on, LS off PWM off, LS and HS permanently off PWM off, LS and HS permanently off PWM on, LS PWM, HS off PWM on, HS PWM, LS off PWM on, centered PWM for FOC |
 
 ## 0x081, Block 0: MCC\_PWM\_MAXCNT
 
 PWM counter maximum length register PWM\_MAXCNT controls the PWM frequency. Default 25kHz. PWM frequency = 120MHz / PWM\_MAXCNT.
 
-| BITS & NAME       | TYPE & RESET        | DESCRIPTION                                                                                                                    |
-|-------------------|---------------------|--------------------------------------------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [15:0] PWM_MAXCNT | RW, unsigned 0x12BF | PWM counter maximum length register PWM_MAXCNT controls the PWM frequency. Default 25kHz. PWM frequency = 120MHz / PWM_MAXCNT. |
 
 ## 0x083, Block 0: MCC\_PWM\_SWITCH\_LIMIT
 
 Determines a threshold for switching from three phase current measurement to two phase in Auto Kirchhoff.
 
-| BITS & NAME             | TYPE & RESET        | DESCRIPTION                                                                                                                                                                                                     |
-|-------------------------|---------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [15:0] PWM_SWITCH_LIMIT | RW, unsigned 0xFFFF | PWM duty cycles threshold value. Auto kirchhoff calculation is used when one duty cycle exceeds this threshold. A value of 65535 (0xFFFF) is equivalent of 100% duty cycle regardless of the current PWMperiod. |
 
 ## 0x0A0, Block 0: MCC\_ABN\_PHI\_E\_PHI\_M
 
 ABN Decoder electrical angle PHI\_E and mechanical angle PHI\_M.
 
-| BITS & NAME   | TYPE & RESET     | DESCRIPTION                                               |
-|---------------|------------------|-----------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:16] PHI_E | R, signed 0x0000 | ABN_PHI_E = (ABN_PHI_M × N_POLE_PAIRS) + ABN_PHI_E_OFFSET |
-| [15:0] PHI_M  | R, signed 0x0000 | ABN_PHI_M = ABN_COUNT × 2^16 / ABN_CPR                    |
+| [15:0] PHI_M | R, signed 0x0000 | ABN_PHI_M = ABN_COUNT × 2^16 / ABN_CPR |
 
 ## 0x0A1, Block 0: MCC\_ABN\_MODE
 
 ABN decoder configuration.
 
-| BITS & NAME          | TYPE & RESET              | DESCRIPTION                                                                                                       |
-|----------------------|---------------------------|-------------------------------------------------------------------------------------------------------------------|
-| [12] DIRECTION       | RW 0x0                    | Decoder count direction.                                                                                          |
-| [12] DIRECTION       | 0: POS 1: NEG             | positive negative                                                                                                 |
-| [8] CLN              | RW 0x0                    | N channel event writes ABN_COUNT_N into ABN_COUNT at N pulse instead of 0. Enable CLEAR_COUNT_ON_N to take effect |
-| [8] CLN              | 0: OFF 1: ON              | ABN_COUNT is written to 0 ABN_COUNT is written to ABN_COUNT_N                                                     |
-| [5]                  | RW 0x0                    | Disable digital filter on '0'.                                                                                    |
-| DISABLE_FILTER       | 0: FILTERED 1: UNFILTERED | Filter enabled: pulses longer 3 system clock cycles are evaluated Filter disabled                                 |
-| [4] CLEAR_COUNT_ON_N | RW 0x0                    | Set ABN_COUNT to 0 on Null signal.                                                                                |
-| [4] CLEAR_COUNT_ON_N | 0: DISABLED 1: ENABLED    | Disabled Enabled                                                                                                  |
-| [3] COMBINED_N       | RW 0x0                    | Use AND of all three signals A, B, N to determine the Null signal.                                                |
-| [3] COMBINED_N       | 0: ONLY_N 1: ALL          | Ignore A and B, just use N pulse as Null signal Use all three signals as Null signal                              |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [12] DIRECTION | RW 0x0 | Decoder count direction. |
+| [12] DIRECTION | 0: POS 1: NEG | positive negative |
+| [8] CLN | RW 0x0 | N channel event writes ABN_COUNT_N into ABN_COUNT at N pulse instead of 0. Enable CLEAR_COUNT_ON_N to take effect |
+| [8] CLN | 0: OFF 1: ON | ABN_COUNT is written to 0 ABN_COUNT is written to ABN_COUNT_N |
+| [5] | RW 0x0 | Disable digital filter on '0'. |
+| DISABLE_FILTER | 0: FILTERED 1: UNFILTERED | Filter enabled: pulses longer 3 system clock cycles are evaluated Filter disabled |
+| [4] CLEAR_COUNT_ON_N | RW 0x0 | Set ABN_COUNT to 0 on Null signal. |
+| [4] CLEAR_COUNT_ON_N | 0: DISABLED 1: ENABLED | Disabled Enabled |
+| [3] COMBINED_N | RW 0x0 | Use AND of all three signals A, B, N to determine the Null signal. |
+| [3] COMBINED_N | 0: ONLY_N 1: ALL | Ignore A and B, just use N pulse as Null signal Use all three signals as Null signal |
 
-| BITS & NAME   | TYPE & RESET           | DESCRIPTION                                                      |
-|---------------|------------------------|------------------------------------------------------------------|
-| [2] N_POL     | RW 0x0 0: HIGH_ACT     | Polarity of N pulse at Null. High active                         |
-| [1]           | RW 0x0                 | Polarity of B pulse at N. This is only used if COMBINED_N is on. |
-| B_POL         | 0: HIGH_ACT 1: LOW_ACT | High active Low active                                           |
-| [0]           | RW 0x0                 | Polarity of A pulse at N. This is only used if COMBINED_N is on. |
-| A_POL         | 0: HIGH_ACT 1: LOW_ACT | High active Low active                                           |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [2] N_POL | RW 0x0 0: HIGH_ACT | Polarity of N pulse at Null. High active |
+| [1] | RW 0x0 | Polarity of B pulse at N. This is only used if COMBINED_N is on. |
+| B_POL | 0: HIGH_ACT 1: LOW_ACT | High active Low active |
+| [0] | RW 0x0 | Polarity of A pulse at N. This is only used if COMBINED_N is on. |
+| A_POL | 0: HIGH_ACT 1: LOW_ACT | High active Low active |
 
 ## 0x0A2, Block 0: MCC\_ABN\_CPR
 
 Decoder counts per revolution (CPR). ABN\_CPR\_INV needs to be set as well (ABN\_CPR\_INV = 2^32 / ABN\_CPR).
 
-| BITS & NAME    | TYPE & RESET          | DESCRIPTION                                                                                              |
-|----------------|-----------------------|----------------------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [23:0] ABN_CPR | RW, unsigned 0x010000 | Decoder counts per revolution (CPR). ABN_CPR_INV needs to be set as well (ABN_CPR_INV = 2^32 / ABN_CPR). |
 
 ## 0x0A3, Block 0: MCC\_ABN\_CPR\_INV
 
 2^32 divided by decoder counts per revolution. (ABN\_CPR\_INV = 2^32 / ABN\_CPR).
 
-| BITS & NAME        | TYPE & RESET            | DESCRIPTION                                                                    |
-|--------------------|-------------------------|--------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:0] ABN_CPR_INV | RW, unsigned 0x00010000 | 2^32 divided by decoder counts per revolution. (ABN_CPR_INV = 2^32 / ABN_CPR). |
 
 ## 0x0A4, Block 0: MCC\_ABN\_COUNT
 
 Raw decoder count. The digital decoder engine counts modulo ABN\_CPR.
 
-| BITS & NAME      | TYPE & RESET          | DESCRIPTION                                                          |
-|------------------|-----------------------|----------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [23:0] ABN_COUNT | RW, unsigned 0x000000 | Raw decoder count. The digital decoder engine counts modulo ABN_CPR. |
 
 ## 0x0A5, Block 0: MCC\_ABN\_COUNT\_N
 
 ABN\_COUNT latched on N pulse, when N pulse clears ABN\_COUNT then ABN\_COUNT\_N is also 0.
 
-| BITS & NAME        | TYPE & RESET          | DESCRIPTION                                                                             |
-|--------------------|-----------------------|-----------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [23:0] ABN_COUNT_N | RW, unsigned 0x000000 | ABN_COUNT latched on N pulse, when N pulse clears ABN_COUNT then ABN_COUNT_N is also 0. |
 
 ## 0x0A6, Block 0: MCC\_ABN\_PHI\_E\_OFFSET
 
 Offset for ABN\_PHI\_E.
 
-| BITS & NAME             | TYPE & RESET      | DESCRIPTION           |
-|-------------------------|-------------------|-----------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [15:0] ABN_PHI_E_OFFSET | RW, signed 0x0000 | Offset for ABN_PHI_E. |
 
 ## 0x0C0, Block 0: MCC\_HALL\_MODE
 
 Hall decoder configuration.
 
-| BITS & NAME       | TYPE & RESET                            | DESCRIPTION                                                                                                                                                                                                                                                |
-|-------------------|-----------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [15:8] FILTER     | RW, unsigned 0x00                       | Define filter length for hall signals. Each hall input signal must be stable the number of clock cycles specified by this register value before new values are accepted. "Clock cycles" means usually 40MHz system clock depending on clock configuration. |
-| [6:4] ORDER       | RW 0x0 0: UVW 1: VWU 2: WUV 3: RESERVED | Ordering of the hall signals. Hall Signal Order U/V/W Hall Signal Order V/W/U Hall Signal Order W/U/V reserved                                                                                                                                             |
-| [1] EXTRAPOLATION | RW 0x0                                  | Enable Extrapolation for PHI_E.                                                                                                                                                                                                                            |
-| [1] EXTRAPOLATION | 0: DISABLED 1: ENABLED                  | Raw signal is used for HALL_PHI_E HALL_PHI_E_EXTRAPOLATED is used for HALL_PHI_E                                                                                                                                                                           |
-| [0] POLARITY      | RW 0x0                                  | Polarity                                                                                                                                                                                                                                                   |
-| [0] POLARITY      | 0: NORMAL 1: INVERSED                   | off on                                                                                                                                                                                                                                                     |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [15:8] FILTER | RW, unsigned 0x00 | Define filter length for hall signals. Each hall input signal must be stable the number of clock cycles specified by this register value before new values are accepted. "Clock cycles" means usually 40MHz system clock depending on clock configuration. |
+| [6:4] ORDER | RW 0x0 0: UVW 1: VWU 2: WUV 3: RESERVED | Ordering of the hall signals. Hall Signal Order U/V/W Hall Signal Order V/W/U Hall Signal Order W/U/V reserved |
+| [1] EXTRAPOLATION | RW 0x0 | Enable Extrapolation for PHI_E. |
+| [1] EXTRAPOLATION | 0: DISABLED 1: ENABLED | Raw signal is used for HALL_PHI_E HALL_PHI_E_EXTRAPOLATED is used for HALL_PHI_E |
+| [0] POLARITY | RW 0x0 | Polarity |
+| [0] POLARITY | 0: NORMAL 1: INVERSED | off on |
 
 ## 0x0C1, Block 0: MCC\_HALL\_DPHI\_MAX
 
 Maximum dx for extrapolation (default for digital hall: (2^16)/6).
 
-| BITS & NAME          | TYPE & RESET        | DESCRIPTION                                                                                                                                                        |
-|----------------------|---------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [15:0] HALL_DPHI_MAX | RW, unsigned 0x2AAA | Maximum phi_e change for extrapolation (default for digital hall: (2^16)/6). Extrapolation of phi_e stops after HALL_DPHI_MAX if no new hall position is detected. |
 
 ## 0x0C2, Block 0: MCC\_HALL\_PHI\_E\_OFFSET
 
 Offset for electrical angle hall\_phi\_e of hall decoder.
 
-| BITS & NAME              | TYPE & RESET      | DESCRIPTION                                             |
-|--------------------------|-------------------|---------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [15:0] HALL_PHI_E_OFFSET | RW, signed 0x0000 | Offset for electrical angle hall_phi_e of hall decoder. |
 
 ## 0x0C3, Block 0: MCC\_HALL\_COUNT
 
 Count of passed hall states.
 
-| BITS & NAME       | TYPE & RESET     | DESCRIPTION                  |
-|-------------------|------------------|------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [15:0] HALL_COUNT | R, signed 0x0000 | Count of passed hall states. |
 
 ## 0x0C4, Block 0: MCC\_HALL\_PHI\_E\_EXTRAPOLATED\_PHI\_E
 
 Hall decoder electrical angle PHI\_E.
 
-| BITS & NAME                | TYPE & RESET     | DESCRIPTION                                                                                                                           |
-|----------------------------|------------------|---------------------------------------------------------------------------------------------------------------------------------------|
-| [31:16] PHI_E_EXTRAPOLATED | R, signed 0x0000 | Extrapolated electrical angle hall_phi_e_extrapolated.                                                                                |
-| [15:0] PHI_E               | R, signed 0x0000 | Electrical angle hall_phi_e of hall decoder. Can be either raw or extrapolated, selection programmed via HALL_MODE EXTRAPOLATION bit. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] PHI_E_EXTRAPOLATED | R, signed 0x0000 | Extrapolated electrical angle hall_phi_e_extrapolated. |
+| [15:0] PHI_E | R, signed 0x0000 | Electrical angle hall_phi_e of hall decoder. Can be either raw or extrapolated, selection programmed via HALL_MODE EXTRAPOLATION bit. |
 
 ## 0x0C5, Block 0: MCC\_HALL\_POSITION\_060\_POSITION\_000
 
 Position of the hall sensor.
 
-| BITS & NAME          | TYPE & RESET      | DESCRIPTION                               |
-|----------------------|-------------------|-------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:16] POSITION_060 | RW, signed 0x2AAA | Exact position of the hall sensor at 60°. |
-| [15:0] POSITION_000  | RW, signed 0x0000 | Exact position of the hall sensor at 0°.  |
+| [15:0] POSITION_000 | RW, signed 0x0000 | Exact position of the hall sensor at 0°. |
 
 ## 0x0C6, Block 0: MCC\_HALL\_POSITION\_180\_POSITION\_120
 
 Position of the hall sensor.
 
-| BITS & NAME          | TYPE & RESET      | DESCRIPTION                                |
-|----------------------|-------------------|--------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:16] POSITION_180 | RW, signed 0x8000 | Exact position of the hall sensor at 180°. |
-| [15:0] POSITION_120  | RW, signed 0x5555 | Exact position of the hall sensor at 120°. |
+| [15:0] POSITION_120 | RW, signed 0x5555 | Exact position of the hall sensor at 120°. |
 
 ## 0x0C7, Block 0: MCC\_HALL\_POSITION\_300\_POSITION\_240
 
 Position of the hall sensor.
 
-| BITS & NAME          | TYPE & RESET      | DESCRIPTION                                |
-|----------------------|-------------------|--------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:16] POSITION_300 | RW, signed 0xD555 | Exact position of the hall sensor at 300°. |
-| [15:0] POSITION_240  | RW, signed 0xAAAA | Exact position of the hall sensor at 240°. |
+| [15:0] POSITION_240 | RW, signed 0xAAAA | Exact position of the hall sensor at 240°. |
 
 ## 0x0E0, Block 0: MCC\_BIQUAD\_V\_A\_1
 
 Biquad velocity filter coefficient A\_1.
 
-| BITS & NAME         | TYPE & RESET        | DESCRIPTION                             |
-|---------------------|---------------------|-----------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [23:0] BIQUAD_V_A_1 | RW, signed 0x1C376B | Biquad velocity filter coefficient A_1. |
 
 ## 0x0E1, Block 0: MCC\_BIQUAD\_V\_A\_2
 
 Biquad velocity filter coefficient A\_2.
 
-| BITS & NAME         | TYPE & RESET        | DESCRIPTION                             |
-|---------------------|---------------------|-----------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [23:0] BIQUAD_V_A_2 | RW, signed 0xF38F52 | Biquad velocity filter coefficient A_2. |
 
 ## 0x0E2, Block 0: MCC\_BIQUAD\_V\_B\_0
 
 Biquad velocity filter coefficient B\_0.
 
-| BITS & NAME         | TYPE & RESET        | DESCRIPTION                             |
-|---------------------|---------------------|-----------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [23:0] BIQUAD_V_B_0 | RW, signed 0x000E51 | Biquad velocity filter coefficient B_0. |
 
 ## 0x0E3, Block 0: MCC\_BIQUAD\_V\_B\_1
 
 Biquad velocity filter coefficient B\_1.
 
-| BITS & NAME         | TYPE & RESET        | DESCRIPTION                             |
-|---------------------|---------------------|-----------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [23:0] BIQUAD_V_B_1 | RW, signed 0x001CA1 | Biquad velocity filter coefficient B_1. |
 
 ## 0x0E4, Block 0: MCC\_BIQUAD\_V\_B\_2
 
 Biquad velocity filter coefficient B\_2.
 
-| BITS & NAME         | TYPE & RESET        | DESCRIPTION                             |
-|---------------------|---------------------|-----------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [23:0] BIQUAD_V_B_2 | RW, signed 0x000E51 | Biquad velocity filter coefficient B_2. |
 
 ## 0x0E5, Block 0: MCC\_BIQUAD\_V\_ENABLE
 
 Biquad velocity filter enable.
 
-| BITS & NAME         | TYPE & RESET   | DESCRIPTION                   |
-|---------------------|----------------|-------------------------------|
-| [0] BIQUAD_V_ENABLE | RW 0x1         | Enable Biquad Velocity Filter |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [0] BIQUAD_V_ENABLE | RW 0x1 | Enable Biquad Velocity Filter |
 
 ## 0x0E6, Block 0: MCC\_BIQUAD\_T\_A\_1
 
 Biquad torque filter coefficient A\_1.
 
-| BITS & NAME         | TYPE & RESET        | DESCRIPTION                           |
-|---------------------|---------------------|---------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [23:0] BIQUAD_T_A_1 | RW, signed 0x000000 | Biquad torque filter coefficient A_1. |
 
 ## 0x0E7, Block 0: MCC\_BIQUAD\_T\_A\_2
 
 Biquad torque filter coefficient A\_2.
 
-| BITS & NAME         | TYPE & RESET        | DESCRIPTION                           |
-|---------------------|---------------------|---------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [23:0] BIQUAD_T_A_2 | RW, signed 0x000000 | Biquad torque filter coefficient A_2. |
 
 ## 0x0E8, Block 0: MCC\_BIQUAD\_T\_B\_0
 
 Biquad torque filter coefficient B\_0.
 
-| BITS & NAME         | TYPE & RESET        | DESCRIPTION                           |
-|---------------------|---------------------|---------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [23:0] BIQUAD_T_B_0 | RW, signed 0x100000 | Biquad torque filter coefficient B_0. |
 
 ## 0x0E9, Block 0: MCC\_BIQUAD\_T\_B\_1
 
 Biquad torque filter coefficient B\_1.
 
-| BITS & NAME         | TYPE & RESET        | DESCRIPTION                           |
-|---------------------|---------------------|---------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [23:0] BIQUAD_T_B_1 | RW, signed 0x000000 | Biquad torque filter coefficient B_1. |
 
 ## 0x0EA, Block 0: MCC\_BIQUAD\_T\_B\_2
 
 Biquad torque filter coefficient B\_2.
 
-| BITS & NAME         | TYPE & RESET        | DESCRIPTION                           |
-|---------------------|---------------------|---------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [23:0] BIQUAD_T_B_2 | RW, signed 0x000000 | Biquad torque filter coefficient B_2. |
 
 ## 0x0EB, Block 0: MCC\_BIQUAD\_T\_ENABLE
 
 Biquad torque filter enable.
 
-| BITS & NAME         | TYPE & RESET   | DESCRIPTION                 |
-|---------------------|----------------|-----------------------------|
-| [0] BIQUAD_T_ENABLE | RW 0x0         | Enable Biquad Torque Filter |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [0] BIQUAD_T_ENABLE | RW 0x0 | Enable Biquad Torque Filter |
 
 ## 0x100, Block 0: MCC\_VELOCITY\_CONFIG
 
 Velocity meter configuration.
 
-| BITS & NAME                         | TYPE & RESET                                   | DESCRIPTION                                                                                                                                                                                |
-|-------------------------------------|------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [14:12] MOVING_AVRG_FILTER_SA MPLES | RW 0x0 0: AVRG_1 1: AVRG_2 2: AVRG_3 3: AVRG_4 | Number of velocity samples for moving average filter for VELOCITY_PER. No additional filter Average over 2 samples Average over 3 samples Average over 4 samples                           |
-| [10:9] METER_TYPE                   | RW 0x0 0: VELOCITY_PER 1: VELOCITY_FREQ        | Velocity meter type selection. Measurement of velocity by time measurement between position changes. Use this for slow velocities. Velocity Meter running at PWM frequency. Calculates the |
-| [8] METER_SYNC_PULSE                | RW 0x0 0: PWM_Z                                | Velocity Meter Synchronization Pulse. Select either the start of each PWM cycle PWM_Z(ero) or the center with PWM_C(enter). synchronize sampling to PWM_Z pulse                            |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [14:12] MOVING_AVRG_FILTER_SA MPLES | RW 0x0 0: AVRG_1 1: AVRG_2 2: AVRG_3 3: AVRG_4 | Number of velocity samples for moving average filter for VELOCITY_PER. No additional filter Average over 2 samples Average over 3 samples Average over 4 samples |
+| [10:9] METER_TYPE | RW 0x0 0: VELOCITY_PER 1: VELOCITY_FREQ | Velocity meter type selection. Measurement of velocity by time measurement between position changes. Use this for slow velocities. Velocity Meter running at PWM frequency. Calculates the |
+| [8] METER_SYNC_PULSE | RW 0x0 0: PWM_Z | Velocity Meter Synchronization Pulse. Select either the start of each PWM cycle PWM_Z(ero) or the center with PWM_C(enter). synchronize sampling to PWM_Z pulse |
 
-| BITS & NAME   | TYPE & RESET                  | DESCRIPTION                                                                                                                                                                                                                                |
-|---------------|-------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [7:0]         | RW 0x00 0: PHI_E 1: PHI_E_EXT | Selects the source of the rotor position for velocity measurement. Do not select 0x0 while PHI_E_SELECTION is using phi_e_hall with extrapolation enabled. In this case, use 0x5 instead. phi_e selected through PHI_E_SELECTION phi_e_ext |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [7:0] | RW 0x00 0: PHI_E 1: PHI_E_EXT | Selects the source of the rotor position for velocity measurement. Do not select 0x0 while PHI_E_SELECTION is using phi_e_hall with extrapolation enabled. In this case, use 0x5 instead. phi_e selected through PHI_E_SELECTION phi_e_ext |
 
 ## 0x101, Block 0: MCC\_VELOCITY\_SCALING
 
 Scaling factor for velocity meter output. This value is only used when VELOCITY\_FREQ in MCC\_VELOCITY\_CONFIG -METER\_TYPE is selected.
 
-| BITS & NAME             | TYPE & RESET      | DESCRIPTION                                                                                                                           |
-|-------------------------|-------------------|---------------------------------------------------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [15:0] VELOCITY_SCALING | RW, signed 0x28F6 | Scaling factor for velocity meter output. This value is only used when VELOCITY_FREQ in MCC_VELOCITY_CONFIG - METER_TYPE is selected. |
 
 ## 0x102, Block 0: MCC\_V\_MIN\_POS\_DEV\_TIME\_COUNTER\_LIMIT
 
 Velocity  meter  configuration.  These  values  are  only  used  when  VELOCITY\_PER  in  MCC\_VELOCITY\_CONFIG  -METER\_TYPE is selected.
 
-| BITS & NAME               | TYPE & RESET        | DESCRIPTION                                                                                                                                                                                                             |
-|---------------------------|---------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [30:16] V_MIN_POS_DEV     | RW, unsigned 0x001  | Minimal position deviation to calculate velocity when using mode VELOCITY_PER in MCC_VELOCITY_CONFIG - METER_TYPE.                                                                                                      |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [30:16] V_MIN_POS_DEV | RW, unsigned 0x001 | Minimal position deviation to calculate velocity when using mode VELOCITY_PER in MCC_VELOCITY_CONFIG - METER_TYPE. |
 | [15:0] TIME_COUNTER_LIMIT | RW, unsigned 0xFFF0 | Counter limit for velocity minimum deviation functionality. Velocity is calculated only when the position deviation is greater than V_MIN_POS_DEV measured during TIME_COUNTER_LIMIT ticks of the system clock (40MHz). |
 
 ## 0x103, Block 0: MCC\_MAX\_VEL\_DEVIATION
 
 Velocity deviation to generate tracking error flag.
 
-| BITS & NAME              | TYPE & RESET           | DESCRIPTION                                                                                                                                                |
-|--------------------------|------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [30:0] MAX_VEL_DEVIATION | RW, unsigned 0x0010000 | Maximum allowed absolute velocity deviation/error. If velocity controller error exceeds this value, a tracking error flag is activated (STALL_IN_VEL_ERR). |
 
 ## 0x120, Block 0: MCC\_POSITION\_CONFIG
 
 Position configuration
 
-| BITS & NAME   | TYPE & RESET                  | DESCRIPTION                                                                                                                                                                                                                                |
-|---------------|-------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [7:0]         | RW 0x00 0: PHI_E 1: PHI_E_EXT | Selects the source of the rotor position for position measurement. Do not select 0x0 while PHI_E_SELECTION is using phi_e_hall with extrapolation enabled. In this case, use 0x5 instead. phi_e selected through PHI_E_SELECTION phi_e_ext |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [7:0] | RW 0x00 0: PHI_E 1: PHI_E_EXT | Selects the source of the rotor position for position measurement. Do not select 0x0 while PHI_E_SELECTION is using phi_e_hall with extrapolation enabled. In this case, use 0x5 instead. phi_e selected through PHI_E_SELECTION phi_e_ext |
 
 ## 0x121, Block 0: MCC\_MAX\_POS\_DEVIATION
 
 Absolute position deviation to generate tracking error flag.
 
-| BITS & NAME              | TYPE & RESET           | DESCRIPTION                                                                                                                                                 |
-|--------------------------|------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [30:0] MAX_POS_DEVIATION | RW, unsigned 0x0008000 | Maximum allowed absolute position deviation/error. If position controller error exceeds this value, a tracking error flag is activated. (STALL_IN_POS_ERR). |
 
 ## 0x140, Block 0: MCC\_RAMPER\_STATUS
 
 Ramp status and switch event status flags
 
-| BITS & NAME            | TYPE & RESET   | DESCRIPTION                                                                                                                                                                             |
-|------------------------|----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [17] STALL_IN_POS_ERR  | R 0x0          | Position deviation/error of position controller is set in case maximum allowed absolute postion limit (see MAX_POS_DEVIATION) is exceeded. If enabled, a ramp stop is activated.        |
-| [16] STALL_IN_VEL_ERR  | R 0x0          | Velocity value deviation/error of velocity controller is set in case maximum allowed absolute position limit (see MAX_VEL_DEVIATION) is exceeded. If enabled, a ramp stop is activated. |
-| [15] SECOND_MOVE       | RW, W1C 0x0    | Status flag that the automatic ramp required moving back in the opposite direction, e.g.,. due to on-the-fly parameter change                                                           |
-| [14] T_ZEROWAIT_ACTIVE | R 0x0          | Indicates that T_ZEROWAIT is active after a motor stop. During this time, the motor is in standstill.                                                                                   |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [17] STALL_IN_POS_ERR | R 0x0 | Position deviation/error of position controller is set in case maximum allowed absolute postion limit (see MAX_POS_DEVIATION) is exceeded. If enabled, a ramp stop is activated. |
+| [16] STALL_IN_VEL_ERR | R 0x0 | Velocity value deviation/error of velocity controller is set in case maximum allowed absolute position limit (see MAX_VEL_DEVIATION) is exceeded. If enabled, a ramp stop is activated. |
+| [15] SECOND_MOVE | RW, W1C 0x0 | Status flag that the automatic ramp required moving back in the opposite direction, e.g.,. due to on-the-fly parameter change |
+| [14] T_ZEROWAIT_ACTIVE | R 0x0 | Indicates that T_ZEROWAIT is active after a motor stop. During this time, the motor is in standstill. |
 
-| BITS & NAME            | TYPE & RESET   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-|------------------------|----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [13] V_ZERO            | R 0x0          | If active, actual velocity is 0.                                                                                                                                                                                                                                                                                                                                                                                                                         |
-| [12] POSITION_REACHED  | R 0x0          | Indicates that the target position is reached. This flag is active as long XACTUAL matches XTARGET.                                                                                                                                                                                                                                                                                                                                                      |
-| [11] VELOCITY_REACHED  | R 0x0          | Signals that the target velocity is reached. This flag is active as long VACTUAL matches VMAX.                                                                                                                                                                                                                                                                                                                                                           |
-| [10] EVENT_POS_REACHED | RW, W1C 0x0    | Signals that the target position has been reached (position_reached becoming active). (Flag and interrupt condition are cleared upon writing '1') This bit is ORed to the interrupt output signal.                                                                                                                                                                                                                                                       |
-| [9] EVENT_STOP_SG      | RW, W1C 0x0    | Signals an active stop event. Writing '1' clears the stall condition and the motor may restart motion, unless the motion controller has been stopped. (Flag and interrupt condition are cleared upon writing '1') This bit is ORed to the interrupt output signal.                                                                                                                                                                                       |
-| [8] EVENT_STOP_H       | R 0x0          | Signals an active stop home condition due to stop switch. Disabling the stop switch or the stop function clears the flag, but the motor continues motion. This bit is ORed to the interrupt output signal.                                                                                                                                                                                                                                               |
-| [7] EVENT_STOP_R       | R 0x0          | Signals an active stop right condition due to stop switch. The stop condition and the interrupt condition can be removed by commanding a move to the opposite direction. In soft_stop mode, the condition remains active until the motor has stopped motion into the direction of the stop switch. Disabling the stop switch or the stop function also clears the flag, but the motor continues motion. This bit is ORed to the interrupt output signal. |
-| [6] EVENT_STOP_L       | R 0x0          | Signals an active stop left condition due to stop switch. The stop condition and the interrupt condition can be removed by commanding a move to the opposite direction. In soft_stop mode, the condition remains active until the motor has stopped motion into the direction of the stop switch. Disabling the stop switch or the stop function also clears the flag, but the motor continues motion. This bit is ORed to the interrupt output signal.  |
-| [5] STATUS_LATCH_H     | RW, W1C 0x0    | Latch home ready (enable position latching using SWITCH_MODE settings latch_h_active or latch_h_inactive) (Flag is cleared upon writing '1')                                                                                                                                                                                                                                                                                                             |
-| [4] STATUS_LATCH_R     | RW, W1C 0x0    | Latch right ready (enable position latching using SWITCH_MODE settings latch_r_active or latch_r_inactive) (Flag is cleared upon writing '1')                                                                                                                                                                                                                                                                                                            |
-| [3] STATUS_LATCH_L     | RW, W1C 0x0    | Latch left ready (enable position latching using SWITCH_MODE settings latch_l_active or latch_l_inactive) (Flag is cleared upon writing '1')                                                                                                                                                                                                                                                                                                             |
-| [2] STATUS_STOP_H      | R 0x0          | Home reference switch status                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| [1] STATUS_STOP_R      | R 0x0          | Right reference switch status                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| [0] STATUS_STOP_L      | R 0x0          | Left reference switch status                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [13] V_ZERO | R 0x0 | If active, actual velocity is 0. |
+| [12] POSITION_REACHED | R 0x0 | Indicates that the target position is reached. This flag is active as long XACTUAL matches XTARGET. |
+| [11] VELOCITY_REACHED | R 0x0 | Signals that the target velocity is reached. This flag is active as long VACTUAL matches VMAX. |
+| [10] EVENT_POS_REACHED | RW, W1C 0x0 | Signals that the target position has been reached (position_reached becoming active). (Flag and interrupt condition are cleared upon writing '1') This bit is ORed to the interrupt output signal. |
+| [9] EVENT_STOP_SG | RW, W1C 0x0 | Signals an active stop event. Writing '1' clears the stall condition and the motor may restart motion, unless the motion controller has been stopped. (Flag and interrupt condition are cleared upon writing '1') This bit is ORed to the interrupt output signal. |
+| [8] EVENT_STOP_H | R 0x0 | Signals an active stop home condition due to stop switch. Disabling the stop switch or the stop function clears the flag, but the motor continues motion. This bit is ORed to the interrupt output signal. |
+| [7] EVENT_STOP_R | R 0x0 | Signals an active stop right condition due to stop switch. The stop condition and the interrupt condition can be removed by commanding a move to the opposite direction. In soft_stop mode, the condition remains active until the motor has stopped motion into the direction of the stop switch. Disabling the stop switch or the stop function also clears the flag, but the motor continues motion. This bit is ORed to the interrupt output signal. |
+| [6] EVENT_STOP_L | R 0x0 | Signals an active stop left condition due to stop switch. The stop condition and the interrupt condition can be removed by commanding a move to the opposite direction. In soft_stop mode, the condition remains active until the motor has stopped motion into the direction of the stop switch. Disabling the stop switch or the stop function also clears the flag, but the motor continues motion. This bit is ORed to the interrupt output signal. |
+| [5] STATUS_LATCH_H | RW, W1C 0x0 | Latch home ready (enable position latching using SWITCH_MODE settings latch_h_active or latch_h_inactive) (Flag is cleared upon writing '1') |
+| [4] STATUS_LATCH_R | RW, W1C 0x0 | Latch right ready (enable position latching using SWITCH_MODE settings latch_r_active or latch_r_inactive) (Flag is cleared upon writing '1') |
+| [3] STATUS_LATCH_L | RW, W1C 0x0 | Latch left ready (enable position latching using SWITCH_MODE settings latch_l_active or latch_l_inactive) (Flag is cleared upon writing '1') |
+| [2] STATUS_STOP_H | R 0x0 | Home reference switch status |
+| [1] STATUS_STOP_R | R 0x0 | Right reference switch status |
+| [0] STATUS_STOP_L | R 0x0 | Left reference switch status |
 
 ## 0x141, Block 0: MCC\_RAMPER\_A1
 
 First acceleration value during EigthPoint ramp mode
 
-| BITS & NAME      | TYPE & RESET         | DESCRIPTION                                                                        |
-|------------------|----------------------|------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [22:0] RAMPER_A1 | RW, unsigned 0x10000 | Acceleration value if RAMPER_V_START (resp. 0) < abs(RAMPER_V_ACTUAL) < RAMPER_V1. |
 
 ## 0x142, Block 0: MCC\_RAMPER\_A2
 
 Second acceleration value during EigthPoint ramp mode
 
-| BITS & NAME      | TYPE & RESET         | DESCRIPTION                                                         |
-|------------------|----------------------|---------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [22:0] RAMPER_A2 | RW, unsigned 0x10000 | Acceleration value if RAMPER_V1 < abs(RAMPER_V_ACTUAL) < RAMPER_V2. |
 
 ## 0x143, Block 0: MCC\_RAMPER\_A\_MAX
 
 Maximum acceleration value in top part of EigthPoint ramp
 
-| BITS & NAME         | TYPE & RESET         | DESCRIPTION                                                                                    |
-|---------------------|----------------------|------------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [22:0] RAMPER_A_MAX | RW, unsigned 0x10000 | Acceleration value if RAMPER_V2 < abs(RAMPER_V_ACTUAL) < RAMPER_V_MAX (resp. RAMPER_V_TARGET). |
 
 ## 0x144, Block 0: MCC\_RAMPER\_D1
 
 Lower deceleration value during EigthPoint ramp mode
 
-| BITS & NAME      | TYPE & RESET         | DESCRIPTION                                                                                                                                                                           |
-|------------------|----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [22:0] RAMPER_D1 | RW, unsigned 0x10000 | Last deceleration value if RAMPER_V_STOP (resp. 0) < abs(RAMPER_V_ACTUAL) < RAMPER_V1. It is used during soft-stop or with ramp in position mode, not for regular ramp velocity mode. |
 
 ## 0x145, Block 0: MCC\_RAMPER\_D2
 
 Higher deceleration value in EigthPoint ramp
 
-| BITS & NAME      | TYPE & RESET         | DESCRIPTION                                                                                                                                                        |
-|------------------|----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [22:0] RAMPER_D2 | RW, unsigned 0x10000 | Deceleration value if RAMPER_V1 < abs(RAMPER_V_ACTUAL) < RAMPER_V2. It is used during soft-stop or with ramp in position mode, not for regular ramp velocity mode. |
 
 ## 0x146, Block 0: MCC\_RAMPER\_D\_MAX
 
 Deceleration in top part of EightPoint ramp
 
-| BITS & NAME         | TYPE & RESET         | DESCRIPTION                                                                                                                                                                                    |
-|---------------------|----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [22:0] RAMPER_D_MAX | RW, unsigned 0x10000 | Deceleration value if RAMPER_V2 < abs(RAMPER_V_ACTUAL) < RAMPER_V_MAX (resp. RAMPER_V_TARGET). It is used during soft- stop or with ramp in position mode, not for regular ramp velocity mode. |
 
 ## 0x147, Block 0: MCC\_RAMPER\_V\_START
 
 First velocity value during EigthPoint ramp mode
 
-| BITS & NAME           | TYPE & RESET         | DESCRIPTION                                                                                                             |
-|-----------------------|----------------------|-------------------------------------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [22:0] RAMPER_V_START | RW, unsigned 0x00000 | Start velocity of position ramp mode when V_ACTUAL = 0 or crossing 0 during motion. Not used during ramp velocity mode. |
 
 ## 0x148, Block 0: MCC\_RAMPER\_V1
 
 First velocity value for ac-/deceleration value switching during EigthPoint ramp mode
 
-| BITS & NAME      | TYPE & RESET          | DESCRIPTION                                                                                                                                                                       |
-|------------------|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [26:0] RAMPER_V1 | RW, unsigned 0x000000 | Velocity value to switch from RAMPER_A1 to RAMPER_A2 during acceleration (ramp positioning mode) and deceleration phase (RAMPER_D1 and RAMPER_D2 during ramp velocity mode only). |
 
 ## 0x149, Block 0: MCC\_RAMPER\_V2
 
 Second velocity value for ac-/deceleration value switching during EigthPoint ramp mode
 
-| BITS & NAME      | TYPE & RESET          | DESCRIPTION                                                                                                                                                                                |
-|------------------|-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [26:0] RAMPER_V2 | RW, unsigned 0x000000 | Velocity value to switch to from RAMPER_A2 to RAMPER_A_MAX during acceleration (ramp positioning mode) and deceleration phase (RAMPER_D2 and RAMPER_D_MAX during ramp velocity mode only). |
 
 ## 0x14A, Block 0: MCC\_RAMPER\_V\_STOP
 
 Stop Velocity in EightPoint Ramp.
 
-| BITS & NAME          | TYPE & RESET         | DESCRIPTION                                                                                                                         |
-|----------------------|----------------------|-------------------------------------------------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [22:0] RAMPER_V_STOP | RW, unsigned 0x00100 | Stop velocity in ramp in position ramp mode. Velocity used before reaching the target position. Not used during ramp velocity mode. |
 
 ## 0x14B, Block 0: MCC\_RAMPER\_V\_MAX
 
 Maximum velocity value for positioning in EightPoint ramp
 
-| BITS & NAME         | TYPE & RESET           | DESCRIPTION                                                         |
-|---------------------|------------------------|---------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [26:0] RAMPER_V_MAX | RW, unsigned 0x7FFFFFF | Maximum velocity value of EightPoint Ramp in ramp positioning mode. |
 
 ## 0x14C, Block 0: MCC\_RAMPER\_V\_TARGET
 
 Target velocity value in EightPoint ramp
 
-| BITS & NAME            | TYPE & RESET         | DESCRIPTION                            |
-|------------------------|----------------------|----------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [27:0] RAMPER_V_TARGET | RW, signed 0x0000000 | Target Velocity in ramp velocity mode. |
 
 ## 0x14D, Block 0: MCC\_RAMPER\_SWITCH\_MODE
 
 Ramper mode configuration bits
 
-| BITS & NAME                | TYPE & RESET   | DESCRIPTION                                                                                                                   |
-|----------------------------|----------------|-------------------------------------------------------------------------------------------------------------------------------|
-| [19] VELOCITY_OVERWRITE    | RW 0x0         | If enabled velocity from overwrite input (PID_VELOCITY_TARGET) is written to ramp. (Velocity mode to velocity ramp switching) |
-| [18] STOP_ON_VEL_DEVIATION | RW 0x0         | Enables a hard stop during ramp mode if velocity tracking error is emerged.                                                   |
-| [17] STOP_ON_POS_DEVIATION | RW 0x0         | Enables a hard stop during ramp mode if position tracking error is emerged.                                                   |
-| [16] SW_HARD_STOP          | RW 0x0         | Enables a hard stop during ramp mode in case any activated reference switch has been activated.                               |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [19] VELOCITY_OVERWRITE | RW 0x0 | If enabled velocity from overwrite input (PID_VELOCITY_TARGET) is written to ramp. (Velocity mode to velocity ramp switching) |
+| [18] STOP_ON_VEL_DEVIATION | RW 0x0 | Enables a hard stop during ramp mode if velocity tracking error is emerged. |
+| [17] STOP_ON_POS_DEVIATION | RW 0x0 | Enables a hard stop during ramp mode if position tracking error is emerged. |
+| [16] SW_HARD_STOP | RW 0x0 | Enables a hard stop during ramp mode in case any activated reference switch has been activated. |
 
-| BITS & NAME           | TYPE & RESET          | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-|-----------------------|-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [15] SOFTSTOP_ENABLE  | RW 0x0                | The soft stop mode always uses the deceleration ramp settings RAMPER_D_MAX, RAMPER_D2, RAMPER_V2, RAMPER_V1, RAMPER_D1, RAMPEER_V_STOP and T_ZEROWAIT parameters for stopping the motor. A stop occurs when the velocity sign matches the reference switch position (REFL for negative velocities, REFR for positive velocities) and the respective switch stop function is enabled. A hard stop also uses T_ZEROWAIT before the motor becomes released. |
-| [14] SG_STOP_ENABLE   | RW 0x0                | Enables the following stop conditions: SW_HARD_STOP STOP_ON_POS_DEVIATION STOP_ON_VEL_DEVIATION                                                                                                                                                                                                                                                                                                                                                          |
-| [12] LATCH_H_INACTIVE | RW 0x0                | Activates position latching to RAMPER_X_ACTUAL_LATCH register in case home reference switch input REFH is deactivated. The active level is defined by STOP_H_POL.                                                                                                                                                                                                                                                                                        |
-| [11] LATCH_H_ACTIVE   | RW 0x0                | Activates position latching to RAMPER_X_ACTUAL_LATCH register in case home reference switch input REFH is activated. Hint: Use LATCH_H_ACTIVE to detect any spurious stop event by reading STATUS_LATCH_H.                                                                                                                                                                                                                                               |
-| [10] LATCH_R_INACTIVE | RW 0x0                | Activates position latching to RAMPER_X_ACTUAL_LATCH register in case right reference switch input REFR is deactivated. The active level is defined by STOP_R_POL.                                                                                                                                                                                                                                                                                       |
-| [9] LATCH_R_ACTIVE    | RW 0x0                | Activates position latching to RAMPER_X_ACTUAL_LATCH register in case right reference switch input REFR is activated. Hint: Use LATCH_R_ACTIVE to detect any spurious stop event by reading STATUS_LATCH_R.                                                                                                                                                                                                                                              |
-| [8] LATCH_L_INACTIVE  | RW 0x0                | Activates position latching to RAMPER_X_ACTUAL_LATCH register in case left reference switch input REFL is deactivated. The active level is defined by STOP_L_POL.                                                                                                                                                                                                                                                                                        |
-| [7] LATCH_L_ACTIVE    | RW 0x0                | Activates position latching to RAMPER_X_ACTUAL_LATCH register in case left reference switch input REFL is activated. Hint: Use LATCH_L_ACTIVE to detect any spurious stop event by reading STATUS_LATCH_L.                                                                                                                                                                                                                                               |
-| [6] SWAP_LR           | RW 0x0                | Swap the left and the right reference switch input REFL and REFR internally.                                                                                                                                                                                                                                                                                                                                                                             |
-| [5] STOP_H_POL        | RW 0x0                | Defines active polarity of the home reference switch input.                                                                                                                                                                                                                                                                                                                                                                                              |
-| [5] STOP_H_POL        | 0: NORMAL 1: INVERTED | non-inverted, high active: a high level on REFH stops the motor inverted, low active: a low level on REFH stops the motor                                                                                                                                                                                                                                                                                                                                |
-| [4] STOP_R_POL        | RW 0x0                | Defines active polarity of the right reference switch input.                                                                                                                                                                                                                                                                                                                                                                                             |
-| [4] STOP_R_POL        | 0: NORMAL 1:          | non-inverted, high active: a high level on REFR stops the motor INVERTED inverted, low active: a low level on REFR stops the motor                                                                                                                                                                                                                                                                                                                       |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [15] SOFTSTOP_ENABLE | RW 0x0 | The soft stop mode always uses the deceleration ramp settings RAMPER_D_MAX, RAMPER_D2, RAMPER_V2, RAMPER_V1, RAMPER_D1, RAMPEER_V_STOP and T_ZEROWAIT parameters for stopping the motor. A stop occurs when the velocity sign matches the reference switch position (REFL for negative velocities, REFR for positive velocities) and the respective switch stop function is enabled. A hard stop also uses T_ZEROWAIT before the motor becomes released. |
+| [14] SG_STOP_ENABLE | RW 0x0 | Enables the following stop conditions: SW_HARD_STOP STOP_ON_POS_DEVIATION STOP_ON_VEL_DEVIATION |
+| [12] LATCH_H_INACTIVE | RW 0x0 | Activates position latching to RAMPER_X_ACTUAL_LATCH register in case home reference switch input REFH is deactivated. The active level is defined by STOP_H_POL. |
+| [11] LATCH_H_ACTIVE | RW 0x0 | Activates position latching to RAMPER_X_ACTUAL_LATCH register in case home reference switch input REFH is activated. Hint: Use LATCH_H_ACTIVE to detect any spurious stop event by reading STATUS_LATCH_H. |
+| [10] LATCH_R_INACTIVE | RW 0x0 | Activates position latching to RAMPER_X_ACTUAL_LATCH register in case right reference switch input REFR is deactivated. The active level is defined by STOP_R_POL. |
+| [9] LATCH_R_ACTIVE | RW 0x0 | Activates position latching to RAMPER_X_ACTUAL_LATCH register in case right reference switch input REFR is activated. Hint: Use LATCH_R_ACTIVE to detect any spurious stop event by reading STATUS_LATCH_R. |
+| [8] LATCH_L_INACTIVE | RW 0x0 | Activates position latching to RAMPER_X_ACTUAL_LATCH register in case left reference switch input REFL is deactivated. The active level is defined by STOP_L_POL. |
+| [7] LATCH_L_ACTIVE | RW 0x0 | Activates position latching to RAMPER_X_ACTUAL_LATCH register in case left reference switch input REFL is activated. Hint: Use LATCH_L_ACTIVE to detect any spurious stop event by reading STATUS_LATCH_L. |
+| [6] SWAP_LR | RW 0x0 | Swap the left and the right reference switch input REFL and REFR internally. |
+| [5] STOP_H_POL | RW 0x0 | Defines active polarity of the home reference switch input. |
+| [5] STOP_H_POL | 0: NORMAL 1: INVERTED | non-inverted, high active: a high level on REFH stops the motor inverted, low active: a low level on REFH stops the motor |
+| [4] STOP_R_POL | RW 0x0 | Defines active polarity of the right reference switch input. |
+| [4] STOP_R_POL | 0: NORMAL 1: | non-inverted, high active: a high level on REFR stops the motor INVERTED inverted, low active: a low level on REFR stops the motor |
 
-| BITS & NAME       | TYPE & RESET          | DESCRIPTION                                                                                                               |
-|-------------------|-----------------------|---------------------------------------------------------------------------------------------------------------------------|
-| [3]               | RW 0x0                | Defines active polarity of the left reference switch input.                                                               |
-| STOP_L_POL        | 0: NORMAL 1: INVERTED | non-inverted, high active: a high level on REFL stops the motor inverted, low active: a low level on REFL stops the motor |
-| [2] STOP_H_ENABLE | RW 0x0                | Enables automatic motor stop during active home reference switch input.                                                   |
-| [1] STOP_R_ENABLE | RW 0x0                | Enables automatic motor stop during active right reference switch input.                                                  |
-| [0] STOP_L_ENABLE | RW 0x0                | Enables automatic motor stop during active left reference switch input.                                                   |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [3] | RW 0x0 | Defines active polarity of the left reference switch input. |
+| STOP_L_POL | 0: NORMAL 1: INVERTED | non-inverted, high active: a high level on REFL stops the motor inverted, low active: a low level on REFL stops the motor |
+| [2] STOP_H_ENABLE | RW 0x0 | Enables automatic motor stop during active home reference switch input. |
+| [1] STOP_R_ENABLE | RW 0x0 | Enables automatic motor stop during active right reference switch input. |
+| [0] STOP_L_ENABLE | RW 0x0 | Enables automatic motor stop during active left reference switch input. |
 
 ## 0x14E, Block 0: MCC\_RAMPER\_TIME\_CONFIG
 
 Ramper timing configuration.
 
-| BITS & NAME       | TYPE & RESET        | DESCRIPTION                                                                                                                                                          |
-|-------------------|---------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [31:16] T_VMAX    | RW, unsigned 0x0000 | Minimum time with constant velocity before starting deceleration (TVMAX × 12.8 us) to reduce jerk. Used whenever the sign of RAMPER_A_ACTUAL would change.           |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] T_VMAX | RW, unsigned 0x0000 | Minimum time with constant velocity before starting deceleration (TVMAX × 12.8 us) to reduce jerk. Used whenever the sign of RAMPER_A_ACTUAL would change. |
 | [15:0] T_ZEROWAIT | RW, unsigned 0x0000 | Defines the waiting time after ramping down to zero velocity before next movement or direction inversion can start. (12.8 us × TZEROWAIT) Only in rampmode position. |
 
 ## 0x14F, Block 0: MCC\_RAMPER\_A\_ACTUAL
 
 Actual ramp acceleration value
 
-| BITS & NAME            | TYPE & RESET       | DESCRIPTION                    |
-|------------------------|--------------------|--------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [23:0] RAMPER_A_ACTUAL | R, signed 0x000000 | Actual ramp acceleration value |
 
 ## 0x150, Block 0: MCC\_RAMPER\_X\_ACTUAL
 
 Actual multi-turn position of ramp controller.
 
-| BITS & NAME            | TYPE & RESET         | DESCRIPTION                                                                                                   |
-|------------------------|----------------------|---------------------------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:0] RAMPER_X_ACTUAL | R, signed 0x00000000 | Actual position output of rampm controller. When writing PID_POSITION_ACTUAL, this value is overwritten also. |
 
 ## 0x151, Block 0: MCC\_RAMPER\_V\_ACTUAL
 
 Actual velocity of Ramp controller output.
 
-| BITS & NAME            | TYPE & RESET        | DESCRIPTION                                      |
-|------------------------|---------------------|--------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [27:0] RAMPER_V_ACTUAL | R, signed 0x0000000 | Actual velocity output value of ramp controller. |
 
 ## 0x152, Block 0: MCC\_RAMPER\_X\_TARGET
 
 Multi-turn target position of Ramp controller.
 
-| BITS & NAME            | TYPE & RESET          | DESCRIPTION                                                                                           |
-|------------------------|-----------------------|-------------------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:0] RAMPER_X_TARGET | RW, signed 0x00000000 | Target position of ramp controller. When writing PID_POSITION_ACTUAL, this value is overwritten also. |
 
 ## 0x153, Block 0: MCC\_RAMPER\_PHI\_E
 
 PHI\_E of ramp controller.
 
-| BITS & NAME         | TYPE & RESET     | DESCRIPTION                                                  |
-|---------------------|------------------|--------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [15:0] RAMPER_PHI_E | R, signed 0x0000 | PHI_E calculated from RAMPER_X_ACTUAL×N_POLE_PAIRS + Offset. |
 
 ## 0x154, Block 0: MCC\_RAMPER\_PHI\_E\_OFFSET
 
 Offset value for calculation of RAMPER\_PHI\_E
 
-| BITS & NAME                | TYPE & RESET      | DESCRIPTION                   |
-|----------------------------|-------------------|-------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [15:0] RAMPER_PHI_E_OFFSET | RW, signed 0x0000 | Offset for PHI_E calculation. |
 
 ## 0x155, Block 0: MCC\_RAMPER\_ACC\_FF
 
 Gain and shift factor for Acc. feedforward.
 
-| BITS & NAME   | TYPE & RESET                                                                            | DESCRIPTION                                                                                                                                          |
-|---------------|-----------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [18:16] SHIFT | RW 0x6 0: SHIFT_0 1: SHIFT_4 2: SHIFT_8 3: SHIFT_12 4: SHIFT_16 5: SHIFT_20 6: SHIFT_24 | Shift Factor for acceleration feedforward. Result is used as offset for PIDIN_TORQUE_TARGET. (RAMPER_A_ACTUAL × GAIN) >> (SHIFT×4) 0 4 8 12 16 20 24 |
-| [15:0] GAIN   | RW, unsigned 0x0000                                                                     | Gain Factor for acceleration feedforward. Result is used as offset for PIDIN_TORQUE_TARGET. (RAMPER_A_ACTUAL × GAIN) >> (SHIFT×4)                    |
+| [15:0] GAIN | RW, unsigned 0x0000 | Gain Factor for acceleration feedforward. Result is used as offset for PIDIN_TORQUE_TARGET. (RAMPER_A_ACTUAL × GAIN) >> (SHIFT×4) |
 
 ## 0x156, Block 0: MCC\_RAMPER\_X\_ACTUAL\_LATCH
 
 Latches RAMPER\_X\_ACTUAL on left or right switch or Encoder trigger.
 
-| BITS & NAME                   | TYPE & RESET         | DESCRIPTION                                  |
-|-------------------------------|----------------------|----------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:0] RAMPER_X_ACTUAL_LATC H | R, signed 0x00000000 | Latched X-Actual value at stop switch event. |
 
 ## 0x157, Block 0: MCC\_POSITION\_ACTUAL\_LATCH
 
 Latches PID\_POSITION\_ACTUAL on left or right switch or Encoder trigger.
 
-| BITS & NAME                  | TYPE & RESET         | DESCRIPTION                                          |
-|------------------------------|----------------------|------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:0] POSITION_ACTUAL_LATCH | R, signed 0x00000000 | Actual feedback position latch at stop switch event. |
 
 ## 0x160, Block 0: MCC\_PRBS\_AMPLITUDE
 
 Set the amplitude of the PRBS signal used by some settings of MCC\_MOTION\_CONFIG -&gt; MOTION\_MODE. The output PRBS signal is either +PRBS\_AMPLITUDE or -PRBS\_AMPLITUDE. Setting this value to 0 resets the random sequence. After resetting the random sequence is always the same.
 
-| BITS & NAME           | TYPE & RESET          | DESCRIPTION                                                                                                                                                                                                                                                                      |
-|-----------------------|-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:0] PRBS_AMPLITUDE | RW, signed 0x00000000 | Set the amplitude of the PRBS signal used by some settings of MCC_MOTION_CONFIG -> MOTION_MODE. The output PRBS signal is either +PRBS_AMPLITUDE or -PRBS_AMPLITUDE. Setting this value to 0 resets the random sequence. After resetting the random sequence is always the same. |
 
 ## 0x161, Block 0: MCC\_PRBS\_DOWN\_SAMPLING\_RATIO
 
 Set downsampling rate of PWM frequency to trigger new PRBS value generation.
 
-| BITS & NAME                     | TYPE & RESET      | DESCRIPTION                                                                 |
-|---------------------------------|-------------------|-----------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [7:0] PRBS_DOWN_SAMPLING_R ATIO | RW, unsigned 0x00 | Set downsampling rate of PWMfrequency to trigger new PRBS value generation. |
 
 ## 0x180, Block 0: MCC\_PID\_CONFIG
 
 PI controller configuration.
 
-| BITS & NAME       | TYPE & RESET                                   | DESCRIPTION                                                                |
-|-------------------|------------------------------------------------|----------------------------------------------------------------------------|
-| [30:24] VEL_SMPL  | RW, unsigned 0x0                               | Downsampling factor for Velocity controller.                               |
-| [22:16] POS_SMPL  | RW, unsigned 0x0                               | Downsampling factor for Position controller.                               |
-| [15:12] VEL_SCALE | RW, unsigned 0x8                               | Output right shift factor of the velocity controller.                      |
-| [11:10]           | RW 0x1                                         | Normalization of I Factor of Position Control.                             |
-| POSITION_NORM_I   | 0: SHIFT_8 1: SHIFT_16 2: SHIFT_24 3: SHIFT_32 | Shift 8 bit right Shift 16 bit right Shift 24 bit right Shift 32 bit right |
-| [9:8]             | RW 0x1                                         | Normalization of P Factor of Position Control.                             |
-| POSITION_NORM_P   | 0: SHIFT_0 1: SHIFT_8 2: SHIFT_16 3: SHIFT_24  | Shift 0 bit right Shift 8 bit right Shift 16 bit right Shift 24 bit right  |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [30:24] VEL_SMPL | RW, unsigned 0x0 | Downsampling factor for Velocity controller. |
+| [22:16] POS_SMPL | RW, unsigned 0x0 | Downsampling factor for Position controller. |
+| [15:12] VEL_SCALE | RW, unsigned 0x8 | Output right shift factor of the velocity controller. |
+| [11:10] | RW 0x1 | Normalization of I Factor of Position Control. |
+| POSITION_NORM_I | 0: SHIFT_8 1: SHIFT_16 2: SHIFT_24 3: SHIFT_32 | Shift 8 bit right Shift 16 bit right Shift 24 bit right Shift 32 bit right |
+| [9:8] | RW 0x1 | Normalization of P Factor of Position Control. |
+| POSITION_NORM_P | 0: SHIFT_0 1: SHIFT_8 2: SHIFT_16 3: SHIFT_24 | Shift 0 bit right Shift 8 bit right Shift 16 bit right Shift 24 bit right |
 
 ## TMC9660 Register Mode
 
-| BITS & NAME           | TYPE & RESET                                   | DESCRIPTION                                                                                                                |
-|-----------------------|------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------|
-| [7:6] VELOCITY_NORM_I | RW 0x1                                         | Normalization of I Factor of Velocity Control.                                                                             |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [7:6] VELOCITY_NORM_I | RW 0x1 | Normalization of I Factor of Velocity Control. |
 | [7:6] VELOCITY_NORM_I | 0: SHIFT_8 1: SHIFT_16 2: SHIFT_24 3: SHIFT_32 | Shift 8 bit right + VEL_SCALE Shift 16 bit right + VEL_SCALE Shift 24 bit right + VEL_SCALE Shift 32 bit right + VEL_SCALE |
-| [5:4] VELOCITY_NORM_P | RW 0x1                                         | Normalization of P Factor of Velocity Control.                                                                             |
-| [5:4] VELOCITY_NORM_P | 0: SHIFT_0 1: SHIFT_8 2: SHIFT_16 3: SHIFT_24  | Shift 0 bit right + VEL_SCALE Shift 8 bit right + VEL_SCALE Shift 16 bit right + VEL_SCALE Shift 24 bit right + VEL_SCALE  |
-| [3] CURRENT_NORM_I    | RW 0x0                                         | Normalization of I Factor of Current Control. Used for torque and flux controller.                                         |
-| [3] CURRENT_NORM_I    | 0: SHIFT_8 1: SHIFT_16                         | Shift 8 bit right Shift 16 bit right                                                                                       |
-| [2] CURRENT_NORM_P    | RW 0x0                                         | Normalization of P Factor of Current Control. Used for torque and flux controller.                                         |
-| [2] CURRENT_NORM_P    | 0: SHIFT_8 1: SHIFT_16                         | Shift 8 bit right Shift 16 bit right                                                                                       |
-| [0] KEEP_POS_TARGET   | RW 0x0                                         | Do not overwrite position target on position actual write                                                                  |
-| [0] KEEP_POS_TARGET   | 0: OVERWRITE 1: KEEP                           | Overwrite Target Keep Target                                                                                               |
+| [5:4] VELOCITY_NORM_P | RW 0x1 | Normalization of P Factor of Velocity Control. |
+| [5:4] VELOCITY_NORM_P | 0: SHIFT_0 1: SHIFT_8 2: SHIFT_16 3: SHIFT_24 | Shift 0 bit right + VEL_SCALE Shift 8 bit right + VEL_SCALE Shift 16 bit right + VEL_SCALE Shift 24 bit right + VEL_SCALE |
+| [3] CURRENT_NORM_I | RW 0x0 | Normalization of I Factor of Current Control. Used for torque and flux controller. |
+| [3] CURRENT_NORM_I | 0: SHIFT_8 1: SHIFT_16 | Shift 8 bit right Shift 16 bit right |
+| [2] CURRENT_NORM_P | RW 0x0 | Normalization of P Factor of Current Control. Used for torque and flux controller. |
+| [2] CURRENT_NORM_P | 0: SHIFT_8 1: SHIFT_16 | Shift 8 bit right Shift 16 bit right |
+| [0] KEEP_POS_TARGET | RW 0x0 | Do not overwrite position target on position actual write |
+| [0] KEEP_POS_TARGET | 0: OVERWRITE 1: KEEP | Overwrite Target Keep Target |
 
 ## 0x181, Block 0: MCC\_PID\_FLUX\_COEFF
 
 Configuration of the PI Flux controller gains.
 
-| BITS & NAME   | TYPE & RESET      | DESCRIPTION                                   |
-|---------------|-------------------|-----------------------------------------------|
-| [31:16] P     | RW, signed 0x0000 | Proportional gain for the PI Flux controller. |
-| [15:0] I      | RW, signed 0x0000 | Integral gain for the PI Flux controller.     |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] P | RW, signed 0x0000 | Proportional gain for the PI Flux controller. |
+| [15:0] I | RW, signed 0x0000 | Integral gain for the PI Flux controller. |
 
 ## 0x182, Block 0: MCC\_PID\_TORQUE\_COEFF
 
 Configuration of the PI Torque controller gains.
 
-| BITS & NAME   | TYPE & RESET      | DESCRIPTION                                     |
-|---------------|-------------------|-------------------------------------------------|
-| [31:16] P     | RW, signed 0x0000 | Proportional gain for the PI Torque controller. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] P | RW, signed 0x0000 | Proportional gain for the PI Torque controller. |
 
-| BITS & NAME   | TYPE & RESET      | DESCRIPTION                                 |
-|---------------|-------------------|---------------------------------------------|
-| [15:0] I      | RW, signed 0x0000 | Integral gain for the PI Torque controller. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [15:0] I | RW, signed 0x0000 | Integral gain for the PI Torque controller. |
 
 ## 0x183, Block 0: MCC\_PID\_FIELDWEAK\_COEFF
 
 Configuration of the PI Fieldweakening controller gains.
 
-| BITS & NAME   | TYPE & RESET      | DESCRIPTION                                             |
-|---------------|-------------------|---------------------------------------------------------|
-| [31:16] P     | RW, signed 0x0000 | Proportional gain for the PI Fieldweakening controller. |
-| [15:0] I      | RW, signed 0x0000 | Integral gain for the PI Fieldweakening controller.     |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] P | RW, signed 0x0000 | Proportional gain for the PI Fieldweakening controller. |
+| [15:0] I | RW, signed 0x0000 | Integral gain for the PI Fieldweakening controller. |
 
 ## 0x184, Block 0: MCC\_PID\_U\_S\_MAX
 
 Maximum voltage allowed for fieldweakening. Target value of field weakening PI controller.
 
-| BITS & NAME    | TYPE & RESET        | DESCRIPTION                                                                                |
-|----------------|---------------------|--------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [15:0] U_S_MAX | RW, unsigned 0x7FFF | Maximum voltage allowed for fieldweakening. Target value of field weakening PI controller. |
 
 ## 0x185, Block 0: MCC\_PID\_VELOCITY\_COEFF
 
 Configuration of the PI Velocity controller gains.
 
-| BITS & NAME   | TYPE & RESET      | DESCRIPTION                                       |
-|---------------|-------------------|---------------------------------------------------|
-| [31:16] P     | RW, signed 0x0000 | Proportional gain for the PI Velocity controller. |
-| [15:0] I      | RW, signed 0x0000 | Integral gain for the PI Velocity controller.     |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] P | RW, signed 0x0000 | Proportional gain for the PI Velocity controller. |
+| [15:0] I | RW, signed 0x0000 | Integral gain for the PI Velocity controller. |
 
 ## 0x186, Block 0: MCC\_PID\_POSITION\_COEFF
 
 Configuration of the PI Position controller gains.
 
-| BITS & NAME   | TYPE & RESET      | DESCRIPTION                                       |
-|---------------|-------------------|---------------------------------------------------|
-| [31:16] P     | RW, signed 0x0000 | Proportional gain for the PI Position controller. |
-| [15:0] I      | RW, signed 0x0000 | Integral gain for the PI Position controller.     |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] P | RW, signed 0x0000 | Proportional gain for the PI Position controller. |
+| [15:0] I | RW, signed 0x0000 | Integral gain for the PI Position controller. |
 
 ## 0x187, Block 0: MCC\_PID\_POSITION\_TOLERANCE
 
 Position controller ignores position errors smaller than PID\_POSITION\_TOLERANCE if EVENT\_POS\_REACHED and after (PID\_POSITION\_TOLERANCE\_DELAY × PWM period).
 
-| BITS & NAME                   | TYPE & RESET           | DESCRIPTION                                                                                                                                                 |
-|-------------------------------|------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [30:0] PID_POSITION_TOLERANCE | RW, unsigned 0x0000000 | Position controller ignores position errors smaller than PID_POSITION_TOLERANCE if EVENT_POS_REACHED and after (PID_POSITION_TOLERANCE_DELAY × PWM period). |
 
 ## 0x188, Block 0: MCC\_PID\_POSITION\_TOLERANCE\_DELAY
 
 Number of PWM  periods the abs(PID\_POSITION\_ERROR) must stay within PID\_POSITION\_TOLERANCE after EVENT\_POS\_REACHED to disable the controller.
 
-| BITS & NAME                          | TYPE & RESET        | DESCRIPTION                                                                                                                                  |
-|--------------------------------------|---------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [15:0] PID_POSITION_TOLERANCE _DELAY | RW, unsigned 0x0000 | Number of PWM periods the abs(PID_POSITION_ERROR) must stay within PID_POSITION_TOLERANCE after EVENT_POS_REACHED to disable the controller. |
 
 ## 0x189, Block 0: MCC\_PID\_UQ\_UD\_LIMITS
 
 Set maximum output voltage limit value.
 
-| BITS & NAME             | TYPE & RESET        | DESCRIPTION                                                                                                                                                                                                                                                                                                                                         |
-|-------------------------|---------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [15:0] PID_UQ_UD_LIMITS | RW, unsigned 0x5A81 | Limit U_D to PID_UQ_UD_LIMITS and limit U_Q to sqrt(PID_UQ_UD_LIMITS^2-U_D^2). If this register is set higher than 16383 (0x3FFF) the limiter uses that value instead. If MCC_PWM_CONFIG -> SV_MODE is set to use third harmonic injection (SV_MODE not 0x0) for a 3-phase BLDC motor the internal maximum voltage limit is 18900 (0x49D4) instead. |
 
 ## 0x18A, Block 0: MCC\_PID\_TORQUE\_FLUX\_LIMITS
 
 Set maximum target absolute current for torque and flux PI controller.
 
-| BITS & NAME              | TYPE & RESET        | DESCRIPTION                                                                                                  |
-|--------------------------|---------------------|--------------------------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [30:16] PID_TORQUE_LIMIT | RW, unsigned 0x7FFF | PID torque limit, limits the torque target value from torque target register and velocity controller output. |
-| [14:0] PID_FLUX_LIMIT    | RW, unsigned 0x7FFF | PID flux limit, limits the target values from Flux weakening controller and register.                        |
+| [14:0] PID_FLUX_LIMIT | RW, unsigned 0x7FFF | PID flux limit, limits the target values from Flux weakening controller and register. |
 
 ## 0x18B, Block 0: MCC\_PID\_VELOCITY\_LIMIT
 
 Set maximum absolute velocity for velocity PI controller.
 
-| BITS & NAME               | TYPE & RESET            | DESCRIPTION                                                                                                        |
-|---------------------------|-------------------------|--------------------------------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [30:0] PID_VELOCITY_LIMIT | RW, unsigned 0x7FFFFFFF | PID velocity limit, limits the velocity target value from velocity target register and position controller output. |
 
 ## 0x18C, Block 0: MCC\_PID\_POSITION\_LIMIT\_LOW
 
 Set minimum target position for position PI controller.
 
-| BITS & NAME                   | TYPE & RESET          | DESCRIPTION                                        |
-|-------------------------------|-----------------------|----------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:0] PID_POSITION_LIMIT_LOW | RW, signed 0x80000001 | Position limit low, programmable position barrier. |
 
 ## 0x18D, Block 0: MCC\_PID\_POSITION\_LIMIT\_HIGH
 
 Set maximum target position for position PI controller.
 
-| BITS & NAME                    | TYPE & RESET          | DESCRIPTION                                         |
-|--------------------------------|-----------------------|-----------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:0] PID_POSITION_LIMIT_HIGH | RW, signed 0x7FFFFFFF | Position limit high, programmable position barrier. |
 
 ## 0x18E, Block 0: MCC\_PID\_TORQUE\_FLUX\_TARGET
 
 PID target torque and target flux (for torque mode).
 
-| BITS & NAME               | TYPE & RESET      | DESCRIPTION                          |
-|---------------------------|-------------------|--------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:16] PID_TORQUE_TARGET | RW, signed 0x0000 | PID Target torque (for torque mode). |
-| [15:0] PID_FLUX_TARGET    | RW, signed 0x0000 | PID Target flux (for torque mode).   |
+| [15:0] PID_FLUX_TARGET | RW, signed 0x0000 | PID Target flux (for torque mode). |
 
 ## 0x18F, Block 0: MCC\_PID\_TORQUE\_FLUX\_OFFSET
 
 PID torque and flux offset.
 
-| BITS & NAME               | TYPE & RESET      | DESCRIPTION                             |
-|---------------------------|-------------------|-----------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:16] PID_TORQUE_OFFSET | RW, signed 0x0000 | Torque offset for feed forward control. |
-| [15:0] PID_FLUX_OFFSET    | RW, signed 0x0000 | Flux offset for feed forward control.   |
+| [15:0] PID_FLUX_OFFSET | RW, signed 0x0000 | Flux offset for feed forward control. |
 
 ## 0x190, Block 0: MCC\_PID\_VELOCITY\_TARGET
 
 PID Target velocity (for velocity mode).
 
-| BITS & NAME                | TYPE & RESET          | DESCRIPTION                              |
-|----------------------------|-----------------------|------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:0] PID_VELOCITY_TARGET | RW, signed 0x00000000 | PID Target velocity (for velocity mode). |
 
 ## 0x191, Block 0: MCC\_PID\_VELOCITY\_OFFSET
 
 PID velocity offset for feed forward control.
 
-| BITS & NAME                | TYPE & RESET          | DESCRIPTION                                   |
-|----------------------------|-----------------------|-----------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:0] PID_VELOCITY_OFFSET | RW, signed 0x00000000 | PID velocity offset for feed forward control. |
 
 ## 0x192, Block 0: MCC\_PID\_POSITION\_TARGET
 
 Target position register (for position mode).
 
-| BITS & NAME                | TYPE & RESET          | DESCRIPTION                                   |
-|----------------------------|-----------------------|-----------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:0] PID_POSITION_TARGET | RW, signed 0x00000000 | Target position register (for position mode). |
 
 ## 0x193, Block 0: MCC\_PID\_TORQUE\_FLUX\_ACTUAL
 
 PID actual torque and flux.
 
-| BITS & NAME               | TYPE & RESET     | DESCRIPTION        |
-|---------------------------|------------------|--------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:16] PID_TORQUE_ACTUAL | R, signed 0x0000 | PID actual torque. |
-| [15:0] PID_FLUX_ACTUAL    | R, signed 0x0000 | PID actual flux.   |
+| [15:0] PID_FLUX_ACTUAL | R, signed 0x0000 | PID actual flux. |
 
 ## 0x194, Block 0: MCC\_PID\_VELOCITY\_ACTUAL
 
 PID actual velocity.
 
-| BITS & NAME                | TYPE & RESET         | DESCRIPTION          |
-|----------------------------|----------------------|----------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:0] PID_VELOCITY_ACTUAL | R, signed 0x00000000 | PID actual velocity. |
 
 ## 0x195, Block 0: MCC\_PID\_POSITION\_ACTUAL
 
 PID actual position.
 
-| BITS & NAME                | TYPE & RESET          | DESCRIPTION                                                                                                                                                           |
-|----------------------------|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:0] PID_POSITION_ACTUAL | RW, signed 0x00000000 | Actual multi turn position for positioning. WRITE on PID_POSITION_ACTUAL writes same value into PID_POSITION_TARGET to avoid unwanted move. Use offset to compensate. |
 
 ## 0x196, Block 0: MCC\_PID\_POSITION\_ACTUAL\_OFFSET
 
 Offset for actual position.
 
-| BITS & NAME                        | TYPE & RESET          | DESCRIPTION                 |
-|------------------------------------|-----------------------|-----------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:0] PID_POSITION_ACTUAL_OF FSET | RW, signed 0x00000000 | Offset for actual position. |
 
 ## 0x197, Block 0: MCC\_PID\_TORQUE\_ERROR
 
 PID torque error.
 
-| BITS & NAME             | TYPE & RESET     | DESCRIPTION       |
-|-------------------------|------------------|-------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [15:0] PID_TORQUE_ERROR | R, signed 0x0000 | PID torque error. |
 
 ## 0x198, Block 0: MCC\_PID\_FLUX\_ERROR
 
 PID flux error.
 
-| BITS & NAME           | TYPE & RESET     | DESCRIPTION     |
-|-----------------------|------------------|-----------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [15:0] PID_FLUX_ERROR | R, signed 0x0000 | PID flux error. |
 
 ## 0x199, Block 0: MCC\_PID\_VELOCITY\_ERROR
 
 PID velocity error.
 
-| BITS & NAME               | TYPE & RESET         | DESCRIPTION         |
-|---------------------------|----------------------|---------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:0] PID_VELOCITY_ERROR | R, signed 0x00000000 | PID velocity error. |
 
 ## 0x19A, Block 0: MCC\_PID\_POSITION\_ERROR
 
 PID position error.
 
-| BITS & NAME               | TYPE & RESET         | DESCRIPTION         |
-|---------------------------|----------------------|---------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:0] PID_POSITION_ERROR | R, signed 0x00000000 | PID position error. |
 
 ## 0x19B, Block 0: MCC\_PID\_TORQUE\_INTEGRATOR
 
 PID torque Integrator.
 
-| BITS & NAME                  | TYPE & RESET          | DESCRIPTION            |
-|------------------------------|-----------------------|------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:0] PID_TORQUE_INTEGRATOR | RW, signed 0x00000000 | PID torque Integrator. |
 
 ## 0x19C, Block 0: MCC\_PID\_FLUX\_INTEGRATOR
 
 PID flux Integrator.
 
-| BITS & NAME                | TYPE & RESET          | DESCRIPTION          |
-|----------------------------|-----------------------|----------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:0] PID_FLUX_INTEGRATOR | RW, signed 0x00000000 | PID flux Integrator. |
 
 ## 0x19D, Block 0: MCC\_PID\_VELOCITY\_INTEGRATOR
 
 PID velocity Integrator.
 
-| BITS & NAME                     | TYPE & RESET          | DESCRIPTION              |
-|---------------------------------|-----------------------|--------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:0] PID_VELOCITY_INTEGRATO R | RW, signed 0x00000000 | PID velocity Integrator. |
 
 ## 0x19E, Block 0: MCC\_PID\_POSITION\_INTEGRATOR
 
 PID position Integrator.
 
-| BITS & NAME                     | TYPE & RESET          | DESCRIPTION              |
-|---------------------------------|-----------------------|--------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:0] PID_POSITION_INTEGRATO R | RW, signed 0x00000000 | PID position Integrator. |
 
 ## 0x1A0, Block 0: MCC\_PIDIN\_TORQUE\_FLUX\_TARGET
 
 PID target torque and target flux for readback.
 
-| BITS & NAME                 | TYPE & RESET     | DESCRIPTION                                    |
-|-----------------------------|------------------|------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:16] PIDIN_TORQUE_TARGET | R, signed 0x0000 | torque target before any filtering / limiting. |
-| [15:0] PIDIN_FLUX_TARGET    | R, signed 0x0000 | flux target before any filtering / limiting    |
+| [15:0] PIDIN_FLUX_TARGET | R, signed 0x0000 | flux target before any filtering / limiting |
 
 ## 0x1A1, Block 0: MCC\_PIDIN\_VELOCITY\_TARGET
 
 PID target velocity for readback.
 
-| BITS & NAME                  | TYPE & RESET         | DESCRIPTION                                     |
-|------------------------------|----------------------|-------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:0] PIDIN_VELOCITY_TARGET | R, signed 0x00000000 | velocity target before any filtering / limiting |
 
 ## 0x1A2, Block 0: MCC\_PIDIN\_POSITION\_TARGET
 
 PID target position for readback.
 
-| BITS & NAME                  | TYPE & RESET         | DESCRIPTION                                     |
-|------------------------------|----------------------|-------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:0] PIDIN_POSITION_TARGET | R, signed 0x00000000 | position target before any filtering / limiting |
 
 ## 0x1A3, Block 0: MCC\_PIDIN\_TORQUE\_FLUX\_TARGET\_LIMITED
 
 PID target torque and target flux after PID\_TORQUE\_FLUX\_LIMITS applied.
 
-| BITS & NAME                          | TYPE & RESET     | DESCRIPTION                 |
-|--------------------------------------|------------------|-----------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:16] PIDIN_TORQUE_TARGET_LI MITED | R, signed 0x0000 | torque target after limiter |
-| [15:0] PIDIN_FLUX_TARGET_LIMIT ED    | R, signed 0x0000 | flux target after limiter   |
+| [15:0] PIDIN_FLUX_TARGET_LIMIT ED | R, signed 0x0000 | flux target after limiter |
 
 ## 0x1A4, Block 0: MCC\_PIDIN\_VELOCITY\_TARGET\_LIMITED
 
 PID target velocity after PID\_VELOCITY\_LIMIT applied.
 
-| BITS & NAME                           | TYPE & RESET         | DESCRIPTION                   |
-|---------------------------------------|----------------------|-------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:0] PIDIN_VELOCITY_TARGET_ LIMITED | R, signed 0x00000000 | velocity target after limiter |
 
 ## 0x1A5, Block 0: MCC\_PIDIN\_POSITION\_TARGET\_LIMITED
 
 PID target position after PID\_POSITION\_LIMIT\_LOW and PID\_POSITION\_LIMIT\_HIGH applied.
 
-| BITS & NAME                           | TYPE & RESET         | DESCRIPTION                   |
-|---------------------------------------|----------------------|-------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:0] PIDIN_POSITION_TARGET_L IMITED | R, signed 0x00000000 | Position target after limiter |
 
 ## 0x1A6, Block 0: MCC\_FOC\_IBETA\_IALPHA
 
 Interim result of the FOC, IALPHA, and IBETA term.
 
-| BITS & NAME   | TYPE & RESET     | DESCRIPTION                             |
-|---------------|------------------|-----------------------------------------|
-| [31:16] IBETA | R, signed 0x0000 | Interim result of the FOC, IBETA term.  |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] IBETA | R, signed 0x0000 | Interim result of the FOC, IBETA term. |
 | [15:0] IALPHA | R, signed 0x0000 | Interim result of the FOC, IALPHA term. |
 
 ## 0x1A7, Block 0: MCC\_FOC\_IQ\_ID
 
 Interim result of the FOC, ID, and IQ term.
 
-| BITS & NAME   | TYPE & RESET     | DESCRIPTION                         |
-|---------------|------------------|-------------------------------------|
-| [31:16] IQ    | R, signed 0x0000 | Interim result of the FOC, IQ term. |
-| [15:0] ID     | R, signed 0x0000 | Interim result of the FOC, ID term. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] IQ | R, signed 0x0000 | Interim result of the FOC, IQ term. |
+| [15:0] ID | R, signed 0x0000 | Interim result of the FOC, ID term. |
 
 ## 0x1A8, Block 0: MCC\_FOC\_UQ\_UD
 
 Interim result of the FOC, UD, and UQ term.
 
-| BITS & NAME   | TYPE & RESET     | DESCRIPTION                         |
-|---------------|------------------|-------------------------------------|
-| [31:16] UQ    | R, signed 0x0000 | Interim result of the FOC, UQ term. |
-| [15:0] UD     | R, signed 0x0000 | Interim result of the FOC, UD term. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] UQ | R, signed 0x0000 | Interim result of the FOC, UQ term. |
+| [15:0] UD | R, signed 0x0000 | Interim result of the FOC, UD term. |
 
 ## 0x1A9, Block 0: MCC\_FOC\_UQ\_UD\_LIMITED
 
 Interim result of the FOC, UD, and UQ term. After PID\_UQ\_UD\_LIMITS applied.
 
-| BITS & NAME   | TYPE & RESET     | DESCRIPTION                                 |
-|---------------|------------------|---------------------------------------------|
-| [31:16] UQ    | R, signed 0x0000 | Interim result of the FOC, UQ term limited. |
-| [15:0] UD     | R, signed 0x0000 | Interim result of the FOC, UD term limited. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] UQ | R, signed 0x0000 | Interim result of the FOC, UQ term limited. |
+| [15:0] UD | R, signed 0x0000 | Interim result of the FOC, UD term limited. |
 
 ## 0x1AA, Block 0: MCC\_FOC\_UBETA\_UALPHA
 
 Interim result of the FOC, UALPHA, and UBETA term.
 
-| BITS & NAME   | TYPE & RESET     | DESCRIPTION                             |
-|---------------|------------------|-----------------------------------------|
-| [31:16] UBETA | R, signed 0x0000 | Interim result of the FOC, UBETA term.  |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] UBETA | R, signed 0x0000 | Interim result of the FOC, UBETA term. |
 | [15:0] UALPHA | R, signed 0x0000 | Interim result of the FOC, UALPHA term. |
 
 ## 0x1AB, Block 0: MCC\_FOC\_UWY\_UUX
 
 Interim result of the FOC, UUX, and UWY term.
 
-| BITS & NAME   | TYPE & RESET     | DESCRIPTION                          |
-|---------------|------------------|--------------------------------------|
-| [31:16] UWY   | R, signed 0x0000 | Interim result of the FOC, UWY term. |
-| [15:0] UUX    | R, signed 0x0000 | Interim result of the FOC, UUX term. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] UWY | R, signed 0x0000 | Interim result of the FOC, UWY term. |
+| [15:0] UUX | R, signed 0x0000 | Interim result of the FOC, UUX term. |
 
 ## 0x1AC, Block 0: MCC\_FOC\_UV
 
 Interim result of the FOC, UV term.
 
-| BITS & NAME   | TYPE & RESET     | DESCRIPTION                         |
-|---------------|------------------|-------------------------------------|
-| [15:0] UV     | R, signed 0x0000 | Interim result of the FOC, UV term. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [15:0] UV | R, signed 0x0000 | Interim result of the FOC, UV term. |
 
 ## 0x1AD, Block 0: MCC\_PWM\_VX2\_UX1
 
 Interim result PWM duty cycle UX1 and VX2.
 
-| BITS & NAME   | TYPE & RESET       | DESCRIPTION             |
-|---------------|--------------------|-------------------------|
-| [31:16] VX2   | R, unsigned 0x0000 | Interim result PWM VX2. |
-| [15:0] UX1    | R, unsigned 0x0000 | Interim result PWM UX1. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] VX2 | R, unsigned 0x0000 | Interim result PWM VX2. |
+| [15:0] UX1 | R, unsigned 0x0000 | Interim result PWM UX1. |
 
 ## 0x1AE, Block 0: MCC\_PWM\_Y2\_WY1
 
 Interim result PWM duty cycle WY1 and Y2.
 
-| BITS & NAME   | TYPE & RESET       | DESCRIPTION             |
-|---------------|--------------------|-------------------------|
-| [31:16] Y2    | R, unsigned 0x0000 | Interim result PWM Y2.  |
-| [15:0] WY1    | R, unsigned 0x0000 | Interim result PWM WY1. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] Y2 | R, unsigned 0x0000 | Interim result PWM Y2. |
+| [15:0] WY1 | R, unsigned 0x0000 | Interim result PWM WY1. |
 
 ## 0x1AF, Block 0: MCC\_VELOCITY\_FRQ
 
 Actual velocity measured by fixed frequency sampling.
 
-| BITS & NAME         | TYPE & RESET         | DESCRIPTION                                           |
-|---------------------|----------------------|-------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:0] VELOCITY_FRQ | R, signed 0x00000000 | Actual velocity measured by fixed frequency sampling. |
 
 ## 0x1B0, Block 0: MCC\_VELOCITY\_PER
 
 Actual velocity measured by period measurement.
 
-| BITS & NAME         | TYPE & RESET         | DESCRIPTION                                     |
-|---------------------|----------------------|-------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:0] VELOCITY_PER | R, signed 0x00000000 | Actual velocity measured by period measurement. |
 
 ## 0x1C0, Block 0: MCC\_U\_S\_ACTUAL\_I\_S\_ACTUAL
 
 Actual motor voltage and current.
 
-| BITS & NAME        | TYPE & RESET       | DESCRIPTION                                          |
-|--------------------|--------------------|------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:16] U_S_ACTUAL | R, unsigned 0x0000 | Actual Motor voltage. U_S_ACTUAL = sqrt(UD^2 + UQ^2) |
-| [15:0] I_S_ACTUAL  | R, unsigned 0x0000 | Actual Motor current. I_S_ACTUAL = sqrt(ID^2 + IQ^2) |
+| [15:0] I_S_ACTUAL | R, unsigned 0x0000 | Actual Motor current. I_S_ACTUAL = sqrt(ID^2 + IQ^2) |
 
 ## 0x1C1, Block 0: MCC\_P\_MOTOR
 
 Actual Power applied to motor (P = U×I).
 
-| BITS & NAME    | TYPE & RESET           | DESCRIPTION                                                |
-|----------------|------------------------|------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:0] P_MOTOR | R, unsigned 0x00000000 | Actual Power applied to motor. P = U_S_ACTUAL × I_S_ACTUAL |
 
 ## 0x1C2, Block 0: MCC\_INPUTS\_RAW
 
 Raw input signals PWM\_IN, DIR, STP, Digital Hall Inputs, and digital ABN encoder inputs as raw signals for direct read out for system setup and validation during development phase.
 
-| BITS & NAME      | TYPE & RESET   | DESCRIPTION                                |
-|------------------|----------------|--------------------------------------------|
-| [22] HALL_W_FILT | R 0x0          | Hall signal Wafter filter and reordering.  |
-| [21] HALL_V_FILT | R 0x0          | Hall signal V after filter and reordering. |
-| [20] HALL_U_FILT | R 0x0          | Hall signal U after filter and reordering. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [22] HALL_W_FILT | R 0x0 | Hall signal Wafter filter and reordering. |
+| [21] HALL_V_FILT | R 0x0 | Hall signal V after filter and reordering. |
+| [20] HALL_U_FILT | R 0x0 | Hall signal U after filter and reordering. |
 
-| BITS & NAME   | TYPE & RESET   | DESCRIPTION                                      |
-|---------------|----------------|--------------------------------------------------|
-| [15] ENI      | R 0x0          | DRV_ENABLE pin value.                            |
-| [14] REF_SW_H | R 0x0          | Home reference switch value. Directly from pin.  |
-| [13] REF_SW_L | R 0x0          | Left reference switch value. Directly from pin.  |
-| [12] REF_SW_R | R 0x0          | Right reference switch value. Directly from pin. |
-| [10] HALL_W   | R 0x0          | Hall signal W. Directly from pin.                |
-| [9] HALL_V    | R 0x0          | Hall signal V. Directly from pin.                |
-| [8] HALL_U    | R 0x0          | Hall signal U. Directly from pin.                |
-| [2] ENC_N     | R 0x0          | Encoder signal N. Directly from pin.             |
-| [1] ENC_B     | R 0x0          | Encoder signal B. Directly from pin.             |
-| [0] ENC_A     | R 0x0          | Encoder signal A. Directly from pin.             |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [15] ENI | R 0x0 | DRV_ENABLE pin value. |
+| [14] REF_SW_H | R 0x0 | Home reference switch value. Directly from pin. |
+| [13] REF_SW_L | R 0x0 | Left reference switch value. Directly from pin. |
+| [12] REF_SW_R | R 0x0 | Right reference switch value. Directly from pin. |
+| [10] HALL_W | R 0x0 | Hall signal W. Directly from pin. |
+| [9] HALL_V | R 0x0 | Hall signal V. Directly from pin. |
+| [8] HALL_U | R 0x0 | Hall signal U. Directly from pin. |
+| [2] ENC_N | R 0x0 | Encoder signal N. Directly from pin. |
+| [1] ENC_B | R 0x0 | Encoder signal B. Directly from pin. |
+| [0] ENC_A | R 0x0 | Encoder signal A. Directly from pin. |
 
 ## 0x1C3, Block 0: MCC\_OUTPUTS\_RAW
 
 Raw output signals for each PWM channel high- and low-side.
 
-| BITS & NAME   | TYPE & RESET   | DESCRIPTION                      |
-|---------------|----------------|----------------------------------|
-| [7] PWM_Y2_H  | R 0x0          | Value of PWMphase Y2 high side.  |
-| [6] PWM_Y2_L  | R 0x0          | Value of PWMphase Y2 low side.   |
-| [5] PWM_WY1_H | R 0x0          | Value of PWMphase WY1 high side. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [7] PWM_Y2_H | R 0x0 | Value of PWMphase Y2 high side. |
+| [6] PWM_Y2_L | R 0x0 | Value of PWMphase Y2 low side. |
+| [5] PWM_WY1_H | R 0x0 | Value of PWMphase WY1 high side. |
 
-| BITS & NAME   | TYPE & RESET   | DESCRIPTION                      |
-|---------------|----------------|----------------------------------|
-| [4] PWM_WY1_L | R 0x0          | Value of PWMphase WY1 low side.  |
-| [3] PWM_VX2_H | R 0x0          | Value of PWMphase VX2 high side. |
-| [2] PWM_VX2_L | R 0x0          | Value of PWMphase VX2 low side.  |
-| [1] PWM_UX1_H | R 0x0          | Value of PWMphase UX1 high side. |
-| [0] PWM_UX1_L | R 0x0          | Value of PWMphase UX1 low side.  |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [4] PWM_WY1_L | R 0x0 | Value of PWMphase WY1 low side. |
+| [3] PWM_VX2_H | R 0x0 | Value of PWMphase VX2 high side. |
+| [2] PWM_VX2_L | R 0x0 | Value of PWMphase VX2 low side. |
+| [1] PWM_UX1_H | R 0x0 | Value of PWMphase UX1 high side. |
+| [0] PWM_UX1_L | R 0x0 | Value of PWMphase UX1 low side. |
 
 ## 0x1C4, Block 0: MCC\_STATUS\_FLAGS
 
 Status Flag BitVector Vector, individual status bits are set to '1' on error condition pulse '1' and remain '1' until they are cleared through register access; error condition '1' have priority over register write to clear access.
 
-| BITS & NAME           | TYPE & RESET   | DESCRIPTION                                                                               |
-|-----------------------|----------------|-------------------------------------------------------------------------------------------|
-| [31] ENI              | RW, W1C 0x0    | Change on DRV_ENABLE pin sets this bit to 1.                                              |
-| [28] ENC_N            | RW, W1C 0x0    | Filtered encoder signal N = 1 sets this bit to 1.                                         |
-| [26] ADC_I_CLIPPED    | RW, W1C 0x0    | Set to 1 if ADC current measurement is clipped.                                           |
-| [23] POSITION_REACHED | RW, W1C 0x0    | Ramper position reached. Only when motion controller is enabled and in use.               |
-| [22] REF_SW_H         | RW, W1C 0x0    | Set to 1 if home reference switch is 1. Directly connected to reference switch pin.       |
-| [21] REF_SW_R         | RW, W1C 0x0    | Set to 1 if right reference switch is 1. Directly connected to reference switch pin.      |
-| [20] REF_SW_L         | RW, W1C 0x0    | Set to 1 if left reference switch is 1. Directly connected to reference switch pin.       |
-| [17] SHORT            | RW, W1C 0x0    | Set to 1 if any of the HS_FAULT or LS_FAULT of the MCC_GDRV_FAULT register are triggered. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31] ENI | RW, W1C 0x0 | Change on DRV_ENABLE pin sets this bit to 1. |
+| [28] ENC_N | RW, W1C 0x0 | Filtered encoder signal N = 1 sets this bit to 1. |
+| [26] ADC_I_CLIPPED | RW, W1C 0x0 | Set to 1 if ADC current measurement is clipped. |
+| [23] POSITION_REACHED | RW, W1C 0x0 | Ramper position reached. Only when motion controller is enabled and in use. |
+| [22] REF_SW_H | RW, W1C 0x0 | Set to 1 if home reference switch is 1. Directly connected to reference switch pin. |
+| [21] REF_SW_R | RW, W1C 0x0 | Set to 1 if right reference switch is 1. Directly connected to reference switch pin. |
+| [20] REF_SW_L | RW, W1C 0x0 | Set to 1 if left reference switch is 1. Directly connected to reference switch pin. |
+| [17] SHORT | RW, W1C 0x0 | Set to 1 if any of the HS_FAULT or LS_FAULT of the MCC_GDRV_FAULT register are triggered. |
 
-| BITS & NAME                   | TYPE & RESET   | DESCRIPTION                                                                                                                                      |
-|-------------------------------|----------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
-| [14] PID_FW_OUTPUT_LIMIT      | RW, W1C 0x0    | Set to 1 if field weakening PI controller output limit is active. Limit values are 0 and -PID_FLUX_LIMIT.                                        |
-| [13] VELOCITY_TRACKING_ERR OR | RW, W1C 0x0    | Set to 1 if PI velocity controller error value is higher than MAX_VEL_DEVIATION.                                                                 |
-| [12] POSITION_TRACKING_ERR OR | RW, W1C 0x0    | Set to 1 if PI position controller error value is higher than MAX_POS_DEVIATION.                                                                 |
-| [11] HALL_ERROR               | RW, W1C 0x0    | 1 on hall_vector=000 or hall_vector=111                                                                                                          |
-| [9] PWM_SWITCH_LIMIT_ACTIV E  | RW, W1C 0x0    | One current is calculated with kirchhoff for 3 phase BLDC motor.                                                                                 |
-| [8] IPARK_VOLTLIM_LIMIT_U     | RW, W1C 0x0    | Ud or Uq are limited by PID_UQ_UD_LIMITS or internal maximum value                                                                               |
-| [7] PID_IQ_OUTPUT_LIMIT       | RW, W1C 0x0    | Set to 1 if PI torque controller output limiter is active. Output value is limited by PID_UQ_UD_LIMITS.                                          |
-| [6] PID_IQ_TARGET_LIMIT       | RW, W1C 0x0    | Set to 1 if PI torque controller target value limiter is active. Target value is limited by PID_TORQUE_LIMIT.                                    |
-| [5] PID_ID_OUTPUT_LIMIT       | RW, W1C 0x0    | Set to 1 if PI flux controller output limiter is active. Output value is limited by PID_UQ_UD_LIMITS.                                            |
-| [4] PID_ID_TARGET_LIMIT       | RW, W1C 0x0    | Set to 1 if PI flux controller target value limiter is active. Target value is limited by PID_FLUX_LIMIT.                                        |
-| [3] PID_V_OUTPUT_LIMIT        | RW, W1C 0x0    | Set to 1 if PI velocity controller output limiter is active. Output value is limited by PID_TORQUE_LIMIT.                                        |
-| [2] PID_V_TARGET_LIMIT        | RW, W1C 0x0    | Set to 1 if PI velocity controller target value limiter is active. Target value is limited by PID_VELOCITY_LIMIT.                                |
-| [1] PID_X_OUTPUT_LIMIT        | RW, W1C 0x0    | Set to 1 if PI position controller output limiter is active. Output value is limited by PID_VELOCITY_LIMIT.                                      |
-| [0] PID_X_TARGET_LIMIT        | RW, W1C 0x0    | Set to 1 if PI position controller target value limiter is active. Target value is limited by PID_POSITION_LIMIT_HIGH or PID_POSITION_LIMIT_LOW. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [14] PID_FW_OUTPUT_LIMIT | RW, W1C 0x0 | Set to 1 if field weakening PI controller output limit is active. Limit values are 0 and -PID_FLUX_LIMIT. |
+| [13] VELOCITY_TRACKING_ERR OR | RW, W1C 0x0 | Set to 1 if PI velocity controller error value is higher than MAX_VEL_DEVIATION. |
+| [12] POSITION_TRACKING_ERR OR | RW, W1C 0x0 | Set to 1 if PI position controller error value is higher than MAX_POS_DEVIATION. |
+| [11] HALL_ERROR | RW, W1C 0x0 | 1 on hall_vector=000 or hall_vector=111 |
+| [9] PWM_SWITCH_LIMIT_ACTIV E | RW, W1C 0x0 | One current is calculated with kirchhoff for 3 phase BLDC motor. |
+| [8] IPARK_VOLTLIM_LIMIT_U | RW, W1C 0x0 | Ud or Uq are limited by PID_UQ_UD_LIMITS or internal maximum value |
+| [7] PID_IQ_OUTPUT_LIMIT | RW, W1C 0x0 | Set to 1 if PI torque controller output limiter is active. Output value is limited by PID_UQ_UD_LIMITS. |
+| [6] PID_IQ_TARGET_LIMIT | RW, W1C 0x0 | Set to 1 if PI torque controller target value limiter is active. Target value is limited by PID_TORQUE_LIMIT. |
+| [5] PID_ID_OUTPUT_LIMIT | RW, W1C 0x0 | Set to 1 if PI flux controller output limiter is active. Output value is limited by PID_UQ_UD_LIMITS. |
+| [4] PID_ID_TARGET_LIMIT | RW, W1C 0x0 | Set to 1 if PI flux controller target value limiter is active. Target value is limited by PID_FLUX_LIMIT. |
+| [3] PID_V_OUTPUT_LIMIT | RW, W1C 0x0 | Set to 1 if PI velocity controller output limiter is active. Output value is limited by PID_TORQUE_LIMIT. |
+| [2] PID_V_TARGET_LIMIT | RW, W1C 0x0 | Set to 1 if PI velocity controller target value limiter is active. Target value is limited by PID_VELOCITY_LIMIT. |
+| [1] PID_X_OUTPUT_LIMIT | RW, W1C 0x0 | Set to 1 if PI position controller output limiter is active. Output value is limited by PID_VELOCITY_LIMIT. |
+| [0] PID_X_TARGET_LIMIT | RW, W1C 0x0 | Set to 1 if PI position controller target value limiter is active. Target value is limited by PID_POSITION_LIMIT_HIGH or PID_POSITION_LIMIT_LOW. |
 
 ## 0x1E3, Block 0: MCC\_GDRV\_HW
 
 Controls the general gate driver setup.
 
-| BITS & NAME          | TYPE & RESET            | TYPE & RESET                                                                  | DESCRIPTION                                                                                                                                                                                                                          |
-|----------------------|-------------------------|-------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [28] HS_AS_LS_Y2     | RW 0x0                  | RW 0x0                                                                        | Treats the FET connected to Y2 HS as being on the low side instead of the high side, set to 1 if the FETs on Y2 are operated independently and the HS FET is between the load and ground instead of the load and the supply voltage. |
-| [25] BIAS_EN         | RW 0x0                  | RW 0x0                                                                        | Enables the internal analog bias voltage for the gatedriver. Enable before using any gatedriver functionality                                                                                                                        |
-| [24] CHARGEPUMP_EN   | RW 0x0                  | RW 0x0                                                                        | Gatedriver chargepump, enable to charge the bootstrap capacitors independently from the PWM switching events. Recommended to be turned on to allow for 100% duty cycle.                                                              |
-| [11] BST_SW_CP_EN    | RW 0x0                  | RW 0x0                                                                        | Internal chargepump for an active switch to charge the bootstrap capacitors. If turned off the caps are charged by a diode, thus this should be turned on to improve efficiency.                                                     |
-| [11] BST_SW_CP_EN    | 0: 1:                   | OFF ON                                                                        | Chargepump Disabled Chargepump Enabled                                                                                                                                                                                               |
-| [10:8] BST_ILIM_MAX  | 0: 1: 2: 3: 4: 5: 6: 7: | LIM_45MA LIM_91MA LIM_141MA LIM_191MA LIM_267MA LIM_292MA LIM_341MA LIM_391MA | 45mA 91mA 141mA 191mA 267mA 292mA 341mA 391mA                                                                                                                                                                                        |
-| [7] VS_UVLO_CMP_EN   | RW 0x0                  | RW 0x0                                                                        | Turn on the VS comparator which checks for VS undervoltage conditions.                                                                                                                                                               |
-| [6] VDRV_UVLO_CMP_EN | RW 0x0                  | RW 0x0                                                                        | Turn on the VDRV comparator which checks for VDRV undervoltage conditions.                                                                                                                                                           |
-| [5] HS_OCP_CMP_EN    | RW 0x0                  | RW 0x0                                                                        | Turn on the high-side overcurrent comparator. Required to be set to detect OCP events.                                                                                                                                               |
-| [4] LS_OCP_CMP_EN    | RW 0x0                  | RW 0x0                                                                        | Turn on the low-side overcurrent comparator. Required to be set to detect OCP events.                                                                                                                                                |
-| [3] BRIDGE_ENABLE_Y2 | RW 0x0                  | RW 0x0                                                                        | Enable Bridge Y2                                                                                                                                                                                                                     |
-| [3] BRIDGE_ENABLE_Y2 | 0: 1:                   | DISABLED ENABLED                                                              | Both high- and low-side are not driven and pulled down. Bridge is driven according to the PWM configuration                                                                                                                          |
-| [2] BRIDGE_ENABLE_W  | RW 0x0                  | RW 0x0                                                                        | Enable Bridge WY1                                                                                                                                                                                                                    |
-| [2] BRIDGE_ENABLE_W  | 0: 1:                   | DISABLED ENABLED                                                              | Both high- and low-side are not driven and pulled down. Bridge is driven according to the PWM configuration                                                                                                                          |
+| BITS & NAME | TYPE & RESET | TYPE & RESET | DESCRIPTION |
+| - | - | - | - |
+| [28] HS_AS_LS_Y2 | RW 0x0 | RW 0x0 | Treats the FET connected to Y2 HS as being on the low side instead of the high side, set to 1 if the FETs on Y2 are operated independently and the HS FET is between the load and ground instead of the load and the supply voltage. |
+| [25] BIAS_EN | RW 0x0 | RW 0x0 | Enables the internal analog bias voltage for the gatedriver. Enable before using any gatedriver functionality |
+| [24] CHARGEPUMP_EN | RW 0x0 | RW 0x0 | Gatedriver chargepump, enable to charge the bootstrap capacitors independently from the PWM switching events. Recommended to be turned on to allow for 100% duty cycle. |
+| [11] BST_SW_CP_EN | RW 0x0 | RW 0x0 | Internal chargepump for an active switch to charge the bootstrap capacitors. If turned off the caps are charged by a diode, thus this should be turned on to improve efficiency. |
+| [11] BST_SW_CP_EN | 0: 1: | OFF ON | Chargepump Disabled Chargepump Enabled |
+| [10:8] BST_ILIM_MAX | 0: 1: 2: 3: 4: 5: 6: 7: | LIM_45MA LIM_91MA LIM_141MA LIM_191MA LIM_267MA LIM_292MA LIM_341MA LIM_391MA | 45mA 91mA 141mA 191mA 267mA 292mA 341mA 391mA |
+| [7] VS_UVLO_CMP_EN | RW 0x0 | RW 0x0 | Turn on the VS comparator which checks for VS undervoltage conditions. |
+| [6] VDRV_UVLO_CMP_EN | RW 0x0 | RW 0x0 | Turn on the VDRV comparator which checks for VDRV undervoltage conditions. |
+| [5] HS_OCP_CMP_EN | RW 0x0 | RW 0x0 | Turn on the high-side overcurrent comparator. Required to be set to detect OCP events. |
+| [4] LS_OCP_CMP_EN | RW 0x0 | RW 0x0 | Turn on the low-side overcurrent comparator. Required to be set to detect OCP events. |
+| [3] BRIDGE_ENABLE_Y2 | RW 0x0 | RW 0x0 | Enable Bridge Y2 |
+| [3] BRIDGE_ENABLE_Y2 | 0: 1: | DISABLED ENABLED | Both high- and low-side are not driven and pulled down. Bridge is driven according to the PWM configuration |
+| [2] BRIDGE_ENABLE_W | RW 0x0 | RW 0x0 | Enable Bridge WY1 |
+| [2] BRIDGE_ENABLE_W | 0: 1: | DISABLED ENABLED | Both high- and low-side are not driven and pulled down. Bridge is driven according to the PWM configuration |
 
-| BITS & NAME         | TYPE & RESET       | DESCRIPTION                                              |
-|---------------------|--------------------|----------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [1] BRIDGE_ENABLE_V | RW 0x0 0: DISABLED | Enable Bridge VX2 Both high- and low-side are not driven |
 | [0] BRIDGE_ENABLE_U | RW 0x0 0: DISABLED | Enable Bridge UX1 Both high- and low-side are not driven |
 
@@ -3704,664 +3704,664 @@ Controls the general gate driver setup.
 
 Controls the gate driver behavior and current settings.
 
-| BITS & NAME            | TYPE & RESET                                                                         | DESCRIPTION                                                                                                                                                                               |
-|------------------------|--------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [23:20]                | RW 0x0 0: VSUVLO_44 1: VSUVLO_46 2: VSUVLO_48 3: VSUVLO_50 4: VSUVLO_52 5: VSUVLO_54 | Sets the VS undervoltage level. 4.4V 4.6V 4.8V 5.0V 5.2V 5.4V                                                                                                                             |
-| [17] ADAPTIVE_MODE_Y2  | RW 0x1                                                                               | If enabled, the discharge cycle of the high-/low-side FET is shortened monitoring the gate voltage of it. If enabled, the T_DRIVE_SINK acts as an upper boundary instead of a fixed time. |
-| [16] ADAPTIVE_MODE_UVW | RW 0x1                                                                               | If enabled, the discharge cycle of the high-/low-side FET is shortened monitoring the gate voltage of it. If enabled, the T_DRIVE_SINK acts as an upper boundary instead of a fixed time. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [23:20] | RW 0x0 0: VSUVLO_44 1: VSUVLO_46 2: VSUVLO_48 3: VSUVLO_50 4: VSUVLO_52 5: VSUVLO_54 | Sets the VS undervoltage level. 4.4V 4.6V 4.8V 5.0V 5.2V 5.4V |
+| [17] ADAPTIVE_MODE_Y2 | RW 0x1 | If enabled, the discharge cycle of the high-/low-side FET is shortened monitoring the gate voltage of it. If enabled, the T_DRIVE_SINK acts as an upper boundary instead of a fixed time. |
+| [16] ADAPTIVE_MODE_UVW | RW 0x1 | If enabled, the discharge cycle of the high-/low-side FET is shortened monitoring the gate voltage of it. If enabled, the T_DRIVE_SINK acts as an upper boundary instead of a fixed time. |
 
-| BITS & NAME      | TYPE & RESET   | TYPE & RESET                                                                      | DESCRIPTION                                                                       |
-|------------------|----------------|-----------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|
-| IGATE_SOURCE_Y2  | RW 0x0         | RW 0x0                                                                            | Limits the maximum source current that is used to charge the MOSFET gate.         |
-|                  | 0:             | SOURCE_25MA 25mA                                                                  | SOURCE_25MA 25mA                                                                  |
-|                  | 1:             | SOURCE_50MA 50mA                                                                  | SOURCE_50MA 50mA                                                                  |
-|                  | 2:             | SOURCE_80MA 80mA                                                                  | SOURCE_80MA 80mA                                                                  |
-|                  | 3:             |                                                                                   |                                                                                   |
-|                  | 4:             | SOURCE_105MA 105mA SOURCE_135MA 135mA                                             | SOURCE_105MA 105mA SOURCE_135MA 135mA                                             |
-|                  | 5:             | SOURCE_160MA 160mA                                                                | SOURCE_160MA 160mA                                                                |
-|                  | 6:             | SOURCE_190MA 190mA                                                                | SOURCE_190MA 190mA                                                                |
-|                  | 7:             | SOURCE_215MA 215mA                                                                | SOURCE_215MA 215mA                                                                |
-|                  | 8:             | SOURCE_290MA 290mA                                                                | SOURCE_290MA 290mA                                                                |
-|                  | 9:             | SOURCE_360MA 360mA                                                                | SOURCE_360MA 360mA                                                                |
-|                  | 10:            | SOURCE_430MA 430mA                                                                | SOURCE_430MA 430mA                                                                |
-|                  | 11:            | SOURCE_500MA 500mA                                                                | SOURCE_500MA 500mA                                                                |
-|                  | 12:            | SOURCE_625MA 625mA                                                                | SOURCE_625MA 625mA                                                                |
-|                  | 13:            |                                                                                   |                                                                                   |
-|                  | 14:            | SOURCE_755MA 755mA                                                                | SOURCE_755MA 755mA                                                                |
-|                  |                | SOURCE_885MA 885mA                                                                | SOURCE_885MA 885mA                                                                |
-|                  |                | SOURCE_1000MA 1000mA                                                              | SOURCE_1000MA 1000mA                                                              |
-|                  | 15: RW         |                                                                                   | Limits the maximum sink current that is used to discharge the MOSFET              |
-|                  | 0x0            |                                                                                   | gate.                                                                             |
-|                  | 0:             |                                                                                   |                                                                                   |
-|                  | 1:             | SINK_50MA 50mA SINK_100MA 100mA                                                   | SINK_50MA 50mA SINK_100MA 100mA                                                   |
-|                  | 2:             | SINK_160MA 160mA                                                                  | SINK_160MA 160mA                                                                  |
-|                  | 3:             | SINK_210MA 210mA                                                                  | SINK_210MA 210mA                                                                  |
-|                  | 4:             | SINK_270MA 270mA                                                                  | SINK_270MA 270mA                                                                  |
-|                  | 5:             | SINK_320MA 320mA                                                                  | SINK_320MA 320mA                                                                  |
-| IGATE_SINK_Y2    | 6:             | SINK_380MA 380mA                                                                  | SINK_380MA 380mA                                                                  |
-|                  | 7:             | SINK_430MA 430mA                                                                  | SINK_430MA 430mA                                                                  |
-|                  | 8:             | SINK_580MA 580mA                                                                  | SINK_580MA 580mA                                                                  |
-|                  | 9:             | SINK_720MA 720mA                                                                  | SINK_720MA 720mA                                                                  |
-|                  | 10:            | SINK_860MA 860mA                                                                  | SINK_860MA 860mA                                                                  |
-|                  | 11:            | SINK_1000MA 1000mA                                                                | SINK_1000MA 1000mA                                                                |
-|                  | 12:            | SINK_1250MA 1250mA                                                                | SINK_1250MA 1250mA                                                                |
-|                  | 13:            | SINK_1510MA 1510mA                                                                | SINK_1510MA 1510mA                                                                |
-|                  | 14:            | 1770mA 2000mA Limits the maximum source current that is used to charge the MOSFET | 1770mA 2000mA Limits the maximum source current that is used to charge the MOSFET |
-|                  | 15: RW         | SINK_1770MA SINK_2000MA                                                           | SINK_1770MA SINK_2000MA                                                           |
-|                  | 0x0            |                                                                                   | gate.                                                                             |
-|                  | 0:             | SOURCE_25MA 25mA                                                                  | SOURCE_25MA 25mA                                                                  |
-|                  | 1:             |                                                                                   |                                                                                   |
-|                  |                | SOURCE_50MA 50mA                                                                  | SOURCE_50MA 50mA                                                                  |
-|                  | 2:             | SOURCE_105MA 105mA                                                                | SOURCE_105MA 105mA                                                                |
-|                  | 4:             | SOURCE_135MA 135mA SOURCE_160MA 160mA                                             | SOURCE_135MA 135mA SOURCE_160MA 160mA                                             |
-|                  | 5:             |                                                                                   |                                                                                   |
-| IGATE_SOURCE_UVW | 6:             | SOURCE_190MA 190 mA                                                               | SOURCE_190MA 190 mA                                                               |
-|                  | 7:             | SOURCE_215MA 215mA                                                                | SOURCE_215MA 215mA                                                                |
-|                  | 8:             | SOURCE_290MA 290mA                                                                | SOURCE_290MA 290mA                                                                |
-|                  | 9:             | SOURCE_360MA 360mA                                                                | SOURCE_360MA 360mA                                                                |
-|                  | 10:            | SOURCE_430MA 430mA                                                                | SOURCE_430MA 430mA                                                                |
-|                  | 11:            | SOURCE_500MA 500mA                                                                | SOURCE_500MA 500mA                                                                |
-|                  | 12:            | SOURCE_625MA 625mA                                                                | SOURCE_625MA 625mA                                                                |
-|                  |                | SOURCE_755MA 755mA                                                                | SOURCE_755MA 755mA                                                                |
-|                  | 13:            | SOURCE_885MA 885mA                                                                | SOURCE_885MA 885mA                                                                |
-|                  | 14:            | 1000mA                                                                            | 1000mA                                                                            |
-|                  | 15:            | SOURCE_1000MA                                                                     | SOURCE_1000MA                                                                     |
+| BITS & NAME | TYPE & RESET | TYPE & RESET | DESCRIPTION |
+| - | - | - | - |
+| IGATE_SOURCE_Y2 | RW 0x0 | RW 0x0 | Limits the maximum source current that is used to charge the MOSFET gate. |
+|  | 0: | SOURCE_25MA 25mA | SOURCE_25MA 25mA |
+|  | 1: | SOURCE_50MA 50mA | SOURCE_50MA 50mA |
+|  | 2: | SOURCE_80MA 80mA | SOURCE_80MA 80mA |
+|  | 3: |  |  |
+|  | 4: | SOURCE_105MA 105mA SOURCE_135MA 135mA | SOURCE_105MA 105mA SOURCE_135MA 135mA |
+|  | 5: | SOURCE_160MA 160mA | SOURCE_160MA 160mA |
+|  | 6: | SOURCE_190MA 190mA | SOURCE_190MA 190mA |
+|  | 7: | SOURCE_215MA 215mA | SOURCE_215MA 215mA |
+|  | 8: | SOURCE_290MA 290mA | SOURCE_290MA 290mA |
+|  | 9: | SOURCE_360MA 360mA | SOURCE_360MA 360mA |
+|  | 10: | SOURCE_430MA 430mA | SOURCE_430MA 430mA |
+|  | 11: | SOURCE_500MA 500mA | SOURCE_500MA 500mA |
+|  | 12: | SOURCE_625MA 625mA | SOURCE_625MA 625mA |
+|  | 13: |  |  |
+|  | 14: | SOURCE_755MA 755mA | SOURCE_755MA 755mA |
+|  |  | SOURCE_885MA 885mA | SOURCE_885MA 885mA |
+|  |  | SOURCE_1000MA 1000mA | SOURCE_1000MA 1000mA |
+|  | 15: RW |  | Limits the maximum sink current that is used to discharge the MOSFET |
+|  | 0x0 |  | gate. |
+|  | 0: |  |  |
+|  | 1: | SINK_50MA 50mA SINK_100MA 100mA | SINK_50MA 50mA SINK_100MA 100mA |
+|  | 2: | SINK_160MA 160mA | SINK_160MA 160mA |
+|  | 3: | SINK_210MA 210mA | SINK_210MA 210mA |
+|  | 4: | SINK_270MA 270mA | SINK_270MA 270mA |
+|  | 5: | SINK_320MA 320mA | SINK_320MA 320mA |
+| IGATE_SINK_Y2 | 6: | SINK_380MA 380mA | SINK_380MA 380mA |
+|  | 7: | SINK_430MA 430mA | SINK_430MA 430mA |
+|  | 8: | SINK_580MA 580mA | SINK_580MA 580mA |
+|  | 9: | SINK_720MA 720mA | SINK_720MA 720mA |
+|  | 10: | SINK_860MA 860mA | SINK_860MA 860mA |
+|  | 11: | SINK_1000MA 1000mA | SINK_1000MA 1000mA |
+|  | 12: | SINK_1250MA 1250mA | SINK_1250MA 1250mA |
+|  | 13: | SINK_1510MA 1510mA | SINK_1510MA 1510mA |
+|  | 14: | 1770mA 2000mA Limits the maximum source current that is used to charge the MOSFET | 1770mA 2000mA Limits the maximum source current that is used to charge the MOSFET |
+|  | 15: RW | SINK_1770MA SINK_2000MA | SINK_1770MA SINK_2000MA |
+|  | 0x0 |  | gate. |
+|  | 0: | SOURCE_25MA 25mA | SOURCE_25MA 25mA |
+|  | 1: |  |  |
+|  |  | SOURCE_50MA 50mA | SOURCE_50MA 50mA |
+|  | 2: | SOURCE_105MA 105mA | SOURCE_105MA 105mA |
+|  | 4: | SOURCE_135MA 135mA SOURCE_160MA 160mA | SOURCE_135MA 135mA SOURCE_160MA 160mA |
+|  | 5: |  |  |
+| IGATE_SOURCE_UVW | 6: | SOURCE_190MA 190 mA | SOURCE_190MA 190 mA |
+|  | 7: | SOURCE_215MA 215mA | SOURCE_215MA 215mA |
+|  | 8: | SOURCE_290MA 290mA | SOURCE_290MA 290mA |
+|  | 9: | SOURCE_360MA 360mA | SOURCE_360MA 360mA |
+|  | 10: | SOURCE_430MA 430mA | SOURCE_430MA 430mA |
+|  | 11: | SOURCE_500MA 500mA | SOURCE_500MA 500mA |
+|  | 12: | SOURCE_625MA 625mA | SOURCE_625MA 625mA |
+|  |  | SOURCE_755MA 755mA | SOURCE_755MA 755mA |
+|  | 13: | SOURCE_885MA 885mA | SOURCE_885MA 885mA |
+|  | 14: | 1000mA | 1000mA |
+|  | 15: | SOURCE_1000MA | SOURCE_1000MA |
 
-| BITS & NAME   | TYPE & RESET                                                                              | DESCRIPTION                                                                                                   |
-|---------------|-------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------|
-| [3:0]         | RW 0x0 0: SINK_50MA 1: SINK_100MA 2: SINK_160MA 3: SINK_210MA 4: SINK_270MA 5: SINK_320MA | Limits the maximum sink current that is used to discharge the MOSFET gate. 50mA 100mA 160mA 210mA 270mA 320mA |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [3:0] | RW 0x0 0: SINK_50MA 1: SINK_100MA 2: SINK_160MA 3: SINK_210MA 4: SINK_270MA 5: SINK_320MA | Limits the maximum sink current that is used to discharge the MOSFET gate. 50mA 100mA 160mA 210mA 270mA 320mA |
 
 ## 0x1E9, Block 0: MCC\_GDRV\_TIMING
 
 Sets the T\_DRIVE sink and source times for all channels.
 
-| BITS & NAME               | TYPE & RESET      | DESCRIPTION                                                                                                                                                 |
-|---------------------------|-------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [31:24] T_DRIVE_SOURCE_Y2 | RW, unsigned 0xFF | Charge time of the MOSFET. During this time, the full gate drive current is applied. The applied time is defined as "(1s / PWM_CLK) × (2 × TDRIVE + 5)"     |
-| [23:16] T_DRIVE_SINK_Y2   | RW, unsigned 0xFF | Discharge time of the MOSFET. During this time, the full gate drive current is applied. The applied time is defined as "(1s / PWM_CLK) × (2 × TDRIVE + 5)". |
-| [15:8] T_DRIVE_SOURCE_UVW | RW, unsigned 0xFF | Charge time of the MOSFET. During this time, the full gate drive current is applied. The applied time is defined as "(1s / PWM_CLK) × (2 × TDRIVE + 5)"     |
-| [7:0] T_DRIVE_SINK_UVW    | RW, unsigned 0xFF | Discharge time of the MOSFET. During this time, the full gate drive current is applied. The applied time is defined as "(1s / PWM_CLK) × (2 × TDRIVE + 5)". |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:24] T_DRIVE_SOURCE_Y2 | RW, unsigned 0xFF | Charge time of the MOSFET. During this time, the full gate drive current is applied. The applied time is defined as "(1s / PWM_CLK) × (2 × TDRIVE + 5)" |
+| [23:16] T_DRIVE_SINK_Y2 | RW, unsigned 0xFF | Discharge time of the MOSFET. During this time, the full gate drive current is applied. The applied time is defined as "(1s / PWM_CLK) × (2 × TDRIVE + 5)". |
+| [15:8] T_DRIVE_SOURCE_UVW | RW, unsigned 0xFF | Charge time of the MOSFET. During this time, the full gate drive current is applied. The applied time is defined as "(1s / PWM_CLK) × (2 × TDRIVE + 5)" |
+| [7:0] T_DRIVE_SINK_UVW | RW, unsigned 0xFF | Discharge time of the MOSFET. During this time, the full gate drive current is applied. The applied time is defined as "(1s / PWM_CLK) × (2 × TDRIVE + 5)". |
 
 ## 0x1EA, Block 0: MCC\_GDRV\_BBM
 
 Controls the BBM\_L and BBM\_H times for all channels.
 
-| BITS & NAME      | TYPE & RESET      | DESCRIPTION                                                                                                                                                                                                                                                                  |
-|------------------|-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:24] BBM_H_Y2 | RW, unsigned 0x14 | Break Before Make time "(1s / PWM_CLK) × (BBM + 1)" for high-side MOSFET gate control. Applies before switching from low to high. Works with both external and internal gate driver, however with internal gate driver it should usually be set to zero in favor of T_DRIVE. |
 
 ## TMC9660 Register Mode
 
-| BITS & NAME      | TYPE & RESET      | DESCRIPTION                                                                                                                                                                                                                                                                   |
-|------------------|-------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [23:16] BBM_L_Y2 | RW, unsigned 0x14 | Break Before Make time "(1s / PWM_CLK) × (BBM + 1)" for low-side MOSFET gate control. Applies before switching from high to low. Works with both external and internal gate driver, however with internal gate driver it should usually be set to zero in favor of T_DRIVE.   |
-| [15:8] BBM_H_UVW | RW, unsigned 0x14 | Break Before Make time "(1s / PWM_CLK) × (BBM + 1)" for high-side MOSFET gate control. Applies before switching from low to high. Works with both external and internal gate driver, however with internal gate driver it should usually be set to zero in favor of T_DRIVE.  |
-| [7:0] BBM_L_UVW  | RW, unsigned 0x14 | Break Before Make time "(1s / PWM_CLK) × (BBM + 1)" for low-side MOS- FET gate control. Applies before switching from high to low. Works with both external and internal gate driver, however with internal gate driver it should usually be set to zero in favor of T_DRIVE. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [23:16] BBM_L_Y2 | RW, unsigned 0x14 | Break Before Make time "(1s / PWM_CLK) × (BBM + 1)" for low-side MOSFET gate control. Applies before switching from high to low. Works with both external and internal gate driver, however with internal gate driver it should usually be set to zero in favor of T_DRIVE. |
+| [15:8] BBM_H_UVW | RW, unsigned 0x14 | Break Before Make time "(1s / PWM_CLK) × (BBM + 1)" for high-side MOSFET gate control. Applies before switching from low to high. Works with both external and internal gate driver, however with internal gate driver it should usually be set to zero in favor of T_DRIVE. |
+| [7:0] BBM_L_UVW | RW, unsigned 0x14 | Break Before Make time "(1s / PWM_CLK) × (BBM + 1)" for low-side MOS- FET gate control. Applies before switching from high to low. Works with both external and internal gate driver, however with internal gate driver it should usually be set to zero in favor of T_DRIVE. |
 
 ## 0x1EB, Block 0: MCC\_GDRV\_PROT
 
 Contains the general and VGS related protection settings.
 
-| BITS & NAME            | TYPE & RESET                  | DESCRIPTION                                                                                                     |
-|------------------------|-------------------------------|-----------------------------------------------------------------------------------------------------------------|
-| [28] TERM_PWM_ON_SHORT | RW 0x0 0: OFF                 | If a fault on any phase occur, force the PWMon phases to low.                                                   |
-| [23:22]                | 1: ON RW 0x0                  | Keep PWM running for other phases Terminate PWMfor other phases                                                 |
-|                        |                               | Specifies the number of retries that occurs after any fault has been detected. A retry happens every PWM cycle. |
-| HS_RETRIES_Y2          | 0: OFF 1: ONE 2: TWO 3: THREE | No Retries 1 Retry 2 Retries 3 Retries                                                                          |
-| [21:20]                | RW 0x0                        | Specifies the number of retries that occurs after any fault has been detected. A retry happens every PWM cycle. |
-| LS_RETRIES_Y2          | 0: OFF 1: ONE 2: TWO 3: THREE | No Retries 1 Retry 2 Retries 3 Retries                                                                          |
-| [19:18]                | RW 0x0                        | Specifies the number of retries that occurs after any fault has been detected. A retry happens every PWM cycle. |
-| HS_RETRIES_UVW         | 0: OFF 1: ONE 2: TWO 3: THREE | No Retries 1 Retry 2 Retries 3 Retries                                                                          |
-| [17:16]                | RW 0x0                        | Specifies the number of retries that occurs after any fault has been detected. A retry happens every PWM cycle. |
-| LS_RETRIES_UVW         | 0: OFF 1: ONE 2: TWO 3: THREE | No Retries 1 Retry 2 Retries 3 Retries                                                                          |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [28] TERM_PWM_ON_SHORT | RW 0x0 0: OFF | If a fault on any phase occur, force the PWMon phases to low. |
+| [23:22] | 1: ON RW 0x0 | Keep PWM running for other phases Terminate PWMfor other phases |
+|  |  | Specifies the number of retries that occurs after any fault has been detected. A retry happens every PWM cycle. |
+| HS_RETRIES_Y2 | 0: OFF 1: ONE 2: TWO 3: THREE | No Retries 1 Retry 2 Retries 3 Retries |
+| [21:20] | RW 0x0 | Specifies the number of retries that occurs after any fault has been detected. A retry happens every PWM cycle. |
+| LS_RETRIES_Y2 | 0: OFF 1: ONE 2: TWO 3: THREE | No Retries 1 Retry 2 Retries 3 Retries |
+| [19:18] | RW 0x0 | Specifies the number of retries that occurs after any fault has been detected. A retry happens every PWM cycle. |
+| HS_RETRIES_UVW | 0: OFF 1: ONE 2: TWO 3: THREE | No Retries 1 Retry 2 Retries 3 Retries |
+| [17:16] | RW 0x0 | Specifies the number of retries that occurs after any fault has been detected. A retry happens every PWM cycle. |
+| LS_RETRIES_UVW | 0: OFF 1: ONE 2: TWO 3: THREE | No Retries 1 Retry 2 Retries 3 Retries |
 
-| BITS & NAME            | TYPE & RESET                                                                                               | DESCRIPTION                          |
-|------------------------|------------------------------------------------------------------------------------------------------------|--------------------------------------|
-| [13:12]                | RW 0x0                                                                                                     | VGS Short Blanking Time              |
-| VGS_BLANKING_Y2        | 0: BLK_OFF 1: BLK_250NS 2: BLK_500NS 3: BLK_1000NS                                                         | Off 0.25us 0.5us 1us                 |
-| [10:8] VGS_DEGLITCH_Y2 | RW 0x0                                                                                                     | VGS Short Deglitch Time              |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [13:12] | RW 0x0 | VGS Short Blanking Time |
+| VGS_BLANKING_Y2 | 0: BLK_OFF 1: BLK_250NS 2: BLK_500NS 3: BLK_1000NS | Off 0.25us 0.5us 1us |
+| [10:8] VGS_DEGLITCH_Y2 | RW 0x0 | VGS Short Deglitch Time |
 | [10:8] VGS_DEGLITCH_Y2 | 0: DEG_OFF 1: DEG_250NS 2: DEG_500NS 3: DEG_1000NS 4: DEG_2000NS 5: DEG_4000NS 6: DEG_6000NS 7: DEG_8000NS | Off 0.25us 0.5us 1us 2us 4us 6us 8us |
-| [5:4] VGS_BLANKING_UVW | RW 0x0                                                                                                     | VGS Short Blanking Time              |
-| [5:4] VGS_BLANKING_UVW | 0: BLK_OFF 1: BLK_250NS 2: BLK_500NS 3: BLK_1000NS                                                         | off 0.25us 0.5us                     |
-| VGS_DEGLITCH_UVW       | RW 0x0                                                                                                     | VGS Short Deglitch Time              |
-| VGS_DEGLITCH_UVW       | 0: DEG_OFF 1: DEG_250NS 2: DEG_500NS 3: DEG_1000NS 4: 5: 6:                                                | 0.25us 0.5us 1us 2us 4us 6us         |
-| VGS_DEGLITCH_UVW       |                                                                                                            |                                      |
-| VGS_DEGLITCH_UVW       | 7:                                                                                                         |                                      |
-| VGS_DEGLITCH_UVW       | DEG_8000NS                                                                                                 | 8us                                  |
-| VGS_DEGLITCH_UVW       | DEG_2000NS DEG_4000NS                                                                                      | DEG_2000NS DEG_4000NS                |
-| VGS_DEGLITCH_UVW       | DEG_6000NS                                                                                                 | DEG_6000NS                           |
-| VGS_DEGLITCH_UVW       | off                                                                                                        | off                                  |
-|                        | 1us                                                                                                        | 1us                                  |
+| [5:4] VGS_BLANKING_UVW | RW 0x0 | VGS Short Blanking Time |
+| [5:4] VGS_BLANKING_UVW | 0: BLK_OFF 1: BLK_250NS 2: BLK_500NS 3: BLK_1000NS | off 0.25us 0.5us |
+| VGS_DEGLITCH_UVW | RW 0x0 | VGS Short Deglitch Time |
+| VGS_DEGLITCH_UVW | 0: DEG_OFF 1: DEG_250NS 2: DEG_500NS 3: DEG_1000NS 4: 5: 6: | 0.25us 0.5us 1us 2us 4us 6us |
+| VGS_DEGLITCH_UVW |  |  |
+| VGS_DEGLITCH_UVW | 7: |  |
+| VGS_DEGLITCH_UVW | DEG_8000NS | 8us |
+| VGS_DEGLITCH_UVW | DEG_2000NS DEG_4000NS | DEG_2000NS DEG_4000NS |
+| VGS_DEGLITCH_UVW | DEG_6000NS | DEG_6000NS |
+| VGS_DEGLITCH_UVW | off | off |
+|  | 1us | 1us |
 
 ## 0x1EC, Block 0: MCC\_GDRV\_OCP\_UVW
 
 Configures the overcurrent protection for phases U, V and W.
 
-| BITS & NAME                 | TYPE & RESET   | TYPE & RESET                                                                                                                | DESCRIPTION                                                                                                                 |
-|-----------------------------|----------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| [27:24]                     | RW 0x0         | RW 0x0                                                                                                                      | Threshold of the overcurrent protection.                                                                                    |
-|                             | 0:             | THRES_63MV 63mV THRES_125MV 125mV THRES_187MV 187mV THRES_248MV 248mV THRES_312MV 312mV THRES_374MV 374mV THRES_434MV 434mV | THRES_63MV 63mV THRES_125MV 125mV THRES_187MV 187mV THRES_248MV 248mV THRES_312MV 312mV THRES_374MV 374mV THRES_434MV 434mV |
-|                             | 1:             |                                                                                                                             |                                                                                                                             |
-|                             | 2:             |                                                                                                                             |                                                                                                                             |
-|                             | 3:             |                                                                                                                             |                                                                                                                             |
-|                             | 4:             |                                                                                                                             |                                                                                                                             |
-|                             | 5:             |                                                                                                                             |                                                                                                                             |
-| HS_OCP_THRES_UVW            | 6:             |                                                                                                                             |                                                                                                                             |
-|                             | 7:             | THRES_504MV 504mV                                                                                                           | THRES_504MV 504mV                                                                                                           |
-|                             | 8:             | THRES_705MV 705mV                                                                                                           | THRES_705MV 705mV                                                                                                           |
-|                             | 9:             | THRES_940MV 940mV                                                                                                           | THRES_940MV 940mV                                                                                                           |
-|                             | 10:            | THRES_1180MV 1180mV                                                                                                         | THRES_1180MV 1180mV                                                                                                         |
-|                             | 11:            | THRES_1410MV 1410mV                                                                                                         | THRES_1410MV 1410mV                                                                                                         |
-|                             | 12:            |                                                                                                                             |                                                                                                                             |
-|                             | 13:            | THRES_1650MV 1650mV THRES_1880MV 1880mV                                                                                     | THRES_1650MV 1650mV THRES_1880MV 1880mV                                                                                     |
-|                             | 14:            | THRES_2110MV 2110mV                                                                                                         | THRES_2110MV 2110mV                                                                                                         |
-|                             | 15:            |                                                                                                                             |                                                                                                                             |
-|                             |                | THRES_2350MV 2350mV                                                                                                         | THRES_2350MV 2350mV                                                                                                         |
-|                             |                | RW 0x0 OCP Blanking Time                                                                                                    | RW 0x0 OCP Blanking Time                                                                                                    |
-| [22:20] HS_OCP_BLANKING_UVW |                |                                                                                                                             |                                                                                                                             |
-| [22:20] HS_OCP_BLANKING_UVW | 0:             |                                                                                                                             |                                                                                                                             |
-| [22:20] HS_OCP_BLANKING_UVW |                | BLK_OFF Off                                                                                                                 | BLK_OFF Off                                                                                                                 |
-| [22:20] HS_OCP_BLANKING_UVW | 1:             | BLK_250NS 0.25us                                                                                                            | BLK_250NS 0.25us                                                                                                            |
-| [22:20] HS_OCP_BLANKING_UVW | 2:             | BLK_500NS 0.5us                                                                                                             | BLK_500NS 0.5us                                                                                                             |
-| [22:20] HS_OCP_BLANKING_UVW | 3:             | BLK_1000NS 1us                                                                                                              | BLK_1000NS 1us                                                                                                              |
-| [22:20] HS_OCP_BLANKING_UVW | 4:             |                                                                                                                             |                                                                                                                             |
-| [22:20] HS_OCP_BLANKING_UVW |                | BLK_2000NS 2us                                                                                                              | BLK_2000NS 2us                                                                                                              |
-| [22:20] HS_OCP_BLANKING_UVW | 5:             | BLK_4000NS 4us                                                                                                              | BLK_4000NS 4us                                                                                                              |
-| [22:20] HS_OCP_BLANKING_UVW | 6:             | BLK_6000NS 6us                                                                                                              | BLK_6000NS 6us                                                                                                              |
-| [22:20] HS_OCP_BLANKING_UVW | 7:             | BLK_8000NS 8us                                                                                                              | BLK_8000NS 8us                                                                                                              |
-| [18:16] HS_OCP_DEGLITCH_UVW | RW             | 0x0 OCP Deglitch Time                                                                                                       | 0x0 OCP Deglitch Time                                                                                                       |
-| [22:20] HS_OCP_BLANKING_UVW | 0:             | DEG_OFF Off                                                                                                                 | DEG_OFF Off                                                                                                                 |
-| [22:20] HS_OCP_BLANKING_UVW |                | DEG_250NS 0.25us                                                                                                            | DEG_250NS 0.25us                                                                                                            |
-|                             | 1:             | DEG_500NS 0.5us                                                                                                             | DEG_500NS 0.5us                                                                                                             |
-|                             | 2: 3:          | DEG_1000NS 1us                                                                                                              | DEG_1000NS 1us                                                                                                              |
-|                             | 4:             | DEG_2000NS 2us                                                                                                              | DEG_2000NS 2us                                                                                                              |
-|                             | 5:             | DEG_4000NS 4us                                                                                                              | DEG_4000NS 4us                                                                                                              |
-|                             | 6:             | DEG_6000NS 6us                                                                                                              | DEG_6000NS 6us                                                                                                              |
-|                             |                | 8us                                                                                                                         | 8us                                                                                                                         |
-|                             | 7:             | DEG_8000NS                                                                                                                  | DEG_8000NS                                                                                                                  |
-| [15] LS_OCP_USE_VDS_UVW     | RW             | Switches between shunt                                                                                                      | and RDSon measurement                                                                                                       |
-|                             | 0x0            |                                                                                                                             |                                                                                                                             |
+| BITS & NAME | TYPE & RESET | TYPE & RESET | DESCRIPTION |
+| - | - | - | - |
+| [27:24] | RW 0x0 | RW 0x0 | Threshold of the overcurrent protection. |
+|  | 0: | THRES_63MV 63mV THRES_125MV 125mV THRES_187MV 187mV THRES_248MV 248mV THRES_312MV 312mV THRES_374MV 374mV THRES_434MV 434mV | THRES_63MV 63mV THRES_125MV 125mV THRES_187MV 187mV THRES_248MV 248mV THRES_312MV 312mV THRES_374MV 374mV THRES_434MV 434mV |
+|  | 1: |  |  |
+|  | 2: |  |  |
+|  | 3: |  |  |
+|  | 4: |  |  |
+|  | 5: |  |  |
+| HS_OCP_THRES_UVW | 6: |  |  |
+|  | 7: | THRES_504MV 504mV | THRES_504MV 504mV |
+|  | 8: | THRES_705MV 705mV | THRES_705MV 705mV |
+|  | 9: | THRES_940MV 940mV | THRES_940MV 940mV |
+|  | 10: | THRES_1180MV 1180mV | THRES_1180MV 1180mV |
+|  | 11: | THRES_1410MV 1410mV | THRES_1410MV 1410mV |
+|  | 12: |  |  |
+|  | 13: | THRES_1650MV 1650mV THRES_1880MV 1880mV | THRES_1650MV 1650mV THRES_1880MV 1880mV |
+|  | 14: | THRES_2110MV 2110mV | THRES_2110MV 2110mV |
+|  | 15: |  |  |
+|  |  | THRES_2350MV 2350mV | THRES_2350MV 2350mV |
+|  |  | RW 0x0 OCP Blanking Time | RW 0x0 OCP Blanking Time |
+| [22:20] HS_OCP_BLANKING_UVW |  |  |  |
+| [22:20] HS_OCP_BLANKING_UVW | 0: |  |  |
+| [22:20] HS_OCP_BLANKING_UVW |  | BLK_OFF Off | BLK_OFF Off |
+| [22:20] HS_OCP_BLANKING_UVW | 1: | BLK_250NS 0.25us | BLK_250NS 0.25us |
+| [22:20] HS_OCP_BLANKING_UVW | 2: | BLK_500NS 0.5us | BLK_500NS 0.5us |
+| [22:20] HS_OCP_BLANKING_UVW | 3: | BLK_1000NS 1us | BLK_1000NS 1us |
+| [22:20] HS_OCP_BLANKING_UVW | 4: |  |  |
+| [22:20] HS_OCP_BLANKING_UVW |  | BLK_2000NS 2us | BLK_2000NS 2us |
+| [22:20] HS_OCP_BLANKING_UVW | 5: | BLK_4000NS 4us | BLK_4000NS 4us |
+| [22:20] HS_OCP_BLANKING_UVW | 6: | BLK_6000NS 6us | BLK_6000NS 6us |
+| [22:20] HS_OCP_BLANKING_UVW | 7: | BLK_8000NS 8us | BLK_8000NS 8us |
+| [18:16] HS_OCP_DEGLITCH_UVW | RW | 0x0 OCP Deglitch Time | 0x0 OCP Deglitch Time |
+| [22:20] HS_OCP_BLANKING_UVW | 0: | DEG_OFF Off | DEG_OFF Off |
+| [22:20] HS_OCP_BLANKING_UVW |  | DEG_250NS 0.25us | DEG_250NS 0.25us |
+|  | 1: | DEG_500NS 0.5us | DEG_500NS 0.5us |
+|  | 2: 3: | DEG_1000NS 1us | DEG_1000NS 1us |
+|  | 4: | DEG_2000NS 2us | DEG_2000NS 2us |
+|  | 5: | DEG_4000NS 4us | DEG_4000NS 4us |
+|  | 6: | DEG_6000NS 6us | DEG_6000NS 6us |
+|  |  | 8us | 8us |
+|  | 7: | DEG_8000NS | DEG_8000NS |
+| [15] LS_OCP_USE_VDS_UVW | RW | Switches between shunt | and RDSon measurement |
+|  | 0x0 |  |  |
 
-| BITS & NAME               | TYPE & RESET                                                                                                                                                 | DESCRIPTION                                                                                                                                                                                                                                                             |
-|---------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [11:8] LS_OCP_THRES_UVW   | RW 0x0 0: THRES_80_63MV 1: THRES_165_125MV 2: THRES_250_187MV 3: THRES_330_248MV 4: THRES_415_312MV 5: THRES_500_374MV 6: THRES_582_434MV 7: THRES_660_504MV | Threshold of the low-side overcurrent protection. 80mV (SHUNT), 63mV (VDS) 165mV (SHUNT), 125mV (VDS) 250mV (SHUNT), 187mV (VDS) 330mV (SHUNT), 248mV (VDS) 415mV (SHUNT), 312mV (VDS) 500mV (SHUNT), 374mV (VDS) 582mV (SHUNT), 434mV (VDS) 660mV (SHUNT), 504mV (VDS) |
-| [6:4] LS_OCP_BLANKING_UVW | RW 0x0 0: BLK_OFF 1: BLK_250NS 2: BLK_500NS 3: BLK_1000NS                                                                                                    | OCP Blanking Time Off 0.25us 0.5us 1us                                                                                                                                                                                                                                  |
-| [2:0] LS_OCP_DEGLITCH_UVW | RW 0x0 0: DEG_OFF 1: DEG_250NS 2: DEG_500NS 3: DEG_1000NS                                                                                                    | OCP Deglitch Time Off 0.25us 0.5us 1us                                                                                                                                                                                                                                  |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [11:8] LS_OCP_THRES_UVW | RW 0x0 0: THRES_80_63MV 1: THRES_165_125MV 2: THRES_250_187MV 3: THRES_330_248MV 4: THRES_415_312MV 5: THRES_500_374MV 6: THRES_582_434MV 7: THRES_660_504MV | Threshold of the low-side overcurrent protection. 80mV (SHUNT), 63mV (VDS) 165mV (SHUNT), 125mV (VDS) 250mV (SHUNT), 187mV (VDS) 330mV (SHUNT), 248mV (VDS) 415mV (SHUNT), 312mV (VDS) 500mV (SHUNT), 374mV (VDS) 582mV (SHUNT), 434mV (VDS) 660mV (SHUNT), 504mV (VDS) |
+| [6:4] LS_OCP_BLANKING_UVW | RW 0x0 0: BLK_OFF 1: BLK_250NS 2: BLK_500NS 3: BLK_1000NS | OCP Blanking Time Off 0.25us 0.5us 1us |
+| [2:0] LS_OCP_DEGLITCH_UVW | RW 0x0 0: DEG_OFF 1: DEG_250NS 2: DEG_500NS 3: DEG_1000NS | OCP Deglitch Time Off 0.25us 0.5us 1us |
 
 ## 0x1ED, Block 0: MCC\_GDRV\_OCP\_Y2
 
 Configures the overcurrent protection for phase Y2.
 
-| BITS & NAME                | TYPE & RESET                                                                                                                  | DESCRIPTION                                                                             |
-|----------------------------|-------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|
-| [27:24] HS_OCP_THRES_Y2    | RW 0x0 0: THRES_63MV 1: THRES_125MV 2: THRES_187MV 3: THRES_248MV 4: THRES_312MV 5: THRES_374MV 6: THRES_434MV 7: THRES_504MV | Threshold of the overcurrent protection. 63mV 125mV 187mV 248mV 312mV 374mV 434mV 504mV |
-| [22:20] HS_OCP_BLANKING_Y2 | 15: THRES_2350MV RW 0x0 0: BLK_OFF 1: BLK_250NS 2: BLK_500NS 3: BLK_1000NS                                                    | 2350mV OCP Blanking Time off 0.25us 0.5us 1us                                           |
-| [18:16] HS_OCP_DEGLITCH_Y2 | RW 0x0 0: DEG_OFF 1: DEG_250NS 2: DEG_500NS 3: DEG_1000NS                                                                     | OCP Deglitch Time off 0.25us 0.5us 1us                                                  |
-| LS_OCP_USE_VDS_Y2          | RW 0x0                                                                                                                        |                                                                                         |
-| [15]                       |                                                                                                                               | Switches between shunt and RDSon measurement                                            |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [27:24] HS_OCP_THRES_Y2 | RW 0x0 0: THRES_63MV 1: THRES_125MV 2: THRES_187MV 3: THRES_248MV 4: THRES_312MV 5: THRES_374MV 6: THRES_434MV 7: THRES_504MV | Threshold of the overcurrent protection. 63mV 125mV 187mV 248mV 312mV 374mV 434mV 504mV |
+| [22:20] HS_OCP_BLANKING_Y2 | 15: THRES_2350MV RW 0x0 0: BLK_OFF 1: BLK_250NS 2: BLK_500NS 3: BLK_1000NS | 2350mV OCP Blanking Time off 0.25us 0.5us 1us |
+| [18:16] HS_OCP_DEGLITCH_Y2 | RW 0x0 0: DEG_OFF 1: DEG_250NS 2: DEG_500NS 3: DEG_1000NS | OCP Deglitch Time off 0.25us 0.5us 1us |
+| LS_OCP_USE_VDS_Y2 | RW 0x0 |  |
+| [15] |  | Switches between shunt and RDSon measurement |
 
-| BITS & NAME              | TYPE & RESET                                              | TYPE & RESET                                                                       | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                        |
-|--------------------------|-----------------------------------------------------------|------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [11:8] LS_OCP_THRES_Y2   | RW 0x0 0: THRES_80_63MV 1: 2: 3: 4: 5: 6: 7: 8:           | RW 0x0 0: THRES_80_63MV 1: 2: 3: 4: 5: 6: 7: 8:                                    | Threshold of the low-side overcurrent protection. 80mV (SHUNT), 63mV (VDS) THRES_165_125MV 165mV (SHUNT), 125mV (VDS) THRES_250_187MV 250mV (SHUNT), 187mV (VDS) THRES_330_248MV 330mV (SHUNT), 248mV (VDS) THRES_415_312MV 415mV (SHUNT), 312mV (VDS) THRES_500_374MV 500mV (SHUNT), 374mV (VDS) THRES_582_434MV 582mV (SHUNT), 434mV (VDS) THRES_660_504MV 660mV (SHUNT), 504mV (VDS) THRES_125_705MV 125mV (SHUNT), 705mV (VDS) |
-| [6:4] LS_OCP_BLANKING_Y2 | 15: RW 0: BLK_OFF 1: BLK_250NS 2: BLK_500NS 3: BLK_1000NS | THRES_1000_2350MV 0x0 OCP Blanking                                                 | 1000mV (SHUNT), 2350mV (VDS) Time off 0.25us 0.5us 1us                                                                                                                                                                                                                                                                                                                                                                             |
-| LS_OCP_DEGLITCH_Y2       | DEG_OFF 5: DEG_4000NS 6: DEG_6000NS                       | [2:0] RW 0x0 OCP Deglitch 0: 1: DEG_250NS 2: DEG_500NS 3: DEG_1000NS 4: DEG_2000NS | off 0.25us 0.5us 1us 2us 4us 6us                                                                                                                                                                                                                                                                                                                                                                                                   |
+| BITS & NAME | TYPE & RESET | TYPE & RESET | DESCRIPTION |
+| - | - | - | - |
+| [11:8] LS_OCP_THRES_Y2 | RW 0x0 0: THRES_80_63MV 1: 2: 3: 4: 5: 6: 7: 8: | RW 0x0 0: THRES_80_63MV 1: 2: 3: 4: 5: 6: 7: 8: | Threshold of the low-side overcurrent protection. 80mV (SHUNT), 63mV (VDS) THRES_165_125MV 165mV (SHUNT), 125mV (VDS) THRES_250_187MV 250mV (SHUNT), 187mV (VDS) THRES_330_248MV 330mV (SHUNT), 248mV (VDS) THRES_415_312MV 415mV (SHUNT), 312mV (VDS) THRES_500_374MV 500mV (SHUNT), 374mV (VDS) THRES_582_434MV 582mV (SHUNT), 434mV (VDS) THRES_660_504MV 660mV (SHUNT), 504mV (VDS) THRES_125_705MV 125mV (SHUNT), 705mV (VDS) |
+| [6:4] LS_OCP_BLANKING_Y2 | 15: RW 0: BLK_OFF 1: BLK_250NS 2: BLK_500NS 3: BLK_1000NS | THRES_1000_2350MV 0x0 OCP Blanking | 1000mV (SHUNT), 2350mV (VDS) Time off 0.25us 0.5us 1us |
+| LS_OCP_DEGLITCH_Y2 | DEG_OFF 5: DEG_4000NS 6: DEG_6000NS | [2:0] RW 0x0 OCP Deglitch 0: 1: DEG_250NS 2: DEG_500NS 3: DEG_1000NS 4: DEG_2000NS | off 0.25us 0.5us 1us 2us 4us 6us |
 
 ## 0x1EE, Block 0: MCC\_GDRV\_PROT\_EN
 
 Enables the protection mechanism  for the different fault events, note that the fault needs to be set in MCC\_GDRV\_STATUS\_EN too.
 
-| BITS & NAME         | TYPE & RESET   | DESCRIPTION                                                                                                      |
-|---------------------|----------------|------------------------------------------------------------------------------------------------------------------|
-| [31] VS_UVLO_PROT   | RW 0x0         | Disables the gate driver on VS undervoltage event occurs and the respective MCC_GDRV_STATUS_EN bit is enabled.   |
-| [29] VDRV_UVLO_PROT | RW 0x0         | Disables the gate driver on VDRV undervoltage event occurs and the respective MCC_GDRV_STATUS_EN bit is enabled. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31] VS_UVLO_PROT | RW 0x0 | Disables the gate driver on VS undervoltage event occurs and the respective MCC_GDRV_STATUS_EN bit is enabled. |
+| [29] VDRV_UVLO_PROT | RW 0x0 | Disables the gate driver on VDRV undervoltage event occurs and the respective MCC_GDRV_STATUS_EN bit is enabled. |
 
-| BITS & NAME                    | TYPE & RESET   | DESCRIPTION                                                                                                                              |
-|--------------------------------|----------------|------------------------------------------------------------------------------------------------------------------------------------------|
-| [27] HS_VGS_ON_SHORT_PROT _Y2  | RW 0x0         | Disables the gate driver if a gate short event occurs while the gate is turned on and the respective MCC_GDRV_STATUS_EN bit is enabled.  |
-| [26] HS_VGS_ON_SHORT_PROT _W   | RW 0x0         | Disables the gate driver if a gate short event occurs while the gate is turned on and the respective MCC_GDRV_STATUS_EN bit is enabled.  |
-| [25] HS_VGS_ON_SHORT_PROT _V   | RW 0x0         | Disables the gate driver if a gate short event occurs while the gate is turned on and the respective MCC_GDRV_STATUS_EN bit is enabled.  |
-| [24] HS_VGS_ON_SHORT_PROT _U   | RW 0x0         | Disables the gate driver if a gate short event occurs while the gate is turned on and the respective MCC_GDRV_STATUS_EN bit is enabled.  |
-| [23] HS_VGS_OFF_SHORT_PRO T_Y2 | RW 0x0         | Disables the gate driver if a gate short event occurs while the gate is turned off and the respective MCC_GDRV_STATUS_EN bit is enabled. |
-| [22] HS_VGS_OFF_SHORT_PRO T_W  | RW 0x0         | Disables the gate driver if a gate short event occurs while the gate is turned off and the respective MCC_GDRV_STATUS_EN bit is enabled. |
-| [21] HS_VGS_OFF_SHORT_PRO T_V  | RW 0x0         | Disables the gate driver if a gate short event occurs while the gate is turned off and the respective MCC_GDRV_STATUS_EN bit is enabled. |
-| [20] HS_VGS_OFF_SHORT_PRO T_U  | RW 0x0         | Disables the gate driver if a gate short event occurs while the gate is turned off and the respective MCC_GDRV_STATUS_EN bit is enabled. |
-| [19] HS_SHORT_PROT_Y2          | RW 0x0         | Disables the channel if an overcurrent event occurs and the respective MCC_GDRV_STATUS_EN bit is enabled.                                |
-| [18] HS_SHORT_PROT_W           | RW 0x0         | Disables the channel if an overcurrent event occurs and the respective MCC_GDRV_STATUS_EN bit is enabled.                                |
-| [17] HS_SHORT_PROT_V           | RW 0x0         | Disables the channel if an overcurrent event occurs and the respective MCC_GDRV_STATUS_EN bit is enabled.                                |
-| [16] HS_SHORT_PROT_U           | RW 0x0         | Disables the channel if an overcurrent event occurs and the respective MCC_GDRV_STATUS_EN bit is enabled.                                |
-| [15] BST_UVLO_PROT_Y2          | RW 0x0         | Disables the affected phase if a bootstrap capacitor undervoltage event occurs and the respective MCC_GDRV_STATUS_EN bit is enabled.     |
-| [14] BST_UVLO_PROT_W           | RW 0x0         | Disables the affected phase if a bootstrap capacitor undervoltage event occurs and the respective MCC_GDRV_STATUS_EN bit is enabled.     |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [27] HS_VGS_ON_SHORT_PROT _Y2 | RW 0x0 | Disables the gate driver if a gate short event occurs while the gate is turned on and the respective MCC_GDRV_STATUS_EN bit is enabled. |
+| [26] HS_VGS_ON_SHORT_PROT _W | RW 0x0 | Disables the gate driver if a gate short event occurs while the gate is turned on and the respective MCC_GDRV_STATUS_EN bit is enabled. |
+| [25] HS_VGS_ON_SHORT_PROT _V | RW 0x0 | Disables the gate driver if a gate short event occurs while the gate is turned on and the respective MCC_GDRV_STATUS_EN bit is enabled. |
+| [24] HS_VGS_ON_SHORT_PROT _U | RW 0x0 | Disables the gate driver if a gate short event occurs while the gate is turned on and the respective MCC_GDRV_STATUS_EN bit is enabled. |
+| [23] HS_VGS_OFF_SHORT_PRO T_Y2 | RW 0x0 | Disables the gate driver if a gate short event occurs while the gate is turned off and the respective MCC_GDRV_STATUS_EN bit is enabled. |
+| [22] HS_VGS_OFF_SHORT_PRO T_W | RW 0x0 | Disables the gate driver if a gate short event occurs while the gate is turned off and the respective MCC_GDRV_STATUS_EN bit is enabled. |
+| [21] HS_VGS_OFF_SHORT_PRO T_V | RW 0x0 | Disables the gate driver if a gate short event occurs while the gate is turned off and the respective MCC_GDRV_STATUS_EN bit is enabled. |
+| [20] HS_VGS_OFF_SHORT_PRO T_U | RW 0x0 | Disables the gate driver if a gate short event occurs while the gate is turned off and the respective MCC_GDRV_STATUS_EN bit is enabled. |
+| [19] HS_SHORT_PROT_Y2 | RW 0x0 | Disables the channel if an overcurrent event occurs and the respective MCC_GDRV_STATUS_EN bit is enabled. |
+| [18] HS_SHORT_PROT_W | RW 0x0 | Disables the channel if an overcurrent event occurs and the respective MCC_GDRV_STATUS_EN bit is enabled. |
+| [17] HS_SHORT_PROT_V | RW 0x0 | Disables the channel if an overcurrent event occurs and the respective MCC_GDRV_STATUS_EN bit is enabled. |
+| [16] HS_SHORT_PROT_U | RW 0x0 | Disables the channel if an overcurrent event occurs and the respective MCC_GDRV_STATUS_EN bit is enabled. |
+| [15] BST_UVLO_PROT_Y2 | RW 0x0 | Disables the affected phase if a bootstrap capacitor undervoltage event occurs and the respective MCC_GDRV_STATUS_EN bit is enabled. |
+| [14] BST_UVLO_PROT_W | RW 0x0 | Disables the affected phase if a bootstrap capacitor undervoltage event occurs and the respective MCC_GDRV_STATUS_EN bit is enabled. |
 
-| BITS & NAME                   | TYPE & RESET   | DESCRIPTION                                                                                                                              |
-|-------------------------------|----------------|------------------------------------------------------------------------------------------------------------------------------------------|
-| [13] BST_UVLO_PROT_V          | RW 0x0         | Disables the affected phase if a bootstrap capacitor undervoltage event occurs and the respective MCC_GDRV_STATUS_EN bit is enabled.     |
-| [12] BST_UVLO_PROT_U          | RW 0x0         | Disables the affected phase if a bootstrap capacitor undervoltage event occurs and the respective MCC_GDRV_STATUS_EN bit is enabled.     |
-| [11] LS_VGS_ON_SHORT_PROT_ Y2 | RW 0x0         | Disables the gate driver if a gate short event occurs while the gate is turned on and the respective MCC_GDRV_STATUS_EN bit is enabled.  |
-| [10] LS_VGS_ON_SHORT_PROT_ W  | RW 0x0         | Disables the gate driver if a gate short event occurs while the gate is turned on and the respective MCC_GDRV_STATUS_EN bit is enabled.  |
-| [9] LS_VGS_ON_SHORT_PROT_ V   | RW 0x0         | Disables the gate driver if a gate short event occurs while the gate is turned on and the respective MCC_GDRV_STATUS_EN bit is enabled.  |
-| [8] LS_VGS_ON_SHORT_PROT_ U   | RW 0x0         | Disables the gate driver if a gate short event occurs while the gate is turned on and the respective MCC_GDRV_STATUS_EN bit is enabled.  |
-| [7] LS_VGS_OFF_SHORT_PROT _Y2 | RW 0x0         | Disables the gate driver if a gate short event occurs while the gate is turned off and the respective MCC_GDRV_STATUS_EN bit is enabled. |
-| [6] LS_VGS_OFF_SHORT_PROT _W  | RW 0x0         | Disables the gate driver if a gate short event occurs while the gate is turned off and the respective MCC_GDRV_STATUS_EN bit is enabled. |
-| [5] LS_VGS_OFF_SHORT_PROT _V  | RW 0x0         | Disables the gate driver if a gate short event occurs while the gate is turned off and the respective MCC_GDRV_STATUS_EN bit is enabled. |
-| [4] LS_VGS_OFF_SHORT_PROT _U  | RW 0x0         | Disables the gate driver if a gate short event occurs while the gate is turned off and the respective MCC_GDRV_STATUS_EN bit is enabled. |
-| [3] LS_SHORT_PROT_Y2          | RW 0x0         | Disables the channel if an overcurrent event occurs and the respective MCC_GDRV_STATUS_EN bit is enabled.                                |
-| [2] LS_SHORT_PROT_W           | RW 0x0         | Disables the channel if an overcurrent event occurs and the respective MCC_GDRV_STATUS_EN bit is enabled.                                |
-| [1] LS_SHORT_PROT_V           | RW 0x0         | Disables the channel if an overcurrent event occurs and the respective MCC_GDRV_STATUS_EN bit is enabled.                                |
-| [0] LS_SHORT_PROT_U           | RW 0x0         | Disables the channel if an overcurrent event occurs and the respective MCC_GDRV_STATUS_EN bit is enabled.                                |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [13] BST_UVLO_PROT_V | RW 0x0 | Disables the affected phase if a bootstrap capacitor undervoltage event occurs and the respective MCC_GDRV_STATUS_EN bit is enabled. |
+| [12] BST_UVLO_PROT_U | RW 0x0 | Disables the affected phase if a bootstrap capacitor undervoltage event occurs and the respective MCC_GDRV_STATUS_EN bit is enabled. |
+| [11] LS_VGS_ON_SHORT_PROT_ Y2 | RW 0x0 | Disables the gate driver if a gate short event occurs while the gate is turned on and the respective MCC_GDRV_STATUS_EN bit is enabled. |
+| [10] LS_VGS_ON_SHORT_PROT_ W | RW 0x0 | Disables the gate driver if a gate short event occurs while the gate is turned on and the respective MCC_GDRV_STATUS_EN bit is enabled. |
+| [9] LS_VGS_ON_SHORT_PROT_ V | RW 0x0 | Disables the gate driver if a gate short event occurs while the gate is turned on and the respective MCC_GDRV_STATUS_EN bit is enabled. |
+| [8] LS_VGS_ON_SHORT_PROT_ U | RW 0x0 | Disables the gate driver if a gate short event occurs while the gate is turned on and the respective MCC_GDRV_STATUS_EN bit is enabled. |
+| [7] LS_VGS_OFF_SHORT_PROT _Y2 | RW 0x0 | Disables the gate driver if a gate short event occurs while the gate is turned off and the respective MCC_GDRV_STATUS_EN bit is enabled. |
+| [6] LS_VGS_OFF_SHORT_PROT _W | RW 0x0 | Disables the gate driver if a gate short event occurs while the gate is turned off and the respective MCC_GDRV_STATUS_EN bit is enabled. |
+| [5] LS_VGS_OFF_SHORT_PROT _V | RW 0x0 | Disables the gate driver if a gate short event occurs while the gate is turned off and the respective MCC_GDRV_STATUS_EN bit is enabled. |
+| [4] LS_VGS_OFF_SHORT_PROT _U | RW 0x0 | Disables the gate driver if a gate short event occurs while the gate is turned off and the respective MCC_GDRV_STATUS_EN bit is enabled. |
+| [3] LS_SHORT_PROT_Y2 | RW 0x0 | Disables the channel if an overcurrent event occurs and the respective MCC_GDRV_STATUS_EN bit is enabled. |
+| [2] LS_SHORT_PROT_W | RW 0x0 | Disables the channel if an overcurrent event occurs and the respective MCC_GDRV_STATUS_EN bit is enabled. |
+| [1] LS_SHORT_PROT_V | RW 0x0 | Disables the channel if an overcurrent event occurs and the respective MCC_GDRV_STATUS_EN bit is enabled. |
+| [0] LS_SHORT_PROT_U | RW 0x0 | Disables the channel if an overcurrent event occurs and the respective MCC_GDRV_STATUS_EN bit is enabled. |
 
 ## 0x1EF, Block 0: MCC\_GDRV\_STATUS\_EN
 
 Enables the reporting of the different fault events. Required to be activated to get any feedback of the fault status and enable the internal protections.
 
-| BITS & NAME                  | TYPE & RESET   | DESCRIPTION                                                                                                  |
-|------------------------------|----------------|--------------------------------------------------------------------------------------------------------------|
-| [31] VS_UVLO_EN              | RW 0x1         | If not set, any reporting or action regarding the VS undervoltage event is disabled.                         |
-| [30] VDRV_UVLWRN_EN          | RW 0x1         | If not set, any reporting or action regarding the VDRV undervoltage warning event is disabled.               |
-| [29] VDRV_UVLO_EN            | RW 0x1         | If not set, any reporting or action regarding the VDRV undervoltage event is disabled.                       |
-| [27] HS_VGS_ON_SHORT_EN_Y2   | RW 0x1         | If not set, any reporting or action regarding the gate short event while the gate is turned on is disabled.  |
-| [26] HS_VGS_ON_SHORT_EN_W    | RW 0x1         | If not set, any reporting or action regarding the gate short event while the gate is turned on is disabled.  |
-| [25] HS_VGS_ON_SHORT_EN_V    | RW 0x1         | If not set, any reporting or action regarding the gate short event while the gate is turned on is disabled.  |
-| [24] HS_VGS_ON_SHORT_EN_U    | RW 0x1         | If not set, any reporting or action regarding the gate short event while the gate is turned on is disabled.  |
-| [23] HS_VGS_OFF_SHORT_EN_Y 2 | RW 0x1         | If not set, any reporting or action regarding the gate short event while the gate is turned off is disabled. |
-| [22] HS_VGS_OFF_SHORT_EN_ W  | RW 0x1         | If not set, any reporting or action regarding the gate short event while the gate is turned off is disabled. |
-| [21] HS_VGS_OFF_SHORT_EN_V   | RW 0x1         | If not set, any reporting or action regarding the gate short event while the gate is turned off is disabled. |
-| [20] HS_VGS_OFF_SHORT_EN_U   | RW 0x1         | If not set, any reporting or action regarding the gate short event while the gate is turned off is disabled. |
-| [19] HS_SHORT_EN_Y2          | RW 0x1         | If not set, any reporting or action regarding the overcurrent event is disabled.                             |
-| [18] HS_SHORT_EN_W           | RW 0x1         | If not set, any reporting or action regarding the overcurrent event is disabled.                             |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31] VS_UVLO_EN | RW 0x1 | If not set, any reporting or action regarding the VS undervoltage event is disabled. |
+| [30] VDRV_UVLWRN_EN | RW 0x1 | If not set, any reporting or action regarding the VDRV undervoltage warning event is disabled. |
+| [29] VDRV_UVLO_EN | RW 0x1 | If not set, any reporting or action regarding the VDRV undervoltage event is disabled. |
+| [27] HS_VGS_ON_SHORT_EN_Y2 | RW 0x1 | If not set, any reporting or action regarding the gate short event while the gate is turned on is disabled. |
+| [26] HS_VGS_ON_SHORT_EN_W | RW 0x1 | If not set, any reporting or action regarding the gate short event while the gate is turned on is disabled. |
+| [25] HS_VGS_ON_SHORT_EN_V | RW 0x1 | If not set, any reporting or action regarding the gate short event while the gate is turned on is disabled. |
+| [24] HS_VGS_ON_SHORT_EN_U | RW 0x1 | If not set, any reporting or action regarding the gate short event while the gate is turned on is disabled. |
+| [23] HS_VGS_OFF_SHORT_EN_Y 2 | RW 0x1 | If not set, any reporting or action regarding the gate short event while the gate is turned off is disabled. |
+| [22] HS_VGS_OFF_SHORT_EN_ W | RW 0x1 | If not set, any reporting or action regarding the gate short event while the gate is turned off is disabled. |
+| [21] HS_VGS_OFF_SHORT_EN_V | RW 0x1 | If not set, any reporting or action regarding the gate short event while the gate is turned off is disabled. |
+| [20] HS_VGS_OFF_SHORT_EN_U | RW 0x1 | If not set, any reporting or action regarding the gate short event while the gate is turned off is disabled. |
+| [19] HS_SHORT_EN_Y2 | RW 0x1 | If not set, any reporting or action regarding the overcurrent event is disabled. |
+| [18] HS_SHORT_EN_W | RW 0x1 | If not set, any reporting or action regarding the overcurrent event is disabled. |
 
-| BITS & NAME                 | TYPE & RESET   | DESCRIPTION                                                                                                  |
-|-----------------------------|----------------|--------------------------------------------------------------------------------------------------------------|
-| [17] HS_SHORT_EN_V          | RW 0x1         | If not set, any reporting or action regarding the overcurrent event is disabled.                             |
-| [16] HS_SHORT_EN_U          | RW 0x1         | If not set, any reporting or action regarding the overcurrent event is disabled.                             |
-| [15] BST_UVLO_EN_Y2         | RW 0x1         | If not set, any reporting or action regarding the bootstrap capacitor undervoltage event is disabled.        |
-| [14] BST_UVLO_EN_W          | RW 0x1         | If not set, any reporting or action regarding the bootstrap capacitor undervoltage event is disabled.        |
-| [13] BST_UVLO_EN_V          | RW 0x1         | If not set, any reporting or action regarding the bootstrap capacitor undervoltage event is disabled.        |
-| [12] BST_UVLO_EN_U          | RW 0x1         | If not set, any reporting or action regarding the bootstrap capacitor undervoltage event is disabled.        |
-| [11] LS_VGS_ON_SHORT_EN_Y2  | RW 0x1         | If not set, any reporting or action regarding the gate short event while the gate is turned on is disabled.  |
-| [10] LS_VGS_ON_SHORT_EN_W   | RW 0x1         | If not set, any reporting or action regarding the gate short event while the gate is turned on is disabled.  |
-| [9] LS_VGS_ON_SHORT_EN_V    | RW 0x1         | If not set, any reporting or action regarding the gate short event while the gate is turned on is disabled.  |
-| [8] LS_VGS_ON_SHORT_EN_U    | RW 0x1         | If not set, any reporting or action regarding the gate short event while the gate is turned on is disabled.  |
-| [7] LS_VGS_OFF_SHORT_EN_Y 2 | RW 0x1         | If not set, any reporting or action regarding the gate short event while the gate is turned off is disabled. |
-| [6] LS_VGS_OFF_SHORT_EN_ W  | RW 0x1         | If not set, any reporting or action regarding the gate short event while the gate is turned off is disabled. |
-| [5] LS_VGS_OFF_SHORT_EN_V   | RW 0x1         | If not set, any reporting or action regarding the gate short event while the gate is turned off is disabled. |
-| [4] LS_VGS_OFF_SHORT_EN_U   | RW 0x1         | If not set, any reporting or action regarding the gate short event while the gate is turned off is disabled. |
-| [3] LS_SHORT_EN_Y2          | RW 0x1         | If not set, any reporting or action regarding the overcurrent event is disabled.                             |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [17] HS_SHORT_EN_V | RW 0x1 | If not set, any reporting or action regarding the overcurrent event is disabled. |
+| [16] HS_SHORT_EN_U | RW 0x1 | If not set, any reporting or action regarding the overcurrent event is disabled. |
+| [15] BST_UVLO_EN_Y2 | RW 0x1 | If not set, any reporting or action regarding the bootstrap capacitor undervoltage event is disabled. |
+| [14] BST_UVLO_EN_W | RW 0x1 | If not set, any reporting or action regarding the bootstrap capacitor undervoltage event is disabled. |
+| [13] BST_UVLO_EN_V | RW 0x1 | If not set, any reporting or action regarding the bootstrap capacitor undervoltage event is disabled. |
+| [12] BST_UVLO_EN_U | RW 0x1 | If not set, any reporting or action regarding the bootstrap capacitor undervoltage event is disabled. |
+| [11] LS_VGS_ON_SHORT_EN_Y2 | RW 0x1 | If not set, any reporting or action regarding the gate short event while the gate is turned on is disabled. |
+| [10] LS_VGS_ON_SHORT_EN_W | RW 0x1 | If not set, any reporting or action regarding the gate short event while the gate is turned on is disabled. |
+| [9] LS_VGS_ON_SHORT_EN_V | RW 0x1 | If not set, any reporting or action regarding the gate short event while the gate is turned on is disabled. |
+| [8] LS_VGS_ON_SHORT_EN_U | RW 0x1 | If not set, any reporting or action regarding the gate short event while the gate is turned on is disabled. |
+| [7] LS_VGS_OFF_SHORT_EN_Y 2 | RW 0x1 | If not set, any reporting or action regarding the gate short event while the gate is turned off is disabled. |
+| [6] LS_VGS_OFF_SHORT_EN_ W | RW 0x1 | If not set, any reporting or action regarding the gate short event while the gate is turned off is disabled. |
+| [5] LS_VGS_OFF_SHORT_EN_V | RW 0x1 | If not set, any reporting or action regarding the gate short event while the gate is turned off is disabled. |
+| [4] LS_VGS_OFF_SHORT_EN_U | RW 0x1 | If not set, any reporting or action regarding the gate short event while the gate is turned off is disabled. |
+| [3] LS_SHORT_EN_Y2 | RW 0x1 | If not set, any reporting or action regarding the overcurrent event is disabled. |
 
-| BITS & NAME       | TYPE & RESET   | DESCRIPTION                                                                      |
-|-------------------|----------------|----------------------------------------------------------------------------------|
-| [2] LS_SHORT_EN_W | RW 0x1         | If not set, any reporting or action regarding the overcurrent event is disabled. |
-| [1] LS_SHORT_EN_V | RW 0x1         | If not set, any reporting or action regarding the overcurrent event is disabled. |
-| [0] LS_SHORT_EN_U | RW 0x1         | If not set, any reporting or action regarding the overcurrent event is disabled. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [2] LS_SHORT_EN_W | RW 0x1 | If not set, any reporting or action regarding the overcurrent event is disabled. |
+| [1] LS_SHORT_EN_V | RW 0x1 | If not set, any reporting or action regarding the overcurrent event is disabled. |
+| [0] LS_SHORT_EN_U | RW 0x1 | If not set, any reporting or action regarding the overcurrent event is disabled. |
 
 ## 0x1F0, Block 0: MCC\_GDRV\_STATUS
 
 Contains the status of the different fault events.
 
-| BITS & NAME              | TYPE & RESET   | DESCRIPTION                                                     |
-|--------------------------|----------------|-----------------------------------------------------------------|
-| [31] VS_UVLO             | RW, W1C 0x0    | Undervoltage condition of VS (supply voltage)                   |
-| [30] VDRV_UVLWRN         | RW, W1C 0x0    | Low voltage warning condition of VDRV (gatedrive voltage)       |
-| [29] VDRV_UVLO           | RW, W1C 0x0    | Undervoltage condition of VDRV (gatedrive voltage)              |
-| [27] HS_VGS_ON_SHORT_Y2  | RW, W1C 0x0    | Status of the gate short detection while the gate is turned on  |
-| [26] HS_VGS_ON_SHORT_W   | RW, W1C 0x0    | Status of the gate short detection while the gate is turned on  |
-| [25] HS_VGS_ON_SHORT_V   | RW, W1C 0x0    | Status of the gate short detection while the gate is turned on  |
-| [24] HS_VGS_ON_SHORT_U   | RW, W1C 0x0    | Status of the gate short detection while the gate is turned on  |
-| [23] HS_VGS_OFF_SHORT_Y2 | RW, W1C 0x0    | Status of the gate short detection while the gate is turned off |
-| [22] HS_VGS_OFF_SHORT_W  | RW, W1C 0x0    | Status of the gate short detection while the gate is turned off |
-| [21] HS_VGS_OFF_SHORT_V  | RW, W1C 0x0    | Status of the gate short detection while the gate is turned off |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31] VS_UVLO | RW, W1C 0x0 | Undervoltage condition of VS (supply voltage) |
+| [30] VDRV_UVLWRN | RW, W1C 0x0 | Low voltage warning condition of VDRV (gatedrive voltage) |
+| [29] VDRV_UVLO | RW, W1C 0x0 | Undervoltage condition of VDRV (gatedrive voltage) |
+| [27] HS_VGS_ON_SHORT_Y2 | RW, W1C 0x0 | Status of the gate short detection while the gate is turned on |
+| [26] HS_VGS_ON_SHORT_W | RW, W1C 0x0 | Status of the gate short detection while the gate is turned on |
+| [25] HS_VGS_ON_SHORT_V | RW, W1C 0x0 | Status of the gate short detection while the gate is turned on |
+| [24] HS_VGS_ON_SHORT_U | RW, W1C 0x0 | Status of the gate short detection while the gate is turned on |
+| [23] HS_VGS_OFF_SHORT_Y2 | RW, W1C 0x0 | Status of the gate short detection while the gate is turned off |
+| [22] HS_VGS_OFF_SHORT_W | RW, W1C 0x0 | Status of the gate short detection while the gate is turned off |
+| [21] HS_VGS_OFF_SHORT_V | RW, W1C 0x0 | Status of the gate short detection while the gate is turned off |
 
-| BITS & NAME             | TYPE & RESET   | DESCRIPTION                                                     |
-|-------------------------|----------------|-----------------------------------------------------------------|
-| [20] HS_VGS_OFF_SHORT_U | RW, W1C 0x0    | Status of the gate short detection while the gate is turned off |
-| [19] HS_SHORT_Y2        | RW, W1C 0x0    | Status of the overcurrent protection                            |
-| [18] HS_SHORT_W         | RW, W1C 0x0    | Status of the overcurrent protection                            |
-| [17] HS_SHORT_V         | RW, W1C 0x0    | Status of the overcurrent protection                            |
-| [16] HS_SHORT_U         | RW, W1C 0x0    | Status of the overcurrent protection                            |
-| [15] BST_UVLO_Y2        | RW, W1C 0x0    | Undervoltage condition of the bootstrap cap on phase Y2         |
-| [14] BST_UVLO_W         | RW, W1C 0x0    | Undervoltage condition of the bootstrap cap on phaseW           |
-| [13] BST_UVLO_V         | RW, W1C 0x0    | Undervoltage condition of the bootstrap cap on phase V          |
-| [12] BST_UVLO_U         | RW, W1C 0x0    | Undervoltage condition of the bootstrap cap on phase U          |
-| [11] LS_VGS_ON_SHORT_Y2 | RW, W1C 0x0    | Status of the gate short detection while the gate is turned on  |
-| [10] LS_VGS_ON_SHORT_W  | RW, W1C 0x0    | Status of the gate short detection while the gate is turned on  |
-| [9] LS_VGS_ON_SHORT_V   | RW, W1C 0x0    | Status of the gate short detection while the gate is turned on  |
-| [8] LS_VGS_ON_SHORT_U   | RW, W1C 0x0    | Status of the gate short detection while the gate is turned on  |
-| [7] LS_VGS_OFF_SHORT_Y2 | RW, W1C 0x0    | Status of the gate short detection while the gate is turned off |
-| [6] LS_VGS_OFF_SHORT_W  | RW, W1C 0x0    | Status of the gate short detection while the gate is turned off |
-| [5] LS_VGS_OFF_SHORT_V  | RW, W1C 0x0    | Status of the gate short detection while the gate is turned off |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [20] HS_VGS_OFF_SHORT_U | RW, W1C 0x0 | Status of the gate short detection while the gate is turned off |
+| [19] HS_SHORT_Y2 | RW, W1C 0x0 | Status of the overcurrent protection |
+| [18] HS_SHORT_W | RW, W1C 0x0 | Status of the overcurrent protection |
+| [17] HS_SHORT_V | RW, W1C 0x0 | Status of the overcurrent protection |
+| [16] HS_SHORT_U | RW, W1C 0x0 | Status of the overcurrent protection |
+| [15] BST_UVLO_Y2 | RW, W1C 0x0 | Undervoltage condition of the bootstrap cap on phase Y2 |
+| [14] BST_UVLO_W | RW, W1C 0x0 | Undervoltage condition of the bootstrap cap on phaseW |
+| [13] BST_UVLO_V | RW, W1C 0x0 | Undervoltage condition of the bootstrap cap on phase V |
+| [12] BST_UVLO_U | RW, W1C 0x0 | Undervoltage condition of the bootstrap cap on phase U |
+| [11] LS_VGS_ON_SHORT_Y2 | RW, W1C 0x0 | Status of the gate short detection while the gate is turned on |
+| [10] LS_VGS_ON_SHORT_W | RW, W1C 0x0 | Status of the gate short detection while the gate is turned on |
+| [9] LS_VGS_ON_SHORT_V | RW, W1C 0x0 | Status of the gate short detection while the gate is turned on |
+| [8] LS_VGS_ON_SHORT_U | RW, W1C 0x0 | Status of the gate short detection while the gate is turned on |
+| [7] LS_VGS_OFF_SHORT_Y2 | RW, W1C 0x0 | Status of the gate short detection while the gate is turned off |
+| [6] LS_VGS_OFF_SHORT_W | RW, W1C 0x0 | Status of the gate short detection while the gate is turned off |
+| [5] LS_VGS_OFF_SHORT_V | RW, W1C 0x0 | Status of the gate short detection while the gate is turned off |
 
-| BITS & NAME            | TYPE & RESET   | DESCRIPTION                                                     |
-|------------------------|----------------|-----------------------------------------------------------------|
-| [4] LS_VGS_OFF_SHORT_U | RW, W1C 0x0    | Status of the gate short detection while the gate is turned off |
-| [3] LS_SHORT_Y2        | RW, W1C 0x0    | Status of the overcurrent protection                            |
-| [2] LS_SHORT_W         | RW, W1C 0x0    | Status of the overcurrent protection                            |
-| [1] LS_SHORT_V         | RW, W1C 0x0    | Status of the overcurrent protection                            |
-| [0] LS_SHORT_U         | RW, W1C 0x0    | Status of the overcurrent protection                            |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [4] LS_VGS_OFF_SHORT_U | RW, W1C 0x0 | Status of the gate short detection while the gate is turned off |
+| [3] LS_SHORT_Y2 | RW, W1C 0x0 | Status of the overcurrent protection |
+| [2] LS_SHORT_W | RW, W1C 0x0 | Status of the overcurrent protection |
+| [1] LS_SHORT_V | RW, W1C 0x0 | Status of the overcurrent protection |
+| [0] LS_SHORT_U | RW, W1C 0x0 | Status of the overcurrent protection |
 
 ## 0x1F1, Block 0: MCC\_GDRV\_FAULT
 
 Contains the status of the different fault events.
 
-| BITS & NAME             | TYPE & RESET   | DESCRIPTION                                                                                                                                                                                                     |
-|-------------------------|----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [31] VS_UVLO_STS        | R 0x0          | Undervoltage condition of VS (supply voltage)                                                                                                                                                                   |
-| [30] VDRV_UVLWRN_STS    | R 0x0          | Low voltage warning condition of VDRV (gatedrive voltage)                                                                                                                                                       |
-| [29] VDRV_UVLO_STS      | R 0x0          | Undervoltage condition of VDRV (gatedrive voltage)                                                                                                                                                              |
-| [19] HS_FAULT_ACTIVE_Y2 | RW, W1C 0x0    | Set if any fault occured on the phase that triggered the hardware protection, clear to resume normal operation. Make sure to clear both HS_FAULT_ACTIVE and LS_FAULT_ACTIVE simultaneously to resume operation. |
-| [18] HS_FAULT_ACTIVE_W  | RW, W1C 0x0    | Set if any fault occured on the phase that triggered the hardware protection, clear to resume normal operation. Make sure to clear both HS_FAULT_ACTIVE and LS_FAULT_ACTIVE simultaneously to resume operation. |
-| [17] HS_FAULT_ACTIVE_V  | RW, W1C 0x0    | Set if any fault occured on the phase that triggered the hardware protection, clear to resume normal operation. Make sure to clear both HS_FAULT_ACTIVE and LS_FAULT_ACTIVE simultaneously to resume operation. |
-| [16] HS_FAULT_ACTIVE_U  | RW, W1C 0x0    | Set if any fault occured on the phase that triggered the hardware protection, clear to resume normal operation. Make sure to clear both HS_FAULT_ACTIVE and LS_FAULT_ACTIVE simultaneously to resume operation. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31] VS_UVLO_STS | R 0x0 | Undervoltage condition of VS (supply voltage) |
+| [30] VDRV_UVLWRN_STS | R 0x0 | Low voltage warning condition of VDRV (gatedrive voltage) |
+| [29] VDRV_UVLO_STS | R 0x0 | Undervoltage condition of VDRV (gatedrive voltage) |
+| [19] HS_FAULT_ACTIVE_Y2 | RW, W1C 0x0 | Set if any fault occured on the phase that triggered the hardware protection, clear to resume normal operation. Make sure to clear both HS_FAULT_ACTIVE and LS_FAULT_ACTIVE simultaneously to resume operation. |
+| [18] HS_FAULT_ACTIVE_W | RW, W1C 0x0 | Set if any fault occured on the phase that triggered the hardware protection, clear to resume normal operation. Make sure to clear both HS_FAULT_ACTIVE and LS_FAULT_ACTIVE simultaneously to resume operation. |
+| [17] HS_FAULT_ACTIVE_V | RW, W1C 0x0 | Set if any fault occured on the phase that triggered the hardware protection, clear to resume normal operation. Make sure to clear both HS_FAULT_ACTIVE and LS_FAULT_ACTIVE simultaneously to resume operation. |
+| [16] HS_FAULT_ACTIVE_U | RW, W1C 0x0 | Set if any fault occured on the phase that triggered the hardware protection, clear to resume normal operation. Make sure to clear both HS_FAULT_ACTIVE and LS_FAULT_ACTIVE simultaneously to resume operation. |
 
-| BITS & NAME            | TYPE & RESET   | DESCRIPTION                                                                                                                                                                                                      |
-|------------------------|----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [15] BST_UVLO_STS_Y2   | R 0x0          | Undervoltage condition of the bootstrap cap on phase Y2                                                                                                                                                          |
-| [14] BST_UVLO_STS_W    | R 0x0          | Undervoltage condition of the bootstrap cap on phaseW                                                                                                                                                            |
-| [13] BST_UVLO_STS_V    | R 0x0          | Undervoltage condition of the bootstrap cap on phase V                                                                                                                                                           |
-| [12] BST_UVLO_STS_U    | R 0x0          | Undervoltage condition of the bootstrap cap on phase U                                                                                                                                                           |
-| [3] LS_FAULT_ACTIVE_Y2 | RW, W1C 0x0    | Set if any fault occurred on the phase that triggered the hardware protection, clear to resume normal operation. Make sure to clear both HS_FAULT_ACTIVE and LS_FAULT_ACTIVE simultaneously to resume operation. |
-| [2] LS_FAULT_ACTIVE_W  | RW, W1C 0x0    | Set if any fault occurred on the phase that triggered the hardware protection, clear to resume normal operation. Make sure to clear both HS_FAULT_ACTIVE and LS_FAULT_ACTIVE simultaneously to resume operation. |
-| [1] LS_FAULT_ACTIVE_V  | RW, W1C 0x0    | Set if any fault occurred on the phase that triggered the hardware protection, clear to resume normal operation. Make sure to clear both HS_FAULT_ACTIVE and LS_FAULT_ACTIVE simultaneously to resume operation. |
-| [0] LS_FAULT_ACTIVE_U  | RW, W1C 0x0    | Set if any fault occurred on the phase that triggered the hardware protection, clear to resume normal operation. Make sure to clear both HS_FAULT_ACTIVE and LS_FAULT_ACTIVE simultaneously to resume operation. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [15] BST_UVLO_STS_Y2 | R 0x0 | Undervoltage condition of the bootstrap cap on phase Y2 |
+| [14] BST_UVLO_STS_W | R 0x0 | Undervoltage condition of the bootstrap cap on phaseW |
+| [13] BST_UVLO_STS_V | R 0x0 | Undervoltage condition of the bootstrap cap on phase V |
+| [12] BST_UVLO_STS_U | R 0x0 | Undervoltage condition of the bootstrap cap on phase U |
+| [3] LS_FAULT_ACTIVE_Y2 | RW, W1C 0x0 | Set if any fault occurred on the phase that triggered the hardware protection, clear to resume normal operation. Make sure to clear both HS_FAULT_ACTIVE and LS_FAULT_ACTIVE simultaneously to resume operation. |
+| [2] LS_FAULT_ACTIVE_W | RW, W1C 0x0 | Set if any fault occurred on the phase that triggered the hardware protection, clear to resume normal operation. Make sure to clear both HS_FAULT_ACTIVE and LS_FAULT_ACTIVE simultaneously to resume operation. |
+| [1] LS_FAULT_ACTIVE_V | RW, W1C 0x0 | Set if any fault occurred on the phase that triggered the hardware protection, clear to resume normal operation. Make sure to clear both HS_FAULT_ACTIVE and LS_FAULT_ACTIVE simultaneously to resume operation. |
+| [0] LS_FAULT_ACTIVE_U | RW, W1C 0x0 | Set if any fault occurred on the phase that triggered the hardware protection, clear to resume normal operation. Make sure to clear both HS_FAULT_ACTIVE and LS_FAULT_ACTIVE simultaneously to resume operation. |
 
 ## 0x200, Block 0: MCC\_ADC\_I1\_I0\_EXT
 
 External writable ADC value for phase I1, I0
 
-| BITS & NAME   | TYPE & RESET      | DESCRIPTION                              |
-|---------------|-------------------|------------------------------------------|
-| [31:16] I1    | RW, signed 0x0000 | External writable ADC value for phase I1 |
-| [15:0] I0     | RW, signed 0x0000 | External writable ADC value for phase I0 |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] I1 | RW, signed 0x0000 | External writable ADC value for phase I1 |
+| [15:0] I0 | RW, signed 0x0000 | External writable ADC value for phase I0 |
 
 ## 0x201, Block 0: MCC\_ADC\_I2\_EXT
 
 External writable ADC value for phase I2. Note that depending on the selection in register MCC\_ADC\_I\_GEN\_CONFIG -&gt; TRIGGER\_SELECT, writing to this register may not trigger a new processing of the ADC data. So when updating all three external ADC values, it is recommended to update this register first.
 
-| BITS & NAME   | TYPE & RESET      | DESCRIPTION                              |
-|---------------|-------------------|------------------------------------------|
-| [15:0] I2     | RW, signed 0x0000 | External writable ADC value for phase I2 |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [15:0] I2 | RW, signed 0x0000 | External writable ADC value for phase I2 |
 
 ## 0x202, Block 0: MCC\_PWM\_VX2\_UX1\_EXT
 
 External writable PWM value.
 
-| BITS & NAME   | TYPE & RESET        | DESCRIPTION                                |
-|---------------|---------------------|--------------------------------------------|
-| [31:16] VX2   | RW, unsigned 0x0000 | External writable PWM value for phase VX2. |
-| [15:0] UX1    | RW, unsigned 0x0000 | External writable PWM value for phase UX1. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] VX2 | RW, unsigned 0x0000 | External writable PWM value for phase VX2. |
+| [15:0] UX1 | RW, unsigned 0x0000 | External writable PWM value for phase UX1. |
 
 ## 0x203, Block 0: MCC\_PWM\_Y2\_WY1\_EXT
 
 External writable PWM value.
 
-| BITS & NAME   | TYPE & RESET        | DESCRIPTION                                |
-|---------------|---------------------|--------------------------------------------|
-| [31:16] Y2    | RW, unsigned 0x0000 | External writable PWM value for phase Y2.  |
-| [15:0] WY1    | RW, unsigned 0x0000 | External writable PWM value for phase WY1. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] Y2 | RW, unsigned 0x0000 | External writable PWM value for phase Y2. |
+| [15:0] WY1 | RW, unsigned 0x0000 | External writable PWM value for phase WY1. |
 
 ## 0x204, Block 0: MCC\_PWM\_EXT\_Y2\_ALT
 
 External writable PWM compare value for phase Y2\_ALT.
 
-| BITS & NAME           | TYPE & RESET        | DESCRIPTION                                                                                                                                                                        |
-|-----------------------|---------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [15:0] PWM_EXT_Y2_ALT | RW, unsigned 0x0000 | Duty cycle to be used in independent Y2 mode. This is not scaled to the PWM_MAXCNT value and therefore needs to be set accordingly. Duty cycle = PWM_EXT_Y2_ALT / (PWM_MAXCNT + 1) |
 
 ## 0x205, Block 0: MCC\_VOLTAGE\_EXT
 
 External writable parameter for open-loop voltage control mode, useful during system setup.
 
-| BITS & NAME   | TYPE & RESET      | DESCRIPTION                    |
-|---------------|-------------------|--------------------------------|
-| [31:16] UQ    | RW, signed 0x0000 | U_Q component in Voltage mode. |
-| [15:0] UD     | RW, signed 0x0000 | U_D component in Voltage mode. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31:16] UQ | RW, signed 0x0000 | U_Q component in Voltage mode. |
+| [15:0] UD | RW, signed 0x0000 | U_D component in Voltage mode. |
 
 ## 0x206, Block 0: MCC\_PHI\_EXT
 
 Angle phi\_e\_ext and phi\_m\_ext for external writing into this register.
 
-| BITS & NAME       | TYPE & RESET      | DESCRIPTION                         |
-|-------------------|-------------------|-------------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:16] PHI_M_EXT | RW, signed 0x0000 | Angle phi_m_ext for external input. |
-| [15:0] PHI_E_EXT  | RW, signed 0x0000 | Angle phi_e_ext for external input. |
+| [15:0] PHI_E_EXT | RW, signed 0x0000 | Angle phi_e_ext for external input. |
 
 ## 0x208, Block 0: MCC\_VELOCITY\_EXT
 
 Actual velocity for external override.
 
-| BITS & NAME         | TYPE & RESET          | DESCRIPTION                      |
-|---------------------|-----------------------|----------------------------------|
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
 | [31:0] VELOCITY_EXT | RW, signed 0x00000000 | Actual velocity for SW override. |
 
 ## 0x008, Block 2: FAULT\_STS
 
 General system status flags. Bits are set and cleared automatically.
 
-| BITS & NAME     | TYPE & RESET   | DESCRIPTION                             |
-|-----------------|----------------|-----------------------------------------|
-| [12] LDO2_READY | R 0x0          | LDO2 (V_EXT2) has completed soft-start. |
-| [11] LDO1_READY | R 0x0          | LDO1 (V_EXT1) has completed soft-start. |
-| [10] VCCIO_UVLO | R 0x0          | VCCIO Undervoltage.                     |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [12] LDO2_READY | R 0x0 | LDO2 (V_EXT2) has completed soft-start. |
+| [11] LDO1_READY | R 0x0 | LDO1 (V_EXT1) has completed soft-start. |
+| [10] VCCIO_UVLO | R 0x0 | VCCIO Undervoltage. |
 
-| BITS & NAME       | TYPE & RESET   | DESCRIPTION                                  |
-|-------------------|----------------|----------------------------------------------|
-| [9] VDDA_UVLO     | R 0x0          | VDDA Undervoltage.                           |
-| [8] VDD_UVLO      | R 0x0          | VDD Undervoltage.                            |
-| [7] VSA_UVLO      | R 0x0          | VSA Undervoltage.                            |
-| [6] CHGP_SHORT    | R 0x0          | VDRV charge pump short status.               |
-| [5] CHGP_OK       | R 0x0          | VDRV charge pump power-up is currently okay. |
-| [4] LDOEXT2_SHORT | R 0x0          | LDO2 (V_EXT2) is shorted.                    |
-| [3] LDOEXT1_SHORT | R 0x0          | LDO1 (V_EXT1) is shorted.                    |
-| [2] LDOEXT_TSD    | R 0x0          | LDO thermal shutdown status.                 |
-| [1] BCK_SHORT     | R 0x0          | VBUCK shorted.                               |
-| [0] BCK_UVLO      | R 0x0          | VBUCK Undervoltage.                          |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [9] VDDA_UVLO | R 0x0 | VDDA Undervoltage. |
+| [8] VDD_UVLO | R 0x0 | VDD Undervoltage. |
+| [7] VSA_UVLO | R 0x0 | VSA Undervoltage. |
+| [6] CHGP_SHORT | R 0x0 | VDRV charge pump short status. |
+| [5] CHGP_OK | R 0x0 | VDRV charge pump power-up is currently okay. |
+| [4] LDOEXT2_SHORT | R 0x0 | LDO2 (V_EXT2) is shorted. |
+| [3] LDOEXT1_SHORT | R 0x0 | LDO1 (V_EXT1) is shorted. |
+| [2] LDOEXT_TSD | R 0x0 | LDO thermal shutdown status. |
+| [1] BCK_SHORT | R 0x0 | VBUCK shorted. |
+| [0] BCK_UVLO | R 0x0 | VBUCK Undervoltage. |
 
 ## 0x009, Block 2: FAULT\_R\_INT
 
 General system status flags. Bits are set automatically if corresponding bit in FAULT\_STS is set. Each bit must be cleared manually.
 
-| BITS & NAME            | TYPE & RESET   | DESCRIPTION                                       |
-|------------------------|----------------|---------------------------------------------------|
-| [15] UC_FAULT          | RW 0x0         | Force fault pin assertion.                        |
-| [12] LDO2_READY_RE_LTC | RW, W1C 0x0    | LDO2READY latched bit. Write 1 to clear this bit. |
-| [11] LDO1_READY_RE_LTC | RW, W1C 0x0    | LDO1READY latched bit. Write 1 to clear this bit. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [15] UC_FAULT | RW 0x0 | Force fault pin assertion. |
+| [12] LDO2_READY_RE_LTC | RW, W1C 0x0 | LDO2READY latched bit. Write 1 to clear this bit. |
+| [11] LDO1_READY_RE_LTC | RW, W1C 0x0 | LDO1READY latched bit. Write 1 to clear this bit. |
 
-| BITS & NAME           | TYPE & RESET   | DESCRIPTION                                                                                                                                                                                                                                              |
-|-----------------------|----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [10] VCCIO_UVLO_LTC   | RW, W1C 0x0    | VCCIO_UVLO latched bit. Write 1 to clear this bit.                                                                                                                                                                                                       |
-| [9] VDDA_UVLO_LTC     | RW, W1C 0x0    | VDDA_UVLO latched bit. Write 1 to clear this bit.                                                                                                                                                                                                        |
-| [8] VDD_UVLO_LTC      | RW, W1C 0x0    | VDD_UVLO latched bit. Write 1 to clear this bit.                                                                                                                                                                                                         |
-| [7] VSA_UVLO_LTC      | RW, W1C 0x0    | VSA_UVLO latched bit. Write 1 to clear this bit.                                                                                                                                                                                                         |
-| [6] CHGP_SHORT_LTC    | RW, W1C 0x0    | CHGP_SHORT latched bit. Write 1 to clear this bit. The VDRV charge pump does not turn off because of a short, but rather it enters current limitation. However, once the charge pump is turned off, the bit has to be zero in order to turn it on again. |
-| [5] CHGP_OK_LTC       | RW, W1C 0x0    | CHGP_OK latched bit. Write 1 to clear this bit.                                                                                                                                                                                                          |
-| [4] LDOEXT2_SHORT_LTC | RW, W1C 0x0    | LDO2EXT_SHORT latched bit. Write 1 to clear this bit.                                                                                                                                                                                                    |
-| [3] LDOEXT1_SHORT_LTC | RW, W1C 0x0    | LDO1EXT_SHORT latched bit. Write 1 to clear this bit.                                                                                                                                                                                                    |
-| [2] LDOEXT_TSD_LTC    | RW, W1C 0x0    | LDOEXT_TSD latched bit. Write 1 to clear this bit.                                                                                                                                                                                                       |
-| [1] BCK_SHORT_RE_LTC  | RW, W1C 0x0    | BUCK_SHORT latched bit. Write 1 to clear this bit.                                                                                                                                                                                                       |
-| [0] BCK_UVLO_LTC      | RW, W1C 0x0    | BUCK_UVLO latched bit. Write 1 to clear this bit.                                                                                                                                                                                                        |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [10] VCCIO_UVLO_LTC | RW, W1C 0x0 | VCCIO_UVLO latched bit. Write 1 to clear this bit. |
+| [9] VDDA_UVLO_LTC | RW, W1C 0x0 | VDDA_UVLO latched bit. Write 1 to clear this bit. |
+| [8] VDD_UVLO_LTC | RW, W1C 0x0 | VDD_UVLO latched bit. Write 1 to clear this bit. |
+| [7] VSA_UVLO_LTC | RW, W1C 0x0 | VSA_UVLO latched bit. Write 1 to clear this bit. |
+| [6] CHGP_SHORT_LTC | RW, W1C 0x0 | CHGP_SHORT latched bit. Write 1 to clear this bit. The VDRV charge pump does not turn off because of a short, but rather it enters current limitation. However, once the charge pump is turned off, the bit has to be zero in order to turn it on again. |
+| [5] CHGP_OK_LTC | RW, W1C 0x0 | CHGP_OK latched bit. Write 1 to clear this bit. |
+| [4] LDOEXT2_SHORT_LTC | RW, W1C 0x0 | LDO2EXT_SHORT latched bit. Write 1 to clear this bit. |
+| [3] LDOEXT1_SHORT_LTC | RW, W1C 0x0 | LDO1EXT_SHORT latched bit. Write 1 to clear this bit. |
+| [2] LDOEXT_TSD_LTC | RW, W1C 0x0 | LDOEXT_TSD latched bit. Write 1 to clear this bit. |
+| [1] BCK_SHORT_RE_LTC | RW, W1C 0x0 | BUCK_SHORT latched bit. Write 1 to clear this bit. |
+| [0] BCK_UVLO_LTC | RW, W1C 0x0 | BUCK_UVLO latched bit. Write 1 to clear this bit. |
 
 ## 0x00A, Block 2: FAULT\_R\_ENA\_F
 
 Mask for register FAULT\_R\_INT. If any bit in this mask register is set and the corresponding flag in the FAULT\_R\_INT register is also set, the status can be seen at the FAULTN pin.
 
-| BITS & NAME              | TYPE & RESET   | DESCRIPTION                            |
-|--------------------------|----------------|----------------------------------------|
-| [12] LDO2_READY_RE_ENA_F | RW 0x0         | LDO2_READY_LTC mask bit for fault pin. |
-| [11] LDO1_READY_RE_ENA_F | RW 0x0         | LDO1_READY_LTC mask bit for fault pin. |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [12] LDO2_READY_RE_ENA_F | RW 0x0 | LDO2_READY_LTC mask bit for fault pin. |
+| [11] LDO1_READY_RE_ENA_F | RW 0x0 | LDO1_READY_LTC mask bit for fault pin. |
 
-| BITS & NAME             | TYPE & RESET   | DESCRIPTION                                         |
-|-------------------------|----------------|-----------------------------------------------------|
-| [10] VCCIO_UVLO_ENA_F   | RW 0x1         | VCCIO_UVLO_LTC mask bit for fault pin.              |
-| [9] VDDA_UVLO_ENA_F     | RW 0x1         | VDDA_UVLO_LTC mask bit for fault pin.               |
-| [8] VDD_UVLO_ENA_F      | RW 0x1         | VDD_UVLO_LTC mask bit for fault pin.                |
-| [7] VSA_UVLO_ENA_F      | RW 0x1         | VSA_UVLO_LTC mask bit for fault pin.                |
-| [6] CHGP_SHORT_ENA_F    | RW 0x0         | CHGP_SHORT_LTC mask bit for fault pin.              |
-| [5] CHGP_OK_ENA_F       | RW 0x0         | CHGP_OK_LTC mask bit for fault pin.                 |
-| [4] LDOEXT2_SHORT_ENA_F | RW 0x0         | LDO2EXT_SHORT_LTC mask bit for fault pin.           |
-| [3] LDOEXT1_SHORT_ENA_F | RW 0x0         | LDO1EXT_SHORT_LTC mask bit for fault pin.           |
-| [2] LDOEXT_TSD_ENA_F    | RW 0x0         | LDOEXT_LTC thermal shutdown mask bit for fault pin. |
-| [1] BCK_SHORT_RE_ENA_F  | RW 0x1         | BUCK_SHORT mask bit for fault pin.                  |
-| [0] BCK_UVLO_ENA_F      | RW 0x1         | BUCK_UVLO mask bit for fault pin.                   |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [10] VCCIO_UVLO_ENA_F | RW 0x1 | VCCIO_UVLO_LTC mask bit for fault pin. |
+| [9] VDDA_UVLO_ENA_F | RW 0x1 | VDDA_UVLO_LTC mask bit for fault pin. |
+| [8] VDD_UVLO_ENA_F | RW 0x1 | VDD_UVLO_LTC mask bit for fault pin. |
+| [7] VSA_UVLO_ENA_F | RW 0x1 | VSA_UVLO_LTC mask bit for fault pin. |
+| [6] CHGP_SHORT_ENA_F | RW 0x0 | CHGP_SHORT_LTC mask bit for fault pin. |
+| [5] CHGP_OK_ENA_F | RW 0x0 | CHGP_OK_LTC mask bit for fault pin. |
+| [4] LDOEXT2_SHORT_ENA_F | RW 0x0 | LDO2EXT_SHORT_LTC mask bit for fault pin. |
+| [3] LDOEXT1_SHORT_ENA_F | RW 0x0 | LDO1EXT_SHORT_LTC mask bit for fault pin. |
+| [2] LDOEXT_TSD_ENA_F | RW 0x0 | LDOEXT_LTC thermal shutdown mask bit for fault pin. |
+| [1] BCK_SHORT_RE_ENA_F | RW 0x1 | BUCK_SHORT mask bit for fault pin. |
+| [0] BCK_UVLO_ENA_F | RW 0x1 | BUCK_UVLO mask bit for fault pin. |
 
 ## 0x001, Block 1: ADC\_SRC\_CONFIG
 
 ADC sources config
 
-| BITS & NAME           | TYPE & RESET                      | DESCRIPTION                                                                                                                                                                                                   |
-|-----------------------|-----------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [31] ADC3_MUX2_DETOUR | RW 0x1                            | MUX2 measurement is skipped for a second MUX1 measurement (AIN3 value) during one PWMperiod in the ADC3 acquisition sequence. Sequence position of this second measurement is still defined by ADC3_MUX2 _CFG |
-| [31] ADC3_MUX2_DETOUR | 0: NO_CHANGE 1: ADC3_MUX2_DETOU R | no changes MUX2 measurement is skipped for a second MUX1 (AIN3) measurement                                                                                                                                   |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [31] ADC3_MUX2_DETOUR | RW 0x1 | MUX2 measurement is skipped for a second MUX1 measurement (AIN3 value) during one PWMperiod in the ADC3 acquisition sequence. Sequence position of this second measurement is still defined by ADC3_MUX2 _CFG |
+| [31] ADC3_MUX2_DETOUR | 0: NO_CHANGE 1: ADC3_MUX2_DETOU R | no changes MUX2 measurement is skipped for a second MUX1 (AIN3) measurement |
 
-| BITS & NAME        | TYPE & RESET         | TYPE & RESET                                                                                                                                                                                               | DESCRIPTION                                                                                                                                                                                                                                                  |
-|--------------------|----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [29:28]            | RW 0x3               | RW 0x3                                                                                                                                                                                                     | Measurement position of MUX2 input (phase voltage value of Y2) in ADC3 current acquisition sequence                                                                                                                                                          |
-| ADC3_MUX2_CFG      | 0: 1: 2: 3:          | ADC3_MUX2_OFF skip MUX input 2 ADC3_MUX2_1ST MUX input 2 is sampled first after trigger ADC3_MUX2_2ND MUX input 2 is sampled second after trigger                                                          | MUX input 2 is sampled third after trigger                                                                                                                                                                                                                   |
-| [27:26]            | ADC3_MUX2_3RD RW 0x2 | ADC3_MUX2_3RD RW 0x2                                                                                                                                                                                       | Measurement position of MUX1 input (AIN3 value) in ADC3 current acquisition sequence                                                                                                                                                                         |
-| ADC3_MUX1_CFG      | 0: 1: 2: 3:          | ADC3_MUX1_OFF skip MUX input 1 ADC3_MUX1_1ST MUX input 1 is sampled first after trigger ADC3_MUX1_2ND MUX input 1 is sampled second after trigger ADC3_MUX1_3RD MUX input 1 is sampled third after trigger | ADC3_MUX1_OFF skip MUX input 1 ADC3_MUX1_1ST MUX input 1 is sampled first after trigger ADC3_MUX1_2ND MUX input 1 is sampled second after trigger ADC3_MUX1_3RD MUX input 1 is sampled third after trigger                                                   |
-| [25:24]            | RW 0x1               | RW 0x1                                                                                                                                                                                                     | Measurement position of MUX0 input (CSA value of Y2) in ADC3 current acquisition sequence                                                                                                                                                                    |
-| ADC3_MUX0_CFG      | 0: 1: 2: 3:          | ADC3_MUX0_OFF skip MUX input 0 ADC3_MUX0_1ST MUX input 0 is sampled first after trigger ADC3_MUX0_2ND MUX input 0 is sampled second after trigger                                                          | ADC3_MUX0_OFF skip MUX input 0 ADC3_MUX0_1ST MUX input 0 is sampled first after trigger ADC3_MUX0_2ND MUX input 0 is sampled second after trigger                                                                                                            |
-| [23]               | RW 0x1               | RW 0x1                                                                                                                                                                                                     | ADC3_MUX0_3RD MUX input 0 is sampled third after trigger MUX2 measurement is skipped for a second MUX1 measurement (AIN2 value) during one PWMperiod in the ADC2 acquisition sequence. Sequence position of this second measurement is still defined by _CFG |
-| ADC2_MUX2_DETOUR   | 0:                   | ADC2_MUX2 no changes MUX2 measurement is skipped for a second MUX1 (AIN2) measurement                                                                                                                      | ADC2_MUX2 no changes MUX2 measurement is skipped for a second MUX1 (AIN2) measurement                                                                                                                                                                        |
-| ADC2_MUX2_DETOUR   | 1:                   | NO_CHANGE ADC2_MUX2_DETOU                                                                                                                                                                                  | NO_CHANGE ADC2_MUX2_DETOU                                                                                                                                                                                                                                    |
-| [22] ADC2_MUX3_DIS | R RW 0x0             | R RW 0x0                                                                                                                                                                                                   | Disable measurement of MUX3 input (junction temperature VTJ value) in ADC2 current acquisition sequence                                                                                                                                                      |
-| [21:20]            | RW 0x3               | RW 0x3                                                                                                                                                                                                     | Measurement position of MUX2 input (phase voltage value of WY1) in ADC2 current acquisition sequence                                                                                                                                                         |
-| ADC2_MUX2_CFG      | 0: 1: 2: 3:          | ADC2_MUX2_OFF skip MUX input 2 ADC2_MUX2_1ST MUX input 2 is sampled first after trigger ADC2_MUX2_2ND MUX input 2 is sampled second after trigger ADC2_MUX2_3RD MUX input 2 is sampled third after trigger | ADC2_MUX2_OFF skip MUX input 2 ADC2_MUX2_1ST MUX input 2 is sampled first after trigger ADC2_MUX2_2ND MUX input 2 is sampled second after trigger ADC2_MUX2_3RD MUX input 2 is sampled third after trigger                                                   |
-| [19:18]            | RW 0x2               | RW 0x2                                                                                                                                                                                                     | Measurement position of MUX1 input (AIN2 value) in ADC2 current acquisition sequence                                                                                                                                                                         |
-| ADC2_MUX1_CFG      | 0: 1: 2: 3:          | ADC2_MUX1_OFF skip MUX input 1 ADC2_MUX1_1ST MUX input 1 is sampled first after trigger ADC2_MUX1_2ND MUX input 1 is sampled second after trigger ADC2_MUX1_3RD MUX input 1 is sampled third after trigger | ADC2_MUX1_OFF skip MUX input 1 ADC2_MUX1_1ST MUX input 1 is sampled first after trigger ADC2_MUX1_2ND MUX input 1 is sampled second after trigger ADC2_MUX1_3RD MUX input 1 is sampled third after trigger                                                   |
-| [17:16]            | RW 0x1               | RW 0x1                                                                                                                                                                                                     | Measurement position of MUX0 input (CSA value of WY1) in ADC2 current acquisition sequence                                                                                                                                                                   |
-| ADC2_MUX0_CFG      | 0: 1: 2:             | ADC2_MUX0_OFF skip MUX input 0 ADC2_MUX0_1ST MUX input 0 is sampled first after trigger                                                                                                                    | ADC2_MUX0_2ND MUX input 0 is sampled second after trigger                                                                                                                                                                                                    |
+| BITS & NAME | TYPE & RESET | TYPE & RESET | DESCRIPTION |
+| - | - | - | - |
+| [29:28] | RW 0x3 | RW 0x3 | Measurement position of MUX2 input (phase voltage value of Y2) in ADC3 current acquisition sequence |
+| ADC3_MUX2_CFG | 0: 1: 2: 3: | ADC3_MUX2_OFF skip MUX input 2 ADC3_MUX2_1ST MUX input 2 is sampled first after trigger ADC3_MUX2_2ND MUX input 2 is sampled second after trigger | MUX input 2 is sampled third after trigger |
+| [27:26] | ADC3_MUX2_3RD RW 0x2 | ADC3_MUX2_3RD RW 0x2 | Measurement position of MUX1 input (AIN3 value) in ADC3 current acquisition sequence |
+| ADC3_MUX1_CFG | 0: 1: 2: 3: | ADC3_MUX1_OFF skip MUX input 1 ADC3_MUX1_1ST MUX input 1 is sampled first after trigger ADC3_MUX1_2ND MUX input 1 is sampled second after trigger ADC3_MUX1_3RD MUX input 1 is sampled third after trigger | ADC3_MUX1_OFF skip MUX input 1 ADC3_MUX1_1ST MUX input 1 is sampled first after trigger ADC3_MUX1_2ND MUX input 1 is sampled second after trigger ADC3_MUX1_3RD MUX input 1 is sampled third after trigger |
+| [25:24] | RW 0x1 | RW 0x1 | Measurement position of MUX0 input (CSA value of Y2) in ADC3 current acquisition sequence |
+| ADC3_MUX0_CFG | 0: 1: 2: 3: | ADC3_MUX0_OFF skip MUX input 0 ADC3_MUX0_1ST MUX input 0 is sampled first after trigger ADC3_MUX0_2ND MUX input 0 is sampled second after trigger | ADC3_MUX0_OFF skip MUX input 0 ADC3_MUX0_1ST MUX input 0 is sampled first after trigger ADC3_MUX0_2ND MUX input 0 is sampled second after trigger |
+| [23] | RW 0x1 | RW 0x1 | ADC3_MUX0_3RD MUX input 0 is sampled third after trigger MUX2 measurement is skipped for a second MUX1 measurement (AIN2 value) during one PWMperiod in the ADC2 acquisition sequence. Sequence position of this second measurement is still defined by _CFG |
+| ADC2_MUX2_DETOUR | 0: | ADC2_MUX2 no changes MUX2 measurement is skipped for a second MUX1 (AIN2) measurement | ADC2_MUX2 no changes MUX2 measurement is skipped for a second MUX1 (AIN2) measurement |
+| ADC2_MUX2_DETOUR | 1: | NO_CHANGE ADC2_MUX2_DETOU | NO_CHANGE ADC2_MUX2_DETOU |
+| [22] ADC2_MUX3_DIS | R RW 0x0 | R RW 0x0 | Disable measurement of MUX3 input (junction temperature VTJ value) in ADC2 current acquisition sequence |
+| [21:20] | RW 0x3 | RW 0x3 | Measurement position of MUX2 input (phase voltage value of WY1) in ADC2 current acquisition sequence |
+| ADC2_MUX2_CFG | 0: 1: 2: 3: | ADC2_MUX2_OFF skip MUX input 2 ADC2_MUX2_1ST MUX input 2 is sampled first after trigger ADC2_MUX2_2ND MUX input 2 is sampled second after trigger ADC2_MUX2_3RD MUX input 2 is sampled third after trigger | ADC2_MUX2_OFF skip MUX input 2 ADC2_MUX2_1ST MUX input 2 is sampled first after trigger ADC2_MUX2_2ND MUX input 2 is sampled second after trigger ADC2_MUX2_3RD MUX input 2 is sampled third after trigger |
+| [19:18] | RW 0x2 | RW 0x2 | Measurement position of MUX1 input (AIN2 value) in ADC2 current acquisition sequence |
+| ADC2_MUX1_CFG | 0: 1: 2: 3: | ADC2_MUX1_OFF skip MUX input 1 ADC2_MUX1_1ST MUX input 1 is sampled first after trigger ADC2_MUX1_2ND MUX input 1 is sampled second after trigger ADC2_MUX1_3RD MUX input 1 is sampled third after trigger | ADC2_MUX1_OFF skip MUX input 1 ADC2_MUX1_1ST MUX input 1 is sampled first after trigger ADC2_MUX1_2ND MUX input 1 is sampled second after trigger ADC2_MUX1_3RD MUX input 1 is sampled third after trigger |
+| [17:16] | RW 0x1 | RW 0x1 | Measurement position of MUX0 input (CSA value of WY1) in ADC2 current acquisition sequence |
+| ADC2_MUX0_CFG | 0: 1: 2: | ADC2_MUX0_OFF skip MUX input 0 ADC2_MUX0_1ST MUX input 0 is sampled first after trigger | ADC2_MUX0_2ND MUX input 0 is sampled second after trigger |
 
 ## Reference Manual
 
 ## TMC9660 Register Mode
 
-| BITS & NAME          | TYPE & RESET   | TYPE & RESET                              | DESCRIPTION                                                                                                                                                                                                                 | DESCRIPTION                                                                                                                                                                                                                 |
-|----------------------|----------------|-------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [15]                 | RW 0x1         | RW 0x1                                    | MUX2 measurement is skipped for a second MUX1 measurement (AIN1 value) during one PWMperiod in the ADC1 acquisition sequence. Sequence position of this second measurement is still defined by ADC1_MUX2 _CFG               | MUX2 measurement is skipped for a second MUX1 measurement (AIN1 value) during one PWMperiod in the ADC1 acquisition sequence. Sequence position of this second measurement is still defined by ADC1_MUX2 _CFG               |
-| ADC1_MUX2_DETOUR     | 0: 1:          | NO_CHANGE ADC1_MUX2_DETOU                 | NO_CHANGE ADC1_MUX2_DETOU                                                                                                                                                                                                   | no changes MUX2 measurement is skipped for a second MUX1 (AIN1) measurement                                                                                                                                                 |
-| [13:12]              | RW 0x3         |                                           | Measurement position of MUX2 input (phase voltage value of VX2) in ADC1 current acquisition sequence                                                                                                                        | Measurement position of MUX2 input (phase voltage value of VX2) in ADC1 current acquisition sequence                                                                                                                        |
-| ADC1_MUX2_CFG        | 0: 1: 2: 3:    | ADC1_MUX2_OFF ADC1_MUX2_1ST ADC1_MUX2_2ND | ADC1_MUX2_OFF ADC1_MUX2_1ST ADC1_MUX2_2ND                                                                                                                                                                                   | skip MUX input 2 MUX input 2 is sampled first after trigger MUX input 2 is sampled second after trigger MUX input 2 is sampled third after trigger                                                                          |
-| [11:10]              | RW 0x2         |                                           | ADC1_MUX2_3RD Measurement position of MUX1 input (AIN1 value) in ADC1 current acquisition sequence                                                                                                                          | ADC1_MUX2_3RD Measurement position of MUX1 input (AIN1 value) in ADC1 current acquisition sequence                                                                                                                          |
-| ADC1_MUX1_CFG        | 0: 1: 2: 3:    | ADC1_MUX1_OFF ADC1_MUX1_1ST ADC1_MUX1_2ND | ADC1_MUX1_OFF ADC1_MUX1_1ST ADC1_MUX1_2ND                                                                                                                                                                                   | skip MUX input 1 MUX input 1 is sampled first after trigger MUX input 1 is sampled second after trigger MUX input 1 is sampled third after trigger                                                                          |
-| [9:8]                | RW 0x1         |                                           | Measurement position of MUX1 input (CSA value of VX2) in ADC1 current acquisition sequence                                                                                                                                  | Measurement position of MUX1 input (CSA value of VX2) in ADC1 current acquisition sequence                                                                                                                                  |
-| ADC1_MUX0_CFG        | 0: 1: 2: 3:    | ADC1_MUX0_OFF ADC1_MUX0_1ST ADC1_MUX0_2ND | ADC1_MUX0_OFF ADC1_MUX0_1ST ADC1_MUX0_2ND                                                                                                                                                                                   | skip MUX input 0 MUX input 0 is sampled first after trigger MUX input 0 is sampled second after trigger MUX input 0 is sampled third after trigger                                                                          |
-| [7] ADC0_MUX2_DETOUR | RW 0x1         |                                           | ADC1_MUX0_3RD MUX2 measurement is skipped for a second MUX1 measurement (AIN0 value) during one PWMperiod in the ADC0 acquisition sequence. Sequence position of this second measurement is still defined by ADC0_MUX2 _CFG | ADC1_MUX0_3RD MUX2 measurement is skipped for a second MUX1 measurement (AIN0 value) during one PWMperiod in the ADC0 acquisition sequence. Sequence position of this second measurement is still defined by ADC0_MUX2 _CFG |
-| [7] ADC0_MUX2_DETOUR | 0: 1:          | NO_CHANGE ADC0_MUX2_DETOU                 | NO_CHANGE ADC0_MUX2_DETOU                                                                                                                                                                                                   | no changes MUX2 measurement is skipped for a second MUX1 (AIN0) measurement                                                                                                                                                 |
-| [6] ADC0_MUX3_DIS    | RW 0x0         |                                           | Disable measurement of MUX3 input (supply voltage value) in ADC0 current acquisition sequence                                                                                                                               | Disable measurement of MUX3 input (supply voltage value) in ADC0 current acquisition sequence                                                                                                                               |
-| [5:4]                | RW 0x3         |                                           | Measurement position of MUX2 input (phase voltage value of UX1) in ADC0 current acquisition sequence                                                                                                                        | Measurement position of MUX2 input (phase voltage value of UX1) in ADC0 current acquisition sequence                                                                                                                        |
-| ADC0_MUX2_CFG        | 0: 1: 2: 3:    | ADC0_MUX2_OFF ADC0_MUX2_1ST ADC0_MUX2_2ND | ADC0_MUX2_OFF ADC0_MUX2_1ST ADC0_MUX2_2ND                                                                                                                                                                                   | skip MUX input 2 MUX input 2 is sampled first after trigger MUX input 2 is sampled second after trigger MUX input 2 is sampled third after trigger                                                                          |
-| [3:2]                | RW 0x2         |                                           | ADC0_MUX2_3RD Measurement position of MUX1 input (AIN0 value) in ADC0 current acquisition sequence                                                                                                                          | ADC0_MUX2_3RD Measurement position of MUX1 input (AIN0 value) in ADC0 current acquisition sequence                                                                                                                          |
-| ADC0_MUX1_CFG        | 0: 1: 2: 3:    | ADC0_MUX1_OFF ADC0_MUX1_1ST               | ADC0_MUX1_OFF ADC0_MUX1_1ST                                                                                                                                                                                                 | skip MUX input 1 MUX input 1 is sampled first after trigger MUX input 1 is sampled second after trigger MUX input 1 is sampled third after trigger                                                                          |
+| BITS & NAME | TYPE & RESET | TYPE & RESET | DESCRIPTION | DESCRIPTION |
+| - | - | - | - | - |
+| [15] | RW 0x1 | RW 0x1 | MUX2 measurement is skipped for a second MUX1 measurement (AIN1 value) during one PWMperiod in the ADC1 acquisition sequence. Sequence position of this second measurement is still defined by ADC1_MUX2 _CFG | MUX2 measurement is skipped for a second MUX1 measurement (AIN1 value) during one PWMperiod in the ADC1 acquisition sequence. Sequence position of this second measurement is still defined by ADC1_MUX2 _CFG |
+| ADC1_MUX2_DETOUR | 0: 1: | NO_CHANGE ADC1_MUX2_DETOU | NO_CHANGE ADC1_MUX2_DETOU | no changes MUX2 measurement is skipped for a second MUX1 (AIN1) measurement |
+| [13:12] | RW 0x3 |  | Measurement position of MUX2 input (phase voltage value of VX2) in ADC1 current acquisition sequence | Measurement position of MUX2 input (phase voltage value of VX2) in ADC1 current acquisition sequence |
+| ADC1_MUX2_CFG | 0: 1: 2: 3: | ADC1_MUX2_OFF ADC1_MUX2_1ST ADC1_MUX2_2ND | ADC1_MUX2_OFF ADC1_MUX2_1ST ADC1_MUX2_2ND | skip MUX input 2 MUX input 2 is sampled first after trigger MUX input 2 is sampled second after trigger MUX input 2 is sampled third after trigger |
+| [11:10] | RW 0x2 |  | ADC1_MUX2_3RD Measurement position of MUX1 input (AIN1 value) in ADC1 current acquisition sequence | ADC1_MUX2_3RD Measurement position of MUX1 input (AIN1 value) in ADC1 current acquisition sequence |
+| ADC1_MUX1_CFG | 0: 1: 2: 3: | ADC1_MUX1_OFF ADC1_MUX1_1ST ADC1_MUX1_2ND | ADC1_MUX1_OFF ADC1_MUX1_1ST ADC1_MUX1_2ND | skip MUX input 1 MUX input 1 is sampled first after trigger MUX input 1 is sampled second after trigger MUX input 1 is sampled third after trigger |
+| [9:8] | RW 0x1 |  | Measurement position of MUX1 input (CSA value of VX2) in ADC1 current acquisition sequence | Measurement position of MUX1 input (CSA value of VX2) in ADC1 current acquisition sequence |
+| ADC1_MUX0_CFG | 0: 1: 2: 3: | ADC1_MUX0_OFF ADC1_MUX0_1ST ADC1_MUX0_2ND | ADC1_MUX0_OFF ADC1_MUX0_1ST ADC1_MUX0_2ND | skip MUX input 0 MUX input 0 is sampled first after trigger MUX input 0 is sampled second after trigger MUX input 0 is sampled third after trigger |
+| [7] ADC0_MUX2_DETOUR | RW 0x1 |  | ADC1_MUX0_3RD MUX2 measurement is skipped for a second MUX1 measurement (AIN0 value) during one PWMperiod in the ADC0 acquisition sequence. Sequence position of this second measurement is still defined by ADC0_MUX2 _CFG | ADC1_MUX0_3RD MUX2 measurement is skipped for a second MUX1 measurement (AIN0 value) during one PWMperiod in the ADC0 acquisition sequence. Sequence position of this second measurement is still defined by ADC0_MUX2 _CFG |
+| [7] ADC0_MUX2_DETOUR | 0: 1: | NO_CHANGE ADC0_MUX2_DETOU | NO_CHANGE ADC0_MUX2_DETOU | no changes MUX2 measurement is skipped for a second MUX1 (AIN0) measurement |
+| [6] ADC0_MUX3_DIS | RW 0x0 |  | Disable measurement of MUX3 input (supply voltage value) in ADC0 current acquisition sequence | Disable measurement of MUX3 input (supply voltage value) in ADC0 current acquisition sequence |
+| [5:4] | RW 0x3 |  | Measurement position of MUX2 input (phase voltage value of UX1) in ADC0 current acquisition sequence | Measurement position of MUX2 input (phase voltage value of UX1) in ADC0 current acquisition sequence |
+| ADC0_MUX2_CFG | 0: 1: 2: 3: | ADC0_MUX2_OFF ADC0_MUX2_1ST ADC0_MUX2_2ND | ADC0_MUX2_OFF ADC0_MUX2_1ST ADC0_MUX2_2ND | skip MUX input 2 MUX input 2 is sampled first after trigger MUX input 2 is sampled second after trigger MUX input 2 is sampled third after trigger |
+| [3:2] | RW 0x2 |  | ADC0_MUX2_3RD Measurement position of MUX1 input (AIN0 value) in ADC0 current acquisition sequence | ADC0_MUX2_3RD Measurement position of MUX1 input (AIN0 value) in ADC0 current acquisition sequence |
+| ADC0_MUX1_CFG | 0: 1: 2: 3: | ADC0_MUX1_OFF ADC0_MUX1_1ST | ADC0_MUX1_OFF ADC0_MUX1_1ST | skip MUX input 1 MUX input 1 is sampled first after trigger MUX input 1 is sampled second after trigger MUX input 1 is sampled third after trigger |
 
-| BITS & NAME         | TYPE & RESET                                                        | DESCRIPTION                                                                                                                                        |
-|---------------------|---------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-| [1:0] ADC0_MUX0_CFG | RW 0x1                                                              | Measurement position of MUX0 input (CSA value of UX1) in ADC0 current acquisition sequence                                                         |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [1:0] ADC0_MUX0_CFG | RW 0x1 | Measurement position of MUX0 input (CSA value of UX1) in ADC0 current acquisition sequence |
 | [1:0] ADC0_MUX0_CFG | 0: ADC0_MUX0_OFF 1: ADC0_MUX0_1ST 2: ADC0_MUX0_2ND 3: ADC0_MUX0_3RD | skip MUX input 0 MUX input 0 is sampled first after trigger MUX input 0 is sampled second after trigger MUX input 0 is sampled third after trigger |
 
 ## 0x002, Block 1: ADC\_SETUP
 
 ADC setup
 
-| BITS & NAME   | TYPE & RESET                                                                                                              | DESCRIPTION                                                                                |
-|---------------|---------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
-| [19:16]       | RW 0x0 0: ADC_SHIFT_500NS 1: ADC_SHIFT_600NS 2: ADC_SHIFT_700NS 3: ADC_SHIFT_800NS 4: ADC_SHIFT_900NS 5: ADC_SHIFT_1000NS | Shift ADC sample time in steps of 100ns, base = 500ns 500ns 600ns 700ns 800ns 900ns 1000ns |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [19:16] | RW 0x0 0: ADC_SHIFT_500NS 1: ADC_SHIFT_600NS 2: ADC_SHIFT_700NS 3: ADC_SHIFT_800NS 4: ADC_SHIFT_900NS 5: ADC_SHIFT_1000NS | Shift ADC sample time in steps of 100ns, base = 500ns 500ns 600ns 700ns 800ns 900ns 1000ns |
 
 ## 0x005, Block 1: ADC\_STATUS
 
 ADC status bits
 
-| BITS & NAME           | TYPE & RESET                    | DESCRIPTION                                                                                                |
-|-----------------------|---------------------------------|------------------------------------------------------------------------------------------------------------|
-| [15] ADC3_MUXSEQ_FAIL | R 0x0                           | ADC3 acquisition sequence is not set correctly, check particular selection bits in ADC_SRC_CONFIG register |
-| [15] ADC3_MUXSEQ_FAIL | 0: ADC3_SEQ_OK 1: ADC3_SEQ_FAIL | No fail Fail                                                                                               |
-| [14]                  | R 0x0                           | ADC2 acquisition sequence is not set correctly, check particular selection bits in ADC_SRC_CONFIG register |
-| ADC2_MUXSEQ_FAIL      | 0: ADC2_SEQ_OK 1: ADC2_SEQ_FAIL | No fail Fail                                                                                               |
-| [13]                  | R 0x0                           | ADC1 acquisition sequence is not set correctly, check particular selection bits in ADC_SRC_CONFIG register |
-| ADC1_MUXSEQ_FAIL      | 0: ADC1_SEQ_OK 1: ADC1_SEQ_FAIL | No fail Fail                                                                                               |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [15] ADC3_MUXSEQ_FAIL | R 0x0 | ADC3 acquisition sequence is not set correctly, check particular selection bits in ADC_SRC_CONFIG register |
+| [15] ADC3_MUXSEQ_FAIL | 0: ADC3_SEQ_OK 1: ADC3_SEQ_FAIL | No fail Fail |
+| [14] | R 0x0 | ADC2 acquisition sequence is not set correctly, check particular selection bits in ADC_SRC_CONFIG register |
+| ADC2_MUXSEQ_FAIL | 0: ADC2_SEQ_OK 1: ADC2_SEQ_FAIL | No fail Fail |
+| [13] | R 0x0 | ADC1 acquisition sequence is not set correctly, check particular selection bits in ADC_SRC_CONFIG register |
+| ADC1_MUXSEQ_FAIL | 0: ADC1_SEQ_OK 1: ADC1_SEQ_FAIL | No fail Fail |
 
 ## TMC9660 Register Mode
 
-| BITS & NAME           | TYPE & RESET                    | DESCRIPTION                                                                                                |
-|-----------------------|---------------------------------|------------------------------------------------------------------------------------------------------------|
-| [12] ADC0_MUXSEQ_FAIL | R 0x0                           | ADC0 acquisition sequence is not set correctly, check particular selection bits in ADC_SRC_CONFIG register |
-| [12] ADC0_MUXSEQ_FAIL | 0: ADC0_SEQ_OK 1: ADC0_SEQ_FAIL | No fail Fail                                                                                               |
-| [11] ADC3_WTCHDG_FAIL | R 0x0                           | ADC3 is not responding correctly                                                                           |
-| [11] ADC3_WTCHDG_FAIL | 0: ADC3_OK 1: ADC3_FAIL         | No fail Fail                                                                                               |
-| [10] ADC2_WTCHDG_FAIL | R 0x0                           | ADC2 is not responding correctly                                                                           |
-| [10] ADC2_WTCHDG_FAIL | 0: ADC2_OK 1: ADC2_FAIL         | No fail Fail                                                                                               |
-| [9] ADC1_WTCHDG_FAIL  | R 0x0                           | ADC1 is not responding correctly                                                                           |
-| [9] ADC1_WTCHDG_FAIL  | 0: ADC1_OK 1: ADC1_FAIL         | No fail Fail                                                                                               |
-| [8] ADC0_WTCHDG_FAIL  | R 0x0                           | ADC0 is not responding correctly                                                                           |
-| [8] ADC0_WTCHDG_FAIL  | 0: 1:                           | ADC0_OK No fail ADC0_FAIL Fail                                                                             |
-| [3] RDY_ADC_3         | R 0x0                           | ADC3 status                                                                                                |
-| [3] RDY_ADC_3         | 0: 1:                           | ADC3_NRDY ADC3 calibration ongoing ADC3_RDY ADC3 is calibrated and ready for normal operation              |
-| [2] RDY_ADC_2         | R 0x0                           | ADC2 status                                                                                                |
-| [2] RDY_ADC_2         | 0: 1:                           | ADC2_NRDY ADC2 calibration ongoing ADC2_RDY ADC2 is calibrated and ready for normal operation              |
-| [1] RDY_ADC_1         | R 0x0                           | ADC1 status                                                                                                |
-| [1] RDY_ADC_1         | 0: 1:                           | ADC1_NRDY ADC1 calibration ongoing ADC1_RDY ADC1 is calibrated and ready for normal operation              |
-| [0] RDY_ADC_0         | R 0x0                           | ADC0 status                                                                                                |
-| [0] RDY_ADC_0         | 0: ADC0_NRDY 1: ADC0_RDY        | ADC0 calibration ongoing ADC0 is calibrated and ready for normal operation                                 |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [12] ADC0_MUXSEQ_FAIL | R 0x0 | ADC0 acquisition sequence is not set correctly, check particular selection bits in ADC_SRC_CONFIG register |
+| [12] ADC0_MUXSEQ_FAIL | 0: ADC0_SEQ_OK 1: ADC0_SEQ_FAIL | No fail Fail |
+| [11] ADC3_WTCHDG_FAIL | R 0x0 | ADC3 is not responding correctly |
+| [11] ADC3_WTCHDG_FAIL | 0: ADC3_OK 1: ADC3_FAIL | No fail Fail |
+| [10] ADC2_WTCHDG_FAIL | R 0x0 | ADC2 is not responding correctly |
+| [10] ADC2_WTCHDG_FAIL | 0: ADC2_OK 1: ADC2_FAIL | No fail Fail |
+| [9] ADC1_WTCHDG_FAIL | R 0x0 | ADC1 is not responding correctly |
+| [9] ADC1_WTCHDG_FAIL | 0: ADC1_OK 1: ADC1_FAIL | No fail Fail |
+| [8] ADC0_WTCHDG_FAIL | R 0x0 | ADC0 is not responding correctly |
+| [8] ADC0_WTCHDG_FAIL | 0: 1: | ADC0_OK No fail ADC0_FAIL Fail |
+| [3] RDY_ADC_3 | R 0x0 | ADC3 status |
+| [3] RDY_ADC_3 | 0: 1: | ADC3_NRDY ADC3 calibration ongoing ADC3_RDY ADC3 is calibrated and ready for normal operation |
+| [2] RDY_ADC_2 | R 0x0 | ADC2 status |
+| [2] RDY_ADC_2 | 0: 1: | ADC2_NRDY ADC2 calibration ongoing ADC2_RDY ADC2 is calibrated and ready for normal operation |
+| [1] RDY_ADC_1 | R 0x0 | ADC1 status |
+| [1] RDY_ADC_1 | 0: 1: | ADC1_NRDY ADC1 calibration ongoing ADC1_RDY ADC1 is calibrated and ready for normal operation |
+| [0] RDY_ADC_0 | R 0x0 | ADC0 status |
+| [0] RDY_ADC_0 | 0: ADC0_NRDY 1: ADC0_RDY | ADC0 calibration ongoing ADC0 is calibrated and ready for normal operation |
 
 ## 0x007, Block 1: CSA\_SETUP
 
 CSA setup
 
-| BITS & NAME                 | TYPE & RESET                                                          | DESCRIPTION                                                                                                                          |
-|-----------------------------|-----------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|
-| [19:16] CSA_AZ_FLTLNGTH_EXP | RW 0x0                                                                | Filter length exponent of digital filter (moving average style) for all raw AZ values                                                |
+| BITS & NAME | TYPE & RESET | DESCRIPTION |
+| - | - | - |
+| [19:16] CSA_AZ_FLTLNGTH_EXP | RW 0x0 | Filter length exponent of digital filter (moving average style) for all raw AZ values |
 | [19:16] CSA_AZ_FLTLNGTH_EXP | 0: CSA_AZ_FILT_OFF 1: CSA_AZ_FILT_2 2: CSA_AZ_FILT_4 3: CSA_AZ_FILT_8 | filtLength=1 (no filter) filtLength=2 (filter over 2 values) filtLength=4 (filter over 4 values) filtLength=8 (filter over 8 values) |
 
 ## TMC9660 Register Mode
 
-| BITS & NAME       | TYPE & RESET   | TYPE & RESET                            | DESCRIPTION                                                                            |
-|-------------------|----------------|-----------------------------------------|----------------------------------------------------------------------------------------|
-| [15:14]           | RW 0x0         | RW 0x0                                  | BW filter settings for CSA3 (adapt PWMcycle and ADC_SHIFT_SAMPLE where applicable)     |
-| CSA3_FILT         | 0:             | CSA3_FILT_0U55                          | 0.55us                                                                                 |
-| CSA3_FILT         | 1:             | CSA3_FILT_0U75                          | 0.75us                                                                                 |
-| CSA3_FILT         | 2:             | CSA3_FILT_1U00                          | 1.00us                                                                                 |
-| CSA3_FILT         | 3:             | CSA3_FILT_1U35                          | 1.35us                                                                                 |
-| [13:12]           | RW 0x0         |                                         | BW filter settings for CSA0...2 (adapt PWMcycle and ADC_SHIFT_SAMPLE where applicable) |
-| [13:12]           | 0:             | CSA012_FILT_0U55 0.55us                 | CSA012_FILT_0U55 0.55us                                                                |
-| CSA012_FILT       |                |                                         |                                                                                        |
-| CSA012_FILT       | 1:             |                                         |                                                                                        |
-| CSA012_FILT       |                | CSA012_FILT_0U75 0.75us                 | CSA012_FILT_0U75 0.75us                                                                |
-| CSA012_FILT       | 2:             | CSA012_FILT_1U00 1.00us                 | CSA012_FILT_1U00 1.00us                                                                |
-| CSA012_FILT       | 3:             | CSA012_FILT_1U35 1.35us                 | CSA012_FILT_1U35 1.35us                                                                |
-| [10]              | RW             |                                         | Bypass of CSA3; results in gain=-1                                                     |
-| CSA3_BYPASS       | 0: 1:          | CSA3_BYPASS_OFF no bypass               | CSA3_BYPASS_OFF no bypass                                                              |
-| [10]              | RW             | CSA3_BYPASS_EN                          | x1 (bypass CSA)                                                                        |
-| [9:8]             |                |                                         | 0x0 Gain for CSA3 in case no bypass is active                                          |
-| CSA3_GAIN         | 0:             | CSA3_GAIN_X5                            | x5                                                                                     |
-| CSA3_GAIN         | 1:             | CSA3_GAIN_X10                           | x10                                                                                    |
-| CSA3_GAIN         | 2:             | CSA3_GAIN_X20                           | x20                                                                                    |
-| CSA3_GAIN         | 3:             | CSA3_GAIN_X40                           | x40                                                                                    |
-| [6]               | RW 0x0         |                                         | Bypass of CSA3; results in gain=-1                                                     |
-| CSA012_BYPASS     | 0:             | CSA012_BYPASS_OF no bypass              | CSA012_BYPASS_OF no bypass                                                             |
-| CSA012_BYPASS     | 1:             | CSA012_BYPASS_EN x1 (bypass CSA)        | CSA012_BYPASS_EN x1 (bypass CSA)                                                       |
-| [5:4] CSA012_GAIN | RW 0x0         | Gain                                    | for CSA0...2 in case no bypass is active                                               |
-| [5:4] CSA012_GAIN |                | CSA012_GAIN_X5 x5                       | CSA012_GAIN_X5 x5                                                                      |
-|                   | 0:             |                                         |                                                                                        |
-|                   | 1:             | CSA012_GAIN_X10 x10 CSA012_GAIN_X20 x20 | CSA012_GAIN_X10 x10 CSA012_GAIN_X20 x20                                                |
-| [3]               | RW 0x0         |                                         | CSA3 Enable bit                                                                        |
-| [3]               | 0:             | CSA3_OFF CSA3 disabled                  | CSA3_OFF CSA3 disabled                                                                 |
-| CSA3_EN           | 1:             |                                         |                                                                                        |
-| CSA3_EN           |                | CSA3_EN                                 | CSA3 enabled                                                                           |
-| [2]               | RW 0x0         |                                         | CSA2 Enable bit                                                                        |
-| [2]               | 0: 1:          |                                         |                                                                                        |
-| CSA2_EN           |                | CSA2_OFF                                | CSA2 disabled                                                                          |
-| CSA2_EN           | RW             | CSA2_EN                                 | CSA2 enabled                                                                           |
-| [1]               | 0x0            |                                         | CSA1 Enable bit                                                                        |
-| CSA1_EN           |                |                                         |                                                                                        |
-| CSA1_EN           | 0: 1:          | CSA1_OFF CSA1_EN                        | CSA1 disabled CSA1 enabled                                                             |
-| [0]               | RW 0x0         |                                         | CSA0 Enable bit                                                                        |
-| [0]               | 0:             |                                         |                                                                                        |
-| CSA0_EN           |                | CSA0_OFF                                | CSA0                                                                                   |
-| CSA0_EN           | 1:             | CSA0_EN                                 | disabled CSA0 enabled                                                                  |
+| BITS & NAME | TYPE & RESET | TYPE & RESET | DESCRIPTION |
+| - | - | - | - |
+| [15:14] | RW 0x0 | RW 0x0 | BW filter settings for CSA3 (adapt PWMcycle and ADC_SHIFT_SAMPLE where applicable) |
+| CSA3_FILT | 0: | CSA3_FILT_0U55 | 0.55us |
+| CSA3_FILT | 1: | CSA3_FILT_0U75 | 0.75us |
+| CSA3_FILT | 2: | CSA3_FILT_1U00 | 1.00us |
+| CSA3_FILT | 3: | CSA3_FILT_1U35 | 1.35us |
+| [13:12] | RW 0x0 |  | BW filter settings for CSA0...2 (adapt PWMcycle and ADC_SHIFT_SAMPLE where applicable) |
+| [13:12] | 0: | CSA012_FILT_0U55 0.55us | CSA012_FILT_0U55 0.55us |
+| CSA012_FILT |  |  |  |
+| CSA012_FILT | 1: |  |  |
+| CSA012_FILT |  | CSA012_FILT_0U75 0.75us | CSA012_FILT_0U75 0.75us |
+| CSA012_FILT | 2: | CSA012_FILT_1U00 1.00us | CSA012_FILT_1U00 1.00us |
+| CSA012_FILT | 3: | CSA012_FILT_1U35 1.35us | CSA012_FILT_1U35 1.35us |
+| [10] | RW |  | Bypass of CSA3; results in gain=-1 |
+| CSA3_BYPASS | 0: 1: | CSA3_BYPASS_OFF no bypass | CSA3_BYPASS_OFF no bypass |
+| [10] | RW | CSA3_BYPASS_EN | x1 (bypass CSA) |
+| [9:8] |  |  | 0x0 Gain for CSA3 in case no bypass is active |
+| CSA3_GAIN | 0: | CSA3_GAIN_X5 | x5 |
+| CSA3_GAIN | 1: | CSA3_GAIN_X10 | x10 |
+| CSA3_GAIN | 2: | CSA3_GAIN_X20 | x20 |
+| CSA3_GAIN | 3: | CSA3_GAIN_X40 | x40 |
+| [6] | RW 0x0 |  | Bypass of CSA3; results in gain=-1 |
+| CSA012_BYPASS | 0: | CSA012_BYPASS_OF no bypass | CSA012_BYPASS_OF no bypass |
+| CSA012_BYPASS | 1: | CSA012_BYPASS_EN x1 (bypass CSA) | CSA012_BYPASS_EN x1 (bypass CSA) |
+| [5:4] CSA012_GAIN | RW 0x0 | Gain | for CSA0...2 in case no bypass is active |
+| [5:4] CSA012_GAIN |  | CSA012_GAIN_X5 x5 | CSA012_GAIN_X5 x5 |
+|  | 0: |  |  |
+|  | 1: | CSA012_GAIN_X10 x10 CSA012_GAIN_X20 x20 | CSA012_GAIN_X10 x10 CSA012_GAIN_X20 x20 |
+| [3] | RW 0x0 |  | CSA3 Enable bit |
+| [3] | 0: | CSA3_OFF CSA3 disabled | CSA3_OFF CSA3 disabled |
+| CSA3_EN | 1: |  |  |
+| CSA3_EN |  | CSA3_EN | CSA3 enabled |
+| [2] | RW 0x0 |  | CSA2 Enable bit |
+| [2] | 0: 1: |  |  |
+| CSA2_EN |  | CSA2_OFF | CSA2 disabled |
+| CSA2_EN | RW | CSA2_EN | CSA2 enabled |
+| [1] | 0x0 |  | CSA1 Enable bit |
+| CSA1_EN |  |  |  |
+| CSA1_EN | 0: 1: | CSA1_OFF CSA1_EN | CSA1 disabled CSA1 enabled |
+| [0] | RW 0x0 |  | CSA0 Enable bit |
+| [0] | 0: |  |  |
+| CSA0_EN |  | CSA0_OFF | CSA0 |
+| CSA0_EN | 1: | CSA0_EN | disabled CSA0 enabled |
 
 ## REVISION HISTORY
 
 ## Revision History
 
-|   RevisionNumber | Revision Date   | Change(s)       |
-|------------------|-----------------|-----------------|
-|                0 | 04/25           | Initial release |
+| RevisionNumber | Revision Date | Change(s) |
+| - | - | - |
+| 0 | 04/25 | Initial release |
 
 ALL  INFORMATION  CONTAINED  HEREIN  IS  PROVIDED  'AS  IS'  WITHOUT  REPRESENTATION  OR  WARRANTY.  NO  RESPONSIBILITY  IS ASSUMED BY ANALOG DEVICES FOR ITS USE, NOR FOR ANY INFRINGEMENTS OF PATENTS OR OTHER RIGHTS OF THIRD PARTIES THAT MAY  RESULT  FROM  ITS  USE.  SPECIFICATIONS  ARE  SUBJECT  TO  CHANGE  WITHOUT  NOTICE.  NO  LICENCE,  EITHER  EXPRESSED  OR IMPLIED, IS GRANTED UNDER ANY ADI PATENT RIGHT, COPYRIGHT, MASK WORK RIGHT, OR ANY OTHER ADI INTELLECTUAL PROPERTY RIGHT RELATING TO ANY COMBINATION, MACHINE, OR PROCESS, IN WHICH ADI PRODUCTS OR SERVICES ARE USED. TRADEMARKS AND REGISTERED TRADEMARKS ARE THE PROPERTY OF THEIR RESPECTIVE OWNERS. ALL ANALOG DEVICES PRODUCTS CONTAINED HEREIN ARE SUBJECT TO RELEASE AND AVAILABILITY.

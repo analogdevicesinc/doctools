@@ -38,8 +38,8 @@ Evaluates: MAXPICO2PMB#
 
 ## MAXPICO2PMB Adapter Board Files
 
-| FILE                    | DESCRIPTION    |
-|-------------------------|----------------|
+| FILE | DESCRIPTION |
+| - | - |
 | PicoRegMapToolSetup.exe | PC GUI Program |
 
 Ordering Information appears at end of data sheet.
@@ -205,12 +205,12 @@ Figure 8. Using the MAXPICO2PMB Adapter Board with MAX20342EVKIT
 
 ## Table 1. Jumper Table (J1-J3)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                             |
-|----------|------------------|---------------------------------------------------------|
-| J1       | 1-2*             | Connect 4.7kΩ pullup resistor to the SDAline            |
-| J2       | 1-2*             | Connect 4.7kΩ pullup resistor to the SCL line           |
-| J3       | 1-2              | Connect VIO to 3.3V of the MAX32625PICO microcontroller |
-| J3       | 2-3*             | Connect VIO to 1.8V of the MAX32625PICO microcontroller |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J1 | 1-2* | Connect 4.7kΩ pullup resistor to the SDAline |
+| J2 | 1-2* | Connect 4.7kΩ pullup resistor to the SCL line |
+| J3 | 1-2 | Connect VIO to 3.3V of the MAX32625PICO microcontroller |
+| J3 | 2-3* | Connect VIO to 1.8V of the MAX32625PICO microcontroller |
 
 │
 
@@ -245,24 +245,24 @@ Figure 10. An Example of Setting Bits with the MAX20342 Regmap
 
 <!-- image -->
 
-| PART         | TYPE          |
-|--------------|---------------|
+| PART | TYPE |
+| - | - |
 | MAXPICO2PMB# | Adapter Board |
 
 ## MAXPICO2PMB Adapter Board Bill of Materials
 
-| ITEM   | REF_DES   |   QTY | MFG PART #                                                                                                                                               | MANUFACTURER                                            | VALUE          | DESCRIPTION                                                                                                             |
-|--------|-----------|-------|----------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------|----------------|-------------------------------------------------------------------------------------------------------------------------|
-| 1      | C1        |     1 | CL21A106KOQNNN; GRM21BR61C106KE15; EMK212ABJ106KD                                                                                                        | SAMSUNG ELECTRONICS;MURATA; TAIYO YUDEN                 | 10UF           | CAP; SMT (0805); 10UF; 10%; 16V; X5R; CERAMIC                                                                           |
-| 2      | C2        |     1 | C0603C104K5RAC;C1608X7R1H104K; ECJ-1VB1H104K;GRM188R71H104KA93; CGJ3E2X7R1H104K080AA; C1608X7R1H104K080AA; CL10B104KB8NNN;CL10B104KB8NFN; 06035C104KAT2A | KEMET;TDK;PANASONIC;MURATA; TDK;TDK;SAMSUNG;SAMSUNG;AVX | 0.1UF          | CAP; SMT (0603); 0.1UF; 10%; 50V; X7R; CERAMIC;                                                                         |
-| 3      | GND       |     1 | 5011                                                                                                                                                     | KEYSTONE                                                | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| 4      | J1, J2    |     2 | PBC02SAAN                                                                                                                                                | SULLINS ELECTRONICS CORP.                               | PBC02SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                               |
-| 5      | J3        |     1 | PCC03SAAN                                                                                                                                                | SULLINS                                                 | PCC03SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC                                |
-| 6      | R1, R2    |     2 | CRCW04024K70FK; MCR01MZPF4701                                                                                                                            | VISHAY DALE; ROHM SEMICONDUCTOR                         | 4.7K           | RES; SMT (0402); 4.7K; 1%; +/-100PPM/DEGC; 0.0630W                                                                      |
-| 7      | U1        |     1 | MAX32625PICO                                                                                                                                             | MAXIM                                                   | MAX32625PICO   | MODULE; BOARD; MAX32625PICO BOARD DESIGN FOR MAX32625 ARM CORTEX-M4F; BOARD; LAMINATED PLASTIC WITH COPPER CLAD;        |
-| 8      | X2        |     1 | PPPC062LJBN-RC                                                                                                                                           | SULLINS ELECTRONICS CORP.                               | PPPC062LJBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; 0.1IN CC; HEADER; 2 ROW; RIGHT ANGLE; 12PINS                                           |
-| 9      | PCB       |     1 | MAXPICO2PMB_APPS_A                                                                                                                                       | MAXIM                                                   | PCB            | PCB:MAXPICO2PMB_APPS_A                                                                                                  |
-| TOTAL  |           |    11 |                                                                                                                                                          |                                                         |                |                                                                                                                         |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 | C1 | 1 | CL21A106KOQNNN; GRM21BR61C106KE15; EMK212ABJ106KD | SAMSUNG ELECTRONICS;MURATA; TAIYO YUDEN | 10UF | CAP; SMT (0805); 10UF; 10%; 16V; X5R; CERAMIC |
+| 2 | C2 | 1 | C0603C104K5RAC;C1608X7R1H104K; ECJ-1VB1H104K;GRM188R71H104KA93; CGJ3E2X7R1H104K080AA; C1608X7R1H104K080AA; CL10B104KB8NNN;CL10B104KB8NFN; 06035C104KAT2A | KEMET;TDK;PANASONIC;MURATA; TDK;TDK;SAMSUNG;SAMSUNG;AVX | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 50V; X7R; CERAMIC; |
+| 3 | GND | 1 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 4 | J1, J2 | 2 | PBC02SAAN | SULLINS ELECTRONICS CORP. | PBC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| 5 | J3 | 1 | PCC03SAAN | SULLINS | PCC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC |
+| 6 | R1, R2 | 2 | CRCW04024K70FK; MCR01MZPF4701 | VISHAY DALE; ROHM SEMICONDUCTOR | 4.7K | RES; SMT (0402); 4.7K; 1%; +/-100PPM/DEGC; 0.0630W |
+| 7 | U1 | 1 | MAX32625PICO | MAXIM | MAX32625PICO | MODULE; BOARD; MAX32625PICO BOARD DESIGN FOR MAX32625 ARM CORTEX-M4F; BOARD; LAMINATED PLASTIC WITH COPPER CLAD; |
+| 8 | X2 | 1 | PPPC062LJBN-RC | SULLINS ELECTRONICS CORP. | PPPC062LJBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; 0.1IN CC; HEADER; 2 ROW; RIGHT ANGLE; 12PINS |
+| 9 | PCB | 1 | MAXPICO2PMB_APPS_A | MAXIM | PCB | PCB:MAXPICO2PMB_APPS_A |
+| TOTAL |  | 11 |  |  |  |  |
 
 Evaluates: MAXPICO2PMB#
 
@@ -294,9 +294,9 @@ MAXPICO2PMB Adapter Board PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/21            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/21 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

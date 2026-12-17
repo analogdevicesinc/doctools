@@ -11,26 +11,26 @@ The EV kit comes with the MAX5591AEUI installed. Contact the factory for free sa
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                        |
-|--------------------|-------|--------------------------------------------------------------------|
-| C1, C4             |     2 | 10µF ± 20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M  |
-| C2, C3, C5, C6, C7 |     5 | 0.1µF ± 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104KT |
-| FB1                |     1 | Surface-mount ferrite bead (0603) TDK MMZ1608B601C                 |
-| J1                 |     1 | 2 x 20 right-angle female connector                                |
-| J2                 |     1 | 20-pin 2 x 10 header                                               |
-| JU1, JU2, JU6      |     3 | 3-pin headers                                                      |
-| JU3, JU4, JU5      |     0 | Not installed (pins shorted on PC board for customer to cut)       |
-| R1-R16             |    16 | 10k Ω ± 0.1% resistors (0805)                                      |
-| R17-R32            |     0 | Not installed, thru-hole resistors                                 |
-| R33, R35           |     2 | 100k Ω ± 5% resistors (0805)                                       |
-| R34, R36           |     2 | 1k Ω ± 5% resistors (0805)                                         |
-| R37                |     1 | 10k Ω ± 5% resistor (0805)                                         |
-| SW1, SW2           |     2 | Pushbutton switches, momentary, normally open                      |
-| U1                 |     1 | MAX5591AEUI (28-pin TSSOP)                                         |
-| U2                 |     1 | +2.5V voltage reference (8-pin SO) Maxim MAX6126AASA25             |
-| -                  |     3 | Shunts                                                             |
-| -                  |     1 | MAX5591 EV kit PC board                                            |
-| -                  |     1 | MAX5591 EV kit software CD                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4 | 2 | 10µF ± 20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M |
+| C2, C3, C5, C6, C7 | 5 | 0.1µF ± 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104KT |
+| FB1 | 1 | Surface-mount ferrite bead (0603) TDK MMZ1608B601C |
+| J1 | 1 | 2 x 20 right-angle female connector |
+| J2 | 1 | 20-pin 2 x 10 header |
+| JU1, JU2, JU6 | 3 | 3-pin headers |
+| JU3, JU4, JU5 | 0 | Not installed (pins shorted on PC board for customer to cut) |
+| R1-R16 | 16 | 10k Ω ± 0.1% resistors (0805) |
+| R17-R32 | 0 | Not installed, thru-hole resistors |
+| R33, R35 | 2 | 100k Ω ± 5% resistors (0805) |
+| R34, R36 | 2 | 1k Ω ± 5% resistors (0805) |
+| R37 | 1 | 10k Ω ± 5% resistor (0805) |
+| SW1, SW2 | 2 | Pushbutton switches, momentary, normally open |
+| U1 | 1 | MAX5591AEUI (28-pin TSSOP) |
+| U2 | 1 | +2.5V voltage reference (8-pin SO) Maxim MAX6126AASA25 |
+| - | 3 | Shunts |
+| - | 1 | MAX5591 EV kit PC board |
+| - | 1 | MAX5591 EV kit software CD |
 
 SPI is a trademark of Motorola, Inc. Windows is a registered trademark of Microsoft Corp.
 
@@ -43,10 +43,10 @@ Features
 
 ## Ordering Information
 
-| PART           | TEMP RANGE       | INTERFACE TYPE           |
-|----------------|------------------|--------------------------|
-| MAX5591EVKIT   | 0 ° C to +70 ° C | User-supplied SPI master |
-| MAX5591EVCMOD2 | 0 ° C to +70 ° C | Windows software         |
+| PART | TEMP RANGE | INTERFACE TYPE |
+| - | - | - |
+| MAX5591EVKIT | 0 ° C to +70 ° C | User-supplied SPI master |
+| MAX5591EVCMOD2 | 0 ° C to +70 ° C | Windows software |
 
 Note: The MAX5591 software is included with the MAX5591 EV kit but is designed for use with the complete EV system. The EV system includes both the Maxim command module and the EV kit. If the Windows software will not be used, the EV kit board can be purchased without the Maxim command module.
 
@@ -54,27 +54,27 @@ Note: To evaluate the MAX5591\_EUI/MAX5593\_EUI/ MAX5595\_EUI, request a free sa
 
 ## MAX5591EVCMOD2 Component List
 
-| PART         |   QTY | DESCRIPTION            |
-|--------------|-------|------------------------|
-| MAX5591EVKIT |     1 | MAX5591 EV kit         |
-| CMOD232      |     1 | CMOD232 command module |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX5591EVKIT | 1 | MAX5591 EV kit |
+| CMOD232 | 1 | CMOD232 command module |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| TDK        | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate you are using the MAX5591 when contacting these component suppliers.
 
 ## MAX5591 EV Kit Files
 
-| FILE         | DESCRIPTION                                |
-|--------------|--------------------------------------------|
-| INSTALL.EXE  | Installs the EV kit files on your computer |
-| MAX5591.EXE  | Application program                        |
-| HELPFILE.HTM | MAX5591 EV kit help file                   |
-| UNINST.INI   | Uninstalls the EV kit software             |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX5591.EXE | Application program |
+| HELPFILE.HTM | MAX5591 EV kit help file |
+| UNINST.INI | Uninstalls the EV kit software |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -139,12 +139,12 @@ Figure 1. Main Window of the MAX5591 Evaluation Software
 
 Table 1. Main Window Control Descriptions of the MAX5591 EV Kit Software
 
-| CONTROL   | DESCRIPTION                                               |
-|-----------|-----------------------------------------------------------|
-|           | Allows the user to select the active tab.                 |
-|           | Shows the CMOD232 debugging tools.                        |
-|           | Gives access to the help file and the about box.          |
-|           | Shows the shutdown mode and shutdown status of DACA-DACH. |
+| CONTROL | DESCRIPTION |
+| - | - |
+|  | Allows the user to select the active tab. |
+|  | Shows the CMOD232 debugging tools. |
+|  | Gives access to the help file and the about box. |
+|  | Shows the shutdown mode and shutdown status of DACA-DACH. |
 
 4
 
@@ -236,11 +236,11 @@ The MAX5591 EV kit board provides a proven layout for evaluating the MAX5591 8-c
 
 ## Table 2. CMOD232 Jumper J1 (System DVDD Voltage)
 
-| SHUNT POSITION   | DV DD VOLTAGE (V)                                             |
-|------------------|---------------------------------------------------------------|
-| 1-2              | 3.3                                                           |
-| 2-3*             | 5.0                                                           |
-| Open             | DO NOT OPERATE KIT WITH J1 OPEN! PERMANENT DAMAGE WILL OCCUR. |
+| SHUNT POSITION | DV DD VOLTAGE (V) |
+| - | - |
+| 1-2 | 3.3 |
+| 2-3* | 5.0 |
+| Open | DO NOT OPERATE KIT WITH J1 OPEN! PERMANENT DAMAGE WILL OCCUR. |
 
 <!-- image -->
 
@@ -252,11 +252,11 @@ Jumper JU2 gives the user the flexibility to connect UPIO1 to the CMOD232 comman
 
 Table 3. Power-Up State Input (PU)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                  |
-|----------|------------------|----------------------------------------------|
-| JU1      | 1-2              | DAC outputs set to full scale upon power-up. |
-| JU1      | 2-3*             | DAC outputs set to zero upon power-up.       |
-| JU1      | Open             | DAC outputs set to midscale upon power-up.   |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | DAC outputs set to full scale upon power-up. |
+| JU1 | 2-3* | DAC outputs set to zero upon power-up. |
+| JU1 | Open | DAC outputs set to midscale upon power-up. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -264,29 +264,29 @@ Table 3. Power-Up State Input (PU)
 
 ## Table 4. UPIO1 Route Selection (DOUT/UPIO1)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                            |
-|----------|------------------|------------------------------------------------------------------------|
-| JU2      | 1-2 2-3*         | UPIO1 user pad. CMOD232's SPI MISO line Required for readback commands |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 | 1-2 2-3* | UPIO1 user pad. CMOD232's SPI MISO line Required for readback commands |
 
 ## Table 5. Reference Selection (REF)
 
-| JUMPER   | PC BOARD TRACE   | DESCRIPTION                                                |
-|----------|------------------|------------------------------------------------------------|
-| JU3      | Short*           | On-board MAX6126 +2.5V reference option.                   |
-| JU3      | Open             | Cut trace and attach an external reference to the REF pad. |
+| JUMPER | PC BOARD TRACE | DESCRIPTION |
+| - | - | - |
+| JU3 | Short* | On-board MAX6126 +2.5V reference option. |
+| JU3 | Open | Cut trace and attach an external reference to the REF pad. |
 
 ## Table 6. Supply-Current Measurement (IAVDD/IDVDD)
 
-| JUMPER   | PC BOARD TRACE   | DESCRIPTION                                                                                                                                                 |
-|----------|------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU4/JU5  | Short* Open      | Normal operation. Cut traces and attach a current meter in series with the two open terminals to measure the supply current of AV DD (JU4) and DV DD (JU5). |
+| JUMPER | PC BOARD TRACE | DESCRIPTION |
+| - | - | - |
+| JU4/JU5 | Short* Open | Normal operation. Cut traces and attach a current meter in series with the two open terminals to measure the supply current of AV DD (JU4) and DV DD (JU5). |
 
 ## Table 7. Data Latch-In Clock Edge Select (DSP)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                  |
-|----------|------------------|----------------------------------------------|
-| JU6      | 1-2*             | Data latched in on the rising edge of SCLK.  |
-| JU6      | 2-3              | Data latched in on the falling edge of SCLK. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU6 | 1-2* | Data latched in on the rising edge of SCLK. |
+| JU6 | 2-3 | Data latched in on the falling edge of SCLK. |
 
 The MAX5591 EV kit has an on-board MAX6126 +2.5V reference, but also allows for a user-supplied external reference (0.25V to AVDD). Cut the PC board trace designated by jumper JU3 and apply an external reference to the REF pad. Table 5 shows the jumper JU3 reference type options.
 

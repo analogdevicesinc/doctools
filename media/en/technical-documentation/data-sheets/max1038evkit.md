@@ -9,18 +9,18 @@ Order the MAX1038EVKIT for comprehensive evaluation  of  the  MAX1038,  using  a
 
 ## MAX1038 EV Kit Files
 
-| PROGRAM     | FUNCTION                                   |
-|-------------|--------------------------------------------|
+| PROGRAM | FUNCTION |
+| - | - |
 | INSTALL.EXE | Installs the EV kit files on your computer |
-| MAX1038.EXE | Application program                        |
+| MAX1038.EXE | Application program |
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                  |
-|----------------|-------|------------------------------------------------------------------------------|
-| C1-C12         |    12 | 0.22µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C224KT           |
-| C13            |     1 | 100pF ±5%, 50V COG ceramic capacitor (0603) TDK C1608C0G1H101JT              |
-| C14, C15       |     2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104KT            |
-| D1, D2, D3, D4 |     4 | Zener diodes, Vz = 5.1V (3-pin SOT23) Diodes Inc. BZX84C5V1 Top mark: KZ2/Z2 |
-| J1             |     1 | Male DB25 right-angle plug                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C12 | 12 | 0.22µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C224KT |
+| C13 | 1 | 100pF ±5%, 50V COG ceramic capacitor (0603) TDK C1608C0G1H101JT |
+| C14, C15 | 2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104KT |
+| D1, D2, D3, D4 | 4 | Zener diodes, Vz = 5.1V (3-pin SOT23) Diodes Inc. BZX84C5V1 Top mark: KZ2/Z2 |
+| J1 | 1 | Male DB25 right-angle plug |
 
 Windows 95/98 is a registered trademark of Microsoft Corp.
 
@@ -37,33 +37,33 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX1038EVKIT | 0°C to +70°C | 16 QSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1038EVKIT | 0°C to +70°C | 16 QSOP |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | WEBSITE               |
-|-------------|--------------|-----------------------|
-| Diodes Inc. | 805-446-4800 | www.diodes.com        |
-| TDK         | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Inc. | 805-446-4800 | www.diodes.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Please indicate that you are using the MAX1038 when contacting these component suppliers.
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                   |
-|--------------------|-------|-----------------------------------------------|
-| R1-R12             |    12 | 14 Ω ±1% resistors (0603)                     |
-| R13, R17, R19, R23 |     4 | 100 Ω ±5% resistors (1206)                    |
-| R14, R15, R20, R21 |     4 | 47k Ω ±5% resistors (1206)                    |
-| R16, R22           |     2 | Open (1206) (not installed)                   |
-| R18, R24           |     2 | 4.7k Ω ±5% resistors (0603)                   |
-| U1                 |     1 | MAX1038AEEE (16-pin QSOP)                     |
-| U2                 |     1 | Logic inverter (14-pin SO), open drain 74HC05 |
-| None               |     1 | PC board, MAX1038 EV kit                      |
-| None               |     1 | 3.5in software disk, MAX1038 EV kit           |
-| None               |     1 | MAX1038 data sheet                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1-R12 | 12 | 14 Ω ±1% resistors (0603) |
+| R13, R17, R19, R23 | 4 | 100 Ω ±5% resistors (1206) |
+| R14, R15, R20, R21 | 4 | 47k Ω ±5% resistors (1206) |
+| R16, R22 | 2 | Open (1206) (not installed) |
+| R18, R24 | 2 | 4.7k Ω ±5% resistors (0603) |
+| U1 | 1 | MAX1038AEEE (16-pin QSOP) |
+| U2 | 1 | Logic inverter (14-pin SO), open drain 74HC05 |
+| None | 1 | PC board, MAX1038 EV kit |
+| None | 1 | 3.5in software disk, MAX1038 EV kit |
+| None | 1 | MAX1038 data sheet |
 
 Maxim Integrated Products
 

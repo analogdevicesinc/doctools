@@ -22,40 +22,40 @@ The  characterization  circuit  (Figure  1b)  is  provided  for eye diagram eval
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX4952AEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                                                 |
-|---------------------------|-------|---------------------------------------------------------------------------------------------|
-| C1-C12, C19- C26, C32-C35 |    24 | 0.01 F F Q 10%, 25V X7R ceramic capacitors (0402) Murata GRM155R71E103KA TDK C1005X7R1E103K |
-| C13-C16, C27- C30         |     8 | 2.2 F F Q 10%, 10V X7R ceramic capacitors (0603) Murata GRM188R71A225K                      |
-| C17, C31                  |     2 | 1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K TDK C1608X7R1C105K     |
-| C18                       |     1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K TDK C1005X7R1C104K    |
-| D1                        |     1 | Green LED (0603)                                                                            |
-| H1                        |     1 | Disk-drive power connector                                                                  |
-| J1, J2                    |     2 | 7-position SAS vertical connectors                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C12, C19- C26, C32-C35 | 24 | 0.01 F F Q 10%, 25V X7R ceramic capacitors (0402) Murata GRM155R71E103KA TDK C1005X7R1E103K |
+| C13-C16, C27- C30 | 8 | 2.2 F F Q 10%, 10V X7R ceramic capacitors (0603) Murata GRM188R71A225K |
+| C17, C31 | 2 | 1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K TDK C1608X7R1C105K |
+| C18 | 1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K TDK C1005X7R1C104K |
+| D1 | 1 | Green LED (0603) |
+| H1 | 1 | Disk-drive power connector |
+| J1, J2 | 2 | 7-position SAS vertical connectors |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| JU1-JU10      |    10 | 3-pin headers, 0.1in centers                                        |
-| JU11          |     1 | 2-pin header, 0.1in centers                                         |
-| P1-P10        |    10 | Edge-mount receptacle SMA connectors                                |
-| R1            |     1 | 200 I Q 5% resistor (0603)                                          |
-| R2, R3        |     2 | 49.9 I Q 1% resistors (0603)                                        |
-| U1, U2        |     2 | 1.5/3.0/6.0GT/s SAS/SATA redrivers (28 TQFN-EP*) Maxim MAX4952ACTI+ |
-| U3            |     1 | 3.3V regulator (6 SOT23) Maxim MAX6329TPUT-T+ (Top Mark: AAIP)      |
-| -             |    11 | Shunts                                                              |
-| -             |     1 | PCB: MAX4952A EVALUATION KIT+                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1-JU10 | 10 | 3-pin headers, 0.1in centers |
+| JU11 | 1 | 2-pin header, 0.1in centers |
+| P1-P10 | 10 | Edge-mount receptacle SMA connectors |
+| R1 | 1 | 200 I Q 5% resistor (0603) |
+| R2, R3 | 2 | 49.9 I Q 1% resistors (0603) |
+| U1, U2 | 2 | 1.5/3.0/6.0GT/s SAS/SATA redrivers (28 TQFN-EP*) Maxim MAX4952ACTI+ |
+| U3 | 1 | 3.3V regulator (6 SOT23) Maxim MAX6329TPUT-T+ (Top Mark: AAIP) |
+| - | 11 | Shunts |
+| - | 1 | PCB: MAX4952A EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX4952A when contacting these component suppliers.
 
@@ -105,19 +105,19 @@ The  MAX4952A  evaluation  kit  (EV  kit)  evaluates  the MAX4952A  dual-channel
 
 Table 1. Default Shunt Positions
 
-| JUMPER                 | SHUNT POSITION   |
-|------------------------|------------------|
-| JU1-JU4, JU7,JU8, JU10 | 2-3              |
-| JU5, JU9               | 1-2              |
-| JU6                    | 2-3 (SAS)        |
-| JU11                   | Installed        |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| JU1-JU4, JU7,JU8, JU10 | 2-3 |
+| JU5, JU9 | 1-2 |
+| JU6 | 2-3 (SAS) |
+| JU11 | Installed |
 
 ## Table 2. Jumper JU11 Function
 
-| SHUNT POSITION   | VCC PIN (U1)                     | DESCRIPTION                                                     |
-|------------------|----------------------------------|-----------------------------------------------------------------|
-| Installed*       | Connected to on-board LDO output | U1 powered by LDO output (+3.3V)                                |
-| Not installed    | Connected to external supply     | Powered by +3.3V from an external supply or SAS power connector |
+| SHUNT POSITION | VCC PIN (U1) | DESCRIPTION |
+| - | - | - |
+| Installed* | Connected to on-board LDO output | U1 powered by LDO output (+3.3V) |
+| Not installed | Connected to external supply | Powered by +3.3V from an external supply or SAS power connector |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -135,35 +135,35 @@ The  MAX4952A  (U1)  is  enabled/disabled  by  configuring  jumper  JU5  (see  T
 
 ## Table 3. Jumper JU6 Function
 
-| SHUNT POSITION   | MODE PIN (U1)      | DESCRIPTION       |
-|------------------|--------------------|-------------------|
-| 1-2              | Connected to +3.3V | Signal type: SATA |
-| 2-3*             | Connected to GND   | Signal type: SAS  |
-| Not installed    | Not connected      | Signal type: SAS  |
+| SHUNT POSITION | MODE PIN (U1) | DESCRIPTION |
+| - | - | - |
+| 1-2 | Connected to +3.3V | Signal type: SATA |
+| 2-3* | Connected to GND | Signal type: SAS |
+| Not installed | Not connected | Signal type: SAS |
 
 ## Table 4. Jumper JU5 Function
 
-| SHUNT POSITION   | EN PIN (U1)        | DESCRIPTION                                              |
-|------------------|--------------------|----------------------------------------------------------|
-| 1-2*             | Connected to +3.3V | Buffers enabled for normal operation                     |
-| 2-3              | Connected to GND   | Buffers disabled and device is in low-power standby mode |
-| Not installed    | Not connected      | Buffers disabled and device is in low-power standby mode |
+| SHUNT POSITION | EN PIN (U1) | DESCRIPTION |
+| - | - | - |
+| 1-2* | Connected to +3.3V | Buffers enabled for normal operation |
+| 2-3 | Connected to GND | Buffers disabled and device is in low-power standby mode |
+| Not installed | Not connected | Buffers disabled and device is in low-power standby mode |
 
 ## Table 5. Jumper JU1 Function
 
-| SHUNT POSITION   | EQ0 PIN (U1)       | DESCRIPTION                |
-|------------------|--------------------|----------------------------|
-| 1-2              | Connected to +3.3V | Host equalization enabled  |
-| 2-3*             | Connected to GND   | Host equalization disabled |
-| Not installed    | Not connected      | Host equalization disabled |
+| SHUNT POSITION | EQ0 PIN (U1) | DESCRIPTION |
+| - | - | - |
+| 1-2 | Connected to +3.3V | Host equalization enabled |
+| 2-3* | Connected to GND | Host equalization disabled |
+| Not installed | Not connected | Host equalization disabled |
 
 ## Table 6. Jumper JU3 Function
 
-| SHUNT POSITION   | EQ1 PIN (U1)       | DESCRIPTION                  |
-|------------------|--------------------|------------------------------|
-| 1-2              | Connected to +3.3V | Device equalization enabled  |
-| 2-3*             | Connected to GND   | Device equalization disabled |
-| Not installed    | Not connected      | Device equalization disabled |
+| SHUNT POSITION | EQ1 PIN (U1) | DESCRIPTION |
+| - | - | - |
+| 1-2 | Connected to +3.3V | Device equalization enabled |
+| 2-3* | Connected to GND | Device equalization disabled |
+| Not installed | Not connected | Device equalization disabled |
 
 <!-- image -->
 
@@ -187,35 +187,35 @@ The  characterization  circuit  is  provided  as  a  separate test circuit for e
 
 ## Table 7. Jumper JU2 Function
 
-| SHUNT POSITION   | PE0 PIN (U1)       | DESCRIPTION               |
-|------------------|--------------------|---------------------------|
-| 1-2              | Connected to +3.3V | Host preemphasis enabled  |
-| 2-3*             | Connected to GND   | Host preemphasis disabled |
-| Not installed    | Not connected      | Host preemphasis disabled |
+| SHUNT POSITION | PE0 PIN (U1) | DESCRIPTION |
+| - | - | - |
+| 1-2 | Connected to +3.3V | Host preemphasis enabled |
+| 2-3* | Connected to GND | Host preemphasis disabled |
+| Not installed | Not connected | Host preemphasis disabled |
 
 ## Table 8. Jumper JU4 Function
 
-| SHUNT POSITION   | PE1 PIN (U1)       | DESCRIPTION                 |
-|------------------|--------------------|-----------------------------|
-| 1-2              | Connected to +3.3V | Device preemphasis enabled  |
-| 2-3*             | Connected to GND   | Device preemphasis disabled |
-| Not installed    | Not connected      | Device preemphasis disabled |
+| SHUNT POSITION | PE1 PIN (U1) | DESCRIPTION |
+| - | - | - |
+| 1-2 | Connected to +3.3V | Device preemphasis enabled |
+| 2-3* | Connected to GND | Device preemphasis disabled |
+| Not installed | Not connected | Device preemphasis disabled |
 
 ## Table 9. Jumper JU10 Function
 
-| SHUNT POSITION   | MODE PIN (U2)            | DESCRIPTION       |
-|------------------|--------------------------|-------------------|
-| 1-2              | Connected to VCC (+3.3V) | Signal type: SATA |
-| 2-3*             | Connected to GND         | Signal type: SAS  |
-| Not installed    | Not connected            | Signal type: SAS  |
+| SHUNT POSITION | MODE PIN (U2) | DESCRIPTION |
+| - | - | - |
+| 1-2 | Connected to VCC (+3.3V) | Signal type: SATA |
+| 2-3* | Connected to GND | Signal type: SAS |
+| Not installed | Not connected | Signal type: SAS |
 
 ## Table 10. Jumper JU9 Function
 
-| SHUNT POSITION   | EN PIN (U2)              | DESCRIPTION                                              |
-|------------------|--------------------------|----------------------------------------------------------|
-| 1-2*             | Connected to VCC (+3.3V) | Buffers enabled for normal operation                     |
-| 2-3              | Connected to GND         | Buffers disabled and device is in low-power standby mode |
-| Not installed    | Not connected            | Buffers disabled and device is in low-power standby mode |
+| SHUNT POSITION | EN PIN (U2) | DESCRIPTION |
+| - | - | - |
+| 1-2* | Connected to VCC (+3.3V) | Buffers enabled for normal operation |
+| 2-3 | Connected to GND | Buffers disabled and device is in low-power standby mode |
+| Not installed | Not connected | Buffers disabled and device is in low-power standby mode |
 
 4      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -245,19 +245,19 @@ The  MAX4952A  channel  0  can  be  evaluated  with  or without  preemphasis.  C
 
 ## Table 11. Jumper JU7 Function
 
-| SHUNT POSITION   | EQ0 PIN (U2)             | DESCRIPTION                     |
-|------------------|--------------------------|---------------------------------|
-| 1-2              | Connected to VCC (+3.3V) | Channel 0 equalization enabled  |
-| 2-3*             | Connected to GND         | Channel 0 equalization disabled |
-| Not installed    | Not connected            | Channel 0 equalization disabled |
+| SHUNT POSITION | EQ0 PIN (U2) | DESCRIPTION |
+| - | - | - |
+| 1-2 | Connected to VCC (+3.3V) | Channel 0 equalization enabled |
+| 2-3* | Connected to GND | Channel 0 equalization disabled |
+| Not installed | Not connected | Channel 0 equalization disabled |
 
 ## Table 12. Jumper JU8 Function
 
-| SHUNT POSITION   | PE0 PIN (U2)             | DESCRIPTION                    |
-|------------------|--------------------------|--------------------------------|
-| 1-2              | Connected to VCC (+3.3V) | Channel 0 preemphasis enabled  |
-| 2-3*             | Connected to GND         | Channel 0 preemphasis disabled |
-| Not installed    | Not connected            | Channel 0 preemphasis disabled |
+| SHUNT POSITION | PE0 PIN (U2) | DESCRIPTION |
+| - | - | - |
+| 1-2 | Connected to VCC (+3.3V) | Channel 0 preemphasis enabled |
+| 2-3* | Connected to GND | Channel 0 preemphasis disabled |
+| Not installed | Not connected | Channel 0 preemphasis disabled |
 
 <!-- image -->
 

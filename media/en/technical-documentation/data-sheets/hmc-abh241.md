@@ -37,16 +37,16 @@ The HmC-aBH241 is a four stage Gaas HemT mmiC medium  Power  amplifier  which  o
 
 ## Electrical specifications, T a = +25° C, Vdd1= Vdd2= Vdd3= 5V, Idd1 + Idd2 + Idd3= 220ma [2]
 
-| Parameter                                | min.   | Typ.    | max.   | Units   |
-|------------------------------------------|--------|---------|--------|---------|
-| frequency range                          |        | 50 - 66 |        | GHz     |
-| Gain                                     | 19     | 24      |        | dB      |
-| input return Loss                        |        | 15      |        | dB      |
-| output return Loss                       |        | 15      |        | dB      |
-| output Power for 1 dB Compression (P1dB) |        | 17      |        | dBm     |
-| output Third order intercept (iP3)       |        | 25      |        | dBm     |
-| saturated output Power (Psat)            |        | 19      |        | dBm     |
-| supply Current (idd1 + idd2 + idd3)      |        | 220     |        | ma      |
+| Parameter | min. | Typ. | max. | Units |
+| - | - | - | - | - |
+| frequency range |  | 50 - 66 |  | GHz |
+| Gain | 19 | 24 |  | dB |
+| input return Loss |  | 15 |  | dB |
+| output return Loss |  | 15 |  | dB |
+| output Power for 1 dB Compression (P1dB) |  | 17 |  | dBm |
+| output Third order intercept (iP3) |  | 25 |  | dBm |
+| saturated output Power (Psat) |  | 19 |  | dBm |
+| supply Current (idd1 + idd2 + idd3) |  | 220 |  | ma |
 
 [2] adjust Vgg1 = Vgg2 = Vgg3 between -1V to +0.3V (typ -0.3V) to achieve idd total  = 220ma v04.0823
 
@@ -82,20 +82,20 @@ v04.0823
 
 ## absolute Maximum Ratings
 
-| normal 5.0 V supply to GnD    | +5.5 Vdc          |
-|-------------------------------|-------------------|
-| Gate Bias Voltage             | -1 to +0.3 Vdc    |
-| rf input Power (Vdd = +5.0 V) | 2 dBm             |
-| storage Temperature           | -65 °C to + 150°C |
-| max Peak reflow Temperature   | +180 °C           |
+| normal 5.0 V supply to GnD | +5.5 Vdc |
+| - | - |
+| Gate Bias Voltage | -1 to +0.3 Vdc |
+| rf input Power (Vdd = +5.0 V) | 2 dBm |
+| storage Temperature | -65 °C to + 150°C |
+| max Peak reflow Temperature | +180 °C |
 
 ## Reliability Information
 
-| maximum Junction Temperature                | +180 °C          |
-|---------------------------------------------|------------------|
-| normal Junction Temperature (T = +85 °C)    | +140.6 °C        |
-| Thermal resistance (Junction to Die Bottom) | +50.6 °C/w       |
-| operating Temperature                       | -55 °C to + 85°C |
+| maximum Junction Temperature | +180 °C |
+| - | - |
+| normal Junction Temperature (T = +85 °C) | +140.6 °C |
+| Thermal resistance (Junction to Die Bottom) | +50.6 °C/w |
+| operating Temperature | -55 °C to + 85°C |
 
 ## Outline Drawing
 
@@ -114,9 +114,9 @@ v04.0823
 
 ## Die Packaging Information [1]
 
-| standard        | alternate   |
-|-----------------|-------------|
-| GP-2 (Gel Pack) | [2]         |
+| standard | alternate |
+| - | - |
+| GP-2 (Gel Pack) | [2] |
 
 [1] Refer to the 'Packaging Information' section for die packaging dimensions.
 
@@ -132,13 +132,13 @@ v04.0823
 
 ## Pad Descriptions
 
-| Pad number          | function         | Description                                                                                                                                   | interface schematic   |
-|---------------------|------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|-----------------------|
-| 1                   | rfin             | This pad is aC coupled and matched to 50 ohms.                                                                                                |                       |
-| 2, 4, 6, 10, 12, 14 | Vgg1, Vgg2 Vgg3  | Gate control for amplifier. Please follow 'mmiC amplifier Biasing Procedure' application note. see assembly for required external components. |                       |
-| 3, 5, 7, 9, 11, 13  | Vdd1, Vdd2, Vdd3 | Power supply Voltage for the amplifier. see assembly for required external components.                                                        |                       |
-| 8                   | rfoUT            | This pad is aC coupled and matched to 50 ohms.                                                                                                |                       |
-| Die Bottom          | GnD              | Die bottom must be connected to rf/DC ground.                                                                                                 |                       |
+| Pad number | function | Description | interface schematic |
+| - | - | - | - |
+| 1 | rfin | This pad is aC coupled and matched to 50 ohms. |  |
+| 2, 4, 6, 10, 12, 14 | Vgg1, Vgg2 Vgg3 | Gate control for amplifier. Please follow 'mmiC amplifier Biasing Procedure' application note. see assembly for required external components. |  |
+| 3, 5, 7, 9, 11, 13 | Vdd1, Vdd2, Vdd3 | Power supply Voltage for the amplifier. see assembly for required external components. |  |
+| 8 | rfoUT | This pad is aC coupled and matched to 50 ohms. |  |
+| Die Bottom | GnD | Die bottom must be connected to rf/DC ground. |  |
 
 v04.0823
 

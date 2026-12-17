@@ -11,15 +11,15 @@ Order the EV kit (MAX1276EVKIT) for use with a logic analyzer or if the 68HC16MO
 
 To evaluate other members of the family, request a free sample and see the Evaluating Other Devices section for instructions.
 
-| DESIGNATION                          |   QTY | DESCRIPTION                                                                        |
-|--------------------------------------|-------|------------------------------------------------------------------------------------|
-| C1                                   |     1 | 1nF, 50V C0G capacitor (0603) TDK C1608C0G1H102J or equivalent                     |
-| C2                                   |     0 | Not installed (0603)                                                               |
-| C3, C6, C9                           |     3 | 0.01µF ±10%, 16V ceramic capacitors (0402) Taiyo Yuden EMK105BJ103KV or equivalent |
-| C4, C7, C10, C12, C16, C18, C22, C24 |     8 | 0.1µF ±10%, 10V ceramic capacitors (0402) TDK C1005X5R1A104K or equivalent         |
-| C5                                   |     1 | 4.7µF ±10%, 6.3V ceramic capacitor (0805) TDK 2012X5R0J475K or equivalent          |
-| C8, C11, C13, C14, C19, C25          |     6 | 10µF ±10%, 6.3V ceramic capacitors (0805) TDK 2012X5R0J106M or equivalent          |
-| C15, C20                             |     2 | 100pF ±10% ceramic capacitors (0603) TDK C1608C0G1H101K or equivalent              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1nF, 50V C0G capacitor (0603) TDK C1608C0G1H102J or equivalent |
+| C2 | 0 | Not installed (0603) |
+| C3, C6, C9 | 3 | 0.01µF ±10%, 16V ceramic capacitors (0402) Taiyo Yuden EMK105BJ103KV or equivalent |
+| C4, C7, C10, C12, C16, C18, C22, C24 | 8 | 0.1µF ±10%, 10V ceramic capacitors (0402) TDK C1005X5R1A104K or equivalent |
+| C5 | 1 | 4.7µF ±10%, 6.3V ceramic capacitor (0805) TDK 2012X5R0J475K or equivalent |
+| C8, C11, C13, C14, C19, C25 | 6 | 10µF ±10%, 6.3V ceramic capacitors (0805) TDK 2012X5R0J106M or equivalent |
+| C15, C20 | 2 | 100pF ±10% ceramic capacitors (0603) TDK C1608C0G1H101K or equivalent |
 
 Windows is a registered trademark of Microsoft Corp.
 
@@ -33,37 +33,37 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | INTERFACE TYPE   |
-|--------------|------------------|------------------|
-| MAX1276EVKIT | User supplied    | 0°C to +70°C     |
-| MAX1276EVC16 | Windows software | 0°C to +70°C     |
+| PART | TEMP RANGE | INTERFACE TYPE |
+| - | - | - |
+| MAX1276EVKIT | User supplied | 0°C to +70°C |
+| MAX1276EVC16 | Windows software | 0°C to +70°C |
 
 Note: The MAX1276 software is designed for use with the complete MAX1276EVC16 EV system. (It includes the 68HC16MODULE-DIP and the MAX1276EVKIT). The MAX1276EVKIT board can be purchased separately for use with a logic analyzer or other µCs.
 
 ## MAX1276 EV System Component List
 
-| PART             |   QTY | DESCRIPTION      |
-|------------------|-------|------------------|
-| MAX1276EVKIT     |     1 | MAX1276 EV kit   |
-| 68HC16MODULE-DIP |     1 | 68HC16 µC module |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1276EVKIT | 1 | MAX1276 EV kit |
+| 68HC16MODULE-DIP | 1 | 68HC16 µC module |
 
 ## MAX1276 EV Kit Component List
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                              |
-|-------------------|-------|--------------------------------------------------------------------------|
-| C17, C23, C29-C32 |     6 | 10µF, 10V ceramic capacitors (1210) TDK C3225X5R1A106M or equivalent     |
-| C21               |     1 | 1µF ±10%, 6.3V ceramic capacitor (0603) TDK C1608X5R0J105K or equivalent |
-| JU1, JU3          |     2 | 3-pin jumpers                                                            |
-| JU2               |     1 | 4-pin jumper                                                             |
-| JU4               |     1 | 2 x 3-pin jumper                                                         |
-| JU5, JU6          |     2 | 2-pin jumpers                                                            |
-| P1                |     1 | 2 x 4 connector                                                          |
-| P2                |     1 | 2 x 20 right-angle socket                                                |
-| R1, R2, R8        |     3 | 12 Ω ±5% resistors (0805)                                                |
-| R3-R6             |     4 | 10k Ω ±5% resistors (0805)                                               |
-| R7                |     1 | 100 Ω ±5% resistor (0805)                                                |
-| R12-R15, R17-R20  |     8 | 1k Ω ±1% resistors (0805)                                                |
-| R16               |     1 | 53.6 Ω ±1%, 0.5W resistor (2010)                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C17, C23, C29-C32 | 6 | 10µF, 10V ceramic capacitors (1210) TDK C3225X5R1A106M or equivalent |
+| C21 | 1 | 1µF ±10%, 6.3V ceramic capacitor (0603) TDK C1608X5R0J105K or equivalent |
+| JU1, JU3 | 2 | 3-pin jumpers |
+| JU2 | 1 | 4-pin jumper |
+| JU4 | 1 | 2 x 3-pin jumper |
+| JU5, JU6 | 2 | 2-pin jumpers |
+| P1 | 1 | 2 x 4 connector |
+| P2 | 1 | 2 x 20 right-angle socket |
+| R1, R2, R8 | 3 | 12 Ω ±5% resistors (0805) |
+| R3-R6 | 4 | 10k Ω ±5% resistors (0805) |
+| R7 | 1 | 100 Ω ±5% resistor (0805) |
+| R12-R15, R17-R20 | 8 | 1k Ω ±1% resistors (0805) |
+| R16 | 1 | 53.6 Ω ±1%, 0.5W resistor (2010) |
 
 Maxim Integrated Products
 
@@ -77,17 +77,17 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                           |
-|---------------|-------|---------------------------------------|
-| ACIN          |     1 | SMA connector                         |
-| U1            |     1 | MAX1276ETC (12-pin TQFN)              |
-| U2, U3        |     2 | MAX4430ESA (8-pin SO)                 |
-| U4            |     1 | Texas Instruments SN74LVC1G08DBVR     |
-| FB1           |     1 | Ferrite bead (0805) Murata BLM21A102S |
-| FB2           |     1 | 0 Ω resistor (0805)                   |
-| -             |     7 | Shunts                                |
-| -             |     1 | CD-ROM with MAX1276 EV kit software   |
-| -             |     1 | MAX1276 EV kit PC board               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| ACIN | 1 | SMA connector |
+| U1 | 1 | MAX1276ETC (12-pin TQFN) |
+| U2, U3 | 2 | MAX4430ESA (8-pin SO) |
+| U4 | 1 | Texas Instruments SN74LVC1G08DBVR |
+| FB1 | 1 | Ferrite bead (0805) Murata BLM21A102S |
+| FB2 | 1 | 0 Ω resistor (0805) |
+| - | 7 | Shunts |
+| - | 1 | CD-ROM with MAX1276 EV kit software |
+| - | 1 | MAX1276 EV kit PC board |
 
 ## MAX1276 Stand-Alone EV Kit
 
@@ -121,10 +121,10 @@ Follow the steps below to verify board operation. Do not turn on the power suppl
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX1276 when contacting these component suppliers.
 
@@ -143,15 +143,15 @@ SPI is a trademark of Motorola, Inc.
 
 ## Table 1. Default Jumper Configuration (MAX1276)
 
-| JUMPER   | SETTING   | CONNECTION                                             |
-|----------|-----------|--------------------------------------------------------|
-| JU1      | 2-3       | AIN+ connected to output of positive input buffer (U2) |
-| JU2      | 1-3       | AIN- connected to ground                               |
-| JU3      | 1-2       | VREF connected to VREF I/O pad                         |
-| JU4      | 1-3       | Input of positive input buffer (U2) connected to ACIN  |
-| JU4      | 4-6       | Input of negative input buffer (U3) grounded           |
-| JU5      | Shorted   | VLOG pin connected to VLOGIC pad                       |
-| JU6      | Shorted   | VDD pin connected to VDD pad                           |
+| JUMPER | SETTING | CONNECTION |
+| - | - | - |
+| JU1 | 2-3 | AIN+ connected to output of positive input buffer (U2) |
+| JU2 | 1-3 | AIN- connected to ground |
+| JU3 | 1-2 | VREF connected to VREF I/O pad |
+| JU4 | 1-3 | Input of positive input buffer (U2) connected to ACIN |
+| JU4 | 4-6 | Input of negative input buffer (U3) grounded |
+| JU5 | Shorted | VLOG pin connected to VLOGIC pad |
+| JU6 | Shorted | VDD pin connected to VDD pad |
 
 <!-- image -->
 
@@ -159,18 +159,18 @@ A voltmeter can be used to monitor DC input levels at the AIN+ SENSE and AIN- SE
 
 Table 2. Default Input Voltages
 
-| PAD    | SUPPLY                        | VOLTAGE                                               |
-|--------|-------------------------------|-------------------------------------------------------|
-| VDD    | VDD supply                    | +5.0V                                                 |
-| VLOGIC | VLOG supply                   | +5.0V                                                 |
-| VREF   | VREF                          | No connection (output)                                |
-| +7V    | Positive supply for U2 and U3 | +7.0V                                                 |
-| -3V    | Negative supply for U2 and U3 | -3.0V                                                 |
-| AGND   | Analog ground                 | Ground for analog circuits                            |
-| DGND   | Digital ground                | Ground for digital circuits                           |
-| CMP    | AIN+ common- mode voltage     | 2.048V or desired common-mode voltage                 |
-| CMM    | AIN- common-mode voltage      | No connection required, connected to AGND through R20 |
-| ACIN   | AC input                      | 4.096V P-P                                            |
+| PAD | SUPPLY | VOLTAGE |
+| - | - | - |
+| VDD | VDD supply | +5.0V |
+| VLOGIC | VLOG supply | +5.0V |
+| VREF | VREF | No connection (output) |
+| +7V | Positive supply for U2 and U3 | +7.0V |
+| -3V | Negative supply for U2 and U3 | -3.0V |
+| AGND | Analog ground | Ground for analog circuits |
+| DGND | Digital ground | Ground for digital circuits |
+| CMP | AIN+ common- mode voltage | 2.048V or desired common-mode voltage |
+| CMM | AIN- common-mode voltage | No connection required, connected to AGND through R20 |
+| ACIN | AC input | 4.096V P-P |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -180,23 +180,23 @@ Table 2. Default Input Voltages
 
 Figure 1. Jumper Locations
 
-| JUMPER   | SELECTION   | FUNCTION                                        |
-|----------|-------------|-------------------------------------------------|
-| JU1      | 1-2         | AIN+ connected to AIN+ pad (unbuffered)         |
-| JU1      | 2-3         | AIN+ connected to output of U2 (buffered)       |
-| JU2      | 1-2         | AIN- connected to output of U3 (buffered)       |
-| JU2      | 1-3         | AIN- connected to ground (unbuffered)           |
-| JU2      | 1-4         | AIN- connected to AIN- pad (unbuffered)         |
-| JU3      | 1-2         | VREF connected to VREF I/O pad                  |
-| JU3      | 2-3         | VREF connected to VDD (external reference only) |
-| JU4      | 1-3         | AC input of U2 connected to ACIN                |
-| JU4      | 3-5         | AC input of U2 connected to GND                 |
-| JU4      | 2-4         | AC input of U3 connected to ACIN                |
-| JU4      | 4-6         | AC input of U3 connected to GND                 |
-| JU5      | Shorted     | VL pin connected to VLOGIC pad                  |
-| JU5      | Open        | External ammeter connection                     |
-| JU6      | Shorted     | VDD pin connected to VDD pad                    |
-| JU6      | Open        | External ammeter connection                     |
+| JUMPER | SELECTION | FUNCTION |
+| - | - | - |
+| JU1 | 1-2 | AIN+ connected to AIN+ pad (unbuffered) |
+| JU1 | 2-3 | AIN+ connected to output of U2 (buffered) |
+| JU2 | 1-2 | AIN- connected to output of U3 (buffered) |
+| JU2 | 1-3 | AIN- connected to ground (unbuffered) |
+| JU2 | 1-4 | AIN- connected to AIN- pad (unbuffered) |
+| JU3 | 1-2 | VREF connected to VREF I/O pad |
+| JU3 | 2-3 | VREF connected to VDD (external reference only) |
+| JU4 | 1-3 | AC input of U2 connected to ACIN |
+| JU4 | 3-5 | AC input of U2 connected to GND |
+| JU4 | 2-4 | AC input of U3 connected to ACIN |
+| JU4 | 4-6 | AC input of U3 connected to GND |
+| JU5 | Shorted | VL pin connected to VLOGIC pad |
+| JU5 | Open | External ammeter connection |
+| JU6 | Shorted | VDD pin connected to VDD pad |
+| JU6 | Open | External ammeter connection |
 
 <!-- image -->
 
@@ -244,15 +244,15 @@ A wide array of suitable supply sources is available. HP/Agilent E3620A or E3631
 
 ## MAX1276 EV Kit Program Files
 
-| FILE          | DESCRIPTION                                                                                                                                                                 |
-|---------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MAX1276.EXE   | Application program that runs under Windows                                                                                                                                 |
-| MAX1276.HLP   | Help file                                                                                                                                                                   |
-| KIT1276.C16   | Binary code downloaded into 68HC16 µC                                                                                                                                       |
-| KIT1276.ASM   | Main source code for the KIT1276.C16 program, provided for reference. Maxim holds the copyright but allows customers to adapt the program for their own use without charge. |
-| INSTALL.EXE   | Installs the EV kit files on your computer                                                                                                                                  |
-| UNINST.INI    | Database for uninstall program                                                                                                                                              |
-| UNINSTALL.EXE | Removes the EV kit files from your computer. This is automatically copied to C:\WINDOWS during installation.                                                                |
+| FILE | DESCRIPTION |
+| - | - |
+| MAX1276.EXE | Application program that runs under Windows |
+| MAX1276.HLP | Help file |
+| KIT1276.C16 | Binary code downloaded into 68HC16 µC |
+| KIT1276.ASM | Main source code for the KIT1276.C16 program, provided for reference. Maxim holds the copyright but allows customers to adapt the program for their own use without charge. |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| UNINST.INI | Database for uninstall program |
+| UNINSTALL.EXE | Removes the EV kit files from your computer. This is automatically copied to C:\WINDOWS during installation. |
 
 ## Required Equipment
 
@@ -270,24 +270,24 @@ The MAX1276EVC16 EV system includes both the MAX1276EVKit board and a 68HC16 µC
 
 ## Table 4. Supplies for Optional Devices and Allowed Reference Jumper Settings
 
-|   RESOLUTION (BITS) | JU3    | REFERENCE VOLTAGE (V)   | V DD SUPPLY (V)   | OUTPUT CODING   | DEVICE   |
-|---------------------|--------|-------------------------|-------------------|-----------------|----------|
-|                  10 | 1-2 or | External 0 to VDD       | 2.7 to 3.6        | Unipolar        | MAX1070  |
-|                  10 | 1-2 or | External 0 to VDD       | 2.7 to 3.6        | Bipolar         | MAX1071  |
-|                  10 | 2-3    | External 0 to VDD       | 4.5 to 5.25       | Unipolar        | MAX1072  |
-|                  10 | 1-2 or | External 0 to VDD       | 4.5 to 5.25       | Bipolar         | MAX1075  |
-|                     | 1-2    | Internal 2.048          | 2.7 to 3.6        | Unipolar        | MAX1077  |
-|                     | 1-2    | Internal 2.048          | 2.7 to 3.6        | Bipolar         | MAX1079  |
-|                     | 1-2    | Internal 4.096          | 4.5 to 5.25       | Unipolar        | MAX1076  |
-|                     | 1-2    | Internal 4.096          | 4.5 to 5.25       | Bipolar         | MAX1078  |
-|                  12 | 1-2 or | External 0 to VDD       | 2.7 to 3.6        | Unipolar        | MAX1224  |
-|                  12 | 1-2 or | External 0 to VDD       | 2.7 to 3.6        | Bipolar         | MAX1225  |
-|                  12 | 2-3    | External 0 to VDD       | 4.5 to 5.25       | Unipolar        | MAX1274  |
-|                  12 | 1-2 or | External 0 to VDD       | 4.5 to 5.25       | Bipolar         | MAX1275  |
-|                     | 1-2    | Internal 2.048          | 2.7 to 3.6        | Unipolar        | MAX1277  |
-|                     | 1-2    | Internal 2.048          | 2.7 to 3.6        | Bipolar         | MAX1279  |
-|                     | 1-2    | Internal 4.096          | 4.5 to 5.25       | Unipolar        | MAX1276  |
-|                     | 1-2    | Internal 4.096          | 4.5 to 5.25       | Bipolar         | MAX1278  |
+| RESOLUTION (BITS) | JU3 | REFERENCE VOLTAGE (V) | V DD SUPPLY (V) | OUTPUT CODING | DEVICE |
+| - | - | - | - | - | - |
+| 10 | 1-2 or | External 0 to VDD | 2.7 to 3.6 | Unipolar | MAX1070 |
+| 10 | 1-2 or | External 0 to VDD | 2.7 to 3.6 | Bipolar | MAX1071 |
+| 10 | 2-3 | External 0 to VDD | 4.5 to 5.25 | Unipolar | MAX1072 |
+| 10 | 1-2 or | External 0 to VDD | 4.5 to 5.25 | Bipolar | MAX1075 |
+|  | 1-2 | Internal 2.048 | 2.7 to 3.6 | Unipolar | MAX1077 |
+|  | 1-2 | Internal 2.048 | 2.7 to 3.6 | Bipolar | MAX1079 |
+|  | 1-2 | Internal 4.096 | 4.5 to 5.25 | Unipolar | MAX1076 |
+|  | 1-2 | Internal 4.096 | 4.5 to 5.25 | Bipolar | MAX1078 |
+| 12 | 1-2 or | External 0 to VDD | 2.7 to 3.6 | Unipolar | MAX1224 |
+| 12 | 1-2 or | External 0 to VDD | 2.7 to 3.6 | Bipolar | MAX1225 |
+| 12 | 2-3 | External 0 to VDD | 4.5 to 5.25 | Unipolar | MAX1274 |
+| 12 | 1-2 or | External 0 to VDD | 4.5 to 5.25 | Bipolar | MAX1275 |
+|  | 1-2 | Internal 2.048 | 2.7 to 3.6 | Unipolar | MAX1277 |
+|  | 1-2 | Internal 2.048 | 2.7 to 3.6 | Bipolar | MAX1279 |
+|  | 1-2 | Internal 4.096 | 4.5 to 5.25 | Unipolar | MAX1276 |
+|  | 1-2 | Internal 4.096 | 4.5 to 5.25 | Bipolar | MAX1278 |
 
 - Power supplies for the MAX1276EVKIT:
 - 1) +5.0V VDD supply
@@ -493,18 +493,18 @@ Figure 5. Valid Unipolar Waveform Examples
 
 ## Table 5. Input Signal Configurations
 
-| INPUT MODE          | CASE (FIGURES 5 AND 6)   | ACIN MAG.   | CMP PAD   | CMM PAD   | AIN+ RANGE             | AIN- RANGE             | JU1   | JU2   | JU4      |
-|---------------------|--------------------------|-------------|-----------|-----------|------------------------|------------------------|-------|-------|----------|
-| DC Buffered         | -                        | N/C         | VDC+      | N/C       | VDC+ (DC)              | GND (DC)               | 2-3   | 1-3   | 3-5, 4-6 |
-| DC Buffered         | -                        | N/C         | VDC+      | VDC-      | VDC+ (DC)              | VDC- (DC)              | 2-3   | 1-2   | 3-5, 4-6 |
-| Unipolar Buffered   | USP (Ground)             | VREF        | VREF / 2  | N/C       | GND to VREF            | GND (DC)               | 2-3   | 1-3   | 1-3, 4-6 |
-| Unipolar Buffered   | USP                      | VREF        | VREF / 2  | 0         | 0 to VREF              | 0 (DC)                 | 2-3   | 1-2   | 1-3, 4-6 |
-| Unipolar Buffered   | USM                      | VREF        | VREF      | VREF / 2  | VREF (DC)              | 0 to VREF              | 2-3   | 1-2   | 3-5, 2-4 |
-| Unipolar Buffered   | UD                       | VREF / 2    | 0.75 VREF | 0.25 VREF | VREF / 2 to VREF       | 0 to VREF / 2          | 2-3   | 1-2   | 1-3, 2-4 |
-| Bipolar Buffered    | BSP                      | VREF        | VREF / 2  | VREF / 2  | 0 to VREF              | VREF / 2 (DC)          | 2-3   | 1-2   | 1-3, 4-6 |
-| Bipolar Buffered    | BSM                      | VREF        | VREF / 2  | VREF /2   | VREF / 2 (DC)          | 0 to VREF              | 2-3   | 1-2   | 3-5, 2-4 |
-| Bipolar Buffered    | BD                       | VREF / 2    | VREF / 2  | VREF /2   | -VREF / 2 to +VREF / 2 | +VREF / 2 to -VREF / 2 | 2-3   | 1-2   | 1-3, 2-4 |
-| Direct-Drive Inputs | -                        | N/C         | N/C       | N/C       | Connected to AIN+ pad  | Connected to AIN- pad  | 1-2   | 1-4   | 3-5, 4-6 |
+| INPUT MODE | CASE (FIGURES 5 AND 6) | ACIN MAG. | CMP PAD | CMM PAD | AIN+ RANGE | AIN- RANGE | JU1 | JU2 | JU4 |
+| - | - | - | - | - | - | - | - | - | - |
+| DC Buffered | - | N/C | VDC+ | N/C | VDC+ (DC) | GND (DC) | 2-3 | 1-3 | 3-5, 4-6 |
+| DC Buffered | - | N/C | VDC+ | VDC- | VDC+ (DC) | VDC- (DC) | 2-3 | 1-2 | 3-5, 4-6 |
+| Unipolar Buffered | USP (Ground) | VREF | VREF / 2 | N/C | GND to VREF | GND (DC) | 2-3 | 1-3 | 1-3, 4-6 |
+| Unipolar Buffered | USP | VREF | VREF / 2 | 0 | 0 to VREF | 0 (DC) | 2-3 | 1-2 | 1-3, 4-6 |
+| Unipolar Buffered | USM | VREF | VREF | VREF / 2 | VREF (DC) | 0 to VREF | 2-3 | 1-2 | 3-5, 2-4 |
+| Unipolar Buffered | UD | VREF / 2 | 0.75 VREF | 0.25 VREF | VREF / 2 to VREF | 0 to VREF / 2 | 2-3 | 1-2 | 1-3, 2-4 |
+| Bipolar Buffered | BSP | VREF | VREF / 2 | VREF / 2 | 0 to VREF | VREF / 2 (DC) | 2-3 | 1-2 | 1-3, 4-6 |
+| Bipolar Buffered | BSM | VREF | VREF / 2 | VREF /2 | VREF / 2 (DC) | 0 to VREF | 2-3 | 1-2 | 3-5, 2-4 |
+| Bipolar Buffered | BD | VREF / 2 | VREF / 2 | VREF /2 | -VREF / 2 to +VREF / 2 | +VREF / 2 to -VREF / 2 | 2-3 | 1-2 | 1-3, 2-4 |
+| Direct-Drive Inputs | - | N/C | N/C | N/C | Connected to AIN+ pad | Connected to AIN- pad | 1-2 | 1-4 | 3-5, 4-6 |
 
 ## Supply Decoupling Capacitors
 
@@ -528,11 +528,11 @@ Figure 6. Valid Bipolar Waveform Examples
 
 ## Table 6. Reference Configurations
 
-| TEST-DEVICE REFERENCE   | VREF-PAD FUNCTION   | JU3   |
-|-------------------------|---------------------|-------|
-| Internal                | Output              | 1-2   |
-| External (VREF)         | Input               | 1-2   |
-| External (VDD)          | N/C                 | 2-3   |
+| TEST-DEVICE REFERENCE | VREF-PAD FUNCTION | JU3 |
+| - | - | - |
+| Internal | Output | 1-2 |
+| External (VREF) | Input | 1-2 |
+| External (VDD) | N/C | 2-3 |
 
 with  their  ground  nodes connected to the RGND pin. The traces should be made as wide as possible to minimize parasitics and the reference capacitors should be mounted as close to the ADC as possible.
 

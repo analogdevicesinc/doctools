@@ -35,38 +35,38 @@ The HMC8205BCHIPS is ideal for pulsed or continuous wave (CW) applications, such
 
 ## TABLE OF CONTENTS
 
-| Features.............................................................................................. 1   |
-|------------------------------------------------------------------------------------------------------------|
-| Applications ...................................................................................... 1      |
-| Functional Block Diagram.............................................................. 1                   |
-| General Description......................................................................... 1             |
-| Revision History ............................................................................... 2         |
-| Specifications .................................................................................... 3      |
-| Electrical Specifications............................................................... 3                 |
-| Absolute Maximum Ratings ........................................................... 5                     |
-| Thermal Resistance...................................................................... 5                 |
-| ESD Caution.................................................................................. 5            |
-| Pin Configuration and Function Description.............................. 6                                 |
-| Interface Schematics ....................................................................                  |
+| Features.............................................................................................. 1 |
+| - |
+| Applications ...................................................................................... 1 |
+| Functional Block Diagram.............................................................. 1 |
+| General Description......................................................................... 1 |
+| Revision History ............................................................................... 2 |
+| Specifications .................................................................................... 3 |
+| Electrical Specifications............................................................... 3 |
+| Absolute Maximum Ratings ........................................................... 5 |
+| Thermal Resistance...................................................................... 5 |
+| ESD Caution.................................................................................. 5 |
+| Pin Configuration and Function Description.............................. 6 |
+| Interface Schematics .................................................................... |
 
 ## REVISION HISTORY
 
-| 4/2020-Rev. 0 to Rev.A                                                               |
-|--------------------------------------------------------------------------------------|
+| 4/2020-Rev. 0 to Rev.A |
+| - |
 | Updated Outline Dimensions....................................................... 19 |
 
 11/2018-Revision 0: Initial Version
 
-| Typical Performance Characteristics .............................................7                                                             |
-|------------------------------------------------------------------------------------------------------------------------------------------------|
-| Theory of Operation...................................................................... 15                                                   |
-| Applications Information ............................................................. 16                                                      |
-| Recommended Bias Sequencing .............................................. 16                                                                  |
+| Typical Performance Characteristics .............................................7 |
+| - |
+| Theory of Operation...................................................................... 15 |
+| Applications Information ............................................................. 16 |
+| Recommended Bias Sequencing .............................................. 16 |
 | Mounting and Bonding Techniques for Millimeterwave GaAs MMICs.............................................................................. 16 |
-| Typical Application Circuit .......................................................... 18                                                      |
-| Assembly Diagram..................................................................... 18                                                       |
-| Outline Dimensions....................................................................... 19                                                   |
-| Ordering Guide .......................................................................... 19                                                   |
+| Typical Application Circuit .......................................................... 18 |
+| Assembly Diagram..................................................................... 18 |
+| Outline Dimensions....................................................................... 19 |
+| Ordering Guide .......................................................................... 19 |
 
 ## SPECIFICATIONS
 
@@ -76,51 +76,51 @@ TA = 25°C, supply voltage (VDD) = 50 V, total supply current (IDQ) = 1300 mA, a
 
 Table 1.
 
-| Parameter                    |   Min | Typ   |   Max | Unit   |
-|------------------------------|-------|-------|-------|--------|
-| FREQUENCY RANGE              |   0.4 |       |   0.8 | GHz    |
-| GAIN                         |       |       |       |        |
-| Small Signal Gain            |       | 24    |       | dB     |
-| Gain Flatness                |       | ±0.5  |       | dB     |
-| RETURN LOSS                  |       |       |       |        |
-| Input                        |       | 6     |       | dB     |
-| Output                       |       | 6.5   |       | dB     |
-| POWER                        |       |       |       |        |
-| Output (P OUT )              |       |       |       |        |
-| Input Power (P IN ) = 24dBm  |       | 43    |       | dBm    |
-| P IN = 28dBm                 |       | 46    |       | dBm    |
-| Gain                         |       |       |       |        |
-| P IN = 24dBm                 |       | 19    |       | dB     |
-| P IN = 28dBm                 |       | 17    |       | dB     |
-| POWER ADDEDEFFICIENCY (PAE)  |       |       |       |        |
-| P IN = 24dBm                 |       | 35    |       | %      |
-| P IN = 28dBm                 |       | 40    |       | %      |
-| TOTAL SUPPLY CURRENT (I DQ ) |       | 1300  |       | mA     |
-| SUPPLY VOLTAGE (V DD )       |    28 | 50    |    55 | V      |
+| Parameter | Min | Typ | Max | Unit |
+| - | - | - | - | - |
+| FREQUENCY RANGE | 0.4 |  | 0.8 | GHz |
+| GAIN |  |  |  |  |
+| Small Signal Gain |  | 24 |  | dB |
+| Gain Flatness |  | ±0.5 |  | dB |
+| RETURN LOSS |  |  |  |  |
+| Input |  | 6 |  | dB |
+| Output |  | 6.5 |  | dB |
+| POWER |  |  |  |  |
+| Output (P OUT ) |  |  |  |  |
+| Input Power (P IN ) = 24dBm |  | 43 |  | dBm |
+| P IN = 28dBm |  | 46 |  | dBm |
+| Gain |  |  |  |  |
+| P IN = 24dBm |  | 19 |  | dB |
+| P IN = 28dBm |  | 17 |  | dB |
+| POWER ADDEDEFFICIENCY (PAE) |  |  |  |  |
+| P IN = 24dBm |  | 35 |  | % |
+| P IN = 28dBm |  | 40 |  | % |
+| TOTAL SUPPLY CURRENT (I DQ ) |  | 1300 |  | mA |
+| SUPPLY VOLTAGE (V DD ) | 28 | 50 | 55 | V |
 
 TA = 25°C, VDD = 50 V, IDQ = 1300 mA, and frequency range = 0.8 GHz to 4 GHz, unless otherwise noted.
 
-| Parameter                    | Min                         | Typ                         | Max                         | Unit                        |
-|------------------------------|-----------------------------|-----------------------------|-----------------------------|-----------------------------|
-| FREQUENCY RANGE              | 0.8                         |                             | 4                           | GHz                         |
-| GAIN                         | GAIN                        | GAIN                        | GAIN                        | GAIN                        |
-| Small Signal Gain            | 23                          | 25                          |                             | dB                          |
-| Gain Flatness                |                             | ±0.8                        |                             | dB                          |
-| RETURN LOSS                  | RETURN LOSS                 | RETURN LOSS                 | RETURN LOSS                 | RETURN LOSS                 |
-| Input                        |                             | 11                          |                             | dB                          |
-| Output                       |                             | 10                          |                             | dB                          |
-| POWER                        | POWER                       | POWER                       | POWER                       | POWER                       |
-| Output (P OUT )              | Output (P OUT )             | Output (P OUT )             | Output (P OUT )             | Output (P OUT )             |
-| Input Power (P IN ) = 24dBm  | 43                          | 45.5                        |                             | dBm                         |
-| P IN = 28dBm                 |                             | 46.5                        |                             | dBm                         |
-| Gain                         | Gain                        | Gain                        | Gain                        | Gain                        |
-| P IN = 24dBm                 |                             | 22                          |                             | dB                          |
-| P IN = 28dBm                 |                             | 19                          |                             | dB                          |
-| POWER ADDEDEFFICIENCY (PAE)  | POWER ADDEDEFFICIENCY (PAE) | POWER ADDEDEFFICIENCY (PAE) | POWER ADDEDEFFICIENCY (PAE) | POWER ADDEDEFFICIENCY (PAE) |
-| P IN = 24dBm                 |                             | 35                          |                             | %                           |
-| P IN = 28dBm                 |                             | 40                          |                             | %                           |
-| TOTAL SUPPLY CURRENT (I DQ ) |                             | 1300                        |                             | mA                          |
-| SUPPLY VOLTAGE (V DD )       | 28                          | 50                          | 55                          | V                           |
+| Parameter | Min | Typ | Max | Unit |
+| - | - | - | - | - |
+| FREQUENCY RANGE | 0.8 |  | 4 | GHz |
+| GAIN | GAIN | GAIN | GAIN | GAIN |
+| Small Signal Gain | 23 | 25 |  | dB |
+| Gain Flatness |  | ±0.8 |  | dB |
+| RETURN LOSS | RETURN LOSS | RETURN LOSS | RETURN LOSS | RETURN LOSS |
+| Input |  | 11 |  | dB |
+| Output |  | 10 |  | dB |
+| POWER | POWER | POWER | POWER | POWER |
+| Output (P OUT ) | Output (P OUT ) | Output (P OUT ) | Output (P OUT ) | Output (P OUT ) |
+| Input Power (P IN ) = 24dBm | 43 | 45.5 |  | dBm |
+| P IN = 28dBm |  | 46.5 |  | dBm |
+| Gain | Gain | Gain | Gain | Gain |
+| P IN = 24dBm |  | 22 |  | dB |
+| P IN = 28dBm |  | 19 |  | dB |
+| POWER ADDEDEFFICIENCY (PAE) | POWER ADDEDEFFICIENCY (PAE) | POWER ADDEDEFFICIENCY (PAE) | POWER ADDEDEFFICIENCY (PAE) | POWER ADDEDEFFICIENCY (PAE) |
+| P IN = 24dBm |  | 35 |  | % |
+| P IN = 28dBm |  | 40 |  | % |
+| TOTAL SUPPLY CURRENT (I DQ ) |  | 1300 |  | mA |
+| SUPPLY VOLTAGE (V DD ) | 28 | 50 | 55 | V |
 
 ## [HMC8205BCHIPS](https://www.analog.com/HMC8205?doc=HMC8205BCHIPS.pdf)
 
@@ -128,42 +128,42 @@ TA = 25°C, VDD = 50 V, IDQ = 1300 mA, and frequency range = 4 GHz to 6 GHz, unl
 
 Table 3.
 
-| Parameter                    |   Min | Typ   |   Max | Unit   |
-|------------------------------|-------|-------|-------|--------|
-| FREQUENCY RANGE              |     4 |       |     6 | GHz    |
-| GAIN                         |       |       |       |        |
-| Small Signal Gain            |  24.5 | 26.5  |       | dB     |
-| Gain Flatness                |       | ±1.4  |       | dB     |
-| RETURN LOSS                  |       |       |       |        |
-| Input                        |       | 8     |       | dB     |
-| Output                       |       | 9     |       | dB     |
-| POWER                        |       |       |       |        |
-| Output (P OUT )              |       |       |       |        |
-| Input Power (P IN ) = 24dBm  |  43.5 | 45.5  |       | dBm    |
-| P IN = 28dBm                 |       | 46    |       | dBm    |
-| Gain                         |       |       |       |        |
-| P IN = 24dBm                 |       | 19    |       | dB     |
-| P IN = 28dBm                 |       | 18.5  |       | dB     |
-| POWER ADDEDEFFICIENCY (PAE)  |       |       |       |        |
-| P IN = 24dBm                 |       | 32    |       | %      |
-| P IN = 28dBm                 |       | 32    |       | %      |
-| TOTAL SUPPLY CURRENT (I DQ ) |       | 1300  |       | mA     |
-| SUPPLY VOLTAGE (V DD )       |    28 | 50    |    55 | V      |
+| Parameter | Min | Typ | Max | Unit |
+| - | - | - | - | - |
+| FREQUENCY RANGE | 4 |  | 6 | GHz |
+| GAIN |  |  |  |  |
+| Small Signal Gain | 24.5 | 26.5 |  | dB |
+| Gain Flatness |  | ±1.4 |  | dB |
+| RETURN LOSS |  |  |  |  |
+| Input |  | 8 |  | dB |
+| Output |  | 9 |  | dB |
+| POWER |  |  |  |  |
+| Output (P OUT ) |  |  |  |  |
+| Input Power (P IN ) = 24dBm | 43.5 | 45.5 |  | dBm |
+| P IN = 28dBm |  | 46 |  | dBm |
+| Gain |  |  |  |  |
+| P IN = 24dBm |  | 19 |  | dB |
+| P IN = 28dBm |  | 18.5 |  | dB |
+| POWER ADDEDEFFICIENCY (PAE) |  |  |  |  |
+| P IN = 24dBm |  | 32 |  | % |
+| P IN = 28dBm |  | 32 |  | % |
+| TOTAL SUPPLY CURRENT (I DQ ) |  | 1300 |  | mA |
+| SUPPLY VOLTAGE (V DD ) | 28 | 50 | 55 | V |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
 ## Table 4.
 
-| Parameter                                                                  | Rating                 |
-|----------------------------------------------------------------------------|------------------------|
-| Drain Bias Voltage (V DD x)                                                | 60 V dc                |
-| Gate Bias Voltage (V GG 1)                                                 | -8 V dc to 0 V dc      |
-| Radio Frequency Input Power (RFIN)                                         | 35dBm                  |
-| ContinuousPower Dissipation (P DISS ),T=85°C (Derate 826 mW/°C Above 85°C) | 115.7W                 |
-| Storage Temperature Range                                                  | -65°C to +150°C        |
-| Operating Temperature Range                                                | -55°C to +85°C         |
-| Electrostatic Discharge (ESD) Sensitivity                                  |                        |
-| Human Body Model (HBM)                                                     | Class 1A, Passed 375 V |
+| Parameter | Rating |
+| - | - |
+| Drain Bias Voltage (V DD x) | 60 V dc |
+| Gate Bias Voltage (V GG 1) | -8 V dc to 0 V dc |
+| Radio Frequency Input Power (RFIN) | 35dBm |
+| ContinuousPower Dissipation (P DISS ),T=85°C (Derate 826 mW/°C Above 85°C) | 115.7W |
+| Storage Temperature Range | -65°C to +150°C |
+| Operating Temperature Range | -55°C to +85°C |
+| Electrostatic Discharge (ESD) Sensitivity |  |
+| Human Body Model (HBM) | Class 1A, Passed 375 V |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -175,16 +175,16 @@ Thermal performance is directly linked to mounting substrate design and operatin
 
 ## Table 5. Thermal Resistance
 
-| Package Type   |   θ JC | Unit   |
-|----------------|--------|--------|
-| C-5-7          |   1.21 | °C/W   |
+| Package Type | θ JC | Unit |
+| - | - | - |
+| C-5-7 | 1.21 | °C/W |
 
 ## Table 6. Reliability Information
 
-| Parameter                                                               |   Temperature (°C) |
-|-------------------------------------------------------------------------|--------------------|
-| Junction Temperature to Maintain 1,000,000 HourMeanTimetoFailure (MTTF) |                225 |
-| Nominal Junction Temperature (T = 85°C, V DD = 50 V, I DQ = 1300 mA)    |              163.7 |
+| Parameter | Temperature (°C) |
+| - | - |
+| Junction Temperature to Maintain 1,000,000 HourMeanTimetoFailure (MTTF) | 225 |
+| Nominal Junction Temperature (T = 85°C, V DD = 50 V, I DQ = 1300 mA) | 163.7 |
 
 ## ESD CAUTION
 
@@ -198,14 +198,14 @@ Figure 2. Pad Configuration
 
 Table 7. Pad Function Descriptions
 
-| Pad No.    | Mnemonic   | Description                                                                                                               |
-|------------|------------|---------------------------------------------------------------------------------------------------------------------------|
-| 1          | RFIN       | RF Input (RFIN). This pin is ac-coupled and internally matched to 50 Ω. See Figure 4 for the RFIN interface schematic.    |
-| 2          | V DD 2     | Drain Bias for Second Stage of Amplifier. See Figure 3 for the V DD 2 interface schematic.                                |
-| 3          | RFOUT      | RF Output (RFOUT). This pin is ac-coupled and internally matched to 50 Ω. See Figure 7 for the RFOUT interface schematic. |
-| 4          | V GG 1     | Gate Control for Second Stage of Amplifier. See Figure 6 for the V GG 1 interface schematic.                              |
-| 5          | V DD 1     | Drain Bias for First Stage of Amplifier. See Figure 5 for the V DD 1 interface schematic.                                 |
-| Die Bottom | GND        | Ground. Die bottom must be connected to RF and dc ground. See Figure 8 interface schematic.                               |
+| Pad No. | Mnemonic | Description |
+| - | - | - |
+| 1 | RFIN | RF Input (RFIN). This pin is ac-coupled and internally matched to 50 Ω. See Figure 4 for the RFIN interface schematic. |
+| 2 | V DD 2 | Drain Bias for Second Stage of Amplifier. See Figure 3 for the V DD 2 interface schematic. |
+| 3 | RFOUT | RF Output (RFOUT). This pin is ac-coupled and internally matched to 50 Ω. See Figure 7 for the RFOUT interface schematic. |
+| 4 | V GG 1 | Gate Control for Second Stage of Amplifier. See Figure 6 for the V GG 1 interface schematic. |
+| 5 | V DD 1 | Drain Bias for First Stage of Amplifier. See Figure 5 for the V DD 1 interface schematic. |
+| Die Bottom | GND | Ground. Die bottom must be connected to RF and dc ground. See Figure 8 interface schematic. |
 
 ## INTERFACE SCHEMATICS
 
@@ -491,12 +491,12 @@ Figure 57. Typical Application Circuit
 
 Table 8. Capacitor Values
 
-| Reference Designator   | Description               | PartNumber        | Manufacturer                               |
-|------------------------|---------------------------|-------------------|--------------------------------------------|
-| C1, C5, and C6         | 1 µF capacitors, 100 V    | GRM31CR72A105KA01 | Murata                                     |
-| C2 and C7              | 1000 pF capacitors, 100 V | V30BZ102M6SX      | Knowles Capacitors/Dielectric Laboratories |
-| C3                     | 100 pF capacitor, 16 V    | SA1212B101MGH5N-L | Presidio Components                        |
-| C4                     | 0.01 µF capacitor, 16 V   | MVL3030X103MGH5C  | Presidio Components                        |
+| Reference Designator | Description | PartNumber | Manufacturer |
+| - | - | - | - |
+| C1, C5, and C6 | 1 µF capacitors, 100 V | GRM31CR72A105KA01 | Murata |
+| C2 and C7 | 1000 pF capacitors, 100 V | V30BZ102M6SX | Knowles Capacitors/Dielectric Laboratories |
+| C3 | 100 pF capacitor, 16 V | SA1212B101MGH5N-L | Presidio Components |
+| C4 | 0.01 µF capacitor, 16 V | MVL3030X103MGH5C | Presidio Components |
 
 ## ASSEMBLY DIAGRAM
 
@@ -512,9 +512,9 @@ Figure 58. Assembly Diagram
 
 Figure 59. 5-Pad Bare Die [CHIP] (C-5-7) Dimensions shown in millimeters
 
-| Model 1       | Temperature Range   | Package Description   | Package Option   |
-|---------------|---------------------|-----------------------|------------------|
-| HMC8205BCHIPS | -55°C to +85°C      | 5-Pad Bare Die [CHIP] | C-5-7            |
+| Model 1 | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| HMC8205BCHIPS | -55°C to +85°C | 5-Pad Bare Die [CHIP] | C-5-7 |
 
 ## ORDERING GUIDE
 

@@ -5,13 +5,13 @@
 
 The MAX44248 evaluation kit (EV kit) provides a proven design  to  evaluate  the  MAX44248  low-power,  dual  op amps  in  an  8-pin F MAX M package.  The  EV  kit  circuit is  preconfigured as noninverting amplifiers, but can be adapted  to  other  topologies  by  changing  a  few  components.  The  component  pads  use  a  0805  package, making  them  easy  to  solder  and  replace.  The  EV  kit comes with a MAX44248AUA+ installed.
 
-| DESIGNATION                        |   QTY | DESCRIPTION                                                                                                      |
-|------------------------------------|-------|------------------------------------------------------------------------------------------------------------------|
-| C1, C10                            |     2 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H104K                                           |
-| C2, C20                            |     2 | 4.7 F F Q 10%, 50V X7R ceramic capacitors (1210) Murata GRM32ER71H475K                                           |
-| C3-C9, C13-C19                     |     0 | Not installed, ceramic capacitors (0805) C3, C4, C9, C13, C14, C19 are short (PC trace); C5-C8, C15-C18 are open |
-| GND                                |     6 | Black test points                                                                                                |
-| INAN, INAP, INBN, INBP, OUTA, OUTB |     6 | White test points                                                                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C10 | 2 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H104K |
+| C2, C20 | 2 | 4.7 F F Q 10%, 50V X7R ceramic capacitors (1210) Murata GRM32ER71H475K |
+| C3-C9, C13-C19 | 0 | Not installed, ceramic capacitors (0805) C3, C4, C9, C13, C14, C19 are short (PC trace); C5-C8, C15-C18 are open |
+| GND | 6 | Black test points |
+| INAN, INAP, INBN, INBP, OUTA, OUTB | 6 | White test points |
 
 ## MAX44248 Evaluation Kit
 
@@ -29,23 +29,23 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                                |
-|---------------------------|-------|----------------------------------------------------------------------------|
-| JU1-JU5                   |     5 | 2-pin headers                                                              |
-| R1, R2, R11, R12          |     4 | 1k I Q 1% resistors (0805)                                                 |
-| R3, R4, R7, R13, R14, R17 |     0 | Not installed, resistors (0805)                                            |
-| R5, R15                   |     2 | 10k I Q 1% resistors (0805)                                                |
-| R6, R8, R16, R18          |     4 | 0 I Q 5% resistors (0805)                                                  |
-| TP1, TP2                  |     0 | Not installed, miniature test points                                       |
-| U1                        |     1 | 36V, ultra-precision, low-power, dual op amps (8 F MAX) Maxim MAX44248AUA+ |
-| VDD, VSS                  |     2 | Red test points                                                            |
-| -                         |     5 | Shunts                                                                     |
-| -                         |     1 | PCB: MAX44248 EVALUATION KIT                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1-JU5 | 5 | 2-pin headers |
+| R1, R2, R11, R12 | 4 | 1k I Q 1% resistors (0805) |
+| R3, R4, R7, R13, R14, R17 | 0 | Not installed, resistors (0805) |
+| R5, R15 | 2 | 10k I Q 1% resistors (0805) |
+| R6, R8, R16, R18 | 4 | 0 I Q 5% resistors (0805) |
+| TP1, TP2 | 0 | Not installed, miniature test points |
+| U1 | 1 | 36V, ultra-precision, low-power, dual op amps (8 F MAX) Maxim MAX44248AUA+ |
+| VDD, VSS | 2 | Red test points |
+| - | 5 | Shunts |
+| - | 1 | PCB: MAX44248 EVALUATION KIT |
 
 ## Component Supplier
 
-| SUPPLIER                              | PHONE        | WEBSITE                     |
-|---------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note:
@@ -102,18 +102,18 @@ The EV kit comes preconfigured as a noninverting amplifier. The gain is set by t
 
 ## Table 1. Jumper Descriptions (JU1-JU5)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                      |
-|----------|------------------|------------------------------------------------------------------|
-| JU1      | Pin 1            | Disconnects INAN from GND.                                       |
-| JU1      | 1-2*             | Connects INA- to GND through R1 for noninverting configuration.  |
-| JU2      | Pin 1*           | Disconnects INAP from GND.                                       |
-| JU2      | 1-2              | Connects INA+ to GND through R2.                                 |
-| JU3      | Pin 1            | Disconnects INBN from GND.                                       |
-| JU3      | 1-2*             | Connects INB- to GND through R11 for noninverting configuration. |
-| JU4      | Pin 1*           | Disconnects INBP from GND.                                       |
-| JU4      | 1-2              | Connects INB+ to GND through R12.                                |
-| JU5      | Pin 1            | Disconnects VSS from GND for dual-supply operation.              |
-| JU5      | 1-2*             | Connects VSS to GND for single-supply operation.                 |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Pin 1 | Disconnects INAN from GND. |
+| JU1 | 1-2* | Connects INA- to GND through R1 for noninverting configuration. |
+| JU2 | Pin 1* | Disconnects INAP from GND. |
+| JU2 | 1-2 | Connects INA+ to GND through R2. |
+| JU3 | Pin 1 | Disconnects INBN from GND. |
+| JU3 | 1-2* | Connects INB- to GND through R11 for noninverting configuration. |
+| JU4 | Pin 1* | Disconnects INBP from GND. |
+| JU4 | 1-2 | Connects INB+ to GND through R12. |
+| JU5 | Pin 1 | Disconnects VSS from GND for dual-supply operation. |
+| JU5 | 1-2* | Connects VSS to GND for single-supply operation. |
 
 ## Inverting Configuration
 
@@ -187,8 +187,8 @@ Figure 4. MAX44248 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX44248EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -197,9 +197,9 @@ Figure 4. MAX44248 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/12 | Initial release | - |
 
 <!-- image -->
 

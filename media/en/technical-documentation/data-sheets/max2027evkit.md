@@ -9,11 +9,11 @@ Contact MaximDirect sales at 888-629-4642 to check pricing and availability of t
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | WEBSITE                   |
-|------------|--------------|---------------------------|
-| Coilcraft  | 847-639-6400 | www.coilcraft.com         |
-| Johnson    | 507-833-8822 | www.johnsoncomponents.com |
-| Murata     | 770-436-1300 | www.murata.com            |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft | 847-639-6400 | www.coilcraft.com |
+| Johnson | 507-833-8822 | www.johnsoncomponents.com |
+| Murata | 770-436-1300 | www.murata.com |
 
 <!-- image -->
 
@@ -33,29 +33,29 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE     | IC PACKAGE   |
-|--------------|----------------|--------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX2027EVKIT | -40°C to +85°C | 20 TSSOP-EP* |
 
 ## Component List (Unmatched)
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                                         |
-|---------------------|-------|-------------------------------------------------------------------------------------|
-| C1, C3, C4 (Note 1) |     3 | 1000pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H102J                 |
-| C2, C5              |     2 | 100pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H101J                  |
-| C6, C7              |     2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K                 |
-| C8, C9              |     0 | Not installed                                                                       |
-| C10                 |     1 | 0.047µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E473K                |
-| J1, J2              |     2 | PC board edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856        |
-| J3                  |     1 | Header 5 × 2 (0.100 spacing for 0.062in thick board) Molex 10-88-1101 or equivalent |
-| J4                  |     0 | Not installed                                                                       |
-| L1                  |     1 | 330nH ±5% wire-wound IND (0805) Coilcraft 0805CS-331XJBC                            |
-| L2                  |     1 | 680nH ±5% wire-wound IND (1008) Coilcraft 1008CS-681XJBC                            |
-| L3                  |     1 | 0 Ω resistor (0603) (used as a jumper for unmatched board)                          |
-| L4                  |     0 | Not installed                                                                       |
-| R1                  |     1 | 825 Ω ±1% resistor (0603)                                                           |
-| R2-R6               |     5 | 47k Ω ±5% resistors (0603)                                                          |
-| U1                  |     1 | MAX2027EUP-T                                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C4 (Note 1) | 3 | 1000pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H102J |
+| C2, C5 | 2 | 100pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H101J |
+| C6, C7 | 2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C8, C9 | 0 | Not installed |
+| C10 | 1 | 0.047µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E473K |
+| J1, J2 | 2 | PC board edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
+| J3 | 1 | Header 5 × 2 (0.100 spacing for 0.062in thick board) Molex 10-88-1101 or equivalent |
+| J4 | 0 | Not installed |
+| L1 | 1 | 330nH ±5% wire-wound IND (0805) Coilcraft 0805CS-331XJBC |
+| L2 | 1 | 680nH ±5% wire-wound IND (1008) Coilcraft 1008CS-681XJBC |
+| L3 | 1 | 0 Ω resistor (0603) (used as a jumper for unmatched board) |
+| L4 | 0 | Not installed |
+| R1 | 1 | 825 Ω ±1% resistor (0603) |
+| R2-R6 | 5 | 47k Ω ±5% resistors (0603) |
+| U1 | 1 | MAX2027EUP-T |
 
 Note 1: If matching is not required, C3 is installed using one pad of L4 and one pad of C3.
 
@@ -69,12 +69,12 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Table 1. Suggested Components for Matching
 
-|   FREQUENCY (MHz) | COMPONENT   | VALUE   |   SIZE |
-|-------------------|-------------|---------|--------|
-|               300 | L3, L4      | 11nH    |   0603 |
-|               300 | C8, C9      | 6.8pF   |   0603 |
-|               400 | L3, L4      | 8.7nH   |   0603 |
-|               400 | C8, C9      | 5pF     |   0603 |
+| FREQUENCY (MHz) | COMPONENT | VALUE | SIZE |
+| - | - | - | - |
+| 300 | L3, L4 | 11nH | 0603 |
+| 300 | C8, C9 | 6.8pF | 0603 |
+| 400 | L3, L4 | 8.7nH | 0603 |
+| 400 | C8, C9 | 5pF | 0603 |
 
 ## Quick Start
 
@@ -109,32 +109,32 @@ Connect the header pins for B4-B0 to GND for maximum gain (15dB, typ). See Table
 
 Table 2. Attenuation Setting vs. GainControl Bits
 
-|   ATTENUATION (dB) |   B4 (16dB) | B3* (8dB)   |   B2 (4dB) |   B1 (2dB) |   B0 (1dB) |
-|--------------------|-------------|-------------|------------|------------|------------|
-|                  0 |           0 | 0           |          0 |          0 |          0 |
-|                  1 |           0 | 0           |          0 |          0 |          1 |
-|                  2 |           0 | 0           |          0 |          1 |          0 |
-|                  3 |           0 | 0           |          0 |          1 |          1 |
-|                  4 |           0 | 0           |          1 |          0 |          0 |
-|                  5 |           0 | 0           |          1 |          0 |          1 |
-|                  6 |           0 | 0           |          1 |          1 |          0 |
-|                  7 |           0 | 0           |          1 |          1 |          1 |
-|                  8 |           0 | 1           |          0 |          0 |          0 |
-|                  9 |           0 | 1           |          0 |          0 |          1 |
-|                 10 |           0 | 1           |          0 |          1 |          0 |
-|                 11 |           0 | 1           |          0 |          1 |          1 |
-|                 12 |           0 | 1           |          1 |          0 |          0 |
-|                 13 |           0 | 1           |          1 |          0 |          1 |
-|                 14 |           0 | 1           |          1 |          1 |          0 |
-|                 15 |           0 | 1           |          1 |          1 |          1 |
-|                 16 |           1 | X           |          0 |          0 |          0 |
-|                 17 |           1 | X           |          0 |          0 |          1 |
-|                 18 |           1 | X           |          0 |          1 |          0 |
-|                 19 |           1 | X           |          0 |          1 |          1 |
-|                 20 |           1 | X           |          1 |          0 |          0 |
-|                 21 |           1 | X           |          1 |          0 |          1 |
-|                 22 |           1 | X           |          1 |          1 |          0 |
-|                 23 |           1 | X           |          1 |          1 |          1 |
+| ATTENUATION (dB) | B4 (16dB) | B3* (8dB) | B2 (4dB) | B1 (2dB) | B0 (1dB) |
+| - | - | - | - | - | - |
+| 0 | 0 | 0 | 0 | 0 | 0 |
+| 1 | 0 | 0 | 0 | 0 | 1 |
+| 2 | 0 | 0 | 0 | 1 | 0 |
+| 3 | 0 | 0 | 0 | 1 | 1 |
+| 4 | 0 | 0 | 1 | 0 | 0 |
+| 5 | 0 | 0 | 1 | 0 | 1 |
+| 6 | 0 | 0 | 1 | 1 | 0 |
+| 7 | 0 | 0 | 1 | 1 | 1 |
+| 8 | 0 | 1 | 0 | 0 | 0 |
+| 9 | 0 | 1 | 0 | 0 | 1 |
+| 10 | 0 | 1 | 0 | 1 | 0 |
+| 11 | 0 | 1 | 0 | 1 | 1 |
+| 12 | 0 | 1 | 1 | 0 | 0 |
+| 13 | 0 | 1 | 1 | 0 | 1 |
+| 14 | 0 | 1 | 1 | 1 | 0 |
+| 15 | 0 | 1 | 1 | 1 | 1 |
+| 16 | 1 | X | 0 | 0 | 0 |
+| 17 | 1 | X | 0 | 0 | 1 |
+| 18 | 1 | X | 0 | 1 | 0 |
+| 19 | 1 | X | 0 | 1 | 1 |
+| 20 | 1 | X | 1 | 0 | 0 |
+| 21 | 1 | X | 1 | 0 | 1 |
+| 22 | 1 | X | 1 | 1 | 0 |
+| 23 | 1 | X | 1 | 1 | 1 |
 
 ## Testing the Power Gain
 

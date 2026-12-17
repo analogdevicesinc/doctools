@@ -59,12 +59,12 @@ The EV kit is fully assembled and tested. Use the following steps to verify boar
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | FUNCTION                                             |
-|----------|------------------|------------------------------------------------------|
-| J1_EN    | Pin 1-2          | Buck controller enabled                              |
-| J2_SYNC  | Pin 1-2          | Forced-PWM mode                                      |
-| J3_PGOOD | Installed        | PGOOD is pulled up to BIAS when OUT is in regulation |
-| J4_SPS   | Pin 1-2          | Spread spectrum disabled                             |
+| JUMPER | SHUNT POSITION | FUNCTION |
+| - | - | - |
+| J1_EN | Pin 1-2 | Buck controller enabled |
+| J2_SYNC | Pin 1-2 | Forced-PWM mode |
+| J3_PGOOD | Installed | PGOOD is pulled up to BIAS when OUT is in regulation |
+| J4_SPS | Pin 1-2 | Spread spectrum disabled |
 
 ## Detailed Description
 
@@ -94,8 +94,8 @@ where V FB  = 0.8V and R5 = 10k Ω ~50k Ω , and replace the output  capacitors 
 
 ## Ordering Information
 
-| PART           | TYPE                       |
-|----------------|----------------------------|
+| PART | TYPE |
+| - | - |
 | MAX20403EVKIT# | 3.3V output, 2.1MHz EV kit |
 
 # Denotes RoHS compliant.
@@ -114,25 +114,25 @@ The MAX20403  EV kit comes installed with the 3.3V/2.1MHz,  3.5A  variant  (MAX2
 
 ## MAX20403 EV Kit Bill of Materials
 
-| PARTS COMMON TO ALL VARIANTS              | PARTS COMMON TO ALL VARIANTS   | PARTS COMMON TO ALL VARIANTS   | PARTS COMMON TO ALL VARIANTS   | PARTS COMMON TO ALL VARIANTS                                              |
-|-------------------------------------------|--------------------------------|--------------------------------|--------------------------------|---------------------------------------------------------------------------|
-| REF DES                                   | MFG PART #                     | MANUFACTURER                   | VALUE                          | DESCRIPTION                                                               |
-| C0                                        | CGA3E3X7R1H474K080AE           | TDK                            | 0.47µF                         | 0.47µF ± 10% 50V Ceramic Capacitor X7R 0603                               |
-| C1, C2, C3                                | CGA3E2X7R1H104K080AE           | TDK                            | 0.1µF                          | 0.1µF ±10% 50V Ceramic Capacitor X7R 0603                                 |
-| C4                                        | EEE-TG1H220P                   | PANASONIC                      | 22µF                           | 22µF ±20% 50V Aluminum-Electrolytic Capacitor                             |
-| C5, C10                                   | C2012X7R1H225K125AC            | TDK                            | 2.2µF                          | 2.2µF ±10% 50V Ceramic Capacitor X7R 0805                                 |
-| C7                                        | CGA2B3X7R1H104M050BB           | TDK                            | 0.1µF                          | 0.1µF ±20% 50V Ceramic Capacitor X7R 0402                                 |
-| C8                                        | GRM188Z71C225KE43              | MURATA                         | 2.2µF                          | 2.2µF ±10% 16V Ceramic Capacitor X7R 0603                                 |
-| C21, C22                                  | GRM21BZ71H475KE15              | MURATA                         | 4.7µF                          | 4.7µF ±10% 50V Ceramic Capacitor X7R 0805                                 |
-| GND, GND2- GND5, VOUT, VSUP, VSUP_ FILTER | 5020                           | KEYSTONE                       | N/A                            | Test Point Diameter 0.094 inches                                          |
-| J1_EN, J2_SYNC, J4_SPS                    | PEC03SAAN                      | SULLINS                        | N/A                            | Connector Male Through Hole 3 Pin                                         |
-| J3_PGOOD                                  | PEC02SAAN                      | SULLINS                        | N/A                            | Connector Male Through Hole 2 Pin                                         |
-| BIAS, EN, PGOOD, SYNC                     | 5012                           | KEYSTONE                       | N/A                            | Test Point Pin Diameter 0.125 inches                                      |
-| L1                                        | TAIYO YUDEN                    | FBMH3225HM102NT                | 1k Ω                           | 1k Ω Ferrite Bead 1210                                                    |
-| L2                                        |                                |                                | SHORT                          |                                                                           |
-| MH1-MH4                                   | 9032                           | KEYSTONE                       |                                | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
-| R1                                        | CRCW040220K0FK                 | VISHAY DALE                    | 20k Ω                          | 20k Ω 1% 0.063W Resistor 0402                                             |
-| R2, R3                                    | CRCW06030000Z0EAHP             | VISHAY DRALORIC                | 0                              | 0Ω 1% 0.25W Resistor 0603                                                 |
+| PARTS COMMON TO ALL VARIANTS | PARTS COMMON TO ALL VARIANTS | PARTS COMMON TO ALL VARIANTS | PARTS COMMON TO ALL VARIANTS | PARTS COMMON TO ALL VARIANTS |
+| - | - | - | - | - |
+| REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| C0 | CGA3E3X7R1H474K080AE | TDK | 0.47µF | 0.47µF ± 10% 50V Ceramic Capacitor X7R 0603 |
+| C1, C2, C3 | CGA3E2X7R1H104K080AE | TDK | 0.1µF | 0.1µF ±10% 50V Ceramic Capacitor X7R 0603 |
+| C4 | EEE-TG1H220P | PANASONIC | 22µF | 22µF ±20% 50V Aluminum-Electrolytic Capacitor |
+| C5, C10 | C2012X7R1H225K125AC | TDK | 2.2µF | 2.2µF ±10% 50V Ceramic Capacitor X7R 0805 |
+| C7 | CGA2B3X7R1H104M050BB | TDK | 0.1µF | 0.1µF ±20% 50V Ceramic Capacitor X7R 0402 |
+| C8 | GRM188Z71C225KE43 | MURATA | 2.2µF | 2.2µF ±10% 16V Ceramic Capacitor X7R 0603 |
+| C21, C22 | GRM21BZ71H475KE15 | MURATA | 4.7µF | 4.7µF ±10% 50V Ceramic Capacitor X7R 0805 |
+| GND, GND2- GND5, VOUT, VSUP, VSUP_ FILTER | 5020 | KEYSTONE | N/A | Test Point Diameter 0.094 inches |
+| J1_EN, J2_SYNC, J4_SPS | PEC03SAAN | SULLINS | N/A | Connector Male Through Hole 3 Pin |
+| J3_PGOOD | PEC02SAAN | SULLINS | N/A | Connector Male Through Hole 2 Pin |
+| BIAS, EN, PGOOD, SYNC | 5012 | KEYSTONE | N/A | Test Point Pin Diameter 0.125 inches |
+| L1 | TAIYO YUDEN | FBMH3225HM102NT | 1k Ω | 1k Ω Ferrite Bead 1210 |
+| L2 |  |  | SHORT |  |
+| MH1-MH4 | 9032 | KEYSTONE |  | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| R1 | CRCW040220K0FK | VISHAY DALE | 20k Ω | 20k Ω 1% 0.063W Resistor 0402 |
+| R2, R3 | CRCW06030000Z0EAHP | VISHAY DRALORIC | 0 | 0Ω 1% 0.25W Resistor 0603 |
 
 │
 
@@ -140,35 +140,35 @@ Evaluates: MAX204/MAX2043
 
 ## MAX20403 EV Kit Bill of Materials (continued)
 
-| MAX20402: 2.1MHz FIXED-OUTPUT VARIANT   | MAX20402: 2.1MHz FIXED-OUTPUT VARIANT   | MAX20402: 2.1MHz FIXED-OUTPUT VARIANT   | MAX20402: 2.1MHz FIXED-OUTPUT VARIANT   | MAX20402: 2.1MHz FIXED-OUTPUT VARIANT                         |
-|-----------------------------------------|-----------------------------------------|-----------------------------------------|-----------------------------------------|---------------------------------------------------------------|
-| REF DES                                 | MFG PART #                              | MANUFACTURER                            | VALUE                                   | DESCRIPTION                                                   |
-| L3                                      | XGL4020-222ME                           | COILCRAFT                               | 2.2µH                                   | 2.2µH ±20% 6.7A 19.5m Ω 4.0mm x 4.0mm shielded power inductor |
-| C12, C13, C17                           | CGA4J1X7S1C106K125                      | TDK                                     | 10µF                                    | 10µF ±10% 16V Ceramic Capacitor X7S 0805                      |
+| MAX20402: 2.1MHz FIXED-OUTPUT VARIANT | MAX20402: 2.1MHz FIXED-OUTPUT VARIANT | MAX20402: 2.1MHz FIXED-OUTPUT VARIANT | MAX20402: 2.1MHz FIXED-OUTPUT VARIANT | MAX20402: 2.1MHz FIXED-OUTPUT VARIANT |
+| - | - | - | - | - |
+| REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| L3 | XGL4020-222ME | COILCRAFT | 2.2µH | 2.2µH ±20% 6.7A 19.5m Ω 4.0mm x 4.0mm shielded power inductor |
+| C12, C13, C17 | CGA4J1X7S1C106K125 | TDK | 10µF | 10µF ±10% 16V Ceramic Capacitor X7S 0805 |
 
-| MAX20402: 400kHz FIXED-OUTPUT VARIANT   | MAX20402: 400kHz FIXED-OUTPUT VARIANT   | MAX20402: 400kHz FIXED-OUTPUT VARIANT   | MAX20402: 400kHz FIXED-OUTPUT VARIANT   | MAX20402: 400kHz FIXED-OUTPUT VARIANT                          |
-|-----------------------------------------|-----------------------------------------|-----------------------------------------|-----------------------------------------|----------------------------------------------------------------|
-| REF DES                                 | MFG PART #                              | MANUFACTURER                            | VALUE                                   | DESCRIPTION                                                    |
-| L3                                      | XAL5050-822ME                           | COILCRAFT                               | 8.2µH                                   | 8.2µH ±20% 4.5A 31.8mΩ 5.48mm x 5.48mm shielded power inductor |
-| C12, C13, C15, C16, C17                 | CGA4J1X7S1C106K125                      | TDK                                     | 10µF                                    | 10µF ±10% 16V Ceramic Capacitor X7S 0805                       |
+| MAX20402: 400kHz FIXED-OUTPUT VARIANT | MAX20402: 400kHz FIXED-OUTPUT VARIANT | MAX20402: 400kHz FIXED-OUTPUT VARIANT | MAX20402: 400kHz FIXED-OUTPUT VARIANT | MAX20402: 400kHz FIXED-OUTPUT VARIANT |
+| - | - | - | - | - |
+| REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| L3 | XAL5050-822ME | COILCRAFT | 8.2µH | 8.2µH ±20% 4.5A 31.8mΩ 5.48mm x 5.48mm shielded power inductor |
+| C12, C13, C15, C16, C17 | CGA4J1X7S1C106K125 | TDK | 10µF | 10µF ±10% 16V Ceramic Capacitor X7S 0805 |
 
-| MAX20403: 3MHz FIXED-OUTPUT VARIANT   | MAX20403: 3MHz FIXED-OUTPUT VARIANT   | MAX20403: 3MHz FIXED-OUTPUT VARIANT   | MAX20403: 3MHz FIXED-OUTPUT VARIANT   | MAX20403: 3MHz FIXED-OUTPUT VARIANT                         |
-|---------------------------------------|---------------------------------------|---------------------------------------|---------------------------------------|-------------------------------------------------------------|
-| REF DES                               | MFG PART #                            | MANUFACTURER                          | VALUE                                 | DESCRIPTION                                                 |
-| L3                                    | XGL4020-102ME                         | COILCRAFT                             | 1.0µH                                 | 1.0µH ±20% 8.8A 8.2mΩ 4.0mm x 4.0mm shielded power inductor |
-| C12, C17                              | CGA4J1X7S1C106K125                    | TDK                                   | 10µF                                  | 10µF ±10% 16V Ceramic Capacitor X7S 0805                    |
+| MAX20403: 3MHz FIXED-OUTPUT VARIANT | MAX20403: 3MHz FIXED-OUTPUT VARIANT | MAX20403: 3MHz FIXED-OUTPUT VARIANT | MAX20403: 3MHz FIXED-OUTPUT VARIANT | MAX20403: 3MHz FIXED-OUTPUT VARIANT |
+| - | - | - | - | - |
+| REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| L3 | XGL4020-102ME | COILCRAFT | 1.0µH | 1.0µH ±20% 8.8A 8.2mΩ 4.0mm x 4.0mm shielded power inductor |
+| C12, C17 | CGA4J1X7S1C106K125 | TDK | 10µF | 10µF ±10% 16V Ceramic Capacitor X7S 0805 |
 
-| MAX20403: 2.1MHz FIXED-OUTPUT VARIANT   | MAX20403: 2.1MHz FIXED-OUTPUT VARIANT   | MAX20403: 2.1MHz FIXED-OUTPUT VARIANT   | MAX20403: 2.1MHz FIXED-OUTPUT VARIANT   | MAX20403: 2.1MHz FIXED-OUTPUT VARIANT                        |
-|-----------------------------------------|-----------------------------------------|-----------------------------------------|-----------------------------------------|--------------------------------------------------------------|
-| REF DES                                 | MFG PART #                              | MANUFACTURER                            | VALUE                                   | DESCRIPTION                                                  |
-| L3                                      | XGL4020-152ME                           | COILCRAFT                               | 1.5µH                                   | 1.5µH ±20% 8.0A 13.0mΩ 4.0mm x 4.0mm shielded power inductor |
-| C12, C13, C17                           | CGA4J1X7S1C106K125                      | TDK                                     | 10µF                                    | 10µF ±10% 16V Ceramic Capacitor X7S 0805                     |
+| MAX20403: 2.1MHz FIXED-OUTPUT VARIANT | MAX20403: 2.1MHz FIXED-OUTPUT VARIANT | MAX20403: 2.1MHz FIXED-OUTPUT VARIANT | MAX20403: 2.1MHz FIXED-OUTPUT VARIANT | MAX20403: 2.1MHz FIXED-OUTPUT VARIANT |
+| - | - | - | - | - |
+| REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| L3 | XGL4020-152ME | COILCRAFT | 1.5µH | 1.5µH ±20% 8.0A 13.0mΩ 4.0mm x 4.0mm shielded power inductor |
+| C12, C13, C17 | CGA4J1X7S1C106K125 | TDK | 10µF | 10µF ±10% 16V Ceramic Capacitor X7S 0805 |
 
-| MAX20403: 400kHz FIXED-OUTPUT VARIANT   | MAX20403: 400kHz FIXED-OUTPUT VARIANT   | MAX20403: 400kHz FIXED-OUTPUT VARIANT   | MAX20403: 400kHz FIXED-OUTPUT VARIANT   | MAX20403: 400kHz FIXED-OUTPUT VARIANT                          |
-|-----------------------------------------|-----------------------------------------|-----------------------------------------|-----------------------------------------|----------------------------------------------------------------|
-| REF DES                                 | MFG PART #                              | MANUFACTURER                            | VALUE                                   | DESCRIPTION                                                    |
-| L3                                      | XAL5050-682ME                           | COILCRAFT                               | 6.8µH                                   | 6.8µH ±20% 4.7A 26.8mΩ 5.48mm x 5.48mm shielded power inductor |
-| C12, C13, C15, C16, C17                 | CGA4J1X7S1C106K125                      | TDK                                     | 10µF                                    | 10µF ±10% 16V Ceramic Capacitor X7S 0805                       |
+| MAX20403: 400kHz FIXED-OUTPUT VARIANT | MAX20403: 400kHz FIXED-OUTPUT VARIANT | MAX20403: 400kHz FIXED-OUTPUT VARIANT | MAX20403: 400kHz FIXED-OUTPUT VARIANT | MAX20403: 400kHz FIXED-OUTPUT VARIANT |
+| - | - | - | - | - |
+| REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| L3 | XAL5050-682ME | COILCRAFT | 6.8µH | 6.8µH ±20% 4.7A 26.8mΩ 5.48mm x 5.48mm shielded power inductor |
+| C12, C13, C15, C16, C17 | CGA4J1X7S1C106K125 | TDK | 10µF | 10µF ±10% 16V Ceramic Capacitor X7S 0805 |
 
 │
 
@@ -212,9 +212,9 @@ MAX20403 Evaluation Kit Layout-Internal Layers Are Ground Planes
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/22            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/22 | Initial release | - |
 
 <!-- image -->
 

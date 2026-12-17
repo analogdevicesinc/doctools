@@ -11,31 +11,31 @@ Order the MAX1756EVSYS for complete PC-based evaluation of the MAX1756. Order th
 
 ## EV System Component List
 
-| PART         |   QTY | DESCRIPTION                         |
-|--------------|-------|-------------------------------------|
-| MAX1756EVKIT |     1 | MAX1756 evaluation kit              |
-| MAXSMBUS     |     1 | PC parallel port to SMBus interface |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1756EVKIT | 1 | MAX1756 evaluation kit |
+| MAXSMBUS | 1 | PC parallel port to SMBus interface |
 
 ## EV Kit Component List
 
-| REFERENCE   |   QTY | DESCRIPTION                                       |
-|-------------|-------|---------------------------------------------------|
-| C1          |     1 | 0.1µF 0805 ceramic capacitor                      |
-| U1          |     1 | MAX1756AAUT                                       |
-| JU1         |     1 | 3-pin jumper                                      |
-| H1          |     1 | 6-pin header                                      |
-| P1          |     1 | 2 × 10 female right-angle receptacle              |
-| None        |     1 | PC board                                          |
-| None        |     1 | MAX1756 data sheet                                |
-| None        |     1 | MAXSMBUS manual (included in MAX1756EVKIT manual) |
-| None        |     1 | 3-1/2in software diskette, MAX1756EVKIT           |
+| REFERENCE | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF 0805 ceramic capacitor |
+| U1 | 1 | MAX1756AAUT |
+| JU1 | 1 | 3-pin jumper |
+| H1 | 1 | 6-pin header |
+| P1 | 1 | 2 × 10 female right-angle receptacle |
+| None | 1 | PC board |
+| None | 1 | MAX1756 data sheet |
+| None | 1 | MAXSMBUS manual (included in MAX1756EVKIT manual) |
+| None | 1 | 3-1/2in software diskette, MAX1756EVKIT |
 
 ## MAX1756 EV Kit Files
 
-| INSTALL.EXE   | Installs the EV kit files on your computer   |
-|---------------|----------------------------------------------|
-| MAX1756.EXE   | Application program                          |
-| LPTCON.VXD    | Required parallel port driver                |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| - | - |
+| MAX1756.EXE | Application program |
+| LPTCON.VXD | Required parallel port driver |
 
 SMBus is a trademark of Intel Corp.
 
@@ -51,10 +51,10 @@ Features
 
 ## Ordering Information
 
-| PART          | TEMP RANGE   | INTERFACE TYPE   |
-|---------------|--------------|------------------|
+| PART | TEMP RANGE | INTERFACE TYPE |
+| - | - | - |
 | MAX1756 EVSYS | 0°C to +70°C | Windows software |
-| MAX1756 EVKIT | 0°C to +70°C | User-supplied    |
+| MAX1756 EVKIT | 0°C to +70°C | User-supplied |
 
 ## Recommended Equipment
 
@@ -85,11 +85,11 @@ Maxim Integrated Products
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | POSITION   | FUNCTION                |
-|----------|------------|-------------------------|
-| JU1      | 1-2*       | ADD pin connects to VDD |
-| JU1      | open       | ADD pin is floating     |
-| JU1      | 2-3        | ADD pin connects to GND |
+| JUMPER | POSITION | FUNCTION |
+| - | - | - |
+| JU1 | 1-2* | ADD pin connects to VDD |
+| JU1 | open | ADD pin is floating |
+| JU1 | 2-3 | ADD pin connects to GND |
 
 * Default configuration
 

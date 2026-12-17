@@ -222,35 +222,35 @@ If  the  shield-short-to-battery  protection  feature  is  not needed, the shiel
 
 ## Table 1. ADDR Switch
 
-|   SW1 PIN | POSITION   | DESCRIPTION                                                              |
-|-----------|------------|--------------------------------------------------------------------------|
-|         1 | 0          | Switch open                                                              |
-|         1 | ON*        | ADDR connected to ground, setting the I 2 C address to 0x50              |
-|         2 | 0*         | Switch open                                                              |
-|         2 | ON         | ADDR connected to an 8.87kΩ to ground, setting the I 2 C address to 0x51 |
-|         3 | 0*         | Switch open                                                              |
-|         3 | ON         | ADDR connected to a 15.8kΩ to ground, setting the I 2 C address to 0x52  |
-|         4 | 0*         | Switch open                                                              |
-|         4 | ON         | ADDR connected to a 10kΩ to BIAS, setting the I 2 C address to 0x53      |
+| SW1 PIN | POSITION | DESCRIPTION |
+| - | - | - |
+| 1 | 0 | Switch open |
+| 1 | ON* | ADDR connected to ground, setting the I 2 C address to 0x50 |
+| 2 | 0* | Switch open |
+| 2 | ON | ADDR connected to an 8.87kΩ to ground, setting the I 2 C address to 0x51 |
+| 3 | 0* | Switch open |
+| 3 | ON | ADDR connected to a 15.8kΩ to ground, setting the I 2 C address to 0x52 |
+| 4 | 0* | Switch open |
+| 4 | ON | ADDR connected to a 10kΩ to BIAS, setting the I 2 C address to 0x53 |
 
 ## Table 2. Jumper Descriptions
 
-| JUMPER   | NAME ON PCB   | POSITION   | DESCRIPTION                                                                                |
-|----------|---------------|------------|--------------------------------------------------------------------------------------------|
-| J1       | EXT_FB        | Open*      | Not used. Always leave open.                                                               |
-| J2       | VOUT_FB       | Open*      | Not used. Always leave open.                                                               |
-| J4       | J4            | 2-3*       | Connects HVEN to VCC. Powers-up the MAX25432B.                                             |
-| J6       | VCC_EN        | 1-2*       | Provides VBAT power to the VCC regulator.                                                  |
-| J7       | 5.0V          | 1-2*       | Sets VCC = 5V. Leave open if using jumper J8.                                              |
-| J8       | 3.3V          | 1-2        | Sets VCC = 3.3V. Leave open if using jumper J7.                                            |
-| J9       | LOOP_INJECT   | Open*      | Not used. Always leave open.                                                               |
-| J10      | METERING_EN   | Open*      | Not used. Always leave open. Leaving open disables the on-board active metering circuitry. |
-| J12      | VDD_EN        | 1-2*       | Provides VBAT power to the VDD regulator.                                                  |
-| J13      | 5.0V          | 1-2        | Sets VCC = 5V. Leave open if using jumper J14 or J15.                                      |
-| J14      | 3.3V          | 1-2*       | Sets VCC = 3.3V. Leave open if using jumper J13 or J15.                                    |
-| J15      | 1.8V          | 1-2        | Sets VCC = 1.8V. Leave open if using jumper J13 or J14.                                    |
-| J34      | HVEN H        | 1-2        | 10kΩ pullup from VBAT to HVEN.                                                             |
-| J34      | HVEN L        | 2-3*       | 10kΩ pulldown from GND to HVEN.                                                            |
+| JUMPER | NAME ON PCB | POSITION | DESCRIPTION |
+| - | - | - | - |
+| J1 | EXT_FB | Open* | Not used. Always leave open. |
+| J2 | VOUT_FB | Open* | Not used. Always leave open. |
+| J4 | J4 | 2-3* | Connects HVEN to VCC. Powers-up the MAX25432B. |
+| J6 | VCC_EN | 1-2* | Provides VBAT power to the VCC regulator. |
+| J7 | 5.0V | 1-2* | Sets VCC = 5V. Leave open if using jumper J8. |
+| J8 | 3.3V | 1-2 | Sets VCC = 3.3V. Leave open if using jumper J7. |
+| J9 | LOOP_INJECT | Open* | Not used. Always leave open. |
+| J10 | METERING_EN | Open* | Not used. Always leave open. Leaving open disables the on-board active metering circuitry. |
+| J12 | VDD_EN | 1-2* | Provides VBAT power to the VDD regulator. |
+| J13 | 5.0V | 1-2 | Sets VCC = 5V. Leave open if using jumper J14 or J15. |
+| J14 | 3.3V | 1-2* | Sets VCC = 3.3V. Leave open if using jumper J13 or J15. |
+| J15 | 1.8V | 1-2 | Sets VCC = 1.8V. Leave open if using jumper J13 or J14. |
+| J34 | HVEN H | 1-2 | 10kΩ pullup from VBAT to HVEN. |
+| J34 | HVEN L | 2-3* | 10kΩ pulldown from GND to HVEN. |
 
 *Default position
 
@@ -272,29 +272,29 @@ Table 3 shows test points and their descriptions.
 
 ## Table 3. Test Points
 
-| TEST POINT   | DESCRIPTION                                                                                                                                                                |
-|--------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| VBAT_FLT     | Main battery input with reverse battery protection and EMI filtering. Connect a 4.5V to 36V supply.                                                                        |
-| VBAT         | Main battery input with no reverse battery and input EMI filter. Direct supply to the MAX25432B's IN pin and on-board VCC and VDD regulators.                              |
-| VBUS         | VBUS output of the MAX25432B's external power stage.                                                                                                                       |
-| VDD          | On-board VDD regulator output and MAX25432B's I2C pullup voltage rail. Connected to pin 9 of the MAX25432B (VDD_IO).                                                       |
-| VDD_BMC      | Regulated output of the MAX25432B's internal 1.125V regulator, referenced to SHLD_SNS. Pin 13 of the MAX25432B.                                                            |
-| VCC          | On-board VCC regulator output and MAX25432B's integrated VCONN switch input. Connected to pin 16 of the MAX25432B (VCONN).                                                 |
-| VDD_USB      | Regulated output of the MAX25432B's internal 3.3V regulator. Pin 17 of the MAX25432B.                                                                                      |
-| BIAS         | Regulated output of the MAX25432B's internal 5V regulator. Pin 29 of the MAX25432B.                                                                                        |
-| HVCC1, HVCC2 | MAX25432B's high-voltage tolerant CC lines. CC passthrough and VCONN switch outputs. Pin 25 and 24 of the MAX25432B.                                                       |
-| CC1, CC2     | MAX25432B's integrated Type-C and USB-PD PHY interface. Low voltage side of the CC passthrough switches. Pin 14, 15 of the MAX25432B.                                      |
-| SHLD_SNS     | MAX25432B's shield short-to-battery protection sense pin on G-suffix parts and USB-PD PHY ground offset compensation input on all MAX25432B parts. Pin 7 of the MAX25432B. |
-| GDRV         | Shield MOSFET gate drive output. Pin 8 of the MAX25432B.                                                                                                                   |
+| TEST POINT | DESCRIPTION |
+| - | - |
+| VBAT_FLT | Main battery input with reverse battery protection and EMI filtering. Connect a 4.5V to 36V supply. |
+| VBAT | Main battery input with no reverse battery and input EMI filter. Direct supply to the MAX25432B's IN pin and on-board VCC and VDD regulators. |
+| VBUS | VBUS output of the MAX25432B's external power stage. |
+| VDD | On-board VDD regulator output and MAX25432B's I2C pullup voltage rail. Connected to pin 9 of the MAX25432B (VDD_IO). |
+| VDD_BMC | Regulated output of the MAX25432B's internal 1.125V regulator, referenced to SHLD_SNS. Pin 13 of the MAX25432B. |
+| VCC | On-board VCC regulator output and MAX25432B's integrated VCONN switch input. Connected to pin 16 of the MAX25432B (VCONN). |
+| VDD_USB | Regulated output of the MAX25432B's internal 3.3V regulator. Pin 17 of the MAX25432B. |
+| BIAS | Regulated output of the MAX25432B's internal 5V regulator. Pin 29 of the MAX25432B. |
+| HVCC1, HVCC2 | MAX25432B's high-voltage tolerant CC lines. CC passthrough and VCONN switch outputs. Pin 25 and 24 of the MAX25432B. |
+| CC1, CC2 | MAX25432B's integrated Type-C and USB-PD PHY interface. Low voltage side of the CC passthrough switches. Pin 14, 15 of the MAX25432B. |
+| SHLD_SNS | MAX25432B's shield short-to-battery protection sense pin on G-suffix parts and USB-PD PHY ground offset compensation input on all MAX25432B parts. Pin 7 of the MAX25432B. |
+| GDRV | Shield MOSFET gate drive output. Pin 8 of the MAX25432B. |
 
 Table 4 shows LEDs and descriptions.
 
 ## Table 4. LEDs
 
-| LED   | DESCRIPTION                                     |
-|-------|-------------------------------------------------|
-| DS1   | Indicates power good for the VCC (VCONN) supply |
-| DS2   | Indicates power good for the VDD (I2C) supply.  |
+| LED | DESCRIPTION |
+| - | - |
+| DS1 | Indicates power good for the VCC (VCONN) supply |
+| DS2 | Indicates power good for the VDD (I2C) supply. |
 
 │
 
@@ -302,19 +302,19 @@ Evaluates: MAX25432
 
 ## Troubleshooting
 
-| PROBLEM                                                                                          | POSSIBLE CAUSE                                                           | SOLUTION                                                                                                                                                                                                                                                                     |
-|--------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| VBUS or VCONN does not come up                                                                   | VCC supply is off and therefore HVEN is low                              | Verify VCC supply green LED is on. Verify VCC_EN jumper is on. If VCC does not work, move the HVEN-VCC jumper on J4 to the HVEN-H position on J34 to enable MAX25432.                                                                                                        |
-| VBUS or VCONN does not come up                                                                   | Internal BIAS LDO voltage is below its UVLO threshold (3.0V)             | Verify VBAT is above 4.5V Verify no extra loads are applied on the BIAS pin.                                                                                                                                                                                                 |
-| VBUS or VCONN does not come up                                                                   | The I2C is not working                                                   | Verify the SW1 switch is in the correct position. Verify the VDD supply is on Verify the Feather board is connected to the main board and its LED is solid green or blue. Verify all jumper positions are correct. Repeat the steps described in Initial Setup or GUI setup. |
-| VBUS or VCONN does not come up                                                                   | VBUS: AType-C device is not attached in TCPM mode                        | Connect a Type-C device to J37. Alternatively, use an Rd pulldown resistor (5.1kΩ) on HVCC1 or HVCC2.                                                                                                                                                                        |
-| VBUS or VCONN does not come up                                                                   | VCONN: An e-marked cable and Type-C device are not attached in TCPM mode | Connect an e-marked cable and a Type-C device to J37. Alternatively, use an Ra (1kΩ) and an Rd (5.1kΩ) pulldown resistor on HVCC1 and HVCC2 in either orientation.                                                                                                           |
-| VBUS or VCONN does not come up                                                                   | A fault has occurred                                                     | Read the MAX25432 fault registers using the GUI to determine the cause.                                                                                                                                                                                                      |
-| The GUI cannot find a target                                                                     | See I2C is not working                                                   | -                                                                                                                                                                                                                                                                            |
-| No USB data when connecting an upstream USB Host to the Main Board through the Type-C plug (J36) | The DP/DM pins are shorted with a 0Ω resistor                            | Remove the 0Ω resistor between DP and DM pins. Then, verify the Charge Mode is selected to Passthrough (SDP) or Auto-CDP using the GUI.                                                                                                                                      |
-| The VCC LED is off                                                                               | The VCC regulator's output is off                                        | Verify VCC_EN jumper is on. Verify VBAT is above the selected VCC voltage.                                                                                                                                                                                                   |
-| The VDD LED is off                                                                               | The VDD regulator's output is off                                        | Verify VDD_EN jumper is on. Verify VBAT is above the selected VDD voltage.                                                                                                                                                                                                   |
-| The VDD LED is off                                                                               | The VDD target voltage is 1.8V                                           | None. LED will not light up for 1.8V.                                                                                                                                                                                                                                        |
+| PROBLEM | POSSIBLE CAUSE | SOLUTION |
+| - | - | - |
+| VBUS or VCONN does not come up | VCC supply is off and therefore HVEN is low | Verify VCC supply green LED is on. Verify VCC_EN jumper is on. If VCC does not work, move the HVEN-VCC jumper on J4 to the HVEN-H position on J34 to enable MAX25432. |
+| VBUS or VCONN does not come up | Internal BIAS LDO voltage is below its UVLO threshold (3.0V) | Verify VBAT is above 4.5V Verify no extra loads are applied on the BIAS pin. |
+| VBUS or VCONN does not come up | The I2C is not working | Verify the SW1 switch is in the correct position. Verify the VDD supply is on Verify the Feather board is connected to the main board and its LED is solid green or blue. Verify all jumper positions are correct. Repeat the steps described in Initial Setup or GUI setup. |
+| VBUS or VCONN does not come up | VBUS: AType-C device is not attached in TCPM mode | Connect a Type-C device to J37. Alternatively, use an Rd pulldown resistor (5.1kΩ) on HVCC1 or HVCC2. |
+| VBUS or VCONN does not come up | VCONN: An e-marked cable and Type-C device are not attached in TCPM mode | Connect an e-marked cable and a Type-C device to J37. Alternatively, use an Ra (1kΩ) and an Rd (5.1kΩ) pulldown resistor on HVCC1 and HVCC2 in either orientation. |
+| VBUS or VCONN does not come up | A fault has occurred | Read the MAX25432 fault registers using the GUI to determine the cause. |
+| The GUI cannot find a target | See I2C is not working | - |
+| No USB data when connecting an upstream USB Host to the Main Board through the Type-C plug (J36) | The DP/DM pins are shorted with a 0Ω resistor | Remove the 0Ω resistor between DP and DM pins. Then, verify the Charge Mode is selected to Passthrough (SDP) or Auto-CDP using the GUI. |
+| The VCC LED is off | The VCC regulator's output is off | Verify VCC_EN jumper is on. Verify VBAT is above the selected VCC voltage. |
+| The VDD LED is off | The VDD regulator's output is off | Verify VDD_EN jumper is on. Verify VBAT is above the selected VDD voltage. |
+| The VDD LED is off | The VDD target voltage is 1.8V | None. LED will not light up for 1.8V. |
 
 If none of those steps help to resolve the issue, contact Maxim Integrated for assistance.
 
@@ -334,31 +334,31 @@ The following EV kit features are not used and are provided for reference only.
 
 ## Table 5. EV Kit Specification Table
 
-| NAME                                                                           | VALUE                                                                                                    |
-|--------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
-| Ambient temperature range                                                      | -40°C to +125°C                                                                                          |
-| Input supply range                                                             | 4.5V to 36V 16.7A peak (with R CS1 = 3m)                                                                 |
-| VBUS output range                                                              | 3.3V to 21V in CV, down to 2.85V in CL 6.35A Max DC output current                                       |
-| Switching frequency                                                            | Default: 400kHz 220k, 300k and 2.2MHz available                                                          |
-| Efficiency                                                                     | 96.5% at V IN = 14V, V OUT = 20V, I OUT = 5A, 400kHz - Default EV kit BOM and configuration              |
-| Inductor                                                                       | 4.7µH, 25.4A I SAT , 5.7mΩ                                                                               |
-| Input capacitors                                                               | 2 x 56µF (Hybrid polymer) + 3 x 10µF (MLCC)                                                              |
-| Output capacitors                                                              | 2 x 68µF (Hybrid polymer) + 5 x 10µF (MLCC) Additional 100µF (Aluminum) on CSN2 for Quadramax compliance |
-| Buck-boost power MOSFETS                                                       | 40V, 7.2mΩ max (4.5V), 5 x 6mm NVMFS5C460NLAFT1G                                                         |
-| Integrated VCONN switch                                                        | 3.3V-5.0V operation, 50mA to 500mAOCP                                                                    |
-| Overvoltage and ESD protection on VBUS, HVCC1/2, HVD± and connector GND/Shield | 24V DC ±15kV Air/±8kV contact ISO 10605 and IEC 61000-4-2                                                |
+| NAME | VALUE |
+| - | - |
+| Ambient temperature range | -40°C to +125°C |
+| Input supply range | 4.5V to 36V 16.7A peak (with R CS1 = 3m) |
+| VBUS output range | 3.3V to 21V in CV, down to 2.85V in CL 6.35A Max DC output current |
+| Switching frequency | Default: 400kHz 220k, 300k and 2.2MHz available |
+| Efficiency | 96.5% at V IN = 14V, V OUT = 20V, I OUT = 5A, 400kHz - Default EV kit BOM and configuration |
+| Inductor | 4.7µH, 25.4A I SAT , 5.7mΩ |
+| Input capacitors | 2 x 56µF (Hybrid polymer) + 3 x 10µF (MLCC) |
+| Output capacitors | 2 x 68µF (Hybrid polymer) + 5 x 10µF (MLCC) Additional 100µF (Aluminum) on CSN2 for Quadramax compliance |
+| Buck-boost power MOSFETS | 40V, 7.2mΩ max (4.5V), 5 x 6mm NVMFS5C460NLAFT1G |
+| Integrated VCONN switch | 3.3V-5.0V operation, 50mA to 500mAOCP |
+| Overvoltage and ESD protection on VBUS, HVCC1/2, HVD± and connector GND/Shield | 24V DC ±15kV Air/±8kV contact ISO 10605 and IEC 61000-4-2 |
 
 ## Table 6. Reference
 
-| REFERRED TO IN THIS DOCUMENT   | TITLE                                                                                              | LOCATION                                |
-|--------------------------------|----------------------------------------------------------------------------------------------------|-----------------------------------------|
-| USB-PD Rev. 3.0                | The Universal serial bus power delivery specification revision 3.0, version 1.2 June 21, 2018      | http://www.usb.org                      |
-| MAX25432 data sheet            | Automotive 100W USB-PD Buck-boost port controller and protector 19-100826, Revision 0, August 2020 | https://www.maximintegrated.com/en.html |
+| REFERRED TO IN THIS DOCUMENT | TITLE | LOCATION |
+| - | - | - |
+| USB-PD Rev. 3.0 | The Universal serial bus power delivery specification revision 3.0, version 1.2 June 21, 2018 | http://www.usb.org |
+| MAX25432 data sheet | Automotive 100W USB-PD Buck-boost port controller and protector 19-100826, Revision 0, August 2020 | https://www.maximintegrated.com/en.html |
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX25432BEVKIT# | EV Kit |
 
 Evaluates: MAX25432
@@ -381,122 +381,122 @@ Table  6 shows  the  reference  specifications,  their  locations, and the commo
 
 ## MAX25432B EV Kit Bill of Materials
 
-| REF_DES                     | DNI/DNP   | QTY   | MFG PART #                                                                                                                                                            | DESCRIPTION                                                                                                              |
-|-----------------------------|-----------|-------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|
-| BIAS, VCC, VDD_BMC, VDD_USB | -         | 4     | 5003 TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                              | 5003 TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| BUMP1-BUMP4                 | -         | 4     | SJ-5003(BLACK)                                                                                                                                                        | BUMPER; BLACK-HEMISPHERICAL SHAPE EVKIT EH0231; 0.44D/0.2BH; RESILIENT ELASTOMER POLYURETHANE                            |
-| C1, C36                     | -         | 2     | GRM32ER71H106KA12; CL32B106KBJNNN; UMJ325KB7106KMH; 12105C106K4Z2A                                                                                                    | CAP; SMT (1210); 10UF; 10%; 50V; X7R; CERAMIC                                                                            |
-| C2, C16, C27                | -         | 3     | C1608X7R1V105K080AC                                                                                                                                                   | CAP; SMT (0603); 1UF; 10%; 35V; X7R; CERAMIC                                                                             |
-| C3, C4, C13, C14, C40       | -         | 5     | CGA2B3X7R1H104K050BB; GCM155R71H104KE02; CGA2B3X7R1H104K050BE                                                                                                         | CAP; SMT (0402); 0.1UF; 10%; 50V; X7R; CERAMIC                                                                           |
-| C5                          | -         | 1     | UMK107BJ105KA;C1608X5R1H105K080AB; CL10A105KB8NNN;GRM188R61H105KAAL                                                                                                   | CAP; SMT (0603); 1UF; 10%; 50V; X5R; CERAMIC                                                                             |
-| C6, C9, C11                 | -         | 3     | C3225X7S1H106K250AB; CGA6P3X7S1H106K250AB; GCM32EC71H106K; CGA6P3X7S1H106K250AE                                                                                       | CAP; SMT (1210); 10UF; 10%; 50V; X7S; CERAMIC                                                                            |
-| C7, C10                     | -         | 2     | 8.65E+11 CAP; SMT (CASE_HA0); 56UF; 20%; 50V;                                                                                                                         | ALUMINUM-ELECTROLYTIC                                                                                                    |
-| C8, C18, C30, C38, C58, C59 | -         | 6     | C1005X7R1H104K050BB; GRM155R71H104KE14; C1005X7R1H104K050BE; UMK105B7104KV-FR                                                                                         | CAP; SMT (0402); 0.1UF; 10%; 50V; X7R; CERAMIC                                                                           |
-| C12                         | -         | 1     | GRM155R61A333KA01                                                                                                                                                     | CAP; SMT (0402); 0.033UF; 10%; 10V; X5R; CERAMIC                                                                         |
-| C15, C19, C22, C24, C25     | -         | 5     | C2012X5R1V106K085AC                                                                                                                                                   | CAP; SMT (0805); 10UF; 10%; 35V; X5R; CERAMIC                                                                            |
-| C17, C20, C21               | -         | 3     | EEH-ZA1V680XP                                                                                                                                                         | CAP; SMT (CASE_D8); 68UF; 20%; 35V; ALUMINUM-ELECTROLYTIC                                                                |
-| C26, C42                    | -         | 2     | C1005C0G1H271J050BA                                                                                                                                                   | CAP; SMT (0402); 270PF; 5%; 50V; C0G; CERAMIC                                                                            |
-| C28                         | -         | 1     | UMK107AB7105KA;CC0603KRX7R9BB105                                                                                                                                      | CAP; SMT (0603); 1UF; 10%; 50V; X7R; CERAMIC                                                                             |
-| C29, C37                    | -         | 2     | GRM31CR71H475KA12; GRJ31CR71H475KE11; GXM31CR71H475KA10; UMK316AB7475KL; GRM31CR71H475KA12L                                                                           | CAP; SMT (1206); 4.7UF; 10%; 50V; X7R; CERAMIC                                                                           |
-| C31, C39                    | -         | 2     | GRM32ER71E226KE15; CL32B226KAJNFN; CL32B226KAJNNW; TMK325B7226KM;                                                                                                     | CAP; SMT (1210); 22UF; 10%; 25V; X7R; CERAMIC                                                                            |
-| C32                         | -         | 1     | C1210C226K3RAC7210 C0402C101J3GACAUTO                                                                                                                                 | CAP; SMT (0402); 100PF; 5%; 25V; C0G; CERAMIC                                                                            |
-| C33, C68                    | -         | 2     | C0402C103K5RAC; GRM155R71H103KA88; C1005X7R1H103K050BE; CL05B103KB5NNN; UMK105B7103KV                                                                                 | CAP; SMT (0402); 0.01UF; 10%; 50V; X7R; CERAMIC                                                                          |
-| C34, C49                    | -         | 2     | C0603C105K4RAC;C1608X7R1C105K080AC; EMK107B7105KA;CGA3E1X7R1C105K080AC; 0603YC105KAT2A                                                                                | CAP; SMT (0603); 1UF; 10%; 16V; X7R; CERAMIC                                                                             |
-| C35                         | -         | 1     | GRM188Z71C475KE21                                                                                                                                                     | CAP; SMT (0603); 4.7UF; 10%; 16V; X7R; CERAMIC                                                                           |
-| C41, C50                    | -         | 2     | GRM31CR71H225KA88;UMK316B7225K                                                                                                                                        | CAP; SMT (1206); 2.2UF; 10%; 50V; X7R; CERAMIC                                                                           |
-| C43                         | -         | 1     | GRM188R61C106KAAL                                                                                                                                                     | CAP; SMT (0603); 10UF; 10%; 16V; X5R; CERAMIC                                                                            |
-| C45                         | -         | 1     | GRM155R71H102JA01;GCM155R71H102JA37                                                                                                                                   | CAP; SMT (0402); 1000PF; 5%; 50V; X7R; CERAMIC                                                                           |
-| C47                         | -         | 1     | C0402C123K4RAC; GRM155R71C123KA01; CC0402KRX7R7BB123                                                                                                                  | CAP; SMT (0402); 0.012UF; 10%; 16V; X7R; CERAMIC                                                                         |
-| C51                         | -         | 1     | C0402C103K4RACAUTO                                                                                                                                                    | CAP; SMT (0402); 0.01UF; 10%; 16V; X7R; CERAMIC                                                                          |
-| C53, C55, C64               | -         | 3     | C1005X7R1C104K050BC;ATC530L104KT16; 0402YC104KAT2A;C0402X7R160-104KNE; CL05B104KO5NNNC;GRM155R71C104KA88; C1005X7R1C104K;CC0402KRX7R7BB104; EMK105B7104KV;CL05B104KO5 | CAP; SMT (0402); 0.1UF; 10%; 16V; X7R; CERAMIC                                                                           |
-| C60, C61                    | -         | 2     | C1608X7R1H224K080; GRM188R71H224KAC4                                                                                                                                  | CAP; SMT (0603); 0.22UF; 10%; 50V; X7R; CERAMIC                                                                          |
-| C70                         | -         | 1     | LMK105B7474KV;GRM155R71A474KE01                                                                                                                                       | CAP; SMT (0402); 0.47UF; 10%; 10V; X7R; CERAMIC                                                                          |
-| C74                         | -         | 1     | EEV107M035A9H                                                                                                                                                         | CAP; SMT; 100UF; 20%; 35V; ALUMINUM-ELECTROLYTIC ;                                                                       |
-| CC1, CC2,                   | -         | 4     |                                                                                                                                                                       | 5009 TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN;                                               |
-| HVCC1, HVCC2                | -         | 1     | BAT54AW-7-F                                                                                                                                                           | YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; DIODE; SCH; SMT (SOT-323); PIV=30V; IF=0.2A                            |
-| D1                          |           |       | BZT52C10S-7-F                                                                                                                                                         | DIODE; ZNR; SMT (SOD-323); VZ=10V; IZ=0.005A                                                                             |
-| D2 DS1, DS2                 | - -       | 1 2   | APT1608LZGCK                                                                                                                                                          | DIODE; LED; GREEN WATER CLEAR; GREEN; SMT (0603); VF=2.65V; IF=0.002A                                                    |
-| GDRV, SHLD_SNS              | -         | 2     | 5007                                                                                                                                                                  | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;   |
+| REF_DES | DNI/DNP | QTY | MFG PART # | DESCRIPTION |
+| - | - | - | - | - |
+| BIAS, VCC, VDD_BMC, VDD_USB | - | 4 | 5003 TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; | 5003 TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| BUMP1-BUMP4 | - | 4 | SJ-5003(BLACK) | BUMPER; BLACK-HEMISPHERICAL SHAPE EVKIT EH0231; 0.44D/0.2BH; RESILIENT ELASTOMER POLYURETHANE |
+| C1, C36 | - | 2 | GRM32ER71H106KA12; CL32B106KBJNNN; UMJ325KB7106KMH; 12105C106K4Z2A | CAP; SMT (1210); 10UF; 10%; 50V; X7R; CERAMIC |
+| C2, C16, C27 | - | 3 | C1608X7R1V105K080AC | CAP; SMT (0603); 1UF; 10%; 35V; X7R; CERAMIC |
+| C3, C4, C13, C14, C40 | - | 5 | CGA2B3X7R1H104K050BB; GCM155R71H104KE02; CGA2B3X7R1H104K050BE | CAP; SMT (0402); 0.1UF; 10%; 50V; X7R; CERAMIC |
+| C5 | - | 1 | UMK107BJ105KA;C1608X5R1H105K080AB; CL10A105KB8NNN;GRM188R61H105KAAL | CAP; SMT (0603); 1UF; 10%; 50V; X5R; CERAMIC |
+| C6, C9, C11 | - | 3 | C3225X7S1H106K250AB; CGA6P3X7S1H106K250AB; GCM32EC71H106K; CGA6P3X7S1H106K250AE | CAP; SMT (1210); 10UF; 10%; 50V; X7S; CERAMIC |
+| C7, C10 | - | 2 | 8.65E+11 CAP; SMT (CASE_HA0); 56UF; 20%; 50V; | ALUMINUM-ELECTROLYTIC |
+| C8, C18, C30, C38, C58, C59 | - | 6 | C1005X7R1H104K050BB; GRM155R71H104KE14; C1005X7R1H104K050BE; UMK105B7104KV-FR | CAP; SMT (0402); 0.1UF; 10%; 50V; X7R; CERAMIC |
+| C12 | - | 1 | GRM155R61A333KA01 | CAP; SMT (0402); 0.033UF; 10%; 10V; X5R; CERAMIC |
+| C15, C19, C22, C24, C25 | - | 5 | C2012X5R1V106K085AC | CAP; SMT (0805); 10UF; 10%; 35V; X5R; CERAMIC |
+| C17, C20, C21 | - | 3 | EEH-ZA1V680XP | CAP; SMT (CASE_D8); 68UF; 20%; 35V; ALUMINUM-ELECTROLYTIC |
+| C26, C42 | - | 2 | C1005C0G1H271J050BA | CAP; SMT (0402); 270PF; 5%; 50V; C0G; CERAMIC |
+| C28 | - | 1 | UMK107AB7105KA;CC0603KRX7R9BB105 | CAP; SMT (0603); 1UF; 10%; 50V; X7R; CERAMIC |
+| C29, C37 | - | 2 | GRM31CR71H475KA12; GRJ31CR71H475KE11; GXM31CR71H475KA10; UMK316AB7475KL; GRM31CR71H475KA12L | CAP; SMT (1206); 4.7UF; 10%; 50V; X7R; CERAMIC |
+| C31, C39 | - | 2 | GRM32ER71E226KE15; CL32B226KAJNFN; CL32B226KAJNNW; TMK325B7226KM; | CAP; SMT (1210); 22UF; 10%; 25V; X7R; CERAMIC |
+| C32 | - | 1 | C1210C226K3RAC7210 C0402C101J3GACAUTO | CAP; SMT (0402); 100PF; 5%; 25V; C0G; CERAMIC |
+| C33, C68 | - | 2 | C0402C103K5RAC; GRM155R71H103KA88; C1005X7R1H103K050BE; CL05B103KB5NNN; UMK105B7103KV | CAP; SMT (0402); 0.01UF; 10%; 50V; X7R; CERAMIC |
+| C34, C49 | - | 2 | C0603C105K4RAC;C1608X7R1C105K080AC; EMK107B7105KA;CGA3E1X7R1C105K080AC; 0603YC105KAT2A | CAP; SMT (0603); 1UF; 10%; 16V; X7R; CERAMIC |
+| C35 | - | 1 | GRM188Z71C475KE21 | CAP; SMT (0603); 4.7UF; 10%; 16V; X7R; CERAMIC |
+| C41, C50 | - | 2 | GRM31CR71H225KA88;UMK316B7225K | CAP; SMT (1206); 2.2UF; 10%; 50V; X7R; CERAMIC |
+| C43 | - | 1 | GRM188R61C106KAAL | CAP; SMT (0603); 10UF; 10%; 16V; X5R; CERAMIC |
+| C45 | - | 1 | GRM155R71H102JA01;GCM155R71H102JA37 | CAP; SMT (0402); 1000PF; 5%; 50V; X7R; CERAMIC |
+| C47 | - | 1 | C0402C123K4RAC; GRM155R71C123KA01; CC0402KRX7R7BB123 | CAP; SMT (0402); 0.012UF; 10%; 16V; X7R; CERAMIC |
+| C51 | - | 1 | C0402C103K4RACAUTO | CAP; SMT (0402); 0.01UF; 10%; 16V; X7R; CERAMIC |
+| C53, C55, C64 | - | 3 | C1005X7R1C104K050BC;ATC530L104KT16; 0402YC104KAT2A;C0402X7R160-104KNE; CL05B104KO5NNNC;GRM155R71C104KA88; C1005X7R1C104K;CC0402KRX7R7BB104; EMK105B7104KV;CL05B104KO5 | CAP; SMT (0402); 0.1UF; 10%; 16V; X7R; CERAMIC |
+| C60, C61 | - | 2 | C1608X7R1H224K080; GRM188R71H224KAC4 | CAP; SMT (0603); 0.22UF; 10%; 50V; X7R; CERAMIC |
+| C70 | - | 1 | LMK105B7474KV;GRM155R71A474KE01 | CAP; SMT (0402); 0.47UF; 10%; 10V; X7R; CERAMIC |
+| C74 | - | 1 | EEV107M035A9H | CAP; SMT; 100UF; 20%; 35V; ALUMINUM-ELECTROLYTIC ; |
+| CC1, CC2, | - | 4 |  | 5009 TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; |
+| HVCC1, HVCC2 | - | 1 | BAT54AW-7-F | YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; DIODE; SCH; SMT (SOT-323); PIV=30V; IF=0.2A |
+| D1 |  |  | BZT52C10S-7-F | DIODE; ZNR; SMT (SOD-323); VZ=10V; IZ=0.005A |
+| D2 DS1, DS2 | - - | 1 2 | APT1608LZGCK | DIODE; LED; GREEN WATER CLEAR; GREEN; SMT (0603); VF=2.65V; IF=0.002A |
+| GDRV, SHLD_SNS | - | 2 | 5007 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
 
 Evaluates: MAX25432
 
 ## MAX25432B EV Kit Bill of Materials (continued)
 
-| REF_DES                                                                | DNI/DNP   | QTY   | MFG PART #                                                   | DESCRIPTION                                                                                                                                         |
-|------------------------------------------------------------------------|-----------|-------|--------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
-| GND1, GND2, GND4-GND7, VBAT, VBAT_FLT, VBUS                            | -         | 9     |                                                              | 5020 EVKIT PART - MAXIM PAD; TEST POINT; PIN DIA=0.094IN; TOTAL LENGTH=0.350IN; BOARD HOLE=0.040IN; NONE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| J1, J2, J6-J10, J12-J15                                                | -         | 11    | PCC02SAAN                                                    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; - 65 DEGC TO +125 DEGC                                                           |
-| J3                                                                     | -         | 1     | SBH11-PBPC-D20-RA-BK                                         | CONNECTOR; MALE; THROUGH HOLE; HEADER CONNECTOR; RIGHT ANGLE; 40PINS                                                                                |
-| J4                                                                     | -         | 1     | TSW-110-07-G-S                                               | CONNECTOR; MALE; THROUGH HOLE; 0.025 IN SQ POST HEADER; STRAIGHT; 10PINS                                                                            |
-| J5                                                                     | -         | 1     | ESHF-110-01-L-D-SM-K                                         | CONNECTOR; MALE; SMT; SHROUDED AND EJECTOR IDC HEADER; STRAIGHT; 20PINS                                                                             |
-| J34                                                                    | -         | 1     | TSW-103-23-G-S                                               | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 3PINS; -55 DEGC TO +125 DEGC                                                                         |
-| J36                                                                    | -         | 1     | DX07P024MJ1                                                  | CONNECTOR; FEMALE; SMT; USB 3.1; SUPERSPEED; RIGHT ANGLE; 24PINS                                                                                    |
-| J37                                                                    | -         | 1     |                                                              | 2012670005 CONNECTOR; FEMALE; SMT; USB TYPE C RECEPTACLE; RIGHT ANGLE; 24PINS                                                                       |
-| L1                                                                     | -         | 1     | XAL1010-472ME                                                | INDUCTOR; SMT; SHIELDED; 4.7UH; TOL=+/-20%; 17.5A                                                                                                   |
-| L2, L4                                                                 | -         | 2     | LQM21PZ4R7MGR                                                | INDUCTOR; SMT (0805); FERRITE; 4.7UH; 20%; 0.8A                                                                                                     |
-| L3                                                                     | -         | 1     | XAL1060-222ME                                                | INDUCTOR; SMT; COMPOSITE; 2.2UH; 20%; 20A                                                                                                           |
-| L5                                                                     | -         | 1     | BLM31SN500SZ1                                                | INDUCTOR; SMT (1206); FERRITE-BEAD; 50 AT 100MHZ; TOL=12.5OHMS; 12A                                                                                 |
-| MISC1                                                                  | -         | 1     | FFSD-10-D-02.00-01-N                                         | CABLE ASSEMBLY; IDC RIBBON CABLE ASSEBLY; FEMALE-FEMALE; DOUBLE END; 0.05IN PITCH; 20 PINS                                                          |
-| Q1-Q4                                                                  | -         |       | NVMFS5C460NLAFT1G                                            | TRAN; NCH; POWER MOSFET; SO-8FL; PD-(50W); I-(78A); V-(40V)                                                                                         |
-| Q5                                                                     | -         | 4     | FDWS9509L-F085                                               | TRAN; PCH; POWER-56; PD-(107W); I-(-65A); V-(-40V)                                                                                                  |
-| Q6                                                                     | -         | 1     | NVTFS5C466NLTAG                                              | TRAN; NCH MOSFET; WDFN8; PD-(38W); I-(51A); V-(40V)                                                                                                 |
-| R1, R12-R15, R18, R19, R22, R23, R30, R44, R45, R48, R50-R52, R61, R62 | -         | 1     | 18 RC0402JR-070RL; CR0402-16W-000RJT                         | RES; SMT (0402); 0; 5%; JUMPER; 0.0630W                                                                                                             |
-| R4, R8                                                                 | -         |       | 2 CRCW040223K2FK;RC0402FR-0723K2L                            | RES; SMT (0402); 23.2K; 1%; +/-100PPM/DEGK; 0.0630W                                                                                                 |
-| R5                                                                     | -         |       | 1 PF0603FRE7T0R01Z                                           | RES; SMT (0603); 0.01; 1%; +/-50PPM/DEGC; 0.3300W                                                                                                   |
-| R6, R24                                                                | -         | 2     | ERJ-2RKF5102                                                 | RES; SMT (0402); 51K; 1%; +/-100PPM/DEGC; 0.1000W                                                                                                   |
-| R7, R25                                                                | -         |       | 2 CRCW040240K2FK                                             | RES; SMT (0402); 40.2K; 1%; +/-100PPM/DEGK; 0.0630W                                                                                                 |
-| R9, R20, R26, R29, R39, R40, R54-R56                                   | -         | 9     | ERJ-2RKF1002                                                 | RES; SMT (0402); 10K; 1%; +/-100PPM/DEGC; 0.1000W                                                                                                   |
-| R10                                                                    | -         | 1     | ERJ-2RKF8061                                                 | RES; SMT (0402); 8.06K; 1%; +/-100PPM/DEGC; 0.1000W                                                                                                 |
-| R11                                                                    | -         | 1     | RC1608J000CS;CR0603-J/-000ELF;RC0603JR-070RL                 | RES; SMT (0603); 0; 5%; JUMPER; 0.1000W                                                                                                             |
-| R16, R17                                                               | -         | 2     | KRL2012E-M-R003-F                                            | RES; SMT (0508); 0.003; 1%; +/-50PPM/DEGC;1W                                                                                                        |
-| R27, R28, R32, R42, R46, R47                                           | -         |       | 6 ERJ-2GE0R00                                                | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W                                                                                                         |
-| R31, R33                                                               | -         | 2     | CRCW04024K70FK;MCR01MZPF4701                                 | RES; SMT (0402); 4.7K; 1%; +/-100PPM/DEGC; 0.0630W                                                                                                  |
-| R34                                                                    | -         | 1     | CRCW040213K7FK                                               | RES; SMT (0402); 13.7K; 1%; +/-100PPM/DEGK; 0.0630W                                                                                                 |
-| R35                                                                    | -         | 1     | CRCW06038K87FK;RMCF0603FT8K87                                | RES; SMT (0603); 8.87K; 1%; +/-100PPM/DEGK; 0.1000W                                                                                                 |
-| R36                                                                    | -         | 1     | AC0603FR-0715K8L;CRCW060315K8FK;ERJ-3EKF1582                 | RES; SMT (0603); 15.8K; 1%; +/-100PPM/DEGC; 0.1000W                                                                                                 |
-| R37                                                                    | -         | 1     | CRCW040242K2FK;RC0402FR-0742K2L                              | RES; SMT (0402); 42.2K; 1%; +/-100PPM/DEGC; 0.0630W                                                                                                 |
-| R38                                                                    | -         | 1     | TNPW060320R0BE                                               | RES; SMT (0603); 20; 0.10%; +/-25PPM/DEGK; 0.1000W                                                                                                  |
-| R41                                                                    | -         | 1     | CRG0603F10K                                                  | RES; SMT (0603); 10K; 1%; +/-100PPM/DEGC; 0.1000W                                                                                                   |
-| R49                                                                    | -         | 1     | CRCW0402499RFK                                               | RES; SMT (0402); 499; 1%; +/-100PPM/DEGC; 0.0630W                                                                                                   |
-| R57                                                                    | -         | 1     | KRL2012E-M-R005-F-T5;KRL2012E-M-R005-F                       | RES; SMT (0508); 0.005; 1%; +/-50PPM/DEGC;1W                                                                                                        |
-| R63                                                                    | -         | 1     | CRCW0805100KFK;RK73H2ATTD1003;ERJ-6ENF1003                   | RES; SMT (0805); 100K; 1%; +/-100PPM/DEGC; 0.1250W                                                                                                  |
-|                                                                        | -         |       | 5006 TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD |                                                                                                                                                     |
-|                                                                        |           |       |                                                              | HOLE=0.063IN;                                                                                                                                       |
-| SHIELD                                                                 |           | 1     |                                                              | BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; CONNECTOR; FEMALE; 0.100IN CC; OPEN TOP; JUMPER; STRAIGHT; 2PINS                                   |
-| SHUNT_J4, SHUNT_J6, SHUNT_J7, SHUNT_J12, SHUNT_J14, SHUNT_J34 SW1      | - -       | 6 1   | QPC02SXGN-RC TDA04H0SB1                                      | SWITCH; SPST; 24V; 0.025A;TDA SERIES; ULTRA-MINIATURE SURFACEMOUNT HALF-PITCH DIP SWITCH; RCOIL=0.1 OHM; RINSULATION=100MOHM                        |
+| REF_DES | DNI/DNP | QTY | MFG PART # | DESCRIPTION |
+| - | - | - | - | - |
+| GND1, GND2, GND4-GND7, VBAT, VBAT_FLT, VBUS | - | 9 |  | 5020 EVKIT PART - MAXIM PAD; TEST POINT; PIN DIA=0.094IN; TOTAL LENGTH=0.350IN; BOARD HOLE=0.040IN; NONE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| J1, J2, J6-J10, J12-J15 | - | 11 | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; - 65 DEGC TO +125 DEGC |
+| J3 | - | 1 | SBH11-PBPC-D20-RA-BK | CONNECTOR; MALE; THROUGH HOLE; HEADER CONNECTOR; RIGHT ANGLE; 40PINS |
+| J4 | - | 1 | TSW-110-07-G-S | CONNECTOR; MALE; THROUGH HOLE; 0.025 IN SQ POST HEADER; STRAIGHT; 10PINS |
+| J5 | - | 1 | ESHF-110-01-L-D-SM-K | CONNECTOR; MALE; SMT; SHROUDED AND EJECTOR IDC HEADER; STRAIGHT; 20PINS |
+| J34 | - | 1 | TSW-103-23-G-S | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 3PINS; -55 DEGC TO +125 DEGC |
+| J36 | - | 1 | DX07P024MJ1 | CONNECTOR; FEMALE; SMT; USB 3.1; SUPERSPEED; RIGHT ANGLE; 24PINS |
+| J37 | - | 1 |  | 2012670005 CONNECTOR; FEMALE; SMT; USB TYPE C RECEPTACLE; RIGHT ANGLE; 24PINS |
+| L1 | - | 1 | XAL1010-472ME | INDUCTOR; SMT; SHIELDED; 4.7UH; TOL=+/-20%; 17.5A |
+| L2, L4 | - | 2 | LQM21PZ4R7MGR | INDUCTOR; SMT (0805); FERRITE; 4.7UH; 20%; 0.8A |
+| L3 | - | 1 | XAL1060-222ME | INDUCTOR; SMT; COMPOSITE; 2.2UH; 20%; 20A |
+| L5 | - | 1 | BLM31SN500SZ1 | INDUCTOR; SMT (1206); FERRITE-BEAD; 50 AT 100MHZ; TOL=12.5OHMS; 12A |
+| MISC1 | - | 1 | FFSD-10-D-02.00-01-N | CABLE ASSEMBLY; IDC RIBBON CABLE ASSEBLY; FEMALE-FEMALE; DOUBLE END; 0.05IN PITCH; 20 PINS |
+| Q1-Q4 | - |  | NVMFS5C460NLAFT1G | TRAN; NCH; POWER MOSFET; SO-8FL; PD-(50W); I-(78A); V-(40V) |
+| Q5 | - | 4 | FDWS9509L-F085 | TRAN; PCH; POWER-56; PD-(107W); I-(-65A); V-(-40V) |
+| Q6 | - | 1 | NVTFS5C466NLTAG | TRAN; NCH MOSFET; WDFN8; PD-(38W); I-(51A); V-(40V) |
+| R1, R12-R15, R18, R19, R22, R23, R30, R44, R45, R48, R50-R52, R61, R62 | - | 1 | 18 RC0402JR-070RL; CR0402-16W-000RJT | RES; SMT (0402); 0; 5%; JUMPER; 0.0630W |
+| R4, R8 | - |  | 2 CRCW040223K2FK;RC0402FR-0723K2L | RES; SMT (0402); 23.2K; 1%; +/-100PPM/DEGK; 0.0630W |
+| R5 | - |  | 1 PF0603FRE7T0R01Z | RES; SMT (0603); 0.01; 1%; +/-50PPM/DEGC; 0.3300W |
+| R6, R24 | - | 2 | ERJ-2RKF5102 | RES; SMT (0402); 51K; 1%; +/-100PPM/DEGC; 0.1000W |
+| R7, R25 | - |  | 2 CRCW040240K2FK | RES; SMT (0402); 40.2K; 1%; +/-100PPM/DEGK; 0.0630W |
+| R9, R20, R26, R29, R39, R40, R54-R56 | - | 9 | ERJ-2RKF1002 | RES; SMT (0402); 10K; 1%; +/-100PPM/DEGC; 0.1000W |
+| R10 | - | 1 | ERJ-2RKF8061 | RES; SMT (0402); 8.06K; 1%; +/-100PPM/DEGC; 0.1000W |
+| R11 | - | 1 | RC1608J000CS;CR0603-J/-000ELF;RC0603JR-070RL | RES; SMT (0603); 0; 5%; JUMPER; 0.1000W |
+| R16, R17 | - | 2 | KRL2012E-M-R003-F | RES; SMT (0508); 0.003; 1%; +/-50PPM/DEGC;1W |
+| R27, R28, R32, R42, R46, R47 | - |  | 6 ERJ-2GE0R00 | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W |
+| R31, R33 | - | 2 | CRCW04024K70FK;MCR01MZPF4701 | RES; SMT (0402); 4.7K; 1%; +/-100PPM/DEGC; 0.0630W |
+| R34 | - | 1 | CRCW040213K7FK | RES; SMT (0402); 13.7K; 1%; +/-100PPM/DEGK; 0.0630W |
+| R35 | - | 1 | CRCW06038K87FK;RMCF0603FT8K87 | RES; SMT (0603); 8.87K; 1%; +/-100PPM/DEGK; 0.1000W |
+| R36 | - | 1 | AC0603FR-0715K8L;CRCW060315K8FK;ERJ-3EKF1582 | RES; SMT (0603); 15.8K; 1%; +/-100PPM/DEGC; 0.1000W |
+| R37 | - | 1 | CRCW040242K2FK;RC0402FR-0742K2L | RES; SMT (0402); 42.2K; 1%; +/-100PPM/DEGC; 0.0630W |
+| R38 | - | 1 | TNPW060320R0BE | RES; SMT (0603); 20; 0.10%; +/-25PPM/DEGK; 0.1000W |
+| R41 | - | 1 | CRG0603F10K | RES; SMT (0603); 10K; 1%; +/-100PPM/DEGC; 0.1000W |
+| R49 | - | 1 | CRCW0402499RFK | RES; SMT (0402); 499; 1%; +/-100PPM/DEGC; 0.0630W |
+| R57 | - | 1 | KRL2012E-M-R005-F-T5;KRL2012E-M-R005-F | RES; SMT (0508); 0.005; 1%; +/-50PPM/DEGC;1W |
+| R63 | - | 1 | CRCW0805100KFK;RK73H2ATTD1003;ERJ-6ENF1003 | RES; SMT (0805); 100K; 1%; +/-100PPM/DEGC; 0.1250W |
+|  | - |  | 5006 TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD |  |
+|  |  |  |  | HOLE=0.063IN; |
+| SHIELD |  | 1 |  | BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; CONNECTOR; FEMALE; 0.100IN CC; OPEN TOP; JUMPER; STRAIGHT; 2PINS |
+| SHUNT_J4, SHUNT_J6, SHUNT_J7, SHUNT_J12, SHUNT_J14, SHUNT_J34 SW1 | - - | 6 1 | QPC02SXGN-RC TDA04H0SB1 | SWITCH; SPST; 24V; 0.025A;TDA SERIES; ULTRA-MINIATURE SURFACEMOUNT HALF-PITCH DIP SWITCH; RCOIL=0.1 OHM; RINSULATION=100MOHM |
 
 │
 
 ## MAX25432B EV Kit Bill of Materials (continued)
 
-| REF_DES                                                                                                                                                                           | DNI/DNP QTY   |   DNI/DNP QTY | MFG PART #                                                                                                                                                             | DESCRIPTION                                                                                                                                                                                               |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| U1                                                                                                                                                                                | -             |             1 | MAX25432BATLG/V+                                                                                                                                                       | EVKIT PART - IC; MAX25432BATLG/V+; AUTOMOTIVE 100W USB-PD-PPS BUCK-BOOST PORT CONTROLLER AND PROTECTOR; TQFN40-EP; PACKAGE OUTLINE DRAWING: 21-0141; PACKAGE CODE: T4066+5C; LAND PATTERN NUMBER: 90-0055 |
-| U2, U3                                                                                                                                                                            | -             |             2 | MAX4372FEUK+                                                                                                                                                           | IC; AMP; LOW-COST; MICROPOWER; HIGH-SIDE CURRENT-SENSE AMPLIFIER WITH VOLTAGE OUTPUT; SOT23-5                                                                                                             |
-| U4                                                                                                                                                                                | -             |             1 | MAX4372HEUK+                                                                                                                                                           | IC; AMP; LOW-COST; MICROPOWER; HIGH-SIDE CURRENT-SENSE AMPLIFIER WITH VOLTAGE OUTPUT; SOT23-5                                                                                                             |
-| U6, U7                                                                                                                                                                            | -             |             2 | MAX20075ATCA                                                                                                                                                           | IC; CONV; 36V 1A MINI BUCK CONVERTER WITH 5UA IQ; TDFN12-EP                                                                                                                                               |
-| VBUS_HOST                                                                                                                                                                         | -             |             1 | ANY                                                                                                                                                                    | TEST POINT; MICRO_TP; PAD DIA: 0.8128 MM(32MILS) SOLDERMASK: 0.9144 MM(36MILS) THERMAL RELIEF/ANTIPAD: 1.574MM(62MILS);SMD                                                                                |
-| VDD                                                                                                                                                                               | -             |             1 |                                                                                                                                                                        | 5005 TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                                                 |
-| PCB                                                                                                                                                                               | -             |             1 | MAX25432                                                                                                                                                               | PCB:MAX25432                                                                                                                                                                                              |
-| BST1, BST2, CSN1, CSN2, CSN2_S, CSP1, CSP2, CSP2_S, DH1_GATE, DH2_GATE, DL1_GATE, DL2_GATE, DM, DP, HVDM, HVDP, ICOMP, LX1, LX2, OUT, OUT_S, SHLD_S, VBAT_I, VBUS_I, VCC_I, VCOMP | DNP           |             0 | N/A                                                                                                                                                                    | TEST POINT; MICRO_TP; PAD DIA: 0.8128 MM(32MILS) SOLDERMASK: 0.9144 MM(36MILS) THERMAL RELIEF/ANTIPAD: 1.574MM(62MILS);SMD                                                                                |
-| C23                                                                                                                                                                               | DNP           |             0 | C0402C103K5RAC;GRM155R71H103KA88; C1005X7R1H103K050BE;CL05B103KB5NNN; UMK105B7103KV                                                                                    | CAP; SMT (0402); 0.01UF; 10%; 50V; X7R; CERAMIC                                                                                                                                                           |
-| C44                                                                                                                                                                               | DNP           |             0 | C0402C101J3GACAUTO                                                                                                                                                     | CAP; SMT (0402); 100PF; 5%; 25V; C0G; CERAMIC                                                                                                                                                             |
-| C46, C48                                                                                                                                                                          | DNP           |             0 | C1005C0G1H271J050BA                                                                                                                                                    | CAP; SMT (0402); 270PF; 5%; 50V; C0G; CERAMIC                                                                                                                                                             |
-| C52                                                                                                                                                                               | DNP           |             0 | UMK325AB7106MMHP                                                                                                                                                       | CAP; SMT (1210); 10UF; 20%; 50V; X7R; CERAMIC                                                                                                                                                             |
-| C54, C62                                                                                                                                                                          | DNP           |             0 | YFF31AH2A104MT0Y0N                                                                                                                                                     | CAP; SMT (1206); 0.1UF; 20%; 100V; CERAMIC                                                                                                                                                                |
-| C56, C57, C65                                                                                                                                                                     | DNP           |             0 | C0402C102K5RAC; GMC04X7R102K50NT; C0402X7R500-102K; GRM155R71H102KA01                                                                                                  | CAP; SMT (0402); 1000PF; 10%; 50V; X7R; CERAMIC;                                                                                                                                                          |
-| C63                                                                                                                                                                               | DNP           |             0 | C0603C104K5RAC;C1608X7R1H104K; ECJ-1VB1H104K;GRM188R71H104KA93; CGJ3E2X7R1H104K080AA; C1608X7R1H104K080AA;CL10B104KB8NNN; CL10B104KB8NFN;06035C104KAT2A;06035C104KAT4A | CAP; SMT (0603); 0.1UF; 10%; 50V; X7R; CERAMIC;                                                                                                                                                           |
-| C66                                                                                                                                                                               | DNP           |             0 | GRM155R71H102JA01;GCM155R71H102JA37                                                                                                                                    | CAP; SMT (0402); 1000PF; 5%; 50V; X7R; CERAMIC                                                                                                                                                            |
-| C67                                                                                                                                                                               | DNP           |             0 | CGA2B3X7R1H104K050BB;GCM155R71H104KE02; CGA2B3X7R1H104K050BE                                                                                                           | CAP; SMT (0402); 0.1UF; 10%; 50V; X7R; CERAMIC                                                                                                                                                            |
-| C71                                                                                                                                                                               | DNP           |             0 | C0402X7R500-222KNE;GRM155R71H222KA01; C1005X7R1H222K050BA                                                                                                              | CAP; SMT (0402); 2200PF; 10%; 50V; X7R; CERAMIC                                                                                                                                                           |
-| C72, C73                                                                                                                                                                          | DNP           |             0 | C0402C101K5GAC; C1005C0G1H101K050BA                                                                                                                                    | CAP; SMT (0402); 100PF; 10%; 50V; C0G; CERAMIC                                                                                                                                                            |
-| L6                                                                                                                                                                                | DNP           |             0 | PA4341.471NLT                                                                                                                                                          | INDUCTOR; SMT; SHIELDED; 0.47UH; 20%; 17.5A                                                                                                                                                               |
-| L7                                                                                                                                                                                | DNP           |             0 | TFM252012ALMAR22MTAA                                                                                                                                                   | INDUCTOR; SMT; THIN FILM; 0.22UH; 20%; 6.7A                                                                                                                                                               |
-| R2, R3, R21, R60                                                                                                                                                                  | DNP           |             0 | RC0402JR-070RL; CR0402-16W-000RJT                                                                                                                                      | RES; SMT (0402); 0; 5%; JUMPER; 0.0630W                                                                                                                                                                   |
-| R43                                                                                                                                                                               | DNP           |             0 | ERJ-U6QJR22                                                                                                                                                            | RES; SMT (0805); 0.22; 5%; 0 TO +/-150PPM/DEGC; 0.2500W                                                                                                                                                   |
-| R53                                                                                                                                                                               | DNP           |             0 | RC0402FR-0710KL                                                                                                                                                        | RES; SMT (0402); 10K; 1%; +/-100PPM/DEGC; 0.0630W                                                                                                                                                         |
-| R58, R59                                                                                                                                                                          | DNP           |             0 | ERJ-2GE0R00                                                                                                                                                            | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W                                                                                                                                                               |
-| TOTAL                                                                                                                                                                             |               |               |                                                                                                                                                                        | 185                                                                                                                                                                                                       |
+| REF_DES | DNI/DNP QTY | DNI/DNP QTY | MFG PART # | DESCRIPTION |
+| - | - | - | - | - |
+| U1 | - | 1 | MAX25432BATLG/V+ | EVKIT PART - IC; MAX25432BATLG/V+; AUTOMOTIVE 100W USB-PD-PPS BUCK-BOOST PORT CONTROLLER AND PROTECTOR; TQFN40-EP; PACKAGE OUTLINE DRAWING: 21-0141; PACKAGE CODE: T4066+5C; LAND PATTERN NUMBER: 90-0055 |
+| U2, U3 | - | 2 | MAX4372FEUK+ | IC; AMP; LOW-COST; MICROPOWER; HIGH-SIDE CURRENT-SENSE AMPLIFIER WITH VOLTAGE OUTPUT; SOT23-5 |
+| U4 | - | 1 | MAX4372HEUK+ | IC; AMP; LOW-COST; MICROPOWER; HIGH-SIDE CURRENT-SENSE AMPLIFIER WITH VOLTAGE OUTPUT; SOT23-5 |
+| U6, U7 | - | 2 | MAX20075ATCA | IC; CONV; 36V 1A MINI BUCK CONVERTER WITH 5UA IQ; TDFN12-EP |
+| VBUS_HOST | - | 1 | ANY | TEST POINT; MICRO_TP; PAD DIA: 0.8128 MM(32MILS) SOLDERMASK: 0.9144 MM(36MILS) THERMAL RELIEF/ANTIPAD: 1.574MM(62MILS);SMD |
+| VDD | - | 1 |  | 5005 TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| PCB | - | 1 | MAX25432 | PCB:MAX25432 |
+| BST1, BST2, CSN1, CSN2, CSN2_S, CSP1, CSP2, CSP2_S, DH1_GATE, DH2_GATE, DL1_GATE, DL2_GATE, DM, DP, HVDM, HVDP, ICOMP, LX1, LX2, OUT, OUT_S, SHLD_S, VBAT_I, VBUS_I, VCC_I, VCOMP | DNP | 0 | N/A | TEST POINT; MICRO_TP; PAD DIA: 0.8128 MM(32MILS) SOLDERMASK: 0.9144 MM(36MILS) THERMAL RELIEF/ANTIPAD: 1.574MM(62MILS);SMD |
+| C23 | DNP | 0 | C0402C103K5RAC;GRM155R71H103KA88; C1005X7R1H103K050BE;CL05B103KB5NNN; UMK105B7103KV | CAP; SMT (0402); 0.01UF; 10%; 50V; X7R; CERAMIC |
+| C44 | DNP | 0 | C0402C101J3GACAUTO | CAP; SMT (0402); 100PF; 5%; 25V; C0G; CERAMIC |
+| C46, C48 | DNP | 0 | C1005C0G1H271J050BA | CAP; SMT (0402); 270PF; 5%; 50V; C0G; CERAMIC |
+| C52 | DNP | 0 | UMK325AB7106MMHP | CAP; SMT (1210); 10UF; 20%; 50V; X7R; CERAMIC |
+| C54, C62 | DNP | 0 | YFF31AH2A104MT0Y0N | CAP; SMT (1206); 0.1UF; 20%; 100V; CERAMIC |
+| C56, C57, C65 | DNP | 0 | C0402C102K5RAC; GMC04X7R102K50NT; C0402X7R500-102K; GRM155R71H102KA01 | CAP; SMT (0402); 1000PF; 10%; 50V; X7R; CERAMIC; |
+| C63 | DNP | 0 | C0603C104K5RAC;C1608X7R1H104K; ECJ-1VB1H104K;GRM188R71H104KA93; CGJ3E2X7R1H104K080AA; C1608X7R1H104K080AA;CL10B104KB8NNN; CL10B104KB8NFN;06035C104KAT2A;06035C104KAT4A | CAP; SMT (0603); 0.1UF; 10%; 50V; X7R; CERAMIC; |
+| C66 | DNP | 0 | GRM155R71H102JA01;GCM155R71H102JA37 | CAP; SMT (0402); 1000PF; 5%; 50V; X7R; CERAMIC |
+| C67 | DNP | 0 | CGA2B3X7R1H104K050BB;GCM155R71H104KE02; CGA2B3X7R1H104K050BE | CAP; SMT (0402); 0.1UF; 10%; 50V; X7R; CERAMIC |
+| C71 | DNP | 0 | C0402X7R500-222KNE;GRM155R71H222KA01; C1005X7R1H222K050BA | CAP; SMT (0402); 2200PF; 10%; 50V; X7R; CERAMIC |
+| C72, C73 | DNP | 0 | C0402C101K5GAC; C1005C0G1H101K050BA | CAP; SMT (0402); 100PF; 10%; 50V; C0G; CERAMIC |
+| L6 | DNP | 0 | PA4341.471NLT | INDUCTOR; SMT; SHIELDED; 0.47UH; 20%; 17.5A |
+| L7 | DNP | 0 | TFM252012ALMAR22MTAA | INDUCTOR; SMT; THIN FILM; 0.22UH; 20%; 6.7A |
+| R2, R3, R21, R60 | DNP | 0 | RC0402JR-070RL; CR0402-16W-000RJT | RES; SMT (0402); 0; 5%; JUMPER; 0.0630W |
+| R43 | DNP | 0 | ERJ-U6QJR22 | RES; SMT (0805); 0.22; 5%; 0 TO +/-150PPM/DEGC; 0.2500W |
+| R53 | DNP | 0 | RC0402FR-0710KL | RES; SMT (0402); 10K; 1%; +/-100PPM/DEGC; 0.0630W |
+| R58, R59 | DNP | 0 | ERJ-2GE0R00 | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W |
+| TOTAL |  |  |  | 185 |
 
 Evaluates: MAX25432
 
@@ -768,20 +768,20 @@ Figure 15. Maxim USB-C Breakout Board (Top View)
 
 ## Table 7. Connector Descriptions
 
-| NAME           | DESCRIPTION                                                                                                                             |
-|----------------|-----------------------------------------------------------------------------------------------------------------------------------------|
-| J1             | Type-C Plug. Connects to EVKIT receptacle (J37). Labeled 'P'.                                                                           |
-| J2             | Type-C Receptacle. Connects to Type-C cable or EV Kit plug (J36). Labeled 'R'.                                                          |
-| J3, J6         | VBUS RC Load header. Can be used to connect load resistors and capacitors from VBUS to GND to test hot plug or soft start events.       |
+| NAME | DESCRIPTION |
+| - | - |
+| J1 | Type-C Plug. Connects to EVKIT receptacle (J37). Labeled 'P'. |
+| J2 | Type-C Receptacle. Connects to Type-C cable or EV Kit plug (J36). Labeled 'R'. |
+| J3, J6 | VBUS RC Load header. Can be used to connect load resistors and capacitors from VBUS to GND to test hot plug or soft start events. |
 | J4, J7, J5, J8 | CC1/CC2 RC Load header. Can be used to connect load resistors and capacitors from CC1/CC2 to GND to test hot plug or soft start events. |
 
 ## Table 8. Jumper Descriptions
 
-| NAME             | POSITION   | DESCRIPTION                                                                                                                                                                                                                               |
-|------------------|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| CC1_JMP, CC2_JMP | 1-2*       | Connects CC1 or CC2 from the plug to the receptacle. When open, provides a header for current monitoring.                                                                                                                                 |
-| VBUS_JMP         | 1-2*       | Connects VBUS from the plug to the receptacle. When open, and R1 is removed, provides a header for current monitoring. For high surge currents (>5A), it is recommended to use the two copper pads on the back side to reduce parasitics. |
-| DP_JMP, DM_ JMP  | 1-2*       | Connects D+ or D- from the plug to the receptacle. When open, provides a header for current monitoring.                                                                                                                                   |
+| NAME | POSITION | DESCRIPTION |
+| - | - | - |
+| CC1_JMP, CC2_JMP | 1-2* | Connects CC1 or CC2 from the plug to the receptacle. When open, provides a header for current monitoring. |
+| VBUS_JMP | 1-2* | Connects VBUS from the plug to the receptacle. When open, and R1 is removed, provides a header for current monitoring. For high surge currents (>5A), it is recommended to use the two copper pads on the back side to reduce parasitics. |
+| DP_JMP, DM_ JMP | 1-2* | Connects D+ or D- from the plug to the receptacle. When open, provides a header for current monitoring. |
 
 *Default position
 
@@ -831,9 +831,9 @@ Figure 21. Bottom Layout for Bode Plot in CL
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/21            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/21 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

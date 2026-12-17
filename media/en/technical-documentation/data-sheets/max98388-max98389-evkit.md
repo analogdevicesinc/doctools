@@ -59,11 +59,11 @@ Note: In the following sections, software-related items are identified by boldin
 
 ## Table 1. MAX9838x Evaluation Software Folder
 
-| ITEM                     | DESCRIPTION                               |
-|--------------------------|-------------------------------------------|
-| MAX9838x.exe             | MAX98388 or MAX98389 evaluation software  |
-| Uninstaller.exe          | Software uninstaller                      |
-| USBDriver/FTDI           | USB driver installer and help file        |
+| ITEM | DESCRIPTION |
+| - | - |
+| MAX9838x.exe | MAX98388 or MAX98389 evaluation software |
+| Uninstaller.exe | Software uninstaller |
+| USBDriver/FTDI | USB driver installer and help file |
 | USBDriver/Device Manager | Shortcut to the computer's device manager |
 
 ## Reference Material
@@ -153,18 +153,18 @@ Once the EV system is fully  connected,  the  button  displays Disconnect ,  and
 
 Figure 4. Communication Toolbar
 
-| CONTROL            | FUNCTION                                                                                                                                                                              |
-|--------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| On                 | Press to set the Global Enable bit (EN). This enables the device.                                                                                                                     |
-| Off                | Press to clear the Global Enable bit (EN). This disables the device. Note: The software is able to communicate with a disabled device, being that its I 2 C interface remains active. |
-| Active Device      | Provides a list of detected I 2 C addresses. The displayed address is the active device.                                                                                              |
-| Connect/Disconnect | See the Connect Sequence section for additional details.                                                                                                                              |
-| USB                | Press to connect to the USB control (USB1) interface on the AUDINT1 board.                                                                                                            |
-| Connect            | Detected addresses are shown in the Active Device drop-down list.                                                                                                                     |
-| Disconnect         | Press to disconnect from the USB control (USB1) interface.                                                                                                                            |
-| Read All           | Press to initiate a read of all device registers. The Control Registers and Block Diagram tabs are updated to reflect the read data.                                                  |
-| Write All          | Press to initiate a write to all device registers using the settings shown on the Control Registers tab.                                                                              |
-| Reset              | Press to reset device registers to their Power-On-Reset (POR) state.                                                                                                                  |
+| CONTROL | FUNCTION |
+| - | - |
+| On | Press to set the Global Enable bit (EN). This enables the device. |
+| Off | Press to clear the Global Enable bit (EN). This disables the device. Note: The software is able to communicate with a disabled device, being that its I 2 C interface remains active. |
+| Active Device | Provides a list of detected I 2 C addresses. The displayed address is the active device. |
+| Connect/Disconnect | See the Connect Sequence section for additional details. |
+| USB | Press to connect to the USB control (USB1) interface on the AUDINT1 board. |
+| Connect | Detected addresses are shown in the Active Device drop-down list. |
+| Disconnect | Press to disconnect from the USB control (USB1) interface. |
+| Read All | Press to initiate a read of all device registers. The Control Registers and Block Diagram tabs are updated to reflect the read data. |
+| Write All | Press to initiate a write to all device registers using the settings shown on the Control Registers tab. |
+| Reset | Press to reset device registers to their Power-On-Reset (POR) state. |
 
 <!-- image -->
 
@@ -246,26 +246,26 @@ Figure 7. Control Registers Tab
 
 ## Table 3. Menu Bar Items
 
-| MENU ITEM                      | DESCRIPTION                                                                                                                                 |
-|--------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
-| File                           |                                                                                                                                             |
-| Load Register Settings         | Loads a configuration file (as saved by the Save Settings option).                                                                          |
-| Save Control Register Settings | Saves a configuration file containing the current device settings.                                                                          |
-| Exit                           | Closes the evaluation software.                                                                                                             |
-| Device                         |                                                                                                                                             |
-| Connect                        | Select to have the software automatically connect to the evaluation system.                                                                 |
-| Disconnect                     | Disconnects the PC from the evaluation system.                                                                                              |
-| Reset                          | Resets registers 0x2000 through 0x210F to their Power-On-Reset states.                                                                      |
-| Read All                       | Performs a read from all registers and updates the GUI.                                                                                     |
-| Write All                      | Performs a write to all writeable registers using the values show on the Control Registers tab and then updates the GUI.                    |
-| Read REV ID                    | Reads the device's revision ID register and updates the status bar.                                                                         |
-| Options                        |                                                                                                                                             |
-| Interface Selection            | Selects the I 2 C hardware interface.                                                                                                       |
-| Configuration Mode F4          | Opens a dialog that allows multiple devices to be selected for configuration through the software. Note: This feature is not yet supported. |
-| Demo Mode                      | Puts the software in demo mode.                                                                                                             |
-| Help                           |                                                                                                                                             |
-| View Help F1                   | Provides details on where to find help.                                                                                                     |
-| About                          | Provides information about the evaluation software.                                                                                         |
+| MENU ITEM | DESCRIPTION |
+| - | - |
+| File |  |
+| Load Register Settings | Loads a configuration file (as saved by the Save Settings option). |
+| Save Control Register Settings | Saves a configuration file containing the current device settings. |
+| Exit | Closes the evaluation software. |
+| Device |  |
+| Connect | Select to have the software automatically connect to the evaluation system. |
+| Disconnect | Disconnects the PC from the evaluation system. |
+| Reset | Resets registers 0x2000 through 0x210F to their Power-On-Reset states. |
+| Read All | Performs a read from all registers and updates the GUI. |
+| Write All | Performs a write to all writeable registers using the values show on the Control Registers tab and then updates the GUI. |
+| Read REV ID | Reads the device's revision ID register and updates the status bar. |
+| Options |  |
+| Interface Selection | Selects the I 2 C hardware interface. |
+| Configuration Mode F4 | Opens a dialog that allows multiple devices to be selected for configuration through the software. Note: This feature is not yet supported. |
+| Demo Mode | Puts the software in demo mode. |
+| Help |  |
+| View Help F1 | Provides details on where to find help. |
+| About | Provides information about the evaluation software. |
 
 │
 
@@ -305,10 +305,10 @@ The  AUDINT3  board,  when  properly  connected  to  the DEV board, senses, and 
 
 ## Table 4. Power Supplies
 
-| POWER SUPPLY   | RANGE (V)      |
-|----------------|----------------|
-| VDD            | 1.71V to 1.89V |
-| PVDD           | 2.3V to 10V    |
+| POWER SUPPLY | RANGE (V) |
+| - | - |
+| VDD | 1.71V to 1.89V |
+| PVDD | 2.3V to 10V |
 
 ## MAX98388/MAX98389
 
@@ -328,19 +328,19 @@ The  device's  audio  output  is  routed  to  the  OUTP  and OUTN connections on
 
 ## Table 5. Jumper Configuration
 
-| HEADER   | SHUNT POSITION   | DESCRIPTION      |
-|----------|------------------|------------------|
-| J6       | EN to VDD        | Normal operation |
-| J6       | EN to GND        | Shutdown         |
+| HEADER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J6 | EN to VDD | Normal operation |
+| J6 | EN to GND | Shutdown |
 
 ## Table 6. DAI Headers (J3)
 
-| SIGNAL   |   PIN |   PIN | SIGNAL   |
-|----------|-------|-------|----------|
-| GND      |     1 |     2 | DOUT     |
-| GND      |     3 |     4 | DIN      |
-| GND      |     5 |     6 | LRCLK    |
-| GND      |     7 |     8 | BCLK     |
+| SIGNAL | PIN | PIN | SIGNAL |
+| - | - | - | - |
+| GND | 1 | 2 | DOUT |
+| GND | 3 | 4 | DIN |
+| GND | 5 | 6 | LRCLK |
+| GND | 7 | 8 | BCLK |
 
 ## Evaluates: MAX98388/MAX98389
 
@@ -362,21 +362,21 @@ Analog  Devices  Audio  Interface  board  III  (AUDINT3 board)  facilitates  the
 
 ## Table 7. AUDINT3 Connector (J1)
 
-| SIGNAL   |   PIN | SIGNAL   |   PIN | SIGNAL   |   PIN |
-|----------|-------|----------|-------|----------|-------|
-| -        |     1 | MCLK     |     2 | GND      |     3 |
-| BCLK2    |     4 | BCLK1    |     5 | GPIO1    |     6 |
-| LRCLK2   |     7 | LRCLK1   |     8 | GPIO2    |     9 |
-| DAC2     |    10 | DAC1     |    11 | GPIO3    |    12 |
-| ADC2     |    13 | ADC1     |    14 | GPIO4    |    15 |
-| -        |    16 | ID       |    17 | 3.3V     |    18 |
-| AVDD     |    19 | DVDD     |    20 | GND      |    21 |
-| HPVD     |    22 | VDDUI    |    23 | GND      |    24 |
-| GND      |    25 | SDA      |    26 | 5V       |    27 |
-| -        |    28 | SCL      |    29 | 5V       |    30 |
-| GND      |    31 | IRQ      |    32 | RST      |    33 |
-| -        |    34 | -        |    35 | -        |    36 |
-| GND      |    37 | -        |    38 | -        |    39 |
+| SIGNAL | PIN | SIGNAL | PIN | SIGNAL | PIN |
+| - | - | - | - | - | - |
+| - | 1 | MCLK | 2 | GND | 3 |
+| BCLK2 | 4 | BCLK1 | 5 | GPIO1 | 6 |
+| LRCLK2 | 7 | LRCLK1 | 8 | GPIO2 | 9 |
+| DAC2 | 10 | DAC1 | 11 | GPIO3 | 12 |
+| ADC2 | 13 | ADC1 | 14 | GPIO4 | 15 |
+| - | 16 | ID | 17 | 3.3V | 18 |
+| AVDD | 19 | DVDD | 20 | GND | 21 |
+| HPVD | 22 | VDDUI | 23 | GND | 24 |
+| GND | 25 | SDA | 26 | 5V | 27 |
+| - | 28 | SCL | 29 | 5V | 30 |
+| GND | 31 | IRQ | 32 | RST | 33 |
+| - | 34 | - | 35 | - | 36 |
+| GND | 37 | - | 38 | - | 39 |
 
 ## Evaluates: MAX98388/MAX98389
 
@@ -410,8 +410,8 @@ Figure 10. AUDINT3 Configured for a -12dBFS 1kHz Sine Input using an Internal Si
 
 ## Ordering Information
 
-| PART           | TYPE              |
-|----------------|-------------------|
+| PART | TYPE |
+| - | - |
 | MAX98388EVSYS# | Evaluation System |
 | MAX98389EVSYS# | Evaluation System |
 
@@ -423,37 +423,37 @@ Figure 10. AUDINT3 Configured for a -12dBFS 1kHz Sine Input using an Internal Si
 
 ## MAX98388/MAX98389 EV Kit Development Board Bill of Materials
 
-|   # |   QUANTITY | DESIGNATOR              | DESCRIPTION                                                                   | VALUE   | VOLTAGE   | TOLERANCE   | POWER   | DIELECTRIC   | PACKAGE   | MANUFACTURER         | MANUFACTURER PN              | MOUSER               | DigiKey             |
-|-----|------------|-------------------------|-------------------------------------------------------------------------------|---------|-----------|-------------|---------|--------------|-----------|----------------------|------------------------------|----------------------|---------------------|
-|   1 |          1 | C1                      | Capacitor / Electrolytic / 100µF / 25V / 20% / 6.3mm x 6.1mm                  | 100µF   | 25V       | 20%         |         | Electrolytic | 6.3 x 6.1 | United Chemi-Con     | EMZR250ARA101MF61G           | 661-EMZR250ARA101MF6 | 565-5142-1-ND       |
-|   2 |          1 | C2                      | Capacitor / Ceramic / 100nF / 25V / 10% / X5R / 0201                          | 100nF   | 25V       | 10%         |         | X5R          | 0201      | Murata               | GRM033R61E104KE14J           | 81-GRM033R61E104KE4J | 490-14571-1-ND      |
-|   3 |          1 | C3                      | Cap / 10µF / 25V / 20% / X5R / 0603                                           | 10µF    | 25V       | 20%         |         | X5R          | 0603      | Murata               | GRM188R61E106MA73D           | 81-GRM188R61E106MA3D | 490-7202-1-ND       |
-|   4 |          1 | C5                      | Capacitor / Ceramic / 1µF / 6.3V / 20% / X5R / 0201                           | 1µF     | 6.3V      | 20%         |         | X5R          | 0201      | Murata               | GRM033R60J105MEA2D           | 81-GRM033R60J105ME2D | 490-7229-1-ND       |
-|   5 |          1 | C10                     | Cap / 10µF / 10V / 20% / X5R / 0402                                           | 10µF    | 10V       | 20%         |         | X5R          | 0402      | AVX                  | 0402ZD106MAT2A               | 581-0402ZD106MAT2A   | 478-10052-1-ND      |
-|   6 |          1 | C11                     | Cap / 1µF / 25V / 10% / X5R / 0402                                            | 1µF     | 25V       | 10%         |         | X5R          | 0402      | Murata               | GRM155R61E105KA12D           | 81-GRM155R61E105KA2D | 490-10017-1-ND      |
-|   7 |          1 | C12                     | Cap / 2.2µF / 6.3V / 10% / X5R / 0402                                         | 2.2µF   | 6.3V      | 10%         |         | X5R          | 0402      | Murata               | GRM155R60J225KE95D           | 81-GRM155R60J225KE5D | 490-12532-1-ND      |
-|   8 |          1 | J1                      | Updated EVkit Daughter Card Header                                            |         |           |             |         |              |           | Samtec               | TSW-113-08-G-T-RA            |                      |                     |
-|   9 |          1 | J2                      | Header / 0.1" Pitch / Unshrouded / 5-pin / Breakaway / Cross Pattern          |         |           |             |         |              |           | Molex                | 22-28-4055                   | 538-22-28-4055       | WM24204-ND          |
-|  10 |          1 | J3                      | Header, 4x2 Position, 0.1" Pitch                                              |         |           |             |         |              |           | Samtec               | TSW-104-07-G-D               | 200-TSW10407GD       | SAM1028-04-ND       |
-|  11 |          1 | J4                      | Header, 2x2 Position, 0.1" Pitch                                              |         |           |             |         |              |           | Samtec               | TSW-102-07-G-D               | 200-TSW10207GD       | SAM1028-02-ND       |
-|  12 |          1 | J5                      | Header, 2x1 Position, 0.1" Pitch                                              |         |           |             |         |              |           | Samtec               | TSW-102-07-G-S               | 200-TSW10207GS       | SAM1029-02-ND       |
-|  13 |          1 | J6                      | Header, 3x1 Position, 0.1" Pitch                                              |         |           |             |         |              |           | Samtec               | TSW-103-07-G-S               | 200-TSW10307GS       | SAM1029-03-ND       |
-|  14 |          4 | J7, J9, J12, J15        | Binding Post                                                                  |         |           |             |         |              |           | Johnson              | 111-2223-001                 |                      | J587-ND             |
-|  15 |          5 | J8, J10, J11, J13, J14  | Wire Loop / 20AWG / Tinned Copper / 25mm Length                               |         |           |             |         |              |           |                      | 20TCW                        |                      | 2328-20TCW-ND       |
-|  16 |          1 | R1                      | Resistor / 33kΩ / 1% / 1/16W / 0402                                           | 33k     |           | 1%          | 1/16W   |              | 0402      | Yageo                | RC0402FR-0733KL              | 603-RC0402FR-0733KL  | 311-33.0KLRCT-ND    |
-|  17 |          4 | R2, R5, R7, R8          | Resistor / 51Ω / 1% / 1/16W / 0402                                            | 51      |           | 1%          | 1/16W   |              | 0402      | Yageo                | RC0402FR-0751RL              | 603-RC0402FR-0751RL  | 311-51.0LRCT-ND     |
-|  18 |          2 | R3, R10                 | Resistor / 0Ω / 1% / 1/16W / 0402                                             | 0       |           | 1%          | 1/16W   |              | 0402      | Yageo                | RC0402FR-070RL               | 603-RC0402FR-070RL   | 311-0.0LRCT-ND      |
-|  19 |          1 | R11                     | Resistor / 100kΩ / 1% / 1/16W / 0402                                          | 100k    |           | 1%          | 1/16W   |              | 0402      | Yageo                | RC0402FR-07100KL             | 603-RC0402FR-07100KL | 311-100KLRCT-ND     |
-|  20 |          4 | SC1, SC2, SC3, SC4      | Screw / 4-40 x 1/4" / Phillips / Pan Head                                     |         |           |             |         |              |           | McMaster-Carr        | 91772A106                    |                      |                     |
-|  21 |          4 | ST1, ST2, ST3, ST4      | Standoff / 4-40 x 1/2" / Female-Female / 1/4" Hex                             |         |           |             |         |              |           | McMaster-Carr        | 91780A164                    |                      |                     |
-|  22 |          5 | TP1, TP2, TP4, TP5, TP7 | Test Point / Compact / Orange                                                 |         |           |             |         |              |           | Keystone Electronics | 5008                         | 534-5008             | 5008K-ND            |
-|  23 |          2 | TP3, TP6                | Test Point / Compact / White                                                  |         |           |             |         |              |           | Keystone Electronics | 5007                         | 534-5007             | 5007K-ND            |
-|  24 |          4 | TP8, TP9, TP10, TP11    | Test Point / Multi-Purpose / Black                                            |         |           |             |         |              |           | Keystone Electronics | 5011                         | 534-5011             | 5011K-ND            |
-|  25 |          2 | TP12, TP13              | Test Point / Compact / Yellow                                                 |         |           |             |         |              |           | Keystone Electronics | 5009                         | 534-5009             | 5009K-ND            |
-|  26 |          1 | TP15                    | Test Point / Multi-Purpose / Red                                              |         |           |             |         |              |           | Keystone Electronics | 5010                         | 534-5010             | 5010K-ND            |
-|  27 |          2 | TP16, TP17              | Test Point / Miniature / White                                                |         |           |             |         |              |           | Keystone Electronics | 5002                         | 534-5002             | 5002K-ND            |
-|  28 |          1 | U1                      | Digital Input Class-D Amplifier With IV Feedback for Wearables                |         |           |             |         |              | WLP16     | Analog Devices, Inc. | MAX98388AEWC+/ MAX98389AEWC+ |                      |                     |
-|  29 |          1 | U2                      | 12V Input, 1.8V Output, Ultra-Low-IQ, Low- Dropout Linear Regulators with POK |         | 1.8V      |             |         |              | SOT23-6   | Maxim                | MAX8881EUT18+                | 700-MAX8881EUT18T    | MAX8881EUT18+TCT-ND |
+| # | QUANTITY | DESIGNATOR | DESCRIPTION | VALUE | VOLTAGE | TOLERANCE | POWER | DIELECTRIC | PACKAGE | MANUFACTURER | MANUFACTURER PN | MOUSER | DigiKey |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| 1 | 1 | C1 | Capacitor / Electrolytic / 100µF / 25V / 20% / 6.3mm x 6.1mm | 100µF | 25V | 20% |  | Electrolytic | 6.3 x 6.1 | United Chemi-Con | EMZR250ARA101MF61G | 661-EMZR250ARA101MF6 | 565-5142-1-ND |
+| 2 | 1 | C2 | Capacitor / Ceramic / 100nF / 25V / 10% / X5R / 0201 | 100nF | 25V | 10% |  | X5R | 0201 | Murata | GRM033R61E104KE14J | 81-GRM033R61E104KE4J | 490-14571-1-ND |
+| 3 | 1 | C3 | Cap / 10µF / 25V / 20% / X5R / 0603 | 10µF | 25V | 20% |  | X5R | 0603 | Murata | GRM188R61E106MA73D | 81-GRM188R61E106MA3D | 490-7202-1-ND |
+| 4 | 1 | C5 | Capacitor / Ceramic / 1µF / 6.3V / 20% / X5R / 0201 | 1µF | 6.3V | 20% |  | X5R | 0201 | Murata | GRM033R60J105MEA2D | 81-GRM033R60J105ME2D | 490-7229-1-ND |
+| 5 | 1 | C10 | Cap / 10µF / 10V / 20% / X5R / 0402 | 10µF | 10V | 20% |  | X5R | 0402 | AVX | 0402ZD106MAT2A | 581-0402ZD106MAT2A | 478-10052-1-ND |
+| 6 | 1 | C11 | Cap / 1µF / 25V / 10% / X5R / 0402 | 1µF | 25V | 10% |  | X5R | 0402 | Murata | GRM155R61E105KA12D | 81-GRM155R61E105KA2D | 490-10017-1-ND |
+| 7 | 1 | C12 | Cap / 2.2µF / 6.3V / 10% / X5R / 0402 | 2.2µF | 6.3V | 10% |  | X5R | 0402 | Murata | GRM155R60J225KE95D | 81-GRM155R60J225KE5D | 490-12532-1-ND |
+| 8 | 1 | J1 | Updated EVkit Daughter Card Header |  |  |  |  |  |  | Samtec | TSW-113-08-G-T-RA |  |  |
+| 9 | 1 | J2 | Header / 0.1" Pitch / Unshrouded / 5-pin / Breakaway / Cross Pattern |  |  |  |  |  |  | Molex | 22-28-4055 | 538-22-28-4055 | WM24204-ND |
+| 10 | 1 | J3 | Header, 4x2 Position, 0.1" Pitch |  |  |  |  |  |  | Samtec | TSW-104-07-G-D | 200-TSW10407GD | SAM1028-04-ND |
+| 11 | 1 | J4 | Header, 2x2 Position, 0.1" Pitch |  |  |  |  |  |  | Samtec | TSW-102-07-G-D | 200-TSW10207GD | SAM1028-02-ND |
+| 12 | 1 | J5 | Header, 2x1 Position, 0.1" Pitch |  |  |  |  |  |  | Samtec | TSW-102-07-G-S | 200-TSW10207GS | SAM1029-02-ND |
+| 13 | 1 | J6 | Header, 3x1 Position, 0.1" Pitch |  |  |  |  |  |  | Samtec | TSW-103-07-G-S | 200-TSW10307GS | SAM1029-03-ND |
+| 14 | 4 | J7, J9, J12, J15 | Binding Post |  |  |  |  |  |  | Johnson | 111-2223-001 |  | J587-ND |
+| 15 | 5 | J8, J10, J11, J13, J14 | Wire Loop / 20AWG / Tinned Copper / 25mm Length |  |  |  |  |  |  |  | 20TCW |  | 2328-20TCW-ND |
+| 16 | 1 | R1 | Resistor / 33kΩ / 1% / 1/16W / 0402 | 33k |  | 1% | 1/16W |  | 0402 | Yageo | RC0402FR-0733KL | 603-RC0402FR-0733KL | 311-33.0KLRCT-ND |
+| 17 | 4 | R2, R5, R7, R8 | Resistor / 51Ω / 1% / 1/16W / 0402 | 51 |  | 1% | 1/16W |  | 0402 | Yageo | RC0402FR-0751RL | 603-RC0402FR-0751RL | 311-51.0LRCT-ND |
+| 18 | 2 | R3, R10 | Resistor / 0Ω / 1% / 1/16W / 0402 | 0 |  | 1% | 1/16W |  | 0402 | Yageo | RC0402FR-070RL | 603-RC0402FR-070RL | 311-0.0LRCT-ND |
+| 19 | 1 | R11 | Resistor / 100kΩ / 1% / 1/16W / 0402 | 100k |  | 1% | 1/16W |  | 0402 | Yageo | RC0402FR-07100KL | 603-RC0402FR-07100KL | 311-100KLRCT-ND |
+| 20 | 4 | SC1, SC2, SC3, SC4 | Screw / 4-40 x 1/4" / Phillips / Pan Head |  |  |  |  |  |  | McMaster-Carr | 91772A106 |  |  |
+| 21 | 4 | ST1, ST2, ST3, ST4 | Standoff / 4-40 x 1/2" / Female-Female / 1/4" Hex |  |  |  |  |  |  | McMaster-Carr | 91780A164 |  |  |
+| 22 | 5 | TP1, TP2, TP4, TP5, TP7 | Test Point / Compact / Orange |  |  |  |  |  |  | Keystone Electronics | 5008 | 534-5008 | 5008K-ND |
+| 23 | 2 | TP3, TP6 | Test Point / Compact / White |  |  |  |  |  |  | Keystone Electronics | 5007 | 534-5007 | 5007K-ND |
+| 24 | 4 | TP8, TP9, TP10, TP11 | Test Point / Multi-Purpose / Black |  |  |  |  |  |  | Keystone Electronics | 5011 | 534-5011 | 5011K-ND |
+| 25 | 2 | TP12, TP13 | Test Point / Compact / Yellow |  |  |  |  |  |  | Keystone Electronics | 5009 | 534-5009 | 5009K-ND |
+| 26 | 1 | TP15 | Test Point / Multi-Purpose / Red |  |  |  |  |  |  | Keystone Electronics | 5010 | 534-5010 | 5010K-ND |
+| 27 | 2 | TP16, TP17 | Test Point / Miniature / White |  |  |  |  |  |  | Keystone Electronics | 5002 | 534-5002 | 5002K-ND |
+| 28 | 1 | U1 | Digital Input Class-D Amplifier With IV Feedback for Wearables |  |  |  |  |  | WLP16 | Analog Devices, Inc. | MAX98388AEWC+/ MAX98389AEWC+ |  |  |
+| 29 | 1 | U2 | 12V Input, 1.8V Output, Ultra-Low-IQ, Low- Dropout Linear Regulators with POK |  | 1.8V |  |  |  | SOT23-6 | Maxim | MAX8881EUT18+ | 700-MAX8881EUT18T | MAX8881EUT18+TCT-ND |
 
 ## MAX98388/MAX98389 EV Kit Development Board Schematic
 
@@ -503,11 +503,11 @@ MAX98388/MAX98389 EV Kit PCB Layout-Dimensions
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                        | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 10/22           | Initial release                                                                                                                                                                                                                                                                                                                                                                                                    | -               |
-|                 1 | 1/23            | Updated General Description , Figure 1, DEV Board Setup , USB Audio Playback Test , MAX98388 EV Kit Development Board Bill of Materials , MAX98388 EV Kit Development Board Schematic , and MAX98388 EV Kit Development Board PCM Layout Diagrams                                                                                                                                                                  | 1-3, 13-16      |
-|                 2 | 2/23            | Updated title, added MAX98389, updated General Description, EV System Contents , Figure 1, Quick Start, Detailed Description of Software, Figure 3, Figure 5, Detailed Description of Hardware, Audio Interface Board III, Ordering Information, MAX98388 EV Kit Development Board Bill of Materials, MAX98388 EV Kit Development Board Schematic title, and MAX98388 EV Kit Development Board PCM Layout Diagrams | All             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/22 | Initial release | - |
+| 1 | 1/23 | Updated General Description , Figure 1, DEV Board Setup , USB Audio Playback Test , MAX98388 EV Kit Development Board Bill of Materials , MAX98388 EV Kit Development Board Schematic , and MAX98388 EV Kit Development Board PCM Layout Diagrams | 1-3, 13-16 |
+| 2 | 2/23 | Updated title, added MAX98389, updated General Description, EV System Contents , Figure 1, Quick Start, Detailed Description of Software, Figure 3, Figure 5, Detailed Description of Hardware, Audio Interface Board III, Ordering Information, MAX98388 EV Kit Development Board Bill of Materials, MAX98388 EV Kit Development Board Schematic title, and MAX98388 EV Kit Development Board PCM Layout Diagrams | All |
 
 <!-- image -->
 

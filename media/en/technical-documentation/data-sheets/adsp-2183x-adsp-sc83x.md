@@ -67,61 +67,61 @@ Information  furnished  by  Analog  Devices  is  believed  to  be  accurate  and
 
 ## TABLE OF CONTENTS
 
-| System Features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                     | . . 1   |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
-| Package, Key Peripherals, and Compatibility . . . . . . . . . . . . . . . .                                                                                                   | . . 1   |
-| Applications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                | . . 1   |
-| Table of Contents . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                       | . . 2   |
-| Revision History . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                      | . . 2   |
-| General Description . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                             | . . 3   |
-| SHARC-FX Processor Core . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                 | . . 5   |
-| Arm Cortex-M33 Processor (ADSP-SC834/SC835 Only) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                | . . 6   |
-| System Infrastructure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                   | . . 7   |
-| System Memory Map . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                       | . . 7   |
-| Security Features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                             | 10      |
-| Security Features Disclaimer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                              | 10      |
-| Safety Features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                         | 10      |
-| Processor Peripherals . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                   | 11      |
-| System Acceleration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                   | 16      |
-| System Design . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                         | 16      |
-| System Debug . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                          | 18      |
-| Development Tools . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                   | 18      |
-| Additional Information . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                        | 19      |
-| Related Signal Chains . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                     | 20      |
-| ADSP-2183x/ADSP-SC83x Detailed Signal Descriptions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                | 21      |
-| 400-Ball High Peripheral Count (HPC) BGA Signals . . . . . .                                                                                                                  | 25      |
-| GPIO Multiplexing for 400-Ball HPC BGA Package . . . . . . .                                                                                                                  | 32      |
-| 400-Ball Low Peripheral Count (LPC) BGA Signals . . . . . . . .                                                                                                               | 35      |
-| REVISION HISTORY                                                                                                                                                              |         |
-| 8/2025-Rev. 0 to Rev.A                                                                                                                                                        |         |
-| Change in Conditions column for parameter f SCLK0 in Clock Operating Conditions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                     | 54      |
-| Corrected N05 ball name to VDD_FPLLANA (from VDD_REF) in ADSP-21834/21835 400-Ball LPC BGA Ball Assignments (Numerical by Ball Number) . . . . . . . . . . . . . . . . . .    | 115     |
-| Corrected N05 ball name to VDD_FPLLANA (from VDD_REF) in ADSP-21834/21835 400-Ball LPC BGA Ball Assignments (Alphabetical by Ball Name) . . . . . . . . . . . . . . . . . . . | 118     |
+| System Features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 1 |
+| - | - |
+| Package, Key Peripherals, and Compatibility . . . . . . . . . . . . . . . . | . . 1 |
+| Applications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 1 |
+| Table of Contents . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 2 |
+| Revision History . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 2 |
+| General Description . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 3 |
+| SHARC-FX Processor Core . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 5 |
+| Arm Cortex-M33 Processor (ADSP-SC834/SC835 Only) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 6 |
+| System Infrastructure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 7 |
+| System Memory Map . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 7 |
+| Security Features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 10 |
+| Security Features Disclaimer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 10 |
+| Safety Features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 10 |
+| Processor Peripherals . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 11 |
+| System Acceleration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 16 |
+| System Design . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 16 |
+| System Debug . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 18 |
+| Development Tools . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 18 |
+| Additional Information . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 19 |
+| Related Signal Chains . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 20 |
+| ADSP-2183x/ADSP-SC83x Detailed Signal Descriptions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 21 |
+| 400-Ball High Peripheral Count (HPC) BGA Signals . . . . . . | 25 |
+| GPIO Multiplexing for 400-Ball HPC BGA Package . . . . . . . | 32 |
+| 400-Ball Low Peripheral Count (LPC) BGA Signals . . . . . . . . | 35 |
+| REVISION HISTORY |  |
+| 8/2025-Rev. 0 to Rev.A |  |
+| Change in Conditions column for parameter f SCLK0 in Clock Operating Conditions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 54 |
+| Corrected N05 ball name to VDD_FPLLANA (from VDD_REF) in ADSP-21834/21835 400-Ball LPC BGA Ball Assignments (Numerical by Ball Number) . . . . . . . . . . . . . . . . . . | 115 |
+| Corrected N05 ball name to VDD_FPLLANA (from VDD_REF) in ADSP-21834/21835 400-Ball LPC BGA Ball Assignments (Alphabetical by Ball Name) . . . . . . . . . . . . . . . . . . . | 118 |
 
-| GPIO Multiplexing for 400-Ball LPC BGA Package . . . .                                                                                                 | . 41   |
-|--------------------------------------------------------------------------------------------------------------------------------------------------------|--------|
-| ADSP-2183x/ADSP-SC583x Designer Quick Reference                                                                                                        | . 43   |
-| Specifications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                 | . 53   |
-| Operating Conditions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                     | . 53   |
-| Electrical Characteristics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                       | . 56   |
-| HADC . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                               | . 60   |
-| TMU . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                            | . 61   |
-| Absolute Maximum Ratings . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                 | . 61   |
-| ESD Caution . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                        | . 61   |
-| Timing Specifications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                    | . 62   |
-| Output Drive Currents . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                        | 104    |
-| Test Conditions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                            | 106    |
-| Environmental Conditions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                               | 107    |
-| ADSP-21836/21837/ADSP-SC834/SC835 400-Ball HPC BGA Ball Assignments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        | 108    |
-| Numerical by Ball Number . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                               | 108    |
-| Alphabetical by Ball Name . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                            | 111    |
-| ADSP-21834/21835 400-Ball LPC BGA Ball Assignments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 115    |
-| Numerical by Ball Number . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                               | 115    |
-| Alphabetical by Ball Name . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                            | 118    |
-| Outline Dimensions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                             | 122    |
-| Surface-Mount Design . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                       | 122    |
-| Automotive Products . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                | 123    |
-| Ordering Guide . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                       | 124    |
+| GPIO Multiplexing for 400-Ball LPC BGA Package . . . . | . 41 |
+| - | - |
+| ADSP-2183x/ADSP-SC583x Designer Quick Reference | . 43 |
+| Specifications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 53 |
+| Operating Conditions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 53 |
+| Electrical Characteristics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 56 |
+| HADC . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 60 |
+| TMU . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 61 |
+| Absolute Maximum Ratings . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 61 |
+| ESD Caution . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 61 |
+| Timing Specifications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 62 |
+| Output Drive Currents . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 104 |
+| Test Conditions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 106 |
+| Environmental Conditions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 107 |
+| ADSP-21836/21837/ADSP-SC834/SC835 400-Ball HPC BGA Ball Assignments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 108 |
+| Numerical by Ball Number . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 108 |
+| Alphabetical by Ball Name . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 111 |
+| ADSP-21834/21835 400-Ball LPC BGA Ball Assignments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 115 |
+| Numerical by Ball Number . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 115 |
+| Alphabetical by Ball Name . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 118 |
+| Outline Dimensions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 122 |
+| Surface-Mount Design . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 122 |
+| Automotive Products . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 123 |
+| Ordering Guide . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 124 |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
@@ -133,15 +133,15 @@ The SHARC-FX core supports scalar and vector operations on all data types in vec
 
 Table 1. DSP Core Comparison: SHARC+ vs. SHARC-FX
 
-| Feature                          | SHARC+                                                         | SHARC-FX                                                                           |
-|----------------------------------|----------------------------------------------------------------|------------------------------------------------------------------------------------|
-| Float32 Operations Per Cycle     | 2 multiply and 2 add                                           | 8 fused multiply-add and 8 add                                                     |
-| 1K Complex FFT Benchmark         | 11,000 cycles                                                  | 2,500 cycles                                                                       |
-| Instruction Format               | One to four operations, 16 to 48 bits                          | One to four operations, 16 to 128 bits                                             |
-| L1 Memory                        | 640 kB (4-bank shared by data RAM, instruction RAM, and cache) | 512 kB data RAM, 256 kB data cache, 64 kB instruction RAM, 32 kB instruction cache |
-| Float64 Operations Per Cycle     | 2 every 6 cycles                                               | 4 each cycle                                                                       |
-| Single Sample Biquad Performance | 2 channels and 2 stages every 8 cycles                         | 8 channels and 2 stages every 8 cycles                                             |
-| Logf/expf Scalar Benchmark       | 50 cycles                                                      | 4 cycles                                                                           |
+| Feature | SHARC+ | SHARC-FX |
+| - | - | - |
+| Float32 Operations Per Cycle | 2 multiply and 2 add | 8 fused multiply-add and 8 add |
+| 1K Complex FFT Benchmark | 11,000 cycles | 2,500 cycles |
+| Instruction Format | One to four operations, 16 to 48 bits | One to four operations, 16 to 128 bits |
+| L1 Memory | 640 kB (4-bank shared by data RAM, instruction RAM, and cache) | 512 kB data RAM, 256 kB data cache, 64 kB instruction RAM, 32 kB instruction cache |
+| Float64 Operations Per Cycle | 2 every 6 cycles | 4 each cycle |
+| Single Sample Biquad Performance | 2 channels and 2 stages every 8 cycles | 8 channels and 2 stages every 8 cycles |
+| Logf/expf Scalar Benchmark | 50 cycles | 4 cycles |
 
 large register sets (32 data registers), thus reducing the need for stack save and restore. The peripherals and system architecture of the ADSP-2183x/ADSP-SC83x processors are compatible with previous SHARC processors, allowing for easy application porting.
 
@@ -155,44 +155,44 @@ Table 2 provides comparison information for features that vary across the standa
 
 Table 2. Processor Features
 
-|                                          | DSP Only                    | DSP Only                    | DSP Only            | DSP Only            | Enhanced Connectivity   | Enhanced Connectivity   |
-|------------------------------------------|-----------------------------|-----------------------------|---------------------|---------------------|-------------------------|-------------------------|
-| Processor Feature 1                      | ADSP-21834                  | ADSP-21835                  | ADSP-21836          | ADSP-21837          | ADSP-SC834              | ADSP-SC835              |
-| SHARC-FX DSP Core (MHz, Maximum) 2       | 800                         | 800, 1000                   | 800                 | 800, 1000           | 800                     | 800, 1000               |
-| L1 D-RAM/ I-RAM (kB)                     | 512/64                      | 512/64                      | 512/64              | 512/64              | 512/64                  | 512/64                  |
-| L1 D-Cache/I-Cache (kB)                  | 256/32                      | 256/32                      | 256/32              | 256/32              | 256/32                  | 256/32                  |
-| Arm Cortex-M33 Core (MHz, Maximum)       | N/A                         | N/A                         | N/A                 | N/A                 | 400                     | 400, 333                |
-| L1 D-RAM/ I-RAM (kB)                     | N/A                         | N/A                         | N/A                 | N/A                 | 128/64                  | 128/64                  |
-| System Memory                            |                             |                             |                     |                     |                         |                         |
-| L2 SRAM (kB) DDR3L 3 Controller (16-Bit) | 1024 1                      | 2048 1                      | 1024 1              | 2048 1              | 1024 1                  | 2048 1                  |
-| Hardware Accelerators                    |                             |                             |                     |                     |                         |                         |
-| FIRs Per SHARC-FX Core                   | 2                           | 2                           | 2                   | 2                   | 2                       | 2                       |
-| IIRs Per SHARC-FX Core                   | 4                           | 4                           | 4                   | 4                   | 4                       | 4                       |
-| Security Crypto Engine                   | Yes                         | Yes                         | Yes                 | Yes                 | Yes                     | Yes                     |
-| DAI (Includes SRU and DRU)               | 2                           | 2                           | 2                   | 2                   | 2                       | 2                       |
-| Full SPORTs                              | 8 (4 per DAI)               | 8 (4 per DAI)               | 8 (4 per DAI)       | 8 (4 per DAI)       | 8 (4 per DAI)           | 8 (4 per DAI)           |
-| S/PDIF Receive/Transmit                  | 2 (1 per DAI)               | 2 (1 per DAI)               | 2 (1 per DAI)       | 2 (1 per DAI)       | 2 (1 per DAI)           | 2 (1 per DAI)           |
-| PCGs                                     | 8 (4 per DAI)               | 8 (4 per DAI)               | 8 (4 per DAI)       | 8 (4 per DAI)       | 8 (4 per DAI)           | 8 (4 per DAI)           |
-| 4-Channel PDMMICInput                    | 2 (1 per DAI)               | 2 (1 per DAI)               | 2 (1 per DAI)       | 2 (1 per DAI)       | 2 (1 per DAI)           | 2 (1 per DAI)           |
-| Pin Buffers                              | 28 (14 per DAI)             | 28 (14 per DAI)             | 40 (20 per DAI)     | 40 (20 per DAI)     | 40 (20 per DAI)         | 40 (20per DAI)          |
-| Multiplexed Peripherals                  |                             |                             |                     |                     |                         |                         |
-| MLB 3-Pin                                | 1 4                         | 1 4                         | 1 4                 | 1 4                 | 1 4                     | 1 4                     |
-| Link Ports                               | 2                           | 2                           | 2                   | 2                   | 2                       | 2                       |
-| GP Counter                               | 1                           | 1                           | 1                   | 1                   | 1                       | 1                       |
-| Watchdog Timers                          | 3                           | 3                           | 3                   | 3                   | 3                       | 3                       |
-| I 2 C (TWI)                              | 6                           | 6                           | 6                   | 6                   | 6                       | 6                       |
-| GP Timers                                | 16 5                        | 16 5                        | 16 5                | 16 5                | 16 5                    | 16 5                    |
-| xSPI with Octal and HyperBus Support     | 1                           | 1                           | 1                   | 1                   | 1                       | 1                       |
-| Quad-Data Bit SPI                        | 2                           | 2                           | 2                   | 2                   | 2                       | 2                       |
-| Dual-Data Bit SPI                        | 1                           | 1                           | 1                   | 1                   | 1                       | 1                       |
-| UARTs                                    | 3                           | 3                           | 3                   | 3                   | 3                       | 3                       |
-| EMAC Std/AVB + Timer IEEE 1588           | N/A                         | N/A                         | N/A                 | N/A                 | 10/100/1000             | 10/100/1000             |
-| CAN FD                                   | N/A                         | N/A                         | N/A                 | N/A                 | 2 6                     | 2 6                     |
-| ePWM HADC (12-Bit)                       | 8 outputs 4-channel         | 8 outputs 4-channel         | 8 outputs 8-channel | 8 outputs 8-channel | 8 outputs 8-channel     | 8 outputs 8-channel     |
-| GPIO Ports                               | Port A to Port C E Port     | Port A to Port C            | Port A to Port E    | Port A to Port      | A to Port E             | Port A to Port E        |
-| GPIO + DAI Pins                          | 40 + 28                     | 40 + 28                     | 80 + 40             | 80 + 40             | 80 + 40                 | 80 + 40                 |
-| Package Options                          | 400-ball BGA_ED             | 400-ball BGA_ED             | 400-ball BGA_ED     | 400-ball BGA_ED     | 400-ball BGA_ED         | 400-ball BGA_ED         |
-| Layout Compatibility                     | ADSP-2156x and ADSP-2159x 7 | ADSP-2156x and ADSP-2159x 7 | ADSP-2159x 8        | ADSP-2159x 8        | ADSP-2159x 8            | ADSP-2159x 8            |
+|  | DSP Only | DSP Only | DSP Only | DSP Only | Enhanced Connectivity | Enhanced Connectivity |
+| - | - | - | - | - | - | - |
+| Processor Feature 1 | ADSP-21834 | ADSP-21835 | ADSP-21836 | ADSP-21837 | ADSP-SC834 | ADSP-SC835 |
+| SHARC-FX DSP Core (MHz, Maximum) 2 | 800 | 800, 1000 | 800 | 800, 1000 | 800 | 800, 1000 |
+| L1 D-RAM/ I-RAM (kB) | 512/64 | 512/64 | 512/64 | 512/64 | 512/64 | 512/64 |
+| L1 D-Cache/I-Cache (kB) | 256/32 | 256/32 | 256/32 | 256/32 | 256/32 | 256/32 |
+| Arm Cortex-M33 Core (MHz, Maximum) | N/A | N/A | N/A | N/A | 400 | 400, 333 |
+| L1 D-RAM/ I-RAM (kB) | N/A | N/A | N/A | N/A | 128/64 | 128/64 |
+| System Memory |  |  |  |  |  |  |
+| L2 SRAM (kB) DDR3L 3 Controller (16-Bit) | 1024 1 | 2048 1 | 1024 1 | 2048 1 | 1024 1 | 2048 1 |
+| Hardware Accelerators |  |  |  |  |  |  |
+| FIRs Per SHARC-FX Core | 2 | 2 | 2 | 2 | 2 | 2 |
+| IIRs Per SHARC-FX Core | 4 | 4 | 4 | 4 | 4 | 4 |
+| Security Crypto Engine | Yes | Yes | Yes | Yes | Yes | Yes |
+| DAI (Includes SRU and DRU) | 2 | 2 | 2 | 2 | 2 | 2 |
+| Full SPORTs | 8 (4 per DAI) | 8 (4 per DAI) | 8 (4 per DAI) | 8 (4 per DAI) | 8 (4 per DAI) | 8 (4 per DAI) |
+| S/PDIF Receive/Transmit | 2 (1 per DAI) | 2 (1 per DAI) | 2 (1 per DAI) | 2 (1 per DAI) | 2 (1 per DAI) | 2 (1 per DAI) |
+| PCGs | 8 (4 per DAI) | 8 (4 per DAI) | 8 (4 per DAI) | 8 (4 per DAI) | 8 (4 per DAI) | 8 (4 per DAI) |
+| 4-Channel PDMMICInput | 2 (1 per DAI) | 2 (1 per DAI) | 2 (1 per DAI) | 2 (1 per DAI) | 2 (1 per DAI) | 2 (1 per DAI) |
+| Pin Buffers | 28 (14 per DAI) | 28 (14 per DAI) | 40 (20 per DAI) | 40 (20 per DAI) | 40 (20 per DAI) | 40 (20per DAI) |
+| Multiplexed Peripherals |  |  |  |  |  |  |
+| MLB 3-Pin | 1 4 | 1 4 | 1 4 | 1 4 | 1 4 | 1 4 |
+| Link Ports | 2 | 2 | 2 | 2 | 2 | 2 |
+| GP Counter | 1 | 1 | 1 | 1 | 1 | 1 |
+| Watchdog Timers | 3 | 3 | 3 | 3 | 3 | 3 |
+| I 2 C (TWI) | 6 | 6 | 6 | 6 | 6 | 6 |
+| GP Timers | 16 5 | 16 5 | 16 5 | 16 5 | 16 5 | 16 5 |
+| xSPI with Octal and HyperBus Support | 1 | 1 | 1 | 1 | 1 | 1 |
+| Quad-Data Bit SPI | 2 | 2 | 2 | 2 | 2 | 2 |
+| Dual-Data Bit SPI | 1 | 1 | 1 | 1 | 1 | 1 |
+| UARTs | 3 | 3 | 3 | 3 | 3 | 3 |
+| EMAC Std/AVB + Timer IEEE 1588 | N/A | N/A | N/A | N/A | 10/100/1000 | 10/100/1000 |
+| CAN FD | N/A | N/A | N/A | N/A | 2 6 | 2 6 |
+| ePWM HADC (12-Bit) | 8 outputs 4-channel | 8 outputs 4-channel | 8 outputs 8-channel | 8 outputs 8-channel | 8 outputs 8-channel | 8 outputs 8-channel |
+| GPIO Ports | Port A to Port C E Port | Port A to Port C | Port A to Port E | Port A to Port | A to Port E | Port A to Port E |
+| GPIO + DAI Pins | 40 + 28 | 40 + 28 | 80 + 40 | 80 + 40 | 80 + 40 | 80 + 40 |
+| Package Options | 400-ball BGA_ED | 400-ball BGA_ED | 400-ball BGA_ED | 400-ball BGA_ED | 400-ball BGA_ED | 400-ball BGA_ED |
+| Layout Compatibility | ADSP-2156x and ADSP-2159x 7 | ADSP-2156x and ADSP-2159x 7 | ADSP-2159x 8 | ADSP-2159x 8 | ADSP-2159x 8 | ADSP-2159x 8 |
 
 3
 
@@ -311,33 +311,33 @@ A system L2 SRAM memory of up to 16 Mb (2 MB) is available to the SHARC-FX core,
 
 ## Table 3. SHARC-FX L1 DRAM and IRAM Space
 
-| Memory                    | SHARC-FX Private Addressing Space   | ArmCortex-M33 Addressing Space   | System Addressing Space   |
-|---------------------------|-------------------------------------|----------------------------------|---------------------------|
-| L1 Data RAM(512 KB)       | 0x2F780000-0x2F7FFFFF               | 0x28240000-0x282BFFFF            | 0x28240000-0x282BFFFF     |
-| L1 Instruction RAM(64 KB) | 0x2F800000-0x2F80FFFF               | 0x282C0000-0x282CFFFF            | 0x282C0000-0x282CFFFF     |
+| Memory | SHARC-FX Private Addressing Space | ArmCortex-M33 Addressing Space | System Addressing Space |
+| - | - | - | - |
+| L1 Data RAM(512 KB) | 0x2F780000-0x2F7FFFFF | 0x28240000-0x282BFFFF | 0x28240000-0x282BFFFF |
+| L1 Instruction RAM(64 KB) | 0x2F800000-0x2F80FFFF | 0x282C0000-0x282CFFFF | 0x282C0000-0x282CFFFF |
 
 ## Table 4. SHARC-FX and Arm Cortex-M33 L2 Memory Addressing Map
 
-| Memory         | SHARC-FX Addressing   | ArmCortex-M33 Addressing   | System Addressing     |
-|----------------|-----------------------|----------------------------|-----------------------|
-| L2 BootROM0    | 0x20200000-0x2020FFFF | 0x20200000-0x2020FFFF      | 0x20200000-0x2020FFFF |
-| L2 RAM(2 MB) 1 | 0x20000000-0x201FFFFF | 0x20000000-0x201FFFFF      | 0x20000000-0x201FFFFF |
-| L2 RAM(1 MB) 1 | 0x20100000-0x201FFFFF | 0x20100000-0x201FFFFF      | 0x20100000-0x201FFFFF |
-| L2 BootROM1    | 0x20210000-0x2021FFFF | 0x20210000-0x2021FFFF      | 0x20210000-0x2021FFFF |
+| Memory | SHARC-FX Addressing | ArmCortex-M33 Addressing | System Addressing |
+| - | - | - | - |
+| L2 BootROM0 | 0x20200000-0x2020FFFF | 0x20200000-0x2020FFFF | 0x20200000-0x2020FFFF |
+| L2 RAM(2 MB) 1 | 0x20000000-0x201FFFFF | 0x20000000-0x201FFFFF | 0x20000000-0x201FFFFF |
+| L2 RAM(1 MB) 1 | 0x20100000-0x201FFFFF | 0x20100000-0x201FFFFF | 0x20100000-0x201FFFFF |
+| L2 BootROM1 | 0x20210000-0x2021FFFF | 0x20210000-0x2021FFFF | 0x20210000-0x2021FFFF |
 
 ## Table 5. Arm Cortex-M33 Boot ROM, DRAM, and IRAM Space
 
-| Memory                 | ArmCortex-M33 Private Addressing Space   | SHARC-FX Addressing Space   | System Addressing Space   |
-|------------------------|------------------------------------------|-----------------------------|---------------------------|
-| Data RAM(128 KB)       | 0x28AC0000-0x28ADFFFF                    | 0x28AC0000-0x28ADFFFF       | 0x28AC0000-0x28ADFFFF     |
-| Instruction RAM(64 KB) | 0x00040000-0x0004FFFF                    | 0x28A80000-0x28A8FFFF       | 0x28A80000-0x28A8FFFF     |
-| Boot ROM(64 KB)        | 0x00000000-0x0000FFFF                    | 0x28A40000-0x28A4FFFF       | 0x28A40000-0x28A4FFFF     |
+| Memory | ArmCortex-M33 Private Addressing Space | SHARC-FX Addressing Space | System Addressing Space |
+| - | - | - | - |
+| Data RAM(128 KB) | 0x28AC0000-0x28ADFFFF | 0x28AC0000-0x28ADFFFF | 0x28AC0000-0x28ADFFFF |
+| Instruction RAM(64 KB) | 0x00040000-0x0004FFFF | 0x28A80000-0x28A8FFFF | 0x28A80000-0x28A8FFFF |
+| Boot ROM(64 KB) | 0x00000000-0x0000FFFF | 0x28A40000-0x28A4FFFF | 0x28A40000-0x28A4FFFF |
 
 ## Table 6. Memory Map of Mapped I/Os
 
-|                                | SHARC-FX Addressing   | ArmCortex-M33 Addressing   | System Addressing     |
-|--------------------------------|-----------------------|----------------------------|-----------------------|
-| SPI1/SPI2/xSPI Memory (512 MB) | 0x60000000-0x7FFFFFFF | 0x60000000-0x7FFFFFFF      | 0x60000000-0x7FFFFFFF |
+|  | SHARC-FX Addressing | ArmCortex-M33 Addressing | System Addressing |
+| - | - | - | - |
+| SPI1/SPI2/xSPI Memory (512 MB) | 0x60000000-0x7FFFFFFF | 0x60000000-0x7FFFFFFF | 0x60000000-0x7FFFFFFF |
 
 subdivided into up to eight banks to support concurrent access to the L2 memory ports. Memory accesses to the L2 memory space are multicycle accesses by the SHARC-FX core.
 
@@ -362,9 +362,9 @@ Mapped I/Os include SPI1/SPI2/xSPI memory address space (see Table 6).
 
 ## Table 7. DMC Memory Map
 
-|             | SHARC-FX Addressing   | ArmCortex-M33 Addressing   | System Addressing     |
-|-------------|-----------------------|----------------------------|-----------------------|
-| DMC0 (1 GB) | 0x80000000-0xBFFFFFFF | 0x80000000-0xBFFFFFFF      | 0x80000000-0xBFFFFFFF |
+|  | SHARC-FX Addressing | ArmCortex-M33 Addressing | System Addressing |
+| - | - | - | - |
+| DMC0 (1 GB) | 0x80000000-0xBFFFFFFF | 0x80000000-0xBFFFFFFF | 0x80000000-0xBFFFFFFF |
 
 ## System Crossbars (SCBs)
 
@@ -394,33 +394,33 @@ The DMA engine supports the following DMA operations:
 
 <!-- image -->
 
-| 0x FFFF FFFF                      | RESERVED                                      |
-|-----------------------------------|-----------------------------------------------|
-| 0x C000 0000                      | DMC0 (1GB)                                    |
-| 0x 8000 0000                      |                                               |
-| 0x 6000 0000                      | SPI1/SPI2/xSPI0 FLASH ADDRESS SPACE (512MB)   |
-| 0x 4000 0000                      |                                               |
-| 0x 3000 0000                      | SYSTEM MMR                                    |
-| 0x 2F80 FFFF                      | RESERVED                                      |
-| 0x 2F80 0000                      | SHARC-FX I-RAM (64KB)                         |
-| 0x 2F78 0000                      | SHARC-FX D-RAM (512KB)                        |
-| 0x 28AD FFFF                      | RESERVED                                      |
-| 0x 28AC 0000                      | ARM CORTEX M-33 D-RAM (128KB)                 |
-| 0x 28A8 FFFF                      | RESERVED                                      |
-| 0x 28A8 0000                      | ARM CORTEX M-33 I-RAM VIA MP SPACE            |
-| 0x 28A4 FFFF                      | ARM CORTEX M-33 BOOTVIA MP SPACE              |
-| 0x 28A4                           |                                               |
-| 0000                              |                                               |
-|                                   | SHARC-FX D-RAMVIA MP SPACE                    |
-| 0x 2022 0000                      | RESERVED                                      |
-|                                   | L2 BOOT ROM 1 (0.5Mb)                         |
-| 0x 2021 0000                      | L2 BOOT ROM 0                                 |
-|                                   | (0.5Mb)                                       |
-| 0x 2020 0000                      |                                               |
-| 0x 2000 0000                      | L2 SRAM (16Mb)                                |
-| 0x 0004 FFFF SPACE                | RESERVED ARM CORTEX M-33 I-RAM (64KB)         |
+| 0x FFFF FFFF | RESERVED |
+| - | - |
+| 0x C000 0000 | DMC0 (1GB) |
+| 0x 8000 0000 |  |
+| 0x 6000 0000 | SPI1/SPI2/xSPI0 FLASH ADDRESS SPACE (512MB) |
+| 0x 4000 0000 |  |
+| 0x 3000 0000 | SYSTEM MMR |
+| 0x 2F80 FFFF | RESERVED |
+| 0x 2F80 0000 | SHARC-FX I-RAM (64KB) |
+| 0x 2F78 0000 | SHARC-FX D-RAM (512KB) |
+| 0x 28AD FFFF | RESERVED |
+| 0x 28AC 0000 | ARM CORTEX M-33 D-RAM (128KB) |
+| 0x 28A8 FFFF | RESERVED |
+| 0x 28A8 0000 | ARM CORTEX M-33 I-RAM VIA MP SPACE |
+| 0x 28A4 FFFF | ARM CORTEX M-33 BOOTVIA MP SPACE |
+| 0x 28A4 |  |
+| 0000 |  |
+|  | SHARC-FX D-RAMVIA MP SPACE |
+| 0x 2022 0000 | RESERVED |
+|  | L2 BOOT ROM 1 (0.5Mb) |
+| 0x 2021 0000 | L2 BOOT ROM 0 |
+|  | (0.5Mb) |
+| 0x 2020 0000 |  |
+| 0x 2000 0000 | L2 SRAM (16Mb) |
+| 0x 0004 FFFF SPACE | RESERVED ARM CORTEX M-33 I-RAM (64KB) |
 | 0x 0004 0000 0x 0000 FFFF ADDRESS | RESERVED ARM CORTEX M-33 BOOT (64KB) RESERVED |
-| 0x 0000 0000                      |                                               |
+| 0x 0000 0000 |  |
 
 SHARC-FX
 
@@ -971,16 +971,16 @@ The boot modes are shown in Table 8. These modes are implemented by the SYS\_BMO
 
 ## Table 8. Boot Modes
 
-|   SYS_BMODE[n] Setting | BootMode            |
-|------------------------|---------------------|
-|                    000 | No boot             |
-|                    001 | SPI1 flash          |
-|                    010 | External SPI2 host  |
-|                    011 | External UART0 host |
-|                    100 | External LP0 host   |
-|                    101 | xSPI flash          |
-|                    110 | Extended LP0 host   |
-|                    111 | Reserved            |
+| SYS_BMODE[n] Setting | BootMode |
+| - | - |
+| 000 | No boot |
+| 001 | SPI1 flash |
+| 010 | External SPI2 host |
+| 011 | External UART0 host |
+| 100 | External LP0 host |
+| 101 | xSPI flash |
+| 110 | Extended LP0 host |
+| 111 | Reserved |
 
 ## Thermal Monitoring Unit (TMU)
 
@@ -1018,16 +1018,16 @@ The power dissipated by a processor is largely a function of the clock frequency
 
 ## Table 9. Power Domains
 
-| Power Domain                           | V DD Range   |
-|----------------------------------------|--------------|
-| All Internal Logic                     | V DD_INT     |
-| DDR3L                                  | V DD_DMC     |
-| HADC/TMU                               | V DD_ANA     |
-| SYSCLKIN0                              | V DD_REF 1   |
-| PLL0                                   | V DD_PLL     |
-| Fractional PLL                         | V DD_FPLLANA |
-| All Other I/O (Includes SYS, JTAG, and | V DD_EXT     |
-| Ports Pins)                            |              |
+| Power Domain | V DD Range |
+| - | - |
+| All Internal Logic | V DD_INT |
+| DDR3L | V DD_DMC |
+| HADC/TMU | V DD_ANA |
+| SYSCLKIN0 | V DD_REF 1 |
+| PLL0 | V DD_PLL |
+| Fractional PLL | V DD_FPLLANA |
+| All Other I/O (Includes SYS, JTAG, and | V DD_EXT |
+| Ports Pins) |  |
 
 ## Power-Up and Power-Down Sequencing
 
@@ -1137,74 +1137,74 @@ Table 10 provides a detailed description of signals that map to pins on the pack
 
 Table 10. ADSP-2183x/ADSP-SC83x Detailed Signal Descriptions
 
-| SignalName 1   | Direction   | Description                                                                                                                                                                                                                                                      |
-|----------------|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| C1_FLG[n]      | Output      | SHARC-FX Core Flag n.                                                                                                                                                                                                                                            |
-| CANFD_RX       | Input       | Receive. Typically an externalCAN transceiver RX output.                                                                                                                                                                                                         |
-| CANFD_TX       | Output      | Transmit. Typically an external CAN transceiver TX input.                                                                                                                                                                                                        |
-| CNT_DG         | Input       | CountDownandGate. Depending on themodeof operation this input acts either as a countdown signal or a gate signal. Count Down-this input causes the GP counter to decrement. Gate-stops the GP counter from incrementing or decrementing.                         |
-| CNT_UD         | Input       | Count UpandDirection. Depending on the mode of operation this input acts either as a count up signal or a direction signal. Count Up-this input causes the GP counter to increment.                                                                              |
-| CNT_ZM         | Input       | Count Zero Marker. Input that connects to the zero marker output of a rotary device or detects the pressing of a pushbutton.                                                                                                                                     |
-| DAI_PIN[nn]    | InOut       | Pin n. Thedigital applications interface (DAI0) connects various peripherals to any of the DAI0_PINxx pins. Programs makethese connections using the signal routing unit (SRU/DRU). DRUallows routing of any signal across the DAIs.                             |
-| DMC_A[nn]      | Output      | Address n. Address bus.                                                                                                                                                                                                                                          |
-| DMC_BA[n]      | Output      | Bank Address Input n. Defines which internal bank an activate, read, write, or prechargecommand is applied to on the dynamic memory. Bank Address n also defines which mode registers (MR, EMR, EMR2, and/or EMR3) load during the load master register command. |
-| DMC_CAS        | Output      | Column Address Strobe. Defines the operation for external dynamic memory to perform in conjunction with other DMCcommandsignals. Connect to the CAS input of dynamic memory.                                                                                     |
-| DMC_CK         | Output      | Clock. Outputs DCLK to external dynamic memory.                                                                                                                                                                                                                  |
-| DMC_CK         | Output      | Clock (Complement). Complement of DMC_ CK.                                                                                                                                                                                                                       |
-| DMC_CKE        | Output      | Clock Enable. Active high clock enables. Connects to the CKE input of the dynamic memory.                                                                                                                                                                        |
-| DMC_CS[n]      | Output      | Chip Select n. Commands are recognized by the memory only when this signal is asserted.                                                                                                                                                                          |
-| DMC_DQ[nn]     | InOut       | Data n. Bidirectional data bus.                                                                                                                                                                                                                                  |
-| DMC_LDM        | Output      | Data MaskforLowerByte. Mask for DMC_DQ07:DMC_DQ00writedata whendriven high. Sampled on both edges of the data strobe by the dynamic memory.                                                                                                                      |
-| DMC_LDQS       | InOut       | DataStrobeforLowerByte. DMC_DQ07:DMC_DQ00datastrobe.Outputwithwritedata.Inputwith read data. Can be single-ended or differential depending on register settings.                                                                                                 |
-| DMC_LDQS       | InOut       | Data Strobe for LowerByte(Complement). Complement of DMC_LDQS. Not used in single-ended mode.                                                                                                                                                                    |
-| DMC_ODT        | Output      | On-DieTermination. Enablesdynamicmemoryterminationresistanceswhendrivenhigh(assuming thememoryisproperlyconfigured).ODTisenabledordisabledregardlessofreadorwritecommands.                                                                                       |
-| DMC_RAS        | Output      | RowAddressStrobe. Definestheoperationforexternaldynamicmemorytoperforminconjunction with other DMCcommandsignals. Connect to the RAS input of dynamic memory.                                                                                                    |
-| DMC_RESET      | Output      | Reset. DDR 3L only.                                                                                                                                                                                                                                              |
-| DMC_RZQ        | InOut       | External Calibration Resistor Connection.                                                                                                                                                                                                                        |
-| DMC_UDM        | Output      | DataMaskforUpperByte. MaskforDMC_DQ15:DMC_DQ08writedatawhendrivenhigh.Sampled on both edges of the data strobe by the dynamic memory.                                                                                                                            |
-| DMC_UDQS       | InOut       | DataStrobeforUpperByte. DMC_DQ15:DMC_DQ08datastrobe.OutputwithWritedata.Inputwith read data. Can be single-ended or differential depending on register settings.                                                                                                 |
-| DMC_UDQS       | InOut       | DataStrobeforUpperByte(Complement). ComplementofDMC_UDQS.Notusedinsingle-ended mode.                                                                                                                                                                             |
-| DMC_VREF[n]    | Input       | Voltage Reference. Connects to half of the VDD_DMC voltage.                                                                                                                                                                                                      |
+| SignalName 1 | Direction | Description |
+| - | - | - |
+| C1_FLG[n] | Output | SHARC-FX Core Flag n. |
+| CANFD_RX | Input | Receive. Typically an externalCAN transceiver RX output. |
+| CANFD_TX | Output | Transmit. Typically an external CAN transceiver TX input. |
+| CNT_DG | Input | CountDownandGate. Depending on themodeof operation this input acts either as a countdown signal or a gate signal. Count Down-this input causes the GP counter to decrement. Gate-stops the GP counter from incrementing or decrementing. |
+| CNT_UD | Input | Count UpandDirection. Depending on the mode of operation this input acts either as a count up signal or a direction signal. Count Up-this input causes the GP counter to increment. |
+| CNT_ZM | Input | Count Zero Marker. Input that connects to the zero marker output of a rotary device or detects the pressing of a pushbutton. |
+| DAI_PIN[nn] | InOut | Pin n. Thedigital applications interface (DAI0) connects various peripherals to any of the DAI0_PINxx pins. Programs makethese connections using the signal routing unit (SRU/DRU). DRUallows routing of any signal across the DAIs. |
+| DMC_A[nn] | Output | Address n. Address bus. |
+| DMC_BA[n] | Output | Bank Address Input n. Defines which internal bank an activate, read, write, or prechargecommand is applied to on the dynamic memory. Bank Address n also defines which mode registers (MR, EMR, EMR2, and/or EMR3) load during the load master register command. |
+| DMC_CAS | Output | Column Address Strobe. Defines the operation for external dynamic memory to perform in conjunction with other DMCcommandsignals. Connect to the CAS input of dynamic memory. |
+| DMC_CK | Output | Clock. Outputs DCLK to external dynamic memory. |
+| DMC_CK | Output | Clock (Complement). Complement of DMC_ CK. |
+| DMC_CKE | Output | Clock Enable. Active high clock enables. Connects to the CKE input of the dynamic memory. |
+| DMC_CS[n] | Output | Chip Select n. Commands are recognized by the memory only when this signal is asserted. |
+| DMC_DQ[nn] | InOut | Data n. Bidirectional data bus. |
+| DMC_LDM | Output | Data MaskforLowerByte. Mask for DMC_DQ07:DMC_DQ00writedata whendriven high. Sampled on both edges of the data strobe by the dynamic memory. |
+| DMC_LDQS | InOut | DataStrobeforLowerByte. DMC_DQ07:DMC_DQ00datastrobe.Outputwithwritedata.Inputwith read data. Can be single-ended or differential depending on register settings. |
+| DMC_LDQS | InOut | Data Strobe for LowerByte(Complement). Complement of DMC_LDQS. Not used in single-ended mode. |
+| DMC_ODT | Output | On-DieTermination. Enablesdynamicmemoryterminationresistanceswhendrivenhigh(assuming thememoryisproperlyconfigured).ODTisenabledordisabledregardlessofreadorwritecommands. |
+| DMC_RAS | Output | RowAddressStrobe. Definestheoperationforexternaldynamicmemorytoperforminconjunction with other DMCcommandsignals. Connect to the RAS input of dynamic memory. |
+| DMC_RESET | Output | Reset. DDR 3L only. |
+| DMC_RZQ | InOut | External Calibration Resistor Connection. |
+| DMC_UDM | Output | DataMaskforUpperByte. MaskforDMC_DQ15:DMC_DQ08writedatawhendrivenhigh.Sampled on both edges of the data strobe by the dynamic memory. |
+| DMC_UDQS | InOut | DataStrobeforUpperByte. DMC_DQ15:DMC_DQ08datastrobe.OutputwithWritedata.Inputwith read data. Can be single-ended or differential depending on register settings. |
+| DMC_UDQS | InOut | DataStrobeforUpperByte(Complement). ComplementofDMC_UDQS.Notusedinsingle-ended mode. |
+| DMC_VREF[n] | Input | Voltage Reference. Connects to half of the VDD_DMC voltage. |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 Table 10. ADSP-2183x/ADSP-SC83x Detailed Signal Descriptions (Continued)
 
-| SignalName 1           | Direction   | Description                                                                                                                                                                                                                                                                                                                                                                                               |
-|------------------------|-------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| DMC_WE                 | Output      | Write Enable. Defines the operation for external dynamic memory to perform in conjunction with other DMCcommandsignals. Connect to the WEinput of dynamic memory.                                                                                                                                                                                                                                         |
-| ETH_COL                | Input       | MII Collision Detect. Collision detect input signal valid only in MII.                                                                                                                                                                                                                                                                                                                                    |
-| ETH_CRS                | Input       | MII Carrier Sense. Asserted by the PHY when either the transmit or receive medium is not idle. Deasserted when both are idle. This signal is not used in RMII/RGMII modes.                                                                                                                                                                                                                                |
-| ETH_MDC                | Output      | Management Channel Clock. Clocks the MDCinput of the PHY for RMII/RGMII.                                                                                                                                                                                                                                                                                                                                  |
-| ETH_MDIO               | InOut       | Management Channel Serial Data. Bidirectional data bus for PHY control for RMII/RGMII.                                                                                                                                                                                                                                                                                                                    |
-| ETH_PHY_INT            | Input       | PHYInterrupt. ThissignalcanbeconnectedtotheinterruptoutputsignalfromthePHY.PHYinterrupt inside theEMAC module is generated when a rising edge is detected on this pin.                                                                                                                                                                                                                                    |
-| ETH_PTPAUX- _MCG_IN[n] | Input       | PTP Auxiliary/Media Clock Generation Trigger Input. Assert this signal to take an auxiliary snapshot of the time and store it in the auxiliary time stamp FIFO or capture the presentation time by sampling at positive, negative, or both edges of the trigger input when operating in media clock generation mode. Note that the PTP auxiliary and media clock generation modes are mutually exclusive. |
-| ETH_PTPCLKIN[n]        | Input       | PTP Clock Input. Optional external PTP clock input.                                                                                                                                                                                                                                                                                                                                                       |
-| ETH_PTPPPS[n]          | Output      | PTPPulsePerSecondOutput. Whentheadvancedtimestampfeatureenables,thissignalisasserted based on the PPS modeselected. Otherwise, this signal is asserted every time the seconds counter is incremented.                                                                                                                                                                                                     |
-| ETH_RXCLK_REFCLK       | InOut       | RXCLK (GigE) or REFCLK (10/100).                                                                                                                                                                                                                                                                                                                                                                          |
-| ETH_RXD[n]             | Input       | Receive Data n. Receive data bus.                                                                                                                                                                                                                                                                                                                                                                         |
-| ETH_RXERR              | Input       | Receive Error.                                                                                                                                                                                                                                                                                                                                                                                            |
-| ETH_TXCLK              | Output      | Transmit Clock.                                                                                                                                                                                                                                                                                                                                                                                           |
-| ETH_TXCTL_TXEN         | InOut       | TXCTL (GigE) or TXEN(10/100).                                                                                                                                                                                                                                                                                                                                                                             |
-| ETH_TXD[n]             | Output      | Transmit Data n. Transmit data bus.                                                                                                                                                                                                                                                                                                                                                                       |
-| FRACNPLL_FLOCK         | Output      | Fract PLL Lock.                                                                                                                                                                                                                                                                                                                                                                                           |
-| FRACNPLL_PTP_CLK       | Input       | External EMACPTPReference Clock.                                                                                                                                                                                                                                                                                                                                                                          |
-| HADC_EOC_DOUT          | Output      | EndofConversion/Serial Data Out. Transitions high for one cycle of the HADCinternal clock at the end of every conversion. Alternatively, HADC serial data out can be seen by setting the appropriate bit in HADC_CTL.                                                                                                                                                                                     |
-| HADC_VIN[n]            | Input       | Analog Input at Channel n. Analog voltage inputs for digital conversion.                                                                                                                                                                                                                                                                                                                                  |
-| HADC_VREFN             | Input       | Ground Reference for ADC. Connect to an external voltage reference that meets data sheet specifications.                                                                                                                                                                                                                                                                                                  |
-| HADC_VREFP             | Input       | External Reference for ADC. Connect to an external voltage reference that meets data sheet specifications.                                                                                                                                                                                                                                                                                                |
-| JTG_TCK                | Input       | JTAG Clock. JTAG test access port clock.                                                                                                                                                                                                                                                                                                                                                                  |
-| JTG_TDI                | Input       | JTAG Serial Data In. JTAG test access port data input.                                                                                                                                                                                                                                                                                                                                                    |
-| JTG_TDO                | Output      | JTAG Serial Data Out. JTAG test access port data output.                                                                                                                                                                                                                                                                                                                                                  |
-| JTG_TMS                | Input       | JTAG ModeSelect. JTAG test access port mode select.                                                                                                                                                                                                                                                                                                                                                       |
-| JTG_TRST               | Input       | JTAG Reset. JTAG test access port reset.                                                                                                                                                                                                                                                                                                                                                                  |
-| LP_ACK                 | InOut       | Acknowledge. Provideshandshaking.Whenthelinkportisconfiguredasareceiver,ACKisanoutput. When the link port is configured as a transmitter, ACK is an input.                                                                                                                                                                                                                                                |
-| LP_CLK                 | InOut       | Clock. Whenthelinkport is configured as a receiver,CLK isan input. Whenthelinkport is configured as a transmitter, CLK is an output.                                                                                                                                                                                                                                                                      |
-| LP_D[n]                | InOut       | Data n. Data bus. Input when receiving, output when transmitting.                                                                                                                                                                                                                                                                                                                                         |
-| MLB_CLK                | InOut       | Single Ended Clock.                                                                                                                                                                                                                                                                                                                                                                                       |
-| MLB_DAT                | InOut       | Single Ended Data.                                                                                                                                                                                                                                                                                                                                                                                        |
-| PWM_AH                 | Output      | Channel AHighSide. High-side drive signal.                                                                                                                                                                                                                                                                                                                                                                |
-| PWM_AL                 | Output      | Channel ALowSide. Low-side drive signal.                                                                                                                                                                                                                                                                                                                                                                  |
+| SignalName 1 | Direction | Description |
+| - | - | - |
+| DMC_WE | Output | Write Enable. Defines the operation for external dynamic memory to perform in conjunction with other DMCcommandsignals. Connect to the WEinput of dynamic memory. |
+| ETH_COL | Input | MII Collision Detect. Collision detect input signal valid only in MII. |
+| ETH_CRS | Input | MII Carrier Sense. Asserted by the PHY when either the transmit or receive medium is not idle. Deasserted when both are idle. This signal is not used in RMII/RGMII modes. |
+| ETH_MDC | Output | Management Channel Clock. Clocks the MDCinput of the PHY for RMII/RGMII. |
+| ETH_MDIO | InOut | Management Channel Serial Data. Bidirectional data bus for PHY control for RMII/RGMII. |
+| ETH_PHY_INT | Input | PHYInterrupt. ThissignalcanbeconnectedtotheinterruptoutputsignalfromthePHY.PHYinterrupt inside theEMAC module is generated when a rising edge is detected on this pin. |
+| ETH_PTPAUX- _MCG_IN[n] | Input | PTP Auxiliary/Media Clock Generation Trigger Input. Assert this signal to take an auxiliary snapshot of the time and store it in the auxiliary time stamp FIFO or capture the presentation time by sampling at positive, negative, or both edges of the trigger input when operating in media clock generation mode. Note that the PTP auxiliary and media clock generation modes are mutually exclusive. |
+| ETH_PTPCLKIN[n] | Input | PTP Clock Input. Optional external PTP clock input. |
+| ETH_PTPPPS[n] | Output | PTPPulsePerSecondOutput. Whentheadvancedtimestampfeatureenables,thissignalisasserted based on the PPS modeselected. Otherwise, this signal is asserted every time the seconds counter is incremented. |
+| ETH_RXCLK_REFCLK | InOut | RXCLK (GigE) or REFCLK (10/100). |
+| ETH_RXD[n] | Input | Receive Data n. Receive data bus. |
+| ETH_RXERR | Input | Receive Error. |
+| ETH_TXCLK | Output | Transmit Clock. |
+| ETH_TXCTL_TXEN | InOut | TXCTL (GigE) or TXEN(10/100). |
+| ETH_TXD[n] | Output | Transmit Data n. Transmit data bus. |
+| FRACNPLL_FLOCK | Output | Fract PLL Lock. |
+| FRACNPLL_PTP_CLK | Input | External EMACPTPReference Clock. |
+| HADC_EOC_DOUT | Output | EndofConversion/Serial Data Out. Transitions high for one cycle of the HADCinternal clock at the end of every conversion. Alternatively, HADC serial data out can be seen by setting the appropriate bit in HADC_CTL. |
+| HADC_VIN[n] | Input | Analog Input at Channel n. Analog voltage inputs for digital conversion. |
+| HADC_VREFN | Input | Ground Reference for ADC. Connect to an external voltage reference that meets data sheet specifications. |
+| HADC_VREFP | Input | External Reference for ADC. Connect to an external voltage reference that meets data sheet specifications. |
+| JTG_TCK | Input | JTAG Clock. JTAG test access port clock. |
+| JTG_TDI | Input | JTAG Serial Data In. JTAG test access port data input. |
+| JTG_TDO | Output | JTAG Serial Data Out. JTAG test access port data output. |
+| JTG_TMS | Input | JTAG ModeSelect. JTAG test access port mode select. |
+| JTG_TRST | Input | JTAG Reset. JTAG test access port reset. |
+| LP_ACK | InOut | Acknowledge. Provideshandshaking.Whenthelinkportisconfiguredasareceiver,ACKisanoutput. When the link port is configured as a transmitter, ACK is an input. |
+| LP_CLK | InOut | Clock. Whenthelinkport is configured as a receiver,CLK isan input. Whenthelinkport is configured as a transmitter, CLK is an output. |
+| LP_D[n] | InOut | Data n. Data bus. Input when receiving, output when transmitting. |
+| MLB_CLK | InOut | Single Ended Clock. |
+| MLB_DAT | InOut | Single Ended Data. |
+| PWM_AH | Output | Channel AHighSide. High-side drive signal. |
+| PWM_AL | Output | Channel ALowSide. Low-side drive signal. |
 
 Table 10.
 
@@ -1212,62 +1212,62 @@ Table 10.
 
 ADSP-2183x/ADSP-SC83x Detailed Signal Descriptions (Continued)
 
-| SignalName 1   | Direction   | Description                                                                                                                                                                |
-|----------------|-------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| PWM_BH         | Output      | ChannelB High Side. High-side drive signal.                                                                                                                                |
-| PWM_BL         | Output      | Channel BLowSide. Low-side drive signal.                                                                                                                                   |
-| PWM_CH         | Output      | Channel C High Side. High-side drive signal.                                                                                                                               |
-| PWM_CL         | Output      | Channel C LowSide. Low-side drive signal.                                                                                                                                  |
-| PWM_DH         | Output      | Channel DHighSide. High-side drive signal.                                                                                                                                 |
-| PWM_DL         | Output      | Channel DLowSide. Low-side drive signal.                                                                                                                                   |
-| PWM_SYNC       | InOut       | PWMTMRGrouped. Thisinputisforanexternallygeneratedsyncsignal.Ifthesyncsignalisinternally generated no connection is necessary.                                             |
-| PWM_TRIP[n]    | Input       | Shutdown Input n. When asserted, the selected PWMchannel outputs are shut down immediately.                                                                                |
-| SPI_CLK        | InOut       | Clock. Input in slave mode, output in master mode.                                                                                                                         |
-| SPI_D2         | InOut       | Data 2. Transfers serial data in quad mode. Open-drain when ODMmodeis enabled.                                                                                             |
-| SPI_D3         | InOut       | Data 3. Transfers serial data in quad mode. Open-drain when ODMmodeis enabled.                                                                                             |
-| SPI_MISO       | InOut       | Master In, Slave Out. Transfers serial data. Operates in the same direction as SPI_MOSI in dual and quad modes. Open-drain when ODMmodeis enabled.                         |
-| SPI_MOSI       | InOut       | Master Out, Slave In. Transfers serial data. Operates in the same direction as SPI_MISO in dual and quad modes. Open-drain when ODMmodeis enabled.                         |
-| SPI_RDY        | InOut       | Ready. Optional flow signal. Output in slave mode, input in master mode.                                                                                                   |
-| SPI_SEL[n]     | Output      | Slave Select Output n. Used in master mode to enable the desired slave.                                                                                                    |
-| SPI_SS         | Input       | Slave Select Input. Slave mode-acts as the slave select input. Master mode-optionally serves as an error detection input for the SPI when there are multiple masters.      |
-| SYS_BMODE[n]   | Input       | Boot ModeControl n. Selects the boot mode of the processor.                                                                                                                |
-| SYS_CLKIN0     | Input       | Clock/Crystal Input.                                                                                                                                                       |
-| SYS_CLKOUT     | Output      | ProcessorClockOutput. Outputs internal clocks.Clocksmaybedivideddown.SeetheCGUchapter of the ADSP-2183x/ADSP-SC83x SHARC-FX Processor Hardware Reference for more details. |
-| SYS_FAULT      | InOut       | Active-High Fault Output. Indicates internal faults or senses external faults depending on the operating mode.                                                             |
-| SYS_FAULT      | InOut       | Active-Low Fault Output. Indicates internal faults or senses external faults depending on the operating mode.                                                              |
-| SYS_HWRST      | Input       | Processor Hardware Reset Control. Resets the device when asserted.                                                                                                         |
-| SYS_RESOUT     | Output      | Reset Output. Indicates the device is in the reset state.                                                                                                                  |
-| SYS_XTAL0      | Output      | Crystal Output.                                                                                                                                                            |
-| TM_ACI[nn]     | Input       | AlternateCaptureInputn. ProvidesanadditionalinputforWIDCAP,WATCHDOG,andPININTmodes.                                                                                        |
-| TM_ACLK[nn]    | Input       | Alternate Clock n. Provides an additional time base for an individual timer.                                                                                               |
-| TM_CLK         | Input       | Clock. Provides an additional global time base for all GP timers.                                                                                                          |
-| TM_TMR[nn]     | InOut       | Timer n. The main input/output signal for each timer.                                                                                                                      |
-| TRACE_CLK      | InOut       | Trace Clock. Clock output.                                                                                                                                                 |
-| TRACE_D[nn]    | InOut       | Trace Data n. Unidirectional data bus.                                                                                                                                     |
-| TWI_SCL        | InOut       | Serial Clock. Clock output when controller, clock input when target.                                                                                                       |
-| TWI_SDA        | InOut       | Serial Data. Receives or transmits data.                                                                                                                                   |
-| UART_CTS       | Input       | Clear to Send. Flow control signal.                                                                                                                                        |
-| UART_RTS       | Output      | Request to Send. Flow control signal.                                                                                                                                      |
-| UART_RX        | Input       | Receive. Receive input. Typically connects to a transceiver that meets the electrical requirements of the device being communicated with.                                  |
-| UART_TX        | Output      | Transmit. Transmit output. Typically connects to a transceiver thatmeets the electrical requirements of the device being communicated with.                                |
-| xSPI_CLK       | InOut       | Clock. Input in slave mode, output in master mode.                                                                                                                         |
-| xSPI_D2        | InOut       | Data 2. Transfers serial data in quad mode.                                                                                                                                |
+| SignalName 1 | Direction | Description |
+| - | - | - |
+| PWM_BH | Output | ChannelB High Side. High-side drive signal. |
+| PWM_BL | Output | Channel BLowSide. Low-side drive signal. |
+| PWM_CH | Output | Channel C High Side. High-side drive signal. |
+| PWM_CL | Output | Channel C LowSide. Low-side drive signal. |
+| PWM_DH | Output | Channel DHighSide. High-side drive signal. |
+| PWM_DL | Output | Channel DLowSide. Low-side drive signal. |
+| PWM_SYNC | InOut | PWMTMRGrouped. Thisinputisforanexternallygeneratedsyncsignal.Ifthesyncsignalisinternally generated no connection is necessary. |
+| PWM_TRIP[n] | Input | Shutdown Input n. When asserted, the selected PWMchannel outputs are shut down immediately. |
+| SPI_CLK | InOut | Clock. Input in slave mode, output in master mode. |
+| SPI_D2 | InOut | Data 2. Transfers serial data in quad mode. Open-drain when ODMmodeis enabled. |
+| SPI_D3 | InOut | Data 3. Transfers serial data in quad mode. Open-drain when ODMmodeis enabled. |
+| SPI_MISO | InOut | Master In, Slave Out. Transfers serial data. Operates in the same direction as SPI_MOSI in dual and quad modes. Open-drain when ODMmodeis enabled. |
+| SPI_MOSI | InOut | Master Out, Slave In. Transfers serial data. Operates in the same direction as SPI_MISO in dual and quad modes. Open-drain when ODMmodeis enabled. |
+| SPI_RDY | InOut | Ready. Optional flow signal. Output in slave mode, input in master mode. |
+| SPI_SEL[n] | Output | Slave Select Output n. Used in master mode to enable the desired slave. |
+| SPI_SS | Input | Slave Select Input. Slave mode-acts as the slave select input. Master mode-optionally serves as an error detection input for the SPI when there are multiple masters. |
+| SYS_BMODE[n] | Input | Boot ModeControl n. Selects the boot mode of the processor. |
+| SYS_CLKIN0 | Input | Clock/Crystal Input. |
+| SYS_CLKOUT | Output | ProcessorClockOutput. Outputs internal clocks.Clocksmaybedivideddown.SeetheCGUchapter of the ADSP-2183x/ADSP-SC83x SHARC-FX Processor Hardware Reference for more details. |
+| SYS_FAULT | InOut | Active-High Fault Output. Indicates internal faults or senses external faults depending on the operating mode. |
+| SYS_FAULT | InOut | Active-Low Fault Output. Indicates internal faults or senses external faults depending on the operating mode. |
+| SYS_HWRST | Input | Processor Hardware Reset Control. Resets the device when asserted. |
+| SYS_RESOUT | Output | Reset Output. Indicates the device is in the reset state. |
+| SYS_XTAL0 | Output | Crystal Output. |
+| TM_ACI[nn] | Input | AlternateCaptureInputn. ProvidesanadditionalinputforWIDCAP,WATCHDOG,andPININTmodes. |
+| TM_ACLK[nn] | Input | Alternate Clock n. Provides an additional time base for an individual timer. |
+| TM_CLK | Input | Clock. Provides an additional global time base for all GP timers. |
+| TM_TMR[nn] | InOut | Timer n. The main input/output signal for each timer. |
+| TRACE_CLK | InOut | Trace Clock. Clock output. |
+| TRACE_D[nn] | InOut | Trace Data n. Unidirectional data bus. |
+| TWI_SCL | InOut | Serial Clock. Clock output when controller, clock input when target. |
+| TWI_SDA | InOut | Serial Data. Receives or transmits data. |
+| UART_CTS | Input | Clear to Send. Flow control signal. |
+| UART_RTS | Output | Request to Send. Flow control signal. |
+| UART_RX | Input | Receive. Receive input. Typically connects to a transceiver that meets the electrical requirements of the device being communicated with. |
+| UART_TX | Output | Transmit. Transmit output. Typically connects to a transceiver thatmeets the electrical requirements of the device being communicated with. |
+| xSPI_CLK | InOut | Clock. Input in slave mode, output in master mode. |
+| xSPI_D2 | InOut | Data 2. Transfers serial data in quad mode. |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 Table 10. ADSP-2183x/ADSP-SC83x Detailed Signal Descriptions (Continued)
 
-| SignalName 1   | Direction   | Description                                                                                                                |
-|----------------|-------------|----------------------------------------------------------------------------------------------------------------------------|
-| xSPI_D3        | InOut       | Data 3. Transfers serial data in quad mode.                                                                                |
-| xSPI_D4        | InOut       | Data 4. Transfers serial data in octal mode.                                                                               |
-| xSPI_D5        | InOut       | Data 5. Transfers serial data in octal mode.                                                                               |
-| xSPI_D6        | InOut       | Data 6. Transfers serial data in octal mode.                                                                               |
-| xSPI_D7        | InOut       | Data 7. Transfers serial data in octal mode.                                                                               |
-| xSPI_DQS_RWDS  | InOut       | Read/Write Data Strobe. Used as strobe for write and sampling clock for read.                                              |
-| xSPI_MISO      | InOut       | Master In, Slave Out. Transfers serial data. Operates in the samedirection as SPI_MOSI in dual, quad, and octal modes.     |
-| xSPI_MOSI      | InOut       | Master Out, Slave Input. Transfers serial data. Operates in the same direction as SPI_MISO in dual, quad, and octal modes. |
-| xSPI_SEL[n]    | Output      | Slave Select Output n. Used in master mode to enable the desired slave.                                                    |
+| SignalName 1 | Direction | Description |
+| - | - | - |
+| xSPI_D3 | InOut | Data 3. Transfers serial data in quad mode. |
+| xSPI_D4 | InOut | Data 4. Transfers serial data in octal mode. |
+| xSPI_D5 | InOut | Data 5. Transfers serial data in octal mode. |
+| xSPI_D6 | InOut | Data 6. Transfers serial data in octal mode. |
+| xSPI_D7 | InOut | Data 7. Transfers serial data in octal mode. |
+| xSPI_DQS_RWDS | InOut | Read/Write Data Strobe. Used as strobe for write and sampling clock for read. |
+| xSPI_MISO | InOut | Master In, Slave Out. Transfers serial data. Operates in the samedirection as SPI_MOSI in dual, quad, and octal modes. |
+| xSPI_MOSI | InOut | Master Out, Slave Input. Transfers serial data. Operates in the same direction as SPI_MISO in dual, quad, and octal modes. |
+| xSPI_SEL[n] | Output | Slave Select Output n. Used in master mode to enable the desired slave. |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
@@ -1283,340 +1283,340 @@ The processor pin definitions are shown in Table 11 for the 400ball HPC BGA pack
 
 Table 11. ADSP-21836/21837/ADSP-SC834/SC835 400-Ball HPC BGA Signal Mapping
 
-| SignalName 1   | Description                 | Port      | PinName    |
-|----------------|-----------------------------|-----------|------------|
-| C1_FLG0        | SHARC-FX Core 1 Flag 0      | A         | PA_12      |
-| C1_FLG1        | SHARC-FX Core 1 Flag 1      | A         | PA_13      |
-| C1_FLG2        | SHARC-FX Core 1 Flag 2      | B         | PB_03      |
-| C1_FLG3        | SHARC-FX Core 1 Flag 3      | B         | PB_02      |
-| CANFD0_RX      | CANFD0 Receive              | E         | PE_03      |
-| CANFD0_TX      | CANFD0 Transmit             | E         | PE_04      |
-| CANFD1_RX      | CANFD1 Receive              | E         | PE_05      |
-| CANFD1_TX      | CANFD1 Transmit             | E         | PE_06      |
-| CNT0_DG        | CNT0 Count Down and Gate    | B         | PB_05      |
-| CNT0_UD        | CNT0 Count up and Direction | B         | PB_03      |
-| CNT0_ZM        | CNT0 Zero Marker            | B         | PB_04      |
-| DAI0_PIN01     | DAI0 Pin 1                  | Not Muxed | DAI0_PIN01 |
-| DAI0_PIN02     | DAI0 Pin 2                  | Not Muxed | DAI0_PIN02 |
-| DAI0_PIN03     | DAI0 Pin 3                  | Not Muxed | DAI0_PIN03 |
-| DAI0_PIN04     | DAI0 Pin 4                  | Not Muxed | DAI0_PIN04 |
-| DAI0_PIN05     | DAI0 Pin 5                  | Not Muxed | DAI0_PIN05 |
-| DAI0_PIN06     | DAI0 Pin 6                  | Not Muxed | DAI0_PIN06 |
-| DAI0_PIN07     | DAI0 Pin 7                  | Not Muxed | DAI0_PIN07 |
-| DAI0_PIN08     | DAI0 Pin 8                  | Not Muxed | DAI0_PIN08 |
-| DAI0_PIN09     | DAI0 Pin 9                  | Not Muxed | DAI0_PIN09 |
-| DAI0_PIN10     | DAI0 Pin 10                 | Not Muxed | DAI0_PIN10 |
-| DAI0_PIN11     | DAI0 Pin 11                 | Not Muxed | DAI0_PIN11 |
-| DAI0_PIN12     | DAI0 Pin 12                 | Not Muxed | DAI0_PIN12 |
-| DAI0_PIN13     | DAI0 Pin 13                 | Not Muxed | DAI0_PIN13 |
-| DAI0_PIN14     | DAI0 Pin 14                 | Not Muxed | DAI0_PIN14 |
-| DAI0_PIN15     | DAI0 Pin 15                 | Not Muxed | DAI0_PIN15 |
-| DAI0_PIN16     | DAI0 Pin 16                 | Not Muxed | DAI0_PIN16 |
-| DAI0_PIN17     | DAI0 Pin 17                 | Not Muxed | DAI0_PIN17 |
-| DAI0_PIN18     | DAI0 Pin 18                 | Not Muxed | DAI0_PIN18 |
-| DAI0_PIN19     | DAI0 Pin 19                 | Not Muxed | DAI0_PIN19 |
-| DAI0_PIN20     | DAI0 Pin 20                 | Not Muxed | DAI0_PIN20 |
-| DAI1_PIN01     | DAI1 Pin 1                  | Not Muxed | DAI1_PIN01 |
-| DAI1_PIN02     | DAI1 Pin 2                  | Not Muxed | DAI1_PIN02 |
-| DAI1_PIN03     | DAI1 Pin 3                  | Not Muxed | DAI1_PIN03 |
-| DAI1_PIN04     | DAI1 Pin 4                  | Not Muxed | DAI1_PIN04 |
+| SignalName 1 | Description | Port | PinName |
+| - | - | - | - |
+| C1_FLG0 | SHARC-FX Core 1 Flag 0 | A | PA_12 |
+| C1_FLG1 | SHARC-FX Core 1 Flag 1 | A | PA_13 |
+| C1_FLG2 | SHARC-FX Core 1 Flag 2 | B | PB_03 |
+| C1_FLG3 | SHARC-FX Core 1 Flag 3 | B | PB_02 |
+| CANFD0_RX | CANFD0 Receive | E | PE_03 |
+| CANFD0_TX | CANFD0 Transmit | E | PE_04 |
+| CANFD1_RX | CANFD1 Receive | E | PE_05 |
+| CANFD1_TX | CANFD1 Transmit | E | PE_06 |
+| CNT0_DG | CNT0 Count Down and Gate | B | PB_05 |
+| CNT0_UD | CNT0 Count up and Direction | B | PB_03 |
+| CNT0_ZM | CNT0 Zero Marker | B | PB_04 |
+| DAI0_PIN01 | DAI0 Pin 1 | Not Muxed | DAI0_PIN01 |
+| DAI0_PIN02 | DAI0 Pin 2 | Not Muxed | DAI0_PIN02 |
+| DAI0_PIN03 | DAI0 Pin 3 | Not Muxed | DAI0_PIN03 |
+| DAI0_PIN04 | DAI0 Pin 4 | Not Muxed | DAI0_PIN04 |
+| DAI0_PIN05 | DAI0 Pin 5 | Not Muxed | DAI0_PIN05 |
+| DAI0_PIN06 | DAI0 Pin 6 | Not Muxed | DAI0_PIN06 |
+| DAI0_PIN07 | DAI0 Pin 7 | Not Muxed | DAI0_PIN07 |
+| DAI0_PIN08 | DAI0 Pin 8 | Not Muxed | DAI0_PIN08 |
+| DAI0_PIN09 | DAI0 Pin 9 | Not Muxed | DAI0_PIN09 |
+| DAI0_PIN10 | DAI0 Pin 10 | Not Muxed | DAI0_PIN10 |
+| DAI0_PIN11 | DAI0 Pin 11 | Not Muxed | DAI0_PIN11 |
+| DAI0_PIN12 | DAI0 Pin 12 | Not Muxed | DAI0_PIN12 |
+| DAI0_PIN13 | DAI0 Pin 13 | Not Muxed | DAI0_PIN13 |
+| DAI0_PIN14 | DAI0 Pin 14 | Not Muxed | DAI0_PIN14 |
+| DAI0_PIN15 | DAI0 Pin 15 | Not Muxed | DAI0_PIN15 |
+| DAI0_PIN16 | DAI0 Pin 16 | Not Muxed | DAI0_PIN16 |
+| DAI0_PIN17 | DAI0 Pin 17 | Not Muxed | DAI0_PIN17 |
+| DAI0_PIN18 | DAI0 Pin 18 | Not Muxed | DAI0_PIN18 |
+| DAI0_PIN19 | DAI0 Pin 19 | Not Muxed | DAI0_PIN19 |
+| DAI0_PIN20 | DAI0 Pin 20 | Not Muxed | DAI0_PIN20 |
+| DAI1_PIN01 | DAI1 Pin 1 | Not Muxed | DAI1_PIN01 |
+| DAI1_PIN02 | DAI1 Pin 2 | Not Muxed | DAI1_PIN02 |
+| DAI1_PIN03 | DAI1 Pin 3 | Not Muxed | DAI1_PIN03 |
+| DAI1_PIN04 | DAI1 Pin 4 | Not Muxed | DAI1_PIN04 |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 Table 11. ADSP-21836/21837/ADSP-SC834/SC835 400-Ball HPC BGA Signal Mapping (Continued)
 
-| SignalName 1   | Description               | Port      | PinName    |
-|----------------|---------------------------|-----------|------------|
-| DAI1_PIN05     | DAI1 Pin 5                | Not Muxed | DAI1_PIN05 |
-| DAI1_PIN06     | DAI1 Pin 6                | Not Muxed | DAI1_PIN06 |
-| DAI1_PIN07     | DAI1 Pin 7                | Not Muxed | DAI1_PIN07 |
-| DAI1_PIN08     | DAI1 Pin 8                | Not Muxed | DAI1_PIN08 |
-| DAI1_PIN09     | DAI1 Pin 9                | Not Muxed | DAI1_PIN09 |
-| DAI1_PIN10     | DAI1 Pin 10               | Not Muxed | DAI1_PIN10 |
-| DAI1_PIN11     | DAI1 Pin 11               | Not Muxed | DAI1_PIN11 |
-| DAI1_PIN12     | DAI1 Pin 12               | Not Muxed | DAI1_PIN12 |
-| DAI1_PIN13     | DAI1 Pin 13               | Not Muxed | DAI1_PIN13 |
-| DAI1_PIN14     | DAI1 Pin 14               | Not Muxed | DAI1_PIN14 |
-| DAI1_PIN15     | DAI1 Pin 15               | Not Muxed | DAI1_PIN15 |
-| DAI1_PIN16     | DAI1 Pin 16               | Not Muxed | DAI1_PIN16 |
-| DAI1_PIN17     | DAI1 Pin 17               | Not Muxed | DAI1_PIN17 |
-| DAI1_PIN18     | DAI1 Pin 18               | Not Muxed | DAI1_PIN18 |
-| DAI1_PIN19     | DAI1 Pin 19               | Not Muxed | DAI1_PIN19 |
-| DAI1_PIN20     | DAI1 Pin 20               | Not Muxed | DAI1_PIN20 |
-| DMC0_A00       | DMC0Address 0             | Not Muxed | DMC0_A00   |
-| DMC0_A01       | DMC0Address 1             | Not Muxed | DMC0_A01   |
-| DMC0_A02       | DMC0Address 2             | Not Muxed | DMC0_A02   |
-| DMC0_A03       | DMC0Address 3             | Not Muxed | DMC0_A03   |
-| DMC0_A04       | DMC0Address 4             | Not Muxed | DMC0_A04   |
-| DMC0_A05       | DMC0Address 5             | Not Muxed | DMC0_A05   |
-| DMC0_A06       | DMC0Address 6             | Not Muxed | DMC0_A06   |
-| DMC0_A07       | DMC0Address 7             | Not Muxed | DMC0_A07   |
-| DMC0_A08       | DMC0Address 8             | Not Muxed | DMC0_A08   |
-| DMC0_A09       | DMC0Address 9             | Not Muxed | DMC0_A09   |
-| DMC0_A10       | DMC0Address 10            | Not Muxed | DMC0_A10   |
-| DMC0_A11       | DMC0Address 11            | Not Muxed | DMC0_A11   |
-| DMC0_A12       | DMC0Address 12            | Not Muxed | DMC0_A12   |
-| DMC0_A13       | DMC0Address 13            | Not Muxed | DMC0_A13   |
-| DMC0_A14       | DMC0Address 14            | Not Muxed | DMC0_A14   |
-| DMC0_A15       | DMC0Address 15            | Not Muxed | DMC0_A15   |
-| DMC0_BA0       | DMC0Bank Address Input 0  | Not Muxed | DMC0_BA0   |
-| DMC0_BA1       | DMC0Bank Address Input 1  | Not Muxed | DMC0_BA1   |
-| DMC0_BA2       | DMC0Bank Address Input 2  | Not Muxed | DMC0_BA2   |
-| DMC0_CAS       | DMC0Column Address Strobe | Not Muxed | DMC0_CAS   |
-| DMC0_CK        | DMC0Clock                 | Not Muxed | DMC0_CK    |
-| DMC0_CK        | DMC0Clock (Complement)    | Not Muxed | DMC0_CK    |
-| DMC0_CKE       | DMC0Clock Enable          | Not Muxed | DMC0_CKE   |
-| DMC0_CS0       | DMC0Chip Select 0         | Not Muxed | DMC0_CS0   |
-| DMC0_DQ00      | DMC0Data 0                | Not Muxed | DMC0_DQ00  |
-| DMC0_DQ01      | DMC0Data 1                | Not Muxed | DMC0_DQ01  |
-| DMC0_DQ02      | DMC0Data 2                | Not Muxed | DMC0_DQ02  |
-| DMC0_DQ03      | DMC0Data 3                | Not Muxed | DMC0_DQ03  |
-| DMC0_DQ04      | DMC0Data 4                | Not Muxed | DMC0_DQ04  |
-| DMC0_DQ05      | DMC0Data 5                | Not Muxed | DMC0_DQ05  |
-| DMC0_DQ07      | DMC0Data 7                | Not Muxed |            |
-|                |                           |           | DMC0_DQ07  |
+| SignalName 1 | Description | Port | PinName |
+| - | - | - | - |
+| DAI1_PIN05 | DAI1 Pin 5 | Not Muxed | DAI1_PIN05 |
+| DAI1_PIN06 | DAI1 Pin 6 | Not Muxed | DAI1_PIN06 |
+| DAI1_PIN07 | DAI1 Pin 7 | Not Muxed | DAI1_PIN07 |
+| DAI1_PIN08 | DAI1 Pin 8 | Not Muxed | DAI1_PIN08 |
+| DAI1_PIN09 | DAI1 Pin 9 | Not Muxed | DAI1_PIN09 |
+| DAI1_PIN10 | DAI1 Pin 10 | Not Muxed | DAI1_PIN10 |
+| DAI1_PIN11 | DAI1 Pin 11 | Not Muxed | DAI1_PIN11 |
+| DAI1_PIN12 | DAI1 Pin 12 | Not Muxed | DAI1_PIN12 |
+| DAI1_PIN13 | DAI1 Pin 13 | Not Muxed | DAI1_PIN13 |
+| DAI1_PIN14 | DAI1 Pin 14 | Not Muxed | DAI1_PIN14 |
+| DAI1_PIN15 | DAI1 Pin 15 | Not Muxed | DAI1_PIN15 |
+| DAI1_PIN16 | DAI1 Pin 16 | Not Muxed | DAI1_PIN16 |
+| DAI1_PIN17 | DAI1 Pin 17 | Not Muxed | DAI1_PIN17 |
+| DAI1_PIN18 | DAI1 Pin 18 | Not Muxed | DAI1_PIN18 |
+| DAI1_PIN19 | DAI1 Pin 19 | Not Muxed | DAI1_PIN19 |
+| DAI1_PIN20 | DAI1 Pin 20 | Not Muxed | DAI1_PIN20 |
+| DMC0_A00 | DMC0Address 0 | Not Muxed | DMC0_A00 |
+| DMC0_A01 | DMC0Address 1 | Not Muxed | DMC0_A01 |
+| DMC0_A02 | DMC0Address 2 | Not Muxed | DMC0_A02 |
+| DMC0_A03 | DMC0Address 3 | Not Muxed | DMC0_A03 |
+| DMC0_A04 | DMC0Address 4 | Not Muxed | DMC0_A04 |
+| DMC0_A05 | DMC0Address 5 | Not Muxed | DMC0_A05 |
+| DMC0_A06 | DMC0Address 6 | Not Muxed | DMC0_A06 |
+| DMC0_A07 | DMC0Address 7 | Not Muxed | DMC0_A07 |
+| DMC0_A08 | DMC0Address 8 | Not Muxed | DMC0_A08 |
+| DMC0_A09 | DMC0Address 9 | Not Muxed | DMC0_A09 |
+| DMC0_A10 | DMC0Address 10 | Not Muxed | DMC0_A10 |
+| DMC0_A11 | DMC0Address 11 | Not Muxed | DMC0_A11 |
+| DMC0_A12 | DMC0Address 12 | Not Muxed | DMC0_A12 |
+| DMC0_A13 | DMC0Address 13 | Not Muxed | DMC0_A13 |
+| DMC0_A14 | DMC0Address 14 | Not Muxed | DMC0_A14 |
+| DMC0_A15 | DMC0Address 15 | Not Muxed | DMC0_A15 |
+| DMC0_BA0 | DMC0Bank Address Input 0 | Not Muxed | DMC0_BA0 |
+| DMC0_BA1 | DMC0Bank Address Input 1 | Not Muxed | DMC0_BA1 |
+| DMC0_BA2 | DMC0Bank Address Input 2 | Not Muxed | DMC0_BA2 |
+| DMC0_CAS | DMC0Column Address Strobe | Not Muxed | DMC0_CAS |
+| DMC0_CK | DMC0Clock | Not Muxed | DMC0_CK |
+| DMC0_CK | DMC0Clock (Complement) | Not Muxed | DMC0_CK |
+| DMC0_CKE | DMC0Clock Enable | Not Muxed | DMC0_CKE |
+| DMC0_CS0 | DMC0Chip Select 0 | Not Muxed | DMC0_CS0 |
+| DMC0_DQ00 | DMC0Data 0 | Not Muxed | DMC0_DQ00 |
+| DMC0_DQ01 | DMC0Data 1 | Not Muxed | DMC0_DQ01 |
+| DMC0_DQ02 | DMC0Data 2 | Not Muxed | DMC0_DQ02 |
+| DMC0_DQ03 | DMC0Data 3 | Not Muxed | DMC0_DQ03 |
+| DMC0_DQ04 | DMC0Data 4 | Not Muxed | DMC0_DQ04 |
+| DMC0_DQ05 | DMC0Data 5 | Not Muxed | DMC0_DQ05 |
+| DMC0_DQ07 | DMC0Data 7 | Not Muxed |  |
+|  |  |  | DMC0_DQ07 |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 Table 11. ADSP-21836/21837/ADSP-SC834/SC835 400-Ball HPC BGA Signal Mapping (Continued)
 
-| SignalName 1             | Description                                  | Port      | PinName     |
-|--------------------------|----------------------------------------------|-----------|-------------|
-| DMC0_DQ08                | DMC0Data 8                                   | Not Muxed | DMC0_DQ08   |
-| DMC0_DQ09                | DMC0Data 9                                   | Not Muxed | DMC0_DQ09   |
-| DMC0_DQ10                | DMC0Data 10                                  | Not Muxed | DMC0_DQ10   |
-| DMC0_DQ11                | DMC0Data 11                                  | Not Muxed | DMC0_DQ11   |
-| DMC0_DQ12                | DMC0Data 12                                  | Not Muxed | DMC0_DQ12   |
-| DMC0_DQ13                | DMC0Data 13                                  | Not Muxed | DMC0_DQ13   |
-| DMC0_DQ14                | DMC0Data 14                                  | Not Muxed | DMC0_DQ14   |
-| DMC0_DQ15                | DMC0Data 15                                  | Not Muxed | DMC0_DQ15   |
-| DMC0_LDM                 | DMC0Data Mask for Lower Byte                 | Not Muxed | DMC0_LDM    |
-| DMC0_LDQS                | DMC0Data Strobe for Lower Byte               | Not Muxed | DMC0_LDQS   |
-| DMC0_LDQS                | DMC0Data Strobe for Lower Byte (Complement)  | Not Muxed | DMC0_LDQS   |
-| DMC0_ODT                 | DMC0On-Die Termination                       | Not Muxed | DMC0_ODT    |
-| DMC0_RAS                 | DMC0RowAddress Strobe                        | Not Muxed | DMC0_RAS    |
-| DMC0_RESET               | DMC0Reset                                    | Not Muxed | DMC0_RESET  |
-| DMC0_RZQ                 | DMC0External Calibration Resistor Connection | Not Muxed | DMC0_RZQ    |
-| DMC0_UDM                 | DMC0Data Mask for Upper Byte                 | Not Muxed | DMC0_UDM    |
-| DMC0_UDQS                | DMC0Data Strobe for Upper Byte               | Not Muxed | DMC0_UDQS   |
-| DMC0_UDQS                | DMC0Data Strobe for Upper Byte (Complement)  | Not Muxed | DMC0_UDQS   |
-| DMC0_VREF0               | DMC0Voltage Reference                        | Not Muxed | DMC0_VREF0  |
-| DMC0_WE                  | DMC0Write Enable                             | Not Muxed | DMC0_WE     |
-| ETH0_COL                 | EMAC0 MII Collision Detect                   | C         | PC_12       |
-| ETH0_CRS                 | EMAC0 MII Carrier Sense                      | C         | PC_08       |
-| ETH0_MDC                 | EMAC0 Management Channel Clock               | C         | PC_15       |
-| ETH0_MDIO                | EMAC0 Management Channel Serial Data         | D         | PD_00       |
-| ETH0_PHY_INT             | EMAC0 MII Carrier Sense                      | C         | PC_13       |
-| ETH0_PTPAUX_MCG_IN0      | EMAC0 PTP Auxiliary Trigger Input 0          | D         | PD_14       |
-| ETH0_PTPAUX_MCG_IN1      | EMAC0 PTP Auxiliary Trigger Input 1          | C         | PC_10       |
-| ETH0_PTPAUX_MCG_IN2      | EMAC0 PTP Auxiliary Trigger Input 2          | C         | PC_09       |
-| ETH0_PTPAUX_MCG_IN3      | EMAC0 PTP Auxiliary Trigger Input 3          | C         | PC_14       |
-| ETH0_PTPCLKIN0           | EMAC0 PTP Clock Input 0                      | D         | PD_13       |
-| ETH0_PTPPPS0             | EMAC0 PTP Pulse-Per-Second Output 0          | E         | PE_00       |
-| ETH0_PTPPPS1             | EMAC0 PTP Pulse-Per-Second Output 1          | D         | PD_15       |
-| ETH0_PTPPPS2             | EMAC0 PTP Pulse-Per-Second Output 2          | E         | PE_01       |
-| ETH0_PTPPPS3             | EMAC0 PTP Pulse-Per-Second Output 3          | E         | PE_02       |
-| ETH0_RXCLK_REFCLK        | EMAC0 RXCLK (GigE) or REFCLK (10/100)        | D         | PD_03       |
-| ETH0_RXD0                | EMAC0 Receive Data 0                         | D         | PD_01       |
-| ETH0_RXD1                | EMAC0 Receive Data 1                         | D         | PD_02       |
-| ETH0_RXD2                | EMAC0 Receive Data 2                         | D         | PD_07       |
-| ETH0_RXD3                | EMAC0 Receive Data 3                         | D         | PD_08       |
-| ETH0_RXERR               | EMAC0 Receive Error                          | C         | PC_11       |
-| ETH0_TXCLK               | EMAC0 Reference Clock                        | D         | PD_10       |
-| ETH0_TXCTL_TXEN          | EMAC0 TXCTL (GigE) or TXEN (10/100)          | D         | PD_09       |
-| ETH0_TXD0                | EMAC0 Transmit Data 0                        | D         | PD_05       |
-| ETH0_TXD1                | EMAC0 Transmit Data 1                        | D         | PD_06       |
-| ETH0_TXD2                | EMAC0 Transmit Data 2                        | D         | PD_11       |
-| ETH0_TXD3 FRACNPLL_FLOCK | EMAC0 Transmit Data 3 FRACNPLL Lock          | D A       | PD_12 PA_05 |
-| FRACNPLL_PTP_CLK         | FRACNPLL PTP Reference Clock                 | A         | PA_15       |
+| SignalName 1 | Description | Port | PinName |
+| - | - | - | - |
+| DMC0_DQ08 | DMC0Data 8 | Not Muxed | DMC0_DQ08 |
+| DMC0_DQ09 | DMC0Data 9 | Not Muxed | DMC0_DQ09 |
+| DMC0_DQ10 | DMC0Data 10 | Not Muxed | DMC0_DQ10 |
+| DMC0_DQ11 | DMC0Data 11 | Not Muxed | DMC0_DQ11 |
+| DMC0_DQ12 | DMC0Data 12 | Not Muxed | DMC0_DQ12 |
+| DMC0_DQ13 | DMC0Data 13 | Not Muxed | DMC0_DQ13 |
+| DMC0_DQ14 | DMC0Data 14 | Not Muxed | DMC0_DQ14 |
+| DMC0_DQ15 | DMC0Data 15 | Not Muxed | DMC0_DQ15 |
+| DMC0_LDM | DMC0Data Mask for Lower Byte | Not Muxed | DMC0_LDM |
+| DMC0_LDQS | DMC0Data Strobe for Lower Byte | Not Muxed | DMC0_LDQS |
+| DMC0_LDQS | DMC0Data Strobe for Lower Byte (Complement) | Not Muxed | DMC0_LDQS |
+| DMC0_ODT | DMC0On-Die Termination | Not Muxed | DMC0_ODT |
+| DMC0_RAS | DMC0RowAddress Strobe | Not Muxed | DMC0_RAS |
+| DMC0_RESET | DMC0Reset | Not Muxed | DMC0_RESET |
+| DMC0_RZQ | DMC0External Calibration Resistor Connection | Not Muxed | DMC0_RZQ |
+| DMC0_UDM | DMC0Data Mask for Upper Byte | Not Muxed | DMC0_UDM |
+| DMC0_UDQS | DMC0Data Strobe for Upper Byte | Not Muxed | DMC0_UDQS |
+| DMC0_UDQS | DMC0Data Strobe for Upper Byte (Complement) | Not Muxed | DMC0_UDQS |
+| DMC0_VREF0 | DMC0Voltage Reference | Not Muxed | DMC0_VREF0 |
+| DMC0_WE | DMC0Write Enable | Not Muxed | DMC0_WE |
+| ETH0_COL | EMAC0 MII Collision Detect | C | PC_12 |
+| ETH0_CRS | EMAC0 MII Carrier Sense | C | PC_08 |
+| ETH0_MDC | EMAC0 Management Channel Clock | C | PC_15 |
+| ETH0_MDIO | EMAC0 Management Channel Serial Data | D | PD_00 |
+| ETH0_PHY_INT | EMAC0 MII Carrier Sense | C | PC_13 |
+| ETH0_PTPAUX_MCG_IN0 | EMAC0 PTP Auxiliary Trigger Input 0 | D | PD_14 |
+| ETH0_PTPAUX_MCG_IN1 | EMAC0 PTP Auxiliary Trigger Input 1 | C | PC_10 |
+| ETH0_PTPAUX_MCG_IN2 | EMAC0 PTP Auxiliary Trigger Input 2 | C | PC_09 |
+| ETH0_PTPAUX_MCG_IN3 | EMAC0 PTP Auxiliary Trigger Input 3 | C | PC_14 |
+| ETH0_PTPCLKIN0 | EMAC0 PTP Clock Input 0 | D | PD_13 |
+| ETH0_PTPPPS0 | EMAC0 PTP Pulse-Per-Second Output 0 | E | PE_00 |
+| ETH0_PTPPPS1 | EMAC0 PTP Pulse-Per-Second Output 1 | D | PD_15 |
+| ETH0_PTPPPS2 | EMAC0 PTP Pulse-Per-Second Output 2 | E | PE_01 |
+| ETH0_PTPPPS3 | EMAC0 PTP Pulse-Per-Second Output 3 | E | PE_02 |
+| ETH0_RXCLK_REFCLK | EMAC0 RXCLK (GigE) or REFCLK (10/100) | D | PD_03 |
+| ETH0_RXD0 | EMAC0 Receive Data 0 | D | PD_01 |
+| ETH0_RXD1 | EMAC0 Receive Data 1 | D | PD_02 |
+| ETH0_RXD2 | EMAC0 Receive Data 2 | D | PD_07 |
+| ETH0_RXD3 | EMAC0 Receive Data 3 | D | PD_08 |
+| ETH0_RXERR | EMAC0 Receive Error | C | PC_11 |
+| ETH0_TXCLK | EMAC0 Reference Clock | D | PD_10 |
+| ETH0_TXCTL_TXEN | EMAC0 TXCTL (GigE) or TXEN (10/100) | D | PD_09 |
+| ETH0_TXD0 | EMAC0 Transmit Data 0 | D | PD_05 |
+| ETH0_TXD1 | EMAC0 Transmit Data 1 | D | PD_06 |
+| ETH0_TXD2 | EMAC0 Transmit Data 2 | D | PD_11 |
+| ETH0_TXD3 FRACNPLL_FLOCK | EMAC0 Transmit Data 3 FRACNPLL Lock | D A | PD_12 PA_05 |
+| FRACNPLL_PTP_CLK | FRACNPLL PTP Reference Clock | A | PA_15 |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 Table 11. ADSP-21836/21837/ADSP-SC834/SC835 400-Ball HPC BGA Signal Mapping (Continued)
 
-| SignalName 1    | Description                                 | Port      | PinName     |
-|-----------------|---------------------------------------------|-----------|-------------|
-| HADC0_EOC_DOUT  | HADC0 HADC End of Conversion                | A         | PA_11       |
-| HADC0_VIN0      | HADC0 Analog Input at Channel 0             | Not Muxed | HADC0_VIN0  |
-| HADC0_VIN1      | HADC0 Analog Input at Channel 1             | Not Muxed | HADC0_VIN1  |
-| HADC0_VIN2      | HADC0 Analog Input at Channel 2             | Not Muxed | HADC0_VIN2  |
-| HADC0_VIN3      | HADC0 Analog Input at Channel 3             | Not Muxed | HADC0_VIN3  |
-| HADC0_VIN4      | HADC0 Analog Input at Channel 4             | Not Muxed | HADC0_VIN4  |
-| HADC0_VIN5      | HADC0 Analog Input at Channel 5             | Not Muxed | HADC0_VIN5  |
-| HADC0_VIN6      | HADC0 Analog Input at Channel 6             | Not Muxed | HADC0_VIN6  |
-| HADC0_VIN7      | HADC0 Analog Input at Channel 7             | Not Muxed | HADC0_VIN7  |
-| HADC0_VREFN     | HADC0 Ground Reference for ADC              | Not Muxed | HADC0_VREFN |
-| HADC0_VREFP     | HADC0 External Reference for ADC            | Not Muxed | HADC0_VREFP |
-| JTG_TCK         | JTAG Clock                                  | Not Muxed | JTG_TCK     |
-| JTG_TDI         | JTAG Serial Data In                         | Not Muxed | JTG_TDI     |
-| JTG_TDO         | JTAG Serial Data Out                        | Not Muxed | JTG_TDO     |
-| JTG_TMS         | JTAG Mode Select                            | Not Muxed | JTG_TMS     |
-| JTG_TRST        | JTAG Reset                                  | Not Muxed | JTG_TRST    |
-| LP0_ACK         | LP0 Acknowledge                             | B         | PB_04       |
-| LP0_CLK         | LP0 Clock                                   | B         | PB_06       |
-| LP0_D0          | LP0 Data 0                                  | B         | PB_07       |
-| LP0_D1          | LP0 Data 1                                  | B         | PB_08       |
-| LP0_D2          | LP0 Data 2                                  | B         | PB_09       |
-| LP0_D3          | LP0 Data 3                                  | B         | PB_10       |
-| LP0_D4          | LP0 Data 4                                  | B         | PB_11       |
-| LP0_D5          | LP0 Data 5                                  | B         | PB_12       |
-| LP0_D6          | LP0 Data 6                                  | B         | PB_13       |
-| LP0_D7          | LP0 Data 7                                  | B         | PB_14       |
-| LP1_ACK         | LP1 Acknowledge                             | B         | PB_02       |
-| LP1_CLK         | LP1 Clock                                   | C         | PC_07       |
-| LP1_D0          | LP1 Data 0                                  | B         | PB_15       |
-| LP1_D1          | LP1 Data 1                                  | C         | PC_00       |
-| LP1_D2          | LP1 Data 2                                  | C         | PC_01       |
-| LP1_D3          | LP1 Data 3                                  | C         | PC_02       |
-| LP1_D4          | LP1 Data 4                                  | C         | PC_03       |
-| LP1_D5          | LP1 Data 5                                  | C         | PC_04       |
-| LP1_D6          | LP1 Data 6                                  | C         | PC_05       |
-| LP1_D7          | LP1 Data 7                                  | C         | PC_06       |
-| MLB0_CLK        | MLB0 Single-Ended Clock                     | B         | PB_02       |
-| MLB0_DAT        | MLB0 Single-Ended Data                      | B         | PB_00       |
-| MLB0_SIG        | MLB0 Single-Ended Signal                    | B         | PB_01       |
-| PWM0_AH         | PWM0Channel A High Side                     | A         | PA_00       |
-| PWM0_AL         | PWM0Channel A Low Side                      | A         | PA_01       |
-| PWM0_BH         | PWM0Channel B High Side                     | A         | PA_04       |
-| PWM0_BL         | PWM0Channel B Low Side                      | B         | PB_06       |
-| PWM0_CH         | PWM0Channel C High Side                     | B         | PB_10       |
-| PWM0_CL         | PWM0Channel C Low Side                      | B         | PB_11       |
-| PWM0_DH PWM0_DL | PWM0Channel DHigh Side PWM0Channel DLowSide | B B       | PB_12 PB_14 |
-| PWM0_SYNC       | PWM0PWMTMRGrouped                           | C         | PC_04       |
+| SignalName 1 | Description | Port | PinName |
+| - | - | - | - |
+| HADC0_EOC_DOUT | HADC0 HADC End of Conversion | A | PA_11 |
+| HADC0_VIN0 | HADC0 Analog Input at Channel 0 | Not Muxed | HADC0_VIN0 |
+| HADC0_VIN1 | HADC0 Analog Input at Channel 1 | Not Muxed | HADC0_VIN1 |
+| HADC0_VIN2 | HADC0 Analog Input at Channel 2 | Not Muxed | HADC0_VIN2 |
+| HADC0_VIN3 | HADC0 Analog Input at Channel 3 | Not Muxed | HADC0_VIN3 |
+| HADC0_VIN4 | HADC0 Analog Input at Channel 4 | Not Muxed | HADC0_VIN4 |
+| HADC0_VIN5 | HADC0 Analog Input at Channel 5 | Not Muxed | HADC0_VIN5 |
+| HADC0_VIN6 | HADC0 Analog Input at Channel 6 | Not Muxed | HADC0_VIN6 |
+| HADC0_VIN7 | HADC0 Analog Input at Channel 7 | Not Muxed | HADC0_VIN7 |
+| HADC0_VREFN | HADC0 Ground Reference for ADC | Not Muxed | HADC0_VREFN |
+| HADC0_VREFP | HADC0 External Reference for ADC | Not Muxed | HADC0_VREFP |
+| JTG_TCK | JTAG Clock | Not Muxed | JTG_TCK |
+| JTG_TDI | JTAG Serial Data In | Not Muxed | JTG_TDI |
+| JTG_TDO | JTAG Serial Data Out | Not Muxed | JTG_TDO |
+| JTG_TMS | JTAG Mode Select | Not Muxed | JTG_TMS |
+| JTG_TRST | JTAG Reset | Not Muxed | JTG_TRST |
+| LP0_ACK | LP0 Acknowledge | B | PB_04 |
+| LP0_CLK | LP0 Clock | B | PB_06 |
+| LP0_D0 | LP0 Data 0 | B | PB_07 |
+| LP0_D1 | LP0 Data 1 | B | PB_08 |
+| LP0_D2 | LP0 Data 2 | B | PB_09 |
+| LP0_D3 | LP0 Data 3 | B | PB_10 |
+| LP0_D4 | LP0 Data 4 | B | PB_11 |
+| LP0_D5 | LP0 Data 5 | B | PB_12 |
+| LP0_D6 | LP0 Data 6 | B | PB_13 |
+| LP0_D7 | LP0 Data 7 | B | PB_14 |
+| LP1_ACK | LP1 Acknowledge | B | PB_02 |
+| LP1_CLK | LP1 Clock | C | PC_07 |
+| LP1_D0 | LP1 Data 0 | B | PB_15 |
+| LP1_D1 | LP1 Data 1 | C | PC_00 |
+| LP1_D2 | LP1 Data 2 | C | PC_01 |
+| LP1_D3 | LP1 Data 3 | C | PC_02 |
+| LP1_D4 | LP1 Data 4 | C | PC_03 |
+| LP1_D5 | LP1 Data 5 | C | PC_04 |
+| LP1_D6 | LP1 Data 6 | C | PC_05 |
+| LP1_D7 | LP1 Data 7 | C | PC_06 |
+| MLB0_CLK | MLB0 Single-Ended Clock | B | PB_02 |
+| MLB0_DAT | MLB0 Single-Ended Data | B | PB_00 |
+| MLB0_SIG | MLB0 Single-Ended Signal | B | PB_01 |
+| PWM0_AH | PWM0Channel A High Side | A | PA_00 |
+| PWM0_AL | PWM0Channel A Low Side | A | PA_01 |
+| PWM0_BH | PWM0Channel B High Side | A | PA_04 |
+| PWM0_BL | PWM0Channel B Low Side | B | PB_06 |
+| PWM0_CH | PWM0Channel C High Side | B | PB_10 |
+| PWM0_CL | PWM0Channel C Low Side | B | PB_11 |
+| PWM0_DH PWM0_DL | PWM0Channel DHigh Side PWM0Channel DLowSide | B B | PB_12 PB_14 |
+| PWM0_SYNC | PWM0PWMTMRGrouped | C | PC_04 |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 Table 11. ADSP-21836/21837/ADSP-SC834/SC835 400-Ball HPC BGA Signal Mapping (Continued)
 
-| SignalName 1           | Description                                   | Port                | PinName                |
-|------------------------|-----------------------------------------------|---------------------|------------------------|
-| PWM0_TRIP0             | PWM0Shutdown Input 0                          | C                   | PC_06                  |
-| SPI0_CLK               | SPI0 Clock                                    | E                   | PE_12                  |
-| SPI0_MISO              | SPI0 Master In, Slave Out                     | E                   | PE_13                  |
-| SPI0_MOSI              | SPI0 Master Out, Slave In                     | A                   | PA_08                  |
-| SPI0_RDY               | SPI0 Ready                                    | B                   | PB_11                  |
-| SPI0_SEL1              | SPI0 Slave Select Output 1                    | A                   | PA_09                  |
-| SPI0_SEL2              | SPI0 Slave Select Output 2                    | B                   | PB_05                  |
-| SPI0_SEL3              | SPI0 Slave Select Output 3                    | C                   | PC_13                  |
-| SPI0_SEL4              | SPI0 Slave Select Output 4                    | D                   | PD_13                  |
-| SPI0_SS                | SPI0 Slave Select Input                       | A                   | PA_09                  |
-| SPI1_CLK               | SPI1 Clock                                    | A                   | PA_10                  |
-| SPI1_D2                | SPI1 Data 2                                   | A                   | PA_14                  |
-| SPI1_D3                | SPI1 Data 3                                   | A                   | PA_15                  |
-| SPI1_MISO              | SPI1 Master In, Slave Out                     | A                   | PA_11                  |
-| SPI1_MOSI              | SPI1 Master Out, Slave In                     | A                   | PA_12                  |
-| SPI1_RDY               | SPI1 Ready                                    | B                   | PB_04                  |
-| SPI1_SEL1              | SPI1 Slave Select Output 1                    | A                   | PA_13                  |
-| SPI1_SEL2              | SPI1 Slave Select Output 2                    | B                   | PB_10                  |
-| SPI1_SEL3              | SPI1 Slave Select Output 3                    | B                   | PB_13                  |
-| SPI1_SEL4              | SPI1 Slave Select Output 4                    | C                   | PC_00                  |
-| SPI1_SEL5              | SPI1 Slave Select Output 5                    | B                   | PB_06                  |
-| SPI1_SEL6              | SPI1 Slave Select Output 6                    | C                   | PC_02                  |
-| SPI1_SEL7              | SPI1 Slave Select Output 7                    | B                   | PB_08                  |
-| SPI1_SS                | SPI1 Slave Select Input                       | A                   | PA_13                  |
-| SPI2_CLK               | SPI2 Clock                                    | E                   | PE_11                  |
-| SPI2_D2                | SPI2 Data 2                                   | A                   | PA_02                  |
-| SPI2_D3                | SPI2 Data 3                                   | A                   | PA_03                  |
-| SPI2_MISO              | SPI2 Master In, Slave Out                     | A                   | PA_00                  |
-| SPI2_MOSI              | SPI2 Master Out, Slave In                     | A                   | PA_01                  |
-| SPI2_RDY               | SPI2 Ready                                    | B                   | PB_05                  |
-| SPI2_SEL1              | SPI2 Slave Select Output 1                    | E                   | PE_02                  |
-| SPI2_SEL2              | SPI2 Slave Select Output 2                    | B                   | PB_03                  |
-| SPI2_SEL3              | SPI2 Slave Select Output 3                    | B                   | PB_12                  |
-| SPI2_SEL4              | SPI2 Slave Select Output 4                    | C                   | PC_01                  |
-| SPI2_SEL5              | SPI2 Slave Select Output 5                    | B                   | PB_07                  |
-| SPI2_SEL6              | SPI2 Slave Select Output 6                    | C                   | PC_03                  |
-| SPI2_SEL7              | SPI2 Slave Select Output 7                    | B                   | PB_09                  |
-| SPI2_SS                | SPI2 Slave Select Input                       | A                   | PA_05                  |
-| SYS_BMODE0             | Boot Mode Control Pin 0                       | Not Muxed           | SYS_BMODE0             |
-| SYS_BMODE1             | Boot Mode Control Pin 1                       | Not Muxed           | SYS_BMODE1             |
-| SYS_BMODE2             | Boot Mode Control Pin 2                       | Not Muxed           | SYS_BMODE2             |
-| SYS_CLKIN0             | Clock/Crystal Input                           | Not Muxed           | SYS_CLKIN0             |
-| SYS_CLKOUT             | Processor Clock Output                        | Not Muxed           | SYS_CLKOUT             |
-| SYS_FAULT              | Active-High Fault Output                      | C                   | PC_07                  |
-| SYS_FAULT              | Active-Low Fault Output                       | Not Muxed           | SYS_FAULT              |
+| SignalName 1 | Description | Port | PinName |
+| - | - | - | - |
+| PWM0_TRIP0 | PWM0Shutdown Input 0 | C | PC_06 |
+| SPI0_CLK | SPI0 Clock | E | PE_12 |
+| SPI0_MISO | SPI0 Master In, Slave Out | E | PE_13 |
+| SPI0_MOSI | SPI0 Master Out, Slave In | A | PA_08 |
+| SPI0_RDY | SPI0 Ready | B | PB_11 |
+| SPI0_SEL1 | SPI0 Slave Select Output 1 | A | PA_09 |
+| SPI0_SEL2 | SPI0 Slave Select Output 2 | B | PB_05 |
+| SPI0_SEL3 | SPI0 Slave Select Output 3 | C | PC_13 |
+| SPI0_SEL4 | SPI0 Slave Select Output 4 | D | PD_13 |
+| SPI0_SS | SPI0 Slave Select Input | A | PA_09 |
+| SPI1_CLK | SPI1 Clock | A | PA_10 |
+| SPI1_D2 | SPI1 Data 2 | A | PA_14 |
+| SPI1_D3 | SPI1 Data 3 | A | PA_15 |
+| SPI1_MISO | SPI1 Master In, Slave Out | A | PA_11 |
+| SPI1_MOSI | SPI1 Master Out, Slave In | A | PA_12 |
+| SPI1_RDY | SPI1 Ready | B | PB_04 |
+| SPI1_SEL1 | SPI1 Slave Select Output 1 | A | PA_13 |
+| SPI1_SEL2 | SPI1 Slave Select Output 2 | B | PB_10 |
+| SPI1_SEL3 | SPI1 Slave Select Output 3 | B | PB_13 |
+| SPI1_SEL4 | SPI1 Slave Select Output 4 | C | PC_00 |
+| SPI1_SEL5 | SPI1 Slave Select Output 5 | B | PB_06 |
+| SPI1_SEL6 | SPI1 Slave Select Output 6 | C | PC_02 |
+| SPI1_SEL7 | SPI1 Slave Select Output 7 | B | PB_08 |
+| SPI1_SS | SPI1 Slave Select Input | A | PA_13 |
+| SPI2_CLK | SPI2 Clock | E | PE_11 |
+| SPI2_D2 | SPI2 Data 2 | A | PA_02 |
+| SPI2_D3 | SPI2 Data 3 | A | PA_03 |
+| SPI2_MISO | SPI2 Master In, Slave Out | A | PA_00 |
+| SPI2_MOSI | SPI2 Master Out, Slave In | A | PA_01 |
+| SPI2_RDY | SPI2 Ready | B | PB_05 |
+| SPI2_SEL1 | SPI2 Slave Select Output 1 | E | PE_02 |
+| SPI2_SEL2 | SPI2 Slave Select Output 2 | B | PB_03 |
+| SPI2_SEL3 | SPI2 Slave Select Output 3 | B | PB_12 |
+| SPI2_SEL4 | SPI2 Slave Select Output 4 | C | PC_01 |
+| SPI2_SEL5 | SPI2 Slave Select Output 5 | B | PB_07 |
+| SPI2_SEL6 | SPI2 Slave Select Output 6 | C | PC_03 |
+| SPI2_SEL7 | SPI2 Slave Select Output 7 | B | PB_09 |
+| SPI2_SS | SPI2 Slave Select Input | A | PA_05 |
+| SYS_BMODE0 | Boot Mode Control Pin 0 | Not Muxed | SYS_BMODE0 |
+| SYS_BMODE1 | Boot Mode Control Pin 1 | Not Muxed | SYS_BMODE1 |
+| SYS_BMODE2 | Boot Mode Control Pin 2 | Not Muxed | SYS_BMODE2 |
+| SYS_CLKIN0 | Clock/Crystal Input | Not Muxed | SYS_CLKIN0 |
+| SYS_CLKOUT | Processor Clock Output | Not Muxed | SYS_CLKOUT |
+| SYS_FAULT | Active-High Fault Output | C | PC_07 |
+| SYS_FAULT | Active-Low Fault Output | Not Muxed | SYS_FAULT |
 | SYS_HWRST SYS_RESETOUT | Processor Hardware Reset Control Reset Output | Not Muxed Not Muxed | SYS_HWRST SYS_RESETOUT |
-| SYS_XTAL0              | Crystal Output 0                              | Not Muxed           | SYS_XTAL0              |
+| SYS_XTAL0 | Crystal Output 0 | Not Muxed | SYS_XTAL0 |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 Table 11. ADSP-21836/21837/ADSP-SC834/SC835 400-Ball HPC BGA Signal Mapping (Continued)
 
-| SignalName 1        | Description                               | Port   | PinName     |
-|---------------------|-------------------------------------------|--------|-------------|
-| TM0_ACI00           | TIMER0 Alternate Capture Input 0          | A      | PA_07       |
-| TM0_ACI01           | TIMER0 Alternate Capture Input 1          | E      | PE_01       |
-| TM0_ACI02           | TIMER0 Alternate Capture Input 2          | B      | PB_11       |
-| TM0_ACI03           | TIMER0 Alternate Capture Input 3          | E      | PE_05       |
-| TM0_ACI04           | TIMER0 Alternate Capture 4                | A      | PA_11       |
-| TM0_ACLK01          | TIMER0 Alternate Clock 1                  | A      | PA_06       |
-| TM0_ACLK02          | TIMER0 Alternate Clock 2                  | A      | PA_08       |
-| TM0_ACLK03          | TIMER0 Alternate Clock 3                  | A      | PA_02       |
-| TM0_ACLK04          | TIMER0 Alternate Clock 4                  | B      | PB_02       |
-| TM0_CLK             | TIMER0 Clock                              | B      | PB_01       |
-| TM0_TMR00           | TIMER0 Timer 0                            | A      | PA_10       |
-| TM0_TMR01           | TIMER0 Timer 1                            | A      | PA_12       |
-| TM0_TMR02           | TIMER0 Timer 2                            | A      | PA_13       |
-| TM0_TMR03           | TIMER0 Timer 3                            | B      | PB_03       |
-| TM0_TMR04           | TIMER0 Timer 4                            | B      | PB_04       |
-| TM0_TMR05           | TIMER0 Timer 5                            | B      | PB_05       |
-| TM0_TMR06           | TIMER0 Timer 6                            | B      | PB_08       |
-| TM0_TMR07           | TIMER0 Timer 7                            | B      | PB_09       |
-| TM0_TMR08           | TIMER0 Timer 8                            | C      | PC_05       |
-| TM0_TMR09           | TIMER0 Timer 9                            | C      | PC_07       |
-| TRACE0_CLK          | TRACE0 Trace Clock                        | B      | PB_06       |
-| TRACE0_D0           | TRACE0 Trace Data 0                       | B      | PB_07       |
-| TRACE0_D1           | TRACE0 Trace Data 1                       | B      | PB_08       |
-| TRACE0_D2           | TRACE0 Trace Data 2                       | B      | PB_09       |
-| TRACE0_D3           | TRACE0 Trace Data 3                       | B      | PB_10       |
-| TRACE0_D4           | TRACE0 Trace Data 4                       | C      | PC_00       |
-| TRACE0_D5           | TRACE0 Trace Data 5                       | C      | PC_01       |
-| TRACE0_D6           | TRACE0 Trace Data 6                       | C      | PC_02       |
-| TRACE0_D7           | TRACE0 Trace Data 7                       | C      | PC_03       |
-| TWI0_SCL            | TWI0 Serial Clock                         | A      | PA_10       |
-| TWI0_SDA            | TWI0 Serial Data                          | E      | PE_10       |
-| TWI1_SCL            | TWI1 Serial Clock                         | B      | PB_00       |
-| TWI1_SDA            | TWI1 Serial Data                          | B      | PB_01       |
-| TWI2_SCL            | TWI2 Serial Clock                         | A      | PA_14       |
-| TWI2_SDA            | TWI2 Serial Data                          | A      | PA_15       |
-| TWI3_SCL            | TWI3 Serial Clock                         | A      | PA_02       |
-| TWI3_SDA            | TWI3 Serial Data                          | A      | PA_03       |
-| TWI4_SCL            | TWI4 Serial Clock                         | C      | PC_00       |
-| TWI4_SDA            | TWI4 Serial Data                          | C      | PC_01       |
-| TWI5_SCL            | TWI5 Serial Clock                         | C      | PC_02       |
-| TWI5_SDA            | TWI5 Serial Data                          | C      | PC_03       |
-| UART0_CTS           | UART0 Clear to Send                       | A      | PA_09       |
-| UART0_RTS           | UART0 Request to Send                     | A      | PA_08       |
-| UART0_RX            | UART0 Receive                             | A      | PA_07       |
-| UART0_TX            | UART0 Transmit                            | A      | PA_06       |
-| UART1_CTS UART1_RTS | UART1 Clear to Send UART1 Request to Send | C B    | PC_10 PB_00 |
-| UART1_RX            | UART1 Receive                             | E      | PE_01       |
+| SignalName 1 | Description | Port | PinName |
+| - | - | - | - |
+| TM0_ACI00 | TIMER0 Alternate Capture Input 0 | A | PA_07 |
+| TM0_ACI01 | TIMER0 Alternate Capture Input 1 | E | PE_01 |
+| TM0_ACI02 | TIMER0 Alternate Capture Input 2 | B | PB_11 |
+| TM0_ACI03 | TIMER0 Alternate Capture Input 3 | E | PE_05 |
+| TM0_ACI04 | TIMER0 Alternate Capture 4 | A | PA_11 |
+| TM0_ACLK01 | TIMER0 Alternate Clock 1 | A | PA_06 |
+| TM0_ACLK02 | TIMER0 Alternate Clock 2 | A | PA_08 |
+| TM0_ACLK03 | TIMER0 Alternate Clock 3 | A | PA_02 |
+| TM0_ACLK04 | TIMER0 Alternate Clock 4 | B | PB_02 |
+| TM0_CLK | TIMER0 Clock | B | PB_01 |
+| TM0_TMR00 | TIMER0 Timer 0 | A | PA_10 |
+| TM0_TMR01 | TIMER0 Timer 1 | A | PA_12 |
+| TM0_TMR02 | TIMER0 Timer 2 | A | PA_13 |
+| TM0_TMR03 | TIMER0 Timer 3 | B | PB_03 |
+| TM0_TMR04 | TIMER0 Timer 4 | B | PB_04 |
+| TM0_TMR05 | TIMER0 Timer 5 | B | PB_05 |
+| TM0_TMR06 | TIMER0 Timer 6 | B | PB_08 |
+| TM0_TMR07 | TIMER0 Timer 7 | B | PB_09 |
+| TM0_TMR08 | TIMER0 Timer 8 | C | PC_05 |
+| TM0_TMR09 | TIMER0 Timer 9 | C | PC_07 |
+| TRACE0_CLK | TRACE0 Trace Clock | B | PB_06 |
+| TRACE0_D0 | TRACE0 Trace Data 0 | B | PB_07 |
+| TRACE0_D1 | TRACE0 Trace Data 1 | B | PB_08 |
+| TRACE0_D2 | TRACE0 Trace Data 2 | B | PB_09 |
+| TRACE0_D3 | TRACE0 Trace Data 3 | B | PB_10 |
+| TRACE0_D4 | TRACE0 Trace Data 4 | C | PC_00 |
+| TRACE0_D5 | TRACE0 Trace Data 5 | C | PC_01 |
+| TRACE0_D6 | TRACE0 Trace Data 6 | C | PC_02 |
+| TRACE0_D7 | TRACE0 Trace Data 7 | C | PC_03 |
+| TWI0_SCL | TWI0 Serial Clock | A | PA_10 |
+| TWI0_SDA | TWI0 Serial Data | E | PE_10 |
+| TWI1_SCL | TWI1 Serial Clock | B | PB_00 |
+| TWI1_SDA | TWI1 Serial Data | B | PB_01 |
+| TWI2_SCL | TWI2 Serial Clock | A | PA_14 |
+| TWI2_SDA | TWI2 Serial Data | A | PA_15 |
+| TWI3_SCL | TWI3 Serial Clock | A | PA_02 |
+| TWI3_SDA | TWI3 Serial Data | A | PA_03 |
+| TWI4_SCL | TWI4 Serial Clock | C | PC_00 |
+| TWI4_SDA | TWI4 Serial Data | C | PC_01 |
+| TWI5_SCL | TWI5 Serial Clock | C | PC_02 |
+| TWI5_SDA | TWI5 Serial Data | C | PC_03 |
+| UART0_CTS | UART0 Clear to Send | A | PA_09 |
+| UART0_RTS | UART0 Request to Send | A | PA_08 |
+| UART0_RX | UART0 Receive | A | PA_07 |
+| UART0_TX | UART0 Transmit | A | PA_06 |
+| UART1_CTS UART1_RTS | UART1 Clear to Send UART1 Request to Send | C B | PC_10 PB_00 |
+| UART1_RX | UART1 Receive | E | PE_01 |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 Table 11. ADSP-21836/21837/ADSP-SC834/SC835 400-Ball HPC BGA Signal Mapping (Continued)
 
-| SignalName 1   | Description                | Port   | PinName   |
-|----------------|----------------------------|--------|-----------|
-| UART1_TX       | UART1 Transmit             | D      | PD_15     |
-| UART2_CTS      | UART2 Clear to Send        | B      | PB_14     |
-| UART2_RTS      | UART2 Request to Send      | B      | PB_13     |
-| UART2_RX       | UART2 Receive              | B      | PB_11     |
-| UART2_TX       | UART2 Transmit             | B      | PB_12     |
-| xSPI_CLK       | xSPI Clock                 | A      | PA_04     |
-| xSPI_D2        | xSPI Data 2                | A      | PA_02     |
-| xSPI_D3        | xSPI Data 3                | A      | PA_03     |
-| xSPI_D4        | xSPI Data 4                | A      | PA_06     |
-| xSPI_D5        | xSPI Data 5                | A      | PA_07     |
-| xSPI_D6        | xSPI Data 6                | A      | PA_08     |
-| xSPI_D7        | xSPI Data 7                | A      | PA_09     |
-| xSPI_DQS_RWDS  | xSPI Date Strobe           | B      | PB_13     |
-| xSPI_MISO      | xSPI Master In, Slave Out  | A      | PA_00     |
-| xSPI_MOSI      | xSPI Master Out, Slave In  | A      | PA_01     |
-| xSPI_SEL1      | xSPI Slave Select Output 1 | A      | PA_05     |
-| xSPI_SEL2      | xSPI Slave Select Output 2 | C      | PC_04     |
-| xSPI_SEL3      | xSPI Slave Select Output 3 | C      | PC_11     |
-| xSPI_SEL4      | xSPI Slave Select Output 4 | C      | PC_12     |
+| SignalName 1 | Description | Port | PinName |
+| - | - | - | - |
+| UART1_TX | UART1 Transmit | D | PD_15 |
+| UART2_CTS | UART2 Clear to Send | B | PB_14 |
+| UART2_RTS | UART2 Request to Send | B | PB_13 |
+| UART2_RX | UART2 Receive | B | PB_11 |
+| UART2_TX | UART2 Transmit | B | PB_12 |
+| xSPI_CLK | xSPI Clock | A | PA_04 |
+| xSPI_D2 | xSPI Data 2 | A | PA_02 |
+| xSPI_D3 | xSPI Data 3 | A | PA_03 |
+| xSPI_D4 | xSPI Data 4 | A | PA_06 |
+| xSPI_D5 | xSPI Data 5 | A | PA_07 |
+| xSPI_D6 | xSPI Data 6 | A | PA_08 |
+| xSPI_D7 | xSPI Data 7 | A | PA_09 |
+| xSPI_DQS_RWDS | xSPI Date Strobe | B | PB_13 |
+| xSPI_MISO | xSPI Master In, Slave Out | A | PA_00 |
+| xSPI_MOSI | xSPI Master Out, Slave In | A | PA_01 |
+| xSPI_SEL1 | xSPI Slave Select Output 1 | A | PA_05 |
+| xSPI_SEL2 | xSPI Slave Select Output 2 | C | PC_04 |
+| xSPI_SEL3 | xSPI Slave Select Output 3 | C | PC_11 |
+| xSPI_SEL4 | xSPI Slave Select Output 4 | C | PC_12 |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
@@ -1626,112 +1626,112 @@ Table 12 through Table 16 identify the pin functions that are multiplexed on the
 
 Table 12. ADSP-21836/21837/ADSP-SC834/SC835 Signal Multiplexing for Port A 1
 
-| SignalName   | Multiplexed Function 0   | Multiplexed Function 1   | Multiplexed Function 2   | Multiplexed Function 3   | Multiplexed Function Input Tap   |
-|--------------|--------------------------|--------------------------|--------------------------|--------------------------|----------------------------------|
-| PA_00        | SPI2_MISO                | xSPI_MISO                | PWM0_AH                  |                          |                                  |
-| PA_01        | SPI2_MOSI                | xSPI_MOSI                | PWM0_AL                  |                          |                                  |
-| PA_02        | SPI2_D2                  | xSPI_D2                  | TWI3_SCL                 |                          | TM0_ACLK03                       |
-| PA_03        | SPI2_D3                  | xSPI_D3                  | TWI3_SDA                 |                          |                                  |
-| PA_04        | SPI2_CLK                 | xSPI_CLK                 | PWM0_BH                  |                          |                                  |
-| PA_05        | SPI2_SEL1                | xSPI_SEL1                | FRACNPLL_FLOCK           |                          | SPI2_SS                          |
-| PA_06        | SPI0_CLK                 | UART0_TX                 | xSPI_D4                  |                          | TM0_ACLK01                       |
-| PA_07        | SPI0_MISO                | UART0_RX                 | xSPI_D5                  |                          | TM0_ACI00                        |
-| PA_08        | SPI0_MOSI                | UART0_RTS                | xSPI_D6                  |                          | TM0_ACLK02                       |
-| PA_09        | SPI0_SEL1                | UART0_CTS                | xSPI_D7                  |                          | SPI0_SS                          |
-| PA_10        | TWI0_SCL                 | SPI1_CLK                 | TM0_TMR00                |                          |                                  |
-| PA_11        | TWI0_SDA                 | SPI1_MISO                | HADC0_EOC_OUT            |                          | TM0_ACI04                        |
-| PA_12        | C1_FLG0                  | SPI1_MOSI                | TM0_TMR01                |                          |                                  |
-| PA_13        | C1_FLG1                  | SPI1_SEL1                | TM0_TMR02                |                          | SPI1_SS                          |
-| PA_14        | TWI2_SCL                 | SPI1_D2                  | UART1_RX                 |                          | TM0_ACI01                        |
-| PA_15        | TWI2_SDA                 | SPI1_D3                  | UART1_TX                 |                          | FRACNPLL_PTP_CLK                 |
+| SignalName | Multiplexed Function 0 | Multiplexed Function 1 | Multiplexed Function 2 | Multiplexed Function 3 | Multiplexed Function Input Tap |
+| - | - | - | - | - | - |
+| PA_00 | SPI2_MISO | xSPI_MISO | PWM0_AH |  |  |
+| PA_01 | SPI2_MOSI | xSPI_MOSI | PWM0_AL |  |  |
+| PA_02 | SPI2_D2 | xSPI_D2 | TWI3_SCL |  | TM0_ACLK03 |
+| PA_03 | SPI2_D3 | xSPI_D3 | TWI3_SDA |  |  |
+| PA_04 | SPI2_CLK | xSPI_CLK | PWM0_BH |  |  |
+| PA_05 | SPI2_SEL1 | xSPI_SEL1 | FRACNPLL_FLOCK |  | SPI2_SS |
+| PA_06 | SPI0_CLK | UART0_TX | xSPI_D4 |  | TM0_ACLK01 |
+| PA_07 | SPI0_MISO | UART0_RX | xSPI_D5 |  | TM0_ACI00 |
+| PA_08 | SPI0_MOSI | UART0_RTS | xSPI_D6 |  | TM0_ACLK02 |
+| PA_09 | SPI0_SEL1 | UART0_CTS | xSPI_D7 |  | SPI0_SS |
+| PA_10 | TWI0_SCL | SPI1_CLK | TM0_TMR00 |  |  |
+| PA_11 | TWI0_SDA | SPI1_MISO | HADC0_EOC_OUT |  | TM0_ACI04 |
+| PA_12 | C1_FLG0 | SPI1_MOSI | TM0_TMR01 |  |  |
+| PA_13 | C1_FLG1 | SPI1_SEL1 | TM0_TMR02 |  | SPI1_SS |
+| PA_14 | TWI2_SCL | SPI1_D2 | UART1_RX |  | TM0_ACI01 |
+| PA_15 | TWI2_SDA | SPI1_D3 | UART1_TX |  | FRACNPLL_PTP_CLK |
 
 Table 13. ADSP-21836/21837/ADSP-SC834/SC835 Signal Multiplexing for Port B 1
 
-| SignalName   | Multiplexed Function 0   | Multiplexed Function 1   | Multiplexed Function 2   | Multiplexed Function 3   | Multiplexed Function Input Tap   |
-|--------------|--------------------------|--------------------------|--------------------------|--------------------------|----------------------------------|
-| PB_00        | MLB0_DAT                 | TWI1_SCL                 | UART1_RTS                |                          | TM0_ACI03                        |
-| PB_01        | MLB0_SIG                 | TWI1_SDA                 | UART1_CTS                |                          | TM0_CLK                          |
-| PB_02        | MLB0_CLK                 | C1_FLG3                  | LP1_ACK                  |                          | TM0_ACLK04                       |
-| PB_03        | TM0_TMR03                | C1_FLG2                  | SPI2_SEL2                |                          | CNT0_UD                          |
-| PB_04        | TM0_TMR04                | SPI1_RDY                 | LP0_ACK                  |                          | CNT0_ZM                          |
-| PB_05        | TM0_TMR05                | SPI2_RDY                 | SPI0_SEL2                |                          | CNT0_DG                          |
-| PB_06        | LP0_CLK                  | SPI1_SEL5                | PWM0_BL                  | TRACE0_CLK               |                                  |
-| PB_07        | LP0_D0                   | SPI2_SEL5                |                          | TRACE0_D0                |                                  |
-| PB_08        | LP0_D1                   | SPI1_SEL7                | TM0_TMR06                | TRACE0_D1                |                                  |
-| PB_09        | LP0_D2                   | SPI2_SEL7                | TM0_TMR07                | TRACE0_D2                |                                  |
-| PB_10        | LP0_D3                   | SPI1_SEL2                | PWM0_CH                  | TRACE0_D3                |                                  |
-| PB_11        | LP0_D4                   | SPI0_RDY                 | PWM0_CL                  | UART2_RX                 | TM0_ACI02                        |
-| PB_12        | LP0_D5                   | SPI2_SEL3                | PWM0_DH                  | UART2_TX                 |                                  |
-| PB_13        | LP0_D6                   | SPI1_SEL3                | xSPI_DQS_RWDS            | UART2_RTS                |                                  |
-| PB_14        | LP0_D7                   | SPI0_SEL3                | PWM0_DL                  | UART2_CTS                |                                  |
-| PB_15        | LP1_D0                   | SPI0_SEL4                |                          |                          |                                  |
+| SignalName | Multiplexed Function 0 | Multiplexed Function 1 | Multiplexed Function 2 | Multiplexed Function 3 | Multiplexed Function Input Tap |
+| - | - | - | - | - | - |
+| PB_00 | MLB0_DAT | TWI1_SCL | UART1_RTS |  | TM0_ACI03 |
+| PB_01 | MLB0_SIG | TWI1_SDA | UART1_CTS |  | TM0_CLK |
+| PB_02 | MLB0_CLK | C1_FLG3 | LP1_ACK |  | TM0_ACLK04 |
+| PB_03 | TM0_TMR03 | C1_FLG2 | SPI2_SEL2 |  | CNT0_UD |
+| PB_04 | TM0_TMR04 | SPI1_RDY | LP0_ACK |  | CNT0_ZM |
+| PB_05 | TM0_TMR05 | SPI2_RDY | SPI0_SEL2 |  | CNT0_DG |
+| PB_06 | LP0_CLK | SPI1_SEL5 | PWM0_BL | TRACE0_CLK |  |
+| PB_07 | LP0_D0 | SPI2_SEL5 |  | TRACE0_D0 |  |
+| PB_08 | LP0_D1 | SPI1_SEL7 | TM0_TMR06 | TRACE0_D1 |  |
+| PB_09 | LP0_D2 | SPI2_SEL7 | TM0_TMR07 | TRACE0_D2 |  |
+| PB_10 | LP0_D3 | SPI1_SEL2 | PWM0_CH | TRACE0_D3 |  |
+| PB_11 | LP0_D4 | SPI0_RDY | PWM0_CL | UART2_RX | TM0_ACI02 |
+| PB_12 | LP0_D5 | SPI2_SEL3 | PWM0_DH | UART2_TX |  |
+| PB_13 | LP0_D6 | SPI1_SEL3 | xSPI_DQS_RWDS | UART2_RTS |  |
+| PB_14 | LP0_D7 | SPI0_SEL3 | PWM0_DL | UART2_CTS |  |
+| PB_15 | LP1_D0 | SPI0_SEL4 |  |  |  |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 Table 14. ADSP-21836/21837/ADSP-SC834/SC835 Signal Multiplexing for Port C 1
 
-| SignalName   | Multiplexed Function 0   | Multiplexed Function 1   | Multiplexed Function 2   | Multiplexed Function 3                  | Multiplexed Function Input Tap            |
-|--------------|--------------------------|--------------------------|--------------------------|-----------------------------------------|-------------------------------------------|
-| PC_00        | LP1_D1                   | TWI4_SCL                 | TRACE0_D4                | SPI1_SEL4 SPI2_SEL4 SPI1_SEL6 SPI2_SEL6 | EMAC0_PTPAUX_MCG_IN2 EMAC0_PTPAUX_MCG_IN1 |
-| PC_01        | LP1_D2                   | TWI4_SDA                 | TRACE0_D5                |                                         | EMAC0_PTPAUX_MCG_IN2 EMAC0_PTPAUX_MCG_IN1 |
-| PC_02        | LP1_D3                   | TWI5_SCL                 | TRACE0_D6                |                                         | EMAC0_PTPAUX_MCG_IN2 EMAC0_PTPAUX_MCG_IN1 |
-| PC_03        | LP1_D4                   | TWI5_SDA                 | TRACE0_D7                |                                         | EMAC0_PTPAUX_MCG_IN2 EMAC0_PTPAUX_MCG_IN1 |
-| PC_04        | LP1_D5                   | xSPI_SEL2                | PWM0_SYNC                |                                         | EMAC0_PTPAUX_MCG_IN2 EMAC0_PTPAUX_MCG_IN1 |
-| PC_05        | LP1_D6                   | xSPI_SEL3                | TM0_TMR08                |                                         | EMAC0_PTPAUX_MCG_IN2 EMAC0_PTPAUX_MCG_IN1 |
-| PC_06        | LP1_D7                   | SPI1_RDY                 | PWM0_TRIP0               |                                         | EMAC0_PTPAUX_MCG_IN2 EMAC0_PTPAUX_MCG_IN1 |
-| PC_07        | LP1_CLK                  |                          | TM0_TMR09                | SYS_FAULT                               | EMAC0_PTPAUX_MCG_IN2 EMAC0_PTPAUX_MCG_IN1 |
-| PC_08        | EMAC0_CRS                | xSPI_SEL2                |                          |                                         | EMAC0_PTPAUX_MCG_IN2 EMAC0_PTPAUX_MCG_IN1 |
-| PC_09        | xSPI_DQS_RWDS            |                          | UART1_RTS                |                                         |                                           |
-| PC_10        | LP0_ACK                  |                          | UART1_CTS                |                                         |                                           |
-| PC_11        | EMAC0_RXERR              | xSPI_SEL3                |                          |                                         |                                           |
-| PC_12        | EMAC0_COL                | xSPI_SEL4                |                          |                                         |                                           |
-| PC_13        | EMAC0_PHY_INT            | SPI0_SEL3                |                          |                                         |                                           |
-| PC_14        | LP1_ACK                  |                          |                          |                                         | EMAC0_PTPAUX_MCG_IN3                      |
-| PC_15        | EMAC0_MDC                |                          |                          |                                         |                                           |
+| SignalName | Multiplexed Function 0 | Multiplexed Function 1 | Multiplexed Function 2 | Multiplexed Function 3 | Multiplexed Function Input Tap |
+| - | - | - | - | - | - |
+| PC_00 | LP1_D1 | TWI4_SCL | TRACE0_D4 | SPI1_SEL4 SPI2_SEL4 SPI1_SEL6 SPI2_SEL6 | EMAC0_PTPAUX_MCG_IN2 EMAC0_PTPAUX_MCG_IN1 |
+| PC_01 | LP1_D2 | TWI4_SDA | TRACE0_D5 |  | EMAC0_PTPAUX_MCG_IN2 EMAC0_PTPAUX_MCG_IN1 |
+| PC_02 | LP1_D3 | TWI5_SCL | TRACE0_D6 |  | EMAC0_PTPAUX_MCG_IN2 EMAC0_PTPAUX_MCG_IN1 |
+| PC_03 | LP1_D4 | TWI5_SDA | TRACE0_D7 |  | EMAC0_PTPAUX_MCG_IN2 EMAC0_PTPAUX_MCG_IN1 |
+| PC_04 | LP1_D5 | xSPI_SEL2 | PWM0_SYNC |  | EMAC0_PTPAUX_MCG_IN2 EMAC0_PTPAUX_MCG_IN1 |
+| PC_05 | LP1_D6 | xSPI_SEL3 | TM0_TMR08 |  | EMAC0_PTPAUX_MCG_IN2 EMAC0_PTPAUX_MCG_IN1 |
+| PC_06 | LP1_D7 | SPI1_RDY | PWM0_TRIP0 |  | EMAC0_PTPAUX_MCG_IN2 EMAC0_PTPAUX_MCG_IN1 |
+| PC_07 | LP1_CLK |  | TM0_TMR09 | SYS_FAULT | EMAC0_PTPAUX_MCG_IN2 EMAC0_PTPAUX_MCG_IN1 |
+| PC_08 | EMAC0_CRS | xSPI_SEL2 |  |  | EMAC0_PTPAUX_MCG_IN2 EMAC0_PTPAUX_MCG_IN1 |
+| PC_09 | xSPI_DQS_RWDS |  | UART1_RTS |  |  |
+| PC_10 | LP0_ACK |  | UART1_CTS |  |  |
+| PC_11 | EMAC0_RXERR | xSPI_SEL3 |  |  |  |
+| PC_12 | EMAC0_COL | xSPI_SEL4 |  |  |  |
+| PC_13 | EMAC0_PHY_INT | SPI0_SEL3 |  |  |  |
+| PC_14 | LP1_ACK |  |  |  | EMAC0_PTPAUX_MCG_IN3 |
+| PC_15 | EMAC0_MDC |  |  |  |  |
 
 Table 15. ADSP-21836/21837/ADSP-SC834/SC835 Signal Multiplexing for Port D 1
 
-| SignalName   | Multiplexed Function 0   | Multiplexed Function 1   | Multiplexed Function 2   | Multiplexed Function 3   | Multiplexed Function Input Tap   |
-|--------------|--------------------------|--------------------------|--------------------------|--------------------------|----------------------------------|
-| PD_00        | EMAC0_MDIO               |                          |                          |                          |                                  |
-| PD_01        | EMAC0_RXD0               |                          |                          |                          |                                  |
-| PD_02        | EMAC0_RXD1               |                          |                          |                          |                                  |
-| PD_03        | EMAC0_RXCLK_REFCLK       |                          |                          |                          |                                  |
-| PD_04        | EMAC0_RXCTL_RXDV         |                          |                          |                          |                                  |
-| PD_05        | EMAC0_TXD0               |                          |                          |                          |                                  |
-| PD_06        | EMAC0_TXD1               |                          |                          |                          |                                  |
-| PD_07        | EMAC0_RXD2               |                          |                          |                          |                                  |
-| PD_08        | EMAC0_RXD3               |                          |                          |                          |                                  |
-| PD_09        | EMAC0_TXCTL_TXEN         |                          |                          |                          |                                  |
-| PD_10        | EMAC0_TXCLK              |                          |                          |                          |                                  |
-| PD_11        | EMAC0_TXD2               |                          |                          |                          |                                  |
-| PD_12        | EMAC0_TXD3               |                          |                          |                          |                                  |
-| PD_13        | EMAC0_PTPCLKIN0          | SPI0_SEL4                |                          |                          |                                  |
-| PD_14        | EMAC0_PTPAUX_MCG_IN0     |                          |                          |                          |                                  |
-| PD_15        | EMAC0_PTPPPS1            |                          | UART1_TX                 |                          |                                  |
+| SignalName | Multiplexed Function 0 | Multiplexed Function 1 | Multiplexed Function 2 | Multiplexed Function 3 | Multiplexed Function Input Tap |
+| - | - | - | - | - | - |
+| PD_00 | EMAC0_MDIO |  |  |  |  |
+| PD_01 | EMAC0_RXD0 |  |  |  |  |
+| PD_02 | EMAC0_RXD1 |  |  |  |  |
+| PD_03 | EMAC0_RXCLK_REFCLK |  |  |  |  |
+| PD_04 | EMAC0_RXCTL_RXDV |  |  |  |  |
+| PD_05 | EMAC0_TXD0 |  |  |  |  |
+| PD_06 | EMAC0_TXD1 |  |  |  |  |
+| PD_07 | EMAC0_RXD2 |  |  |  |  |
+| PD_08 | EMAC0_RXD3 |  |  |  |  |
+| PD_09 | EMAC0_TXCTL_TXEN |  |  |  |  |
+| PD_10 | EMAC0_TXCLK |  |  |  |  |
+| PD_11 | EMAC0_TXD2 |  |  |  |  |
+| PD_12 | EMAC0_TXD3 |  |  |  |  |
+| PD_13 | EMAC0_PTPCLKIN0 | SPI0_SEL4 |  |  |  |
+| PD_14 | EMAC0_PTPAUX_MCG_IN0 |  |  |  |  |
+| PD_15 | EMAC0_PTPPPS1 |  | UART1_TX |  |  |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 Table 16. ADSP-21836/21837/ADSP-SC834/SC835 Signal Multiplexing for Port E 1
 
-| SignalName   | Multiplexed Function 0   | Multiplexed Function 1   | Multiplexed Function 2   | Multiplexed Function 3   | Multiplexed Function Input Tap   |
-|--------------|--------------------------|--------------------------|--------------------------|--------------------------|----------------------------------|
-| PE_00        | EMAC0_PTPPPS0            |                          |                          |                          |                                  |
-| PE_01        | EMAC0_PTPPPS2            |                          | UART1_RX                 |                          | TM0_ACI01                        |
-| PE_02        | EMAC0_PTPPPS3            | SPI2_SEL1                |                          |                          | SPI2_SS                          |
-| PE_03        | CANFD0_RX                |                          |                          |                          | TM0_ACI04                        |
-| PE_04        | CANFD0_TX                |                          |                          |                          |                                  |
-| PE_05        | CANFD1_RX                | SPI2_SEL4                |                          |                          | TM0_ACI03                        |
-| PE_06        | CANFD1_TX                | SPI2_SEL6                |                          |                          |                                  |
-| PE_07        | SPI2_MISO                |                          |                          |                          |                                  |
-| PE_08        | SPI2_MOSI                |                          |                          |                          |                                  |
-| PE_09        | SPI2_D2                  | TWI0_SCL                 |                          |                          |                                  |
-| PE_10        | SPI2_D3                  | TWI0_SDA                 |                          |                          |                                  |
-| PE_11        | SPI2_CLK                 |                          |                          |                          |                                  |
-| PE_12        | SPI0_CLK                 |                          |                          |                          |                                  |
-| PE_13        | SPI0_MISO                |                          |                          |                          |                                  |
-| PE_14        | SPI0_MOSI                |                          |                          |                          |                                  |
-| PE_15        | SPI0_SEL1                |                          |                          |                          | SPI0_SS                          |
+| SignalName | Multiplexed Function 0 | Multiplexed Function 1 | Multiplexed Function 2 | Multiplexed Function 3 | Multiplexed Function Input Tap |
+| - | - | - | - | - | - |
+| PE_00 | EMAC0_PTPPPS0 |  |  |  |  |
+| PE_01 | EMAC0_PTPPPS2 |  | UART1_RX |  | TM0_ACI01 |
+| PE_02 | EMAC0_PTPPPS3 | SPI2_SEL1 |  |  | SPI2_SS |
+| PE_03 | CANFD0_RX |  |  |  | TM0_ACI04 |
+| PE_04 | CANFD0_TX |  |  |  |  |
+| PE_05 | CANFD1_RX | SPI2_SEL4 |  |  | TM0_ACI03 |
+| PE_06 | CANFD1_TX | SPI2_SEL6 |  |  |  |
+| PE_07 | SPI2_MISO |  |  |  |  |
+| PE_08 | SPI2_MOSI |  |  |  |  |
+| PE_09 | SPI2_D2 | TWI0_SCL |  |  |  |
+| PE_10 | SPI2_D3 | TWI0_SDA |  |  |  |
+| PE_11 | SPI2_CLK |  |  |  |  |
+| PE_12 | SPI0_CLK |  |  |  |  |
+| PE_13 | SPI0_MISO |  |  |  |  |
+| PE_14 | SPI0_MOSI |  |  |  |  |
+| PE_15 | SPI0_SEL1 |  |  |  | SPI0_SS |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
@@ -1747,284 +1747,284 @@ The processor pin definitions are shown in Table 17 for the 400ball LPC BGA pack
 
 Table 17. ADSP-21834/21835 400-Ball LPC BGA Signal Mapping
 
-| SignalName 1   | Description                 | Port      | PinName    |
-|----------------|-----------------------------|-----------|------------|
-| C1_FLG0        | SHARC-FX Core 1 Flag 0      | A         | PA_12      |
-| C1_FLG1        | SHARC-FX Core 1 Flag 1      | A         | PA_13      |
-| C1_FLG2        | SHARC-FX Core 1 Flag 2      | B         | PB_03      |
-| C1_FLG3        | SHARC-FX Core 1 Flag 3      | B         | PB_02      |
-| CNT0_DG        | CNT0 Count Down and Gate    | B         | PB_05      |
-| CNT0_UD        | CNT0 Count up and Direction | B         | PB_03      |
-| CNT0_ZM        | CNT0 Zero Marker            | B         | PB_04      |
-| DAI0_PIN01     | DAI0 Pin 1                  | Not Muxed | DAI0_PIN01 |
-| DAI0_PIN02     | DAI0 Pin 2                  | Not Muxed | DAI0_PIN02 |
-| DAI0_PIN03     | DAI0 Pin 3                  | Not Muxed | DAI0_PIN03 |
-| DAI0_PIN04     | DAI0 Pin 4                  | Not Muxed | DAI0_PIN04 |
-| DAI0_PIN05     | DAI0 Pin 5                  | Not Muxed | DAI0_PIN05 |
-| DAI0_PIN06     | DAI0 Pin 6                  | Not Muxed | DAI0_PIN06 |
-| DAI0_PIN07     | DAI0 Pin 7                  | Not Muxed | DAI0_PIN07 |
-| DAI0_PIN08     | DAI0 Pin 8                  | Not Muxed | DAI0_PIN08 |
-| DAI0_PIN09     | DAI0 Pin 9                  | Not Muxed | DAI0_PIN09 |
-| DAI0_PIN10     | DAI0 Pin 10                 | Not Muxed | DAI0_PIN10 |
-| DAI0_PIN11     | DAI0 Pin 11                 | Not Muxed | DAI0_PIN11 |
-| DAI0_PIN12     | DAI0 Pin 12                 | Not Muxed | DAI0_PIN12 |
-| DAI0_PIN19     | DAI0 Pin 19                 | Not Muxed | DAI0_PIN19 |
-| DAI0_PIN20     | DAI0 Pin 20                 | Not Muxed | DAI0_PIN20 |
-| DAI1_PIN01     | DAI1 Pin 1                  | Not Muxed | DAI1_PIN01 |
-| DAI1_PIN02     | DAI1 Pin 2                  | Not Muxed | DAI1_PIN02 |
-| DAI1_PIN03     | DAI1 Pin 3                  | Not Muxed | DAI1_PIN03 |
-| DAI1_PIN04     | DAI1 Pin 4                  | Not Muxed | DAI1_PIN04 |
-| DAI1_PIN05     | DAI1 Pin 5                  | Not Muxed | DAI1_PIN05 |
-| DAI1_PIN06     | DAI1 Pin 6                  | Not Muxed | DAI1_PIN06 |
-| DAI1_PIN07     | DAI1 Pin 7                  | Not Muxed | DAI1_PIN07 |
-| DAI1_PIN08     | DAI1 Pin 8                  | Not Muxed | DAI1_PIN08 |
-| DAI1_PIN09     | DAI1 Pin 9                  | Not Muxed | DAI1_PIN09 |
-| DAI1_PIN10     | DAI1 Pin 10                 | Not Muxed | DAI1_PIN10 |
-| DAI1_PIN11     | DAI1 Pin 11                 | Not Muxed | DAI1_PIN11 |
-| DAI1_PIN12     | DAI1 Pin 12                 | Not Muxed | DAI1_PIN12 |
-| DAI1_PIN19     | DAI1 Pin 19                 | Not Muxed | DAI1_PIN19 |
-| DAI1_PIN20     | DAI1 Pin 20                 | Not Muxed | DAI1_PIN20 |
-| DMC0_A00       | DMC0Address 0               | Not Muxed | DMC0_A00   |
+| SignalName 1 | Description | Port | PinName |
+| - | - | - | - |
+| C1_FLG0 | SHARC-FX Core 1 Flag 0 | A | PA_12 |
+| C1_FLG1 | SHARC-FX Core 1 Flag 1 | A | PA_13 |
+| C1_FLG2 | SHARC-FX Core 1 Flag 2 | B | PB_03 |
+| C1_FLG3 | SHARC-FX Core 1 Flag 3 | B | PB_02 |
+| CNT0_DG | CNT0 Count Down and Gate | B | PB_05 |
+| CNT0_UD | CNT0 Count up and Direction | B | PB_03 |
+| CNT0_ZM | CNT0 Zero Marker | B | PB_04 |
+| DAI0_PIN01 | DAI0 Pin 1 | Not Muxed | DAI0_PIN01 |
+| DAI0_PIN02 | DAI0 Pin 2 | Not Muxed | DAI0_PIN02 |
+| DAI0_PIN03 | DAI0 Pin 3 | Not Muxed | DAI0_PIN03 |
+| DAI0_PIN04 | DAI0 Pin 4 | Not Muxed | DAI0_PIN04 |
+| DAI0_PIN05 | DAI0 Pin 5 | Not Muxed | DAI0_PIN05 |
+| DAI0_PIN06 | DAI0 Pin 6 | Not Muxed | DAI0_PIN06 |
+| DAI0_PIN07 | DAI0 Pin 7 | Not Muxed | DAI0_PIN07 |
+| DAI0_PIN08 | DAI0 Pin 8 | Not Muxed | DAI0_PIN08 |
+| DAI0_PIN09 | DAI0 Pin 9 | Not Muxed | DAI0_PIN09 |
+| DAI0_PIN10 | DAI0 Pin 10 | Not Muxed | DAI0_PIN10 |
+| DAI0_PIN11 | DAI0 Pin 11 | Not Muxed | DAI0_PIN11 |
+| DAI0_PIN12 | DAI0 Pin 12 | Not Muxed | DAI0_PIN12 |
+| DAI0_PIN19 | DAI0 Pin 19 | Not Muxed | DAI0_PIN19 |
+| DAI0_PIN20 | DAI0 Pin 20 | Not Muxed | DAI0_PIN20 |
+| DAI1_PIN01 | DAI1 Pin 1 | Not Muxed | DAI1_PIN01 |
+| DAI1_PIN02 | DAI1 Pin 2 | Not Muxed | DAI1_PIN02 |
+| DAI1_PIN03 | DAI1 Pin 3 | Not Muxed | DAI1_PIN03 |
+| DAI1_PIN04 | DAI1 Pin 4 | Not Muxed | DAI1_PIN04 |
+| DAI1_PIN05 | DAI1 Pin 5 | Not Muxed | DAI1_PIN05 |
+| DAI1_PIN06 | DAI1 Pin 6 | Not Muxed | DAI1_PIN06 |
+| DAI1_PIN07 | DAI1 Pin 7 | Not Muxed | DAI1_PIN07 |
+| DAI1_PIN08 | DAI1 Pin 8 | Not Muxed | DAI1_PIN08 |
+| DAI1_PIN09 | DAI1 Pin 9 | Not Muxed | DAI1_PIN09 |
+| DAI1_PIN10 | DAI1 Pin 10 | Not Muxed | DAI1_PIN10 |
+| DAI1_PIN11 | DAI1 Pin 11 | Not Muxed | DAI1_PIN11 |
+| DAI1_PIN12 | DAI1 Pin 12 | Not Muxed | DAI1_PIN12 |
+| DAI1_PIN19 | DAI1 Pin 19 | Not Muxed | DAI1_PIN19 |
+| DAI1_PIN20 | DAI1 Pin 20 | Not Muxed | DAI1_PIN20 |
+| DMC0_A00 | DMC0Address 0 | Not Muxed | DMC0_A00 |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 Table 17. ADSP-21834/21835 400-Ball LPC BGA Signal Mapping (Continued)
 
-| SignalName 1   | Description                                  | Port      | PinName    |
-|----------------|----------------------------------------------|-----------|------------|
-| DMC0_A01       | DMC0Address 1                                | Not Muxed | DMC0_A01   |
-| DMC0_A02       | DMC0Address 2                                | Not Muxed | DMC0_A02   |
-| DMC0_A03       | DMC0Address 3                                | Not Muxed | DMC0_A03   |
-| DMC0_A04       | DMC0Address 4                                | Not Muxed | DMC0_A04   |
-| DMC0_A05       | DMC0Address 5                                | Not Muxed | DMC0_A05   |
-| DMC0_A06       | DMC0Address 6                                | Not Muxed | DMC0_A06   |
-| DMC0_A07       | DMC0Address 7                                | Not Muxed | DMC0_A07   |
-| DMC0_A08       | DMC0Address 8                                | Not Muxed | DMC0_A08   |
-| DMC0_A09       | DMC0Address 9                                | Not Muxed | DMC0_A09   |
-| DMC0_A10       | DMC0Address 10                               | Not Muxed | DMC0_A10   |
-| DMC0_A11       | DMC0Address 11                               | Not Muxed | DMC0_A11   |
-| DMC0_A12       | DMC0Address 12                               | Not Muxed | DMC0_A12   |
-| DMC0_A13       | DMC0Address 13                               | Not Muxed | DMC0_A13   |
-| DMC0_A14       | DMC0Address 14                               | Not Muxed | DMC0_A14   |
-| DMC0_A15       | DMC0Address 15                               | Not Muxed | DMC0_A15   |
-| DMC0_BA0       | DMC0Bank Address Input 0                     | Not Muxed | DMC0_BA0   |
-| DMC0_BA1       | DMC0Bank Address Input 1                     | Not Muxed | DMC0_BA1   |
-| DMC0_BA2       | DMC0Bank Address Input 2                     | Not Muxed | DMC0_BA2   |
-| DMC0_CAS       | DMC0Column Address Strobe                    | Not Muxed | DMC0_CAS   |
-| DMC0_CK        | DMC0Clock                                    | Not Muxed | DMC0_CK    |
-| DMC0_CKE       | DMC0Clock Enable                             | Not Muxed | DMC0_CKE   |
-| DMC0_CS0       | DMC0Chip Select 0                            | Not Muxed | DMC0_CS0   |
-| DMC0_DQ00      | DMC0Data 0                                   | Not Muxed | DMC0_DQ00  |
-| DMC0_DQ01      | DMC0Data 1                                   | Not Muxed | DMC0_DQ01  |
-| DMC0_DQ02      | DMC0Data 2                                   | Not Muxed | DMC0_DQ02  |
-| DMC0_DQ03      | DMC0Data 3                                   | Not Muxed | DMC0_DQ03  |
-| DMC0_DQ04      | DMC0Data 4                                   | Not Muxed | DMC0_DQ04  |
-| DMC0_DQ05      | DMC0Data 5                                   | Not Muxed | DMC0_DQ05  |
-| DMC0_DQ06      | DMC0Data 6                                   | Not Muxed | DMC0_DQ06  |
-| DMC0_DQ07      | DMC0Data 7                                   | Not Muxed | DMC0_DQ07  |
-| DMC0_DQ08      | DMC0Data 8                                   | Not Muxed | DMC0_DQ08  |
-| DMC0_DQ09      | DMC0Data 9                                   | Not Muxed | DMC0_DQ09  |
-| DMC0_DQ10      | DMC0Data 10                                  | Not Muxed | DMC0_DQ10  |
-| DMC0_DQ11      | DMC0Data 11                                  | Not Muxed | DMC0_DQ11  |
-| DMC0_DQ12      | DMC0Data 12                                  | Not Muxed | DMC0_DQ12  |
-| DMC0_DQ13      | DMC0Data 13                                  | Not Muxed | DMC0_DQ13  |
-| DMC0_DQ14      | DMC0Data 14                                  | Not Muxed | DMC0_DQ14  |
-| DMC0_DQ15      | DMC0Data 15                                  | Not Muxed | DMC0_DQ15  |
-| DMC0_LDM       | DMC0Data Mask for Lower Byte                 | Not Muxed | DMC0_LDM   |
-| DMC0_LDQS      | DMC0Data Strobe for Lower Byte               | Not Muxed | DMC0_LDQS  |
-| DMC0_ODT       | DMC0On-Die Termination                       | Not Muxed | DMC0_ODT   |
-| DMC0_RAS       | DMC0RowAddress Strobe                        | Not Muxed | DMC0_RAS   |
-| DMC0_RESET     | DMC0Reset                                    | Not Muxed | DMC0_RESET |
-| DMC0_RZQ       | DMC0External Calibration Resistor Connection | Not Muxed | DMC0_RZQ   |
-| DMC0_UDM       | DMC0Data Mask for Upper Byte                 | Not Muxed | DMC0_UDM   |
-| DMC0_UDQS      | DMC0Data Strobe for Upper Byte               | Not Muxed | DMC0_UDQS  |
-| DMC0_VREF1     | DMC0Voltage Reference                        | Not Muxed | DMC0_VREF1 |
+| SignalName 1 | Description | Port | PinName |
+| - | - | - | - |
+| DMC0_A01 | DMC0Address 1 | Not Muxed | DMC0_A01 |
+| DMC0_A02 | DMC0Address 2 | Not Muxed | DMC0_A02 |
+| DMC0_A03 | DMC0Address 3 | Not Muxed | DMC0_A03 |
+| DMC0_A04 | DMC0Address 4 | Not Muxed | DMC0_A04 |
+| DMC0_A05 | DMC0Address 5 | Not Muxed | DMC0_A05 |
+| DMC0_A06 | DMC0Address 6 | Not Muxed | DMC0_A06 |
+| DMC0_A07 | DMC0Address 7 | Not Muxed | DMC0_A07 |
+| DMC0_A08 | DMC0Address 8 | Not Muxed | DMC0_A08 |
+| DMC0_A09 | DMC0Address 9 | Not Muxed | DMC0_A09 |
+| DMC0_A10 | DMC0Address 10 | Not Muxed | DMC0_A10 |
+| DMC0_A11 | DMC0Address 11 | Not Muxed | DMC0_A11 |
+| DMC0_A12 | DMC0Address 12 | Not Muxed | DMC0_A12 |
+| DMC0_A13 | DMC0Address 13 | Not Muxed | DMC0_A13 |
+| DMC0_A14 | DMC0Address 14 | Not Muxed | DMC0_A14 |
+| DMC0_A15 | DMC0Address 15 | Not Muxed | DMC0_A15 |
+| DMC0_BA0 | DMC0Bank Address Input 0 | Not Muxed | DMC0_BA0 |
+| DMC0_BA1 | DMC0Bank Address Input 1 | Not Muxed | DMC0_BA1 |
+| DMC0_BA2 | DMC0Bank Address Input 2 | Not Muxed | DMC0_BA2 |
+| DMC0_CAS | DMC0Column Address Strobe | Not Muxed | DMC0_CAS |
+| DMC0_CK | DMC0Clock | Not Muxed | DMC0_CK |
+| DMC0_CKE | DMC0Clock Enable | Not Muxed | DMC0_CKE |
+| DMC0_CS0 | DMC0Chip Select 0 | Not Muxed | DMC0_CS0 |
+| DMC0_DQ00 | DMC0Data 0 | Not Muxed | DMC0_DQ00 |
+| DMC0_DQ01 | DMC0Data 1 | Not Muxed | DMC0_DQ01 |
+| DMC0_DQ02 | DMC0Data 2 | Not Muxed | DMC0_DQ02 |
+| DMC0_DQ03 | DMC0Data 3 | Not Muxed | DMC0_DQ03 |
+| DMC0_DQ04 | DMC0Data 4 | Not Muxed | DMC0_DQ04 |
+| DMC0_DQ05 | DMC0Data 5 | Not Muxed | DMC0_DQ05 |
+| DMC0_DQ06 | DMC0Data 6 | Not Muxed | DMC0_DQ06 |
+| DMC0_DQ07 | DMC0Data 7 | Not Muxed | DMC0_DQ07 |
+| DMC0_DQ08 | DMC0Data 8 | Not Muxed | DMC0_DQ08 |
+| DMC0_DQ09 | DMC0Data 9 | Not Muxed | DMC0_DQ09 |
+| DMC0_DQ10 | DMC0Data 10 | Not Muxed | DMC0_DQ10 |
+| DMC0_DQ11 | DMC0Data 11 | Not Muxed | DMC0_DQ11 |
+| DMC0_DQ12 | DMC0Data 12 | Not Muxed | DMC0_DQ12 |
+| DMC0_DQ13 | DMC0Data 13 | Not Muxed | DMC0_DQ13 |
+| DMC0_DQ14 | DMC0Data 14 | Not Muxed | DMC0_DQ14 |
+| DMC0_DQ15 | DMC0Data 15 | Not Muxed | DMC0_DQ15 |
+| DMC0_LDM | DMC0Data Mask for Lower Byte | Not Muxed | DMC0_LDM |
+| DMC0_LDQS | DMC0Data Strobe for Lower Byte | Not Muxed | DMC0_LDQS |
+| DMC0_ODT | DMC0On-Die Termination | Not Muxed | DMC0_ODT |
+| DMC0_RAS | DMC0RowAddress Strobe | Not Muxed | DMC0_RAS |
+| DMC0_RESET | DMC0Reset | Not Muxed | DMC0_RESET |
+| DMC0_RZQ | DMC0External Calibration Resistor Connection | Not Muxed | DMC0_RZQ |
+| DMC0_UDM | DMC0Data Mask for Upper Byte | Not Muxed | DMC0_UDM |
+| DMC0_UDQS | DMC0Data Strobe for Upper Byte | Not Muxed | DMC0_UDQS |
+| DMC0_VREF1 | DMC0Voltage Reference | Not Muxed | DMC0_VREF1 |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 Table 17. ADSP-21834/21835 400-Ball LPC BGA Signal Mapping (Continued)
 
-| SignalName 1      | Description                            | Port      | PinName     |
-|-------------------|----------------------------------------|-----------|-------------|
-| DMC0_WE           | DMC0Write Enable                       | Not Muxed | DMC0_WE     |
-| FRACNPLL_FLOCK    | FRACNPLL Lock                          | A         | PA_05       |
-| FRACNPLL_PTP_CLK  | FRACNPLL PTP Reference Clock           | A         | PA_15       |
-| HADC0_EOC_DOUT    | HADC0 HADC End of Conversion           | A         | PA_11       |
-| HADC0_VIN0        | HADC0 Analog Input at Channel 0        | Not Muxed | HADC0_VIN0  |
-| HADC0_VIN1        | HADC0 Analog Input at Channel 1        | Not Muxed | HADC0_VIN1  |
-| HADC0_VIN2        | HADC0 Analog Input at Channel 2        | Not Muxed | HADC0_VIN2  |
-| HADC0_VIN3        | HADC0 Analog Input at Channel 3        | Not Muxed | HADC0_VIN3  |
-| HADC0_VREFN       | HADC0 Ground Reference for ADC         | Not Muxed | HADC0_VREFN |
-| HADC0_VREFP       | HADC0 External Reference for ADC       | Not Muxed | HADC0_VREFP |
-| JTG_TCK           | JTAG Clock                             | Not Muxed | JTG_TCK     |
-| JTG_TDI           | JTAG Serial Data In                    | Not Muxed | JTG_TDI     |
-| JTG_TDO           | JTAG Serial Data Out                   | Not Muxed | JTG_TDO     |
-| JTG_TMS           | JTAG Mode Select                       | Not Muxed | JTG_TMS     |
-| JTG_TRST          | JTAG Reset                             | Not Muxed | JTG_TRST    |
-| LP0_ACK           | LP0 Acknowledge                        | B         | PB_04       |
-| LP0_CLK           | LP0 Clock                              | B         | PB_06       |
-| LP0_D0            | LP0 Data 0                             | B         | PB_07       |
-| LP0_D1            | LP0 Data 1                             | B         | PB_08       |
-| LP0_D2            | LP0 Data 2                             | B         | PB_09       |
-| LP0_D3            | LP0 Data 3                             | B         | PB_10       |
-| LP0_D4            | LP0 Data 4                             | B         | PB_11       |
-| LP0_D5            | LP0 Data 5                             | B         | PB_12       |
-| LP0_D6            | LP0 Data 6                             | B         | PB_13       |
-| LP0_D7            | LP0 Data 7                             | B         | PB_14       |
-| LP1_ACK           | LP1 Acknowledge                        | B         | PB_02       |
-| LP1_CLK           | LP1 Clock                              | C         | PC_07       |
-| LP1_D0            | LP1 Data 0                             | B         | PB_15       |
-| LP1_D1            | LP1 Data 1                             | C         | PC_00       |
-| LP1_D2            | LP1 Data 2                             | C         | PC_01       |
-| LP1_D3            | LP1 Data 3                             | C         | PC_02       |
-| LP1_D4            | LP1 Data 4                             | C         | PC_03       |
-| LP1_D5            | LP1 Data 5                             | C         | PC_04       |
-| LP1_D6            | LP1 Data 6                             | C         | PC_05       |
-| LP1_D7            | LP1 Data 7                             | C         | PC_06       |
-| MLB0_CLK          | MLB0 Single-Ended Clock                | B         | PB_02       |
-| MLB0_DAT          | MLB0 Single-Ended Data                 | B         | PB_00       |
-| MLB0_SIG          | MLB0 Single-Ended Signal               | B         | PB_01       |
-| PWM0_AH           | PWM0Channel A High Side                | A         | PA_00       |
-| PWM0_AL           | PWM0Channel A Low Side                 | A         | PA_01       |
-| PWM0_BH           | PWM0Channel B High Side                | A         | PA_04       |
-| PWM0_BL           | PWM0Channel B Low Side                 | B         | PB_06       |
-| PWM0_CH           | PWM0Channel C High Side                | B         | PB_10       |
-| PWM0_CL           | PWM0Channel C Low Side                 | B         | PB_11       |
-| PWM0_DH           | PWM0Channel DHigh Side                 | B         | PB_12       |
-| PWM0_DL PWM0_SYNC | PWM0Channel DLowSide PWM0PWMTMRGrouped | B C       | PB_14 PC_04 |
-| PWM0_TRIP0        | PWM0Shutdown Input 0                   | C         | PC_06       |
+| SignalName 1 | Description | Port | PinName |
+| - | - | - | - |
+| DMC0_WE | DMC0Write Enable | Not Muxed | DMC0_WE |
+| FRACNPLL_FLOCK | FRACNPLL Lock | A | PA_05 |
+| FRACNPLL_PTP_CLK | FRACNPLL PTP Reference Clock | A | PA_15 |
+| HADC0_EOC_DOUT | HADC0 HADC End of Conversion | A | PA_11 |
+| HADC0_VIN0 | HADC0 Analog Input at Channel 0 | Not Muxed | HADC0_VIN0 |
+| HADC0_VIN1 | HADC0 Analog Input at Channel 1 | Not Muxed | HADC0_VIN1 |
+| HADC0_VIN2 | HADC0 Analog Input at Channel 2 | Not Muxed | HADC0_VIN2 |
+| HADC0_VIN3 | HADC0 Analog Input at Channel 3 | Not Muxed | HADC0_VIN3 |
+| HADC0_VREFN | HADC0 Ground Reference for ADC | Not Muxed | HADC0_VREFN |
+| HADC0_VREFP | HADC0 External Reference for ADC | Not Muxed | HADC0_VREFP |
+| JTG_TCK | JTAG Clock | Not Muxed | JTG_TCK |
+| JTG_TDI | JTAG Serial Data In | Not Muxed | JTG_TDI |
+| JTG_TDO | JTAG Serial Data Out | Not Muxed | JTG_TDO |
+| JTG_TMS | JTAG Mode Select | Not Muxed | JTG_TMS |
+| JTG_TRST | JTAG Reset | Not Muxed | JTG_TRST |
+| LP0_ACK | LP0 Acknowledge | B | PB_04 |
+| LP0_CLK | LP0 Clock | B | PB_06 |
+| LP0_D0 | LP0 Data 0 | B | PB_07 |
+| LP0_D1 | LP0 Data 1 | B | PB_08 |
+| LP0_D2 | LP0 Data 2 | B | PB_09 |
+| LP0_D3 | LP0 Data 3 | B | PB_10 |
+| LP0_D4 | LP0 Data 4 | B | PB_11 |
+| LP0_D5 | LP0 Data 5 | B | PB_12 |
+| LP0_D6 | LP0 Data 6 | B | PB_13 |
+| LP0_D7 | LP0 Data 7 | B | PB_14 |
+| LP1_ACK | LP1 Acknowledge | B | PB_02 |
+| LP1_CLK | LP1 Clock | C | PC_07 |
+| LP1_D0 | LP1 Data 0 | B | PB_15 |
+| LP1_D1 | LP1 Data 1 | C | PC_00 |
+| LP1_D2 | LP1 Data 2 | C | PC_01 |
+| LP1_D3 | LP1 Data 3 | C | PC_02 |
+| LP1_D4 | LP1 Data 4 | C | PC_03 |
+| LP1_D5 | LP1 Data 5 | C | PC_04 |
+| LP1_D6 | LP1 Data 6 | C | PC_05 |
+| LP1_D7 | LP1 Data 7 | C | PC_06 |
+| MLB0_CLK | MLB0 Single-Ended Clock | B | PB_02 |
+| MLB0_DAT | MLB0 Single-Ended Data | B | PB_00 |
+| MLB0_SIG | MLB0 Single-Ended Signal | B | PB_01 |
+| PWM0_AH | PWM0Channel A High Side | A | PA_00 |
+| PWM0_AL | PWM0Channel A Low Side | A | PA_01 |
+| PWM0_BH | PWM0Channel B High Side | A | PA_04 |
+| PWM0_BL | PWM0Channel B Low Side | B | PB_06 |
+| PWM0_CH | PWM0Channel C High Side | B | PB_10 |
+| PWM0_CL | PWM0Channel C Low Side | B | PB_11 |
+| PWM0_DH | PWM0Channel DHigh Side | B | PB_12 |
+| PWM0_DL PWM0_SYNC | PWM0Channel DLowSide PWM0PWMTMRGrouped | B C | PB_14 PC_04 |
+| PWM0_TRIP0 | PWM0Shutdown Input 0 | C | PC_06 |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 Table 17. ADSP-21834/21835 400-Ball LPC BGA Signal Mapping (Continued)
 
-| SignalName 1   | Description                      | Port      | PinName      |
-|----------------|----------------------------------|-----------|--------------|
-| SPI0_CLK       | SPI0 Clock                       | A         | PA_06        |
-| SPI0_MISO      | SPI0 Master In, Slave Out        | A         | PA_07        |
-| SPI0_MOSI      | SPI0 Master Out, Slave In        | A         | PA_08        |
-| SPI0_RDY       | SPI0 Ready                       | B         | PB_11        |
-| SPI0_SEL1      | SPI0 Slave Select Output 1       | A         | PA_09        |
-| SPI0_SEL2      | SPI0 Slave Select Output 2       | B         | PB_05        |
-| SPI0_SEL3      | SPI0 Slave Select Output 3       | B         | PB_14        |
-| SPI0_SEL4      | SPI0 Slave Select Output 4       | B         | PB_15        |
-| SPI0_SS        | SPI0 Slave Select                | A         | PA_09        |
-| SPI1_CLK       | SPI1 Clock                       | A         | PA_10        |
-| SPI1_D2        | SPI1 Data 2                      | A         | PA_14        |
-| SPI1_D3        | SPI1 Data 3                      | A         | PA_15        |
-| SPI1_MISO      | SPI1 Master In, Slave Out        | A         | PA_11        |
-| SPI1_MOSI      | SPI1 Master Out, Slave In        | A         | PA_12        |
-| SPI1_RDY       | SPI1 Ready                       | C         | PC_06        |
-| SPI1_SEL1      | SPI1 Slave Select Output 1       | A         | PA_13        |
-| SPI1_SEL2      | SPI1 Slave Select Output 2       | B         | PB_10        |
-| SPI1_SEL3      | SPI1 Slave Select Output 3       | B         | PB_13        |
-| SPI1_SEL4      | SPI1 Slave Select Output 4       | C         | PC_00        |
-| SPI1_SEL5      | SPI1 Slave Select Output 5       | B         | PB_06        |
-| SPI1_SEL6      | SPI1 Slave Select Output 6       | C         | PC_02        |
-| SPI1_SEL7      | SPI1 Slave Select Output 7       | B         | PB_08        |
-| SPI1_SS        | SPI1 Slave Select Input          | A         | PA_13        |
-| SPI2_CLK       | SPI2 Clock                       | A         | PA_04        |
-| SPI2_D2        | SPI2 Data 2                      | A         | PA_02        |
-| SPI2_D3        | SPI2 Data 3                      | A         | PA_03        |
-| SPI2_MISO      | SPI2 Master In, Slave Out        | A         | PA_00        |
-| SPI2_MOSI      | SPI2 Master Out, SIave In        | A         | PA_01        |
-| SPI2_RDY       | SPI2 Ready                       | B         | PB_05        |
-| SPI2_SEL1      | SPI2 Slave Select Output 1       | A         | PA_05        |
-| SPI2_SEL2      | SPI2 Slave Select Output 2       | B         | PB_03        |
-| SPI2_SEL3      | SPI2 Slave Select Output 3       | B         | PB_12        |
-| SPI2_SEL4      | SPI2 Slave Select Output 4       | C         | PC_01        |
-| SPI2_SEL5      | SPI2 Slave Select Output 5       | B         | PB_07        |
-| SPI2_SEL6      | SPI2 Slave Select Output 6       | C         | PC_03        |
-| SPI2_SEL7      | SPI2 Slave Select Output 7       | B         | PB_09        |
-| SPI2_SS        | SPI2 Slave Select Input          | A         | PA_05        |
-| SYS_BMODE0     | Boot Mode Control Pin 0          | Not Muxed | SYS_BMODE0   |
-| SYS_BMODE1     | Boot Mode Control Pin 1          | Not Muxed | SYS_BMODE1   |
-| SYS_BMODE2     | Boot Mode Control Pin 2          | Not Muxed | SYS_BMODE2   |
-| SYS_CLKIN0     | Clock/Crystal Input              | Not Muxed | SYS_CLKIN0   |
-| SYS_CLKOUT     | Processor Clock Output           | Not Muxed | SYS_CLKOUT   |
-| SYS_FAULT      | Active-High Fault Output         | C         | PC_07        |
-| SYS_FAULT      | Active-Low Fault Output          | Not Muxed | SYS_FAULT    |
-| SYS_HWRST      | Processor Hardware Reset Control | Not Muxed | SYS_HWRST    |
-| SYS_RESETOUT   | Reset Output                     | Not Muxed | SYS_RESETOUT |
-| TM0_ACI00      | TIMER0 Alternate Capture Input   | A         | PA_07        |
+| SignalName 1 | Description | Port | PinName |
+| - | - | - | - |
+| SPI0_CLK | SPI0 Clock | A | PA_06 |
+| SPI0_MISO | SPI0 Master In, Slave Out | A | PA_07 |
+| SPI0_MOSI | SPI0 Master Out, Slave In | A | PA_08 |
+| SPI0_RDY | SPI0 Ready | B | PB_11 |
+| SPI0_SEL1 | SPI0 Slave Select Output 1 | A | PA_09 |
+| SPI0_SEL2 | SPI0 Slave Select Output 2 | B | PB_05 |
+| SPI0_SEL3 | SPI0 Slave Select Output 3 | B | PB_14 |
+| SPI0_SEL4 | SPI0 Slave Select Output 4 | B | PB_15 |
+| SPI0_SS | SPI0 Slave Select | A | PA_09 |
+| SPI1_CLK | SPI1 Clock | A | PA_10 |
+| SPI1_D2 | SPI1 Data 2 | A | PA_14 |
+| SPI1_D3 | SPI1 Data 3 | A | PA_15 |
+| SPI1_MISO | SPI1 Master In, Slave Out | A | PA_11 |
+| SPI1_MOSI | SPI1 Master Out, Slave In | A | PA_12 |
+| SPI1_RDY | SPI1 Ready | C | PC_06 |
+| SPI1_SEL1 | SPI1 Slave Select Output 1 | A | PA_13 |
+| SPI1_SEL2 | SPI1 Slave Select Output 2 | B | PB_10 |
+| SPI1_SEL3 | SPI1 Slave Select Output 3 | B | PB_13 |
+| SPI1_SEL4 | SPI1 Slave Select Output 4 | C | PC_00 |
+| SPI1_SEL5 | SPI1 Slave Select Output 5 | B | PB_06 |
+| SPI1_SEL6 | SPI1 Slave Select Output 6 | C | PC_02 |
+| SPI1_SEL7 | SPI1 Slave Select Output 7 | B | PB_08 |
+| SPI1_SS | SPI1 Slave Select Input | A | PA_13 |
+| SPI2_CLK | SPI2 Clock | A | PA_04 |
+| SPI2_D2 | SPI2 Data 2 | A | PA_02 |
+| SPI2_D3 | SPI2 Data 3 | A | PA_03 |
+| SPI2_MISO | SPI2 Master In, Slave Out | A | PA_00 |
+| SPI2_MOSI | SPI2 Master Out, SIave In | A | PA_01 |
+| SPI2_RDY | SPI2 Ready | B | PB_05 |
+| SPI2_SEL1 | SPI2 Slave Select Output 1 | A | PA_05 |
+| SPI2_SEL2 | SPI2 Slave Select Output 2 | B | PB_03 |
+| SPI2_SEL3 | SPI2 Slave Select Output 3 | B | PB_12 |
+| SPI2_SEL4 | SPI2 Slave Select Output 4 | C | PC_01 |
+| SPI2_SEL5 | SPI2 Slave Select Output 5 | B | PB_07 |
+| SPI2_SEL6 | SPI2 Slave Select Output 6 | C | PC_03 |
+| SPI2_SEL7 | SPI2 Slave Select Output 7 | B | PB_09 |
+| SPI2_SS | SPI2 Slave Select Input | A | PA_05 |
+| SYS_BMODE0 | Boot Mode Control Pin 0 | Not Muxed | SYS_BMODE0 |
+| SYS_BMODE1 | Boot Mode Control Pin 1 | Not Muxed | SYS_BMODE1 |
+| SYS_BMODE2 | Boot Mode Control Pin 2 | Not Muxed | SYS_BMODE2 |
+| SYS_CLKIN0 | Clock/Crystal Input | Not Muxed | SYS_CLKIN0 |
+| SYS_CLKOUT | Processor Clock Output | Not Muxed | SYS_CLKOUT |
+| SYS_FAULT | Active-High Fault Output | C | PC_07 |
+| SYS_FAULT | Active-Low Fault Output | Not Muxed | SYS_FAULT |
+| SYS_HWRST | Processor Hardware Reset Control | Not Muxed | SYS_HWRST |
+| SYS_RESETOUT | Reset Output | Not Muxed | SYS_RESETOUT |
+| TM0_ACI00 | TIMER0 Alternate Capture Input | A | PA_07 |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 Table 17. ADSP-21834/21835 400-Ball LPC BGA Signal Mapping (Continued)
 
-| SignalName 1       | Description                         | Port   | PinName     |
-|--------------------|-------------------------------------|--------|-------------|
-| TM0_ACI01          | TIMER0 Alternate Capture Input 1    | A      | PA_14       |
-| TM0_ACI02          | TIMER0 Alternate Capture Input 2    | B      | PB_11       |
-| TM0_ACI03          | TIMER0 Alternate Capture Input 3    | B      | PB_00       |
-| TM0_ACI04          | TIMER0 Alternate Capture Input 4    | A      | PA_11       |
-| TM0_ACLK01         | TIMER0 Alternate Clock 1            | A      | PA_06       |
-| TM0_ACLK02         | TIMER0 Alternate Clock 2            | A      | PA_08       |
-| TM0_ACLK03         | TIMER0 Alternate Clock 3            | A      | PA_02       |
-| TM0_ACLK04         | TIMER0 Alternate Clock 4            | B      | PB_02       |
-| TM0_CLK            | TIMER0 Clock                        | B      | PB_01       |
-| TM0_TMR00          | TIMER0 Timer 0                      | A      | PA_10       |
-| TM0_TMR01          | TIMER0 Timer 1                      | A      | PA_12       |
-| TM0_TMR02          | TIMER0 Timer 2                      | A      | PA_13       |
-| TM0_TMR03          | TIMER0 Timer 3                      | B      | PB_03       |
-| TM0_TMR04          | TIMER0 Timer 4                      | B      | PB_04       |
-| TM0_TMR05          | TIMER0 Timer 5                      | B      | PB_05       |
-| TM0_TMR06          | TIMER0 Timer 6                      | B      | PB_08       |
-| TM0_TMR07          | TIMER0 Timer 7                      | B      | PB_09       |
-| TM0_TMR08          | TIMER0 Timer 8                      | C      | PC_05       |
-| TM0_TMR09          | TIMER0 Timer 9                      | C      | PC_07       |
-| TRACE0_CLK         | TRACE0 Trace Clock                  | B      | PB_06       |
-| TRACE0_D0          | TRACE0 Trace Data 0                 | B      | PB_07       |
-| TRACE0_D1          | TRACE0 Trace Data 1                 | B      | PB_08       |
-| TRACE0_D2          | TRACE0 Trace Data 2                 | B      | PB_09       |
-| TRACE0_D3          | TRACE0 Trace Data 3                 | B      | PB_10       |
-| TRACE0_D4          | TRACE0 Trace Data 4                 | C      | PC_00       |
-| TRACE0_D5          | TRACE0 Trace Data 5                 | C      | PC_01       |
-| TRACE0_D6          | TRACE0 Trace Data 6                 | C      | PC_02       |
-| TRACE0_D7          | TRACE0 Trace Data 7                 | C      | PC_03       |
-| TWI0_SCL           | TWI0 Serial Clock                   | A      | PA_10       |
-| TWI0_SDA           | TWI0 Serial Data                    | A      | PA_11       |
-| TWI1_SCL           | TWI1 Serial Clock                   | B      | PB_00       |
-| TWI1_SDA           | TWI1 Serial Data                    | B      | PB_01       |
-| TWI2_SCL           | TWI2 Serial Clock                   | A      | PA_14       |
-| TWI2_SDA           | TWI2 Serial Data                    | A      | PA_15       |
-| TWI3_SCL           | TWI3 Serial Clock                   | A      | PA_02       |
-| TWI3_SDA           | TWI3 Serial Data                    | A      | PA_03       |
-| TWI4_SCL           | TWI4 Serial Clock                   | C      | PC_00       |
-| TWI4_SDA           | TWI4 Serial Data                    | C      | PC_01       |
-| TWI5_SCL           | TWI5 Serial Clock                   | C      | PC_02       |
-| TWI5_SDA           | TWI5 Serial Data                    | C      | PC_03       |
-| UART0_CTS          | UART0 Clear to Send                 | A      | PA_09       |
-| UART0_RTS          | UART0 Request to Send               | A      | PA_08       |
-| UART0_RX           | UART0 Receive                       | A      | PA_07       |
-| UART0_TX           | UART0 Transmit                      | A      | PA_06       |
-| UART1_CTS          | UART1 Clear to Send                 | B      | PB_01       |
-| UART1_RTS UART1_RX | UART1 Request to Send UART1 Receive | B A    | PB_00 PA_14 |
-| UART1_TX           | UART1 Transmit                      | A      | PA_15       |
+| SignalName 1 | Description | Port | PinName |
+| - | - | - | - |
+| TM0_ACI01 | TIMER0 Alternate Capture Input 1 | A | PA_14 |
+| TM0_ACI02 | TIMER0 Alternate Capture Input 2 | B | PB_11 |
+| TM0_ACI03 | TIMER0 Alternate Capture Input 3 | B | PB_00 |
+| TM0_ACI04 | TIMER0 Alternate Capture Input 4 | A | PA_11 |
+| TM0_ACLK01 | TIMER0 Alternate Clock 1 | A | PA_06 |
+| TM0_ACLK02 | TIMER0 Alternate Clock 2 | A | PA_08 |
+| TM0_ACLK03 | TIMER0 Alternate Clock 3 | A | PA_02 |
+| TM0_ACLK04 | TIMER0 Alternate Clock 4 | B | PB_02 |
+| TM0_CLK | TIMER0 Clock | B | PB_01 |
+| TM0_TMR00 | TIMER0 Timer 0 | A | PA_10 |
+| TM0_TMR01 | TIMER0 Timer 1 | A | PA_12 |
+| TM0_TMR02 | TIMER0 Timer 2 | A | PA_13 |
+| TM0_TMR03 | TIMER0 Timer 3 | B | PB_03 |
+| TM0_TMR04 | TIMER0 Timer 4 | B | PB_04 |
+| TM0_TMR05 | TIMER0 Timer 5 | B | PB_05 |
+| TM0_TMR06 | TIMER0 Timer 6 | B | PB_08 |
+| TM0_TMR07 | TIMER0 Timer 7 | B | PB_09 |
+| TM0_TMR08 | TIMER0 Timer 8 | C | PC_05 |
+| TM0_TMR09 | TIMER0 Timer 9 | C | PC_07 |
+| TRACE0_CLK | TRACE0 Trace Clock | B | PB_06 |
+| TRACE0_D0 | TRACE0 Trace Data 0 | B | PB_07 |
+| TRACE0_D1 | TRACE0 Trace Data 1 | B | PB_08 |
+| TRACE0_D2 | TRACE0 Trace Data 2 | B | PB_09 |
+| TRACE0_D3 | TRACE0 Trace Data 3 | B | PB_10 |
+| TRACE0_D4 | TRACE0 Trace Data 4 | C | PC_00 |
+| TRACE0_D5 | TRACE0 Trace Data 5 | C | PC_01 |
+| TRACE0_D6 | TRACE0 Trace Data 6 | C | PC_02 |
+| TRACE0_D7 | TRACE0 Trace Data 7 | C | PC_03 |
+| TWI0_SCL | TWI0 Serial Clock | A | PA_10 |
+| TWI0_SDA | TWI0 Serial Data | A | PA_11 |
+| TWI1_SCL | TWI1 Serial Clock | B | PB_00 |
+| TWI1_SDA | TWI1 Serial Data | B | PB_01 |
+| TWI2_SCL | TWI2 Serial Clock | A | PA_14 |
+| TWI2_SDA | TWI2 Serial Data | A | PA_15 |
+| TWI3_SCL | TWI3 Serial Clock | A | PA_02 |
+| TWI3_SDA | TWI3 Serial Data | A | PA_03 |
+| TWI4_SCL | TWI4 Serial Clock | C | PC_00 |
+| TWI4_SDA | TWI4 Serial Data | C | PC_01 |
+| TWI5_SCL | TWI5 Serial Clock | C | PC_02 |
+| TWI5_SDA | TWI5 Serial Data | C | PC_03 |
+| UART0_CTS | UART0 Clear to Send | A | PA_09 |
+| UART0_RTS | UART0 Request to Send | A | PA_08 |
+| UART0_RX | UART0 Receive | A | PA_07 |
+| UART0_TX | UART0 Transmit | A | PA_06 |
+| UART1_CTS | UART1 Clear to Send | B | PB_01 |
+| UART1_RTS UART1_RX | UART1 Request to Send UART1 Receive | B A | PB_00 PA_14 |
+| UART1_TX | UART1 Transmit | A | PA_15 |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 Table 17. ADSP-21834/21835 400-Ball LPC BGA Signal Mapping (Continued)
 
-| SignalName 1   | Description                | Port   | PinName   |
-|----------------|----------------------------|--------|-----------|
-| UART2_CTS      | UART2 Clear to Send        | B      | PB_14     |
-| UART2_RTS      | UART2 Request to Send      | B      | PB_13     |
-| UART2_RX       | UART2 Receive              | B      | PB_11     |
-| UART2_TX       | UART2 Transmit             | B      | PB_12     |
-| xSPI_CLK       | xSPI Clock                 | A      | PA_04     |
-| xSPI_D2        | xSPI Data 2                | A      | PA_02     |
-| xSPI_D3        | xSPI Data 3                | A      | PA_03     |
-| xSPI_D4        | xSPI Data 4                | A      | PA_06     |
-| xSPI_D5        | xSPI Data 5                | A      | PA_07     |
-| xSPI_D6        | xSPI Data 6                | A      | PA_08     |
-| xSPI_D7        | xSPI Data 7                | A      | PA_09     |
-| xSPI_DQS_RWDS  | xSPI Data Strobe           | B      | PB_13     |
-| xSPI_MISO      | xSPI Master In, Slave Out  | A      | PA_00     |
-| xSPI_MOSI      | xSPI Master Out, SIave In  | A      | PA_01     |
-| xSPI_SEL1      | xSPI Slave Select Output 1 | A      | PA_05     |
-| xSPI_SEL2      | xSPI Slave Select Output 2 | C      | PC_04     |
-| xSPI_SEL3      | xSPI Slave Select Output 3 | C      | PC_05     |
+| SignalName 1 | Description | Port | PinName |
+| - | - | - | - |
+| UART2_CTS | UART2 Clear to Send | B | PB_14 |
+| UART2_RTS | UART2 Request to Send | B | PB_13 |
+| UART2_RX | UART2 Receive | B | PB_11 |
+| UART2_TX | UART2 Transmit | B | PB_12 |
+| xSPI_CLK | xSPI Clock | A | PA_04 |
+| xSPI_D2 | xSPI Data 2 | A | PA_02 |
+| xSPI_D3 | xSPI Data 3 | A | PA_03 |
+| xSPI_D4 | xSPI Data 4 | A | PA_06 |
+| xSPI_D5 | xSPI Data 5 | A | PA_07 |
+| xSPI_D6 | xSPI Data 6 | A | PA_08 |
+| xSPI_D7 | xSPI Data 7 | A | PA_09 |
+| xSPI_DQS_RWDS | xSPI Data Strobe | B | PB_13 |
+| xSPI_MISO | xSPI Master In, Slave Out | A | PA_00 |
+| xSPI_MOSI | xSPI Master Out, SIave In | A | PA_01 |
+| xSPI_SEL1 | xSPI Slave Select Output 1 | A | PA_05 |
+| xSPI_SEL2 | xSPI Slave Select Output 2 | C | PC_04 |
+| xSPI_SEL3 | xSPI Slave Select Output 3 | C | PC_05 |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
@@ -2034,45 +2034,45 @@ Table 18 through Table 20 identify the pin functions that are multiplexed on the
 
 Table 18. ADSP-21834/21835 Signal Multiplexing for Port A 1
 
-| SignalName   | Multiplexed Function 0   | Multiplexed Function 1   | Multiplexed Function 2   | Multiplexed Function 3   | Multiplexed Function Input Tap   |
-|--------------|--------------------------|--------------------------|--------------------------|--------------------------|----------------------------------|
-| PA_00        | SPI2_MISO                | xSPI_MISO                | PWM0_AH                  |                          |                                  |
-| PA_01        | SPI2_MOSI                | xSPI_MOSI                | PWM0_AL                  |                          |                                  |
-| PA_02        | SPI2_D2                  | xSPI_D2                  | TWI3_SCL                 |                          | TM0_ACLK03                       |
-| PA_03        | SPI2_D3                  | xSPI_D3                  | TWI3_SDA                 |                          |                                  |
-| PA_04        | SPI2_CLK                 | xSPI_CLK                 | PWM0_BH                  |                          |                                  |
-| PA_05        | SPI2_SEL1                | xSPI_SEL1                | FRACNPLL_FLOCK           |                          | SPI2_SS                          |
-| PA_06        | SPI0_CLK                 | UART0_TX                 | xSPI_D4                  |                          | TM0_ACLK01                       |
-| PA_07        | SPI0_MISO                | UART0_RX                 | xSPI_D5                  |                          | TM0_ACI00                        |
-| PA_08        | SPI0_MOSI                | UART0_RTS                | xSPI_D6                  |                          | TM0_ACLK02                       |
-| PA_09        | SPI0_SEL1                | UART0_CTS                | xSPI_D7                  |                          | SPI0_SS                          |
-| PA_10        | TWI0_SCL                 | SPI1_CLK                 | TM0_TMR00                |                          |                                  |
-| PA_11        | TWI0_SDA                 | SPI1_MISO                | HADC0_EOC_OUT            |                          | TM0_ACI04                        |
-| PA_12        | C1_FLG0                  | SPI1_MOSI                | TM0_TMR01                |                          |                                  |
-| PA_13        | C1_FLG1                  | SPI1_SEL1                | TM0_TMR02                |                          | SPI1_SS                          |
-| PA_14        | TWI2_SCL                 | SPI1_D2                  | UART1_RX                 |                          | TM0_ACI01                        |
-| PA_15        | TWI2_SDA                 | SPI1_D3                  | UART1_TX                 |                          | FRACNPLL_PTP_CLK                 |
+| SignalName | Multiplexed Function 0 | Multiplexed Function 1 | Multiplexed Function 2 | Multiplexed Function 3 | Multiplexed Function Input Tap |
+| - | - | - | - | - | - |
+| PA_00 | SPI2_MISO | xSPI_MISO | PWM0_AH |  |  |
+| PA_01 | SPI2_MOSI | xSPI_MOSI | PWM0_AL |  |  |
+| PA_02 | SPI2_D2 | xSPI_D2 | TWI3_SCL |  | TM0_ACLK03 |
+| PA_03 | SPI2_D3 | xSPI_D3 | TWI3_SDA |  |  |
+| PA_04 | SPI2_CLK | xSPI_CLK | PWM0_BH |  |  |
+| PA_05 | SPI2_SEL1 | xSPI_SEL1 | FRACNPLL_FLOCK |  | SPI2_SS |
+| PA_06 | SPI0_CLK | UART0_TX | xSPI_D4 |  | TM0_ACLK01 |
+| PA_07 | SPI0_MISO | UART0_RX | xSPI_D5 |  | TM0_ACI00 |
+| PA_08 | SPI0_MOSI | UART0_RTS | xSPI_D6 |  | TM0_ACLK02 |
+| PA_09 | SPI0_SEL1 | UART0_CTS | xSPI_D7 |  | SPI0_SS |
+| PA_10 | TWI0_SCL | SPI1_CLK | TM0_TMR00 |  |  |
+| PA_11 | TWI0_SDA | SPI1_MISO | HADC0_EOC_OUT |  | TM0_ACI04 |
+| PA_12 | C1_FLG0 | SPI1_MOSI | TM0_TMR01 |  |  |
+| PA_13 | C1_FLG1 | SPI1_SEL1 | TM0_TMR02 |  | SPI1_SS |
+| PA_14 | TWI2_SCL | SPI1_D2 | UART1_RX |  | TM0_ACI01 |
+| PA_15 | TWI2_SDA | SPI1_D3 | UART1_TX |  | FRACNPLL_PTP_CLK |
 
 Table 19. ADSP-21834/21835 Signal Multiplexing for Port B 1
 
-| SignalName   | Multiplexed Function 0   | Multiplexed Function 1   | Multiplexed Function 2   | Multiplexed Function 3   | Multiplexed Function Input Tap   |
-|--------------|--------------------------|--------------------------|--------------------------|--------------------------|----------------------------------|
-| PB_00        | MLB0_DAT                 | TWI1_SCL                 | UART1_RTS                |                          | TM0_ACI03                        |
-| PB_01        | MLB0_SIG                 | TWI1_SDA                 | UART1_CTS                |                          | TM0_CLK                          |
-| PB_02        | MLB0_CLK                 | C1_FLG3                  | LP1_ACK                  |                          | TM0_ACLK04                       |
-| PB_03        | TM0_TMR03                | C1_FLG2                  | SPI2_SEL2                |                          | CNT0_UD                          |
-| PB_04        | TM0_TMR04                | SPI1_RDY                 | LP0_ACK                  |                          | CNT0_ZM                          |
-| PB_05        | TM0_TMR05                | SPI2_RDY                 | SPI0_SEL2                |                          | CNT0_DG                          |
-| PB_06        | LP0_CLK                  | SPI1_SEL5                | PWM0_BL                  | TRACE0_CLK               |                                  |
-| PB_07        | LP0_D0                   | SPI2_SEL5                |                          | TRACE0_D0                |                                  |
-| PB_08        | LP0_D1                   | SPI1_SEL7                | TM0_TMR06                | TRACE0_D1                |                                  |
-| PB_09        | LP0_D2                   | SPI2_SEL7                | TM0_TMR07                | TRACE0_D2                |                                  |
-| PB_10        | LP0_D3                   | SPI1_SEL2                | PWM0_CH                  | TRACE0_D3                |                                  |
-| PB_11        | LP0_D4                   | SPI0_RDY                 | PWM0_CL                  | UART2_RX                 | TM0_ACI02                        |
-| PB_12        | LP0_D5                   | SPI2_SEL3                | PWM0_DH                  | UART2_TX                 |                                  |
-| PB_13        | LP0_D6                   | SPI1_SEL3                | xSPI_DQS_RWDS            | UART2_RTS                |                                  |
-| PB_14        | LP0_D7                   | SPI0_SEL3                | PWM0_DL                  | UART2_CTS                |                                  |
-| PB_15        | LP1_D0                   | SPI0_SEL4                |                          |                          |                                  |
+| SignalName | Multiplexed Function 0 | Multiplexed Function 1 | Multiplexed Function 2 | Multiplexed Function 3 | Multiplexed Function Input Tap |
+| - | - | - | - | - | - |
+| PB_00 | MLB0_DAT | TWI1_SCL | UART1_RTS |  | TM0_ACI03 |
+| PB_01 | MLB0_SIG | TWI1_SDA | UART1_CTS |  | TM0_CLK |
+| PB_02 | MLB0_CLK | C1_FLG3 | LP1_ACK |  | TM0_ACLK04 |
+| PB_03 | TM0_TMR03 | C1_FLG2 | SPI2_SEL2 |  | CNT0_UD |
+| PB_04 | TM0_TMR04 | SPI1_RDY | LP0_ACK |  | CNT0_ZM |
+| PB_05 | TM0_TMR05 | SPI2_RDY | SPI0_SEL2 |  | CNT0_DG |
+| PB_06 | LP0_CLK | SPI1_SEL5 | PWM0_BL | TRACE0_CLK |  |
+| PB_07 | LP0_D0 | SPI2_SEL5 |  | TRACE0_D0 |  |
+| PB_08 | LP0_D1 | SPI1_SEL7 | TM0_TMR06 | TRACE0_D1 |  |
+| PB_09 | LP0_D2 | SPI2_SEL7 | TM0_TMR07 | TRACE0_D2 |  |
+| PB_10 | LP0_D3 | SPI1_SEL2 | PWM0_CH | TRACE0_D3 |  |
+| PB_11 | LP0_D4 | SPI0_RDY | PWM0_CL | UART2_RX | TM0_ACI02 |
+| PB_12 | LP0_D5 | SPI2_SEL3 | PWM0_DH | UART2_TX |  |
+| PB_13 | LP0_D6 | SPI1_SEL3 | xSPI_DQS_RWDS | UART2_RTS |  |
+| PB_14 | LP0_D7 | SPI0_SEL3 | PWM0_DL | UART2_CTS |  |
+| PB_15 | LP1_D0 | SPI0_SEL4 |  |  |  |
 
 This GPIO multiplexing scheme is identical to that of the ADSP-21566, ADSP-21567, ADSP-21569, and ADSP-21593 processors.
 
@@ -2080,36 +2080,36 @@ This GPIO multiplexing scheme is identical to that of the ADSP-21566, ADSP-21567
 
 Table 20. ADSP-21834/21835 Signal Multiplexing for Port C 1
 
-| SignalName   | Multiplexed Function 0   | Multiplexed Function 1   | Multiplexed Function 2   | Multiplexed Function 3   | Multiplexed Function Input Tap   |
-|--------------|--------------------------|--------------------------|--------------------------|--------------------------|----------------------------------|
-| PC_00        | LP1_D1                   | TWI4_SCL                 | TRACE0_D4                | SPI1_SEL4                |                                  |
-| PC_01        | LP1_D2                   | TWI4_SDA                 | TRACE0_D5                | SPI2_SEL4                |                                  |
-| PC_02        | LP1_D3                   | TWI5_SCL                 | TRACE0_D6                | SPI1_SEL6                |                                  |
-| PC_03        | LP1_D4                   | TWI5_SDA                 | TRACE0_D7                | SPI2_SEL6                |                                  |
-| PC_04        | LP1_D5                   | xSPI_SEL2                | PWM0_SYNC                |                          |                                  |
-| PC_05        | LP1_D6                   | xSPI_SEL3                | TM0_TMR08                |                          |                                  |
-| PC_06        | LP1_D7                   | SPI1_RDY                 | PWM0_TRIP0               |                          |                                  |
-| PC_07        | LP1_CLK                  |                          | TM0_TMR09                | SYS_FAULT                |                                  |
+| SignalName | Multiplexed Function 0 | Multiplexed Function 1 | Multiplexed Function 2 | Multiplexed Function 3 | Multiplexed Function Input Tap |
+| - | - | - | - | - | - |
+| PC_00 | LP1_D1 | TWI4_SCL | TRACE0_D4 | SPI1_SEL4 |  |
+| PC_01 | LP1_D2 | TWI4_SDA | TRACE0_D5 | SPI2_SEL4 |  |
+| PC_02 | LP1_D3 | TWI5_SCL | TRACE0_D6 | SPI1_SEL6 |  |
+| PC_03 | LP1_D4 | TWI5_SDA | TRACE0_D7 | SPI2_SEL6 |  |
+| PC_04 | LP1_D5 | xSPI_SEL2 | PWM0_SYNC |  |  |
+| PC_05 | LP1_D6 | xSPI_SEL3 | TM0_TMR08 |  |  |
+| PC_06 | LP1_D7 | SPI1_RDY | PWM0_TRIP0 |  |  |
+| PC_07 | LP1_CLK |  | TM0_TMR09 | SYS_FAULT |  |
 
 Table 21 shows the internal timer signal routing. This table applies to both the 400-ball HPC and 400-ball LPC BGA packages.
 
 Table 21. ADSP-2183x/ADSP-SC83x Internal Timer Signal Routing
 
-| Timer Input Signal   | Internal Source   |
-|----------------------|-------------------|
-| TM0_ACLK0            | SYS_CLKIN0        |
-| TM0_ACI5             | DAI0_PB04         |
-| TM0_ACLK5            | DAI0_PB03         |
-| TM0_ACI6             | DAI1_PB04         |
-| TM0_ACLK6            | DAI1_PB03         |
-| TM0_ACI7             | CNT0_TO           |
-| TM0_ACLK7            | SYS_CLKIN0        |
-| TM0_ACI8             | DAI0_PB06         |
-| TM0_ACLK8            | DAI0_PB05         |
-| TM0_ACI9             | DAI1_PB06         |
-| TM0_ACLK9            | DAI1_PB05         |
-| TM0_ACI14            | DAI0 Group C      |
-| TM0_ACI15            | DAI1 Group C      |
+| Timer Input Signal | Internal Source |
+| - | - |
+| TM0_ACLK0 | SYS_CLKIN0 |
+| TM0_ACI5 | DAI0_PB04 |
+| TM0_ACLK5 | DAI0_PB03 |
+| TM0_ACI6 | DAI1_PB04 |
+| TM0_ACLK6 | DAI1_PB03 |
+| TM0_ACI7 | CNT0_TO |
+| TM0_ACLK7 | SYS_CLKIN0 |
+| TM0_ACI8 | DAI0_PB06 |
+| TM0_ACLK8 | DAI0_PB05 |
+| TM0_ACI9 | DAI1_PB06 |
+| TM0_ACLK9 | DAI1_PB05 |
+| TM0_ACI14 | DAI0 Group C |
+| TM0_ACI15 | DAI1 Group C |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
@@ -2128,265 +2128,265 @@ Table 22 provides a quick reference summary of pin related information for circu
 
 Table 22. ADSP-2183x/ADSP-SC83x Designer Quick Reference
 
-| SignalName   | Type   | Driver Type   | Internal Termination             | Reset Termination   | Reset Drive   | Power Domain   | Description and Notes               |
-|--------------|--------|---------------|----------------------------------|---------------------|---------------|----------------|-------------------------------------|
-| AGND         | g      |               | None                             | None                | None          |                | Desc: Analog ground Notes: No notes |
-| DAI0_PIN01   | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: DAI0 Pin 1 Notes: See note 2  |
-| DAI0_PIN02   | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: DAI0 Pin 2 Notes: See note 2  |
-| DAI0_PIN03   | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: DAI0 Pin 3 Notes: See note 2  |
-| DAI0_PIN04   | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: DAI0 Pin 4 Notes: See note 2  |
-| DAI0_PIN05   | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: DAI0 Pin 5 Notes: See note 2  |
-| DAI0_PIN06   | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: DAI0 Pin 6 Notes: See note 2  |
-| DAI0_PIN07   | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: DAI0 Pin 7 Notes: See note 2  |
-| DAI0_PIN08   | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: DAI0 Pin 8 Notes: See note 2  |
-| DAI0_PIN09   | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: DAI0 Pin 9 Notes: See note 2  |
-| DAI0_PIN10   | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: DAI0 Pin 10 Notes: See note 2 |
-| DAI0_PIN11   | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: DAI0 Pin 11 Notes: See note 2 |
-| DAI0_PIN12   | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: DAI0 Pin 12 Notes: See note 2 |
-| DAI0_PIN19   | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: DAI0 Pin 19 Notes: See note 2 |
-| DAI0_PIN20   | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: DAI0 Pin 20 Notes: See note 2 |
+| SignalName | Type | Driver Type | Internal Termination | Reset Termination | Reset Drive | Power Domain | Description and Notes |
+| - | - | - | - | - | - | - | - |
+| AGND | g |  | None | None | None |  | Desc: Analog ground Notes: No notes |
+| DAI0_PIN01 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: DAI0 Pin 1 Notes: See note 2 |
+| DAI0_PIN02 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: DAI0 Pin 2 Notes: See note 2 |
+| DAI0_PIN03 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: DAI0 Pin 3 Notes: See note 2 |
+| DAI0_PIN04 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: DAI0 Pin 4 Notes: See note 2 |
+| DAI0_PIN05 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: DAI0 Pin 5 Notes: See note 2 |
+| DAI0_PIN06 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: DAI0 Pin 6 Notes: See note 2 |
+| DAI0_PIN07 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: DAI0 Pin 7 Notes: See note 2 |
+| DAI0_PIN08 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: DAI0 Pin 8 Notes: See note 2 |
+| DAI0_PIN09 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: DAI0 Pin 9 Notes: See note 2 |
+| DAI0_PIN10 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: DAI0 Pin 10 Notes: See note 2 |
+| DAI0_PIN11 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: DAI0 Pin 11 Notes: See note 2 |
+| DAI0_PIN12 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: DAI0 Pin 12 Notes: See note 2 |
+| DAI0_PIN19 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: DAI0 Pin 19 Notes: See note 2 |
+| DAI0_PIN20 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: DAI0 Pin 20 Notes: See note 2 |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 Table 22. ADSP-2183x/ADSP-SC83x Designer Quick Reference (Continued)
 
-| SignalName   | Type   | Driver Type   | Internal Termination             | Reset Termination   | Reset Drive   | Power Domain   | Description and Notes               |
-|--------------|--------|---------------|----------------------------------|---------------------|---------------|----------------|-------------------------------------|
-| DAI1_PIN01   | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: DAI1 Pin 1 Notes: See note 2  |
-| DAI1_PIN02   | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: DAI1 Pin 2 Notes: See note 2  |
-| DAI1_PIN03   | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: DAI1 Pin 3 Notes: See note 2  |
-| DAI1_PIN04   | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: DAI1 Pin 4 Notes: See note 2  |
-| DAI1_PIN05   | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: DAI1 Pin 5 Notes: See note 2  |
-| DAI1_PIN06   | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: DAI1 Pin 6 Notes: See note 2  |
-| DAI1_PIN07   | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: DAI1 Pin 7 Notes: See note 2  |
-| DAI1_PIN08   | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: DAI1 Pin 8 Notes: See note 2  |
-| DAI1_PIN09   | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: DAI1 Pin 9 Notes: See note 2  |
-| DAI1_PIN10   | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: DAI1 Pin 10 Notes: See note 2 |
-| DAI1_PIN11   | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: DAI1 Pin 11 Notes: See note 2 |
-| DAI1_PIN12   | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: DAI1 Pin 12 Notes: See note 2 |
-| DAI1_PIN19   | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: DAI1 Pin 19 Notes: See note 2 |
-| DAI1_PIN20   | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: DAI1 Pin 20 Notes: See note 2 |
-| DMC0_A00     | Output | B             | None                             | None                | L             | VDD_DMC        | Desc: DMC0Address 0 Notes: No notes |
-| DMC0_A01     | Output | B             | None                             | None                | L             | VDD_DMC        | Desc: DMC0Address 1 Notes: No notes |
-| DMC0_A02     | Output | B             | None                             | None                | L             | VDD_DMC        | Desc: DMC0Address 2 Notes: No notes |
-| DMC0_A03     | Output | B             | None                             | None                | L             | VDD_DMC        | Desc: DMC0Address 3 Notes: No notes |
-| DMC0_A04     | Output | B             | None                             | None                | L             | VDD_DMC        | Desc: DMC0Address 4 Notes: No notes |
-| DMC0_A05     | Output | B             | None                             | None                | L             | VDD_DMC        | Desc: DMC0Address 5 Notes: No notes |
-| DMC0_A06     | Output | B             | None                             | None                | L             | VDD_DMC        | Desc: DMC0Address 6 Notes: No notes |
-| DMC0_A07     | Output | B             | None                             | None                | L             | VDD_DMC        | Desc: DMC0Address 7 Notes: No notes |
-| DMC0_A08     | Output | B             | None                             | None                | L             | VDD_DMC        | Desc: DMC0Address 8 Notes: No notes |
-| DMC0_A09     | Output | B             | None                             | None                | L             | VDD_DMC        | Desc: DMC0Address 9 Notes: No notes |
+| SignalName | Type | Driver Type | Internal Termination | Reset Termination | Reset Drive | Power Domain | Description and Notes |
+| - | - | - | - | - | - | - | - |
+| DAI1_PIN01 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: DAI1 Pin 1 Notes: See note 2 |
+| DAI1_PIN02 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: DAI1 Pin 2 Notes: See note 2 |
+| DAI1_PIN03 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: DAI1 Pin 3 Notes: See note 2 |
+| DAI1_PIN04 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: DAI1 Pin 4 Notes: See note 2 |
+| DAI1_PIN05 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: DAI1 Pin 5 Notes: See note 2 |
+| DAI1_PIN06 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: DAI1 Pin 6 Notes: See note 2 |
+| DAI1_PIN07 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: DAI1 Pin 7 Notes: See note 2 |
+| DAI1_PIN08 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: DAI1 Pin 8 Notes: See note 2 |
+| DAI1_PIN09 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: DAI1 Pin 9 Notes: See note 2 |
+| DAI1_PIN10 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: DAI1 Pin 10 Notes: See note 2 |
+| DAI1_PIN11 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: DAI1 Pin 11 Notes: See note 2 |
+| DAI1_PIN12 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: DAI1 Pin 12 Notes: See note 2 |
+| DAI1_PIN19 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: DAI1 Pin 19 Notes: See note 2 |
+| DAI1_PIN20 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: DAI1 Pin 20 Notes: See note 2 |
+| DMC0_A00 | Output | B | None | None | L | VDD_DMC | Desc: DMC0Address 0 Notes: No notes |
+| DMC0_A01 | Output | B | None | None | L | VDD_DMC | Desc: DMC0Address 1 Notes: No notes |
+| DMC0_A02 | Output | B | None | None | L | VDD_DMC | Desc: DMC0Address 2 Notes: No notes |
+| DMC0_A03 | Output | B | None | None | L | VDD_DMC | Desc: DMC0Address 3 Notes: No notes |
+| DMC0_A04 | Output | B | None | None | L | VDD_DMC | Desc: DMC0Address 4 Notes: No notes |
+| DMC0_A05 | Output | B | None | None | L | VDD_DMC | Desc: DMC0Address 5 Notes: No notes |
+| DMC0_A06 | Output | B | None | None | L | VDD_DMC | Desc: DMC0Address 6 Notes: No notes |
+| DMC0_A07 | Output | B | None | None | L | VDD_DMC | Desc: DMC0Address 7 Notes: No notes |
+| DMC0_A08 | Output | B | None | None | L | VDD_DMC | Desc: DMC0Address 8 Notes: No notes |
+| DMC0_A09 | Output | B | None | None | L | VDD_DMC | Desc: DMC0Address 9 Notes: No notes |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 Table 22. ADSP-2183x/ADSP-SC83x Designer Quick Reference (Continued)
 
-| SignalName   | Type   | Driver Type   | Internal Termination                                    | Reset Termination   | Reset Drive   | Power Domain   | Description and Notes                           |
-|--------------|--------|---------------|---------------------------------------------------------|---------------------|---------------|----------------|-------------------------------------------------|
-| DMC0_A10     | Output | B             | None                                                    | None                | L             | VDD_DMC        | Desc: DMC0Address 10 Notes: No notes            |
-| DMC0_A11     | Output | B             | None                                                    | None                | L             | VDD_DMC        | Desc: DMC0Address 11 Notes: No notes            |
-| DMC0_A12     | Output | B             | None                                                    | None                | L             | VDD_DMC        | Desc: DMC0Address 12 Notes: No notes            |
-| DMC0_A13     | Output | B             | None                                                    | None                | L             | VDD_DMC        | Desc: DMC0Address 13 Notes: No notes            |
-| DMC0_A14     | Output | B             | None                                                    | None                | L             | VDD_DMC        | Desc: DMC0Address 14 Notes: No notes            |
-| DMC0_A15     | Output | B             | None                                                    | None                | L             | VDD_DMC        | Desc: DMC0Address 15 Notes: No notes            |
-| DMC0_BA0     | Output | B             | None                                                    | None                | L             | VDD_DMC        | Desc: DMC0Bank Address Input 0 Notes: No notes  |
-| DMC0_BA1     | Output | B             | None                                                    | None                | L             | VDD_DMC        | Desc: DMC0Bank Address Input 1 Notes: No notes  |
-| DMC0_BA2     | Output | B             | None                                                    | None                | L             | VDD_DMC        | Desc: DMC0Bank Address Input 2 Notes: No notes  |
-| DMC0_CAS     | Output | B             | None                                                    | None                | L             | VDD_DMC        | Desc: DMC0Column Address Strobe Notes: No notes |
-| DMC0_CK      | Output | C             | None                                                    | None                | L             | VDD_DMC        | Desc: DMC0Clock Notes: No notes                 |
-| DMC0_CK      | Output | C             | None                                                    | None                | L             | VDD_DMC        | Desc: DMC0Clock (Complement) Notes: No notes    |
-| DMC0_CKE     | Output | B             | None                                                    | None                | L             | VDD_DMC        | Desc: DMC0Clock Enable Notes: No notes          |
-| DMC0_CS0     | Output | B             | None                                                    | None                | L             | VDD_DMC        | Desc: DMC0Chip Select 0 Notes: No notes         |
-| DMC0_DQ00    | InOut  | B             | Internal logic ensures that input signal does not float | None                | None          | VDD_DMC        | Desc: DMC0Data 0 Notes: No notes                |
-| DMC0_DQ01    | InOut  | B             | Internal logic ensures that input signal does not float | None                | None          | VDD_DMC        | Desc: DMC0Data 1 Notes: No notes                |
-| DMC0_DQ02    | InOut  | B             | Internal logic ensures that input signal does not float | None                | None          | VDD_DMC        | Desc: DMC0Data 2 Notes: No notes                |
-| DMC0_DQ03    | InOut  | B             | Internal logic ensures that input signal does not float | None                | None          | VDD_DMC        | Desc: DMC0Data 3 Notes: No notes                |
-| DMC0_DQ04    | InOut  | B             | Internal logic ensures that input signal does not float | None                | None          | VDD_DMC        | Desc: DMC0Data 4 Notes: No notes                |
-| DMC0_DQ05    | InOut  | B             | Internal logic ensures that input signal does not float | None                | None          | VDD_DMC        | Desc: DMC0Data 5 Notes: No notes                |
+| SignalName | Type | Driver Type | Internal Termination | Reset Termination | Reset Drive | Power Domain | Description and Notes |
+| - | - | - | - | - | - | - | - |
+| DMC0_A10 | Output | B | None | None | L | VDD_DMC | Desc: DMC0Address 10 Notes: No notes |
+| DMC0_A11 | Output | B | None | None | L | VDD_DMC | Desc: DMC0Address 11 Notes: No notes |
+| DMC0_A12 | Output | B | None | None | L | VDD_DMC | Desc: DMC0Address 12 Notes: No notes |
+| DMC0_A13 | Output | B | None | None | L | VDD_DMC | Desc: DMC0Address 13 Notes: No notes |
+| DMC0_A14 | Output | B | None | None | L | VDD_DMC | Desc: DMC0Address 14 Notes: No notes |
+| DMC0_A15 | Output | B | None | None | L | VDD_DMC | Desc: DMC0Address 15 Notes: No notes |
+| DMC0_BA0 | Output | B | None | None | L | VDD_DMC | Desc: DMC0Bank Address Input 0 Notes: No notes |
+| DMC0_BA1 | Output | B | None | None | L | VDD_DMC | Desc: DMC0Bank Address Input 1 Notes: No notes |
+| DMC0_BA2 | Output | B | None | None | L | VDD_DMC | Desc: DMC0Bank Address Input 2 Notes: No notes |
+| DMC0_CAS | Output | B | None | None | L | VDD_DMC | Desc: DMC0Column Address Strobe Notes: No notes |
+| DMC0_CK | Output | C | None | None | L | VDD_DMC | Desc: DMC0Clock Notes: No notes |
+| DMC0_CK | Output | C | None | None | L | VDD_DMC | Desc: DMC0Clock (Complement) Notes: No notes |
+| DMC0_CKE | Output | B | None | None | L | VDD_DMC | Desc: DMC0Clock Enable Notes: No notes |
+| DMC0_CS0 | Output | B | None | None | L | VDD_DMC | Desc: DMC0Chip Select 0 Notes: No notes |
+| DMC0_DQ00 | InOut | B | Internal logic ensures that input signal does not float | None | None | VDD_DMC | Desc: DMC0Data 0 Notes: No notes |
+| DMC0_DQ01 | InOut | B | Internal logic ensures that input signal does not float | None | None | VDD_DMC | Desc: DMC0Data 1 Notes: No notes |
+| DMC0_DQ02 | InOut | B | Internal logic ensures that input signal does not float | None | None | VDD_DMC | Desc: DMC0Data 2 Notes: No notes |
+| DMC0_DQ03 | InOut | B | Internal logic ensures that input signal does not float | None | None | VDD_DMC | Desc: DMC0Data 3 Notes: No notes |
+| DMC0_DQ04 | InOut | B | Internal logic ensures that input signal does not float | None | None | VDD_DMC | Desc: DMC0Data 4 Notes: No notes |
+| DMC0_DQ05 | InOut | B | Internal logic ensures that input signal does not float | None | None | VDD_DMC | Desc: DMC0Data 5 Notes: No notes |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 Table 22. ADSP-2183x/ADSP-SC83x Designer Quick Reference (Continued)
 
-| SignalName   | Type   | Driver Type   | Internal Termination                                    | Reset Termination   | Reset Drive   | Power Domain   | Description and Notes                                                                          |
-|--------------|--------|---------------|---------------------------------------------------------|---------------------|---------------|----------------|------------------------------------------------------------------------------------------------|
-| DMC0_DQ06    | InOut  | B             | Internal logic ensures that input signal does not float | None                | None          | VDD_DMC        | Desc: DMC0Data 6 Notes: No notes                                                               |
-| DMC0_DQ07    | InOut  | B             | Internal logic ensures that input signal does not float | None                | None          | VDD_DMC        | Desc: DMC0Data 7 Notes: No notes                                                               |
-| DMC0_DQ08    | InOut  | B             | Internal logic ensures that input signal does not float | None                | None          | VDD_DMC        | Desc: DMC0Data 8 Notes: No notes                                                               |
-| DMC0_DQ09    | InOut  | B             | Internal logic ensures that input signal does not float | None                | None          | VDD_DMC        | Desc: DMC0Data 9 Notes: No notes                                                               |
-| DMC0_DQ10    | InOut  | B             | Internal logic ensures that input signal does not float | None                | None          | VDD_DMC        | Desc: DMC0Data 10 Notes: No notes                                                              |
-| DMC0_DQ11    | InOut  | B             | Internal logic ensures that input signal does not float | None                | None          | VDD_DMC        | Desc: DMC0Data 11 Notes: No notes                                                              |
-| DMC0_DQ12    | InOut  | B             | Internal logic ensures that input signal does not float | None                | None          | VDD_DMC        | Desc: DMC0Data 12 Notes: No notes                                                              |
-| DMC0_DQ13    | InOut  | B             | Internal logic ensures that input signal does not float | None                | None          | VDD_DMC        | Desc: DMC0Data 13 Notes: No notes                                                              |
-| DMC0_DQ14    | InOut  | B             | Internal logic ensures that input signal does not float | None                | None          | VDD_DMC        | Desc: DMC0Data 14 Notes: No notes                                                              |
-| DMC0_DQ15    | InOut  | B             | Internal logic ensures that input signal does not float | None                | None          | VDD_DMC        | Desc: DMC0Data 15 Notes: No notes                                                              |
-| DMC0_LDM     | Output | B             | None                                                    | None                | L             | VDD_DMC        | Desc: DMC0Data Mask for Lower Byte Notes: No notes                                             |
-| DMC0_LDQS    | InOut  | C             | Internal logic ensures that input signal does not float | None                | None          | VDD_DMC        | Desc: DMC0Data Strobe for Lower Byte Notes: No notes                                           |
-| DMC0_LDQS    | InOut  | C             | Internal logic ensures that input signal does not float | None                | None          | VDD_DMC        | Desc: DMC0Data Strobe for Lower Byte (Complement) Notes: No notes                              |
-| DMC0_ODT     | Output | B             | None                                                    | None                | L             | VDD_DMC        | Desc: DMC0On-Die Termination Notes: No notes                                                   |
-| DMC0_RAS     | Output | B             | None                                                    | None                | L             | VDD_DMC        | Desc: DMC0RowAddress Strobe Notes: No notes                                                    |
-| DMC0_RESET   | Output | B             | None                                                    | None                | L             | VDD_DMC        | Desc: DMC0Reset Notes: No notes                                                                |
-| DMC0_RZQ     | a      | B             | None                                                    | None                | None          | VDD_DMC        | Desc: DMC0External Calibration Resistor Connection Notes: 34 Ωexternal pull-down must be added |
+| SignalName | Type | Driver Type | Internal Termination | Reset Termination | Reset Drive | Power Domain | Description and Notes |
+| - | - | - | - | - | - | - | - |
+| DMC0_DQ06 | InOut | B | Internal logic ensures that input signal does not float | None | None | VDD_DMC | Desc: DMC0Data 6 Notes: No notes |
+| DMC0_DQ07 | InOut | B | Internal logic ensures that input signal does not float | None | None | VDD_DMC | Desc: DMC0Data 7 Notes: No notes |
+| DMC0_DQ08 | InOut | B | Internal logic ensures that input signal does not float | None | None | VDD_DMC | Desc: DMC0Data 8 Notes: No notes |
+| DMC0_DQ09 | InOut | B | Internal logic ensures that input signal does not float | None | None | VDD_DMC | Desc: DMC0Data 9 Notes: No notes |
+| DMC0_DQ10 | InOut | B | Internal logic ensures that input signal does not float | None | None | VDD_DMC | Desc: DMC0Data 10 Notes: No notes |
+| DMC0_DQ11 | InOut | B | Internal logic ensures that input signal does not float | None | None | VDD_DMC | Desc: DMC0Data 11 Notes: No notes |
+| DMC0_DQ12 | InOut | B | Internal logic ensures that input signal does not float | None | None | VDD_DMC | Desc: DMC0Data 12 Notes: No notes |
+| DMC0_DQ13 | InOut | B | Internal logic ensures that input signal does not float | None | None | VDD_DMC | Desc: DMC0Data 13 Notes: No notes |
+| DMC0_DQ14 | InOut | B | Internal logic ensures that input signal does not float | None | None | VDD_DMC | Desc: DMC0Data 14 Notes: No notes |
+| DMC0_DQ15 | InOut | B | Internal logic ensures that input signal does not float | None | None | VDD_DMC | Desc: DMC0Data 15 Notes: No notes |
+| DMC0_LDM | Output | B | None | None | L | VDD_DMC | Desc: DMC0Data Mask for Lower Byte Notes: No notes |
+| DMC0_LDQS | InOut | C | Internal logic ensures that input signal does not float | None | None | VDD_DMC | Desc: DMC0Data Strobe for Lower Byte Notes: No notes |
+| DMC0_LDQS | InOut | C | Internal logic ensures that input signal does not float | None | None | VDD_DMC | Desc: DMC0Data Strobe for Lower Byte (Complement) Notes: No notes |
+| DMC0_ODT | Output | B | None | None | L | VDD_DMC | Desc: DMC0On-Die Termination Notes: No notes |
+| DMC0_RAS | Output | B | None | None | L | VDD_DMC | Desc: DMC0RowAddress Strobe Notes: No notes |
+| DMC0_RESET | Output | B | None | None | L | VDD_DMC | Desc: DMC0Reset Notes: No notes |
+| DMC0_RZQ | a | B | None | None | None | VDD_DMC | Desc: DMC0External Calibration Resistor Connection Notes: 34 Ωexternal pull-down must be added |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 Table 22. ADSP-2183x/ADSP-SC83x Designer Quick Reference (Continued)
 
-| SignalName   | Type   | Driver Type   | Internal Termination                                    | Reset Termination   | Reset Drive   | Power Domain   | Description and Notes                                                              |
-|--------------|--------|---------------|---------------------------------------------------------|---------------------|---------------|----------------|------------------------------------------------------------------------------------|
-| DMC0_UDM     | Output | B             | None                                                    | None                | L             | VDD_DMC        | Desc: DMC0Data Mask for Upper Byte Notes: No notes                                 |
-| DMC0_UDQS    | InOut  | C             | Internal logic ensures that input signal does not float | None                | None          | VDD_DMC        | Desc: DMC0Data Strobe for Upper Byte Notes: No notes                               |
-| DMC0_UDQS    | InOut  | C             | Internal logic ensures that input signal does not float | None                | None          | VDD_DMC        | Desc: DMC0Data Strobe for Upper Byte (Complement) Notes: No notes                  |
-| DMC0_VREF0   | a      |               | None                                                    | None                | None          | VDD_DMC        | Desc: DMC0Voltage Reference Notes: No notes                                        |
-| DMC0_VREF1   | a      |               | None                                                    | None                | None          | VDD_DMC        | Desc: DMC0Voltage Reference Notes: No notes                                        |
-| DMC0_WE      | Output | B             | None                                                    | None                | L             | VDD_DMC        | Desc: DMC0Write Enable Notes: No notes                                             |
-| GND          | g      |               | None                                                    | None                | None          |                | Desc: Ground Notes: No notes                                                       |
-| HADC0_VIN0   | a      | NA            | None                                                    | None                | None          | VDD_ANA        | Desc: HADC0 Analog Input 0 Notes: Connect to GNDifHADCandTMU are not used          |
-| HADC0_VIN1   | a      | NA            | None                                                    | None                | None          | VDD_ANA        | Desc: HADC0 Analog Input 1 Notes: Connect to GNDifHADCandTMU are not used          |
-| HADC0_VIN2   | a      | NA            | None                                                    | None                | None          | VDD_ANA        | Desc: HADC0 Analog Input 2 Notes: Connect to GNDifHADCandTMU are not used          |
-| HADC0_VIN3   | a      | NA            | None                                                    | None                | None          | VDD_ANA        | Desc: HADC0 Analog Input 3 Notes: Connect to GNDifHADCandTMU are not used          |
-| HADC0_VIN4   | a      | NA            | None                                                    | None                | None          | VDD_ANA        | Desc: HADC0 Analog Input 4 Notes: Connect to GNDifHADCandTMU are not used          |
-| HADC0_VIN5   | a      | NA            | None                                                    | None                | None          | VDD_ANA        | Desc: HADC0 Analog Input 5 Notes: Connect to GNDifHADCandTMU are not used          |
-| HADC0_VIN6   | a      | NA            | None                                                    | None                | None          | VDD_ANA        | Desc: HADC0 Analog Input 6 Notes: Connect to GNDifHADCandTMU are not used          |
-| HADC0_VIN7   | a      | NA            | None                                                    | None                | None          | VDD_ANA        | Desc: HADC0 Analog Input 7 Notes: Connect to GNDifHADCandTMU are not used          |
-| HADC0_VREFN  | s      | NA            | None                                                    | None                | None          | VDD_ANA        | Desc: HADC0 Ground Reference forADC Notes: Connect to GNDifHADCandTMU are not used |
-| HADC0_VREFP  | s      | NA            | None                                                    | None                | None          | VDD_ANA        | Desc: HADC0 External Reference for ADC Notes: Connect to VDD_REF if HADCand        |
-| JTG_TCK      | Input  |               | Pull-up                                                 | Pull-up             | None          | VDD_EXT        | Desc: JTAG Clock Notes: No notes                                                   |
+| SignalName | Type | Driver Type | Internal Termination | Reset Termination | Reset Drive | Power Domain | Description and Notes |
+| - | - | - | - | - | - | - | - |
+| DMC0_UDM | Output | B | None | None | L | VDD_DMC | Desc: DMC0Data Mask for Upper Byte Notes: No notes |
+| DMC0_UDQS | InOut | C | Internal logic ensures that input signal does not float | None | None | VDD_DMC | Desc: DMC0Data Strobe for Upper Byte Notes: No notes |
+| DMC0_UDQS | InOut | C | Internal logic ensures that input signal does not float | None | None | VDD_DMC | Desc: DMC0Data Strobe for Upper Byte (Complement) Notes: No notes |
+| DMC0_VREF0 | a |  | None | None | None | VDD_DMC | Desc: DMC0Voltage Reference Notes: No notes |
+| DMC0_VREF1 | a |  | None | None | None | VDD_DMC | Desc: DMC0Voltage Reference Notes: No notes |
+| DMC0_WE | Output | B | None | None | L | VDD_DMC | Desc: DMC0Write Enable Notes: No notes |
+| GND | g |  | None | None | None |  | Desc: Ground Notes: No notes |
+| HADC0_VIN0 | a | NA | None | None | None | VDD_ANA | Desc: HADC0 Analog Input 0 Notes: Connect to GNDifHADCandTMU are not used |
+| HADC0_VIN1 | a | NA | None | None | None | VDD_ANA | Desc: HADC0 Analog Input 1 Notes: Connect to GNDifHADCandTMU are not used |
+| HADC0_VIN2 | a | NA | None | None | None | VDD_ANA | Desc: HADC0 Analog Input 2 Notes: Connect to GNDifHADCandTMU are not used |
+| HADC0_VIN3 | a | NA | None | None | None | VDD_ANA | Desc: HADC0 Analog Input 3 Notes: Connect to GNDifHADCandTMU are not used |
+| HADC0_VIN4 | a | NA | None | None | None | VDD_ANA | Desc: HADC0 Analog Input 4 Notes: Connect to GNDifHADCandTMU are not used |
+| HADC0_VIN5 | a | NA | None | None | None | VDD_ANA | Desc: HADC0 Analog Input 5 Notes: Connect to GNDifHADCandTMU are not used |
+| HADC0_VIN6 | a | NA | None | None | None | VDD_ANA | Desc: HADC0 Analog Input 6 Notes: Connect to GNDifHADCandTMU are not used |
+| HADC0_VIN7 | a | NA | None | None | None | VDD_ANA | Desc: HADC0 Analog Input 7 Notes: Connect to GNDifHADCandTMU are not used |
+| HADC0_VREFN | s | NA | None | None | None | VDD_ANA | Desc: HADC0 Ground Reference forADC Notes: Connect to GNDifHADCandTMU are not used |
+| HADC0_VREFP | s | NA | None | None | None | VDD_ANA | Desc: HADC0 External Reference for ADC Notes: Connect to VDD_REF if HADCand |
+| JTG_TCK | Input |  | Pull-up | Pull-up | None | VDD_EXT | Desc: JTAG Clock Notes: No notes |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 Table 22. ADSP-2183x/ADSP-SC83x Designer Quick Reference (Continued)
 
-| SignalName   | Type   | Driver Type   | Internal Termination             | Reset Termination                            | Reset Drive   | Power Domain   | Description and Notes                      |
-|--------------|--------|---------------|----------------------------------|----------------------------------------------|---------------|----------------|--------------------------------------------|
-| JTG_TDI      | Input  |               | Pull-up                          | Pull-up                                      | None          | VDD_EXT        | Desc: JTAG Serial Data In Notes: No notes  |
-| JTG_TDO      | Output | A             | None                             | High-Z when JTG_TRST is low, not affected by | None          | VDD_EXT        | Desc: JTAG Serial Data Out Notes: No notes |
-| JTG_TMS      | InOut  | A             | Pull-up                          | Pull-up                                      | None          | VDD_EXT        | Desc: JTAG Mode Select Notes: No notes     |
-| JTG_TRST     | Input  |               | Pull-down                        | Pull-down                                    | None          | VDD_EXT        | Desc: JTAG Reset Notes: No notes           |
-| PA_00        | InOut  | A             | Programmable pull-up/pull-down 1 | None                                         | None          | VDD_EXT        | Desc: Port A Position 0 Notes: See note 2  |
-| PA_01        | InOut  | A             | Programmable pull-up/pull-down 1 | None                                         | None          | VDD_EXT        | Desc: Port A Position 1 Notes: See note 2  |
-| PA_02        | InOut  | A             | Programmable pull-up/pull-down 1 | None                                         | None          | VDD_EXT        | Desc: Port A Position 2 Notes: See note 2  |
-| PA_03        | InOut  | A             | Programmable pull-up/pull-down 1 | None                                         | None          | VDD_EXT        | Desc: Port A Position 3 Notes: See note 2  |
-| PA_04        | InOut  | A             | Programmable pull-up/pull-down 1 | None                                         | None          | VDD_EXT        | Desc: Port A Position 4 Notes: See note 2  |
-| PA_05        | InOut  | A             | Programmable pull-up/pull-down 1 | None                                         | None          | VDD_EXT        | Desc: Port A Position 5 Notes: See note 2  |
-| PA_06        | InOut  | A             | Programmable pull-up/pull-down 1 | None                                         | None          | VDD_EXT        | Desc: Port A Position 6 Notes: See note 2  |
-| PA_07        | InOut  | A             | Programmable pull-up/pull-down 1 | None                                         | None          | VDD_EXT        | Desc: Port A Position 7 Notes: See note 2  |
-| PA_08        | InOut  | A             | Programmable pull-up/pull-down 1 | None                                         | None          | VDD_EXT        | Desc: Port A Position 8 Notes: See note 2  |
-| PA_09        | InOut  | A             | Programmable pull-up/pull-down 1 | None                                         | None          | VDD_EXT        | Desc: Port A Position 9 Notes: See note 2  |
-| PA_10        | InOut  | A             | Programmable pull-up/pull-down 1 | None                                         | None          | VDD_EXT        | Desc: Port A Position 10 Notes: See note 2 |
-| PA_11        | InOut  | A             | Programmable pull-up/pull-down 1 | None                                         | None          | VDD_EXT        | Desc: Port A Position 11 Notes: See note 2 |
-| PA_12        | InOut  | A             | Programmable pull-up/pull-down 1 | None                                         | None          | VDD_EXT        | Desc: Port A Position 12 Notes: See note 2 |
-| PA_13        | InOut  | A             | Programmable pull-up/pull-down 1 | None                                         | None          | VDD_EXT        | Desc: Port A Position 13 Notes: See note 2 |
-| PA_14        | InOut  | A             | Programmable pull-up/pull-down 1 | None                                         | None          | VDD_EXT        | Desc: Port A Position 14 Notes: See note 2 |
-| PA_15        | InOut  | A             | Programmable pull-up/pull-down 1 | None                                         | None          | VDD_EXT        | Desc: Port A Position 15 Notes: See note 2 |
-| PB_00        | InOut  | A             | Programmable pull-up/pull-down 1 | None                                         | None          | VDD_EXT        | Desc: Port B Position 0 Notes: See note 2  |
-| PB_01        | InOut  | A             | Programmable pull-up/pull-down 1 | None                                         | None          | VDD_EXT        | Desc: Port B Position 1 Notes: See note 2  |
+| SignalName | Type | Driver Type | Internal Termination | Reset Termination | Reset Drive | Power Domain | Description and Notes |
+| - | - | - | - | - | - | - | - |
+| JTG_TDI | Input |  | Pull-up | Pull-up | None | VDD_EXT | Desc: JTAG Serial Data In Notes: No notes |
+| JTG_TDO | Output | A | None | High-Z when JTG_TRST is low, not affected by | None | VDD_EXT | Desc: JTAG Serial Data Out Notes: No notes |
+| JTG_TMS | InOut | A | Pull-up | Pull-up | None | VDD_EXT | Desc: JTAG Mode Select Notes: No notes |
+| JTG_TRST | Input |  | Pull-down | Pull-down | None | VDD_EXT | Desc: JTAG Reset Notes: No notes |
+| PA_00 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port A Position 0 Notes: See note 2 |
+| PA_01 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port A Position 1 Notes: See note 2 |
+| PA_02 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port A Position 2 Notes: See note 2 |
+| PA_03 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port A Position 3 Notes: See note 2 |
+| PA_04 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port A Position 4 Notes: See note 2 |
+| PA_05 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port A Position 5 Notes: See note 2 |
+| PA_06 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port A Position 6 Notes: See note 2 |
+| PA_07 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port A Position 7 Notes: See note 2 |
+| PA_08 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port A Position 8 Notes: See note 2 |
+| PA_09 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port A Position 9 Notes: See note 2 |
+| PA_10 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port A Position 10 Notes: See note 2 |
+| PA_11 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port A Position 11 Notes: See note 2 |
+| PA_12 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port A Position 12 Notes: See note 2 |
+| PA_13 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port A Position 13 Notes: See note 2 |
+| PA_14 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port A Position 14 Notes: See note 2 |
+| PA_15 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port A Position 15 Notes: See note 2 |
+| PB_00 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port B Position 0 Notes: See note 2 |
+| PB_01 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port B Position 1 Notes: See note 2 |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 Table 22. ADSP-2183x/ADSP-SC83x Designer Quick Reference (Continued)
 
-| SignalName   | Type   | Driver Type   | Internal Termination             | Reset Termination   | Reset Drive   | Power Domain   | Description and Notes                                                                                     |
-|--------------|--------|---------------|----------------------------------|---------------------|---------------|----------------|-----------------------------------------------------------------------------------------------------------|
-| PB_02        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port B Position 2 Notes: See note 2                                                                 |
-| PB_03        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port B Position 3 Notes: See note 2                                                                 |
-| PB_04        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port B Position 4 Notes: See note 2                                                                 |
-| PB_05        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port B Position 5 Notes: See note 2                                                                 |
-| PB_06        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port B Position 6 Notes: See note 2                                                                 |
-| PB_07        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port B Position 7 Notes: See note 2                                                                 |
-| PB_08        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port B Position 8 Notes: See note 2                                                                 |
-| PB_09        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port B Position 9 Notes: See note 2                                                                 |
-| PB_10        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port B Position 10 Notes: See note 2                                                                |
-| PB_11        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port B Position 11 Notes: See note 2                                                                |
-| PB_12        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port B Position 12 Notes: See note 2                                                                |
-| PB_13        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port B Position 13 Notes: See note 2                                                                |
-| PB_14        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port B Position 14 Notes: See note 2                                                                |
-| PB_15        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port B Position 15 Notes: See note 2                                                                |
-| PC_00        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port C Position 0 Notes: See note 2                                                                 |
-| PC_01        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port C Position 1 Notes: See note 2                                                                 |
-| PC_02        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port C Position 2 Notes: See note 2                                                                 |
-| PC_03        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port C Position 3 Notes: See note 2                                                                 |
-| PC_04        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port C Position 4 Notes: See note 2                                                                 |
-| PC_05        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port C Position 5 Notes: See note 2                                                                 |
-| PC_06        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port C Position 6 Notes: See note 2                                                                 |
-| PC_07        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port C (default is SYS_FAULT) Notes: External pull-down required to keep signal in deasserted state |
-| PC_08        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port C Position 8 Notes: See note 2                                                                 |
+| SignalName | Type | Driver Type | Internal Termination | Reset Termination | Reset Drive | Power Domain | Description and Notes |
+| - | - | - | - | - | - | - | - |
+| PB_02 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port B Position 2 Notes: See note 2 |
+| PB_03 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port B Position 3 Notes: See note 2 |
+| PB_04 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port B Position 4 Notes: See note 2 |
+| PB_05 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port B Position 5 Notes: See note 2 |
+| PB_06 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port B Position 6 Notes: See note 2 |
+| PB_07 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port B Position 7 Notes: See note 2 |
+| PB_08 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port B Position 8 Notes: See note 2 |
+| PB_09 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port B Position 9 Notes: See note 2 |
+| PB_10 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port B Position 10 Notes: See note 2 |
+| PB_11 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port B Position 11 Notes: See note 2 |
+| PB_12 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port B Position 12 Notes: See note 2 |
+| PB_13 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port B Position 13 Notes: See note 2 |
+| PB_14 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port B Position 14 Notes: See note 2 |
+| PB_15 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port B Position 15 Notes: See note 2 |
+| PC_00 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port C Position 0 Notes: See note 2 |
+| PC_01 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port C Position 1 Notes: See note 2 |
+| PC_02 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port C Position 2 Notes: See note 2 |
+| PC_03 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port C Position 3 Notes: See note 2 |
+| PC_04 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port C Position 4 Notes: See note 2 |
+| PC_05 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port C Position 5 Notes: See note 2 |
+| PC_06 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port C Position 6 Notes: See note 2 |
+| PC_07 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port C (default is SYS_FAULT) Notes: External pull-down required to keep signal in deasserted state |
+| PC_08 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port C Position 8 Notes: See note 2 |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 Table 22. ADSP-2183x/ADSP-SC83x Designer Quick Reference (Continued)
 
-| SignalName   | Type   | Driver Type   | Internal Termination             | Reset Termination   | Reset Drive   | Power Domain   | Description and Notes                      |
-|--------------|--------|---------------|----------------------------------|---------------------|---------------|----------------|--------------------------------------------|
-| PC_09        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port C Position 9 Notes: See note 2  |
-| PC_10        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port C Position 10 Notes: See note 2 |
-| PC_11        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port C Position 11 Notes: See note 2 |
-| PC_12        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port C Position 12 Notes: See note 2 |
-| PC_13        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port C Position 13 Notes: See note 2 |
-| PC_14        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port C Position 14 Notes: See note 2 |
-| PC_15        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port C Position 15 Notes: See note 2 |
-| PD_00        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port DPosition 0 Notes: See note 2   |
-| PD_01        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port DPosition 1 Notes: See note 2   |
-| PD_02        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port DPosition 2 Notes: See note 2   |
-| PD_03        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port DPosition 3 Notes: See note 2   |
-| PD_04        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port DPosition 4 Notes: See note 2   |
-| PD_05        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port DPosition 5 Notes: See note 2   |
-| PD_06        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port DPosition 6 Notes: See note 2   |
-| PD_07        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port DPosition 7 Notes: See note 2   |
-| PD_08        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port DPosition 8 Notes: See note 2   |
-| PD_09        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port DPosition 9 Notes: See note 2   |
-| PD_10        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port DPosition 10 Notes: See note 2  |
-| PD_11        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port DPosition 11 Notes: See note 2  |
-| PD_12        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port DPosition 12 Notes: See note 2  |
-| PD_13        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port DPosition 13 Notes: See note 2  |
-| PD_14        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port DPosition 14 Notes: See note 2  |
-| PD_15        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port DPosition 15 Notes: See note 2  |
-| PE_00        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port E Position 0 Notes: See note 2  |
+| SignalName | Type | Driver Type | Internal Termination | Reset Termination | Reset Drive | Power Domain | Description and Notes |
+| - | - | - | - | - | - | - | - |
+| PC_09 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port C Position 9 Notes: See note 2 |
+| PC_10 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port C Position 10 Notes: See note 2 |
+| PC_11 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port C Position 11 Notes: See note 2 |
+| PC_12 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port C Position 12 Notes: See note 2 |
+| PC_13 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port C Position 13 Notes: See note 2 |
+| PC_14 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port C Position 14 Notes: See note 2 |
+| PC_15 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port C Position 15 Notes: See note 2 |
+| PD_00 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port DPosition 0 Notes: See note 2 |
+| PD_01 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port DPosition 1 Notes: See note 2 |
+| PD_02 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port DPosition 2 Notes: See note 2 |
+| PD_03 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port DPosition 3 Notes: See note 2 |
+| PD_04 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port DPosition 4 Notes: See note 2 |
+| PD_05 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port DPosition 5 Notes: See note 2 |
+| PD_06 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port DPosition 6 Notes: See note 2 |
+| PD_07 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port DPosition 7 Notes: See note 2 |
+| PD_08 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port DPosition 8 Notes: See note 2 |
+| PD_09 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port DPosition 9 Notes: See note 2 |
+| PD_10 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port DPosition 10 Notes: See note 2 |
+| PD_11 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port DPosition 11 Notes: See note 2 |
+| PD_12 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port DPosition 12 Notes: See note 2 |
+| PD_13 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port DPosition 13 Notes: See note 2 |
+| PD_14 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port DPosition 14 Notes: See note 2 |
+| PD_15 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port DPosition 15 Notes: See note 2 |
+| PE_00 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port E Position 0 Notes: See note 2 |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 Table 22. ADSP-2183x/ADSP-SC83x Designer Quick Reference (Continued)
 
-| SignalName   | Type   | Driver Type   | Internal Termination             | Reset Termination   | Reset Drive   | Power Domain   | Description and Notes                                                                             |
-|--------------|--------|---------------|----------------------------------|---------------------|---------------|----------------|---------------------------------------------------------------------------------------------------|
-| PE_01        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port E Position 1 Notes: See note 2                                                         |
-| PE_02        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port E Position 2 Notes: See note 2                                                         |
-| PE_03        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port E Position 3 Notes: See note 2                                                         |
-| PE_04        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port E Position 4 Notes: See note 2                                                         |
-| PE_05        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port E Position 5 Notes: See note 2                                                         |
-| PE_06        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port E Position 6 Notes: See note 2                                                         |
-| PE_07        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port E Position 7 Notes: See note 2                                                         |
-| PE_08        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port E Position 8 Notes: See note 2                                                         |
-| PE_09        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port E Position 9 Notes: See note 2                                                         |
-| PE_10        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port E Position 10 Notes: See note 2                                                        |
-| PE_11        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port E Position 11 Notes: See note 2                                                        |
-| PE_12        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port E Position 12 Notes: See note 2                                                        |
-| PE_13        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port E Position 13 Notes: See note 2                                                        |
-| PE_14        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port E Position 14 Notes: See note 2                                                        |
-| PE_15        | InOut  | A             | Programmable pull-up/pull-down 1 | None                | None          | VDD_EXT        | Desc: Port E Position 15 Notes: See note 2                                                        |
-| SYS_BMODE1   | Input  | NA            | None                             | None                | None          | VDD_EXT        | Desc: Boot Mode Control Pin 1 Notes: Cannot be left unconnected                                   |
-| SYS_BMODE0   | Input  | NA            | None                             | None                | None          | VDD_EXT        | Desc: Boot Mode Control Pin 0 Notes: Cannot be left unconnected                                   |
-| SYS_BMODE2   | Input  | NA            | None                             | None                | None          | VDD_EXT        | Desc: Boot Mode Control Pin 2 Notes: Cannot be left unconnected                                   |
-| SYS_CLKIN0   | a      | NA            | None                             | None                | None          | VDD_REF        | Desc: Clock/Crystal Input Notes: Cannot be left unconnected                                       |
-| SYS_CLKOUT   | a      | A             | None                             | None                | None          |                | Desc: Processor Clock Output Notes: No notes                                                      |
-| SYS_FAULT    | InOut  | A             | None                             | None                | None          |                | Desc: Active Low Fault Output Notes: External pull-up required to keep signal in deasserted state |
-| SYS_HWRST    | Input  | NA            | None                             | None                | None          | VDD_EXT        | Desc: Processor Hardware Reset Control Notes: Cannot be left unconnected                          |
+| SignalName | Type | Driver Type | Internal Termination | Reset Termination | Reset Drive | Power Domain | Description and Notes |
+| - | - | - | - | - | - | - | - |
+| PE_01 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port E Position 1 Notes: See note 2 |
+| PE_02 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port E Position 2 Notes: See note 2 |
+| PE_03 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port E Position 3 Notes: See note 2 |
+| PE_04 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port E Position 4 Notes: See note 2 |
+| PE_05 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port E Position 5 Notes: See note 2 |
+| PE_06 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port E Position 6 Notes: See note 2 |
+| PE_07 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port E Position 7 Notes: See note 2 |
+| PE_08 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port E Position 8 Notes: See note 2 |
+| PE_09 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port E Position 9 Notes: See note 2 |
+| PE_10 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port E Position 10 Notes: See note 2 |
+| PE_11 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port E Position 11 Notes: See note 2 |
+| PE_12 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port E Position 12 Notes: See note 2 |
+| PE_13 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port E Position 13 Notes: See note 2 |
+| PE_14 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port E Position 14 Notes: See note 2 |
+| PE_15 | InOut | A | Programmable pull-up/pull-down 1 | None | None | VDD_EXT | Desc: Port E Position 15 Notes: See note 2 |
+| SYS_BMODE1 | Input | NA | None | None | None | VDD_EXT | Desc: Boot Mode Control Pin 1 Notes: Cannot be left unconnected |
+| SYS_BMODE0 | Input | NA | None | None | None | VDD_EXT | Desc: Boot Mode Control Pin 0 Notes: Cannot be left unconnected |
+| SYS_BMODE2 | Input | NA | None | None | None | VDD_EXT | Desc: Boot Mode Control Pin 2 Notes: Cannot be left unconnected |
+| SYS_CLKIN0 | a | NA | None | None | None | VDD_REF | Desc: Clock/Crystal Input Notes: Cannot be left unconnected |
+| SYS_CLKOUT | a | A | None | None | None |  | Desc: Processor Clock Output Notes: No notes |
+| SYS_FAULT | InOut | A | None | None | None |  | Desc: Active Low Fault Output Notes: External pull-up required to keep signal in deasserted state |
+| SYS_HWRST | Input | NA | None | None | None | VDD_EXT | Desc: Processor Hardware Reset Control Notes: Cannot be left unconnected |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 Table 22. ADSP-2183x/ADSP-SC83x Designer Quick Reference (Continued)
 
-| SignalName   | Type   | Driver Type   | Internal Termination   | Reset Termination   | Reset Drive   | Power Domain   | Description and Notes                                                                                                                                                                  |
-|--------------|--------|---------------|------------------------|---------------------|---------------|----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| SYS_RESOUT   | Output | A             | None                   | None                | L             | VDD_EXT        | Desc: Reset Output Notes: No notes                                                                                                                                                     |
-| SYS_XTAL0    | a      | NA            | None                   | None                | None          | VDD_REF        | Desc: Crystal Output Notes: Leave unconnected if an oscillator provides SYS_CLKIN0                                                                                                     |
-| VDD_ANA      | s      |               | None                   | None                | None          |                | Desc: AnalogVDD Notes: For lower noise on VDD_ANA, filtering on VDD_REF is recommended before connecting to VDD_ANA.                                                                   |
-| VDD_DMC      | s      |               | None                   | None                | None          |                | Desc:DMCVDD Notes: No notes                                                                                                                                                            |
-| VDD_EXT      | s      |               | None                   | None                | None          |                | Desc: External Voltage Domain Notes: No notes                                                                                                                                          |
-| VDD_FPLLANA  | s      |               | None                   | None                | None          |                | Desc: AnalogVDD for Frac-N PLL Notes: VDD_REF can be used to source VDD_FPLLANA. For lower noise on VDD_FPLLANA, filtering on VDD_REF is recommended before connecting to VDD_FPLLANA. |
-| VDD_INT      | s      |               | None                   | None                | None          |                | Desc: Internal Voltage Domain Notes: No notes                                                                                                                                          |
-| VDD_PLL      | s      |               | None                   | None                | None          |                | Desc: PLLVDD Notes: Connect to VDD_INT. For lower noiseonVDD_PLL,filteringonVDD_INTis recommended before connecting to VDD_PLL.                                                        |
-| VDD_REF      | s      |               | None                   | None                | None          |                | Desc: External Voltage Domain Notes: No notes                                                                                                                                          |
+| SignalName | Type | Driver Type | Internal Termination | Reset Termination | Reset Drive | Power Domain | Description and Notes |
+| - | - | - | - | - | - | - | - |
+| SYS_RESOUT | Output | A | None | None | L | VDD_EXT | Desc: Reset Output Notes: No notes |
+| SYS_XTAL0 | a | NA | None | None | None | VDD_REF | Desc: Crystal Output Notes: Leave unconnected if an oscillator provides SYS_CLKIN0 |
+| VDD_ANA | s |  | None | None | None |  | Desc: AnalogVDD Notes: For lower noise on VDD_ANA, filtering on VDD_REF is recommended before connecting to VDD_ANA. |
+| VDD_DMC | s |  | None | None | None |  | Desc:DMCVDD Notes: No notes |
+| VDD_EXT | s |  | None | None | None |  | Desc: External Voltage Domain Notes: No notes |
+| VDD_FPLLANA | s |  | None | None | None |  | Desc: AnalogVDD for Frac-N PLL Notes: VDD_REF can be used to source VDD_FPLLANA. For lower noise on VDD_FPLLANA, filtering on VDD_REF is recommended before connecting to VDD_FPLLANA. |
+| VDD_INT | s |  | None | None | None |  | Desc: Internal Voltage Domain Notes: No notes |
+| VDD_PLL | s |  | None | None | None |  | Desc: PLLVDD Notes: Connect to VDD_INT. For lower noiseonVDD_PLL,filteringonVDD_INTis recommended before connecting to VDD_PLL. |
+| VDD_REF | s |  | None | None | None |  | Desc: External Voltage Domain Notes: No notes |
 
 ## SPECIFICATIONS
 
@@ -2396,31 +2396,31 @@ Specifications are subject to change without notice. For information about produ
 
 All specifications and characteristics apply across the entire operating conditions range unless otherwise noted.
 
-| Parameter          |                                                   | Conditions        | Min                | Nominal         | Max                | Unit   |
-|--------------------|---------------------------------------------------|-------------------|--------------------|-----------------|--------------------|--------|
-| V DD_INT           | Internal (Core) Supply Voltage                    | 100MHz≤CCLK≤1GHz  | 0.95               | 1.00            | 1.05               | V      |
-| V DD_PLL           | PLL Supply Voltage                                |                   | 0.95               | 1.00            | 1.05               | V      |
-| V DD_FPLLANA       | Fractional PLL Supply Voltage                     |                   | 1.71               | 1.80            | 1.89               | V      |
-| V DD_EXT           | External (I/O) Supply Voltage                     |                   | 3.13               | 3.30            | 3.47               | V      |
-| V DD_ANA           | Analog Power Supply Voltage                       |                   | 1.71               | 1.80            | 1.89               | V      |
-| V DD_DMC 1         | DDR3L Controller Supply Voltage                   |                   | 1.34               | 1.39            | 1.44               | V      |
-| V DD_REF 2         | External (I/O) Reference Supply Voltage           |                   | 1.71               | 1.80            | 1.89               | V      |
-| V DDR_VREF 3       | DDR3L Reference Voltage                           |                   | 0.49 × V DD_DMC    | 0.50 × V DD_DMC | 0.51 × V DD_DMC    | V      |
-| V DELTA_EXT_REF 4  | (V DD_EXT - V DD_REF ) and (V DD_EXT - V DD_ANA ) |                   | -1.89              |                 | +1.89              | V      |
-| V HADC_REF 5       | HADC Reference Voltage                            |                   | 1.71               | 1.80            | V DD_ANA           | V      |
-| V HADC0_VINx       | HADC Input Voltage                                |                   | 0                  |                 | V HADC_REF + 0.09  | V      |
-| V IH 6             | High Level Input Voltage                          | V DD_EXT = 3.47 V | 2.0                |                 |                    | V      |
-| V IHCLKIN 2        | High Level Clock Input Voltage                    | V DD_REF = 1.89 V | 0.65 × V DD_REF    |                 | V DD_REF           | V      |
-| V IL 6             | Low Level Input Voltage                           | V DD_EXT = 3.13 V |                    |                 | 0.8                | V      |
-| V ILCLKIN 2        | Low Level Clock Input Voltage                     | V DD_REF = 1.71 V | -0.30              |                 | +0.35 × V DD_REF   | V      |
-| V IL_DDR3L 7       | Low Level Input Voltage                           | V DD_DMC = 1.34 V |                    |                 | V DDR_VREF - 0.175 | V      |
-| V IH_DDR3L 7       | High Level Input Voltage                          | V DD_DMC = 1.44 V | V DDR_VREF + 0.175 |                 |                    | V      |
-| CONSUMER GRADE     | CONSUMER GRADE                                    |                   |                    |                 |                    |        |
-| T J                | Junction Temperature 400-Ball BGA_ED              |                   | 0                  |                 | 125                | °C     |
-| INDUSTRIAL GRADE   | INDUSTRIAL GRADE                                  |                   |                    |                 |                    |        |
-| T J                | Junction Temperature 400-Ball BGA_ED              |                   | -40                |                 | +125               | °C     |
-| AUTOMOTIVE GRADE 8 | AUTOMOTIVE GRADE 8                                |                   |                    |                 |                    |        |
-| T J                | Junction Temperature 400-Ball BGA_ED              |                   | -40                |                 | +125               | °C     |
+| Parameter |  | Conditions | Min | Nominal | Max | Unit |
+| - | - | - | - | - | - | - |
+| V DD_INT | Internal (Core) Supply Voltage | 100MHz≤CCLK≤1GHz | 0.95 | 1.00 | 1.05 | V |
+| V DD_PLL | PLL Supply Voltage |  | 0.95 | 1.00 | 1.05 | V |
+| V DD_FPLLANA | Fractional PLL Supply Voltage |  | 1.71 | 1.80 | 1.89 | V |
+| V DD_EXT | External (I/O) Supply Voltage |  | 3.13 | 3.30 | 3.47 | V |
+| V DD_ANA | Analog Power Supply Voltage |  | 1.71 | 1.80 | 1.89 | V |
+| V DD_DMC 1 | DDR3L Controller Supply Voltage |  | 1.34 | 1.39 | 1.44 | V |
+| V DD_REF 2 | External (I/O) Reference Supply Voltage |  | 1.71 | 1.80 | 1.89 | V |
+| V DDR_VREF 3 | DDR3L Reference Voltage |  | 0.49 × V DD_DMC | 0.50 × V DD_DMC | 0.51 × V DD_DMC | V |
+| V DELTA_EXT_REF 4 | (V DD_EXT - V DD_REF ) and (V DD_EXT - V DD_ANA ) |  | -1.89 |  | +1.89 | V |
+| V HADC_REF 5 | HADC Reference Voltage |  | 1.71 | 1.80 | V DD_ANA | V |
+| V HADC0_VINx | HADC Input Voltage |  | 0 |  | V HADC_REF + 0.09 | V |
+| V IH 6 | High Level Input Voltage | V DD_EXT = 3.47 V | 2.0 |  |  | V |
+| V IHCLKIN 2 | High Level Clock Input Voltage | V DD_REF = 1.89 V | 0.65 × V DD_REF |  | V DD_REF | V |
+| V IL 6 | Low Level Input Voltage | V DD_EXT = 3.13 V |  |  | 0.8 | V |
+| V ILCLKIN 2 | Low Level Clock Input Voltage | V DD_REF = 1.71 V | -0.30 |  | +0.35 × V DD_REF | V |
+| V IL_DDR3L 7 | Low Level Input Voltage | V DD_DMC = 1.34 V |  |  | V DDR_VREF - 0.175 | V |
+| V IH_DDR3L 7 | High Level Input Voltage | V DD_DMC = 1.44 V | V DDR_VREF + 0.175 |  |  | V |
+| CONSUMER GRADE | CONSUMER GRADE |  |  |  |  |  |
+| T J | Junction Temperature 400-Ball BGA_ED |  | 0 |  | 125 | °C |
+| INDUSTRIAL GRADE | INDUSTRIAL GRADE |  |  |  |  |  |
+| T J | Junction Temperature 400-Ball BGA_ED |  | -40 |  | +125 | °C |
+| AUTOMOTIVE GRADE 8 | AUTOMOTIVE GRADE 8 |  |  |  |  |  |
+| T J | Junction Temperature 400-Ball BGA_ED |  | -40 |  | +125 | °C |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
@@ -2432,48 +2432,48 @@ Table 23 describes the core clock, system clock, and peripheral clock timing req
 
 Table 23. Clock Operating Conditions
 
-| Parameter       |                                                                                         | Conditions                                                                                           | Min   | Typ   | Max    | Unit     |
-|-----------------|-----------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------|-------|-------|--------|----------|
-| f CCLK          | Core Clock (CCLK) Frequency 1                                                           | f CCLK = 2 × f SYSCLK                                                                                | 100   |       | 1000   | MHz      |
-| f ARMCCLK       | Arm Cortex-M33 Core Clock (CCLK) Frequency                                              |                                                                                                      | 25    |       | 400    | MHz      |
-| f SYSCLK        | SYSCLK Frequency 2                                                                      |                                                                                                      | 50    |       | 500    | MHz      |
-| f SCLK0         | SCLK0 Frequency                                                                         | f SYSCLK =N×f SCLK0 whereN=2to6                                                                      | 30    |       | 125    | MHz      |
-| f SCLK1         | SCLK1 Frequency                                                                         | f SYSCLK ≥ f SCLK1                                                                                   |       |       | 333.33 | MHz      |
-| f DCLK          | DDR3L Clock (DCLK) Frequency 3                                                          | All combinations are supported except for: [f CCLK > 800 MHz and T j < 0°C and f CCLK :f DCLK = 2:1] | 300   |       | 800    | MHz      |
-| f OCLK          | Output Clock (OCLK) Frequency 4                                                         |                                                                                                      |       |       | 125    | MHz      |
-| f SYS_CLKOUTJ   | SYS_CLKOUT Period Jitter 5, 6                                                           |                                                                                                      |       | ±1    |        | %        |
-| f FRACNPLL_CLKJ | FRACNPLL RMS Period Jitter 7, 8                                                         |                                                                                                      |       | 30    |        | ps (RMS) |
-| f LCLKTPROG     | Programmed Link Port Transmit Clock                                                     |                                                                                                      |       |       | 125    | MHz      |
-| f LCLKREXT      | External Link Port Receive Clock 9, 10                                                  | f LCLKREXT ≤ f OCLK_0                                                                                |       |       | 125    | MHz      |
-| f SPTCLKPROG    | Programmed SPT Clock When Transmitting Data and Frame Sync                              |                                                                                                      |       |       | 62.5   | MHz      |
-| f SPTCLKPROG    | Programmed SPT Clock When Receiving Data or Frame Sync                                  |                                                                                                      |       |       | 31.25  | MHz      |
-| f SPTCLKPROG    | Programmed SPT Clock When Receiving Data or Frame Sync When RLRE Register Bit = 1 9, 10 | f SPTCLKEXT ≤ f SCLK0                                                                                |       |       | 62.5   | MHz      |
-| f SPTCLKEXT     | External SPT Clock When Receiving Data and Frame Sync 9, 10                             | f SPTCLKEXT ≤ f SCLK0                                                                                |       |       | 62.5   | MHz      |
-| f SPTCLKEXT     | External SPT Clock Transmitting Data or Frame Sync 9, 10                                | f SPTCLKEXT ≤ f SCLK0                                                                                |       |       | 31.25  | MHz      |
-| f SPICLKPROG    | Programmed SPI Clock When Transmitting Data                                             | f SPICLK :f SCLK0 ratio = 1:1                                                                        |       |       | 75     | MHz      |
-| f SPICLKPROG    | Programmed SPI Clock When Receiving Data                                                | f SPICLK :f SCLK0 ratio = 1:1                                                                        |       |       | 75     | MHz      |
-| f SPICLKPROG    | Programmed SPI Clock When Transmitting Data                                             | f SPICLK :f SCLK0 ratio = 1:2                                                                        |       |       | 62.5   | MHz      |
-| f SPICLKPROG    | Programmed SPI Clock When Receiving Data                                                | f SPICLK :f SCLK0 ratio = 1:2                                                                        |       |       | 62.5   | MHz      |
-| f SPICLKEXT     | External SPI Clock When Receiving Data 9, 10                                            | f SPICLKEXT ≤ f CDU_CLKO6                                                                            |       |       | 62.5   | MHz      |
-| f SPICLKEXT     | External SPI Clock When Transmitting Data 9, 10                                         | f SPICLKEXT ≤ f CDU_CLKO6                                                                            |       |       | 45     | MHz      |
-| f xSPICLKPROG   | Programmed xSPI Clock With Data Training and Without DQS 11                             |                                                                                                      |       |       | 80     | MHz      |
-| f xSPICLKPROG   | Programmed xSPI Clock With Data Training and With DQS 11                                |                                                                                                      |       |       | 125    | MHz      |
+| Parameter |  | Conditions | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| f CCLK | Core Clock (CCLK) Frequency 1 | f CCLK = 2 × f SYSCLK | 100 |  | 1000 | MHz |
+| f ARMCCLK | Arm Cortex-M33 Core Clock (CCLK) Frequency |  | 25 |  | 400 | MHz |
+| f SYSCLK | SYSCLK Frequency 2 |  | 50 |  | 500 | MHz |
+| f SCLK0 | SCLK0 Frequency | f SYSCLK =N×f SCLK0 whereN=2to6 | 30 |  | 125 | MHz |
+| f SCLK1 | SCLK1 Frequency | f SYSCLK ≥ f SCLK1 |  |  | 333.33 | MHz |
+| f DCLK | DDR3L Clock (DCLK) Frequency 3 | All combinations are supported except for: [f CCLK > 800 MHz and T j < 0°C and f CCLK :f DCLK = 2:1] | 300 |  | 800 | MHz |
+| f OCLK | Output Clock (OCLK) Frequency 4 |  |  |  | 125 | MHz |
+| f SYS_CLKOUTJ | SYS_CLKOUT Period Jitter 5, 6 |  |  | ±1 |  | % |
+| f FRACNPLL_CLKJ | FRACNPLL RMS Period Jitter 7, 8 |  |  | 30 |  | ps (RMS) |
+| f LCLKTPROG | Programmed Link Port Transmit Clock |  |  |  | 125 | MHz |
+| f LCLKREXT | External Link Port Receive Clock 9, 10 | f LCLKREXT ≤ f OCLK_0 |  |  | 125 | MHz |
+| f SPTCLKPROG | Programmed SPT Clock When Transmitting Data and Frame Sync |  |  |  | 62.5 | MHz |
+| f SPTCLKPROG | Programmed SPT Clock When Receiving Data or Frame Sync |  |  |  | 31.25 | MHz |
+| f SPTCLKPROG | Programmed SPT Clock When Receiving Data or Frame Sync When RLRE Register Bit = 1 9, 10 | f SPTCLKEXT ≤ f SCLK0 |  |  | 62.5 | MHz |
+| f SPTCLKEXT | External SPT Clock When Receiving Data and Frame Sync 9, 10 | f SPTCLKEXT ≤ f SCLK0 |  |  | 62.5 | MHz |
+| f SPTCLKEXT | External SPT Clock Transmitting Data or Frame Sync 9, 10 | f SPTCLKEXT ≤ f SCLK0 |  |  | 31.25 | MHz |
+| f SPICLKPROG | Programmed SPI Clock When Transmitting Data | f SPICLK :f SCLK0 ratio = 1:1 |  |  | 75 | MHz |
+| f SPICLKPROG | Programmed SPI Clock When Receiving Data | f SPICLK :f SCLK0 ratio = 1:1 |  |  | 75 | MHz |
+| f SPICLKPROG | Programmed SPI Clock When Transmitting Data | f SPICLK :f SCLK0 ratio = 1:2 |  |  | 62.5 | MHz |
+| f SPICLKPROG | Programmed SPI Clock When Receiving Data | f SPICLK :f SCLK0 ratio = 1:2 |  |  | 62.5 | MHz |
+| f SPICLKEXT | External SPI Clock When Receiving Data 9, 10 | f SPICLKEXT ≤ f CDU_CLKO6 |  |  | 62.5 | MHz |
+| f SPICLKEXT | External SPI Clock When Transmitting Data 9, 10 | f SPICLKEXT ≤ f CDU_CLKO6 |  |  | 45 | MHz |
+| f xSPICLKPROG | Programmed xSPI Clock With Data Training and Without DQS 11 |  |  |  | 80 | MHz |
+| f xSPICLKPROG | Programmed xSPI Clock With Data Training and With DQS 11 |  |  |  | 125 | MHz |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 Table 23. Clock Operating Conditions (Continued)
 
-| Parameter   |                                | Conditions                | Min   | Typ   |    Max | Unit   |
-|-------------|--------------------------------|---------------------------|-------|-------|--------|--------|
-| f TMRCLKEXT | External Timer Clock (TMx_CLK) | f TMRCLKEXT ≤ f SCLK0 / 4 |       |       | 31.25  | MHz    |
-| f BCLK      | Bit Clock Input toPDM          |                           |       |       | 24.576 | MHz    |
-| f PDM_CLK   | PDMOutput Clock                |                           |       |       |  6.144 | MHz    |
+| Parameter |  | Conditions | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| f TMRCLKEXT | External Timer Clock (TMx_CLK) | f TMRCLKEXT ≤ f SCLK0 / 4 |  |  | 31.25 | MHz |
+| f BCLK | Bit Clock Input toPDM |  |  |  | 24.576 | MHz |
+| f PDM_CLK | PDMOutput Clock |  |  |  | 6.144 | MHz |
 
 Table 24. Phase-Locked Loop (PLL) Operating Conditions
 
-| Parameter   |                     |   Max | Unit   |
-|-------------|---------------------|-------|--------|
-| f PLLCLK    | PLL Clock Frequency |     2 | GHz    |
+| Parameter |  | Max | Unit |
+| - | - | - | - |
+| f PLLCLK | PLL Clock Frequency | 2 | GHz |
 
 <!-- image -->
 
@@ -2487,44 +2487,44 @@ Figure 6. Clock Relationships and Divider Values
 
 All specifications and characteristics apply across the entire operating conditions range unless otherwise noted.
 
-| Parameter    |                                                           | Conditions                                                            | Min   | Typ   | Max   | Unit   |
-|--------------|-----------------------------------------------------------|-----------------------------------------------------------------------|-------|-------|-------|--------|
-| V OH         | High Level Output Voltage                                 | V DD_EXT = minimum, (I OH = -2.0 mA, DS1) 1 , (I OH = -4.0 mA, DS2) 2 | 2.4   |       |       | V      |
-| V OL         | Low Level Output Voltage                                  | V DD_EXT = minimum, (I OL = 2.0 mA, DS1) 1 , (I OL = 4.0 mA, DS2) 2   |       |       | 0.4   | V      |
-| V OH_XTAL 3  | High Level Output Voltage                                 | V DD_REF = minimum, I OH = -1.0mA                                     | 1.26  |       |       | V      |
-| V OL_XTAL 3  | Low Level Output Voltage                                  | V DD_REF = minimum, I OL = 1.0mA                                      |       |       | 0.45  | V      |
-| V OH_DDR3L 4 | High Level Output Voltage for DDR3L Drive Strength = 40Ω  | V DD_DDR = minimum, I OH = -2.5mA                                     | 1.02  |       |       | V      |
-| V OL_DDR3L 4 | Low Level Output Voltage for DDR3L Drive Strength = 40Ω   | V DD_DDR = minimum, I OL = 2.5mA                                      |       |       | 0.32  | V      |
-| V OH_DDR3L 4 | High Level Output Voltage for DDR3L Drive Strength = 60Ω  | V DD_DDR = minimum, I OH = -1.8mA                                     | 1.02  |       |       | V      |
-| V OL_DDR3L 4 | Low Level Output Voltage for DDR3L Drive Strength = 60Ω   | V DD_DDR = minimum, I OL = 1.8mA                                      |       |       | 0.32  | V      |
-| V OH_DDR3L 4 | High Level Output Voltage for DDR3L Drive Strength = 70Ω  | V DD_DDR = minimum, I OH = -1.5mA                                     | 1.02  |       |       | V      |
-| V OL_DDR3L 4 | Low Level Output Voltage for DDR3L Drive Strength = 70Ω   | V DD_DDR = minimum, I OL = 1.5mA                                      |       |       | 0.32  | V      |
-| V OH_DDR3L 4 | High Level Output Voltage for DDR3L Drive Strength = 90Ω  | V DD_DDR = minimum, I OH = -1.2mA                                     | 1.02  |       |       | V      |
-| V OL_DDR3L 4 | Low Level Output Voltage for DDR3L Drive Strength = 90Ω   | V DD_DDR = minimum, I OL = 1.2mA                                      |       |       | 0.32  | V      |
-| V OH_DDR3L 4 | High Level Output Voltage for DDR3L Drive Strength = 100Ω | V DD_DDR = minimum, I OH = -1.0mA                                     | 1.02  |       |       | V      |
-| V OL_DDR3L 4 | Low Level Output Voltage for DDR3L Drive Strength = 100Ω  | V DD_DDR = minimum, I OL = 1.0mA                                      |       |       | 0.32  | V      |
-| I IH 5       | High Level Input Current                                  | V DD_EXT = maximum, V IN = V DD_EXT maximum                           |       |       | 10    | µA     |
-| I IL 5       | Low Level Input Current                                   | V DD_EXT = maximum, V IN = 0 V                                        |       |       | 10    | µA     |
-| I IL_PU 6    | Low Level Input Current Pull-Up                           | V DD_EXT = maximum, V IN = 0 V                                        |       |       | 200   | µA     |
-| I IH_PD 7    | High Level Input Current Pull-Down                        | V DD_EXT = maximum, V IN = V DD_EXT maximum                           |       |       | 200   | µA     |
-| I OZH 8      | Three-State Leakage Current                               | V DD_EXT /V DD_DDR = maximum, V IN = V DD_EXT /V DD_DDR maximum       |       |       | 10    | µA     |
-| I OZL 8      | Three-State Leakage Current                               | V DD_EXT /V DD_DDR = maximum, V IN = 0 V                              |       |       | 10    | µA     |
-| C IN 9       | Input Capacitance                                         | T J = 25°C                                                            |       |       | 5     | pF     |
+| Parameter |  | Conditions | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| V OH | High Level Output Voltage | V DD_EXT = minimum, (I OH = -2.0 mA, DS1) 1 , (I OH = -4.0 mA, DS2) 2 | 2.4 |  |  | V |
+| V OL | Low Level Output Voltage | V DD_EXT = minimum, (I OL = 2.0 mA, DS1) 1 , (I OL = 4.0 mA, DS2) 2 |  |  | 0.4 | V |
+| V OH_XTAL 3 | High Level Output Voltage | V DD_REF = minimum, I OH = -1.0mA | 1.26 |  |  | V |
+| V OL_XTAL 3 | Low Level Output Voltage | V DD_REF = minimum, I OL = 1.0mA |  |  | 0.45 | V |
+| V OH_DDR3L 4 | High Level Output Voltage for DDR3L Drive Strength = 40Ω | V DD_DDR = minimum, I OH = -2.5mA | 1.02 |  |  | V |
+| V OL_DDR3L 4 | Low Level Output Voltage for DDR3L Drive Strength = 40Ω | V DD_DDR = minimum, I OL = 2.5mA |  |  | 0.32 | V |
+| V OH_DDR3L 4 | High Level Output Voltage for DDR3L Drive Strength = 60Ω | V DD_DDR = minimum, I OH = -1.8mA | 1.02 |  |  | V |
+| V OL_DDR3L 4 | Low Level Output Voltage for DDR3L Drive Strength = 60Ω | V DD_DDR = minimum, I OL = 1.8mA |  |  | 0.32 | V |
+| V OH_DDR3L 4 | High Level Output Voltage for DDR3L Drive Strength = 70Ω | V DD_DDR = minimum, I OH = -1.5mA | 1.02 |  |  | V |
+| V OL_DDR3L 4 | Low Level Output Voltage for DDR3L Drive Strength = 70Ω | V DD_DDR = minimum, I OL = 1.5mA |  |  | 0.32 | V |
+| V OH_DDR3L 4 | High Level Output Voltage for DDR3L Drive Strength = 90Ω | V DD_DDR = minimum, I OH = -1.2mA | 1.02 |  |  | V |
+| V OL_DDR3L 4 | Low Level Output Voltage for DDR3L Drive Strength = 90Ω | V DD_DDR = minimum, I OL = 1.2mA |  |  | 0.32 | V |
+| V OH_DDR3L 4 | High Level Output Voltage for DDR3L Drive Strength = 100Ω | V DD_DDR = minimum, I OH = -1.0mA | 1.02 |  |  | V |
+| V OL_DDR3L 4 | Low Level Output Voltage for DDR3L Drive Strength = 100Ω | V DD_DDR = minimum, I OL = 1.0mA |  |  | 0.32 | V |
+| I IH 5 | High Level Input Current | V DD_EXT = maximum, V IN = V DD_EXT maximum |  |  | 10 | µA |
+| I IL 5 | Low Level Input Current | V DD_EXT = maximum, V IN = 0 V |  |  | 10 | µA |
+| I IL_PU 6 | Low Level Input Current Pull-Up | V DD_EXT = maximum, V IN = 0 V |  |  | 200 | µA |
+| I IH_PD 7 | High Level Input Current Pull-Down | V DD_EXT = maximum, V IN = V DD_EXT maximum |  |  | 200 | µA |
+| I OZH 8 | Three-State Leakage Current | V DD_EXT /V DD_DDR = maximum, V IN = V DD_EXT /V DD_DDR maximum |  |  | 10 | µA |
+| I OZL 8 | Three-State Leakage Current | V DD_EXT /V DD_DDR = maximum, V IN = 0 V |  |  | 10 | µA |
+| C IN 9 | Input Capacitance | T J = 25°C |  |  | 5 | pF |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
-| Parameter   |                          | Conditions                                                                                                                                                                                                                        | Min     | Unit   |
-|-------------|--------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|--------|
-| I DD_IDLE   | V DD_INT Current in Idle | f CCLK(SHARC-FX) = 1000 MHz f CCLK(M33) = 333MHz ASF SHARC-FX = 0.14 ASF M33 = 0.59 f SYSCLK = 500 MHz f SCLK0 = 125MHz f SCLK1 = 333.33 MHz (Other clocks are disabled) No peripheral or DMAactivity T J = 25°C V DD_INT = 1.0 V | 815 Typ | mA     |
-| I DD_TYP    | V DD_INT Current         | f CCLK(SHARC-FX) = 1000 MHz f CCLK(M33) = 333MHz ASF SHARC-FX = 1 ASF M33 = 1 f SYSCLK = 500 MHz f SCLK0 = 125MHz f SCLK1 = 333.33 MHz (Other clocks are disabled) DMAdata rate = 453 MB/s T J = 25°C V DD_INT = 1.0 V            | 2674    | mA     |
-| I DD_IDLE   | V DD_INT Current in Idle | f CCLK(SHARC-FX) = 800MHz f CCLK(M33) = 400MHz ASF SHARC-FX = 0.14 ASF M33 = 0.59 f SYSCLK = 400 MHz f SCLK0 = 100MHz f SCLK1 = 320MHz (Other clocks are disabled) No peripheral or DMAactivity T J = 25°C V DD_INT = 1.0 V       | 685     | mA     |
-| I DD_TYP    | V DD_INT Current         | f CCLK(SHARC-FX) = 800MHz f CCLK(M33) = 400MHz ASF SHARC-FX = 1 ASF M33 = 1 f SYSCLK = 400 MHz f SCLK0 = 100MHz f SCLK1 = 320MHz (Other clocks are disabled) DMAdata rate = 453 MB/s T J = 25°C V DD_INT = 1.0 V                  | 2180    | mA     |
+| Parameter |  | Conditions | Min | Unit |
+| - | - | - | - | - |
+| I DD_IDLE | V DD_INT Current in Idle | f CCLK(SHARC-FX) = 1000 MHz f CCLK(M33) = 333MHz ASF SHARC-FX = 0.14 ASF M33 = 0.59 f SYSCLK = 500 MHz f SCLK0 = 125MHz f SCLK1 = 333.33 MHz (Other clocks are disabled) No peripheral or DMAactivity T J = 25°C V DD_INT = 1.0 V | 815 Typ | mA |
+| I DD_TYP | V DD_INT Current | f CCLK(SHARC-FX) = 1000 MHz f CCLK(M33) = 333MHz ASF SHARC-FX = 1 ASF M33 = 1 f SYSCLK = 500 MHz f SCLK0 = 125MHz f SCLK1 = 333.33 MHz (Other clocks are disabled) DMAdata rate = 453 MB/s T J = 25°C V DD_INT = 1.0 V | 2674 | mA |
+| I DD_IDLE | V DD_INT Current in Idle | f CCLK(SHARC-FX) = 800MHz f CCLK(M33) = 400MHz ASF SHARC-FX = 0.14 ASF M33 = 0.59 f SYSCLK = 400 MHz f SCLK0 = 100MHz f SCLK1 = 320MHz (Other clocks are disabled) No peripheral or DMAactivity T J = 25°C V DD_INT = 1.0 V | 685 | mA |
+| I DD_TYP | V DD_INT Current | f CCLK(SHARC-FX) = 800MHz f CCLK(M33) = 400MHz ASF SHARC-FX = 1 ASF M33 = 1 f SYSCLK = 400 MHz f SCLK0 = 100MHz f SCLK1 = 320MHz (Other clocks are disabled) DMAdata rate = 453 MB/s T J = 25°C V DD_INT = 1.0 V | 2180 | mA |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
-| Parameter   | Conditions                           | Min   | Typ   | Max                                                                        | Unit   |
-|-------------|--------------------------------------|-------|-------|----------------------------------------------------------------------------|--------|
-| I DD_INT 10 | f CCLK  0MHz f SCLK0/SCLK1  0 MHz |       |       | I DD_INT_TOT See equation in the Total Internal Power Dissipation section. | mA     |
+| Parameter | Conditions | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| I DD_INT 10 | f CCLK  0MHz f SCLK0/SCLK1  0 MHz |  |  | I DD_INT_TOT See equation in the Total Internal Power Dissipation section. | mA |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
@@ -2543,23 +2543,23 @@ where I DD\_INT\_STATIC is the sole contributor to the static power dissipation 
 
 Table 25. Static Current-IDD\_INT\_STATIC (mA)
 
-|          | Voltage (V DD_INT )   | Voltage (V DD_INT )   | Voltage (V DD_INT )   |
-|----------|-----------------------|-----------------------|-----------------------|
-| T J (°C) | 0.95V                 | 1.00V                 | 1.05V                 |
-| -40      | 14                    | 19                    | 26                    |
-| -20      | 21                    | 28                    | 37                    |
-| -10      | 27                    | 36                    | 47                    |
-| 0        | 37                    | 47                    | 61                    |
-| +10      | 50                    | 63                    | 80                    |
-| +25      | 81                    | 99                    | 123                   |
-| +40      | 131                   | 157                   | 191                   |
-| +55      | 211                   | 251                   | 299                   |
-| +70      | 337                   | 395                   | 465                   |
-| +85      | 527                   | 612                   | 714                   |
-| +100     | 807                   | 931                   | 1078                  |
-| +105     | 935                   | 1075                  | 1244                  |
-| +115     | 1234                  | 1414                  | 1632                  |
-| +125     | 1626                  | 1864                  | 2150                  |
+|  | Voltage (V DD_INT ) | Voltage (V DD_INT ) | Voltage (V DD_INT ) |
+| - | - | - | - |
+| T J (°C) | 0.95V | 1.00V | 1.05V |
+| -40 | 14 | 19 | 26 |
+| -20 | 21 | 28 | 37 |
+| -10 | 27 | 36 | 47 |
+| 0 | 37 | 47 | 61 |
+| +10 | 50 | 63 | 80 |
+| +25 | 81 | 99 | 123 |
+| +40 | 131 | 157 | 191 |
+| +55 | 211 | 251 | 299 |
+| +70 | 337 | 395 | 465 |
+| +85 | 527 | 612 | 714 |
+| +100 | 807 | 931 | 1078 |
+| +105 | 935 | 1075 | 1244 |
+| +115 | 1234 | 1414 | 1632 |
+| +125 | 1626 | 1864 | 2150 |
 
 The other nine addends in the IDD\_INT\_TOT equation comprise the dynamic power dissipation component and fall into four broad categories: application dependent currents, clock currents, currents from high speed peripheral operation, and data transmission currents.
 
@@ -2573,59 +2573,59 @@ I DD\_INT\_CCLK\_SHARCFX\_DYN = Table 28 × ASFSHARCFX I DD\_INT\_CCLK\_M33\_DYN
 
 Table 26. Activity Scaling Factors for the SHARC-FX Core (ASFSHARCFX)
 
-| I DD_INT Power Vector   |   ASF |
-|-------------------------|-------|
-| I DD-IDLE               |  0.14 |
-| I DD-NOP                |  0.36 |
-| I DD-TYP_3070           |  0.61 |
-| I DD-TYP_5050           |  0.79 |
-| I DD-TYP_7030           |  1    |
-| I DD-PEAK_100           |  1.28 |
+| I DD_INT Power Vector | ASF |
+| - | - |
+| I DD-IDLE | 0.14 |
+| I DD-NOP | 0.36 |
+| I DD-TYP_3070 | 0.61 |
+| I DD-TYP_5050 | 0.79 |
+| I DD-TYP_7030 | 1 |
+| I DD-PEAK_100 | 1.28 |
 
 Table 27. Activity Scaling Factors for the Arm Cortex-M33 Core (ASFM33)
 
-| I DD_INT Power Vector   |   ASF |
-|-------------------------|-------|
-| I DD-IDLE               |  0.59 |
-| I DD-DHRYSTONE          |  1    |
+| I DD_INT Power Vector | ASF |
+| - | - |
+| I DD-IDLE | 0.59 |
+| I DD-DHRYSTONE | 1 |
 
 Table 28. Dynamic Current for SHARC-FX Core (mA, with ASF = 1.00)
 
-|              | Voltage (V DD_INT )   | Voltage (V DD_INT )   | Voltage (V DD_INT )   |
-|--------------|-----------------------|-----------------------|-----------------------|
-| f CCLK (MHz) | 0.95V                 | 1.00V                 | 1.05V                 |
-| 600          | 1206                  | 1269                  | 1332                  |
-| 650          | 1306                  | 1375                  | 1443                  |
-| 700          | 1406                  | 1481                  | 1555                  |
-| 750          | 1507                  | 1586                  | 1666                  |
-| 800          | 1607                  | 1692                  | 1777                  |
-| 850          | 1708                  | 1798                  | 1888                  |
-| 900          | 1808                  | 1904                  | 1999                  |
-| 950          | 1909                  | 2009                  | 2110                  |
-| 1000         | 2009                  | 2115                  | 2221                  |
+|  | Voltage (V DD_INT ) | Voltage (V DD_INT ) | Voltage (V DD_INT ) |
+| - | - | - | - |
+| f CCLK (MHz) | 0.95V | 1.00V | 1.05V |
+| 600 | 1206 | 1269 | 1332 |
+| 650 | 1306 | 1375 | 1443 |
+| 700 | 1406 | 1481 | 1555 |
+| 750 | 1507 | 1586 | 1666 |
+| 800 | 1607 | 1692 | 1777 |
+| 850 | 1708 | 1798 | 1888 |
+| 900 | 1808 | 1904 | 1999 |
+| 950 | 1909 | 2009 | 2110 |
+| 1000 | 2009 | 2115 | 2221 |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 Table 29. Dynamic Current for Arm Cortex-M33 Core (mA, with ASF = 1.00)
 
-|              | Voltage (V DD_INT )   | Voltage (V DD_INT )   | Voltage (V DD_INT )   |
-|--------------|-----------------------|-----------------------|-----------------------|
-| f CCLK (MHz) | 0.95V                 | 1.00V                 | 1.05V                 |
-| 25           | 2                     | 2                     | 3                     |
-| 50           | 5                     | 5                     | 5                     |
-| 100          | 9                     | 10                    | 10                    |
-| 150          | 14                    | 15                    | 16                    |
-| 200          | 19                    | 20                    | 21                    |
-| 220          | 21                    | 22                    | 23                    |
-| 240          | 23                    | 24                    | 25                    |
-| 260          | 24                    | 26                    | 27                    |
-| 280          | 26                    | 28                    | 29                    |
-| 300          | 28                    | 30                    | 31                    |
-| 320          | 30                    | 32                    | 33                    |
-| 333          | 31                    | 33                    | 35                    |
-| 360          | 34                    | 36                    | 37                    |
-| 380          | 36                    | 38                    | 40                    |
-| 400          | 38                    | 40                    | 42                    |
+|  | Voltage (V DD_INT ) | Voltage (V DD_INT ) | Voltage (V DD_INT ) |
+| - | - | - | - |
+| f CCLK (MHz) | 0.95V | 1.00V | 1.05V |
+| 25 | 2 | 2 | 3 |
+| 50 | 5 | 5 | 5 |
+| 100 | 9 | 10 | 10 |
+| 150 | 14 | 15 | 16 |
+| 200 | 19 | 20 | 21 |
+| 220 | 21 | 22 | 23 |
+| 240 | 23 | 24 | 25 |
+| 260 | 24 | 26 | 27 |
+| 280 | 26 | 28 | 29 |
+| 300 | 28 | 30 | 31 |
+| 320 | 30 | 32 | 33 |
+| 333 | 31 | 33 | 35 |
+| 360 | 34 | 36 | 37 |
+| 380 | 36 | 38 | 40 |
+| 400 | 38 | 40 | 42 |
 
 ## Clock Current
 
@@ -2643,36 +2643,36 @@ The data transmission current represents the power dissipated when moving data t
 
 ## Table 30. HADC Electrical Characteristics
 
-| Parameter           | Conditions                                                                   |   Typ | Unit   |
-|---------------------|------------------------------------------------------------------------------|-------|--------|
-| I DD_HADC_IDLE      | Current consumption on V DD_HADC HADC is powered on, but not converting      |   2   | mA     |
-| I DD_HADC_ACTIVE    | Current consumption on V DD_HADC during a conversion                         |   2.5 | mA     |
-| I DD_HADC_POWERDOWN | Current consumption on V DD_HADC Analog circuitry of the HADCis powered down |  40   | µA     |
+| Parameter | Conditions | Typ | Unit |
+| - | - | - | - |
+| I DD_HADC_IDLE | Current consumption on V DD_HADC HADC is powered on, but not converting | 2 | mA |
+| I DD_HADC_ACTIVE | Current consumption on V DD_HADC during a conversion | 2.5 | mA |
+| I DD_HADC_POWERDOWN | Current consumption on V DD_HADC Analog circuitry of the HADCis powered down | 40 | µA |
 
 ## HADC DC Accuracy
 
 Table 31. HADC DC Accuracy for BGA\_ED 1
 
-| Parameter                       | Typ   | Unit 2   |
-|---------------------------------|-------|----------|
-| Resolution                      | 10    | Bits     |
-| No Missing Codes (NMC)          | 10    | Bits     |
-| Integral Nonlinearity (INL)     | ±3    | LSB      |
-| Differential Nonlinearity (DNL) | ±1    | LSB      |
-| Offset Error                    | ±10   | LSB      |
-| Offset Error Matching           | ±10   | LSB      |
-| Gain Error                      | ±3    | LSB      |
-| Gain Error Matching             | ±5    | LSB      |
+| Parameter | Typ | Unit 2 |
+| - | - | - |
+| Resolution | 10 | Bits |
+| No Missing Codes (NMC) | 10 | Bits |
+| Integral Nonlinearity (INL) | ±3 | LSB |
+| Differential Nonlinearity (DNL) | ±1 | LSB |
+| Offset Error | ±10 | LSB |
+| Offset Error Matching | ±10 | LSB |
+| Gain Error | ±3 | LSB |
+| Gain Error Matching | ±5 | LSB |
 
 ## HADC Timing Specifications
 
 Table 32. HADC Timing Specifications
 
-| Parameter         | Typ           | Max   | Unit   |
-|-------------------|---------------|-------|--------|
-| Conversion Time 1 | 20 × T SAMPLE |       | µs     |
-| Throughput Range  |               | 1     | MSPS   |
-| T WAKEUP          |               | 100   | µs     |
+| Parameter | Typ | Max | Unit |
+| - | - | - | - |
+| Conversion Time 1 | 20 × T SAMPLE |  | µs |
+| Throughput Range |  | 1 | MSPS |
+| T WAKEUP |  | 100 | µs |
 
 ## TMU
 
@@ -2680,18 +2680,18 @@ Table 32. HADC Timing Specifications
 
 ## Table 33. TMU Characteristics
 
-| Parameter   | Typ   | Unit   |
-|-------------|-------|--------|
-| Resolution  | 1     | °C     |
-| Accuracy    | ±4.5  | °C     |
+| Parameter | Typ | Unit |
+| - | - | - |
+| Resolution | 1 | °C |
+| Accuracy | ±4.5 | °C |
 
 ## Table 34. TMU Gain and Offset
 
-| Junction Temperature Range   | TMU_GAIN TMU_OFFSET          |
-|------------------------------|------------------------------|
-| -40°C to +40°C               | Contact Analog Devices, Inc. |
-| 40°C to 85°C                 | Contact Analog Devices, Inc. |
-| 85°C to 125°C                | Contact Analog Devices, Inc. |
+| Junction Temperature Range | TMU_GAIN TMU_OFFSET |
+| - | - |
+| -40°C to +40°C | Contact Analog Devices, Inc. |
+| 40°C to 85°C | Contact Analog Devices, Inc. |
+| 85°C to 125°C | Contact Analog Devices, Inc. |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
@@ -2699,32 +2699,32 @@ Stresses at or above those listed in Table 35 may cause permanent damage to the 
 
 ## Table 35. Absolute Maximum Ratings
 
-| Parameter                                                            | Rating                     |
-|----------------------------------------------------------------------|----------------------------|
-| Internal (Core) Supply Voltage (V DD_INT )                           | -0.3 V to +1.05 V          |
-| PLL Supply Voltage (V DD_PLL )                                       | -0.3 V to +1.05 V          |
-| External (I/O) Supply Voltage (V DD_EXT )                            | -0.3 V to +3.47 V          |
-| External (I/O) Reference Supply Voltage (V DD_REF )                  | -0.3 V to +1.89 V          |
-| (V DD_EXT - V DD_REF ) and (V DD_EXT - V DD_ANA ) (V DELTA_EXT_REF ) | -1.89 V to +1.89 V         |
-| DDR3L Controller Supply Voltage (V DD_DMC )                          | -0.3 V to +1.60 V          |
-| Analog Supply Voltage (V DD_ANA )                                    | -0.3 V to +1.89 V          |
-| Fractional PLL Supply Voltage (V DD_FPLLANA )                        | -0.3 V to +1.89 V          |
-| HADC Reference Voltage (V HADC_REF )                                 | -0.3 V to +1.89 V          |
-| DDR3L Input Voltage 1                                                | -0.3 V to +1.60 V          |
-| Digital Input Voltage 1, 2                                           | -0.3 V to +3.47 V          |
-| TWI Input Voltage 1, 3                                               | -0.3 V to +3.47 V          |
-| Output Voltage Swing                                                 | -0.3 V to V DD_EXT +0.5 V  |
-| Analog Input Voltage 4                                               | -0.2 V to V DD_ANA +0.09 V |
+| Parameter | Rating |
+| - | - |
+| Internal (Core) Supply Voltage (V DD_INT ) | -0.3 V to +1.05 V |
+| PLL Supply Voltage (V DD_PLL ) | -0.3 V to +1.05 V |
+| External (I/O) Supply Voltage (V DD_EXT ) | -0.3 V to +3.47 V |
+| External (I/O) Reference Supply Voltage (V DD_REF ) | -0.3 V to +1.89 V |
+| (V DD_EXT - V DD_REF ) and (V DD_EXT - V DD_ANA ) (V DELTA_EXT_REF ) | -1.89 V to +1.89 V |
+| DDR3L Controller Supply Voltage (V DD_DMC ) | -0.3 V to +1.60 V |
+| Analog Supply Voltage (V DD_ANA ) | -0.3 V to +1.89 V |
+| Fractional PLL Supply Voltage (V DD_FPLLANA ) | -0.3 V to +1.89 V |
+| HADC Reference Voltage (V HADC_REF ) | -0.3 V to +1.89 V |
+| DDR3L Input Voltage 1 | -0.3 V to +1.60 V |
+| Digital Input Voltage 1, 2 | -0.3 V to +3.47 V |
+| TWI Input Voltage 1, 3 | -0.3 V to +3.47 V |
+| Output Voltage Swing | -0.3 V to V DD_EXT +0.5 V |
+| Analog Input Voltage 4 | -0.2 V to V DD_ANA +0.09 V |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 ## Table 35. Absolute Maximum Ratings (Continued)
 
-| Parameter                         | Rating              |
-|-----------------------------------|---------------------|
-| I OH /I OL Current per Signal 2   | 6 mA(maximum)       |
-| Storage Temperature Range         | -65  C to +150  C |
-| Junction Temperature While Biased | 125  C             |
+| Parameter | Rating |
+| - | - |
+| I OH /I OL Current per Signal 2 | 6 mA(maximum) |
+| Storage Temperature Range | -65  C to +150  C |
+| Junction Temperature While Biased | 125  C |
 
 1 Applies only when the related power supply (VDD\_DMC or VDD\_EXT) is within specification. When the power supply is below specification, the range is the voltage being applied to that power domain ± 0.2 V.
 
@@ -2736,15 +2736,15 @@ Stresses at or above those listed in Table 35 may cause permanent damage to the 
 
 ## Table 36. Maximum Duty Cycle for Input Transient Voltage for VDD\_INT and VDD\_EXT
 
-|   V DD_INT (V) 1 | V DD_EXT (V) 1   | MaximumDutyCycle 2   |
-|------------------|------------------|----------------------|
-|            1.12  |                  | 5%                   |
-|            1.103 |                  | 10%                  |
-|            1.086 |                  | 20%                  |
-|            1.077 |                  | 30%                  |
-|            1.065 |                  | 50%                  |
-|            1.056 |                  | 75%                  |
-|            1.05  | 3.470            | 100%                 |
+| V DD_INT (V) 1 | V DD_EXT (V) 1 | MaximumDutyCycle 2 |
+| - | - | - |
+| 1.12 |  | 5% |
+| 1.103 |  | 10% |
+| 1.086 |  | 20% |
+| 1.077 |  | 30% |
+| 1.065 |  | 50% |
+| 1.056 |  | 75% |
+| 1.05 | 3.470 | 100% |
 
 1 The individual values cannot be combined for analysis of a single instance of overshoot or undershoot. The worst case observed value must fall within one of the voltages specified and the total duration of the overshoot or undershoot (exceeding the 100% case) must be less than or equal to the corresponding duty cycle.
 
@@ -2752,9 +2752,9 @@ Stresses at or above those listed in Table 35 may cause permanent damage to the 
 
 ## Table 37. Maximum Duty Cycle for Input Transient Voltage
 
-|   3.3VV IN Max(V) 1 |   1.8VV IN Max(V) 1 | MaximumDutyCycle 2   |
-|---------------------|---------------------|----------------------|
-|                3.47 |                1.89 | 100%                 |
+| 3.3VV IN Max(V) 1 | 1.8VV IN Max(V) 1 | MaximumDutyCycle 2 |
+| - | - | - |
+| 3.47 | 1.89 | 100% |
 
 1 The individual values cannot be combined for analysis of a single instance of overshoot or undershoot. The worst case observed value must fall within one of the voltages specified and the total duration of the overshoot or undershoot (exceeding the 100% case) must be less than or equal to the corresponding duty cycle.
 
@@ -2785,12 +2785,12 @@ In Figure 7, the VDD\_SUPPLIES are VDD\_INT, VDD\_EXT, VDD\_DMC, VDD\_REF, and V
 
 Figure 7. Power-Up Reset Timing
 
-| Parameter            |                                                                                                                                                     | Min Max     | Unit   |
-|----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|-------------|--------|
-| Timing Requirement s | Timing Requirement s                                                                                                                                |             |        |
-| t RST_IN_PWR         | SYS_HWRST Deasserted after V DD_SUPPLIES (V DD_INT , V DD_EXT , V DD_DMC , V DD_REF , V DD_ANA ) and SYS_CLKIN0 are Stable and Within Specification | 11 × t CKIN | ns     |
-| t PWR_UP             | V DD_SUPPLIES Power Ramp Up                                                                                                                         | 100         | μs     |
-| t PWR_DOWN           | V DD_SUPPLIES Power Ramp Down                                                                                                                       | 100         | μs     |
+| Parameter |  | Min Max | Unit |
+| - | - | - | - |
+| Timing Requirement s | Timing Requirement s |  |  |
+| t RST_IN_PWR | SYS_HWRST Deasserted after V DD_SUPPLIES (V DD_INT , V DD_EXT , V DD_DMC , V DD_REF , V DD_ANA ) and SYS_CLKIN0 are Stable and Within Specification | 11 × t CKIN | ns |
+| t PWR_UP | V DD_SUPPLIES Power Ramp Up | 100 | μs |
+| t PWR_DOWN | V DD_SUPPLIES Power Ramp Down | 100 | μs |
 
 <!-- image -->
 
@@ -2804,14 +2804,14 @@ Table 39 and Figure 9 describe clock and reset operations related to the CGU and
 
 ## Table 39. Clock and Reset Timing
 
-| Parameter           |                                                 | Min Max     | Unit   |
-|---------------------|-------------------------------------------------|-------------|--------|
-| Timing Requirements | Timing Requirements                             |             |        |
-| f CKIN              | SYS_CLKIN0 Frequency (Crystal) 1, 2             | 20 30       | MHz    |
-|                     | SYS_CLKIN0 Frequency (External SYS_CLKIN0) 1, 2 | 20 30       | MHz    |
-| t CKINL             | SYS_CLKIN0 Low Pulse 1                          | 16.67       | ns     |
-| t CKINH             | SYS_CLKIN0 High Pulse 1                         | 16.67       | ns     |
-| t WRST              | RESET Asserted Pulse Width Low 3                | 11 × t CKIN | ns     |
+| Parameter |  | Min Max | Unit |
+| - | - | - | - |
+| Timing Requirements | Timing Requirements |  |  |
+| f CKIN | SYS_CLKIN0 Frequency (Crystal) 1, 2 | 20 30 | MHz |
+|  | SYS_CLKIN0 Frequency (External SYS_CLKIN0) 1, 2 | 20 30 | MHz |
+| t CKINL | SYS_CLKIN0 Low Pulse 1 | 16.67 | ns |
+| t CKINH | SYS_CLKIN0 High Pulse 1 | 16.67 | ns |
+| t WRST | RESET Asserted Pulse Width Low 3 | 11 × t CKIN | ns |
 
 Figure 9. Clock and Reset Timing
 
@@ -2843,17 +2843,17 @@ Calculation of the link receiver data setup and hold relative to the link clock 
 
 ## Table 40. LPs-Receive 1
 
-| Parameter                | Min                                   | Max                         | Unit   |
-|--------------------------|---------------------------------------|-----------------------------|--------|
-| Timing                   | Requirements                          |                             |        |
-| f LCLKREXT               | LPx_CLK Frequency                     | 125                         | MHz    |
-| t SLDCL                  | Data Setup Before LPx_CLK Low         | 1.5                         | ns     |
-| t HLDCL                  | Data Hold After LPx_CLK Low           | 1.4                         | ns     |
-| t LCLKEW                 | LPx_CLK Period 2                      | t LCLKREXT - 1              | ns     |
-| t LCLKRWL                | LPx_CLK Width Low 2                   | 0.5 × t LCLKREXT            | ns     |
-| t LCLKRWH                | LPx_CLK Width High 2                  | 0.5 × t LCLKREXT            | ns     |
-| Switching Characteristic | Switching Characteristic              |                             |        |
-| t DLALC                  | LPx_ACK Low Delay After LPx_CLK Low 3 | 1.5 × t CDU_CLKO8 + 4 2.5 × | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Timing | Requirements |  |  |
+| f LCLKREXT | LPx_CLK Frequency | 125 | MHz |
+| t SLDCL | Data Setup Before LPx_CLK Low | 1.5 | ns |
+| t HLDCL | Data Hold After LPx_CLK Low | 1.4 | ns |
+| t LCLKEW | LPx_CLK Period 2 | t LCLKREXT - 1 | ns |
+| t LCLKRWL | LPx_CLK Width Low 2 | 0.5 × t LCLKREXT | ns |
+| t LCLKRWH | LPx_CLK Width High 2 | 0.5 × t LCLKREXT | ns |
+| Switching Characteristic | Switching Characteristic |  |  |
+| t DLALC | LPx_ACK Low Delay After LPx_CLK Low 3 | 1.5 × t CDU_CLKO8 + 4 2.5 × | ns |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
@@ -2865,18 +2865,18 @@ Figure 10. LPs-Receive
 
 Table 41. LPs-Transmit 1
 
-| Parameter                 |                                      | Min                    | Max                                    | Unit   |
-|---------------------------|--------------------------------------|------------------------|----------------------------------------|--------|
-| Timing Requirements       | Timing Requirements                  |                        |                                        |        |
-| t SLACH                   | LPx_ACK Setup Before LPx_CLK Low     | 2 × t CDU_CLKO8 + 13.5 |                                        | ns     |
-| t HLACH                   | LPx_ACK Hold After LPx_CLK Low       | -2.5                   |                                        | ns     |
-| Switching Characteristics | Switching Characteristics            |                        |                                        |        |
-| t DLDCH                   | Data Delay After LPx_CLK High        |                        | 2.23                                   | ns     |
-| t HLDCH                   | Data Hold After LPx_CLK High         | -1.04                  |                                        | ns     |
-| t LCLKTWL 2               | LPx_CLK Width Low                    | 0.4 × t LCLKTPROG      | 0.63 × t LCLKTPROG                     | ns     |
-| t LCLKTWH 2               | LPx_CLK Width High                   | 0.45 × t LCLKTPROG     | 0.63 × t LCLKTPROG                     | ns     |
-| t LCLKTW 2                | LPx_CLK Period                       | N×t LCLKTPROG - 0.8    |                                        | ns     |
-| t DLACLK                  | LPx_CLK Low Delay After LPx_ACK High | t CDU_CLKO8 + 4        | 2 × t CDU_CLKO8 + 1 × t CDU_CLKO8 + 10 | ns     |
+| Parameter |  | Min | Max | Unit |
+| - | - | - | - | - |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t SLACH | LPx_ACK Setup Before LPx_CLK Low | 2 × t CDU_CLKO8 + 13.5 |  | ns |
+| t HLACH | LPx_ACK Hold After LPx_CLK Low | -2.5 |  | ns |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t DLDCH | Data Delay After LPx_CLK High |  | 2.23 | ns |
+| t HLDCH | Data Hold After LPx_CLK High | -1.04 |  | ns |
+| t LCLKTWL 2 | LPx_CLK Width Low | 0.4 × t LCLKTPROG | 0.63 × t LCLKTPROG | ns |
+| t LCLKTWH 2 | LPx_CLK Width High | 0.45 × t LCLKTPROG | 0.63 × t LCLKTPROG | ns |
+| t LCLKTW 2 | LPx_CLK Period | N×t LCLKTPROG - 0.8 |  | ns |
+| t DLACLK | LPx_CLK Low Delay After LPx_ACK High | t CDU_CLKO8 + 4 | 2 × t CDU_CLKO8 + 1 × t CDU_CLKO8 + 10 | ns |
 
 <!-- image -->
 
@@ -2890,17 +2890,17 @@ Link ports DDR mode is a same edge protocol. It drives and samples data on the s
 
 ## Table 42. LPs DDR-Receive 1
 
-| Parameter                | Min                                   | Max                         | Unit   |
-|--------------------------|---------------------------------------|-----------------------------|--------|
-| Timing                   | Requirements                          |                             |        |
-| f LCLKREXT               | LPx_CLK Frequency                     | 125                         | MHz    |
-| t SLDCL                  | Data Setup Before LPx_CLK             | 0.85                        | ns     |
-| t HLDCL                  | Data Hold After LPx_CLK               | 1.45                        | ns     |
-| t LCLKEW                 | LPx_CLK Period 2                      | t LCLKREXT - 1              | ns     |
-| t LCLKRWL                | LPx_CLK Width Low 2                   | 0.5 × t LCLKREXT            | ns     |
-| t LCLKRWH                | LPx_CLK Width High 2                  | 0.5 × t LCLKREXT            | ns     |
-| Switching Characteristic | Switching Characteristic              |                             |        |
-| t DLALC                  | LPx_ACK Low Delay After LPx_CLK Low 3 | 1.5 × t CDU_CLKO8 + 4 2.5 × | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Timing | Requirements |  |  |
+| f LCLKREXT | LPx_CLK Frequency | 125 | MHz |
+| t SLDCL | Data Setup Before LPx_CLK | 0.85 | ns |
+| t HLDCL | Data Hold After LPx_CLK | 1.45 | ns |
+| t LCLKEW | LPx_CLK Period 2 | t LCLKREXT - 1 | ns |
+| t LCLKRWL | LPx_CLK Width Low 2 | 0.5 × t LCLKREXT | ns |
+| t LCLKRWH | LPx_CLK Width High 2 | 0.5 × t LCLKREXT | ns |
+| Switching Characteristic | Switching Characteristic |  |  |
+| t DLALC | LPx_ACK Low Delay After LPx_CLK Low 3 | 1.5 × t CDU_CLKO8 + 4 2.5 × | ns |
 
 Figure 12. LPs DDR-Receive
 
@@ -2912,18 +2912,18 @@ Figure 12. LPs DDR-Receive
 
 Table 43. LPs DDR-Transmit 1
 
-| Parameter                 |                                      | Min                    | Max                                    | Unit   |
-|---------------------------|--------------------------------------|------------------------|----------------------------------------|--------|
-| Timing Requirements       | Timing Requirements                  |                        |                                        |        |
-| t SLACH                   | LPx_ACK Setup Before LPx_CLK Low     | 2 × t CDU_CLKO8 + 13.5 |                                        | ns     |
-| t HLACH                   | LPx_ACK Hold After LPx_CLK Low       | -2.5                   |                                        | ns     |
-| Switching Characteristics | Switching Characteristics            |                        |                                        |        |
-| t DLDCH                   | Data Delay After LPx_CLK             |                        | 2.95                                   | ns     |
-| t HLDCH                   | Data Hold After LPx_CLK              | 1.45                   |                                        | ns     |
-| t LCLKTWL 2               | LPx_CLK Width Low                    | 0.45 × t LCLKTPROG     | 0.55 × t LCLKTPROG                     | ns     |
-| t LCLKTWH 2               | LPx_CLK Width High                   | 0.45 × t LCLKTPROG     | 0.55 × t LCLKTPROG                     | ns     |
-| t LCLKTW 2                | LPx_CLK Period                       | N×t LCLKTPROG - 0.8    |                                        | ns     |
-| t DLACLK                  | LPx_CLK Low Delay After LPx_ACK High | t CDU_CLKO8 + 4        | 2 × t CDU_CLKO8 + 1 × t CDU_CLKO8 + 10 | ns     |
+| Parameter |  | Min | Max | Unit |
+| - | - | - | - | - |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t SLACH | LPx_ACK Setup Before LPx_CLK Low | 2 × t CDU_CLKO8 + 13.5 |  | ns |
+| t HLACH | LPx_ACK Hold After LPx_CLK Low | -2.5 |  | ns |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t DLDCH | Data Delay After LPx_CLK |  | 2.95 | ns |
+| t HLDCH | Data Hold After LPx_CLK | 1.45 |  | ns |
+| t LCLKTWL 2 | LPx_CLK Width Low | 0.45 × t LCLKTPROG | 0.55 × t LCLKTPROG | ns |
+| t LCLKTWH 2 | LPx_CLK Width High | 0.45 × t LCLKTPROG | 0.55 × t LCLKTPROG | ns |
+| t LCLKTW 2 | LPx_CLK Period | N×t LCLKTPROG - 0.8 |  | ns |
+| t DLACLK | LPx_CLK Low Delay After LPx_ACK High | t CDU_CLKO8 + 4 | 2 × t CDU_CLKO8 + 1 × t CDU_CLKO8 + 10 | ns |
 
 Figure 13. LPs DDR-Transmit
 
@@ -2947,20 +2947,20 @@ where CLKDIV is a field in the SPORT\_DIV register that can be set from 0 to 65,
 
 ## Table 44. SPORTs-External Clock 1
 
-| Parameter                 |                                                                                                         | Min                     | Max   | Unit   |
-|---------------------------|---------------------------------------------------------------------------------------------------------|-------------------------|-------|--------|
-| Timing Requirements       | Timing Requirements                                                                                     |                         |       |        |
-| t SFSE                    | Frame Sync Setup Before SPTx_CLK (Externally Generated Frame Sync in Either Transmit or Receive Mode) 2 | 2                       |       | ns     |
-| t HFSE                    | Frame Sync Hold After SPTx_CLK (Externally Generated Frame Sync in Either Transmit or Receive Mode) 2   | 3                       |       | ns     |
-| t SDRE                    | Receive Data Setup Before Receive SPTx_CLK 2                                                            | 2                       |       | ns     |
-| t HDRE                    | Receive Data Hold After SPTx_CLK 2                                                                      | 3                       |       | ns     |
-| t SPTCLKW                 | SPTx_CLK Width 3                                                                                        | 0.5 × t SPTCLKEXT - 1.5 |       | ns     |
-| t SPTCLK                  | SPTx_CLK Period 3                                                                                       | t SPTCLKEXT - 1.5       |       | ns     |
-| Switching Characteristics | Switching Characteristics                                                                               |                         |       |        |
-| t DFSE                    | Frame Sync Delay After SPTx_CLK (Internally Generated Frame Sync in Either Transmit or Receive Mode) 4  |                         | 12    | ns     |
-| t HOFSE                   | Frame Sync Hold After SPTx_CLK (Internally Generated Frame Sync in Either Transmit or Receive Mode) 4   | 2                       |       | ns     |
-| t DDTE                    | Transmit Data Delay After Transmit SPTx_CLK 4                                                           |                         | 12    | ns     |
-| t HDTE                    | Transmit Data Hold After Transmit SPTx_CLK 4                                                            | 2                       |       | ns     |
+| Parameter |  | Min | Max | Unit |
+| - | - | - | - | - |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t SFSE | Frame Sync Setup Before SPTx_CLK (Externally Generated Frame Sync in Either Transmit or Receive Mode) 2 | 2 |  | ns |
+| t HFSE | Frame Sync Hold After SPTx_CLK (Externally Generated Frame Sync in Either Transmit or Receive Mode) 2 | 3 |  | ns |
+| t SDRE | Receive Data Setup Before Receive SPTx_CLK 2 | 2 |  | ns |
+| t HDRE | Receive Data Hold After SPTx_CLK 2 | 3 |  | ns |
+| t SPTCLKW | SPTx_CLK Width 3 | 0.5 × t SPTCLKEXT - 1.5 |  | ns |
+| t SPTCLK | SPTx_CLK Period 3 | t SPTCLKEXT - 1.5 |  | ns |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t DFSE | Frame Sync Delay After SPTx_CLK (Internally Generated Frame Sync in Either Transmit or Receive Mode) 4 |  | 12 | ns |
+| t HOFSE | Frame Sync Hold After SPTx_CLK (Internally Generated Frame Sync in Either Transmit or Receive Mode) 4 | 2 |  | ns |
+| t DDTE | Transmit Data Delay After Transmit SPTx_CLK 4 |  | 12 | ns |
+| t HDTE | Transmit Data Hold After Transmit SPTx_CLK 4 | 2 |  | ns |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
@@ -2968,20 +2968,20 @@ where CLKDIV is a field in the SPORT\_DIV register that can be set from 0 to 65,
 
 Table 45. SPORTs-Internal Clock 1
 
-| Parameter                 |                                                                                                         | Min                      | Max   | Unit   |
-|---------------------------|---------------------------------------------------------------------------------------------------------|--------------------------|-------|--------|
-| Timing Requirements       | Timing Requirements                                                                                     |                          |       |        |
-| t SFSI                    | Frame Sync Setup Before SPTx_CLK (Externally Generated Frame Sync in Either Transmit or Receive Mode) 2 | 11                       |       | ns     |
-| t HFSI                    | Frame Sync Hold After SPTx_CLK (Externally Generated Frame Sync in Either Transmit or Receive Mode) 2   | -0.5                     |       | ns     |
-| t SDRI                    | Receive Data Setup Before SPTx_CLK 2                                                                    | 3.4                      |       | ns     |
-| t HDRI                    | Receive Data Hold After SPTx_CLK 2                                                                      | 3.6                      |       | ns     |
-| Switching Characteristics | Switching Characteristics                                                                               |                          |       |        |
-| t DFSI                    | Frame Sync Delay After SPTx_CLK (Internally Generated Frame Sync in Transmit or Receive Mode) 3         |                          | 3.5   | ns     |
-| t HOFSI                   | Frame Sync Hold After SPTx_CLK (Internally Generated Frame Sync in Transmit or Receive Mode) 3          | -3                       |       | ns     |
-| t DDTI                    | Transmit Data Delay After SPTx_CLK 3                                                                    |                          | 3.5   | ns     |
-| t HDTI                    | Transmit Data Hold After SPTx_CLK 3                                                                     | -3                       |       | ns     |
-| t SPTCLKIW                | SPTx_CLK Width 4                                                                                        | 0.5 × t SPTCLKPROG - 1.5 |       | ns     |
-| t SPTCLKW                 | SPTx_CLK Period 4                                                                                       | t SPTCLKPROG - 1.5       |       | ns     |
+| Parameter |  | Min | Max | Unit |
+| - | - | - | - | - |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t SFSI | Frame Sync Setup Before SPTx_CLK (Externally Generated Frame Sync in Either Transmit or Receive Mode) 2 | 11 |  | ns |
+| t HFSI | Frame Sync Hold After SPTx_CLK (Externally Generated Frame Sync in Either Transmit or Receive Mode) 2 | -0.5 |  | ns |
+| t SDRI | Receive Data Setup Before SPTx_CLK 2 | 3.4 |  | ns |
+| t HDRI | Receive Data Hold After SPTx_CLK 2 | 3.6 |  | ns |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t DFSI | Frame Sync Delay After SPTx_CLK (Internally Generated Frame Sync in Transmit or Receive Mode) 3 |  | 3.5 | ns |
+| t HOFSI | Frame Sync Hold After SPTx_CLK (Internally Generated Frame Sync in Transmit or Receive Mode) 3 | -3 |  | ns |
+| t DDTI | Transmit Data Delay After SPTx_CLK 3 |  | 3.5 | ns |
+| t HDTI | Transmit Data Hold After SPTx_CLK 3 | -3 |  | ns |
+| t SPTCLKIW | SPTx_CLK Width 4 | 0.5 × t SPTCLKPROG - 1.5 |  | ns |
+| t SPTCLKW | SPTx_CLK Period 4 | t SPTCLKPROG - 1.5 |  | ns |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
@@ -2993,13 +2993,13 @@ Figure 14. SPORTs
 
 Table 46. SPORTs-Enable and Three-State 1
 
-| Parameter                 | Parameter                                      | Min   | Max   | Unit   |
-|---------------------------|------------------------------------------------|-------|-------|--------|
-| Switching Characteristics | Switching Characteristics                      |       |       |        |
-| t DDTEN                   | Data Enable From External Transmit SPTx_CLK 2  | 1     |       | ns     |
-| t DDTTE                   | Data Disable From External Transmit SPTx_CLK 2 |       | 14    | ns     |
-| t DDTIN                   | Data Enable From Internal Transmit SPTx_CLK 2  | -2.5  |       | ns     |
-| t DDTTI                   | Data Disable From Internal Transmit SPTx_CLK 2 |       | 2.8   | ns     |
+| Parameter | Parameter | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t DDTEN | Data Enable From External Transmit SPTx_CLK 2 | 1 |  | ns |
+| t DDTTE | Data Disable From External Transmit SPTx_CLK 2 |  | 14 | ns |
+| t DDTIN | Data Enable From Internal Transmit SPTx_CLK 2 | -2.5 |  | ns |
+| t DDTTI | Data Disable From Internal Transmit SPTx_CLK 2 |  | 2.8 | ns |
 
 Figure 15. SPORTs-Enable and Three-State
 
@@ -3011,13 +3011,13 @@ The SPTx\_TDV output signal becomes active in SPORT multichannel mode. During tr
 
 ## Table 47. SPORTs-Transmit Data Valid (TDV) 1
 
-| Parameter                 | Parameter                                                    | Min   | Max   | Unit   |
-|---------------------------|--------------------------------------------------------------|-------|-------|--------|
-| Switching Characteristics | Switching Characteristics                                    |       |       |        |
-| t DRDVEN                  | Data Valid Enable Delay From Drive Edge of External Clock 2  | 2     |       | ns     |
-| t DFDVEN                  | Data Valid Disable Delay From Drive Edge of External Clock 2 |       | 14    | ns     |
-| t DRDVIN                  | Data Valid Enable Delay From Drive Edge of Internal Clock 2  | -2.5  |       | ns     |
-| t DFDVIN                  | Data Valid Disable Delay From Drive Edge of Internal Clock 2 |       | 3.5   | ns     |
+| Parameter | Parameter | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t DRDVEN | Data Valid Enable Delay From Drive Edge of External Clock 2 | 2 |  | ns |
+| t DFDVEN | Data Valid Disable Delay From Drive Edge of External Clock 2 |  | 14 | ns |
+| t DRDVIN | Data Valid Enable Delay From Drive Edge of Internal Clock 2 | -2.5 |  | ns |
+| t DFDVIN | Data Valid Disable Delay From Drive Edge of Internal Clock 2 |  | 3.5 | ns |
 
 Figure 16. SPORTs-Transmit Data Valid Internal and External Clock
 
@@ -3027,11 +3027,11 @@ Figure 16. SPORTs-Transmit Data Valid Internal and External Clock
 
 Table 48. SPORTs-External Late Frame Sync 1
 
-| Parameter                 | Parameter                                                                                                      | Min   | Max   | Unit   |
-|---------------------------|----------------------------------------------------------------------------------------------------------------|-------|-------|--------|
-| Switching Characteristics | Switching Characteristics                                                                                      |       |       |        |
-| t DDTLFSE                 | DataDelayFromLateExternalTransmitFrameSyncorExternalReceiveFrame Sync With SPORT_MCTL_A/B bits MCE = 1,MFD=0 2 |       | 14    | ns     |
-| t DDTENFS                 | Data Enable for SPORT_MCTL_A/B bits MCE = 1,MFD=0 2                                                            | 0.5   |       | ns     |
+| Parameter | Parameter | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t DDTLFSE | DataDelayFromLateExternalTransmitFrameSyncorExternalReceiveFrame Sync With SPORT_MCTL_A/B bits MCE = 1,MFD=0 2 |  | 14 | ns |
+| t DDTENFS | Data Enable for SPORT_MCTL_A/B bits MCE = 1,MFD=0 2 | 0.5 |  | ns |
 
 Figure 17. External Late Frame Sync
 
@@ -3045,15 +3045,15 @@ The ASRC input signals are routed from the DAIx\_PINx pins using the SRU. Theref
 
 Table 49. ASRC, Serial Input Port
 
-| Parameter           | Min                                              | Max         | Unit   |
-|---------------------|--------------------------------------------------|-------------|--------|
-| Timing Requirements |                                                  |             |        |
-| t SRCSFS 1          | Frame Sync Setup Before Serial Clock Rising Edge | 4           | ns     |
-| t SRCHFS 1          | Frame Sync Hold After Serial Clock Rising Edge   | 5.5         | ns     |
-| t SRCSD 1           | Data Setup Before Serial Clock Rising Edge       | 4           | ns     |
-| t SRCHD 1           | Data Hold After Serial Clock Rising Edge         | 5.5         | ns     |
-| t SRCCLKW           | Clock Width                                      | t SCLK0 - 1 | ns     |
-| t SRCCLK            | Clock Period                                     | 2 × t SCLK0 | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Timing Requirements |  |  |  |
+| t SRCSFS 1 | Frame Sync Setup Before Serial Clock Rising Edge | 4 | ns |
+| t SRCHFS 1 | Frame Sync Hold After Serial Clock Rising Edge | 5.5 | ns |
+| t SRCSD 1 | Data Setup Before Serial Clock Rising Edge | 4 | ns |
+| t SRCHD 1 | Data Hold After Serial Clock Rising Edge | 5.5 | ns |
+| t SRCCLKW | Clock Width | t SCLK0 - 1 | ns |
+| t SRCCLK | Clock Period | 2 × t SCLK0 | ns |
 
 Figure 18. ASRC Serial Input Port Timing
 
@@ -3067,16 +3067,16 @@ For the serial output port, the frame sync is an input and it must meet setup an
 
 Table 50. ASRC, Serial Output Port
 
-| Parameter                 | Min                                                 | Max         | Unit   |
-|---------------------------|-----------------------------------------------------|-------------|--------|
-| Timing Requirements       |                                                     |             |        |
-| t SRCSFS 1                | Frame Sync Setup Before Serial Clock Rising Edge    | 4           | ns     |
-| t SRCHFS 1                | Frame Sync Hold After Serial Clock Rising Edge      | 5.5         | ns     |
-| t SRCCLKW                 | Clock Width                                         | t SCLK0 - 1 | ns     |
-| t SRCCLK                  | Clock Period                                        | 2 × t SCLK0 | ns     |
-| Switching Characteristics |                                                     |             |        |
-| t SRCTDD 1                | Transmit Data Delay After Serial Clock Falling Edge | 13.3        | ns     |
-| t SRCTDH 1                | Transmit Data Hold After Serial Clock Falling Edge  | 1           | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Timing Requirements |  |  |  |
+| t SRCSFS 1 | Frame Sync Setup Before Serial Clock Rising Edge | 4 | ns |
+| t SRCHFS 1 | Frame Sync Hold After Serial Clock Rising Edge | 5.5 | ns |
+| t SRCCLKW | Clock Width | t SCLK0 - 1 | ns |
+| t SRCCLK | Clock Period | 2 × t SCLK0 | ns |
+| Switching Characteristics |  |  |  |
+| t SRCTDD 1 | Transmit Data Delay After Serial Clock Falling Edge | 13.3 | ns |
+| t SRCTDH 1 | Transmit Data Hold After Serial Clock Falling Edge | 1 | ns |
 
 Figure 19. ASRC Serial Output Port Timing
 
@@ -3107,22 +3107,22 @@ where BAUD is a field in the SPIx\_CLK register that can be set from 0 to 65,535
 
 ## Table 51. SPI Port-Master Timing 1
 
-| Parameter                 |                                                      | Min                      | Max   | Unit   |
-|---------------------------|------------------------------------------------------|--------------------------|-------|--------|
-| Timing Requirements       | Timing Requirements                                  |                          |       |        |
-| t SSPIDM                  | Data Input Valid to SPIx_CLK Edge (Data Input Setup) | 3.5                      |       | ns     |
-| t HSPIDM                  | SPIx_CLK Sampling Edge to Data Input Invalid         | 2                        |       | ns     |
-| Switching Characteristics | Switching Characteristics                            |                          |       |        |
-| t SDSCIM                  | SPIx_SEL Low to First SPI_CLK Edge for CPHA = 1 2    | t SPICLKPROG - 5         |       | ns     |
-|                           | SPIx_SEL Low to First SPI_CLK Edge for CPHA = 0 2    | 1.5 × t SPICLKPROG - 5   |       | ns     |
-| t SPICHM                  | SPIx_CLK High Period 3                               | 0.5 × t SPICLKPROG - 1.5 |       | ns     |
-| t SPICLM                  | SPIx_CLK Low Period 3                                | 0.5 × t SPICLKPROG - 1.5 |       | ns     |
-| t SPICLK                  | SPIx_CLK Period 3                                    | t SPICLKPROG - 1.5       |       | ns     |
-| t HDSM                    | Last SPIx_CLK Edge to SPIx_SEL High for CPHA = 1 2 2 | 1.5 × t SPICLKPROG - 5   |       | ns     |
-|                           | Last SPIx_CLK Edge to SPIx_SEL High for CPHA = 0     | t SPICLKPROG - 5         |       | ns     |
-| t SPITDM                  | Sequential Transfer Delay 2, 4                       | t SPICLKPROG - 1.5       |       | ns     |
-| t DDSPIDM                 | SPIx_CLK Edge to Data Out Valid (Data Out Delay)     |                          | 2.7   | ns     |
-| t HDSPIDM                 | SPIx_CLK Edge to Data Out Invalid (Data Out Hold)    | -3.75                    |       | ns     |
+| Parameter |  | Min | Max | Unit |
+| - | - | - | - | - |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t SSPIDM | Data Input Valid to SPIx_CLK Edge (Data Input Setup) | 3.5 |  | ns |
+| t HSPIDM | SPIx_CLK Sampling Edge to Data Input Invalid | 2 |  | ns |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t SDSCIM | SPIx_SEL Low to First SPI_CLK Edge for CPHA = 1 2 | t SPICLKPROG - 5 |  | ns |
+|  | SPIx_SEL Low to First SPI_CLK Edge for CPHA = 0 2 | 1.5 × t SPICLKPROG - 5 |  | ns |
+| t SPICHM | SPIx_CLK High Period 3 | 0.5 × t SPICLKPROG - 1.5 |  | ns |
+| t SPICLM | SPIx_CLK Low Period 3 | 0.5 × t SPICLKPROG - 1.5 |  | ns |
+| t SPICLK | SPIx_CLK Period 3 | t SPICLKPROG - 1.5 |  | ns |
+| t HDSM | Last SPIx_CLK Edge to SPIx_SEL High for CPHA = 1 2 2 | 1.5 × t SPICLKPROG - 5 |  | ns |
+|  | Last SPIx_CLK Edge to SPIx_SEL High for CPHA = 0 | t SPICLKPROG - 5 |  | ns |
+| t SPITDM | Sequential Transfer Delay 2, 4 | t SPICLKPROG - 1.5 |  | ns |
+| t DDSPIDM | SPIx_CLK Edge to Data Out Valid (Data Out Delay) |  | 2.7 | ns |
+| t HDSPIDM | SPIx_CLK Edge to Data Out Invalid (Data Out Hold) | -3.75 |  | ns |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
@@ -3151,22 +3151,22 @@ Table 52 and Figure 21 describe SPI port slave operations. Note that
 
 ## Table 52. SPI Port-Slave Timing 1
 
-| Parameter                 |                                                      | Min Max                 | Unit   |    |
-|---------------------------|------------------------------------------------------|-------------------------|--------|----|
-| Timing Requirements       | Timing Requirements                                  |                         |        |    |
-| t SPICHS                  | SPIx_CLK High Period 2                               | 0.5 × t SPICLKEXT - 1.5 |        | ns |
-| t SPICLS                  | SPIx_CLK Low Period 2                                | 0.5 × t SPICLKEXT - 1.5 |        | ns |
-| t SPICLK                  | SPIx_CLK Period 2                                    | t SPICLKEXT - 1.5       |        | ns |
-| t HDS                     | Last SPIx_CLK Edge to SPIx_SS Not Asserted           | 5                       |        | ns |
-| t SPITDS                  | Sequential Transfer Delay                            | t SPICLKEXT - 1.5       |        | ns |
-| t SDSCI                   | SPIx_SS Assertion to First SPIx_CLK Edge             | 11.7                    |        | ns |
-| t SSPID                   | Data Input Valid to SPIx_CLK Edge (Data Input Setup) | 2                       |        | ns |
-| t HSPID                   | SPIx_CLK Sampling Edge to Data Input Invalid         | 1.6                     |        | ns |
-| Switching Characteristics | Switching Characteristics                            |                         |        |    |
-| t DSOE                    | SPIx_SS Assertion to Data Out Active                 | 0                       | 14.12  | ns |
-| t DSDHI                   | SPIx_SS Deassertion to Data High Impedance           | 0                       | 12.6   | ns |
-| t DDSPID                  | SPIx_CLK Edge to Data Out Valid (Data Out Delay)     |                         | 14.16  | ns |
-| t HDSPID                  | SPIx_CLK Edge to Data Out Invalid (Data Out Hold)    | 1.5                     |        | ns |
+| Parameter |  | Min Max | Unit |  |
+| - | - | - | - | - |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t SPICHS | SPIx_CLK High Period 2 | 0.5 × t SPICLKEXT - 1.5 |  | ns |
+| t SPICLS | SPIx_CLK Low Period 2 | 0.5 × t SPICLKEXT - 1.5 |  | ns |
+| t SPICLK | SPIx_CLK Period 2 | t SPICLKEXT - 1.5 |  | ns |
+| t HDS | Last SPIx_CLK Edge to SPIx_SS Not Asserted | 5 |  | ns |
+| t SPITDS | Sequential Transfer Delay | t SPICLKEXT - 1.5 |  | ns |
+| t SDSCI | SPIx_SS Assertion to First SPIx_CLK Edge | 11.7 |  | ns |
+| t SSPID | Data Input Valid to SPIx_CLK Edge (Data Input Setup) | 2 |  | ns |
+| t HSPID | SPIx_CLK Sampling Edge to Data Input Invalid | 1.6 |  | ns |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t DSOE | SPIx_SS Assertion to Data Out Active | 0 | 14.12 | ns |
+| t DSDHI | SPIx_SS Deassertion to Data High Impedance | 0 | 12.6 | ns |
+| t DDSPID | SPIx_CLK Edge to Data Out Valid (Data Out Delay) |  | 14.16 | ns |
+| t HDSPID | SPIx_CLK Edge to Data Out Invalid (Data Out Hold) | 1.5 |  | ns |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
@@ -3184,11 +3184,11 @@ SPIx\_RDY provides flow control. CPOL, CPHA, and FCCH are configuration bits in 
 
 ## Table 53. SPI Port-SPIx\_RDY Slave Timing 1
 
-| Parameter                                                              | Conditions   | Min             | Max                  | Unit   |
-|------------------------------------------------------------------------|--------------|-----------------|----------------------|--------|
-| Switching Characteristic                                               |              |                 |                      |        |
-| t DSPISCKRDYS SPIx_RDY Deassertion From Last Valid Input SPIx_CLK Edge | FCCH = 0     | 3 × t CDU_CLKO6 | 4 × t CDU_CLKO6 + 10 | ns     |
-|                                                                        | FCCH = 1     | 4 × t CDU_CLKO6 | 5 × t CDU_CLKO6 + 10 | ns     |
+| Parameter | Conditions | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristic |  |  |  |  |
+| t DSPISCKRDYS SPIx_RDY Deassertion From Last Valid Input SPIx_CLK Edge | FCCH = 0 | 3 × t CDU_CLKO6 | 4 × t CDU_CLKO6 + 10 | ns |
+|  | FCCH = 1 | 4 × t CDU_CLKO6 | 5 × t CDU_CLKO6 + 10 | ns |
 
 Figure 22. SPIx\_RDY Deassertion from Valid Input SPIx\_CLK Edge in Slave Mode
 
@@ -3202,11 +3202,11 @@ In Figure 23 and Figure 24, the outputs can be SPIx\_MOSI, SPIx\_MISO, SPIx\_D2,
 
 ## Table 54. SPI Port-ODM Master Mode Timing 1
 
-| Parameter                 | Parameter                                           | Min   | Max   | Unit   |
-|---------------------------|-----------------------------------------------------|-------|-------|--------|
-| Switching Characteristics | Switching Characteristics                           |       |       |        |
-| t HDSPIODMM               | SPIx_CLK Edge to High Impedance From Data Out Valid | -1.5  |       | ns     |
-| t DDSPIODMM               | SPIx_CLK Edge to Data Out Valid From High Impedance |       | 6     | ns     |
+| Parameter | Parameter | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t HDSPIODMM | SPIx_CLK Edge to High Impedance From Data Out Valid | -1.5 |  | ns |
+| t DDSPIODMM | SPIx_CLK Edge to Data Out Valid From High Impedance |  | 6 | ns |
 
 Figure 23. ODM Master Mode
 
@@ -3214,11 +3214,11 @@ Figure 23. ODM Master Mode
 
 ## Table 55. SPI Port-ODM Slave Mode 1
 
-| Parameter                 | Parameter                                           | Min   | Max   | Unit   |
-|---------------------------|-----------------------------------------------------|-------|-------|--------|
-| Switching Characteristics | Switching Characteristics                           |       |       |        |
-| t HDSPIODMS               | SPIx_CLK Edge to High Impedance From Data Out Valid | 0     |       | ns     |
-| t DDSPIODMS               | SPIx_CLK Edge to Data Out Valid From High Impedance |       | 11    | ns     |
+| Parameter | Parameter | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t HDSPIODMS | SPIx_CLK Edge to High Impedance From Data Out Valid | 0 |  | ns |
+| t DDSPIODMS | SPIx_CLK Edge to Data Out Valid From High Impedance |  | 11 | ns |
 
 Figure 24. ODM Slave Mode
 
@@ -3232,15 +3232,15 @@ SPIx\_RDY is used to provide flow control. CPOL and CPHA are configuration bits 
 
 ## Table 56. SPI Port-SPIx\_RDY Master Timing 1
 
-| Parameter                | Parameter                                                                | Conditions         | Min                               | Max                                   | Unit   |
-|--------------------------|--------------------------------------------------------------------------|--------------------|-----------------------------------|---------------------------------------|--------|
-| Timing Requirement       | Timing Requirement                                                       |                    |                                   |                                       |        |
-| t SRDYSCKM               | Setup Time for SPIx_RDY Deassertion Before Last Valid Data SPIx_CLK Edge |                    | (2+2×BAUD 2 )×t CDU_CLKO6 +11     | (2+2×BAUD 2 )×t CDU_CLKO6 +11         | ns     |
-| Switching Characteristic | Switching Characteristic                                                 |                    |                                   |                                       |        |
-| t DRDYSCKM 3             | Assertion of SPIx_RDY to First SPIx_CLK Edge of Next Transfer            | BAUD = 0, CPHA = 0 | 4.5 × t CDU_CLKO6                 | 5.5 × t CDU_CLKO6 + 12                | ns     |
-|                          |                                                                          | BAUD = 0, CPHA = 1 | 4 × t CDU_CLKO6                   | 5 × t CDU_CLKO6 + 12                  | ns     |
-|                          |                                                                          | BAUD > 0, CPHA = 0 | (1 + 1.5 × BAUD 2 ) × t CDU_CLKO6 | (2 + 2.5 × BAUD 2 ) × t CDU_CLKO6 +12 | ns     |
-|                          |                                                                          | BAUD > 0, CPHA = 1 | (1 + 1 × BAUD 2 ) × t CDU_CLKO6   | (2 + 2 × BAUD 2 ) × t CDU_CLKO6 + 12  | ns     |
+| Parameter | Parameter | Conditions | Min | Max | Unit |
+| - | - | - | - | - | - |
+| Timing Requirement | Timing Requirement |  |  |  |  |
+| t SRDYSCKM | Setup Time for SPIx_RDY Deassertion Before Last Valid Data SPIx_CLK Edge |  | (2+2×BAUD 2 )×t CDU_CLKO6 +11 | (2+2×BAUD 2 )×t CDU_CLKO6 +11 | ns |
+| Switching Characteristic | Switching Characteristic |  |  |  |  |
+| t DRDYSCKM 3 | Assertion of SPIx_RDY to First SPIx_CLK Edge of Next Transfer | BAUD = 0, CPHA = 0 | 4.5 × t CDU_CLKO6 | 5.5 × t CDU_CLKO6 + 12 | ns |
+|  |  | BAUD = 0, CPHA = 1 | 4 × t CDU_CLKO6 | 5 × t CDU_CLKO6 + 12 | ns |
+|  |  | BAUD > 0, CPHA = 0 | (1 + 1.5 × BAUD 2 ) × t CDU_CLKO6 | (2 + 2.5 × BAUD 2 ) × t CDU_CLKO6 +12 | ns |
+|  |  | BAUD > 0, CPHA = 1 | (1 + 1 × BAUD 2 ) × t CDU_CLKO6 | (2 + 2 × BAUD 2 ) × t CDU_CLKO6 + 12 | ns |
 
 Figure 25. SPIx\_RDY Setup Before SPIx\_CLK
 
@@ -3281,28 +3281,28 @@ where PRG\_MBD is the master mode baud rate divisor.
 
 ## Table 57. xSPI Port-Master Timing 1
 
-| Parameter                   |                                                                            | Min Max                       | Unit   |
-|-----------------------------|----------------------------------------------------------------------------|-------------------------------|--------|
-| Timing Requirements         | Timing Requirements                                                        |                               |        |
-| t SSPIDM                    | Data Input Valid to xSPI_CLK (Data Input Setup) Sampling Edge (DQS) 2      | -0.7                          | ns     |
-| t HSPIDM                    | xSPI_CLK Sampling Edge (Data Input Hold) to Data Input Invalid (DQS) 2     | 2.8                           | ns     |
-| t SSPIDM                    | Data Input Valid to xSPI_CLK (Data Input Setup) Sampling Edge (PHY CLK) 3  | -1.6                          | ns     |
-| t HSPIDM                    | xSPI_CLK Sampling Edge (Data Input Hold) to Data Input Invalid (PHY CLK) 3 | 4.4                           | ns     |
-| Switching Characteristics 4 | Switching Characteristics 4                                                |                               |        |
-| t SDSCIM                    | xSPI_SEL Low to First xSPI_CLK Edge 5, 6                                   | PRG_CSSOT × t xSPICLKPROG - 2 | ns     |
-| t SPICHM                    | xSPI_CLK High Period 6                                                     | 0.44 × t xSPICLKPROG          | ns     |
-| t SPICLM                    | xSPI_CLK Low Period 6                                                      | 0.44 × t xSPICLKPROG          | ns     |
-| t SPICLK                    | xSPI_CLK Period 6                                                          | t xSPICLKPROG - 0.8           | ns     |
-| t HDSM                      | Last xSPI_CLK Edge to xSPI_SEL High for Mode = 0 6, 7, 8                   | PRG_CSEOT × t xSPICLKPROG - 4 | ns     |
+| Parameter |  | Min Max | Unit |
+| - | - | - | - |
+| Timing Requirements | Timing Requirements |  |  |
+| t SSPIDM | Data Input Valid to xSPI_CLK (Data Input Setup) Sampling Edge (DQS) 2 | -0.7 | ns |
+| t HSPIDM | xSPI_CLK Sampling Edge (Data Input Hold) to Data Input Invalid (DQS) 2 | 2.8 | ns |
+| t SSPIDM | Data Input Valid to xSPI_CLK (Data Input Setup) Sampling Edge (PHY CLK) 3 | -1.6 | ns |
+| t HSPIDM | xSPI_CLK Sampling Edge (Data Input Hold) to Data Input Invalid (PHY CLK) 3 | 4.4 | ns |
+| Switching Characteristics 4 | Switching Characteristics 4 |  |  |
+| t SDSCIM | xSPI_SEL Low to First xSPI_CLK Edge 5, 6 | PRG_CSSOT × t xSPICLKPROG - 2 | ns |
+| t SPICHM | xSPI_CLK High Period 6 | 0.44 × t xSPICLKPROG | ns |
+| t SPICLM | xSPI_CLK Low Period 6 | 0.44 × t xSPICLKPROG | ns |
+| t SPICLK | xSPI_CLK Period 6 | t xSPICLKPROG - 0.8 | ns |
+| t HDSM | Last xSPI_CLK Edge to xSPI_SEL High for Mode = 0 6, 7, 8 | PRG_CSEOT × t xSPICLKPROG - 4 | ns |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 Table 57. xSPI Port-Master Timing 1  (Continued)
 
-| Parameter                                                                   | Min   | Max   | Unit   |
-|-----------------------------------------------------------------------------|-------|-------|--------|
-| t DDSPIDM xSPI_CLK Edge to Data Out Valid to Driving Edge (Data Out Delay)  | -3.6  | -1.6  | ns     |
-| t HDSPIDM xSPI_CLK Edge to Data Out Invalid to Driving Edge (Data Out Hold) |       |       | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| t DDSPIDM xSPI_CLK Edge to Data Out Valid to Driving Edge (Data Out Delay) | -3.6 | -1.6 | ns |
+| t HDSPIDM xSPI_CLK Edge to Data Out Invalid to Driving Edge (Data Out Hold) |  |  | ns |
 
 Figure 27. xSPI Port-Master Timing
 
@@ -3324,17 +3324,17 @@ This timing is only valid when the SRU is configured such that the precision clo
 
 ## Table 58. PCG (Direct Pin Routing)
 
-| Parameter                 | Parameter                                                               | Min                             | Max                              | Unit   |
-|---------------------------|-------------------------------------------------------------------------|---------------------------------|----------------------------------|--------|
-| Timing Requirement s      | Timing Requirement s                                                    |                                 |                                  |        |
-| t PCGIP                   | Input Clock Period                                                      | t SCLK0 × 2                     |                                  | ns     |
-| t STRIG                   | PCG Trigger Setup Before Falling Edge of PCG Input Clock                | 4.5                             |                                  | ns     |
-| t HTRIG                   | PCG Trigger Hold After Falling Edge of PCG Input Clock                  | 3                               |                                  | ns     |
-| Switching Characteristics | Switching Characteristics                                               |                                 |                                  |        |
-| t DPCGIO                  | PCG Output Clock and Frame Sync Active Edge Delay After PCG Input Clock | 2                               | 11                               | ns     |
-| t DTRIGCLK                | PCG Output Clock Delay After PCG Trigger                                | 2 + (2.5 × t PCGIP )            | 13.5 + (2.5 × t PCGIP )          | ns     |
-| t DTRIGFS 1               | PCG Frame Sync Delay After PCG Trigger                                  | 2.5 + ((2.5 + D-PH) × t PCGIP ) | 13.5 + ((2.5 + D-PH) × t PCGIP ) | ns     |
-| t PCGOW 2                 | Output Clock Period                                                     | 2 × t PCGIP - 1                 |                                  | ns     |
+| Parameter | Parameter | Min | Max | Unit |
+| - | - | - | - | - |
+| Timing Requirement s | Timing Requirement s |  |  |  |
+| t PCGIP | Input Clock Period | t SCLK0 × 2 |  | ns |
+| t STRIG | PCG Trigger Setup Before Falling Edge of PCG Input Clock | 4.5 |  | ns |
+| t HTRIG | PCG Trigger Hold After Falling Edge of PCG Input Clock | 3 |  | ns |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t DPCGIO | PCG Output Clock and Frame Sync Active Edge Delay After PCG Input Clock | 2 | 11 | ns |
+| t DTRIGCLK | PCG Output Clock Delay After PCG Trigger | 2 + (2.5 × t PCGIP ) | 13.5 + (2.5 × t PCGIP ) | ns |
+| t DTRIGFS 1 | PCG Frame Sync Delay After PCG Trigger | 2.5 + ((2.5 + D-PH) × t PCGIP ) | 13.5 + ((2.5 + D-PH) × t PCGIP ) | ns |
+| t PCGOW 2 | Output Clock Period | 2 × t PCGIP - 1 |  | ns |
 
 Figure 28. PCG (Direct Pin Routing)
 
@@ -3350,10 +3350,10 @@ Table 59 and Figure 29 describe I/O timing, related to the general-purpose ports
 
 Figure 29. General-Purpose Port Timing
 
-| Parameter             | Min               | Max   | Unit   |
-|-----------------------|-------------------|-------|--------|
-| Timing Requirement    |                   |       |        |
-| t WFI General-Purpose | 2 × t SCLK0 - 1.5 |       | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Timing Requirement |  |  |  |
+| t WFI General-Purpose | 2 × t SCLK0 - 1.5 |  | ns |
 
 <!-- image -->
 
@@ -3365,24 +3365,24 @@ Table 60, Table 61, and Figure 30 describe timer expired operations related to t
 
 ## Table 60. Timer Cycle Timing-Internal Mode
 
-| Parameter                | Min                                                       | Max                           | Unit   |
-|--------------------------|-----------------------------------------------------------|-------------------------------|--------|
-| Timing Requirements      |                                                           |                               |        |
-| t WL                     | Timer Pulse Width Input Low (Measured In SCLK0 Cycles) 1  | 2 × t SCLK0                   | ns     |
-| t WH                     | Timer Pulse Width Input High (Measured In SCLK0 Cycles) 1 | 2 × t SCLK0                   | ns     |
-| Switching Characteristic |                                                           |                               |        |
-| t HTO                    | Timer Pulse Width Output (Measured In SCLK0 Cycles) 2     | t SCLK0 × WIDTH - 1.7 t SCLK0 | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Timing Requirements |  |  |  |
+| t WL | Timer Pulse Width Input Low (Measured In SCLK0 Cycles) 1 | 2 × t SCLK0 | ns |
+| t WH | Timer Pulse Width Input High (Measured In SCLK0 Cycles) 1 | 2 × t SCLK0 | ns |
+| Switching Characteristic |  |  |  |
+| t HTO | Timer Pulse Width Output (Measured In SCLK0 Cycles) 2 | t SCLK0 × WIDTH - 1.7 t SCLK0 | ns |
 
 ## Table 61. Timer Cycle Timing-External Mode
 
-| Parameter                | Min                                                         | Max                     | Unit                    |    |
-|--------------------------|-------------------------------------------------------------|-------------------------|-------------------------|----|
-| Timing Requirements      | Timing Requirements                                         |                         |                         |    |
-| t WL                     | Timer Pulse Width Input Low (Measured In EXT_CLK Cycles) 1  | 2 × t EXT_CLK           |                         | ns |
-| t WH                     | Timer Pulse Width Input High (Measured In EXT_CLK Cycles) 1 | 2 × t EXT_CLK           |                         | ns |
-| t EXT_CLK                | Timer External Clock Period 2                               | t TMRCLKEXT             |                         | ns |
-| Switching Characteristic | Switching Characteristic                                    |                         |                         |    |
-| t HTO                    | Timer Pulse Width Output (Measured In EXT_CLK Cycles) 3     | t EXT_CLK × WIDTH - 1.5 | t EXT_CLK × WIDTH + 1.5 | ns |
+| Parameter | Min | Max | Unit |  |
+| - | - | - | - | - |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t WL | Timer Pulse Width Input Low (Measured In EXT_CLK Cycles) 1 | 2 × t EXT_CLK |  | ns |
+| t WH | Timer Pulse Width Input High (Measured In EXT_CLK Cycles) 1 | 2 × t EXT_CLK |  | ns |
+| t EXT_CLK | Timer External Clock Period 2 | t TMRCLKEXT |  | ns |
+| Switching Characteristic | Switching Characteristic |  |  |  |
+| t HTO | Timer Pulse Width Output (Measured In EXT_CLK Cycles) 3 | t EXT_CLK × WIDTH - 1.5 | t EXT_CLK × WIDTH + 1.5 | ns |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
@@ -3398,10 +3398,10 @@ Table 62 and Figure 31 describe I/O timing related to the digital audio interfac
 
 Figure 31. DAI Pin to DAI Pin Direct Routing
 
-| Parameter                                            | Min   | Max   | Unit   |
-|------------------------------------------------------|-------|-------|--------|
-| Switching Characteristic                             |       |       |        |
-| t DPIO Delay DAI Pin Input Valid to DAI Output Valid | 1     | 12    | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Switching Characteristic |  |  |  |
+| t DPIO Delay DAI Pin Input Valid to DAI Output Valid | 1 | 12 | ns |
 
 <!-- image -->
 
@@ -3413,10 +3413,10 @@ Table 63 and Figure 32 describe timing related to the general-purpose counter (C
 
 Figure 32. Up/Down Counter/Rotary Encoder Timing
 
-| Parameter          | Min         | Max   | Unit   |
-|--------------------|-------------|-------|--------|
-| Timing Requirement |             |       |        |
-| t WCOUNT           | 2 × t SCLK0 |       | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Timing Requirement |  |  |  |
+| t WCOUNT | 2 × t SCLK0 |  | ns |
 
 <!-- image -->
 
@@ -3436,14 +3436,14 @@ Table 64, Table 65, Figure 33, and Figure 34 describe the MII EMAC operations.
 
 ## Table 64. 10/100 EMAC Timing: MII Receive Signal
 
-|                     |                                                                  | V DDEXT 3.3V Nominal   | V DDEXT 3.3V Nominal   |      |
-|---------------------|------------------------------------------------------------------|------------------------|------------------------|------|
-| Parameter 1         |                                                                  | Min                    | Max                    | Unit |
-| Timing Requirements |                                                                  |                        |                        |      |
-| t ERXCLKF           | ETH0_RXCLK_REFCLK Frequency (f SCLK = SCLK Frequency)            | None                   | 25+1%                  | MHz  |
-| t ERXCLKW           | ETH0_RXCLK_REFCLK Width (t ERxCLK = ETH0_RXCLK_REFCLK Period)    | t ERxCLK × 35%         | t ERxCLK × 65%         | ns   |
-| t ERXCLKIS          | Rx Input Valid to ETH0_RXCLK_REFCLK Rising Edge (Data In Setup)  | 2                      |                        | ns   |
-| t ERXCLKIH          | ETH0_RXCLK_REFCLK Rising Edge to Rx Input Invalid (Data In Hold) | 2.2                    |                        | ns   |
+|  |  | V DDEXT 3.3V Nominal | V DDEXT 3.3V Nominal |  |
+| - | - | - | - | - |
+| Parameter 1 |  | Min | Max | Unit |
+| Timing Requirements |  |  |  |  |
+| t ERXCLKF | ETH0_RXCLK_REFCLK Frequency (f SCLK = SCLK Frequency) | None | 25+1% | MHz |
+| t ERXCLKW | ETH0_RXCLK_REFCLK Width (t ERxCLK = ETH0_RXCLK_REFCLK Period) | t ERxCLK × 35% | t ERxCLK × 65% | ns |
+| t ERXCLKIS | Rx Input Valid to ETH0_RXCLK_REFCLK Rising Edge (Data In Setup) | 2 |  | ns |
+| t ERXCLKIH | ETH0_RXCLK_REFCLK Rising Edge to Rx Input Invalid (Data In Hold) | 2.2 |  | ns |
 
 Figure 33. 10/100 EMAC Timing: MII Receive Signal
 
@@ -3451,15 +3451,15 @@ Figure 33. 10/100 EMAC Timing: MII Receive Signal
 
 ## Table 65. 10/100 EMAC Timing: MII Transmit Signal
 
-|                           |                                                             | V DDEXT 3.3V Nominal   | V DDEXT 3.3V Nominal   |      |
-|---------------------------|-------------------------------------------------------------|------------------------|------------------------|------|
-| Parameter 1               |                                                             | Min                    | Max                    | Unit |
-| Timing Requirements       |                                                             |                        |                        |      |
-| t ETXCLKF                 | ETH0_TXCLK Frequency (f SCLK = SCLK Frequency)              | None                   | 25+1%                  | MHz  |
-| t ETXCLKW                 | ETH0_TXCLK Width (t ETxCLK = ETH0_TXCLK Period)             | t ETxCLK × 35%         | t ETxCLK × 65%         | ns   |
-| Switching Characteristics |                                                             |                        |                        |      |
-| t ETXCLKOV                | ETH0_TXCLK Rising Edge to Tx Output Valid (Data Out Valid)  |                        | 11.4                   | ns   |
-| t ETXCLKOH                | ETH0_TXCLK Rising Edge to Tx Output Invalid (Data Out Hold) | 2                      |                        | ns   |
+|  |  | V DDEXT 3.3V Nominal | V DDEXT 3.3V Nominal |  |
+| - | - | - | - | - |
+| Parameter 1 |  | Min | Max | Unit |
+| Timing Requirements |  |  |  |  |
+| t ETXCLKF | ETH0_TXCLK Frequency (f SCLK = SCLK Frequency) | None | 25+1% | MHz |
+| t ETXCLKW | ETH0_TXCLK Width (t ETxCLK = ETH0_TXCLK Period) | t ETxCLK × 35% | t ETxCLK × 65% | ns |
+| Switching Characteristics |  |  |  |  |
+| t ETXCLKOV | ETH0_TXCLK Rising Edge to Tx Output Valid (Data Out Valid) |  | 11.4 | ns |
+| t ETXCLKOH | ETH0_TXCLK Rising Edge to Tx Output Invalid (Data Out Hold) | 2 |  | ns |
 
 Figure 34. 10/100 EMAC Timing: MII Transmit Signal
 
@@ -3471,13 +3471,13 @@ Table 66 through Table 68 and Figure 35 through Figure 37 describe the RMII EMAC
 
 ## Table 66. 10/100 EMAC Timing-RMII Receive Signal
 
-| Parameter 1         |                                                                    | Min Max         | Unit            |     |
-|---------------------|--------------------------------------------------------------------|-----------------|-----------------|-----|
-| Timing Requirements | Timing Requirements                                                |                 |                 |     |
-| t REFCLKF           | ETH0_REFCLK Frequency (f SCLK0 = SCLK0 Frequency)                  |                 | 50+1%           | MHz |
-| t REFCLKW           | ETH0_REFCLK Width (t REFCLKF = ETH0_REFCLK Period)                 | t REFCLKF × 35% | t REFCLKF × 65% | ns  |
-| t REFCLKIS          | Rx Input Valid to RMII ETH0_REFCLK Rising Edge (Data Input Setup)  | 1.75            |                 | ns  |
-| t REFCLKIH          | RMII ETH0_REFCLK Rising Edge to Rx Input Invalid (Data Input Hold) | 1.6             |                 | ns  |
+| Parameter 1 |  | Min Max | Unit |  |
+| - | - | - | - | - |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t REFCLKF | ETH0_REFCLK Frequency (f SCLK0 = SCLK0 Frequency) |  | 50+1% | MHz |
+| t REFCLKW | ETH0_REFCLK Width (t REFCLKF = ETH0_REFCLK Period) | t REFCLKF × 35% | t REFCLKF × 65% | ns |
+| t REFCLKIS | Rx Input Valid to RMII ETH0_REFCLK Rising Edge (Data Input Setup) | 1.75 |  | ns |
+| t REFCLKIH | RMII ETH0_REFCLK Rising Edge to Rx Input Invalid (Data Input Hold) | 1.6 |  | ns |
 
 Figure 35. 10/100 EMAC Controller Timing-RMII Receive Signal
 
@@ -3485,11 +3485,11 @@ Figure 35. 10/100 EMAC Controller Timing-RMII Receive Signal
 
 Table 67. 10/100 EMAC Timing-RMII Transmit Signal
 
-| Parameter 1               | Parameter 1                                                             | Min   | Max   | Unit   |
-|---------------------------|-------------------------------------------------------------------------|-------|-------|--------|
-| Switching Characteristics | Switching Characteristics                                               |       |       |        |
-| t REFCLKOV                | RMII ETH0_REFCLK Rising Edge to Transmit Output Valid (Data Out Valid)  |       | 11.9  | ns     |
-| t REFCLKOH                | RMII ETH0_REFCLK Rising Edge to Transmit Output Invalid (Data Out Hold) | 2     |       | ns     |
+| Parameter 1 | Parameter 1 | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t REFCLKOV | RMII ETH0_REFCLK Rising Edge to Transmit Output Valid (Data Out Valid) |  | 11.9 | ns |
+| t REFCLKOH | RMII ETH0_REFCLK Rising Edge to Transmit Output Invalid (Data Out Hold) | 2 |  | ns |
 
 Figure 36. 10/100 EMAC Controller Timing-RMII Transmit Signal
 
@@ -3501,14 +3501,14 @@ Figure 36. 10/100 EMAC Controller Timing-RMII Transmit Signal
 
 Table 68. EMAC Timing- Station Management
 
-| Parameter 1               | Min                                                      | Max   | Unit   |
-|---------------------------|----------------------------------------------------------|-------|--------|
-| Timing Requirements       |                                                          |       |        |
-| t MDIOS                   | ETH0_MDIO Input Valid to ETH0_MDC Rising Edge (Setup)    | 12.6  | ns     |
-| t MDCIH                   | ETH0_MDC Rising Edge to ETH0_MDIO Input Invalid (Hold)   | 0     | ns     |
-| Switching Characteristics |                                                          |       |        |
-| t MDCOV                   | ETH0_MDC Falling Edge to ETH0_MDIO Output Valid          | 2     | ns     |
-| t MDCOH                   | ETH0_MDC Falling Edge to ETH0_MDIO Output Invalid (Hold) | -4.9  | ns     |
+| Parameter 1 | Min | Max | Unit |
+| - | - | - | - |
+| Timing Requirements |  |  |  |
+| t MDIOS | ETH0_MDIO Input Valid to ETH0_MDC Rising Edge (Setup) | 12.6 | ns |
+| t MDCIH | ETH0_MDC Rising Edge to ETH0_MDIO Input Invalid (Hold) | 0 | ns |
+| Switching Characteristics |  |  |  |
+| t MDCOV | ETH0_MDC Falling Edge to ETH0_MDIO Output Valid | 2 | ns |
+| t MDCOH | ETH0_MDC Falling Edge to ETH0_MDIO Output Invalid (Hold) | -4.9 | ns |
 
 Figure 37. Ethernet MAC Controller Timing- Station Management
 
@@ -3524,17 +3524,17 @@ Table 69 and Figure 38 describe the RGMII EMAC timing.
 
 Figure 38. Gigabit EMAC Controller Timing-RGMII
 
-| Parameter                 |                                          | Min Max                     | Unit   |
-|---------------------------|------------------------------------------|-----------------------------|--------|
-| Timing Requirements       |                                          |                             |        |
-| t SETUPR                  | Data to Clock Input Setup at Receiver    | 1                           | ns     |
-| t HOLDR                   | Data to Clock Input Hold at Receiver     | 1                           | ns     |
-| t GREFCLKF                | RGMII Receive Clock Period               | 8                           | ns     |
-| t GREFCLKW                | RGMII Receive Clock Pulse Width          | 4                           | ns     |
-| Switching Characteristics |                                          |                             |        |
-| t SKEWT                   | Data to Clock Output Skew at Transmitter | -0.5 +0.5                   | ns     |
-| t CYC                     | Clock Cycle Duration                     | 7.2 8.8                     | ns     |
-| t DUTY_G                  | Duty Cycle for RGMII Minimum             | t GREFCLKF × 45% t GREFCLKF | ns     |
+| Parameter |  | Min Max | Unit |
+| - | - | - | - |
+| Timing Requirements |  |  |  |
+| t SETUPR | Data to Clock Input Setup at Receiver | 1 | ns |
+| t HOLDR | Data to Clock Input Hold at Receiver | 1 | ns |
+| t GREFCLKF | RGMII Receive Clock Period | 8 | ns |
+| t GREFCLKW | RGMII Receive Clock Pulse Width | 4 | ns |
+| Switching Characteristics |  |  |  |
+| t SKEWT | Data to Clock Output Skew at Transmitter | -0.5 +0.5 | ns |
+| t CYC | Clock Cycle Duration | 7.2 8.8 | ns |
+| t DUTY_G | Duty Cycle for RGMII Minimum | t GREFCLKF × 45% t GREFCLKF | ns |
 
 <!-- image -->
 
@@ -3554,13 +3554,13 @@ Table 70 and Figure 39 show the right justified mode. Frame sync is high for the
 
 Figure 39. Right Justified Mode
 
-| Parameter          | Conditions       | Nominal   | Unit   |
-|--------------------|------------------|-----------|--------|
-| Timing Requirement |                  |           |        |
-| t RJD              | 16-bit word mode | 16        | SCLK0  |
-|                    | 18-bit word mode | 14        | SCLK0  |
-|                    | 20-bit word mode | 12        | SCLK0  |
-|                    | 24-bit word mode | 8         | SCLK0  |
+| Parameter | Conditions | Nominal | Unit |
+| - | - | - | - |
+| Timing Requirement |  |  |  |
+| t RJD | 16-bit word mode | 16 | SCLK0 |
+|  | 18-bit word mode | 14 | SCLK0 |
+|  | 20-bit word mode | 12 | SCLK0 |
+|  | 24-bit word mode | 8 | SCLK0 |
 
 <!-- image -->
 
@@ -3572,10 +3572,10 @@ Table 71 and Figure 40 show the default I 2 S justified mode. The frame sync is 
 
 Figure 40. I 2 S Justified Mode
 
-| Parameter          | Nominal   | Unit   |
-|--------------------|-----------|--------|
-| Timing Requirement |           |        |
-| t I2SD             | 1         | SCLK0  |
+| Parameter | Nominal | Unit |
+| - | - | - |
+| Timing Requirement |  |  |
+| t I2SD | 1 | SCLK0 |
 
 <!-- image -->
 
@@ -3583,10 +3583,10 @@ Table 72 and Figure 41 show the left justified mode. The frame sync is high for 
 
 Table 72. S/PDIF Transmitter Left Justified Mode
 
-| Parameter          | Nominal   | Unit   |
-|--------------------|-----------|--------|
-| Timing Requirement |           |        |
-| t LJD              | 0         | SCLK0  |
+| Parameter | Nominal | Unit |
+| - | - | - |
+| Timing Requirement |  |  |
+| t LJD | 0 | SCLK0 |
 
 Figure 41. Left Justified Mode
 
@@ -3600,17 +3600,17 @@ The timing requirements for the S/PDIF transmitter are given in Table 73. Input 
 
 ## Table 73. S/PDIF Transmitter Input Data Timing
 
-| Parameter           | Parameter                                        | Min   | Max   | Unit   |
-|---------------------|--------------------------------------------------|-------|-------|--------|
-| Timing Requirements | Timing Requirements                              |       |       |        |
-| t SISFS 1           | Frame Sync Setup Before Serial Clock Rising Edge | 3.4   |       | ns     |
-| t SIHFS 1           | Frame Sync Hold After Serial Clock Rising Edge   | 3     |       | ns     |
-| t SISD 1            | Data Setup Before Serial Clock Rising Edge       | 3     |       | ns     |
-| t SIHD 1            | Data Hold After Serial Clock Rising Edge         | 3     |       | ns     |
-| t SITXCLKW          | Transmit Clock Width                             | 9     |       | ns     |
-| t SITXCLK           | Transmit Clock Period                            | 20    |       | ns     |
-| t SISCLKW           | Clock Width                                      | 36    |       | ns     |
-| t SISCLK            | Clock Period                                     | 80    |       | ns     |
+| Parameter | Parameter | Min | Max | Unit |
+| - | - | - | - | - |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t SISFS 1 | Frame Sync Setup Before Serial Clock Rising Edge | 3.4 |  | ns |
+| t SIHFS 1 | Frame Sync Hold After Serial Clock Rising Edge | 3 |  | ns |
+| t SISD 1 | Data Setup Before Serial Clock Rising Edge | 3 |  | ns |
+| t SIHD 1 | Data Hold After Serial Clock Rising Edge | 3 |  | ns |
+| t SITXCLKW | Transmit Clock Width | 9 |  | ns |
+| t SITXCLK | Transmit Clock Period | 20 |  | ns |
+| t SISCLKW | Clock Width | 36 |  | ns |
+| t SISCLK | Clock Period | 80 |  | ns |
 
 Figure 42. S/PDIF Transmitter Input Timing
 
@@ -3622,12 +3622,12 @@ The S/PDIF transmitter requires an oversampling clock input. This high frequency
 
 ## Table 74. Oversampling Clock (TxCLK) Switching Characteristics
 
-| Parameter                 | Max                                                                        | Unit   |
-|---------------------------|----------------------------------------------------------------------------|--------|
-| Switching Characteristics |                                                                            |        |
-| f TXCLK_384 Frequency     | for TxCLK = 384 × Frame Sync Oversampling ratio × frame sync ≤ 1/t SITXCLK | MHz    |
-| f TXCLK_256 Frequency     | for TxCLK = 256 × Frame Sync 49.2                                          | MHz    |
-| f FS                      | Frame Rate (FS) 192                                                        | kHz    |
+| Parameter | Max | Unit |
+| - | - | - |
+| Switching Characteristics |  |  |
+| f TXCLK_384 Frequency | for TxCLK = 384 × Frame Sync Oversampling ratio × frame sync ≤ 1/t SITXCLK | MHz |
+| f TXCLK_256 Frequency | for TxCLK = 256 × Frame Sync 49.2 | MHz |
+| f FS | Frame Rate (FS) 192 | kHz |
 
 ## S/PDIF Receiver
 
@@ -3639,13 +3639,13 @@ In the internal digital PLL mode, the internal digital PLL generates the 512 × 
 
 Table 75. S/PDIF Receiver Internal Digital PLL Mode Timing
 
-| Parameter                 | Min                                      | Max   | Unit   |
-|---------------------------|------------------------------------------|-------|--------|
-| Switching Characteristics |                                          |       |        |
-| t DFSI                    | Frame Sync Delay After Serial Clock      | 5     | ns     |
-| t HOFSI                   | Frame Sync Hold After Serial Clock -2    |       | ns     |
-| t DDTI                    | Transmit Data Delay After Serial Clock   | 5     | ns     |
-| t HDTI                    | Transmit Data Hold After Serial Clock -2 |       | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Switching Characteristics |  |  |  |
+| t DFSI | Frame Sync Delay After Serial Clock | 5 | ns |
+| t HOFSI | Frame Sync Hold After Serial Clock -2 |  | ns |
+| t DDTI | Transmit Data Delay After Serial Clock | 5 | ns |
+| t HDTI | Transmit Data Hold After Serial Clock -2 |  | ns |
 
 Figure 43. S/PDIF Receiver Internal Digital PLL Mode Timing
 
@@ -3661,39 +3661,39 @@ All the numbers shown in Table 76 are applicable for all MLB speed modes (1024 F
 
 Table 76. 3-Pin MLB Interface Specifications
 
-| Parameter   |                                                   | Min   | Typ   | Max Unit   |      |
-|-------------|---------------------------------------------------|-------|-------|------------|------|
-| t MLBCLK    | MLB Clock Period                                  |       |       |            |      |
-|             | 1024 FS                                           |       | 20.3  |            | ns   |
-|             | 512 FS                                            |       | 40    |            | ns   |
-|             | 256 FS                                            |       | 81    |            | ns   |
-| t MCKL      | MLBCLK Low Time                                   |       |       |            |      |
-|             | 1024 FS                                           | 6.1   |       |            | ns   |
-|             | 512 FS                                            | 14    |       |            | ns   |
-|             | 256 FS                                            | 30    |       |            | ns   |
-| t MCKH      | MLBCLK High Time                                  |       |       |            |      |
-|             | 1024 FS                                           | 9.3   |       |            | ns   |
-|             | 512 FS                                            | 14    |       |            | ns   |
-|             | 256 FS                                            | 30    |       |            | ns   |
-| t MCKR      | MLBCLK Rise Time (V IL to V IH )                  |       |       |            |      |
-|             | 1024 FS                                           |       |       | 1          | ns   |
-|             | 512 FS/256 FS                                     |       |       | 3          | ns   |
-| t MCKF      | MLBCLK Fall Time (V IH to V IL )                  |       |       |            |      |
-|             | 1024 FS                                           |       |       | 1          | ns   |
-|             | 512 FS/256 FS                                     |       |       | 3          | ns   |
-| t MPWV 1    | MLBCLK Pulse Width Variation                      |       |       |            |      |
-|             | 1024 FS                                           |       |       | 0.7        | nspp |
-|             | 512 FS/256                                        |       |       | 2.0        | nspp |
-| t DSMCF     | DAT/SIG Input Setup Time                          | 1     |       |            | ns   |
-| t DHMCF     | DAT/SIG Input Hold Time                           | 2     |       |            | ns   |
-| t MCFDZ     | DAT/SIG Output Time to Three-State                | 0     |       | 15         | ns   |
-| t MCDRV     | DAT/SIG Output Data Delay From MLBCLK Rising Edge |       |       | 8          | ns   |
-| t MDZH 2    | Bus Hold Time                                     |       |       |            |      |
-|             | 1024 FS                                           | 2     |       |            | ns   |
-|             | 512 FS/256                                        | 4     |       |            | ns   |
-| C MLB       | DAT/SIG Pin Load                                  |       |       |            |      |
-|             | 1024 FS                                           |       |       | 40         | pf   |
-|             | 512 FS/256                                        |       |       | 60         | pf   |
+| Parameter |  | Min | Typ | Max Unit |  |
+| - | - | - | - | - | - |
+| t MLBCLK | MLB Clock Period |  |  |  |  |
+|  | 1024 FS |  | 20.3 |  | ns |
+|  | 512 FS |  | 40 |  | ns |
+|  | 256 FS |  | 81 |  | ns |
+| t MCKL | MLBCLK Low Time |  |  |  |  |
+|  | 1024 FS | 6.1 |  |  | ns |
+|  | 512 FS | 14 |  |  | ns |
+|  | 256 FS | 30 |  |  | ns |
+| t MCKH | MLBCLK High Time |  |  |  |  |
+|  | 1024 FS | 9.3 |  |  | ns |
+|  | 512 FS | 14 |  |  | ns |
+|  | 256 FS | 30 |  |  | ns |
+| t MCKR | MLBCLK Rise Time (V IL to V IH ) |  |  |  |  |
+|  | 1024 FS |  |  | 1 | ns |
+|  | 512 FS/256 FS |  |  | 3 | ns |
+| t MCKF | MLBCLK Fall Time (V IH to V IL ) |  |  |  |  |
+|  | 1024 FS |  |  | 1 | ns |
+|  | 512 FS/256 FS |  |  | 3 | ns |
+| t MPWV 1 | MLBCLK Pulse Width Variation |  |  |  |  |
+|  | 1024 FS |  |  | 0.7 | nspp |
+|  | 512 FS/256 |  |  | 2.0 | nspp |
+| t DSMCF | DAT/SIG Input Setup Time | 1 |  |  | ns |
+| t DHMCF | DAT/SIG Input Hold Time | 2 |  |  | ns |
+| t MCFDZ | DAT/SIG Output Time to Three-State | 0 |  | 15 | ns |
+| t MCDRV | DAT/SIG Output Data Delay From MLBCLK Rising Edge |  |  | 8 | ns |
+| t MDZH 2 | Bus Hold Time |  |  |  |  |
+|  | 1024 FS | 2 |  |  | ns |
+|  | 512 FS/256 | 4 |  |  | ns |
+| C MLB | DAT/SIG Pin Load |  |  |  |  |
+|  | 1024 FS |  |  | 40 | pf |
+|  | 512 FS/256 |  |  | 60 | pf |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
@@ -3711,12 +3711,12 @@ Table 77 and Figure 45 provide I/O timing related to the PTM.
 
 Figure 45. Trace Timing
 
-| Parameter                 | Parameter                                  | Min                           | Max                    | Unit   |
-|---------------------------|--------------------------------------------|-------------------------------|------------------------|--------|
-| Switching Characteristics | Switching Characteristics                  |                               |                        |        |
-| t DTRD                    | TRACE0 Data Delay From Trace Clock Maximum | (TRACE0_EXTCTLOUT × t SCLK0 ) | + (0.5 × t SCLK0 ) + 3 | ns     |
-| t HTRD                    | TRACE0 Data Hold From Trace Clock Minimum  | 0.5 × t SCLK0 - 2             | ns                     |        |
-| t PTRCK                   | TRACE0 Clock Period Minimum                | 2 × t SCLK0 - 1               |                        | ns     |
+| Parameter | Parameter | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t DTRD | TRACE0 Data Delay From Trace Clock Maximum | (TRACE0_EXTCTLOUT × t SCLK0 ) | + (0.5 × t SCLK0 ) + 3 | ns |
+| t HTRD | TRACE0 Data Hold From Trace Clock Minimum | 0.5 × t SCLK0 - 2 | ns |  |
+| t PTRCK | TRACE0 Clock Period Minimum | 2 × t SCLK0 - 1 |  | ns |
 
 <!-- image -->
 
@@ -3728,17 +3728,17 @@ Table 78, Figure 46, and Figure 47 provide PDM and I 2 S/TDM interface timing.
 
 ## Table 78. PDM Timing
 
-| Parameter                |                                                   | Min Max   |    | Unit   |
-|--------------------------|---------------------------------------------------|-----------|----|--------|
-| Timing Requirements      |                                                   |           |    |        |
-| t LIS                    | FSYNC Setup Before BCLK                           | 3         |    | ns     |
-| t LIH                    | FSYNC Hold After BCLK                             | 4         |    | ns     |
-| t BIH                    | BCLK Pulse Width High                             | 10        |    | ns     |
-| t BIL                    | BCLK Pulse Width Low                              | 10        |    | ns     |
-| t SETUP                  | Data Setup Before PDM_CLK                         | 12        |    | ns     |
-| t HOLD                   | Data Hold After PDM_CLK                           | 4         |    | ns     |
-| Switching Characteristic | Switching Characteristic                          |           |    |        |
-| t SODM                   | SDATA Maximum Output Delay From BCLK Falling Edge |           | 12 | ns     |
+| Parameter |  | Min Max |  | Unit |
+| - | - | - | - | - |
+| Timing Requirements |  |  |  |  |
+| t LIS | FSYNC Setup Before BCLK | 3 |  | ns |
+| t LIH | FSYNC Hold After BCLK | 4 |  | ns |
+| t BIH | BCLK Pulse Width High | 10 |  | ns |
+| t BIL | BCLK Pulse Width Low | 10 |  | ns |
+| t SETUP | Data Setup Before PDM_CLK | 12 |  | ns |
+| t HOLD | Data Hold After PDM_CLK | 4 |  | ns |
+| Switching Characteristic | Switching Characteristic |  |  |  |
+| t SODM | SDATA Maximum Output Delay From BCLK Falling Edge |  | 12 | ns |
 
 <!-- image -->
 
@@ -3754,13 +3754,13 @@ Table 79 and Figure 48 describe timing, related to the ePWM.
 
 ## Table 79. ePWM Timing
 
-| Parameter          | Min                                            | Max                             | Unit   |
-|--------------------|------------------------------------------------|---------------------------------|--------|
-| Timing Requirement |                                                |                                 |        |
-| t ES               | External Sync Pulse Width                      | 2 × t SYSCLK                    | ns     |
-| Switching          | Characteristics                                |                                 |        |
-| t DODIS            | Output Inactive (Off) After Trip Input (Max) 1 | 15                              | ns     |
-| t DOE              | Output Delay After External Sync 1, 2          | 2 × t SYSCLK + 5.5 5 × t SYSCLK | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Timing Requirement |  |  |  |
+| t ES | External Sync Pulse Width | 2 × t SYSCLK | ns |
+| Switching | Characteristics |  |  |
+| t DODIS | Output Inactive (Off) After Trip Input (Max) 1 | 15 | ns |
+| t DOE | Output Delay After External Sync 1, 2 | 2 × t SYSCLK + 5.5 5 × t SYSCLK | ns |
 
 Figure 48. ePWM Timing
 
@@ -3774,18 +3774,18 @@ Table 80 and Figure 49 provide I/O timing related to the debug interface (JTAG e
 
 ## Table 80. JTAG Emulation Port Timing
 
-| Parameter                 |                                                     | Min   | Max   | Unit   |
-|---------------------------|-----------------------------------------------------|-------|-------|--------|
-| Timing Requirements       | Timing Requirements                                 |       |       |        |
-| t TCK                     | JTG_TCK Period                                      | 20    |       | ns     |
-| t STAP                    | JTG_TDI, JTG_TMS Setup Before JTG_TCK High          | 4     |       | ns     |
-| t HTAP                    | JTG_TDI, JTG_TMS Hold After JTG_TCK High            | 4     |       | ns     |
-| t SSYS                    | System Inputs Setup Before JTG_TCK High 1           | 4     |       | ns     |
-| t HSYS                    | System Inputs Hold After JTG_TCK High 1             | 4     |       | ns     |
-| t TRSTW                   | JTG_TRST Pulse Width (Measured in JTG_TCK Cycles) 2 | 4     |       | T CK   |
-| Switching Characteristics | Switching Characteristics                           |       |       |        |
-| t DTDO                    | JTG_TDO Delay From JTG_TCK Low                      |       | 12    | ns     |
-| t DSYS                    | System Outputs Delay After JTG_TCK Low 3            |       | 17    | ns     |
+| Parameter |  | Min | Max | Unit |
+| - | - | - | - | - |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t TCK | JTG_TCK Period | 20 |  | ns |
+| t STAP | JTG_TDI, JTG_TMS Setup Before JTG_TCK High | 4 |  | ns |
+| t HTAP | JTG_TDI, JTG_TMS Hold After JTG_TCK High | 4 |  | ns |
+| t SSYS | System Inputs Setup Before JTG_TCK High 1 | 4 |  | ns |
+| t HSYS | System Inputs Hold After JTG_TCK High 1 | 4 |  | ns |
+| t TRSTW | JTG_TRST Pulse Width (Measured in JTG_TCK Cycles) 2 | 4 |  | T CK |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t DTDO | JTG_TDO Delay From JTG_TCK Low |  | 12 | ns |
+| t DSYS | System Outputs Delay After JTG_TCK Low 3 |  | 17 | ns |
 
 Figure 49. JTAG Port Timing
 
@@ -3919,288 +3919,288 @@ The ADSP-21836/21837/ADSP-SC834/SC835 400-Ball HPC Ball Assignments (Alphabetica
 
 ## ADSP-21836/21837/SC834/SC835 400-BALL HPC BGA BALL ASSIGNMENTS (NUMERICAL BY BALL NUMBER)
 
-| Ball No.   | BallName   | Ball No.   | BallName   | Ball No.   | BallName   | Ball No.   | BallName   |
-|------------|------------|------------|------------|------------|------------|------------|------------|
-| A01        | GND        | C01        | PE_01      | E01        | DNC        | G01        | GND        |
-| A02        | DNC        | C02        | DNC        | E02        | DNC        | G02        | SYS_BMODE1 |
-| A03        | JTG_TDO    | C03        | GND        | E03        | PD_15      | G03        | PD_06      |
-| A04        | JTG_TDI    | C04        | PB_05      | E04        | DNC        | G04        | PD_11      |
-| A05        | DMC0_DQ00  | C05        | JTG_TRST   | E05        | GND        | G05        | DNC        |
-| A06        | DMC0_LDQS  | C06        | DMC0_DQ01  | E06        | PB_04      | G06        | VDD_INT    |
-| A07        | DMC0_LDQS  | C07        | DMC0_DQ05  | E07        | SYS_RESOUT | G07        | GND        |
-| A08        | DMC0_DQ08  | C08        | DMC0_DQ04  | E08        | DMC0_LDM   | G08        | GND        |
-| A09        | DMC0_UDQS  | C09        | DMC0_DQ11  | E09        | GND        | G09        | GND        |
-| A10        | DMC0_UDQS  | C10        | DMC0_A14   | E10        | VDD_DMC    | G10        | GND        |
-| A11        | DMC0_VREF0 | C11        | DMC0_A10   | E11        | VDD_DMC    | G11        | GND        |
-| A12        | DMC0_DQ12  | C12        | DMC0_A15   | E12        | VDD_DMC    | G12        | VDD_INT    |
-| A13        | DMC0_A13   | C13        | DMC0_A09   | E13        | GND        | G13        | VDD_INT    |
-| A14        | DMC0_A08   | C14        | DMC0_A04   | E14        | DMC0_A02   | G14        | VDD_INT    |
-| A15        | DMC0_A03   | C15        | DMC0_A00   | E15        | DMC0_BA2   | G15        | GND        |
-| A16        | DMC0_A01   | C16        | DMC0_CS0   | E16        | GND        | G16        | SYS_FAULT  |
-| A17        | DMC0_CK    | C17        | DMC0_CAS   | E17        | PB_01      | G17        | DNC        |
-| A18        | DMC0_CK    | C18        | GND        | E18        | PE_13      | G18        | PE_07      |
-| A19        | PB_00      | C19        | DNC        | E19        | PE_10      | G19        | DNC        |
-| A20        | GND        | C20        | DNC        | E20        | DNC        | G20        | DAI1_PIN18 |
-| B01        | DNC        | D01        | PD_13      | F01        | PD_04      | H01        | GND        |
-| B02        | GND        | D02        | PE_00      | F02        | PD_00      | H02        | PD_01      |
-| B03        | DNC        | D03        | DNC        | F03        | PD_07      | H03        | PD_05      |
-| B04        | JTG_TCK    | D04        | GND        | F04        | PD_14      | H04        | PD_10      |
-| B05        | JTG_TMS    | D05        | PB_03      | F05        | DNC        | H05        | PE_02      |
-| B06        | DMC0_DQ02  | D06        | SYS_HWRST  | F06        | GND        | H06        | VDD_INT    |
-| B07        | DMC0_DQ07  | D07        | DMC0_DQ03  | F07        | VDD_DMC    | H07        | VDD_EXT    |
-| B08        | DMC0_DQ06  | D08        | DMC0_DQ09  | F08        | VDD_DMC    | H08        | VDD_INT    |
-| B09        | DMC0_DQ10  | D09        | DMC0_DQ13  | F09        | VDD_DMC    | H09        | VDD_EXT    |
-| B10        | DMC0_DQ15  | D10        | DMC0_RESET | F10        | VDD_DMC    | H10        | VDD_INT    |
-| B11        | DMC0_A12   | D11        | DMC0_WE    | F11        | VDD_DMC    | H11        | VDD_EXT    |
-| B12        | DMC0_DQ14  | D12        | DMC0_UDM   | F12        | VDD_DMC    | H12        | VDD_INT    |
-| B13        | DMC0_A11   | D13        | DMC0_BA0   | F13        | VDD_DMC    | H13        | VDD_EXT    |
-| B14        | DMC0_A06   | D14        | DMC0_BA1   | F14        | VDD_DMC    | H14        | VDD_EXT    |
-| B15        | DMC0_A07   | D15        | DMC0_A05   | F15        | GND        | H15        | VDD_INT    |
-| B16        | DMC0_RZQ   | D16        | DMC0_RAS   | F16        | PB_02      | H16        | PE_14      |
-| B17        | DMC0_CKE   | D17        | GND        | F17        | DNC        | H17        | PE_08      |
-| B18        | DMC0_ODT   |            | DNC        |            | PE_15      | H18        | DNC        |
-| B19        | GND        | D18        |            | F18        |            |            | DAI1_PIN17 |
-| B20        | DNC        | D19 D20    | DNC DNC    | F19 F20    | PE_09 DNC  | H19 H20    | DAI1_PIN14 |
+| Ball No. | BallName | Ball No. | BallName | Ball No. | BallName | Ball No. | BallName |
+| - | - | - | - | - | - | - | - |
+| A01 | GND | C01 | PE_01 | E01 | DNC | G01 | GND |
+| A02 | DNC | C02 | DNC | E02 | DNC | G02 | SYS_BMODE1 |
+| A03 | JTG_TDO | C03 | GND | E03 | PD_15 | G03 | PD_06 |
+| A04 | JTG_TDI | C04 | PB_05 | E04 | DNC | G04 | PD_11 |
+| A05 | DMC0_DQ00 | C05 | JTG_TRST | E05 | GND | G05 | DNC |
+| A06 | DMC0_LDQS | C06 | DMC0_DQ01 | E06 | PB_04 | G06 | VDD_INT |
+| A07 | DMC0_LDQS | C07 | DMC0_DQ05 | E07 | SYS_RESOUT | G07 | GND |
+| A08 | DMC0_DQ08 | C08 | DMC0_DQ04 | E08 | DMC0_LDM | G08 | GND |
+| A09 | DMC0_UDQS | C09 | DMC0_DQ11 | E09 | GND | G09 | GND |
+| A10 | DMC0_UDQS | C10 | DMC0_A14 | E10 | VDD_DMC | G10 | GND |
+| A11 | DMC0_VREF0 | C11 | DMC0_A10 | E11 | VDD_DMC | G11 | GND |
+| A12 | DMC0_DQ12 | C12 | DMC0_A15 | E12 | VDD_DMC | G12 | VDD_INT |
+| A13 | DMC0_A13 | C13 | DMC0_A09 | E13 | GND | G13 | VDD_INT |
+| A14 | DMC0_A08 | C14 | DMC0_A04 | E14 | DMC0_A02 | G14 | VDD_INT |
+| A15 | DMC0_A03 | C15 | DMC0_A00 | E15 | DMC0_BA2 | G15 | GND |
+| A16 | DMC0_A01 | C16 | DMC0_CS0 | E16 | GND | G16 | SYS_FAULT |
+| A17 | DMC0_CK | C17 | DMC0_CAS | E17 | PB_01 | G17 | DNC |
+| A18 | DMC0_CK | C18 | GND | E18 | PE_13 | G18 | PE_07 |
+| A19 | PB_00 | C19 | DNC | E19 | PE_10 | G19 | DNC |
+| A20 | GND | C20 | DNC | E20 | DNC | G20 | DAI1_PIN18 |
+| B01 | DNC | D01 | PD_13 | F01 | PD_04 | H01 | GND |
+| B02 | GND | D02 | PE_00 | F02 | PD_00 | H02 | PD_01 |
+| B03 | DNC | D03 | DNC | F03 | PD_07 | H03 | PD_05 |
+| B04 | JTG_TCK | D04 | GND | F04 | PD_14 | H04 | PD_10 |
+| B05 | JTG_TMS | D05 | PB_03 | F05 | DNC | H05 | PE_02 |
+| B06 | DMC0_DQ02 | D06 | SYS_HWRST | F06 | GND | H06 | VDD_INT |
+| B07 | DMC0_DQ07 | D07 | DMC0_DQ03 | F07 | VDD_DMC | H07 | VDD_EXT |
+| B08 | DMC0_DQ06 | D08 | DMC0_DQ09 | F08 | VDD_DMC | H08 | VDD_INT |
+| B09 | DMC0_DQ10 | D09 | DMC0_DQ13 | F09 | VDD_DMC | H09 | VDD_EXT |
+| B10 | DMC0_DQ15 | D10 | DMC0_RESET | F10 | VDD_DMC | H10 | VDD_INT |
+| B11 | DMC0_A12 | D11 | DMC0_WE | F11 | VDD_DMC | H11 | VDD_EXT |
+| B12 | DMC0_DQ14 | D12 | DMC0_UDM | F12 | VDD_DMC | H12 | VDD_INT |
+| B13 | DMC0_A11 | D13 | DMC0_BA0 | F13 | VDD_DMC | H13 | VDD_EXT |
+| B14 | DMC0_A06 | D14 | DMC0_BA1 | F14 | VDD_DMC | H14 | VDD_EXT |
+| B15 | DMC0_A07 | D15 | DMC0_A05 | F15 | GND | H15 | VDD_INT |
+| B16 | DMC0_RZQ | D16 | DMC0_RAS | F16 | PB_02 | H16 | PE_14 |
+| B17 | DMC0_CKE | D17 | GND | F17 | DNC | H17 | PE_08 |
+| B18 | DMC0_ODT |  | DNC |  | PE_15 | H18 | DNC |
+| B19 | GND | D18 |  | F18 |  |  | DAI1_PIN17 |
+| B20 | DNC | D19 D20 | DNC DNC | F19 F20 | PE_09 DNC | H19 H20 | DAI1_PIN14 |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
-| Ball No.   | BallName   | Ball No.   | BallName   | Ball No.   | BallName            | Ball No.   | BallName    |
-|------------|------------|------------|------------|------------|---------------------|------------|-------------|
-| J01        | SYS_CLKIN0 | L08        | GND        | N15        | VDD_INT             | T02        | DNC         |
-| J02        | SYS_CLKOUT | L09        | GND        | N16        | DAI0_PIN13          | T03        | PC_09       |
-| J03        | PD_08      | L10        | GND        | N17        | DAI1_PIN11          | T04        | PC_12       |
-| J04        | PD_09      | L11        | GND        | N18        | DAI1_PIN07          | T05        | GND         |
-| J05        | PD_12      | L12        | GND        | N19        | HADC0_VIN7          | T06        | VDD_INT     |
-| J06        | GND        | L13        | GND        | N20        | HADC0_VREFN         | T07        | VDD_INT     |
-| J07        | GND        | L14        | GND        | P01        | GND                 | T08        | GND         |
-| J08        | GND        | L15        | GND        | P02        | PA_08               | T09        | PA_15       |
-| J09        | GND        | L16        | DAI1_PIN01 | P03        | DNC                 | T10        | PE_03       |
-| J10        | GND        | L17        | DAI1_PIN04 | P04        | PC_08               | T11        | DNC         |
-| J11        | GND        | L18        | DAI1_PIN05 | P05        | DNC                 | T12        | DNC         |
-| J12        | GND        | L19        | HADC0_VIN3 | P06        | VDD_INT             | T13        | DAI0_PIN09  |
-| J13        | GND        | L20        | HADC0_VIN1 | P07        | GND                 | T14        | VDD_INT     |
-| J14        | GND        | M01        | GND        | P08        | GND                 | T15        | VDD_INT     |
-| J15        | GND        | M02        | PA_05      | P09        | GND                 | T16        | GND         |
-| J16        | PE_12      | M03        | PA_06      | P10        | VDD_FPLLANA         | T17        | PC_07       |
-| J17        | DNC        | M04        | DNC        | P11        | VDD_REF             | T18        | DAI0_PIN16  |
-| J18        | DAI1_PIN16 | M05        | PA_10      | P12        | VDD_REF             | T19        | DAI1_PIN12  |
-| J19        | DAI1_PIN13 | M06        | VDD_INT    | P13        | GND                 | T20        | DAI1_PIN19  |
-| J20        | DAI1_PIN02 | M07        | VDD_EXT    | P14        | GND                 | U01        | DNC         |
-| K01        | GND        | M08        | VDD_PLL    | P15        | VDD_INT             | U02        | DNC         |
-| K02        | PA_00      | M09        | VDD_PLL    | P16        | PC_05               | U03        | PC_11       |
-| K03        | PC_15      | M10        | VDD_INT    | P17        | DAI0_PIN15          | U04        | GND         |
-| K04        | PD_02      | M11        | VDD_INT    | P18        | DAI1_PIN08          | U05        | PB_10       |
-| K05        | PD_03      | M12        | VDD_INT    | P19        | HADC0_VIN4          | U06        | PB_11       |
-| K06        | VDD_INT    | M13        | VDD_INT    | P20        | HADC0_VIN5          | U07        | VDD_INT     |
-| K07        | VDD_EXT    | M14        | VDD_EXT    | R01        | SYS_XTAL0           | U08        | PA_12       |
-| K08        | VDD_PLL    | M15        | VDD_INT    | R02        | DNC                 | U09        | DNC         |
-| K09        | VDD_PLL    | M16        | DAI1_PIN10 | R03        | DNC                 | U10        | DNC         |
-| K10        | VDD_INT    | M17        | DAI1_PIN09 | R04        | DNC                 | U11        | PE_04       |
-| K11        | VDD_INT    | M18        | DAI1_PIN06 | R05        | DNC                 | U12        | DNC         |
-| K12        | VDD_INT    | M19        | HADC0_VIN6 | R06        | GND                 | U13        | DAI0_PIN01  |
-| K13        | VDD_INT    | M20        | GND        | R07        | VDD_INT             | U14        | DAI0_PIN10  |
-| K14        | VDD_EXT    | N01        | SYS_BMODE2 | R08        | VDD_INT             | U15        | VDD_INT     |
-| K15        | VDD_INT    | N02        | PA_07      | R09        | VDD_INT             | U16        | PC_03       |
-| K16        | PE_11      | N03        | PA_09      | R10        | VDD_INT             | U17        | GND         |
-| K17        | DAI1_PIN15 | N04        | DNC        | R11        | VDD_INT             | U18        | PC_04       |
-| K18        | DAI1_PIN03 | N05        | DNC        | R12        | VDD_INT             | U19        | DAI0_PIN18  |
-| K19        | HADC0_VIN2 | N06        | VDD_INT    | R13        | VDD_INT             | U20        | DAI1_PIN20  |
-| K20        | HADC0_VIN0 | N07        | VDD_EXT    | R14        | VDD_INT             | V01        | DNC         |
-| L01        | SYS_BMODE0 | N08        | GND        | R15        | GND                 | V02        | DNC         |
-| L02        | PA_02      | N09        | GND        | R16        | PC_06               | V03        | GND         |
-| L03        | PA_01      | N10        | GND        | R17        | DAI0_PIN14          | V04        | PB_06       |
-| L04        | PA_04      | N11        | GND        | R18        | DAI0_PIN17          | V05        | PB_12       |
-| L05 L06    | PA_03 GND  | N12 N13    | GND GND    | R19 R20    | HADC0_VREFP VDD_ANA | V06 V07    | PA_14 PA_11 |
-| L07        | GND        | N14        | VDD_EXT    | T01        | GND                 | V08        | DNC         |
+| Ball No. | BallName | Ball No. | BallName | Ball No. | BallName | Ball No. | BallName |
+| - | - | - | - | - | - | - | - |
+| J01 | SYS_CLKIN0 | L08 | GND | N15 | VDD_INT | T02 | DNC |
+| J02 | SYS_CLKOUT | L09 | GND | N16 | DAI0_PIN13 | T03 | PC_09 |
+| J03 | PD_08 | L10 | GND | N17 | DAI1_PIN11 | T04 | PC_12 |
+| J04 | PD_09 | L11 | GND | N18 | DAI1_PIN07 | T05 | GND |
+| J05 | PD_12 | L12 | GND | N19 | HADC0_VIN7 | T06 | VDD_INT |
+| J06 | GND | L13 | GND | N20 | HADC0_VREFN | T07 | VDD_INT |
+| J07 | GND | L14 | GND | P01 | GND | T08 | GND |
+| J08 | GND | L15 | GND | P02 | PA_08 | T09 | PA_15 |
+| J09 | GND | L16 | DAI1_PIN01 | P03 | DNC | T10 | PE_03 |
+| J10 | GND | L17 | DAI1_PIN04 | P04 | PC_08 | T11 | DNC |
+| J11 | GND | L18 | DAI1_PIN05 | P05 | DNC | T12 | DNC |
+| J12 | GND | L19 | HADC0_VIN3 | P06 | VDD_INT | T13 | DAI0_PIN09 |
+| J13 | GND | L20 | HADC0_VIN1 | P07 | GND | T14 | VDD_INT |
+| J14 | GND | M01 | GND | P08 | GND | T15 | VDD_INT |
+| J15 | GND | M02 | PA_05 | P09 | GND | T16 | GND |
+| J16 | PE_12 | M03 | PA_06 | P10 | VDD_FPLLANA | T17 | PC_07 |
+| J17 | DNC | M04 | DNC | P11 | VDD_REF | T18 | DAI0_PIN16 |
+| J18 | DAI1_PIN16 | M05 | PA_10 | P12 | VDD_REF | T19 | DAI1_PIN12 |
+| J19 | DAI1_PIN13 | M06 | VDD_INT | P13 | GND | T20 | DAI1_PIN19 |
+| J20 | DAI1_PIN02 | M07 | VDD_EXT | P14 | GND | U01 | DNC |
+| K01 | GND | M08 | VDD_PLL | P15 | VDD_INT | U02 | DNC |
+| K02 | PA_00 | M09 | VDD_PLL | P16 | PC_05 | U03 | PC_11 |
+| K03 | PC_15 | M10 | VDD_INT | P17 | DAI0_PIN15 | U04 | GND |
+| K04 | PD_02 | M11 | VDD_INT | P18 | DAI1_PIN08 | U05 | PB_10 |
+| K05 | PD_03 | M12 | VDD_INT | P19 | HADC0_VIN4 | U06 | PB_11 |
+| K06 | VDD_INT | M13 | VDD_INT | P20 | HADC0_VIN5 | U07 | VDD_INT |
+| K07 | VDD_EXT | M14 | VDD_EXT | R01 | SYS_XTAL0 | U08 | PA_12 |
+| K08 | VDD_PLL | M15 | VDD_INT | R02 | DNC | U09 | DNC |
+| K09 | VDD_PLL | M16 | DAI1_PIN10 | R03 | DNC | U10 | DNC |
+| K10 | VDD_INT | M17 | DAI1_PIN09 | R04 | DNC | U11 | PE_04 |
+| K11 | VDD_INT | M18 | DAI1_PIN06 | R05 | DNC | U12 | DNC |
+| K12 | VDD_INT | M19 | HADC0_VIN6 | R06 | GND | U13 | DAI0_PIN01 |
+| K13 | VDD_INT | M20 | GND | R07 | VDD_INT | U14 | DAI0_PIN10 |
+| K14 | VDD_EXT | N01 | SYS_BMODE2 | R08 | VDD_INT | U15 | VDD_INT |
+| K15 | VDD_INT | N02 | PA_07 | R09 | VDD_INT | U16 | PC_03 |
+| K16 | PE_11 | N03 | PA_09 | R10 | VDD_INT | U17 | GND |
+| K17 | DAI1_PIN15 | N04 | DNC | R11 | VDD_INT | U18 | PC_04 |
+| K18 | DAI1_PIN03 | N05 | DNC | R12 | VDD_INT | U19 | DAI0_PIN18 |
+| K19 | HADC0_VIN2 | N06 | VDD_INT | R13 | VDD_INT | U20 | DAI1_PIN20 |
+| K20 | HADC0_VIN0 | N07 | VDD_EXT | R14 | VDD_INT | V01 | DNC |
+| L01 | SYS_BMODE0 | N08 | GND | R15 | GND | V02 | DNC |
+| L02 | PA_02 | N09 | GND | R16 | PC_06 | V03 | GND |
+| L03 | PA_01 | N10 | GND | R17 | DAI0_PIN14 | V04 | PB_06 |
+| L04 | PA_04 | N11 | GND | R18 | DAI0_PIN17 | V05 | PB_12 |
+| L05 L06 | PA_03 GND | N12 N13 | GND GND | R19 R20 | HADC0_VREFP VDD_ANA | V06 V07 | PA_14 PA_11 |
+| L07 | GND | N14 | VDD_EXT | T01 | GND | V08 | DNC |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
-| Ball No.   | BallName   | Ball No.                   | BallName                   |
-|------------|------------|----------------------------|----------------------------|
-| V09        | DNC        | Y16                        | DAI0_PIN03                 |
-| V10        | DNC        | Y17                        | DAI0_PIN06                 |
-| V11        | PE_06      | Y18                        | DAI0_PIN12                 |
-| V12        | DNC        | Y19                        | DAI0_PIN19                 |
-| V13        | DNC        | Y20                        | GND                        |
-| V14        | DAI0_PIN08 | DNC=Donotmakeanyelectrical | DNC=Donotmakeanyelectrical |
-| V15        | DAI0_PIN05 | connection to this ball.   | connection to this ball.   |
-| V16        | DAI0_PIN11 |                            |                            |
-| V17        | PC_02      |                            |                            |
-| V18        | GND        |                            |                            |
-| V19        | PC_01      |                            |                            |
-| V20        | PB_15      |                            |                            |
-| W01        | PC_10      |                            |                            |
-| W02        | GND        |                            |                            |
-| W03        | DNC        |                            |                            |
-| W04        | PC_13      |                            |                            |
-| W05        | PB_13      |                            |                            |
-| W06        | DNC        |                            |                            |
-| W07        | DNC        |                            |                            |
-| W08        | DNC        |                            |                            |
-| W09        | DNC        |                            |                            |
-| W10        | PC_14      |                            |                            |
-| W11        | PE_05      |                            |                            |
-| W12        | DNC        |                            |                            |
-| W13        | DAI0_PIN04 |                            |                            |
-| W14        | DNC        |                            |                            |
-| W15        | DAI0_PIN02 |                            |                            |
-| W16        | DAI0_PIN07 |                            |                            |
-| W17        | PB_14      |                            |                            |
-| W18        | DAI0_PIN20 |                            |                            |
-| W19        | GND        |                            |                            |
-| W20        | PC_00      |                            |                            |
-| Y01        | GND        |                            |                            |
-| Y02        | PB_08      |                            |                            |
-| Y03        | PB_07      |                            |                            |
-| Y04        | PB_09      |                            |                            |
-| Y05        | PA_13      |                            |                            |
-| Y06        | DNC        |                            |                            |
-| Y07        | DNC        |                            |                            |
-| Y08        | DNC        |                            |                            |
-| Y09        | DNC        |                            |                            |
-| Y10        | DNC        |                            |                            |
-| Y11        | DNC        |                            |                            |
-| Y12        | DNC        |                            |                            |
-| Y13        | DNC        |                            |                            |
-| Y14 Y15    | DNC DNC    |                            |                            |
+| Ball No. | BallName | Ball No. | BallName |
+| - | - | - | - |
+| V09 | DNC | Y16 | DAI0_PIN03 |
+| V10 | DNC | Y17 | DAI0_PIN06 |
+| V11 | PE_06 | Y18 | DAI0_PIN12 |
+| V12 | DNC | Y19 | DAI0_PIN19 |
+| V13 | DNC | Y20 | GND |
+| V14 | DAI0_PIN08 | DNC=Donotmakeanyelectrical | DNC=Donotmakeanyelectrical |
+| V15 | DAI0_PIN05 | connection to this ball. | connection to this ball. |
+| V16 | DAI0_PIN11 |  |  |
+| V17 | PC_02 |  |  |
+| V18 | GND |  |  |
+| V19 | PC_01 |  |  |
+| V20 | PB_15 |  |  |
+| W01 | PC_10 |  |  |
+| W02 | GND |  |  |
+| W03 | DNC |  |  |
+| W04 | PC_13 |  |  |
+| W05 | PB_13 |  |  |
+| W06 | DNC |  |  |
+| W07 | DNC |  |  |
+| W08 | DNC |  |  |
+| W09 | DNC |  |  |
+| W10 | PC_14 |  |  |
+| W11 | PE_05 |  |  |
+| W12 | DNC |  |  |
+| W13 | DAI0_PIN04 |  |  |
+| W14 | DNC |  |  |
+| W15 | DAI0_PIN02 |  |  |
+| W16 | DAI0_PIN07 |  |  |
+| W17 | PB_14 |  |  |
+| W18 | DAI0_PIN20 |  |  |
+| W19 | GND |  |  |
+| W20 | PC_00 |  |  |
+| Y01 | GND |  |  |
+| Y02 | PB_08 |  |  |
+| Y03 | PB_07 |  |  |
+| Y04 | PB_09 |  |  |
+| Y05 | PA_13 |  |  |
+| Y06 | DNC |  |  |
+| Y07 | DNC |  |  |
+| Y08 | DNC |  |  |
+| Y09 | DNC |  |  |
+| Y10 | DNC |  |  |
+| Y11 | DNC |  |  |
+| Y12 | DNC |  |  |
+| Y13 | DNC |  |  |
+| Y14 Y15 | DNC DNC |  |  |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 ## ADSP-21836/21837/SC834/SC835 400-BALL HPC BGA BALL ASSIGNMENTS (ALPHABETICAL BY BALL NAME)
 
-| BallName          | Ball No.   | BallName             | Ball No.   | BallName   | Ball No.   | BallName   | Ball No.   |
-|-------------------|------------|----------------------|------------|------------|------------|------------|------------|
-| DAI0_PIN01        | U13        | DMC0_A06             | B14        | DNC        | A02        | DNC        | V13        |
-| DAI0_PIN02        | W15        | DMC0_A07             | B15        | DNC        | B01        | DNC        | W03        |
-| DAI0_PIN03        | Y16        | DMC0_A08             | A14        | DNC        | B03        | DNC        | W06        |
-| DAI0_PIN04        | W13        | DMC0_A09             | C13        | DNC        | B20        | DNC        | W07        |
-| DAI0_PIN05        | V15        | DMC0_A10             | C11        | DNC        | C02        | DNC        | W08        |
-| DAI0_PIN06        | Y17        | DMC0_A11             | B13        | DNC        | C19        | DNC        | W09        |
-| DAI0_PIN07        | W16        | DMC0_A12             | B11        | DNC        | C20        | DNC        | W12        |
-| DAI0_PIN08        | V14        | DMC0_A13             | A13        | DNC        | D03        | DNC        | W14        |
-| DAI0_PIN09        | T13        | DMC0_A14             | C10        | DNC        | D18        | DNC        | Y06        |
-| DAI0_PIN10        | U14        | DMC0_A15             | C12        | DNC        | D19        | DNC        | Y07        |
-| DAI0_PIN11        | V16        | DMC0_BA0             | D13        | DNC        | D20        | DNC        | Y08        |
-| DAI0_PIN12        | Y18        | DMC0_BA1             | D14        | DNC        | E01        | DNC        | Y09        |
-| DAI0_PIN13        | N16        | DMC0_BA2             | E15        | DNC        | E02        | DNC        | Y10        |
-| DAI0_PIN14        | R17        | DMC0_CAS             | C17        | DNC        | E04        | DNC        | Y11        |
-| DAI0_PIN15        | P17        | DMC0_CK              | A17        | DNC        | E20        | DNC        | Y12        |
-| DAI0_PIN16        | T18        | DMC0_CK              | A18        | DNC        | F05        | DNC        | Y13        |
-| DAI0_PIN17        | R18        | DMC0_CKE             | B17        | DNC        | F17        | DNC        | Y14        |
-| DAI0_PIN18        | U19        | DMC0_CS0             | C16        | DNC        | F20        | DNC        | Y15        |
-| DAI0_PIN19        | Y19        | DMC0_DQ00            | A05        | DNC        | G05        | GND        | A01        |
-| DAI0_PIN20        | W18        | DMC0_DQ01            | C06        | DNC        | G17        | GND        | A20        |
-| DAI1_PIN01        | L16        | DMC0_DQ02            | B06        | DNC        | G19        | GND        | B02        |
-| DAI1_PIN02        | J20        | DMC0_DQ03            | D07        | DNC        | H18        | GND        | B19        |
-| DAI1_PIN03        | K18        | DMC0_DQ04            | C08        | DNC        | J17        | GND        | C03        |
-| DAI1_PIN04        | L17        | DMC0_DQ05            | C07        | DNC        | M04        | GND        | C18        |
-| DAI1_PIN05        | L18        | DMC0_DQ06            | B08        | DNC        | N04        | GND        | D04        |
-| DAI1_PIN06        | M18        | DMC0_DQ07            | B07        | DNC        | N05        | GND        | D17        |
-| DAI1_PIN07        | N18        | DMC0_DQ08            | A08        | DNC        | P03        | GND        | E05        |
-| DAI1_PIN08        | P18        | DMC0_DQ09            | D08        | DNC        | P05        | GND        | E09        |
-| DAI1_PIN09        | M17        | DMC0_DQ10            | B09        | DNC        | R02        | GND        | E13        |
-| DAI1_PIN10        | M16        | DMC0_DQ11            | C09        | DNC        | R03        | GND        | E16        |
-| DAI1_PIN11        | N17        | DMC0_DQ12            | A12        | DNC        | R04        | GND        | F06        |
-| DAI1_PIN12        | T19        | DMC0_DQ13            | D09        | DNC        | R05        | GND        | F15        |
-| DAI1_PIN13        | J19        | DMC0_DQ14            | B12        | DNC        | T02        | GND        | G01        |
-| DAI1_PIN14        | H20        | DMC0_DQ15            | B10        | DNC        | T11        | GND        | G07        |
-| DAI1_PIN15        | K17        | DMC0_LDM             | E08        | DNC        | T12        | GND        | G08        |
-| DAI1_PIN16        | J18        | DMC0_LDQS            | A06        | DNC        | U01        | GND        | G09        |
-| DAI1_PIN17        | H19        | DMC0_LDQS            | A07        | DNC        | U02        | GND        | G10        |
-| DAI1_PIN18        | G20        | DMC0_ODT             | B18        | DNC        | U09        | GND        | G11        |
-| DAI1_PIN19        | T20        | DMC0_RAS             | D16        | DNC        | U10        | GND        | G15        |
-| DAI1_PIN20        | U20        | DMC0_RESET           | D10        | DNC        | U12        | GND        | H01        |
-| DMC0_A00          | C15        | DMC0_RZQ             | B16        | DNC        | V01        | GND        | J06        |
-| DMC0_A01          | A16        | DMC0_UDM             | D12        | DNC        | V02        | GND        | J07        |
-|                   |            |                      | A09        | DNC        | V08        | GND        |            |
-| DMC0_A02          | E14        | DMC0_UDQS            |            |            |            |            | J08        |
-| DMC0_A03 DMC0_A04 | A15 C14    | DMC0_UDQS DMC0_VREF0 | A10 A11    | DNC DNC    | V09 V10    | GND GND    | J09 J10    |
-| DMC0_A05          | D15        | DMC0_WE              | D11        | DNC        | V12        | GND        | J11        |
+| BallName | Ball No. | BallName | Ball No. | BallName | Ball No. | BallName | Ball No. |
+| - | - | - | - | - | - | - | - |
+| DAI0_PIN01 | U13 | DMC0_A06 | B14 | DNC | A02 | DNC | V13 |
+| DAI0_PIN02 | W15 | DMC0_A07 | B15 | DNC | B01 | DNC | W03 |
+| DAI0_PIN03 | Y16 | DMC0_A08 | A14 | DNC | B03 | DNC | W06 |
+| DAI0_PIN04 | W13 | DMC0_A09 | C13 | DNC | B20 | DNC | W07 |
+| DAI0_PIN05 | V15 | DMC0_A10 | C11 | DNC | C02 | DNC | W08 |
+| DAI0_PIN06 | Y17 | DMC0_A11 | B13 | DNC | C19 | DNC | W09 |
+| DAI0_PIN07 | W16 | DMC0_A12 | B11 | DNC | C20 | DNC | W12 |
+| DAI0_PIN08 | V14 | DMC0_A13 | A13 | DNC | D03 | DNC | W14 |
+| DAI0_PIN09 | T13 | DMC0_A14 | C10 | DNC | D18 | DNC | Y06 |
+| DAI0_PIN10 | U14 | DMC0_A15 | C12 | DNC | D19 | DNC | Y07 |
+| DAI0_PIN11 | V16 | DMC0_BA0 | D13 | DNC | D20 | DNC | Y08 |
+| DAI0_PIN12 | Y18 | DMC0_BA1 | D14 | DNC | E01 | DNC | Y09 |
+| DAI0_PIN13 | N16 | DMC0_BA2 | E15 | DNC | E02 | DNC | Y10 |
+| DAI0_PIN14 | R17 | DMC0_CAS | C17 | DNC | E04 | DNC | Y11 |
+| DAI0_PIN15 | P17 | DMC0_CK | A17 | DNC | E20 | DNC | Y12 |
+| DAI0_PIN16 | T18 | DMC0_CK | A18 | DNC | F05 | DNC | Y13 |
+| DAI0_PIN17 | R18 | DMC0_CKE | B17 | DNC | F17 | DNC | Y14 |
+| DAI0_PIN18 | U19 | DMC0_CS0 | C16 | DNC | F20 | DNC | Y15 |
+| DAI0_PIN19 | Y19 | DMC0_DQ00 | A05 | DNC | G05 | GND | A01 |
+| DAI0_PIN20 | W18 | DMC0_DQ01 | C06 | DNC | G17 | GND | A20 |
+| DAI1_PIN01 | L16 | DMC0_DQ02 | B06 | DNC | G19 | GND | B02 |
+| DAI1_PIN02 | J20 | DMC0_DQ03 | D07 | DNC | H18 | GND | B19 |
+| DAI1_PIN03 | K18 | DMC0_DQ04 | C08 | DNC | J17 | GND | C03 |
+| DAI1_PIN04 | L17 | DMC0_DQ05 | C07 | DNC | M04 | GND | C18 |
+| DAI1_PIN05 | L18 | DMC0_DQ06 | B08 | DNC | N04 | GND | D04 |
+| DAI1_PIN06 | M18 | DMC0_DQ07 | B07 | DNC | N05 | GND | D17 |
+| DAI1_PIN07 | N18 | DMC0_DQ08 | A08 | DNC | P03 | GND | E05 |
+| DAI1_PIN08 | P18 | DMC0_DQ09 | D08 | DNC | P05 | GND | E09 |
+| DAI1_PIN09 | M17 | DMC0_DQ10 | B09 | DNC | R02 | GND | E13 |
+| DAI1_PIN10 | M16 | DMC0_DQ11 | C09 | DNC | R03 | GND | E16 |
+| DAI1_PIN11 | N17 | DMC0_DQ12 | A12 | DNC | R04 | GND | F06 |
+| DAI1_PIN12 | T19 | DMC0_DQ13 | D09 | DNC | R05 | GND | F15 |
+| DAI1_PIN13 | J19 | DMC0_DQ14 | B12 | DNC | T02 | GND | G01 |
+| DAI1_PIN14 | H20 | DMC0_DQ15 | B10 | DNC | T11 | GND | G07 |
+| DAI1_PIN15 | K17 | DMC0_LDM | E08 | DNC | T12 | GND | G08 |
+| DAI1_PIN16 | J18 | DMC0_LDQS | A06 | DNC | U01 | GND | G09 |
+| DAI1_PIN17 | H19 | DMC0_LDQS | A07 | DNC | U02 | GND | G10 |
+| DAI1_PIN18 | G20 | DMC0_ODT | B18 | DNC | U09 | GND | G11 |
+| DAI1_PIN19 | T20 | DMC0_RAS | D16 | DNC | U10 | GND | G15 |
+| DAI1_PIN20 | U20 | DMC0_RESET | D10 | DNC | U12 | GND | H01 |
+| DMC0_A00 | C15 | DMC0_RZQ | B16 | DNC | V01 | GND | J06 |
+| DMC0_A01 | A16 | DMC0_UDM | D12 | DNC | V02 | GND | J07 |
+|  |  |  | A09 | DNC | V08 | GND |  |
+| DMC0_A02 | E14 | DMC0_UDQS |  |  |  |  | J08 |
+| DMC0_A03 DMC0_A04 | A15 C14 | DMC0_UDQS DMC0_VREF0 | A10 A11 | DNC DNC | V09 V10 | GND GND | J09 J10 |
+| DMC0_A05 | D15 | DMC0_WE | D11 | DNC | V12 | GND | J11 |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
-| BallName              | Ball No.   | BallName    | Ball No.   | BallName              | Ball No.   | BallName        | Ball No.    |
-|-----------------------|------------|-------------|------------|-----------------------|------------|-----------------|-------------|
-| GND                   | J12        | HADC0_VIN4  | P19        | PC_04                 | U18        | SYS_CLKIN0      | J01         |
-| GND                   | J13        | HADC0_VIN5  | P20        | PC_05                 | P16        | SYS_CLKOUT      | J02         |
-| GND                   | J14        | HADC0_VIN6  | M19        | PC_06                 | R16        | SYS_FAULT       | G16         |
-| GND                   | J15        | HADC0_VIN7  | N19        | PC_07                 | T17        | SYS_HWRST       | D06         |
-| GND                   | K01        | HADC0_VREFN | N20        | PC_08                 | P04        | SYS_RESOUT      | E07         |
-| GND                   | L06        | HADC0_VREFP | R19        | PC_09                 | T03        | SYS_XTAL0       | R01         |
-| GND                   | L07        | JTG_TCK     | B04        | PC_10                 | W01        | VDD_ANA         | R20         |
-| GND                   | L08        | JTG_TDI     | A04        | PC_11                 | U03        | VDD_DMC         | E10         |
-| GND                   | L09        | JTG_TDO     | A03        | PC_12                 | T04        | VDD_DMC         | E11         |
-| GND                   | L10        | JTG_TMS     | B05        | PC_13                 | W04        | VDD_DMC         | E12         |
-| GND                   | L11        | JTG_TRST    | C05        | PC_14                 | W10        | VDD_DMC         | F07         |
-| GND                   | L12        | PA_00       | K02        | PC_15                 | K03        | VDD_DMC         | F08         |
-| GND                   | L13        | PA_01       | L03        | PD_00                 | F02        | VDD_DMC         | F09         |
-| GND                   | L14        | PA_02       | L02        | PD_01                 | H02        | VDD_DMC         | F10         |
-| GND                   | L15        | PA_03       | L05        | PD_02                 | K04        | VDD_DMC         | F11         |
-| GND                   | M01        | PA_04       | L04        | PD_03                 | K05        | VDD_DMC         | F12         |
-| GND                   | M20        | PA_05       | M02        | PD_04                 | F01        | VDD_DMC         | F13         |
-| GND                   | N08        | PA_06       | M03        | PD_05                 | H03        | VDD_DMC         | F14         |
-| GND                   | N09        | PA_07       | N02        | PD_06                 | G03        | VDD_EXT         | H07         |
-| GND                   | N10        | PA_08       | P02        | PD_07                 | F03        | VDD_EXT         | H09         |
-| GND                   | N11        | PA_09       | N03        | PD_08                 | J03        | VDD_EXT         | H11         |
-| GND                   | N12        | PA_10       | M05        | PD_09                 | J04        | VDD_EXT         | H13         |
-| GND                   | N13        | PA_11       | V07        | PD_10                 | H04        | VDD_EXT         | H14         |
-| GND                   | P01        | PA_12       | U08        | PD_11                 | G04        | VDD_EXT         | K07         |
-| GND                   | P07        | PA_13       | Y05        | PD_12                 | J05        | VDD_EXT         | K14         |
-| GND                   | P08        | PA_14       | V06        | PD_13                 | D01        | VDD_EXT         | M07         |
-| GND                   | P09        | PA_15       | T09        | PD_14                 | F04        | VDD_EXT         | M14         |
-| GND                   | P13        | PB_00       | A19        | PD_15                 | E03        | VDD_EXT         | N07         |
-| GND                   | P14        | PB_01       | E17        | PE_00                 | D02        | VDD_EXT         | N14         |
-| GND                   | R06        | PB_02       | F16        | PE_01                 | C01        | VDD_FPLLANA     | P10         |
-| GND                   | R15        | PB_03       | D05        | PE_02                 | H05        | VDD_INT         | G06         |
-| GND                   | T01        | PB_04       | E06        | PE_03                 | T10        | VDD_INT         | G12         |
-| GND                   | T05        | PB_05       | C04        | PE_04                 | U11        | VDD_INT         | G13         |
-| GND                   | T08        | PB_06       | V04        | PE_05                 | W11        | VDD_INT         | G14         |
-| GND                   | T16        | PB_07       | Y03        | PE_06                 | V11        | VDD_INT         | H06         |
-| GND                   | U04        | PB_08       | Y02        | PE_07                 | G18        | VDD_INT         | H08         |
-| GND                   | U17        | PB_09       | Y04        | PE_08                 | H17        | VDD_INT         | H10         |
-| GND                   | V03        | PB_10       | U05        | PE_09                 | F19        | VDD_INT         | H12         |
-| GND                   | V18        | PB_11       | U06        | PE_10                 | E19        | VDD_INT         | H15         |
-| GND                   | W02        | PB_12       | V05        | PE_11                 | K16        | VDD_INT         | K06         |
-| GND                   | W19        | PB_13       | W05        | PE_12                 | J16        | VDD_INT         | K10         |
-| GND                   | Y01        | PB_14       | W17        | PE_13                 | E18        | VDD_INT         | K11         |
-| GND                   | Y20        | PB_15       | V20        | PE_14                 | H16        | VDD_INT         | K12         |
-|                       |            |             |            | PE_15                 | F18        |                 | K13         |
-| HADC0_VIN0            | K20        | PC_00       | W20        |                       |            | VDD_INT         |             |
-| HADC0_VIN1 HADC0_VIN2 | L20 K19    | PC_01 PC_02 | V19 V17    | SYS_BMODE0 SYS_BMODE1 | L01 G02    | VDD_INT VDD_INT | K15 M06 M10 |
-| HADC0_VIN3            | L19        | PC_03       | U16        | SYS_BMODE2            | N01        | VDD_INT         |             |
+| BallName | Ball No. | BallName | Ball No. | BallName | Ball No. | BallName | Ball No. |
+| - | - | - | - | - | - | - | - |
+| GND | J12 | HADC0_VIN4 | P19 | PC_04 | U18 | SYS_CLKIN0 | J01 |
+| GND | J13 | HADC0_VIN5 | P20 | PC_05 | P16 | SYS_CLKOUT | J02 |
+| GND | J14 | HADC0_VIN6 | M19 | PC_06 | R16 | SYS_FAULT | G16 |
+| GND | J15 | HADC0_VIN7 | N19 | PC_07 | T17 | SYS_HWRST | D06 |
+| GND | K01 | HADC0_VREFN | N20 | PC_08 | P04 | SYS_RESOUT | E07 |
+| GND | L06 | HADC0_VREFP | R19 | PC_09 | T03 | SYS_XTAL0 | R01 |
+| GND | L07 | JTG_TCK | B04 | PC_10 | W01 | VDD_ANA | R20 |
+| GND | L08 | JTG_TDI | A04 | PC_11 | U03 | VDD_DMC | E10 |
+| GND | L09 | JTG_TDO | A03 | PC_12 | T04 | VDD_DMC | E11 |
+| GND | L10 | JTG_TMS | B05 | PC_13 | W04 | VDD_DMC | E12 |
+| GND | L11 | JTG_TRST | C05 | PC_14 | W10 | VDD_DMC | F07 |
+| GND | L12 | PA_00 | K02 | PC_15 | K03 | VDD_DMC | F08 |
+| GND | L13 | PA_01 | L03 | PD_00 | F02 | VDD_DMC | F09 |
+| GND | L14 | PA_02 | L02 | PD_01 | H02 | VDD_DMC | F10 |
+| GND | L15 | PA_03 | L05 | PD_02 | K04 | VDD_DMC | F11 |
+| GND | M01 | PA_04 | L04 | PD_03 | K05 | VDD_DMC | F12 |
+| GND | M20 | PA_05 | M02 | PD_04 | F01 | VDD_DMC | F13 |
+| GND | N08 | PA_06 | M03 | PD_05 | H03 | VDD_DMC | F14 |
+| GND | N09 | PA_07 | N02 | PD_06 | G03 | VDD_EXT | H07 |
+| GND | N10 | PA_08 | P02 | PD_07 | F03 | VDD_EXT | H09 |
+| GND | N11 | PA_09 | N03 | PD_08 | J03 | VDD_EXT | H11 |
+| GND | N12 | PA_10 | M05 | PD_09 | J04 | VDD_EXT | H13 |
+| GND | N13 | PA_11 | V07 | PD_10 | H04 | VDD_EXT | H14 |
+| GND | P01 | PA_12 | U08 | PD_11 | G04 | VDD_EXT | K07 |
+| GND | P07 | PA_13 | Y05 | PD_12 | J05 | VDD_EXT | K14 |
+| GND | P08 | PA_14 | V06 | PD_13 | D01 | VDD_EXT | M07 |
+| GND | P09 | PA_15 | T09 | PD_14 | F04 | VDD_EXT | M14 |
+| GND | P13 | PB_00 | A19 | PD_15 | E03 | VDD_EXT | N07 |
+| GND | P14 | PB_01 | E17 | PE_00 | D02 | VDD_EXT | N14 |
+| GND | R06 | PB_02 | F16 | PE_01 | C01 | VDD_FPLLANA | P10 |
+| GND | R15 | PB_03 | D05 | PE_02 | H05 | VDD_INT | G06 |
+| GND | T01 | PB_04 | E06 | PE_03 | T10 | VDD_INT | G12 |
+| GND | T05 | PB_05 | C04 | PE_04 | U11 | VDD_INT | G13 |
+| GND | T08 | PB_06 | V04 | PE_05 | W11 | VDD_INT | G14 |
+| GND | T16 | PB_07 | Y03 | PE_06 | V11 | VDD_INT | H06 |
+| GND | U04 | PB_08 | Y02 | PE_07 | G18 | VDD_INT | H08 |
+| GND | U17 | PB_09 | Y04 | PE_08 | H17 | VDD_INT | H10 |
+| GND | V03 | PB_10 | U05 | PE_09 | F19 | VDD_INT | H12 |
+| GND | V18 | PB_11 | U06 | PE_10 | E19 | VDD_INT | H15 |
+| GND | W02 | PB_12 | V05 | PE_11 | K16 | VDD_INT | K06 |
+| GND | W19 | PB_13 | W05 | PE_12 | J16 | VDD_INT | K10 |
+| GND | Y01 | PB_14 | W17 | PE_13 | E18 | VDD_INT | K11 |
+| GND | Y20 | PB_15 | V20 | PE_14 | H16 | VDD_INT | K12 |
+|  |  |  |  | PE_15 | F18 |  | K13 |
+| HADC0_VIN0 | K20 | PC_00 | W20 |  |  | VDD_INT |  |
+| HADC0_VIN1 HADC0_VIN2 | L20 K19 | PC_01 PC_02 | V19 V17 | SYS_BMODE0 SYS_BMODE1 | L01 G02 | VDD_INT VDD_INT | K15 M06 M10 |
+| HADC0_VIN3 | L19 | PC_03 | U16 | SYS_BMODE2 | N01 | VDD_INT |  |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
-| BallName   | Ball No.   |
-|------------|------------|
-| VDD_INT    | M11        |
-| VDD_INT    | M12        |
-| VDD_INT    | M13        |
-| VDD_INT    | M15        |
-| VDD_INT    | N06        |
-| VDD_INT    | N15        |
-| VDD_INT    | P06        |
-| VDD_INT    | P15        |
-| VDD_INT    | R07        |
-| VDD_INT    | R08        |
-| VDD_INT    | R09        |
-| VDD_INT    | R10        |
-| VDD_INT    | R11        |
-| VDD_INT    | R12        |
-| VDD_INT    | R13        |
-| VDD_INT    | R14        |
-| VDD_INT    | T06        |
-| VDD_INT    | T07        |
-| VDD_INT    | T14        |
-| VDD_INT    | T15        |
-| VDD_INT    | U07        |
-| VDD_INT    | U15        |
-| VDD_PLL    | K08        |
-| VDD_PLL    | K09        |
-| VDD_PLL    | M08        |
-| VDD_PLL    | M09        |
-| VDD_REF    | P11        |
-| VDD_REF    | P12        |
+| BallName | Ball No. |
+| - | - |
+| VDD_INT | M11 |
+| VDD_INT | M12 |
+| VDD_INT | M13 |
+| VDD_INT | M15 |
+| VDD_INT | N06 |
+| VDD_INT | N15 |
+| VDD_INT | P06 |
+| VDD_INT | P15 |
+| VDD_INT | R07 |
+| VDD_INT | R08 |
+| VDD_INT | R09 |
+| VDD_INT | R10 |
+| VDD_INT | R11 |
+| VDD_INT | R12 |
+| VDD_INT | R13 |
+| VDD_INT | R14 |
+| VDD_INT | T06 |
+| VDD_INT | T07 |
+| VDD_INT | T14 |
+| VDD_INT | T15 |
+| VDD_INT | U07 |
+| VDD_INT | U15 |
+| VDD_PLL | K08 |
+| VDD_PLL | K09 |
+| VDD_PLL | M08 |
+| VDD_PLL | M09 |
+| VDD_REF | P11 |
+| VDD_REF | P12 |
 
 DNC = Do not make any electrical connection to this ball.
 
@@ -4220,290 +4220,290 @@ The ADSP-21834/21835 400-Ball LPC Ball Assignments (Alphabetical by Ball Name) t
 
 ## ADSP-21834/21835 400-BALL LPC BGA BALL ASSIGNMENTS (NUMERICAL BY BALL NUMBER)
 
-| Ball No.   | BallName   | Ball No.   | BallName   | Ball No.   | BallName   | Ball No.   | BallName   |
-|------------|------------|------------|------------|------------|------------|------------|------------|
-| A01        | GND        | C01        | DMC0_LDM   | E01        | DMC0_DQ05  | G01        | DMC0_DQ04  |
-| A02        | DMC0_DQ11  | C02        | DMC0_DQ08  | E02        | DMC0_DQ06  | G02        | DMC0_DQ02  |
-| A03        | DMC0_DQ10  | C03        | GND        | E03        | GND        | G03        | GND        |
-| A04        | DMC0_UDQS  | C04        | GND        | E04        | VDD_INT    | G04        | VDD_INT    |
-| A05        | DMC0_DQ15  | C05        | GND        | E05        | VDD_INT    | G05        | VDD_INT    |
-| A06        | DMC0_UDM   | C06        | GND        | E06        | VDD_INT    | G06        | VDD_DMC    |
-| A07        | PB_00      | C07        | PB_03      | E07        | VDD_INT    | G07        | VDD_DMC    |
-| A08        | SYS_BMODE2 | C08        | PB_05      | E08        | VDD_INT    | G08        | VDD_DMC    |
-| A09        | SYS_HWRST  | C09        | PB_01      | E09        | VDD_INT    | G09        | VDD_DMC    |
-| A10        | JTG_TRST   | C10        | SYS_RESOUT | E10        | VDD_INT    | G10        | VDD_REF    |
-| A11        | SYS_FAULT  | C11        | JTG_TDO    | E11        | VDD_INT    | G11        | VDD_REF    |
-| A12        | DMC0_WE    | C12        | JTG_TMS    | E12        | VDD_INT    | G12        | VDD_DMC    |
-| A13        | DMC0_A14   | C13        | JTG_TDI    | E13        | VDD_INT    | G13        | VDD_DMC    |
-| A14        | DMC0_A13   | C14        | GND        | E14        | VDD_INT    | G14        | VDD_DMC    |
-| A15        | DMC0_A10   | C15        | GND        | E15        | VDD_INT    | G15        | VDD_DMC    |
-| A16        | DMC0_A08   | C16        | GND        | E16        | VDD_INT    | G16        | VDD_INT    |
-| A17        | DMC0_BA1   | C17        | GND        | E17        | VDD_INT    | G17        | VDD_INT    |
-| A18        | DMC0_A07   | C18        | GND        | E18        | GND        | G18        | GND        |
-| A19        | DMC0_A04   | C19        | DMC0_A03   | E19        | DMC0_BA2   | G19        | DMC0_RZQ   |
-| A20        | GND        | C20        | DMC0_A02   | E20        | DMC0_CAS   | G20        | DMC0_VREF1 |
-| B01        | GND        | D01        | DMC0_DQ07  | F01        | DMC0_LDQS  | H01        | DMC0_DQ03  |
-| B02        | GND        | D02        | GND        | F02        | DMC0_LDQS  | H02        | GND        |
-| B03        | DMC0_DQ12  | D03        | DMC0_DQ09  | F03        | GND        | H03        | GND        |
-| B04        | DMC0_UDQS  | D04        | GND        | F04        | VDD_INT    | H04        | VDD_INT    |
-| B05        | DMC0_DQ14  | D05        | GND        | F05        | VDD_INT    | H05        | VDD_INT    |
-| B06        | DMC0_DQ13  | D06        | GND        | F06        | VDD_DMC    | H06        | VDD_DMC    |
-| B07        | PB_04      | D07        | GND        | F07        | VDD_DMC    | H07        | VDD_DMC    |
-| B08        | PB_02      | D08        | VDD_EXT    | F08        | VDD_DMC    | H08        | GND        |
-| B09        | SYS_BMODE1 | D09        | VDD_EXT    | F09        | VDD_DMC    | H09        | GND        |
-| B10        | SYS_BMODE0 | D10        | VDD_EXT    | F10        | VDD_DMC    | H10        | GND        |
-| B11        | JTG_TCK    | D11        | VDD_EXT    | F11        | VDD_DMC    | H11        | GND        |
-| B12        | DMC0_RESET | D12        | GND        | F12        | VDD_DMC    | H12        | GND        |
-| B13        | DMC0_A15   | D13        | GND        | F13        | VDD_DMC    | H13        | GND        |
-| B14        | DMC0_A12   | D14        | GND        | F14        | VDD_DMC    | H14        | VDD_DMC    |
-| B15        | DMC0_A11   | D15        | GND        | F15        | VDD_DMC    | H15        | VDD_DMC    |
-| B16        | DMC0_A09   | D16        | GND        | F16        | VDD_INT    | H16        | VDD_INT    |
-| B17        | DMC0_BA0   | D17        | GND        | F17        | VDD_INT    | H17        | VDD_INT    |
-|            |            | D18        |            | F18        |            | H18        | GND        |
-| B18        | DMC0_A06   |            | GND        |            | GND        |            |            |
-| B20        | DMC0_A05   | D20        | DMC0_A01   | F20        | DMC0_CS0   | H20        | DMC0_CKE   |
+| Ball No. | BallName | Ball No. | BallName | Ball No. | BallName | Ball No. | BallName |
+| - | - | - | - | - | - | - | - |
+| A01 | GND | C01 | DMC0_LDM | E01 | DMC0_DQ05 | G01 | DMC0_DQ04 |
+| A02 | DMC0_DQ11 | C02 | DMC0_DQ08 | E02 | DMC0_DQ06 | G02 | DMC0_DQ02 |
+| A03 | DMC0_DQ10 | C03 | GND | E03 | GND | G03 | GND |
+| A04 | DMC0_UDQS | C04 | GND | E04 | VDD_INT | G04 | VDD_INT |
+| A05 | DMC0_DQ15 | C05 | GND | E05 | VDD_INT | G05 | VDD_INT |
+| A06 | DMC0_UDM | C06 | GND | E06 | VDD_INT | G06 | VDD_DMC |
+| A07 | PB_00 | C07 | PB_03 | E07 | VDD_INT | G07 | VDD_DMC |
+| A08 | SYS_BMODE2 | C08 | PB_05 | E08 | VDD_INT | G08 | VDD_DMC |
+| A09 | SYS_HWRST | C09 | PB_01 | E09 | VDD_INT | G09 | VDD_DMC |
+| A10 | JTG_TRST | C10 | SYS_RESOUT | E10 | VDD_INT | G10 | VDD_REF |
+| A11 | SYS_FAULT | C11 | JTG_TDO | E11 | VDD_INT | G11 | VDD_REF |
+| A12 | DMC0_WE | C12 | JTG_TMS | E12 | VDD_INT | G12 | VDD_DMC |
+| A13 | DMC0_A14 | C13 | JTG_TDI | E13 | VDD_INT | G13 | VDD_DMC |
+| A14 | DMC0_A13 | C14 | GND | E14 | VDD_INT | G14 | VDD_DMC |
+| A15 | DMC0_A10 | C15 | GND | E15 | VDD_INT | G15 | VDD_DMC |
+| A16 | DMC0_A08 | C16 | GND | E16 | VDD_INT | G16 | VDD_INT |
+| A17 | DMC0_BA1 | C17 | GND | E17 | VDD_INT | G17 | VDD_INT |
+| A18 | DMC0_A07 | C18 | GND | E18 | GND | G18 | GND |
+| A19 | DMC0_A04 | C19 | DMC0_A03 | E19 | DMC0_BA2 | G19 | DMC0_RZQ |
+| A20 | GND | C20 | DMC0_A02 | E20 | DMC0_CAS | G20 | DMC0_VREF1 |
+| B01 | GND | D01 | DMC0_DQ07 | F01 | DMC0_LDQS | H01 | DMC0_DQ03 |
+| B02 | GND | D02 | GND | F02 | DMC0_LDQS | H02 | GND |
+| B03 | DMC0_DQ12 | D03 | DMC0_DQ09 | F03 | GND | H03 | GND |
+| B04 | DMC0_UDQS | D04 | GND | F04 | VDD_INT | H04 | VDD_INT |
+| B05 | DMC0_DQ14 | D05 | GND | F05 | VDD_INT | H05 | VDD_INT |
+| B06 | DMC0_DQ13 | D06 | GND | F06 | VDD_DMC | H06 | VDD_DMC |
+| B07 | PB_04 | D07 | GND | F07 | VDD_DMC | H07 | VDD_DMC |
+| B08 | PB_02 | D08 | VDD_EXT | F08 | VDD_DMC | H08 | GND |
+| B09 | SYS_BMODE1 | D09 | VDD_EXT | F09 | VDD_DMC | H09 | GND |
+| B10 | SYS_BMODE0 | D10 | VDD_EXT | F10 | VDD_DMC | H10 | GND |
+| B11 | JTG_TCK | D11 | VDD_EXT | F11 | VDD_DMC | H11 | GND |
+| B12 | DMC0_RESET | D12 | GND | F12 | VDD_DMC | H12 | GND |
+| B13 | DMC0_A15 | D13 | GND | F13 | VDD_DMC | H13 | GND |
+| B14 | DMC0_A12 | D14 | GND | F14 | VDD_DMC | H14 | VDD_DMC |
+| B15 | DMC0_A11 | D15 | GND | F15 | VDD_DMC | H15 | VDD_DMC |
+| B16 | DMC0_A09 | D16 | GND | F16 | VDD_INT | H16 | VDD_INT |
+| B17 | DMC0_BA0 | D17 | GND | F17 | VDD_INT | H17 | VDD_INT |
+|  |  | D18 |  | F18 |  | H18 | GND |
+| B18 | DMC0_A06 |  | GND |  | GND |  |  |
+| B20 | DMC0_A05 | D20 | DMC0_A01 | F20 | DMC0_CS0 | H20 | DMC0_CKE |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
-| Ball No.   | BallName        | Ball No.   | BallName    | Ball No.   | BallName              | Ball No.   | BallName         |
-|------------|-----------------|------------|-------------|------------|-----------------------|------------|------------------|
-| J01        | DMC0_DQ01       | L09        | GND         | N17        | GND                   | T05        | VDD_EXT          |
-| J02        | DMC0_DQ00       | L10        | GND         | N18        | GND                   | T06        | VDD_REF          |
-| J03        | GND             | L11        | GND         | N19        | HADC0_VIN0            | T07        | VDD_REF          |
-| J04        | DMC0_VREF0      | L12        | GND         | N20        | HADC0_VIN1            | T08        | VDD_REF          |
-| J05        | VDD_INT         | L13        | GND         | P01        | GND                   | T09        | VDD_REF          |
-| J06        | VDD_DMC         | L14        | VDD_INT     | P02        | PA_02                 | T10        | VDD_REF          |
-| J07        | VDD_DMC         | L15        | VDD_INT     | P03        | PA_01                 | T11        | VDD_REF          |
-| J08        | GND             | L16        | GND         | P04        | VDD_EXT               | T12        | VDD_REF          |
-| J09        | GND             | L17        | GND         | P05        | VDD_REF               | T13        | VDD_REF          |
-| J10        | GND             | L18        | HADC0_VREFN | P06        | VDD_INT               | T14        | VDD_REF          |
-| J11        | GND             | L19        | VDD_ANA     | P07        | VDD_INT               | T15        | VDD_REF          |
-| J12        | GND             | L20        | HADC0_VREFP | P08        | VDD_INT               | T16        | VDD_EXT          |
-| J13        | GND             | M01        | GND         | P09        | VDD_INT               | T17        | GND              |
-| J14        | VDD_INT         | M02        | GND         | P10        | VDD_INT               | T18        | DAI1_PIN09       |
-| J15        | VDD_INT         | M03        | SYS_CLKOUT  | P11        | VDD_INT               | T19        | DAI1_PIN06       |
-| J16        | VDD_INT         | M04        | VDD_EXT     | P12        | VDD_INT               | T20        | DAI1_PIN04       |
-| J17        | VDD_INT         | M05        | VDD_INT     | P13        | VDD_INT               | U01        | GND              |
-| J18        | GND             | M06        | VDD_INT     | P14        | VDD_INT               | U02        | PA_10            |
-| J19        | DMC0_CK         | M07        | VDD_PLL     | P15        | VDD_REF               | U03        | PA_08            |
-| J20        | DMC0_CK         | M08        | GND         | P16        | VDD_EXT               | U04        | GND              |
-| K01        | GND             | M09        | GND         | P17        | GND                   | U05        | GND              |
-| K02        | GND             | M10        | GND         | P18        | DAI1_PIN02            | U06        | VDD_EXT          |
-| K03        | GND             | M11        | GND         | P19        | GND                   | U07        | VDD_EXT          |
-| K04        | VDD_EXT         | M12        | GND         | P20        | GND                   | U08        | VDD_EXT          |
-| K05        | VDD_INT         | M13        | GND         | R01        | PA_04                 | U09        | VDD_EXT          |
-| K06        | VDD_PLL         | M14        | VDD_INT     | R02        | GND                   | U10        | VDD_EXT          |
-| K07        | VDD_DMC         | M15        | VDD_REF     | R03        | PA_03                 | U11        | VDD_EXT          |
-| K08        | GND             | M16        | VDD_EXT     | R04        | VDD_EXT               | U12        | VDD_EXT          |
-| K09        | GND             | M17        | GND         | R05        | VDD_REF               | U13        | VDD_EXT          |
-| K10        | GND             | M18        | GND         | R06        | VDD_INT               | U14        | VDD_EXT          |
-| K11        | GND             | M19        | HADC0_VIN2  | R07        | VDD_INT               | U15        | VDD_EXT          |
-| K12        | GND             | M20        | HADC0_VIN3  | R08        | VDD_INT               | U16        | GND              |
-| K13        | GND             | N01        | SYS_CLKIN0  | R09        | VDD_INT               | U17        | GND              |
-| K14        | VDD_INT         | N02        | GND         | R10        | VDD_INT               | U18        | DAI1_PIN10       |
-| K15        | VDD_INT         | N03        | PA_00       | R11        | VDD_INT               | U19        | DAI1_PIN07       |
-| K16        | VDD_INT         | N04        | VDD_EXT     | R12        | VDD_INT               | U20        | DAI1_PIN05       |
-| K17        | GND             | N05        | VDD_FPLLANA | R13        | VDD_INT               | V01        | PA_07            |
-| K18        | GND             | N06        | VDD_INT     | R14        | VDD_INT               | V02        | PA_09            |
-| K19        | GND             | N07        | VDD_INT     | R15        | VDD_REF               | V03        | GND              |
-| K20        | GND             | N08        | GND         | R16        | VDD_EXT               | V04        | GND              |
-| L01        | SYS_XTAL0       | N09        | GND         | R17        | GND                   | V05        | PB_06            |
-| L02 L03    | GND             | N11        | GND         | R19        | DAI1_PIN03 DAI1_PIN08 | V07        | PB_09 PB_12      |
-|            | GND             | N10        | GND         | R18        |                       | V06        |                  |
-| L04        | VDD_EXT VDD_INT | N12 N13    | GND GND     | R20        | DAI1_PIN01            | V08        | PA_11 DAI0_PIN02 |
-| L06        | VDD_PLL         | N14        | VDD_INT     | T02        | PA_05                 | V10        | DAI0_PIN06       |
-| L05        |                 |            |             | T01        | GND                   | V09        |                  |
-| L08        | GND             | N16        | VDD_EXT     | T04        | GND                   | V12        | DAI0_PIN20       |
+| Ball No. | BallName | Ball No. | BallName | Ball No. | BallName | Ball No. | BallName |
+| - | - | - | - | - | - | - | - |
+| J01 | DMC0_DQ01 | L09 | GND | N17 | GND | T05 | VDD_EXT |
+| J02 | DMC0_DQ00 | L10 | GND | N18 | GND | T06 | VDD_REF |
+| J03 | GND | L11 | GND | N19 | HADC0_VIN0 | T07 | VDD_REF |
+| J04 | DMC0_VREF0 | L12 | GND | N20 | HADC0_VIN1 | T08 | VDD_REF |
+| J05 | VDD_INT | L13 | GND | P01 | GND | T09 | VDD_REF |
+| J06 | VDD_DMC | L14 | VDD_INT | P02 | PA_02 | T10 | VDD_REF |
+| J07 | VDD_DMC | L15 | VDD_INT | P03 | PA_01 | T11 | VDD_REF |
+| J08 | GND | L16 | GND | P04 | VDD_EXT | T12 | VDD_REF |
+| J09 | GND | L17 | GND | P05 | VDD_REF | T13 | VDD_REF |
+| J10 | GND | L18 | HADC0_VREFN | P06 | VDD_INT | T14 | VDD_REF |
+| J11 | GND | L19 | VDD_ANA | P07 | VDD_INT | T15 | VDD_REF |
+| J12 | GND | L20 | HADC0_VREFP | P08 | VDD_INT | T16 | VDD_EXT |
+| J13 | GND | M01 | GND | P09 | VDD_INT | T17 | GND |
+| J14 | VDD_INT | M02 | GND | P10 | VDD_INT | T18 | DAI1_PIN09 |
+| J15 | VDD_INT | M03 | SYS_CLKOUT | P11 | VDD_INT | T19 | DAI1_PIN06 |
+| J16 | VDD_INT | M04 | VDD_EXT | P12 | VDD_INT | T20 | DAI1_PIN04 |
+| J17 | VDD_INT | M05 | VDD_INT | P13 | VDD_INT | U01 | GND |
+| J18 | GND | M06 | VDD_INT | P14 | VDD_INT | U02 | PA_10 |
+| J19 | DMC0_CK | M07 | VDD_PLL | P15 | VDD_REF | U03 | PA_08 |
+| J20 | DMC0_CK | M08 | GND | P16 | VDD_EXT | U04 | GND |
+| K01 | GND | M09 | GND | P17 | GND | U05 | GND |
+| K02 | GND | M10 | GND | P18 | DAI1_PIN02 | U06 | VDD_EXT |
+| K03 | GND | M11 | GND | P19 | GND | U07 | VDD_EXT |
+| K04 | VDD_EXT | M12 | GND | P20 | GND | U08 | VDD_EXT |
+| K05 | VDD_INT | M13 | GND | R01 | PA_04 | U09 | VDD_EXT |
+| K06 | VDD_PLL | M14 | VDD_INT | R02 | GND | U10 | VDD_EXT |
+| K07 | VDD_DMC | M15 | VDD_REF | R03 | PA_03 | U11 | VDD_EXT |
+| K08 | GND | M16 | VDD_EXT | R04 | VDD_EXT | U12 | VDD_EXT |
+| K09 | GND | M17 | GND | R05 | VDD_REF | U13 | VDD_EXT |
+| K10 | GND | M18 | GND | R06 | VDD_INT | U14 | VDD_EXT |
+| K11 | GND | M19 | HADC0_VIN2 | R07 | VDD_INT | U15 | VDD_EXT |
+| K12 | GND | M20 | HADC0_VIN3 | R08 | VDD_INT | U16 | GND |
+| K13 | GND | N01 | SYS_CLKIN0 | R09 | VDD_INT | U17 | GND |
+| K14 | VDD_INT | N02 | GND | R10 | VDD_INT | U18 | DAI1_PIN10 |
+| K15 | VDD_INT | N03 | PA_00 | R11 | VDD_INT | U19 | DAI1_PIN07 |
+| K16 | VDD_INT | N04 | VDD_EXT | R12 | VDD_INT | U20 | DAI1_PIN05 |
+| K17 | GND | N05 | VDD_FPLLANA | R13 | VDD_INT | V01 | PA_07 |
+| K18 | GND | N06 | VDD_INT | R14 | VDD_INT | V02 | PA_09 |
+| K19 | GND | N07 | VDD_INT | R15 | VDD_REF | V03 | GND |
+| K20 | GND | N08 | GND | R16 | VDD_EXT | V04 | GND |
+| L01 | SYS_XTAL0 | N09 | GND | R17 | GND | V05 | PB_06 |
+| L02 L03 | GND | N11 | GND | R19 | DAI1_PIN03 DAI1_PIN08 | V07 | PB_09 PB_12 |
+|  | GND | N10 | GND | R18 |  | V06 |  |
+| L04 | VDD_EXT VDD_INT | N12 N13 | GND GND | R20 | DAI1_PIN01 | V08 | PA_11 DAI0_PIN02 |
+| L06 | VDD_PLL | N14 | VDD_INT | T02 | PA_05 | V10 | DAI0_PIN06 |
+| L05 |  |  |  | T01 | GND | V09 |  |
+| L08 | GND | N16 | VDD_EXT | T04 | GND | V12 | DAI0_PIN20 |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
-| Ball No.   | BallName   |
-|------------|------------|
-| V13        | PC_00      |
-| V14        | PC_05      |
-| V15        | GND        |
-| V16        | GND        |
-| V17        | DAI1_PIN19 |
-| V18        | GND        |
-| V19        | DAI1_PIN11 |
-| V20        | DAI1_PIN12 |
-| W01        | GND        |
-| W02        | GND        |
-| W03        | PB_08      |
-| W04        | PB_07      |
-| W05        | PB_13      |
-| W06        | PA_12      |
-| W07        | PA_14      |
-| W08        | PA_15      |
-| W09        | DAI0_PIN03 |
-| W10        | DAI0_PIN05 |
-| W11        | DAI0_PIN08 |
-| W12        | DAI0_PIN12 |
-| W13        | DAI0_PIN19 |
-| W14        | PB_15      |
-| W15        | PC_01      |
-| W16        | PC_03      |
-| W17        | PC_06      |
-| W18        | DAI1_PIN20 |
-| W19        | GND        |
-| W20        | GND        |
-| Y01        | GND        |
-| Y02        | GND        |
-| Y03        | PB_10      |
-| Y04        | PB_11      |
-| Y05        | GND        |
-| Y06        | PA_13      |
-| Y07        | GND        |
-| Y08        | DAI0_PIN01 |
-| Y09        | DAI0_PIN04 |
-| Y10        | DAI0_PIN07 |
-| Y11        | DAI0_PIN10 |
-| Y12        | DAI0_PIN11 |
-| Y13        | GND        |
-| Y14        | PB_14      |
-| Y15        | PC_02      |
-| Y16        | GND        |
-| Y17        | PC_04      |
-| Y18        | PC_07      |
-| Y19        | GND        |
-| Y20        | GND        |
+| Ball No. | BallName |
+| - | - |
+| V13 | PC_00 |
+| V14 | PC_05 |
+| V15 | GND |
+| V16 | GND |
+| V17 | DAI1_PIN19 |
+| V18 | GND |
+| V19 | DAI1_PIN11 |
+| V20 | DAI1_PIN12 |
+| W01 | GND |
+| W02 | GND |
+| W03 | PB_08 |
+| W04 | PB_07 |
+| W05 | PB_13 |
+| W06 | PA_12 |
+| W07 | PA_14 |
+| W08 | PA_15 |
+| W09 | DAI0_PIN03 |
+| W10 | DAI0_PIN05 |
+| W11 | DAI0_PIN08 |
+| W12 | DAI0_PIN12 |
+| W13 | DAI0_PIN19 |
+| W14 | PB_15 |
+| W15 | PC_01 |
+| W16 | PC_03 |
+| W17 | PC_06 |
+| W18 | DAI1_PIN20 |
+| W19 | GND |
+| W20 | GND |
+| Y01 | GND |
+| Y02 | GND |
+| Y03 | PB_10 |
+| Y04 | PB_11 |
+| Y05 | GND |
+| Y06 | PA_13 |
+| Y07 | GND |
+| Y08 | DAI0_PIN01 |
+| Y09 | DAI0_PIN04 |
+| Y10 | DAI0_PIN07 |
+| Y11 | DAI0_PIN10 |
+| Y12 | DAI0_PIN11 |
+| Y13 | GND |
+| Y14 | PB_14 |
+| Y15 | PC_02 |
+| Y16 | GND |
+| Y17 | PC_04 |
+| Y18 | PC_07 |
+| Y19 | GND |
+| Y20 | GND |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
 ## ADSP-21834/21835 400-BALL LPC BGA BALL ASSIGNMENTS (ALPHABETICAL BY BALL NAME)
 
-| BallName   | Ball No.   | BallName   | Ball No.   | BallName   | Ball No.   | BallName   | Ball No.   |
-|------------|------------|------------|------------|------------|------------|------------|------------|
-| DAI0_PIN01 | Y08        | DMC0_BA2   | E19        | GND        | C16        | GND        | K13        |
-| DAI0_PIN02 | V09        | DMC0_CAS   | E20        | GND        | C17        | GND        | K17        |
-| DAI0_PIN03 | W09        | DMC0_CK    | J19        | GND        | C18        | GND        | K18        |
-| DAI0_PIN04 | Y09        | DMC0_CK    | J20        | GND        | D02        | GND        | K19        |
-| DAI0_PIN05 | W10        | DMC0_CKE   | H20        | GND        | D04        | GND        | K20        |
-| DAI0_PIN06 | V10        | DMC0_CS0   | F20        | GND        | D05        | GND        | L02        |
-| DAI0_PIN07 | Y10        | DMC0_DQ00  | J02        | GND        | D06        | GND        | L03        |
-| DAI0_PIN08 | W11        | DMC0_DQ01  | J01        | GND        | D07        | GND        | L08        |
-| DAI0_PIN09 | V11        | DMC0_DQ02  | G02        | GND        | D12        | GND        | L09        |
-| DAI0_PIN10 | Y11        | DMC0_DQ03  | H01        | GND        | D13        | GND        | L10        |
-| DAI0_PIN11 | Y12        | DMC0_DQ04  | G01        | GND        | D14        | GND        | L11        |
-| DAI0_PIN12 | W12        | DMC0_DQ05  | E01        | GND        | D15        | GND        | L12        |
-| DAI0_PIN19 | W13        | DMC0_DQ06  | E02        | GND        | D16        | GND        | L13        |
-| DAI0_PIN20 | V12        | DMC0_DQ07  | D01        | GND        | D17        | GND        | L16        |
-| DAI1_PIN01 | R20        | DMC0_DQ08  | C02        | GND        | D18        | GND        | L17        |
-| DAI1_PIN02 | P18        | DMC0_DQ09  | D03        | GND        | E03        | GND        | M01        |
-| DAI1_PIN03 | R18        | DMC0_DQ10  | A03        | GND        | E18        | GND        | M02        |
-| DAI1_PIN04 | T20        | DMC0_DQ11  | A02        | GND        | F03        | GND        | M08        |
-| DAI1_PIN05 | U20        | DMC0_DQ12  | B03        | GND        | F18        | GND        | M09        |
-| DAI1_PIN06 | T19        | DMC0_DQ13  | B06        | GND        | G03        | GND        | M10        |
-| DAI1_PIN07 | U19        | DMC0_DQ14  | B05        | GND        | G18        | GND        | M11        |
-| DAI1_PIN08 | R19        | DMC0_DQ15  | A05        | GND        | H02        | GND        | M12        |
-| DAI1_PIN09 | T18        | DMC0_LDM   | C01        | GND        | H03        | GND        | M13        |
-| DAI1_PIN10 | U18        | DMC0_LDQS  | F01        | GND        | H08        | GND        | M17        |
-| DAI1_PIN11 | V19        | DMC0_LDQS  | F02        | GND        | H09        | GND        | M18        |
-| DAI1_PIN12 | V20        | DMC0_ODT   | H19        | GND        | H10        | GND        | N02        |
-| DAI1_PIN19 | V17        | DMC0_RAS   | F19        | GND        | H11        | GND        | N08        |
-| DAI1_PIN20 | W18        | DMC0_RESET | B12        | GND        | H12        | GND        | N09        |
-| DMC0_A00   | D19        | DMC0_RZQ   | G19        | GND        | H13        | GND        | N10        |
-| DMC0_A01   | D20        | DMC0_UDM   | A06        | GND        | H18        | GND        | N11        |
-| DMC0_A02   | C20        | DMC0_UDQS  | A04        | GND        | J03        | GND        | N12        |
-| DMC0_A03   | C19        | DMC0_UDQS  | B04        | GND        | J08        | GND        | N13        |
-| DMC0_A04   | A19        | DMC0_VREF0 | J04        | GND        | J09        | GND        | N17        |
-| DMC0_A05   | B20        | DMC0_VREF1 | G20        | GND        | J10        | GND        | N18        |
-| DMC0_A06   | B18        | DMC0_WE    | A12        | GND        | J11        | GND        | P01        |
-| DMC0_A07   | A18        | GND        | A01        | GND        | J12        | GND        | P17        |
-| DMC0_A08   | A16        | GND        | A20        | GND        | J13        | GND        | P19        |
-| DMC0_A09   | B16        | GND        | B01        | GND        | J18        | GND        | P20        |
-| DMC0_A10   | A15        | GND        | B02        | GND        | K01        | GND        | R02        |
-| DMC0_A11   | B15        | GND        | B19        | GND        | K02        | GND        | R17        |
-| DMC0_A12   | B14        | GND        | C03        | GND        | K03        | GND        | T01        |
-| DMC0_A13   | A14        | GND        | C04        | GND        | K08        | GND        | T04        |
-| DMC0_A14   | A13        | GND        | C05        | GND        | K09        | GND        | T17        |
-| DMC0_BA0   | B17        | GND GND    | C14        | GND        | K11        | GND GND    | U04        |
-| DMC0_BA1   | A17        |            | C15        | GND        | K12        |            | U05        |
+| BallName | Ball No. | BallName | Ball No. | BallName | Ball No. | BallName | Ball No. |
+| - | - | - | - | - | - | - | - |
+| DAI0_PIN01 | Y08 | DMC0_BA2 | E19 | GND | C16 | GND | K13 |
+| DAI0_PIN02 | V09 | DMC0_CAS | E20 | GND | C17 | GND | K17 |
+| DAI0_PIN03 | W09 | DMC0_CK | J19 | GND | C18 | GND | K18 |
+| DAI0_PIN04 | Y09 | DMC0_CK | J20 | GND | D02 | GND | K19 |
+| DAI0_PIN05 | W10 | DMC0_CKE | H20 | GND | D04 | GND | K20 |
+| DAI0_PIN06 | V10 | DMC0_CS0 | F20 | GND | D05 | GND | L02 |
+| DAI0_PIN07 | Y10 | DMC0_DQ00 | J02 | GND | D06 | GND | L03 |
+| DAI0_PIN08 | W11 | DMC0_DQ01 | J01 | GND | D07 | GND | L08 |
+| DAI0_PIN09 | V11 | DMC0_DQ02 | G02 | GND | D12 | GND | L09 |
+| DAI0_PIN10 | Y11 | DMC0_DQ03 | H01 | GND | D13 | GND | L10 |
+| DAI0_PIN11 | Y12 | DMC0_DQ04 | G01 | GND | D14 | GND | L11 |
+| DAI0_PIN12 | W12 | DMC0_DQ05 | E01 | GND | D15 | GND | L12 |
+| DAI0_PIN19 | W13 | DMC0_DQ06 | E02 | GND | D16 | GND | L13 |
+| DAI0_PIN20 | V12 | DMC0_DQ07 | D01 | GND | D17 | GND | L16 |
+| DAI1_PIN01 | R20 | DMC0_DQ08 | C02 | GND | D18 | GND | L17 |
+| DAI1_PIN02 | P18 | DMC0_DQ09 | D03 | GND | E03 | GND | M01 |
+| DAI1_PIN03 | R18 | DMC0_DQ10 | A03 | GND | E18 | GND | M02 |
+| DAI1_PIN04 | T20 | DMC0_DQ11 | A02 | GND | F03 | GND | M08 |
+| DAI1_PIN05 | U20 | DMC0_DQ12 | B03 | GND | F18 | GND | M09 |
+| DAI1_PIN06 | T19 | DMC0_DQ13 | B06 | GND | G03 | GND | M10 |
+| DAI1_PIN07 | U19 | DMC0_DQ14 | B05 | GND | G18 | GND | M11 |
+| DAI1_PIN08 | R19 | DMC0_DQ15 | A05 | GND | H02 | GND | M12 |
+| DAI1_PIN09 | T18 | DMC0_LDM | C01 | GND | H03 | GND | M13 |
+| DAI1_PIN10 | U18 | DMC0_LDQS | F01 | GND | H08 | GND | M17 |
+| DAI1_PIN11 | V19 | DMC0_LDQS | F02 | GND | H09 | GND | M18 |
+| DAI1_PIN12 | V20 | DMC0_ODT | H19 | GND | H10 | GND | N02 |
+| DAI1_PIN19 | V17 | DMC0_RAS | F19 | GND | H11 | GND | N08 |
+| DAI1_PIN20 | W18 | DMC0_RESET | B12 | GND | H12 | GND | N09 |
+| DMC0_A00 | D19 | DMC0_RZQ | G19 | GND | H13 | GND | N10 |
+| DMC0_A01 | D20 | DMC0_UDM | A06 | GND | H18 | GND | N11 |
+| DMC0_A02 | C20 | DMC0_UDQS | A04 | GND | J03 | GND | N12 |
+| DMC0_A03 | C19 | DMC0_UDQS | B04 | GND | J08 | GND | N13 |
+| DMC0_A04 | A19 | DMC0_VREF0 | J04 | GND | J09 | GND | N17 |
+| DMC0_A05 | B20 | DMC0_VREF1 | G20 | GND | J10 | GND | N18 |
+| DMC0_A06 | B18 | DMC0_WE | A12 | GND | J11 | GND | P01 |
+| DMC0_A07 | A18 | GND | A01 | GND | J12 | GND | P17 |
+| DMC0_A08 | A16 | GND | A20 | GND | J13 | GND | P19 |
+| DMC0_A09 | B16 | GND | B01 | GND | J18 | GND | P20 |
+| DMC0_A10 | A15 | GND | B02 | GND | K01 | GND | R02 |
+| DMC0_A11 | B15 | GND | B19 | GND | K02 | GND | R17 |
+| DMC0_A12 | B14 | GND | C03 | GND | K03 | GND | T01 |
+| DMC0_A13 | A14 | GND | C04 | GND | K08 | GND | T04 |
+| DMC0_A14 | A13 | GND | C05 | GND | K09 | GND | T17 |
+| DMC0_BA0 | B17 | GND GND | C14 | GND | K11 | GND GND | U04 |
+| DMC0_BA1 | A17 |  | C15 | GND | K12 |  | U05 |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
-| BallName    | Ball No.   | BallName   | Ball No.   | BallName    | Ball No.   | BallName   | Ball No.   |
-|-------------|------------|------------|------------|-------------|------------|------------|------------|
-| GND         | U16        | PB_01      | C09        | VDD_DMC     | G12        | VDD_INT    | E13        |
-| GND         | U17        | PB_02      | B08        | VDD_DMC     | G13        | VDD_INT    | E14        |
-| GND         | V03        | PB_03      | C07        | VDD_DMC     | G14        | VDD_INT    | E15        |
-| GND         | V04        | PB_04      | B07        | VDD_DMC     | G15        | VDD_INT    | E16        |
-| GND         | V15        | PB_05      | C08        | VDD_DMC     | H06        | VDD_INT    | E17        |
-| GND         | V16        | PB_06      | V05        | VDD_DMC     | H07        | VDD_INT    | F04        |
-| GND         | V18        | PB_07      | W04        | VDD_DMC     | H14        | VDD_INT    | F05        |
-| GND         | W01        | PB_08      | W03        | VDD_DMC     | H15        | VDD_INT    | F16        |
-| GND         | W02        | PB_09      | V06        | VDD_DMC     | J06        | VDD_INT    | F17        |
-| GND         | W19        | PB_10      | Y03        | VDD_DMC     | J07        | VDD_INT    | G04        |
-| GND         | W20        | PB_11      | Y04        | VDD_DMC     | K07        | VDD_INT    | G05        |
-| GND         | Y01        | PB_12      | V07        | VDD_EXT     | D08        | VDD_INT    | G16        |
-| GND         | Y02        | PB_13      | W05        | VDD_EXT     | D09        | VDD_INT    | G17        |
-| GND         | Y05        | PB_14      | Y14        | VDD_EXT     | D10        | VDD_INT    | H04        |
-| GND         | Y07        | PB_15      | W14        | VDD_EXT     | D11        | VDD_INT    | H05        |
-| GND         | Y13        | PC_00      | V13        | VDD_EXT     | K04        | VDD_INT    | H16        |
-| GND         | Y16        | PC_01      | W15        | VDD_EXT     | L04        | VDD_INT    | H17        |
-| GND         | Y19        | PC_02      | Y15        | VDD_EXT     | M04        | VDD_INT    | J05        |
-| GND         | Y20        | PC_03      | W16        | VDD_EXT     | M16        | VDD_INT    | J14        |
-| HADC0_VIN0  | N19        | PC_04      | Y17        | VDD_EXT     | N04        | VDD_INT    | J15        |
-| HADC0_VIN1  | N20        | PC_05      | V14        | VDD_EXT     | N16        | VDD_INT    | J16        |
-| HADC0_VIN2  | M19        | PC_06      | W17        | VDD_EXT     | P04        | VDD_INT    | J17        |
-| HADC0_VIN3  | M20        | PC_07      | Y18        | VDD_EXT     | P16        | VDD_INT    | K05        |
-| HADC0_VREFN | L18        | SYS_BMODE0 | B10        | VDD_EXT     | R04        | VDD_INT    | K14        |
-| HADC0_VREFP | L20        | SYS_BMODE1 | B09        | VDD_EXT     | R16        | VDD_INT    | K15        |
-| JTG_TCK     | B11        | SYS_BMODE2 | A08        | VDD_EXT     | T05        | VDD_INT    | K16        |
-| JTG_TDI     | C13        | SYS_CLKIN0 | N01        | VDD_EXT     | T16        | VDD_INT    | L05        |
-| JTG_TDO     | C11        | SYS_CLKOUT | M03        | VDD_EXT     | U06        | VDD_INT    | L14        |
-| JTG_TMS     | C12        | SYS_FAULT  | A11        | VDD_EXT     | U07        | VDD_INT    | L15        |
-| JTG_TRST    | A10        | SYS_HWRST  | A09        | VDD_EXT     | U08        | VDD_INT    | M05        |
-| PA_00       | N03        | SYS_RESOUT | C10        | VDD_EXT     | U09        | VDD_INT    | M06        |
-| PA_01       | P03        | SYS_XTAL0  | L01        | VDD_EXT     | U10        | VDD_INT    | M14        |
-| PA_02       | P02        | VDD_ANA    | L19        | VDD_EXT     | U11        | VDD_INT    | N06        |
-| PA_03       | R03        | VDD_DMC    | F06        | VDD_EXT     | U12        | VDD_INT    | N07        |
-| PA_04       | R01        | VDD_DMC    | F07        | VDD_EXT     | U13        | VDD_INT    | N14        |
-| PA_05       | T02        | VDD_DMC    | F08        | VDD_EXT     | U14        | VDD_INT    | P06        |
-| PA_06       | T03        | VDD_DMC    | F09        | VDD_EXT     | U15        | VDD_INT    | P07        |
-| PA_07       | V01        | VDD_DMC    | F10        | VDD_FPLLANA | N05        | VDD_INT    | P08        |
-| PA_08       | U03        | VDD_DMC    | F11        | VDD_INT     | E04        | VDD_INT    | P09        |
-| PA_09       | V02        | VDD_DMC    | F12        | VDD_INT     | E05        | VDD_INT    | P10        |
-| PA_10       | U02        | VDD_DMC    | F13        | VDD_INT     | E06        | VDD_INT    | P11        |
-| PA_11       | V08        | VDD_DMC    | F14        | VDD_INT     | E07        | VDD_INT    | P12        |
-| PA_12       | W06        | VDD_DMC    | F15        | VDD_INT     | E08        | VDD_INT    | P13        |
-|             |            | VDD_DMC    |            | VDD_INT     | E09        | VDD_INT    |            |
-| PA_13       | Y06        |            | G06        |             |            |            | P14        |
-| PB_00       | A07        |            | G09        | VDD_INT     | E12        |            | R08        |
-|             |            | VDD_DMC    |            |             |            | VDD_INT    |            |
+| BallName | Ball No. | BallName | Ball No. | BallName | Ball No. | BallName | Ball No. |
+| - | - | - | - | - | - | - | - |
+| GND | U16 | PB_01 | C09 | VDD_DMC | G12 | VDD_INT | E13 |
+| GND | U17 | PB_02 | B08 | VDD_DMC | G13 | VDD_INT | E14 |
+| GND | V03 | PB_03 | C07 | VDD_DMC | G14 | VDD_INT | E15 |
+| GND | V04 | PB_04 | B07 | VDD_DMC | G15 | VDD_INT | E16 |
+| GND | V15 | PB_05 | C08 | VDD_DMC | H06 | VDD_INT | E17 |
+| GND | V16 | PB_06 | V05 | VDD_DMC | H07 | VDD_INT | F04 |
+| GND | V18 | PB_07 | W04 | VDD_DMC | H14 | VDD_INT | F05 |
+| GND | W01 | PB_08 | W03 | VDD_DMC | H15 | VDD_INT | F16 |
+| GND | W02 | PB_09 | V06 | VDD_DMC | J06 | VDD_INT | F17 |
+| GND | W19 | PB_10 | Y03 | VDD_DMC | J07 | VDD_INT | G04 |
+| GND | W20 | PB_11 | Y04 | VDD_DMC | K07 | VDD_INT | G05 |
+| GND | Y01 | PB_12 | V07 | VDD_EXT | D08 | VDD_INT | G16 |
+| GND | Y02 | PB_13 | W05 | VDD_EXT | D09 | VDD_INT | G17 |
+| GND | Y05 | PB_14 | Y14 | VDD_EXT | D10 | VDD_INT | H04 |
+| GND | Y07 | PB_15 | W14 | VDD_EXT | D11 | VDD_INT | H05 |
+| GND | Y13 | PC_00 | V13 | VDD_EXT | K04 | VDD_INT | H16 |
+| GND | Y16 | PC_01 | W15 | VDD_EXT | L04 | VDD_INT | H17 |
+| GND | Y19 | PC_02 | Y15 | VDD_EXT | M04 | VDD_INT | J05 |
+| GND | Y20 | PC_03 | W16 | VDD_EXT | M16 | VDD_INT | J14 |
+| HADC0_VIN0 | N19 | PC_04 | Y17 | VDD_EXT | N04 | VDD_INT | J15 |
+| HADC0_VIN1 | N20 | PC_05 | V14 | VDD_EXT | N16 | VDD_INT | J16 |
+| HADC0_VIN2 | M19 | PC_06 | W17 | VDD_EXT | P04 | VDD_INT | J17 |
+| HADC0_VIN3 | M20 | PC_07 | Y18 | VDD_EXT | P16 | VDD_INT | K05 |
+| HADC0_VREFN | L18 | SYS_BMODE0 | B10 | VDD_EXT | R04 | VDD_INT | K14 |
+| HADC0_VREFP | L20 | SYS_BMODE1 | B09 | VDD_EXT | R16 | VDD_INT | K15 |
+| JTG_TCK | B11 | SYS_BMODE2 | A08 | VDD_EXT | T05 | VDD_INT | K16 |
+| JTG_TDI | C13 | SYS_CLKIN0 | N01 | VDD_EXT | T16 | VDD_INT | L05 |
+| JTG_TDO | C11 | SYS_CLKOUT | M03 | VDD_EXT | U06 | VDD_INT | L14 |
+| JTG_TMS | C12 | SYS_FAULT | A11 | VDD_EXT | U07 | VDD_INT | L15 |
+| JTG_TRST | A10 | SYS_HWRST | A09 | VDD_EXT | U08 | VDD_INT | M05 |
+| PA_00 | N03 | SYS_RESOUT | C10 | VDD_EXT | U09 | VDD_INT | M06 |
+| PA_01 | P03 | SYS_XTAL0 | L01 | VDD_EXT | U10 | VDD_INT | M14 |
+| PA_02 | P02 | VDD_ANA | L19 | VDD_EXT | U11 | VDD_INT | N06 |
+| PA_03 | R03 | VDD_DMC | F06 | VDD_EXT | U12 | VDD_INT | N07 |
+| PA_04 | R01 | VDD_DMC | F07 | VDD_EXT | U13 | VDD_INT | N14 |
+| PA_05 | T02 | VDD_DMC | F08 | VDD_EXT | U14 | VDD_INT | P06 |
+| PA_06 | T03 | VDD_DMC | F09 | VDD_EXT | U15 | VDD_INT | P07 |
+| PA_07 | V01 | VDD_DMC | F10 | VDD_FPLLANA | N05 | VDD_INT | P08 |
+| PA_08 | U03 | VDD_DMC | F11 | VDD_INT | E04 | VDD_INT | P09 |
+| PA_09 | V02 | VDD_DMC | F12 | VDD_INT | E05 | VDD_INT | P10 |
+| PA_10 | U02 | VDD_DMC | F13 | VDD_INT | E06 | VDD_INT | P11 |
+| PA_11 | V08 | VDD_DMC | F14 | VDD_INT | E07 | VDD_INT | P12 |
+| PA_12 | W06 | VDD_DMC | F15 | VDD_INT | E08 | VDD_INT | P13 |
+|  |  | VDD_DMC |  | VDD_INT | E09 | VDD_INT |  |
+| PA_13 | Y06 |  | G06 |  |  |  | P14 |
+| PB_00 | A07 |  | G09 | VDD_INT | E12 |  | R08 |
+|  |  | VDD_DMC |  |  |  | VDD_INT |  |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
-| BallName   | Ball No.   |
-|------------|------------|
-| VDD_INT    | R09        |
-| VDD_INT    | R10        |
-| VDD_INT    | R11        |
-| VDD_INT    | R12        |
-| VDD_INT    | R13        |
-| VDD_INT    | R14        |
-| VDD_PLL    | K06        |
-| VDD_PLL    | L06        |
-| VDD_PLL    | L07        |
-| VDD_PLL    | M07        |
-| VDD_REF    | G10        |
-| VDD_REF    | G11        |
-| VDD_REF    | M15        |
-| VDD_REF    | N15        |
-| VDD_REF    | P05        |
-| VDD_REF    | P15        |
-| VDD_REF    | R05        |
-| VDD_REF    | R15        |
-| VDD_REF    | T06        |
-| VDD_REF    | T07        |
-| VDD_REF    | T08        |
-| VDD_REF    | T09        |
-| VDD_REF    | T10        |
-| VDD_REF    | T11        |
-| VDD_REF    | T12        |
-| VDD_REF    | T13        |
-| VDD_REF    | T14        |
-| VDD_REF    | T15        |
+| BallName | Ball No. |
+| - | - |
+| VDD_INT | R09 |
+| VDD_INT | R10 |
+| VDD_INT | R11 |
+| VDD_INT | R12 |
+| VDD_INT | R13 |
+| VDD_INT | R14 |
+| VDD_PLL | K06 |
+| VDD_PLL | L06 |
+| VDD_PLL | L07 |
+| VDD_PLL | M07 |
+| VDD_REF | G10 |
+| VDD_REF | G11 |
+| VDD_REF | M15 |
+| VDD_REF | N15 |
+| VDD_REF | P05 |
+| VDD_REF | P15 |
+| VDD_REF | R05 |
+| VDD_REF | R15 |
+| VDD_REF | T06 |
+| VDD_REF | T07 |
+| VDD_REF | T08 |
+| VDD_REF | T09 |
+| VDD_REF | T10 |
+| VDD_REF | T11 |
+| VDD_REF | T12 |
+| VDD_REF | T13 |
+| VDD_REF | T14 |
+| VDD_REF | T15 |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
@@ -4531,9 +4531,9 @@ Table 81 is provided as an aid to PCB design. For industry-standard design recom
 
 Table 81. BGA Data for Use with Surface-Mount Design
 
-| Package   | Package Ball Attach Type   | Package Solder Mask Opening   | Package Ball Pad Size   |
-|-----------|----------------------------|-------------------------------|-------------------------|
-| BP-400-3  | Solder Mask Defined        | 0.4 mmDiameter                | 0.5 mmDiameter          |
+| Package | Package Ball Attach Type | Package Solder Mask Opening | Package Ball Pad Size |
+| - | - | - | - |
+| BP-400-3 | Solder Mask Defined | 0.4 mmDiameter | 0.5 mmDiameter |
 
 ## ADSP-21834/21835/21836/21837/ADSP-SC834/SC835
 
@@ -4543,25 +4543,25 @@ The following models are available with controlled manufacturing to support the 
 
 Table 82. Automotive Products
 
-| Model 1, 2                                            | DSPProcessor Instruction Rate (Max)   | ArmCortex-M33 Instruction Rate (Max) 3   | L2 SRAM     | Temperature Range 4                                                             | Package Description 5                                                                                | Package Option    |
-|-------------------------------------------------------|---------------------------------------|------------------------------------------|-------------|---------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------|-------------------|
-| ADSP-21834WCBPZ8 ADSP-21834WCBPZ8RL                   | 800 MHz 800 MHz                       | N/A N/A                                  | 1MB 1MB     | -40°C to +125°C -40°C to +125°C                                                 | 400-Ball BGA_ED, LPC 400-Ball BGA_ED, LPC                                                            | BP-400-3 BP-400-3 |
-| ADSP-21835WCBPZ8 ADSP-21835WCBPZ8RL ADSP-21835WCBPZ10 | 800 MHz 800 MHz 1 GHz                 | N/A N/A N/A                              | 2MB 2MB 2MB | -40°C to +125°C -40°C to +125°C -40°C to +125°C -40°C to +125°C -40°C to +125°C | 400-Ball BGA_ED, LPC 400-Ball BGA_ED, LPC 400-Ball BGA_ED, LPC 400-Ball BGA_ED, LPC 400-Ball BGA_ED, | BP-400-3          |
-| ADSP21835WCBPZ10RL ADSP-21836WCBPZ8                   | 1 GHz 800 MHz                         | N/A                                      | 2MB         |                                                                                 | HPC 400-Ball BGA_ED, HPC                                                                             | BP-400-3 BP-400-3 |
-|                                                       |                                       |                                          |             |                                                                                 |                                                                                                      | BP-400-3          |
-|                                                       |                                       |                                          | 1MB         |                                                                                 |                                                                                                      |                   |
-|                                                       |                                       | N/A                                      |             | -40°C to +125°C                                                                 |                                                                                                      | BP-400-3 BP-400-3 |
-| ADSP-21836WCBPZ8RL                                    | 800 MHz                               | N/A                                      | 1MB         | -40°C to +125°C                                                                 |                                                                                                      |                   |
-| ADSP-21837WCBPZ8                                      | 800 MHz                               | N/A                                      | 2MB         |                                                                                 | 400-Ball BGA_ED, HPC                                                                                 | BP-400-3          |
-| ADSP-21837WCBPZ8RL                                    | 800 MHz                               | N/A                                      | 2MB         | -40°C to +125°C                                                                 | 400-Ball BGA_ED, HPC                                                                                 | BP-400-3          |
-| ADSP-21837WCBPZ10                                     | 1 GHz                                 | N/A                                      | 2MB         | -40°C to +125°C                                                                 | 400-Ball BGA_ED, HPC                                                                                 | BP-400-3          |
-| ADSP21837WCBPZ10RL ADSP-SC834WCBPZ8                   | 1 GHz 800 MHz                         | N/A 400 MHz                              | 2MB 1MB     | -40°C to +125°C -40°C to +125°C                                                 | 400-Ball BGA_ED, HPC 400-Ball BGA_ED, HPC                                                            | BP-400-3 BP-400-3 |
-|                                                       | 800 MHz                               | 400 MHz                                  | 2MB         | -40°C to +125°C                                                                 | 400-Ball BGA_ED, HPC                                                                                 | BP-400-3          |
-| ADSP-SC834WCBPZ8RL                                    | 800 MHz                               | 400 MHz                                  | 1MB         | -40°C to +125°C                                                                 | 400-Ball BGA_ED, HPC                                                                                 | BP-400-3          |
-| ADSP-SC835WCBPZ8 ADSP-SC835WCBPZ8RL                   | 800 MHz                               | 400 MHz                                  | 2MB         | -40°C to +125°C                                                                 | 400-Ball BGA_ED, HPC                                                                                 | BP-400-3          |
-|                                                       |                                       |                                          |             | -40°C to +125°C                                                                 | 400-Ball BGA_ED, HPC                                                                                 |                   |
-| ADSP-SC835WCBPZ10                                     | 1 GHz                                 | 400 MHz                                  | 2MB         |                                                                                 |                                                                                                      | BP-400-3          |
-| ADSPSC835WCBPZ10RL                                    | 1 GHz                                 | 400 MHz                                  | 2MB         | -40°C to +125°C                                                                 | 400-Ball BGA_ED, HPC                                                                                 | BP-400-3          |
+| Model 1, 2 | DSPProcessor Instruction Rate (Max) | ArmCortex-M33 Instruction Rate (Max) 3 | L2 SRAM | Temperature Range 4 | Package Description 5 | Package Option |
+| - | - | - | - | - | - | - |
+| ADSP-21834WCBPZ8 ADSP-21834WCBPZ8RL | 800 MHz 800 MHz | N/A N/A | 1MB 1MB | -40°C to +125°C -40°C to +125°C | 400-Ball BGA_ED, LPC 400-Ball BGA_ED, LPC | BP-400-3 BP-400-3 |
+| ADSP-21835WCBPZ8 ADSP-21835WCBPZ8RL ADSP-21835WCBPZ10 | 800 MHz 800 MHz 1 GHz | N/A N/A N/A | 2MB 2MB 2MB | -40°C to +125°C -40°C to +125°C -40°C to +125°C -40°C to +125°C -40°C to +125°C | 400-Ball BGA_ED, LPC 400-Ball BGA_ED, LPC 400-Ball BGA_ED, LPC 400-Ball BGA_ED, LPC 400-Ball BGA_ED, | BP-400-3 |
+| ADSP21835WCBPZ10RL ADSP-21836WCBPZ8 | 1 GHz 800 MHz | N/A | 2MB |  | HPC 400-Ball BGA_ED, HPC | BP-400-3 BP-400-3 |
+|  |  |  |  |  |  | BP-400-3 |
+|  |  |  | 1MB |  |  |  |
+|  |  | N/A |  | -40°C to +125°C |  | BP-400-3 BP-400-3 |
+| ADSP-21836WCBPZ8RL | 800 MHz | N/A | 1MB | -40°C to +125°C |  |  |
+| ADSP-21837WCBPZ8 | 800 MHz | N/A | 2MB |  | 400-Ball BGA_ED, HPC | BP-400-3 |
+| ADSP-21837WCBPZ8RL | 800 MHz | N/A | 2MB | -40°C to +125°C | 400-Ball BGA_ED, HPC | BP-400-3 |
+| ADSP-21837WCBPZ10 | 1 GHz | N/A | 2MB | -40°C to +125°C | 400-Ball BGA_ED, HPC | BP-400-3 |
+| ADSP21837WCBPZ10RL ADSP-SC834WCBPZ8 | 1 GHz 800 MHz | N/A 400 MHz | 2MB 1MB | -40°C to +125°C -40°C to +125°C | 400-Ball BGA_ED, HPC 400-Ball BGA_ED, HPC | BP-400-3 BP-400-3 |
+|  | 800 MHz | 400 MHz | 2MB | -40°C to +125°C | 400-Ball BGA_ED, HPC | BP-400-3 |
+| ADSP-SC834WCBPZ8RL | 800 MHz | 400 MHz | 1MB | -40°C to +125°C | 400-Ball BGA_ED, HPC | BP-400-3 |
+| ADSP-SC835WCBPZ8 ADSP-SC835WCBPZ8RL | 800 MHz | 400 MHz | 2MB | -40°C to +125°C | 400-Ball BGA_ED, HPC | BP-400-3 |
+|  |  |  |  | -40°C to +125°C | 400-Ball BGA_ED, HPC |  |
+| ADSP-SC835WCBPZ10 | 1 GHz | 400 MHz | 2MB |  |  | BP-400-3 |
+| ADSPSC835WCBPZ10RL | 1 GHz | 400 MHz | 2MB | -40°C to +125°C | 400-Ball BGA_ED, HPC | BP-400-3 |
 
 products shown in Table 82 are available for use in automotive applications. Contact your local Analog Devices account representative for specific product ordering information and to obtain the specific Automotive Reliability reports for these models.
 
@@ -4569,17 +4569,17 @@ products shown in Table 82 are available for use in automotive applications. Con
 
 ## ORDERING GUIDE
 
-| Model 1          | DSPProcessor Instruction Rate (Max)   | ArmCortex-M33 Instruction Rate (Max) 2   | L2 SRAM   | Temperature Range 3   | Package Description 4   | Package Option   |
-|------------------|---------------------------------------|------------------------------------------|-----------|-----------------------|-------------------------|------------------|
-| ADSP-21834KBPZ8  | 800 MHz                               | N/A                                      | 1MB       | 0°C to 125°C          | 400-Ball BGA_ED, LPC    | BP-400-3         |
-| ADSP-21835KBPZ8  | 800 MHz                               | N/A                                      | 2MB       | 0°C to 125°C          | 400-Ball BGA_ED, LPC    | BP-400-3         |
-| ADSP-21835KBPZ10 | 1 GHz                                 | N/A                                      | 2MB       | 0°C to 125°C          | 400-Ball BGA_ED, LPC    | BP-400-3         |
-| ADSP-21836KBPZ8  | 800 MHz                               | N/A                                      | 1MB       | 0°C to 125°C          | 400-Ball BGA_ED, HPC    | BP-400-3         |
-| ADSP-21837KBPZ8  | 800 MHz                               | N/A                                      | 2MB       | 0°C to 125°C          | 400-Ball BGA_ED, HPC    | BP-400-3         |
-| ADSP-21837KBPZ10 | 1 GHz                                 | N/A                                      | 2MB       | 0°C to 125°C          | 400-Ball BGA_ED, HPC    | BP-400-3         |
-| ADSP-SC834KBPZ8  | 800 MHz                               | 400 MHz                                  | 1MB       | 0°C to 125°C          | 400-Ball BGA_ED, HPC    | BP-400-3         |
-| ADSP-SC835KBPZ8  | 800 MHz                               | 400 MHz                                  | 2MB       | 0°C to 125°C          | 400-Ball BGA_ED, HPC    | BP-400-3         |
-| ADSP-SC835KBPZ10 | 1 GHz                                 | 400 MHz                                  | 2MB       | 0°C to 125°C          | 400-Ball BGA_ED, HPC    | BP-400-3         |
+| Model 1 | DSPProcessor Instruction Rate (Max) | ArmCortex-M33 Instruction Rate (Max) 2 | L2 SRAM | Temperature Range 3 | Package Description 4 | Package Option |
+| - | - | - | - | - | - | - |
+| ADSP-21834KBPZ8 | 800 MHz | N/A | 1MB | 0°C to 125°C | 400-Ball BGA_ED, LPC | BP-400-3 |
+| ADSP-21835KBPZ8 | 800 MHz | N/A | 2MB | 0°C to 125°C | 400-Ball BGA_ED, LPC | BP-400-3 |
+| ADSP-21835KBPZ10 | 1 GHz | N/A | 2MB | 0°C to 125°C | 400-Ball BGA_ED, LPC | BP-400-3 |
+| ADSP-21836KBPZ8 | 800 MHz | N/A | 1MB | 0°C to 125°C | 400-Ball BGA_ED, HPC | BP-400-3 |
+| ADSP-21837KBPZ8 | 800 MHz | N/A | 2MB | 0°C to 125°C | 400-Ball BGA_ED, HPC | BP-400-3 |
+| ADSP-21837KBPZ10 | 1 GHz | N/A | 2MB | 0°C to 125°C | 400-Ball BGA_ED, HPC | BP-400-3 |
+| ADSP-SC834KBPZ8 | 800 MHz | 400 MHz | 1MB | 0°C to 125°C | 400-Ball BGA_ED, HPC | BP-400-3 |
+| ADSP-SC835KBPZ8 | 800 MHz | 400 MHz | 2MB | 0°C to 125°C | 400-Ball BGA_ED, HPC | BP-400-3 |
+| ADSP-SC835KBPZ10 | 1 GHz | 400 MHz | 2MB | 0°C to 125°C | 400-Ball BGA_ED, HPC | BP-400-3 |
 
 I 2 C refers to a communications protocol originally developed by Philips Semiconductors (now NXP Semiconductors).
 

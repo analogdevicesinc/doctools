@@ -57,31 +57,31 @@ The MAX31329 shield is fully assembled and tested. Use the following steps to ve
 
 ## Table 1. Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                       |
-|----------|------------------|---------------------------------------------------|
-| JU1      | 1-2              | INTB/CLKOUT to the Header for Arduino ® /Mbed ®   |
-| JU1      | Open*            | INTB/CLKOUT Not to Arduino/mbed                   |
-| JU2      | 1-2 *            | Connect Backup Supply to external DC Supply       |
-| JU2      | 1-3              | Connect Backup Supply to Ground                   |
-| JU2      | 1-4              | Connect Backup Supply to Super Capacitor          |
-| JU2      | Open             | Backup Supply Open                                |
-| JU4      | 1-2              | Connect VCC Supply to +1.8V on board supply       |
-| JU4      | 1-3              | Connect VCC Supply to +3.3V on board supply       |
-| JU4      | 1-4              | Connect VCC Supply to +5.0V on board supply       |
-| JU4      | 1-5 *            | Connect VCC Supply to external DC supply          |
-| JU4      | Open             | VCC open                                          |
-| JU5      | 1-2              | DIN Pin to VCC                                    |
-| JU5      | 2-3*             | DIN Pin to Ground                                 |
-| JU6      | 1-2*             | INTA/CLKIN to TP4                                 |
-| JU6      | 1-3              | INTA/CLKIN to the Header for Arduino/Mbed         |
-| JU6      | 1-4              | INTA/CLKIN to Ground                              |
-| JU7      | 1-2*             | Connect VCC to U1                                 |
-| JU7      | Open             | Disconnect VCC to U1 for IC current measurement   |
-| TP1      |                  | INTB/CLKOUT                                       |
-| TP2      |                  | VBAT from External Supply                         |
-| TP4      |                  | INTA/CLKIN                                        |
-| TP5      |                  | External Power Supply for VCC from +1.6V to +5.5V |
-| TP6      |                  | Ground                                            |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | INTB/CLKOUT to the Header for Arduino ® /Mbed ® |
+| JU1 | Open* | INTB/CLKOUT Not to Arduino/mbed |
+| JU2 | 1-2 * | Connect Backup Supply to external DC Supply |
+| JU2 | 1-3 | Connect Backup Supply to Ground |
+| JU2 | 1-4 | Connect Backup Supply to Super Capacitor |
+| JU2 | Open | Backup Supply Open |
+| JU4 | 1-2 | Connect VCC Supply to +1.8V on board supply |
+| JU4 | 1-3 | Connect VCC Supply to +3.3V on board supply |
+| JU4 | 1-4 | Connect VCC Supply to +5.0V on board supply |
+| JU4 | 1-5 * | Connect VCC Supply to external DC supply |
+| JU4 | Open | VCC open |
+| JU5 | 1-2 | DIN Pin to VCC |
+| JU5 | 2-3* | DIN Pin to Ground |
+| JU6 | 1-2* | INTA/CLKIN to TP4 |
+| JU6 | 1-3 | INTA/CLKIN to the Header for Arduino/Mbed |
+| JU6 | 1-4 | INTA/CLKIN to Ground |
+| JU7 | 1-2* | Connect VCC to U1 |
+| JU7 | Open | Disconnect VCC to U1 for IC current measurement |
+| TP1 |  | INTB/CLKOUT |
+| TP2 |  | VBAT from External Supply |
+| TP4 |  | INTA/CLKIN |
+| TP5 |  | External Power Supply for VCC from +1.6V to +5.5V |
+| TP6 |  | Ground |
 
 Figure 1. Connection and Setup
 
@@ -129,36 +129,36 @@ Figure 3. MAX31329 RTC Shield Software-Registers Page
 
 <!-- image -->
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX31329SHLD# | Shield |
 
 ## MAX31329 Shield
 
 ## MAX31329 Shield Bill of Materials
 
-|   ITEM |   QTY | REF DES            |   QTY | DESCRIPTION                                                                                |
-|--------|-------|--------------------|-------|--------------------------------------------------------------------------------------------|
-|      1 |     4 | C2, C4, C5, C8     |     4 | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 6.3V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R  |
-|      2 |     4 | C3, C7, C9, C10    |     4 | CAP; SMT (0402); 0.1UF; 10%; 6.3V; X7R; CERAMIC CHIP                                       |
-|      3 |     4 | C11, C13, C15, C17 |     4 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 25V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
-|      4 |     4 | C12, C14, C16, C18 |     4 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
-|      5 |     2 | J1, J2             |     2 | CONNECTOR; FEMALE; THROUGH HOLE; STRAIGHT; 10PINS                                          |
-|      6 |     1 | J3                 |     1 | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 10PINS                   |
-|      7 |     1 | J4                 |     1 | CONNECTOR; MALE; THROUGH HOLE; THROUGH-HOLE .025 SQ POST SOCKET ; STRAIGHT; 6PINS          |
-|      8 |     1 | J6                 |     1 | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 8PINS                    |
-|      9 |     1 | J7                 |     1 | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 8PINS                    |
-|     10 |     2 | JU1, JU7           |     2 | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                       |
-|     11 |     2 | JU2, JU6           |     2 | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 4PINS          |
-|     12 |     1 | JU4                |     1 | EVKIT PART-CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 5PINS                |
-|     13 |     1 | JU5                |     1 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                  |
-|     14 |     4 | R3, R8, R9, R13    |     4 | RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM                                       |
-|     15 |     1 | R7                 |     1 | RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM                                      |
-|     16 |     1 | SUPER-C            |     1 | CAP; THROUGH HOLE-RADIAL LEAD; 0.33F; +80%/-20%; 5.5V; ALUMINUM-ELECTROLYTIC               |
-|     17 |     4 | TP1, TP2, TP4, TP5 |     4 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED                 |
-|     18 |     1 | TP6                |     1 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK               |
-|     19 |     1 | U1                 |     1 | EVKIT PART - IC; MAX31329; LOW-CURRENT; REAL-TIME CLOCK WITH I 2 C                         |
-|     20 |     2 | U2, U3             |     2 | IC; TRANS; 2-BIT 20 MB/S DUAL-SUPPLY LEVEL TRANSLATOR; NSOIC8                              |
+| ITEM | QTY | REF DES | QTY | DESCRIPTION |
+| - | - | - | - | - |
+| 1 | 4 | C2, C4, C5, C8 | 4 | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 6.3V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 2 | 4 | C3, C7, C9, C10 | 4 | CAP; SMT (0402); 0.1UF; 10%; 6.3V; X7R; CERAMIC CHIP |
+| 3 | 4 | C11, C13, C15, C17 | 4 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 25V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 4 | 4 | C12, C14, C16, C18 | 4 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 5 | 2 | J1, J2 | 2 | CONNECTOR; FEMALE; THROUGH HOLE; STRAIGHT; 10PINS |
+| 6 | 1 | J3 | 1 | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 10PINS |
+| 7 | 1 | J4 | 1 | CONNECTOR; MALE; THROUGH HOLE; THROUGH-HOLE .025 SQ POST SOCKET ; STRAIGHT; 6PINS |
+| 8 | 1 | J6 | 1 | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 8PINS |
+| 9 | 1 | J7 | 1 | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 8PINS |
+| 10 | 2 | JU1, JU7 | 2 | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| 11 | 2 | JU2, JU6 | 2 | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 4PINS |
+| 12 | 1 | JU4 | 1 | EVKIT PART-CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 5PINS |
+| 13 | 1 | JU5 | 1 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 14 | 4 | R3, R8, R9, R13 | 4 | RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM |
+| 15 | 1 | R7 | 1 | RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM |
+| 16 | 1 | SUPER-C | 1 | CAP; THROUGH HOLE-RADIAL LEAD; 0.33F; +80%/-20%; 5.5V; ALUMINUM-ELECTROLYTIC |
+| 17 | 4 | TP1, TP2, TP4, TP5 | 4 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED |
+| 18 | 1 | TP6 | 1 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK |
+| 19 | 1 | U1 | 1 | EVKIT PART - IC; MAX31329; LOW-CURRENT; REAL-TIME CLOCK WITH I 2 C |
+| 20 | 2 | U2, U3 | 2 | IC; TRANS; 2-BIT 20 MB/S DUAL-SUPPLY LEVEL TRANSLATOR; NSOIC8 |
 
 ## MAX31329 Shield Schematic Diagram
 
@@ -186,9 +186,9 @@ MAX31329 Shield PCB Layout Diagram-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION              | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------|-----------------|
-|                 0 | 5/21            | Release for Market Intro | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/21 | Release for Market Intro | - |
 
 Windows is a registered trademark and registered service mark of Microsoft Corporation. Arduino is a registered trademark of Arduino, LLC. Mbed is a registered trademark of Arm Limited.
 

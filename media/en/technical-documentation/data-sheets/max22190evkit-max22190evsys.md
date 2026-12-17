@@ -80,8 +80,8 @@ Figure 1: MAX22190 EV Kit Operation Modes
 
 ## MAX22190 EV Kit Files
 
-| FILE                        | DESCRIPTION         |
-|-----------------------------|---------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX22190EVKitSetupV1.00.ZIP | Application Program |
 
 ## MAX22190 Evaluation System
@@ -130,90 +130,90 @@ Figure 2. MAX22190 EV Kit Software Startup Window
 
 Table 1. MAX22190 EV Kit Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DEVICE    | DESCRIPTION                                                                                        |
-|----------|------------------|-----------|----------------------------------------------------------------------------------------------------|
-| POWER    |                  |           |                                                                                                    |
-| J1       | 1 - 2*           | U1        | Connect external power supply to U1 VDD24                                                          |
-| J1       | Open             | U1        | Use current meter to measure U1 VDD24 supply current                                               |
-| J2       | 1 - 2*           | U1        | Connect external power supply to U1 VDDor connect U1 VDDoutput to the EV kit                       |
-| J2       | Open             | U1        | Use current meter to measure U1 VDD supply current                                                 |
-| J5       | 1 - 2*           | U1        | Connect power supply to U1 VL                                                                      |
-| J5       | Open             | U1        | Use current meter to measure U1 VL supply current                                                  |
-| J6       | 1 - 2 *          | U1        | Connect U1 VDD supply to U1 VL supply                                                              |
-| J6       | Open             | U1        | Connect external power supply from VL1_TP test point to U1 VL                                      |
-| J7       | 1 - 2            | U1 and U2 | Power both U1 and U2 by VDD with same external power supply                                        |
-| J7       | Open*            | U1 and U2 | Power U1 and U2 seperately by VDD, or together by VDD24                                            |
-| J8       | 1 - 2*           | U2        | Connect external power supply to U2 VDD24                                                          |
-| J8       | Open             | U2        | Use current meter to measure U2 VDD24 supply current                                               |
-| J9       | 1 - 2*           | U2        | Connect external power supply to U2 VDDor connect U2 VDDoutput to the EV kit                       |
-| J9       | Open             | U2        | Use current meter to measure U2 VDD supply current                                                 |
-| J12      | 1 - 2*           | U2        | Connect power supply to U2 VL                                                                      |
-| J12      | Open             | U2        | Use current meter to measure U2 VL supply current                                                  |
-| J13      | 1 - 2*           | U2        | Connect U2 VDD supply to U2 VL supply                                                              |
-| J13      | Open             | U2        | Connect external power supply from VL2_TP test point to U2 VL                                      |
-| SPI      |                  |           |                                                                                                    |
-|          | 1 - 2            | U1        | U1 SPI Mode M1 = 1                                                                                 |
-| J3       | 2 - 3*           | U1        | U1 SPI Mode M1 = 0                                                                                 |
-| J4       | 1 - 2            | U1        | U1 SPI Mode M0 = 1                                                                                 |
-| J4       | 2 - 3*           | U1        | U1 SPI Mode M0 = 0                                                                                 |
-| J10      | 1 - 2            | U2        | U2 SPI Mode M1 = 1                                                                                 |
-| J10      | 2 - 3*           | U2        | U2 SPI Mode M1 = 0                                                                                 |
-|          | 1 - 2            | U2        | U2 SPI Mode M0 = 1                                                                                 |
-| J11      | 2 - 3*           | U2        | U2 SPI Mode M0 = 0                                                                                 |
-| J14      | 1 - 2*           | U1        | Connect U1 READY to U3 MAX14483 IRDY channel                                                       |
-| J14      | Open             | U1        | Disconnect U1 READY from U3 MAX14483 IRDY channel                                                  |
-| J15      | 1 - 2*           | U2        | Connect U2 READY to U3 MAX14483 IRDY channel                                                       |
-| J15      | Open             | U2        | Disconnect U2 READY from U3 MAX14483 IRDY channel                                                  |
-| J16      | 1 - 2*           | U1        | Connect U1 FAULT to U3 MAX14483 IFAULT channel                                                     |
-| J16      | Open             | U1        | Disconnect U1 FAULT from U3 MAX14483 IFAULT channel                                                |
-| J17      |                  |           |                                                                                                    |
-| J17      | 1 - 2* Open      | U2        | Connect U2 FAULT to U3 MAX14483 IFAULT channel Disconnect U2 FAULT from U3 MAX14483 IFAULT channel |
-| J18      | 1 - 2*           | U1 and U2 | Connect both U1 SDO and U2 SDO to U3 MAX14483 ISDO channel, used in Single                         |
-| J18      | Open             | U1 and U2 | Channel mode or Independent Slave mode Disconnect U1 SDO and U2 SDO, used in Daisy-Chain mode      |
+| JUMPER | SHUNT POSITION | DEVICE | DESCRIPTION |
+| - | - | - | - |
+| POWER |  |  |  |
+| J1 | 1 - 2* | U1 | Connect external power supply to U1 VDD24 |
+| J1 | Open | U1 | Use current meter to measure U1 VDD24 supply current |
+| J2 | 1 - 2* | U1 | Connect external power supply to U1 VDDor connect U1 VDDoutput to the EV kit |
+| J2 | Open | U1 | Use current meter to measure U1 VDD supply current |
+| J5 | 1 - 2* | U1 | Connect power supply to U1 VL |
+| J5 | Open | U1 | Use current meter to measure U1 VL supply current |
+| J6 | 1 - 2 * | U1 | Connect U1 VDD supply to U1 VL supply |
+| J6 | Open | U1 | Connect external power supply from VL1_TP test point to U1 VL |
+| J7 | 1 - 2 | U1 and U2 | Power both U1 and U2 by VDD with same external power supply |
+| J7 | Open* | U1 and U2 | Power U1 and U2 seperately by VDD, or together by VDD24 |
+| J8 | 1 - 2* | U2 | Connect external power supply to U2 VDD24 |
+| J8 | Open | U2 | Use current meter to measure U2 VDD24 supply current |
+| J9 | 1 - 2* | U2 | Connect external power supply to U2 VDDor connect U2 VDDoutput to the EV kit |
+| J9 | Open | U2 | Use current meter to measure U2 VDD supply current |
+| J12 | 1 - 2* | U2 | Connect power supply to U2 VL |
+| J12 | Open | U2 | Use current meter to measure U2 VL supply current |
+| J13 | 1 - 2* | U2 | Connect U2 VDD supply to U2 VL supply |
+| J13 | Open | U2 | Connect external power supply from VL2_TP test point to U2 VL |
+| SPI |  |  |  |
+|  | 1 - 2 | U1 | U1 SPI Mode M1 = 1 |
+| J3 | 2 - 3* | U1 | U1 SPI Mode M1 = 0 |
+| J4 | 1 - 2 | U1 | U1 SPI Mode M0 = 1 |
+| J4 | 2 - 3* | U1 | U1 SPI Mode M0 = 0 |
+| J10 | 1 - 2 | U2 | U2 SPI Mode M1 = 1 |
+| J10 | 2 - 3* | U2 | U2 SPI Mode M1 = 0 |
+|  | 1 - 2 | U2 | U2 SPI Mode M0 = 1 |
+| J11 | 2 - 3* | U2 | U2 SPI Mode M0 = 0 |
+| J14 | 1 - 2* | U1 | Connect U1 READY to U3 MAX14483 IRDY channel |
+| J14 | Open | U1 | Disconnect U1 READY from U3 MAX14483 IRDY channel |
+| J15 | 1 - 2* | U2 | Connect U2 READY to U3 MAX14483 IRDY channel |
+| J15 | Open | U2 | Disconnect U2 READY from U3 MAX14483 IRDY channel |
+| J16 | 1 - 2* | U1 | Connect U1 FAULT to U3 MAX14483 IFAULT channel |
+| J16 | Open | U1 | Disconnect U1 FAULT from U3 MAX14483 IFAULT channel |
+| J17 |  |  |  |
+| J17 | 1 - 2* Open | U2 | Connect U2 FAULT to U3 MAX14483 IFAULT channel Disconnect U2 FAULT from U3 MAX14483 IFAULT channel |
+| J18 | 1 - 2* | U1 and U2 | Connect both U1 SDO and U2 SDO to U3 MAX14483 ISDO channel, used in Single |
+| J18 | Open | U1 and U2 | Channel mode or Independent Slave mode Disconnect U1 SDO and U2 SDO, used in Daisy-Chain mode |
 
 Evaluates: MAX22190
 
 Table 1. MAX22190 EV Kit Jumper Settings (continued)
 
-| JUMPER                                       | SHUNT POSITION                               | DEVICE                                       | DESCRIPTION                                                                                                       |
-|----------------------------------------------|----------------------------------------------|----------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
-| J19                                          | 1 - 2                                        | U1 and U2                                    | Connect U2 SDI to U1 SDO, used in Daisy-Chain mode                                                                |
-| J19                                          | 2 - 3*                                       | U1 and U2                                    | Connect both U1 SDI and U2 SDI to U3 MAX14483 OSDI channel, used in Single Channel mode or Independent Slave mode |
-| J20                                          | 1 - 2                                        | U1 and U2                                    | Connect both U1 CS and U2 CS to U3 MAX14483 OCS channel, used in Daisy-Chain mode                                 |
-| J20                                          | Open*                                        | U1 and U2                                    | Disconnect U1 CS and U2 CS , used in Single Channel mode or Independent Slave mode                                |
-| TEST or PROBE POINTS (NEVER INSTALL JUMPERS) | TEST or PROBE POINTS (NEVER INSTALL JUMPERS) | TEST or PROBE POINTS (NEVER INSTALL JUMPERS) | TEST or PROBE POINTS (NEVER INSTALL JUMPERS)                                                                      |
-| X2                                           | 1, 2                                         | VL, field-side logic supply                  | VL, field-side logic supply                                                                                       |
-| X2                                           | 3                                            | CSB1, U1 chip-select CS                      | CSB1, U1 chip-select CS                                                                                           |
-| X2                                           | 4                                            | CSB2, U2 chip-select CS                      | CSB2, U2 chip-select CS                                                                                           |
-| X2                                           | 5                                            | SDI1, U1 MOSI                                | SDI1, U1 MOSI                                                                                                     |
-| X2                                           | 6                                            | SDI2, U2 MOSI                                | SDI2, U2 MOSI                                                                                                     |
-| X2                                           | 7                                            | SDO1, U1 MISO                                | SDO1, U1 MISO                                                                                                     |
-| X2                                           | 8                                            | SDO2, U2 MISO                                | SDO2, U2 MISO                                                                                                     |
-| X2                                           | 9                                            | SCLK, U1 and U2 serial clock                 | SCLK, U1 and U2 serial clock                                                                                      |
-| X2                                           | 10                                           | LATCHB, U1 and U2 LATCH signal               | LATCHB, U1 and U2 LATCH signal                                                                                    |
-| X2                                           | 11                                           | FAULTB1, U1 FAULT signal                     | FAULTB1, U1 FAULT signal                                                                                          |
-| X2                                           | 12                                           | FAULTB2, U2 FAULT signal                     | FAULTB2, U2 FAULT signal                                                                                          |
-| X2                                           | 13                                           | READYB1, U1 READY signal                     | READYB1, U1 READY signal                                                                                          |
-| X2                                           | 14                                           | READYB2, U2 READY signal                     | READYB2, U2 READY signal                                                                                          |
-| X2                                           | 15, 16                                       | GND, field-side ground                       | GND, field-side ground                                                                                            |
+| JUMPER | SHUNT POSITION | DEVICE | DESCRIPTION |
+| - | - | - | - |
+| J19 | 1 - 2 | U1 and U2 | Connect U2 SDI to U1 SDO, used in Daisy-Chain mode |
+| J19 | 2 - 3* | U1 and U2 | Connect both U1 SDI and U2 SDI to U3 MAX14483 OSDI channel, used in Single Channel mode or Independent Slave mode |
+| J20 | 1 - 2 | U1 and U2 | Connect both U1 CS and U2 CS to U3 MAX14483 OCS channel, used in Daisy-Chain mode |
+| J20 | Open* | U1 and U2 | Disconnect U1 CS and U2 CS , used in Single Channel mode or Independent Slave mode |
+| TEST or PROBE POINTS (NEVER INSTALL JUMPERS) | TEST or PROBE POINTS (NEVER INSTALL JUMPERS) | TEST or PROBE POINTS (NEVER INSTALL JUMPERS) | TEST or PROBE POINTS (NEVER INSTALL JUMPERS) |
+| X2 | 1, 2 | VL, field-side logic supply | VL, field-side logic supply |
+| X2 | 3 | CSB1, U1 chip-select CS | CSB1, U1 chip-select CS |
+| X2 | 4 | CSB2, U2 chip-select CS | CSB2, U2 chip-select CS |
+| X2 | 5 | SDI1, U1 MOSI | SDI1, U1 MOSI |
+| X2 | 6 | SDI2, U2 MOSI | SDI2, U2 MOSI |
+| X2 | 7 | SDO1, U1 MISO | SDO1, U1 MISO |
+| X2 | 8 | SDO2, U2 MISO | SDO2, U2 MISO |
+| X2 | 9 | SCLK, U1 and U2 serial clock | SCLK, U1 and U2 serial clock |
+| X2 | 10 | LATCHB, U1 and U2 LATCH signal | LATCHB, U1 and U2 LATCH signal |
+| X2 | 11 | FAULTB1, U1 FAULT signal | FAULTB1, U1 FAULT signal |
+| X2 | 12 | FAULTB2, U2 FAULT signal | FAULTB2, U2 FAULT signal |
+| X2 | 13 | READYB1, U1 READY signal | READYB1, U1 READY signal |
+| X2 | 14 | READYB2, U2 READY signal | READYB2, U2 READY signal |
+| X2 | 15, 16 | GND, field-side ground | GND, field-side ground |
 
 *Default position.
 
 Table 2. MAX22190 EV Kit Jumper Settings for Different Operation Modes
 
-| JUMPER   | SINGLE CHANNEL U1   | SINGLE CHANNEL U2   | INDEPENDENT SLAVE MODE*   | DAISY CHAIN MODE   |
-|----------|---------------------|---------------------|---------------------------|--------------------|
-| J3       | 2-3                 | 2-3                 | 2-3*                      | 1-2                |
-| J4       | Don't Care          | Don't Care          | Don't Care*               | Don't Care         |
-| J10      | 2-3                 | 2-3                 | 2-3*                      | 1-2                |
-| J11      | Don't Care          | Don't Care          | Don't Care*               | Don't Care         |
-| J14      | 1-2                 | Open                | 1-2*                      | 1-2                |
-| J15      | Open                | 1-2                 | 1-2*                      | 1-2                |
-| J16      | 1-2                 | Open                | 1-2*                      | 1-2                |
-| J17      | Open                | 1-2                 | 1-2*                      | 1-2                |
-| J18      | 1-2                 | Don't Care          | 1-2*                      | Open               |
-| J19      | 2-3                 | 2-3                 | 2-3*                      | 1-2                |
-| J20      | Open                | Open                | Open*                     | 1-2                |
+| JUMPER | SINGLE CHANNEL U1 | SINGLE CHANNEL U2 | INDEPENDENT SLAVE MODE* | DAISY CHAIN MODE |
+| - | - | - | - | - |
+| J3 | 2-3 | 2-3 | 2-3* | 1-2 |
+| J4 | Don't Care | Don't Care | Don't Care* | Don't Care |
+| J10 | 2-3 | 2-3 | 2-3* | 1-2 |
+| J11 | Don't Care | Don't Care | Don't Care* | Don't Care |
+| J14 | 1-2 | Open | 1-2* | 1-2 |
+| J15 | Open | 1-2 | 1-2* | 1-2 |
+| J16 | 1-2 | Open | 1-2* | 1-2 |
+| J17 | Open | 1-2 | 1-2* | 1-2 |
+| J18 | 1-2 | Don't Care | 1-2* | Open |
+| J19 | 2-3 | 2-3 | 2-3* | 1-2 |
+| J20 | Open | Open | Open* | 1-2 |
 
 *Default position.
 
@@ -333,9 +333,9 @@ The  typical  application  for  the  MAX22190  requires  it  to pass  basic  tra
 
 ## Ordering Information
 
-| PART           | TYPE      |
-|----------------|-----------|
-| MAX22190EVKIT# | EV Kit    |
+| PART | TYPE |
+| - | - |
+| MAX22190EVKIT# | EV Kit |
 | MAX22190EVSYS# | EV System |
 
 #Denotes RoHS compliant.
@@ -344,57 +344,57 @@ The MAX22190EVSYS# includes the MAX22190EVKIT# and USB2PMB2#.
 
 ## MAX22190 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                                                                    | DNI/DNP   |   QTY | MFG PART #                           | MANUFACTURER                 | VALUE            | DESCRIPTION                                                                                                              | COMMENTS   |
-|--------|----------------------------------------------------------------------------|-----------|-------|--------------------------------------|------------------------------|------------------|--------------------------------------------------------------------------------------------------------------------------|------------|
-|      1 | C10, C12, C14, C24, C26, C28, C30, C32, C34, C36                           | -         |    10 | CC0603KRX7R0BB104                    | YAGEO                        | 0.1UF            | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                              |            |
-|      2 | C11, C15, C25, C29                                                         | -         |     4 | C2012X7S2A105K125; GRJ21BC72A105KE11 | TDK;MURATA                   | 1UF              | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S                                |            |
-|      3 | C13, C27                                                                   | -         |     2 | UMK107AB7105KA                       | TAIYO YUDEN                  | 1UF              | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                 |            |
-|      4 | C31, C33, C35, C37                                                         | -         |     4 | GRM21BZ71E106KE15                    | MURATA                       | 10UF             | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                |            |
-|      5 | C39                                                                        | -         |     1 | GA352QR7GF102KW01                    | MURATA                       | 1000PF           | CAP; SMT (2211); 1000PF; 10%; 250V; X7R; CERAMIC CHIP                                                                    |            |
-|      6 | D1                                                                         | -         |     1 | SMAJ33CA                             | VISHAY GENERAL SEMICONDUCTOR | 33V              | DIODE; TVS; SMA (DO-214AC); VRM=33V; IPP=7.5A                                                                            |            |
-|      7 | EARTH_TP                                                                   | -         |     1 | 5012                                 | KEYSTONE                     | N/A              | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |            |
-|      8 | FAULTB1, FAULTB2                                                           | -         |     2 | LTST-C193KRKT-2A                     | LITE-ON ELECTRONICS INC.     | LTST-C193KRKT-2A | DIODE; LED; EXTRA THIN; EXTRA BRIGHT; RED; SMT (0603); VF=2.2V; IF=0.002A                                                |            |
-|      9 | GNDL_TP, GND_TP1-GND_TP6                                                   | -         |     7 | 5011                                 | KEYSTONE                     | N/A              | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |            |
-|     10 | J1, J2, J5-J9, J12-J18, J20                                                | -         |    15 | PEC02SAAN                            | SULLINS                      | PEC02SAAN        | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                                |            |
-|     11 | J3, J4, J10, J11, J19                                                      | -         |     5 | PEC03SAAN                            | SULLINS ELECTRONICS CORP.    | PEC03SAAN        | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC;                             |            |
-|     12 | M0_TP1, M0_TP2, M1_TP1, M1_TP2, REFDI_TP1, REFDI_TP2, REFWB_TP1, REFWB_TP2 | -         |     8 | 5014                                 | KEYSTONE                     | N/A              | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |            |
-|     13 | R1-R8                                                                      | -         |     8 | CMB02070X1501G                       | VISHAY BEYSCHLAG             | 1.5K             | RESISTOR; SMT; 1.5K OHM; 2%; 1W; CARBON FILM                                                                             |            |
-|     14 | R9                                                                         | -         |     1 | CMB02070X1500G                       | VISHAY BEYSCHLAG             |                  | 150 RES; SMT; 150; 2%;1W                                                                                                 |            |
-|     15 | R10                                                                        | -         |     1 | ERJ-3EKF7501V                        | PANASONIC                    | 7.5K             | RESISTOR; 0603; 7.5K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                  |            |
-|     16 | R11, R30                                                                   | -         |     2 | ERJ-3EKF2402V                        | PANASONIC                    | 24K              | RESISTOR; 0603; 24K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                   |            |
-|     17 | R12, R13, R43, R44, R62-R64, R69                                           | -         |     8 | CRG0603F10K                          | TE CONNECTIVITY              | 10K              | RESISTOR; 0603; 10K OHM; 1%; 100PPM; 0.1W; THICK FILM                                                                    |            |
-|     18 | R14-R20, R45-R51, R65-R68                                                  | -         |    18 | CRCW060320R0FK; ERJ-3EKF20R0V        | VISHAY DALE; PANASONIC       |                  | 20 RESISTOR, 0603, 20 OHM, 1%, 100PPM, 0.10W, THICK FILM                                                                 |            |
-|     19 | R29                                                                        | -         |     1 | CRCW06035K23FK                       | VISHAY DALE                  | 5.23K            | RESISTOR; 0603; 5.23K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                 |            |
-|     20 | R31-R38                                                                    | -         |     8 | CMB02070X1001G                       | VISHAY BEYSCHLAG             | 1K               | RESISTOR; SMT; 1K OHM; 2%; 250PPM; 1.0W; CARBON FILM                                                                     |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | C10, C12, C14, C24, C26, C28, C30, C32, C34, C36 | - | 10 | CC0603KRX7R0BB104 | YAGEO | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 2 | C11, C15, C25, C29 | - | 4 | C2012X7S2A105K125; GRJ21BC72A105KE11 | TDK;MURATA | 1UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S |  |
+| 3 | C13, C27 | - | 2 | UMK107AB7105KA | TAIYO YUDEN | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 4 | C31, C33, C35, C37 | - | 4 | GRM21BZ71E106KE15 | MURATA | 10UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 5 | C39 | - | 1 | GA352QR7GF102KW01 | MURATA | 1000PF | CAP; SMT (2211); 1000PF; 10%; 250V; X7R; CERAMIC CHIP |  |
+| 6 | D1 | - | 1 | SMAJ33CA | VISHAY GENERAL SEMICONDUCTOR | 33V | DIODE; TVS; SMA (DO-214AC); VRM=33V; IPP=7.5A |  |
+| 7 | EARTH_TP | - | 1 | 5012 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 8 | FAULTB1, FAULTB2 | - | 2 | LTST-C193KRKT-2A | LITE-ON ELECTRONICS INC. | LTST-C193KRKT-2A | DIODE; LED; EXTRA THIN; EXTRA BRIGHT; RED; SMT (0603); VF=2.2V; IF=0.002A |  |
+| 9 | GNDL_TP, GND_TP1-GND_TP6 | - | 7 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 10 | J1, J2, J5-J9, J12-J18, J20 | - | 15 | PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |  |
+| 11 | J3, J4, J10, J11, J19 | - | 5 | PEC03SAAN | SULLINS ELECTRONICS CORP. | PEC03SAAN | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC; |  |
+| 12 | M0_TP1, M0_TP2, M1_TP1, M1_TP2, REFDI_TP1, REFDI_TP2, REFWB_TP1, REFWB_TP2 | - | 8 | 5014 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 13 | R1-R8 | - | 8 | CMB02070X1501G | VISHAY BEYSCHLAG | 1.5K | RESISTOR; SMT; 1.5K OHM; 2%; 1W; CARBON FILM |  |
+| 14 | R9 | - | 1 | CMB02070X1500G | VISHAY BEYSCHLAG |  | 150 RES; SMT; 150; 2%;1W |  |
+| 15 | R10 | - | 1 | ERJ-3EKF7501V | PANASONIC | 7.5K | RESISTOR; 0603; 7.5K OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 16 | R11, R30 | - | 2 | ERJ-3EKF2402V | PANASONIC | 24K | RESISTOR; 0603; 24K OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 17 | R12, R13, R43, R44, R62-R64, R69 | - | 8 | CRG0603F10K | TE CONNECTIVITY | 10K | RESISTOR; 0603; 10K OHM; 1%; 100PPM; 0.1W; THICK FILM |  |
+| 18 | R14-R20, R45-R51, R65-R68 | - | 18 | CRCW060320R0FK; ERJ-3EKF20R0V | VISHAY DALE; PANASONIC |  | 20 RESISTOR, 0603, 20 OHM, 1%, 100PPM, 0.10W, THICK FILM |  |
+| 19 | R29 | - | 1 | CRCW06035K23FK | VISHAY DALE | 5.23K | RESISTOR; 0603; 5.23K OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 20 | R31-R38 | - | 8 | CMB02070X1001G | VISHAY BEYSCHLAG | 1K | RESISTOR; SMT; 1K OHM; 2%; 250PPM; 1.0W; CARBON FILM |  |
 
 Evaluates: MAX22190
 
 ## MAX22190 EV Kit Bill of Materials (continued)
 
-| ITEM   | REF_DES                                                    | DNI/DNP   |   QTY | MFG PART #          | MANUFACTURER              | VALUE                              | DESCRIPTION                                                                                                                                           | COMMENTS   |
-|--------|------------------------------------------------------------|-----------|-------|---------------------|---------------------------|------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
-| 21     | R39-R42                                                    | -         |     4 | CRCW25120000Z0EGHP  | VISHAY DRALORIC           | 0 RES; SMT (2512); 0; JUMPER; 1.5W | 0 RES; SMT (2512); 0; JUMPER; 1.5W                                                                                                                    |            |
-| 22     | R60, R61                                                   | -         |     2 | CRCW060349R9FK      | VISHAY DALE               | 49.9                               | RESISTOR; 0603; 49.9 OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                                               |            |
-| 23     | READYB1, READYB2, SAA, SBA                                 | -         |     4 | LTST-C193KSKT-5A    | LITE-ON ELECTRONICS INC.  | LTST-C193KSKT-5A                   | DIODE; LED; YELLOW; SMT (0603); VF=2V; IF=0.005A                                                                                                      |            |
-| 24     | SU1-SU20                                                   | -         |    20 | STC02SYAN           | SULLINS ELECTRONICS CORP. | STC02SYAN                          | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL                               |            |
-| 25     | T1-T4                                                      | -         |     4 | 1984675             | PHOENIX CONTACT           | 1984675                            | CONNECTOR; FEMALE; THROUGH HOLE; PCB TERMINAL BLOCK; RIGHT ANGLE; 8PINS                                                                               |            |
-| 26     | U1, U2                                                     | -         |     2 | MAX22190ATJ+        | MAXIM INTEGRATED          | MAX22190ATJ+                       | EVKIT PART-IC; OCTAL INDUSTRIAL DIGITAL INPUT WITH DIAGNOSTICS; PACKAGE OUTLINE: 21-0140; PACKAGE CODE: T3255+6; LAND PATTERN NO.: 90-0603; TQFN32-EP |            |
-| 27     | U1_IN1-U1_IN8, U2_IN1-U2_IN8                               | -         |    16 | 5125                | KEYSTONE                  | N/A                                | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BROWN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                               |            |
-| 28     | U1_LED1-U1_LED8, U2_LED1-U2_LED8                           | -         |    16 | LTST-C193KGKT-5A    | LITE-ON ELECTRONICS INC.  | LTST-C193KGKT-5A                   | DIODE; LED; STANDARD; YELLOW-GREEN; SMT (0603); PIV=1.9V; IF=0.005A; -55 DEGC TO +85 DEGC                                                             |            |
-| 29     | U3                                                         | -         |     1 | MAX14483AAP+        | MAXIM                     | MAX14483AAP+                       | EVKIT PART - IC; MAX14483AAP+; 8-CHANNEL; LOWPOWER; 3.75KVRMS; SPI DIGITAL ISOLATOR; PACKAGE OUTLINE DRAWING: 21-0056; LAND PATTERN: 90-0094          |            |
-| 30     | U4                                                         | -         |     1 | MAX12931BASA+       | MAXIM                     | MAX12931BASA+                      | EVKIT PART - IC; DISO; 1/1 CHANNEL; 25MBPS; DEFAULT HIGH; 3.75KVRMS DIGITAL ISOLATOR; NSOIC8                                                          |            |
-| 31     | VDD1_TP, VDD2_TP, VDD24_TP, VL1_TP, VL2_TP, VL_TP, VUSB_TP | -         |     7 | 5013                | KEYSTONE                  | N/A                                | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                              |            |
-| 32     | X1                                                         | -         |     1 | TSW-106-08-S-D-RA   | SAMTEC                    | TSW-106-08-S-D-RA                  | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS;                                                                                             |            |
-| 33     | X2                                                         | -         |     1 | PBC08DAAN           | SULLINS ELECTRONICS CORP. | PBC08DAAN                          | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 16PINS; -65 DEGC TO +125 DEGC                                                                     |            |
-| 34     | PCB                                                        | -         |     1 | MAX22190            | MAXIM                     | PCB                                | PCB:MAX22190                                                                                                                                          | -          |
-| 35     | MTH1-MTH4                                                  | DNI       |     4 | 1902B               | GENERIC PART              | N/A                                | STANDOFF; FEMALE-THREADED; HEX; 4-40IN; 3/8IN; NYLON                                                                                                  |            |
-| 36     | MTH1-MTH4                                                  | DNI       |     4 | P440.375            | GENERIC PART              | N/A                                | MACHINE SCREW; SLOTTED; PAN; 4-40IN; 3/8IN; NYLON                                                                                                     |            |
-| 37     | C9                                                         | DNI       |     1 | GRM32EC72A106KE05   | MURATA                    | 10UF                               | CAPACITOR; SMT (1210); CERAMIC CHIP; 10UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S                                                            |            |
-| 38     | C38                                                        | DNI       |     1 | VJ2220Y332KXUSTX1   | VISHAY VITRAMON           | 3300PF                             | CAP; SMT (2220); 3300PF; 10%; 250V; X7R; CERAMIC CHIP                                                                                                 |            |
-| 39     | R70                                                        | DNI       |     1 | CRCW25120000Z0EGHP  | VISHAY DRALORIC           |                                    | 0 RES; SMT (2512); 0; JUMPER; 1.5W                                                                                                                    |            |
-| 40     | C1-C8, C16-C23                                             | DNP       |     0 | C1608C0G2A102J080AA | TDK                       | 1000PF                             | CAPACITOR; SMT (0603); CERAMIC CHIP; 1000PF; 100V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G                                                           |            |
-| 41     | R21-R28, R52-R59                                           | DNP       |     0 | CRCW06030000Z0      | VISHAY DALE               |                                    | 0 RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.1W; THICK FILM                                                                                                 |            |
-| TOTAL  | TOTAL                                                      | 198       |   198 |                     |                           |                                    |                                                                                                                                                       |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 21 | R39-R42 | - | 4 | CRCW25120000Z0EGHP | VISHAY DRALORIC | 0 RES; SMT (2512); 0; JUMPER; 1.5W | 0 RES; SMT (2512); 0; JUMPER; 1.5W |  |
+| 22 | R60, R61 | - | 2 | CRCW060349R9FK | VISHAY DALE | 49.9 | RESISTOR; 0603; 49.9 OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 23 | READYB1, READYB2, SAA, SBA | - | 4 | LTST-C193KSKT-5A | LITE-ON ELECTRONICS INC. | LTST-C193KSKT-5A | DIODE; LED; YELLOW; SMT (0603); VF=2V; IF=0.005A |  |
+| 24 | SU1-SU20 | - | 20 | STC02SYAN | SULLINS ELECTRONICS CORP. | STC02SYAN | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |  |
+| 25 | T1-T4 | - | 4 | 1984675 | PHOENIX CONTACT | 1984675 | CONNECTOR; FEMALE; THROUGH HOLE; PCB TERMINAL BLOCK; RIGHT ANGLE; 8PINS |  |
+| 26 | U1, U2 | - | 2 | MAX22190ATJ+ | MAXIM INTEGRATED | MAX22190ATJ+ | EVKIT PART-IC; OCTAL INDUSTRIAL DIGITAL INPUT WITH DIAGNOSTICS; PACKAGE OUTLINE: 21-0140; PACKAGE CODE: T3255+6; LAND PATTERN NO.: 90-0603; TQFN32-EP |  |
+| 27 | U1_IN1-U1_IN8, U2_IN1-U2_IN8 | - | 16 | 5125 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BROWN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 28 | U1_LED1-U1_LED8, U2_LED1-U2_LED8 | - | 16 | LTST-C193KGKT-5A | LITE-ON ELECTRONICS INC. | LTST-C193KGKT-5A | DIODE; LED; STANDARD; YELLOW-GREEN; SMT (0603); PIV=1.9V; IF=0.005A; -55 DEGC TO +85 DEGC |  |
+| 29 | U3 | - | 1 | MAX14483AAP+ | MAXIM | MAX14483AAP+ | EVKIT PART - IC; MAX14483AAP+; 8-CHANNEL; LOWPOWER; 3.75KVRMS; SPI DIGITAL ISOLATOR; PACKAGE OUTLINE DRAWING: 21-0056; LAND PATTERN: 90-0094 |  |
+| 30 | U4 | - | 1 | MAX12931BASA+ | MAXIM | MAX12931BASA+ | EVKIT PART - IC; DISO; 1/1 CHANNEL; 25MBPS; DEFAULT HIGH; 3.75KVRMS DIGITAL ISOLATOR; NSOIC8 |  |
+| 31 | VDD1_TP, VDD2_TP, VDD24_TP, VL1_TP, VL2_TP, VL_TP, VUSB_TP | - | 7 | 5013 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 32 | X1 | - | 1 | TSW-106-08-S-D-RA | SAMTEC | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS; |  |
+| 33 | X2 | - | 1 | PBC08DAAN | SULLINS ELECTRONICS CORP. | PBC08DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 16PINS; -65 DEGC TO +125 DEGC |  |
+| 34 | PCB | - | 1 | MAX22190 | MAXIM | PCB | PCB:MAX22190 | - |
+| 35 | MTH1-MTH4 | DNI | 4 | 1902B | GENERIC PART | N/A | STANDOFF; FEMALE-THREADED; HEX; 4-40IN; 3/8IN; NYLON |  |
+| 36 | MTH1-MTH4 | DNI | 4 | P440.375 | GENERIC PART | N/A | MACHINE SCREW; SLOTTED; PAN; 4-40IN; 3/8IN; NYLON |  |
+| 37 | C9 | DNI | 1 | GRM32EC72A106KE05 | MURATA | 10UF | CAPACITOR; SMT (1210); CERAMIC CHIP; 10UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S |  |
+| 38 | C38 | DNI | 1 | VJ2220Y332KXUSTX1 | VISHAY VITRAMON | 3300PF | CAP; SMT (2220); 3300PF; 10%; 250V; X7R; CERAMIC CHIP |  |
+| 39 | R70 | DNI | 1 | CRCW25120000Z0EGHP | VISHAY DRALORIC |  | 0 RES; SMT (2512); 0; JUMPER; 1.5W |  |
+| 40 | C1-C8, C16-C23 | DNP | 0 | C1608C0G2A102J080AA | TDK | 1000PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1000PF; 100V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G |  |
+| 41 | R21-R28, R52-R59 | DNP | 0 | CRCW06030000Z0 | VISHAY DALE |  | 0 RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.1W; THICK FILM |  |
+| TOTAL | TOTAL | 198 | 198 |  |  |  |  |  |
 
 │
 
@@ -470,11 +470,11 @@ MAX22190 EV Kit-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                    | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 6/18            | Initial release                                                                                                | -               |
-|                 1 | 10/18           | Updated Table 2                                                                                                | 9               |
-|                 2 | 11/18           | Updated the System Block Diagram and the IEC 61000-4 Immunity Compliance section; add the READY Signal section | 4, 14-15        |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/18 | Initial release | - |
+| 1 | 10/18 | Updated Table 2 | 9 |
+| 2 | 11/18 | Updated the System Block Diagram and the IEC 61000-4 Immunity Compliance section; add the READY Signal section | 4, 14-15 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html .
 

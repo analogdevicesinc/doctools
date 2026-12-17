@@ -31,30 +31,30 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | INTERFACE TYPE   |
-|--------------|--------------|------------------|
-| MAX1258EVKIT | 0°C to +70°C | User supplied    |
+| PART | TEMP RANGE | INTERFACE TYPE |
+| - | - | - |
+| MAX1258EVKIT | 0°C to +70°C | User supplied |
 | MAX1258EVC16 | 0°C to +70°C | Windows software |
 
 Note: The MAX1258 evaluation software is designed for use with the complete evaluation system MAX1258EVC16 (includes 68HC16MODULE-DIP module, USBTO232, and MAX1258EVKIT.) If the MAX1258 evaluation software will not be used, the MAX1258EVKIT board can be purchased by itself, without the µC.
 
 ## Component Lists MAX1258 EV System
 
-| PART             |   QTY | DESCRIPTION                   |
-|------------------|-------|-------------------------------|
-| MAX1258EVKIT     |     1 | MAX1258 evaluation kit        |
-| 68HC16MODULE-DIP |     1 | 68HC16 µC module              |
-| USBTO232+        |     1 | USB-to-COM port adapter board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1258EVKIT | 1 | MAX1258 evaluation kit |
+| 68HC16MODULE-DIP | 1 | 68HC16 µC module |
+| USBTO232+ | 1 | USB-to-COM port adapter board |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE               |
-|-----------------------|--------------|--------------|-----------------------|
-| Johanson Dielectric   | 818-364-9800 | 818-364-6100 | www.johanson-caps.com |
-| Murata Mfg. Co., Ltd. | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Panasonic Corp.       | 714-373-7366 | 714-737-7323 | www.panasonic.com     |
-| Taiyo Yuden           | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK Corp.             | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Johanson Dielectric | 818-364-9800 | 818-364-6100 | www.johanson-caps.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Panasonic Corp. | 714-373-7366 | 714-737-7323 | www.panasonic.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX1258 when contacting these component suppliers.
 
@@ -68,25 +68,25 @@ Maxim Integrated Products
 
 ## Component Lists (continued)
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                        |
-|------------------|-------|--------------------------------------------------------------------|
-| H1-H4            |     4 | 12 pins                                                            |
-| H5, H6, H7       |     3 | 2 x 4 dual-row header pins                                         |
-| H8               |     1 | 2 x 5 dual-row header pin                                          |
-| J1               |     1 | 2 x 20 right-angle socket                                          |
-| JU1, JU2         |     2 | 3 pins                                                             |
-| JU4, JU5         |     2 | 2 pins                                                             |
-| R18              |     1 | 100k Ω ±5% resistor (1206)                                         |
-| R19              |     1 | 10k Ω ±5% resistor (1206)                                          |
-| R1-R17, R22, R23 |    19 | 10 Ω ±5% resistors (1206)                                          |
-| R20              |     1 | 510 Ω ±5% resistor (1206)                                          |
-| R21              |     1 | 2k Ω ±5% resistor (1206)                                           |
-| TB1              |     1 | Two-circuit terminal block                                         |
-| U1               |     1 | MAX1258BETM (48-pin TQFN, 7mm x 7mm)                               |
-| U2               |     1 | MAX1615EUK-T (SOT23-5) (Top Mark: ABZD)                            |
-| U3, U4           |     2 | MAX1840EUB (µMAX ® -10) or MAX1841EUB                              |
-| -                |     6 | Shunts (JU1: 1-2, JU2: 2-3, JU4: 1-2, JU5: 1-2, H8: 1-2, H8: 9-10) |
-| -                |     1 | PCB: MAX1258 Evaluation Kit                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| H1-H4 | 4 | 12 pins |
+| H5, H6, H7 | 3 | 2 x 4 dual-row header pins |
+| H8 | 1 | 2 x 5 dual-row header pin |
+| J1 | 1 | 2 x 20 right-angle socket |
+| JU1, JU2 | 2 | 3 pins |
+| JU4, JU5 | 2 | 2 pins |
+| R18 | 1 | 100k Ω ±5% resistor (1206) |
+| R19 | 1 | 10k Ω ±5% resistor (1206) |
+| R1-R17, R22, R23 | 19 | 10 Ω ±5% resistors (1206) |
+| R20 | 1 | 510 Ω ±5% resistor (1206) |
+| R21 | 1 | 2k Ω ±5% resistor (1206) |
+| TB1 | 1 | Two-circuit terminal block |
+| U1 | 1 | MAX1258BETM (48-pin TQFN, 7mm x 7mm) |
+| U2 | 1 | MAX1615EUK-T (SOT23-5) (Top Mark: ABZD) |
+| U3, U4 | 2 | MAX1840EUB (µMAX ® -10) or MAX1841EUB |
+| - | 6 | Shunts (JU1: 1-2, JU2: 2-3, JU4: 1-2, JU5: 1-2, H8: 1-2, H8: 9-10) |
+| - | 1 | PCB: MAX1258 Evaluation Kit |
 
 underlined refers  to  items  directly  from  the  Windows 2000/XP operating system.
 
@@ -101,14 +101,14 @@ Caution: Do not turn on the power until all connections are completed.
 
 ## MAX1258 EV Kit
 
-| DESIGNATION           |   QTY | DESCRIPTION                                                                                                          |
-|-----------------------|-------|----------------------------------------------------------------------------------------------------------------------|
-| C1, C14, C19, C21     |     4 | 0.1µF ± 10%, 16V X7R ceramic capacitors (0805) Murata GRM219R71C104K Johanson 250R15W104KV4Z TDK C2012X7R1C104K-0.85 |
-| C2-C13, C15, C16, C23 |    15 | 0.01µF ± 10%, ceramic capacitors (0603) Taiyo Yuden UMK107B103KZ TDK C1608X7R1H103K Murata GRM188R71H103K            |
-| C17                   |     1 | 470pF ± 10%, 50V X7R ceramic capacitor (0603) Taiyo Yuden UMK107B471KZ TDK C1608X7R1H471K Murata GRM188R71H471K      |
-| C18                   |     1 | 100pF ± 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J Taiyo Yuden UMK107CH101JZ TDK C1608C0G1H101J      |
-| C20, C22              |     2 | 1µF ± 10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71A105K Taiyo Yuden LMK212BJ105KG TDK C2012X7R1A105K      |
-| C24, C25, C26         |     3 | 10µF ± 20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M Taiyo Yuden JMK212BJ106MG Panasonic ECJ2FB0J106M   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C14, C19, C21 | 4 | 0.1µF ± 10%, 16V X7R ceramic capacitors (0805) Murata GRM219R71C104K Johanson 250R15W104KV4Z TDK C2012X7R1C104K-0.85 |
+| C2-C13, C15, C16, C23 | 15 | 0.01µF ± 10%, ceramic capacitors (0603) Taiyo Yuden UMK107B103KZ TDK C1608X7R1H103K Murata GRM188R71H103K |
+| C17 | 1 | 470pF ± 10%, 50V X7R ceramic capacitor (0603) Taiyo Yuden UMK107B471KZ TDK C1608X7R1H471K Murata GRM188R71H471K |
+| C18 | 1 | 100pF ± 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J Taiyo Yuden UMK107CH101JZ TDK C1608C0G1H101J |
+| C20, C22 | 2 | 1µF ± 10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71A105K Taiyo Yuden LMK212BJ105KG TDK C2012X7R1A105K |
+| C24, C25, C26 | 3 | 10µF ± 20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M Taiyo Yuden JMK212BJ106MG Panasonic ECJ2FB0J106M |
 
 ## Quick Start
 
@@ -257,28 +257,28 @@ Each GPIO pin has a drop-down combo box that configures High Output , Low Output
 
 Table 1. Graph Tool Buttons
 
-| TOOL   | FUNCTION                                                 |
-|--------|----------------------------------------------------------|
-|        | Show the entire available input range.                   |
-|        | Expand the graph data to fill the window.                |
-|        | Move the view left or right.                             |
-|        | Move the view up or down.                                |
-|        | Expand or contract the x-axis.                           |
-|        | Expand or contract the y-axis.                           |
-|        | Load data from a file.                                   |
-|        | Save data to a file.                                     |
-|        | Option to write a header line when saving data.          |
-|        | Option to write line numbers when saving data.           |
-|        | View code vs. time plot.                                 |
-|        | View histogram plot (cumulative frequency of each code). |
-|        | View table.                                              |
-|        | Show minimum in tabular view.                            |
-|        | Show maximum in tabular view.                            |
-|        | Show span in tabular view. Span = maximum - minimum.     |
-|        | Show number of samples in tabular view.                  |
-|        | Show sum of the samples in tabular view.                 |
-|        | Show sum of the squares of the samples in tabular view.  |
-|        | Show arithmetic mean in tabular view: Mean n = ∑ × ( )   |
+| TOOL | FUNCTION |
+| - | - |
+|  | Show the entire available input range. |
+|  | Expand the graph data to fill the window. |
+|  | Move the view left or right. |
+|  | Move the view up or down. |
+|  | Expand or contract the x-axis. |
+|  | Expand or contract the y-axis. |
+|  | Load data from a file. |
+|  | Save data to a file. |
+|  | Option to write a header line when saving data. |
+|  | Option to write line numbers when saving data. |
+|  | View code vs. time plot. |
+|  | View histogram plot (cumulative frequency of each code). |
+|  | View table. |
+|  | Show minimum in tabular view. |
+|  | Show maximum in tabular view. |
+|  | Show span in tabular view. Span = maximum - minimum. |
+|  | Show number of samples in tabular view. |
+|  | Show sum of the samples in tabular view. |
+|  | Show sum of the squares of the samples in tabular view. |
+|  | Show arithmetic mean in tabular view: Mean n = ∑ × ( ) |
 
 <!-- image -->
 
@@ -292,27 +292,27 @@ To view recently measured data, drop down the View menu and choose Graph .  Data
 
 <!-- image -->
 
-| TOOL   | FUNCTION                                                                                                       |
-|--------|----------------------------------------------------------------------------------------------------------------|
-|        | Show standard deviation in tabular view: S dard deviation n n n n n tan = × ( ) ∑×       ∑ ( ) 2 2 1 - - |
-|        | Show root of the mean of the squares (RMS) in tabular view: RMS n = ∑ × ( ) 2                                  |
-|        | Channel 0 enable.                                                                                              |
-|        | Channel 1 enable.                                                                                              |
-|        | Channel 2 enable.                                                                                              |
-|        | Channel 3 enable.                                                                                              |
-|        | Channel 4 enable.                                                                                              |
-|        | Channel 5 enable.                                                                                              |
-|        | Channel 6 enable.                                                                                              |
-|        | Channel 7 enable.                                                                                              |
-|        | Channel 8 enable.                                                                                              |
-|        | Channel 9 enable.                                                                                              |
-|        | Channel 10 enable.                                                                                             |
-|        | Channel 11 enable.                                                                                             |
-|        | Channel 12 enable.                                                                                             |
-|        | Channel 13 enable.                                                                                             |
-|        | Channel 14 enable.                                                                                             |
-|        | Channel 15 enable.                                                                                             |
-|        | Channel 16 enable (temperature).                                                                               |
+| TOOL | FUNCTION |
+| - | - |
+|  | Show standard deviation in tabular view: S dard deviation n n n n n tan = × ( ) ∑×       ∑ ( ) 2 2 1 - - |
+|  | Show root of the mean of the squares (RMS) in tabular view: RMS n = ∑ × ( ) 2 |
+|  | Channel 0 enable. |
+|  | Channel 1 enable. |
+|  | Channel 2 enable. |
+|  | Channel 3 enable. |
+|  | Channel 4 enable. |
+|  | Channel 5 enable. |
+|  | Channel 6 enable. |
+|  | Channel 7 enable. |
+|  | Channel 8 enable. |
+|  | Channel 9 enable. |
+|  | Channel 10 enable. |
+|  | Channel 11 enable. |
+|  | Channel 12 enable. |
+|  | Channel 13 enable. |
+|  | Channel 14 enable. |
+|  | Channel 15 enable. |
+|  | Channel 16 enable (temperature). |
 
 <!-- image -->
 
@@ -356,40 +356,40 @@ To view recently measured data, drop down the View menu and choose Graph .  Data
 
 ## Table 2. Jumper JU1 (VDD Voltage Selection)
 
-| SHUNT POSITION   | V DD VOLTAGE   | FUNCTION                                       |
-|------------------|----------------|------------------------------------------------|
-| 1-2*             | 5V             | Normal operation with U1 = MAX1058 or MAX1258. |
-| 2-3              | 3V             | Normal operation with U1 = MAX1057 or MAX1257. |
-| Open             | Unspecified    | Do not operate kit with JU1 open.              |
+| SHUNT POSITION | V DD VOLTAGE | FUNCTION |
+| - | - | - |
+| 1-2* | 5V | Normal operation with U1 = MAX1058 or MAX1258. |
+| 2-3 | 3V | Normal operation with U1 = MAX1057 or MAX1257. |
+| Open | Unspecified | Do not operate kit with JU1 open. |
 
 ## Table 3. Jumper JU2 (RES\_SEL)
 
-| SHUNT POSITION   | RES_SEL STATE   | FUNCTION                                                                                                                                     |
-|------------------|-----------------|----------------------------------------------------------------------------------------------------------------------------------------------|
-| 1-2              | High            | When power is first applied, the DAC outputs are pulled to REF1 through internal 100k Ω resistors. All DAC input registers are set to 0xFFF. |
-| 2-3*             | Low             | When power is first applied, the DAC outputs are pulled to AGND through internal 100k Ω resistors. All DAC input registers are set to 0x000. |
-| Open             | Undriven        | Do not power the kit with JU2 open.                                                                                                          |
+| SHUNT POSITION | RES_SEL STATE | FUNCTION |
+| - | - | - |
+| 1-2 | High | When power is first applied, the DAC outputs are pulled to REF1 through internal 100k Ω resistors. All DAC input registers are set to 0xFFF. |
+| 2-3* | Low | When power is first applied, the DAC outputs are pulled to AGND through internal 100k Ω resistors. All DAC input registers are set to 0x000. |
+| Open | Undriven | Do not power the kit with JU2 open. |
 
 ## Table 4. Optional Jumper JU3 (AIN15 Alternate Function)
 
-| JU3 STATE   | U1 PIN 1 CONNECTION                                       | FUNCTION                                                                |
-|-------------|-----------------------------------------------------------|-------------------------------------------------------------------------|
-| Closed*     | Connected to µC module J1 pin 29 (through level shifter). | U1 pin 1 = CNVST conversion start command. Leave AIN15 pad unconnected. |
-| Open        | Connected to AIN15 pad.                                   | U1 pin 1 = AIN15 analog input. Connect signal source to AIN15 pad.      |
+| JU3 STATE | U1 PIN 1 CONNECTION | FUNCTION |
+| - | - | - |
+| Closed* | Connected to µC module J1 pin 29 (through level shifter). | U1 pin 1 = CNVST conversion start command. Leave AIN15 pad unconnected. |
+| Open | Connected to AIN15 pad. | U1 pin 1 = AIN15 analog input. Connect signal source to AIN15 pad. |
 
 ## Table 5. Jumper JU4 (REF1 Bypass)
 
-| SHUNT POSITION   | REF1 BYPASS CAPACITOR   | FUNCTION                                          |
-|------------------|-------------------------|---------------------------------------------------|
-| Open             | User-provided           | Leave JU4 open when using the internal reference. |
-| Closed*          | C14 bypasses REF1       | Close JU4 when using an external reference.       |
+| SHUNT POSITION | REF1 BYPASS CAPACITOR | FUNCTION |
+| - | - | - |
+| Open | User-provided | Leave JU4 open when using the internal reference. |
+| Closed* | C14 bypasses REF1 | Close JU4 when using an external reference. |
 
 ## Table 6. Jumper JU5 ( LDAC )
 
-| SHUNT POSITION   | LDAC STATE   | FUNCTION                                                     |
-|------------------|--------------|--------------------------------------------------------------|
-| Open             | High         | Update DAC outputs by sending command through SPI.           |
-| Closed*          | Low          | DAC input registers are transferred to DAC output registers. |
+| SHUNT POSITION | LDAC STATE | FUNCTION |
+| - | - | - |
+| Open | High | Update DAC outputs by sending command through SPI. |
+| Closed* | Low | DAC input registers are transferred to DAC output registers. |
 
 ## Detailed Description of Hardware
 

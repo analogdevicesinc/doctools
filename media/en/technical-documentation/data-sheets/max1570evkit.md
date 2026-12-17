@@ -5,20 +5,20 @@ The MAX1570 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                   |
-|---------------|-------|-----------------------------------------------------------------------------------------------|
-| C1, C3, C4    |     3 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K or Taiyo Yuden JMK107BJ105KA   |
-| C2            |     1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ475MG or TDK C2012X5R0J475M |
-| C5            |     0 | Not installed, ceramic capacitor (0603)                                                       |
-| D1-D5         |     5 | Surface-mount white LEDs                                                                      |
-| JU1, JU2      |     2 | 3-pin headers                                                                                 |
-| R1            |     1 | 9.09k Ω ±1% resistor (0603)                                                                   |
-| R2, R3        |     0 | Not installed, resistor (0603)                                                                |
-| U1            |     1 | MAX1570ETE (16-pin QFN (4mm x 4mm))                                                           |
-| None          |     2 | Shunts                                                                                        |
-| None          |     1 | MAX1570 PC board                                                                              |
-| None          |     1 | MAX1570 EV kit data sheet                                                                     |
-| None          |     1 | MAX1570 data sheet                                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C4 | 3 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K or Taiyo Yuden JMK107BJ105KA |
+| C2 | 1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ475MG or TDK C2012X5R0J475M |
+| C5 | 0 | Not installed, ceramic capacitor (0603) |
+| D1-D5 | 5 | Surface-mount white LEDs |
+| JU1, JU2 | 2 | 3-pin headers |
+| R1 | 1 | 9.09k Ω ±1% resistor (0603) |
+| R2, R3 | 0 | Not installed, resistor (0603) |
+| U1 | 1 | MAX1570ETE (16-pin QFN (4mm x 4mm)) |
+| None | 2 | Shunts |
+| None | 1 | MAX1570 PC board |
+| None | 1 | MAX1570 EV kit data sheet |
+| None | 1 | MAX1570 data sheet |
 
 <!-- image -->
 
@@ -37,8 +37,8 @@ The MAX1570 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Ordering Information
 
-| PART         | TEMP RANGE IC PACKAGE                |
-|--------------|--------------------------------------|
+| PART | TEMP RANGE IC PACKAGE |
+| - | - |
 | MAX1570EVKIT | 0°C to +70°C 16 Thin QFN (4mm x 4mm) |
 
 ## Quick Start
@@ -62,10 +62,10 @@ For instructions on dimming control, see Table 1.
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Please indicate that you are using the MAX1570 when contacting these suppliers.
 
@@ -79,12 +79,12 @@ The MAX1570 provides pins EN1 and EN2 to control ON/OFF, 1/3, 2/3, and full curr
 
 Figure 1. MAX1570 EV Kit Schematic
 
-| JU1 SHUNT LOCATION   | EN1 PIN          | JU2 SHUNT LOCATION   | EN2 PIN          | V SET VOLTAGE (mV)   | MAX1570 OUTPUT                    |
-|----------------------|------------------|----------------------|------------------|----------------------|-----------------------------------|
-| 1 and 2              | Connected to VIN | 1 and 2              | Connected to VIN | 600                  | MAX1570 is enabled, full current. |
-| 1 and 2              | Connected to VIN | 2 and 3              | Connected to GND | 400                  | MAX1570 is enabled, 2/3 current.  |
-| 2 and 3              | Connected to GND | 1 and 2              | Connected to VIN | 200                  | MAX1570 is enabled, 1/3 current.  |
-| 2 and 3              | Connected to GND | 2 and 3              | Connected to GND | Undefined            | MAX1570 is in shutdown mode.      |
+| JU1 SHUNT LOCATION | EN1 PIN | JU2 SHUNT LOCATION | EN2 PIN | V SET VOLTAGE (mV) | MAX1570 OUTPUT |
+| - | - | - | - | - | - |
+| 1 and 2 | Connected to VIN | 1 and 2 | Connected to VIN | 600 | MAX1570 is enabled, full current. |
+| 1 and 2 | Connected to VIN | 2 and 3 | Connected to GND | 400 | MAX1570 is enabled, 2/3 current. |
+| 2 and 3 | Connected to GND | 1 and 2 | Connected to VIN | 200 | MAX1570 is enabled, 1/3 current. |
+| 2 and 3 | Connected to GND | 2 and 3 | Connected to GND | Undefined | MAX1570 is in shutdown mode. |
 
 <!-- image -->
 

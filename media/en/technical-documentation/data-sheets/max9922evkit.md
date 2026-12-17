@@ -5,15 +5,15 @@ The MAX9922 evaluation kit (EV kit) is a fully assembled and tested PCB used to 
 
 The MAX9922 EV kit comes assembled with the MAX9922 IC with adjustable gain, but can also evaluate the  MAX9923  ICs  with  fixed  gains  of  25V/V (MAX9923T),  100V/V  (MAX9923H),  and  250V/V (MAX9923F). The MAX9922/MAX9923 are capable of both unidirectional and bidirectional operation.
 
-| COMPONENT      |   QTY | DESCRIPTION                                                                            |
-|----------------|-------|----------------------------------------------------------------------------------------|
-| C1             |     1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R70J475K TDK C1608X5R0J475K |
-| C2, C7         |     2 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K Murata GRM188R71E104K |
-| C3, C4, C5, C8 |     0 | Not installed, capacitors (0603)                                                       |
-| C6             |     1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM1885C1H102J TDK C1608X7R1H102K |
-| JU1, JU2       |     2 | 2-pin headers                                                                          |
-| JU3            |     1 | 3-pin header                                                                           |
-| R1             |     1 | 0.1 Ω ±1% current-sense resistor (1206) IRC LRC-LR1206LF-01-R100-F                     |
+| COMPONENT | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R70J475K TDK C1608X5R0J475K |
+| C2, C7 | 2 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K Murata GRM188R71E104K |
+| C3, C4, C5, C8 | 0 | Not installed, capacitors (0603) |
+| C6 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM1885C1H102J TDK C1608X7R1H102K |
+| JU1, JU2 | 2 | 2-pin headers |
+| JU3 | 1 | 3-pin header |
+| R1 | 1 | 0.1 Ω ±1% current-sense resistor (1206) IRC LRC-LR1206LF-01-R100-F |
 
 <!-- image -->
 
@@ -31,23 +31,23 @@ The MAX9922 EV kit comes assembled with the MAX9922 IC with adjustable gain, but
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9922EVKIT+ | EV Kit |
 
 ## Component List
 
-| COMPONENT   |   QTY | DESCRIPTION                                                      |
-|-------------|-------|------------------------------------------------------------------|
-| R2          |     1 | 249k Ω ±0.1% resistor (0603)                                     |
-| R3          |     1 | 1k Ω ±0.1% resistor (0603)                                       |
-| R4          |     1 | 100k Ω ±5% resistor (0603)                                       |
-| R5, R6      |     2 | 1k Ω ±5% resistors (0603)                                        |
-| R7, R8, R9  |     0 | Not installed, resistors-short PC trace (0603)                   |
-| SHDN        |     1 | Test point Keystone 5000                                         |
-| U1          |     1 | High-side current-sense amplifier (10 µMAX ® ) Maxim MAX9922EUB+ |
-| -           |     3 | Shunts                                                           |
-| -           |     1 | PCB: MAX9922/3 Evaluation Kit+                                   |
+| COMPONENT | QTY | DESCRIPTION |
+| - | - | - |
+| R2 | 1 | 249k Ω ±0.1% resistor (0603) |
+| R3 | 1 | 1k Ω ±0.1% resistor (0603) |
+| R4 | 1 | 100k Ω ±5% resistor (0603) |
+| R5, R6 | 2 | 1k Ω ±5% resistors (0603) |
+| R7, R8, R9 | 0 | Not installed, resistors-short PC trace (0603) |
+| SHDN | 1 | Test point Keystone 5000 |
+| U1 | 1 | High-side current-sense amplifier (10 µMAX ® ) Maxim MAX9922EUB+ |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX9922/3 Evaluation Kit+ |
 
 1
 
@@ -55,12 +55,12 @@ The MAX9922 EV kit comes assembled with the MAX9922 IC with adjustable gain, but
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| IRC, Inc.                              | 361-992-7900 | www.irctt.com               |
-| Keystone Electronics Corp.             | 209-796-2032 | www.keyelco.com             |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
+| Keystone Electronics Corp. | 209-796-2032 | www.keyelco.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9922 when contacting these component suppliers.
 
@@ -109,26 +109,26 @@ The MAX9922 EV kit features 2-pin jumper JU1 to control  the  logic  shutdown in
 
 ## Table 1. Jumper JU1 Function ( SHDN )
 
-| SHUNT POSITION   | SHDN PIN                                    | MODE             |
-|------------------|---------------------------------------------|------------------|
-| Installed        | Connected to GND                            | Shutdown mode    |
-| Not installed*   | Connected to VDD through pullup resistor R4 | Normal operation |
+| SHUNT POSITION | SHDN PIN | MODE |
+| - | - | - |
+| Installed | Connected to GND | Shutdown mode |
+| Not installed* | Connected to VDD through pullup resistor R4 | Normal operation |
 
 <!-- image -->
 
 Table 2. Jumper JU2 Function (REF)
 
-| SHUNT POSITION   | REF PIN          | OPERATION      |
-|------------------|------------------|----------------|
-| Installed        | Connected to GND | Unidirectional |
-| Not installed*   | Set to V DD /2   | Bidirectional  |
+| SHUNT POSITION | REF PIN | OPERATION |
+| - | - | - |
+| Installed | Connected to GND | Unidirectional |
+| Not installed* | Set to V DD /2 | Bidirectional |
 
 Table 3. Jumper JU3 Function (RSB)
 
-| SHUNT POSITION   | RSB PIN              | HIGH SIDE   |
-|------------------|----------------------|-------------|
-| 1-2*             | Connected to VSOURCE | VSOURCE     |
-| 2-3              | Connected to LOAD    | LOAD        |
+| SHUNT POSITION | RSB PIN | HIGH SIDE |
+| - | - | - |
+| 1-2* | Connected to VSOURCE | VSOURCE |
+| 2-3 | Connected to LOAD | LOAD |
 
 ## External Reference
 

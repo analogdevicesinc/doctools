@@ -13,25 +13,25 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## MAX4455EVSYS Component List
 
-| PART         |   QTY | DESCRIPTION                 |
-|--------------|-------|-----------------------------|
-| MAX4455EVKIT |     1 | 8-channel on-screen display |
-| MAX4358EVKIT |     1 | 32 × 16 crosspoint switch   |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX4455EVKIT | 1 | 8-channel on-screen display |
+| MAX4358EVKIT | 1 | 32 × 16 crosspoint switch |
 
-| DESIGNATION                              |   QTY | DESCRIPTION                                                  |
-|------------------------------------------|-------|--------------------------------------------------------------|
-| C1-C17, C19, C21, C22, C24-C29, C31, C48 |    28 | 0.1µF ±10%, 10V ceramic capacitors (0402)                    |
-| C18, C23, C30, C57                       |     4 | 100µF ±20%, 6.3V ceramic capacitors (2220) TDK C575X5R0J107M |
-| C20                                      |     1 | 0.01µF ceramic capacitor (1206)                              |
-| C32, C35, C36, C39, C40, C43, C44, C47   |     8 | 470pF ±10%, 50V ceramic capacitors (0402)                    |
-| C33, C34, C37, C38, C41, C42, C45, C46   |     8 | 0.047µF ±10%, 10V ceramic capacitors (0402)                  |
-| C49-C56                                  |     0 | Leave open                                                   |
-| J5                                       |     1 | 2 × 25 right-angle header                                    |
-| J6                                       |     1 | 2 × 13 right-angle header                                    |
-| JU1-JU8                                  |     0 | Leave open                                                   |
-| JU9                                      |     1 | 2-pin jumper                                                 |
-| JU9                                      |     1 | Shunt                                                        |
-| R1                                       |     1 | 10k Ω ±1% resistor (1/4W axial leaded)                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C17, C19, C21, C22, C24-C29, C31, C48 | 28 | 0.1µF ±10%, 10V ceramic capacitors (0402) |
+| C18, C23, C30, C57 | 4 | 100µF ±20%, 6.3V ceramic capacitors (2220) TDK C575X5R0J107M |
+| C20 | 1 | 0.01µF ceramic capacitor (1206) |
+| C32, C35, C36, C39, C40, C43, C44, C47 | 8 | 470pF ±10%, 50V ceramic capacitors (0402) |
+| C33, C34, C37, C38, C41, C42, C45, C46 | 8 | 0.047µF ±10%, 10V ceramic capacitors (0402) |
+| C49-C56 | 0 | Leave open |
+| J5 | 1 | 2 × 25 right-angle header |
+| J6 | 1 | 2 × 13 right-angle header |
+| JU1-JU8 | 0 | Leave open |
+| JU9 | 1 | 2-pin jumper |
+| JU9 | 1 | Shunt |
+| R1 | 1 | 10k Ω ±1% resistor (1/4W axial leaded) |
 
 ## MAXIM
 
@@ -45,30 +45,30 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | DESCRIPTION                             |
-|--------------|--------------|-----------------------------------------|
-| MAX4455EVSYS | 0°C to +70°C | Complete system                         |
+| PART | TEMP RANGE | DESCRIPTION |
+| - | - | - |
+| MAX4455EVSYS | 0°C to +70°C | Complete system |
 | MAX4455EVKIT | 0°C to +70°C | Requires user-supplied fast mux switch* |
 
 ## EV Kit Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                                                                |
-|----------------|-------|----------------------------------------------------------------------------------------------------------------------------|
-| R2-R9          |     8 | 75 Ω ±1% SMT resistors (0402)                                                                                              |
-| R10-R17        |     8 | 430 Ω ±5% SMT resistors (0402)                                                                                             |
-| TB1            |     2 | 6-position terminal blocks                                                                                                 |
-| U1             |     1 | MAX4455ECQ                                                                                                                 |
-| U2             |     1 | Dynamic RAM Micron MT48LC1M16A1TG-7S                                                                                       |
-| U3             |     1 | MAX8867EUK33                                                                                                               |
-| U4             |     1 | Full-size crystal oscillator ICM International Crystal Manufacturing Corp., Inc. Catalog IT1100FSS, custom 40.5MHz, 3.3VDC |
-| U4, Y1         |     8 | Socket pins                                                                                                                |
-| VSYNC0- VSYNC7 |     8 | BNC female jacks                                                                                                           |
-| Y1             |     0 | Leave open                                                                                                                 |
-| None           |     1 | PC board                                                                                                                   |
-| None           |     1 | MAX4455 EV kit software CD-ROM                                                                                             |
-| None           |     1 | MAX4455 data sheet                                                                                                         |
-| None           |     1 | MAX4455 EV kit data sheet                                                                                                  |
-| None           |     1 | DB25 IDC plug connector with 6ft ribbon cable D i g i - Key M 7P X G- 2S O6J or eq ui val ent                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2-R9 | 8 | 75 Ω ±1% SMT resistors (0402) |
+| R10-R17 | 8 | 430 Ω ±5% SMT resistors (0402) |
+| TB1 | 2 | 6-position terminal blocks |
+| U1 | 1 | MAX4455ECQ |
+| U2 | 1 | Dynamic RAM Micron MT48LC1M16A1TG-7S |
+| U3 | 1 | MAX8867EUK33 |
+| U4 | 1 | Full-size crystal oscillator ICM International Crystal Manufacturing Corp., Inc. Catalog IT1100FSS, custom 40.5MHz, 3.3VDC |
+| U4, Y1 | 8 | Socket pins |
+| VSYNC0- VSYNC7 | 8 | BNC female jacks |
+| Y1 | 0 | Leave open |
+| None | 1 | PC board |
+| None | 1 | MAX4455 EV kit software CD-ROM |
+| None | 1 | MAX4455 data sheet |
+| None | 1 | MAX4455 EV kit data sheet |
+| None | 1 | DB25 IDC plug connector with 6ft ribbon cable D i g i - Key M 7P X G- 2S O6J or eq ui val ent |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -109,20 +109,20 @@ Before you begin, the following equipment is needed:
 
 ## Table 1. MAX4455 EV System Power Connections
 
-| MAX4455 TB1 TERMINAL   | REQUIRED POWER SUPPLY                                      |
-|------------------------|------------------------------------------------------------|
-| +3.3V                  | Leave unconnected. Supplied by on- board linear regulator. |
-| DGND                   | Digital ground return.                                     |
-| VKEY                   | OSDFILL power. Connect to +5V supply.                      |
-| AGND                   | Analog ground return.                                      |
-| VCC                    | Main power. Connect to +5V supply.                         |
-| VH1                    | Host power. Connect to +5V supply.                         |
-| MAX4358 TB1 TERMINAL   | REQUIRED POWER SUPPLY                                      |
-| VCC                    | Connect to +5V supply.                                     |
-| AGND                   | Analog ground return.                                      |
-| VEE                    | Connect to -5V supply.                                     |
-| DGND                   | Digital ground return.                                     |
-| VDD                    | Connect to +5V supply.                                     |
+| MAX4455 TB1 TERMINAL | REQUIRED POWER SUPPLY |
+| - | - |
+| +3.3V | Leave unconnected. Supplied by on- board linear regulator. |
+| DGND | Digital ground return. |
+| VKEY | OSDFILL power. Connect to +5V supply. |
+| AGND | Analog ground return. |
+| VCC | Main power. Connect to +5V supply. |
+| VH1 | Host power. Connect to +5V supply. |
+| MAX4358 TB1 TERMINAL | REQUIRED POWER SUPPLY |
+| VCC | Connect to +5V supply. |
+| AGND | Analog ground return. |
+| VEE | Connect to -5V supply. |
+| DGND | Digital ground return. |
+| VDD | Connect to +5V supply. |
 
 ## Detailed Description of Software
 
@@ -278,18 +278,18 @@ Figure 4. MAX4455 Multiple Channel Write-Expert Mode
 
 <!-- image -->
 
-| BUTTON   | FUNCTION                                                                        |
-|----------|---------------------------------------------------------------------------------|
-|          | Load bitmap file into on-screen display memory                                  |
-|          | Save on-screen display memory to a bitmap file                                  |
-|          | Decrease vertical offset, moving the on-screen display overlay up               |
-|          | Increase vertical offset, moving the on-screen display overlay down             |
-|          | Decrease horizontal offset, moving the on-screen display overlay to the left    |
-|          | Increase horizontal offset, moving the on-screen display overlay to the right   |
-|          | Inhibit the fill video insertion. Pass video signals with no on-screen display. |
-|          | Toggle Expert Mode on and off, enabling direct access to the MAX4455 registers  |
-|          | Erase the on-screen display memory                                              |
-|          | Display the help file                                                           |
+| BUTTON | FUNCTION |
+| - | - |
+|  | Load bitmap file into on-screen display memory |
+|  | Save on-screen display memory to a bitmap file |
+|  | Decrease vertical offset, moving the on-screen display overlay up |
+|  | Increase vertical offset, moving the on-screen display overlay down |
+|  | Decrease horizontal offset, moving the on-screen display overlay to the left |
+|  | Increase horizontal offset, moving the on-screen display overlay to the right |
+|  | Inhibit the fill video insertion. Pass video signals with no on-screen display. |
+|  | Toggle Expert Mode on and off, enabling direct access to the MAX4455 registers |
+|  | Erase the on-screen display memory |
+|  | Display the help file |
 
 ## Table 4. Shared Memory Tool Buttons
 
@@ -305,14 +305,14 @@ Figure 4. MAX4455 Multiple Channel Write-Expert Mode
 
 <!-- image -->
 
-| BUTTON   | FUNCTION                                                                                                                    |
-|----------|-----------------------------------------------------------------------------------------------------------------------------|
-|          | Define the top and bottom of the shared memory band by dragging the mouse across the opposite corners of the desired region |
-|          | Select channel 0 or 1 as the source of the shared memory                                                                    |
-|          | Select channel 2 or 3 as the source of the shared memory                                                                    |
-|          | Select channel 4 or 5 as the source of the shared memory                                                                    |
-|          | Select channel 6 or 7 as the source of the shared memory                                                                    |
-|          | Disable shared memory                                                                                                       |
+| BUTTON | FUNCTION |
+| - | - |
+|  | Define the top and bottom of the shared memory band by dragging the mouse across the opposite corners of the desired region |
+|  | Select channel 0 or 1 as the source of the shared memory |
+|  | Select channel 2 or 3 as the source of the shared memory |
+|  | Select channel 4 or 5 as the source of the shared memory |
+|  | Select channel 6 or 7 as the source of the shared memory |
+|  | Disable shared memory |
 
 ## Table 3. Drawing Tool Buttons
 
@@ -336,18 +336,18 @@ Figure 4. MAX4455 Multiple Channel Write-Expert Mode
 
 <!-- image -->
 
-| BUTTON   | FUNCTION                                                                                                                                                             |
-|----------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|          | Read the luma fill value stored at the selected line and column                                                                                                      |
-|          | Freehand drawing single-pixel points by dragging the mouse                                                                                                           |
-|          | Freehand drawing whole quad-pixel groups by dragging the mouse                                                                                                       |
-|          | Draw an open rectangle by dragging the mouse across the opposite corners of the desired region                                                                       |
-|          | Draw a rectangle filled with the selected luminance value by dragging the mouse across the opposite corners of the desired region                                    |
-|          | Draw a rectangle filled with horizontal bars of varying luminance by dragging the mouse across the opposite corners of the desired region                            |
-|          | Draw a rectangle filled with vertical bars of varying luminance by dragging the mouse across the opposite corners of the desired region                              |
-|          | Place text where the mouse was clicked. This button runs the character generator dialog box to select font and insert text.                                          |
-|          | Load a bitmap file into the on-screen display memory. The upper-left corner of the bitmap is placed where the mouse was clicked.                                     |
-|          | Read a p or ti on of the on- scr een d i sp l ay m em or y i nto the host b y d r ag g i ng the m ouse acr oss the op p osi te cor ner s of the d esi r ed r eg i on |
+| BUTTON | FUNCTION |
+| - | - |
+|  | Read the luma fill value stored at the selected line and column |
+|  | Freehand drawing single-pixel points by dragging the mouse |
+|  | Freehand drawing whole quad-pixel groups by dragging the mouse |
+|  | Draw an open rectangle by dragging the mouse across the opposite corners of the desired region |
+|  | Draw a rectangle filled with the selected luminance value by dragging the mouse across the opposite corners of the desired region |
+|  | Draw a rectangle filled with horizontal bars of varying luminance by dragging the mouse across the opposite corners of the desired region |
+|  | Draw a rectangle filled with vertical bars of varying luminance by dragging the mouse across the opposite corners of the desired region |
+|  | Place text where the mouse was clicked. This button runs the character generator dialog box to select font and insert text. |
+|  | Load a bitmap file into the on-screen display memory. The upper-left corner of the bitmap is placed where the mouse was clicked. |
+|  | Read a p or ti on of the on- scr een d i sp l ay m em or y i nto the host b y d r ag g i ng the m ouse acr oss the op p osi te cor ner s of the d esi r ed r eg i on |
 
 ## Table 5. Time Stamp Buttons
 
@@ -359,12 +359,12 @@ Figure 4. MAX4455 Multiple Channel Write-Expert Mode
 
 <!-- image -->
 
-| BUTTON   | FUNCTION                                         |
-|----------|--------------------------------------------------|
-|          | Place the time stamp where the mouse was clicked |
-|          | Enable or disable the time stamp                 |
-|          | Enable or disable the date stamp                 |
-|          | Select the font to use for the time/date stamp   |
+| BUTTON | FUNCTION |
+| - | - |
+|  | Place the time stamp where the mouse was clicked |
+|  | Enable or disable the time stamp |
+|  | Enable or disable the date stamp |
+|  | Select the font to use for the time/date stamp |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -374,16 +374,16 @@ Figure 4. MAX4455 Multiple Channel Write-Expert Mode
 
 Table 6. Multiple Write Buttons
 
-| BUTTON   | FUNCTION                                                   |
-|----------|------------------------------------------------------------|
-|          | Enable or disable channel 0 when writing                   |
-|          | Enable or disable channel 1 when writing                   |
-|          | Enable or disable channel 2 when writing multiple channels |
-|          | Enable or disable channel 3 when writing multiple channels |
-|          | Enable or disable channel 4 when writing multiple channels |
-|          | Enable or disable channel 5 when writing multiple channels |
-|          | Enable or disable channel 6 when writing                   |
-|          | Enable or disable channel 7 when writing multiple channels |
+| BUTTON | FUNCTION |
+| - | - |
+|  | Enable or disable channel 0 when writing |
+|  | Enable or disable channel 1 when writing |
+|  | Enable or disable channel 2 when writing multiple channels |
+|  | Enable or disable channel 3 when writing multiple channels |
+|  | Enable or disable channel 4 when writing multiple channels |
+|  | Enable or disable channel 5 when writing multiple channels |
+|  | Enable or disable channel 6 when writing |
+|  | Enable or disable channel 7 when writing multiple channels |
 
 <!-- image -->
 
@@ -403,17 +403,17 @@ Table 6. Multiple Write Buttons
 
 Table 8. Luma (Brightness) Buttons
 
-| BUTTON   | LUMA FILL VALUE       |   MAX4455 QUAD-PIXEL LUMA NYBBLE |
-|----------|-----------------------|----------------------------------|
-|          | Transparent (no fill) |                                0 |
-|          | Insert 7 IRE fill     |                                1 |
-|          | Insert 14 IRE fill    |                                2 |
-|          | Insert 21 IRE fill    |                                3 |
-|          | Insert 27 IRE fill    |                                4 |
-|          | Insert 34 IRE fill    |                                5 |
-|          | Insert 41 IRE fill    |                                6 |
-|          | Insert 47 IRE fill    |                                7 |
-|          | Insert 54 IRE fill    |                                8 |
+| BUTTON | LUMA FILL VALUE | MAX4455 QUAD-PIXEL LUMA NYBBLE |
+| - | - | - |
+|  | Transparent (no fill) | 0 |
+|  | Insert 7 IRE fill | 1 |
+|  | Insert 14 IRE fill | 2 |
+|  | Insert 21 IRE fill | 3 |
+|  | Insert 27 IRE fill | 4 |
+|  | Insert 34 IRE fill | 5 |
+|  | Insert 41 IRE fill | 6 |
+|  | Insert 47 IRE fill | 7 |
+|  | Insert 54 IRE fill | 8 |
 
 Table 7. Window View Buttons
 
@@ -427,19 +427,19 @@ Table 7. Window View Buttons
 
 <!-- image -->
 
-| BUTTON   | FUNCTION                                  |
-|----------|-------------------------------------------|
-|          | View multiple-write window (main window)  |
-|          | View the channel 0 window                 |
-|          | View the channel 1 window                 |
-|          | View the channel 2 window                 |
-|          | View the channel 3 window                 |
-|          | View the channel 4 window                 |
-|          | View the channel 5 window                 |
-|          | View the channel 6 window                 |
-|          | View the channel 7 window                 |
-|          | View the MAX4358 crosspoint switch window |
-|          | View the parallel port diagnostics window |
+| BUTTON | FUNCTION |
+| - | - |
+|  | View multiple-write window (main window) |
+|  | View the channel 0 window |
+|  | View the channel 1 window |
+|  | View the channel 2 window |
+|  | View the channel 3 window |
+|  | View the channel 4 window |
+|  | View the channel 5 window |
+|  | View the channel 6 window |
+|  | View the channel 7 window |
+|  | View the MAX4358 crosspoint switch window |
+|  | View the parallel port diagnostics window |
 
 Table 8. Luma (Brightness) Buttons (continued)
 
@@ -449,15 +449,15 @@ Table 8. Luma (Brightness) Buttons (continued)
 
 <!-- image -->
 
-| BUTTON   | LUMA FILL VALUE     |   MAX4455 QUAD-PIXEL LUMA NYBBLE |
-|----------|---------------------|----------------------------------|
-|          | Insert 60 IRE fill  |                                9 |
-|          | Insert 67 IRE fill  |                               10 |
-|          | Insert 74 IRE fill  |                               11 |
-|          | Insert 80 IRE fill  |                               12 |
-|          | Insert 87 IRE fill  |                               13 |
-|          | Insert 94 IRE fill  |                               14 |
-|          | Insert 100 IRE fill |                               15 |
+| BUTTON | LUMA FILL VALUE | MAX4455 QUAD-PIXEL LUMA NYBBLE |
+| - | - | - |
+|  | Insert 60 IRE fill | 9 |
+|  | Insert 67 IRE fill | 10 |
+|  | Insert 74 IRE fill | 11 |
+|  | Insert 80 IRE fill | 12 |
+|  | Insert 87 IRE fill | 13 |
+|  | Insert 94 IRE fill | 14 |
+|  | Insert 100 IRE fill | 15 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -483,13 +483,13 @@ When used with PAL or SECAM video systems, use the vertical offset ( ) to positi
 
 The single-channel screen includes the drawing tools, plus shared memory, vertical and horizontal offset, reading on-screen display memory, and display inhibit. Due to the severely limited bandwidth of the parallel port, the MAX4455 EV kit software time-stamp function is  not  offered  for  the  multiple-write  screen  (see  the Using the Time Stamp section).
 
-| BUTTON   | FUNCTION                                                                           |
-|----------|------------------------------------------------------------------------------------|
-|          | Route MAX4358 inputs 0-15 to outputs 0-15                                          |
-|          | Inhibit all video outputs                                                          |
-|          | Set all MAX4358 outputs to unity gain                                              |
-|          | Set all MAX4358 outputs to a gain of 2V/V                                          |
-|          | Toggle Expert Mode on and off, enabling access to all 32 inputs and all 16 outputs |
+| BUTTON | FUNCTION |
+| - | - |
+|  | Route MAX4358 inputs 0-15 to outputs 0-15 |
+|  | Inhibit all video outputs |
+|  | Set all MAX4358 outputs to unity gain |
+|  | Set all MAX4358 outputs to a gain of 2V/V |
+|  | Toggle Expert Mode on and off, enabling access to all 32 inputs and all 16 outputs |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -513,13 +513,13 @@ Figure 6. MAX4455 Character Generator
 
 <!-- image -->
 
-| BUTTON                                               | FUNCTION                         |
-|------------------------------------------------------|----------------------------------|
-| Choose which text                                    | windows font to use when drawing |
-| Write white text (100 IRE) on a black background     |                                  |
-| Write light gray text (74 IRE) on a black background |                                  |
-| Write dark gray text (47 IRE) on a black background  |                                  |
-| Write black text (0 IRE) on a white (100 background  | IRE)                             |
+| BUTTON | FUNCTION |
+| - | - |
+| Choose which text | windows font to use when drawing |
+| Write white text (100 IRE) on a black background |  |
+| Write light gray text (74 IRE) on a black background |  |
+| Write dark gray text (47 IRE) on a black background |  |
+| Write black text (0 IRE) on a white (100 background | IRE) |
 
 ## Writing Multiple Channels
 

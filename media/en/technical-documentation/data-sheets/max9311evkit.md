@@ -7,22 +7,22 @@ The MAX9311 EV kit can also be used to evaluate the MAX9312, MAX9313, and MAX931
 
 ## Component List
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                                                     |
-|-------------------------------|-------|---------------------------------------------------------------------------------|
-| C1, C7                        |     2 | 10µF, 10V tantalum capacitors (B case) AVX TAJB106K010R Sprague 293D106X9016B2T |
-| C2, C6, C9, C11, C12, C14     |     6 | 0.1µF ceramic capacitors (0603)                                                 |
-| C3, C4, C5, C8, C10, C13, C15 |     7 | 0.01µF ceramic capacitors (0603)                                                |
-| R1-R9, R30-R34                |    14 | 100 Ω ± 1% 1/8W resistors (1206)                                                |
-| R10-R29                       |    20 | 49.9 Ω ± 1% 1/16W resistors (0603)                                              |
-| J1-J26                        |    26 | SMA connectors (PC edge mount) EFJohnson 142-0701-801                           |
-| U1                            |     1 | MAX9311 (32 LQFP) (no exposed paddle)                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C7 | 2 | 10µF, 10V tantalum capacitors (B case) AVX TAJB106K010R Sprague 293D106X9016B2T |
+| C2, C6, C9, C11, C12, C14 | 6 | 0.1µF ceramic capacitors (0603) |
+| C3, C4, C5, C8, C10, C13, C15 | 7 | 0.01µF ceramic capacitors (0603) |
+| R1-R9, R30-R34 | 14 | 100 Ω ± 1% 1/8W resistors (1206) |
+| R10-R29 | 20 | 49.9 Ω ± 1% 1/16W resistors (0603) |
+| J1-J26 | 26 | SMA connectors (PC edge mount) EFJohnson 142-0701-801 |
+| U1 | 1 | MAX9311 (32 LQFP) (no exposed paddle) |
 
 ## Component Suppliers
 
-| SUPPLIER        | PHONE        | FAX          | WEBSITE         |
-|-----------------|--------------|--------------|-----------------|
-| AVX             | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
-| Sprague- Vishay | 402-563-6866 | 402-563-6296 | www.vishay.com  |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Sprague- Vishay | 402-563-6866 | 402-563-6296 | www.vishay.com |
 
 Note: When contacting suppliers, please indicate that you are using the MAX9311-MAX9314.
 
@@ -45,9 +45,9 @@ VCC - VEE = 2.25V - 3.8V
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX9311EVKIT | 0°C to +70°C  | 32 LQFP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX9311EVKIT | 0°C to +70°C | 32 LQFP |
 
 ## Quick Start
 

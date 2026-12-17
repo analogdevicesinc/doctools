@@ -17,19 +17,19 @@ The EV kit comes with the MAX6616AEG installed.
 
 ## MAX6616 EV Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                      |
-|---------------|-------|------------------------------------------------------------------|
-| C1-C6         |     6 | 0.1µF ±15%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
-| C7            |     1 | 10µF ±15%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A106K  |
-| J1, J2        |     2 | 3-pin headers, 0.1in pitch, vertical, friction lock              |
-| J3            |     1 | 20-pin, 2 x 10, right-angle female receptacle                    |
-| J4, JU2       |     2 | 3-pin single-row headers                                         |
-| J5, J6, JU4   |     3 | 2-pin single-row headers                                         |
-| J7            |     1 | 10-pin double-row header (2 x 5)                                 |
-| JU1           |     1 | 6-pin double-row header (2 x 3)                                  |
-| JU3           |     0 | Not installed                                                    |
-| N1, N2        |     2 | n-channel 1.25W, 2.5V MOSFETs (SOT23) Vishay Si2302ADS           |
-| R1-R4         |     4 | 4.7k Ω ±5% resistors (0603)                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C6 | 6 | 0.1µF ±15%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C7 | 1 | 10µF ±15%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A106K |
+| J1, J2 | 2 | 3-pin headers, 0.1in pitch, vertical, friction lock |
+| J3 | 1 | 20-pin, 2 x 10, right-angle female receptacle |
+| J4, JU2 | 2 | 3-pin single-row headers |
+| J5, J6, JU4 | 3 | 2-pin single-row headers |
+| J7 | 1 | 10-pin double-row header (2 x 5) |
+| JU1 | 1 | 6-pin double-row header (2 x 3) |
+| JU3 | 0 | Not installed |
+| N1, N2 | 2 | n-channel 1.25W, 2.5V MOSFETs (SOT23) Vishay Si2302ADS |
+| R1-R4 | 4 | 4.7k Ω ±5% resistors (0603) |
 
 Windows is a registered trademark of Microsoft Corp. SMBus is a trademark of the Intel Corporation.
 
@@ -50,10 +50,10 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE      | INTERFACE                  |
-|----------------|-----------|----------------------------|
-| MAX6616EVKIT   | EV kit    | User-supplied I 2 C master |
-| MAX6616EVCMODU | EV system | Windows software           |
+| PART | TYPE | INTERFACE |
+| - | - | - |
+| MAX6616EVKIT | EV kit | User-supplied I 2 C master |
+| MAX6616EVCMODU | EV system | Windows software |
 
 Note: The MAX6616 EV kit software is included with the MAX6616 EV kit but is designed for use with the complete EV system. The EV system includes both the Maxim command module and the EV kit. If the Windows software will not be used, the EV kit board can be purchased without the Maxim command module.
 
@@ -65,44 +65,44 @@ Note: The MAX6616 EV kit software is included with the MAX6616 EV kit but is des
 
 ## MAX6616 EV Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                      |
-|---------------|-------|----------------------------------|
-| R5, R6        |     2 | 1.6k Ω ±1% resistors (0603)      |
-| R7            |     1 | Thermistor BetaTHERM 10K3A1      |
-| R8            |     1 | 10k Ω ±1% resistor (0603)        |
-| R9-R16        |     8 | 10k Ω ±5% resistors (0603)       |
-| R17, R18      |     0 | Not installed                    |
-| TP1           |     0 | Not installed                    |
-| U1            |     1 | MAX6616AEG (24-pin QSOP)         |
-| -             |     2 | Shunts                           |
-| -             |     1 | MAX6616 EV kit PC board          |
-| -             |     1 | MAX6616 EV kit software (CD-ROM) |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R5, R6 | 2 | 1.6k Ω ±1% resistors (0603) |
+| R7 | 1 | Thermistor BetaTHERM 10K3A1 |
+| R8 | 1 | 10k Ω ±1% resistor (0603) |
+| R9-R16 | 8 | 10k Ω ±5% resistors (0603) |
+| R17, R18 | 0 | Not installed |
+| TP1 | 0 | Not installed |
+| U1 | 1 | MAX6616AEG (24-pin QSOP) |
+| - | 2 | Shunts |
+| - | 1 | MAX6616 EV kit PC board |
+| - | 1 | MAX6616 EV kit software (CD-ROM) |
 
 ## MAX6616 EV System
 
-| PART         |   QTY | DESCRIPTION            |
-|--------------|-------|------------------------|
-| MAX6616EVKIT |     1 | MAX6616 EV kit         |
-| CMODUSB      |     1 | CMODUSB command module |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX6616EVKIT | 1 | MAX6616 EV kit |
+| CMODUSB | 1 | CMODUSB command module |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| TDK        | 847-803-6100 | www.component.tdk.com |
-| Vishay     | 408-988-8000 | www.vishay.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| Vishay | 408-988-8000 | www.vishay.com |
 
 Note: Indicate you are using the MAX6616 when contacting these component suppliers.
 
 ## MAX6616 EV Kit Files
 
-| FILE         | DESCRIPTION                                |
-|--------------|--------------------------------------------|
-| INSTALL.EXE  | Installs the EV kit files on your computer |
-| MAX6616.EXE  | Application program                        |
-| HELPFILE.HTM | Help file                                  |
-| FTD2XX.INF   | USB device driver file                     |
-| UNINST.INI   | Uninstalls the EV kit software             |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX6616.EXE | Application program |
+| HELPFILE.HTM | Help file |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
 
 ## Quick Start
 
@@ -247,17 +247,17 @@ With two SMBus/I 2 C slave address select pins, ADD1 and ADD0, the MAX6616's dev
 
 ## Table 1. SMBus/I 2 C Slave Address
 
-| JUMPER   | SHUNT POSITION   | ADDRESS   |
-|----------|------------------|-----------|
-| JU1      | 1-3, 2-4         | 1001 110  |
-| JU1      | 2-4              | 1001 101  |
-| JU1      | 3-5, 2-4         | 1001 100  |
-| JU1      | 1-3              | 0101 011  |
-| JU1      | Open*            | 0101 010  |
-| JU1      | 3-5              | 0101 001  |
-| JU1      | 1-3, 4-6         | 0011 010  |
-| JU1      | 4-6              | 0011 001  |
-| JU1      | 3-5, 4-6         | 0011 000  |
+| JUMPER | SHUNT POSITION | ADDRESS |
+| - | - | - |
+| JU1 | 1-3, 2-4 | 1001 110 |
+| JU1 | 2-4 | 1001 101 |
+| JU1 | 3-5, 2-4 | 1001 100 |
+| JU1 | 1-3 | 0101 011 |
+| JU1 | Open* | 0101 010 |
+| JU1 | 3-5 | 0101 001 |
+| JU1 | 1-3, 4-6 | 0011 010 |
+| JU1 | 4-6 | 0011 001 |
+| JU1 | 3-5, 4-6 | 0011 000 |
 
 The MAX6616 has six GPIO ports. GPIO0 has a POR control pin named PRESET. This feature allows the GPIO0 default state POR to be controlled using jumper JU2 as shown in Table 2.
 
@@ -265,10 +265,10 @@ SPI is a trademark of Motorola, Inc.
 
 ## Table 2. GPIO0 POR State
 
-| JUMPER   | SHUNT POSITION   | GPIO0 POR STATE   |
-|----------|------------------|-------------------|
-| JU2      | 1-2*             | HIGH              |
-| JU2      | 2-3              | LOW               |
+| JUMPER | SHUNT POSITION | GPIO0 POR STATE |
+| - | - | - |
+| JU2 | 1-2* | HIGH |
+| JU2 | 2-3 | LOW |
 
 * Default configuration.
 
@@ -276,26 +276,26 @@ For user convenience, the MAX6616 EV kit brings out all  six  GPIO  pins  as  we
 
 ## Table 3. J7 Pin Description
 
-|   PIN NUMBER | PIN NAME   |
-|--------------|------------|
-|            1 | GPIO0      |
-|            2 | GPIO1      |
-|            3 | GPIO2      |
-|            4 | GPIO3      |
-|            5 | GPIO4      |
-|            6 | GPIO5      |
-|            7 | OT         |
-|            8 | FAN_FAIL   |
-|            9 | GND        |
-|           10 | GND        |
+| PIN NUMBER | PIN NAME |
+| - | - |
+| 1 | GPIO0 |
+| 2 | GPIO1 |
+| 3 | GPIO2 |
+| 4 | GPIO3 |
+| 5 | GPIO4 |
+| 6 | GPIO5 |
+| 7 | OT |
+| 8 | FAN_FAIL |
+| 9 | GND |
+| 10 | GND |
 
 The  MAX6616  can  be  powered  by  either  the CMODUSB or an external power supply. The power source is selected using the shunt on jumper JU4 as shown in Table 4.
 
 ## Table 4. Power-Supply Selection
 
-| JUMPER   | SHUNT POSITION   | POWER-SUPPLY SOURCE                              |
-|----------|------------------|--------------------------------------------------|
-| JU4      | 1-2* Open        | Powered by CMODUSB module Dedicate power supply, |
+| JUMPER | SHUNT POSITION | POWER-SUPPLY SOURCE |
+| - | - | - |
+| JU4 | 1-2* Open | Powered by CMODUSB module Dedicate power supply, |
 
 JU3 is an uninstalled jumper that connects VCC and VDD. By default, the two pins of JU3 are connected together with a trace on the circuit board. If desired, the trace may be cut, thus separating VCC and VDD. This allows, for example, connecting the pullups to a voltage other than VCC or measuring the supply current of the board.
 

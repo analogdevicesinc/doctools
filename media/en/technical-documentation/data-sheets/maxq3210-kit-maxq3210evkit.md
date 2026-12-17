@@ -13,8 +13,8 @@ The MAXQ3210 evaluation kit (EV kit) is a proven platform to conveniently evalua
 
 ## Ordering Information
 
-| PART         | DESCRIPTION                 |
-|--------------|-----------------------------|
+| PART | DESCRIPTION |
+| - | - |
 | MAXQ3210-KIT | Evaluation Kit for MAXQ3210 |
 
 MAXQ is a registered trademark of Maxim Integrated Products, Inc.
@@ -53,37 +53,37 @@ Figure 1. MAXQ3210 Evaluation Kit Setup
 
 Figure 2. Serial-to-JTAG Interface
 
-| DESIGNATION   |   QTY | DESCRIPTION                           | SUPPLIER/ PART NUMBER   |
-|---------------|-------|---------------------------------------|-------------------------|
-| C1, C2, C3    |     3 | 10µF, 20V tantalum capacitors         | Panasonic ECS-T1DX106R  |
-| C4            |     1 | Empty capacitor footprint (0805)      | -                       |
-| C5, C6        |     2 | 22pF ±10%, 10V capacitors (0805)      | Generic                 |
-| C7, C8        |     2 | 100nF ±10%, 10V capacitors (0805)     | Generic                 |
-| C9            |     1 | 2nF, 10V capacitor (0805)             | Generic                 |
-| D1, D2, D3    |     3 | Red surface-mount LEDs                | Dialight 597-3001-1xx   |
-| JU1, JU3-JU13 |    12 | 2-pin NO (1 x 2, 0.1') jumpers        | 3M 929834-02-02         |
-| JU2           |     1 | 3-pin NO (1 x 3, 0.1', 2 of 3) jumper | 3M 929834-02-03         |
-| J1            |     1 | 9V battery clip                       | Keystone 1294           |
-| J2            |     1 | DC power jack (2mm)                   | CUI Inc. PJ-002A        |
-| J3            |     1 | 2 x 5, 0.100' spaced header           | 3M 929836-02-05         |
-| J4            |     1 | 2 x 20, 0.100' spaced header          | 3M 929836-02-20         |
+| DESIGNATION | QTY | DESCRIPTION | SUPPLIER/ PART NUMBER |
+| - | - | - | - |
+| C1, C2, C3 | 3 | 10µF, 20V tantalum capacitors | Panasonic ECS-T1DX106R |
+| C4 | 1 | Empty capacitor footprint (0805) | - |
+| C5, C6 | 2 | 22pF ±10%, 10V capacitors (0805) | Generic |
+| C7, C8 | 2 | 100nF ±10%, 10V capacitors (0805) | Generic |
+| C9 | 1 | 2nF, 10V capacitor (0805) | Generic |
+| D1, D2, D3 | 3 | Red surface-mount LEDs | Dialight 597-3001-1xx |
+| JU1, JU3-JU13 | 12 | 2-pin NO (1 x 2, 0.1') jumpers | 3M 929834-02-02 |
+| JU2 | 1 | 3-pin NO (1 x 3, 0.1', 2 of 3) jumper | 3M 929834-02-03 |
+| J1 | 1 | 9V battery clip | Keystone 1294 |
+| J2 | 1 | DC power jack (2mm) | CUI Inc. PJ-002A |
+| J3 | 1 | 2 x 5, 0.100' spaced header | 3M 929836-02-05 |
+| J4 | 1 | 2 x 20, 0.100' spaced header | 3M 929836-02-20 |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                       | SUPPLIER/ PART NUMBER   |
-|---------------|-------|-----------------------------------|-------------------------|
-| PT1           |     1 | Piezoelectric horn (high volume)  | CUI Inc. CEP-1172       |
-| R1            |     1 | 1.2k Ω , 1/8W resistor (0805)     | Generic                 |
-| R2            |     1 | 510 Ω , 1/8W resistor (0805)      | Generic                 |
-| R3            |     1 | Empty resistor footprint (0805)   | -                       |
-| R4, R5        |     2 | 1k Ω , 1/2W resistors (2010)      | Generic                 |
-| R6            |     1 | 68k Ω , 1/8W resistor (0805)      | Generic                 |
-| R7            |     1 | 470k Ω , 1/8W resistor (0805)     | Generic                 |
-| R8, R9, R10   |     3 | 10k Ω , 1/8W resistors (0805)     | Generic                 |
-| R11, R12, R13 |     3 | 1k Ω , 1/8W resistors (0805)      | Generic                 |
-| R14           |     1 | 30k Ω , 1/8W resistor (0805)      | Generic                 |
-| SW1, SW2      |     2 | SPST-NO momentary pushbutton      | Omron B3FS-1000         |
-| TP1, TP2, TP3 |     3 | 1 x 2 (0.100' spaced) test points | 3M 929834-02-02         |
+| DESIGNATION | QTY | DESCRIPTION | SUPPLIER/ PART NUMBER |
+| - | - | - | - |
+| PT1 | 1 | Piezoelectric horn (high volume) | CUI Inc. CEP-1172 |
+| R1 | 1 | 1.2k Ω , 1/8W resistor (0805) | Generic |
+| R2 | 1 | 510 Ω , 1/8W resistor (0805) | Generic |
+| R3 | 1 | Empty resistor footprint (0805) | - |
+| R4, R5 | 2 | 1k Ω , 1/2W resistors (2010) | Generic |
+| R6 | 1 | 68k Ω , 1/8W resistor (0805) | Generic |
+| R7 | 1 | 470k Ω , 1/8W resistor (0805) | Generic |
+| R8, R9, R10 | 3 | 10k Ω , 1/8W resistors (0805) | Generic |
+| R11, R12, R13 | 3 | 1k Ω , 1/8W resistors (0805) | Generic |
+| R14 | 1 | 30k Ω , 1/8W resistor (0805) | Generic |
+| SW1, SW2 | 2 | SPST-NO momentary pushbutton | Omron B3FS-1000 |
+| TP1, TP2, TP3 | 3 | 1 x 2 (0.100' spaced) test points | 3M 929834-02-02 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -93,11 +93,11 @@ Figure 2. Serial-to-JTAG Interface
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                | SUPPLIER/ PART NUMBER       |
-|---------------|-------|--------------------------------------------|-----------------------------|
-| U1            |     1 | MAXQ3210 voltage regulator microcontroller | MAXQ3210-EJX                |
-| U2            |     1 | MAX5160 digital potentiometer              | MAX5160LEUA                 |
-| Y1            |     1 | 3.5795MHz crystal                          | Citizen HC49US3.5795 45MABJ |
+| DESIGNATION | QTY | DESCRIPTION | SUPPLIER/ PART NUMBER |
+| - | - | - | - |
+| U1 | 1 | MAXQ3210 voltage regulator microcontroller | MAXQ3210-EJX |
+| U2 | 1 | MAX5160 digital potentiometer | MAX5160LEUA |
+| Y1 | 1 | 3.5795MHz crystal | Citizen HC49US3.5795 45MABJ |
 
 ## Detailed Description
 
@@ -149,13 +149,13 @@ The power pins for the MAXQ3210 EV kit are connected to the on-board power suppl
 
 ## Table 1. Power-Supply Jumper Settings
 
-| JUMPER   | SETTING                | EFFECT                                                                                                                                                                             |
-|----------|------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | (No jumper)            | REGOUT is not connected to JTAG 5V. (Drive from internal regulator or bench supply.) *                                                                                             |
-| JU1      | Pins 1 and 2 connected | REGOUT is connected to the 5V supply from the JTAG board.                                                                                                                          |
-| JU2      | (No jumper)            | The power supply at J2 is not used.                                                                                                                                                |
-| JU2      | Pins 1 and 2 connected | The J2 power supply (which should be 9V) is connected to the V BAT pin. This configuration should only be used with the J1 battery clip empty.                                     |
-| JU2      | Pins 2 and 3 connected | The J2 power supply (which should be 5V) is connected to the REGOUT pin. When using this configuration, the JU1 jumper must be disconnected and the J1 battery clip must be empty. |
+| JUMPER | SETTING | EFFECT |
+| - | - | - |
+| JU1 | (No jumper) | REGOUT is not connected to JTAG 5V. (Drive from internal regulator or bench supply.) * |
+| JU1 | Pins 1 and 2 connected | REGOUT is connected to the 5V supply from the JTAG board. |
+| JU2 | (No jumper) | The power supply at J2 is not used. |
+| JU2 | Pins 1 and 2 connected | The J2 power supply (which should be 9V) is connected to the V BAT pin. This configuration should only be used with the J1 battery clip empty. |
+| JU2 | Pins 2 and 3 connected | The J2 power supply (which should be 5V) is connected to the REGOUT pin. When using this configuration, the JU1 jumper must be disconnected and the J1 battery clip must be empty. |
 
 ## Additional Hardware Features
 
@@ -169,16 +169,16 @@ Because the XT/ RC bit  in  the  CKCN register is set to 1 (selecting crystal mo
 
 ## Table 2. Other Jumper Settings
 
-| JUMPER        | WHEN OPEN                                          | WHEN CLOSED                                                                                                                                                            |
-|---------------|----------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU3           | No effect.                                         | The RC oscillator circuit may be used to drive the MAXQ3210 clock. To use this feature, Y1 must be empty, and R3 and C4 must be populated with appropriate components. |
-| JU5, JU7, JU8 | The piezoelectric horn is disabled.                | The piezoelectric horn is enabled.                                                                                                                                     |
-| JU4, JU6      | The piezoelectric horn operates at reduced volume. | The piezoelectric horn operates at full volume.                                                                                                                        |
-| JU9           | No effect.                                         | Port pin P0.0 is connected to pin CS of the MAX5160 digital potentiometer.                                                                                             |
-| JU10          | No effect.                                         | Port pin P1.5 is connected to pin INC of the MAX5160 digital potentiometer.                                                                                            |
-| JU11          | No effect.                                         | Port pin P0.5 (comparator input) is connected to the wiper pin of the MAX5160.                                                                                         |
-| JU12          | No effect.                                         | Port pin P1.6 is connected to pin U/ D of the MAX5160 digital potentiometer.                                                                                           |
-| JU13          | No effect.                                         | Port pin P0.7 (LED drive) is connected to the red LED D3.                                                                                                              |
+| JUMPER | WHEN OPEN | WHEN CLOSED |
+| - | - | - |
+| JU3 | No effect. | The RC oscillator circuit may be used to drive the MAXQ3210 clock. To use this feature, Y1 must be empty, and R3 and C4 must be populated with appropriate components. |
+| JU5, JU7, JU8 | The piezoelectric horn is disabled. | The piezoelectric horn is enabled. |
+| JU4, JU6 | The piezoelectric horn operates at reduced volume. | The piezoelectric horn operates at full volume. |
+| JU9 | No effect. | Port pin P0.0 is connected to pin CS of the MAX5160 digital potentiometer. |
+| JU10 | No effect. | Port pin P1.5 is connected to pin INC of the MAX5160 digital potentiometer. |
+| JU11 | No effect. | Port pin P0.5 (comparator input) is connected to the wiper pin of the MAX5160. |
+| JU12 | No effect. | Port pin P1.6 is connected to pin U/ D of the MAX5160 digital potentiometer. |
+| JU13 | No effect. | Port pin P0.7 (LED drive) is connected to the red LED D3. |
 
 If this occurs, you can communicate with the slow-running MAXQ3210 by loading the jtag\_1kHz.hex file (provided on the EV kit CD-ROM) into the serial-toJTAG board and then using MTK or MAX-IDE as usual. Note that this version performs the master erase, loading,  and debug operations much more slowly than usual due to the reduced communications speed, so as soon as you have loaded program firmware into the MAXQ3210 that sets the XT/ RC bit  to  0  upon  startup, you can reload the normal serial-to-JTAG board firmware to go back to normal tools operation.
 

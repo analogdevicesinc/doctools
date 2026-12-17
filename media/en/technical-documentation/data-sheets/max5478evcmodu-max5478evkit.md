@@ -30,10 +30,10 @@ Windows is a registered trademark of Microsoft Corporation.
 
 ## Ordering Information
 
-| PART           | TEMP RANGE   | IC PACKAGE   | I 2C INTERFACE INCLUDED   |
-|----------------|--------------|--------------|---------------------------|
-| MAX5478EVKIT   | 0°C to +70°C | 14 TSSOP     | No                        |
-| MAX5478EVCMODU | 0°C to +70°C | 14 TSSOP     | Yes                       |
+| PART | TEMP RANGE | IC PACKAGE | I 2C INTERFACE INCLUDED |
+| - | - | - | - |
+| MAX5478EVKIT | 0°C to +70°C | 14 TSSOP | No |
+| MAX5478EVCMODU | 0°C to +70°C | 14 TSSOP | Yes |
 
 Note:
 
@@ -45,10 +45,10 @@ The MAX5478 EV kit software is provided with the MAX5478EVKIT. However, the CMOD
 
 ## MAX5478EVCMODU Component List
 
-| PART         |   QTY | DESCRIPTION          |
-|--------------|-------|----------------------|
-| MAX5478EVKIT |     1 | MAX5478 EV kit       |
-| CMODUSB      |     1 | I 2C interface board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX5478EVKIT | 1 | MAX5478 EV kit |
+| CMODUSB | 1 | I 2C interface board |
 
 Maxim Integrated Products
 
@@ -56,19 +56,19 @@ Maxim Integrated Products
 
 ## MAX5478EVKIT Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                            |
-|---------------|-------|----------------------------------------|
-| R1, R2        |     0 | Not installed, resistors (0805)        |
-| U1            |     1 | MAX5478EUD (14-pin TSSOP)              |
-| -             |     6 | Shunts (JU1-JU4, JU6, JU7)             |
-| -             |     1 | MAX5478 EV kit PC board                |
-| -             |     1 | Software disk (CD-ROM), MAX5478 EV kit |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R2 | 0 | Not installed, resistors (0805) |
+| U1 | 1 | MAX5478EUD (14-pin TSSOP) |
+| - | 6 | Shunts (JU1-JU4, JU6, JU7) |
+| - | 1 | MAX5478 EV kit PC board |
+| - | 1 | Software disk (CD-ROM), MAX5478 EV kit |
 
 ## Component Supplier
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| TDK        | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5478 when contacting this component supplier.
 
@@ -108,30 +108,30 @@ The MAX5478 EV kit is fully assembled and tested. Follow the steps below to veri
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| C1            |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C104K |
-| C2            |     0 | Not installed, ceramic capacitor (0603)                         |
-| J1            |     1 | 2 x 10 right-angle female receptacle                            |
-| JU1-JU4       |     4 | 3-pin headers                                                   |
-| JU5           |     0 | Not installed, 2-pin header                                     |
-| JU6, JU7      |     2 | 2-pin headers                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C104K |
+| C2 | 0 | Not installed, ceramic capacitor (0603) |
+| J1 | 1 | 2 x 10 right-angle female receptacle |
+| JU1-JU4 | 4 | 3-pin headers |
+| JU5 | 0 | Not installed, 2-pin header |
+| JU6, JU7 | 2 | 2-pin headers |
 
 ## MAX5478 Evaluation Kit/Evaluation System
 
 Table 1. Device Address Configuration
 
-| JU3 (A2) SHUNT POSITION   | JU2 (A1) SHUNT POSITION   | JU1 (A0) SHUNT   | MAX5478 ADDRESS   | MAX5478 ADDRESS   |
-|---------------------------|---------------------------|------------------|-------------------|-------------------|
-| JU3 (A2) SHUNT POSITION   | JU2 (A1) SHUNT POSITION   | JU1 (A0) SHUNT   | BINARY            | HEXADECIMAL       |
-| 2-3                       | 2-3                       | 2-3              | 0101 000Y         | 0x50              |
-| 2-3                       | 2-3                       | 1-2              | 0101 001Y         | 0x52              |
-| 2-3                       | 1-2                       | 2-3              | 0101 010Y         | 0x54              |
-| 2-3                       | 1-2                       | 1-2              | 0101 011Y         | 0x56              |
-| 1-2                       | 2-3                       | 2-3              | 0101 100Y         | 0x58              |
-| 1-2                       | 2-3                       | 1-2              | 0101 101Y         | 0x5A              |
-| 1-2                       | 1-2                       | 2-3              | 0101 110Y         | 0x5C              |
-| 1-2                       | 1-2                       | 1-2              | 0101 111Y         | 0x5E              |
+| JU3 (A2) SHUNT POSITION | JU2 (A1) SHUNT POSITION | JU1 (A0) SHUNT | MAX5478 ADDRESS | MAX5478 ADDRESS |
+| - | - | - | - | - |
+| JU3 (A2) SHUNT POSITION | JU2 (A1) SHUNT POSITION | JU1 (A0) SHUNT | BINARY | HEXADECIMAL |
+| 2-3 | 2-3 | 2-3 | 0101 000Y | 0x50 |
+| 2-3 | 2-3 | 1-2 | 0101 001Y | 0x52 |
+| 2-3 | 1-2 | 2-3 | 0101 010Y | 0x54 |
+| 2-3 | 1-2 | 1-2 | 0101 011Y | 0x56 |
+| 1-2 | 2-3 | 2-3 | 0101 100Y | 0x58 |
+| 1-2 | 2-3 | 1-2 | 0101 101Y | 0x5A |
+| 1-2 | 1-2 | 2-3 | 0101 110Y | 0x5C |
+| 1-2 | 1-2 | 1-2 | 0101 111Y | 0x5E |
 
 tion during power-up. The I 2 C-compatible serial interface can communicate at rates up to 400kbps to program the nonvolatile and the volatile memory of the MAX5478.
 
@@ -149,10 +149,10 @@ The MAX5478 IC features a write-protect input pin (WP) that enables or disables 
 
 Table 2. Jumper JU4 Configuration (WP)
 
-| SHUNT POSITION   | WP PIN           | WRITE PROTECT   |
-|------------------|------------------|-----------------|
-| 1-2              | Connected to VDD | Enabled         |
-| 2-3              | Connected to GND | Disabled        |
+| SHUNT POSITION | WP PIN | WRITE PROTECT |
+| - | - | - |
+| 1-2 | Connected to VDD | Enabled |
+| 2-3 | Connected to GND | Disabled |
 
 <!-- image -->
 
@@ -226,12 +226,12 @@ The Potentiometer A and B Control boxes contain buttons VREG-&gt;NVREG and NVREG
 
 ## Table 3. Write-Protect Behavior of VREG and NVREG
 
-| COMMAND                               | WRITE PROTECT DISABLED (WP = 0)                                                          | WRITE PROTECT ENABLED (WP = 1)                                                  |
-|---------------------------------------|------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------|
-| Write to the volatile memory VREG     | I 2C data is written to VREG. Wiper position updates with I 2C data. No change to NVREG. | Copy NVREG to VREG. Wiper position updates with NVREG data. No change to NVREG. |
-| Write to the nonvolatile memory NVREG | No change to VREG or wiper position. I 2C data is written to NVREG.                      | No change to VREG or wiper position. No change to NVREG.                        |
-| Copy NVREG to VREG                    | Copy NVREG to VREG. Wiper position updates with NVREG data. No change to NVREG.          | Copy NVREG to VREG. Wiper position updates with NVREG data. No change to NVREG. |
-| Copy VREG to NVREG                    | Copy VREG to NVREG. No change to VREG or wiper position.                                 | No change to VREG or wiper position. No change to NVREG.                        |
+| COMMAND | WRITE PROTECT DISABLED (WP = 0) | WRITE PROTECT ENABLED (WP = 1) |
+| - | - | - |
+| Write to the volatile memory VREG | I 2C data is written to VREG. Wiper position updates with I 2C data. No change to NVREG. | Copy NVREG to VREG. Wiper position updates with NVREG data. No change to NVREG. |
+| Write to the nonvolatile memory NVREG | No change to VREG or wiper position. I 2C data is written to NVREG. | No change to VREG or wiper position. No change to NVREG. |
+| Copy NVREG to VREG | Copy NVREG to VREG. Wiper position updates with NVREG data. No change to NVREG. | Copy NVREG to VREG. Wiper position updates with NVREG data. No change to NVREG. |
+| Copy VREG to NVREG | Copy VREG to NVREG. No change to VREG or wiper position. | No change to VREG or wiper position. No change to NVREG. |
 
 Note: While WP = 1, the MAX5478 EV kit software may display incorrect memory data because the potentiometer is a write-only device.
 

@@ -92,10 +92,10 @@ The  EV  kit  features  jumper  JU13  to  reconfigure  the device's current sink
 
 ## Table 1. Enable (JU15)
 
-| SHUNT POSITION   | EN PIN                  | EV KIT OPERATION                |
-|------------------|-------------------------|---------------------------------|
-| 1-2              | Connected to IN         | Enabled when IN is powered      |
-| 2-3              | Connected to EN PCB pad | Enabled by signal on EN PCB pad |
+| SHUNT POSITION | EN PIN | EV KIT OPERATION |
+| - | - | - |
+| 1-2 | Connected to IN | Enabled when IN is powered |
+| 2-3 | Connected to EN PCB pad | Enabled by signal on EN PCB pad |
 
 ## Evaluates: MAX20056B
 
@@ -111,37 +111,37 @@ The  EV  kit  features  jumpers  JU1-JU6  to  disable  each channel's OUT\_ curr
 
 ## Table 2. HB LED Current (JU13)
 
-| SHUNT POSITION   | ISET RESISTOR SETTING (kΩ)   |   HB LED CURRENT- SINK SETTING (mA) |
-|------------------|------------------------------|-------------------------------------|
-| Open             | 75                           |                                  20 |
-| 1-4              | 75 &#124;&#124; 25 = 18.75   |                                  80 |
-| 1-3              | 75 &#124;&#124; 18.7 = 15    |                                 100 |
-| 1-2              | 75 &#124;&#124; 15 = 12.5    |                                 120 |
+| SHUNT POSITION | ISET RESISTOR SETTING (kΩ) | HB LED CURRENT- SINK SETTING (mA) |
+| - | - | - |
+| Open | 75 | 20 |
+| 1-4 | 75 &#124;&#124; 25 = 18.75 | 80 |
+| 1-3 | 75 &#124;&#124; 18.7 = 15 | 100 |
+| 1-2 | 75 &#124;&#124; 15 = 12.5 | 120 |
 
 │
 
 Table 3. Disabling Channel 1-Channel 6 (JU1-JU6)
 
-| OUT_   | JUMPER   | SHUNT POSITION   | CHANNEL OPERATION                                                                                     |
-|--------|----------|------------------|-------------------------------------------------------------------------------------------------------|
-| OUT1   | JU1      | 1-2              | Channel 1 operational; connect an HB LED string* between VOUT and OUT1. Bleed resistor connected.     |
-| OUT1   | JU1      | 2-3              | Channel 1 not used. OUT1 current sink disabled.                                                       |
-| OUT1   | JU1      | Open             | Channel 1 operational; connect an HB LED string* between VOUT and OUT1. Bleed resistor not connected. |
-| OUT2   | JU2      | 1-2              | Channel 2 operational, connect an HB LED string* between VOUT and OUT2. Bleed resistor connected.     |
-| OUT2   | JU2      | 2-3              | Channel 2 not used. OUT2 current sink disabled.                                                       |
-| OUT2   | JU2      | Open             | Channel 2 operational; connect an HB LED string* between VOUT and OUT2. Bleed resistor not connected. |
-| OUT3   | JU3      | 1-2              | Channel 3 operational; connect an HB LED string* between VOUT and OUT3. Bleed resistor connected.     |
-| OUT3   | JU3      | 2-3              | Channel 3 not used. OUT3 current sink disabled.                                                       |
-| OUT3   | JU3      | Open             | Channel 3 operational; connect an HB LED string* between VOUT and OUT3. Bleed resistor not connected. |
-| OUT4   | JU4      | 1-2              | Channel 4 operational; connect an HB LED string* between VOUT and OUT4. Bleed resistor connected.     |
-| OUT4   | JU4      | 2-3              | Channel 4 not used. OUT4 current sink disabled.                                                       |
-| OUT4   | JU4      | Open             | Channel 4 operational; connect an HB LED string* between VOUT and OUT4. Bleed resistor not connected. |
-| OUT5   | JU5      | 1-2              | Channel 5 operational; connect an HB LED string* between VOUT and OUT5. Bleed resistor connected.     |
-| OUT5   | JU5      | 2-3              | Channel 5 not used. OUT5 current sink disabled.                                                       |
-| OUT5   | JU5      | Open             | Channel 5 operational; connect an HB LED string* between VOUT and OUT5. Bleed resistor not connected. |
-| OUT6   | JU6      | 1-2              | Channel 6 operational; connect an HB LED string* between VOUT and OUT6. Bleed resistor connected.     |
-| OUT6   | JU6      | 2-3              | Channel 6 not used. OUT6 current sink disabled.                                                       |
-| OUT6   | JU6      | Open             | Channel 6 operational; connect an HB LED string* between VOUT and OUT6. Bleed resistor not connected. |
+| OUT_ | JUMPER | SHUNT POSITION | CHANNEL OPERATION |
+| - | - | - | - |
+| OUT1 | JU1 | 1-2 | Channel 1 operational; connect an HB LED string* between VOUT and OUT1. Bleed resistor connected. |
+| OUT1 | JU1 | 2-3 | Channel 1 not used. OUT1 current sink disabled. |
+| OUT1 | JU1 | Open | Channel 1 operational; connect an HB LED string* between VOUT and OUT1. Bleed resistor not connected. |
+| OUT2 | JU2 | 1-2 | Channel 2 operational, connect an HB LED string* between VOUT and OUT2. Bleed resistor connected. |
+| OUT2 | JU2 | 2-3 | Channel 2 not used. OUT2 current sink disabled. |
+| OUT2 | JU2 | Open | Channel 2 operational; connect an HB LED string* between VOUT and OUT2. Bleed resistor not connected. |
+| OUT3 | JU3 | 1-2 | Channel 3 operational; connect an HB LED string* between VOUT and OUT3. Bleed resistor connected. |
+| OUT3 | JU3 | 2-3 | Channel 3 not used. OUT3 current sink disabled. |
+| OUT3 | JU3 | Open | Channel 3 operational; connect an HB LED string* between VOUT and OUT3. Bleed resistor not connected. |
+| OUT4 | JU4 | 1-2 | Channel 4 operational; connect an HB LED string* between VOUT and OUT4. Bleed resistor connected. |
+| OUT4 | JU4 | 2-3 | Channel 4 not used. OUT4 current sink disabled. |
+| OUT4 | JU4 | Open | Channel 4 operational; connect an HB LED string* between VOUT and OUT4. Bleed resistor not connected. |
+| OUT5 | JU5 | 1-2 | Channel 5 operational; connect an HB LED string* between VOUT and OUT5. Bleed resistor connected. |
+| OUT5 | JU5 | 2-3 | Channel 5 not used. OUT5 current sink disabled. |
+| OUT5 | JU5 | Open | Channel 5 operational; connect an HB LED string* between VOUT and OUT5. Bleed resistor not connected. |
+| OUT6 | JU6 | 1-2 | Channel 6 operational; connect an HB LED string* between VOUT and OUT6. Bleed resistor connected. |
+| OUT6 | JU6 | 2-3 | Channel 6 not used. OUT6 current sink disabled. |
+| OUT6 | JU6 | Open | Channel 6 operational; connect an HB LED string* between VOUT and OUT6. Bleed resistor not connected. |
 
 ## HB LED Digital Dimming Control
 
@@ -163,15 +163,15 @@ The  EV  kit  features  the  device's FLT output.  The FLT signal is pulled up t
 
 ## Table 4. Phase-Shift Enable (JU14)
 
-| SHUNT POSITION   | PSEN PIN          | EV KIT OPERATION                 |
-|------------------|-------------------|----------------------------------|
-| 1-2              | Connected to VCC  | Phase-shift operation enabled    |
-| 2-3              | Connected to SGND | Direct dimming operation enabled |
+| SHUNT POSITION | PSEN PIN | EV KIT OPERATION |
+| - | - | - |
+| 1-2 | Connected to VCC | Phase-shift operation enabled |
+| 2-3 | Connected to SGND | Direct dimming operation enabled |
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20056BEVKIT# | EV kit |
 
 # Denotes RoHS compliant.
@@ -196,56 +196,56 @@ Where  R31  is  10kΩ,  V OUT\_OVP  is  the  overvoltageprotection threshold des
 
 ## MAX20056B EV Kit Bill of Materials
 
-| QTY                       | REF_DES                     | VALUE                | MFG PART #                                                                                 | MANUFACTURER                                |
-|---------------------------|-----------------------------|----------------------|--------------------------------------------------------------------------------------------|---------------------------------------------|
-| 1                         | C1                          | 0.1UF                | ECJ-1VB1H104K;GRM188R71H104KA93;CGJ3E2X7R1H104K080AA;                                      | PANASONIC;MURATA;TDK;TDK; ELECTRO-MECHANICS |
-| 3                         | C2, C13, C21                | 1UF                  | C1608X7R1H104K080AA;CL10B104KB8NNN UMK107AB7105KA;CC0603KRX7R9BB105                        | SAMSUNG TAIYO YUDEN;YAGEO                   |
-| 1                         | C3                          | 2.2UF                | GRM188R71A225KE15;CL10B225KP8NNN; C1608X7R1A225K080AC                                      | MURATA;SAMSUNG;TDK                          |
-| 1                         | C4                          | 47UF                 | EEE-TG1H470UP                                                                              | PANASONIC                                   |
-| 1                         | C5                          | 2.2UF                | C0603C225K5RAC                                                                             | KEMET                                       |
-| 1                         | C6                          | 0.047UF              | C0603C473K5RAC;GRM188R71H473KA61; GCM188R71H473KA55;CGA3E2X7R1H473K080AA                   | KEMET;MURATA;MURATA;TDK                     |
-| 6                         | C7, C8, C10, C14, C15       | 1000PF               | GRM1885C1H102JA01;C1608C0G1H102J080AA; GCM1885C1H102JA16                                   | MURATA;TDK;MURATA                           |
-| 1                         | C11, C9                     | 100PF                | C0603H101J5GAC                                                                             | KEMET                                       |
-| 1                         | C12                         | 10PF                 | ECJ-1VC1H100D                                                                              | PANASONIC                                   |
-| 0                         | C16                         | 22PF                 | GRM39C0G220J50V; GRM1885C1H220J; C1608C0G1H220J080AA                                       | MURATA;MURATA;TDK                           |
-| 4                         | C17, C22-C24                | 4.7UF                | C1210C475K5RAC;GRM32ER71H475KA88;GRM32ER71H475KA88; GCM32ER71H475KA55;CGA6P3X7R1H475K250AB | KEMET;MURATA;MURATA;                        |
-| 1                         | C18                         | 56UF                 | 50HVP56M                                                                                   | MURATA;TDK SUNCON                           |
-| 0                         | C19, C20                    | OPEN                 | N/A                                                                                        | N/A                                         |
-| 1 D1                      |                             | CMPD914              | CMPD914                                                                                    | CENTRAL SEMICONDUCTOR                       |
-| 1                         | D2                          | NRVBS260T3G          | NRVBS260T3G                                                                                | ON SEMICONDUCTOR                            |
-| 1 D3 DIM, EN, FLT,        | IN, OUT1-OUT6,              | 18V                  | BZG03C18                                                                                   | VISHAY SEMICONDUCTORS                       |
-| 19 PGND, SGND, SGND_PAD1, | PGND_PAD1, PGND_PAD2, VOUT, | MAXIMPAD             | 9020 BUSS                                                                                  | WEICO WIRE                                  |
-| 1 FB                      | VOUT_PAD1-VOUT_PAD3         |                      | 0 RC3216J000CS                                                                             | SAMSUNG ELECTRONICS                         |
-| 1                         | JU13                        | JUMPER_3WAY          | ANY                                                                                        | ANY                                         |
-| 8 JU1-JU6,                | JU14, JU15                  | PEC03SAAN            | PEC03SAAN                                                                                  | SULLINS                                     |
-| 7 JU7-JU12, JU16          |                             | PEC02SAAN            | PEC02SAAN                                                                                  | SULLINS                                     |
-| 1                         | L1                          | 0.60UH               | XAL4020-601ME                                                                              | COILCRAFT                                   |
-| 1 L2                      |                             | 10UH                 | MSS1246T-103ML                                                                             | COILCRAFT                                   |
-| 1 N1                      |                             | NVMFS5826NLT1G       | NVMFS5826NLT1G                                                                             | ON SEMICONDUCTOR                            |
-| 1                         | N2                          | NDS351AN             | NDS351AN                                                                                   | FAIRCHILD SEMICONDUCTOR                     |
-| 1 PCB                     |                             | PCB                  | MAX20056                                                                                   | MAXIM                                       |
-| 3 R1, R2, R9              |                             | 10K                  | 301-10K-RC                                                                                 | XICON                                       |
-| 1 R3                      |                             | 1M                   | CRCW06031M00JN                                                                             | VISHAY DALE                                 |
-| 1 R10                     |                             | 30.1K                | CRCW06033012FK                                                                             | VISHAY DALE                                 |
-| 1                         | R11                         | 20K                  | CRCW060320K0JN                                                                             | VISHAY DALE                                 |
-| 1 R12                     |                             | 75K                  | ERJ-3EKF7502                                                                               | PANASONIC                                   |
-| 6 R13,                    | R14, R20, R21, R28, R29     | 100K                 | CRCW0603100KFK;RC0603FR-07100KL;RC0603FR-13100KL; ERJ-3EKF1003;AC0603FR-07100KL            | VISHAY DALE;YAGEO;YAGEO; PANASONIC          |
-| 1                         | R15                         | 20K                  | MCR03EZPFX2002;ERJ-3EKF2002;CR0603-FX-2002ELF; CRCW060320K0FK                              | ROHM;PANASONIC;BOURNS; VISHAY DALE          |
-| 1                         | R18                         | 22.1K                | CRCW060322K1FK                                                                             | VISHAY DALE                                 |
-| 1                         | R19                         | 280K                 | CRCW0603280KFK                                                                             | VISHAY DALE                                 |
-| 1                         | R24                         |                      | 5.1 CRCW06035R10FN                                                                         | VISHAY DALE                                 |
-| 1 R25                     |                             | 3.74K                | CRCW06033K74FK                                                                             | VISHAY DALE                                 |
-| 2 R26,                    | R27                         | 0.082                | TL2BR082F; 1-1625826-2                                                                     | TE CONNECTIVITY; TE CONNECTIVITY            |
-| 1 R30                     |                             | 226K                 | CRCW0805226KFK                                                                             | VISHAY DALE                                 |
-| 1                         | R31                         | 10K                  | CRCW080510K0FK;MCR10EZHF1002;ERJ-6ENF1002;                                                 | CRCW080510K0FK; MCR10EZHF1002; ERJ-         |
-| 0 R32, R33                |                             | OPEN                 | RC0805FR-0710KL N/A                                                                        | N/A                                         |
-| 1 R34                     |                             |                      | 0 RC0805JR-070RL                                                                           | YAGEO PHYCOMP                               |
-| 1 R4                      |                             | 15K                  | CRCW060315K0FK                                                                             | VISHAY DALE                                 |
-| 6 R5, R6, R16,            | R17, R22, R23 12K           |                      | CRCW060312K0FK                                                                             | VISHAY DALE PANASONIC;VISHAY                |
-| 1 R7                      | 18.7K                       |                      | ERJ-3EKF1872;CRCW060318K7FK                                                                |                                             |
-| 1 R8                      |                             | 25K                  | PNM0603E2502BS                                                                             | VISHAY DALE                                 |
-| 4 SU1-SU4                 |                             | STC02SYAN            | STC02SYAN                                                                                  | SULLINS ELECTRONICS CORP. MAXIM             |
-| 1 1                       | U1 VCC                      | MAX20056BAUGA/V+ N/A | MAX20056BAUGA/V+                                                                           | 5011 KEYSTONE                               |
+| QTY | REF_DES | VALUE | MFG PART # | MANUFACTURER |
+| - | - | - | - | - |
+| 1 | C1 | 0.1UF | ECJ-1VB1H104K;GRM188R71H104KA93;CGJ3E2X7R1H104K080AA; | PANASONIC;MURATA;TDK;TDK; ELECTRO-MECHANICS |
+| 3 | C2, C13, C21 | 1UF | C1608X7R1H104K080AA;CL10B104KB8NNN UMK107AB7105KA;CC0603KRX7R9BB105 | SAMSUNG TAIYO YUDEN;YAGEO |
+| 1 | C3 | 2.2UF | GRM188R71A225KE15;CL10B225KP8NNN; C1608X7R1A225K080AC | MURATA;SAMSUNG;TDK |
+| 1 | C4 | 47UF | EEE-TG1H470UP | PANASONIC |
+| 1 | C5 | 2.2UF | C0603C225K5RAC | KEMET |
+| 1 | C6 | 0.047UF | C0603C473K5RAC;GRM188R71H473KA61; GCM188R71H473KA55;CGA3E2X7R1H473K080AA | KEMET;MURATA;MURATA;TDK |
+| 6 | C7, C8, C10, C14, C15 | 1000PF | GRM1885C1H102JA01;C1608C0G1H102J080AA; GCM1885C1H102JA16 | MURATA;TDK;MURATA |
+| 1 | C11, C9 | 100PF | C0603H101J5GAC | KEMET |
+| 1 | C12 | 10PF | ECJ-1VC1H100D | PANASONIC |
+| 0 | C16 | 22PF | GRM39C0G220J50V; GRM1885C1H220J; C1608C0G1H220J080AA | MURATA;MURATA;TDK |
+| 4 | C17, C22-C24 | 4.7UF | C1210C475K5RAC;GRM32ER71H475KA88;GRM32ER71H475KA88; GCM32ER71H475KA55;CGA6P3X7R1H475K250AB | KEMET;MURATA;MURATA; |
+| 1 | C18 | 56UF | 50HVP56M | MURATA;TDK SUNCON |
+| 0 | C19, C20 | OPEN | N/A | N/A |
+| 1 D1 |  | CMPD914 | CMPD914 | CENTRAL SEMICONDUCTOR |
+| 1 | D2 | NRVBS260T3G | NRVBS260T3G | ON SEMICONDUCTOR |
+| 1 D3 DIM, EN, FLT, | IN, OUT1-OUT6, | 18V | BZG03C18 | VISHAY SEMICONDUCTORS |
+| 19 PGND, SGND, SGND_PAD1, | PGND_PAD1, PGND_PAD2, VOUT, | MAXIMPAD | 9020 BUSS | WEICO WIRE |
+| 1 FB | VOUT_PAD1-VOUT_PAD3 |  | 0 RC3216J000CS | SAMSUNG ELECTRONICS |
+| 1 | JU13 | JUMPER_3WAY | ANY | ANY |
+| 8 JU1-JU6, | JU14, JU15 | PEC03SAAN | PEC03SAAN | SULLINS |
+| 7 JU7-JU12, JU16 |  | PEC02SAAN | PEC02SAAN | SULLINS |
+| 1 | L1 | 0.60UH | XAL4020-601ME | COILCRAFT |
+| 1 L2 |  | 10UH | MSS1246T-103ML | COILCRAFT |
+| 1 N1 |  | NVMFS5826NLT1G | NVMFS5826NLT1G | ON SEMICONDUCTOR |
+| 1 | N2 | NDS351AN | NDS351AN | FAIRCHILD SEMICONDUCTOR |
+| 1 PCB |  | PCB | MAX20056 | MAXIM |
+| 3 R1, R2, R9 |  | 10K | 301-10K-RC | XICON |
+| 1 R3 |  | 1M | CRCW06031M00JN | VISHAY DALE |
+| 1 R10 |  | 30.1K | CRCW06033012FK | VISHAY DALE |
+| 1 | R11 | 20K | CRCW060320K0JN | VISHAY DALE |
+| 1 R12 |  | 75K | ERJ-3EKF7502 | PANASONIC |
+| 6 R13, | R14, R20, R21, R28, R29 | 100K | CRCW0603100KFK;RC0603FR-07100KL;RC0603FR-13100KL; ERJ-3EKF1003;AC0603FR-07100KL | VISHAY DALE;YAGEO;YAGEO; PANASONIC |
+| 1 | R15 | 20K | MCR03EZPFX2002;ERJ-3EKF2002;CR0603-FX-2002ELF; CRCW060320K0FK | ROHM;PANASONIC;BOURNS; VISHAY DALE |
+| 1 | R18 | 22.1K | CRCW060322K1FK | VISHAY DALE |
+| 1 | R19 | 280K | CRCW0603280KFK | VISHAY DALE |
+| 1 | R24 |  | 5.1 CRCW06035R10FN | VISHAY DALE |
+| 1 R25 |  | 3.74K | CRCW06033K74FK | VISHAY DALE |
+| 2 R26, | R27 | 0.082 | TL2BR082F; 1-1625826-2 | TE CONNECTIVITY; TE CONNECTIVITY |
+| 1 R30 |  | 226K | CRCW0805226KFK | VISHAY DALE |
+| 1 | R31 | 10K | CRCW080510K0FK;MCR10EZHF1002;ERJ-6ENF1002; | CRCW080510K0FK; MCR10EZHF1002; ERJ- |
+| 0 R32, R33 |  | OPEN | RC0805FR-0710KL N/A | N/A |
+| 1 R34 |  |  | 0 RC0805JR-070RL | YAGEO PHYCOMP |
+| 1 R4 |  | 15K | CRCW060315K0FK | VISHAY DALE |
+| 6 R5, R6, R16, | R17, R22, R23 12K |  | CRCW060312K0FK | VISHAY DALE PANASONIC;VISHAY |
+| 1 R7 | 18.7K |  | ERJ-3EKF1872;CRCW060318K7FK |  |
+| 1 R8 |  | 25K | PNM0603E2502BS | VISHAY DALE |
+| 4 SU1-SU4 |  | STC02SYAN | STC02SYAN | SULLINS ELECTRONICS CORP. MAXIM |
+| 1 1 | U1 VCC | MAX20056BAUGA/V+ N/A | MAX20056BAUGA/V+ | 5011 KEYSTONE |
 
 Evaluates: MAX20056B
 
@@ -285,9 +285,9 @@ Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/19            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

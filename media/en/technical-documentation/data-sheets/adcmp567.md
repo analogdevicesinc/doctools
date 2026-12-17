@@ -79,18 +79,18 @@ Changes to Ordering Guide  .....................................................
 
 ## 10/2003-Revision 0: Initial Version
 
-| Timing Information..........................................................................8   |
-|-------------------------------------------------------------------------------------------------|
-| Applications Information ................................................................9      |
-| Clock Timing Recovery................................................................9          |
-| Optimizing High Speed Performance........................................9                      |
-| Comparator Propagation Delay Dispersion..............................9                          |
-| Comparator Hysteresis.............................................................. 10          |
-| Minimum Input Slew Rate Requirement ............................... 10                          |
-| Typical Application Circuits......................................................... 11        |
-| Typical Performance Characteristics .......................................... 12               |
-| Outline Dimensions....................................................................... 14    |
-| Ordering Guide .......................................................................... 14    |
+| Timing Information..........................................................................8 |
+| - |
+| Applications Information ................................................................9 |
+| Clock Timing Recovery................................................................9 |
+| Optimizing High Speed Performance........................................9 |
+| Comparator Propagation Delay Dispersion..............................9 |
+| Comparator Hysteresis.............................................................. 10 |
+| Minimum Input Slew Rate Requirement ............................... 10 |
+| Typical Application Circuits......................................................... 11 |
+| Typical Performance Characteristics .......................................... 12 |
+| Outline Dimensions....................................................................... 14 |
+| Ordering Guide .......................................................................... 14 |
 
 ## SPECIFICATIONS ELECTRICAL CHARACTERISTICS
 
@@ -98,73 +98,73 @@ VCC = +5.0 V, VEE = -5.2 V, VDD = +3.3 V, TA = 25°C, unless otherwise noted.
 
 Table 1.
 
-| Parameter                                                | Symbol         | Condition                             | Min         | Typ   | Max         | Unit   |
-|----------------------------------------------------------|----------------|---------------------------------------|-------------|-------|-------------|--------|
-| DC INPUT CHARACTERISTICS 1                               |                |                                       |             |       |             |        |
-| Input Common-Mode Range                                  | V CM           |                                       | -2.0        |       | +3.0        | V      |
-| Input Differential Voltage                               |                |                                       | -5          |       | +5          | V      |
-| Input Offset Voltage                                     | V OS           |                                       | -5.0        | ±1.0  | +5.0        | mV     |
-| Input Offset Voltage Channel Matching                    |                |                                       |             | ±1.0  |             | mV     |
-| Offset Voltage Tempco                                    | DV OS /d T     |                                       |             | 10.0  |             | µV/°C  |
-| Input Bias Current                                       | I BC           |                                       | -10         | +24   | +42         | µA     |
-| Input Bias Current Tempco                                |                |                                       |             | 10.0  |             | nA/°C  |
-| Input Offset Current                                     |                |                                       | -8.0        | ±0.5  | +8.0        | µA     |
-| Input Capacitance                                        | C IN           |                                       |             | 0.75  |             | pF     |
-| Input Resistance, Differential Mode                      |                |                                       |             | 100   |             | kΩ     |
-| Input Resistance, Common-Mode                            |                |                                       |             | 600   |             | kΩ     |
-| Open Loop Gain                                           |                |                                       |             | 60    |             | dB     |
-| Common-Mode Rejection Ratio                              | CMRR           | V CM = -2.0 V to +3.0 V               |             | 69    |             | dB     |
-| Hysteresis                                               |                |                                       |             | ±1.0  |             | mV     |
-| LATCH ENABLE CHARACTERISTICS                             |                |                                       |             |       |             |        |
-| Latch Enable Common-Mode Range                           | V LCM          |                                       | V DD - 2.0  |       | V DD        | V      |
-| Latch Enable Differential Input Voltage                  | V LD           |                                       | 0.4         |       | 2.0         | V      |
-| Input High Current                                       |                | at 0.0 V                              | -12         | +6    | +12         | µA     |
-| Input Low Current                                        |                | at -2.0 V                             | -12         | +6    | +12         | µA     |
-| Latch Setup Time                                         | t S            | 250 mVoverdrive                       |             | 50    |             | ps     |
-| Latch to Output Delay                                    | t PLOH, t PLOL | 250 mVoverdrive                       |             | 300   |             | ps     |
-| Latch Pulse Width                                        | t PL           | 250 mVoverdrive                       |             | 150   |             | ps     |
-| Latch Hold Time                                          | t H            | 250 mVoverdrive                       |             | 90    |             | ps     |
-| OUTPUT CHARACTERISTICS                                   |                |                                       |             |       |             |        |
-| Output Voltage-High Level                                | V OH           | PECL 50 Ωto -2.0 V                    | V DD - 1.1  |       | V DD - 0.81 | V      |
-| Output Voltage-Low Level                                 | V OL           | PECL 50 Ωto -2.0 V                    | V DD - 1.95 |       | V DD - 1.54 | V      |
-| Rise Time                                                | t R            | 20% to 80%                            |             | 175   |             | ps     |
-| Fall Time                                                | t F            | 20% to 80%                            |             | 140   |             | ps     |
-| AC PERFORMANCE                                           |                |                                       |             |       |             |        |
-| Propagation Delay                                        | t PD           | 1 V overdrive                         |             | 250   |             | ps     |
-| Propagation Delay                                        | t PD           | 20 mVoverdrive                        |             | 300   |             | ps     |
-| Propagation Delay Tempco                                 |                |                                       |             | 0.5   |             | ps/°C  |
-| Prop Delay Skew-Rising Transition to Falling Transition  |                |                                       |             | ±10   |             | ps     |
-| Within Device Propagation Delay Skew- Channel to Channel |                |                                       |             | ±10   |             | ps     |
-| Propagation Delay Dispersion vs. Duty Cycle              |                |                                       |             | ±10   |             | ps     |
-| Propagation Delay Dispersion vs. Overdrive               |                | 50 mVto 1.5 V                         |             | 35    |             | ps     |
-| Propagation Delay Dispersion vs. Overdrive               |                | 20 mVto 1.5 V                         |             | 50    |             | ps     |
-| Propagation Delay Dispersion vs. Slew Rate               |                | 0 V to 1 V swing, 20% to 80%,         |             | 50    |             | ps     |
-| Propagation Delay Dispersion vs.                         |                | 50 ps and 600 ps 1 V swing, -1.5 V to |             |       |             |        |
-| Common-Mode Voltage                                      |                | 2.5 V CM                              |             | 5     |             | ps     |
+| Parameter | Symbol | Condition | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| DC INPUT CHARACTERISTICS 1 |  |  |  |  |  |  |
+| Input Common-Mode Range | V CM |  | -2.0 |  | +3.0 | V |
+| Input Differential Voltage |  |  | -5 |  | +5 | V |
+| Input Offset Voltage | V OS |  | -5.0 | ±1.0 | +5.0 | mV |
+| Input Offset Voltage Channel Matching |  |  |  | ±1.0 |  | mV |
+| Offset Voltage Tempco | DV OS /d T |  |  | 10.0 |  | µV/°C |
+| Input Bias Current | I BC |  | -10 | +24 | +42 | µA |
+| Input Bias Current Tempco |  |  |  | 10.0 |  | nA/°C |
+| Input Offset Current |  |  | -8.0 | ±0.5 | +8.0 | µA |
+| Input Capacitance | C IN |  |  | 0.75 |  | pF |
+| Input Resistance, Differential Mode |  |  |  | 100 |  | kΩ |
+| Input Resistance, Common-Mode |  |  |  | 600 |  | kΩ |
+| Open Loop Gain |  |  |  | 60 |  | dB |
+| Common-Mode Rejection Ratio | CMRR | V CM = -2.0 V to +3.0 V |  | 69 |  | dB |
+| Hysteresis |  |  |  | ±1.0 |  | mV |
+| LATCH ENABLE CHARACTERISTICS |  |  |  |  |  |  |
+| Latch Enable Common-Mode Range | V LCM |  | V DD - 2.0 |  | V DD | V |
+| Latch Enable Differential Input Voltage | V LD |  | 0.4 |  | 2.0 | V |
+| Input High Current |  | at 0.0 V | -12 | +6 | +12 | µA |
+| Input Low Current |  | at -2.0 V | -12 | +6 | +12 | µA |
+| Latch Setup Time | t S | 250 mVoverdrive |  | 50 |  | ps |
+| Latch to Output Delay | t PLOH, t PLOL | 250 mVoverdrive |  | 300 |  | ps |
+| Latch Pulse Width | t PL | 250 mVoverdrive |  | 150 |  | ps |
+| Latch Hold Time | t H | 250 mVoverdrive |  | 90 |  | ps |
+| OUTPUT CHARACTERISTICS |  |  |  |  |  |  |
+| Output Voltage-High Level | V OH | PECL 50 Ωto -2.0 V | V DD - 1.1 |  | V DD - 0.81 | V |
+| Output Voltage-Low Level | V OL | PECL 50 Ωto -2.0 V | V DD - 1.95 |  | V DD - 1.54 | V |
+| Rise Time | t R | 20% to 80% |  | 175 |  | ps |
+| Fall Time | t F | 20% to 80% |  | 140 |  | ps |
+| AC PERFORMANCE |  |  |  |  |  |  |
+| Propagation Delay | t PD | 1 V overdrive |  | 250 |  | ps |
+| Propagation Delay | t PD | 20 mVoverdrive |  | 300 |  | ps |
+| Propagation Delay Tempco |  |  |  | 0.5 |  | ps/°C |
+| Prop Delay Skew-Rising Transition to Falling Transition |  |  |  | ±10 |  | ps |
+| Within Device Propagation Delay Skew- Channel to Channel |  |  |  | ±10 |  | ps |
+| Propagation Delay Dispersion vs. Duty Cycle |  |  |  | ±10 |  | ps |
+| Propagation Delay Dispersion vs. Overdrive |  | 50 mVto 1.5 V |  | 35 |  | ps |
+| Propagation Delay Dispersion vs. Overdrive |  | 20 mVto 1.5 V |  | 50 |  | ps |
+| Propagation Delay Dispersion vs. Slew Rate |  | 0 V to 1 V swing, 20% to 80%, |  | 50 |  | ps |
+| Propagation Delay Dispersion vs. |  | 50 ps and 600 ps 1 V swing, -1.5 V to |  |  |  |  |
+| Common-Mode Voltage |  | 2.5 V CM |  | 5 |  | ps |
 
 ## ADCMP567
 
 ## Data Sheet
 
-| Parameter                            | Symbol   | Condition                                              |   Min | Typ   |   Max | Unit    |
-|--------------------------------------|----------|--------------------------------------------------------|-------|-------|-------|---------|
-| AC PERFORMANCE (continued)           |          |                                                        |       |       |       |         |
-| Equivalent Input Rise Time Bandwidth | BW       | 0 V to 1 V swing, 20% to 80%, 50 ps t R , t F          |  3500 | 5000  |       | MHz     |
-| Toggle Rate Minimum Pulse Width      | PW       | >50% output swing  t PD from 10 ns to 200 ps < ±25 ps |       | 5 200 |       | Gbps ps |
-| Unit to Unit Propagation Delay Skew  |          |                                                        |       | ±10   |       | ps      |
-| POWER SUPPLY                         |          |                                                        |       |       |       |         |
-| Positive Supply Current              | I V CC   | at +5.0 V                                              |     7 | 13    |    20 | mA      |
-| Negative Supply Current              | I V EE   | at -5.2 V                                              |    60 | 78    |    95 | mA      |
-| Logic Supply Current                 | I V DD   | at 3.3 V, without load                                 |     8 | 13    |    18 | mA      |
-| Logic Supply Current                 | I V DD   | at 3.3 V, with load                                    |    50 | 65    |    80 | mA      |
-| Positive Supply Voltage              | V CC     | Dual                                                   |  4.75 | 5.0   |  5.25 | V       |
-| Negative Supply Voltage              | V EE     | Dual                                                   | -4.96 | -5.2  | -5.45 | V       |
-| Logic Supply Voltage                 | V DD     | Dual                                                   |   2.5 | 3.3   |   5.0 | V       |
-| Power Dissipation                    |          | Dual, without load                                     |   415 | 515   |   615 | mW      |
-| Power Dissipation                    |          | Dual, with load                                        |       | 575   |   675 | mW      |
-| Power Supply Sensitivity-V CC        | PSS V CC |                                                        |       | 69    |       | dB      |
-| Power Supply Sensitivity-V EE        | PSS V EE |                                                        |       | 85    |       | dB      |
-| Power Supply Sensitivity-V DD        | PSS V DD |                                                        |       | 70    |       | dB      |
+| Parameter | Symbol | Condition | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| AC PERFORMANCE (continued) |  |  |  |  |  |  |
+| Equivalent Input Rise Time Bandwidth | BW | 0 V to 1 V swing, 20% to 80%, 50 ps t R , t F | 3500 | 5000 |  | MHz |
+| Toggle Rate Minimum Pulse Width | PW | >50% output swing  t PD from 10 ns to 200 ps < ±25 ps |  | 5 200 |  | Gbps ps |
+| Unit to Unit Propagation Delay Skew |  |  |  | ±10 |  | ps |
+| POWER SUPPLY |  |  |  |  |  |  |
+| Positive Supply Current | I V CC | at +5.0 V | 7 | 13 | 20 | mA |
+| Negative Supply Current | I V EE | at -5.2 V | 60 | 78 | 95 | mA |
+| Logic Supply Current | I V DD | at 3.3 V, without load | 8 | 13 | 18 | mA |
+| Logic Supply Current | I V DD | at 3.3 V, with load | 50 | 65 | 80 | mA |
+| Positive Supply Voltage | V CC | Dual | 4.75 | 5.0 | 5.25 | V |
+| Negative Supply Voltage | V EE | Dual | -4.96 | -5.2 | -5.45 | V |
+| Logic Supply Voltage | V DD | Dual | 2.5 | 3.3 | 5.0 | V |
+| Power Dissipation |  | Dual, without load | 415 | 515 | 615 | mW |
+| Power Dissipation |  | Dual, with load |  | 575 | 675 | mW |
+| Power Supply Sensitivity-V CC | PSS V CC |  |  | 69 |  | dB |
+| Power Supply Sensitivity-V EE | PSS V EE |  |  | 85 |  | dB |
+| Power Supply Sensitivity-V DD | PSS V DD |  |  | 70 |  | dB |
 
 1  Under no circumstances should the input voltages exceed the supply voltages.
 
@@ -172,22 +172,22 @@ Table 1.
 
 Table 2.
 
-| Parameter                             | Rating           |
-|---------------------------------------|------------------|
-| Supply Voltages                       |                  |
+| Parameter | Rating |
+| - | - |
+| Supply Voltages |  |
 | Positive Supply Voltage (V CC to GND) | -0.5 V to +6.0 V |
 | Negative Supply Voltage (V EE to GND) | -6.0 V to +0.5 V |
-| Logic Supply Voltage (V DD to GND)    | -0.5 V to +6.0 V |
-| Ground Voltage Differential           | -0.5 V to +0.5 V |
-| Input Voltages                        |                  |
-| Input Common-Mode Voltage             | -3.0 V to +4.0 V |
-| Differential Input Voltage            | -7.0 V to +7.0 V |
-| Input Voltage, Latch Controls         | -0.5 V to +5.5 V |
-| Output Current                        | 30mA             |
-| Temperature                           |                  |
-| Operating Temperature, Ambient        | -40°C to +85°C   |
-| Operating Temperature, Junction       | 125°C            |
-| Storage Temperature Range             | -65°C to +150°C  |
+| Logic Supply Voltage (V DD to GND) | -0.5 V to +6.0 V |
+| Ground Voltage Differential | -0.5 V to +0.5 V |
+| Input Voltages |  |
+| Input Common-Mode Voltage | -3.0 V to +4.0 V |
+| Differential Input Voltage | -7.0 V to +7.0 V |
+| Input Voltage, Latch Controls | -0.5 V to +5.5 V |
+| Output Current | 30mA |
+| Temperature |  |
+| Operating Temperature, Ambient | -40°C to +85°C |
+| Operating Temperature, Junction | 125°C |
+| Storage Temperature Range | -65°C to +150°C |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -207,47 +207,47 @@ Figure 2. ADCMP567 Pin Configuration
 
 Table 3. ADCMP567 Pin Function Descriptions
 
-|   Pin No. | Mnemonic   | Function                                                                                                                                                                                                                                                                                                                                      |
-|-----------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|         1 | GND        | Analog Ground.                                                                                                                                                                                                                                                                                                                                |
-|         2 | -INA       | Inverting analog input of the differential input stage for Channel A. The inverting A input must be driven in conjunction with the noninverting A input.                                                                                                                                                                                      |
-|         3 | +INA       | Noninverting analog input of the differential input stage for Channel A. The noninverting A input must be driven in conjunction with the inverting A input.                                                                                                                                                                                   |
-|         4 | V CC       | Positive Supply Terminal.                                                                                                                                                                                                                                                                                                                     |
-|         5 | V CC       | Positive Supply Terminal.                                                                                                                                                                                                                                                                                                                     |
-|         6 | +INB       | Noninverting analog input of the differential input stage for Channel B. The noninverting B input must be driven in conjunction with the inverting B input.                                                                                                                                                                                   |
-|         7 | -INB       | Inverting analog input of the differential input stage for Channel B. The inverting B input must be driven in conjunction with the noninverting B input.                                                                                                                                                                                      |
-|         8 | GND        | Analog Ground.                                                                                                                                                                                                                                                                                                                                |
-|         9 | GND        | Analog Ground.                                                                                                                                                                                                                                                                                                                                |
-|        10 | LEB        | One of two complementary inputs for Channel B Latch Enable. In the compare mode (logic low), the output will track changes at the input of the comparator. In the latch mode (logic high), the output will reflect the input state just prior to the comparator's being placed in the latch mode. LEB must be driven in conjunction with LEB. |
-|        11 | LEB        | One of two complementary inputs for Channel B Latch Enable. In the compare mode (logic high), the output will track changes at the input of the comparator. In the latch mode (logic low), the output will reflect the input state just prior to the comparator's being placed in the latch mode. LEB must be driven in conjunction with LEB. |
-|        12 | NC         | No Connect. Do not connect to this pin.                                                                                                                                                                                                                                                                                                       |
-|        13 | V DD       | Logic Supply Terminal.                                                                                                                                                                                                                                                                                                                        |
-|        14 | QB         | One of two complementary outputs for Channel B. QB will be at logic low if the analog voltage at the noninverting input is greater than the analog voltage at the inverting input (provided the comparator is in the compare mode). See the LEB description (Pin 11) for more information.                                                    |
-|        15 | QB         | One of two complementary outputs for Channel B. QB will be at logic high if the analog voltage at the noninverting input is greater than the analog voltage at the inverting input (provided the comparator is in the compare mode). See the LEB description (Pin 11) for more information.                                                   |
-|        16 | V DD       | Logic Supply Terminal.                                                                                                                                                                                                                                                                                                                        |
-|        17 | V EE       | Negative Supply Terminal.                                                                                                                                                                                                                                                                                                                     |
-|        18 | NC         | No Connect. Do not connect to this pin.                                                                                                                                                                                                                                                                                                       |
-|        19 | V EE       | Negative Supply Terminal.                                                                                                                                                                                                                                                                                                                     |
-|        20 | V CC       | Positive Supply Terminal.                                                                                                                                                                                                                                                                                                                     |
-|        21 | V CC       | Positive Supply Terminal.                                                                                                                                                                                                                                                                                                                     |
-|        22 | V EE       | Negative Supply Terminal.                                                                                                                                                                                                                                                                                                                     |
-|        23 | NC         | No Connect. Do not connect to this pin.                                                                                                                                                                                                                                                                                                       |
+| Pin No. | Mnemonic | Function |
+| - | - | - |
+| 1 | GND | Analog Ground. |
+| 2 | -INA | Inverting analog input of the differential input stage for Channel A. The inverting A input must be driven in conjunction with the noninverting A input. |
+| 3 | +INA | Noninverting analog input of the differential input stage for Channel A. The noninverting A input must be driven in conjunction with the inverting A input. |
+| 4 | V CC | Positive Supply Terminal. |
+| 5 | V CC | Positive Supply Terminal. |
+| 6 | +INB | Noninverting analog input of the differential input stage for Channel B. The noninverting B input must be driven in conjunction with the inverting B input. |
+| 7 | -INB | Inverting analog input of the differential input stage for Channel B. The inverting B input must be driven in conjunction with the noninverting B input. |
+| 8 | GND | Analog Ground. |
+| 9 | GND | Analog Ground. |
+| 10 | LEB | One of two complementary inputs for Channel B Latch Enable. In the compare mode (logic low), the output will track changes at the input of the comparator. In the latch mode (logic high), the output will reflect the input state just prior to the comparator's being placed in the latch mode. LEB must be driven in conjunction with LEB. |
+| 11 | LEB | One of two complementary inputs for Channel B Latch Enable. In the compare mode (logic high), the output will track changes at the input of the comparator. In the latch mode (logic low), the output will reflect the input state just prior to the comparator's being placed in the latch mode. LEB must be driven in conjunction with LEB. |
+| 12 | NC | No Connect. Do not connect to this pin. |
+| 13 | V DD | Logic Supply Terminal. |
+| 14 | QB | One of two complementary outputs for Channel B. QB will be at logic low if the analog voltage at the noninverting input is greater than the analog voltage at the inverting input (provided the comparator is in the compare mode). See the LEB description (Pin 11) for more information. |
+| 15 | QB | One of two complementary outputs for Channel B. QB will be at logic high if the analog voltage at the noninverting input is greater than the analog voltage at the inverting input (provided the comparator is in the compare mode). See the LEB description (Pin 11) for more information. |
+| 16 | V DD | Logic Supply Terminal. |
+| 17 | V EE | Negative Supply Terminal. |
+| 18 | NC | No Connect. Do not connect to this pin. |
+| 19 | V EE | Negative Supply Terminal. |
+| 20 | V CC | Positive Supply Terminal. |
+| 21 | V CC | Positive Supply Terminal. |
+| 22 | V EE | Negative Supply Terminal. |
+| 23 | NC | No Connect. Do not connect to this pin. |
 
 ## Data Sheet
 
 ## ADCMP567
 
-|   Pin No. | Mnemonic   | Function                                                                                                                                                                                                                                                                                                                                      |
-|-----------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|        24 | V EE       | Negative Supply Terminal.                                                                                                                                                                                                                                                                                                                     |
-|        25 | V DD       | Logic Supply Terminal.                                                                                                                                                                                                                                                                                                                        |
-|        26 | QA         | One of two complementary outputs for Channel A. QAwill be at logic high if the analog voltage at the noninverting input is greater than the analog voltage at the inverting input (provided the comparator is in the compare mode). See the LEA description (Pin 30) for more information.                                                    |
-|        27 | QA         | One of two complementary outputs for Channel A. QA will be at logic low if the analog voltage at the noninverting input is greater than the analog voltage at the inverting input (provided the comparator is in the compare mode). See the LEA description (Pin 30) for more information.                                                    |
-|        28 | V DD       | Logic Supply Terminal.                                                                                                                                                                                                                                                                                                                        |
-|        29 | NC         | No Connect. Do not connect to this pin.                                                                                                                                                                                                                                                                                                       |
-|        30 | LEA        | One of two complementary inputs for Channel A Latch Enable. In the compare mode (logic high), the output will track changes at the input of the comparator. In the latch mode (logic low), the output will reflect the input state just prior to the comparator's being placed in the latch mode. LEA must be driven in conjunction with LEA. |
-|        31 | LEA        | One of two complementary inputs for Channel A Latch Enable. In the compare mode (logic low), the output will track changes at the input of the comparator. In the latch mode (logic high), the output will reflect the input state just prior to the comparator's being placed in the latch mode. LEA must be driven in conjunction with LEA. |
-|        32 | GND EPAD   | Analog Ground. Exposed Pad. The recommended connection for the exposed pad is ground.                                                                                                                                                                                                                                                         |
+| Pin No. | Mnemonic | Function |
+| - | - | - |
+| 24 | V EE | Negative Supply Terminal. |
+| 25 | V DD | Logic Supply Terminal. |
+| 26 | QA | One of two complementary outputs for Channel A. QAwill be at logic high if the analog voltage at the noninverting input is greater than the analog voltage at the inverting input (provided the comparator is in the compare mode). See the LEA description (Pin 30) for more information. |
+| 27 | QA | One of two complementary outputs for Channel A. QA will be at logic low if the analog voltage at the noninverting input is greater than the analog voltage at the inverting input (provided the comparator is in the compare mode). See the LEA description (Pin 30) for more information. |
+| 28 | V DD | Logic Supply Terminal. |
+| 29 | NC | No Connect. Do not connect to this pin. |
+| 30 | LEA | One of two complementary inputs for Channel A Latch Enable. In the compare mode (logic high), the output will track changes at the input of the comparator. In the latch mode (logic low), the output will reflect the input state just prior to the comparator's being placed in the latch mode. LEA must be driven in conjunction with LEA. |
+| 31 | LEA | One of two complementary inputs for Channel A Latch Enable. In the compare mode (logic low), the output will track changes at the input of the comparator. In the latch mode (logic high), the output will reflect the input state just prior to the comparator's being placed in the latch mode. LEA must be driven in conjunction with LEA. |
+| 32 | GND EPAD | Analog Ground. Exposed Pad. The recommended connection for the exposed pad is ground. |
 
 ## TIMING INFORMATION
 
@@ -259,18 +259,18 @@ The timing diagram in Figure 3 shows the ADCMP567 compare and latch features. Ta
 
 Table 4. Timing Descriptions
 
-| Symbol   | Timing                            | Description                                                                                                                                                       |
-|----------|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| t PDH    | Input to output high delay        | Propagation delay measured from the time the input signal crosses the reference (± the input offset voltage) to the 50% point of an output low-to-high transition |
-| t PDL    | Input to output low delay         | Propagation delay measured from the time the input signal crosses the reference (± the input offset voltage) to the 50% point of an output high-to-low transition |
-| t PLOH   | Latch enable to output high delay | Propagation delay measured from the 50% point of the Latch Enable signal low-to-high transition to the 50% point of an output low-to-high transition              |
-| t PLOL   | Latch enable to output low delay  | Propagation delay measured from the 50% point of the Latch Enable signal low-to-high transition to the 50% point of an output high-to-low transition              |
-| t H      | Minimum hold time                 | Minimum time after the negative transition of the Latch Enable signal that the input signal must remain unchanged to be acquired and held at the outputs          |
-| t PL     | Minimum latch enable pulse width  | Minimum time that the Latch Enable signal must be high to acquire an input signal change                                                                          |
-| t S      | Minimum setup time                | Minimum time before the negative transition of the Latch Enable signal that an input signal change must be present to be acquired and held at the outputs         |
-| t R      | Output rise time                  | Amount of time required to transition from a low to a high output as measured at the 20% and 80% points                                                           |
-| t F      | Output fall time                  | Amount of time required to transition from a high to a low output as measured at the 20% and 80% points                                                           |
-| V OD     | Voltage overdrive                 | Difference between the differential input and reference input voltages                                                                                            |
+| Symbol | Timing | Description |
+| - | - | - |
+| t PDH | Input to output high delay | Propagation delay measured from the time the input signal crosses the reference (± the input offset voltage) to the 50% point of an output low-to-high transition |
+| t PDL | Input to output low delay | Propagation delay measured from the time the input signal crosses the reference (± the input offset voltage) to the 50% point of an output high-to-low transition |
+| t PLOH | Latch enable to output high delay | Propagation delay measured from the 50% point of the Latch Enable signal low-to-high transition to the 50% point of an output low-to-high transition |
+| t PLOL | Latch enable to output low delay | Propagation delay measured from the 50% point of the Latch Enable signal low-to-high transition to the 50% point of an output high-to-low transition |
+| t H | Minimum hold time | Minimum time after the negative transition of the Latch Enable signal that the input signal must remain unchanged to be acquired and held at the outputs |
+| t PL | Minimum latch enable pulse width | Minimum time that the Latch Enable signal must be high to acquire an input signal change |
+| t S | Minimum setup time | Minimum time before the negative transition of the Latch Enable signal that an input signal change must be present to be acquired and held at the outputs |
+| t R | Output rise time | Amount of time required to transition from a low to a high output as measured at the 20% and 80% points |
+| t F | Output fall time | Amount of time required to transition from a high to a low output as measured at the 20% and 80% points |
+| V OD | Voltage overdrive | Difference between the differential input and reference input voltages |
 
 ## APPLICATIONS INFORMATION
 
@@ -436,9 +436,9 @@ Figure 23. 32-Lead Lead Frame Chip Scale Package [LFCSP] 5 mm × 5 mm Body and 0
 
 Dimensions shown in millimeters
 
-| Model 1      | Temperature Range   | Package Description                           | Package Option   |
-|--------------|---------------------|-----------------------------------------------|------------------|
-| ADCMP567BCPZ | -40°C to +85°C      | 32-Lead Lead Frame Chip Scale Package [LFCSP] | CP-32-7          |
+| Model 1 | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| ADCMP567BCPZ | -40°C to +85°C | 32-Lead Lead Frame Chip Scale Package [LFCSP] | CP-32-7 |
 
 ## ORDERING GUIDE
 

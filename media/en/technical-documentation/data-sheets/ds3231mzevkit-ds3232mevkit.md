@@ -31,8 +31,8 @@ Evaluate: DS3231M or DS3232M
 
 ## EV Kit Files
 
-| FILE            | DECRIPTION          |
-|-----------------|---------------------|
+| FILE | DECRIPTION |
+| - | - |
 | DS323XEVKit.exe | Application program |
 
 Ordering Information appears at end of data sheet.
@@ -333,33 +333,33 @@ See the Software Procedure section.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                    |
-|---------------|-------|----------------------------------------------------------------|
-| C1, C6        |     2 | 0.1µF X7R ceramic capacitors (0805) TDK CGA4J2X7R2A104K        |
-| C2            |     1 | 0.01µF X7R ceramic capacitor (0805) TDK C2012X7R2A103KT        |
-| C3            |     1 | 0.1µF X7R ceramic capacitor (0805)                             |
-| C4            |     1 | 47µF 16V 20% tantalum capacitor Vishay/Sprague 595D476X0016C2T |
-| C5            |     1 | 1µF X7R ceramic capacitor (0805) TDK CGJ4J2X7R1C105K           |
-| D1            |     1 | LED                                                            |
-| J1            |     1 | Right-angle BNC AMP 5227161-1                                  |
-| J2            |     1 | Red banana jack Deltron 571-0500                               |
-| J3            |     1 | Yellow banana jack Deltron 571-0700                            |
-| J4            |     1 | Black banana jack Deltron 571-0100                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C6 | 2 | 0.1µF X7R ceramic capacitors (0805) TDK CGA4J2X7R2A104K |
+| C2 | 1 | 0.01µF X7R ceramic capacitor (0805) TDK C2012X7R2A103KT |
+| C3 | 1 | 0.1µF X7R ceramic capacitor (0805) |
+| C4 | 1 | 47µF 16V 20% tantalum capacitor Vishay/Sprague 595D476X0016C2T |
+| C5 | 1 | 1µF X7R ceramic capacitor (0805) TDK CGJ4J2X7R1C105K |
+| D1 | 1 | LED |
+| J1 | 1 | Right-angle BNC AMP 5227161-1 |
+| J2 | 1 | Red banana jack Deltron 571-0500 |
+| J3 | 1 | Yellow banana jack Deltron 571-0700 |
+| J4 | 1 | Black banana jack Deltron 571-0100 |
 
 ## Evaluate: DS3231M or DS3232M
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| J5            |     1 | Blue banana jack Deltron 571-0200                                      |
-| J6-J8         |     3 | 2-pin headers 3M 961102-6404-AR or Sullins SPC02SYAN                   |
-| R1, R2        |     2 | 10kΩ ±1% resistors (0805)                                              |
-| R3            |     1 | 499Ω ±1% resistor (0805)                                               |
-| S1            |     1 | Pushbutton switch C&K KSR231GLFS                                       |
-| U1            |     1 | ±5ppm, I 2 C real-time clock (8 SO) Maxim DS3231MZ+                    |
-| U1            |     1 | ±5ppm, I 2 C real-time clock with SRAM (8 SO) Maxim DS3232MZ+          |
-| U2            |     1 | USB HID communications module for evaluation kits Maxim DS3900H2EVKIT# |
-| U3            |     2 | Header, 8 x 2 FCI 67997-116HLF                                         |
-| -             |     1 | PCB: DS323X EV KIT                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J5 | 1 | Blue banana jack Deltron 571-0200 |
+| J6-J8 | 3 | 2-pin headers 3M 961102-6404-AR or Sullins SPC02SYAN |
+| R1, R2 | 2 | 10kΩ ±1% resistors (0805) |
+| R3 | 1 | 499Ω ±1% resistor (0805) |
+| S1 | 1 | Pushbutton switch C&K KSR231GLFS |
+| U1 | 1 | ±5ppm, I 2 C real-time clock (8 SO) Maxim DS3231MZ+ |
+| U1 | 1 | ±5ppm, I 2 C real-time clock with SRAM (8 SO) Maxim DS3232MZ+ |
+| U2 | 1 | USB HID communications module for evaluation kits Maxim DS3900H2EVKIT# |
+| U3 | 2 | Header, 8 x 2 FCI 67997-116HLF |
+| - | 1 | PCB: DS323X EV KIT |
 
 # Denotes an RoHS-compliant device that may include lead(Pb) that is exempt under the RoHS requirements.
 
@@ -383,10 +383,10 @@ Figure 11. DS323X EV Kit PCB Layout-Bottom
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | DS3231MZ EVKIT# | EV Kit |
-| DS3232M EVKIT#  | EV Kit |
+| DS3232M EVKIT# | EV Kit |
 
 #Denotes an RoHS-compliant device that may include lead(Pb) that is exempt under the RoHS requirements.
 
@@ -396,9 +396,9 @@ Evaluate: DS3231M or DS3232M
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/14            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/14 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

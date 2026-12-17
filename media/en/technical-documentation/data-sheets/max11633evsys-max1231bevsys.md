@@ -49,53 +49,53 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## MAX116XX SPI Master Board
 
-| DESIGNATION                         |   QTY | DESCRIPTION                                             |
-|-------------------------------------|-------|---------------------------------------------------------|
-| J1                                  |     1 | Dual-row, 20-pin (2 x 10) right- angle male header      |
-| J2                                  |     0 | Not installed, dual-row 24-pin (2 x 12) header          |
-| J3                                  |     1 | USB type-B right-angle PC-mount receptacle              |
-| JSPI                                |     0 | Not installed, 6-pin header                             |
-| JTAG1                               |     1 | 6-pin header                                            |
-| JTAG2                               |     1 | Dual-row, 10-pin (2 x 5) header                         |
-| JU1-JU4                             |     0 | Not installed, 2-pin headers                            |
-| JU5                                 |     0 | Not installed, 3-pin header                             |
-| JU6-JU9                             |     4 | 2-pin headers                                           |
-| JU10                                |     1 | 3-pin header                                            |
-| L1                                  |     1 | Ferrite bead (0603) TDK MMZ1608R301A                    |
-| L2                                  |     1 | 22 F H, 0.11 I , 300mA inductor Coilcraft DS1608C-223ML |
-| LED1, LED2, LED3                    |     3 | Red LEDs (0603)                                         |
-| R1, R3, R4, R19, R21, R22, R23, R24 |     8 | 4.7k I Q 5% resistors (0603)                            |
-| R2, R16, R17, R18                   |     4 | 100 I Q 5% resistors (0603)                             |
-| R5                                  |     1 | 390 I Q 5% resistor (0603)                              |
-| R6, R7, R8, R27, R36                |     5 | 10k I Q 5% resistors (0603)                             |
-| R9, R10, R11                        |     3 | 200 I Q 5% resistors (0603)                             |
-| R12, R14, R25, R29                  |     4 | 10 I Q 5% resistors (0603)                              |
-| R13                                 |     1 | 150 I Q 5% resistor (0603)                              |
-| R15                                 |     1 | 56 I Q 5% resistor (0603)                               |
-| R20, R28                            |     2 | 680 I Q 5% resistors (0603)                             |
-| R26                                 |     1 | 1k I Q 5% resistor (0603)                               |
-| R30                                 |     1 | 18.7k I Q 1% resistor (0603)                            |
-| R31, R43, R44, R46, R50, R53        |     6 | 10k I Q 1% resistors (0603)                             |
-| R32, R33                            |     2 | 27 I Q 5% resistors (0603)                              |
-| R34                                 |     1 | 1.5k I Q 5% resistor (0603)                             |
-| R35                                 |     1 | 2.2k I Q 5% resistor (0603)                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | Dual-row, 20-pin (2 x 10) right- angle male header |
+| J2 | 0 | Not installed, dual-row 24-pin (2 x 12) header |
+| J3 | 1 | USB type-B right-angle PC-mount receptacle |
+| JSPI | 0 | Not installed, 6-pin header |
+| JTAG1 | 1 | 6-pin header |
+| JTAG2 | 1 | Dual-row, 10-pin (2 x 5) header |
+| JU1-JU4 | 0 | Not installed, 2-pin headers |
+| JU5 | 0 | Not installed, 3-pin header |
+| JU6-JU9 | 4 | 2-pin headers |
+| JU10 | 1 | 3-pin header |
+| L1 | 1 | Ferrite bead (0603) TDK MMZ1608R301A |
+| L2 | 1 | 22 F H, 0.11 I , 300mA inductor Coilcraft DS1608C-223ML |
+| LED1, LED2, LED3 | 3 | Red LEDs (0603) |
+| R1, R3, R4, R19, R21, R22, R23, R24 | 8 | 4.7k I Q 5% resistors (0603) |
+| R2, R16, R17, R18 | 4 | 100 I Q 5% resistors (0603) |
+| R5 | 1 | 390 I Q 5% resistor (0603) |
+| R6, R7, R8, R27, R36 | 5 | 10k I Q 5% resistors (0603) |
+| R9, R10, R11 | 3 | 200 I Q 5% resistors (0603) |
+| R12, R14, R25, R29 | 4 | 10 I Q 5% resistors (0603) |
+| R13 | 1 | 150 I Q 5% resistor (0603) |
+| R15 | 1 | 56 I Q 5% resistor (0603) |
+| R20, R28 | 2 | 680 I Q 5% resistors (0603) |
+| R26 | 1 | 1k I Q 5% resistor (0603) |
+| R30 | 1 | 18.7k I Q 1% resistor (0603) |
+| R31, R43, R44, R46, R50, R53 | 6 | 10k I Q 1% resistors (0603) |
+| R32, R33 | 2 | 27 I Q 5% resistors (0603) |
+| R34 | 1 | 1.5k I Q 5% resistor (0603) |
+| R35 | 1 | 2.2k I Q 5% resistor (0603) |
 
-| DESIGNATION                                               |   QTY | DESCRIPTION                                                                 |
-|-----------------------------------------------------------|-------|-----------------------------------------------------------------------------|
-| C1-C17                                                    |    17 | 47nF Q 10%, 16V, X7R ceramic capacitors (0603) Murata GRM188R71C473K        |
-| C18-C33                                                   |    16 | 1nF Q 10%, 50V, X7R ceramic capacitors (0603) Murata GRM188R71H102K         |
-| C34, C52                                                  |     2 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C105K        |
-| C35, C42, C46, C50, C53-C56, C60, C61, C62, C64, C65, C66 |    14 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K         |
-| C36, C39                                                  |     2 | 0.01 F F Q 10%, 50V, X7R ceramic capacitors (0603) Murata GRM188R71H103K    |
-| C37, C44, C45                                             |     3 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J          |
-| C38                                                       |     1 | 15pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H150J           |
-| C40, C41                                                  |     2 | 39pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H390J          |
-| C43, C49, C51, C63, C67, C68, C70                         |     7 | 10 F F Q 10%, 25V, X5R ceramic capacitors (1206) Murata GRM31CR61E106K      |
-| C47, C48, C69                                             |     3 | 4.7 F F Q 10%, 25V X5R ceramic capacitors (1206) Murata GRM31CR71E475M      |
-| C57                                                       |     1 | 0.033 F F Q 10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
-| C58, C59                                                  |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J          |
-| C71, C72                                                  |     2 | 47 F F Q 20%, 6.3V capacitors (B1) SANYO 6TPC47MB                           |
-| DGND, DVDD                                                |     2 | Uninsulated banana jacks                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C17 | 17 | 47nF Q 10%, 16V, X7R ceramic capacitors (0603) Murata GRM188R71C473K |
+| C18-C33 | 16 | 1nF Q 10%, 50V, X7R ceramic capacitors (0603) Murata GRM188R71H102K |
+| C34, C52 | 2 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C105K |
+| C35, C42, C46, C50, C53-C56, C60, C61, C62, C64, C65, C66 | 14 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C36, C39 | 2 | 0.01 F F Q 10%, 50V, X7R ceramic capacitors (0603) Murata GRM188R71H103K |
+| C37, C44, C45 | 3 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| C38 | 1 | 15pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H150J |
+| C40, C41 | 2 | 39pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H390J |
+| C43, C49, C51, C63, C67, C68, C70 | 7 | 10 F F Q 10%, 25V, X5R ceramic capacitors (1206) Murata GRM31CR61E106K |
+| C47, C48, C69 | 3 | 4.7 F F Q 10%, 25V X5R ceramic capacitors (1206) Murata GRM31CR71E475M |
+| C57 | 1 | 0.033 F F Q 10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
+| C58, C59 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C71, C72 | 2 | 47 F F Q 20%, 6.3V capacitors (B1) SANYO 6TPC47MB |
+| DGND, DVDD | 2 | Uninsulated banana jacks |
 
 <!-- image -->
 
@@ -109,59 +109,59 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## MAX116XX SPI Master Board (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                        |
-|---------------|-------|----------------------------------------------------|
-| U9            |     1 | 93C46-type 3-wire EEPROM (8 SO)                    |
-| U10           |     1 | LDO (6 SOT23) Maxim MAX1983EUT+                    |
-| U12           |     1 | Step-up regulator (8 F MAX M ) Maxim MAX1795EUA+   |
-| Y1            |     1 | 50MHz oscillator                                   |
-| Y2            |     1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0  |
-| Y3            |     0 | Not installed, crystal                             |
-| Y4            |     1 | 16MHz crystal Hong Kong X'tals SSM16000N1HK188F0-0 |
-| -             |     1 | USB high-speed A-to-B cables, 6ft                  |
-| -             |     5 | Shunts                                             |
-| -             |     1 | PCB: MAX116XX SPI MASTER BOARD                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U9 | 1 | 93C46-type 3-wire EEPROM (8 SO) |
+| U10 | 1 | LDO (6 SOT23) Maxim MAX1983EUT+ |
+| U12 | 1 | Step-up regulator (8 F MAX M ) Maxim MAX1795EUA+ |
+| Y1 | 1 | 50MHz oscillator |
+| Y2 | 1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0 |
+| Y3 | 0 | Not installed, crystal |
+| Y4 | 1 | 16MHz crystal Hong Kong X'tals SSM16000N1HK188F0-0 |
+| - | 1 | USB high-speed A-to-B cables, 6ft |
+| - | 5 | Shunts |
+| - | 1 | PCB: MAX116XX SPI MASTER BOARD |
 
 ## MAX1231B EV Kit Daughter Board
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                             |
-|-----------------|-------|-------------------------------------------------------------------------|
-| C14-C29         |    16 | 0.01 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C103K |
-| C30, C31, C32   |     3 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K  |
-| D1              |     1 | Red LED (0603)                                                          |
-| GND             |     3 | Black multipurpose test points                                          |
-| J1              |     1 | 20-pin (2 x 10) right-angle female header                               |
-| J2, J3          |     2 | Dual-row, 16-pin (2 x 8) headers                                        |
-| JU1, JU2, JU4   |     3 | 3-pin headers                                                           |
-| R1              |     1 | 470 I Q 5% resistor (0603)                                              |
-| R3-R18          |    16 | 10 I Q 5% resistors (0603)                                              |
-| REF+, REF-, VDD |     3 | Red multipurpose test points                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C14-C29 | 16 | 0.01 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C103K |
+| C30, C31, C32 | 3 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K |
+| D1 | 1 | Red LED (0603) |
+| GND | 3 | Black multipurpose test points |
+| J1 | 1 | 20-pin (2 x 10) right-angle female header |
+| J2, J3 | 2 | Dual-row, 16-pin (2 x 8) headers |
+| JU1, JU2, JU4 | 3 | 3-pin headers |
+| R1 | 1 | 470 I Q 5% resistor (0603) |
+| R3-R18 | 16 | 10 I Q 5% resistors (0603) |
+| REF+, REF-, VDD | 3 | Red multipurpose test points |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                        |
-|---------------|-------|----------------------------------------------------|
-| R37-R41       |     0 | Not installed, resistors-short (PC trace)          |
-| R42, R45, R51 |     3 | 100k I Q 5% resistors (0603)                       |
-| R47           |     1 | 20k I Q 1% resistor (0603)                         |
-| R48           |     1 | 470 I Q 5% resistor (0603)                         |
-| R49           |     1 | 30k I Q 1% resistor (0603)                         |
-| R52           |     1 | 34k I Q 1% resistor (0603)                         |
-| R54           |     1 | 1M I Q 5% resistor (0603)                          |
-| S1            |     1 | 4-position switch                                  |
-| U1            |     1 | Spartan 3A FPGA (144 TQFP) Xilinx XC3S50A-4TQG144I |
-| U2            |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+   |
-| U3            |     0 | Not installed, Xilinx PROM                         |
-| U4            |     1 | Atmel SPI Flash (8 SO) Atmel AT45DB161D-SU         |
-| U5            |     1 | SRAM (48 TSOP) Cypress CY62167DV30LL-55ZXI         |
-| U6, U7, U11   |     3 | LDOs (16 TSSOP-EP*) Maxim MAX1793EUE50+            |
-| U8            |     1 | USB-to-UART converter (32 TQFP)                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R37-R41 | 0 | Not installed, resistors-short (PC trace) |
+| R42, R45, R51 | 3 | 100k I Q 5% resistors (0603) |
+| R47 | 1 | 20k I Q 1% resistor (0603) |
+| R48 | 1 | 470 I Q 5% resistor (0603) |
+| R49 | 1 | 30k I Q 1% resistor (0603) |
+| R52 | 1 | 34k I Q 1% resistor (0603) |
+| R54 | 1 | 1M I Q 5% resistor (0603) |
+| S1 | 1 | 4-position switch |
+| U1 | 1 | Spartan 3A FPGA (144 TQFP) Xilinx XC3S50A-4TQG144I |
+| U2 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U3 | 0 | Not installed, Xilinx PROM |
+| U4 | 1 | Atmel SPI Flash (8 SO) Atmel AT45DB161D-SU |
+| U5 | 1 | SRAM (48 TSOP) Cypress CY62167DV30LL-55ZXI |
+| U6, U7, U11 | 3 | LDOs (16 TSSOP-EP*) Maxim MAX1793EUE50+ |
+| U8 | 1 | USB-to-UART converter (32 TQFP) |
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                            |
-|-----------------|-------|------------------------------------------------------------------------|
-| AIN0-AIN15      |    16 | Yellow multipurpose test points                                        |
-| C1, C4          |     2 | 1 F F Q 10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A105K   |
-| C2, C3          |     2 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
-| C5, C6, C7, C12 |     4 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
-| C8-C11, C33     |     0 | Not installed, ceramic capacitors (0603)                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| AIN0-AIN15 | 16 | Yellow multipurpose test points |
+| C1, C4 | 2 | 1 F F Q 10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A105K |
+| C2, C3 | 2 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
+| C5, C6, C7, C12 | 4 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C8-C11, C33 | 0 | Not installed, ceramic capacitors (0603) |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -177,62 +177,62 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## MAX1231B EV Kit Daughter Board (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                    |
-|---------------|-------|------------------------------------------------|
-| U3            |     0 | Not installed, voltage reference (8 SO)        |
-| U4            |     1 | Level translator (24 TSSOP) Maxim MAX3002EEUP+ |
-| -             |     3 | Shunts                                         |
-| -             |     1 | PCB: MAX1231B EVALUATION KIT                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U3 | 0 | Not installed, voltage reference (8 SO) |
+| U4 | 1 | Level translator (24 TSSOP) Maxim MAX3002EEUP+ |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX1231B EVALUATION KIT |
 
 ## MAX11633 EV Kit Daughter Board
 
-| DESIGNATION   |   QTY | DESCRIPTION                                         |
-|---------------|-------|-----------------------------------------------------|
-| J1            |     1 | 20-pin (2 x 10) right-angle female header           |
-| J2, J3        |     2 | Dual-row, 16-pin (2 x 8) headers                    |
-| JU1, JU2, JU4 |     3 | 3-pin headers                                       |
-| R1            |     1 | 470 I Q 5% resistor (0603)                          |
-| R3-R18        |    16 | 10 I Q 5% resistors (0603)                          |
-| REF, VDD      |     2 | Red multipurpose test points                        |
-| SW1, SW2      |     2 | 8-channel SPST DIP switches                         |
-| U1            |     1 | 12-bit, 16-channel ADC (24 QSOP) Maxim MAX11633EEG+ |
-| U2            |     1 | Voltage reference (8 SO) Maxim MAX6126AASA25+       |
-| U3            |     0 | Not installed, voltage reference (8 SO)             |
-| U4            |     1 | Level translator (24 TSSOP) Maxim MAX3002EEUP+      |
-| -             |     3 | Shunts                                              |
-| -             |     1 | PCB: MAX11633 EVALUATION KIT                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | 20-pin (2 x 10) right-angle female header |
+| J2, J3 | 2 | Dual-row, 16-pin (2 x 8) headers |
+| JU1, JU2, JU4 | 3 | 3-pin headers |
+| R1 | 1 | 470 I Q 5% resistor (0603) |
+| R3-R18 | 16 | 10 I Q 5% resistors (0603) |
+| REF, VDD | 2 | Red multipurpose test points |
+| SW1, SW2 | 2 | 8-channel SPST DIP switches |
+| U1 | 1 | 12-bit, 16-channel ADC (24 QSOP) Maxim MAX11633EEG+ |
+| U2 | 1 | Voltage reference (8 SO) Maxim MAX6126AASA25+ |
+| U3 | 0 | Not installed, voltage reference (8 SO) |
+| U4 | 1 | Level translator (24 TSSOP) Maxim MAX3002EEUP+ |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX11633 EVALUATION KIT |
 
 ## MAX11635 EV Kit Daughter Board
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                             |
-|----------------------|-------|-------------------------------------------------------------------------|
-| C5, C6, C7, C12, C18 |     5 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K  |
-| C8-C11               |     0 | Not installed, ceramic capacitors (0603)                                |
-| C14-C17              |     4 | 0.01 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C103K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C5, C6, C7, C12, C18 | 5 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C8-C11 | 0 | Not installed, ceramic capacitors (0603) |
+| C14-C17 | 4 | 0.01 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C103K |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                         |
-|---------------|-------|-----------------------------------------------------|
-| SW1, SW2      |     2 | 8-channel SPST DIP switches                         |
-| U1            |     1 | 12-bit, 16-channel ADC (24 QSOP) Maxim MAX1231BEEG+ |
-| U2            |     1 | Voltage reference (8 SO) Maxim MAX6126AASA25+       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| SW1, SW2 | 2 | 8-channel SPST DIP switches |
+| U1 | 1 | 12-bit, 16-channel ADC (24 QSOP) Maxim MAX1231BEEG+ |
+| U2 | 1 | Voltage reference (8 SO) Maxim MAX6126AASA25+ |
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                             |
-|-----------------|-------|-------------------------------------------------------------------------|
-| AIN0-AIN15      |    16 | Yellow multipurpose test points                                         |
-| C1, C4          |     2 | 1 F F Q 10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A105K    |
-| C2, C3          |     2 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M  |
-| C5, C6, C7, C12 |     4 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K  |
-| C8-C11          |     0 | Not installed, ceramic capacitors (0603)                                |
-| C14-C29         |    16 | 0.01 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C103K |
-| C30, C31, C32   |     3 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K  |
-| D1              |     1 | Red LED (0603)                                                          |
-| GND             |     2 | Black multipurpose test points                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| AIN0-AIN15 | 16 | Yellow multipurpose test points |
+| C1, C4 | 2 | 1 F F Q 10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A105K |
+| C2, C3 | 2 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
+| C5, C6, C7, C12 | 4 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C8-C11 | 0 | Not installed, ceramic capacitors (0603) |
+| C14-C29 | 16 | 0.01 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C103K |
+| C30, C31, C32 | 3 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K |
+| D1 | 1 | Red LED (0603) |
+| GND | 2 | Black multipurpose test points |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| AIN0-AIN3     |     4 | Yellow multipurpose test points                                        |
-| C1, C4        |     2 | 1 F F Q 10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A105K   |
-| C2, C3        |     2 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| AIN0-AIN3 | 4 | Yellow multipurpose test points |
+| C1, C4 | 2 | 1 F F Q 10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A105K |
+| C2, C3 | 2 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
 
 <!-- image -->
 
@@ -246,51 +246,51 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 MAX11635 EV Kit Daughter Board (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                        |
-|---------------|-------|----------------------------------------------------|
-| SW1           |     1 | 8-channel SPST DIP switch                          |
-| U1            |     1 | 12-bit, 4-channel ADC (16 QSOP) Maxim MAX11635EEE+ |
-| U2            |     1 | Voltage reference (8 SO) Maxim MAX6126AASA25+      |
-| U3            |     0 | Not installed, voltage reference (8 SO)            |
-| U4            |     1 | Level translator (24 TSSOP) Maxim MAX3002EEUP+     |
-| -             |     3 | Shunts                                             |
-| -             |     1 | PCB: MAX11635 EVALUATION KIT                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| SW1 | 1 | 8-channel SPST DIP switch |
+| U1 | 1 | 12-bit, 4-channel ADC (16 QSOP) Maxim MAX11635EEE+ |
+| U2 | 1 | Voltage reference (8 SO) Maxim MAX6126AASA25+ |
+| U3 | 0 | Not installed, voltage reference (8 SO) |
+| U4 | 1 | Level translator (24 TSSOP) Maxim MAX3002EEUP+ |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX11635 EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| SANYO Electric Co., Ltd.               | 619-661-6835 | www.sanyo.com               |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| SANYO Electric Co., Ltd. | 619-661-6835 | www.sanyo.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX1231, MAX11633, or MAX11635 when contacting these component suppliers.
 
 ## MAX1231B/MAX11633/MAX11635 EV System Files
 
-| FILE                    | DESCRIPTION                                   |
-|-------------------------|-----------------------------------------------|
-| INSTALL.EXE             | Installs the EV system files on your computer |
-| MAX116XXSPIMB.EXE       | Application program                           |
-| CDM20600.EXE            | Installs the USB device driver                |
-| UNINSTALL.EXE           | Uninstalls the EV system software             |
-| USB_Driver_Help_200.PDF | USB driver installation help file             |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV system files on your computer |
+| MAX116XXSPIMB.EXE | Application program |
+| CDM20600.EXE | Installs the USB device driver |
+| UNINSTALL.EXE | Uninstalls the EV system software |
+| USB_Driver_Help_200.PDF | USB driver installation help file |
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                            |
-|-----------------|-------|------------------------------------------------------------------------|
-| C30, C31, C32   |     3 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K |
-| D1              |     1 | Red LED (0603)                                                         |
-| GND             |     3 | Black multipurpose test points                                         |
-| J1              |     1 | 20-pin (2 x 10) right-angle female header                              |
-| J2              |     1 | Dual-row, 16-pin (2 x 8) header                                        |
-| JU1, JU2        |     2 | 3-pin headers                                                          |
-| JU4             |     1 | 2-pin header                                                           |
-| R1              |     1 | 470 I Q 5% resistor (0603)                                             |
-| R3-R6           |     4 | 10 I Q 5% resistors (0603)                                             |
-| REF+, REF-, VDD |     3 | Red multipurpose test points                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C30, C31, C32 | 3 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K |
+| D1 | 1 | Red LED (0603) |
+| GND | 3 | Black multipurpose test points |
+| J1 | 1 | 20-pin (2 x 10) right-angle female header |
+| J2 | 1 | Dual-row, 16-pin (2 x 8) header |
+| JU1, JU2 | 2 | 3-pin headers |
+| JU4 | 1 | 2-pin header |
+| R1 | 1 | 470 I Q 5% resistor (0603) |
+| R3-R6 | 4 | 10 I Q 5% resistors (0603) |
+| REF+, REF-, VDD | 3 | Red multipurpose test points |
 
 ## MAX1231B/MAX11633/MAX11635 Evaluation Systems
 
@@ -382,12 +382,12 @@ Figure 3. MAX116XX SPI EV System Software Main Window
 
 ## Evaluate: MAX1030/MAX1031/MAX1230/ MAX1231/MAX11624/MAX11625/ MAX11632-MAX11635/MAX11642/MAX11643
 
-|   SCAN1 |   SCANO | SCAN MODE (CHANNEL N IS SELECTED BY BITS CHSEL3-CHSEL0)                        |
-|---------|---------|--------------------------------------------------------------------------------|
-|       0 |       0 | Scans channels O through N.                                                    |
-|       0 |       1 | Scans channels N through the highest numbered channel.                         |
-|       1 |       0 | Scans channel N repeatedly. The averaging register sets the number of results. |
-|       1 |       1 | No scan. Converts channel N once only.                                         |
+| SCAN1 | SCANO | SCAN MODE (CHANNEL N IS SELECTED BY BITS CHSEL3-CHSEL0) |
+| - | - | - |
+| 0 | 0 | Scans channels O through N. |
+| 0 | 1 | Scans channels N through the highest numbered channel. |
+| 1 | 0 | Scans channel N repeatedly. The averaging register sets the number of results. |
+| 1 | 1 | No scan. Converts channel N once only. |
 
 Figure 4. Scanning Configuration Reference Table
 
@@ -535,31 +535,31 @@ Figure 9. Single Conversion Tab
 
 Table 1. Master Board Jumper Settings (JU6-JU10)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                         |
-|----------|------------------|---------------------------------------------------------------------------------------------------------------------|
-| JU6      | 1-2*             | The on-board LDO (U6) provides 3.6V output to the EV system.                                                        |
-| JU6      | Open             | Disconnects the output of the on-board LDO (U6).                                                                    |
-| JU7      | 1-2*             | The on-board LDO (U7) provides 2.5V output to the EV system.                                                        |
-| JU7      | Open             | Disconnects the output of the on-board LDO (U7).                                                                    |
-| JU8      | 1-2*             | The on-board LDO (U8) provides 5V output to the EV system.                                                          |
-| JU8      | 2-3              | Disconnects the output of the on-board LDO (U8).                                                                    |
-| JU9      | 1-2*             | The on-board LDO (U9) provides 1.2V output to the EV system.                                                        |
-| JU9      | Open             | Disconnects the output of the on-board LDO (U9).                                                                    |
-| JU10     | 1-2*             | The EV system is powered by the USB.                                                                                |
-| JU10     | 2-3              | The EV system is powered by an external power supply. Connect the power supply across the DVDD and DGND connectors. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU6 | 1-2* | The on-board LDO (U6) provides 3.6V output to the EV system. |
+| JU6 | Open | Disconnects the output of the on-board LDO (U6). |
+| JU7 | 1-2* | The on-board LDO (U7) provides 2.5V output to the EV system. |
+| JU7 | Open | Disconnects the output of the on-board LDO (U7). |
+| JU8 | 1-2* | The on-board LDO (U8) provides 5V output to the EV system. |
+| JU8 | 2-3 | Disconnects the output of the on-board LDO (U8). |
+| JU9 | 1-2* | The on-board LDO (U9) provides 1.2V output to the EV system. |
+| JU9 | Open | Disconnects the output of the on-board LDO (U9). |
+| JU10 | 1-2* | The EV system is powered by the USB. |
+| JU10 | 2-3 | The EV system is powered by an external power supply. Connect the power supply across the DVDD and DGND connectors. |
 
 Table 2. MAX1231B EV Kit Daughter Board Jumper Settings (JU1, JU2, JU4)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                            |
-|----------|------------------|------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | U1 powered by the 3.6V supply from the master board (MAX1031, MAX1231).                                                |
-| JU1      | 2-3              | U1 powered by the 5V supply from the master board (MAX1030, MAX1230).                                                  |
-| JU1      | Open             | Apply the desired supply voltage (3.6V to 5V) on the VDD test point.                                                   |
-| JU2      | 1-2              | U3 provides the reference voltage to U1. U3 is not installed by default. For the 5V parts, install a 4.096V reference. |
-| JU2      | 2-3*             | U2 provides a 2.5V reference voltage to U1.                                                                            |
-| JU2      | Open             | Apply the desired reference voltage on the REF+ test point.                                                            |
-| JU4      | 1-2              | To use CNVSTAIN15 as the analog input AIN15.                                                                           |
-| JU4      | 2-3*             | To use CNVSTAIN15 as the digital input CNVST .                                                                         |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | U1 powered by the 3.6V supply from the master board (MAX1031, MAX1231). |
+| JU1 | 2-3 | U1 powered by the 5V supply from the master board (MAX1030, MAX1230). |
+| JU1 | Open | Apply the desired supply voltage (3.6V to 5V) on the VDD test point. |
+| JU2 | 1-2 | U3 provides the reference voltage to U1. U3 is not installed by default. For the 5V parts, install a 4.096V reference. |
+| JU2 | 2-3* | U2 provides a 2.5V reference voltage to U1. |
+| JU2 | Open | Apply the desired reference voltage on the REF+ test point. |
+| JU4 | 1-2 | To use CNVSTAIN15 as the analog input AIN15. |
+| JU4 | 2-3* | To use CNVSTAIN15 as the digital input CNVST . |
 
 <!-- image -->
 
@@ -571,29 +571,29 @@ Table 2. MAX1231B EV Kit Daughter Board Jumper Settings (JU1, JU2, JU4)
 
 ## Table 3. MAX11633 Daughter Board Jumper Settings (JU1, JU2, JU4)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                            |
-|----------|------------------|------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | U1 powered by the 3.6V supply from the master board (MAX11625, MAX11633, and MAX11643).                                |
-| JU1      | 2-3              | U1 powered by the 5V supply from the master board (MAX11624, MAX11632, and MAX11642).                                  |
-| JU1      | Open             | Apply the desired supply voltage (3.6V to 5V)on the VDD test point.                                                    |
-| JU2      | 1-2              | U3 provides the reference voltage to U1. U3 is not installed by default. For the 5V parts, install a 4.096V reference. |
-| JU2      | 2-3*             | U2 provides a 2.5V reference voltage to U1.                                                                            |
-| JU2      | Open             | Apply the desired reference voltage on the REF+ test point.                                                            |
-| JU4      | 1-2              | To use CNVST/ AIN15 as the analog input AIN15.                                                                         |
-| JU4      | 2-3*             | To use CNVST/ AIN15 as the digital input CNVST .                                                                       |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | U1 powered by the 3.6V supply from the master board (MAX11625, MAX11633, and MAX11643). |
+| JU1 | 2-3 | U1 powered by the 5V supply from the master board (MAX11624, MAX11632, and MAX11642). |
+| JU1 | Open | Apply the desired supply voltage (3.6V to 5V)on the VDD test point. |
+| JU2 | 1-2 | U3 provides the reference voltage to U1. U3 is not installed by default. For the 5V parts, install a 4.096V reference. |
+| JU2 | 2-3* | U2 provides a 2.5V reference voltage to U1. |
+| JU2 | Open | Apply the desired reference voltage on the REF+ test point. |
+| JU4 | 1-2 | To use CNVST/ AIN15 as the analog input AIN15. |
+| JU4 | 2-3* | To use CNVST/ AIN15 as the digital input CNVST . |
 
 ## Table 4. MAX11635 Daughter Board Jumper Settings (JU1, JU2, JU4)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                            |
-|----------|------------------|------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | U1 powered by the 3.6V supply from the master board (MAX11635).                                                        |
-| JU1      | 2-3              | U1 powered by the 5V supply from the master board (MAX11634).                                                          |
-| JU1      | Open             | Apply the desired supply voltage (3.6V to 5V) on the VDD test point.                                                   |
-| JU2      | 1-2              | U3 provides the reference voltage to U1. U3 is not installed by default. For the 5V parts, install a 4.096V reference. |
-| JU2      | 2-3*             | U2 provides a 2.5V reference voltage to U1.                                                                            |
-| JU2      | Open             | Apply the desired reference voltage on the REF+ test point.                                                            |
-| JU4      | Closed*          | Connects REF- to GND.                                                                                                  |
-| JU4      | Open             | Externally supply a reference voltage to the REF- test point.                                                          |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | U1 powered by the 3.6V supply from the master board (MAX11635). |
+| JU1 | 2-3 | U1 powered by the 5V supply from the master board (MAX11634). |
+| JU1 | Open | Apply the desired supply voltage (3.6V to 5V) on the VDD test point. |
+| JU2 | 1-2 | U3 provides the reference voltage to U1. U3 is not installed by default. For the 5V parts, install a 4.096V reference. |
+| JU2 | 2-3* | U2 provides a 2.5V reference voltage to U1. |
+| JU2 | Open | Apply the desired reference voltage on the REF+ test point. |
+| JU4 | Closed* | Connects REF- to GND. |
+| JU4 | Open | Externally supply a reference voltage to the REF- test point. |
 
 <!-- image -->
 
@@ -897,20 +897,20 @@ Figure 28. MAX11635 Daughter Board PCB Layout-Bottom
 
 ## Ordering Information/Selector Guide
 
-| PART            | COMPATIBLE ADC   | DESCRIPTION                                              |
-|-----------------|------------------|----------------------------------------------------------|
-| MAX1231BEVSYS # | MAX1030BEEG+     | 10-bit, 5V supply, 16-channel, 4.096V internal reference |
-| MAX1231BEVSYS # | MAX1031BEEG+     | 10-bit, 3V supply, 16-channel, 2.5V internal reference   |
-| MAX1231BEVSYS # | MAX1230BEEG+     | 12-bit, 5V supply, 16-channel, 4.096V internal reference |
-| MAX1231BEVSYS # | MAX1231BEEG+*    | 12-bit, 3V supply, 16-channel, 2.5V internal reference   |
-| MAX11633EVSYS # | MAX11624EEG+     | 10-bit, 5V supply, 16-channel, 4.096V internal reference |
-| MAX11633EVSYS # | MAX11625EEG+     | 10-bit, 3V supply, 16-channel, 2.5V internal reference   |
-| MAX11633EVSYS # | MAX11632EEG+     | 12-bit, 5V supply, 16-channel, 4.096V internal reference |
-| MAX11633EVSYS # | MAX11633EEG+*    | 12-bit, 3V supply, 16-channel, 2.5V internal reference   |
-| MAX11633EVSYS # | MAX11642EEG+     | 8-bit, 5V supply, 16-channel, 4.096V internal reference  |
-| MAX11633EVSYS # | MAX11643EEG+     | 8-bit, 3V supply, 16-channel, 2.5V internal reference    |
-| MAX11635EVSYS # | MAX11634EEE+     | 12-bit, 5V supply, 4-channel, 4.096V internal reference  |
-| MAX11635EVSYS # | MAX11635EEE+*    | 12-bit, 3V supply, 4-channel, 2.5V internal reference    |
+| PART | COMPATIBLE ADC | DESCRIPTION |
+| - | - | - |
+| MAX1231BEVSYS # | MAX1030BEEG+ | 10-bit, 5V supply, 16-channel, 4.096V internal reference |
+| MAX1231BEVSYS # | MAX1031BEEG+ | 10-bit, 3V supply, 16-channel, 2.5V internal reference |
+| MAX1231BEVSYS # | MAX1230BEEG+ | 12-bit, 5V supply, 16-channel, 4.096V internal reference |
+| MAX1231BEVSYS # | MAX1231BEEG+* | 12-bit, 3V supply, 16-channel, 2.5V internal reference |
+| MAX11633EVSYS # | MAX11624EEG+ | 10-bit, 5V supply, 16-channel, 4.096V internal reference |
+| MAX11633EVSYS # | MAX11625EEG+ | 10-bit, 3V supply, 16-channel, 2.5V internal reference |
+| MAX11633EVSYS # | MAX11632EEG+ | 12-bit, 5V supply, 16-channel, 4.096V internal reference |
+| MAX11633EVSYS # | MAX11633EEG+* | 12-bit, 3V supply, 16-channel, 2.5V internal reference |
+| MAX11633EVSYS # | MAX11642EEG+ | 8-bit, 5V supply, 16-channel, 4.096V internal reference |
+| MAX11633EVSYS # | MAX11643EEG+ | 8-bit, 3V supply, 16-channel, 2.5V internal reference |
+| MAX11635EVSYS # | MAX11634EEE+ | 12-bit, 5V supply, 4-channel, 4.096V internal reference |
+| MAX11635EVSYS # | MAX11635EEE+* | 12-bit, 3V supply, 4-channel, 2.5V internal reference |
 
 <!-- image -->
 
@@ -922,10 +922,10 @@ Figure 28. MAX11635 Daughter Board PCB Layout-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                        | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------------|-----------------|
-|                 0 | 8/11            | Initial release                                                    | -               |
-|                 1 | 4/12            | Changed ordering part numbers from lead(Pb)-free to RoHS compliant | 39              |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/11 | Initial release | - |
+| 1 | 4/12 | Changed ordering part numbers from lead(Pb)-free to RoHS compliant | 39 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

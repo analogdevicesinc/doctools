@@ -45,12 +45,12 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | FUNCTION                                              |
-|----------|------------------|-------------------------------------------------------|
-| EN       | Middle-ON        | Buck controller enabled                               |
-| SPS      | Middle-OFF       | Spread spectrum disabled                              |
-| J1       | Installed        | PGOOD is pulled up by VBIAS when OUT is in regulation |
-| FSYNC    | Middle-FPWM      | Forced-PWM mode                                       |
+| JUMPER | SHUNT POSITION | FUNCTION |
+| - | - | - |
+| EN | Middle-ON | Buck controller enabled |
+| SPS | Middle-OFF | Spread spectrum disabled |
+| J1 | Installed | PGOOD is pulled up by VBIAS when OUT is in regulation |
+| FSYNC | Middle-FPWM | Forced-PWM mode |
 
 <!-- image -->
 
@@ -84,8 +84,8 @@ where V FB = 1V (typ) and R5 = 50kΩ.
 
 ## Ordering Information
 
-| PART           | TYPE                     |
-|----------------|--------------------------|
+| PART | TYPE |
+| - | - |
 | MAX20079EVKIT# | 5V output, 2.1MHz EV kit |
 
 #Denotes RoHS Compliant
@@ -94,26 +94,26 @@ where V FB = 1V (typ) and R5 = 50kΩ.
 
 ## MAX20079 EV Kit Bill of Materials
 
-| PART                                   |   QTY | DESCRIPTION                                                                      |
-|----------------------------------------|-------|----------------------------------------------------------------------------------|
-| C4, C9                                 |     2 | 4.7uF ±10%, 50V X7R ceramic capacitors (1206) TDK CGA5L3X7R1H475K160AE           |
-| C3                                     |     1 | 47uF, 50V aluminum electrolytic capacitor (8.3mm x 8.3mm) Panasonic EEE-FK1H470P |
-| C10, C11, C12, C13                     |     4 | 10uF ±10%, 25V X7R ceramic capacitor (1206) TDK CGA5L1X7R1E106M160AC             |
-| C8                                     |     1 | 1uF ±10%, 35V X7R ceramic capacitor (0603) TDK CGA3E1X7R1V105K080AC              |
-| C6                                     |     1 | 0.1uF ±10% 50V X7R ceramic capacitor (0402) TDK CGA2B3X7R1H104K                  |
-| C5, C7                                 |     2 | 0.1uF ±10% 50V X7R ceramic capacitor (0603) TDK CGA3E2X7R1H104M080AE             |
-| C1, C2                                 |     2 | 1uF ±10% 50V X7R ceramic capacitor (0805) TDK CGA4J3X7R1H105M125AB               |
-| L2                                     |     1 | 2.2uH Power Inductor Coilcraft XAL6030-222                                       |
-| L1                                     |     1 | 2A Ferrite Bead (1210) Taiyo Yuden FBMH3225HM102NT                               |
-| R2, R6                                 |     2 | 0Ω resistor (0402) Panasonic Electronic Components P0.0JCT-ND                    |
-| R1                                     |     1 | 10kΩ ±5% resistor (0603) Panasonic Electronic Components ERA-2AED103X            |
-| U1                                     |     1 | Automotive Mini-Buck (20-pin SW-TQFN) Maxim MAX20079AATP/VY+                     |
-| J1                                     |     1 | 2-pin headers (0.1" spacing) Sullins PEC02SAAN                                   |
-| EN, SPS, FSYNC                         |     3 | 3-pin headers (0.1" spacing) Sullins PEC03SAAN                                   |
-| SUP_FILTER, SUP, VOUT, GND, GND2, GND3 |     6 | 5020, Keystone                                                                   |
-| PGOOD, BIAS, FBR                       |     3 | 5012, Keystone                                                                   |
-| -                                      |     4 | Shunt Jumper (0.1" spacing, Black)                                               |
-| -                                      |     1 | PCB: MAX20079 EVALUATION KIT                                                     |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C4, C9 | 2 | 4.7uF ±10%, 50V X7R ceramic capacitors (1206) TDK CGA5L3X7R1H475K160AE |
+| C3 | 1 | 47uF, 50V aluminum electrolytic capacitor (8.3mm x 8.3mm) Panasonic EEE-FK1H470P |
+| C10, C11, C12, C13 | 4 | 10uF ±10%, 25V X7R ceramic capacitor (1206) TDK CGA5L1X7R1E106M160AC |
+| C8 | 1 | 1uF ±10%, 35V X7R ceramic capacitor (0603) TDK CGA3E1X7R1V105K080AC |
+| C6 | 1 | 0.1uF ±10% 50V X7R ceramic capacitor (0402) TDK CGA2B3X7R1H104K |
+| C5, C7 | 2 | 0.1uF ±10% 50V X7R ceramic capacitor (0603) TDK CGA3E2X7R1H104M080AE |
+| C1, C2 | 2 | 1uF ±10% 50V X7R ceramic capacitor (0805) TDK CGA4J3X7R1H105M125AB |
+| L2 | 1 | 2.2uH Power Inductor Coilcraft XAL6030-222 |
+| L1 | 1 | 2A Ferrite Bead (1210) Taiyo Yuden FBMH3225HM102NT |
+| R2, R6 | 2 | 0Ω resistor (0402) Panasonic Electronic Components P0.0JCT-ND |
+| R1 | 1 | 10kΩ ±5% resistor (0603) Panasonic Electronic Components ERA-2AED103X |
+| U1 | 1 | Automotive Mini-Buck (20-pin SW-TQFN) Maxim MAX20079AATP/VY+ |
+| J1 | 1 | 2-pin headers (0.1" spacing) Sullins PEC02SAAN |
+| EN, SPS, FSYNC | 3 | 3-pin headers (0.1" spacing) Sullins PEC03SAAN |
+| SUP_FILTER, SUP, VOUT, GND, GND2, GND3 | 6 | 5020, Keystone |
+| PGOOD, BIAS, FBR | 3 | 5012, Keystone |
+| - | 4 | Shunt Jumper (0.1" spacing, Black) |
+| - | 1 | PCB: MAX20079 EVALUATION KIT |
 
 │
 
@@ -165,9 +165,9 @@ MAX20079 EVKIT Component Placement Guide Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/18           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

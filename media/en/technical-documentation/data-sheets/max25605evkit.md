@@ -87,19 +87,19 @@ The MAX25605  sequencer  devices  are configured through resistor settings. The 
 
 Table 1. Default Shunt Positions and Jumper Description
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                                                |
-|----------|------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J1       | 1-3 and 2-4      | V BAT connected to optional second LED driver (U4).                                                                                                                                        |
-| J1       | 3-5 and 4-6*     | Optional second LED driver, U4, not used.                                                                                                                                                  |
-| J1       | Open             | Optional second LED driver, U4, not used.                                                                                                                                                  |
-| J2       | 1-3 and 2-4      | Two strings of 6 series LEDs. LEDs 1 through 6 are driven by U4 and LEDs 7 through 12 are driven by U3. The second LED driver, U4, should be connected to V BAT when this setting is used. |
-| J2       | 3-5 and 4-6*     | One string of 12 series LEDs driven by the primary LED driver, U3.                                                                                                                         |
-| J10      | 1-2*             | Input power supplied to U1, the MAX25605 sequencer controlling LEDs 7 through 12.                                                                                                          |
-| J20      | 1-2*             | Input power supplied to U2, the MAX25605 sequencer controlling LEDs 1 through 6.                                                                                                           |
-| J30      | 1-2*             | Input power supplied to U3, MAX25611 LED driver.                                                                                                                                           |
-| J40      | 1-2*             | Input power supplied to U4, optional second MAX25611 LED driver.                                                                                                                           |
-| J41      | 1-2              | PWMDIM of U4 MAX25611 LED driver connected to EN net of the sequencers.                                                                                                                    |
-| J41      | Open*            | PWMDIM of U4 MAX25611 LED driver not connected to EN net of the sequencers.                                                                                                                |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J1 | 1-3 and 2-4 | V BAT connected to optional second LED driver (U4). |
+| J1 | 3-5 and 4-6* | Optional second LED driver, U4, not used. |
+| J1 | Open | Optional second LED driver, U4, not used. |
+| J2 | 1-3 and 2-4 | Two strings of 6 series LEDs. LEDs 1 through 6 are driven by U4 and LEDs 7 through 12 are driven by U3. The second LED driver, U4, should be connected to V BAT when this setting is used. |
+| J2 | 3-5 and 4-6* | One string of 12 series LEDs driven by the primary LED driver, U3. |
+| J10 | 1-2* | Input power supplied to U1, the MAX25605 sequencer controlling LEDs 7 through 12. |
+| J20 | 1-2* | Input power supplied to U2, the MAX25605 sequencer controlling LEDs 1 through 6. |
+| J30 | 1-2* | Input power supplied to U3, MAX25611 LED driver. |
+| J40 | 1-2* | Input power supplied to U4, optional second MAX25611 LED driver. |
+| J41 | 1-2 | PWMDIM of U4 MAX25611 LED driver connected to EN net of the sequencers. |
+| J41 | Open* | PWMDIM of U4 MAX25611 LED driver not connected to EN net of the sequencers. |
 
 * Default position.
 
@@ -109,28 +109,28 @@ Table 1. Default Shunt Positions and Jumper Description
 
 Table 2. Switch Settings
 
-| SWITCH   | SWITCH POSITION   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                |
-|----------|-------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|          | OFF*              | Hazard light mode is disabled. The MAX25605 devices sequence the LEDs when enabled.                                                                                                                                                                                                                                                        |
-| S1       | ON                | Hazard light mode is enabled. The MAX25605 devices do not shunt any current from the LED string, resulting in the entire LED string being ON or OFF depending only on the LED driver.                                                                                                                                                      |
-| S2       | OFF*              | The on-board 1.25Hz oscillator circuit is disabled. If SW3 is in the BAT position, the LEDs are statically off. If SW3 is in the PWM position, the LEDs are statically on after sequencing once.                                                                                                                                           |
-| S2       | ON                | The on board 1.25Hz oscillator circuit is enabled. The LEDs continuously cycle on and off.                                                                                                                                                                                                                                                 |
-| SW3      | PWM               | The 1.25Hz timing circuit output is connected to PWM of LED driver and EN of sequencer. Battery power to the board is fixed and the sequencing is done by toggling the PWM and EN inputs. The SW4 through SW9 sequencer configuration resistors are sampled only once, either at power up or at the moment SW3 is toggled from BAT to PWM. |
-| SW3      | BAT*              | The 1.25Hz timing circuit output is connected to battery switch, toggling the battery line for the board which causes the sequence to reset and start again on each new pulse. The SW4 through SW9 sequencer configuration resistors are resampled on each 1.25Hz cycle.                                                                   |
-| SW4      | DOWN              | U2 configured to DIM DOWN, with all LEDs starting out on, then LED6 turning off, followed by LED5 and continuing down to LED1.                                                                                                                                                                                                             |
-| SW4      | UP*               | U2 configured to DIM UP, with all LEDs starting out off, then LED1 turning on, followed by LED2 and continuing up to LED6.                                                                                                                                                                                                                 |
-| SW5      | DOWN              | U1 configured to DIM DOWN, with all LEDs starting out on, then LED12 turning off, followed by LED11 and continuing down to LED7.                                                                                                                                                                                                           |
-| SW5      | UP*               | U1 configured to DIM UP, with all LEDs starting out off, then LED7 turning on, followed by LED8 and continuing up to LED12.                                                                                                                                                                                                                |
-| SW6      | DOWN              | U2 configured to wait for 1 SYNC pulse before starting to sequence. If SW7 is in the DOWN position, U1 starts the sequence and sends a SYNC pulse to U2 to continue the sequence.                                                                                                                                                          |
-| SW6      | UP*               | U2 configured to wait for 0 SYNC pulses before starting to sequence. This means U2 begins the sequence at the rising edge of the EN signal.                                                                                                                                                                                                |
-| SW7      | DOWN              | U1 configured to wait for 0 SYNC pulses before starting to sequence. This means U1 begins the sequence at the rising edge of the EN signal.                                                                                                                                                                                                |
-| SW7      | UP*               | U1 configured to wait for 1 SYNC pulse before starting to sequence. If SW6 is in the UP position, U2 starts the sequence and sends a SYNC pulse to U1 to continue the sequence.                                                                                                                                                            |
-| SW8      | DOWN              | U1 LED fading enabled.                                                                                                                                                                                                                                                                                                                     |
-| SW8      | UP*               | U1 LED fading disabled.                                                                                                                                                                                                                                                                                                                    |
-| SW9      | DOWN              | U2 LED fading enabled.                                                                                                                                                                                                                                                                                                                     |
-| SW9      | UP*               | U2 LED fading disabled.                                                                                                                                                                                                                                                                                                                    |
-| SW10     | DOWN*             | Hazard light option 1 method enabled. Hazard light is achieved by pulling the EN input of the sequencers low.                                                                                                                                                                                                                              |
-| SW10     | UP                | Hazard light option 2 method is enabled. Hazard light is achieved by reducing the RCLK value of the MAX25605 sequencer. This option only works when the sequencers are configured to DIM UP (SW4 and SW5 in UP position).                                                                                                                  |
+| SWITCH | SWITCH POSITION | DESCRIPTION |
+| - | - | - |
+|  | OFF* | Hazard light mode is disabled. The MAX25605 devices sequence the LEDs when enabled. |
+| S1 | ON | Hazard light mode is enabled. The MAX25605 devices do not shunt any current from the LED string, resulting in the entire LED string being ON or OFF depending only on the LED driver. |
+| S2 | OFF* | The on-board 1.25Hz oscillator circuit is disabled. If SW3 is in the BAT position, the LEDs are statically off. If SW3 is in the PWM position, the LEDs are statically on after sequencing once. |
+| S2 | ON | The on board 1.25Hz oscillator circuit is enabled. The LEDs continuously cycle on and off. |
+| SW3 | PWM | The 1.25Hz timing circuit output is connected to PWM of LED driver and EN of sequencer. Battery power to the board is fixed and the sequencing is done by toggling the PWM and EN inputs. The SW4 through SW9 sequencer configuration resistors are sampled only once, either at power up or at the moment SW3 is toggled from BAT to PWM. |
+| SW3 | BAT* | The 1.25Hz timing circuit output is connected to battery switch, toggling the battery line for the board which causes the sequence to reset and start again on each new pulse. The SW4 through SW9 sequencer configuration resistors are resampled on each 1.25Hz cycle. |
+| SW4 | DOWN | U2 configured to DIM DOWN, with all LEDs starting out on, then LED6 turning off, followed by LED5 and continuing down to LED1. |
+| SW4 | UP* | U2 configured to DIM UP, with all LEDs starting out off, then LED1 turning on, followed by LED2 and continuing up to LED6. |
+| SW5 | DOWN | U1 configured to DIM DOWN, with all LEDs starting out on, then LED12 turning off, followed by LED11 and continuing down to LED7. |
+| SW5 | UP* | U1 configured to DIM UP, with all LEDs starting out off, then LED7 turning on, followed by LED8 and continuing up to LED12. |
+| SW6 | DOWN | U2 configured to wait for 1 SYNC pulse before starting to sequence. If SW7 is in the DOWN position, U1 starts the sequence and sends a SYNC pulse to U2 to continue the sequence. |
+| SW6 | UP* | U2 configured to wait for 0 SYNC pulses before starting to sequence. This means U2 begins the sequence at the rising edge of the EN signal. |
+| SW7 | DOWN | U1 configured to wait for 0 SYNC pulses before starting to sequence. This means U1 begins the sequence at the rising edge of the EN signal. |
+| SW7 | UP* | U1 configured to wait for 1 SYNC pulse before starting to sequence. If SW6 is in the UP position, U2 starts the sequence and sends a SYNC pulse to U1 to continue the sequence. |
+| SW8 | DOWN | U1 LED fading enabled. |
+| SW8 | UP* | U1 LED fading disabled. |
+| SW9 | DOWN | U2 LED fading enabled. |
+| SW9 | UP* | U2 LED fading disabled. |
+| SW10 | DOWN* | Hazard light option 1 method enabled. Hazard light is achieved by pulling the EN input of the sequencers low. |
+| SW10 | UP | Hazard light option 2 method is enabled. Hazard light is achieved by reducing the RCLK value of the MAX25605 sequencer. This option only works when the sequencers are configured to DIM UP (SW4 and SW5 in UP position). |
 
 Evaluates: MAX25605
 
@@ -164,24 +164,24 @@ Evaluates: MAX25605
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX25605EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
 
 ## MAX25605 EV Kit Bill of Materials
 
-| REF_DES                                                                                                                              |   QTY | MFG PART #                                                                                                  | MANUFACTURER                                      | VALUE    | DESCRIPTION                                                                                           |
-|--------------------------------------------------------------------------------------------------------------------------------------|-------|-------------------------------------------------------------------------------------------------------------|---------------------------------------------------|----------|-------------------------------------------------------------------------------------------------------|
-| BAT_VIN_U1, BAT_VIN_U2, EN_U1, EN_U2, GND2-GND4, J3, J8, J9, LED1_K, LED6_A, LED7_K, LED12_A, OUT_U3, OUT_U4, SGND, SGND_U1, SGND_U2 |    19 | 9020 BUSS                                                                                                   | WEICO WIRE                                        | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG              |
-| C1, C38                                                                                                                              |     2 | C0603C103K2RAC                                                                                              | KEMET                                             | 0.01µF   | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01µF; 200V; TOL = 10%; MODEL =; TG = -55°C TO +125°C; TC = X7R |
-| C2, C4                                                                                                                               |     2 | C0603C475K8PAC; LMK107BJ475KA; CGB3B1X5R1A475K; C1608X5R1A475K080AC; CL10A475KP8NNN                         | KEMET; TAIYO YUDEN; TDK; TDK; SAMSUNG ELECTRONICS | 4.7µF    | CAPACITOR; SMT (0603); CERAMIC CHIP; 4.7µF; 10V; TOL = 10%; TG = -55°C TO +85°C; TC = X5R             |
-| C3, C5                                                                                                                               |     2 | C0603C105K4RAC; GRM188R71C105KA12; C1608X7R1C105K080AC; EMK107B7105KA; CGA3E1X7R1C105K080AC; 0603YC105KAT2A | KEMET; MURATA; TDK; TAIYO YUDEN; TDK; AVX         | 1µF      | CAPACITOR; SMT (0603); CERAMIC CHIP; 1µF; 16V; TOL = 10%; MODEL = ; TG = -55°C TO +125°C; TC = X7R    |
-| C6, C8, C26, C29, C30                                                                                                                |     5 | CC0603KRX7R0BB104; GRM188R72A104KA35; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K                         | YAGEO; MURATA; TAIYO YUDEN; AVX; MURATA           | 0.1µF    | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 100V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R           |
-| C7, C9, C14, C15, C18, C19                                                                                                           |     6 | GRM1885C1H102JA01; C1608C0G1H102J080AA; GCM1885C1H102JA16                                                   | MURATA; TDK; MURATA                               | 1000PF   | CAPACITOR; SMT (0603); CERAMIC CHIP; 1000PF; 50V; TOL = 5%; TG = -55°C TO +125°C                      |
-| C16, C17, C20, C21, C24, C39                                                                                                         |     6 | C2012X7R1H225K125AC                                                                                         | TDK                                               | 2.2µF    | CAPACITOR; SMT (0805); CERAMIC CHIP; 2.2µF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R            |
-| C22, C23, C40                                                                                                                        |     3 | GRM31CR71H475KA12; GRJ31CR71H475KE11; GXM31CR71H475KA10; UMK316AB7475KL                                     | MURATA; MURATA; MURATA; TAIYO YUDEN               | 4.7µF    | CAPACITOR; SMT (1206); CERAMIC CHIP; 4.7UF; 50V; TOL = 10%; MODEL =; TG = -55°C TO +125°C; TC = X7R   |
+| REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - |
+| BAT_VIN_U1, BAT_VIN_U2, EN_U1, EN_U2, GND2-GND4, J3, J8, J9, LED1_K, LED6_A, LED7_K, LED12_A, OUT_U3, OUT_U4, SGND, SGND_U1, SGND_U2 | 19 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |
+| C1, C38 | 2 | C0603C103K2RAC | KEMET | 0.01µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01µF; 200V; TOL = 10%; MODEL =; TG = -55°C TO +125°C; TC = X7R |
+| C2, C4 | 2 | C0603C475K8PAC; LMK107BJ475KA; CGB3B1X5R1A475K; C1608X5R1A475K080AC; CL10A475KP8NNN | KEMET; TAIYO YUDEN; TDK; TDK; SAMSUNG ELECTRONICS | 4.7µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 4.7µF; 10V; TOL = 10%; TG = -55°C TO +85°C; TC = X5R |
+| C3, C5 | 2 | C0603C105K4RAC; GRM188R71C105KA12; C1608X7R1C105K080AC; EMK107B7105KA; CGA3E1X7R1C105K080AC; 0603YC105KAT2A | KEMET; MURATA; TDK; TAIYO YUDEN; TDK; AVX | 1µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1µF; 16V; TOL = 10%; MODEL = ; TG = -55°C TO +125°C; TC = X7R |
+| C6, C8, C26, C29, C30 | 5 | CC0603KRX7R0BB104; GRM188R72A104KA35; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K | YAGEO; MURATA; TAIYO YUDEN; AVX; MURATA | 0.1µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 100V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R |
+| C7, C9, C14, C15, C18, C19 | 6 | GRM1885C1H102JA01; C1608C0G1H102J080AA; GCM1885C1H102JA16 | MURATA; TDK; MURATA | 1000PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1000PF; 50V; TOL = 5%; TG = -55°C TO +125°C |
+| C16, C17, C20, C21, C24, C39 | 6 | C2012X7R1H225K125AC | TDK | 2.2µF | CAPACITOR; SMT (0805); CERAMIC CHIP; 2.2µF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R |
+| C22, C23, C40 | 3 | GRM31CR71H475KA12; GRJ31CR71H475KE11; GXM31CR71H475KA10; UMK316AB7475KL | MURATA; MURATA; MURATA; TAIYO YUDEN | 4.7µF | CAPACITOR; SMT (1206); CERAMIC CHIP; 4.7UF; 50V; TOL = 10%; MODEL =; TG = -55°C TO +125°C; TC = X7R |
 
 Evaluates: MAX25605
 
@@ -189,20 +189,20 @@ Evaluates: MAX25605
 
 ## MAX25605 EV Kit Bill of Materials (continued)
 
-| REF_DES                                                                                                                          |   QTY | MFG PART #                                                                            | MANUFACTURER                                        | VALUE            | DESCRIPTION                                                                                                                 |
-|----------------------------------------------------------------------------------------------------------------------------------|-------|---------------------------------------------------------------------------------------|-----------------------------------------------------|------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| C25, C31, C32                                                                                                                    |     3 | C1608X5R1E225K; TMK107ABJ225KA; TMK107BJ225KA; GRM188R61E225KA12                      | TDK; TAIYO YUDEN; TAIYO YUDEN; MURATA               | 2.2µF            | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2µF; 25V; TOL = 10%; MODEL =; TG = -55°C TO +85°C; TC = X5R                          |
-| C35, C43                                                                                                                         |     2 | C0603C102K1GAC; C1608C0G2A102K080AA                                                   | KEMET; TDK                                          | 1000PF           | CAPACITOR; SMT (0603); CERAMIC CHIP; 1000PF; 100V; TOL = 10%; MODEL = C0G; TG = -55°C TO +125°C; TC =                       |
-| C41                                                                                                                              |     1 | GRM21BR61A106KE19; ECJ-2FB1A106; CL21A106KPCLQNC; GRM219R61A106KE44                   | MURATA; PANASONIC; SAMSUNG ELECTRONICS; MURATA      | 10µF             | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 10V; TOL = 10%; MODEL =; TG = -55°C TO +85°C; TC = X5R                           |
-| C42                                                                                                                              |     1 | NFM21HC223R1H3                                                                        | MURATA                                              | 0.022µF          | CAP; SMT (0805); 0.022UF; 20%; 50V; CERAMIC CHIP                                                                            |
-| C44-C47                                                                                                                          |     4 | C0402C103K5RAC; GRM155R71H103KA88; C1005X7R1H103K050BE; CL05B103KB5NNN; UMK105B7103KV | KEMET; MURATA; TDK; SAMSUNG ELECTRONIC; TAIYO YUDEN | 0.01µF           | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01µF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R                                 |
-| D1-D4, D98, D99                                                                                                                  |     6 | 1N4148WS-7-F                                                                          | DIODES INCORPORATED                                 | 1N4148WS-7-F     | DIODE; SWT; SMT (SOD-323); PIV = 75V; IF = 0.3A                                                                             |
-| D5, D6                                                                                                                           |     2 | B160-13-F                                                                             | DIODES INCORPORATED                                 | B160-13-F        | DIODE; SCH; SMA; PIV = 60V; IF = 1A                                                                                         |
-| D7                                                                                                                               |     1 | BZX384B5V1-E3-08                                                                      | VISHAY SEMICONDUCTORS                               | 5.1V             | DIODE; ZNR; SMT (SOD-323); Vz = 5.1V; Izm = 0.002A                                                                          |
-| D8                                                                                                                               |     1 | TDZ15J                                                                                | NEXPERIA                                            | 15V              | DIODE; ZNR; SMT (SOD-323F); VZ = 15V; IZ = 0.005A                                                                           |
-| DS1, DS2                                                                                                                         |     2 | SML-LXT0805GW                                                                         | LUMEX OPTO COMPONENTS INC.                          | SML-LXT0805GW-TR | DIODE; LIGHT EMITTING GREEN; SMT (0805); IF(PEAK) = 0.15A; I(STEADY) = 0.025A; PD = 0.105W; VF = 2.0V                       |
-| DS3, DS4                                                                                                                         |     2 | APT2012SURCK                                                                          | KINGBRIGHT                                          | APT2012SURCK     | DIODE; LED; SMD CHIP LED LAMP; RED; SMT; PIV = 1.95V; IF = 0.02A                                                            |
-| EMG, PWMDIM_U3, PWMDIM_U4, REFI_U3, REFI_U4, SYNC, TIMER, TURN, U1_CLK, U1_FLTB, U2_CLK, U2_FLTB, VCC_U3, VCC_U4, VDD_U1, VDD_U2 |    16 | 5123                                                                                  | KEYSTONE                                            | N/A              | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.35IN; BOARD HOLE = 0.063IN; GRAY; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - |
+| C25, C31, C32 | 3 | C1608X5R1E225K; TMK107ABJ225KA; TMK107BJ225KA; GRM188R61E225KA12 | TDK; TAIYO YUDEN; TAIYO YUDEN; MURATA | 2.2µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2µF; 25V; TOL = 10%; MODEL =; TG = -55°C TO +85°C; TC = X5R |
+| C35, C43 | 2 | C0603C102K1GAC; C1608C0G2A102K080AA | KEMET; TDK | 1000PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1000PF; 100V; TOL = 10%; MODEL = C0G; TG = -55°C TO +125°C; TC = |
+| C41 | 1 | GRM21BR61A106KE19; ECJ-2FB1A106; CL21A106KPCLQNC; GRM219R61A106KE44 | MURATA; PANASONIC; SAMSUNG ELECTRONICS; MURATA | 10µF | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 10V; TOL = 10%; MODEL =; TG = -55°C TO +85°C; TC = X5R |
+| C42 | 1 | NFM21HC223R1H3 | MURATA | 0.022µF | CAP; SMT (0805); 0.022UF; 20%; 50V; CERAMIC CHIP |
+| C44-C47 | 4 | C0402C103K5RAC; GRM155R71H103KA88; C1005X7R1H103K050BE; CL05B103KB5NNN; UMK105B7103KV | KEMET; MURATA; TDK; SAMSUNG ELECTRONIC; TAIYO YUDEN | 0.01µF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01µF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R |
+| D1-D4, D98, D99 | 6 | 1N4148WS-7-F | DIODES INCORPORATED | 1N4148WS-7-F | DIODE; SWT; SMT (SOD-323); PIV = 75V; IF = 0.3A |
+| D5, D6 | 2 | B160-13-F | DIODES INCORPORATED | B160-13-F | DIODE; SCH; SMA; PIV = 60V; IF = 1A |
+| D7 | 1 | BZX384B5V1-E3-08 | VISHAY SEMICONDUCTORS | 5.1V | DIODE; ZNR; SMT (SOD-323); Vz = 5.1V; Izm = 0.002A |
+| D8 | 1 | TDZ15J | NEXPERIA | 15V | DIODE; ZNR; SMT (SOD-323F); VZ = 15V; IZ = 0.005A |
+| DS1, DS2 | 2 | SML-LXT0805GW | LUMEX OPTO COMPONENTS INC. | SML-LXT0805GW-TR | DIODE; LIGHT EMITTING GREEN; SMT (0805); IF(PEAK) = 0.15A; I(STEADY) = 0.025A; PD = 0.105W; VF = 2.0V |
+| DS3, DS4 | 2 | APT2012SURCK | KINGBRIGHT | APT2012SURCK | DIODE; LED; SMD CHIP LED LAMP; RED; SMT; PIV = 1.95V; IF = 0.02A |
+| EMG, PWMDIM_U3, PWMDIM_U4, REFI_U3, REFI_U4, SYNC, TIMER, TURN, U1_CLK, U1_FLTB, U2_CLK, U2_FLTB, VCC_U3, VCC_U4, VDD_U1, VDD_U2 | 16 | 5123 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.35IN; BOARD HOLE = 0.063IN; GRAY; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
 
 │
 
@@ -212,22 +212,22 @@ Evaluates: MAX25605
 
 ## MAX25605 EV Kit Bill of Materials (continued)
 
-| REF_DES                      |   QTY | MFG PART #                     | MANUFACTURER                                                                             | VALUE                      | DESCRIPTION                                                                                                                    |
-|------------------------------|-------|--------------------------------|------------------------------------------------------------------------------------------|----------------------------|--------------------------------------------------------------------------------------------------------------------------------|
-| FB1, FB2                     |     2 | BLM21PG220SN1                  | MURATA                                                                                   | 22                         | INDUCTOR; SMT (0805); FERRITE-BEAD; 22; TOL = ±25%; 6A; -55°C TO +125°C                                                        |
-| J1, J2                       |     2 | PEC03DAAN                      | SULLINS ELECTRONICS CORP.                                                                | PEC03DAAN                  | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 6PINS; -65°C TO +125°C                                             |
-| J10, J20, J30, J40, J41      |     5 | PCC02SAAN                      | SULLINS                                                                                  | PCC02SAAN                  | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2 PINS; -65°C TO +125°C                                            |
-| J12                          |     1 | PBC20SBAN                      | SULLINS CONNECTOR                                                                        | PBC20SBAN                  | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY HEADERS; RIGHT ANGLE; 20 PINS;                                                        |
-| JU1, JU2                     |     2 | MNT-102-BK-G                   | SAMTEC                                                                                   | MNT-102-BK-G               | CONNECTOR; FEMALE; 0.100IN MULTI POSITION SHUNT; OPEN TOP; JUMPER; STRAIGHT; 4PINS                                             |
-| JU10, JU20, JU30, JU40       |     4 | SNT-100-BK-G                   | SAMTEC                                                                                   | SNT-100-BK-G               | TEST POINT; SHUNTAND JUMPER; STR; TOTAL LENGTH = 6.10MM; BLACK; INSULATION = GLASS FILLED POLYESTER; CONTACT = PHOSPHOR BRONZE |
-| L1, L2                       |     2 | XAL5050-153ME                  | COILCRAFT                                                                                | 15µH                       | INDUCTOR; SMT; COMPOSITE; 15µH; 20%; 3.9A                                                                                      |
-| L3                           |     1 | XAL4020-222ME                  | COILCRAFT                                                                                | 2.2µH                      | INDUCTOR; SMT; COMPOSITE CORE; 2.2µH; TOL = ±20%; 4A                                                                           |
-| LED1-LED12                   |    12 | KY DMLS31.23- 8J7L-46-M3W3     | OSRAM                                                                                    | KY DMLS31.23-8J7L- 46-M3W3 | DIODE; LED; YELLOW; SMT; VF = 2.55V; IF = 0.7A                                                                                 |
-| MECH1-MECH4                  |     4 | 1902B                          | GENERIC PART                                                                             | 1902B                      | STANDOFF; FEMALE-THREADED; HEX; 4-40IN; 3/8IN; NYLON                                                                           |
-| Q1-Q4, Q9, Q12, Q14, Q16-Q21 |    13 | 2N7002; 2N7002; 2N7002; 2N7002 | DIODES INCORPORATED; ST MICRO ELECTRONICS; ON SEMICONDUCTOR; MICRO COMMERCIAL COMPONENTS | 2N7002                     | TRAN; ; NCH; SOT-23; PD-(0.33W); IC-(0.5A); VCEO-(60V); -55°C TO +150°C                                                        |
-| Q5, Q6                       |     2 | BUK9M19-60E                    | NEXPERIA                                                                                 | BUK9M19-60E                | TRAN; NCH; 60V; LFPAK; PD-(62W); I-(38A); V-(60V)                                                                              |
-| Q7, Q8                       |     2 | FDC3535                        | FAIRCHILD SEMICONDUCTOR                                                                  | FDC3535                    | TRAN; P-CHANNELPOWER TRENCH MOSFET; PCH; SSOT-6; PD-(1.6W); I-(-2.1A); V-(-80V)                                                |
-| Q10                          |     1 | SI7461DP-T1-GE3                | VISHAY SILICONIX                                                                         | SI7461DP- T1-GE3           | TRAN; P-CHANNEL 60V MOSFET; PCH; SO-8; PD-(1.9W); I-(-8.6A); V-(-60V)                                                          |
+| REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - |
+| FB1, FB2 | 2 | BLM21PG220SN1 | MURATA | 22 | INDUCTOR; SMT (0805); FERRITE-BEAD; 22; TOL = ±25%; 6A; -55°C TO +125°C |
+| J1, J2 | 2 | PEC03DAAN | SULLINS ELECTRONICS CORP. | PEC03DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 6PINS; -65°C TO +125°C |
+| J10, J20, J30, J40, J41 | 5 | PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2 PINS; -65°C TO +125°C |
+| J12 | 1 | PBC20SBAN | SULLINS CONNECTOR | PBC20SBAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY HEADERS; RIGHT ANGLE; 20 PINS; |
+| JU1, JU2 | 2 | MNT-102-BK-G | SAMTEC | MNT-102-BK-G | CONNECTOR; FEMALE; 0.100IN MULTI POSITION SHUNT; OPEN TOP; JUMPER; STRAIGHT; 4PINS |
+| JU10, JU20, JU30, JU40 | 4 | SNT-100-BK-G | SAMTEC | SNT-100-BK-G | TEST POINT; SHUNTAND JUMPER; STR; TOTAL LENGTH = 6.10MM; BLACK; INSULATION = GLASS FILLED POLYESTER; CONTACT = PHOSPHOR BRONZE |
+| L1, L2 | 2 | XAL5050-153ME | COILCRAFT | 15µH | INDUCTOR; SMT; COMPOSITE; 15µH; 20%; 3.9A |
+| L3 | 1 | XAL4020-222ME | COILCRAFT | 2.2µH | INDUCTOR; SMT; COMPOSITE CORE; 2.2µH; TOL = ±20%; 4A |
+| LED1-LED12 | 12 | KY DMLS31.23- 8J7L-46-M3W3 | OSRAM | KY DMLS31.23-8J7L- 46-M3W3 | DIODE; LED; YELLOW; SMT; VF = 2.55V; IF = 0.7A |
+| MECH1-MECH4 | 4 | 1902B | GENERIC PART | 1902B | STANDOFF; FEMALE-THREADED; HEX; 4-40IN; 3/8IN; NYLON |
+| Q1-Q4, Q9, Q12, Q14, Q16-Q21 | 13 | 2N7002; 2N7002; 2N7002; 2N7002 | DIODES INCORPORATED; ST MICRO ELECTRONICS; ON SEMICONDUCTOR; MICRO COMMERCIAL COMPONENTS | 2N7002 | TRAN; ; NCH; SOT-23; PD-(0.33W); IC-(0.5A); VCEO-(60V); -55°C TO +150°C |
+| Q5, Q6 | 2 | BUK9M19-60E | NEXPERIA | BUK9M19-60E | TRAN; NCH; 60V; LFPAK; PD-(62W); I-(38A); V-(60V) |
+| Q7, Q8 | 2 | FDC3535 | FAIRCHILD SEMICONDUCTOR | FDC3535 | TRAN; P-CHANNELPOWER TRENCH MOSFET; PCH; SSOT-6; PD-(1.6W); I-(-2.1A); V-(-80V) |
+| Q10 | 1 | SI7461DP-T1-GE3 | VISHAY SILICONIX | SI7461DP- T1-GE3 | TRAN; P-CHANNEL 60V MOSFET; PCH; SO-8; PD-(1.9W); I-(-8.6A); V-(-60V) |
 
 │
 
@@ -235,21 +235,21 @@ Evaluates: MAX25605
 
 ## MAX25605 EV Kit Bill of Materials (continued)
 
-| REF_DES                                              |   QTY | MFG PART #                                                                         | MANUFACTURER                                  | VALUE     | DESCRIPTION                                                                                    |
-|------------------------------------------------------|-------|------------------------------------------------------------------------------------|-----------------------------------------------|-----------|------------------------------------------------------------------------------------------------|
-| Q11                                                  |     1 | FDN342P                                                                            | FAIRCHILD SEMICONDUCTOR                       | FDN342P   | MOSFET, P-CHANNEL, SOT-23, PD = 0.5W, ID = -2.0A, VDSS = -20V, VGS = ±12V, RDS (on) = 0.062 Ω  |
-| Q13, Q15                                             |     2 | MMBT2907A                                                                          | FAIRCHILD SEMICONDUCTOR                       | MMBT2907A | TRAN; SMALL SIGNAL TRANSISTOR; PNP; SOT-23; PD-(0.35W); IC-(-0.6A); VCEO-(-60V)                |
-| R1, R2, R12, R14-R16, R39, R46, R48, R70, R71        |    11 | CRCW06032K0FK; ERJ-3EKF2001; RC0603FR-072KL; CRCW06032K00FK                        | VISHAY; PANASONIC; YAGEO; VISHAY              | 2K        | RESISTOR, 0603, 2K Ω , 1%, 100PPM, 0.10W, THICK FILM                                           |
-| R3, R5                                               |     2 | CRCW0603100KFK; RC0603FR-07100KL; RC0603FR-13100KL; ERJ-3EKF1003; AC0603FR-07100KL | VISHAY DALE; YAGEO; YAGEO; PANASONIC          | 100K      | RESISTOR; 0603; 100K; 1%; 100PPM; 0.10W; THICK FILM                                            |
-| R4, R6                                               |     2 | 3296W-1-104LF                                                                      | BOURNS                                        | 100K      | RESISTOR; THROUGH-HOLE-RADIAL LEAD; 100K Ω ; 10%; 100PPM; 0.5W; MOLDER CERAMIC OVER METAL FILM |
-| R7, R8                                               |     2 | CRCW060349R9FK                                                                     | VISHAY DALE                                   | 49.9      | RESISTOR; 0603; 49.9 Ω ; 1%; 100PPM; 0.10W; THICK FILM                                         |
-| R9, R10, R28, R31, R40, R41, R45, R47, R49, R50, R53 |    11 | CRCW060310K0FK; ERJ-3EKF1002; AC0603FR-0710KL; RMCF0603FT10K0                      | VISHAY DALE; PANASONIC; YAGEO                 | 10K       | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM                                             |
-| R11, R21, R23, R51, R56, R81-R96, R101, R102         |    23 | CRCW06030000ZS; MCR03EZPJ000; ERJ-3GEY0R00; CR0603AJ/- 000ELF                      | VISHAY; ROHM SEMICONDUCTOR; PANASONIC; BOURNS | 0         | RESISTOR; 0603; 0 Ω ; 0%; JUMPER; 0.10W; THICK FILM                                            |
-| R13, R52, R69                                        |     3 | CRCW06031M00FK; MCR03EZPFX1004                                                     | VISHAY DALE; ROHM                             | 1M        | RESISTOR, 0603, 1M Ω , 1%, 100PPM, 0.10W, THICK FILM                                           |
-| R17, R20                                             |     2 | CRCW06033K32FK                                                                     | VISHAY DALE                                   | 3.32K     | RESISTOR; 0603; 3.32K; 1%; 100PPM; 0.10W; THICK FILM                                           |
-| R18, R19                                             |     2 | CRCW06032R00FN                                                                     | VISHAY DALE                                   | 2         | RESISTOR, 0603, 2 Ω , 1%, 100PPM, 0.10W, THICK FILM                                            |
-| R22, R24                                             |     2 | CRCW0603100RFK; ERJ-3EKF1000; RC0603FR-07100RL                                     | VISHAY DALE; PANASONIC                        | 100       | RESISTOR; 0603; 100 Ω ; 1%; 100PPM; 0.10W; THICK FILM                                          |
-| R25, R26                                             |     2 | ERJ-8CWFR043                                                                       | PANASONIC                                     | 0.043     | RESISTOR; 1206; 0.043 Ω ; 1%; 75PPM; 1W; THICK FILM                                            |
+| REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - |
+| Q11 | 1 | FDN342P | FAIRCHILD SEMICONDUCTOR | FDN342P | MOSFET, P-CHANNEL, SOT-23, PD = 0.5W, ID = -2.0A, VDSS = -20V, VGS = ±12V, RDS (on) = 0.062 Ω |
+| Q13, Q15 | 2 | MMBT2907A | FAIRCHILD SEMICONDUCTOR | MMBT2907A | TRAN; SMALL SIGNAL TRANSISTOR; PNP; SOT-23; PD-(0.35W); IC-(-0.6A); VCEO-(-60V) |
+| R1, R2, R12, R14-R16, R39, R46, R48, R70, R71 | 11 | CRCW06032K0FK; ERJ-3EKF2001; RC0603FR-072KL; CRCW06032K00FK | VISHAY; PANASONIC; YAGEO; VISHAY | 2K | RESISTOR, 0603, 2K Ω , 1%, 100PPM, 0.10W, THICK FILM |
+| R3, R5 | 2 | CRCW0603100KFK; RC0603FR-07100KL; RC0603FR-13100KL; ERJ-3EKF1003; AC0603FR-07100KL | VISHAY DALE; YAGEO; YAGEO; PANASONIC | 100K | RESISTOR; 0603; 100K; 1%; 100PPM; 0.10W; THICK FILM |
+| R4, R6 | 2 | 3296W-1-104LF | BOURNS | 100K | RESISTOR; THROUGH-HOLE-RADIAL LEAD; 100K Ω ; 10%; 100PPM; 0.5W; MOLDER CERAMIC OVER METAL FILM |
+| R7, R8 | 2 | CRCW060349R9FK | VISHAY DALE | 49.9 | RESISTOR; 0603; 49.9 Ω ; 1%; 100PPM; 0.10W; THICK FILM |
+| R9, R10, R28, R31, R40, R41, R45, R47, R49, R50, R53 | 11 | CRCW060310K0FK; ERJ-3EKF1002; AC0603FR-0710KL; RMCF0603FT10K0 | VISHAY DALE; PANASONIC; YAGEO | 10K | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM |
+| R11, R21, R23, R51, R56, R81-R96, R101, R102 | 23 | CRCW06030000ZS; MCR03EZPJ000; ERJ-3GEY0R00; CR0603AJ/- 000ELF | VISHAY; ROHM SEMICONDUCTOR; PANASONIC; BOURNS | 0 | RESISTOR; 0603; 0 Ω ; 0%; JUMPER; 0.10W; THICK FILM |
+| R13, R52, R69 | 3 | CRCW06031M00FK; MCR03EZPFX1004 | VISHAY DALE; ROHM | 1M | RESISTOR, 0603, 1M Ω , 1%, 100PPM, 0.10W, THICK FILM |
+| R17, R20 | 2 | CRCW06033K32FK | VISHAY DALE | 3.32K | RESISTOR; 0603; 3.32K; 1%; 100PPM; 0.10W; THICK FILM |
+| R18, R19 | 2 | CRCW06032R00FN | VISHAY DALE | 2 | RESISTOR, 0603, 2 Ω , 1%, 100PPM, 0.10W, THICK FILM |
+| R22, R24 | 2 | CRCW0603100RFK; ERJ-3EKF1000; RC0603FR-07100RL | VISHAY DALE; PANASONIC | 100 | RESISTOR; 0603; 100 Ω ; 1%; 100PPM; 0.10W; THICK FILM |
+| R25, R26 | 2 | ERJ-8CWFR043 | PANASONIC | 0.043 | RESISTOR; 1206; 0.043 Ω ; 1%; 75PPM; 1W; THICK FILM |
 
 │
 
@@ -257,25 +257,25 @@ Evaluates: MAX25605
 
 ## MAX25605 EV Kit Bill of Materials (continued)
 
-| REF_DES              |   QTY | MFG PART #                   | MANUFACTURER           | VALUE           | DESCRIPTION                                                                                                                              |
-|----------------------|-------|------------------------------|------------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------|
-| R27, R30             |     2 | CRCW0603390KFK               | VISHAY DALE            | 390K            | RESISTOR, 0603, 390K Ω , 1%, 100PPM, 0.10W, THICK FILM                                                                                   |
-| R29, R32, R103, R104 |     4 | ERJ-8BQFR27                  | PANASONIC              | 0.27            | RESISTOR; 1206; 0.27 Ω ; 1%; 250PPM; 0.5W; THICK FILM                                                                                    |
-| R33, R34, R99, R100  |     4 | CRCW08050000ZS; RC2012J000   | DIGI-KEY               | 0               | RESISTOR; 0805; 0 Ω ; JUMPER; 0.125W; THICK FILM                                                                                         |
-| R35, R36, R74        |     3 | CRCW06034K99FK; ERJ-3EKF4991 | VISHAY DALE; PANASONIC | 4.99K           | RESISTOR; 0603; 4.99K; 1%; 100PPM; 0.10W; THICK FILM                                                                                     |
-| R37, R38             |     2 | CRCW060349K9FK; ERJ-3EKF4992 | VISHAY DALE; PANASONIC | 49.9K           | RESISTOR; 0603; 49.9K Ω ; 1%; 100PPM; 0.10W; THICK FILM                                                                                  |
-| R42-R44              |     3 | CRCW06032003FK               | VISHAY DALE            | 200K            | RESISTOR; 0603; 200K; 1%; 100PPM; 0.10W; THICK FILM                                                                                      |
-| R54, R55             |     2 | CRCW0603330RFK               | VISHAY DALE            | 330             | RESISTOR; 0603; 330 Ω ; 1%; 100PPM; 0.10W; THICK FILM                                                                                    |
-| R57, R58             |     2 | 3266W-1-503LF                | BOURNS                 | 50K             | RESISTOR; THROUGH-HOLE-RADIAL LEAD; SQUARE TRIMMING POTENTIOMETER; 12 TURNS; 50K Ω ; 10%; 100PPM; ; TADJ; MOLDER CERAMIC OVER METAL FILM |
-| R59, R61, R63, R65   |     4 | CRCW060395R3FK               | VISHAY DALE            | 95.3            | RESISTOR; 0603; 95.3 Ω ; 1%; 100PPM; 0.10W; THICK FILM                                                                                   |
-| R60, R62             |     2 | CRCW06031K05FK               | VISHAY DALE            | 1.05K           | RESISTOR; 0603; 1.05K Ω ; 1%; 100PPM; 0.10W; THICK FILM                                                                                  |
-| R64, R66             |     2 | CRCW06032000FK               | VISHAY DALE            | 200             | RESISTOR; 0603; 200 Ω ; 1%; 100PPM; 0.10W; THICK FILM                                                                                    |
-| R67, R68             |     2 | NRC06F4220TRF                | NIC COMPONENTS CORP.   | 422             | RESISTOR; 0603; 422 Ω ; 1%; 100PPM; 0.10W; THICK FILM                                                                                    |
-| R72, R73             |     2 | CRCW08051K62FK; RM10F1621CT  | VISHAY DALE; CAL-CHIP  | 1.62K           | RESISTOR; 0805; 1.62K Ω ; 1%; 100PPM; 0.125W; THICK FILM                                                                                 |
-| R97, R98             |     2 | CRCW060382K0FK               | VISHAY DALE            | 82K             | RESISTOR, 0603, 82K Ω , 1%, 100PPM, 0.10W, THICK FILM                                                                                    |
-| SCREW1- SCREW6       |     6 | 561-P440.375                 | GENERIC PART           | P440.375        | MACHINE SCREW; SLOTTED; PAN; 4-40IN; 3/8IN; NYLON                                                                                        |
-| SPACER1-SPACER8      |     8 | 9032                         | KEYSTONE               | 9032            | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                                                |
-| SW1, SW2             |     2 | 100SP1T1B1M1QEH              | E-SWITCH               | 100SP1T1B1M1QEH | SWITCH; SPDT; THROUGH HOLE; STRAIGHT; +28VDC; 5A; RINSULATION = 1G Ω                                                                     |
+| REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - |
+| R27, R30 | 2 | CRCW0603390KFK | VISHAY DALE | 390K | RESISTOR, 0603, 390K Ω , 1%, 100PPM, 0.10W, THICK FILM |
+| R29, R32, R103, R104 | 4 | ERJ-8BQFR27 | PANASONIC | 0.27 | RESISTOR; 1206; 0.27 Ω ; 1%; 250PPM; 0.5W; THICK FILM |
+| R33, R34, R99, R100 | 4 | CRCW08050000ZS; RC2012J000 | DIGI-KEY | 0 | RESISTOR; 0805; 0 Ω ; JUMPER; 0.125W; THICK FILM |
+| R35, R36, R74 | 3 | CRCW06034K99FK; ERJ-3EKF4991 | VISHAY DALE; PANASONIC | 4.99K | RESISTOR; 0603; 4.99K; 1%; 100PPM; 0.10W; THICK FILM |
+| R37, R38 | 2 | CRCW060349K9FK; ERJ-3EKF4992 | VISHAY DALE; PANASONIC | 49.9K | RESISTOR; 0603; 49.9K Ω ; 1%; 100PPM; 0.10W; THICK FILM |
+| R42-R44 | 3 | CRCW06032003FK | VISHAY DALE | 200K | RESISTOR; 0603; 200K; 1%; 100PPM; 0.10W; THICK FILM |
+| R54, R55 | 2 | CRCW0603330RFK | VISHAY DALE | 330 | RESISTOR; 0603; 330 Ω ; 1%; 100PPM; 0.10W; THICK FILM |
+| R57, R58 | 2 | 3266W-1-503LF | BOURNS | 50K | RESISTOR; THROUGH-HOLE-RADIAL LEAD; SQUARE TRIMMING POTENTIOMETER; 12 TURNS; 50K Ω ; 10%; 100PPM; ; TADJ; MOLDER CERAMIC OVER METAL FILM |
+| R59, R61, R63, R65 | 4 | CRCW060395R3FK | VISHAY DALE | 95.3 | RESISTOR; 0603; 95.3 Ω ; 1%; 100PPM; 0.10W; THICK FILM |
+| R60, R62 | 2 | CRCW06031K05FK | VISHAY DALE | 1.05K | RESISTOR; 0603; 1.05K Ω ; 1%; 100PPM; 0.10W; THICK FILM |
+| R64, R66 | 2 | CRCW06032000FK | VISHAY DALE | 200 | RESISTOR; 0603; 200 Ω ; 1%; 100PPM; 0.10W; THICK FILM |
+| R67, R68 | 2 | NRC06F4220TRF | NIC COMPONENTS CORP. | 422 | RESISTOR; 0603; 422 Ω ; 1%; 100PPM; 0.10W; THICK FILM |
+| R72, R73 | 2 | CRCW08051K62FK; RM10F1621CT | VISHAY DALE; CAL-CHIP | 1.62K | RESISTOR; 0805; 1.62K Ω ; 1%; 100PPM; 0.125W; THICK FILM |
+| R97, R98 | 2 | CRCW060382K0FK | VISHAY DALE | 82K | RESISTOR, 0603, 82K Ω , 1%, 100PPM, 0.10W, THICK FILM |
+| SCREW1- SCREW6 | 6 | 561-P440.375 | GENERIC PART | P440.375 | MACHINE SCREW; SLOTTED; PAN; 4-40IN; 3/8IN; NYLON |
+| SPACER1-SPACER8 | 8 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| SW1, SW2 | 2 | 100SP1T1B1M1QEH | E-SWITCH | 100SP1T1B1M1QEH | SWITCH; SPDT; THROUGH HOLE; STRAIGHT; +28VDC; 5A; RINSULATION = 1G Ω |
 
 │
 
@@ -283,18 +283,18 @@ Evaluates: MAX25605
 
 ## MAX25605 EV Kit Bill of Materials (continued)
 
-| REF_DES   |   QTY | MFG PART #       | MANUFACTURER   | VALUE            | DESCRIPTION                                                                                                                                                           |
-|-----------|-------|------------------|----------------|------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| SW3-SW10  |     8 | GT11MCBE         | C&K            | GT11MCBE         | SWITCH; TGL; TH; STRAIGHT; 20V; GT SERIES; RCOIL = 0.05 Ω ; RINSULATION = 1G Ω                                                                                        |
-| TP1       |     1 | 7006             | KEYSTONE       | 7006             | CONNECTOR; PANELMOUNT; BINDING POST; STRAIGHT THROUGH; 1PIN; RED                                                                                                      |
-| TP2       |     1 | 7007             | KEYSTONE       | 7007             | CONNECTOR; PANELMOUNT; BINDING POST; STRAIGHT THROUGH; 1PIN; BLACK                                                                                                    |
-| U1        |     1 | MAX25605ATP/VY+  | MAXIM          | MAX25605ATP/VY+  | EVKIT PART - IC; MAX25605ATP/VY+; 6 SWITCH SEQUENTIAL CONTROLLER; TQFN20-EP; PACKAGE CODE: T2044Y+3C; PACKAGE OUTLINE NUMBER: 21-100068; LAND PATTERN NUMBER: 90-0037 |
-| U2        |     1 | MAX25605AUP/V+   | MAXIM          | MAX25605AUP/V+   | EVKIT PART - IC; MAX25605AUP/V+; 6 SWITCH SEQUENTIAL CONTROLLER; TQFN20-EP; PACKAGE CODE: U20E+3C; PACKAGE OUTLINE: 21-100132; PACKAGE LAND PATTERN: 90-100049        |
-| U3, U4    |     2 | MAX25611AATC/VY+ | MAXIM          | MAX25611AATC/VY+ | IC; CTRL; AUTOMOTIVE HIGH-VOLTAGE HB LED CONTROLLER; TQFN12-EP                                                                                                        |
-| U5        |     1 | MAX9031AUK+      | MAXIM          | MAX9031AUK+      | IC; COMP; LOW-COST; ULTRA-SMALL; SINGLE; SINGLE-SUPPLY COMPARATORS; SOT23-5                                                                                           |
-| U6        |     1 | MAX5084ATT+      | MAXIM          | MAX5084ATT+T     | IC; VREG; LOW-QUIESCENT-CURRENT LINEAR REGULATOR; TDFN6                                                                                                               |
-| PCB       |     1 | MAX25605         | MAXIM          | PCB              | PCB:MAX25605                                                                                                                                                          |
-| COVER1    |     1 | MAX25605_COVER   | MAXIM          | MAX25605_COVER   | COVER; EVKIT; MAX25605; 4.2INX1.9INX0.125IN; ACRYLIC                                                                                                                  |
+| REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - |
+| SW3-SW10 | 8 | GT11MCBE | C&K | GT11MCBE | SWITCH; TGL; TH; STRAIGHT; 20V; GT SERIES; RCOIL = 0.05 Ω ; RINSULATION = 1G Ω |
+| TP1 | 1 | 7006 | KEYSTONE | 7006 | CONNECTOR; PANELMOUNT; BINDING POST; STRAIGHT THROUGH; 1PIN; RED |
+| TP2 | 1 | 7007 | KEYSTONE | 7007 | CONNECTOR; PANELMOUNT; BINDING POST; STRAIGHT THROUGH; 1PIN; BLACK |
+| U1 | 1 | MAX25605ATP/VY+ | MAXIM | MAX25605ATP/VY+ | EVKIT PART - IC; MAX25605ATP/VY+; 6 SWITCH SEQUENTIAL CONTROLLER; TQFN20-EP; PACKAGE CODE: T2044Y+3C; PACKAGE OUTLINE NUMBER: 21-100068; LAND PATTERN NUMBER: 90-0037 |
+| U2 | 1 | MAX25605AUP/V+ | MAXIM | MAX25605AUP/V+ | EVKIT PART - IC; MAX25605AUP/V+; 6 SWITCH SEQUENTIAL CONTROLLER; TQFN20-EP; PACKAGE CODE: U20E+3C; PACKAGE OUTLINE: 21-100132; PACKAGE LAND PATTERN: 90-100049 |
+| U3, U4 | 2 | MAX25611AATC/VY+ | MAXIM | MAX25611AATC/VY+ | IC; CTRL; AUTOMOTIVE HIGH-VOLTAGE HB LED CONTROLLER; TQFN12-EP |
+| U5 | 1 | MAX9031AUK+ | MAXIM | MAX9031AUK+ | IC; COMP; LOW-COST; ULTRA-SMALL; SINGLE; SINGLE-SUPPLY COMPARATORS; SOT23-5 |
+| U6 | 1 | MAX5084ATT+ | MAXIM | MAX5084ATT+T | IC; VREG; LOW-QUIESCENT-CURRENT LINEAR REGULATOR; TDFN6 |
+| PCB | 1 | MAX25605 | MAXIM | PCB | PCB:MAX25605 |
+| COVER1 | 1 | MAX25605_COVER | MAXIM | MAX25605_COVER | COVER; EVKIT; MAX25605; 4.2INX1.9INX0.125IN; ACRYLIC |
 
 │
 
@@ -348,9 +348,9 @@ MAX25605 EV Kit PCB Layout-Bottom View
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/20            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

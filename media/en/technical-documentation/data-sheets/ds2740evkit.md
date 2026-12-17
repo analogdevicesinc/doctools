@@ -72,8 +72,8 @@ The evaluation board circuit is designed to provide the DS2740 with accurate par
 
 ## ORDERING INFORMATION
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | DS2740EVKIT+ | EV Kit |
 
 ## SETUP AND INSTALLATION
@@ -210,7 +210,7 @@ The Find Sense Resistor button opens the Find Sense Resistor window. The user ca
 
 ## REVISION HISTORY
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                          | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------|-----------------|
-|                 0 | 4/03            | Initial release.                                     | -               |
-|                 1 | 10/09           | Changed the part number from DS2740K to DS2740EVKIT. | All             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/03 | Initial release. | - |
+| 1 | 10/09 | Changed the part number from DS2740K to DS2740EVKIT. | All |

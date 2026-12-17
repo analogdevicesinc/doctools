@@ -13,22 +13,22 @@ The EV kit comes with the MAX1320ECM installed. To evaluate the pin-compatible M
 
 ## MAX1320EVB16 Component List
 
-| PART             |   QTY | DESCRIPTION      |
-|------------------|-------|------------------|
-| MAX1320EVKIT     |     1 | MAX1320 EV kit   |
-| 68HC16MOD-16WIDE |     1 | 68HC16 µC module |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1320EVKIT | 1 | MAX1320 EV kit |
+| 68HC16MOD-16WIDE | 1 | 68HC16 µC module |
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                          |
-|-----------------|-------|----------------------------------------------------------------------|
-| C1-C6, C19      |     7 | 2.2µF ±10%, 25V X7R ceramic capacitors (1206) TDK C3216X7R1E225K     |
-| C7-C18, C20-C27 |    20 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K     |
-| C28, C29        |     2 | 0.01µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E103K |
-| C30             |     1 | 4.7µF ±10%, 16V X7R ceramic capacitor (1206) TDK C3216X7R1C475K      |
-| C31-C38         |     8 | 1000pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H102K |
-| ECLK, CONVST    |     2 | SMA connectors                                                       |
-| FB1             |     1 | Ferrite bead TDK MMZ1608B601C (0603)                                 |
-| J1              |     1 | 2 x 9-pin header                                                     |
-| J2              |     1 | 2 x 14-pin header                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C6, C19 | 7 | 2.2µF ±10%, 25V X7R ceramic capacitors (1206) TDK C3216X7R1E225K |
+| C7-C18, C20-C27 | 20 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K |
+| C28, C29 | 2 | 0.01µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E103K |
+| C30 | 1 | 4.7µF ±10%, 16V X7R ceramic capacitor (1206) TDK C3216X7R1C475K |
+| C31-C38 | 8 | 1000pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H102K |
+| ECLK, CONVST | 2 | SMA connectors |
+| FB1 | 1 | Ferrite bead TDK MMZ1608B601C (0603) |
+| J1 | 1 | 2 x 9-pin header |
+| J2 | 1 | 2 x 14-pin header |
 
 Windows is a registered trademark of Microsoft Corp.
 
@@ -44,10 +44,10 @@ Features
 
 ## Ordering Information
 
-| PART         | INTERFACE TYPE                        |
-|--------------|---------------------------------------|
+| PART | INTERFACE TYPE |
+| - | - |
 | MAX1320EVKIT | User-supplied parallel-bus controller |
-| MAX1320EVB16 | Windows software                      |
+| MAX1320EVB16 | Windows software |
 
 Note: The MAX1320 software is included with the MAX1320 EV kit but is designed for use with the complete EV system. The EV system includes both the Maxim µC module and the EV kit. If the Windows software will not be used, the EV kit board can be purchased without the Maxim µC module.
 
@@ -55,22 +55,22 @@ Note: To evaluate the MAX1316ECM-MAX1319ECM or the MAX1321ECM-MAX1327ECM, reques
 
 ## MAX1320EVKIT Component List
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                     |
-|------------------|-------|-----------------------------------------------------------------|
-| J3, J4           |     2 | 2 x 20, 0.1in right-angle receptacles                           |
-| JU1-JU12         |    12 | 2-pin headers                                                   |
-| JU13-JU16        |     4 | 3-pin headers                                                   |
-| JU17, JU18, JU19 |     0 | Not installed (2-pin headers)                                   |
-| R1-R8            |     8 | 100k Ω ±5% resistors (0603)                                     |
-| R9-R16           |     8 | 10 Ω ±5% resistors (0603)                                       |
-| R17-R24          |     8 | 8.66k Ω ±1% resistors (0603)                                    |
-| R25-R32          |     8 | 24 Ω ±5% resistors (0603)                                       |
-| U1               |     1 | 8-channel, 14-bit ADC MAX1320ECM (48-pin TQFP)                  |
-| U2-U5            |     4 | Dual-supply op amps MAX4351ESA (8-pin SO)                       |
-| U6               |     1 | Ultra-high-precision voltage regulator MAX6126AASA25 (8-pin SO) |
-| None             |    16 | Shunts                                                          |
-| None             |     1 | MAX1320 EV kit PC board                                         |
-| None             |     1 | MAX1320 EV kit software, CD-ROM                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J3, J4 | 2 | 2 x 20, 0.1in right-angle receptacles |
+| JU1-JU12 | 12 | 2-pin headers |
+| JU13-JU16 | 4 | 3-pin headers |
+| JU17, JU18, JU19 | 0 | Not installed (2-pin headers) |
+| R1-R8 | 8 | 100k Ω ±5% resistors (0603) |
+| R9-R16 | 8 | 10 Ω ±5% resistors (0603) |
+| R17-R24 | 8 | 8.66k Ω ±1% resistors (0603) |
+| R25-R32 | 8 | 24 Ω ±5% resistors (0603) |
+| U1 | 1 | 8-channel, 14-bit ADC MAX1320ECM (48-pin TQFP) |
+| U2-U5 | 4 | Dual-supply op amps MAX4351ESA (8-pin SO) |
+| U6 | 1 | Ultra-high-precision voltage regulator MAX6126AASA25 (8-pin SO) |
+| None | 16 | Shunts |
+| None | 1 | MAX1320 EV kit PC board |
+| None | 1 | MAX1320 EV kit software, CD-ROM |
 
 Maxim Integrated Products
 
@@ -78,24 +78,24 @@ Maxim Integrated Products
 
 ## MAX1320 EV Kit Files
 
-| FILE         | DESCRIPTION                                |
-|--------------|--------------------------------------------|
-| INSTALL.EXE  | Installs the EV kit files on your computer |
-| MAX1320.EXE  | Application program                        |
-| MAX1320.C16  | 68HC16MOD-16WIDE software                  |
-| HELPFILE.HTM | MAX1320 EV kit help file                   |
-| UNINST.INI   | Uninstalls the EV kit software             |
-| MAX1320.ASM  | 68HC16MOD-16WIDE µC source file            |
-| EVKIT2.ASM   | 68HC16MOD-16WIDE µC source file            |
-| GPT.ASM      | 68HC16MOD-16WIDE µC source file            |
-| QSPI.ASM     | 68HC16MOD-16WIDE µC source file            |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX1320.EXE | Application program |
+| MAX1320.C16 | 68HC16MOD-16WIDE software |
+| HELPFILE.HTM | MAX1320 EV kit help file |
+| UNINST.INI | Uninstalls the EV kit software |
+| MAX1320.ASM | 68HC16MOD-16WIDE µC source file |
+| EVKIT2.ASM | 68HC16MOD-16WIDE µC source file |
+| GPT.ASM | 68HC16MOD-16WIDE µC source file |
+| QSPI.ASM | 68HC16MOD-16WIDE µC source file |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| Murata     | 770-436-1300 | www.murata.com        |
-| TDK        | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata | 770-436-1300 | www.murata.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate you are using the MAX1320 when contacting these component suppliers.
 
@@ -240,31 +240,31 @@ The following tables (Tables 1-9) explain the functionality of each jumper on th
 
 ## Table 1. Midscale Voltage Select
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                  |
-|----------|------------------|----------------------------------------------|
-| JU1      | Short*           | Midscale voltage is set for bipolar inputs.  |
-| JU1      | Open             | Midscale voltage is set for unipolar inputs. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Short* | Midscale voltage is set for bipolar inputs. |
+| JU1 | Open | Midscale voltage is set for unipolar inputs. |
 
 ## Table 2. Reference Select
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                      |
-|----------|------------------|----------------------------------------------------------------------------------------------------------------------------------|
-| JU2      | Short*           | Select on-board 2.5V reference (MAX6126) as voltage reference.                                                                   |
-| JU2      | Open             | Select internal 2.5V reference or external REF pad as voltage reference. Note that external reference must be between 2V and 3V. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 | Short* | Select on-board 2.5V reference (MAX6126) as voltage reference. |
+| JU2 | Open | Select internal 2.5V reference or external REF pad as voltage reference. Note that external reference must be between 2V and 3V. |
 
 ## Table 3. Autoread Mode
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                  |
-|----------|------------------|----------------------------------------------|
-| JU3      | Short            | Connects RD and EOC lines for autoread mode. |
-| JU3      | Open*            | Disables autoread mode.                      |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU3 | Short | Connects RD and EOC lines for autoread mode. |
+| JU3 | Open* | Disables autoread mode. |
 
 ## Table 4. ADC Clock-Source Select
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                   |
-|----------|------------------|-----------------------------------------------|
-| JU4      | Short*           | Select internal clock as ADC system clock.    |
-| JU4      | Open             | Select external ECLK SMA as ADC system clock. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU4 | Short* | Select internal clock as ADC system clock. |
+| JU4 | Open | Select external ECLK SMA as ADC system clock. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -274,17 +274,17 @@ The following tables (Tables 1-9) explain the functionality of each jumper on th
 
 Table 5. Buffered Input Select
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                         |
-|----------|------------------|-------------------------------------------------------------------------------------------------------------------------------------|
-| JU5-JU12 | Short*           | Channel X (where X is determined by the jumper number minus 5) input must appear on CHX-BUF pads and is buffered using the MAX4351. |
-| JU5-JU12 | Open             | Channel X (where X is determined by the jumper number minus 5) input must appear on CHX pads and is not buffered.                   |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU5-JU12 | Short* | Channel X (where X is determined by the jumper number minus 5) input must appear on CHX-BUF pads and is buffered using the MAX4351. |
+| JU5-JU12 | Open | Channel X (where X is determined by the jumper number minus 5) input must appear on CHX pads and is not buffered. |
 
 Table 6. Midscale Reference Select
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                    |
-|----------|------------------|------------------------------------------------|
-| JU13     | 1-2              | Midscale reference is set for unipolar inputs. |
-| JU13     | 2-3*             | Midscale reference is set for bipolar inputs.  |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU13 | 1-2 | Midscale reference is set for unipolar inputs. |
+| JU13 | 2-3* | Midscale reference is set for bipolar inputs. |
 
 ## General Troubleshooting
 
@@ -310,25 +310,25 @@ Problem 2: Cannot read data from MAX1320 EV kit.
 
 Table 7. ADC System Clock Select
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                   |
-|----------|------------------|-----------------------------------------------|
-| JU14     | 1-2*             | Select internal clock as ADC system clock.    |
-| JU14     | 2-3              | Select external ECLK SMA as ADC system clock. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU14 | 1-2* | Select internal clock as ADC system clock. |
+| JU14 | 2-3 | Select external ECLK SMA as ADC system clock. |
 
 ## Table 8. DVDD Select
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                         |
-|----------|------------------|-----------------------------------------------------|
-| JU15     | 1-2              | DVDD supplied from DVDD pad.                        |
-| JU15     | 2-3*             | DVDD connected to VCC supply from 68HC16MOD-16WIDE. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU15 | 1-2 | DVDD supplied from DVDD pad. |
+| JU15 | 2-3* | DVDD connected to VCC supply from 68HC16MOD-16WIDE. |
 
 ## Table 9. Positive Supply for Input Buffers (HVAVCC) Select
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                               |
-|----------|------------------|-----------------------------------------------------------|
-| JU16     | 1-2              | Positive supply to input buffers connected to AVDD.       |
-| JU16     | 2-3*             | Positive supply to input buffers connected to HVAVCC pad. |
-| JU16     | Open             | No positive supply to input buffers.                      |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU16 | 1-2 | Positive supply to input buffers connected to AVDD. |
+| JU16 | 2-3* | Positive supply to input buffers connected to HVAVCC pad. |
+| JU16 | Open | No positive supply to input buffers. |
 
 Problem 3: Data being read from the MAX1320 seems incorrect.
 

@@ -94,33 +94,33 @@ Header J1 includes input and output test points for con -trolling the IC and eva
 
 ## Table 1. External Header (J1)
 
-|   PIN | NAME         | DESCRIPTION                                |
-|-------|--------------|--------------------------------------------|
-|     1 | 3V3          | EV kit 3.30V (input)                       |
-|     2 | SYNC         | Buck regulator SYNC (input/output)         |
-|     3 | CDP/DCP      | Charge-detection configuration pin (input) |
-|     4 | HVEN         | Active-high IC enable (input)              |
-|     5 | ENBUCK       | Active-high DC-DC enable (input)           |
-|     6 | FAULT        | Active-low fault indicator (output)        |
-|     7 | INT (ATTACH) | I 2 C interrupt (output)                   |
-|     8 | SCL          | I 2 C clock                                |
-|     9 | SDA          | I 2 C data                                 |
-|    10 | GND          | EV kit ground                              |
+| PIN | NAME | DESCRIPTION |
+| - | - | - |
+| 1 | 3V3 | EV kit 3.30V (input) |
+| 2 | SYNC | Buck regulator SYNC (input/output) |
+| 3 | CDP/DCP | Charge-detection configuration pin (input) |
+| 4 | HVEN | Active-high IC enable (input) |
+| 5 | ENBUCK | Active-high DC-DC enable (input) |
+| 6 | FAULT | Active-low fault indicator (output) |
+| 7 | INT (ATTACH) | I 2 C interrupt (output) |
+| 8 | SCL | I 2 C clock |
+| 9 | SDA | I 2 C data |
+| 10 | GND | EV kit ground |
 
 ## MAX20038 Evaluation Kit
 
 ## Table 2. External Switch (SW1)
 
-| PIN     |   POSITION | DESCRIPTION                                |
-|---------|------------|--------------------------------------------|
-| HVEN    |          0 | Device disabled                            |
-| HVEN    |          1 | Device enabled                             |
-| ENBUCK  |          0 | Buck output disabled                       |
-| ENBUCK  |          1 | Buck output enabled                        |
-| SYNC    |          0 | Skip mode (only if configured as an input) |
-| SYNC    |          1 | Forced-PWM mode                            |
-| CDP_DCP |          0 | Default to Auto CDP mode                   |
-| CDP_DCP |          1 | Keep pin low on I 2 C variant              |
+| PIN | POSITION | DESCRIPTION |
+| - | - | - |
+| HVEN | 0 | Device disabled |
+| HVEN | 1 | Device enabled |
+| ENBUCK | 0 | Buck output disabled |
+| ENBUCK | 1 | Buck output enabled |
+| SYNC | 0 | Skip mode (only if configured as an input) |
+| SYNC | 1 | Forced-PWM mode |
+| CDP_DCP | 0 | Default to Auto CDP mode |
+| CDP_DCP | 1 | Keep pin low on I 2 C variant |
 
 Switch SW1 allows the user to switch the value on the HVEN,  ENBUCK,  SYNC,  and  CDP/DCP  pins.  Setting the  switch  to  the  ON/1  position  ties  the  connected  pin to  the  3.3V  supply  and  setting  the  switch  to  the  OFF/0 position ties the pin to ground. To externally control these pins through the J1 header, set the switch to the OFF/0 position. This leaves the pin connected to the header with a pulldown resistor. Table 2 describes the switch and its functionality.
 
@@ -138,52 +138,52 @@ USB traces must be routed as a 90Ω differential pair with an appropriate keep-
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20038EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
 
 ## MAX20038 EV Kit Bill of Materials
 
-| REFERENCE               |   QTY | DESCRIPTION                                      | MANUFACTURER NUMBER   | MANUFACTURER                    |
-|-------------------------|-------|--------------------------------------------------|-----------------------|---------------------------------|
-| C1                      |     1 | Ceramic Capacitor (0805) 2.2nF 100V 10% X6S      | GCM216R72A222KA37D    | Murata                          |
-| C2                      |     1 | Electrolytic Capacitor (SMD) 47uF 25V 20%        | EEE-HC1E470XP         | Panasonic                       |
-| C3                      |     2 | Ceramic Capacitor (0402) 0.22uF 35V 10% X7R      | CGA2B1X7R1V224KC      | TDK                             |
-| C4                      |     1 | Open                                             | -                     | Open                            |
-| C5                      |     1 | Ceramic Capacitor (1206)10uF 35V 10% X7R         | CGA5L1X7R1V106KC      | TDK                             |
-| C6                      |     1 | Open                                             | -                     | Open                            |
-| C7                      |     1 | Ceramic Capacitor (1210) 22uF 25V 10% X7R        | GRM32ER71E226KE5L     | Murata                          |
-| C8                      |     1 | Ceramic Capacitor (0603) 1uF 16V 10% X7R         | CGA3E1X7R1C105K080AC  | TDK                             |
-| C9                      |     1 | Ceramic Capacitor (0402) 1uF 10V 10% X7S         | GCM155C71A105KE38D    | Murata                          |
-| C10-11                  |     2 | Ceramic Capacitor (0402) 6pF 50V C0G             | GCM1555C1H6R0CA16D    | Murata                          |
-| C12, C20                |     2 | Ceramic Capacitor (0402) 0.1uF 50V 10% X7R       | CGA2B3X7R1H104K050BB  | TDK                             |
-| C13-14                  |     2 | Ceramic Capacitor (0402) 2pF 50V C0G             | GCM1555C1H2R0CA16D    | Murata                          |
-| C15                     |     1 | Ceramic Capacitor (0603) 2.2uF 16V 10% X7S       | CGA3E1X7S1C225KC      | TDK                             |
-| C16                     |     1 | Ceramic Capacitor (0402) 100pF 50V 5% C0G        | CGA2B2C0G1H101J050BA  | TDK                             |
-| C17, C21-C23            |     4 | Open                                             | -                     | Open                            |
-| C18                     |     1 | Open                                             | -                     | Open                            |
-| D1                      |     1 | Open                                             | -                     | Open                            |
-| D2                      |     1 | Schottky Diode (SMB) 3A 60V                      | B360B-13-F            | Diodes Inc                      |
-| GND, GND1, USB_5V, VBAT |     4 | Test Point                                       | 5024                  | Keystone                        |
-| J1                      |     1 | 1x10 .100" Gold Header                           | 5-146858-1            | TE Connectivity                 |
-| J2                      |     1 | USB A Receptacle                                 | KUSBX-SMT-AS1N-B30    | Kycon                           |
-| J3                      |     1 | USB A Plug                                       | KUSBX-SMT2AP5S-B      | Kycon                           |
-| L1                      |     1 | Ferrite Bead (1206)                              | 74279221601           | Wurth                           |
-| L2                      |     1 | Ferrite Bead (1806)                              | BLM41P600S            | Murata                          |
-| L3, L4                  |     2 | Inductor, 15nH, 0402                             | LQW15AN15NJ8ZD        | Murata                          |
-| L6, L7                  |     2 | Inductor, 4.7nH, 0402                            | LQW15AN4N7B8ZD        | Murata                          |
-| L5                      |     1 | Inductor, 1.5uH, 8.5A Isat                       | XEL4030-152MEB        | Coilcraft                       |
-| R1                      |     1 | Resistor (1206) .033Ω 1%, 1W, 75ppm              | ERJ-MP2MF33MU         | Panasonic                       |
-| R2, R8-14               |     8 | Resistor (0402) 100k Ohm 1%                      | CRCW0402100KFKED      | Vishay Dale                     |
-| R3-4, R7, R15-16        |     5 | Open                                             | -                     | Open                            |
-| R17                     |     1 | Resistor (0402) 0 Ohm                            | RK73Z1ETTP            | KOA Speer                       |
-| SW1                     |     1 | 1.27mm Pitch DIP Switch                          | TDA04H0SB1R           | C&K Components                  |
-| U1                      |     1 | 5mm x 5mm 28 pin QFN                             | MAX20038ATIA/V+       | Maxim Integrated Products, Inc. |
-| -                       |     1 | PCB: MAX20038 EVALUATION KIT                     | MAX20038EVKIT#        | Maxim Integrated Products, Inc. |
-| -                       |     3 | Jumper Wire (pack contains 100 total)            | 920-0140-01           | SchmartBoard                    |
-| -                       |     1 | 3m USB Type A plug to recepticle extension cable | 52108                 | C2G (Cables to Go)              |
+| REFERENCE | QTY | DESCRIPTION | MANUFACTURER NUMBER | MANUFACTURER |
+| - | - | - | - | - |
+| C1 | 1 | Ceramic Capacitor (0805) 2.2nF 100V 10% X6S | GCM216R72A222KA37D | Murata |
+| C2 | 1 | Electrolytic Capacitor (SMD) 47uF 25V 20% | EEE-HC1E470XP | Panasonic |
+| C3 | 2 | Ceramic Capacitor (0402) 0.22uF 35V 10% X7R | CGA2B1X7R1V224KC | TDK |
+| C4 | 1 | Open | - | Open |
+| C5 | 1 | Ceramic Capacitor (1206)10uF 35V 10% X7R | CGA5L1X7R1V106KC | TDK |
+| C6 | 1 | Open | - | Open |
+| C7 | 1 | Ceramic Capacitor (1210) 22uF 25V 10% X7R | GRM32ER71E226KE5L | Murata |
+| C8 | 1 | Ceramic Capacitor (0603) 1uF 16V 10% X7R | CGA3E1X7R1C105K080AC | TDK |
+| C9 | 1 | Ceramic Capacitor (0402) 1uF 10V 10% X7S | GCM155C71A105KE38D | Murata |
+| C10-11 | 2 | Ceramic Capacitor (0402) 6pF 50V C0G | GCM1555C1H6R0CA16D | Murata |
+| C12, C20 | 2 | Ceramic Capacitor (0402) 0.1uF 50V 10% X7R | CGA2B3X7R1H104K050BB | TDK |
+| C13-14 | 2 | Ceramic Capacitor (0402) 2pF 50V C0G | GCM1555C1H2R0CA16D | Murata |
+| C15 | 1 | Ceramic Capacitor (0603) 2.2uF 16V 10% X7S | CGA3E1X7S1C225KC | TDK |
+| C16 | 1 | Ceramic Capacitor (0402) 100pF 50V 5% C0G | CGA2B2C0G1H101J050BA | TDK |
+| C17, C21-C23 | 4 | Open | - | Open |
+| C18 | 1 | Open | - | Open |
+| D1 | 1 | Open | - | Open |
+| D2 | 1 | Schottky Diode (SMB) 3A 60V | B360B-13-F | Diodes Inc |
+| GND, GND1, USB_5V, VBAT | 4 | Test Point | 5024 | Keystone |
+| J1 | 1 | 1x10 .100" Gold Header | 5-146858-1 | TE Connectivity |
+| J2 | 1 | USB A Receptacle | KUSBX-SMT-AS1N-B30 | Kycon |
+| J3 | 1 | USB A Plug | KUSBX-SMT2AP5S-B | Kycon |
+| L1 | 1 | Ferrite Bead (1206) | 74279221601 | Wurth |
+| L2 | 1 | Ferrite Bead (1806) | BLM41P600S | Murata |
+| L3, L4 | 2 | Inductor, 15nH, 0402 | LQW15AN15NJ8ZD | Murata |
+| L6, L7 | 2 | Inductor, 4.7nH, 0402 | LQW15AN4N7B8ZD | Murata |
+| L5 | 1 | Inductor, 1.5uH, 8.5A Isat | XEL4030-152MEB | Coilcraft |
+| R1 | 1 | Resistor (1206) .033Ω 1%, 1W, 75ppm | ERJ-MP2MF33MU | Panasonic |
+| R2, R8-14 | 8 | Resistor (0402) 100k Ohm 1% | CRCW0402100KFKED | Vishay Dale |
+| R3-4, R7, R15-16 | 5 | Open | - | Open |
+| R17 | 1 | Resistor (0402) 0 Ohm | RK73Z1ETTP | KOA Speer |
+| SW1 | 1 | 1.27mm Pitch DIP Switch | TDA04H0SB1R | C&K Components |
+| U1 | 1 | 5mm x 5mm 28 pin QFN | MAX20038ATIA/V+ | Maxim Integrated Products, Inc. |
+| - | 1 | PCB: MAX20038 EVALUATION KIT | MAX20038EVKIT# | Maxim Integrated Products, Inc. |
+| - | 3 | Jumper Wire (pack contains 100 total) | 920-0140-01 | SchmartBoard |
+| - | 1 | 3m USB Type A plug to recepticle extension cable | 52108 | C2G (Cables to Go) |
 
 Evaluates: MAX20038
 
@@ -231,9 +231,9 @@ MAX20038 EV Kit PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

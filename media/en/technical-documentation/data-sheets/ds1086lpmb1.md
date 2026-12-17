@@ -35,19 +35,19 @@ Pmod is a trademark of Digilent Inc.
 
 ## Component List
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                   |
-|---------------------|-------|---------------------------------------------------------------|
-| J3                  |     1 | 5-pin straight male header                                    |
-| R1, R2, R8, R9, R10 |     5 | 4.7k I Q 5% resistors (0603)                                  |
-| R3, R4, R5          |     3 | 1k I Q 5% resistors (0603)                                    |
-| R6, R7              |     2 | 150k I Q 5% resistors (0603)                                  |
-| U1                  |     1 | 3.3V spread-spectrum EconOscillator (8 F SOP) Maxim DS1086LU+ |
-| -                   |     1 | PCB: EPCB1086L                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J3 | 1 | 5-pin straight male header |
+| R1, R2, R8, R9, R10 | 5 | 4.7k I Q 5% resistors (0603) |
+| R3, R4, R5 | 3 | 1k I Q 5% resistors (0603) |
+| R6, R7 | 2 | 150k I Q 5% resistors (0603) |
+| U1 | 1 | 3.3V spread-spectrum EconOscillator (8 F SOP) Maxim DS1086LU+ |
+| - | 1 | PCB: EPCB1086L |
 
 ## Component Supplier
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the DS1086LPMB1 when contacting this component supplier.
@@ -68,27 +68,27 @@ The  J2  connector  allows  the  module  to  be  connected through  a  daisy-cha
 
 ## Table 1. Connector J1 (I 2 C Communication)
 
-|   PIN | SIGNAL   | DESCRIPTION                                                                                                                                           |
-|-------|----------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     1 | PDN      | Power-down. When the pin is high, the output buffer is enabled. When the pin is low, the master oscillator is disabled (power-down mode).             |
-|     2 | SPRD     | Dither enable. When the pin is high, the dither is enabled. When the pin is low, the dither is disabled.                                              |
-|     3 | SCL      | I 2 C serial clock                                                                                                                                    |
-|     4 | SDA      | I 2 C serial data                                                                                                                                     |
-|     5 | GND      | Ground                                                                                                                                                |
-|     6 | VCC      | Power supply                                                                                                                                          |
-|     7 | OE       | Output enable. When the pin is high, the output buffer is enabled. When the pin is low, the output is disabled but the master oscillator is still on. |
-|     8 | N.C.     | Not connected                                                                                                                                         |
-|     9 | SCL      | I 2 C serial clock                                                                                                                                    |
-|    10 | SDA      | I 2 C serial data                                                                                                                                     |
-|    11 | GND      | Ground                                                                                                                                                |
-|    12 | VCC      | Power supply                                                                                                                                          |
+| PIN | SIGNAL | DESCRIPTION |
+| - | - | - |
+| 1 | PDN | Power-down. When the pin is high, the output buffer is enabled. When the pin is low, the master oscillator is disabled (power-down mode). |
+| 2 | SPRD | Dither enable. When the pin is high, the dither is enabled. When the pin is low, the dither is disabled. |
+| 3 | SCL | I 2 C serial clock |
+| 4 | SDA | I 2 C serial data |
+| 5 | GND | Ground |
+| 6 | VCC | Power supply |
+| 7 | OE | Output enable. When the pin is high, the output buffer is enabled. When the pin is low, the output is disabled but the master oscillator is still on. |
+| 8 | N.C. | Not connected |
+| 9 | SCL | I 2 C serial clock |
+| 10 | SDA | I 2 C serial data |
+| 11 | GND | Ground |
+| 12 | VCC | Power supply |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                |
-|---------------|-------|----------------------------------------------------------------------------|
-| C1            |     1 | 0.01 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C103KA01D |
-| C2            |     1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104KA01D  |
-| J1            |     1 | 12-pin (2 x 6) right-angle male header                                     |
-| J2            |     1 | 8-pin (2 x 4) straight male header                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.01 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C103KA01D |
+| C2 | 1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104KA01D |
+| J1 | 1 | 12-pin (2 x 6) right-angle male header |
+| J2 | 1 | 8-pin (2 x 4) straight male header |
 
 ## DS1086LPMB1 Peripheral Module
 
@@ -104,16 +104,16 @@ Example software and drivers are available that execute directly  without  modif
 
 ## Table 2. Connector J2 (I 2 C Expansion)
 
-|   PIN | SIGNAL   | DESCRIPTION        |
-|-------|----------|--------------------|
-|     1 | SCL      | I 2 C serial clock |
-|     2 | SDA      | I 2 C serial data  |
-|     3 | GND      | Ground             |
-|     4 | VCC      | Power supply       |
-|     5 | SCL      | I 2 C serial clock |
-|     6 | SDA      | I 2 C serial data  |
-|     7 | GND      | Ground             |
-|     8 | VCC      | Power supply       |
+| PIN | SIGNAL | DESCRIPTION |
+| - | - | - |
+| 1 | SCL | I 2 C serial clock |
+| 2 | SDA | I 2 C serial data |
+| 3 | GND | Ground |
+| 4 | VCC | Power supply |
+| 5 | SCL | I 2 C serial clock |
+| 6 | SDA | I 2 C serial data |
+| 7 | GND | Ground |
+| 8 | VCC | Power supply |
 
 Studio, and SDK projects. In addition, a synthesized bit stream,  ready  for  FPGA  download,  is  provided  for  the demonstration application.
 
@@ -125,13 +125,13 @@ The  complete  software  kit  is  available  for  download www.maximintegrated.c
 
 ## Table 3. Connector J3 (External Interface)
 
-|   PIN | SIGNAL   | DESCRIPTION                                                                                                                                           |
-|-------|----------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     1 | OUT      | Oscillator output. The output frequency is set by the OFFSET, DAC, and prescaler registers.                                                           |
-|     2 | GND      | Ground                                                                                                                                                |
-|     3 | SPRD     | Dither enable. When the pin is high, the dither is enabled. When the pin is low, the dither is disabled.                                              |
-|     4 | PDN      | Power-down. When the pin is high, the output buffer is enabled. When the pin is low, the master oscillator is disabled (power-down mode).             |
-|     5 | OE       | Output enable. When the pin is high, the output buffer is enabled. When the pin is low, the output is disabled but the master oscillator is still on. |
+| PIN | SIGNAL | DESCRIPTION |
+| - | - | - |
+| 1 | OUT | Oscillator output. The output frequency is set by the OFFSET, DAC, and prescaler registers. |
+| 2 | GND | Ground |
+| 3 | SPRD | Dither enable. When the pin is high, the dither is enabled. When the pin is low, the dither is disabled. |
+| 4 | PDN | Power-down. When the pin is high, the output buffer is enabled. When the pin is low, the master oscillator is disabled (power-down mode). |
+| 5 | OE | Output enable. When the pin is high, the output buffer is enabled. When the pin is low, the output is disabled but the master oscillator is still on. |
 
 ## DS1086LPMB1 Periphal Module
 
@@ -169,8 +169,8 @@ Figure 7. DS1086LPMB11 Peripheral Module Component Placement Guide-Solder Side
 
 ## Ordering Information
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | DS1086LPMB1# | Module |
 
 # Denotes RoHS compliant.
@@ -179,9 +179,9 @@ Figure 7. DS1086LPMB11 Peripheral Module Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/12 | Initial release | - |
 
 <!-- image -->
 

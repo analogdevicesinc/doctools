@@ -9,21 +9,21 @@ The EV kit can also be used as a line driver that provides 2VRMS into a 1k Ω l
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| A1            |     1 | MAX9722AEUE (16-pin TSSOP)                                          |
-| C1-C4         |     4 | 1µF ±20%, 16V plastic film capacitors (1210) Panasonic ECPU1C105MA5 |
-| C5            |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M     |
-| C6-C11        |     6 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K      |
-| J1            |     1 | 3.5mm stereo headphone jack                                         |
-| JU1           |     1 | 3-pin header                                                        |
-| JU2           |     1 | 2-pin header                                                        |
-| R1-R8         |     8 | 10k Ω ± 1% resistors (0603)                                         |
-| R9, R10       |     0 | Not installed, resistors (0603)                                     |
-| R11           |     1 | 0 Ω ±5% resistor (1206)                                             |
-| U1            |     1 | MAX9722AETE (16-pin TQFN, 3mm x 3mm)                                |
-| None          |     2 | Shunts                                                              |
-| None          |     1 | MAX9722A PC board                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| A1 | 1 | MAX9722AEUE (16-pin TSSOP) |
+| C1-C4 | 4 | 1µF ±20%, 16V plastic film capacitors (1210) Panasonic ECPU1C105MA5 |
+| C5 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M |
+| C6-C11 | 6 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K |
+| J1 | 1 | 3.5mm stereo headphone jack |
+| JU1 | 1 | 3-pin header |
+| JU2 | 1 | 2-pin header |
+| R1-R8 | 8 | 10k Ω ± 1% resistors (0603) |
+| R9, R10 | 0 | Not installed, resistors (0603) |
+| R11 | 1 | 0 Ω ±5% resistor (1206) |
+| U1 | 1 | MAX9722AETE (16-pin TQFN, 3mm x 3mm) |
+| None | 2 | Shunts |
+| None | 1 | MAX9722A PC board |
 
 ## Features
 
@@ -37,16 +37,16 @@ The EV kit can also be used as a line driver that provides 2VRMS into a 1k Ω l
 
 ## Ordering Information
 
-| PART          | TEMP RANGE   | IC PACKAGE   |
-|---------------|--------------|--------------|
-| MAX9722AEVKIT | 0°C to +70°C | 16 TQFN-EP*  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX9722AEVKIT | 0°C to +70°C | 16 TQFN-EP* |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE         | FAX           | WEBSITE               |
-|------------|---------------|---------------|-----------------------|
-| Panasonic  | 714- 373-7366 | 714- 737-7323 | www.panasonic.com     |
-| TDK        | 847- 803-6100 | 847- 390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Panasonic | 714- 373-7366 | 714- 737-7323 | www.panasonic.com |
+| TDK | 847- 803-6100 | 847- 390-4405 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9722A when contacting these component suppliers.
 
@@ -108,32 +108,32 @@ Refer to the MAX9722A/MAX9722B data sheet for additional  information  on  using
 
 Table 1. JU1 Jumper Selection
 
-| SHUNT POSITION                                                 | EV KIT FUNCTION                                             |
-|----------------------------------------------------------------|-------------------------------------------------------------|
-| 1-2 ( SHDN = high)                                             | EV kit enabled                                              |
-| 2-3 ( SHDN = low)                                              | Shutdown mode                                               |
+| SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| 1-2 ( SHDN = high) | EV kit enabled |
+| 2-3 ( SHDN = low) | Shutdown mode |
 | None. External controller connected to SHDN pad (logic level). | SHDN driven by external controller. Shutdown is active low. |
 
 Table 2. JU2 Jumper Selection
 
-| SHUNT POSITION          | R9, R10   | R3, R4, R7, R8   |   R11 ( Ω ) | REMOTE GND SENSING   | EV KIT FUNCTION                                        |
-|-------------------------|-----------|------------------|-------------|----------------------|--------------------------------------------------------|
-| Not installed (default) | Open      | 10k Ω            |           0 | Not configured       | Differential inputs, output referenced to local ground |
-| Installed               | 10k Ω     | Open             |          10 | Configured           | Single-ended inputs, output senses remoteground        |
+| SHUNT POSITION | R9, R10 | R3, R4, R7, R8 | R11 ( Ω ) | REMOTE GND SENSING | EV KIT FUNCTION |
+| - | - | - | - | - | - |
+| Not installed (default) | Open | 10k Ω | 0 | Not configured | Differential inputs, output referenced to local ground |
+| Installed | 10k Ω | Open | 10 | Configured | Single-ended inputs, output senses remoteground |
 
 Table 3. Component Values for Evaluating the MAX9722B
 
-| COMPONENT   | EV KIT USES DIFFERENTIAL INPUTS; OUTPUT REFERRED TO LOCAL GROUND   | EV KIT USES SINGLE-ENDED INPUTS, OUTPUT SENSES REMOTE GROUND   |
-|-------------|--------------------------------------------------------------------|----------------------------------------------------------------|
-| U1          | MAX9722B                                                           | MAX9722B                                                       |
-| R1, R5      | 0 Ω                                                                | 0 Ω                                                            |
-| R2, R6      | Open                                                               | Open                                                           |
-| R3, R7      | 15k Ω                                                              | Open                                                           |
-| R4, R8      | 30k Ω                                                              | Open                                                           |
-| R9          | Open                                                               | 30k Ω                                                          |
-| R10         | Open                                                               | 15k Ω                                                          |
-| R11         | 0 Ω                                                                | 10 Ω                                                           |
-| JU2         | Not installed                                                      | Installed                                                      |
+| COMPONENT | EV KIT USES DIFFERENTIAL INPUTS; OUTPUT REFERRED TO LOCAL GROUND | EV KIT USES SINGLE-ENDED INPUTS, OUTPUT SENSES REMOTE GROUND |
+| - | - | - |
+| U1 | MAX9722B | MAX9722B |
+| R1, R5 | 0 Ω | 0 Ω |
+| R2, R6 | Open | Open |
+| R3, R7 | 15k Ω | Open |
+| R4, R8 | 30k Ω | Open |
+| R9 | Open | 30k Ω |
+| R10 | Open | 15k Ω |
+| R11 | 0 Ω | 10 Ω |
+| JU2 | Not installed | Installed |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

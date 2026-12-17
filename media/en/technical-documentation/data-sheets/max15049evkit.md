@@ -33,29 +33,29 @@ VOUT3 (1.2V, 6A)
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX15049EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                     |   QTY | DESCRIPTION                                                            |
-|---------------------------------|-------|------------------------------------------------------------------------|
-| C1, C8, C9, C18, C19, C38       |     6 | 22 F F Q 20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C226M  |
-| C2                              |     1 | 1 F F Q 10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C105K    |
-| C5, C7, C15, C17, C25, C26, C35 |     7 | 0.1 F F Q 10%, 16V X5R ceramic capacitors (0402) Murata GRM155R61A104K |
-| C6, C16                         |     2 | 10 F F Q 10%, 16V X5R ceramic capacitors (0805) Murata GRM21BR61C106K  |
-| C10, C20                        |     2 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
-| C11, C22                        |     2 | 330pF Q 5% 50V C0G ceramic capacitors (0402) Murata GRM1555C1H331J     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C8, C9, C18, C19, C38 | 6 | 22 F F Q 20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C226M |
+| C2 | 1 | 1 F F Q 10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C105K |
+| C5, C7, C15, C17, C25, C26, C35 | 7 | 0.1 F F Q 10%, 16V X5R ceramic capacitors (0402) Murata GRM155R61A104K |
+| C6, C16 | 2 | 10 F F Q 10%, 16V X5R ceramic capacitors (0805) Murata GRM21BR61C106K |
+| C10, C20 | 2 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C11, C22 | 2 | 330pF Q 5% 50V C0G ceramic capacitors (0402) Murata GRM1555C1H331J |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C12, C23, C30 |     3 | 22pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H220J      |
-| C13, C21, C32 |     3 | 1500pF Q 10%, 50V X7R ceramic capacitors (0402) Murata GRM155R71H152K   |
-| C14, C24      |     0 | Not installed, ceramic capacitors (0402)                                |
-| C27, C28      |     2 | 100 F F Q 20%, 6.3V X5R ceramic capacitors (1210) Murata GRM32ER60J107M |
-| C29           |     1 | 220pF Q 10%, 10V X7R ceramic capacitor (0402) Murata GRM155R61A103K     |
-| C31           |     1 | 680pF Q 10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H681K     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C12, C23, C30 | 3 | 22pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H220J |
+| C13, C21, C32 | 3 | 1500pF Q 10%, 50V X7R ceramic capacitors (0402) Murata GRM155R71H152K |
+| C14, C24 | 0 | Not installed, ceramic capacitors (0402) |
+| C27, C28 | 2 | 100 F F Q 20%, 6.3V X5R ceramic capacitors (1210) Murata GRM32ER60J107M |
+| C29 | 1 | 220pF Q 10%, 10V X7R ceramic capacitor (0402) Murata GRM155R61A103K |
+| C31 | 1 | 680pF Q 10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H681K |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -67,49 +67,49 @@ Maxim Integrated Products 1
 
 * EP = Exposed pad.
 
-| DESIGNATION                     |   QTY | DESCRIPTION                                                                  |
-|---------------------------------|-------|------------------------------------------------------------------------------|
-| C33                             |     1 | 1 F F Q 10%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J105K         |
-| C34                             |     1 | 2.2 F F Q 20%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J225M       |
-| C36, C37, C39                   |     3 | 1000pF Q 10%, 50V X7R ceramic capacitors (0402) Murata GRM155R71H102K        |
-| EN1, EN2, EN3, PGOOD, REG, SGND |     6 | 1-pin headers                                                                |
-| JU1                             |     0 | Not installed, 2-pin header                                                  |
-| L1, L2                          |     2 | 3.3 F H, 7A, 26m I inductors Vishay IHLP2525CZER3R3M07                       |
-| L3                              |     1 | 1 F H, 14.1A, 7.1m I inductor TDK SPM6530T-1R0M120                           |
-| N1, N2                          |     2 | 30V dual n-channel PowerTrench MOSFETs (MLP) Fairchild FDMC8200              |
-| N3                              |     1 | 9.1A/11A, 30V dual n-channel MOSFET (SO8) International Rectifier IRF7907PbF |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C33 | 1 | 1 F F Q 10%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J105K |
+| C34 | 1 | 2.2 F F Q 20%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J225M |
+| C36, C37, C39 | 3 | 1000pF Q 10%, 50V X7R ceramic capacitors (0402) Murata GRM155R71H102K |
+| EN1, EN2, EN3, PGOOD, REG, SGND | 6 | 1-pin headers |
+| JU1 | 0 | Not installed, 2-pin header |
+| L1, L2 | 2 | 3.3 F H, 7A, 26m I inductors Vishay IHLP2525CZER3R3M07 |
+| L3 | 1 | 1 F H, 14.1A, 7.1m I inductor TDK SPM6530T-1R0M120 |
+| N1, N2 | 2 | 30V dual n-channel PowerTrench MOSFETs (MLP) Fairchild FDMC8200 |
+| N3 | 1 | 9.1A/11A, 30V dual n-channel MOSFET (SO8) International Rectifier IRF7907PbF |
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                    |
-|------------------|-------|----------------------------------------------------------------|
-| R1, R7, R13      |     3 | 0 I Q 5% resistors (0402)                                      |
-| R2, R8, R19      |     0 | Not installed, resistors (0402)                                |
-| R3, R9, R16, R18 |     4 | 24.9k I Q 1% resistors (0402)                                  |
-| R4, R10, R17     |     3 | 15k I Q 1% resistors (0402)                                    |
-| R5, R11          |     2 | 1k I Q 1% resistors (0402)                                     |
-| R6               |     1 | 5.49k I Q 1% resistor (0402)                                   |
-| R12              |     1 | 12.4k I Q 1% resistor (0402)                                   |
-| R14              |     1 | 20 I Q 5% resistor (0402)                                      |
-| R15              |     1 | 499 I Q 1% resistor (0402)                                     |
-| R20              |     1 | 2.2 I Q 5% resistor (0402)                                     |
-| R21              |     1 | 39.2k I Q 1% resistor (0402)                                   |
-| R22              |     1 | 20k I Q 5% resistor (0402)                                     |
-| R23, R24, R28    |     3 | 10k I Q 1% resistors (0402)                                    |
-| R25              |     1 | 4.99k I Q 1% resistor (0402)                                   |
-| R26              |     1 | 2.49k I Q 1% resistor (0402)                                   |
-| R27              |     1 | 59k I Q 1% resistor (0402)                                     |
-| R29              |     0 | Not installed, resistor (0603)                                 |
-| U1               |     1 | Triple-output buck controller (32 TQFN-EP*) Maxim MAX15049ETJ+ |
-| -                |     1 | PCB: MAX15049 EVALUATION KIT+                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R7, R13 | 3 | 0 I Q 5% resistors (0402) |
+| R2, R8, R19 | 0 | Not installed, resistors (0402) |
+| R3, R9, R16, R18 | 4 | 24.9k I Q 1% resistors (0402) |
+| R4, R10, R17 | 3 | 15k I Q 1% resistors (0402) |
+| R5, R11 | 2 | 1k I Q 1% resistors (0402) |
+| R6 | 1 | 5.49k I Q 1% resistor (0402) |
+| R12 | 1 | 12.4k I Q 1% resistor (0402) |
+| R14 | 1 | 20 I Q 5% resistor (0402) |
+| R15 | 1 | 499 I Q 1% resistor (0402) |
+| R20 | 1 | 2.2 I Q 5% resistor (0402) |
+| R21 | 1 | 39.2k I Q 1% resistor (0402) |
+| R22 | 1 | 20k I Q 5% resistor (0402) |
+| R23, R24, R28 | 3 | 10k I Q 1% resistors (0402) |
+| R25 | 1 | 4.99k I Q 1% resistor (0402) |
+| R26 | 1 | 2.49k I Q 1% resistor (0402) |
+| R27 | 1 | 59k I Q 1% resistor (0402) |
+| R29 | 0 | Not installed, resistor (0603) |
+| U1 | 1 | Triple-output buck controller (32 TQFN-EP*) Maxim MAX15049ETJ+ |
+| - | 1 | PCB: MAX15049 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| International Rectifier                | 310-322-3331 | www.irf.com                 |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| International Rectifier | 310-322-3331 | www.irf.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Indicate that you are using the MAX15049 when contacting these component suppliers.
 
@@ -149,10 +149,10 @@ The MAX15049 EV kit is fully assembled and tested. Follow the steps below to ver
 
 ## Table 1. MAX15049 Bias Input Configuration (JU1)
 
-| SHUNT POSITION   | MAX15049 IN PIN   | MAX15049 EV KIT INPUT RANGE (V)   |
-|------------------|-------------------|-----------------------------------|
-| Installed        | Connected to REG  | 4.5 to 5.5                        |
-| Not installed    | Connected to VIN  | 4.7 to 16                         |
+| SHUNT POSITION | MAX15049 IN PIN | MAX15049 EV KIT INPUT RANGE (V) |
+| - | - | - |
+| Installed | Connected to REG | 4.5 to 5.5 |
+| Not installed | Connected to VIN | 4.7 to 16 |
 
 <!-- image -->
 

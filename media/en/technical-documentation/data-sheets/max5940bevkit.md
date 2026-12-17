@@ -38,47 +38,47 @@ Under severe fault or failure conditions, this EV kit may dissipate large amount
 
 ## Ordering Information
 
-| PART          | TEMP RANGE   | IC-PACKAGE   |
-|---------------|--------------|--------------|
-| MAX5940BEVKIT | 0°C to +70°C | 8 SO         |
+| PART | TEMP RANGE | IC-PACKAGE |
+| - | - | - |
+| MAX5940BEVKIT | 0°C to +70°C | 8 SO |
 
 1
 
 ## MAX5940B Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                   |
-|---------------|-------|-------------------------------------------------------------------------------|
-| C1            |     1 | 0.068µF ±10%, 100V X7R ceramic capacitor (1210) Murata GRM32NR72A683K         |
-| C2            |     1 | 6800pF ±10%, 100V X7R ceramic capacitor (0805) Murata GRM219R72A682K          |
-| C3            |     1 | 47µF ±20%, 100V electrolytic capacitor (12.5mm x 13.5mm) Sanyo 100CV47FS      |
-| C4            |     1 | 1000pF ±10%, 250VAC X7R UL ceramic capacitor (2010) Murata GA352QR7GF102KW01L |
-| C5, C6        |     2 | 330µF ±10%, 10V tantalum capacitors (X) Kemet T494X337K010AS                  |
-| C7, C15       |     2 | 1.0µF ±10%, 50V X7R ceramic capacitors (1206) TDK C3216X7R1H105K              |
-| C8, C16       |     2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K           |
-| C9            |     1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) Murata 188R61A105K                 |
-| C10           |     1 | 0.033µF ±10%, 50V X7R ceramic capacitor (0805) Murata GRM219R71H333K          |
-| C11           |     1 | 4700pF 250VAC X7R ceramic capacitor (2220) Murata GA355DR7GC472KY02           |
-| C12           |     1 | 22µF ±20%, 35V tantalum capacitor (D) Kemet T494D226M035AS                    |
-| C13           |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H104K            |
-| C14           |     1 | 0.22µF ±10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A224K           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.068µF ±10%, 100V X7R ceramic capacitor (1210) Murata GRM32NR72A683K |
+| C2 | 1 | 6800pF ±10%, 100V X7R ceramic capacitor (0805) Murata GRM219R72A682K |
+| C3 | 1 | 47µF ±20%, 100V electrolytic capacitor (12.5mm x 13.5mm) Sanyo 100CV47FS |
+| C4 | 1 | 1000pF ±10%, 250VAC X7R UL ceramic capacitor (2010) Murata GA352QR7GF102KW01L |
+| C5, C6 | 2 | 330µF ±10%, 10V tantalum capacitors (X) Kemet T494X337K010AS |
+| C7, C15 | 2 | 1.0µF ±10%, 50V X7R ceramic capacitors (1206) TDK C3216X7R1H105K |
+| C8, C16 | 2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C9 | 1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) Murata 188R61A105K |
+| C10 | 1 | 0.033µF ±10%, 50V X7R ceramic capacitor (0805) Murata GRM219R71H333K |
+| C11 | 1 | 4700pF 250VAC X7R ceramic capacitor (2220) Murata GA355DR7GC472KY02 |
+| C12 | 1 | 22µF ±20%, 35V tantalum capacitor (D) Kemet T494D226M035AS |
+| C13 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H104K |
+| C14 | 1 | 0.22µF ±10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A224K |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                         |
-|---------------|-------|-----------------------------------------------------------------------------------------------------|
-| C17           |     1 | 10µF ±10%, 25V tantalum capacitor (C) Vishay 293D106X9025C2                                         |
-| C18           |     1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K                                 |
-| C19, C20      |     2 | 0.01µF ±10%, 100V X7R ceramic capacitors (0805) Murata GRM21BR72A103K                               |
-| C21           |     1 | 0.68µF ±20%, 100V X7R ceramic capacitor (1210) TDK C3225X7R2A684M                                   |
-| D1            |     1 | 56.7V 600W zener overvoltage transient suppressor (SMB) Vishay SMBJ51A                              |
-| D2            |     1 | 3A 40V Schottky diode (SMC) Diodes Incorporated B340                                                |
-| D3, D4        |     2 | 1A 200V super-fast rectifiers (SMB) Diodes Incorporated MURS120                                     |
-| D5            |     1 | 51V 5% 3W zener diode (SMB) Vishay BZG05C51                                                         |
-| D6            |     1 | 300mA 75V high-speed diode (SOD-123) Diodes Incorporated 1N4148W                                    |
-| D7, D8        |     2 | 1A 200V standard recovery power rectifiers (DFS case) Vishay DF02SA                                 |
-| D9            |     1 | 1A 100V standard recovery power rectifier (SMA) Diodes Incorporated S1B                             |
-| D10           |     0 | Not installed, 1A 100V standard recovery power rectifier (SMA) Diodes Incorporated, S1B recommended |
-| D11           |     1 | 30V 500mW zener diode (SOD123) Diodes Incorporated BZT52C30                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C17 | 1 | 10µF ±10%, 25V tantalum capacitor (C) Vishay 293D106X9025C2 |
+| C18 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K |
+| C19, C20 | 2 | 0.01µF ±10%, 100V X7R ceramic capacitors (0805) Murata GRM21BR72A103K |
+| C21 | 1 | 0.68µF ±20%, 100V X7R ceramic capacitor (1210) TDK C3225X7R2A684M |
+| D1 | 1 | 56.7V 600W zener overvoltage transient suppressor (SMB) Vishay SMBJ51A |
+| D2 | 1 | 3A 40V Schottky diode (SMC) Diodes Incorporated B340 |
+| D3, D4 | 2 | 1A 200V super-fast rectifiers (SMB) Diodes Incorporated MURS120 |
+| D5 | 1 | 51V 5% 3W zener diode (SMB) Vishay BZG05C51 |
+| D6 | 1 | 300mA 75V high-speed diode (SOD-123) Diodes Incorporated 1N4148W |
+| D7, D8 | 2 | 1A 200V standard recovery power rectifiers (DFS case) Vishay DF02SA |
+| D9 | 1 | 1A 100V standard recovery power rectifier (SMA) Diodes Incorporated S1B |
+| D10 | 0 | Not installed, 1A 100V standard recovery power rectifier (SMA) Diodes Incorporated, S1B recommended |
+| D11 | 1 | 30V 500mW zener diode (SOD123) Diodes Incorporated BZT52C30 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -88,55 +88,55 @@ Under severe fault or failure conditions, this EV kit may dissipate large amount
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| J1            |     1 | RJ-45 black through-hole connector, 8P-8C                          |
-| JU1           |     1 | 3-pin header                                                       |
-| JU2           |     1 | 5-pin header                                                       |
-| N1            |     1 | 150V, 4.3A n-channel MOSFET (D-PAK) Fairchild FQD5N15TM            |
-| Q1, Q2        |     2 | 60V, 200mA NPN transistors (SOT-23) Central Semiconductor CMPT3904 |
-| R1            |     0 | Not installed, resistor (1206)                                     |
-| R2            |     0 | Not installed, resistor (0805)                                     |
-| R3            |     1 | 25.5k Ω ±1% resistor (1206)                                        |
-| R4            |     1 | 10k Ω ±1% 100ppm thick-film resistor (0805) Panasonic ERJ6ENF1002V |
-| R5            |     1 | 732 Ω ±1% 100ppm thick-film resistor (1206) Panasonic ERJ8ENF7320V |
-| R6            |     1 | 392 Ω ±1% 100ppm thick-film resistor (1206) Panasonic ERJ8ENF3920V |
-| R7            |     1 | 255 Ω ±1% 100ppm thick-film resistor (1206) Panasonic ERJ8ENF2550V |
-| R8            |     1 | 178 Ω ±1% 100ppm thick-film resistor (1812) Panasonic ERJ12NF1780U |
-| R9            |     1 | 470 Ω ±5% resistor (0805)                                          |
-| R10           |     1 | 10k Ω ±1% resistor (0805)                                          |
-| R11           |     1 | 2.1k Ω ±1% resistor (0805)                                         |
-| R12           |     1 | 221 Ω ±1% resistor (0805)                                          |
-| R13           |     1 | 100 Ω ±5% resistor (0805)                                          |
-| R14           |     1 | 0.68 Ω ±1% resistor (1206) Panasonic ERJ8RQFR68V                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | RJ-45 black through-hole connector, 8P-8C |
+| JU1 | 1 | 3-pin header |
+| JU2 | 1 | 5-pin header |
+| N1 | 1 | 150V, 4.3A n-channel MOSFET (D-PAK) Fairchild FQD5N15TM |
+| Q1, Q2 | 2 | 60V, 200mA NPN transistors (SOT-23) Central Semiconductor CMPT3904 |
+| R1 | 0 | Not installed, resistor (1206) |
+| R2 | 0 | Not installed, resistor (0805) |
+| R3 | 1 | 25.5k Ω ±1% resistor (1206) |
+| R4 | 1 | 10k Ω ±1% 100ppm thick-film resistor (0805) Panasonic ERJ6ENF1002V |
+| R5 | 1 | 732 Ω ±1% 100ppm thick-film resistor (1206) Panasonic ERJ8ENF7320V |
+| R6 | 1 | 392 Ω ±1% 100ppm thick-film resistor (1206) Panasonic ERJ8ENF3920V |
+| R7 | 1 | 255 Ω ±1% 100ppm thick-film resistor (1206) Panasonic ERJ8ENF2550V |
+| R8 | 1 | 178 Ω ±1% 100ppm thick-film resistor (1812) Panasonic ERJ12NF1780U |
+| R9 | 1 | 470 Ω ±5% resistor (0805) |
+| R10 | 1 | 10k Ω ±1% resistor (0805) |
+| R11 | 1 | 2.1k Ω ±1% resistor (0805) |
+| R12 | 1 | 221 Ω ±1% resistor (0805) |
+| R13 | 1 | 100 Ω ±5% resistor (0805) |
+| R14 | 1 | 0.68 Ω ±1% resistor (1206) Panasonic ERJ8RQFR68V |
 
 ## Quick Start
 
 The MAX5940B EV kit is fully assembled and tested. Follow these steps to verify board operation. Do not turn on the power supply until all connections are completed.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                |
-|---------------|-------|----------------------------------------------------------------------------|
-| R15           |     1 | 10 Ω ±5% resistor (0805)                                                   |
-| R16           |     1 | 1M Ω ±5% resistor (0805)                                                   |
-| R17           |     1 | 24.3k Ω ±1% resistor (0805)                                                |
-| R18, R19      |     2 | 75 Ω ±5% resistors (0805)                                                  |
-| R20           |     1 | Not installed, resistor (0805)                                             |
-| R21           |     1 | 2k Ω ±1% resistor (0805)                                                   |
-| R22           |     1 | 100k Ω ±1% resistor (0805)                                                 |
-| R23           |     1 | 0 Ω ±5% resistor (0805)                                                    |
-| R24           |     1 | 150 Ω ±5% resistor (1210)                                                  |
-| T1            |     1 | 10/100BASE-TX voice-over-IP magnetic module Pulse Engineering H2005A       |
-| T2            |     1 | 6W 200µH transformer (12-pin Gull Wing) Cooper-Coiltronics CTX03-16649     |
-| TP1, TP2, TP3 |     3 | PC test points, red                                                        |
-| TP0           |     1 | PC test point, black                                                       |
-| U1            |     1 | MAX5940BESA (8-pin SO)                                                     |
-| U2            |     1 | Current-mode PWM controller (8-pin SO) Maxim MAX5014CSA                    |
-| U3            |     1 | High-isolation voltage photocoupler (SOP-4) CEL/NEC PS2703-1               |
-| U4            |     1 | 1.24V precision shunt regulator (SOT-23-5L) Texas Instruments TLV431AIDBVR |
-| U5            |     1 | High-isolation voltage photocoupler (SOD-4) CEL/NEC PS2701A-1              |
-| None          |     2 | Shunts (JU1, JU2)                                                          |
-| None          |     4 | Rubber bumpers                                                             |
-| None          |     1 | MAX5940B PC board                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R15 | 1 | 10 Ω ±5% resistor (0805) |
+| R16 | 1 | 1M Ω ±5% resistor (0805) |
+| R17 | 1 | 24.3k Ω ±1% resistor (0805) |
+| R18, R19 | 2 | 75 Ω ±5% resistors (0805) |
+| R20 | 1 | Not installed, resistor (0805) |
+| R21 | 1 | 2k Ω ±1% resistor (0805) |
+| R22 | 1 | 100k Ω ±1% resistor (0805) |
+| R23 | 1 | 0 Ω ±5% resistor (0805) |
+| R24 | 1 | 150 Ω ±5% resistor (1210) |
+| T1 | 1 | 10/100BASE-TX voice-over-IP magnetic module Pulse Engineering H2005A |
+| T2 | 1 | 6W 200µH transformer (12-pin Gull Wing) Cooper-Coiltronics CTX03-16649 |
+| TP1, TP2, TP3 | 3 | PC test points, red |
+| TP0 | 1 | PC test point, black |
+| U1 | 1 | MAX5940BESA (8-pin SO) |
+| U2 | 1 | Current-mode PWM controller (8-pin SO) Maxim MAX5014CSA |
+| U3 | 1 | High-isolation voltage photocoupler (SOP-4) CEL/NEC PS2703-1 |
+| U4 | 1 | 1.24V precision shunt regulator (SOT-23-5L) Texas Instruments TLV431AIDBVR |
+| U5 | 1 | High-isolation voltage photocoupler (SOD-4) CEL/NEC PS2701A-1 |
+| None | 2 | Shunts (JU1, JU2) |
+| None | 4 | Rubber bumpers |
+| None | 1 | MAX5940B PC board |
 
 ## Required Equipment:
 
@@ -152,20 +152,20 @@ An IEEE 802.3af-compliant PSE and a Category 5 or 5e Ethernet network cable or:
 
 ## Component Suppliers
 
-| SUPPLIER                                 | PHONE        | FAX          | WEBSITE               |
-|------------------------------------------|--------------|--------------|-----------------------|
-| CEL/NEC; California Eastern Laboratories | 800-997-5227 | 408-588-2213 | www.cel.com           |
-| Cooper-Coiltronics                       | 561-752-5000 | 561-742-1178 | www.cooperet.com      |
-| Diodes Incorporated                      | 805-446-4800 | 805-446-4850 | www.diodes.com        |
-| Fairchild                                | 888-522-5372 | -            | www.fairchildsemi.com |
-| IRC                                      | 361-992-7900 | 361-992-3377 | www.irctt.com         |
-| Kemet                                    | 864-963-6300 | 864-963-6322 | www.kemet.com         |
-| Murata                                   | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Panasonic                                | 714-373-7366 | 714-737-7323 | www.panasonic.com     |
-| Pulse Engineering                        | 858-674-8100 | 858-674-8262 | www.pulseeng.com      |
-| Sanyo Electronic Device                  | 619-661-6835 | 619-661-1055 | www.sanyodevices.com  |
-| TDK                                      | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Vishay                                   | -            | -            | www.vishay.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| CEL/NEC; California Eastern Laboratories | 800-997-5227 | 408-588-2213 | www.cel.com |
+| Cooper-Coiltronics | 561-752-5000 | 561-742-1178 | www.cooperet.com |
+| Diodes Incorporated | 805-446-4800 | 805-446-4850 | www.diodes.com |
+| Fairchild | 888-522-5372 | - | www.fairchildsemi.com |
+| IRC | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Kemet | 864-963-6300 | 864-963-6322 | www.kemet.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Panasonic | 714-373-7366 | 714-737-7323 | www.panasonic.com |
+| Pulse Engineering | 858-674-8100 | 858-674-8262 | www.pulseeng.com |
+| Sanyo Electronic Device | 619-661-6835 | 619-661-1055 | www.sanyodevices.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Vishay | - | - | www.vishay.com |
 
 Note: Indicate that you are using the MAX5940B when contacting these component suppliers.
 
@@ -220,13 +220,13 @@ The MAX5940B EV kit has two jumpers that set the desired PD classification signa
 
 Table 1. PD Classification Signature Selection
 
-| CLASS   | JU1 SHUNT   | JU2 SHUNT   |
-|---------|-------------|-------------|
-| Class 0 | 2-3         | Don't care  |
-| Class 1 | 1, 2        | 1, 2        |
-| Class 2 | 1, 2        | 1, 3        |
-| Class 3 | 1, 2        | 1, 4        |
-| Class 4 | 1, 2        | 1, 5        |
+| CLASS | JU1 SHUNT | JU2 SHUNT |
+| - | - | - |
+| Class 0 | 2-3 | Don't care |
+| Class 1 | 1, 2 | 1, 2 |
+| Class 2 | 1, 2 | 1, 3 |
+| Class 3 | 1, 2 | 1, 4 |
+| Class 4 | 1, 2 | 1, 5 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -256,10 +256,10 @@ The MAX5940B EV kit features a UVLO circuit that prevents operation below the pr
 
 ## Table 2. External Converter or Stand-Alone Operation
 
-| EV KIT OPERATION                       | REMOVE                    | EV KIT MODIFICATIONS                                                                                                                                                                                                                                     |
-|----------------------------------------|---------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| On-Board and External DC-DC Converters | None                      | • Calculate new C2 value, using C3 and external DC-DC converter total input capacitance. • Use TP0, TP1, TP2 to interface with an external DC-DC converter. • Use GND2 and -48VOUT pads to power an external converter.                                  |
-| Stand-Alone                            | Resistor R20 Capacitor C3 | • Calculate new C2 value, using an external DC-DC converter total input capacitance. • Short capacitor C14 PC board pads. • Use TP0, TP1, TP2 to interface with an external DC-DC converter. • Use GND2 and -48VOUT pads to power an external converter. |
+| EV KIT OPERATION | REMOVE | EV KIT MODIFICATIONS |
+| - | - | - |
+| On-Board and External DC-DC Converters | None | • Calculate new C2 value, using C3 and external DC-DC converter total input capacitance. • Use TP0, TP1, TP2 to interface with an external DC-DC converter. • Use GND2 and -48VOUT pads to power an external converter. |
+| Stand-Alone | Resistor R20 Capacitor C3 | • Calculate new C2 value, using an external DC-DC converter total input capacitance. • Short capacitor C14 PC board pads. • Use TP0, TP1, TP2 to interface with an external DC-DC converter. • Use GND2 and -48VOUT pads to power an external converter. |
 
 6
 

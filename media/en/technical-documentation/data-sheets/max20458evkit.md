@@ -9,13 +9,13 @@ The standard EV kit comes with the MAX20458ATIA/VY+ installed  (3.3V/ADJ,  2.1MH
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER     | SHUNT POSITION   | FUNCTION                                                 |
-|------------|------------------|----------------------------------------------------------|
-| JU3_EN1    | PIN1-2           | Buck1 controller enabled                                 |
-| JU1_EN2    | PIN1-2           | Boost controller enabled                                 |
-| JU4_FSYNC  | PIN1-2           | FSYNC is pulled to V BIAS enabling FPWM mode             |
-| JU_PGOOD1  | Installed        | PGOOD1 is pulled up to V BIAS when OUT1 is in regulation |
-| JU5_EXTVCC | PIN2-3           | EXTVCC is connected to GND                               |
+| JUMPER | SHUNT POSITION | FUNCTION |
+| - | - | - |
+| JU3_EN1 | PIN1-2 | Buck1 controller enabled |
+| JU1_EN2 | PIN1-2 | Boost controller enabled |
+| JU4_FSYNC | PIN1-2 | FSYNC is pulled to V BIAS enabling FPWM mode |
+| JU_PGOOD1 | Installed | PGOOD1 is pulled up to V BIAS when OUT1 is in regulation |
+| JU5_EXTVCC | PIN2-3 | EXTVCC is connected to GND |
 
 ## Features
 
@@ -102,8 +102,8 @@ where V FB2 = 1V (typ) and R18 = 100kΩ.
 
 ## Ordering Information
 
-| PART           | TYPE                  |
-|----------------|-----------------------|
+| PART | TYPE |
+| - | - |
 | MAX20458EVKIT# | 3.3VADJ/2.1MHz EV Kit |
 
 # Denotes RoHS Compliant
@@ -118,34 +118,34 @@ The  EV  kit  comes  installed  with  the  3.3V/2.1MHz  variant  (MAX20458ATIA/V
 
 ## MAX20458 EV Kit Bill of Materials
 
-|   ITEM |   QTY | MFG PART #                                    | REF DES                                      | DESCRIPTION                                                                                          |
-|--------|-------|-----------------------------------------------|----------------------------------------------|------------------------------------------------------------------------------------------------------|
-|      1 |     1 | TDK CGA3E2X7R1H104K080AE                      | C2                                           | 0.1UF; 50V; TOL=10%; CAPACITOR; SMT (0603); CERAMIC CHIP;                                            |
-|      2 |     2 | Murata GRM31CR71A226KE15;                     | C7, C8                                       | 22UF; 10V; TOL=10%; CAPACITOR; SMT (1206); CERAMIC CHIP;                                             |
-|      3 |     1 | TDK CGA2B3X7R1H104K050BB;                     | C11                                          | 0.1UF; 50V; TOL=10%; CAPACITOR; SMT (0402); CERAMIC CHIP;                                            |
-|      4 |     1 | TDK CGA3E1X7R0J225K080AC                      | C13                                          | 2.2UF; 6.3V; TOL=10%; CAPACITOR; SMT (0603); CERAMIC;                                                |
-|      5 |     1 | Murata GRM188Z71C475KE21                      | C15                                          | 4.7UF ; 16V; TOL=10%; CAPACITOR; SMT (0603); CERAMIC CHIP;                                           |
-|      6 |     8 | TDK CGA5L3X7R1H475K160AB                      | C1, C3, C5, C6, C16, C23, C17, C19           | 4.7UF ; 50V; TOL=10%; CAPACITOR; SMT (1206); CERAMIC CHIP;                                           |
-|      7 |     1 | Murata GCM1885C2A220JA16                      | C18                                          | 22PF; 100V; TOL=5%; CAPACITOR; SMT (0603); CERAMIC CHIP;                                             |
-|      8 |     1 | TDK CGA3E1C0G2A472J080AC                      | C20                                          | 4700PF; 100V; TOL=5%; CAPACITOR; SMT (0603); CERAMIC CHIP;                                           |
-|      9 |     1 | Panasonic EEE-FT1H470AP                       | C21                                          | 47UF; 50V; TOL=20%;CAPACITOR; SMT (CASE_D); ALUMINUM-ELECTROLYTIC;                                   |
-|     10 |     1 | Panasonic EEH-ZC1H101V                        | C25                                          | 100UF; 20%; 50V;CAPACITOR; SMT (CASE_G);; ALUMINUM-ELECTROLYTIC                                      |
-|     11 |     1 | Vishay V12PM12-M3                             | D3                                           | EVKIT PART - DIODE; SCH; TO-277A; PIV=120V; IF=12A;                                                  |
-|     14 |     1 | Coilcraft XAL5030-222ME                       | L1                                           | 2.2UH; 20%; 9.70A;INDUCTOR; SMT; COMPOSITE;                                                          |
-|     15 |     1 | Vishay IHLP2525CZERR47M01                     | L3                                           | 0.47UH; TOL=+/-20%; 17.5A INDUCTOR; SMT; SHIELDED;                                                   |
-|     16 |     1 | Wurth 742792141                               | L4                                           | INDUCTOR; SMT (1206); FERRITE-BEAD; 1000; TOL=+/-25%; 1A                                             |
-|     12 |     4 | Samtech TSW-103-07-T-S                        | JU1_EN2, JU3_EN1, JU4_FSYNC, JU5_EXTVCC      | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 3PINS                                     |
-|     13 |     1 | Samtech TSW-102-07-T-S                        | JU_PGOOD1                                    | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 2PINS;                                    |
-|     17 |     1 | Vishay SIS862DN-T1-GE3                        | Q1                                           | N-CHANNEL MOSFET 60V (D-S) MOSFET; NCH; POWERPAK1212-8; PD-(52W); I-(40A); V-(60V)                   |
-|     18 |     5 | Vishay CRCW06030000Z0                         | R1, R2, R20, R3, R4                          | 0 OHM; 0%; RESISTOR; 0603; ; JUMPER; 0.1W; THICK FILM                                                |
-|     19 |     1 | Vishay CRCW04020000Z0EDHP                     | R9                                           | 0 OHM; 0%; RESISTOR; 0402; JUMPER; 0.2W; THICK FILM                                                  |
-|     20 |     1 | Susumu KRL2012E-M-R007-F                      | R11                                          | 0.007 OHM; 1%; 50PPM RESISTOR; 0508; ; 1W; METAL FOIL                                                |
-|     21 |     2 | Vishay CRCW060351K1FK; Panasonic ERJ-3EKF5112 | R5, R7                                       | 0603;51.1K;1%;100PPM RESISTOR; 0.10W;THICKFILM                                                       |
-|     22 |     1 | Vishay CRCW0603909KFKEA                       | R17                                          | 909k OHMS ±1% 0.1W, 1/10W CHIP RESISTOR 0603 THICK FILM                                              |
-|     23 |     1 | Vishay CRCW0603100KFKEA                       | R18                                          | 100k OHMS ±1% 0.1W, 1/10W CHIP RESISTOR 0603 THICK FILM                                              |
-|     24 |     5 | Keystone 5010                                 | TP_BIAS, TP_EN1, TP_EN2, TP_FSYNC, TP_PGOOD1 | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE;                                                   |
-|     25 |     1 | MAXIM MAX20458ATIA/VY+                        | U1                                           | EVKIT PART-IC; MAX20458; QFN28-EP; PACKAGE OUTLINE DRAWING: 21-100130; PACKAGE LAND PATTERN: 90-0027 |
-|     26 |     1 | MAXIM MAX20458EVKIT#                          | PCB                                          | PCB:MAX20458EVKIT#                                                                                   |
+| ITEM | QTY | MFG PART # | REF DES | DESCRIPTION |
+| - | - | - | - | - |
+| 1 | 1 | TDK CGA3E2X7R1H104K080AE | C2 | 0.1UF; 50V; TOL=10%; CAPACITOR; SMT (0603); CERAMIC CHIP; |
+| 2 | 2 | Murata GRM31CR71A226KE15; | C7, C8 | 22UF; 10V; TOL=10%; CAPACITOR; SMT (1206); CERAMIC CHIP; |
+| 3 | 1 | TDK CGA2B3X7R1H104K050BB; | C11 | 0.1UF; 50V; TOL=10%; CAPACITOR; SMT (0402); CERAMIC CHIP; |
+| 4 | 1 | TDK CGA3E1X7R0J225K080AC | C13 | 2.2UF; 6.3V; TOL=10%; CAPACITOR; SMT (0603); CERAMIC; |
+| 5 | 1 | Murata GRM188Z71C475KE21 | C15 | 4.7UF ; 16V; TOL=10%; CAPACITOR; SMT (0603); CERAMIC CHIP; |
+| 6 | 8 | TDK CGA5L3X7R1H475K160AB | C1, C3, C5, C6, C16, C23, C17, C19 | 4.7UF ; 50V; TOL=10%; CAPACITOR; SMT (1206); CERAMIC CHIP; |
+| 7 | 1 | Murata GCM1885C2A220JA16 | C18 | 22PF; 100V; TOL=5%; CAPACITOR; SMT (0603); CERAMIC CHIP; |
+| 8 | 1 | TDK CGA3E1C0G2A472J080AC | C20 | 4700PF; 100V; TOL=5%; CAPACITOR; SMT (0603); CERAMIC CHIP; |
+| 9 | 1 | Panasonic EEE-FT1H470AP | C21 | 47UF; 50V; TOL=20%;CAPACITOR; SMT (CASE_D); ALUMINUM-ELECTROLYTIC; |
+| 10 | 1 | Panasonic EEH-ZC1H101V | C25 | 100UF; 20%; 50V;CAPACITOR; SMT (CASE_G);; ALUMINUM-ELECTROLYTIC |
+| 11 | 1 | Vishay V12PM12-M3 | D3 | EVKIT PART - DIODE; SCH; TO-277A; PIV=120V; IF=12A; |
+| 14 | 1 | Coilcraft XAL5030-222ME | L1 | 2.2UH; 20%; 9.70A;INDUCTOR; SMT; COMPOSITE; |
+| 15 | 1 | Vishay IHLP2525CZERR47M01 | L3 | 0.47UH; TOL=+/-20%; 17.5A INDUCTOR; SMT; SHIELDED; |
+| 16 | 1 | Wurth 742792141 | L4 | INDUCTOR; SMT (1206); FERRITE-BEAD; 1000; TOL=+/-25%; 1A |
+| 12 | 4 | Samtech TSW-103-07-T-S | JU1_EN2, JU3_EN1, JU4_FSYNC, JU5_EXTVCC | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 3PINS |
+| 13 | 1 | Samtech TSW-102-07-T-S | JU_PGOOD1 | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 2PINS; |
+| 17 | 1 | Vishay SIS862DN-T1-GE3 | Q1 | N-CHANNEL MOSFET 60V (D-S) MOSFET; NCH; POWERPAK1212-8; PD-(52W); I-(40A); V-(60V) |
+| 18 | 5 | Vishay CRCW06030000Z0 | R1, R2, R20, R3, R4 | 0 OHM; 0%; RESISTOR; 0603; ; JUMPER; 0.1W; THICK FILM |
+| 19 | 1 | Vishay CRCW04020000Z0EDHP | R9 | 0 OHM; 0%; RESISTOR; 0402; JUMPER; 0.2W; THICK FILM |
+| 20 | 1 | Susumu KRL2012E-M-R007-F | R11 | 0.007 OHM; 1%; 50PPM RESISTOR; 0508; ; 1W; METAL FOIL |
+| 21 | 2 | Vishay CRCW060351K1FK; Panasonic ERJ-3EKF5112 | R5, R7 | 0603;51.1K;1%;100PPM RESISTOR; 0.10W;THICKFILM |
+| 22 | 1 | Vishay CRCW0603909KFKEA | R17 | 909k OHMS ±1% 0.1W, 1/10W CHIP RESISTOR 0603 THICK FILM |
+| 23 | 1 | Vishay CRCW0603100KFKEA | R18 | 100k OHMS ±1% 0.1W, 1/10W CHIP RESISTOR 0603 THICK FILM |
+| 24 | 5 | Keystone 5010 | TP_BIAS, TP_EN1, TP_EN2, TP_FSYNC, TP_PGOOD1 | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; |
+| 25 | 1 | MAXIM MAX20458ATIA/VY+ | U1 | EVKIT PART-IC; MAX20458; QFN28-EP; PACKAGE OUTLINE DRAWING: 21-100130; PACKAGE LAND PATTERN: 90-0027 |
+| 26 | 1 | MAXIM MAX20458EVKIT# | PCB | PCB:MAX20458EVKIT# |
 
 Evaluates: MAX20458
 
@@ -191,10 +191,10 @@ MAX20458 EV Kit Silkscreen Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                  | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------|-----------------|
-|                 0 | 7/19            | Initial release              | -               |
-|                 1 | 7/19            | Updated Detailed Description | 2, 3            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/19 | Initial release | - |
+| 1 | 7/19 | Updated Detailed Description | 2, 3 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

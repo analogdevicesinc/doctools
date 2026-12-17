@@ -7,17 +7,17 @@ The MAX8831 EV kit also includes Windows ® 2000/XPand Windows Vista ® -compati
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8831EVKIT+ | EV Kit |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| C1            |     1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0402) Taiyo Yuden JMK105BJ105K |
-| C2            |     1 | 1µF ±10%, 35V X5R ceramic capacitor (0603) Taiyo Yuden GMK107BJ105K  |
-| C3            |     1 | 0.1µF ±10%, 16V X5R ceramic capacitor (0402) TDK C1005X5R1C104K      |
-| C4            |     1 | 0.22µF ±10%, 16V X5R ceramic capacitor (0402) TDK C1005X5R1C224K     |
-| C5            |     1 | 1µF ±10%, 25V X5R ceramic capacitor (0603) TDK C1608X5R1E105K        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0402) Taiyo Yuden JMK105BJ105K |
+| C2 | 1 | 1µF ±10%, 35V X5R ceramic capacitor (0603) Taiyo Yuden GMK107BJ105K |
+| C3 | 1 | 0.1µF ±10%, 16V X5R ceramic capacitor (0402) TDK C1005X5R1C104K |
+| C4 | 1 | 0.22µF ±10%, 16V X5R ceramic capacitor (0402) TDK C1005X5R1C224K |
+| C5 | 1 | 1µF ±10%, 25V X5R ceramic capacitor (0603) TDK C1608X5R1E105K |
 
 - ♦ 28V Step-Up DC-DC Converter
 - ♦ I 2 C Interface Control
@@ -38,14 +38,14 @@ Individual Blink Rate and Duty-Cycle Timers
 
 ## Component List
 
-| DESIGNATION              |   QTY | DESCRIPTION                                               |
-|--------------------------|-------|-----------------------------------------------------------|
-| D1                       |     1 | 500mA, 40V Schottky diode (SOD323) Central Semi CMDSH05-4 |
-| D2-D17                   |    16 | White LEDs Nichia NSSW061AT                               |
-| D18-D44                  |    27 | White LEDs Nichia NHSW046AT                               |
-| D45                      |     1 | RGB LED module Lumex SML-LX3632SISUGSBC                   |
-| J1                       |     1 | 2 x 10 right-angle receptacle Methode M65S-R220-11-01W    |
-| JU1-JU5, JU9, JU10, JU11 |     8 | 5-pin headers Sullins PEC36SAAN Digi-Key S1012E-36-ND     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | 500mA, 40V Schottky diode (SOD323) Central Semi CMDSH05-4 |
+| D2-D17 | 16 | White LEDs Nichia NSSW061AT |
+| D18-D44 | 27 | White LEDs Nichia NHSW046AT |
+| D45 | 1 | RGB LED module Lumex SML-LX3632SISUGSBC |
+| J1 | 1 | 2 x 10 right-angle receptacle Methode M65S-R220-11-01W |
+| JU1-JU5, JU9, JU10, JU11 | 8 | 5-pin headers Sullins PEC36SAAN Digi-Key S1012E-36-ND |
 
 Windows and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -55,11 +55,11 @@ Features
 
 ## MAX8831 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------|
-| JU6, JU7, JU8 |     3 | 2-pin headers Sullins PEC36SAAN Digi-Key S1012E-36-ND                                     |
-| JU12, JU13    |     2 | 3-pin headers Sullins PEC36SAAN Digi-Key S1012E-36-ND                                     |
-| L1            |     1 | 10µH ±20% inductor TOKO 1098AS-100M (DE2812C Series, 0.92A, 290m Ω , 3mm x 3.2mm x 1.2mm) |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU6, JU7, JU8 | 3 | 2-pin headers Sullins PEC36SAAN Digi-Key S1012E-36-ND |
+| JU12, JU13 | 2 | 3-pin headers Sullins PEC36SAAN Digi-Key S1012E-36-ND |
+| L1 | 1 | 10µH ±20% inductor TOKO 1098AS-100M (DE2812C Series, 0.92A, 290m Ω , 3mm x 3.2mm x 1.2mm) |
 
 - MAX8831 EV kit
 - Adjustable 5V power supply capable of delivering 1A (PS1)
@@ -77,36 +77,36 @@ The MAX8831 EV kit is a fully assembled and tested surface-mount board. Follow t
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| R1-R4         |     0 | Not installed, resistors (0402) R1 and R2 are open; R3 and R4 are PCB short |
-| U1            |     1 | White LED step-up converter (16 WLP) Maxim MAX8831EWE+                      |
-| -             |     1 | PCB: MAX8831 Evaluation Kit+                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1-R4 | 0 | Not installed, resistors (0402) R1 and R2 are open; R3 and R4 are PCB short |
+| U1 | 1 | White LED step-up converter (16 WLP) Maxim MAX8831EWE+ |
+| - | 1 | PCB: MAX8831 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                    | PHONE        | WEBSITE                    |
-|-----------------------------|--------------|----------------------------|
-| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com        |
-| Digi-Key Corp.              | 800-344-4539 | www.digikey.com            |
-| Lumex Inc.                  | 800-278-5666 | www.lumex.com              |
-| Methode Electronics         | 708-867-6777 | www.methode.com            |
-| Nichia Corp.                | 248-352-6575 | www.nichia.com             |
-| Sullins Electronics Corp.   | 760-744-0125 | www.sullinselectronics.com |
-| Taiyo Yuden                 | 800-348-2496 | www.t-yuden.com            |
-| TDK Corp.                   | 847-803-6100 | www.component.tdk.com      |
-| TOKO America, Inc.          | 847-297-0070 | www.tokoam.com             |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Digi-Key Corp. | 800-344-4539 | www.digikey.com |
+| Lumex Inc. | 800-278-5666 | www.lumex.com |
+| Methode Electronics | 708-867-6777 | www.methode.com |
+| Nichia Corp. | 248-352-6575 | www.nichia.com |
+| Sullins Electronics Corp. | 760-744-0125 | www.sullinselectronics.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX8831 when contacting these component suppliers.
 
 ## MAX8831 EV Kit Files
 
-| FILE        | DESCRIPTION                                |
-|-------------|--------------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | INSTALL.EXE | Installs the EV kit files on your computer |
-| MAX8831.EXE | Application program                        |
-| FTD2XX.INF  | USB device driver file                     |
-| UNINST.INI  | Uninstalls the EV kit software             |
+| MAX8831.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
 
 ## Quick Start
 
@@ -157,29 +157,29 @@ LED fault occurs. Verify that the step-up converter is off (VOUT ≤ VIN) before
 
 ## Table 1. Default Jumper Settings (JU1-JU13)
 
-| JUMPER   | DEFAULT SHUNT POSITION   |
-|----------|--------------------------|
-| JU1      | Center pin and 7         |
-| JU2      | Center pin and 7         |
-| JU3      | Center pin and 8         |
-| JU4      | Center pin and 8         |
-| JU5      | Center pin and 8         |
-| JU6      | Not installed            |
-| JU7      | Not installed            |
-| JU8      | Not installed            |
-| JU9      | Center pin andW          |
-| JU10     | Center pin andW          |
-| JU11     | Center pin andW          |
-| JU12     | 2-3                      |
-| JU13     | 1-3                      |
+| JUMPER | DEFAULT SHUNT POSITION |
+| - | - |
+| JU1 | Center pin and 7 |
+| JU2 | Center pin and 7 |
+| JU3 | Center pin and 8 |
+| JU4 | Center pin and 8 |
+| JU5 | Center pin and 8 |
+| JU6 | Not installed |
+| JU7 | Not installed |
+| JU8 | Not installed |
+| JU9 | Center pin andW |
+| JU10 | Center pin andW |
+| JU11 | Center pin andW |
+| JU12 | 2-3 |
+| JU13 | 1-3 |
 
 ## Table 2. RGB Configuration
 
-| JUMPER   | DEFAULT SHUNT POSITION   |
-|----------|--------------------------|
-| JU9      | Center pin and B         |
-| JU10     | Center pin and G         |
-| JU11     | Center pin and R         |
+| JUMPER | DEFAULT SHUNT POSITION |
+| - | - |
+| JU9 | Center pin and B |
+| JU10 | Center pin and G |
+| JU11 | Center pin and R |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -295,17 +295,17 @@ With a valid supply voltage applied to VDD (&gt; 1.6V) and with VIN above VUVLO,
 
 Table 3. Jumper Settings (JU1-JU13)
 
-| JUMPER   | MAX8831 EV KIT DEFAULT SHUNT POSITION   | FUNCTION                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-|----------|-----------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | Center pin and 7                        | Connect the center pin of JU1 to one of the pins labeled 8, 7, 6, or 5 to select the respective number of LEDs for the LED1 string. JU1 connects the output of the step-up converter to the anode of the first LED (D2, D3, D4, or D5) in the LED1 string.                                                                                                                                                                                                                   |
-| JU2      | Center pin and 7                        | Connect the center pin of JU2 to one of the pins labeled 8, 7, 6, or 5 to select the respective number of LEDs for the LED2 string. JU2 connects the output of the step-up converter to the anode of the first LED (D10, D11, D12, or D13) in the LED2 string.                                                                                                                                                                                                               |
-| JU3      | Center pin and 8                        | Connect the center pin of JU3 to one of the pins labeled 9, 8, 7, or 6 to select the respective number of LEDs for the LED3 string. JU3 connects the output of the step-up converter to the anode of the first LED (D18, D19, D20, or D21) in the LED3 string. Note: JU3 and JU6 cannot be installed at the same time.                                                                                                                                                       |
-| JU4      | Center pin and 8                        | Connect the center pin of JU4 to one of the pins labeled 9, 8, 7, or 6 to select the respective number of LEDs for the LED4 string. JU4 connects the output of the step-up converter to the anode of the first LED (D27, D28, D29, or D30) in the LED4 string. Note: JU4 and JU7 cannot be installed at the same time.                                                                                                                                                       |
-| JU5      | Center pin and 8                        | Connect the center pin of JU5 to one of the pins labeled 9, 8, 7, or 6 to select the respective number of LEDs for the LED5 string. JU5 connects the output of the step-up converter to the anode of the first LED (D36, D37, D38, or D39) in the LED5 string. Note: JU5 and JU8 cannot be installed at the same time.                                                                                                                                                       |
-| JU6      | Not installed                           | Install a shunt on JU6 to connect VIN1 or VIN2 (selected by JU12, see the Using an Alternate Power Supply (VIN2, LED3, LED4, and LED5) section) to the anode of D26. The shunt on JU3 must be removed first before installing a shunt on JU6. Remove the shunt on JU6 and then install a shunt on JU3 to connect the LED3 string to the output of the step-up converter. Note: JU6 and JU3 cannot be installed at the same time.                                             |
-| JU7      | Not installed                           | Install a shunt on JU7 to connect VIN1 or VIN2 (selected by JU12, see the Using an Alternate Power Supply (VIN2, LED3, LED4, and LED5) section) to the anode of D35. The shunt on JU4 must be removed first before installing a shunt on JU7. Remove the shunt on JU7 and then install a shunt on JU4 to connect the LED4 string to the output of the step-up converter. Note: JU7 and JU4 cannot be installed at the same time.                                             |
-| JU8      | Not installed                           | Install a shunt on JU8 to connect VIN1 or VIN2 (selected by JU12, see the Using an Alternate Power Supply (VIN2, LED3, LED4, and LED5 ) section) to the anode of D44. The shunt on JU5 must be removed first before installing a shunt on JU8. Remove the shunt on JU8 and then install a shunt on JU35 to connect the LED5 string to the output of the step-up converter. Note: JU8 and JU5 cannot be installed at the same time.                                           |
-| JU9      | Center pin andW                         | Connect the center pin of JU9 to the pin labeled Wto select white LEDs for the LED3 string. Connect the center pin of JU9 to the pin labeled B to select the blue LED in the RGB LED module (D45) for the LED3 string. Connect the center pin of JU9 to the pin labeled G to select the green LED in the RGB LED module (D45) for the LED3 string. Connect the center pin of JU9 to the pin labeled R to select the red LED in the RGB LED module (D45) for the LED3 string. |
+| JUMPER | MAX8831 EV KIT DEFAULT SHUNT POSITION | FUNCTION |
+| - | - | - |
+| JU1 | Center pin and 7 | Connect the center pin of JU1 to one of the pins labeled 8, 7, 6, or 5 to select the respective number of LEDs for the LED1 string. JU1 connects the output of the step-up converter to the anode of the first LED (D2, D3, D4, or D5) in the LED1 string. |
+| JU2 | Center pin and 7 | Connect the center pin of JU2 to one of the pins labeled 8, 7, 6, or 5 to select the respective number of LEDs for the LED2 string. JU2 connects the output of the step-up converter to the anode of the first LED (D10, D11, D12, or D13) in the LED2 string. |
+| JU3 | Center pin and 8 | Connect the center pin of JU3 to one of the pins labeled 9, 8, 7, or 6 to select the respective number of LEDs for the LED3 string. JU3 connects the output of the step-up converter to the anode of the first LED (D18, D19, D20, or D21) in the LED3 string. Note: JU3 and JU6 cannot be installed at the same time. |
+| JU4 | Center pin and 8 | Connect the center pin of JU4 to one of the pins labeled 9, 8, 7, or 6 to select the respective number of LEDs for the LED4 string. JU4 connects the output of the step-up converter to the anode of the first LED (D27, D28, D29, or D30) in the LED4 string. Note: JU4 and JU7 cannot be installed at the same time. |
+| JU5 | Center pin and 8 | Connect the center pin of JU5 to one of the pins labeled 9, 8, 7, or 6 to select the respective number of LEDs for the LED5 string. JU5 connects the output of the step-up converter to the anode of the first LED (D36, D37, D38, or D39) in the LED5 string. Note: JU5 and JU8 cannot be installed at the same time. |
+| JU6 | Not installed | Install a shunt on JU6 to connect VIN1 or VIN2 (selected by JU12, see the Using an Alternate Power Supply (VIN2, LED3, LED4, and LED5) section) to the anode of D26. The shunt on JU3 must be removed first before installing a shunt on JU6. Remove the shunt on JU6 and then install a shunt on JU3 to connect the LED3 string to the output of the step-up converter. Note: JU6 and JU3 cannot be installed at the same time. |
+| JU7 | Not installed | Install a shunt on JU7 to connect VIN1 or VIN2 (selected by JU12, see the Using an Alternate Power Supply (VIN2, LED3, LED4, and LED5) section) to the anode of D35. The shunt on JU4 must be removed first before installing a shunt on JU7. Remove the shunt on JU7 and then install a shunt on JU4 to connect the LED4 string to the output of the step-up converter. Note: JU7 and JU4 cannot be installed at the same time. |
+| JU8 | Not installed | Install a shunt on JU8 to connect VIN1 or VIN2 (selected by JU12, see the Using an Alternate Power Supply (VIN2, LED3, LED4, and LED5 ) section) to the anode of D44. The shunt on JU5 must be removed first before installing a shunt on JU8. Remove the shunt on JU8 and then install a shunt on JU35 to connect the LED5 string to the output of the step-up converter. Note: JU8 and JU5 cannot be installed at the same time. |
+| JU9 | Center pin andW | Connect the center pin of JU9 to the pin labeled Wto select white LEDs for the LED3 string. Connect the center pin of JU9 to the pin labeled B to select the blue LED in the RGB LED module (D45) for the LED3 string. Connect the center pin of JU9 to the pin labeled G to select the green LED in the RGB LED module (D45) for the LED3 string. Connect the center pin of JU9 to the pin labeled R to select the red LED in the RGB LED module (D45) for the LED3 string. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -315,12 +315,12 @@ Table 3. Jumper Settings (JU1-JU13)
 
 Table 3. Jumper Settings  (JU1-JU13) (continued)
 
-| JUMPER   | MAX8831 EV KIT DEFAULT SHUNT POSITION   | FUNCTION                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-|----------|-----------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU10     | Center pin andW                         | Connect the center pin of JU10 to the pin labeled Wto select white LEDs for the LED4 string. Connect the center pin of JU10 to the pin labeled B to select the blue LED in the RGB LED module (D45) for the LED4 string. Connect the center pin of JU10 to the pin labeled G to select the green LED in the RGB LED module (D45) for the LED4 string. Connect the center pin of JU10 to the pin labeled R to select the red LED in the RGB LED module (D45) for the LED4 string. |
-| JU11     | Center pin andW                         | Connect the center pin of JU11 to the pin labeled Wto select white LEDs for the LED5 string. Connect the center pin of JU11 to the pin labeled B to select the blue LED in the RGB LED module (D45) for the LED5 string. Connect the center pin of JU11 to the pin labeled G to select the green LED in the RGB LED module (D45) for the LED5 string. Connect the center pin of JU11 to the pin labeled R to select the red LED in the RGB LED module (D45) for the LED5 string. |
-| JU12     | 2-3                                     | Install a shunt across pins 2-3 to connect VIN1 to the anodes of D45, D26, D35, and D44 when shunts are installed on JU6, JU7, and JU8. Install a shunt across pins 1-3 to connect VIN2 to the anodes of D45, D26, D35, and D44 when shunts are installed on JU6, JU7, and JU8.                                                                                                                                                                                                  |
-| JU13     | 1-3                                     | Install a shunt across pins 1-3 to connect VDD to J1's power supply. Install a shunt across pins 2-3 to connect VDD to ground.                                                                                                                                                                                                                                                                                                                                                   |
+| JUMPER | MAX8831 EV KIT DEFAULT SHUNT POSITION | FUNCTION |
+| - | - | - |
+| JU10 | Center pin andW | Connect the center pin of JU10 to the pin labeled Wto select white LEDs for the LED4 string. Connect the center pin of JU10 to the pin labeled B to select the blue LED in the RGB LED module (D45) for the LED4 string. Connect the center pin of JU10 to the pin labeled G to select the green LED in the RGB LED module (D45) for the LED4 string. Connect the center pin of JU10 to the pin labeled R to select the red LED in the RGB LED module (D45) for the LED4 string. |
+| JU11 | Center pin andW | Connect the center pin of JU11 to the pin labeled Wto select white LEDs for the LED5 string. Connect the center pin of JU11 to the pin labeled B to select the blue LED in the RGB LED module (D45) for the LED5 string. Connect the center pin of JU11 to the pin labeled G to select the green LED in the RGB LED module (D45) for the LED5 string. Connect the center pin of JU11 to the pin labeled R to select the red LED in the RGB LED module (D45) for the LED5 string. |
+| JU12 | 2-3 | Install a shunt across pins 2-3 to connect VIN1 to the anodes of D45, D26, D35, and D44 when shunts are installed on JU6, JU7, and JU8. Install a shunt across pins 1-3 to connect VIN2 to the anodes of D45, D26, D35, and D44 when shunts are installed on JU6, JU7, and JU8. |
+| JU13 | 1-3 | Install a shunt across pins 1-3 to connect VDD to J1's power supply. Install a shunt across pins 2-3 to connect VDD to ground. |
 
 Note: If any of the jumpers (JU1-JU11) are removed while the step-up converter is on (VOUT &gt; VIN), an open LED fault occurs. Verify that the step-up converter is off (VOUT ≤ VIN before configuring a jumper setting.
 

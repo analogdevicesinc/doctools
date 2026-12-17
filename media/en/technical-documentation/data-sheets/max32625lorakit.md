@@ -23,15 +23,15 @@ LoRaWAN is a registered trademark of Semtech Corporation.
 
 ## Ordering Information
 
-| MAXIM PART NUMBER   | MIROMICO PART NUMBER           | RADIO FREQUENCY   |
-|---------------------|--------------------------------|-------------------|
-| MAX32625LORAKIT#    | FMLR-Starterkit-MAX32625-EU868 | EU868             |
+| MAXIM PART NUMBER | MIROMICO PART NUMBER | RADIO FREQUENCY |
+| - | - | - |
+| MAX32625LORAKIT# | FMLR-Starterkit-MAX32625-EU868 | EU868 |
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/21            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/21 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

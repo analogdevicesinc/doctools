@@ -9,24 +9,24 @@ The output voltage is both adjustable and pin-selectable.  A  movable jumper sel
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                        |
-|---------------|-------|------------------------------------------------------------------------------------|
-| C1            |     1 | 47µF, 16V tantalum capacitor AVX TPSC476M016R0350                                  |
-| C2            |     1 | 100µF, 10V tantalum capacitor AVX TPSD107M010R0100                                 |
-| C3            |     1 | 1µF, Y5V ceramic capacitor Taiyo Yuden UMK212F105ZG                                |
-| C4            |     1 | 0.1µF, X7R ceramic capacitor Taiyo Yuden UMK212BJ104KG or Murata GRM40X7R104K025AL |
-| D1            |     0 | Diode (not included; needed for 1-cell inputs) Motorola MBR0520                    |
-| JU1, JU2, JU3 |     3 | 3-pin jumpers                                                                      |
-| L1            |     1 | 22µH power inductor (1.1A) Sumida CD54-220                                         |
-| R1            |     1 | 200 Ω , 5% resistor                                                                |
-| R2-R6         |     0 | Open                                                                               |
-| U1            |     1 | MAX1676EUB                                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 47µF, 16V tantalum capacitor AVX TPSC476M016R0350 |
+| C2 | 1 | 100µF, 10V tantalum capacitor AVX TPSD107M010R0100 |
+| C3 | 1 | 1µF, Y5V ceramic capacitor Taiyo Yuden UMK212F105ZG |
+| C4 | 1 | 0.1µF, X7R ceramic capacitor Taiyo Yuden UMK212BJ104KG or Murata GRM40X7R104K025AL |
+| D1 | 0 | Diode (not included; needed for 1-cell inputs) Motorola MBR0520 |
+| JU1, JU2, JU3 | 3 | 3-pin jumpers |
+| L1 | 1 | 22µH power inductor (1.1A) Sumida CD54-220 |
+| R1 | 1 | 200 Ω , 5% resistor |
+| R2-R6 | 0 | Open |
+| U1 | 1 | MAX1676EUB |
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX1676EVKIT | 0°C to +70°C  | 10 µMAX      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1676EVKIT | 0°C to +70°C | 10 µMAX |
 
 ## MAXIM
 
@@ -48,12 +48,12 @@ The output voltage is both adjustable and pin-selectable.  A  movable jumper sel
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
-| AVX         | 803-946-0690 | 803-626-3123 |
-| Motorola    | 303-675-2140 | 303-675-2150 |
-| Murata      | 814-237-1431 | 814-238-0490 |
-| Sumida      | 847-956-0666 | 847-956-0702 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Motorola | 303-675-2140 | 303-675-2150 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| Sumida | 847-956-0666 | 847-956-0702 |
 | Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 
 ## Quick Start
@@ -92,16 +92,16 @@ Three 3-pin jumpers select the output voltage, current limit,  and shutdown mode
 
 Figure 1.  MAX1676 EV Kit Schematic
 
-| JUMPER   | JUMPER POSITION   | FUNCTION                                            |
-|----------|-------------------|-----------------------------------------------------|
-| JU1      | 1-2               | 3.3V fixed output                                   |
-| JU1      | 2-3               | 5V fixed output                                     |
-| JU1      | Open              | Adjustable output using resistor-divider R1 and R2. |
-| JU2      | 1-2               | Inductor peak current limited to 1.0A.              |
-| JU2      | 2-3               | Inductor peak current limited to 0.5A.              |
-| JU3      | 1-2               | SHDN = High. MAX1676 enabled.                       |
-| JU3      | 2-3               | SHDN = Low. MAX1676 disabled.                       |
-| JU3      | Open              | Drive pad SHDN with an external signal.             |
+| JUMPER | JUMPER POSITION | FUNCTION |
+| - | - | - |
+| JU1 | 1-2 | 3.3V fixed output |
+| JU1 | 2-3 | 5V fixed output |
+| JU1 | Open | Adjustable output using resistor-divider R1 and R2. |
+| JU2 | 1-2 | Inductor peak current limited to 1.0A. |
+| JU2 | 2-3 | Inductor peak current limited to 0.5A. |
+| JU3 | 1-2 | SHDN = High. MAX1676 enabled. |
+| JU3 | 2-3 | SHDN = Low. MAX1676 disabled. |
+| JU3 | Open | Drive pad SHDN with an external signal. |
 
 <!-- image -->
 

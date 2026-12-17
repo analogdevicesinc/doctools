@@ -70,19 +70,19 @@ The  EN/UVLO  pin  on  the  device  serves  as  an  on/off control while also al
 
 ## Table 1. Enable Control (EN/UVLO) (JU1, JU2)
 
-| SHUNT POSITION   | SHUNT POSITION   | EN/UVLO PIN                                      |                      |
-|------------------|------------------|--------------------------------------------------|----------------------|
-| JU1              | JU2              |                                                  | VOUT OUTPUT          |
-| 1-2              | Open             | Connected to VIN                                 | Enabled              |
-| Open             | 1-2              | Connected to GND                                 | Disabled             |
-| 1-2*             | 1-2              | Connected to midpoint of R1, R2 resistor-divider | Enabled at VIN ≥ 13V |
+| SHUNT POSITION | SHUNT POSITION | EN/UVLO PIN |  |
+| - | - | - | - |
+| JU1 | JU2 |  | VOUT OUTPUT |
+| 1-2 | Open | Connected to VIN | Enabled |
+| Open | 1-2 | Connected to GND | Disabled |
+| 1-2* | 1-2 | Connected to midpoint of R1, R2 resistor-divider | Enabled at VIN ≥ 13V |
 
 ## Table 2. MODE Control
 
-| SHUNT POSITION   | MODE PIN         | MODE OF OPERATION   |
-|------------------|------------------|---------------------|
-| 1-2              | Connected to GND | Forced PWM          |
-| Open*            | Unconnected      | PFM                 |
+| SHUNT POSITION | MODE PIN | MODE OF OPERATION |
+| - | - | - |
+| 1-2 | Connected to GND | Forced PWM |
+| Open* | Unconnected | PFM |
 
 ## Evaluates: MAX15062C in 12V Output-Voltage Application
 
@@ -114,23 +114,23 @@ FREQUENCY (Hz)
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                             |
-|----------------|-------|-------------------------------------------------------------------------|
-| C1             |     1 | 22µF, 100V electrolytic capacitor (8.3mm x 8.3mm) Panasonic EEVFK2A220P |
-| C2             |     1 | 1µF ±10% 100V X7R ceramic capacitor (1206) Murata GRM31CR72A105K        |
-| C3             |     1 | 1µF±10%, 6.3V X7R ceramic capacitor (0603) Murata GRM188R70J105K        |
-| C4             |     1 | 4.7µF±10%, 16V X7R ceramic capacitor (1206) Murata GRM31CR71C475K       |
-| JU1, JU2, JU3  |     3 | 2-pin headers                                                           |
-| L1             |     1 | 100µH, 680mA inductor Wurth 74408943101                                 |
-| L1 (Alternate) |     1 | 150µH, 600mA inductor Wurth 74404054151                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 22µF, 100V electrolytic capacitor (8.3mm x 8.3mm) Panasonic EEVFK2A220P |
+| C2 | 1 | 1µF ±10% 100V X7R ceramic capacitor (1206) Murata GRM31CR72A105K |
+| C3 | 1 | 1µF±10%, 6.3V X7R ceramic capacitor (0603) Murata GRM188R70J105K |
+| C4 | 1 | 4.7µF±10%, 16V X7R ceramic capacitor (1206) Murata GRM31CR71C475K |
+| JU1, JU2, JU3 | 3 | 2-pin headers |
+| L1 | 1 | 100µH, 680mA inductor Wurth 74408943101 |
+| L1 (Alternate) | 1 | 150µH, 600mA inductor Wurth 74404054151 |
 
 ## Component Suppliers
 
-| SUPPLIER         | PHONE        | WEBSITE                |
-|------------------|--------------|------------------------|
-| Murata Americas  | 770-436-1300 | www.murataamericas.com |
-| Panasonic Corp.  | 800-344-2112 | www.panasonic.com      |
-| Wurth Electronik | -            | www.we-online.com      |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Americas | 770-436-1300 | www.murataamericas.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Wurth Electronik | - | www.we-online.com |
 
 Note: Indicate that you are using the MAX15062C when contacting these component suppliers.
 
@@ -138,17 +138,17 @@ Note: Indicate that you are using the MAX15062C when contacting these component 
 
 12V Output-Voltage Application
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                   |
-|---------------|-------|---------------------------------------------------------------------------------------------------------------|
-| R1            |     1 | 2.2MΩ ±1% resistor (0402)                                                                                     |
-| R2            |     1 | 226kΩ ±1% resistor (0402)                                                                                     |
-| R3            |     1 | 100kΩ ±1% resistor (0402)                                                                                     |
-| R4            |     1 | 499kΩ ±1% resistor (0402)                                                                                     |
-| R5            |     1 | 40.2kΩ ±1% resistor (0402)                                                                                    |
-| R6            |     1 | 150kΩ ±1% resistor (0402)                                                                                     |
-| U1            |     1 | 60V, 300mA, ultra-small, high-efficiency, synchronous step- down DC-DC converter (8 TDFN) Maxim MAX15062CATA+ |
-| -             |     3 | Shunts                                                                                                        |
-| -             |     1 | PCB: MAX15062C-12V EVKIT                                                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 2.2MΩ ±1% resistor (0402) |
+| R2 | 1 | 226kΩ ±1% resistor (0402) |
+| R3 | 1 | 100kΩ ±1% resistor (0402) |
+| R4 | 1 | 499kΩ ±1% resistor (0402) |
+| R5 | 1 | 40.2kΩ ±1% resistor (0402) |
+| R6 | 1 | 150kΩ ±1% resistor (0402) |
+| U1 | 1 | 60V, 300mA, ultra-small, high-efficiency, synchronous step- down DC-DC converter (8 TDFN) Maxim MAX15062CATA+ |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX15062C-12V EVKIT |
 
 │
 
@@ -180,8 +180,8 @@ Evaluates: MAX15062C in
 
 ## Ordering Information
 
-| PART              | TYPE   |
-|-------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX15062C12EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -196,10 +196,10 @@ Evaluates: MAX15062C in
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                      | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 11/13           | Initial release                                                                                                  | -               |
-|                 1 | 7/20            | Updated the Active-Low, Open-Drain Reset Output ( RESET ), Component List, Sche - matic, and PCB Layout sections | 2, 4-6          |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/13 | Initial release | - |
+| 1 | 7/20 | Updated the Active-Low, Open-Drain Reset Output ( RESET ), Component List, Sche - matic, and PCB Layout sections | 2, 4-6 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

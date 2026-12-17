@@ -7,21 +7,21 @@ The MAX5026 EV kit is a fully assembled and tested surface-mount circuit board. 
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                          |
-|---------------|-------|------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 4.7µF, 16V, X5R, 20% ceramic capacitor (1206) Taiyo Yuden EMK316BJ475ML                              |
-| C2, C3        |     2 | 1µF, 50V, X7R, 10% ceramic capacitors (1210) TDK C3216X7R1H105K (populates with 1206 case capacitor) |
-| C4, C5        |     0 | Not installed, capacitor (1210)                                                                      |
-| L1            |     1 | 47µH ± 20% power inductor Toko A915BY-470M Sumida CDRH4D28-470                                       |
-| D1            |     1 | 0.5A, 40V Schottky diode (SOT23) Zetex ZHCS500                                                       |
-| R1            |     1 | 147k Ω ± 1% resistor (0603)                                                                          |
-| R2            |     1 | 6.34k Ω ± 1% resistor (0603)                                                                         |
-| R3            |     1 | 100 Ω ± 5% resistor (0805)                                                                           |
-| U1            |     1 | MAX5026EUT (6-Pin SOT23)                                                                             |
-| JU1           |     1 | 3-pin header (JU1)                                                                                   |
-| J1            |     1 | 5mm oscilloscope jack                                                                                |
-| None          |     1 | Shunt                                                                                                |
-| None          |     1 | MAX5026 PC board                                                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 4.7µF, 16V, X5R, 20% ceramic capacitor (1206) Taiyo Yuden EMK316BJ475ML |
+| C2, C3 | 2 | 1µF, 50V, X7R, 10% ceramic capacitors (1210) TDK C3216X7R1H105K (populates with 1206 case capacitor) |
+| C4, C5 | 0 | Not installed, capacitor (1210) |
+| L1 | 1 | 47µH ± 20% power inductor Toko A915BY-470M Sumida CDRH4D28-470 |
+| D1 | 1 | 0.5A, 40V Schottky diode (SOT23) Zetex ZHCS500 |
+| R1 | 1 | 147k Ω ± 1% resistor (0603) |
+| R2 | 1 | 6.34k Ω ± 1% resistor (0603) |
+| R3 | 1 | 100 Ω ± 5% resistor (0805) |
+| U1 | 1 | MAX5026EUT (6-Pin SOT23) |
+| JU1 | 1 | 3-pin header (JU1) |
+| J1 | 1 | 5mm oscilloscope jack |
+| None | 1 | Shunt |
+| None | 1 | MAX5026 PC board |
 
 - ♦ +3V to +11V Input Voltage Range (MAX5026/MAX5028)
 - ♦ +4.5V to +11V Input Voltage Range (MAX5025/MAX5027)
@@ -36,9 +36,9 @@ The MAX5026 EV kit is a fully assembled and tested surface-mount circuit board. 
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX5026EVKIT | 0 o C to +70 o C | 6 SOT23-6    |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX5026EVKIT | 0 o C to +70 o C | 6 SOT23-6 |
 
 Note: To evaluate the MAX5025/MAX5027/MAX5028, request a MAX5025EUT/MAX5027EUT/MAX5028EUT free sample with the MAX5026EVKIT.
 
@@ -52,14 +52,14 @@ Note: To evaluate the MAX5025/MAX5027/MAX5028, request a MAX5025EUT/MAX5027EUT/M
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE         |
-|-------------|--------------|--------------|-----------------|
-| Murata      | 770-436-1300 | 770-436-3030 | www.murata.com  |
-| Sumida      | 847-545-6700 | 847-545-6720 | www.sumida.com  |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Sumida | 847-545-6700 | 847-545-6720 | www.sumida.com |
 | Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
-| TDK         | 847-803-6100 | 847-390-4405 | www.tdk.com     |
-| Toko        | 847-297-0070 | 847-699-1194 | www.tokoam.com  |
-| Zetex       | 631-543-7100 | 631-864-7630 | www.zetex.com   |
+| TDK | 847-803-6100 | 847-390-4405 | www.tdk.com |
+| Toko | 847-297-0070 | 847-699-1194 | www.tokoam.com |
+| Zetex | 631-543-7100 | 631-864-7630 | www.zetex.com |
 
 Note: Please indicate that you are using the MAX5025-MAX5028 when contacting these component suppliers.
 
@@ -104,11 +104,11 @@ Figure 1. Medium-Load Switching Waveform with RC Filter
 
 Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | SHDN PIN              | MAX5026 OUTPUT                                                                |
-|------------------|-----------------------|-------------------------------------------------------------------------------|
-| 1 and 2          | Connected to VIN      | MAX5026 enabled, VOUT = +30V                                                  |
-| 2 and 3          | Connected to GND      | Shutdown mode, VOUT = VIN - V D , where V D is the diode forward-voltage drop |
-| Open             | Connected to SHDN pad | External logic signal enables or disables the MAX5026 output                  |
+| SHUNT LOCATION | SHDN PIN | MAX5026 OUTPUT |
+| - | - | - |
+| 1 and 2 | Connected to VIN | MAX5026 enabled, VOUT = +30V |
+| 2 and 3 | Connected to GND | Shutdown mode, VOUT = VIN - V D , where V D is the diode forward-voltage drop |
+| Open | Connected to SHDN pad | External logic signal enables or disables the MAX5026 output |
 
 <!-- image -->
 

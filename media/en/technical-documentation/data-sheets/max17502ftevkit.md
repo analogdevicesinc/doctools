@@ -11,13 +11,13 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| C1            |     1 | 2.2µF ±10%, 100V X7R ceramic capacitor (1210) Murata GRM32ER72A225K |
-| C2            |     1 | 1µF ±10%, 6.3V X7R ceramic capacitor (0603) Murata GRM188R70J105K   |
-| C3            |     1 | 3300pF ±10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H332K |
-| C4            |     1 | 10µF ±10%, 10V X7R ceramic capacitor (1210) Murata GRM32DR71A106K   |
-| C7            |     1 | 33µF, 80V aluminum electrolytic (D = 8mm) Panasonic EEEFK1K330P     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 2.2µF ±10%, 100V X7R ceramic capacitor (1210) Murata GRM32ER72A225K |
+| C2 | 1 | 1µF ±10%, 6.3V X7R ceramic capacitor (0603) Murata GRM188R70J105K |
+| C3 | 1 | 3300pF ±10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H332K |
+| C4 | 1 | 10µF ±10%, 10V X7R ceramic capacitor (1210) Murata GRM32DR71A106K |
+| C7 | 1 | 33µF, 80V aluminum electrolytic (D = 8mm) Panasonic EEEFK1K330P |
 
 ## Features
 
@@ -32,18 +32,18 @@ Ordering Information appears at end of data sheet.
 - Proven PCB Layout
 - Fully Assembled and Tested
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| JU1           |     1 | 3-pin header                                                    |
-| L1            |     1 | 22µH, 1.7A inductor (6mm x 6mm x 3.5mm) Coilcraft LPS6235-223ML |
-| R1            |     1 | 3.32MΩ ±1% resistor (0402)                                      |
-| R2            |     1 | 866kΩ ±1% resistor (0402)                                       |
-| R4            |     1 | 100Ω resistor (0402)                                            |
-| R6            |     1 | 10kΩ ±1% resistor (0402)                                        |
-| TP1, TP2      |     0 | Not installed, test points                                      |
-| U1            |     1 | Buck converter (10 TDFN-EP*) Maxim MAX17502FATB+                |
-| -             |     1 | Shunt                                                           |
-| -             |     1 | PCB: MAX17502FT EVALUATION KIT                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1 | 1 | 3-pin header |
+| L1 | 1 | 22µH, 1.7A inductor (6mm x 6mm x 3.5mm) Coilcraft LPS6235-223ML |
+| R1 | 1 | 3.32MΩ ±1% resistor (0402) |
+| R2 | 1 | 866kΩ ±1% resistor (0402) |
+| R4 | 1 | 100Ω resistor (0402) |
+| R6 | 1 | 10kΩ ±1% resistor (0402) |
+| TP1, TP2 | 0 | Not installed, test points |
+| U1 | 1 | Buck converter (10 TDFN-EP*) Maxim MAX17502FATB+ |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX17502FT EVALUATION KIT |
 
 *EP = Exposed pad.
 
@@ -51,11 +51,11 @@ Ordering Information appears at end of data sheet.
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
 
 Note: Indicate that you are using the MAX17502 when contacting these component suppliers.
 
@@ -101,11 +101,11 @@ The EV kit includes an EN/UVLO PCB pad and jumper JU1 to  enable  control  of  t
 
 *EP = Exposed pad.
 
-| SHUNT POSITION   | EN/UVLO PIN                                                | MAX17501_ OUTPUT                                               |
-|------------------|------------------------------------------------------------|----------------------------------------------------------------|
-| 1-2*             | Connected to IN                                            | Enabled                                                        |
-| Not installed    | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistor-divider |
-| 2-3              | Connected to GND                                           | Disabled                                                       |
+| SHUNT POSITION | EN/UVLO PIN | MAX17501_ OUTPUT |
+| - | - | - |
+| 1-2* | Connected to IN | Enabled |
+| Not installed | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistor-divider |
+| 2-3 | Connected to GND | Disabled |
 
 ## Soft-Start Input (SS)
 
@@ -155,8 +155,8 @@ Figure 5. MAX17502F 500mA to 1A Load Transient
 
 #Denotes RoHS compliant.
 
-| PART             | TYPE   |
-|------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17502FTEVKIT# | EV Kit |
 
 ## MAX17502F EV Kit Schematic
@@ -197,11 +197,11 @@ MAX17502F EV Kit PCB Layout-Bottom Solder Mask
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                            | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 11/12           | Initial release                                                                                                                                                                                        | -               |
-|                 1 | 10/13           | Replaced the R4 resistor value from 0 W to 100 W in the Component List and Figure 6 schematic; added new paragraph to the Procedure section about preventing violation of the abs max rating for FB/VO | 1, 2, 5         |
-|                 2 | 11/17           | Updated Quick Start section                                                                                                                                                                            | 2               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/12 | Initial release | - |
+| 1 | 10/13 | Replaced the R4 resistor value from 0 W to 100 W in the Component List and Figure 6 schematic; added new paragraph to the Procedure section about preventing violation of the abs max rating for FB/VO | 1, 2, 5 |
+| 2 | 11/17 | Updated Quick Start section | 2 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-8-629-462, or visit Maxim Integrated's website at www.maximintegrated.com.
 

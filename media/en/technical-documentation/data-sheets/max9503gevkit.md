@@ -9,14 +9,14 @@ Both the MAX9503G and MAX9505 provide a +6dB gain,  while  the  MAX9503M provide
 
 Video input and output signals from the EV kit are DCcoupled, eliminating large DC-blocking capacitors. The EV kit's input terminal has 75 Ω termination to ground. The EV kit's output has a 75 Ω back-termination resistor. The EV kit operates from a single 2.7V to 3.6V power supply.
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                       |
-|----------------|-------|-------------------------------------------------------------------|
-| C1, C3         |     2 | 0.1µF ± 10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K |
-| C2, C4, C6, C7 |     4 | 1µF ± 10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K   |
-| C5             |     0 | Not installed, capacitor (0603)                                   |
-| JU1, JU2       |     2 | 3-pin headers                                                     |
-| R1             |     1 | 100k Ω ± 1% resistor (0603)                                       |
-| R2, R3         |     2 | 75 Ω ± 1% resistors (0603)                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 0.1µF ± 10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K |
+| C2, C4, C6, C7 | 4 | 1µF ± 10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K |
+| C5 | 0 | Not installed, capacitor (0603) |
+| JU1, JU2 | 2 | 3-pin headers |
+| R1 | 1 | 100k Ω ± 1% resistor (0603) |
+| R2, R3 | 2 | 75 Ω ± 1% resistors (0603) |
 
 ## Features
 
@@ -33,26 +33,26 @@ Video input and output signals from the EV kit are DCcoupled, eliminating large 
 
 ## Ordering Information
 
-| PART          | TEMP RANGE    | IC PACKAGE               |
-|---------------|---------------|--------------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX9503GEVKIT | 0°C to +70°C* | 16 TQFN-EP** (3mm x 3mm) |
 
 ## Component List
 
-| DESIGNATION         |   QTY | DESCRIPTION                                |
-|---------------------|-------|--------------------------------------------|
-| R4                  |     0 | Not installed, resistor (0603)             |
-| R5                  |     1 | 0 Ω ± 5% resistor (0603)                   |
-| U1                  |     1 | MAX9503GETE (16-pin TQFN 3mm x 3mm)        |
-| COM, VIDIN, VID_OUT |     3 | 75 Ω BNC PC-board-mount jack connectors    |
-| N/A                 |     2 | Shunts                                     |
-| N/A                 |     1 | MAX9503G/MAX9503M/ MAX9505 EV kit PC board |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R4 | 0 | Not installed, resistor (0603) |
+| R5 | 1 | 0 Ω ± 5% resistor (0603) |
+| U1 | 1 | MAX9503GETE (16-pin TQFN 3mm x 3mm) |
+| COM, VIDIN, VID_OUT | 3 | 75 Ω BNC PC-board-mount jack connectors |
+| N/A | 2 | Shunts |
+| N/A | 1 | MAX9503G/MAX9503M/ MAX9505 EV kit PC board |
 
 ## Component Supplier
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| TDK        | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note:
 
@@ -113,10 +113,10 @@ To  evaluate  the  MAX9503M,  replace  U1  with  a MAX9503M. The MAX9503M has id
 
 ## Table 1. JU1 Jumper Selection
 
-| SHUNT POSITION   | SHDN PIN   | EV KIT FUNCTION   |
-|------------------|------------|-------------------|
-| 1-2 (Default)    | High       | Enabled           |
-| 2-3              | Low        | Disabled          |
+| SHUNT POSITION | SHDN PIN | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 (Default) | High | Enabled |
+| 2-3 | Low | Disabled |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -132,12 +132,12 @@ To evaluate the MAX9505, replace U1 with a MAX9505. The MAX9505 has the same amp
 
 ## Table 2. JU1 and JU2 Jumper Selection
 
-| MAX9505 OPERATING MODE      | JU1 (MODE1)   | JU2 (MODE0)   | EV KIT FUNCTION                                                         |
-|-----------------------------|---------------|---------------|-------------------------------------------------------------------------|
-| Shutdown Mode               | 2-3 (low)     | 2-3 (low)     | Video output has 4k Ω resistance to ground. Analog switch is open.      |
-| Extended-Range Switch Mode  | 2-3 (low)     | 1-2 (high)    | Video output is high impedance. Analog switch range is from -2V to VDD. |
-| Video Output Mode (Default) | 1-2 (high)    | 2-3 (low)     | Video output is in normal operation. Analog switch is open.             |
-| Normal Switch Mode          | 1-2 (high)    | 1-2 (high)    | Video output is high impedance. Analog switch range is from 0V to VDD.  |
+| MAX9505 OPERATING MODE | JU1 (MODE1) | JU2 (MODE0) | EV KIT FUNCTION |
+| - | - | - | - |
+| Shutdown Mode | 2-3 (low) | 2-3 (low) | Video output has 4k Ω resistance to ground. Analog switch is open. |
+| Extended-Range Switch Mode | 2-3 (low) | 1-2 (high) | Video output is high impedance. Analog switch range is from -2V to VDD. |
+| Video Output Mode (Default) | 1-2 (high) | 2-3 (low) | Video output is in normal operation. Analog switch is open. |
+| Normal Switch Mode | 1-2 (high) | 1-2 (high) | Video output is high impedance. Analog switch range is from 0V to VDD. |
 
 <!-- image -->
 

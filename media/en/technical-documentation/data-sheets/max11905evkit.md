@@ -91,38 +91,38 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 Table 1. Jumper Descriptions
 
-| JUMPER   | SHUNT POSITION        | DESCRIPTION                                                                                                     |
-|----------|-----------------------|-----------------------------------------------------------------------------------------------------------------|
-| JU1      | Installed             | Connects to GND.                                                                                                |
-| JU1      | Not installed*        | Apply the signal at the INV+ SMAconnector when using inverting op-amp configuration.                            |
-| JU2      | Installed*            | Connects to GND.                                                                                                |
-| JU2      | Not installed         | Apply the signal at the NONINV+ SMAconnector when using noninverting op-amp configuration.                      |
-| JU3      | Installed             | Connects signal to the NONINV+ SMAconnector to the INV- SMAconnector. Only use with single-ended signal source. |
-| JU3      | Not installed*        | Disconnects signal from the NONINV+ SMAconnector to the INV- SMAconnector.                                      |
-| JU4      | Not installed         | Apply the signal at the NONINV- SMAconnector when using the noninverting op-amp configuration.                  |
-| JU4      | 1-2*                  | Connects to GND.                                                                                                |
-| JU4      | 2-3                   | Connects to 50Ω. Only use with single-ended signal source with 50Ω output impedance.                            |
-| JU5      | Installed             | Connects to GND.                                                                                                |
-| JU5      | Not installed*        | Apply the signal at the INV- SMAconnector when using the inverting op-amp configuration.                        |
-| JU6      | 1-2*                  | Connects to REF/2 offset.                                                                                       |
-| JU6      | 2-3                   | Connects to GND.                                                                                                |
-| JU7      | 1-2                   | Connects to REF. Only use with single-ended signal source.                                                      |
-| JU7      | 2-3*                  | Connects to JU6-2.                                                                                              |
-| JU8      | Not installed*        | Enables the line driver.                                                                                        |
-| JU8      | Installed             | Disables the line driver.                                                                                       |
-| JU9      | 2-3, 5-6, 8-9, 11-12* | Connects the SPI signals coming from the peripheral module or FMC connectors to the IC.                         |
-| JU9      | Not installed         | User-supplied SPI. Connect the SPI signals at the SCLK, CNVST, DIN, and DOUT test points.                       |
-| JU11     | Not installed         | User-supplied OVDD. Apply +3.3V at the OVDD test point.                                                         |
-| JU11     | 1-2                   | Do not use.                                                                                                     |
-| JU11     | 2-3*                  | OVDD supply connects to the on-board +3.3V LDO.                                                                 |
-| JU12     | Installed*            | AVDD supply connects to the on-board +1.8V LDO.                                                                 |
-| JU12     | Not installed         | User-supplied AVDD. Apply +1.8V at the jumper JU12-2 pin.                                                       |
-| JU13     | Installed*            | REFVDD supply connects to the on-board +3.3V LDO.                                                               |
-| JU13     | Not installed         | User-supplied REFVDD. Apply +3.3V at the JU13-2 pin.                                                            |
-| JU14     | 1-2*                  | REFIN connects to the on-board +3.0V reference.                                                                 |
-| JU14     | 2-3                   | User-supplied REFIN. Apply reference voltage at the EXT_REFIN test point.                                       |
-| JU15     | Installed*            | DVDD supply connects to the on-board +1.8V LDO.                                                                 |
-| JU15     | Not installed         | User-supplied DVDD. Apply +1.8V at the DVDD test point.                                                         |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Installed | Connects to GND. |
+| JU1 | Not installed* | Apply the signal at the INV+ SMAconnector when using inverting op-amp configuration. |
+| JU2 | Installed* | Connects to GND. |
+| JU2 | Not installed | Apply the signal at the NONINV+ SMAconnector when using noninverting op-amp configuration. |
+| JU3 | Installed | Connects signal to the NONINV+ SMAconnector to the INV- SMAconnector. Only use with single-ended signal source. |
+| JU3 | Not installed* | Disconnects signal from the NONINV+ SMAconnector to the INV- SMAconnector. |
+| JU4 | Not installed | Apply the signal at the NONINV- SMAconnector when using the noninverting op-amp configuration. |
+| JU4 | 1-2* | Connects to GND. |
+| JU4 | 2-3 | Connects to 50Ω. Only use with single-ended signal source with 50Ω output impedance. |
+| JU5 | Installed | Connects to GND. |
+| JU5 | Not installed* | Apply the signal at the INV- SMAconnector when using the inverting op-amp configuration. |
+| JU6 | 1-2* | Connects to REF/2 offset. |
+| JU6 | 2-3 | Connects to GND. |
+| JU7 | 1-2 | Connects to REF. Only use with single-ended signal source. |
+| JU7 | 2-3* | Connects to JU6-2. |
+| JU8 | Not installed* | Enables the line driver. |
+| JU8 | Installed | Disables the line driver. |
+| JU9 | 2-3, 5-6, 8-9, 11-12* | Connects the SPI signals coming from the peripheral module or FMC connectors to the IC. |
+| JU9 | Not installed | User-supplied SPI. Connect the SPI signals at the SCLK, CNVST, DIN, and DOUT test points. |
+| JU11 | Not installed | User-supplied OVDD. Apply +3.3V at the OVDD test point. |
+| JU11 | 1-2 | Do not use. |
+| JU11 | 2-3* | OVDD supply connects to the on-board +3.3V LDO. |
+| JU12 | Installed* | AVDD supply connects to the on-board +1.8V LDO. |
+| JU12 | Not installed | User-supplied AVDD. Apply +1.8V at the jumper JU12-2 pin. |
+| JU13 | Installed* | REFVDD supply connects to the on-board +3.3V LDO. |
+| JU13 | Not installed | User-supplied REFVDD. Apply +3.3V at the JU13-2 pin. |
+| JU14 | 1-2* | REFIN connects to the on-board +3.0V reference. |
+| JU14 | 2-3 | User-supplied REFIN. Apply reference voltage at the EXT_REFIN test point. |
+| JU15 | Installed* | DVDD supply connects to the on-board +1.8V LDO. |
+| JU15 | Not installed | User-supplied DVDD. Apply +1.8V at the DVDD test point. |
 
 *Default position.
 
@@ -328,15 +328,15 @@ See Table 2 for all possible analog input configurations.
 
 Table 2. Analog Input Configurations (JU1-JU7)
 
-| JUMPER   | INVERTING AND DIFFERENTIAL   | NONINVERTING AND DIFFERENTIAL   | INVERTING, SINGLE-ENDED TO DIFFERENTIAL   | NONINVERTING, SINGLE- ENDED TO DIFFERENTIAL   |
-|----------|------------------------------|---------------------------------|-------------------------------------------|-----------------------------------------------|
-| JU1      | Not installed                | Installed                       | Not installed                             | Installed                                     |
-| JU2      | Installed                    | Not installed                   | Installed                                 | Not installed                                 |
-| JU3      | Not Installed                | Not installed                   | Installed                                 | Installed                                     |
-| JU4      | 1-2                          | Not installed                   | 1-2                                       | 1-2                                           |
-| JU5      | Not Installed                | Installed                       | Not installed                             | Not installed                                 |
-| JU6      | 1-2                          | 1-2                             | 1-2                                       | 1-2                                           |
-| JU7      | 2-3                          | 2-3                             | 1-2                                       | 1-2                                           |
+| JUMPER | INVERTING AND DIFFERENTIAL | NONINVERTING AND DIFFERENTIAL | INVERTING, SINGLE-ENDED TO DIFFERENTIAL | NONINVERTING, SINGLE- ENDED TO DIFFERENTIAL |
+| - | - | - | - | - |
+| JU1 | Not installed | Installed | Not installed | Installed |
+| JU2 | Installed | Not installed | Installed | Not installed |
+| JU3 | Not Installed | Not installed | Installed | Installed |
+| JU4 | 1-2 | Not installed | 1-2 | 1-2 |
+| JU5 | Not Installed | Installed | Not installed | Not installed |
+| JU6 | 1-2 | 1-2 | 1-2 | 1-2 |
+| JU7 | 2-3 | 2-3 | 1-2 | 1-2 |
 
 Figure 10. Inverting and Differential Configuration
 
@@ -388,14 +388,14 @@ Table 3 is the list of compatible parts that can be replaced at the U1 IC design
 
 ## Table 3. Part Selection
 
-| PART          |   RESOLUTION (BITS) |   SAMPLE RATE (Msps) |
-|---------------|---------------------|----------------------|
-| MAX11900ETP+  |                  16 |                  1.0 |
-| MAX11901ETP+  |                  16 |                  1.6 |
-| MAX11902ETP+  |                  18 |                  1.0 |
-| MAX11903ETP+  |                  18 |                  1.6 |
-| MAX11904ETP+  |                  20 |                  1.0 |
-| MAX11905ETP+* |                  20 |                  1.6 |
+| PART | RESOLUTION (BITS) | SAMPLE RATE (Msps) |
+| - | - | - |
+| MAX11900ETP+ | 16 | 1.0 |
+| MAX11901ETP+ | 16 | 1.6 |
+| MAX11902ETP+ | 18 | 1.0 |
+| MAX11903ETP+ | 18 | 1.6 |
+| MAX11904ETP+ | 20 | 1.0 |
+| MAX11905ETP+* | 20 | 1.6 |
 
 * Default installed part
 
@@ -521,56 +521,56 @@ Figure 22. MAX11905 EV Kit Component Placement Guide-Solder Side
 
 ## MAX11905 EV Kit Bill of Materials
 
-|   ITEM |   QTY | REF DES                                                                                                                                    | MFG PART #        | MANUFACTURER   | VALUE             | DESCRIPTION                                                                                                                                                    |
-|--------|-------|--------------------------------------------------------------------------------------------------------------------------------------------|-------------------|----------------|-------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1 |     6 | +5V,+15V,-15V, +5.5V,-5.5V,+3.3V_Z                                                                                                         | 5005 ?            | 5005 ?         | N/A               | TESTPOINT WITH 1.80MM HOLE DIA, RED, COMPACT                                                                                                                   |
-|      2 |     5 | C1,C4,C27,C44,C60                                                                                                                          | N/A               | ?              | 1000PF            | CAPACITOR; SMT (0805); CERAMIC CHIP; 1000PF; 250V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=C0G                                                            |
-|      3 |    34 | C2,C3,C6,C8,C11, C13,C14,C18,C19,C23,C25, C29,C33,C34,C37,C39,C41, C43,C47,C49,C54,C57,C59, C63,C65,C69,C72,C89,C91, C94,C97,C99,C100,C103 | N/A               | ?              | 0.1UF             | CAPACITOR; SMT; 0603; CERAMIC; 0.1uF; 100V; 10%; X7R; -55degC to + 125degC; +/- 15% from -55degC to +125degC                                                   |
-|      4 |    25 | C5,C7,C20,C22,C24, C28,C30,C32,C42,C45,C46, C48,C55,C56,C61,C62,C64, C68,C70,C71,C88,C90,C96, C98,C101                                     | N/A               | ?              | 10UF              | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 35V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R                                                       |
-|      5 |     4 | C9,C10,C26,C102                                                                                                                            | N/A               | ?              | 0.01UF            | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 200V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                           |
-|      6 |     1 | C17                                                                                                                                        | N/A               | ?              | 1000PF            | CAPACITOR; SMT (0805); CERAMIC CHIP; 1000PF; 250V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=C0G                                                            |
-|      7 |     5 | C35,C36,C38,C93,C95                                                                                                                        | N/A               | ?              | 1UF               | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 50V; TOL=10%; MODEL=_MK SERIES; TG=-55 DEGC TO +85 DEGC                                                              |
-|      8 |     4 | C50-C52,C67                                                                                                                                | N/A               | ?              | 2.2UF             | CAPACITOR; SMT (1210); CERAMIC CHIP; 2.2UF; 100V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC to +125 DEGC; TC=X7R                                                  |
-|      9 |     1 | C58                                                                                                                                        | N/A               | ?              | 3300PF            | CAPACITOR; SMT (1206); CERAMIC CHIP; 3300PF; 630V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=C0G                                                            |
-|     10 |     9 | CNVST, DIN, DOUT, DVDD, EXT_REFIN, OVDD, REF1, REF2, SCLK                                                                                  | PCC01SAAN         | SULLINS        | PCC01SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; - 65 DEGC TO +125 DEGC                                                                      |
-|     11 |     6 | INV+,INV-,DCLK_IN, NONINV+,NONINV- ,SYNC_OUT                                                                                               | 5-1814832-1       | TYCO           | 5-1814832-1       | CONNECTOR; FEMALE; THROUGH HOLE; CONN SOCKET SMA STR DIE CAST PCB; STRAIGHT; 5PINS                                                                             |
-|     12 |     9 | GND1-GND6, GNDA1-GNDA3                                                                                                                     | 5001              | ?              | N/A               | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN     |
-|     13 |     3 | GND15,GND5.5,GND_+5                                                                                                                        | 5006 ?            | 5006 ?         | N/A               | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN |
-|     14 |     1 | J1                                                                                                                                         | TSW-106-08-S-D-RA | SAMTEC         | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS; THIS PART IS DEDICATED FOR PMOD PERIPHERAL BOARD                                                     |
-|     15 |     1 | J2                                                                                                                                         | ASP-134604-01     | SAMTEC         | ASP-134604-01     | CONNECTOR; MALE; SMT; HIGH SPEED/HIGH DENSITY OPEN PIN FIELD TERMINAL ARRAY; STRAIGHT; 160PINS                                                                 |
-|     16 |     8 | JU1-JU3, JU5, JU8, JU12, JU13, JU15                                                                                                        | PCC02SAAN         | SULLINS        | PCC02SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; - 65 DEGC TO +125 DEGC                                                                      |
-|     17 |     5 | JU4,JU6,JU7,JU11,JU14                                                                                                                      | PCC03SAAN         | SULLINS        | PCC03SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; - 65 DEGC TO +125 DEGC                                                                      |
+| ITEM | QTY | REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 | 6 | +5V,+15V,-15V, +5.5V,-5.5V,+3.3V_Z | 5005 ? | 5005 ? | N/A | TESTPOINT WITH 1.80MM HOLE DIA, RED, COMPACT |
+| 2 | 5 | C1,C4,C27,C44,C60 | N/A | ? | 1000PF | CAPACITOR; SMT (0805); CERAMIC CHIP; 1000PF; 250V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=C0G |
+| 3 | 34 | C2,C3,C6,C8,C11, C13,C14,C18,C19,C23,C25, C29,C33,C34,C37,C39,C41, C43,C47,C49,C54,C57,C59, C63,C65,C69,C72,C89,C91, C94,C97,C99,C100,C103 | N/A | ? | 0.1UF | CAPACITOR; SMT; 0603; CERAMIC; 0.1uF; 100V; 10%; X7R; -55degC to + 125degC; +/- 15% from -55degC to +125degC |
+| 4 | 25 | C5,C7,C20,C22,C24, C28,C30,C32,C42,C45,C46, C48,C55,C56,C61,C62,C64, C68,C70,C71,C88,C90,C96, C98,C101 | N/A | ? | 10UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 35V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| 5 | 4 | C9,C10,C26,C102 | N/A | ? | 0.01UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 200V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 6 | 1 | C17 | N/A | ? | 1000PF | CAPACITOR; SMT (0805); CERAMIC CHIP; 1000PF; 250V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=C0G |
+| 7 | 5 | C35,C36,C38,C93,C95 | N/A | ? | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 50V; TOL=10%; MODEL=_MK SERIES; TG=-55 DEGC TO +85 DEGC |
+| 8 | 4 | C50-C52,C67 | N/A | ? | 2.2UF | CAPACITOR; SMT (1210); CERAMIC CHIP; 2.2UF; 100V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC to +125 DEGC; TC=X7R |
+| 9 | 1 | C58 | N/A | ? | 3300PF | CAPACITOR; SMT (1206); CERAMIC CHIP; 3300PF; 630V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=C0G |
+| 10 | 9 | CNVST, DIN, DOUT, DVDD, EXT_REFIN, OVDD, REF1, REF2, SCLK | PCC01SAAN | SULLINS | PCC01SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; - 65 DEGC TO +125 DEGC |
+| 11 | 6 | INV+,INV-,DCLK_IN, NONINV+,NONINV- ,SYNC_OUT | 5-1814832-1 | TYCO | 5-1814832-1 | CONNECTOR; FEMALE; THROUGH HOLE; CONN SOCKET SMA STR DIE CAST PCB; STRAIGHT; 5PINS |
+| 12 | 9 | GND1-GND6, GNDA1-GNDA3 | 5001 | ? | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN |
+| 13 | 3 | GND15,GND5.5,GND_+5 | 5006 ? | 5006 ? | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN |
+| 14 | 1 | J1 | TSW-106-08-S-D-RA | SAMTEC | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS; THIS PART IS DEDICATED FOR PMOD PERIPHERAL BOARD |
+| 15 | 1 | J2 | ASP-134604-01 | SAMTEC | ASP-134604-01 | CONNECTOR; MALE; SMT; HIGH SPEED/HIGH DENSITY OPEN PIN FIELD TERMINAL ARRAY; STRAIGHT; 160PINS |
+| 16 | 8 | JU1-JU3, JU5, JU8, JU12, JU13, JU15 | PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; - 65 DEGC TO +125 DEGC |
+| 17 | 5 | JU4,JU6,JU7,JU11,JU14 | PCC03SAAN | SULLINS | PCC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; - 65 DEGC TO +125 DEGC |
 
 ## Evaluates: MAX11900/MAX11901/ MAX11902/MAX11903/ MAX11904/MAX11905
 
 ## MAX11905 EV Kit Bill of Materials (continued)
 
-| ITEM     | QTY   | REF DES                            | MFG PART #     | MANUFACTURER      | VALUE            | DESCRIPTION                                                                                                                       |
-|----------|-------|------------------------------------|----------------|-------------------|------------------|-----------------------------------------------------------------------------------------------------------------------------------|
-| 18       | 1     | JU9                                | TSW-104-26-T-T | SAMTEC            | TSW-104-26-T-T   | CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; TRIPLE ROW; 2.54MM PITCH; STRAIGHT; 12PINS                                             |
-| 19       | 1     | R1                                 | N/A            | ?                 | 100              | RESISTOR; 0603; 100 OHM; 0.05%; 10PPM; 0.10W; THICK FILM                                                                          |
-| 20       | 4     | R2,R8,R30,R31                      | N/A            | ?                 | 1K               | RESISTOR, 0603, 1K, 0.1%, 10PPM, 1/16W, THIN FILM                                                                                 |
-| 21       | 8     | R3,R7,R9,R12, R13,R25,R28,R29      | N/A            | ?                 | 2K               | RESISTOR; 0603; 2K OHM; 0.1%; 10PPM; 0.063W; METAL FILM                                                                           |
-| 22       | 9     | R4,R5,R14,R15,R17, R18,R39,R42,R44 | N/A            | ?                 | 33               | RESISTOR; 0603; 33 OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                             |
-| 23       | 3     | R6,R16,R19                         | N/A            | ?                 | 0                | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                                              |
-| 24       | 2     | R10,R11                            | N/A            | ?                 | 499              | RESISTOR; 0603; 499 OHM; 0.1%; 10PPM; 0.063W; METAL FILM                                                                          |
-| 25       | 9     | R21-R24,R35-R38,R43                | N/A            | ?                 | 100K             | RESISTOR; 0603; 100K; 1%; 100PPM; 0.10W; THICK FILM                                                                               |
-| 26       | 5     | R26,R27,R32-R34                    | N/A            | ?                 | 10               | RESISTOR; 0603; 10 OHM; 0.1%; 10PPM; 0.063W; THICK FILM                                                                           |
-| 27       | 2     | R40,R41                            | N/A            | ?                 | 49.9             | RESISTOR; 0603; 49.9 OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                           |
-| 28       | 1     | U1                                 | MAX11905ETP+   | MAXIM             | MAX11905ETP+     | IC; ADC; 20-BIT, 1.6MSPS, LOW-POWER, FULLY DIFFERENTIAL SAR ADC; TQFN20-EP 4X4                                                    |
-| 29       | 1     | U2                                 | MAX6126AASA30+ | MAXIM             | MAX6126AASA30    | SERIES VOLTAGE REFERENCE                                                                                                          |
-| 30       | 2     | U3,U18                             | MAX14935FAWE+  | MAXIM             | MAX14935FAWE+    | IC; DISO; FOUR-CHANNEL; 150MBPS; 5KV DIGITAL ISOLATOR; WSOIC16 300MIL                                                             |
-| 31       | 2     | U4,U5                              | MAX8510EXK18   | MAXIM             | MAX8510EXK18     | IC; VREG; ULTRA-LOW-NOISE; HIGH PSRR; LOW-DROPOUT; 0.12A LINEAR REGULATOR ; SC70-5                                                |
-| 32       | 2     | U6,U20                             | MAX8510EXK33+  | MAXIM             | MAX8510EXK33+    | IC; VREG; ULTRA-LOW-NOISE; HIGH PSRR; LOW-DROPOUT; 0.12A LINEAR REGULATOR ; SC70-5                                                |
-| 33       | 5     | U7,U8,U10-U12                      | MAX9632ASA     | MAXIM             | MAX9632ASA       | IC; OPAMP; PRECISION, LOW-NOISE, WIDE-BAND AMPLIFIER; NSOIC8 150MIL; -40 DEGC TO +125 DEGC-OBSOLETE; REPLACE ROHS COMPLIANT VALUE |
-| 34       | 1     | U17                                | M25P16-VMW6TG  | MICRON TECHNOLOGY | INCM25P16-VMW6TG | IC; MMRY; 16MBIT; SERIAL FLASH MEMORY; 75MHZ SPI BUS INTERFACE; MSOIC8 200MIL                                                     |
-| 35       | 1     | U21                                | 74LVC1G126GV   | NXP               | 74LVC1G126GV     | IC; DRV; SINGLE BUS BUFFER/LINE DRIVER; 3-STATE; SOT753                                                                           |
-| 35 TOTAL | 1 205 |                                    | N/A            | MAXIM             | PCB              | PCB: ECPB1190X                                                                                                                    |
+| ITEM | QTY | REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 18 | 1 | JU9 | TSW-104-26-T-T | SAMTEC | TSW-104-26-T-T | CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; TRIPLE ROW; 2.54MM PITCH; STRAIGHT; 12PINS |
+| 19 | 1 | R1 | N/A | ? | 100 | RESISTOR; 0603; 100 OHM; 0.05%; 10PPM; 0.10W; THICK FILM |
+| 20 | 4 | R2,R8,R30,R31 | N/A | ? | 1K | RESISTOR, 0603, 1K, 0.1%, 10PPM, 1/16W, THIN FILM |
+| 21 | 8 | R3,R7,R9,R12, R13,R25,R28,R29 | N/A | ? | 2K | RESISTOR; 0603; 2K OHM; 0.1%; 10PPM; 0.063W; METAL FILM |
+| 22 | 9 | R4,R5,R14,R15,R17, R18,R39,R42,R44 | N/A | ? | 33 | RESISTOR; 0603; 33 OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| 23 | 3 | R6,R16,R19 | N/A | ? | 0 | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |
+| 24 | 2 | R10,R11 | N/A | ? | 499 | RESISTOR; 0603; 499 OHM; 0.1%; 10PPM; 0.063W; METAL FILM |
+| 25 | 9 | R21-R24,R35-R38,R43 | N/A | ? | 100K | RESISTOR; 0603; 100K; 1%; 100PPM; 0.10W; THICK FILM |
+| 26 | 5 | R26,R27,R32-R34 | N/A | ? | 10 | RESISTOR; 0603; 10 OHM; 0.1%; 10PPM; 0.063W; THICK FILM |
+| 27 | 2 | R40,R41 | N/A | ? | 49.9 | RESISTOR; 0603; 49.9 OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| 28 | 1 | U1 | MAX11905ETP+ | MAXIM | MAX11905ETP+ | IC; ADC; 20-BIT, 1.6MSPS, LOW-POWER, FULLY DIFFERENTIAL SAR ADC; TQFN20-EP 4X4 |
+| 29 | 1 | U2 | MAX6126AASA30+ | MAXIM | MAX6126AASA30 | SERIES VOLTAGE REFERENCE |
+| 30 | 2 | U3,U18 | MAX14935FAWE+ | MAXIM | MAX14935FAWE+ | IC; DISO; FOUR-CHANNEL; 150MBPS; 5KV DIGITAL ISOLATOR; WSOIC16 300MIL |
+| 31 | 2 | U4,U5 | MAX8510EXK18 | MAXIM | MAX8510EXK18 | IC; VREG; ULTRA-LOW-NOISE; HIGH PSRR; LOW-DROPOUT; 0.12A LINEAR REGULATOR ; SC70-5 |
+| 32 | 2 | U6,U20 | MAX8510EXK33+ | MAXIM | MAX8510EXK33+ | IC; VREG; ULTRA-LOW-NOISE; HIGH PSRR; LOW-DROPOUT; 0.12A LINEAR REGULATOR ; SC70-5 |
+| 33 | 5 | U7,U8,U10-U12 | MAX9632ASA | MAXIM | MAX9632ASA | IC; OPAMP; PRECISION, LOW-NOISE, WIDE-BAND AMPLIFIER; NSOIC8 150MIL; -40 DEGC TO +125 DEGC-OBSOLETE; REPLACE ROHS COMPLIANT VALUE |
+| 34 | 1 | U17 | M25P16-VMW6TG | MICRON TECHNOLOGY | INCM25P16-VMW6TG | IC; MMRY; 16MBIT; SERIAL FLASH MEMORY; 75MHZ SPI BUS INTERFACE; MSOIC8 200MIL |
+| 35 | 1 | U21 | 74LVC1G126GV | NXP | 74LVC1G126GV | IC; DRV; SINGLE BUS BUFFER/LINE DRIVER; 3-STATE; SOT753 |
+| 35 TOTAL | 1 205 |  | N/A | MAXIM | PCB | PCB: ECPB1190X |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX11905EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -581,11 +581,11 @@ Contact Avnet to purchase a ZedBoard to communicate with the MAX11905 EV kit.
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                  | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------------------|-----------------|
-|                 0 | 5/14            | Initial release                                                              | -               |
-|                 1 | 3/15            | Added the evaluation of MAX11900, MAX11901, MAX11902, MAX11903, and MAX11904 | 1-29            |
-|                 2 | 8/17            | Updated Quick Start section, schematic, and added Bill of Materials          | 2, 17, 27       |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/14 | Initial release | - |
+| 1 | 3/15 | Added the evaluation of MAX11900, MAX11901, MAX11902, MAX11903, and MAX11904 | 1-29 |
+| 2 | 8/17 | Updated Quick Start section, schematic, and added Bill of Materials | 2, 17, 27 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

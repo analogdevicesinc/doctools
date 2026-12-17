@@ -20,35 +20,35 @@ The  MAX9926U  EV  kit  circuit  can  be  configured  to demonstrate the MAX9926
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9926UEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                            |
-|------------------|-------|------------------------------------------------------------------------|
-| C1, C7           |     0 | Not installed, ceramic capacitors (0805)                               |
-| C2               |     1 | 4.7 F F Q 20%, 25V X7R ceramic capacitor (1206) Murata GCM31CR71E475M  |
-| C3, C10, C11     |     3 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GCM21BR71H104K |
-| C4, C6, C9       |     3 | 1 F F Q 10%, 16V X7R ceramic capacitors (0805) Murata GCM219R71C105K   |
-| C8               |     1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GCM188R71C104K  |
-| R1-R4, R14-R17   |     8 | 4.99k I Q 1% resistors (1206) Panasonic ERJ-8ENF4991V                  |
-| R5, R6, R18, R19 |     0 | Not installed, resistors (0805)                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C7 | 0 | Not installed, ceramic capacitors (0805) |
+| C2 | 1 | 4.7 F F Q 20%, 25V X7R ceramic capacitor (1206) Murata GCM31CR71E475M |
+| C3, C10, C11 | 3 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GCM21BR71H104K |
+| C4, C6, C9 | 3 | 1 F F Q 10%, 16V X7R ceramic capacitors (0805) Murata GCM219R71C105K |
+| C8 | 1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GCM188R71C104K |
+| R1-R4, R14-R17 | 8 | 4.99k I Q 1% resistors (1206) Panasonic ERJ-8ENF4991V |
+| R5, R6, R18, R19 | 0 | Not installed, resistors (0805) |
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                                       |
-|------------------------------|-------|-------------------------------------------------------------------|
-| R10, R11                     |     2 | 1k I Q 1% resistors (0805)                                        |
-| R23, R28                     |     2 | 10k I Q 1% resistors (0805)                                       |
-| R24, R27, R29                |     3 | 10k I Q 5% resistors (0805)                                       |
-| JU1, JU4, JU7 JU10           |     4 | 2-pin headers                                                     |
-| JU2, JU3, JU5, JU6, JU8, JU9 |     6 | 3-pin headers                                                     |
-| TP1, TP2, TP5, TP6           |     4 | Miniature PC test points, yellow                                  |
-| TP3, TP4                     |     2 | Miniature PC test points, red                                     |
-| TP7, TP8                     |     2 | PC test points, black                                             |
-| U1                           |     1 | VR sensor interface (16 QSOP) Maxim MAX9926UAEE+ (Top Mark: +YWW) |
-| -                            |    10 | Shunts (JU1-JU10)                                                 |
-| -                            |     1 | PCB: MAX9926U EVALUATION KIT+                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R10, R11 | 2 | 1k I Q 1% resistors (0805) |
+| R23, R28 | 2 | 10k I Q 1% resistors (0805) |
+| R24, R27, R29 | 3 | 10k I Q 5% resistors (0805) |
+| JU1, JU4, JU7 JU10 | 4 | 2-pin headers |
+| JU2, JU3, JU5, JU6, JU8, JU9 | 6 | 3-pin headers |
+| TP1, TP2, TP5, TP6 | 4 | Miniature PC test points, yellow |
+| TP3, TP4 | 2 | Miniature PC test points, red |
+| TP7, TP8 | 2 | PC test points, black |
+| U1 | 1 | VR sensor interface (16 QSOP) Maxim MAX9926UAEE+ (Top Mark: +YWW) |
+| - | 10 | Shunts (JU1-JU10) |
+| - | 1 | PCB: MAX9926U EVALUATION KIT+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -56,10 +56,10 @@ The  MAX9926U  EV  kit  circuit  can  be  configured  to demonstrate the MAX9926
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
 
 Note: Indicate that you are using the MAX9926U when contacting these component suppliers.
 
@@ -87,18 +87,18 @@ The MAX9926U EV kit circuit can be configured to demonstrate the MAX9926U Modes 
 
 ## Table 1. Default Jumper Configuration (JU1-JU10)
 
-| JUMPER   | SHUNT POSITION   | JUMPER CONFIGURATION                 |
-|----------|------------------|--------------------------------------|
-| JU1      | Installed        | Channel 1, single-ended sensor       |
-| JU2      | 1-2              | Channel 1, Mode A1 mode of operation |
-| JU3      | 1-2              | Channel 2, Mode A1 mode of operation |
-| JU4      | Installed        | Channel 2, single-ended sensor       |
-| JU5      | 1-2              | Channel 1, Mode A1 mode of operation |
-| JU6      | 1-2              | Channel 1, Mode A1 mode of operation |
-| JU7      | Not installed    | Mode A1 mode of operation            |
-| JU8      | 1-2              | Channel 2, Mode A1 mode of operation |
-| JU9      | 1-2              | Channel 2, Mode A1 mode of operation |
-| JU10     | Installed        | V_PULL VCC powered                   |
+| JUMPER | SHUNT POSITION | JUMPER CONFIGURATION |
+| - | - | - |
+| JU1 | Installed | Channel 1, single-ended sensor |
+| JU2 | 1-2 | Channel 1, Mode A1 mode of operation |
+| JU3 | 1-2 | Channel 2, Mode A1 mode of operation |
+| JU4 | Installed | Channel 2, single-ended sensor |
+| JU5 | 1-2 | Channel 1, Mode A1 mode of operation |
+| JU6 | 1-2 | Channel 1, Mode A1 mode of operation |
+| JU7 | Not installed | Mode A1 mode of operation |
+| JU8 | 1-2 | Channel 2, Mode A1 mode of operation |
+| JU9 | 1-2 | Channel 2, Mode A1 mode of operation |
+| JU10 | Installed | V_PULL VCC powered |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -129,17 +129,17 @@ The sensor signals are applied to the EV kit's channel 1 SENSE1+/SENSE1-  and  c
 
 ## Table 2. Channel 1 SENSE1+/SENSE1- Source (JU1 Configuration)
 
-| SHUNT POSITION   | IN1+ PIN                                                 | IN1- PIN                                                 | SENSE1+/SENSE1- SOURCE          |
-|------------------|----------------------------------------------------------|----------------------------------------------------------|---------------------------------|
-| Not installed    | Connected to SENSE1+ PCB pad through resistors R1 and R2 | Connected to SENSE1- PCB pad through resistors R3 and R4 | External differential VR sensor |
-| Installed        | Connected to SENSE1+ PCB pad through resistors R1 and R2 | Connects SENSE1- PCB pad to GND pad                      | External single-ended VR sensor |
+| SHUNT POSITION | IN1+ PIN | IN1- PIN | SENSE1+/SENSE1- SOURCE |
+| - | - | - | - |
+| Not installed | Connected to SENSE1+ PCB pad through resistors R1 and R2 | Connected to SENSE1- PCB pad through resistors R3 and R4 | External differential VR sensor |
+| Installed | Connected to SENSE1+ PCB pad through resistors R1 and R2 | Connects SENSE1- PCB pad to GND pad | External single-ended VR sensor |
 
 ## Table 3. Channel 2 SENSE2+/SENSE2- Source (JU4 Configuration)
 
-| SHUNT POSITION   | IN2+ PIN                                                   | IN2- PIN                                                | SENSE2+/SENSE2- SOURCE          |
-|------------------|------------------------------------------------------------|---------------------------------------------------------|---------------------------------|
-| Not installed    | Connected to SENSE2+ PCB pad through resistors R14 and R15 | Connected to SENSE2- PCB pad through resistors R16, R17 | External differential VR sensor |
-| Installed        | Connected to SENSE2+ PCB pad through resistors R14 and R15 | Connects SENSE2- PCB pad to GND pad                     | External single-ended VR sensor |
+| SHUNT POSITION | IN2+ PIN | IN2- PIN | SENSE2+/SENSE2- SOURCE |
+| - | - | - | - |
+| Not installed | Connected to SENSE2+ PCB pad through resistors R14 and R15 | Connected to SENSE2- PCB pad through resistors R16, R17 | External differential VR sensor |
+| Installed | Connected to SENSE2+ PCB pad through resistors R14 and R15 | Connects SENSE2- PCB pad to GND pad | External single-ended VR sensor |
 
 <!-- image -->
 
@@ -157,21 +157,21 @@ Refer to the Mode Selection section in the MAX9926U IC data sheet for additional
 
 ## Table 4. Channel 1 Mode A1, A2, and B (JU1, JU2, JU5, JU6, JU7 Configuration)
 
-|      | SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   |
-|------|------------------|------------------|------------------|------------------|------------------|
-| MODE | JU1 SENSOR       | JU2 BIAS1        | JU5 INT_THRS1    | JU6 EXT1         | JU7 ZERO_EN      |
-| A1   | See Table 2      | 1-2              | 1-2              | 1-2              | Not installed    |
-| A2   | See Table 2      | 2-3              | 2-3              | 1-2              | Installed        |
-| B    | See Table 2      | 1-2              | 2-3              | 1-3              | Not installed    |
+|  | SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | SHUNT POSITION |
+| - | - | - | - | - | - |
+| MODE | JU1 SENSOR | JU2 BIAS1 | JU5 INT_THRS1 | JU6 EXT1 | JU7 ZERO_EN |
+| A1 | See Table 2 | 1-2 | 1-2 | 1-2 | Not installed |
+| A2 | See Table 2 | 2-3 | 2-3 | 1-2 | Installed |
+| B | See Table 2 | 1-2 | 2-3 | 1-3 | Not installed |
 
 ## Table 5. Channel 2 Mode A1, A2, and B (JU3, JU4, JU7, JU8, JU9 Configuration)
 
-|      | SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   |
-|------|------------------|------------------|------------------|------------------|------------------|
-| MODE | JU4 SENSOR       | JU3 BIAS2        | JU8 INT_THRS2    | JU9 EXT2         | JU7 ZERO_EN      |
-| A1   | See Table 3      | 1-2              | 1-2              | 1-2              | Not installed    |
-| A2   | See Table 3      | 2-3              | 2-3              | 1-2              | Installed        |
-| B    | See Table 3      | 1-2              | 2-3              | 1-3              | Not installed    |
+|  | SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | SHUNT POSITION |
+| - | - | - | - | - | - |
+| MODE | JU4 SENSOR | JU3 BIAS2 | JU8 INT_THRS2 | JU9 EXT2 | JU7 ZERO_EN |
+| A1 | See Table 3 | 1-2 | 1-2 | 1-2 | Not installed |
+| A2 | See Table 3 | 2-3 | 2-3 | 1-2 | Installed |
+| B | See Table 3 | 1-2 | 2-3 | 1-3 | Not installed |
 
 4      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

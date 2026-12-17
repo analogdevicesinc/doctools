@@ -7,15 +7,15 @@ The  MAX97236  evaluation  kit  (EV  kit)  is  a  fully  assembled  and  tested 
 
 The device's I 2 C control bus is interfaced to the on-board MAXQ2000 microcontroller, allowing for evaluation with the  EV  kit  software,  which  can  be  downloaded  from www.maxim-ic.com/evkitsoftware .
 
-| DESIGNATION                              |   QTY | DESCRIPTION                                                             |
-|------------------------------------------|-------|-------------------------------------------------------------------------|
-| C1, C28                                  |     2 | 10 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R0J106M   |
-| C2, C26, C27, C29-C32, C33, C37          |     9 | 0.1 F F Q 10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J104K |
-| C3, C5, C6, C11, C14, C18, C20, C21, C23 |     9 | 1 F F Q 10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A105K    |
-| C4, C7, C8, C9                           |     4 | 1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K    |
-| C12, C13, C39, C40                       |     0 | Not installed, ceramic capacitors (0402)                                |
-| C15, C16                                 |     2 | 2.2 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J225M |
-| C17, C19, C22, C38                       |     4 | 0.01 F F Q 10%, 25V X7R ceramic capacitors (0402) Murata GRM155R71E103K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C28 | 2 | 10 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R0J106M |
+| C2, C26, C27, C29-C32, C33, C37 | 9 | 0.1 F F Q 10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J104K |
+| C3, C5, C6, C11, C14, C18, C20, C21, C23 | 9 | 1 F F Q 10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A105K |
+| C4, C7, C8, C9 | 4 | 1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K |
+| C12, C13, C39, C40 | 0 | Not installed, ceramic capacitors (0402) |
+| C15, C16 | 2 | 2.2 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J225M |
+| C17, C19, C22, C38 | 4 | 0.01 F F Q 10%, 25V X7R ceramic capacitors (0402) Murata GRM155R71E103K |
 
 Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -42,37 +42,37 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                    |
-|--------------------|-------|------------------------------------------------------------------------------------------------|
-| C24, C25           |     2 | 8pF Q 0.5pF, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H8R0D Taiyo Yuden UMK105CH080DV |
-| C34                |     1 | 33000pF Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C333K                          |
-| C35, C36           |     2 | 18pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H180J TDK C1608C0G1H180J          |
-| D1                 |     1 | Yellow LED (0603)                                                                              |
-| D2                 |     1 | Red LED (0603)                                                                                 |
-| FB1, FB2, FB4, FB5 |     4 | 0 I resistors (0402)                                                                           |
-| FB3                |     1 | 0 I resistor (0603)                                                                            |
-| J1                 |     1 | 3.5mm stereo headphone jack connector                                                          |
-| J2                 |     1 | Phono jack connector, white (side-entry PCB mount)                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C24, C25 | 2 | 8pF Q 0.5pF, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H8R0D Taiyo Yuden UMK105CH080DV |
+| C34 | 1 | 33000pF Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C333K |
+| C35, C36 | 2 | 18pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H180J TDK C1608C0G1H180J |
+| D1 | 1 | Yellow LED (0603) |
+| D2 | 1 | Red LED (0603) |
+| FB1, FB2, FB4, FB5 | 4 | 0 I resistors (0402) |
+| FB3 | 1 | 0 I resistor (0603) |
+| J1 | 1 | 3.5mm stereo headphone jack connector |
+| J2 | 1 | Phono jack connector, white (side-entry PCB mount) |
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                    |
-|---------------------------|-------|----------------------------------------------------------------|
-| J3                        |     1 | Phono jack connector, red (side-entry PCB mount)               |
-| J4                        |     1 | 50 I BNC female jack connector (top mount)                     |
-| JU1-JU7                   |     7 | 2-pin headers, 0.1in centers                                   |
-| P1                        |     1 | Mini-USB type-B connector                                      |
-| R1                        |     1 | 0 I resistor (0402)                                            |
-| R2                        |     0 | Not installed, resistor (0603)                                 |
-| R3, R4, R10               |     3 | 1.5k I Q 5% resistors (0402)                                   |
-| R5                        |     1 | 10k I Q 5% resistor (0402)                                     |
-| R6                        |     1 | 2.2k I Q 5% resistor (0402)                                    |
-| R7                        |     1 | 470 I Q 5% resistor (0603)                                     |
-| R8, R9                    |     2 | 27 I Q 5% resistors (0603)                                     |
-| R11, R12                  |     2 | 220 I Q 5% resistors (0603)                                    |
-| R13, R14                  |     0 | Not installed, resistors (0603)                                |
-| R15                       |     1 | 10k I Q 5% resistor (0603)                                     |
-| RING1, RING2, SLEEVE, TIP |     4 | Multipurpose test points                                       |
-| U1                        |     1 | DirectDrive M headphone amplifier (25 WLP) Maxim MAX97236EWA+  |
-| U2                        |     1 | 1.8V, 300mA LDO linear regulator (5 SOT23) Maxim MAX8887EZK18+ |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J3 | 1 | Phono jack connector, red (side-entry PCB mount) |
+| J4 | 1 | 50 I BNC female jack connector (top mount) |
+| JU1-JU7 | 7 | 2-pin headers, 0.1in centers |
+| P1 | 1 | Mini-USB type-B connector |
+| R1 | 1 | 0 I resistor (0402) |
+| R2 | 0 | Not installed, resistor (0603) |
+| R3, R4, R10 | 3 | 1.5k I Q 5% resistors (0402) |
+| R5 | 1 | 10k I Q 5% resistor (0402) |
+| R6 | 1 | 2.2k I Q 5% resistor (0402) |
+| R7 | 1 | 470 I Q 5% resistor (0603) |
+| R8, R9 | 2 | 27 I Q 5% resistors (0603) |
+| R11, R12 | 2 | 220 I Q 5% resistors (0603) |
+| R13, R14 | 0 | Not installed, resistors (0603) |
+| R15 | 1 | 10k I Q 5% resistor (0603) |
+| RING1, RING2, SLEEVE, TIP | 4 | Multipurpose test points |
+| U1 | 1 | DirectDrive M headphone amplifier (25 WLP) Maxim MAX97236EWA+ |
+| U2 | 1 | 1.8V, 300mA LDO linear regulator (5 SOT23) Maxim MAX8887EZK18+ |
 
 ## MAX97236 Evaluation Kit
 
@@ -80,26 +80,26 @@ Ordering Information appears at end of data sheet.
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| U3            |     1 | 3.3V ultra-low-noise LDO linear regulator (5 SC70) Maxim MAX8510EXK33+ |
-| U4            |     1 | 2.5V ultra-low-noise LDO linear regulator (5 SC70) Maxim MAX8510EXK25+ |
-| U5            |     1 | Low-power LCD microcontroller (56 TQFN) Maxim MAXQ2000-RBX+            |
-| U6            |     1 | EEPROM (8 SO) Atmel AT93C46EN-SH-B                                     |
-| U7            |     1 | USB-to-UART connector (32 QFN) FTDI FT232BQ                            |
-| Y1            |     1 | 6MHz crystal                                                           |
-| Y2            |     1 | 16MHz crystal oscillator (3.2mm x 2.5mm)                               |
-| Y3            |     1 | 19.2MHz, 3.3V CMOS oscillator (3.2mm x 2.5mm)                          |
-| -             |     7 | Shunts (JU1-JU7)                                                       |
-| -             |     1 | PCB: MAX97236 EVALUATION KIT                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U3 | 1 | 3.3V ultra-low-noise LDO linear regulator (5 SC70) Maxim MAX8510EXK33+ |
+| U4 | 1 | 2.5V ultra-low-noise LDO linear regulator (5 SC70) Maxim MAX8510EXK25+ |
+| U5 | 1 | Low-power LCD microcontroller (56 TQFN) Maxim MAXQ2000-RBX+ |
+| U6 | 1 | EEPROM (8 SO) Atmel AT93C46EN-SH-B |
+| U7 | 1 | USB-to-UART connector (32 QFN) FTDI FT232BQ |
+| Y1 | 1 | 6MHz crystal |
+| Y2 | 1 | 16MHz crystal oscillator (3.2mm x 2.5mm) |
+| Y3 | 1 | 19.2MHz, 3.3V CMOS oscillator (3.2mm x 2.5mm) |
+| - | 7 | Shunts (JU1-JU7) |
+| - | 1 | PCB: MAX97236 EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -107,13 +107,13 @@ Indicate that you are using the MAX97236 when contacting these component supplie
 
 ## MAX97236 EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX97236.EXE            | Application program                        |
-| CDM20600.EXE            | Installs the USB device driver             |
-| UNINSTALL.EXE           | Uninstalls the EV kit software             |
-| USB_Driver_Help_200.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX97236.EXE | Application program |
+| CDM20600.EXE | Installs the USB device driver |
+| UNINSTALL.EXE | Uninstalls the EV kit software |
+| USB_Driver_Help_200.PDF | USB driver installation help file |
 
 DirectDrive is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -179,30 +179,30 @@ The Status panel reports the state of each active bit in the three status regist
 
 ## Table 1. Command Buttons
 
-| BUTTON       | FUNCTIONALITY                                                                                                                                                        |
-|--------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Read All     | Reads all device registers and updates all tabs to reflect the state of the device registers.                                                                        |
-| Write All    | Writes all the hex values (0x??) shown on the Registers tab to the associated register of the IC.                                                                    |
-| Device Reset | Resets the device to its power-on-reset (POR) state.                                                                                                                 |
-| Connect      | Attempts to establish a connection to the EV kit by first establishing a connection with the EV kit's on- board microcontroller (MAXQ2000) and then with the device. |
-| Jack Reset   | Toggles the RESET bit of register 0x1D (Enable1). Press RESET twice to reset jack detection.                                                                         |
-| Power        | Toggles the SHDN bit of register 0x1D (Enable1). When enabled, the button's image turns blue.                                                                        |
+| BUTTON | FUNCTIONALITY |
+| - | - |
+| Read All | Reads all device registers and updates all tabs to reflect the state of the device registers. |
+| Write All | Writes all the hex values (0x??) shown on the Registers tab to the associated register of the IC. |
+| Device Reset | Resets the device to its power-on-reset (POR) state. |
+| Connect | Attempts to establish a connection to the EV kit by first establishing a connection with the EV kit's on- board microcontroller (MAXQ2000) and then with the device. |
+| Jack Reset | Toggles the RESET bit of register 0x1D (Enable1). Press RESET twice to reset jack detection. |
+| Power | Toggles the SHDN bit of register 0x1D (Enable1). When enabled, the button's image turns blue. |
 
 ## Table 2. Menu Items
 
-| MENU ITEMS                                          | DESCRIPTION                                                                   |
-|-----------------------------------------------------|-------------------------------------------------------------------------------|
-| File                                                |                                                                               |
+| MENU ITEMS | DESCRIPTION |
+| - | - |
+| File |  |
 | &#124; Save Configuration &#124; Load Configuration | Saves/loads a .97236 configuration file (see the Save/Load Settings section). |
-| &#124; Exit Options &#124; Auto                     | Closes the software.                                                          |
-| Connect                                             | Enables continuous device detection.                                          |
-| &#124; IRQ Auto Read Enable                         | Enables continuous reading of the IRQ pin.                                    |
-| &#124; Continuous Read Enable (Status1)             | Enables continuous reading of the Status1 register (0x00).                    |
-| &#124; Continuous Read Enable (All Registers)       | Enables continuous reading of all registers.                                  |
-| &#124; Read Interval                                | Sets the read interval when continuous reading is enabled.                    |
-| Help                                                |                                                                               |
-| &#124; Help File F1                                 | Instructions on where to find the latest EV kit data sheet.                   |
-| &#124; About                                        | Software information.                                                         |
+| &#124; Exit Options &#124; Auto | Closes the software. |
+| Connect | Enables continuous device detection. |
+| &#124; IRQ Auto Read Enable | Enables continuous reading of the IRQ pin. |
+| &#124; Continuous Read Enable (Status1) | Enables continuous reading of the Status1 register (0x00). |
+| &#124; Continuous Read Enable (All Registers) | Enables continuous reading of all registers. |
+| &#124; Read Interval | Sets the read interval when continuous reading is enabled. |
+| Help |  |
+| &#124; Help File F1 | Instructions on where to find the latest EV kit data sheet. |
+| &#124; About | Software information. |
 
 ## Controls Tab
 
@@ -260,20 +260,20 @@ The Jack  Detect subtab  sheet  (Figure  4)  is  used to  configure Ramp  Slew  
 
 ## Table 3. Audio Controls
 
-| CONTROL                                 | DESCRIPTION                                                                                                        |
-|-----------------------------------------|--------------------------------------------------------------------------------------------------------------------|
-| Left/Right Channel edit boxes/sliders   | Adjusts the left/right output-volume level from -60dB to 6dB (refer to the MAX97236 IC data sheet for step sizes). |
-| Mute checkbox                           | Mutes the left/right channel.                                                                                      |
-| Tracking Enable (Left = Right) checkbox | Disables the right-channel controls. The right-channel volume tracks the left-channel volume.                      |
-| Left/Right Headphone Amp checkboxes     | Enables the left- and right-channel output.                                                                        |
-| Volume Slewing checkbox                 | Enables volume slewing.                                                                                            |
-| Zero-Crossing Detection checkbox        | Enables zero-crossing detection.                                                                                   |
-| Class H Threshold Select drop-down list | Sets the switching threshold of the Class H amplifier.                                                             |
+| CONTROL | DESCRIPTION |
+| - | - |
+| Left/Right Channel edit boxes/sliders | Adjusts the left/right output-volume level from -60dB to 6dB (refer to the MAX97236 IC data sheet for step sizes). |
+| Mute checkbox | Mutes the left/right channel. |
+| Tracking Enable (Left = Right) checkbox | Disables the right-channel controls. The right-channel volume tracks the left-channel volume. |
+| Left/Right Headphone Amp checkboxes | Enables the left- and right-channel output. |
+| Volume Slewing checkbox | Enables volume slewing. |
+| Zero-Crossing Detection checkbox | Enables zero-crossing detection. |
+| Class H Threshold Select drop-down list | Sets the switching threshold of the Class H amplifier. |
 
 ## Table 4. Keyscan Controls
 
-| CONTROL                                                                                                                                                                                                                                                   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| CONTROL | DESCRIPTION |
+| - | - |
 | Clock Divider edit boxes (EXTCLK) edit box (16-bit) edit box (8-bit) edit box Configure button Keyscan Debounce edit boxes Keyscan Delay edit boxes Passive Multi-Button Headset Read button KEY STATUS label Keyscan ADC enable checkbox KEY EVENT label | Input one of the three settings and the software calculates the other two values. EXTCLK = 1MHz to 26MHz. N = EXTCLK/2kHz. N = EXTCLK/200kHz. Press to write the 16-bit and 8-bit values to their respective registers. Sets the debounce time from 1ms (0x00) to 256ms (0xFF) in 1ms increments. Sets the delay time from 4ms (0x00) to 1024ms (0xFF) in 4ms increments. Reads the Keyscan Data register (0x17) and displays the result in the Data Word Received edit box. Turns red when bit 2 (KEY) of the Status2 register is set. Turns black when bit 2 (KEY) of the Status2 register is cleared. Enables/disables keyscan ADC. 'PRESS' is displayed below this label when bit 7 (PRESS) of register 0x17 is set. 'RELEASE' is displayed below this label when bit 7 (PRESS) of register 0x17 is cleared. |
 
 <!-- image -->
@@ -304,9 +304,9 @@ The Advanced  User  Interface window  (Figure  6)  can also be used to communica
 
 ## Table 5. GPIO Functionality
 
-| MAXQ2000 GPIO   | NET NAME   | I/O   | FUNCTIONALITY                         |
-|-----------------|------------|-------|---------------------------------------|
-| K1              | IRQ        | Input | Used to monitor the device's IRQ pin. |
+| MAXQ2000 GPIO | NET NAME | I/O | FUNCTIONALITY |
+| - | - | - | - |
+| K1 | IRQ | Input | Used to monitor the device's IRQ pin. |
 
 <!-- image -->
 
@@ -418,21 +418,21 @@ The EV kit includes an on-board MAXQ2000 microcontroller  (U5),  which  provides
 
 ## Table 6. Jumper Function (JU1 and JU2)
 
-| SHUNT POSITION   | VDD (JU1)                                                         | MICVDD (JU2)                                                      |
-|------------------|-------------------------------------------------------------------|-------------------------------------------------------------------|
-| Installed*       | 1.8V                                                              | 3.3V                                                              |
-| Not installed    | Connect an external supply across the respective PCB pad and GND. | Connect an external supply across the respective PCB pad and GND. |
+| SHUNT POSITION | VDD (JU1) | MICVDD (JU2) |
+| - | - | - |
+| Installed* | 1.8V | 3.3V |
+| Not installed | Connect an external supply across the respective PCB pad and GND. | Connect an external supply across the respective PCB pad and GND. |
 
 *Default position.
 
 ## Table 7. Jumper Function (JU6 and JU7)
 
-| SHUNT POSITION   | SHUNT POSITION   | DEVICE'S EXTCLK INPUT                                                   |
-|------------------|------------------|-------------------------------------------------------------------------|
-| JU6              | JU7              | DEVICE'S EXTCLK INPUT                                                   |
-| Installed        | Installed        | 19.2MHz*                                                                |
-| Installed        | Not installed    | Connect an external clock (1MHz to 26MHz) to the J4 BNC jack connector. |
-| Not installed    | X                |                                                                         |
+| SHUNT POSITION | SHUNT POSITION | DEVICE'S EXTCLK INPUT |
+| - | - | - |
+| JU6 | JU7 | DEVICE'S EXTCLK INPUT |
+| Installed | Installed | 19.2MHz* |
+| Installed | Not installed | Connect an external clock (1MHz to 26MHz) to the J4 BNC jack connector. |
+| Not installed | X |  |
 
 * Default position.
 
@@ -440,16 +440,16 @@ X = Don't care.
 
 ## Table 8. Audio Input (J2, J3)
 
-| AUDIO INPUT   | DEVICE PIN   | DESCRIPTION                          |
-|---------------|--------------|--------------------------------------|
-| J2            | INL          | Single-ended left-line input (IN_L)  |
-| J3            | INR          | Single-ended right-line input (IN_R) |
+| AUDIO INPUT | DEVICE PIN | DESCRIPTION |
+| - | - | - |
+| J2 | INL | Single-ended left-line input (IN_L) |
+| J3 | INR | Single-ended right-line input (IN_R) |
 
 ## Table 9. Audio Output (J1)
 
-| AUDIO OUTPUT   | DEVICE PINS               | DESCRIPTION                   |
-|----------------|---------------------------|-------------------------------|
-| J1             | RING1, RING2, SLEEVE, TIP | Single-ended headphone output |
+| AUDIO OUTPUT | DEVICE PINS | DESCRIPTION |
+| - | - | - |
+| J1 | RING1, RING2, SLEEVE, TIP | Single-ended headphone output |
 
 14
 
@@ -521,8 +521,8 @@ Figure 15. MAX97236 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX97236EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -531,8 +531,8 @@ Figure 15. MAX97236 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

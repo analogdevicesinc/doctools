@@ -5,13 +5,13 @@ The MAX9205 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 The EV kit requires a single 3.3V supply and a reference clock input with a range of 16MHz to 40MHz to operate. The 10-bit parallel input data is connected to a 24-pin header and the output data is sampled at a separate 24-pin header. The EV kit circuit can be modified to  isolate  and  evaluate  the  MAX9205 and MAX9206 independently. The MAX9205 and MAX9206 serializer/deserializer pair can be replaced with the MAX9207 and MAX9208 serializer/deserializer pair that operates at  a  higher maximum data-transfer speed of 600Mbps with a clock input frequency of 40MHz to 60MHz.
 
-| DESIGNATION                |   QTY | DESCRIPTION                                                                                 |
-|----------------------------|-------|---------------------------------------------------------------------------------------------|
-| C1-C4                      |     4 | 10µF ± 20%, 10V tantalum capacitors (B) AVX TAJB106M010 or Kemet T494B106K010AS             |
-| C5-C11, C40                |     7 | 0.001µF ± 5%, 50V ceramic capacitors (0603) TDK C1608X7R1H102KT or Murata GRM39X7R102J050AD |
-| C12-C18, C21-C25, C39, C41 |    14 | 0.1µF ± 10%, 16V ceramic capacitors (0603) TDK C1608X7R1C104KT or Murata GRM39X7R104K016AD  |
-| C19, C20                   |     2 | 5.0pF, 50V COG ceramic capacitors (0603) TDK C1608COG1H050CT Murata GRM39COG050B050AD       |
-| C26                        |     1 | 2.2µF ± 20%, 10V tantalum capacitor (A) AVX TAJA225M010R                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 10µF ± 20%, 10V tantalum capacitors (B) AVX TAJB106M010 or Kemet T494B106K010AS |
+| C5-C11, C40 | 7 | 0.001µF ± 5%, 50V ceramic capacitors (0603) TDK C1608X7R1H102KT or Murata GRM39X7R102J050AD |
+| C12-C18, C21-C25, C39, C41 | 14 | 0.1µF ± 10%, 16V ceramic capacitors (0603) TDK C1608X7R1C104KT or Murata GRM39X7R104K016AD |
+| C19, C20 | 2 | 5.0pF, 50V COG ceramic capacitors (0603) TDK C1608COG1H050CT Murata GRM39COG050B050AD |
+| C26 | 1 | 2.2µF ± 20%, 10V tantalum capacitor (A) AVX TAJA225M010R |
 
 - ♦ 3.3V Single Supply
 - ♦ 10-Bit Parallel LVCMOS/LVTTL Interface
@@ -23,25 +23,25 @@ The EV kit requires a single 3.3V supply and a reference clock input with a rang
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX9205EVKIT | 0°C to +70°C | 28 SSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX9205EVKIT | 0°C to +70°C | 28 SSOP |
 
 ## Component List
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                                             |
-|---------------------------|-------|-----------------------------------------------------------------------------------------|
-| C27-C38                   |    12 | 10pF, 50V COG ceramic capacitors (0603) TDK C1608COG1H100DT or Murata GRM39COG100D050AD |
-| J1, J2                    |     2 | 2 x 12-pin headers                                                                      |
-| JU1, JU3-JU7              |     6 | 3-pin headers                                                                           |
-| JU2, JU9, JU10, JU12-JU27 |    19 | 2-pin headers                                                                           |
-| R1-R10, R97               |    11 | 10k Ω ± 5% resistors (0603)                                                             |
-| R11-R20, R79-R89, R91-R95 |     0 | Not installed, resistor (0603)                                                          |
-| R21-R39, R96              |    20 | 49.9 Ω ± 1% resistors (0603)                                                            |
-| R40                       |     1 | 100 Ω ± 1% resistor (0603)                                                              |
-| R41-R50, R75              |     0 | Not installed, resistor (0805)                                                          |
-| R51, R52                  |     0 | Not installed, resistor (1206)                                                          |
-| R53-R74, R77, R78         |    24 | 499 Ω ± 1% resistors (0603)                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C27-C38 | 12 | 10pF, 50V COG ceramic capacitors (0603) TDK C1608COG1H100DT or Murata GRM39COG100D050AD |
+| J1, J2 | 2 | 2 x 12-pin headers |
+| JU1, JU3-JU7 | 6 | 3-pin headers |
+| JU2, JU9, JU10, JU12-JU27 | 19 | 2-pin headers |
+| R1-R10, R97 | 11 | 10k Ω ± 5% resistors (0603) |
+| R11-R20, R79-R89, R91-R95 | 0 | Not installed, resistor (0603) |
+| R21-R39, R96 | 20 | 49.9 Ω ± 1% resistors (0603) |
+| R40 | 1 | 100 Ω ± 1% resistor (0603) |
+| R41-R50, R75 | 0 | Not installed, resistor (0805) |
+| R51, R52 | 0 | Not installed, resistor (1206) |
+| R53-R74, R77, R78 | 24 | 499 Ω ± 1% resistors (0603) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -57,17 +57,17 @@ Features
 
 ## Component List (cont'd)
 
-| DESIGNATION                       |   QTY | DESCRIPTION                                                                         |
-|-----------------------------------|-------|-------------------------------------------------------------------------------------|
-| SYNC2, PWRDN1 , DEN, PWRDN2 , REN |     0 | Not installed, SMA PC-mount edge connector                                          |
-| TCLK, REFCLK, INA, INB            |     4 | SMA PC-mount edge connectors                                                        |
-| U1                                |     1 | MAX9205EAI (28-pin SSOP)                                                            |
-| U2                                |     1 | MAX9206EAI (28-pin SSOP)                                                            |
-| U3                                |     1 | Buffer/driver three-state output (48-pin TSSOP) Texas Instruments SN74ALVTH16244DGG |
-| None                              |     6 | Shunts (JU1, JU3-JU7)                                                               |
-| None                              |     1 | MAX9205 PC board                                                                    |
-| None                              |     1 | MAX9205 data sheet                                                                  |
-| None                              |     1 | MAX9205 EV kit data sheet                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| SYNC2, PWRDN1 , DEN, PWRDN2 , REN | 0 | Not installed, SMA PC-mount edge connector |
+| TCLK, REFCLK, INA, INB | 4 | SMA PC-mount edge connectors |
+| U1 | 1 | MAX9205EAI (28-pin SSOP) |
+| U2 | 1 | MAX9206EAI (28-pin SSOP) |
+| U3 | 1 | Buffer/driver three-state output (48-pin TSSOP) Texas Instruments SN74ALVTH16244DGG |
+| None | 6 | Shunts (JU1, JU3-JU7) |
+| None | 1 | MAX9205 PC board |
+| None | 1 | MAX9205 data sheet |
+| None | 1 | MAX9205 EV kit data sheet |
 
 ## Quick Start
 
@@ -91,12 +91,12 @@ The MAX9205 EV kit is a fully assembled and tested surface-mount board. Follow t
 
 ## Part Selection Table
 
-| PART       | TYPE         | REF CLOCK RANGE (MHz)   |   SERIAL DATA TRANSFER RATE (Mbps) (max) |
-|------------|--------------|-------------------------|------------------------------------------|
-| MAX9205EAI | Serializer   | 16 to 40                |                                      400 |
-| MAX9206EAI | Deserializer | 16 to 40                |                                      400 |
-| MAX9207EAI | Serializer   | 40 to 60                |                                      600 |
-| MAX9208EAI | Deserializer | 40 to 60                |                                      600 |
+| PART | TYPE | REF CLOCK RANGE (MHz) | SERIAL DATA TRANSFER RATE (Mbps) (max) |
+| - | - | - | - |
+| MAX9205EAI | Serializer | 16 to 40 | 400 |
+| MAX9206EAI | Deserializer | 16 to 40 | 400 |
+| MAX9207EAI | Serializer | 40 to 60 | 600 |
+| MAX9208EAI | Deserializer | 40 to 60 | 600 |
 
 16MHz to 40MHz. Use LVCMOS/LVTTL levels. Note that  the  TCLK  SMA connector is terminated with a 50 Ω resistor.  Synchronize the pulse generator with the data generator.
 
@@ -141,10 +141,10 @@ The MAX9205 EV kit accepts 10-bit parallel data at LVCMOS/LVTTL levels (high-lev
 
 ## Table 1. Clock Signal Monitoring Points
 
-| HEADER   | SIGNAL                      | CONNECTOR                 |
-|----------|-----------------------------|---------------------------|
-| JU14     | Clock input to serializer   | Differential signal probe |
-| JU15     | Clock input to deserializer | Differential signal probe |
+| HEADER | SIGNAL | CONNECTOR |
+| - | - | - |
+| JU14 | Clock input to serializer | Differential signal probe |
+| JU15 | Clock input to deserializer | Differential signal probe |
 
 VCC and low-level input from 0.8V to GND). The 10-bit pattern can be supplied to the EV kit by connecting a data generator to the 24-pin header J1 or by pulling selected J1 bit pins to a low LVCMOS/LVTTL state. All the bit  pins  on  J1  are  pulled  high  (VCC1)  with  10k Ω pullup resistors installed on the 10 input signal lines. See Table 2 for input bit locations on the 24-pin header J1.  If  the  serializer  circuit  is  operated  independently, either the parallel input can be serialized or a sync pin can be driven high to generate sync patterns. If the deserializer is  operated independently, a 12-bit serial pattern (10 data bits plus 2 frame bits) must be supplied to the deserializer circuit. Refer to the Initialization section in the MAX9206/MAX9208 data sheet for details on the deserializer's input requirements. See the Serializer/Deserializer Circuits section for further discussion of independent evaluation.
 
@@ -166,27 +166,27 @@ The MAX9205 EV kit board contains a 10-bit parallel serializer  (MAX9205)/deseri
 
 ## Table 2. Input/Output Bit Location
 
-| SIGNAL    | BIT 0   | BIT 1   | BIT 2   | BIT 3   | BIT 4   | BIT 5   | BIT 6   | BIT 7   | BIT 8   | BIT 9   |
-|-----------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|
-| Input/J1  | J1-4    | J1-6    | J1-8    | J1-10   | J1-12   | J1-14   | J1-16   | J1-18   | J1-20   | J1-22   |
-| Output/J2 | J2-1    | J2-3    | J2-5    | J2-7    | J2-9    | J2-11   | J2-13   | J2-15   | J2-17   | J2-19   |
+| SIGNAL | BIT 0 | BIT 1 | BIT 2 | BIT 3 | BIT 4 | BIT 5 | BIT 6 | BIT 7 | BIT 8 | BIT 9 |
+| - | - | - | - | - | - | - | - | - | - | - |
+| Input/J1 | J1-4 | J1-6 | J1-8 | J1-10 | J1-12 | J1-14 | J1-16 | J1-18 | J1-20 | J1-22 |
+| Output/J2 | J2-1 | J2-3 | J2-5 | J2-7 | J2-9 | J2-11 | J2-13 | J2-15 | J2-17 | J2-19 |
 
 Table 3. Individual Parallel Outputs
 
-| HEADER   | BIT/SIGNAL   |
-|----------|--------------|
-| JU16     | 0            |
-| JU17     | 1            |
-| JU18     | 2            |
-| JU19     | 3            |
-| JU20*    | 4            |
-| JU21*    | 5            |
-| JU22*    | 6            |
-| JU23     | 7            |
-| JU24     | 8            |
-| JU25     | 9            |
-| JU26*    | LOCK         |
-| JU27*    | RCLK         |
+| HEADER | BIT/SIGNAL |
+| - | - |
+| JU16 | 0 |
+| JU17 | 1 |
+| JU18 | 2 |
+| JU19 | 3 |
+| JU20* | 4 |
+| JU21* | 5 |
+| JU22* | 6 |
+| JU23 | 7 |
+| JU24 | 8 |
+| JU25 | 9 |
+| JU26* | LOCK |
+| JU27* | RCLK |
 
 vide the circuit into two circuits, cut open the PC board trace shorting the resistor pads at R41-R45, R49, R50, R75, remove resistor R39, and install a shorting resistor on R48.
 
@@ -199,12 +199,12 @@ The serializer's BLVDS output signal is a 12-bit serial pattern that consists of
 
 ## Table 4. LVDS Signals and Connections
 
-| SIGNAL                  | NONINVERTING SIGNAL          | INVERTING SIGNAL             | CONNECTOR                                         |
-|-------------------------|------------------------------|------------------------------|---------------------------------------------------|
-| Serializer (U1) Output  | PC board via 1A              | PC board via 1B              | Plated through holes for twisted- pair (TP) cable |
-| Serializer (U1) Output  | Header JU9                   | Header JU10                  | Differential signal probe                         |
-| Deserializer (U2) Input | PC board via 2A (user input) | PC board via 2B (user input) | Plated through holes for TP cable                 |
-| Deserializer (U2) Input | Header JU12                  | Header JU13                  | Differential signal probe                         |
+| SIGNAL | NONINVERTING SIGNAL | INVERTING SIGNAL | CONNECTOR |
+| - | - | - | - |
+| Serializer (U1) Output | PC board via 1A | PC board via 1B | Plated through holes for twisted- pair (TP) cable |
+| Serializer (U1) Output | Header JU9 | Header JU10 | Differential signal probe |
+| Deserializer (U2) Input | PC board via 2A (user input) | PC board via 2B (user input) | Plated through holes for TP cable |
+| Deserializer (U2) Input | Header JU12 | Header JU13 | Differential signal probe |
 
 and 1B (inverting signal). Terminate the twisted pair at the far  end  with  a  100 Ω resistor  for  a  total  50 Ω load. See Table 4 for locations and connector type for the LVDS serial signal output.
 
@@ -221,32 +221,32 @@ The 12-bit BLVDS pattern can be supplied to the deserializer  circuit  in  two  
 
 Table 5. Jumper Settings
 
-| JUMPER   | SHUNT STATUS   | PIN CONNECTION    | EV KIT OPERATION                                                 |
-|----------|----------------|-------------------|------------------------------------------------------------------|
-| JU1      | 1 and 2        | TCLK_R/ F to VCC1 | Serializer data loads on TCLK rising edge                        |
-| JU1      | 2 and 3        | TCLK_R/ F to GND1 | Serializer data loads on TCLK falling edge                       |
-| JU2      | Installed      | None              | Common-mode voltage for serializer high-Z delay test             |
-| JU2      | Open           | None              | V OS (offset-voltage probe point)                                |
-| JU3      | 1 and 2        | DEN to VCC1       | Serial data output enabled                                       |
-| JU3      | 2 and 3        | DEN to GND1       | Serial data output in high-Z                                     |
-| JU4      | 1 and 2        | PWRDN to VCC1     | Serializer in normal operation                                   |
-| JU4      | 2 and 3        | PWRDN to GND1     | Serializer in sleep mode, outputs in high-Z                      |
-| JU5      | 1 and 2        | REN to VCC2       | Deserializer parallel outputs enabled                            |
-| JU5      | 2 and 3        | REN to GND2       | Deserializer ROUT0-ROUT9 and RCLK pins in high-Z, LOCK is active |
-| JU6      | 1 and 2        | PWRDN to VCC2     | Deserializer in normal operation                                 |
-| JU6      | 2 and 3        | PWRDN to GND2     | Deserializer outputs (all) in high-Z                             |
-| JU7      | 1 and 2        | RCLK_R/ F to VCC2 | Deserializer output data on RCLK rising edge                     |
-| JU7      | 2 and 3        | RCLK_R/ F to GND2 | Deserializer output data on RCLK falling edge                    |
+| JUMPER | SHUNT STATUS | PIN CONNECTION | EV KIT OPERATION |
+| - | - | - | - |
+| JU1 | 1 and 2 | TCLK_R/ F to VCC1 | Serializer data loads on TCLK rising edge |
+| JU1 | 2 and 3 | TCLK_R/ F to GND1 | Serializer data loads on TCLK falling edge |
+| JU2 | Installed | None | Common-mode voltage for serializer high-Z delay test |
+| JU2 | Open | None | V OS (offset-voltage probe point) |
+| JU3 | 1 and 2 | DEN to VCC1 | Serial data output enabled |
+| JU3 | 2 and 3 | DEN to GND1 | Serial data output in high-Z |
+| JU4 | 1 and 2 | PWRDN to VCC1 | Serializer in normal operation |
+| JU4 | 2 and 3 | PWRDN to GND1 | Serializer in sleep mode, outputs in high-Z |
+| JU5 | 1 and 2 | REN to VCC2 | Deserializer parallel outputs enabled |
+| JU5 | 2 and 3 | REN to GND2 | Deserializer ROUT0-ROUT9 and RCLK pins in high-Z, LOCK is active |
+| JU6 | 1 and 2 | PWRDN to VCC2 | Deserializer in normal operation |
+| JU6 | 2 and 3 | PWRDN to GND2 | Deserializer outputs (all) in high-Z |
+| JU7 | 1 and 2 | RCLK_R/ F to VCC2 | Deserializer output data on RCLK rising edge |
+| JU7 | 2 and 3 | RCLK_R/ F to GND2 | Deserializer output data on RCLK falling edge |
 
 ## Component Suppliers
 
-| SUPPLIER         | PHONE        | FAX          | WEBSITE               |
-|------------------|--------------|--------------|-----------------------|
-| AVX              | 843-448-9411 | 843-448-1943 | www.avxcorp.com       |
-| Kemet            | 864-963-6300 | 864-963-6322 | www.kemet.com         |
-| Murata           | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| TDK              | 847-803-6100 | 847-390-6296 | www.component.tdk.com |
-| TexasInstruments | 972-644-5580 | 214-480-7800 | www.ti.com            |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-448-9411 | 843-448-1943 | www.avxcorp.com |
+| Kemet | 864-963-6300 | 864-963-6322 | www.kemet.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| TDK | 847-803-6100 | 847-390-6296 | www.component.tdk.com |
+| TexasInstruments | 972-644-5580 | 214-480-7800 | www.ti.com |
 
 Note: Please indicate that you are using the MAX9205 when contacting these component suppliers.
 

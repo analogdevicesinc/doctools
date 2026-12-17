@@ -5,27 +5,27 @@ The MAX3822 evaluation kit (EV kit) is a fully assembled demonstration board tha
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                        |
-|--------------------|-------|----------------------------------------------------|
-| C1-C16, 21, 25, 28 |    19 | 0.1µF ± 10% 10V ceramic capacitors                 |
-| C17-C20            |     4 | 0.033µF ± 10% 10V ceramic capacitors               |
-| C26                |     1 | 33µF tantalum capacitor                            |
-| C27                |     1 | 2.2µF ± 10% 10V ceramic capacitor                  |
-| J1-J8, J10-J17     |    16 | SMA connectors (edge mount) EFJohnson 142-0701-801 |
-| J9, J18-J22        |     6 | 3-pin headers (0.1in centers)                      |
-| J23, J24           |     2 | Shunts                                             |
-| J23, J24           |     2 | 2-pin headers (0.1in centers)                      |
-| L1, L2             |     2 | 56nH SMD inductors                                 |
-| LED1-LED5          |     5 | Red T1 packages                                    |
-| R1-R5              |     5 | 150 Ω ± 1% resistors                               |
-| R6                 |     1 | 100 Ω ± 1% resistor                                |
-| R7                 |     1 | 1k Ω potentiometer                                 |
-| R8                 |     1 | 200 Ω potentiometer                                |
-| U1                 |     1 | MAX3822ECM 48-pin TQFP                             |
-| VCC, GND           |     2 | Test points                                        |
-| None               |     1 | MAX3822 evaluation circuit board, Rev C            |
-| None               |     1 | MAX3822 data sheet                                 |
-| None               |     1 | MAX3822 EV kit data sheet                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C16, 21, 25, 28 | 19 | 0.1µF ± 10% 10V ceramic capacitors |
+| C17-C20 | 4 | 0.033µF ± 10% 10V ceramic capacitors |
+| C26 | 1 | 33µF tantalum capacitor |
+| C27 | 1 | 2.2µF ± 10% 10V ceramic capacitor |
+| J1-J8, J10-J17 | 16 | SMA connectors (edge mount) EFJohnson 142-0701-801 |
+| J9, J18-J22 | 6 | 3-pin headers (0.1in centers) |
+| J23, J24 | 2 | Shunts |
+| J23, J24 | 2 | 2-pin headers (0.1in centers) |
+| L1, L2 | 2 | 56nH SMD inductors |
+| LED1-LED5 | 5 | Red T1 packages |
+| R1-R5 | 5 | 150 Ω ± 1% resistors |
+| R6 | 1 | 100 Ω ± 1% resistor |
+| R7 | 1 | 1k Ω potentiometer |
+| R8 | 1 | 200 Ω potentiometer |
+| U1 | 1 | MAX3822ECM 48-pin TQFP |
+| VCC, GND | 2 | Test points |
+| None | 1 | MAX3822 evaluation circuit board, Rev C |
+| None | 1 | MAX3822 data sheet |
+| None | 1 | MAX3822 EV kit data sheet |
 
 <!-- image -->
 
@@ -38,16 +38,16 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX3822EVKIT | 0°C to +85°C  | 48 TQFP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3822EVKIT | 0°C to +85°C | 48 TQFP |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Sprague    | 207-324-4140 | 603-224-1430 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Sprague | 207-324-4140 | 603-224-1430 |
 
 Note: Please indicate that you are using the MAX3822 EV kit when contacting these component suppliers.
 
@@ -81,12 +81,12 @@ Program the MAX3822's operational mode with J9. Single-,  dual-,  and  quad-chan
 
 Table 1. Jumpers, Test Points, and Indicators
 
-| NAME   | TYPE         | FUNCTION                                                                                                                                                                            |
-|--------|--------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J9     | 3-pin header | Channel-Select Input. Leave all pins open to enable channel 1. Short pins 1 and 2 to activate channels 1 and 2. Short pins 2 and 3 to enable all four channels.                     |
-| J18    | 3-pin header | Connects LOP LED Indicator to the LOP Output of Channel 1. Shunting pins on the LED side causes the LOP output to be connected to the LED and removing the shunt opens the LOP LED. |
-| J19    | 3-pin header | Connects LOP LED Indicator to the LOP Output of Channel 2. Shunting pins on the LED side causes the LOP output to be connected to the LED and removing the shunt opens the LOP LED. |
-| J20    | 3-pin header | Connects LOP LED Indicator to the LOP Output of Channel 3. Shunting pins on the LED side causes the LOP output to be connected to the LED and removing the shunt opens the LOP LED. |
+| NAME | TYPE | FUNCTION |
+| - | - | - |
+| J9 | 3-pin header | Channel-Select Input. Leave all pins open to enable channel 1. Short pins 1 and 2 to activate channels 1 and 2. Short pins 2 and 3 to enable all four channels. |
+| J18 | 3-pin header | Connects LOP LED Indicator to the LOP Output of Channel 1. Shunting pins on the LED side causes the LOP output to be connected to the LED and removing the shunt opens the LOP LED. |
+| J19 | 3-pin header | Connects LOP LED Indicator to the LOP Output of Channel 2. Shunting pins on the LED side causes the LOP output to be connected to the LED and removing the shunt opens the LOP LED. |
+| J20 | 3-pin header | Connects LOP LED Indicator to the LOP Output of Channel 3. Shunting pins on the LED side causes the LOP output to be connected to the LED and removing the shunt opens the LOP LED. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -104,21 +104,21 @@ The MAX3822 quad limiting amplifier is a high-gain, high-frequency device whose 
 
 Table 1. Jumpers, Test Points, and Indicators (continued)
 
-| NAME     | TYPE          | FUNCTION                                                                                                                                                                                                         |
-|----------|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J21      | 3-pin header  | Connects LOP LED Indicator to the LOP Output of Channel 4. Shunting pins on the LED side causes the LOP output to be connected to the LED and removing the shunt opens the LOP LED.                              |
-| J22      | 3-pin header  | Connects the General LOP LED Indicator to the General LOP Output of Quad Limiting Amplifier. Shunting on the LED side causes the LOP output to be connected to the LED and removing the shunt opens the LOP LED. |
-| J23      | 2-pin header  | Jumper from Power Supply to the Device V CC                                                                                                                                                                      |
-| J24      | 2-pin header  | Jumper from Power Supply to the LEDs                                                                                                                                                                             |
-| LED1     | LED           | LOP Indicator for Channel 1. Lights when limiting amplifier 1 is in the LOP state.                                                                                                                               |
-| LED2     | LED           | LOP Indicator for Channel 2. Lights when limiting amplifier 2 is in the LOP state.                                                                                                                               |
-| LED3     | LED           | LOP Indicator for Channel 3. Lights when limiting amplifier 3 is in the LOP state.                                                                                                                               |
-| LED4     | LED           | LOP Indicator for Channel 4. Lights when limiting amplifier 4 is in the LOP state.                                                                                                                               |
-| LOP LED5 | LED           | General LOP Indicator. Lights when any of the four limiting amplifiers is in the LOP state.                                                                                                                      |
-| VCC      | Test point    | Power-Supply Connection                                                                                                                                                                                          |
-| GND      | Test point    | Ground Connection                                                                                                                                                                                                |
-| R7       | Potentiometer | Coarse Power-Detection Threshold Adjustment                                                                                                                                                                      |
-| R8       | Potentiometer | Fine Power-Detection Threshold Adjustment                                                                                                                                                                        |
+| NAME | TYPE | FUNCTION |
+| - | - | - |
+| J21 | 3-pin header | Connects LOP LED Indicator to the LOP Output of Channel 4. Shunting pins on the LED side causes the LOP output to be connected to the LED and removing the shunt opens the LOP LED. |
+| J22 | 3-pin header | Connects the General LOP LED Indicator to the General LOP Output of Quad Limiting Amplifier. Shunting on the LED side causes the LOP output to be connected to the LED and removing the shunt opens the LOP LED. |
+| J23 | 2-pin header | Jumper from Power Supply to the Device V CC |
+| J24 | 2-pin header | Jumper from Power Supply to the LEDs |
+| LED1 | LED | LOP Indicator for Channel 1. Lights when limiting amplifier 1 is in the LOP state. |
+| LED2 | LED | LOP Indicator for Channel 2. Lights when limiting amplifier 2 is in the LOP state. |
+| LED3 | LED | LOP Indicator for Channel 3. Lights when limiting amplifier 3 is in the LOP state. |
+| LED4 | LED | LOP Indicator for Channel 4. Lights when limiting amplifier 4 is in the LOP state. |
+| LOP LED5 | LED | General LOP Indicator. Lights when any of the four limiting amplifiers is in the LOP state. |
+| VCC | Test point | Power-Supply Connection |
+| GND | Test point | Ground Connection |
+| R7 | Potentiometer | Coarse Power-Detection Threshold Adjustment |
+| R8 | Potentiometer | Fine Power-Detection Threshold Adjustment |
 
 <!-- image -->
 

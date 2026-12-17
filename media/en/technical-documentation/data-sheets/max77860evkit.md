@@ -9,17 +9,17 @@ The MAX77860 EV system includes the integrated circuit (IC) evaluation board wit
 
 ## MAX77860 EV System Files
 
-| FILE                      | DESCRIPTION                 |
-|---------------------------|-----------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX77860GUISetupx.x.x.exe | Installs EV kit files on PC |
 
 ## MAX77860 EV System Component List
 
-| PART                             |   QTY | DESCRIPTION              |
-|----------------------------------|-------|--------------------------|
-| MAX77860EVKIT                    |     1 | MAX77860 evaluation kit  |
-| MAXIM MINIQUSB                   |     1 | MINIQUSB interface board |
-| USB HIGH-SPEED A-TO-B CABLES 6FT |     1 | MINIQUSB cable           |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX77860EVKIT | 1 | MAX77860 evaluation kit |
+| MAXIM MINIQUSB | 1 | MINIQUSB interface board |
+| USB HIGH-SPEED A-TO-B CABLES 6FT | 1 | MINIQUSB cable |
 
 Windows is a registered is a registered trademark and service mark of Microsoft Corporation.
 
@@ -155,20 +155,20 @@ Figure 5. Charger Register Write Access
 
 ## Jumper Settings
 
-| JUMPER NO.   | PCB SILKSCREEN   | DEFAULT POSITION   | FUNCTION                                                                                        |
-|--------------|------------------|--------------------|-------------------------------------------------------------------------------------------------|
-| J3           | SLAVE            | 2-3                | 1-2: Connect to slave charger 2-3: Slave charger not present                                    |
-| J4           | FLED1            | Open               | Reserved, leave open                                                                            |
-| J5           | FLED2            | Open               | Reserved, leave open                                                                            |
-| J6           | THM              | 1-2                | 1-2: Connect THM to potentiometer 2-3: Connect THM to thermistor                                |
-| J7           | VIO              | 1-2                | 1-2: Connect VIO to VSYS 2-3: Connect VIO to external I 2 C pullup                              |
-| J8           | DETBATB          | 2-3                | 1-2: Connect DETBATB to VIO 2-3: Connect DETBATB to GND                                         |
-| J9, J17      | GND              | Open               | Open: Disable SYS to input of U4 (Type-C block) Close: Enable SYS to input of U4 (Type-C block) |
-| J10          | THMB             | Close              | Open: Disconnect THMB from potentiometer Close: Connect THMB to potentiometer                   |
-| J11          | ONKEY            | 2-3                | 1-2: Disable ONKEY control of button SW-ONKEY 2-3: Enable ONKEY control of button SW-ONKEY      |
-| J12          | CC1              | Open               | Open: Disable on-board Type-C emulation setting Close: Enable on-board Type-C emulation setting |
-| J13          | CC2              | Open               | Open: Disable on-board Type C emulation setting Close: Enable on-board Type C emulation setting |
-| J15          | VBUSDET          | Open               | Open: Disconnect CHGIN and VBUSDET Close: Connect CHGIN and VBUSDET                             |
+| JUMPER NO. | PCB SILKSCREEN | DEFAULT POSITION | FUNCTION |
+| - | - | - | - |
+| J3 | SLAVE | 2-3 | 1-2: Connect to slave charger 2-3: Slave charger not present |
+| J4 | FLED1 | Open | Reserved, leave open |
+| J5 | FLED2 | Open | Reserved, leave open |
+| J6 | THM | 1-2 | 1-2: Connect THM to potentiometer 2-3: Connect THM to thermistor |
+| J7 | VIO | 1-2 | 1-2: Connect VIO to VSYS 2-3: Connect VIO to external I 2 C pullup |
+| J8 | DETBATB | 2-3 | 1-2: Connect DETBATB to VIO 2-3: Connect DETBATB to GND |
+| J9, J17 | GND | Open | Open: Disable SYS to input of U4 (Type-C block) Close: Enable SYS to input of U4 (Type-C block) |
+| J10 | THMB | Close | Open: Disconnect THMB from potentiometer Close: Connect THMB to potentiometer |
+| J11 | ONKEY | 2-3 | 1-2: Disable ONKEY control of button SW-ONKEY 2-3: Enable ONKEY control of button SW-ONKEY |
+| J12 | CC1 | Open | Open: Disable on-board Type-C emulation setting Close: Enable on-board Type-C emulation setting |
+| J13 | CC2 | Open | Open: Disable on-board Type C emulation setting Close: Enable on-board Type C emulation setting |
+| J15 | VBUSDET | Open | Open: Disconnect CHGIN and VBUSDET Close: Connect CHGIN and VBUSDET |
 
 │
 
@@ -184,62 +184,62 @@ Evaluates: MAX77860
 
 ## MAX77860 EV System Component List
 
-| DESIGNATION                                                                   |   QTY | DESCRIPTION                             | MANUFACTURER PART NO.                |
-|-------------------------------------------------------------------------------|-------|-----------------------------------------|--------------------------------------|
-| D+, D-, AVL, BST, CC1, CC2, CSN, CSP, PVL, SCL, SDA, SW1, SW2, THM, VIO, BYPS |    16 | TESTPOINT, PC MINI-RED                  | 5000                                 |
-| BYP, BATT, GND1-GND4, PGND, VBUS, VSYS, CHGIN, BATTGND                        |    11 | WIRE, BUSS 20G PLATED SOLID COPPER      | 9020 BUSS                            |
-| C1                                                                            |     1 | CAP+, 1000pF, 10%, 50V, C0G, 0402       | ANY                                  |
-| C2, C12, C19, C20                                                             |     4 | CAP+, 1uF, 10%, 6.3V, X5R, 0402         | ANY                                  |
-| C3                                                                            |     1 | CAP+, 100pF, 5%, 50V, C0G, 0402         | ANY                                  |
-| C4                                                                            |     1 | CAP+, 2.2UF, 10%, 6.3V, X5R, 0402       | ANY                                  |
-| C5                                                                            |     1 | CAP#, 10uF, 20%, 6.3V, X5R, 0402        | ANY                                  |
-| C6                                                                            |     1 | CAP+, 2.2UF, 10%, 25V, X5R, 0603        | ANY                                  |
-| C7*                                                                           |     1 | CAP+, 4.7uF, 20%, 10V, X5R, 0402        | ANY                                  |
-| C8, C9                                                                        |     2 | CAP+, 0.1uF, 10%, 25V, X7R, 0402        | GRM155R71E104KE14                    |
-| C10, C15                                                                      |     2 | CAP+, 10UF, 20%, 16V, X5R, 0603         | ANY                                  |
-| C11, C13                                                                      |     2 | CAP+, 10uF, 20%, 25V, X5R, 0603         | C1608X5R1E106M080AC; CL10A106MA8NRNC |
-| C14                                                                           |     1 | CAP+, 22uF, 20%, 10V, X5R, 0603         | ANY                                  |
-| C17                                                                           |     1 | CAP+, 100uF, 20%, 6.3V, TANT, 1210      | TCJB107M006R0070                     |
-| C21                                                                           |     1 | CAP+, 1UF, 20%, 25V, X5R, 0402          | ANY                                  |
-| C22                                                                           |     1 | CAP+, 10uF, 10%, 6.3V, X7R, 0805        | GRM21BR70J106K; C2012X7R0J106K125AB  |
-| C23                                                                           |     1 | CAP+, 0.1uF, 10%, 10V, X5R, 0402        | ANY                                  |
-| C24                                                                           |     1 | CAP+, 22UF 20% 10V TANT                 | PSLB31A226M                          |
-| CHGGNDS                                                                       |     1 | BLACK MINI TEST POINTS                  | 5001                                 |
-| D3-D6                                                                         |     4 | DIODE+, TVS, 25V, 4A, 0402              | RCLAMP0521PA                         |
-| D10*, D11*                                                                    |     2 | LED+, YELLOW, OSLON 2.2V, 350mA, 3X3MM  | GWCSSRM1.EC-MQMS-5H7I-1              |
-| D12                                                                           |     1 | LED+, SURFACE MOUNT GREEN (0603)        | LTST-C190GKT                         |
-| INFLED*                                                                       |     1 | PC TEST POINT RED                       | 5010                                 |
-| J1                                                                            |     1 | RCPT+, MICRO B USB 2.0, 5 POS, SMD, R/A | 10103592-0001LF                      |
-| J2                                                                            |     1 | SOCKET+,0.1', 2X10POS, FEMALE, R/A,TH   | PPTC102LJBN-RC                       |
-| J3, J6-J8, J11                                                                |     5 | HEADER#, 3POS,. 100', SNGL, TIN         | TSW-103-07-T-S                       |
-| J4*, J5*, J9, J10, J12, J13, J15-J17                                          |     9 | HEADER#, 2POS,.100', SNGL, TIN          | TSW-102-07-T-S                       |
-| J14                                                                           |     1 | CONN+, USB 3.1 RCPT, 24 POS, RA, TH     | 898-43-024-90-310000                 |
-| L1                                                                            |     1 | INDCTR+, 1 uH, 20%,4.1A, 1008           | CIGT252010EH1R0M                     |
+| DESIGNATION | QTY | DESCRIPTION | MANUFACTURER PART NO. |
+| - | - | - | - |
+| D+, D-, AVL, BST, CC1, CC2, CSN, CSP, PVL, SCL, SDA, SW1, SW2, THM, VIO, BYPS | 16 | TESTPOINT, PC MINI-RED | 5000 |
+| BYP, BATT, GND1-GND4, PGND, VBUS, VSYS, CHGIN, BATTGND | 11 | WIRE, BUSS 20G PLATED SOLID COPPER | 9020 BUSS |
+| C1 | 1 | CAP+, 1000pF, 10%, 50V, C0G, 0402 | ANY |
+| C2, C12, C19, C20 | 4 | CAP+, 1uF, 10%, 6.3V, X5R, 0402 | ANY |
+| C3 | 1 | CAP+, 100pF, 5%, 50V, C0G, 0402 | ANY |
+| C4 | 1 | CAP+, 2.2UF, 10%, 6.3V, X5R, 0402 | ANY |
+| C5 | 1 | CAP#, 10uF, 20%, 6.3V, X5R, 0402 | ANY |
+| C6 | 1 | CAP+, 2.2UF, 10%, 25V, X5R, 0603 | ANY |
+| C7* | 1 | CAP+, 4.7uF, 20%, 10V, X5R, 0402 | ANY |
+| C8, C9 | 2 | CAP+, 0.1uF, 10%, 25V, X7R, 0402 | GRM155R71E104KE14 |
+| C10, C15 | 2 | CAP+, 10UF, 20%, 16V, X5R, 0603 | ANY |
+| C11, C13 | 2 | CAP+, 10uF, 20%, 25V, X5R, 0603 | C1608X5R1E106M080AC; CL10A106MA8NRNC |
+| C14 | 1 | CAP+, 22uF, 20%, 10V, X5R, 0603 | ANY |
+| C17 | 1 | CAP+, 100uF, 20%, 6.3V, TANT, 1210 | TCJB107M006R0070 |
+| C21 | 1 | CAP+, 1UF, 20%, 25V, X5R, 0402 | ANY |
+| C22 | 1 | CAP+, 10uF, 10%, 6.3V, X7R, 0805 | GRM21BR70J106K; C2012X7R0J106K125AB |
+| C23 | 1 | CAP+, 0.1uF, 10%, 10V, X5R, 0402 | ANY |
+| C24 | 1 | CAP+, 22UF 20% 10V TANT | PSLB31A226M |
+| CHGGNDS | 1 | BLACK MINI TEST POINTS | 5001 |
+| D3-D6 | 4 | DIODE+, TVS, 25V, 4A, 0402 | RCLAMP0521PA |
+| D10*, D11* | 2 | LED+, YELLOW, OSLON 2.2V, 350mA, 3X3MM | GWCSSRM1.EC-MQMS-5H7I-1 |
+| D12 | 1 | LED+, SURFACE MOUNT GREEN (0603) | LTST-C190GKT |
+| INFLED* | 1 | PC TEST POINT RED | 5010 |
+| J1 | 1 | RCPT+, MICRO B USB 2.0, 5 POS, SMD, R/A | 10103592-0001LF |
+| J2 | 1 | SOCKET+,0.1', 2X10POS, FEMALE, R/A,TH | PPTC102LJBN-RC |
+| J3, J6-J8, J11 | 5 | HEADER#, 3POS,. 100', SNGL, TIN | TSW-103-07-T-S |
+| J4*, J5*, J9, J10, J12, J13, J15-J17 | 9 | HEADER#, 2POS,.100', SNGL, TIN | TSW-102-07-T-S |
+| J14 | 1 | CONN+, USB 3.1 RCPT, 24 POS, RA, TH | 898-43-024-90-310000 |
+| L1 | 1 | INDCTR+, 1 uH, 20%,4.1A, 1008 | CIGT252010EH1R0M |
 
 Evaluates: MAX77860
 
 ## MAX77860 EV System Component List (continued)
 
-| DESIGNATION          |   QTY | DESCRIPTION                             | MANUFACTURER PART NO.                            |
-|----------------------|-------|-----------------------------------------|--------------------------------------------------|
-| L2                   |     1 | INDCTR+, 1.2 uH, 20%, 5.8A, 4.1 X 4.1MM | 1127AS-1R2N                                      |
-| R1, R2               |     2 | RES, 2.2KΩ,1%,0402                      | CRCW04022K20FK; RC0402FR-072K2L                  |
-| R3                   |     1 | RES#, 1.2MΩ, 1%, 0402                   | RK73H1ETTP1204F                                  |
-| R4                   |     1 | RES+, 120KΩ, 1%, 0402                   | CRCW0402120KFK                                   |
-| R5, R6               |     2 | RES#, 200KΩ, 1%, 0402                   | CRCW0402200KFK; RF73H1ELTP2003                   |
-| R7, R8, R13, R14     |     4 | RES#, 0Ω, 5%, 0402                      | ERJ-2GE0R00X                                     |
-| R9                   |     1 | RES, 470Ω, 1%, 0402                     | CRCW0402470RFK                                   |
-| R10                  |     1 | RES#, 10KΩ, 1%, 0402                    | CRCW040210K0FK; RC0402FR-0710K                   |
-| R11                  |     1 | RES#, POT, 100KΩ, 10%, 9.53 X 4.83MM    | 3296Y-1-104LF                                    |
-| R12                  |     1 | RES+, 0.005Ω, 1%, 1/2W, 0603            | RLM-0816-4F-R005-FNH                             |
-| R16                  |     1 | RES#, 100Ω, 1%, 0402                    | CRCW0402100RFK; 9C04021A1000FL; RC0402FR-07100RL |
-| R17, R18             |     2 | RES#, 56KΩ, 1%, 0402                    | ERJ-2RKF5602X                                    |
-| RT1                  |     1 | RES#, THERM, 10K 0,1%, 0402             | NCP15XH103F03RC                                  |
-| SW3*, SW4*, SW-ONKEY |     3 | PUSH BUTTON SWITCHES                    | EVQ-Q2K03W                                       |
-| U1                   |     1 | MAX77860EWG+                            | MAX77860                                         |
-| U2                   |     1 | MAX14699EWC+T                           | MAX14699EWC+T                                    |
-| U3                   |     1 | MAX8511EXK18+                           | MAX8511EXK18+                                    |
-| U4                   |     1 | MAX8815AETB+                            | MAX8815AETB+                                     |
+| DESIGNATION | QTY | DESCRIPTION | MANUFACTURER PART NO. |
+| - | - | - | - |
+| L2 | 1 | INDCTR+, 1.2 uH, 20%, 5.8A, 4.1 X 4.1MM | 1127AS-1R2N |
+| R1, R2 | 2 | RES, 2.2KΩ,1%,0402 | CRCW04022K20FK; RC0402FR-072K2L |
+| R3 | 1 | RES#, 1.2MΩ, 1%, 0402 | RK73H1ETTP1204F |
+| R4 | 1 | RES+, 120KΩ, 1%, 0402 | CRCW0402120KFK |
+| R5, R6 | 2 | RES#, 200KΩ, 1%, 0402 | CRCW0402200KFK; RF73H1ELTP2003 |
+| R7, R8, R13, R14 | 4 | RES#, 0Ω, 5%, 0402 | ERJ-2GE0R00X |
+| R9 | 1 | RES, 470Ω, 1%, 0402 | CRCW0402470RFK |
+| R10 | 1 | RES#, 10KΩ, 1%, 0402 | CRCW040210K0FK; RC0402FR-0710K |
+| R11 | 1 | RES#, POT, 100KΩ, 10%, 9.53 X 4.83MM | 3296Y-1-104LF |
+| R12 | 1 | RES+, 0.005Ω, 1%, 1/2W, 0603 | RLM-0816-4F-R005-FNH |
+| R16 | 1 | RES#, 100Ω, 1%, 0402 | CRCW0402100RFK; 9C04021A1000FL; RC0402FR-07100RL |
+| R17, R18 | 2 | RES#, 56KΩ, 1%, 0402 | ERJ-2RKF5602X |
+| RT1 | 1 | RES#, THERM, 10K 0,1%, 0402 | NCP15XH103F03RC |
+| SW3*, SW4*, SW-ONKEY | 3 | PUSH BUTTON SWITCHES | EVQ-Q2K03W |
+| U1 | 1 | MAX77860EWG+ | MAX77860 |
+| U2 | 1 | MAX14699EWC+T | MAX14699EWC+T |
+| U3 | 1 | MAX8511EXK18+ | MAX8511EXK18+ |
+| U4 | 1 | MAX8815AETB+ | MAX8815AETB+ |
 
 Note:
 
@@ -247,8 +247,8 @@ Components marked with asterisk (*) are reserved for Maxim internal use.
 
 ## Ordering Information
 
-| PART           | TYPE      |
-|----------------|-----------|
+| PART | TYPE |
+| - | - |
 | MAX77860EVKIT# | EV System |
 
 # Denotes RoHS compliance.
@@ -271,11 +271,11 @@ Evaluates: MAX77860
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                         | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------------------------|-----------------|
-|                 0 | 2/19            | Initial release                                                     | -               |
-|                 1 | 2/19            | Updated Ordering Information                                        | 9               |
-|                 2 | 4/19            | Updated Jumper Settings and MAX77860 EV System Component List table | 7, 8-10, 12     |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/19 | Initial release | - |
+| 1 | 2/19 | Updated Ordering Information | 9 |
+| 2 | 4/19 | Updated Jumper Settings and MAX77860 EV System Component List table | 7, 8-10, 12 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

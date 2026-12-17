@@ -5,57 +5,57 @@ The MAX3934 evaluation kit (EV kit) is an assembled demonstration board that pro
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-444-2863 | 843-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Digi-Key   | 218-681-6674 | 218-681-3380 |
-| EFJohnson  | 402-474-4800 | 402-474-4858 |
-| Murata     | 415-964-6321 | 415-964-8165 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-444-2863 | 843-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Digi-Key | 218-681-6674 | 218-681-3380 |
+| EFJohnson | 402-474-4800 | 402-474-4858 |
+| Murata | 415-964-6321 | 415-964-8165 |
 
 Note: Please indicate that you are using the MAX3934 when contacting these component suppliers.
 
-| DESIGNATION                    |   QTY | DESCRIPTION                                                                       |
-|--------------------------------|-------|-----------------------------------------------------------------------------------|
-| C1, C2                         |     2 | 150pF chip MIS capacitors Metelics Corporation, 35 mils × 35 mils MC2-S-150-35-35 |
-| C3-C9, C13, C14, C18, C19, C20 |    12 | 0.01µF ±15% ceramic capacitors (0201)                                             |
-| C10, C15                       |     2 | 56pF ±15% ceramic capacitors (0201)                                               |
-| C11                            |     1 | 10µF ±10% tantalum capacitor (0805) AVX TAJA106K010                               |
-| C12                            |     1 | 0.1µF ±15% ceramic capacitor (0603)                                               |
-| C32                            |     1 | 33µF ±10% tantalum capacitor                                                      |
-| J1, J2, J3, J6, J7             |     5 | SMA connectors, edge mount EFJohnson 142-0701-851                                 |
-| J4, J5                         |     2 | Test points Digi-Key 5000K-ND                                                     |
-| JU1                            |     1 | 2-pin header, 0.1in centers Digi-Key S1012-36-ND                                  |
-| JU1                            |     1 | Shunt Digi-Key S9000-ND                                                           |
-| L1                             |     1 | 56nH inductor                                                                     |
-| L2                             |     1 | EMI ferrite bead Murata BLM18HA601SG                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 150pF chip MIS capacitors Metelics Corporation, 35 mils × 35 mils MC2-S-150-35-35 |
+| C3-C9, C13, C14, C18, C19, C20 | 12 | 0.01µF ±15% ceramic capacitors (0201) |
+| C10, C15 | 2 | 56pF ±15% ceramic capacitors (0201) |
+| C11 | 1 | 10µF ±10% tantalum capacitor (0805) AVX TAJA106K010 |
+| C12 | 1 | 0.1µF ±15% ceramic capacitor (0603) |
+| C32 | 1 | 33µF ±10% tantalum capacitor |
+| J1, J2, J3, J6, J7 | 5 | SMA connectors, edge mount EFJohnson 142-0701-851 |
+| J4, J5 | 2 | Test points Digi-Key 5000K-ND |
+| JU1 | 1 | 2-pin header, 0.1in centers Digi-Key S1012-36-ND |
+| JU1 | 1 | Shunt Digi-Key S9000-ND |
+| L1 | 1 | 56nH inductor |
+| L2 | 1 | EMI ferrite bead Murata BLM18HA601SG |
 
 ## Ordering Information
 
-| PART         | TEMP RANGE     | IC PACKAGE    |
-|--------------|----------------|---------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX3934EVKIT | -40°C to +85°C | Chip on board |
 
 ## Component List
 
-| DESIGNATION      |   QTY | DESCRIPTION                                         |
-|------------------|-------|-----------------------------------------------------|
-| R1, R2, R12, R13 |     4 | 39 Ω ±5% resistors (0201)                           |
-| R3               |     1 | 10k Ω ±1% resistor (0402)                           |
-| R4               |     1 | 11.8k Ω ±1% resistor (0402)                         |
-| R5               |     1 | 20k Ω ±1% resistor (0402)                           |
-| R6               |     1 | 4.99k Ω ±1% resistor (0402)                         |
-| R11              |     1 | Not installed                                       |
-| TP5-TP10, TP12   |     7 | Test points Digi-Key 5000K-ND                       |
-| U1               |     1 | MAX3934AE/D die                                     |
-| U2, U3           |     2 | MAX480ESA, 8-pin SO                                 |
-| U4               |     1 | MAX6190AESA,8-pin SO                                |
-| VR1, VR2         |     2 | 200k Ω variable resistors Bourns 3296W-204          |
-| VR3, VR4         |     2 | 100k Ω variable resistors Bourns 3296W-104          |
-| None             |     1 | Epoxy, conductive, for U1, C1, C2 Ablefilm 84-1 LMI |
-| None             |     1 | MAX3934 evaluation circuit board, rev A             |
-| None             |     1 | MAX3934 EV kit data sheet                           |
-| None             |     1 | MAX3934 data sheet                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R2, R12, R13 | 4 | 39 Ω ±5% resistors (0201) |
+| R3 | 1 | 10k Ω ±1% resistor (0402) |
+| R4 | 1 | 11.8k Ω ±1% resistor (0402) |
+| R5 | 1 | 20k Ω ±1% resistor (0402) |
+| R6 | 1 | 4.99k Ω ±1% resistor (0402) |
+| R11 | 1 | Not installed |
+| TP5-TP10, TP12 | 7 | Test points Digi-Key 5000K-ND |
+| U1 | 1 | MAX3934AE/D die |
+| U2, U3 | 2 | MAX480ESA, 8-pin SO |
+| U4 | 1 | MAX6190AESA,8-pin SO |
+| VR1, VR2 | 2 | 200k Ω variable resistors Bourns 3296W-204 |
+| VR3, VR4 | 2 | 100k Ω variable resistors Bourns 3296W-104 |
+| None | 1 | Epoxy, conductive, for U1, C1, C2 Ablefilm 84-1 LMI |
+| None | 1 | MAX3934 evaluation circuit board, rev A |
+| None | 1 | MAX3934 EV kit data sheet |
+| None | 1 | MAX3934 data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -102,13 +102,13 @@ where VMODMON is the measured voltage at TP8 and RMOD is 3 Ω .
 
 ## Adjustments and Control Descriptions
 
-| COMPONENT   | NAME             | FUNCTION                                                                                                     |
-|-------------|------------------|--------------------------------------------------------------------------------------------------------------|
-| JU1         | POLARITY SWITCH  | Enables/disables the polarity switch. Remove shunt to maintain data polarity. Shunt to invert data polarity. |
-| VR1         | BIAS ADJUST      | Adjusts the bias current.                                                                                    |
-| VR2         | MOD ADJUST       | Adjusts the modulation current.                                                                              |
-| VR3         | BIAS OP-AMP NULL | Adjustment to null the operational amplifier input offset.                                                   |
-| VR4         | MOD OP-AMP NULL  | Adjustment to null the operational amplifier input offset.                                                   |
+| COMPONENT | NAME | FUNCTION |
+| - | - | - |
+| JU1 | POLARITY SWITCH | Enables/disables the polarity switch. Remove shunt to maintain data polarity. Shunt to invert data polarity. |
+| VR1 | BIAS ADJUST | Adjusts the bias current. |
+| VR2 | MOD ADJUST | Adjusts the modulation current. |
+| VR3 | BIAS OP-AMP NULL | Adjustment to null the operational amplifier input offset. |
+| VR4 | MOD OP-AMP NULL | Adjustment to null the operational amplifier input offset. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

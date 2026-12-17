@@ -46,23 +46,23 @@ in WLP Package
 
 ## Table 1. EV Kit Default Specifications
 
-| SPECIFICATION              | TEST CONDITIONS                                | MIN   | TYP   |   MAX | UNIT   |
-|----------------------------|------------------------------------------------|-------|-------|-------|--------|
-| Input Voltage              |                                                | 2.3   |       |   5.5 | V      |
-| Output Voltage             | Configurable by SEL resistor R3 (see Table 2). | 2.5   |       |   4.8 | V      |
-| Default Output Voltage     |                                                | 4.5   | 4.5   |   4.5 | V      |
-| Output Current             |                                                | 0     |       |   1   | A      |
-| MAX Output Operative Power | FETSCALE = 0, L = 1 µH                         | 3.5   | 3.5   |   3.5 | W      |
-| Peak Efficiency            | 3.6 V IN , 3.3 V OUT , 300 mAload              |       |       |  94   | %      |
+| SPECIFICATION | TEST CONDITIONS | MIN | TYP | MAX | UNIT |
+| - | - | - | - | - | - |
+| Input Voltage |  | 2.3 |  | 5.5 | V |
+| Output Voltage | Configurable by SEL resistor R3 (see Table 2). | 2.5 |  | 4.8 | V |
+| Default Output Voltage |  | 4.5 | 4.5 | 4.5 | V |
+| Output Current |  | 0 |  | 1 | A |
+| MAX Output Operative Power | FETSCALE = 0, L = 1 µH | 3.5 | 3.5 | 3.5 | W |
+| Peak Efficiency | 3.6 V IN , 3.3 V OUT , 300 mAload |  |  | 94 | % |
 
 ## Table 2. Default Shunt Positions and Jumper Descriptions
 
-| JUMPER   | NODE OR FUNCTION   | SHUNT POSITION   | FUNCTION                                           |
-|----------|--------------------|------------------|----------------------------------------------------|
-| J1       | EN                 | 1-2*             | Connects EN to VL (MAX77348 is enabled by default) |
-| J2       | VL                 | 1-2*             | Connects VL to MAXUSB power rail                   |
-| J3       | SDA                | 1-2*             | Enables I 2 C (SDA)                                |
-| J5       | SCL                | 1-2*             | Enables I 2 C (SCL)                                |
+| JUMPER | NODE OR FUNCTION | SHUNT POSITION | FUNCTION |
+| - | - | - | - |
+| J1 | EN | 1-2* | Connects EN to VL (MAX77348 is enabled by default) |
+| J2 | VL | 1-2* | Connects VL to MAXUSB power rail |
+| J3 | SDA | 1-2* | Enables I 2 C (SDA) |
+| J5 | SCL | 1-2* | Enables I 2 C (SCL) |
 
 │
 
@@ -170,36 +170,36 @@ Figure 3. EV Kit Probing Critical Nodes
 
 ## Ordering Information
 
-| PART           | U1 IC         |   DEFAULT OUTPUT VOLTAGE (V) |   UVLO FALLING (V) |   UVLO RISING (V) |
-|----------------|---------------|------------------------------|--------------------|-------------------|
-| MAX77348EVKIT# | MAX77348AEWE+ |                          4.5 |                2.1 |              2.19 |
+| PART | U1 IC | DEFAULT OUTPUT VOLTAGE (V) | UVLO FALLING (V) | UVLO RISING (V) |
+| - | - | - | - | - |
+| MAX77348EVKIT# | MAX77348AEWE+ | 4.5 | 2.1 | 2.19 |
 
 ## MAX77348 EV Kit Bill of Materials
 
-| ITEM   | REF_DES                 | DNI/DNP   |   QTY | MFG PART #                         | MANUFACTURER                          | VALUE             | DESCRIPTION                                                                                                         | COMMENTS                 |
-|--------|-------------------------|-----------|-------|------------------------------------|---------------------------------------|-------------------|---------------------------------------------------------------------------------------------------------------------|--------------------------|
-| 1      | C1-C3                   | -         |     3 | 04026D226MAT2A; CL05A226MQ5QUNC    | AVX;SAMSUNG                           | 22UF              | CAP; SMT (0402); 22UF; 20%; 6.3V; X5R; CERAMIC                                                                      |                          |
-| 2      | C4                      | -         |     1 | GRM033R61A105ME15                  | MURATA                                | 1UF               | CAP; SMT (0201); 1UF; 20%; 10V; X5R; CERAMIC                                                                        |                          |
-| 3      | C5                      | -         |     1 | GMK107BJ105KA; C1608X5R1V105K080AB | TAIYO YUDEN;TDK                       | 1.0UF             | CAP; SMT (0603); 1.0UF; 10%; 35V; X5R; CERAMIC                                                                      |                          |
-| 4      | C27                     | -         |     1 | GRM155R60J104KA01; C0402C104K9PAC  | MURATA;KEMET                          | 0.1UF             | CAP; SMT (0402); 0.1UF; 10%; 6.3V; X5R; CERAMIC                                                                     |                          |
-| 5      | EN, INT                 | -         |     2 | 5002                               | KEYSTONE                              | N/A               | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER;               |                          |
-| 6      | GND, GND1-GND3, IN, OUT | -         |     6 | 9020 BUSS                          | WEICO WIRE                            | MAXIMPAD          | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                            |                          |
-| 7      | GND1S, GND2S            | -         |     2 | 5001                               | KEYSTONE                              | N/A               | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |                          |
-| 8      | INS, OUTS               | -         |     2 | 5000                               | KEYSTONE                              | N/A               | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;    |                          |
-| 9      | J1                      | -         |     1 | 22-28-4033                         | MOLEX                                 | 22-28-4033        | CONNECTOR; MALE; THROUGH HOLE; FLAT VERTICAL BREAKAWAY; STRAIGHT; 3PINS                                             |                          |
-| 10     | J2-J7                   | -         |     6 | 22-28-4023                         | MOLEX                                 | 22-28-4023        | CONNECTOR; MALE; THROUGH HOLE; FLAT VERTICAL BREAKAWAY; STRAIGHT; 2PINS                                             |                          |
-| 11     | J9                      | -         |     1 | PPPC092LJBN-RC                     | SULLINS ELECTRONICS CORP              | PPPC092LJBN-RC    | CONNECTOR; FEMALE; THROUGH HOLE; PPP SERIES; RIGHT ANGLE; 18PINS                                                    |                          |
-| 12     | L1                      | -         |     1 | DFE252012F-2R2M                    | MURATA                                | 2.2UH             | INDUCTOR; SMT (1008); SHIELDED; 2.2UH; 20%; 2.3A                                                                    |                          |
-| 13     | MISC1                   | -         |     1 | AK67421-2                          | ASSMANN                               | AK67421-2         | CABLE; MALE; USB; USB2.0 MICRO CONNECTION CABLE; USB B MICRO MALE TO USB A MALE; 2000 MILLIMETERS; 5PINS-4PINS      | DO NOT INSTAll           |
-| 14     | MOD1                    | -         |     1 | MAXUSB_INTERFACE#                  | MAXIM                                 | MAXUSB_INTERFACE# | EVKIT PART-MODULE; KIT; MAXUSB INTERFACE; DUAL-PORT USB-TO-SERIAL INTERFACE BOARD                                   | DO NOT INSTAll           |
-| 15     | R1-R4                   | -         |     4 | CRCW040210K0FK; RC0402FR-0710KL    | VISHAY DALE;YAGEO PHICOMP             | 10K               | RES; SMT (0402); 10K; 1%; +/-100PPM/DEGC; 0.0630W                                                                   |                          |
-| 16     | SCL                     | -         |     1 | 5004                               | KEYSTONE                              | N/A               | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |                          |
-| 17     | SDA                     | -         |     1 | 5116                               | KEYSTONE                              | N/A               | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; GREEN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |                          |
-| 18     | SU1, SU2, SU4-SU7       | -         |     6 | S1100-B;SX1100-B; STC02SYAN        | KYCON;KYCON;SULLINS ELECTRONICS CORP. | SX1100-B          | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED             | SHUNTS                   |
-| 19     | U1                      | -         |     1 | MAX77348AEWE+                      | MAXIM                                 | MAX77348AEWE+     | IC; CONV; ULTRA LOW IQ; LOW NOISE 3.5W BUCK- BOOST CONVERTER; WLP16                                                 | DO NOT INSTALL           |
-| 20     | PCB                     | -         |     1 | MAX77348                           | MAXIM                                 | PCB               | PCB:MAX77348                                                                                                        | -                        |
-| 21     | HVLX, LVLX, OUT1        | DNP       |     0 | SS-102-TT-2                        | SAMTEC                                | SS-102-TT-2       | IC-SOCKET; SIP; STRAIGHT; PRECISION MACHINED SOCKET STRIP; OPEN FRAME; 2PINS; 100MIL                                | BUY THIS, DO NOT INSTALL |
-| TOTAL  |                         |           |    43 |                                    |                                       |                   |                                                                                                                     |                          |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | C1-C3 | - | 3 | 04026D226MAT2A; CL05A226MQ5QUNC | AVX;SAMSUNG | 22UF | CAP; SMT (0402); 22UF; 20%; 6.3V; X5R; CERAMIC |  |
+| 2 | C4 | - | 1 | GRM033R61A105ME15 | MURATA | 1UF | CAP; SMT (0201); 1UF; 20%; 10V; X5R; CERAMIC |  |
+| 3 | C5 | - | 1 | GMK107BJ105KA; C1608X5R1V105K080AB | TAIYO YUDEN;TDK | 1.0UF | CAP; SMT (0603); 1.0UF; 10%; 35V; X5R; CERAMIC |  |
+| 4 | C27 | - | 1 | GRM155R60J104KA01; C0402C104K9PAC | MURATA;KEMET | 0.1UF | CAP; SMT (0402); 0.1UF; 10%; 6.3V; X5R; CERAMIC |  |
+| 5 | EN, INT | - | 2 | 5002 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; |  |
+| 6 | GND, GND1-GND3, IN, OUT | - | 6 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |  |
+| 7 | GND1S, GND2S | - | 2 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 8 | INS, OUTS | - | 2 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 9 | J1 | - | 1 | 22-28-4033 | MOLEX | 22-28-4033 | CONNECTOR; MALE; THROUGH HOLE; FLAT VERTICAL BREAKAWAY; STRAIGHT; 3PINS |  |
+| 10 | J2-J7 | - | 6 | 22-28-4023 | MOLEX | 22-28-4023 | CONNECTOR; MALE; THROUGH HOLE; FLAT VERTICAL BREAKAWAY; STRAIGHT; 2PINS |  |
+| 11 | J9 | - | 1 | PPPC092LJBN-RC | SULLINS ELECTRONICS CORP | PPPC092LJBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; PPP SERIES; RIGHT ANGLE; 18PINS |  |
+| 12 | L1 | - | 1 | DFE252012F-2R2M | MURATA | 2.2UH | INDUCTOR; SMT (1008); SHIELDED; 2.2UH; 20%; 2.3A |  |
+| 13 | MISC1 | - | 1 | AK67421-2 | ASSMANN | AK67421-2 | CABLE; MALE; USB; USB2.0 MICRO CONNECTION CABLE; USB B MICRO MALE TO USB A MALE; 2000 MILLIMETERS; 5PINS-4PINS | DO NOT INSTAll |
+| 14 | MOD1 | - | 1 | MAXUSB_INTERFACE# | MAXIM | MAXUSB_INTERFACE# | EVKIT PART-MODULE; KIT; MAXUSB INTERFACE; DUAL-PORT USB-TO-SERIAL INTERFACE BOARD | DO NOT INSTAll |
+| 15 | R1-R4 | - | 4 | CRCW040210K0FK; RC0402FR-0710KL | VISHAY DALE;YAGEO PHICOMP | 10K | RES; SMT (0402); 10K; 1%; +/-100PPM/DEGC; 0.0630W |  |
+| 16 | SCL | - | 1 | 5004 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 17 | SDA | - | 1 | 5116 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; GREEN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 18 | SU1, SU2, SU4-SU7 | - | 6 | S1100-B;SX1100-B; STC02SYAN | KYCON;KYCON;SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED | SHUNTS |
+| 19 | U1 | - | 1 | MAX77348AEWE+ | MAXIM | MAX77348AEWE+ | IC; CONV; ULTRA LOW IQ; LOW NOISE 3.5W BUCK- BOOST CONVERTER; WLP16 | DO NOT INSTALL |
+| 20 | PCB | - | 1 | MAX77348 | MAXIM | PCB | PCB:MAX77348 | - |
+| 21 | HVLX, LVLX, OUT1 | DNP | 0 | SS-102-TT-2 | SAMTEC | SS-102-TT-2 | IC-SOCKET; SIP; STRAIGHT; PRECISION MACHINED SOCKET STRIP; OPEN FRAME; 2PINS; 100MIL | BUY THIS, DO NOT INSTALL |
+| TOTAL |  |  | 43 |  |  |  |  |  |
 
 Evaluates: MAX7348, MAX7348B in WLP Package
 
@@ -247,10 +247,10 @@ MAX77348 EV Kit PCB Layout-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------|-----------------|
-|                 0 | 9/22            | Initial Release            | -               |
-|                 1 | 4/23            | Updated EV Kit Board Photo | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/22 | Initial Release | - |
+| 1 | 4/23 | Updated EV Kit Board Photo | 1 |
 
 <!-- image -->
 

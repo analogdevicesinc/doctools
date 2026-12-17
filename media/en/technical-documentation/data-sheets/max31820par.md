@@ -71,17 +71,17 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (V PU 	=	3.0V	to	3.7V,	T A =	-55°C	to	+100°C,	unless	otherwise	noted.)	(Note	1)
 
-| PARAMETER             | SYMBOL   | CONDITIONS            |   MIN | TYP   | MAX   | UNITS   |
-|-----------------------|----------|-----------------------|-------|-------|-------|---------|
-| Pullup Supply Voltage | V PU     | (Notes 2, 3)          |   3.0 |       | 3.7   | V       |
-| Thermometer Error     | T ERR    | +10°C to +45°C        |       |       | ± 0.5 | °C      |
-| Thermometer Error     | T ERR    | -55°C to +100°C       |       |       | ± 2   | °C      |
-| Input Logic-Low       | V IL     | (Notes 2, 4, 5)       |  -0.3 |       | +0.8  | V       |
-| Input Logic-High      | V IH     | (Notes 2, 6)          |   3.0 |       | 3.7   | V       |
-| Sink Current          | I L      | V I/O = 0.4V (Note 2) |   4.0 |       |       | mA      |
-| Active Current        | I DQA    | (Note 7)              |       | 1     | 1.5   | mA      |
-| DQ Input Current      | I DQ     | (Note 8)              |       | 5     |       | µA      |
-| Drift                 |          | (Note 9)              |       | ± 0.2 |       | °C      |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Pullup Supply Voltage | V PU | (Notes 2, 3) | 3.0 |  | 3.7 | V |
+| Thermometer Error | T ERR | +10°C to +45°C |  |  | ± 0.5 | °C |
+| Thermometer Error | T ERR | -55°C to +100°C |  |  | ± 2 | °C |
+| Input Logic-Low | V IL | (Notes 2, 4, 5) | -0.3 |  | +0.8 | V |
+| Input Logic-High | V IH | (Notes 2, 6) | 3.0 |  | 3.7 | V |
+| Sink Current | I L | V I/O = 0.4V (Note 2) | 4.0 |  |  | mA |
+| Active Current | I DQA | (Note 7) |  | 1 | 1.5 | mA |
+| DQ Input Current | I DQ | (Note 8) |  | 5 |  | µA |
+| Drift |  | (Note 9) |  | ± 0.2 |  | °C |
 
 │
 
@@ -93,27 +93,27 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (V PU 	=	3.0V	to	3.7V,	T A =	-55°C	to	+100°C,	unless	otherwise	noted.)	(Note	1)
 
-| PARAMETER                    | SYMBOL             | CONDITIONS                                                | MIN                | TYP                | MAX                | UNITS              |
-|------------------------------|--------------------|-----------------------------------------------------------|--------------------|--------------------|--------------------|--------------------|
-|                              | t                  | 9-bit resolution                                          |                    |                    | 93.75              | ms                 |
-| Temperature Conversion Time  |                    | 10-bit resolution                                         |                    |                    | 187.5              | ms                 |
-| Temperature Conversion Time  | CONV               | 11-bit resolution                                         |                    |                    | 375                | ms                 |
-| Temperature Conversion Time  |                    | 12-bit resolution                                         |                    |                    | 750                | ms                 |
-| Time to Strong Pullup On     | t SPON             | Start Convert T command or Copy Scratchpad command issued |                    |                    | 10                 | µs                 |
-| Time Slot                    | t SLOT             | (Note 10)                                                 | 60                 |                    | 120                | µs                 |
-| Recovery Time                | t REC              | (Note 10)                                                 | 1                  |                    |                    | µs                 |
-| Write-Zero Low Time          | t LOW0             | (Note 10)                                                 | 60                 |                    | 120                | µs                 |
-| Write-One Low Time           | t LOW1             | (Note 10)                                                 | 1                  |                    | 15                 | µs                 |
-| Read Data Valid              | t RDV              | (Note 10)                                                 |                    |                    | 15                 | µs                 |
-| Reset Time High              | t RSTH             | (Note 10)                                                 | 480                |                    |                    | µs                 |
-| Reset Time Low               | t RSTL             | (Notes 10, 11)                                            | 480                |                    | 960                | µs                 |
-| Presence-Detect High         | t PDHIGH           | (Note 10)                                                 | 15                 |                    | 60                 | µs                 |
-| Presence-Detect Low          | t PDLOW            | (Note 10)                                                 | 60                 |                    | 240                | µs                 |
-| Capacitance                  | C IN/OUT           |                                                           |                    |                    | 25                 | pF                 |
-| NONVOLATILE MEMORY           | NONVOLATILE MEMORY | NONVOLATILE MEMORY                                        | NONVOLATILE MEMORY | NONVOLATILE MEMORY | NONVOLATILE MEMORY | NONVOLATILE MEMORY |
-| Nonvolatile Write Cycle Time | t WR               |                                                           |                    | 2                  | 10                 | ms                 |
-| EEPROM Writes                | N EEWR             | -55°C to +55°C                                            | 50k                |                    |                    | Writes             |
-| EEPROM Data Retention        | t EEDR             | -55°C to +55°C                                            | 10                 |                    |                    | Years              |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+|  | t | 9-bit resolution |  |  | 93.75 | ms |
+| Temperature Conversion Time |  | 10-bit resolution |  |  | 187.5 | ms |
+| Temperature Conversion Time | CONV | 11-bit resolution |  |  | 375 | ms |
+| Temperature Conversion Time |  | 12-bit resolution |  |  | 750 | ms |
+| Time to Strong Pullup On | t SPON | Start Convert T command or Copy Scratchpad command issued |  |  | 10 | µs |
+| Time Slot | t SLOT | (Note 10) | 60 |  | 120 | µs |
+| Recovery Time | t REC | (Note 10) | 1 |  |  | µs |
+| Write-Zero Low Time | t LOW0 | (Note 10) | 60 |  | 120 | µs |
+| Write-One Low Time | t LOW1 | (Note 10) | 1 |  | 15 | µs |
+| Read Data Valid | t RDV | (Note 10) |  |  | 15 | µs |
+| Reset Time High | t RSTH | (Note 10) | 480 |  |  | µs |
+| Reset Time Low | t RSTL | (Notes 10, 11) | 480 |  | 960 | µs |
+| Presence-Detect High | t PDHIGH | (Note 10) | 15 |  | 60 | µs |
+| Presence-Detect Low | t PDLOW | (Note 10) | 60 |  | 240 | µs |
+| Capacitance | C IN/OUT |  |  |  | 25 | pF |
+| NONVOLATILE MEMORY | NONVOLATILE MEMORY | NONVOLATILE MEMORY | NONVOLATILE MEMORY | NONVOLATILE MEMORY | NONVOLATILE MEMORY | NONVOLATILE MEMORY |
+| Nonvolatile Write Cycle Time | t WR |  |  | 2 | 10 | ms |
+| EEPROM Writes | N EEWR | -55°C to +55°C | 50k |  |  | Writes |
+| EEPROM Data Retention | t EEDR | -55°C to +55°C | 10 |  |  | Years |
 
 Note 1: Limits	are	100%	tested	at	T A  = +25°C and T A =	+85°C.	Limits	over	the	operating	temperature	range	and	relevant	supply voltage are guaranteed by design and characterization.
 
@@ -159,11 +159,11 @@ Note 11: If t RSTL &gt; 960µs, a power-on reset may occur.
 
 ## Pin Description
 
-|   PIN | NAME   | FUNCTION                                                                                                                                                 |
-|-------|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     1 | GND    | Ground                                                                                                                                                   |
-|     2 | DQ     | Data Input/Output. Open-drain, 1-Wire interface pin that provides power to the device when used in parasite power mode (see the Parasite Power section). |
-|     3 | N.C.   | Not Connected. Does not connect to internal circuit.                                                                                                     |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | GND | Ground |
+| 2 | DQ | Data Input/Output. Open-drain, 1-Wire interface pin that provides power to the device when used in parasite power mode (see the Parasite Power section). |
+| 3 | N.C. | Not Connected. Does not connect to internal circuit. |
 
 ## Detailed Description
 
@@ -195,25 +195,25 @@ The device's TO-92 package allows the sensor die to be positioned above the boar
 
 ## Temperature Register Format
 
-|     | BIT 15   | BIT 14   | BIT 13   | BIT 12   | BIT 11   | BIT 10   | BIT 9   | BIT 8   |
-|-----|----------|----------|----------|----------|----------|----------|---------|---------|
-| MSB | S        | S        | S        | S        | S        | 2 6      | 2 5     | 2 4     |
-|     | BIT 7    | BIT 6    | BIT 5    | BIT 4    | BIT 3    | BIT 2    | BIT 1   | BIT 0   |
-| LSB | 2 3      | 2 2      | 2 1      | 2 0      | 2 -1     | 2 -2     | 2 -3    | 2 -4    |
+|  | BIT 15 | BIT 14 | BIT 13 | BIT 12 | BIT 11 | BIT 10 | BIT 9 | BIT 8 |
+| - | - | - | - | - | - | - | - | - |
+| MSB | S | S | S | S | S | 2 6 | 2 5 | 2 4 |
+|  | BIT 7 | BIT 6 | BIT 5 | BIT 4 | BIT 3 | BIT 2 | BIT 1 | BIT 0 |
+| LSB | 2 3 | 2 2 | 2 1 | 2 0 | 2 -1 | 2 -2 | 2 -3 | 2 -4 |
 
 Table 1. Temperature/Data Relationship
 
-| TEMPERATURE (°C)   | DIGITAL OUTPUT (BINARY)   | DIGITAL OUTPUT (HEX)   |
-|--------------------|---------------------------|------------------------|
-| +85*               | 0000 0101 0101 0000       | 0550h                  |
-| +25.0625           | 0000 0001 1001 0001       | 0191h                  |
-| +10.125            | 0000 0000 1010 0010       | 00A2h                  |
-| +0.5               | 0000 0000 0000 1000       | 0008h                  |
-| 0                  | 0000 0000 0000 0000       | 0000h                  |
-| -0.5               | 1111 1111 1111 1000       | FFF8h                  |
-| -10.125            | 1111 1111 0101 1110       | FF5Eh                  |
-| -25.0625           | 1111 1110 0110 1111       | FE6Fh                  |
-| -55                | 1111 1100 1001 0000       | FC90h                  |
+| TEMPERATURE (°C) | DIGITAL OUTPUT (BINARY) | DIGITAL OUTPUT (HEX) |
+| - | - | - |
+| +85* | 0000 0101 0101 0000 | 0550h |
+| +25.0625 | 0000 0001 1001 0001 | 0191h |
+| +10.125 | 0000 0000 1010 0010 | 00A2h |
+| +0.5 | 0000 0000 0000 1000 | 0008h |
+| 0 | 0000 0000 0000 0000 | 0000h |
+| -0.5 | 1111 1111 1111 1000 | FFF8h |
+| -10.125 | 1111 1111 0101 1110 | FF5Eh |
+| -25.0625 | 1111 1110 0110 1111 | FE6Fh |
+| -55 | 1111 1100 1001 0000 | FC90h |
 
 *The power-on-reset value of the temperature register is +85°C.
 
@@ -239,9 +239,9 @@ The master device can check the alarm flag status of all MAX31820PAR devices on 
 
 Figure 1. Supplying the Parasite-Powered MAX31820PAR During Temperature Conversions
 
-| BIT 7   | BIT 6   | BIT 5   | BIT 4   | BIT 3   | BIT 2   | BIT 1   | BIT 0   |
-|---------|---------|---------|---------|---------|---------|---------|---------|
-| S       | 2 6     | 2 5     | 2 4     | 2 3     | 2 2     | 2 1     | 2 0     |
+| BIT 7 | BIT 6 | BIT 5 | BIT 4 | BIT 3 | BIT 2 | BIT 1 | BIT 0 |
+| - | - | - | - | - | - | - | - |
+| S | 2 6 | 2 5 | 2 4 | 2 3 | 2 2 | 2 1 | 2 0 |
 
 <!-- image -->
 
@@ -289,18 +289,18 @@ Data	 in	 the	 EEPROM	 registers	 is	 retained	 when	 the device	is	powered	down
 
 ## Configuration Register Format
 
-|   BIT 7 | BIT 6   | BIT 5   |   BIT 4 |   BIT 3 |   BIT 2 |   BIT 1 |   BIT 0 |
-|---------|---------|---------|---------|---------|---------|---------|---------|
-|       0 | R1      | R0      |       1 |       1 |       1 |       1 |       1 |
+| BIT 7 | BIT 6 | BIT 5 | BIT 4 | BIT 3 | BIT 2 | BIT 1 | BIT 0 |
+| - | - | - | - | - | - | - | - |
+| 0 | R1 | R0 | 1 | 1 | 1 | 1 | 1 |
 
 ## Table 2. Thermometer Resolution Configuration
 
-|   R1 |   R0 |   RESOLUTION (BITS) | MAX CONVERSION TIME   | MAX CONVERSION TIME   |
-|------|------|---------------------|-----------------------|-----------------------|
-|    0 |    0 |                   9 | 93.75ms               | (t CONV /8)           |
-|    0 |    1 |                  10 | 187.5ms               | (t CONV /4)           |
-|    1 |    0 |                  11 | 375ms                 | (t CONV /2)           |
-|    1 |    1 |                  12 | 750ms                 | (t CONV )             |
+| R1 | R0 | RESOLUTION (BITS) | MAX CONVERSION TIME | MAX CONVERSION TIME |
+| - | - | - | - | - |
+| 0 | 0 | 9 | 93.75ms | (t CONV /8) |
+| 0 | 1 | 10 | 187.5ms | (t CONV /4) |
+| 1 | 0 | 11 | 375ms | (t CONV /2) |
+| 1 | 1 | 12 | 750ms | (t CONV ) |
 
 │
 
@@ -440,13 +440,13 @@ This command recalls the alarm trigger values (T H and T L ) and configuration d
 
 ## Table 3. MAX31820PAR Function Command Set
 
-| COMMAND                   | DESCRIPTION                                                                        | PROTOCOL   | 1-Wire BUS ACTIVITY AFTER COMMAND IS ISSUED        |
-|---------------------------|------------------------------------------------------------------------------------|------------|----------------------------------------------------|
-| Convert T (Note 1)        | Initiates temperature conversion.                                                  | 44h        | None.                                              |
-| Read Scratchpad (Note 2)  | Reads the entire scratchpad including the CRC byte.                                | BEh        | The device transmits up to 9 data bytes to master. |
-| Write Scratchpad (Note 3) | Writes to scratchpad bytes 2, 3, and 4 (T H , T L , and configuration registers).  | 4Eh        | The master transmits 3 data bytes to the device.   |
-| Copy Scratchpad (Note 1)  | Copies T H , T L , and configuration register data from the scratchpad to EEPROM.  | 48h        | None.                                              |
-| Recall E 2                | Recalls T H , T L , and configuration register data from EEPROM to the scratchpad. | B8h        | The device transmits recall status to the master.  |
+| COMMAND | DESCRIPTION | PROTOCOL | 1-Wire BUS ACTIVITY AFTER COMMAND IS ISSUED |
+| - | - | - | - |
+| Convert T (Note 1) | Initiates temperature conversion. | 44h | None. |
+| Read Scratchpad (Note 2) | Reads the entire scratchpad including the CRC byte. | BEh | The device transmits up to 9 data bytes to master. |
+| Write Scratchpad (Note 3) | Writes to scratchpad bytes 2, 3, and 4 (T H , T L , and configuration registers). | 4Eh | The master transmits 3 data bytes to the device. |
+| Copy Scratchpad (Note 1) | Copies T H , T L , and configuration register data from the scratchpad to EEPROM. | 48h | None. |
+| Recall E 2 | Recalls T H , T L , and configuration register data from EEPROM to the scratchpad. | B8h | The device transmits recall status to the master. |
 
 Note 1: The master must enable a strong pullup on the 1-Wire bus during temperature conversions and copies from the scratchpad to	EEPROM.	No	other	bus	activity	can	take	place	during	this	time.
 
@@ -544,40 +544,40 @@ In Table 4 there are multiple devices on the bus. The bus master  initiates  a  
 
 ## Table 4. Operation Example 1
 
-| MASTER MODE   | DATA (LSB FIRST)                   | COMMENTS                                                                                                                                                                                                                                                                  |
-|---------------|------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Tx            | Reset                              | Master issues reset pulse.                                                                                                                                                                                                                                                |
-| Rx            | Presence                           | Devices respond with presence pulse.                                                                                                                                                                                                                                      |
-| Tx            | 55h                                | Master issues Match ROM command.                                                                                                                                                                                                                                          |
-| Tx            | 64-bit ROM code                    | Master sends device ROM code.                                                                                                                                                                                                                                             |
-| Tx            | 44h                                | Master issues Convert T command.                                                                                                                                                                                                                                          |
-| Tx            | DQ line held high by strong pullup | Master applies strong pullup to DQ for the duration of the conversion (t CONV ).                                                                                                                                                                                          |
-| Tx            | Reset                              | Master issues reset pulse.                                                                                                                                                                                                                                                |
-| Rx            | Presence                           | Devices respond with presence pulse.                                                                                                                                                                                                                                      |
-| Tx            | 55h                                | Master issues Match ROM command.                                                                                                                                                                                                                                          |
-| Tx            | 64-bit ROM code                    | Master sends device ROM code.                                                                                                                                                                                                                                             |
-| Tx            | BEh                                | Master issues Read Scratchpad command.                                                                                                                                                                                                                                    |
-| Rx            | 9 data bytes                       | Master reads entire scratchpad including CRC. The master then recalculates the CRC of the first 8 data bytes from the scratchpad and compares the calculated CRC with the read CRC (byte 9). If they match, the master continues; if not, the read operation is repeated. |
+| MASTER MODE | DATA (LSB FIRST) | COMMENTS |
+| - | - | - |
+| Tx | Reset | Master issues reset pulse. |
+| Rx | Presence | Devices respond with presence pulse. |
+| Tx | 55h | Master issues Match ROM command. |
+| Tx | 64-bit ROM code | Master sends device ROM code. |
+| Tx | 44h | Master issues Convert T command. |
+| Tx | DQ line held high by strong pullup | Master applies strong pullup to DQ for the duration of the conversion (t CONV ). |
+| Tx | Reset | Master issues reset pulse. |
+| Rx | Presence | Devices respond with presence pulse. |
+| Tx | 55h | Master issues Match ROM command. |
+| Tx | 64-bit ROM code | Master sends device ROM code. |
+| Tx | BEh | Master issues Read Scratchpad command. |
+| Rx | 9 data bytes | Master reads entire scratchpad including CRC. The master then recalculates the CRC of the first 8 data bytes from the scratchpad and compares the calculated CRC with the read CRC (byte 9). If they match, the master continues; if not, the read operation is repeated. |
 
 ## Table 5. Operation Example 2
 
-| MASTER MODE   | DATA (LSB FIRST)                   | COMMENTS                                                                                                                                                                                                                                                                  |
-|---------------|------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Tx            | Reset                              | Master issues reset pulse.                                                                                                                                                                                                                                                |
-| Rx            | Presence                           | Device responds with presence pulse.                                                                                                                                                                                                                                      |
-| Tx            | CCh                                | Master issues Skip ROM command.                                                                                                                                                                                                                                           |
-| Tx            | 4Eh                                | Master issues Write Scratchpad command.                                                                                                                                                                                                                                   |
-| Tx            | 3 data bytes                       | Master sends 3 data bytes to the scratchpad (T H , T L , and configuration registers).                                                                                                                                                                                    |
-| Tx            | Reset                              | Master issues reset pulse.                                                                                                                                                                                                                                                |
-| Rx            | Presence                           | Device responds with presence pulse.                                                                                                                                                                                                                                      |
-| Tx            | CCh                                | Master issues Skip ROM command.                                                                                                                                                                                                                                           |
-| Tx            | BEh                                | Master issues Read Scratchpad command.                                                                                                                                                                                                                                    |
-| Rx            | 9 data bytes                       | Master reads entire scratchpad including CRC. The master then recalculates the CRC of the first 8 data bytes from the scratchpad and compares the calculated CRC with the read CRC (byte 9). If they match, the master continues; if not, the read operation is repeated. |
-| Tx            | Reset                              | Master issues reset pulse.                                                                                                                                                                                                                                                |
-| Rx            | Presence                           | Device responds with presence pulse.                                                                                                                                                                                                                                      |
-| Tx            | CCh                                | Master issues Skip ROM command.                                                                                                                                                                                                                                           |
-| Tx            | 48h                                | Master issues Copy Scratchpad command.                                                                                                                                                                                                                                    |
-| Tx            | DQ line held high by strong pullup | Master applies strong pullup to DQ for at least 10ms while copy operation is in progress.                                                                                                                                                                                 |
+| MASTER MODE | DATA (LSB FIRST) | COMMENTS |
+| - | - | - |
+| Tx | Reset | Master issues reset pulse. |
+| Rx | Presence | Device responds with presence pulse. |
+| Tx | CCh | Master issues Skip ROM command. |
+| Tx | 4Eh | Master issues Write Scratchpad command. |
+| Tx | 3 data bytes | Master sends 3 data bytes to the scratchpad (T H , T L , and configuration registers). |
+| Tx | Reset | Master issues reset pulse. |
+| Rx | Presence | Device responds with presence pulse. |
+| Tx | CCh | Master issues Skip ROM command. |
+| Tx | BEh | Master issues Read Scratchpad command. |
+| Rx | 9 data bytes | Master reads entire scratchpad including CRC. The master then recalculates the CRC of the first 8 data bytes from the scratchpad and compares the calculated CRC with the read CRC (byte 9). If they match, the master continues; if not, the read operation is repeated. |
+| Tx | Reset | Master issues reset pulse. |
+| Rx | Presence | Device responds with presence pulse. |
+| Tx | CCh | Master issues Skip ROM command. |
+| Tx | 48h | Master issues Copy Scratchpad command. |
+| Tx | DQ line held high by strong pullup | Master applies strong pullup to DQ for at least 10ms while copy operation is in progress. |
 
 │
 
@@ -591,10 +591,10 @@ In  Table  5  there  is  only  one  device  on  the  bus.  The master writes to 
 
 ## Ordering Information
 
-| PART             | TEMP RANGE      | PIN-PACKAGE              |
-|------------------|-----------------|--------------------------|
-| MAX31820PARMCR+  | -55°C to +125°C | 3 TO-92 (straight leads) |
-| MAX31820PARMCR+T | -55°C to +125°C | 3 TO-92 (formed leads)   |
+| PART | TEMP RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX31820PARMCR+ | -55°C to +125°C | 3 TO-92 (straight leads) |
+| MAX31820PARMCR+T | -55°C to +125°C | 3 TO-92 (formed leads) |
 
 +Denotes a lead(Pb)-free/RoHS-compliant package.
 
@@ -604,10 +604,10 @@ T = Tape and reel.
 
 For	the	latest	package	outline	information	and	land	patterns	(footprints),	go	to www.maximintegrated.com/packages .	Note	that	a	'+', '#',	or	'-'	in	the	package	code	indicates	RoHS	status	only.	Package	drawings	may	show	a	different	suffix	character,	but	the	drawing pertains	to	the	package	regardless	of	RoHS	status.
 
-| PACKAGE TYPE             | PACKAGE CODE   | OUTLINE NO.   | LAND PATTERN NO.   |
-|--------------------------|----------------|---------------|--------------------|
-| 3 TO-92 (straight leads) | Q3+1           | 21-0248       | -                  |
-| 3 TO-92 (formed leads)   | Q3+4           | 21-0250       | -                  |
+| PACKAGE TYPE | PACKAGE CODE | OUTLINE NO. | LAND PATTERN NO. |
+| - | - | - | - |
+| 3 TO-92 (straight leads) | Q3+1 | 21-0248 | - |
+| 3 TO-92 (formed leads) | Q3+4 | 21-0250 | - |
 
 ## 1-Wire, Parasite-Power, Ambient Temperature Sensor
 
@@ -615,9 +615,9 @@ For	the	latest	package	outline	information	and	land	patterns	(footprints),	go	to
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 6/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

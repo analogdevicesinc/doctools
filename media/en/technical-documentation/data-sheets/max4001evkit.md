@@ -3,17 +3,17 @@
 
 The MAX4001 evaluation kit (EV kit) is a fully assembled and tested surface-mount circuit board that evaluates the MAX4001 RF-detecting controller in a 9-bump chipscale package (UCSP™). The MAX4001 EV kit includes on-board shutdown control as well as quasi-measurement mode circuitry to provide an easy method to evaluate the MAX4001. The RF input utilizes a 50 Ω SMA connector for convenient connection to test equipment. The MAX4001 EV kit can also be used to evaluate the MAX4000 and MAX4002 RF-detecting controllers.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                      |
-|---------------|-------|------------------------------------------------------------------|
-| C1, C3, C5    |     3 | 0.1µF ±20%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104M |
-| C2            |     1 | Not installed (0402)                                             |
-| C4            |     1 | 2200pF ±10%, 50V X7R ceramic capacitor (0402) TDK C1005X7R1H222K |
-| C6            |     1 | 33pF ±5%, 50V C0G ceramic capacitor (0402) TDK C1005C0G1H330J    |
-| C7, C8        |     2 | 100pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H101J  |
-| JU1, JU2      |     2 | 2-pin headers                                                    |
-| JU3           |     1 | 3-pin header                                                     |
-| R1            |     1 | 100 Ω ±1% resistor (0402)                                        |
-| R2            |     1 | 52.3 Ω ±1% resistor (0402)                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C5 | 3 | 0.1µF ±20%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104M |
+| C2 | 1 | Not installed (0402) |
+| C4 | 1 | 2200pF ±10%, 50V X7R ceramic capacitor (0402) TDK C1005X7R1H222K |
+| C6 | 1 | 33pF ±5%, 50V C0G ceramic capacitor (0402) TDK C1005C0G1H330J |
+| C7, C8 | 2 | 100pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H101J |
+| JU1, JU2 | 2 | 2-pin headers |
+| JU3 | 1 | 3-pin header |
+| R1 | 1 | 100 Ω ±1% resistor (0402) |
+| R2 | 1 | 52.3 Ω ±1% resistor (0402) |
 
 <!-- image -->
 
@@ -29,33 +29,33 @@ The MAX4001 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX4001EVKIT | 0°C to +70°C | 9 UCSP       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX4001EVKIT | 0°C to +70°C | 9 UCSP |
 
 Note: To evaluate the MAX4000 or MAX4002, request a MAX4000EBL  or  a  MAX4002EBL  free  sample  with  the MAX4001EVKIT.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                              |
-|---------------|-------|------------------------------------------|
-| R3            |     1 | 0 Ω ±5% resistor (0402)                  |
-| R4            |     1 | Not installed (0402)                     |
-| R5, R6, R8    |     3 | 10.0k Ω ±1% resistors (0402)             |
-| R7            |     1 | 14.0k Ω ±1% resistor (0402)              |
-| RFIN          |     1 | SMA connector (PC edge-mount)            |
-| U1            |     1 | MAX4001EBL-T (9-bump UCSP) Top mark: ABE |
-| U2            |     1 | MAX4412EXK-T (5-pin SC70) Top mark: ABH  |
-| None          |     3 | Shunts                                   |
-| None          |     1 | MAX4001 EV kit PC board                  |
-| None          |     1 | MAX4000/MAX4001/MAX4002 data sheet       |
-| None          |     1 | MAX4001 EV kit data sheet                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R3 | 1 | 0 Ω ±5% resistor (0402) |
+| R4 | 1 | Not installed (0402) |
+| R5, R6, R8 | 3 | 10.0k Ω ±1% resistors (0402) |
+| R7 | 1 | 14.0k Ω ±1% resistor (0402) |
+| RFIN | 1 | SMA connector (PC edge-mount) |
+| U1 | 1 | MAX4001EBL-T (9-bump UCSP) Top mark: ABE |
+| U2 | 1 | MAX4412EXK-T (5-pin SC70) Top mark: ABH |
+| None | 3 | Shunts |
+| None | 1 | MAX4001 EV kit PC board |
+| None | 1 | MAX4000/MAX4001/MAX4002 data sheet |
+| None | 1 | MAX4001 EV kit data sheet |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| TDK        | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Please indicate that you are using the MAX4001 when contacting this component supplier.
 
@@ -110,11 +110,11 @@ Jumper JU3 controls the CMOS-compatible shutdown pin ( SHDN )  of  the  MAX4001,
 
 ## Table 1. Shutdown Selection
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                  |
-|----------|------------------|----------------------------------------------|
-| JU3      | 1-2              | MAX4001 enabled                              |
-| JU3      | 2-3              | MAX4001 disabled                             |
-| JU3      | Not Installed    | SHDN pin driven by an external signal source |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU3 | 1-2 | MAX4001 enabled |
+| JU3 | 2-3 | MAX4001 disabled |
+| JU3 | Not Installed | SHDN pin driven by an external signal source |
 
 ## Quasi-Measurement Mode
 
@@ -128,10 +128,10 @@ Placing shunts across JU1 and JU2 enables the quasimeasurement mode (which conne
 
 Table 2. Quasi-Measurement Mode Selection
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                     |
-|----------|------------------|---------------------------------|
-| JU1, JU2 | Installed        | Quasi-measurement mode enabled  |
-| JU1, JU2 | Not Installed    | Quasi-measurement mode disabled |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1, JU2 | Installed | Quasi-measurement mode enabled |
+| JU1, JU2 | Not Installed | Quasi-measurement mode disabled |
 
 ## Filter Capacitor Selection
 

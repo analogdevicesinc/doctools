@@ -18,12 +18,12 @@ The MAX30208 evaluation system (EV system) provides a single platform to evaluat
 
 ## MAX30208 EV System Files
 
-| FILE                       | DESCRIPTION          |
-|----------------------------|----------------------|
-| MAX30208EVKitSetupV100.exe | PC GUI Program       |
-| MAX30208_SENSOR_FLEX.zip   | Sch, BOM, PCB Layout |
-| MAX3020x INTERFACE.zip     | Sch, BOM, PCB Layout |
-| MAX32630FTHR.zip           | Sch, BOM, PCB Layout |
+| FILE | DESCRIPTION |
+| - | - |
+| MAX30208EVKitSetupV100.exe | PC GUI Program |
+| MAX30208_SENSOR_FLEX.zip | Sch, BOM, PCB Layout |
+| MAX3020x INTERFACE.zip | Sch, BOM, PCB Layout |
+| MAX32630FTHR.zip | Sch, BOM, PCB Layout |
 
 The GUI and other documentation to use this EV System are available in the MAX30208EVSYS# EV System Design Resources tab.
 
@@ -163,26 +163,26 @@ The MAX30208 EV system provides a single platform to evaluate the functionality 
 
 ## Table 1. Description of Jumpers
 
-| JUMPER   | DESCRIPTION                                   |
-|----------|-----------------------------------------------|
-| J3       | Connect SCL to 4.7kΩ pullup                   |
-| J4       | Connect SDAto 4.7kΩ pullup                    |
-| J5       | Connect VCC to 1.8V of the MAX32630FTHR       |
-| J6       | Connect to I 2 C position                     |
-| J7/J8    | Connect SDA/SCL from MAX23630FTHR to MAX30208 |
+| JUMPER | DESCRIPTION |
+| - | - |
+| J3 | Connect SCL to 4.7kΩ pullup |
+| J4 | Connect SDAto 4.7kΩ pullup |
+| J5 | Connect VCC to 1.8V of the MAX32630FTHR |
+| J6 | Connect to I 2 C position |
+| J7/J8 | Connect SDA/SCL from MAX23630FTHR to MAX30208 |
 
 ## Component  Suppliers
 
-| SUPPLIER        | WEBSITE                      |
-|-----------------|------------------------------|
-| Keystone        | www.keyelco.com              |
-| Analog Devices  | www.analog.com               |
-| Molex           | www.molex.com                |
-| Murata          | www.murata.com               |
-| Panasonic       | www.industrial.panasonic.com |
-| Samtec          | www.samtec.com               |
-| Sullins         | www.sullinscorp.com          |
-| TE Connectivity | www.te.com                   |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Keystone | www.keyelco.com |
+| Analog Devices | www.analog.com |
+| Molex | www.molex.com |
+| Murata | www.murata.com |
+| Panasonic | www.industrial.panasonic.com |
+| Samtec | www.samtec.com |
+| Sullins | www.sullinscorp.com |
+| TE Connectivity | www.te.com |
 
 Note: Indicate that you are using the MAX30208 when contacting these component suppliers.
 
@@ -196,8 +196,8 @@ J10 can also be used to connect a microcontroller other than the MAX32630FTHR to
 
 ## Ordering Information
 
-| PART           | TYPE      |
-|----------------|-----------|
+| PART | TYPE |
+| - | - |
 | MAX30208EVSYS# | EV System |
 
 #Denotes RoHS compliance.
@@ -210,31 +210,31 @@ Other documentation to use this EV System are available in the MAX30208EVSYS# EV
 
 ## MAX30208 Sensor Flex Bill of Materials
 
-| ITEM   | REF_DES   | DNI/DNP   |   QTY | MFG PART #         | MANUFACTURER   | VALUE            | DESCRIPTION                                                                                |
-|--------|-----------|-----------|-------|--------------------|----------------|------------------|--------------------------------------------------------------------------------------------|
-| 1      | C1        | -         |     1 | GRM033C81E104KE14  | MURATA         | 0.1UF            | CAPACITOR; SMT (0201); CERAMIC CHIP; 0.1µF; 25V; TOL = 10%; TG = -55°C TO +105°C; TC = X6S |
-| 2      | U1        | -         |     1 | MAX30208           | ANALOG DEVICES | MAX30208         | EVKIT PART - IC; MAX30208; PACKAGE OUTLINE DRAWING: 21-100265; LGA10                       |
-| 3      | PCB       | -         |     1 | MAX30208SENSORFLEX | ANALOG DEVICES | PCB              | PCB:MAX30208SENSORFLEX                                                                     |
-| 4      | J1        | DNP       |     0 | 5051100692_EDGE    | MOLEX          | 5051100692_ EDGE | CONNECTOR; FEMALE; SMT; FD19 SERIES; RIGHT ANGLE; 6PINS;                                   |
-| TOTAL  | TOTAL     | TOTAL     |     3 |                    |                |                  |                                                                                            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1 | - | 1 | GRM033C81E104KE14 | MURATA | 0.1UF | CAPACITOR; SMT (0201); CERAMIC CHIP; 0.1µF; 25V; TOL = 10%; TG = -55°C TO +105°C; TC = X6S |
+| 2 | U1 | - | 1 | MAX30208 | ANALOG DEVICES | MAX30208 | EVKIT PART - IC; MAX30208; PACKAGE OUTLINE DRAWING: 21-100265; LGA10 |
+| 3 | PCB | - | 1 | MAX30208SENSORFLEX | ANALOG DEVICES | PCB | PCB:MAX30208SENSORFLEX |
+| 4 | J1 | DNP | 0 | 5051100692_EDGE | MOLEX | 5051100692_ EDGE | CONNECTOR; FEMALE; SMT; FD19 SERIES; RIGHT ANGLE; 6PINS; |
+| TOTAL | TOTAL | TOTAL | 3 |  |  |  |  |
 
 ## MAX30208 Interface Board Bill of Materials
 
-| ITEM   | REF_DES               |   QTY | MFG PART #        | MANUFACTURER              | VALUE          | DESCRIPTION                                                                                                                  |
-|--------|-----------------------|-------|-------------------|---------------------------|----------------|------------------------------------------------------------------------------------------------------------------------------|
-| 1      | 3VP3, V1P8            |     2 | 5005              | KEYSTONE                  | N/A            | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.35IN; BOARD HOLE = 0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;   |
-| 2      | GND, SCL, SDA, VDD/DQ |     4 | 5006              | KEYSTONE                  | N/A            | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.35IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| 3      | J1                    |     1 | PPPC161LFBN-RC    | SULLINS ELECTRONICS CORP. | PPPC161LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; LFB SERIES; 2.54MM CONTACT CENTER; STRAIGHT; 16PINS                                         |
-| 4      | J2                    |     1 | PPPC121LFBN-RC    | SULLINS ELECTRONICS CORP  | PPPC121LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; HEADER FEMALE; STRAIGHT; 12PINS                                                             |
-| 5      | J3, J4                |     2 | TSW-102-07-T-S    | SAMTEC                    | TSW-102-07-T-S | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 2PINS; -55°C TO +105°C                                            |
-| 6      | J5, J7, J8            |     3 | TSW-103-07-L-S    | SAMTEC                    | TSW-103-07-L-S | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 3PINS                                                                         |
-| 7      | J6                    |     1 | TSW-103-07-L-D    | SAMTEC                    | TSW-103-07-L-D | CONNECTOR; MALE; THROUGH HOLE; THROUGH HOLE 0.025 POST HEADER; STRAIGHT; 6PINS                                               |
-| 8      | J9                    |     1 | 5051100692        | MOLEX                     | 5051100692     | CONNECTOR; FEMALE; SMT; FD19 SERIES; RIGHT ANGLE; 6PINS                                                                      |
-| 9      | J10                   |     1 | 282834-6          | TE CONNECTIVITY           | 282834-6       | CONNECTOR; FEMALE; THROUGH HOLE; TERMINAL BLOCK PCB MOUNT SIDE WIRE ENTRY STACKING; STRAIGHT; 6PINS                          |
-| 10     | R1, R2                |     2 | ERJ-2RKF4701      | PANASONIC                 | 4.7K           | RESISTOR; 0402; 4.7K Ω ; 1%; 100PPM; 0.10W; THICK FILM                                                                       |
-| 11     | U1                    |     1 | DS2484R+          | ANALOG DEVICES            | DS2484R+       | IC; INFC; SINGLE-CHANNEL 1-WIRE MASTER WITH ADJUSTABLE TIMING AND SLEEP MODE; SOT23-6                                        |
-| 12     | PCB                   |     1 | MAX3020XINTERFACE | ANALOG DEVICES            | PCB            | PCB:MAX3020XINTERFACE                                                                                                        |
-| TOTAL  |                       |    20 |                   |                           |                |                                                                                                                              |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 | 3VP3, V1P8 | 2 | 5005 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.35IN; BOARD HOLE = 0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 2 | GND, SCL, SDA, VDD/DQ | 4 | 5006 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.35IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 3 | J1 | 1 | PPPC161LFBN-RC | SULLINS ELECTRONICS CORP. | PPPC161LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; LFB SERIES; 2.54MM CONTACT CENTER; STRAIGHT; 16PINS |
+| 4 | J2 | 1 | PPPC121LFBN-RC | SULLINS ELECTRONICS CORP | PPPC121LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; HEADER FEMALE; STRAIGHT; 12PINS |
+| 5 | J3, J4 | 2 | TSW-102-07-T-S | SAMTEC | TSW-102-07-T-S | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 2PINS; -55°C TO +105°C |
+| 6 | J5, J7, J8 | 3 | TSW-103-07-L-S | SAMTEC | TSW-103-07-L-S | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 3PINS |
+| 7 | J6 | 1 | TSW-103-07-L-D | SAMTEC | TSW-103-07-L-D | CONNECTOR; MALE; THROUGH HOLE; THROUGH HOLE 0.025 POST HEADER; STRAIGHT; 6PINS |
+| 8 | J9 | 1 | 5051100692 | MOLEX | 5051100692 | CONNECTOR; FEMALE; SMT; FD19 SERIES; RIGHT ANGLE; 6PINS |
+| 9 | J10 | 1 | 282834-6 | TE CONNECTIVITY | 282834-6 | CONNECTOR; FEMALE; THROUGH HOLE; TERMINAL BLOCK PCB MOUNT SIDE WIRE ENTRY STACKING; STRAIGHT; 6PINS |
+| 10 | R1, R2 | 2 | ERJ-2RKF4701 | PANASONIC | 4.7K | RESISTOR; 0402; 4.7K Ω ; 1%; 100PPM; 0.10W; THICK FILM |
+| 11 | U1 | 1 | DS2484R+ | ANALOG DEVICES | DS2484R+ | IC; INFC; SINGLE-CHANNEL 1-WIRE MASTER WITH ADJUSTABLE TIMING AND SLEEP MODE; SOT23-6 |
+| 12 | PCB | 1 | MAX3020XINTERFACE | ANALOG DEVICES | PCB | PCB:MAX3020XINTERFACE |
+| TOTAL |  | 20 |  |  |  |  |
 
 │
 
@@ -322,10 +322,10 @@ MAX30208 EV Kit Interface Board PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                       | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 6/19            | Initial release                                                                                   | -               |
-|                 1 | 6/24            | Added Notes under Quick Start section and updated web hyperlink, replaced MAXIM to Analog Devices | 1, 2, 6, 7      |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/19 | Initial release | - |
+| 1 | 6/24 | Added Notes under Quick Start section and updated web hyperlink, replaced MAXIM to Analog Devices | 1, 2, 6, 7 |
 
 <!-- image -->
 

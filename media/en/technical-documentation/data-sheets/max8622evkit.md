@@ -5,13 +5,13 @@
 
 The MAX8622 evaluation kit (EV kit) is a fully assembled and tested circuit for evaluating the MAX8622 Xenon flash  charger. The MAX8622 EV kit operates from a 2.5V to 5.5V supply, and charges a 150µF capacitor to 300V. Battery voltages as low as 1.5V can be used to supply the inductor primary current. The current limit on the EV kit is set to the default of 1.6A, but is easily adjusted by adding a resistor. An LED indicator on the EV kit lights up when the charging cycle is complete.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                 |
-|---------------|-------|---------------------------------------------------------------------------------------------|
-| C1            |     1 | 1µF ± 20%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J105M Taiyo Yuden JMK105 BJ105MV  |
-| C2            |     1 | 10µF ± 20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M Taiyo Yuden JMK212 BJ106MG |
-| C3            |     1 | 150µF ± 20%, 330V electrolytic capacitor Rubycon 330 FW 150V 13.2mm x 36mm                  |
-| D1            |     1 | Dual series diode (SOT23) Philips BAV23S Central CMPD2004S                                  |
-| D2            |     1 | LED, amber (0603) Panasonic LNJ412K84RA                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ± 20%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J105M Taiyo Yuden JMK105 BJ105MV |
+| C2 | 1 | 10µF ± 20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M Taiyo Yuden JMK212 BJ106MG |
+| C3 | 1 | 150µF ± 20%, 330V electrolytic capacitor Rubycon 330 FW 150V 13.2mm x 36mm |
+| D1 | 1 | Dual series diode (SOT23) Philips BAV23S Central CMPD2004S |
+| D2 | 1 | LED, amber (0603) Panasonic LNJ412K84RA |
 
 ## MAX8622 Evaluation Kit Evaluates:  MAX8622
 
@@ -26,27 +26,27 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE        |
-|--------------|------------------|-------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8622EVKIT | 0 ° C to +70 ° C | 10 TDFN 3mm x 3mm |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                    |
-|---------------|-------|--------------------------------|
-| JU1           |     1 | 2-pin header                   |
-| JU2           |     1 | 3-pin header                   |
-| JU3, JU4      |     2 | PC board shorts                |
-| R1, R2        |     2 | 124k Ω ± 1% resistors (1206)   |
-| R3            |     1 | 1k Ω ± 1% resistor (0402)      |
-| R4, R5, R7    |     0 | Not installed (0402)           |
-| R6            |     1 | 200 Ω ± 5% resistor (0805)     |
-| R8-R13        |     6 | 91k Ω ± 5% resistors (1206)    |
-| SW1           |     1 | SPDT toggle switch             |
-| T1            |     1 | Transformer TDK LDT565630T-011 |
-| U1            |     1 | MAX8622ETB+                    |
-| -             |     2 | Shunts, 2 position             |
-| -             |     1 | MAX8622EVKIT PC board          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1 | 1 | 2-pin header |
+| JU2 | 1 | 3-pin header |
+| JU3, JU4 | 2 | PC board shorts |
+| R1, R2 | 2 | 124k Ω ± 1% resistors (1206) |
+| R3 | 1 | 1k Ω ± 1% resistor (0402) |
+| R4, R5, R7 | 0 | Not installed (0402) |
+| R6 | 1 | 200 Ω ± 5% resistor (0805) |
+| R8-R13 | 6 | 91k Ω ± 5% resistors (1206) |
+| SW1 | 1 | SPDT toggle switch |
+| T1 | 1 | Transformer TDK LDT565630T-011 |
+| U1 | 1 | MAX8622ETB+ |
+| - | 2 | Shunts, 2 position |
+| - | 1 | MAX8622EVKIT PC board |
 
 ## MAX8622 Evaluation Kit Evaluates:  MAX8622
 
@@ -71,12 +71,12 @@ Follow the steps below to verify board operation. LETHAL VOLTAGES ARE PRESENT in
 
 ## Table 1.  Jumper Settings
 
-| JUMPER   | FUNCTION                                                                                                                                                                                                                                       |
-|----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | Shorts V CC (IC supply) to BATT (transformer primary supply). Short JU1 for single-supply 2.5V to 5.5V operation. Open JU1 for separate V CC (2.5V to 5.5V) and BATT (1.5V to 5.5V) supplies.                                                  |
-| JU2      | Enable. Short pins 1-2 for low-power shutdown mode, or short pins 2-3 to enable the circuit. To use an externally supplied enable signal, remove the shunt and connect the enable signal to the pad labeled EN.                                |
-| JU3      | Connects UVI to VCC. Leave JU3 shorted to disable the UVI feature. Cut JU3 and install resistor R5 to set the UVI threshold. Refer to the MAX8622 data sheet for information on selecting the value for R5.                                    |
-| JU4      | Connects ISET to VCC. Leave JU4 shorted for the default 1.6A current limit. To set the current limit lower, cut the trace shorting JU4 and install resistor R4. Refer to the MAX8622 data sheet for information on selecting the value for R4. |
+| JUMPER | FUNCTION |
+| - | - |
+| JU1 | Shorts V CC (IC supply) to BATT (transformer primary supply). Short JU1 for single-supply 2.5V to 5.5V operation. Open JU1 for separate V CC (2.5V to 5.5V) and BATT (1.5V to 5.5V) supplies. |
+| JU2 | Enable. Short pins 1-2 for low-power shutdown mode, or short pins 2-3 to enable the circuit. To use an externally supplied enable signal, remove the shunt and connect the enable signal to the pad labeled EN. |
+| JU3 | Connects UVI to VCC. Leave JU3 shorted to disable the UVI feature. Cut JU3 and install resistor R5 to set the UVI threshold. Refer to the MAX8622 data sheet for information on selecting the value for R5. |
+| JU4 | Connects ISET to VCC. Leave JU4 shorted for the default 1.6A current limit. To set the current limit lower, cut the trace shorting JU4 and install resistor R4. Refer to the MAX8622 data sheet for information on selecting the value for R4. |
 
 - 8) Set SW1 to the left position to disconnect the discharge resistors.
 - 9) Turn on the power supply.
@@ -113,17 +113,17 @@ where, VFB is 1.25V. Make sure the voltage rating of the resistors  is  sufficie
 
 Table 2.  Component Suppliers
 
-| SUPPLIER               | PHONE          | WEB                            | COMPONENTS                  |
-|------------------------|----------------|--------------------------------|-----------------------------|
-| Central Semiconductor  | 631-435-1110   | www.centralsemi.com            | Diodes                      |
-| Kamaya                 | 260-489-1533   | www.kamaya.com                 | Resistors                   |
-| Panasonic              | 714-373-7939   | www.panasonic.com              | Capacitors, LEDs, Resistors |
-| Philips Semiconductor  | 408-474-8142   | www.semiconductors.philips.com | Diodes                      |
-| Rubycon                | 408-467-3864   | www.rubycon.com                | Capacitors                  |
-| Taiyo Yuden            | 408-573-4150   | www.t-yuden.com                | Capacitors                  |
-| TDK                    | 847-803-6100   | www.component.tdk.com          | Capacitors, Transformers    |
-| Tokyo Coil Engineering | 81-426-56-6262 | www.tokyo-coil.co.jp           | Transformers                |
-| Vishay                 | 402-563-6866   | www.vishay.com                 | Resistors                   |
+| SUPPLIER | PHONE | WEB | COMPONENTS |
+| - | - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com | Diodes |
+| Kamaya | 260-489-1533 | www.kamaya.com | Resistors |
+| Panasonic | 714-373-7939 | www.panasonic.com | Capacitors, LEDs, Resistors |
+| Philips Semiconductor | 408-474-8142 | www.semiconductors.philips.com | Diodes |
+| Rubycon | 408-467-3864 | www.rubycon.com | Capacitors |
+| Taiyo Yuden | 408-573-4150 | www.t-yuden.com | Capacitors |
+| TDK | 847-803-6100 | www.component.tdk.com | Capacitors, Transformers |
+| Tokyo Coil Engineering | 81-426-56-6262 | www.tokyo-coil.co.jp | Transformers |
+| Vishay | 402-563-6866 | www.vishay.com | Resistors |
 
 Note: Indicate you are using the MAX8622 when contacting these manufacturers.
 

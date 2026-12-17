@@ -7,16 +7,16 @@ The MAX17108 evaluation kit (EV kit) is a fully assembled and tested surface-mou
 
 The EV kit operates from a DC supply voltage of +6V to +20V for the MAX17108 AVDD input. The EV kit also requires a +12V to +38V power supply and a -14V to -4V negative power supply for the MAX17108 levelshifting scan-driver circuitry. A PCB pad is provided to monitor the output of an independent op amp, which is configured to half the AVDD input voltage and is capable of providing up to 200mA of short-circuit current.
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                         |
-|-------------------|-------|---------------------------------------------------------------------|
-| C1, C88, C89, C90 |     0 | Not installed, ceramic capacitors (1206)                            |
-| C2                |     1 | 1µF ±10%, 25V X5R ceramic capacitor (0603) Murata GRM188R61E104K    |
-| C3, C4            |     0 | Not installed, ceramic capacitors (0603)                            |
-| C5, C6, C7        |     3 | 1µF ±10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H105K   |
-| C8-C13            |     6 | 1000pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H102J |
-| C14-C25           |    12 | 1800pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H182J |
-| C26-C31           |     6 | 680pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H681J  |
-| C32-C37           |     6 | 220pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H221J  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C88, C89, C90 | 0 | Not installed, ceramic capacitors (1206) |
+| C2 | 1 | 1µF ±10%, 25V X5R ceramic capacitor (0603) Murata GRM188R61E104K |
+| C3, C4 | 0 | Not installed, ceramic capacitors (0603) |
+| C5, C6, C7 | 3 | 1µF ±10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H105K |
+| C8-C13 | 6 | 1000pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H102J |
+| C14-C25 | 12 | 1800pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H182J |
+| C26-C31 | 6 | 680pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H681J |
+| C32-C37 | 6 | 220pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H221J |
 
 ## Features
 
@@ -30,21 +30,21 @@ The EV kit operates from a DC supply voltage of +6V to +20V for the MAX17108 AVD
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17108EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                                               |   QTY | DESCRIPTION                                                           |
-|-----------------------------------------------------------|-------|-----------------------------------------------------------------------|
-| C38-C43, C62, C64, C65, C66, C68, C70, C72, C73, C74, C76 |    16 | 100pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H101J    |
-| C44-C49, C67, C75                                         |     8 | 10pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H100J     |
-| C50-C55                                                   |     6 | 51pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H510J     |
-| C56-C61                                                   |     6 | 4pF ±0.25pF, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H4R0C  |
-| C63, C69, C71, C77                                        |     4 | 12pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H120J     |
-| C78, C79, C84, C85                                        |     4 | 1.5pF ±0.25pF, 50V C0G ceramic capacitors (0402) Murata GRM155C1H1R5C |
-| C80-C83                                                   |     4 | 3pF ±0.25pF, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H3R0C  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C38-C43, C62, C64, C65, C66, C68, C70, C72, C73, C74, C76 | 16 | 100pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H101J |
+| C44-C49, C67, C75 | 8 | 10pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H100J |
+| C50-C55 | 6 | 51pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H510J |
+| C56-C61 | 6 | 4pF ±0.25pF, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H4R0C |
+| C63, C69, C71, C77 | 4 | 12pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H120J |
+| C78, C79, C84, C85 | 4 | 1.5pF ±0.25pF, 50V C0G ceramic capacitors (0402) Murata GRM155C1H1R5C |
+| C80-C83 | 4 | 3pF ±0.25pF, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H3R0C |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim's website at www.maxim-ic.com.
 
@@ -54,34 +54,34 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 *EP = Exposed pad.
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                                        |
-|-----------------------------|-------|--------------------------------------------------------------------|
-| C86                         |     1 | 0.1µF ±10%, 25V X5R ceramic capacitor (0603) Murata GRM188R61E104K |
-| C87                         |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106M |
-| GND                         |     1 | Miniature black test point                                         |
-| JU1, JU12-JU21              |    11 | 3-pin headers                                                      |
-| JU2-JU11                    |    10 | 2-pin headers                                                      |
-| LDO_OUT, TP1-TP10           |    11 | Miniature red test points                                          |
-| R1, R2                      |     2 | 100k Ω ±1% resistors (0402)                                        |
-| R3, R8, R13, R18, R23, R28  |     6 | 64.9 Ω ±1%, 1/2W resistors (2010)                                  |
-| R4, R9, R14, R19, R24, R29  |     6 | 64.9 Ω ±1%, 1/4W resistors (1206)                                  |
-| R5, R10, R15, R20, R25, R30 |     6 | 64.9 Ω ±1% resistors (0603)                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C86 | 1 | 0.1µF ±10%, 25V X5R ceramic capacitor (0603) Murata GRM188R61E104K |
+| C87 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106M |
+| GND | 1 | Miniature black test point |
+| JU1, JU12-JU21 | 11 | 3-pin headers |
+| JU2-JU11 | 10 | 2-pin headers |
+| LDO_OUT, TP1-TP10 | 11 | Miniature red test points |
+| R1, R2 | 2 | 100k Ω ±1% resistors (0402) |
+| R3, R8, R13, R18, R23, R28 | 6 | 64.9 Ω ±1%, 1/2W resistors (2010) |
+| R4, R9, R14, R19, R24, R29 | 6 | 64.9 Ω ±1%, 1/4W resistors (1206) |
+| R5, R10, R15, R20, R25, R30 | 6 | 64.9 Ω ±1% resistors (0603) |
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                                               |
-|-----------------------------|-------|---------------------------------------------------------------------------|
-| R6, R11, R16, R21, R26, R31 |     6 | 124 Ω ±1% resistors (0603)                                                |
-| R7, R12, R17, R22, R27, R32 |     6 | 249 Ω ±1% resistors (0603)                                                |
-| R33-R38                     |     6 | 178 Ω ±1% resistors (0603)                                                |
-| R39-R44                     |     6 | 10 Ω ±5% resistors (0603)                                                 |
-| R45-R54                     |    10 | 100k Ω ±5% resistors (0603)                                               |
-| R55                         |     1 | 100k Ω ±1% resistor (0603)                                                |
-| R56                         |     1 | 100k Ω single-turn potentiometer                                          |
-| R57                         |     1 | 30.1k Ω ±1% resistor (0603)                                               |
-| SW1                         |     1 | 10-position DIP switch                                                    |
-| U1                          |     1 | 10-channel scan driver with op amp (28 TQFN-EP*) Maxim MAX17108ETI+       |
-| U2                          |     1 | Adjustable LDO regulator (8 TDFN-EP*) Maxim MAX6771TALD2+ (Top Mark +BEG) |
-| -                           |    21 | Shunts (JU1-JU21)                                                         |
-| -                           |     1 | PCB: MAX17108 Evaluation Kit+                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R6, R11, R16, R21, R26, R31 | 6 | 124 Ω ±1% resistors (0603) |
+| R7, R12, R17, R22, R27, R32 | 6 | 249 Ω ±1% resistors (0603) |
+| R33-R38 | 6 | 178 Ω ±1% resistors (0603) |
+| R39-R44 | 6 | 10 Ω ±5% resistors (0603) |
+| R45-R54 | 10 | 100k Ω ±5% resistors (0603) |
+| R55 | 1 | 100k Ω ±1% resistor (0603) |
+| R56 | 1 | 100k Ω single-turn potentiometer |
+| R57 | 1 | 30.1k Ω ±1% resistor (0603) |
+| SW1 | 1 | 10-position DIP switch |
+| U1 | 1 | 10-channel scan driver with op amp (28 TQFN-EP*) Maxim MAX17108ETI+ |
+| U2 | 1 | Adjustable LDO regulator (8 TDFN-EP*) Maxim MAX6771TALD2+ (Top Mark +BEG) |
+| - | 21 | Shunts (JU1-JU21) |
+| - | 1 | PCB: MAX17108 Evaluation Kit+ |
 
 ## Procedure
 
@@ -93,8 +93,8 @@ The MAX17108 EV kit is fully assembled and tested. Follow the steps below to ver
 
 ## Component Supplier
 
-| SUPPLIER              | PHONE       | WEBSITE        |
-|-----------------------|-------------|----------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Mfg. Co., Ltd. | 770-36-1300 | www.murata.com |
 
 Note:
@@ -152,10 +152,10 @@ Jumper JU1 configures the input power source for GON2. Install a shunt across pi
 
 ## Table 1. GON2 Power Source Selection (JU1)
 
-| SHUNT POSITION   | GON2 IC PIN                                                  |
-|------------------|--------------------------------------------------------------|
-| 1-2              | Connected to GON1                                            |
-| 2-3              | Connected to external power source at GON2 and PGND PCB pads |
+| SHUNT POSITION | GON2 IC PIN |
+| - | - |
+| 1-2 | Connected to GON1 |
+| 2-3 | Connected to external power source at GON2 and PGND PCB pads |
 
 Additional surface-mount 1206 PCB pads are provided for adding additional bulk capacitance at C1, C88, C89, and C90 when interfacing long wires to the EV kit's AVDD, GON1, GON2, and GOFF power-supply inputs.
 
@@ -169,10 +169,10 @@ The MAX17108 EV kit provides resistor/capacitor loads for  each output channel t
 
 ## Table 2. Output Load Connection (JU2-JU11)
 
-| SHUNT POSITION   | MAX17108 Y1 - Y10 OUTPUTS   | EV KIT FUNCTION                    |
-|------------------|-----------------------------|------------------------------------|
-| Installed        | Connected to RC loads       | Outputs monitored at shunts        |
-| Not installed    | Disconnected from RC load   | No-load condition for scan drivers |
+| SHUNT POSITION | MAX17108 Y1 - Y10 OUTPUTS | EV KIT FUNCTION |
+| - | - | - |
+| Installed | Connected to RC loads | Outputs monitored at shunts |
+| Not installed | Disconnected from RC load | No-load condition for scan drivers |
 
 ## Inputs (A\_) Logic-Level Selection (JU12-JU21)
 
@@ -180,11 +180,11 @@ Jumpers JU12-JU21 configure the MAX17108 EV kit's A1-A10 inputs to accept either
 
 ## Table 3. Logic Input Configuration (JU12-JU21)
 
-| SHUNT POSITION   | SW1 POSITION   | A_ INPUT LOGIC LEVEL                     |
-|------------------|----------------|------------------------------------------|
-| 1-2              | X              | Square wave applied at SIGNAL_IN PCB pad |
-| 2-3              | Off            | Low                                      |
-| 2-3              | On             | High                                     |
+| SHUNT POSITION | SW1 POSITION | A_ INPUT LOGIC LEVEL |
+| - | - | - |
+| 1-2 | X | Square wave applied at SIGNAL_IN PCB pad |
+| 2-3 | Off | Low |
+| 2-3 | On | High |
 
 X = Don't care.
 

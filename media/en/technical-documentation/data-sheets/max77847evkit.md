@@ -55,27 +55,27 @@ The default configuration of the MAX77847 EV Kit is based on the default jumper 
 
 ## Table 1. MAX77847 EV Kit Specifications
 
-| PARAMETER                                 | CONDITIONS                                                                            | MIN   | TYP*   | MAX   | UNITS   |
-|-------------------------------------------|---------------------------------------------------------------------------------------|-------|--------|-------|---------|
-| Input Voltage Range**                     | V IN ≥ 2.3V or V OUT ≥ 2.3V                                                           | 1.8   |        | 5.5   | V       |
-| Output Voltage Range**                    | V IN ≥ 2.3V or V OUT ≥ 2.3V, Selectable through R SEL , Default = 3.3V (R SEL = 0 Ω ) | 1.8   |        | 5.2   | V       |
-| Input Voltage Undervoltage Lockout (UVLO) | V IN Rising                                                                           | 1.70  | 1.75   | 1.80  | V       |
-|                                           | V IN Falling                                                                          | 1.63  | 1.68   | 1.73  | V       |
-| Quiescent Current                         | EN = HIGH, FPWM = LOW, T J = -40°C to +85°C, No Switching                             |       | 14     | 35    | µA      |
-| Quiescent Current                         | EN = HIGH, FPWM = HIGH, T J = -40°C to +125°C                                         |       | 3      |       | mA      |
-| Output Current                            |                                                                                       |       |        | 3     | A       |
-| Operating Input Voltage Range             |                                                                                       | 1.8   |        | 5.5   | V       |
+| PARAMETER | CONDITIONS | MIN | TYP* | MAX | UNITS |
+| - | - | - | - | - | - |
+| Input Voltage Range** | V IN ≥ 2.3V or V OUT ≥ 2.3V | 1.8 |  | 5.5 | V |
+| Output Voltage Range** | V IN ≥ 2.3V or V OUT ≥ 2.3V, Selectable through R SEL , Default = 3.3V (R SEL = 0 Ω ) | 1.8 |  | 5.2 | V |
+| Input Voltage Undervoltage Lockout (UVLO) | V IN Rising | 1.70 | 1.75 | 1.80 | V |
+|  | V IN Falling | 1.63 | 1.68 | 1.73 | V |
+| Quiescent Current | EN = HIGH, FPWM = LOW, T J = -40°C to +85°C, No Switching |  | 14 | 35 | µA |
+| Quiescent Current | EN = HIGH, FPWM = HIGH, T J = -40°C to +125°C |  | 3 |  | mA |
+| Output Current |  |  |  | 3 | A |
+| Operating Input Voltage Range |  | 1.8 |  | 5.5 | V |
 
 ## Table 2. Jumper Connection Guide
 
-| JUMPER   | NODE   | SHUNT POSITION   | FUNCTION                                                                                                   |
-|----------|--------|------------------|------------------------------------------------------------------------------------------------------------|
-| J1       | EN     | 1-2*             | Connects EN to Logic High voltage through 100k Ω resistor to enable MAX77847.                              |
-| J1       | EN     | 2-3              | Connects EN to GND to disable MAX77847.                                                                    |
-| J2       | GPI    | 1-2              | Connects GPI to Logic High voltage through 15k Ω resistor to enable FPWM/DVS.                              |
-| J2       | GPI    | 2-3*             | Connects GPI to GND to disable FPWM/DVS.                                                                   |
-| J4       | SEL    | 1-2*             | Connects SEL pin to Potentiometer (R3) to select the output voltage.                                       |
-| J4       | SEL    | Not Installed    | Connects SEL pin to GND through 0 Ω resistor (not populated by default) for default output voltage = 3.3V. |
+| JUMPER | NODE | SHUNT POSITION | FUNCTION |
+| - | - | - | - |
+| J1 | EN | 1-2* | Connects EN to Logic High voltage through 100k Ω resistor to enable MAX77847. |
+| J1 | EN | 2-3 | Connects EN to GND to disable MAX77847. |
+| J2 | GPI | 1-2 | Connects GPI to Logic High voltage through 15k Ω resistor to enable FPWM/DVS. |
+| J2 | GPI | 2-3* | Connects GPI to GND to disable FPWM/DVS. |
+| J4 | SEL | 1-2* | Connects SEL pin to Potentiometer (R3) to select the output voltage. |
+| J4 | SEL | Not Installed | Connects SEL pin to GND through 0 Ω resistor (not populated by default) for default output voltage = 3.3V. |
 
 Evaluates: MAX77847
 
@@ -83,14 +83,14 @@ Evaluates: MAX77847
 
 ## Evaluates: MAX77847
 
-| JUMPER   | NODE       | SHUNT POSITION   | FUNCTION                                                                                                           |
-|----------|------------|------------------|--------------------------------------------------------------------------------------------------------------------|
-| J5       | Logic High | 1-2              | Selects Logic High Pull Up voltage to V IO which should be applied externally, for operation with I 2 C interface. |
-| J5       | Logic High | 2-3*             | Selects Logic High Pull Up voltage to be same as input voltage V IN , for Standalone Operation.                    |
-| J6       | SCL        | 1-2*             | Connects SCL pin to Logic High voltage through a 2.2k Ω resistor.                                                  |
-| J6       | SCL        | 2-3              | Connects to SCL pin to GND.                                                                                        |
-| J7       | SDA        | 1-2*             | Connects SDA pin to Logic High voltage through a 2.2k Ω resistor.                                                  |
-| J7       | SDA        | 2-3              | Connects SDA pin to GND.                                                                                           |
+| JUMPER | NODE | SHUNT POSITION | FUNCTION |
+| - | - | - | - |
+| J5 | Logic High | 1-2 | Selects Logic High Pull Up voltage to V IO which should be applied externally, for operation with I 2 C interface. |
+| J5 | Logic High | 2-3* | Selects Logic High Pull Up voltage to be same as input voltage V IN , for Standalone Operation. |
+| J6 | SCL | 1-2* | Connects SCL pin to Logic High voltage through a 2.2k Ω resistor. |
+| J6 | SCL | 2-3 | Connects to SCL pin to GND. |
+| J7 | SDA | 1-2* | Connects SDA pin to Logic High voltage through a 2.2k Ω resistor. |
+| J7 | SDA | 2-3 | Connects SDA pin to GND. |
 
 ## Quick Start Guide
 
@@ -190,23 +190,23 @@ Note: The output voltage at startup is limited to 2.3V to 5.2V due to the bias v
 
 ## Table 3. MAX77847 RSEL Selection Table
 
-| R SEL (kΩ)   |   V OUT (V) | SLAVE ADDRESS (7bit)   |
-|--------------|-------------|------------------------|
-| Short (0)    |         3.3 | 110 0111b (0x67)       |
-| 4.99         |         2.3 | 110 0111b (0x67)       |
-| 5.90         |         2.5 | 110 0111b (0x67)       |
-| 7.15         |         2.6 | 110 0111b (0x67)       |
-| 8.45         |         2.7 | 110 0111b (0x67)       |
-| 10.0         |         2.8 | 110 0111b (0x67)       |
-| 11.8         |         2.9 | 110 0111b (0x67)       |
-| 14.0         |         3   | 110 0111b (0x67)       |
-| 16.9         |         3.4 | 110 0111b (0x67)       |
-| 20.0         |         3.6 | 110 0111b (0x67)       |
-| 23.7         |         3.8 | 110 0111b (0x67)       |
-| 28.0         |         4   | 110 0111b (0x67)       |
-| 34.0         |         4.2 | 110 0111b (0x67)       |
-| 40.2         |         4.5 | 110 0111b (0x67)       |
-| 47.5         |         5   | 110 0111b (0x67)       |
+| R SEL (kΩ) | V OUT (V) | SLAVE ADDRESS (7bit) |
+| - | - | - |
+| Short (0) | 3.3 | 110 0111b (0x67) |
+| 4.99 | 2.3 | 110 0111b (0x67) |
+| 5.90 | 2.5 | 110 0111b (0x67) |
+| 7.15 | 2.6 | 110 0111b (0x67) |
+| 8.45 | 2.7 | 110 0111b (0x67) |
+| 10.0 | 2.8 | 110 0111b (0x67) |
+| 11.8 | 2.9 | 110 0111b (0x67) |
+| 14.0 | 3 | 110 0111b (0x67) |
+| 16.9 | 3.4 | 110 0111b (0x67) |
+| 20.0 | 3.6 | 110 0111b (0x67) |
+| 23.7 | 3.8 | 110 0111b (0x67) |
+| 28.0 | 4 | 110 0111b (0x67) |
+| 34.0 | 4.2 | 110 0111b (0x67) |
+| 40.2 | 4.5 | 110 0111b (0x67) |
+| 47.5 | 5 | 110 0111b (0x67) |
 
 319-101020; Rev 0; 8/23
 
@@ -216,25 +216,25 @@ Evaluates: MAX77847
 
 ## Evaluates: MAX77847
 
-| R SEL (kΩ)   |   V OUT (V) | SLAVE ADDRESS (7bit)   |
-|--------------|-------------|------------------------|
-| 56.2         |         5.2 | 110 1111b (0x6F)       |
-| 66.5         |         3.3 | 110 1111b (0x6F)       |
-| 80.6         |         2.3 | 110 1111b (0x6F)       |
-| 95.3         |         2.5 | 110 1111b (0x6F)       |
-| 113          |         2.6 | 110 1111b (0x6F)       |
-| 133          |         2.7 | 110 1111b (0x6F)       |
-| 162          |         2.8 | 110 1111b (0x6F)       |
-| 192          |         2.9 | 110 1111b (0x6F)       |
-| 226          |         3   | 110 1111b (0x6F)       |
-| 267          |         3.4 | 110 1111b (0x6F)       |
-| 324          |         3.6 | 110 1111b (0x6F)       |
-| 383          |         3.8 | 110 1111b (0x6F)       |
-| 452          |         4   | 110 1111b (0x6F)       |
-| 536          |         4.2 | 110 1111b (0x6F)       |
-| 634          |         4.5 | 110 1111b (0x6F)       |
-| 768          |         5   | 110 1111b (0x6F)       |
-| 909 or Open  |         5.2 | 110 1111b (0x6F)       |
+| R SEL (kΩ) | V OUT (V) | SLAVE ADDRESS (7bit) |
+| - | - | - |
+| 56.2 | 5.2 | 110 1111b (0x6F) |
+| 66.5 | 3.3 | 110 1111b (0x6F) |
+| 80.6 | 2.3 | 110 1111b (0x6F) |
+| 95.3 | 2.5 | 110 1111b (0x6F) |
+| 113 | 2.6 | 110 1111b (0x6F) |
+| 133 | 2.7 | 110 1111b (0x6F) |
+| 162 | 2.8 | 110 1111b (0x6F) |
+| 192 | 2.9 | 110 1111b (0x6F) |
+| 226 | 3 | 110 1111b (0x6F) |
+| 267 | 3.4 | 110 1111b (0x6F) |
+| 324 | 3.6 | 110 1111b (0x6F) |
+| 383 | 3.8 | 110 1111b (0x6F) |
+| 452 | 4 | 110 1111b (0x6F) |
+| 536 | 4.2 | 110 1111b (0x6F) |
+| 634 | 4.5 | 110 1111b (0x6F) |
+| 768 | 5 | 110 1111b (0x6F) |
+| 909 or Open | 5.2 | 110 1111b (0x6F) |
 
 ## High-Temperature Testing
 
@@ -260,11 +260,11 @@ Warning: It is important not to connect the electronic load or DC power supply t
 
 ## Table 4. Usage of Critical Test Points
 
-| LOAD TRANSIENT, OUTPUT RIPPLE   | LOAD REGULATION, LINE REGULATION,   | EFFICIENCY     | EFFICIENCY    | SWITCHING NODE   | SWITCHING NODE   |
-|---------------------------------|-------------------------------------|----------------|---------------|------------------|------------------|
-|                                 | V OUT ACCURACY                      | OUTPUT VOLTAGE | INPUT VOLTAGE | LX1              | LX2              |
-| V OUT                           | V OUT                               | V OUT          | V IN          | LX1              | LX2              |
-| (OUT1)                          | (OUTS, PGNDS2)                      | (OUTS, PGNDS2) | (INS, PGNDS1) | (LX1)            | (LX2)            |
+| LOAD TRANSIENT, OUTPUT RIPPLE | LOAD REGULATION, LINE REGULATION, | EFFICIENCY | EFFICIENCY | SWITCHING NODE | SWITCHING NODE |
+| - | - | - | - | - | - |
+|  | V OUT ACCURACY | OUTPUT VOLTAGE | INPUT VOLTAGE | LX1 | LX2 |
+| V OUT | V OUT | V OUT | V IN | LX1 | LX2 |
+| (OUT1) | (OUTS, PGNDS2) | (OUTS, PGNDS2) | (INS, PGNDS1) | (LX1) | (LX2) |
 
 Evaluates: MAX77847
 
@@ -370,29 +370,29 @@ Figure 12. MAX77847 EV Kit GUI Software Register Map Tab
 
 <!-- image -->
 
-| PART           | U1 IC         | DEFAULT OUTPUT VOLTAGE   | TYPE   |
-|----------------|---------------|--------------------------|--------|
-| MAX77847EVKIT# | MAX77847BEWL+ | 3.3V                     | EV Kit |
+| PART | U1 IC | DEFAULT OUTPUT VOLTAGE | TYPE |
+| - | - | - | - |
+| MAX77847EVKIT# | MAX77847BEWL+ | 3.3V | EV Kit |
 
 ## MAX77847 Evaluation Kit
 
 ## MAX77847 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                      | DNI/DNP   |   QTY | MFG PART #                                                                                                   | MANUFACTURER                                                        | VALUE           | DESCRIPTION                                                                                                             |
-|--------|------------------------------|-----------|-------|--------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------|-----------------|-------------------------------------------------------------------------------------------------------------------------|
-|      1 | AGND, AGND1                  | -         |     2 | 5011                                                                                                         | KEYSTONE                                                            | N/A             | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-|      2 | BIAS, EN, GPI, SCL, SDA, SEL | -         |     6 | 5002                                                                                                         | KEYSTONE                                                            | N/A             | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER;                   |
-|      3 | C1, C7                       | -         |     2 | GRM188D71A106MA73Z                                                                                           | MURATA                                                              | 10UF            | CAP; SMT (0603); 10UF; 20%; 10V; X7T; CERAMIC                                                                           |
-|      4 | C2                           | -         |     1 | T491X107K025A                                                                                                | KEMET                                                               | 100UF           | CAP; SMT (7343-43); 100UF; 10%; 25V; TANTALUM                                                                           |
-|      5 | C3                           | -         |     1 | C1005X7S1A225K050BC                                                                                          | TDK                                                                 | 2.2UF           | CAP; SMT (0402); 2.2UF; 10%; 10V; X7S; CERAMIC                                                                          |
-|      6 | C4, C5                       | -         |     2 | CL21B106KPQNNN; LMK212AB7106KG; C0805X106K8RACAUTO; GRM21BR71A106KA73; C2012X7R1A106K125AC; GMC21X7R106K10NT | SAMSUNG; TAIYO YUDEN; KEMET; MURATA; TDK; CAL- CHIP ELECTRONIC INC. | 10UF            | CAP; SMT (0805); 10UF; 10%; 10V; X7R; CERAMIC                                                                           |
-|      7 | C6                           | -         |     1 | GRM155R71A104KA01; C1005X7R1A104K050BB; C0402C104K8RAC                                                       | MURATA; TDK; KEMET                                                  | 0.1UF           | CAP; SMT (0402); 0.1UF; 10%; 10V; X7R; CERAMIC                                                                          |
-|      8 | J1, J2, J5-J7                | -         |     5 | PBC03SAAN                                                                                                    | SULLINS                                                             | PBC03SAAN       | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC                                        |
-|      9 | J4                           | -         |     1 | TSW-102-23-G-S                                                                                               | SAMTEC                                                              | TSW-102-23- G-S | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 2PINS; -55 DEGC TO +125 DEGC                                             |
-|     10 | J8                           | -         |     1 | PPPC092LJBN-RC                                                                                               | SULLINS ELECTRONICS CORP                                            | PPPC092LJB N-RC | CONNECTOR; FEMALE; THROUGH HOLE; PPP SERIES; RIGHT ANGLE; 18PINS                                                        |
-|     11 | L1                           | -         |     1 | CIGT252010TM1R0ML                                                                                            | SAMSUNG                                                             | 1UH             | INDUCTOR; SMT (1008); SHIELDED; 1UH; 20%; 5.3A ;                                                                        |
-|     12 | OUT1, PGND1, PGND2, VIN      | -         |     4 | 9020 BUSS                                                                                                    | WEICO WIRE                                                          | MAXIMPAD        | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                                |
-|     13 | OUTS, VINS                   | -         |     2 | 5000                                                                                                         | KEYSTONE                                                            | N/A             | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;        |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | AGND, AGND1 | - | 2 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 2 | BIAS, EN, GPI, SCL, SDA, SEL | - | 6 | 5002 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; |
+| 3 | C1, C7 | - | 2 | GRM188D71A106MA73Z | MURATA | 10UF | CAP; SMT (0603); 10UF; 20%; 10V; X7T; CERAMIC |
+| 4 | C2 | - | 1 | T491X107K025A | KEMET | 100UF | CAP; SMT (7343-43); 100UF; 10%; 25V; TANTALUM |
+| 5 | C3 | - | 1 | C1005X7S1A225K050BC | TDK | 2.2UF | CAP; SMT (0402); 2.2UF; 10%; 10V; X7S; CERAMIC |
+| 6 | C4, C5 | - | 2 | CL21B106KPQNNN; LMK212AB7106KG; C0805X106K8RACAUTO; GRM21BR71A106KA73; C2012X7R1A106K125AC; GMC21X7R106K10NT | SAMSUNG; TAIYO YUDEN; KEMET; MURATA; TDK; CAL- CHIP ELECTRONIC INC. | 10UF | CAP; SMT (0805); 10UF; 10%; 10V; X7R; CERAMIC |
+| 7 | C6 | - | 1 | GRM155R71A104KA01; C1005X7R1A104K050BB; C0402C104K8RAC | MURATA; TDK; KEMET | 0.1UF | CAP; SMT (0402); 0.1UF; 10%; 10V; X7R; CERAMIC |
+| 8 | J1, J2, J5-J7 | - | 5 | PBC03SAAN | SULLINS | PBC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC |
+| 9 | J4 | - | 1 | TSW-102-23-G-S | SAMTEC | TSW-102-23- G-S | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 2PINS; -55 DEGC TO +125 DEGC |
+| 10 | J8 | - | 1 | PPPC092LJBN-RC | SULLINS ELECTRONICS CORP | PPPC092LJB N-RC | CONNECTOR; FEMALE; THROUGH HOLE; PPP SERIES; RIGHT ANGLE; 18PINS |
+| 11 | L1 | - | 1 | CIGT252010TM1R0ML | SAMSUNG | 1UH | INDUCTOR; SMT (1008); SHIELDED; 1UH; 20%; 5.3A ; |
+| 12 | OUT1, PGND1, PGND2, VIN | - | 4 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |
+| 13 | OUTS, VINS | - | 2 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
 
 Evaluates: MAX77847
 
@@ -400,22 +400,22 @@ Evaluates: MAX77847
 
 ## Evaluates: MAX77847
 
-| ITEM   | REF_DES           | DNI/DNP   |   QTY | MFG PART #                        | MANUFACTURER                            | VALUE              | DESCRIPTION                                                                                                        |
-|--------|-------------------|-----------|-------|-----------------------------------|-----------------------------------------|--------------------|--------------------------------------------------------------------------------------------------------------------|
-| 14     | PGNDS1, PGNDS2    | -         |     2 | 5001                              | KEYSTONE                                | N/A                | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| 15     | R2                | -         |     1 | RC0402JR-070RL; CR0402-16W-000RJT | YAGEO PHYCOMP; VENKEL LTD.              | 0                  | RES; SMT (0402); 0; 5%; JUMPER; 0.0630W                                                                            |
-| 16     | R3                | -         |     1 | 3296Y-1-105LF                     | BOURNS                                  | 1M                 | RES; THROUGH HOLE-RADIAL LEAD; 1M; 10%; +/-100PPM/DEGC; 0.5W                                                       |
-| 17     | R4, R5            | -         |     2 | CRCW04022K20JN                    | VISHAY DALE                             | 2.2K               | RES; SMT (0402); 2.2K; 5%; +/-200PPM/DEGK; 0.0630W                                                                 |
-| 18     | R6                | -         |     1 | ERJ-2RKF1003                      | PANASONIC                               | 100K               | RES; SMT (0402); 100K; 1%; +/-100PPM/DEGC; 0.1000W                                                                 |
-| 19     | R15               | -         |     1 | ERJ-2GEJ153                       | PANASONIC                               | 15K                | RES; SMT (0402); 15K; 5%; +/-200PPM/DEGC; 0.1000W                                                                  |
-| 20     | SU1, SU2, SU4-SU7 | -         |     6 | S1100-B; SX1100-B; STC02SYAN      | KYCON; KYCON; SULLINS ELECTRONICS CORP. | SX1100-B           | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT; PHOSPHOR BRONZE CONTACT=GOLD PLATED           |
-| 21     | U1                | -         |     1 | MAX77847BEWL+                     | ANALOG DEVICES                          | MAX77847           | EVKIT PART - IC; 5.5V INPUT 3.1A SWITCHING CURRENT BUCK-BOOST CONVERTER; WLP15                                     |
-| 22     | ASSY1             | -         |     1 | MAXUSB_INTERFACE#                 | MAXIM                                   | MAXUSB_ INTERFACE# | EVKIT PART-MODULE; KIT; MAXUSBINTERFACE; DUAL-PORT USB- TO-SERIAL INTERFACE BOARD                                  |
-| 23     | VIO               | -         |     1 | 5010                              | KEYSTONE                                | N/A                | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;              |
-| 24     | PCB               | -         |     1 | MAX77847                          | MAXIM                                   | PCB                | PCB:MAX77847                                                                                                       |
-| 25     | LX1, LX2, OUT2    | DNP       |     0 | SS-102-TT-2                       | SAMTEC                                  | SS-102-TT-2        | IC-SOCKET; SIP; STRAIGHT; PRECISION MACHINED SOCKET STRIP; OPEN FRAME; 2PINS; 100MIL                               |
-| 26     | R1                | DNP       |     0 | N/A                               | N/A                                     | OPEN               | RESISTOR; 0402; OPEN; FORMFACTOR                                                                                   |
-| TOTAL  |                   |           |    47 |                                   |                                         |                    |                                                                                                                    |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 14 | PGNDS1, PGNDS2 | - | 2 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 15 | R2 | - | 1 | RC0402JR-070RL; CR0402-16W-000RJT | YAGEO PHYCOMP; VENKEL LTD. | 0 | RES; SMT (0402); 0; 5%; JUMPER; 0.0630W |
+| 16 | R3 | - | 1 | 3296Y-1-105LF | BOURNS | 1M | RES; THROUGH HOLE-RADIAL LEAD; 1M; 10%; +/-100PPM/DEGC; 0.5W |
+| 17 | R4, R5 | - | 2 | CRCW04022K20JN | VISHAY DALE | 2.2K | RES; SMT (0402); 2.2K; 5%; +/-200PPM/DEGK; 0.0630W |
+| 18 | R6 | - | 1 | ERJ-2RKF1003 | PANASONIC | 100K | RES; SMT (0402); 100K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 19 | R15 | - | 1 | ERJ-2GEJ153 | PANASONIC | 15K | RES; SMT (0402); 15K; 5%; +/-200PPM/DEGC; 0.1000W |
+| 20 | SU1, SU2, SU4-SU7 | - | 6 | S1100-B; SX1100-B; STC02SYAN | KYCON; KYCON; SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT; PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| 21 | U1 | - | 1 | MAX77847BEWL+ | ANALOG DEVICES | MAX77847 | EVKIT PART - IC; 5.5V INPUT 3.1A SWITCHING CURRENT BUCK-BOOST CONVERTER; WLP15 |
+| 22 | ASSY1 | - | 1 | MAXUSB_INTERFACE# | MAXIM | MAXUSB_ INTERFACE# | EVKIT PART-MODULE; KIT; MAXUSBINTERFACE; DUAL-PORT USB- TO-SERIAL INTERFACE BOARD |
+| 23 | VIO | - | 1 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| 24 | PCB | - | 1 | MAX77847 | MAXIM | PCB | PCB:MAX77847 |
+| 25 | LX1, LX2, OUT2 | DNP | 0 | SS-102-TT-2 | SAMTEC | SS-102-TT-2 | IC-SOCKET; SIP; STRAIGHT; PRECISION MACHINED SOCKET STRIP; OPEN FRAME; 2PINS; 100MIL |
+| 26 | R1 | DNP | 0 | N/A | N/A | OPEN | RESISTOR; 0402; OPEN; FORMFACTOR |
+| TOTAL |  |  | 47 |  |  |  |  |
 
 ## MAX77847 EV Kit Schematic Diagram
 
@@ -467,9 +467,9 @@ MAX77847 EV Kit PCB Layout -Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 08/23           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 08/23 | Initial release | - |
 
 <!-- image -->
 

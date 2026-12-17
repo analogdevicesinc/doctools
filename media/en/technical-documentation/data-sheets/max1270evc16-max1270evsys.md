@@ -11,23 +11,23 @@ The MAX1270 EV kit can also be used to evaluate the MAX127 and MAX128.
 
 ## MAX1270EVKIT Component List
 
-| DESIGNATION       |   QTY | DESCRIPTION                               |
-|-------------------|-------|-------------------------------------------|
-| C1, C12, C13, C14 |     4 | 0.1µF ceramic capacitors                  |
-| C2-C9             |     8 | 0.01µF ceramic capacitors                 |
-| C10               |     1 | 0.01µF ceramic capacitor                  |
-| C11, C15          |     2 | 4.7µF, 10V tantalum capacitors            |
-| C16               |     1 | 22µF, 50V aluminum electrolytic capacitor |
-| D1                |     1 | Dual common-cathode Schottky diode        |
-| JU1               |     1 | 3-pin header                              |
-| JU2, JU3          |     2 | 2-pin headers                             |
-| R1                |     1 | 10 Ω ±5% resistor                         |
-| R2-R5             |     0 | Open                                      |
-| R6-R13            |     8 | 300 Ω ±5% resistors                       |
-| R14               |     1 | 1M Ω ±5% resistor                         |
-| TP1               |     1 | 8-pin header                              |
-| U1                |     1 | 28-pin socket, 0.300in. width             |
-| U1                |     1 | MAX1270ACNG                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C12, C13, C14 | 4 | 0.1µF ceramic capacitors |
+| C2-C9 | 8 | 0.01µF ceramic capacitors |
+| C10 | 1 | 0.01µF ceramic capacitor |
+| C11, C15 | 2 | 4.7µF, 10V tantalum capacitors |
+| C16 | 1 | 22µF, 50V aluminum electrolytic capacitor |
+| D1 | 1 | Dual common-cathode Schottky diode |
+| JU1 | 1 | 3-pin header |
+| JU2, JU3 | 2 | 2-pin headers |
+| R1 | 1 | 10 Ω ±5% resistor |
+| R2-R5 | 0 | Open |
+| R6-R13 | 8 | 300 Ω ±5% resistors |
+| R14 | 1 | 1M Ω ±5% resistor |
+| TP1 | 1 | 8-pin header |
+| U1 | 1 | 28-pin socket, 0.300in. width |
+| U1 | 1 | MAX1270ACNG |
 
 Windows 3.1 and Windows 95 are trademarks of Microsoft Corp.
 
@@ -43,30 +43,30 @@ Windows 3.1 and Windows 95 are trademarks of Microsoft Corp.
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | INTERFACE TYPE   |
-|--------------|---------------|------------------|
-| MAX1270EVKIT | 0°C to +70°C  | User-Supplied    |
-| MAX1270EVC16 | 0°C to +70°C  | Windows Software |
+| PART | TEMP. RANGE | INTERFACE TYPE |
+| - | - | - |
+| MAX1270EVKIT | 0°C to +70°C | User-Supplied |
+| MAX1270EVC16 | 0°C to +70°C | Windows Software |
 
 Note: The MAX1270 software can be used only with the complete evaluation system (MAX1270ECV16), which includes the 68HC16MODULE-DIP module with the MAX1270EVKIT.
 
 ## Component Lists
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                   |
-|---------------|-------|---------------------------------------------------------------|
-| U2, U3        |     2 | 14-pin sockets                                                |
-| U2, U3        |     2 | 14-pin headers with four jumper wires (2-3, 5-6, 9-10, 12-13) |
-| U4            |     1 | 4.096V voltage reference MAX6141BCSA                          |
-| U5            |     1 | 5V at 30mA linear regulator MAX1615EUK                        |
-| None          |     1 | PC board                                                      |
-| None          |     1 | Software disk, 'MAX1270 Evaluation Kit'                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U2, U3 | 2 | 14-pin sockets |
+| U2, U3 | 2 | 14-pin headers with four jumper wires (2-3, 5-6, 9-10, 12-13) |
+| U4 | 1 | 4.096V voltage reference MAX6141BCSA |
+| U5 | 1 | 5V at 30mA linear regulator MAX1615EUK |
+| None | 1 | PC board |
+| None | 1 | Software disk, 'MAX1270 Evaluation Kit' |
 
 ## MAX1270EVC16 Component List
 
-| PART             |   QTY | DESCRIPTION                                     |
-|------------------|-------|-------------------------------------------------|
-| MAX1270EVKIT     |     1 | MAX1270 evaluation kit                          |
-| 68HC16MODULE-DIP |     1 | 68HC16 µC module with 16-bit parallel interface |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1270EVKIT | 1 | MAX1270 evaluation kit |
+| 68HC16MODULE-DIP | 1 | 68HC16 µC module with 16-bit parallel interface |
 
 1
 
@@ -76,22 +76,22 @@ Note: The MAX1270 software can be used only with the complete evaluation system 
 
 ## Windows Application Program Files
 
-| MAXADC.EXE   | Application program that runs under Window 3.1 or Windows 95   |
-|--------------|----------------------------------------------------------------|
-| MAX1270.HLP  | Help file                                                      |
-| MAX1270.DLL  | MAXADC personality module for MAX1270                          |
-| MAXADC.INI   | Program settings file                                          |
-| MAX1270.C16  | Software loaded into 68HC16 microcontroller                    |
+| MAXADC.EXE | Application program that runs under Window 3.1 or Windows 95 |
+| - | - |
+| MAX1270.HLP | Help file |
+| MAX1270.DLL | MAXADC personality module for MAX1270 |
+| MAXADC.INI | Program settings file |
+| MAX1270.C16 | Software loaded into 68HC16 microcontroller |
 
 ## Install/Uninstall Program Files
 
-| INSTALL.EXE   | Installs the EV kit files on your computer     |
-|---------------|------------------------------------------------|
-| INSTALL16.EXE | Installs the EV kit files on your computer     |
-| UNINST.EXE    | Removes the EV kit files from your computer    |
-| UNINST32.EXE  | Removes the EV kit files from your computer    |
-| UNINST.INI    | Database for uninstall program                 |
-| UN-MAXIM.PIF  | Windows program information file for uninstall |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| - | - |
+| INSTALL16.EXE | Installs the EV kit files on your computer |
+| UNINST.EXE | Removes the EV kit files from your computer |
+| UNINST32.EXE | Removes the EV kit files from your computer |
+| UNINST.INI | Database for uninstall program |
+| UN-MAXIM.PIF | Windows program information file for uninstall |
 
 ## MAX1270 Evaluation System
 
@@ -115,12 +115,12 @@ QSPI is a trademark of Motorola Corp.
 
 ## 68HC16 Source Code Files
 
-| KIT1270.ASM   | Main source code for the KIT1270.C16 program, provided for reference. Compiled with Motorola 68HC Macro Assembler, version 4.1. Maxim holds the copyright but allows customers to adapt the program for their own use without charge.   |
-|---------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| EVKIT.ASM     | Source code defining the program interface with the Maxim 68HC16 module ROM (rev. 1)                                                                                                                                                    |
-| UPGRADE1.INC  | Source code adding enhanced services (rev. 2) for the older Maxim 68HC16 module ROM (rev. 1)                                                                                                                                            |
-| QSPI.ASM      | Source code defining the program interface with the Motorola QSPI™ (Queued Serial Peripheral Interface)                                                                                                                                 |
-| GPT.ASM       | Source code defining the program interface with the Motorola GPT peripheral. Provides general-purpose I/O pins.                                                                                                                         |
+| KIT1270.ASM | Main source code for the KIT1270.C16 program, provided for reference. Compiled with Motorola 68HC Macro Assembler, version 4.1. Maxim holds the copyright but allows customers to adapt the program for their own use without charge. |
+| - | - |
+| EVKIT.ASM | Source code defining the program interface with the Maxim 68HC16 module ROM (rev. 1) |
+| UPGRADE1.INC | Source code adding enhanced services (rev. 2) for the older Maxim 68HC16 module ROM (rev. 1) |
+| QSPI.ASM | Source code defining the program interface with the Motorola QSPI™ (Queued Serial Peripheral Interface) |
+| GPT.ASM | Source code defining the program interface with the Motorola GPT peripheral. Provides general-purpose I/O pins. |
 
 ## Evaluating the MAX127/MAX128
 
@@ -180,13 +180,13 @@ The Scan-Rate combo box controls the rate at which measurements are made. Readin
 
 ## Table 1. Keyboard Navigation Shortcuts
 
-| KEY                | FUNCTION                                         |
-|--------------------|--------------------------------------------------|
-| TAB                | Select next control                              |
-| ALT+W              | Window menu                                      |
-| ALT + space        | System menu of main program window               |
-| ALT + minus        | System menu of child window                      |
-| Space Bar          | Click on the selected button                     |
+| KEY | FUNCTION |
+| - | - |
+| TAB | Select next control |
+| ALT+W | Window menu |
+| ALT + space | System menu of main program window |
+| ALT + minus | System menu of child window |
+| Space Bar | Click on the selected button |
 | ALT + Print Screen | Copy the image of main window onto the clipboard |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
@@ -269,23 +269,23 @@ Supply current can be monitored by measuring the voltage across resistor R1. Thi
 
 <!-- image -->
 
-| JUMPER   | STATE   | FUNCTION                                                                                                                                                      |
-|----------|---------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2     | U1 = MAX127 or MAX128. Use 2-wire interface signals on TP1 test points.                                                                                       |
-| JU1      | 2-3*    | U1 = MAX1270 or MAX1271. Use 3-wire interface signals on TP1 test points, or use 68HC16 module and supplied software.                                         |
-| JU2      | Open    | Enable U1's internal reference. JU3 must be open.                                                                                                             |
-| JU2      | Closed* | Disable U1's internal reference. Refer to Table 3, Voltage Reference Truth Table.                                                                             |
-| JU3      | Open    | If JU2 is open, selects internal reference. If JU2 is closed, user must provide reference at VREF input pad. Refer to Table 3, Voltage Reference Truth Table. |
-| JU3      | Closed* | Use voltage reference U4. Jumper JU2 must be closed.                                                                                                          |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| JU1 | 1-2 | U1 = MAX127 or MAX128. Use 2-wire interface signals on TP1 test points. |
+| JU1 | 2-3* | U1 = MAX1270 or MAX1271. Use 3-wire interface signals on TP1 test points, or use 68HC16 module and supplied software. |
+| JU2 | Open | Enable U1's internal reference. JU3 must be open. |
+| JU2 | Closed* | Disable U1's internal reference. Refer to Table 3, Voltage Reference Truth Table. |
+| JU3 | Open | If JU2 is open, selects internal reference. If JU2 is closed, user must provide reference at VREF input pad. Refer to Table 3, Voltage Reference Truth Table. |
+| JU3 | Closed* | Use voltage reference U4. Jumper JU2 must be closed. |
 
 ## Table 3. Voltage Reference Truth Table
 
-| JU2    | JU3    | FUNCTION                             |
-|--------|--------|--------------------------------------|
-| Open   | Open   | Enable U1's internal reference       |
-| Open   | Closed | Invalid operating configuration      |
-| Closed | Open   | User must provide a reference at the |
-| Closed | Closed | Use voltage reference U4             |
+| JU2 | JU3 | FUNCTION |
+| - | - | - |
+| Open | Open | Enable U1's internal reference |
+| Open | Closed | Invalid operating configuration |
+| Closed | Open | User must provide a reference at the |
+| Closed | Closed | Use voltage reference U4 |
 
 ## Troubleshooting
 

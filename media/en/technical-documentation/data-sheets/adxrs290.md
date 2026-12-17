@@ -41,56 +41,56 @@ Figure 1.
 
 ## TABLE OF CONTENTS
 
-| Features .............................................................................................. 1   |
-|-------------------------------------------------------------------------------------------------------------|
-| Applications....................................................................................... 1       |
-| General Description......................................................................... 1              |
-| Functional Block Diagram .............................................................. 1                   |
-| Revision History ............................................................................... 2          |
-| Specifications..................................................................................... 3       |
-| Absolute Maximum Ratings............................................................ 4                      |
-| Rate Sensitive Axes....................................................................... 4                |
-| Package Information.................................................................... 4                   |
-| ESD Caution.................................................................................. 4             |
-| Pin Configuration and Function Descriptions............................. 5                                  |
-| Typical Performance Characteristics ............................................. 6                         |
-| Theory of Operation ......................................................................10                |
-| Applications Information ..............................................................11                   |
-| Application Circuit.....................................................................11                  |
-| Power Supply Decoupling .........................................................11                         |
-| Power Sequencing ......................................................................11                   |
-| Setting Bandwidth......................................................................11                   |
-| Analog Evaluation Mode...........................................................12                         |
+| Features .............................................................................................. 1 |
+| - |
+| Applications....................................................................................... 1 |
+| General Description......................................................................... 1 |
+| Functional Block Diagram .............................................................. 1 |
+| Revision History ............................................................................... 2 |
+| Specifications..................................................................................... 3 |
+| Absolute Maximum Ratings............................................................ 4 |
+| Rate Sensitive Axes....................................................................... 4 |
+| Package Information.................................................................... 4 |
+| ESD Caution.................................................................................. 4 |
+| Pin Configuration and Function Descriptions............................. 5 |
+| Typical Performance Characteristics ............................................. 6 |
+| Theory of Operation ......................................................................10 |
+| Applications Information ..............................................................11 |
+| Application Circuit.....................................................................11 |
+| Power Supply Decoupling .........................................................11 |
+| Power Sequencing ......................................................................11 |
+| Setting Bandwidth......................................................................11 |
+| Analog Evaluation Mode...........................................................12 |
 
 ## REVISION HISTORY
 
 12/14-Rev.0 to Rev. A
 
-| Changes to Title ................................................................................   |
-|-----------------------------------------------------------------------------------------------------|
-| Changes to Features Section and General Description Section.......                                  |
+| Changes to Title ................................................................................ |
+| - |
+| Changes to Features Section and General Description Section....... |
 
 10/14-Revision 0: Initial Version
 
-| Mechanical Considerations for Mounting..............................                             |   13 |
-|--------------------------------------------------------------------------------------------------|------|
-| Serial Communications.................................................................           |   14 |
-| Register Map ................................................................................... |   16 |
-| Register Descriptions.....................................................................       |   17 |
-| Analog Devices Identifier..........................................................              |   17 |
-| MEMSIdentifier.........................................................................          |   17 |
-| Device Identifier.........................................................................       |   17 |
-| Silicon Revision Number ..........................................................               |   17 |
-| Serial Number (SNx) .................................................................            |   17 |
-| Rate Output Data .......................................................................         |   17 |
-| Temperature Data.......................................................................          |   17 |
-| Power Control.............................................................................       |   17 |
-| Band-Pass Filter..........................................................................       |   17 |
-| Data Ready ..................................................................................    |   17 |
-| Recommended Soldering Profile .................................................                  |   18 |
-| PCB Footprint Pattern...............................................................             |   18 |
-| Outline Dimensions.......................................................................        |   19 |
-| Ordering Guide ..........................................................................        |   19 |
+| Mechanical Considerations for Mounting.............................. | 13 |
+| - | - |
+| Serial Communications................................................................. | 14 |
+| Register Map ................................................................................... | 16 |
+| Register Descriptions..................................................................... | 17 |
+| Analog Devices Identifier.......................................................... | 17 |
+| MEMSIdentifier......................................................................... | 17 |
+| Device Identifier......................................................................... | 17 |
+| Silicon Revision Number .......................................................... | 17 |
+| Serial Number (SNx) ................................................................. | 17 |
+| Rate Output Data ....................................................................... | 17 |
+| Temperature Data....................................................................... | 17 |
+| Power Control............................................................................. | 17 |
+| Band-Pass Filter.......................................................................... | 17 |
+| Data Ready .................................................................................. | 17 |
+| Recommended Soldering Profile ................................................. | 18 |
+| PCB Footprint Pattern............................................................... | 18 |
+| Outline Dimensions....................................................................... | 19 |
+| Ordering Guide .......................................................................... | 19 |
 
 ## SPECIFICATIONS
 
@@ -98,38 +98,38 @@ Specified conditions at TA = 25°C. VS = VDD I/O = 3 V , angular rate = 0°/sec,
 
 Table 1.
 
-| Parameter                               | Test Conditions/Comments                                  |   Min | Typ   |   Max | Unit    |
-|-----------------------------------------|-----------------------------------------------------------|-------|-------|-------|---------|
-| MEASUREMENT RANGE                       | Each axis                                                 |       |       |       |         |
-| Output Full-Scale Range                 |                                                           |       | ±100  |       | °/s     |
-| Resolution                              |                                                           |       | 16    |       | Bits    |
-| Gyroscope Data Update Rate              |                                                           |       | 4250  |       | Hz      |
-| LINEARITY                               |                                                           |       |       |       |         |
-| Nonlinearity                            |                                                           |       | ±0.5  |       | %FS     |
-| Cross Axis Sensitivity                  |                                                           |       | ±2.0  |       | %       |
-| SENSITIVITY                             |                                                           |       |       |       |         |
-| Sensitivity                             |                                                           |       | 200   |       | LSB/°/s |
-| Initial Sensitivity Tolerance 1         | T A = 25°C                                                |   -12 | ±3    |   +12 | %       |
-| Change Due to Temperature               | T A = -20°C to +60°C                                      |       | ±1    |       | %       |
-| OFFSET                                  |                                                           |       |       |       |         |
-| Offset Error                            | T A = -20°C to +60°C                                      |       | ±9    |       | °/s     |
-| NOISE PERFORMANCE                       |                                                           |       |       |       |         |
-| Rate Noise Density                      | T A = 25°C at 10 Hz                                       |       | 0.004 |       | °/s/√Hz |
-| FREQUENCY RESPONSE                      | Programmable (see the Setting Bandwidth section)          |       |       |       |         |
-| -3 dB Frequency 2                       |                                                           |       |       |       |         |
-| Low-Pass Filter                         |                                                           |    20 |       |   480 | Hz      |
-| High-Pass Filter                        | DC output setting available                               | 0.011 |       |  11.3 | Hz      |
-| Delay                                   | 30 Hz input, low-pass filter (LPF) = 480 Hz               |       | <0.5  |       | ms      |
-| POWER SUPPLY                            |                                                           |       |       |       |         |
-| Operating Voltage Range (V S ,V DDI/O ) |                                                           |   2.7 |       |   5.0 | V       |
-| Supply Current                          | Measurement mode                                          |       | 7.8   |       | mA      |
-| Start-Up Time (Standby)                 | Power off to standby mode                                 |       | <5    |       | ms      |
-| Start-Up Time (Measurement Mode)        | Standby tomeasurement mode(towithin ±1°/s of final value) |       | <100  |       | ms      |
-| TEMPERATURE SENSOR                      |                                                           |       |       |       |         |
-| Resolution                              |                                                           |       | 12    |       | Bits    |
-| Sensitivity                             |                                                           |       | 0.1   |       | °C/LSB  |
-| OPERATINGTEMPERATURE RANGE              |                                                           |       |       |       |         |
-| Operating Temperature Range             |                                                           |   -25 |       |   +85 | °C      |
+| Parameter | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| MEASUREMENT RANGE | Each axis |  |  |  |  |
+| Output Full-Scale Range |  |  | ±100 |  | °/s |
+| Resolution |  |  | 16 |  | Bits |
+| Gyroscope Data Update Rate |  |  | 4250 |  | Hz |
+| LINEARITY |  |  |  |  |  |
+| Nonlinearity |  |  | ±0.5 |  | %FS |
+| Cross Axis Sensitivity |  |  | ±2.0 |  | % |
+| SENSITIVITY |  |  |  |  |  |
+| Sensitivity |  |  | 200 |  | LSB/°/s |
+| Initial Sensitivity Tolerance 1 | T A = 25°C | -12 | ±3 | +12 | % |
+| Change Due to Temperature | T A = -20°C to +60°C |  | ±1 |  | % |
+| OFFSET |  |  |  |  |  |
+| Offset Error | T A = -20°C to +60°C |  | ±9 |  | °/s |
+| NOISE PERFORMANCE |  |  |  |  |  |
+| Rate Noise Density | T A = 25°C at 10 Hz |  | 0.004 |  | °/s/√Hz |
+| FREQUENCY RESPONSE | Programmable (see the Setting Bandwidth section) |  |  |  |  |
+| -3 dB Frequency 2 |  |  |  |  |  |
+| Low-Pass Filter |  | 20 |  | 480 | Hz |
+| High-Pass Filter | DC output setting available | 0.011 |  | 11.3 | Hz |
+| Delay | 30 Hz input, low-pass filter (LPF) = 480 Hz |  | <0.5 |  | ms |
+| POWER SUPPLY |  |  |  |  |  |
+| Operating Voltage Range (V S ,V DDI/O ) |  | 2.7 |  | 5.0 | V |
+| Supply Current | Measurement mode |  | 7.8 |  | mA |
+| Start-Up Time (Standby) | Power off to standby mode |  | <5 |  | ms |
+| Start-Up Time (Measurement Mode) | Standby tomeasurement mode(towithin ±1°/s of final value) |  | <100 |  | ms |
+| TEMPERATURE SENSOR |  |  |  |  |  |
+| Resolution |  |  | 12 |  | Bits |
+| Sensitivity |  |  | 0.1 |  | °C/LSB |
+| OPERATINGTEMPERATURE RANGE |  |  |  |  |  |
+| Operating Temperature Range |  | -25 |  | +85 | °C |
 
 1  Initial sensitivity tolerance minimum and maximum specifications are guaranteed by characterization and are not tested in production.
 
@@ -139,15 +139,15 @@ Table 1.
 
 ## Table 2.
 
-| Parameter                                         | Rating          |
-|---------------------------------------------------|-----------------|
-| Acceleration (Any Axis, Unpowered, 0.5 ms)        | 2000 g          |
-| Acceleration (Any Axis, Powered, 0.5 ms)          | 2000 g          |
-| V S ,V DDI/O                                      | 2.7V to 5.25V   |
-| All Other Pins                                    | 2.7V to 5.25V   |
-| Output Short-Circuit Duration (Any Pin to Common) | Indefinite      |
-| Operating Temperature Range                       | -40°C to +105°C |
-| Storage Temperature Range                         | -40°C to +105°C |
+| Parameter | Rating |
+| - | - |
+| Acceleration (Any Axis, Unpowered, 0.5 ms) | 2000 g |
+| Acceleration (Any Axis, Powered, 0.5 ms) | 2000 g |
+| V S ,V DDI/O | 2.7V to 5.25V |
+| All Other Pins | 2.7V to 5.25V |
+| Output Short-Circuit Duration (Any Pin to Common) | Indefinite |
+| Operating Temperature Range | -40°C to +105°C |
+| Storage Temperature Range | -40°C to +105°C |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -167,11 +167,11 @@ The information in Figure 2 and Table 3 provide details about the package brandi
 
 Table 3. Package Branding Information
 
-| Branding Key   | Field Description                      |
-|----------------|----------------------------------------|
-| XR290          | Part identifier for ADXRS290           |
-| #yyyy          | Date code                              |
-| ● XXXXXX       | Pin 1 and factory lot code identifiers |
+| Branding Key | Field Description |
+| - | - |
+| XR290 | Part identifier for ADXRS290 |
+| #yyyy | Date code |
+| ● XXXXXX | Pin 1 and factory lot code identifiers |
 
 ## ESD CAUTION
 
@@ -183,25 +183,25 @@ Table 3. Package Branding Information
 
 Figure 3. Pin Configuration (Top View)
 
-|            |            | Description                                                                | Description                                                                |
-|------------|------------|----------------------------------------------------------------------------|----------------------------------------------------------------------------|
-| Pin No.    | Mnemonic   | DigitalMode                                                                | Analog EvaluationMode                                                      |
-| 1          | V REG      | Regulator Output. Connect a 1µFcapacitor to this pin.                      | Regulator Output. Connecta1µFcapacitor to this pin.                        |
-| 2          | V DDI/O    | Digital Interface Supply Voltage.                                          | Digital Interface Supply Voltage.                                          |
-| 3          | AST        | This pin is internally pulled to ground.                                   | Self Test.                                                                 |
-| 4          | SENS       | This pin is internally pulled to ground.                                   | Sensitivity Select.                                                        |
-| 5          | PDMX       | This pin is internally pulled to ground.                                   | Pulse-Density Modulation (PDM) X OUT .                                     |
-| 6          | PDMY       | This pin is internally pulled to ground.                                   | PDMY OUT .                                                                 |
-| 7          | CS         | Chip Select. Active low.                                                   | Chip Select. Active low.                                                   |
-| 8          | MISO (SDO) | Serial Data Out.                                                           | Serial Data Out.                                                           |
-| 9          | MOSI (SDI) | Serial Data In.                                                            | Serial Data In.                                                            |
-| 10         | SCLK       | Serial Communications Clock.                                               | Serial Communications Clock.                                               |
-| 11         | SYNC/ASEL  | Data Ready Out (SYNC). Connect this pin to ground if it is not used.       | Analog Enable (ASEL).                                                      |
-| 12         | CP         | Charge Pump Output. Connect a 1 µF capacitor (rated for 50 V) to this pin. | Charge Pump Output. Connect a 1 µF capacitor (rated for 50 V) to this pin. |
-| 13, 15, 16 | GND        | Ground. Connect to ground.                                                 | Ground. Connect to ground.                                                 |
-| 14         | V S        | Analog Supply Voltage.                                                     | Analog Supply Voltage.                                                     |
-| 17         | V REG      | Regulator Output. Connect a 1µFcapacitor to this pin.                      | Regulator Output. Connecta1µFcapacitor to this pin.                        |
-| 18         | V S        | Analog Supply Voltage.                                                     | Analog Supply Voltage.                                                     |
+|  |  | Description | Description |
+| - | - | - | - |
+| Pin No. | Mnemonic | DigitalMode | Analog EvaluationMode |
+| 1 | V REG | Regulator Output. Connect a 1µFcapacitor to this pin. | Regulator Output. Connecta1µFcapacitor to this pin. |
+| 2 | V DDI/O | Digital Interface Supply Voltage. | Digital Interface Supply Voltage. |
+| 3 | AST | This pin is internally pulled to ground. | Self Test. |
+| 4 | SENS | This pin is internally pulled to ground. | Sensitivity Select. |
+| 5 | PDMX | This pin is internally pulled to ground. | Pulse-Density Modulation (PDM) X OUT . |
+| 6 | PDMY | This pin is internally pulled to ground. | PDMY OUT . |
+| 7 | CS | Chip Select. Active low. | Chip Select. Active low. |
+| 8 | MISO (SDO) | Serial Data Out. | Serial Data Out. |
+| 9 | MOSI (SDI) | Serial Data In. | Serial Data In. |
+| 10 | SCLK | Serial Communications Clock. | Serial Communications Clock. |
+| 11 | SYNC/ASEL | Data Ready Out (SYNC). Connect this pin to ground if it is not used. | Analog Enable (ASEL). |
+| 12 | CP | Charge Pump Output. Connect a 1 µF capacitor (rated for 50 V) to this pin. | Charge Pump Output. Connect a 1 µF capacitor (rated for 50 V) to this pin. |
+| 13, 15, 16 | GND | Ground. Connect to ground. | Ground. Connect to ground. |
+| 14 | V S | Analog Supply Voltage. | Analog Supply Voltage. |
+| 17 | V REG | Regulator Output. Connect a 1µFcapacitor to this pin. | Regulator Output. Connecta1µFcapacitor to this pin. |
+| 18 | V S | Analog Supply Voltage. | Analog Supply Voltage. |
 
 ## Table 4. Pin Function Descriptions
 
@@ -329,32 +329,32 @@ The ADXRS290 includes an internal configurable band-pass filter. Both the high-p
 
 ## Table 5. Low-Pass Filter Pole Locations
 
-|   Bit 2 Filter |   Bit 1 Filter |   Bit 0 Filter | Frequency (Hz)   |
-|----------------|----------------|----------------|------------------|
-|              0 |              0 |              0 | 480 (Default)    |
-|              0 |              0 |              1 | 320              |
-|              0 |              1 |              0 | 160              |
-|              0 |              1 |              1 | 80               |
-|              1 |              0 |              0 | 56.6             |
-|              1 |              0 |              1 | 40               |
-|              1 |              1 |              0 | 28.3             |
-|              1 |              1 |              1 | 20               |
+| Bit 2 Filter | Bit 1 Filter | Bit 0 Filter | Frequency (Hz) |
+| - | - | - | - |
+| 0 | 0 | 0 | 480 (Default) |
+| 0 | 0 | 1 | 320 |
+| 0 | 1 | 0 | 160 |
+| 0 | 1 | 1 | 80 |
+| 1 | 0 | 0 | 56.6 |
+| 1 | 0 | 1 | 40 |
+| 1 | 1 | 0 | 28.3 |
+| 1 | 1 | 1 | 20 |
 
 ## Table 6. High-Pass Filter Pole Locations
 
-|   Bit 7 Filter |   Bit 6 Filter |   Bit 5 Filter |   Bit 4 Filter | Frequency (Hz)     |
-|----------------|----------------|----------------|----------------|--------------------|
-|              0 |              0 |              0 |              0 | All pass (default) |
-|              0 |              0 |              0 |              1 | 0.011              |
-|              0 |              0 |              1 |              0 | 0.022              |
-|              0 |              0 |              1 |              1 | 0.044              |
-|              0 |              1 |              0 |              0 | 0.087              |
-|              0 |              1 |              0 |              1 | 0.175              |
-|              0 |              1 |              1 |              0 | 0.350              |
-|              0 |              1 |              1 |              1 | 0.700              |
-|              1 |              0 |              0 |              0 | 1.400              |
-|              1 |              0 |              0 |              1 | 2.800              |
-|              1 |              0 |              1 |              0 | 11.30              |
+| Bit 7 Filter | Bit 6 Filter | Bit 5 Filter | Bit 4 Filter | Frequency (Hz) |
+| - | - | - | - | - |
+| 0 | 0 | 0 | 0 | All pass (default) |
+| 0 | 0 | 0 | 1 | 0.011 |
+| 0 | 0 | 1 | 0 | 0.022 |
+| 0 | 0 | 1 | 1 | 0.044 |
+| 0 | 1 | 0 | 0 | 0.087 |
+| 0 | 1 | 0 | 1 | 0.175 |
+| 0 | 1 | 1 | 0 | 0.350 |
+| 0 | 1 | 1 | 1 | 0.700 |
+| 1 | 0 | 0 | 0 | 1.400 |
+| 1 | 0 | 0 | 1 | 2.800 |
+| 1 | 0 | 1 | 0 | 11.30 |
 
 Figure 25. High-Pass Filter Frequency Response
 
@@ -412,17 +412,17 @@ Figure 31. SPI Timing Diagram
 
 Table 7. SPI Timing Specifications (TA = 25°C, VS = VDD I/O = 2.7 V)
 
-| Parameter   | Limit        | Unit    | Description                                                                    |
-|-------------|--------------|---------|--------------------------------------------------------------------------------|
-| f SCLK      | 5            | MHz max | SPI clock frequency                                                            |
-| t SCLK      | 200          | ns min  | 1/(SPI clock frequency), mark/space ratio for the SCLK input is 40/60 to 60/40 |
-| t DELAY     | 200          | ns min  | CS falling edge to SCLK falling edge                                           |
-| t QUIET     | 200          | ns min  | SCLK rising edge to CS rising edge                                             |
-| t S         | 0.4 × t SCLK | ns min  | SCLK low pulse width (space)                                                   |
-| t M         | 0.4 × t SCLK | ns min  | SCLK high pulse width (mark)                                                   |
-| t SDO       | 20           | ns max  | SCLK falling edge to SDO transition                                            |
-| t SETUP     | 10           | ns min  | SDI valid before SCLK rising edge                                              |
-| t HOLD      | 10           | ns min  | SDI valid after SCLK rising edge                                               |
+| Parameter | Limit | Unit | Description |
+| - | - | - | - |
+| f SCLK | 5 | MHz max | SPI clock frequency |
+| t SCLK | 200 | ns min | 1/(SPI clock frequency), mark/space ratio for the SCLK input is 40/60 to 60/40 |
+| t DELAY | 200 | ns min | CS falling edge to SCLK falling edge |
+| t QUIET | 200 | ns min | SCLK rising edge to CS rising edge |
+| t S | 0.4 × t SCLK | ns min | SCLK low pulse width (space) |
+| t M | 0.4 × t SCLK | ns min | SCLK high pulse width (mark) |
+| t SDO | 20 | ns max | SCLK falling edge to SDO transition |
+| t SETUP | 10 | ns min | SDI valid before SCLK rising edge |
+| t HOLD | 10 | ns min | SDI valid after SCLK rising edge |
 
 ## Data Sheet
 
@@ -438,27 +438,27 @@ Figure 33. SPI Read Example: Reading Register 0x01 (Output = 0x1D)
 
 Table 8.
 
-| Register No. (Hex)   | Name       | Bit 7         | Bit 6         | Bit 5         | Bit 4         | Bit 3         | Bit 2         | Bit 1         | Bit 0         | Reset     | R/W   |
-|----------------------|------------|---------------|---------------|---------------|---------------|---------------|---------------|---------------|---------------|-----------|-------|
-| 0x00                 | ADI_ID     | ADI_ID[7:0]   | ADI_ID[7:0]   | ADI_ID[7:0]   | ADI_ID[7:0]   | ADI_ID[7:0]   | ADI_ID[7:0]   | ADI_ID[7:0]   | ADI_ID[7:0]   | 10101101  | R     |
-| 0x01                 | MEMS_ID    | MEMS_ID[7:0]  | MEMS_ID[7:0]  | MEMS_ID[7:0]  | MEMS_ID[7:0]  | MEMS_ID[7:0]  | MEMS_ID[7:0]  | MEMS_ID[7:0]  | MEMS_ID[7:0]  | 00011101  | R     |
-| 0x02                 | DEV_ID     | DEV_ID[7:0]   | DEV_ID[7:0]   | DEV_ID[7:0]   | DEV_ID[7:0]   | DEV_ID[7:0]   | DEV_ID[7:0]   | DEV_ID[7:0]   | DEV_ID[7:0]   | 10010010  | R     |
-| 0x03                 | REV_ID     | REV_ID[7:0]   | REV_ID[7:0]   | REV_ID[7:0]   | REV_ID[7:0]   | REV_ID[7:0]   | REV_ID[7:0]   | REV_ID[7:0]   | REV_ID[7:0]   | 00001001  | R     |
-| 0x04                 | SN0        | SN[7:0]       | SN[7:0]       | SN[7:0]       | SN[7:0]       | SN[7:0]       | SN[7:0]       | SN[7:0]       | SN[7:0]       | SN[7:0]   | R     |
-| 0x05                 | SN1        | SN[15:8]      | SN[15:8]      | SN[15:8]      | SN[15:8]      | SN[15:8]      | SN[15:8]      | SN[15:8]      | SN[15:8]      | SN[15:8]  | R     |
-| 0x06                 | SN2        | SN[23:16]     | SN[23:16]     | SN[23:16]     | SN[23:16]     | SN[23:16]     | SN[23:16]     | SN[23:16]     | SN[23:16]     | SN[23:16] | R     |
-| 0x07                 | SN3        | SN[31:24]     | SN[31:24]     | SN[31:24]     | SN[31:24]     | SN[31:24]     | SN[31:24]     | SN[31:24]     | SN[31:24]     | SN[31:24] | R     |
-| 0x08                 | DATAX0     | X0[7:0]       | X0[7:0]       | X0[7:0]       | X0[7:0]       | X0[7:0]       | X0[7:0]       | X0[7:0]       | X0[7:0]       | 00000000  | R     |
-| 0x09                 | DATAX1     | X1[15:8]      | X1[15:8]      | X1[15:8]      | X1[15:8]      | X1[15:8]      | X1[15:8]      | X1[15:8]      | X1[15:8]      | 00000000  | R     |
-| 0x0A                 | DATAY0     | Y0[7:0]       | Y0[7:0]       | Y0[7:0]       | Y0[7:0]       | Y0[7:0]       | Y0[7:0]       | Y0[7:0]       | Y0[7:0]       | 00000000  | R     |
-| 0x0B                 | DATAY1     | Y1[15:8]      | Y1[15:8]      | Y1[15:8]      | Y1[15:8]      | Y1[15:8]      | Y1[15:8]      | Y1[15:8]      | Y1[15:8]      | 00000000  | R     |
-| 0x0C                 | TEMP0      | TEMP[7:0]     | TEMP[7:0]     | TEMP[7:0]     | TEMP[7:0]     | TEMP[7:0]     | TEMP[7:0]     | TEMP[7:0]     | TEMP[7:0]     | 00000000  | R     |
-| 0x0D                 | TEMP1      | 0             | 0             | 0             | 0             | TEMP[11:8]    | TEMP[11:8]    | TEMP[11:8]    | TEMP[11:8]    | 00000000  | R     |
-| 0x0E                 | Reserved   | Reserved[7:0] | Reserved[7:0] | Reserved[7:0] | Reserved[7:0] | Reserved[7:0] | Reserved[7:0] | Reserved[7:0] | Reserved[7:0] | 00000000  | R     |
-| 0x0F                 | Reserved   | Reserved[7:0] | Reserved[7:0] | Reserved[7:0] | Reserved[7:0] | Reserved[7:0] | Reserved[7:0] | Reserved[7:0] | Reserved[7:0] | 00000011  | R     |
-| 0x10                 | POWER_CTL  | 0             | 0             | 0             | 0             | 0             | 0             | Measurement   | TSM           | 00000000  | R/W   |
-| 0x11                 | Filter     | HPF[3:0] 0    | HPF[3:0] 0    | HPF[3:0] 0    | HPF[3:0] 0    | HPF[3:0] 0    | LPF[2:0]      | LPF[2:0]      | LPF[2:0]      | 00000000  | R/W   |
-| 0x012                | DATA_READY | 0             | 0             | 0             | 0             | 0             | 0             | Sync[1:0]     | Sync[1:0]     | 00000000  | R/W   |
+| Register No. (Hex) | Name | Bit 7 | Bit 6 | Bit 5 | Bit 4 | Bit 3 | Bit 2 | Bit 1 | Bit 0 | Reset | R/W |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| 0x00 | ADI_ID | ADI_ID[7:0] | ADI_ID[7:0] | ADI_ID[7:0] | ADI_ID[7:0] | ADI_ID[7:0] | ADI_ID[7:0] | ADI_ID[7:0] | ADI_ID[7:0] | 10101101 | R |
+| 0x01 | MEMS_ID | MEMS_ID[7:0] | MEMS_ID[7:0] | MEMS_ID[7:0] | MEMS_ID[7:0] | MEMS_ID[7:0] | MEMS_ID[7:0] | MEMS_ID[7:0] | MEMS_ID[7:0] | 00011101 | R |
+| 0x02 | DEV_ID | DEV_ID[7:0] | DEV_ID[7:0] | DEV_ID[7:0] | DEV_ID[7:0] | DEV_ID[7:0] | DEV_ID[7:0] | DEV_ID[7:0] | DEV_ID[7:0] | 10010010 | R |
+| 0x03 | REV_ID | REV_ID[7:0] | REV_ID[7:0] | REV_ID[7:0] | REV_ID[7:0] | REV_ID[7:0] | REV_ID[7:0] | REV_ID[7:0] | REV_ID[7:0] | 00001001 | R |
+| 0x04 | SN0 | SN[7:0] | SN[7:0] | SN[7:0] | SN[7:0] | SN[7:0] | SN[7:0] | SN[7:0] | SN[7:0] | SN[7:0] | R |
+| 0x05 | SN1 | SN[15:8] | SN[15:8] | SN[15:8] | SN[15:8] | SN[15:8] | SN[15:8] | SN[15:8] | SN[15:8] | SN[15:8] | R |
+| 0x06 | SN2 | SN[23:16] | SN[23:16] | SN[23:16] | SN[23:16] | SN[23:16] | SN[23:16] | SN[23:16] | SN[23:16] | SN[23:16] | R |
+| 0x07 | SN3 | SN[31:24] | SN[31:24] | SN[31:24] | SN[31:24] | SN[31:24] | SN[31:24] | SN[31:24] | SN[31:24] | SN[31:24] | R |
+| 0x08 | DATAX0 | X0[7:0] | X0[7:0] | X0[7:0] | X0[7:0] | X0[7:0] | X0[7:0] | X0[7:0] | X0[7:0] | 00000000 | R |
+| 0x09 | DATAX1 | X1[15:8] | X1[15:8] | X1[15:8] | X1[15:8] | X1[15:8] | X1[15:8] | X1[15:8] | X1[15:8] | 00000000 | R |
+| 0x0A | DATAY0 | Y0[7:0] | Y0[7:0] | Y0[7:0] | Y0[7:0] | Y0[7:0] | Y0[7:0] | Y0[7:0] | Y0[7:0] | 00000000 | R |
+| 0x0B | DATAY1 | Y1[15:8] | Y1[15:8] | Y1[15:8] | Y1[15:8] | Y1[15:8] | Y1[15:8] | Y1[15:8] | Y1[15:8] | 00000000 | R |
+| 0x0C | TEMP0 | TEMP[7:0] | TEMP[7:0] | TEMP[7:0] | TEMP[7:0] | TEMP[7:0] | TEMP[7:0] | TEMP[7:0] | TEMP[7:0] | 00000000 | R |
+| 0x0D | TEMP1 | 0 | 0 | 0 | 0 | TEMP[11:8] | TEMP[11:8] | TEMP[11:8] | TEMP[11:8] | 00000000 | R |
+| 0x0E | Reserved | Reserved[7:0] | Reserved[7:0] | Reserved[7:0] | Reserved[7:0] | Reserved[7:0] | Reserved[7:0] | Reserved[7:0] | Reserved[7:0] | 00000000 | R |
+| 0x0F | Reserved | Reserved[7:0] | Reserved[7:0] | Reserved[7:0] | Reserved[7:0] | Reserved[7:0] | Reserved[7:0] | Reserved[7:0] | Reserved[7:0] | 00000011 | R |
+| 0x10 | POWER_CTL | 0 | 0 | 0 | 0 | 0 | 0 | Measurement | TSM | 00000000 | R/W |
+| 0x11 | Filter | HPF[3:0] 0 | HPF[3:0] 0 | HPF[3:0] 0 | HPF[3:0] 0 | HPF[3:0] 0 | LPF[2:0] | LPF[2:0] | LPF[2:0] | 00000000 | R/W |
+| 0x012 | DATA_READY | 0 | 0 | 0 | 0 | 0 | 0 | Sync[1:0] | Sync[1:0] | 00000000 | R/W |
 
 ## REGISTER DESCRIPTIONS
 
@@ -468,9 +468,9 @@ This section describes the functions of the ADXRS290 registers. The ADXRS290 pow
 
 ## Table 9. Register 0x00, ADI\_ID (Read Only)
 
-|   Bit 7 |   Bit 6 |   Bit 5 |   Bit 4 |   Bit 3 |   Bit 2 |   Bit 1 |   Bit 0 |
-|---------|---------|---------|---------|---------|---------|---------|---------|
-|       1 |       0 |       1 |       0 |       1 |       1 |       0 |       1 |
+| Bit 7 | Bit 6 | Bit 5 | Bit 4 | Bit 3 | Bit 2 | Bit 1 | Bit 0 |
+| - | - | - | - | - | - | - | - |
+| 1 | 0 | 1 | 0 | 1 | 1 | 0 | 1 |
 
 The ADI\_ID register holds a fixed code 0xAD.
 
@@ -478,9 +478,9 @@ The ADI\_ID register holds a fixed code 0xAD.
 
 ## Table 10. Register 0x01, MEMS\_ID (Read Only)
 
-|   Bit 7 |   Bit 6 |   Bit 5 |   Bit 4 |   Bit 3 |   Bit 2 |   Bit 1 |   Bit 0 |
-|---------|---------|---------|---------|---------|---------|---------|---------|
-|       0 |       0 |       0 |       1 |       1 |       1 |       0 |       1 |
+| Bit 7 | Bit 6 | Bit 5 | Bit 4 | Bit 3 | Bit 2 | Bit 1 | Bit 0 |
+| - | - | - | - | - | - | - | - |
+| 0 | 0 | 0 | 1 | 1 | 1 | 0 | 1 |
 
 The MEMS\_ID register holds a fixed code of 0x1D.
 
@@ -488,9 +488,9 @@ The MEMS\_ID register holds a fixed code of 0x1D.
 
 ## Table 11. Register 0x02, DEV\_ID (Read Only)
 
-|   Bit 7 |   Bit 6 |   Bit 5 |   Bit 4 |   Bit 3 |   Bit 2 |   Bit 1 |   Bit 0 |
-|---------|---------|---------|---------|---------|---------|---------|---------|
-|       1 |       0 |       0 |       1 |       0 |       0 |       1 |       0 |
+| Bit 7 | Bit 6 | Bit 5 | Bit 4 | Bit 3 | Bit 2 | Bit 1 | Bit 0 |
+| - | - | - | - | - | - | - | - |
+| 1 | 0 | 0 | 1 | 0 | 0 | 1 | 0 |
 
 The DEV\_ID register holds a fixed code of 0x92.
 
@@ -498,9 +498,9 @@ The DEV\_ID register holds a fixed code of 0x92.
 
 ## Table 12. Register 0x03, REV\_ID (Read Only)
 
-|   Bit 7 |   Bit 6 |   Bit 5 |   Bit 4 |   Bit 3 |   Bit 2 |   Bit 1 |   Bit 0 |
-|---------|---------|---------|---------|---------|---------|---------|---------|
-|       0 |       0 |       0 |       0 |       1 |       0 |       0 |       1 |
+| Bit 7 | Bit 6 | Bit 5 | Bit 4 | Bit 3 | Bit 2 | Bit 1 | Bit 0 |
+| - | - | - | - | - | - | - | - |
+| 0 | 0 | 0 | 0 | 1 | 0 | 0 | 1 |
 
 The REV\_ID register holds a revision ID code that increments with each subsequent silicon revision.
 
@@ -524,9 +524,9 @@ These two bytes hold temperature output data written in twos complement. Registe
 
 Table 13. Register 0x10, POWER\_CTL (Read/Write)
 
-|   Bit7 |   Bit6 |   Bit5 |   Bit4 |   Bit3 |   Bit2 | Bit1        | Bit0   |
-|--------|--------|--------|--------|--------|--------|-------------|--------|
-|      0 |      0 |      0 |      0 |      0 |      0 | Measurement | TSM    |
+| Bit7 | Bit6 | Bit5 | Bit4 | Bit3 | Bit2 | Bit1 | Bit0 |
+| - | - | - | - | - | - | - | - |
+| 0 | 0 | 0 | 0 | 0 | 0 | Measurement | TSM |
 
 ## TSM Bit
 
@@ -542,9 +542,9 @@ The ADXRS290 powers up in standby mode with a current consumption of 80 µA (typ
 
 ## Table 14. Register 0x11, Filter (Read/Write)
 
-| Bit 7 Bit   |   6 Bit 5 Bit 4 Bit | Bit 2 Bit 1 Bit 0   |
-|-------------|---------------------|---------------------|
-| HPF[3:0]    |                   0 | LPF[2:0]            |
+| Bit 7 Bit | 6 Bit 5 Bit 4 Bit | Bit 2 Bit 1 Bit 0 |
+| - | - | - |
+| HPF[3:0] | 0 | LPF[2:0] |
 
 ## LPF Bits
 
@@ -558,9 +558,9 @@ The four HPF bits define the high-pass filter pole (see Table 6).
 
 Table 15. Register 0x12, DATA\_READY (Read/Write)
 
-|   Bit 7 |   Bit 6 |   Bit 5 |   Bit 4 |   Bit 3 |   Bit 2 | Bit 1     | Bit 0   |
-|---------|---------|---------|---------|---------|---------|-----------|---------|
-|       0 |       0 |       0 |       0 |       0 |       0 | Sync[1:0] |         |
+| Bit 7 | Bit 6 | Bit 5 | Bit 4 | Bit 3 | Bit 2 | Bit 1 | Bit 0 |
+| - | - | - | - | - | - | - | - |
+| 0 | 0 | 0 | 0 | 0 | 0 | Sync[1:0] |  |
 
 ## Sync Bits
 
@@ -568,10 +568,10 @@ Set the sync bits to 01 to generate a data ready interrupt at the SYNC/ASEL pin 
 
 ## Table 16. SYNC Pin Functions
 
-| Bit 1   |   Bit 0 | Description                     |
-|---------|---------|---------------------------------|
-| X       |       0 | Read for analog enable          |
-| 0       |       1 | Data ready out, high until read |
+| Bit 1 | Bit 0 | Description |
+| - | - | - |
+| X | 0 | Read for analog enable |
+| 0 | 1 | Data ready out, high until read |
 
 ## RECOMMENDED SOLDERING PROFILE
 
@@ -583,21 +583,21 @@ Figure 34. Recommended Soldering Profile
 
 Table 17. Recommended Soldering Profile 1, 2
 
-|                                                                             | Condition                 | Condition                 |
-|-----------------------------------------------------------------------------|---------------------------|---------------------------|
-| Profile Feature                                                             | Sn63/Pb37                 | Pb-Free                   |
-| Average Ramp Rate from Liquid Temperature (T L ) to Peak Temperature (T P ) | 3°C/sec maximum           | 3°C/sec maximum           |
-| Preheat                                                                     |                           |                           |
-| MinimumTemperature (T SMIN )                                                | 100°C                     | 150°C                     |
-| MaximumTemperature (T SMAX )                                                | 150°C                     | 200°C                     |
-| Time from T SMIN to T SMAX (t S )                                           | 60 seconds to 120 seconds | 60 seconds to 180 seconds |
-| T SMAX to T L Ramp-Up Rate                                                  | 3°C/second maximum        | 3°C/second maximum        |
-| Liquid Temperature (T L )                                                   | 183°C                     | 217°C                     |
-| TimeMaintainedAboveT L (t L )                                               | 60 seconds to 150 seconds | 60 seconds to 150 seconds |
-| Peak Temperature (T P )                                                     | 240 + 0/-5°C              | 260 + 0/-5°C              |
-| Time of Actual T P - 5°C (t P )                                             | 10 seconds to 30 seconds  | 20 seconds to 40 seconds  |
-| Ramp-Down Rate                                                              | 6°C/sec maximum           | 6°C/sec maximum           |
-| Time 25°C to Peak Temperature                                               | 6 minutes maximum         | 8 minutes maximum         |
+|  | Condition | Condition |
+| - | - | - |
+| Profile Feature | Sn63/Pb37 | Pb-Free |
+| Average Ramp Rate from Liquid Temperature (T L ) to Peak Temperature (T P ) | 3°C/sec maximum | 3°C/sec maximum |
+| Preheat |  |  |
+| MinimumTemperature (T SMIN ) | 100°C | 150°C |
+| MaximumTemperature (T SMAX ) | 150°C | 200°C |
+| Time from T SMIN to T SMAX (t S ) | 60 seconds to 120 seconds | 60 seconds to 180 seconds |
+| T SMAX to T L Ramp-Up Rate | 3°C/second maximum | 3°C/second maximum |
+| Liquid Temperature (T L ) | 183°C | 217°C |
+| TimeMaintainedAboveT L (t L ) | 60 seconds to 150 seconds | 60 seconds to 150 seconds |
+| Peak Temperature (T P ) | 240 + 0/-5°C | 260 + 0/-5°C |
+| Time of Actual T P - 5°C (t P ) | 10 seconds to 30 seconds | 20 seconds to 40 seconds |
+| Ramp-Down Rate | 6°C/sec maximum | 6°C/sec maximum |
+| Time 25°C to Peak Temperature | 6 minutes maximum | 8 minutes maximum |
 
 ## PCB FOOTPRINT PATTERN
 
@@ -613,8 +613,8 @@ Figure 36. 18-Terminal Chip Array Small Outline No Lead Cavity [LGA\_CAV] 5.80 m
 
 Dimensions shown in millimeters
 
-| Model 1                                                                                                                            | Temperature Range                            | Package Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              | Package Option          |
-|------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------|
+| Model 1 | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
 | ADXRS290BCEZ ADXRS290BCEZ-RL ADXRS290BCEZ-RL7 EVAL-ADXRS290Z EVAL-ADXRS290Z-M EVAL-ADXRS290Z-S EVAL-ADXRS290Z-M2 EVAL-ADXRS290Z-S2 | -25°C to +85°C -25°C to +85°C -25°C to +85°C | 18-Terminal Chip Array Small Outline No Lead Cavity [LGA_CAV] 18-Terminal Chip Array Small Outline No Lead Cavity [LGA_CAV] 18-Terminal Chip Array Small Outline No Lead Cavity [LGA_CAV] Breakout Evaluation Board Analog Devices Inertial Sensor Evaluation System, which includes a socket version of the satellite (ADXRS290-S) board ADXRS290 Satellite, Standalone Socket Version Analog Devices Inertial Sensor Evaluation System, which includes a soldered version of the satellite (ADXRS290-S2) board ADXRS290 Satellite, Standalone Soldered Version | CE-18-2 CE-18-2 CE-18-2 |
 
 ## ORDERING GUIDE

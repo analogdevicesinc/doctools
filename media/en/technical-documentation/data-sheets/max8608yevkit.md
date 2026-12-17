@@ -9,19 +9,19 @@ The MAX8608Y EV kit can also evaluate the MAX8608Z, which does not feature the t
 
 ## Part Selection Table
 
-| PART        | TEMPERATURE DERATING   |
-|-------------|------------------------|
-| MAX8608YETD | Yes                    |
-| MAX8608ZETD | No                     |
+| PART | TEMPERATURE DERATING |
+| - | - |
+| MAX8608YETD | Yes |
+| MAX8608ZETD | No |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| C1            |     1 | 1µF ±10%, 35V X7R ceramic capacitor (0805) Taiyo Yuden GMK212BJ105KG        |
-| C2            |     1 | 0.001µF ±10%, 50V X7R ceramic capacitor (0402) Taiyo Yuden UMK105BJ102KV    |
-| C3            |     1 | 0.01µF ±10%, 25V X7R ceramic capacitor (0402) Taiyo Yuden TMK105BJ103KV     |
-| C4            |     1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475KE        |
-| D1            |     1 | 200mA, 40V Schottky diode (SOD523) CMOSH-4E lead free Central Semiconductor |
-| D2-D7         |     6 | White LEDs Nichia NSCW215T                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ±10%, 35V X7R ceramic capacitor (0805) Taiyo Yuden GMK212BJ105KG |
+| C2 | 1 | 0.001µF ±10%, 50V X7R ceramic capacitor (0402) Taiyo Yuden UMK105BJ102KV |
+| C3 | 1 | 0.01µF ±10%, 25V X7R ceramic capacitor (0402) Taiyo Yuden TMK105BJ103KV |
+| C4 | 1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475KE |
+| D1 | 1 | 200mA, 40V Schottky diode (SOD523) CMOSH-4E lead free Central Semiconductor |
+| D2-D7 | 6 | White LEDs Nichia NSCW215T |
 
 - ♦ 2.7V to 5.5V Input Range
 - ♦ WLED Drive Up to 6 LEDs at 25mA
@@ -35,26 +35,26 @@ The MAX8608Y EV kit can also evaluate the MAX8608Z, which does not feature the t
 
 ## Ordering Information
 
-| PART          | TEMP RANGE   | IC PACKAGE         |
-|---------------|--------------|--------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8608YEVKIT | 0°C to +70°C | 14 TDFN, 3mm x 3mm |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                      |
-|---------------|-------|--------------------------------------------------|
-| JU1           |     1 | 2-pin header                                     |
-| JU2, JU3      |     2 | 3-pin headers                                    |
-| JU4           |     0 | 3-pin header, not installed                      |
-| L1            |     1 | 22µH, 250mA inductor (1210) Murata LQH32CN220K53 |
-| R1            |     1 | 13.0 Ω ±1% resistor (0603)                       |
-| R2            |     1 | 475k Ω ±1% resistor (0402)                       |
-| R3            |     1 | 6.19k Ω ±1% resistor (0402)                      |
-| R4            |     1 | 10k Ω ±5% resistor (0402)                        |
-| R5            |     1 | 100k Ω ±5% resistor (0402)                       |
-| U1            |     1 | MAX8608YETD (14-pin, 3mm x 3mm) (top mark: AAN ) |
-| -             |     3 | Shunts                                           |
-| -             |     1 | MAX8608Y EV kit PC board                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1 | 1 | 2-pin header |
+| JU2, JU3 | 2 | 3-pin headers |
+| JU4 | 0 | 3-pin header, not installed |
+| L1 | 1 | 22µH, 250mA inductor (1210) Murata LQH32CN220K53 |
+| R1 | 1 | 13.0 Ω ±1% resistor (0603) |
+| R2 | 1 | 475k Ω ±1% resistor (0402) |
+| R3 | 1 | 6.19k Ω ±1% resistor (0402) |
+| R4 | 1 | 10k Ω ±5% resistor (0402) |
+| R5 | 1 | 100k Ω ±5% resistor (0402) |
+| U1 | 1 | MAX8608YETD (14-pin, 3mm x 3mm) (top mark: AAN ) |
+| - | 3 | Shunts |
+| - | 1 | MAX8608Y EV kit PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -79,10 +79,10 @@ The MAX8608Y EV kit provides the option to configure the operating frequency of 
 
 ## Table 1. Jumper JU4 Function
 
-| SHUNT LOCATION   | FSEL PIN                                                                    | OPERATING FREQUENCY   |
-|------------------|-----------------------------------------------------------------------------|-----------------------|
-| 1-2              | Connected to VIN (cut the trace between pins 2-3 before shorting pins 1-2). | 500kHz                |
-| 2-3 (default)    | Connected to GND with a PC trace.                                           | 1MHz                  |
+| SHUNT LOCATION | FSEL PIN | OPERATING FREQUENCY |
+| - | - | - |
+| 1-2 | Connected to VIN (cut the trace between pins 2-3 before shorting pins 1-2). | 500kHz |
+| 2-3 (default) | Connected to GND with a PC trace. | 1MHz |
 
 ## Enable and Output Control
 
@@ -90,13 +90,13 @@ The MAX8608Y IC provides two enable inputs, ENA and ENB, to enable/disable the c
 
 ## Table 2. Jumper JU2 and JU3 Functions
 
-| SHUNT LOCATION   | SHUNT LOCATION   | MAX8608Y EV KIT OUTPUTS   | MAX8608Y EV KIT OUTPUTS   |
-|------------------|------------------|---------------------------|---------------------------|
-| JU2 (ENB)        | JU3 (ENA)        | VOUTB                     | VOUTA                     |
-| 1-2              | 2-3              | Enabled                   | Disabled                  |
-| 1-2              | 1-2              | Disabled                  | Enabled                   |
-| 2-3              | 1-2              | Disabled                  | Enabled                   |
-| 2-3              | 2-3              | Shutdown mode             | Shutdown mode             |
+| SHUNT LOCATION | SHUNT LOCATION | MAX8608Y EV KIT OUTPUTS | MAX8608Y EV KIT OUTPUTS |
+| - | - | - | - |
+| JU2 (ENB) | JU3 (ENA) | VOUTB | VOUTA |
+| 1-2 | 2-3 | Enabled | Disabled |
+| 1-2 | 1-2 | Disabled | Enabled |
+| 2-3 | 1-2 | Disabled | Enabled |
+| 2-3 | 2-3 | Shutdown mode | Shutdown mode |
 
 ## Controlling LED Intensity
 
@@ -141,10 +141,10 @@ A digital PWM signal (up to 200kHz) can also be connected directly to CTRL. In t
 
 Pullup resistor R5 and jumper JU1 are provided so the EV kit can be used without applying a dimming signal to CTRL. With a shunt installed on jumper JU1 and no other connection to CTRL, the LEDs are set to full brightness. If CTRL is being driven, the shunt across jumper JU1 can be removed. See Table 3 for jumper JU1 settings. Remove the shunt across jumper JU1 when measuring quiescent current with the circuit in shutdown mode.
 
-| SHUNT LOCATION      | CTRL PIN                                                         | LED INTENSITY   |
-|---------------------|------------------------------------------------------------------|-----------------|
-| Installed (default) | Connected to VIN through resistor R5.                            | Full brightness |
-| Not Installed       | Connect an external analog signal or PWM signal to the CTRL pad. | Adjustable      |
+| SHUNT LOCATION | CTRL PIN | LED INTENSITY |
+| - | - | - |
+| Installed (default) | Connected to VIN through resistor R5. | Full brightness |
+| Not Installed | Connect an external analog signal or PWM signal to the CTRL pad. | Adjustable |
 
 ## Evaluating the MAX8608Z
 
@@ -152,12 +152,12 @@ The MAX8608Y EV kit can also evaluate the MAX8608Z white LED/organic LED step-up
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE             |
-|-----------------------|--------------|--------------|---------------------|
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
 | Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
-| Murata                | 770-436-1300 | 770-436-3030 | www.murata.com      |
-| Nichia                | 248-352-6575 | -            | www.nichia.com      |
-| Taiyo Yuden           | 408-573-4150 | 408-573-4159 | www.t-yuden.com     |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Nichia | 248-352-6575 | - | www.nichia.com |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 | www.t-yuden.com |
 
 Note: Indicate that you are using the MAX8608Y when contacting these component suppliers.
 

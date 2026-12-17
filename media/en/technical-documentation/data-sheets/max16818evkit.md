@@ -9,32 +9,32 @@ The MAX16818 EV kit operates from a DC supply voltage of 6V to 28V. The EV kit's
 
 The  EV  kit  provides  an  option  to  configure  the MAX16818 IC's overvoltage protection, switching frequency, and frequency compensation. The MAX16818 EV kit also features a 180° out-of-phase clock output PCB pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| C1            |     1 | 2.2µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31CR71H225K   |
-| C2            |     1 | 1µF ±20%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H105M     |
-| C3            |     1 | 4.7µF ±10%, 6.3V X7R ceramic capacitor (0603) Murata GRM188R70J475K  |
-| C4            |     1 | 0.47µF ±10%, 6.3V X7R ceramic capacitor (0603) Murata GRM188R70J474K |
-| C5            |     1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K  |
-| C6, C7        |     2 | 10µF ±10%, 50V X7R ceramic capacitors (2220) Murata GRM55DR71H106K   |
-| C8, C10       |     0 | Not installed, capacitors (0603)                                     |
-| C9            |     1 | 0.22µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C224K  |
-| C11           |     1 | 2200pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H222K  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 2.2µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31CR71H225K |
+| C2 | 1 | 1µF ±20%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H105M |
+| C3 | 1 | 4.7µF ±10%, 6.3V X7R ceramic capacitor (0603) Murata GRM188R70J475K |
+| C4 | 1 | 0.47µF ±10%, 6.3V X7R ceramic capacitor (0603) Murata GRM188R70J474K |
+| C5 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K |
+| C6, C7 | 2 | 10µF ±10%, 50V X7R ceramic capacitors (2220) Murata GRM55DR71H106K |
+| C8, C10 | 0 | Not installed, capacitors (0603) |
+| C9 | 1 | 0.22µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C224K |
+| C11 | 1 | 2200pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H222K |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| C12           |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104K          |
-| C13           |     1 | 100pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J           |
-| C14           |     1 | 100µF, 50V electrolytic capacitor (8mm x 10.2mm) Panasonic EEEFK1H101P      |
-| D1            |     1 | 60V, 2A Schottky diode (SMB) Diodes Inc. B260-13-F                          |
-| JU1           |     1 | 3-pin header                                                                |
-| JU2           |     1 | 2-pin header                                                                |
-| L1            |     1 | 8.8µH, 4A DC inductor Sumida CDEP105-8R8                                    |
-| N1            |     1 | 40V, 4.9A n-channel MOSFET (SO8) Vishay Si4446DY                            |
-| N2-N5         |     4 | 60V, 115mA n-channel MOSFETs (SOT23) Central Semiconductor 2N7002 LEAD-FREE |
-| P1            |     1 | -20V, -3.8A p-channel MOSFET (TSOP-6) Vishay Si3467DV-T1-E3                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C12 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104K |
+| C13 | 1 | 100pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J |
+| C14 | 1 | 100µF, 50V electrolytic capacitor (8mm x 10.2mm) Panasonic EEEFK1H101P |
+| D1 | 1 | 60V, 2A Schottky diode (SMB) Diodes Inc. B260-13-F |
+| JU1 | 1 | 3-pin header |
+| JU2 | 1 | 2-pin header |
+| L1 | 1 | 8.8µH, 4A DC inductor Sumida CDEP105-8R8 |
+| N1 | 1 | 40V, 4.9A n-channel MOSFET (SO8) Vishay Si4446DY |
+| N2-N5 | 4 | 60V, 115mA n-channel MOSFETs (SOT23) Central Semiconductor 2N7002 LEAD-FREE |
+| P1 | 1 | -20V, -3.8A p-channel MOSFET (TSOP-6) Vishay Si3467DV-T1-E3 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -49,57 +49,57 @@ Features
 
 ## Ordering Information
 
-| PART           | TEMP RANGE    | IC PACKAGE   |
-|----------------|---------------|--------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX16818EVKIT+ | 0°C to +70°C* | 28 TQFN-EP** |
 
 ## MAX16818 Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                         |
-|------------------|-------|---------------------------------------------------------------------|
-| Q1               |     1 | NPN bipolar transistor (SOT223) Fairchild Semiconductor PZT3904     |
-| Q2               |     1 | PNP bipolar transistor (SOT23) Fairchild Semiconductor MMBT3906     |
-| R1               |     1 | 1k Ω ±1% resistor (1206)                                            |
-| R2               |     1 | 12.1k Ω ±1% resistor (0603)                                         |
-| R3, R7, R15, R16 |     4 | 10k Ω ±1% resistors (0603)                                          |
-| R4, R5           |     2 | 1 Ω ±1% resistors (0603)                                            |
-| R6               |     1 | 4.99k Ω ±1% resistor (0402)                                         |
-| R8               |     1 | 221k Ω ±1% resistor (0402)                                          |
-| R9               |     1 | 100k Ω ±1% resistor (0402)                                          |
-| R10              |     1 | 12.4k Ω ±1% resistor (0402)                                         |
-| R11              |     1 | 105k Ω ±1% resistor (0603)                                          |
-| R12, R13         |     2 | 1k Ω ±5% resistors (0805)                                           |
-| R14              |     1 | 0.007 Ω ±2%, 0.5W sense resistor (2010) IRC LRC-LRF2010LF-01-R007-G |
-| R17              |     1 | 1k Ω ±1% resistor (0603)                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q1 | 1 | NPN bipolar transistor (SOT223) Fairchild Semiconductor PZT3904 |
+| Q2 | 1 | PNP bipolar transistor (SOT23) Fairchild Semiconductor MMBT3906 |
+| R1 | 1 | 1k Ω ±1% resistor (1206) |
+| R2 | 1 | 12.1k Ω ±1% resistor (0603) |
+| R3, R7, R15, R16 | 4 | 10k Ω ±1% resistors (0603) |
+| R4, R5 | 2 | 1 Ω ±1% resistors (0603) |
+| R6 | 1 | 4.99k Ω ±1% resistor (0402) |
+| R8 | 1 | 221k Ω ±1% resistor (0402) |
+| R9 | 1 | 100k Ω ±1% resistor (0402) |
+| R10 | 1 | 12.4k Ω ±1% resistor (0402) |
+| R11 | 1 | 105k Ω ±1% resistor (0603) |
+| R12, R13 | 2 | 1k Ω ±5% resistors (0805) |
+| R14 | 1 | 0.007 Ω ±2%, 0.5W sense resistor (2010) IRC LRC-LRF2010LF-01-R007-G |
+| R17 | 1 | 1k Ω ±1% resistor (0603) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                |
-|---------------|-------|--------------------------------------------------------------------------------------------|
-| R18           |     1 | 2k Ω ±1% resistor (0603)                                                                   |
-| R19           |     1 | 499 Ω ±1% resistor (0603)                                                                  |
-| R20           |     1 | 0.11 Ω ±1%, 0.5W sense resistor (1206) IRC LRC-LRC1206LF-01-R11-F                          |
-| R21           |     1 | 30.1k Ω ±1% resistor (0603)                                                                |
-| R22           |     1 | 40.2k Ω ±1% resistor (0603)                                                                |
-| R23           |     1 | 100k Ω SMT cermet trimmer, 11 turns                                                        |
-| U1            |     1 | MAX16818ATI+ (28-pin TQFN-EP, 5mm x 5mm)                                                   |
-| U2            |     1 | Voltage-output, high-side current- sense amplifier MAX4073TAXK+ (5-pin SC70-5)             |
-| U3, U4        |     2 | Low-voltage, adjustable precision shunt regulators (SOT23) Texas Instruments TL431AQDBZRQ1 |
-| -             |     2 | Shunts                                                                                     |
-| -             |     1 | PCB: MAX16818 Evaluation Kit+                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R18 | 1 | 2k Ω ±1% resistor (0603) |
+| R19 | 1 | 499 Ω ±1% resistor (0603) |
+| R20 | 1 | 0.11 Ω ±1%, 0.5W sense resistor (1206) IRC LRC-LRC1206LF-01-R11-F |
+| R21 | 1 | 30.1k Ω ±1% resistor (0603) |
+| R22 | 1 | 40.2k Ω ±1% resistor (0603) |
+| R23 | 1 | 100k Ω SMT cermet trimmer, 11 turns |
+| U1 | 1 | MAX16818ATI+ (28-pin TQFN-EP, 5mm x 5mm) |
+| U2 | 1 | Voltage-output, high-side current- sense amplifier MAX4073TAXK+ (5-pin SC70-5) |
+| U3, U4 | 2 | Low-voltage, adjustable precision shunt regulators (SOT23) Texas Instruments TL431AQDBZRQ1 |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX16818 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
-| Central Semiconductor   | 631-435-1110 | www.centralsemi.com   |
-| Diodes Inc.             | 805-446-4800 | www.diodes.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| Diodes Inc. | 805-446-4800 | www.diodes.com |
 | Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
-| IRC, Inc.               | 361-992-7900 | www.irctt.com         |
-| Murata Mfg. Co., Ltd.   | 770-436-1300 | www.murata.com        |
-| Panasonic Corp.         | 800-344-2112 | www.panasonic.com     |
-| Sumida Corp.            | 847-545-6700 | www.sumida.com        |
-| Vishay/Vitramon         | 203-268-6261 | www.vishay.com        |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| Vishay/Vitramon | 203-268-6261 | www.vishay.com |
 
 Note: Indicate that you are using the MAX16818 when contacting these component suppliers.
 
@@ -186,11 +186,11 @@ Jumper JU1 selects the input-voltage range for the MAX16818 EV kit (see Table 1 
 
 ## Table 1. JU1 Jumper Selection (IN)
 
-| SHUNT POSITION     | IN PIN CONNECTED TO   | VIN VOLTAGE RANGE   |
-|--------------------|-----------------------|---------------------|
-| 1-2                | VIN                   | 8V to 28V*          |
-| 2-3**              | VCC                   | 6V to 28V           |
-| None (Not allowed) | No connect            | 0V                  |
+| SHUNT POSITION | IN PIN CONNECTED TO | VIN VOLTAGE RANGE |
+| - | - | - |
+| 1-2 | VIN | 8V to 28V* |
+| 2-3** | VCC | 6V to 28V |
+| None (Not allowed) | No connect | 0V |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -200,10 +200,10 @@ Jumper JU2 controls the output enable pin on the MAX16818 IC. The MAX16818 outpu
 
 ## Table 2. JU2 Jumper Selection (EN)
 
-| SHUNT POSITION   | EN PIN CONNECTED TO                               | EV KIT FUNCTION   |
-|------------------|---------------------------------------------------|-------------------|
-| Installed        | GND                                               | Disabled          |
-| Not installed*   | Overvoltage protection circuitry (R6-R10, Q2, U4) | Enabled           |
+| SHUNT POSITION | EN PIN CONNECTED TO | EV KIT FUNCTION |
+| - | - | - |
+| Installed | GND | Disabled |
+| Not installed* | Overvoltage protection circuitry (R6-R10, Q2, U4) | Enabled |
 
 <!-- image -->
 

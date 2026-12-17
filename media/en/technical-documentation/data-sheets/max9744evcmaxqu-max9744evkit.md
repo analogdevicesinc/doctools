@@ -11,18 +11,18 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## MAX9744 EV System
 
-| PART          |   QTY | DESCRIPTION            |
-|---------------|-------|------------------------|
-| MAX9744EVKIT+ |     1 | MAX9744 EV kit         |
-| CMAXQUSB      |     1 | Serial-interface board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX9744EVKIT+ | 1 | MAX9744 EV kit |
+| CMAXQUSB | 1 | Serial-interface board |
 
 ## MAX9744 EV Kit
 
-| DESIGNATION         | QTY                 | DESCRIPTION                                                          |
-|---------------------|---------------------|----------------------------------------------------------------------|
-| REQUIRED COMPONENTS | REQUIRED COMPONENTS | REQUIRED COMPONENTS                                                  |
-| C4, C5              | 2                   | 0.47µF ±10%, 16V X7R ceramic capacitors (0805) Murata GRM21BR71E474K |
-| C7, C17-C20         | 5                   | 1µF ±10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61E105K    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| REQUIRED COMPONENTS | REQUIRED COMPONENTS | REQUIRED COMPONENTS |
+| C4, C5 | 2 | 0.47µF ±10%, 16V X7R ceramic capacitors (0805) Murata GRM21BR71E474K |
+| C7, C17-C20 | 5 | 1µF ±10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61E105K |
 
 <!-- image -->
 
@@ -40,72 +40,72 @@ Features
 
 ## Ordering Information
 
-| PART            | TYPE      | INTERFACE                                               |
-|-----------------|-----------|---------------------------------------------------------|
-| MAX9744EVKIT+   | EV Kit    | Stand-alone operation or user- supplied I 2 C interface |
-| MAX9744EVCMAXQU | EV System | CMAXQUSB board                                          |
+| PART | TYPE | INTERFACE |
+| - | - | - |
+| MAX9744EVKIT+ | EV Kit | Stand-alone operation or user- supplied I 2 C interface |
+| MAX9744EVCMAXQU | EV System | CMAXQUSB board |
 
 Note: The MAX9744 EV kit software is included with the MAX9744 EV kit but is designed for use with the complete EV system. The EV system includes both the Maxim CMAXQUSB board and the EV kit. If the Windows software will not be used, the EV kit board can be purchased without the Maxim CMAXQUSB board.
 
 ## Component Lists
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| C8-C13        |     6 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1E104K   |
-| C23, C24      |     2 | 330µF ±20%, 16V electrolytic capacitors Panasonic EEUFM1C331       |
-| C25, C46      |     2 | 10µF ±20%, 16V X7R ceramic capacitors (1206) Murata GRM318R71C106M |
-| R1-R4         |     4 | 20k Ω ±1% resistors (0603)                                         |
-| U1            |     1 | Class D stereo amplifier (44 TQFN) Maxim MAX9744ETH+               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C8-C13 | 6 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1E104K |
+| C23, C24 | 2 | 330µF ±20%, 16V electrolytic capacitors Panasonic EEUFM1C331 |
+| C25, C46 | 2 | 10µF ±20%, 16V X7R ceramic capacitors (1206) Murata GRM318R71C106M |
+| R1-R4 | 4 | 20k Ω ±1% resistors (0603) |
+| U1 | 1 | Class D stereo amplifier (44 TQFN) Maxim MAX9744ETH+ |
 
 ## MAX9744 Evaluation Kit/ Evaluation System
 
 ## Component Lists (continued)
 
-| DESIGNATION           | QTY                 | DESCRIPTION                                                          |
-|-----------------------|---------------------|----------------------------------------------------------------------|
-| OPTIONAL COMPONENTS   | OPTIONAL COMPONENTS | OPTIONAL COMPONENTS                                                  |
-| C1, C2                | 2                   | 100pF ±5%, 16V C0G ceramic capacitors (0603) TDK C1608C0G1H101K      |
-| C3, C6, C14, C15, C16 | 5                   | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1E104K     |
-| C21, C22              | 2                   | 10µF ±20%, 10V electrolytic capacitors (A5) SANYO 10SVP10M           |
-| C26-C29               | 0                   | Not installed, ceramic capacitors (0805)                             |
-| C30-C39               | 10                  | 0.47µF ±10%, 16V X7R ceramic capacitors (0805) Murata GRM21BR71E474K |
-| C44, C45              | 0                   | Not installed (0603)                                                 |
-| FB1, FB2              | 2                   | 0 Ω resistors (0603)                                                 |
-| FB3-FB6               | 4                   | 0 Ω resistors (1206)                                                 |
-| FB7                   | 1                   | Ferrite bead, 6A (1206)                                              |
-| GND, SPK_L-, SPK_R-   | 3                   | Black banana jacks                                                   |
-| INL                   | 1                   | White RCA jack                                                       |
-| INR                   | 1                   | Red RCA jack                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| OPTIONAL COMPONENTS | OPTIONAL COMPONENTS | OPTIONAL COMPONENTS |
+| C1, C2 | 2 | 100pF ±5%, 16V C0G ceramic capacitors (0603) TDK C1608C0G1H101K |
+| C3, C6, C14, C15, C16 | 5 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1E104K |
+| C21, C22 | 2 | 10µF ±20%, 10V electrolytic capacitors (A5) SANYO 10SVP10M |
+| C26-C29 | 0 | Not installed, ceramic capacitors (0805) |
+| C30-C39 | 10 | 0.47µF ±10%, 16V X7R ceramic capacitors (0805) Murata GRM21BR71E474K |
+| C44, C45 | 0 | Not installed (0603) |
+| FB1, FB2 | 2 | 0 Ω resistors (0603) |
+| FB3-FB6 | 4 | 0 Ω resistors (1206) |
+| FB7 | 1 | Ferrite bead, 6A (1206) |
+| GND, SPK_L-, SPK_R- | 3 | Black banana jacks |
+| INL | 1 | White RCA jack |
+| INR | 1 | Red RCA jack |
 
-| DESIGNATION         |   QTY | DESCRIPTION                                            |
-|---------------------|-------|--------------------------------------------------------|
-| J1                  |     1 | Dual-row (2 x 10) 20-pin right-angle female receptacle |
-| J2                  |     0 | Not installed                                          |
-| JU1-JU5             |     5 | 3-pin headers                                          |
-| JU6                 |     1 | 5-pin, 4-way header                                    |
-| JU7                 |     0 | Not installed, 2-pin header                            |
-| JU8, JU9            |     2 | 2-pin headers                                          |
-| L1-L4               |     4 | 10µH inductors, 3A, 65m Ω Sumida CDRH127-100           |
-| R5, R6              |     2 | 1.2k Ω ±5% resistors (0603)                            |
-| R7                  |     1 | 10k Ω thumbwheel potentiometer                         |
-| R8                  |     0 | Not installed, resistor (0805)                         |
-| R9                  |     1 | 47k Ω ±5% resistor (0805)                              |
-| R10                 |     1 | 49.9 Ω ±1% resistor (0805)                             |
-| R11-R14             |     4 | 6.8 Ω ±1% resistors (0805)                             |
-| R15                 |     1 | 47 Ω ±5% resistor (0603)                               |
-| SPK_L+, SPK_R+, VCC |     3 | Red banana jacks                                       |
-| U2                  |     1 | Linear regulator (5 SOT23) Maxim MAX1615EUK+           |
-| -                   |     7 | Shunts                                                 |
-| -                   |     1 | PCB: MAX9744 Evaluation Kit                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | Dual-row (2 x 10) 20-pin right-angle female receptacle |
+| J2 | 0 | Not installed |
+| JU1-JU5 | 5 | 3-pin headers |
+| JU6 | 1 | 5-pin, 4-way header |
+| JU7 | 0 | Not installed, 2-pin header |
+| JU8, JU9 | 2 | 2-pin headers |
+| L1-L4 | 4 | 10µH inductors, 3A, 65m Ω Sumida CDRH127-100 |
+| R5, R6 | 2 | 1.2k Ω ±5% resistors (0603) |
+| R7 | 1 | 10k Ω thumbwheel potentiometer |
+| R8 | 0 | Not installed, resistor (0805) |
+| R9 | 1 | 47k Ω ±5% resistor (0805) |
+| R10 | 1 | 49.9 Ω ±1% resistor (0805) |
+| R11-R14 | 4 | 6.8 Ω ±1% resistors (0805) |
+| R15 | 1 | 47 Ω ±5% resistor (0603) |
+| SPK_L+, SPK_R+, VCC | 3 | Red banana jacks |
+| U2 | 1 | Linear regulator (5 SOT23) Maxim MAX1615EUK+ |
+| - | 7 | Shunts |
+| - | 1 | PCB: MAX9744 Evaluation Kit |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| SANYO Electric Co., Ltd.               | 619-661-6835 | www.sanyodevice.com         |
-| Sumida Corp.                           | 847-545-6700 | www.sumida.com              |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| SANYO Electric Co., Ltd. | 619-661-6835 | www.sanyodevice.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -113,12 +113,12 @@ Indicate that you are using the MAX9744 when contacting these component supplier
 
 ## MAX9744 EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX9744.EXE             | Application program                        |
-| UNINST.INI              | Uninstalls the EV kit software             |
-| TROUBLESHOOTING_USB.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX9744.EXE | Application program |
+| UNINST.INI | Uninstalls the EV kit software |
+| TROUBLESHOOTING_USB.PDF | USB driver installation help file |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -252,10 +252,10 @@ The MAX9744 EV kit can be operated without the CMAXQUSB command module. To do so
 
 ## Table 1. JU1 Function Description
 
-| JU1   | FUNCTION                                          |
-|-------|---------------------------------------------------|
-| 1-2   | I 2 C interface control speakers' volume          |
-| 2-3*  | Thumbwheel potentiometer control speakers' volume |
+| JU1 | FUNCTION |
+| - | - |
+| 1-2 | I 2 C interface control speakers' volume |
+| 2-3* | Thumbwheel potentiometer control speakers' volume |
 
 Under stand-alone operation the user can use JU9 to control the modulation mode, as shown in Table 2. Remove the shunt of JU9 if using I 2 C/SMBus to control the EV kit.
 
@@ -265,16 +265,16 @@ The MAX9744 EV kit board should be powered by a user-supplied DC power supply co
 
 ## Table 2. PWM Mode Configuration Under Stand-Alone Operation
 
-| JU2   | JU3   | JU9   | PWM MODE                            |
-|-------|-------|-------|-------------------------------------|
-| 1-2   | 1-2   | Open  | Controlled by I 2 C/SMBus interface |
-| 1-2   | 2-3   | Open  | Controlled by I 2 C/SMBus interface |
-| 2-3   | 1-2   | Open  | Controlled by I 2 C/SMBus interface |
-| 1-2   | 1-2   | 1-2   | Invalid                             |
-| 1-2   | 2-3   | 1-2   | Invalid                             |
-| 2-3   | 1-2   | 1-2   | Invalid                             |
-| 2-3*  | 2-3*  | Open* | Classic PWM modulation              |
-| 2-3   | 2-3   | 1-2   | Filterless modulation               |
+| JU2 | JU3 | JU9 | PWM MODE |
+| - | - | - | - |
+| 1-2 | 1-2 | Open | Controlled by I 2 C/SMBus interface |
+| 1-2 | 2-3 | Open | Controlled by I 2 C/SMBus interface |
+| 2-3 | 1-2 | Open | Controlled by I 2 C/SMBus interface |
+| 1-2 | 1-2 | 1-2 | Invalid |
+| 1-2 | 2-3 | 1-2 | Invalid |
+| 2-3 | 1-2 | 1-2 | Invalid |
+| 2-3* | 2-3* | Open* | Classic PWM modulation |
+| 2-3 | 2-3 | 1-2 | Filterless modulation |
 
 <!-- image -->
 
@@ -288,12 +288,12 @@ Hardware Shutdown Control
 
 ## Table 3. The I 2 C Address Configuration
 
-| JU3   | JU2   | I 2 C ADDRESS                  |
-|-------|-------|--------------------------------|
-| 1-2   | 1-2   | 1001011x                       |
-| 1-2   | 2-3   | 1001010x                       |
-| 2-3   | 1-2   | 1001001x                       |
-| 2-3*  | 2-3*  | I 2 C/SMBus interface disabled |
+| JU3 | JU2 | I 2 C ADDRESS |
+| - | - | - |
+| 1-2 | 1-2 | 1001011x |
+| 1-2 | 2-3 | 1001010x |
+| 2-3 | 1-2 | 1001001x |
+| 2-3* | 2-3* | I 2 C/SMBus interface disabled |
 
 Jumper JU4 controls the hardware shutdown function of  the  MAX9744 EV kit. This shuts down the entire MAX9744 and resets all the registers to their power-on default state. See Table 4 for shunt positions.
 
@@ -301,19 +301,19 @@ Hardware Mute Control
 
 ## Table 4. Hardware Shutdown ( SHDN ) Function
 
-| JUMPER   | SHUNT POSITION   | SHDN HARDWARE INPUT PIN LOGIC LEVEL   |
-|----------|------------------|---------------------------------------|
-| JU4      | 1-2*             | High (normal operation)               |
-| JU4      | 2-3              | Low (hardware shutdown)               |
+| JUMPER | SHUNT POSITION | SHDN HARDWARE INPUT PIN LOGIC LEVEL |
+| - | - | - |
+| JU4 | 1-2* | High (normal operation) |
+| JU4 | 2-3 | Low (hardware shutdown) |
 
 Jumper JU5 controls the speaker mute function of the MAX9744 EV kit and it overrides the I 2 C interface setting. See Table 5 for shunt positions.
 
 ## Table 5. Hardware Mute Function
 
-| JUMPER   | SHUNT POSITION   | MUTE HARDWARE INPUT PIN LOGIC LEVEL   |
-|----------|------------------|---------------------------------------|
-| JU5      | 1-2              | High (mute)                           |
-| JU5      | 2-3*             | Low (normal operation)                |
+| JUMPER | SHUNT POSITION | MUTE HARDWARE INPUT PIN LOGIC LEVEL |
+| - | - | - |
+| JU5 | 1-2 | High (mute) |
+| JU5 | 2-3* | Low (normal operation) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -325,12 +325,12 @@ The MAX9744 features four modulation-frequency operating modes, which include tw
 
 ## Table 6. Modulation-Frequency Operating Modes
 
-| JUMPER   | SHUNT POSITION   | SYNC             | MODE                                         |
-|----------|------------------|------------------|----------------------------------------------|
-| JU6      | 1-2*             | GND              | FFM with f SW = 300kHz                       |
-| JU6      | 1-3              | Unconnected      | FFM with f SW = 360kHz                       |
-| JU6      | 1-4              | VDD              | SSM with f SW = 300kHz ±6kHz                 |
-| JU6      | 1-5              | External clocked | FFM with f SW = (external clock frequency)/4 |
+| JUMPER | SHUNT POSITION | SYNC | MODE |
+| - | - | - | - |
+| JU6 | 1-2* | GND | FFM with f SW = 300kHz |
+| JU6 | 1-3 | Unconnected | FFM with f SW = 360kHz |
+| JU6 | 1-4 | VDD | SSM with f SW = 300kHz ±6kHz |
+| JU6 | 1-5 | External clocked | FFM with f SW = (external clock frequency)/4 |
 
 When using the external clocked mode, the external clock should be applied to the SYNC\_IN pad. The MAX9744 EV kit provides a SYNC\_OUT pad to allow synchronization of multiple amplifiers. The SYNC\_IN clock should be four times the modulation frequency.
 
@@ -338,9 +338,9 @@ The MAX9744 EV kit also provides an option to terminate the external clock input
 
 Table 7. External Clock Termination
 
-| JUMPER   | SHUNT POSITION   | FINCTION                                     |
-|----------|------------------|----------------------------------------------|
-| JU8      | 1-2 Open*        | Terminated with 50 Ω resister Not terminated |
+| JUMPER | SHUNT POSITION | FINCTION |
+| - | - | - |
+| JU8 | 1-2 Open* | Terminated with 50 Ω resister Not terminated |
 
 ## CMAXQUSB Command Module
 

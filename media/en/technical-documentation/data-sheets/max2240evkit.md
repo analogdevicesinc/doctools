@@ -7,22 +7,22 @@ The MAX2240 EV kit is assembled with a MAX2240 and incorporates output matching 
 
 ## Component Suppliers
 
-| SUPPLIER           | PHONE        | FAX          |
-|--------------------|--------------|--------------|
-| Digi-Key           | 218-681-6674 | 218-681-3380 |
-| Kamaya             | 219-489-1533 | 219-489-2261 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Digi-Key | 218-681-6674 | 218-681-3380 |
+| Kamaya | 219-489-1533 | 219-489-2261 |
 | Murata Electronics | 800-831-9172 | 814-238-0490 |
-| Toko               | 408-432-8281 | 408-943-9790 |
+| Toko | 408-432-8281 | 408-943-9790 |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| C1, C2, C3    |     3 | 470pF ±10% ceramic caps (0402) Murata GRM36X7R471K050A          |
-| C4, C9        |     2 | 220pF ±10% ceramic caps (0402) Murata GRM36X7R221K050A          |
-| C6            |     1 | 18pF ±5% ceramic cap (0402) Murata GRM36COG180J050A             |
-| C5, C7, C10   |     3 | 1000pF ±10% 25V min ceramic caps (0402) Murata GRM36X7R102K050A |
-| C8            |     1 | 8pF±2.5pF25V min ceramic cap(0402) MurataGRM36COG080D050A       |
-| C11           |     1 | 1µF ±10% 10V min ceramic cap (0805) Murata GRM40X7R105010A      |
-| C12           |     1 | 0.01µF ±10% 10V min ceramic cap (0402) Murata GRM36X7R103K016A  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 470pF ±10% ceramic caps (0402) Murata GRM36X7R471K050A |
+| C4, C9 | 2 | 220pF ±10% ceramic caps (0402) Murata GRM36X7R221K050A |
+| C6 | 1 | 18pF ±5% ceramic cap (0402) Murata GRM36COG180J050A |
+| C5, C7, C10 | 3 | 1000pF ±10% 25V min ceramic caps (0402) Murata GRM36X7R102K050A |
+| C8 | 1 | 8pF±2.5pF25V min ceramic cap(0402) MurataGRM36COG080D050A |
+| C11 | 1 | 1µF ±10% 10V min ceramic cap (0805) Murata GRM40X7R105010A |
+| C12 | 1 | 0.01µF ±10% 10V min ceramic cap (0402) Murata GRM36X7R103K016A |
 
 <!-- image -->
 
@@ -36,23 +36,23 @@ The MAX2240 EV kit is assembled with a MAX2240 and incorporates output matching 
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE    | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX2240EVKIT | -40°C to +85°C | 9 UCSP       |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2240EVKIT | -40°C to +85°C | 9 UCSP |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                           |
-|---------------|-------|-------------------------------------------------------|
-| J1, J2, J3    |     3 | 3-pin headers, 0.1in centers Digi-Key S1012-36-ND     |
-| J4, J5        |     2 | SMA connectors (PC edge mount) EFJohnson 142-0701-801 |
-| J6, J7        |     2 | Connectors Digi-Key 500K-ND                           |
-| L1            |     1 | 22nH inductor Toko LL1608FS-22NK                      |
-| R1, R2, R3    |     3 | 8.2 Ω ±5% resistors (0402) Kamaya RMC 16S-18R2JT      |
-| U1            |     1 | MAX2240EBL 9-pin ultra-chipscale package (UCSP)       |
-| VCC, GND      |     2 | Test points                                           |
-| None          |     1 | MAX2240 EV kit PC board, Rev B                        |
-| None          |     1 | MAX2240 data sheet                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1, J2, J3 | 3 | 3-pin headers, 0.1in centers Digi-Key S1012-36-ND |
+| J4, J5 | 2 | SMA connectors (PC edge mount) EFJohnson 142-0701-801 |
+| J6, J7 | 2 | Connectors Digi-Key 500K-ND |
+| L1 | 1 | 22nH inductor Toko LL1608FS-22NK |
+| R1, R2, R3 | 3 | 8.2 Ω ±5% resistors (0402) Kamaya RMC 16S-18R2JT |
+| U1 | 1 | MAX2240EBL 9-pin ultra-chipscale package (UCSP) |
+| VCC, GND | 2 | Test points |
+| None | 1 | MAX2240 EV kit PC board, Rev B |
+| None | 1 | MAX2240 data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

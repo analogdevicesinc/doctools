@@ -11,14 +11,14 @@ The MAX44005 evaluation system (EV system) includes one MAX44005 evaluation kit 
 
 The  daughter  board  is  an  external  device-under-test module that also comes with a MAX44005EDT+ installed. The daughter board can be connected to and controlled by the EV kit. The user can also evaluate the IC by connecting a user-supplied controller to the daughter board.
 
-| DESIGNATION                                                                                       |   QTY | DESCRIPTION                                                           |
-|---------------------------------------------------------------------------------------------------|-------|-----------------------------------------------------------------------|
-| C1-C17                                                                                            |    17 | 47nF Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C473K   |
-| C18-C33                                                                                           |    16 | 1nF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H102K    |
-| C34, C52, C101, C102, C103, C113- C116                                                            |     9 | 1µF Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C105K    |
-| C35, C44, C46, C50, C53-C56, C60, C61, C62, C64, C65, C66, C74, C76, C100, C107, C108, C109, C117 |    21 | 0.1µF Q 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K     |
-| C36, C39                                                                                          |     2 | 0.01µF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K |
-| C37                                                                                               |     1 | 10pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H100J     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C17 | 17 | 47nF Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C473K |
+| C18-C33 | 16 | 1nF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H102K |
+| C34, C52, C101, C102, C103, C113- C116 | 9 | 1µF Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C105K |
+| C35, C44, C46, C50, C53-C56, C60, C61, C62, C64, C65, C66, C74, C76, C100, C107, C108, C109, C117 | 21 | 0.1µF Q 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C36, C39 | 2 | 0.01µF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K |
+| C37 | 1 | 10pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H100J |
 
 Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Corporation.
 
@@ -41,15 +41,15 @@ Ordering Information appears at end of data sheet.
 
 ## MAX44005 EV Kit
 
-| DESIGNATION                        |   QTY | DESCRIPTION                                                               |
-|------------------------------------|-------|---------------------------------------------------------------------------|
-| C38                                |     1 | 15pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H150J         |
-| C40, C41                           |     2 | 39pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H390J        |
-| C49, C63, C67, C68, C73, C75, C118 |     7 | 10µF Q 10%, 25V, X5R ceramic capacitors (1206) Murata GRM31CR61E106K      |
-| C47, C48                           |     2 | 4.7µF Q 10%, 25V X5R ceramic capacitors (1206) Murata GRM31CR71E475M      |
-| C57                                |     1 | 0.033µF Q 10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
-| C58, C59                           |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J        |
-| C104, C110, C111, C112             |     4 | 2.2µF Q 10%, 10V X7R ceramic capacitors (0603) Murata GRM188R71A225K      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C38 | 1 | 15pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H150J |
+| C40, C41 | 2 | 39pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H390J |
+| C49, C63, C67, C68, C73, C75, C118 | 7 | 10µF Q 10%, 25V, X5R ceramic capacitors (1206) Murata GRM31CR61E106K |
+| C47, C48 | 2 | 4.7µF Q 10%, 25V X5R ceramic capacitors (1206) Murata GRM31CR71E475M |
+| C57 | 1 | 0.033µF Q 10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
+| C58, C59 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C104, C110, C111, C112 | 4 | 2.2µF Q 10%, 10V X7R ceramic capacitors (0603) Murata GRM188R71A225K |
 
 ## MAX44005 Evaluation System
 
@@ -57,66 +57,66 @@ Ordering Information appears at end of data sheet.
 
 ## Component Lists (continued)
 
-| DESIGNATION                         |   QTY | DESCRIPTION                                                                         |
-|-------------------------------------|-------|-------------------------------------------------------------------------------------|
-| R6, R7, R8, R27, R36, R59, R60, R61 |     8 | 10k I Q 5% resistors (0603)                                                         |
-| R9, R10, R11                        |     3 | 200 I Q 5% resistors (0603)                                                         |
-| R12, R14, R25, R29                  |     4 | 10 I Q 5% resistors (0603)                                                          |
-| R13                                 |     1 | 150 I Q 5% resistor (0603)                                                          |
-| R15                                 |     1 | 56 I Q 5% resistor (0603)                                                           |
-| R20, R28                            |     2 | 680 I Q 5% resistors (0603)                                                         |
-| R26, R100                           |     2 | 1k I Q 5% resistors (0603)                                                          |
-| R30                                 |     1 | 18.7k I Q 1% resistor (0603)                                                        |
-| R31, R43, R44, R46                  |     4 | 10k I Q 1% resistors (0603)                                                         |
-| R32, R33                            |     2 | 27 I Q 5% resistors (0603)                                                          |
-| R34, R57, R58                       |     3 | 1.5k I Q 5% resistors (0603)                                                        |
-| R35                                 |     1 | 2.2k I Q 5% resistor (0603)                                                         |
-| R37-R41                             |     0 | Not installed, resistors- short (PC trace) (0603)                                   |
-| R42, R45                            |     2 | 100k I Q 5% resistors (0603)                                                        |
-| R47                                 |     1 | 20k I Q 1% resistor (0603)                                                          |
-| R48                                 |     1 | 470 I Q 5% resistor (0603)                                                          |
-| R55                                 |     1 | 49.9k I Q 1% resistor (0603)                                                        |
-| R56                                 |     1 | 40.2k I Q 1% resistor (0603)                                                        |
-| R62                                 |     1 | 5.1k I Q 5% resistor (0603)                                                         |
-| RGBLED                              |     1 | RGB LED                                                                             |
-| S1                                  |     1 | 4-position SMT DIP switch                                                           |
-| U1                                  |     1 | RGB color sensor with proximity sensor and temp sensor (6 OTDFN) Maxim MAX44005EDT+ |
-| U2                                  |     1 | LED driver (49 WLP) Maxim MAX8930EWJ+                                               |
-| U3                                  |     0 | Not installed, Xilinx serial PROM (20 TSSOP)                                        |
-| U4                                  |     0 | Not installed, Atmel SPI flash (8 SO)                                               |
-| U6, U7                              |     2 | LDOs (16 TSSOP-EP) Maxim MAX1793EUE50+                                              |
-| U8                                  |     1 | USB UART (32 TQFP)                                                                  |
-| U9                                  |     1 | 93C46 type 3-wire EEPROM (8 SO)                                                     |
-| U10, U15                            |     2 | LDOs (6 SOT23) Maxim MAX1983EUT+                                                    |
-| U13                                 |     1 | Spartan 3AN FPGA (144 TQFP) Xilinx XC3S50AN-4TQG144I                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R6, R7, R8, R27, R36, R59, R60, R61 | 8 | 10k I Q 5% resistors (0603) |
+| R9, R10, R11 | 3 | 200 I Q 5% resistors (0603) |
+| R12, R14, R25, R29 | 4 | 10 I Q 5% resistors (0603) |
+| R13 | 1 | 150 I Q 5% resistor (0603) |
+| R15 | 1 | 56 I Q 5% resistor (0603) |
+| R20, R28 | 2 | 680 I Q 5% resistors (0603) |
+| R26, R100 | 2 | 1k I Q 5% resistors (0603) |
+| R30 | 1 | 18.7k I Q 1% resistor (0603) |
+| R31, R43, R44, R46 | 4 | 10k I Q 1% resistors (0603) |
+| R32, R33 | 2 | 27 I Q 5% resistors (0603) |
+| R34, R57, R58 | 3 | 1.5k I Q 5% resistors (0603) |
+| R35 | 1 | 2.2k I Q 5% resistor (0603) |
+| R37-R41 | 0 | Not installed, resistors- short (PC trace) (0603) |
+| R42, R45 | 2 | 100k I Q 5% resistors (0603) |
+| R47 | 1 | 20k I Q 1% resistor (0603) |
+| R48 | 1 | 470 I Q 5% resistor (0603) |
+| R55 | 1 | 49.9k I Q 1% resistor (0603) |
+| R56 | 1 | 40.2k I Q 1% resistor (0603) |
+| R62 | 1 | 5.1k I Q 5% resistor (0603) |
+| RGBLED | 1 | RGB LED |
+| S1 | 1 | 4-position SMT DIP switch |
+| U1 | 1 | RGB color sensor with proximity sensor and temp sensor (6 OTDFN) Maxim MAX44005EDT+ |
+| U2 | 1 | LED driver (49 WLP) Maxim MAX8930EWJ+ |
+| U3 | 0 | Not installed, Xilinx serial PROM (20 TSSOP) |
+| U4 | 0 | Not installed, Atmel SPI flash (8 SO) |
+| U6, U7 | 2 | LDOs (16 TSSOP-EP) Maxim MAX1793EUE50+ |
+| U8 | 1 | USB UART (32 TQFP) |
+| U9 | 1 | 93C46 type 3-wire EEPROM (8 SO) |
+| U10, U15 | 2 | LDOs (6 SOT23) Maxim MAX1983EUT+ |
+| U13 | 1 | Spartan 3AN FPGA (144 TQFP) Xilinx XC3S50AN-4TQG144I |
 
-| DESIGNATION                                     |   QTY | DESCRIPTION                                                           |
-|-------------------------------------------------|-------|-----------------------------------------------------------------------|
-| C105, C106                                      |     2 | 4.7µF Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J475K |
-| DGND, GND (x3)                                  |     4 | Black test points                                                     |
-| DVDD, EXT_VCC, VLED                             |     3 | Red test points                                                       |
-| EXIRLED1, EXIRLED2, EXT_ SCL, EXT_SDA, EXT_INTB |     5 | White test points                                                     |
-| IRLED1                                          |     1 | 70mA, 1.6V, 860nm infrared LED diode (MIDLED)                         |
-| IRLED2                                          |     0 | Not installed, infrared LED (MIDLED)                                  |
-| J1                                              |     1 | 6-pin (2 x 3) right-angle female header                               |
-| J2                                              |     0 | Not installed, 24-pin (2 x 12) dual-row header                        |
-| J3,                                             |     1 | USB type-B, right-angle PC-mount receptacle                           |
-| J4                                              |     1 | 6-pin (2 x 3) right-angle male header                                 |
-| JSPI                                            |     0 | Not installed, 6-pin single-row header                                |
-| JTAG1                                           |     1 | 6-pin JTAG header                                                     |
-| JTAG2                                           |     1 | 10-pin (2 x 5) dual-row JTAG header                                   |
-| JU1-JU4                                         |     0 | Not installed, 2-pin headers                                          |
-| JU5                                             |     0 | Not installed, 3-pin header                                           |
-| JU6, JU7, JU8, JU11                             |     4 | 2-pin headers                                                         |
-| JU10, JU12-JU16                                 |     6 | 3-pin headers                                                         |
-| JU17                                            |     1 | 4-pin header                                                          |
-| L1                                              |     1 | Ferrite bead (0603) TDK MMZ1608R301A                                  |
-| LD1, LD2                                        |     2 | Light dams Maxim EPCB44000LD+                                         |
-| LED1, LED2, LED3                                |     3 | Red LEDs (0603)                                                       |
-| Q100                                            |     1 | p-channel FET (SOT223)                                                |
-| R1, R3, R4, R19, R21-R24                        |     8 | 4.7k I Q 5% resistors (0603)                                          |
-| R2, R16, R17, R18                               |     4 | 100 I Q 5% resistors (0603)                                           |
-| R5                                              |     1 | 390 I Q 5% resistor (0603)                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C105, C106 | 2 | 4.7µF Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J475K |
+| DGND, GND (x3) | 4 | Black test points |
+| DVDD, EXT_VCC, VLED | 3 | Red test points |
+| EXIRLED1, EXIRLED2, EXT_ SCL, EXT_SDA, EXT_INTB | 5 | White test points |
+| IRLED1 | 1 | 70mA, 1.6V, 860nm infrared LED diode (MIDLED) |
+| IRLED2 | 0 | Not installed, infrared LED (MIDLED) |
+| J1 | 1 | 6-pin (2 x 3) right-angle female header |
+| J2 | 0 | Not installed, 24-pin (2 x 12) dual-row header |
+| J3, | 1 | USB type-B, right-angle PC-mount receptacle |
+| J4 | 1 | 6-pin (2 x 3) right-angle male header |
+| JSPI | 0 | Not installed, 6-pin single-row header |
+| JTAG1 | 1 | 6-pin JTAG header |
+| JTAG2 | 1 | 10-pin (2 x 5) dual-row JTAG header |
+| JU1-JU4 | 0 | Not installed, 2-pin headers |
+| JU5 | 0 | Not installed, 3-pin header |
+| JU6, JU7, JU8, JU11 | 4 | 2-pin headers |
+| JU10, JU12-JU16 | 6 | 3-pin headers |
+| JU17 | 1 | 4-pin header |
+| L1 | 1 | Ferrite bead (0603) TDK MMZ1608R301A |
+| LD1, LD2 | 2 | Light dams Maxim EPCB44000LD+ |
+| LED1, LED2, LED3 | 3 | Red LEDs (0603) |
+| Q100 | 1 | p-channel FET (SOT223) |
+| R1, R3, R4, R19, R21-R24 | 8 | 4.7k I Q 5% resistors (0603) |
+| R2, R16, R17, R18 | 4 | 100 I Q 5% resistors (0603) |
+| R5 | 1 | 390 I Q 5% resistor (0603) |
 
 ## MAX44005 Evaluation System
 
@@ -124,59 +124,59 @@ Ordering Information appears at end of data sheet.
 
 ## Component Lists (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                |
-|---------------|-------|--------------------------------------------|
-| Y4            |     1 | 20MHz crystal                              |
-| -             |     4 | 0.250in x 0.625in 4-40 round nylon spacers |
-| -             |     4 | 4-40 x 0.375in nylon machine screws        |
-| -             |     1 | USB high-speed A-to-B cables 5ft (1.5m)    |
-| -             |    11 | Shunts                                     |
-| -             |     1 | PCB: MAX44005 EVALUATION KIT               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Y4 | 1 | 20MHz crystal |
+| - | 4 | 0.250in x 0.625in 4-40 round nylon spacers |
+| - | 4 | 4-40 x 0.375in nylon machine screws |
+| - | 1 | USB high-speed A-to-B cables 5ft (1.5m) |
+| - | 11 | Shunts |
+| - | 1 | PCB: MAX44005 EVALUATION KIT |
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                       |
-|---------------|-------|---------------------------------------------------|
-| U14           |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+  |
-| U16, U17      |     2 | Level translators (10 FMAX M ) Maxim MAX1840EUB+  |
-| U18           |     1 | 16Mbit SRAM (48 TSOP)                             |
-| Y1            |     1 | 50MHz oscillator                                  |
-| Y2            |     1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0 |
-| Y3            |     0 | Not installed, crystal (CMR200T)                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U14 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U16, U17 | 2 | Level translators (10 FMAX M ) Maxim MAX1840EUB+ |
+| U18 | 1 | 16Mbit SRAM (48 TSOP) |
+| Y1 | 1 | 50MHz oscillator |
+| Y2 | 1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0 |
+| Y3 | 0 | Not installed, crystal (CMR200T) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| C1            |     1 | 1µF Q 10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A105K |
-| IRLED1        |     1 | 70mA, 1.6V, 860nm infrared LED diode (MIDLED)                     |
-| J1            |     1 | 6-pin (2 x 3) female header                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF Q 10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A105K |
+| IRLED1 | 1 | 70mA, 1.6V, 860nm infrared LED diode (MIDLED) |
+| J1 | 1 | 6-pin (2 x 3) female header |
 
 ## MAX44005 Daughter Board
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                         |
-|---------------|-------|-------------------------------------------------------------------------------------|
-| U1            |     1 | RGB color sensor with proximity sensor and temp sensor (6 OTDFN) Maxim MAX44005EDT+ |
-| -             |     1 | PCB: MAX44005 DAUGHTER BOARD                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | RGB color sensor with proximity sensor and temp sensor (6 OTDFN) Maxim MAX44005EDT+ |
+| - | 1 | PCB: MAX44005 DAUGHTER BOARD |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX44005 when contacting these component suppliers.
 
 ## MAX44005 EV System Files
 
-| FILE                   | DESCRIPTION                                   |
-|------------------------|-----------------------------------------------|
-| INSTALL.EXE            | Installs the EV system files on your computer |
-| MAX44005.EXE           | Application program                           |
-| CDM20600.EXE           | Installs the USB device driver                |
-| UNINSTALL.EXE          | Uninstalls the EV kit software                |
-| USB_Driver_Help200.PDF | USB driver installation help file             |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV system files on your computer |
+| MAX44005.EXE | Application program |
+| CDM20600.EXE | Installs the USB device driver |
+| UNINSTALL.EXE | Uninstalls the EV kit software |
+| USB_Driver_Help200.PDF | USB driver installation help file |
 
 ## MAX44005 Evaluation System
 
@@ -351,24 +351,24 @@ To use the daughter board with the EV kit and the EV kit software, remove the sh
 
 Table 1. Default Jumper Settings (JU6, JU7, JU8, JU10-JU17)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                  |
-|----------|------------------|--------------------------------------------------------------|
-| JU6      | 1-2*             | The on-board LDO (U6) provides 3.6V output to the EV kit     |
-| JU6      | Pin 1            | Disconnects the output of the on-board LDO (U6)              |
-| JU7      | 1-2*             | The on-board LDO (U7) provides 2.5V output to the EV kit     |
-| JU7      | Pin 1            | Disconnects the output of the on-board LDO (U7)              |
-| JU8      | 1-2*             | The on-board LDO (U10) provides 1.2V output to the EV system |
-| JU8      | Pin 1            | Disconnects the output of the on-board LDO (U10)             |
-| JU10     | 1-2*             | On-board LDOs powered from the USB port                      |
-| JU10     | 2-3              | Connect an external 5V supply to the DVDD connector          |
-| JU11     | 1-2*             | The on-board LDO (U15) provides 1.8V output to the EV system |
-| JU11     | Pin 1            | Disconnects the output of the on-board LDO (U15)             |
-| JU12     | 1-2*             | The on-board 2.5V supply connects to the anode of the IRLED  |
-| JU12     | 2-3              | Connect an external supply to the VLED connector             |
-| JU13     | 1-2*             | The on-board 1.8V supply connects to VCC pin of the MAX44005 |
-| JU13     | 2-3              | Connect an external supply to the EXT_VCC connector          |
-| JU14     | 1-2*             | MAX44005 SDA signal connected to on-board microcontroller    |
-| JU14     | 2-3              | Connect user-supplied SDA signal to the on-board EXT_SDA pad |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU6 | 1-2* | The on-board LDO (U6) provides 3.6V output to the EV kit |
+| JU6 | Pin 1 | Disconnects the output of the on-board LDO (U6) |
+| JU7 | 1-2* | The on-board LDO (U7) provides 2.5V output to the EV kit |
+| JU7 | Pin 1 | Disconnects the output of the on-board LDO (U7) |
+| JU8 | 1-2* | The on-board LDO (U10) provides 1.2V output to the EV system |
+| JU8 | Pin 1 | Disconnects the output of the on-board LDO (U10) |
+| JU10 | 1-2* | On-board LDOs powered from the USB port |
+| JU10 | 2-3 | Connect an external 5V supply to the DVDD connector |
+| JU11 | 1-2* | The on-board LDO (U15) provides 1.8V output to the EV system |
+| JU11 | Pin 1 | Disconnects the output of the on-board LDO (U15) |
+| JU12 | 1-2* | The on-board 2.5V supply connects to the anode of the IRLED |
+| JU12 | 2-3 | Connect an external supply to the VLED connector |
+| JU13 | 1-2* | The on-board 1.8V supply connects to VCC pin of the MAX44005 |
+| JU13 | 2-3 | Connect an external supply to the EXT_VCC connector |
+| JU14 | 1-2* | MAX44005 SDA signal connected to on-board microcontroller |
+| JU14 | 2-3 | Connect user-supplied SDA signal to the on-board EXT_SDA pad |
 
 ## MAX44005 Evaluation System
 
@@ -376,23 +376,23 @@ Table 1. Default Jumper Settings (JU6, JU7, JU8, JU10-JU17)
 
 ## Table 1. Default Jumper Settings (JU6, JU7, JU8, JU10-JU17) (Continued)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                    |
-|----------|------------------|----------------------------------------------------------------|
-| JU15     | 1-2*             | MAX44005 SCL signal connected to on-board microcontroller      |
-| JU15     | 2-3              | Connect user-supplied SCL signal to the on-board EXT_SCL pad   |
-| JU16     | 1-2*             | MAX44005 INT signal connected to on-board microcontroller      |
-| JU16     | 2-3              | Connect user-supplied /INT signal to the on-board EXT_INTB pad |
-| JU17     | 1-2*             | MAX44005 DRV signal connected to the cathode of the IRLED1     |
-| JU17     | 1-3              | MAX44005 DRV signal connected to the EXIRLED2 connector        |
-| JU17     | 1-4              | MAX44005 DRV signal connected to the cathode of the IRLED2     |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU15 | 1-2* | MAX44005 SCL signal connected to on-board microcontroller |
+| JU15 | 2-3 | Connect user-supplied SCL signal to the on-board EXT_SCL pad |
+| JU16 | 1-2* | MAX44005 INT signal connected to on-board microcontroller |
+| JU16 | 2-3 | Connect user-supplied /INT signal to the on-board EXT_INTB pad |
+| JU17 | 1-2* | MAX44005 DRV signal connected to the cathode of the IRLED1 |
+| JU17 | 1-3 | MAX44005 DRV signal connected to the EXIRLED2 connector |
+| JU17 | 1-4 | MAX44005 DRV signal connected to the cathode of the IRLED2 |
 
 Table 2. Selection Between EV Kit On-Board DUT and Daughter Board DUT
 
-| JUMPER   | ON-BOARD PART   | DAUGHTER BOARD PART   |
-|----------|-----------------|-----------------------|
-| JU14     | 1-2*            | Pin 1                 |
-| JU15     | 1-2*            | Pin 1                 |
-| JU16     | 1-2*            | Pin 1                 |
+| JUMPER | ON-BOARD PART | DAUGHTER BOARD PART |
+| - | - | - |
+| JU14 | 1-2* | Pin 1 |
+| JU15 | 1-2* | Pin 1 |
+| JU16 | 1-2* | Pin 1 |
 
 ## MAX44005 Evaluation System
 
@@ -512,8 +512,8 @@ Figure 17. MAX44005 Daughter Board Component Placement Guide-Bottom Side
 
 ## Ordering Information
 
-| PART           | TYPE      |
-|----------------|-----------|
+| PART | TYPE |
+| - | - |
 | MAX44005EVSYS# | EV System |
 
 # Denotes RoHS compliant.
@@ -526,8 +526,8 @@ Figure 17. MAX44005 Daughter Board Component Placement Guide-Bottom Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 6/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/12 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

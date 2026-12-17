@@ -22,8 +22,8 @@ The MAX17263G EV kit includes the Maxim DS91230+ USB  interface,  IC  evaluation
 
 ## MAX17263 EV Kit Files
 
-| FILE                        | DECRIPTION                                  |
-|-----------------------------|---------------------------------------------|
+| FILE | DECRIPTION |
+| - | - |
 | MAX17263_Vx_x_x_Install.exe | Installs all EV kit files on your computer. |
 
 Ordering Information appears at end of data sheet.
@@ -76,11 +76,11 @@ The  cell  connects  between  the  PACK-  and  PACK+ pads  and  the  charger/loa
 
 Figure 1. MAX17263 Board Connections
 
-| APPLICATION                    | P1                                            | JU1        | J2         | J3                   | J4                   |
-|--------------------------------|-----------------------------------------------|------------|------------|----------------------|----------------------|
-| Single-cell, low-side sensing  | No connect                                    | No connect | No connect | Connect Pin 2, Pin 3 | Connect Pin 1, Pin 2 |
-| Single-cell, high-side sensing | No connect                                    | No connect | No connect | Connect Pin 2, Pin 3 | Connect Pin 2, Pin 3 |
-| Multi-cell, low-side sensing   | Select from 2S, 3S, 4S, 6S, 8S configurations | Connect    | Connect    | Connect Pin 1, Pin 2 | Connect Pin 1, Pin 2 |
+| APPLICATION | P1 | JU1 | J2 | J3 | J4 |
+| - | - | - | - | - | - |
+| Single-cell, low-side sensing | No connect | No connect | No connect | Connect Pin 2, Pin 3 | Connect Pin 1, Pin 2 |
+| Single-cell, high-side sensing | No connect | No connect | No connect | Connect Pin 2, Pin 3 | Connect Pin 2, Pin 3 |
+| Multi-cell, low-side sensing | Select from 2S, 3S, 4S, 6S, 8S configurations | Connect | Connect | Connect Pin 1, Pin 2 | Connect Pin 1, Pin 2 |
 
 <!-- image -->
 
@@ -116,12 +116,12 @@ Double click  the  MAX17263\_Vx\_x\_x Install.exe icon and the  installation  pr
 
 ## Table 2. Sense Resistor Selection for MAX17263
 
-| COMPONENT   | VALUE FOR CHIP SENSE RESISTOR   | VALUE FOR BOARD TRACE SENSE RESISTOR   |
-|-------------|---------------------------------|----------------------------------------|
-| R3          | 0Ω                              | Not populated                          |
-| R4          | Not populated                   | 0Ω                                     |
-| R5          | Desired sense value             | Not populated                          |
-| R6          | Not populated                   | 0Ω (R7 is the trace resistor)          |
+| COMPONENT | VALUE FOR CHIP SENSE RESISTOR | VALUE FOR BOARD TRACE SENSE RESISTOR |
+| - | - | - |
+| R3 | 0Ω | Not populated |
+| R4 | Not populated | 0Ω |
+| R5 | Desired sense value | Not populated |
+| R6 | Not populated | 0Ω (R7 is the trace resistor) |
 
 ## Program Tabs
 
@@ -273,11 +273,11 @@ Figure 9. LED Configuration Panel
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE               |
-|----------------------------------------|--------------|-----------------------|
-| Murata Electronics North America, Inc. | 770-436-1300 | www.murata.com/en-us  |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com |
-| Vishay                                 | 402-563-6866 | www.vishay.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata.com/en-us |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -285,47 +285,47 @@ Indicate that you are using the MAX17263 when contacting these component supplie
 
 ## Ordering Information
 
-| PART            | TYPE                 |
-|-----------------|----------------------|
+| PART | TYPE |
+| - | - |
 | MAX17263GEVKIT# | MAX17263LETD+ EV Kit |
 
 # Denotes a RoHS-compliant device that may include lead(Pb) that is exempt under the RoHS requirements.
 
 ## MAX17263G EV Kit Bill of Materials
 
-| REF_DES                                                       | DNI/DNP                                                       | QTY                                                           | MFG PART #                                                    | MANUFACTURER                                                                         | VALUE                                                         | DESCRIPTION                                                                                           | COMMENTS                                                      |
-|---------------------------------------------------------------|---------------------------------------------------------------|---------------------------------------------------------------|---------------------------------------------------------------|--------------------------------------------------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|---------------------------------------------------------------|
-| C1, C3                                                        | -                                                             | 2                                                             | C1005X7R1C104K050BC; ATC530L104KT16; 0402YC104KAT2A           | TDK;AMERICAN TECHNICAL CERAMICS;AVK                                                  | 0.1UF                                                         | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; TG=-55 DEGC +125 DEGC; TC=X7R               | TO                                                            |
-| C2                                                            | -                                                             | 1                                                             | GRM155R60J474KE19                                             | MURATA                                                                               | 0.47UF                                                        | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.47UF; 6.3V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R           |                                                               |
-| D1                                                            | -                                                             | 1                                                             | BZT52B6V2                                                     | VISHAY SEMICONDUCTORS                                                                | 6.2V                                                          | DIODE; ZNR; SMT (SOD-123); VZ=6.2V; IZ= 0.005A                                                        |                                                               |
-| D2                                                            | -                                                             | 1                                                             | LTST-C190CKT                                                  | LITE-ON ELECTRONICS INC.                                                             | LTST-C190CKT                                                  | DIODE; LED; STANDARD; RED; SMT (0603); PIV=5.0V; IF=0.04A; -55 DEGC TO DEGC                           | +85                                                           |
-| D3-D5                                                         | -                                                             | 3                                                             | BZX384-C5V6                                                   | NXP                                                                                  | 5.6V                                                          | DIODE; ZNR; SMT (SOD-323); Vz=5.6V; Izm=0.000001A; -65 DEGC TO +150                                   | DEGC                                                          |
-| J1                                                            | -                                                             | 1                                                             | 95009-7661                                                    | MOLEX                                                                                | 95009-7661                                                    | CONNECTOR; FEMALE; THROUGH HOLE; FLUSH MOUNT RJ-11 MODULAR RIGHT ANGLE; 6PINS                         | JACK;                                                         |
-| J2                                                            | -                                                             | 1                                                             | PBC02SAAN                                                     | SULLINS ELECTRONICS CORP.                                                            | PBC02SAAN                                                     | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; -65 DEGC TO +125 DEGC;          |                                                               |
-| J3, J4                                                        | -                                                             | 2                                                             | PBC03SABN                                                     | SULLINS                                                                              | PBC03SABN                                                     | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                             |                                                               |
-| JU1                                                           | -                                                             | 1                                                             | PEC02SAAN                                                     | SULLINS                                                                              | PEC02SAAN                                                     | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                             |                                                               |
-| LED1-LED12                                                    | -                                                             | 12                                                            | LTW-C190DA5                                                   | LITE-ON ELECTRONICS INC                                                              | LTW-C190DA5                                                   | DIODE; LED; ULTRA BRIGHT INGAN WHITE CHIP LED; WHITE; SMT (0603); VF=2.85V; IF=0.005A                 |                                                               |
-| P1                                                            | -                                                             | 1                                                             | PEC05DAAN                                                     | SULLINS ELECTRONICS CORP.                                                            | PEC05DAAN                                                     | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 10PINS; -65 DEGC TO +125 DEGC                     |                                                               |
-| Q1, Q2                                                        | -                                                             | 2                                                             | 2N7002;2N7002;2N7002;2N7002                                   | DIODES INCORPORATED;ST MICROELECTRONICS;ON SEMICONDUCTOR;MICRO COMMERCIAL COMPONENTS | 2N7002                                                        | TRAN; ; NCH; SOT-23; PD-(0.33W); IC-(0.5A); VCEO-(60V); -55 DEGC TO +150 DEGC                         |                                                               |
-| R1, R3                                                        | -                                                             | 2                                                             | CRCW04020000Z0EDHP; RCS04020000Z0                             | VISHAY DRALORIC;VISHAY DALE                                                          | 0                                                             | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.2W; THICK FILM                                                   |                                                               |
-| R2, R5                                                        | -                                                             | 2                                                             | KRL1220E-M-R010-F                                             | SUSUMU CO LTD.                                                                       | 0.01                                                          | RES; SMT (0805); 0.01; 1%; +/-50PPM/DEGC; 0.5W                                                        |                                                               |
-| R11                                                           | -                                                             | 1                                                             | CRCW04021K00FK; RC0402FR-071KL                                | VISHAY DALE;YAGEO PHICOMP                                                            | 1K                                                            | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM                                                   |                                                               |
-| R12, R13                                                      | -                                                             | 2                                                             | CRCW0402150RFK; 9C04021A1500FL                                | VISHAY DALE;YAGEO                                                                    | 150                                                           | RESISTOR; 0402; 150 OHM; 1%; 100PPM; 0.0625W; THICK FILM                                              |                                                               |
-| R14, R17, R18                                                 | -                                                             | 3                                                             | CRCW0402499KFK                                                | VISHAY DALE                                                                          | 499K                                                          | RESISTOR; 0402; 499K; 1%; 100PPM; 0.0625W; THICK FILM                                                 |                                                               |
-| R15                                                           | -                                                             | 1                                                             | CRCW0402200KFK; RF73H1ELTP2003                                | VISHAY DALE;KOA SPEER ELECTRONICS                                                    | 200K                                                          | RESISTOR; 0402; 200K; 1%; 100PPM; 0.0625W; THICK FILM                                                 |                                                               |
-| R16                                                           | -                                                             | 1                                                             | CRCW0402300KFK                                                | VISHAY DALE                                                                          | 300K                                                          | RESISTOR; 0402; 300K OHM; 1%; 100PPM; 0.063W; THICK FILM                                              |                                                               |
-| R19-R21, R30                                                  | -                                                             | 4                                                             | ERJ-2RKF1004                                                  | PANASONIC                                                                            | 1M                                                            | RESISTOR; 0402; 1M OHM;1%; 100PPM; 0.10W; THICK FILM                                                  |                                                               |
-| R22-R25                                                       | -                                                             | 4                                                             | ERJ-2RKF30R0                                                  | PANASONIC                                                                            | 30                                                            | RESISTOR; 0402; 30 OHM; 1%; 100PPM; 0.1W; THICK FILM                                                  |                                                               |
-| R26, R27                                                      | -                                                             | 2                                                             | CRCW0402100KFK; RC0402FR-07100KL                              | VISHAY DALE;YAGEO PHICOMP                                                            | 100K                                                          | RESISTOR; 0402; 100K; 1%; 100PPM; 0.0625W; THICK FILM                                                 |                                                               |
-| RT1                                                           | -                                                             | 1                                                             | NCP15XH103F03RC                                               | MURATA                                                                               | 10K                                                           | THERMISTOR; SMT (0402); THICK FILM (NICKEL PLATED); 10K; TOL=+/-1%                                    |                                                               |
-| SW2                                                           | -                                                             | 1                                                             | 219-12MST                                                     | CTS                                                                                  | 219-12MST                                                     | SWITCH; SPST; SMT; STRAIGHT; 20V; 0.1A; SURFACE MOUNT DIP SWITCH-AUTO PLACEABLE; RINSULATION=1000MOHM |                                                               |
-| SW3                                                           | -                                                             | 1                                                             | EVQ-Q2K03W                                                    | PANASONIC                                                                            | EVQ-Q2K03W                                                    | SWITCH; SPST; SMT; 15V; 0.02A; LIGHT TOUCH SWITCH; RCOIL= OHM; RINSULATION= OHM; PANASONIC            |                                                               |
-| U1                                                            | -                                                             | 1                                                             | MAX17263LETD+                                                 | MAXIM                                                                                | MAX17263LETD+                                                 | EVKIT PART - IC; MAX17263LETD+; PACKAGE OUTLINE: 21-0137; LAND PATTERN: 90-0063                       |                                                               |
-| PCB                                                           | -                                                             | 1                                                             | MAX17263                                                      | MAXIM                                                                                | PCB                                                           | PCB:MAX17263                                                                                          | -                                                             |
-| MOD1                                                          | DNI                                                           | 1                                                             | 89-91230+000                                                  | MAXIM                                                                                | 89-91230+000                                                  | MODULE; DS91230 CONNECTOR EVAL KIT+                                                                   | COMMUNICATION INTERFACE KIT                                   |
-| R4                                                            | DNP                                                           | 0                                                             | CRCW04020000Z0EDHP; RCS04020000Z0                             | VISHAY DRALORIC;VISHAY DALE                                                          | 0                                                             | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.2W; THICK FILM                                                   |                                                               |
-| R6                                                            | DNP                                                           | 0                                                             | CRCW08050000ZS; ERJ-6GEY0R00V; RC2012J000; RMCF0805ZT0R00     | DIGI-KEY                                                                             | 0                                                             | RESISTOR; 0805; 0 OHM; JUMPER; 0.125W; THICK FILM                                                     |                                                               |
-| NOTE: DNI--> DO NOT INSTALL (PACKOUT); DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT); DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT); DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT); DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT); DNP--> DO NOT POPULATE                        | NOTE: DNI--> DO NOT INSTALL (PACKOUT); DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT); DNP--> DO NOT POPULATE                                         | NOTE: DNI--> DO NOT INSTALL (PACKOUT); DNP--> DO NOT POPULATE |
+| REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - |
+| C1, C3 | - | 2 | C1005X7R1C104K050BC; ATC530L104KT16; 0402YC104KAT2A | TDK;AMERICAN TECHNICAL CERAMICS;AVK | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; TG=-55 DEGC +125 DEGC; TC=X7R | TO |
+| C2 | - | 1 | GRM155R60J474KE19 | MURATA | 0.47UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.47UF; 6.3V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R |  |
+| D1 | - | 1 | BZT52B6V2 | VISHAY SEMICONDUCTORS | 6.2V | DIODE; ZNR; SMT (SOD-123); VZ=6.2V; IZ= 0.005A |  |
+| D2 | - | 1 | LTST-C190CKT | LITE-ON ELECTRONICS INC. | LTST-C190CKT | DIODE; LED; STANDARD; RED; SMT (0603); PIV=5.0V; IF=0.04A; -55 DEGC TO DEGC | +85 |
+| D3-D5 | - | 3 | BZX384-C5V6 | NXP | 5.6V | DIODE; ZNR; SMT (SOD-323); Vz=5.6V; Izm=0.000001A; -65 DEGC TO +150 | DEGC |
+| J1 | - | 1 | 95009-7661 | MOLEX | 95009-7661 | CONNECTOR; FEMALE; THROUGH HOLE; FLUSH MOUNT RJ-11 MODULAR RIGHT ANGLE; 6PINS | JACK; |
+| J2 | - | 1 | PBC02SAAN | SULLINS ELECTRONICS CORP. | PBC02SAAN | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; -65 DEGC TO +125 DEGC; |  |
+| J3, J4 | - | 2 | PBC03SABN | SULLINS | PBC03SABN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |  |
+| JU1 | - | 1 | PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |  |
+| LED1-LED12 | - | 12 | LTW-C190DA5 | LITE-ON ELECTRONICS INC | LTW-C190DA5 | DIODE; LED; ULTRA BRIGHT INGAN WHITE CHIP LED; WHITE; SMT (0603); VF=2.85V; IF=0.005A |  |
+| P1 | - | 1 | PEC05DAAN | SULLINS ELECTRONICS CORP. | PEC05DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 10PINS; -65 DEGC TO +125 DEGC |  |
+| Q1, Q2 | - | 2 | 2N7002;2N7002;2N7002;2N7002 | DIODES INCORPORATED;ST MICROELECTRONICS;ON SEMICONDUCTOR;MICRO COMMERCIAL COMPONENTS | 2N7002 | TRAN; ; NCH; SOT-23; PD-(0.33W); IC-(0.5A); VCEO-(60V); -55 DEGC TO +150 DEGC |  |
+| R1, R3 | - | 2 | CRCW04020000Z0EDHP; RCS04020000Z0 | VISHAY DRALORIC;VISHAY DALE | 0 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.2W; THICK FILM |  |
+| R2, R5 | - | 2 | KRL1220E-M-R010-F | SUSUMU CO LTD. | 0.01 | RES; SMT (0805); 0.01; 1%; +/-50PPM/DEGC; 0.5W |  |
+| R11 | - | 1 | CRCW04021K00FK; RC0402FR-071KL | VISHAY DALE;YAGEO PHICOMP | 1K | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM |  |
+| R12, R13 | - | 2 | CRCW0402150RFK; 9C04021A1500FL | VISHAY DALE;YAGEO | 150 | RESISTOR; 0402; 150 OHM; 1%; 100PPM; 0.0625W; THICK FILM |  |
+| R14, R17, R18 | - | 3 | CRCW0402499KFK | VISHAY DALE | 499K | RESISTOR; 0402; 499K; 1%; 100PPM; 0.0625W; THICK FILM |  |
+| R15 | - | 1 | CRCW0402200KFK; RF73H1ELTP2003 | VISHAY DALE;KOA SPEER ELECTRONICS | 200K | RESISTOR; 0402; 200K; 1%; 100PPM; 0.0625W; THICK FILM |  |
+| R16 | - | 1 | CRCW0402300KFK | VISHAY DALE | 300K | RESISTOR; 0402; 300K OHM; 1%; 100PPM; 0.063W; THICK FILM |  |
+| R19-R21, R30 | - | 4 | ERJ-2RKF1004 | PANASONIC | 1M | RESISTOR; 0402; 1M OHM;1%; 100PPM; 0.10W; THICK FILM |  |
+| R22-R25 | - | 4 | ERJ-2RKF30R0 | PANASONIC | 30 | RESISTOR; 0402; 30 OHM; 1%; 100PPM; 0.1W; THICK FILM |  |
+| R26, R27 | - | 2 | CRCW0402100KFK; RC0402FR-07100KL | VISHAY DALE;YAGEO PHICOMP | 100K | RESISTOR; 0402; 100K; 1%; 100PPM; 0.0625W; THICK FILM |  |
+| RT1 | - | 1 | NCP15XH103F03RC | MURATA | 10K | THERMISTOR; SMT (0402); THICK FILM (NICKEL PLATED); 10K; TOL=+/-1% |  |
+| SW2 | - | 1 | 219-12MST | CTS | 219-12MST | SWITCH; SPST; SMT; STRAIGHT; 20V; 0.1A; SURFACE MOUNT DIP SWITCH-AUTO PLACEABLE; RINSULATION=1000MOHM |  |
+| SW3 | - | 1 | EVQ-Q2K03W | PANASONIC | EVQ-Q2K03W | SWITCH; SPST; SMT; 15V; 0.02A; LIGHT TOUCH SWITCH; RCOIL= OHM; RINSULATION= OHM; PANASONIC |  |
+| U1 | - | 1 | MAX17263LETD+ | MAXIM | MAX17263LETD+ | EVKIT PART - IC; MAX17263LETD+; PACKAGE OUTLINE: 21-0137; LAND PATTERN: 90-0063 |  |
+| PCB | - | 1 | MAX17263 | MAXIM | PCB | PCB:MAX17263 | - |
+| MOD1 | DNI | 1 | 89-91230+000 | MAXIM | 89-91230+000 | MODULE; DS91230 CONNECTOR EVAL KIT+ | COMMUNICATION INTERFACE KIT |
+| R4 | DNP | 0 | CRCW04020000Z0EDHP; RCS04020000Z0 | VISHAY DRALORIC;VISHAY DALE | 0 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.2W; THICK FILM |  |
+| R6 | DNP | 0 | CRCW08050000ZS; ERJ-6GEY0R00V; RC2012J000; RMCF0805ZT0R00 | DIGI-KEY | 0 | RESISTOR; 0805; 0 OHM; JUMPER; 0.125W; THICK FILM |  |
+| NOTE: DNI--> DO NOT INSTALL (PACKOUT); DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT); DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT); DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT); DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT); DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT); DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT); DNP--> DO NOT POPULATE | NOTE: DNI--> DO NOT INSTALL (PACKOUT); DNP--> DO NOT POPULATE |
 
 Evaluates: MAX17263
 
@@ -377,10 +377,10 @@ MAX17263G EV Kit PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                         | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------------------------|-----------------|
-|                 0 | 07/18           | Initial release                                                     | -               |
-|                 1 | 11/21           | Updated MAX17263G EV Kit Schematic and MAX17263G EV Kit PCB Layouts | 13-16           |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 07/18 | Initial release | - |
+| 1 | 11/21 | Updated MAX17263G EV Kit Schematic and MAX17263G EV Kit PCB Layouts | 13-16 |
 
 <!-- image -->
 

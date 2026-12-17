@@ -61,23 +61,23 @@ Use JU1 and JU2 to enable the device. See Table 1 for jumper settings.
 
 Table 1. Enable Input Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                      |
-|----------|------------------|------------------------------------------------------------------|
-| JU1      | 1-2              | EN1 is connected to VIO (TP6) through R1, channel 1 is disabled. |
-| JU1      | 2-3*             | EN1 is connected to GND through R1, channel 1 is enabled.        |
-| JU2      | 1-2              | EN2 is connected to VIO (TP6) through R2, channel 2 is disabled. |
-| JU2      | 2-3*             | EN2 is connected to GND through R2, channel 2 is enabled.        |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | EN1 is connected to VIO (TP6) through R1, channel 1 is disabled. |
+| JU1 | 2-3* | EN1 is connected to GND through R1, channel 1 is enabled. |
+| JU2 | 1-2 | EN2 is connected to VIO (TP6) through R2, channel 2 is disabled. |
+| JU2 | 2-3* | EN2 is connected to GND through R2, channel 2 is enabled. |
 
 ## Table 2. Output Load Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                        |
-|----------|------------------|------------------------------------|
-| JU3      | Installed        | OUT is connected to R5, 10Ω.       |
-| JU3      | Not installed*   | OUT is not connected to R5.        |
-| JU5      | Installed        | OUT is connected to R3, 1kΩ.       |
-| JU5      | Not installed*   | OUT is not connected to R3.        |
-| JU7      | Installed        | OUT is connected to C4 and C5.     |
-| JU7      | Not installed*   | OUT is not connected to C4 and C5. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU3 | Installed | OUT is connected to R5, 10Ω. |
+| JU3 | Not installed* | OUT is not connected to R5. |
+| JU5 | Installed | OUT is connected to R3, 1kΩ. |
+| JU5 | Not installed* | OUT is not connected to R3. |
+| JU7 | Installed | OUT is connected to C4 and C5. |
+| JU7 | Not installed* | OUT is not connected to C4 and C5. |
 
 ## Evaluates: MAX14713/MAX14714
 
@@ -95,40 +95,40 @@ Use  JU8  to  enable  the  LED  indicator.  See  Table  4  for jumper settings.
 
 ## Table 3. VIO Power Source Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                     |
-|----------|------------------|-------------------------------------------------------------------------------------------------|
-| JU6      | Installed        | VIO is powered from either IN1 or IN2. Do not connect power on VIO (TP6) if shunt is installed. |
-| JU6      | Not installed*   | VIO is powered from TP6.                                                                        |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU6 | Installed | VIO is powered from either IN1 or IN2. Do not connect power on VIO (TP6) if shunt is installed. |
+| JU6 | Not installed* | VIO is powered from TP6. |
 
 ## Table 4. LED Indicator Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                       |
-|----------|------------------|-------------------------------------------------------------------|
-| JU8      | Installed*       | LED1 is enabled. LED1 turns on when either IN1 or IN2 is powered. |
-| JU8      | Not installed    | LED1 is disabled.                                                 |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU8 | Installed* | LED1 is enabled. LED1 turns on when either IN1 or IN2 is powered. |
+| JU8 | Not installed | LED1 is disabled. |
 
 │
 
 ## MAX14713 EV Kit Bill of Materials
 
-| DESIGNATION       |   QTY | DESCRIPTION                                        |
-|-------------------|-------|----------------------------------------------------|
-| C1-C3             |     3 | 1µF ±10%, 50V X5R ceramic capacitors (0805)        |
-| C4, C5            |     2 | 47µF ±10%, 16V tantalum capacitors                 |
-| C6, C7            |     2 | 10µF ±10%, 25V X5R ceramic capacitors (1206)       |
-| C8-C27            |    20 | DNI (2917)                                         |
-| D1, D2            |     2 | 75V 0.15A diodes, Diodes Incorporated 1N4148WS-7-F |
-| JU1, JU2          |     2 | 3-pin single-row headers                           |
-| JU3, JU5-JU8      |     5 | 2-pin single-row headers                           |
-| LED1              |     1 | Green LED                                          |
-| R1-R3, R6         |     4 | 1kΩ ±1% resistors (0805)                           |
-| R5                |     1 | 10Ω ±1% 5W resistor, Ohmite WNE10RFET              |
-| TB1-TB3           |     3 | Terminal block                                     |
-| TP1, TP3, TP7-TP9 |     5 | Black test points                                  |
-| TP2, TP4-TP6      |     4 | Red test points                                    |
-| U1                |     1 | Power path selector (15 WLP), Maxim MAX14713EWL+   |
-| -                 |     7 | Shunts                                             |
-| -                 |     1 | PCB: MAX14713 EVKIT                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C3 | 3 | 1µF ±10%, 50V X5R ceramic capacitors (0805) |
+| C4, C5 | 2 | 47µF ±10%, 16V tantalum capacitors |
+| C6, C7 | 2 | 10µF ±10%, 25V X5R ceramic capacitors (1206) |
+| C8-C27 | 20 | DNI (2917) |
+| D1, D2 | 2 | 75V 0.15A diodes, Diodes Incorporated 1N4148WS-7-F |
+| JU1, JU2 | 2 | 3-pin single-row headers |
+| JU3, JU5-JU8 | 5 | 2-pin single-row headers |
+| LED1 | 1 | Green LED |
+| R1-R3, R6 | 4 | 1kΩ ±1% resistors (0805) |
+| R5 | 1 | 10Ω ±1% 5W resistor, Ohmite WNE10RFET |
+| TB1-TB3 | 3 | Terminal block |
+| TP1, TP3, TP7-TP9 | 5 | Black test points |
+| TP2, TP4-TP6 | 4 | Red test points |
+| U1 | 1 | Power path selector (15 WLP), Maxim MAX14713EWL+ |
+| - | 7 | Shunts |
+| - | 1 | PCB: MAX14713 EVKIT |
 
 │
 
@@ -172,8 +172,8 @@ MAX14713 EV Kit Component Placement Guide-Solder Side
 
 #Denotes lead(Pb)-free and RoHS compliant.
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14713EVKIT# | EV Kit |
 
 │
@@ -182,10 +182,10 @@ MAX14713 EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                        | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------|-----------------|
-|                 0 | 2/17            | Initial release                    | -               |
-|                 1 | 8/17            | Added MAX14714 to data sheet title | 1-7             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/17 | Initial release | - |
+| 1 | 8/17 | Added MAX14714 to data sheet title | 1-7 |
 
 Maxim Integrated cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim Integrated product. No circuit patent licenses Dre imSOied. 0D[im ,nteJrDted reserYes the riJht to chDnJe the circXitr\ Dnd sSeci¿cDtions ZithoXt notice Dt Dn\ time.
 

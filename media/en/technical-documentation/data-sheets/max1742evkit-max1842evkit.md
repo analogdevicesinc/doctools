@@ -9,15 +9,15 @@ The MAX1742/MAX1842 are step-down switching regulators  with  internal  synchron
 
 The MAX1742/MAX1842 EV kits can also be used to evaluate other output voltages by adding feedback resistors R1 and R2 or by using the jumper-selectable +1.1V, +1.5V, +1.8V, or +2.5V settings.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                   |
-|---------------|-------|-------------------------------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 10 µ F, 6.3V, X5R ceramic capacitor Taiyo Yuden JMK316BJ106ML, Murata GRM42-6X5R106K6.3, or Panasonic ECJ3YB0J106K            |
-| C2            |     1 | MAX1742 47 µ F, 6.3V low-ESR capacitor Sanyo 6TPA47M (POSCAP) MAX1842 100 µ F, 6.3V low-ESR capacitor Sanyo 6TPC100M (POSCAP) |
-| C3            |     1 | 2.2 µ F, 10V, X5R ceramic capacitor Taiyo Yuden LMK212BJ225MG                                                                 |
-| C4            |     1 | 0.01 µ F, 50V, X7R ceramic capacitor                                                                                          |
-| C5            |     1 | 470pF, 50V, X7R ceramic capacitor                                                                                             |
-| C6            |     1 | 1 µ F, 10V, X7R ceramic capacitor Taiyo Yuden LMK212B105KG or Murata GRM40X7R105K010                                          |
-| C7            |     0 | Not installed                                                                                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10 µ F, 6.3V, X5R ceramic capacitor Taiyo Yuden JMK316BJ106ML, Murata GRM42-6X5R106K6.3, or Panasonic ECJ3YB0J106K |
+| C2 | 1 | MAX1742 47 µ F, 6.3V low-ESR capacitor Sanyo 6TPA47M (POSCAP) MAX1842 100 µ F, 6.3V low-ESR capacitor Sanyo 6TPC100M (POSCAP) |
+| C3 | 1 | 2.2 µ F, 10V, X5R ceramic capacitor Taiyo Yuden LMK212BJ225MG |
+| C4 | 1 | 0.01 µ F, 50V, X7R ceramic capacitor |
+| C5 | 1 | 470pF, 50V, X7R ceramic capacitor |
+| C6 | 1 | 1 µ F, 10V, X7R ceramic capacitor Taiyo Yuden LMK212B105KG or Murata GRM40X7R105K010 |
+| C7 | 0 | Not installed |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Features
 
@@ -37,26 +37,26 @@ The MAX1742/MAX1842 EV kits can also be used to evaluate other output voltages b
 
 ## Ordering Information
 
-| PART          | TEMP. RANGE      | IC PACKAGE   |
-|---------------|------------------|--------------|
-| MAX1742 EVKIT | 0 ° C to +70 ° C | 16 QSOP      |
-| MAX1842 EVKIT | 0 ° C to +70 ° C | 16 QSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1742 EVKIT | 0 ° C to +70 ° C | 16 QSOP |
+| MAX1842 EVKIT | 0 ° C to +70 ° C | 16 QSOP |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                        |
-|---------------|-------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-| C8            |     1 | 33 µ F, 10V low-ESR capacitor Sanyo 10TPA33M (POSCAP)                                                                                              |
-| JU1, JU3      |     2 | 2-pin headers                                                                                                                                      |
-| JU2           |     1 | 4-pin header                                                                                                                                       |
-| L1            |     1 | MAX1742 5.3 µ H, 1.9A inductor Sumida CDRH5D28-5R3NC MAX1842 2.2 µ H, 3.8A inductor Sumida 4762-TO54, Coiltronics UP1B-2R2, or Murata LQS66C2R2M04 |
-| R1            |     0 | Not installed                                                                                                                                      |
-| R2            |     0 | Not installed                                                                                                                                      |
-| R3            |     1 | 10 Ω ±5% resistor                                                                                                                                  |
-| R4            |     1 | 1M Ω ±5% resistor                                                                                                                                  |
-| R5            |     1 | 75k Ω ±1% resistor                                                                                                                                 |
-| U1            |     1 | MAX1742EEE or MAX1842EEE                                                                                                                           |
-| NONE          |     3 | Shunts                                                                                                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C8 | 1 | 33 µ F, 10V low-ESR capacitor Sanyo 10TPA33M (POSCAP) |
+| JU1, JU3 | 2 | 2-pin headers |
+| JU2 | 1 | 4-pin header |
+| L1 | 1 | MAX1742 5.3 µ H, 1.9A inductor Sumida CDRH5D28-5R3NC MAX1842 2.2 µ H, 3.8A inductor Sumida 4762-TO54, Coiltronics UP1B-2R2, or Murata LQS66C2R2M04 |
+| R1 | 0 | Not installed |
+| R2 | 0 | Not installed |
+| R3 | 1 | 10 Ω ±5% resistor |
+| R4 | 1 | 1M Ω ±5% resistor |
+| R5 | 1 | 75k Ω ±1% resistor |
+| U1 | 1 | MAX1742EEE or MAX1842EEE |
+| NONE | 3 | Shunts |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -70,15 +70,15 @@ For price, delivery, and to place orders, please contact Maxim Distribution at 1
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
-| AVX         | 803-946-0690 | 803-626-3123 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
 | Coiltronics | 561-241-7876 | 561-241-9339 |
-| Murata      | 814-237-1431 | 814-238-0490 |
-| Panasonic   | 201-392-7522 | 201-392-4441 |
-| Sanyo       | 619-661-6835 | 619-661-1055 |
-| Sprague     | 603-224-1961 | 603-224-1430 |
-| Sumida      | 847-956-0666 | 847-956-0702 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| Panasonic | 201-392-7522 | 201-392-4441 |
+| Sanyo | 619-661-6835 | 619-661-1055 |
+| Sprague | 603-224-1961 | 603-224-1430 |
+| Sumida | 847-956-0666 | 847-956-0702 |
 | Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 
 Note: Please indicate that you are using the MAX1742 or MAX1842 when contacting these suppliers.
@@ -99,10 +99,10 @@ The MAX1742 and MAX1842 EV kits provide a +1.8V output voltage from a +3V to +5.
 
 ## Table 1. Jumper JU1 Function
 
-| SHUNT LOCATION   | SHDN PIN                           | MAX1742/MAX1842 OUTPUT                  |
-|------------------|------------------------------------|-----------------------------------------|
-| Open             | Connected to GND through 1M Ω (R4) | Shutdown mode, V OUT = 0                |
-| Closed (Default) | Connected to VIN                   | MAX1742/MAX1842 enabled, V OUT = +1.8V. |
+| SHUNT LOCATION | SHDN PIN | MAX1742/MAX1842 OUTPUT |
+| - | - | - |
+| Open | Connected to GND through 1M Ω (R4) | Shutdown mode, V OUT = 0 |
+| Closed (Default) | Connected to VIN | MAX1742/MAX1842 enabled, V OUT = +1.8V. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -134,13 +134,13 @@ The MAX1742 and MAX1842 EV kits have a 33µF tantalum polymer capacitor and a 10
 
 Table 2. Output Voltage Configurations
 
-| OUTPUT VOLTAGE (V)                         | JU3    | JU2   |
-|--------------------------------------------|--------|-------|
-| 1.1                                        | Closed | 1-3   |
-| 1.5                                        | Closed | Open  |
-| *1.8                                       | Closed | 1-4   |
-| 2.5                                        | Closed | 1-2   |
-| Adjustable (Set by resistor divider R1/R2) | Open   | 1-3   |
+| OUTPUT VOLTAGE (V) | JU3 | JU2 |
+| - | - | - |
+| 1.1 | Closed | 1-3 |
+| 1.5 | Closed | Open |
+| *1.8 | Closed | 1-4 |
+| 2.5 | Closed | 1-2 |
+| Adjustable (Set by resistor divider R1/R2) | Open | 1-3 |
 
 *Default
 

@@ -7,23 +7,23 @@ The MAX5138 EV kit PCB comes with a MAX5138BGTE+ installed. Contact the factory 
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5138EVKIT+ | EV Kit |
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                      |
-|---------------------------|-------|------------------------------------------------------------------|
-| C1, C3-C10, C17, C21, C23 |    12 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
-| C2, C13, C15, C22, C24    |     5 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M |
-| C11, C12                  |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J   |
-| C14, C16                  |     2 | 1µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J105M  |
-| C18, C19                  |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J   |
-| C20                       |     1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H332K |
-| C25                       |     0 | Not installed, ceramic capacitor (0603)                          |
-| C26                       |     1 | 39pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H390G |
-| D1                        |     1 | Green LED (0603)                                                 |
-| FB1                       |     1 | 0 Ω ±5% resistor (0603)                                          |
-| H1                        |     0 | Not installed, 10-pin JTAG header                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3-C10, C17, C21, C23 | 12 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C2, C13, C15, C22, C24 | 5 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M |
+| C11, C12 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J |
+| C14, C16 | 2 | 1µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J105M |
+| C18, C19 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J |
+| C20 | 1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H332K |
+| C25 | 0 | Not installed, ceramic capacitor (0603) |
+| C26 | 1 | 39pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H390G |
+| D1 | 1 | Green LED (0603) |
+| FB1 | 1 | 0 Ω ±5% resistor (0603) |
+| H1 | 0 | Not installed, 10-pin JTAG header |
 
 <!-- image -->
 
@@ -40,25 +40,25 @@ The MAX5138 EV kit PCB comes with a MAX5138BGTE+ installed. Contact the factory 
 
 ## Component List
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                  |
-|------------------------|-------|--------------------------------------------------------------|
-| H2                     |     1 | Dual-row (2 x 4) 8-pin header                                |
-| H3                     |     1 | Dual-row (2 x 6) 12-pin header                               |
-| JUA-JUE                |     0 | Not installed, 2-pin headers                                 |
-| JU1-JU5, JU7, JU8, JU9 |     8 | 3-pin headers                                                |
-| JU6                    |     1 | 5-pin header                                                 |
-| P1                     |     1 | USB type-B right-angle female receptacle                     |
-| R1, R8                 |     2 | 0 Ω ±5% resistors (0603)                                     |
-| R2                     |     1 | 220 Ω ±5% resistor (0603)                                    |
-| R3                     |     1 | 10k Ω ±5% resistor (0603)                                    |
-| R4                     |     1 | 2.2k Ω ±5% resistor (0603)                                   |
-| R5                     |     1 | 1.5k Ω ±5% resistor (0603)                                   |
-| R6, R7                 |     2 | 27 Ω ±5% resistors (0603)                                    |
-| R16                    |     0 | Not installed, resistor (0402)                               |
-| U1                     |     1 | Single 16-bit low-power DAC (16 TQFN-EP*) Maxim MAX5138BGTE+ |
-| U2                     |     1 | Low-power microcontroller (68QFN-EP*) Maxim MAXQ2000-RAX+    |
-| U3                     |     1 | 93C46 type 3-wire EEPROM (8 SO) 16-bit architecture          |
-| U4                     |     1 | UART-to-USB converter (32 TQFP)                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| H2 | 1 | Dual-row (2 x 4) 8-pin header |
+| H3 | 1 | Dual-row (2 x 6) 12-pin header |
+| JUA-JUE | 0 | Not installed, 2-pin headers |
+| JU1-JU5, JU7, JU8, JU9 | 8 | 3-pin headers |
+| JU6 | 1 | 5-pin header |
+| P1 | 1 | USB type-B right-angle female receptacle |
+| R1, R8 | 2 | 0 Ω ±5% resistors (0603) |
+| R2 | 1 | 220 Ω ±5% resistor (0603) |
+| R3 | 1 | 10k Ω ±5% resistor (0603) |
+| R4 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R5 | 1 | 1.5k Ω ±5% resistor (0603) |
+| R6, R7 | 2 | 27 Ω ±5% resistors (0603) |
+| R16 | 0 | Not installed, resistor (0402) |
+| U1 | 1 | Single 16-bit low-power DAC (16 TQFN-EP*) Maxim MAX5138BGTE+ |
+| U2 | 1 | Low-power microcontroller (68QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U3 | 1 | 93C46 type 3-wire EEPROM (8 SO) 16-bit architecture |
+| U4 | 1 | UART-to-USB converter (32 TQFP) |
 
 *EP = Exposed pad.
 
@@ -66,40 +66,40 @@ Windows and Windows Vista are registered trademarks of Microsoft Corp. SPI is a 
 
 ## MAX5138 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| U5            |     1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+T (Top Mark: AEI) |
-| U6            |     1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+T (Top Mark: ADV) |
-| Y1            |     1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM1600000E18FAF      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U5 | 1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+T (Top Mark: AEI) |
+| U6 | 1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+T (Top Mark: ADV) |
+| Y1 | 1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM1600000E18FAF |
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                            |
-|---------------|-------|--------------------------------------------------------|
-| Y2            |     1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL6000000E18FAF |
-| -             |     9 | Shunts (JU1-JU9)                                       |
-| -             |     1 | USB high-speed A-to-B cable                            |
-| -             |     1 | PCB: MAX5138 Evaluation Kit+                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Y2 | 1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL6000000E18FAF |
+| - | 9 | Shunts (JU1-JU9) |
+| - | 1 | USB high-speed A-to-B cable |
+| - | 1 | PCB: MAX5138 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5138 when contacting these component suppliers.
 
 ## MAX5138 EV Kit Files
 
-| FILE                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX5138.EXE         | Application program                        |
-| FTD2XX.INF          | USB device driver file                     |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX5138.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -131,29 +131,29 @@ Note: In  the  following  sections, software-related items are identified by bol
 
 ## Table 1. MAX5138 EV Kit Jumper Descriptions (JU1-JU9)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                                                                                                   |
-|----------|------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | MAX5138 CS signal connected to on-board microcontroller                                                                                                                                                                                       |
-| JU1      | 2-3              | MAX5138 CS signal connected to H3-1 of on-board header H3                                                                                                                                                                                     |
-| JU2      | 1-2*             | MAX5138 SCLK signal connected to on-board microcontroller                                                                                                                                                                                     |
-| JU2      | 2-3              | MAX5138 SCLK signal connected to H3-3 of on-board header H3                                                                                                                                                                                   |
-| JU3      | 1-2*             | MAX5138 DIN signal connected to on-board microcontroller                                                                                                                                                                                      |
-| JU3      | 2-3              | MAX5138 DIN signal connected to H3-5 of on-board header H3                                                                                                                                                                                    |
-| JU4      | 1-2              | Factory Use Only. The MAX5138 EV kit software and MAXQ2000 microcontroller do not read the MAX5138 READY signal.                                                                                                                              |
-| JU4      | 2-3*             | MAX5138 READY signal connected to H3-7 of on-board header H3                                                                                                                                                                                  |
-| JU5      | 1-2*             | MAX5138 LDAC signal connected to on-board microcontroller                                                                                                                                                                                     |
-| JU5      | 2-3              | MAX5138 LDAC signal connected to H3-9 of on-board header H3                                                                                                                                                                                   |
-| JU6      | 1-2              | Factory Use Only. The MAX5138 EV kit software and MAXQ2000 microcontroller do not drive the MAX5138 M/ Z signal.                                                                                                                              |
-| JU6      | 1-3              | MAX5138 M/ Z signal connected to GND. DAC outputs are set to 0V after power-up or power-on reset (POR).                                                                                                                                       |
-| JU6      | 1-4              | MAX5138 M/ Z signal connected to H3-11 of on-board header H3                                                                                                                                                                                  |
-| JU6      | 1-5*             | MAX5138 M/ Z signal connected to AVDD. DAC outputs are set to midscale after power-up or power-on reset (POR).                                                                                                                                |
-| JU7      | 1-2*             | DVDD connected to on-board regulated +3.3V supply                                                                                                                                                                                             |
-| JU7      | 2-3              | Connect an external 2.7V to 3.6V supply to the DVDD pad. The on-board microcontroller must be disconnected before connecting an external supply to DVDD greater than 3.6V. See the User-Supplied Power Supplies section for more information. |
-| JU8      | 1-2*             | AVDD connected to on-board regulated +3.3V supply                                                                                                                                                                                             |
-| JU8      | 2-3              | Connect an external 2.7V to 5.25V supply to the AVDD pad                                                                                                                                                                                      |
-| JU9      | 1-2*             | REFIN is connected to the internal 2.440V reference. REFIN is connected to REFOUT.                                                                                                                                                            |
-| JU9      | 2-3              | The MAX5138 reference is equal to AVDD                                                                                                                                                                                                        |
-| JU9      | Open             | Connect an external reference voltage to REFIN in the 2V to AVDD range.                                                                                                                                                                       |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | MAX5138 CS signal connected to on-board microcontroller |
+| JU1 | 2-3 | MAX5138 CS signal connected to H3-1 of on-board header H3 |
+| JU2 | 1-2* | MAX5138 SCLK signal connected to on-board microcontroller |
+| JU2 | 2-3 | MAX5138 SCLK signal connected to H3-3 of on-board header H3 |
+| JU3 | 1-2* | MAX5138 DIN signal connected to on-board microcontroller |
+| JU3 | 2-3 | MAX5138 DIN signal connected to H3-5 of on-board header H3 |
+| JU4 | 1-2 | Factory Use Only. The MAX5138 EV kit software and MAXQ2000 microcontroller do not read the MAX5138 READY signal. |
+| JU4 | 2-3* | MAX5138 READY signal connected to H3-7 of on-board header H3 |
+| JU5 | 1-2* | MAX5138 LDAC signal connected to on-board microcontroller |
+| JU5 | 2-3 | MAX5138 LDAC signal connected to H3-9 of on-board header H3 |
+| JU6 | 1-2 | Factory Use Only. The MAX5138 EV kit software and MAXQ2000 microcontroller do not drive the MAX5138 M/ Z signal. |
+| JU6 | 1-3 | MAX5138 M/ Z signal connected to GND. DAC outputs are set to 0V after power-up or power-on reset (POR). |
+| JU6 | 1-4 | MAX5138 M/ Z signal connected to H3-11 of on-board header H3 |
+| JU6 | 1-5* | MAX5138 M/ Z signal connected to AVDD. DAC outputs are set to midscale after power-up or power-on reset (POR). |
+| JU7 | 1-2* | DVDD connected to on-board regulated +3.3V supply |
+| JU7 | 2-3 | Connect an external 2.7V to 3.6V supply to the DVDD pad. The on-board microcontroller must be disconnected before connecting an external supply to DVDD greater than 3.6V. See the User-Supplied Power Supplies section for more information. |
+| JU8 | 1-2* | AVDD connected to on-board regulated +3.3V supply |
+| JU8 | 2-3 | Connect an external 2.7V to 5.25V supply to the AVDD pad |
+| JU9 | 1-2* | REFIN is connected to the internal 2.440V reference. REFIN is connected to REFOUT. |
+| JU9 | 2-3 | The MAX5138 reference is equal to AVDD |
+| JU9 | Open | Connect an external reference voltage to REFIN in the 2V to AVDD range. |
 
 <!-- image -->
 

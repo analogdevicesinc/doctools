@@ -7,16 +7,16 @@ The MAX1757/MAX1758 evaluation kits (EV kits) are assembled and tested PC boards
 
 The MAX1757/MAX1758 EV kits detect faulty cells and terminate charging. Two capacitors are used to set the charge termination, prequalification, and fault timeout periods. A user-supplied thermistor may be connected to either EV kit to monitor battery temperature and suspend charging for over-/undertemperature conditions.
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                                                                        |
-|-------------------------------|-------|----------------------------------------------------------------------------------------------------|
-| C1, C2, C3, C7, C14, C17, C18 |     7 | 0.1 µ F, 50V X7R ceramic capacitors (0805) Murata GRM40-034X7R104K050 or Taiyo Yuden UMK212BJ104KG |
-| C4                            |     1 | 1 µ F, 10V X7R ceramic capacitor Taiyo Yuden LMK212BJ105MG or Murata GRM40X7R105K10                |
-| C5, C6, C19                   |     3 | 1000pF, 50V X7R ceramic capacitors                                                                 |
-| C8, C9                        |     2 | 0.1 µ F, 50V X7R ceramic capacitors (1206)                                                         |
-| C10, C11                      |     2 | 22 µ F, 35V, 0.300 Ω , low-ESR tantalum capacitors AVX TPSE226M035R0300 or Kemet T495X226M035AS    |
-| C12                           |     1 | 0.22 µ F, 50V X7R ceramic capacitor Taiyo Yuden UMK316BJ224ML                                      |
-| C13                           |     1 | 4.7 µ F, 10V X5R ceramic capacitor Taiyo Yuden LMK316BJ475ML or Murata GRM42-6X5R475K10            |
-| C15                           |     1 | 68 µ F, 20V, 0.150 Ω , low-ESR tantalum capacitor AVX TPSE686M020R0150                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3, C7, C14, C17, C18 | 7 | 0.1 µ F, 50V X7R ceramic capacitors (0805) Murata GRM40-034X7R104K050 or Taiyo Yuden UMK212BJ104KG |
+| C4 | 1 | 1 µ F, 10V X7R ceramic capacitor Taiyo Yuden LMK212BJ105MG or Murata GRM40X7R105K10 |
+| C5, C6, C19 | 3 | 1000pF, 50V X7R ceramic capacitors |
+| C8, C9 | 2 | 0.1 µ F, 50V X7R ceramic capacitors (1206) |
+| C10, C11 | 2 | 22 µ F, 35V, 0.300 Ω , low-ESR tantalum capacitors AVX TPSE226M035R0300 or Kemet T495X226M035AS |
+| C12 | 1 | 0.22 µ F, 50V X7R ceramic capacitor Taiyo Yuden UMK316BJ224ML |
+| C13 | 1 | 4.7 µ F, 10V X5R ceramic capacitor Taiyo Yuden LMK316BJ475ML or Murata GRM42-6X5R475K10 |
+| C15 | 1 | 68 µ F, 20V, 0.150 Ω , low-ESR tantalum capacitor AVX TPSE686M020R0150 |
 
 ## Features
 
@@ -32,31 +32,31 @@ The MAX1757/MAX1758 EV kits detect faulty cells and terminate charging. Two capa
 
 ## Ordering Information
 
-| PART          | IC PACKAGE   |
-|---------------|--------------|
-| MAX1757 EVKIT | 28 SSOP      |
-| MAX1758 EVKIT | 28 SSOP      |
+| PART | IC PACKAGE |
+| - | - |
+| MAX1757 EVKIT | 28 SSOP |
+| MAX1758 EVKIT | 28 SSOP |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                  |
-|---------------|-------|--------------------------------------------------------------------------------------------------------------|
-| D1, D3        |     2 | Diodes, 1N4148-type Fairchild MMSD4148, Vishay Liteon/Diodes, Inc. 1N4148W, or General Semiconductor 1N4148W |
-| D2, D4        |     2 | Schottky diodes, 3A, 30V Nihon EC31QS03L or Vishay Liteon/Diodes, Inc. B330A                                 |
-| JU1           |     1 | 2-pin header                                                                                                 |
-| JU2           |     1 | 3-pin header                                                                                                 |
-| JU3           |     1 | 3-pin header (MAX1757 EV kit) 4-pin header (MAX1758 EV kit)                                                  |
-| L1            |     1 | 22 µ H, 2.5A inductor Sumida CDRH104R-220NC                                                                  |
-| LED1, LED2    |     2 | Light-emitting diodes (green), T1                                                                            |
-| LED3          |     1 | Light-emitting diode (red), T1                                                                               |
-| R1            |     1 | 0.05 Ω ± 1%, 0.5W sense resistor Dale WSL-2010-R050F or IRC LRC-LR2010-01-R050-F                             |
-| R2, R12       |     2 | 10k Ω ± 5% resistors                                                                                         |
-| R3-R6         |     0 | Not installed                                                                                                |
-| R7, R8        |     2 | 100k Ω ± 1% resistors                                                                                        |
-| R9, R10, R11  |     3 | 1k Ω ± 5% resistors                                                                                          |
-| R13, R14      |     2 | 4.7 Ω ± 5% resistors                                                                                         |
-| U1            |       | MAX1757EAI (MAX1757 EV kit)                                                                                  |
-| U1            |     1 | MAX1758EAI (MAX1758 EV kit)                                                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1, D3 | 2 | Diodes, 1N4148-type Fairchild MMSD4148, Vishay Liteon/Diodes, Inc. 1N4148W, or General Semiconductor 1N4148W |
+| D2, D4 | 2 | Schottky diodes, 3A, 30V Nihon EC31QS03L or Vishay Liteon/Diodes, Inc. B330A |
+| JU1 | 1 | 2-pin header |
+| JU2 | 1 | 3-pin header |
+| JU3 | 1 | 3-pin header (MAX1757 EV kit) 4-pin header (MAX1758 EV kit) |
+| L1 | 1 | 22 µ H, 2.5A inductor Sumida CDRH104R-220NC |
+| LED1, LED2 | 2 | Light-emitting diodes (green), T1 |
+| LED3 | 1 | Light-emitting diode (red), T1 |
+| R1 | 1 | 0.05 Ω ± 1%, 0.5W sense resistor Dale WSL-2010-R050F or IRC LRC-LR2010-01-R050-F |
+| R2, R12 | 2 | 10k Ω ± 5% resistors |
+| R3-R6 | 0 | Not installed |
+| R7, R8 | 2 | 100k Ω ± 1% resistors |
+| R9, R10, R11 | 3 | 1k Ω ± 5% resistors |
+| R13, R14 | 2 | 4.7 Ω ± 5% resistors |
+| U1 |  | MAX1757EAI (MAX1757 EV kit) |
+| U1 | 1 | MAX1758EAI (MAX1758 EV kit) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -137,34 +137,34 @@ Use 100k Ω for R4.
 
 Table 1. Jumper Selection
 
-| JUMPER   | JUMPER POSITION   | FUNCTION                                                    |
-|----------|-------------------|-------------------------------------------------------------|
-| JU1      | Open              | Open before connecting a thermistor from THERM to GND pads. |
-| JU1      | Closed*           | Bypasses THERM with a 10k Ω resistor.                       |
-| JU2      | 1-2*              | SHDN = high. MAX1757/MAX1758 enabled.                       |
-| JU2      | 2-3               | SHDN = low. MAX1757/MAX1758 disabled.                       |
-| JU2      | Open              | Drive SHDN pad with an external signal.                     |
-| JU3      | 1-2*              | CELL = GND. Cell count = 1.                                 |
-| JU3      | 1-3               | CELL = VL. Cell count = 4. (MAX1758 only)                   |
-| JU3      | 1-4               | CELL = REF. Cell count = 3.                                 |
-| JU3      | Open              | CELL = Float. Cell count = 2.                               |
+| JUMPER | JUMPER POSITION | FUNCTION |
+| - | - | - |
+| JU1 | Open | Open before connecting a thermistor from THERM to GND pads. |
+| JU1 | Closed* | Bypasses THERM with a 10k Ω resistor. |
+| JU2 | 1-2* | SHDN = high. MAX1757/MAX1758 enabled. |
+| JU2 | 2-3 | SHDN = low. MAX1757/MAX1758 disabled. |
+| JU2 | Open | Drive SHDN pad with an external signal. |
+| JU3 | 1-2* | CELL = GND. Cell count = 1. |
+| JU3 | 1-3 | CELL = VL. Cell count = 4. (MAX1758 only) |
+| JU3 | 1-4 | CELL = REF. Cell count = 3. |
+| JU3 | Open | CELL = Float. Cell count = 2. |
 
 ## Component Suppliers
 
-| SUPPLIER                          | PHONE        | FAX          |
-|-----------------------------------|--------------|--------------|
-| AVX                               | 803-946-0690 | 803-626-3123 |
-| BC Components                     | 803-772-2500 |              |
-| Dale-Vishay                       | 402-564-3131 | 402-563-6418 |
-| Fairchild                         | 408-822-2000 | 408-822-2102 |
-| General Semiconductor             | 631-847-3000 | 631-847-3236 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| BC Components | 803-772-2500 |  |
+| Dale-Vishay | 402-564-3131 | 402-563-6418 |
+| Fairchild | 408-822-2000 | 408-822-2102 |
+| General Semiconductor | 631-847-3000 | 631-847-3236 |
 | International Resistive Co. (IRC) | 310-322-3331 | 310-322-3332 |
-| Kemet                             | 408-986-0424 | 408-986-1442 |
-| Murata                            | 814-237-1431 | 814-238-0490 |
-| Nihon                             | 661-867-2555 | 661-867-2698 |
-| Sumida                            | 847-956-0666 | 847-956-0702 |
-| Taiyo Yuden                       | 408-573-4150 | 408-573-4159 |
-| Vishay Liteon/Diodes, Inc.        | 805-446-4800 | 805-446-4850 |
+| Kemet | 408-986-0424 | 408-986-1442 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| Nihon | 661-867-2555 | 661-867-2698 |
+| Sumida | 847-956-0666 | 847-956-0702 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
+| Vishay Liteon/Diodes, Inc. | 805-446-4800 | 805-446-4850 |
 
 Note: Please indicate that you are using the MAX1757 or MAX1758 when contacting these manufacturers.
 

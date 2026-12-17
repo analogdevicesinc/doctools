@@ -85,10 +85,10 @@ Jumper  JU2  configures  the  EV  kit  for  forced-PWM,  or skip-mode  operation
 
 Table 1. Enable Control (JU1)
 
-| SHUNT POSITION   | EN1 PIN                        | VOUT                                                        |
-|------------------|--------------------------------|-------------------------------------------------------------|
-| Installed        | Connected to PSUP              | Enabled                                                     |
-| Not installed    | Connected to ground through R1 | Disabled or external source applied at EN1 and GND PCB pads |
+| SHUNT POSITION | EN1 PIN | VOUT |
+| - | - | - |
+| Installed | Connected to PSUP | Enabled |
+| Not installed | Connected to ground through R1 | Disabled or external source applied at EN1 and GND PCB pads |
 
 ## Power-Good Output (PG1)
 
@@ -109,51 +109,51 @@ To  use  external  synchronization,  connect  the  external square-wave clock to
 
 ## Table 2. Mode of Operation (JU2)
 
-| SHUNT POSITION   | PWM PIN                     | SWITCHING MODE   |
-|------------------|-----------------------------|------------------|
-| Installed        | Connected to PSUP           | Forced PWM       |
-| Not installed    | Connected to GND through R2 | Skip             |
+| SHUNT POSITION | PWM PIN | SWITCHING MODE |
+| - | - | - |
+| Installed | Connected to PSUP | Forced PWM |
+| Not installed | Connected to GND through R2 | Skip |
 
 ## MAX1692R Evaluation Kit Evaluates: MAX1692R
 
 ## Component List
 
-| DESIGNATION           |   QTY | DESCRIPTION                                                                |
-|-----------------------|-------|----------------------------------------------------------------------------|
-| GND                   |     1 | Small black test point                                                     |
-| JU1, JU2              |     2 | 2-pin headers                                                              |
-| L1                    |     1 | 1 F H, 3.5A inductor Coilcraft XAL4020-102                                 |
-| L2                    |     0 | Not installed, ferrite bead- short (PC trace) (0805)                       |
-| PG1, SYNC             |     2 | Small red test points                                                      |
-| PGND (x2), VOUT, VSUP |     4 | Uninsulated banana jacks                                                   |
-| R1                    |     1 | 100k I Q 5% resistor (0603)                                                |
-| R2, R4, R5            |     3 | 20k I Q 5% resistors (0603)                                                |
-| R3                    |     1 | 10 I Q 5% resistor (0603)                                                  |
-| R6                    |     1 | 30.1k I Q 1% resistor (0603)                                               |
-| R7                    |     1 | 95.3k I Q 1% resistor (0603)                                               |
-| U1                    |     1 | 2.2MHz low-voltage step-down converter (16 TQFN-EP) Maxim MAX16962RATEA/V+ |
-| -                     |     2 | Shunts (JU1, JU2)                                                          |
-| -                     |     1 | PCB: MAX19692 EVKIT                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| GND | 1 | Small black test point |
+| JU1, JU2 | 2 | 2-pin headers |
+| L1 | 1 | 1 F H, 3.5A inductor Coilcraft XAL4020-102 |
+| L2 | 0 | Not installed, ferrite bead- short (PC trace) (0805) |
+| PG1, SYNC | 2 | Small red test points |
+| PGND (x2), VOUT, VSUP | 4 | Uninsulated banana jacks |
+| R1 | 1 | 100k I Q 5% resistor (0603) |
+| R2, R4, R5 | 3 | 20k I Q 5% resistors (0603) |
+| R3 | 1 | 10 I Q 5% resistor (0603) |
+| R6 | 1 | 30.1k I Q 1% resistor (0603) |
+| R7 | 1 | 95.3k I Q 1% resistor (0603) |
+| U1 | 1 | 2.2MHz low-voltage step-down converter (16 TQFN-EP) Maxim MAX16962RATEA/V+ |
+| - | 2 | Shunts (JU1, JU2) |
+| - | 1 | PCB: MAX19692 EVKIT |
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| C1, C2        |     2 | 10 F F Q 10%, 10V X7R ceramic capacitors (1206) Murata GRM31CR71A106K  |
-| C3, C4        |     2 | 47 F F Q 10%, 6.3V X7R ceramic capacitors (1210) Murata GRM32ER70J476K |
-| C5            |     1 | 1 F F Q 10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A105K    |
-| C6            |     0 | Not installed, ceramic capacitor (1206)                                |
-| C7            |     1 | 100pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J     |
-| C8            |     1 | 33pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H330J      |
-| C9            |     1 | 100 F F Q 20%, 6.3V POS capacitor (3.5mm x 2.8mm) SANYO 6TPG100M       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 10 F F Q 10%, 10V X7R ceramic capacitors (1206) Murata GRM31CR71A106K |
+| C3, C4 | 2 | 47 F F Q 10%, 6.3V X7R ceramic capacitors (1210) Murata GRM32ER70J476K |
+| C5 | 1 | 1 F F Q 10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A105K |
+| C6 | 0 | Not installed, ceramic capacitor (1206) |
+| C7 | 1 | 100pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J |
+| C8 | 1 | 33pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H330J |
+| C9 | 1 | 100 F F Q 20%, 6.3V POS capacitor (3.5mm x 2.8mm) SANYO 6TPG100M |
 
 ## Component Suppliers
 
-| SUPPLIER                 | PHONE        | WEBSITE                |
-|--------------------------|--------------|------------------------|
-| Coilcraft, Inc.          | 847-639-6400 | www.coilcraft.com      |
-| Murata Americas          | 770-436-1300 | www.murataamericas.com |
-| SANYO Electric Co., Ltd. | 619-661-6835 | www.sanyo.com          |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Murata Americas | 770-436-1300 | www.murataamericas.com |
+| SANYO Electric Co., Ltd. | 619-661-6835 | www.sanyo.com |
 
 Note:
 
@@ -191,8 +191,8 @@ Figure 6. MAX16962R EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16962REVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -203,9 +203,9 @@ Figure 6. MAX16962R EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/13 | Initial release | - |
 
 <!-- image -->
 

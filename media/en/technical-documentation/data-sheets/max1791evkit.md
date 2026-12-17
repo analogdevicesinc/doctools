@@ -9,22 +9,22 @@ This EV kit is a fully assembled and tested circuit board. It also allows the ev
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                          |
-|---------------|-------|--------------------------------------------------------------------------------------|
-| C1            |     1 | 10 µ F, 25V ceramic capacitor (1812) Taiyo Yuden TMK432BJ106KM or TDK C4532X5R1E106M |
-| C2            |     1 | 220 µ F, 10V low-ESR 40m Ω capacitor Sanyo 10TPB220M                                 |
-| C3            |     1 | 0.1 µ F ceramic capacitor (1206)                                                     |
-| C4            |     1 | 1 µ F, 16V ceramic capacitor (1206) Taiyo Yuden EMK316BJ105KL or TDK C3216X7R1C105M  |
-| C5            |     0 | Not installed (1206)                                                                 |
-| L1            |     1 | 7 µ H power inductor Sumida CDRH104R-7R0NC                                           |
-| N1, P1        |     1 | Dual N- and P-channel MOSFETs Fairchild FDS8958A                                     |
-| R1, R2, R3    |     0 | Not installed (1206)                                                                 |
-| U1            |     1 | MAX1791EUB (10-pin µ MAX)                                                            |
-| JU1, JU2      |     2 | 3-pin headers                                                                        |
-| None          |     2 | Shunts                                                                               |
-| None          |     1 | MAX1791 PC board                                                                     |
-| None          |     1 | MAX1791 data sheet                                                                   |
-| None          |     1 | MAX1791EVKIT data sheet                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10 µ F, 25V ceramic capacitor (1812) Taiyo Yuden TMK432BJ106KM or TDK C4532X5R1E106M |
+| C2 | 1 | 220 µ F, 10V low-ESR 40m Ω capacitor Sanyo 10TPB220M |
+| C3 | 1 | 0.1 µ F ceramic capacitor (1206) |
+| C4 | 1 | 1 µ F, 16V ceramic capacitor (1206) Taiyo Yuden EMK316BJ105KL or TDK C3216X7R1C105M |
+| C5 | 0 | Not installed (1206) |
+| L1 | 1 | 7 µ H power inductor Sumida CDRH104R-7R0NC |
+| N1, P1 | 1 | Dual N- and P-channel MOSFETs Fairchild FDS8958A |
+| R1, R2, R3 | 0 | Not installed (1206) |
+| U1 | 1 | MAX1791EUB (10-pin µ MAX) |
+| JU1, JU2 | 2 | 3-pin headers |
+| None | 2 | Shunts |
+| None | 1 | MAX1791 PC board |
+| None | 1 | MAX1791 data sheet |
+| None | 1 | MAX1791EVKIT data sheet |
 
 - ♦ No Current-Sense Resistor
 - ♦ +5V to +20V Input Voltage Range
@@ -41,24 +41,24 @@ This EV kit is a fully assembled and tested circuit board. It also allows the ev
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX1791EVKIT | 0°C to +70°C  | 10 µMAX      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1791EVKIT | 0°C to +70°C | 10 µMAX |
 
 Note: To evaluate the MAX1762, request a MAX1762EUB free sample with the MAX1791 EV kit.
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | FAX          |
-|-------------------------|--------------|--------------|
-| Coilcraft               | 708-639-6400 | 708-639-1469 |
-| Coiltronics             | 561-241-7876 | 561-241-9339 |
-| Fairchild               | 408-721-2181 | 408-721-1635 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Coilcraft | 708-639-6400 | 708-639-1469 |
+| Coiltronics | 561-241-7876 | 561-241-9339 |
+| Fairchild | 408-721-2181 | 408-721-1635 |
 | International Rectifier | 310-322-3331 | 310-322-3332 |
-| Sanyo                   | 619-661-6835 | 619-661-1055 |
-| Sumida                  | 708-956-0666 | 708-956-0702 |
-| Taiyo Yuden             | 408-573-4150 | 408-573-4159 |
-| TDK                     | 847-390-4373 | 847-390-4428 |
+| Sanyo | 619-661-6835 | 619-661-1055 |
+| Sumida | 708-956-0666 | 708-956-0702 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
+| TDK | 847-390-4373 | 847-390-4428 |
 
 Note: Please indicate that you are using the MAX1791/ MAX1762 when contacting these component suppliers.
 
@@ -100,17 +100,17 @@ The MAX1791 is initially set for a 3.3V output by connecting the FB pin to GND o
 
 ## Table 1. Jumper JU1 Functions (Shutdown Mode)
 
-| SHUNT LOCATION   | SHDN PIN         | MAX1791 OUTPUT                |
-|------------------|------------------|-------------------------------|
-| 1, 2             | Connected to VIN | MAX1791 enabled, V OUT = 3.3V |
-| 2, 3             | Connected to GND | Shutdown mode, V OUT = 0      |
+| SHUNT LOCATION | SHDN PIN | MAX1791 OUTPUT |
+| - | - | - |
+| 1, 2 | Connected to VIN | MAX1791 enabled, V OUT = 3.3V |
+| 2, 3 | Connected to GND | Shutdown mode, V OUT = 0 |
 
 ## Table 2. Jumper JU2 Functions (Output Voltage)
 
-| SHUNT LOCATION   | FB PIN           | OUTPUT VOLTAGE   |
-|------------------|------------------|------------------|
-| 1, 2             | Connected to VL  | V OUT = 5.0V     |
-| 2, 3             | Connected to GND | V OUT = 3.3V     |
+| SHUNT LOCATION | FB PIN | OUTPUT VOLTAGE |
+| - | - | - |
+| 1, 2 | Connected to VL | V OUT = 5.0V |
+| 2, 3 | Connected to GND | V OUT = 3.3V |
 
 <!-- image -->
 

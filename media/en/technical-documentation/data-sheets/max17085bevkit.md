@@ -33,26 +33,26 @@ Valid Step-Down Converter Output Voltages
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17085BEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                                      |   QTY | DESCRIPTION                                                           |
-|--------------------------------------------------|-------|-----------------------------------------------------------------------|
-| ADAPTER, BATT_IN, PGND (x5), SYSLD, VOUT3, VOUT5 |    10 | Noninsulated banana-jack connectors                                   |
-| C1                                               |     0 | Not installed, ceramic capacitor (0805)                               |
-| C2                                               |     1 | 1.0µF Q 10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H105K   |
-| C3, C11, C25, C26                                |     4 | 0.01µF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| ADAPTER, BATT_IN, PGND (x5), SYSLD, VOUT3, VOUT5 | 10 | Noninsulated banana-jack connectors |
+| C1 | 0 | Not installed, ceramic capacitor (0805) |
+| C2 | 1 | 1.0µF Q 10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H105K |
+| C3, C11, C25, C26 | 4 | 0.01µF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K |
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                                          |
-|-----------------------------|-------|----------------------------------------------------------------------|
-| C4, C9                      |     0 | Not installed, ceramic capacitors (1206)                             |
-| C5, C12, C14, C22, C27, C28 |     6 | 0.1uF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K |
-| C6, C7, C8                  |     3 | 4.7µF Q 20%, 25V X7R ceramic capacitors (1206) Murata GRM31CR71E475M |
-| C10, C17, C21, C29          |     4 | 1.0µF Q 10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K |
-| C13, C19, C23, C24          |     4 | 10µF Q 10%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106K  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C4, C9 | 0 | Not installed, ceramic capacitors (1206) |
+| C5, C12, C14, C22, C27, C28 | 6 | 0.1uF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K |
+| C6, C7, C8 | 3 | 4.7µF Q 20%, 25V X7R ceramic capacitors (1206) Murata GRM31CR71E475M |
+| C10, C17, C21, C29 | 4 | 1.0µF Q 10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K |
+| C13, C19, C23, C24 | 4 | 10µF Q 10%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106K |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -62,50 +62,50 @@ Maxim Integrated Products 1
 
 ## Component List (continued)
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                             |
-|--------------------|-------|-------------------------------------------------------------------------|
-| C15, C20           |     2 | 100µF, 6V, 18m I capacitors (D case) SANYO 6TPE100MI                    |
-| C16, C18           |     2 | 4.7µF Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J475K   |
-| C30, C31           |     0 | Not installed, ceramic capacitors (0603)                                |
-| C32                |     1 | 1000pF Q 20%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102M    |
-| D1, D2             |     2 | 3A, 40V Schottky diodes (SMA) Central Semi CMSH3-40MA                   |
-| D3, D4             |     2 | Green LEDs (0603)                                                       |
-| D5, D6             |     2 | 200mA, 100V dual diodes (SOT23) Fairchild MMBD4148SE (Top Mark: D4)     |
-| D7                 |     1 | 350mA, 40V Schottky diode (SOD123) Diodes Inc. SD103AW (Top Mark: S4)   |
-| D8                 |     1 | 100mA, 80V diode (SOD323) Diodes Inc. 1N4148WS-7-F                      |
-| JU1, JU2, JU3, JU6 |     4 | 2-pin headers                                                           |
-| JU4, JU5           |     2 | 3-pin headers                                                           |
-| L1                 |     1 | 2.0µH, 4.5A inductor Sumida CDR7D28MN-2R0                               |
-| L2, L3             |     2 | 1.5µH, 11.8A inductors Sumida CEP125NP-1R5MC                            |
-| N1, N2             |     2 | 30V, 8.3A n-channel MOSFETs (8 SO) International Rectifier IRF7807D1PBF |
-| N3                 |     1 | 30V, 8.5A n-channel MOSFET (8 SO) Fairchild FDS8884                     |
-| N4                 |     1 | 30V, 10A n-channel MOSFET with Schottky (8 SO) Fairchild FDS6690AS      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C15, C20 | 2 | 100µF, 6V, 18m I capacitors (D case) SANYO 6TPE100MI |
+| C16, C18 | 2 | 4.7µF Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J475K |
+| C30, C31 | 0 | Not installed, ceramic capacitors (0603) |
+| C32 | 1 | 1000pF Q 20%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102M |
+| D1, D2 | 2 | 3A, 40V Schottky diodes (SMA) Central Semi CMSH3-40MA |
+| D3, D4 | 2 | Green LEDs (0603) |
+| D5, D6 | 2 | 200mA, 100V dual diodes (SOT23) Fairchild MMBD4148SE (Top Mark: D4) |
+| D7 | 1 | 350mA, 40V Schottky diode (SOD123) Diodes Inc. SD103AW (Top Mark: S4) |
+| D8 | 1 | 100mA, 80V diode (SOD323) Diodes Inc. 1N4148WS-7-F |
+| JU1, JU2, JU3, JU6 | 4 | 2-pin headers |
+| JU4, JU5 | 2 | 3-pin headers |
+| L1 | 1 | 2.0µH, 4.5A inductor Sumida CDR7D28MN-2R0 |
+| L2, L3 | 2 | 1.5µH, 11.8A inductors Sumida CEP125NP-1R5MC |
+| N1, N2 | 2 | 30V, 8.3A n-channel MOSFETs (8 SO) International Rectifier IRF7807D1PBF |
+| N3 | 1 | 30V, 8.5A n-channel MOSFET (8 SO) Fairchild FDS8884 |
+| N4 | 1 | 30V, 10A n-channel MOSFET with Schottky (8 SO) Fairchild FDS6690AS |
 
-| DESIGNATION                       |   QTY | DESCRIPTION                                                                                  |
-|-----------------------------------|-------|----------------------------------------------------------------------------------------------|
-| N5, N7                            |     2 | 30V, 13A n-channel MOSFETs (8 SO) Fairchild FDS6298                                          |
-| N6, N8                            |     2 | 30V, 13A n-channel MOSFETs (8 SO) Fairchild FDS6670A                                         |
-| N9, N10                           |     2 | 60V, 115mA n-channel MOSFETs (SOT23) Fairchild 2N7002                                        |
-| P1                                |     1 | 30V, 8.8A p-channel MOSFET (8 SO) Fairchild FDS4435BZ                                        |
-| R1                                |     1 | 249k I Q 1% resistor (0603)                                                                  |
-| R2                                |     1 | 36.5k I Q 1% resistor (0603)                                                                 |
-| R3                                |     1 | 0.015 I Q 1%, 1W sense resistor (2010) IRC LRC-LRF2010LF-01-R015-F                           |
-| R4                                |     1 | 0.01 I Q 1%, 1W sense resistor (2010) IRC LRC-LRF2010LF-01-R010-F                            |
-| R5                                |     1 | 150k I Q 5% resistor (0603)                                                                  |
-| R6, R7, R26                       |     3 | 1k I Q 5% resistors (0603)                                                                   |
-| R8, R36                           |     2 | 0 I Q 5% resistors (0603)                                                                    |
-| R9                                |     1 | 200k I potentiometer (single turn) Murata PVG3A204C01R00                                     |
-| R10, R17, R18, R25, R28, R29, R30 |     0 | Not installed, resistors (0603) R10, R28, R29, and R30 are short; R17, R18, and R25 are open |
-| R11, R15                          |     2 | 66.5k I Q 1% resistors (0603)                                                                |
-| R12, R16                          |     2 | 82.5k I Q 1% resistors (0603)                                                                |
-| R13                               |     1 | 301k I Q 1% resistor (0603)                                                                  |
-| R14                               |     1 | 47 I Q 5% resistor (0603)                                                                    |
-| R19, R20, R23, R32                |     4 | 100k I Q 1% resistors (0603)                                                                 |
-| R21, R22                          |     2 | 4.7 I Q 5% resistors (0603)                                                                  |
-| R24                               |     1 | 21k I Q 1% resistor (0603)                                                                   |
-| R27                               |     1 | 10k I Q 1% resistor (0603)                                                                   |
-| R31                               |     1 | 78.7k I Q 1% resistor (0603)                                                                 |
-| R33, R34                          |     2 | 10 I Q 1% resistors (0603)                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| N5, N7 | 2 | 30V, 13A n-channel MOSFETs (8 SO) Fairchild FDS6298 |
+| N6, N8 | 2 | 30V, 13A n-channel MOSFETs (8 SO) Fairchild FDS6670A |
+| N9, N10 | 2 | 60V, 115mA n-channel MOSFETs (SOT23) Fairchild 2N7002 |
+| P1 | 1 | 30V, 8.8A p-channel MOSFET (8 SO) Fairchild FDS4435BZ |
+| R1 | 1 | 249k I Q 1% resistor (0603) |
+| R2 | 1 | 36.5k I Q 1% resistor (0603) |
+| R3 | 1 | 0.015 I Q 1%, 1W sense resistor (2010) IRC LRC-LRF2010LF-01-R015-F |
+| R4 | 1 | 0.01 I Q 1%, 1W sense resistor (2010) IRC LRC-LRF2010LF-01-R010-F |
+| R5 | 1 | 150k I Q 5% resistor (0603) |
+| R6, R7, R26 | 3 | 1k I Q 5% resistors (0603) |
+| R8, R36 | 2 | 0 I Q 5% resistors (0603) |
+| R9 | 1 | 200k I potentiometer (single turn) Murata PVG3A204C01R00 |
+| R10, R17, R18, R25, R28, R29, R30 | 0 | Not installed, resistors (0603) R10, R28, R29, and R30 are short; R17, R18, and R25 are open |
+| R11, R15 | 2 | 66.5k I Q 1% resistors (0603) |
+| R12, R16 | 2 | 82.5k I Q 1% resistors (0603) |
+| R13 | 1 | 301k I Q 1% resistor (0603) |
+| R14 | 1 | 47 I Q 5% resistor (0603) |
+| R19, R20, R23, R32 | 4 | 100k I Q 1% resistors (0603) |
+| R21, R22 | 2 | 4.7 I Q 5% resistors (0603) |
+| R24 | 1 | 21k I Q 1% resistor (0603) |
+| R27 | 1 | 10k I Q 1% resistor (0603) |
+| R31 | 1 | 78.7k I Q 1% resistor (0603) |
+| R33, R34 | 2 | 10 I Q 1% resistors (0603) |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -117,30 +117,30 @@ Maxim Integrated Products 1
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| R35           |     1 | 4.99 I Q 1% resistor (0603)                                  |
-| TP1-TP5       |     5 | Miniature test points                                        |
-| U1            |     1 | Integrated battery charger (40 TQFN-EP*) Maxim MAX17085BETL+ |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R35 | 1 | 4.99 I Q 1% resistor (0603) |
+| TP1-TP5 | 5 | Miniature test points |
+| U1 | 1 | Integrated battery charger (40 TQFN-EP*) Maxim MAX17085BETL+ |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                   |
-|---------------|-------|---------------------------------------------------------------|
-| U2            |     1 | Single OR gate (5 SOT23) Fairchild NC7S32M5X (Top Mark: 7S32) |
-| -             |     6 | Shunts (JU1-JU6)                                              |
-| -             |     1 | PCB: MAX17085B EVALUATION KIT+                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U2 | 1 | Single OR gate (5 SOT23) Fairchild NC7S32M5X (Top Mark: 7S32) |
+| - | 6 | Shunts (JU1-JU6) |
+| - | 1 | PCB: MAX17085B EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| International Rectifier                | 310-322-3331 | www.irf.com                 |
-| IRC, Inc.                              | 361-992-7900 | www.irctt.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| International Rectifier | 310-322-3331 | www.irf.com |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| SANYO Electric Co., Ltd.               | 619-661-6835 | www.sanyo.com               |
-| Sumida Corp.                           | 847-545-6700 | www.sumida.com              |
+| SANYO Electric Co., Ltd. | 619-661-6835 | www.sanyo.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
 
 Note: Indicate you are using the MAX17085B when contacting these component suppliers.
 
@@ -189,15 +189,15 @@ The EV kit is a fully assembled and tested surface-mount board. Follow the steps
 - 13)  Verify  that  green  LEDs  D3  ( ACOK signal)  and  D4 (PGOOD signal) are on.
 - 14)  The EV kit is now ready for additional testing.
 
-| PARAMETER   |   MEASURE OUTPUT (V) |
-|-------------|----------------------|
-| BATT_IN     |                 13.1 |
-| SYSLD       |                   20 |
-| VOUT3       |                  3.3 |
-| VOUT5       |                    5 |
-| LDO5        |                    5 |
-| LDO3        |                  3.3 |
-| IINP        |                    0 |
+| PARAMETER | MEASURE OUTPUT (V) |
+| - | - |
+| BATT_IN | 13.1 |
+| SYSLD | 20 |
+| VOUT3 | 3.3 |
+| VOUT5 | 5 |
+| LDO5 | 5 |
+| LDO3 | 3.3 |
+| IINP | 0 |
 
 ## Detailed Description of Hardware
 
@@ -251,11 +251,11 @@ where VBATT is the battery-charge voltage and NCELLS is  the  multiplying  cell 
 
 Table 1. Mode Configuration (JU4)
 
-| SHUNT POSITION   | CELLS PIN         | BATT VOLTAGE SETTING   |
-|------------------|-------------------|------------------------|
-| 1-2              | Connected to LDO5 | 4 x VCTL x 2.083       |
-| Open             | Not connected     | 2 x VCTL x 2.083       |
-| 2-3              | Connected to GND  | 3 x VCTL x 2.083       |
+| SHUNT POSITION | CELLS PIN | BATT VOLTAGE SETTING |
+| - | - | - |
+| 1-2 | Connected to LDO5 | 4 x VCTL x 2.083 |
+| Open | Not connected | 2 x VCTL x 2.083 |
+| 2-3 | Connected to GND | 3 x VCTL x 2.083 |
 
 <!-- image -->
 
@@ -297,24 +297,24 @@ The  MAX17085B  IC  also  integrates  two  step-down converters  (VOUT5  and  VO
 
 ## Table 2. ISET Configuration (JU1)
 
-| SHUNT POSITION   | ISET PIN         | EV KIT FUNCTION                                          |
-|------------------|------------------|----------------------------------------------------------|
-| Open             | Not connected    | Set maximum current with potentiometer R27 or PWM signal |
-| Installed        | Connected to GND | Charger and IINP output are disabled                     |
+| SHUNT POSITION | ISET PIN | EV KIT FUNCTION |
+| - | - | - |
+| Open | Not connected | Set maximum current with potentiometer R27 or PWM signal |
+| Installed | Connected to GND | Charger and IINP output are disabled |
 
 ## Table 3. ON5 Configuration (JU2)
 
-| SHUNT POSITION   | ON5 PIN                               | OUT5 OUTPUT   |
-|------------------|---------------------------------------|---------------|
-| Installed        | Connected to LDO5                     | Enabled       |
-| Open             | Connected to GND through resistor R20 | Disabled      |
+| SHUNT POSITION | ON5 PIN | OUT5 OUTPUT |
+| - | - | - |
+| Installed | Connected to LDO5 | Enabled |
+| Open | Connected to GND through resistor R20 | Disabled |
 
 ## Table 4. ON3 Configuration (JU3)
 
-| SHUNT POSITION   | ON3 PIN                               | OUT3 OUTPUT   |
-|------------------|---------------------------------------|---------------|
-| Installed        | Connected to LDO5                     | Enabled       |
-| Open             | Connected to GND through resistor R19 | Disabled      |
+| SHUNT POSITION | ON3 PIN | OUT3 OUTPUT |
+| - | - | - |
+| Installed | Connected to LDO5 | Enabled |
+| Open | Connected to GND through resistor R19 | Disabled |
 
 6      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -350,11 +350,11 @@ The  EV  kit  features  the ACOK output-logic  signal  that indicates  whether  
 
 ## Table 5. Switching Mode Configuration (JU5)
 
-| SHUNT POSITION   | SKIP PIN          | SWITCHING MODE         |
-|------------------|-------------------|------------------------|
-| 1-2              | Connected to LDO5 | Pulse skipping         |
-| Open             | Not connected     | Determined by feedback |
-| 2-3              | Connected to GND  | Ultrasonic             |
+| SHUNT POSITION | SKIP PIN | SWITCHING MODE |
+| - | - | - |
+| 1-2 | Connected to LDO5 | Pulse skipping |
+| Open | Not connected | Determined by feedback |
+| 2-3 | Connected to GND | Ultrasonic |
 
 <!-- image -->
 
@@ -374,10 +374,10 @@ An external signal can also be applied at the RELEARN PCB pad to enable/disable 
 
 Table 6. Relearn Mode Configuration (JU6)
 
-| SHUNT POSITION   | EV KIT FUNCTION       |
-|------------------|-----------------------|
-| Not installed    | Relearn mode enabled  |
-| Installed        | Relearn mode disabled |
+| SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| Not installed | Relearn mode enabled |
+| Installed | Relearn mode disabled |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    7
 
@@ -431,8 +431,8 @@ Figure 7. MAX17085B EV Kit Component Placement GuideSolder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/10           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

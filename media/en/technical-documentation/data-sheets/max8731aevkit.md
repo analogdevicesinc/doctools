@@ -13,13 +13,13 @@ SMBus is a trademark of Intel Corp. Windows is a registered trademark of Microso
 
 ## Component List
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                                                 |
-|------------------|-------|-------------------------------------------------------------------------------------------------------------|
-| C1               |     1 | 1µF ±10%, 25V X7R ceramic capacitor (0805) Murata GRM21BR71E105K TDK C2012X7R1E105K                         |
-| C2, C4, C7, C17  |     4 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) KEMET C0603C104K3RAC Murata GRM188R71E104K TDK C1608JB1E104K  |
-| C3, C5, C6, C14  |     4 | 1µF ±10%, 16V X5R ceramic capacitors (0603) KEMET C0603C105K4PAC Murata GRM188R61C105K TDK C1608JB1C105K    |
-| C8, C9, C10, C19 |     4 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) KEMET C0603C103K5RAC Murata GRM188R71H103K TDK C1608JB1H103K |
-| C11, C13, C20    |     3 | 4.7µF ±10%, 25V X5R ceramic capacitors (1210) KEMET C1210C475K3PAC Murata GRM32DR61E475K TDK C3225JB1E475K  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ±10%, 25V X7R ceramic capacitor (0805) Murata GRM21BR71E105K TDK C2012X7R1E105K |
+| C2, C4, C7, C17 | 4 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) KEMET C0603C104K3RAC Murata GRM188R71E104K TDK C1608JB1E104K |
+| C3, C5, C6, C14 | 4 | 1µF ±10%, 16V X5R ceramic capacitors (0603) KEMET C0603C105K4PAC Murata GRM188R61C105K TDK C1608JB1C105K |
+| C8, C9, C10, C19 | 4 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) KEMET C0603C103K5RAC Murata GRM188R71H103K TDK C1608JB1H103K |
+| C11, C13, C20 | 3 | 4.7µF ±10%, 25V X5R ceramic capacitors (1210) KEMET C1210C475K3PAC Murata GRM32DR61E475K TDK C3225JB1E475K |
 
 - ♦ 0.5% Battery Voltage Accuracy
 - ♦ 3% Input Current-Limit Accuracy
@@ -34,10 +34,10 @@ SMBus is a trademark of Intel Corp. Windows is a registered trademark of Microso
 
 ## Ordering Information
 
-| PART            | TEMP RANGE   | IC PACKAGE         | SMBus INTERFACE TYPE   |
-|-----------------|--------------|--------------------|------------------------|
-| MAX8731AEVKIT + | 0°C to +70°C | 28 TQFN, 5mm x 5mm | Not included           |
-| MAX8731AEVSYS + | 0°C to +70°C | 28 TQFN, 5mm x 5mm | SMBUSMON2              |
+| PART | TEMP RANGE | IC PACKAGE | SMBus INTERFACE TYPE |
+| - | - | - | - |
+| MAX8731AEVKIT + | 0°C to +70°C | 28 TQFN, 5mm x 5mm | Not included |
+| MAX8731AEVSYS + | 0°C to +70°C | 28 TQFN, 5mm x 5mm | SMBUSMON2 |
 
 Note: The MAX8731A EV kit software is provided with the MAX8731AEVKIT+. However, to use the software, the SMBUSMON2 board is required to interface the EV kit to the computer.
 
@@ -49,41 +49,41 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION           |   QTY | DESCRIPTION                                                                                                                          |
-|-----------------------|-------|--------------------------------------------------------------------------------------------------------------------------------------|
-| M1, M2                |     2 | 2N7002 MOSFETs, SOT23 Central Semiconductor 2N7002 (Top Mark: 702) Diodes Inc. 2N7002 (Top Mark: K72) Fairchild Semiconductor 2N7002 |
-| N1, N3                |     2 | MOSFETs, n-channel, 9A, 30V, 8-pin SO Vishay Siliconix Si4800BDY-E3                                                                  |
-| N2                    |     1 | MOSFET with Schottky diode, n-channel, 13.5A, 30V, 8-pin SO Fairchild Semiconductor FAS66705                                         |
-| P1, P3-P6             |     5 | MOSFETs p-channel -45A, -30V, R DS = 2.7m Ω , LFPAK Renesas HAT1125H                                                                 |
-| P2                    |     0 | Not installed                                                                                                                        |
-| R1                    |     1 | 150k Ω ±1% resistor (0603)                                                                                                           |
-| R2                    |     1 | 49.9k Ω ±1% resistor (0603)                                                                                                          |
-| R3, R6                |     2 | 100k Ω ±1% resistors (0603)                                                                                                          |
-| R4, R7, R10, R11, R12 |     5 | 10k Ω ±5% resistors (0603)                                                                                                           |
-| R5, R15               |     0 | Not installed, resistors                                                                                                             |
-| R8                    |     1 | 1 Ω ±5% resistor (0603)                                                                                                              |
-| R9                    |     1 | 33 Ω ±5% resistor (0603)                                                                                                             |
-| R13, R14              |     2 | 1k Ω ±5% resistors (0603)                                                                                                            |
-| R17, R18              |     2 | 1M Ω ±1% resistors (0603)                                                                                                            |
-| R19, R20              |     2 | 100 Ω ±5% resistors (0603)                                                                                                           |
-| RS1, RS2              |     2 | 0.01 Ω ±1%, 1W 2512 sense resistors Vishay Dale WSL2512 0.010 ±1.0% IRC LRC-LRF2512-01-R010-F Panasonic ERJ-IMWSF10MU                |
-| U1                    |     1 | MAX8731AETI+, 28-pin, 5mm x 5mm Thin QFN                                                                                             |
-| U2                    |     1 | CMOS analog switch, SPDT MAX4730EXT+, 6-pin SC70 (Top Mark: ABV)                                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| M1, M2 | 2 | 2N7002 MOSFETs, SOT23 Central Semiconductor 2N7002 (Top Mark: 702) Diodes Inc. 2N7002 (Top Mark: K72) Fairchild Semiconductor 2N7002 |
+| N1, N3 | 2 | MOSFETs, n-channel, 9A, 30V, 8-pin SO Vishay Siliconix Si4800BDY-E3 |
+| N2 | 1 | MOSFET with Schottky diode, n-channel, 13.5A, 30V, 8-pin SO Fairchild Semiconductor FAS66705 |
+| P1, P3-P6 | 5 | MOSFETs p-channel -45A, -30V, R DS = 2.7m Ω , LFPAK Renesas HAT1125H |
+| P2 | 0 | Not installed |
+| R1 | 1 | 150k Ω ±1% resistor (0603) |
+| R2 | 1 | 49.9k Ω ±1% resistor (0603) |
+| R3, R6 | 2 | 100k Ω ±1% resistors (0603) |
+| R4, R7, R10, R11, R12 | 5 | 10k Ω ±5% resistors (0603) |
+| R5, R15 | 0 | Not installed, resistors |
+| R8 | 1 | 1 Ω ±5% resistor (0603) |
+| R9 | 1 | 33 Ω ±5% resistor (0603) |
+| R13, R14 | 2 | 1k Ω ±5% resistors (0603) |
+| R17, R18 | 2 | 1M Ω ±1% resistors (0603) |
+| R19, R20 | 2 | 100 Ω ±5% resistors (0603) |
+| RS1, RS2 | 2 | 0.01 Ω ±1%, 1W 2512 sense resistors Vishay Dale WSL2512 0.010 ±1.0% IRC LRC-LRF2512-01-R010-F Panasonic ERJ-IMWSF10MU |
+| U1 | 1 | MAX8731AETI+, 28-pin, 5mm x 5mm Thin QFN |
+| U2 | 1 | CMOS analog switch, SPDT MAX4730EXT+, 6-pin SC70 (Top Mark: ABV) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                                                                                          |
-|---------------|-------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| C12           |     1 | 22µF ±20%, 25V X5R ceramic capacitor (1812) TDK C4532X5R1E226M                                                                                                                                                       |
-| C15, C16      |     0 | Not installed, capacitors                                                                                                                                                                                            |
-| C18, C22      |     0 | Not installed, capacitors                                                                                                                                                                                            |
-| C21           |     1 | 220pF ±5%, 50V C0G ceramic capacitor KEMET C0603C221J5GAC Murata GRM1885C1H221J TDK C1608C0G1H221J                                                                                                                   |
-| D1            |     1 | Diodes, 1N4148-type, SOD-123 Central Semiconductor CMHD4448 (top mark = C48) Diodes Inc. 1N4148W (Top Mark: T4 or T6) Fairchild Semiconductor MMSD4148 (Top Mark: 5H) Vishay Semiconductors 1N4148W-V (Top Mark: A2) |
-| D2            |     1 | Schottky diode, 0.5A, 30V, SOD123 Diodes Inc. B0530W (Top Mark: SE) ON Semiconductor MBR0530 (Top Mark: B3)                                                                                                          |
-| D3            |     0 | Not installed                                                                                                                                                                                                        |
-| J1            |     1 | 2 x 10 right-angle female receptacle                                                                                                                                                                                 |
-| J2, J3        |     0 | Not installed                                                                                                                                                                                                        |
-| JU1           |     1 | 3-pin header                                                                                                                                                                                                         |
-| L1            |     1 | 4.3µH, 11A, 11.4m Ω inductor Sumida CEP125-4R3MC-U                                                                                                                                                                   |
-| LED1, LED2    |     2 | Green LEDs (0603) Panasonic LNJ308G8TRA                                                                                                                                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C12 | 1 | 22µF ±20%, 25V X5R ceramic capacitor (1812) TDK C4532X5R1E226M |
+| C15, C16 | 0 | Not installed, capacitors |
+| C18, C22 | 0 | Not installed, capacitors |
+| C21 | 1 | 220pF ±5%, 50V C0G ceramic capacitor KEMET C0603C221J5GAC Murata GRM1885C1H221J TDK C1608C0G1H221J |
+| D1 | 1 | Diodes, 1N4148-type, SOD-123 Central Semiconductor CMHD4448 (top mark = C48) Diodes Inc. 1N4148W (Top Mark: T4 or T6) Fairchild Semiconductor MMSD4148 (Top Mark: 5H) Vishay Semiconductors 1N4148W-V (Top Mark: A2) |
+| D2 | 1 | Schottky diode, 0.5A, 30V, SOD123 Diodes Inc. B0530W (Top Mark: SE) ON Semiconductor MBR0530 (Top Mark: B3) |
+| D3 | 0 | Not installed |
+| J1 | 1 | 2 x 10 right-angle female receptacle |
+| J2, J3 | 0 | Not installed |
+| JU1 | 1 | 3-pin header |
+| L1 | 1 | 4.3µH, 11A, 11.4m Ω inductor Sumida CEP125-4R3MC-U |
+| LED1, LED2 | 2 | Green LEDs (0603) Panasonic LNJ308G8TRA |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -91,20 +91,20 @@ Features
 
 ## Component Suppliers
 
-| SUPPLIER                          | PHONE        | WEBSITE               |
-|-----------------------------------|--------------|-----------------------|
-| Central Semiconductor             | 631-435-1110 | www.centralsemi.com   |
-| Diodes Inc.                       | 805-446-4800 | www.diodes.com        |
-| Fairchild Semiconductor           | 888-522-5372 | www.fairchildsemi.com |
-| International Resistive Co. (IRC) | 361-992-7900 | www.irctt.com         |
-| KEMET                             | 864-963-6300 | www.kemet.com         |
-| Murata Mfg. Co., Ltd.             | 770-436-1300 | www.murata.com        |
-| ON Semiconductor                  | 602-244-6600 | www.onsemi.com        |
-| Panasonic Corp.                   | 714-373-7366 | www.panasonic.com     |
-| Renesas Technology Corp.          | 408-382-7500 | www.renesas.com       |
-| Sumida Corp.                      | 847-545-6700 | www.sumida.com        |
-| TDK Corp.                         | 847-803-6100 | www.component.tdk.com |
-| Vishay                            | 402-564-3131 | www.vishay.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| Diodes Inc. | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| International Resistive Co. (IRC) | 361-992-7900 | www.irctt.com |
+| KEMET | 864-963-6300 | www.kemet.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| ON Semiconductor | 602-244-6600 | www.onsemi.com |
+| Panasonic Corp. | 714-373-7366 | www.panasonic.com |
+| Renesas Technology Corp. | 408-382-7500 | www.renesas.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-564-3131 | www.vishay.com |
 
 Note: Indicate that you are using the MAX8731A when contacting these component suppliers.
 

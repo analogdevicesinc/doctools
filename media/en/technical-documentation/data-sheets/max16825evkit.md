@@ -7,15 +7,15 @@ The MAX16825 evaluation kit (EV kit) demonstrates a high-voltage, 3-channel, lin
 
 The MAX16825 EV kit uses a standard 4-wire SPI™ interface for independently controlling each of the three LED channels. The MAX16825 EV kit also integrates a USB-to-SPI  interface  circuit  based  on  Maxim's MAXQ2000 microcontroller. The EV kit includes Windows 2000/XP/Vista ® -compatible software that provides a simple graphical user interface (GUI) for exercising the features of the MAX16825. The EV kit can also interface with a user-supplied SPI circuit for standalone operation.
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                            |
-|-----------------|-------|----------------------------------------------------------------------------------------|
-| C1, C3-C10, C17 |    10 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K                       |
-| C2, C13, C15    |     3 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M                       |
-| C11, C12        |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J                         |
-| C14, C16, C22   |     3 | 1µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K                      |
-| C18, C19        |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J                         |
-| C20             |     1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H332K                       |
-| C21             |     1 | 1µF ±10%, 50V X7R ceramic capacitor (1210) Murata GRM32ER71H105K or TDK C3325X7R1H105K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3-C10, C17 | 10 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C2, C13, C15 | 3 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M |
+| C11, C12 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J |
+| C14, C16, C22 | 3 | 1µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K |
+| C18, C19 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J |
+| C20 | 1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H332K |
+| C21 | 1 | 1µF ±10%, 50V X7R ceramic capacitor (1210) Murata GRM32ER71H105K or TDK C3325X7R1H105K |
 
 SPI is a trademark of Motorola, Inc.
 
@@ -33,27 +33,27 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16825EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                    |
-|---------------|-------|----------------------------------------------------------------|
-| D1            |     1 | Green LED (0603) Panasonic LNJ314G8TRA                         |
-| FB1           |     0 | Not installed, ferrite-bead inductor (0603)                    |
-| H1, J1        |     0 | Not installed, dual-row (2 x 5) 10- pin headers                |
-| J2            |     0 | Not installed, dual-row (2 x 4) 8- pin header                  |
-| P1            |     1 | USB type-B right-angle female receptacle                       |
-| R1            |     1 | 0 Ω ±5% resistor (0603)                                        |
-| R2            |     1 | 220 Ω ±5% resistor (0603)                                      |
-| R3            |     1 | 10k Ω ±5% resistor (0603)                                      |
-| R4            |     1 | 2.2k Ω ±5% resistor (0603)                                     |
-| R5            |     1 | 1.5k Ω ±5% resistor (0603)                                     |
-| R6, R7        |     2 | 27 Ω ±5% resistors (0603)                                      |
-| R8, R9, R10   |     3 | 2 Ω ±1%, 0.25W sense resistors (1206) IRC WCR-WCR1206LF-2R00-F |
-| R11           |     0 | Not installed, resistor (0402)                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | Green LED (0603) Panasonic LNJ314G8TRA |
+| FB1 | 0 | Not installed, ferrite-bead inductor (0603) |
+| H1, J1 | 0 | Not installed, dual-row (2 x 5) 10- pin headers |
+| J2 | 0 | Not installed, dual-row (2 x 4) 8- pin header |
+| P1 | 1 | USB type-B right-angle female receptacle |
+| R1 | 1 | 0 Ω ±5% resistor (0603) |
+| R2 | 1 | 220 Ω ±5% resistor (0603) |
+| R3 | 1 | 10k Ω ±5% resistor (0603) |
+| R4 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R5 | 1 | 1.5k Ω ±5% resistor (0603) |
+| R6, R7 | 2 | 27 Ω ±5% resistors (0603) |
+| R8, R9, R10 | 3 | 2 Ω ±1%, 0.25W sense resistors (1206) IRC WCR-WCR1206LF-2R00-F |
+| R11 | 0 | Not installed, resistor (0402) |
 
 1
 
@@ -61,39 +61,39 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                        |
-|---------------|-------|------------------------------------------------------------------------------------|
-| U1            |     1 | SPI-controlled linear HB LED driver (16-pin TSSOP-EP*) Maxim MAX16825AUE+          |
-| U2            |     1 | Low-power 16-bit microcontroller (68-pin QFN-EP*, 10mm x 10mm) Maxim MAXQ2000-RAX+ |
-| U3            |     1 | 93C46 type 3-wire EEPROM (8-pin SO)                                                |
-| U4            |     1 | UART-to-USB converter (32-pin TQFP, 7mm x 7mm)                                     |
-| U5            |     1 | 3.3V regulator (5-pin SC70) Maxim MAX8511EXK33+T (Top Mark: AEI)                   |
-| U6            |     1 | 2.5V regulator (5-pin SC70) Maxim MAX8511EXK25+T (Top Mark: ADV)                   |
-| Y1            |     1 | 16MHz crystal                                                                      |
-| Y2            |     1 | 6MHz crystal                                                                       |
-| -             |     1 | USB high-speed A-to-B cable, 6ft                                                   |
-| -             |     1 | PCB: MAX16825 Evaluation Kit+                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | SPI-controlled linear HB LED driver (16-pin TSSOP-EP*) Maxim MAX16825AUE+ |
+| U2 | 1 | Low-power 16-bit microcontroller (68-pin QFN-EP*, 10mm x 10mm) Maxim MAXQ2000-RAX+ |
+| U3 | 1 | 93C46 type 3-wire EEPROM (8-pin SO) |
+| U4 | 1 | UART-to-USB converter (32-pin TQFP, 7mm x 7mm) |
+| U5 | 1 | 3.3V regulator (5-pin SC70) Maxim MAX8511EXK33+T (Top Mark: AEI) |
+| U6 | 1 | 2.5V regulator (5-pin SC70) Maxim MAX8511EXK25+T (Top Mark: ADV) |
+| Y1 | 1 | 16MHz crystal |
+| Y2 | 1 | 6MHz crystal |
+| - | 1 | USB high-speed A-to-B cable, 6ft |
+| - | 1 | PCB: MAX16825 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER             | PHONE        | WEBSITE               |
-|----------------------|--------------|-----------------------|
-| IRC, Inc.            | 361-992-7900 | www.irctt.com         |
-| Murata Mfg. Co., Ltd | 770-436-1300 | www.murata.com        |
-| Panasonic            | 800-344-2112 | www.panasonic.com     |
-| TDK Corp.            | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
+| Murata Mfg. Co., Ltd | 770-436-1300 | www.murata.com |
+| Panasonic | 800-344-2112 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX16825 when contacting these component suppliers.
 
 ## MAX16825 EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX16825.EXE            | Application program                        |
-| FTD2XX.INF              | USB device driver file                     |
-| UNINST.INI              | Uninstalls the EV kit software             |
-| TROUBLESHOOTING_USB.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX16825.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| TROUBLESHOOTING_USB.PDF | USB driver installation help file |
 
 - 1) Visit  www.maxim-ic.com/evkitsoftware to download the  latest  version  of  the  EV  kit  software, 16825Rxx.ZIP. Save the EV kit software to a temporary folder and uncompress the ZIP file.
 - 2) Install the EV kit software on your computer by running the INSTALL.EXE program inside the temporary folder. The program files are copied and icons are created in the Windows Start | Programs menu. All EV kit files are automatically installed.

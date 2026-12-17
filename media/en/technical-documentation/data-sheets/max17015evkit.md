@@ -33,30 +33,30 @@ AC Adapter Presence
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17015EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                |   QTY | DESCRIPTION                                                            |
-|----------------------------|-------|------------------------------------------------------------------------|
-| ACOK , IINP, ISET, TP1-TP4 |     7 | PC mini red test points                                                |
-| ADAPTER, BATT+, SYS_LOAD   |     3 | PC large red test points                                               |
-| AGND                       |     1 | PC black test point                                                    |
-| BATT-, PGND (x2)           |     3 | PC large black test points                                             |
-| C1                         |     1 | 1 F F Q 10%, 25V X5R ceramic capacitor (0805) Murata GRM21BR61E105K    |
-| C2, C5, C6                 |     3 | 4.7 F F Q 10%, 25V X5R ceramic capacitors (0805) Murata GRM21BR61E475K |
-| C3, C11                    |     2 | 0.1 F F Q 10%, 25V X5R ceramic capacitors (0603) Murata GRM188R61E104K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| ACOK , IINP, ISET, TP1-TP4 | 7 | PC mini red test points |
+| ADAPTER, BATT+, SYS_LOAD | 3 | PC large red test points |
+| AGND | 1 | PC black test point |
+| BATT-, PGND (x2) | 3 | PC large black test points |
+| C1 | 1 | 1 F F Q 10%, 25V X5R ceramic capacitor (0805) Murata GRM21BR61E105K |
+| C2, C5, C6 | 3 | 4.7 F F Q 10%, 25V X5R ceramic capacitors (0805) Murata GRM21BR61E475K |
+| C3, C11 | 2 | 0.1 F F Q 10%, 25V X5R ceramic capacitors (0603) Murata GRM188R61E104K |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| C4            |     1 | 0.68 F F Q 10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A684K |
-| C7            |     1 | 1 F F Q 10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A105K    |
-| C8            |     1 | 0.01 F F Q 10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C103K |
-| C9            |     1 | 10 F F Q 10%, 25V X5R ceramic capacitor (1206) Murata GRM31CR61E106K   |
-| C10           |     0 | Not installed, ceramic capacitor (1206)                                |
-| C12           |     0 | Not installed, ceramic capacitor (0603)                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C4 | 1 | 0.68 F F Q 10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A684K |
+| C7 | 1 | 1 F F Q 10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A105K |
+| C8 | 1 | 0.01 F F Q 10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C103K |
+| C9 | 1 | 10 F F Q 10%, 25V X5R ceramic capacitor (1206) Murata GRM31CR61E106K |
+| C10 | 0 | Not installed, ceramic capacitor (1206) |
+| C12 | 0 | Not installed, ceramic capacitor (0603) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -68,53 +68,53 @@ Maxim Integrated Products 1
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                        |
-|---------------|-------|------------------------------------------------------------------------------------|
-| C13, C15      |     2 | 1000pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H102J               |
-| C14           |     0 | Not installed, aluminum electro- lytic capacitor                                   |
-| D1            |     1 | 200mA, 30V diode (SOD323) Diodes, Inc. BAT54WS (Top Mark: L9)                      |
-| D2            |     0 | Not installed, diode (SOD323)                                                      |
-| JU1           |     1 | 2-pin header, 0.1in centers                                                        |
-| L1            |     1 | 2 F H, 4.3A inductor Sumida CDR7D28MN-2R0NC                                        |
-| N1            |     1 | 30V, 5.8A n-channel MOSFET (8 SO) International Rectifier IRF9410PBF               |
-| N2            |     1 | 60V, 115mA n-channel MOSFET (SOT23) Vishay 2N7002K (Top Mark: 7K---)               |
-| N3            |     1 | 30V, 8.5A n-channel MOSFET (8 SO) Fairchild FDS8884                                |
-| N4            |     1 | 30V, 10A n-channel MOSFET (8 SO) Fairchild FDS6690AS                               |
-| Q1            |     1 | 30V, 6.5A/-4.9A dual n-/p channel MOSFET (8 SO) International Rectifier IRF7319PBF |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C13, C15 | 2 | 1000pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H102J |
+| C14 | 0 | Not installed, aluminum electro- lytic capacitor |
+| D1 | 1 | 200mA, 30V diode (SOD323) Diodes, Inc. BAT54WS (Top Mark: L9) |
+| D2 | 0 | Not installed, diode (SOD323) |
+| JU1 | 1 | 2-pin header, 0.1in centers |
+| L1 | 1 | 2 F H, 4.3A inductor Sumida CDR7D28MN-2R0NC |
+| N1 | 1 | 30V, 5.8A n-channel MOSFET (8 SO) International Rectifier IRF9410PBF |
+| N2 | 1 | 60V, 115mA n-channel MOSFET (SOT23) Vishay 2N7002K (Top Mark: 7K---) |
+| N3 | 1 | 30V, 8.5A n-channel MOSFET (8 SO) Fairchild FDS8884 |
+| N4 | 1 | 30V, 10A n-channel MOSFET (8 SO) Fairchild FDS6690AS |
+| Q1 | 1 | 30V, 6.5A/-4.9A dual n-/p channel MOSFET (8 SO) International Rectifier IRF7319PBF |
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                                           |
-|-------------------|-------|---------------------------------------------------------------------------------------|
-| R1                |     1 | 0.015 I Q 1%, 1/2W resistor (1206) IRC LRC-LRF1206LF-01-R015-F                        |
-| R2, R10, R22, R23 |     0 | Not installed, resistors (0603) R2 and R10 are open; R22 and R23 are short (PC trace) |
-| R3                |     1 | 1k I Q 1% resistor (0603)                                                             |
-| R4, R21           |     2 | 100k I Q 1% resistors (0603)                                                          |
-| R5                |     1 | 49.9k I Q 1% resistor (0603)                                                          |
-| R6                |     1 | 22.6k I Q 1% resistor (0603)                                                          |
-| R7                |     1 | 113k I Q 1% resistor (0603)                                                           |
-| R8                |     1 | 2M I Q 5% resistor (0603)                                                             |
-| R9                |     1 | 50k I potentiometer (single turn) Murata PVG3A503C01                                  |
-| R14               |     1 | 150k I Q 1% resistor (0603)                                                           |
-| R15               |     1 | 0 I resistor (0603)                                                                   |
-| R16               |     1 | 0.02 I Q 1%, 1/2W resistor (1206) IRC LRC-LRF1206LF-01-R020-F                         |
-| R17               |     1 | 30.1k I Q 1% resistor (0603)                                                          |
-| R18               |     1 | 10k I Q 1% resistor (0603)                                                            |
-| R19               |     1 | 140k I Q 1% resistor (0603)                                                           |
-| R20               |     1 | 20k I Q 1% resistor (0603)                                                            |
-| U1                |     1 | Multichemistry battery charger (20 TQFN-EP*) Maxim MAX17015BETP+                      |
-| -                 |     1 | Shunt                                                                                 |
-| -                 |     1 | PCB: MAX17015 EVALUATION KIT+                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 0.015 I Q 1%, 1/2W resistor (1206) IRC LRC-LRF1206LF-01-R015-F |
+| R2, R10, R22, R23 | 0 | Not installed, resistors (0603) R2 and R10 are open; R22 and R23 are short (PC trace) |
+| R3 | 1 | 1k I Q 1% resistor (0603) |
+| R4, R21 | 2 | 100k I Q 1% resistors (0603) |
+| R5 | 1 | 49.9k I Q 1% resistor (0603) |
+| R6 | 1 | 22.6k I Q 1% resistor (0603) |
+| R7 | 1 | 113k I Q 1% resistor (0603) |
+| R8 | 1 | 2M I Q 5% resistor (0603) |
+| R9 | 1 | 50k I potentiometer (single turn) Murata PVG3A503C01 |
+| R14 | 1 | 150k I Q 1% resistor (0603) |
+| R15 | 1 | 0 I resistor (0603) |
+| R16 | 1 | 0.02 I Q 1%, 1/2W resistor (1206) IRC LRC-LRF1206LF-01-R020-F |
+| R17 | 1 | 30.1k I Q 1% resistor (0603) |
+| R18 | 1 | 10k I Q 1% resistor (0603) |
+| R19 | 1 | 140k I Q 1% resistor (0603) |
+| R20 | 1 | 20k I Q 1% resistor (0603) |
+| U1 | 1 | Multichemistry battery charger (20 TQFN-EP*) Maxim MAX17015BETP+ |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX17015 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Diodes, Inc.                           | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| International Rectifier                | 310-322-3331 | www.irf.com                 |
-| IRC, Inc.                              | 361-992-7900 | www.irctt.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes, Inc. | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| International Rectifier | 310-322-3331 | www.irf.com |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Sumida Corp.                           | 847-545-6700 | www.sumida.com              |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX17015B when contacting these component suppliers.
 
@@ -161,12 +161,12 @@ The  MAX17015 EV kit is  a  fully  assembled  and  tested surface-mount  PCB.  F
 - 11)  Verify the following:
 - 12)  The EV kit is ready for additional testing.
 
-| PARAMETER      |   MEASURED OUTPUT (V) |
-|----------------|-----------------------|
-| BATT+ to BATT- |                   8.4 |
-| SYS_LOAD       |                    20 |
-| ISET           |                  1.23 |
-| ACOK           |                     0 |
+| PARAMETER | MEASURED OUTPUT (V) |
+| - | - |
+| BATT+ to BATT- | 8.4 |
+| SYS_LOAD | 20 |
+| ISET | 1.23 |
+| ACOK | 0 |
 
 <!-- image -->
 
@@ -258,10 +258,10 @@ The  IINP  output  pad  can  also  be  used  to  monitor  the battery-discharge 
 
 Table 1. Battery-Charger Control (JU1)
 
-| SHUNT POSITION   | EV KIT CHARGE MODE                                                 |
-|------------------|--------------------------------------------------------------------|
-| Not installed    | Charger enabled and charge current set by R9 or PWM signal at ISET |
-| Installed        | Charger disabled                                                   |
+| SHUNT POSITION | EV KIT CHARGE MODE |
+| - | - |
+| Not installed | Charger enabled and charge current set by R9 or PWM signal at ISET |
+| Installed | Charger disabled |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    5
 

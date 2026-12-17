@@ -5,14 +5,14 @@ The MAX9930 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 The MAX9930 EV kit comes with the MAX9930EUA+ i nstalled,  but  can  also  be  used  to  evaluate  the MAX9931/MAX9932 RF-detecting controllers and the MAX9933 RF detector. To evaluate the MAX9931, MAX9932, or MAX9933, request a MAX9931EUA+, a MAX9932EUA+, or a MAX9933EUA+ free sample with the MAX9930 EV kit.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                |
-|---------------|-------|--------------------------------------------------------------------------------------------|
-| C1            |     1 | 33pF ±5%, 50V C0G ceramic capacitor (0402) TDK C1005C0G1H330J Taiyo Yuden UMK105CG330JV    |
-| C2, C4        |     2 | 100pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005COG1H101J Taiyo Yuden UMK105CG101JW  |
-| C3            |     1 | 2200pF ±10%, 50V X7R ceramic capacitor (0402) TDK C1005X7R1H222K Taiyo Yuden UMK105BJ222KW |
-| C5, C7, C8    |     3 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K Taiyo Yuden LMK105BJ104KV |
-| C6            |     0 | Not installed, capacitor (0402)                                                            |
-| C9            |     1 | 22nF ±10%, 16V X7R ceramic capacitor (0402) TDK C1005X7R1C223K Taiyo Yuden EMK105BJ223KV   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 33pF ±5%, 50V C0G ceramic capacitor (0402) TDK C1005C0G1H330J Taiyo Yuden UMK105CG330JV |
+| C2, C4 | 2 | 100pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005COG1H101J Taiyo Yuden UMK105CG101JW |
+| C3 | 1 | 2200pF ±10%, 50V X7R ceramic capacitor (0402) TDK C1005X7R1H222K Taiyo Yuden UMK105BJ222KW |
+| C5, C7, C8 | 3 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K Taiyo Yuden LMK105BJ104KV |
+| C6 | 0 | Not installed, capacitor (0402) |
+| C9 | 1 | 22nF ±10%, 16V X7R ceramic capacitor (0402) TDK C1005X7R1C223K Taiyo Yuden EMK105BJ223KV |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -28,34 +28,34 @@ The MAX9930 EV kit comes with the MAX9930EUA+ i nstalled,  but  can  also  be  u
 
 ## Ordering Information
 
-| PART          | TEMP RANGE    | IC PACKAGE   |
-|---------------|---------------|--------------|
-| MAX9930EVKIT+ | 0°C to +70°C* | 8 µMAX ®     |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX9930EVKIT+ | 0°C to +70°C* | 8 µMAX ® |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                             |
-|---------------|-------|---------------------------------------------------------|
-| JU1, JU2      |     2 | 3-pin headers                                           |
-| JU3           |     1 | 2-pin header                                            |
-| R1            |     1 | 52.3 Ω ±1% resistor (0402)                              |
-| R2            |     1 | 0 Ω ±5% resistor (0402)                                 |
-| R3            |     0 | Not installed, resistor (0402)                          |
-| R4, R5, R8    |     3 | 10k Ω ±1% resistors (0402)                              |
-| R6            |     1 | 100 Ω ±1% resistor (0402)                               |
-| R7            |     1 | 14k Ω ±1% resistor (0402)                               |
-| RFIN          |     1 | SMA connector (PC edge mount)                           |
-| U1            |     1 | MAX9930EUA+ (8-pin µMAX)                                |
-| U2            |     1 | Maxim high-output drive op amp MAX4412EXK+ (5-pin SC70) |
-| -             |     3 | Shunts                                                  |
-| -             |     1 | PCB: MAX9930 Evaluation Kit+                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2 | 2 | 3-pin headers |
+| JU3 | 1 | 2-pin header |
+| R1 | 1 | 52.3 Ω ±1% resistor (0402) |
+| R2 | 1 | 0 Ω ±5% resistor (0402) |
+| R3 | 0 | Not installed, resistor (0402) |
+| R4, R5, R8 | 3 | 10k Ω ±1% resistors (0402) |
+| R6 | 1 | 100 Ω ±1% resistor (0402) |
+| R7 | 1 | 14k Ω ±1% resistor (0402) |
+| RFIN | 1 | SMA connector (PC edge mount) |
+| U1 | 1 | MAX9930EUA+ (8-pin µMAX) |
+| U2 | 1 | Maxim high-output drive op amp MAX4412EXK+ (5-pin SC70) |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX9930 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | WEBSITE               |
-|-------------|--------------|-----------------------|
-| Taiyo Yuden | 800-348-2496 | www.t-yuden.com       |
-| TDK Corp.   | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9930 when contacting these component suppliers.
 
@@ -103,11 +103,11 @@ Jumper JU1 controls the CMOS-compatible shutdown pin ( SHDN )  of  the  MAX9930,
 
 ## Table 1. Shutdown Selection
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                  |
-|----------|------------------|----------------------------------------------|
-| JU1      | 1-2*             | MAX9930 enabled                              |
-| JU1      | 2-3              | MAX9930 disabled                             |
-| JU1      | Not installed    | SHDN pin driven by an external signal source |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | MAX9930 enabled |
+| JU1 | 2-3 | MAX9930 disabled |
+| JU1 | Not installed | SHDN pin driven by an external signal source |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -121,13 +121,13 @@ Place a shunt on pins 2-3 of JU2 and install a shunt across JU3 to enable the qu
 
 ## Table 2. Quasi-Measurement Mode Selection
 
-| SHUNT POSITION   | SHUNT POSITION   | QUASI-MEASUREMENT MODE   |
-|------------------|------------------|--------------------------|
-| JU2              | JU3              | QUASI-MEASUREMENT MODE   |
-| 1-2              | X                | Disabled                 |
-| 2-3*             | Installed*       | Enabled                  |
-| X                | Not installed    | Disabled                 |
-| Not installed    | X                | Disabled                 |
+| SHUNT POSITION | SHUNT POSITION | QUASI-MEASUREMENT MODE |
+| - | - | - |
+| JU2 | JU3 | QUASI-MEASUREMENT MODE |
+| 1-2 | X | Disabled |
+| 2-3* | Installed* | Enabled |
+| X | Not installed | Disabled |
+| Not installed | X | Disabled |
 
 X = a 'don't care' position.
 

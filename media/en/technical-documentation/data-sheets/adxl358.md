@@ -48,40 +48,40 @@ Figure 1. Functional Block Diagram
 
 ## TABLE OF CONTENTS
 
-| Features................................................................   | 1   |
-|----------------------------------------------------------------------------|-----|
-| Applications...........................................................    | 1   |
-| General Description...............................................1        |     |
-| Functional Block Diagram......................................1            |     |
-| Specifications........................................................     | 3   |
-| Absolute Maximum Ratings...................................5               |     |
-| Thermal Resistance...........................................              | 5   |
-| ESD Caution.......................................................5        |     |
-| Pin Configuration and Function Descriptions........                        | 6   |
-| Typical Performance Characteristics.....................7                  |     |
-| Theory of Operation.............................................11         |     |
-| Applications Information......................................             | 12  |
-| Axes of Acceleration Sensitivity.......................                    | 12  |
-| Power Sequencing...........................................12              |     |
+| Features................................................................ | 1 |
+| - | - |
+| Applications........................................................... | 1 |
+| General Description...............................................1 |  |
+| Functional Block Diagram......................................1 |  |
+| Specifications........................................................ | 3 |
+| Absolute Maximum Ratings...................................5 |  |
+| Thermal Resistance........................................... | 5 |
+| ESD Caution.......................................................5 |  |
+| Pin Configuration and Function Descriptions........ | 6 |
+| Typical Performance Characteristics.....................7 |  |
+| Theory of Operation.............................................11 |  |
+| Applications Information...................................... | 12 |
+| Axes of Acceleration Sensitivity....................... | 12 |
+| Power Sequencing...........................................12 |  |
 
 ## REVISION HISTORY
 
 5/2023-Revision 0: Initial Version
 
-| Power Supply Description................................13                |    |
-|---------------------------------------------------------------------------|----|
-| V SUPPLY ............................................................     | 13 |
-| V 1P8ANA .............................................................13  |    |
-| V 1P8DIG .............................................................    | 13 |
-| V DDIO ................................................................13 |    |
-| Overrange Protection.......................................13             |    |
-| Self Test............................................................13   |    |
-| Filter.................................................................   | 13 |
-| Recommended Soldering Profile.........................14                  |    |
-| PCB Footprint Pattern.........................................            | 15 |
-| Outline Dimensions.............................................           | 16 |
-| Ordering Guide.................................................16         |    |
-| Evaluation Boards............................................16           |    |
+| Power Supply Description................................13 |  |
+| - | - |
+| V SUPPLY ............................................................ | 13 |
+| V 1P8ANA .............................................................13 |  |
+| V 1P8DIG ............................................................. | 13 |
+| V DDIO ................................................................13 |  |
+| Overrange Protection.......................................13 |  |
+| Self Test............................................................13 |  |
+| Filter................................................................. | 13 |
+| Recommended Soldering Profile.........................14 |  |
+| PCB Footprint Pattern......................................... | 15 |
+| Outline Dimensions............................................. | 16 |
+| Ordering Guide.................................................16 |  |
+| Evaluation Boards............................................16 |  |
 
 ## SPECIFICATIONS
 
@@ -89,58 +89,58 @@ TA = 25°C, V SUPPLY = 3.3 V, x-axis acceleration and y-axis acceleration = 0 g 
 
 Table 1. Specifications
 
-| Parameter                                                 | Test Conditions/Comments                                             | Min      | Typ               | Max   | Unit              |
-|-----------------------------------------------------------|----------------------------------------------------------------------|----------|-------------------|-------|-------------------|
-| SENSOR INPUT                                              | Each axis                                                            |          |                   |       |                   |
-| Output Full-Scale Range (FSR)                             | ADXL358B supports two ranges ADXL358C supports two ranges            |          | ±10, ±20 ±10, ±40 |       | g g               |
-| Nonlinearity                                              | ±10 g                                                                |          | 0.1               |       | %FSR              |
-|                                                           | ±40 g                                                                |          | 1.3               |       | %FSR %            |
-| Cross Axis Sensitivity                                    |                                                                      |          | 1                 |       |                   |
-| SENSITIVITY                                               | Ratiometric to V 1P8ANA                                              |          |                   |       |                   |
-| Sensitivity at X OUT , Y OUT , and Z OUT                  | ±10 g                                                                |          | 80                |       | mV/ g             |
-|                                                           | ±20 g                                                                |          | 40                |       | mV/ g             |
-|                                                           | ±40 g                                                                |          | 20                |       | mV/ g             |
-| Sensitivity Change due to Temperature                     | T A = -40°C to +125°C                                                |          | ±0.02             |       | %/°C              |
-| 0 g OFFSET                                                | Each axis, ±10 g                                                     |          |                   |       |                   |
-| 0 g Output for X OUT , Y OUT , and Z OUT                  | Referred to V 1P8ANA /2                                              |          | ±125              |       | m g               |
-| 0 g Offset vs. Temperature (X-Axis, Y-Axis, and Z-Axis) 1 | T A = -40°C to +125°C                                                |          | ±0.2              |       | m g /°C           |
-| Vibration Rectification Error (VRE) 2                     | Offset due to 7.5 g RMS vibration, ±10 g range, in a 1 g orientation |          | <0.1              |       | g                 |
-| NOISE                                                     |                                                                      |          |                   |       |                   |
-| Spectral Density 3                                        |                                                                      |          |                   |       |                   |
-| X-Axis, Y-Axis, and Z-Axis                                | ±10 g                                                                |          | 80                |       | µ g /√Hz µ g /√Hz |
-| BANDWIDTH                                                 | ±40 g -3 dB, overall transfer function 4                             |          | 110 2.4           |       | kHz               |
-| SELF TEST                                                 |                                                                      |          |                   |       |                   |
-| Output Change                                             |                                                                      |          |                   |       |                   |
-| X-Axis                                                    | ±10 g range 5                                                        | 0.05     | 0.2               | 0.40  | g                 |
-| Y-Axis                                                    |                                                                      | 0.05     | 0.28              | 0.40  | g                 |
-| Z-Axis                                                    |                                                                      | 1.0      | 1.7               | 2.20  | g                 |
-| POWER SUPPLY                                              |                                                                      |          |                   |       |                   |
-| Voltage Range                                             |                                                                      |          |                   |       |                   |
-| V SUPPLY 6                                                |                                                                      | 2.25     | 2.5               | 3.6   | V                 |
-| V DDIO                                                    |                                                                      | V 1P8DIG | 2.5               | 3.6   | V                 |
-| V 1P8ANA , V 1P8DIG                                       | Internal low dropout (LDO) regulator bypassed, V = 0 V               | 1.62     | 1.8               | 1.98  | V                 |
-| Current                                                   | SUPPLY                                                               |          |                   |       |                   |
-| Measurement Mode                                          |                                                                      |          |                   |       |                   |
-| V SUPPLY                                                  | LDO regulator enabled                                                |          | 150               |       | µA                |
-| V 1P8ANA                                                  | LDO regulator disabled                                               |          | 138               |       | µA                |
-| V 1P8DIG                                                  | LDO regulator disabled                                               |          | 10.5              |       | µA                |
-| Standby Mode                                              |                                                                      |          |                   |       |                   |
-| V SUPPLY                                                  | LDO regulator enabled                                                |          | 21                |       | µA                |
-| V 1P8ANA                                                  | LDO regulator disabled                                               |          | 7                 |       | µA                |
-| V 1P8DIG                                                  | LDO regulator disabled                                               |          | 9                 |       | µA                |
-| Turn On Time 7                                            | 10 g range                                                           |          | <10               |       | ms                |
-|                                                           | Power off to standby                                                 |          | <10               |       | ms                |
+| Parameter | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| SENSOR INPUT | Each axis |  |  |  |  |
+| Output Full-Scale Range (FSR) | ADXL358B supports two ranges ADXL358C supports two ranges |  | ±10, ±20 ±10, ±40 |  | g g |
+| Nonlinearity | ±10 g |  | 0.1 |  | %FSR |
+|  | ±40 g |  | 1.3 |  | %FSR % |
+| Cross Axis Sensitivity |  |  | 1 |  |  |
+| SENSITIVITY | Ratiometric to V 1P8ANA |  |  |  |  |
+| Sensitivity at X OUT , Y OUT , and Z OUT | ±10 g |  | 80 |  | mV/ g |
+|  | ±20 g |  | 40 |  | mV/ g |
+|  | ±40 g |  | 20 |  | mV/ g |
+| Sensitivity Change due to Temperature | T A = -40°C to +125°C |  | ±0.02 |  | %/°C |
+| 0 g OFFSET | Each axis, ±10 g |  |  |  |  |
+| 0 g Output for X OUT , Y OUT , and Z OUT | Referred to V 1P8ANA /2 |  | ±125 |  | m g |
+| 0 g Offset vs. Temperature (X-Axis, Y-Axis, and Z-Axis) 1 | T A = -40°C to +125°C |  | ±0.2 |  | m g /°C |
+| Vibration Rectification Error (VRE) 2 | Offset due to 7.5 g RMS vibration, ±10 g range, in a 1 g orientation |  | <0.1 |  | g |
+| NOISE |  |  |  |  |  |
+| Spectral Density 3 |  |  |  |  |  |
+| X-Axis, Y-Axis, and Z-Axis | ±10 g |  | 80 |  | µ g /√Hz µ g /√Hz |
+| BANDWIDTH | ±40 g -3 dB, overall transfer function 4 |  | 110 2.4 |  | kHz |
+| SELF TEST |  |  |  |  |  |
+| Output Change |  |  |  |  |  |
+| X-Axis | ±10 g range 5 | 0.05 | 0.2 | 0.40 | g |
+| Y-Axis |  | 0.05 | 0.28 | 0.40 | g |
+| Z-Axis |  | 1.0 | 1.7 | 2.20 | g |
+| POWER SUPPLY |  |  |  |  |  |
+| Voltage Range |  |  |  |  |  |
+| V SUPPLY 6 |  | 2.25 | 2.5 | 3.6 | V |
+| V DDIO |  | V 1P8DIG | 2.5 | 3.6 | V |
+| V 1P8ANA , V 1P8DIG | Internal low dropout (LDO) regulator bypassed, V = 0 V | 1.62 | 1.8 | 1.98 | V |
+| Current | SUPPLY |  |  |  |  |
+| Measurement Mode |  |  |  |  |  |
+| V SUPPLY | LDO regulator enabled |  | 150 |  | µA |
+| V 1P8ANA | LDO regulator disabled |  | 138 |  | µA |
+| V 1P8DIG | LDO regulator disabled |  | 10.5 |  | µA |
+| Standby Mode |  |  |  |  |  |
+| V SUPPLY | LDO regulator enabled |  | 21 |  | µA |
+| V 1P8ANA | LDO regulator disabled |  | 7 |  | µA |
+| V 1P8DIG | LDO regulator disabled |  | 9 |  | µA |
+| Turn On Time 7 | 10 g range |  | <10 |  | ms |
+|  | Power off to standby |  | <10 |  | ms |
 
 ## SPECIFICATIONS
 
 ## Table 1. Specifications (Continued)
 
-| Parameter                                       | Test Conditions/Comments                      | Min   | Typ     | Max             | Unit     |
-|-------------------------------------------------|-----------------------------------------------|-------|---------|-----------------|----------|
-| OUTPUT AMPLIFIER Swing Output Series Resistance | X OUT , Y OUT , Z OUT , and TEMP pins No load | 0.03  | 32      | V 1P8ANA - 0.03 | V kΩ     |
-| TEMPERATURE SENSOR Output at 25°C Scale Factor  |                                               |       | 967 3.0 |                 | mV mV/°C |
-| TEMPERATURE Operating Temperature Range         |                                               | -40   |         | +125            |          |
-|                                                 |                                               |       |         |                 | °C       |
+| Parameter | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| OUTPUT AMPLIFIER Swing Output Series Resistance | X OUT , Y OUT , Z OUT , and TEMP pins No load | 0.03 | 32 | V 1P8ANA - 0.03 | V kΩ |
+| TEMPERATURE SENSOR Output at 25°C Scale Factor |  |  | 967 3.0 |  | mV mV/°C |
+| TEMPERATURE Operating Temperature Range |  | -40 |  | +125 |  |
+|  |  |  |  |  | °C |
 
 <!-- image -->
 
@@ -148,19 +148,19 @@ Table 1. Specifications
 
 Table 2. Absolute Maximum Ratings
 
-| Parameter                                                   | Rating                                        |
-|-------------------------------------------------------------|-----------------------------------------------|
-| Acceleration (Any Axis, Half Sine Wave, 0.1 ms Pulse Width) |                                               |
-| Unpowered                                                   | 10,000 g                                      |
-| Powered                                                     | 10,000 g                                      |
-| Vibration                                                   | Per MIL-STD-883 Method 2007, Test Condition C |
-| V SUPPLY and V DDIO                                         | 5.4 V                                         |
-| V 1P8ANA and V 1P8DIG Configured as Inputs                  | 1.98 V                                        |
-| Digital Inputs (RANGE, ST1, ST2, and STBY)                  | -0.3 V to V DDIO + 0.3 V                      |
-| Analog Outputs (X OUT , Y OUT , Z OUT , and TEMP)           | -0.3 V to V 1P8ANA + 0.3 V                    |
-| Temperature Range                                           |                                               |
-| Operating                                                   | -40°C to +125°C                               |
-| Storage                                                     | -55°C to +150°C                               |
+| Parameter | Rating |
+| - | - |
+| Acceleration (Any Axis, Half Sine Wave, 0.1 ms Pulse Width) |  |
+| Unpowered | 10,000 g |
+| Powered | 10,000 g |
+| Vibration | Per MIL-STD-883 Method 2007, Test Condition C |
+| V SUPPLY and V DDIO | 5.4 V |
+| V 1P8ANA and V 1P8DIG Configured as Inputs | 1.98 V |
+| Digital Inputs (RANGE, ST1, ST2, and STBY) | -0.3 V to V DDIO + 0.3 V |
+| Analog Outputs (X OUT , Y OUT , Z OUT , and TEMP) | -0.3 V to V 1P8ANA + 0.3 V |
+| Temperature Range |  |
+| Operating | -40°C to +125°C |
+| Storage | -55°C to +150°C |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -172,9 +172,9 @@ Thermal performance is directly linked to printed circuit board (PCB) design and
 
 Table 3. Thermal Resistance
 
-| Package Type 1   |   θ JA |   ψ JB | Unit   |
-|------------------|--------|--------|--------|
-| CC-14-2          |   79.1 |  41.76 | °C/W   |
+| Package Type 1 | θ JA | ψ JB | Unit |
+| - | - | - | - |
+| CC-14-2 | 79.1 | 41.76 | °C/W |
 
 ## ESD CAUTION
 
@@ -190,22 +190,22 @@ Figure 2. Pin Configuration
 
 Table 4. Pin Function Descriptions
 
-|   Pin No. | Mnemonic   | Description                                                                                                                                                                                                      |
-|-----------|------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|         1 | RANGE      | Range Selection Pin. Set the RANGE pin to ground to select the ±10 g range or set the RANGE pin to V DDIO to select the ±20 g or ±40 g range. The RANGE pin is model dependent (see the Ordering Guide section). |
-|         2 | ST1        | Self Test Pin 1. The ST1 pin enables self test mode. The ST1 pin must be forced low when not in self test mode.                                                                                                  |
-|         3 | ST2        | Self Test Pin 2. The ST2 pin activates electromechanical self test actuation. The ST2 pin must be forced low when not in self test mode.                                                                         |
-|         4 | TEMP       | Temperature Sensor Output.                                                                                                                                                                                       |
-|         5 | V DDIO     | Digital Interface Supply Voltage.                                                                                                                                                                                |
-|         6 | V SSIO     | Digital Ground.                                                                                                                                                                                                  |
-|         7 | STBY       | Standby or Measurement Mode Selection Pin. Set the STBY pin to ground to enter standby mode, or set the STBY pin to V DDIO to enter measurement mode.                                                            |
-|         8 | V 1P8DIG   | Digital Supply. The V 1P8DIG pin requires a decoupling capacitor. If V SUPPLY connects to V SS , supply the voltage to the V 1P8DIG pin externally.                                                              |
-|         9 | V SS       | Analog Ground.                                                                                                                                                                                                   |
-|        10 | V 1P8ANA   | Analog Supply. The V 1P8ANA pin requires a decoupling capacitor. If V SUPPLY connects to V SS , supply the voltage to the V 1P8ANA pin externally.                                                               |
-|        11 | V SUPPLY   | Supply Voltage. When V SUPPLY equals 2.25 V to 3.6 V, V SUPPLY enables the internal LDO regulator to generate V 1P8DIG and V 1P8ANA . For V SUPPLY = V SS , V 1P8DIG and V 1P8ANA are externally supplied.       |
-|        12 | X OUT      | X-Axis Output.                                                                                                                                                                                                   |
-|        13 | Y OUT      | Y-Axis Output.                                                                                                                                                                                                   |
-|        14 | Z OUT      | Z-Axis Output.                                                                                                                                                                                                   |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1 | RANGE | Range Selection Pin. Set the RANGE pin to ground to select the ±10 g range or set the RANGE pin to V DDIO to select the ±20 g or ±40 g range. The RANGE pin is model dependent (see the Ordering Guide section). |
+| 2 | ST1 | Self Test Pin 1. The ST1 pin enables self test mode. The ST1 pin must be forced low when not in self test mode. |
+| 3 | ST2 | Self Test Pin 2. The ST2 pin activates electromechanical self test actuation. The ST2 pin must be forced low when not in self test mode. |
+| 4 | TEMP | Temperature Sensor Output. |
+| 5 | V DDIO | Digital Interface Supply Voltage. |
+| 6 | V SSIO | Digital Ground. |
+| 7 | STBY | Standby or Measurement Mode Selection Pin. Set the STBY pin to ground to enter standby mode, or set the STBY pin to V DDIO to enter measurement mode. |
+| 8 | V 1P8DIG | Digital Supply. The V 1P8DIG pin requires a decoupling capacitor. If V SUPPLY connects to V SS , supply the voltage to the V 1P8DIG pin externally. |
+| 9 | V SS | Analog Ground. |
+| 10 | V 1P8ANA | Analog Supply. The V 1P8ANA pin requires a decoupling capacitor. If V SUPPLY connects to V SS , supply the voltage to the V 1P8ANA pin externally. |
+| 11 | V SUPPLY | Supply Voltage. When V SUPPLY equals 2.25 V to 3.6 V, V SUPPLY enables the internal LDO regulator to generate V 1P8DIG and V 1P8ANA . For V SUPPLY = V SS , V 1P8DIG and V 1P8ANA are externally supplied. |
+| 12 | X OUT | X-Axis Output. |
+| 13 | Y OUT | Y-Axis Output. |
+| 14 | Z OUT | Z-Axis Output. |
 
 ## TYPICAL PERFORMANCE CHARACTERISTICS
 
@@ -395,21 +395,21 @@ Figure 28. Recommended Soldering Profile
 
 Table 5. Recommended Soldering Profile
 
-|                                                                             | Condition         | Condition         |
-|-----------------------------------------------------------------------------|-------------------|-------------------|
-| Profile Feature                                                             | Sn63/Pb37         | Pb-Free           |
-| Average Ramp Rate from Liquid Temperature (T L ) to Peak Temperature (T P ) | 3°C/sec maximum   | 3°C/sec maximum   |
-| Preheat                                                                     |                   |                   |
-| Minimum Temperature (T SMIN )                                               | 100°C             | 150°C             |
-| Maximum Temperature (T SMAX )                                               | 150°C             | 200°C             |
-| Time from T SMIN to T SMAX (t S )                                           | 60 sec to 120 sec | 60 sec to 180 sec |
-| T SMAX to T L Ramp-Up Rate                                                  | 3°C/sec maximum   | 3°C/sec maximum   |
-| Liquid Temperature (T L )                                                   | 183°C             | 217°C             |
-| Time Maintained Above T L (t L )                                            | 60 sec to 150 sec | 60 sec to 150 sec |
-| Peak Temperature (T P )                                                     | +240°C + 0°C/-5°C | +260°C + 0°C/-5°C |
-| Time of Actual T P - 5°C (t P )                                             | 10 sec to 30 sec  | 20 sec to 40 sec  |
-| Ramp-Down Rate                                                              | 6°C/sec maximum   | 6°C/sec maximum   |
-| Time from 25°C to Peak Temperature (t 25°C TO PEAK )                        | 6 minutes maximum | 8 minutes maximum |
+|  | Condition | Condition |
+| - | - | - |
+| Profile Feature | Sn63/Pb37 | Pb-Free |
+| Average Ramp Rate from Liquid Temperature (T L ) to Peak Temperature (T P ) | 3°C/sec maximum | 3°C/sec maximum |
+| Preheat |  |  |
+| Minimum Temperature (T SMIN ) | 100°C | 150°C |
+| Maximum Temperature (T SMAX ) | 150°C | 200°C |
+| Time from T SMIN to T SMAX (t S ) | 60 sec to 120 sec | 60 sec to 180 sec |
+| T SMAX to T L Ramp-Up Rate | 3°C/sec maximum | 3°C/sec maximum |
+| Liquid Temperature (T L ) | 183°C | 217°C |
+| Time Maintained Above T L (t L ) | 60 sec to 150 sec | 60 sec to 150 sec |
+| Peak Temperature (T P ) | +240°C + 0°C/-5°C | +260°C + 0°C/-5°C |
+| Time of Actual T P - 5°C (t P ) | 10 sec to 30 sec | 20 sec to 40 sec |
+| Ramp-Down Rate | 6°C/sec maximum | 6°C/sec maximum |
+| Time from 25°C to Peak Temperature (t 25°C TO PEAK ) | 6 minutes maximum | 8 minutes maximum |
 
 ## PCB FOOTPRINT PATTERN
 
@@ -423,24 +423,24 @@ Figure 29. PCB Footprint Pattern and Dimensions in Millimeters
 
 ## ORDERING GUIDE
 
-| Model 1         | Temperature Range   | Package Description               | Packing Quantity   | Package Option   |
-|-----------------|---------------------|-----------------------------------|--------------------|------------------|
-| ADXL358BCCZ     | -40°C to +125°C     | 14-Terminal Land Grid Array [LGA] | Tray, 490          | CC-14-2          |
-| ADXL358BCCZ-RL  | -40°C to +125°C     | 14-Terminal Land Grid Array [LGA] | Reel, 4000         | CC-14-2          |
-| ADXL358BCCZ-RL7 | -40°C to +125°C     | 14-Terminal Land Grid Array [LGA] | Reel, 1000         | CC-14-2          |
-| ADXL358CCCZ     | -40°C to +125°C     | 14-Terminal Land Grid Array [LGA] | Tray, 490          | CC-14-2          |
-| ADXL358CCCZ-RL  | -40°C to +125°C     | 14-Terminal Land Grid Array [LGA] | Reel, 4000         | CC-14-2          |
-| ADXL358CCCZ-RL7 | -40°C to +125°C     | 14-Terminal Land Grid Array [LGA] | Reel, 1000         | CC-14-2          |
+| Model 1 | Temperature Range | Package Description | Packing Quantity | Package Option |
+| - | - | - | - | - |
+| ADXL358BCCZ | -40°C to +125°C | 14-Terminal Land Grid Array [LGA] | Tray, 490 | CC-14-2 |
+| ADXL358BCCZ-RL | -40°C to +125°C | 14-Terminal Land Grid Array [LGA] | Reel, 4000 | CC-14-2 |
+| ADXL358BCCZ-RL7 | -40°C to +125°C | 14-Terminal Land Grid Array [LGA] | Reel, 1000 | CC-14-2 |
+| ADXL358CCCZ | -40°C to +125°C | 14-Terminal Land Grid Array [LGA] | Tray, 490 | CC-14-2 |
+| ADXL358CCCZ-RL | -40°C to +125°C | 14-Terminal Land Grid Array [LGA] | Reel, 4000 | CC-14-2 |
+| ADXL358CCCZ-RL7 | -40°C to +125°C | 14-Terminal Land Grid Array [LGA] | Reel, 1000 | CC-14-2 |
 
 ## EVALUATION BOARDS
 
 ## Table 6. Evaluation Boards
 
-| Model 1        | Description               |
-|----------------|---------------------------|
+| Model 1 | Description |
+| - | - |
 | EVAL-ADXL358BZ | ADXL358B Evaluation Board |
 | EVAL-ADXL358CZ | ADXL358C Evaluation Board |
-| EVAL-ADXL358Z  | Evaluation Board          |
+| EVAL-ADXL358Z | Evaluation Board |
 
 <!-- image -->
 

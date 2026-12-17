@@ -74,11 +74,11 @@ The IC can pass high-speed USB differential (D+ and D-) signals up to 480Mbps, a
 
 ## Table 1. MAX20044F Enable (JU1)
 
-| SHUNT POSITION   | EN PIN                  | MAX20044F SWITCHES       |
-|------------------|-------------------------|--------------------------|
-| 1-2              | Connected to IN         | Disabled                 |
-| 2-3              | Connected to GND        | Enabled                  |
-| Not installed    | Connected to EN PCB pad | EN externally controlled |
+| SHUNT POSITION | EN PIN | MAX20044F SWITCHES |
+| - | - | - |
+| 1-2 | Connected to IN | Disabled |
+| 2-3 | Connected to GND | Enabled |
+| Not installed | Connected to EN PCB pad | EN externally controlled |
 
 ## Evaluates: MAX20042F/ MAX20043F/MAX20044F
 
@@ -104,46 +104,46 @@ PCB  pads  are  provided  on  the  EV  kit  for  an  optional common-mode choke 
 
 ## Table 2. MAX20044F IN Reference Voltage Selection (JU2)
 
-| SHUNT POSITION   | IN PIN                                   | EV KIT FUNCTION                   |
-|------------------|------------------------------------------|-----------------------------------|
-| 1-2              | Connected to the on-board 3.3V regulator | On-board reference provided by U2 |
-| 2-3              | Connected to the VIN PCB pad             | External 3V to 3.6V reference     |
+| SHUNT POSITION | IN PIN | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | Connected to the on-board 3.3V regulator | On-board reference provided by U2 |
+| 2-3 | Connected to the VIN PCB pad | External 3V to 3.6V reference |
 
 ## MAX20044F Evaluation Kit
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| C1            |     1 | 0.1μF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E104K          |
-| C2            |     0 | Not installed, ceramic capacitor                                            |
-| C3, C4        |     2 | 3.3μF ±10%, 16V X7R ceramic capacitors (0805) Murata GRM21BR71C335K         |
-| C5, C7        |     2 | 0.1μF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K         |
-| C6            |     1 | 10μF ±20%, 25V X7R ceramic capacitor (0805) Murata GRM219R61E106KA12D       |
-| C8            |     1 | 100μF ±20%, 6.3V X7S ceramic capacitor (1210) Murata GRM32EC80J107M         |
-| C9            |     1 | 10μF ±20%, 25V X7R ceramic capacitor (1210) TDK C3225X7R1E106M              |
-| C14, C15      |     2 | 6pF ±0.1pF, 50V C0G NP0 ceramic capacitors (0402) Murata GRM1555C1H6R0BZ01D |
-| C16, C17      |     2 | 2pF ±0.1pF, 50V C0G NP0 ceramic capacitors (0402) Murata GRM1555C1H2R0BZ01D |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1μF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E104K |
+| C2 | 0 | Not installed, ceramic capacitor |
+| C3, C4 | 2 | 3.3μF ±10%, 16V X7R ceramic capacitors (0805) Murata GRM21BR71C335K |
+| C5, C7 | 2 | 0.1μF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C6 | 1 | 10μF ±20%, 25V X7R ceramic capacitor (0805) Murata GRM219R61E106KA12D |
+| C8 | 1 | 100μF ±20%, 6.3V X7S ceramic capacitor (1210) Murata GRM32EC80J107M |
+| C9 | 1 | 10μF ±20%, 25V X7R ceramic capacitor (1210) TDK C3225X7R1E106M |
+| C14, C15 | 2 | 6pF ±0.1pF, 50V C0G NP0 ceramic capacitors (0402) Murata GRM1555C1H6R0BZ01D |
+| C16, C17 | 2 | 2pF ±0.1pF, 50V C0G NP0 ceramic capacitors (0402) Murata GRM1555C1H2R0BZ01D |
 
 Evaluates: MAX20042F/
 
 MAX20043F/MAX20044F
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                |
-|---------------|-------|------------------------------------------------------------|
-| D1            |     1 | 20V, 500mW zener diode (SOD123) Fairchild MMSZ5250B        |
-| GND1, GND2    |     2 | Black multipurpose test points Keystone 5011               |
-| HVBUS, BUS    |     2 | Red multipurpose test points Keystone 5010                 |
-| J1, J2        |     2 | USB type-A receptacles Assmann AU-Y1006-R                  |
-| JU1, JU2      |     2 | 3-pin headers, 2.54mm Sullins PEC36SAAN                    |
-| L1            |     1 | Optional common-mode choke                                 |
-| L4, L5        |     2 | 12nH inductors Murata LQW15AN12NJ00D                       |
-| L6, L7        |     2 | 4.7nH inductors Murata LQW15AN4N7D00D                      |
-| R1, R2        |     2 | 100kΩ ±5% resistors (0603)                                 |
-| U1            |     1 | USB automotive protector (16 QSOP) Maxim MAX20044FEGEEA/V+ |
-| U2            |     1 | 3.3V automotive regulator (8 SO-EP*) Maxim MAX15007AASA+   |
-| -             |     2 | Shunts Kycon SX1100-B                                      |
-| -             |     1 | PCB: MAX20044 EVALUATION KIT#                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | 20V, 500mW zener diode (SOD123) Fairchild MMSZ5250B |
+| GND1, GND2 | 2 | Black multipurpose test points Keystone 5011 |
+| HVBUS, BUS | 2 | Red multipurpose test points Keystone 5010 |
+| J1, J2 | 2 | USB type-A receptacles Assmann AU-Y1006-R |
+| JU1, JU2 | 2 | 3-pin headers, 2.54mm Sullins PEC36SAAN |
+| L1 | 1 | Optional common-mode choke |
+| L4, L5 | 2 | 12nH inductors Murata LQW15AN12NJ00D |
+| L6, L7 | 2 | 4.7nH inductors Murata LQW15AN4N7D00D |
+| R1, R2 | 2 | 100kΩ ±5% resistors (0603) |
+| U1 | 1 | USB automotive protector (16 QSOP) Maxim MAX20044FEGEEA/V+ |
+| U2 | 1 | 3.3V automotive regulator (8 SO-EP*) Maxim MAX15007AASA+ |
+| - | 2 | Shunts Kycon SX1100-B |
+| - | 1 | PCB: MAX20044 EVALUATION KIT# |
 
 /V denotes an automotive qualified part.
 
@@ -175,8 +175,8 @@ Figure 5. MAX20044F EV Kit PCB Layout-Layer 3
 
 # Denotes RoHS compliant.
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20044EVKIT# | EV Kit |
 
 Evaluates: MAX20042F/
@@ -189,11 +189,11 @@ Figure 6. MAX20044F EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                       | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 7/15            | Initial release                                                                                   | -               |
-|                 1 | 12/16           | Changed part numbers from MAX20042, MAX20043, and MAX20044 to MAX20042F, MAX20043F, and MAX20044F | 1-7             |
-|                 2 | 2/17            | Changed ordering part number in Ordering Information from MAX20044FEVKIT# to MAX20044EVKIT#       | 6               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/15 | Initial release | - |
+| 1 | 12/16 | Changed part numbers from MAX20042, MAX20043, and MAX20044 to MAX20042F, MAX20043F, and MAX20044F | 1-7 |
+| 2 | 2/17 | Changed ordering part number in Ordering Information from MAX20044FEVKIT# to MAX20044EVKIT# | 6 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

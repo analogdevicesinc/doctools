@@ -9,16 +9,16 @@ The MAX16802B EV kit features two different types of dimming controls using eith
 
 Warning: Under severe fault or failure conditions, this EV kit may dissipate large amounts of power, which could result in the mechanical ejection of a component or  of  component debris at high velocity. Operate this EV kit with care to avoid possible personal injury.
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                           |
-|----------------|-------|---------------------------------------------------------------------------------------|
-| C1, C2, C5, C6 |     4 | 4.7µF, 50V X7R ceramic capacitors Murata GRM32ER71H475KA88L                           |
-| C3, C4, C7     |     3 | 0.1µF, 50V X7R SMD ceramic capacitors Murata GRM188R71H104KA93D or TDK C1608X7R1H104K |
-| C8             |     1 | 470pF, 50V X7R ceramic capacitor Murata GRM188R71H471KA01D or TDK C1608X7R1H471K      |
-| C9             |     1 | 1nF, 50V X7R ceramic capacitor Murata GRM188R71H102KA01D or TDK C1608X7R1H102K        |
-| D1             |     1 | 22V, 1.5W zener diode Vishay SMZG3797B                                                |
-| D2             |     1 | 60V, 1A Schottky diode Central Semiconductor CMSH1-60M or Diodes Inc. B160            |
-| D3             |     1 | 20V, small-signal Schottky diode Vishay SD103CWS or Diodes Inc. SD103CWS              |
-| J1, J2         |     2 | 0.1in, 2-pin hole headers (through hole)                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C5, C6 | 4 | 4.7µF, 50V X7R ceramic capacitors Murata GRM32ER71H475KA88L |
+| C3, C4, C7 | 3 | 0.1µF, 50V X7R SMD ceramic capacitors Murata GRM188R71H104KA93D or TDK C1608X7R1H104K |
+| C8 | 1 | 470pF, 50V X7R ceramic capacitor Murata GRM188R71H471KA01D or TDK C1608X7R1H471K |
+| C9 | 1 | 1nF, 50V X7R ceramic capacitor Murata GRM188R71H102KA01D or TDK C1608X7R1H102K |
+| D1 | 1 | 22V, 1.5W zener diode Vishay SMZG3797B |
+| D2 | 1 | 60V, 1A Schottky diode Central Semiconductor CMSH1-60M or Diodes Inc. B160 |
+| D3 | 1 | 20V, small-signal Schottky diode Vishay SD103CWS or Diodes Inc. SD103CWS |
+| J1, J2 | 2 | 0.1in, 2-pin hole headers (through hole) |
 
 ## Features
 
@@ -32,30 +32,30 @@ Warning: Under severe fault or failure conditions, this EV kit may dissipate lar
 
 ## Ordering Information
 
-| PART           | TEMP RANGE     | IC PACKAGE   |
-|----------------|----------------|--------------|
-| MAX16802BEVKIT | -40°C to +85°C | 8 µMAX ®     |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX16802BEVKIT | -40°C to +85°C | 8 µMAX ® |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
 ## Component List
 
-| DESIGNATION               |   QTY | DESCRIPTION                                            |
-|---------------------------|-------|--------------------------------------------------------|
-| L1                        |     1 | 4.7µH, 4.2A peak SMD inductor Coilcraft DO3308P-472ML  |
-| Q1                        |     1 | 60V, 3.2A n-channel MOSFET Vishay Si3458DV             |
-| R1                        |     1 | 392k Ω ±1%, 1/8W resistor (0603)                       |
-| R2                        |     1 | 11k Ω ±1%, 1/8W resistor (0603)                        |
-| R3                        |     1 | 499k Ω ±1%, 1/8W resistor (0603)                       |
-| R4                        |     1 | 73.2k Ω ±1%, 1/8W resistor (0603)                      |
-| R5, R7                    |     2 | 1k Ω ±1%, 1/8W resistors (0603)                        |
-| R6                        |     1 | 330 Ω ±1%, 1/4W resistor (1206)                        |
-| R8                        |     1 | 220 Ω ±1%, 1/8W resistor (0603)                        |
-| R9                        |     1 | 0.10 Ω ±1%, 1/2W resistor (1206) Susumu RL1632R-R100-F |
-| R10                       |     1 | 1 Ω ±5%, 1/8W resistor (0603)                          |
-| U1                        |     1 | MAX16802B (8-pin µMAX)                                 |
-| VIN, VLED, PWM_IN, LIN_IN |     4 | 0.1in, 2-pin male connectors (through hole)            |
-| -                         |     1 | MAX16802B PC board                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 4.7µH, 4.2A peak SMD inductor Coilcraft DO3308P-472ML |
+| Q1 | 1 | 60V, 3.2A n-channel MOSFET Vishay Si3458DV |
+| R1 | 1 | 392k Ω ±1%, 1/8W resistor (0603) |
+| R2 | 1 | 11k Ω ±1%, 1/8W resistor (0603) |
+| R3 | 1 | 499k Ω ±1%, 1/8W resistor (0603) |
+| R4 | 1 | 73.2k Ω ±1%, 1/8W resistor (0603) |
+| R5, R7 | 2 | 1k Ω ±1%, 1/8W resistors (0603) |
+| R6 | 1 | 330 Ω ±1%, 1/4W resistor (1206) |
+| R8 | 1 | 220 Ω ±1%, 1/8W resistor (0603) |
+| R9 | 1 | 0.10 Ω ±1%, 1/2W resistor (1206) Susumu RL1632R-R100-F |
+| R10 | 1 | 1 Ω ±5%, 1/8W resistor (0603) |
+| U1 | 1 | MAX16802B (8-pin µMAX) |
+| VIN, VLED, PWM_IN, LIN_IN | 4 | 0.1in, 2-pin male connectors (through hole) |
+| - | 1 | MAX16802B PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -94,15 +94,15 @@ where VUVLO is the desired UVLO threshold. To maintain threshold accuracy, keep 
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE               |
-|-----------------------|--------------|--------------|-----------------------|
-| Central Semiconductor | 631-435-1110 | 631-435-3388 | www.centralsemi.com   |
-| Coilcraft             | 847-639-6400 | 847-639-1469 | www.coilcraft.com     |
-| Diodes Inc.           | 805-446-4800 | 805-446-4850 | www.diodes.com        |
-| Murata                | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Susumu Co Ltd.        | 208-328-0307 | 208-328-0308 | www.susumu-usa.com    |
-| TDK                   | 847-390-4373 | 847-390-4428 | www.component.tdk.com |
-| Vishay                | 402-563-6866 | 402-563-6296 | www.vishay.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | 631-435-1110 | 631-435-3388 | www.centralsemi.com |
+| Coilcraft | 847-639-6400 | 847-639-1469 | www.coilcraft.com |
+| Diodes Inc. | 805-446-4800 | 805-446-4850 | www.diodes.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Susumu Co Ltd. | 208-328-0307 | 208-328-0308 | www.susumu-usa.com |
+| TDK | 847-390-4373 | 847-390-4428 | www.component.tdk.com |
+| Vishay | 402-563-6866 | 402-563-6296 | www.vishay.com |
 
 Note: Indicate you are using the MAX16802B when contacting these manufacturers.
 

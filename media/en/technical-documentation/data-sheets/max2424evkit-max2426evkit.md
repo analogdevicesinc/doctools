@@ -19,49 +19,49 @@ Switches are provided to control power-management features.
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART          | TEMP. RANGE    | IC PACKAGE   |
-|---------------|----------------|--------------|
-| MAX2424 EVKIT | -40°C to +85°C | 28 SSOP      |
-| MAX2426 EVKIT | -40°C to +85°C | 28 SSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2424 EVKIT | -40°C to +85°C | 28 SSOP |
+| MAX2426 EVKIT | -40°C to +85°C | 28 SSOP |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION                                               |   QTY | DESCRIPTION                                                                   |
-|-----------------------------------------------------------|-------|-------------------------------------------------------------------------------|
-| C1, C4, C5, C7, C9, C10, C12, C15, C19, C22-C24, C28, C32 |    14 | 47pF ceramic capacitors                                                       |
-| C2, C3                                                    |     2 | 3.3pF ceramic capacitors (0603) (MAX2424)                                     |
-| C2, C3                                                    |     2 | 8.0pF ceramic capacitors (0603) (MAX2426)                                     |
-| C6, C14                                                   |     2 | 0.1µF ceramic capacitors                                                      |
-| C8, C11, C13, C29, C30, C31                               |     6 | 0.01µF ceramic capacitors                                                     |
-| C16                                                       |     1 | 1000pF ceramic capacitor                                                      |
-| C17, C18                                                  |     2 | 10µF, ±10%, 10V tantalum capacitors AVX TAJB106K010 or Sprague 2930106X90010B |
-| C26                                                       |     1 | 2.0pF ceramic capacitor (0603) (MAX2424)                                      |
-| C26                                                       |     1 | MAX2426 4.0pF ceramic capacitor (0603) (MAX2426)                              |
-| C27, C33                                                  |     0 | Not installed                                                                 |
-| D1                                                        |     1 | Dual-varactor diode Alpha SMV1299-004                                         |
-| L1                                                        |     7 | 22nH inductor Coilcraft 0805CS-220XMBC                                        |
-| L2                                                        |     1 | 8.2nH inductor Coilcraft 0805CS-080XMBC                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4, C5, C7, C9, C10, C12, C15, C19, C22-C24, C28, C32 | 14 | 47pF ceramic capacitors |
+| C2, C3 | 2 | 3.3pF ceramic capacitors (0603) (MAX2424) |
+| C2, C3 | 2 | 8.0pF ceramic capacitors (0603) (MAX2426) |
+| C6, C14 | 2 | 0.1µF ceramic capacitors |
+| C8, C11, C13, C29, C30, C31 | 6 | 0.01µF ceramic capacitors |
+| C16 | 1 | 1000pF ceramic capacitor |
+| C17, C18 | 2 | 10µF, ±10%, 10V tantalum capacitors AVX TAJB106K010 or Sprague 2930106X90010B |
+| C26 | 1 | 2.0pF ceramic capacitor (0603) (MAX2424) |
+| C26 | 1 | MAX2426 4.0pF ceramic capacitor (0603) (MAX2426) |
+| C27, C33 | 0 | Not installed |
+| D1 | 1 | Dual-varactor diode Alpha SMV1299-004 |
+| L1 | 7 | 22nH inductor Coilcraft 0805CS-220XMBC |
+| L2 | 1 | 8.2nH inductor Coilcraft 0805CS-080XMBC |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                           |
-|---------------|-------|-------------------------------------------------------|
-| L3            |     1 | 6.8nH, 5% inductor (MAX2424) Coilcraft 0805HS-060TJBC |
-| L3            |     1 | 3.3nH, 5% inductor (MAX2426) Coilcraft 0805HS-030TJBC |
-| L4            |     1 | 100nH inductor Coilcraft 0805CS-101XKBC               |
-| L5, L7        |     0 | Not installed                                         |
-| L6            |     1 | 12nH inductor Coilcraft 0805CS-120XMBC                |
-| L8            |     1 | 18nH inductor Coilcraft 0805CS-180XMBC                |
-| L9            |     1 | 82nH inductor Coilcraft 0805CS-820XKBC                |
-| R2, R3        |     2 | 10k Ω potentiometers                                  |
-| R4, R5        |     2 | 1k Ω , 5% resistors                                   |
-| R6, R7        |     2 | 10 Ω , 5% resistors (0402) (MAX2424)                  |
-| R6, R7        |     2 | 20 Ω , 5% resistors (0402) (MAX2426)                  |
-| R8            |     1 | 47k Ω , 5% resistor                                   |
-| R9, R14-R17   |     5 | 10k Ω , 5% resistors                                  |
-| R11, R21      |     2 | Not installed                                         |
-| R10, R13      |     2 | 10k Ω , 5% resistors                                  |
-| R12           |     1 | 301 Ω , 1% resistor                                   |
-| R18, R20      |     2 | 49.9 Ω , 1% resistors                                 |
-| R19           |     1 | 0 Ω resistor                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L3 | 1 | 6.8nH, 5% inductor (MAX2424) Coilcraft 0805HS-060TJBC |
+| L3 | 1 | 3.3nH, 5% inductor (MAX2426) Coilcraft 0805HS-030TJBC |
+| L4 | 1 | 100nH inductor Coilcraft 0805CS-101XKBC |
+| L5, L7 | 0 | Not installed |
+| L6 | 1 | 12nH inductor Coilcraft 0805CS-120XMBC |
+| L8 | 1 | 18nH inductor Coilcraft 0805CS-180XMBC |
+| L9 | 1 | 82nH inductor Coilcraft 0805CS-820XKBC |
+| R2, R3 | 2 | 10k Ω potentiometers |
+| R4, R5 | 2 | 1k Ω , 5% resistors |
+| R6, R7 | 2 | 10 Ω , 5% resistors (0402) (MAX2424) |
+| R6, R7 | 2 | 20 Ω , 5% resistors (0402) (MAX2426) |
+| R8 | 1 | 47k Ω , 5% resistor |
+| R9, R14-R17 | 5 | 10k Ω , 5% resistors |
+| R11, R21 | 2 | Not installed |
+| R10, R13 | 2 | 10k Ω , 5% resistors |
+| R12 | 1 | 301 Ω , 1% resistor |
+| R18, R20 | 2 | 49.9 Ω , 1% resistors |
+| R19 | 1 | 0 Ω resistor |
 
 Component List continues on next page.
 
@@ -75,24 +75,24 @@ For free samples &amp; the latest literature: http://www.maxim-ic.com, or phone 
 
 ## \_\_\_\_\_\_\_Component List (continued)
 
-| DESIGNATION                                    |   QTY | DESCRIPTION                    |
-|------------------------------------------------|-------|--------------------------------|
-| JU2, JU4, JU7, JU8                             |     4 | Shunts                         |
-| LNAGAIN, VCOADJ                                |     2 | 1-pin headers                  |
-| JU2, JU4, JU7, JU8, GND, VEXT, BPSK, DGND      |     7 | 2-pin headers                  |
-| RXIN, RXOUT, TXOUT, TXIN, PREOUT, EXT LO INPUT |     6 | SMA connectors (PC edge mount) |
-| SW1                                            |     1 | 5-position dip switch          |
-| U1                                             |     1 | MAX2424EAI 28-pin SSOP         |
-| U1                                             |     1 | MAX2426EAI 28-pin SSOP         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU2, JU4, JU7, JU8 | 4 | Shunts |
+| LNAGAIN, VCOADJ | 2 | 1-pin headers |
+| JU2, JU4, JU7, JU8, GND, VEXT, BPSK, DGND | 7 | 2-pin headers |
+| RXIN, RXOUT, TXOUT, TXIN, PREOUT, EXT LO INPUT | 6 | SMA connectors (PC edge mount) |
+| SW1 | 1 | 5-position dip switch |
+| U1 | 1 | MAX2424EAI 28-pin SSOP |
+| U1 | 1 | MAX2426EAI 28-pin SSOP |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER*        | PHONE          | FAX            |
-|------------------|----------------|----------------|
+| SUPPLIER* | PHONE | FAX |
+| - | - | - |
 | Alpha Industries | (617) 935-5150 | (617) 933-2359 |
-| AVX              | (803) 946-0690 | (803) 626-3123 |
-| Coilcraft        | (847) 639-6400 | (847) 639-1469 |
-| Sprague          | (603) 224-1961 | (603) 224-1430 |
+| AVX | (803) 946-0690 | (803) 626-3123 |
+| Coilcraft | (847) 639-6400 | (847) 639-1469 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
 
@@ -166,12 +166,12 @@ The MAX2424/MAX2426 EV boards can serve as a guide for your board layout. Take c
 
 ## Table 1. PREOUT Function Control Switches
 
-| PREOUT FUNCTION    | SWITCH 'SW1' POSITIONS   | SWITCH 'SW1' POSITIONS   |
-|--------------------|--------------------------|--------------------------|
-|                    | DIV1                     | 64                       |
-| LO buffered output | Logic 1                  | Don't care               |
-| Prescaler, ÷64     | Logic 0                  | Logic 1                  |
-| Prescaler, ÷65     | Logic 0                  | Logic 0                  |
+| PREOUT FUNCTION | SWITCH 'SW1' POSITIONS | SWITCH 'SW1' POSITIONS |
+| - | - | - |
+|  | DIV1 | 64 |
+| LO buffered output | Logic 1 | Don't care |
+| Prescaler, ÷64 | Logic 0 | Logic 1 |
+| Prescaler, ÷65 | Logic 0 | Logic 0 |
 
 ## MAX2424/MAX2426 Evaluation Kits
 

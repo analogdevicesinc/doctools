@@ -94,13 +94,13 @@ Refer to the following steps to modify a DS9123:
 3. Replace with a male DB9 connector using the following pin to pad assignments. All other pins and pads are no connects.
 4. Reinsert circuit board and male DB9 connector into plastic housing.
 
-|   DB9 Connector Pin |   Circuit Board Pad |
-|---------------------|---------------------|
-|                   1 |                   1 |
-|                   3 |                   2 |
-|                   5 |                   5 |
-|                   6 |                   4 |
-|                   8 |                   7 |
+| DB9 Connector Pin | Circuit Board Pad |
+| - | - |
+| 1 | 1 |
+| 3 | 2 |
+| 5 | 5 |
+| 6 | 4 |
+| 8 | 7 |
 
 MEMORY DATA Figure 7
 

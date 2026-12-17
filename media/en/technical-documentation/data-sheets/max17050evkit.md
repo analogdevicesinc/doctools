@@ -7,16 +7,16 @@ The MAX17050 evaluation kit (EV kit) includes the USB adapter and cord. Windows 
 
 The  EV  kit  is  a  fully  assembled  and  tested  surfacemount  PCB  that  evaluates  the  MAX17050  advanced stand-alone fuel-gauge IC for single-cell lithium-ion (LI+) batteries in handheld and portable equipment.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------|
-| C1            |     1 | 0.01 F F Q 10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H103K                    |
-| C2, C3        |     2 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K TDK C1005X7R1C104K |
-| D1, D2, D3    |     3 | 5.6V zener diodes (SOD323) ON Semi MM3Z5V6ST1G                                            |
-| D4            |     1 | Red LED (0603)                                                                            |
-| J1            |     1 | RJ11 6p6c right-angle, through-hole jack                                                  |
-| JU1, JU4      |     2 | 2-pin headers                                                                             |
-| JU2, JU3      |     0 | Not installed, 3-pin headers (PC short pins 1-2)                                          |
-| R1            |     1 | 10k I Q 1% NTC resistor (0402) Murata NCP15XH103F03 TDK NTCG103JF103FT1                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.01 F F Q 10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H103K |
+| C2, C3 | 2 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K TDK C1005X7R1C104K |
+| D1, D2, D3 | 3 | 5.6V zener diodes (SOD323) ON Semi MM3Z5V6ST1G |
+| D4 | 1 | Red LED (0603) |
+| J1 | 1 | RJ11 6p6c right-angle, through-hole jack |
+| JU1, JU4 | 2 | 2-pin headers |
+| JU2, JU3 | 0 | Not installed, 3-pin headers (PC short pins 1-2) |
+| R1 | 1 | 10k I Q 1% NTC resistor (0402) Murata NCP15XH103F03 TDK NTCG103JF103FT1 |
 
 ## MAX17050 Evaluation Kit Evaluates: MAX17050
 
@@ -33,26 +33,26 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| R3            |     1 | 1k I Q 5% resistor (0402)                                              |
-| R4            |     1 | 10k I Q 5% resistor (0402)                                             |
-| R5, R6, R7    |     3 | 150 I Q 5% resistors (0402)                                            |
-| R8            |     0 | Not installed, 10m I sense resistor (0805) Vishay-Dale WSL0805R0100FEA |
-| R9            |     0 | Not installed, resistors-short (PC trace) Vishay-Dale WSL0805R0100FEA  |
-| U1            |     1 | Li+ compact fuel gauge (9 WLP) Maxim MAX17050X+                        |
-| V1            |     0 | Not installed, varistor (0603)                                         |
-| -             |     2 | Shunts                                                                 |
-| -             |     1 | PCB: MAX17050 EVALUATION KIT                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R3 | 1 | 1k I Q 5% resistor (0402) |
+| R4 | 1 | 10k I Q 5% resistor (0402) |
+| R5, R6, R7 | 3 | 150 I Q 5% resistors (0402) |
+| R8 | 0 | Not installed, 10m I sense resistor (0805) Vishay-Dale WSL0805R0100FEA |
+| R9 | 0 | Not installed, resistors-short (PC trace) Vishay-Dale WSL0805R0100FEA |
+| U1 | 1 | Li+ compact fuel gauge (9 WLP) Maxim MAX17050X+ |
+| V1 | 0 | Not installed, varistor (0603) |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX17050 EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| ON Semiconductor                       | 602-244-6600 | www.onsemi.com              |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| ON Semiconductor | 602-244-6600 | www.onsemi.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -60,11 +60,11 @@ Indicate that you are using the MAX17050 when contacting these component supplie
 
 ## MAX17050 EV Kit Files
 
-| FILE          | DESCRIPTION                                |
-|---------------|--------------------------------------------|
-| SETUP.EXE     | Installs the EV kit files on your computer |
-| MAX17050k.EXE | Application program                        |
-| README.HTML   | Help file                                  |
+| FILE | DESCRIPTION |
+| - | - |
+| SETUP.EXE | Installs the EV kit files on your computer |
+| MAX17050k.EXE | Application program |
+| README.HTML | Help file |
 
 ## Quick Start
 
@@ -113,17 +113,17 @@ To  utilize  PC  trace  sense  resistor  R9,  follow  the  steps below:
 
 ## Table 1. Default Jumper Settings (JU1, JU4)
 
-| JUMPER   | SHUNT POSITION   |
-|----------|------------------|
-| JU1      | 1-2              |
-| JU4      | Pin 1 only       |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| JU1 | 1-2 |
+| JU4 | Pin 1 only |
 
 ## Table 2. Auxillary Voltage Input (JU1)
 
-| SHUNT POSITION   | AIN PIN                                                               | CELL TEMPERATURE MONITORING   |
-|------------------|-----------------------------------------------------------------------|-------------------------------|
-| 1-2*             | Connected to external thermal measurement network resistors R4 and R1 | Enabled                       |
-| Pin 1 only       | Pulled to THRM pin through R4                                         | Disabled                      |
+| SHUNT POSITION | AIN PIN | CELL TEMPERATURE MONITORING |
+| - | - | - |
+| 1-2* | Connected to external thermal measurement network resistors R4 and R1 | Enabled |
+| Pin 1 only | Pulled to THRM pin through R4 | Disabled |
 
 * Default position.
 
@@ -287,8 +287,8 @@ Figure 15. MAX17050 EV Kit Component Placement GuideSolder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17050EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -299,9 +299,9 @@ Figure 15. MAX17050 EV Kit Component Placement GuideSolder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/14            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/14 | Initial release | - |
 
 <!-- image -->
 

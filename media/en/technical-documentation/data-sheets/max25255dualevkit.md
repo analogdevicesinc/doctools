@@ -82,19 +82,19 @@ The EV kit comes installed with MAX25255DAFDA/VY+, which  provides  fixed  3.3V 
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER    | SHUNT POSITION   | FUNCTIONS                                              |
-|-----------|------------------|--------------------------------------------------------|
-| JU_EN1    | 1-2              | BUCK1 ENABLED                                          |
-| JU_EN2    | 1-2              | BUCK2 ENABLED                                          |
-| JU_SYNC   | 1-2              | SYNC is pulled to BIAS to enable FPWM mode             |
-| JU_EXTVCC | Installed        | EXTVCC is connected to VOUT                            |
-| JU_PGOOD1 | Installed        | PGOOD1 is pulled up to BIAS when VOUT is in regulation |
-| JU_PGOOD2 | Installed        | PGOOD2 is pulled up to BIAS when VOUT is in regulation |
+| JUMPER | SHUNT POSITION | FUNCTIONS |
+| - | - | - |
+| JU_EN1 | 1-2 | BUCK1 ENABLED |
+| JU_EN2 | 1-2 | BUCK2 ENABLED |
+| JU_SYNC | 1-2 | SYNC is pulled to BIAS to enable FPWM mode |
+| JU_EXTVCC | Installed | EXTVCC is connected to VOUT |
+| JU_PGOOD1 | Installed | PGOOD1 is pulled up to BIAS when VOUT is in regulation |
+| JU_PGOOD2 | Installed | PGOOD2 is pulled up to BIAS when VOUT is in regulation |
 
 ## Ordering Information
 
-| PART               | TYPE                        |
-|--------------------|-----------------------------|
+| PART | TYPE |
+| - | - |
 | MAX25255DUALEVKIT# | 3.3V/2MHz Dual Phase EV Kit |
 
 #Denotes RoHS compliance.
@@ -121,34 +121,34 @@ Analog  Devices  offers  additional  variations,  including the  ICs  that  oper
 
 ## MAX25255 Dual Phase EV Kit BOM-400kHz
 
-| REFERENCE                                               |   QTY | PART DESCRIPTION                                                     | MANUFACTURER/PART NUMBER             |
-|---------------------------------------------------------|-------|----------------------------------------------------------------------|--------------------------------------|
-| U1                                                      |     1 | Analog Devices Dual Buck Converters, F2CQFN23                        | Analog Devices , MAX25255DAFD A /VY+ |
-| C0-C2, C29, C32                                         |     5 | CAP; SMT (0402); 0.1UF; 10%; 50V; X7R; CERAMIC                       | TDK, CGA2B3X7R1H104K050BE            |
-| C3                                                      |     1 | CAP; SMT (CASE_D); 47UF; 20%; 50V; ALUMINUM-ELECTROLYTIC             | PANASONIC, EEE-FT1H470AP             |
-| C5, C8                                                  |     2 | CAP; SMT (0805); 4.7UF; 10%; 50V; X7R; CERAMIC                       | TDK, CGA4J1X7R1H475K125AE            |
-| C6, C7, C10, C15, C16, C21                              |     6 | CAP; SMT (0603); 0.1UF; 10%; 50V; X7R; CERAMIC                       | TDK, CGA3E2X7R1H104K080AA            |
-| C11, C13, C14, C17-C19                                  |     6 | CAP; SMT (1210); 47UF; 10%; 10V; X7R; CERAMIC                        | AVX, 1210ZC476KAT2A                  |
-| C12                                                     |     1 | CAP; SMT (0603); 1UF; 20%; 50V; X7R; CERAMIC                         | TAIYO YUDEN, UMK107AB7105MA          |
-| C24                                                     |     1 | CAP; SMT (0603); 4.7UF; 10%; 6.3V; X7R; CERAMIC                      | TAIYO YUDEN, JMK107BB7475KA          |
-| C25                                                     |     1 | CAP; SMT (0603); 2.2UF; 20%; 6.3V; X7R; CERAMIC                      | TDK, CGA3E1X7R0J225M080AC            |
-| C26, C27                                                |     2 | CAP; SMT (0402); 0.1UF; 20%; 50V; X7R; CERAMIC                       | TDK, CGA2B3X7R1H104M050BB            |
-| C34, C35                                                |     2 | CAP; SMT (1210); 10UF; 10%; 50V; X7S; CERAMIC                        | TDK, CGA6P3X7S1H106K250AB            |
-| C4, C9                                                  |     0 | CAP; SMT (0805); 4.7UF; 10%; 50V; X7R; CERAMIC ; DNI                 | TDK, CGA4J1X7R1H475K125AE            |
-| C23                                                     |     0 | CAP; SMT (0603); 4.7UF; 10%; 16V; X7R; CERAMIC,DNI                   | MURATA, GRM188Z71C475KE21            |
-| L0                                                      |     1 | INDUCTOR; SMT (1812); FERRITE-BEAD; 100; TOL=+/-25%; 8A              | WURTH ELECTRONICS INC, 74279226101   |
-| L1                                                      |     1 | INDUCTOR; SMT; SHIELDED; 0.22UH; 30%; 9.5A                           | WURTH ELECTRONICS INC, 744373000000  |
-| L2, L3                                                  |     2 | INDUCTOR; SMT; COMPOSITE; 2.2UH; 20%; 18.1A                          | COILCRAFT, XEL6060-222ME             |
-| R2, R3                                                  |     2 | RES; SMT (0402); 10K; 0.10%; +/-25PPM/DEGK; 0.0630W                  | VISHAY DALE, TNPW040210K0BE          |
-| R4, R5                                                  |     2 | RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W                          | VISHAY DALE, CRCW06030000Z0          |
-| R13                                                     |     1 | RES; SMT (0402); 100K; 1%; +/-100PPM/DEGC; 0.0630W                   | VISHAY, CRCW0402100KFK               |
-| R7                                                      |     0 | RES; SMT (0603)                                                      |                                      |
-| R8, R9                                                  |     0 | RES; SMT (0603)                                                      |                                      |
-| SU1                                                     |     1 | TEST POINT; SHUNT AND JUMPER; STR; TOTAL LENGTH=6.10MM; BLACK        | SAMTEC, SNT-100-BK-G                 |
-| JU_EN1, JU_EN2, JU_SYNC,JU_EXTVCC                       |     4 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS            | SULLINS, PEC03SAAN                   |
-| JU_PGOOD1, JU_PGOOD2                                    |     2 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS            | SULLINS, PEC02SAAN                   |
-| GND, GND1, VOUT, VSUP, VSUPF                            |     5 | JACK; BANANA; 0.203IN [5.2MM] DIA X 0.218IN [5.5MM] L; 0.203D/0.218L | KEYSTONE, 575-4                      |
-| BIAS, EN1, EN2, GND2- GND5, PGOOD1, PGOOD2, SYNC, VOUTS |    11 | TEST POINT; PIN DIA=0.125IN                                          | KEYSTONE, 5125                       |
+| REFERENCE | QTY | PART DESCRIPTION | MANUFACTURER/PART NUMBER |
+| - | - | - | - |
+| U1 | 1 | Analog Devices Dual Buck Converters, F2CQFN23 | Analog Devices , MAX25255DAFD A /VY+ |
+| C0-C2, C29, C32 | 5 | CAP; SMT (0402); 0.1UF; 10%; 50V; X7R; CERAMIC | TDK, CGA2B3X7R1H104K050BE |
+| C3 | 1 | CAP; SMT (CASE_D); 47UF; 20%; 50V; ALUMINUM-ELECTROLYTIC | PANASONIC, EEE-FT1H470AP |
+| C5, C8 | 2 | CAP; SMT (0805); 4.7UF; 10%; 50V; X7R; CERAMIC | TDK, CGA4J1X7R1H475K125AE |
+| C6, C7, C10, C15, C16, C21 | 6 | CAP; SMT (0603); 0.1UF; 10%; 50V; X7R; CERAMIC | TDK, CGA3E2X7R1H104K080AA |
+| C11, C13, C14, C17-C19 | 6 | CAP; SMT (1210); 47UF; 10%; 10V; X7R; CERAMIC | AVX, 1210ZC476KAT2A |
+| C12 | 1 | CAP; SMT (0603); 1UF; 20%; 50V; X7R; CERAMIC | TAIYO YUDEN, UMK107AB7105MA |
+| C24 | 1 | CAP; SMT (0603); 4.7UF; 10%; 6.3V; X7R; CERAMIC | TAIYO YUDEN, JMK107BB7475KA |
+| C25 | 1 | CAP; SMT (0603); 2.2UF; 20%; 6.3V; X7R; CERAMIC | TDK, CGA3E1X7R0J225M080AC |
+| C26, C27 | 2 | CAP; SMT (0402); 0.1UF; 20%; 50V; X7R; CERAMIC | TDK, CGA2B3X7R1H104M050BB |
+| C34, C35 | 2 | CAP; SMT (1210); 10UF; 10%; 50V; X7S; CERAMIC | TDK, CGA6P3X7S1H106K250AB |
+| C4, C9 | 0 | CAP; SMT (0805); 4.7UF; 10%; 50V; X7R; CERAMIC ; DNI | TDK, CGA4J1X7R1H475K125AE |
+| C23 | 0 | CAP; SMT (0603); 4.7UF; 10%; 16V; X7R; CERAMIC,DNI | MURATA, GRM188Z71C475KE21 |
+| L0 | 1 | INDUCTOR; SMT (1812); FERRITE-BEAD; 100; TOL=+/-25%; 8A | WURTH ELECTRONICS INC, 74279226101 |
+| L1 | 1 | INDUCTOR; SMT; SHIELDED; 0.22UH; 30%; 9.5A | WURTH ELECTRONICS INC, 744373000000 |
+| L2, L3 | 2 | INDUCTOR; SMT; COMPOSITE; 2.2UH; 20%; 18.1A | COILCRAFT, XEL6060-222ME |
+| R2, R3 | 2 | RES; SMT (0402); 10K; 0.10%; +/-25PPM/DEGK; 0.0630W | VISHAY DALE, TNPW040210K0BE |
+| R4, R5 | 2 | RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W | VISHAY DALE, CRCW06030000Z0 |
+| R13 | 1 | RES; SMT (0402); 100K; 1%; +/-100PPM/DEGC; 0.0630W | VISHAY, CRCW0402100KFK |
+| R7 | 0 | RES; SMT (0603) |  |
+| R8, R9 | 0 | RES; SMT (0603) |  |
+| SU1 | 1 | TEST POINT; SHUNT AND JUMPER; STR; TOTAL LENGTH=6.10MM; BLACK | SAMTEC, SNT-100-BK-G |
+| JU_EN1, JU_EN2, JU_SYNC,JU_EXTVCC | 4 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS | SULLINS, PEC03SAAN |
+| JU_PGOOD1, JU_PGOOD2 | 2 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS | SULLINS, PEC02SAAN |
+| GND, GND1, VOUT, VSUP, VSUPF | 5 | JACK; BANANA; 0.203IN [5.2MM] DIA X 0.218IN [5.5MM] L; 0.203D/0.218L | KEYSTONE, 575-4 |
+| BIAS, EN1, EN2, GND2- GND5, PGOOD1, PGOOD2, SYNC, VOUTS | 11 | TEST POINT; PIN DIA=0.125IN | KEYSTONE, 5125 |
 
 Evaluates: MAX25254, MAX25255
 
@@ -160,34 +160,34 @@ Evaluates: MAX25254, MAX25255
 
 ## MAX25255 Dual Phase EV Kit BOM-2MHz
 
-| REFERENCE                                              |   QTY | PART DESCRIPTION                                                     | MANUFACTURER/PART NUMBER             |
-|--------------------------------------------------------|-------|----------------------------------------------------------------------|--------------------------------------|
-| U1                                                     |     1 | Analog Devices Dual Buck Converters, F2CQFN23                        | Analog Devices , MAX25255DAFD A /VY+ |
-| C0-C2, C29, C32                                        |     5 | CAP; SMT (0402); 0.1UF; 10%; 50V; X7R; CERAMIC                       | TDK, CGA2B3X7R1H104K050BE            |
-| C3                                                     |     1 | CAP; SMT (CASE_D); 47UF; 20%; 50V; ALUMINUM-ELECTROLYTIC             | PANASONIC, EEE-FT1H470AP             |
-| C5, C8                                                 |     2 | CAP; SMT (0805); 4.7UF; 10%; 50V; X7R; CERAMIC                       | TDK, CGA4J1X7R1H475K125AE            |
-| C6, C7, C10, C15, C16, C21                             |     6 | CAP; SMT (0603); 0.1UF; 10%; 50V; X7R; CERAMIC                       | TDK, CGA3E2X7R1H104K080AA            |
-| C11, C13, C14, C17-C19                                 |     6 | CAP; SMT (1210); 22UF; 20%; 16V; X7R; CERAMIC                        | TDK, CGA6P1X7R1C226M250AC            |
-| C12                                                    |     1 | CAP; SMT (0603); 1UF; 20%; 50V; X7R; CERAMIC                         | TAIYO YUDEN, UMK107AB7105MA          |
-| C24                                                    |     1 | CAP; SMT (0603); 4.7UF; 10%; 6.3V; X7R; CERAMIC                      | TAIYO YUDEN, JMK107BB7475KA          |
-| C25                                                    |     1 | CAP; SMT (0603); 2.2UF; 20%; 6.3V; X7R; CERAMIC                      | TDK, CGA3E1X7R0J225M080AC            |
-| C26, C27                                               |     2 | CAP; SMT (0402); 0.1UF; 20%; 50V; X7R; CERAMIC                       | TDK, CGA2B3X7R1H104M050BB            |
-| C34, C35                                               |     2 | CAP; SMT (1210); 10UF; 10%; 50V; X7S; CERAMIC                        | TDK, CGA6P3X7S1H106K250AB            |
-| C4, C9                                                 |     0 | CAP; SMT (0805); 4.7UF; 10%; 50V; X7R; CERAMIC ; DNI                 | TDK, CGA4J1X7R1H475K125AE            |
-| C23                                                    |     0 | CAP; SMT (0603); 4.7UF; 10%; 16V; X7R; CERAMIC,DNI                   | MURATA, GRM188Z71C475KE21            |
-| L0                                                     |     1 | INDUCTOR; SMT (1812); FERRITE-BEAD; 100; TOL=+/-25%; 8A              | WURTH ELECTRONICS INC, 74279226101   |
-| L1                                                     |     1 | INDUCTOR; SMT; SHIELDED; 0.22UH; 30%; 9.5A                           | WURTH ELECTRONICS INC, 744373000000  |
-| L2, L3                                                 |     2 | INDUCTOR; SMT; COMPOSITE;0.47UH; 20%; 22.3A                          | COILCRAFT, XEL6030-4171ME            |
-| R2, R3                                                 |     2 | RES; SMT (0402); 10K; 0.10%; +/-25PPM/DEGK; 0.0630W                  | VISHAY DALE, TNPW040210K0BE          |
-| R4, R5                                                 |     2 | RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W                          | VISHAY DALE, CRCW06030000Z0          |
-| R13                                                    |     1 | RES; SMT (0402); 100K; 1%; +/-100PPM/DEGC; 0.0630W                   | VISHAY, CRCW0402100KFK               |
-| R7                                                     |     0 | RES; SMT (0603)                                                      |                                      |
-| R8, R9                                                 |     0 | RES; SMT (0603)                                                      |                                      |
-| SU1                                                    |     1 | TEST POINT; SHUNT AND JUMPER; STR; TOTAL LENGTH=6.10MM; BLACK        | SAMTEC, SNT-100-BK-G                 |
-| JU_EN1, JU_EN2, JU_SYNC,JU_EXTVCC                      |     4 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS            | SULLINS, PEC03SAAN                   |
-| JU_PGOOD1, JU_PGOOD2                                   |     2 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS            | SULLINS, PEC02SAAN                   |
-| GND, GND1, VOUT, VSUP, VSUPF                           |     5 | JACK; BANANA; 0.203IN [5.2MM] DIA X 0.218IN [5.5MM] L; 0.203D/0.218L | KEYSTONE, 575-4                      |
-| BIAS, EN1, EN2, GND2-GND5, PGOOD1, PGOOD2, SYNC, VOUTS |    11 | TEST POINT; PIN DIA=0.125IN                                          | KEYSTONE, 5125                       |
+| REFERENCE | QTY | PART DESCRIPTION | MANUFACTURER/PART NUMBER |
+| - | - | - | - |
+| U1 | 1 | Analog Devices Dual Buck Converters, F2CQFN23 | Analog Devices , MAX25255DAFD A /VY+ |
+| C0-C2, C29, C32 | 5 | CAP; SMT (0402); 0.1UF; 10%; 50V; X7R; CERAMIC | TDK, CGA2B3X7R1H104K050BE |
+| C3 | 1 | CAP; SMT (CASE_D); 47UF; 20%; 50V; ALUMINUM-ELECTROLYTIC | PANASONIC, EEE-FT1H470AP |
+| C5, C8 | 2 | CAP; SMT (0805); 4.7UF; 10%; 50V; X7R; CERAMIC | TDK, CGA4J1X7R1H475K125AE |
+| C6, C7, C10, C15, C16, C21 | 6 | CAP; SMT (0603); 0.1UF; 10%; 50V; X7R; CERAMIC | TDK, CGA3E2X7R1H104K080AA |
+| C11, C13, C14, C17-C19 | 6 | CAP; SMT (1210); 22UF; 20%; 16V; X7R; CERAMIC | TDK, CGA6P1X7R1C226M250AC |
+| C12 | 1 | CAP; SMT (0603); 1UF; 20%; 50V; X7R; CERAMIC | TAIYO YUDEN, UMK107AB7105MA |
+| C24 | 1 | CAP; SMT (0603); 4.7UF; 10%; 6.3V; X7R; CERAMIC | TAIYO YUDEN, JMK107BB7475KA |
+| C25 | 1 | CAP; SMT (0603); 2.2UF; 20%; 6.3V; X7R; CERAMIC | TDK, CGA3E1X7R0J225M080AC |
+| C26, C27 | 2 | CAP; SMT (0402); 0.1UF; 20%; 50V; X7R; CERAMIC | TDK, CGA2B3X7R1H104M050BB |
+| C34, C35 | 2 | CAP; SMT (1210); 10UF; 10%; 50V; X7S; CERAMIC | TDK, CGA6P3X7S1H106K250AB |
+| C4, C9 | 0 | CAP; SMT (0805); 4.7UF; 10%; 50V; X7R; CERAMIC ; DNI | TDK, CGA4J1X7R1H475K125AE |
+| C23 | 0 | CAP; SMT (0603); 4.7UF; 10%; 16V; X7R; CERAMIC,DNI | MURATA, GRM188Z71C475KE21 |
+| L0 | 1 | INDUCTOR; SMT (1812); FERRITE-BEAD; 100; TOL=+/-25%; 8A | WURTH ELECTRONICS INC, 74279226101 |
+| L1 | 1 | INDUCTOR; SMT; SHIELDED; 0.22UH; 30%; 9.5A | WURTH ELECTRONICS INC, 744373000000 |
+| L2, L3 | 2 | INDUCTOR; SMT; COMPOSITE;0.47UH; 20%; 22.3A | COILCRAFT, XEL6030-4171ME |
+| R2, R3 | 2 | RES; SMT (0402); 10K; 0.10%; +/-25PPM/DEGK; 0.0630W | VISHAY DALE, TNPW040210K0BE |
+| R4, R5 | 2 | RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W | VISHAY DALE, CRCW06030000Z0 |
+| R13 | 1 | RES; SMT (0402); 100K; 1%; +/-100PPM/DEGC; 0.0630W | VISHAY, CRCW0402100KFK |
+| R7 | 0 | RES; SMT (0603) |  |
+| R8, R9 | 0 | RES; SMT (0603) |  |
+| SU1 | 1 | TEST POINT; SHUNT AND JUMPER; STR; TOTAL LENGTH=6.10MM; BLACK | SAMTEC, SNT-100-BK-G |
+| JU_EN1, JU_EN2, JU_SYNC,JU_EXTVCC | 4 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS | SULLINS, PEC03SAAN |
+| JU_PGOOD1, JU_PGOOD2 | 2 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS | SULLINS, PEC02SAAN |
+| GND, GND1, VOUT, VSUP, VSUPF | 5 | JACK; BANANA; 0.203IN [5.2MM] DIA X 0.218IN [5.5MM] L; 0.203D/0.218L | KEYSTONE, 575-4 |
+| BIAS, EN1, EN2, GND2-GND5, PGOOD1, PGOOD2, SYNC, VOUTS | 11 | TEST POINT; PIN DIA=0.125IN | KEYSTONE, 5125 |
 
 ## MAX25255 Dual Phase Evaluation Kit
 
@@ -247,10 +247,10 @@ MAX25255 Dual Phase EV Kit PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                    | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 7/21            | Initial release                                                                                | -               |
-|                 1 | 8/22            | Updated header, General Description , Detailed Description of Hardware , and Bill of Materials | All             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/21 | Initial release | - |
+| 1 | 8/22 | Updated header, General Description , Detailed Description of Hardware , and Bill of Materials | All |
 
 <!-- image -->
 

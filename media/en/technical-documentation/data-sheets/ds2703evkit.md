@@ -69,8 +69,8 @@ The evaluation board circuit is  designed  to  provide  the  DS2703  with  a  st
 
 ## ORDERING INFORMATION
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | DS2703EVKIT+ | EV Kit |
 
 Windows XP is a registered trademark of Microsoft Corp. 1-Wire is a registered trademark of Maxim Integrated Products, Inc.
@@ -169,10 +169,10 @@ Note: The user must provide a 15 Volt Programming voltage to the VPP pad of the 
 
 <!-- image -->
 
-| ROMID   | ROMID   | ROMID   |   ROMID |
-|---------|---------|---------|---------|
-| 26      | D4      | EC      |      34 |
-| C6      | 00      | 00      |      10 |
+| ROMID | ROMID | ROMID | ROMID |
+| - | - | - | - |
+| 26 | D4 | EC | 34 |
+| C6 | 00 | 00 | 10 |
 
 The ROM ID code is unique for each DS2703 device and cannot be changed by the User.  The user can load the ROM ID of the device into the ROM ID text boxes by using the Read ROM or Search ROM functions described in the 1 Wire Commands section.
 
@@ -188,13 +188,13 @@ The user can left-click on the Randomize Challenge button to load a random chall
 
 <!-- image -->
 
-|    | MAC   | MAC   | MAC   | MAC   |
-|----|-------|-------|-------|-------|
-| A  | D4    | 20    | 12    | 1E    |
-| B  | 03    | 61    | 87    | 74    |
-| C  | 80    | AB    | A2    | OD    |
-| D  | 3B    | 05    | F0    | 21    |
-| E  | F6    | BB    | 76    | 95    |
+|  | MAC | MAC | MAC | MAC |
+| - | - | - | - | - |
+| A | D4 | 20 | 12 | 1E |
+| B | 03 | 61 | 87 | 74 |
+| C | 80 | AB | A2 | OD |
+| D | 3B | 05 | F0 | 21 |
+| E | F6 | BB | 76 | 95 |
 
 The MAC is the 20 byte message digest that is the result of the SHA-1 encryption algorithm.  When the Secret has been loaded properly, the ROM ID has been read, and the Challenge has been written to the device, left-clicking on the Compute MAC or Compute MAC with ID button will perform the SHA-1 calculation, read back the results, and then display them in the MAC text boxes.
 
@@ -246,6 +246,6 @@ The final button in this section is the Soft POR button.  The user can left-clic
 
 ## REVISION HISTORY
 
-| REVISION DATE   | DESCRIPTION                                          | PAGES CHANGED   |
-|-----------------|------------------------------------------------------|-----------------|
-| 10/09           | Changed the part number from DS2703K to DS2703EVKIT. | All             |
+| REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - |
+| 10/09 | Changed the part number from DS2703K to DS2703EVKIT. | All |

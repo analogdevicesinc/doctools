@@ -5,18 +5,18 @@ The MAX8561 evaluation kit (EV kit) demonstrates the MAX8561/MAX8562s' up to 4MH
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE             |
-|--------------|------------------|------------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8561EVKIT | 0 ° C to +70 ° C | 8 Thin DFN (3mm x 3mm) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                    |
-|---------------|-------|------------------------------------------------------------------------------------------------|
-| C1, C4        |     2 | 4.7µF ±10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475K                              |
-| C2, C5        |     2 | 2.2µF ±10%, 6.3V X5R ceramic capacitors (0603) Taiyo Yuden JMK107BJ225KA or TDK C1608X5R0J225K |
-| C3            |     1 | 150pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H151JT or equivalent                  |
-| C6            |     1 | 100pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H101JT or equivalent                  |
-| JU1-JU4       |     4 | 3-pin headers                                                                                  |
-| L1            |     1 | 2.2µH inductor Murata LQH32CN2R2M51                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4 | 2 | 4.7µF ±10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475K |
+| C2, C5 | 2 | 2.2µF ±10%, 6.3V X5R ceramic capacitors (0603) Taiyo Yuden JMK107BJ225KA or TDK C1608X5R0J225K |
+| C3 | 1 | 150pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H151JT or equivalent |
+| C6 | 1 | 100pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H101JT or equivalent |
+| JU1-JU4 | 4 | 3-pin headers |
+| L1 | 1 | 2.2µH inductor Murata LQH32CN2R2M51 |
 
 <!-- image -->
 
@@ -34,27 +34,27 @@ The MAX8561 evaluation kit (EV kit) demonstrates the MAX8561/MAX8562s' up to 4MH
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                            |
-|---------------|-------|--------------------------------------------------------|
-| L2            |     1 | 1.0µH inductor (0806) Taiyo Yuden LB2016B1R0M          |
-| P1            |     1 | P-channel MOSFET (SC70) Vishay Si1417EDH (top mark BB) |
-| R1            |     1 | 150k Ω ±1% resistor (0603)                             |
-| R2            |     1 | 301k Ω ±1% resistor (0603)                             |
-| R3, R4, R5    |     3 | 100k Ω ±1% resistors (0603)                            |
-| U1            |     1 | MAX8561ETA (8-pin thin DFN 3mm x 3mm) top mark AHD     |
-| U2            |     1 | MAX8562ETA (8-pin thin DFN 3mm x 3mm) top mark AHE     |
-| U3            |     0 | Not installed                                          |
-| None          |     4 | Shunts                                                 |
-| None          |     1 | MAX8561/MAX8562 PC board                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L2 | 1 | 1.0µH inductor (0806) Taiyo Yuden LB2016B1R0M |
+| P1 | 1 | P-channel MOSFET (SC70) Vishay Si1417EDH (top mark BB) |
+| R1 | 1 | 150k Ω ±1% resistor (0603) |
+| R2 | 1 | 301k Ω ±1% resistor (0603) |
+| R3, R4, R5 | 3 | 100k Ω ±1% resistors (0603) |
+| U1 | 1 | MAX8561ETA (8-pin thin DFN 3mm x 3mm) top mark AHD |
+| U2 | 1 | MAX8562ETA (8-pin thin DFN 3mm x 3mm) top mark AHE |
+| U3 | 0 | Not installed |
+| None | 4 | Shunts |
+| None | 1 | MAX8561/MAX8562 PC board |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| Murata      | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Vishay      | 203-268-6261 | 203-452-5670 | www.vishay.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Vishay | 203-268-6261 | 203-452-5670 | www.vishay.com |
 
 Please indicate that you are using the MAX8561/MAX8562 when contacting these component suppliers.
 
@@ -116,30 +116,30 @@ where VFB = 0.6V and VOUT2 is the desired output voltage.
 
 Table 1. Jumpers JU1 and JU3 Functions ( SHDN )
 
-| JU1/JU3 SHUNT LOCATION   | SHDN PIN              | MAX8561/MAX8562 OUTPUT                                                                     |
-|--------------------------|-----------------------|--------------------------------------------------------------------------------------------|
-| Pins 1 and 2             | Connected to BATT_    | Output enabled                                                                             |
-| Pins 2 and 3             | Connected to GND      | Output disabled                                                                            |
-| None                     | Connected to SHDN pad | Output controlled by the user (user-supplied control signal must be connected to SHDN pad) |
+| JU1/JU3 SHUNT LOCATION | SHDN PIN | MAX8561/MAX8562 OUTPUT |
+| - | - | - |
+| Pins 1 and 2 | Connected to BATT_ | Output enabled |
+| Pins 2 and 3 | Connected to GND | Output disabled |
+| None | Connected to SHDN pad | Output controlled by the user (user-supplied control signal must be connected to SHDN pad) |
 
 Table 2. Jumpers JU2 and JU4 Functions (ODI1/ODI2)
 
-| JU2/JU4 SHUNT LOCATION   | ODI1/ODI2 PIN              | MAX8561 OUTPUT                                                                              | MAX8562 OUTPUT                                                                              |
-|--------------------------|----------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|
-| Pins 1 and 2             | Connected to VIN           | VOUT1 = 1.8V                                                                                | VOUT2 = BATT2                                                                               |
-| Pins 2 and 3             | Connected to GND           | VOUT1 = 1.5V                                                                                | VOUT2 = 1.2V                                                                                |
-| None                     | Connected to ODI1/ODI2 pad | Output controlled by the user (user- supplied control signal must be connected to ODI1 pad) | Output controlled by the user (user- supplied control signal must be connected to ODI2 pad) |
+| JU2/JU4 SHUNT LOCATION | ODI1/ODI2 PIN | MAX8561 OUTPUT | MAX8562 OUTPUT |
+| - | - | - | - |
+| Pins 1 and 2 | Connected to VIN | VOUT1 = 1.8V | VOUT2 = BATT2 |
+| Pins 2 and 3 | Connected to GND | VOUT1 = 1.5V | VOUT2 = 1.2V |
+| None | Connected to ODI1/ODI2 pad | Output controlled by the user (user- supplied control signal must be connected to ODI1 pad) | Output controlled by the user (user- supplied control signal must be connected to ODI2 pad) |
 
 Table 3. Recommended R2 and R3 Values for Typical Dynamic Output Voltages
 
-| MAX8561 OUTPUTS   | MAX8561 OUTPUTS   |   R2 VALUE (k Ω ) |   R3 VALUE (k Ω ) |
-|-------------------|-------------------|-------------------|-------------------|
-| VOUT1 LOW (V)     | VOUT1 HIGH (V)    |                   |                   |
-| 0.9               | 1.3               |               226 |               301 |
-| 1.1               | 1.3               |               432 |               182 |
-| 0.9               | 1.5               |               150 |               301 |
-| 1.1               | 1.5               |               221 |               182 |
-| 1.2               | 1.5               |               301 |               150 |
+| MAX8561 OUTPUTS | MAX8561 OUTPUTS | R2 VALUE (k Ω ) | R3 VALUE (k Ω ) |
+| - | - | - | - |
+| VOUT1 LOW (V) | VOUT1 HIGH (V) |  |  |
+| 0.9 | 1.3 | 226 | 301 |
+| 1.1 | 1.3 | 432 | 182 |
+| 0.9 | 1.5 | 150 | 301 |
+| 1.1 | 1.5 | 221 | 182 |
+| 1.2 | 1.5 | 301 | 150 |
 
 Note:
 

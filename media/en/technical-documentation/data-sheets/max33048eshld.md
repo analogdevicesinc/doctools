@@ -48,29 +48,29 @@ Evaluates: MAX33048E
 
 Table 1. Jumper Settings
 
-| JUMPER        | SHUNT POSITION   | DESCRIPTION                                |
-|---------------|------------------|--------------------------------------------|
-| JU7           | 1-2              | TVS Diode (DNI) connected to port Y        |
-| JU7           | Open*            | TVS Diode (DNI) disconnected from port Y   |
-| JU9           | 1-2              | TVS Diode (DNI) connected to port Z        |
-| JU9           | Open*            | TVS Diode (DNI) disconnected from port Z   |
-| JU10          | 1-2*             | Connects VCC pin of U1 to supply rail      |
-| JU10          | Open             | Disconnects VCC pin of U1 from supply rail |
-| JU11 and JU12 | 1-2*             | Connects 120Ω between Y and Z              |
-| JU11 and JU12 | 2-3              | Connects 54Ω between Y and Z               |
-| JU11 and JU12 | Open             | No load is connected between Y and Z       |
-| JU14          | 1                | Driver output Y                            |
-| JU14          | 2                | Driver output Z                            |
-| JU15          | 1                | Receiver input A                           |
-| JU15          | 2                | Receiver input B                           |
-| JU16          | 1-2              | TVS Diode (DNI) connected to port A        |
-| JU16          | Open*            | TVS Diode (DNI) disconnected from port A   |
-| JU17          | 1-2              | TVS Diode (DNI) connected to port B        |
-| JU17          | Open*            | TVS Diode (DNI) disconnected from port B   |
-| J5            | 1-2              | VCC connects to onboard 3.3V               |
-| J5            | 1-3*             | VCC connects to VCC_EXT                    |
-| J5            | 1-4              | VCC connects to onboard 5.0V               |
-| J5            | Open             | No supply to U1                            |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU7 | 1-2 | TVS Diode (DNI) connected to port Y |
+| JU7 | Open* | TVS Diode (DNI) disconnected from port Y |
+| JU9 | 1-2 | TVS Diode (DNI) connected to port Z |
+| JU9 | Open* | TVS Diode (DNI) disconnected from port Z |
+| JU10 | 1-2* | Connects VCC pin of U1 to supply rail |
+| JU10 | Open | Disconnects VCC pin of U1 from supply rail |
+| JU11 and JU12 | 1-2* | Connects 120Ω between Y and Z |
+| JU11 and JU12 | 2-3 | Connects 54Ω between Y and Z |
+| JU11 and JU12 | Open | No load is connected between Y and Z |
+| JU14 | 1 | Driver output Y |
+| JU14 | 2 | Driver output Z |
+| JU15 | 1 | Receiver input A |
+| JU15 | 2 | Receiver input B |
+| JU16 | 1-2 | TVS Diode (DNI) connected to port A |
+| JU16 | Open* | TVS Diode (DNI) disconnected from port A |
+| JU17 | 1-2 | TVS Diode (DNI) connected to port B |
+| JU17 | Open* | TVS Diode (DNI) disconnected from port B |
+| J5 | 1-2 | VCC connects to onboard 3.3V |
+| J5 | 1-3* | VCC connects to VCC_EXT |
+| J5 | 1-4 | VCC connects to onboard 5.0V |
+| J5 | Open | No supply to U1 |
 
 ## MAX33048E Shield Evaluation Kit
 
@@ -78,40 +78,40 @@ Evaluates: MAX33048E
 
 Table 2. DI and RO Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION        |
-|----------|------------------|--------------------|
-| JU8      | 1-2              | Connects DI to D0  |
-|          | 4-5              | Connects DI to D1  |
-|          | 7-8              | Connects DI to D2  |
-|          | 10-11            | Connects DI to D3  |
-|          | 13-14            | Connects DI to D4  |
-|          | 16-17            | Connects DI to D5  |
-|          | 19-20            | Connects DI to D6  |
-|          | 22-23            | Connects DI to D7  |
-|          | 25-26            | Connects DI to D8  |
-|          | 28-29            | Connects DI to D9  |
-|          | 31-32            | Connects DI to D10 |
-|          | 34-35            | Connects DI to D11 |
-|          | 37-38            | Connects DI to D12 |
-|          | 40-41            | Connects DI to D13 |
-|          | 43-44            | Connects DI to D14 |
-|          | 46-47            | Connects DI to D15 |
-|          | 2-3              | Connects RO to D0  |
-|          | 5-6              | Connects RO to D1  |
-|          | 8-9              | Connects RO to D2  |
-|          | 11-12            | Connects RO to D3  |
-|          | 14-15            | Connects RO to D4  |
-|          | 17-18            | Connects RO to D5  |
-|          | 20-21            | Connects RO to D6  |
-|          | 23-24            | Connects RO to D7  |
-|          | 26-27            | Connects RO to D8  |
-|          | 29-30            | Connects RO to D9  |
-|          | 32-33            | Connects RO to D10 |
-|          | 35-36            | Connects RO to D11 |
-|          | 38-39            | Connects RO to D12 |
-|          | 41-42            | Connects RO to D13 |
-|          | 44-45            | Connects RO to D14 |
-|          | 47-48            | Connects RO to D15 |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU8 | 1-2 | Connects DI to D0 |
+|  | 4-5 | Connects DI to D1 |
+|  | 7-8 | Connects DI to D2 |
+|  | 10-11 | Connects DI to D3 |
+|  | 13-14 | Connects DI to D4 |
+|  | 16-17 | Connects DI to D5 |
+|  | 19-20 | Connects DI to D6 |
+|  | 22-23 | Connects DI to D7 |
+|  | 25-26 | Connects DI to D8 |
+|  | 28-29 | Connects DI to D9 |
+|  | 31-32 | Connects DI to D10 |
+|  | 34-35 | Connects DI to D11 |
+|  | 37-38 | Connects DI to D12 |
+|  | 40-41 | Connects DI to D13 |
+|  | 43-44 | Connects DI to D14 |
+|  | 46-47 | Connects DI to D15 |
+|  | 2-3 | Connects RO to D0 |
+|  | 5-6 | Connects RO to D1 |
+|  | 8-9 | Connects RO to D2 |
+|  | 11-12 | Connects RO to D3 |
+|  | 14-15 | Connects RO to D4 |
+|  | 17-18 | Connects RO to D5 |
+|  | 20-21 | Connects RO to D6 |
+|  | 23-24 | Connects RO to D7 |
+|  | 26-27 | Connects RO to D8 |
+|  | 29-30 | Connects RO to D9 |
+|  | 32-33 | Connects RO to D10 |
+|  | 35-36 | Connects RO to D11 |
+|  | 38-39 | Connects RO to D12 |
+|  | 41-42 | Connects RO to D13 |
+|  | 44-45 | Connects RO to D14 |
+|  | 47-48 | Connects RO to D15 |
 
 ## MAX33048E Shield Evaluation Kit
 
@@ -143,8 +143,8 @@ PCB layout can affect the performance of the transceiver in conditions with a hi
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX33048ESHLD# | EV Kit |
 
 #Denotes RoHS-compliant.
@@ -155,26 +155,26 @@ Evaluates: MAX33048E
 
 ## MAX33048E Shield EV Kit Bill of Materials
 
-|   ITEM |   QTY | REF DES                    | MFG PART #         | MANUFACTURER              | VALUE          | DESCRIPTION                                                             |
-|--------|-------|----------------------------|--------------------|---------------------------|----------------|-------------------------------------------------------------------------|
-|      1 |     5 | A, B, DI, Y, Z             | 5127               | KEYSTONE                  | N/A            | TEST POINT; BLUE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;             |
-|      2 |     1 | C1                         | GRM155R60J106M E44 | MURATA                    | 10UF           | CAP; SMT (0402); 10UF; 20%; 6.3V; X5R; CERAMIC                          |
-|      3 |     3 | C2-C4                      | C0402C104J4RAC     | KEMET;MURATA              | 0.1UF          | CAP; SMT (0402); 0.1UF; 5%; 16V; X7R; CERAMIC                           |
-|      4 |     1 | C6                         | 08051A500FAT2A     | AVX                       | 50PF           | CAP; SMT (0805); 50PF; 1%; 100V; C0G; CERAMIC                           |
-|      5 |     4 | D1-D4                      | SM15T30CA          | ST MICROELECTRONICS       | 25.6V          | DIODE; TVS; SMC (DO- 214AB); VRM=25.6V; IPP=36A                         |
-|      6 |     1 | IOREF                      | 5125               | KEYSTONE                  | N/A            | TEST POINT; ; BROWN; NOT FOR COLD TEST                                  |
-|      7 |     2 | J1, J4                     | SSQ-108-24-G-S     | SAMTEC                    | SSQ-108-24-G-S | CONNECTOR; FEMALE; THROUGH HOLE;                                        |
-|      8 |     1 | J2                         | SSQ-106-24-G-S     | SAMTEC                    | SSQ-106-24-G-S | CONNECTOR; FEMALE; THROUGH HOLE;                                        |
-|      9 |     1 | J3                         | SSQ-110-24-G-S     | SAMTEC                    | SSQ-110-24-G-S | CONNECTOR; FEMALE; THROUGH HOLE                                         |
-|     10 |     1 | J5                         | PEC04SAAN          | SULLINS ELECTRONICS CORP. | PEC04SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS               |
-|     11 |     2 | JU4, JU15                  | OSTTA024163        | ON-SHORE TECHNOLOGY INC.  | OSTTA024163    | CONNECTOR; FEMALE; THROUGH HOLE;                                        |
-|     12 |     5 | JU7, JU9, JU10, JU16, JU17 | PCC02SAAN          | SULLINS                   | PCC02SAAN      | CONNECTOR; MALE; THROUGH HOLE;                                          |
-|     13 |     1 | JU8                        | TSW-116-07-T-T     | SAMTEC                    | TSW-116-07-T-T | CONNECTOR; MALE; THROUGH HOLE; 0.025IN SQ POST HEADER; STRAIGHT; 48PINS |
-|     14 |     2 | JU11, JU12                 | PEC03SAAN          | SULLINS                   | PEC03SAAN      | CONNECTOR; MALE; THROUGH HOLE                                           |
-|     15 |     2 | R7, R10                    | CRCW0805120RFK     | VISHAY DALE               | 120            | RES; SMT (0805); 120; 1%; +/-100PPM/DEGC; 0.1250W                       |
-|     16 |     2 | R8, R9                     | ERA-6AHD270        | PANASONIC                 | 27             | RES; SMT (0805); 27; 0.50%; +/-50PPM/DEGC; 0.1250W                      |
-|     17 |     1 | RO                         | 5012               | KEYSTONE                  | N/A            | TEST POINT; PIN DIA=0.125IN;                                            |
-|     18 |     8 | SU1, SU2, SU5, SU8- SU12   | 2SN-BK-G           | SAMTEC                    | 2SN-BK-G       | TEST POINT; JUMPER; STR                                                 |
+| ITEM | QTY | REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 | 5 | A, B, DI, Y, Z | 5127 | KEYSTONE | N/A | TEST POINT; BLUE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 2 | 1 | C1 | GRM155R60J106M E44 | MURATA | 10UF | CAP; SMT (0402); 10UF; 20%; 6.3V; X5R; CERAMIC |
+| 3 | 3 | C2-C4 | C0402C104J4RAC | KEMET;MURATA | 0.1UF | CAP; SMT (0402); 0.1UF; 5%; 16V; X7R; CERAMIC |
+| 4 | 1 | C6 | 08051A500FAT2A | AVX | 50PF | CAP; SMT (0805); 50PF; 1%; 100V; C0G; CERAMIC |
+| 5 | 4 | D1-D4 | SM15T30CA | ST MICROELECTRONICS | 25.6V | DIODE; TVS; SMC (DO- 214AB); VRM=25.6V; IPP=36A |
+| 6 | 1 | IOREF | 5125 | KEYSTONE | N/A | TEST POINT; ; BROWN; NOT FOR COLD TEST |
+| 7 | 2 | J1, J4 | SSQ-108-24-G-S | SAMTEC | SSQ-108-24-G-S | CONNECTOR; FEMALE; THROUGH HOLE; |
+| 8 | 1 | J2 | SSQ-106-24-G-S | SAMTEC | SSQ-106-24-G-S | CONNECTOR; FEMALE; THROUGH HOLE; |
+| 9 | 1 | J3 | SSQ-110-24-G-S | SAMTEC | SSQ-110-24-G-S | CONNECTOR; FEMALE; THROUGH HOLE |
+| 10 | 1 | J5 | PEC04SAAN | SULLINS ELECTRONICS CORP. | PEC04SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS |
+| 11 | 2 | JU4, JU15 | OSTTA024163 | ON-SHORE TECHNOLOGY INC. | OSTTA024163 | CONNECTOR; FEMALE; THROUGH HOLE; |
+| 12 | 5 | JU7, JU9, JU10, JU16, JU17 | PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; |
+| 13 | 1 | JU8 | TSW-116-07-T-T | SAMTEC | TSW-116-07-T-T | CONNECTOR; MALE; THROUGH HOLE; 0.025IN SQ POST HEADER; STRAIGHT; 48PINS |
+| 14 | 2 | JU11, JU12 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE |
+| 15 | 2 | R7, R10 | CRCW0805120RFK | VISHAY DALE | 120 | RES; SMT (0805); 120; 1%; +/-100PPM/DEGC; 0.1250W |
+| 16 | 2 | R8, R9 | ERA-6AHD270 | PANASONIC | 27 | RES; SMT (0805); 27; 0.50%; +/-50PPM/DEGC; 0.1250W |
+| 17 | 1 | RO | 5012 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; |
+| 18 | 8 | SU1, SU2, SU5, SU8- SU12 | 2SN-BK-G | SAMTEC | 2SN-BK-G | TEST POINT; JUMPER; STR |
 
 www.analog.com
 
@@ -184,13 +184,13 @@ www.analog.com
 
 ## MAX33048E Shield Evaluation Kit
 
-|   19 |   3 | TP18-TP20   | 5011            | KEYSTONE   | N/A           | TEST POINT; PIN DIA=0.125IN;                |
-|------|-----|-------------|-----------------|------------|---------------|---------------------------------------------|
-|   20 |   1 | U1          | MAX33048EASA+   | MAXIM      | MAX33048EASA+ | EVKIT PART - IC; MAX33048EASA+              |
-|   21 |   1 | U2          | MAX14931CASE+   | MAXIM      | MAX14931CASE+ | IC; DISO; 3/1 CHANNEL                       |
-|   22 |   1 | VCC_EXT     | 5010            | KEYSTONE   | N/A           | TEST POINT; PIN DIA=0.125IN;                |
-|   23 |   1 | PCB         | MAX33048ESHIELD | MAXIM      | PCB           | PCB:MAX33048ESHIELD                         |
-|   24 |   2 | R3, R6      | ERJ-2GE0R00     | PANASONIC  | NL            | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W |
+| 19 | 3 | TP18-TP20 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; |
+| - | - | - | - | - | - | - |
+| 20 | 1 | U1 | MAX33048EASA+ | MAXIM | MAX33048EASA+ | EVKIT PART - IC; MAX33048EASA+ |
+| 21 | 1 | U2 | MAX14931CASE+ | MAXIM | MAX14931CASE+ | IC; DISO; 3/1 CHANNEL |
+| 22 | 1 | VCC_EXT | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; |
+| 23 | 1 | PCB | MAX33048ESHIELD | MAXIM | PCB | PCB:MAX33048ESHIELD |
+| 24 | 2 | R3, R6 | ERJ-2GE0R00 | PANASONIC | NL | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W |
 
 Evaluates: MAX33048E
 
@@ -240,9 +240,9 @@ MAX33048E Shield EV Kit PCB Layout -Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/22            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/22 | Initial release | - |
 
 Arduino® is a trademark of Arduino SA
 

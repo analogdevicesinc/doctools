@@ -15,16 +15,16 @@ Order the MAX6642EVCMOD2 for a complete PC-based evaluation of the MAX6642. Orde
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                  |
-|---------------|-------|------------------------------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 0.1µF ± 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104KA01 TDK C1608X7R1C104K                                    |
-| C2            |     1 | 2200pF ± 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H222K TDK C1608X7R1H222K                                      |
-| J1            |     1 | 2 x 10 right-angle female receptacle                                                                                         |
-| JU1, JU2      |     0 | Not installed                                                                                                                |
-| Q1            |     1 | 2N3906-type pnp transistor, SOT23 Central Semiconductor CMPT3906 Diodes Incorporated MMBT3906 Vishay Semiconductors MMBT3906 |
-| R1            |     1 | 47 Ω ± 5% resistor (0603)                                                                                                    |
-| R2, R3, R4    |     3 | 10k Ω ± 5% resistors (0603)                                                                                                  |
-| U1            |     1 | MAX6642ATT98 (6-pin TDFN)                                                                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ± 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104KA01 TDK C1608X7R1C104K |
+| C2 | 1 | 2200pF ± 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H222K TDK C1608X7R1H222K |
+| J1 | 1 | 2 x 10 right-angle female receptacle |
+| JU1, JU2 | 0 | Not installed |
+| Q1 | 1 | 2N3906-type pnp transistor, SOT23 Central Semiconductor CMPT3906 Diodes Incorporated MMBT3906 Vishay Semiconductors MMBT3906 |
+| R1 | 1 | 47 Ω ± 5% resistor (0603) |
+| R2, R3, R4 | 3 | 10k Ω ± 5% resistors (0603) |
+| U1 | 1 | MAX6642ATT98 (6-pin TDFN) |
 
 ## Features
 
@@ -37,20 +37,20 @@ Order the MAX6642EVCMOD2 for a complete PC-based evaluation of the MAX6642. Orde
 
 ## Ordering Information
 
-| PART           | TEMP RANGE   | SMBus INTERFACE TYPE   |
-|----------------|--------------|------------------------|
-| MAX6642EVKIT   | 0°C to +70°C | Not included           |
-| MAX6642EVCMOD2 | 0°C to +70°C | CMOD232                |
+| PART | TEMP RANGE | SMBus INTERFACE TYPE |
+| - | - | - |
+| MAX6642EVKIT | 0°C to +70°C | Not included |
+| MAX6642EVCMOD2 | 0°C to +70°C | CMOD232 |
 
 Note: The MAX6642 EV kit software is provided with the MAX6642EVKIT. However, the CMOD232 board is required to interface the EV kit to the computer when using the software.
 
 ## MAX6642EVCMOD2 (MAX6642 EV System) Component List
 
-| PART         |   QTY | DESCRIPTION                              |
-|--------------|-------|------------------------------------------|
-| MAX6642EVKIT |     1 | MAX6642 evaluation kit                   |
-| CMOD232      |     1 | SMBus/I 2 C interface board              |
-| AC adapter   |     1 | 9VDC at 200mA (powers the CMOD232 board) |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX6642EVKIT | 1 | MAX6642 evaluation kit |
+| CMOD232 | 1 | SMBus/I 2 C interface board |
+| AC adapter | 1 | 9VDC at 200mA (powers the CMOD232 board) |
 
 SMBus is a trademark of Intel Corp.
 
@@ -68,13 +68,13 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEB SITE              |
-|-----------------------|--------------|--------------|-----------------------|
-| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Diodes Incorporated   | 805-446-4800 | 805-381-3899 | www.diodes.com        |
-| Murata                | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| TDK                   | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Vishay Semiconductor  | 760-804-9258 | 760-804-9259 | www.vishay.com        |
+| SUPPLIER | PHONE | FAX | WEB SITE |
+| - | - | - | - |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Diodes Incorporated | 805-446-4800 | 805-381-3899 | www.diodes.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Vishay Semiconductor | 760-804-9258 | 760-804-9259 | www.vishay.com |
 
 Note: Indicate you are using the MAX6642 when contacting these manufacturers.
 
@@ -127,20 +127,20 @@ Read the high limits by clicking on the Read High Limit buttons (Figure 1). The 
 
 Table 1. Configuration Register Checkboxes
 
-|   BIT | NAME                 | STATE     | DESCRIPTION                                                      |
-|-------|----------------------|-----------|------------------------------------------------------------------|
-|     7 | Mask alert           | Checked   | Disables the ALERT interrupts.                                   |
-|     7 | Mask alert           | Unchecked | Enables the ALERT interrupts.                                    |
-|     6 | STOP                 | Checked   | Places the MAX6642 in software standby mode.                     |
-|     6 | STOP                 | Unchecked | Places the MAX6642 in operational mode.                          |
-|     5 | Disable local sensor | Checked   | Disables local temperature measurement.                          |
-|     5 | Disable local sensor | Unchecked | Enables local temperature measurement.                           |
-|     4 | Fault queue = 2      | Checked   | MAX6642 requires two consecutive faults before any ALERT is set. |
-|     4 | Fault queue = 2      | Unchecked | MAX6642 requires only one fault before any ALERT is set.         |
-|     3 | Reserved             | NA        | Not used.                                                        |
-|     2 | Reserved             | NA        | Not used.                                                        |
-|     1 | Reserved             | NA        | Not used.                                                        |
-|     0 | Reserved             | NA        | Not used.                                                        |
+| BIT | NAME | STATE | DESCRIPTION |
+| - | - | - | - |
+| 7 | Mask alert | Checked | Disables the ALERT interrupts. |
+| 7 | Mask alert | Unchecked | Enables the ALERT interrupts. |
+| 6 | STOP | Checked | Places the MAX6642 in software standby mode. |
+| 6 | STOP | Unchecked | Places the MAX6642 in operational mode. |
+| 5 | Disable local sensor | Checked | Disables local temperature measurement. |
+| 5 | Disable local sensor | Unchecked | Enables local temperature measurement. |
+| 4 | Fault queue = 2 | Checked | MAX6642 requires two consecutive faults before any ALERT is set. |
+| 4 | Fault queue = 2 | Unchecked | MAX6642 requires only one fault before any ALERT is set. |
+| 3 | Reserved | NA | Not used. |
+| 2 | Reserved | NA | Not used. |
+| 1 | Reserved | NA | Not used. |
+| 0 | Reserved | NA | Not used. |
 
 ## External Diode
 
@@ -154,16 +154,16 @@ Read the configuration register by clicking on the Read Configuration button (Fi
 
 ## Table 2. Status Register
 
-|   BIT | NAME        | DESCRIPTION                                                                                   |
-|-------|-------------|-----------------------------------------------------------------------------------------------|
-|     7 | BUSY        | The MAX6642 is performing a conversion at the time that the status is read.                   |
-|     6 | Local high  | The temperature of the MAX6642 is above the value set in the local high-limit register.       |
-|     5 | Reserved    | Not used.                                                                                     |
-|     4 | Remote high | The temperature of the remote diode is above the value set in the remote high-limit register. |
-|     3 | Reserved    | Not used.                                                                                     |
-|     2 | Diode OPEN  | Remote diode is open.                                                                         |
-|     1 | Reserved    | Not used.                                                                                     |
-|     0 | Reserved    | Not used.                                                                                     |
+| BIT | NAME | DESCRIPTION |
+| - | - | - |
+| 7 | BUSY | The MAX6642 is performing a conversion at the time that the status is read. |
+| 6 | Local high | The temperature of the MAX6642 is above the value set in the local high-limit register. |
+| 5 | Reserved | Not used. |
+| 4 | Remote high | The temperature of the remote diode is above the value set in the remote high-limit register. |
+| 3 | Reserved | Not used. |
+| 2 | Diode OPEN | Remote diode is open. |
+| 1 | Reserved | Not used. |
+| 0 | Reserved | Not used. |
 
 <!-- image -->
 

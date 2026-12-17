@@ -7,21 +7,21 @@ This fully assembled and tested EV kit includes a jumper to facilitate signal fl
 
 ## Component List
 
-| DESIGNATION                                          |   QTY | DESCRIPTION                            |
-|------------------------------------------------------|-------|----------------------------------------|
-| C1-C10, C13-16                                       |    14 | 0.1µF, 25V min, 10% ceramic capacitors |
-| C11                                                  |     1 | 2.2µF, 25V min, 10% ceramic capacitor  |
-| C12                                                  |     1 | 33µF ±10%, 16V min tantalum capacitor  |
-| J1                                                   |     1 | 3-pin header (0.1" center)             |
-| J2-J13                                               |    12 | SMA connectors (edge mount)            |
-| L1                                                   |     1 | 56nH inductor                          |
-| None                                                 |     1 | Shunt for J1                           |
-| R1, R2, R4, R5, R7, R8, R10, R11, R13, R14, R16, R18 |    12 | 43.2 Ω , 1% resistors                  |
-| R3, R6, R9, R12, R15, R17                            |     6 | 178 Ω , 1% resistors                   |
-| VCC, GND                                             |     1 | 2-pin headers                          |
-| U1                                                   |     1 | MAX3750CEE or MAX3751CEE (16 QSOP)     |
-| None                                                 |     1 | MAX3750/MAX3751 circuit board          |
-| None                                                 |     1 | MAX3750/MAX3751 data sheet             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C10, C13-16 | 14 | 0.1µF, 25V min, 10% ceramic capacitors |
+| C11 | 1 | 2.2µF, 25V min, 10% ceramic capacitor |
+| C12 | 1 | 33µF ±10%, 16V min tantalum capacitor |
+| J1 | 1 | 3-pin header (0.1" center) |
+| J2-J13 | 12 | SMA connectors (edge mount) |
+| L1 | 1 | 56nH inductor |
+| None | 1 | Shunt for J1 |
+| R1, R2, R4, R5, R7, R8, R10, R11, R13, R14, R16, R18 | 12 | 43.2 Ω , 1% resistors |
+| R3, R6, R9, R12, R15, R17 | 6 | 178 Ω , 1% resistors |
+| VCC, GND | 1 | 2-pin headers |
+| U1 | 1 | MAX3750CEE or MAX3751CEE (16 QSOP) |
+| None | 1 | MAX3750/MAX3751 circuit board |
+| None | 1 | MAX3750/MAX3751 data sheet |
 
 <!-- image -->
 
@@ -33,17 +33,17 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX3750EVKIT | 0°C to +70°C  | 16 QSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3750EVKIT | 0°C to +70°C | 16 QSOP |
 
 Note: To evaluate the MAX3751, order the MAX3750EVKIT and a sample of the MAX3751.
 
 ## Component Supplier
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 803-946-0690 | 803-626-3123 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
 
 Note: Please indicate that you are using the MAX3750 or MAX3751 when contacting this component supplier.
 
@@ -67,10 +67,10 @@ For convenient interface with standard test equipment, the MAX3750 EV kit is equ
 
 Figure 1.  MAX3750 EV Kit Schematic
 
-| CONTROL   | SHUNT BETWEEN PINS   | SELECT              |
-|-----------|----------------------|---------------------|
-| J1        | 1-2                  | Connects IN to OUT  |
-| J1        | 2-3                  | Connects LIN to OUT |
+| CONTROL | SHUNT BETWEEN PINS | SELECT |
+| - | - | - |
+| J1 | 1-2 | Connects IN to OUT |
+| J1 | 2-3 | Connects LIN to OUT |
 
 Table 1.  Connections, Adjustments, and Controls
 

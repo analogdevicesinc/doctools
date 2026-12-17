@@ -5,11 +5,11 @@ The MAX9928 evaluation kit (EV kit) provides a proven design to evaluate the MAX
 
 The MAX9928 EV kit PCB comes with a MAX9928FABT+ installed, which is the 5µA/mV gain version. The MAX9928 EV kit can also be used to evaluate the MAX9928T, MAX9929F, and MAX9929T (2µA/mV, 50V/V, and 20V/V, respectively). This EV kit can also evaluate the MAX4372 in a footprint-compatible UCSP package. Contact the factory for free samples of the pin-compatible MAX9928TABT+, MAX9929FABT+, or MAX9929TABT+ devices.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| CIN, COUT     |     0 | Not installed, capacitors (0603)                                     |
-| C3            |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K   |
-| C4            |     1 | 1µF ±10%, 50V X5S ceramic capacitor (0603) Taiyo Yuden UMK107C5105KA |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| CIN, COUT | 0 | Not installed, capacitors (0603) |
+| C3 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K |
+| C4 | 1 | 1µF ±10%, 50V X5S ceramic capacitor (0603) Taiyo Yuden UMK107C5105KA |
 
 <!-- image -->
 
@@ -28,27 +28,27 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9928EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| RSENSE        |     1 | 0.1 ±1%, 1/2W sensing resistor (1206) Vishay/Dale WSL1206R1000FEB18 |
-| RIN1, RIN2    |     0 | Not installed, resistors-short                                      |
-| ROUT          |     1 | 10k ±1% resistor (0603)                                             |
-| U1            |     1 | Precision current-sense amplifier (6 UCSP) Maxim MAX9928FABT+       |
-| -             |     1 | PCB: MAX9928 Evaluation Kit+                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| RSENSE | 1 | 0.1 ±1%, 1/2W sensing resistor (1206) Vishay/Dale WSL1206R1000FEB18 |
+| RIN1, RIN2 | 0 | Not installed, resistors-short |
+| ROUT | 1 | 10k ±1% resistor (0603) |
+| U1 | 1 | Precision current-sense amplifier (6 UCSP) Maxim MAX9928FABT+ |
+| - | 1 | PCB: MAX9928 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note:
 

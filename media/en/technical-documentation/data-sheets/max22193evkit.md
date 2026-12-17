@@ -59,13 +59,13 @@ NOTE : On the MAX22193 EV kit, the sequence of the input test points from top to
 
 ## Table 1. MAX22193 EV Kit Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                        |
-|----------|------------------|--------------------------------------------------------------------------------------------------------------------|
-| J4       | 1-2*             | Connect RDYEN to V DD3 to enable the READY output.                                                                 |
-| J4       | 2-3              | Connect RDYEN to GND to disable the READY output.                                                                  |
-| J5       | 1-2*             | Connect EXTVM to GND to use internal threshold (14V, typical) for V DD24 voltage monitoring.                       |
-| J5       | 1-3              | Connect EXTVM to external resistor divider to set external threshold for V DD24 voltage monitoring.                |
-| J5       | 1-4              | Connect EXTVM to V DD3 to disable V DD24 voltage monitoring at the READY pin when the device is powered by V DD3 . |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J4 | 1-2* | Connect RDYEN to V DD3 to enable the READY output. |
+| J4 | 2-3 | Connect RDYEN to GND to disable the READY output. |
+| J5 | 1-2* | Connect EXTVM to GND to use internal threshold (14V, typical) for V DD24 voltage monitoring. |
+| J5 | 1-3 | Connect EXTVM to external resistor divider to set external threshold for V DD24 voltage monitoring. |
+| J5 | 1-4 | Connect EXTVM to V DD3 to disable V DD24 voltage monitoring at the READY pin when the device is powered by V DD3 . |
 
 Evaluates: MAX22193
 
@@ -119,22 +119,22 @@ The typical application for the MAX22193 requires it to pass basic transient imm
 
 Figure 2. MAX22193 EV Kit Terminal Block Connections, Input Test Points, and Jumper Settings
 
-| TEST   | TEST              | CONDITION                                                                            | RESULT   |
-|--------|-------------------|--------------------------------------------------------------------------------------|----------|
-| Surge  | Line-to-line      | IEC 61000-4- 5, 1.2/50μs, 40Ω + 0.5μF CDN, minimum 470Ω , 1.5W pulse-                | ±2kV     |
-| Surge  | Line-to-ground    | withstanding resistors in series with IN1-IN4, or SMAJ33CA between IN_ and ground.   | ±2kV     |
-| Surge  | V DD24 -to-ground | IEC 61000-4- 5, 1.2/50μs, 40Ω + 0.5μF CDN, SMAJ33CA between V DD24 and ground.       | ±1kV     |
-| ESD    | IN_, Contact      | IEC 61000-4-2, minimum 470 Ω , 1.5W pulse-withstanding resistors in series with IN1- | ±8kV     |
-| ESD    | IN_, Airgap       | IN4, or SMAJ33CA between IN_ and ground.                                             | ±15kV    |
-| ESD    | V DD24 , Contact  | IEC 61000-4-2, SMAJ33CA between IN_ and ground.                                      | ±8kV     |
-| ESD    | V DD24 , Airgap   | IEC 61000-4-2, SMAJ33CA between IN_ and ground.                                      | ±15kV    |
+| TEST | TEST | CONDITION | RESULT |
+| - | - | - | - |
+| Surge | Line-to-line | IEC 61000-4- 5, 1.2/50μs, 40Ω + 0.5μF CDN, minimum 470Ω , 1.5W pulse- | ±2kV |
+| Surge | Line-to-ground | withstanding resistors in series with IN1-IN4, or SMAJ33CA between IN_ and ground. | ±2kV |
+| Surge | V DD24 -to-ground | IEC 61000-4- 5, 1.2/50μs, 40Ω + 0.5μF CDN, SMAJ33CA between V DD24 and ground. | ±1kV |
+| ESD | IN_, Contact | IEC 61000-4-2, minimum 470 Ω , 1.5W pulse-withstanding resistors in series with IN1- | ±8kV |
+| ESD | IN_, Airgap | IN4, or SMAJ33CA between IN_ and ground. | ±15kV |
+| ESD | V DD24 , Contact | IEC 61000-4-2, SMAJ33CA between IN_ and ground. | ±8kV |
+| ESD | V DD24 , Airgap | IEC 61000-4-2, SMAJ33CA between IN_ and ground. | ±15kV |
 
 <!-- image -->
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX22193EVKIT# | EV Kit |
 
 #Denotes RoHS-compliant.
@@ -143,25 +143,25 @@ Evaluates: MAX22193
 
 ## MAX22193 EV Kit Bill of Materials
 
-|   ITEM | REF_DES   | DNP   |   QTY | MFG PART #                                                                          | MFG                                   | VALUE               | DESCRIPTION                                                                                |
-|--------|-----------|-------|-------|-------------------------------------------------------------------------------------|---------------------------------------|---------------------|--------------------------------------------------------------------------------------------|
-|      1 | C1        | -     |     1 | VJ2220Y332KXUSTX 1;GA355QR7GF332K W01                                               | VISHAY VITRAMON;M URATA               | 3300PF              | CAP; SMT (2220); 3300PF; 10%; 250V; X7R; CERAMIC                                           |
-|      2 | C2        | -     |     1 | C1608X7R1V105K08 0AC                                                                | TDK                                   | 1UF                 | CAP; SMT (0603); 1UF; 10%; 35V; X7R; CERAMIC                                               |
-|      3 | C3        | -     |     1 | CGA9N3X7S2A106K 230KB                                                               | TDK                                   | 10UF                | CAP; SMT (2220); 10UF; 10%; 100V; X7S; CERAMIC                                             |
-|      4 | C4, C6    | -     |     2 | CC0603KRX7R0BB1 04;GRM188R72A104 KA35;HMK107B7104 KA;06031C104KAT2 A;GRM188R72A104K | YAGEO;MUR ATA;TAIYO YUDEN;AVX; MURATA | 0.1UF               | CAP; SMT (0603); 0.1UF; 10%; 100V; X7R; CERAMIC                                            |
-|      5 | C5        | -     |     1 | C2012X7S2A105K12 5AB;GRJ21BC72A10 5KE11;GRM21BC72A 105KE01                          | TDK;MURATA ;MURATA                    | 1UF                 | CAP; SMT (0805); 1UF; 10%; 100V; X7S; CERAMIC                                              |
-|      6 | D1-D3     | -     |     3 | SMAJ33CA                                                                            | VISHAY GENERAL SEMICONDU CTOR         | 33V                 | DIODE; TVS; SMA (DO-214AC); VRM=33V; IPP=7.5A                                              |
-|      7 | D4        | -     |     1 | PMEG4005EH                                                                          | NXP                                   | PMEG4 005EH         | DIODE; SCH; SMT (SOD-123F); PIV=40V; IF=0.5A                                               |
-|      8 | DS5       | -     |     1 | LY L29K-H1K2-26-Z                                                                   | OSRAM                                 | LY L29K- H1K2- 26-Z | DIODE; LED; LY L29K SERIES; SMARTLED; YELLOW; SMT (1608); VF=1.8V; IF=0.02A                |
-|      9 | J1        | -     |     1 | 250-408                                                                             | WAGO                                  | 250-408             | CONNECTOR; FEMALE; THROUGH HOLE; COMPACT TERMINAL STRIP WITH PUSH BUTTON; STRAIGHT; 8PINS  |
-|     10 | J2        | -     |     1 | PEC06SAAN                                                                           | SULLINS ELECTRONIC S CORP.            | PEC06 SAAN          | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 6PINS                                  |
-|     11 | J4        | -     |     1 | PCC03SAAN                                                                           | SULLINS                               | PCC03 SAAN          | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC   |
-|     12 | J5        | -     |     1 | TSW-104-07-L-S                                                                      | SAMTEC                                | TSW- 104-07- L-S    | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 4PINS          |
-|     13 | LED1-LED4 | -     |     4 | LTST-C193KGKT-5A                                                                    | LITE-ON ELECTRONIC S INC.             | LTST- C193K GKT-5A  | DIODE; LED; STANDARD; YELLOW- GREEN; SMT (0603); PIV=1.9V; IF=0.005A; -55 DEGC TO +85 DEGC |
-|     14 | R5, R6    | -     |     2 | RPC2512JT1K50                                                                       | STACKPOLE ELECTRONIC S INC.           | 1.5K                | RES; SMT (2512); 1.5K; 5%; +/- 100PPM/DEGC; 1.5000W;                                       |
-|     15 | R7, R8    | -     |     2 | CRCW06031K50JN                                                                      | VISHAY DALE                           | 1.5K                | RES; SMT (0603); 1.5K; 5%; +/- 200PPM/DEGK; 0.1000W                                        |
-|     16 | R9        | -     |     1 | CRG0603F10K                                                                         | TE CONNECTIVI TY                      | 10K                 | RES; SMT (0603); 10K; 1%; +/- 100PPM/DEGC; 0.1000W                                         |
-|     17 | R10       | -     |     1 | CRCW060318K0FK                                                                      | VISHAY DALE                           | 18K                 | RES; SMT (0603); 18K; 1%; +/- 100PPM/DEGC; 0.1000W                                         |
+| ITEM | REF_DES | DNP | QTY | MFG PART # | MFG | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1 | - | 1 | VJ2220Y332KXUSTX 1;GA355QR7GF332K W01 | VISHAY VITRAMON;M URATA | 3300PF | CAP; SMT (2220); 3300PF; 10%; 250V; X7R; CERAMIC |
+| 2 | C2 | - | 1 | C1608X7R1V105K08 0AC | TDK | 1UF | CAP; SMT (0603); 1UF; 10%; 35V; X7R; CERAMIC |
+| 3 | C3 | - | 1 | CGA9N3X7S2A106K 230KB | TDK | 10UF | CAP; SMT (2220); 10UF; 10%; 100V; X7S; CERAMIC |
+| 4 | C4, C6 | - | 2 | CC0603KRX7R0BB1 04;GRM188R72A104 KA35;HMK107B7104 KA;06031C104KAT2 A;GRM188R72A104K | YAGEO;MUR ATA;TAIYO YUDEN;AVX; MURATA | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 100V; X7R; CERAMIC |
+| 5 | C5 | - | 1 | C2012X7S2A105K12 5AB;GRJ21BC72A10 5KE11;GRM21BC72A 105KE01 | TDK;MURATA ;MURATA | 1UF | CAP; SMT (0805); 1UF; 10%; 100V; X7S; CERAMIC |
+| 6 | D1-D3 | - | 3 | SMAJ33CA | VISHAY GENERAL SEMICONDU CTOR | 33V | DIODE; TVS; SMA (DO-214AC); VRM=33V; IPP=7.5A |
+| 7 | D4 | - | 1 | PMEG4005EH | NXP | PMEG4 005EH | DIODE; SCH; SMT (SOD-123F); PIV=40V; IF=0.5A |
+| 8 | DS5 | - | 1 | LY L29K-H1K2-26-Z | OSRAM | LY L29K- H1K2- 26-Z | DIODE; LED; LY L29K SERIES; SMARTLED; YELLOW; SMT (1608); VF=1.8V; IF=0.02A |
+| 9 | J1 | - | 1 | 250-408 | WAGO | 250-408 | CONNECTOR; FEMALE; THROUGH HOLE; COMPACT TERMINAL STRIP WITH PUSH BUTTON; STRAIGHT; 8PINS |
+| 10 | J2 | - | 1 | PEC06SAAN | SULLINS ELECTRONIC S CORP. | PEC06 SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 6PINS |
+| 11 | J4 | - | 1 | PCC03SAAN | SULLINS | PCC03 SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC |
+| 12 | J5 | - | 1 | TSW-104-07-L-S | SAMTEC | TSW- 104-07- L-S | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 4PINS |
+| 13 | LED1-LED4 | - | 4 | LTST-C193KGKT-5A | LITE-ON ELECTRONIC S INC. | LTST- C193K GKT-5A | DIODE; LED; STANDARD; YELLOW- GREEN; SMT (0603); PIV=1.9V; IF=0.005A; -55 DEGC TO +85 DEGC |
+| 14 | R5, R6 | - | 2 | RPC2512JT1K50 | STACKPOLE ELECTRONIC S INC. | 1.5K | RES; SMT (2512); 1.5K; 5%; +/- 100PPM/DEGC; 1.5000W; |
+| 15 | R7, R8 | - | 2 | CRCW06031K50JN | VISHAY DALE | 1.5K | RES; SMT (0603); 1.5K; 5%; +/- 200PPM/DEGK; 0.1000W |
+| 16 | R9 | - | 1 | CRG0603F10K | TE CONNECTIVI TY | 10K | RES; SMT (0603); 10K; 1%; +/- 100PPM/DEGC; 0.1000W |
+| 17 | R10 | - | 1 | CRCW060318K0FK | VISHAY DALE | 18K | RES; SMT (0603); 18K; 1%; +/- 100PPM/DEGC; 0.1000W |
 
 ## MAX22193 Evaluation Kit
 
@@ -169,19 +169,19 @@ Evaluates: MAX22193
 
 ## MAX22193 Evaluation Kit
 
-|   18 | R12                  | -   |   1 | ERJ-3EKF1603                                                  | PANASONIC                               | 160K      | RES; SMT (0603); 160K; 1%; +/- 100PPM/DEGC; 0.1000W                                                                      |
-|------|----------------------|-----|-----|---------------------------------------------------------------|-----------------------------------------|-----------|--------------------------------------------------------------------------------------------------------------------------|
-|   19 | R13                  | -   |   1 | CRCW060310K0FK; ERJ-3EKF1002; AC0603FR-0710KL; RMCF0603FT10K0 | VISHAY;PAN ASONIC;YAG EO;STACKPO LE     | 10K       | RES; SMT (0603); 10K; 1%; +/- 100PPM/DEGC; 0.1000W                                                                       |
-|   20 | SPACER1- SPACER4     | -   |   4 | 9032                                                          | KEYSTONE                                | 9032      | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                                |
-|   21 | SU2, SU3             | -   |   2 | S1100-B;SX1100- B;STC02SYAN                                   | KYCON;KYC ON;SULLINS ELECTRONIC S CORP. | SX1100 -B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED                  |
-|   22 | TP1-TP4              | -   |   4 | 5125                                                          | KEYSTONE                                | N/A       | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BROWN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |
-|   23 | TP5, TP8             | -   |   2 | 5010                                                          | KEYSTONE                                | N/A       | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                    |
-|   24 | TP6, TP7, TP10, TP12 | -   |   4 | 5011                                                          | KEYSTONE                                | N/A       | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |
-|   25 | TP9                  | -   |   1 | 5012                                                          | KEYSTONE                                | N/A       | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |
-|   26 | TP11                 | -   |   1 | 5014                                                          | KEYSTONE                                | N/A       | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-|   27 | U1                   | -   |   1 | MAX22193                                                      | MAXIM                                   | MAX22 193 | EVKIT PART - IC; PACKAGE OUTLINE DRAWING: 21-0139; LAND PATTERN: 90-0037; TQFN20-EP                                      |
-|   28 | PCB                  | -   |   1 | MAX22193                                                      | MAXIM                                   | PCB       | PCB:MAX22193                                                                                                             |
-|   29 | R1-R4                | DNP |   0 | N/A                                                           | N/A                                     | OPEN      | PACKAGE OUTLINE 0603 RESISTOR                                                                                            |
+| 18 | R12 | - | 1 | ERJ-3EKF1603 | PANASONIC | 160K | RES; SMT (0603); 160K; 1%; +/- 100PPM/DEGC; 0.1000W |
+| - | - | - | - | - | - | - | - |
+| 19 | R13 | - | 1 | CRCW060310K0FK; ERJ-3EKF1002; AC0603FR-0710KL; RMCF0603FT10K0 | VISHAY;PAN ASONIC;YAG EO;STACKPO LE | 10K | RES; SMT (0603); 10K; 1%; +/- 100PPM/DEGC; 0.1000W |
+| 20 | SPACER1- SPACER4 | - | 4 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| 21 | SU2, SU3 | - | 2 | S1100-B;SX1100- B;STC02SYAN | KYCON;KYC ON;SULLINS ELECTRONIC S CORP. | SX1100 -B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| 22 | TP1-TP4 | - | 4 | 5125 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BROWN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 23 | TP5, TP8 | - | 2 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| 24 | TP6, TP7, TP10, TP12 | - | 4 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 25 | TP9 | - | 1 | 5012 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 26 | TP11 | - | 1 | 5014 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 27 | U1 | - | 1 | MAX22193 | MAXIM | MAX22 193 | EVKIT PART - IC; PACKAGE OUTLINE DRAWING: 21-0139; LAND PATTERN: 90-0037; TQFN20-EP |
+| 28 | PCB | - | 1 | MAX22193 | MAXIM | PCB | PCB:MAX22193 |
+| 29 | R1-R4 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 RESISTOR |
 
 ## Evaluates: MAX22193
 
@@ -229,9 +229,9 @@ MAX22193 EV Kit PCB Layout -Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/22            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/22 | Initial release | - |
 
 <!-- image -->
 

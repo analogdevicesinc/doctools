@@ -5,14 +5,14 @@ The MAX9392 evaluation kit (EV kit) is a fully assembled and tested PCB that sim
 
 The MAX9392 EV kit is designed with 100 Ω differential controlled impedance in a four-layer PCB. The board is designed for direct differential probing of the LVDS inputs/outputs. The EV kit operates from a single 3.3V supply. The MAX9392 EV kit can also be used to evaluate the MAX9393, which accepts LVPECL and CML input signals.
 
-| DESIGNATION                                                                                              |   QTY | DESCRIPTION                                                          |
-|----------------------------------------------------------------------------------------------------------|-------|----------------------------------------------------------------------|
-| C1                                                                                                       |     1 | 10µF ±10%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J106K   |
-| C2                                                                                                       |     1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J105K    |
-| C3, C5, C8, C10-C18, C20-C35                                                                             |    28 | 0.1µF ±10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C104K  |
-| C4, C6, C7, C9                                                                                           |     4 | 0.01µF ±10%, 50V X5R ceramic capacitors (0603) Murata GRM188R61H103K |
-| C19                                                                                                      |     0 | Not installed, ceramic capacitor (0805)                              |
-| INA0, INA0 , INA1 INA1 , INB0, INB0 INB1, INB1 , OUTA0 OUTA0 , OUTA1 OUTA1 , OUTB0, OUTB0 , OUTB1, OUTB1 |    16 | SMA connectors (edge mounted)                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±10%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J106K |
+| C2 | 1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J105K |
+| C3, C5, C8, C10-C18, C20-C35 | 28 | 0.1µF ±10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C104K |
+| C4, C6, C7, C9 | 4 | 0.01µF ±10%, 50V X5R ceramic capacitors (0603) Murata GRM188R61H103K |
+| C19 | 0 | Not installed, ceramic capacitor (0805) |
+| INA0, INA0 , INA1 INA1 , INB0, INB0 INB1, INB1 , OUTA0 OUTA0 , OUTA1 OUTA1 , OUTB0, OUTB0 , OUTB1, OUTB1 | 16 | SMA connectors (edge mounted) |
 
 <!-- image -->
 
@@ -26,27 +26,27 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9392EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                              |
-|----------------|-------|----------------------------------------------------------|
-| J1-J8, JU1-JU9 |    17 | 2-pin headers                                            |
-| R1             |     0 | Not installed, resistor (1206)                           |
-| R2             |     0 | Not installed, potentiometer Bourne 3361P-1-101GLF       |
-| R3-R10         |     8 | 49.9 Ω ±1% resistors (0603)                              |
-| R11-R26        |     0 | Not installed, resistors (0603)                          |
-| U1             |     1 | Dual 2 x 2 crosspoint switch (32 TQFP) Maxim MAX9392EHJ+ |
-| -              |     9 | Shunts (JU1-JU9)                                         |
-| -              |     1 | PCB: MAX9392 Evaluation Kit+                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1-J8, JU1-JU9 | 17 | 2-pin headers |
+| R1 | 0 | Not installed, resistor (1206) |
+| R2 | 0 | Not installed, potentiometer Bourne 3361P-1-101GLF |
+| R3-R10 | 8 | 49.9 Ω ±1% resistors (0603) |
+| R11-R26 | 0 | Not installed, resistors (0603) |
+| U1 | 1 | Dual 2 x 2 crosspoint switch (32 TQFP) Maxim MAX9392EHJ+ |
+| - | 9 | Shunts (JU1-JU9) |
+| - | 1 | PCB: MAX9392 Evaluation Kit+ |
 
 ## Component Supplier
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX9392 or MAX9393 when contacting this component supplier.
@@ -109,40 +109,40 @@ Jumpers JU2, JU3, JU6, and JU7 enable and disable the EV kit's corresponding out
 
 Table 1. Enabled/Disable Control (JU2, JU3, JU6, JU7)
 
-| JUMPER   | SHUNT POSITION   | OUTPUT STATUS         |
-|----------|------------------|-----------------------|
-| JU2      | Not installed    | OUTA1, OUTA1 disabled |
-| JU2      | Installed        | OUTA1, OUTA1 enabled  |
-| JU3      | Not installed    | OUTA0, OUTA0 disabled |
-| JU3      | Installed        | OUTA0, OUTA0 enabled  |
-| JU6      | Not installed    | OUTB1, OUTB1 disabled |
-| JU6      | Installed        | OUTB1, OUTB1 enabled  |
-| JU7      | Not installed    | OUTB0, OUTB0 disabled |
-| JU7      | Installed        | OUTB0, OUTB0 enabled  |
+| JUMPER | SHUNT POSITION | OUTPUT STATUS |
+| - | - | - |
+| JU2 | Not installed | OUTA1, OUTA1 disabled |
+| JU2 | Installed | OUTA1, OUTA1 enabled |
+| JU3 | Not installed | OUTA0, OUTA0 disabled |
+| JU3 | Installed | OUTA0, OUTA0 enabled |
+| JU6 | Not installed | OUTB1, OUTB1 disabled |
+| JU6 | Installed | OUTB1, OUTB1 enabled |
+| JU7 | Not installed | OUTB0, OUTB0 disabled |
+| JU7 | Installed | OUTB0, OUTB0 enabled |
 
 Table 2. Channel A Output Routing Configuration (JU4, JU5)
 
-| SHUNT POSITION   | SHUNT POSITION   | SWITCH CONFIGURATION   |               | OUTPUT SIGNALS              |
-|------------------|------------------|------------------------|---------------|-----------------------------|
-| JU4              | JU5              |                        | INPUT SIGNALS |                             |
-| Not installed    | Not installed    | 1:2 splitter           | INA0/ INA0    | OUTA0/ OUTA0 , OUTA1/ OUTA1 |
-| Not installed    | Installed        | Dual repeaters         | INA0/ INA0    | OUTA0/ OUTA0                |
-| Not installed    | Installed        | Dual repeaters         | INA1/ INA1    | OUTA1/ OUTA1                |
-| Installed        | Not installed    | 2 x 2 switch           | INA0/ INA0    | OUTA1/ OUTA1                |
-| Installed        | Not installed    | 2 x 2 switch           | INA1/ INA1    | OUTA0/ OUTA0                |
-| Installed        | Installed        | 1:2 splitter           | INA1/ INA1    | OUTA0/ OUTA0 , OUTA1/ OUTA1 |
+| SHUNT POSITION | SHUNT POSITION | SWITCH CONFIGURATION |  | OUTPUT SIGNALS |
+| - | - | - | - | - |
+| JU4 | JU5 |  | INPUT SIGNALS |  |
+| Not installed | Not installed | 1:2 splitter | INA0/ INA0 | OUTA0/ OUTA0 , OUTA1/ OUTA1 |
+| Not installed | Installed | Dual repeaters | INA0/ INA0 | OUTA0/ OUTA0 |
+| Not installed | Installed | Dual repeaters | INA1/ INA1 | OUTA1/ OUTA1 |
+| Installed | Not installed | 2 x 2 switch | INA0/ INA0 | OUTA1/ OUTA1 |
+| Installed | Not installed | 2 x 2 switch | INA1/ INA1 | OUTA0/ OUTA0 |
+| Installed | Installed | 1:2 splitter | INA1/ INA1 | OUTA0/ OUTA0 , OUTA1/ OUTA1 |
 
 Table 3. Channel B Output Routing Configuration (JU8, JU9)
 
-| SHUNT POSITION   | SHUNT POSITION   | SWITCH CONFIGURATION   | INPUT SIGNALS   | OUTPUT SIGNALS              |
-|------------------|------------------|------------------------|-----------------|-----------------------------|
-| JU8              | JU9              |                        |                 |                             |
-| Not installed    | Not installed    | 1:2 splitter           | INB0/ INB0      | OUTB0/ OUTB0 , OUTB1/ OUTB1 |
-| Not installed    | Installed        | Dual repeaters         | INB0/ INB0      | OUTB0/ OUTB0                |
-| Not installed    | Installed        | Dual repeaters         | INB1/ INB1      | OUTB1/ OUTB1                |
-| Installed        | Not installed    | 2 x 2 switch           | INB0/ INB0      | OUTB1/ OUTB1                |
-| Installed        | Not installed    | 2 x 2 switch           | INB1/ INB1      | OUTB0/ OUTB0                |
-| Installed        | Installed        | 1:2 splitter           | INB1/ INB1      | OUTB0/ OUTB0 , OUTB1/ OUTB1 |
+| SHUNT POSITION | SHUNT POSITION | SWITCH CONFIGURATION | INPUT SIGNALS | OUTPUT SIGNALS |
+| - | - | - | - | - |
+| JU8 | JU9 |  |  |  |
+| Not installed | Not installed | 1:2 splitter | INB0/ INB0 | OUTB0/ OUTB0 , OUTB1/ OUTB1 |
+| Not installed | Installed | Dual repeaters | INB0/ INB0 | OUTB0/ OUTB0 |
+| Not installed | Installed | Dual repeaters | INB1/ INB1 | OUTB1/ OUTB1 |
+| Installed | Not installed | 2 x 2 switch | INB0/ INB0 | OUTB1/ OUTB1 |
+| Installed | Not installed | 2 x 2 switch | INB1/ INB1 | OUTB0/ OUTB0 |
+| Installed | Installed | 1:2 splitter | INB1/ INB1 | OUTB0/ OUTB0 , OUTB1/ OUTB1 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -160,10 +160,10 @@ The MAX9392 EV kit can be used to evaluate the MAX9393 by replacing U1 with the 
 
 Table 4. Jumper JU1 Configuration
 
-| SHUNT POSITION   | EVALUATES   |
-|------------------|-------------|
-| Not installed    | MAX9392     |
-| Installed        | MAX9393     |
+| SHUNT POSITION | EVALUATES |
+| - | - |
+| Not installed | MAX9392 |
+| Installed | MAX9393 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

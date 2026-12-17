@@ -34,121 +34,121 @@ Evaluates: MAX5868
 
 Evaluates: MAX5868
 
-| TABLE OF CONTENTS                                                                  | TABLE OF CONTENTS   |
-|------------------------------------------------------------------------------------|---------------------|
-| General Description . . . . . . . . . . . . . . . . . . . . . .                    | . 1                 |
-| Features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .             | . 1                 |
-| MAX5868EVKIT Files . . . . . . . . . . . . . . . . . . . .                         | . 6                 |
-| Initial Setup. . . . . . . . . . . . . . . . . . . . . . . . . . . . .             | . 6                 |
-| Required Equipment . . . . . . . . . . . . . . . . . . .                           | . . 6               |
-| Required Software and Drivers . . . . . . . . . . . . .                            | . 6                 |
-| Install the MAX5868EVKIT Software . . . . . .                                      | . . 7               |
-| Setup and Connect the MAX5868EVKIT Hardware. . . . . . . . . . . . . .             | . . 7               |
-| Configure the MAX5868EVKIT Graphical User Interface. . . . . . . . . . . . . . . . | . . 7               |
-| Quick Start Procedure . . . . . . . . . . . . . . . . . . . .                      | 10                  |
-| Power-Up the MAX5868EVKIT Hardware . .                                             | . 10                |
-| Run the MAX5868 EV Kit Software . . . . . . .                                      | . 10                |
-| Loading a Pattern Manually . . . . . . . . . . . . .                               | . 11                |
-| Detailed Description. . . . . . . . . . . . . . . . . . . . . .                    | .11                 |
-| Detailed Description of Hardware. . . . . . . . .                                  | . 11                |
-| MAX5868 EV Kit Printed Circuit Board. .                                            | . 11                |
-| Control Interface . . . . . . . . . . . . . . . . . . . . . .                      | . 12                |
-| Interface Modules . . . . . . . . . . . . . . . . . . . . .                        | . 12                |
-| Power . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                  | . 13                |
-| Temperature Monitoring . . . . . . . . . . . . . . . .                             | . 15                |
-| DAC Reference . . . . . . . . . . . . . . . . . . . .                              | . 15                |
-| Data Interface . . . . . . . . . . . . . . . . . . . . .                           | . 15                |
-| Xilinx VC707 FPGA Evaluation Board . . . . .                                       | . 15                |
-| Programming the EEPROM . . . . . . . . . . . . .                                   | . 16                |
-| Detailed Description of Software . . . . . . . . . . . .                           | 17                  |
-| Data Interface Tab . . . . . . . . . . . . . . . . . . . .                         | . 17                |
-| Results Log . . . . . . . . . . . . . . . . . . . . . . .                          | . 17                |
-| fCLK, NCO & DSP Tab. . . . . . . . . . . . . . . . .                               | . 19                |
-| Status Tab. . . . . . . . . . . . . . . . . . . . . . . . . . .                    | .20                 |
-| Temperature. . . . . . . . . . . . . . . . . . . . . . .                           | . 21                |
-| Device Status. . . . . . . . . . . . . . . . . . . . . .                           | . 21                |
-| Automation Options . . . . . . . . . . . . . . . . .                               | . 21                |
-| Register Access Tab. . . . . . . . . . . . . . . . . . .                           | . 21                |
-| VC707 & Setup Tab. . . . . . . . . . . . . . . . . . . .                           | .23                 |
-| Pattern Control. . . . . . . . . . . . . . .                                       | .                   |
-| VC707                                                                              | 24                  |
+| TABLE OF CONTENTS | TABLE OF CONTENTS |
+| - | - |
+| General Description . . . . . . . . . . . . . . . . . . . . . . | . 1 |
+| Features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 1 |
+| MAX5868EVKIT Files . . . . . . . . . . . . . . . . . . . . | . 6 |
+| Initial Setup. . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 6 |
+| Required Equipment . . . . . . . . . . . . . . . . . . . | . . 6 |
+| Required Software and Drivers . . . . . . . . . . . . . | . 6 |
+| Install the MAX5868EVKIT Software . . . . . . | . . 7 |
+| Setup and Connect the MAX5868EVKIT Hardware. . . . . . . . . . . . . . | . . 7 |
+| Configure the MAX5868EVKIT Graphical User Interface. . . . . . . . . . . . . . . . | . . 7 |
+| Quick Start Procedure . . . . . . . . . . . . . . . . . . . . | 10 |
+| Power-Up the MAX5868EVKIT Hardware . . | . 10 |
+| Run the MAX5868 EV Kit Software . . . . . . . | . 10 |
+| Loading a Pattern Manually . . . . . . . . . . . . . | . 11 |
+| Detailed Description. . . . . . . . . . . . . . . . . . . . . . | .11 |
+| Detailed Description of Hardware. . . . . . . . . | . 11 |
+| MAX5868 EV Kit Printed Circuit Board. . | . 11 |
+| Control Interface . . . . . . . . . . . . . . . . . . . . . . | . 12 |
+| Interface Modules . . . . . . . . . . . . . . . . . . . . . | . 12 |
+| Power . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 13 |
+| Temperature Monitoring . . . . . . . . . . . . . . . . | . 15 |
+| DAC Reference . . . . . . . . . . . . . . . . . . . . | . 15 |
+| Data Interface . . . . . . . . . . . . . . . . . . . . . | . 15 |
+| Xilinx VC707 FPGA Evaluation Board . . . . . | . 15 |
+| Programming the EEPROM . . . . . . . . . . . . . | . 16 |
+| Detailed Description of Software . . . . . . . . . . . . | 17 |
+| Data Interface Tab . . . . . . . . . . . . . . . . . . . . | . 17 |
+| Results Log . . . . . . . . . . . . . . . . . . . . . . . | . 17 |
+| fCLK, NCO & DSP Tab. . . . . . . . . . . . . . . . . | . 19 |
+| Status Tab. . . . . . . . . . . . . . . . . . . . . . . . . . . | .20 |
+| Temperature. . . . . . . . . . . . . . . . . . . . . . . | . 21 |
+| Device Status. . . . . . . . . . . . . . . . . . . . . . | . 21 |
+| Automation Options . . . . . . . . . . . . . . . . . | . 21 |
+| Register Access Tab. . . . . . . . . . . . . . . . . . . | . 21 |
+| VC707 & Setup Tab. . . . . . . . . . . . . . . . . . . . | .23 |
+| Pattern Control. . . . . . . . . . . . . . . | . |
+| VC707 | 24 |
 
 Evaluates: MAX5868
 
-| TABLE OF CONTENTS (CONTINUED)                                                                 | TABLE OF CONTENTS (CONTINUED)   |
-|-----------------------------------------------------------------------------------------------|---------------------------------|
-| VC707 MicroBlaze Interface . . . . . . . . . . . . . . . .                                    | . 24                            |
-| Test Setups . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                         | . 24                            |
-| Component Suppliers. . . . . . . . . . . . . . . . . . . . . . . . . . .                      | . 24                            |
-| MAX5868 EV Kit Bill of Materials . . . . . . . . . . . . . . . . .                            | . 25                            |
-| Output Module Bill of Materials . . . . . . . . . . . . . . . . . . .                         | . 28                            |
-| Clock Module Bill of Materials . . . . . . . . . . . . . . . . . . . .                        | . 28                            |
-| MAX5868 EV Kit Schematic . . . . . . . . . . . . . . . . . . . . .                            | . 29                            |
-| Appendix I - Software and Driver References . . . . . . .                                     | . 43                            |
-| Third-Party Software and Driver Installation . . . . . .                                      | .43                             |
-| Xilinx ISE 14.7 LabTools Installation . . . . . . . . . . . . .                               | .43                             |
-| Xilinx Drivers Installation. . . . . . . . . . . . . . . . . . . . . .                        | .46                             |
-| Removal/Uninstallation of the MAX5868 EV Kit Software . . . . . . . . . . . . . . . . . . . . | .46                             |
-| Upgrading/Updating the MAX5868 EV Kit Software . . . . . . . . . . . . . . . . . . . .        | .46                             |
-| Appendix II - Interface Commands . . . . . . . . . . . . . . . .                              | . 47                            |
-| List of VC707 Control Commands . . . . . . . . . . . . . .                                    | . 47                            |
-| Description and Syntax of VC707 Control Commands                                              | .48                             |
-| Help . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                    | .48                             |
-| USB Operations . . . . . . . . . . . . . . . . . . . . . . . . . . . .                        | .48                             |
-| Register Operations . . . . . . . . . . . . . . . . . . . . . . . . .                         | .49                             |
-| I 2 C Operations . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                    | .50                             |
-| Play Operations. . . . . . . . . . . . . . . . . . . . . . . . . . . . .                      | . 51                            |
-| Ping Command . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                        | . 51                            |
-| Baudrate Command . . . . . . . . . . . . . . . . . . . . . . . . .                            | . 51                            |
-| setIQmsbfirst. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                    | . 51                            |
-| setmode. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                  | . 51                            |
-| selmmcmclk . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                      | . 52                            |
-| spi Operations. . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                     | . 52                            |
-| m2870_spi Operations . . . . . . . . . . . . . . . . . . . . . . .                            | . 52                            |
-| GPIO Operations. . . . . . . . . . . . . . . . . . . . . . . . . . . .                        | .53                             |
-| Init Command . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                      | .53                             |
-| Quit Command . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                        | .53                             |
-| Appendix III - Pattern Files . . . . . . . . . . . . . . . . . . . . . .                      | . 54                            |
-| Creating Pattern Files . . . . . . . . . . . . . . . . . . . . . . . .                        | .54                             |
-| Example Pattern File Naming Interpretation . . . . . . . . .                                  | . 55                            |
-| Ordering Information . . . . . . . . . . . . . . . . . . . . . . . . . . .                    | . 55                            |
-| Revision History . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                | . 56                            |
+| TABLE OF CONTENTS (CONTINUED) | TABLE OF CONTENTS (CONTINUED) |
+| - | - |
+| VC707 MicroBlaze Interface . . . . . . . . . . . . . . . . | . 24 |
+| Test Setups . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 24 |
+| Component Suppliers. . . . . . . . . . . . . . . . . . . . . . . . . . . | . 24 |
+| MAX5868 EV Kit Bill of Materials . . . . . . . . . . . . . . . . . | . 25 |
+| Output Module Bill of Materials . . . . . . . . . . . . . . . . . . . | . 28 |
+| Clock Module Bill of Materials . . . . . . . . . . . . . . . . . . . . | . 28 |
+| MAX5868 EV Kit Schematic . . . . . . . . . . . . . . . . . . . . . | . 29 |
+| Appendix I - Software and Driver References . . . . . . . | . 43 |
+| Third-Party Software and Driver Installation . . . . . . | .43 |
+| Xilinx ISE 14.7 LabTools Installation . . . . . . . . . . . . . | .43 |
+| Xilinx Drivers Installation. . . . . . . . . . . . . . . . . . . . . . | .46 |
+| Removal/Uninstallation of the MAX5868 EV Kit Software . . . . . . . . . . . . . . . . . . . . | .46 |
+| Upgrading/Updating the MAX5868 EV Kit Software . . . . . . . . . . . . . . . . . . . . | .46 |
+| Appendix II - Interface Commands . . . . . . . . . . . . . . . . | . 47 |
+| List of VC707 Control Commands . . . . . . . . . . . . . . | . 47 |
+| Description and Syntax of VC707 Control Commands | .48 |
+| Help . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | .48 |
+| USB Operations . . . . . . . . . . . . . . . . . . . . . . . . . . . . | .48 |
+| Register Operations . . . . . . . . . . . . . . . . . . . . . . . . . | .49 |
+| I 2 C Operations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | .50 |
+| Play Operations. . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 51 |
+| Ping Command . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 51 |
+| Baudrate Command . . . . . . . . . . . . . . . . . . . . . . . . . | . 51 |
+| setIQmsbfirst. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 51 |
+| setmode. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 51 |
+| selmmcmclk . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 52 |
+| spi Operations. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 52 |
+| m2870_spi Operations . . . . . . . . . . . . . . . . . . . . . . . | . 52 |
+| GPIO Operations. . . . . . . . . . . . . . . . . . . . . . . . . . . . | .53 |
+| Init Command . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | .53 |
+| Quit Command . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | .53 |
+| Appendix III - Pattern Files . . . . . . . . . . . . . . . . . . . . . . | . 54 |
+| Creating Pattern Files . . . . . . . . . . . . . . . . . . . . . . . . | .54 |
+| Example Pattern File Naming Interpretation . . . . . . . . . | . 55 |
+| Ordering Information . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 55 |
+| Revision History . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 56 |
 
 ## LIST OF FIGURES
 
-| Figure 1. MAX5868 EV Kit and VC707 System. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                   | . 5   |
-|------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|
-| Figure 2. Splash Screen. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 7   |
-| Figure 3. MAX5868EVKIT GUI - Initial Execution Prior to FPGA Configuration . . . . . . . . . . . . . . . . . . . . . . . . .                                     | . 8   |
-| Figure 4. FPGA Configuration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     | . 9   |
-| Figure 5. Device Manager Window . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          | . 9   |
-| Figure 6. FPGA Connected . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     | . 9   |
-| Figure 7. Spectral Output - 2 Tone CW at 800MHz . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                    | 10    |
-| Figure 8. MAX5868 Evaluation System Block Diagram . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                        | .11   |
-| Figure 9. MAX5868EVKIT Jumpers. 9a - Default FPGA Pass-Through Interface; 9b - On-Board FTDI Interface                                                           | 12    |
-| Figure 10. PLLCLK Module . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     | 12    |
-| Figure 11. MAX5868 Differential Clock Input. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .             | 13    |
-| Figure 12. MAX5868 RFDAC Output - 12a.Transformer Output Module and, 12b. Differential DAC Output. . . .                                                         | 13    |
-| Figure 13. MAX5868EVKIT LEDs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           | 14    |
-| Figure 14. VC707 LEDs 14a - Before FPGA is Programmed; 14b - After FPGA is Programmed . . . . . . . . . . .                                                      | 15    |
-| Figure 15. VC707 Jumpers and Switches 15a - J44; 15b - SW11; . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                               | 16    |
-| Figure 16. MAX5868 EV Kit GUI - Data Interface After Initialization and Loading Test Setup #2. . . . . . . . . . . .                                             | 18    |
-| Figure 17. MAX5868 EV Kit GUI - fCLK, NCO, and DSP After Initialization and Loading Test Setup #2 . . . . . .                                                    | 19    |
-| Figure 18. MAX5868EVKIT GUI Status After Initialization and Loading Test Setup #2. . . . . . . . . . . . . . . . . . . .                                         | 20    |
-| Figure 19. MAX5868EVKIT GUI Register Access After Performing a Register Read and Write Operation . . . .                                                         | 22    |
-| Figure 20. MAX5868EVKIT GUI - VC707 & Setup After Initialization and Loading Test Setup #2 . . . . . . . . . . .                                                 | 23    |
-| Figure A1-1. Various LabTools Installation Screens. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                | 43    |
-| Figure A1-2. LabTools Installation - Uncheck 'Acquire or Manage License Keys' . . . . . . . . . . . . . . . . . . . . . . . .                                    | 44    |
-| Figure A1-3. Various LabTools Installation screens . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                 | 45    |
-| Figure A1-4. Microsoft Visual C++ Installation and ISE Completion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                          | 45    |
-| Figure A1-6. Driver Installation. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  | 46    |
+| Figure 1. MAX5868 EV Kit and VC707 System. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 5 |
+| - | - |
+| Figure 2. Splash Screen. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 7 |
+| Figure 3. MAX5868EVKIT GUI - Initial Execution Prior to FPGA Configuration . . . . . . . . . . . . . . . . . . . . . . . . . | . 8 |
+| Figure 4. FPGA Configuration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 9 |
+| Figure 5. Device Manager Window . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 9 |
+| Figure 6. FPGA Connected . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 9 |
+| Figure 7. Spectral Output - 2 Tone CW at 800MHz . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 10 |
+| Figure 8. MAX5868 Evaluation System Block Diagram . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | .11 |
+| Figure 9. MAX5868EVKIT Jumpers. 9a - Default FPGA Pass-Through Interface; 9b - On-Board FTDI Interface | 12 |
+| Figure 10. PLLCLK Module . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 12 |
+| Figure 11. MAX5868 Differential Clock Input. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 13 |
+| Figure 12. MAX5868 RFDAC Output - 12a.Transformer Output Module and, 12b. Differential DAC Output. . . . | 13 |
+| Figure 13. MAX5868EVKIT LEDs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 14 |
+| Figure 14. VC707 LEDs 14a - Before FPGA is Programmed; 14b - After FPGA is Programmed . . . . . . . . . . . | 15 |
+| Figure 15. VC707 Jumpers and Switches 15a - J44; 15b - SW11; . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 16 |
+| Figure 16. MAX5868 EV Kit GUI - Data Interface After Initialization and Loading Test Setup #2. . . . . . . . . . . . | 18 |
+| Figure 17. MAX5868 EV Kit GUI - fCLK, NCO, and DSP After Initialization and Loading Test Setup #2 . . . . . . | 19 |
+| Figure 18. MAX5868EVKIT GUI Status After Initialization and Loading Test Setup #2. . . . . . . . . . . . . . . . . . . . | 20 |
+| Figure 19. MAX5868EVKIT GUI Register Access After Performing a Register Read and Write Operation . . . . | 22 |
+| Figure 20. MAX5868EVKIT GUI - VC707 & Setup After Initialization and Loading Test Setup #2 . . . . . . . . . . . | 23 |
+| Figure A1-1. Various LabTools Installation Screens. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 43 |
+| Figure A1-2. LabTools Installation - Uncheck 'Acquire or Manage License Keys' . . . . . . . . . . . . . . . . . . . . . . . . | 44 |
+| Figure A1-3. Various LabTools Installation screens . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 45 |
+| Figure A1-4. Microsoft Visual C++ Installation and ISE Completion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 45 |
+| Figure A1-6. Driver Installation. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 46 |
 
 ## LIST OF TABLES
 
-| Table 1. MAX5868EVKIT Jumper Settings . .         |   . 7 |
-|---------------------------------------------------|-------|
-| Table 2. MAX5868 EV Kit LED Descriptions.         |    14 |
-| Table 3. VC707 LED Descriptions . . . . . . . . . |    16 |
+| Table 1. MAX5868EVKIT Jumper Settings . . | . 7 |
+| - | - |
+| Table 2. MAX5868 EV Kit LED Descriptions. | 14 |
+| Table 3. VC707 LED Descriptions . . . . . . . . . | 16 |
 
 │
 
@@ -160,15 +160,15 @@ Figure 1. MAX5868 EV Kit and VC707 System
 
 ## MAX5868EVKIT Files
 
-| FILE                                                                                                                                  | DECRIPTION                                                                                             |
-|---------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
-| MAX5868EVKITSoftwareController.exe                                                                                                    | Application program                                                                                    |
-| AppFiles Directory                                                                                                                    | Directory application support files including the USB_MS_Bulk_Transfer driver                          |
-| DeviceScripts Directory                                                                                                               | Directory with sample MAX5868 configuration scripts and PERL scripts for generating additional scripts |
-| PatternFiles Directory                                                                                                                | Directory with sample pattern files and Matlab routines for generating additional CW patterns          |
-| VC707Files Directory                                                                                                                  | Directory with FPGAprogramming file and supporting documentation                                       |
-| Screenshots Directory                                                                                                                 | Directory with example Spectrum Analyzer screen captures                                               |
-| Miscellaneous DLLs to include FTD2XX_NET. dll, ftd2xx.dll, LibUsbDotNet.dll, libMPSSE.dll, StatusIndicatorTest.dll and MaximStyle.dll | Supporting DLL files for software operation                                                            |
+| FILE | DECRIPTION |
+| - | - |
+| MAX5868EVKITSoftwareController.exe | Application program |
+| AppFiles Directory | Directory application support files including the USB_MS_Bulk_Transfer driver |
+| DeviceScripts Directory | Directory with sample MAX5868 configuration scripts and PERL scripts for generating additional scripts |
+| PatternFiles Directory | Directory with sample pattern files and Matlab routines for generating additional CW patterns |
+| VC707Files Directory | Directory with FPGAprogramming file and supporting documentation |
+| Screenshots Directory | Directory with example Spectrum Analyzer screen captures |
+| Miscellaneous DLLs to include FTD2XX_NET. dll, ftd2xx.dll, LibUsbDotNet.dll, libMPSSE.dll, StatusIndicatorTest.dll and MaximStyle.dll | Supporting DLL files for software operation |
 
 All  the  files  or  directories  noted  can  be  found  after  the  installation  of  the  MAX5868  EV  kit  software  program.  It  is strongly  suggested  to  use  the  default  installation  path  (c:\MaximIntegrated\MAX5868EVKIT).  If  an  alternate  path  is desired, it must NOT contain any spaces or the Xilinx LabTools will not be accessed properly.  This step should take ~ 10 minutes . The EV kit is fully assembled and tested. Follow the steps below to verify board operation:
 
@@ -224,17 +224,17 @@ It is strongly suggested to use the default installation path ( c:\MaximIntegrat
 
 ## Table 1. MAX5868EVKIT Jumper Settings
 
-| JUMPERS   | POSITION      | EV KIT FUNCTION                             |
-|-----------|---------------|---------------------------------------------|
-| JU1       | Installed*    | Normal Operation                            |
-| JU4       | Installed*    | Power for U4 - MAX6161 - external reference |
-| JU4       | Not Installed | MAX6161 NOT powered                         |
-| JU5       | Installed*    | MAX5868 external reference connected        |
-| JU5       | Not Installed | MAX5868 using internal reference            |
-| J4        | 1-2*          | SPI control connected through FPGA          |
-| J4        | 2-3           | SPI control connected to on-board USB       |
-| J10       | 1-2*, 4-5*    | SCL, SDAconnected through FPGA              |
-| J10       | 2-3, 5-6      | SCL, SDAconnected to on-board USB           |
+| JUMPERS | POSITION | EV KIT FUNCTION |
+| - | - | - |
+| JU1 | Installed* | Normal Operation |
+| JU4 | Installed* | Power for U4 - MAX6161 - external reference |
+| JU4 | Not Installed | MAX6161 NOT powered |
+| JU5 | Installed* | MAX5868 external reference connected |
+| JU5 | Not Installed | MAX5868 using internal reference |
+| J4 | 1-2* | SPI control connected through FPGA |
+| J4 | 2-3 | SPI control connected to on-board USB |
+| J10 | 1-2*, 4-5* | SCL, SDAconnected through FPGA |
+| J10 | 2-3, 5-6 | SCL, SDAconnected to on-board USB |
 
 Evaluates: MAX5868
 
@@ -466,14 +466,14 @@ Figure 13. MAX5868EVKIT LEDs
 
 ## Table 2. MAX5868 EV Kit LED Descriptions
 
-| LED       | COLOR   | DESCRIPTION                                                       |
-|-----------|---------|-------------------------------------------------------------------|
-| D1        | Red     | Normally Off; Temperature alert based on threshold setting in GUI |
-| D5        | Green   | Normally On; Auxiliary 1.8V Power Indicator (U9 POK)              |
-| D2        | Green   | Normally On; DUT 1.0V Power Indicator (U12 POK)                   |
-| D3        | Green   | Normally On; DUT 1.8V Power Indicator (U2 POK)                    |
-| D4        | Green   | Normally On; Main MAX5868EVKIT 3.3V Power Indicator               |
-| D1 LOCKED | Green   | Normally On; PLL Locked, MAX2871 LD Output                        |
+| LED | COLOR | DESCRIPTION |
+| - | - | - |
+| D1 | Red | Normally Off; Temperature alert based on threshold setting in GUI |
+| D5 | Green | Normally On; Auxiliary 1.8V Power Indicator (U9 POK) |
+| D2 | Green | Normally On; DUT 1.0V Power Indicator (U12 POK) |
+| D3 | Green | Normally On; DUT 1.8V Power Indicator (U2 POK) |
+| D4 | Green | Normally On; Main MAX5868EVKIT 3.3V Power Indicator |
+| D1 LOCKED | Green | Normally On; PLL Locked, MAX2871 LD Output |
 
 │
 
@@ -513,16 +513,16 @@ When  the  VC707  board  is  first  powered  up,  the  INIT, DONE, and Supply LE
 
 ## Table 3. VC707 LED Descriptions
 
-|   LED | COLOR   | STANDARD OPERATION   | DESCRIPTION                    |
-|-------|---------|----------------------|--------------------------------|
-|     0 | Green   | On                   | REFCLK MMCM locked             |
-|     1 | Green   | On                   | FPGAsystem clock MMCM locked   |
-|     2 | Green   | On                   | FPGAreset, active-low          |
-|     3 | Green   | On                   | SPISEL - 1 when FPGAcontrolled |
-|     4 | Green   | On                   | DAC MUTE signal                |
-|     5 | Green   | On                   | DAC RESETB signal, active-low  |
-|     6 | Green   | Off                  | Serial FPGAclock alive         |
-|     7 | Green   | On                   | FPGAcore clock alive           |
+| LED | COLOR | STANDARD OPERATION | DESCRIPTION |
+| - | - | - | - |
+| 0 | Green | On | REFCLK MMCM locked |
+| 1 | Green | On | FPGAsystem clock MMCM locked |
+| 2 | Green | On | FPGAreset, active-low |
+| 3 | Green | On | SPISEL - 1 when FPGAcontrolled |
+| 4 | Green | On | DAC MUTE signal |
+| 5 | Green | On | DAC RESETB signal, active-low |
+| 6 | Green | Off | Serial FPGAclock alive |
+| 7 | Green | On | FPGAcore clock alive |
 
 All  jumpers  and  switches  on  VC707  should  be  used in  its  default  configuration  for  normal  operation  of  the MAX5868EVKIT  software.  Occasionally  jumpers  may have been changed during use with other systems, so it is recommended the user confirm jumper J44 (near the USB 2.0 port) be connected 1-2, as in Figure 15a.  Likewise, the  user  should  confirm  that  Master  BPI  Programming switch bank, SW11 (near the FPGA and LCD display) be set to 00010 as in Figure 15b.
 
@@ -697,14 +697,14 @@ Each  setting  has  a  unique  pattern  and  NCO  frequency associated with them
 
 ## Component Suppliers
 
-| SUPPLIER                               | WEBSITE                     |
-|----------------------------------------|-----------------------------|
-| Fairchild Semiconductor                | www.fairchildsemi.com       |
-| Hong Kong X'tals Ltd.                  | www.hongkongcrystal.com     |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Fairchild Semiconductor | www.fairchildsemi.com |
+| Hong Kong X'tals Ltd. | www.hongkongcrystal.com |
 | Murata Electronics North America, Inc. | www.murata-northamerica.com |
-| Panasonic Corp.                        | www.panasonic.com           |
-| Taiyo Yuden                            | www.t-yuden.com             |
-| TDK Corp.                              | www.component.tdk.com       |
+| Panasonic Corp. | www.panasonic.com |
+| Taiyo Yuden | www.t-yuden.com |
+| TDK Corp. | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5868 when contacting these component suppliers.
 
@@ -714,33 +714,33 @@ Note: Indicate that you are using the MAX5868 when contacting these component su
 
 ## MAX5868 EV Kit Bill of Materials
 
-| PART                                                          |   QTY | DESCRIPTION                                                                                                     |
-|---------------------------------------------------------------|-------|-----------------------------------------------------------------------------------------------------------------|
-| GND, +3.3V                                                    |     2 | CONNECTOR; MALE; PANELMOUNT; BANANAJACK; STRAIGHT; 1PIN                                                         |
-| C1                                                            |     1 | CAPACITOR; SMT (CASE_D); ALUMINUM-ELECTROLYTIC; 150µF; 10V; TOL = 20%; MODEL = FK SERIES                        |
-| C3, C4, C23, C29, C30                                         |     5 | CAPACITOR; SMT (0402); CERAMIC CHIP; 1µF; 6.3V; TOL = 10%; TG = -55°C TO +85°C; TC = X5R;                       |
-| C5, C6, C21, C22                                              |     4 | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 50V; TOL = 5%; TG = -55°C TO +125°C; TC = C0G                       |
-| C8, C13, C47, C50, C51                                        |     5 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01µF; 10V; TOL = 10%; MODEL = GRM SERIES; TG = -55°C TO +85°C; TC = X5R  |
-| C9, C11, C15, C24, C49, C76-C79, C83, C99, C116, C117         |    13 | CAPACITOR; SMT (0805); CERAMIC CHIP; 10µF; 6.3V; TOL = 20%; TG = -55°C TO +85°C; TC = X5R                       |
-| C10, C25, C31, C63, C84, C100                                 |     6 | CAPACITOR; SMT (0201); CERAMIC CHIP; 0.22µF; 6.3V; TOL = 20%; MODEL=; TG = -25°C TO +85°C; TC = X5R             |
-| C12, C17-C20, C35-C39, C42, C45, C46, C67, C69, C72, C73, C95 |    18 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1µF; 10V; TOL = 10%; TG = -55°C TO +85°C; TC = X5R                       |
-| C14, C26, C48, C74, C81, C97                                  |     6 | CAPACITOR; SMT (6032); TANTALUM CHIP; 47µF; 16V; TOL = 20%; MODEL = TPS SERIES                                  |
-| C34, C40, C41, C43, C44, C85-C88, C90, C92, C1002- C1010      |    20 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1µF; 10V; TOL = 10%; MODEL = GRM SERIES; TG = -55°C TO +125°C; TC = X7R; |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| GND, +3.3V | 2 | CONNECTOR; MALE; PANELMOUNT; BANANAJACK; STRAIGHT; 1PIN |
+| C1 | 1 | CAPACITOR; SMT (CASE_D); ALUMINUM-ELECTROLYTIC; 150µF; 10V; TOL = 20%; MODEL = FK SERIES |
+| C3, C4, C23, C29, C30 | 5 | CAPACITOR; SMT (0402); CERAMIC CHIP; 1µF; 6.3V; TOL = 10%; TG = -55°C TO +85°C; TC = X5R; |
+| C5, C6, C21, C22 | 4 | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 50V; TOL = 5%; TG = -55°C TO +125°C; TC = C0G |
+| C8, C13, C47, C50, C51 | 5 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01µF; 10V; TOL = 10%; MODEL = GRM SERIES; TG = -55°C TO +85°C; TC = X5R |
+| C9, C11, C15, C24, C49, C76-C79, C83, C99, C116, C117 | 13 | CAPACITOR; SMT (0805); CERAMIC CHIP; 10µF; 6.3V; TOL = 20%; TG = -55°C TO +85°C; TC = X5R |
+| C10, C25, C31, C63, C84, C100 | 6 | CAPACITOR; SMT (0201); CERAMIC CHIP; 0.22µF; 6.3V; TOL = 20%; MODEL=; TG = -25°C TO +85°C; TC = X5R |
+| C12, C17-C20, C35-C39, C42, C45, C46, C67, C69, C72, C73, C95 | 18 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1µF; 10V; TOL = 10%; TG = -55°C TO +85°C; TC = X5R |
+| C14, C26, C48, C74, C81, C97 | 6 | CAPACITOR; SMT (6032); TANTALUM CHIP; 47µF; 16V; TOL = 20%; MODEL = TPS SERIES |
+| C34, C40, C41, C43, C44, C85-C88, C90, C92, C1002- C1010 | 20 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1µF; 10V; TOL = 10%; MODEL = GRM SERIES; TG = -55°C TO +125°C; TC = X7R; |
 
 Evaluates: MAX5868
 
-| PART                                                                          |   QTY | DESCRIPTION                                                                                                             |
-|-------------------------------------------------------------------------------|-------|-------------------------------------------------------------------------------------------------------------------------|
-| C52                                                                           |     1 | CAPACITOR; SMT (0402); CERAMIC CHIP; 2200PF; 50V; TOL=10%; TG = -55°C TO +125°C; TC = X7R                               |
-| C53, C54                                                                      |     2 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1µF; 25V; TOL = 10%; MODEL = GRM SERIES; TG = -55°C TO +125°C; TC = X7R          |
-| C1000, C1001                                                                  |     2 | CAPACITOR; SMT (3528); TANTALUM CHIP; 4.7µF; 16V; TOL = 20%                                                             |
-| C1011, C1012                                                                  |     2 | CAPACITOR; SMT (0402); CERAMIC CHIP; 8PF; 50V; TOL = ±0.25PF; MODEL = C0G; TG = -55°C TO +125°C; TC                     |
-| C1013                                                                         |     1 | CAPACITOR; SMT (0402); CERAMIC CHIP; 3.3µF; 6.3V; TOL = 20%; MODEL = C SERIES; TG = -55°C TO +85°C; TC=X5R              |
-| INTB, MUTE, REFIO, CSB_U1, RESETB, SDI_U1, SDO_U1, USB3V3, SCLK_U1, TP_1V8AUX |    10 | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH   |
-| D1                                                                            |     1 | DIODE; LED; STANDARD; RED; SMT (0603); PIV = 2V; IF = 0.02A                                                             |
-| D2-D5, DS1                                                                    |     5 | DIODE; LED; WATER CLEAR GREEN; SMT (0603); VF = 2.1V; IF = 0.03A; -55°C TO +85°C                                        |
-| GND1- GND5, GND10, REF-GND                                                    |     7 | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
-| J4                                                                            |     1 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                               |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C52 | 1 | CAPACITOR; SMT (0402); CERAMIC CHIP; 2200PF; 50V; TOL=10%; TG = -55°C TO +125°C; TC = X7R |
+| C53, C54 | 2 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1µF; 25V; TOL = 10%; MODEL = GRM SERIES; TG = -55°C TO +125°C; TC = X7R |
+| C1000, C1001 | 2 | CAPACITOR; SMT (3528); TANTALUM CHIP; 4.7µF; 16V; TOL = 20% |
+| C1011, C1012 | 2 | CAPACITOR; SMT (0402); CERAMIC CHIP; 8PF; 50V; TOL = ±0.25PF; MODEL = C0G; TG = -55°C TO +125°C; TC |
+| C1013 | 1 | CAPACITOR; SMT (0402); CERAMIC CHIP; 3.3µF; 6.3V; TOL = 20%; MODEL = C SERIES; TG = -55°C TO +85°C; TC=X5R |
+| INTB, MUTE, REFIO, CSB_U1, RESETB, SDI_U1, SDO_U1, USB3V3, SCLK_U1, TP_1V8AUX | 10 | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
+| D1 | 1 | DIODE; LED; STANDARD; RED; SMT (0603); PIV = 2V; IF = 0.02A |
+| D2-D5, DS1 | 5 | DIODE; LED; WATER CLEAR GREEN; SMT (0603); VF = 2.1V; IF = 0.03A; -55°C TO +85°C |
+| GND1- GND5, GND10, REF-GND | 7 | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
+| J4 | 1 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
 
 │
 
@@ -748,37 +748,37 @@ Evaluates: MAX5868
 
 ## MAX5868 EV Kit Bill of Materials (continued)
 
-| PART                                                  |   QTY | DESCRIPTION                                                                                   |
-|-------------------------------------------------------|-------|-----------------------------------------------------------------------------------------------|
-| J5                                                    |     1 | CONNECTOR; MALE; SMT; HIGH SPEED/HIGH DENSITY OPEN PIN FIELD TERMINALARRAY; STRAIGHT; 400PINS |
-| J10                                                   |     1 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 6PINS                                     |
-| JU2-JU5                                               |     4 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                     |
-| L1-L5                                                 |     5 | INDUCTOR; SMT (1812); FERRITE-BEAD; 120; TOL = ±25%; 3A                                       |
-| L6, L7, L1000, L1001                                  |     4 | INDUCTOR; SMT (0603); FERRITE-BEAD; 28; TOL = ±25%; 4A                                        |
-| L8, L9                                                |     2 | INDUCTOR; SMT (1008); CERAMIC CHIP; 2.2µH; TOL = ±5%; 0.28A; -40°C TO +125°C                  |
-| MODULE1                                               |     1 | EV KIT MODULE, MAXPLLCLK_ MODULE PACKOUT PART                                                 |
-| MODULE2                                               |     1 | EVKIT PART-MODULE; MAXXFMROUT_OPT1#; RFDAC_XFMROUT_OPT1_EVKIT_A; PACKOUT PART                 |
-| N2-N4                                                 |     3 | TRAN; ; NCH; SOT-23; PD-(0.33W); IC-(0.5A); VCEO-(60V)                                        |
-| R1                                                    |     1 | RESISTOR; 0603; 499Ω; 1%; 100PPM; 0.10W; THICK FILM                                           |
-| R2, R3, R19, R25, R26, R28, R43                       |     7 | RESISTOR; 0603; 100Ω; 1%; 100PPM; 0.10W; THICK FILM                                           |
-| R4, R5, R21-R23, R27, R29, R34-R36, R41, R1003- R1005 |    14 | RESISTOR; 0603; 10K OHM; 5%; 200PPM; 0.10W; THICK FILM                                        |
-| R6, R7, R9, R15                                       |     4 | RESISTOR; 0603; 4.02K; 1%; 100PPM; 0.10W; THICK FILM                                          |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| J5 | 1 | CONNECTOR; MALE; SMT; HIGH SPEED/HIGH DENSITY OPEN PIN FIELD TERMINALARRAY; STRAIGHT; 400PINS |
+| J10 | 1 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 6PINS |
+| JU2-JU5 | 4 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| L1-L5 | 5 | INDUCTOR; SMT (1812); FERRITE-BEAD; 120; TOL = ±25%; 3A |
+| L6, L7, L1000, L1001 | 4 | INDUCTOR; SMT (0603); FERRITE-BEAD; 28; TOL = ±25%; 4A |
+| L8, L9 | 2 | INDUCTOR; SMT (1008); CERAMIC CHIP; 2.2µH; TOL = ±5%; 0.28A; -40°C TO +125°C |
+| MODULE1 | 1 | EV KIT MODULE, MAXPLLCLK_ MODULE PACKOUT PART |
+| MODULE2 | 1 | EVKIT PART-MODULE; MAXXFMROUT_OPT1#; RFDAC_XFMROUT_OPT1_EVKIT_A; PACKOUT PART |
+| N2-N4 | 3 | TRAN; ; NCH; SOT-23; PD-(0.33W); IC-(0.5A); VCEO-(60V) |
+| R1 | 1 | RESISTOR; 0603; 499Ω; 1%; 100PPM; 0.10W; THICK FILM |
+| R2, R3, R19, R25, R26, R28, R43 | 7 | RESISTOR; 0603; 100Ω; 1%; 100PPM; 0.10W; THICK FILM |
+| R4, R5, R21-R23, R27, R29, R34-R36, R41, R1003- R1005 | 14 | RESISTOR; 0603; 10K OHM; 5%; 200PPM; 0.10W; THICK FILM |
+| R6, R7, R9, R15 | 4 | RESISTOR; 0603; 4.02K; 1%; 100PPM; 0.10W; THICK FILM |
 
-| PART                 |   QTY | DESCRIPTION                                                                                                                   |
-|----------------------|-------|-------------------------------------------------------------------------------------------------------------------------------|
-| R8, R14              |     2 | RESISTOR; 0603; 10.5KΩ; 1%; 100PPM; 0.063W; THICK FILM                                                                        |
-| R17, R33, R46        |     3 | RESISTOR; 0603; 0Ω; 5%; JUMPER; 0.10W; THICK FILM                                                                             |
-| R20                  |     1 | RESISTOR; 0603; 1.27KΩ; 0.1%; 25PPM; 0.10W; THIN FILM                                                                         |
-| R24                  |     1 | RESISTOR; 0603; 47Ω; 5%; 200PPM; 0.10W; THICK FILM                                                                            |
-| R1001                |     1 | RESISTOR; 0603; 1KΩ; 5%; 200PPM; 0.10W; THICK FILM                                                                            |
-| R1002                |     1 | RESISTOR, 0603, 12KΩ, 1%, 100PPM, 0.10W, THICK FILM                                                                           |
-| R1006                |     1 | RESISTOR; 0603; 2.2KΩ; 5%; 200PPM; 0.10W; THICK FILM                                                                          |
-| SU2-SU5, SU10, SU12  |     6 | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.256IN; BLACK; INSULATION = PBT CONTACT = PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
-| SW1, SW2             |     2 | SWITCH; SPST; SMT; 24V; 0.05A; NORMALLY OPEN-SURFACE MOUNTTACTILE SWITCH; RCOIL = Ω                                           |
-| U1                   |     1 | IC; RFDAC; 16-BIT; 5GSPS INTERPOLATINGAND MODULATING RF DAC; CSBGA144 10X10                                                   |
-| U2, U9, U12          |     3 | IC; VREG; 0.2V DROPOUT LDO REGULATOR; TSSOP14-EP                                                                              |
-| U3, U6, U8, U14, U16 |     5 | IC; TXRX; 4-BIT DUAL-SUPPLY BUS TRANSCEIVER WITH CONFIGURABLE VOLTAGE TRANSLATIONAND 3-STATE OUTPUT; TSSOP16                  |
-| U4                   |     1 | IC; VREF; LOW-COST; MICROPOWER; PRECISION; 3-TERMINAL; 1.2V VOLTAGE- REFERENCE; SOT23-3                                       |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| R8, R14 | 2 | RESISTOR; 0603; 10.5KΩ; 1%; 100PPM; 0.063W; THICK FILM |
+| R17, R33, R46 | 3 | RESISTOR; 0603; 0Ω; 5%; JUMPER; 0.10W; THICK FILM |
+| R20 | 1 | RESISTOR; 0603; 1.27KΩ; 0.1%; 25PPM; 0.10W; THIN FILM |
+| R24 | 1 | RESISTOR; 0603; 47Ω; 5%; 200PPM; 0.10W; THICK FILM |
+| R1001 | 1 | RESISTOR; 0603; 1KΩ; 5%; 200PPM; 0.10W; THICK FILM |
+| R1002 | 1 | RESISTOR, 0603, 12KΩ, 1%, 100PPM, 0.10W, THICK FILM |
+| R1006 | 1 | RESISTOR; 0603; 2.2KΩ; 5%; 200PPM; 0.10W; THICK FILM |
+| SU2-SU5, SU10, SU12 | 6 | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.256IN; BLACK; INSULATION = PBT CONTACT = PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
+| SW1, SW2 | 2 | SWITCH; SPST; SMT; 24V; 0.05A; NORMALLY OPEN-SURFACE MOUNTTACTILE SWITCH; RCOIL = Ω |
+| U1 | 1 | IC; RFDAC; 16-BIT; 5GSPS INTERPOLATINGAND MODULATING RF DAC; CSBGA144 10X10 |
+| U2, U9, U12 | 3 | IC; VREG; 0.2V DROPOUT LDO REGULATOR; TSSOP14-EP |
+| U3, U6, U8, U14, U16 | 5 | IC; TXRX; 4-BIT DUAL-SUPPLY BUS TRANSCEIVER WITH CONFIGURABLE VOLTAGE TRANSLATIONAND 3-STATE OUTPUT; TSSOP16 |
+| U4 | 1 | IC; VREF; LOW-COST; MICROPOWER; PRECISION; 3-TERMINAL; 1.2V VOLTAGE- REFERENCE; SOT23-3 |
 
 │
 
@@ -788,35 +788,35 @@ Evaluates: MAX5868
 
 ## MAX5868 EV Kit Bill of Materials (continued)
 
-| PART                                                              |   QTY | DESCRIPTION                                                                                                       |
-|-------------------------------------------------------------------|-------|-------------------------------------------------------------------------------------------------------------------|
-| U5                                                                |     1 | IC; SNSR;ACCURATE TEMPERATURE SENSOR WITH SMBUS SERIAL INTERFACE; QSOP16                                          |
-| U7                                                                |     1 | IC; VSUP; LOW-POWER TRIPLE-VOLTAGE uP SUPERVISORY CIRCUIT; SC70-5                                                 |
-| U10                                                               |     1 | IC; VREG; ULTRA-LOW-NOISE, HIGH PSRR, LOW-DROPOUT, LINEAR REGULATOR; SC70-5 ; -40°C TO +85°C                      |
-| U11                                                               |     1 | IC; DIV; DIFFERENTIAL IN-TO-LVDS PROGRAMMABLE CLOCK DIVIDERAND 1:2 FANOUT BUFFER WUTH INTERNAL TERMINATION; MLF16 |
-| U17-U19                                                           |     3 | IC; ASW; HIGH-BANDWIDTH; QUAD DPDT SWITCH; TQFN36-EP                                                              |
-| U1000                                                             |     1 | IC; USB; QUAD HIGH SPEED USB TO MULTIPURPOSE UART/ MPSSE IC; LQFP64 12X12                                         |
-| U1001                                                             |     1 | IC; EEPROM; 2K; 16-BIT MICROWIRE COMPATIBLE SERIAL EEPROM; NSOIC8 150MIL                                          |
-| USB                                                               |     1 | CONNECTOR; FEMALE; SMT; USB MINI B-TYPE SMT CONNECTOR WITH DOWELPINS; RIGHTANGLE; 9PINS                           |
-| GND6, GND7, VIN1, VIN2, V1V_ DUT, V2V_DUT, X2, X6, X5, X8, X7, X9 |    12 | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                          |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| U5 | 1 | IC; SNSR;ACCURATE TEMPERATURE SENSOR WITH SMBUS SERIAL INTERFACE; QSOP16 |
+| U7 | 1 | IC; VSUP; LOW-POWER TRIPLE-VOLTAGE uP SUPERVISORY CIRCUIT; SC70-5 |
+| U10 | 1 | IC; VREG; ULTRA-LOW-NOISE, HIGH PSRR, LOW-DROPOUT, LINEAR REGULATOR; SC70-5 ; -40°C TO +85°C |
+| U11 | 1 | IC; DIV; DIFFERENTIAL IN-TO-LVDS PROGRAMMABLE CLOCK DIVIDERAND 1:2 FANOUT BUFFER WUTH INTERNAL TERMINATION; MLF16 |
+| U17-U19 | 3 | IC; ASW; HIGH-BANDWIDTH; QUAD DPDT SWITCH; TQFN36-EP |
+| U1000 | 1 | IC; USB; QUAD HIGH SPEED USB TO MULTIPURPOSE UART/ MPSSE IC; LQFP64 12X12 |
+| U1001 | 1 | IC; EEPROM; 2K; 16-BIT MICROWIRE COMPATIBLE SERIAL EEPROM; NSOIC8 150MIL |
+| USB | 1 | CONNECTOR; FEMALE; SMT; USB MINI B-TYPE SMT CONNECTOR WITH DOWELPINS; RIGHTANGLE; 9PINS |
+| GND6, GND7, VIN1, VIN2, V1V_ DUT, V2V_DUT, X2, X6, X5, X8, X7, X9 | 12 | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |
 
-| Y1000                   | 1   | CRYSTAL; SMT NO DATA; 18PF; 12MHZ; ±30PPM; ±50PPM                                                                       |
-|-------------------------|-----|-------------------------------------------------------------------------------------------------------------------------|
-| PART                    | QTY | DESCRIPTION                                                                                                             |
-| PCB                     | 1   | PCB:MAX5868                                                                                                             |
-| X20, X28                | 2   | STANDOFF; FEMALE-THREADED; HEX; 4-40IN; 1IN; NYLON                                                                      |
-| X22, X23                | 2   | MACHINE SCREW; PHILLIPS; PAN; 4-40; 3/4IN; 18-8 STAINLESS STEEL                                                         |
-| X24, X25                | 2   | MACHINE SCREW; PHILLIPS; PAN; 4-40; 3/8IN; 18-8 STAINLESS STEEL                                                         |
-| X26, X27                | 2   | NUT; HEX; 4-40; #4; STAINLESS STEEL                                                                                     |
-| C2, C7, C32, C33, C82   | 0   | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR                                                                                |
-| C16, C27, C28, C62, C98 | 0   | PACKAGE OUTLINE 0805 NON-POLAR CAPACITOR                                                                                |
-| C55, C93                | 0   | CAPACITOR; SMT (0402); OPEN; FORMFACTOR                                                                                 |
-| J2, J6-J8               | 0   | CONNECTOR; FEMALE; SMT; SMAJACK PCB; RIGHTANGLE; 2PINS; FOR NELCO 4000-13SI BOARD MATERIAL                              |
-| R16, R45                | 0   | PACKAGE OUTLINE 0603 RESISTOR                                                                                           |
-| R61, R62                | 0   | RESISTOR; 0402; OPEN; FORMFACTOR                                                                                        |
-| R1000                   | 0   | RESISTOR; 0603; 0Ω; 5%; JUMPER; 0.10W; THICK FILM                                                                       |
-| TP1                     | 0   | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH   |
-| TP2                     | 0   | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
+| Y1000 | 1 | CRYSTAL; SMT NO DATA; 18PF; 12MHZ; ±30PPM; ±50PPM |
+| - | - | - |
+| PART | QTY | DESCRIPTION |
+| PCB | 1 | PCB:MAX5868 |
+| X20, X28 | 2 | STANDOFF; FEMALE-THREADED; HEX; 4-40IN; 1IN; NYLON |
+| X22, X23 | 2 | MACHINE SCREW; PHILLIPS; PAN; 4-40; 3/4IN; 18-8 STAINLESS STEEL |
+| X24, X25 | 2 | MACHINE SCREW; PHILLIPS; PAN; 4-40; 3/8IN; 18-8 STAINLESS STEEL |
+| X26, X27 | 2 | NUT; HEX; 4-40; #4; STAINLESS STEEL |
+| C2, C7, C32, C33, C82 | 0 | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR |
+| C16, C27, C28, C62, C98 | 0 | PACKAGE OUTLINE 0805 NON-POLAR CAPACITOR |
+| C55, C93 | 0 | CAPACITOR; SMT (0402); OPEN; FORMFACTOR |
+| J2, J6-J8 | 0 | CONNECTOR; FEMALE; SMT; SMAJACK PCB; RIGHTANGLE; 2PINS; FOR NELCO 4000-13SI BOARD MATERIAL |
+| R16, R45 | 0 | PACKAGE OUTLINE 0603 RESISTOR |
+| R61, R62 | 0 | RESISTOR; 0402; OPEN; FORMFACTOR |
+| R1000 | 0 | RESISTOR; 0603; 0Ω; 5%; JUMPER; 0.10W; THICK FILM |
+| TP1 | 0 | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
+| TP2 | 0 | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
 
 │
 
@@ -826,47 +826,47 @@ Evaluates: MAX5868
 
 ## Output Module Bill of Materials
 
-| PART     |   QTY | DESCRIPTION                                                                                           |
-|----------|-------|-------------------------------------------------------------------------------------------------------|
-| C28, C31 |     2 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 16V; TOL = 10%; MODEL = ; TG = -55°C TO +125°C; TC = X7R |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C28, C31 | 2 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 16V; TOL = 10%; MODEL = ; TG = -55°C TO +125°C; TC = X7R |
 
 ## Clock Module Bill of Materials
 
-| PART                           |   QTY | DESCRIPTION                                                                                                           |
-|--------------------------------|-------|-----------------------------------------------------------------------------------------------------------------------|
-| C2-C4, C6, C10, C12, C18, C20  |     8 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01µF; 16V; TOL = 10%; MODEL = ULTRA-BROADBAND; TG = -55°C TO +125 °C; TC = X7R |
-| C5, C7, C11, C13-C15, C19, C21 |     8 | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 25V; TOL = 2%; MODEL = GRM SERIES; TG=-55°C TO +125°C; TC = C0G           |
-| C8                             |     1 | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 16V; TOL = 5%; MODEL = X7R; TG = -55°C TO +85°C; TC=±;                    |
-| C9                             |     1 | CAPACITOR; SMT; 0402; CERAMIC; 0.012µF; 16V; 10%; X7R; -55°C to +125°C; 0 ±15% °C                                     |
-| C22, C24, C40                  |     3 | CAPACITOR; SMT; 0402; CERAMIC;1µF; 10V; 10%; X7R; -55°C to + 125°C                                                    |
-| C23                            |     1 | CAPACITOR; SMT; 0402; CERAMIC; 820pF; 50V; 10%; X7R; -55°C to +125°C; 0 ±15% °C MAX.                                  |
-| C1                             |     0 | CAPACITOR; SMT (0402); OPEN                                                                                           |
-| D1                             |     1 | DIODE; LED; WATER CLEAR GREEN; SMT (0603); VF = 2.1V; IF = 0.03A; -55°C TO +85°C                                      |
-| J1                             |     1 | CONNECTOR; FEMALE; SMT; SMA JACK PCB; RIGHTANGLE; 2PINS                                                               |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C2-C4, C6, C10, C12, C18, C20 | 8 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01µF; 16V; TOL = 10%; MODEL = ULTRA-BROADBAND; TG = -55°C TO +125 °C; TC = X7R |
+| C5, C7, C11, C13-C15, C19, C21 | 8 | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 25V; TOL = 2%; MODEL = GRM SERIES; TG=-55°C TO +125°C; TC = C0G |
+| C8 | 1 | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 16V; TOL = 5%; MODEL = X7R; TG = -55°C TO +85°C; TC=±; |
+| C9 | 1 | CAPACITOR; SMT; 0402; CERAMIC; 0.012µF; 16V; 10%; X7R; -55°C to +125°C; 0 ±15% °C |
+| C22, C24, C40 | 3 | CAPACITOR; SMT; 0402; CERAMIC;1µF; 10V; 10%; X7R; -55°C to + 125°C |
+| C23 | 1 | CAPACITOR; SMT; 0402; CERAMIC; 820pF; 50V; 10%; X7R; -55°C to +125°C; 0 ±15% °C MAX. |
+| C1 | 0 | CAPACITOR; SMT (0402); OPEN |
+| D1 | 1 | DIODE; LED; WATER CLEAR GREEN; SMT (0603); VF = 2.1V; IF = 0.03A; -55°C TO +85°C |
+| J1 | 1 | CONNECTOR; FEMALE; SMT; SMA JACK PCB; RIGHTANGLE; 2PINS |
 
 Evaluates: MAX5868
 
-| PART   |   QTY | DESCRIPTION                                             |
-|--------|-------|---------------------------------------------------------|
-| OUT    |     1 | CONNECTOR; FEMALE; SMT; SMA JACK PCB; RIGHTANGLE; 2PINS |
-| T2     |     1 | TRANSFORMER; SMT; 4.5-3000 MHZ; RF TRANSFORMER          |
-| PCB    |     1 | PCB: MAXRFDACXFMROUTOPT1                                |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| OUT | 1 | CONNECTOR; FEMALE; SMT; SMA JACK PCB; RIGHTANGLE; 2PINS |
+| T2 | 1 | TRANSFORMER; SMT; 4.5-3000 MHZ; RF TRANSFORMER |
+| PCB | 1 | PCB: MAXRFDACXFMROUTOPT1 |
 
-| PART   |   QTY | DESCRIPTION                                                                             |
-|--------|-------|-----------------------------------------------------------------------------------------|
-| L1-L4  |     4 | INDUCTOR; SMT (0402); CERAMIC CHIP; 27NH; TOL = ±5%; 0.4A; -40°C TO +125°C              |
-| N1     |     1 | TRAN; ; NCH; SOT-23; PD-(0.33W); IC-(0.5A); VCEO-(60V); -55 DEGC TO +150 DEGC           |
-| R1     |     1 | RESISTOR; 0402; 0Ω; 0%; JUMPER; 0.10W; THICK FILM                                       |
-| R3     |     1 | RESISTOR; 0402; 499Ω; 1%; 100PPM; 0.0625W; THICK FILM                                   |
-| R4, R5 |     2 | RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM                                    |
-| R6     |     1 | RESISTOR, 0402, 90.9Ω, 1%, 100PPM, 0.0625W, THICK FILM                                  |
-| R7     |     1 | RESISTOR; 0402; 30.1Ω; 1%; 100PPM; 0.0625W; THICK FILM                                  |
-| R8     |     1 | RESISTOR; 0402; 243R; 1%; 100PPM; 0.0625W; THICK FILM                                   |
-| R9     |     1 | RESISTOR; 0402; 5.11KΩ; 1%; 100PPM; 0.0625W; THICK FILM                                 |
-| R2     |     0 | RESISTOR; 0402; OPEN                                                                    |
-| U1     |     1 | IC; SYNTH; MAX2871, 23.5MHZ TO 6000MHZ FRACTIONAL/ INTEGER-N SYNTHESIZER/VCO; TQFN32-EP |
-| Y1     |     1 | OSCILLATOR; SMT 5X7; 15PF; 50MHZ; 3.3V; ±50PPM                                          |
-| PCB    |     1 | PCB: MAXRFDACPLLCLKMODULE                                                               |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| L1-L4 | 4 | INDUCTOR; SMT (0402); CERAMIC CHIP; 27NH; TOL = ±5%; 0.4A; -40°C TO +125°C |
+| N1 | 1 | TRAN; ; NCH; SOT-23; PD-(0.33W); IC-(0.5A); VCEO-(60V); -55 DEGC TO +150 DEGC |
+| R1 | 1 | RESISTOR; 0402; 0Ω; 0%; JUMPER; 0.10W; THICK FILM |
+| R3 | 1 | RESISTOR; 0402; 499Ω; 1%; 100PPM; 0.0625W; THICK FILM |
+| R4, R5 | 2 | RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM |
+| R6 | 1 | RESISTOR, 0402, 90.9Ω, 1%, 100PPM, 0.0625W, THICK FILM |
+| R7 | 1 | RESISTOR; 0402; 30.1Ω; 1%; 100PPM; 0.0625W; THICK FILM |
+| R8 | 1 | RESISTOR; 0402; 243R; 1%; 100PPM; 0.0625W; THICK FILM |
+| R9 | 1 | RESISTOR; 0402; 5.11KΩ; 1%; 100PPM; 0.0625W; THICK FILM |
+| R2 | 0 | RESISTOR; 0402; OPEN |
+| U1 | 1 | IC; SYNTH; MAX2871, 23.5MHZ TO 6000MHZ FRACTIONAL/ INTEGER-N SYNTHESIZER/VCO; TQFN32-EP |
+| Y1 | 1 | OSCILLATOR; SMT 5X7; 15PF; 50MHZ; 3.3V; ±50PPM |
+| PCB | 1 | PCB: MAXRFDACPLLCLKMODULE |
 
 │
 
@@ -1108,24 +1108,24 @@ This  document  was  written  based  on  Revision  1.0.1 (Jul 2017) of the MAX58
 
 ## List of VC707 Control Commands
 
-| COMMAND       | DESCRIPTION                                                   |
-|---------------|---------------------------------------------------------------|
-| help          | Prints help. Use -a flag for all commands. Try 'help -a' now! |
-| usb           | Read or write DDR memory with USB bulk transfer               |
-| reg           | Perform a reg read or reg write operation                     |
-| i2c           | Perform and I2C Read or I2C write                             |
-| play          | Manage play DMAchannel                                        |
-| ping          | Should return #ACK                                            |
-| baudrate      | Set the baud rate (obsolete?)                                 |
-| setIQmsbfirst | Select MSB or LSB first                                       |
-| setmode       | Select Word, Byte or Nibble data mode                         |
-| selrefclk     | Select the reference clock source                             |
-| Setmmcmclk    | Configure MMCM based on fDAC and interpolation rate           |
-| spi           | Perform an SPI read or SPI write operation                    |
-| m2870_spi     | Perform a SPI read or write operation with the MAX2871        |
-| gpio          | Perform an GPIO read or GPIO write operation                  |
-| init          | Initialization                                                |
-| quit          | Quits this program                                            |
+| COMMAND | DESCRIPTION |
+| - | - |
+| help | Prints help. Use -a flag for all commands. Try 'help -a' now! |
+| usb | Read or write DDR memory with USB bulk transfer |
+| reg | Perform a reg read or reg write operation |
+| i2c | Perform and I2C Read or I2C write |
+| play | Manage play DMAchannel |
+| ping | Should return #ACK |
+| baudrate | Set the baud rate (obsolete?) |
+| setIQmsbfirst | Select MSB or LSB first |
+| setmode | Select Word, Byte or Nibble data mode |
+| selrefclk | Select the reference clock source |
+| Setmmcmclk | Configure MMCM based on fDAC and interpolation rate |
+| spi | Perform an SPI read or SPI write operation |
+| m2870_spi | Perform a SPI read or write operation with the MAX2871 |
+| gpio | Perform an GPIO read or GPIO write operation |
+| init | Initialization |
+| quit | Quits this program |
 
 │
 
@@ -1137,14 +1137,14 @@ Evaluates: MAX5868
 
 Online help is provided for all commands. Short and long versions are available.
 
-| COMMAND   | SYNTAX                           | EXAMPLES           |
-|-----------|----------------------------------|--------------------|
-| help      | <command1>,…,<commandN>,<-flags> | help mem help -all |
+| COMMAND | SYNTAX | EXAMPLES |
+| - | - | - |
+| help | <command1>,…,<commandN>,<-flags> | help mem help -all |
 
-| ARGUMENTS/FLAGS   | DESCRIPTION                                                                  |
-|-------------------|------------------------------------------------------------------------------|
-| <command>         | Name of command, or command and subcommand to request help information about |
-| -all -a           | Print help for all the commands                                              |
+| ARGUMENTS/FLAGS | DESCRIPTION |
+| - | - |
+| <command> | Name of command, or command and subcommand to request help information about |
+| -all -a | Print help for all the commands |
 
 ## USB Operations
 
@@ -1152,16 +1152,16 @@ The usb commands are for reading and writing the DDR memory used for test data. 
 
 After the proper number of bytes has been received or sent, an ACK will be returned.
 
-| COMMAND   | SYNTAX                              | EXAMPLES                                |
-|-----------|-------------------------------------|-----------------------------------------|
-| usb read  | [adr] [num bytes]                   | usb read 0x100 8                        |
+| COMMAND | SYNTAX | EXAMPLES |
+| - | - | - |
+| usb read | [adr] [num bytes] | usb read 0x100 8 |
 | usb write | [adr] [num bytes] [word1] … [wordN] | usb write 0x100 8 0x64636261 0x68676665 |
 
-| ARGUMENTS / FLAGS   | DESCRIPTION                                                             |
-|---------------------|-------------------------------------------------------------------------|
-| [adr]               | Address to read from or write to, in any format that strtoul will parse |
-| [num bytes]         | Number of bytes to read or write in multiples of 4                      |
-| [word]              | 32 bit values in any format that strtoul will parse                     |
+| ARGUMENTS / FLAGS | DESCRIPTION |
+| - | - |
+| [adr] | Address to read from or write to, in any format that strtoul will parse |
+| [num bytes] | Number of bytes to read or write in multiples of 4 |
+| [word] | 32 bit values in any format that strtoul will parse |
 
 │
 
@@ -1173,20 +1173,20 @@ The reg commands are for reading and writing registers in the MAX5868.  Read and
 
 After the proper number of bytes has been received or sent, an ACK will be returned.
 
-| COMMAND                        | SYNTAX                     | EXAMPLES   |
-|--------------------------------|----------------------------|------------|
-| [adr]                          | reg read 0x800             | reg read   |
-| [adr] [word]                   | reg write 0x800 0xA002007F | reg write  |
-| <reg space>                    | reg list                   | reg list   |
-| <reg space> <reg name> [value] | reg set                    | reg set    |
+| COMMAND | SYNTAX | EXAMPLES |
+| - | - | - |
+| [adr] | reg read 0x800 | reg read |
+| [adr] [word] | reg write 0x800 0xA002007F | reg write |
+| <reg space> | reg list | reg list |
+| <reg space> <reg name> [value] | reg set | reg set |
 
-| ARGUMENTS / FLAGS   | DESCRIPTION                                                                                          |
-|---------------------|------------------------------------------------------------------------------------------------------|
-| [adr]               | Address to read from or write to, in any format that strtoul will parse                              |
-| [word]              | 32 bit values in any format that strtoul will parse                                                  |
-| <reg space>         | List the hierarchical register spaces, or the registers in a register space. <reg space> is optional |
-| <reg name>          | name of the control register field to set                                                            |
-| [value]             | value to write to the control register field                                                         |
+| ARGUMENTS / FLAGS | DESCRIPTION |
+| - | - |
+| [adr] | Address to read from or write to, in any format that strtoul will parse |
+| [word] | 32 bit values in any format that strtoul will parse |
+| <reg space> | List the hierarchical register spaces, or the registers in a register space. <reg space> is optional |
+| <reg name> | name of the control register field to set |
+| [value] | value to write to the control register field |
 
 Valid register names are shown in the GUI software under the Register Access Tab .
 
@@ -1202,19 +1202,19 @@ The I 2 C commands are for reading and writing to the I 2 C bus which only inter
 
 After the proper number of bytes has been received or sent, an ACK will be returned.
 
-| COMMAND                                           | SYNTAX                                                                                                      | EXAMPLES   |
-|---------------------------------------------------|-------------------------------------------------------------------------------------------------------------|------------|
-| [slave-adr] [reg-adr] [Num Bytes]                 | i2c read 0x08 0x00 8 (read 8 bytes from device address 0x80, starting at register 0)                        | i2c read   |
-| [slave-adr] [reg-adr] [byte 1] [byte 2]… [byte N] | i2c write 0x08 0x00 0x10 0x20(write 2 bytes (0x10 and 0x20) to device address 0x80, starting at register 0) | i2c write  |
-| [slave-adr] [reg-adr] [Num Bytes]                 | i2c recv 0x08 0x00 24 (receive 24 bytes from device address 0x80, starting at register 0)                   | i2c recv   |
-| [slave-adr] [reg-adr] [command-byte]              | i2c send 0x80 0x00 (write the byte command 0x00 to device address 0x80)                                     | i2c send   |
+| COMMAND | SYNTAX | EXAMPLES |
+| - | - | - |
+| [slave-adr] [reg-adr] [Num Bytes] | i2c read 0x08 0x00 8 (read 8 bytes from device address 0x80, starting at register 0) | i2c read |
+| [slave-adr] [reg-adr] [byte 1] [byte 2]… [byte N] | i2c write 0x08 0x00 0x10 0x20(write 2 bytes (0x10 and 0x20) to device address 0x80, starting at register 0) | i2c write |
+| [slave-adr] [reg-adr] [Num Bytes] | i2c recv 0x08 0x00 24 (receive 24 bytes from device address 0x80, starting at register 0) | i2c recv |
+| [slave-adr] [reg-adr] [command-byte] | i2c send 0x80 0x00 (write the byte command 0x00 to device address 0x80) | i2c send |
 
-| ARGUMENTS / FLAGS   | DESCRIPTION                                                                             |
-|---------------------|-----------------------------------------------------------------------------------------|
-| [slave-adr]         | I2C Device Address to read from or write to, in any format that strtoul will parse      |
-| [reg-adr]           | Device Register Address to read from or write to, in any format that strtoul will parse |
-| [N bytes]           | Number of bytes to read or write in multiples of 4                                      |
-| [byte]              | 8 bit value in an format that strtoul will parse                                        |
+| ARGUMENTS / FLAGS | DESCRIPTION |
+| - | - |
+| [slave-adr] | I2C Device Address to read from or write to, in any format that strtoul will parse |
+| [reg-adr] | Device Register Address to read from or write to, in any format that strtoul will parse |
+| [N bytes] | Number of bytes to read or write in multiples of 4 |
+| [byte] | 8 bit value in an format that strtoul will parse |
 
 ## Evaluates: MAX5868
 
@@ -1228,17 +1228,17 @@ The buffer operation allows the user to configure the base address or starting a
 
 The start operation will begin the play channel or start the TX DMA engine.  The play buffer command must be used first to define the buffer.  The stop operation will close the play channel or stop the TX DMA engine.
 
-| COMMAND     | SYNTAX            | EXAMPLES              |
-|-------------|-------------------|-----------------------|
+| COMMAND | SYNTAX | EXAMPLES |
+| - | - | - |
 | play buffer | [adr] [num bytes] | play buffer 0x400 512 |
-| play start  |                   | play start            |
-| play stop   |                   | play stop             |
-| play reset  |                   | play reset            |
+| play start |  | play start |
+| play stop |  | play stop |
+| play reset |  | play reset |
 
-| ARGUMENTS / FLAGS   | DESCRIPTION                                                             |
-|---------------------|-------------------------------------------------------------------------|
-| [adr]               | Address to read from or write to, in any format that strtoul will parse |
-| [num bytes]         | Number of bytes to read or write in multiples of 512                    |
+| ARGUMENTS / FLAGS | DESCRIPTION |
+| - | - |
+| [adr] | Address to read from or write to, in any format that strtoul will parse |
+| [num bytes] | Number of bytes to read or write in multiples of 512 |
 
 ## Ping Command
 
@@ -1254,9 +1254,9 @@ The setIQmsbfirst command will configure the MAX5868 to internally operate in MS
 
 After the proper number of bytes has been received or sent, an ACK will be returned.
 
-| COMMAND       | SYNTAX   | EXAMPLES                             |
-|---------------|----------|--------------------------------------|
-| setIQmsbfirst | [-y/-n]  | -y : set MSB first -n : set MSB last |
+| COMMAND | SYNTAX | EXAMPLES |
+| - | - | - |
+| setIQmsbfirst | [-y/-n] | -y : set MSB first -n : set MSB last |
 
 ## setmode
 
@@ -1264,9 +1264,9 @@ The setmode command configures the bus width for the data interface between the 
 
 After the proper number of bytes has been received or sent, an ACK will be returned.
 
-| COMMAND   | SYNTAX                       | EXAMPLES                                                          |
-|-----------|------------------------------|-------------------------------------------------------------------|
-| setmode   | [word&#124;byte&#124;nibble] | word : use 16-bit bus byte : use 8-bit bus nibble : use 4-bit bus |
+| COMMAND | SYNTAX | EXAMPLES |
+| - | - | - |
+| setmode | [word&#124;byte&#124;nibble] | word : use 16-bit bus byte : use 8-bit bus nibble : use 4-bit bus |
 
 │
 
@@ -1280,15 +1280,15 @@ The selmmcmclk command configures the bus width for the data interface between t
 
 After the proper number of bytes has been received or sent, an ACK will be returned.
 
-| COMMAND    | SYNTAX                                  | EXAMPLES                 |
-|------------|-----------------------------------------|--------------------------|
+| COMMAND | SYNTAX | EXAMPLES |
+| - | - | - |
 | selmmcmclk | [fDAC-in-MHz] [inter- pol_ratio] [mode] | Selmmcmclk 4915.2 8 word |
 
-| ARGUMENTS / FLAGS   | DESCRIPTION                                       |
-|---------------------|---------------------------------------------------|
-| [fDAC-in-MHz]       | The frequency of the DAC clock                    |
-| [Interpol_ratio]    | The interpolation rate set in the MAX5868         |
-| [mode]              | The bus width mode setting - word, byte or nibble |
+| ARGUMENTS / FLAGS | DESCRIPTION |
+| - | - |
+| [fDAC-in-MHz] | The frequency of the DAC clock |
+| [Interpol_ratio] | The interpolation rate set in the MAX5868 |
+| [mode] | The bus width mode setting - word, byte or nibble |
 
 ## spi Operations
 
@@ -1296,15 +1296,15 @@ The spi commands are for reading and writing to the SPI bus which interfaces to 
 
 After the proper number of bytes has been received or sent, an ACK will be returned.
 
-| COMMAND   | SYNTAX                                 | EXAMPLES     |
-|-----------|----------------------------------------|--------------|
-| read      | [address] read the contents of the     | spi          |
-|           | [address] [byte] (write the value 0x28 | i2c write to |
+| COMMAND | SYNTAX | EXAMPLES |
+| - | - | - |
+| read | [address] read the contents of the | spi |
+|  | [address] [byte] (write the value 0x28 | i2c write to |
 
-| ARGUMENTS / FLAGS   | DESCRIPTION                                                                      |
-|---------------------|----------------------------------------------------------------------------------|
-| [address]           | Register Address to read from or write to, in any format that strtoul will parse |
-| [byte]              | 8 bit value in an format that strtoul will parse                                 |
+| ARGUMENTS / FLAGS | DESCRIPTION |
+| - | - |
+| [address] | Register Address to read from or write to, in any format that strtoul will parse |
+| [byte] | 8 bit value in an format that strtoul will parse |
 
 ## m2870\_spi Operations
 
@@ -1320,22 +1320,22 @@ Evaluates: MAX5868
 
 The gpio commands are for controlling or reading the status of the general purpose I/O lines which are used to drive or are connected to pins on the MAX5868 evaluation board. The resetb operation is active-low signal, using the -y flag will reset the DAC, using the -n flag will disable reset. The mute operation is an active-high signal, using the -y flag will mute the DAC, using the -n flag will unmute the DAC. The intb line is connected to the active-low interrupt pin of the DAC, using the intb operation will read the status of the INTB pin. The altb line is connected to the alarm (alert) pin of the MAX6654, using the altb operation will read the status of the ALARMB pin of the temperature sensor.
 
-| COMMAND                                   | SYNTAX              | EXAMPLES    |
-|-------------------------------------------|---------------------|-------------|
-| [-y&#124;-n]                              | gpio restb -y       | gpio resetb |
-| [-y&#124;-n]                              | gpio mute -n        | gpio mute   |
-|                                           | gpio intb           | gpio intb   |
-|                                           | gpio altb           | gpio altb   |
-| [-y&#124;-n&#124;read]                    | gpio spisel -y      | gpio spisel |
+| COMMAND | SYNTAX | EXAMPLES |
+| - | - | - |
+| [-y&#124;-n] | gpio restb -y | gpio resetb |
+| [-y&#124;-n] | gpio mute -n | gpio mute |
+|  | gpio intb | gpio intb |
+|  | gpio altb | gpio altb |
+| [-y&#124;-n&#124;read] | gpio spisel -y | gpio spisel |
 | [-y&#124;-n&#124;write&#124;read] [value] | gpio extdiv write 7 | gpio extdiv |
-| [-y&#124;-n&#124;read]                    | gpio pok read       | gpio pok    |
+| [-y&#124;-n&#124;read] | gpio pok read | gpio pok |
 
-| ARGUMENTS / FLAGS   | DESCRIPTION                                                                     |
-|---------------------|---------------------------------------------------------------------------------|
-| [-y&#124;-n]        | Set (-y) or clear (-n) the appropriate line                                     |
-| [read]              | Read the current state of the control                                           |
-| [write]             | Write a new value                                                               |
-| [value]             | extdiv is stored as a 3-bit value, value must be in the range of 0 to 7 decimal |
+| ARGUMENTS / FLAGS | DESCRIPTION |
+| - | - |
+| [-y&#124;-n] | Set (-y) or clear (-n) the appropriate line |
+| [read] | Read the current state of the control |
+| [write] | Write a new value |
+| [value] | extdiv is stored as a 3-bit value, value must be in the range of 0 to 7 decimal |
 
 ## Init Command
 
@@ -1392,10 +1392,10 @@ Two 6MHz QAM channels centered at NCO frequency (user-defined) AND the device is
 
 ## Ordering Information
 
-| PART          | TYPE                       |
-|---------------|----------------------------|
-| MAX5868EVKIT# | EV Kit                     |
-| EK-V7-V707-G  | Xilinx Virtex 7 FPGABoard* |
+| PART | TYPE |
+| - | - |
+| MAX5868EVKIT# | EV Kit |
+| EK-V7-V707-G | Xilinx Virtex 7 FPGABoard* |
 
 Evaluates: MAX5868
 
@@ -1405,11 +1405,11 @@ Evaluates: MAX5868
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                   | PAGES CHANGED                          |
-|-------------------|-----------------|-------------------------------------------------------------------------------|----------------------------------------|
-|                 0 | 10/17           | Initial release                                                               | -                                      |
-|                 1 | 5/18            | Updated data sheet to clarify installation of MAX5868EVKIT software           | 1, 3, 5-7, 9-12, 16, 19, 43, 45-47, 54 |
-|                 2 | 7/19            | Updated Required Software and Drivers and added workaround text to Appendix 1 | 6, 45                                  |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/17 | Initial release | - |
+| 1 | 5/18 | Updated data sheet to clarify installation of MAX5868EVKIT software | 1, 3, 5-7, 9-12, 16, 19, 43, 45-47, 54 |
+| 2 | 7/19 | Updated Required Software and Drivers and added workaround text to Appendix 1 | 6, 45 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

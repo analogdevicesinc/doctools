@@ -13,10 +13,10 @@ Order the DS28CZ04EVKIT for the complete EV system to evaluate the DS28CZ04 usin
 
 ## EV Kit Contents
 
-|   QTY | DESCRIPTION                              |
-|-------|------------------------------------------|
-|     1 | DS28CZ04EVBD: DS28CZ04 evaluation board. |
-|     1 | CMAXQUSB: Command module and cable.      |
+| QTY | DESCRIPTION |
+| - | - |
+| 1 | DS28CZ04EVBD: DS28CZ04 evaluation board. |
+| 1 | CMAXQUSB: Command module and cable. |
 
 SMBus is a trademark of Intel Corp.
 
@@ -32,27 +32,27 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | DS28CZ04EVKIT | EV Kit |
 
 ## Component List
 
-| DESIGNATION       |   QTY | DESCRIPTON                                                                   |
-|-------------------|-------|------------------------------------------------------------------------------|
-| D1                |     1 | Green LED (T1-3/4)                                                           |
-| D2                |     1 | Yellow LED (T1-3/4)                                                          |
-| D3                |     1 | Amber LED (T1-3/4)                                                           |
-| D4                |     1 | Red LED (T1-3/4)                                                             |
-| J1                |     1 | 2-pin jumper post                                                            |
-| J2                |     1 | 2x10 right-angle receptacle                                                  |
-| J3, J4, J5        |     3 | 2-pin jumper posts                                                           |
-| Q1-Q4             |     4 | SOT23 n-channel FET transistors                                              |
-| R1-R10            |    10 | SMT resistors (1206)                                                         |
-| S1, S2, S3, S5-S8 |     7 | 3-pin jumper posts                                                           |
-| S4                |     1 | 2-pin jumper post                                                            |
-| U1                |     1 | 4Kb I 2 C/SMBus EEPROM with nonvolatile PIO (12 TQFN-EP*) Maxim DS28CZ04G-4+ |
-| -                 |     1 | PCB: DS28CZ04 EVAL BOARD                                                     |
+| DESIGNATION | QTY | DESCRIPTON |
+| - | - | - |
+| D1 | 1 | Green LED (T1-3/4) |
+| D2 | 1 | Yellow LED (T1-3/4) |
+| D3 | 1 | Amber LED (T1-3/4) |
+| D4 | 1 | Red LED (T1-3/4) |
+| J1 | 1 | 2-pin jumper post |
+| J2 | 1 | 2x10 right-angle receptacle |
+| J3, J4, J5 | 3 | 2-pin jumper posts |
+| Q1-Q4 | 4 | SOT23 n-channel FET transistors |
+| R1-R10 | 10 | SMT resistors (1206) |
+| S1, S2, S3, S5-S8 | 7 | 3-pin jumper posts |
+| S4 | 1 | 2-pin jumper post |
+| U1 | 1 | 4Kb I 2 C/SMBus EEPROM with nonvolatile PIO (12 TQFN-EP*) Maxim DS28CZ04G-4+ |
+| - | 1 | PCB: DS28CZ04 EVAL BOARD |
 
 ## DS28CZ04 Evaluation System
 
@@ -132,12 +132,12 @@ The  following  EV  kit  usage  examples  demonstrate what steps to take to util
 
 ## Table 1. Lower/Upper Memory Segment Address
 
-| LOWER MEMORY SEGMENT   | UPPER MEMORY SEGMENT   |
-|------------------------|------------------------|
-| A0                     | A2                     |
-| A4                     | A6                     |
-| A8                     | AA                     |
-| AC                     | AE                     |
+| LOWER MEMORY SEGMENT | UPPER MEMORY SEGMENT |
+| - | - |
+| A0 | A2 |
+| A4 | A6 |
+| A8 | AA |
+| AC | AE |
 
 Figure 4 shows the first tab with the PIO selection. It provides feature settings for each of the four PIO channels. The PIO direction can be selected ( Input , Output ). If the PIO is  set  to Output ,  the  output  type  can  be  selected ( Push/Pull , Open Drain ) along with the value. For a PIO set to input, the read value is displayed in the Value field with  an  optional Read Inverted mode.  The  button Set As Power-on Default makes the settings the power-on default. The Refresh Display from Power-on Defaults sets the display options to match the device's power-on defaults. The PIO tab requires that the Lower Memory Segment is selected by the slave address.
 
@@ -231,11 +231,11 @@ CMAXQUSB  User's  Guide: www.maximintegrated.com/ CMAXQUSB
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                   | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 8/06            | Initial release.                                                                                              | -               |
-|                 1 | 8/06            | Corrected schematic and composite view to include pullup on WP. Added text to install WP jumper during setup. | 9, 10, 11       |
-|                 2 | 10/09           | Created newer, template-style data sheet.                                                                     | All             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/06 | Initial release. | - |
+| 1 | 8/06 | Corrected schematic and composite view to include pullup on WP. Added text to install WP jumper during setup. | 9, 10, 11 |
+| 2 | 10/09 | Created newer, template-style data sheet. | All |
 
 <!-- image -->
 

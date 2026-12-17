@@ -18,37 +18,37 @@ The MAX44251 evaluation kit (EV kit) provides a proven design to evaluate the MA
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX44251EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
 
 ## Component List
 
-| DESIGNATION                     |   QTY | DESCRIPTION                                                            |
-|---------------------------------|-------|------------------------------------------------------------------------|
-| C1, C3                          |     2 | 0.1 F F Q 10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E104K |
-| C2, C4                          |     2 | 4.7 F F Q 10%, 25V X5R ceramic capacitors (0805) Murata GRM21BR61E475K |
-| C5-C10, C15-C20                 |     0 | Functional Diagrams Not installed, ceramic capacitors (0805)           |
-| JU1, JU2, JU4, JU11, JU12, JU14 |     6 | 2-pin headers, 0.1in centers                                           |
-| JU3, JU13                       |     2 | 3-pin headers, 0.1in centers                                           |
-| R1, R2, R11, R12                |     4 | 1k I Q 1% resistors (0805)                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 0.1 F F Q 10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E104K |
+| C2, C4 | 2 | 4.7 F F Q 10%, 25V X5R ceramic capacitors (0805) Murata GRM21BR61E475K |
+| C5-C10, C15-C20 | 0 | Functional Diagrams Not installed, ceramic capacitors (0805) |
+| JU1, JU2, JU4, JU11, JU12, JU14 | 6 | 2-pin headers, 0.1in centers |
+| JU3, JU13 | 2 | 3-pin headers, 0.1in centers |
+| R1, R2, R11, R12 | 4 | 1k I Q 1% resistors (0805) |
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                          |
-|---------------------------|-------|----------------------------------------------------------------------|
-| R3, R4, R7, R13, R14, R17 |     0 | Not installed, resistors (0805)                                      |
-| R5, R15                   |     2 | 10k I Q 1% resistors (0805)                                          |
-| R6, R8, R16, R18          |     4 | 0 I Q 5% resistors (0805)                                            |
-| TP1, TP2                  |     0 | Not installed, miniature test points                                 |
-| U1                        |     1 | Dual low-power, rail-to-rail I/O op amp (8 SOT23) Maxim MAX44251AKA+ |
-| -                         |     8 | Shunts                                                               |
-| -                         |     1 | PCB: MAX44251 EVALUATION KIT                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R3, R4, R7, R13, R14, R17 | 0 | Not installed, resistors (0805) |
+| R5, R15 | 2 | 10k I Q 1% resistors (0805) |
+| R6, R8, R16, R18 | 4 | 0 I Q 5% resistors (0805) |
+| TP1, TP2 | 0 | Not installed, miniature test points |
+| U1 | 1 | Dual low-power, rail-to-rail I/O op amp (8 SOT23) Maxim MAX44251AKA+ |
+| - | 8 | Shunts |
+| - | 1 | PCB: MAX44251 EVALUATION KIT |
 
 ## Component Supplier
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note:
@@ -82,24 +82,24 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Table 1. Jumper Descriptions
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                      |
-|----------|------------------|----------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | Installed*       | Connects INAM to R1. Also shorts capacitor C5.                                                                                   |
-| JU1      | Open             | Connects INAM to R1 through capacitor C5. When AC-coupling is desired, remove the shunt and install capacitor C5.                |
-| JU2      | Installed*       | Connects INAP to JU3 position 1. Also shorts capacitor C6.                                                                       |
-| JU2      | Open             | Connects INAP to JU3 position 1 through capacitor C6. When AC-coupling is desired, remove the shunt and install capacitor C6.    |
-| JU3      | 1-2*             | Connects INAP to JU2 and C6 through R2 and R8                                                                                    |
-| JU3      | 2-3              | Connects INAP to GND through R2 and R8                                                                                           |
-| JU4      | Installed*       | Connects OUTA to OUTA                                                                                                            |
-| JU4      | Open             | Connects OUTA to OUTA through capacitor C10. When AC-coupling is desired, remove the shunt and install capacitor C10.            |
-| JU11     | Installed*       | Connects INBM to R11. Also shorts capacitor C15.                                                                                 |
-| JU11     | Open             | Connects INBM to R11 through capacitor C15. When AC-coupling is desired, remove the shunt and install capacitor C15.             |
-| JU12     | Installed*       | Connects INBP to JU13 position 1. Also shorts capacitor C16.                                                                     |
-| JU12     | Open             | Connects INBP to JU13 position 1 through capacitor C16. When AC-coupling is desired, remove the shunt and install capacitor C16. |
-| JU13     | 1-2*             | Connects INBP to JU12 and C16 through R12 and R18                                                                                |
-| JU13     | 2-3              | Connects INBP to GND through R12 and R18                                                                                         |
-| JU14     | Installed*       | Connects OUTB to OUTB                                                                                                            |
-| JU14     | Open             | Connects OUTB to OUTB through capacitor C20. When AC-coupling is desired, remove the shunt and install capacitor C20.            |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Installed* | Connects INAM to R1. Also shorts capacitor C5. |
+| JU1 | Open | Connects INAM to R1 through capacitor C5. When AC-coupling is desired, remove the shunt and install capacitor C5. |
+| JU2 | Installed* | Connects INAP to JU3 position 1. Also shorts capacitor C6. |
+| JU2 | Open | Connects INAP to JU3 position 1 through capacitor C6. When AC-coupling is desired, remove the shunt and install capacitor C6. |
+| JU3 | 1-2* | Connects INAP to JU2 and C6 through R2 and R8 |
+| JU3 | 2-3 | Connects INAP to GND through R2 and R8 |
+| JU4 | Installed* | Connects OUTA to OUTA |
+| JU4 | Open | Connects OUTA to OUTA through capacitor C10. When AC-coupling is desired, remove the shunt and install capacitor C10. |
+| JU11 | Installed* | Connects INBM to R11. Also shorts capacitor C15. |
+| JU11 | Open | Connects INBM to R11 through capacitor C15. When AC-coupling is desired, remove the shunt and install capacitor C15. |
+| JU12 | Installed* | Connects INBP to JU13 position 1. Also shorts capacitor C16. |
+| JU12 | Open | Connects INBP to JU13 position 1 through capacitor C16. When AC-coupling is desired, remove the shunt and install capacitor C16. |
+| JU13 | 1-2* | Connects INBP to JU12 and C16 through R12 and R18 |
+| JU13 | 2-3 | Connects INBP to GND through R12 and R18 |
+| JU14 | Installed* | Connects OUTB to OUTB |
+| JU14 | Open | Connects OUTB to OUTB through capacitor C20. When AC-coupling is desired, remove the shunt and install capacitor C20. |
 
 - 4) Connect INAM to GND.
 - 5) Connect the positive terminal of the second precision voltage source to the INBP pad. Connect the negative terminal of the precision voltage source to GND.
@@ -197,9 +197,9 @@ Figure 4. MAX44251 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/12 | Initial release | - |
 
 <!-- image -->
 

@@ -32,18 +32,18 @@ Evaluates: MAX9288/MAX9290
 
 ## MAX9288/MAX9290 EV Kit Files
 
-| DESCRIPTION                      | DESCRIPTION                                |
-|----------------------------------|--------------------------------------------|
+| DESCRIPTION | DESCRIPTION |
+| - | - |
 | MAXSerDesEV-N_Vxxxx_ Install.EXE | Installs the EV kit files in your computer |
-| MAXSerDesEV-N.EXE                | Graphical user interface (GUI) program     |
+| MAXSerDesEV-N.EXE | Graphical user interface (GUI) program |
 
 ## Items Included in the EV Kit Package
 
-| DESCRIPTION                                            |   QTY |
-|--------------------------------------------------------|-------|
-| MAX9288 coax EV kit board or MAX9290 coax EV kit board |     1 |
-| 2m FAKRA coax cable assembly                           |     1 |
-| USB cable                                              |     1 |
+| DESCRIPTION | QTY |
+| - | - |
+| MAX9288 coax EV kit board or MAX9290 coax EV kit board | 1 |
+| 2m FAKRA coax cable assembly | 1 |
+| USB cable | 1 |
 
 <!-- image -->
 
@@ -158,96 +158,96 @@ The Cancel  -  Do  Not  Connect button  opens  the Evaluation  Kit window  witho
 
 ## Table 1. Deserializer Jumper Settings and Descriptions
 
-| JUMPER*       | SIGNAL         | DEFAULT POSITION   | FUNCTION                                                                                                                                                    |
-|---------------|----------------|--------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| AVDD18 (JU30) | AVDD 1.8V      | INT*               | AVDD 1.8V supplied internally                                                                                                                               |
-| AVDD18 (JU30) | AVDD 1.8V      | EXT                | AVDD 1.8V supplied through the AVDD18 terminal                                                                                                              |
-| AVDD33 (JU32) | AVDD 3.3V      | INT*               | AVDD 3.3V supplied internally                                                                                                                               |
-| AVDD33 (JU32) | AVDD 3.3V      | EXT                | AVDD 3.3V supplied through the AVDD33 terminal                                                                                                              |
-| DVDD18 (JU31) | JU_DVDD        | INT*               | DVDD 1.8V supplied internally                                                                                                                               |
-| DVDD18 (JU31) | JU_DVDD        | EXT                | DVDD 1.8V supplied through the DVDD18 terminal                                                                                                              |
-| IOVDD (JU33)  | IOVDD          | 3.3V*              | IOVDD supplied internally                                                                                                                                   |
-| IOVDD (JU33)  | IOVDD          | 2.5V               | IOVDD supplied internally                                                                                                                                   |
-| IOVDD (JU33)  | IOVDD          | 1.8V               | IOVDD supplied internally                                                                                                                                   |
-| IOVDD (JU33)  | IOVDD          | EXT                | IOVDD supplied through the IOVDD terminal                                                                                                                   |
-| J6            | IOVDD          | Short*             | Measure current drawn by U1 through the IOVDD pin                                                                                                           |
-| J6            | JU_VDDIO       | Short*             | VDDIO applied to U1                                                                                                                                         |
-| J6            | JU_VDDIO       | Open               | Connect amp meter to measure current drawn by U1 through the IOVDD pin                                                                                      |
-| JU3           | PCB main power | USB*               | 5V supplied from the USB port                                                                                                                               |
-| JU3           | PCB main power | REG                | 5V supplied from the external supply applied on the +5V terminal                                                                                            |
-| JU3           | PCB main power | +5VN               | Not an option in the rev P2 PCB. Warning: Power applied on the +5VIN ter- minals is directly applied to the board circuitry fighting with selection on JU3. |
+| JUMPER* | SIGNAL | DEFAULT POSITION | FUNCTION |
+| - | - | - | - |
+| AVDD18 (JU30) | AVDD 1.8V | INT* | AVDD 1.8V supplied internally |
+| AVDD18 (JU30) | AVDD 1.8V | EXT | AVDD 1.8V supplied through the AVDD18 terminal |
+| AVDD33 (JU32) | AVDD 3.3V | INT* | AVDD 3.3V supplied internally |
+| AVDD33 (JU32) | AVDD 3.3V | EXT | AVDD 3.3V supplied through the AVDD33 terminal |
+| DVDD18 (JU31) | JU_DVDD | INT* | DVDD 1.8V supplied internally |
+| DVDD18 (JU31) | JU_DVDD | EXT | DVDD 1.8V supplied through the DVDD18 terminal |
+| IOVDD (JU33) | IOVDD | 3.3V* | IOVDD supplied internally |
+| IOVDD (JU33) | IOVDD | 2.5V | IOVDD supplied internally |
+| IOVDD (JU33) | IOVDD | 1.8V | IOVDD supplied internally |
+| IOVDD (JU33) | IOVDD | EXT | IOVDD supplied through the IOVDD terminal |
+| J6 | IOVDD | Short* | Measure current drawn by U1 through the IOVDD pin |
+| J6 | JU_VDDIO | Short* | VDDIO applied to U1 |
+| J6 | JU_VDDIO | Open | Connect amp meter to measure current drawn by U1 through the IOVDD pin |
+| JU3 | PCB main power | USB* | 5V supplied from the USB port |
+| JU3 | PCB main power | REG | 5V supplied from the external supply applied on the +5V terminal |
+| JU3 | PCB main power | +5VN | Not an option in the rev P2 PCB. Warning: Power applied on the +5VIN ter- minals is directly applied to the board circuitry fighting with selection on JU3. |
 
 │
 
 Table 1. Jumper Settings/Descriptions (continued)
 
-| JUMPER*       | SIGNAL                 | DEFAULT POSITION   | FUNCTION                                                                                                                                          |
-|---------------|------------------------|--------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
-| BWS           | JU_BWS                 | L*                 | PCLKIN > 12.5MHz, 32-bit mode                                                                                                                     |
-| BWS           | JU_BWS                 | H                  | PCLKIN > 12.5MHz, 32-bit mode                                                                                                                     |
-| BWS           | JU_BWS                 | Open               | PCLKIN > 33.33MHz 27-bit high bandwidth                                                                                                           |
-| I2CSEL (JU18) | I2CSEL                 | L*                 | UART-to-UART or UART-to-I 2 C mode                                                                                                                |
-| I2CSEL (JU18) | I2CSEL                 | H                  | I 2 C-to-I 2 C mode                                                                                                                               |
-| GPI (JU24)    | GPI                    | L*                 | GPI pin pulled low                                                                                                                                |
-| GPI (JU24)    | GPI                    | H                  | GPI pin pulled high                                                                                                                               |
-| CX_TP (JU34)  | CXTP                   | L                  | STP Link (Table 5)                                                                                                                                |
-| CX_TP (JU34)  | CXTP                   | H*                 | Coax+ Link (Table 5)                                                                                                                              |
-| CDS           | CDS                    | L*                 | µC is connected at the serializer side                                                                                                            |
-| CDS           | CDS                    | H                  | µC is connected at the deserializer                                                                                                               |
-| HIM           | HIM                    | L*                 | Reveres channel in legacy mode                                                                                                                    |
-| HIM           | HIM                    | H                  | Reveres channel in high immunity mode                                                                                                             |
-| MS            | MS                     | L*                 | Base mode                                                                                                                                         |
-| MS            | MS                     | H                  | Bypass mode                                                                                                                                       |
-| PWDN          | PWDN                   | H*                 | Deserializer is powered on                                                                                                                        |
-| PWDN          | PWDN                   | L                  | Deserializer is powered off                                                                                                                       |
-| HS_RX         | RX/SDA                 | RX*                | UART-to-UART or UART-to-I 2 C mode                                                                                                                |
-| HS_RX         | RX/SDA                 | SDA                | I 2 C-to-I 2 C mode                                                                                                                               |
-| HS_RX         | RX/SDA                 | RX*                | UART-to-UART or UART-to-I 2 C mode                                                                                                                |
-| HS_RX         | RX/SDA                 | SDA                | I 2 C-to-I 2 C mode                                                                                                                               |
-| GPIO0 (JU16)  | GPIO0                  | L                  | GPIO0 pin is forced low                                                                                                                           |
-| GPIO0 (JU16)  | GPIO0                  | H                  | GPIO0 pin is forced high                                                                                                                          |
-| GPIO0 (JU16)  | GPIO0                  | Open*              | U1 drives GPIO0 pin                                                                                                                               |
-| GPIO1 (JU17)  | GPIO1                  | L                  | GPIO1 pin is forced low                                                                                                                           |
-| GPIO1 (JU17)  | GPIO1                  | H                  | GPIO1 pin is forced high                                                                                                                          |
-| GPIO1 (JU17)  | GPIO1                  | Open*              | U1 drives GPIO1 pin                                                                                                                               |
-| ADD0 (JU19)   | ADD0/CNTL0             | L*                 | See Table 5                                                                                                                                       |
-| ADD0 (JU19)   | ADD0/CNTL0             | H                  | See Table 5                                                                                                                                       |
-| ADD1 (JU20)   | ADD1/CNTL3             | L*                 | See Table 5                                                                                                                                       |
-| ADD1 (JU20)   | ADD1/CNTL3             | H                  | See Table 5                                                                                                                                       |
-| ADD2 (JU23)   | ADD2/CNTL2             | L*                 | See Table 5                                                                                                                                       |
-| ADD2 (JU23)   | ADD2/CNTL2             | H                  | See Table 5                                                                                                                                       |
-| J11           | VDD_REF                | Short*             | U8 and U37 level shifters supply is from internal 3.3V.                                                                                           |
-| J11           | VDD_REF                | Open               | U8 and U37 level shifters supply is applied externally through J12-1.                                                                             |
-| J12           | External µC connection | -                  | Apply external µC RX/SDA, TX/SCL, GND to pins as marked. The logic level can be selected from internal 3.3V (J11) or applied externally on pin 1. |
+| JUMPER* | SIGNAL | DEFAULT POSITION | FUNCTION |
+| - | - | - | - |
+| BWS | JU_BWS | L* | PCLKIN > 12.5MHz, 32-bit mode |
+| BWS | JU_BWS | H | PCLKIN > 12.5MHz, 32-bit mode |
+| BWS | JU_BWS | Open | PCLKIN > 33.33MHz 27-bit high bandwidth |
+| I2CSEL (JU18) | I2CSEL | L* | UART-to-UART or UART-to-I 2 C mode |
+| I2CSEL (JU18) | I2CSEL | H | I 2 C-to-I 2 C mode |
+| GPI (JU24) | GPI | L* | GPI pin pulled low |
+| GPI (JU24) | GPI | H | GPI pin pulled high |
+| CX_TP (JU34) | CXTP | L | STP Link (Table 5) |
+| CX_TP (JU34) | CXTP | H* | Coax+ Link (Table 5) |
+| CDS | CDS | L* | µC is connected at the serializer side |
+| CDS | CDS | H | µC is connected at the deserializer |
+| HIM | HIM | L* | Reveres channel in legacy mode |
+| HIM | HIM | H | Reveres channel in high immunity mode |
+| MS | MS | L* | Base mode |
+| MS | MS | H | Bypass mode |
+| PWDN | PWDN | H* | Deserializer is powered on |
+| PWDN | PWDN | L | Deserializer is powered off |
+| HS_RX | RX/SDA | RX* | UART-to-UART or UART-to-I 2 C mode |
+| HS_RX | RX/SDA | SDA | I 2 C-to-I 2 C mode |
+| HS_RX | RX/SDA | RX* | UART-to-UART or UART-to-I 2 C mode |
+| HS_RX | RX/SDA | SDA | I 2 C-to-I 2 C mode |
+| GPIO0 (JU16) | GPIO0 | L | GPIO0 pin is forced low |
+| GPIO0 (JU16) | GPIO0 | H | GPIO0 pin is forced high |
+| GPIO0 (JU16) | GPIO0 | Open* | U1 drives GPIO0 pin |
+| GPIO1 (JU17) | GPIO1 | L | GPIO1 pin is forced low |
+| GPIO1 (JU17) | GPIO1 | H | GPIO1 pin is forced high |
+| GPIO1 (JU17) | GPIO1 | Open* | U1 drives GPIO1 pin |
+| ADD0 (JU19) | ADD0/CNTL0 | L* | See Table 5 |
+| ADD0 (JU19) | ADD0/CNTL0 | H | See Table 5 |
+| ADD1 (JU20) | ADD1/CNTL3 | L* | See Table 5 |
+| ADD1 (JU20) | ADD1/CNTL3 | H | See Table 5 |
+| ADD2 (JU23) | ADD2/CNTL2 | L* | See Table 5 |
+| ADD2 (JU23) | ADD2/CNTL2 | H | See Table 5 |
+| J11 | VDD_REF | Short* | U8 and U37 level shifters supply is from internal 3.3V. |
+| J11 | VDD_REF | Open | U8 and U37 level shifters supply is applied externally through J12-1. |
+| J12 | External µC connection | - | Apply external µC RX/SDA, TX/SCL, GND to pins as marked. The logic level can be selected from internal 3.3V (J11) or applied externally on pin 1. |
 
 Table 1. Jumper Settings/Descriptions (continued)
 
-| JUMPER*   | SIGNAL                       | DEFAULT POSITION   | FUNCTION                                                                               |
-|-----------|------------------------------|--------------------|----------------------------------------------------------------------------------------|
-| J9        | U6 1st time programming pins | -                  | Factory use only                                                                       |
-| J3        | LMN1                         | Open               | Negative input (IN-) line fault monitor circuit on the serializer, J1 must be short.   |
-| J3        | LMN1                         | Short*             | Negative input (IN-) line fault monitor circuit on the deserializer, J1 must be open.  |
-| J1        | LMN1                         | Open*              | Negative input (IN-) line fault monitor circuit on the deserializer, J3 must be short. |
-| J1        | LMN1                         | Short              | Negative input (IN-) line fault monitor circuit on the serializer, J3 must be open.    |
-| J8        |                              | Open               | Positive input (IN+) line fault monitor circuit on the serializer, J1 must be short.   |
-| J8        |                              | Short*             | Positive input (IN+) line fault monitor circuit on the deserializer, J1 must be open.  |
-| J2        |                              | Open*              | Positive input (IN+) line fault monitor circuit on the deserializer, J3 must be short. |
-| J2        |                              | Short              | Positive input (IN+) line fault monitor circuit on the serializer, J3 must be open.    |
+| JUMPER* | SIGNAL | DEFAULT POSITION | FUNCTION |
+| - | - | - | - |
+| J9 | U6 1st time programming pins | - | Factory use only |
+| J3 | LMN1 | Open | Negative input (IN-) line fault monitor circuit on the serializer, J1 must be short. |
+| J3 | LMN1 | Short* | Negative input (IN-) line fault monitor circuit on the deserializer, J1 must be open. |
+| J1 | LMN1 | Open* | Negative input (IN-) line fault monitor circuit on the deserializer, J3 must be short. |
+| J1 | LMN1 | Short | Negative input (IN-) line fault monitor circuit on the serializer, J3 must be open. |
+| J8 |  | Open | Positive input (IN+) line fault monitor circuit on the serializer, J1 must be short. |
+| J8 |  | Short* | Positive input (IN+) line fault monitor circuit on the deserializer, J1 must be open. |
+| J2 |  | Open* | Positive input (IN+) line fault monitor circuit on the deserializer, J3 must be short. |
+| J2 |  | Short | Positive input (IN+) line fault monitor circuit on the serializer, J3 must be open. |
 
 Table 2. Device Address Selection
 
-| PIN   | PIN   | DEVICE ADDRESS (binary)   | DEVICE ADDRESS (binary)   | DEVICE ADDRESS (binary)   | DEVICE ADDRESS (binary)   | DEVICE ADDRESS (binary)   | DEVICE ADDRESS (binary)   | DEVICE ADDRESS (binary)   | DEVICE ADDRESS (binary)   | SERIALIZER DEVICE ADDRESS (hex)   | DESERIALIZER DEVICE ADDRESS (hex)   |
-|-------|-------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|-----------------------------------|-------------------------------------|
-| ADD1  | ADD0  | D7                        | D6                        | D5                        | D4                        | D3                        | D2                        | D1                        | D0                        | SERIALIZER DEVICE ADDRESS (hex)   | DESERIALIZER DEVICE ADDRESS (hex)   |
-| Low   | Low   | 1                         | 0                         | 0                         | X*                        | 0                         | 0                         | 0                         | R/W                       | 80                                | 90                                  |
-| Low   | High  | 1                         | 0                         | 0                         | X*                        | 0                         | 1                         | 0                         | R/W                       | 84                                | 94                                  |
-| Low   | Open  | 1                         | 0                         | 0                         | X*                        | 1                         | 0                         | 0                         | R/W                       | 88                                | 98                                  |
-| High  | Low   | 1                         | 1                         | 0                         | X*                        | 0                         | 0                         | 0                         | R/W                       | C0                                | D0                                  |
-| High  | High  | 1                         | 1                         | 0                         | X*                        | 0                         | 1                         | 0                         | R/W                       | C4                                | D4                                  |
-| High  | Open  | 1                         | 1                         | 0                         | X*                        | 1                         | 0                         | 0                         | R/W                       | C8                                | D8                                  |
-| Open  | Low   | 0                         | 1                         | 0                         | X*                        | 0                         | 0                         | 0                         | R/W                       | 40                                | 50                                  |
-| Open  | High  | 0                         | 1                         | 0                         | X*                        | 0                         | 1                         | 0                         | R/W                       | 44                                | 54                                  |
-| Open  | Open  | 0                         | 1                         | 0                         | X*                        | 1                         | 0                         | 0                         | R/W                       | 48                                | 58                                  |
+| PIN | PIN | DEVICE ADDRESS (binary) | DEVICE ADDRESS (binary) | DEVICE ADDRESS (binary) | DEVICE ADDRESS (binary) | DEVICE ADDRESS (binary) | DEVICE ADDRESS (binary) | DEVICE ADDRESS (binary) | DEVICE ADDRESS (binary) | SERIALIZER DEVICE ADDRESS (hex) | DESERIALIZER DEVICE ADDRESS (hex) |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| ADD1 | ADD0 | D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 | SERIALIZER DEVICE ADDRESS (hex) | DESERIALIZER DEVICE ADDRESS (hex) |
+| Low | Low | 1 | 0 | 0 | X* | 0 | 0 | 0 | R/W | 80 | 90 |
+| Low | High | 1 | 0 | 0 | X* | 0 | 1 | 0 | R/W | 84 | 94 |
+| Low | Open | 1 | 0 | 0 | X* | 1 | 0 | 0 | R/W | 88 | 98 |
+| High | Low | 1 | 1 | 0 | X* | 0 | 0 | 0 | R/W | C0 | D0 |
+| High | High | 1 | 1 | 0 | X* | 0 | 1 | 0 | R/W | C4 | D4 |
+| High | Open | 1 | 1 | 0 | X* | 1 | 0 | 0 | R/W | C8 | D8 |
+| Open | Low | 0 | 1 | 0 | X* | 0 | 0 | 0 | R/W | 40 | 50 |
+| Open | High | 0 | 1 | 0 | X* | 0 | 1 | 0 | R/W | 44 | 54 |
+| Open | Open | 0 | 1 | 0 | X* | 1 | 0 | 0 | R/W | 48 | 58 |
 
 │
 
@@ -420,78 +420,78 @@ Figure 13. MAX9275/MAX9279 Coax EV Kit Jumper Settings for Coax Link and I 2 C C
 
 ## MAX9288/MAX9290 EV Kit Bill of Materials
 
-| REF DESIGNATOR                                                                                        |   QTY | DESCRIPTION                                             | MFG. PART NO.         |
-|-------------------------------------------------------------------------------------------------------|-------|---------------------------------------------------------|-----------------------|
-| +5VIN GND GND HS_AVDD18 HS_AVDD33 HS_DVDD18 HS_IOVDD                                                  |     7 | Wire Loop 297 SILVER 100 FT Wire Loop 297 SILVER 100 FT | 9020 Buss / 297 SV005 |
-| C1 C3 C5 C8 C10-11 C13 C23 C25 C47 C59 C91-92 C101-104 C108 C110 C114 C117 C120-121 C124-125 C131-132 |    27 | CAP CER 0.1UF 25V 10% X7R 0603                          | GRM155R61C104K        |
-| C2 C6-7 C34 C109                                                                                      |     5 | CAP CER 10UF 16V 20% X7R 1206                           | GRM31CR71C106K        |
-| C4 C9 C12 C18 C20 C21 C118 C133                                                                       |     8 | CAP CER 10UF 16V 20% JB 0603                            | JMK107BJ106MA-T       |
-| C14-15                                                                                                |     2 | CAP CER 0.22UF 50V 10% X7R 0805                         | CGJ4J2X7R1H224K125AA  |
-| C16 C17 C19 C58 C66-71 C80-82 C85 C89 C99 C115- 116                                                   |    18 | CAP CER 4.7UF 6.3V 20% X5R 0603                         | ECJ-1VB0J475K         |
-| C42-43 C53 C64 C86 C93 C100                                                                           |     7 | CAP CER 3.3UF 4.0V X5R 0402                             | AMK105BJ335MV-F       |
-| C45-46 C48-52 C54 C62                                                                                 |     9 | CAP CER 0.1UF 16V 10% X7R 0402                          | GRM155R61A104K        |
-| C65 C72-79 C119                                                                                       |    10 | CAP CER 1000PF 50V 10% X7R 0402                         | C1005X7R1H102K        |
-| C87-88 C94 C97-98 C105 C111-113                                                                       |     9 | CAP CER 0.1UF 10V 10% X5R 0201                          | GRM033R61A104K        |
-| C96                                                                                                   |     1 | CAP CER 100UF 6.3V Y5V 1210                             | GRM32EF50J107ZE20L    |
-| C106-107 C122-123                                                                                     |     4 | CAP CER 22PF 50V 5% NP0 0603                            | C1608C0G1H220J        |
-| FB3 FB5-15 FB19                                                                                       |    13 | FILTER CHIP 120 OHM 3A 0603                             | BLM18SG121TN1D        |
-| H1                                                                                                    |     1 | CONN HEADER 72POS .100 DUAL TIN                         | PEC36DAAN             |
-| IN+ IN-                                                                                               |     2 | FAKRA - HF RIGHT ANGLE PLUG                             | PE44651Z              |
-| J1-6 J8                                                                                               |     7 | 2-Pin Male (cut-to-fit) Header .1 Center                | 929647-09-36-I        |
-| J7                                                                                                    |     1 | CONN PWR JACK 2.1X5.5MM HIGH CUR                        | PJ-002AH              |
-| J9 J12                                                                                                |     2 | 4-Pin Male (cut-to-fit) Header .1 Center                | 929647-09-36-I        |
-| J10                                                                                                   |     1 | CONN MINI B USB R/A SMD                                 | 1734035-1             |
-| J14                                                                                                   |     1 | DO NOT POPULATE 4-Pin Male (cut-to-fit) Header Center   | 929647-09-36-I        |
-| JU2-3 JU5-7 JU15-20 JU22-32 JU34 JU_USR1-3 JU_VDD_REF                                                 |    27 | 3-Pin Male (cut-to-fit) Header .1 Center                | 929647-09-36-I        |
-| JU33                                                                                                  |     1 | 5-Pin Male (cut-to-fit) Header .1 Center                | 929647-09-36-I        |
-| LED11-15 LED17-18 LED20-21 LED_PWR LED_UC                                                             |    11 | LED 650NM RED WTR CLR 0805 SMD                          | SML-210VTT86          |
-| LED10 LED_TOCONFIG                                                                                    |     2 | LED 570NM GREEN WTR CLR 0805 SMD                        | SML-210MTT86          |
-| R1 R3                                                                                                 |     2 | RES 49.9K OHM 1/10W 1% 0603 SMD                         | ERJ-3EKF4992V         |
-| R2 R26 R59 R85 R93                                                                                    |     5 | RES 24.9K OHM 1/10W 1% 0603 SMD                         | CRCW060324K9FKEA      |
-| R4 R12 R55 R57 R107-108 R112                                                                          |     9 | RES 10K OHM 1/10W 5% 0603 SMD                           | ERJ-3GEYJ103V         |
-| R5 R22 R25 R38                                                                                        |     4 | RES 10 OHM 1/10W 5% 0603 SMD                            | ERJ-3GEYJ270V         |
-| R6 R11                                                                                                |     2 | RES 4.99K OHM 1/10W 1% 0603 SMD                         | ERJ-3EKF4991V         |
-| R7 R19                                                                                                |     2 | RES 45.3K OHM 1/10W 1% 0603 SMD                         | ERJ-3EKF4532V         |
-| R8-10 R13-15 R18 R24 R29 R39 R34-37 R42 R44 R48 R50 R58 R62-64 R69 R77 R113                           |    25 | RES 1K OHM 1/10W 1% 0603 SMD                            | CR0603-FX-1001ELF     |
-| R16                                                                                                   |     1 | RES 41.2K OHM 1/10W 1% 0603 SMD                         | CRCW060341K2FKEA      |
-| R17 R61 R66                                                                                           |     1 | RES 4.7K OHM 1/10W 5% 0603 SMD                          | ERJ-3GEYJ472V         |
-| R21                                                                                                   |     1 | RES 30.1K OHM 1/10W 1% 0603 SMD                         | ERJ-3EKF3012V         |
+| REF DESIGNATOR | QTY | DESCRIPTION | MFG. PART NO. |
+| - | - | - | - |
+| +5VIN GND GND HS_AVDD18 HS_AVDD33 HS_DVDD18 HS_IOVDD | 7 | Wire Loop 297 SILVER 100 FT Wire Loop 297 SILVER 100 FT | 9020 Buss / 297 SV005 |
+| C1 C3 C5 C8 C10-11 C13 C23 C25 C47 C59 C91-92 C101-104 C108 C110 C114 C117 C120-121 C124-125 C131-132 | 27 | CAP CER 0.1UF 25V 10% X7R 0603 | GRM155R61C104K |
+| C2 C6-7 C34 C109 | 5 | CAP CER 10UF 16V 20% X7R 1206 | GRM31CR71C106K |
+| C4 C9 C12 C18 C20 C21 C118 C133 | 8 | CAP CER 10UF 16V 20% JB 0603 | JMK107BJ106MA-T |
+| C14-15 | 2 | CAP CER 0.22UF 50V 10% X7R 0805 | CGJ4J2X7R1H224K125AA |
+| C16 C17 C19 C58 C66-71 C80-82 C85 C89 C99 C115- 116 | 18 | CAP CER 4.7UF 6.3V 20% X5R 0603 | ECJ-1VB0J475K |
+| C42-43 C53 C64 C86 C93 C100 | 7 | CAP CER 3.3UF 4.0V X5R 0402 | AMK105BJ335MV-F |
+| C45-46 C48-52 C54 C62 | 9 | CAP CER 0.1UF 16V 10% X7R 0402 | GRM155R61A104K |
+| C65 C72-79 C119 | 10 | CAP CER 1000PF 50V 10% X7R 0402 | C1005X7R1H102K |
+| C87-88 C94 C97-98 C105 C111-113 | 9 | CAP CER 0.1UF 10V 10% X5R 0201 | GRM033R61A104K |
+| C96 | 1 | CAP CER 100UF 6.3V Y5V 1210 | GRM32EF50J107ZE20L |
+| C106-107 C122-123 | 4 | CAP CER 22PF 50V 5% NP0 0603 | C1608C0G1H220J |
+| FB3 FB5-15 FB19 | 13 | FILTER CHIP 120 OHM 3A 0603 | BLM18SG121TN1D |
+| H1 | 1 | CONN HEADER 72POS .100 DUAL TIN | PEC36DAAN |
+| IN+ IN- | 2 | FAKRA - HF RIGHT ANGLE PLUG | PE44651Z |
+| J1-6 J8 | 7 | 2-Pin Male (cut-to-fit) Header .1 Center | 929647-09-36-I |
+| J7 | 1 | CONN PWR JACK 2.1X5.5MM HIGH CUR | PJ-002AH |
+| J9 J12 | 2 | 4-Pin Male (cut-to-fit) Header .1 Center | 929647-09-36-I |
+| J10 | 1 | CONN MINI B USB R/A SMD | 1734035-1 |
+| J14 | 1 | DO NOT POPULATE 4-Pin Male (cut-to-fit) Header Center | 929647-09-36-I |
+| JU2-3 JU5-7 JU15-20 JU22-32 JU34 JU_USR1-3 JU_VDD_REF | 27 | 3-Pin Male (cut-to-fit) Header .1 Center | 929647-09-36-I |
+| JU33 | 1 | 5-Pin Male (cut-to-fit) Header .1 Center | 929647-09-36-I |
+| LED11-15 LED17-18 LED20-21 LED_PWR LED_UC | 11 | LED 650NM RED WTR CLR 0805 SMD | SML-210VTT86 |
+| LED10 LED_TOCONFIG | 2 | LED 570NM GREEN WTR CLR 0805 SMD | SML-210MTT86 |
+| R1 R3 | 2 | RES 49.9K OHM 1/10W 1% 0603 SMD | ERJ-3EKF4992V |
+| R2 R26 R59 R85 R93 | 5 | RES 24.9K OHM 1/10W 1% 0603 SMD | CRCW060324K9FKEA |
+| R4 R12 R55 R57 R107-108 R112 | 9 | RES 10K OHM 1/10W 5% 0603 SMD | ERJ-3GEYJ103V |
+| R5 R22 R25 R38 | 4 | RES 10 OHM 1/10W 5% 0603 SMD | ERJ-3GEYJ270V |
+| R6 R11 | 2 | RES 4.99K OHM 1/10W 1% 0603 SMD | ERJ-3EKF4991V |
+| R7 R19 | 2 | RES 45.3K OHM 1/10W 1% 0603 SMD | ERJ-3EKF4532V |
+| R8-10 R13-15 R18 R24 R29 R39 R34-37 R42 R44 R48 R50 R58 R62-64 R69 R77 R113 | 25 | RES 1K OHM 1/10W 1% 0603 SMD | CR0603-FX-1001ELF |
+| R16 | 1 | RES 41.2K OHM 1/10W 1% 0603 SMD | CRCW060341K2FKEA |
+| R17 R61 R66 | 1 | RES 4.7K OHM 1/10W 5% 0603 SMD | ERJ-3GEYJ472V |
+| R21 | 1 | RES 30.1K OHM 1/10W 1% 0603 SMD | ERJ-3EKF3012V |
 
 │
 
 ## MAX9288/MAX9290 EV Kit Bill of Materials (continued)
 
-| REF DESIGNATOR                                                                  |   QTY | DESCRIPTION                                                                                  | MFG. PART NO.                                 |
-|---------------------------------------------------------------------------------|-------|----------------------------------------------------------------------------------------------|-----------------------------------------------|
-| R27 R101-102                                                                    |     5 | RES 27 OHM 1/10W 5% 0603 SMD                                                                 | ERJ-3GEYJ270V                                 |
-| R43 R45 R49 R54                                                                 |     4 | RES 30.0K OHM 1/10W 1% 0603 SMD                                                              | CRCW060330K0FKEA                              |
-| R60                                                                             |     1 | RES 0.0 OHM 1/10W 0201 SMD                                                                   | ERJ-1GN0R00C                                  |
-| R67-68 R70-73 R78-79 R81                                                        |     9 | RES 0.0 OHM 1/10W 0201 SMD                                                                   | ERJ-1GN0R00C                                  |
-| R94                                                                             |     1 | RES 240 OHM 1/10W 5% 0603 SMD                                                                | ERJ-3GEYJ241V                                 |
-| R95                                                                             |     1 | Thick Film Resistors - SMD 1/10watt 715ohms 1%                                               | CRCW0603715RFKEA                              |
-| R103                                                                            |     1 | RES 1.5K OHM 1/10W 1% 0603 SMD                                                               | ERJ-3GEYJ152V                                 |
-| R104                                                                            |     1 | RES 470 OHM 1/10W 5% 0603 SMD                                                                | ERJ-3GEYJ471V                                 |
-| SW122                                                                           |     1 | SWITCH TACTILE SPST-NO 0.02A 15V                                                             | EVQ-PAD09K                                    |
-| TP5-6 TP_ADD0-2 TP_ERR TP_GPIO0-1 TP_HIM TP_INTOUT TP_LFLT TP_LOCK TP_RES TP_WS |    14 | TEST POINT PC MINI .040D RED"                                                                | 5000K-ND                                      |
-| U1                                                                              |     1 | 3.12 Gbps GMSL Deserializer with CSI-2 Output and Programmable Coax or STP Cable Input       | MAX9288GTM/V+                                 |
-| U1                                                                              |     1 | 3.12 Gbps GMSL Deserializer with CSI-2 Output and Programmable Coax or STP Cable Input       | MAX9288GTM+                                   |
-| U1                                                                              |     1 | 3.12 Gbps GMSL Deserializer with CSI-2 Output and Programmable Coax or STP Cable Input, HDCP | MAX9290GTM/V+                                 |
-| U1                                                                              |     1 | 3.12 Gbps GMSL Deserializer with CSI-2 Output and Programmable Coax or STP Cable Input, HDCP | MAX9290GTM+                                   |
-| U10                                                                             |     1 | IC USB FS SERIAL UART 32-LQFP                                                                | FT232BL-REEL                                  |
-| U2-5                                                                            |     4 | 500mA Low Dropout Linear Regulator                                                           | MAX1792EUA33                                  |
-| U36                                                                             |     1 | Linear Regulators - Standard 3Pin 1.5A Adj Vltg Reg                                          | LM317KTTR                                     |
-| U6                                                                              |     1 | NUC140_LQFP_100                                                                              | NUC140VE3CN or NUC130VE3CN                    |
-| U7                                                                              |     1 | TOSHIBA-TC358746XBG Functional Specification                                                 | TC358746XBG                                   |
-| U8 U37                                                                          |     2 | ±15kV ESD-Protected, 1A, 16Mbps, Dual/Quad                                                   | MAX3378EEUD+                                  |
-| U15 U21-22 U24-26 U28-29 U31-32                                                 |    10 | IC 2-IN EXCL-OR GATE 5TSSOP                                                                  | 74LVC1G86GW                                   |
-| X1                                                                              |     1 | MAXIM LOGO                                                                                   |                                               |
-| X2-5                                                                            |     4 | Mounting Hole                                                                                | N/A                                           |
-| Y1                                                                              |     1 | CRYSTAL 6.0MHZ 20PF SMD                                                                      | FQ1045A-6                                     |
-| Y2                                                                              |     1 | Crystals12MHz 30ppm -20C +70C 631-1013-1-ND                                                  | ABLS-14.7456MHZ-B4-T                          |
-| Y4                                                                              |     1 | OSC MEMS 19.200 MHZ SMD                                                                      | ASEMB-19.200MHZ-LY-T                          |
-| -                                                                               |     1 | PCB: MAX9288/MAX9290COAX EVKIT                                                               | MAXIM                                         |
-| -                                                                               |     1 | Cable, Coax, FAKRA Cable (2m)                                                                | Rosenberger North America 02E-59K1-59K1-02000 |
-| -                                                                               |     1 | CABLE, USB-A MALE to USB-mini MALE 6' BEIGE                                                  |                                               |
+| REF DESIGNATOR | QTY | DESCRIPTION | MFG. PART NO. |
+| - | - | - | - |
+| R27 R101-102 | 5 | RES 27 OHM 1/10W 5% 0603 SMD | ERJ-3GEYJ270V |
+| R43 R45 R49 R54 | 4 | RES 30.0K OHM 1/10W 1% 0603 SMD | CRCW060330K0FKEA |
+| R60 | 1 | RES 0.0 OHM 1/10W 0201 SMD | ERJ-1GN0R00C |
+| R67-68 R70-73 R78-79 R81 | 9 | RES 0.0 OHM 1/10W 0201 SMD | ERJ-1GN0R00C |
+| R94 | 1 | RES 240 OHM 1/10W 5% 0603 SMD | ERJ-3GEYJ241V |
+| R95 | 1 | Thick Film Resistors - SMD 1/10watt 715ohms 1% | CRCW0603715RFKEA |
+| R103 | 1 | RES 1.5K OHM 1/10W 1% 0603 SMD | ERJ-3GEYJ152V |
+| R104 | 1 | RES 470 OHM 1/10W 5% 0603 SMD | ERJ-3GEYJ471V |
+| SW122 | 1 | SWITCH TACTILE SPST-NO 0.02A 15V | EVQ-PAD09K |
+| TP5-6 TP_ADD0-2 TP_ERR TP_GPIO0-1 TP_HIM TP_INTOUT TP_LFLT TP_LOCK TP_RES TP_WS | 14 | TEST POINT PC MINI .040D RED" | 5000K-ND |
+| U1 | 1 | 3.12 Gbps GMSL Deserializer with CSI-2 Output and Programmable Coax or STP Cable Input | MAX9288GTM/V+ |
+| U1 | 1 | 3.12 Gbps GMSL Deserializer with CSI-2 Output and Programmable Coax or STP Cable Input | MAX9288GTM+ |
+| U1 | 1 | 3.12 Gbps GMSL Deserializer with CSI-2 Output and Programmable Coax or STP Cable Input, HDCP | MAX9290GTM/V+ |
+| U1 | 1 | 3.12 Gbps GMSL Deserializer with CSI-2 Output and Programmable Coax or STP Cable Input, HDCP | MAX9290GTM+ |
+| U10 | 1 | IC USB FS SERIAL UART 32-LQFP | FT232BL-REEL |
+| U2-5 | 4 | 500mA Low Dropout Linear Regulator | MAX1792EUA33 |
+| U36 | 1 | Linear Regulators - Standard 3Pin 1.5A Adj Vltg Reg | LM317KTTR |
+| U6 | 1 | NUC140_LQFP_100 | NUC140VE3CN or NUC130VE3CN |
+| U7 | 1 | TOSHIBA-TC358746XBG Functional Specification | TC358746XBG |
+| U8 U37 | 2 | ±15kV ESD-Protected, 1A, 16Mbps, Dual/Quad | MAX3378EEUD+ |
+| U15 U21-22 U24-26 U28-29 U31-32 | 10 | IC 2-IN EXCL-OR GATE 5TSSOP | 74LVC1G86GW |
+| X1 | 1 | MAXIM LOGO |  |
+| X2-5 | 4 | Mounting Hole | N/A |
+| Y1 | 1 | CRYSTAL 6.0MHZ 20PF SMD | FQ1045A-6 |
+| Y2 | 1 | Crystals12MHz 30ppm -20C +70C 631-1013-1-ND | ABLS-14.7456MHZ-B4-T |
+| Y4 | 1 | OSC MEMS 19.200 MHZ SMD | ASEMB-19.200MHZ-LY-T |
+| - | 1 | PCB: MAX9288/MAX9290COAX EVKIT | MAXIM |
+| - | 1 | Cable, Coax, FAKRA Cable (2m) | Rosenberger North America 02E-59K1-59K1-02000 |
+| - | 1 | CABLE, USB-A MALE to USB-mini MALE 6' BEIGE |  |
 
 │
 
@@ -563,11 +563,11 @@ MAX9288/MAX9290 EV Kit-PCB06
 
 ## Ordering Information
 
-| PART               | TYPE        |
-|--------------------|-------------|
-| MAX9288 COAXEVKIT# | EV Kit      |
-| MAX9290 COAXEVKIT# | EV Kit      |
-| MAXCOAX2STP-HSD#   | Adapter Kit |
+| PART | TYPE |
+| - | - |
+| MAX9288 COAXEVKIT# | EV Kit |
+| MAX9290 COAXEVKIT# | EV Kit |
+| MAXCOAX2STP-HSD# | Adapter Kit |
 
 # Denotes RoHS compliant.
 
@@ -580,9 +580,9 @@ Note: The MAX9288 and MAX9290 deserializer coax EV kits are normally ordered wit
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/19            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

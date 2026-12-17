@@ -18,39 +18,39 @@ The MAX3875 EV kit comes configured for +3.3V operation and consumes approximate
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART         | TEMP. RANGE    | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX3875EVKIT | -40°C to +85°C | 5mm 32 TQFP  |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3875EVKIT | -40°C to +85°C | 5mm 32 TQFP |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION                                          |   QTY | DESCRIPTION                              |
-|------------------------------------------------------|-------|------------------------------------------|
-| C1, C2, C3, C5-C10, C13, C14, C15, C21-C26, C29, C30 |    20 | 0.1µF, 25V min ceramic capaci- tors      |
-| C11                                                  |     1 | Open                                     |
-| C12                                                  |     1 | 1µF, 10V min X7R ceramic capacitor       |
-| C19                                                  |     1 | 33µF, ±20%, 10V min tantalum capacitor   |
-| C20                                                  |     1 | 2.2µF, 25V min ceramic capaci- tor       |
-| U1                                                   |     1 | MAX3875EHJ (5mm 32-pin TQFP)             |
-| L1, L2, L3                                           |     3 | 56nH inductors Coilcraft* 0805HS-560TKBC |
-| R1                                                   |     1 | 392 Ω , 1% resistor                      |
-| R7, R11, R15, R19                                    |     4 | 24 Ω , 5% resistors                      |
-| R8, R12, R16, R20                                    |     4 | 27 Ω , 5% resistors                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3, C5-C10, C13, C14, C15, C21-C26, C29, C30 | 20 | 0.1µF, 25V min ceramic capaci- tors |
+| C11 | 1 | Open |
+| C12 | 1 | 1µF, 10V min X7R ceramic capacitor |
+| C19 | 1 | 33µF, ±20%, 10V min tantalum capacitor |
+| C20 | 1 | 2.2µF, 25V min ceramic capaci- tor |
+| U1 | 1 | MAX3875EHJ (5mm 32-pin TQFP) |
+| L1, L2, L3 | 3 | 56nH inductors Coilcraft* 0805HS-560TKBC |
+| R1 | 1 | 392 Ω , 1% resistor |
+| R7, R11, R15, R19 | 4 | 24 Ω , 5% resistors |
+| R8, R12, R16, R20 | 4 | 27 Ω , 5% resistors |
 
-| DESIGNATION                                          |   QTY | DESCRIPTION                 |
-|------------------------------------------------------|-------|-----------------------------|
-| R9, R13, R17, R21                                    |     4 | 130 Ω , 1% resistors        |
-| R10, R14, R18, R22                                   |     4 | 220 Ω , 5% resistors        |
-| R25, R28                                             |     1 | 10k Ω , 5% resistors        |
-| R26                                                  |     1 | 10k Ω variable resistor     |
-| LOL , GND, +3.3V                                     |     3 | Test points                 |
-| JP2                                                  |     1 | 2-pin header (0.1" centers) |
-| JP10                                                 |     1 | 3-pin header (0.1" centers) |
-| JP2, JP10                                            |     2 | Shunts                      |
-| SDI+, SDI-, SLBI+, SLBI-, SCLKO+, SCLKO-, SDO+, SDO- |     8 | Edge-mount SMA connectors   |
-| D1                                                   |     1 | Red LED                     |
-| None                                                 |     1 | MAX3875 evaluation kit      |
-| None                                                 |     1 | MAX3875 data sheet          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R9, R13, R17, R21 | 4 | 130 Ω , 1% resistors |
+| R10, R14, R18, R22 | 4 | 220 Ω , 5% resistors |
+| R25, R28 | 1 | 10k Ω , 5% resistors |
+| R26 | 1 | 10k Ω variable resistor |
+| LOL , GND, +3.3V | 3 | Test points |
+| JP2 | 1 | 2-pin header (0.1" centers) |
+| JP10 | 1 | 3-pin header (0.1" centers) |
+| JP2, JP10 | 2 | Shunts |
+| SDI+, SDI-, SLBI+, SLBI-, SCLKO+, SCLKO-, SDO+, SDO- | 8 | Edge-mount SMA connectors |
+| D1 | 1 | Red LED |
+| None | 1 | MAX3875 evaluation kit |
+| None | 1 | MAX3875 data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 
@@ -102,11 +102,11 @@ Figure 1. ECL Interface to Test Equipment
 
 ## Table 1. Jumpers and Test Points
 
-| NAME   | TYPE       | DESCRIPTION                                                                                                                      | NORMAL POSITION    |
-|--------|------------|----------------------------------------------------------------------------------------------------------------------------------|--------------------|
-| JP2    | 2-Pin      | Disables the Phase Adjustment (R26)                                                                                              | Shorted (disabled) |
-| JP10   | 3-Pin      | Used to select between the serial data input (labeled SDI EN) and the system loopback function (labeled SLBI EN) of the MAX3875. | -                  |
-| LOL    | Test Point | Used to monitor LOL voltage level                                                                                                | -                  |
+| NAME | TYPE | DESCRIPTION | NORMAL POSITION |
+| - | - | - | - |
+| JP2 | 2-Pin | Disables the Phase Adjustment (R26) | Shorted (disabled) |
+| JP10 | 3-Pin | Used to select between the serial data input (labeled SDI EN) and the system loopback function (labeled SLBI EN) of the MAX3875. | - |
+| LOL | Test Point | Used to monitor LOL voltage level | - |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

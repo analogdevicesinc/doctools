@@ -66,18 +66,18 @@ The  device's  MODE  pin  can  be  used  to  select  among forced  PWM and skip 
 
 ## Table 1. Enable Control (JU1)
 
-| SHUNT POSITION   | EN PIN           | EV KIT'S OUTPUT   |
-|------------------|------------------|-------------------|
-| 1-2*             | Connected to IN  | Enabled           |
-| 2-3              | Connected to GND | Disabled          |
+| SHUNT POSITION | EN PIN | EV KIT'S OUTPUT |
+| - | - | - |
+| 1-2* | Connected to IN | Enabled |
+| 2-3 | Connected to GND | Disabled |
 
 ## Table 2. MODE Selection (JU2)
 
-| SHUNT POSITION   | MODE PIN         | MODE OF OPERATION   |
-|------------------|------------------|---------------------|
-| 1-2              | Connected to IN  | Skip Mode           |
-| 2-3              | Connected to GND | Forced-PWM Mode     |
-| Open*            | Unconnected      | Skip Mode           |
+| SHUNT POSITION | MODE PIN | MODE OF OPERATION |
+| - | - | - |
+| 1-2 | Connected to IN | Skip Mode |
+| 2-3 | Connected to GND | Forced-PWM Mode |
+| Open* | Unconnected | Skip Mode |
 
 ## Evaluates: MAX17620
 
@@ -93,15 +93,15 @@ Table  3  summarizes  R1  and  R2  values  needed  to configure  the  EV  kit  o
 
 ## Table 3. Adjusting Output Voltage (R1, R2)
 
-| R1 (kΩ)   |   R2 (kΩ) |   OUTPUT VOLTAGE (V) |
-|-----------|-----------|----------------------|
-| 24*       |      27.4 |                  1.5 |
-| 24*       |      19.1 |                  1.8 |
-| 24*       |        16 |                  2.0 |
-| 24*       |      11.3 |                  2.5 |
-| 24*       |      8.66 |                  3.0 |
-| 24*       |      7.68 |                  3.3 |
-| 24*       |      7.41 |                  3.4 |
+| R1 (kΩ) | R2 (kΩ) | OUTPUT VOLTAGE (V) |
+| - | - | - |
+| 24* | 27.4 | 1.5 |
+| 24* | 19.1 | 1.8 |
+| 24* | 16 | 2.0 |
+| 24* | 11.3 | 2.5 |
+| 24* | 8.66 | 3.0 |
+| 24* | 7.68 | 3.3 |
+| 24* | 7.41 | 3.4 |
 
 ## EV Kit Performance
 
@@ -339,11 +339,11 @@ Figure 4. MAX17620 EV Kit Solder Mask-Component Side
 
 ## Component Suppliers
 
-| SUPPLIER        | PHONE        | WEBSITE                |
-|-----------------|--------------|------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Americas | 800-241-6574 | www.murataamericas.com |
-| Kemet           | 877-695-3638 | www.kemet.com          |
-| Vishay Dale     | 402-563-6866 | www.vishay.com         |
+| Kemet | 877-695-3638 | www.kemet.com |
+| Vishay Dale | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX17620 when contacting these component suppliers.
 
@@ -357,8 +357,8 @@ Figure 5. MAXM17543 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE    |
-|----------------|---------|
+| PART | TYPE |
+| - | - |
 | MAX17620EVKIT# | EV K it |
 
 # Denotes RoHS compliant.
@@ -369,9 +369,9 @@ Evaluates: MAX17620
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

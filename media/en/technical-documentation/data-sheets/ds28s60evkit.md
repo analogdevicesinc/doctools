@@ -11,12 +11,12 @@ Ordering Information appears at end of data sheet.
 
 ## EV Kit Contents
 
-|   QTY | DESCRIPTION                                            |
-|-------|--------------------------------------------------------|
-|     5 | DS28S60Q+ DeepCover SPI Secure Authenticator (12 TDFN) |
-|     1 | DS9121EQ+ Socket Board (12 TDFN)                       |
-|     1 | DS9482P# USB to I 2 C/SPI/1-Wire Adapter               |
-|     1 | USB Type-A to Micro-USB Type-B Cable                   |
+| QTY | DESCRIPTION |
+| - | - |
+| 5 | DS28S60Q+ DeepCover SPI Secure Authenticator (12 TDFN) |
+| 1 | DS9121EQ+ Socket Board (12 TDFN) |
+| 1 | DS9482P# USB to I 2 C/SPI/1-Wire Adapter |
+| 1 | USB Type-A to Micro-USB Type-B Cable |
 
 Windows is a registered trademark of Microsoft Corporation.
 
@@ -129,34 +129,34 @@ The  DS28S60  EV  kit  program  is  designed  as  a  usage  example.  The  GUI  
 
 Table 1. GUI Setup and Usage Flows Supported
 
-| FLOW                    | DESCRIPTION                                                                                                                                                                        |
-|-------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Generic Commands        | Generic DS28S60 commands without SHA or ECDSA encryption, authentication, or protection. (e.g., Read Device, Read and Write Memory, Set and Read Protection and RNG function)      |
-| ECDSA Functions*        | Examples to set up device for ECDSA authentication, certificate generation and verification. Examples for ECDSA encryption, authentication, signature generation and verification. |
-| HMAC SHA-256 Functions* | Examples provided to setup device for HMAC authentication and verification and for HMAC encryption, authentication and the SHA-256 Generator.                                      |
-| AES Bulk Encrypt*       | Examples to execute the DS28S60 AES Bulk Encrypt feature.                                                                                                                          |
-| AES Bulk Decrypt*       | Examples to execute the DS28S60 AES Bulk Decrypt feature.                                                                                                                          |
+| FLOW | DESCRIPTION |
+| - | - |
+| Generic Commands | Generic DS28S60 commands without SHA or ECDSA encryption, authentication, or protection. (e.g., Read Device, Read and Write Memory, Set and Read Protection and RNG function) |
+| ECDSA Functions* | Examples to set up device for ECDSA authentication, certificate generation and verification. Examples for ECDSA encryption, authentication, signature generation and verification. |
+| HMAC SHA-256 Functions* | Examples provided to setup device for HMAC authentication and verification and for HMAC encryption, authentication and the SHA-256 Generator. |
+| AES Bulk Encrypt* | Examples to execute the DS28S60 AES Bulk Encrypt feature. |
+| AES Bulk Decrypt* | Examples to execute the DS28S60 AES Bulk Decrypt feature. |
 
 ## DS28S60 EV Kit Bill of Materials
 
-| DESIGNATOR   |   QTY | DESCRIPTION                       | MANUFACTURER                    | PART NO.          |
-|--------------|-------|-----------------------------------|---------------------------------|-------------------|
-| U1           |     1 | DS28S60 12P TDFN 3x3 socket       | Plastronics                     | 12QN50S33030      |
-| C1           |     1 | CAP CER 1µF 25V X7R 0603          | Kemet                           | 06033C105KAT2A    |
-| J1           |     1 | CONN HEADER R/A 12POS 2.54MM      | Sullins Connector Solutions     | PRPC006DBAN-M71RC |
-| J2           |     1 | CONN RCPT 12POS 0.1 TIN PCB R/A   | Samtec Inc.                     | SSW-106-02-T-D-RA |
-| JB1          |     1 | 2P jumper block                   | Sullins Connector Solutions     | PEC02SAAN         |
-| JP1          |     1 | HDR, BRKWAY,.100 3POS VERT,0.318' | Tyco Electronics                | 9-146276-0        |
-| R1           |     1 | RES SMD 10KΩ 1% 1/10W 0603        | Panasonic Electronic Components | ERJ-3EKF1002V     |
-| SW1          |     1 | SWITCH TACTILE SPST-NO 0.05A 32V  | C&K Components                  | KSR221GLFS        |
-| TP1-TP7      |     7 | Test points                       | Keystone Electronics            | 36-5011-ND        |
+| DESIGNATOR | QTY | DESCRIPTION | MANUFACTURER | PART NO. |
+| - | - | - | - | - |
+| U1 | 1 | DS28S60 12P TDFN 3x3 socket | Plastronics | 12QN50S33030 |
+| C1 | 1 | CAP CER 1µF 25V X7R 0603 | Kemet | 06033C105KAT2A |
+| J1 | 1 | CONN HEADER R/A 12POS 2.54MM | Sullins Connector Solutions | PRPC006DBAN-M71RC |
+| J2 | 1 | CONN RCPT 12POS 0.1 TIN PCB R/A | Samtec Inc. | SSW-106-02-T-D-RA |
+| JB1 | 1 | 2P jumper block | Sullins Connector Solutions | PEC02SAAN |
+| JP1 | 1 | HDR, BRKWAY,.100 3POS VERT,0.318' | Tyco Electronics | 9-146276-0 |
+| R1 | 1 | RES SMD 10KΩ 1% 1/10W 0603 | Panasonic Electronic Components | ERJ-3EKF1002V |
+| SW1 | 1 | SWITCH TACTILE SPST-NO 0.05A 32V | C&K Components | KSR221GLFS |
+| TP1-TP7 | 7 | Test points | Keystone Electronics | 36-5011-ND |
 
 Evaluates: DS28S60
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | DS28S60EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -187,10 +187,10 @@ Evaluates: DS28S60
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                              | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------------------|-----------------|
-|                 0 | 6/20            | Initial release                                          | -               |
-|                 1 | 7/20            | Updated General Description , Features , and Quick Start | 1, 6            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/20 | Initial release | - |
+| 1 | 7/20 | Updated General Description , Features , and Quick Start | 1, 6 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

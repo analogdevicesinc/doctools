@@ -13,12 +13,12 @@ Ordering Information appears at end of data sheet.
 
 ## EV Kit Contents
 
-|   QTY | DESCRIPTION                                             |
-|-------|---------------------------------------------------------|
-|     5 | DS28E40ATB/VY+ DeepCover Secure Authenticator (10 TDFN) |
-|     1 | DS9121ATB+ Socket Board (10 TDFN)                       |
-|     1 | DS9481P-300# USB-to-I 2 C/1-Wire                        |
-|     1 | USB Type-A to Micro-USB Type-B Cable                    |
+| QTY | DESCRIPTION |
+| - | - |
+| 5 | DS28E40ATB/VY+ DeepCover Secure Authenticator (10 TDFN) |
+| 1 | DS9121ATB+ Socket Board (10 TDFN) |
+| 1 | DS9481P-300# USB-to-I 2 C/1-Wire |
+| 1 | USB Type-A to Micro-USB Type-B Cable |
 
 Windows is a registered trademark of Microsoft Corporation.
 
@@ -124,12 +124,12 @@ The DS28E40 EV kit program is designed as a usage example. The GUI optionally di
 
 ## Table 1. GUI Setup and Usage Flows Supported
 
-| FLOW                    | DESCRIPTION                                                                                                                                                                              |
-|-------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Generic Commands        | Generic DS28E40 commands without SHA or ECDSA encryption, authentication, or protection. (e.g., Read Device, Read and Write Memory, Set and Read Protection, and RNG function)           |
-| ECDSA Functions*        | Examples to set up the device for ECDSA authentication, certificate generation, and verification. Examples for ECDSA encryption, authentication, signature generation, and verification. |
-| HMAC SHA-256 Functions* | Examples provided to set up the device for HMAC authentication and verification and for HMAC encryption, authentication, and the SHA-256 generator.                                      |
-| AES Bulk Decrypt*       | Examples to execute the DS28E40 AES bulk decrypt feature.                                                                                                                                |
+| FLOW | DESCRIPTION |
+| - | - |
+| Generic Commands | Generic DS28E40 commands without SHA or ECDSA encryption, authentication, or protection. (e.g., Read Device, Read and Write Memory, Set and Read Protection, and RNG function) |
+| ECDSA Functions* | Examples to set up the device for ECDSA authentication, certificate generation, and verification. Examples for ECDSA encryption, authentication, signature generation, and verification. |
+| HMAC SHA-256 Functions* | Examples provided to set up the device for HMAC authentication and verification and for HMAC encryption, authentication, and the SHA-256 generator. |
+| AES Bulk Decrypt* | Examples to execute the DS28E40 AES bulk decrypt feature. |
 
 * Available only in the full EV kit version.
 
@@ -150,8 +150,8 @@ The  DS28E40  EV  Kit  Lite  requires  device  selection  for correct  operation
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | DS28E40EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -160,27 +160,27 @@ The  DS28E40  EV  Kit  Lite  requires  device  selection  for correct  operation
 
 ## DS28E40 EV Kit Bill of Materials
 
-| DESIGNATOR      |   QTY | DESCRIPTION                                             |
-|-----------------|-------|---------------------------------------------------------|
-| Pack-Out        |     1 | 1-WIRE AUTHENTICATOR EV KIT DS28E40EVKIT#               |
-| Pack-Out        |     5 | AUTOMOTIVE 1-WIRE AUTHENTICATOR                         |
-| Pack-Out        |     1 | CABLE, USB A-TO-MICRO-B CABLE (1M) 68784-0001           |
-| Pack-Out        |     1 | 1W/I2C 3x3MM TDFN SOCKET BOARD DS9121ATB+               |
-| Pack-Out        |     1 | DS9481P-300 EVAL KIT# DS9481P-300#                      |
-| DS9121ATB+ PCB  |     1 | PCB+, DS9121ATB+                                        |
-| J4              |     1 | CONN HEADER VERT 10POS 2.54MM 22284103                  |
-| J2              |  0.01 | CONN+, HEADER, 50PS, 100 SGL, R/A, AU TSW-150-08-G-S-RA |
-| J1              |     1 | CONN+, RCPT, 100' 6POS, R/A GOLD PPPC061LGBN-RC         |
-| U1              |     1 | SOCKET+, IC, TDFN10, 3x3MM, CLAMSHELL 10QH50A13030      |
-| Pack-Out        |     1 | LABEL BLANK THT-1-423 0.75 X 0.25                       |
-| Pack-Out        |     1 | BAG, STATIC SHIELDZIP4X6, W/ ESD LO                     |
-| C1              |     1 | CAP+, 1.5µF                                             |
-| D1              |     1 | LED+, GREEN CLEAR, 3.2V, 20MA, 0603 598-8081-107F       |
-| JB1             |   0.1 | HEADER 36-40 PINS (CUT TO FIT) 22-28-4363               |
-| Populate to JB1 |     1 | SHUNT+, LP W/HANDLE 2 POS 30AU 881545-2                 |
-| Q1              |     1 | MOSFET, N-CH ENHANCEMENT BSS138LT1G                     |
-| R3              |     1 | 3.3kΩ 1% RESISTOR (0603 PB FREE) ERJ-3EKF3301V          |
-| R1, R5          |     2 | RES, 10kΩ 1% 060                                        |
+| DESIGNATOR | QTY | DESCRIPTION |
+| - | - | - |
+| Pack-Out | 1 | 1-WIRE AUTHENTICATOR EV KIT DS28E40EVKIT# |
+| Pack-Out | 5 | AUTOMOTIVE 1-WIRE AUTHENTICATOR |
+| Pack-Out | 1 | CABLE, USB A-TO-MICRO-B CABLE (1M) 68784-0001 |
+| Pack-Out | 1 | 1W/I2C 3x3MM TDFN SOCKET BOARD DS9121ATB+ |
+| Pack-Out | 1 | DS9481P-300 EVAL KIT# DS9481P-300# |
+| DS9121ATB+ PCB | 1 | PCB+, DS9121ATB+ |
+| J4 | 1 | CONN HEADER VERT 10POS 2.54MM 22284103 |
+| J2 | 0.01 | CONN+, HEADER, 50PS, 100 SGL, R/A, AU TSW-150-08-G-S-RA |
+| J1 | 1 | CONN+, RCPT, 100' 6POS, R/A GOLD PPPC061LGBN-RC |
+| U1 | 1 | SOCKET+, IC, TDFN10, 3x3MM, CLAMSHELL 10QH50A13030 |
+| Pack-Out | 1 | LABEL BLANK THT-1-423 0.75 X 0.25 |
+| Pack-Out | 1 | BAG, STATIC SHIELDZIP4X6, W/ ESD LO |
+| C1 | 1 | CAP+, 1.5µF |
+| D1 | 1 | LED+, GREEN CLEAR, 3.2V, 20MA, 0603 598-8081-107F |
+| JB1 | 0.1 | HEADER 36-40 PINS (CUT TO FIT) 22-28-4363 |
+| Populate to JB1 | 1 | SHUNT+, LP W/HANDLE 2 POS 30AU 881545-2 |
+| Q1 | 1 | MOSFET, N-CH ENHANCEMENT BSS138LT1G |
+| R3 | 1 | 3.3kΩ 1% RESISTOR (0603 PB FREE) ERJ-3EKF3301V |
+| R1, R5 | 2 | RES, 10kΩ 1% 060 |
 
 Evaluates: DS28E40
 
@@ -228,11 +228,11 @@ Evaluates: DS28E40
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                                                                          | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 8/20            | Release for intro                                                                                                                                                                                                                                                    | -               |
-|                 1 | 12/20           | Updated part number from DS28E40G/V+ to DS28E40ATB/VY+ and DS28E40 EV Kit Schematic section                                                                                                                                                                          | 1, 2, 5, 10     |
-|                 2 | 3/21            | Updated General Description , EV Kit Contents , DS28E40 System , Quick Start , Hardware Setup and Driver Installation Quick Start , Figure 6, Figure 7, Figure 8, DS28E40 EV Kit Bill of Materials , DS28E40 EV Kit Schematic , and added DS28E40 EV Kit PCB Layouts | 1, 2, 5, 9-13   |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/20 | Release for intro | - |
+| 1 | 12/20 | Updated part number from DS28E40G/V+ to DS28E40ATB/VY+ and DS28E40 EV Kit Schematic section | 1, 2, 5, 10 |
+| 2 | 3/21 | Updated General Description , EV Kit Contents , DS28E40 System , Quick Start , Hardware Setup and Driver Installation Quick Start , Figure 6, Figure 7, Figure 8, DS28E40 EV Kit Bill of Materials , DS28E40 EV Kit Schematic , and added DS28E40 EV Kit PCB Layouts | 1, 2, 5, 9-13 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

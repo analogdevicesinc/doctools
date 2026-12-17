@@ -9,21 +9,21 @@ The Maxim SMBus interface board (MAXSMBUS) allows an IBM ® -Compatible personal
 
 Order the MAX1667 EV system for complete IBM PCbased evaluation of the MAX1667. Order the MAX1667 EV kit if you already have an SMBus interface.
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                   |
-|---------------------|-------|---------------------------------------------------------------|
-| C1, C15             |     2 | 33µF, 25V low-ESR tantalum capacitors Sprague 594D336X0025D2T |
-| C2, C4, C5, C7, C11 |     5 | 0.1µF ceramic capacitors                                      |
-| C3                  |     1 | 0.047µF ceramic capacitor                                     |
-| C6, C12             |     2 | 22µF, 35V low-ESR tantalum capacitors AVX TPSE226M035R0200    |
-| C8                  |     1 | 0.022µF ceramic capacitor                                     |
-| C9                  |     1 | 1µF, 50V ceramic capacitor Murata GRM42-2X7R105K050AB         |
-| C10                 |     1 | 1500pF ceramic capacitor                                      |
-| C14, C17            |     2 | 1µF, 10V (min) ceramic capacitors                             |
-| D1, D4              |     2 | 40V, 5A Schottky diodes Central Semiconductor CMSH5-40        |
-| D2, D3              |     2 | Small-signal Schottky diodes Central Semiconductor CMPSH-3    |
-| JU1                 |     1 | 3-pin header                                                  |
-| L1                  |     1 | 33µH, 5.5A inductor Coilcraft DO5022P-333                     |
-| LED1                |     1 | Red LED                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C15 | 2 | 33µF, 25V low-ESR tantalum capacitors Sprague 594D336X0025D2T |
+| C2, C4, C5, C7, C11 | 5 | 0.1µF ceramic capacitors |
+| C3 | 1 | 0.047µF ceramic capacitor |
+| C6, C12 | 2 | 22µF, 35V low-ESR tantalum capacitors AVX TPSE226M035R0200 |
+| C8 | 1 | 0.022µF ceramic capacitor |
+| C9 | 1 | 1µF, 50V ceramic capacitor Murata GRM42-2X7R105K050AB |
+| C10 | 1 | 1500pF ceramic capacitor |
+| C14, C17 | 2 | 1µF, 10V (min) ceramic capacitors |
+| D1, D4 | 2 | 40V, 5A Schottky diodes Central Semiconductor CMSH5-40 |
+| D2, D3 | 2 | Small-signal Schottky diodes Central Semiconductor CMPSH-3 |
+| JU1 | 1 | 3-pin header |
+| L1 | 1 | 33µH, 5.5A inductor Coilcraft DO5022P-333 |
+| LED1 | 1 | Red LED |
 
 ## Features
 
@@ -38,32 +38,32 @@ Order the MAX1667 EV system for complete IBM PCbased evaluation of the MAX1667. 
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX1667EVKIT | 0°C to +70°C | 20 SSOP      |
-| MAX1667EVSYS | 0°C to +70°C | 20 SSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1667EVKIT | 0°C to +70°C | 20 SSOP |
+| MAX1667EVSYS | 0°C to +70°C | 20 SSOP |
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                    |
-|----------------|-------|------------------------------------------------|
-| N1             |     1 | 30V, 11.5A N-channel MOSFET Fairchild FDS6680  |
-| N2             |     1 | Small-signal N-channel MOSFET 2N7002           |
-| P1             |     1 | 2 x 10 right-angle female header               |
-| P2             |     1 | 5-element terminal block                       |
-| R1             |     1 | 40m Ω ±1%, 1W resistor Dale WSL-2512/40m Ω /1% |
-| R2, R4, R7, R8 |     4 | 10k Ω ±5% resistors                            |
-| R3             |     1 | 10k Ω ±1% resistor                             |
-| R5, R6         |     2 | 33 Ω ±5% resistors                             |
-| R9             |     1 | 1k Ω ±5% resistor                              |
-| U1             |     1 | MAX1667EAP                                     |
-| None           |     1 | Shunt (JU1)                                    |
-| None           |     1 | MAX1667 PC board                               |
-| None           |     1 | MAX1667 data sheet                             |
-| None           |     1 | MAX1667 EV kit data sheet                      |
-| None           |     1 | MAX1667 EV kit software disk                   |
-| None           |     1 | MAX1667 EV kit                                 |
-| None           |     1 | MAXSMBus                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| N1 | 1 | 30V, 11.5A N-channel MOSFET Fairchild FDS6680 |
+| N2 | 1 | Small-signal N-channel MOSFET 2N7002 |
+| P1 | 1 | 2 x 10 right-angle female header |
+| P2 | 1 | 5-element terminal block |
+| R1 | 1 | 40m Ω ±1%, 1W resistor Dale WSL-2512/40m Ω /1% |
+| R2, R4, R7, R8 | 4 | 10k Ω ±5% resistors |
+| R3 | 1 | 10k Ω ±1% resistor |
+| R5, R6 | 2 | 33 Ω ±5% resistors |
+| R9 | 1 | 1k Ω ±5% resistor |
+| U1 | 1 | MAX1667EAP |
+| None | 1 | Shunt (JU1) |
+| None | 1 | MAX1667 PC board |
+| None | 1 | MAX1667 data sheet |
+| None | 1 | MAX1667 EV kit data sheet |
+| None | 1 | MAX1667 EV kit software disk |
+| None | 1 | MAX1667 EV kit |
+| None | 1 | MAXSMBus |
 
 Component Suppliers Table  appears at end of data sheet. Windows 95/98 are registered trademarks of Microsoft Corp. SMBus is a registered trademark of SBS Implementers Forum. IBM is a registered trademark of IBM Corp. Intel is a registered trademark of Intel Corp.
 
@@ -79,13 +79,13 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Table 1. Required Equipment
 
-| EQUIPMENT                                                  | DESCRIPTION                                                                |
-|------------------------------------------------------------|----------------------------------------------------------------------------|
-| An IBM PC-compatible computer                              | Capable of running Windows 95/98                                           |
-| A parallel printer port                                    | This is a 25-pin socket on the back of the computer.                       |
+| EQUIPMENT | DESCRIPTION |
+| - | - |
+| An IBM PC-compatible computer | Capable of running Windows 95/98 |
+| A parallel printer port | This is a 25-pin socket on the back of the computer. |
 | A standard 25-pin, straight- through, male-to-female cable | To connect the computer's parallel port to the Maxim SMBus Interface Board |
-| A DC power supply                                          | Capable of supplying +20V to +28V at 4A                                    |
-| A standard smart battery pack or an electronic load        | Capable of sinking 4A                                                      |
+| A DC power supply | Capable of supplying +20V to +28V at 4A |
+| A standard smart battery pack or an electronic load | Capable of sinking 4A |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
 
@@ -99,11 +99,11 @@ See Figure 1, which is a diagram of the MAX1667 EV kit system, as you follow the
 
 ## Table 2. Jumper Functions
 
-| JUMPER   | STATE   | FUNCTION                                       |
-|----------|---------|------------------------------------------------|
-| JU1      | 1-2*    | SEL tied to VL, full-scale cur- rent set to 4A |
-| JU1      | 2-3     | SEL tied to GND, full-scale current set to 1A  |
-| JU1      | Open    | SEL floating, full-scale current set to 3A     |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| JU1 | 1-2* | SEL tied to VL, full-scale cur- rent set to 4A |
+| JU1 | 2-3 | SEL tied to GND, full-scale current set to 1A |
+| JU1 | Open | SEL floating, full-scale current set to 3A |
 
 - 2) Configure desired charger current using jumper JU1 (Table 2).
 
@@ -209,15 +209,15 @@ The MAX1667 EV kit layout is optimized for fast switching and high currents. The
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          |
-|-----------------------|--------------|--------------|
-| AVX                   | 803-946-0690 | 803-626-3123 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
 | Central Semiconductor | 516-435-1110 | 516-435-1824 |
-| Coilcraft             | 847-639-6400 | 847-639-1469 |
-| Dale                  | 402-564-3131 | 402-563-6418 |
-| Fairchild             | 408-822-2000 | 408-822-2102 |
-| Murata                | 814-237-1431 | 814-238-0490 |
-| Sprague               | 603-224-1961 | 603-224-1430 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Dale | 402-564-3131 | 402-563-6418 |
+| Fairchild | 408-822-2000 | 408-822-2102 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| Sprague | 603-224-1961 | 603-224-1430 |
 
 Note: Please indicate that you are using the MAX1667 when contacting the above component suppliers.
 

@@ -118,29 +118,29 @@ Taking  full  advantage  of  the  IC's  excellent  noise  perfor -mance requires
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX2678EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
 
 ## MAX2678 EV Bill of Materials
 
-| REFERENCE DESIGNATOR   |   QTY | VALUE           | DESCRIPTION                           | MANUFACTURER              | MFG. PART NUMBER   |
-|------------------------|-------|-----------------|---------------------------------------|---------------------------|--------------------|
-| C1, C4                 |     2 | 33pF            | 0603 Capacitor                        | Murata                    | C0603C330K1GAC     |
-| C5                     |     2 | 0.1uF           | 0603 Capacitor                        | Murata                    | GRM188R72A104KA35  |
-| C6                     |     1 | 1.2pF           | 0603 Capacitor                        | Kemet                     | C0603C129C1G       |
-| C7                     |     2 | 100pF           | 0603 Capacitor                        | Murata                    | GRM1885C1H101JA01  |
-| FL1                    |     0 | 1575.42 MHz DNI | Low Loss SAW Filter                   | RF Monolithics Inc        | SF1186B-2          |
-| FL2                    |     0 | 1575.42 MHz DNI | Low Loss SAW Filter                   | Epcos                     | B39162-B4059-U810  |
-| J4, J5, J6, J7         |     4 | Connector       | SMA End Launch Jack Receptacle 0.062" | Johnson                   | 142-0711-821       |
-| JU1                    |     1 | 1X2 Header      | Two Pin Header; 100 Mil Centers       | Sullins                   | PEC36SAAN          |
-| L2                     |     1 | 3.9nH           | 0603 Inductor                         | Murata                    | LQW18AN3N9C00      |
-| R1, R2, R5, R6, R7     |     0 | DNI             | 0603 Resistor                         |                           |                    |
-| R3, R4                 |     2 | 0Ω              | Resistors                             |                           | CR0603-16W-000RJT  |
-| U1                     |     1 | MAX2678         | GPS LNA                               | Maxim Integrated Products | MAX2678GTB/V+      |
-| -                      |     1 | -               | PCB: MAX2678 EVKIT                    | -                         | -                  |
+| REFERENCE DESIGNATOR | QTY | VALUE | DESCRIPTION | MANUFACTURER | MFG. PART NUMBER |
+| - | - | - | - | - | - |
+| C1, C4 | 2 | 33pF | 0603 Capacitor | Murata | C0603C330K1GAC |
+| C5 | 2 | 0.1uF | 0603 Capacitor | Murata | GRM188R72A104KA35 |
+| C6 | 1 | 1.2pF | 0603 Capacitor | Kemet | C0603C129C1G |
+| C7 | 2 | 100pF | 0603 Capacitor | Murata | GRM1885C1H101JA01 |
+| FL1 | 0 | 1575.42 MHz DNI | Low Loss SAW Filter | RF Monolithics Inc | SF1186B-2 |
+| FL2 | 0 | 1575.42 MHz DNI | Low Loss SAW Filter | Epcos | B39162-B4059-U810 |
+| J4, J5, J6, J7 | 4 | Connector | SMA End Launch Jack Receptacle 0.062" | Johnson | 142-0711-821 |
+| JU1 | 1 | 1X2 Header | Two Pin Header; 100 Mil Centers | Sullins | PEC36SAAN |
+| L2 | 1 | 3.9nH | 0603 Inductor | Murata | LQW18AN3N9C00 |
+| R1, R2, R5, R6, R7 | 0 | DNI | 0603 Resistor |  |  |
+| R3, R4 | 2 | 0Ω | Resistors |  | CR0603-16W-000RJT |
+| U1 | 1 | MAX2678 | GPS LNA | Maxim Integrated Products | MAX2678GTB/V+ |
+| - | 1 | - | PCB: MAX2678 EVKIT | - | - |
 
 Evaluates: MAX2678
 
@@ -176,9 +176,9 @@ MAX2678 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/16           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

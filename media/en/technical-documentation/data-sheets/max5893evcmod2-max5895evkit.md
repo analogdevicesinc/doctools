@@ -23,12 +23,12 @@ SPI is a trademark of Motorola, Inc.
 
 ## MAX5893/MAX5894/MAX5895 EV Kit Files
 
-| PROGRAM      | DESCRIPTION                              |
-|--------------|------------------------------------------|
-| INSTALL.EXE  | Installs the EV kit software             |
-| MAX5895.EXE  | Application program                      |
+| PROGRAM | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit software |
+| MAX5895.EXE | Application program |
 | HELPFILE.HTM | MAX5893/MAX5894/MAX5895 EV kit help file |
-| UNINST.INI   | Uninstalls the EV kit software           |
+| UNINST.INI | Uninstalls the EV kit software |
 
 - ♦ Proven PC Board Layout
 - ♦ SPI 4-Wire Serial Interface
@@ -39,29 +39,29 @@ SPI is a trademark of Motorola, Inc.
 
 ## Ordering Information
 
-| PART                  | TEMP RANGE * IC PACKAGE   | SPI INTERFACE TYPE        |
-|-----------------------|---------------------------|---------------------------|
-| 0°C to +70°C          | 68 QFN                    | MAX5893EVKIT Not included |
-| 0°C to +70°C          | 68 QFN                    | MAX5393EVCMOD2 CMOD232    |
-| 0°C to +70°C          | 68 QFN                    | MAX5894EVKIT Not included |
-| 0°C to +70°C          | 68 QFN                    | MAX5894EVCMOD2 CMOD232    |
-| 0°C to +70°C          | 68 QFN                    | MAX5895EVKIT Not included |
-| MAX5895EVCMOD2 0°C to | +70°C 68 QFN              | CMOD232                   |
+| PART | TEMP RANGE * IC PACKAGE | SPI INTERFACE TYPE |
+| - | - | - |
+| 0°C to +70°C | 68 QFN | MAX5893EVKIT Not included |
+| 0°C to +70°C | 68 QFN | MAX5393EVCMOD2 CMOD232 |
+| 0°C to +70°C | 68 QFN | MAX5894EVKIT Not included |
+| 0°C to +70°C | 68 QFN | MAX5894EVCMOD2 CMOD232 |
+| 0°C to +70°C | 68 QFN | MAX5895EVKIT Not included |
+| MAX5895EVCMOD2 0°C to | +70°C 68 QFN | CMOD232 |
 
 * EV kit PC board temperature range only. Note: The MAX5895 EV kit software is provided with the MAX5893/MAX5894/MAX5895 EV kits and can be used to evaluate all three parts. The CMOD232 board is required to interface the EV kit to the computer when using the included software.
 
 ## Common Component List
 
-| DESIGNATION                      |   QTY | DESCRIPTION                                                        |
-|----------------------------------|-------|--------------------------------------------------------------------|
-| C1-C5                            |     5 | 220µF ±20%, 6.3V tantalum capacitors (C-case) AVX TPSC227M006R0250 |
-| C6-C10                           |     0 | Not installed (C-case)                                             |
-| C11-C15                          |     5 | 10µF ±20%, 10V X5R ceramic capacitors (1210) TDK C3225X5R1A106M    |
-| C16-C20, C37-C40, C48            |    10 | 1.0µF ±20%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105M  |
-| C21-C32, C34, C35, C36, C49, C50 |    17 | 0.1µF ±20%, 16V X7R ceramic capacitors (0306) TDK C0816X7R1C104M   |
-| C41, C42                         |     2 | 0.1µF ±20%, 10V X7R ceramic capacitors (0402) TDK C1005X7R1A104M   |
-| C43-C46                          |     0 | Not installed (0603)                                               |
-| C47                              |     0 | Not installed (0402)                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C5 | 5 | 220µF ±20%, 6.3V tantalum capacitors (C-case) AVX TPSC227M006R0250 |
+| C6-C10 | 0 | Not installed (C-case) |
+| C11-C15 | 5 | 10µF ±20%, 10V X5R ceramic capacitors (1210) TDK C3225X5R1A106M |
+| C16-C20, C37-C40, C48 | 10 | 1.0µF ±20%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105M |
+| C21-C32, C34, C35, C36, C49, C50 | 17 | 0.1µF ±20%, 16V X7R ceramic capacitors (0306) TDK C0816X7R1C104M |
+| C41, C42 | 2 | 0.1µF ±20%, 10V X7R ceramic capacitors (0402) TDK C1005X7R1A104M |
+| C43-C46 | 0 | Not installed (0603) |
+| C47 | 0 | Not installed (0402) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -75,29 +75,29 @@ Features
 
 ## Common Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| R15           |     1 | 100k Ω ±1% resistor (0603)                                   |
-| SW1           |     1 | Momentary pushbutton switch (NO)                             |
-| T1, T2        |     2 | 1:1 RF balun transformers Coilcraft TTWB3010-1               |
-| T3, T4, T5    |     3 | RF transformers Mini-Circuits ADTL1-12                       |
-| U1            |     1 | Note: See the EV Kit Specific Component List                 |
-| U2            |     1 | Maxim MAX6161AESA (8-pin SO) or Maxim MAX6161BESA (8-pin SO) |
-| U3            |     1 | Maxim MAX6392KA29 (SOT23-8) top mark = AAHV                  |
-| U4, U5        |     2 | Maxim MAX1840EUB (10-pin µMAX®)                              |
-| None          |     3 | Shunts                                                       |
-| None          |     1 | MAX5895 PC board                                             |
-| None          |     1 | Software disk (CD-ROM) MAX5895 EV kit                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R15 | 1 | 100k Ω ±1% resistor (0603) |
+| SW1 | 1 | Momentary pushbutton switch (NO) |
+| T1, T2 | 2 | 1:1 RF balun transformers Coilcraft TTWB3010-1 |
+| T3, T4, T5 | 3 | RF transformers Mini-Circuits ADTL1-12 |
+| U1 | 1 | Note: See the EV Kit Specific Component List |
+| U2 | 1 | Maxim MAX6161AESA (8-pin SO) or Maxim MAX6161BESA (8-pin SO) |
+| U3 | 1 | Maxim MAX6392KA29 (SOT23-8) top mark = AAHV |
+| U4, U5 | 2 | Maxim MAX1840EUB (10-pin µMAX®) |
+| None | 3 | Shunts |
+| None | 1 | MAX5895 PC board |
+| None | 1 | Software disk (CD-ROM) MAX5895 EV kit |
 
 ## Component Suppliers
 
-| SUPPLIER      | PHONE        | FAX          | WEBSITE               |
-|---------------|--------------|--------------|-----------------------|
-| AVX           | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| CoilCraft     | 847-639-6400 | 847-639-1469 | www.coilcraft.com     |
-| IRC           | 361-992-7900 | 361-992-3377 | www.irctt.com         |
-| Mini-Circuits | 718-934-4500 | 718-934-7092 | www.minicircuits.com  |
-| TDK           | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| CoilCraft | 847-639-6400 | 847-639-1469 | www.coilcraft.com |
+| IRC | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Mini-Circuits | 718-934-4500 | 718-934-7092 | www.minicircuits.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5893/MAX5894/MAX5895 when contacting these component suppliers.
 
@@ -105,28 +105,28 @@ Note: Indicate that you are using the MAX5893/MAX5894/MAX5895 when contacting th
 
 <!-- image -->
 
-| DESIGNATION                |   QTY | DESCRIPTION                                                          |
-|----------------------------|-------|----------------------------------------------------------------------|
-| J1                         |     1 | 2 x 20 right-angle female connector                                  |
-| J2, J3                     |     2 | Dual-row, right-angle, 40-pin headers                                |
-| JU3, JU4                   |     2 | Jumpers, 2-pin headers                                               |
-| L1-L5                      |     5 | Ferrite bead cores (0805) Fair-Rite 2508051217Z0                     |
-| OUTI, OUTQ, CLK, DATACLK   |     4 | SMA PC-mount connectors                                              |
-| OUTIN, OUTIP, OUTQN, OUTQP |     0 | Not installed                                                        |
-| R1-R4                      |     4 | 49.9 Ω ±0.1% resistors (0603) IRC PFC-W0603R-03-49R9-B or equivalent |
-| R5                         |     1 | 2k Ω ±0.1% resistor (0603)                                           |
-| R6, R7                     |     2 | 24.9 Ω ±1.0% resistors (0603)                                        |
-| R8, R9                     |     2 | 100 Ω ±0.1% resistors (0603)                                         |
-| R10-R13                    |     0 | Not installed (0603)                                                 |
-| R14                        |     1 | 174k Ω ±1% resistor (0603)                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | 2 x 20 right-angle female connector |
+| J2, J3 | 2 | Dual-row, right-angle, 40-pin headers |
+| JU3, JU4 | 2 | Jumpers, 2-pin headers |
+| L1-L5 | 5 | Ferrite bead cores (0805) Fair-Rite 2508051217Z0 |
+| OUTI, OUTQ, CLK, DATACLK | 4 | SMA PC-mount connectors |
+| OUTIN, OUTIP, OUTQN, OUTQP | 0 | Not installed |
+| R1-R4 | 4 | 49.9 Ω ±0.1% resistors (0603) IRC PFC-W0603R-03-49R9-B or equivalent |
+| R5 | 1 | 2k Ω ±0.1% resistor (0603) |
+| R6, R7 | 2 | 24.9 Ω ±1.0% resistors (0603) |
+| R8, R9 | 2 | 100 Ω ±0.1% resistors (0603) |
+| R10-R13 | 0 | Not installed (0603) |
+| R14 | 1 | 174k Ω ±1% resistor (0603) |
 
 ## EV Kit Specific Component List
 
-| EV KIT PART NUMBER   | DESIGNATION   | DESCRIPTION                               |
-|----------------------|---------------|-------------------------------------------|
-| MAX5895EVKIT         | U1            | Maxim MAX5895EGK (68-pin QFN 10mm x 10mm) |
-| MAX5894EVKIT         | U1            | Maxim MAX5894EGK (68-pin QFN 10mm x 10mm) |
-| MAX5893EVKIT         | U1            | Maxim MAX5893EGK (68-pin QFN 10mm x 10mm) |
+| EV KIT PART NUMBER | DESIGNATION | DESCRIPTION |
+| - | - | - |
+| MAX5895EVKIT | U1 | Maxim MAX5895EGK (68-pin QFN 10mm x 10mm) |
+| MAX5894EVKIT | U1 | Maxim MAX5894EGK (68-pin QFN 10mm x 10mm) |
+| MAX5893EVKIT | U1 | Maxim MAX5893EGK (68-pin QFN 10mm x 10mm) |
 
 ## MAX5893/MAX5894/MAX5895 Evaluation Systems/Evaluation Kits
 
@@ -275,25 +275,25 @@ Figure 4. The above example shows a simple SPI transfer operation using the incl
 
 Table 1. Digital Input Signals
 
-| PIN   | SIGNAL NAME I-CHANNEL   | SIGNAL NAME I-CHANNEL   | SIGNAL NAME I-CHANNEL   | PIN   | SIGNAL NAME Q-CHANNEL   | SIGNAL NAME Q-CHANNEL   | SIGNAL NAME Q-CHANNEL   |
-|-------|-------------------------|-------------------------|-------------------------|-------|-------------------------|-------------------------|-------------------------|
-| PIN   | MAX5893                 | MAX5894                 | MAX5895                 | PIN   | MAX5893                 | MAX5894                 | MAX5895                 |
-| J2-39 | ID11                    | ID13                    | ID15                    | J2-7  | SELIQ/QD11              | SELIQ/QD13              | SELIQ/QD15              |
-| J2-37 | ID10                    | ID12                    | ID14                    | J2-5  | DATACLK/QD1             | DATACLK/QD1             | DATACLK/QD1             |
-| J2-35 | ID9                     | ID11                    | ID13                    | J2-3  | QD9                     | QD11                    | QD13                    |
-| J2-33 | ID8                     | ID10                    | ID12                    | J2-1  | QD8                     | QD10                    | QD12                    |
-| J2-31 | ID7                     | ID9                     | ID11                    | J3-39 | QD7                     | QD9                     | QD11                    |
-| J2-29 | ID6                     | ID8                     | ID10                    | J3-37 | QD6                     | QD8                     | QD10                    |
-| J2-27 | ID5                     | ID7                     | ID9                     | J3-35 | QD5                     | QD7                     | QD9                     |
-| J2-25 | ID4                     | ID6                     | ID8                     | J3-33 | QD4                     | QD6                     | QD8                     |
-| J2-23 | ID3                     | ID5                     | ID7                     | J3-31 | QD3                     | QD5                     | QD7                     |
-| J2-21 | ID2                     | ID4                     | ID6                     | J3-29 | QD2                     | QD4                     | QD6                     |
-| J2-19 | ID1                     | ID3                     | ID5                     | J3-27 | QD1                     | QD3                     | QD5                     |
-| J2-17 | ID0                     | ID2                     | ID4                     | J3-25 | QD0                     | QD2                     | QD4                     |
-| J2-15 | -                       | ID1                     | ID3                     | J3-23 | -                       | QD1                     | QD3                     |
-| J2-13 | -                       | ID0                     | ID2                     | J3-21 | -                       | QD0                     | QD2                     |
-| J2-11 | -                       | -                       | ID1                     | J3-19 | -                       | -                       | QD1                     |
-| J2-9  | -                       | -                       | ID0                     | J3-17 | -                       | -                       | QD0                     |
+| PIN | SIGNAL NAME I-CHANNEL | SIGNAL NAME I-CHANNEL | SIGNAL NAME I-CHANNEL | PIN | SIGNAL NAME Q-CHANNEL | SIGNAL NAME Q-CHANNEL | SIGNAL NAME Q-CHANNEL |
+| - | - | - | - | - | - | - | - |
+| PIN | MAX5893 | MAX5894 | MAX5895 | PIN | MAX5893 | MAX5894 | MAX5895 |
+| J2-39 | ID11 | ID13 | ID15 | J2-7 | SELIQ/QD11 | SELIQ/QD13 | SELIQ/QD15 |
+| J2-37 | ID10 | ID12 | ID14 | J2-5 | DATACLK/QD1 | DATACLK/QD1 | DATACLK/QD1 |
+| J2-35 | ID9 | ID11 | ID13 | J2-3 | QD9 | QD11 | QD13 |
+| J2-33 | ID8 | ID10 | ID12 | J2-1 | QD8 | QD10 | QD12 |
+| J2-31 | ID7 | ID9 | ID11 | J3-39 | QD7 | QD9 | QD11 |
+| J2-29 | ID6 | ID8 | ID10 | J3-37 | QD6 | QD8 | QD10 |
+| J2-27 | ID5 | ID7 | ID9 | J3-35 | QD5 | QD7 | QD9 |
+| J2-25 | ID4 | ID6 | ID8 | J3-33 | QD4 | QD6 | QD8 |
+| J2-23 | ID3 | ID5 | ID7 | J3-31 | QD3 | QD5 | QD7 |
+| J2-21 | ID2 | ID4 | ID6 | J3-29 | QD2 | QD4 | QD6 |
+| J2-19 | ID1 | ID3 | ID5 | J3-27 | QD1 | QD3 | QD5 |
+| J2-17 | ID0 | ID2 | ID4 | J3-25 | QD0 | QD2 | QD4 |
+| J2-15 | - | ID1 | ID3 | J3-23 | - | QD1 | QD3 |
+| J2-13 | - | ID0 | ID2 | J3-21 | - | QD0 | QD2 |
+| J2-11 | - | - | ID1 | J3-19 | - | - | QD1 |
+| J2-9 | - | - | ID0 | J3-17 | - | - | QD0 |
 
 Note: Pins J3-15, J3-13, J3-9, J3-7, J3-5, J3-3, and J3-1 are not connected. All other pins are connected to GND. Italicized signal names indicate the default EV kit configuration.
 
@@ -309,11 +309,11 @@ The MAX5893/MAX5894/MAX5895 require an external resistor to set the full-scale o
 
 Table 2. Reference Voltage Selection (JU3, JU4)
 
-| SHUNT POSITIONS   | VOLTAGE REFERENCE MODE                                                        |
-|-------------------|-------------------------------------------------------------------------------|
-| Installed         | External 1.25V reference (U2) connected to MAX5893/MAX5894/MAX5895 REFIO pin. |
-| Not installed     | MAX5893/MAX5894/MAX5895 internal 1.2V bandgap reference.                      |
-| Not installed     | User-supplied voltage reference at the REFIO pad (0.125V to 1.25V).           |
+| SHUNT POSITIONS | VOLTAGE REFERENCE MODE |
+| - | - |
+| Installed | External 1.25V reference (U2) connected to MAX5893/MAX5894/MAX5895 REFIO pin. |
+| Not installed | MAX5893/MAX5894/MAX5895 internal 1.2V bandgap reference. |
+| Not installed | User-supplied voltage reference at the REFIO pad (0.125V to 1.25V). |
 
 ## Differential Output
 

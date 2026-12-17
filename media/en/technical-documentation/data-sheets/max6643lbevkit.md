@@ -11,21 +11,21 @@ The EV kit can also be used to evaluate other versions of the MAX6643/MAX6644 fa
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                         |
-|----------------|-------|---------------------------------------------------------------------|
-| C1             |     1 | 47µF ±20%, 6.3V OxiCap capacitor (C) AVX NOJC476M006                |
-| C2             |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104K  |
-| C3, C5         |     0 | Not installed, capacitors (0603)                                    |
-| C4             |     1 | 2200pF ±10%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H222K |
-| JU1-JU8        |     8 | 3-pin headers                                                       |
-| N1             |     1 | 30V, 1.4A n-channel MOSFET (SOT23) Fairchild Semiconductor NDS351AN |
-| R1, R3, R6, R7 |     4 | 4.7k Ω ±5% resistors (0603)                                         |
-| R2             |     0 | Not installed, resistor (1210)                                      |
-| R4, R5         |     0 | Not installed, resistors (0603)                                     |
-| TP1, TP2       |     2 | Test points (red)                                                   |
-| U1             |     1 | MAX6643LBBAEE (16-pin QSOP)                                         |
-| None           |     8 | Shunts (JU1-JU8)                                                    |
-| None           |     1 | MAX6643LB EV kit board                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 47µF ±20%, 6.3V OxiCap capacitor (C) AVX NOJC476M006 |
+| C2 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104K |
+| C3, C5 | 0 | Not installed, capacitors (0603) |
+| C4 | 1 | 2200pF ±10%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H222K |
+| JU1-JU8 | 8 | 3-pin headers |
+| N1 | 1 | 30V, 1.4A n-channel MOSFET (SOT23) Fairchild Semiconductor NDS351AN |
+| R1, R3, R6, R7 | 4 | 4.7k Ω ±5% resistors (0603) |
+| R2 | 0 | Not installed, resistor (1210) |
+| R4, R5 | 0 | Not installed, resistors (0603) |
+| TP1, TP2 | 2 | Test points (red) |
+| U1 | 1 | MAX6643LBBAEE (16-pin QSOP) |
+| None | 8 | Shunts (JU1-JU8) |
+| None | 1 | MAX6643LB EV kit board |
 
 Features
 
@@ -42,9 +42,9 @@ Features
 
 ## Ordering Information
 
-| PART           | TEMP RANGE   | IC PACKAGE   |
-|----------------|--------------|--------------|
-| MAX6643LBEVKIT | 0°C to +70°C | 16 QSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX6643LBEVKIT | 0°C to +70°C | 16 QSOP |
 
 ## Quick Start
 
@@ -68,11 +68,11 @@ The MAX6643LB EV kit is fully assembled and tested. Follow these steps to verify
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| AVX        | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Fairchild  | 888-522-5372 | -            | www.fairchildsemi.com |
-| Murata     | 770-436-1300 | 770-436-3030 | www.murata.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Fairchild | 888-522-5372 | - | www.fairchildsemi.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
 
 Note: Indicate that you are using the MAX6643LB EV kit when contacting these component suppliers.
 
@@ -127,11 +127,11 @@ The MAX6644 can detect fan failure by measuring voltage pulses across current-se
 
 Table 1. Jumper JU4 Function
 
-| SHUNT LOCATION         | TACHSET PIN CONNECTIONS   | EV KIT FUNCTION                                          |
-|------------------------|---------------------------|----------------------------------------------------------|
-| 1 and 2                | Connected to VDD          | Detects fan failure through the fan's tachometer output. |
-| 2 and 3 (MAX6644 only) | Connected to GND          | Fan-failure detection disabled.                          |
-| Not installed          | Floating                  | Fan-failure detection disabled.                          |
+| SHUNT LOCATION | TACHSET PIN CONNECTIONS | EV KIT FUNCTION |
+| - | - | - |
+| 1 and 2 | Connected to VDD | Detects fan failure through the fan's tachometer output. |
+| 2 and 3 (MAX6644 only) | Connected to GND | Fan-failure detection disabled. |
+| Not installed | Floating | Fan-failure detection disabled. |
 
 ## Temperature Thresholds
 
@@ -139,45 +139,45 @@ The MAX6643LB EV kit high, low, and over-temperature thresholds are set by confi
 
 <!-- image -->
 
-| JUMPER JU8 SHUNT POSITION   | JUMPER JU1 SHUNT POSITION   | EV KIT HIGH- TEMPERATURE THRESHOLD (°C)   |
-|-----------------------------|-----------------------------|-------------------------------------------|
-| 2 and 3                     | 2 and 3                     | +20                                       |
-| 2 and 3                     | Not installed               | +25                                       |
-| 2 and 3                     | 1 and 2                     | +30                                       |
-| Not installed               | 2 and 3                     | +35                                       |
-| Not installed               | Not installed               | +40*                                      |
-| Not installed               | 1 and 2                     | +45                                       |
-| 1 and 2                     | 2 and 3                     | +50                                       |
-| 1 and 2                     | Not installed               | +55                                       |
-| 1 and 2                     | 1 and 2                     | +60                                       |
+| JUMPER JU8 SHUNT POSITION | JUMPER JU1 SHUNT POSITION | EV KIT HIGH- TEMPERATURE THRESHOLD (°C) |
+| - | - | - |
+| 2 and 3 | 2 and 3 | +20 |
+| 2 and 3 | Not installed | +25 |
+| 2 and 3 | 1 and 2 | +30 |
+| Not installed | 2 and 3 | +35 |
+| Not installed | Not installed | +40* |
+| Not installed | 1 and 2 | +45 |
+| 1 and 2 | 2 and 3 | +50 |
+| 1 and 2 | Not installed | +55 |
+| 1 and 2 | 1 and 2 | +60 |
 
 Table 3. Low-Temperature Setting
 
-| JUMPER JU2 SHUNT POSITION   | JUMPER JU3 SHUNT POSITION   | EV KIT LOW- TEMPERATURE THRESHOLD (°C)   |
-|-----------------------------|-----------------------------|------------------------------------------|
-| 2 and 3                     | 2 and 3                     | +15                                      |
-| 2 and 3                     | Not installed               | +20                                      |
-| 2 and 3                     | 1 and 2                     | +25                                      |
-| Not installed               | 2 and 3                     | +30*                                     |
-| Not installed               | Not installed               | +35                                      |
-| Not installed               | 1 and 2                     | +40                                      |
-| 1 and 2                     | 2 and 3                     | +45                                      |
-| 1 and 2                     | Not installed               | +50                                      |
-| 1 and 2                     | 1 and 2                     | +55                                      |
+| JUMPER JU2 SHUNT POSITION | JUMPER JU3 SHUNT POSITION | EV KIT LOW- TEMPERATURE THRESHOLD (°C) |
+| - | - | - |
+| 2 and 3 | 2 and 3 | +15 |
+| 2 and 3 | Not installed | +20 |
+| 2 and 3 | 1 and 2 | +25 |
+| Not installed | 2 and 3 | +30* |
+| Not installed | Not installed | +35 |
+| Not installed | 1 and 2 | +40 |
+| 1 and 2 | 2 and 3 | +45 |
+| 1 and 2 | Not installed | +50 |
+| 1 and 2 | 1 and 2 | +55 |
 
 Table 4. Over-Temperature Setting
 
-| JUMPER JU6 SHUNT POSITION   | JUMPER JU7 SHUNT POSITION   | EV KIT OVER- TEMPERATURE THRESHOLD (°C)   |
-|-----------------------------|-----------------------------|-------------------------------------------|
-| 2 and 3                     | 2 and 3                     | +60*                                      |
-| 2 and 3                     | Not installed               | +65                                       |
-| 2 and 3                     | 1 and 2                     | +70                                       |
-| Not installed               | 2 and 3                     | +75                                       |
-| Not installed               | Not installed               | +80                                       |
-| Not installed               | 1 and 2                     | +85                                       |
-| 1 and 2                     | 2 and 3                     | +90                                       |
-| 1 and 2                     | Not installed               | +95                                       |
-| 1 and 2                     | 1 and 2                     | +100                                      |
+| JUMPER JU6 SHUNT POSITION | JUMPER JU7 SHUNT POSITION | EV KIT OVER- TEMPERATURE THRESHOLD (°C) |
+| - | - | - |
+| 2 and 3 | 2 and 3 | +60* |
+| 2 and 3 | Not installed | +65 |
+| 2 and 3 | 1 and 2 | +70 |
+| Not installed | 2 and 3 | +75 |
+| Not installed | Not installed | +80 |
+| Not installed | 1 and 2 | +85 |
+| 1 and 2 | 2 and 3 | +90 |
+| 1 and 2 | Not installed | +95 |
+| 1 and 2 | 1 and 2 | +100 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -189,10 +189,10 @@ When the FULLSPD pin is pulled low, the MAX6643LB controls the fan speed by gene
 
 Table 5. Full-Speed Setting
 
-| JUMPER JU5 SHUNT POSITION   | FULLSPD PIN CONNECTIONS   | EV KIT FUNCTION                                                 |
-|-----------------------------|---------------------------|-----------------------------------------------------------------|
-| 1 and 2                     | Connected to VDD          | Fan runs at full speed.                                         |
-| 2 and 3                     | Connected to GND          | Fan speed is set by PWM waveform driving the gate of MOSFET N1. |
+| JUMPER JU5 SHUNT POSITION | FULLSPD PIN CONNECTIONS | EV KIT FUNCTION |
+| - | - | - |
+| 1 and 2 | Connected to VDD | Fan runs at full speed. |
+| 2 and 3 | Connected to GND | Fan speed is set by PWM waveform driving the gate of MOSFET N1. |
 
 ## Temperature Sensing
 

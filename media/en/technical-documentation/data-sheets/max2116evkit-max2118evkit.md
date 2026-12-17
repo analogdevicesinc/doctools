@@ -7,21 +7,21 @@
 
 The MAX2116/MAX2118 evaluation kits (EV kits) simplify evaluation of the MAX2116/MAX2118 complete DBS direct-conversion tuner ICs. They enable testing of the devices' performance and require no additional support circuitry.  The  EV  kits'  signal  inputs  and  outputs  use SMA and F-type connectors to facilitate the connection of RF/cable test equipment.
 
-| DESIGNATION                       |   QTY | DESCRIPTION                                   |
-|-----------------------------------|-------|-----------------------------------------------|
-| C4, C6                            |     2 | 22pF ± 5% capacitors Murata GRP1555C1H220J    |
-| C7, C26, C27                      |     3 | Open                                          |
-| C8                                |     1 | 1000pF capacitor Murata GRP155R71H102K        |
-| C9, C10                           |     2 | 0.1µF ± 10% capacitors Murata GRP155R61A104K  |
-| C11, C12, C14, C15, C21, C28, C30 |     7 | 1000pF ± 10% capacitors Murata GRM188R71H102K |
-| C13, C18                          |     2 | 0.01µF ± 10% capacitors Murata GRM188R71H103K |
-| C16                               |     1 | 100µF ± 5% capacitor Panasonic EEVHA0J101WR   |
-| C17, C22                          |     2 | 0.22µF ± 10% capacitors Murata GRM188R71A224K |
-| C19                               |     1 | 0.1µF ± 10% capacitor Murata GRM188R71C104K   |
-| C20                               |     1 | 3300pF ± 10% capacitor Murata GRM188R71H332K  |
-| C23, C25                          |     2 | 330pF ± 5% capacitors Murata GRM188R71H331K   |
-| C24                               |     1 | 39pF ± 5% capacitor Murata GRM1885C1H390J     |
-| C29                               |     1 | 10µF ± 10% capacitor AVX TAJC106K016          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C4, C6 | 2 | 22pF ± 5% capacitors Murata GRP1555C1H220J |
+| C7, C26, C27 | 3 | Open |
+| C8 | 1 | 1000pF capacitor Murata GRP155R71H102K |
+| C9, C10 | 2 | 0.1µF ± 10% capacitors Murata GRP155R61A104K |
+| C11, C12, C14, C15, C21, C28, C30 | 7 | 1000pF ± 10% capacitors Murata GRM188R71H102K |
+| C13, C18 | 2 | 0.01µF ± 10% capacitors Murata GRM188R71H103K |
+| C16 | 1 | 100µF ± 5% capacitor Panasonic EEVHA0J101WR |
+| C17, C22 | 2 | 0.22µF ± 10% capacitors Murata GRM188R71A224K |
+| C19 | 1 | 0.1µF ± 10% capacitor Murata GRM188R71C104K |
+| C20 | 1 | 3300pF ± 10% capacitor Murata GRM188R71H332K |
+| C23, C25 | 2 | 330pF ± 5% capacitors Murata GRM188R71H331K |
+| C24 | 1 | 39pF ± 5% capacitor Murata GRM1885C1H390J |
+| C29 | 1 | 10µF ± 10% capacitor AVX TAJC106K016 |
 
 ## Features
 
@@ -35,26 +35,26 @@ The MAX2116/MAX2118 evaluation kits (EV kits) simplify evaluation of the MAX2116
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX2116EVKIT | 0 o C to +85 o C | 40 QFN       |
-| MAX2118EVKIT | 0 o C to +85 o C | 40 QFN       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2116EVKIT | 0 o C to +85 o C | 40 QFN |
+| MAX2118EVKIT | 0 o C to +85 o C | 40 QFN |
 
 ## Component List
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                                             |
-|------------------|-------|---------------------------------------------------------------------------------------------------------|
-| C32, C33         |     2 | 100pF ± 5% capacitors Murata GRM1885C1H101J                                                             |
-| J1, J3           |     2 | SMA connectors, edge mount, round contact EFJohnson 142-0701-801                                        |
-| J2, J4, J8       |     3 | Open                                                                                                    |
-| J5               |     1 | RF connector Mouser ME161-5371                                                                          |
-| J6, J7           |     2 | Test points Digi-Key 5000K-ND                                                                           |
-| J10              |     1 | DB25 connector, right angle, male AMP 747238-4 Digi-Key A2098                                           |
-| JP1              |     1 | 2-pin header Digi-Key S9000-ND                                                                          |
-| R1, R3, R20, R23 |     4 | 1k Ω ± 1% resistors                                                                                     |
-| R2, R4           |     2 | 1k Ω ± 1% resistors (MAX2118), open (MAX2116)                                                           |
-| R5               |     1 | If J5 is 50 Ω SMA connector, use 86.6 Ω ± 1% resistor; if J5 is 75 Ω F-connector, leave open            |
-| R6               |     1 | If J5 is 50 Ω SMA connector, use 43.2 Ω ± 1% resistor; if J5 is 75 Ω F-connector, use 0 Ω ± 1% resistor |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C32, C33 | 2 | 100pF ± 5% capacitors Murata GRM1885C1H101J |
+| J1, J3 | 2 | SMA connectors, edge mount, round contact EFJohnson 142-0701-801 |
+| J2, J4, J8 | 3 | Open |
+| J5 | 1 | RF connector Mouser ME161-5371 |
+| J6, J7 | 2 | Test points Digi-Key 5000K-ND |
+| J10 | 1 | DB25 connector, right angle, male AMP 747238-4 Digi-Key A2098 |
+| JP1 | 1 | 2-pin header Digi-Key S9000-ND |
+| R1, R3, R20, R23 | 4 | 1k Ω ± 1% resistors |
+| R2, R4 | 2 | 1k Ω ± 1% resistors (MAX2118), open (MAX2116) |
+| R5 | 1 | If J5 is 50 Ω SMA connector, use 86.6 Ω ± 1% resistor; if J5 is 75 Ω F-connector, leave open |
+| R6 | 1 | If J5 is 50 Ω SMA connector, use 43.2 Ω ± 1% resistor; if J5 is 75 Ω F-connector, use 0 Ω ± 1% resistor |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -68,25 +68,25 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component List (continued)
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                                                  |
-|-------------------------|-------|----------------------------------------------------------------------------------------------|
-| R7, R13, R21            |     3 | 2.21k Ω ± 1% resistors                                                                       |
-| R8, R14                 |     2 | 150 Ω ± 1% resistors                                                                         |
-| R9, R12                 |     2 | 10k Ω ± 1% resistors                                                                         |
-| R10                     |     1 | 0 Ω ± 1% resistor                                                                            |
-| R11, R16, R22           |     3 | Open                                                                                         |
-| R15                     |     1 | 75 Ω ± 1% resistor                                                                           |
-| R17                     |     1 | 1k Ω ± 1% resistor                                                                           |
-| R18                     |     1 | 20k Ω ± 1% resistor                                                                          |
-| R19                     |     1 | 4.7 Ω ± 5% resistor                                                                          |
-| TP1, TP2                |     2 | Open                                                                                         |
-| TP3, TP4, TP5, TP7-TP10 |     7 | Test points Digi-Key 5000K-ND                                                                |
-| U1                      |     1 | MAX2116UGL                                                                                   |
-| U2                      |     1 | TI SN74LV07ADR, Digi-Key 296-3764-1-ND                                                       |
-| Y1                      |     1 | 4MHz Crystal Citizen America HCM49-4.000MABJT, Digi-Key 300-6103-1-ND, Pletronics SM42306-4M |
-| None                    |     1 | MAX2116/MAX2118 EV kit circuit board, rev 2                                                  |
-| None                    |     1 | MAX2116/MAX2118 EV kit data sheet                                                            |
-| None                    |     1 | MAX2116/MAX2118 data sheet                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R7, R13, R21 | 3 | 2.21k Ω ± 1% resistors |
+| R8, R14 | 2 | 150 Ω ± 1% resistors |
+| R9, R12 | 2 | 10k Ω ± 1% resistors |
+| R10 | 1 | 0 Ω ± 1% resistor |
+| R11, R16, R22 | 3 | Open |
+| R15 | 1 | 75 Ω ± 1% resistor |
+| R17 | 1 | 1k Ω ± 1% resistor |
+| R18 | 1 | 20k Ω ± 1% resistor |
+| R19 | 1 | 4.7 Ω ± 5% resistor |
+| TP1, TP2 | 2 | Open |
+| TP3, TP4, TP5, TP7-TP10 | 7 | Test points Digi-Key 5000K-ND |
+| U1 | 1 | MAX2116UGL |
+| U2 | 1 | TI SN74LV07ADR, Digi-Key 296-3764-1-ND |
+| Y1 | 1 | 4MHz Crystal Citizen America HCM49-4.000MABJT, Digi-Key 300-6103-1-ND, Pletronics SM42306-4M |
+| None | 1 | MAX2116/MAX2118 EV kit circuit board, rev 2 |
+| None | 1 | MAX2116/MAX2118 EV kit data sheet |
+| None | 1 | MAX2116/MAX2118 data sheet |
 
 ## Quick Start
 
@@ -111,13 +111,13 @@ This section lists the recommended test equipment needed to verify operation of 
 
 ## Component Suppliers
 
-| SUPPLIERS          | PHONE        | FAX          | WEBSITE           |
-|--------------------|--------------|--------------|-------------------|
-| AVX                | 843-448-9411 | 843-448-7139 | www.avxcorp.com   |
-| Digi-Key           | 800-344-4539 | 218-681-3380 | www.digikey.com   |
-| Murata Electronics | 770-436-1300 | 770-436-3030 | www.murata.com    |
-| Panasonic          | 800-833-9626 | -            | www.panasonic.com |
-| Texas Instruments  | 800-336-5236 | -            | www.ti.com        |
+| SUPPLIERS | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-448-9411 | 843-448-7139 | www.avxcorp.com |
+| Digi-Key | 800-344-4539 | 218-681-3380 | www.digikey.com |
+| Murata Electronics | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Panasonic | 800-833-9626 | - | www.panasonic.com |
+| Texas Instruments | 800-336-5236 | - | www.ti.com |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

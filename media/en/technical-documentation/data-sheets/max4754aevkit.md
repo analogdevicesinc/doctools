@@ -7,20 +7,20 @@ The MAX4754A evaluation kit (EV kit) is a fully assembled and tested printed-cir
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| C1            |     1 | 0.1µF ±15%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104K |
-| C2            |     1 | 10µF ±10%, 10V X5R ceramic capacitor (0805) TDK C2012X5R1A106K  |
-| JU1, JU2      |     2 | 2-pin headers                                                   |
-| R1, R2        |     2 | 100k Ω ±5% resistors (0603)                                     |
-| U1            |     1 | MAX4754AETE+ (16-pin thin QFN, 4mm x 4mm)                       |
-| -             |     1 | PCB: MAX4754A Evaluation Kit+                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±15%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104K |
+| C2 | 1 | 10µF ±10%, 10V X5R ceramic capacitor (0805) TDK C2012X5R1A106K |
+| JU1, JU2 | 2 | 2-pin headers |
+| R1, R2 | 2 | 100k Ω ±5% resistors (0603) |
+| U1 | 1 | MAX4754AETE+ (16-pin thin QFN, 4mm x 4mm) |
+| - | 1 | PCB: MAX4754A Evaluation Kit+ |
 
 ## Component Supplier
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| TDK Corp.  | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX4754A when contacting this component supplier.
 
@@ -36,8 +36,8 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   | IC PACKAGE                  |
-|----------------|--------|-----------------------------|
+| PART | TYPE | IC PACKAGE |
+| - | - | - |
 | MAX4754AEVKIT+ | EV kit | 16 Thin QFN-EP* (4mm x 4mm) |
 
 *EP = Exposed paddle.
@@ -65,10 +65,10 @@ The MAX4754A EV kit is powered from a user-supplied +1.8V to +5.5V DC power supp
 
 ## Table 2. Jumper JU2 Configuration
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION       |
-|----------|------------------|-------------------|
-| JU2      | 1-2*             | INB is logic-high |
-| JU2      | Open             | INB is logic-low  |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 | 1-2* | INB is logic-high |
+| JU2 | Open | INB is logic-low |
 
 ## Procedure
 
@@ -91,10 +91,10 @@ INB is high
 
 ## Table 1. Jumper JU1 Configuration
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION       |
-|----------|------------------|-------------------|
-| JU1      | 1-2*             | INA is logic-high |
-| JU1      | Open             | INA is logic-low  |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | INA is logic-high |
+| JU1 | Open | INA is logic-low |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

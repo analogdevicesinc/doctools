@@ -27,9 +27,9 @@ Description
 
 The case outline(s) are as designated in MIL-STD-1835 and as follows:
 
-| Outline Letter   | Descriptive Designator   | Terminals   | Lead Finish    | Package style           |
-|------------------|--------------------------|-------------|----------------|-------------------------|
-| X                | CDFP4-F16                | 16-Lead     | Hot Solder Dip | Bottom Brazed Flat Pack |
+| Outline Letter | Descriptive Designator | Terminals | Lead Finish | Package style |
+| - | - | - | - | - |
+| X | CDFP4-F16 | 16-Lead | Hot Solder Dip | Bottom Brazed Flat Pack |
 
 Tel: 800.262.5643
 
@@ -37,26 +37,26 @@ Tel: 800.262.5643
 
 Figure 1 - Terminal Connections
 
-| Package: X   | Package: X      | Package: X     | Package: X                                             |
-|--------------|-----------------|----------------|--------------------------------------------------------|
-| Pin Number   | Terminal Symbol | PinType        | Pin Description                                        |
-| 1            | V DD1A          | Power          | Supply Voltage A for Isolator Side 1. 1/, 2/           |
-| 2            | GND 1           | Power          | Ground 1. Ground reference for Isolator Side 1. 3/, 6/ |
-| 3            | V IA            | Digital Input  | Logic Input A                                          |
-| 4            | V IB            | Digital Input  | Logic Input B                                          |
-| 5            | V OC            | Digital Output | Logic Output C                                         |
-| 6            | V OD            | Digital Output | Logic OutputD                                          |
-| 7            | V DD1B          | Power          | Supply Voltage B for Isolator Side 1. 1/, 2/           |
-| 8            | GND 1           | Power          | Ground 1. Ground reference for Isolator Side 1. 3/ 6/  |
-| 9            | GND 2           | Power          | Ground 2. Ground reference for Isolator Side 2. 4/     |
-| 10           | V DD2B          | Power          | Supply Voltage B for Isolator Side 2. 2/, 5/           |
-| 11           | V ID            | Digital Input  | Logic InputD                                           |
-| 12           | V IC            | Digital Input  | Logic Input C                                          |
-| 13           | V OB            | Digital Output | Logic Output B                                         |
-| 14           | V OA            | Digital Output | Logic Output A                                         |
-| 15           | GND 2           | Power          | Ground 2. Ground reference for Isolator Side 2. 4/     |
-| 16           | V DD2A          | Power          | Supply Voltage A for Isolator Side 2. 2/, 5/           |
-| Lid          |                 | Power          | Metal Lid electrically connected to ground. (GND 1 )   |
+| Package: X | Package: X | Package: X | Package: X |
+| - | - | - | - |
+| Pin Number | Terminal Symbol | PinType | Pin Description |
+| 1 | V DD1A | Power | Supply Voltage A for Isolator Side 1. 1/, 2/ |
+| 2 | GND 1 | Power | Ground 1. Ground reference for Isolator Side 1. 3/, 6/ |
+| 3 | V IA | Digital Input | Logic Input A |
+| 4 | V IB | Digital Input | Logic Input B |
+| 5 | V OC | Digital Output | Logic Output C |
+| 6 | V OD | Digital Output | Logic OutputD |
+| 7 | V DD1B | Power | Supply Voltage B for Isolator Side 1. 1/, 2/ |
+| 8 | GND 1 | Power | Ground 1. Ground reference for Isolator Side 1. 3/ 6/ |
+| 9 | GND 2 | Power | Ground 2. Ground reference for Isolator Side 2. 4/ |
+| 10 | V DD2B | Power | Supply Voltage B for Isolator Side 2. 2/, 5/ |
+| 11 | V ID | Digital Input | Logic InputD |
+| 12 | V IC | Digital Input | Logic Input C |
+| 13 | V OB | Digital Output | Logic Output B |
+| 14 | V OA | Digital Output | Logic Output A |
+| 15 | GND 2 | Power | Ground 2. Ground reference for Isolator Side 2. 4/ |
+| 16 | V DD2A | Power | Supply Voltage A for Isolator Side 2. 2/, 5/ |
+| Lid |  | Power | Metal Lid electrically connected to ground. (GND 1 ) |
 
 1/ Pin 1 must be connected externally to Pin 7.
 
@@ -72,29 +72,29 @@ Figure 1 - Terminal Connections
 
 ## 4.0 Specifications
 
-| Supply voltage (V DD1, V DD2 ) ...........................................................            | -0.5V to 7.0V                                        |
-|-------------------------------------------------------------------------------------------------------|------------------------------------------------------|
-| Input voltage (V IA, V IB, V IC, V ID ) ........................................................      | -0.5V to V DDI + 0.5V 2/ 3/                          |
-| Output voltage (V OA, V OB, V OC, V OD ) ................................................             | -0.5V to V DDO + 0.5V2/ 3/                           |
-| Storage temperature range ..........................................................                  | -65 ° C to +150 ° C                                  |
-| Output current per pin (I O1 , I O2 ) ......................................................          | -10mA to +10mA                                       |
-| Junction temperature maximum (T J ) ............................................                      | +150 ° C                                             |
-| Lead temperature (soldering, 60 seconds) ..................................                           | +300 ° C                                             |
-| Thermal resistance, junction-to-case ( θ JC ) ...................................                     | 60 ° C/W 4/                                          |
-| Thermal resistance, junction-to-ambient ( θ JA ) ..............................                       | 98 ° C/W 4/                                          |
-| 4.2.Recommended Operating Conditions                                                                  | 4.2.Recommended Operating Conditions                 |
-| Supply voltage (V DDI ) ....................................................................          | +3.3 V to +5.0 V                                     |
-| Ambient operating temperature range (T A )………………………….-55                                              | ° C to +125 ° C                                      |
-| 4.3.Nominal Operating Performance Characteristics 5/                                                  | 4.3.Nominal Operating Performance Characteristics 5/ |
-| Jitter .............................................................................................. | 2ns                                                  |
-| Refresh Rate                                                                                          | Refresh Rate                                         |
-| V DD1 =V DD2 = 5V .........................................................................           | 1.2 Mbps                                             |
-| V DD1 =V DD2 = 3.3V ......................................................................            | 1.1 Mbps                                             |
-| V DD1 = 5V, V DD2 = 3.3V ...............................................................              | 1.2 Mbps                                             |
-| V DD1 = 3.3V, V DD2 = 5.0V ............................................................               | 1.1 Mbps                                             |
-| Common Mode Transient Immunity &#124;CM&#124; ...................................15                   | kV/µs 6/                                             |
-| Capacitance (Input-to-Output) .....................................................10pF               | 7/                                                   |
-| Input Capacitance .........................................................................6pF        | 8/                                                   |
+| Supply voltage (V DD1, V DD2 ) ........................................................... | -0.5V to 7.0V |
+| - | - |
+| Input voltage (V IA, V IB, V IC, V ID ) ........................................................ | -0.5V to V DDI + 0.5V 2/ 3/ |
+| Output voltage (V OA, V OB, V OC, V OD ) ................................................ | -0.5V to V DDO + 0.5V2/ 3/ |
+| Storage temperature range .......................................................... | -65 ° C to +150 ° C |
+| Output current per pin (I O1 , I O2 ) ...................................................... | -10mA to +10mA |
+| Junction temperature maximum (T J ) ............................................ | +150 ° C |
+| Lead temperature (soldering, 60 seconds) .................................. | +300 ° C |
+| Thermal resistance, junction-to-case ( θ JC ) ................................... | 60 ° C/W 4/ |
+| Thermal resistance, junction-to-ambient ( θ JA ) .............................. | 98 ° C/W 4/ |
+| 4.2.Recommended Operating Conditions | 4.2.Recommended Operating Conditions |
+| Supply voltage (V DDI ) .................................................................... | +3.3 V to +5.0 V |
+| Ambient operating temperature range (T A )………………………….-55 | ° C to +125 ° C |
+| 4.3.Nominal Operating Performance Characteristics 5/ | 4.3.Nominal Operating Performance Characteristics 5/ |
+| Jitter .............................................................................................. | 2ns |
+| Refresh Rate | Refresh Rate |
+| V DD1 =V DD2 = 5V ......................................................................... | 1.2 Mbps |
+| V DD1 =V DD2 = 3.3V ...................................................................... | 1.1 Mbps |
+| V DD1 = 5V, V DD2 = 3.3V ............................................................... | 1.2 Mbps |
+| V DD1 = 3.3V, V DD2 = 5.0V ............................................................ | 1.1 Mbps |
+| Common Mode Transient Immunity &#124;CM&#124; ...................................15 | kV/µs 6/ |
+| Capacitance (Input-to-Output) .....................................................10pF | 7/ |
+| Input Capacitance .........................................................................6pF | 8/ |
 
 ## 4.4 Radiation Features
 
@@ -118,57 +118,57 @@ Maximum total dose available (dose rate = 50 - 300 rads (Si)/s) ….100 k rads (
 
 ## TABLE IA - ELECTRICAL PERFORMANCE CHARACTERISTICS - 5V OPERATION
 
-| Parameter See notes at end of table              | Symbol                    | Conditions 1/ Unless otherwise specified   | Sub-Group                 | Limit Min                 | Limit Max                 | Units                     |
-|--------------------------------------------------|---------------------------|--------------------------------------------|---------------------------|---------------------------|---------------------------|---------------------------|
-| SWITCHING CHARACTERISTICS                        | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS                  | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS |
-| Data Rate                                        | DR                        | Within PWDLimit                            | 9,10,11                   |                           | 25                        | Mbps                      |
-|                                                  |                           | M,D,P,L,R                                  | 9                         |                           | 25                        | Mbps                      |
-| Propagation Delay                                | t PHL , t PLH             | 50% input to 50% output                    | 9,10,11                   | 29                        | 50                        | ns                        |
-|                                                  |                           | M,D,P,L,R                                  | 9                         | 29                        | 50                        | ns                        |
-| Pulse Width Distortion                           | PWD                       | &#124;t PLH - t PHL &#124;                 | 9,10,11                   |                           | 5                         | ns                        |
-|                                                  |                           | M,D,P,L,R                                  | 9                         |                           | 5                         | ns                        |
-| Pulse Width                                      | PW                        | Within PWDlimit                            | 9,10,11                   | 40                        |                           | ns                        |
-|                                                  |                           | M,D,P,L,R                                  | 9                         | 40                        |                           | ns                        |
-| Propagation Delay Skew 2/, 3/, 4/                | t PSK                     |                                            | 9,10,11                   |                           | 10                        | ns                        |
-| Pulse Width Distortion Change vs. Temperature 3/ | ∆PWD                      |                                            | 10,11                     |                           | 30                        | ps/°C                     |
-| Channel Matching                                 | t PSKCD                   |                                            | 9,10,11                   |                           | 4                         | ns                        |
-| Codirection                                      |                           | M,D,P,L,R                                  | 9                         |                           | 4                         | ns                        |
-| Channel Matching                                 | t PSKOD                   |                                            | 9,10,11                   |                           | 6                         | ns                        |
-| Opposing-Direction                               |                           | M,D,P,L,R                                  | 9                         |                           | 6                         | ns                        |
-| SUPPLY CURRENT                                   | SUPPLY CURRENT            | SUPPLY CURRENT                             | SUPPLY CURRENT            | SUPPLY CURRENT            | SUPPLY CURRENT            | SUPPLY CURRENT            |
-| Dynamic Supply Current                           | I DD1(D)                  | F = 2MBPS, 10MBPS, 25MBPS                  | 4, 5                      |                           | 20                        | mA                        |
-|                                                  |                           |                                            | 6                         |                           | 22                        | mA                        |
-|                                                  |                           | M,D,P,L,R                                  | 4                         |                           | 20                        | mA                        |
-|                                                  | I DD2(D)                  | F = 2MBPS, 10MBPS, 25MBPS                  | 4, 5                      |                           | 20                        | mA                        |
-|                                                  |                           |                                            | 6                         |                           | 22                        | mA                        |
-|                                                  | I DD1(Q)                  | M,D,P,L,R                                  | 4                         |                           | 20                        | mA                        |
-| Quiescent Supply Current                         |                           |                                            | 1,2,3                     |                           | 3.8                       | mA                        |
-|                                                  |                           | M,D,P,L,R                                  | 1                         |                           | 3.8                       | mA                        |
-|                                                  | DD2(Q)                    |                                            |                           |                           | 2.92                      |                           |
-|                                                  | I                         |                                            | 2                         |                           |                           | mA                        |
-|                                                  |                           |                                            | 1,3                       |                           | 3.4                       | mA                        |
-|                                                  |                           | M,D,P,L,R                                  | 1                         |                           | 3.4                       | mA                        |
-| DC CHARACTERISTICS                               | DC CHARACTERISTICS        | DC CHARACTERISTICS                         | DC CHARACTERISTICS        | DC CHARACTERISTICS        | DC CHARACTERISTICS        | DC CHARACTERISTICS        |
-| Logic High Input Threshold                       | VIH                       | 7/                                         | 1,2,3                     | 0.7 V DDx                 |                           | V                         |
-|                                                  |                           | M,D,P,L,R                                  | 1                         | 0.7 V DDx                 |                           | V                         |
-| Logic low Input Threshold                        | VIL                       | 7/                                         | 1,2,3                     |                           | 0.3 V DDx                 | V                         |
-|                                                  |                           | M,D,P,L,R                                  | 1                         |                           | 0.3 V DDx                 | V                         |
-| Logic High Output Voltages                       | VOH                       | I Ox = -20 μA, V Ix = V IxH 5/, 6/,7/      | 1,2,3                     | V DDx - 0.1               |                           | V                         |
-|                                                  |                           | M,D,P,L,R                                  | 1                         | V DDx - 0.1               |                           | V                         |
-|                                                  |                           | Ox = -4 mA,V Ix =V IxH 5/, 6/,7/           | 1,2,3                     | V DDx - 0.4               |                           | V                         |
-|                                                  |                           | I M,D,P,L,R                                | 1                         | V DDx - 0.4               |                           | V                         |
-| Logic Low Output Voltages                        | VOL                       | I Ox = 20 μA, V Ix = V IxL 5/, 6/,7/       | 1,2,3                     |                           | 0.1                       | V                         |
-|                                                  |                           | M,D,P,L,R                                  | 1                         |                           | 0.1                       | V                         |
-|                                                  |                           | I Ox = 4 mA,V Ix =V IxL 5/, 6/,7/          | 1,2,3                     |                           | 0.4                       | V                         |
-|                                                  |                           | M,D,P,L,R                                  | 1                         |                           | 0.4                       | V                         |
-| Input Leakage Current per                        | I IH                      | V Ix = V DDx 5/, 6/,7/                     | 1,2,3                     | -10                       | +10                       | µA                        |
-| Channel                                          |                           | M,D,P,L,R                                  | 1                         | -10                       | +10                       | µA                        |
-|                                                  | I IL                      | V Ix = 0V 5/, 6/,7/                        | 1,2,3                     | -10                       | +10                       | µA                        |
-|                                                  |                           | M,D,P,L,R                                  | 1                         | -10                       | +10                       | µA                        |
-| AC CHARACTERISTICS                               | AC CHARACTERISTICS        | AC CHARACTERISTICS                         | AC CHARACTERISTICS        | AC CHARACTERISTICS        | AC CHARACTERISTICS        | AC CHARACTERISTICS        |
-| Output Rise/Fall Time 2/, 3/                     | t R /t F                  | 10% to 90%                                 | 4                         |                           | 2.5                       | ns                        |
-|                                                  |                           |                                            | 5                         |                           | 3                         |                           |
-|                                                  |                           |                                            | 6                         |                           | 2                         |                           |
+| Parameter See notes at end of table | Symbol | Conditions 1/ Unless otherwise specified | Sub-Group | Limit Min | Limit Max | Units |
+| - | - | - | - | - | - | - |
+| SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS |
+| Data Rate | DR | Within PWDLimit | 9,10,11 |  | 25 | Mbps |
+|  |  | M,D,P,L,R | 9 |  | 25 | Mbps |
+| Propagation Delay | t PHL , t PLH | 50% input to 50% output | 9,10,11 | 29 | 50 | ns |
+|  |  | M,D,P,L,R | 9 | 29 | 50 | ns |
+| Pulse Width Distortion | PWD | &#124;t PLH - t PHL &#124; | 9,10,11 |  | 5 | ns |
+|  |  | M,D,P,L,R | 9 |  | 5 | ns |
+| Pulse Width | PW | Within PWDlimit | 9,10,11 | 40 |  | ns |
+|  |  | M,D,P,L,R | 9 | 40 |  | ns |
+| Propagation Delay Skew 2/, 3/, 4/ | t PSK |  | 9,10,11 |  | 10 | ns |
+| Pulse Width Distortion Change vs. Temperature 3/ | ∆PWD |  | 10,11 |  | 30 | ps/°C |
+| Channel Matching | t PSKCD |  | 9,10,11 |  | 4 | ns |
+| Codirection |  | M,D,P,L,R | 9 |  | 4 | ns |
+| Channel Matching | t PSKOD |  | 9,10,11 |  | 6 | ns |
+| Opposing-Direction |  | M,D,P,L,R | 9 |  | 6 | ns |
+| SUPPLY CURRENT | SUPPLY CURRENT | SUPPLY CURRENT | SUPPLY CURRENT | SUPPLY CURRENT | SUPPLY CURRENT | SUPPLY CURRENT |
+| Dynamic Supply Current | I DD1(D) | F = 2MBPS, 10MBPS, 25MBPS | 4, 5 |  | 20 | mA |
+|  |  |  | 6 |  | 22 | mA |
+|  |  | M,D,P,L,R | 4 |  | 20 | mA |
+|  | I DD2(D) | F = 2MBPS, 10MBPS, 25MBPS | 4, 5 |  | 20 | mA |
+|  |  |  | 6 |  | 22 | mA |
+|  | I DD1(Q) | M,D,P,L,R | 4 |  | 20 | mA |
+| Quiescent Supply Current |  |  | 1,2,3 |  | 3.8 | mA |
+|  |  | M,D,P,L,R | 1 |  | 3.8 | mA |
+|  | DD2(Q) |  |  |  | 2.92 |  |
+|  | I |  | 2 |  |  | mA |
+|  |  |  | 1,3 |  | 3.4 | mA |
+|  |  | M,D,P,L,R | 1 |  | 3.4 | mA |
+| DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS |
+| Logic High Input Threshold | VIH | 7/ | 1,2,3 | 0.7 V DDx |  | V |
+|  |  | M,D,P,L,R | 1 | 0.7 V DDx |  | V |
+| Logic low Input Threshold | VIL | 7/ | 1,2,3 |  | 0.3 V DDx | V |
+|  |  | M,D,P,L,R | 1 |  | 0.3 V DDx | V |
+| Logic High Output Voltages | VOH | I Ox = -20 μA, V Ix = V IxH 5/, 6/,7/ | 1,2,3 | V DDx - 0.1 |  | V |
+|  |  | M,D,P,L,R | 1 | V DDx - 0.1 |  | V |
+|  |  | Ox = -4 mA,V Ix =V IxH 5/, 6/,7/ | 1,2,3 | V DDx - 0.4 |  | V |
+|  |  | I M,D,P,L,R | 1 | V DDx - 0.4 |  | V |
+| Logic Low Output Voltages | VOL | I Ox = 20 μA, V Ix = V IxL 5/, 6/,7/ | 1,2,3 |  | 0.1 | V |
+|  |  | M,D,P,L,R | 1 |  | 0.1 | V |
+|  |  | I Ox = 4 mA,V Ix =V IxL 5/, 6/,7/ | 1,2,3 |  | 0.4 | V |
+|  |  | M,D,P,L,R | 1 |  | 0.4 | V |
+| Input Leakage Current per | I IH | V Ix = V DDx 5/, 6/,7/ | 1,2,3 | -10 | +10 | µA |
+| Channel |  | M,D,P,L,R | 1 | -10 | +10 | µA |
+|  | I IL | V Ix = 0V 5/, 6/,7/ | 1,2,3 | -10 | +10 | µA |
+|  |  | M,D,P,L,R | 1 | -10 | +10 | µA |
+| AC CHARACTERISTICS | AC CHARACTERISTICS | AC CHARACTERISTICS | AC CHARACTERISTICS | AC CHARACTERISTICS | AC CHARACTERISTICS | AC CHARACTERISTICS |
+| Output Rise/Fall Time 2/, 3/ | t R /t F | 10% to 90% | 4 |  | 2.5 | ns |
+|  |  |  | 5 |  | 3 |  |
+|  |  |  | 6 |  | 2 |  |
 
 ## TABLE IA NOTES:
 
@@ -188,58 +188,58 @@ Maximum total dose available (dose rate = 50 - 300 rads (Si)/s) ….100 k rads (
 
 ## TABLE IB - ELECTRICAL PERFORMANCE CHARACTERISTICS - 3.3V OPERATION
 
-| Parameter See notes at end of table              | Symbol                    | Conditions 1/ Unless otherwise specified   | Sub- Group                | Limit Min                 | Limit Max                 | Units                     |
-|--------------------------------------------------|---------------------------|--------------------------------------------|---------------------------|---------------------------|---------------------------|---------------------------|
-| SWITCHING CHARACTERISTICS                        | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS                  | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS |
-| Data Rate                                        | DR                        | Within PWDLimit                            | 9,10,11                   |                           | 25                        | Mbps                      |
-|                                                  |                           | M,D,P,L,R                                  | 9                         |                           | 25                        | Mbps                      |
-| Propagation Delay                                | t PHL , t PLH             | 50% input to 50% output                    | 9,10,11                   | 29                        | 66                        | ns                        |
-|                                                  |                           | M,D,P,L,R                                  | 9                         | 29                        | 66                        | ns                        |
-| Pulse Width Distortion                           | PWD                       | &#124;t PLH - tP HL &#124;                 | 9,11                      |                           | 5                         | ns                        |
-|                                                  |                           |                                            | 10                        |                           | 9                         |                           |
-|                                                  |                           | M,D,P,L,R                                  | 9                         |                           | 5                         | ns                        |
-| Pulse Width                                      | PW                        | Within PWDlimit                            | 9,10,11                   | 40                        |                           | ns                        |
-|                                                  |                           | M,D,P,L,R                                  | 9                         | 40                        |                           | ns                        |
-| Propagation Delay Skew 2/, 3/, 4/                | t PSK                     |                                            | 9,10,11                   |                           | 10                        | ns                        |
-| Pulse Width Distortion Change vs. Temperature 3/ | ∆PWD                      |                                            | 10,11                     |                           | 43                        | ps/°C                     |
-| Channel Matching                                 | t PSKCD                   |                                            | 9,10,11                   |                           | 5                         | ns                        |
-| Codirection                                      |                           | M,D,P,L,R                                  | 9                         |                           | 5                         | ns                        |
-| Channel Matching                                 | t PSKOD                   |                                            | 9,10,11                   |                           | 7                         | ns                        |
-|                                                  |                           | M,D,P,L,R                                  | 9                         |                           |                           |                           |
-| Opposing-Direction                               |                           |                                            |                           |                           | 7                         | ns                        |
-| SUPPLY CURRENT                                   | SUPPLY CURRENT            | SUPPLY CURRENT                             | SUPPLY CURRENT            | SUPPLY CURRENT            | SUPPLY CURRENT            | SUPPLY CURRENT            |
-| Dynamic Supply Current                           | I DD1(D)                  | F = 2MBPS, 10MBPS, 25MBPS                  | 4                         |                           | 13                        | mA                        |
-|                                                  |                           |                                            | 5,6                       |                           | 14                        |                           |
-|                                                  |                           | M,D,P,L,R                                  | 4                         |                           | 13                        | mA                        |
-|                                                  | I DD2(D)                  | F = 2MBPS, 10MBPS, 25MBPS                  | 4,5                       |                           | 13                        | mA                        |
-|                                                  |                           |                                            | 6                         |                           | 15                        |                           |
-|                                                  |                           | M,D,P,L,R                                  | 4                         |                           | 13                        | mA                        |
-| Quiescent Supply                                 | I DD1(Q)                  |                                            | 1,2,3                     |                           | 2.4                       | mA                        |
-| Current                                          |                           | M,D,P,L,R                                  | 1                         |                           | 2.4                       | mA                        |
-|                                                  | I DD2(Q)                  |                                            | 1,2                       |                           | 2.3                       | mA                        |
-|                                                  |                           |                                            | 3                         |                           | 2.4                       | mA                        |
-|                                                  |                           | M,D,P,L,R                                  | 1                         |                           | 2.3                       | mA                        |
-| DC CHARACTERISTICS                               | DC CHARACTERISTICS        | DC CHARACTERISTICS                         | DC CHARACTERISTICS        | DC CHARACTERISTICS        | DC CHARACTERISTICS        | DC CHARACTERISTICS        |
-| Logic High Input                                 | VIH                       | 7/                                         | 1,2,3                     | 0.7 V DDx                 |                           | V                         |
-| Threshold                                        |                           | M,D,P,L,R                                  | 1                         | 0.7 V DDx                 |                           | V                         |
-| Logic low Input Threshold                        | VIL                       | 7/                                         | 1,2,3                     |                           | 0.3 V DDx                 | V                         |
-|                                                  |                           | M,D,P,L,R                                  | 1                         |                           | 0.3 V DDx                 | V                         |
-| Logic High Output                                | VOH                       | I Ox = -20 μA, V Ix = V IxH 5/, 6/,7/      | 1,2,3                     | V DDx - 0.1               |                           | V                         |
-| Voltages                                         |                           | M,D,P,L,R                                  | 1                         | V DDx - 0.1               |                           | V                         |
-|                                                  |                           | I Ox = -4 μA,V Ix =V IxH 5/, 6/,7/         | 1,2,3                     | V DDx - 0.4               |                           | V                         |
-|                                                  |                           | M,D,P,L,R                                  | 1                         | V DDx - 0.4               |                           | V                         |
-| Logic Low Output                                 | VOL                       | I Ox = 20 μA, V Ix = V IxL 5/, 6/,7/       | 1,2,3                     |                           | 0.1                       | V                         |
-| Voltages                                         |                           | M,D,P,L,R                                  | 1                         |                           | 0.1                       | V                         |
-|                                                  |                           | I Ox = 4 mA,V Ix =V IxL 5/, 6/,7/          | 1,2,3                     |                           | 0.4                       | V                         |
-|                                                  |                           | M,D,P,L,R                                  | 1                         |                           | 0.4                       | V                         |
-| Input Leakage Current per                        | I IH                      | V Ix = V DDx 5/, 6/,7/                     | 1,2,3                     | -10                       | +10                       | µA                        |
-| Channel                                          |                           | M,D,P,L,R                                  | 1                         | -10                       | +10                       | µA                        |
-|                                                  | I IL                      | V Ix = 0V 5/, 6/,7/                        | 1,2,3                     | -10                       | +10                       |                           |
-|                                                  |                           | M,D,P,L,R                                  | 1                         | -10                       | +10                       | µA µA                     |
-| AC CHARACTERISTICS                               | AC CHARACTERISTICS        | AC CHARACTERISTICS                         | AC CHARACTERISTICS        | AC CHARACTERISTICS        | AC CHARACTERISTICS        | AC CHARACTERISTICS        |
-| Output Rise/Fall Time                            | t R /t F                  | 10% to 90%                                 | 4                         |                           | 3                         | ns                        |
-| 2/, 3/                                           |                           |                                            | 5                         |                           | 4                         |                           |
-|                                                  |                           |                                            | 6                         |                           | 2.5                       |                           |
+| Parameter See notes at end of table | Symbol | Conditions 1/ Unless otherwise specified | Sub- Group | Limit Min | Limit Max | Units |
+| - | - | - | - | - | - | - |
+| SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS |
+| Data Rate | DR | Within PWDLimit | 9,10,11 |  | 25 | Mbps |
+|  |  | M,D,P,L,R | 9 |  | 25 | Mbps |
+| Propagation Delay | t PHL , t PLH | 50% input to 50% output | 9,10,11 | 29 | 66 | ns |
+|  |  | M,D,P,L,R | 9 | 29 | 66 | ns |
+| Pulse Width Distortion | PWD | &#124;t PLH - tP HL &#124; | 9,11 |  | 5 | ns |
+|  |  |  | 10 |  | 9 |  |
+|  |  | M,D,P,L,R | 9 |  | 5 | ns |
+| Pulse Width | PW | Within PWDlimit | 9,10,11 | 40 |  | ns |
+|  |  | M,D,P,L,R | 9 | 40 |  | ns |
+| Propagation Delay Skew 2/, 3/, 4/ | t PSK |  | 9,10,11 |  | 10 | ns |
+| Pulse Width Distortion Change vs. Temperature 3/ | ∆PWD |  | 10,11 |  | 43 | ps/°C |
+| Channel Matching | t PSKCD |  | 9,10,11 |  | 5 | ns |
+| Codirection |  | M,D,P,L,R | 9 |  | 5 | ns |
+| Channel Matching | t PSKOD |  | 9,10,11 |  | 7 | ns |
+|  |  | M,D,P,L,R | 9 |  |  |  |
+| Opposing-Direction |  |  |  |  | 7 | ns |
+| SUPPLY CURRENT | SUPPLY CURRENT | SUPPLY CURRENT | SUPPLY CURRENT | SUPPLY CURRENT | SUPPLY CURRENT | SUPPLY CURRENT |
+| Dynamic Supply Current | I DD1(D) | F = 2MBPS, 10MBPS, 25MBPS | 4 |  | 13 | mA |
+|  |  |  | 5,6 |  | 14 |  |
+|  |  | M,D,P,L,R | 4 |  | 13 | mA |
+|  | I DD2(D) | F = 2MBPS, 10MBPS, 25MBPS | 4,5 |  | 13 | mA |
+|  |  |  | 6 |  | 15 |  |
+|  |  | M,D,P,L,R | 4 |  | 13 | mA |
+| Quiescent Supply | I DD1(Q) |  | 1,2,3 |  | 2.4 | mA |
+| Current |  | M,D,P,L,R | 1 |  | 2.4 | mA |
+|  | I DD2(Q) |  | 1,2 |  | 2.3 | mA |
+|  |  |  | 3 |  | 2.4 | mA |
+|  |  | M,D,P,L,R | 1 |  | 2.3 | mA |
+| DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS |
+| Logic High Input | VIH | 7/ | 1,2,3 | 0.7 V DDx |  | V |
+| Threshold |  | M,D,P,L,R | 1 | 0.7 V DDx |  | V |
+| Logic low Input Threshold | VIL | 7/ | 1,2,3 |  | 0.3 V DDx | V |
+|  |  | M,D,P,L,R | 1 |  | 0.3 V DDx | V |
+| Logic High Output | VOH | I Ox = -20 μA, V Ix = V IxH 5/, 6/,7/ | 1,2,3 | V DDx - 0.1 |  | V |
+| Voltages |  | M,D,P,L,R | 1 | V DDx - 0.1 |  | V |
+|  |  | I Ox = -4 μA,V Ix =V IxH 5/, 6/,7/ | 1,2,3 | V DDx - 0.4 |  | V |
+|  |  | M,D,P,L,R | 1 | V DDx - 0.4 |  | V |
+| Logic Low Output | VOL | I Ox = 20 μA, V Ix = V IxL 5/, 6/,7/ | 1,2,3 |  | 0.1 | V |
+| Voltages |  | M,D,P,L,R | 1 |  | 0.1 | V |
+|  |  | I Ox = 4 mA,V Ix =V IxL 5/, 6/,7/ | 1,2,3 |  | 0.4 | V |
+|  |  | M,D,P,L,R | 1 |  | 0.4 | V |
+| Input Leakage Current per | I IH | V Ix = V DDx 5/, 6/,7/ | 1,2,3 | -10 | +10 | µA |
+| Channel |  | M,D,P,L,R | 1 | -10 | +10 | µA |
+|  | I IL | V Ix = 0V 5/, 6/,7/ | 1,2,3 | -10 | +10 |  |
+|  |  | M,D,P,L,R | 1 | -10 | +10 | µA µA |
+| AC CHARACTERISTICS | AC CHARACTERISTICS | AC CHARACTERISTICS | AC CHARACTERISTICS | AC CHARACTERISTICS | AC CHARACTERISTICS | AC CHARACTERISTICS |
+| Output Rise/Fall Time | t R /t F | 10% to 90% | 4 |  | 3 | ns |
+| 2/, 3/ |  |  | 5 |  | 4 |  |
+|  |  |  | 6 |  | 2.5 |  |
 
 ## TABLE IB NOTES:
 
@@ -257,59 +257,59 @@ Maximum total dose available (dose rate = 50 - 300 rads (Si)/s) ….100 k rads (
 
 ## TABLE IC - ELECTRICAL PERFORMANCE CHARACTERISTICS - MIXED 5 V/3.3 V OPERATION
 
-| Parameter See notes at end of table              | Symbol                    | Conditions 1/ Unless otherwise specified   | Sub- Group                | Limit Min                 | Limit Max                 | Units                     |
-|--------------------------------------------------|---------------------------|--------------------------------------------|---------------------------|---------------------------|---------------------------|---------------------------|
-| SWITCHING CHARACTERISTICS                        | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS                  | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS |
-| Data Rate                                        | DR                        | Within PWDLimit                            | 9,10,11                   |                           | 25                        | Mbps                      |
-|                                                  |                           | M,D,P,L,R                                  | 9                         |                           | 25                        | Mbps                      |
-| Propagation Delay                                | t PHL , t PLH             | 50% input to 50% output                    | 9,11                      | 30                        | 55                        | ns                        |
-|                                                  |                           |                                            | 10                        | 30                        | 57                        |                           |
-|                                                  |                           | M,D,P,L,R                                  | 9                         | 30                        | 55                        | ns                        |
-| Pulse Width Distortion                           | PWD                       | &#124;t PLH - tP HL &#124;                 | 9,11                      |                           | 5                         | ns                        |
-|                                                  |                           |                                            | 10                        |                           | 7                         |                           |
-|                                                  |                           | M,D,P,L,R                                  | 9                         |                           | 5                         | ns                        |
-| Pulse Width                                      | PW                        | Within PWDlimit                            | 9,10,11                   | 40                        |                           | ns                        |
-|                                                  |                           | M,D,P,L,R                                  | 9                         | 40                        |                           | ns                        |
-| Propagation Delay Skew 2/, 3/, 4/                | t PSK                     |                                            | 9,10,11                   |                           | 10                        | ns                        |
-| Pulse Width Distortion Change vs. Temperature 3/ | ∆PWD                      |                                            | 10,11                     |                           | 40                        | ps/°C                     |
-| Channel Matching                                 | t PSKCD                   |                                            | 9,10,11                   |                           | 5                         | ns                        |
-| Codirection                                      |                           | M,D,P,L,R                                  | 9                         |                           | 5                         | ns                        |
-| Channel Matching                                 | t PSKOD                   |                                            | 9,10                      |                           | 9                         | ns                        |
-| Opposing-Direction                               |                           |                                            | 11                        |                           | 12                        | ns                        |
-|                                                  |                           | M,D,P,L,R                                  | 9                         |                           | 9                         | ns                        |
-| SUPPLY CURRENT                                   | SUPPLY CURRENT            | SUPPLY CURRENT                             | SUPPLY CURRENT            | SUPPLY CURRENT            | SUPPLY CURRENT            | SUPPLY CURRENT            |
-| Dynamic Supply Current                           | I DD1(D)                  | F = 2MBPS, 10MBPS, 25MBPS                  | 4,5,6                     |                           | 20                        | mA                        |
-|                                                  |                           | M,D,P,L,R                                  | 4                         |                           | 20                        | mA                        |
-|                                                  | I DD2(D)                  | F = 2MBPS, 10MBPS, 25MBPS                  | 4,5                       |                           | 12                        | mA                        |
-|                                                  |                           |                                            | 6                         |                           | 15                        |                           |
-|                                                  |                           | M,D,P,L,R                                  | 4                         |                           | 12                        | mA                        |
-| Quiescent Supply Current                         | I DD1(Q)                  |                                            | 1,2,3                     |                           | 3.8                       | mA                        |
-|                                                  |                           | M,D,P,L,R                                  | 1                         |                           | 3.8                       | mA                        |
-|                                                  |                           |                                            | 1,2                       |                           | 2.3                       |                           |
-|                                                  | I DD2(Q)                  |                                            |                           |                           |                           | mA                        |
-|                                                  |                           |                                            | 3                         |                           | 2.4                       | mA                        |
-|                                                  |                           | M,D,P,L,R                                  | 1                         |                           | 2.3                       | mA                        |
-| DC CHARACTERISTICS                               | DC CHARACTERISTICS        | DC CHARACTERISTICS                         | DC CHARACTERISTICS        | DC CHARACTERISTICS        | DC CHARACTERISTICS        | DC CHARACTERISTICS        |
-| Logic High Input Threshold                       | VIH                       | 7/                                         | 1,2,3                     | 0.7 V DDx                 |                           | V                         |
-|                                                  |                           | M,D,P,L,R                                  | 1                         | 0.7 V DDx                 |                           | V                         |
-| Logic low Input Threshold                        | VIL                       | 7/                                         | 1,2,3                     |                           | 0.3 V DDx                 | V                         |
-|                                                  |                           | M,D,P,L,R                                  | 1                         |                           | 0.3 V DDx                 | V                         |
-| Logic High OutputVoltages                        | VOH                       | I Ox = -20 μA, V Ix = V IxH 5/, 6/,7/      | 1,2,3                     | V DDx - 0.1               |                           | V                         |
-|                                                  |                           | M,D,P,L,R                                  | 1                         | V DDx - 0.1               |                           | V                         |
-|                                                  |                           | I Ox = -4 μA,V Ix =V IxH 5/, 6/,7/         | 1,2,3                     | V DDx - 0.4               |                           | V                         |
-|                                                  |                           | M,D,P,L,R                                  | 1                         | V DDx - 0.4               |                           | V                         |
-| Logic Low Output Voltages                        | VOL                       | I Ox = 20 μA, V Ix = V IxL 5/, 6/,7/       | 1,2,3                     |                           | 0.1                       | V                         |
-|                                                  |                           | M,D,P,L,R                                  | 1                         |                           | 0.1                       | V                         |
-|                                                  |                           | I Ox = 4 mA,V Ix =V IxL 5/, 6/,7/          | 1,2,3                     |                           | 0.4                       | V                         |
-|                                                  |                           | M,D,P,L,R                                  | 1                         |                           | 0.4                       | V                         |
-| Input Leakage Current per                        | I IH                      | V Ix = V DDx 5/, 6/,7/                     | 1,2,3                     | -10                       | +10                       | µA                        |
-| Channel                                          |                           | M,D,P,L,R                                  | 1                         | -10                       | +10                       | µA                        |
-|                                                  | I IL                      | V Ix = 0V 5/, 6/,7/                        | 1,2,3                     | -10                       | +10                       | µA                        |
-|                                                  |                           | M,D,P,L,R                                  | 1                         | -10                       | +10                       | µA                        |
-| AC CHARACTERISTICS                               | AC CHARACTERISTICS        | AC CHARACTERISTICS                         | AC CHARACTERISTICS        | AC CHARACTERISTICS        | AC CHARACTERISTICS        | AC CHARACTERISTICS        |
-| Output Rise/Fall Time                            | t R /t F                  | 10% to 90%                                 | 4                         |                           | 3                         | ns                        |
-| 2/, 3/                                           |                           |                                            | 5                         |                           | 4                         |                           |
-|                                                  |                           |                                            | 6                         |                           | 2.5                       |                           |
+| Parameter See notes at end of table | Symbol | Conditions 1/ Unless otherwise specified | Sub- Group | Limit Min | Limit Max | Units |
+| - | - | - | - | - | - | - |
+| SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS |
+| Data Rate | DR | Within PWDLimit | 9,10,11 |  | 25 | Mbps |
+|  |  | M,D,P,L,R | 9 |  | 25 | Mbps |
+| Propagation Delay | t PHL , t PLH | 50% input to 50% output | 9,11 | 30 | 55 | ns |
+|  |  |  | 10 | 30 | 57 |  |
+|  |  | M,D,P,L,R | 9 | 30 | 55 | ns |
+| Pulse Width Distortion | PWD | &#124;t PLH - tP HL &#124; | 9,11 |  | 5 | ns |
+|  |  |  | 10 |  | 7 |  |
+|  |  | M,D,P,L,R | 9 |  | 5 | ns |
+| Pulse Width | PW | Within PWDlimit | 9,10,11 | 40 |  | ns |
+|  |  | M,D,P,L,R | 9 | 40 |  | ns |
+| Propagation Delay Skew 2/, 3/, 4/ | t PSK |  | 9,10,11 |  | 10 | ns |
+| Pulse Width Distortion Change vs. Temperature 3/ | ∆PWD |  | 10,11 |  | 40 | ps/°C |
+| Channel Matching | t PSKCD |  | 9,10,11 |  | 5 | ns |
+| Codirection |  | M,D,P,L,R | 9 |  | 5 | ns |
+| Channel Matching | t PSKOD |  | 9,10 |  | 9 | ns |
+| Opposing-Direction |  |  | 11 |  | 12 | ns |
+|  |  | M,D,P,L,R | 9 |  | 9 | ns |
+| SUPPLY CURRENT | SUPPLY CURRENT | SUPPLY CURRENT | SUPPLY CURRENT | SUPPLY CURRENT | SUPPLY CURRENT | SUPPLY CURRENT |
+| Dynamic Supply Current | I DD1(D) | F = 2MBPS, 10MBPS, 25MBPS | 4,5,6 |  | 20 | mA |
+|  |  | M,D,P,L,R | 4 |  | 20 | mA |
+|  | I DD2(D) | F = 2MBPS, 10MBPS, 25MBPS | 4,5 |  | 12 | mA |
+|  |  |  | 6 |  | 15 |  |
+|  |  | M,D,P,L,R | 4 |  | 12 | mA |
+| Quiescent Supply Current | I DD1(Q) |  | 1,2,3 |  | 3.8 | mA |
+|  |  | M,D,P,L,R | 1 |  | 3.8 | mA |
+|  |  |  | 1,2 |  | 2.3 |  |
+|  | I DD2(Q) |  |  |  |  | mA |
+|  |  |  | 3 |  | 2.4 | mA |
+|  |  | M,D,P,L,R | 1 |  | 2.3 | mA |
+| DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS |
+| Logic High Input Threshold | VIH | 7/ | 1,2,3 | 0.7 V DDx |  | V |
+|  |  | M,D,P,L,R | 1 | 0.7 V DDx |  | V |
+| Logic low Input Threshold | VIL | 7/ | 1,2,3 |  | 0.3 V DDx | V |
+|  |  | M,D,P,L,R | 1 |  | 0.3 V DDx | V |
+| Logic High OutputVoltages | VOH | I Ox = -20 μA, V Ix = V IxH 5/, 6/,7/ | 1,2,3 | V DDx - 0.1 |  | V |
+|  |  | M,D,P,L,R | 1 | V DDx - 0.1 |  | V |
+|  |  | I Ox = -4 μA,V Ix =V IxH 5/, 6/,7/ | 1,2,3 | V DDx - 0.4 |  | V |
+|  |  | M,D,P,L,R | 1 | V DDx - 0.4 |  | V |
+| Logic Low Output Voltages | VOL | I Ox = 20 μA, V Ix = V IxL 5/, 6/,7/ | 1,2,3 |  | 0.1 | V |
+|  |  | M,D,P,L,R | 1 |  | 0.1 | V |
+|  |  | I Ox = 4 mA,V Ix =V IxL 5/, 6/,7/ | 1,2,3 |  | 0.4 | V |
+|  |  | M,D,P,L,R | 1 |  | 0.4 | V |
+| Input Leakage Current per | I IH | V Ix = V DDx 5/, 6/,7/ | 1,2,3 | -10 | +10 | µA |
+| Channel |  | M,D,P,L,R | 1 | -10 | +10 | µA |
+|  | I IL | V Ix = 0V 5/, 6/,7/ | 1,2,3 | -10 | +10 | µA |
+|  |  | M,D,P,L,R | 1 | -10 | +10 | µA |
+| AC CHARACTERISTICS | AC CHARACTERISTICS | AC CHARACTERISTICS | AC CHARACTERISTICS | AC CHARACTERISTICS | AC CHARACTERISTICS | AC CHARACTERISTICS |
+| Output Rise/Fall Time | t R /t F | 10% to 90% | 4 |  | 3 | ns |
+| 2/, 3/ |  |  | 5 |  | 4 |  |
+|  |  |  | 6 |  | 2.5 |  |
 
 ## TABLE IC NOTES:
 
@@ -329,62 +329,62 @@ Maximum total dose available (dose rate = 50 - 300 rads (Si)/s) ….100 k rads (
 
 ## TABLE ID - ELECTRICAL PERFORMANCE CHARACTERISTICS - MIXED 3.3 V/5 V OPERATION
 
-| Parameter See notes at end of table              | Symbol                    | Conditions 1/ Unless otherwise specified   | Sub- Group                | Limit Min                 | Limit Max                 | Units                     |
-|--------------------------------------------------|---------------------------|--------------------------------------------|---------------------------|---------------------------|---------------------------|---------------------------|
-| SWITCHING CHARACTERISTICS                        | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS                  | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS |
-| Data Rate                                        | DR                        | Within PWDLimit                            | 9,10,11                   |                           | 25                        | Mbps                      |
-|                                                  |                           | M,D,P,L,R                                  | 9                         |                           | 25                        | Mbps                      |
-| Propagation Delay                                | t PHL , t PLH             | 50% input to 50% output                    | 9,10,11                   | 31                        | 60                        | ns                        |
-|                                                  |                           | M,D,P,L,R                                  | 9                         | 31                        | 60                        | ns                        |
-| Pulse Width                                      | PWD                       | &#124;t PLH - tP HL &#124;                 | 9, 11                     |                           | 5                         | ns                        |
-| Distortion                                       |                           |                                            | 10                        |                           | 7                         |                           |
-|                                                  |                           | M,D,P,L,R                                  | 9                         |                           | 5                         | ns                        |
-| Pulse Width                                      | PW                        | Within PWDlimit                            | 9,10,11                   | 40                        |                           | ns                        |
-|                                                  |                           | M,D,P,L,R                                  | 9                         | 40                        |                           | ns                        |
-| Propagation Delay Skew 2/,3/,4/                  | t PSK                     |                                            | 9,10,11                   |                           | 10                        | ns                        |
-| Pulse Width Distortion Change vs. Temperature 3/ | ∆PWD                      |                                            | 10,11                     |                           | 33                        | ps/°C                     |
-| Channel Matching                                 | t PSKCD                   |                                            | 9,10,11                   |                           | 5                         | ns                        |
-| Codirection                                      |                           | M,D,P,L,R                                  | 9                         |                           | 5                         | ns                        |
-| Channel Matching                                 | t PSKOD                   |                                            | 9,10,11                   |                           | 9                         | ns                        |
-| Opposing-Direction                               |                           | M,D,P,L,R                                  | 9                         |                           | 9                         | ns                        |
-| SUPPLY CURRENT                                   | SUPPLY CURRENT            | SUPPLY CURRENT                             | SUPPLY CURRENT            | SUPPLY CURRENT            | SUPPLY CURRENT            | SUPPLY CURRENT            |
-| Dynamic Supply                                   | I DD1(D)                  | F = 2MBPS, 10MBPS, 25MBPS                  | 4,5                       |                           | 13                        | mA                        |
-| Current                                          |                           |                                            | 6                         |                           | 14.5                      | mA                        |
-|                                                  |                           | M,D,P,L,R                                  | 4                         |                           | 13                        | mA                        |
-|                                                  | I DD2(D)                  | F = 2MBPS, 10MBPS, 25MBPS                  | 4,5                       |                           | 20                        | mA                        |
-|                                                  |                           |                                            | 6                         |                           | 22                        | mA                        |
-|                                                  |                           | M,D,P,L,R                                  | 4                         |                           | 20                        | mA                        |
-| Quiescent Supply                                 | I DD1(Q)                  |                                            | 1,2,3                     |                           | 2.4                       | mA                        |
-| Current                                          |                           | M,D,P,L,R                                  | 1                         |                           | 2.4                       | mA                        |
-|                                                  | I DD2(Q)                  |                                            | 2                         |                           | 2.92                      | mA                        |
-|                                                  |                           |                                            | 1,3                       |                           | 3.5                       | mA                        |
-|                                                  |                           | M,D,P,L,R                                  | 1                         |                           | 3.5                       | mA                        |
-| DC CHARACTERISTICS                               | DC CHARACTERISTICS        | DC CHARACTERISTICS                         | DC CHARACTERISTICS        | DC CHARACTERISTICS        | DC CHARACTERISTICS        | DC CHARACTERISTICS        |
-| Logic High Input                                 | VIH                       | 7/                                         | 1,2,3                     | 0.7 V DDx                 |                           | V                         |
-| Threshold                                        |                           | M,D,P,L,R                                  | 1                         | 0.7 V DDx                 |                           | V                         |
-| Logic low Input                                  | VIL                       | 7/                                         | 1,2,3                     |                           | 0.3 V DDx                 | V                         |
-| Threshold                                        |                           | M,D,P,L,R                                  | 1                         |                           | 0.3 V DDx                 | V                         |
-| Logic High Output                                | VOH                       | I Ox = -20 μA, V Ix = V IxH 5/, 6/,7/      | 1,2,3                     | V DDx - 0.1               |                           | V                         |
-| Voltages                                         |                           | M,D,P,L,R                                  | 1                         | V DDx - 0.1               |                           | V                         |
-|                                                  |                           | I Ox = -4 μA,V Ix =V IxH 5/, 6/,7/         | 1,2,3                     | V DDx - 0.4               |                           | V                         |
-|                                                  |                           | M,D,P,L,R                                  | 1                         | V DDx - 0.4               |                           | V                         |
-| Logic Low Output                                 | VOL                       | I Ox = 20 μA, V Ix = V IxL 5/, 6/,7/       | 1,2,3                     |                           | 0.1                       | V                         |
-| Voltages                                         |                           | M,D,P,L,R                                  | 1                         |                           | 0.1                       | V                         |
-|                                                  |                           | I Ox = 4 mA,V Ix =V IxL 5/, 6/,7/          | 1,2,3                     |                           | 0.4                       | V                         |
-|                                                  |                           | M,D,P,L,R                                  | 1                         |                           | 0.4                       | V                         |
+| Parameter See notes at end of table | Symbol | Conditions 1/ Unless otherwise specified | Sub- Group | Limit Min | Limit Max | Units |
+| - | - | - | - | - | - | - |
+| SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS | SWITCHING CHARACTERISTICS |
+| Data Rate | DR | Within PWDLimit | 9,10,11 |  | 25 | Mbps |
+|  |  | M,D,P,L,R | 9 |  | 25 | Mbps |
+| Propagation Delay | t PHL , t PLH | 50% input to 50% output | 9,10,11 | 31 | 60 | ns |
+|  |  | M,D,P,L,R | 9 | 31 | 60 | ns |
+| Pulse Width | PWD | &#124;t PLH - tP HL &#124; | 9, 11 |  | 5 | ns |
+| Distortion |  |  | 10 |  | 7 |  |
+|  |  | M,D,P,L,R | 9 |  | 5 | ns |
+| Pulse Width | PW | Within PWDlimit | 9,10,11 | 40 |  | ns |
+|  |  | M,D,P,L,R | 9 | 40 |  | ns |
+| Propagation Delay Skew 2/,3/,4/ | t PSK |  | 9,10,11 |  | 10 | ns |
+| Pulse Width Distortion Change vs. Temperature 3/ | ∆PWD |  | 10,11 |  | 33 | ps/°C |
+| Channel Matching | t PSKCD |  | 9,10,11 |  | 5 | ns |
+| Codirection |  | M,D,P,L,R | 9 |  | 5 | ns |
+| Channel Matching | t PSKOD |  | 9,10,11 |  | 9 | ns |
+| Opposing-Direction |  | M,D,P,L,R | 9 |  | 9 | ns |
+| SUPPLY CURRENT | SUPPLY CURRENT | SUPPLY CURRENT | SUPPLY CURRENT | SUPPLY CURRENT | SUPPLY CURRENT | SUPPLY CURRENT |
+| Dynamic Supply | I DD1(D) | F = 2MBPS, 10MBPS, 25MBPS | 4,5 |  | 13 | mA |
+| Current |  |  | 6 |  | 14.5 | mA |
+|  |  | M,D,P,L,R | 4 |  | 13 | mA |
+|  | I DD2(D) | F = 2MBPS, 10MBPS, 25MBPS | 4,5 |  | 20 | mA |
+|  |  |  | 6 |  | 22 | mA |
+|  |  | M,D,P,L,R | 4 |  | 20 | mA |
+| Quiescent Supply | I DD1(Q) |  | 1,2,3 |  | 2.4 | mA |
+| Current |  | M,D,P,L,R | 1 |  | 2.4 | mA |
+|  | I DD2(Q) |  | 2 |  | 2.92 | mA |
+|  |  |  | 1,3 |  | 3.5 | mA |
+|  |  | M,D,P,L,R | 1 |  | 3.5 | mA |
+| DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS |
+| Logic High Input | VIH | 7/ | 1,2,3 | 0.7 V DDx |  | V |
+| Threshold |  | M,D,P,L,R | 1 | 0.7 V DDx |  | V |
+| Logic low Input | VIL | 7/ | 1,2,3 |  | 0.3 V DDx | V |
+| Threshold |  | M,D,P,L,R | 1 |  | 0.3 V DDx | V |
+| Logic High Output | VOH | I Ox = -20 μA, V Ix = V IxH 5/, 6/,7/ | 1,2,3 | V DDx - 0.1 |  | V |
+| Voltages |  | M,D,P,L,R | 1 | V DDx - 0.1 |  | V |
+|  |  | I Ox = -4 μA,V Ix =V IxH 5/, 6/,7/ | 1,2,3 | V DDx - 0.4 |  | V |
+|  |  | M,D,P,L,R | 1 | V DDx - 0.4 |  | V |
+| Logic Low Output | VOL | I Ox = 20 μA, V Ix = V IxL 5/, 6/,7/ | 1,2,3 |  | 0.1 | V |
+| Voltages |  | M,D,P,L,R | 1 |  | 0.1 | V |
+|  |  | I Ox = 4 mA,V Ix =V IxL 5/, 6/,7/ | 1,2,3 |  | 0.4 | V |
+|  |  | M,D,P,L,R | 1 |  | 0.4 | V |
 
 ## ADuM7442S
 
-| Parameter See notes at end of table   | Symbol             | Conditions 1/ Unless otherwise specified   | Conditions 1/ Unless otherwise specified   | Sub-Group          | Limit Min          | Limit Max          | Units              |
-|---------------------------------------|--------------------|--------------------------------------------|--------------------------------------------|--------------------|--------------------|--------------------|--------------------|
-| Input Leakage Current                 | I IH               | V Ix = V DDx 5/, 6/,7/                     |                                            | 1,2,3              | -10                | +10                | µA                 |
-| per Channel                           |                    |                                            | M,D,P,L,R                                  | 1                  | -10                | +10                | µA                 |
-| per Channel                           | I IL               | V Ix = 0V 5/, 6/,7/                        |                                            | 1,2,3              | -10                | +10                | µA                 |
-| per Channel                           |                    |                                            | M,D,P,L,R                                  | 1                  | -10                | +10                | µA                 |
-| AC CHARACTERISTICS                    | AC CHARACTERISTICS | AC CHARACTERISTICS                         | AC CHARACTERISTICS                         | AC CHARACTERISTICS | AC CHARACTERISTICS | AC CHARACTERISTICS | AC CHARACTERISTICS |
-| Output Rise/Fall Time                 | t R /t F           | 10% to 90%                                 |                                            | 4                  |                    | 3.5                | ns                 |
-| 2/, 3/                                |                    |                                            |                                            | 5                  |                    | 4.5                |                    |
-| 2/, 3/                                |                    |                                            |                                            | 6                  |                    | 3                  |                    |
+| Parameter See notes at end of table | Symbol | Conditions 1/ Unless otherwise specified | Conditions 1/ Unless otherwise specified | Sub-Group | Limit Min | Limit Max | Units |
+| - | - | - | - | - | - | - | - |
+| Input Leakage Current | I IH | V Ix = V DDx 5/, 6/,7/ |  | 1,2,3 | -10 | +10 | µA |
+| per Channel |  |  | M,D,P,L,R | 1 | -10 | +10 | µA |
+| per Channel | I IL | V Ix = 0V 5/, 6/,7/ |  | 1,2,3 | -10 | +10 | µA |
+| per Channel |  |  | M,D,P,L,R | 1 | -10 | +10 | µA |
+| AC CHARACTERISTICS | AC CHARACTERISTICS | AC CHARACTERISTICS | AC CHARACTERISTICS | AC CHARACTERISTICS | AC CHARACTERISTICS | AC CHARACTERISTICS | AC CHARACTERISTICS |
+| Output Rise/Fall Time | t R /t F | 10% to 90% |  | 4 |  | 3.5 | ns |
+| 2/, 3/ |  |  |  | 5 |  | 4.5 |  |
+| 2/, 3/ |  |  |  | 6 |  | 3 |  |
 
 ## TABLE ID NOTES:
 
@@ -400,11 +400,11 @@ Maximum total dose available (dose rate = 50 - 300 rads (Si)/s) ….100 k rads (
 
 ## TABLE IE - ELECTRICAL PERFORMANCE CHARACTERISTICS- INSULATION AND SAFETY-RELATED SPECIFICATIONS
 
-| Parameter                                      | Symbol   | Value   | Unit   | Conditions                                                                    |
-|------------------------------------------------|----------|---------|--------|-------------------------------------------------------------------------------|
-| Rated Dielectric Insulation Voltage 1/, 2/, 3/ | Iso      | 200     | Vpeak  | 1-minute duration                                                             |
-| Maximum Continuous Working Voltage 1/, 2/, 3/  | CWV      | 100     | Vpeak  | Continuous voltage magnitude imposed across the isolation barrier. AC Bipolar |
-| Resistance (Input-to-Output) 4/                | R I-O    | 10 12   | Ω      |                                                                               |
+| Parameter | Symbol | Value | Unit | Conditions |
+| - | - | - | - | - |
+| Rated Dielectric Insulation Voltage 1/, 2/, 3/ | Iso | 200 | Vpeak | 1-minute duration |
+| Maximum Continuous Working Voltage 1/, 2/, 3/ | CWV | 100 | Vpeak | Continuous voltage magnitude imposed across the isolation barrier. AC Bipolar |
+| Resistance (Input-to-Output) 4/ | R I-O | 10 12 | Ω |  |
 
 ## TABLE IE NOTES:
 
@@ -423,12 +423,12 @@ ASD0016550 Rev. E | Page 11 of 19
 
 Figure 3 - Truth Table (Positive Logic)
 
-| V Ix Input 1/   | V DDI State 2/   | V DDO State 3/   | V Ox Output 1/   | Description                                                                                                                                                                                  |
-|-----------------|------------------|------------------|------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| H               | Powered          | Powered          | H                | Normal operation: data is high.                                                                                                                                                              |
-| L               | Powered          | Powered          | L                | Normal operation: data is low.                                                                                                                                                               |
-| X               | Unpowered        | Powered          | H                | Input unpowered. Outputs are in the default high state. Outputs return to input state within 1 μs of VDDI power restoration. See the pin function descriptions (Figure 1) for more details.  |
-| X               | Powered          | Unpowered        | Z                | Output unpowered. Output pins are in high impedance state. Output return to input state within 1 μs of VDDOpower restoration. See the pin function descriptions (Figure 1) for more details. |
+| V Ix Input 1/ | V DDI State 2/ | V DDO State 3/ | V Ox Output 1/ | Description |
+| - | - | - | - | - |
+| H | Powered | Powered | H | Normal operation: data is high. |
+| L | Powered | Powered | L | Normal operation: data is low. |
+| X | Unpowered | Powered | H | Input unpowered. Outputs are in the default high state. Outputs return to input state within 1 μs of VDDI power restoration. See the pin function descriptions (Figure 1) for more details. |
+| X | Powered | Unpowered | Z | Output unpowered. Output pins are in high impedance state. Output return to input state within 1 μs of VDDOpower restoration. See the pin function descriptions (Figure 1) for more details. |
 
 - 1/ VIx and VOx refer to the input and output signals of a given channel (A, B, C, or D).
 - 2/ VDDI refers to the power supply on the input side of a given channel (A, B, C, or D).
@@ -440,15 +440,15 @@ Figure 4. Propagation Deiay Parareters
 
 TABLE IIA - ELECTRICAL TEST REQUIREMENTS
 
-| Table IIA                               | Table IIA                                               |
-|-----------------------------------------|---------------------------------------------------------|
-| Test Requirements                       | Subgroups (in accordance with MIL-PRF-38535, Table III) |
-| Interim Electrical Parameters           | 1                                                       |
-| Final Electrical Parameters             | 1, 2, 3, 4, 5, 6, 9, 10, 11 1/ 2/                       |
-| Group A Test Requirements               | 1, 2, 3, 4, 5, 6, 9, 10, 11                             |
-| Group C end-point electrical parameters | 1, 2, 3, 4, 5, 6, 9, 10, 11 2/                          |
-| Group Dend-point electrical parameters  | 1, 2, 3, 4, 5, 6, 9, 10, 11                             |
-| Group E end-point electrical parameters | 1, 4, 9, 3/                                             |
+| Table IIA | Table IIA |
+| - | - |
+| Test Requirements | Subgroups (in accordance with MIL-PRF-38535, Table III) |
+| Interim Electrical Parameters | 1 |
+| Final Electrical Parameters | 1, 2, 3, 4, 5, 6, 9, 10, 11 1/ 2/ |
+| Group A Test Requirements | 1, 2, 3, 4, 5, 6, 9, 10, 11 |
+| Group C end-point electrical parameters | 1, 2, 3, 4, 5, 6, 9, 10, 11 2/ |
+| Group Dend-point electrical parameters | 1, 2, 3, 4, 5, 6, 9, 10, 11 |
+| Group E end-point electrical parameters | 1, 4, 9, 3/ |
 
 Table IIA Notes:
 
@@ -460,17 +460,17 @@ Table IIA Notes:
 
 ## TABLE IIB - LIFE TEST/BURN-IN DELTA LIMITS
 
-| Table IIB                                                              | Table IIB   | Table IIB   | Table IIB   |
-|------------------------------------------------------------------------|-------------|-------------|-------------|
-| Parameter                                                              | Symbol      | Delta       | Units       |
-| IDD1 Dynamic Supply Current V DD1 =V DD2 =5V, 25MBPS                   | I DD1(D)    | ±2.0        | mA          |
-| IDD2 Dynamic Supply Current V DD1 =V DD2 =5V, 25MBPS                   | I DD2(D)    | ±2.0        | mA          |
-| IDD1 Quiescent Supply CurrentVDD, V DD1 =V DD2 =5V                     | I DD1(Q)    | ±0.4        | mA          |
-| IDD2 Quiescent Supply CurrentVDD, V DD1 =V DD2 =5V                     | I DD2(Q)    | ±0.35       | mA          |
-| Input Current,V DD1 =V DD2 =5V,V Ix = 0V                               | I I         | ±0.5        | µA          |
-| Input Current,V DD1 =V DD2 =5V,V Ix = 5V                               | I I         | ±0.5        | µA          |
-| Logic High Output Voltages V DD1 =V DD2 =5V, I Ox = -20 µA,V Ix =V IxH | VOH         | ±100        | mV          |
-| Logic Low Output Voltages V DD1 =V DD2 =5V, I Ox = 20 µA,V Ix =V IxL   | VOL         | ±7          | mV          |
+| Table IIB | Table IIB | Table IIB | Table IIB |
+| - | - | - | - |
+| Parameter | Symbol | Delta | Units |
+| IDD1 Dynamic Supply Current V DD1 =V DD2 =5V, 25MBPS | I DD1(D) | ±2.0 | mA |
+| IDD2 Dynamic Supply Current V DD1 =V DD2 =5V, 25MBPS | I DD2(D) | ±2.0 | mA |
+| IDD1 Quiescent Supply CurrentVDD, V DD1 =V DD2 =5V | I DD1(Q) | ±0.4 | mA |
+| IDD2 Quiescent Supply CurrentVDD, V DD1 =V DD2 =5V | I DD2(Q) | ±0.35 | mA |
+| Input Current,V DD1 =V DD2 =5V,V Ix = 0V | I I | ±0.5 | µA |
+| Input Current,V DD1 =V DD2 =5V,V Ix = 5V | I I | ±0.5 | µA |
+| Logic High Output Voltages V DD1 =V DD2 =5V, I Ox = -20 µA,V Ix =V IxH | VOH | ±100 | mV |
+| Logic Low Output Voltages V DD1 =V DD2 =5V, I Ox = 20 µA,V Ix =V IxL | VOL | ±7 | mV |
 
 ## 5.0 Burn-In Life Test, and Radiation
 
@@ -571,12 +571,12 @@ The supply current at a given channel of the ADuM7442 isolator is a function of 
 
 For each input channel, the supply current is given by
 
-| I DDI = I DDI (Q)                                                           | f ≤ 0.5 f r   |
-|-----------------------------------------------------------------------------|---------------|
-| I DDI = I DDI (D) × (2f - f r ) + I DDI (Q)                                 | f > 0.5 f r   |
-| For each output channel, the supply current is given by                     |               |
-| I DDO = I DDO (Q)                                                           | f ≤ 0.5 fr    |
-| I DDO = (I DDO (D) + (0.5 × 10-3) × C L × V DDO ) × (2f - f r ) + I DDO (Q) | f > 0.5 fr    |
+| I DDI = I DDI (Q) | f ≤ 0.5 f r |
+| - | - |
+| I DDI = I DDI (D) × (2f - f r ) + I DDI (Q) | f > 0.5 f r |
+| For each output channel, the supply current is given by |  |
+| I DDO = I DDO (Q) | f ≤ 0.5 fr |
+| I DDO = (I DDO (D) + (0.5 × 10-3) × C L × V DDO ) × (2f - f r ) + I DDO (Q) | f > 0.5 fr |
 
 ## where:
 
@@ -610,19 +610,19 @@ Dimensions shown in inches and (millimeters)
 
 ## ORDERING GUIDE
 
-| Model         | Temperature Range   | Package Description             | Package Option   |
-|---------------|---------------------|---------------------------------|------------------|
-| ADuM7442R703F | -55°C to +125°C     | 16 Lead Bottom Brazed Flat Pack | CDFP4-F16        |
+| Model | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| ADuM7442R703F | -55°C to +125°C | 16 Lead Bottom Brazed Flat Pack | CDFP4-F16 |
 
 ## Revision History
 
-| Revision History   | Revision History                                             | Revision History   |
-|--------------------|--------------------------------------------------------------|--------------------|
-| Rev                | Description of Change                                        | Date               |
-| A                  | Initial Release                                              | 7/29/2016          |
-| B                  | Format compliance changes                                    | 8/10/2016          |
-| C                  | Add lead finish and specify terminal connection of metal lid | 01/03/2018         |
-| D                  | Add applications note reference for low voltage glitch       | 09/25/2024         |
-| E                  | UpdatedTable IIB                                             | 10/28/2025         |
+| Revision History | Revision History | Revision History |
+| - | - | - |
+| Rev | Description of Change | Date |
+| A | Initial Release | 7/29/2016 |
+| B | Format compliance changes | 8/10/2016 |
+| C | Add lead finish and specify terminal connection of metal lid | 01/03/2018 |
+| D | Add applications note reference for low voltage glitch | 09/25/2024 |
+| E | UpdatedTable IIB | 10/28/2025 |
 
 <!-- image -->

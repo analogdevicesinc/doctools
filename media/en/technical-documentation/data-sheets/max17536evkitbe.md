@@ -95,21 +95,21 @@ The  EV  kit  provides  a  jumper  (JU2)  that  allows  the MAX17536 to operate 
 
 ## Table 1. Converter EN/UVLO Jumper (JU1) Settings
 
-| SHUNT POSITION   | EN/UVLO PIN                                                | MAX17536 OUTPUT                                         |
-|------------------|------------------------------------------------------------|---------------------------------------------------------|
-| 1-2*             | Connected to V IN                                          | Enabled                                                 |
-| Not installed    | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
-| 2-3              | Connected to SGND                                          | Disabled                                                |
+| SHUNT POSITION | EN/UVLO PIN | MAX17536 OUTPUT |
+| - | - | - |
+| 1-2* | Connected to V IN | Enabled |
+| Not installed | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
+| 2-3 | Connected to SGND | Disabled |
 
 *Default position.
 
 ## Table 2. Mode Selection (JU2) Settings
 
-| SHUNT POSITION   | MODE PIN          | MAX17536 MODE         |
-|------------------|-------------------|-----------------------|
-| Not installed*   | Unconnected       | PFM mode of operation |
-| 1-2              | Connected to SGND | PWM mode of operation |
-| 2-3              | Connected to V CC | DCM mode of operation |
+| SHUNT POSITION | MODE PIN | MAX17536 MODE |
+| - | - | - |
+| Not installed* | Unconnected | PFM mode of operation |
+| 1-2 | Connected to SGND | PWM mode of operation |
+| 2-3 | Connected to V CC | DCM mode of operation |
 
 *Default position.
 
@@ -197,20 +197,20 @@ L2 = 15μH, CIN4 = CIN9 = 4.7μF/100V/X7R/1206
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE           |
-|-----------------|-------------------|
+| SUPPLIER | WEBSITE |
+| - | - |
 | Coilcraft, Inc. | www.coilcraft.com |
-| TDK Corp.       | www.tdk.com       |
-| MurataAmericas  | www.murata.com    |
+| TDK Corp. | www.tdk.com |
+| MurataAmericas | www.murata.com |
 | Panasonic Corp. | www.panasonic.com |
-| Vishay          | www.vishay.com    |
+| Vishay | www.vishay.com |
 
 Note: Indicate that you are using the MAX17536 when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART             | TYPE   |
-|------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17536EVKITBE# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -235,43 +235,43 @@ Evaluates: MAX17536
 
 ## MAX17536EVKITBE# Bill of Materials
 
-|   S.No | DESIGNATOR              | DESCRIPTION                                                                   |   QUANTITY | MANUFACTURER PART NUMBER         |
-|--------|-------------------------|-------------------------------------------------------------------------------|------------|----------------------------------|
-|      1 | C1                      | 2.2µF, 10%, 10V, X7R, Ceramic capacitor (0603)                                |          1 | MURATA GRM188R71A225KE15         |
-|      2 | C2                      | 0.022µF, 10%, 50V, X7R, Ceramic capacitor (0402)                              |          1 | MURATA GCM155R71H223KA55         |
-|      3 | C3, C4, CO1, CO5        | 0.1µF, 10%, 16V, X7R, Ceramic capacitor (0402)                                |          4 | TAIYO YUDEN EMK105B7104KV-F      |
-|      4 | CIN1, CIN12, CIN13      | 0.1µF, 10%, 100V, X7R, Ceramic capacitor (0603)                               |          3 | TAIYO YUDEN HMK107B7104KA-T      |
-|      5 | CIN2, CIN14, CIN15      | 220pF, 5%, 100V, COG, Ceramic capacitor (0603)                                |          3 | TDK C1608C0G2A221J080AA          |
-|      6 | CIN7                    | ALUMINUM-ELECTROLYTIC; 47UF; 80V; TOL=20%; MODEL=EEV SERIES                   |          1 | PANASONIC EEE-FK1K470P           |
-|      7 | CIN8, CIN10             | 4.7μF, 10%, 100V, X7R, Ceramic capacitor (1206)                               |          2 | MURATA GRM31CZ72A475KE11         |
-|      8 | CO2                     | 47µF, 10%, 10V, X7R, Ceramic capacitor (1210)                                 |          1 | MURATA GRM32ER71A476KE15         |
-|      9 | CO3, CO4                | 22µF, 10%, 25V, X7R, Ceramic capacitor (1210)                                 |          2 | MURATA GRM32ER71E226ME15         |
-|     10 | L1                      | INDUCTOR, 4.7µH, 11A (6mm x 6mm)                                              |          1 | COILCRAFT XAL6060-472ME          |
-|     11 | N1                      | N-CHANNEL 80V MOSFET (3.3mm x 3.3mm)                                          |          1 | VISHAY SILICONIX SIS468DN-T1-GE3 |
-|     12 | R1                      | RES+, 3.32MΩ, 1% (0603)                                                       |          1 | VISHAY DALE CRCW04023M32FK       |
-|     13 | R2                      | RES+, 806KΩ, 1% (0603)                                                        |          1 | PANASONIC ERJ-3EKF8063           |
-|     14 | R3                      | RES+, 158KΩ, 1% (0402)                                                        |          1 | PANASONIC ERJ-2RKF1583           |
-|     15 | R4                      | RES+, 34.8KΩ, 1% (0402)                                                       |          1 | VISHAY DALE CRCW040234K8FK       |
-|     16 | R6                      | RES+, 10KΩ, 1% (0402)                                                         |          1 | PANASONIC ERJ-2RKF1002           |
-|     17 | R8, R9                  | RES+, 4.7Ω, 1% (0402)                                                         |          2 | VISHAY CRCW04024R70FK            |
-|     18 | U1                      | HIGH-EFFICIENCY; SYNCHRONOUS STEP-DOWN DC-DC CONVERTER; (TQFN20-EP 5mm x 5mm) |          1 | MAX17536ATP+                     |
-|     19 | JU1, JU2                | 3-pin header (36-pin header 0.1' centers )                                    |          2 | Sullins: PEC03SAAN               |
-|     20 | -                       | Shunts                                                                        |          2 | SULLINS STC02SYAN                |
-|     21 | MH1-MH4                 | MACHINE SCREW; SLOTTED                                                        |          4 | EAGLE PLASTIC DEVICES P440.375   |
-|     22 | MH1-MH4                 | HEX STANDOFF #4-40 NYLON 3/8"                                                 |          4 | KEYSTONE ELECTRONICS 1902B       |
-|     23 | CIN4 , CIN9             | OPTIONAL: 4.7μF, 10%, 100V, X7R, Ceramic capacitor (1206)                     |          2 | MURATA GRM31CZ72A475KE11         |
-|     24 | L2                      | OPTIONAL: INDUCTOR, 15µH, 2.8A (4mm x 4mm)                                    |          1 | COILCRAFT XAL4040-153ME          |
-|     25 | CIN3, CIN5, CIN6, CIN11 | OPEN: Capacitor (1206)                                                        |          0 |                                  |
-|     26 | CIN16                   | OPEN: Capacitor (0603)                                                        |          0 |                                  |
-|     27 | C5                      | OPEN: Capacitor (0402)                                                        |          0 |                                  |
-|     28 | CO6                     | OPEN: Capacitor (0402)                                                        |          0 |                                  |
-|     29 | R5                      | OPEN: Resistor (0402)                                                         |          0 |                                  |
+| S.No | DESIGNATOR | DESCRIPTION | QUANTITY | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | C1 | 2.2µF, 10%, 10V, X7R, Ceramic capacitor (0603) | 1 | MURATA GRM188R71A225KE15 |
+| 2 | C2 | 0.022µF, 10%, 50V, X7R, Ceramic capacitor (0402) | 1 | MURATA GCM155R71H223KA55 |
+| 3 | C3, C4, CO1, CO5 | 0.1µF, 10%, 16V, X7R, Ceramic capacitor (0402) | 4 | TAIYO YUDEN EMK105B7104KV-F |
+| 4 | CIN1, CIN12, CIN13 | 0.1µF, 10%, 100V, X7R, Ceramic capacitor (0603) | 3 | TAIYO YUDEN HMK107B7104KA-T |
+| 5 | CIN2, CIN14, CIN15 | 220pF, 5%, 100V, COG, Ceramic capacitor (0603) | 3 | TDK C1608C0G2A221J080AA |
+| 6 | CIN7 | ALUMINUM-ELECTROLYTIC; 47UF; 80V; TOL=20%; MODEL=EEV SERIES | 1 | PANASONIC EEE-FK1K470P |
+| 7 | CIN8, CIN10 | 4.7μF, 10%, 100V, X7R, Ceramic capacitor (1206) | 2 | MURATA GRM31CZ72A475KE11 |
+| 8 | CO2 | 47µF, 10%, 10V, X7R, Ceramic capacitor (1210) | 1 | MURATA GRM32ER71A476KE15 |
+| 9 | CO3, CO4 | 22µF, 10%, 25V, X7R, Ceramic capacitor (1210) | 2 | MURATA GRM32ER71E226ME15 |
+| 10 | L1 | INDUCTOR, 4.7µH, 11A (6mm x 6mm) | 1 | COILCRAFT XAL6060-472ME |
+| 11 | N1 | N-CHANNEL 80V MOSFET (3.3mm x 3.3mm) | 1 | VISHAY SILICONIX SIS468DN-T1-GE3 |
+| 12 | R1 | RES+, 3.32MΩ, 1% (0603) | 1 | VISHAY DALE CRCW04023M32FK |
+| 13 | R2 | RES+, 806KΩ, 1% (0603) | 1 | PANASONIC ERJ-3EKF8063 |
+| 14 | R3 | RES+, 158KΩ, 1% (0402) | 1 | PANASONIC ERJ-2RKF1583 |
+| 15 | R4 | RES+, 34.8KΩ, 1% (0402) | 1 | VISHAY DALE CRCW040234K8FK |
+| 16 | R6 | RES+, 10KΩ, 1% (0402) | 1 | PANASONIC ERJ-2RKF1002 |
+| 17 | R8, R9 | RES+, 4.7Ω, 1% (0402) | 2 | VISHAY CRCW04024R70FK |
+| 18 | U1 | HIGH-EFFICIENCY; SYNCHRONOUS STEP-DOWN DC-DC CONVERTER; (TQFN20-EP 5mm x 5mm) | 1 | MAX17536ATP+ |
+| 19 | JU1, JU2 | 3-pin header (36-pin header 0.1' centers ) | 2 | Sullins: PEC03SAAN |
+| 20 | - | Shunts | 2 | SULLINS STC02SYAN |
+| 21 | MH1-MH4 | MACHINE SCREW; SLOTTED | 4 | EAGLE PLASTIC DEVICES P440.375 |
+| 22 | MH1-MH4 | HEX STANDOFF #4-40 NYLON 3/8" | 4 | KEYSTONE ELECTRONICS 1902B |
+| 23 | CIN4 , CIN9 | OPTIONAL: 4.7μF, 10%, 100V, X7R, Ceramic capacitor (1206) | 2 | MURATA GRM31CZ72A475KE11 |
+| 24 | L2 | OPTIONAL: INDUCTOR, 15µH, 2.8A (4mm x 4mm) | 1 | COILCRAFT XAL4040-153ME |
+| 25 | CIN3, CIN5, CIN6, CIN11 | OPEN: Capacitor (1206) | 0 |  |
+| 26 | CIN16 | OPEN: Capacitor (0603) | 0 |  |
+| 27 | C5 | OPEN: Capacitor (0402) | 0 |  |
+| 28 | CO6 | OPEN: Capacitor (0402) | 0 |  |
+| 29 | R5 | OPEN: Resistor (0402) | 0 |  |
 
-| DEFAULT JUMPER TABLE   | DEFAULT JUMPER TABLE   |
-|------------------------|------------------------|
-| JUMPER                 | SHUNT POSITION         |
-| JU1                    | 1 - 2                  |
-| JU2                    | 1                      |
+| DEFAULT JUMPER TABLE | DEFAULT JUMPER TABLE |
+| - | - |
+| JUMPER | SHUNT POSITION |
+| JU1 | 1 - 2 |
+| JU2 | 1 |
 
 Evaluates: MAX17536
 
@@ -315,9 +315,9 @@ MAX17536EVKITBE# PCB Layout-Silk Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/20            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https:/www.maximintegrated.com/en/storefront/storefront.html.
 

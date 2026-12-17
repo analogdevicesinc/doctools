@@ -11,21 +11,21 @@ The EV kit circuit is configured as a push-pull rectifier, with an output voltag
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| C1, C2        |     2 | 1.0µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E105K |
-| C3, C5        |     2 | 10µF ±10%, 25V X7R ceramic capacitors (1206) Murata GRM31CR71E106K  |
-| C4            |     0 | Not installed, ceramic capacitor (1206)                             |
-| D1, D2        |     2 | 30V, 2A Schottky diodes (SMA) Diodes Inc. B230A-13-F                |
-| D3, D4        |     0 | Not installed, Schottky diodes (SMA)                                |
-| J1, J2        |     2 | 3-pin headers                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 1.0µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E105K |
+| C3, C5 | 2 | 10µF ±10%, 25V X7R ceramic capacitors (1206) Murata GRM31CR71E106K |
+| C4 | 0 | Not installed, ceramic capacitor (1206) |
+| D1, D2 | 2 | 30V, 2A Schottky diodes (SMA) Diodes Inc. B230A-13-F |
+| D3, D4 | 0 | Not installed, Schottky diodes (SMA) |
+| J1, J2 | 2 | 3-pin headers |
 
 ## Component Suppliers
 
-| SUPPLIER                                | PHONE        | WEBSITE                     |
-|-----------------------------------------|--------------|-----------------------------|
-| Diodes Incorporated                     | 972-987-3900 | www.diodes.com              |
-| Halo Electronics, Inc.                  | 650-903-3800 | www.haloelectronics.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Incorporated | 972-987-3900 | www.diodes.com |
+| Halo Electronics, Inc. | 650-903-3800 | www.haloelectronics.com |
 | Murata Electronics, North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note:
@@ -45,14 +45,14 @@ Evaluates: MAX258
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| R1            |     1 | 0Ω ±5% resistor (0603)                                            |
-| R2            |     1 | 1kΩ ±5% resistor (0603)                                           |
-| TX1           |     1 | 1CT:1.3CT turns-ratio transformer (8 Gull Wing) Halo TGM-H240V8LF |
-| U1            |     1 | 500mA push-pull transformer driver (8 TDFN-EP*) Maxim MAX258ATA+  |
-| -             |     2 | Shunts                                                            |
-| -             |     1 | PCB: MAX258 EVKIT                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 0Ω ±5% resistor (0603) |
+| R2 | 1 | 1kΩ ±5% resistor (0603) |
+| TX1 | 1 | 1CT:1.3CT turns-ratio transformer (8 Gull Wing) Halo TGM-H240V8LF |
+| U1 | 1 | 500mA push-pull transformer driver (8 TDFN-EP*) Maxim MAX258ATA+ |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX258 EVKIT |
 
 * EP = Exposed pad.
 
@@ -83,12 +83,12 @@ The	EV	kit	is	fully	assembled	and	tested.	Follow	the	steps below to verify board
 
 ## Table 1. Jumper Description Table (J1, J2)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                       |
-|----------|------------------|---------------------------------------------------|
-| J1       | 1-2              | EN connected to V DD .                            |
-| J1       | 2-3*             | EN connected to GND. Device enabled.              |
-| J2       | 1-2              | HICLK connected to V DD . T1/T2 switch at 600kHz. |
-| J2       | 2-3*             | HICLK connected to GND. T1/T2 switch at 250kHz.   |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J1 | 1-2 | EN connected to V DD . |
+| J1 | 2-3* | EN connected to GND. Device enabled. |
+| J2 | 1-2 | HICLK connected to V DD . T1/T2 switch at 600kHz. |
+| J2 | 2-3* | HICLK connected to GND. T1/T2 switch at 250kHz. |
 
 Evaluates: MAX258
 
@@ -121,22 +121,22 @@ The	 EV	 kit	 comes	 with	 the	 1CT:1.3CT	 TGM-H240V8LF transformer  from  Halo 
 
 ## Table 2. Output Configurations
 
-| CONFIGURATION        | D1        | D2        | D3            | D4            | C3        | C4            | R1            |
-|----------------------|-----------|-----------|---------------|---------------|-----------|---------------|---------------|
-| Full-wave rectifier  | Installed | Installed | Installed     | Installed     | Installed | 0Ω resistor   | Not installed |
-| Bipolar outputs      | Installed | Installed | Installed     | Installed     | Installed | Installed     | Installed     |
-| Push-pull rectifier* | Installed | Installed | Not installed | Not installed | Installed | Not installed | 0Ω            |
+| CONFIGURATION | D1 | D2 | D3 | D4 | C3 | C4 | R1 |
+| - | - | - | - | - | - | - | - |
+| Full-wave rectifier | Installed | Installed | Installed | Installed | Installed | 0Ω resistor | Not installed |
+| Bipolar outputs | Installed | Installed | Installed | Installed | Installed | Installed | Installed |
+| Push-pull rectifier* | Installed | Installed | Not installed | Not installed | Installed | Not installed | 0Ω |
 
 ## Table 3. Available Transformers for the MAX258
 
-| PART          | TURNS RATIO   | ISOLATION VOLTAGE   |
-|---------------|---------------|---------------------|
-| TGM-H240V8LF  | 1CT:1.3CT     | 1500V RMS           |
-| TGM-H260V8LF  | 1CT:2CT       | 1500V RMS           |
-| TGM-H280V8LF  | 1CT:2.67CT    | 1500V RMS           |
-| TGMR-H540V8LF | 1CT:1.375CT   | 4500V RMS           |
-| TGMR-H560V8LF | 1CT:2CT       | 4500V RMS           |
-| TGMR-H580V8LF | 1CT:2.67CT    | 4500V RMS           |
+| PART | TURNS RATIO | ISOLATION VOLTAGE |
+| - | - | - |
+| TGM-H240V8LF | 1CT:1.3CT | 1500V RMS |
+| TGM-H260V8LF | 1CT:2CT | 1500V RMS |
+| TGM-H280V8LF | 1CT:2.67CT | 1500V RMS |
+| TGMR-H540V8LF | 1CT:1.375CT | 4500V RMS |
+| TGMR-H560V8LF | 1CT:2CT | 4500V RMS |
+| TGMR-H580V8LF | 1CT:2.67CT | 4500V RMS |
 
 │
 
@@ -178,8 +178,8 @@ Figure 7. MAX258 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX258EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -190,9 +190,9 @@ Evaluates: MAX258
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

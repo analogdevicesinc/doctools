@@ -5,26 +5,26 @@ The MAX8654 evaluation kit (EV kit) is a fully assembled and tested PCB that dem
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6000 | www.component.tdk.com       |
-| TOKOAmerica,Inc.                       | 847-297-0070 | www.tokoam.com              |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6000 | www.component.tdk.com |
+| TOKOAmerica,Inc. | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX8654 when contacting these component suppliers.
 
 ## MAX8654 Circuit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| C1A, C1B, C1C |     3 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Taiyo Yuden EMK316BJ106M  |
-| C2            |     1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J105K      |
-| C3, C11       |     2 | 0.01µF ±10%, 50V X7R ceramic capacitors (0402) Murata GRM155R71H103K   |
-| C4            |     1 | 0.22µF ±20%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C224M       |
-| C5A, C5B, C5C |     3 | 22µF ±20%, 6.3V X5R ceramic capacitors (1206) TDK C3216X5R0J226M       |
-| C6            |     1 | 6800pF ±10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H682KA88 |
-| C7            |     1 | 0.022µF, 10V X7R ceramic capacitor (0402) Murata GRM155R71C223CKA0I    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1A, C1B, C1C | 3 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Taiyo Yuden EMK316BJ106M |
+| C2 | 1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J105K |
+| C3, C11 | 2 | 0.01µF ±10%, 50V X7R ceramic capacitors (0402) Murata GRM155R71H103K |
+| C4 | 1 | 0.22µF ±20%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C224M |
+| C5A, C5B, C5C | 3 | 22µF ±20%, 6.3V X5R ceramic capacitors (1206) TDK C3216X5R0J226M |
+| C6 | 1 | 6800pF ±10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H682KA88 |
+| C7 | 1 | 0.022µF, 10V X7R ceramic capacitor (0402) Murata GRM155R71C223CKA0I |
 
 - ♦ Internal 26m Ω RDS(ON) MOSFETs
 - ♦ Guaranteed 8A Output Current
@@ -40,21 +40,21 @@ Note: Indicate that you are using the MAX8654 when contacting these component su
 
 ## Ordering Information
 
-| PART          | TEMP RANGE   | IC PACKAGE          |
-|---------------|--------------|---------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8654EVKIT+ | 0°C to +70°C | 36 TQFN (6mm x 6mm) |
 
 ## Component Lists
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                        |
-|---------------|-------|------------------------------------------------------------------------------------|
-| C8            |     1 | 1000pF, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H1D2TADI                  |
-| C9            |     1 | 4.7µF ±10%, 16V X5R ceramic capacitor (0603) Murata GRM21BR61C475K                 |
-| C10           |     1 | 0.22µF,16V Y5R ceramic capacitor (0402) Taiyo Yuden EMK105BJ224MV-F                |
-| C12           |     1 | 470pF ±10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H471K                 |
-| C13           |     1 | 0.1µF ±10%, 10V X7R ceramic capacitor (0402) Murata GRM155R61A104K                 |
-| C14, C15      |     2 | 0.22µF ±20%, 50V X5R ceramic capacitors (0805) Taiyo Yuden UMK212BJ224M            |
-| C16           |     0 | Not installed, 0.01µF ±10%, 25V X7R ceramic capacitor (0402) Murata GRM155R71E103K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C8 | 1 | 1000pF, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H1D2TADI |
+| C9 | 1 | 4.7µF ±10%, 16V X5R ceramic capacitor (0603) Murata GRM21BR61C475K |
+| C10 | 1 | 0.22µF,16V Y5R ceramic capacitor (0402) Taiyo Yuden EMK105BJ224MV-F |
+| C12 | 1 | 470pF ±10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H471K |
+| C13 | 1 | 0.1µF ±10%, 10V X7R ceramic capacitor (0402) Murata GRM155R61A104K |
+| C14, C15 | 2 | 0.22µF ±20%, 50V X5R ceramic capacitors (0805) Taiyo Yuden UMK212BJ224M |
+| C16 | 0 | Not installed, 0.01µF ±10%, 25V X7R ceramic capacitor (0402) Murata GRM155R71E103K |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products 1
 
@@ -70,38 +70,38 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## MAX8654 Circuit
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                        |
-|-------------------|-------|--------------------------------------------------------------------|
-| JP1-JP7, JP9-JP13 |     0 | Not installed                                                      |
-| JU1, JU2, JU4     |     3 | 2-pin headers                                                      |
-| JU3               |     1 | 3-pin header                                                       |
-| L1                |     1 | 1µH, 7.9m Ω , 12A inductor (7.4mm x 6.7mm x 3mm) TOKO FDV0630-1R0M |
-| R1, R2, R10       |     3 | 100k Ω ±1% resistors (0402), lead free                             |
-| R3                |     1 | 1.5k Ω ±1% resistor (0402), lead free                              |
-| R4                |     1 | 332 Ω ±1% resistor (0402), lead free                               |
-| R5                |     1 | 15 Ω ±5% resistor (0402), lead free                                |
-| R6                |     1 | 475 Ω ±1% resistor (0402), lead free                               |
-| R7                |     1 | 75k Ω ±1% resistor (0402), lead free                               |
-| R8                |     1 | 2.2 Ω ±1% resistor (1206), lead free                               |
-| R9, R11           |     2 | 1k Ω ±1% resistors (0402), lead free                               |
-| R12               |     1 | 10 Ω ±1% resistor (0402), lead free                                |
-| U1                |     1 | 8A step-down regulator Maxim MAX8654ETX+                           |
-| -                 |     3 | Shunts                                                             |
-| -                 |     1 | PCB: MAX8654 Evaluation Kit+                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JP1-JP7, JP9-JP13 | 0 | Not installed |
+| JU1, JU2, JU4 | 3 | 2-pin headers |
+| JU3 | 1 | 3-pin header |
+| L1 | 1 | 1µH, 7.9m Ω , 12A inductor (7.4mm x 6.7mm x 3mm) TOKO FDV0630-1R0M |
+| R1, R2, R10 | 3 | 100k Ω ±1% resistors (0402), lead free |
+| R3 | 1 | 1.5k Ω ±1% resistor (0402), lead free |
+| R4 | 1 | 332 Ω ±1% resistor (0402), lead free |
+| R5 | 1 | 15 Ω ±5% resistor (0402), lead free |
+| R6 | 1 | 475 Ω ±1% resistor (0402), lead free |
+| R7 | 1 | 75k Ω ±1% resistor (0402), lead free |
+| R8 | 1 | 2.2 Ω ±1% resistor (1206), lead free |
+| R9, R11 | 2 | 1k Ω ±1% resistors (0402), lead free |
+| R12 | 1 | 10 Ω ±1% resistor (0402), lead free |
+| U1 | 1 | 8A step-down regulator Maxim MAX8654ETX+ |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX8654 Evaluation Kit+ |
 
 ## MAX8688 Circuit-Not Installed
 
-| DESIGNATION                        |   QTY | DESCRIPTION                                                                 |
-|------------------------------------|-------|-----------------------------------------------------------------------------|
-| C201, C202, C203, C205, C206, C207 |     0 | 100nF ±10%, 50V X7R ceramic capacitors (0603), open Murata GRM188R71H104K   |
-| C204                               |     0 | 1µF ±10%, 10V X5R ceramic capacitor (0603), open Murata GRM188R61A105K      |
-| C208                               |     0 | 2.2µF ±10%, 10V X5R ceramic capacitor (0603), open Taiyo Yuden LMK107BJ225K |
-| C209                               |     0 | Ceramic capacitor, open                                                     |
-| C210                               |     0 | 0.47µF ±10%, 10V X5R ceramic capacitor (0603), open Murata GRM188R61A474K   |
-| D1                                 |     0 | 3.3V 350mW zener diode (SOT23), open Central Semiconductor CMPZ4620         |
-| JP201                              |     0 | 4-pin header, open                                                          |
-| JP202, JP203, JP204                |     0 | 3-pin header, open                                                          |
-| R19                                |     0 | 100k Ω resistor, open                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C201, C202, C203, C205, C206, C207 | 0 | 100nF ±10%, 50V X7R ceramic capacitors (0603), open Murata GRM188R71H104K |
+| C204 | 0 | 1µF ±10%, 10V X5R ceramic capacitor (0603), open Murata GRM188R61A105K |
+| C208 | 0 | 2.2µF ±10%, 10V X5R ceramic capacitor (0603), open Taiyo Yuden LMK107BJ225K |
+| C209 | 0 | Ceramic capacitor, open |
+| C210 | 0 | 0.47µF ±10%, 10V X5R ceramic capacitor (0603), open Murata GRM188R61A474K |
+| D1 | 0 | 3.3V 350mW zener diode (SOT23), open Central Semiconductor CMPZ4620 |
+| JP201 | 0 | 4-pin header, open |
+| JP202, JP203, JP204 | 0 | 3-pin header, open |
+| R19 | 0 | 100k Ω resistor, open |
 
 ## Procedure
 
@@ -123,18 +123,18 @@ The MAX8654 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## MAX8688 Circuit-Not Installed
 
-| DESIGNATION                        |   QTY | DESCRIPTION                      |
-|------------------------------------|-------|----------------------------------|
-| R201, R204, R206, R208, R209, R214 |     0 | Resistors, open                  |
-| R202                               |     0 | 0 Ω resistor (0402)              |
-| R203                               |     0 | 1k Ω ±1% resistor (0402), open   |
-| R205, R207, R210                   |     0 | 33k Ω ±1% resistors (0402), open |
-| R211                               |     0 | 909 Ω ±5% resistor (0603), open  |
-| R213                               |     0 | 100k Ω ±1% resistor (0402), open |
-| R215                               |     0 | 10k Ω ±1% resistor (0402), open  |
-| R216, R217                         |     0 | 100 Ω ±1% resistors (0402), open |
-| U201                               |     0 | MAX8688+, open                   |
-| U202                               |     0 | AT24C01A-10TSU-1.8, open         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R201, R204, R206, R208, R209, R214 | 0 | Resistors, open |
+| R202 | 0 | 0 Ω resistor (0402) |
+| R203 | 0 | 1k Ω ±1% resistor (0402), open |
+| R205, R207, R210 | 0 | 33k Ω ±1% resistors (0402), open |
+| R211 | 0 | 909 Ω ±5% resistor (0603), open |
+| R213 | 0 | 100k Ω ±1% resistor (0402), open |
+| R215 | 0 | 10k Ω ±1% resistor (0402), open |
+| R216, R217 | 0 | 100 Ω ±1% resistors (0402), open |
+| U201 | 0 | MAX8688+, open |
+| U202 | 0 | AT24C01A-10TSU-1.8, open |
 
 ## Quick Start
 
@@ -285,9 +285,9 @@ Figure 8. MAX8654 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------|-----------------|
-|                 0 | 5/07            | Initial release                                            | -               |
-|                 1 | 10/08           | Change in compensation components (C6, C7, C8, R5, and R6) | 1, 2, 4         |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/07 | Initial release | - |
+| 1 | 10/08 | Change in compensation components (C6, C7, C8, R5, and R6) | 1, 2, 4 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

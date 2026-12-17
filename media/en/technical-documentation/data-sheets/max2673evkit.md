@@ -7,28 +7,28 @@ Each EV kit is shipped with a MAX2673 configured for operation with an IF input 
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                  |
-|----------------|-------|----------------------------------------------|
-| C1, C4, C8     |     3 | 220pF, ±10%, NP0 ceramic capaci- tors (0603) |
-| C2, C3, C6, C9 |     4 | 47pF, ±10%, NP0 ceramic capaci- tors (0603)  |
-| C5             |     1 | 1.5pF, ±0.25pF, NP0 ceramic capacitor (0603) |
-| C7             |     1 | 10µF, 6.3V, ±20% A-size tantalum capacitor   |
-| C10            |     1 | 22pF, ±10%, NP0 ceramic capacitor (0603)     |
-| J1, J2, J3     |     3 | SMA connectors                               |
-| SHDN           |     1 | 3-pin header (0.025" sq., 0.10" cen- ters)   |
-| L1             |     1 | 27nH inductor                                |
-| L2             |     1 | 18nH inductor                                |
-| R2             |     1 | 100 Ω , 5% resistor (0603)                   |
-| T1             |     1 | RF transformer Mini-Circuits TO-75           |
-| U1             |     1 | MAX2673EUA                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4, C8 | 3 | 220pF, ±10%, NP0 ceramic capaci- tors (0603) |
+| C2, C3, C6, C9 | 4 | 47pF, ±10%, NP0 ceramic capaci- tors (0603) |
+| C5 | 1 | 1.5pF, ±0.25pF, NP0 ceramic capacitor (0603) |
+| C7 | 1 | 10µF, 6.3V, ±20% A-size tantalum capacitor |
+| C10 | 1 | 22pF, ±10%, NP0 ceramic capacitor (0603) |
+| J1, J2, J3 | 3 | SMA connectors |
+| SHDN | 1 | 3-pin header (0.025" sq., 0.10" cen- ters) |
+| L1 | 1 | 27nH inductor |
+| L2 | 1 | 18nH inductor |
+| R2 | 1 | 100 Ω , 5% resistor (0603) |
+| T1 | 1 | RF transformer Mini-Circuits TO-75 |
+| U1 | 1 | MAX2673EUA |
 
 ## Component Suppliers
 
-| SUPPLIER      | PHONE        | FAX          |
-|---------------|--------------|--------------|
-| AVX           | 803-946-0690 | 803-626-3123 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
 | Mini-Circuits | 800-654-7949 | 718-332-4661 |
-| Toko          | 847-297-0700 | 847-699-7864 |
+| Toko | 847-297-0700 | 847-699-7864 |
 
 - ' +2.7V to +5.5V Single Supply
 - ' Output Matched for 50 Ω at 900MHz
@@ -38,9 +38,9 @@ Each EV kit is shipped with a MAX2673 configured for operation with an IF input 
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE    | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX2673EVKIT | -40°C to +85°C | 8 µMAX       |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2673EVKIT | -40°C to +85°C | 8 µMAX |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
 
@@ -75,15 +75,15 @@ The MAX2673 EV kit is fully assembled and factory tested. Follow the instruction
 
 ## Table 1. Nominal DC Voltages
 
-| PIN NUMBER   | PIN NAME   | NOMINAL DC VOLTAGE             |
-|--------------|------------|--------------------------------|
-| 1            | LO         | (V CC - 0.4V) to (V CC - 1.0V) |
-| 2, 6         | GND        | 0                              |
-| 3            | SHDN       | V CC for normal operation      |
-| 4            | V CC       | +2.7V to +5.5V                 |
-| 5            | RF OUT     | V CC                           |
-| 7            | IFIN-      | +1.37V                         |
-| 8            | IFIN+      | +1.37V                         |
+| PIN NUMBER | PIN NAME | NOMINAL DC VOLTAGE |
+| - | - | - |
+| 1 | LO | (V CC - 0.4V) to (V CC - 1.0V) |
+| 2, 6 | GND | 0 |
+| 3 | SHDN | V CC for normal operation |
+| 4 | V CC | +2.7V to +5.5V |
+| 5 | RF OUT | V CC |
+| 7 | IFIN- | +1.37V |
+| 8 | IFIN+ | +1.37V |
 
 ## Analysis
 
@@ -103,14 +103,14 @@ The MAX2673 EV kit is easily used at output frequencies from 400MHz to 2500MHz. 
 
 Table 2. Output Matching Components vs. RF Output Frequency
 
-| REFERENCE DESIGNATOR   | RF OUTPUT FREQUENCY   | RF OUTPUT FREQUENCY   | RF OUTPUT FREQUENCY   | RF OUTPUT FREQUENCY   |
-|------------------------|-----------------------|-----------------------|-----------------------|-----------------------|
-| REFERENCE DESIGNATOR   | 400MHz                | 900MHz                | 1900MHz               | 2450MHz               |
-| L1                     | Short                 | 27nH                  | 5.6nH                 | 3.9nH                 |
-| L2                     | 39nH                  | 18nH                  | 4.7nH                 | 6.8nH                 |
-| C4                     | 3300pF                | 220pF                 | 100pF                 | 220pF                 |
-| C5                     | 6.8pF                 | 1.5pF                 | 1.5pF                 | 1pF                   |
-| C2, C3, C6, C9         | 470pF                 | 47pF                  | 47pF                  | 47pF                  |
+| REFERENCE DESIGNATOR | RF OUTPUT FREQUENCY | RF OUTPUT FREQUENCY | RF OUTPUT FREQUENCY | RF OUTPUT FREQUENCY |
+| - | - | - | - | - |
+| REFERENCE DESIGNATOR | 400MHz | 900MHz | 1900MHz | 2450MHz |
+| L1 | Short | 27nH | 5.6nH | 3.9nH |
+| L2 | 39nH | 18nH | 4.7nH | 6.8nH |
+| C4 | 3300pF | 220pF | 100pF | 220pF |
+| C5 | 6.8pF | 1.5pF | 1.5pF | 1pF |
+| C2, C3, C6, C9 | 470pF | 47pF | 47pF | 47pF |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

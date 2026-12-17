@@ -17,16 +17,16 @@ The  MAXQ M USB-to-JTAG/1-Wire M adapter is a convenient  way  to  interface  ei
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION                       |   QTY | DESCRIPTION                                                 |
-|-----------------------------------|-------|-------------------------------------------------------------|
-| C1, C3, C6, C8-C11, C15, C16, C18 |    10 | 0.1µF, 16V ceramic X7R capacitors (0603) ECJ-1VB1C104K      |
-| C2, C4, C7, C14, C17              |     5 | 1.0µF, 16V ceramic X7R capacitors (0603) GCM188R71C105KA64D |
-| C5                                |     1 | 10µF, 6.3V ceramic X7R capacitor (0805) JMK212B7106KG-T     |
-| C12, C13                          |     2 | 18pF, 50V ceramic NP0 capacitors (0402) GRM1555C1H180JZ01D  |
-| CN1                               |     1 | USB receptacle (Mini-B)                                     |
-| DS1                               |     1 | 3mm yellow LED WP132XYD                                     |
-| DS2                               |     1 | 3mm bi-color LED (red/green) 3BC-3-CA-F                     |
-| F1                                |     1 | PTC resettable fuse MF-FSMF035                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C6, C8-C11, C15, C16, C18 | 10 | 0.1µF, 16V ceramic X7R capacitors (0603) ECJ-1VB1C104K |
+| C2, C4, C7, C14, C17 | 5 | 1.0µF, 16V ceramic X7R capacitors (0603) GCM188R71C105KA64D |
+| C5 | 1 | 10µF, 6.3V ceramic X7R capacitor (0805) JMK212B7106KG-T |
+| C12, C13 | 2 | 18pF, 50V ceramic NP0 capacitors (0402) GRM1555C1H180JZ01D |
+| CN1 | 1 | USB receptacle (Mini-B) |
+| DS1 | 1 | 3mm yellow LED WP132XYD |
+| DS2 | 1 | 3mm bi-color LED (red/green) 3BC-3-CA-F |
+| F1 | 1 | PTC resettable fuse MF-FSMF035 |
 
 MAXQ and 1-Wire are registered trademarks of Maxim Integrated Products, Inc.
 
@@ -47,16 +47,16 @@ Features
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|---------------|-------|------------------------------------------------------------------------------|
-| FB1           |     1 | 2000 I ferrite bead HZ1206C202R-10                                           |
-| P1            |     1 | 10-pin 0.1in pitch right-angle male shrouded box header SBH11-PBPC-D05-RA-BK |
-| P2            |     1 | 10-position side male shrouded connector header SM10B-SRSS-TB(LF)(SN)        |
-| Q1, Q2        |     2 | 20V, 2.4A p-channel MOSFETs (SSOT3) FDN304PCT-ND                             |
-| Q3            |     1 | 25V, 220mA n-channel MOSFET (SOT23) FDV301NCT-ND                             |
-| R1, R2, R13   |     3 | 0 I resistors ERJ-2GE0R00X                                                   |
-| R3-R5, R9     |     4 | 47k I resistors CRCW060347K0FKEA                                             |
-| R6, R14, R16  |     3 | 1k I resistors CRCW06031K00FKEA                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| FB1 | 1 | 2000 I ferrite bead HZ1206C202R-10 |
+| P1 | 1 | 10-pin 0.1in pitch right-angle male shrouded box header SBH11-PBPC-D05-RA-BK |
+| P2 | 1 | 10-position side male shrouded connector header SM10B-SRSS-TB(LF)(SN) |
+| Q1, Q2 | 2 | 20V, 2.4A p-channel MOSFETs (SSOT3) FDN304PCT-ND |
+| Q3 | 1 | 25V, 220mA n-channel MOSFET (SOT23) FDV301NCT-ND |
+| R1, R2, R13 | 3 | 0 I resistors ERJ-2GE0R00X |
+| R3-R5, R9 | 4 | 47k I resistors CRCW060347K0FKEA |
+| R6, R14, R16 | 3 | 1k I resistors CRCW06031K00FKEA |
 
 ## MAXQ USB-to-JTAG/1-Wire Adapter
 
@@ -76,13 +76,13 @@ U5
 
 Y1
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                      |
-|---------------|-------|------------------------------------------------------------------|
-| R7, R8        |     2 | 150 I resistors CRCW0603150RFKEA                                 |
-| R10, R15      |     2 | 200 I resistors CRCW0603200RFKEA                                 |
-| R11, R12      |     2 | 10k I resistors CRCW060310K0FKEA                                 |
-| SW1           |     1 | 3-pin SPST slide switch                                          |
-| U1            |     1 | 500mA, 3.3V LDO linear regulator (8 µMAX ® ) Maxim MAX1806EUA33+ |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R7, R8 | 2 | 150 I resistors CRCW0603150RFKEA |
+| R10, R15 | 2 | 200 I resistors CRCW0603200RFKEA |
+| R11, R12 | 2 | 10k I resistors CRCW060310K0FKEA |
+| SW1 | 1 | 3-pin SPST slide switch |
+| U1 | 1 | 500mA, 3.3V LDO linear regulator (8 µMAX ® ) Maxim MAX1806EUA33+ |
 
 QTY
 
@@ -340,8 +340,8 @@ Figure 21. MAXQ USB-to-JTAG/1-Wire Adapter EV Kit Schematic (Sheet 3 of 3)
 
 ## Ordering Information
 
-| PART               | TYPE    |
-|--------------------|---------|
+| PART | TYPE |
+| - | - |
 | MAXQUSBJTAGOW-KIT# | Adapter |
 
 ## MAXQ USB-to-JTAG/1-Wire Adapter
@@ -350,8 +350,8 @@ Figure 21. MAXQ USB-to-JTAG/1-Wire Adapter EV Kit Schematic (Sheet 3 of 3)
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/12           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/12 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

@@ -11,15 +11,15 @@ SSL MR16 lamps face compatibility issues with electronic transformers  at  low  
 
 To improve its compatibility with electronic transformers at  low  power  levels,  an  input  electrolytic  capacitor  is included on this EV kit. For this reason, it is not dimmable.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|---------------|-------|------------------------------------------------------------------------------|
-| C1            |     1 | 330 F F Q 20%, 25V electrolytic capacitor Rubycon ZLH series                 |
-| C2            |     1 | 0.22 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E224KA88D   |
-| C3, C4        |     2 | 10 F F Q 10%, 16V X7R ceramic capacitors (1206) Taiyo Yuden EMK316B7106KL-TD |
-| C5            |     1 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K        |
-| C6            |     1 | 1nF Q 5%, 50V C0G X7R ceramic capacitor (0603) Murata GRM1885C1H102JA01D     |
-| C7            |     1 | 100pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J           |
-| D1            |     1 | Schottky bridge-rectifier diode (HD DIP) Central Semi CBRHDSH1-40L           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 330 F F Q 20%, 25V electrolytic capacitor Rubycon ZLH series |
+| C2 | 1 | 0.22 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E224KA88D |
+| C3, C4 | 2 | 10 F F Q 10%, 16V X7R ceramic capacitors (1206) Taiyo Yuden EMK316B7106KL-TD |
+| C5 | 1 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K |
+| C6 | 1 | 1nF Q 5%, 50V C0G X7R ceramic capacitor (0603) Murata GRM1885C1H102JA01D |
+| C7 | 1 | 100pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J |
+| D1 | 1 | Schottky bridge-rectifier diode (HD DIP) Central Semi CBRHDSH1-40L |
 
 <!-- image -->
 
@@ -41,20 +41,20 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                       |
-|---------------|-------|-----------------------------------------------------------------------------------|
-| D2            |     1 | 3A, 60V Schottky diode (SMA) Diodes Inc. B360A-13-F                               |
-| F1            |     1 | 1.5A, 63V fuse Littelfuse 0466 1.5NR                                              |
-| L1            |     1 | 33 F H, 1.15A inductor Würth 744778133                                            |
-| Q1            |     1 | Dual npn transistor (SOT363) Central Semi CMKT5088 (Top Mark: K88)                |
-| R1            |     1 | 0.1 I Q 1%, 1/2W resistor (1210)                                                  |
-| R2            |     1 | 464k I resistor (0603)                                                            |
-| R3, R4        |     2 | 12k I Q 1% resistors (0603)                                                       |
-| R5            |     1 | 9.1k I Q 1% resistor (0603)                                                       |
-| R6            |     1 | 26.1k I Q 1% resistor (0603)                                                      |
-| R7            |     1 | 0.27 I Q 1%, 1/2W resistor (0603)                                                 |
-| U1            |     1 | LED driver with integrated switch (10 TDFN-EP) Maxim MAX16840ATB+ (Top Mark: AWY) |
-| -             |     1 | PCB: MAX16840 EVALUATION KIT#                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D2 | 1 | 3A, 60V Schottky diode (SMA) Diodes Inc. B360A-13-F |
+| F1 | 1 | 1.5A, 63V fuse Littelfuse 0466 1.5NR |
+| L1 | 1 | 33 F H, 1.15A inductor Würth 744778133 |
+| Q1 | 1 | Dual npn transistor (SOT363) Central Semi CMKT5088 (Top Mark: K88) |
+| R1 | 1 | 0.1 I Q 1%, 1/2W resistor (1210) |
+| R2 | 1 | 464k I resistor (0603) |
+| R3, R4 | 2 | 12k I Q 1% resistors (0603) |
+| R5 | 1 | 9.1k I Q 1% resistor (0603) |
+| R6 | 1 | 26.1k I Q 1% resistor (0603) |
+| R7 | 1 | 0.27 I Q 1%, 1/2W resistor (0603) |
+| U1 | 1 | LED driver with integrated switch (10 TDFN-EP) Maxim MAX16840ATB+ (Top Mark: AWY) |
+| - | 1 | PCB: MAX16840 EVALUATION KIT# |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -95,15 +95,15 @@ The  MAX16840L  EV  kit  demonstrates  the  MAX16840 HBLED driver IC. The device
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
-| Littelfuse, Inc.                       | 773-628-1000 | www.littelfuse.com          |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Littelfuse, Inc. | 773-628-1000 | www.littelfuse.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Rubycon Corp.                          | 408-467-3864 | www.rubycon.con             |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| Würth Electronik GmbH & Co. KG         | 201-768-8800 | www.we-online.com           |
+| Rubycon Corp. | 408-467-3864 | www.rubycon.con |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| Würth Electronik GmbH & Co. KG | 201-768-8800 | www.we-online.com |
 
 Note: Indicate you are using the MAX16840L EV kit when contacting these component suppliers.
 
@@ -165,23 +165,23 @@ Figure 3. Performance with an Electronic Transformer (Lightech LET60)
 
 ## Table 1. Recommended Electronic and Magnetic Transformers
 
-| TRANSFORMER        | TESTED INPUT VOLTAGE RANGE   | PERFORMANCE WITHOUT DIMMER*                                                      |
-|--------------------|------------------------------|----------------------------------------------------------------------------------|
-| Lightech LVT60     | 108V AC to 132V AC/60Hz      | 108V AC, 320mA LED current 120V AC, 329mA LED current 132V AC, 332mA LED current |
-| Lightech LET60     | 108V AC to 132V AC/60Hz      | 108V AC, 323mA LED current 120V AC, 330mA LED current 132V AC, 332mA LED current |
-| Lightech LET75     | 108V AC to 132V AC/60Hz      | 108V AC, 318mA LED current 120V AC, 331mA LED current 132V AC, 333mA LED current |
-| Lightech LET105    | 108V AC to 132V AC/60Hz      | 108V AC, 330mA LED current 120V AC, 333mA LED current 132V AC, 333mA LED current |
-| Pony PET-120-12-75 | 108V AC to 132V AC/60Hz      | 108V AC, 324mA LED current 120V AC, 332mA LED current 132V AC, 333mA LED current |
-| Pony PET-120-12-60 | 108V AC to 132V AC/60Hz      | 108V AC, 329mA LED current 120V AC, 331mA LED current 132V AC, 333mA LED current |
-| CDN CS60           | 207V AC to 254V AC/50Hz      | 207V AC, 318mA LED current 230V AC, 329mA LED current 254V AC, 332mA LED current |
-| GE SET60LS         | 207V AC to 254V AC/50Hz      | 207V AC, 307mA LED current 230V AC, 325mA LED current 254V AC, 327mA LED current |
-| Nobile EN-60D      | 207V AC to 254V AC/50Hz      | 207V AC, 317mA LED current 230V AC, 328mA LED current 254V AC, 333mA LED current |
-| Nobile EN-110D     | 207V AC to 254V AC/50Hz      | 207V AC, 318mA LED current 230V AC, 329mA LED current 254V AC, 332mA LED current |
-| Nobile EN-150D     | 207V AC to 254V AC/50Hz      | 207V AC, 327mA LED current 230V AC, 335mA LED current 254V AC, 333mA LED current |
-| Nobile EN-250D     | 207V AC to 254V AC/50Hz      | 207V AC, 316mA LED current 230V AC, 327mA LED current 254V AC, 328mA LED current |
-| NVC ET-60E         | 207V AC to 254V AC/50Hz      | 207V AC, 322mA LED current 230V AC, 333mA LED current 254V AC, 335mA LED current |
-| NVC ET-50S         | 207V AC to 254V AC/50Hz      | 207V AC, 319mA LED current 230V AC, 326mA LED current 254V AC, 331mA LED current |
-| Opple DB602        | 207V AC to 254V AC/50Hz      | 207V AC, 319mA LED current 230V AC, 329mA LED current 254V AC, 333mA LED current |
+| TRANSFORMER | TESTED INPUT VOLTAGE RANGE | PERFORMANCE WITHOUT DIMMER* |
+| - | - | - |
+| Lightech LVT60 | 108V AC to 132V AC/60Hz | 108V AC, 320mA LED current 120V AC, 329mA LED current 132V AC, 332mA LED current |
+| Lightech LET60 | 108V AC to 132V AC/60Hz | 108V AC, 323mA LED current 120V AC, 330mA LED current 132V AC, 332mA LED current |
+| Lightech LET75 | 108V AC to 132V AC/60Hz | 108V AC, 318mA LED current 120V AC, 331mA LED current 132V AC, 333mA LED current |
+| Lightech LET105 | 108V AC to 132V AC/60Hz | 108V AC, 330mA LED current 120V AC, 333mA LED current 132V AC, 333mA LED current |
+| Pony PET-120-12-75 | 108V AC to 132V AC/60Hz | 108V AC, 324mA LED current 120V AC, 332mA LED current 132V AC, 333mA LED current |
+| Pony PET-120-12-60 | 108V AC to 132V AC/60Hz | 108V AC, 329mA LED current 120V AC, 331mA LED current 132V AC, 333mA LED current |
+| CDN CS60 | 207V AC to 254V AC/50Hz | 207V AC, 318mA LED current 230V AC, 329mA LED current 254V AC, 332mA LED current |
+| GE SET60LS | 207V AC to 254V AC/50Hz | 207V AC, 307mA LED current 230V AC, 325mA LED current 254V AC, 327mA LED current |
+| Nobile EN-60D | 207V AC to 254V AC/50Hz | 207V AC, 317mA LED current 230V AC, 328mA LED current 254V AC, 333mA LED current |
+| Nobile EN-110D | 207V AC to 254V AC/50Hz | 207V AC, 318mA LED current 230V AC, 329mA LED current 254V AC, 332mA LED current |
+| Nobile EN-150D | 207V AC to 254V AC/50Hz | 207V AC, 327mA LED current 230V AC, 335mA LED current 254V AC, 333mA LED current |
+| Nobile EN-250D | 207V AC to 254V AC/50Hz | 207V AC, 316mA LED current 230V AC, 327mA LED current 254V AC, 328mA LED current |
+| NVC ET-60E | 207V AC to 254V AC/50Hz | 207V AC, 322mA LED current 230V AC, 333mA LED current 254V AC, 335mA LED current |
+| NVC ET-50S | 207V AC to 254V AC/50Hz | 207V AC, 319mA LED current 230V AC, 326mA LED current 254V AC, 331mA LED current |
+| Opple DB602 | 207V AC to 254V AC/50Hz | 207V AC, 319mA LED current 230V AC, 329mA LED current 254V AC, 333mA LED current |
 
 <!-- image -->
 
@@ -191,23 +191,23 @@ Figure 3. Performance with an Electronic Transformer (Lightech LET60)
 
 ## Table 1. Recommended Electronic and Magnetic Transformers (continued)
 
-| TRANSFORMER                   | TESTED INPUT VOLTAGE RANGE   | PERFORMANCE WITHOUT DIMMER*                                                      |
-|-------------------------------|------------------------------|----------------------------------------------------------------------------------|
-| Osram HTM75                   | 207V AC to 254V AC/50Hz      | 207V AC, 320mA LED current 230V AC, 333mA LED current 254V AC, 334mA LED current |
-| Osram HTM70                   | 207V AC to 254V AC/50Hz      | 207V AC, 315mA LED current 230V AC, 329mA LED current 254V AC, 332mA LED current |
-| Osram HTM105                  | 207V AC to 254V AC/50Hz      | 207V AC, 310mA LED current 230V AC, 328mA LED current 254V AC, 333mA LED current |
-| Osram HTM150                  | 207V AC to 254V AC/50Hz      | 207V AC, 288mA LED current 230V AC, 320mA LED current 254V AC, 330mA LED current |
-| Osram ECO-ET105               | 207V AC to 254V AC/50Hz      | 207V AC, 304mA LED current 230V AC, 327mA LED current 254V AC, 330mA LED current |
-| Osram ET-PARROT 105           | 207V AC to 254V AC/50Hz      | 207V AC, 308mA LED current 230V AC, 331mA LED current 254V AC, 332mA LED current |
-| Osram ET-P 60                 | 207V AC to 254V AC/50Hz      | 207V AC, 308mA LED current 230V AC, 332mA LED current 254V AC, 330mA LED current |
-| Philips Certaline 60W         | 207V AC to 254V AC/50Hz      | 207V AC, 315mA LED current 230V AC, 331mA LED current 254V AC, 332mA LED current |
-| Philips Certaline 105W        | 207V AC to 254V AC/50Hz      | 207V AC, 298mA LED current 230V AC, 320mA LED current 254V AC, 328mA LED current |
-| Philips Certaline 150W        | 207V AC to 254V AC/50Hz      | 207V AC, 284mA LED current 230V AC, 310mA LED current 254V AC, 328mA LED current |
-| Philips ET-E 60               | 207V AC to 254V AC/50Hz      | 207V AC, 313mA LED current 230V AC, 330mA LED current 254V AC, 332mA LED current |
-| Shreyesh 50WH (Made in India) | 207V AC to 254V AC/50Hz      | 207V AC, 288mA LED current 230V AC, 314mA LED current 254V AC, 329mA LED current |
-| TCL ET-60H                    | 207V AC to 254V AC/50Hz      | 207V AC, 320mA LED current 230V AC, 331mA LED current 254V AC, 331mA LED current |
-| Varilight YT70L               | 207V AC to 254V AC/50Hz      | 207V AC, 322mA LED current 230V AC, 328mA LED current 254V AC, 330mA LED current |
-| Varilight YT150               | 207V AC to 254V AC/50Hz      | 207V AC, 324mA LED current 230V AC, 332mA LED current 254V AC, 334mA LED current |
+| TRANSFORMER | TESTED INPUT VOLTAGE RANGE | PERFORMANCE WITHOUT DIMMER* |
+| - | - | - |
+| Osram HTM75 | 207V AC to 254V AC/50Hz | 207V AC, 320mA LED current 230V AC, 333mA LED current 254V AC, 334mA LED current |
+| Osram HTM70 | 207V AC to 254V AC/50Hz | 207V AC, 315mA LED current 230V AC, 329mA LED current 254V AC, 332mA LED current |
+| Osram HTM105 | 207V AC to 254V AC/50Hz | 207V AC, 310mA LED current 230V AC, 328mA LED current 254V AC, 333mA LED current |
+| Osram HTM150 | 207V AC to 254V AC/50Hz | 207V AC, 288mA LED current 230V AC, 320mA LED current 254V AC, 330mA LED current |
+| Osram ECO-ET105 | 207V AC to 254V AC/50Hz | 207V AC, 304mA LED current 230V AC, 327mA LED current 254V AC, 330mA LED current |
+| Osram ET-PARROT 105 | 207V AC to 254V AC/50Hz | 207V AC, 308mA LED current 230V AC, 331mA LED current 254V AC, 332mA LED current |
+| Osram ET-P 60 | 207V AC to 254V AC/50Hz | 207V AC, 308mA LED current 230V AC, 332mA LED current 254V AC, 330mA LED current |
+| Philips Certaline 60W | 207V AC to 254V AC/50Hz | 207V AC, 315mA LED current 230V AC, 331mA LED current 254V AC, 332mA LED current |
+| Philips Certaline 105W | 207V AC to 254V AC/50Hz | 207V AC, 298mA LED current 230V AC, 320mA LED current 254V AC, 328mA LED current |
+| Philips Certaline 150W | 207V AC to 254V AC/50Hz | 207V AC, 284mA LED current 230V AC, 310mA LED current 254V AC, 328mA LED current |
+| Philips ET-E 60 | 207V AC to 254V AC/50Hz | 207V AC, 313mA LED current 230V AC, 330mA LED current 254V AC, 332mA LED current |
+| Shreyesh 50WH (Made in India) | 207V AC to 254V AC/50Hz | 207V AC, 288mA LED current 230V AC, 314mA LED current 254V AC, 329mA LED current |
+| TCL ET-60H | 207V AC to 254V AC/50Hz | 207V AC, 320mA LED current 230V AC, 331mA LED current 254V AC, 331mA LED current |
+| Varilight YT70L | 207V AC to 254V AC/50Hz | 207V AC, 322mA LED current 230V AC, 328mA LED current 254V AC, 330mA LED current |
+| Varilight YT150 | 207V AC to 254V AC/50Hz | 207V AC, 324mA LED current 230V AC, 332mA LED current 254V AC, 334mA LED current |
 
 * No flicker.
 
@@ -263,8 +263,8 @@ Figure 8. MAX16840L EV Kit Component Placement Guide-Solder Side
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16840LEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -275,8 +275,8 @@ Figure 8. MAX16840L EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

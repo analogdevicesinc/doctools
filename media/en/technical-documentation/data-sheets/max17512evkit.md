@@ -7,16 +7,16 @@ The MAX17512 evaluation kit (EV kit) provides a proven design to evaluate the MA
 
 The IC allows implementation of high-efficiency switchmode current sources. The IC accepts an analog voltage at  the  ICMD  pin  and  regulates  the  valley  of  the  output inductor current at a corresponding level. By implementing  an  external  load  current-sensing  mechanism  and correspondingly adjusting the current command voltage at the ICMD pin in closed-loop fashion, it is possible to implement a constant source current.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                  |
-|---------------|-------|----------------------------------------------------------------------------------------------|
-| C1            |     1 | 10 F F Q 10%, 25V X7R ceramic capacitor (1210) Murata GRM32DR71E106K TDK C3225X7R1E106M      |
-| C2, C5        |     2 | 2.2 F F Q 10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71A225K TDK C2012X5R1A225K    |
-| C3            |     1 | 0.1 F F Q 10%, 10V X7R ceramic capacitor (0402) Murata GRM155R71A104KA01D TDK C1005X5R1A104K |
-| C4            |     1 | 1 F F Q 10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A105M TDK C1608X7R1A105K       |
-| C6            |     0 | Not installed, ceramic capacitor (0603)                                                      |
-| C7, C8        |     0 | Not installed, ceramic capacitors (1210)                                                     |
-| C9            |     1 | 0.22 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E224K TDK C1608X7R1E224K    |
-| C10           |     1 | 2.2 F F Q 10%, 50V X7R ceramic capacitor (1210) Murata GRM32ER72A225K TDK C3225X7R1H225K     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10 F F Q 10%, 25V X7R ceramic capacitor (1210) Murata GRM32DR71E106K TDK C3225X7R1E106M |
+| C2, C5 | 2 | 2.2 F F Q 10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71A225K TDK C2012X5R1A225K |
+| C3 | 1 | 0.1 F F Q 10%, 10V X7R ceramic capacitor (0402) Murata GRM155R71A104KA01D TDK C1005X5R1A104K |
+| C4 | 1 | 1 F F Q 10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A105M TDK C1608X7R1A105K |
+| C6 | 0 | Not installed, ceramic capacitor (0603) |
+| C7, C8 | 0 | Not installed, ceramic capacitors (1210) |
+| C9 | 1 | 0.22 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E224K TDK C1608X7R1E224K |
+| C10 | 1 | 2.2 F F Q 10%, 50V X7R ceramic capacitor (1210) Murata GRM32ER72A225K TDK C3225X7R1H225K |
 
 <!-- image -->
 
@@ -41,22 +41,22 @@ Ordering Information appears at end of data sheet.
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                   |
-|---------------|-------|-----------------------------------------------------------------------------------------------|
-| C11           |     1 | 10 F F Q 10%, 35V X7R ceramic capacitor (1210) Murata GRM32ER7YA106K Taiyo Yuden GMK325F106ZH |
-| JU1           |     1 | 3-pin header                                                                                  |
-| L1            |     1 | 8.2 F H, 10.6A, 15.5m I inductor (13mm x 13mm x 6.5mm) Vishay IHLP5050FD-ER-8R2-M01           |
-| Q1, Q2        |     2 | 80V n-channel MOSFETs (8 SO) Vishay Si4110DY                                                  |
-| R1            |     1 | 30.1k I Q 1% resistor (0603)                                                                  |
-| R2            |     1 | 10k I Q 1% resistor (0603)                                                                    |
-| R3            |     1 | 121k I Q 1% resistor (0603)                                                                   |
-| R4            |     1 | 10k I Q 5% resistor (0603)                                                                    |
-| R5, R6        |     2 | 10 I Q 5% resistors (0603)                                                                    |
-| R7-R11        |     5 | 0 I resistors (0603)                                                                          |
-| U1            |     1 | Current source (20 TQFN-EP*) Maxim MAX17512ATP+                                               |
-| U2            |     1 | Half-bridge MOSFET driver (8 SO-EP*) Maxim MAX15019BASA+                                      |
-| -             |     1 | Shunt                                                                                         |
-| -             |     1 | PCB: MAX17512 EVALUATION KIT                                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C11 | 1 | 10 F F Q 10%, 35V X7R ceramic capacitor (1210) Murata GRM32ER7YA106K Taiyo Yuden GMK325F106ZH |
+| JU1 | 1 | 3-pin header |
+| L1 | 1 | 8.2 F H, 10.6A, 15.5m I inductor (13mm x 13mm x 6.5mm) Vishay IHLP5050FD-ER-8R2-M01 |
+| Q1, Q2 | 2 | 80V n-channel MOSFETs (8 SO) Vishay Si4110DY |
+| R1 | 1 | 30.1k I Q 1% resistor (0603) |
+| R2 | 1 | 10k I Q 1% resistor (0603) |
+| R3 | 1 | 121k I Q 1% resistor (0603) |
+| R4 | 1 | 10k I Q 5% resistor (0603) |
+| R5, R6 | 2 | 10 I Q 5% resistors (0603) |
+| R7-R11 | 5 | 0 I resistors (0603) |
+| U1 | 1 | Current source (20 TQFN-EP*) Maxim MAX17512ATP+ |
+| U2 | 1 | Half-bridge MOSFET driver (8 SO-EP*) Maxim MAX15019BASA+ |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX17512 EVALUATION KIT |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -91,12 +91,12 @@ The EV kit is fully assembled and tested. Follow the steps below to verify the b
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX17512 when contacting these component suppliers.
 
@@ -106,10 +106,10 @@ Note: Indicate that you are using the MAX17512 when contacting these component s
 
 ## Table 1. Regulator Enable (EN/UVLO) Jumper JU1 Description
 
-| SHUNT POSITION   | EN/UVLO PIN                                             | IC OUTPUT                                         |
-|------------------|---------------------------------------------------------|---------------------------------------------------|
-| 1-2*             | Connected to center node of resistor- divider R1 and R2 | Enabled, UVLO level set through R1 and R2 divider |
-| 2-3              | Connected to GND                                        | Disabled                                          |
+| SHUNT POSITION | EN/UVLO PIN | IC OUTPUT |
+| - | - | - |
+| 1-2* | Connected to center node of resistor- divider R1 and R2 | Enabled, UVLO level set through R1 and R2 divider |
+| 2-3 | Connected to GND | Disabled |
 
 * Default position.
 
@@ -219,8 +219,8 @@ Figure 8. MAX17512 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17512EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -231,9 +231,9 @@ Figure 8. MAX17512 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/12 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

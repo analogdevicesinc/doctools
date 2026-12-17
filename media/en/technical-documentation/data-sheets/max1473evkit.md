@@ -7,18 +7,18 @@ The MAX1473 EV kit comes in two versions: a 315MHz version and a 433.92MHz versi
 
 For easy implementation into the customer's design, the MAX1473 EV kit also features a proven PC board layout, which can be easily duplicated for quicker time-tomarket. The EV kit Gerber files are available for download at www.maxim-ic.com.
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                             |
-|--------------------|-------|-------------------------------------------------------------------------|
-| C1, C2             |     2 | 0.01µF ± 10% ceramic capacitors (0603) Murata GRM188R71H103KA01         |
-| C3                 |     1 | 1500pF ± 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H152KA01 |
-| C4                 |     1 | 0.47µF +80% - 20% ceramic capacitor (0603) Murata GRM188F51C474ZA01     |
-| C5                 |     1 | 470pF ± 5% ceramic capacitor (0603) Murata GRM1885C1H471JA01            |
-| C6, C10            |     2 | 220pF ± 5% ceramic capacitors (0603) Murata GRM1885C1H221JA01           |
-| C7, C8, C11        |     3 | 100pF ± 5% ceramic capacitors (0603) Murata GRM1885C1H101JA01           |
-| C9 (315MHz)        |     1 | 4pF ± 0.1pF ceramic capacitor (0603) Murata GRM1885C1H4R0BZ01           |
-| C9 (433MHz)        |     1 | 2.2pF ± 0.1pF ceramic capacitor (0603) Murata GRM1885C1H2R2BD01         |
-| C12, C20           |     2 | 0.1µF ± 5% ceramic capacitors (0603) Murata GRM188R71C104KA01           |
-| C13, C16, C18, C19 |     0 | Not installed                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 0.01µF ± 10% ceramic capacitors (0603) Murata GRM188R71H103KA01 |
+| C3 | 1 | 1500pF ± 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H152KA01 |
+| C4 | 1 | 0.47µF +80% - 20% ceramic capacitor (0603) Murata GRM188F51C474ZA01 |
+| C5 | 1 | 470pF ± 5% ceramic capacitor (0603) Murata GRM1885C1H471JA01 |
+| C6, C10 | 2 | 220pF ± 5% ceramic capacitors (0603) Murata GRM1885C1H221JA01 |
+| C7, C8, C11 | 3 | 100pF ± 5% ceramic capacitors (0603) Murata GRM1885C1H101JA01 |
+| C9 (315MHz) | 1 | 4pF ± 0.1pF ceramic capacitor (0603) Murata GRM1885C1H4R0BZ01 |
+| C9 (433MHz) | 1 | 2.2pF ± 0.1pF ceramic capacitor (0603) Murata GRM1885C1H2R2BD01 |
+| C12, C20 | 2 | 0.1µF ± 5% ceramic capacitors (0603) Murata GRM188R71C104KA01 |
+| C13, C16, C18, C19 | 0 | Not installed |
 
 - ♦ Proven PC Board Layout
 - ♦ Proven Components Parts List
@@ -32,25 +32,25 @@ For easy implementation into the customer's design, the MAX1473 EV kit also feat
 
 ## Ordering Information
 
-| PART             | TEMP RANGE     | IC PACKAGE   |
-|------------------|----------------|--------------|
-| MAX1473EVKIT-315 | -40°C to +85°C | 28 TSSOP     |
-| MAX1473EVKIT-433 | -40°C to +85°C | 28 TSSOP     |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1473EVKIT-315 | -40°C to +85°C | 28 TSSOP |
+| MAX1473EVKIT-433 | -40°C to +85°C | 28 TSSOP |
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                        |
-|--------------------|-------|------------------------------------------------------------------------------------|
-| C14, C15           |     2 | 15pF ± 5%, 50V ceramic capacitors (0603) Murata GRM1885C1H150JZ01                  |
-| C17                |     0 | 0.01µF +80% - 20% ceramic capacitor (0603), not installed Murata GRM188R71H103KA01 |
-| C21                |     1 | 0 Ω resistor (0603)                                                                |
-| F_IN               |     0 | SMA connector edge mount, not installed Johnson 142-0701-801                       |
-| JU1, JU2, JU5, JU6 |     4 | 3-pin headers Digi-Key S1012-36-ND or equivalent                                   |
-| JU7                |     1 | 2-pin header                                                                       |
-| JU3, JU4           |     0 | Not installed                                                                      |
-| JU8                |     1 | Shorted                                                                            |
-| -                  |     5 | Shunts (JU1) Digi-Key S9000-ND or equivalent                                       |
-| L1 (315MHz)        |     1 | 27nH ± 5% inductor (0603) Coilcraft 0603CS-27NXJB                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C14, C15 | 2 | 15pF ± 5%, 50V ceramic capacitors (0603) Murata GRM1885C1H150JZ01 |
+| C17 | 0 | 0.01µF +80% - 20% ceramic capacitor (0603), not installed Murata GRM188R71H103KA01 |
+| C21 | 1 | 0 Ω resistor (0603) |
+| F_IN | 0 | SMA connector edge mount, not installed Johnson 142-0701-801 |
+| JU1, JU2, JU5, JU6 | 4 | 3-pin headers Digi-Key S1012-36-ND or equivalent |
+| JU7 | 1 | 2-pin header |
+| JU3, JU4 | 0 | Not installed |
+| JU8 | 1 | Shorted |
+| - | 5 | Shunts (JU1) Digi-Key S9000-ND or equivalent |
+| L1 (315MHz) | 1 | 27nH ± 5% inductor (0603) Coilcraft 0603CS-27NXJB |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -66,19 +66,19 @@ Features
 
 ## MAX1473 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|---------------|-------|------------------------------------------------------------------------------|
-| L1 (433MHz)   |     1 | 15nH ± 5% inductor (0603) Coilcraft 0603CS-15NXJB                            |
-| L2 (315MHz)   |     1 | 120nH ± 5% inductor (0603) Coilcraft 0603CS-R12XJB                           |
-| L2 (433MHz)   |     1 | 56nH ± 5% inductor (0603) Coilcraft 0603CS-56NXJB                            |
-| L3            |     1 | 15nH ± 5% inductor (0603) Murata LQG18HN15NJ00                               |
-| MIX OUT       |     0 | SMA connector top mount, not installed Digi-Key J500-ND Johnson 142-0701-201 |
-| R1            |     1 | 5.1k Ω resistor (0603), any                                                  |
-| R2, R4, R6    |     0 | Resistor (0603), not installed                                               |
-| R3            |     0 | 270 Ω resistor (0603), any, not installed                                    |
-| R5            |     1 | 10k Ω resistor (0603), any                                                   |
-| R7            |     1 | 10pF ± 5%, 50V ceramic capacitor (0603) MurataGRM1885C1H100JZ01              |
-| R8            |     1 | 10k Ω resistor (0603), any                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 (433MHz) | 1 | 15nH ± 5% inductor (0603) Coilcraft 0603CS-15NXJB |
+| L2 (315MHz) | 1 | 120nH ± 5% inductor (0603) Coilcraft 0603CS-R12XJB |
+| L2 (433MHz) | 1 | 56nH ± 5% inductor (0603) Coilcraft 0603CS-56NXJB |
+| L3 | 1 | 15nH ± 5% inductor (0603) Murata LQG18HN15NJ00 |
+| MIX OUT | 0 | SMA connector top mount, not installed Digi-Key J500-ND Johnson 142-0701-201 |
+| R1 | 1 | 5.1k Ω resistor (0603), any |
+| R2, R4, R6 | 0 | Resistor (0603), not installed |
+| R3 | 0 | 270 Ω resistor (0603), any, not installed |
+| R5 | 1 | 10k Ω resistor (0603), any |
+| R7 | 1 | 10pF ± 5%, 50V ceramic capacitor (0603) MurataGRM1885C1H100JZ01 |
+| R8 | 1 | 10k Ω resistor (0603), any |
 
 ## Quick Start
 
@@ -100,17 +100,17 @@ This section provides a step-by-step guide to operating the EV kit and testing t
 
 ## Component List (continued)
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                                                  |
-|-------------------------------|-------|------------------------------------------------------------------------------|
-| R9                            |     1 | 1000pF ± 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102KA01      |
-| RF IN                         |     1 | SMA connector top mount Digi-Key J500-ND Johnson 142-0701-201                |
-| TP2, TP4-TP12                 |     0 | Not installed                                                                |
-| VDD, GND, SHDN, DATA_OUT, TP3 |     5 | Test points Mouser 151-203 or equivalent                                     |
-| Y1 (315MHz)                   |     1 | Crystal 4.754687MHz Hong Kong Crystal SSL4754687E03FAFZ8A0 or Crystek 016867 |
-| Y1 (433MHz)                   |     1 | Crystal 6.6128MHz Hong Kong Crystal SSL6612813E03FAFZ8A0 or Crystek 016868   |
-| Y2                            |     1 | 10.7MHz ceramic filter Murata SFTLA10M7FA00-B0                               |
-| U1                            |     1 | MAX1473EUI                                                                   |
-| -                             |     1 | MAX1473 EV kit PC board                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R9 | 1 | 1000pF ± 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102KA01 |
+| RF IN | 1 | SMA connector top mount Digi-Key J500-ND Johnson 142-0701-201 |
+| TP2, TP4-TP12 | 0 | Not installed |
+| VDD, GND, SHDN, DATA_OUT, TP3 | 5 | Test points Mouser 151-203 or equivalent |
+| Y1 (315MHz) | 1 | Crystal 4.754687MHz Hong Kong Crystal SSL4754687E03FAFZ8A0 or Crystek 016867 |
+| Y1 (433MHz) | 1 | Crystal 6.6128MHz Hong Kong Crystal SSL6612813E03FAFZ8A0 or Crystek 016868 |
+| Y2 | 1 | 10.7MHz ceramic filter Murata SFTLA10M7FA00-B0 |
+| U1 | 1 | MAX1473EUI |
+| - | 1 | MAX1473 EV kit PC board |
 
 AM-modulated square wave (or a 2kHz pulse-modulated signal).
 
@@ -188,41 +188,41 @@ For additional information and a list of application notes, consult the www.maxi
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | STATE   | FUNCTION                                |
-|----------|---------|-----------------------------------------|
-| JU1      | 1-2     | Normal operation                        |
-| JU1      | 2-3     | Power-down mode                         |
-| JU1      | NC      | External power-down control             |
-| JU2      | 2-3     | Crystal divide ratio = 32               |
-| JU2      | 1-2     | Crystal divide ratio = 64               |
-| JU3      | 1-2     | Mixer output to MIX_OUT                 |
-| JU3      | 2-3     | External IF input                       |
-| JU3      | NC      | Normal operation                        |
-| JU4      | 1-2     | Uses PDOUT for faster receiver startup  |
-| JU4      | 2-3     | GND connection for peak detector filter |
-| JU5      | 1-2     | Disables AGC                            |
-| JU5      | 2-3     | Enables AGC                             |
-| JU6      | 1-2     | IR centered at 433MHz                   |
-| JU6      | 2-3     | IR centered at 315MHz                   |
-| JU6      | NC      | IR centered at 375MHz                   |
-| JU7      | 1-2     | Connect VDD to +3.3V supply             |
-| JU7      | NC      | Connect VDD to +5.0V supply             |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| JU1 | 1-2 | Normal operation |
+| JU1 | 2-3 | Power-down mode |
+| JU1 | NC | External power-down control |
+| JU2 | 2-3 | Crystal divide ratio = 32 |
+| JU2 | 1-2 | Crystal divide ratio = 64 |
+| JU3 | 1-2 | Mixer output to MIX_OUT |
+| JU3 | 2-3 | External IF input |
+| JU3 | NC | Normal operation |
+| JU4 | 1-2 | Uses PDOUT for faster receiver startup |
+| JU4 | 2-3 | GND connection for peak detector filter |
+| JU5 | 1-2 | Disables AGC |
+| JU5 | 2-3 | Enables AGC |
+| JU6 | 1-2 | IR centered at 433MHz |
+| JU6 | 2-3 | IR centered at 315MHz |
+| JU6 | NC | IR centered at 375MHz |
+| JU7 | 1-2 | Connect VDD to +3.3V supply |
+| JU7 | NC | Connect VDD to +5.0V supply |
 
 ## Table 2. Test Points
 
-|   TP | DESCRIPTION                |
-|------|----------------------------|
-|    2 | Data slicer negative input |
-|    3 | Data filter output         |
-|    4 | Peak detector out          |
-|    5 | +3.3V                      |
-|    6 | GND                        |
-|    7 | Data filter feedback node  |
-|    8 | Data out                   |
-|    9 | Power-down select input    |
-|   10 | VDD                        |
-|   11 | AGC control                |
-|   12 | Crystal select             |
+| TP | DESCRIPTION |
+| - | - |
+| 2 | Data slicer negative input |
+| 3 | Data filter output |
+| 4 | Peak detector out |
+| 5 | +3.3V |
+| 6 | GND |
+| 7 | Data filter feedback node |
+| 8 | Data out |
+| 9 | Power-down select input |
+| 10 | VDD |
+| 11 | AGC control |
+| 12 | Crystal select |
 
 4
 
@@ -230,15 +230,15 @@ For additional information and a list of application notes, consult the www.maxi
 
 Figure 1. MAX1473 EV Kit
 
-| SIGNAL   | DESCRIPTION                        |
-|----------|------------------------------------|
-| RF_IN    | RF input                           |
-| F_IN     | External reference frequency input |
-| MIX_OUT  | IF input/output                    |
-| GND      | Ground                             |
-| VDD      | Supply input                       |
-| DATA_OUT | Sliced data output                 |
-| SHDN     | External power-down control        |
+| SIGNAL | DESCRIPTION |
+| - | - |
+| RF_IN | RF input |
+| F_IN | External reference frequency input |
+| MIX_OUT | IF input/output |
+| GND | Ground |
+| VDD | Supply input |
+| DATA_OUT | Sliced data output |
+| SHDN | External power-down control |
 
 <!-- image -->
 

@@ -9,29 +9,29 @@ Connectors for power supplies, analog inputs, and digital outputs simplify conne
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION            |   QTY | DESCRIPTION                                      |
-|------------------------|-------|--------------------------------------------------|
-| C1, C10, C11, C12      |     4 | 0.01µF, 25V min, 10% ceramic capacitors          |
-| C2, C3, C6, C7         |     4 | 47pF, 25V min, 5% ceramic capacitors             |
-| C4, C15                |     2 | 0.22µF, 25V min, 10% ceramic capacitors          |
-| C5                     |     1 | 5pF, 10V min, 10% ceramic capacitor (MAX1003)    |
-| C5                     |     1 | 22pF, 10V min, 10% ceramic capacitor (MAX1002)   |
-| C8, C9, C13, C14       |     4 | 0.1µF, 10V min, 10% ceramic capacitors           |
-| C16, C17               |     2 | 10µF, 10V min, 20% tantalum caps AVX TAJC106K016 |
-| R1                     |     1 | 10k Ω , 5% resistor                              |
-| R2, R3                 |     2 | 47k Ω , 5% resistors                             |
-| R4-R7                  |     4 | 49.9 Ω , 1%resistors                             |
-| L1                     |     1 | 220nH inductor Coilcraft 1008CS-221TKBC          |
-| U1                     |     1 | MAX1003CAX, 90Msps MAX1002CAX, 60Msps            |
-| D1                     |     1 | Varactor diode M/A-COM MA4ST079CK-287, SOT23     |
-| IIN+, IIN-, QIN+, QIN- |     4 | BNC connectors                                   |
-| None                   |     1 | MAX1002/MAX1003 circuit board                    |
-| JU1, JU2, JU6, JU7     |     4 | 0 Ω resistors                                    |
-| JU3, JU4, JU8, JU9     |     4 | 2-pin headers                                    |
-| JU5                    |     1 | 3-pin header                                     |
-| JU11                   |     1 | 2-pin header (MAX1002 only)                      |
-| J1                     |     1 | 26-pin connector                                 |
-| None                   |     1 | Shunt for JU5                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C10, C11, C12 | 4 | 0.01µF, 25V min, 10% ceramic capacitors |
+| C2, C3, C6, C7 | 4 | 47pF, 25V min, 5% ceramic capacitors |
+| C4, C15 | 2 | 0.22µF, 25V min, 10% ceramic capacitors |
+| C5 | 1 | 5pF, 10V min, 10% ceramic capacitor (MAX1003) |
+| C5 | 1 | 22pF, 10V min, 10% ceramic capacitor (MAX1002) |
+| C8, C9, C13, C14 | 4 | 0.1µF, 10V min, 10% ceramic capacitors |
+| C16, C17 | 2 | 10µF, 10V min, 20% tantalum caps AVX TAJC106K016 |
+| R1 | 1 | 10k Ω , 5% resistor |
+| R2, R3 | 2 | 47k Ω , 5% resistors |
+| R4-R7 | 4 | 49.9 Ω , 1%resistors |
+| L1 | 1 | 220nH inductor Coilcraft 1008CS-221TKBC |
+| U1 | 1 | MAX1003CAX, 90Msps MAX1002CAX, 60Msps |
+| D1 | 1 | Varactor diode M/A-COM MA4ST079CK-287, SOT23 |
+| IIN+, IIN-, QIN+, QIN- | 4 | BNC connectors |
+| None | 1 | MAX1002/MAX1003 circuit board |
+| JU1, JU2, JU6, JU7 | 4 | 0 Ω resistors |
+| JU3, JU4, JU8, JU9 | 4 | 2-pin headers |
+| JU5 | 1 | 3-pin header |
+| JU11 | 1 | 2-pin header (MAX1002 only) |
+| J1 | 1 | 26-pin connector |
+| None | 1 | Shunt for JU5 |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Features
 
@@ -44,19 +44,19 @@ Connectors for power supplies, analog inputs, and digital outputs simplify conne
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART            | TEMP. RANGE   | BOARD TYPE    |
-|-----------------|---------------|---------------|
-| MAX1002EVKIT-SO | 0°C to +70°C  | Surface Mount |
-| MAX1003EVKIT-SO | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX1002EVKIT-SO | 0°C to +70°C | Surface Mount |
+| MAX1003EVKIT-SO | 0°C to +70°C | Surface Mount |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER*   | PHONE          | FAX            |
-|-------------|----------------|----------------|
-| AVX         | (803) 946-0690 | (803) 626-3123 |
-| Coilcraft   | (847) 639-6400 | (847) 639-1469 |
-| M/A-COM     | (617) 564-3100 | (617) 564-3050 |
-| Sprague     | (603) 224-1961 | (603) 224-1430 |
+| SUPPLIER* | PHONE | FAX |
+| - | - | - |
+| AVX | (803) 946-0690 | (803) 626-3123 |
+| Coilcraft | (847) 639-6400 | (847) 639-1469 |
+| M/A-COM | (617) 564-3100 | (617) 564-3050 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
 
@@ -88,12 +88,12 @@ The MAX1002/MAX1003 EV kits contain several jumpers that control board and part 
 
 ## Table 1.  EV Kit Jumpers and Default Positions
 
-| JUMPER(S)          | FUNCTION                                               | DEFAULT POSITION           |
-|--------------------|--------------------------------------------------------|----------------------------|
-| JU1, JU2, JU6, JU7 | Power-supply current- sense ports                      | Shorted with 0 Ω resistors |
-| JU3, JU4, JU8, JU9 | Offset-correction amplifier enabled                    | Open                       |
-| JU5                | ADC full-scale range selection                         | Open                       |
-| JU11               | VCCO tied to VCC for single-supply operation (MAX1002) | Open                       |
+| JUMPER(S) | FUNCTION | DEFAULT POSITION |
+| - | - | - |
+| JU1, JU2, JU6, JU7 | Power-supply current- sense ports | Shorted with 0 Ω resistors |
+| JU3, JU4, JU8, JU9 | Offset-correction amplifier enabled | Open |
+| JU5 | ADC full-scale range selection | Open |
+| JU11 | VCCO tied to VCC for single-supply operation (MAX1002) | Open |
 
 ## Power Requirements
 
@@ -125,11 +125,11 @@ The single GAIN-select pin on the MAX1002 or MAX1003 controls the full-scale inp
 
 <!-- image -->
 
-| JU5 SETTING   | CONNECTION           | ADC GAIN RANGE      |
-|---------------|----------------------|---------------------|
-| JU5 1 2 3     | Pins 1 and 2 shorted | Low-gain, 500mVp-p  |
-| JU5 1 2 3     | No pins shorted      | Mid-gain, 250mVp-p  |
-| JU5 1 2 3     | Pins 2 and 3 shorted | High-gain, 125mVp-p |
+| JU5 SETTING | CONNECTION | ADC GAIN RANGE |
+| - | - | - |
+| JU5 1 2 3 | Pins 1 and 2 shorted | Low-gain, 500mVp-p |
+| JU5 1 2 3 | No pins shorted | Mid-gain, 250mVp-p |
+| JU5 1 2 3 | Pins 2 and 3 shorted | High-gain, 125mVp-p |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -141,17 +141,17 @@ Table 3 lists the possible input-drive combinations for the mid-gain (250mVp-p) 
 
 ## Table 3.  Typical Input-Drive Requirements for Mid-Gain
 
-| INPUT DRIVE               | QIN+ or IIN+   | QIN- or IIN-   |   OUTPUT CODE |
-|---------------------------|----------------|----------------|---------------|
-| Single-Ended Noninverting | +125mV         | Open Circuit   |        111111 |
-| Single-Ended Noninverting | 0              | Open Circuit   |        100000 |
-| Single-Ended Noninverting | -125mV         | Open Circuit   |        000000 |
-| Single-Ended Inverting    | Open Circuit   | +125mV         |        000000 |
-| Single-Ended Inverting    | Open Circuit   | 0              |        011111 |
-| Single-Ended Inverting    | Open Circuit   | -125mV         |        111111 |
-| Differential              | +62.5mV        | -62.5mV        |        111111 |
-| Differential              | 0              | 0              |        100000 |
-| Differential              | -62.5mV        | +62.5mV        |        000000 |
+| INPUT DRIVE | QIN+ or IIN+ | QIN- or IIN- | OUTPUT CODE |
+| - | - | - | - |
+| Single-Ended Noninverting | +125mV | Open Circuit | 111111 |
+| Single-Ended Noninverting | 0 | Open Circuit | 100000 |
+| Single-Ended Noninverting | -125mV | Open Circuit | 000000 |
+| Single-Ended Inverting | Open Circuit | +125mV | 000000 |
+| Single-Ended Inverting | Open Circuit | 0 | 011111 |
+| Single-Ended Inverting | Open Circuit | -125mV | 111111 |
+| Differential | +62.5mV | -62.5mV | 111111 |
+| Differential | 0 | 0 | 100000 |
+| Differential | -62.5mV | +62.5mV | 000000 |
 
 ## Offset-Correction Amplifiers
 
@@ -177,15 +177,15 @@ The EV kits are designed so that a nominal VTUNE control voltage of about 4V set
 
 Table 4.  External Clock Source EV Kit Modifications
 
-| COMPONENT       | DESCRIPTION                                       | MODIFICATION                     |
-|-----------------|---------------------------------------------------|----------------------------------|
-| Clock Overdrive | Clock input BNC connector                         | Add                              |
-| C5              | 5pF capacitor (MAX1003), 22pF capacitor (MAX1002) | Remove                           |
-| C6, C7          | 47pF capacitors                                   | Replace with 0.01µF capaci- tors |
-| L1              | 220nH inductor                                    | Remove                           |
-| R1              | 10k Ω resistor                                    | Remove                           |
-| R2, R3          | 47k Ω resistors                                   | Replace with 49.9 Ω resistors    |
-| D1              | Varactor diode                                    | Remove                           |
+| COMPONENT | DESCRIPTION | MODIFICATION |
+| - | - | - |
+| Clock Overdrive | Clock input BNC connector | Add |
+| C5 | 5pF capacitor (MAX1003), 22pF capacitor (MAX1002) | Remove |
+| C6, C7 | 47pF capacitors | Replace with 0.01µF capaci- tors |
+| L1 | 220nH inductor | Remove |
+| R1 | 10k Ω resistor | Remove |
+| R2, R3 | 47k Ω resistors | Replace with 49.9 Ω resistors |
+| D1 | Varactor diode | Remove |
 
 ## External Clock Operation
 

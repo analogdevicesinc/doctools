@@ -11,19 +11,19 @@ Access to the device input and output is provided through 50 Ω SMA connectors.
 
 Windows 95/98 is a registered trademark of Microsoft Corp.
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                                                               |
-|------------------|-------|---------------------------------------------------------------------------------------------------------------------------|
-| B1-B5            |     5 | 0 Ω resistors (0805)                                                                                                      |
-| C1               |     1 | 10µF ± 10%, 16V min tantalum capacitor AVX TAJC106K016                                                                    |
-| C2-C5, C9, C15   |     6 | 0.1µF ± 10% ceramic capacitors (0603) Murata GRM188R71C104K                                                               |
-| C6, C7           |     2 | 1000pF ± 10% ceramic capacitors (0603) Murata GRM188R71H102K                                                              |
-| C8               |     1 | Open                                                                                                                      |
-| C10-C14, C16-C21 |    11 | 100pF ± 10% ceramic capacitors (0603) Murata GRM1885C1H101K                                                               |
-| J1               |     1 | SMA connector, PC mount EFJohnson 142-0701-201 or Digi-Key J500-ND                                                        |
-| J2               |     1 | DB25 connector, right angle, female Digi-Key A2102-ND AMP 745783-4                                                        |
-| J3               |     1 | SMA connector, edge mount EFJohnson 142-0701-801 or Digi-Key J502-ND Note: Cut center pin to approximately 1/16in length. |
-| JU1-JU8          |     8 | 3-pin headers, 0.1in centers Digi-Key S1012-36-ND                                                                         |
-| JU1-JU8          |     8 | Shunts Digi-Key S9000-ND                                                                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| B1-B5 | 5 | 0 Ω resistors (0805) |
+| C1 | 1 | 10µF ± 10%, 16V min tantalum capacitor AVX TAJC106K016 |
+| C2-C5, C9, C15 | 6 | 0.1µF ± 10% ceramic capacitors (0603) Murata GRM188R71C104K |
+| C6, C7 | 2 | 1000pF ± 10% ceramic capacitors (0603) Murata GRM188R71H102K |
+| C8 | 1 | Open |
+| C10-C14, C16-C21 | 11 | 100pF ± 10% ceramic capacitors (0603) Murata GRM1885C1H101K |
+| J1 | 1 | SMA connector, PC mount EFJohnson 142-0701-201 or Digi-Key J500-ND |
+| J2 | 1 | DB25 connector, right angle, female Digi-Key A2102-ND AMP 745783-4 |
+| J3 | 1 | SMA connector, edge mount EFJohnson 142-0701-801 or Digi-Key J502-ND Note: Cut center pin to approximately 1/16in length. |
+| JU1-JU8 | 8 | 3-pin headers, 0.1in centers Digi-Key S1012-36-ND |
+| JU1-JU8 | 8 | Shunts Digi-Key S9000-ND |
 
 - ♦ Single-Supply Operation
 - ♦ Output Level Range Up to 64dBmV (MAX3505)
@@ -35,30 +35,30 @@ Windows 95/98 is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE     | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX3503EVKIT | -40°C to +85°C | 20 QFN       |
-| MAX3505EVKIT | -40°C to +85°C | 20 QFN       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3503EVKIT | -40°C to +85°C | 20 QFN |
+| MAX3505EVKIT | -40°C to +85°C | 20 QFN |
 
 ## Component List
 
-| DESIGNATION                                             |   QTY | DESCRIPTION                                    |
-|---------------------------------------------------------|-------|------------------------------------------------|
-| L1                                                      |     1 | 0 Ω resistor (0805)                            |
-| R1                                                      |     1 | 49.9 Ω _ ± 1% resistor (0402)                  |
-| R2                                                      |     1 | 86.6 Ω ± 1% resistor (0805)                    |
-| R3                                                      |     1 | 43.2 Ω ± 1% resistor (0805)                    |
-| R4, R5, R6, R14, R16, R17, R19, R25, R26, R27, R29, R30 |    12 | Open                                           |
-| R7-R13, R15, R20-R24                                    |    13 | 100 Ω ± 5% resistors (0603)                    |
-| R18, R28                                                |     2 | 100k Ω ± 5% resistors (0603)                   |
-| T1                                                      |     1 | Transformer, 1 to 1 M/A Com ETC1-1T            |
-| T2                                                      |     1 | Transformer, 1 to 1 Toko 458PT-1457            |
-| U1                                                      |     1 | MAX3503EGP QFN20 MAX3505EGP QFN20              |
-| U2                                                      |     1 | Octal buffer Texas Instruments SN74LVTH244ADBR |
-| VCC, GND, TP1, IN1, IN2                                 |     5 | Test points Digi-Key 5000K-ND                  |
-| None                                                    |     1 | MAX3503/MAX3505 EV kit circuit board, rev 3    |
-| None                                                    |     1 | MAX3503 data sheet MAX3505 data sheet          |
-| None                                                    |     1 | MAX3503/MAX3505 EV kits data sheet             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 0 Ω resistor (0805) |
+| R1 | 1 | 49.9 Ω _ ± 1% resistor (0402) |
+| R2 | 1 | 86.6 Ω ± 1% resistor (0805) |
+| R3 | 1 | 43.2 Ω ± 1% resistor (0805) |
+| R4, R5, R6, R14, R16, R17, R19, R25, R26, R27, R29, R30 | 12 | Open |
+| R7-R13, R15, R20-R24 | 13 | 100 Ω ± 5% resistors (0603) |
+| R18, R28 | 2 | 100k Ω ± 5% resistors (0603) |
+| T1 | 1 | Transformer, 1 to 1 M/A Com ETC1-1T |
+| T2 | 1 | Transformer, 1 to 1 Toko 458PT-1457 |
+| U1 | 1 | MAX3503EGP QFN20 MAX3505EGP QFN20 |
+| U2 | 1 | Octal buffer Texas Instruments SN74LVTH244ADBR |
+| VCC, GND, TP1, IN1, IN2 | 5 | Test points Digi-Key 5000K-ND |
+| None | 1 | MAX3503/MAX3505 EV kit circuit board, rev 3 |
+| None | 1 | MAX3503 data sheet MAX3505 data sheet |
+| None | 1 | MAX3503/MAX3505 EV kits data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -72,25 +72,25 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE         |
-|------------|--------------|--------------|-----------------|
-| AVX        | 843-448-9411 | 843-448-1943 | www.avxcorp.com |
-| M/A-COM    | 978-442-5000 | 978-442-4178 | www.macom.com   |
-| Murata     | 814-237-1431 | 814-238-0490 | www.murata.com  |
-| Toko       | 800-745-8656 | -            | www.tokoam.com  |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-448-9411 | 843-448-1943 | www.avxcorp.com |
+| M/A-COM | 978-442-5000 | 978-442-4178 | www.macom.com |
+| Murata | 814-237-1431 | 814-238-0490 | www.murata.com |
+| Toko | 800-745-8656 | - | www.tokoam.com |
 
 ## Table 1. Jumper Setting Functions
 
-| JUMPER   | FUNCTION                              | SHORT PIN1 to PIN2    | SHORT PIN2 to PIN3         |
-|----------|---------------------------------------|-----------------------|----------------------------|
-| JU1      | PC port buffer                        | Disabled              | Enabled                    |
-| JU2      | SDA input                             | PC port control       | N/A                        |
-| JU3      | SCLK input                            | PC port control       | N/A                        |
-| JU4      | CS input                              | PC port control       | N/A                        |
-| JU5      | Sets the method of control for TXEN   | PC port control       | Manual control through JU6 |
-| JU6      | Sets the manual control state of TXEN | Logic 1 state (V CC ) | Logic 0 state (GND)        |
-| JU7      | Sets the method of control for SHDN   | PC port control       | Manual control through JU8 |
-| JU8      | Sets the manual control state of SHDN | Logic 1 state (V CC ) | Logic 0 state (GND)        |
+| JUMPER | FUNCTION | SHORT PIN1 to PIN2 | SHORT PIN2 to PIN3 |
+| - | - | - | - |
+| JU1 | PC port buffer | Disabled | Enabled |
+| JU2 | SDA input | PC port control | N/A |
+| JU3 | SCLK input | PC port control | N/A |
+| JU4 | CS input | PC port control | N/A |
+| JU5 | Sets the method of control for TXEN | PC port control | Manual control through JU6 |
+| JU6 | Sets the manual control state of TXEN | Logic 1 state (V CC ) | Logic 0 state (GND) |
+| JU7 | Sets the method of control for SHDN | PC port control | Manual control through JU8 |
+| JU8 | Sets the manual control state of SHDN | Logic 1 state (V CC ) | Logic 0 state (GND) |
 
 ## Quick Start
 

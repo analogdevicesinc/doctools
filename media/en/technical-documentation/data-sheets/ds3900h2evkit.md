@@ -42,34 +42,34 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION                |   QTY | DESCRIPTION                                           |
-|----------------------------|-------|-------------------------------------------------------|
-| C1, C6, C7, C13            |     4 | 1.0µF ceramic capacitors (0603) TDK CGJ3E2X7R0J105K   |
-| C2, C5, C15                |     3 | 4.7µF ceramic capacitors (0603) TDK C1608X5R0J475K    |
-| C3, C8, C10, C11, C14, C16 |     6 | 0.1µF ceramic capacitors (0603) TDK C1608X7R1E104K    |
-| C4, C9                     |     2 | 0.01µF ceramic capacitors (0603) TDK CGJ3E2X7R1C103K  |
-| C12                        |     1 | 220nF ceramic capacitor (0603) TDK C1608X7R1A224K     |
-| D1                         |     1 | Red LED (1206) Kingbright APTR3216EC                  |
-| D2                         |     1 | Red/green dual LEDs KingbrightAPHB M2012SURKCGKC      |
-| D3                         |     1 | Schottky diode ROHM Semi RB060M-30TR                  |
-| J1                         |     1 | 5-pin Mini-USB female connector Molex 54819-0519      |
-| J2                         |     0 | Do not populate, 2-pin header                         |
-| J3, J4                     |     2 | Create a solder bridge across the two pads            |
-| Q1                         |     0 | Do not populate, n-channel MOSFET ON Semi NTS4001NT1G |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C6, C7, C13 | 4 | 1.0µF ceramic capacitors (0603) TDK CGJ3E2X7R0J105K |
+| C2, C5, C15 | 3 | 4.7µF ceramic capacitors (0603) TDK C1608X5R0J475K |
+| C3, C8, C10, C11, C14, C16 | 6 | 0.1µF ceramic capacitors (0603) TDK C1608X7R1E104K |
+| C4, C9 | 2 | 0.01µF ceramic capacitors (0603) TDK CGJ3E2X7R1C103K |
+| C12 | 1 | 220nF ceramic capacitor (0603) TDK C1608X7R1A224K |
+| D1 | 1 | Red LED (1206) Kingbright APTR3216EC |
+| D2 | 1 | Red/green dual LEDs KingbrightAPHB M2012SURKCGKC |
+| D3 | 1 | Schottky diode ROHM Semi RB060M-30TR |
+| J1 | 1 | 5-pin Mini-USB female connector Molex 54819-0519 |
+| J2 | 0 | Do not populate, 2-pin header |
+| J3, J4 | 2 | Create a solder bridge across the two pads |
+| Q1 | 0 | Do not populate, n-channel MOSFET ON Semi NTS4001NT1G |
 
 ## Component Suppliers
 
-| SUPPLIER                  | PHONE        | WEBSITE                    |
-|---------------------------|--------------|----------------------------|
-| AVX North America         | 864-967-2150 | www.avx.com                |
-| Fairchild Semiconductor   | 888-522-5372 | www.fairchildsemi.com      |
-| Kingbright Corporation    | 909-468-0500 | www.kingbrightusa.com      |
-| Molex                     | 800-786-6539 | www.molex.com              |
-| ON Semiconductor          | 602-244-6600 | www.onsemi.com             |
-| ROHM Co., Ltd.            | 858-625-3630 | www.rohm.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX North America | 864-967-2150 | www.avx.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Kingbright Corporation | 909-468-0500 | www.kingbrightusa.com |
+| Molex | 800-786-6539 | www.molex.com |
+| ON Semiconductor | 602-244-6600 | www.onsemi.com |
+| ROHM Co., Ltd. | 858-625-3630 | www.rohm.com |
 | Sullins Electronics Corp. | 760-744-0125 | www.sullinselectronics.com |
-| TDK Corp.                 | 847-803-6100 | www.component.tdk.com      |
-| Vishay                    | 402-563-6866 | www.vishay.com             |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -77,21 +77,21 @@ Indicate that you are using the DS3900H2 when contacting these component supplie
 
 ## USB HID Communications Module for Evaluation Kits
 
-| DESIGNATION   |   QTY | DESCRIPTION                                           |
-|---------------|-------|-------------------------------------------------------|
-| R1, R2        |     2 | 25Ω ±1% resistors (0603) Vishay CRCW060324R9FKEA      |
-| R3, R8, R9    |     3 | 330Ω ±1% resistors (0603) Vishay CRCW0603330RFKEA     |
-| R4, R5        |     2 | 10kΩ ±1% resistors (0603) Vishay CRCW060310K0FKEA     |
-| R6            |     1 | 100kΩ ±1% resistor (0603) Vishay CRCW0603100KFKEA     |
-| R7, R11, R12  |     3 | 4.7 kΩ ±1% resistors (0603) Vishay CRCW06034K70FKEA   |
-| R10           |     1 | 2.2kΩ ±1% resistor (0603) Vishay CRCW06032K20FKEA     |
-| U1            |     1 | Microchip PIC18LF2550-I/SO                            |
-| U2            |     1 | FXMA108 Fairchild FXMA108BQX                          |
-| U3            |     1 | USB transceiver (16 TSSOP) Maxim MAX3344EEUE+         |
-| U4            |     1 | Linear regulator (5 SOT23) Maxim MAX8868EUK33+        |
-| U5            |     1 | Current-limit switch (5 SOT70) Maxim MAX4787EXK+      |
-| U6            |     2 | 16-pin (2 x 8) header (HDR2X8) Sullins PPTC082LFBN-RC |
-| X1            |     1 | 4-pin CMOS oscillator AVX KC3225A48.0000C30E00        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R2 | 2 | 25Ω ±1% resistors (0603) Vishay CRCW060324R9FKEA |
+| R3, R8, R9 | 3 | 330Ω ±1% resistors (0603) Vishay CRCW0603330RFKEA |
+| R4, R5 | 2 | 10kΩ ±1% resistors (0603) Vishay CRCW060310K0FKEA |
+| R6 | 1 | 100kΩ ±1% resistor (0603) Vishay CRCW0603100KFKEA |
+| R7, R11, R12 | 3 | 4.7 kΩ ±1% resistors (0603) Vishay CRCW06034K70FKEA |
+| R10 | 1 | 2.2kΩ ±1% resistor (0603) Vishay CRCW06032K20FKEA |
+| U1 | 1 | Microchip PIC18LF2550-I/SO |
+| U2 | 1 | FXMA108 Fairchild FXMA108BQX |
+| U3 | 1 | USB transceiver (16 TSSOP) Maxim MAX3344EEUE+ |
+| U4 | 1 | Linear regulator (5 SOT23) Maxim MAX8868EUK33+ |
+| U5 | 1 | Current-limit switch (5 SOT70) Maxim MAX4787EXK+ |
+| U6 | 2 | 16-pin (2 x 8) header (HDR2X8) Sullins PPTC082LFBN-RC |
+| X1 | 1 | 4-pin CMOS oscillator AVX KC3225A48.0000C30E00 |
 
 ## DS3900H2
 
@@ -126,17 +126,17 @@ by  using  its  full-speed-compatible  USB  serial  interface engine. The USB in
 
 (Typical values are at V CC  = 3.3V, T A 	=	+25°C,	unless	otherwise	noted.)	(Notes	1	and	2)
 
-| PARAMETER           | SYMBOL   | CONDITIONS                     | MIN                | TYP                | MAX         | UNITS   |
-|---------------------|----------|--------------------------------|--------------------|--------------------|-------------|---------|
-| Supply Voltage      | V CC     |                                | +2.5               |                    | +5.5        | V       |
-| Supply Current      |          |                                | 30                 | 30                 | 30          | mA      |
-| Input Low Voltage   | V IL     | I/O Pins P1-P11                |                    |                    | 0.15 x V CC | V       |
-| Input High Voltage  | V IH     | I/O Pins P1-P11                | 0.25 x V CC + 0.8V | 0.25 x V CC + 0.8V |             | V       |
-| Output High Voltage | V OH     | I/O Pins P1-P11, I OH = -3.0mA | V CC - 0.7         | V CC - 0.7         |             | V       |
-| Output Low Voltage  | V OL     | I/O Pins P1-P11, I OL = 8.5mA  |                    |                    | +0.6        | V       |
-| Ambient Temperature | T A      |                                | -40                |                    | +85         | °C      |
-| I2C Clock Frequency |          |                                | 100                |                    | 400         | kHz     |
-| SPI Clock Frequency |          |                                | 186                | 750                | 3000        | kHz     |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Supply Voltage | V CC |  | +2.5 |  | +5.5 | V |
+| Supply Current |  |  | 30 | 30 | 30 | mA |
+| Input Low Voltage | V IL | I/O Pins P1-P11 |  |  | 0.15 x V CC | V |
+| Input High Voltage | V IH | I/O Pins P1-P11 | 0.25 x V CC + 0.8V | 0.25 x V CC + 0.8V |  | V |
+| Output High Voltage | V OH | I/O Pins P1-P11, I OH = -3.0mA | V CC - 0.7 | V CC - 0.7 |  | V |
+| Output Low Voltage | V OL | I/O Pins P1-P11, I OL = 8.5mA |  |  | +0.6 | V |
+| Ambient Temperature | T A |  | -40 |  | +85 | °C |
+| I2C Clock Frequency |  |  | 100 |  | 400 | kHz |
+| SPI Clock Frequency |  |  | 186 | 750 | 3000 | kHz |
 
 Note 1: All	voltages	listed	are	with	respect	to	ground.
 
@@ -144,22 +144,22 @@ Note 2: Devices are only functionally tested; parameters listed not guaranteed.
 
 ## Table 2. Pin Description
 
-| PIN                    | PIN                    | FUNCTION                                                                                                                                                                  |
-|------------------------|------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| I2C                    | SPI                    |                                                                                                                                                                           |
-| P1, P2, P4, P5, P7, P8 | P1, P2, P4, P5, P7, P8 | General-purpose bit I/O with three-state I/O pin (input, push-pull output driver).                                                                                        |
-| HB/P3                  | HB/P3                  | Pulse or general-purpose bit I/O with open-drain I/O pin (input, open drain) output driver.                                                                               |
-| P6                     | -                      | General-purpose bit I/O with three-state I/O pin (input, push-pull output driver).                                                                                        |
-| -                      | P6                     | CE (push-pull output driver when used as CE) or general-purpose bit I/O with three-state I/O pin (input, push-pull output driver).                                        |
-| P9                     | -                      | General-purpose bit I/O with three-state I/O pin (input, push-pull output driver).                                                                                        |
-| -                      | P9                     | MOSI (push-pull output driver when used as MOSI) or general-purpose bit I/O with three-state I/O pin (input, push-pull output driver).                                    |
-| P10                    | -                      | SCL (open-drain output when used as SCL) or general-purpose bit I/O with three-state I/O pin (input, push-pull output driver).                                            |
-| P11                    | -                      | SDA(open-drain output or input when used as SDA) or general-purpose bit I/O with three-state I/O pin (input, push-pull output driver).                                    |
-| -                      | P10                    | SCK (push-pull output driver when used as SCK) remove built-in pullup resistor R12 or general- purpose bit I/O with three-state I/O pin (input, push-pull output driver). |
-| -                      | P11                    | MISO (input when used as MISO) remove built-in pullup resistor R11 or general-purpose bit I/O with three-state I/O pin (input, push-pull output driver).                  |
-| MCLR                   | MCLR                   | Do not connect (reset for microprocessor).                                                                                                                                |
-| GND                    | GND                    | Ground Terminals. All three ground terminals must be connected to ground for operation.                                                                                   |
-| V CC                   | V CC                   | Power-Supply Terminal. External power supply (VDUT) required.                                                                                                             |
+| PIN | PIN | FUNCTION |
+| - | - | - |
+| I2C | SPI |  |
+| P1, P2, P4, P5, P7, P8 | P1, P2, P4, P5, P7, P8 | General-purpose bit I/O with three-state I/O pin (input, push-pull output driver). |
+| HB/P3 | HB/P3 | Pulse or general-purpose bit I/O with open-drain I/O pin (input, open drain) output driver. |
+| P6 | - | General-purpose bit I/O with three-state I/O pin (input, push-pull output driver). |
+| - | P6 | CE (push-pull output driver when used as CE) or general-purpose bit I/O with three-state I/O pin (input, push-pull output driver). |
+| P9 | - | General-purpose bit I/O with three-state I/O pin (input, push-pull output driver). |
+| - | P9 | MOSI (push-pull output driver when used as MOSI) or general-purpose bit I/O with three-state I/O pin (input, push-pull output driver). |
+| P10 | - | SCL (open-drain output when used as SCL) or general-purpose bit I/O with three-state I/O pin (input, push-pull output driver). |
+| P11 | - | SDA(open-drain output or input when used as SDA) or general-purpose bit I/O with three-state I/O pin (input, push-pull output driver). |
+| - | P10 | SCK (push-pull output driver when used as SCK) remove built-in pullup resistor R12 or general- purpose bit I/O with three-state I/O pin (input, push-pull output driver). |
+| - | P11 | MISO (input when used as MISO) remove built-in pullup resistor R11 or general-purpose bit I/O with three-state I/O pin (input, push-pull output driver). |
+| MCLR | MCLR | Do not connect (reset for microprocessor). |
+| GND | GND | Ground Terminals. All three ground terminals must be connected to ground for operation. |
+| V CC | V CC | Power-Supply Terminal. External power supply (VDUT) required. |
 
 ## USB HID Communications Module for Evaluation Kits
 
@@ -240,11 +240,11 @@ Note: The IC mates with standard 2.54mm (0.100in) 2 x 8 male header connectors. 
 
 ## Table 3. Description of LEDs
 
-| LED        | COLOR                   | DESCRIPTION                                                                                                                 |
-|------------|-------------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| D1 (FAULT) | Red                     | USB Power Fault: A fault occurred due to overvoltage limit, current limit, or thermal limit.                                |
-| D2 (COM)   | Red                     | Communication: After the software has initialized the hardware, the LED flashes red when a command from the PC is received. |
-| D2 (COM)   | Red and flashing orange | Waiting: Hardware is powered on and waiting for the software to be opened.                                                  |
+| LED | COLOR | DESCRIPTION |
+| - | - | - |
+| D1 (FAULT) | Red | USB Power Fault: A fault occurred due to overvoltage limit, current limit, or thermal limit. |
+| D2 (COM) | Red | Communication: After the software has initialized the hardware, the LED flashes red when a command from the PC is received. |
+| D2 (COM) | Red and flashing orange | Waiting: Hardware is powered on and waiting for the software to be opened. |
 
 ## DS3900H2
 
@@ -254,11 +254,11 @@ All	efforts	have	been	made	to	ensure	that	the	IC	works	on the first try, right o
 
 ## Table 4. Troubleshooting
 
-| SYMPTOM                          | CHECK                                      | SOLUTION                                                                                                                                                                                                                                      |
-|----------------------------------|--------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Windows does not detect hardware | Is the LED labeled D1 on the DS3900H2 red? | If yes, then the electronic fuse is in a fault state. Inspect for electrical shorts on the PCB and make sure that the PCB is not sitting on a conductive surface.                                                                             |
-| Windows does not detect hardware | USB cable and port                         | Try connecting the USB cable to a different USB port on the PC and wait for a Windows message that indicates that the hardware is ready to use. If the device is not detected, unplug the USB cable and reboot the PC. Connect the USB cable. |
-| Windows does not detect hardware | Are any of the LEDs illuminated?           | If not, then the PCB may not be getting power. Make sure bias is applied to V CC and all three GND terminals are connected to system ground. Verify that the USB cable is connected to a PC.                                                  |
+| SYMPTOM | CHECK | SOLUTION |
+| - | - | - |
+| Windows does not detect hardware | Is the LED labeled D1 on the DS3900H2 red? | If yes, then the electronic fuse is in a fault state. Inspect for electrical shorts on the PCB and make sure that the PCB is not sitting on a conductive surface. |
+| Windows does not detect hardware | USB cable and port | Try connecting the USB cable to a different USB port on the PC and wait for a Windows message that indicates that the hardware is ready to use. If the device is not detected, unplug the USB cable and reboot the PC. Connect the USB cable. |
+| Windows does not detect hardware | Are any of the LEDs illuminated? | If not, then the PCB may not be getting power. Make sure bias is applied to V CC and all three GND terminals are connected to system ground. Verify that the USB cable is connected to a PC. |
 
 ## USB HID Communications Module for Evaluation Kits
 
@@ -290,17 +290,17 @@ The  DS3900H2  module  is  intended  only  to  be  used  to evaluate	 Maxim	Inte
 
 ## Ordering Information
 
-| PART           | TYPE                         |
-|----------------|------------------------------|
+| PART | TYPE |
+| - | - |
 | DS3900H2EVKIT# | EV Kit Communications Module |
 
 # Denotes an RoHS-compliant device that may include lead(Pb), which is exempt under the RoHS requirements.
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 6/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

@@ -13,13 +13,13 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Component Suppliers
 
-| SUPPLIER            | PHONE        | WEBSITE                  |
-|---------------------|--------------|--------------------------|
-| Digi-Key            | 800-344-4539 | www.digikey.com          |
-| Methode Electronics | 708-867-6777 | www.methode.com          |
-| Murata              | 800-831-9172 | www.murata.com/cap       |
-| PacTec              | 610-361-4200 | www.pactecenclosures.com |
-| TDK                 | 408-437-9585 | www.component.tdk.com    |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Digi-Key | 800-344-4539 | www.digikey.com |
+| Methode Electronics | 708-867-6777 | www.methode.com |
+| Murata | 800-831-9172 | www.murata.com/cap |
+| PacTec | 610-361-4200 | www.pactecenclosures.com |
+| TDK | 408-437-9585 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX1464 when contact- ing these component suppliers.
 
@@ -34,30 +34,30 @@ Note: Indicate that you are using the MAX1464 when contact- ing these component 
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX1464EVKIT | 0°C to +70°C | 28 SSOP      |
-| MAX1464KEY   | -            | -            |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1464EVKIT | 0°C to +70°C | 28 SSOP |
+| MAX1464KEY | - | - |
 
 ## MAX1464 EV Kit Files
 
-| FILE              | OPERATION                                  |
-|-------------------|--------------------------------------------|
+| FILE | OPERATION |
+| - | - |
 | Hardware debugger | Internal controls for learning the MAX1464 |
-| Control program   | Sensor compensation                        |
-| -                 | Simple functions and programming examples  |
-| -                 | Various related application notes          |
+| Control program | Sensor compensation |
+| - | Simple functions and programming examples |
+| - | Various related application notes |
 
 ## Component List
 
 ## EV Kit Component List
 
-| REFERENCE       |   QTY | DESCRIPTION                                                                           |
-|-----------------|-------|---------------------------------------------------------------------------------------|
-| C1              |     1 | 10µF ±20%, 10V tantalum capacitor (1210) TDK C3225X7R1C106M Taiyo-Yuden LMK325BJ106MN |
-| C2, C5, C8      |     3 | 2.2µF ±10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71A225K or equivalent     |
-| C3, C9          |     2 | 1µF ±10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71A105K or equivalent       |
-| C4, C7, C10-C13 |     6 | 0.1µF ±10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71E104K or equivalent     |
+| REFERENCE | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±20%, 10V tantalum capacitor (1210) TDK C3225X7R1C106M Taiyo-Yuden LMK325BJ106MN |
+| C2, C5, C8 | 3 | 2.2µF ±10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71A225K or equivalent |
+| C3, C9 | 2 | 1µF ±10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71A105K or equivalent |
+| C4, C7, C10-C13 | 6 | 0.1µF ±10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71E104K or equivalent |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -73,52 +73,52 @@ Features
 
 ## EV Board Component List (continued)
 
-| REFERENCE                          |   QTY | DESCRIPTION                                                                                                                                                           |
-|------------------------------------|-------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| C6                                 |     1 | 0.001µF ±10%, 10V X7R ceramic capacitor (0805) Murata GRM216R71H102K                                                                                                  |
-| FB1, FB2                           |     2 | 0 Ω resistors (0805) Digi-Key RL12T0.010JCT-ND or equivalent                                                                                                          |
-| H1, H2                             |     2 | 14-pin headers 36-pin headers 0.01 centers (comes in 36-pin strips, cut to fit) Sullins PTC36SAAN Digi-Key S1012-36-ND                                                |
-| JU1, JU10                          |     2 | 3-pin headers 36-pin headers 0.01 centers (comes in 36-pin strips, cut to fit) Closed: JU1, pins 1-2, JU10, pins 1-2 Sullins PTC36SAAN Digi-Key S1012-36-ND           |
-| JU2, JU3, JU4, JU8, JU9, JU11-JU14 |     9 | 2-pin headers 36-pin headers 0.01 centers (comes in 36-pin strips, cut to fit) Closed: JU2, JU4, JU8, JU9, JU11-JU14 Open: JU3 Sullins PTC36SAAN Digi-Key S1012-36-ND |
-| LED1, LED2                         |     2 | LEDs Digi-Key P300-ND                                                                                                                                                 |
-| P1                                 |     1 | 2 x 8 male shrouded vertical ribbon cable connector Digi-Key MHB16K-ND or equivalent                                                                                  |
-| P2                                 |     0 | 2 x 20 right-angle receptacle (not installed) SAMTEC SSW-120-02-S-D-RA Methode Electronics RS2R-40-G                                                                  |
-| RB1-RB4                            |     4 | Rubberband standoffs                                                                                                                                                  |
-| R2                                 |     1 | 22 Ω ±5% resistor (1206) Digi-Key P22ECT-ND or equivalent                                                                                                             |
-| R4, R5                             |     2 | 3k Ω ±5% resistors (1206) Digi-Key P3.0KECT-ND or equivalent                                                                                                          |
-| R13-R16                            |     4 | 10 Ω ±1% resistors (1206) Digi-Key P10RCT-ND or equivalent                                                                                                            |
-| R17                                |     1 | 220 Ω ±5% resistor (1206) Digi-Key P220ECT-ND or equivalent                                                                                                           |
-| TB1, TB2                           |     2 | 0.2in screw terminal blocks Digi-Key ED1973                                                                                                                           |
+| REFERENCE | QTY | DESCRIPTION |
+| - | - | - |
+| C6 | 1 | 0.001µF ±10%, 10V X7R ceramic capacitor (0805) Murata GRM216R71H102K |
+| FB1, FB2 | 2 | 0 Ω resistors (0805) Digi-Key RL12T0.010JCT-ND or equivalent |
+| H1, H2 | 2 | 14-pin headers 36-pin headers 0.01 centers (comes in 36-pin strips, cut to fit) Sullins PTC36SAAN Digi-Key S1012-36-ND |
+| JU1, JU10 | 2 | 3-pin headers 36-pin headers 0.01 centers (comes in 36-pin strips, cut to fit) Closed: JU1, pins 1-2, JU10, pins 1-2 Sullins PTC36SAAN Digi-Key S1012-36-ND |
+| JU2, JU3, JU4, JU8, JU9, JU11-JU14 | 9 | 2-pin headers 36-pin headers 0.01 centers (comes in 36-pin strips, cut to fit) Closed: JU2, JU4, JU8, JU9, JU11-JU14 Open: JU3 Sullins PTC36SAAN Digi-Key S1012-36-ND |
+| LED1, LED2 | 2 | LEDs Digi-Key P300-ND |
+| P1 | 1 | 2 x 8 male shrouded vertical ribbon cable connector Digi-Key MHB16K-ND or equivalent |
+| P2 | 0 | 2 x 20 right-angle receptacle (not installed) SAMTEC SSW-120-02-S-D-RA Methode Electronics RS2R-40-G |
+| RB1-RB4 | 4 | Rubberband standoffs |
+| R2 | 1 | 22 Ω ±5% resistor (1206) Digi-Key P22ECT-ND or equivalent |
+| R4, R5 | 2 | 3k Ω ±5% resistors (1206) Digi-Key P3.0KECT-ND or equivalent |
+| R13-R16 | 4 | 10 Ω ±1% resistors (1206) Digi-Key P10RCT-ND or equivalent |
+| R17 | 1 | 220 Ω ±5% resistor (1206) Digi-Key P220ECT-ND or equivalent |
+| TB1, TB2 | 2 | 0.2in screw terminal blocks Digi-Key ED1973 |
 
 ## Component List (continued)
 
-| REFERENCE   |   QTY | DESCRIPTION                                                                                                             |
-|-------------|-------|-------------------------------------------------------------------------------------------------------------------------|
-| U1          |     1 | MAX1464AAI (28-pin SSOP)                                                                                                |
-| U1          |     0 | Factory option 28-pin SO socket ENPLAS OTS-28(34)-0.65-1                                                                |
-| U2          |     1 | MAX6220ASA25 (8-pin SO)                                                                                                 |
-| U3          |     1 | MAX6220ASA50 (8-pin SO)                                                                                                 |
-| VR1, VR2    |     2 | 20k Ω vertical adjust trimpots Digi-Key 490-2323ND                                                                      |
-| -           |    13 | Shunts Closed: JU1 pins 1-2, JU2, JU4, JU8, JU9, JU11-JU14, JU10 pins 1-2 Open: JU3 Sullins STC02SYAN Digi-Key S9000-ND |
-| -           |     1 | MAX1464EVKIT PCB                                                                                                        |
+| REFERENCE | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | MAX1464AAI (28-pin SSOP) |
+| U1 | 0 | Factory option 28-pin SO socket ENPLAS OTS-28(34)-0.65-1 |
+| U2 | 1 | MAX6220ASA25 (8-pin SO) |
+| U3 | 1 | MAX6220ASA50 (8-pin SO) |
+| VR1, VR2 | 2 | 20k Ω vertical adjust trimpots Digi-Key 490-2323ND |
+| - | 13 | Shunts Closed: JU1 pins 1-2, JU2, JU4, JU8, JU9, JU11-JU14, JU10 pins 1-2 Open: JU3 Sullins STC02SYAN Digi-Key S9000-ND |
+| - | 1 | MAX1464EVKIT PCB |
 
 ## Interface Board (KEY) Component List
 
-| REFERENCE   |   QTY | DESCRIPTION                                                                                               |
-|-------------|-------|-----------------------------------------------------------------------------------------------------------|
-| C1, C2      |     2 | 0.1µF ±10%, 50V ceramic capacitors (1206) Murata GRM319R71H104K or equivalent                             |
-| C3, C4      |     0 | Open                                                                                                      |
-| C5, C6      |     2 | 470pF ±10%, 10V ceramic capacitors                                                                        |
-| JU1         |     0 | Leave open                                                                                                |
-| P1          |     1 | DB25 pin male connector, solder cup Mount at edge of PCB Digi-Key ET25P or equivalent                     |
-| P2          |     1 | 2 x 8 male shrouded vertical ribbon cable connector Mount at edge of PCB Digi-Key MHB16K-ND or equivalent |
-| U1          |     1 | MAX1841EUB                                                                                                |
-| U2          |     1 | MAX1841EUB                                                                                                |
-| Screw       |     1 | No. 2 56 x 1/2in PhilipsHDS/S machine screw                                                               |
-| Spacer      |     1 | No. 2 aluminum round spacer, 1/4in length, unthreaded Any                                                 |
-| Spacer      |     1 | No. 256 threaded 5/16in aluminum round standoff Digi-Key 1801CK-ND or equivalent                          |
-| -           |     1 | MAX1464KEY PCB                                                                                            |
-| -           |     1 | Snap-on plastic housing PacTec K-CNM0406 Newark K-CNM-0406-BLACK                                          |
+| REFERENCE | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 0.1µF ±10%, 50V ceramic capacitors (1206) Murata GRM319R71H104K or equivalent |
+| C3, C4 | 0 | Open |
+| C5, C6 | 2 | 470pF ±10%, 10V ceramic capacitors |
+| JU1 | 0 | Leave open |
+| P1 | 1 | DB25 pin male connector, solder cup Mount at edge of PCB Digi-Key ET25P or equivalent |
+| P2 | 1 | 2 x 8 male shrouded vertical ribbon cable connector Mount at edge of PCB Digi-Key MHB16K-ND or equivalent |
+| U1 | 1 | MAX1841EUB |
+| U2 | 1 | MAX1841EUB |
+| Screw | 1 | No. 2 56 x 1/2in PhilipsHDS/S machine screw |
+| Spacer | 1 | No. 2 aluminum round spacer, 1/4in length, unthreaded Any |
+| Spacer | 1 | No. 256 threaded 5/16in aluminum round standoff Digi-Key 1801CK-ND or equivalent |
+| - | 1 | MAX1464KEY PCB |
+| - | 1 | Snap-on plastic housing PacTec K-CNM0406 Newark K-CNM-0406-BLACK |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -249,31 +249,31 @@ A complete set of hardware is included in the MAX1464 EV kit package. A MAX1464 
 
 ## Table 1. EV Board Jumpers Configuration
 
-| NAME   |   NO. OF PINS | FUNCTION                         | STATE   | DESCRIPTION                                                  |
-|--------|---------------|----------------------------------|---------|--------------------------------------------------------------|
-| JU1    |             3 | Power-supply selection (default) | Open    | External TB2 +5V DC                                          |
-| JU1    |             3 | Power-supply selection (default) | 1-2     | Unregulated external +8V DC to +40V DC                       |
-| JU1    |             3 | Power-supply selection (default) | 2-3     | Not used                                                     |
-| JU2    |             2 | VREF selection                   | Open    | External V REF                                               |
-| JU2    |             2 | VREF selection                   | Short   | Internally generated 2.5V V REF (U2)                         |
-| JU3    |             2 | Clock selection                  | Open    | Internal oscillator                                          |
-| JU3    |             2 | Clock selection                  | Short   | External 4MHz oscillator on CKIO                             |
-| JU4    |             2 | Communication interface          | Short   | 3-wire communication interface                               |
-| JU4    |             2 | Communication interface          | Open    | 4-wire communication interface                               |
-| JU8    |             2 | LED1 configuration               | Short   | LED1. Driven by GPIO1.                                       |
-| JU8    |             2 | LED1 configuration               | Open    | LED1. Disconnected.                                          |
-| JU9    |             2 | LED2 configuration               | Short   | LED2. Driven by GPIO2.                                       |
-| JU9    |             2 | LED2 configuration               | Open    | LED2. Disconnected.                                          |
-| JU10   |             3 | Bridge voltage drive selection   | 1-2     | Bridge voltage connected to +5V DUT. Pin 1 is at the bottom. |
-| JU10   |             3 | Bridge voltage drive selection   | 2-3     | Bridge voltage. Connected to regulated 2.5V.                 |
-| JU11   |             2 | INP1 configuration               | Open    | INP1. Floating.                                              |
-| JU11   |             2 | INP1 configuration               | Short   | INP1. Connected to VR1 variable resistor.                    |
-| JU12   |             2 | INM1 configuration               | Open    | INM1. Floating.                                              |
-| JU12   |             2 | INM1 configuration               | Short   | INM1. Connected to VR2 variable resistor.                    |
-| JU13   |             2 | Measures current on VDD          | Open    | Insert a current meter to measure current                    |
-| JU13   |             2 | Measures current on VDD          | Short   | Close circuit                                                |
-| JU14   |             2 | Measures current on VDDF         | Open    | Insert a current meter to measure current                    |
-| JU14   |             2 | Measures current on VDDF         | Short   | Close circuit                                                |
+| NAME | NO. OF PINS | FUNCTION | STATE | DESCRIPTION |
+| - | - | - | - | - |
+| JU1 | 3 | Power-supply selection (default) | Open | External TB2 +5V DC |
+| JU1 | 3 | Power-supply selection (default) | 1-2 | Unregulated external +8V DC to +40V DC |
+| JU1 | 3 | Power-supply selection (default) | 2-3 | Not used |
+| JU2 | 2 | VREF selection | Open | External V REF |
+| JU2 | 2 | VREF selection | Short | Internally generated 2.5V V REF (U2) |
+| JU3 | 2 | Clock selection | Open | Internal oscillator |
+| JU3 | 2 | Clock selection | Short | External 4MHz oscillator on CKIO |
+| JU4 | 2 | Communication interface | Short | 3-wire communication interface |
+| JU4 | 2 | Communication interface | Open | 4-wire communication interface |
+| JU8 | 2 | LED1 configuration | Short | LED1. Driven by GPIO1. |
+| JU8 | 2 | LED1 configuration | Open | LED1. Disconnected. |
+| JU9 | 2 | LED2 configuration | Short | LED2. Driven by GPIO2. |
+| JU9 | 2 | LED2 configuration | Open | LED2. Disconnected. |
+| JU10 | 3 | Bridge voltage drive selection | 1-2 | Bridge voltage connected to +5V DUT. Pin 1 is at the bottom. |
+| JU10 | 3 | Bridge voltage drive selection | 2-3 | Bridge voltage. Connected to regulated 2.5V. |
+| JU11 | 2 | INP1 configuration | Open | INP1. Floating. |
+| JU11 | 2 | INP1 configuration | Short | INP1. Connected to VR1 variable resistor. |
+| JU12 | 2 | INM1 configuration | Open | INM1. Floating. |
+| JU12 | 2 | INM1 configuration | Short | INM1. Connected to VR2 variable resistor. |
+| JU13 | 2 | Measures current on VDD | Open | Insert a current meter to measure current |
+| JU13 | 2 | Measures current on VDD | Short | Close circuit |
+| JU14 | 2 | Measures current on VDDF | Open | Insert a current meter to measure current |
+| JU14 | 2 | Measures current on VDDF | Short | Close circuit |
 
 Note:
 

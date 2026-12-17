@@ -75,13 +75,13 @@ The following equation describes the relationship between I TRIP   and  R REF , 
 
 ## Table 1. Full Bridge EN\_, DIN1\_, DIN2\_, OUT1\_, OUT2\_ Truth Table
 
-|   EN_ | DIN1_   | DIN2_   | OUT1_   | OUT2_   | DESCRIPTION                                |
-|-------|---------|---------|---------|---------|--------------------------------------------|
-|     0 | X       | X       | High-Z  | High-Z  | H-bridge disabled. High impedance (High-Z) |
-|     1 | 0       | 0       | L       | L       | Brake Low; Slow decay                      |
-|     1 | 1       | 0       | H       | L       | Reverse (Current from OUT1_ to OUT2_)      |
-|     1 | 0       | 1       | L       | H       | Forward (Current from OUT2_ to OUT1_)      |
-|     1 | 1       | 1       | H       | H       | Brake High; Slow decay                     |
+| EN_ | DIN1_ | DIN2_ | OUT1_ | OUT2_ | DESCRIPTION |
+| - | - | - | - | - | - |
+| 0 | X | X | High-Z | High-Z | H-bridge disabled. High impedance (High-Z) |
+| 1 | 0 | 0 | L | L | Brake Low; Slow decay |
+| 1 | 1 | 0 | H | L | Reverse (Current from OUT1_ to OUT2_) |
+| 1 | 0 | 1 | L | H | Forward (Current from OUT2_ to OUT1_) |
+| 1 | 1 | 1 | H | H | Brake High; Slow decay |
 
 ## MAX22211 Evaluation Kit
 
@@ -99,21 +99,21 @@ KISEN  represents the current scaling factor between the output current and its 
 
 ## Table 2. ITRIP Chopping Current Control
 
-| HEADER   | SHUNT POSITION   |   R REF_ VALUE (k Ω ) | OUTPUT CHOPPING CURRENT I TRIP (A)                                                         |
-|----------|------------------|-----------------------|--------------------------------------------------------------------------------------------|
-| J2       | Not Installed    |                    40 | Output A chopping current set to 0.9A when HFS is logic low, 0.45A when HFS is logic high. |
-| J2       | 1-2              |                    20 | Output A chopping current set to 1.8A when HFS is logic low, 0.9A when HFS is logic high.  |
-| J3       | Not Installed    |                    40 | Output B chopping current set to 0.9A when HFS is logic low, 0.45A when HFS is logic high. |
-| J3       | 1-2              |                    20 | Output B chopping current set to 1.8A when HFS is logic low, 0.9A when HFS is logic high.  |
+| HEADER | SHUNT POSITION | R REF_ VALUE (k Ω ) | OUTPUT CHOPPING CURRENT I TRIP (A) |
+| - | - | - | - |
+| J2 | Not Installed | 40 | Output A chopping current set to 0.9A when HFS is logic low, 0.45A when HFS is logic high. |
+| J2 | 1-2 | 20 | Output A chopping current set to 1.8A when HFS is logic low, 0.9A when HFS is logic high. |
+| J3 | Not Installed | 40 | Output B chopping current set to 0.9A when HFS is logic low, 0.45A when HFS is logic high. |
+| J3 | 1-2 | 20 | Output B chopping current set to 1.8A when HFS is logic low, 0.9A when HFS is logic high. |
 
 ## Table 3. Decay Mode
 
-|   DECAY2 |   DECAY1 | DECAY MODE              |
-|----------|----------|-------------------------|
-|        0 |        0 | Slow                    |
-|        0 |        1 | Mixed 30% Fast/70% Slow |
-|        1 |        0 | Mixed 60% Fast/40% Slow |
-|        1 |        1 | Fast                    |
+| DECAY2 | DECAY1 | DECAY MODE |
+| - | - | - |
+| 0 | 0 | Slow |
+| 0 | 1 | Mixed 30% Fast/70% Slow |
+| 1 | 0 | Mixed 60% Fast/40% Slow |
+| 1 | 1 | Fast |
 
 │
 
@@ -137,27 +137,27 @@ The following table describes the default position of the headers to operate the
 
 ## Table 4. Default Header Position
 
-| HEADER   | SHUNT POSITION   | DESCRIPTION                                                     |
-|----------|------------------|-----------------------------------------------------------------|
-| J2       | Not Installed    | Output A chopping current set to 0.9A                           |
-| J2       | 1-2*             | Output A chopping current set to 1.8A                           |
-| J3       | Not Installed    | Output B chopping current set to 0.9A                           |
-| J3       | 1-2*             | Output B chopping current set to 1.8A                           |
-| J8       | Not Installed*   | I TRIP scaling at 100%                                          |
-| J8       | 1-2              | I TRIP scaling at 50%                                           |
-| J13      | Not Installed    | Output A disabled                                               |
-| J13      | 1-2*             | Output A enabled                                                |
-| J14      | Not Installed    | Output B disabled                                               |
-| J14      | 1-2*             | Output B enabled                                                |
-| J17      | 1-2*             | Connects the SLEEP pin to V M to wake the part                  |
-| J17      | 2-3              | Connects the SLEEP pin to GND to put the part in low power mode |
-| J18      | 1-2              | +3.3V supplied externally                                       |
-| J18      | 2-3*             | +3.3V supplied using on-board LDO                               |
+| HEADER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J2 | Not Installed | Output A chopping current set to 0.9A |
+| J2 | 1-2* | Output A chopping current set to 1.8A |
+| J3 | Not Installed | Output B chopping current set to 0.9A |
+| J3 | 1-2* | Output B chopping current set to 1.8A |
+| J8 | Not Installed* | I TRIP scaling at 100% |
+| J8 | 1-2 | I TRIP scaling at 50% |
+| J13 | Not Installed | Output A disabled |
+| J13 | 1-2* | Output A enabled |
+| J14 | Not Installed | Output B disabled |
+| J14 | 1-2* | Output B enabled |
+| J17 | 1-2* | Connects the SLEEP pin to V M to wake the part |
+| J17 | 2-3 | Connects the SLEEP pin to GND to put the part in low power mode |
+| J18 | 1-2 | +3.3V supplied externally |
+| J18 | 2-3* | +3.3V supplied using on-board LDO |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX22211EVKIT# | EV Kit |
 
 # Denotes RoHS compliance.
@@ -166,35 +166,35 @@ Evaluates: MAX22211
 
 ## MAX22211 EV Kit Bill of Materials
 
-|   ITEM | REF_DES             |   QTY | MFG PART #                                                | MANUFACTURER               | VALUE          | DESCRIPTION                                                                                                                                                                  |
-|--------|---------------------|-------|-----------------------------------------------------------|----------------------------|----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1 | C1, C3              |     2 | CL05A105KO5NNN                                            | SAMSUNG                    | 1UF            | CAP; SMT (0402); 1UF; 10%; 16V; X5R; CERAMIC                                                                                                                                 |
-|      2 | C2                  |     1 | CGA3E2X7R2A223K080AA                                      | TDK                        | 0.022UF        | CAP; SMT (0603); 0.022UF; 10%; 100V; X7R; CERAMIC                                                                                                                            |
-|      3 | C4, C5              |     2 | C3216C0G2A104J160                                         | TDK                        | 0.1UF          | CAP; SMT (1206); 0.1UF; 5%; 100V; C0G; CERAMIC                                                                                                                               |
-|      4 | C6                  |     1 | EEE-FK2A470AQ                                             | PANASONIC                  | 47UF           | CAP; SMT (CASE_H13); 47UF; 20%; 100V; ALUMINUM-ELECTROLYTIC                                                                                                                  |
-|      5 | C7                  |     1 | C0805C224K1RAC; GRM21AR72A224KAC5                         | KEMET; MURATA              | 0.22UF         | CAP; SMT (0805); 0.22UF; 10%; 100V; X7R; CERAMIC                                                                                                                             |
-|      6 | C8                  |     1 | GRM21BR70J106K; C2012X7R0J106K125AB; CGA4J1X7R0J106K125AC | MURATA; TDK;TDK            | 10UF           | CAP; SMT (0805); 10UF; 10%; 6.3V; X7R; CERAMIC                                                                                                                               |
-|      7 | C9                  |     1 | C1608X7S2A104K080AB                                       | TDK                        | 0.1UF          | CAP; SMT (0603); 0.1UF; 10%; 100V; X7S; CERAMIC                                                                                                                              |
-|      8 | D1                  |     1 | SML-P11UTT86                                              | ROHM                       | SML-P11UTT86   | DIODE; LED; SMT; PIV=1.8V; IF=0.02A                                                                                                                                          |
-|      9 | J1                  |     1 | 1727010                                                   | PHOENIX CONTACT            | 1727010        | CONNECTOR; FEMALE; THROUGH HOLE; GREEN TERMINAL BLOCK; RIGHT ANGLE; 2PINS                                                                                                    |
-|     10 | J2, J3, J8-J16      |    11 | PCC02SAAN                                                 | SULLINS                    | PCC02SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC                                                                                     |
-|     11 | J4                  |     1 | PPPC101LFBN-RC                                            | SULLINS ELECTRONICS CORP.  | PPPC101LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; HEADER CONNECTOR; STRAIGHT; 10PINS                                                                                                          |
-|     12 | J5                  |     1 | 90120-0128                                                | MOLEX                      | 90120-0128     | CONNECTOR; THROUGH HOLE; C-GRID III SINGLEROW STRAIGHT PIN HEADER; STRAIGHT THROUGH; 8PINS                                                                                   |
-|     13 | J6                  |     1 | OSTVN04A150                                               | ON-SHORE TECHNOLOGY INC    | OSTVN04A150    | CONNECTOR; TERMINAL BLOCK; FEMALE; THROUGH HOLE; STRAIGHT; 4PINS                                                                                                             |
-|     14 | J7                  |     1 | PBC04SAAN                                                 | SULLINS ELECTRONICS CORP.  | PBC04SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS; -65 DEGC TO +125 DEGC                                                                                             |
-|     15 | J17, J18            |     2 | PBC03SAAN                                                 | SULLINS                    | PBC03SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC                                                                                             |
-|     16 | R1                  |     1 | CRCW04021K40FK; RC0402FR-071K4L                           | VISHAY DALE; YAGEO PHICOMP | 1.4K           | RES; SMT (0402); 1.4K; 1%; +/-100PPM/DEGC; 0.0630W                                                                                                                           |
-|     17 | R3-R6               |     4 | ERA-2AEB203                                               | PANASONIC                  | 20K            | RES; SMT (0402); 20K; 0.10%; +/-25PPM/DEGC; 0.0630W                                                                                                                          |
-|     18 | R7, R8              |     2 | CRCW04023K00FK                                            | VISHAY DALE                | 3K             | RES; SMT (0402); 3K; 1%; +/-100PPM/DEGC; 0.0630W                                                                                                                             |
-|     19 | R10, R11            |     2 | RC0402FR-071KL; MCR01MZPF1001                             | YAGEO; ROHM SEMICONDUCTOR  | 1K             | RES; SMT (0402); 1K; 1%; +/-100PPM/DEGC; 0.0630W                                                                                                                             |
-|     20 | SPACER1-SPACER4     |     4 | 9032                                                      | KEYSTONE                   | 9032           | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                                                                                    |
-|     21 | TP1, TP3            |     2 | 5010                                                      | KEYSTONE                   | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                                                                        |
-|     22 | TP2, TP4, TP11      |     3 | 5011                                                      | KEYSTONE                   | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                      |
-|     23 | TP5-TP10, TP12-TP16 |    11 | 5014                                                      | KEYSTONE                   | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                     |
-|     24 | U1                  |     1 | MAX22211_TQFN                                             | MAXIM                      | MAX22211_TQFN  | EVKIT PART - IC; MAX22211; 36V; 3.8A TWO H-BRIDGE FOR DUAL BRUSHED OR SINGLE STEPPER MOTOR DRIVE; PACKAGE OUTLINE DRAWING: 21-0140; PACKAGE LAND PATTERN: 90-0013; TQFN32-EP |
-|     25 | U2                  |     1 | MAX6765TTSD2+                                             | MAXIM                      | MAX6765TTSD2+  | IC; VREG; AUTOMOTIVE MICROPOWER LINEAR REGULATOR WITH SUPERVISOR; TDFN6-EP                                                                                                   |
-|     26 | PCB                 |     1 | MAX22211                                                  | MAXIM                      | PCB            | PCB:MAX22211                                                                                                                                                                 |
-|     27 | R12, R13            |     0 | N/A                                                       | N/A                        | OPEN           | RESISTOR; 0603; OPEN; FORMFACTOR                                                                                                                                             |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 | C1, C3 | 2 | CL05A105KO5NNN | SAMSUNG | 1UF | CAP; SMT (0402); 1UF; 10%; 16V; X5R; CERAMIC |
+| 2 | C2 | 1 | CGA3E2X7R2A223K080AA | TDK | 0.022UF | CAP; SMT (0603); 0.022UF; 10%; 100V; X7R; CERAMIC |
+| 3 | C4, C5 | 2 | C3216C0G2A104J160 | TDK | 0.1UF | CAP; SMT (1206); 0.1UF; 5%; 100V; C0G; CERAMIC |
+| 4 | C6 | 1 | EEE-FK2A470AQ | PANASONIC | 47UF | CAP; SMT (CASE_H13); 47UF; 20%; 100V; ALUMINUM-ELECTROLYTIC |
+| 5 | C7 | 1 | C0805C224K1RAC; GRM21AR72A224KAC5 | KEMET; MURATA | 0.22UF | CAP; SMT (0805); 0.22UF; 10%; 100V; X7R; CERAMIC |
+| 6 | C8 | 1 | GRM21BR70J106K; C2012X7R0J106K125AB; CGA4J1X7R0J106K125AC | MURATA; TDK;TDK | 10UF | CAP; SMT (0805); 10UF; 10%; 6.3V; X7R; CERAMIC |
+| 7 | C9 | 1 | C1608X7S2A104K080AB | TDK | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 100V; X7S; CERAMIC |
+| 8 | D1 | 1 | SML-P11UTT86 | ROHM | SML-P11UTT86 | DIODE; LED; SMT; PIV=1.8V; IF=0.02A |
+| 9 | J1 | 1 | 1727010 | PHOENIX CONTACT | 1727010 | CONNECTOR; FEMALE; THROUGH HOLE; GREEN TERMINAL BLOCK; RIGHT ANGLE; 2PINS |
+| 10 | J2, J3, J8-J16 | 11 | PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC |
+| 11 | J4 | 1 | PPPC101LFBN-RC | SULLINS ELECTRONICS CORP. | PPPC101LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; HEADER CONNECTOR; STRAIGHT; 10PINS |
+| 12 | J5 | 1 | 90120-0128 | MOLEX | 90120-0128 | CONNECTOR; THROUGH HOLE; C-GRID III SINGLEROW STRAIGHT PIN HEADER; STRAIGHT THROUGH; 8PINS |
+| 13 | J6 | 1 | OSTVN04A150 | ON-SHORE TECHNOLOGY INC | OSTVN04A150 | CONNECTOR; TERMINAL BLOCK; FEMALE; THROUGH HOLE; STRAIGHT; 4PINS |
+| 14 | J7 | 1 | PBC04SAAN | SULLINS ELECTRONICS CORP. | PBC04SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS; -65 DEGC TO +125 DEGC |
+| 15 | J17, J18 | 2 | PBC03SAAN | SULLINS | PBC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC |
+| 16 | R1 | 1 | CRCW04021K40FK; RC0402FR-071K4L | VISHAY DALE; YAGEO PHICOMP | 1.4K | RES; SMT (0402); 1.4K; 1%; +/-100PPM/DEGC; 0.0630W |
+| 17 | R3-R6 | 4 | ERA-2AEB203 | PANASONIC | 20K | RES; SMT (0402); 20K; 0.10%; +/-25PPM/DEGC; 0.0630W |
+| 18 | R7, R8 | 2 | CRCW04023K00FK | VISHAY DALE | 3K | RES; SMT (0402); 3K; 1%; +/-100PPM/DEGC; 0.0630W |
+| 19 | R10, R11 | 2 | RC0402FR-071KL; MCR01MZPF1001 | YAGEO; ROHM SEMICONDUCTOR | 1K | RES; SMT (0402); 1K; 1%; +/-100PPM/DEGC; 0.0630W |
+| 20 | SPACER1-SPACER4 | 4 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| 21 | TP1, TP3 | 2 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| 22 | TP2, TP4, TP11 | 3 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 23 | TP5-TP10, TP12-TP16 | 11 | 5014 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 24 | U1 | 1 | MAX22211_TQFN | MAXIM | MAX22211_TQFN | EVKIT PART - IC; MAX22211; 36V; 3.8A TWO H-BRIDGE FOR DUAL BRUSHED OR SINGLE STEPPER MOTOR DRIVE; PACKAGE OUTLINE DRAWING: 21-0140; PACKAGE LAND PATTERN: 90-0013; TQFN32-EP |
+| 25 | U2 | 1 | MAX6765TTSD2+ | MAXIM | MAX6765TTSD2+ | IC; VREG; AUTOMOTIVE MICROPOWER LINEAR REGULATOR WITH SUPERVISOR; TDFN6-EP |
+| 26 | PCB | 1 | MAX22211 | MAXIM | PCB | PCB:MAX22211 |
+| 27 | R12, R13 | 0 | N/A | N/A | OPEN | RESISTOR; 0603; OPEN; FORMFACTOR |
 
 60
 
@@ -244,9 +244,9 @@ MAX22211 EV Kit -Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/23            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/23 | Initial release | - |
 
 <!-- image -->
 

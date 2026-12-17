@@ -44,79 +44,79 @@ Output Undervoltage Protection Input Overcurrent Protection Input Switch Disconn
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE       |
-|--------------|--------------|------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1997EVKIT | 0°C to +70°C | 32 QFN 5mm × 5mm |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ## MAX1997 Evaluation Kit
 
-| DESIGNATION                            |   QTY | DESCRIPTION                                                                    |
-|----------------------------------------|-------|--------------------------------------------------------------------------------|
-| C1, C2, C3                             |     3 | 4.7µF ±20%, 16V X5R ceramic capacitors (1210) TDK C3225X5R1C475M-1.15          |
-| C4, C15                                |     0 | Not installed, capacitor (1206)                                                |
-| C5, C14                                |     2 | 10µF ±20%, 6.3V X5R ceramic capacitors (1206) TDK C3216X5R0J106M-0.85          |
-| C6, C35, C39                           |     3 | 1000pF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H102K              |
-| C7, C18                                |     2 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H103K              |
-| C8, C11                                |     2 | 0.47µF ±10%, 16V X7R ceramic capacitors (0805) TDK C2012X7R1C474K-0.60         |
-| C9                                     |     1 | 100µF ±20%, 16V aluminum electrolytic capacitor (6.3mm × 5mm) Sanyo 16MV100UAX |
-| C10, C16, C34, C36, C37, C44, C45, C46 |     0 | Not installed, capacitor (0603)                                                |
-| C12, C20-C27, C30, C31, C41, C42       |    13 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K               |
-| C13                                    |     1 | 0.22µF ±10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A224K               |
-| C17                                    |     1 | 2.2µF ±10%, 16V X5R ceramic capacitor (0805) TDK C2012X5R1C225KT-0.95          |
-| C19, C43                               |     2 | 1µF ±10%, 10V X7R ceramic capacitors (0805) TDK C2012X7R1A105K-1.15            |
-| C28, C29                               |     2 | 0.1µF ±10%, 50V X7R ceramic capacitors (1206) TDK C3216X7R1H104K-0.85          |
-| C32                                    |     1 | 0.47µF ±10%, 25V X5R ceramic capacitor (1206) TDK C3216X5R1E474KT-0.90         |
-| C33                                    |     1 | 1µF ±10%, 25V X7R ceramic capacitor (1206) TDK C3216X7R1E105K-1.15             |
-| C38                                    |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0805) TDK C2012X7R1C104K-0.85           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 4.7µF ±20%, 16V X5R ceramic capacitors (1210) TDK C3225X5R1C475M-1.15 |
+| C4, C15 | 0 | Not installed, capacitor (1206) |
+| C5, C14 | 2 | 10µF ±20%, 6.3V X5R ceramic capacitors (1206) TDK C3216X5R0J106M-0.85 |
+| C6, C35, C39 | 3 | 1000pF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H102K |
+| C7, C18 | 2 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H103K |
+| C8, C11 | 2 | 0.47µF ±10%, 16V X7R ceramic capacitors (0805) TDK C2012X7R1C474K-0.60 |
+| C9 | 1 | 100µF ±20%, 16V aluminum electrolytic capacitor (6.3mm × 5mm) Sanyo 16MV100UAX |
+| C10, C16, C34, C36, C37, C44, C45, C46 | 0 | Not installed, capacitor (0603) |
+| C12, C20-C27, C30, C31, C41, C42 | 13 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K |
+| C13 | 1 | 0.22µF ±10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A224K |
+| C17 | 1 | 2.2µF ±10%, 16V X5R ceramic capacitor (0805) TDK C2012X5R1C225KT-0.95 |
+| C19, C43 | 2 | 1µF ±10%, 10V X7R ceramic capacitors (0805) TDK C2012X7R1A105K-1.15 |
+| C28, C29 | 2 | 0.1µF ±10%, 50V X7R ceramic capacitors (1206) TDK C3216X7R1H104K-0.85 |
+| C32 | 1 | 0.47µF ±10%, 25V X5R ceramic capacitor (1206) TDK C3216X5R1E474KT-0.90 |
+| C33 | 1 | 1µF ±10%, 25V X7R ceramic capacitor (1206) TDK C3216X7R1E105K-1.15 |
+| C38 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0805) TDK C2012X7R1C104K-0.85 |
 
 ## Component List
 
-| DESIGNATION                          |   QTY | DESCRIPTION                                                      |
-|--------------------------------------|-------|------------------------------------------------------------------|
-| C40                                  |     1 | 100pF ±10%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H101K  |
-| D1                                   |     1 | 1.0A, 30V Schottky diode (S-flat) Toshiba CRS02                  |
-| D2, D9                               |     2 | 200mA, 75V diodes (SOT23) Fairchild MMBD4148 (top mark 5H)       |
-| D3-D8                                |     6 | 200mA, 25V dual Schottky diodes (SOT23) Fairchild BAT54S         |
-| JU1, JU2                             |     2 | 2-pin headers                                                    |
-| JU3, JU4, JU8, JU11, JU14            |     5 | 3-pin headers                                                    |
-| JU5, JU6, JU7, JU9, JU10, JU12, JU13 |     7 | 4-pin headers                                                    |
-| L1                                   |     1 | 3µH, 1.9A inductor Sumida CLS5D11HP-3R0NC                        |
-| N1                                   |     1 | 1.9A, 30V N-channel MOSFET (3-pin SuperSOT) Fairchild FDN357N    |
-| P1                                   |     1 | 2.4A, -20V P-channel MOSFET (3-pin SuperSOT) Fairchild FDN304P   |
-| P2                                   |     0 | Not installed, MOSFET (µ8)                                       |
-| Q1                                   |     1 | 3A, 25V PNP bipolar transistor (3-pin SuperSOT) Fairchild FSB749 |
-| Q2, Q4                               |     2 | 200mA, 40V PNP bipolar transistors (SOT23) Fairchild MMBT3906    |
-| Q3                                   |     1 | 200mA, 40V NPN bipolar transistor (SOT23) Fairchild MMBT3904     |
-| R1, R9, R10, R13, R14, R15           |     6 | 1M Ω ±5% resistors (0805)                                        |
-| R2                                   |     1 | 7.68k Ω ±1% resistor (0805)                                      |
-| R3, R32-R37                          |     0 | Not installed, resistor (0805)                                   |
-| R4                                   |     1 | 51.1k Ω ±1% resistor (0805)                                      |
-| R5                                   |     1 | 1.21k Ω ±1% resistor (0805)                                      |
-| R6, R27, R38, R39                    |     4 | 150k Ω ±1% resistors (0805)                                      |
-| R7                                   |     1 | 10 Ω ±1% resistor (0805)                                         |
-| R8                                   |     1 | 100k Ω ±1% resistor (0805)                                       |
-| R11                                  |     1 | 523 Ω ±1% resistor (0805)                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C40 | 1 | 100pF ±10%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H101K |
+| D1 | 1 | 1.0A, 30V Schottky diode (S-flat) Toshiba CRS02 |
+| D2, D9 | 2 | 200mA, 75V diodes (SOT23) Fairchild MMBD4148 (top mark 5H) |
+| D3-D8 | 6 | 200mA, 25V dual Schottky diodes (SOT23) Fairchild BAT54S |
+| JU1, JU2 | 2 | 2-pin headers |
+| JU3, JU4, JU8, JU11, JU14 | 5 | 3-pin headers |
+| JU5, JU6, JU7, JU9, JU10, JU12, JU13 | 7 | 4-pin headers |
+| L1 | 1 | 3µH, 1.9A inductor Sumida CLS5D11HP-3R0NC |
+| N1 | 1 | 1.9A, 30V N-channel MOSFET (3-pin SuperSOT) Fairchild FDN357N |
+| P1 | 1 | 2.4A, -20V P-channel MOSFET (3-pin SuperSOT) Fairchild FDN304P |
+| P2 | 0 | Not installed, MOSFET (µ8) |
+| Q1 | 1 | 3A, 25V PNP bipolar transistor (3-pin SuperSOT) Fairchild FSB749 |
+| Q2, Q4 | 2 | 200mA, 40V PNP bipolar transistors (SOT23) Fairchild MMBT3906 |
+| Q3 | 1 | 200mA, 40V NPN bipolar transistor (SOT23) Fairchild MMBT3904 |
+| R1, R9, R10, R13, R14, R15 | 6 | 1M Ω ±5% resistors (0805) |
+| R2 | 1 | 7.68k Ω ±1% resistor (0805) |
+| R3, R32-R37 | 0 | Not installed, resistor (0805) |
+| R4 | 1 | 51.1k Ω ±1% resistor (0805) |
+| R5 | 1 | 1.21k Ω ±1% resistor (0805) |
+| R6, R27, R38, R39 | 4 | 150k Ω ±1% resistors (0805) |
+| R7 | 1 | 10 Ω ±1% resistor (0805) |
+| R8 | 1 | 100k Ω ±1% resistor (0805) |
+| R11 | 1 | 523 Ω ±1% resistor (0805) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ## Component List (continued)
 
-| DESIGNATION        |   QTY | DESCRIPTION                  |
-|--------------------|-------|------------------------------|
-| R12, R16           |     2 | 12.4k Ω ±1% resistors (0805) |
-| R17, R19, R23      |     3 | 39.2k Ω ±1% resistors (0805) |
-| R18                |     1 | 2.2k Ω ±5% resistor (0805)   |
-| R20                |     1 | 118k Ω ±1% resistor (0805)   |
-| R21, R22, R24, R30 |     4 | 20k Ω ±1% resistors (0805)   |
-| R25, R26           |     2 | 6.8k Ω ±5% resistors (0805)  |
-| R28                |     1 | 301k Ω ±1% resistor (0805)   |
-| R29                |     1 | 24.3k Ω ±1% resistor (0805)  |
-| R31                |     1 | 43.2k Ω ±1% resistor (0805)  |
-| U1                 |     1 | MAX1997ETJ (32-pin QFN)      |
-| None               |    14 | Shunts (JU1-JU14)            |
-| None               |     1 | MAX1997 PC board             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R12, R16 | 2 | 12.4k Ω ±1% resistors (0805) |
+| R17, R19, R23 | 3 | 39.2k Ω ±1% resistors (0805) |
+| R18 | 1 | 2.2k Ω ±5% resistor (0805) |
+| R20 | 1 | 118k Ω ±1% resistor (0805) |
+| R21, R22, R24, R30 | 4 | 20k Ω ±1% resistors (0805) |
+| R25, R26 | 2 | 6.8k Ω ±5% resistors (0805) |
+| R28 | 1 | 301k Ω ±1% resistor (0805) |
+| R29 | 1 | 24.3k Ω ±1% resistor (0805) |
+| R31 | 1 | 43.2k Ω ±1% resistor (0805) |
+| U1 | 1 | MAX1997ETJ (32-pin QFN) |
+| None | 14 | Shunts (JU1-JU14) |
+| None | 1 | MAX1997 PC board |
 
 ## Quick Start
 
@@ -155,13 +155,13 @@ As configured, the step-up switching-regulator (VBST) generates a +9V output and
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| Fairchild  | 888-522-5372 | -            | www.fairchildsemi.com |
-| Sanyo      | 619-661-6322 | 619-661-1055 | www.sanyovideo.com    |
-| Sumida     | 847-545-6700 | 847-545-6720 | www.sumida.com        |
-| TDK        | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Toshiba    | 949-455-2000 | 949-859-3963 | www.toshiba.com/taec  |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Fairchild | 888-522-5372 | - | www.fairchildsemi.com |
+| Sanyo | 619-661-6322 | 619-661-1055 | www.sanyovideo.com |
+| Sumida | 847-545-6700 | 847-545-6720 | www.sumida.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Toshiba | 949-455-2000 | 949-859-3963 | www.toshiba.com/taec |
 
 Note:
 
@@ -185,11 +185,11 @@ The logic voltage supply (VLOG) is set to +2.5V using a linear-regulator control
 
 Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | SHDN PIN                                                  | MAX1997 EV KIT OUTPUT                     |
-|------------------|-----------------------------------------------------------|-------------------------------------------|
-| Installed        | Connected to GND                                          | Disabled                                  |
-| None (default)   | Connected to IN through R9                                | Enabled                                   |
-| None             | External controller connected to SHDN pad drives SHDN pin | Logic high = enabled Logic low = disabled |
+| SHUNT LOCATION | SHDN PIN | MAX1997 EV KIT OUTPUT |
+| - | - | - |
+| Installed | Connected to GND | Disabled |
+| None (default) | Connected to IN through R9 | Enabled |
+| None | External controller connected to SHDN pad drives SHDN pin | Logic high = enabled Logic low = disabled |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -215,19 +215,19 @@ The MAX1997 features a logic control input (ONDC) that can enable/disable the st
 
 Table 2. Jumper JU2 Functions
 
-| SHUNT LOCATION   | ONDC PIN                                                  | MAX1997 EV KIT OUTPUT                                                          |
-|------------------|-----------------------------------------------------------|--------------------------------------------------------------------------------|
-| Installed        | Connected to GND                                          | Disable the step-up regulator, OUTB regulator, and the sequencing timing block |
-| None (default)   | Connected to IN through R10                               | Enable the step-up regulator, OUTB regulator, and the sequencing timing block  |
-| None             | External controller connected to ONDC pad drives ONDC pin | Logic high = enabled, logic low = disabled                                     |
+| SHUNT LOCATION | ONDC PIN | MAX1997 EV KIT OUTPUT |
+| - | - | - |
+| Installed | Connected to GND | Disable the step-up regulator, OUTB regulator, and the sequencing timing block |
+| None (default) | Connected to IN through R10 | Enable the step-up regulator, OUTB regulator, and the sequencing timing block |
+| None | External controller connected to ONDC pad drives ONDC pin | Logic high = enabled, logic low = disabled |
 
 Table 3. Jumper JU3 Functions
 
-| SHUNT LOCATION   | PFLT PIN         |   MAX1997 EV KIT FAULT-DELAY PERIOD (ms) |
-|------------------|------------------|------------------------------------------|
-| 1-2              | Connected to IN  |                                       87 |
-| 2-3              | Connected to GND |                                       22 |
-| None (default)   | Unconnected      |                                       44 |
+| SHUNT LOCATION | PFLT PIN | MAX1997 EV KIT FAULT-DELAY PERIOD (ms) |
+| - | - | - |
+| 1-2 | Connected to IN | 87 |
+| 2-3 | Connected to GND | 22 |
+| None (default) | Unconnected | 44 |
 
 Caution: Do not connect an external controller to the ONDC pad while a shunt is on JU2 since the external controller can be damaged.
 
@@ -241,31 +241,31 @@ The MAX1997 features an option to choose the switching frequency. JU4 selects th
 
 Table 5. Jumper JU5 Functions
 
-| SHUNT LOCATION   | ONN PIN                     | OPERATING MODE                                                   |
-|------------------|-----------------------------|------------------------------------------------------------------|
-| 1-2              | Connected to VREF           | Gate-off linear-regulator controller power-up at V CT > VREF     |
-| 1-3              | Connected to 2/3 VREF       | Gate-off linear-regulator controller power-up at V CT > 2/3 VREF |
-| 1-4 (default)    | Connected to 1/3 VREF       | Gate-off linear-regulator controller power-up at V CT > 1/3 VREF |
-| None             | Connected to IN through R15 | Gate-off linear-regulator controller disabled                    |
+| SHUNT LOCATION | ONN PIN | OPERATING MODE |
+| - | - | - |
+| 1-2 | Connected to VREF | Gate-off linear-regulator controller power-up at V CT > VREF |
+| 1-3 | Connected to 2/3 VREF | Gate-off linear-regulator controller power-up at V CT > 2/3 VREF |
+| 1-4 (default) | Connected to 1/3 VREF | Gate-off linear-regulator controller power-up at V CT > 1/3 VREF |
+| None | Connected to IN through R15 | Gate-off linear-regulator controller disabled |
 
 ## Table 6. Jumper JU6 Functions
 
-| SHUNT LOCATION   | ONP PIN                     | OPERATING MODE                                                  |
-|------------------|-----------------------------|-----------------------------------------------------------------|
-| 1-2 (default)    | Connected to VREF           | Gate-on linear-regulator controller power-up at V CT > VREF     |
-| 1-3              | Connected to 2/3 VREF       | Gate-on linear-regulator controller power-up at V CT > 2/3 VREF |
-| 1-4              | Connected to 1/3 VREF       | Gate-on linear-regulator controller power-up at V CT > 1/3 VREF |
-| None             | Connected to IN through R14 | Gate-on linear-regulator controller disabled                    |
+| SHUNT LOCATION | ONP PIN | OPERATING MODE |
+| - | - | - |
+| 1-2 (default) | Connected to VREF | Gate-on linear-regulator controller power-up at V CT > VREF |
+| 1-3 | Connected to 2/3 VREF | Gate-on linear-regulator controller power-up at V CT > 2/3 VREF |
+| 1-4 | Connected to 1/3 VREF | Gate-on linear-regulator controller power-up at V CT > 1/3 VREF |
+| None | Connected to IN through R14 | Gate-on linear-regulator controller disabled |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ## Table 4. Jumper JU4 Functions
 
-| SHUNT LOCATION   | FREQ PIN         | MAX1997 EV KIT FREQUENCY   |
-|------------------|------------------|----------------------------|
-| 1-2 (default)    | Connected to IN  | 1.5MHz                     |
-| 2-3              | Connected to GND | 375kHz                     |
-| None             | Unconnected      | 750kHz                     |
+| SHUNT LOCATION | FREQ PIN | MAX1997 EV KIT FREQUENCY |
+| - | - | - |
+| 1-2 (default) | Connected to IN | 1.5MHz |
+| 2-3 | Connected to GND | 375kHz |
+| None | Unconnected | 750kHz |
 
 larger inductor value (refer to the Inductor Selection section in the MAX1997 data sheet).
 
@@ -279,37 +279,37 @@ The MAX1997 EV kit features an option to reconfigure the power-up sequence for t
 
 ## Table 7. Jumper JU7 Functions
 
-| SHUNT LOCATION   | ON2 PIN                     | OPERATING MODE                                                                        |
-|------------------|-----------------------------|---------------------------------------------------------------------------------------|
-| 1-2              | Connected to VREF           | Gamma linear-regulator controller power-up and VSRC switch enabled at V CT > VREF     |
-| 1-3 (Default)    | Connected to 2/3 VREF       | Gamma linear-regulator controller power-up and VSRC switch enabled at V CT > 2/3 VREF |
-| 1-4              | Connected to 1/3 VREF       | Gamma linear-regulator controller power-up and VSRC switch enabled at V CT > 1/3 VREF |
-| None             | Connected to IN through R13 | Gamma linear-regulator controller and VSRC switch disabled                            |
+| SHUNT LOCATION | ON2 PIN | OPERATING MODE |
+| - | - | - |
+| 1-2 | Connected to VREF | Gamma linear-regulator controller power-up and VSRC switch enabled at V CT > VREF |
+| 1-3 (Default) | Connected to 2/3 VREF | Gamma linear-regulator controller power-up and VSRC switch enabled at V CT > 2/3 VREF |
+| 1-4 | Connected to 1/3 VREF | Gamma linear-regulator controller power-up and VSRC switch enabled at V CT > 1/3 VREF |
+| None | Connected to IN through R13 | Gamma linear-regulator controller and VSRC switch disabled |
 
 ## Table 8. Jumper JU8 Functions
 
-| SHUNT LOCATION   | FIRST STAGE POSITIVE CHARGE PUMP   | OPERATING MODE                                              |
-|------------------|------------------------------------|-------------------------------------------------------------|
-| 1-2              | Connected to VBST                  | First stage of a three-stage charge pump connected to VBST  |
-| 2-3              | Connected to INPUT                 | First stage of a three-stage charge pump connected to INPUT |
-| None (default)   | Not used                           | Not used for one-stage or two-stage charge pumps            |
+| SHUNT LOCATION | FIRST STAGE POSITIVE CHARGE PUMP | OPERATING MODE |
+| - | - | - |
+| 1-2 | Connected to VBST | First stage of a three-stage charge pump connected to VBST |
+| 2-3 | Connected to INPUT | First stage of a three-stage charge pump connected to INPUT |
+| None (default) | Not used | Not used for one-stage or two-stage charge pumps |
 
 ## Table 9. Jumper JU9 Functions
 
-| SHUNT LOCATION   | SECOND STAGE POSITIVE CHARGE PUMP              | OPERATING MODE                                            |
-|------------------|------------------------------------------------|-----------------------------------------------------------|
-| 1-2 (default)    | Connected to VBST                              | First stage of a two-stage charge pump connected to VBST  |
-| 1-3              | Connected to previous stage charge-pump output | Second stage of a three-stage charge pump                 |
-| 1-4              | Connected to INPUT                             | First stage of a two-stage charge pump connected to INPUT |
-| None             | Not used                                       | Not used for one-stage charge pumps                       |
+| SHUNT LOCATION | SECOND STAGE POSITIVE CHARGE PUMP | OPERATING MODE |
+| - | - | - |
+| 1-2 (default) | Connected to VBST | First stage of a two-stage charge pump connected to VBST |
+| 1-3 | Connected to previous stage charge-pump output | Second stage of a three-stage charge pump |
+| 1-4 | Connected to INPUT | First stage of a two-stage charge pump connected to INPUT |
+| None | Not used | Not used for one-stage charge pumps |
 
 ## Table 10. Jumper JU10 Functions
 
-| SHUNT LOCATION   | THIRD STAGE POSITIVE CHARGE PUMP               | OPERATING MODE                                       |
-|------------------|------------------------------------------------|------------------------------------------------------|
-| 1-2              | Connected to VBST                              | One-stage charge pump connected to VBST              |
-| 1-3 (default)    | Connected to previous stage charge-pump output | Last stage of a two-stage or three-stage charge pump |
-| 1-4              | Connected to INPUT                             | One-stage charge pump connected to INPUT             |
+| SHUNT LOCATION | THIRD STAGE POSITIVE CHARGE PUMP | OPERATING MODE |
+| - | - | - |
+| 1-2 | Connected to VBST | One-stage charge pump connected to VBST |
+| 1-3 (default) | Connected to previous stage charge-pump output | Last stage of a two-stage or three-stage charge pump |
+| 1-4 | Connected to INPUT | One-stage charge pump connected to INPUT |
 
 the  end of the step-up switching regulator's soft-start. Tables 5, 6, and 7 list the jumper options.
 
@@ -327,28 +327,28 @@ The negative charge pump of the MAX1997 EV kit features an option to cascade up 
 
 ## Table 11. Jumper JU11 Functions
 
-| SHUNT LOCATION   | FIRST STAGE NEGATIVE CHARGE PUMP   | OPERATING MODE                                             |
-|------------------|------------------------------------|------------------------------------------------------------|
-| 1-2              | Connected to INPUT                 | First stage of a three-stage chargepump connected to INPUT |
-| 2-3              | Connected to PGND                  | First stage of a three-stage chargepump connected toPGND   |
-| None (default)   | Not used                           | Not used for one-stage or two-stage charge pump            |
+| SHUNT LOCATION | FIRST STAGE NEGATIVE CHARGE PUMP | OPERATING MODE |
+| - | - | - |
+| 1-2 | Connected to INPUT | First stage of a three-stage chargepump connected to INPUT |
+| 2-3 | Connected to PGND | First stage of a three-stage chargepump connected toPGND |
+| None (default) | Not used | Not used for one-stage or two-stage charge pump |
 
 ## Table 12. Jumper JU12 Functions
 
-| SHUNT LOCATION   | SECOND STAGE NEGATIVE CHARGE PUMP              | OPERATING MODE                                            |
-|------------------|------------------------------------------------|-----------------------------------------------------------|
-| 1-2              | Connected to INPUT                             | First stage of a two-stage charge pump connected to INPUT |
-| 1-3              | Connected to previous stage charge-pump output | Second stage of a three-stage charge pump                 |
-| 1-4              | Connected to PGND                              | First stage of a two-stage charge pump connected to PGND  |
-| None (default)   | Not used                                       | Not used for one-stage charge pump                        |
+| SHUNT LOCATION | SECOND STAGE NEGATIVE CHARGE PUMP | OPERATING MODE |
+| - | - | - |
+| 1-2 | Connected to INPUT | First stage of a two-stage charge pump connected to INPUT |
+| 1-3 | Connected to previous stage charge-pump output | Second stage of a three-stage charge pump |
+| 1-4 | Connected to PGND | First stage of a two-stage charge pump connected to PGND |
+| None (default) | Not used | Not used for one-stage charge pump |
 
 ## Table 13. Jumper JU13 Functions
 
-| SHUNT LOCATION   | THIRD STAGE NEGATIVE CHARGE PUMP               | OPERATING MODE                                       |
-|------------------|------------------------------------------------|------------------------------------------------------|
-| 1-2              | Connected to INPUT                             | One-stage charge pump connected to INPUT             |
-| 1-3              | Connected to previous stage charge-pump output | Last stage of a two-stage or three-stage charge pump |
-| 1-4 (default)    | Connected to PGND                              | One-stage charge pump connected to PGND              |
+| SHUNT LOCATION | THIRD STAGE NEGATIVE CHARGE PUMP | OPERATING MODE |
+| - | - | - |
+| 1-2 | Connected to INPUT | One-stage charge pump connected to INPUT |
+| 1-3 | Connected to previous stage charge-pump output | Last stage of a two-stage or three-stage charge pump |
+| 1-4 (default) | Connected to PGND | One-stage charge pump connected to PGND |
 
 options. The default configuration of the negative charge pump of the MAX1997 EV kit is a one-stage charge pump powered from PGND as indicated in Table 13. Refer to the Charge Pumps section of the MAX1997 data sheet for information on selecting a charge-pump configuration.
 
@@ -358,11 +358,11 @@ The MAX1997 EV kit features an option to choose the power source of the logic su
 
 Table 14. Jumper JU14 Functions
 
-| SHUNT LOCATION   | VLOG POWER SOURCE   |
-|------------------|---------------------|
-| 1-2              | Connected to PIN    |
-| 2-3 (default)    | Connected to INPUT  |
-| None*            | Unconnected         |
+| SHUNT LOCATION | VLOG POWER SOURCE |
+| - | - |
+| 1-2 | Connected to PIN |
+| 2-3 (default) | Connected to INPUT |
+| None* | Unconnected |
 
 <!-- image -->
 

@@ -9,12 +9,12 @@ The MAX8739 EV kit demonstrates low quiescent current and high efficiency (85%) 
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                                |
-|----------------|-------|--------------------------------------------------------------------------------------------|
-| C1             |     1 | 0.22µF ±10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C224K Taiyo Yuden EMK107BJ224KA |
-| C2, C7, C8, C9 |     0 | Not installed, capacitors (0603)                                                           |
-| C3             |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (1206) TDK C3216X5R0J106M-0.95                       |
-| C4, C5         |     2 | 4.7µF ±20%, 10V X5R ceramic capacitors (1206) TDK C3216X5R1A475M-0.9                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.22µF ±10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C224K Taiyo Yuden EMK107BJ224KA |
+| C2, C7, C8, C9 | 0 | Not installed, capacitors (0603) |
+| C3 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (1206) TDK C3216X5R0J106M-0.95 |
+| C4, C5 | 2 | 4.7µF ±20%, 10V X5R ceramic capacitors (1206) TDK C3216X5R1A475M-0.9 |
 
 Component List continued on next page.
 
@@ -40,8 +40,8 @@ Component List continued on next page.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE                  |
-|--------------|--------------|-----------------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8739EVKIT | 0°C to +70°C | 20 TQFN (5mm x 5mm x 0.8mm) |
 
 ## Quick Start
@@ -64,43 +64,43 @@ Maxim Integrated Products
 
 ## MAX8739 Evaluation Kit
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                                                |
-|-------------------|-------|--------------------------------------------------------------------------------------------|
-| C6                |     1 | 220pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H221K or equivalent              |
-| C10               |     1 | 0.033µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E333K or equivalent            |
-| C11-C16, C18, C19 |     8 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K Taiyo Yuden UMK107BJ104KA |
-| C17               |     1 | 100µF ±20%, 16V aluminum electrolytic capacitor (6.3mm x 5mm) Sanyo 16MV100UAX             |
-| C20               |     1 | 1µF ±10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1A105K Taiyo Yuden LMK107BJ105KA    |
-| D1                |     1 | 1A, 30V Schottky diode (S-flat) Toshiba CRS02 (Top mark: S2)                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C6 | 1 | 220pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H221K or equivalent |
+| C10 | 1 | 0.033µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E333K or equivalent |
+| C11-C16, C18, C19 | 8 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K Taiyo Yuden UMK107BJ104KA |
+| C17 | 1 | 100µF ±20%, 16V aluminum electrolytic capacitor (6.3mm x 5mm) Sanyo 16MV100UAX |
+| C20 | 1 | 1µF ±10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1A105K Taiyo Yuden LMK107BJ105KA |
+| D1 | 1 | 1A, 30V Schottky diode (S-flat) Toshiba CRS02 (Top mark: S2) |
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                         |
-|---------------|-------|-----------------------------------------------------------------------------------------------------|
-| D2, D3, D4    |     3 | 200mA, 100V dual diodes (SOT23) Fairchild MMBD4148SE (Top mark: D4) Central CMPD7000 (top mark C5C) |
-| JU1           |     0 | Not installed, 2-pin header                                                                         |
-| JU2           |     1 | 2-pin header                                                                                        |
-| L1            |     1 | 3.0µH, 1.55A power inductor Sumida CLS5D11HPNP-3R0                                                  |
-| R1            |     1 | 169k Ω ±1% resistor (0805)                                                                          |
-| R2            |     1 | 30.9k Ω ±1% resistor (0805)                                                                         |
-| R3-R6         |     4 | 100k Ω ±1% resistors (0805)                                                                         |
-| R7, R8, R9    |     3 | 100k Ω ±5% resistors (0805)                                                                         |
-| R10, R11      |     0 | Not installed, resistors (0805)                                                                     |
-| R12-R15       |     0 | Not installed, shorted by PC trace (0805)                                                           |
-| R16           |     1 | 10 Ω ±5% resistor (0603)                                                                            |
-| U1            |     1 | MAX8739ETP+ (20-pin TQFN, 5mm x 5mm)                                                                |
-| -             |     1 | Shunt                                                                                               |
-| -             |     1 | MAX8739 EV kit PC board                                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D2, D3, D4 | 3 | 200mA, 100V dual diodes (SOT23) Fairchild MMBD4148SE (Top mark: D4) Central CMPD7000 (top mark C5C) |
+| JU1 | 0 | Not installed, 2-pin header |
+| JU2 | 1 | 2-pin header |
+| L1 | 1 | 3.0µH, 1.55A power inductor Sumida CLS5D11HPNP-3R0 |
+| R1 | 1 | 169k Ω ±1% resistor (0805) |
+| R2 | 1 | 30.9k Ω ±1% resistor (0805) |
+| R3-R6 | 4 | 100k Ω ±1% resistors (0805) |
+| R7, R8, R9 | 3 | 100k Ω ±5% resistors (0805) |
+| R10, R11 | 0 | Not installed, resistors (0805) |
+| R12-R15 | 0 | Not installed, shorted by PC trace (0805) |
+| R16 | 1 | 10 Ω ±5% resistor (0603) |
+| U1 | 1 | MAX8739ETP+ (20-pin TQFN, 5mm x 5mm) |
+| - | 1 | Shunt |
+| - | 1 | MAX8739 EV kit PC board |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| Fairchild  | 888-522-5372 | -            | www.fairchildsemi.com |
-| Sanyo      | 619-661-6322 | 619-661-1055 | www.sanyovideo.com    |
-| Sumida     | 847-545-6700 | 847-545-6720 | www.sumida.com        |
-| TDK        | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Toshiba    | 949-455-2000 | 949-859-3963 | www.toshiba.com/taec  |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Fairchild | 888-522-5372 | - | www.fairchildsemi.com |
+| Sanyo | 619-661-6322 | 619-661-1055 | www.sanyovideo.com |
+| Sumida | 847-545-6700 | 847-545-6720 | www.sumida.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Toshiba | 949-455-2000 | 949-859-3963 | www.toshiba.com/taec |
 
 Note: Indicate that you are using the MAX8739 when contacting these component suppliers.
 
@@ -143,10 +143,10 @@ The MAX8739 EV kit features an option to choose the step-up regulator switching 
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | FREQ PIN                    | MAX8739 EV KIT FREQUENCY   |
-|------------------|-----------------------------|----------------------------|
-| None (default)   | Connected to VIN through R7 | 1.2MHz                     |
-| Installed        | Connected to GND            | 600kHz                     |
+| SHUNT LOCATION | FREQ PIN | MAX8739 EV KIT FREQUENCY |
+| - | - | - |
+| None (default) | Connected to VIN through R7 | 1.2MHz |
+| Installed | Connected to GND | 600kHz |
 
 requires a larger inductor value (refer to the Inductor Selection section in  the  MAX8739 data sheet). To set the switching frequency at 600kHz, install a short across JU1.
 
@@ -156,11 +156,11 @@ The MAX8739 EV kit features an option to control the high-voltage switches betwe
 
 Table 2. Jumper JU2 Functions
 
-| SHUNT LOCATION      | CTL PIN                          | MAX8739 COM OUTPUT                                                             |
-|---------------------|----------------------------------|--------------------------------------------------------------------------------|
-| Installed (default) | Connected to VIN                 | COM connected to SRC (GON = +22V)                                              |
-| None                | Connected to GND through R8      | COM connected to DRN                                                           |
-| None                | Connected to external TTL source | Logic-low, COM connected to DRN; logic-high, COM connected to SRC (GON = +22V) |
+| SHUNT LOCATION | CTL PIN | MAX8739 COM OUTPUT |
+| - | - | - |
+| Installed (default) | Connected to VIN | COM connected to SRC (GON = +22V) |
+| None | Connected to GND through R8 | COM connected to DRN |
+| None | Connected to external TTL source | Logic-low, COM connected to DRN; logic-high, COM connected to SRC (GON = +22V) |
 
 on the MAX8739. Table 2 lists the selectable JU2 jumper options.
 

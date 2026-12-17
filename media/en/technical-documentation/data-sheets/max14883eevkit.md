@@ -52,22 +52,22 @@ A properly terminated CAN bus is terminated at each end with the characteristic 
 
 ## Table 1. Jumper Table (J1-J7)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                       |
-|----------|------------------|-----------------------------------------------------------------------------------|
-| J1       | Open             | V L is not connected to V DD . Apply an external voltage to V L .                 |
-| J1       | Closed*          | V L is connected to V DD .                                                        |
-| J2       | Open             | Split termination capacitor is not connected.                                     |
-| J2       | Closed*          | Split termination capacitor is connected.                                         |
-| J3       | Open             | CANH and CANLare not connected through the on-board resistor termination network. |
-| J3       | Closed*          | CANH and CANL are connected through the on-board resistor termination network.    |
-| J6       | Open             | External diode protection is not connected to CANH.                               |
-| J6       | Closed*          | External diode protection is connected to CANH.                                   |
-| J7       | Open             | External diode protection is not connected to CANL.                               |
-| J7       | Closed*          | External diode protection is connected to CANL.                                   |
-| J8       | 1-2              | POL is connected to V L .                                                         |
-| J8       | 2-3*             | POL is connected to GND.                                                          |
-| J9       | 1-2              | TXD is connected to V L .                                                         |
-| J9       | 2-3*             | TXD is connected to GND.                                                          |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J1 | Open | V L is not connected to V DD . Apply an external voltage to V L . |
+| J1 | Closed* | V L is connected to V DD . |
+| J2 | Open | Split termination capacitor is not connected. |
+| J2 | Closed* | Split termination capacitor is connected. |
+| J3 | Open | CANH and CANLare not connected through the on-board resistor termination network. |
+| J3 | Closed* | CANH and CANL are connected through the on-board resistor termination network. |
+| J6 | Open | External diode protection is not connected to CANH. |
+| J6 | Closed* | External diode protection is connected to CANH. |
+| J7 | Open | External diode protection is not connected to CANL. |
+| J7 | Closed* | External diode protection is connected to CANL. |
+| J8 | 1-2 | POL is connected to V L . |
+| J8 | 2-3* | POL is connected to GND. |
+| J9 | 1-2 | TXD is connected to V L . |
+| J9 | 2-3* | TXD is connected to GND. |
 
 *Default position.
 
@@ -83,29 +83,29 @@ The termination resistors on the MAX14883E EV should be changed to 30Ω-30Ω-47n
 
 ## MAX14883E EV Kit Bill of Materials
 
-| ITEM REF_DES           | DNI/DNP   | QTY   | MFG PART #                          | MANUFACTURER              | VALUE         | DESCRIPTION                                                                                                              |
-|------------------------|-----------|-------|-------------------------------------|---------------------------|---------------|--------------------------------------------------------------------------------------------------------------------------|
-| 1 C3                   | -         |       | 1 C0805C473J1RAC                    | KEMET                     | 0.047UF       | CAPACITOR; SMT; 0805; CERAMIC; 0.047uF;100V; 5%; X7R; -55degC to + 125degC                                               |
-| 2 C5, C6               | -         |       | 2 C0603C104K5RAC; C1608X7R1H104K    | KEMET;TDK                 | 0.1UF         | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;                              |
-| 3 C7                   | -         |       | 1 C3216X5R1H106K; GRM31CR61H106KA12 | TDK;MURATA                | 10UF          | CAPACITOR; SMT (1206); CERAMIC CHIP; 10UF; 50V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R                                 |
-| 4 D1, D2               | -         |       | 2 SMAJ30A                           | LITTELFUSE                | 30V           | DIODE; TVS; SMA (DO-214AC); VRM=30V; IF=8.3A                                                                             |
-| 5 D3-D6                | -         |       | 4 1N4001                            | ON SEMICONDUCTOR          | 1N4001G       | DIODE; RECT; THROUGH HOLE-AXIAL LEAD (DO-41); PIV=50V; IF=1A                                                             |
-| 6 J1-J3, J6, J7        | -         |       | 5 PBC02SAAN                         | SULLINS ELECTRONICS CORP. | PBC02SAAN     | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; -65 DEGC TO +125 DEGC;                             |
-| 7 J4                   | -         |       | 1 PBC05SAAN                         | SULLINS ELECTRONICS CORP. | PBC05SAAN     | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 5PINS; -65 DEGC TO +125 DEGC                                         |
-| 8 J5                   | -         |       | 1 OSTTC042162                       | ON-SHORE TECHNOLOGY       | OSTTC042162   | CONNECTOR; FEMALE; THROUGH HOLE; TERMINAL BLOCK ONE PIECE WIRE PROTECTOR; COLOR BLUE; RIGHT ANGLE; 4PINS                 |
-| 9 J8, J9               | -         |       | 2 PCC03SAAN                         | SULLINS                   | PCC03SAAN     | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC                                 |
-| 10 R1, R2              | -         |       | 2 CRCW060360R4FK                    | VISHAY DALE               | 60.4          | RESISTOR; 0603; 60.4 OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                  |
-| 11 TP1-TP3, TP14, TP15 | -         |       | 5                                   | 5014 KEYSTONE             | N/A           | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| 12 TP7, TP8            | -         |       | 2                                   | 5011 KEYSTONE             | N/A           | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |
-| 13 TP9, TP10           | -         |       | 2                                   | 5010 KEYSTONE             | N/A           | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE;                                                                       |
-| 14 U3                  | -         |       | 1 MAX14883EASA+                     | MAXIM                     | MAX14883EASA+ | IC; TXRX; CAN TRANSCEIVER WITH +/-60V FAULT PROTECTION AND SELECTABLE POLARITY; NSOIC8                                   |
-| 15 PCB                 | -         |       | 1 MAX14883E                         | MAXIM                     | PCB           | PCB:MAX14883E                                                                                                            |
-| TOTAL                  |           |       | 32                                  |                           |               |                                                                                                                          |
+| ITEM REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 C3 | - |  | 1 C0805C473J1RAC | KEMET | 0.047UF | CAPACITOR; SMT; 0805; CERAMIC; 0.047uF;100V; 5%; X7R; -55degC to + 125degC |
+| 2 C5, C6 | - |  | 2 C0603C104K5RAC; C1608X7R1H104K | KEMET;TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; |
+| 3 C7 | - |  | 1 C3216X5R1H106K; GRM31CR61H106KA12 | TDK;MURATA | 10UF | CAPACITOR; SMT (1206); CERAMIC CHIP; 10UF; 50V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| 4 D1, D2 | - |  | 2 SMAJ30A | LITTELFUSE | 30V | DIODE; TVS; SMA (DO-214AC); VRM=30V; IF=8.3A |
+| 5 D3-D6 | - |  | 4 1N4001 | ON SEMICONDUCTOR | 1N4001G | DIODE; RECT; THROUGH HOLE-AXIAL LEAD (DO-41); PIV=50V; IF=1A |
+| 6 J1-J3, J6, J7 | - |  | 5 PBC02SAAN | SULLINS ELECTRONICS CORP. | PBC02SAAN | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; -65 DEGC TO +125 DEGC; |
+| 7 J4 | - |  | 1 PBC05SAAN | SULLINS ELECTRONICS CORP. | PBC05SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 5PINS; -65 DEGC TO +125 DEGC |
+| 8 J5 | - |  | 1 OSTTC042162 | ON-SHORE TECHNOLOGY | OSTTC042162 | CONNECTOR; FEMALE; THROUGH HOLE; TERMINAL BLOCK ONE PIECE WIRE PROTECTOR; COLOR BLUE; RIGHT ANGLE; 4PINS |
+| 9 J8, J9 | - |  | 2 PCC03SAAN | SULLINS | PCC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC |
+| 10 R1, R2 | - |  | 2 CRCW060360R4FK | VISHAY DALE | 60.4 | RESISTOR; 0603; 60.4 OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| 11 TP1-TP3, TP14, TP15 | - |  | 5 | 5014 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 12 TP7, TP8 | - |  | 2 | 5011 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 13 TP9, TP10 | - |  | 2 | 5010 KEYSTONE | N/A | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; |
+| 14 U3 | - |  | 1 MAX14883EASA+ | MAXIM | MAX14883EASA+ | IC; TXRX; CAN TRANSCEIVER WITH +/-60V FAULT PROTECTION AND SELECTABLE POLARITY; NSOIC8 |
+| 15 PCB | - |  | 1 MAX14883E | MAXIM | PCB | PCB:MAX14883E |
+| TOTAL |  |  | 32 |  |  |  |
 
 ## Ordering Information
 
-| PART             | TYPE   |
-|------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14883E EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -144,11 +144,11 @@ MAX14883E EV Kit-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                   | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------------------|-----------------|
-|                 0 | 3/17            | Initial release                                               | -               |
-|                 1 | 9/17            | Updated bill of materials, PCB layout diagrams, and schematic | 3-6             |
-|                 2 | 12/18           | Updated all sections and corrected typo                       | 1-6             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/17 | Initial release | - |
+| 1 | 9/17 | Updated bill of materials, PCB layout diagrams, and schematic | 3-6 |
+| 2 | 12/18 | Updated all sections and corrected typo | 1-6 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

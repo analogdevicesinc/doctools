@@ -5,25 +5,25 @@ The MAX9730 evaluation kit (EV kit) is a fully assembled and tested PCB that use
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                   |
-|---------------|-------|-------------------------------------------------------------------------------|
-| C1-C4         |     4 | 0.1µF ±10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J104K          |
-| C5, C6        |     2 | 1µF ±10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J105K            |
-| C7            |     1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (1206) Murata GRM31CR60J475K           |
-| C8, C9, C10   |     3 | 10µF ±20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M           |
-| JU1           |     1 | 3-pin header                                                                  |
-| R1-R4         |     4 | 10k Ω ±0.5% precision-thick film-chip resistors (0603) Panasonic ERJ3RBD1002V |
-| R5            |     1 | 100k Ω ±1% resistor (0603)                                                    |
-| U1            |     1 | MAX9730ETI+ (28-pin TQFN, 4mm x 4mm x 0.8mm)                                  |
-| -             |     1 | Shunt                                                                         |
-| -             |     1 | PCB: MAX9730 evaluation kit                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 0.1µF ±10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J104K |
+| C5, C6 | 2 | 1µF ±10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J105K |
+| C7 | 1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (1206) Murata GRM31CR60J475K |
+| C8, C9, C10 | 3 | 10µF ±20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
+| JU1 | 1 | 3-pin header |
+| R1-R4 | 4 | 10k Ω ±0.5% precision-thick film-chip resistors (0603) Panasonic ERJ3RBD1002V |
+| R5 | 1 | 100k Ω ±1% resistor (0603) |
+| U1 | 1 | MAX9730ETI+ (28-pin TQFN, 4mm x 4mm x 0.8mm) |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX9730 evaluation kit |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE           |
-|-----------------------|--------------|-------------------|
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com    |
-| Panasonic Corp.       | 714-373-7366 | www.panasonic.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Panasonic Corp. | 714-373-7366 | www.panasonic.com |
 
 Note: Indicate that you are using the MAX9730 when contacting these component suppliers.
 
@@ -41,8 +41,8 @@ Features
 
 ## Ordering Information
 
-| PART          | TEMP RANGE    | IC PACKAGE                       |
-|---------------|---------------|----------------------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX9730EVKIT+ | 0°C to +70°C* | 28 TQFN-EP** (4mm x 4mm x 0.8mm) |
 
 ## Quick Start
@@ -90,11 +90,11 @@ Jumper JU1 controls the shutdown pin ( SHDN )  of  the MAX9730 IC. The shutdown 
 
 ## Table 1. JU1 Jumper Selection (Shutdown Mode)
 
-| SHUNT POSITION   | SHDN PIN CONNECTED TO     | EV KIT FUNCTION                                                                               |
-|------------------|---------------------------|-----------------------------------------------------------------------------------------------|
-| 1-2*             | VDD                       | EV kit enabled                                                                                |
-| 2-3              | GND                       | Shutdown mode                                                                                 |
-| None             | External logic controller | SHDN driven by external logic controller. Shutdown is active-low and is 1.8V logic compliant. |
+| SHUNT POSITION | SHDN PIN CONNECTED TO | EV KIT FUNCTION |
+| - | - | - |
+| 1-2* | VDD | EV kit enabled |
+| 2-3 | GND | Shutdown mode |
+| None | External logic controller | SHDN driven by external logic controller. Shutdown is active-low and is 1.8V logic compliant. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

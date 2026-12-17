@@ -72,19 +72,19 @@ The  EN/UVLO  pin  on  the  device  serves  as  an  on/off control while also al
 
 ## Table 1. Enable Control (EN/UVLO) (JU1, JU2)
 
-| SHUNT POSITION   | SHUNT POSITION   | EN/UVLO PIN                                      |                      |
-|------------------|------------------|--------------------------------------------------|----------------------|
-| JU1              | JU2              |                                                  | VOUT OUTPUT          |
-| 1-2              | Open             | Connected to VIN                                 | Enabled              |
-| Open             | 1-2              | Connected to GND                                 | Disabled             |
-| 1-2*             | 1-2*             | Connected to midpoint of R1, R2 resistor-divider | Enabled at VIN ≥ 13V |
+| SHUNT POSITION | SHUNT POSITION | EN/UVLO PIN |  |
+| - | - | - | - |
+| JU1 | JU2 |  | VOUT OUTPUT |
+| 1-2 | Open | Connected to VIN | Enabled |
+| Open | 1-2 | Connected to GND | Disabled |
+| 1-2* | 1-2* | Connected to midpoint of R1, R2 resistor-divider | Enabled at VIN ≥ 13V |
 
 ## Table 2. MODE Control
 
-| SHUNT POSITION   | MODE PIN         | MODE OF OPERATION   |
-|------------------|------------------|---------------------|
-| 1-2              | Connected to GND | Forced PWM          |
-| Open*            | Unconnected      | PFM                 |
+| SHUNT POSITION | MODE PIN | MODE OF OPERATION |
+| - | - | - |
+| 1-2 | Connected to GND | Forced PWM |
+| Open* | Unconnected | PFM |
 
 ## Evaluates: MAX15462C in 12V Output Voltage Application
 
@@ -126,10 +126,10 @@ Figure 3. MAX15462C 12V EV Kit PCB Layout-Solder Side
 
 ## Component Suppliers
 
-| SUPPLIER         | WEBSITE           |
-|------------------|-------------------|
-| Murata Americas  | www.murata.com    |
-| Panasonic Corp.  | www.panasonic.com |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
+| Panasonic Corp. | www.panasonic.com |
 | Wurth Electronik | www.we-online.com |
 
 Note: Indicate that you are using the MAX15462C when contacting these component suppliers.
@@ -143,8 +143,8 @@ See  the  following  links  for  component  information  and schematic:
 
 ## Ordering Information
 
-| PART              | TYPE   |
-|-------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX15462C12EVKIT# | EV Kit |
 
 Evaluates: MAX15462C in
@@ -155,9 +155,9 @@ Evaluates: MAX15462C in
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 03/15           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 03/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -167,26 +167,26 @@ Evaluates: MAX15462C in
 
 12V Output Voltage Application
 
-| BILL OF MATERIALS (BOM) Revision 3/15                                                    | BILL OF MATERIALS (BOM) Revision 3/15   | BILL OF MATERIALS (BOM) Revision 3/15   | BILL OF MATERIALS (BOM) Revision 3/15   |
-|------------------------------------------------------------------------------------------|-----------------------------------------|-----------------------------------------|-----------------------------------------|
-| Description                                                                              | Quantity                                | Designator                              | Part Number                             |
-| 22µF, 50V Electrolytic capacitors (6.6mm x 6.6mm case size)                              | 1                                       | C1                                      | PANASONIC EEEFK1H220P                   |
-| CAP+,1µF,10%,50V,X7R,1206                                                                | 1                                       | C2                                      | MURATA GRM31MR71H105K                   |
-| CAP+,1µF,10%,6.3V,X7R,0603                                                               | 1                                       | C3                                      | MURATA GRM188R70J105K                   |
-| CAP+,4.7µF,10%,16V,X7R,1206                                                              | 1                                       | C4                                      | MURATA GRM31CR71C475K                   |
-| INDUCTOR,100µH,620mA,                                                                    | 1                                       | L1                                      | Wurth 74408943101                       |
-| RES+,2.20M Ω ,1%,0402                                                                    | 1                                       | R1                                      |                                         |
-| RES+,226K Ω ,1%,0402                                                                     | 1                                       | R2                                      |                                         |
-| RES+,100K Ω ,1%,0402                                                                     | 1                                       | R3                                      |                                         |
-| RES+,499K Ω ,1%,0402                                                                     | 1                                       | R4                                      |                                         |
-| RES+,40.2K Ω ,1%,0402                                                                    | 1                                       | R5                                      |                                         |
-| 42V, 300mA, High Efficiency, Integrated MOSFET, Synchronous Step-Down Regulator (8 TDFN) | 1                                       | U1                                      | MAXIM MAX15462CATA+                     |
-| 2 Pin Headers(0.1in centers)                                                             | 3                                       | JU1, JU2, JU3                           |                                         |
-| Jumper Table                                                                             |                                         |                                         |                                         |
-| JUMPER                                                                                   | SHUNT POSITION                          |                                         |                                         |
-| JU1                                                                                      | 1,2 SHORT                               |                                         |                                         |
-| JU2                                                                                      | 1,2 SHORT                               |                                         |                                         |
-| JU3                                                                                      | Connected to Pin1 only                  |                                         |                                         |
+| BILL OF MATERIALS (BOM) Revision 3/15 | BILL OF MATERIALS (BOM) Revision 3/15 | BILL OF MATERIALS (BOM) Revision 3/15 | BILL OF MATERIALS (BOM) Revision 3/15 |
+| - | - | - | - |
+| Description | Quantity | Designator | Part Number |
+| 22µF, 50V Electrolytic capacitors (6.6mm x 6.6mm case size) | 1 | C1 | PANASONIC EEEFK1H220P |
+| CAP+,1µF,10%,50V,X7R,1206 | 1 | C2 | MURATA GRM31MR71H105K |
+| CAP+,1µF,10%,6.3V,X7R,0603 | 1 | C3 | MURATA GRM188R70J105K |
+| CAP+,4.7µF,10%,16V,X7R,1206 | 1 | C4 | MURATA GRM31CR71C475K |
+| INDUCTOR,100µH,620mA, | 1 | L1 | Wurth 74408943101 |
+| RES+,2.20M Ω ,1%,0402 | 1 | R1 |  |
+| RES+,226K Ω ,1%,0402 | 1 | R2 |  |
+| RES+,100K Ω ,1%,0402 | 1 | R3 |  |
+| RES+,499K Ω ,1%,0402 | 1 | R4 |  |
+| RES+,40.2K Ω ,1%,0402 | 1 | R5 |  |
+| 42V, 300mA, High Efficiency, Integrated MOSFET, Synchronous Step-Down Regulator (8 TDFN) | 1 | U1 | MAXIM MAX15462CATA+ |
+| 2 Pin Headers(0.1in centers) | 3 | JU1, JU2, JU3 |  |
+| Jumper Table |  |  |  |
+| JUMPER | SHUNT POSITION |  |  |
+| JU1 | 1,2 SHORT |  |  |
+| JU2 | 1,2 SHORT |  |  |
+| JU3 | Connected to Pin1 only |  |  |
 
 D
 

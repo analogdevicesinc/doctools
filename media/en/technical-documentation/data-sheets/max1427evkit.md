@@ -5,20 +5,20 @@ The MAX1427 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Part Selection Table
 
-| PART       |   SPEED (Msps) | TARGET APPLICATION   |
-|------------|----------------|----------------------|
-| MAX1418ETN |             65 | IF                   |
-| MAX1419ETN |             65 | Baseband             |
-| MAX1427ETN |             80 | Baseband             |
+| PART | SPEED (Msps) | TARGET APPLICATION |
+| - | - | - |
+| MAX1418ETN | 65 | IF |
+| MAX1419ETN | 65 | Baseband |
+| MAX1427ETN | 80 | Baseband |
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                                                 |
-|-------------------------|-------|---------------------------------------------------------------------------------------------|
-| C1, C2, C3              |     3 | 47µF ±20%, X5R 6.3V ceramic capacitors (1210) TDK C3225X5R0J476M                            |
-| C4, C6, C7              |     3 | 10µF ±20%, X5R 6.3V ceramic capacitors (0805) TDK C2012X5R0J106M                            |
-| C8, C9, C19             |     3 | 1.0µF ±20%, X5R 6.3V ceramic capacitors (0402) TDK C1005X5R0J105M Murata GRM155R60J105KE19B |
-| C10-C18, C20, C24-C28   |    15 | 0.1µF ±20%, X5R 10V ceramic capacitors (0402) TDK C1005X5R1A104M                            |
-| C21, C30                |     2 | 0.1µF ±20%, X7R 25V ceramic capacitors (0603) TDK C1608X7R1E104M                            |
-| C22, C23, C32, C33, C35 |     0 | Not installed (0402)                                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 47µF ±20%, X5R 6.3V ceramic capacitors (1210) TDK C3225X5R0J476M |
+| C4, C6, C7 | 3 | 10µF ±20%, X5R 6.3V ceramic capacitors (0805) TDK C2012X5R0J106M |
+| C8, C9, C19 | 3 | 1.0µF ±20%, X5R 6.3V ceramic capacitors (0402) TDK C1005X5R0J105M Murata GRM155R60J105KE19B |
+| C10-C18, C20, C24-C28 | 15 | 0.1µF ±20%, X5R 10V ceramic capacitors (0402) TDK C1005X5R1A104M |
+| C21, C30 | 2 | 0.1µF ±20%, X7R 25V ceramic capacitors (0603) TDK C1608X7R1E104M |
+| C22, C23, C32, C33, C35 | 0 | Not installed (0402) |
 
 <!-- image -->
 
@@ -33,39 +33,39 @@ The MAX1427 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX1427EVKIT | 0°C to +70°C | 56 Thin QFN  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1427EVKIT | 0°C to +70°C | 56 Thin QFN |
 
 Note: To evaluate the MAX1418 or the MAX1419, request a free sample with the MAX1427 EV kit.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C29, C44      |     2 | 0.1µF ±20%, X5R 6.3V ceramic capacitors (0201) TDK C0603X5R0J104M Murata GRM33R60J104K |
-| C31, C34      |     2 | 0.01µF ±20%, X7R 25V ceramic capacitors (0402) TDK C1005X7R1E103M                      |
-| C36, C37      |     0 | Not installed (0603)                                                                   |
-| C38, C40, C42 |     0 | Not installed (D case)                                                                 |
-| C39, C41, C43 |     3 | 220µF ±20%, 6.3V low-ESR tantalum capacitors (D case) AVX TPSD227M006R0100             |
-| D1            |     1 | Dual Schottky diode (SOT23) Zetex BAS70-04                                             |
-| J1, J3        |     2 | SMA PC-mount connectors                                                                |
-| J2, J4        |     0 | Not installed                                                                          |
-| J5            |     1 | Dual-row, 40-pin header                                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C29, C44 | 2 | 0.1µF ±20%, X5R 6.3V ceramic capacitors (0201) TDK C0603X5R0J104M Murata GRM33R60J104K |
+| C31, C34 | 2 | 0.01µF ±20%, X7R 25V ceramic capacitors (0402) TDK C1005X7R1E103M |
+| C36, C37 | 0 | Not installed (0603) |
+| C38, C40, C42 | 0 | Not installed (D case) |
+| C39, C41, C43 | 3 | 220µF ±20%, 6.3V low-ESR tantalum capacitors (D case) AVX TPSD227M006R0100 |
+| D1 | 1 | Dual Schottky diode (SOT23) Zetex BAS70-04 |
+| J1, J3 | 2 | SMA PC-mount connectors |
+| J2, J4 | 0 | Not installed |
+| J5 | 1 | Dual-row, 40-pin header |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ## MAX1427 Evaluation Kit
 
-| DESIGNATION              |   QTY | DESCRIPTION                                      |
-|--------------------------|-------|--------------------------------------------------|
-| L1-L4                    |     4 | EMI filters Murata NFM41PC204F1H3B               |
-| R1, R3, R5-R14, R18, R19 |     0 | Not installed (0603)                             |
-| R2, R4                   |     2 | 49.9 Ω ±1% resistors (0603)                      |
-| R15, R16                 |     2 | 54.9 Ω ±1% resistors (0603)                      |
-| R17                      |     1 | 51.1 Ω ±1% resistor (0603)                       |
-| RA1, RA2, RA3            |     3 | 220 Ω ±5% resistor arrays Panasonic EXB-2HV-221J |
-| RA4, RA5, RA6            |     3 | 47 Ω ±5% resistor arrays Panasonic EXB-2HV-470J  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1-L4 | 4 | EMI filters Murata NFM41PC204F1H3B |
+| R1, R3, R5-R14, R18, R19 | 0 | Not installed (0603) |
+| R2, R4 | 2 | 49.9 Ω ±1% resistors (0603) |
+| R15, R16 | 2 | 54.9 Ω ±1% resistors (0603) |
+| R17 | 1 | 51.1 Ω ±1% resistor (0603) |
+| RA1, RA2, RA3 | 3 | 220 Ω ±5% resistor arrays Panasonic EXB-2HV-221J |
+| RA4, RA5, RA6 | 3 | 47 Ω ±5% resistor arrays Panasonic EXB-2HV-470J |
 
 - ·
 
@@ -73,27 +73,27 @@ Digital (VDUT3) 2.5V, 100mA Analog (VDUT5) 5.0V, 500mA
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|---------------|-------|------------------------------------------------------------------------------|
-| T1, T2        |     2 | 1:2 RF transformers Mini-Circuits T2-1T-KK81                                 |
-| T3            |     1 | 1:1 RF transformer Mini-Circuits T1-1T-KK81                                  |
-| U1            |     1 | MAX1427ETN (56-pin thin QFN)                                                 |
-| U2            |     1 | Low-voltage 22-bit register (64-pin TSSOP) Texas Instruments SN74AVC16722DGG |
-| U3, U4        |     2 | Tiny logic UHS buffers (5-pin SC70) Fairchild NC7SZ125P5                     |
-| TP1, TP2      |     2 | Test points (black)                                                          |
-| None          |     1 | MAX1427 PC board                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| T1, T2 | 2 | 1:2 RF transformers Mini-Circuits T2-1T-KK81 |
+| T3 | 1 | 1:1 RF transformer Mini-Circuits T1-1T-KK81 |
+| U1 | 1 | MAX1427ETN (56-pin thin QFN) |
+| U2 | 1 | Low-voltage 22-bit register (64-pin TSSOP) Texas Instruments SN74AVC16722DGG |
+| U3, U4 | 2 | Tiny logic UHS buffers (5-pin SC70) Fairchild NC7SZ125P5 |
+| TP1, TP2 | 2 | Test points (black) |
+| None | 1 | MAX1427 PC board |
 
 ## Component Suppliers
 
-| SUPPLIER      | PHONE        | FAX          | WEBSITE               |
-|---------------|--------------|--------------|-----------------------|
-| AVX           | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Fairchild     | 888-522-5372 | N/A          | www.fairchildsemi.com |
-| Mini-Circuits | 718-934-4500 | 718-332-4661 | www.minicircuits.com  |
-| Murata        | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Panasonic     | 714-373-7366 | 714-737-7323 | www.panasonic.com     |
-| TDK           | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Zetex         | 631-543-7100 | 631-864-7630 | www.zetex.com         |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Fairchild | 888-522-5372 | N/A | www.fairchildsemi.com |
+| Mini-Circuits | 718-934-4500 | 718-332-4661 | www.minicircuits.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Panasonic | 714-373-7366 | 714-737-7323 | www.panasonic.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Zetex | 631-543-7100 | 631-864-7630 | www.zetex.com |
 
 Note: Please indicate that you are using the MAX1427 when contacting these component suppliers.
 
@@ -165,25 +165,25 @@ To evaluate the MAX1418 or MAX1419, remove IC U1 from the EV kit and install a f
 
 ## Table 1. Output Bit Locations
 
-| BIT   | POSITION   |
-|-------|------------|
-| CLK   | J5-38      |
-| DOR   | J5-34      |
-| D14   | J5-32      |
-| D13   | J5-30      |
-| D12   | J5-28      |
-| D11   | J5-26      |
-| D10   | J5-24      |
-| D9    | J5-22      |
-| D8    | J5-20      |
-| D7    | J5-18      |
-| D6    | J5-16      |
-| D5    | J5-14      |
-| D4    | J5-12      |
-| D3    | J5-10      |
-| D2    | J5-8       |
-| D1    | J5-6       |
-| D0    | J5-4       |
+| BIT | POSITION |
+| - | - |
+| CLK | J5-38 |
+| DOR | J5-34 |
+| D14 | J5-32 |
+| D13 | J5-30 |
+| D12 | J5-28 |
+| D11 | J5-26 |
+| D10 | J5-24 |
+| D9 | J5-22 |
+| D8 | J5-20 |
+| D7 | J5-18 |
+| D6 | J5-16 |
+| D5 | J5-14 |
+| D4 | J5-12 |
+| D3 | J5-10 |
+| D2 | J5-8 |
+| D1 | J5-6 |
+| D0 | J5-4 |
 
 Note: All odd-numbered pins are connected to ground.
 

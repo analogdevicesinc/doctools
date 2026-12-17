@@ -49,12 +49,12 @@ Secure Challenge and Response Authentication Using the SHA-1 Algorithm (DS2776 a
 
 ## Ordering Information
 
-| PART             | TYPE   |
-|------------------|--------|
-| DS2775EVKIT +    | EV Kit |
-| DS2776EVKIT + EV | Kit    |
-| DS2777EVKIT +    | EV Kit |
-| DS2778EVKIT +    | EV Kit |
+| PART | TYPE |
+| - | - |
+| DS2775EVKIT + | EV Kit |
+| DS2776EVKIT + EV | Kit |
+| DS2777EVKIT + | EV Kit |
+| DS2778EVKIT + | EV Kit |
 
 ## Equipment Needed
 
@@ -384,11 +384,11 @@ Figure 28. DS2775-DS2778 EV Kit Schematic
 
 ## DS2775-DS2778 Evaluation Kits
 
-| Revision History   | Revision History   | Revision History                                                          | Revision History   |
-|--------------------|--------------------|---------------------------------------------------------------------------|--------------------|
-| REVISION NUMBER    | REVISION DATE      | DESCRIPTION                                                               | PAGES CHANGED      |
-| 0                  | 1/09               | Initial release.                                                          | -                  |
-| 1                  | 7/09               | • Added DS2775-DS2778 EV Kit Schematic . • Added link to EV kit software. | 2, 15              |
-| 2                  | 10/09              | Changed the Ordering Information table to reflect Pb-free part numbers.   | 1                  |
+| Revision History | Revision History | Revision History | Revision History |
+| - | - | - | - |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| 0 | 1/09 | Initial release. | - |
+| 1 | 7/09 | • Added DS2775-DS2778 EV Kit Schematic . • Added link to EV kit software. | 2, 15 |
+| 2 | 10/09 | Changed the Ordering Information table to reflect Pb-free part numbers. | 1 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

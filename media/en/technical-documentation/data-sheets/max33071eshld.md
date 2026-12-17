@@ -48,38 +48,38 @@ The EV kit is fully assembled and tested. Follow these steps to verify board ope
 
 ## Table 1. Jumper Settings
 
-| JUMPER     | SHUNT POSITION   | DESCRIPTION                                       |
-|------------|------------------|---------------------------------------------------|
-| JU1        | 1-2              | VCC is shorted to +5V supply from shield header   |
-| JU1        | 1-3*             | VCC is shorted to VCC_EXT external supply         |
-| JU1        | 1-4              | VCC is shorted to +3.3V supply from shield header |
-| JU1        | Open             | VCC is open                                       |
-| JU2        | 1-2              | DE is shorted to VCC                              |
-| JU2        | 1-3*             | DE is connected to level shifter output           |
-| JU2        | 1-4              | DE is shorted to GND                              |
-| JU2        | Open             | DE is open                                        |
-| JU3        | 1-2              | is shorted to VCC                                 |
-| JU3        | 1-3*             | is connected to level shifter output              |
-| JU3        | 1-4              | is shorted to GND                                 |
-| JU3        | Open             | is open                                           |
-| JU4 & JU11 | 1-2              | Connects 120Ω between A and B                     |
-| JU4 & JU11 | 2-3*             | Connects 60Ω between A and B                      |
-| JU4 & JU11 | Open             | No load is connected between A and B              |
-| JU5        | 1-2*             | Connects POL to D7 of J4                          |
-| JU5        | Open             | Disconnects POL from D7 of J4                     |
-| JU6        | 1-2*             | Connects DE to D6 of J4                           |
-| JU6        | Open             | Disconnects DE from D6 of J4                      |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | VCC is shorted to +5V supply from shield header |
+| JU1 | 1-3* | VCC is shorted to VCC_EXT external supply |
+| JU1 | 1-4 | VCC is shorted to +3.3V supply from shield header |
+| JU1 | Open | VCC is open |
+| JU2 | 1-2 | DE is shorted to VCC |
+| JU2 | 1-3* | DE is connected to level shifter output |
+| JU2 | 1-4 | DE is shorted to GND |
+| JU2 | Open | DE is open |
+| JU3 | 1-2 | is shorted to VCC |
+| JU3 | 1-3* | is connected to level shifter output |
+| JU3 | 1-4 | is shorted to GND |
+| JU3 | Open | is open |
+| JU4 & JU11 | 1-2 | Connects 120Ω between A and B |
+| JU4 & JU11 | 2-3* | Connects 60Ω between A and B |
+| JU4 & JU11 | Open | No load is connected between A and B |
+| JU5 | 1-2* | Connects POL to D7 of J4 |
+| JU5 | Open | Disconnects POL from D7 of J4 |
+| JU6 | 1-2* | Connects DE to D6 of J4 |
+| JU6 | Open | Disconnects DE from D6 of J4 |
 
 Evaluates: MAX33071E/MAX33070E
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                |
-|----------|------------------|--------------------------------------------|
-| JU7      | 1-2*             | TVS Diode (DNI) connected to A             |
-| JU7      | Open             | TVS Diode (DNI) disconnected from A        |
-| JU9      | 1-2*             | TVS Diode (DNI) connected to B             |
-| JU9      | Open             | TVS Diode (DNI) disconnected from B        |
-| JU10     | 1-2*             | Connects VCC pin of U1 to supply rail      |
-| JU10     | Open             | Disconnects VCC pin of U1 from supply rail |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU7 | 1-2* | TVS Diode (DNI) connected to A |
+| JU7 | Open | TVS Diode (DNI) disconnected from A |
+| JU9 | 1-2* | TVS Diode (DNI) connected to B |
+| JU9 | Open | TVS Diode (DNI) disconnected from B |
+| JU10 | 1-2* | Connects VCC pin of U1 to supply rail |
+| JU10 | Open | Disconnects VCC pin of U1 from supply rail |
 
 Note: *indicates default jumper state.
 
@@ -110,40 +110,40 @@ Digital channels for DI and RO are selected through JU8. It consists of three co
 
 ## Table 2. DI and RO Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION        |
-|----------|------------------|--------------------|
-| JU8      | 1-2*             | Connects DI to D0  |
-|          | 4-5              | Connects DI to D1  |
-|          | 7-8              | Connects DI to D2  |
-|          | 10-11            | Connects DI to D3  |
-|          | 13-14            | Connects DI to D4  |
-|          | 16-17            | Connects DI to D5  |
-|          | 19-20            | Connects DI to D6  |
-|          | 22-23            | Connects DI to D7  |
-|          | 25-26            | Connects DI to D8  |
-|          | 28-29            | Connects DI to D9  |
-|          | 31-32            | Connects DI to D10 |
-|          | 34-35            | Connects DI to D11 |
-|          | 37-38            | Connects DI to D12 |
-|          | 40-41            | Connects DI to D13 |
-|          | 43-44            | Connects DI to D14 |
-|          | 46-47            | Connects DI to D15 |
-|          | 2-3              | Connects RO to D0  |
-|          | 5-6*             | Connects RO to D1  |
-|          | 8-9              | Connects RO to D2  |
-|          | 11-12            | Connects RO to D3  |
-|          | 14-15            | Connects RO to D4  |
-|          | 17-18            | Connects RO to D5  |
-|          | 20-21            | Connects RO to D6  |
-|          | 23-24            | Connects RO to D7  |
-|          | 26-27            | Connects RO to D8  |
-|          | 29-30            | Connects RO to D9  |
-|          | 32-33            | Connects RO to D10 |
-|          | 35-36            | Connects RO to D11 |
-|          | 38-39            | Connects RO to D12 |
-|          | 41-42            | Connects RO to D13 |
-|          | 44-45            | Connects RO to D14 |
-|          | 47-48            | Connects RO to D15 |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU8 | 1-2* | Connects DI to D0 |
+|  | 4-5 | Connects DI to D1 |
+|  | 7-8 | Connects DI to D2 |
+|  | 10-11 | Connects DI to D3 |
+|  | 13-14 | Connects DI to D4 |
+|  | 16-17 | Connects DI to D5 |
+|  | 19-20 | Connects DI to D6 |
+|  | 22-23 | Connects DI to D7 |
+|  | 25-26 | Connects DI to D8 |
+|  | 28-29 | Connects DI to D9 |
+|  | 31-32 | Connects DI to D10 |
+|  | 34-35 | Connects DI to D11 |
+|  | 37-38 | Connects DI to D12 |
+|  | 40-41 | Connects DI to D13 |
+|  | 43-44 | Connects DI to D14 |
+|  | 46-47 | Connects DI to D15 |
+|  | 2-3 | Connects RO to D0 |
+|  | 5-6* | Connects RO to D1 |
+|  | 8-9 | Connects RO to D2 |
+|  | 11-12 | Connects RO to D3 |
+|  | 14-15 | Connects RO to D4 |
+|  | 17-18 | Connects RO to D5 |
+|  | 20-21 | Connects RO to D6 |
+|  | 23-24 | Connects RO to D7 |
+|  | 26-27 | Connects RO to D8 |
+|  | 29-30 | Connects RO to D9 |
+|  | 32-33 | Connects RO to D10 |
+|  | 35-36 | Connects RO to D11 |
+|  | 38-39 | Connects RO to D12 |
+|  | 41-42 | Connects RO to D13 |
+|  | 44-45 | Connects RO to D14 |
+|  | 47-48 | Connects RO to D15 |
 
 Note: *indicates default jumper state.
 
@@ -161,47 +161,47 @@ PCB layout can affect the performance of the transceiver in conditions with high
 
 ## Ordering Information
 
-| PART NUMBER    | TYPE   |
-|----------------|--------|
+| PART NUMBER | TYPE |
+| - | - |
 | MAX33071ESHLD# | EV Kit |
 
 #Denotes RoHS-compliant.
 
 ## MAX33071E Shield EV Kit Bill of Materials
 
-| REF_DES        |   QTY | MFG PART #                                                                                | VALUE          | DESCRIPTION                                                                                                             |
-|----------------|-------|-------------------------------------------------------------------------------------------|----------------|-------------------------------------------------------------------------------------------------------------------------|
-| A, B           |     2 | 5127                                                                                      | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLUE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |
-| C1             |     1 | GRM155R60J106ME44; GRM155R60J106ME47; C1005X5R0J106M050BC; CL05A106MQ5NUN; C0402C106M9PAC | 10UF           | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 6.3V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                               |
-| C2-C4          |     3 | C0402C104J4RAC; GCM155R71C104JA55                                                         | 0.1UF          | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 16V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R                       |
-| C5             |     1 | C1005X7R1E473K050BC; GRM155R71E473K; GCM155R71E473KA55                                    | 0.047UF        | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.047UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC                                    |
-| C6             |     1 | C0402C101K5GAC; C1005C0G1H101K050BA                                                       | 100PF          | CAPACITOR; SMT; 0402; CERAMIC; 100pF; 50V; 10%; C0G; -55degC to + 125degC; 0 +/-30PPM/degC                              |
-| DE, DI, RE, RO |     4 | 5012                                                                                      | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| IOREF          |     1 | 5125                                                                                      | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BROWN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| J1, J4         |     2 | SSQ-108-24-G-S                                                                            | SSQ-108-24-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 8PINS ;                                             |
-| J2             |     1 | SSQ-106-24-G-S                                                                            | SSQ-106-24-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 6PINS ;                                             |
-| J3             |     1 | SSQ-110-24-G-S                                                                            | SSQ-110-24-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 10PINS ;                                            |
+| REF_DES | QTY | MFG PART # | VALUE | DESCRIPTION |
+| - | - | - | - | - |
+| A, B | 2 | 5127 | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLUE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| C1 | 1 | GRM155R60J106ME44; GRM155R60J106ME47; C1005X5R0J106M050BC; CL05A106MQ5NUN; C0402C106M9PAC | 10UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 6.3V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| C2-C4 | 3 | C0402C104J4RAC; GCM155R71C104JA55 | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 16V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C5 | 1 | C1005X7R1E473K050BC; GRM155R71E473K; GCM155R71E473KA55 | 0.047UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.047UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC |
+| C6 | 1 | C0402C101K5GAC; C1005C0G1H101K050BA | 100PF | CAPACITOR; SMT; 0402; CERAMIC; 100pF; 50V; 10%; C0G; -55degC to + 125degC; 0 +/-30PPM/degC |
+| DE, DI, RE, RO | 4 | 5012 | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| IOREF | 1 | 5125 | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BROWN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| J1, J4 | 2 | SSQ-108-24-G-S | SSQ-108-24-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 8PINS ; |
+| J2 | 1 | SSQ-106-24-G-S | SSQ-106-24-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 6PINS ; |
+| J3 | 1 | SSQ-110-24-G-S | SSQ-110-24-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 10PINS ; |
 
 Evaluates: MAX33071E/MAX33070E
 
 ## MAX33071E Shield EV Kit Bill of Materials (continued)
 
-| REF_DES                     |   QTY | MFG PART #                  | VALUE          | DESCRIPTION                                                                                                                                                                        |
-|-----------------------------|-------|-----------------------------|----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J5                          |     1 | OSTTA024163                 | OSTTA024163    | CONNECTOR; FEMALE; THROUGH HOLE; 5.08MM TERM BLOCK CONNECTOR; STRAIGHT; 2PINS; -30 DEGC TO +105 DEGC                                                                               |
-| JU1-JU3                     |     3 | PEC04SAAN                   | PEC04SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS                                                                                                                          |
-| JU4, JU11                   |     2 | PEC03SAAN                   | PEC03SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                                                                          |
-| JU5-JU7, JU9, JU10          |     5 | PCC02SAAN                   | PCC02SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC                                                                                           |
-| JU8                         |     1 | TSW-116-07-T-T              | TSW-116-07-T-T | CONNECTOR; MALE; THROUGH HOLE; 0.025IN SQ POST HEADER; STRAIGHT; 48PINS                                                                                                            |
-| R3-R6                       |     4 | ERJ-2GE0R00                 | 0              | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                                                                                               |
-| R7-R9                       |     3 | CRCW120660R0KNEAIF          | 60             | RESISTOR; 1206; 60 OHM; 10%; 200PPM; 0.25W; THICK FILM                                                                                                                             |
-| SU1-SU3, SU5, SU6, SU8-SU10 |     8 | S1100-B;SX1100- B;STC02SYAN | SX1100-B       | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED                                                                            |
-| TP18, TP19                  |     2 | 5011                        | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                            |
-| U1                          |     1 | MAX33071EASA+               | MAX33071EASA+  | EVKIT PART - IC; MAX33071E; CI25 - 70V FAULT PROTECTED HALF DUPLEX RS-485; TRANSCEIVER; PACKAGE OUTLINE DRAWING: 21-0041; LAND PATTERN NUMBER: 90-0096; PACKAGE CODE: S8+4; NSOIC8 |
-| U2                          |     1 | MAX14931FASE+               | MAX14931FASE+  | IC; DISO; 3/1 CHANNEL; 150MBPS; DEFAULT LOW; 2.75KVRMS DIGITAL ISOLATOR; NSOIC16 150MIL                                                                                            |
-| VCC_EXT                     |     1 | 5010                        | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                                                                              |
-| PCB                         |     1 | MAX33071ESHIELD             | PCB            | PCB:MAX33071ESHIELD                                                                                                                                                                |
-| D1, D2                      |     0 | SM15T30CA                   | 25.6V          | DIODE; TVS; SMC (DO-214AB); VRM=25.6V; IPP=36A                                                                                                                                     |
+| REF_DES | QTY | MFG PART # | VALUE | DESCRIPTION |
+| - | - | - | - | - |
+| J5 | 1 | OSTTA024163 | OSTTA024163 | CONNECTOR; FEMALE; THROUGH HOLE; 5.08MM TERM BLOCK CONNECTOR; STRAIGHT; 2PINS; -30 DEGC TO +105 DEGC |
+| JU1-JU3 | 3 | PEC04SAAN | PEC04SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS |
+| JU4, JU11 | 2 | PEC03SAAN | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| JU5-JU7, JU9, JU10 | 5 | PCC02SAAN | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC |
+| JU8 | 1 | TSW-116-07-T-T | TSW-116-07-T-T | CONNECTOR; MALE; THROUGH HOLE; 0.025IN SQ POST HEADER; STRAIGHT; 48PINS |
+| R3-R6 | 4 | ERJ-2GE0R00 | 0 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |
+| R7-R9 | 3 | CRCW120660R0KNEAIF | 60 | RESISTOR; 1206; 60 OHM; 10%; 200PPM; 0.25W; THICK FILM |
+| SU1-SU3, SU5, SU6, SU8-SU10 | 8 | S1100-B;SX1100- B;STC02SYAN | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| TP18, TP19 | 2 | 5011 | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| U1 | 1 | MAX33071EASA+ | MAX33071EASA+ | EVKIT PART - IC; MAX33071E; CI25 - 70V FAULT PROTECTED HALF DUPLEX RS-485; TRANSCEIVER; PACKAGE OUTLINE DRAWING: 21-0041; LAND PATTERN NUMBER: 90-0096; PACKAGE CODE: S8+4; NSOIC8 |
+| U2 | 1 | MAX14931FASE+ | MAX14931FASE+ | IC; DISO; 3/1 CHANNEL; 150MBPS; DEFAULT LOW; 2.75KVRMS DIGITAL ISOLATOR; NSOIC16 150MIL |
+| VCC_EXT | 1 | 5010 | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| PCB | 1 | MAX33071ESHIELD | PCB | PCB:MAX33071ESHIELD |
+| D1, D2 | 0 | SM15T30CA | 25.6V | DIODE; TVS; SMC (DO-214AB); VRM=25.6V; IPP=36A |
 
 ## MAX33071E Shield EV Kit Schematic Diagram
 
@@ -229,9 +229,9 @@ MAX33071E Shield EV Kit PCB Layout Diagram-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION              | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------|-----------------|
-|                 0 | 3/21            | Release for market intro | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/21 | Release for market intro | - |
 
 Arduino is a registered trademark of Arduino, LLC. Mbed is a trademark of Arm Limited (or its subsidiaries) in the US and/or elsewhere
 

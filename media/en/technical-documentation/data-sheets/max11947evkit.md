@@ -59,16 +59,16 @@ Evaluates: MAX11947
 
 ## MAX11947 EV Kit Files
 
-| FILE                     | DESCRIPTION                      |
-|--------------------------|----------------------------------|
-| MAX11947EVKit.exe        | EV kit control application       |
-| MAX11947EVKit.exe.config | XML configuration file           |
-| MAX11947EVKit.pdb        | Program debug database           |
-| MaximStyle.dll           | Application extension            |
-| MaximStyle.pdb           | Debug database                   |
-| RegisterView.xml         | XML SPI register definition file |
-| unins000.dat             | Uninstall data file              |
-| unins000.exe             | Uninstall application            |
+| FILE | DESCRIPTION |
+| - | - |
+| MAX11947EVKit.exe | EV kit control application |
+| MAX11947EVKit.exe.config | XML configuration file |
+| MAX11947EVKit.pdb | Program debug database |
+| MaximStyle.dll | Application extension |
+| MaximStyle.pdb | Debug database |
+| RegisterView.xml | XML SPI register definition file |
+| unins000.dat | Uninstall data file |
+| unins000.exe | Uninstall application |
 
 Ordering Information appears at end of data sheet.
 
@@ -99,16 +99,16 @@ The MAX11947 EV kit contains two fully assembled and tested  surface-mount  boar
 
 Figure 2. MAX11947 EV Kit Board-Jumper Locations
 
-| JUMPER   | POSITION   |
-|----------|------------|
-| J2       | 1-2        |
-| J3       | 1-2        |
-| J4       | Open       |
-| J5       | 2-3        |
-| J6       | 2-3        |
-| J7       | 1-2        |
-| J8       | 1-2        |
-| J9       | 1-2        |
+| JUMPER | POSITION |
+| - | - |
+| J2 | 1-2 |
+| J3 | 1-2 |
+| J4 | Open |
+| J5 | 2-3 |
+| J6 | 2-3 |
+| J7 | 1-2 |
+| J8 | 1-2 |
+| J9 | 1-2 |
 
 <!-- image -->
 
@@ -185,15 +185,15 @@ The SPI signals from the MAX32625PICO are limited to 3.3V operation, thus restri
 
 ## Table 2. LED Indicator Functions
 
-| LED ID   | COLOR   | FUNCTION             |
-|----------|---------|----------------------|
-| DS1      | YELLOW  | Manual scan selected |
-| DS2      | YELLOW  | Manual scan active   |
-| DS3      | GREEN   | P0 selected          |
-| DS4      | GREEN   | P1 selected          |
-| DS5      | GREEN   | P2 selected          |
-| DS6      | GREEN   | P3 selected          |
-| DS7-DS10 | RED     | Undefined            |
+| LED ID | COLOR | FUNCTION |
+| - | - | - |
+| DS1 | YELLOW | Manual scan selected |
+| DS2 | YELLOW | Manual scan active |
+| DS3 | GREEN | P0 selected |
+| DS4 | GREEN | P1 selected |
+| DS5 | GREEN | P2 selected |
+| DS6 | GREEN | P3 selected |
+| DS7-DS10 | RED | Undefined |
 
 Operation  of  the  PCB  at  VL  levels  other  than  3.3V requires the user to make several modifications. First, a SPI controller is suggested which can tolerate the target supply  levels  with  appropriate  VIH  and  VIL  capabilities. Second the SPI and RX/TX logic signals must be disconnected from the PICO module. These signals are disconnected  by  removing  resistors  placed  in  series  between the module and the MAX11947. The RXOUT connection (RXD), routed through R31, should be opened by removing the 1kΩ resistor. All the other signals use SMT foot -prints with copper shorts. These are opened by carefully cutting and removing the copper foil on the surface of the board between the component pads. Damage to the SMT pads  should  be  minimized  to  support  reconnecting  the PICO module at a later time.
 
@@ -227,24 +227,24 @@ The numerous jumpers on the PCB provide the flexibility to change the operating 
 
 ## Table 3. Jumper Functions
 
-| JUMPER   | POSITION   | FUNCTION                                            |
-|----------|------------|-----------------------------------------------------|
-| J2       | 1-2        | VCC connected to on-board source                    |
-|          | 2-3        | VCC connected to EXT_VCC test point                 |
-| J3       | 1-2        | VL connection to the MAX11947                       |
-|          | -          | VL current meter connection for the MAX11947        |
-| J4       | -          | XTAL2 connected to Y1, oscillator enabled           |
-|          | 1-2        | XTAL2 connected to GND, apply 8.704MHz at SYNC_IN   |
-| J5       | 1-2        | External reference mode, XTAL1 connected to SYNC_IN |
-|          | 2-3        | XTAL1 connected to Y1, oscillator enabled           |
-| J6       | 1-2        | On-board VCC option connected to 3.3V               |
-|          | 2-3        | On-board VCC option connected to 5V                 |
-| J7       | 1-2        | VL source connected to on-board 3.3V                |
-|          | 2-3        | VL source connected to EXT_VL test point            |
-| J8       | 1-2        | On-board VL used for RS-485 supply                  |
-|          | 2-3        | EXT_RS485 test point connected for RS-485 supply    |
-| J9       | -          | RS-485 GND reference Isolated from board GND        |
-|          | 1-2        | RS-485 GND connected to board GND                   |
+| JUMPER | POSITION | FUNCTION |
+| - | - | - |
+| J2 | 1-2 | VCC connected to on-board source |
+|  | 2-3 | VCC connected to EXT_VCC test point |
+| J3 | 1-2 | VL connection to the MAX11947 |
+|  | - | VL current meter connection for the MAX11947 |
+| J4 | - | XTAL2 connected to Y1, oscillator enabled |
+|  | 1-2 | XTAL2 connected to GND, apply 8.704MHz at SYNC_IN |
+| J5 | 1-2 | External reference mode, XTAL1 connected to SYNC_IN |
+|  | 2-3 | XTAL1 connected to Y1, oscillator enabled |
+| J6 | 1-2 | On-board VCC option connected to 3.3V |
+|  | 2-3 | On-board VCC option connected to 5V |
+| J7 | 1-2 | VL source connected to on-board 3.3V |
+|  | 2-3 | VL source connected to EXT_VL test point |
+| J8 | 1-2 | On-board VL used for RS-485 supply |
+|  | 2-3 | EXT_RS485 test point connected for RS-485 supply |
+| J9 | - | RS-485 GND reference Isolated from board GND |
+|  | 1-2 | RS-485 GND connected to board GND |
 
 ## Detailed Description of Software
 
@@ -334,13 +334,13 @@ Figure 10. MAX11947 EV Kit Tool Register Map Tab
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| NDKAmerica, Inc                        | 408-428-0800 | www.ndk.com                 |
-| Susumu International USA               | 208-328-0307 | www.susumu-usa.com          |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| NDKAmerica, Inc | 408-428-0800 | www.ndk.com |
+| Susumu International USA | 208-328-0307 | www.susumu-usa.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -348,8 +348,8 @@ Indicate that you are using the MAX11947 when contacting these component supplie
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX11947EVKIT# | EV Kit |
 
 Evaluates: MAX11947
@@ -358,41 +358,41 @@ Evaluates: MAX11947
 
 ## MAX11947 EV Kit Bill of Materials
 
-| ITEM     | REF_DES                             | DNI/DNP   | QTY   | MFG PART #                                                                                                                                   | MANUFACTURER                                 | VALUE          | DESCRIPTION                                                                                                               |
-|----------|-------------------------------------|-----------|-------|----------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------|----------------|---------------------------------------------------------------------------------------------------------------------------|
-| 1        | C1, C5, C27-C29                     | -         | 5     | 885012206071;CGJ3E2X7R1E104K080AA; C1608X7R1E104K080AA;C0603C104K3RAC; GRM188R71E104KA01;C1608X7R1E104K; 06033C104KAT2A;CGA3E2X7R1E104K080AA | WURTH ELECTRONICS INC; TDK;TDK;KEMET;AVX;TDK | 0.1UF          | CAPACITOR; SMT; 0603; CERAMIC; 0.1uF; 25V; 10%; X7R; -55degC to + 125degC; +/-15% from -55degC to +125degC                |
-| 2        | C2, C3                              | -         | 2     | C0402C390J5GAC; GRM1555C1H390JA01                                                                                                            | KEMET;MURATA                                 | 39PF           | CAPACITOR; SMT; 0402; CERAMIC; 39pF; 50V; 5%; C0G; -55degC to + 125degC; 0 +/-30PPM/degC                                  |
-| 3        | C4, C30, C31                        | -         | 3     | UMK107AB7105KA;CC0603KRX7R9BB105                                                                                                             | TAIYO YUDEN;YAGEO                            | 1UF            | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                  |
-| 4        | C6, C32                             | -         | 2     | C1608X5R1A106K080AC                                                                                                                          | TDK                                          | 10UF           | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 10V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R                          |
-| 5        | C7-C10                              | -         | 4     | C0402S471K5RAC; GRM155R71H471K; GRM155R71H471KA01;C1005X7R1H471K050BA                                                                        | KEMET;MURATA; MURATA;TDK                     | 470PF          | CAPACITOR; SMT (0402); CERAMIC CHIP; 470PF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                |
-| 6        | C11-C14                             | -         | 4     | TMK105BJ104KV; GRM155R61E104KA87                                                                                                             | TAIYO YUDEN;MURATA                           | 0.1UF          | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R                                 |
-| 7        | DIR, RXD, TXD                       | -         | 3     | 5011                                                                                                                                         | KEYSTONE                                     | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;   |
-| 8        | DS1, DS2                            | -         | 2     | LTST-C190YKT                                                                                                                                 | LITE-ON ELECTRONICS INC.                     | LTST-C190YKT   | DIODE; LED; STANDARD; YELLOW; SMT (0603); PIV=5.0V; IF=0.02A; -55 DEGC TO +85 DEGC                                        |
-| 9        | DS3-DS6                             | -         | 4     | LTST-C190GKT                                                                                                                                 | LITE-ON ELECTRONICS INC.                     | LTST-C190GKT   | DIODE; LED; WATER CLEAR GREEN; SMT (0603); VF=2.1V; IF=0.03A; -55 DEGC TO +85 DEGC                                        |
-| 10       | DS7-DS10                            | -         | 4     | LTST-C190EKT                                                                                                                                 | LITE-ON ELECTRONICS INC.                     | LTST-C190EKT   | DIODE; LED; STANDARD; RED; SMT (0603); PIV=2V; IF=0.02A                                                                   |
-| 11       | EXT_GND, EXT_RS485, EXT_VCC, EXT_VL | -         | 4     | 5010                                                                                                                                         | KEYSTONE                                     | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                     |
-| 12       | J1, J10                             | -         | 2     | PEC06SAAN                                                                                                                                    | SULLINS ELECTRONICS CORP.                    | PEC06SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 6PINS                                                                 |
-| 13       | J2, J5                              | -         | 2     | TSW-103-07-T-S                                                                                                                               | SAMTEC                                       | TSW-103-07-T-S | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 3PINS                                                          |
-| 14       | J3, J4                              | -         | 2     | TSW-102-07-T-S                                                                                                                               | SAMTEC                                       | TSW-102-07-T-S | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 2PINS; -55 DEGC TO +105 DEGC                                   |
-| 15       | J6-J8                               | -         | 3     | PEC03SAAN                                                                                                                                    | SULLINS                                      | PEC03SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                 |
-| 16       | J9                                  | -         | 1     | PEC02SAAN                                                                                                                                    | SULLINS                                      | PEC02SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                                 |
-| 17       | P0-P3, SYNC_IN, SYNC_OUT            | -         | 6     | 132322                                                                                                                                       | AMPHENOL                                     | 132322         | CONNECTOR; FEMALE; BOARDMOUNT; SMA END LAUNCH RECEPT. JACK;0.25IN SQUARE FLANGE; 0.062IN BOARD THICKNESS; STRAIGHT; 5PINS |
-| 18       | R1                                  | -         | 1     | PLT0603Z2500AS                                                                                                                               | VISHAY DALE                                  | 250            | RESISTOR; 0603; 250 OHM; 0.05%; 5PPM; 0.15W; THIN FILM                                                                    |
-| 19       | R3                                  | -         | 1     | CRCW060349R9FK                                                                                                                               | VISHAY DALE                                  | 49.9           | RESISTOR; 0603; 49.9 OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                   |
-| 20       | R4-R15                              | -         | 12    | CRCW06030000Z0                                                                                                                               | VISHAY DALE                                  | 0              | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.1W; THICK FILM                                                                       |
-| 21       | R16-R18, R21-R27                    | -         | 10    | CRCW0603499RFK;RK73H1J4990FT; ERJ-3EKF4990;RC1608F4990                                                                                       | KOA;VISHAY;PANASONIC; SAMSUNG                | 499            | RESISTOR; 0603; 499 OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                    |
-| 22       | R19, R20                            | -         | 2     | TNPW060310K0BE; RN731JTTD1002B                                                                                                               | VISHAY DALE; KOA SPEER ELECTRONICS           | 10K            | RESISTOR; 0603; 10K OHM; 0.1%; 25PPM; 0.1W; THICK FILM                                                                    |
-| 23       | R28, R29                            | -         | 2     | CRCW0603120RFK                                                                                                                               | VISHAY DALE                                  | 120            | RESISTOR, 0603, 120 OHM, 1%, 100PPM, 0.10W, THICK FILM                                                                    |
-| 24       | R30, R31                            | -         | 2     | RR0816P-102-B-T5;PCF0603R-1K0B                                                                                                               | SUSUMU CO LTD; TT ELECTRONICS                | 1K             | RESISTOR; 0603; 1K OHM; 0.1%; 25PPM; 0.063W; METAL FILM                                                                   |
-| 25       | U1                                  | -         | 1     | MAX11947GTP+                                                                                                                                 | MAXIM                                        | MAX11947GTP+   | IC; UCON; 4 CHANNEL AISG INTEGRATED MODEM; TQFN20-EP                                                                      |
-| 26       | U2                                  | -         | 1     | MAX7320ATE+                                                                                                                                  | MAXIM                                        | MAX7320ATE+    | IC; INFC; I2C PORT EXPANDER WITH EIGHT PUSH-PULL OUTPUT; TQFN16-EP                                                        |
-| 27       | U3                                  | -         | 1     | MAX32625PICO                                                                                                                                 | MAXIM                                        | MAX32625PICO   | MODULE; BOARD; MAX32625PICO BOARD DESIGN FOR MAX32625 ARM CORTEX-M4F; BOARD; LAMINATED PLASTIC WITH COPPER CLAD           |
-| 28       | U4                                  | -         | 1     | MAX14852GWE+                                                                                                                                 | MAXIM                                        | MAX14852       | EVKIT PART-IC; PACKAGE CODE: W16M+10; OUTLINE DRAWING NO.: 21-0042; LAND PATTERN DRAWING NO.: 90-0107; WSOIC16 300MIL     |
-| 29       | Y1                                  | -         | 1     | SSL87040N1HS188F0-0                                                                                                                          | HONG KONG CRYSTALS                           | 8.704MHZ       | CRYSTAL; SMT; 18PF; 8.704MHZ; +/-30PPM; +/-50PPM ;                                                                        |
-| 30       | PCB                                 | -         | 1     | MAX11947                                                                                                                                     | MAXIM                                        | PCB            | PCB:MAX11947                                                                                                              |
-| 31       | R39                                 | DNP       | 0     | CRCW06030000Z0                                                                                                                               | VISHAY DALE                                  | 0              | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.1W; THICK FILM TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN;                    |
-| 33       | C15-C26                             | DNP       | 0     | N/A                                                                                                                                          | N/A                                          | OPEN           | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                                                                                  |
-| 34 TOTAL | R2, R32-R38                         | DNP       | 0 88  | N/A                                                                                                                                          | N/A                                          | SHORT          | PACKAGE OUTLINE 0603 RESISTOR                                                                                             |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1, C5, C27-C29 | - | 5 | 885012206071;CGJ3E2X7R1E104K080AA; C1608X7R1E104K080AA;C0603C104K3RAC; GRM188R71E104KA01;C1608X7R1E104K; 06033C104KAT2A;CGA3E2X7R1E104K080AA | WURTH ELECTRONICS INC; TDK;TDK;KEMET;AVX;TDK | 0.1UF | CAPACITOR; SMT; 0603; CERAMIC; 0.1uF; 25V; 10%; X7R; -55degC to + 125degC; +/-15% from -55degC to +125degC |
+| 2 | C2, C3 | - | 2 | C0402C390J5GAC; GRM1555C1H390JA01 | KEMET;MURATA | 39PF | CAPACITOR; SMT; 0402; CERAMIC; 39pF; 50V; 5%; C0G; -55degC to + 125degC; 0 +/-30PPM/degC |
+| 3 | C4, C30, C31 | - | 3 | UMK107AB7105KA;CC0603KRX7R9BB105 | TAIYO YUDEN;YAGEO | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 4 | C6, C32 | - | 2 | C1608X5R1A106K080AC | TDK | 10UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 10V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| 5 | C7-C10 | - | 4 | C0402S471K5RAC; GRM155R71H471K; GRM155R71H471KA01;C1005X7R1H471K050BA | KEMET;MURATA; MURATA;TDK | 470PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 470PF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 6 | C11-C14 | - | 4 | TMK105BJ104KV; GRM155R61E104KA87 | TAIYO YUDEN;MURATA | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| 7 | DIR, RXD, TXD | - | 3 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 8 | DS1, DS2 | - | 2 | LTST-C190YKT | LITE-ON ELECTRONICS INC. | LTST-C190YKT | DIODE; LED; STANDARD; YELLOW; SMT (0603); PIV=5.0V; IF=0.02A; -55 DEGC TO +85 DEGC |
+| 9 | DS3-DS6 | - | 4 | LTST-C190GKT | LITE-ON ELECTRONICS INC. | LTST-C190GKT | DIODE; LED; WATER CLEAR GREEN; SMT (0603); VF=2.1V; IF=0.03A; -55 DEGC TO +85 DEGC |
+| 10 | DS7-DS10 | - | 4 | LTST-C190EKT | LITE-ON ELECTRONICS INC. | LTST-C190EKT | DIODE; LED; STANDARD; RED; SMT (0603); PIV=2V; IF=0.02A |
+| 11 | EXT_GND, EXT_RS485, EXT_VCC, EXT_VL | - | 4 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| 12 | J1, J10 | - | 2 | PEC06SAAN | SULLINS ELECTRONICS CORP. | PEC06SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 6PINS |
+| 13 | J2, J5 | - | 2 | TSW-103-07-T-S | SAMTEC | TSW-103-07-T-S | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 3PINS |
+| 14 | J3, J4 | - | 2 | TSW-102-07-T-S | SAMTEC | TSW-102-07-T-S | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 2PINS; -55 DEGC TO +105 DEGC |
+| 15 | J6-J8 | - | 3 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 16 | J9 | - | 1 | PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| 17 | P0-P3, SYNC_IN, SYNC_OUT | - | 6 | 132322 | AMPHENOL | 132322 | CONNECTOR; FEMALE; BOARDMOUNT; SMA END LAUNCH RECEPT. JACK;0.25IN SQUARE FLANGE; 0.062IN BOARD THICKNESS; STRAIGHT; 5PINS |
+| 18 | R1 | - | 1 | PLT0603Z2500AS | VISHAY DALE | 250 | RESISTOR; 0603; 250 OHM; 0.05%; 5PPM; 0.15W; THIN FILM |
+| 19 | R3 | - | 1 | CRCW060349R9FK | VISHAY DALE | 49.9 | RESISTOR; 0603; 49.9 OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| 20 | R4-R15 | - | 12 | CRCW06030000Z0 | VISHAY DALE | 0 | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.1W; THICK FILM |
+| 21 | R16-R18, R21-R27 | - | 10 | CRCW0603499RFK;RK73H1J4990FT; ERJ-3EKF4990;RC1608F4990 | KOA;VISHAY;PANASONIC; SAMSUNG | 499 | RESISTOR; 0603; 499 OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| 22 | R19, R20 | - | 2 | TNPW060310K0BE; RN731JTTD1002B | VISHAY DALE; KOA SPEER ELECTRONICS | 10K | RESISTOR; 0603; 10K OHM; 0.1%; 25PPM; 0.1W; THICK FILM |
+| 23 | R28, R29 | - | 2 | CRCW0603120RFK | VISHAY DALE | 120 | RESISTOR, 0603, 120 OHM, 1%, 100PPM, 0.10W, THICK FILM |
+| 24 | R30, R31 | - | 2 | RR0816P-102-B-T5;PCF0603R-1K0B | SUSUMU CO LTD; TT ELECTRONICS | 1K | RESISTOR; 0603; 1K OHM; 0.1%; 25PPM; 0.063W; METAL FILM |
+| 25 | U1 | - | 1 | MAX11947GTP+ | MAXIM | MAX11947GTP+ | IC; UCON; 4 CHANNEL AISG INTEGRATED MODEM; TQFN20-EP |
+| 26 | U2 | - | 1 | MAX7320ATE+ | MAXIM | MAX7320ATE+ | IC; INFC; I2C PORT EXPANDER WITH EIGHT PUSH-PULL OUTPUT; TQFN16-EP |
+| 27 | U3 | - | 1 | MAX32625PICO | MAXIM | MAX32625PICO | MODULE; BOARD; MAX32625PICO BOARD DESIGN FOR MAX32625 ARM CORTEX-M4F; BOARD; LAMINATED PLASTIC WITH COPPER CLAD |
+| 28 | U4 | - | 1 | MAX14852GWE+ | MAXIM | MAX14852 | EVKIT PART-IC; PACKAGE CODE: W16M+10; OUTLINE DRAWING NO.: 21-0042; LAND PATTERN DRAWING NO.: 90-0107; WSOIC16 300MIL |
+| 29 | Y1 | - | 1 | SSL87040N1HS188F0-0 | HONG KONG CRYSTALS | 8.704MHZ | CRYSTAL; SMT; 18PF; 8.704MHZ; +/-30PPM; +/-50PPM ; |
+| 30 | PCB | - | 1 | MAX11947 | MAXIM | PCB | PCB:MAX11947 |
+| 31 | R39 | DNP | 0 | CRCW06030000Z0 | VISHAY DALE | 0 | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.1W; THICK FILM TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; |
+| 33 | C15-C26 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR |
+| 34 TOTAL | R2, R32-R38 | DNP | 0 88 | N/A | N/A | SHORT | PACKAGE OUTLINE 0603 RESISTOR |
 
 Evaluates: MAX11947
 
@@ -444,9 +444,9 @@ MAX11947 EV Kit PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/20            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

@@ -7,14 +7,14 @@ The MAX16807 evaluation kit (EV kit) is an 8-channel, constant-current LED drive
 
 The MAX16807 EV kit operates with supply voltages up to  16V.  The  EV  kit  circuit  also  features  PWM  dimming and shutdown control input PC pads. The MAX16807 EV kit is a fully assembled and tested board.
 
-| DESIGNATION           |   QTY | DESCRIPTION                                                                            |
-|-----------------------|-------|----------------------------------------------------------------------------------------|
-| C1, C2                |     2 | 22µF ±20%, 50V electrolytic capacitors (D-case) Panasonic EEEFK1H220P                  |
-| C3, C4, C12, C13, C15 |     5 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
-| C5                    |     1 | 560pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H561J TDK C1608C0G1H561J   |
-| C6                    |     1 | 150pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H151J TDK C1608C0G1H151J   |
-| C7                    |     1 | 10pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H100J TDK C1608C0G1H100J    |
-| C8                    |     1 | 100pF ±10%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101K TDK C1608C0G1H101K  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 22µF ±20%, 50V electrolytic capacitors (D-case) Panasonic EEEFK1H220P |
+| C3, C4, C12, C13, C15 | 5 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| C5 | 1 | 560pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H561J TDK C1608C0G1H561J |
+| C6 | 1 | 150pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H151J TDK C1608C0G1H151J |
+| C7 | 1 | 10pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H100J TDK C1608C0G1H100J |
+| C8 | 1 | 100pF ±10%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101K TDK C1608C0G1H101K |
 
 ## Features
 
@@ -30,70 +30,70 @@ The MAX16807 EV kit operates with supply voltages up to  16V.  The  EV  kit  cir
 
 ## Ordering Information
 
-| PART           | TEMP RANGE    | IC PACKAGE    |
-|----------------|---------------|---------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX16807EVKIT+ | 0°C to +70°C* | 28 TSSOP-EP** |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                             |
-|---------------|-------|-----------------------------------------------------------------------------------------|
-| C9            |     1 | 1µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31MR71H105K TDK C3216X7R1H105K     |
-| C10, C11      |     2 | 22µF ±20%, 35V electrolytic capacitors (C-case) Panasonic EEEFK1V220R                   |
-| C14           |     1 | 1µF ±10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C105K TDK C1608X5R1C105K     |
-| C16           |     1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H103K TDK C1608X7R1H103K  |
-| C17-C24       |     8 | 1000pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H102K TDK C1608X7R1H102K |
-| C25           |     0 | Not installed, ceramic capacitor (0603)                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C9 | 1 | 1µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31MR71H105K TDK C3216X7R1H105K |
+| C10, C11 | 2 | 22µF ±20%, 35V electrolytic capacitors (C-case) Panasonic EEEFK1V220R |
+| C14 | 1 | 1µF ±10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C105K TDK C1608X5R1C105K |
+| C16 | 1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H103K TDK C1608X7R1H103K |
+| C17-C24 | 8 | 1000pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H102K TDK C1608X7R1H102K |
+| C25 | 0 | Not installed, ceramic capacitor (0603) |
 
 ## MAX16807 Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| D1            |     1 | 40V, 1A Schottky diode (SMA) Central Semiconductor CMSH1-40ML LEAD FREE |
-| D2-D5         |     4 | 6.2V dual zener diodes (SOT23) Diodes Inc. AZ23C6V2-7-F                 |
-| D6            |     1 | 30V, 30mA Schottky diode (SOD523) Diodes Inc. SDM03U40                  |
-| D7            |     1 | 75V, 300mA fast switching diode (SOD323) Diodes Inc. 1N4148WS           |
-| D8            |     1 | 33V zener diode (SOD323) Diodes Inc. MMSZ5257BS                         |
-| J1            |     1 | 10-pin header                                                           |
-| L1            |     1 | 33µH, 2.3A inductor Coilcraft MSS1038-333ML                             |
-| N1            |     1 | 40V, 3.5A n-channel MOSFET (SOT23) Vishay Si2318DS-E3                   |
-| Q1            |     1 | 40V, 600mA npn small signal transistor (SOT523) Diodes Inc. MMBT2222AT  |
-| R1            |     1 | 200k Ω ±1% resistor (0603)                                              |
-| R2            |     1 | 8.45k Ω ±1% resistor (0603)                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | 40V, 1A Schottky diode (SMA) Central Semiconductor CMSH1-40ML LEAD FREE |
+| D2-D5 | 4 | 6.2V dual zener diodes (SOT23) Diodes Inc. AZ23C6V2-7-F |
+| D6 | 1 | 30V, 30mA Schottky diode (SOD523) Diodes Inc. SDM03U40 |
+| D7 | 1 | 75V, 300mA fast switching diode (SOD323) Diodes Inc. 1N4148WS |
+| D8 | 1 | 33V zener diode (SOD323) Diodes Inc. MMSZ5257BS |
+| J1 | 1 | 10-pin header |
+| L1 | 1 | 33µH, 2.3A inductor Coilcraft MSS1038-333ML |
+| N1 | 1 | 40V, 3.5A n-channel MOSFET (SOT23) Vishay Si2318DS-E3 |
+| Q1 | 1 | 40V, 600mA npn small signal transistor (SOT523) Diodes Inc. MMBT2222AT |
+| R1 | 1 | 200k Ω ±1% resistor (0603) |
+| R2 | 1 | 8.45k Ω ±1% resistor (0603) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| R3            |     1 | 15 Ω ±5% resistor (0603)                                          |
-| R4, R13       |     2 | 22k Ω ±1% resistors (0603)                                        |
-| R5            |     1 | 1.2k Ω ±1% resistor (0603)                                        |
-| R6            |     1 | 17.4k Ω ±1% resistor (0603)                                       |
-| R7            |     1 | 365 Ω ±1% resistor (0603)                                         |
-| R8            |     0 | Not installed, resistor (1206)                                    |
-| R9            |     1 | 0.11 Ω ±1%, 0.5W resistor (1206) IRC, Inc. LRC-LR1206LF-01-R110-F |
-| R10           |     1 | 330k Ω ±1% resistor (0603)                                        |
-| R11           |     1 | 75k Ω ±1% resistor (0603)                                         |
-| R12, R15      |     2 | 10k Ω ±1% resistors (0603)                                        |
-| R14           |     1 | 2.21k Ω ±1% resistor (0603)                                       |
-| U1            |     1 | MAX16807AUI+ (28-pin TSSOP-EP)                                    |
-| U2            |     1 | Dual Schmitt trigger inverter (SC70-6) TI SN74LVC2G14DCKT         |
-| U3            |     1 | -50V, -100mA pnp digital transistor (SC59) Diodes Inc. DDTA114WKA |
-| U4            |     1 | 50V, 100mA npn digital transistor (SC59) Diodes Inc. DDTC114WKA   |
-| --            |     1 | PCB: MAX16807 Evaluation Kit+                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R3 | 1 | 15 Ω ±5% resistor (0603) |
+| R4, R13 | 2 | 22k Ω ±1% resistors (0603) |
+| R5 | 1 | 1.2k Ω ±1% resistor (0603) |
+| R6 | 1 | 17.4k Ω ±1% resistor (0603) |
+| R7 | 1 | 365 Ω ±1% resistor (0603) |
+| R8 | 0 | Not installed, resistor (1206) |
+| R9 | 1 | 0.11 Ω ±1%, 0.5W resistor (1206) IRC, Inc. LRC-LR1206LF-01-R110-F |
+| R10 | 1 | 330k Ω ±1% resistor (0603) |
+| R11 | 1 | 75k Ω ±1% resistor (0603) |
+| R12, R15 | 2 | 10k Ω ±1% resistors (0603) |
+| R14 | 1 | 2.21k Ω ±1% resistor (0603) |
+| U1 | 1 | MAX16807AUI+ (28-pin TSSOP-EP) |
+| U2 | 1 | Dual Schmitt trigger inverter (SC70-6) TI SN74LVC2G14DCKT |
+| U3 | 1 | -50V, -100mA pnp digital transistor (SC59) Diodes Inc. DDTA114WKA |
+| U4 | 1 | 50V, 100mA npn digital transistor (SC59) Diodes Inc. DDTC114WKA |
+| -- | 1 | PCB: MAX16807 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| Central Semiconductor | 631-435-1110 | www.centralsemi.com   |
-| Coilcraft, Inc.       | 847-639-6400 | www.coilcraft.com     |
-| Diodes Inc.           | 805-446-4800 | www.diodes.com        |
-| IRC, Inc.             | 361-992-7900 | www.irctt.com         |
-| Murata Mfg. Co., Ltd  | 770-436-1300 | www.murata.com        |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com |
-| Panasonic Corp.       | 800-344-2112 | www.panasonic.com     |
-| Vishay                | 203-268-6261 | www.vishay.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Diodes Inc. | 805-446-4800 | www.diodes.com |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
+| Murata Mfg. Co., Ltd | 770-436-1300 | www.murata.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Vishay | 203-268-6261 | www.vishay.com |
 
 Note:
 

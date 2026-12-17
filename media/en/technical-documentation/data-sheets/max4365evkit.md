@@ -5,21 +5,21 @@ The MAX4365 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                      |
-|---------------|-------|------------------------------------------------------------------|
-| A1            |     1 | MAX4365EUA (8-pin µMAX)                                          |
-| C1            |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C104K  |
-| C2            |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (1206) TDK C3216X5R0J106M  |
-| C3            |     1 | 1.0µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J105K |
-| C4            |     1 | 0.033µF ±5%, 50V C0G ceramic capacitor (1206) TDK C3216C0G1H333J |
-| C5            |     0 | Not installed (0603)                                             |
-| IN            |     1 | Right-angle phono jack (red)                                     |
-| JU1           |     1 | 2-pin header                                                     |
-| R1, R2        |     2 | 20k Ω ±1% resistors (0805)                                       |
-| R3-R6         |     4 | 100k Ω ±5% resistors (0603)                                      |
-| None          |     1 | Shunt (JU1)                                                      |
-| None          |     1 | MAX4365 PC board                                                 |
-| U1            |     1 | MAX4365ETA (8-pin thin QFN)                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| A1 | 1 | MAX4365EUA (8-pin µMAX) |
+| C1 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C104K |
+| C2 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (1206) TDK C3216X5R0J106M |
+| C3 | 1 | 1.0µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J105K |
+| C4 | 1 | 0.033µF ±5%, 50V C0G ceramic capacitor (1206) TDK C3216C0G1H333J |
+| C5 | 0 | Not installed (0603) |
+| IN | 1 | Right-angle phono jack (red) |
+| JU1 | 1 | 2-pin header |
+| R1, R2 | 2 | 20k Ω ±1% resistors (0805) |
+| R3-R6 | 4 | 100k Ω ±5% resistors (0603) |
+| None | 1 | Shunt (JU1) |
+| None | 1 | MAX4365 PC board |
+| U1 | 1 | MAX4365ETA (8-pin thin QFN) |
 
 <!-- image -->
 
@@ -36,9 +36,9 @@ The MAX4365 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX4365EVKIT | 0°C to +70°C | 8 Thin QFN   |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX4365EVKIT | 0°C to +70°C | 8 Thin QFN |
 
 ## Quick Start
 
@@ -67,9 +67,9 @@ tions are completed.
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| TDK        | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Please indicate that you are using the MAX4365 when contacting these component suppliers.
 
@@ -93,11 +93,11 @@ Jumper JU1 controls the MAX4365's shutdown pin (SHDN). The shutdown function can
 
 ## Table 1. JU1 Jumper Selection
 
-| JUMPER   | SHUNT POSITION                                                    | EV KIT FUNCTION                                              |
-|----------|-------------------------------------------------------------------|--------------------------------------------------------------|
-| JU1      | Installed (SHDN = high)                                           | Shutdown mode                                                |
-| JU1      | None (SHDN = low)                                                 | EV kit enabled                                               |
-| JU1      | None. External controller connected to SHDN pad (TTL/CMOS input). | SHDN driven by external controller. Shutdown is active high. |
+| JUMPER | SHUNT POSITION | EV KIT FUNCTION |
+| - | - | - |
+| JU1 | Installed (SHDN = high) | Shutdown mode |
+| JU1 | None (SHDN = low) | EV kit enabled |
+| JU1 | None. External controller connected to SHDN pad (TTL/CMOS input). | SHDN driven by external controller. Shutdown is active high. |
 
 <!-- image -->
 

@@ -19,8 +19,8 @@ The kit operates from a single +5V supply, and links to an IBM-compatible person
 
 ## Ordering Information
 
-| PART            | TEMP.RANGE   | BOARDTYPE                 |
-|-----------------|--------------|---------------------------|
+| PART | TEMP.RANGE | BOARDTYPE |
+| - | - | - |
 | MAX132EVKIT-DIP | 0°℃ to +70°℃ | Plastic DIP-- ThroughHole |
 
 ## EV Kit
@@ -35,30 +35,30 @@ Call toll free 1-800-998-8800 for free samples or literature.
 
 ## MAX132 Evaluation Kit
 
-| DESIGNATION                               |   QTY | DESCRIPTION                     |
-|-------------------------------------------|-------|---------------------------------|
-| C3,C4, C8,C9                              |     4 | 15pFceramic capacitors          |
-| C31                                       |     1 | 0.047uFmonolithic capacitor     |
-| C5,C16, C17, C18,C21,C22, C27,C28,C29,C30 |    10 | 0.1μF 50Vmonolithic capacitors  |
-| C10,C15,C23                               |       | 1.0μF 50V monolithic capacitors |
-| C13                                       |     1 | 4700pFpolystyrenecapacitor      |
-| C14                                       |       | 0.1μFpolypropylene capacitor    |
-| C12                                       |     1 | 4.7μFelectrolytic capacitor     |
-| C11, C24, C26                             |     1 | 10uF electrolytic capacitors    |
-| C19                                       |     1 | 100uFelectrolyticcapacitor      |
-| CR1                                       |     1 | 1N4001diode                     |
-| F1                                        |     1 | 0.5A picofuse                   |
-| J1                                        |     1 | 2-pinpowerconnector             |
-| J2                                        |     1 | DB25right-angle connector       |
-| J3                                        |     1 | 26-pin IDC header               |
-| JU3                                       |     1 | 2-pin jumper header             |
-| R6                                        |     1 | 604kΩ 1% resistor               |
-| R8                                        |     1 | 120kΩ 1% resistor               |
-| R9                                        |     1 | 40.2kQ 1% resistor              |
-| R10                                       |     1 | 100kΩ 1% resistor               |
-| R11                                       |     1 | 100kΩ trim pot                  |
-| R12                                       |     1 | 510Ω5%resistor                  |
-| R13                                       |     1 | 1.13kΩ 1% resistor              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C3,C4, C8,C9 | 4 | 15pFceramic capacitors |
+| C31 | 1 | 0.047uFmonolithic capacitor |
+| C5,C16, C17, C18,C21,C22, C27,C28,C29,C30 | 10 | 0.1μF 50Vmonolithic capacitors |
+| C10,C15,C23 |  | 1.0μF 50V monolithic capacitors |
+| C13 | 1 | 4700pFpolystyrenecapacitor |
+| C14 |  | 0.1μFpolypropylene capacitor |
+| C12 | 1 | 4.7μFelectrolytic capacitor |
+| C11, C24, C26 | 1 | 10uF electrolytic capacitors |
+| C19 | 1 | 100uFelectrolyticcapacitor |
+| CR1 | 1 | 1N4001diode |
+| F1 | 1 | 0.5A picofuse |
+| J1 | 1 | 2-pinpowerconnector |
+| J2 | 1 | DB25right-angle connector |
+| J3 | 1 | 26-pin IDC header |
+| JU3 | 1 | 2-pin jumper header |
+| R6 | 1 | 604kΩ 1% resistor |
+| R8 | 1 | 120kΩ 1% resistor |
+| R9 | 1 | 40.2kQ 1% resistor |
+| R10 | 1 | 100kΩ 1% resistor |
+| R11 | 1 | 100kΩ trim pot |
+| R12 | 1 | 510Ω5%resistor |
+| R13 | 1 | 1.13kΩ 1% resistor |
 
 ## Quick Reference
 
@@ -71,30 +71,30 @@ Setup and operation of the MAx132 EV kit involves the following steps:
 
 ## Component List
 
-| R14     |   1 | 10.2kQ1%resistor                                     |
-|---------|-----|------------------------------------------------------|
-| RP1,RP2 |   2 | 10kQ2 10-pin 9-resistor SIP                          |
-| S1      |   1 | Power switch                                         |
-| U1      |   1 | MAX132                                               |
-| U2      |   1 | 74HCT138                                             |
-| U3      |   1 | ICL7660                                              |
-| U4      |   1 | 74HCT373                                             |
-| U5      |   1 | 80C32                                                |
-| U6      |   1 | MAX699                                               |
-| U7      |   1 | MAX233                                               |
-| U8      |   1 | 74HC7266                                             |
-| U9      |   1 | 27C64                                                |
-| U10     |   1 | 6264LP                                               |
-| U11     |   1 | MAX872                                               |
-| Y1      |   1 | 11.059MHz crystal                                    |
-| Y2      |   1 | 32.768kHzcrystal                                     |
-| N.A.    |   1 | 28-pin,0.600"IC socket for EPROM                     |
-| N.A.    |   1 | Shunt                                                |
-| N.A.    |   4 | Mountingposts                                        |
-| N.A.    |   8 | 4-40× 1/4" screws                                    |
-| N.A.    |   4 | Rubberfeet                                           |
-| N.A.    |   1 | 8.5"X5.0"printed circuit board                       |
-| N.A.    |   1 | 8.5"×5.0"blankcircuit board for ground plane(shield) |
+| R14 | 1 | 10.2kQ1%resistor |
+| - | - | - |
+| RP1,RP2 | 2 | 10kQ2 10-pin 9-resistor SIP |
+| S1 | 1 | Power switch |
+| U1 | 1 | MAX132 |
+| U2 | 1 | 74HCT138 |
+| U3 | 1 | ICL7660 |
+| U4 | 1 | 74HCT373 |
+| U5 | 1 | 80C32 |
+| U6 | 1 | MAX699 |
+| U7 | 1 | MAX233 |
+| U8 | 1 | 74HC7266 |
+| U9 | 1 | 27C64 |
+| U10 | 1 | 6264LP |
+| U11 | 1 | MAX872 |
+| Y1 | 1 | 11.059MHz crystal |
+| Y2 | 1 | 32.768kHzcrystal |
+| N.A. | 1 | 28-pin,0.600"IC socket for EPROM |
+| N.A. | 1 | Shunt |
+| N.A. | 4 | Mountingposts |
+| N.A. | 8 | 4-40× 1/4" screws |
+| N.A. | 4 | Rubberfeet |
+| N.A. | 1 | 8.5"X5.0"printed circuit board |
+| N.A. | 1 | 8.5"×5.0"blankcircuit board for ground plane(shield) |
 
 - cated activeport to agreewith the cable location (menu-driven).
 5. Connect a +5.0V supply to the MAX132 EV kit printed circuit board and turn on the power.
@@ -142,16 +142,16 @@ Aresistordividerisconnected totheMAx132's inputso thataninputof±5.12Visreducedt
 
 ## Table 1. 80C32 Port 1 Bit Functions
 
-| BIT   | DESIGNATION   | FUNCTION                                                                                        |
-|-------|---------------|-------------------------------------------------------------------------------------------------|
-| P1.0  | TIC-TOC       | Continuoustransitions to the MAx699forwatchdogcontrol                                           |
-| P1.1  | A2D-CS        | MAX132 chip-select driver                                                                       |
-| P1.2  | A2D-DIN       | Data to the MAX132 DIN pin                                                                      |
-| P1.3  | A2D-DOUT      | Data from the MAX132 DOUT pin                                                                   |
-| P1.4  | A2D-SCLK      | ClocksignalforMAx132data transfer                                                               |
-| P1.5  | A2D-EOC       | End-of-conversion signal from theMAX132                                                         |
-| P1.6  | Not used      |                                                                                                 |
-| P1.7  | 60Hz/50Hz     | Normallyhightosignify60Hz jumperacrossJU2toselect operation.Ground by placing a 50Hz operation. |
+| BIT | DESIGNATION | FUNCTION |
+| - | - | - |
+| P1.0 | TIC-TOC | Continuoustransitions to the MAx699forwatchdogcontrol |
+| P1.1 | A2D-CS | MAX132 chip-select driver |
+| P1.2 | A2D-DIN | Data to the MAX132 DIN pin |
+| P1.3 | A2D-DOUT | Data from the MAX132 DOUT pin |
+| P1.4 | A2D-SCLK | ClocksignalforMAx132data transfer |
+| P1.5 | A2D-EOC | End-of-conversion signal from theMAX132 |
+| P1.6 | Not used |  |
+| P1.7 | 60Hz/50Hz | Normallyhightosignify60Hz jumperacrossJU2toselect operation.Ground by placing a 50Hz operation. |
 
 ## MAX872Reference
 
@@ -191,33 +191,33 @@ Theoutputmodeiseithernormalorextended.The normal modedoesnotdisplaythethreeexten
 
 Table 2. Output Values (Offset Corrected)
 
-| Input Device   | Displayed Reading   | Decimal Counts   |
-|----------------|---------------------|------------------|
-| +640mV         | +A000               | +40960*          |
-| +576mV         | +9000               | +36864*          |
-| +545mV         | +8840               | +34880*          |
-| +512mV         | +8000               | +32768           |
-| +448mV         | +7000               | +28672           |
-| +384mV         | +6000               | +24576           |
-| +320mV         | +5000               | +20480           |
-| +256mV         | +4000               | +16384           |
-| +192mV         | +3000               | +12288           |
-| +128mV         | +2000               | +8192            |
-| +64mV          | +1000               | +4096            |
-| +15uV          | +0001               | +1               |
-| 0              | +0000               | 0                |
-| -15μV          | -FFFF               | -1               |
-| -64mV          | -F000               | -4096            |
-| -128mV         | -E000               | -8192            |
-| -192mV         | -D000               | -12288           |
-| -256mV         | -C000               | -16384           |
-| -320mV         | -B000               | -20480           |
-| -384mV         | -A000               | -24576           |
-| -448mV         | -9000               | -28672           |
-| -512mV         | -8000               | -32768           |
-| -545mV         | -77C0               | -34880*          |
-| -576mV         | -7000               | -36864*          |
-| -640mV         | -6000               | -40960*          |
+| Input Device | Displayed Reading | Decimal Counts |
+| - | - | - |
+| +640mV | +A000 | +40960* |
+| +576mV | +9000 | +36864* |
+| +545mV | +8840 | +34880* |
+| +512mV | +8000 | +32768 |
+| +448mV | +7000 | +28672 |
+| +384mV | +6000 | +24576 |
+| +320mV | +5000 | +20480 |
+| +256mV | +4000 | +16384 |
+| +192mV | +3000 | +12288 |
+| +128mV | +2000 | +8192 |
+| +64mV | +1000 | +4096 |
+| +15uV | +0001 | +1 |
+| 0 | +0000 | 0 |
+| -15μV | -FFFF | -1 |
+| -64mV | -F000 | -4096 |
+| -128mV | -E000 | -8192 |
+| -192mV | -D000 | -12288 |
+| -256mV | -C000 | -16384 |
+| -320mV | -B000 | -20480 |
+| -384mV | -A000 | -24576 |
+| -448mV | -9000 | -28672 |
+| -512mV | -8000 | -32768 |
+| -545mV | -77C0 | -34880* |
+| -576mV | -7000 | -36864* |
+| -640mV | -6000 | -40960* |
 
 *Soft Overrange Operation
 
@@ -362,10 +362,10 @@ TwofunctionsarealteredbyjumpersontheMAx132EV kitprintedcircuitboard.JumperJU2sel
 
 ## Table3.EVKitJumperSelections
 
-| JUMPER NUMBER   | FUNCTION           | JUMPER OPEN   | JUMPER SHORTED   |
-|-----------------|--------------------|---------------|------------------|
-| JU2             | 50Hz/60HzOperation | 60Hz          | 50Hz             |
-| JU3             | WatchdogFunction   | Disabled      | Enabled          |
+| JUMPER NUMBER | FUNCTION | JUMPER OPEN | JUMPER SHORTED |
+| - | - | - | - |
+| JU2 | 50Hz/60HzOperation | 60Hz | 50Hz |
+| JU3 | WatchdogFunction | Disabled | Enabled |
 
 ## MAX132 Evaluation Kit
 

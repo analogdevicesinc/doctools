@@ -95,36 +95,36 @@ Figure 4. Simplified Connection Diagram for Evaluating the MAX14851 in an Isolat
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14851EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
 
 ## MAX14851 EV Kit Bill of Materials
 
-|   ITEM | REF_DES        | DNI/DNP   |   QTY | MFGPART#                                                         | MANUFACTURER                  | VALUE          | DESCRIPTION                                                                                                                   |
-|--------|----------------|-----------|-------|------------------------------------------------------------------|-------------------------------|----------------|-------------------------------------------------------------------------------------------------------------------------------|
-|      1 | C1             | -         |     1 | TMK212BBJ106KG-T; CL21A106KAFN3N                                 | TAIYO YUDEN                   | 10µF           | CAPACITOR; SMT (0805); CERAMIC CHIP; 10µF; 25V; TOL = 10%; MODEL = ; TG = -55°C TO +85°C; TC = X5R                            |
-|      2 | C2             | -         |     1 | C0603C105K4RAC; GRM188R71C105KA12; C1608X7R1C105K; EMK107B7105KA | KEMET/MURATA/ TDK/TAIYO YUDEN | 1µF            | CAPACITOR; SMT (0603); CERAMIC CHIP; 1µF; 16V; TOL = 10%; MODEL = ; TG = -55°C TO +125°C; TC = X7R                            |
-|      3 | C3             | -         |     1 | GRM219R71E105K                                                   | MURATA                        | 1µF            | CAPACITOR; SMT (0805); CERAMIC CHIP; 1µF; 25V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R                                      |
-|      4 | C4             | -         |     1 | GRM21BR71A475KA73; LMK212B7475KG-T; C2012X7R1A475K125AC          | MURATA; TAIYO YUDEN; TDK      | 4.7µF          | CAPACITOR; SMT (0805); CERAMIC CHIP; 4.7µF; 10V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R                                    |
-|      5 | C5, C6         | -         |     2 | GCJ188R71H104KA12; GCM188R71H104K; CGA3E2X7R1H104K080AA          | MURATA; TDK                   | 0.1µF          | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R; AUTO                              |
-|      6 | C7             | -         |     1 | GRM188R60J105KA01                                                | MURATA                        | 1µF            | CAPACITOR; SMT (0603); CERAMIC CHIP; 1µF; 6.3V; TOL = 10%; MODEL = GRM SERIES; TG = -55°C TO +85°C; TC = X5R;                 |
-|      7 | D2, D3         | -         |     2 | MBR140SFT1G                                                      | ON SEMICONDUCTOR              | MBR140SFT1G    | DIODE; SCH; SMT (SOD-123FL); PIV = 40V; IF = 1A                                                                               |
-|      8 | J1, J2         | -         |     2 | TSW-102-23-G-S                                                   | SAMTEC                        | TSW-102-23-G-S | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 2PINS; -55°C TO +125°C                                                         |
-|      9 | J3             | -         |     1 | TSW-103-23-G-S                                                   | SAMTEC                        | TSW-103-23-G-S | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 3PINS; -55°C TO +125°C                                                         |
-|     10 | R5-R8          | -         |     4 | CRCW06032K0FK; ERJ-3EKF2001V                                     | VISHAY DALE/PANASONIC         | 2K             | RESISTOR, 0603, 2K Ω , 1%, 100PPM, 0.10W, THICK FILM                                                                          |
-|     11 | T1             | -         |     1 | 750315090                                                        | WURTH ELECTRONICS INC         | 750315090      | TRANSFORMER; SMT; 1:1; MID-PPMAX PUSH-PULL TRANSFORMER;                                                                       |
-|     12 | TP1, TP24      | -         |     2 | 5010                                                             | KEYSTONE                      | N/A            | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE;                                                                            |
-|     13 | TP2, TP21-TP23 | -         |     4 | 5011                                                             | KEYSTONE                      | N/A            | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-|     14 | TP3-TP14       | -         |    12 | 5012                                                             | KEYSTONE                      | N/A            | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-|     15 | U1             | -         |     1 | MAX14851AEE+                                                     | MAXIM                         | MAX14851AEE+   | EVKIT PART-IC; DISO; SIX-CHANNEL DIGITAL ISOLATOR; QSOP16                                                                     |
-|     16 | U2             | -         |     1 | MAX8881EUT33+                                                    | MAXIM                         | MAX8881EUT33   | IC; VREG; ULTRA-LOW-IQ, LOW-DROPOUT LINEAR REGULATORS WITH POK; SOT23-6                                                       |
-|     17 | U3             | -         |     1 | MAX258ATA+                                                       | MAXIM                         | MAX258ATA+     | IC; DRV; 0.5A; PUSH-PULL TRANSFORMER DRIVER FOR ISOLATED POWER SUPPLY; TDFN8-EP 2X3                                           |
-|     18 | PCB            | -         |     1 | MAX14851                                                         | MAXIM                         | PCB            | PCB:MAX14851                                                                                                                  |
-|     19 | J4, J5         | DNP       |     0 | PBC08SAAN                                                        | SULLINS ELECTRONICS CORP.     | PBC08SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 8PINS; -65°C TO +125°C                                                    |
-|     20 | R1-R4          | DNP       |     0 | N/A                                                              | N/A                           | OPEN           | RESISTOR; 0603; OPEN; FORMFACTOR                                                                                              |
+| ITEM | REF_DES | DNI/DNP | QTY | MFGPART# | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1 | - | 1 | TMK212BBJ106KG-T; CL21A106KAFN3N | TAIYO YUDEN | 10µF | CAPACITOR; SMT (0805); CERAMIC CHIP; 10µF; 25V; TOL = 10%; MODEL = ; TG = -55°C TO +85°C; TC = X5R |
+| 2 | C2 | - | 1 | C0603C105K4RAC; GRM188R71C105KA12; C1608X7R1C105K; EMK107B7105KA | KEMET/MURATA/ TDK/TAIYO YUDEN | 1µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1µF; 16V; TOL = 10%; MODEL = ; TG = -55°C TO +125°C; TC = X7R |
+| 3 | C3 | - | 1 | GRM219R71E105K | MURATA | 1µF | CAPACITOR; SMT (0805); CERAMIC CHIP; 1µF; 25V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R |
+| 4 | C4 | - | 1 | GRM21BR71A475KA73; LMK212B7475KG-T; C2012X7R1A475K125AC | MURATA; TAIYO YUDEN; TDK | 4.7µF | CAPACITOR; SMT (0805); CERAMIC CHIP; 4.7µF; 10V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R |
+| 5 | C5, C6 | - | 2 | GCJ188R71H104KA12; GCM188R71H104K; CGA3E2X7R1H104K080AA | MURATA; TDK | 0.1µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R; AUTO |
+| 6 | C7 | - | 1 | GRM188R60J105KA01 | MURATA | 1µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1µF; 6.3V; TOL = 10%; MODEL = GRM SERIES; TG = -55°C TO +85°C; TC = X5R; |
+| 7 | D2, D3 | - | 2 | MBR140SFT1G | ON SEMICONDUCTOR | MBR140SFT1G | DIODE; SCH; SMT (SOD-123FL); PIV = 40V; IF = 1A |
+| 8 | J1, J2 | - | 2 | TSW-102-23-G-S | SAMTEC | TSW-102-23-G-S | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 2PINS; -55°C TO +125°C |
+| 9 | J3 | - | 1 | TSW-103-23-G-S | SAMTEC | TSW-103-23-G-S | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 3PINS; -55°C TO +125°C |
+| 10 | R5-R8 | - | 4 | CRCW06032K0FK; ERJ-3EKF2001V | VISHAY DALE/PANASONIC | 2K | RESISTOR, 0603, 2K Ω , 1%, 100PPM, 0.10W, THICK FILM |
+| 11 | T1 | - | 1 | 750315090 | WURTH ELECTRONICS INC | 750315090 | TRANSFORMER; SMT; 1:1; MID-PPMAX PUSH-PULL TRANSFORMER; |
+| 12 | TP1, TP24 | - | 2 | 5010 | KEYSTONE | N/A | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; |
+| 13 | TP2, TP21-TP23 | - | 4 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 14 | TP3-TP14 | - | 12 | 5012 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 15 | U1 | - | 1 | MAX14851AEE+ | MAXIM | MAX14851AEE+ | EVKIT PART-IC; DISO; SIX-CHANNEL DIGITAL ISOLATOR; QSOP16 |
+| 16 | U2 | - | 1 | MAX8881EUT33+ | MAXIM | MAX8881EUT33 | IC; VREG; ULTRA-LOW-IQ, LOW-DROPOUT LINEAR REGULATORS WITH POK; SOT23-6 |
+| 17 | U3 | - | 1 | MAX258ATA+ | MAXIM | MAX258ATA+ | IC; DRV; 0.5A; PUSH-PULL TRANSFORMER DRIVER FOR ISOLATED POWER SUPPLY; TDFN8-EP 2X3 |
+| 18 | PCB | - | 1 | MAX14851 | MAXIM | PCB | PCB:MAX14851 |
+| 19 | J4, J5 | DNP | 0 | PBC08SAAN | SULLINS ELECTRONICS CORP. | PBC08SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 8PINS; -65°C TO +125°C |
+| 20 | R1-R4 | DNP | 0 | N/A | N/A | OPEN | RESISTOR; 0603; OPEN; FORMFACTOR |
 
 Evaluates: MAX14851
 
@@ -156,9 +156,9 @@ MAX14851 EV Kit-PCB Silkscreen Bottom Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/17           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/17 | Initial release | - |
 
 For information on other Maxim Integrated products, visit Maxim Integrated's website at www.maximintegrated.com.
 

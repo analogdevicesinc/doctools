@@ -19,18 +19,18 @@ Vgg1, Vgg2: Optional Gate Bias
 
 ## Electrical Specifications, T A = +25° C, Vdd = 5V, Vgg1 = Vgg2 = Open
 
-| Parameter                                |   Min. | Typ.      |   Max. |   Min. | Typ.       |   Max. |   Min. | Typ.        |   Max. |   Min. | Typ.        |   Max. | Units   |
-|------------------------------------------|--------|-----------|--------|--------|------------|--------|--------|-------------|--------|--------|-------------|--------|---------|
-| Frequency Range                          |        | 7.0 - 8.0 |        |        | 8.0 - 12.5 |        |        | 12.5 - 14.0 |        |        | 14.0 - 15.5 |        | GHz     |
-| Gain                                     |   12.5 | 15        |        |   13.5 | 16         |        |   12.5 | 15          |        |     11 | 13.5        |        | dB      |
-| Gain Variation Over Temperature          |        | 0.015     |   0.02 |        | 0.015      |   0.02 |        | 0.015       |   0.02 |        | 0.015       |   0.02 | dB/ °C  |
-| Input Return Loss                        |        | 9         |        |        | 13         |        |        | 16          |        |        | 16          |        | dB      |
-| Output Return Loss                       |        | 14        |        |        | 17         |        |        | 20          |        |        | 17          |        | dB      |
-| Output Power for 1 dB Compression (P1dB) |   15.5 | 18.5      |        |     16 | 19         |        |     17 | 20          |        |     16 | 19          |        | dBm     |
-| Saturated Output Power (Psat)            |        | 19.5      |        |        | 20.5       |        |        | 21.5        |        |        | 20.5        |        | dBm     |
-| Output Third Order Intercept (IP3)       |        | 29        |        |        | 30         |        |        | 30          |        |        | 30          |        | dBm     |
-| Noise Figure                             |        | 4.5       |        |        | 4.5        |        |        | 4.5         |        |        | 4.5         |        | dB      |
-| Supply Current (Idd)                     |        | 90        |    115 |        | 90         |    115 |        | 90          |    115 |        | 90          |    115 | mA      |
+| Parameter | Min. | Typ. | Max. | Min. | Typ. | Max. | Min. | Typ. | Max. | Min. | Typ. | Max. | Units |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Frequency Range |  | 7.0 - 8.0 |  |  | 8.0 - 12.5 |  |  | 12.5 - 14.0 |  |  | 14.0 - 15.5 |  | GHz |
+| Gain | 12.5 | 15 |  | 13.5 | 16 |  | 12.5 | 15 |  | 11 | 13.5 |  | dB |
+| Gain Variation Over Temperature |  | 0.015 | 0.02 |  | 0.015 | 0.02 |  | 0.015 | 0.02 |  | 0.015 | 0.02 | dB/ °C |
+| Input Return Loss |  | 9 |  |  | 13 |  |  | 16 |  |  | 16 |  | dB |
+| Output Return Loss |  | 14 |  |  | 17 |  |  | 20 |  |  | 17 |  | dB |
+| Output Power for 1 dB Compression (P1dB) | 15.5 | 18.5 |  | 16 | 19 |  | 17 | 20 |  | 16 | 19 |  | dBm |
+| Saturated Output Power (Psat) |  | 19.5 |  |  | 20.5 |  |  | 21.5 |  |  | 20.5 |  | dBm |
+| Output Third Order Intercept (IP3) |  | 29 |  |  | 30 |  |  | 30 |  |  | 30 |  | dBm |
+| Noise Figure |  | 4.5 |  |  | 4.5 |  |  | 4.5 |  |  | 4.5 |  | dB |
+| Supply Current (Idd) |  | 90 | 115 |  | 90 | 115 |  | 90 | 115 |  | 90 | 115 | mA |
 
 v04.1019
 
@@ -134,15 +134,15 @@ Additive Phase Noise Vs Offset Frequency, RF Frequency = 8 GHz, RF Input Power =
 
 ## Absolute Maximum Ratings
 
-| Drain Bias Voltage (Vdd)                                    | +5.5 V         |
-|-------------------------------------------------------------|----------------|
-| Gate Bias Voltage (Vgg1,Vgg2)                               | -8 to 0V       |
-| RF Input Power (RFIN) (Vdd = +5 Vdc)                        | +15 dBm        |
-| Channel Temperature                                         | 175 °C         |
-| Continuous Pdiss (T = 85 °C) (derate 7.5 mW/°C above 85 °C) | 0.67W          |
-| Thermal Resistance (channel to ground paddle)               | 133 °C/W       |
-| Storage Temperature                                         | -65 to +150 °C |
-| Operating Temperature                                       | -40 to +85 °C  |
+| Drain Bias Voltage (Vdd) | +5.5 V |
+| - | - |
+| Gate Bias Voltage (Vgg1,Vgg2) | -8 to 0V |
+| RF Input Power (RFIN) (Vdd = +5 Vdc) | +15 dBm |
+| Channel Temperature | 175 °C |
+| Continuous Pdiss (T = 85 °C) (derate 7.5 mW/°C above 85 °C) | 0.67W |
+| Thermal Resistance (channel to ground paddle) | 133 °C/W |
+| Storage Temperature | -65 to +150 °C |
+| Operating Temperature | -40 to +85 °C |
 
 <!-- image -->
 
@@ -154,10 +154,10 @@ Additive Phase Noise Vs Offset Frequency, RF Frequency = 8 GHz, RF Input Power =
 
 ## Package Information
 
-| Part Number   | Package Body Material   | Lead Finish   | Package Marking [1]   |
-|---------------|-------------------------|---------------|-----------------------|
-| HMC441LM1     | Plastic                 | Gold plated   | H441 XXXX             |
-| HMC441LM1TR   | Plastic                 | Gold plated   | H441 XXXX             |
+| Part Number | Package Body Material | Lead Finish | Package Marking [1] |
+| - | - | - | - |
+| HMC441LM1 | Plastic | Gold plated | H441 XXXX |
+| HMC441LM1TR | Plastic | Gold plated | H441 XXXX |
 
 [1] 4-Digit lot number XXXX
 
@@ -179,13 +179,13 @@ v04.1019
 
 ## Typical Supply Current vs. Vdd
 
-|   Vdd (V) |   Idd (mA) |
-|-----------|------------|
-|      +5.5 |         92 |
-|      +5.0 |         90 |
-|      +4.5 |         88 |
-|      +3.3 |         83 |
-|      +3.0 |         82 |
+| Vdd (V) | Idd (mA) |
+| - | - |
+| +5.5 | 92 |
+| +5.0 | 90 |
+| +4.5 | 88 |
+| +3.3 | 83 |
+| +3.0 | 82 |
 
 Note:  Amplifier will operate over full voltage range shown above
 
@@ -193,14 +193,14 @@ Note:  Amplifier will operate over full voltage range shown above
 
 ## Pin Descriptions
 
-| Pin Number   | Function   | Description                                                                                                                                  | Interface Schematic   |
-|--------------|------------|----------------------------------------------------------------------------------------------------------------------------------------------|-----------------------|
-| 1, 3, 5      | N/C        | This pin may be connected to RF ground.                                                                                                      |                       |
-| 2            | Vdd        | Power Supply Voltage for the amplifier. An external bypass capacitor of 100 pF is recommended.                                               |                       |
-| 4            | RFOUT      | This pin is AC coupled and matched to 50 Ohms.                                                                                               |                       |
-| 6, 7         | Vgg2, Vgg1 | Optional gate control for amplifier. If left open, the amplifier will run at standard current. Negative voltage applied will reduce current. |                       |
-| 8            | RFIN       | This pin is AC coupled and matched to 50 Ohms.                                                                                               |                       |
-|              | GND        | Package bottom must be connected to RF ground.                                                                                               |                       |
+| Pin Number | Function | Description | Interface Schematic |
+| - | - | - | - |
+| 1, 3, 5 | N/C | This pin may be connected to RF ground. |  |
+| 2 | Vdd | Power Supply Voltage for the amplifier. An external bypass capacitor of 100 pF is recommended. |  |
+| 4 | RFOUT | This pin is AC coupled and matched to 50 Ohms. |  |
+| 6, 7 | Vgg2, Vgg1 | Optional gate control for amplifier. If left open, the amplifier will run at standard current. Negative voltage applied will reduce current. |  |
+| 8 | RFIN | This pin is AC coupled and matched to 50 Ohms. |  |
+|  | GND | Package bottom must be connected to RF ground. |  |
 
 ## HMC441LM1
 
@@ -224,15 +224,15 @@ The  grounded  Co-Planar  Wave  Guide  (CPWG)  PCB  input/output  transitions  a
 
 ## Evaluation Circuit Board Layout Design Details
 
-| Layout Technique         | Micro Strip to CPWG         |
-|--------------------------|-----------------------------|
-| Material                 | Rogers 4003 with 1/2 oz, Cu |
-| Dielectric Thickness     | 0.008' (0.20 mm)            |
-| Microstrip Line Width    | 0.018' (0.46 mm)            |
-| CPWG Line Width          | 0.016' (0.41 mm)            |
-| CPWG Line to GND Gap     | 0.005' (0.13 mm)            |
-| Ground Via Hole Diameter | 0.008' (0.20 mm)            |
-| C1 - C3                  | 100 pF Capacitor, 0402 Pkg. |
+| Layout Technique | Micro Strip to CPWG |
+| - | - |
+| Material | Rogers 4003 with 1/2 oz, Cu |
+| Dielectric Thickness | 0.008' (0.20 mm) |
+| Microstrip Line Width | 0.018' (0.46 mm) |
+| CPWG Line Width | 0.016' (0.41 mm) |
+| CPWG Line to GND Gap | 0.005' (0.13 mm) |
+| Ground Via Hole Diameter | 0.008' (0.20 mm) |
+| C1 - C3 | 100 pF Capacitor, 0402 Pkg. |
 
 <!-- image -->
 

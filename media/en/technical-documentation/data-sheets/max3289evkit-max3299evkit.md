@@ -7,41 +7,41 @@
 
 The MAX3289 evaluation kit (EV kit) is an assembled, surface-mount demonstration board that provides easy optical and electrical evaluation of the MAX3289 1.25Gbps laser driver or the MAX3299 2.5Gbps laser driver in the common-anode configuration. This configuration allows evaluation of the MAX3289/MAX3299 with long-wavelength laser diodes. Long-wavelength (1310nm and greater) laser diodes are typically packaged with the laser diode's anode connected to the photodetector's cathode.
 
-| DESIGNATION                                    |   QTY | DESCRIPTION                                                         |
-|------------------------------------------------|-------|---------------------------------------------------------------------|
-| C7, C9, C10, C15, C16, C21, C26, C44, C48, C49 |    10 | 0.01µF, 10V min ±10% X7R ceramic capacitors (0402)                  |
-| C18                                            |     0 | Open, user supplied (0402)**                                        |
-| C24                                            |     1 | 10µF, 16V ±10% tantalum capacitor AVX TAJC106K016                   |
-| C33                                            |     1 | 0.01µF, 10V min ±10% X7R ceramic capacitor (0603)                   |
-| C50                                            |     1 | 0.1µF, 10V min ±10% X7R ceramic capacitor (0603)                    |
-| D2                                             |     0 | Open, user supplied (laser diode and photodiode assembly, Figure 1) |
-| L2                                             |     1 | Ferrite bead, included but not installed Murata BLM11HA102SG        |
-| L3, L6                                         |     2 | Ferrite beads Murata BLM11HA102SG                                   |
-| L7                                             |     1 | Ferrite bead Murata BLM11HA601SG                                    |
-| JU2                                            |     1 | 3-pin header (0.1in centers)                                        |
-| JU10                                           |     1 | 2-pin header (0.1in centers) Digi-Key S1012-36-ND                   |
-| J8, J9                                         |     2 | Test points Mouser 151-203                                          |
-| TP1, TP2, TP11, TP12, TP13                     |     5 | Test points Mouser 151-203                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C7, C9, C10, C15, C16, C21, C26, C44, C48, C49 | 10 | 0.01µF, 10V min ±10% X7R ceramic capacitors (0402) |
+| C18 | 0 | Open, user supplied (0402)** |
+| C24 | 1 | 10µF, 16V ±10% tantalum capacitor AVX TAJC106K016 |
+| C33 | 1 | 0.01µF, 10V min ±10% X7R ceramic capacitor (0603) |
+| C50 | 1 | 0.1µF, 10V min ±10% X7R ceramic capacitor (0603) |
+| D2 | 0 | Open, user supplied (laser diode and photodiode assembly, Figure 1) |
+| L2 | 1 | Ferrite bead, included but not installed Murata BLM11HA102SG |
+| L3, L6 | 2 | Ferrite beads Murata BLM11HA102SG |
+| L7 | 1 | Ferrite bead Murata BLM11HA601SG |
+| JU2 | 1 | 3-pin header (0.1in centers) |
+| JU10 | 1 | 2-pin header (0.1in centers) Digi-Key S1012-36-ND |
+| J8, J9 | 2 | Test points Mouser 151-203 |
+| TP1, TP2, TP11, TP12, TP13 | 5 | Test points Mouser 151-203 |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                       |
-|---------------|-------|---------------------------------------------------------------------------------------------------|
-| R1            |     1 | 0 Ω resistor (0402)                                                                               |
-| R6            |     1 | 115 Ω ±1% resistor (0402)                                                                         |
-| R7, R14       |     2 | 100k Ω variable resistors Bourns Digi-Key 3296W-104-ND                                            |
-| R8            |     1 | 50k Ω variable resistor Bourns Digi-Key 3296W-503-ND                                              |
-| R15, R40      |     2 | 36 Ω ±5% resistors (0603)                                                                         |
-| R16           |     1 | 18 Ω ±5% resistor (0402)                                                                          |
-| R17           |     1 | 24.9 Ω ±1% (0402)**                                                                               |
-| R19           |     1 | 49.9 Ω ±1% resistor (0402)                                                                        |
-| R27           |     1 | 6.8 Ω ±1% resistor (0402)                                                                         |
-| R39           |     1 | 1k Ω ±5% resistor (0402)                                                                          |
-| J11, J12, J16 |     3 | SMA connectors (edgemount) EFJohnson 142-0701-801 or Digi-Key J502-ND                             |
-| Q3            |     1 | Zetex FMMT491A                                                                                    |
-| Q7            |     1 | Zetex FMMT591A                                                                                    |
-| U1            |     2 | Installed: MAX3289CUE (16-pin TSSOP-EP); included but not installed: MAX3299CUE (16-pin TSSOP-EP) |
-| U6            |     1 | MAX4322EUK (5-pin SOT23)                                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 0 Ω resistor (0402) |
+| R6 | 1 | 115 Ω ±1% resistor (0402) |
+| R7, R14 | 2 | 100k Ω variable resistors Bourns Digi-Key 3296W-104-ND |
+| R8 | 1 | 50k Ω variable resistor Bourns Digi-Key 3296W-503-ND |
+| R15, R40 | 2 | 36 Ω ±5% resistors (0603) |
+| R16 | 1 | 18 Ω ±5% resistor (0402) |
+| R17 | 1 | 24.9 Ω ±1% (0402)** |
+| R19 | 1 | 49.9 Ω ±1% resistor (0402) |
+| R27 | 1 | 6.8 Ω ±1% resistor (0402) |
+| R39 | 1 | 1k Ω ±5% resistor (0402) |
+| J11, J12, J16 | 3 | SMA connectors (edgemount) EFJohnson 142-0701-801 or Digi-Key J502-ND |
+| Q3 | 1 | Zetex FMMT491A |
+| Q7 | 1 | Zetex FMMT591A |
+| U1 | 2 | Installed: MAX3289CUE (16-pin TSSOP-EP); included but not installed: MAX3299CUE (16-pin TSSOP-EP) |
+| U6 | 1 | MAX4322EUK (5-pin SOT23) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -63,9 +63,9 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX3289EVKIT | 0°C to +70°C  | 16 TSSOP-EP* |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3289EVKIT | 0°C to +70°C | 16 TSSOP-EP* |
 
 *Exposed Pad
 
@@ -113,14 +113,14 @@ modulation current is obtained. Turning the R8 potentiometer screw clockwise inc
 
 ## Table 1.  Adjustment and Control Descriptions
 
-| DESIGNATION   | NAME   | FUNCTION                                                                                                                                                                                                                                                                                                                                  |
-|---------------|--------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU2           | -      | Placing a jumper between pins 1 and 2 of JU2 applies power to the upper prestuffed circuit. Placing a jumper between pins 2 and 3 of JU2 applies power to the lower unstuffed circuit.                                                                                                                                                    |
-| JU10          | FLTDLY | Placing a jumper on JU10 disables the laser driver safety features.                                                                                                                                                                                                                                                                       |
-| R7            | R TC   | Potentiometer R7, in conjunction with potentiometer R8 (R MOD ), sets the temperature coefficient of the laser modulation current. Turn the potentiometer screw counterclock- wise to increase resistance. The temperature coefficient decreases when the poten- tiometer screw turns counterclockwise.                                   |
-| R8            | R MOD  | Potentiometer R8, in conjunction with potentiometer R7 (R TC ), sets the peak-to-peak amplitude of the laser modulation current. Turn the potentiometer screw counterclock- wise to increase resistance. The laser modulation current amplitude decreases when the potentiometer screws turn counterclockwise.                            |
-| R14           | R SET  | Potentiometer R14 adjusts the desired laser DC-current bias point. Potentiometer R14 sets the resistance from MD to ground. MD regulates to 1.77V. Turn the potentiometer screw clockwise to increase resistance. The total range is 0 to 100k Ω . The laser average power increases when the potentiometer screws turn counterclockwise. |
-| SP9, SP10     | -      | Short across these shunts with a bridge of solder when performing electrical evaluation.                                                                                                                                                                                                                                                  |
+| DESIGNATION | NAME | FUNCTION |
+| - | - | - |
+| JU2 | - | Placing a jumper between pins 1 and 2 of JU2 applies power to the upper prestuffed circuit. Placing a jumper between pins 2 and 3 of JU2 applies power to the lower unstuffed circuit. |
+| JU10 | FLTDLY | Placing a jumper on JU10 disables the laser driver safety features. |
+| R7 | R TC | Potentiometer R7, in conjunction with potentiometer R8 (R MOD ), sets the temperature coefficient of the laser modulation current. Turn the potentiometer screw counterclock- wise to increase resistance. The temperature coefficient decreases when the poten- tiometer screw turns counterclockwise. |
+| R8 | R MOD | Potentiometer R8, in conjunction with potentiometer R7 (R TC ), sets the peak-to-peak amplitude of the laser modulation current. Turn the potentiometer screw counterclock- wise to increase resistance. The laser modulation current amplitude decreases when the potentiometer screws turn counterclockwise. |
+| R14 | R SET | Potentiometer R14 adjusts the desired laser DC-current bias point. Potentiometer R14 sets the resistance from MD to ground. MD regulates to 1.77V. Turn the potentiometer screw clockwise to increase resistance. The total range is 0 to 100k Ω . The laser average power increases when the potentiometer screws turn counterclockwise. |
+| SP9, SP10 | - | Short across these shunts with a bridge of solder when performing electrical evaluation. |
 
 - 13) While monitoring the laser output, adjust R8 (RMOD) until  the  desired  modulation current is obtained. Turning the R8 potentiometer screw clockwise increases the laser modulation current.
 

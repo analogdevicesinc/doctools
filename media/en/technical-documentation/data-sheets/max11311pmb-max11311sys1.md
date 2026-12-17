@@ -54,18 +54,18 @@ The  MAX11311PMB#  Pmod  can  plug  directly  into  a Pmod-compatible  port  (co
 
 ## Table 1. Connector X1 (SPI Communication)
 
-| PIN   | SIGNAL   | DESCRIPTION                                                                      |
-|-------|----------|----------------------------------------------------------------------------------|
-| 1     | CS       | Chip Select. Assert low to enable the SPI interface.                             |
-| 2     | MOSI     | MAX11311 Serial Data Input                                                       |
-| 3     | MISO     | MAX11311 Serial-Data Output                                                      |
-| 4     | SCLK     | MAX11311 Serial-Clock Input                                                      |
-| 5, 11 | GND      | Ground                                                                           |
-| 6, 12 | +3.3V    | +3.3V Power Supplies                                                             |
-| 7     | INTB     | Interrupt Open-Drain Output. Asserted low when the MAX11300 issues an interrupt. |
-| 8     | -        | No Connection                                                                    |
-| 9     | -        | No Connection                                                                    |
-| 10    | CNVTB    | ADC Conversion Control Input. Assert low to initiate anADC conversion.           |
+| PIN | SIGNAL | DESCRIPTION |
+| - | - | - |
+| 1 | CS | Chip Select. Assert low to enable the SPI interface. |
+| 2 | MOSI | MAX11311 Serial Data Input |
+| 3 | MISO | MAX11311 Serial-Data Output |
+| 4 | SCLK | MAX11311 Serial-Clock Input |
+| 5, 11 | GND | Ground |
+| 6, 12 | +3.3V | +3.3V Power Supplies |
+| 7 | INTB | Interrupt Open-Drain Output. Asserted low when the MAX11300 issues an interrupt. |
+| 8 | - | No Connection |
+| 9 | - | No Connection |
+| 10 | CNVTB | ADC Conversion Control Input. Assert low to initiate anADC conversion. |
 
 │
 
@@ -132,11 +132,11 @@ Figure 4. External Temperature Sensor Using Diode-Connected Transistor (Not Incl
 
 ## Component Suppliers
 
-| SUPPLIER          | WEBSITE                  |
-|-------------------|--------------------------|
+| SUPPLIER | WEBSITE |
+| - | - |
 | Pulse Electronics | www.pulseelectronics.com |
-| TDK Corp.         | www.component.tdk.com    |
-| TE Connectivity   | www.te.com               |
+| TDK Corp. | www.component.tdk.com |
+| TE Connectivity | www.te.com |
 
 Note: Indicate that you are using the MAX11311PMB# when contacting these component suppliers.
 
@@ -150,10 +150,10 @@ See the following links for component information, PCB files, and schematic:
 
 ## Ordering Information
 
-| PART          | TYPE                                       |
-|---------------|--------------------------------------------|
-| MAX11311PMB#  | Peripheral Module                          |
-| USB2PMB1#     | Munich Adapter Board                       |
+| PART | TYPE |
+| - | - |
+| MAX11311PMB# | Peripheral Module |
+| USB2PMB1# | Munich Adapter Board |
 | MAX11311SYS1# | Peripheral Module and Munich Adapter Board |
 
 # Denotes RoHS compliant.
@@ -166,9 +166,9 @@ Evaluates: MAX11311
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/16            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -278,48 +278,48 @@ CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 10V; TOL=+80%-20%; MODEL=Y5V;
 
 TG= -30 DEGC TO +85 DEGC; T;
 
-| 6 CP3     | -   | 1 C1608X5R1E225K ; TMK107ABJ225K A-T                                      | TDK/TAI YO YUDEN    | 2.2UF      | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2UF; 25V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R    |
-|-----------|-----|---------------------------------------------------------------------------|---------------------|------------|------------------------------------------------------------------------------------------------------|
-| 7 CP4     | -   | 1 C0603C224K3RAC ; GMC10X7R224K2 5; GRM188R71E224 KA88; C1608X7R1E224K 08 | KEMET; MURAT A; TDK | 0.22UF     | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.22UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R          |
-| 8 CP6     | -   | 1 C0603HQN101- 200JNP                                                     | VENKEL LTD.         | 20PF       | CAPACITOR; SMT; 0603; CERAMIC; 20pF; 100V; 5%; C0G; - 55degC to + 125degC; 0 +/- 30PPM/degC          |
-| 9 CP7     | -   | 1 C0603C0G500- 122KNP                                                     | VENKEL LTD.         | 1200PF     | CAPACITOR; SMT; 0603; CERAMIC; 1200pF; 50V; 10%; C0G; -55degC to + 125degC; 0 +/- 30PPM/degC         |
-| 10 CP14   | -   | 1 C2012X7R1H225K                                                          | TDK                 | 2.2UF      | CAPACITOR; SMT (0805); CERAMIC CHIP; 2.2UF; 50V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R   |
-| 11 CP15   | -   | 1 C0603C151K1GAC                                                          | KEMET               | 150PF      | CAPACITOR; SMT (0603); CERAMIC CHIP; 150PF; 100V; TOL=10%; MODEL=C0G; TG=-55 DEGC TO +125 DEGC; TC=+ |
-| 12 D1     | -   | 1 CRS10I30A                                                               | TOSHIB A            | CRS10I30 A | DIODE; SCH; SMT (SOD-123F); PIV=30V; IF=1A                                                           |
-| 13 D2, D3 | -   | 2 MBRS540T3G                                                              | ON SEMICO NDUCT OR  | MBRS540 T3 | DIODE; SCH; SURFACE MOUNT SCHOTTKY POWER RECTIFIER; SMC; PIV=40V; IF=5A                              |
+| 6 CP3 | - | 1 C1608X5R1E225K ; TMK107ABJ225K A-T | TDK/TAI YO YUDEN | 2.2UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2UF; 25V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| - | - | - | - | - | - |
+| 7 CP4 | - | 1 C0603C224K3RAC ; GMC10X7R224K2 5; GRM188R71E224 KA88; C1608X7R1E224K 08 | KEMET; MURAT A; TDK | 0.22UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.22UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 8 CP6 | - | 1 C0603HQN101- 200JNP | VENKEL LTD. | 20PF | CAPACITOR; SMT; 0603; CERAMIC; 20pF; 100V; 5%; C0G; - 55degC to + 125degC; 0 +/- 30PPM/degC |
+| 9 CP7 | - | 1 C0603C0G500- 122KNP | VENKEL LTD. | 1200PF | CAPACITOR; SMT; 0603; CERAMIC; 1200pF; 50V; 10%; C0G; -55degC to + 125degC; 0 +/- 30PPM/degC |
+| 10 CP14 | - | 1 C2012X7R1H225K | TDK | 2.2UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 2.2UF; 50V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 11 CP15 | - | 1 C0603C151K1GAC | KEMET | 150PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 150PF; 100V; TOL=10%; MODEL=C0G; TG=-55 DEGC TO +125 DEGC; TC=+ |
+| 12 D1 | - | 1 CRS10I30A | TOSHIB A | CRS10I30 A | DIODE; SCH; SMT (SOD-123F); PIV=30V; IF=1A |
+| 13 D2, D3 | - | 2 MBRS540T3G | ON SEMICO NDUCT OR | MBRS540 T3 | DIODE; SCH; SURFACE MOUNT SCHOTTKY POWER RECTIFIER; SMC; PIV=40V; IF=5A |
 
-| 14 EXT_TEMP1, EXT_TEMP2   | -   |   2 | PEC02SAAN                          | SULLINS                     | PEC02SA AN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                  |
-|---------------------------|-----|-----|------------------------------------|-----------------------------|--------------------|--------------------------------------------------------------------------------------------|
-| 15 ICD                    | -   |   1 | M22-2510605                        | HARWIN                      | M22- 2510605       | CONNECTOR; MALE; THROUGH HOLE; 2MMPITCH; SIL VERTICAL PIN HEADER ASSEMBLY; STRAIGHT; 6PINS |
-| 16 J1                     | -   |   1 | DF11-6DP- 2DSA(24)                 | HIROSE ELECTRI C CO LTD     | DF11-6DP- 2DSA(24) | CONNECTOR; MALE; THROUGH HOLE; DF11 SERIES; DOUBLE- ROWCONNECTOR; STRAIGHT; 6PINS          |
-| 17 JP1, VSSIO             | -   |   2 | PEC03SAAN                          | SULLINS                     | PEC03SA AN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                  |
-| 18 L1                     | -   |   1 | DR74-3R3-R                         | COILTR ONICS                | 3.3UH              | INDUCTOR; SMT; FERRITE CORE; 3.3UH; TOL=+/-20%; 3.94A                                      |
-| 19 L2                     | -   |   1 | DR74-470-R                         | COILTR ONICS                | 47UH               | INDUCTOR; SMT; FERRITE CORE; 47UH; TOL=+/-20%; 1.15A                                       |
-| 20 R1, R4                 | -   |   2 | RG1005P-101-B- T5; ERA- 2AEB101X   | SUSUM U CO LTD./PA NASONI C | 100                | RESISTOR, 0402, 100 OHM, 0.1%, 25PPM, 0.0625W, THICK FILM                                  |
-| 21 R2, R5, R8             | -   |   3 | CRCW0402100KF K; RC0402FR- 07100KL | VISHAY DALE; YAGEO PHICOM P | 100K               | RESISTOR; 0402; 100K; 1%; 100PPM; 0.0625W; THICK FILM                                      |
+| 14 EXT_TEMP1, EXT_TEMP2 | - | 2 | PEC02SAAN | SULLINS | PEC02SA AN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| - | - | - | - | - | - | - |
+| 15 ICD | - | 1 | M22-2510605 | HARWIN | M22- 2510605 | CONNECTOR; MALE; THROUGH HOLE; 2MMPITCH; SIL VERTICAL PIN HEADER ASSEMBLY; STRAIGHT; 6PINS |
+| 16 J1 | - | 1 | DF11-6DP- 2DSA(24) | HIROSE ELECTRI C CO LTD | DF11-6DP- 2DSA(24) | CONNECTOR; MALE; THROUGH HOLE; DF11 SERIES; DOUBLE- ROWCONNECTOR; STRAIGHT; 6PINS |
+| 17 JP1, VSSIO | - | 2 | PEC03SAAN | SULLINS | PEC03SA AN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 18 L1 | - | 1 | DR74-3R3-R | COILTR ONICS | 3.3UH | INDUCTOR; SMT; FERRITE CORE; 3.3UH; TOL=+/-20%; 3.94A |
+| 19 L2 | - | 1 | DR74-470-R | COILTR ONICS | 47UH | INDUCTOR; SMT; FERRITE CORE; 47UH; TOL=+/-20%; 1.15A |
+| 20 R1, R4 | - | 2 | RG1005P-101-B- T5; ERA- 2AEB101X | SUSUM U CO LTD./PA NASONI C | 100 | RESISTOR, 0402, 100 OHM, 0.1%, 25PPM, 0.0625W, THICK FILM |
+| 21 R2, R5, R8 | - | 3 | CRCW0402100KF K; RC0402FR- 07100KL | VISHAY DALE; YAGEO PHICOM P | 100K | RESISTOR; 0402; 100K; 1%; 100PPM; 0.0625W; THICK FILM |
 
-|   22 | R3              | -   |   1 | CRCW040212K0F K                    | VISHAY DALE                 | 12K           | RESISTOR, 0402, 12K OHM, 1%, 100PPM, 0.0625W, THICK FILM                |
-|------|-----------------|-----|-----|------------------------------------|-----------------------------|---------------|-------------------------------------------------------------------------|
-|   23 | R6, R9, R11-R15 | -   |   7 | CRCW040210K0F K; RC0402FR- 0710K   | DALE; YAGEO PHICOM P        | 10K           | RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM                    |
-|   24 | R7              | -   |   1 | CRCW040240K2F K                    | VISHAY DALE                 | 40.2K         | RESISTOR; 0402; 40.2K OHM; 1%; 100PPM; 0.063W; THICK FILM               |
-|   25 | R10             | -   |   1 | CRCW08052R00F N                    | VISHAY DALE                 |               | 2 RESISTOR, 0805, 2 OHM, 1%, 100PPM, 0.125W, THICK FILM                 |
-|   26 | RG              | -   |   1 | CRCW04020000Z S                    | VISHAY DALE                 | 0             | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.063W; THICK FILM                   |
-|   27 | RI1-RI6         | -   |   6 | RC0402JR-070RL; CR0402-16W- 000RJT | YAGEO PHYCO MP/VEN KEL LTD. | 0             | RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM                   |
-|   28 | SV1-SV3         | -   |   3 | 22-28-4063                         | MOLEX                       | 22-28- 4063   | CONNECTOR; MALE; THROUGH HOLE; FLAT VERTICAL BREAKAWAY; STRAIGHT; 6PINS |
-|   29 | U1,U2           | -   |   2 | MAX5084ATT+T                       | MAXIM                       | MAX5084 ATT+T | IC; VREG; LOW-QUIESCENT- CURRENT LINEAR REGULATOR; TDFN6                |
-|   30 | U3              | -   |   1 | MAX8752ETA+                        | MAXIM                       | MAX8752 ETA+  | IC; CONV; TFT LCD STEP-UP DC- DC CONVERTER; TDFN8-EP                    |
+| 22 | R3 | - | 1 | CRCW040212K0F K | VISHAY DALE | 12K | RESISTOR, 0402, 12K OHM, 1%, 100PPM, 0.0625W, THICK FILM |
+| - | - | - | - | - | - | - | - |
+| 23 | R6, R9, R11-R15 | - | 7 | CRCW040210K0F K; RC0402FR- 0710K | DALE; YAGEO PHICOM P | 10K | RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM |
+| 24 | R7 | - | 1 | CRCW040240K2F K | VISHAY DALE | 40.2K | RESISTOR; 0402; 40.2K OHM; 1%; 100PPM; 0.063W; THICK FILM |
+| 25 | R10 | - | 1 | CRCW08052R00F N | VISHAY DALE |  | 2 RESISTOR, 0805, 2 OHM, 1%, 100PPM, 0.125W, THICK FILM |
+| 26 | RG | - | 1 | CRCW04020000Z S | VISHAY DALE | 0 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.063W; THICK FILM |
+| 27 | RI1-RI6 | - | 6 | RC0402JR-070RL; CR0402-16W- 000RJT | YAGEO PHYCO MP/VEN KEL LTD. | 0 | RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM |
+| 28 | SV1-SV3 | - | 3 | 22-28-4063 | MOLEX | 22-28- 4063 | CONNECTOR; MALE; THROUGH HOLE; FLAT VERTICAL BREAKAWAY; STRAIGHT; 6PINS |
+| 29 | U1,U2 | - | 2 | MAX5084ATT+T | MAXIM | MAX5084 ATT+T | IC; VREG; LOW-QUIESCENT- CURRENT LINEAR REGULATOR; TDFN6 |
+| 30 | U3 | - | 1 | MAX8752ETA+ | MAXIM | MAX8752 ETA+ | IC; CONV; TFT LCD STEP-UP DC- DC CONVERTER; TDFN8-EP |
 
 <!-- image -->
 
-| 31    | U4       | -   |   1 | MAX11311           | MAXIM       | MAX1131 1          | EVKIT PART-IC; MAX11311; PACKAGE OUTLINE: 21-0140; PACKAGE CODE: T3255-4; TQFN32-EP; NO FINAL DATASHEET   |
-|-------|----------|-----|-----|--------------------|-------------|--------------------|-----------------------------------------------------------------------------------------------------------|
-| 32    | U5       | -   |   1 | MAX629ESA+         | MAXIM       | MAX629E SA+        | IC; CONV; LOW-POWER HIGH- VOLTAGE BOOST OR INVERTING DC-DC CONVERTER; NSOIC8 150MIL                       |
-| 33    | U7       | -   |   1 | ATTINY25-20SU      | ATMEL       | ATTINY25- 20SU     | IC; CTRL; ATMEL 8-BIT AVR MICROCONTROLLER WITH 2K BYTES IN-SYSTEM PROGRAMMABLE FLASH; WSOIC8              |
-| 34    | VDDIO    | -   |   1 | 923345-01-C        | ?           | 923345- 01-C       | CONNECTOR; MALE; THROUGH HOLE; JUMPER WIRE; STRAIGHT; 2PINS                                               |
-| 35    | X1       | -   |   1 | TSW-106-08-S-D- RA | SAMTEC      | TSW-106- 08-S-D-RA | CONNECTOR; THROUGH HOLE; POST TERMINAL STRIP ASSEMBLY; RIGHT ANGLE; 12PINS;                               |
-| 36 X2 | -        |     |   1 | KLDX-0202-B        | KYCON       | KLDX- 0202-B       | CONNECTOR; FEMALE; THROUGH HOLE; DC POWER JACK; RIGHT ANGLE; 3PINS                                        |
-| 37    | RU1, RU2 | DNP |   2 | CRCW04020000Z S    | VISHAY DALE | 0                  | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.063W; THICK FILM                                                     |
-| 38 U6 | DNP      |     |   1 | PIC10F200-I/OTG    | MICROC HIP  | PIC10F20 0-I/OTG   | IC; CTRL; 6-PIN; 8-BIT FLASH MICROCONTROLLER; SOT23-6                                                     |
+| 31 | U4 | - | 1 | MAX11311 | MAXIM | MAX1131 1 | EVKIT PART-IC; MAX11311; PACKAGE OUTLINE: 21-0140; PACKAGE CODE: T3255-4; TQFN32-EP; NO FINAL DATASHEET |
+| - | - | - | - | - | - | - | - |
+| 32 | U5 | - | 1 | MAX629ESA+ | MAXIM | MAX629E SA+ | IC; CONV; LOW-POWER HIGH- VOLTAGE BOOST OR INVERTING DC-DC CONVERTER; NSOIC8 150MIL |
+| 33 | U7 | - | 1 | ATTINY25-20SU | ATMEL | ATTINY25- 20SU | IC; CTRL; ATMEL 8-BIT AVR MICROCONTROLLER WITH 2K BYTES IN-SYSTEM PROGRAMMABLE FLASH; WSOIC8 |
+| 34 | VDDIO | - | 1 | 923345-01-C | ? | 923345- 01-C | CONNECTOR; MALE; THROUGH HOLE; JUMPER WIRE; STRAIGHT; 2PINS |
+| 35 | X1 | - | 1 | TSW-106-08-S-D- RA | SAMTEC | TSW-106- 08-S-D-RA | CONNECTOR; THROUGH HOLE; POST TERMINAL STRIP ASSEMBLY; RIGHT ANGLE; 12PINS; |
+| 36 X2 | - |  | 1 | KLDX-0202-B | KYCON | KLDX- 0202-B | CONNECTOR; FEMALE; THROUGH HOLE; DC POWER JACK; RIGHT ANGLE; 3PINS |
+| 37 | RU1, RU2 | DNP | 2 | CRCW04020000Z S | VISHAY DALE | 0 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.063W; THICK FILM |
+| 38 U6 | DNP |  | 1 | PIC10F200-I/OTG | MICROC HIP | PIC10F20 0-I/OTG | IC; CTRL; 6-PIN; 8-BIT FLASH MICROCONTROLLER; SOT23-6 |
 
 <!-- image -->
 

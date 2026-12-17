@@ -7,17 +7,17 @@ The EV kit can be reconfigured to limit the total input current drawn from the p
 
 ## Part Selection Table
 
-| PART        |   LITHIUM-ION CELLS TO CHARGE | Ni CELLS TO CHARGE   | INPUT VOLTAGE RANGE   |
-|-------------|-------------------------------|----------------------|-----------------------|
-| MAX1873REEE |                             2 | 5, 6                 | 9.5V to 28V           |
-| MAX1873SEEE |                             3 | 7, 8, 9              | 14.0V to 28V          |
-| MAX1873TEEE |                             4 | 10                   | 18.5V to 28V          |
+| PART | LITHIUM-ION CELLS TO CHARGE | Ni CELLS TO CHARGE | INPUT VOLTAGE RANGE |
+| - | - | - | - |
+| MAX1873REEE | 2 | 5, 6 | 9.5V to 28V |
+| MAX1873SEEE | 3 | 7, 8, 9 | 14.0V to 28V |
+| MAX1873TEEE | 4 | 10 | 18.5V to 28V |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                     |
-|---------------|-------|-------------------------------------------------------------------------------------------------|
-| C1            |     1 | 2.2µF ±20%, 10V X5R ceramic capacitor (0805) Taiyo Yuden LMK212BJ225MG or TDK C2012X5R1A225KT   |
-| C2, C3        |     2 | 0.22µF ±10%, 35V X7R ceramic capacitors (0805) Taiyo Yuden GMK212BJ224KG or TDK C2012X7R1H224KT |
-| C4, C5        |     2 | 0.047µF ±10%, 50V X7R ceramic capacitors (0805) Taiyo Yuden UMK212BJ473KG                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 2.2µF ±20%, 10V X5R ceramic capacitor (0805) Taiyo Yuden LMK212BJ225MG or TDK C2012X5R1A225KT |
+| C2, C3 | 2 | 0.22µF ±10%, 35V X7R ceramic capacitors (0805) Taiyo Yuden GMK212BJ224KG or TDK C2012X7R1H224KT |
+| C4, C5 | 2 | 0.047µF ±10%, 50V X7R ceramic capacitors (0805) Taiyo Yuden UMK212BJ473KG |
 
 - ♦ Input-Current Source Limiting
 - ♦ Charges 4 Lithium-Ion Batteries
@@ -30,32 +30,32 @@ The EV kit can be reconfigured to limit the total input current drawn from the p
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE      | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX1873EVKIT | 0 ° C to +70 ° C | 16 QSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1873EVKIT | 0 ° C to +70 ° C | 16 QSOP |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
-| AVX         | 843-448-9411 | 843-448-1943 |
-| Fairchild   | 888-522-5372 | 972-910-8036 |
-| IRC         | 361-992-7900 | 361-992-3377 |
-| Murata      | 770-436-1300 | 770-436-3030 |
-| Sumida      | 847-545-6700 | 847-545-6720 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-448-9411 | 843-448-1943 |
+| Fairchild | 888-522-5372 | 972-910-8036 |
+| IRC | 361-992-7900 | 361-992-3377 |
+| Murata | 770-436-1300 | 770-436-3030 |
+| Sumida | 847-545-6700 | 847-545-6720 |
 | Taiyo Yuden | 800-348-2496 | 847-925-0899 |
-| TDK         | 847-803-6100 | 847-390-6296 |
+| TDK | 847-803-6100 | 847-390-6296 |
 
 Note: Please indicate you are using the MAX1873 when contacting these manufacturers.
 
 ## Component List
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                                                |
-|----------------------|-------|--------------------------------------------------------------------------------------------|
-| C6, C7, C8, C14, C15 |     5 | 0.1µF, 50V, X7R ceramic capacitors (0805) Taiyo Yuden UMK212BJ104KG or TDK C2012X7R1H104KT |
-| C9, C10              |     2 | 22µF ±10%, 35V low-ESR tantalum capacitors (E) AVX TPSE226K035R0200                        |
-| C11                  |     1 | 68µF ±20%, 25V low-ESR tantalum capacitor (E) AVX TPSE686M025R0125                         |
-| C12                  |     0 | Not installed, capacitors (E)                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C6, C7, C8, C14, C15 | 5 | 0.1µF, 50V, X7R ceramic capacitors (0805) Taiyo Yuden UMK212BJ104KG or TDK C2012X7R1H104KT |
+| C9, C10 | 2 | 22µF ±10%, 35V low-ESR tantalum capacitors (E) AVX TPSE226K035R0200 |
+| C11 | 1 | 68µF ±20%, 25V low-ESR tantalum capacitor (E) AVX TPSE686M025R0125 |
+| C12 | 0 | Not installed, capacitors (E) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -67,13 +67,13 @@ Maxim Integrated Products 1
 
 ## MAX1873 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                  |
-|---------------|-------|----------------------------------------------------------------------------------------------|
-| C13           |     1 | 1000pF ±10%, 50V ceramic capacitor (0603) TDK C1608X7R1H102KT or Murata GRM188R71H102KA01    |
-| C16           |     1 | 1µF ±10%, 10V, X7R ceramic capacitor (0805) Taiyo Yuden LMK212BJ105KG or TDK C2012X7R1A105KT |
-| D1, D2        |     2 | 3A Schottky diodes (SMC) Fairchild MBRS340                                                   |
-| L1            |     1 | 10µH, 3A inductor Sumida CDH115-100                                                          |
-| P1            |     1 | 30V, 7.9A, P-channel MOSFET (SO-8) Fairchild NDS8435A                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C13 | 1 | 1000pF ±10%, 50V ceramic capacitor (0603) TDK C1608X7R1H102KT or Murata GRM188R71H102KA01 |
+| C16 | 1 | 1µF ±10%, 10V, X7R ceramic capacitor (0805) Taiyo Yuden LMK212BJ105KG or TDK C2012X7R1A105KT |
+| D1, D2 | 2 | 3A Schottky diodes (SMC) Fairchild MBRS340 |
+| L1 | 1 | 10µH, 3A inductor Sumida CDH115-100 |
+| P1 | 1 | 30V, 7.9A, P-channel MOSFET (SO-8) Fairchild NDS8435A |
 
 ## Quick Start
 
@@ -94,20 +94,20 @@ The MAX1873 EV kit can supply power to a system load while charging a lithium-io
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                              |
-|---------------|-------|----------------------------------------------------------|
-| R1            |     1 | 0.033 Ω ±1%, 1W resistor (2010) IRC LRC-LR2010-01-R033-F |
-| R2            |     1 | 0.068 Ω ±1%, 1W resistor (2010) IRC LRC-LR2010-01-R068-F |
-| R3, R4        |     2 | 100k Ω ±1% resistors (0805)                              |
-| R5, R8        |     2 | 10k Ω ±5% resistors (0805)                               |
-| R6, R7        |     2 | 4.7 Ω ±1% resistors (0603)                               |
-| R9, R10, R11  |     0 | Not installed, resistors (0805)                          |
-| U1            |     1 | MAX1873TEEE (16-PIN QSOP)                                |
-| JU1           |     1 | 2-pin header                                             |
-| None          |     1 | Shunt                                                    |
-| None          |     1 | MAX1873 PC board                                         |
-| None          |     1 | MAX1873 data sheet                                       |
-| None          |     1 | MAX1873 EV kit data sheet                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 0.033 Ω ±1%, 1W resistor (2010) IRC LRC-LR2010-01-R033-F |
+| R2 | 1 | 0.068 Ω ±1%, 1W resistor (2010) IRC LRC-LR2010-01-R068-F |
+| R3, R4 | 2 | 100k Ω ±1% resistors (0805) |
+| R5, R8 | 2 | 10k Ω ±5% resistors (0805) |
+| R6, R7 | 2 | 4.7 Ω ±1% resistors (0603) |
+| R9, R10, R11 | 0 | Not installed, resistors (0805) |
+| U1 | 1 | MAX1873TEEE (16-PIN QSOP) |
+| JU1 | 1 | 2-pin header |
+| None | 1 | Shunt |
+| None | 1 | MAX1873 PC board |
+| None | 1 | MAX1873 data sheet |
+| None | 1 | MAX1873 EV kit data sheet |
 
 battery pack without exceeding the AC adapter current limits. Charging is achieved with an external P-channel MOSFET operated in a step-down DC-DC configuration.  An  analog output voltage proportional to the charging current is available at the IOUT pad so that an ADC or microcontroller can also monitor the charging current. As configured for 4-cell Li+ charging, the EV kit requires a power source that can supply a voltage of 18.5V to 28V and a current of 3A.
 
@@ -159,10 +159,10 @@ The output capacitor can be reduced in size and value, depending upon the charge
 
 Table 1.  Jumper JU1 Functions
 
-| SHUNT POSITION   | ICHG/EN PIN      | EV KIT FUNCTION     |
-|------------------|------------------|---------------------|
-| Installed        | Connected to GND | Charger in shutdown |
-| None             | Pulled to VREF   | Normal operation    |
+| SHUNT POSITION | ICHG/EN PIN | EV KIT FUNCTION |
+| - | - | - |
+| Installed | Connected to GND | Charger in shutdown |
+| None | Pulled to VREF | Normal operation |
 
 Figure 1.  MAX1873 EV Kit Schematic 3
 

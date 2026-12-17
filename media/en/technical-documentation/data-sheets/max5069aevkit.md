@@ -15,14 +15,14 @@ Under severe fault or failure conditions, this EV kit may dissipate large amount
 
 ## Component List
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                                     |
-|---------------------------|-------|---------------------------------------------------------------------------------|
-| C1                        |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM39X7R104K016AD           |
-| C2, C3, C4                |     3 | 1µF ±10%, 100V X7R ceramic capacitors (1210) AVX 1210C105KAT9A                  |
-| C5, C6, C7, C18, C19, C20 |     6 | 47µF ±10%, 16V X5R ceramic capacitors (1210) Murata GRM32ER61C476K              |
-| C8                        |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K              |
-| C9                        |     1 | 10µF ±20%, 35V, low-impedance electrolytic capacitor (5mm x 6mm) Sanyo 35CV10KX |
-| C10                       |     1 | 12pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H120J                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM39X7R104K016AD |
+| C2, C3, C4 | 3 | 1µF ±10%, 100V X7R ceramic capacitors (1210) AVX 1210C105KAT9A |
+| C5, C6, C7, C18, C19, C20 | 6 | 47µF ±10%, 16V X5R ceramic capacitors (1210) Murata GRM32ER61C476K |
+| C8 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K |
+| C9 | 1 | 10µF ±20%, 35V, low-impedance electrolytic capacitor (5mm x 6mm) Sanyo 35CV10KX |
+| C10 | 1 | 12pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H120J |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -44,56 +44,56 @@ Maxim Integrated Products 1
 
 ## Ordering Information
 
-| PART          | TEMP RANGE    | IC PACKAGE   |
-|---------------|---------------|--------------|
-| MAX5069AEVKIT | 0°C to +50°C* | 16 TSSOP     |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX5069AEVKIT | 0°C to +50°C* | 16 TSSOP |
 
 ## MAX5069A Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| D3            |     1 | 200mA, 75V ultra-high-speed diode (SOT323) Central Semiconductor CMSD2838              |
-| D4, D5        |     2 | 100mA, 80V switching diodes (SOD-323) Diodes Inc. 1N4148WS                             |
-| L1            |     1 | 4.7µH, 17A inductor Cooper HC2LP-4R7 or Coilcraft D05010P-472HCB                       |
-| L2            |     1 | 1000µH, 0.045A inductor Coilcraft DS1608C-105                                          |
-| N1, N2        |     2 | 200V, 3.2A n-channel MOSFETs (SO-8) Vishay Si7450DP or International Rectifier IRF7492 |
-| R1            |     1 | 20.0k Ω ±1% resistor (0603)                                                            |
-| R2            |     1 | 1.05k Ω ±1% resistor (0603)                                                            |
-| R3            |     1 | 200k Ω ±1% resistor (0603)                                                             |
-| R4            |     1 | 24.3k Ω ±1% resistor (0603)                                                            |
-| R5            |     1 | 499k Ω ±1% resistor (0805)                                                             |
-| R6            |     1 | 20.0k Ω ±1% resistor (0805)                                                            |
-| R7            |     1 | 10k Ω ±5% resistor (0805)                                                              |
-| R8            |     2 | 10k Ω ±1% resistor (0603)                                                              |
-| R9            |     1 | 1M Ω ±5% resistor (0603)                                                               |
-| R10           |     1 | 27k Ω ±5% resistor (1206)                                                              |
-| R11, R12      |     2 | 3 Ω ±5% resistors (1206)                                                               |
-| R13           |     1 | 220 Ω ±5% resistor (0603)                                                              |
-| R14           |     0 | Not installed, resistor (2010)                                                         |
-| R15           |     1 | 0.060 Ω ±1% resistor (2010) IRC LRC-LR2010-01-R060-F                                   |
-| R16           |     0 | Not installed, resistor (0603)                                                         |
-| R17           |     1 | 15k Ω ±5% resistor (0603)                                                              |
-| R18           |     1 | 1k Ω ±1% resistor (0603)                                                               |
-| R19           |     0 | 2.2k Ω ±5% resistor (0603)                                                             |
-| R20           |     1 | 5.1k Ω ±5% resistor (0603)                                                             |
-| R21           |     1 | 10 Ω ±5% resistor (1206)                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D3 | 1 | 200mA, 75V ultra-high-speed diode (SOT323) Central Semiconductor CMSD2838 |
+| D4, D5 | 2 | 100mA, 80V switching diodes (SOD-323) Diodes Inc. 1N4148WS |
+| L1 | 1 | 4.7µH, 17A inductor Cooper HC2LP-4R7 or Coilcraft D05010P-472HCB |
+| L2 | 1 | 1000µH, 0.045A inductor Coilcraft DS1608C-105 |
+| N1, N2 | 2 | 200V, 3.2A n-channel MOSFETs (SO-8) Vishay Si7450DP or International Rectifier IRF7492 |
+| R1 | 1 | 20.0k Ω ±1% resistor (0603) |
+| R2 | 1 | 1.05k Ω ±1% resistor (0603) |
+| R3 | 1 | 200k Ω ±1% resistor (0603) |
+| R4 | 1 | 24.3k Ω ±1% resistor (0603) |
+| R5 | 1 | 499k Ω ±1% resistor (0805) |
+| R6 | 1 | 20.0k Ω ±1% resistor (0805) |
+| R7 | 1 | 10k Ω ±5% resistor (0805) |
+| R8 | 2 | 10k Ω ±1% resistor (0603) |
+| R9 | 1 | 1M Ω ±5% resistor (0603) |
+| R10 | 1 | 27k Ω ±5% resistor (1206) |
+| R11, R12 | 2 | 3 Ω ±5% resistors (1206) |
+| R13 | 1 | 220 Ω ±5% resistor (0603) |
+| R14 | 0 | Not installed, resistor (2010) |
+| R15 | 1 | 0.060 Ω ±1% resistor (2010) IRC LRC-LR2010-01-R060-F |
+| R16 | 0 | Not installed, resistor (0603) |
+| R17 | 1 | 15k Ω ±5% resistor (0603) |
+| R18 | 1 | 1k Ω ±1% resistor (0603) |
+| R19 | 0 | 2.2k Ω ±5% resistor (0603) |
+| R20 | 1 | 5.1k Ω ±5% resistor (0603) |
+| R21 | 1 | 10 Ω ±5% resistor (1206) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                             |
-|---------------|-------|-------------------------------------------------------------------------------------------------------------------------|
-| C11           |     1 | 0.22µF ±10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1C224K                                                        |
-| C12           |     1 | 560pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H561J                                                       |
-| C13           |     1 | 1µF ±10%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C105K                                                           |
-| C14           |     1 | 0.033µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71E333K                                                    |
-| C15           |     1 | 4700pF ±10%, 250VAC X7R ceramic capacitor (2220) Murata GA355DR7GC472K                                                  |
-| C16           |     0 | Not installed, ceramic capacitor (0603)                                                                                 |
-| C17           |     1 | 0.015µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H153K                                                    |
-| C21, C22      |     0 | Not installed, ceramic capacitors (1210) 47µF ±10%, 16V X5R ceramic capacitors (1210) Murata GRM32ER61C476K recommended |
-| C23           |     1 | 0.047µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E473K                                                    |
-| C24           |     1 | 470pF ±10%, 100V C0G ceramic capacitor (0805) Murata GRM2165C2A471K                                                     |
-| D1            |     1 | 60V, 30A Schottky diode (TO- 220AB) International Rectifier 30CTQ060 or Vishay MBR30H60CT                               |
-| D2            |     1 | 200mA, 75V, ultra-high-speed diode (SOT323) Central Semiconductor CMSD2836                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C11 | 1 | 0.22µF ±10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1C224K |
+| C12 | 1 | 560pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H561J |
+| C13 | 1 | 1µF ±10%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C105K |
+| C14 | 1 | 0.033µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71E333K |
+| C15 | 1 | 4700pF ±10%, 250VAC X7R ceramic capacitor (2220) Murata GA355DR7GC472K |
+| C16 | 0 | Not installed, ceramic capacitor (0603) |
+| C17 | 1 | 0.015µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H153K |
+| C21, C22 | 0 | Not installed, ceramic capacitors (1210) 47µF ±10%, 16V X5R ceramic capacitors (1210) Murata GRM32ER61C476K recommended |
+| C23 | 1 | 0.047µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E473K |
+| C24 | 1 | 470pF ±10%, 100V C0G ceramic capacitor (0805) Murata GRM2165C2A471K |
+| D1 | 1 | 60V, 30A Schottky diode (TO- 220AB) International Rectifier 30CTQ060 or Vishay MBR30H60CT |
+| D2 | 1 | 200mA, 75V, ultra-high-speed diode (SOT323) Central Semiconductor CMSD2836 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -122,41 +122,41 @@ The MAX5069A EV kit is fully assembled and tested. Follow these steps to verify 
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                 |
-|---------------|-------|-------------------------------------------------------------|
-| R22           |     0 | Not installed, resistor (1206)                              |
-| TB1           |     1 | 2 points terminal block (0.2in center)                      |
-| T1            |     1 | 180W planar transformer Coilcraft B0860-C                   |
-| U1            |     1 | MAX5069AAUE (16-pin TSSOP-EP)                               |
-| U2            |     1 | High CTR optocoupler (ultra-small flat-lead) NEC PS2911-1-M |
-| U3            |     1 | 0.6V ±0.5% shunt regulator (SOT23-5) Maxim MAX8515AEZK-T    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R22 | 0 | Not installed, resistor (1206) |
+| TB1 | 1 | 2 points terminal block (0.2in center) |
+| T1 | 1 | 180W planar transformer Coilcraft B0860-C |
+| U1 | 1 | MAX5069AAUE (16-pin TSSOP-EP) |
+| U2 | 1 | High CTR optocoupler (ultra-small flat-lead) NEC PS2911-1-M |
+| U3 | 1 | 0.6V ±0.5% shunt regulator (SOT23-5) Maxim MAX8515AEZK-T |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                |
-|---------------|-------|--------------------------------------------|
-| VOUT, SGND    |     2 | Uninsulated banana jacks                   |
-| None          |     4 | Rubber bumpers                             |
-| None          |     2 | Zinc-plated metal screws, 4-40 x 1/4       |
-| None          |     1 | Nylon hex nut 4-40                         |
-| None          |     1 | Nylon screw 4-40 x 3/8                     |
-| None          |     1 | TO-220 thermally conductive insulating pad |
-| None          |     1 | TO-220AB aluminum heatsink (10.4°C/W)      |
-| None          |     1 | MAX5069 PC board                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| VOUT, SGND | 2 | Uninsulated banana jacks |
+| None | 4 | Rubber bumpers |
+| None | 2 | Zinc-plated metal screws, 4-40 x 1/4 |
+| None | 1 | Nylon hex nut 4-40 |
+| None | 1 | Nylon screw 4-40 x 3/8 |
+| None | 1 | TO-220 thermally conductive insulating pad |
+| None | 1 | TO-220AB aluminum heatsink (10.4°C/W) |
+| None | 1 | MAX5069 PC board |
 
 ## Component Suppliers
 
-| SUPPLIER                                 | PHONE        | FAX          | WEBSITE               |
-|------------------------------------------|--------------|--------------|-----------------------|
-| AVX                                      | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| CEL/NEC; California Eastern Laboratories | 408-588-2247 | 408-588-2213 | www.cel.com           |
-| Central Semiconductor                    | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Coilcraft                                | 847-639-6400 | 847-639-1469 | www.coilcraft.com     |
-| Cooper-Coiltronics                       | 561-752-5000 | 561-742-1178 | www.cooperet.com      |
-| International Rectifier                  | 310-322-3331 | 310-726-8721 | www.irf.com           |
-| IRC                                      | 361-992-7900 | 361-992-3377 | www.irctt.com         |
-| Murata                                   | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Sanyo Electronic Device                  | 619-661-6835 | 619-661-1055 | www.sanyodevice.com   |
-| TDK                                      | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Vishay                                   | -            | -            | www.vishay.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| CEL/NEC; California Eastern Laboratories | 408-588-2247 | 408-588-2213 | www.cel.com |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Coilcraft | 847-639-6400 | 847-639-1469 | www.coilcraft.com |
+| Cooper-Coiltronics | 561-752-5000 | 561-742-1178 | www.cooperet.com |
+| International Rectifier | 310-322-3331 | 310-726-8721 | www.irf.com |
+| IRC | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Sanyo Electronic Device | 619-661-6835 | 619-661-1055 | www.sanyodevice.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Vishay | - | - | www.vishay.com |
 
 Note: Indicate that you are using the MAX5069A when contacting these component suppliers.
 

@@ -7,24 +7,24 @@ The MAX1649 EV kit can also be used to evaluate the MAX1651 (3.3V output), MAX64
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C1, C6        |     2 | 68µF, 20V ±20% tantalum capacitors (E-case) AVX TPSE686M020R0150                       |
-| C2            |     1 | 330µF, 10V ±10% tantalum capacitor (E-case) AVX TPSE337K010R0060                       |
-| C3, C4        |     2 | 0.1µF ±10% ceramic capacitors (0805) Panasonic ECJ-3VB1H104K                           |
-| C5            |     0 | Not installed, capacitor (1206)                                                        |
-| C7            |     0 | Not installed, capacitor (D-case)                                                      |
-| D1            |     1 | Schottky diode Nihon NSQ03A03L                                                         |
-| JU1           |     1 | 3-pin header                                                                           |
-| JU3           |     0 | Not installed, shorted by PC trace                                                     |
-| L1            |     1 | 47µH inductor Sumida CDRH125NP-470MC                                                   |
-| P1            |     1 | p-channel MOSFET (8-pin SO-8) International Rectifier IRF7416PBF Fairchild NDS8435A_NL |
-| R1            |     1 | 0.050 Ω ±1%, 0.5W resistor (2010) Dale WSL2010R0500FEA IRC LRC-LR2010LF-01-R050-F      |
-| R2            |     0 | Not installed, resistor (1206)                                                         |
-| R3            |     0 | Not installed, resistor (1206)-shorted by PC trace                                     |
-| U1            |     1 | MAX1649CSA+ (8-pin SO-8)                                                               |
-| -             |     1 | Shunt                                                                                  |
-| -             |     1 | PCB: MAX1649 Evaluation Kit+                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C6 | 2 | 68µF, 20V ±20% tantalum capacitors (E-case) AVX TPSE686M020R0150 |
+| C2 | 1 | 330µF, 10V ±10% tantalum capacitor (E-case) AVX TPSE337K010R0060 |
+| C3, C4 | 2 | 0.1µF ±10% ceramic capacitors (0805) Panasonic ECJ-3VB1H104K |
+| C5 | 0 | Not installed, capacitor (1206) |
+| C7 | 0 | Not installed, capacitor (D-case) |
+| D1 | 1 | Schottky diode Nihon NSQ03A03L |
+| JU1 | 1 | 3-pin header |
+| JU3 | 0 | Not installed, shorted by PC trace |
+| L1 | 1 | 47µH inductor Sumida CDRH125NP-470MC |
+| P1 | 1 | p-channel MOSFET (8-pin SO-8) International Rectifier IRF7416PBF Fairchild NDS8435A_NL |
+| R1 | 1 | 0.050 Ω ±1%, 0.5W resistor (2010) Dale WSL2010R0500FEA IRC LRC-LR2010LF-01-R050-F |
+| R2 | 0 | Not installed, resistor (1206) |
+| R3 | 0 | Not installed, resistor (1206)-shorted by PC trace |
+| U1 | 1 | MAX1649CSA+ (8-pin SO-8) |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX1649 Evaluation Kit+ |
 
 <!-- image -->
 
@@ -39,22 +39,22 @@ The MAX1649 EV kit can also be used to evaluate the MAX1651 (3.3V output), MAX64
 
 ## Ordering Information
 
-| PART             | TYPE   |
-|------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX1649EVKIT-SO+ | EV Kit |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
-| AVX                     | 843-946-0238 | www.avx.com           |
-| Fairchild               | 888-522-5372 | www.fairchildsemi.com |
-| International Rectifier | 310-322-3331 | irf.com               |
-| IRC                     | 361-992-7900 | irctt.com             |
-| Nihon/NIEC              | 847-843-7500 | www.niec.co.jp        |
-| Panasonic               | 800-344-2112 | www.panasonic.com     |
-| Sumida Corp.            | 847-545-6700 | www.sumida.com        |
-| Vishay/Dale Resistors   | 402-564-3131 | www.vishay.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX | 843-946-0238 | www.avx.com |
+| Fairchild | 888-522-5372 | www.fairchildsemi.com |
+| International Rectifier | 310-322-3331 | irf.com |
+| IRC | 361-992-7900 | irctt.com |
+| Nihon/NIEC | 847-843-7500 | www.niec.co.jp |
+| Panasonic | 800-344-2112 | www.panasonic.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| Vishay/Dale Resistors | 402-564-3131 | www.vishay.com |
 
 Note: Indicate that you are using the MAX1649 when contacting these component suppliers.
 
@@ -94,10 +94,10 @@ The MAX1649 EV kit can also be used to evaluate the MAX649/MAX651/MAX652. In add
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | SHDN PIN         | MAX1649 OUTPUT              |
-|------------------|------------------|-----------------------------|
-| 1 and 2          | Connected to GND | MAX1649 enabled, V OUT = 5V |
-| 2 and 3          | Connected to VIN | Shutdown mode, V OUT = 0V   |
+| SHUNT LOCATION | SHDN PIN | MAX1649 OUTPUT |
+| - | - | - |
+| 1 and 2 | Connected to GND | MAX1649 enabled, V OUT = 5V |
+| 2 and 3 | Connected to VIN | Shutdown mode, V OUT = 0V |
 
 Figure 1.  MAX1649 EV Kit Schematic
 
@@ -129,10 +129,10 @@ Figure 4.  MAX1649 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                 | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------------------------|-----------------|
-|                 0 | 10/97           | Initial release                                             | -               |
-|                 1 | 11/07           | Update for RoHS compliance; update Component Suppliers list | 1, 2, 3         |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/97 | Initial release | - |
+| 1 | 11/07 | Update for RoHS compliance; update Component Suppliers list | 1, 2, 3 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

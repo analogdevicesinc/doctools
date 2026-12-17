@@ -3,17 +3,17 @@
 
 The MAX1809 evaluation kit (EV kit) provides a +1.1V output voltage from a +3V to +5.5V input source. It sources and sinks up to 3A of current. The MAX1809 is a step-down switching regulator with an internal synchronous-rectifier that operates up to 1MHz, minimizing external components. The device features a resistorprogrammable, fixed off-time current-mode operation for  superior load- and line-transient response, and achieves efficiencies up to 93%.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                         |
-|---------------|-------|-----------------------------------------------------------------------------------------------------|
-| C1            |     1 | 33µF, 6.3V, X5R ceramic capacitor TDK C3225XR0J336V                                                 |
-| C2, C9        |     0 | Not installed                                                                                       |
-| C3            |     1 | 270µF, 2V, 15m Ω ESR SP capacitor Panasonic EEFUE0D271R                                             |
-| C4            |     1 | 0.01µF, 50V, X7R ceramic                                                                            |
-| C5            |     1 | 2.2µF, 10V, X5R ceramic capacitor Taiyo Yuden LMK212BJ225MG TDK C2012X5R1A225M                      |
-| C6            |     1 | 1µF, 10V, X7R ceramic capacitor Taiyo Yuden LMK212BJ105MG Murata GRM40X7R105K010 TDK C2012X5R1C105K |
-| C7, C8        |     2 | 1000pF, 50V, C0G ceramic capacitors                                                                 |
-| D1, D2        |     0 | Not installed                                                                                       |
-| D3            |     1 | Diode Diodes Inc. 1N4148W Fairchild MMSD4148 General Semiconductor 1N4148W                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 33µF, 6.3V, X5R ceramic capacitor TDK C3225XR0J336V |
+| C2, C9 | 0 | Not installed |
+| C3 | 1 | 270µF, 2V, 15m Ω ESR SP capacitor Panasonic EEFUE0D271R |
+| C4 | 1 | 0.01µF, 50V, X7R ceramic |
+| C5 | 1 | 2.2µF, 10V, X5R ceramic capacitor Taiyo Yuden LMK212BJ225MG TDK C2012X5R1A225M |
+| C6 | 1 | 1µF, 10V, X7R ceramic capacitor Taiyo Yuden LMK212BJ105MG Murata GRM40X7R105K010 TDK C2012X5R1C105K |
+| C7, C8 | 2 | 1000pF, 50V, C0G ceramic capacitors |
+| D1, D2 | 0 | Not installed |
+| D3 | 1 | Diode Diodes Inc. 1N4148W Fairchild MMSD4148 General Semiconductor 1N4148W |
 
 - ♦ ±3A Output Current
 - ♦ Up to 1MHz Switching Frequency
@@ -27,26 +27,26 @@ The MAX1809 evaluation kit (EV kit) provides a +1.1V output voltage from a +3V t
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE      | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX1809EVKIT | 0 ° C to +70 ° C | 16 QSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1809EVKIT | 0 ° C to +70 ° C | 16 QSOP |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                          |
-|---------------|-------|--------------------------------------------------------------------------------------|
-| JU1, JU2      |     2 | 2-pin headers                                                                        |
-| JU3           |     0 | Not installed                                                                        |
-| L1            |     1 | 1µH, 3A inductor Sumida 4762-T072 (CDRH6D28 type) Toko A920CY-1R0M (D62CB type)      |
-| R1, R2        |     2 | 10k Ω ±1% resistors                                                                  |
-| R3            |     1 | 10 Ω ±5%resistor                                                                     |
-| R4            |     1 | 1M Ω ±5% resistor                                                                    |
-| R5            |     1 | 130k Ω ±1% resistor                                                                  |
-| R6            |     1 | 0.012 Ω ±1%, 0.5W sense resistor Vishay Dale WSL-2010-R012F IRC LRC-LR2010-01-R012-F |
-| R7            |     1 | 100 Ω ±5% resistor                                                                   |
-| R8            |     0 | Not installed                                                                        |
-| U1            |     1 | MAX1809EEE (16-QSOP)                                                                 |
-| None          |     2 | Shunts for JU1 and JU2                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2 | 2 | 2-pin headers |
+| JU3 | 0 | Not installed |
+| L1 | 1 | 1µH, 3A inductor Sumida 4762-T072 (CDRH6D28 type) Toko A920CY-1R0M (D62CB type) |
+| R1, R2 | 2 | 10k Ω ±1% resistors |
+| R3 | 1 | 10 Ω ±5%resistor |
+| R4 | 1 | 1M Ω ±5% resistor |
+| R5 | 1 | 130k Ω ±1% resistor |
+| R6 | 1 | 0.012 Ω ±1%, 0.5W sense resistor Vishay Dale WSL-2010-R012F IRC LRC-LR2010-01-R012-F |
+| R7 | 1 | 100 Ω ±5% resistor |
+| R8 | 0 | Not installed |
+| U1 | 1 | MAX1809EEE (16-QSOP) |
+| None | 2 | Shunts for JU1 and JU2 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -62,20 +62,20 @@ Maxim Integrated Products
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          |
-|-----------------------|--------------|--------------|
-| Diodes Inc.           | 805-446-4800 | 805-381-3899 |
-| Fairchild             | 888-522-5372 | -            |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Diodes Inc. | 805-446-4800 | 805-381-3899 |
+| Fairchild | 888-522-5372 | - |
 | General Semiconductor | 760-804-9258 | 760-804-9259 |
-| IRC                   | 361-992-7900 | 361-992-3377 |
-| Murata                | 770-436-1300 | 770-436-3030 |
-| Nihon                 | 661-867-2555 | 661-867-2698 |
-| Panasonic             | 201-392-7522 | 201-392-4441 |
-| Sumida                | 847-545-6700 | 847-545-6720 |
-| Taiyo Yuden           | 800-348-2496 | 847-925-0899 |
-| TDK                   | 847-803-6100 | 847-390-4405 |
-| Toko                  | 847-297-0070 | 847-699-1194 |
-| Vishay Dale           | 402-564-3131 | 402-563-6296 |
+| IRC | 361-992-7900 | 361-992-3377 |
+| Murata | 770-436-1300 | 770-436-3030 |
+| Nihon | 661-867-2555 | 661-867-2698 |
+| Panasonic | 201-392-7522 | 201-392-4441 |
+| Sumida | 847-545-6700 | 847-545-6720 |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 |
+| TDK | 847-803-6100 | 847-390-4405 |
+| Toko | 847-297-0070 | 847-699-1194 |
+| Vishay Dale | 402-564-3131 | 402-563-6296 |
 
 Note: Please indicate that you are using the MAX1809 when contacting these suppliers
 
@@ -99,10 +99,10 @@ Jumper JU1 selects the shutdown mode of the MAX1809. Table 1 lists the jumper op
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | SHDN PIN                           | MAX1809 OUTPUT                  |
-|------------------|------------------------------------|---------------------------------|
-| Open             | Connected to GND through 1M Ω (R4) | Shutdown mode, V OUT = 0        |
-| Closed (Default) | Connected to VIN                   | MAX1809 enabled, V OUT = +1.1V. |
+| SHUNT LOCATION | SHDN PIN | MAX1809 OUTPUT |
+| - | - | - |
+| Open | Connected to GND through 1M Ω (R4) | Shutdown mode, V OUT = 0 |
+| Closed (Default) | Connected to VIN | MAX1809 enabled, V OUT = +1.1V. |
 
 ## Output Voltage Selection
 
@@ -110,12 +110,12 @@ The MAX1809 EV kit is shipped with the output voltage set to +1.1V. To change th
 
 ## Table 2. Setting the MAX1809 Output Voltage
 
-| JU2              | CONDITION                                                                            | OUTPUT VOLTAGE              |
-|------------------|--------------------------------------------------------------------------------------|-----------------------------|
-| Closed (Default) | R7 = 100 Ω , R8 = open                                                               | V OUT = +1.1V               |
-| Closed           | R7 = 10k Ω , R8 = installed                                                          | V OUT = +1.1V x (1 + R7/R8) |
-| Open             | R7 = 100 Ω , R8 = open; external voltage applied to the pads labeled EXTREF and AGND | V OUT = V EXTREF            |
-| Open             | R7 = 100 Ω , R8 = open; external voltage applied to the pads labeled VDD and AGND    | V OUT = V DD /2             |
+| JU2 | CONDITION | OUTPUT VOLTAGE |
+| - | - | - |
+| Closed (Default) | R7 = 100 Ω , R8 = open | V OUT = +1.1V |
+| Closed | R7 = 10k Ω , R8 = installed | V OUT = +1.1V x (1 + R7/R8) |
+| Open | R7 = 100 Ω , R8 = open; external voltage applied to the pads labeled EXTREF and AGND | V OUT = V EXTREF |
+| Open | R7 = 100 Ω , R8 = open; external voltage applied to the pads labeled VDD and AGND | V OUT = V DD /2 |
 
 When the shunt at JU2 is removed, observe the voltage limits  on  EXTREF as recommended in the MAX1809 data sheet. Failure to observe these limits can cause the part to enter abnormal operating conditions and might cause the part to be damaged.
 

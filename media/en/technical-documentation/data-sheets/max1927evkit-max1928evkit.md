@@ -9,19 +9,19 @@ The MAX1927/MAX1928 optimize efficiency and battery life  by  skipping  pulses  
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| C1, C2        |     2 | 10µF ± 20%, 6.3V X5R ceramic capacitors Taiyo Yuden JMK212BJ106MG |
-| C3            |     1 | 1200pF ± 10%, 50V X7R ceramic capacitor Murata GRM188R71H102K     |
-| C4            |     1 | 0.1µF ± 10%, 16V X7R ceramic capacitor Taiyo Yuden EMK107BJ104KA  |
-| C5            |     1 | 22pF ± 5%, 50V COG ceramic capacitor Murata GRM1885C1H270J        |
-| JU1, JU2      |     2 | Jumpers, SIP3, 3-pin headers                                      |
-| L1            |     1 | 4.7µH, 900mA power inductor Sumida CDRH4D18-4R7                   |
-| R1            |     1 | 18k Ω ± 5% resistor                                               |
-| R2, R3, R5    |     2 | Not installed                                                     |
-| R4            |     1 | 1M Ω ± 5% resistor                                                |
-| U1            |     1 | MAX1928EUB18                                                      |
-| None          |     2 | Shunts                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 10µF ± 20%, 6.3V X5R ceramic capacitors Taiyo Yuden JMK212BJ106MG |
+| C3 | 1 | 1200pF ± 10%, 50V X7R ceramic capacitor Murata GRM188R71H102K |
+| C4 | 1 | 0.1µF ± 10%, 16V X7R ceramic capacitor Taiyo Yuden EMK107BJ104KA |
+| C5 | 1 | 22pF ± 5%, 50V COG ceramic capacitor Murata GRM1885C1H270J |
+| JU1, JU2 | 2 | Jumpers, SIP3, 3-pin headers |
+| L1 | 1 | 4.7µH, 900mA power inductor Sumida CDRH4D18-4R7 |
+| R1 | 1 | 18k Ω ± 5% resistor |
+| R2, R3, R5 | 2 | Not installed |
+| R4 | 1 | 1M Ω ± 5% resistor |
+| U1 | 1 | MAX1928EUB18 |
+| None | 2 | Shunts |
 
 ## Features
 
@@ -40,9 +40,9 @@ The MAX1927/MAX1928 optimize efficiency and battery life  by  skipping  pulses  
 
 ## Ordering Information
 
-| PART         | TEMP RANGE     | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX1928EVKIT | -40°C to +85°C | 10 µMAX      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1928EVKIT | -40°C to +85°C | 10 µMAX |
 
 Note: To evaluate the MAX1927REUB, MAX1928EUB15, or MAX1928EUB25, request a MAX1927REUB or MAX1928EUBXX free sample with the MAX1927/MAX1928 EV kit.
 
@@ -63,11 +63,11 @@ The MAX1927/MAX1928 EV kit is fully assembled and tested. Follow these steps to 
 
 ## Component Suppliers
 
-| SUPPLIER    | COMPONENT   | PHONE           | WEBSITE         |
-|-------------|-------------|-----------------|-----------------|
-| Murata      | Capacitors  | 770-436-1300    | www.murata.com  |
-| Sumida      | Inductors   | 81-03-3667-3381 | www.sumida.com  |
-| Taiyo Yuden | Capacitors  | 408-573-4150    | www.t-yuden.com |
+| SUPPLIER | COMPONENT | PHONE | WEBSITE |
+| - | - | - | - |
+| Murata | Capacitors | 770-436-1300 | www.murata.com |
+| Sumida | Inductors | 81-03-3667-3381 | www.sumida.com |
+| Taiyo Yuden | Capacitors | 408-573-4150 | www.t-yuden.com |
 
 ## MAXIM
 
@@ -99,10 +99,10 @@ where VFB is 0.75V and VOUT is the desired output voltage. VOUT can never exceed
 
 ## Jumper JU1 Functions ( SHDN Control)
 
-| SHUNT LOCATION   | SHDN             | OPERATION        |
-|------------------|------------------|------------------|
-| 1 and 2          | Connected to VIN | Normal operation |
-| 2 and 3          | Connected to GND | Shutdown         |
+| SHUNT LOCATION | SHDN | OPERATION |
+| - | - | - |
+| 1 and 2 | Connected to VIN | Normal operation |
+| 2 and 3 | Connected to GND | Shutdown |
 
 for  each output voltage. Refer to the Stability  and Compensation section in the MAX1927/MAX1928 data sheet for instructions on calculating compensation components.
 
@@ -122,10 +122,10 @@ The MAX1927/MAX1928 feature a shutdown mode to power down the output and reduce 
 
 ## Jumper JU2 Functions (PWM Control)
 
-| SHUNT LOCATION   | PWM              | OPERATION                                             |
-|------------------|------------------|-------------------------------------------------------|
-| Between 1 and 2  | Connected to VIN | Forced-PWM mode at all loads                          |
-| Between 2 and 3  | Connected to GND | Skips pulses at light loads, PWM at loads above 130mA |
+| SHUNT LOCATION | PWM | OPERATION |
+| - | - | - |
+| Between 1 and 2 | Connected to VIN | Forced-PWM mode at all loads |
+| Between 2 and 3 | Connected to GND | Skips pulses at light loads, PWM at loads above 130mA |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

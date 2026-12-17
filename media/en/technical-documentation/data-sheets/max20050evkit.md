@@ -95,27 +95,27 @@ The  MAX20051  and  MAX20053  offer  external  error amplifier compensation and 
 
 * EP = Exposed pad.
 
-| PART               |   QTY | DESCRIPTION                                          |
-|--------------------|-------|------------------------------------------------------|
-| C1, C2, C4, C6, C7 |     5 | 2.2µF ±10%, 100V X7R ceramic capacitors (1210)       |
-| C3                 |     1 | 22µF, 100V electrolytic capacitor (Size F)           |
-| C5, C10            |     2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603)        |
-| C9                 |     1 | 1µF ±10%, 25V X7R ceramic capacitor (0603)           |
-| C11                |     1 | 0.47µF ±10%, 100V X7R ceramic capacitor (0805)       |
-| C18                |     1 | 100pF ±5%, 50V C0G ceramic capacitor (0603)          |
-| C19                |     0 | Not installed, ceramic capacitor                     |
-| D2                 |     1 | 80V, 1A Schottky diode (SMA) Diodes, Inc. B180A-13-F |
-| D3                 |     0 | Not installed, Schottky diode                        |
-| FB1                |     1 | Inductor-PCB short                                   |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C4, C6, C7 | 5 | 2.2µF ±10%, 100V X7R ceramic capacitors (1210) |
+| C3 | 1 | 22µF, 100V electrolytic capacitor (Size F) |
+| C5, C10 | 2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) |
+| C9 | 1 | 1µF ±10%, 25V X7R ceramic capacitor (0603) |
+| C11 | 1 | 0.47µF ±10%, 100V X7R ceramic capacitor (0805) |
+| C18 | 1 | 100pF ±5%, 50V C0G ceramic capacitor (0603) |
+| C19 | 0 | Not installed, ceramic capacitor |
+| D2 | 1 | 80V, 1A Schottky diode (SMA) Diodes, Inc. B180A-13-F |
+| D3 | 0 | Not installed, Schottky diode |
+| FB1 | 1 | Inductor-PCB short |
 
 ## Component Suppliers
 
-| SUPPLIER            | PHONE        | WEBSITE                |
-|---------------------|--------------|------------------------|
-| Bourns Inc.         | 951-781-5500 | www.bourns.com         |
-| Coilcraft, Inc.     | 847-639-6400 | www.coilcraft.com      |
-| Diodes Incorporated | 805-446-4800 | www.diodes.com         |
-| Murata Americas     | 770-436-1300 | www.murataamericas.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Bourns Inc. | 951-781-5500 | www.bourns.com |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Murata Americas | 770-436-1300 | www.murataamericas.com |
 
 Note:
 
@@ -123,18 +123,18 @@ Indicate that you are using the MAX20050 when contacting these component supplie
 
 Evaluates: MAX20050/MAX20052
 
-| PART             |   QTY | DESCRIPTION                                        |
-|------------------|-------|----------------------------------------------------|
-| L1               |     1 | 4.7µH ±20%, 6.2A inductor Coilcraft MSS1278T-472ML |
-| L2               |     1 | 47µH ±20%, 2.9A inductor Coilcraft MSS1278T-473ML  |
-| R1, R2           |     2 | 0.25Ω ±1% resistors (1206)                         |
-| R3, R4           |     2 | 10Ω ±1% resistors (0603)                           |
-| R6, R9, R13, R14 |     3 | 10kΩ ±1% resistors (0603)                          |
-| R7               |     1 | 10kΩ ±10% potentiometer Bourns Inc. 3296W-1-103LF  |
-| R12              |     1 | 0Ω ±5% resistor (0603)                             |
-| U1               |     1 | LED driver (12 TDFN-EP*) MAX20050ATC/V+            |
-| -                |     1 | LED driver (12 TDFN-EP*) MAX20052ATC/V+            |
-| -                |     1 | PCB: MAX20050 EVKIT                                |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 4.7µH ±20%, 6.2A inductor Coilcraft MSS1278T-472ML |
+| L2 | 1 | 47µH ±20%, 2.9A inductor Coilcraft MSS1278T-473ML |
+| R1, R2 | 2 | 0.25Ω ±1% resistors (1206) |
+| R3, R4 | 2 | 10Ω ±1% resistors (0603) |
+| R6, R9, R13, R14 | 3 | 10kΩ ±1% resistors (0603) |
+| R7 | 1 | 10kΩ ±10% potentiometer Bourns Inc. 3296W-1-103LF |
+| R12 | 1 | 0Ω ±5% resistor (0603) |
+| U1 | 1 | LED driver (12 TDFN-EP*) MAX20050ATC/V+ |
+| - | 1 | LED driver (12 TDFN-EP*) MAX20052ATC/V+ |
+| - | 1 | PCB: MAX20050 EVKIT |
 
 │
 
@@ -156,8 +156,8 @@ Figure 4. MAX20050 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20050EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -168,9 +168,9 @@ Evaluates: MAX20050/MAX20052
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

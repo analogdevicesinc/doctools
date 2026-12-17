@@ -5,23 +5,23 @@ The MAX1510 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| C1            |     1 | 220µF ± 20%, 10V polymer capacitor (D4) Sanyo 10TPB220M            |
-| C2            |     1 | 10µF ± 20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M   |
-| C3            |     1 | 1µF ± 10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J105K    |
-| C4            |     1 | 1000pF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H102K  |
-| C5            |     1 | 0.33µF ± 10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J334K |
-| C6            |     1 | 100µF ± 20%, 6.3V X5R ceramic capacitor (1210) TDK C3225X5R0J107M  |
-| C7-C11        |     0 | Not installed, capacitors (0603)                                   |
-| JU1           |     1 | 3-pin header                                                       |
-| JU2           |     1 | 2-pin header                                                       |
-| R1, R2        |     2 | 10k Ω ± 1% resistors (0603)                                        |
-| R3            |     1 | 100k Ω ± 5% resistor (0603)                                        |
-| R4            |     0 | Not installed, resistor (0603)                                     |
-| U1            |     1 | MAX1510ETB (10-pinTDFN3mm x3mm)                                    |
-| None          |     2 | Shunts                                                             |
-| None          |     1 | MAX1510 PC board                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 220µF ± 20%, 10V polymer capacitor (D4) Sanyo 10TPB220M |
+| C2 | 1 | 10µF ± 20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M |
+| C3 | 1 | 1µF ± 10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J105K |
+| C4 | 1 | 1000pF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H102K |
+| C5 | 1 | 0.33µF ± 10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J334K |
+| C6 | 1 | 100µF ± 20%, 6.3V X5R ceramic capacitor (1210) TDK C3225X5R0J107M |
+| C7-C11 | 0 | Not installed, capacitors (0603) |
+| JU1 | 1 | 3-pin header |
+| JU2 | 1 | 2-pin header |
+| R1, R2 | 2 | 10k Ω ± 1% resistors (0603) |
+| R3 | 1 | 100k Ω ± 5% resistor (0603) |
+| R4 | 0 | Not installed, resistor (0603) |
+| U1 | 1 | MAX1510ETB (10-pinTDFN3mm x3mm) |
+| None | 2 | Shunts |
+| None | 1 | MAX1510 PC board |
 
 <!-- image -->
 
@@ -38,9 +38,9 @@ The MAX1510 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX1510EVKIT | 0°C to +70°C | 10 TDFN      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1510EVKIT | 0°C to +70°C | 10 TDFN |
 
 ## Quick Start
 
@@ -60,10 +60,10 @@ The MAX1510 EV kit is fully assembled and tested. Follow these steps to verify b
 
 ## Component Suppliers
 
-| SUPPLIER                 | PHONE        | FAX          | WEBSITE               |
-|--------------------------|--------------|--------------|-----------------------|
-| Sanyo Device (USA) Corp. | 619-661-6322 | 619-661-1055 | www.sanyodevice.com   |
-| TDK                      | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Sanyo Device (USA) Corp. | 619-661-6322 | 619-661-1055 | www.sanyodevice.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note:
 
@@ -116,10 +116,10 @@ The MAX1510 EV kit features a shutdown mode that reduces the MAX1510 quiescent c
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | SHDN PIN         | EV KIT STATUS   |
-|------------------|------------------|-----------------|
-| 1-2 (Default)    | Connected to VCC | OUT Enabled     |
-| 2-3              | Connected to GND | OUT Disabled    |
+| SHUNT LOCATION | SHDN PIN | EV KIT STATUS |
+| - | - | - |
+| 1-2 (Default) | Connected to VCC | OUT Enabled |
+| 2-3 | Connected to GND | OUT Disabled |
 
 Note: REFOUT is independent of the shutdown mode and is active when the voltage at REFIN &gt; 0.45V and VCC &gt; 2.65V.
 
@@ -129,10 +129,10 @@ The MAX1510 EV kit's output voltage can be regulated by an external reference vo
 
 ## Table 2. Jumper JU2 Functions
 
-| SHUNT LOCATION      | REF_IN PAD                             | MAX1510 EV KIT OUTPUT VOLTAGE         |
-|---------------------|----------------------------------------|---------------------------------------|
-| Installed (Default) | Connected to IN                        | Regulates to 0.5 x IN pad voltage     |
-| None                | Connected to external reference source | Regulates to 0.5 x REF_IN pad voltage |
+| SHUNT LOCATION | REF_IN PAD | MAX1510 EV KIT OUTPUT VOLTAGE |
+| - | - | - |
+| Installed (Default) | Connected to IN | Regulates to 0.5 x IN pad voltage |
+| None | Connected to external reference source | Regulates to 0.5 x REF_IN pad voltage |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

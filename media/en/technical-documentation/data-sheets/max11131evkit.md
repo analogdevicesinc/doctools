@@ -5,14 +5,14 @@
 
 The MAX11131 evaluation kit (EV kit) is a fully assembled and tested PCB that evaluates the MAX11131 16-channel,  12-bit,  SPI,  3Msps  ADC.  The  EV  kit  also  includes Windows XP M -, Windows Vista M -, and Windows M 7-compatible  software  that  provides  a  simple  graphical  user interface (GUI) for exercising the features of the IC. The EV kit comes with a MAX11131ATI+ installed in a 28-pin TQFN package with an exposed pad.
 
-| DESIGNATION                                                                                                            |   QTY | DESCRIPTION                                                            |
-|------------------------------------------------------------------------------------------------------------------------|-------|------------------------------------------------------------------------|
-| AIN0+-AIN3+, AIN0- -AIN3-, CNVST , CS , DIN, DOUT, EOC , SCLK                                                          |    14 | White test points                                                      |
-| AIN0+_SMA- AIN3+_ SMA, AIN0-_SMA- AIN3-_SMA, 10MHZCLK                                                                  |     9 | 50 I SMA female jacks                                                  |
-| C1, C3                                                                                                                 |     2 | 1000pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H102JA  |
-| C2, C4, C31, C43, C47, C55-C72, C78, C79, C80, C82, C84, C86, C97, C98, C103, C104, C109, C110, C115, C116, C121- C126 |    41 | 0.1 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K |
-| C5-C29, C34, C35, C37, C46                                                                                             |    29 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K |
-| C30, C120, C127, C128, CB1, CB2, CB3                                                                                   |     7 | 1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| AIN0+-AIN3+, AIN0- -AIN3-, CNVST , CS , DIN, DOUT, EOC , SCLK | 14 | White test points |
+| AIN0+_SMA- AIN3+_ SMA, AIN0-_SMA- AIN3-_SMA, 10MHZCLK | 9 | 50 I SMA female jacks |
+| C1, C3 | 2 | 1000pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H102JA |
+| C2, C4, C31, C43, C47, C55-C72, C78, C79, C80, C82, C84, C86, C97, C98, C103, C104, C109, C110, C115, C116, C121- C126 | 41 | 0.1 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K |
+| C5-C29, C34, C35, C37, C46 | 29 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K |
+| C30, C120, C127, C128, CB1, CB2, CB3 | 7 | 1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K |
 
 Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -38,42 +38,42 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION                                            |   QTY | DESCRIPTION                                                             |
-|--------------------------------------------------------|-------|-------------------------------------------------------------------------|
-| C32                                                    |     1 | 0.01 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C103K  |
-| C33, C48, C96, C99, C102, C105, C108, C111, C114, C117 |    10 | 10 F F Q 10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71A106K   |
-| C36                                                    |     1 | 0.47 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C474K  |
-| C38, C39, C40, C129                                    |     4 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J475K |
-| C41, C44, C45, C73, CP2, CP3                           |     6 | 10 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM21BR71A106K  |
-| C42, C49-C54, C87- C95                                 |    16 | 1000pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H102J    |
-| C74, C101, C107, C113, C119                            |     0 | Not installed, ceramic capacitors (0603)                                |
-| C75, C76                                               |     2 | 18pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H180J      |
-| C77, C81                                               |     2 | 10 F F Q 20%, 10V capacitors (Tant B) KEMET T491B106M010AT              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C32 | 1 | 0.01 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C103K |
+| C33, C48, C96, C99, C102, C105, C108, C111, C114, C117 | 10 | 10 F F Q 10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71A106K |
+| C36 | 1 | 0.47 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C474K |
+| C38, C39, C40, C129 | 4 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J475K |
+| C41, C44, C45, C73, CP2, CP3 | 6 | 10 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM21BR71A106K |
+| C42, C49-C54, C87- C95 | 16 | 1000pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H102J |
+| C74, C101, C107, C113, C119 | 0 | Not installed, ceramic capacitors (0603) |
+| C75, C76 | 2 | 18pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H180J |
+| C77, C81 | 2 | 10 F F Q 20%, 10V capacitors (Tant B) KEMET T491B106M010AT |
 
-| DESIGNATION                                             |   QTY | DESCRIPTION                                                            |
-|---------------------------------------------------------|-------|------------------------------------------------------------------------|
-| C83, C85                                                |     2 | 4.7 F F Q 20%, 25V capacitors (Tant B) AVX TAJB475M025R                |
-| C100, C106, C112, C118                                  |     0 | Not installed, capacitors (through-hole)                               |
-| CC1-CC4                                                 |     4 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J     |
-| CP1                                                     |     1 | 100 F F Q 20%, 6.3V X5R ceramic capacitor (1210) Murata GRM32ER60J107M |
-| CPU_RESET, INT_DEBUG, RECONFIGURE                       |     3 | Pushbutton switches                                                    |
-| DGND, GND (10x)                                         |    11 | Black test points                                                      |
-| EXT_OVDD, EXT_ REF+, EXT_VDD, OP+, OVDD, REF+, VDD, VIN |     8 | Red test points                                                        |
-| H1                                                      |     1 | Dual-row, 32-pin (2 x 16) header                                       |
-| H2                                                      |     0 | Not installed, dual-row, 32-pin (2 x 16) header                        |
-| J2                                                      |     1 | USB type-B, right-angle PC-mount receptacle                            |
-| JTAG1, JTAG2                                            |     0 | Not installed, dual-row 10-pin (2 x 5) headers                         |
-| JU1, JU2, JU4-JU16, JU21-JU24, JU35- JU39               |    24 | 3-pin headers                                                          |
-| JU3                                                     |     1 | 4-pin header                                                           |
-| JU17-JU20                                               |     4 | 5-pin headers                                                          |
-| JU25-JU32, JU40- JU44                                   |    13 | 2-pin headers                                                          |
-| JU33, JU34                                              |     0 | Not installed, 2-pin headers                                           |
-| JUC1-JUC7                                               |     0 | Not installed, 3-pin headers                                           |
-| L1                                                      |     1 | Ferrite bead (0603) TDK MMZ1608R301A                                   |
-| LED1-LED4                                               |     4 | Red LEDs (0603)                                                        |
-| OP-, REF-                                               |     2 | Brown test points                                                      |
-| R1, R2, R5, R6, R7, R95                                 |     6 | 100k I Q 5% resistors (0603)                                           |
-| R4, R8, R9, R37-R40, R43-R51                            |    16 | 10 I Q 1% resistors (0402)                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C83, C85 | 2 | 4.7 F F Q 20%, 25V capacitors (Tant B) AVX TAJB475M025R |
+| C100, C106, C112, C118 | 0 | Not installed, capacitors (through-hole) |
+| CC1-CC4 | 4 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| CP1 | 1 | 100 F F Q 20%, 6.3V X5R ceramic capacitor (1210) Murata GRM32ER60J107M |
+| CPU_RESET, INT_DEBUG, RECONFIGURE | 3 | Pushbutton switches |
+| DGND, GND (10x) | 11 | Black test points |
+| EXT_OVDD, EXT_ REF+, EXT_VDD, OP+, OVDD, REF+, VDD, VIN | 8 | Red test points |
+| H1 | 1 | Dual-row, 32-pin (2 x 16) header |
+| H2 | 0 | Not installed, dual-row, 32-pin (2 x 16) header |
+| J2 | 1 | USB type-B, right-angle PC-mount receptacle |
+| JTAG1, JTAG2 | 0 | Not installed, dual-row 10-pin (2 x 5) headers |
+| JU1, JU2, JU4-JU16, JU21-JU24, JU35- JU39 | 24 | 3-pin headers |
+| JU3 | 1 | 4-pin header |
+| JU17-JU20 | 4 | 5-pin headers |
+| JU25-JU32, JU40- JU44 | 13 | 2-pin headers |
+| JU33, JU34 | 0 | Not installed, 2-pin headers |
+| JUC1-JUC7 | 0 | Not installed, 3-pin headers |
+| L1 | 1 | Ferrite bead (0603) TDK MMZ1608R301A |
+| LED1-LED4 | 4 | Red LEDs (0603) |
+| OP-, REF- | 2 | Brown test points |
+| R1, R2, R5, R6, R7, R95 | 6 | 100k I Q 5% resistors (0603) |
+| R4, R8, R9, R37-R40, R43-R51 | 16 | 10 I Q 1% resistors (0402) |
 
 <!-- image -->
 
@@ -81,43 +81,43 @@ Ordering Information appears at end of data sheet.
 
 ## Component List (continued)
 
-| DESIGNATION                                                                    |   QTY | DESCRIPTION                                                   |
-|--------------------------------------------------------------------------------|-------|---------------------------------------------------------------|
-| R10, R33                                                                       |     2 | 22 I Q 5% resistors (0603)                                    |
-| R11-R21                                                                        |    11 | 5.1k I Q 5% resistors (0603)                                  |
-| R22-R25, R28, R34, R35, R41, R97                                               |     9 | 10k I Q 1% resistors (0603)                                   |
-| R26, R96                                                                       |     2 | 16.5k I Q 1% resistors (0603)                                 |
-| R27                                                                            |     1 | 4.42k I Q 1% resistor (0603)                                  |
-| R29                                                                            |     1 | 20k I Q 1% resistor (0603)                                    |
-| R30, RC1-RC7                                                                   |     8 | 10k I Q 5% resistors (0603)                                   |
-| R31, R72, R75, R78, R81, R84, R87, R90, R93                                    |     0 | Not installed, resistors (0603)                               |
-| R32                                                                            |     1 | 12.1k I Q 1% resistor (0603)                                  |
-| R36, R54                                                                       |     2 | 0 I Q 1% resistors (0603)                                     |
-| R52, R53                                                                       |     0 | Not installed, resistors (through hole)                       |
-| R55-R70                                                                        |    16 | 200 I Q 1% resistors (0603)                                   |
-| R71, R73, R74, R76, R77, R79, R80, R82, R83, R85, R86, R88, R89, R91, R92, R94 |    16 | 1k I Q 5% resistors (through hole)                            |
-| RC8-RC10                                                                       |     3 | 1k I Q 5% resistors (0603)                                    |
-| RL1-RL4                                                                        |     4 | 120 I Q 5% resistors (0603)                                   |
-| RN14-RN21                                                                      |     8 | 22 I , 16-pin/8-resistor SMT resistor networks                |
-| RN22                                                                           |     1 | 5.1k I , 8-pin/4-resistor SMT resistor network                |
-| RN25                                                                           |     1 | 10k I , 8-pin/4-resistor SMT resistor network                 |
-| S1                                                                             |     1 | 4-position, half-pitch SMT DIP switch                         |
-| U1                                                                             |     1 | 16-channel,12-bit, 3Msps ADC (28 TQFN-EP*) Maxim MAX11131ATI+ |
-| U2                                                                             |     1 | Altera Cyclone III FPGA Altera EP3C25F324C8N                  |
-| U3, U10, U11, U12                                                              |     4 | LDOs (16 TSSOP-EP*) Maxim MAX1793EUE50+                       |
-| U5                                                                             |     1 | 256K x 36 SSRAM (100 TQFP) ISSI IS61LPS25636A 200TQLI         |
-| U6                                                                             |     0 | Not installed, 32M x 16 flash (64 EBGA)                       |
-| U7                                                                             |     1 | EPCS16 (8 SO) Altera EPCS16SI8N                               |
-| U8, U9, U16, U17                                                               |     4 | Input buffers (5 SOT23) Maxim MAX4430EUK+                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R10, R33 | 2 | 22 I Q 5% resistors (0603) |
+| R11-R21 | 11 | 5.1k I Q 5% resistors (0603) |
+| R22-R25, R28, R34, R35, R41, R97 | 9 | 10k I Q 1% resistors (0603) |
+| R26, R96 | 2 | 16.5k I Q 1% resistors (0603) |
+| R27 | 1 | 4.42k I Q 1% resistor (0603) |
+| R29 | 1 | 20k I Q 1% resistor (0603) |
+| R30, RC1-RC7 | 8 | 10k I Q 5% resistors (0603) |
+| R31, R72, R75, R78, R81, R84, R87, R90, R93 | 0 | Not installed, resistors (0603) |
+| R32 | 1 | 12.1k I Q 1% resistor (0603) |
+| R36, R54 | 2 | 0 I Q 1% resistors (0603) |
+| R52, R53 | 0 | Not installed, resistors (through hole) |
+| R55-R70 | 16 | 200 I Q 1% resistors (0603) |
+| R71, R73, R74, R76, R77, R79, R80, R82, R83, R85, R86, R88, R89, R91, R92, R94 | 16 | 1k I Q 5% resistors (through hole) |
+| RC8-RC10 | 3 | 1k I Q 5% resistors (0603) |
+| RL1-RL4 | 4 | 120 I Q 5% resistors (0603) |
+| RN14-RN21 | 8 | 22 I , 16-pin/8-resistor SMT resistor networks |
+| RN22 | 1 | 5.1k I , 8-pin/4-resistor SMT resistor network |
+| RN25 | 1 | 10k I , 8-pin/4-resistor SMT resistor network |
+| S1 | 1 | 4-position, half-pitch SMT DIP switch |
+| U1 | 1 | 16-channel,12-bit, 3Msps ADC (28 TQFN-EP*) Maxim MAX11131ATI+ |
+| U2 | 1 | Altera Cyclone III FPGA Altera EP3C25F324C8N |
+| U3, U10, U11, U12 | 4 | LDOs (16 TSSOP-EP*) Maxim MAX1793EUE50+ |
+| U5 | 1 | 256K x 36 SSRAM (100 TQFP) ISSI IS61LPS25636A 200TQLI |
+| U6 | 0 | Not installed, 32M x 16 flash (64 EBGA) |
+| U7 | 1 | EPCS16 (8 SO) Altera EPCS16SI8N |
+| U8, U9, U16, U17 | 4 | Input buffers (5 SOT23) Maxim MAX4430EUK+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION   |   QTY | DESCRIPTION                                          |
-|---------------|-------|------------------------------------------------------|
-| U13           |     1 | LDO (6 SOT23) Maxim MAX1983EUT+                      |
-| U14           |     1 | SRAM (48 TSOP) Cypress CY62167DV30LL 55ZXI           |
-| U15           |     1 | USB PHY (SOT617-1) ST Ericsson ISP1504ABS            |
-| U18           |     1 | 2.048V voltage reference (8 SO) Maxim MAX6126AASA21+ |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U13 | 1 | LDO (6 SOT23) Maxim MAX1983EUT+ |
+| U14 | 1 | SRAM (48 TSOP) Cypress CY62167DV30LL 55ZXI |
+| U15 | 1 | USB PHY (SOT617-1) ST Ericsson ISP1504ABS |
+| U18 | 1 | 2.048V voltage reference (8 SO) Maxim MAX6126AASA21+ |
 
 ## MAX11131 Evaluation Kit
 
@@ -127,36 +127,36 @@ Ordering Information appears at end of data sheet.
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                        |
-|---------------|-------|----------------------------------------------------|
-| U19           |     1 | 2.5V voltage reference (8 SO) Maxim MAX6126AASA25+ |
-| Y1            |     1 | 50MHz oscillator                                   |
-| Y2            |     1 | 19.2MHz SMD XTAL (18pF)                            |
-| -             |     1 | USB high-speed A-to-B cables, 5ft (1.5m)           |
-| -             |    42 | Shunts                                             |
-| -             |     1 | PCB: MAX11131 EVALUATION KIT                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U19 | 1 | 2.5V voltage reference (8 SO) Maxim MAX6126AASA25+ |
+| Y1 | 1 | 50MHz oscillator |
+| Y2 | 1 | 19.2MHz SMD XTAL (18pF) |
+| - | 1 | USB high-speed A-to-B cables, 5ft (1.5m) |
+| - | 42 | Shunts |
+| - | 1 | PCB: MAX11131 EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE         | WEBSITE                     |
-|----------------------------------------|---------------|-----------------------------|
-| Altera Corp.                           | 800-800-3753  | www.altera.com              |
-| AVX Corporation                        | 843-946-0238  | www.avxcorp.com             |
-| KEMET Corp.                            | 864-963-6300  | www.kemet.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Altera Corp. | 800-800-3753 | www.altera.com |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
 | Murata Electronics North America, Inc. | 770-436-11131 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX11131 when contacting these component suppliers.
 
 ## MAX11131 EV Kit Files
 
-| FILE                         | DESCRIPTION                                   |
-|------------------------------|-----------------------------------------------|
-| INSTALL.EXE                  | Installs the EV system files on your computer |
-| MAX11131.EXE                 | Application program                           |
-| SLSUSB.DLL                   | Software library file                         |
-| SLSUSB.INF                   | USB device driver file                        |
-| SLSUSB.SYS                   | USB device driver file                        |
-| SLS_USB_Driver_Help_100. PDF | USB device driver help file                   |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV system files on your computer |
+| MAX11131.EXE | Application program |
+| SLSUSB.DLL | Software library file |
+| SLSUSB.INF | USB device driver file |
+| SLSUSB.SYS | USB device driver file |
+| SLS_USB_Driver_Help_100. PDF | USB device driver help file |
 
 ## Quick Start
 
@@ -495,39 +495,39 @@ The  digital  supply  can  use  the  on-board  supply  or  a user-supplied  OVDD
 
 Table 1. Jumper Settings (JU1-JU32 and JU35-JU44)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                  |
-|----------|------------------|--------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Connects the VDD input of the IC to the output of the on-board +3.3V LDO (U10).                              |
-| JU1      | 2-3              | User-supplied VDD. Apply an external supply voltage between the EXT_VDD and the nearest GND test point.      |
-| JU2      | 1-2*             | Connects the OVDD input of the IC to the output of the on-board +3.3V LDO (U3).                              |
-| JU2      | 2-3              | User-supplied OVDD. Apply an external supply voltage between the EXT_OVDD and the nearest DGND test point.   |
-| JU3      | 1-2              | User-supplied REF+. Apply an external reference voltage between the EXT_REF+ and the nearest GND test point. |
-| JU3      | 1-3*             | Connects the REF+ input of the IC to the output of the on-board +2.5V reference (U19).                       |
-| JU3      | 1-4              | Connects the REF+ input of the IC to the output of the on-board +2.048V reference (U18).                     |
-| JU4      | 1-2*             | Connects the voltage generated by the resistor ladder to the AIN4 input of the IC through a 10 I resistor.   |
-| JU4      | 2-3              | Connects H1-10 of header H1 to the AIN4 input of the IC through a 10 I resistor.                             |
-| JU5      | 1-2*             | Connects the voltage generated by the resistor ladder to the AIN5 input of the IC through a 10 I resistor.   |
-| JU5      | 2-3              | Connects H1-12 of header H1 to the AIN5 input of the IC through a 10 I resistor.                             |
-| JU6      | 1-2*             | Connects the voltage generated by the resistor ladder to the AIN6 input of the IC through a 10 I resistor.   |
-| JU6      | 2-3              | Connects H1-14 of header H1 to the AIN6 input of the IC through a 10 I resistor.                             |
-| JU7      | 1-2*             | Connects the voltage generated by the resistor ladder to the AIN7 input of the IC through a 10 I resistor.   |
-| JU7      | 2-3              | Connects H1-16 of header H1 to the AIN7 input of the IC through a 10 I resistor.                             |
-| JU8      | 1-2*             | Connects the voltage generated by the resistor ladder to the AIN8 input of the IC through a 10 I resistor.   |
-| JU8      | 2-3              | Connects H1-18 of header H1 to the AIN8 input of the IC through a 10 I resistor.                             |
-|          | 1-2*             | Connects the voltage generated by the resistor ladder to the AIN9 input of the IC.                           |
-| JU9      | 2-3              | Connects H1-20 of header H1 to the AIN9 input of the IC through a 10 I resistor.                             |
-| JU10     | 1-2*             | Connects the voltage generated by the resistor ladder to the AIN10 input of the IC through a 10 I resistor.  |
-| JU10     | 2-3              | Connects H1-22 of header H1 to the AIN10 input of the IC through a 10 I resistor.                            |
-| JU11     | 1-2*             | Connects voltage generated by the resistor ladder to the AIN11 input of the IC through a 10 I resistor.      |
-| JU11     | 2-3              | Connects H1-24 of header H1 to the AIN11 input of the IC through a 10 I resistor.                            |
-| JU12     | 1-2*             | Connects voltage generated by the resistor ladder to the AIN12 input of the IC through a 10 I resistor.      |
-| JU12     | 2-3              | Connects H1-26 of header H1 to the AIN12 input of the IC through a 10 I resistor.                            |
-| JU13     | 1-2*             | Connects the voltage generated by the resistor ladder to the AIN13 input of the IC through a 10 I resistor.  |
-| JU13     | 2-3              | Connects H1-28 of header H1 to the AIN13 input of the IC through a 10 I resistor.                            |
-|          | 1-2              | Connects the CNVST input of the IC to the GPIO signal driven by the FPGA (U2).                               |
-| JU14     | 2-3*             | Used for AIN14.                                                                                              |
-| JU15     | 1-2*             | Connects the voltage generated by the resistor ladder to the AIN14 input of the IC through a 10 I resistor.  |
-| JU15     | 2-3              | Connects H1-30 of header H1 to the AIN14 input of the IC through a 10 I resistor.                            |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connects the VDD input of the IC to the output of the on-board +3.3V LDO (U10). |
+| JU1 | 2-3 | User-supplied VDD. Apply an external supply voltage between the EXT_VDD and the nearest GND test point. |
+| JU2 | 1-2* | Connects the OVDD input of the IC to the output of the on-board +3.3V LDO (U3). |
+| JU2 | 2-3 | User-supplied OVDD. Apply an external supply voltage between the EXT_OVDD and the nearest DGND test point. |
+| JU3 | 1-2 | User-supplied REF+. Apply an external reference voltage between the EXT_REF+ and the nearest GND test point. |
+| JU3 | 1-3* | Connects the REF+ input of the IC to the output of the on-board +2.5V reference (U19). |
+| JU3 | 1-4 | Connects the REF+ input of the IC to the output of the on-board +2.048V reference (U18). |
+| JU4 | 1-2* | Connects the voltage generated by the resistor ladder to the AIN4 input of the IC through a 10 I resistor. |
+| JU4 | 2-3 | Connects H1-10 of header H1 to the AIN4 input of the IC through a 10 I resistor. |
+| JU5 | 1-2* | Connects the voltage generated by the resistor ladder to the AIN5 input of the IC through a 10 I resistor. |
+| JU5 | 2-3 | Connects H1-12 of header H1 to the AIN5 input of the IC through a 10 I resistor. |
+| JU6 | 1-2* | Connects the voltage generated by the resistor ladder to the AIN6 input of the IC through a 10 I resistor. |
+| JU6 | 2-3 | Connects H1-14 of header H1 to the AIN6 input of the IC through a 10 I resistor. |
+| JU7 | 1-2* | Connects the voltage generated by the resistor ladder to the AIN7 input of the IC through a 10 I resistor. |
+| JU7 | 2-3 | Connects H1-16 of header H1 to the AIN7 input of the IC through a 10 I resistor. |
+| JU8 | 1-2* | Connects the voltage generated by the resistor ladder to the AIN8 input of the IC through a 10 I resistor. |
+| JU8 | 2-3 | Connects H1-18 of header H1 to the AIN8 input of the IC through a 10 I resistor. |
+|  | 1-2* | Connects the voltage generated by the resistor ladder to the AIN9 input of the IC. |
+| JU9 | 2-3 | Connects H1-20 of header H1 to the AIN9 input of the IC through a 10 I resistor. |
+| JU10 | 1-2* | Connects the voltage generated by the resistor ladder to the AIN10 input of the IC through a 10 I resistor. |
+| JU10 | 2-3 | Connects H1-22 of header H1 to the AIN10 input of the IC through a 10 I resistor. |
+| JU11 | 1-2* | Connects voltage generated by the resistor ladder to the AIN11 input of the IC through a 10 I resistor. |
+| JU11 | 2-3 | Connects H1-24 of header H1 to the AIN11 input of the IC through a 10 I resistor. |
+| JU12 | 1-2* | Connects voltage generated by the resistor ladder to the AIN12 input of the IC through a 10 I resistor. |
+| JU12 | 2-3 | Connects H1-26 of header H1 to the AIN12 input of the IC through a 10 I resistor. |
+| JU13 | 1-2* | Connects the voltage generated by the resistor ladder to the AIN13 input of the IC through a 10 I resistor. |
+| JU13 | 2-3 | Connects H1-28 of header H1 to the AIN13 input of the IC through a 10 I resistor. |
+|  | 1-2 | Connects the CNVST input of the IC to the GPIO signal driven by the FPGA (U2). |
+| JU14 | 2-3* | Used for AIN14. |
+| JU15 | 1-2* | Connects the voltage generated by the resistor ladder to the AIN14 input of the IC through a 10 I resistor. |
+| JU15 | 2-3 | Connects H1-30 of header H1 to the AIN14 input of the IC through a 10 I resistor. |
 
 <!-- image -->
 
@@ -539,36 +539,36 @@ Table 1. Jumper Settings (JU1-JU32 and JU35-JU44)
 
 Table 1. Jumper Settings (JU1-JU32 and JU35-JU44) (continued)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                  |
-|----------|------------------|------------------------------------------------------------------------------------------------------------------------------|
-| JU16     | 1-2*             | Connects voltage generated by the resistor ladder to the AIN15 input of the IC through a 10 I resistor.                      |
-| JU16     | 2-3              | Connects H1-32 of header H1 to the AIN15 input of the IC through a 10 I resistor.                                            |
-| JU16     | Not installed    | Apply negative reference voltage at the REF- test point.                                                                     |
-| JU17     | 1-2*             | Connects voltage generated by the resistor ladder to the AIN0 input of the IC through a 10 I resistor.                       |
-| JU17     | 1-3              | Connects H1-2 of header H1 to the AIN0 input of the IC through a 10 I resistor.                                              |
-| JU17     | 1-4              | Connects output of the on-board input buffer (U8) to the AIN0 input of the IC through a 10 I resistor.                       |
-| JU17     | 1-5              | Bypasses the on-board input buffer (U8). Connects the AIN0+ test point to the AIN0 input of the IC through a 10 I resistor.  |
-| JU18     | 1-2*             | Connects voltage generated by the resistor ladder to the AIN1 input of the IC through a 10 I resistor.                       |
-| JU18     | 1-3              | Connects H1-4 of header H1 to the AIN1 input of the IC through a 10 I resistor.                                              |
-| JU18     | 1-4              | Connects output of the on-board input buffer (U9) to the AIN1 input of the IC through a 10 I resistor.                       |
-| JU18     | 1-5              | Bypasses the on-board input buffer (U9). Connects the AIN1+ test point to the AIN1 input of the IC through a 10 I resistor.  |
-| JU19     | 1-2*             | Connects voltage generated by the resistor ladder to the AIN2 input of the IC through a 10 I resistor.                       |
-| JU19     | 1-3              | Connects H1-6 of header H1 to the AIN2 input of the IC through a 10 I resistor.                                              |
-| JU19     | 1-4              | Connects output of the on-board input buffer (U16) to the AIN2 input of the IC through a 10 I resistor.                      |
-| JU19     | 1-5              | Bypasses the on-board input buffer (U16). Connects the AIN2+ test point to the AIN2 input of the IC through a 10 I resistor. |
-| JU20     | 1-2*             | Connects voltage generated by the resistor ladder to the AIN3 input of the IC through a 10 I resistor.                       |
-| JU20     | 1-3              | Connects H1-8 of header H1 to the AIN3 input of the IC through a 10 I resistor.                                              |
-| JU20     | 1-4              | Connects output of the on-board input buffer (U17) to the AIN3 input of the IC through a 10 I resistor.                      |
-| JU20     | 1-5              | Bypasses the on-board input buffer (U17). Connects the AIN3+ test point to the AIN3 input of the IC through a 10 I resistor. |
-| JU21     | 1-2              | Connects the reference voltage REF+ to the AIN0+ test point.                                                                 |
-| JU21     | 2-3*             | Connected the AIN0+_SMA connector to the AIN0+ test point.                                                                   |
-| JU22     | 1-2              | Connects the reference voltage REF+ to the AIN1+ test point.                                                                 |
-| JU22     | 2-3*             | Connected the AIN1+_SMA connector to the AIN1+ test point.                                                                   |
-| JU23     | 1-2              | Connects the reference voltage REF+ to the AIN2+ test point.                                                                 |
-| JU24     | 2-3*             | Connected the AIN2+_SMA connector to the AIN2+ test point.                                                                   |
-| JU24     | 2-3*             | Connected the AIN3+_SMA connector to the AIN3+ test point.                                                                   |
-| JU25     | Installed        | Shorts the DC signal input to GND.                                                                                           |
-| JU25     | Not installed*   | Connects the signal from the AIN0+ test point to the noninverting of the on-board buffer (U8) through a 1k I resistor.       |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU16 | 1-2* | Connects voltage generated by the resistor ladder to the AIN15 input of the IC through a 10 I resistor. |
+| JU16 | 2-3 | Connects H1-32 of header H1 to the AIN15 input of the IC through a 10 I resistor. |
+| JU16 | Not installed | Apply negative reference voltage at the REF- test point. |
+| JU17 | 1-2* | Connects voltage generated by the resistor ladder to the AIN0 input of the IC through a 10 I resistor. |
+| JU17 | 1-3 | Connects H1-2 of header H1 to the AIN0 input of the IC through a 10 I resistor. |
+| JU17 | 1-4 | Connects output of the on-board input buffer (U8) to the AIN0 input of the IC through a 10 I resistor. |
+| JU17 | 1-5 | Bypasses the on-board input buffer (U8). Connects the AIN0+ test point to the AIN0 input of the IC through a 10 I resistor. |
+| JU18 | 1-2* | Connects voltage generated by the resistor ladder to the AIN1 input of the IC through a 10 I resistor. |
+| JU18 | 1-3 | Connects H1-4 of header H1 to the AIN1 input of the IC through a 10 I resistor. |
+| JU18 | 1-4 | Connects output of the on-board input buffer (U9) to the AIN1 input of the IC through a 10 I resistor. |
+| JU18 | 1-5 | Bypasses the on-board input buffer (U9). Connects the AIN1+ test point to the AIN1 input of the IC through a 10 I resistor. |
+| JU19 | 1-2* | Connects voltage generated by the resistor ladder to the AIN2 input of the IC through a 10 I resistor. |
+| JU19 | 1-3 | Connects H1-6 of header H1 to the AIN2 input of the IC through a 10 I resistor. |
+| JU19 | 1-4 | Connects output of the on-board input buffer (U16) to the AIN2 input of the IC through a 10 I resistor. |
+| JU19 | 1-5 | Bypasses the on-board input buffer (U16). Connects the AIN2+ test point to the AIN2 input of the IC through a 10 I resistor. |
+| JU20 | 1-2* | Connects voltage generated by the resistor ladder to the AIN3 input of the IC through a 10 I resistor. |
+| JU20 | 1-3 | Connects H1-8 of header H1 to the AIN3 input of the IC through a 10 I resistor. |
+| JU20 | 1-4 | Connects output of the on-board input buffer (U17) to the AIN3 input of the IC through a 10 I resistor. |
+| JU20 | 1-5 | Bypasses the on-board input buffer (U17). Connects the AIN3+ test point to the AIN3 input of the IC through a 10 I resistor. |
+| JU21 | 1-2 | Connects the reference voltage REF+ to the AIN0+ test point. |
+| JU21 | 2-3* | Connected the AIN0+_SMA connector to the AIN0+ test point. |
+| JU22 | 1-2 | Connects the reference voltage REF+ to the AIN1+ test point. |
+| JU22 | 2-3* | Connected the AIN1+_SMA connector to the AIN1+ test point. |
+| JU23 | 1-2 | Connects the reference voltage REF+ to the AIN2+ test point. |
+| JU24 | 2-3* | Connected the AIN2+_SMA connector to the AIN2+ test point. |
+| JU24 | 2-3* | Connected the AIN3+_SMA connector to the AIN3+ test point. |
+| JU25 | Installed | Shorts the DC signal input to GND. |
+| JU25 | Not installed* | Connects the signal from the AIN0+ test point to the noninverting of the on-board buffer (U8) through a 1k I resistor. |
 
 <!-- image -->
 
@@ -580,43 +580,43 @@ Table 1. Jumper Settings (JU1-JU32 and JU35-JU44) (continued)
 
 Table 1. Jumper Settings (JU1-JU32 and JU35-JU44) (continued)
 
-| JUMPER    | SHUNT POSITION           | DESCRIPTION                                                                                                             |
-|-----------|--------------------------|-------------------------------------------------------------------------------------------------------------------------|
-| JU26      | Installed                | Shorts the DC signal input to GND.                                                                                      |
-| JU26      | Not installed*           | Connects the signal from the AIN0- test point to the inverting of the on-board buffer (U8) through a 1k I resistor.     |
-| JU27      | Installed                | Shorts the DC signal input to GND.                                                                                      |
-| JU27      | Not installed*           | Connects the signal from the AIN1+ test point to the noninverting of the on-board buffer (U9) through a 1k I resistor.  |
-| JU28      | Installed                | Shorts the DC signal input to GND.                                                                                      |
-| JU28      | Not installed*           | Connects the signal from the AIN1- test point to the inverting of the on-board buffer (U9) through a 1k I resistor.     |
-| JU29      | Installed                | Shorts the DC signal input to GND.                                                                                      |
-| JU29      | Not installed*           | Connects the signal from the AIN2+ test point to the noninverting of the on-board buffer (U16) through a 1k I resistor. |
-| JU30      | Installed                | Shorts the DC signal input to GND.                                                                                      |
-| JU30      | Not installed*           | Connects the signal from the AIN2- test point to the inverting of the on-board buffer (U16) through a 1k I resistor.    |
-| JU31      | Installed                | Shorts the DC signal input to GND.                                                                                      |
-| JU31      | Not installed*           | Connects the signal from the AIN3+ test point to the noninverting of the on-board buffer (U17) through a 1k I resistor. |
-| JU32      | Installed                | Shorts the DC signal input to GND.                                                                                      |
-| JU32      | Not installed*           | Connects the signal from the AIN3- test point to the inverting of the on-board buffer (U17) through a 1k I resistor.    |
-| JU35      | 1-2                      | Connects the USB power to the input of the on-board LDO (U10).                                                          |
-| JU35      | 2-3*                     | Connects the external power supply to the input of the on-board LDO (U10).                                              |
-| JU36      | 1-2                      | Connects the USB power to the input of the on-board LDO (U11).                                                          |
-| JU36      | 2-3*                     | Connects the external power supply to the input of the on-board LDO (U11).                                              |
-| JU37      | 1-2                      | Connects the USB power to the input of the on-board LDO (U12).                                                          |
-|           |                          | Connects the external power supply to the input of the on-board LDO (U12).                                              |
-|           | 2-3*                     |                                                                                                                         |
-| JU38 JU39 | 1-2                      | Connects the USB power to the input of the on-board LDO (U13).                                                          |
-|           |                          | Connects the USB power to the input of the on-board LDO (U3).                                                           |
-|           | 1-2                      |                                                                                                                         |
-| JU40      | 2-3*                     | Connects the external power supply to the input of the on-board LDO (U3).                                               |
-|           | Installed*               | The on-board LDO (U10) provides 3.3V output to the EV kit.                                                              |
-|           | Not installed            | Disconnects the output of the on-board LDO (U10).                                                                       |
-| JU41      | Installed*               | The on-board LDO (U11) provides 1.8V output to the EV kit.                                                              |
-|           | Not installed            | Disconnects the output of the on-board LDO (U11).                                                                       |
-|           | Installed*               | The on-board LDO (U12) provides 2.5V output to the EV kit.                                                              |
-| JU42      | Not installed            | Disconnects the output of the on-board LDO (U12).                                                                       |
-| JU42      | Installed*               | The on-board LDO (U13) provides 1.2V output to the EV                                                                   |
-| JU43      |                          | kit.                                                                                                                    |
-| JU44      | Not installed            | Disconnects the output of the on-board LDO (U13). The on-board LDO (U3) provides 3.3V output to the EV                  |
-|           | Installed* Not installed | kit. Disconnects the output of the on-board LDO (U3).                                                                   |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU26 | Installed | Shorts the DC signal input to GND. |
+| JU26 | Not installed* | Connects the signal from the AIN0- test point to the inverting of the on-board buffer (U8) through a 1k I resistor. |
+| JU27 | Installed | Shorts the DC signal input to GND. |
+| JU27 | Not installed* | Connects the signal from the AIN1+ test point to the noninverting of the on-board buffer (U9) through a 1k I resistor. |
+| JU28 | Installed | Shorts the DC signal input to GND. |
+| JU28 | Not installed* | Connects the signal from the AIN1- test point to the inverting of the on-board buffer (U9) through a 1k I resistor. |
+| JU29 | Installed | Shorts the DC signal input to GND. |
+| JU29 | Not installed* | Connects the signal from the AIN2+ test point to the noninverting of the on-board buffer (U16) through a 1k I resistor. |
+| JU30 | Installed | Shorts the DC signal input to GND. |
+| JU30 | Not installed* | Connects the signal from the AIN2- test point to the inverting of the on-board buffer (U16) through a 1k I resistor. |
+| JU31 | Installed | Shorts the DC signal input to GND. |
+| JU31 | Not installed* | Connects the signal from the AIN3+ test point to the noninverting of the on-board buffer (U17) through a 1k I resistor. |
+| JU32 | Installed | Shorts the DC signal input to GND. |
+| JU32 | Not installed* | Connects the signal from the AIN3- test point to the inverting of the on-board buffer (U17) through a 1k I resistor. |
+| JU35 | 1-2 | Connects the USB power to the input of the on-board LDO (U10). |
+| JU35 | 2-3* | Connects the external power supply to the input of the on-board LDO (U10). |
+| JU36 | 1-2 | Connects the USB power to the input of the on-board LDO (U11). |
+| JU36 | 2-3* | Connects the external power supply to the input of the on-board LDO (U11). |
+| JU37 | 1-2 | Connects the USB power to the input of the on-board LDO (U12). |
+|  |  | Connects the external power supply to the input of the on-board LDO (U12). |
+|  | 2-3* |  |
+| JU38 JU39 | 1-2 | Connects the USB power to the input of the on-board LDO (U13). |
+|  |  | Connects the USB power to the input of the on-board LDO (U3). |
+|  | 1-2 |  |
+| JU40 | 2-3* | Connects the external power supply to the input of the on-board LDO (U3). |
+|  | Installed* | The on-board LDO (U10) provides 3.3V output to the EV kit. |
+|  | Not installed | Disconnects the output of the on-board LDO (U10). |
+| JU41 | Installed* | The on-board LDO (U11) provides 1.8V output to the EV kit. |
+|  | Not installed | Disconnects the output of the on-board LDO (U11). |
+|  | Installed* | The on-board LDO (U12) provides 2.5V output to the EV kit. |
+| JU42 | Not installed | Disconnects the output of the on-board LDO (U12). |
+| JU42 | Installed* | The on-board LDO (U13) provides 1.2V output to the EV |
+| JU43 |  | kit. |
+| JU44 | Not installed | Disconnects the output of the on-board LDO (U13). The on-board LDO (U3) provides 3.3V output to the EV |
+|  | Installed* Not installed | kit. Disconnects the output of the on-board LDO (U3). |
 
 <!-- image -->
 
@@ -958,8 +958,8 @@ Figure 22. MAX11131 EV Kit Component Placement Guide-Bottom
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX11131EVKIT# | EV Kit |
 
 # Denote RoHS compliant.
@@ -968,8 +968,8 @@ Figure 22. MAX11131 EV Kit Component Placement Guide-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/12 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

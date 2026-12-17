@@ -9,9 +9,9 @@ The MAX9515 EV kit video input and output are DCcoupled. The EV kit video input 
 
 ## Component Supplier
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| TDK Corp.  | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9515 when contacting this component supplier.
 
@@ -31,22 +31,22 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9515EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                       |
-|---------------|-------|-----------------------------------------------------------------------------------|
-| C1            |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M                   |
-| C2            |     1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104K                   |
-| GND           |     2 | PC mini black test points                                                         |
-| INPUT, OUTPUT |     2 | 75 Ω BNC PCB-mount jack connectors                                                |
-| R1, R2        |     2 | 75 Ω ±1% resistors (0603)                                                         |
-| TP1, TP2      |     2 | PC mini red test points                                                           |
-| U1            |     1 | Video filter amplifier (4-bump UCSP, 1mm x 1mm) Maxim MAX9515ABS+ (Top Mark: AFN) |
-| -             |     1 | PCB: MAX9515 Evaluation Kit+                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M |
+| C2 | 1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104K |
+| GND | 2 | PC mini black test points |
+| INPUT, OUTPUT | 2 | 75 Ω BNC PCB-mount jack connectors |
+| R1, R2 | 2 | 75 Ω ±1% resistors (0603) |
+| TP1, TP2 | 2 | PC mini red test points |
+| U1 | 1 | Video filter amplifier (4-bump UCSP, 1mm x 1mm) Maxim MAX9515ABS+ (Top Mark: AFN) |
+| - | 1 | PCB: MAX9515 Evaluation Kit+ |
 
 ## MAX9515 Evaluation Kit
 

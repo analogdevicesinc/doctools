@@ -5,15 +5,15 @@ The MAX8814 evaluation kit (EV kit) is a fully assembled and tested printed-circ
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8814EVKIT+ | EV Kit |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                    |
-|---------------|-------|--------------------------------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 1µF ±10%, 35V X5R ceramic capacitor (0603) Taiyo Yuden GMK107BJ105K                                                            |
-| C2, C4        |     0 | Not installed, 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K Taiyo Yuden LMK105BJ104K Murata GRM155R61A104K |
-| C3            |     1 | 2.2µF ±10%, 10V X5R ceramic capacitor (0603) Taiyo Yuden LMK107BJ225K Murata GRM188R61A225K                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ±10%, 35V X5R ceramic capacitor (0603) Taiyo Yuden GMK107BJ105K |
+| C2, C4 | 0 | Not installed, 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K Taiyo Yuden LMK105BJ104K Murata GRM155R61A104K |
+| C3 | 1 | 2.2µF ±10%, 10V X5R ceramic capacitor (0603) Taiyo Yuden LMK107BJ225K Murata GRM188R61A225K |
 
 <!-- image -->
 
@@ -33,25 +33,25 @@ The MAX8814 evaluation kit (EV kit) is a fully assembled and tested printed-circ
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| JU1           |     1 | 2-pin header, 0.1in center Sullins PEC36SAAN Digi-Key S1012E-36-ND                     |
-| R1, R4        |     0 | Not installed, 10k Ω ±5% resistors-PCB short (0402), lead free                         |
-| R2            |     1 | 2.8k Ω ±1% resistor (0402), lead free                                                  |
-| R3            |     1 | 1M Ω ±5% resistor (0402), lead free                                                    |
-| U1            |     1 | 28V linear lit battery charger (8-pin, TDFN,2mmx2mm) Maxim MAX8814ETA+ (Top Mark: ABI) |
-| -             |     1 | PCB: MAX8814 Evaluation Kit+                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1 | 1 | 2-pin header, 0.1in center Sullins PEC36SAAN Digi-Key S1012E-36-ND |
+| R1, R4 | 0 | Not installed, 10k Ω ±5% resistors-PCB short (0402), lead free |
+| R2 | 1 | 2.8k Ω ±1% resistor (0402), lead free |
+| R3 | 1 | 1M Ω ±5% resistor (0402), lead free |
+| U1 | 1 | 28V linear lit battery charger (8-pin, TDFN,2mmx2mm) Maxim MAX8814ETA+ (Top Mark: ABI) |
+| - | 1 | PCB: MAX8814 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                             |
-|----------------------------------------|--------------|-------------------------------------|
-| Digi-Key Corp.                         | 800-344-4539 | www.digikey.com                     |
-| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com         |
-| Sullins Electronics Corp.              | 760-744-0125 | www.sullinselectronics.com/tek9.asp |
-| Taiyo Yuden                            | 408-573-4150 | www.t-yuden.com                     |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com               |
-| Vishay                                 | 402-563-6866 | www.vishay.com                      |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Digi-Key Corp. | 800-344-4539 | www.digikey.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| Sullins Electronics Corp. | 760-744-0125 | www.sullinselectronics.com/tek9.asp |
+| Taiyo Yuden | 408-573-4150 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX8814 when contacting these component suppliers.
 
@@ -104,9 +104,9 @@ When evaluation of the MAX8814 EV kit is completed, use the following steps to p
 
 ## Table 1. Jumper Settings
 
-| JUMPER   | FUNCTION                                                                                                                                                                |
-|----------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | Shorts EN (active-low enable input) to VI/O (system supply). Short JU1 to disable the IC. EN has an internal pulldown resistor to GND. Leave JU1 open to enable the IC. |
+| JUMPER | FUNCTION |
+| - | - |
+| JU1 | Shorts EN (active-low enable input) to VI/O (system supply). Short JU1 to disable the IC. EN has an internal pulldown resistor to GND. Leave JU1 open to enable the IC. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -148,12 +148,12 @@ The second input signal (ABI) is driven by an external source (Table 2). ABI ena
 
 X = Don't care.
 
-| ABI   | BATT        | POK    | CHARGER STATE                  | ABO   |
-|-------|-------------|--------|--------------------------------|-------|
-| Low   | Present     | High-Z | Shutdown                       | Low   |
-| High  | Present     | High-Z | Shutdown                       | High  |
-| X     | Not present | Low    | Fast-charge/voltage regulation | High  |
-| X     | Present     | Low    | Fast-charge/voltage regulation | High  |
+| ABI | BATT | POK | CHARGER STATE | ABO |
+| - | - | - | - | - |
+| Low | Present | High-Z | Shutdown | Low |
+| High | Present | High-Z | Shutdown | High |
+| X | Not present | Low | Fast-charge/voltage regulation | High |
+| X | Present | Low | Fast-charge/voltage regulation | High |
 
 ## Charge-Current Selection
 

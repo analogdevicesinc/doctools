@@ -13,20 +13,20 @@ SPI and QSPI are trademarks of Motorola, Inc. Windows is a registered trademark 
 
 ## MAX5734 EV System
 
-| PART             |   QTY | DESCRIPTION                   |
-|------------------|-------|-------------------------------|
-| MAX5734EVKIT     |     1 | MAX5734 EV kit                |
-| 68HC16MODULE-DIP |     1 | 68HC16 µC module              |
-| USBT0232+        |     1 | USB-to-COM port adapter board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX5734EVKIT | 1 | MAX5734 EV kit |
+| 68HC16MODULE-DIP | 1 | 68HC16 µC module |
+| USBT0232+ | 1 | USB-to-COM port adapter board |
 
 ## MAX5734 EV Kit
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                                                                |
-|---------------------------|-------|------------------------------------------------------------------------------------------------------------|
-| C1-C6, C17, C18, C19, C21 |    10 | 1µF, 10V, X5R ceramic capacitors (0603) Murata GRM188R61A105K TDK C1608X5R1A105K                           |
-| C7-C10                    |     4 | 10µF, 16V, X5R ceramic capacitors (1210) Taiyo Yuden EMK325BJ106MN TDK C3325X5R1C106M                      |
-| C11-C14                   |     0 | Not installed, capacitors (0603)                                                                           |
-| C15                       |     1 | 47pF, 50V, C0G ceramic capacitor (0603) Murata GRM1885C1H470J Taiyo Yuden UMK107CG470JZ TDK C1608C0G1H470J |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C6, C17, C18, C19, C21 | 10 | 1µF, 10V, X5R ceramic capacitors (0603) Murata GRM188R61A105K TDK C1608X5R1A105K |
+| C7-C10 | 4 | 10µF, 16V, X5R ceramic capacitors (1210) Taiyo Yuden EMK325BJ106MN TDK C3325X5R1C106M |
+| C11-C14 | 0 | Not installed, capacitors (0603) |
+| C15 | 1 | 47pF, 50V, C0G ceramic capacitor (0603) Murata GRM1885C1H470J Taiyo Yuden UMK107CG470JZ TDK C1608C0G1H470J |
 
 - ♦ 32 Individual DACs
 - ♦ Compatible with 0 to +10V, ±5V, and -2.5V to +7.5V Output Range
@@ -40,32 +40,32 @@ SPI and QSPI are trademarks of Motorola, Inc. Windows is a registered trademark 
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | INTERFACE TYPE   |
-|--------------|--------------|------------------|
-| MAX5734EVKIT | 0°C to +70°C | Not included     |
+| PART | TEMP RANGE | INTERFACE TYPE |
+| - | - | - |
+| MAX5734EVKIT | 0°C to +70°C | Not included |
 | MAX5734EVC16 | 0°C to +70°C | 68HC16MODULE-DIP |
 
 Note: The MAX5734 software is designed for use with the complete MAX5734EVC16 EV system (includes 68HC16MODULEDIP module, USBT0232, and MAX5734EVKIT). If the MAX5734 evaluation software will not be used, the MAX5734EVKIT board can be purchased without the µC module.
 
 ## Component Lists
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                    |
-|---------------|-------|----------------------------------------------------------------------------------------------------------------|
-| C16           |     1 | 100pF, 50V, C0G ceramic capacitor (0603) Murata GRM1885C1H101J TDK C1608C0G1H101J                              |
-| C20           |     1 | 0.1µF, 16V, X7R ceramic capacitor (0603) Murata GRM188R71C104KA01 Taiyo Yuden EMK107BJ104KA TDK C1608X7R1C104K |
-| J1            |     1 | 2 x 20 right-angle female receptacle                                                                           |
-| JU1           |     1 | 2 x 12 straight header                                                                                         |
-| JU2, JU3      |     2 | 2 x 13 straight headers                                                                                        |
-| JU4           |     1 | 3-pin header                                                                                                   |
-| JU5           |     1 | 8-pin header                                                                                                   |
-| JU6, JU7      |     0 | Not installed, 2-pin headers                                                                                   |
-| JU8           |     1 | 2-pin header                                                                                                   |
-| L1, L2, L3    |     3 | Ferrite chip beads (0805)                                                                                      |
-| R1-R4         |     0 | Not installed, resistors (0603)                                                                                |
-| R5            |     1 | 200k Ω ± 5% resistor (0603)                                                                                    |
-| R6            |     1 | 20k Ω ± 5% resistor (0603)                                                                                     |
-| U1            |     1 | MAX5734BCTN                                                                                                    |
-| U2            |     1 | MAX6163AESA                                                                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C16 | 1 | 100pF, 50V, C0G ceramic capacitor (0603) Murata GRM1885C1H101J TDK C1608C0G1H101J |
+| C20 | 1 | 0.1µF, 16V, X7R ceramic capacitor (0603) Murata GRM188R71C104KA01 Taiyo Yuden EMK107BJ104KA TDK C1608X7R1C104K |
+| J1 | 1 | 2 x 20 right-angle female receptacle |
+| JU1 | 1 | 2 x 12 straight header |
+| JU2, JU3 | 2 | 2 x 13 straight headers |
+| JU4 | 1 | 3-pin header |
+| JU5 | 1 | 8-pin header |
+| JU6, JU7 | 0 | Not installed, 2-pin headers |
+| JU8 | 1 | 2-pin header |
+| L1, L2, L3 | 3 | Ferrite chip beads (0805) |
+| R1-R4 | 0 | Not installed, resistors (0603) |
+| R5 | 1 | 200k Ω ± 5% resistor (0603) |
+| R6 | 1 | 20k Ω ± 5% resistor (0603) |
+| U1 | 1 | MAX5734BCTN |
+| U2 | 1 | MAX6163AESA |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -79,11 +79,11 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE               |
-|-----------------------|--------------|--------------|-----------------------|
-| Murata Mfg. Co., Ltd. | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Taiyo Yuden           | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK Corp.             | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5734 when contacting these component suppliers.
 
@@ -218,13 +218,13 @@ Clear DAC clears both the input register and DAC register for the active channel
 
 ## Table 1. Configuration Register Settings
 
-| NAME   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ERRF   | Error flag; ERRF goes logic high when an invalid command is attempted. ERRF is cleared each time the configuration register is read back to DOUT. Clear register commands C2, C1, and C0 = 111 resets ERRF. Conditions that trigger ERRF include: • Attempted read of address bits A5-A0 = 111111 (all 32 DACs) • Access to reserved addresses • Access to the configuration register (address bits A5-A0 = 100001 when used with control bits C2, C1, and C0 = 010 and 011) Default is logic low (no error flags); ERRF is read only. |
-| SING   | Single device; SING determines the manner in which data is output to DOUT. A logic high sets the device to operate in stand-alone mode or in parallel; only the 16 data bits are output to DOUT. A logic low sets the device to operate in a daisy chain of devices. In this case, the entire 32-bit command word is output to DOUT. Default is logic low (daisy-chain mode); SING is read/write.                                                                                                                                      |
-| GLT    | Glitch-suppression enable; the MAX5733/MAX5734/MAX5735 feature glitch-suppression circuitry on the analog outputs that minimizes the output glitch during a major carry transition. A logic low disables the internal glitch-suppression circuitry, which improves settling time. A logic high enables glitch suppression, suppressing up to 120nV • s glitch impulse on the DAC outputs. Default is logic low (glitch suppression disabled); GLT is read/write.                                                                       |
-| DT     | Digital output enable; a logic low enables DOUT. A logic high disables DOUT. Disabling DOUT reduces power consumption and digital noise feedthrough to the DAC outputs from the DOUT output buffer. Default is logic low (DOUT enabled); DT is read/write.                                                                                                                                                                                                                                                                             |
-| SHDN   | Shutdown; a logic high shuts down all 32 DACs. The logic interface remains active, and the data is retained in the input and DAC registers. Read/write operations can be performed while the device is disabled; however, no changes can occur at the device outputs. A logic low powers up all 32 DACs if the device was previously in shutdown. Upon waking up, the DAC outputs return to the last stored value in the DAC registers. Default is logic low (normal operation); SHDN is read/write.                                   |
+| NAME | DESCRIPTION |
+| - | - |
+| ERRF | Error flag; ERRF goes logic high when an invalid command is attempted. ERRF is cleared each time the configuration register is read back to DOUT. Clear register commands C2, C1, and C0 = 111 resets ERRF. Conditions that trigger ERRF include: • Attempted read of address bits A5-A0 = 111111 (all 32 DACs) • Access to reserved addresses • Access to the configuration register (address bits A5-A0 = 100001 when used with control bits C2, C1, and C0 = 010 and 011) Default is logic low (no error flags); ERRF is read only. |
+| SING | Single device; SING determines the manner in which data is output to DOUT. A logic high sets the device to operate in stand-alone mode or in parallel; only the 16 data bits are output to DOUT. A logic low sets the device to operate in a daisy chain of devices. In this case, the entire 32-bit command word is output to DOUT. Default is logic low (daisy-chain mode); SING is read/write. |
+| GLT | Glitch-suppression enable; the MAX5733/MAX5734/MAX5735 feature glitch-suppression circuitry on the analog outputs that minimizes the output glitch during a major carry transition. A logic low disables the internal glitch-suppression circuitry, which improves settling time. A logic high enables glitch suppression, suppressing up to 120nV • s glitch impulse on the DAC outputs. Default is logic low (glitch suppression disabled); GLT is read/write. |
+| DT | Digital output enable; a logic low enables DOUT. A logic high disables DOUT. Disabling DOUT reduces power consumption and digital noise feedthrough to the DAC outputs from the DOUT output buffer. Default is logic low (DOUT enabled); DT is read/write. |
+| SHDN | Shutdown; a logic high shuts down all 32 DACs. The logic interface remains active, and the data is retained in the input and DAC registers. Read/write operations can be performed while the device is disabled; however, no changes can occur at the device outputs. A logic low powers up all 32 DACs if the device was previously in shutdown. Upon waking up, the DAC outputs return to the last stored value in the DAC registers. Default is logic low (normal operation); SHDN is read/write. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -272,20 +272,20 @@ Jumper JU5 provides a location to monitor the digital signals, digital ground (D
 
 ## Table 2. Jumper Selection
 
-| JUMPER   | JUMPER POSITION                    | FUNCTION                                                                                          |
-|----------|------------------------------------|---------------------------------------------------------------------------------------------------|
-| JU1      | N/A                                | Connections for OUT0-OUT9.                                                                        |
-| JU2      | N/A                                | Connections for OUT10-OUT20.                                                                      |
-| JU3      | N/A                                | Connections for OUT21-OUT31.                                                                      |
-| JU4      | 1-2*                               | Places the MAX5734 in SPI mode.                                                                   |
-| JU4      | 2-3                                | Places the MAX5734 in DSP mode.                                                                   |
-| JU5      | N/A                                | Connections for the digital signals, DGND, and DVDD.                                              |
-| JU6      | Open*                              | VSS not connected to GND. Connect a negative supply voltage to VSS.                               |
-| JU6      | Closed                             | VSS connected to GND.                                                                             |
-| JU7      | Open                               | Drive MAX5734's reference input (REF) with an external reference voltage between 2.90V and 3.10V. |
-| JU7      | Closed (shorted by PC board trace) | The MAX5734's reference input (REF) is supplied by U2 (MAX6163, 3.00V, voltage reference).        |
-| JU8      | Open                               | Connect the MAX5734's ground-sense input (GS) to a remote location.                               |
-| JU8      | Closed*                            | The MAX5734's ground-sense input (GS) to the GND of jumper JU2.                                   |
+| JUMPER | JUMPER POSITION | FUNCTION |
+| - | - | - |
+| JU1 | N/A | Connections for OUT0-OUT9. |
+| JU2 | N/A | Connections for OUT10-OUT20. |
+| JU3 | N/A | Connections for OUT21-OUT31. |
+| JU4 | 1-2* | Places the MAX5734 in SPI mode. |
+| JU4 | 2-3 | Places the MAX5734 in DSP mode. |
+| JU5 | N/A | Connections for the digital signals, DGND, and DVDD. |
+| JU6 | Open* | VSS not connected to GND. Connect a negative supply voltage to VSS. |
+| JU6 | Closed | VSS connected to GND. |
+| JU7 | Open | Drive MAX5734's reference input (REF) with an external reference voltage between 2.90V and 3.10V. |
+| JU7 | Closed (shorted by PC board trace) | The MAX5734's reference input (REF) is supplied by U2 (MAX6163, 3.00V, voltage reference). |
+| JU8 | Open | Connect the MAX5734's ground-sense input (GS) to a remote location. |
+| JU8 | Closed* | The MAX5734's ground-sense input (GS) to the GND of jumper JU2. |
 
 <!-- image -->
 

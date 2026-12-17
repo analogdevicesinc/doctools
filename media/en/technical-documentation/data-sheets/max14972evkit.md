@@ -15,14 +15,14 @@ The calibration trace section is provided as a reference to  deembed the perform
 
 The IC is available in a 24-pin (4.0mm x 4.0mm) TQFN package with an exposed pad.
 
-| DESIGNATION                              |   QTY | DESCRIPTION                                                             |
-|------------------------------------------|-------|-------------------------------------------------------------------------|
-| C1, C4, C5-C8, C11-C16, C18-C23, C25-C28 |    22 | 0.1 F F Q 10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J104K |
-| C2, C3, C17, C24                         |     4 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J475K |
-| C9                                       |     1 | 22 F F Q 20%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J226M   |
-| C29, C30                                 |     0 | Not installed, ceramic capacitors (0402)                                |
-| D1                                       |     1 | Green LED (0603)                                                        |
-| JU1-JU9, JU11-JU15                       |    14 | 3-pin headers                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4, C5-C8, C11-C16, C18-C23, C25-C28 | 22 | 0.1 F F Q 10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J104K |
+| C2, C3, C17, C24 | 4 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J475K |
+| C9 | 1 | 22 F F Q 20%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J226M |
+| C29, C30 | 0 | Not installed, ceramic capacitors (0402) |
+| D1 | 1 | Green LED (0603) |
+| JU1-JU9, JU11-JU15 | 14 | 3-pin headers |
 
 <!-- image -->
 
@@ -42,19 +42,19 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|---------------|-------|------------------------------------------------------------------------------|
-| JU10          |     1 | 2-pin header                                                                 |
-| P1            |     1 | USB 3.0 type-B connector                                                     |
-| P2            |     1 | USB 3.0 type-A connector                                                     |
-| P3            |     1 | Mini-USB type-B connector                                                    |
-| P4-P13        |    10 | Edge-mount SMA connectors                                                    |
-| R1            |     1 | 220 I Q 5% resistor (0402)                                                   |
-| R2-R5         |     4 | 49.9 I Q 1% resistors (0402)                                                 |
-| U1, U3        |     2 | Dual super-speed USB 3.0 equalizer/redrivers (24 TQFN-EP) Maxim MAX14972CTG+ |
-| U2            |     1 | 3.3V LDO (6 SOT23) Maxim MAX6329SLUT+                                        |
-| -             |    15 | Shunts                                                                       |
-| -             |     1 | PCB: MAX14972 EVALUATION KIT                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU10 | 1 | 2-pin header |
+| P1 | 1 | USB 3.0 type-B connector |
+| P2 | 1 | USB 3.0 type-A connector |
+| P3 | 1 | Mini-USB type-B connector |
+| P4-P13 | 10 | Edge-mount SMA connectors |
+| R1 | 1 | 220 I Q 5% resistor (0402) |
+| R2-R5 | 4 | 49.9 I Q 1% resistors (0402) |
+| U1, U3 | 2 | Dual super-speed USB 3.0 equalizer/redrivers (24 TQFN-EP) Maxim MAX14972CTG+ |
+| U2 | 1 | 3.3V LDO (6 SOT23) Maxim MAX6329SLUT+ |
+| - | 15 | Shunts |
+| - | 1 | PCB: MAX14972 EVALUATION KIT |
 
 \_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -100,8 +100,8 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Component Supplier
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX14972 when contacting this component supplier.
@@ -112,12 +112,12 @@ Note: Indicate that you are using the MAX14972 when contacting this component su
 
 ## Table 1. Application Circuit Default Shunt Positions
 
-| JUMPER        | SHUNT POSITION   |
-|---------------|------------------|
-| JU1-JU4       | Not installed    |
-| JU5, JU6, JU9 | 1-2              |
-| JU7, JU8      | 2-3              |
-| JU10          | Installed        |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| JU1-JU4 | Not installed |
+| JU5, JU6, JU9 | 1-2 |
+| JU7, JU8 | 2-3 |
+| JU10 | Installed |
 
 3.0 host and device. These features demonstrate the IC in a USB 3.0 environment.
 
@@ -143,32 +143,32 @@ The  IC  features  flexible  compensation  for  varied  inputboard  trace,  conn
 
 Table 2. U2 Power Option (JU9)
 
-| SHUNT POSITION   | IN PIN (U2)                                               | DESCRIPTION                                                                    |
-|------------------|-----------------------------------------------------------|--------------------------------------------------------------------------------|
-| Not installed    | Connected to an external supply                           | Apply a +5.0V external supply between the VCC5 and GND PCB pads on the EV kit. |
-| 1-2*             | Connected to +5.0V from the USB 3.0 type-B connector (P1) | Connect a USB 3.0 A-to-B cable from the PC to the P1 connector on the EV kit.  |
-| 2-3              | Connected to +5.0V from the USB mini-B connector (P3)     | Connect an A-to-mini-B cable from the PC to the P3 connector on the EV kit.    |
+| SHUNT POSITION | IN PIN (U2) | DESCRIPTION |
+| - | - | - |
+| Not installed | Connected to an external supply | Apply a +5.0V external supply between the VCC5 and GND PCB pads on the EV kit. |
+| 1-2* | Connected to +5.0V from the USB 3.0 type-B connector (P1) | Connect a USB 3.0 A-to-B cable from the PC to the P1 connector on the EV kit. |
+| 2-3 | Connected to +5.0V from the USB mini-B connector (P3) | Connect an A-to-mini-B cable from the PC to the P3 connector on the EV kit. |
 
 *Default position.
 
 ## Table 3. U1 Power Option (JU10)
 
-| SHUNT POSITION   | VCC PIN (U1)                         | DESCRIPTION                                      |
-|------------------|--------------------------------------|--------------------------------------------------|
-| Installed*       | Connected to the on-board LDO output | U1 powered by the LDO output, +3.3V              |
-| Not installed    | Connected to an external supply      | U1 powered by the external +3.0V to +3.6V supply |
+| SHUNT POSITION | VCC PIN (U1) | DESCRIPTION |
+| - | - | - |
+| Installed* | Connected to the on-board LDO output | U1 powered by the LDO output, +3.3V |
+| Not installed | Connected to an external supply | U1 powered by the external +3.0V to +3.6V supply |
 
 *Default position.
 
 Table 4. Compliance Mode Truth Table (JU1, JU2)
 
-| SHUNT POSITION        | SHUNT POSITION        | DESCRIPTION      |
-|-----------------------|-----------------------|------------------|
-| JU1 (ENRXD)           | JU2 (CM)              | DESCRIPTION      |
-| 2-3                   | 2-3                   | Power-down       |
-| 2-3                   | 1-2                   | Power-down       |
+| SHUNT POSITION | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 (ENRXD) | JU2 (CM) | DESCRIPTION |
+| 2-3 | 2-3 | Power-down |
+| 2-3 | 1-2 | Power-down |
 | 1-2 or not installed* | 2-3 or not installed* | Normal operation |
-| 1-2 or not installed* | 1-2                   | Compliance mode  |
+| 1-2 or not installed* | 1-2 | Compliance mode |
 
 *Default position.
 
@@ -184,35 +184,35 @@ The DE1 and DE2 pins of the U1 device are used to set the nontransition bit ampl
 
 Table 5. Equalization Setting (JU3, JU4)
 
-| SHUNT POSITION   | EQ1/EQ2 PIN (U1)   |   EQUALIZATION (dB) |
-|------------------|--------------------|---------------------|
-| Not installed*   | Not connected      |                   0 |
-| 1-2              | Connected to VCC3  |                  10 |
-| 2-3              | Connected to GND   |                   6 |
+| SHUNT POSITION | EQ1/EQ2 PIN (U1) | EQUALIZATION (dB) |
+| - | - | - |
+| Not installed* | Not connected | 0 |
+| 1-2 | Connected to VCC3 | 10 |
+| 2-3 | Connected to GND | 6 |
 
 *Default position.
 
 ## Table 6. Transition Bit Output Amplitude Setting (JU5-JU8)
 
-| SHUNT POSITION       | SHUNT POSITION    | AMPLITUDE (mVP-P )   |
-|----------------------|-------------------|----------------------|
-| JU7/JU8 (OS_ PIN)    | JU5/JU6 (DE_ PIN) | AMPLITUDE (mVP-P )   |
-| 2-3*                 | 2-3               | 1120                 |
-| 2-3*                 | Not installed     | 940                  |
-| 2-3*                 | 1-2*              | 1210                 |
-| 1-2 or not installed | 2-3               | 1180                 |
-| 1-2 or not installed | Not installed     | 1010                 |
-| 1-2 or not installed | 1-2*              | 1270                 |
+| SHUNT POSITION | SHUNT POSITION | AMPLITUDE (mVP-P ) |
+| - | - | - |
+| JU7/JU8 (OS_ PIN) | JU5/JU6 (DE_ PIN) | AMPLITUDE (mVP-P ) |
+| 2-3* | 2-3 | 1120 |
+| 2-3* | Not installed | 940 |
+| 2-3* | 1-2* | 1210 |
+| 1-2 or not installed | 2-3 | 1180 |
+| 1-2 or not installed | Not installed | 1010 |
+| 1-2 or not installed | 1-2* | 1270 |
 
 *Default position.
 
 ## Table 7. Nontransition Bit Amplitude Setting (JU5, JU6)
 
-| SHUNT POSITION   | DE_ PIN (U1)      |   AMPLITUDE (mVP-P ) |
-|------------------|-------------------|----------------------|
-| Not installed    | Not connected     |                  640 |
-| 1-2*             | Connected to VCC3 |                  940 |
-| 2-3              | Connected to GND  |                  840 |
+| SHUNT POSITION | DE_ PIN (U1) | AMPLITUDE (mVP-P ) |
+| - | - | - |
+| Not installed | Not connected | 640 |
+| 1-2* | Connected to VCC3 | 940 |
+| 2-3 | Connected to GND | 840 |
 
 *Default position.
 
@@ -230,23 +230,23 @@ The  characterization  circuit  is  powered  by  an  external +3.0V  to  +3.6V  
 
 Table 8. Compliance Mode Truth Table (JU11, JU12)
 
-| SHUNT POSITION        | SHUNT POSITION        | DESCRIPTION      |
-|-----------------------|-----------------------|------------------|
-| JU11 (ENRXD PIN)      | JU12 (CM PIN)         | DESCRIPTION      |
-| 2-3                   | 2-3                   | Power-down       |
-| 2-3                   | 1-2                   | Power-down       |
+| SHUNT POSITION | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU11 (ENRXD PIN) | JU12 (CM PIN) | DESCRIPTION |
+| 2-3 | 2-3 | Power-down |
+| 2-3 | 1-2 | Power-down |
 | 1-2 or not installed* | 2-3 or not installed* | Normal operation |
-| 1-2 or not installed* | 1-2                   | Compliance mode  |
+| 1-2 or not installed* | 1-2 | Compliance mode |
 
 *Default position.
 
 Table 9. Equalization Setting (JU13)
 
-| SHUNT POSITION   | EQ1 PIN (U3)      |   EQUALIZATION (dB) |
-|------------------|-------------------|---------------------|
-| Not installed*   | Not connected     |                   0 |
-| 1-2              | Connected to VCC3 |                  10 |
-| 2-3              | Connected to GND  |                   6 |
+| SHUNT POSITION | EQ1 PIN (U3) | EQUALIZATION (dB) |
+| - | - | - |
+| Not installed* | Not connected | 0 |
+| 1-2 | Connected to VCC3 | 10 |
+| 2-3 | Connected to GND | 6 |
 
 *Default position.
 
@@ -266,25 +266,25 @@ The  bottom  section  of  the  EV  kit  provides  two  sets  of calibration  tra
 
 Table 10. Transition Bit Output Amplitude Setting (JU14, JU15)
 
-| SHUNT POSITION       | SHUNT POSITION   | AMPLITUDE   |
-|----------------------|------------------|-------------|
-| JU15 (OS1 PIN)       | JU14 (DE1 PIN)   | (mVp-p)     |
-| 2-3 *                | 2-3              | 1120        |
-| 2-3*                 | Not installed    | 940         |
-| 2-3*                 | 1-2*             | 1210        |
-| 1-2 or not installed | 2-3              | 1180        |
-| 1-2 or not installed | Not installed    | 1010        |
-| 1-2 or not installed | 1-2*             | 1270        |
+| SHUNT POSITION | SHUNT POSITION | AMPLITUDE |
+| - | - | - |
+| JU15 (OS1 PIN) | JU14 (DE1 PIN) | (mVp-p) |
+| 2-3 * | 2-3 | 1120 |
+| 2-3* | Not installed | 940 |
+| 2-3* | 1-2* | 1210 |
+| 1-2 or not installed | 2-3 | 1180 |
+| 1-2 or not installed | Not installed | 1010 |
+| 1-2 or not installed | 1-2* | 1270 |
 
 *Default position.
 
 Table 11. Nontransition Bit Amplitude Setting (JU14)
 
-| SHUNT POSITION   | DE1 PIN (U3)      |   AMPLITUDE (mVP-P ) |
-|------------------|-------------------|----------------------|
-| Not installed    | Not connected     |                  640 |
-| 1-2*             | Connected to VCC3 |                  940 |
-| 2-3              | Connected to GND  |                  840 |
+| SHUNT POSITION | DE1 PIN (U3) | AMPLITUDE (mVP-P ) |
+| - | - | - |
+| Not installed | Not connected | 640 |
+| 1-2* | Connected to VCC3 | 940 |
+| 2-3 | Connected to GND | 840 |
 
 *Default position.
 
@@ -376,8 +376,8 @@ Figure 7. MAX14972 EV Kit Component Placement GuideSolder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14972EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -390,8 +390,8 @@ Figure 7. MAX14972 EV Kit Component Placement GuideSolder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 12/11           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

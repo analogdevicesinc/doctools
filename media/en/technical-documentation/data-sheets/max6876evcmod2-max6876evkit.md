@@ -23,11 +23,11 @@ The MAX6876 EV system software runs under Windows 98/2000/XP on an IBM-compatibl
 
 ## MAX6876 EV System Component List
 
-| PART                    |   QTY | DESCRIPTION             |
-|-------------------------|-------|-------------------------|
-| MAX6876EVKIT            |     1 | MAX6876 evaluation kit  |
-| CMOD232                 |     1 | Command module          |
-| MAX6876 EV Kit Software |     1 | User-interface software |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX6876EVKIT | 1 | MAX6876 evaluation kit |
+| CMOD232 | 1 | Command module |
+| MAX6876 EV Kit Software | 1 | User-interface software |
 
 Windows is a registered trademark of Microsoft Corp.
 
@@ -38,27 +38,27 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART           | TEMP RANGE   | INTERFACE TYPE                |
-|----------------|--------------|-------------------------------|
-| MAX6876EVKIT   | 0°C to +70°C | User supplied                 |
+| PART | TEMP RANGE | INTERFACE TYPE |
+| - | - | - |
+| MAX6876EVKIT | 0°C to +70°C | User supplied |
 | MAX6876EVCMOD2 | 0°C to +70°C | Windows software, RS-232 port |
 
 Note: The MAX6876 evaluation software is designed for use with the complete EV system MAX6876EVCMOD2 (includes CMOD232 module together with MAX6876EVKIT). If the MAX6876 EV software will not be used, the MAX6876EVKIT board can be purchased by itself without the CMOD232 module.
 
 ## MAX6876 EV Kit Component List
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                         |
-|------------------------|-------|---------------------------------------------------------------------|
-| C1-C4                  |     4 | 10µF ceramic capacitors KEMET C0805C106K9PACTU                      |
-| C5-C8                  |     0 | Not installed Nichicon UUD1H221MNL1GS                               |
-| C9-C12                 |     0 | Not installed KEMET C0805C106K9PACTU                                |
-| C13-C16                |     4 | 1µF ceramic capacitors KEMET C0805C105K8RACTU                       |
-| CR1-CR6                |     6 | 1206 surface-mount LEDs Fairchild Semiconductor QTLP650D4TR         |
-| J1-J9, J11, J12        |    11 | Banana plug receptacles Keystone Electronics 6095                   |
-| J10                    |     1 | 20-pin right-angle header Samtec SSW-110-02-S-D-RA                  |
-| JMP1, JMP2, JMP6       |     3 | 3-pin headers, 0.1in centers Samtec TSW-103-07-F-S                  |
-| JMP3, JMP4, JMP5, JMP7 |     4 | 2-pin headers, 0.1in centers Samtec TSW-102-07-F-S                  |
-| Q1-Q4                  |     4 | 20V logic-level n-channel MOSFETs International Rectifier IRLR3714Z |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 10µF ceramic capacitors KEMET C0805C106K9PACTU |
+| C5-C8 | 0 | Not installed Nichicon UUD1H221MNL1GS |
+| C9-C12 | 0 | Not installed KEMET C0805C106K9PACTU |
+| C13-C16 | 4 | 1µF ceramic capacitors KEMET C0805C105K8RACTU |
+| CR1-CR6 | 6 | 1206 surface-mount LEDs Fairchild Semiconductor QTLP650D4TR |
+| J1-J9, J11, J12 | 11 | Banana plug receptacles Keystone Electronics 6095 |
+| J10 | 1 | 20-pin right-angle header Samtec SSW-110-02-S-D-RA |
+| JMP1, JMP2, JMP6 | 3 | 3-pin headers, 0.1in centers Samtec TSW-103-07-F-S |
+| JMP3, JMP4, JMP5, JMP7 | 4 | 2-pin headers, 0.1in centers Samtec TSW-102-07-F-S |
+| Q1-Q4 | 4 | 20V logic-level n-channel MOSFETs International Rectifier IRLR3714Z |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -70,25 +70,25 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| R16, R18      |     2 | 10k Ω surface-mount resistors (0805) Panasonic ERJ-6GEYJ103V |
-| SW1           |     1 | Tactile switch, J-lead, E-switch TL3301NF160QJ               |
-| TP1-TP23      |    23 | Triple-turret terminals Keystone Electronics 1598-2          |
-| U1            |     1 | MAX6876 power-supply sequencer Maxim MAX6876ETX              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R16, R18 | 2 | 10k Ω surface-mount resistors (0805) Panasonic ERJ-6GEYJ103V |
+| SW1 | 1 | Tactile switch, J-lead, E-switch TL3301NF160QJ |
+| TP1-TP23 | 23 | Triple-turret terminals Keystone Electronics 1598-2 |
+| U1 | 1 | MAX6876 power-supply sequencer Maxim MAX6876ETX |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE                        |
-|-------------------------|--------------|--------------------------------|
-| E-Switch                | 763-504-3525 | www.e-switch.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| E-Switch | 763-504-3525 | www.e-switch.com |
 | Fairchild Semiconductor | 800-341-0392 | www.fairchildsemiconductor.com |
-| International Rectifier | 310-252-7105 | www.irf.com                    |
-| KEMET                   | 864-963-6300 | www.kemet.com                  |
-| Keystone Electronics    | 718-956-8900 | www.keyelco.com                |
-| Nichicon                | 858-824-1515 | www.nichicon-us.com            |
-| Panasonic               | 800-344-2112 | www.panasonic.com/industrial   |
-| Samtec                  | 800-726-8329 | www.samtec.com                 |
+| International Rectifier | 310-252-7105 | www.irf.com |
+| KEMET | 864-963-6300 | www.kemet.com |
+| Keystone Electronics | 718-956-8900 | www.keyelco.com |
+| Nichicon | 858-824-1515 | www.nichicon-us.com |
+| Panasonic | 800-344-2112 | www.panasonic.com/industrial |
+| Samtec | 800-726-8329 | www.samtec.com |
 
 Note: Indicate that you are using the MAX6876 when contacting these component suppliers.
 
@@ -118,12 +118,12 @@ Before you begin, the following equipment is needed:
 
 <!-- image -->
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                   |
-|---------------------|-------|---------------------------------------------------------------|
-| R1                  |     0 | Surface-mount resistor (0805) (not installed)                 |
-| R2                  |     0 | Surface-mount resistor (0805) ) (not installed)               |
-| R3-R6, R12-R15, R17 |     9 | 100k Ω surface-mount resistors (0805) Panasonic ERJ-6GEYJ104V |
-| R7-R11              |     5 | 750 Ω surface-mount resistors (0805) Panasonic ERJ-6GEYJ751V  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 0 | Surface-mount resistor (0805) (not installed) |
+| R2 | 0 | Surface-mount resistor (0805) ) (not installed) |
+| R3-R6, R12-R15, R17 | 9 | 100k Ω surface-mount resistors (0805) Panasonic ERJ-6GEYJ104V |
+| R7-R11 | 5 | 750 Ω surface-mount resistors (0805) Panasonic ERJ-6GEYJ751V |
 
 ## MAX6876 Evaluation Kit/Evaluation System
 
@@ -225,10 +225,10 @@ The controlled IN\_/OUT\_ pairs are each bypassed with 10µF capacitors C1-C4. A
 
 ## Table 1. Jumper JMP1, TRKEN
 
-| JMP1 SHUNT POSITION   | FUNCTION                                                                |
-|-----------------------|-------------------------------------------------------------------------|
-| 1-2                   | Adjust undervoltage-lockout threshold using resistor-dividers R1 and R2 |
-| 2-3                   | Normal operation; UVLO threshold is 1.285V                              |
+| JMP1 SHUNT POSITION | FUNCTION |
+| - | - |
+| 1-2 | Adjust undervoltage-lockout threshold using resistor-dividers R1 and R2 |
+| 2-3 | Normal operation; UVLO threshold is 1.285V |
 
 6
 
@@ -246,18 +246,18 @@ Tables 1 through 5 describe the EV kit configuration jumper functions. For a det
 
 ## Table 2. Jumper JMP2, ENABLE
 
-| JMP2 SHUNT POSITION   | FUNCTION                                                     |
-|-----------------------|--------------------------------------------------------------|
-| 1-2                   | Voltage tracking/sequencing enabled                          |
-| 2-3                   | Voltage tracking/sequencing disabled                         |
-| Open                  | Evaluation software control of ENABLE through CMOD232 module |
+| JMP2 SHUNT POSITION | FUNCTION |
+| - | - |
+| 1-2 | Voltage tracking/sequencing enabled |
+| 2-3 | Voltage tracking/sequencing disabled |
+| Open | Evaluation software control of ENABLE through CMOD232 module |
 
 Table 3. Jumper JMP3, MARGIN
 
-| JMP3 SHUNT POSITION   | FUNCTION                                                                                                |
-|-----------------------|---------------------------------------------------------------------------------------------------------|
-| 1-2                   | MARGIN function enabled                                                                                 |
-| Open                  | Normal operation; MARGIN function disabled, or under evaluation software control through CMOD232 module |
+| JMP3 SHUNT POSITION | FUNCTION |
+| - | - |
+| 1-2 | MARGIN function enabled |
+| Open | Normal operation; MARGIN function disabled, or under evaluation software control through CMOD232 module |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -267,28 +267,28 @@ Table 3. Jumper JMP3, MARGIN
 
 ## Table 4. Jumpers JMP4 and JMP5, I 2 C Slave Address Selection
 
-| JMP4 SHUNT POSITION   | JMP5 SHUNT   | A1      | A0      | MAX6876 I 2 C ADDRESS   | MAX6876 I 2 C ADDRESS   |
-|-----------------------|--------------|---------|---------|-------------------------|-------------------------|
-|                       | POSITION     | (BIT 3) | (BIT 2) | BINARY                  | HEXADECIMAL             |
-| 1-2                   | 1-2          | 0       | 0       | 101000xx                | A0h                     |
-| 1-2                   | Open         | 0       | 1       | 101001xx                | A4h                     |
-| Open                  | 1-2          | 1       | 0       | 101010xx                | A8h                     |
-| Open                  | Open         | 1       | 1       | 101011xx                | ACh                     |
+| JMP4 SHUNT POSITION | JMP5 SHUNT | A1 | A0 | MAX6876 I 2 C ADDRESS | MAX6876 I 2 C ADDRESS |
+| - | - | - | - | - | - |
+|  | POSITION | (BIT 3) | (BIT 2) | BINARY | HEXADECIMAL |
+| 1-2 | 1-2 | 0 | 0 | 101000xx | A0h |
+| 1-2 | Open | 0 | 1 | 101001xx | A4h |
+| Open | 1-2 | 1 | 0 | 101010xx | A8h |
+| Open | Open | 1 | 1 | 101011xx | ACh |
 
 ## Table 5. Jumper JMP6
 
-| JMP6 SHUNT POSITION   | FUNCTION                                   | CAUTIONARY NOTES                                                       |
-|-----------------------|--------------------------------------------|------------------------------------------------------------------------|
-| 1-2                   | V LOGIC supplied from ABP pin of MAX6876   | Resistors R7-R10 must be removed to prevent loading ABP pin of MAX6876 |
-| 2-3                   | V LOGIC connected to V CC net (J12)        | -                                                                      |
-| Open                  | V LOGIC supplied from pin 1 of J10 or TP22 | -                                                                      |
+| JMP6 SHUNT POSITION | FUNCTION | CAUTIONARY NOTES |
+| - | - | - |
+| 1-2 | V LOGIC supplied from ABP pin of MAX6876 | Resistors R7-R10 must be removed to prevent loading ABP pin of MAX6876 |
+| 2-3 | V LOGIC connected to V CC net (J12) | - |
+| Open | V LOGIC supplied from pin 1 of J10 or TP22 | - |
 
 ## Table 6. Jumper JMP7, CMOD232 Power Connection
 
-| JMP7 SHUNT POSITION   | FUNCTION                                                        | CAUTIONARY NOTES                                                       |
-|-----------------------|-----------------------------------------------------------------|------------------------------------------------------------------------|
-| 1-2                   | V LOGIC receives power from CMOD232 module through pin 1 of J10 | If shunt at JMP7 is installed, do not connect external voltage to TP22 |
-| Open                  | No connection between CMOD232 module and V LOGIC                | -                                                                      |
+| JMP7 SHUNT POSITION | FUNCTION | CAUTIONARY NOTES |
+| - | - | - |
+| 1-2 | V LOGIC receives power from CMOD232 module through pin 1 of J10 | If shunt at JMP7 is installed, do not connect external voltage to TP22 |
+| Open | No connection between CMOD232 module and V LOGIC | - |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

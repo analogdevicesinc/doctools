@@ -24,23 +24,23 @@ The MAX9621 EV kit circuit can be configured to demonstrate the MAX9621's Hall i
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9621EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|
-| C1            |     1 | 2.2 F F Q 10%, 100V X5R ceramic capacitor (1812) TDK C4532X7R2A225K   |
-| C2, C5, C7    |     3 | 0.1 F F Q 10%, 100V X7R ceramic capacitors (0805) TDK C2012X7R2A104K  |
-| C3, C4        |     2 | 0.01 F F Q 10%, 100V X7R ceramic capacitors (0603) TDK C1608X7R2A103K |
-| C6            |     1 | 1 F F Q 10%, 25V X5R ceramic capacitor (0805) TDK C2012X5R1E105K      |
-| D1            |     1 | 100V, 200mA diode (SOD-123) Central Semi CMHD4448 (Top Mark: C48)     |
-| D2, D3        |     2 | Green LEDs (0603)                                                     |
-| J1            |     0 | Not installed, 2 x 4-pin header                                       |
-| JU1, JU4, JU5 |     3 | 2-pin single-row headers                                              |
-| JU2, JU3      |     2 | 5-pin 4-way headers                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 2.2 F F Q 10%, 100V X5R ceramic capacitor (1812) TDK C4532X7R2A225K |
+| C2, C5, C7 | 3 | 0.1 F F Q 10%, 100V X7R ceramic capacitors (0805) TDK C2012X7R2A104K |
+| C3, C4 | 2 | 0.01 F F Q 10%, 100V X7R ceramic capacitors (0603) TDK C1608X7R2A103K |
+| C6 | 1 | 1 F F Q 10%, 25V X5R ceramic capacitor (0805) TDK C2012X5R1E105K |
+| D1 | 1 | 100V, 200mA diode (SOD-123) Central Semi CMHD4448 (Top Mark: C48) |
+| D2, D3 | 2 | Green LEDs (0603) |
+| J1 | 0 | Not installed, 2 x 4-pin header |
+| JU1, JU4, JU5 | 3 | 2-pin single-row headers |
+| JU2, JU3 | 2 | 5-pin 4-way headers |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -48,28 +48,28 @@ The MAX9621 EV kit circuit can be configured to demonstrate the MAX9621's Hall i
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|---------------|-------|------------------------------------------------------------------------------|
-| JU6, S3, S4   |     0 | Not installed, 2-pin single-row headers                                      |
-| R1            |     1 | 61.9k I Q 1% resistor (0603)                                                 |
-| R2, R3        |     2 | 4.99k I Q 1% resistors (0603)                                                |
-| R4, R5, R8    |     3 | 100k I Q 5% resistors (0603)                                                 |
-| R6, R7        |     2 | 240 I Q 5% resistors (0603)                                                  |
-| S1, S2        |     2 | 2-wire Hall-effect switch (SIP-3) Allegro A1140EUA-T                         |
-| U1            |     1 | Dual, 2-wire Hall-effect sensor interface (10 F MAX) Maxim MAX9621AUB+       |
-| U2            |     1 | Automotive linear regulator (6 TDFN-EP*) Maxim MAX6765TTLD2+ (Top Mark: AQB) |
-| U3            |     1 | Triple buffer gate (8 SSOP)                                                  |
-| -             |     5 | Shunts (JU1-JU5)                                                             |
-| -             |     1 | PCB: MAX9621 EVALUATION KIT+                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU6, S3, S4 | 0 | Not installed, 2-pin single-row headers |
+| R1 | 1 | 61.9k I Q 1% resistor (0603) |
+| R2, R3 | 2 | 4.99k I Q 1% resistors (0603) |
+| R4, R5, R8 | 3 | 100k I Q 5% resistors (0603) |
+| R6, R7 | 2 | 240 I Q 5% resistors (0603) |
+| S1, S2 | 2 | 2-wire Hall-effect switch (SIP-3) Allegro A1140EUA-T |
+| U1 | 1 | Dual, 2-wire Hall-effect sensor interface (10 F MAX) Maxim MAX9621AUB+ |
+| U2 | 1 | Automotive linear regulator (6 TDFN-EP*) Maxim MAX6765TTLD2+ (Top Mark: AQB) |
+| U3 | 1 | Triple buffer gate (8 SSOP) |
+| - | 5 | Shunts (JU1-JU5) |
+| - | 1 | PCB: MAX9621 EVALUATION KIT+ |
 
 ## MAX9621 Evaluation Kit
 
 ## Component Suppliers
 
-| SUPPLIER                    | PHONE        | WEBSITE               |
-|-----------------------------|--------------|-----------------------|
-| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com   |
-| TDK Corp.                   | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9621 when contacting these component suppliers.
 
@@ -126,22 +126,22 @@ The  MAX9621  has  two  digital  outputs  (DOUT1  and DOUT2) and the EV kit circ
 
 ## Table 1. SLEEP and Enable (JU1)
 
-| SHUNT POSITION   | SLEEP PIN                | U1 OPERATION   |
-|------------------|--------------------------|----------------|
-| Installed*       | Connected to VCC         | Enabled        |
-| Not installed    | Internally pulled to GND | Sleep mode     |
+| SHUNT POSITION | SLEEP PIN | U1 OPERATION |
+| - | - | - |
+| Installed* | Connected to VCC | Enabled |
+| Not installed | Internally pulled to GND | Sleep mode |
 
 * Default position.
 
 Table 2. Sensor Evaluation (JU2, JU3)
 
-| SHUNT POSITION   | DESCRIPTION                                                       |
-|------------------|-------------------------------------------------------------------|
-| 1-2              | Emulates Hall input shorted to battery                            |
-| 1-3*             | Demonstrates normal operation with on- board Hall sensor          |
-| 1-4              | Emulates Hall input shorted to GND                                |
-| 1-5              | Evaluates user-supplied Hall sensors at header PCB pads S3 and S4 |
-| Open             | Emulates the open-circuit failure                                 |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2 | Emulates Hall input shorted to battery |
+| 1-3* | Demonstrates normal operation with on- board Hall sensor |
+| 1-4 | Emulates Hall input shorted to GND |
+| 1-5 | Evaluates user-supplied Hall sensors at header PCB pads S3 and S4 |
+| Open | Emulates the open-circuit failure |
 
 <!-- image -->
 
@@ -159,19 +159,19 @@ where VAOUT\_ is the AOUT\_ voltage and IN\_ is the sensor current in milliamps.
 
 ## Table 3. DOUT1 Pullup (JU4)
 
-| SHUNT POSITION   | DOUT1 PIN                            | DOUT1 SIGNAL     |
-|------------------|--------------------------------------|------------------|
-| Installed*       | Connected to VCC through resistor R4 | Pulled up to VCC |
-| Not installed    | Indeterminate                        | Not pulled up    |
+| SHUNT POSITION | DOUT1 PIN | DOUT1 SIGNAL |
+| - | - | - |
+| Installed* | Connected to VCC through resistor R4 | Pulled up to VCC |
+| Not installed | Indeterminate | Not pulled up |
 
 * Default position.
 
 ## Table 4. DOUT2 Pull Up (Jumper JU5)
 
-| SHUNT POSITION   | DOUT2 PIN                            | DOUT2 SIGNAL     |
-|------------------|--------------------------------------|------------------|
-| Installed*       | Connected to VCC through resistor R5 | Pulled up to VCC |
-| Not installed    | Indeterminate                        | Not pulled up    |
+| SHUNT POSITION | DOUT2 PIN | DOUT2 SIGNAL |
+| - | - | - |
+| Installed* | Connected to VCC through resistor R5 | Pulled up to VCC |
+| Not installed | Indeterminate | Not pulled up |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    3
 

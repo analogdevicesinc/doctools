@@ -7,13 +7,13 @@ The EV kit is self-powered from the on-board USB interface and selects between t
 
 The  MAX7500  EV  kit  provides  an  on-board I 2 C/SMBus™ interface and is connected to the computer through the universal serial bus (USB) port. The EV kit  includes  Windows ® 2000/XP and Windows Vista ® compatible software that provides a graphical user interface  (GUI)  for  control  of  the  MAX7500's  programmable features.
 
-| DESIGNATION                         |   QTY | DESCRIPTION                                                                             |
-|-------------------------------------|-------|-----------------------------------------------------------------------------------------|
-| C1, C41, C48-C53, C57               |     9 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K  |
-| C2, C3, C11, C12, C36-C39, C42, C44 |    10 | 1µF ±10%, 16V X5R ceramic capacitors (0603) Murata GRM188R71C105K TDK C1608X5R1C105K    |
-| C40, C43, C45                       |     3 | 10µF ±10%, 16V X5R ceramic capacitors (0805) KEMET C0805C106K4PACTU                     |
-| C46, C47                            |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J or TDK C1608C0G1H220J |
-| C54, C55                            |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J TDK C1608C0G1H100J    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C41, C48-C53, C57 | 9 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| C2, C3, C11, C12, C36-C39, C42, C44 | 10 | 1µF ±10%, 16V X5R ceramic capacitors (0603) Murata GRM188R71C105K TDK C1608X5R1C105K |
+| C40, C43, C45 | 3 | 10µF ±10%, 16V X5R ceramic capacitors (0805) KEMET C0805C106K4PACTU |
+| C46, C47 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J or TDK C1608C0G1H220J |
+| C54, C55 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J TDK C1608C0G1H100J |
 
 SMBus is a trademark of Intel Corp.
 
@@ -37,79 +37,79 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX7500EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                                                                    |
-|-------------------------------|-------|------------------------------------------------------------------------------------------------|
-| C56                           |     1 | 0.033µF ±10%, 16V X5R ceramic capacitor (0603) Murata GRM188R71C333K Taiyo Yuden EMK107BJ333KA |
-| D1                            |     1 | 10mA green LED (0603)                                                                          |
-| D2                            |     1 | 10mA red LED (0603)                                                                            |
-| H1                            |     0 | Not installed, 2 x 5-pin JTAG header                                                           |
-| JU1, JU3, JU4, JU6, JU8, JU14 |     6 | 3-pin headers                                                                                  |
-| JU2                           |     1 | 4-pin header                                                                                   |
-| JU5, JU11, JU12, JU13         |     0 | Not installed, 2-pin headers                                                                   |
-| JU7, JU9, JU10                |     0 | Not installed, 2-pin headers-PCB short                                                         |
-| L2                            |     1 | Ferrite bead (0603) TDK MMZ1608R301A Murata BLM18SG700 TN1                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C56 | 1 | 0.033µF ±10%, 16V X5R ceramic capacitor (0603) Murata GRM188R71C333K Taiyo Yuden EMK107BJ333KA |
+| D1 | 1 | 10mA green LED (0603) |
+| D2 | 1 | 10mA red LED (0603) |
+| H1 | 0 | Not installed, 2 x 5-pin JTAG header |
+| JU1, JU3, JU4, JU6, JU8, JU14 | 6 | 3-pin headers |
+| JU2 | 1 | 4-pin header |
+| JU5, JU11, JU12, JU13 | 0 | Not installed, 2-pin headers |
+| JU7, JU9, JU10 | 0 | Not installed, 2-pin headers-PCB short |
+| L2 | 1 | Ferrite bead (0603) TDK MMZ1608R301A Murata BLM18SG700 TN1 |
 
 ## MAX7500 Evaluation Kit
 
-| DESIGNATION                    |   QTY | DESCRIPTION                                                            |
-|--------------------------------|-------|------------------------------------------------------------------------|
-| P1                             |     1 | USB type-B right-angle PC-mount receptacle Assmann Electric AU-Y1007-R |
-| R1, R2, R3, R10                |     4 | 4.7k Ω ±5% resistors (0603)                                            |
-| R4-R9, R11, R12, R32, R33, R34 |     0 | Not installed, resistors (0603)                                        |
-| R35                            |     1 | 169k Ω ±1% resistor (0603)                                             |
-| R36                            |     1 | 100k Ω ±1% resistor (0603)                                             |
-| R37, R38                       |     2 | 27 Ω ±5% resistors (0603)                                              |
-| R39                            |     1 | 1.5k Ω ±5% resistor (0603)                                             |
-| R40                            |     1 | 2.2k Ω ±5% resistor (0603)                                             |
-| R41                            |     1 | 470 Ω ±5% resistor (0603)                                              |
-| R42                            |     1 | 10k Ω ±5% resistor (0603)                                              |
-| R43-R47                        |     0 | Not installed, resistors-shorted by PCB trace (0402)                   |
-| R48, R49                       |     2 | 220 Ω ±5% resistors (0603)                                             |
-| U1                             |     1 | Digital temperature sensor (8 µMAX ® ) Maxim MAX7500MUA+               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| P1 | 1 | USB type-B right-angle PC-mount receptacle Assmann Electric AU-Y1007-R |
+| R1, R2, R3, R10 | 4 | 4.7k Ω ±5% resistors (0603) |
+| R4-R9, R11, R12, R32, R33, R34 | 0 | Not installed, resistors (0603) |
+| R35 | 1 | 169k Ω ±1% resistor (0603) |
+| R36 | 1 | 100k Ω ±1% resistor (0603) |
+| R37, R38 | 2 | 27 Ω ±5% resistors (0603) |
+| R39 | 1 | 1.5k Ω ±5% resistor (0603) |
+| R40 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R41 | 1 | 470 Ω ±5% resistor (0603) |
+| R42 | 1 | 10k Ω ±5% resistor (0603) |
+| R43-R47 | 0 | Not installed, resistors-shorted by PCB trace (0402) |
+| R48, R49 | 2 | 220 Ω ±5% resistors (0603) |
+| U1 | 1 | Digital temperature sensor (8 µMAX ® ) Maxim MAX7500MUA+ |
 
 ## Component List (continued)
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| U2            |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+                |
-| U3            |     1 | 2.5V LDO regulator (5 SO70) Maxim MAX8511EXK25+                 |
-| U4            |     1 | Adjustable output LDO regulator (5 SO70) Maxim MAX8512EXK+      |
-| U5            |     1 | UART-to-USB converter (32 TQFP, 7mm x 7mm) FTDI FT232BL         |
-| U6            |     1 | 93C46 type (64k x 16) 3-wire EEPROM (8 SO) Atmel AT93C46EN-SH-B |
-| U7-U10        |     4 | Logic-level translators (10 µMAX) Maxim MAX1840EUB+             |
-| Y1            |     1 | 16MHz crystal                                                   |
-| Y2            |     1 | 6MHz crystal                                                    |
-| -             |     7 | Shunts                                                          |
-| -             |     1 | PCB: MAX7500 Evaluation Kit+                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U2 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U3 | 1 | 2.5V LDO regulator (5 SO70) Maxim MAX8511EXK25+ |
+| U4 | 1 | Adjustable output LDO regulator (5 SO70) Maxim MAX8512EXK+ |
+| U5 | 1 | UART-to-USB converter (32 TQFP, 7mm x 7mm) FTDI FT232BL |
+| U6 | 1 | 93C46 type (64k x 16) 3-wire EEPROM (8 SO) Atmel AT93C46EN-SH-B |
+| U7-U10 | 4 | Logic-level translators (10 µMAX) Maxim MAX1840EUB+ |
+| Y1 | 1 | 16MHz crystal |
+| Y2 | 1 | 6MHz crystal |
+| - | 7 | Shunts |
+| - | 1 | PCB: MAX7500 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| KEMET Corp.                            | 864-963-6300 | www.kemet.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX7500 when contacting these component suppliers.
 
 ## MAX7500 EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX7500.EXE             | Application program                        |
-| FTD2XX.INF              | USB device driver file                     |
-| UNINST.INI              | Uninstalls the EV kit software             |
-| TROUBLESHOOTING_USB.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX7500.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| TROUBLESHOOTING_USB.PDF | USB driver installation help file |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -161,23 +161,23 @@ Jumper JU1 selects between the MAX7500 EV kit's power-up options; either on-boar
 
 Table 1. MAX7500 EV Kit Jumper Descriptions (JU1-JU4, JU6, JU8, JU14)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                 |
-|----------|------------------|-------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Connects the MAX7500 to the on-board +3.3V supply                                                           |
-| JU1      | 2-3              | Connects the MAX7500 to the user-supplied (3V to 3.6V) supply                                               |
-| JU2      | 1-2*             | Connects pin A2 of the MAX7500 to GND, logic-low                                                            |
-| JU2      | 1-3              | MAX7501-MAX7504 only. Connects RESET input to either external signal or the on-board I 2 C/SMBus interface. |
-| JU2      | 1-4              | Connects pin A2 of the MAX7500 to VS, logic-high                                                            |
-| JU3      | 1-2              | Connects pin A1 of the MAX7500 to VS, logic-high                                                            |
-| JU3      | 2-3*             | Connects pin A1 of the MAX7500 to GND, logic-low                                                            |
-| JU4      | 1-2              | Connects pin A0 of the MAX7500 to VS, logic-high                                                            |
-| JU4      | 2-3*             | Connects pin A0 of the MAX7500 to GND, logic-low                                                            |
-| JU6      | 1-2              | Connects the MAX7500 to the user-supplied SCL                                                               |
-| JU6      | 2-3*             | Connects the MAX7500 to the on-board SCL                                                                    |
-| JU8      | 1-2              | Connects the MAX7500 to the user-supplied SDA                                                               |
-| JU8      | 2-3*             | Connects the MAX7500 to the on-board SDA                                                                    |
-| JU14     | 1-2              | Connects the MAX7501-MAX7504 to the user-supplied RESET                                                     |
-| JU14     | 2-3*             | Connects the MAX7501-MAX7504 to the on-board software-enabled RESET                                         |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connects the MAX7500 to the on-board +3.3V supply |
+| JU1 | 2-3 | Connects the MAX7500 to the user-supplied (3V to 3.6V) supply |
+| JU2 | 1-2* | Connects pin A2 of the MAX7500 to GND, logic-low |
+| JU2 | 1-3 | MAX7501-MAX7504 only. Connects RESET input to either external signal or the on-board I 2 C/SMBus interface. |
+| JU2 | 1-4 | Connects pin A2 of the MAX7500 to VS, logic-high |
+| JU3 | 1-2 | Connects pin A1 of the MAX7500 to VS, logic-high |
+| JU3 | 2-3* | Connects pin A1 of the MAX7500 to GND, logic-low |
+| JU4 | 1-2 | Connects pin A0 of the MAX7500 to VS, logic-high |
+| JU4 | 2-3* | Connects pin A0 of the MAX7500 to GND, logic-low |
+| JU6 | 1-2 | Connects the MAX7500 to the user-supplied SCL |
+| JU6 | 2-3* | Connects the MAX7500 to the on-board SCL |
+| JU8 | 1-2 | Connects the MAX7500 to the user-supplied SDA |
+| JU8 | 2-3* | Connects the MAX7500 to the on-board SDA |
+| JU14 | 1-2 | Connects the MAX7501-MAX7504 to the user-supplied RESET |
+| JU14 | 2-3* | Connects the MAX7501-MAX7504 to the on-board software-enabled RESET |
 
 *Default position.
 

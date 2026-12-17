@@ -9,28 +9,28 @@ This EV kit can be modified by changing component val -ues on the board for othe
 
 ## LED Driver Board Specification
 
-| PARAMETER                              | DESCRIPTION         |
-|----------------------------------------|---------------------|
-| Configuration                          | 7 white LEDs/string |
-| Number of Strings                      | 4 strings           |
-| LED Current Adjustment Range           | 50mAto 150mA        |
-| Total Maximum LED Power                | 16.8W               |
-| V IN (min)                             | 7.5V                |
-| V IN (max)                             | 22V                 |
-| Load Dump                              | 40V for < 400ms     |
-| Nominal Boost Voltage Adjustment Range | 22.4V to 32V        |
-| Nominal OVPTripThreshold               | 35V                 |
-| Boost Stage Switching Frequency        | 350kHz              |
+| PARAMETER | DESCRIPTION |
+| - | - |
+| Configuration | 7 white LEDs/string |
+| Number of Strings | 4 strings |
+| LED Current Adjustment Range | 50mAto 150mA |
+| Total Maximum LED Power | 16.8W |
+| V IN (min) | 7.5V |
+| V IN (max) | 22V |
+| Load Dump | 40V for < 400ms |
+| Nominal Boost Voltage Adjustment Range | 22.4V to 32V |
+| Nominal OVPTripThreshold | 35V |
+| Boost Stage Switching Frequency | 350kHz |
 
 ## Component List
 
-| DESIGNATION                                 |   QTY | DESCRIPTION                                                        |
-|---------------------------------------------|-------|--------------------------------------------------------------------|
-| C1, C2, C3, C5- C8, C12, C15, C17, C23, C24 |    12 | 100nF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K   |
-| C9                                          |     1 | 33nF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H333K     |
-| C10, C11                                    |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J     |
-| C13, C14, C18-C21                           |     6 | 1μF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C105K     |
-| C16, C25                                    |     2 | 10μF ±10%, 10V X5R ceramic capacitors (1210) Murata GRM32FR61A106K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3, C5- C8, C12, C15, C17, C23, C24 | 12 | 100nF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C9 | 1 | 33nF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H333K |
+| C10, C11 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J |
+| C13, C14, C18-C21 | 6 | 1μF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C105K |
+| C16, C25 | 2 | 10μF ±10%, 10V X5R ceramic capacitors (1210) Murata GRM32FR61A106K |
 
 ## Features
 
@@ -53,18 +53,18 @@ This EV kit can be modified by changing component val -ues on the board for othe
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16826EVKIT+ | EV Kit |
 | MAX16826EVKIT# | EV Kit |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C26, C28      |     2 | 10μF ±20%, 50V X5R ceramic capacitors (2220) Murata GRM55DR61H106K      |
-| C27           |     1 | 10μF ±20%, 50V X7S ceramic capacitor (1210) Taiyo Yuden UMK325BJ106MM-T |
-| C29           |     1 | 2.2nF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H222K       |
-| C30           |     1 | 1μF ±10%, 50V X7R ceramic capacitor (1210) Murata GRM32RR71H105K        |
-| C32           |     1 | 4.7μF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C26, C28 | 2 | 10μF ±20%, 50V X5R ceramic capacitors (2220) Murata GRM55DR61H106K |
+| C27 | 1 | 10μF ±20%, 50V X7S ceramic capacitor (1210) Taiyo Yuden UMK325BJ106MM-T |
+| C29 | 1 | 2.2nF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H222K |
+| C30 | 1 | 1μF ±10%, 50V X7R ceramic capacitor (1210) Murata GRM32RR71H105K |
+| C32 | 1 | 4.7μF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
 
 Windows and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -76,69 +76,69 @@ Evaluates: MAX16826
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                     |
-|---------------|-------|---------------------------------------------------------------------------------|
-| C33           |     1 | 2200pF ±10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H222K             |
-| C34, C35      |     2 | 47μF ±20%, 50V electrolytic capacitors Panasonic EEE-FK1H470XP                  |
-| C36, C37      |     0 | Not installed, capacitors (0603)                                                |
-| C38           |     1 | 1000pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H102JA01D          |
-| C39           |     1 | 220pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H221J               |
-| C40           |     1 | 100pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H101J               |
-| C41-C44       |     4 | 0.01μF ±10%, 50V X7R ceramic capacitors (0402) Murata GRM155R71H103K            |
-| C45           |     0 | Not installed, capacitor (0402)                                                 |
-| D1            |     1 | 60V, 1A Schottky diode (SMB) Diodes, Inc. B160B-13-F                            |
-| J1            |     1 | USB series-B right-angle PC- mount receptacle                                   |
-| J2, J3        |     0 | Not installed                                                                   |
-| JU2-JU8       |     7 | 3-pin headers                                                                   |
-| L1            |     1 | Ferrite bead (0603) TDK MMZ1608R301A                                            |
-| L2            |     1 | 22μH ±20%, 5A, 52mΩ inductor Coilcraft MSS1260-223Ml                            |
-| LED1          |     1 | Red LED (0603) Panasonic LNJ208R8ARA                                            |
-| P1, P2        |     2 | Connectors, FFC/FPC 18-pos,1mm                                                  |
-| P3            |     1 | Connector, FFC/FPC 6-pos, 1mm                                                   |
-| Q1            |     1 | 40V, 9A, 2.5W n-channel MOSFET (8 SO) International Rectifier IRF7469           |
-| Q2-Q5         |     4 | 55V, 1.9A, 160mΩ n-channel MOSFETs (SOT223) International Rectifier IRFL014NPbF |
-| R1            |     1 | 220Ω ±5% resistor (0603)                                                        |
-| R2            |     1 | 2.2kΩ ±5% resistor (0603)                                                       |
-| R3, R9, R10   |     3 | 1.5kΩ ±5% resistors (0603)                                                      |
-| R4, R5        |     2 | 27Ω ±5% resistors (0603)                                                        |
-| R6            |     1 | 470Ω ±5% resistor (0603)                                                        |
-| R7            |     1 | 100kΩ ±5% resistor (0603)                                                       |
-| R8            |     1 | 7.5kΩ ±1% resistor (0603)                                                       |
-| R11           |     1 | 68Ω ±1%, 0.25W resistor (1206)                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C33 | 1 | 2200pF ±10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H222K |
+| C34, C35 | 2 | 47μF ±20%, 50V electrolytic capacitors Panasonic EEE-FK1H470XP |
+| C36, C37 | 0 | Not installed, capacitors (0603) |
+| C38 | 1 | 1000pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H102JA01D |
+| C39 | 1 | 220pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H221J |
+| C40 | 1 | 100pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H101J |
+| C41-C44 | 4 | 0.01μF ±10%, 50V X7R ceramic capacitors (0402) Murata GRM155R71H103K |
+| C45 | 0 | Not installed, capacitor (0402) |
+| D1 | 1 | 60V, 1A Schottky diode (SMB) Diodes, Inc. B160B-13-F |
+| J1 | 1 | USB series-B right-angle PC- mount receptacle |
+| J2, J3 | 0 | Not installed |
+| JU2-JU8 | 7 | 3-pin headers |
+| L1 | 1 | Ferrite bead (0603) TDK MMZ1608R301A |
+| L2 | 1 | 22μH ±20%, 5A, 52mΩ inductor Coilcraft MSS1260-223Ml |
+| LED1 | 1 | Red LED (0603) Panasonic LNJ208R8ARA |
+| P1, P2 | 2 | Connectors, FFC/FPC 18-pos,1mm |
+| P3 | 1 | Connector, FFC/FPC 6-pos, 1mm |
+| Q1 | 1 | 40V, 9A, 2.5W n-channel MOSFET (8 SO) International Rectifier IRF7469 |
+| Q2-Q5 | 4 | 55V, 1.9A, 160mΩ n-channel MOSFETs (SOT223) International Rectifier IRFL014NPbF |
+| R1 | 1 | 220Ω ±5% resistor (0603) |
+| R2 | 1 | 2.2kΩ ±5% resistor (0603) |
+| R3, R9, R10 | 3 | 1.5kΩ ±5% resistors (0603) |
+| R4, R5 | 2 | 27Ω ±5% resistors (0603) |
+| R6 | 1 | 470Ω ±5% resistor (0603) |
+| R7 | 1 | 100kΩ ±5% resistor (0603) |
+| R8 | 1 | 7.5kΩ ±1% resistor (0603) |
+| R11 | 1 | 68Ω ±1%, 0.25W resistor (1206) |
 
 Evaluates: MAX16826
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                       |
-|--------------------|-------|-------------------------------------------------------------------|
-| R12                |     1 | 0.04Ω ±1%, 0.5W sense resistor (2010) Vishay/Dale WSL2010R0400FEA |
-| R13                |     1 | 215kΩ ±1% resistor (0402)                                         |
-| R14, R16           |     2 | 10kΩ ±1% resistors (0402)                                         |
-| R15                |     1 | 249kΩ ±1% resistor (0402)                                         |
-| R17                |     1 | 1.27kΩ ±1% resistor (0603)                                        |
-| R18                |     1 | 182kΩ ±1% resistor (0603)                                         |
-| R19                |     1 | 2kΩ ±1% resistor (0402)                                           |
-| R20, R22, R24, R26 |     4 | 100kΩ ±1% resistors (0402)                                        |
-| R21, R23, R25, R27 |     4 | 16.5kΩ ±1% resistors (0402)                                       |
-| R28-R31            |     4 | 2.2Ω ±1%, 100mW sense resistors (0603) Panasonic ECG ERJ-3RQF2R2V |
-| R32, R33           |     2 | 0Ω ±5% resistors (0603)                                           |
-| R34-R37            |     4 | 0Ω ±5% resistors (0402)                                           |
-| R38                |     1 | 12.1Ω ±1% resistor (0805)                                         |
-| R39                |     1 | 470Ω ±5% resistor (0402)                                          |
-| R40                |     1 | 10kΩ ±5% resistor (0603)                                          |
-| R41-R44            |     4 | 237kΩ ±1% resistors (0603)                                        |
-| U1                 |     1 | LED driver (32 TQFN) Maxim MAX16826ATJ+                           |
-| U2, U8             |     2 | Microcontrollers (68 QFN-EP*) Maxim MAXQ2000-RAX+                 |
-| U3                 |     1 | UART-to-USB converter (32 TQFP) FTDI FT232BL                      |
-| U4                 |     1 | 93C46A 3-wire EEPROM (8 SO) Atmel AT93C46A-10SU-2.7               |
-| U5                 |     1 | p-channel MOSFET power switch (8 SO) Maxim MAX890LESA+            |
-| U6                 |     1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+T                       |
-| U7                 |     1 | LDO regulator (5 SC70) Maxim MAX8511EXK33+T                       |
-| Y1                 |     1 | 20MHz crystal oscillator                                          |
-| Y2                 |     1 | 6MHz crystal Hong Kong X'tals SSL6000000E18FAF                    |
-| -                  |     1 | Cable, flat flex 18-position, 1mm, 5in                            |
-| -                  |     7 | Shunts                                                            |
-| -                  |     1 | USB high-speed A-to-B cable, 5ft (1.5m)                           |
-| -                  |     1 | PCB: MAX16828 Evaluation Kit+                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R12 | 1 | 0.04Ω ±1%, 0.5W sense resistor (2010) Vishay/Dale WSL2010R0400FEA |
+| R13 | 1 | 215kΩ ±1% resistor (0402) |
+| R14, R16 | 2 | 10kΩ ±1% resistors (0402) |
+| R15 | 1 | 249kΩ ±1% resistor (0402) |
+| R17 | 1 | 1.27kΩ ±1% resistor (0603) |
+| R18 | 1 | 182kΩ ±1% resistor (0603) |
+| R19 | 1 | 2kΩ ±1% resistor (0402) |
+| R20, R22, R24, R26 | 4 | 100kΩ ±1% resistors (0402) |
+| R21, R23, R25, R27 | 4 | 16.5kΩ ±1% resistors (0402) |
+| R28-R31 | 4 | 2.2Ω ±1%, 100mW sense resistors (0603) Panasonic ECG ERJ-3RQF2R2V |
+| R32, R33 | 2 | 0Ω ±5% resistors (0603) |
+| R34-R37 | 4 | 0Ω ±5% resistors (0402) |
+| R38 | 1 | 12.1Ω ±1% resistor (0805) |
+| R39 | 1 | 470Ω ±5% resistor (0402) |
+| R40 | 1 | 10kΩ ±5% resistor (0603) |
+| R41-R44 | 4 | 237kΩ ±1% resistors (0603) |
+| U1 | 1 | LED driver (32 TQFN) Maxim MAX16826ATJ+ |
+| U2, U8 | 2 | Microcontrollers (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U3 | 1 | UART-to-USB converter (32 TQFP) FTDI FT232BL |
+| U4 | 1 | 93C46A 3-wire EEPROM (8 SO) Atmel AT93C46A-10SU-2.7 |
+| U5 | 1 | p-channel MOSFET power switch (8 SO) Maxim MAX890LESA+ |
+| U6 | 1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+T |
+| U7 | 1 | LDO regulator (5 SC70) Maxim MAX8511EXK33+T |
+| Y1 | 1 | 20MHz crystal oscillator |
+| Y2 | 1 | 6MHz crystal Hong Kong X'tals SSL6000000E18FAF |
+| - | 1 | Cable, flat flex 18-position, 1mm, 5in |
+| - | 7 | Shunts |
+| - | 1 | USB high-speed A-to-B cable, 5ft (1.5m) |
+| - | 1 | PCB: MAX16828 Evaluation Kit+ |
 
 │
 
@@ -146,17 +146,17 @@ Evaluates: MAX16826
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
-| Diodes, Inc.                           | 805-446-4800 | www.diodes.com              |
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
-| International Rectifier                | 310-322-3331 | www.irf.com                 |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Diodes, Inc. | 805-446-4800 | www.diodes.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
+| International Rectifier | 310-322-3331 | www.irf.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay/Dale                            | 402-563-6866 | www.vishay.com              |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay/Dale | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -164,14 +164,14 @@ Indicate that you are using the MAX16826 when contacting these component supplie
 
 ## MAX16826 EV Kit Files
 
-| FILE                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX16826.EXE        | Application program                        |
-| FTDIBUS.INF         | USB device driver file                     |
-| FTDIPORT.INF        | VCP device driver file                     |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX16826.EXE | Application program |
+| FTDIBUS.INF | USB device driver file |
+| FTDIPORT.INF | VCP device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -214,22 +214,22 @@ Evaluates: MAX16826
 
 ## Table 1. MAX16826 EV Kit Jumper Descriptions (JU2-JU8)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                       |
-|----------|------------------|-------------------------------------------------------------------|
-| JU2      | 1-2*             | On-board PWM signal for Ch1                                       |
-| JU2      | 2-3              | Connect user-supplied PWM signal for Ch1 to the on-board DIM1 pad |
-| JU3      | 1-2*             | On-board PWM signal for Ch2                                       |
-| JU3      | 2-3              | Connect user-supplied PWM signal for Ch2 to the on-board DIM2 pad |
-| JU4      | 1-2*             | MAX16826 SDAsignal connected to on-board microcontroller          |
-| JU4      | 2-3              | Connect user-supplied SDAsignal to the on-board SDApad            |
-| JU5      | 1-2*             | MAX16826 SCL signal connected to on-board microcontroller         |
-| JU5      | 2-3              | Connect user-supplied SCL signal to the on-board SCL pad          |
-| JU6      | 1-2*             | MAX16826 SYNC/EN signal connected to on-board microcontroller     |
-| JU6      | 2-3              | Connect user-supplied SYNC/EN signal to the on-board SYNC/EN pad  |
-| JU7      | 1-2*             | On-board PWM signal for Ch3                                       |
-| JU7      | 2-3              | Connect user-supplied PWM signal for Ch3 to the on-board DIM3 pad |
-| JU8      | 1-2*             | On-board PWM signal for Ch4                                       |
-| JU8      | 2-3              | Connect user-supplied PWM signal for Ch4 to the on-board DIM4 pad |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 | 1-2* | On-board PWM signal for Ch1 |
+| JU2 | 2-3 | Connect user-supplied PWM signal for Ch1 to the on-board DIM1 pad |
+| JU3 | 1-2* | On-board PWM signal for Ch2 |
+| JU3 | 2-3 | Connect user-supplied PWM signal for Ch2 to the on-board DIM2 pad |
+| JU4 | 1-2* | MAX16826 SDAsignal connected to on-board microcontroller |
+| JU4 | 2-3 | Connect user-supplied SDAsignal to the on-board SDApad |
+| JU5 | 1-2* | MAX16826 SCL signal connected to on-board microcontroller |
+| JU5 | 2-3 | Connect user-supplied SCL signal to the on-board SCL pad |
+| JU6 | 1-2* | MAX16826 SYNC/EN signal connected to on-board microcontroller |
+| JU6 | 2-3 | Connect user-supplied SYNC/EN signal to the on-board SYNC/EN pad |
+| JU7 | 1-2* | On-board PWM signal for Ch3 |
+| JU7 | 2-3 | Connect user-supplied PWM signal for Ch3 to the on-board DIM3 pad |
+| JU8 | 1-2* | On-board PWM signal for Ch4 |
+| JU8 | 2-3 | Connect user-supplied PWM signal for Ch4 to the on-board DIM4 pad |
 
 Evaluates: MAX16826
 
@@ -288,12 +288,12 @@ The software  also  reads  the  fault  register  to  detect  the fault condition
 
 ## Table 2. Fault Conditions
 
-| FAULT NAME   | CONDITION                                                          |
-|--------------|--------------------------------------------------------------------|
-| TO           | ADC conversion timeout; also corresponds to open string condition* |
-| Open         | LED string open                                                    |
-| Short        | LED string shorted                                                 |
-| OVP          | Overvoltage                                                        |
+| FAULT NAME | CONDITION |
+| - | - |
+| TO | ADC conversion timeout; also corresponds to open string condition* |
+| Open | LED string open |
+| Short | LED string shorted |
+| OVP | Overvoltage |
 
 * Open LED string detection may require multiple flag examination.
 
@@ -325,18 +325,18 @@ When  the  default  values  are  changed,  they  are  stored in the software. Re
 
 ## Table 3. Scaling Factor
 
-| SCALING FACTOR                                                           | FORMULA       |   DEFAULT VALUE |
-|--------------------------------------------------------------------------|---------------|-----------------|
-| DR1 (ADC read-back voltage across Drain and GND for the sink FET on Ch1) | 1 + (R20/R21) |           7.046 |
-| DR2 (ADC read-back voltage across Drain and GND for the sink FET on Ch2) | 1 + (R22/R23) |           7.046 |
-| DR3 (ADC read-back voltage across Drain and GND for the sink FET on Ch3) | 1 + (R24/R25) |           7.046 |
-| DR4 (ADC read-back voltage across Drain and GND for the sink FET on Ch4) | 1 + (R26/R27) |           7.046 |
-| Read Back VBoost (ADC read- back boost output voltage)                   | 1 + (R15/R16) |          25.900 |
-| String Current Set Ch1 (LED string current for Ch1)                      | R31           |           2.200 |
-| String Current Set Ch2 (LED string current for Ch2)                      | R30           |           2.200 |
-| String Current Set Ch3 (LED string current for Ch3)                      | R29           |           2.200 |
-| String Current Set Ch4 (LED string current for Ch4)                      | R28           |           2.200 |
-| VBoost (Boost output voltage)                                            | 1 + (R13/R14) |          22.500 |
+| SCALING FACTOR | FORMULA | DEFAULT VALUE |
+| - | - | - |
+| DR1 (ADC read-back voltage across Drain and GND for the sink FET on Ch1) | 1 + (R20/R21) | 7.046 |
+| DR2 (ADC read-back voltage across Drain and GND for the sink FET on Ch2) | 1 + (R22/R23) | 7.046 |
+| DR3 (ADC read-back voltage across Drain and GND for the sink FET on Ch3) | 1 + (R24/R25) | 7.046 |
+| DR4 (ADC read-back voltage across Drain and GND for the sink FET on Ch4) | 1 + (R26/R27) | 7.046 |
+| Read Back VBoost (ADC read- back boost output voltage) | 1 + (R15/R16) | 25.900 |
+| String Current Set Ch1 (LED string current for Ch1) | R31 | 2.200 |
+| String Current Set Ch2 (LED string current for Ch2) | R30 | 2.200 |
+| String Current Set Ch3 (LED string current for Ch3) | R29 | 2.200 |
+| String Current Set Ch4 (LED string current for Ch4) | R28 | 2.200 |
+| VBoost (Boost output voltage) | 1 + (R13/R14) | 22.500 |
 
 │
 
@@ -368,18 +368,18 @@ After  the  LED  driver  board  has  broken  away  from  the controller board, t
 
 ## Table 4. Pin Description for P2 Connector
 
-| PIN NUMBER    | DESCRIPTION                                 |
-|---------------|---------------------------------------------|
-| P2-1 to P2-5  | Connect to the VIN pin of the MAX16826      |
-| P2-6          | Not connected                               |
-| P2-7 to P2-11 | Connect to the ground                       |
-| P2-12         | Connects to the SYNC/EN pin of the MAX16826 |
-| P2-13         | Connects to the SDApin of the MAX16826      |
-| P2-14         | Connects to the SCL pin of the MAX16826     |
-| P2-15         | Connects to the DIM4 pin of the MAX16826    |
-| P2-16         | Connects to the DIM3 pin of the MAX16826    |
-| P2-17         | Connects to the DIM2 pin of the MAX16826    |
-| P2-18         | Connects to the DIM1 pin of the MAX16826    |
+| PIN NUMBER | DESCRIPTION |
+| - | - |
+| P2-1 to P2-5 | Connect to the VIN pin of the MAX16826 |
+| P2-6 | Not connected |
+| P2-7 to P2-11 | Connect to the ground |
+| P2-12 | Connects to the SYNC/EN pin of the MAX16826 |
+| P2-13 | Connects to the SDApin of the MAX16826 |
+| P2-14 | Connects to the SCL pin of the MAX16826 |
+| P2-15 | Connects to the DIM4 pin of the MAX16826 |
+| P2-16 | Connects to the DIM3 pin of the MAX16826 |
+| P2-17 | Connects to the DIM2 pin of the MAX16826 |
+| P2-18 | Connects to the DIM1 pin of the MAX16826 |
 
 │
 
@@ -441,10 +441,10 @@ Figure 9. MAX16826 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                  | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------|-----------------|
-|                 0 | 09/08           | Initial release              | -               |
-|                 1 | 12/20           | Updated Ordering Information | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 09/08 | Initial release | - |
+| 1 | 12/20 | Updated Ordering Information | 1 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

@@ -9,24 +9,24 @@ The MAX1685 EV kit can also be used to evaluate the MAX1684, which operates at 3
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                                               |
-|----------------|-------|-----------------------------------------------------------------------------------------------------------|
-| C1             |     1 | 22µF, 35V tantalum capacitor AVX TPSE226M035R0300 or Sprague 593D226X0035E2T                              |
-| C2             |     1 | 100µF, 10V, low-ESR tantalum capacitor AVX TPSD107M010R0080, Sprague 594D107X0010C2T, or Sanyo 10TPB100M  |
-| C3, C4, C5, C9 |     4 | 0.1µF ceramic capacitors                                                                                  |
-| C6             |     1 | 0.01µF ceramic capacitor                                                                                  |
-| C7             |     1 | 1µF, 16V X7R ceramic capacitor Taiyo Yuden EMK316BJ105KL or TDK C3216X7R1C105M                            |
-| C8             |     0 | Not installed                                                                                             |
-| D1             |     1 | 1A Schottky diode Motorola MBRS130LT3, International Rectifier 10BQ040, Nihon EC10QS03, or Nihon EP10QY03 |
-| L1             |     1 | 10µH inductor Sumida CDRH6D28-100NC or Sumida CDRH73-100                                                  |
-| R1, R2         |     0 | Not installed                                                                                             |
-| R3, R4         |     2 | 100k W 5% resistors                                                                                       |
-| U1             |     1 | MAX1685EEE                                                                                                |
-| JU1            |     1 | 3-pin header                                                                                              |
-| JU2, JU3       |     2 | 2-pin headers                                                                                             |
-| None           |     1 | Shunt (JU1)                                                                                               |
-| None           |     1 | MAX1684/MAX1685 PC board                                                                                  |
-| None           |     1 | MAX1684/MAX1685 data sheet                                                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 22µF, 35V tantalum capacitor AVX TPSE226M035R0300 or Sprague 593D226X0035E2T |
+| C2 | 1 | 100µF, 10V, low-ESR tantalum capacitor AVX TPSD107M010R0080, Sprague 594D107X0010C2T, or Sanyo 10TPB100M |
+| C3, C4, C5, C9 | 4 | 0.1µF ceramic capacitors |
+| C6 | 1 | 0.01µF ceramic capacitor |
+| C7 | 1 | 1µF, 16V X7R ceramic capacitor Taiyo Yuden EMK316BJ105KL or TDK C3216X7R1C105M |
+| C8 | 0 | Not installed |
+| D1 | 1 | 1A Schottky diode Motorola MBRS130LT3, International Rectifier 10BQ040, Nihon EC10QS03, or Nihon EP10QY03 |
+| L1 | 1 | 10µH inductor Sumida CDRH6D28-100NC or Sumida CDRH73-100 |
+| R1, R2 | 0 | Not installed |
+| R3, R4 | 2 | 100k W 5% resistors |
+| U1 | 1 | MAX1685EEE |
+| JU1 | 1 | 3-pin header |
+| JU2, JU3 | 2 | 2-pin headers |
+| None | 1 | Shunt (JU1) |
+| None | 1 | MAX1684/MAX1685 PC board |
+| None | 1 | MAX1684/MAX1685 data sheet |
 
 - ' +3.5V to +14V Input Voltage Range
 - ' Fixed or Adjustable Output Voltage
@@ -42,26 +42,26 @@ The MAX1685 EV kit can also be used to evaluate the MAX1684, which operates at 3
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX1685EVKIT | 0°C to +70°C  | 16-QSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1685EVKIT | 0°C to +70°C | 16-QSOP |
 
 Note: To evaluate the MAX1684, request a MAX1684EEE free sample with the MAX1685 EV kit.
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | FAX          |
-|-------------------------|--------------|--------------|
-| AVX                     | 803-946-0690 | 803-626-3123 |
-| Dale-Vishay             | 402-564-3131 | 402-563-6418 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Dale-Vishay | 402-564-3131 | 402-563-6418 |
 | International Rectifier | 310-322-3331 | 310-322-3332 |
-| Motorola                | 602-303-5454 | 602-994-6430 |
-| Nihon                   | 661-843-7500 | 661-843-2798 |
-| Sanyo                   | 619-661-6835 | 619-661-1055 |
-| Sprague                 | 603-224-1961 | 603-224-1430 |
-| Sumida                  | 708-956-0666 | 708-956-0702 |
-| TDK                     | 847-390-4373 | 847-390-4428 |
-| Taiyo Yuden             | 408-573-4150 | 408-573-4159 |
+| Motorola | 602-303-5454 | 602-994-6430 |
+| Nihon | 661-843-7500 | 661-843-2798 |
+| Sanyo | 619-661-6835 | 619-661-1055 |
+| Sprague | 603-224-1961 | 603-224-1430 |
+| Sumida | 708-956-0666 | 708-956-0702 |
+| TDK | 847-390-4373 | 847-390-4428 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 
 Note: Please indicate that you are using the MAX1685 when contacting these component suppliers.
 
@@ -102,10 +102,10 @@ The MAX1685 operates in one of four modes to optimize performance: a fixed-frequ
 
 Figure 1. MAX1685 EV Kit Schematic
 
-| SHUNT LOCATION   | SHDN PIN         | MAX1685 OUTPUT                  |
-|------------------|------------------|---------------------------------|
-| 1 & 2            | Connected to VIN | MAX1685 enabled, V OUT = +3.33V |
-| 2 & 3            | Connected to GND | Shutdown mode, V OUT = 0        |
+| SHUNT LOCATION | SHDN PIN | MAX1685 OUTPUT |
+| - | - | - |
+| 1 & 2 | Connected to VIN | MAX1685 enabled, V OUT = +3.33V |
+| 2 & 3 | Connected to GND | Shutdown mode, V OUT = 0 |
 
 <!-- image -->
 
@@ -125,10 +125,10 @@ where VFB = 1.25V. Be sure to cut the PC trace shorting the pads of R2 before in
 
 Table 2. Jumper JU2 Functions
 
-| SHUNT LOCATION      | SYNC/PWM PIN               | OPERATING MODE                                                         |
-|---------------------|----------------------------|------------------------------------------------------------------------|
-| On                  | Connected to VL            | MAX1685 operates in fixed-frequency mode.                              |
-| Off (not installed) | Connected to GND           | MAX1685 operates in normal mode.                                       |
+| SHUNT LOCATION | SYNC/PWM PIN | OPERATING MODE |
+| - | - | - |
+| On | Connected to VL | MAX1685 operates in fixed-frequency mode. |
+| Off (not installed) | Connected to GND | MAX1685 operates in normal mode. |
 | Off (not installed) | Driven from external clock | SYNC/PWM pin is driven by an external clock between 360kHz and 700kHz. |
 
 <!-- image -->
@@ -143,9 +143,9 @@ This EV kit can also be used to evaluate the MAX1684. Simply replace the MAX1685
 
 Table 3. Jumper JU3 Functions
 
-| SHUNT LOCATION      | STBY PIN         | OPERATING MODE                                                      |
-|---------------------|------------------|---------------------------------------------------------------------|
-| On                  | Connected to VL  | Operation depends on the JU2 setting.                               |
+| SHUNT LOCATION | STBY PIN | OPERATING MODE |
+| - | - | - |
+| On | Connected to VL | Operation depends on the JU2 setting. |
 | Off (not installed) | Connected to GND | MAX1685 operates in low-power mode. This overrides the JU2 setting. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_

@@ -13,20 +13,20 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## MAX11008EVC16 System Component List
 
-| PART             |   QTY | DESCRIPTION                       |
-|------------------|-------|-----------------------------------|
-| MAX11008EVKIT+   |     1 | MAX11008 EV kit                   |
-| HSI2CMOD         |     1 | High-speed I 2 C interface module |
-| 68HC16MODULE-DIP |     1 | 68HC16 µC module                  |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX11008EVKIT+ | 1 | MAX11008 EV kit |
+| HSI2CMOD | 1 | High-speed I 2 C interface module |
+| 68HC16MODULE-DIP | 1 | 68HC16 µC module |
 
-| DESIGNATION                                    |   QTY | DESCRIPTION                                                      |
-|------------------------------------------------|-------|------------------------------------------------------------------|
-| C4, C8, C10, C12, C16, C18, C26, C27           |     8 | 1µF ±20%, 25V X5R ceramic capacitors (0603) TDK C1608X5R1E105M   |
-| C5, C9, C11, C13, C14, C15, C24, C25, C28, C29 |    10 | 0.1µF ±20%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104M |
-| C6, C7                                         |     0 | Not installed, ceramic capacitors (0603)                         |
-| C17                                            |     1 | 10µF ±20%, 25V X7R ceramic capacitor (1210) TDK C3225X7R1E106M   |
-| C19                                            |     1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475M |
-| C20-C23                                        |     4 | 100pF ±10%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H101K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C4, C8, C10, C12, C16, C18, C26, C27 | 8 | 1µF ±20%, 25V X5R ceramic capacitors (0603) TDK C1608X5R1E105M |
+| C5, C9, C11, C13, C14, C15, C24, C25, C28, C29 | 10 | 0.1µF ±20%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104M |
+| C6, C7 | 0 | Not installed, ceramic capacitors (0603) |
+| C17 | 1 | 10µF ±20%, 25V X7R ceramic capacitor (1210) TDK C3225X7R1E106M |
+| C19 | 1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475M |
+| C20-C23 | 4 | 100pF ±10%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H101K |
 
 - ♦ Proven PCB Layout
 - ♦ Complete Evaluation System
@@ -37,25 +37,25 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART            | TYPE   | INTERFACE REQUIREMENTS             |
-|-----------------|--------|------------------------------------|
-| MAX11008EVKIT + | EV Kit | User-provided I 2 C interface      |
-| MAX11008EVC16   | EV Sys | Windows PC with RS-232 serial port |
+| PART | TYPE | INTERFACE REQUIREMENTS |
+| - | - | - |
+| MAX11008EVKIT + | EV Kit | User-provided I 2 C interface |
+| MAX11008EVC16 | EV Sys | Windows PC with RS-232 serial port |
 
 ## Component List (continued)
 
 ## MAX11008EVKIT Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                     |
-|---------------|-------|-------------------------------------------------------------------------------------------------------------------------------------------------|
-| D1, D2        |     2 | npn transistors (3 SOT23) Fairchild MMBT3904 Top mark: 1A                                                                                       |
-| FB1           |     1 | 70 Ω , 4A ferrite bead (0603) Murata BLM1856700N1                                                                                               |
-| J1            |     1 | 20-pin, 2 x 10 right-angle female receptacle                                                                                                    |
-| JU0-JU4       |     5 | 3-pin jumpers                                                                                                                                   |
-| JU5-JU20      |    16 | 2-pin jumpers                                                                                                                                   |
-| M1, M2        |     2 | FETs, n-channel (TO-220AB) V DS = 55V (High V DS --> Low gm) R DSON = 0.024 Ω at V DS = 10V I D = 29A at +100°C International Rectifier IRFZ44N |
-| R1, R2        |     2 | 1.00k Ω ±1% resistors (1206)                                                                                                                    |
-| R3, R9        |     2 | 4.99k Ω ±1% resistors (1206)                                                                                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1, D2 | 2 | npn transistors (3 SOT23) Fairchild MMBT3904 Top mark: 1A |
+| FB1 | 1 | 70 Ω , 4A ferrite bead (0603) Murata BLM1856700N1 |
+| J1 | 1 | 20-pin, 2 x 10 right-angle female receptacle |
+| JU0-JU4 | 5 | 3-pin jumpers |
+| JU5-JU20 | 16 | 2-pin jumpers |
+| M1, M2 | 2 | FETs, n-channel (TO-220AB) V DS = 55V (High V DS --> Low gm) R DSON = 0.024 Ω at V DS = 10V I D = 29A at +100°C International Rectifier IRFZ44N |
+| R1, R2 | 2 | 1.00k Ω ±1% resistors (1206) |
+| R3, R9 | 2 | 4.99k Ω ±1% resistors (1206) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -69,33 +69,33 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## MAX11008EVKIT Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                              |
-|---------------|-------|--------------------------------------------------------------------------|
-| U2            |     1 | 2.5V voltage reference (8 SO) Maxim MAX6126AASA25+                       |
-| U3            |     1 | 28V input linear regulator (5 SOT23) Maxim MAX1615EUK+T (Top Mark: ABZD) |
-| -             |    21 | Shunts                                                                   |
-| -             |     1 | PCB: MAX11008 Evaluation Kit+                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U2 | 1 | 2.5V voltage reference (8 SO) Maxim MAX6126AASA25+ |
+| U3 | 1 | 28V input linear regulator (5 SOT23) Maxim MAX1615EUK+T (Top Mark: ABZD) |
+| - | 21 | Shunts |
+| - | 1 | PCB: MAX11008 Evaluation Kit+ |
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                      |
-|---------------|-------|------------------------------------------------------------------|
-| R4            |     1 | 0 Ω resistor (0603)                                              |
-| R5, R6        |     2 | 100 Ω ±5% resistors (1206)                                       |
-| R7, R8        |     2 | 1.00 Ω ±1% sense resistors (2010) Vishay (Dale) CRCW20101R00FNEF |
-| R10, R11      |     2 | 0 Ω resistors (1206)                                             |
-| R12, R13      |     2 | 10k Ω ±5% resistors (1206)                                       |
-| R14, R15      |     2 | 47 Ω ±5% resistors (1206)                                        |
-| U1            |     1 | Dual RF LDMOS CODEC (48 TQFN-EP*) Maxim 11008BETM+               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R4 | 1 | 0 Ω resistor (0603) |
+| R5, R6 | 2 | 100 Ω ±5% resistors (1206) |
+| R7, R8 | 2 | 1.00 Ω ±1% sense resistors (2010) Vishay (Dale) CRCW20101R00FNEF |
+| R10, R11 | 2 | 0 Ω resistors (1206) |
+| R12, R13 | 2 | 10k Ω ±5% resistors (1206) |
+| R14, R15 | 2 | 47 Ω ±5% resistors (1206) |
+| U1 | 1 | Dual RF LDMOS CODEC (48 TQFN-EP*) Maxim 11008BETM+ |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
-| International Rectifier | 310-322-3331 | www.irf.com           |
-| TDK Corp.               | 847-803-6100 | www.component.tdk.com |
-| Vishay                  | 402-563-6866 | www.vishay.com        |
+| International Rectifier | 310-322-3331 | www.irf.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate you are using the MAX11008 when contacting these component suppliers.
 
@@ -209,40 +209,40 @@ The complete evaluation system is a three-board set, with the 68HC16 microcontro
 
 ## Table 1. Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                         |
-|----------|------------------|-----------------------------------------------------|
-| JU8      | Closed*          | DVDD is powered from connector J1                   |
-| JU8      | Open             | DVDD must be provided by user                       |
-| JU12     | Closed*          | AVDD is powered by on-board regulator U3            |
-| JU12     | Open             | AVDD must be provided by user                       |
-| JU5      | Closed*          | REFDAC = 2.500V from U2                             |
-| JU5      | Open             | REFDAC = internal 2.5V from U1                      |
-| JU6      | Closed*          | REFADC = 2.500V from U2                             |
-| JU6      | Open             | REFADC = internal 2.5V from U1                      |
-| JU7      | Closed*          | Demo circuit RCS1+ connection                       |
-| JU7      | Open             | Use external user-provided current-sense connection |
-| JU9      | Closed*          | Demo circuit RCS1- connection                       |
-| JU9      | Open             | Use external user-provided current-sense connection |
-| JU10     | Closed*          | Demo circuit ADCIN1 sense M1 V DRAIN /4             |
-| JU10     | Open             | Use external user-provided ADCIN1 connection        |
-| JU11     | Closed*          | Demo circuit M1 gate connection                     |
-| JU11     | Open             | Connect to external user-provided FET gate          |
-| JU13     | Closed*          | Demo circuit D1 temperature sensor connection       |
-| JU13     | Open             | Connect external user current-sense diode           |
-| JU15     | Closed*          | Demo circuit RCS2+ connection                       |
-| JU15     | Open             | Use external user-provided current-sense connection |
-| JU14     | Closed*          | Demo circuit RCS2- connection                       |
-|          | Open             | Use external user-provided current-sense connection |
-| JU16     | Closed*          | Demo circuit ADCIN2 sense M2 V DRAIN /4             |
-| JU16     | Open             | Use external user-provided ADCIN2 connection        |
-| JU17     | Closed*          | Demo circuit M2 gate connection                     |
-|          | Open             | Connect to external user-provided FET gate          |
-| JU18     | Closed*          | Demo circuit D2 temperature sensor connection       |
-|          | Open             | Connect external user current-sense diode           |
-| JU19     | Closed*          | Force OPSAFE1 pin to DGND, normal operation         |
-|          | Open             | OPSAFE1 must be driven by a user-provided source    |
-| JU20     | Closed*          | Force OPSAFE2 pin to DGND, normal operation         |
-| JU20     | Open             | OPSAFE2 must be driven by a user-provided source    |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU8 | Closed* | DVDD is powered from connector J1 |
+| JU8 | Open | DVDD must be provided by user |
+| JU12 | Closed* | AVDD is powered by on-board regulator U3 |
+| JU12 | Open | AVDD must be provided by user |
+| JU5 | Closed* | REFDAC = 2.500V from U2 |
+| JU5 | Open | REFDAC = internal 2.5V from U1 |
+| JU6 | Closed* | REFADC = 2.500V from U2 |
+| JU6 | Open | REFADC = internal 2.5V from U1 |
+| JU7 | Closed* | Demo circuit RCS1+ connection |
+| JU7 | Open | Use external user-provided current-sense connection |
+| JU9 | Closed* | Demo circuit RCS1- connection |
+| JU9 | Open | Use external user-provided current-sense connection |
+| JU10 | Closed* | Demo circuit ADCIN1 sense M1 V DRAIN /4 |
+| JU10 | Open | Use external user-provided ADCIN1 connection |
+| JU11 | Closed* | Demo circuit M1 gate connection |
+| JU11 | Open | Connect to external user-provided FET gate |
+| JU13 | Closed* | Demo circuit D1 temperature sensor connection |
+| JU13 | Open | Connect external user current-sense diode |
+| JU15 | Closed* | Demo circuit RCS2+ connection |
+| JU15 | Open | Use external user-provided current-sense connection |
+| JU14 | Closed* | Demo circuit RCS2- connection |
+|  | Open | Use external user-provided current-sense connection |
+| JU16 | Closed* | Demo circuit ADCIN2 sense M2 V DRAIN /4 |
+| JU16 | Open | Use external user-provided ADCIN2 connection |
+| JU17 | Closed* | Demo circuit M2 gate connection |
+|  | Open | Connect to external user-provided FET gate |
+| JU18 | Closed* | Demo circuit D2 temperature sensor connection |
+|  | Open | Connect external user current-sense diode |
+| JU19 | Closed* | Force OPSAFE1 pin to DGND, normal operation |
+|  | Open | OPSAFE1 must be driven by a user-provided source |
+| JU20 | Closed* | Force OPSAFE2 pin to DGND, normal operation |
+| JU20 | Open | OPSAFE2 must be driven by a user-provided source |
 
 <!-- image -->
 
@@ -254,22 +254,22 @@ The complete evaluation system is a three-board set, with the 68HC16 microcontro
 
 ## Table 1. Jumper Settings (continued)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                               |
-|----------|------------------|-------------------------------------------|
-| JU0      | 1-2*             | A0 = DVDD (I 2 C address selection)       |
-| JU0      | 2-3              | A0 = DGND (I 2 C address selection)       |
-| JU0      | Open             | A0 must be driven by user                 |
-| JU1      | 1-2*             | A1 = DVDD (I 2 C address selection)       |
-| JU1      | 2-3              | A1 = DGND (I 2 C address selection)       |
-| JU1      | Open             | A1 must be driven by user                 |
-| JU2      | 1-2*             | A2 = DVDD (I 2 C address selection)       |
-| JU2      | 2-3              | A2 = DGND (I 2 C address selection)       |
-| JU2      | Open             | A2 must be driven by user                 |
-| JU3      | 1-2*             | CNVST = DVDD (inactive)                   |
-| JU3      | 2-3              | CNVST = DGND (active)                     |
-| JU3      | Open             | CNVST can be driven by user               |
-| JU4      | 1-2              | DGND3 = DVDD (selecting SPI™ interface)   |
-| JU4      | 2-3*             | DGND3 = DGND (selecting (I 2 C interface) |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU0 | 1-2* | A0 = DVDD (I 2 C address selection) |
+| JU0 | 2-3 | A0 = DGND (I 2 C address selection) |
+| JU0 | Open | A0 must be driven by user |
+| JU1 | 1-2* | A1 = DVDD (I 2 C address selection) |
+| JU1 | 2-3 | A1 = DGND (I 2 C address selection) |
+| JU1 | Open | A1 must be driven by user |
+| JU2 | 1-2* | A2 = DVDD (I 2 C address selection) |
+| JU2 | 2-3 | A2 = DGND (I 2 C address selection) |
+| JU2 | Open | A2 must be driven by user |
+| JU3 | 1-2* | CNVST = DVDD (inactive) |
+| JU3 | 2-3 | CNVST = DGND (active) |
+| JU3 | Open | CNVST can be driven by user |
+| JU4 | 1-2 | DGND3 = DVDD (selecting SPI™ interface) |
+| JU4 | 2-3* | DGND3 = DGND (selecting (I 2 C interface) |
 
 *Default position. SPI is a trademark of Motorola, Inc.
 

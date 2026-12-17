@@ -7,18 +7,18 @@ The MAX8716 EV kit provides dual +5V and +3.3V output voltages from +6V to +24V 
 
 This EV kit is a fully assembled and tested circuit board. Both outputs are adjustable between +1.0V and +5.5V by changing feedback resistors R19, R20, R21, and R22.
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                                                              |
-|-------------------|-------|----------------------------------------------------------------------------------------------------------|
-| C1, C3            |     2 | 10µF ±20%, 25V X5R ceramic capacitors (1210) TDK C3225X7R1E106M AVX 12103D106M Taiyo Yuden TMK325BJ106MM |
-| C2                |     0 | Not installed (1210)                                                                                     |
-| C4, C6            |     0 | Not installed (E case)                                                                                   |
-| C5                |     1 | 220µF, 4V, 40m Ω low-ESR capacitor (D case) Sanyo 4TPC220M                                               |
-| C7                |     1 | 150µF, 6.3V, 40m Ω low-ESR capacitor (D case) Sanyo 6TPC150M                                             |
-| C9, C11, C14, C18 |     4 | 1µF ±20%, 10V X5R ceramic capacitors (0805) Taiyo Yuden LMK212BJ105KG or TDK C2012X7R1C105MKT            |
-| C10, C17          |     2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K or equivalent                        |
-| C12               |     1 | 0.22µF, 16V X5R ceramic capacitor (0805) Taiyo Yuden EMK212BJ224KG                                       |
-| C24, C25          |     0 | Not installed (0603)                                                                                     |
-| D1, D2            |     2 | 1A, 30V Schottky diodes Nihon EP10QY03 or Toshiba CRS02                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 10µF ±20%, 25V X5R ceramic capacitors (1210) TDK C3225X7R1E106M AVX 12103D106M Taiyo Yuden TMK325BJ106MM |
+| C2 | 0 | Not installed (1210) |
+| C4, C6 | 0 | Not installed (E case) |
+| C5 | 1 | 220µF, 4V, 40m Ω low-ESR capacitor (D case) Sanyo 4TPC220M |
+| C7 | 1 | 150µF, 6.3V, 40m Ω low-ESR capacitor (D case) Sanyo 6TPC150M |
+| C9, C11, C14, C18 | 4 | 1µF ±20%, 10V X5R ceramic capacitors (0805) Taiyo Yuden LMK212BJ105KG or TDK C2012X7R1C105MKT |
+| C10, C17 | 2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K or equivalent |
+| C12 | 1 | 0.22µF, 16V X5R ceramic capacitor (0805) Taiyo Yuden EMK212BJ224KG |
+| C24, C25 | 0 | Not installed (0603) |
+| D1, D2 | 2 | 1A, 30V Schottky diodes Nihon EP10QY03 or Toshiba CRS02 |
 
 - ♦ +6V to +24V Input Voltage Range
 - ♦ Output Voltages
@@ -32,30 +32,30 @@ This EV kit is a fully assembled and tested circuit board. Both outputs are adju
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE          |
-|--------------|--------------|---------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8716EVKIT | 0°C to +70°C | 24 ThinQFN(4mmx4mm) |
 
 ## Component List
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                                        |
-|----------------------|-------|------------------------------------------------------------------------------------|
-| D3                   |     1 | 100mA, 30V dual Schottky diode (SOT23) common anode Central Semiconductor CMPSH-3A |
-| JU1, JU2             |     2 | 4-pin headers                                                                      |
-| JU3, JU4             |     2 | 3-pin headers                                                                      |
-| JU5, JU6, JU12, JU14 |     0 | Not installed (short jumpers)                                                      |
-| L1, L2               |     2 | 5.7µH, 5.8A, 10.3m Ω power inductors Sumida CDEP105-5R7NC                          |
-| N1, N3               |     2 | n-channel MOSFETs (8-pin SO) Fairchild FDS6612A                                    |
-| N2, N4               |     2 | n-channel MOSFETs (8-pin SO) Fairchild FDS6670A                                    |
-| R1, R2               |     2 | 0.007 Ω ±1%, 1/2W resistors (2010) IRC LR2010-01-R0007-F or Dale WSL-2010-R0007F   |
-| R3                   |     1 | 20 Ω ±5% resistor (0805)                                                           |
-| R4, R14              |     2 | 100k Ω ±5% resistors (0603)                                                        |
-| R5, R6               |     0 | Not installed (short PC trace) (0603)                                              |
-| R10, R16             |     2 | 3 Ω ±5% resistors (0603)                                                           |
-| R19-R24              |     0 | Not installed (0603)                                                               |
-| U1                   |     1 | MAX8716ETG (24-pin thin QFN 4mm x 4mm)                                             |
-| -                    |     4 | Shunts                                                                             |
-| -                    |     1 | MAX8716 rev B PC board                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D3 | 1 | 100mA, 30V dual Schottky diode (SOT23) common anode Central Semiconductor CMPSH-3A |
+| JU1, JU2 | 2 | 4-pin headers |
+| JU3, JU4 | 2 | 3-pin headers |
+| JU5, JU6, JU12, JU14 | 0 | Not installed (short jumpers) |
+| L1, L2 | 2 | 5.7µH, 5.8A, 10.3m Ω power inductors Sumida CDEP105-5R7NC |
+| N1, N3 | 2 | n-channel MOSFETs (8-pin SO) Fairchild FDS6612A |
+| N2, N4 | 2 | n-channel MOSFETs (8-pin SO) Fairchild FDS6670A |
+| R1, R2 | 2 | 0.007 Ω ±1%, 1/2W resistors (2010) IRC LR2010-01-R0007-F or Dale WSL-2010-R0007F |
+| R3 | 1 | 20 Ω ±5% resistor (0805) |
+| R4, R14 | 2 | 100k Ω ±5% resistors (0603) |
+| R5, R6 | 0 | Not installed (short PC trace) (0603) |
+| R10, R16 | 2 | 3 Ω ±5% resistors (0603) |
+| R19-R24 | 0 | Not installed (0603) |
+| U1 | 1 | MAX8716ETG (24-pin thin QFN 4mm x 4mm) |
+| - | 4 | Shunts |
+| - | 1 | MAX8716 rev B PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -71,20 +71,20 @@ Features
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| Central Semiconductor | 631-435-1110 | www.centralsemi.com   |
-| Dale-Vishay           | 402-564-3131 | www.vishay.com        |
-| Fairchild             | 888-522-5372 | www.fairchildsemi.com |
-| IRC                   | 361-992-7900 | www.irctt.com         |
-| Kemet                 | 864-963-6300 | www.kemet.com         |
-| Murata                | 770-436-1300 | www.murata.com        |
-| Nihon                 | 847-843-7500 | www.niec.co.jp        |
-| Sanyo                 | 619-661-6835 | www.sanyodevice.com   |
-| Sumida                | 847-545-6700 | www.sumida.com        |
-| Taiyo Yuden           | 800-348-2496 | www.t-yuden.com       |
-| TDK                   | 847-803-6100 | www.component.tdk.com |
-| Toshiba               | 408-526-2459 | www.toshiba.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| Dale-Vishay | 402-564-3131 | www.vishay.com |
+| Fairchild | 888-522-5372 | www.fairchildsemi.com |
+| IRC | 361-992-7900 | www.irctt.com |
+| Kemet | 864-963-6300 | www.kemet.com |
+| Murata | 770-436-1300 | www.murata.com |
+| Nihon | 847-843-7500 | www.niec.co.jp |
+| Sanyo | 619-661-6835 | www.sanyodevice.com |
+| Sumida | 847-545-6700 | www.sumida.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| Toshiba | 408-526-2459 | www.toshiba.com |
 
 Note: Indicate that you are using the MAX8716 when contacting these component suppliers.
 
@@ -115,27 +115,27 @@ Before you begin, the following equipment is needed. Do not turn on the power un
 
 ## Table 1. Jumper JU4 Functions (Output Voltage OUT1 Control)
 
-| JU4               | ON1 PIN                                                       | OUT1                                                     |
-|-------------------|---------------------------------------------------------------|----------------------------------------------------------|
-| 1 and 2 (default) | Connected to VDD                                              | OUT1 is enabled, V OUT1 = 3.3V                           |
-| 2 and 3           | Connected to GND                                              | OUT1 is disabled                                         |
-| Not installed     | ON1 must be driven by an external signal connected to ON1 pad | OUT1 operation depends on the external ON1 signal levels |
+| JU4 | ON1 PIN | OUT1 |
+| - | - | - |
+| 1 and 2 (default) | Connected to VDD | OUT1 is enabled, V OUT1 = 3.3V |
+| 2 and 3 | Connected to GND | OUT1 is disabled |
+| Not installed | ON1 must be driven by an external signal connected to ON1 pad | OUT1 operation depends on the external ON1 signal levels |
 
 Table 2. Jumper JU3 Functions (Output Voltage OUT2 Control)
 
-| JU3               | ON2 PIN                                                       | OUT2                                                     |
-|-------------------|---------------------------------------------------------------|----------------------------------------------------------|
-| 1 and 2 (default) | Connected to VDD                                              | OUT2 is enabled, V OUT2 = 5.0V                           |
-| 2 and 3           | Connected to GND                                              | OUT2 is disabled                                         |
-| Not installed     | ON2 must be driven by an external signal connected to ON2 pad | OUT2 operation depends on the external ON2 signal levels |
+| JU3 | ON2 PIN | OUT2 |
+| - | - | - |
+| 1 and 2 (default) | Connected to VDD | OUT2 is enabled, V OUT2 = 5.0V |
+| 2 and 3 | Connected to GND | OUT2 is disabled |
+| Not installed | ON2 must be driven by an external signal connected to ON2 pad | OUT2 operation depends on the external ON2 signal levels |
 
 ## Table 3. Jumper JU1 Functions (Low-Noise-Mode Control for OUT1)
 
-| JU1               | SKIP1 PIN        | OPERATIONAL MODE                             |
-|-------------------|------------------|----------------------------------------------|
+| JU1 | SKIP1 PIN | OPERATIONAL MODE |
+| - | - | - |
 | 1 and 2 (default) | Connected to VDD | OUT1 is in forced-PWM mode (fixed frequency) |
-| 1 and 4           | Connected to REF | OUT1 is in low-noise mode                    |
-| 1 and 3           | Connected to GND | OUT1 is in pulse-skipping mode               |
+| 1 and 4 | Connected to REF | OUT1 is in low-noise mode |
+| 1 and 3 | Connected to GND | OUT1 is in pulse-skipping mode |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -143,11 +143,11 @@ Table 2. Jumper JU3 Functions (Output Voltage OUT2 Control)
 
 ## Table 4. Jumper JU2 Functions (Low-Noise-Mode Control for OUT2)
 
-| JU2               | SKIP2 PIN        | OPERATIONAL MODE                             |
-|-------------------|------------------|----------------------------------------------|
+| JU2 | SKIP2 PIN | OPERATIONAL MODE |
+| - | - | - |
 | 1 and 2 (default) | Connected to VDD | OUT2 is in forced-PWM mode (fixed frequency) |
-| 1 and 4           | Connected to REF | OUT2 is in low-noise mode                    |
-| 1 and 3           | Connected to GND | OUT2 is in pulse-skipping mode               |
+| 1 and 4 | Connected to REF | OUT2 is in low-noise mode |
+| 1 and 3 | Connected to GND | OUT2 is in pulse-skipping mode |
 
 <!-- image -->
 

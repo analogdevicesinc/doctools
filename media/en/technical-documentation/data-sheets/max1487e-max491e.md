@@ -35,16 +35,16 @@ UCSP is a trademark of Maxim Integrated Products, Inc.
 
 ## Ordering Information
 
-| PART        | TEMP RANGE     | PIN-PACKAGE   |
-|-------------|----------------|---------------|
-| MAX481E CPA | 0°C to +70°C   | 8 Plastic DIP |
-| MAX481ECSA  | 0°C to +70°C   | 8 SO          |
-| MAX481EEPA  | -40°C to +85°C | 8 Plastic DIP |
-| MAX481EESA  | -40°C to +85°C | 8 SO          |
-| MAX483E CPA | 0°C to +70°C   | 8 Plastic DIP |
-| MAX483ECSA  | 0°C to +70°C   | 8 SO          |
-| MAX483EEPA  | -40°C to +85°C | 8 Plastic DIP |
-| MAX483EESA  | -40°C to +85°C | 8 SO          |
+| PART | TEMP RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX481E CPA | 0°C to +70°C | 8 Plastic DIP |
+| MAX481ECSA | 0°C to +70°C | 8 SO |
+| MAX481EEPA | -40°C to +85°C | 8 Plastic DIP |
+| MAX481EESA | -40°C to +85°C | 8 SO |
+| MAX483E CPA | 0°C to +70°C | 8 Plastic DIP |
+| MAX483ECSA | 0°C to +70°C | 8 SO |
+| MAX483EEPA | -40°C to +85°C | 8 Plastic DIP |
+| MAX483EESA | -40°C to +85°C | 8 SO |
 
 Ordering Information continued at end of data sheet.
 
@@ -56,15 +56,15 @@ Selector Guide appears at end of data sheet .
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| Supply Voltage (V CC ) .............................................................12V   | 14-Pin Plastic DIP (derate 10.00mW/°C above +70°C)..800mW               |
-|-------------------------------------------------------------------------------------------|-------------------------------------------------------------------------|
-| Control Input Voltage ( - R - E - , DE)...................-0.5V to (V CC + 0.5V)          | 8-Pin SO (derate 5.88mW/°C above +70°C).................471mW           |
-| Driver Input Voltage (DI).............................-0.5V to (V CC + 0.5V)              | 14-Pin SO (derate 8.33mW/°C above +70°C)...............667mW            |
-| Driver Output Voltage (Y, Z; A, B) ..........................-8V to +12.5V                | Operating Temperature Ranges                                            |
-| Receiver Input Voltage (A, B).................................-8V to +12.5V               | MAX4_ _C_ _/MAX1487EC_ A.............................0°C to +70°C       |
-| Receiver Output Voltage (RO)....................-0.5V to (V CC + 0.5V)                    | MAX4_ _E_ _/MAX1487EE_ A...........................-40°C to +85°C       |
-| Continuous Power Dissipation (T A = +70°C)                                                | Storage Temperature Range.............................-65°C to +160°C   |
-| 8-Pin Plastic DIP (derate 9.09mW/°C above +70°C) ....727mW                                | Lead Temperature (soldering, 10sec) .............................+300°C |
+| Supply Voltage (V CC ) .............................................................12V | 14-Pin Plastic DIP (derate 10.00mW/°C above +70°C)..800mW |
+| - | - |
+| Control Input Voltage ( - R - E - , DE)...................-0.5V to (V CC + 0.5V) | 8-Pin SO (derate 5.88mW/°C above +70°C).................471mW |
+| Driver Input Voltage (DI).............................-0.5V to (V CC + 0.5V) | 14-Pin SO (derate 8.33mW/°C above +70°C)...............667mW |
+| Driver Output Voltage (Y, Z; A, B) ..........................-8V to +12.5V | Operating Temperature Ranges |
+| Receiver Input Voltage (A, B).................................-8V to +12.5V | MAX4_ _C_ _/MAX1487EC_ A.............................0°C to +70°C |
+| Receiver Output Voltage (RO)....................-0.5V to (V CC + 0.5V) | MAX4_ _E_ _/MAX1487EE_ A...........................-40°C to +85°C |
+| Continuous Power Dissipation (T A = +70°C) | Storage Temperature Range.............................-65°C to +160°C |
+| 8-Pin Plastic DIP (derate 9.09mW/°C above +70°C) ....727mW | Lead Temperature (soldering, 10sec) .............................+300°C |
 
 Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanent damage to the device. These are stress ratings only, and functional operation of the device at these or any other conditions beyond those indicated in the operational sections of the specifications is not implied. Exposure to absolute maximum rating conditions for extended periods may affect device reliability.
 
@@ -72,28 +72,28 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = 5V ±5%, TA = TMIN to TMAX, unless otherwise noted.) (Notes 1, 2)
 
-| PARAMETER                                                                                 | SYMBOL   | CONDITIONS                                            | CONDITIONS                                            |   MIN | TYP   | MAX   | UNITS   |
-|-------------------------------------------------------------------------------------------|----------|-------------------------------------------------------|-------------------------------------------------------|-------|-------|-------|---------|
-| Differential Driver Output (no load)                                                      | V OD1    |                                                       |                                                       |       |       | 5     | V       |
-| Differential Driver Output (with load)                                                    | V OD2    | R = 50 Ω (RS-422)                                     | R = 50 Ω (RS-422)                                     |     2 |       |       | V       |
-| Differential Driver Output (with load)                                                    | V OD2    | R = 27 Ω (RS-485), Figure 8                           | R = 27 Ω (RS-485), Figure 8                           |   1.5 |       | 5     | V       |
-| Change in Magnitude of Driver Differential Output Voltage for Complementary Output States | ∆ V OD   | R = 27 Ω or 50 Ω , Figure 8                           | R = 27 Ω or 50 Ω , Figure 8                           |       |       | 0.2   | V       |
-| Driver Common-Mode Output Voltage                                                         | V OC     | R = 27 Ω or 50 Ω , Figure 8                           | R = 27 Ω or 50 Ω , Figure 8                           |       |       | 3     | V       |
-| Change in Magnitude of Driver Common-Mode Output Voltage for Complementary Output States  | ∆ V OD   | R = 27 Ω or 50 Ω , Figure 8                           | R = 27 Ω or 50 Ω , Figure 8                           |       |       | 0.2   | V       |
-| Input High Voltage                                                                        | V IH     | DE, DI, - R - E -                                     | DE, DI, - R - E -                                     |   2.0 |       |       | V       |
-| Input Low Voltage                                                                         | V IL     | DE, DI, - R - E -                                     | DE, DI, - R - E -                                     |       |       | 0.8   | V       |
-| Input Current                                                                             | I IN1    | DE, DI, - R - E -                                     | DE, DI, - R - E -                                     |       |       | ±2    | µA      |
-| Input Current (A, B)                                                                      | I IN2    | DE = 0V; V CC = 0V or 5.25V, all devices except       | V IN = 12V                                            |       |       | 1.0   | mA      |
-| Input Current (A, B)                                                                      | I IN2    | DE = 0V; V CC = 0V or 5.25V, all devices except       | V IN = -7V                                            |       |       | -0.8  | mA      |
-| Input Current (A, B)                                                                      | I IN2    | MAX487E/MAX1487E, DE = 0V, V CC = 0V or 5.25V         | V IN = 12V                                            |       |       | 0.25  | mA      |
-| Input Current (A, B)                                                                      | I IN2    | MAX487E/MAX1487E, DE = 0V, V CC = 0V or 5.25V         | V IN = -7V                                            |       |       | -0.2  |         |
-| Receiver Differential Threshold Voltage                                                   | V TH     | -7V ≤ V CM ≤ 12V                                      | -7V ≤ V CM ≤ 12V                                      |  -0.2 |       | 0.2   | V       |
-| Receiver Input Hysteresis                                                                 | ∆ V TH   | V CM = 0V                                             | V CM = 0V                                             |    70 |       |       | mV      |
-| Receiver Output High Voltage                                                              | V OH     | I O = -4mA, V ID = 200mV                              | I O = -4mA, V ID = 200mV                              |   3.5 |       |       | V       |
-| Receiver Output Low Voltage                                                               | V OL     | I O = 4mA, V ID = -200mV                              | I O = 4mA, V ID = -200mV                              |       |       | 0.4   | V       |
-| Three-State (high impedance) Output Current at Receiver                                   | I OZR    | 0.4V ≤ V O ≤ 2.4V                                     | 0.4V ≤ V O ≤ 2.4V                                     |       |       | ±1    | µA      |
-| Receiver Input Resistance                                                                 | R IN     | -7V ≤ V CM ≤ 12V, all devices except MAX487E/MAX1487E | -7V ≤ V CM ≤ 12V, all devices except MAX487E/MAX1487E |    12 |       |       | k Ω     |
-| Receiver Input Resistance                                                                 | R IN     | -7V ≤ V CM ≤ 12V, MAX487E/MAX1487E                    | -7V ≤ V CM ≤ 12V, MAX487E/MAX1487E                    |    48 |       |       | k Ω     |
+| PARAMETER | SYMBOL | CONDITIONS | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| Differential Driver Output (no load) | V OD1 |  |  |  |  | 5 | V |
+| Differential Driver Output (with load) | V OD2 | R = 50 Ω (RS-422) | R = 50 Ω (RS-422) | 2 |  |  | V |
+| Differential Driver Output (with load) | V OD2 | R = 27 Ω (RS-485), Figure 8 | R = 27 Ω (RS-485), Figure 8 | 1.5 |  | 5 | V |
+| Change in Magnitude of Driver Differential Output Voltage for Complementary Output States | ∆ V OD | R = 27 Ω or 50 Ω , Figure 8 | R = 27 Ω or 50 Ω , Figure 8 |  |  | 0.2 | V |
+| Driver Common-Mode Output Voltage | V OC | R = 27 Ω or 50 Ω , Figure 8 | R = 27 Ω or 50 Ω , Figure 8 |  |  | 3 | V |
+| Change in Magnitude of Driver Common-Mode Output Voltage for Complementary Output States | ∆ V OD | R = 27 Ω or 50 Ω , Figure 8 | R = 27 Ω or 50 Ω , Figure 8 |  |  | 0.2 | V |
+| Input High Voltage | V IH | DE, DI, - R - E - | DE, DI, - R - E - | 2.0 |  |  | V |
+| Input Low Voltage | V IL | DE, DI, - R - E - | DE, DI, - R - E - |  |  | 0.8 | V |
+| Input Current | I IN1 | DE, DI, - R - E - | DE, DI, - R - E - |  |  | ±2 | µA |
+| Input Current (A, B) | I IN2 | DE = 0V; V CC = 0V or 5.25V, all devices except | V IN = 12V |  |  | 1.0 | mA |
+| Input Current (A, B) | I IN2 | DE = 0V; V CC = 0V or 5.25V, all devices except | V IN = -7V |  |  | -0.8 | mA |
+| Input Current (A, B) | I IN2 | MAX487E/MAX1487E, DE = 0V, V CC = 0V or 5.25V | V IN = 12V |  |  | 0.25 | mA |
+| Input Current (A, B) | I IN2 | MAX487E/MAX1487E, DE = 0V, V CC = 0V or 5.25V | V IN = -7V |  |  | -0.2 |  |
+| Receiver Differential Threshold Voltage | V TH | -7V ≤ V CM ≤ 12V | -7V ≤ V CM ≤ 12V | -0.2 |  | 0.2 | V |
+| Receiver Input Hysteresis | ∆ V TH | V CM = 0V | V CM = 0V | 70 |  |  | mV |
+| Receiver Output High Voltage | V OH | I O = -4mA, V ID = 200mV | I O = -4mA, V ID = 200mV | 3.5 |  |  | V |
+| Receiver Output Low Voltage | V OL | I O = 4mA, V ID = -200mV | I O = 4mA, V ID = -200mV |  |  | 0.4 | V |
+| Three-State (high impedance) Output Current at Receiver | I OZR | 0.4V ≤ V O ≤ 2.4V | 0.4V ≤ V O ≤ 2.4V |  |  | ±1 | µA |
+| Receiver Input Resistance | R IN | -7V ≤ V CM ≤ 12V, all devices except MAX487E/MAX1487E | -7V ≤ V CM ≤ 12V, all devices except MAX487E/MAX1487E | 12 |  |  | k Ω |
+| Receiver Input Resistance | R IN | -7V ≤ V CM ≤ 12V, MAX487E/MAX1487E | -7V ≤ V CM ≤ 12V, MAX487E/MAX1487E | 48 |  |  | k Ω |
 
 ## MAX481E/MAX483E/MAX485E/ MAX487E-MAX491E/MAX1487E
 
@@ -103,47 +103,47 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = 5V ±5%, TA = TMIN to TMAX, unless otherwise noted.) (Notes 1, 2)
 
-| PARAMETER                                | SYMBOL   | CONDITIONS                                      |                                                 |                                                 | MIN   | TYP   | MAX   | UNITS   |
-|------------------------------------------|----------|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------|-------|-------|-------|---------|
-| No-Load Supply Current (Note 3)          | I CC     | MAX488E/MAX489E, DE, DI, - R - E - = 0V or V CC | MAX488E/MAX489E, DE, DI, - R - E - = 0V or V CC | MAX488E/MAX489E, DE, DI, - R - E - = 0V or V CC |       | 120   | 250   | µA      |
-| No-Load Supply Current (Note 3)          | I CC     | MAX490E/MAX491E, DE, DI, - R - E - = 0V or V CC | MAX490E/MAX491E, DE, DI, - R - E - = 0V or V CC | MAX490E/MAX491E, DE, DI, - R - E - = 0V or V CC |       | 300   | 500   | µA      |
-| No-Load Supply Current (Note 3)          | I CC     | MAX481E/MAX485E, - R - E - = 0V or V CC         | DE = V CC                                       | DE = V CC                                       |       | 500   | 900   | µA      |
-| No-Load Supply Current (Note 3)          | I CC     | MAX481E/MAX485E, - R - E - = 0V or V CC         | DE = 0V                                         | DE = 0V                                         |       | 300   | 500   | µA      |
-| No-Load Supply Current (Note 3)          | I CC     | MAX1487E, - R - E - = 0V or V CC                | DE = V CC                                       | DE = V CC                                       |       | 300   | 500   | µA      |
-| No-Load Supply Current (Note 3)          | I CC     | MAX1487E, - R - E - = 0V or V CC                | DE = 0V                                         | DE = 0V                                         |       | 230   | 400   | µA      |
-| No-Load Supply Current (Note 3)          | I CC     | MAX483E/MAX487E, - R - E - = 0V or V CC         | DE = V CC                                       | MAX483E                                         |       | 350   | 650   | µA      |
-| No-Load Supply Current (Note 3)          | I CC     | MAX483E/MAX487E, - R - E - = 0V or V CC         | DE = V CC                                       | MAX487E                                         |       | 250   | 400   | µA      |
-| No-Load Supply Current (Note 3)          | I CC     | MAX483E/MAX487E, - R - E - = 0V or V CC         | DE = 0V                                         | DE = 0V                                         |       | 120   | 250   | µA      |
-| Supply Current in Shutdown               | I SHDN   | MAX481E/483E/487E, DE = 0V, - R - E - = V CC    | MAX481E/483E/487E, DE = 0V, - R - E - = V CC    | MAX481E/483E/487E, DE = 0V, - R - E - = V CC    |       | 0.5   | 10    | µA      |
-| Driver Short-Circuit Current, V O = High | I OSD1   | -7V ≤ V O ≤ 12V (Note 4)                        | -7V ≤ V O ≤ 12V (Note 4)                        | -7V ≤ V O ≤ 12V (Note 4)                        | 35    |       | 250   | mA      |
-| Driver Short-Circuit Current, V O = Low  | I OSD2   | -7V ≤ V O ≤ 12V (Note 4)                        | -7V ≤ V O ≤ 12V (Note 4)                        | -7V ≤ V O ≤ 12V (Note 4)                        | 35    |       | 250   | mA      |
-| Receiver Short-Circuit Current           | I OSR    | 0V ≤ V O ≤ V CC                                 | 0V ≤ V O ≤ V CC                                 | 0V ≤ V O ≤ V CC                                 | 7     |       | 95    | mA      |
-| ESD Protection                           |          | A,B,YandZpins,testedusingHumanBodyModel         | A,B,YandZpins,testedusingHumanBodyModel         | A,B,YandZpins,testedusingHumanBodyModel         | ±15   | ±15   | ±15   | kV      |
+| PARAMETER | SYMBOL | CONDITIONS |  |  | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - | - |
+| No-Load Supply Current (Note 3) | I CC | MAX488E/MAX489E, DE, DI, - R - E - = 0V or V CC | MAX488E/MAX489E, DE, DI, - R - E - = 0V or V CC | MAX488E/MAX489E, DE, DI, - R - E - = 0V or V CC |  | 120 | 250 | µA |
+| No-Load Supply Current (Note 3) | I CC | MAX490E/MAX491E, DE, DI, - R - E - = 0V or V CC | MAX490E/MAX491E, DE, DI, - R - E - = 0V or V CC | MAX490E/MAX491E, DE, DI, - R - E - = 0V or V CC |  | 300 | 500 | µA |
+| No-Load Supply Current (Note 3) | I CC | MAX481E/MAX485E, - R - E - = 0V or V CC | DE = V CC | DE = V CC |  | 500 | 900 | µA |
+| No-Load Supply Current (Note 3) | I CC | MAX481E/MAX485E, - R - E - = 0V or V CC | DE = 0V | DE = 0V |  | 300 | 500 | µA |
+| No-Load Supply Current (Note 3) | I CC | MAX1487E, - R - E - = 0V or V CC | DE = V CC | DE = V CC |  | 300 | 500 | µA |
+| No-Load Supply Current (Note 3) | I CC | MAX1487E, - R - E - = 0V or V CC | DE = 0V | DE = 0V |  | 230 | 400 | µA |
+| No-Load Supply Current (Note 3) | I CC | MAX483E/MAX487E, - R - E - = 0V or V CC | DE = V CC | MAX483E |  | 350 | 650 | µA |
+| No-Load Supply Current (Note 3) | I CC | MAX483E/MAX487E, - R - E - = 0V or V CC | DE = V CC | MAX487E |  | 250 | 400 | µA |
+| No-Load Supply Current (Note 3) | I CC | MAX483E/MAX487E, - R - E - = 0V or V CC | DE = 0V | DE = 0V |  | 120 | 250 | µA |
+| Supply Current in Shutdown | I SHDN | MAX481E/483E/487E, DE = 0V, - R - E - = V CC | MAX481E/483E/487E, DE = 0V, - R - E - = V CC | MAX481E/483E/487E, DE = 0V, - R - E - = V CC |  | 0.5 | 10 | µA |
+| Driver Short-Circuit Current, V O = High | I OSD1 | -7V ≤ V O ≤ 12V (Note 4) | -7V ≤ V O ≤ 12V (Note 4) | -7V ≤ V O ≤ 12V (Note 4) | 35 |  | 250 | mA |
+| Driver Short-Circuit Current, V O = Low | I OSD2 | -7V ≤ V O ≤ 12V (Note 4) | -7V ≤ V O ≤ 12V (Note 4) | -7V ≤ V O ≤ 12V (Note 4) | 35 |  | 250 | mA |
+| Receiver Short-Circuit Current | I OSR | 0V ≤ V O ≤ V CC | 0V ≤ V O ≤ V CC | 0V ≤ V O ≤ V CC | 7 |  | 95 | mA |
+| ESD Protection |  | A,B,YandZpins,testedusingHumanBodyModel | A,B,YandZpins,testedusingHumanBodyModel | A,B,YandZpins,testedusingHumanBodyModel | ±15 | ±15 | ±15 | kV |
 
 ## SWITCHING CHARACTERISTICS-MAX481E/MAX485E, MAX490E/MAX491E, MAX1487E
 
 (VCC = 5V ±5%, TA = TMIN to TMAX, unless otherwise noted.) (Notes 1, 2)
 
-| PARAMETER                                              | SYMBOL        | CONDITIONS                                           | CONDITIONS                                           |   MIN |   TYP |   MAX | UNITS   |
-|--------------------------------------------------------|---------------|------------------------------------------------------|------------------------------------------------------|-------|-------|-------|---------|
-| Driver Input to Output                                 | t PLH         | Figures 10 and 12, R DIFF = 54 Ω ,                   | Figures 10 and 12, R DIFF = 54 Ω ,                   |    10 |    40 |    60 | ns      |
-| Driver Input to Output                                 | t PHL         | CL1 = CL2 = 100pF                                    | CL1 = CL2 = 100pF                                    |    10 |    40 |    60 | ns      |
-| Driver Output Skew to Output                           | t SKEW        | Figures 10 and 12,R DIFF =54 Ω , CL1 =CL2 =100pF     | Figures 10 and 12,R DIFF =54 Ω , CL1 =CL2 =100pF     |       |     5 |    10 | ns      |
-| Driver Rise or Fall Time                               | t R , t F     | Figures 10 and 12, R DIFF = 54 Ω , CL1 = CL2 = 100pF | MAX481E,MAX485E,MAX1487E                             |     3 |    20 |    40 | ns      |
-| Driver Rise or Fall Time                               | t R , t F     | Figures 10 and 12, R DIFF = 54 Ω , CL1 = CL2 = 100pF | MAX490EC/E, MAX491EC/E                               |     5 |    20 |    25 | ns      |
-| Driver Enable to Output High                           | t ZH          | Figures 11 and 13, CL = 100pF, S2 closed             | Figures 11 and 13, CL = 100pF, S2 closed             |       |    45 |    70 | ns      |
-| Driver Enable to Output Low                            | t ZL          | Figures 11 and 13, CL = 100pF, S1 closed             | Figures 11 and 13, CL = 100pF, S1 closed             |       |    45 |    70 | ns      |
-| Driver Disable Time from Low                           | t LZ          | Figures 11 and 13, CL = 15pF, S1 closed              | Figures 11 and 13, CL = 15pF, S1 closed              |       |    45 |    70 | ns      |
-| Driver Disable Time from High                          | t HZ          | Figures 11 and 13, CL = 15pF, S2 closed              | Figures 11 and 13, CL = 15pF, S2 closed              |       |    45 |    70 | ns      |
-| Receiver Input to Output                               | t PLH , t PHL | Figures 10 and 14, R DIFF = 54 Ω , CL1 = CL2 = 100pF | MAX481E,MAX485E,MAX1487E                             |    20 |    60 |   200 | ns      |
-| Receiver Input to Output                               | t PLH , t PHL | Figures 10 and 14, R DIFF = 54 Ω , CL1 = CL2 = 100pF | MAX490EC/E, MAX491EC/E                               |    20 |    60 |   150 | ns      |
-| &#124; t PLH - t PHL &#124; Differential Receiver Skew | t SKD         | Figures 10 and 14, R DIFF = 54 Ω , CL1 = CL2 = 100pF | Figures 10 and 14, R DIFF = 54 Ω , CL1 = CL2 = 100pF |       |     5 |       | ns      |
-| Receiver Enable to Output Low                          | t ZL          | Figures 9 and 15, CRL = 15pF, S1 closed              | Figures 9 and 15, CRL = 15pF, S1 closed              |       |    20 |    50 | ns      |
-| Receiver Enable to Output High                         | t ZH          | Figures 9 and 15, CRL = 15pF, S2 closed              | Figures 9 and 15, CRL = 15pF, S2 closed              |       |    20 |    50 | ns      |
-| Receiver Disable Time from Low                         | t LZ          | Figures 9 and 15, CRL = 15pF, S1 closed              | Figures 9 and 15, CRL = 15pF, S1 closed              |       |    20 |    50 | ns      |
-| Receiver Disable Time from High                        | t HZ          | Figures 9 and 15, CRL = 15pF, S2 closed              | Figures 9 and 15, CRL = 15pF, S2 closed              |       |    20 |    50 | ns      |
-| Maximum Data                                           | f MAX         | Rate                                                 | Rate                                                 |   2.5 |       |       | Mbps    |
-| Time to Shutdown                                       | t SHDN        | MAX481E (Note 5)                                     | MAX481E (Note 5)                                     |    50 |   200 |   600 | ns      |
+| PARAMETER | SYMBOL | CONDITIONS | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| Driver Input to Output | t PLH | Figures 10 and 12, R DIFF = 54 Ω , | Figures 10 and 12, R DIFF = 54 Ω , | 10 | 40 | 60 | ns |
+| Driver Input to Output | t PHL | CL1 = CL2 = 100pF | CL1 = CL2 = 100pF | 10 | 40 | 60 | ns |
+| Driver Output Skew to Output | t SKEW | Figures 10 and 12,R DIFF =54 Ω , CL1 =CL2 =100pF | Figures 10 and 12,R DIFF =54 Ω , CL1 =CL2 =100pF |  | 5 | 10 | ns |
+| Driver Rise or Fall Time | t R , t F | Figures 10 and 12, R DIFF = 54 Ω , CL1 = CL2 = 100pF | MAX481E,MAX485E,MAX1487E | 3 | 20 | 40 | ns |
+| Driver Rise or Fall Time | t R , t F | Figures 10 and 12, R DIFF = 54 Ω , CL1 = CL2 = 100pF | MAX490EC/E, MAX491EC/E | 5 | 20 | 25 | ns |
+| Driver Enable to Output High | t ZH | Figures 11 and 13, CL = 100pF, S2 closed | Figures 11 and 13, CL = 100pF, S2 closed |  | 45 | 70 | ns |
+| Driver Enable to Output Low | t ZL | Figures 11 and 13, CL = 100pF, S1 closed | Figures 11 and 13, CL = 100pF, S1 closed |  | 45 | 70 | ns |
+| Driver Disable Time from Low | t LZ | Figures 11 and 13, CL = 15pF, S1 closed | Figures 11 and 13, CL = 15pF, S1 closed |  | 45 | 70 | ns |
+| Driver Disable Time from High | t HZ | Figures 11 and 13, CL = 15pF, S2 closed | Figures 11 and 13, CL = 15pF, S2 closed |  | 45 | 70 | ns |
+| Receiver Input to Output | t PLH , t PHL | Figures 10 and 14, R DIFF = 54 Ω , CL1 = CL2 = 100pF | MAX481E,MAX485E,MAX1487E | 20 | 60 | 200 | ns |
+| Receiver Input to Output | t PLH , t PHL | Figures 10 and 14, R DIFF = 54 Ω , CL1 = CL2 = 100pF | MAX490EC/E, MAX491EC/E | 20 | 60 | 150 | ns |
+| &#124; t PLH - t PHL &#124; Differential Receiver Skew | t SKD | Figures 10 and 14, R DIFF = 54 Ω , CL1 = CL2 = 100pF | Figures 10 and 14, R DIFF = 54 Ω , CL1 = CL2 = 100pF |  | 5 |  | ns |
+| Receiver Enable to Output Low | t ZL | Figures 9 and 15, CRL = 15pF, S1 closed | Figures 9 and 15, CRL = 15pF, S1 closed |  | 20 | 50 | ns |
+| Receiver Enable to Output High | t ZH | Figures 9 and 15, CRL = 15pF, S2 closed | Figures 9 and 15, CRL = 15pF, S2 closed |  | 20 | 50 | ns |
+| Receiver Disable Time from Low | t LZ | Figures 9 and 15, CRL = 15pF, S1 closed | Figures 9 and 15, CRL = 15pF, S1 closed |  | 20 | 50 | ns |
+| Receiver Disable Time from High | t HZ | Figures 9 and 15, CRL = 15pF, S2 closed | Figures 9 and 15, CRL = 15pF, S2 closed |  | 20 | 50 | ns |
+| Maximum Data | f MAX | Rate | Rate | 2.5 |  |  | Mbps |
+| Time to Shutdown | t SHDN | MAX481E (Note 5) | MAX481E (Note 5) | 50 | 200 | 600 | ns |
 
 ## MAX481E/MAX483E/MAX485E/
 
@@ -155,40 +155,40 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = 5V ±5%, TA = TMIN to TMAX, unless otherwise noted.) (Notes 1, 2)
 
-| PARAMETER                                              | SYMBOL     | CONDITIONS                                         | MIN   |   TYP |   MAX | UNITS   |
-|--------------------------------------------------------|------------|----------------------------------------------------|-------|-------|-------|---------|
-| Driver Enable from Shutdown to Output High (MAX481E)   | t ZH(SHDN) | Figures 11 and 13, CL = 100pF, S2 closed           |       |    45 |   100 | ns      |
-| Driver Enable from Shutdown to Output Low (MAX481E)    | t ZL(SHDN) | Figures 11 and 13, CL = 100pF, S1 closed           |       |    45 |   100 | ns      |
-| Receiver Enable from Shutdown to Output High (MAX481E) | t ZH(SHDN) | Figures 9 and 15, CL = 15pF, S2 closed, A - B = 2V |       |   225 |  1000 | ns      |
-| Receiver Enable from Shutdown to Output Low (MAX481E)  | t ZL(SHDN) | Figures 9 and 15, CL = 15pF, S1 closed, B - A = 2V |       |   225 |  1000 | ns      |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Driver Enable from Shutdown to Output High (MAX481E) | t ZH(SHDN) | Figures 11 and 13, CL = 100pF, S2 closed |  | 45 | 100 | ns |
+| Driver Enable from Shutdown to Output Low (MAX481E) | t ZL(SHDN) | Figures 11 and 13, CL = 100pF, S1 closed |  | 45 | 100 | ns |
+| Receiver Enable from Shutdown to Output High (MAX481E) | t ZH(SHDN) | Figures 9 and 15, CL = 15pF, S2 closed, A - B = 2V |  | 225 | 1000 | ns |
+| Receiver Enable from Shutdown to Output Low (MAX481E) | t ZL(SHDN) | Figures 9 and 15, CL = 15pF, S1 closed, B - A = 2V |  | 225 | 1000 | ns |
 
 ## SWITCHING CHARACTERISTICS-MAX483E, MAX487E/MAX488E/MAX489E
 
 (VCC = 5V ±5%, TA = TMIN to TMAX, unless otherwise noted.) (Notes 1, 2)
 
-| PARAMETER                                    | SYMBOL     | CONDITIONS                                                |   MIN |   TYP |   MAX | UNITS   |
-|----------------------------------------------|------------|-----------------------------------------------------------|-------|-------|-------|---------|
-| Driver Input to Output                       | t PLH      | Figures 10 and 12, R DIFF = 54 Ω ,                        |   250 |   800 |  2000 | ns      |
-|                                              | t PHL      | CL1 = CL2 = 100pF                                         |   250 |   800 |  2000 | ns      |
-| Driver Output Skew to Output                 | t SKEW     | Figures 10 and 12, R DIFF = 54 Ω , CL1 = CL2 = 100pF      |       |    20 |   800 | ns      |
-| Driver Rise or Fall Time                     | t R , t F  | Figures 10 and 12, R DIFF = 54 Ω , CL1 = CL2 = 100pF      |   250 |       |  2000 | ns      |
-| Driver Enable to Output High                 | t ZH       | Figures 11 and 13, CL = 100pF, S2 closed                  |   250 |       |  2000 | ns      |
-| Driver Enable to Output Low                  | t ZL       | Figures 11 and 13, CL = 100pF, S1 closed                  |   250 |       |  2000 | ns      |
-| Driver Disable Time from Low                 | t LZ       | Figures 11 and 13, CL = 15pF, S1 closed                   |   300 |       |  3000 | ns      |
-| Driver Disable Time from High                | t HZ       | Figures 11 and 13, CL = 15pF, S2 closed                   |   300 |       |  3000 | ns      |
-| Receiver Input to Output                     | t PLH      | Figures 10 and 14, R DIFF = 54 Ω ,                        |   250 |       |  2000 | ns      |
-| Receiver Input to Output                     | t PHL      | CL1 = CL2 = 100pF                                         |   250 |       |  2000 | ns      |
-| I t PLH - t PHL I Differential Receiver Skew | t SKD      | Figures 10 and 14, R DIFF = 54 Ω , CL1 = CL2 = 100pF      |       |   100 |       | ns      |
-| Receiver Enable to Output Low                | t ZL       | Figures 9 and 15, CRL = 15pF, S1 closed                   |       |    25 |    50 | ns      |
-| Receiver Enable to Output High               | t ZH       | Figures 9 and 15, CRL = 15pF, S2 closed                   |       |    25 |    50 | ns      |
-| Receiver Disable Time from Low               | t LZ       | Figures 9 and 15, CRL = 15pF, S1 closed                   |       |    25 |    50 | ns      |
-| Receiver Disable Time from High              | t HZ       | Figures 9 and 15, CRL = 15pF, S2 closed                   |       |    25 |    50 | ns      |
-| Maximum Data Rate                            | f MAX      | t PLH , t PHL < 50% of data period                        |   250 |       |       | kbps    |
-| Time to Shutdown                             | t SHDN     | MAX483E/MAX487E (Note 5)                                  |    50 |   200 |   600 | ns      |
-| Driver Enable from Shutdown to Output High   | t ZH(SHDN) | MAX483E/MAX487E, Figures 11 and 13, CL = 100pF, S2 closed |       |       |  2000 | ns      |
-| Driver Enable from Shutdown to Output Low    | t ZL(SHDN) | MAX483E/MAX487E, Figures 11 and 13, CL = 100pF, S1 closed |       |       |  2000 | ns      |
-| Receiver Enable from Shutdown to Output High | t ZH(SHDN) | MAX483E/MAX487E, Figures 9 and 15, CL = 15pF, S2 closed   |       |       |  2500 | ns      |
-| Receiver Enable from Shutdown to Output Low  | t ZL(SHDN) | MAX483E/MAX487E, Figures 9 and 15, CL = 15pF, S1 closed   |       |       |  2500 | ns      |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Driver Input to Output | t PLH | Figures 10 and 12, R DIFF = 54 Ω , | 250 | 800 | 2000 | ns |
+|  | t PHL | CL1 = CL2 = 100pF | 250 | 800 | 2000 | ns |
+| Driver Output Skew to Output | t SKEW | Figures 10 and 12, R DIFF = 54 Ω , CL1 = CL2 = 100pF |  | 20 | 800 | ns |
+| Driver Rise or Fall Time | t R , t F | Figures 10 and 12, R DIFF = 54 Ω , CL1 = CL2 = 100pF | 250 |  | 2000 | ns |
+| Driver Enable to Output High | t ZH | Figures 11 and 13, CL = 100pF, S2 closed | 250 |  | 2000 | ns |
+| Driver Enable to Output Low | t ZL | Figures 11 and 13, CL = 100pF, S1 closed | 250 |  | 2000 | ns |
+| Driver Disable Time from Low | t LZ | Figures 11 and 13, CL = 15pF, S1 closed | 300 |  | 3000 | ns |
+| Driver Disable Time from High | t HZ | Figures 11 and 13, CL = 15pF, S2 closed | 300 |  | 3000 | ns |
+| Receiver Input to Output | t PLH | Figures 10 and 14, R DIFF = 54 Ω , | 250 |  | 2000 | ns |
+| Receiver Input to Output | t PHL | CL1 = CL2 = 100pF | 250 |  | 2000 | ns |
+| I t PLH - t PHL I Differential Receiver Skew | t SKD | Figures 10 and 14, R DIFF = 54 Ω , CL1 = CL2 = 100pF |  | 100 |  | ns |
+| Receiver Enable to Output Low | t ZL | Figures 9 and 15, CRL = 15pF, S1 closed |  | 25 | 50 | ns |
+| Receiver Enable to Output High | t ZH | Figures 9 and 15, CRL = 15pF, S2 closed |  | 25 | 50 | ns |
+| Receiver Disable Time from Low | t LZ | Figures 9 and 15, CRL = 15pF, S1 closed |  | 25 | 50 | ns |
+| Receiver Disable Time from High | t HZ | Figures 9 and 15, CRL = 15pF, S2 closed |  | 25 | 50 | ns |
+| Maximum Data Rate | f MAX | t PLH , t PHL < 50% of data period | 250 |  |  | kbps |
+| Time to Shutdown | t SHDN | MAX483E/MAX487E (Note 5) | 50 | 200 | 600 | ns |
+| Driver Enable from Shutdown to Output High | t ZH(SHDN) | MAX483E/MAX487E, Figures 11 and 13, CL = 100pF, S2 closed |  |  | 2000 | ns |
+| Driver Enable from Shutdown to Output Low | t ZL(SHDN) | MAX483E/MAX487E, Figures 11 and 13, CL = 100pF, S1 closed |  |  | 2000 | ns |
+| Receiver Enable from Shutdown to Output High | t ZH(SHDN) | MAX483E/MAX487E, Figures 9 and 15, CL = 15pF, S2 closed |  |  | 2500 | ns |
+| Receiver Enable from Shutdown to Output Low | t ZL(SHDN) | MAX483E/MAX487E, Figures 9 and 15, CL = 15pF, S1 closed |  |  | 2500 | ns |
 
 ## MAX481E/MAX483E/MAX485E/ MAX487E-MAX491E/MAX1487E
 
@@ -260,22 +260,22 @@ MAX481E/MAX485E/MAX490E/MAX491E SUPPLY CURRENT vs. TEMPERATURE
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Pin Description
 
-| PIN                                      | PIN             | PIN             |           |                                                                                                                                                                                                                                                                                          |
-|------------------------------------------|-----------------|-----------------|-----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MAX481E/MAX483E MAX485E/MAX487E MAX1487E | MAX488E MAX490E | MAX489E MAX491E | NAME      | FUNCTION                                                                                                                                                                                                                                                                                 |
-| 1                                        | 2               | 2               | RO        | Receiver Output: If A > B by 200mV, RO will be high; If A < B by 200mV, RO will be low.                                                                                                                                                                                                  |
-| 2                                        | -               | 3               | - R - E - | Receiver Output Enable. RO is enabled when - R - E - is low; RO is high impedance when - R - E - is high.                                                                                                                                                                                |
-| 3                                        | -               | 4               | DE        | Driver Output Enable. The driver outputs, Y and Z, are enabled by bringing DE high. They are high imped- ance when DE is low. If the driver outputs are enabled, the parts function as line drivers. While they are high impedance, they function as line receivers if - R - E - is low. |
-| 4                                        | 3               | 5               | DI        | Driver Input. A low on DI forces output Y low and out- put Z high. Similarly, a high on DI forces output Y high and output Z low.                                                                                                                                                        |
-| 5                                        | 4               | 6, 7            | GND       | Ground                                                                                                                                                                                                                                                                                   |
-| -                                        | 5               | 9               | Y         | Noninverting Driver Output                                                                                                                                                                                                                                                               |
-| -                                        | 6               | 10              | Z         | Inverting Driver Output                                                                                                                                                                                                                                                                  |
-| 6                                        | -               | -               | A         | Noninverting Receiver Input and Noninverting Driver Output                                                                                                                                                                                                                               |
-| -                                        | 8               | 12              | A         | Noninverting Receiver Input                                                                                                                                                                                                                                                              |
-| 7                                        | -               | -               | B         | Inverting Receiver Input and Inverting Driver Output                                                                                                                                                                                                                                     |
-| -                                        | 7               | 11              | B         | Inverting Receiver Input                                                                                                                                                                                                                                                                 |
-| 8                                        | 1               | 14              | V CC      | Positive Supply: 4.75V ≤ V CC ≤ 5.25V                                                                                                                                                                                                                                                    |
-| -                                        | -               | 1, 8, 13        | N.C.      | No Connect-not internally connected                                                                                                                                                                                                                                                      |
+| PIN | PIN | PIN |  |  |
+| - | - | - | - | - |
+| MAX481E/MAX483E MAX485E/MAX487E MAX1487E | MAX488E MAX490E | MAX489E MAX491E | NAME | FUNCTION |
+| 1 | 2 | 2 | RO | Receiver Output: If A > B by 200mV, RO will be high; If A < B by 200mV, RO will be low. |
+| 2 | - | 3 | - R - E - | Receiver Output Enable. RO is enabled when - R - E - is low; RO is high impedance when - R - E - is high. |
+| 3 | - | 4 | DE | Driver Output Enable. The driver outputs, Y and Z, are enabled by bringing DE high. They are high imped- ance when DE is low. If the driver outputs are enabled, the parts function as line drivers. While they are high impedance, they function as line receivers if - R - E - is low. |
+| 4 | 3 | 5 | DI | Driver Input. A low on DI forces output Y low and out- put Z high. Similarly, a high on DI forces output Y high and output Z low. |
+| 5 | 4 | 6, 7 | GND | Ground |
+| - | 5 | 9 | Y | Noninverting Driver Output |
+| - | 6 | 10 | Z | Inverting Driver Output |
+| 6 | - | - | A | Noninverting Receiver Input and Noninverting Driver Output |
+| - | 8 | 12 | A | Noninverting Receiver Input |
+| 7 | - | - | B | Inverting Receiver Input and Inverting Driver Output |
+| - | 7 | 11 | B | Inverting Receiver Input |
+| 8 | 1 | 14 | V CC | Positive Supply: 4.75V ≤ V CC ≤ 5.25V |
+| - | - | 1, 8, 13 | N.C. | No Connect-not internally connected |
 
 ## MAX481E/MAX483E/MAX485E/
 
@@ -303,13 +303,13 @@ Figure 3.  MAX489E/MAX491E Pin Configuration and Typical Operating Circuit
 
 ## Table 1.  Transmitting
 
-| INPUTS   | INPUTS   | INPUTS   | OUTPUTS   | OUTPUTS   |
-|----------|----------|----------|-----------|-----------|
-| RE       | DE       | DI       | Z         | Y         |
-| X        | 1        | 1        | 0         | 1         |
-| X        | 1        | 0        | 1         | 0         |
-| 0        | 0        | X        | High-Z    | High-Z    |
-| 1        | 0        | X        | High-Z *  | High-Z *  |
+| INPUTS | INPUTS | INPUTS | OUTPUTS | OUTPUTS |
+| - | - | - | - | - |
+| RE | DE | DI | Z | Y |
+| X | 1 | 1 | 0 | 1 |
+| X | 1 | 0 | 1 | 0 |
+| 0 | 0 | X | High-Z | High-Z |
+| 1 | 0 | X | High-Z * | High-Z * |
 
 High-Z = High impedance
 
@@ -327,13 +327,13 @@ As with all Maxim devices, ESD-protection structures are incorporated on all pin
 
 Table 2.  Receiving
 
-| INPUTS   | INPUTS   | INPUTS      | OUTPUT   |
-|----------|----------|-------------|----------|
-| RE       | DE       | A-B         | RO       |
-| 0        | 0        | > +0.2V     | 1        |
-| 0        | 0        | < -0.2V     | 0        |
-| 0        | 0        | Inputs open | 1        |
-| 1        | 0        | X           | High-Z * |
+| INPUTS | INPUTS | INPUTS | OUTPUT |
+| - | - | - | - |
+| RE | DE | A-B | RO |
+| 0 | 0 | > +0.2V | 1 |
+| 0 | 0 | < -0.2V | 0 |
+| 0 | 0 | Inputs open | 1 |
+| 1 | 0 | X | High-Z * |
 
 *   Shutdown mode for MAX481E/MAX483E/MAX487E
 
@@ -539,36 +539,36 @@ Low-Power, RS-485/RS-422 Transceivers
 
 ## Ordering Information (continued)
 
-| PART         | TEMP RANGE     | PIN-PACKAGE    |
-|--------------|----------------|----------------|
-| MAX489EEPD   | -40°C to +85°C | 14 Plastic DIP |
-| MAX489EESD   | -40°C to +85°C | 14 SO          |
-| MAX490E CPA  | 0°C to +70°C   | 8 Plastic DIP  |
-| MAX490ECSA   | 0°C to +70°C   | 8 SO           |
-| MAX490EEPA   | -40°C to +85°C | 8 Plastic DIP  |
-| MAX490EESA   | -40°C to +85°C | 8 SO           |
-| MAX491E CPD  | 0°C to +70°C   | 14 Plastic DIP |
-| MAX491ECSD   | 0°C to +70°C   | 14 SO          |
-| MAX491EEPD   | -40°C to +85°C | 14 Plastic DIP |
-| MAX491EESD   | -40°C to +85°C | 14 SO          |
-| MAX1487E CPA | 0°C to +70°C   | 8 Plastic DIP  |
-| MAX1487ECSA  | 0°C to +70°C   | 8 SO           |
-| MAX1487EEPA  | -40°C to +85°C | 8 Plastic DIP  |
-| MAX1487EESA  | -40°C to +85°C | 8 SO           |
+| PART | TEMP RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX489EEPD | -40°C to +85°C | 14 Plastic DIP |
+| MAX489EESD | -40°C to +85°C | 14 SO |
+| MAX490E CPA | 0°C to +70°C | 8 Plastic DIP |
+| MAX490ECSA | 0°C to +70°C | 8 SO |
+| MAX490EEPA | -40°C to +85°C | 8 Plastic DIP |
+| MAX490EESA | -40°C to +85°C | 8 SO |
+| MAX491E CPD | 0°C to +70°C | 14 Plastic DIP |
+| MAX491ECSD | 0°C to +70°C | 14 SO |
+| MAX491EEPD | -40°C to +85°C | 14 Plastic DIP |
+| MAX491EESD | -40°C to +85°C | 14 SO |
+| MAX1487E CPA | 0°C to +70°C | 8 Plastic DIP |
+| MAX1487ECSA | 0°C to +70°C | 8 SO |
+| MAX1487EEPA | -40°C to +85°C | 8 Plastic DIP |
+| MAX1487EESA | -40°C to +85°C | 8 SO |
 
 ## Selector Guide
 
-| PART NUMBER   |   HALF/FULL DUPLEX | DATA RATE (Mbps)   | SLEW- RATE LIMITED   | LOW-POWER SHUTDOWN   |   RECEIVER/ DRIVER ENABLE |   QUIESCENT CURRENT ( μ A) |   NUMBER OF TRANSMITTERS ON BUS | PIN COUNT   |
-|---------------|--------------------|--------------------|----------------------|----------------------|---------------------------|----------------------------|---------------------------------|-------------|
-| Half          |                2.5 | No                 | Yes                  | Yes                  |                       300 |                         32 |                               8 | MAX481E     |
-| Half          |               0.25 | Yes                | Yes                  | Yes                  |                       120 |                         32 |                               8 | MAX483E     |
-| Half          |                2.5 | No                 | No                   | Yes                  |                       300 |                         32 |                               8 | MAX485E     |
-| Half          |               0.25 | Yes                | Yes                  | Yes                  |                       120 |                        128 |                               8 | MAX487E     |
-| Full          |               0.25 | Yes                | No                   | No                   |                       120 |                         32 |                               8 | MAX488E     |
-| Full          |               0.25 | Yes                | No                   | Yes                  |                       120 |                         32 |                              14 | MAX489E     |
-| Full          |                2.5 | No                 | No                   | No                   |                       300 |                         32 |                               8 | MAX490E     |
-| Full          |                2.5 | No                 | No                   | Yes                  |                       300 |                         32 |                              14 | MAX491E     |
-| Half          |                2.5 | No                 | No                   | Yes                  |                       230 |                        128 |                               8 | MAX1487E    |
+| PART NUMBER | HALF/FULL DUPLEX | DATA RATE (Mbps) | SLEW- RATE LIMITED | LOW-POWER SHUTDOWN | RECEIVER/ DRIVER ENABLE | QUIESCENT CURRENT ( μ A) | NUMBER OF TRANSMITTERS ON BUS | PIN COUNT |
+| - | - | - | - | - | - | - | - | - |
+| Half | 2.5 | No | Yes | Yes | 300 | 32 | 8 | MAX481E |
+| Half | 0.25 | Yes | Yes | Yes | 120 | 32 | 8 | MAX483E |
+| Half | 2.5 | No | No | Yes | 300 | 32 | 8 | MAX485E |
+| Half | 0.25 | Yes | Yes | Yes | 120 | 128 | 8 | MAX487E |
+| Full | 0.25 | Yes | No | No | 120 | 32 | 8 | MAX488E |
+| Full | 0.25 | Yes | No | Yes | 120 | 32 | 14 | MAX489E |
+| Full | 2.5 | No | No | No | 300 | 32 | 8 | MAX490E |
+| Full | 2.5 | No | No | Yes | 300 | 32 | 14 | MAX491E |
+| Half | 2.5 | No | No | Yes | 230 | 128 | 8 | MAX1487E |
 
 Chip Information
 
@@ -582,19 +582,19 @@ Package Information
 
 For the latest package outline information, go to www.maxim-ic.com/packages .
 
-| PART        | TEMP RANGE     | PIN-PACKAGE    |
-|-------------|----------------|----------------|
-| MAX485E CPA | 0°C to +70°C   | 8 Plastic DIP  |
-| MAX485ECSA  | 0°C to +70°C   | 8 SO           |
-| MAX485EEPA  | -40°C to +85°C | 8 Plastic DIP  |
-| MAX485EESA  | -40°C to +85°C | 8 SO           |
-| MAX487E CPA | 0°C to +70°C   | 8 Plastic DIP  |
-| MAX487ECSA  | 0°C to +70°C   | 8 SO           |
-| MAX487EEPA  | -40°C to +85°C | 8 Plastic DIP  |
-| MAX487EESA  | -40°C to +85°C | 8 SO           |
-| MAX488E CPA | 0°C to +70°C   | 8 Plastic DIP  |
-| MAX488ECSA  | 0°C to +70°C   | 8 SO           |
-| MAX488EEPA  | -40°C to +85°C | 8 Plastic DIP  |
-| MAX488EESA  | -40°C to +85°C | 8 SO           |
-| MAX489E CPD | 0°C to +70°C   | 14 Plastic DIP |
-| MAX489ECSD  | 0°C to +70°C   | 14 SO          |
+| PART | TEMP RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX485E CPA | 0°C to +70°C | 8 Plastic DIP |
+| MAX485ECSA | 0°C to +70°C | 8 SO |
+| MAX485EEPA | -40°C to +85°C | 8 Plastic DIP |
+| MAX485EESA | -40°C to +85°C | 8 SO |
+| MAX487E CPA | 0°C to +70°C | 8 Plastic DIP |
+| MAX487ECSA | 0°C to +70°C | 8 SO |
+| MAX487EEPA | -40°C to +85°C | 8 Plastic DIP |
+| MAX487EESA | -40°C to +85°C | 8 SO |
+| MAX488E CPA | 0°C to +70°C | 8 Plastic DIP |
+| MAX488ECSA | 0°C to +70°C | 8 SO |
+| MAX488EEPA | -40°C to +85°C | 8 Plastic DIP |
+| MAX488EESA | -40°C to +85°C | 8 SO |
+| MAX489E CPD | 0°C to +70°C | 14 Plastic DIP |
+| MAX489ECSD | 0°C to +70°C | 14 SO |

@@ -7,30 +7,30 @@ Access to the device input and output is provided through 50 Ω SMA connectors.
 
 ## Component List
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                         |
-|-----------------------------|-------|-----------------------------------------------------|
-| B1, B2, L1-L3               |     5 | Surface-mount bead cores Murata BLM11P 300SPT       |
-| C1, C4, C6, C8, C9          |     5 | 0.1µF, 10% ceramic capacitors                       |
-| C2, C3                      |     2 | 0.001µF, 10% ceramic capacitors                     |
-| C5                          |     1 | 0.0033µF, 10% min, 10V ceramic capacitor            |
-| C7                          |     1 | 10µF, ±10% capacitor AVX TAJB106K010                |
-| IN1, IN2                    |     2 | Test points                                         |
-| J1, J3                      |     2 | SMA connectors (edge mount)                         |
-| J2                          |     1 | DB25 connector, right angle, female                 |
-| JU1-JU4                     |     4 | 3-pin headers                                       |
-| JU5-JU7                     |     3 | 2-pin headers                                       |
-| None                        |     7 | Shunts (for JU1-JU7)                                |
-| R1                          |     1 | 49.9 Ω , 1% resistor                                |
-| R2-R4, R6-R13, R16, R17-R19 |       | Not installed                                       |
-| R5                          |     1 | 24 Ω , 5% resistor                                  |
-| R14, R15                    |     2 | 100k Ω , 5% resistors                               |
-| T1                          |     1 | 4:1 transformer (2:1 voltage ratio) Toko 458PT-1087 |
-| T2                          |     1 | 1:1 transformer M/A-COM ETC1-1T                     |
-| U1                          |     1 | MAX3510EEP                                          |
-| None                        |     1 | MAX3510 data sheet                                  |
-| None                        |     1 | MAX3510 PC board                                    |
-| None                        |     1 | MAX3510 software disk                               |
-| None                        |     1 | MAX3510 EV kit data sheet                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| B1, B2, L1-L3 | 5 | Surface-mount bead cores Murata BLM11P 300SPT |
+| C1, C4, C6, C8, C9 | 5 | 0.1µF, 10% ceramic capacitors |
+| C2, C3 | 2 | 0.001µF, 10% ceramic capacitors |
+| C5 | 1 | 0.0033µF, 10% min, 10V ceramic capacitor |
+| C7 | 1 | 10µF, ±10% capacitor AVX TAJB106K010 |
+| IN1, IN2 | 2 | Test points |
+| J1, J3 | 2 | SMA connectors (edge mount) |
+| J2 | 1 | DB25 connector, right angle, female |
+| JU1-JU4 | 4 | 3-pin headers |
+| JU5-JU7 | 3 | 2-pin headers |
+| None | 7 | Shunts (for JU1-JU7) |
+| R1 | 1 | 49.9 Ω , 1% resistor |
+| R2-R4, R6-R13, R16, R17-R19 |  | Not installed |
+| R5 | 1 | 24 Ω , 5% resistor |
+| R14, R15 | 2 | 100k Ω , 5% resistors |
+| T1 | 1 | 4:1 transformer (2:1 voltage ratio) Toko 458PT-1087 |
+| T2 | 1 | 1:1 transformer M/A-COM ETC1-1T |
+| U1 | 1 | MAX3510EEP |
+| None | 1 | MAX3510 data sheet |
+| None | 1 | MAX3510 PC board |
+| None | 1 | MAX3510 software disk |
+| None | 1 | MAX3510 EV kit data sheet |
 
 - ' Single +5V Operation
 - ' Output Level Range from &lt;8dBmV to 64dBmV
@@ -42,18 +42,18 @@ Access to the device input and output is provided through 50 Ω SMA connectors.
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE    | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX3510EVKIT | -40°C to +85°C | 20 SSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3510EVKIT | -40°C to +85°C | 20 SSOP |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 803-946-0690 | 803-626-3123 |
-| M/A-COM    | 978-442-5000 | 978-442-4178 |
-| Murata     | 814-237-1431 | 814-238-0490 |
-| Toko       | 847-297-0076 | 847-297-7864 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| M/A-COM | 978-442-5000 | 978-442-4178 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| Toko | 847-297-0076 | 847-297-7864 |
 
 Note: Please indicate you are using the MAX3510 when contacting these suppliers.
 
@@ -107,13 +107,13 @@ The disk included with the MAX3510 EV kit contains two programs. The first is a 
 
 ## Table 1. MAX3510 EV Kit Software
 
-| DIRECTORY   | FILE NAME       | DESCRIPTION                       |
-|-------------|-----------------|-----------------------------------|
-| DOS         | MAX3510.BAS     | QuickBasic Source Code            |
-| DOS         | READ3510.TXT    | 'Read Me' Text File               |
-| Windows     | MAX3510.EXE     | Windows Executable                |
-| Windows     | MAX3510.DLL     | DLL File for Printer Port Control |
-| Windows     | READWIN3510.TXT | 'Read Me' Text File               |
+| DIRECTORY | FILE NAME | DESCRIPTION |
+| - | - | - |
+| DOS | MAX3510.BAS | QuickBasic Source Code |
+| DOS | READ3510.TXT | 'Read Me' Text File |
+| Windows | MAX3510.EXE | Windows Executable |
+| Windows | MAX3510.DLL | DLL File for Printer Port Control |
+| Windows | READWIN3510.TXT | 'Read Me' Text File |
 
 If  your  PC  has  Windows 95 installed, read the file READWIN3510.TXT for instructions on operation of the MAX3510.EXE file. If your PC does not have Windows 95  installed,  use  the  program  MAX3510.BAS. Instructions for the QuickBasic program are found in READ3510.TXT.
 
@@ -185,12 +185,12 @@ Connect OUTPUT to the oscilloscope's 50 Ω input. Set the scope's time base to 
 
 Set the pulse generator as follows:
 
-| Amplitude      | 5V    |
-|----------------|-------|
-| Duty Cycle     | 50%   |
+| Amplitude | 5V |
+| - | - |
+| Duty Cycle | 50% |
 | Rise/Fall Time | 100ns |
-| Pulse Width    | 25µs  |
-| Offset         | 2.5V  |
+| Pulse Width | 25µs |
+| Offset | 2.5V |
 
 Take care not to drive the MAX3510 TXEN pin below 0V or above VCC. Turn on the power supply. Remove the shunt from jumper JU3 (TXEN) and connect the output of  the  pulse  generator  to  pin  2  of  this  jumper.  Trigger the oscilloscope from the pulse generator using a convenient method.
 
@@ -212,12 +212,12 @@ Turn on the power supply to the MAX3510 EV kit. Using the software, set the devi
 
 Connect the output of the postamplifier to the spectrum analyzer and the input to the MAX3510 EV kit output. Set the spectrum analyzer as follows:
 
-| Center Frequency   | 35MHz    |
-|--------------------|----------|
-| Span               | 60MHz    |
-| Reference          | -50dBm   |
-| Scale              | 10dB/div |
-| IF Bandwidth       | 1kHz     |
+| Center Frequency | 35MHz |
+| - | - |
+| Span | 60MHz |
+| Reference | -50dBm |
+| Scale | 10dB/div |
+| IF Bandwidth | 1kHz |
 
 Power up the postamplifier.
 

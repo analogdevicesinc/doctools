@@ -67,10 +67,10 @@ These EV kits also allow users to apply an internal voltage reference to either 
 
 Table 1. Default Jumper Settings
 
-| JUMPER                  | SHUNT POSITION   |
-|-------------------------|------------------|
-| J1 (MAX40001EVKIT Only) | Installed        |
-| J2                      | Not Installed    |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| J1 (MAX40001EVKIT Only) | Installed |
+| J2 | Not Installed |
 
 Evaluate: MAX40000
 
@@ -168,8 +168,8 @@ MAX40001 EV Kit-Top
 
 #Denotes RoHS compliant.
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX40000EVKIT# | EV Kit |
 | MAX40001EVKIT# | EV Kit |
 
@@ -179,11 +179,11 @@ MAX40001 EV Kit-Top
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                    | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------------------------|-----------------|
-|                 0 | 8/16            | Initial release                                                | -               |
-|                 1 | 10/16           | Added MAX40000 part number, schematic, and PCB layout diagrams | 1-7             |
-|                 2 | 6/17            | Removed future product asterisk from MAX40001EVKIT#            | 6               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/16 | Initial release | - |
+| 1 | 10/16 | Added MAX40000 part number, schematic, and PCB layout diagrams | 1-7 |
+| 2 | 6/17 | Removed future product asterisk from MAX40001EVKIT# | 6 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

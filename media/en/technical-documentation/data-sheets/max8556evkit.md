@@ -5,16 +5,16 @@ The MAX8556 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                              |
-|---------------|-------|--------------------------------------------------------------------------|
-| C1-C4         |     4 | 10µF ± 20%, 6.3V X5R ceramic capacitors (0805) Taiyo Yuden JMK212BJ106MG |
-| JU1           |     1 | 3-pin header Sullins PTC36SAAN                                           |
-| R1            |     1 | 100k Ω ± 5% resistor (0603)                                              |
-| R2            |     1 | 1.40k Ω ± 0.1% resistor (0603) Vishay TNPW06031401BT9RT1                 |
-| R3            |     1 | 1k Ω ± 0.1% resistor (0603) Panasonic ERA3YEB102V                        |
-| U1            |     1 | MAX8556ETE (16-pin Thin QFN)                                             |
-| None          |     1 | Shunt                                                                    |
-| None          |     1 | MAX8556EVKIT PC board                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 10µF ± 20%, 6.3V X5R ceramic capacitors (0805) Taiyo Yuden JMK212BJ106MG |
+| JU1 | 1 | 3-pin header Sullins PTC36SAAN |
+| R1 | 1 | 100k Ω ± 5% resistor (0603) |
+| R2 | 1 | 1.40k Ω ± 0.1% resistor (0603) Vishay TNPW06031401BT9RT1 |
+| R3 | 1 | 1k Ω ± 0.1% resistor (0603) Panasonic ERA3YEB102V |
+| U1 | 1 | MAX8556ETE (16-pin Thin QFN) |
+| None | 1 | Shunt |
+| None | 1 | MAX8556EVKIT PC board |
 
 <!-- image -->
 
@@ -30,19 +30,19 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE            |
-|--------------|--------------|-----------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8556EVKIT | 0°C to +70°C | 16 Thin QFN 5mm x 5mm |
 
 Note: To evaluate the MAX8557, request a MAX8557ETE free sample with the MAX8556 EV kit.
 
 ## Component Suppliers
 
-| SUPPLIER    | COMPONENT   | PHONE        | WEBSITE                  |
-|-------------|-------------|--------------|--------------------------|
-| Panasonic   | Resistors   | 714-373-7366 | www.maco.panasonic.co.jp |
-| Taiyo Yuden | Capacitors  | 408-573-4150 | www.t-yuden.com          |
-| Vishay      | Resistors   | 402-563-6866 | www.vishay.com           |
+| SUPPLIER | COMPONENT | PHONE | WEBSITE |
+| - | - | - | - |
+| Panasonic | Resistors | 714-373-7366 | www.maco.panasonic.co.jp |
+| Taiyo Yuden | Capacitors | 408-573-4150 | www.t-yuden.com |
+| Vishay | Resistors | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -100,10 +100,10 @@ The MAX8556 features a shutdown mode to power down the output and reduce input c
 
 ## Table 1. Jumper JU1 Functions (EN)
 
-| SHUNT LOCATION   | EN CONNECTION    | OPERATION       |
-|------------------|------------------|-----------------|
-| 1 and 2          | Connected to GND | Output disabled |
-| 2 and 3          | Connected to VIN | Output enabled  |
+| SHUNT LOCATION | EN CONNECTION | OPERATION |
+| - | - | - |
+| 1 and 2 | Connected to GND | Output disabled |
+| 2 and 3 | Connected to VIN | Output enabled |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -9,27 +9,27 @@ The MAX6604 EV kit PCB comes with a MAX6604ATA+ installed.
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX6604EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
 
 ## Component List
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                                    |
-|--------------------------|-------|--------------------------------------------------------------------------------|
-| C1, C5-C9, C17, C18, C37 |     9 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K               |
-| C4                       |     1 | 0.033µF ±10%, 16V (min) X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
-| C10, C39                 |     2 | 1µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K                 |
-| C11, C38, C40            |     3 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M             |
-| C15, C16                 |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J              |
-| C30, C31                 |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J              |
-| H1                       |     1 | 5-pin header                                                                   |
-| J1                       |     1 | USB type-B right-angle female receptacle                                       |
-| J3                       |     0 | Not installed                                                                  |
-| JU1, JU2, JU3            |     3 | 3-pin headers                                                                  |
-| JU4                      |     1 | 2-pin header                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C5-C9, C17, C18, C37 | 9 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C4 | 1 | 0.033µF ±10%, 16V (min) X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
+| C10, C39 | 2 | 1µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K |
+| C11, C38, C40 | 3 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M |
+| C15, C16 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| C30, C31 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| H1 | 1 | 5-pin header |
+| J1 | 1 | USB type-B right-angle female receptacle |
+| J3 | 0 | Not installed |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| JU4 | 1 | 2-pin header |
 
 Windows and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -46,22 +46,22 @@ SMBus is a trademark of Intel Corp.
 - Proven PCB Layout
 - Fully Assembled and Tested
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| JU5-JU9       |     0 | Not installed, 2-pin headers-shorted (PCB trace)             |
-| LED1          |     1 | Red LED (0805)                                               |
-| L1            |     1 | Ferrite bead TDK MMZ1608R301A (0603)                         |
-| R1, R2        |     2 | 27 Ω ±5% resistors (0603)                                    |
-| R3            |     1 | 1.5kΩ ±5% resistor (0603)                                    |
-| R4            |     1 | 470Ω ±5% resistor (0603)                                     |
-| R5            |     1 | 2.2kΩ ±5% resistor (0603)                                    |
-| R6            |     1 | 10kΩ ±5% resistor (0603)                                     |
-| R7, R8, R9    |     3 | 4.7kΩ ±5% resistors (0603)                                   |
-| R10           |     1 | 330Ω ±5% resistor (0603)                                     |
-| R19-R23       |     0 | Not installed, resistors-short (PC trace) (0402)             |
-| U1            |     1 | Precision temperature monitor (8 TDFN-EP*) Maxim MAX6604ATA+ |
-| U2            |     1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+T (Top Mark: ADV) |
-| U3            |     1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+T (Top Mark: AEI) |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU5-JU9 | 0 | Not installed, 2-pin headers-shorted (PCB trace) |
+| LED1 | 1 | Red LED (0805) |
+| L1 | 1 | Ferrite bead TDK MMZ1608R301A (0603) |
+| R1, R2 | 2 | 27 Ω ±5% resistors (0603) |
+| R3 | 1 | 1.5kΩ ±5% resistor (0603) |
+| R4 | 1 | 470Ω ±5% resistor (0603) |
+| R5 | 1 | 2.2kΩ ±5% resistor (0603) |
+| R6 | 1 | 10kΩ ±5% resistor (0603) |
+| R7, R8, R9 | 3 | 4.7kΩ ±5% resistors (0603) |
+| R10 | 1 | 330Ω ±5% resistor (0603) |
+| R19-R23 | 0 | Not installed, resistors-short (PC trace) (0402) |
+| U1 | 1 | Precision temperature monitor (8 TDFN-EP*) Maxim MAX6604ATA+ |
+| U2 | 1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+T (Top Mark: ADV) |
+| U3 | 1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+T (Top Mark: AEI) |
 
 * EP = Exposed pad.
 
@@ -73,21 +73,21 @@ Evaluates: MAX6604
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                |
-|---------------|-------|------------------------------------------------------------|
-| U4            |     1 | Low-power microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
-| U5            |     1 | UART-to-USB converter (32 TQFP)                            |
-| U6            |     1 | 93C46 type 3-wire EEPROM 16-bit architecture (8 SO)        |
-| Y2            |     1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM1600000E18FAF    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U4 | 1 | Low-power microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U5 | 1 | UART-to-USB converter (32 TQFP) |
+| U6 | 1 | 93C46 type 3-wire EEPROM 16-bit architecture (8 SO) |
+| Y2 | 1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM1600000E18FAF |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -95,11 +95,11 @@ Indicate that you are using the MAX6604 when contacting these component supplier
 
 ## MAX6604 EV Kit Files
 
-| FILE                | DESCRIPTION                       |
-|---------------------|-----------------------------------|
-| MAX6604EVKIT.exe    | Application program               |
-| FTD2XX.INF          | USB device driver file            |
-| UNINST.INI          | Uninstalls the EV kit software    |
+| FILE | DESCRIPTION |
+| - | - |
+| MAX6604EVKIT.exe | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
 | USB_Driver_Help.PDF | USB driver installation help file |
 
 ## Quick Start
@@ -125,38 +125,38 @@ Evaluates: MAX6604
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                            |
-|---------------|-------|--------------------------------------------------------|
-| Y3            |     0 | Not installed                                          |
-| Y4            |     1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL6000000E18FAF |
-| -             |     4 | Shunts                                                 |
-| -             |     1 | USB high-speed A-to-B cables, 6ft                      |
-| -             |     1 | PCB: MAX6604 Evaluation Kit+                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Y3 | 0 | Not installed |
+| Y4 | 1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL6000000E18FAF |
+| - | 4 | Shunts |
+| - | 1 | USB high-speed A-to-B cables, 6ft |
+| - | 1 | PCB: MAX6604 Evaluation Kit+ |
 
 ## MAX6604 Evaluation Kit
 
 Table 1. MAX6604 EV Kit Jumper Descriptions (JU1-JU9)
 
-| JUMPER   | SIGNAL   | SHUNT POSITION     | DESCRIPTION                                               |
-|----------|----------|--------------------|-----------------------------------------------------------|
-| JU1      | A0       | 1-2                | A0 = VDDIO; determines I 2 C device address (see Table 2) |
-| JU1      | A0       | 2-3*               | A0 = GND; determines I 2 C device address (see Table 2)   |
-| JU2      | A1       | 1-2                | A1 = VDDIO; determines I 2 C device address (see Table 2) |
-| JU2      | A1       | 2-3*               | A1 = GND; determines I 2 C device address (see Table 2)   |
-| JU3      | A2       | 1-2                | A2 = VDDIO; determines I 2 C device address (see Table 2) |
-| JU3      | A2       | 2-3*               | A2 = GND; determines I 2 C device address (see Table 2)   |
-| JU4      | EVENT    | 1-2*               | EVENT is pulled up to VDDIO by R9                         |
-| JU4      | EVENT    | Open               | EVENT is not pulled up                                    |
-| JU5      | SDA      | Not installed*     | SDA connected to on-board I 2 C bus                       |
-| JU5      | SDA      | PCB trace cut open | SDA must be connected to an external I 2 C bus            |
-| JU6      | SCL      | Not installed*     | SCL connected to on-board I 2 C bus                       |
-| JU6      | SCL      | PCB trace cut open | SCL must be connected to an external I 2 C bus            |
-| JU7      | SDA      | Not installed*     | SDA connected to on-board pullup resistor                 |
-| JU7      | SDA      | PCB trace cut open | SDA pullup resistor must be provided externally           |
-| JU8      | SCL      | Not installed*     | SCL connected to on-board pullup resistor                 |
-| JU8      | SCL      | PCB trace cut open | SCL pullup resistor must be provided externally           |
-| JU9      | EVENT    | Not installed*     | EVENT connected to MINIQUSB GPIO K1                       |
-| JU9      | EVENT    | PCB trace cut open | EVENT not connected to MINIQUSB                           |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU1 | A0 | 1-2 | A0 = VDDIO; determines I 2 C device address (see Table 2) |
+| JU1 | A0 | 2-3* | A0 = GND; determines I 2 C device address (see Table 2) |
+| JU2 | A1 | 1-2 | A1 = VDDIO; determines I 2 C device address (see Table 2) |
+| JU2 | A1 | 2-3* | A1 = GND; determines I 2 C device address (see Table 2) |
+| JU3 | A2 | 1-2 | A2 = VDDIO; determines I 2 C device address (see Table 2) |
+| JU3 | A2 | 2-3* | A2 = GND; determines I 2 C device address (see Table 2) |
+| JU4 | EVENT | 1-2* | EVENT is pulled up to VDDIO by R9 |
+| JU4 | EVENT | Open | EVENT is not pulled up |
+| JU5 | SDA | Not installed* | SDA connected to on-board I 2 C bus |
+| JU5 | SDA | PCB trace cut open | SDA must be connected to an external I 2 C bus |
+| JU6 | SCL | Not installed* | SCL connected to on-board I 2 C bus |
+| JU6 | SCL | PCB trace cut open | SCL must be connected to an external I 2 C bus |
+| JU7 | SDA | Not installed* | SDA connected to on-board pullup resistor |
+| JU7 | SDA | PCB trace cut open | SDA pullup resistor must be provided externally |
+| JU8 | SCL | Not installed* | SCL connected to on-board pullup resistor |
+| JU8 | SCL | PCB trace cut open | SCL pullup resistor must be provided externally |
+| JU9 | EVENT | Not installed* | EVENT connected to MINIQUSB GPIO K1 |
+| JU9 | EVENT | PCB trace cut open | EVENT not connected to MINIQUSB |
 
 * Default position.
 
@@ -213,16 +213,16 @@ Figure 2. Advanced User Interface Window (2-Wire Interface Tab)
 
 ## Table 2. I 2 C Device Address Selection
 
-| SHUNT POSITION (JU3)   | A2 PIN   | SHUNT POSITION (JU2)   | A1 PIN   | SHUNT POSITION (JU1)   | A0 PIN   | DEVICE ADDRESS   |
-|------------------------|----------|------------------------|----------|------------------------|----------|------------------|
-| 2-3*                   | GND      | 2-3*                   | GND      | 2-3*                   | GND      | 0011 000 R/W     |
-| 2-3                    | GND      | 2-3                    | GND      | 1-2                    | VDDIO    | 0011 001 R/W     |
-| 2-3                    | GND      | 1-2                    | VDDIO    | 2-3                    | GND      | 0011 010 R/W     |
-| 2-3                    | GND      | 1-2                    | VDDIO    | 1-2                    | VDDIO    | 0011 011 R/W     |
-| 1-2                    | VDDIO    | 2-3                    | GND      | 2-3                    | GND      | 0011 100 R/W     |
-| 1-2                    | VDDIO    | 2-3                    | GND      | 1-2                    | VDDIO    | 0011 101 R/W     |
-| 1-2                    | VDDIO    | 1-2                    | VDDIO    | 2-3                    | GND      | 0011 110 R/W     |
-| 1-2                    | VDDIO    | 1-2                    | VDDIO    | 1-2                    | VDDIO    | 0011 111 R/W     |
+| SHUNT POSITION (JU3) | A2 PIN | SHUNT POSITION (JU2) | A1 PIN | SHUNT POSITION (JU1) | A0 PIN | DEVICE ADDRESS |
+| - | - | - | - | - | - | - |
+| 2-3* | GND | 2-3* | GND | 2-3* | GND | 0011 000 R/W |
+| 2-3 | GND | 2-3 | GND | 1-2 | VDDIO | 0011 001 R/W |
+| 2-3 | GND | 1-2 | VDDIO | 2-3 | GND | 0011 010 R/W |
+| 2-3 | GND | 1-2 | VDDIO | 1-2 | VDDIO | 0011 011 R/W |
+| 1-2 | VDDIO | 2-3 | GND | 2-3 | GND | 0011 100 R/W |
+| 1-2 | VDDIO | 2-3 | GND | 1-2 | VDDIO | 0011 101 R/W |
+| 1-2 | VDDIO | 1-2 | VDDIO | 2-3 | GND | 0011 110 R/W |
+| 1-2 | VDDIO | 1-2 | VDDIO | 1-2 | VDDIO | 0011 111 R/W |
 
 * Default position
 
@@ -264,10 +264,10 @@ Figure 6. MAX6604 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                               | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------|-----------------|
-|                 0 | 5/09            | Initial release                           | -               |
-|                 1 | 10/20           | Replaced + with # in Ordering Information | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/09 | Initial release | - |
+| 1 | 10/20 | Replaced + with # in Ordering Information | 1 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

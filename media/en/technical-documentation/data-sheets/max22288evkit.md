@@ -58,20 +58,20 @@ The EV kit is fully assembled and tested. Follow the steps to verify and start o
 
 ## Table 1. MAX22288 EV Kit Shunt Positions
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                          |
-|----------|------------------|------------------------------------------------------|
-| J1       | Open             | Disable the MAX22288 (U1) transmitter output.        |
-| J1       | 1-2*             | Enable the MAX22288 (U1) transmitter output.         |
-| J2       | Open*            | Enable the MAX22288 (U1) internal high-pass filter.  |
-| J2       | 1-2              | Disable the MAX22288 (U1) internal high-pass filter. |
-| J3       | Open*            | Enable the MAX22288 (U1) internal watchdog timer.    |
-| J3       | 1-2              | Disable the MAX22288 (U1) internal watchdog timer.   |
-| J4       | Open             | Disconnect the transformer from the H+ line.         |
-| J4       | 1-2*             | Connect the transformer to the H+ line.              |
-| J5       | Open             | Disconnect the transformer from the H- line.         |
-| J5       | 1-2*             | Connect the transformer to the H- line.              |
-| J9       | Open*            | Measure AIO and BIO signals.                         |
-| J9       | 1-2              | Short AIO to BIO. NEVER PLACE A SHUNT at J9.         |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J1 | Open | Disable the MAX22288 (U1) transmitter output. |
+| J1 | 1-2* | Enable the MAX22288 (U1) transmitter output. |
+| J2 | Open* | Enable the MAX22288 (U1) internal high-pass filter. |
+| J2 | 1-2 | Disable the MAX22288 (U1) internal high-pass filter. |
+| J3 | Open* | Enable the MAX22288 (U1) internal watchdog timer. |
+| J3 | 1-2 | Disable the MAX22288 (U1) internal watchdog timer. |
+| J4 | Open | Disconnect the transformer from the H+ line. |
+| J4 | 1-2* | Connect the transformer to the H+ line. |
+| J5 | Open | Disconnect the transformer from the H- line. |
+| J5 | 1-2* | Connect the transformer to the H- line. |
+| J9 | Open* | Measure AIO and BIO signals. |
+| J9 | 1-2 | Short AIO to BIO. NEVER PLACE A SHUNT at J9. |
 
 ## Procedures to set up a complete Home Bus System (HBS) application (optional)
 
@@ -103,14 +103,14 @@ The MAX22288 can be used in the Home Bus System (HBS), where data and power are 
 
 Table 2. Recommended Component Values for Different Data Rate
 
-| COMPONENT   | FUNCTION                                 | DATA RATE (kbps)   | DATA RATE (kbps)   | DATA RATE (kbps)   |
-|-------------|------------------------------------------|--------------------|--------------------|--------------------|
-| COMPONENT   | FUNCTION                                 | 9.6                | 57.6*              | 200                |
-| C4, C6      | AIO, BIO coupling capacitors             | 22μF               | 2.2μF              | 2.2μF              |
-| R8          | Master-side static termination resistor  | Open               | 1kΩ                | 1kΩ                |
-| R8          | Remote-side static termination resistor  | 240Ω               | 1kΩ                | 1kΩ                |
-| R10         | Master-side dynamic termination resistor | 82Ω                | 82Ω                | 82Ω                |
-| R10         | Remote-side dynamic termination resistor | 82Ω                | 82Ω                | 82Ω                |
+| COMPONENT | FUNCTION | DATA RATE (kbps) | DATA RATE (kbps) | DATA RATE (kbps) |
+| - | - | - | - | - |
+| COMPONENT | FUNCTION | 9.6 | 57.6* | 200 |
+| C4, C6 | AIO, BIO coupling capacitors | 22μF | 2.2μF | 2.2μF |
+| R8 | Master-side static termination resistor | Open | 1kΩ | 1kΩ |
+| R8 | Remote-side static termination resistor | 240Ω | 1kΩ | 1kΩ |
+| R10 | Master-side dynamic termination resistor | 82Ω | 82Ω | 82Ω |
+| R10 | Remote-side dynamic termination resistor | 82Ω | 82Ω | 82Ω |
 
 *Default Data Rate.
 
@@ -144,53 +144,53 @@ The MAX22288 EV kit is designed and tested to withstand ±1kV surge transients, 
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX22288EVKIT# | EV KIT |
 
 Evaluates: MAX22288
 
 ## MAX22288 EV Kit Bill of Materials
 
-|   ITEM | REF_DES          | DNP   |   QTY | MFG PART #                                                                                 | MANUFACTURER                              | VALUE              | DESCRIPTION                                                                                              |
-|--------|------------------|-------|-------|--------------------------------------------------------------------------------------------|-------------------------------------------|--------------------|----------------------------------------------------------------------------------------------------------|
-|      1 | C1               | -     |     1 | C0603C105K4RAC; C1608X7R1C105K080A C; EMK107B7105KA; CGA3E1X7R1C105K08 0AC; 0603YC105KAT2A | KEMET; MURATA; TDK; TAIYO YUDEN; TDK; AVX | 1UF                | CAP; SMT (0603); 1UF; 10%; 16V; X7R; CERAMIC                                                             |
-|      2 | C2               | -     |     1 | GRM188Z71A106KA73                                                                          | MURATA                                    | 10UF               | CAP; SMT (0603); 10UF; 10%; 10V; X7R; CERAMIC                                                            |
-|      3 | C3               | -     |     1 | TAP106K050SCS                                                                              | AVX                                       | 10UF               | CAP; THROUGH HOLE-RADIAL LEAD; 10UF; 10%; 50V; TANTALUM                                                  |
-|      4 | C4, C6           | -     |     2 | C2012X7R1H225K125A C                                                                       | TDK                                       | 2.2UF              | CAP; SMT (0805); 2.2UF; 10%; 50V; X7R; CERAMIC                                                           |
-|      5 | D1, D2           | -     |     2 | P6SMB6.8A                                                                                  | LITTLEFUSE                                | 5.8V               | DIODE; TVS; SMB (DO-214AA); VRM=5.8V; IPP=58.1A                                                          |
-|      6 | D3-D5            | -     |     3 | SMAJ28CA                                                                                   | ST MICROELECTRONI CS                      | 28V                | DIODE; TVS; SMA (DO-214AC); VRM=28V; IPP=8.8A                                                            |
-|      7 | DS1, DS2         | -     |     2 | LTST-C193KGKT-5A                                                                           | LITE-ON ELECTRONICS INC.                  | LTST- C193KG KT-5A | DIODE; LED; STANDARD; YELLOW- GREEN; SMT (0603); PIV=1.9V; IF=0.005A; -55 DEGC TO +85 DEGC               |
-|      8 | J1-J5, J9        | -     |     6 | TSW-102-23-G-S                                                                             | SAMTEC                                    | TSW- 102-23- G-S   | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 2PINS; -55 DEGC TO +125 DEGC                              |
-|      9 | J6               | -     |     1 | 282837-2                                                                                   | TE CONNECTIVITY                           | 282837- 2          | CONNECTOR; FEMALE; THROUGH HOLE; PC TERMINAL BLOCK; RIGHT ANGLE; 2PINS;                                  |
-|     10 | R1, R16          | -     |     2 | CRCW060310K0FK; ERJ-3EKF1002; AC0603FR-0710KL; RMCF0603FT10K0                              | VISHAY DALE; PANASONIC; YAGEO             | 10K                | RES; SMT (0603); 10K; 1%; +/- 100PPM/DEGC; 0.1000W                                                       |
-|     11 | R2, R9           | -     |     2 | CRCW0603100KFK; RC0603FR-07100KL; RC0603FR-13100KL; ERJ-3EKF1003; AC0603FR-07100KL         | VISHAY DALE; YAGEO; YAGEO; PANASONIC      | 100K               | RES; SMT (0603); 100K; 1%; +/- 100PPM/DEGC; 0.1000W                                                      |
-|     12 | R3               | -     |     1 | CRCW06032K70FK; ERJ-3EKF2701                                                               | VISHAY DALE; PANASONIC                    | 2.7K               | RES; SMT (0603); 2.7K; 1%; +/- 100PPM/DEGC; 0.1000W                                                      |
-|     13 | R4               | -     |     1 | MCR03EZPFX2002; ERJ-3EKF2002; CR0603-FX-2002ELF; CRCW060320K0FK                            | ROHM; PANASONIC; BOURNS; VISHAY DALE      | 20K                | RES; SMT (0603); 20K; 1%; +/- 100PPM/DEGC; 0.1000W                                                       |
-|     14 | R5               | -     |     1 | CRCW060327K0FK                                                                             | VISHAY DALE                               | 27K                | RES; SMT (0603); 27K; 1%; +/- 100PPM/DEGC; 0.1000W                                                       |
-|     15 | R6               | -     |     1 | CRCW060362K0FK                                                                             | VISHAY DALE                               | 62K                | RES; SMT (0603); 62K; 1%; +/- 100PPM/DEGK; 0.1000W                                                       |
-|     16 | R7               | -     |     1 | CRCW06034K30FK                                                                             | VISHAY DALE                               | 4.3K               | RES; SMT (0603); 4.3K; 1%; +/- 100PPM/DEGK; 0.1000W                                                      |
-|     17 | R8               | -     |     1 | CRCW08051K00FK; ERJ-6ENF1001; MCR10EZHF1001; RC0805FR-071KL                                | VISHAY DALE; PANASONIC; ROHM; YAGEO       | 1K                 | RES; SMT (0805); 1K; 1%; +/- 100PPM/DEGC; 0.1250W                                                        |
-|     18 | R10              | -     |     1 | CRCW080582R0FK                                                                             | VISHAY DALE                               | 82                 | RES; SMT (0805); 82; 1%; +/- 100PPM/DEGC; 0.1250W                                                        |
-|     19 | R12              | -     |     1 | TNPW0805100KBE; ERA-6YEB104V                                                               | VISHAY DALE; PANASONIC                    | 100K               | RES; SMT (0805); 100K; 0.10%; +/- 25PPM/DEGK; 0.1250W                                                    |
-|     20 | R13, R14         | -     |     2 | ERJ-3RQF4R7                                                                                | PANASONIC                                 | 4.7                | RES; SMT (0603); 4.7; 1%; +/- 100PPM/DEGC; 0.1000W                                                       |
-|     21 | R15              | -     |     1 | CRCW06031K00FK; ERJ-3EKF1001; CR0603AFX-1001ELF                                            | VISHAY; PANASONIC; BOURNS                 | 1K                 | RES; SMT (0603); 1K; 1%; +/- 100PPM/DEGC; 0.1000W                                                        |
-|     22 | SPACER1- SPACER4 | -     |     4 | 9032                                                                                       | KEYSTONE                                  | 9032               | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                |
-|     23 | SU1, SU3, SU4    | -     |     3 | S1100-B; SX1100-B; STC02SYAN                                                               | KYCON; KYCON; SULLINS ELECTRONICS CORP.   | SX1100- B          | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT; PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| ITEM | REF_DES | DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1 | - | 1 | C0603C105K4RAC; C1608X7R1C105K080A C; EMK107B7105KA; CGA3E1X7R1C105K08 0AC; 0603YC105KAT2A | KEMET; MURATA; TDK; TAIYO YUDEN; TDK; AVX | 1UF | CAP; SMT (0603); 1UF; 10%; 16V; X7R; CERAMIC |
+| 2 | C2 | - | 1 | GRM188Z71A106KA73 | MURATA | 10UF | CAP; SMT (0603); 10UF; 10%; 10V; X7R; CERAMIC |
+| 3 | C3 | - | 1 | TAP106K050SCS | AVX | 10UF | CAP; THROUGH HOLE-RADIAL LEAD; 10UF; 10%; 50V; TANTALUM |
+| 4 | C4, C6 | - | 2 | C2012X7R1H225K125A C | TDK | 2.2UF | CAP; SMT (0805); 2.2UF; 10%; 50V; X7R; CERAMIC |
+| 5 | D1, D2 | - | 2 | P6SMB6.8A | LITTLEFUSE | 5.8V | DIODE; TVS; SMB (DO-214AA); VRM=5.8V; IPP=58.1A |
+| 6 | D3-D5 | - | 3 | SMAJ28CA | ST MICROELECTRONI CS | 28V | DIODE; TVS; SMA (DO-214AC); VRM=28V; IPP=8.8A |
+| 7 | DS1, DS2 | - | 2 | LTST-C193KGKT-5A | LITE-ON ELECTRONICS INC. | LTST- C193KG KT-5A | DIODE; LED; STANDARD; YELLOW- GREEN; SMT (0603); PIV=1.9V; IF=0.005A; -55 DEGC TO +85 DEGC |
+| 8 | J1-J5, J9 | - | 6 | TSW-102-23-G-S | SAMTEC | TSW- 102-23- G-S | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 2PINS; -55 DEGC TO +125 DEGC |
+| 9 | J6 | - | 1 | 282837-2 | TE CONNECTIVITY | 282837- 2 | CONNECTOR; FEMALE; THROUGH HOLE; PC TERMINAL BLOCK; RIGHT ANGLE; 2PINS; |
+| 10 | R1, R16 | - | 2 | CRCW060310K0FK; ERJ-3EKF1002; AC0603FR-0710KL; RMCF0603FT10K0 | VISHAY DALE; PANASONIC; YAGEO | 10K | RES; SMT (0603); 10K; 1%; +/- 100PPM/DEGC; 0.1000W |
+| 11 | R2, R9 | - | 2 | CRCW0603100KFK; RC0603FR-07100KL; RC0603FR-13100KL; ERJ-3EKF1003; AC0603FR-07100KL | VISHAY DALE; YAGEO; YAGEO; PANASONIC | 100K | RES; SMT (0603); 100K; 1%; +/- 100PPM/DEGC; 0.1000W |
+| 12 | R3 | - | 1 | CRCW06032K70FK; ERJ-3EKF2701 | VISHAY DALE; PANASONIC | 2.7K | RES; SMT (0603); 2.7K; 1%; +/- 100PPM/DEGC; 0.1000W |
+| 13 | R4 | - | 1 | MCR03EZPFX2002; ERJ-3EKF2002; CR0603-FX-2002ELF; CRCW060320K0FK | ROHM; PANASONIC; BOURNS; VISHAY DALE | 20K | RES; SMT (0603); 20K; 1%; +/- 100PPM/DEGC; 0.1000W |
+| 14 | R5 | - | 1 | CRCW060327K0FK | VISHAY DALE | 27K | RES; SMT (0603); 27K; 1%; +/- 100PPM/DEGC; 0.1000W |
+| 15 | R6 | - | 1 | CRCW060362K0FK | VISHAY DALE | 62K | RES; SMT (0603); 62K; 1%; +/- 100PPM/DEGK; 0.1000W |
+| 16 | R7 | - | 1 | CRCW06034K30FK | VISHAY DALE | 4.3K | RES; SMT (0603); 4.3K; 1%; +/- 100PPM/DEGK; 0.1000W |
+| 17 | R8 | - | 1 | CRCW08051K00FK; ERJ-6ENF1001; MCR10EZHF1001; RC0805FR-071KL | VISHAY DALE; PANASONIC; ROHM; YAGEO | 1K | RES; SMT (0805); 1K; 1%; +/- 100PPM/DEGC; 0.1250W |
+| 18 | R10 | - | 1 | CRCW080582R0FK | VISHAY DALE | 82 | RES; SMT (0805); 82; 1%; +/- 100PPM/DEGC; 0.1250W |
+| 19 | R12 | - | 1 | TNPW0805100KBE; ERA-6YEB104V | VISHAY DALE; PANASONIC | 100K | RES; SMT (0805); 100K; 0.10%; +/- 25PPM/DEGK; 0.1250W |
+| 20 | R13, R14 | - | 2 | ERJ-3RQF4R7 | PANASONIC | 4.7 | RES; SMT (0603); 4.7; 1%; +/- 100PPM/DEGC; 0.1000W |
+| 21 | R15 | - | 1 | CRCW06031K00FK; ERJ-3EKF1001; CR0603AFX-1001ELF | VISHAY; PANASONIC; BOURNS | 1K | RES; SMT (0603); 1K; 1%; +/- 100PPM/DEGC; 0.1000W |
+| 22 | SPACER1- SPACER4 | - | 4 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| 23 | SU1, SU3, SU4 | - | 3 | S1100-B; SX1100-B; STC02SYAN | KYCON; KYCON; SULLINS ELECTRONICS CORP. | SX1100- B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT; PHOSPHOR BRONZE CONTACT=GOLD PLATED |
 
 ## MAX22288 Evaluation Kit
 
 ## Evaluates: MAX22288
 
-|   24 | T1                 | -   |   1 | 7.5E+08                                                                            | WURTH ELECTRONICS INC                | 7.5E+08       | EVKIT PART - TRANSFORMER; 750318652; TURN RATIO=1:1; 12 PINS; TH                                                                                                    |
-|------|--------------------|-----|-----|------------------------------------------------------------------------------------|--------------------------------------|---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|   25 | TP1, TP2           | -   |   2 | 5010                                                                               | KEYSTONE                             | N/A           | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                                                               |
-|   26 | TP3-TP6, TP17      | -   |   5 | 5011                                                                               | KEYSTONE                             | N/A           | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                             |
-|   27 | TP7-TP9, TP12-TP16 | -   |   8 | 5014                                                                               | KEYSTONE                             | N/A           | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                            |
-|   28 | U1                 | -   |   1 | MAX22288ATG+                                                                       | MAXIM                                | MAX222 88ATG+ | EVKIT PART - IC; HOME BUS SYSTEM (HBS) COMPATIBLE TRANSCEIVER; PACKAGE OUTLINE DRAWING: 21- 0139; LAND PATTERN DRAWING: 90- 0022; PACKAGE CODE: T2444+4C; TQFN24-EP |
-|   29 | PCB                | -   |   1 | MAX22288                                                                           | MAXIM                                | PCB           | PCB:MAX22288                                                                                                                                                        |
-|   30 | C5, C7             | DNP |   0 | ECE-A1HN220U                                                                       | PANASONIC                            | 22UF          | CAP; THROUGH HOLE-RADIAL LEAD; 22UF; 20%; 50V; ALUMINUM- ELECTROLYTIC                                                                                               |
-|   31 | R11                | DNP |   0 | CRCW0603100KFK; RC0603FR-07100KL; RC0603FR-13100KL; ERJ-3EKF1003; AC0603FR-07100KL | VISHAY DALE; YAGEO; YAGEO; PANASONIC | 100K          | RES; SMT (0603); 100K; 1%; +/- 100PPM/DEGC; 0.1000W                                                                                                                 |
+| 24 | T1 | - | 1 | 7.5E+08 | WURTH ELECTRONICS INC | 7.5E+08 | EVKIT PART - TRANSFORMER; 750318652; TURN RATIO=1:1; 12 PINS; TH |
+| - | - | - | - | - | - | - | - |
+| 25 | TP1, TP2 | - | 2 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| 26 | TP3-TP6, TP17 | - | 5 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 27 | TP7-TP9, TP12-TP16 | - | 8 | 5014 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 28 | U1 | - | 1 | MAX22288ATG+ | MAXIM | MAX222 88ATG+ | EVKIT PART - IC; HOME BUS SYSTEM (HBS) COMPATIBLE TRANSCEIVER; PACKAGE OUTLINE DRAWING: 21- 0139; LAND PATTERN DRAWING: 90- 0022; PACKAGE CODE: T2444+4C; TQFN24-EP |
+| 29 | PCB | - | 1 | MAX22288 | MAXIM | PCB | PCB:MAX22288 |
+| 30 | C5, C7 | DNP | 0 | ECE-A1HN220U | PANASONIC | 22UF | CAP; THROUGH HOLE-RADIAL LEAD; 22UF; 20%; 50V; ALUMINUM- ELECTROLYTIC |
+| 31 | R11 | DNP | 0 | CRCW0603100KFK; RC0603FR-07100KL; RC0603FR-13100KL; ERJ-3EKF1003; AC0603FR-07100KL | VISHAY DALE; YAGEO; YAGEO; PANASONIC | 100K | RES; SMT (0603); 100K; 1%; +/- 100PPM/DEGC; 0.1000W |
 
 ## MAX22288 EV Kit Schematic
 
@@ -216,9 +216,9 @@ MAX22288 EV Kit PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION              | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------|-----------------|
-|                 0 | 8/21            | Release for Market Intro | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/21 | Release for Market Intro | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

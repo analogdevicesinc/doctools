@@ -7,22 +7,22 @@ The MAX2374 EV kit is assembled with the MAX2374 and incorporates input and outp
 
 ## Component Suppliers
 
-| SUPPLIER           | PHONE        | FAX          |
-|--------------------|--------------|--------------|
-| EFJohnson          | 402-474-4800 | 402-474-4858 |
-| Kamaya             | 219-489-1533 | 219-489-2261 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| EFJohnson | 402-474-4800 | 402-474-4858 |
+| Kamaya | 219-489-1533 | 219-489-2261 |
 | Murata Electronics | 800-831-9172 | 814-238-0490 |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| C1            |     1 | 2pF ± 0.25pF, 25V min ceramic capacitor (0402) Murata GRM36COG020C050A    |
-| C2, C7        |       | Not installed                                                             |
-| C3, C8, C9    |     3 | 0.01 µ F ± 10%, 10V min ceramic capacitors (0402) Murata GRM36X7R103K016A |
-| C4            |     1 | 5pF ± 0.25pF, 25V min ceramic capacitor (0402) Murata GRM36COG050C050A    |
-| C5            |     1 | 100pF ± 5%, 25V min ceramic capacitor (0402) Murata GRM36COG101J050A      |
-| C6            |     1 | 0.01 µ F ± 10%, 25V min ceramic capacitor (0805) Murata GRM40X7R103K050A  |
-| J1, J2        |     2 | SMA connectors (edge mount) EFJohnson 142-0701-801                        |
-| J3, J4        |     2 | Test points                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 2pF ± 0.25pF, 25V min ceramic capacitor (0402) Murata GRM36COG020C050A |
+| C2, C7 |  | Not installed |
+| C3, C8, C9 | 3 | 0.01 µ F ± 10%, 10V min ceramic capacitors (0402) Murata GRM36X7R103K016A |
+| C4 | 1 | 5pF ± 0.25pF, 25V min ceramic capacitor (0402) Murata GRM36COG050C050A |
+| C5 | 1 | 100pF ± 5%, 25V min ceramic capacitor (0402) Murata GRM36COG101J050A |
+| C6 | 1 | 0.01 µ F ± 10%, 25V min ceramic capacitor (0805) Murata GRM40X7R103K050A |
+| J1, J2 | 2 | SMA connectors (edge mount) EFJohnson 142-0701-801 |
+| J3, J4 | 2 | Test points |
 
 <!-- image -->
 
@@ -36,25 +36,25 @@ The MAX2374 EV kit is assembled with the MAX2374 and incorporates input and outp
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE        | IC PACKAGE   | UCSP TOP MARK   |
-|--------------|--------------------|--------------|-----------------|
-| MAX2374EVKIT | -40 ° C to +85 ° C | 6 UCSP       | AAB 1GB         |
+| PART | TEMP. RANGE | IC PACKAGE | UCSP TOP MARK |
+| - | - | - | - |
+| MAX2374EVKIT | -40 ° C to +85 ° C | 6 UCSP | AAB 1GB |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                          |
-|---------------|-------|--------------------------------------|
-| JU1           |     1 | 2x2 header with one shunt            |
-| JU2           |     1 | 2x4 header with one shunt            |
-| L1            |     1 | 8.2nH inductor Murata LQW1608A8N2D00 |
-| L2            |     1 | 6.8nH inductor LQW1608A6N8C00        |
-| R1            |     1 | 10k Ω ± 1% resistor (0402)           |
-| R2            |     1 | 20k Ω ± 1% resistor (0402)           |
-| R3            |     1 | 43.2k Ω ± 1% resistor (0402)         |
-| R4            |     1 | 10 Ω ± 1% resistor (0402)            |
-| U1            |     1 | MAX2374EBT                           |
-| None          |     1 | MAX2374 circuit board, Rev B         |
-| None          |     1 | MAX2374 data sheet                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1 | 1 | 2x2 header with one shunt |
+| JU2 | 1 | 2x4 header with one shunt |
+| L1 | 1 | 8.2nH inductor Murata LQW1608A8N2D00 |
+| L2 | 1 | 6.8nH inductor LQW1608A6N8C00 |
+| R1 | 1 | 10k Ω ± 1% resistor (0402) |
+| R2 | 1 | 20k Ω ± 1% resistor (0402) |
+| R3 | 1 | 43.2k Ω ± 1% resistor (0402) |
+| R4 | 1 | 10 Ω ± 1% resistor (0402) |
+| U1 | 1 | MAX2374EBT |
+| None | 1 | MAX2374 circuit board, Rev B |
+| None | 1 | MAX2374 data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

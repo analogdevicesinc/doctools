@@ -39,28 +39,28 @@ TMC6140isafullyintegrateduniversal3-phaseMOSFETgatedriverforPMSMservoorBLDCmotor
 
 ## Contents
 
-| 1   | Order Codes                    | Order Codes                                 | 3     |
-|-----|--------------------------------|---------------------------------------------|-------|
-| 2   | Principle of Operation         | Principle of Operation                      | 4     |
-| 3   | Pinout                         | Pinout                                      | 7     |
-| 4   | TMC6140 Pin Table              | TMC6140 Pin Table                           | 8     |
-| 5   | Functional Description 5.1     | Functional Description 5.1                  | 10    |
-|     |                                | MOSFETs and Slope Control . Bridge          | 10    |
-|     | 5.2                            | Tuning the MOSFET . Low Power Modes . . . . | 11    |
-|     | 5.3                            | . . Diagnostics . . . .                     | 14    |
-|     | 5.4 5.5                        | . . . . 3V3                                 | 15    |
-|     | 5.6                            | . . . Switching Regulator . . .             | 17 18 |
-|     |                                | Shunt Resistor Ampli/uniFB01ers . .         |       |
-| 6   | Electrical Characteristics 6.1 | Electrical Characteristics 6.1              | 19 19 |
-|     | 6.2                            | Absolute Maximum Ratings . Range . . . . .  |       |
-|     |                                | Operational DC and Timing                   | 20 20 |
-|     | 6.3                            | . characteristics                           |       |
-| 7   | Package Mechanical Data        | Package Mechanical Data                     | 25    |
-| 8   | Figures Index                  | Figures Index                               | 27    |
-| 9   | Tables Index                   | Tables Index                                | 28    |
-| 10  | Revision History .             | Revision History .                          | 29    |
-|     | 10.1 IC Revision 10.2 Document | . . . . . .                                 | 29 29 |
-|     | . . . . Revision               | . . . . . .                                 |       |
+| 1 | Order Codes | Order Codes | 3 |
+| - | - | - | - |
+| 2 | Principle of Operation | Principle of Operation | 4 |
+| 3 | Pinout | Pinout | 7 |
+| 4 | TMC6140 Pin Table | TMC6140 Pin Table | 8 |
+| 5 | Functional Description 5.1 | Functional Description 5.1 | 10 |
+|  |  | MOSFETs and Slope Control . Bridge | 10 |
+|  | 5.2 | Tuning the MOSFET . Low Power Modes . . . . | 11 |
+|  | 5.3 | . . Diagnostics . . . . | 14 |
+|  | 5.4 5.5 | . . . . 3V3 | 15 |
+|  | 5.6 | . . . Switching Regulator . . . | 17 18 |
+|  |  | Shunt Resistor Ampli/uniFB01ers . . |  |
+| 6 | Electrical Characteristics 6.1 | Electrical Characteristics 6.1 | 19 19 |
+|  | 6.2 | Absolute Maximum Ratings . Range . . . . . |  |
+|  |  | Operational DC and Timing | 20 20 |
+|  | 6.3 | . characteristics |  |
+| 7 | Package Mechanical Data | Package Mechanical Data | 25 |
+| 8 | Figures Index | Figures Index | 27 |
+| 9 | Tables Index | Tables Index | 28 |
+| 10 | Revision History . | Revision History . | 29 |
+|  | 10.1 IC Revision 10.2 Document | . . . . . . | 29 29 |
+|  | . . . . Revision | . . . . . . |  |
 
 <!-- image -->
 
@@ -68,12 +68,12 @@ TMC6140isafullyintegrateduniversal3-phaseMOSFETgatedriverforPMSMservoorBLDCmotor
 
 Order Code
 
-| TMC6140-LA      | 00-0203   | Full functionality, 3 Shunt Ampli/uniFB01er, QFN , 36 pins, 0.5 mmpitch, Tray   | 5 x 6   |
-|-----------------|-----------|---------------------------------------------------------------------------------|---------|
-| TMC6140-LA-T    | 00-0203T  | Full functionality, 3 Shunt Ampli/uniFB01er, QFN , 36 pins, 0.5 mmpitch, Tape   | 5 x 6   |
-| TMC6140-EVAL    | 40-0208   | Evaluation board for TMC6140                                                    | 80 x 85 |
-| LANDUNGSBRUECKE | 40-0167   | Baseboard for TMC6140-EVAL and further boards.                                  | 55 x 85 |
-| ESELSBRUECKE    | 40-0098   | Connector board for plug-in evalua- tion board system.                          | 38 x 61 |
+| TMC6140-LA | 00-0203 | Full functionality, 3 Shunt Ampli/uniFB01er, QFN , 36 pins, 0.5 mmpitch, Tray | 5 x 6 |
+| - | - | - | - |
+| TMC6140-LA-T | 00-0203T | Full functionality, 3 Shunt Ampli/uniFB01er, QFN , 36 pins, 0.5 mmpitch, Tape | 5 x 6 |
+| TMC6140-EVAL | 40-0208 | Evaluation board for TMC6140 | 80 x 85 |
+| LANDUNGSBRUECKE | 40-0167 | Baseboard for TMC6140-EVAL and further boards. | 55 x 85 |
+| ESELSBRUECKE | 40-0098 | Connector board for plug-in evalua- tion board system. | 38 x 61 |
 
 Description
 
@@ -147,50 +147,50 @@ Figure 3: TMC6140-LA pinning QFN, 36 pins, 5 mm x 6 mm, Top view
 
 ## 4 TMC6140 Pin Table
 
-| Pin Name   |   QFN | Type   | Description                                                                                                                                                                                                                                  |
-|------------|-------|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| VS         |    11 |        | Motor supply voltage. Supply of internal regulators. Provide /uniFB01ltering capacity near pin with short loop to GND plane. Must be tied to the positive bridge supply voltage. Severe ringing must be avoided.                             |
-| VDD5       |    12 |        | Output of internal 5Vregulator. Attach100nFcapacitortoGNDnear to pin for best performance. In case VS is /uniFB01xed at 5V, connect VDD5 to VS.                                                                                              |
-| V10        |    33 |        | Output of internal 10V gate voltage regulator and supply pin of low side gate drivers. Attach 4.7 µ F ceramic capacitor to GNDplane near to pin for best performance. Use at least 5...10 times more capacity than for bootstrap capacitors. |
-| VCP        |    32 |        | Supply of internal 10V gate voltage regulator. Connect with VS sup- ply or attach 100nF capacitor for step-up option.                                                                                                                        |
-| SW         |    10 |        | Output of internal 3.3V switching regulator. Connect 15...68 µ H inductor to VCC_IO pin.                                                                                                                                                     |
-| VCC_IO     |    21 |        | Rail voltage input for digital signals. Connect 22...47 µ F capacitance in case internal switching regulator is used.                                                                                                                        |
-| CU         |     9 |        | Bootstrap capacitor positive connection. Tie to U terminal using 470nF...1 µ F, 16V or 25V ceramic capacitor.                                                                                                                                |
-| HSU        |     8 |        | High side gate driver output.                                                                                                                                                                                                                |
-| U          |     7 |        | Bridge center and bootstrap capacitor negative connection. Connect to source pin of HS-MOSFET.                                                                                                                                               |
-| LSU        |     6 |        | Low side gate driver output.                                                                                                                                                                                                                 |
-| CV         |     2 |        | Bootstrap capacitor positive connection. Tie to V terminal using 470nF...1 µ F, 16V or 25V ceramic capacitor.                                                                                                                                |
-| HSV        |     3 |        | High side gate driver output.                                                                                                                                                                                                                |
-| V          |     4 |        | Bridge center and bootstrap capacitor negative connection. Connect to source pin of HS-MOSFET.                                                                                                                                               |
-| LSV        |     5 |        | Low side gate driver output.                                                                                                                                                                                                                 |
-| CW         |    34 |        | Bootstrap capacitor positive connection. Tie to W terminal using 470nF... 1 µ F, 16V or 25V ceramic capacitor.                                                                                                                               |
-| HSW        |    35 |        | High side gate driver output.                                                                                                                                                                                                                |
-| W          |    36 |        | Bridge center and bootstrap capacitor negative connection. Connect to source pin of HS-MOSFET.                                                                                                                                               |
-| LSW        |     1 |        | Low side gate driver output.                                                                                                                                                                                                                 |
-| ENABLE     |    31 | DI     | Positive active enable input. The driver stage will be switched off (all motoroutputs /uniFB02oating) whenthis pin is at low level. Enables Standby after about 420ms. Cycle low to clear DIAG (>5ms).                                       |
+| Pin Name | QFN | Type | Description |
+| - | - | - | - |
+| VS | 11 |  | Motor supply voltage. Supply of internal regulators. Provide /uniFB01ltering capacity near pin with short loop to GND plane. Must be tied to the positive bridge supply voltage. Severe ringing must be avoided. |
+| VDD5 | 12 |  | Output of internal 5Vregulator. Attach100nFcapacitortoGNDnear to pin for best performance. In case VS is /uniFB01xed at 5V, connect VDD5 to VS. |
+| V10 | 33 |  | Output of internal 10V gate voltage regulator and supply pin of low side gate drivers. Attach 4.7 µ F ceramic capacitor to GNDplane near to pin for best performance. Use at least 5...10 times more capacity than for bootstrap capacitors. |
+| VCP | 32 |  | Supply of internal 10V gate voltage regulator. Connect with VS sup- ply or attach 100nF capacitor for step-up option. |
+| SW | 10 |  | Output of internal 3.3V switching regulator. Connect 15...68 µ H inductor to VCC_IO pin. |
+| VCC_IO | 21 |  | Rail voltage input for digital signals. Connect 22...47 µ F capacitance in case internal switching regulator is used. |
+| CU | 9 |  | Bootstrap capacitor positive connection. Tie to U terminal using 470nF...1 µ F, 16V or 25V ceramic capacitor. |
+| HSU | 8 |  | High side gate driver output. |
+| U | 7 |  | Bridge center and bootstrap capacitor negative connection. Connect to source pin of HS-MOSFET. |
+| LSU | 6 |  | Low side gate driver output. |
+| CV | 2 |  | Bootstrap capacitor positive connection. Tie to V terminal using 470nF...1 µ F, 16V or 25V ceramic capacitor. |
+| HSV | 3 |  | High side gate driver output. |
+| V | 4 |  | Bridge center and bootstrap capacitor negative connection. Connect to source pin of HS-MOSFET. |
+| LSV | 5 |  | Low side gate driver output. |
+| CW | 34 |  | Bootstrap capacitor positive connection. Tie to W terminal using 470nF... 1 µ F, 16V or 25V ceramic capacitor. |
+| HSW | 35 |  | High side gate driver output. |
+| W | 36 |  | Bridge center and bootstrap capacitor negative connection. Connect to source pin of HS-MOSFET. |
+| LSW | 1 |  | Low side gate driver output. |
+| ENABLE | 31 | DI | Positive active enable input. The driver stage will be switched off (all motoroutputs /uniFB02oating) whenthis pin is at low level. Enables Standby after about 420ms. Cycle low to clear DIAG (>5ms). |
 
 <!-- image -->
 
-| Pin Name    | QFN   | Type   | Description                                                                                                                                                                                                                      |
-|-------------|-------|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| DIAG        | 20    | DO     | Diagnosis output. High in case no error is detected. Can be used as UART-TxD or simple INTR. Short-to-x events are cleared by cycling ENABLE.                                                                                    |
-| SH_SET      | 19    | AI     | Analog input voltage to de/uniFB01ne short protection threshold. Set to 0 results in switched off high side gate driver outputs.                                                                                                 |
-| DRV_STRONG  | 29    | DI     | Digital driver strength input selection pin. DRV_STRONG=0:0.5A, =1:1.0A.                                                                                                                                                         |
-| UL          | 14    | DI     | Low side control input for U.                                                                                                                                                                                                    |
-| UH          | 13    | DI     | High side control input for U.                                                                                                                                                                                                   |
-| VL          | 16    | DI     | Low side control input for V.                                                                                                                                                                                                    |
-| VH          | 15    | DI     | High side control input for V.                                                                                                                                                                                                   |
-| WL          | 18    | DI     | Low side control input for W.                                                                                                                                                                                                    |
-| WH          | 17    | DI     | High side control input for W.                                                                                                                                                                                                   |
-| LOWGAIN     | 30    | DI     | Digital driver gain selection pin for shunt ampli/uniFB01ers. LOWGAIN=0:gain=50, =1:gain=20.                                                                                                                                     |
-| SI1         | 26    | AI     | 1st analog shunt ampli/uniFB01er input. Do not exceed input limits of 3 V / (2 · gain ) .                                                                                                                                        |
-| SI2         | 27    | AI     | 2nd analog shunt ampli/uniFB01er input. Do not exceed input limits of 3 V / (2 · gain ) .                                                                                                                                        |
-| SI3         | 28    | AI     | 3rd analog shunt ampli/uniFB01er input. Do not exceed input limits of 3 V / (2 · gain ) .                                                                                                                                        |
-| nSI         | 24    | AI     | Shared negative shunt ampli/uniFB01er input. Connect to GND terminal of shunt resistor.                                                                                                                                          |
-| SO1         | 22    | AO     | 1st analog shunt ampli/uniFB01er output, bias=V( VCC _ IO ) / 2: V ( SO 1) = V VCC _ IO / 2+ gain · ( V ( SI 1) - V ( nSI )) .                                                                                                   |
-| SO2         | 23    | AO     | 2nd analog shunt ampli/uniFB01er output, bias=V( VCC _ IO ) / 2: V ( SO 2) = V VCC _ IO / 2+ gain · ( V ( SI 2) - V ( nSI )) .                                                                                                   |
-| SO3         | 25    | AO     | 3rd analog shunt ampli/uniFB01er output, bias=V( VCC _ IO ) / 2: V ( SO 3) = V VCC _ IO / 2+ gain · ( V ( SI 3) - V ( nSI )) .                                                                                                   |
-| Exposed die | -     |        | Connect the exposed die pad to a GND plane. Provide as many as possible vias for heat transfer to GND plane. Serves as GND pin for the low side gate drivers and for digital logic. Ensure low loop induc- tivity to bridge GND. |
+| Pin Name | QFN | Type | Description |
+| - | - | - | - |
+| DIAG | 20 | DO | Diagnosis output. High in case no error is detected. Can be used as UART-TxD or simple INTR. Short-to-x events are cleared by cycling ENABLE. |
+| SH_SET | 19 | AI | Analog input voltage to de/uniFB01ne short protection threshold. Set to 0 results in switched off high side gate driver outputs. |
+| DRV_STRONG | 29 | DI | Digital driver strength input selection pin. DRV_STRONG=0:0.5A, =1:1.0A. |
+| UL | 14 | DI | Low side control input for U. |
+| UH | 13 | DI | High side control input for U. |
+| VL | 16 | DI | Low side control input for V. |
+| VH | 15 | DI | High side control input for V. |
+| WL | 18 | DI | Low side control input for W. |
+| WH | 17 | DI | High side control input for W. |
+| LOWGAIN | 30 | DI | Digital driver gain selection pin for shunt ampli/uniFB01ers. LOWGAIN=0:gain=50, =1:gain=20. |
+| SI1 | 26 | AI | 1st analog shunt ampli/uniFB01er input. Do not exceed input limits of 3 V / (2 · gain ) . |
+| SI2 | 27 | AI | 2nd analog shunt ampli/uniFB01er input. Do not exceed input limits of 3 V / (2 · gain ) . |
+| SI3 | 28 | AI | 3rd analog shunt ampli/uniFB01er input. Do not exceed input limits of 3 V / (2 · gain ) . |
+| nSI | 24 | AI | Shared negative shunt ampli/uniFB01er input. Connect to GND terminal of shunt resistor. |
+| SO1 | 22 | AO | 1st analog shunt ampli/uniFB01er output, bias=V( VCC _ IO ) / 2: V ( SO 1) = V VCC _ IO / 2+ gain · ( V ( SI 1) - V ( nSI )) . |
+| SO2 | 23 | AO | 2nd analog shunt ampli/uniFB01er output, bias=V( VCC _ IO ) / 2: V ( SO 2) = V VCC _ IO / 2+ gain · ( V ( SI 2) - V ( nSI )) . |
+| SO3 | 25 | AO | 3rd analog shunt ampli/uniFB01er output, bias=V( VCC _ IO ) / 2: V ( SO 3) = V VCC _ IO / 2+ gain · ( V ( SI 3) - V ( nSI )) . |
+| Exposed die | - |  | Connect the exposed die pad to a GND plane. Provide as many as possible vias for heat transfer to GND plane. Serves as GND pin for the low side gate drivers and for digital logic. Ensure low loop induc- tivity to bridge GND. |
 
 Table 2: Functional Pin Description
 
@@ -214,11 +214,11 @@ Figure 4: Miller charge determines switching slope
 
 The following table shall serve as a thumb rule for programming the MOSFET driver current (DRV\_STRONG setting) and the selection of gate resistors:
 
-| Typ. Miller Charge [nC]   | DRV_STRONG   | Value of R G [Ohm]   |
-|---------------------------|--------------|----------------------|
-| <10                       | 0            | ≤ 10 (recomended)    |
-| 10...20                   | 0 or 1       | ≤ 5 (optional)       |
-| 20...80                   | 1            | ≤ 2.5 (optional)     |
+| Typ. Miller Charge [nC] | DRV_STRONG | Value of R G [Ohm] |
+| - | - | - |
+| <10 | 0 | ≤ 10 (recomended) |
+| 10...20 | 0 or 1 | ≤ 5 (optional) |
+| 20...80 | 1 | ≤ 2.5 (optional) |
 
 Table 3: Functional Pin Description
 
@@ -369,12 +369,12 @@ The following table depcits exemplary values when using the chopper frequency of
 
 TMC6140 switching regulator provides stable regulation in a wide range of input and output voltages as well as for a wide range of external L/C components. This allows for using standardized capacitance and inductivity values, unless an optimization is desired, e.g. for space critical applications, where the size of external components has to be minimized.
 
-|   Input Voltage [V] |   L SW [ µ H] |   Value of C SW [ µ F] |
-|---------------------|---------------|------------------------|
-|                   5 |            15 |                     22 |
-|                  12 |            33 |                     47 |
-|                  24 |            68 |                     47 |
-|                  30 |            68 |                     47 |
+| Input Voltage [V] | L SW [ µ H] | Value of C SW [ µ F] |
+| - | - | - |
+| 5 | 15 | 22 |
+| 12 | 33 | 47 |
+| 24 | 68 | 47 |
+| 30 | 68 | 47 |
 
 Table 4: 3V3 switching regulator component examples
 
@@ -396,25 +396,25 @@ Figure 12: Shunt Ampli/uniFB01er setup for phase W
 
 The maximum ratings may not be exceeded under any circumstances. Operating the circuit at or near more than one maximum rating at a time for an extended period must be avoided by application design.
 
-| Parameter                                              | Symbol     | Min           | Max               | Unit   |
-|--------------------------------------------------------|------------|---------------|-------------------|--------|
-| Supply voltage operating with inductive load           | V V S      | -0.5          | 33                | V      |
-| Supply and bridge voltage short time peak              | V VSMAX    |               | 33                | V      |
-| Supply voltage for V10 regulator                       | V VCP      | V V S - 0 . 5 | 33                | V      |
-| Peak voltages on U/V/W pins (due to stray inductivity) | V X        | -5            | V V S +6          | V      |
-| Peak voltage on Cxx bootstrap pins                     | V Cx       |               | 45                | V      |
-| Peak voltage on Cxx bootstrap pins relative to BM      | V Cx       |               | V V x +16         | V      |
-| Supply voltage VDD5                                    | V VDD 5    | -0.5          | 5.5               | V      |
-| IO supply voltage                                      | V VCC _ IO | -0.5          | 3.6               | V      |
-| Logic and analog input voltage                         | V I        | -0.5          | V VCC _ IO +0 . 5 | V      |
-| Maximum current to/from digital pins (short time peak) | I IO       |               | +/- 500           | mA     |
-| 5V regulator output current                            | I VDD 5    |               | 60                | mA     |
-| 5V regulator continious power dissipation              | P VDD 5    |               | 0.5               | W      |
-| 10V regulator output current                           | I V 10     |               | 60                | mA     |
-| 10V regulator continious power dissipation             | P V 10     |               | 0.5               | W      |
-| Junction temperature                                   | T J        | -50           | 150               | °C     |
-| Storage temperature                                    | T STG      | -55           | 150               | °C     |
-| ESD protection (HBM / CDM)                             | V ESD      |               | 1500 / 500        | V      |
+| Parameter | Symbol | Min | Max | Unit |
+| - | - | - | - | - |
+| Supply voltage operating with inductive load | V V S | -0.5 | 33 | V |
+| Supply and bridge voltage short time peak | V VSMAX |  | 33 | V |
+| Supply voltage for V10 regulator | V VCP | V V S - 0 . 5 | 33 | V |
+| Peak voltages on U/V/W pins (due to stray inductivity) | V X | -5 | V V S +6 | V |
+| Peak voltage on Cxx bootstrap pins | V Cx |  | 45 | V |
+| Peak voltage on Cxx bootstrap pins relative to BM | V Cx |  | V V x +16 | V |
+| Supply voltage VDD5 | V VDD 5 | -0.5 | 5.5 | V |
+| IO supply voltage | V VCC _ IO | -0.5 | 3.6 | V |
+| Logic and analog input voltage | V I | -0.5 | V VCC _ IO +0 . 5 | V |
+| Maximum current to/from digital pins (short time peak) | I IO |  | +/- 500 | mA |
+| 5V regulator output current | I VDD 5 |  | 60 | mA |
+| 5V regulator continious power dissipation | P VDD 5 |  | 0.5 | W |
+| 10V regulator output current | I V 10 |  | 60 | mA |
+| 10V regulator continious power dissipation | P V 10 |  | 0.5 | W |
+| Junction temperature | T J | -50 | 150 | °C |
+| Storage temperature | T STG | -55 | 150 | °C |
+| ESD protection (HBM / CDM) | V ESD |  | 1500 / 500 | V |
 
 Table 5: Absolute Maximum Ratings
 
@@ -424,111 +424,111 @@ Table 5: Absolute Maximum Ratings
 
 Table 6: Operational Range
 
-| Parameter                                   | Symbol     | Min   |   Max | Unit   |
-|---------------------------------------------|------------|-------|-------|--------|
-| Junction temperature                        | T J        | -40   | 125   | °C     |
-| Supply voltage for motor and bridge         | V V S      | 5     |  30   | V      |
-| Supply voltage for V10 regulator            | V VCP      | V V S |  30   | V      |
-| IO supply voltage                           | V VCC _ IO | 3.0   |   3.6 | V      |
-| Supply voltage VDD5 (internally generated)  | V VDD 5    | 4.5   |   5.5 | V      |
-| 10V regulator output (internally generated) | V V 10     | 9.5   |  10.5 | V      |
+| Parameter | Symbol | Min | Max | Unit |
+| - | - | - | - | - |
+| Junction temperature | T J | -40 | 125 | °C |
+| Supply voltage for motor and bridge | V V S | 5 | 30 | V |
+| Supply voltage for V10 regulator | V VCP | V V S | 30 | V |
+| IO supply voltage | V VCC _ IO | 3.0 | 3.6 | V |
+| Supply voltage VDD5 (internally generated) | V VDD 5 | 4.5 | 5.5 | V |
+| 10V regulator output (internally generated) | V V 10 | 9.5 | 10.5 | V |
 
 ## 6.3 DC and Timing characteristics
 
-| Parameter                                                 | Symbol   | Condition    | Min   | Typ   |   Max | Unit   |
-|-----------------------------------------------------------|----------|--------------|-------|-------|-------|--------|
-| Total supply current, no Low Power mode, no active driver | I V S    | V V S = 24 V |       | 4     |  6    | mA     |
-| Total supply current, Low Power mode 1 , no active driver | I V S    | V V S = 24 V |       | 1     |  1.25 | mA     |
-| Total supply current, Low Power mode 0 , no active driver | I V S    | V V S = 24 V |       | 0.2   |  0.25 | mA     |
-| Internal current consumption from VDD5                    | I V S    | V V S = 24 V |       |       |  4    | mA     |
+| Parameter | Symbol | Condition | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| Total supply current, no Low Power mode, no active driver | I V S | V V S = 24 V |  | 4 | 6 | mA |
+| Total supply current, Low Power mode 1 , no active driver | I V S | V V S = 24 V |  | 1 | 1.25 | mA |
+| Total supply current, Low Power mode 0 , no active driver | I V S | V V S = 24 V |  | 0.2 | 0.25 | mA |
+| Internal current consumption from VDD5 | I V S | V V S = 24 V |  |  | 4 | mA |
 
 Table 7: Power Supply Current DC characteristics
 
 <!-- image -->
 
-| Parameter                                                   | Symbol            | Condition                 | Min   | Typ      | Max   | Unit   |
-|-------------------------------------------------------------|-------------------|---------------------------|-------|----------|-------|--------|
-| RDSON low side                                              | R ONL             | Gate off, DRV_STRONG=1    |       | 1.8      | 2.0   | Ohm    |
-| RDSON high side                                             | R ONH             | Gate off, DRV_STRONG=1    |       | 1.2      | 2.0   | Ohm    |
-| Gate Drive current low side, MOSFET turning on at 3V V GS   | I LON 0 I LON 1   | DRV_STRONG=0 DRV_STRONG=1 |       | 450 850  |       | mA mA  |
-| Gate Drive current high side, MOSFET turning on at 3V V GS  | I HON 0 I HON 1   | DRV_STRONG=0 DRV_STRONG=1 |       | 450 850  |       | mA mA  |
-| Gate Drive current low side, MOSFET turning off at 3V V GS  | I LOFF 0 I LOFF 1 | DRV_STRONG=0 DRV_STRONG=1 |       | 650 1250 |       | mA mA  |
-| Gate Drive current high side, MOSFET turning off at 3V V GS | I HOFF 0 I HOFF 1 | DRV_STRONG=0 DRV_STRONG=1 |       | 700 1250 |       | mA mA  |
+| Parameter | Symbol | Condition | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| RDSON low side | R ONL | Gate off, DRV_STRONG=1 |  | 1.8 | 2.0 | Ohm |
+| RDSON high side | R ONH | Gate off, DRV_STRONG=1 |  | 1.2 | 2.0 | Ohm |
+| Gate Drive current low side, MOSFET turning on at 3V V GS | I LON 0 I LON 1 | DRV_STRONG=0 DRV_STRONG=1 |  | 450 850 |  | mA mA |
+| Gate Drive current high side, MOSFET turning on at 3V V GS | I HON 0 I HON 1 | DRV_STRONG=0 DRV_STRONG=1 |  | 450 850 |  | mA mA |
+| Gate Drive current low side, MOSFET turning off at 3V V GS | I LOFF 0 I LOFF 1 | DRV_STRONG=0 DRV_STRONG=1 |  | 650 1250 |  | mA mA |
+| Gate Drive current high side, MOSFET turning off at 3V V GS | I HOFF 0 I HOFF 1 | DRV_STRONG=0 DRV_STRONG=1 |  | 700 1250 |  | mA mA |
 
 Table 8: Motor Driver Timing and DC characteristics
 
-| Parameter                                                                                | Symbol                  | Condition                 | Min   | Typ    | Max   | Unit   |
-|------------------------------------------------------------------------------------------|-------------------------|---------------------------|-------|--------|-------|--------|
-| Low side on reaction delay time                                                          | t DLYLON 0 t DLYLON 1   | DRV_STRONG=0 DRV_STRONG=1 |       | 120 90 |       | ns ns  |
-| Low side off reaction delay time                                                         | t DLYLOFF 0 t DLYLOFF 1 | DRV_STRONG=0 DRV_STRONG=1 |       | 90 90  |       | ns ns  |
-| High side on reaction delay time                                                         | t DLYLON 0 t DLYLON 1   | DRV_STRONG=0 DRV_STRONG=1 |       | 150 90 |       | ns ns  |
-| High side off reaction delay time                                                        | t DLYLOFF 0 t DLYLOFF 1 | DRV_STRONG=0 DRV_STRONG=1 |       | 120 90 |       | ns ns  |
-| Matching difference delay time High side off to low side on Low side off to high side on | t DLYM                  |                           |       |        | 15    | ns     |
-| Switch off time of LSx/HSx output af- ter disabling ENABLE                               | t DIS                   |                           |       |        | 400   | ns     |
+| Parameter | Symbol | Condition | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| Low side on reaction delay time | t DLYLON 0 t DLYLON 1 | DRV_STRONG=0 DRV_STRONG=1 |  | 120 90 |  | ns ns |
+| Low side off reaction delay time | t DLYLOFF 0 t DLYLOFF 1 | DRV_STRONG=0 DRV_STRONG=1 |  | 90 90 |  | ns ns |
+| High side on reaction delay time | t DLYLON 0 t DLYLON 1 | DRV_STRONG=0 DRV_STRONG=1 |  | 150 90 |  | ns ns |
+| High side off reaction delay time | t DLYLOFF 0 t DLYLOFF 1 | DRV_STRONG=0 DRV_STRONG=1 |  | 120 90 |  | ns ns |
+| Matching difference delay time High side off to low side on Low side off to high side on | t DLYM |  |  |  | 15 | ns |
+| Switch off time of LSx/HSx output af- ter disabling ENABLE | t DIS |  |  |  | 400 | ns |
 
 Table 9: Reaction delay times from input signal change to start gate driver output change
 
 <!-- image -->
 
-| Parameter                                                         | Symbol        | Condition         | Min   |    Typ | Max   | Unit   |
-|-------------------------------------------------------------------|---------------|-------------------|-------|--------|-------|--------|
-| Short-to-VS voltage limit                                         | V V S 2 V S   | SH_SET=2.5 V      | 1.0   |   1.25 | 1.5   | V      |
-| during brake mode                                                 | V V S 2 V S B | SH_SET=0 V        | 0.75  |   1    | 1.25  | V      |
-| Short-to-GND voltage limit                                        | t V S 2 G     | SH_SET=2.5 V      | 1.0   |   1.25 | 1.5   | V      |
-| Short-to-VS delay                                                 | t TS 2 V S    | SH_SET=0          | 1.3   |   1.8  | 2.5   | µ s    |
-| Short-to-GND delay                                                | t TS 2 G      | SH_SET=0          | 1.8   |   2.2  | 2.7   | µ s    |
-| Undervoltage VS threshold for DIAG error output (UVVS /uniFB02ag) | V UVVS        | V V S falling     | 6.7   |   6.9  |       | V      |
-| V VDD 5 threshold for internal reset                              | V UV 5        | V VDD 5 rising    |       |   3.7  | 4.0   | V      |
-| V VCC _ IO threshold for internal reset                           | V VCC _ IO    | V VCC _ IO rising |       |   1.9  | 2.5   | V      |
-| Overtemperature prewarning                                        | T OTPW        | Temp rising       | 105   | 120    | 135   | °C     |
-| Overtemperature warning                                           | T OT          | Temp rising       | 135   | 150    | 165   | °C     |
+| Parameter | Symbol | Condition | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| Short-to-VS voltage limit | V V S 2 V S | SH_SET=2.5 V | 1.0 | 1.25 | 1.5 | V |
+| during brake mode | V V S 2 V S B | SH_SET=0 V | 0.75 | 1 | 1.25 | V |
+| Short-to-GND voltage limit | t V S 2 G | SH_SET=2.5 V | 1.0 | 1.25 | 1.5 | V |
+| Short-to-VS delay | t TS 2 V S | SH_SET=0 | 1.3 | 1.8 | 2.5 | µ s |
+| Short-to-GND delay | t TS 2 G | SH_SET=0 | 1.8 | 2.2 | 2.7 | µ s |
+| Undervoltage VS threshold for DIAG error output (UVVS /uniFB02ag) | V UVVS | V V S falling | 6.7 | 6.9 |  | V |
+| V VDD 5 threshold for internal reset | V UV 5 | V VDD 5 rising |  | 3.7 | 4.0 | V |
+| V VCC _ IO threshold for internal reset | V VCC _ IO | V VCC _ IO rising |  | 1.9 | 2.5 | V |
+| Overtemperature prewarning | T OTPW | Temp rising | 105 | 120 | 135 | °C |
+| Overtemperature warning | T OT | Temp rising | 135 | 150 | 165 | °C |
 
 Table 10: Detection DC characteristics
 
-| Parameter                                                 | Symbol   | Condition        | Min   | Typ   | Max    | Unit   |
-|-----------------------------------------------------------|----------|------------------|-------|-------|--------|--------|
-| UART-Frequency of DIAG output                             | f UART   | Any error        | 6.5   | 9.6   | 14.5   | kHz    |
-| Deviation of DIAG output frequency over temperature       | f DEVUT  | T J = full range |       |       | +/-300 | Hz     |
-| StartdelayofLowPowerMode0/1af- ter falling edge of ENABLE | t STDBY  |                  | 290   | 470   | 590    | ms     |
-| Delay to clear Short-to-x event (ENABLE=0)                | t CLR    |                  | 5     |       |        | ms     |
+| Parameter | Symbol | Condition | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| UART-Frequency of DIAG output | f UART | Any error | 6.5 | 9.6 | 14.5 | kHz |
+| Deviation of DIAG output frequency over temperature | f DEVUT | T J = full range |  |  | +/-300 | Hz |
+| StartdelayofLowPowerMode0/1af- ter falling edge of ENABLE | t STDBY |  | 290 | 470 | 590 | ms |
+| Delay to clear Short-to-x event (ENABLE=0) | t CLR |  | 5 |  |  | ms |
 
 Table 11: DIAG and Low Power Mode Timing
 
 <!-- image -->
 
-| Parameter                                  | Symbol   | Condition        | Min   | Typ    | Max    | Unit   |
-|--------------------------------------------|----------|------------------|-------|--------|--------|--------|
-| Input offset                               | V INOFF  | T J = 25°C       | 0.15  | 0.2    | 0.25   | mV     |
-| Deviation of input offset over temperature | V DEVST  | T J = full range |       | +/-0.1 | +/-0.2 | mV     |
-| Input resistor                             | V INRES  | T J = 25°C       | 48    | 60     | 72     | kOhm   |
-| Output resistor                            | V INRES  | T J = 25°C       | 240   | 300    | 360    | Ohm    |
-| Low Gain (LOWGAIN=1)                       | G LOW    | T J = 25°C       | 19.0  | 19.8   | 20.0   |        |
-| Deviation of low gain over temperature     | V DEVGL  | T J = full range |       | +/-0.1 | +/-0.2 |        |
-| High Gain (LOWGAIN=0)                      | G HIGH   | T J = 25°C       | 49    | 49.5   |        |        |
-| Deviation of high gain over temperature    | V DEVGH  | T J = full range |       | +/-0.5 | +/-1.0 |        |
+| Parameter | Symbol | Condition | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| Input offset | V INOFF | T J = 25°C | 0.15 | 0.2 | 0.25 | mV |
+| Deviation of input offset over temperature | V DEVST | T J = full range |  | +/-0.1 | +/-0.2 | mV |
+| Input resistor | V INRES | T J = 25°C | 48 | 60 | 72 | kOhm |
+| Output resistor | V INRES | T J = 25°C | 240 | 300 | 360 | Ohm |
+| Low Gain (LOWGAIN=1) | G LOW | T J = 25°C | 19.0 | 19.8 | 20.0 |  |
+| Deviation of low gain over temperature | V DEVGL | T J = full range |  | +/-0.1 | +/-0.2 |  |
+| High Gain (LOWGAIN=0) | G HIGH | T J = 25°C | 49 | 49.5 |  |  |
+| Deviation of high gain over temperature | V DEVGH | T J = full range |  | +/-0.5 | +/-1.0 |  |
 
 Table 12: Shunt Resistor Ampli/uniFB01er DC characteristics
 
 <!-- image -->
 
-| Parameter                                                   | Symbol      | Condition            | Min   | Typ   | Max   | Unit   |
-|-------------------------------------------------------------|-------------|----------------------|-------|-------|-------|--------|
-| 5V regulator output voltage                                 | V VDD 5     | T J = 25°C           | 4.75  | 5.0   | 5.25  | V      |
-| Deviation of 5V regulator output over temperature           | V DEV 5 T   | T J = full range     |       | +/-5  | +/-50 | mV     |
-| Deviation of 5V regulator output over supply voltage        | V DEV 5 S   | V V S = full range   |       |       | +/-20 | mV     |
-| 10V regulator output voltage                                | V V 10      | T J = 25 °C          | 9.5   | 10.0  | 10.5  | V      |
-| Deviation of 10V regulator output over temperature          | V DEV 10 T  | V V S = full range   |       | +/-10 | +/-50 | mV     |
-| Deviation of 10V regulator output over supply voltage       | V DEV 10 S  | V V S = 10 V ...33 V |       |       | +/-20 | mV     |
-| 3V3 regulator output                                        | V 3 V 3     | T J = 25°C           | 3.1   | 3.3   | 3.5   | V      |
-| Deviation of 3V3 regulator output over temperature          | V DEV 3 T   | T J = full range     |       | +/-5  | +/-20 | mV     |
-| Deviation of 3V3 regulator output over supply voltage       | V DEV 3 S   | V V S = full range   |       |       | +/-50 | mV     |
-| RDSON power switch                                          | R ON 3 V 3  | T J = 25°C           |       | 1.2   | 1.6   | Ohm    |
-| Overcurrent protection activation threshold                 | I OVB       | Output current       | 800   | 1200  | 1600  | mA     |
-| Oscillator frequency                                        | f BUCK      |                      | 520   | 650   | 820   | kHz    |
-| 3V3 regulator duty cycle limit                              | cycle Limit |                      |       | 83    |       | %      |
-| Schottky diode forward voltage                              | V SDF       | I = 350 mA           |       | 0.6   | 0.8   | V      |
-| Internal Schottky diode maximum current                     | I SDI       |                      |       | 0.1   | 0.12  | A      |
-| Start delay of buck converter after ris- ing edge of ENABLE | t START     |                      |       |       | 1     | ms     |
+| Parameter | Symbol | Condition | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| 5V regulator output voltage | V VDD 5 | T J = 25°C | 4.75 | 5.0 | 5.25 | V |
+| Deviation of 5V regulator output over temperature | V DEV 5 T | T J = full range |  | +/-5 | +/-50 | mV |
+| Deviation of 5V regulator output over supply voltage | V DEV 5 S | V V S = full range |  |  | +/-20 | mV |
+| 10V regulator output voltage | V V 10 | T J = 25 °C | 9.5 | 10.0 | 10.5 | V |
+| Deviation of 10V regulator output over temperature | V DEV 10 T | V V S = full range |  | +/-10 | +/-50 | mV |
+| Deviation of 10V regulator output over supply voltage | V DEV 10 S | V V S = 10 V ...33 V |  |  | +/-20 | mV |
+| 3V3 regulator output | V 3 V 3 | T J = 25°C | 3.1 | 3.3 | 3.5 | V |
+| Deviation of 3V3 regulator output over temperature | V DEV 3 T | T J = full range |  | +/-5 | +/-20 | mV |
+| Deviation of 3V3 regulator output over supply voltage | V DEV 3 S | V V S = full range |  |  | +/-50 | mV |
+| RDSON power switch | R ON 3 V 3 | T J = 25°C |  | 1.2 | 1.6 | Ohm |
+| Overcurrent protection activation threshold | I OVB | Output current | 800 | 1200 | 1600 | mA |
+| Oscillator frequency | f BUCK |  | 520 | 650 | 820 | kHz |
+| 3V3 regulator duty cycle limit | cycle Limit |  |  | 83 |  | % |
+| Schottky diode forward voltage | V SDF | I = 350 mA |  | 0.6 | 0.8 | V |
+| Internal Schottky diode maximum current | I SDI |  |  | 0.1 | 0.12 | A |
+| Start delay of buck converter after ris- ing edge of ENABLE | t START |  |  |  | 1 | ms |
 
 Table 13: Regulator DC and Timing characteristics
 
@@ -544,24 +544,24 @@ Figure 13: QFN36 Package Dimensions
 
 <!-- image -->
 
-| Description            | Dimension [mm]   | Min       | Typ       | Max       |
-|------------------------|------------------|-----------|-----------|-----------|
-| Total Thickness        | A                | 0.80      | 0.85      | 0.90      |
-| Stand Off              | A1               | 0.00      | 0.035     | 0.05      |
-| Mold Thickness         | A2               | -         | 0.65      | -         |
-| L/F Thickness          | A3               | 0.203 REF | 0.203 REF | 0.203 REF |
-| Lead Width             | b                | 0.20      | 0.25      | 0.30      |
-| Body Width             | D                | 5 BSC     | 5 BSC     | 5 BSC     |
-| Body Length            | E                | 6 BSC     | 6 BSC     | 6 BSC     |
-| Lead Pitch             | e                | 0.5 BSC   | 0.5 BSC   | 0.5 BSC   |
-| EP Size                | J                | 3.5       | 3.6       | 3.7       |
-| EP Size                | K                | 4.0       | 4.1       | 4.2       |
-| Lead Length            | L                | 0.35      | 0.40      | 0.45      |
-| Package Edge Tolerance | aaa              | 0.1       | 0.1       | 0.1       |
-| Mold Flatness          | bbb              | 0.1       | 0.1       | 0.1       |
-| Coplanarity            | ccc              | 0.08      | 0.08      | 0.08      |
-| Lead Offset            | ddd              | 0.1       | 0.1       | 0.1       |
-| Exposed Pad Offset     | eee              | 0.1       | 0.1       | 0.1       |
+| Description | Dimension [mm] | Min | Typ | Max |
+| - | - | - | - | - |
+| Total Thickness | A | 0.80 | 0.85 | 0.90 |
+| Stand Off | A1 | 0.00 | 0.035 | 0.05 |
+| Mold Thickness | A2 | - | 0.65 | - |
+| L/F Thickness | A3 | 0.203 REF | 0.203 REF | 0.203 REF |
+| Lead Width | b | 0.20 | 0.25 | 0.30 |
+| Body Width | D | 5 BSC | 5 BSC | 5 BSC |
+| Body Length | E | 6 BSC | 6 BSC | 6 BSC |
+| Lead Pitch | e | 0.5 BSC | 0.5 BSC | 0.5 BSC |
+| EP Size | J | 3.5 | 3.6 | 3.7 |
+| EP Size | K | 4.0 | 4.1 | 4.2 |
+| Lead Length | L | 0.35 | 0.40 | 0.45 |
+| Package Edge Tolerance | aaa | 0.1 | 0.1 | 0.1 |
+| Mold Flatness | bbb | 0.1 | 0.1 | 0.1 |
+| Coplanarity | ccc | 0.08 | 0.08 | 0.08 |
+| Lead Offset | ddd | 0.1 | 0.1 | 0.1 |
+| Exposed Pad Offset | eee | 0.1 | 0.1 | 0.1 |
 
 Table 14: QFN36 Package Dimensionsin mm
 
@@ -569,15 +569,15 @@ Table 14: QFN36 Package Dimensionsin mm
 
 ## 8 Figures Index
 
-|    |                                                                               |       | 7     | off condition . . . . . . . . . .                          |       |
-|----|-------------------------------------------------------------------------------|-------|-------|------------------------------------------------------------|-------|
-| 2  | Optional step-up converter for VCP,                                           |       |       | Safe                                                       | 12    |
-|    | * minimal load at VCC_IO is required, ** optional resistor to limit switching |       | 8 9   | Low Power Modes . . . . . . . . . DIAG Output . . .        | 14    |
-|    | reg-                                                                          |       |       | . . . . . . . .                                            | 15 16 |
-| 3  | ulator load peak current (e.g. 10 Ohm) TMC6140-LA pinning QFN36 . . . . .     | 5 7   | 10 11 | . . SH_SET con/uniFB01guration . . . . . . 3V3 Switching   | 17    |
-| 4  | Miller charge schematic . .                                                   |       |       | . . Regulator                                              |       |
-|    | . . . . . . Bridge protection                                                 | 10 11 | 12    | . . . . . . Shunt Ampli/uniFB01er setup for phaseW . . . . | 18    |
-| 5  | options . . . . . . .                                                         |       | 13    | QFN36 Package Dimensions                                   | 25    |
+|  |  |  | 7 | off condition . . . . . . . . . . |  |
+| - | - | - | - | - | - |
+| 2 | Optional step-up converter for VCP, |  |  | Safe | 12 |
+|  | * minimal load at VCC_IO is required, ** optional resistor to limit switching |  | 8 9 | Low Power Modes . . . . . . . . . DIAG Output . . . | 14 |
+|  | reg- |  |  | . . . . . . . . | 15 16 |
+| 3 | ulator load peak current (e.g. 10 Ohm) TMC6140-LA pinning QFN36 . . . . . | 5 7 | 10 11 | . . SH_SET con/uniFB01guration . . . . . . 3V3 Switching | 17 |
+| 4 | Miller charge schematic . . |  |  | . . Regulator |  |
+|  | . . . . . . Bridge protection | 10 11 | 12 | . . . . . . Shunt Ampli/uniFB01er setup for phaseW . . . . | 18 |
+| 5 | options . . . . . . . |  | 13 | QFN36 Package Dimensions | 25 |
 
 Ringing DRV\_STRONG=0 . . . . . .
 
@@ -619,16 +619,16 @@ Standard application
 
 ## 9 Tables Index
 
-| 2   | Functional Pin Description . . . . . . .                                                        | 9   |       | nal change to start gate driver output change . . . . . . . . . . . . . . . . . . . . . . .   | 21    |
-|-----|-------------------------------------------------------------------------------------------------|-----|-------|-----------------------------------------------------------------------------------------------|-------|
-| 3   | Functional Pin Description                                                                      | 10  | 10    |                                                                                               |       |
-| 4   | . . . . . . . 3V3 Switching Regulator Components . . . . . .                                    | 17  | 11    | Detection DC characteristics DIAG and Low Power Mode .                                        | 22 22 |
-| 5   | Absolute Maximum Ratings . . . . .                                                              | 19  |       | Timing                                                                                        |       |
-| 6   | Operational                                                                                     | 20  | 12    | Shunt Resistor Ampli/uniFB01er DC charac- teristics . . . . . . . . . . . . . . . . . .       | 23    |
-|     | Range                                                                                           |     |       |                                                                                               | 24    |
-| 7   | . . . . . . Power Supply Current DC characteris- tics . . . . . . . . . . . . . . . . . . . . . | 20  | 13 14 | Regulator DCandTiming characteristics QFN36 Package Dimensionsinmm . . . . . . . . . . .      | 26    |
-| 8   | Motor Driver Timing and DC charac- teristics . . . . . . . . . . . . . . . . . .                |     | 15    | IC Revision . . . . . . . .                                                                   | 29 29 |
-|     |                                                                                                 | 21  | 16    | . . . . . . . Document Revision . . .                                                         |       |
+| 2 | Functional Pin Description . . . . . . . | 9 |  | nal change to start gate driver output change . . . . . . . . . . . . . . . . . . . . . . . | 21 |
+| - | - | - | - | - | - |
+| 3 | Functional Pin Description | 10 | 10 |  |  |
+| 4 | . . . . . . . 3V3 Switching Regulator Components . . . . . . | 17 | 11 | Detection DC characteristics DIAG and Low Power Mode . | 22 22 |
+| 5 | Absolute Maximum Ratings . . . . . | 19 |  | Timing |  |
+| 6 | Operational | 20 | 12 | Shunt Resistor Ampli/uniFB01er DC charac- teristics . . . . . . . . . . . . . . . . . . | 23 |
+|  | Range |  |  |  | 24 |
+| 7 | . . . . . . Power Supply Current DC characteris- tics . . . . . . . . . . . . . . . . . . . . . | 20 | 13 14 | Regulator DCandTiming characteristics QFN36 Package Dimensionsinmm . . . . . . . . . . . | 26 |
+| 8 | Motor Driver Timing and DC charac- teristics . . . . . . . . . . . . . . . . . . |  | 15 | IC Revision . . . . . . . . | 29 29 |
+|  |  | 21 | 16 | . . . . . . . Document Revision . . . |  |
 
 Reaction delay times from input sig-
 
@@ -690,18 +690,18 @@ Date
 
 Author
 
-| V1.0   | 2021-JUN-10   | HS   | Initial version                                                     |
-|--------|---------------|------|---------------------------------------------------------------------|
-| V1.01  | 2021-JUL-09   | HS   | Added hint to use external diodes for an increased duty cycle limit |
-| V1.02  | 2021-SEP-27   | HS   | Corrected errorneous connections of Cx pins in Figure 1             |
-| V1.03  | 2021-OCT-15   | HS   | Updated short spec block diagram                                    |
+| V1.0 | 2021-JUN-10 | HS | Initial version |
+| - | - | - | - |
+| V1.01 | 2021-JUL-09 | HS | Added hint to use external diodes for an increased duty cycle limit |
+| V1.02 | 2021-SEP-27 | HS | Corrected errorneous connections of Cx pins in Figure 1 |
+| V1.03 | 2021-OCT-15 | HS | Updated short spec block diagram |
 
 Description
 
 Table 15: IC Revision
 
-| V1.0   | 2021-MAY-17   | HS   | TMC6140-LA release   |
-|--------|---------------|------|----------------------|
+| V1.0 | 2021-MAY-17 | HS | TMC6140-LA release |
+| - | - | - | - |
 
 Description
 

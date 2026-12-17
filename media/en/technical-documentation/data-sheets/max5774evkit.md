@@ -9,14 +9,14 @@ The MAX5774 EV kit includes Windows ® 2000/XP ® and Windows Vista ® (32-bit)-
 
 The MAX5774 EV kit can also evaluate the MAX5773 and MAX5775. The MAX5773 has a 0 to +10V range, and the MAX5775 has a -5V to +5V range. To evaluate the  MAX5773  or  MAX5775,  replace  U1  with  a MAX5773UCB+ or MAX5775UCB+.
 
-| DESIGNATION                                     |   QTY | DESCRIPTION                                                                             |
-|-------------------------------------------------|-------|-----------------------------------------------------------------------------------------|
-| C1, C3-C10, C17, C21, C23, C25, C26, C48        |    15 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K Murata GRM188R71C104K  |
-| C2, C13, C15, C27, C28, C29                     |     6 | 10µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106K                     |
-| C11, C12                                        |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J or Murata GRM1885C1H100J |
-| C14, C16, C31, C33, C36, C37, C39, C40, C43-C47 |    13 | 1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K                       |
-| C18, C19                                        |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J                          |
-| C20                                             |     1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H332K                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3-C10, C17, C21, C23, C25, C26, C48 | 15 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K Murata GRM188R71C104K |
+| C2, C13, C15, C27, C28, C29 | 6 | 10µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106K |
+| C11, C12 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J or Murata GRM1885C1H100J |
+| C14, C16, C31, C33, C36, C37, C39, C40, C43-C47 | 13 | 1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K |
+| C18, C19 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J |
+| C20 | 1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H332K |
 
 SPI is a trademark of Motorola, Inc.
 
@@ -38,83 +38,83 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5774EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                         |
-|-------------------------|-------|---------------------------------------------------------------------|
-| C22                     |     1 | 0.01µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C103K |
-| C24, C35, C38, C41, C42 |     0 | Not installed, ceramic capacitors (0603)                            |
-| C30                     |     1 | 10µF ±10%, 16V X5R ceramic capacitor (0805) Murata GRM21BR61C106K   |
-| C32                     |     1 | 100pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J   |
-| C34                     |     1 | 47pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H470J    |
-| D1                      |     1 | Green LED (0603) Panasonic LNJ314G8TRA                              |
-| J1                      |     1 | Dual-row (2 x 10) 20-pin header                                     |
-| J2, J3                  |     2 | Dual-row (2 x 11) 22-pin headers                                    |
-| J4                      |     1 | 8-pin header                                                        |
-| J5                      |     1 | Dual-row (2 x 5) 10-pin header                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C22 | 1 | 0.01µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C103K |
+| C24, C35, C38, C41, C42 | 0 | Not installed, ceramic capacitors (0603) |
+| C30 | 1 | 10µF ±10%, 16V X5R ceramic capacitor (0805) Murata GRM21BR61C106K |
+| C32 | 1 | 100pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J |
+| C34 | 1 | 47pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H470J |
+| D1 | 1 | Green LED (0603) Panasonic LNJ314G8TRA |
+| J1 | 1 | Dual-row (2 x 10) 20-pin header |
+| J2, J3 | 2 | Dual-row (2 x 11) 22-pin headers |
+| J4 | 1 | 8-pin header |
+| J5 | 1 | Dual-row (2 x 5) 10-pin header |
 
 ## MAX5774 Evaluation Kit
 
-| DESIGNATION         |   QTY | DESCRIPTION                                        |
-|---------------------|-------|----------------------------------------------------|
-| J6                  |     1 | 4-pin header                                       |
-| JU1                 |     1 | 3-pin header                                       |
-| JU2, JU3, JU4       |     3 | 2-pin headers                                      |
-| JU5                 |     0 | Not installed, 2-pin header                        |
-| L1, L2, L3          |     3 | Ferrite chip bead, (0805) Murata BLM21AG102SN1     |
-| R1, R8, R9, R12-R15 |     0 | Not installed, resistors (0603)                    |
-| R2                  |     1 | 220 Ω ±5% resistor (0603)                          |
-| R3                  |     1 | 10k Ω ±5% resistor (0603)                          |
-| R4                  |     1 | 2.2k Ω ±5% resistor (0603)                         |
-| R5                  |     1 | 1.5k Ω ±5% resistor (0603)                         |
-| R6, R7              |     2 | 27 Ω ±5% resistors (0603)                          |
-| R10                 |     1 | 20k Ω ±5% resistor (0603)                          |
-| R11                 |     1 | 200k Ω ±5% resistor (0603)                         |
-| U1                  |     1 | 32-channel, 14-bit DAC (64 TQFP) Maxim MAX5774UCB+ |
-| U2                  |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+   |
-| U3                  |     1 | 93C46 type 3-wire EEPROM (8 SO)                    |
-| U4                  |     1 | UART-to-USB converter (32 TQFP)                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J6 | 1 | 4-pin header |
+| JU1 | 1 | 3-pin header |
+| JU2, JU3, JU4 | 3 | 2-pin headers |
+| JU5 | 0 | Not installed, 2-pin header |
+| L1, L2, L3 | 3 | Ferrite chip bead, (0805) Murata BLM21AG102SN1 |
+| R1, R8, R9, R12-R15 | 0 | Not installed, resistors (0603) |
+| R2 | 1 | 220 Ω ±5% resistor (0603) |
+| R3 | 1 | 10k Ω ±5% resistor (0603) |
+| R4 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R5 | 1 | 1.5k Ω ±5% resistor (0603) |
+| R6, R7 | 2 | 27 Ω ±5% resistors (0603) |
+| R10 | 1 | 20k Ω ±5% resistor (0603) |
+| R11 | 1 | 200k Ω ±5% resistor (0603) |
+| U1 | 1 | 32-channel, 14-bit DAC (64 TQFP) Maxim MAX5774UCB+ |
+| U2 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U3 | 1 | 93C46 type 3-wire EEPROM (8 SO) |
+| U4 | 1 | UART-to-USB converter (32 TQFP) |
 
 ## Component List (continued)
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| U5            |     1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+ (Top Mark: AEI)         |
-| U6            |     1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+ (Top Mark: ADV)         |
-| U7            |     1 | Dual-level translator (8 SOT23) Maxim MAX3373EEKA+ (Top Mark: AAKS) |
-| U8            |     1 | Quad-level translator (14 TSSOP) Maxim MAX3378EEUD+                 |
-| U9            |     1 | 3V regulator (5 SC70) Maxim MAX8510EXK30+ (Top Mark: ADT)           |
-| USB           |     1 | USB series type-B right-angle PC- mount receptacle                  |
-| Y1            |     1 | 16MHz crystal                                                       |
-| Y2            |     1 | 6MHz crystal                                                        |
-| -             |     4 | Shunts (JU1-JU4)                                                    |
-| -             |     1 | PCB: MAX5774 EVALUATION KIT+                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U5 | 1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+ (Top Mark: AEI) |
+| U6 | 1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+ (Top Mark: ADV) |
+| U7 | 1 | Dual-level translator (8 SOT23) Maxim MAX3373EEKA+ (Top Mark: AAKS) |
+| U8 | 1 | Quad-level translator (14 TSSOP) Maxim MAX3378EEUD+ |
+| U9 | 1 | 3V regulator (5 SC70) Maxim MAX8510EXK30+ (Top Mark: ADT) |
+| USB | 1 | USB series type-B right-angle PC- mount receptacle |
+| Y1 | 1 | 16MHz crystal |
+| Y2 | 1 | 6MHz crystal |
+| - | 4 | Shunts (JU1-JU4) |
+| - | 1 | PCB: MAX5774 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic                              | 800-344-2112 | www.panasonic.com           |
-| TDK                                    | 847-803-6100 | www.component.tdk.com       |
+| Panasonic | 800-344-2112 | www.panasonic.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5774 when contacting these component suppliers.
 
 ## MAX5774 EV Kit Software Files
 
-| FILE                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX5774.EXE         | Application program                        |
-| FTD2XX.INF          | USB device driver file                     |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX5774.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -270,17 +270,17 @@ Ground-sense analog inputs GS1 and GS2 can be accessed at the GS1 and GS2 pads l
 
 ## Table 1. SPI/ DSP Mode (Jumper JU1)
 
-| SHUNT POSITION   | DSP PIN           | EV KIT FUNCTION                           |
-|------------------|-------------------|-------------------------------------------|
-| 1-2              | Connected to DVDD | SPI operation                             |
-| 2-3              | Connected to DGND | DSP operation, user-supplied signal at J4 |
+| SHUNT POSITION | DSP PIN | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | Connected to DVDD | SPI operation |
+| 2-3 | Connected to DGND | DSP operation, user-supplied signal at J4 |
 
 ## Table 2. GS1 Configuration (Jumper JU2)
 
-| SHUNT POSITION   | GS1 PIN           | GS1 REFERENCE                                              |
-|------------------|-------------------|------------------------------------------------------------|
-| Installed        | Connected to AGND | AGND (ground)                                              |
-| Not installed    | Not connected     | ±0.5V user-supplied reference, with respect to GND, at GS1 |
+| SHUNT POSITION | GS1 PIN | GS1 REFERENCE |
+| - | - | - |
+| Installed | Connected to AGND | AGND (ground) |
+| Not installed | Not connected | ±0.5V user-supplied reference, with respect to GND, at GS1 |
 
 <!-- image -->
 
@@ -302,17 +302,17 @@ Header J4 provides a location to monitor the digital signals, digital ground (DG
 
 ## Table 3. GS2 Configuration (Jumper JU3)
 
-| SHUNT POSITION   | GS2 PIN           | GS2 REFERENCE                                               |
-|------------------|-------------------|-------------------------------------------------------------|
-| Installed        | Connected to AGND | AGND (ground)                                               |
-| Not installed    | Not connected     | ±0.5V user-supplied reference, with respect to AGND, at GS2 |
+| SHUNT POSITION | GS2 PIN | GS2 REFERENCE |
+| - | - | - |
+| Installed | Connected to AGND | AGND (ground) |
+| Not installed | Not connected | ±0.5V user-supplied reference, with respect to AGND, at GS2 |
 
 ## Table 4. REF Configuration (Jumper JU4)
 
-| SHUNT POSITION   | REF PIN                | EV KIT FUNCTION                                |
-|------------------|------------------------|------------------------------------------------|
-| Installed        | Connected to U9 output | REF = +3V                                      |
-| Not installed    | Not connected          | User-supplied voltage reference at the REF pad |
+| SHUNT POSITION | REF PIN | EV KIT FUNCTION |
+| - | - | - |
+| Installed | Connected to U9 output | REF = +3V |
+| Not installed | Not connected | User-supplied voltage reference at the REF pad |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

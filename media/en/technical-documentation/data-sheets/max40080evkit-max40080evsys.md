@@ -154,22 +154,22 @@ The MAX40080 features an open-drain Alert output when any  of  the  following  s
 
 ## Table 1. Jumper Functions
 
-| JUMPER LABEL   | DEFAULT POSITION   | FUNCTION                                                                                                 |
-|----------------|--------------------|----------------------------------------------------------------------------------------------------------|
-| JP4 (A0)       | 1 to 2             | I2C address input, connect to 100KΩ external resistor, set last. four digits of slave address to 0b0001. |
-| J5             | 1 to 2             | Connect 1.8V LDO output to the MAX40080 power supply.                                                    |
-| JP8 (ALERT)    | 1 to 2             | Enable ALERT pin pullup resistor.                                                                        |
-| JP10 (SDA)     | 1 to 2             | Enable SDA pin pullup resistor                                                                           |
-| JP11 (SCL)     | 1 to 2             | Enable SCL pin pullup resistor.                                                                          |
-| JP12           | 1 to 2             | Connect input voltage sense to current sense.                                                            |
+| JUMPER LABEL | DEFAULT POSITION | FUNCTION |
+| - | - | - |
+| JP4 (A0) | 1 to 2 | I2C address input, connect to 100KΩ external resistor, set last. four digits of slave address to 0b0001. |
+| J5 | 1 to 2 | Connect 1.8V LDO output to the MAX40080 power supply. |
+| JP8 (ALERT) | 1 to 2 | Enable ALERT pin pullup resistor. |
+| JP10 (SDA) | 1 to 2 | Enable SDA pin pullup resistor |
+| JP11 (SCL) | 1 to 2 | Enable SCL pin pullup resistor. |
+| JP12 | 1 to 2 | Connect input voltage sense to current sense. |
 
 ## Ordering Information
 
-| PART            | TYPE                              |
-|-----------------|-----------------------------------|
-| MAX40080EVSYS#  | EV System (EV Kit + Master Board) |
-| MAX40080EVKIT#  | EV Kit                            |
-| MAX32666FT H R# | Master Board                      |
+| PART | TYPE |
+| - | - |
+| MAX40080EVSYS# | EV System (EV Kit + Master Board) |
+| MAX40080EVKIT# | EV Kit |
+| MAX32666FT H R# | Master Board |
 
 Evaluates: MAX40080
 
@@ -177,30 +177,30 @@ Evaluates: MAX40080
 
 ## MAX40080 EV Kit Bill of Materials
 
-| NOTE: DNI (DO NOT INSTALL) (PACKOUT); DNP (DO NOT PROCURE)   | NOTE: DNI (DO NOT INSTALL) (PACKOUT); DNP (DO NOT PROCURE)   | NOTE: DNI (DO NOT INSTALL) (PACKOUT); DNP (DO NOT PROCURE)   | NOTE: DNI (DO NOT INSTALL) (PACKOUT); DNP (DO NOT PROCURE)                                        | NOTE: DNI (DO NOT INSTALL) (PACKOUT); DNP (DO NOT PROCURE)   | NOTE: DNI (DO NOT INSTALL) (PACKOUT); DNP (DO NOT PROCURE)   | NOTE: DNI (DO NOT INSTALL) (PACKOUT); DNP (DO NOT PROCURE)                                                                      |
-|--------------------------------------------------------------|--------------------------------------------------------------|--------------------------------------------------------------|---------------------------------------------------------------------------------------------------|--------------------------------------------------------------|--------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| ITEM                                                         | REF_DES                                                      |                                                              | QTY                                                                                               | MFG PART # MANUFACTURER                                      | VALUE                                                        | DESCRIPTION                                                                                                                     |
-| 1                                                            | A0, ALERT_B, FLT+, FLT-, SCL, SDA                            | 6                                                            | 5002                                                                                              | KEYSTONE                                                     | N/A                                                          | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER;                           |
-| 2                                                            | C3                                                           | 1                                                            | 885012206071;C1608X7R1E104K080AA; C0603C104K3RAC;GRM188R71E104KA01; C1608X7R1E104K;06033C104KAT2A | WURTH ELECTRONICS INC; TDK; KEMET; MURATA; TDK; AVX          | 0.1UF                                                        | CAP; SMT (0603); 0.1UF; 10%; 25V; X7R; CERAMIC                                                                                  |
-| 3                                                            | C4                                                           | 1                                                            | GRM188Z71C475KE21                                                                                 | MURATA                                                       | 4.7UF                                                        | CAP; SMT (0603); 4.7UF; 10%; 16V; X7R; CERAMIC                                                                                  |
-| 4                                                            | C9                                                           | 1                                                            | EMK212BJ106KG                                                                                     | TAIYO YUDEN                                                  | 10UF                                                         | CAP; SMT (0805); 10UF; 10%; 16V; X5R; CERAMIC                                                                                   |
-| 5                                                            | C10                                                          | 1                                                            | CC0603KRX7R0BB104;GRM188R72A104KA35; HMK107B7104KA;06031C104KAT2A; GRM188R72A104K                 | YAGEO; MURATA; TAIYO YUDEN; AVX; MURATA                      | 0.1UF                                                        | CAP; SMT (0603); 0.1UF; 10%; 100V; X7R; CERAMIC                                                                                 |
-| 6                                                            | C12                                                          | 1                                                            | NMC0402X7R103K16TRP; GRM155R71C103KA01; CC0402KRX7R7BB103                                         | NIC COMPONENTS CORP.; MURATA; YAGEO                          | 0.01UF                                                       | CAP; SMT (0402); 0.01UF; 10%; 16V; X7R; CERAMIC                                                                                 |
-| 7                                                            | C18                                                          | 1                                                            | C1608C0G1E472J080AA                                                                               | TDK                                                          | 4700PF                                                       | CAP; SMT (0603); 4700PF; 5%; 25V; C0G; CERAMIC                                                                                  |
-| 8                                                            | J4, RS-, TP8, TP9, VRS-                                      | 5                                                            | 5011                                                                                              | KEYSTONE                                                     | N/A                                                          | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH          |
-| 9                                                            | J5, JP4, JP8, JP10-JP12                                      | 6                                                            | PEC02SAAN                                                                                         | SULLINS                                                      | PEC02SAAN                                                    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2 PINS                                                                      |
-| 10                                                           | J7                                                           | 1                                                            | SSW-116-01-T-S                                                                                    | SAMTEC                                                       | SSW-116-01-T-S                                               | CONNECTOR; MALE; THROUGH HOLE; SQ POST SOCKET; 16 PINS                                                                          |
-| 11                                                           | J9                                                           | 1                                                            | SSW-112-01-G-S                                                                                    | SAMTEC                                                       | SSW-112-01-G-S                                               | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 12 PINS                                                     |
-| 12                                                           | R1                                                           | 1                                                            | LVK12R050DE                                                                                       | OHMITE MFG CO.                                               | 0.05                                                         | RESISTOR; 1206; 0.05 OHM; 0.5%; 50PPM; 0.5W; METAL FILM                                                                         |
-| 13                                                           | R2                                                           | 1                                                            | ERJ-3GEYJ104;CRCW0603100KJN                                                                       | PANASONIC; VISHAY                                            | 100K                                                         | RES; SMT (0603); 100K; 5%; +/- 200PPM/DEGC; 0.1000W                                                                             |
-| 14                                                           | R3-R5                                                        | 3                                                            | ERJ-3GEYJ472                                                                                      | PANASONIC                                                    | 4.7K                                                         | RES; SMT (0603); 4.7K; 5%; +/- 200PPM/DEGC; 0.1000W                                                                             |
-| 15                                                           | RS+, VDD, VRS+, VS                                           | 4                                                            | 5010                                                                                              | KEYSTONE                                                     | N/A                                                          | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL                            |
-| 16                                                           | U1                                                           | 1                                                            | OZ71_WLP                                                                                          | MAXIM INTEGRATED                                             | OZ71_WLP                                                     | EVKIT PART - IC; OZ71; AMP; DIGITAL CURRENT SENSE AMPLIFIER; PACKAGE CODE: N121D1+1S; PACKAGE OUTLINE DRAWING: 21-100492; WLP12 |
-| 17                                                           | U2                                                           | 1                                                            | MAX8510EXK18+                                                                                     | MAXIM INTEGRATED                                             | MAX8510EXK18+                                                | IC; VREG; ULTRA-LOW-NOISE; HIGH PSRR; LOW-DROPOUT; 0.12A LINEAR REGULATOR; SC70-5                                               |
-| 18                                                           | PCB                                                          | 1                                                            | MAX                                                                                               | MAXIM INTEGRATED                                             | PCB                                                          | PCB:MAX                                                                                                                         |
-| 19                                                           | R6, R7                                                       | DNP 0                                                        | N/A                                                                                               | N/A                                                          | SHORT                                                        | PACKAGE OUTLINE 0603 RESISTOR                                                                                                   |
-| 20                                                           | C1, C5, C8, C11, C13, C14                                    | DNP                                                          | 0 N/A                                                                                             | N/A                                                          | OPEN                                                         | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                                                                                        |
-| TOTAL                                                        |                                                              | 37                                                           |                                                                                                   |                                                              |                                                              |                                                                                                                                 |
+| NOTE: DNI (DO NOT INSTALL) (PACKOUT); DNP (DO NOT PROCURE) | NOTE: DNI (DO NOT INSTALL) (PACKOUT); DNP (DO NOT PROCURE) | NOTE: DNI (DO NOT INSTALL) (PACKOUT); DNP (DO NOT PROCURE) | NOTE: DNI (DO NOT INSTALL) (PACKOUT); DNP (DO NOT PROCURE) | NOTE: DNI (DO NOT INSTALL) (PACKOUT); DNP (DO NOT PROCURE) | NOTE: DNI (DO NOT INSTALL) (PACKOUT); DNP (DO NOT PROCURE) | NOTE: DNI (DO NOT INSTALL) (PACKOUT); DNP (DO NOT PROCURE) |
+| - | - | - | - | - | - | - |
+| ITEM | REF_DES |  | QTY | MFG PART # MANUFACTURER | VALUE | DESCRIPTION |
+| 1 | A0, ALERT_B, FLT+, FLT-, SCL, SDA | 6 | 5002 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; |
+| 2 | C3 | 1 | 885012206071;C1608X7R1E104K080AA; C0603C104K3RAC;GRM188R71E104KA01; C1608X7R1E104K;06033C104KAT2A | WURTH ELECTRONICS INC; TDK; KEMET; MURATA; TDK; AVX | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 25V; X7R; CERAMIC |
+| 3 | C4 | 1 | GRM188Z71C475KE21 | MURATA | 4.7UF | CAP; SMT (0603); 4.7UF; 10%; 16V; X7R; CERAMIC |
+| 4 | C9 | 1 | EMK212BJ106KG | TAIYO YUDEN | 10UF | CAP; SMT (0805); 10UF; 10%; 16V; X5R; CERAMIC |
+| 5 | C10 | 1 | CC0603KRX7R0BB104;GRM188R72A104KA35; HMK107B7104KA;06031C104KAT2A; GRM188R72A104K | YAGEO; MURATA; TAIYO YUDEN; AVX; MURATA | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 100V; X7R; CERAMIC |
+| 6 | C12 | 1 | NMC0402X7R103K16TRP; GRM155R71C103KA01; CC0402KRX7R7BB103 | NIC COMPONENTS CORP.; MURATA; YAGEO | 0.01UF | CAP; SMT (0402); 0.01UF; 10%; 16V; X7R; CERAMIC |
+| 7 | C18 | 1 | C1608C0G1E472J080AA | TDK | 4700PF | CAP; SMT (0603); 4700PF; 5%; 25V; C0G; CERAMIC |
+| 8 | J4, RS-, TP8, TP9, VRS- | 5 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
+| 9 | J5, JP4, JP8, JP10-JP12 | 6 | PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2 PINS |
+| 10 | J7 | 1 | SSW-116-01-T-S | SAMTEC | SSW-116-01-T-S | CONNECTOR; MALE; THROUGH HOLE; SQ POST SOCKET; 16 PINS |
+| 11 | J9 | 1 | SSW-112-01-G-S | SAMTEC | SSW-112-01-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 12 PINS |
+| 12 | R1 | 1 | LVK12R050DE | OHMITE MFG CO. | 0.05 | RESISTOR; 1206; 0.05 OHM; 0.5%; 50PPM; 0.5W; METAL FILM |
+| 13 | R2 | 1 | ERJ-3GEYJ104;CRCW0603100KJN | PANASONIC; VISHAY | 100K | RES; SMT (0603); 100K; 5%; +/- 200PPM/DEGC; 0.1000W |
+| 14 | R3-R5 | 3 | ERJ-3GEYJ472 | PANASONIC | 4.7K | RES; SMT (0603); 4.7K; 5%; +/- 200PPM/DEGC; 0.1000W |
+| 15 | RS+, VDD, VRS+, VS | 4 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL |
+| 16 | U1 | 1 | OZ71_WLP | MAXIM INTEGRATED | OZ71_WLP | EVKIT PART - IC; OZ71; AMP; DIGITAL CURRENT SENSE AMPLIFIER; PACKAGE CODE: N121D1+1S; PACKAGE OUTLINE DRAWING: 21-100492; WLP12 |
+| 17 | U2 | 1 | MAX8510EXK18+ | MAXIM INTEGRATED | MAX8510EXK18+ | IC; VREG; ULTRA-LOW-NOISE; HIGH PSRR; LOW-DROPOUT; 0.12A LINEAR REGULATOR; SC70-5 |
+| 18 | PCB | 1 | MAX | MAXIM INTEGRATED | PCB | PCB:MAX |
+| 19 | R6, R7 | DNP 0 | N/A | N/A | SHORT | PACKAGE OUTLINE 0603 RESISTOR |
+| 20 | C1, C5, C8, C11, C13, C14 | DNP | 0 N/A | N/A | OPEN | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR |
+| TOTAL |  | 37 |  |  |  |  |
 
 Evaluates: MAX40080
 
@@ -240,9 +240,9 @@ MAX40080 EV Kit-Silk Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/21            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/21 | Initial release | - |
 
 <!-- image -->
 

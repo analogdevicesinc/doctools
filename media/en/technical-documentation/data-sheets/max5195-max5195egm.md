@@ -58,9 +58,9 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Ordering Information
 
-| PART       | TEMP RANGE         | PIN-PACKAGE   |
-|------------|--------------------|---------------|
-| MAX5195EGM | -40 ° C to +85 ° C | 48 QFN-EP*    |
+| PART | TEMP RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX5195EGM | -40 ° C to +85 ° C | 48 QFN-EP* |
 
 * EP = Exposed paddle.
 
@@ -68,21 +68,21 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| AV CC , DV CC to AGND..............................................-0.3V                            | to +6V                          |
-|-----------------------------------------------------------------------------------------------------|---------------------------------|
-| AV CC , DV CC to DGND..............................................-0.3V                            | to +6V                          |
-| AGND to DGND.....................................................-0.3V                              | to +0.3V                        |
-| D0N-D013, D0P-D13P, T.P. to DGND                                                                    | .................-0.3V to +3.6V |
-| OUTP, OUTN, AMPOUT, REFOUT, CLKP, CLKN, RSET to AGND..........................................-0.3V | to +6V                          |
-| REFIN Voltage Range...............................................-0.3V                             | to +6V                          |
+| AV CC , DV CC to AGND..............................................-0.3V | to +6V |
+| - | - |
+| AV CC , DV CC to DGND..............................................-0.3V | to +6V |
+| AGND to DGND.....................................................-0.3V | to +0.3V |
+| D0N-D013, D0P-D13P, T.P. to DGND | .................-0.3V to +3.6V |
+| OUTP, OUTN, AMPOUT, REFOUT, CLKP, CLKN, RSET to AGND..........................................-0.3V | to +6V |
+| REFIN Voltage Range...............................................-0.3V | to +6V |
 
-| Continuous Power Dissipation (T A = +70°C) 48-Pin QFN-EP (thermal resistance θ JA = +37°C/W)....2162W   |
-|---------------------------------------------------------------------------------------------------------|
-| Operating Temperature Range ...........................-40°C to +85°C                                   |
-| Junction Temperature......................................................+150°C                        |
-| Temperature Range.............................-60°C to                                                  |
-| Storage +150°C                                                                                          |
-| Lead Temperature (soldering, 10s) .................................+300°C                               |
+| Continuous Power Dissipation (T A = +70°C) 48-Pin QFN-EP (thermal resistance θ JA = +37°C/W)....2162W |
+| - |
+| Operating Temperature Range ...........................-40°C to +85°C |
+| Junction Temperature......................................................+150°C |
+| Temperature Range.............................-60°C to |
+| Storage +150°C |
+| Lead Temperature (soldering, 10s) .................................+300°C |
 
 Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanent damage to the device. These are stress ratings only, and functional operation of the device at these or any other conditions beyond those indicated in the operational sections of the specifications is not implied. Exposure to absolute maximum rating conditions for extended periods may affect device reliability.
 
@@ -90,35 +90,35 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (AVCC = DVCC = 5V, AGND = DGND = 0, external reference VREFIN = 1.196V, RT = 27.4 Ω referenced to AVCC, VOUT = 1VP-P, RSET = 3.83k Ω , f CLK = 156MHz, TA = TMIN to TMAX, unless otherwise noted. Typical values are at TA = +25°C.)
 
-| PARAMETER                                           | SYMBOL              | CONDITIONS                                                                |                                                                           | MIN                 | TYP                 | MAX                 | UNITS               |
-|-----------------------------------------------------|---------------------|---------------------------------------------------------------------------|---------------------------------------------------------------------------|---------------------|---------------------|---------------------|---------------------|
-| STATIC PERFORMANCE                                  | STATIC PERFORMANCE  | STATIC PERFORMANCE                                                        | STATIC PERFORMANCE                                                        | STATIC PERFORMANCE  | STATIC PERFORMANCE  | STATIC PERFORMANCE  | STATIC PERFORMANCE  |
-| Resolution                                          |                     |                                                                           |                                                                           |                     | 14                  |                     | LSB                 |
-| Integral Nonlinearity                               | INL                 | Best-straight-line fit                                                    |                                                                           |                     | ± 2                 |                     | LSB                 |
-|                                                     |                     |                                                                           |                                                                           |                     | ± 1.5               |                     |                     |
-| Differential Nonlinearity                           | DNL                 | T A = +25°C                                                               |                                                                           | -3.3                |                     | +3.0                | LSB                 |
-| Offset Error                                        | V OS                | (Note 1)                                                                  |                                                                           |                     | 0.05                | 0.1                 | %FS                 |
-| Full-Scale Gain Error (Note 2)                      | GE                  | Internal reference                                                        |                                                                           |                     | 2.5                 | 6                   | %FS                 |
-|                                                     | GE                  | External reference                                                        |                                                                           |                     | 1.6                 | 4                   | %FS                 |
-| DYNAMIC PERFORMANCE                                 | DYNAMIC PERFORMANCE | DYNAMIC PERFORMANCE                                                       | DYNAMIC PERFORMANCE                                                       | DYNAMIC PERFORMANCE | DYNAMIC PERFORMANCE | DYNAMIC PERFORMANCE | DYNAMIC PERFORMANCE |
-| Maximum Throughput Rate                             | f CLK               |                                                                           |                                                                           | 260                 |                     |                     | MHz                 |
-| Signal-to-Noise Ratio                               | SNR                 | Full-scale output, within Nyquist window, f CLK = 260MHz, f OUT = 19.4MHz | Full-scale output, within Nyquist window, f CLK = 260MHz, f OUT = 19.4MHz | 160                 | 160                 | 160                 | dB/Hz               |
-| Spurious-Free Dynamic Range to Nyquist, -12dBFS     | SFDR                | f CLK = 156MHz                                                            | f OUT = 1MHz, -2dBFS                                                      | 89 77 76            | 89 77 76            | 89 77 76            | dBc                 |
-| Spurious-Free Dynamic Range to Nyquist, -12dBFS     | SFDR                | f CLK = 156MHz                                                            | f OUT = 19.42MHz                                                          |                     |                     |                     | dBc                 |
-| Spurious-Free Dynamic Range to Nyquist, -12dBFS     | SFDR                | f CLK = 156MHz                                                            | f OUT = 51.67MHz                                                          |                     |                     |                     | dBc                 |
-| Spurious-Free Dynamic Range to Nyquist, -12dBFS     | SFDR                | f CLK =                                                                   | f OUT = 19.4MHz                                                           | 74                  | 74                  | 74                  | dBc                 |
-| Spurious-Free Dynamic Range to Nyquist, -12dBFS     | SFDR                | 260MHz                                                                    | f OUT = 51.61MHz                                                          | 72                  | 72                  | 72                  | dBc                 |
-| Spurious-Free Dynamic Range ± 10MHz Window, -12dBFS | SFDR                | f CLK = 156MHz                                                            | f OUT = 19.42MHz                                                          | 82 75 82            | 82 75 82            | 82 75 82            | dBc                 |
-| Spurious-Free Dynamic Range ± 10MHz Window, -12dBFS | SFDR                |                                                                           | f OUT = 51.67MHz                                                          |                     |                     |                     | dBc                 |
-| Spurious-Free Dynamic Range ± 10MHz Window, -12dBFS | SFDR                | f CLK = 260MHz                                                            | f OUT = 19.42MHz                                                          |                     |                     |                     | dBc                 |
-| Spurious-Free Dynamic Range ± 10MHz Window, -12dBFS | SFDR                | f CLK = 260MHz                                                            | f OUT = 51.61MHz                                                          | 76                  | 76                  | 76                  | dBc                 |
-| 2nd-Order Harmonic Distortion, -12dBFS              | HD2                 | f CLK = 156MHz                                                            | f OUT = 1.27MHz                                                           | -88 -86 -82 -79 -77 | -88 -86 -82 -79 -77 | -88 -86 -82 -79 -77 | dBc                 |
-| 2nd-Order Harmonic Distortion, -12dBFS              | HD2                 | f CLK = 156MHz                                                            | f OUT = 9.53MHz                                                           |                     |                     |                     | dBc                 |
-| 2nd-Order Harmonic Distortion, -12dBFS              | HD2                 | f CLK = 156MHz                                                            | f OUT = 19.42MHz                                                          |                     |                     |                     | dBc                 |
-| 2nd-Order Harmonic Distortion, -12dBFS              | HD2                 | f CLK = 156MHz                                                            | f OUT = 28.82MHz                                                          |                     |                     |                     | dBc                 |
-| 2nd-Order Harmonic Distortion, -12dBFS              | HD2                 | f CLK = 156MHz                                                            | f OUT = 38.42MHz                                                          |                     |                     |                     | dBc                 |
-| 2nd-Order Harmonic Distortion, -12dBFS              | HD2                 |                                                                           | f OUT = 51.67MHz                                                          | -79                 | -79                 | -79                 | dBc                 |
-| 2nd-Order Harmonic Distortion, -12dBFS              | HD2                 | f CLK = 260MHz                                                            | f OUT = 70.05MHz                                                          | -72                 | -72                 | -72                 | dBc                 |
+| PARAMETER | SYMBOL | CONDITIONS |  | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| STATIC PERFORMANCE | STATIC PERFORMANCE | STATIC PERFORMANCE | STATIC PERFORMANCE | STATIC PERFORMANCE | STATIC PERFORMANCE | STATIC PERFORMANCE | STATIC PERFORMANCE |
+| Resolution |  |  |  |  | 14 |  | LSB |
+| Integral Nonlinearity | INL | Best-straight-line fit |  |  | ± 2 |  | LSB |
+|  |  |  |  |  | ± 1.5 |  |  |
+| Differential Nonlinearity | DNL | T A = +25°C |  | -3.3 |  | +3.0 | LSB |
+| Offset Error | V OS | (Note 1) |  |  | 0.05 | 0.1 | %FS |
+| Full-Scale Gain Error (Note 2) | GE | Internal reference |  |  | 2.5 | 6 | %FS |
+|  | GE | External reference |  |  | 1.6 | 4 | %FS |
+| DYNAMIC PERFORMANCE | DYNAMIC PERFORMANCE | DYNAMIC PERFORMANCE | DYNAMIC PERFORMANCE | DYNAMIC PERFORMANCE | DYNAMIC PERFORMANCE | DYNAMIC PERFORMANCE | DYNAMIC PERFORMANCE |
+| Maximum Throughput Rate | f CLK |  |  | 260 |  |  | MHz |
+| Signal-to-Noise Ratio | SNR | Full-scale output, within Nyquist window, f CLK = 260MHz, f OUT = 19.4MHz | Full-scale output, within Nyquist window, f CLK = 260MHz, f OUT = 19.4MHz | 160 | 160 | 160 | dB/Hz |
+| Spurious-Free Dynamic Range to Nyquist, -12dBFS | SFDR | f CLK = 156MHz | f OUT = 1MHz, -2dBFS | 89 77 76 | 89 77 76 | 89 77 76 | dBc |
+| Spurious-Free Dynamic Range to Nyquist, -12dBFS | SFDR | f CLK = 156MHz | f OUT = 19.42MHz |  |  |  | dBc |
+| Spurious-Free Dynamic Range to Nyquist, -12dBFS | SFDR | f CLK = 156MHz | f OUT = 51.67MHz |  |  |  | dBc |
+| Spurious-Free Dynamic Range to Nyquist, -12dBFS | SFDR | f CLK = | f OUT = 19.4MHz | 74 | 74 | 74 | dBc |
+| Spurious-Free Dynamic Range to Nyquist, -12dBFS | SFDR | 260MHz | f OUT = 51.61MHz | 72 | 72 | 72 | dBc |
+| Spurious-Free Dynamic Range ± 10MHz Window, -12dBFS | SFDR | f CLK = 156MHz | f OUT = 19.42MHz | 82 75 82 | 82 75 82 | 82 75 82 | dBc |
+| Spurious-Free Dynamic Range ± 10MHz Window, -12dBFS | SFDR |  | f OUT = 51.67MHz |  |  |  | dBc |
+| Spurious-Free Dynamic Range ± 10MHz Window, -12dBFS | SFDR | f CLK = 260MHz | f OUT = 19.42MHz |  |  |  | dBc |
+| Spurious-Free Dynamic Range ± 10MHz Window, -12dBFS | SFDR | f CLK = 260MHz | f OUT = 51.61MHz | 76 | 76 | 76 | dBc |
+| 2nd-Order Harmonic Distortion, -12dBFS | HD2 | f CLK = 156MHz | f OUT = 1.27MHz | -88 -86 -82 -79 -77 | -88 -86 -82 -79 -77 | -88 -86 -82 -79 -77 | dBc |
+| 2nd-Order Harmonic Distortion, -12dBFS | HD2 | f CLK = 156MHz | f OUT = 9.53MHz |  |  |  | dBc |
+| 2nd-Order Harmonic Distortion, -12dBFS | HD2 | f CLK = 156MHz | f OUT = 19.42MHz |  |  |  | dBc |
+| 2nd-Order Harmonic Distortion, -12dBFS | HD2 | f CLK = 156MHz | f OUT = 28.82MHz |  |  |  | dBc |
+| 2nd-Order Harmonic Distortion, -12dBFS | HD2 | f CLK = 156MHz | f OUT = 38.42MHz |  |  |  | dBc |
+| 2nd-Order Harmonic Distortion, -12dBFS | HD2 |  | f OUT = 51.67MHz | -79 | -79 | -79 | dBc |
+| 2nd-Order Harmonic Distortion, -12dBFS | HD2 | f CLK = 260MHz | f OUT = 70.05MHz | -72 | -72 | -72 | dBc |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -130,45 +130,45 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (AVCC = DVCC = 5V, AGND = DGND = 0, external reference VREFIN = 1.196V, RT = 27.4 Ω referenced to AVCC, VOUT = 1VP-P, RSET = 3.83k Ω , f CLK = 156MHz, TA = TMIN to TMAX, unless otherwise noted. Typical values are at TA = +25°C.)
 
-| PARAMETER                                             | SYMBOL                          | CONDITIONS                      | CONDITIONS                      | TYP                             | UNITS                           |                                 |                                 |
-|-------------------------------------------------------|---------------------------------|---------------------------------|---------------------------------|---------------------------------|---------------------------------|---------------------------------|---------------------------------|
-|                                                       |                                 | f CLK = 156MHz                  | f OUT = 1.27MHz                 | -90                             | dBc                             |                                 |                                 |
-|                                                       |                                 |                                 | f OUT = 9.53MHz                 | -85                             | dBc                             |                                 |                                 |
-| 3rd-Order Harmonic Distortion,                        |                                 |                                 | f OUT = 19.42MHz                | -81                             | dBc                             |                                 |                                 |
-| 3rd-Order Harmonic Distortion,                        | HD3                             |                                 | f OUT = 28.82MHz                | -78                             | dBc                             |                                 |                                 |
-| -12dBFS                                               |                                 |                                 | f OUT = 38.42MHz                | -78                             | dBc                             |                                 |                                 |
-| 3rd-Order Harmonic Distortion,                        |                                 |                                 | f OUT = 51.64MHz                | -79                             | dBc                             |                                 |                                 |
-| 3rd-Order Harmonic Distortion,                        |                                 | f CLK = 260MHz                  | f OUT = 70.05MHz                | -80                             | dBc                             |                                 |                                 |
-| 2-Tone IMD, -9dBFS, 200kHz Frequency Spacing          | IM3                             | f CLK = 156MHz                  | f OUT = 18MHz                   | 92                              | dBc                             |                                 |                                 |
-| 2-Tone IMD, -9dBFS, 200kHz Frequency Spacing          | IM3                             |                                 | f OUT = 31MHz                   | 90                              | dBc                             |                                 |                                 |
-| 2-Tone IMD, -9dBFS, 200kHz Frequency Spacing          | IM3                             | f = 260MHz                      | f OUT = 18MHz                   | 91                              | dBc                             |                                 |                                 |
-| 2-Tone IMD, -9dBFS, 200kHz Frequency Spacing          | IM3                             | CLK                             | f OUT = 31MHz                   | 89                              | dBc                             |                                 |                                 |
-| 2-Tone IMD, -12dBFS, 200kHz Frequency Spacing         | IM3                             | f CLK = 156MHz                  | f OUT = 18MHz                   | 89                              | dBc                             |                                 |                                 |
-| 2-Tone IMD, -12dBFS, 200kHz Frequency Spacing         | IM3                             |                                 | f OUT = 31MHz                   | 87                              | dBc                             |                                 |                                 |
-| 2-Tone IMD, -12dBFS, 200kHz Frequency Spacing         | IM3                             |                                 | f OUT = 18MHz                   | 88                              | dBc                             |                                 |                                 |
-| 2-Tone IMD, -12dBFS, 200kHz Frequency Spacing         | IM3                             | f CLK = 260MHz                  | f OUT = 31MHz                   | 87                              | dBc                             |                                 |                                 |
-| 4-Tone Power Ratio, -15dBFS, 200kHz Frequency Spacing | MTPR                            |                                 | f OUT = 18MHz                   | 86                              | dBc                             |                                 |                                 |
-| 4-Tone Power Ratio, -15dBFS, 200kHz Frequency Spacing | MTPR                            | f CLK = 156MHz                  | f OUT = 31MHz                   | 84                              | dBc                             |                                 |                                 |
-| 4-Tone Power Ratio, -15dBFS, 200kHz Frequency Spacing | MTPR                            |                                 | f OUT = 18MHz                   | 86                              | dBc                             |                                 |                                 |
-| 4-Tone Power Ratio, -15dBFS, 200kHz Frequency Spacing | MTPR                            | f CLK = 260MHz                  | f OUT = 31MHz                   | 84                              | dBc                             |                                 |                                 |
-| 4-Tone Power Ratio, -18dBFS, 200kHz Frequency Spacing | MTPR                            | f CLK = 156MHz                  | f OUT = 18MHz                   | 81                              | dBc                             |                                 |                                 |
-| 4-Tone Power Ratio, -18dBFS, 200kHz Frequency Spacing | MTPR                            |                                 | f OUT = 31MHz                   | 79                              | dBc                             |                                 |                                 |
-| 4-Tone Power Ratio, -18dBFS, 200kHz Frequency Spacing | MTPR                            |                                 | f OUT = 18MHz                   | 81                              | dBc                             |                                 |                                 |
-| 4-Tone Power Ratio, -18dBFS, 200kHz Frequency Spacing | MTPR                            | f CLK = 260MHz                  | f OUT = 31MHz                   | 78                              | dBc                             |                                 |                                 |
-| 8-Tone Power Ratio, -21dBFS, 200kHz Frequency Spacing | MTPR                            | f CLK = 156MHz                  | f OUT = 18MHz                   | 80                              | dBc                             |                                 |                                 |
-| 8-Tone Power Ratio, -21dBFS, 200kHz Frequency Spacing | MTPR                            | f CLK = 156MHz                  | f OUT = 31MHz                   | 77                              | dBc                             |                                 |                                 |
-| 8-Tone Power Ratio, -21dBFS, 200kHz Frequency Spacing | MTPR                            | f CLK = 260MHz                  | f OUT = 18MHz                   | 79                              | dBc                             |                                 |                                 |
-| 8-Tone Power Ratio, -21dBFS, 200kHz Frequency Spacing | MTPR                            |                                 | f OUT = 31MHz                   | 76                              | dBc                             |                                 |                                 |
-| 8-Tone Power Ratio, -24dBFS, 200kHz Frequency Spacing | MTPR                            | f CLK = 156MHz                  | f OUT = 18MHz                   | 75                              | dBc                             |                                 |                                 |
-| 8-Tone Power Ratio, -24dBFS, 200kHz Frequency Spacing | MTPR                            |                                 | f OUT = 31MHz                   | 73                              | dBc                             |                                 |                                 |
-| 8-Tone Power Ratio, -24dBFS, 200kHz Frequency Spacing | MTPR                            | f CLK = 260MHz                  | f OUT = 18MHz f OUT = 31MHz     | 76 74                           | dBc                             |                                 |                                 |
-| REFERENCE AND CONTROL AMPLIFIER                       | REFERENCE AND CONTROL AMPLIFIER | REFERENCE AND CONTROL AMPLIFIER | REFERENCE AND CONTROL AMPLIFIER | REFERENCE AND CONTROL AMPLIFIER | REFERENCE AND CONTROL AMPLIFIER | REFERENCE AND CONTROL AMPLIFIER | REFERENCE AND CONTROL AMPLIFIER |
-| Internal Reference Voltage Range                      | V REFOUT                        |                                 |                                 | 1.196                           | V                               |                                 |                                 |
-| Reference Input Voltage Range                         | V REFIN                         |                                 |                                 | 1.196 ±8%                       | V                               |                                 |                                 |
-| Internal Reference Voltage Drift                      | TCO REF                         |                                 |                                 | 30                              | µV/ ° C                         |                                 |                                 |
-| Internal Reference                                    | I SINK                          |                                 |                                 | 200                             | µA                              |                                 |                                 |
-| Sink/Source Current                                   | I SOURCE                        |                                 |                                 | 1.5                             | mA                              |                                 |                                 |
-| Amplifier Input Impedance                             | R IN                            |                                 |                                 | 1                               | M Ω                             |                                 |                                 |
+| PARAMETER | SYMBOL | CONDITIONS | CONDITIONS | TYP | UNITS |  |  |
+| - | - | - | - | - | - | - | - |
+|  |  | f CLK = 156MHz | f OUT = 1.27MHz | -90 | dBc |  |  |
+|  |  |  | f OUT = 9.53MHz | -85 | dBc |  |  |
+| 3rd-Order Harmonic Distortion, |  |  | f OUT = 19.42MHz | -81 | dBc |  |  |
+| 3rd-Order Harmonic Distortion, | HD3 |  | f OUT = 28.82MHz | -78 | dBc |  |  |
+| -12dBFS |  |  | f OUT = 38.42MHz | -78 | dBc |  |  |
+| 3rd-Order Harmonic Distortion, |  |  | f OUT = 51.64MHz | -79 | dBc |  |  |
+| 3rd-Order Harmonic Distortion, |  | f CLK = 260MHz | f OUT = 70.05MHz | -80 | dBc |  |  |
+| 2-Tone IMD, -9dBFS, 200kHz Frequency Spacing | IM3 | f CLK = 156MHz | f OUT = 18MHz | 92 | dBc |  |  |
+| 2-Tone IMD, -9dBFS, 200kHz Frequency Spacing | IM3 |  | f OUT = 31MHz | 90 | dBc |  |  |
+| 2-Tone IMD, -9dBFS, 200kHz Frequency Spacing | IM3 | f = 260MHz | f OUT = 18MHz | 91 | dBc |  |  |
+| 2-Tone IMD, -9dBFS, 200kHz Frequency Spacing | IM3 | CLK | f OUT = 31MHz | 89 | dBc |  |  |
+| 2-Tone IMD, -12dBFS, 200kHz Frequency Spacing | IM3 | f CLK = 156MHz | f OUT = 18MHz | 89 | dBc |  |  |
+| 2-Tone IMD, -12dBFS, 200kHz Frequency Spacing | IM3 |  | f OUT = 31MHz | 87 | dBc |  |  |
+| 2-Tone IMD, -12dBFS, 200kHz Frequency Spacing | IM3 |  | f OUT = 18MHz | 88 | dBc |  |  |
+| 2-Tone IMD, -12dBFS, 200kHz Frequency Spacing | IM3 | f CLK = 260MHz | f OUT = 31MHz | 87 | dBc |  |  |
+| 4-Tone Power Ratio, -15dBFS, 200kHz Frequency Spacing | MTPR |  | f OUT = 18MHz | 86 | dBc |  |  |
+| 4-Tone Power Ratio, -15dBFS, 200kHz Frequency Spacing | MTPR | f CLK = 156MHz | f OUT = 31MHz | 84 | dBc |  |  |
+| 4-Tone Power Ratio, -15dBFS, 200kHz Frequency Spacing | MTPR |  | f OUT = 18MHz | 86 | dBc |  |  |
+| 4-Tone Power Ratio, -15dBFS, 200kHz Frequency Spacing | MTPR | f CLK = 260MHz | f OUT = 31MHz | 84 | dBc |  |  |
+| 4-Tone Power Ratio, -18dBFS, 200kHz Frequency Spacing | MTPR | f CLK = 156MHz | f OUT = 18MHz | 81 | dBc |  |  |
+| 4-Tone Power Ratio, -18dBFS, 200kHz Frequency Spacing | MTPR |  | f OUT = 31MHz | 79 | dBc |  |  |
+| 4-Tone Power Ratio, -18dBFS, 200kHz Frequency Spacing | MTPR |  | f OUT = 18MHz | 81 | dBc |  |  |
+| 4-Tone Power Ratio, -18dBFS, 200kHz Frequency Spacing | MTPR | f CLK = 260MHz | f OUT = 31MHz | 78 | dBc |  |  |
+| 8-Tone Power Ratio, -21dBFS, 200kHz Frequency Spacing | MTPR | f CLK = 156MHz | f OUT = 18MHz | 80 | dBc |  |  |
+| 8-Tone Power Ratio, -21dBFS, 200kHz Frequency Spacing | MTPR | f CLK = 156MHz | f OUT = 31MHz | 77 | dBc |  |  |
+| 8-Tone Power Ratio, -21dBFS, 200kHz Frequency Spacing | MTPR | f CLK = 260MHz | f OUT = 18MHz | 79 | dBc |  |  |
+| 8-Tone Power Ratio, -21dBFS, 200kHz Frequency Spacing | MTPR |  | f OUT = 31MHz | 76 | dBc |  |  |
+| 8-Tone Power Ratio, -24dBFS, 200kHz Frequency Spacing | MTPR | f CLK = 156MHz | f OUT = 18MHz | 75 | dBc |  |  |
+| 8-Tone Power Ratio, -24dBFS, 200kHz Frequency Spacing | MTPR |  | f OUT = 31MHz | 73 | dBc |  |  |
+| 8-Tone Power Ratio, -24dBFS, 200kHz Frequency Spacing | MTPR | f CLK = 260MHz | f OUT = 18MHz f OUT = 31MHz | 76 74 | dBc |  |  |
+| REFERENCE AND CONTROL AMPLIFIER | REFERENCE AND CONTROL AMPLIFIER | REFERENCE AND CONTROL AMPLIFIER | REFERENCE AND CONTROL AMPLIFIER | REFERENCE AND CONTROL AMPLIFIER | REFERENCE AND CONTROL AMPLIFIER | REFERENCE AND CONTROL AMPLIFIER | REFERENCE AND CONTROL AMPLIFIER |
+| Internal Reference Voltage Range | V REFOUT |  |  | 1.196 | V |  |  |
+| Reference Input Voltage Range | V REFIN |  |  | 1.196 ±8% | V |  |  |
+| Internal Reference Voltage Drift | TCO REF |  |  | 30 | µV/ ° C |  |  |
+| Internal Reference | I SINK |  |  | 200 | µA |  |  |
+| Sink/Source Current | I SOURCE |  |  | 1.5 | mA |  |  |
+| Amplifier Input Impedance | R IN |  |  | 1 | M Ω |  |  |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -178,31 +178,31 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (AVCC = DVCC = 5V, AGND = DGND = 0, external reference VREFIN = 1.196V, RT = 27.4 Ω referenced to AVCC, VOUT = 1VP-P, RSET = 3.83k Ω , f CLK = 156MHz, TA = TMIN to TMAX, unless otherwise noted. Typical values are at TA = +25°C.)
 
-| PARAMETER                                     | SYMBOL                                        | CONDITIONS                                    | MIN                                           | TYP                                           | MAX                                           | UNITS                                         |
-|-----------------------------------------------|-----------------------------------------------|-----------------------------------------------|-----------------------------------------------|-----------------------------------------------|-----------------------------------------------|-----------------------------------------------|
-| ANALOG OUTPUT TIMING                          | ANALOG OUTPUT TIMING                          | ANALOG OUTPUT TIMING                          | ANALOG OUTPUT TIMING                          | ANALOG OUTPUT TIMING                          | ANALOG OUTPUT TIMING                          | ANALOG OUTPUT TIMING                          |
-| Output Fall Time                              | t FALL                                        | 90% to 10%                                    |                                               | 0.8                                           |                                               | ns                                            |
-| Output Rise Time                              | t RISE                                        | 10% to 90%                                    |                                               | 0.8                                           |                                               | ns                                            |
-| Glitch Energy                                 |                                               |                                               |                                               | 0.5                                           |                                               | pV-s                                          |
-| TIMING CHARACTERISTICS                        | TIMING CHARACTERISTICS                        | TIMING CHARACTERISTICS                        | TIMING CHARACTERISTICS                        | TIMING CHARACTERISTICS                        | TIMING CHARACTERISTICS                        | TIMING CHARACTERISTICS                        |
-| Data-to-Clock Setup Time (D0N-D13N, D0P-D13P) | t SETUP                                       | Referenced to the rising edge, Figure 4       |                                               | 0.5                                           | 1                                             | ns                                            |
-| Data-to-Clock Hold Time (D0N-D13N, D0P-D13P)  | t HOLD                                        | Referenced to the rising edge, Figure 4       |                                               | 0.5                                           | 1.1                                           | ns                                            |
-| Propagation Delay Time                        | t PD                                          | (Note 3)                                      |                                               | 0.5                                           |                                               | ns                                            |
-| Minimum Clock Pulse Width High                | t CH                                          | CLKP, CLKN                                    | 1.6                                           |                                               |                                               | ns                                            |
-| Minimum Clock Pulse Width Low                 | t CL                                          | CLKP, CLKN                                    | 1.6                                           |                                               |                                               | ns                                            |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| ANALOG OUTPUT TIMING | ANALOG OUTPUT TIMING | ANALOG OUTPUT TIMING | ANALOG OUTPUT TIMING | ANALOG OUTPUT TIMING | ANALOG OUTPUT TIMING | ANALOG OUTPUT TIMING |
+| Output Fall Time | t FALL | 90% to 10% |  | 0.8 |  | ns |
+| Output Rise Time | t RISE | 10% to 90% |  | 0.8 |  | ns |
+| Glitch Energy |  |  |  | 0.5 |  | pV-s |
+| TIMING CHARACTERISTICS | TIMING CHARACTERISTICS | TIMING CHARACTERISTICS | TIMING CHARACTERISTICS | TIMING CHARACTERISTICS | TIMING CHARACTERISTICS | TIMING CHARACTERISTICS |
+| Data-to-Clock Setup Time (D0N-D13N, D0P-D13P) | t SETUP | Referenced to the rising edge, Figure 4 |  | 0.5 | 1 | ns |
+| Data-to-Clock Hold Time (D0N-D13N, D0P-D13P) | t HOLD | Referenced to the rising edge, Figure 4 |  | 0.5 | 1.1 | ns |
+| Propagation Delay Time | t PD | (Note 3) |  | 0.5 |  | ns |
+| Minimum Clock Pulse Width High | t CH | CLKP, CLKN | 1.6 |  |  | ns |
+| Minimum Clock Pulse Width Low | t CL | CLKP, CLKN | 1.6 |  |  | ns |
 | LOGIC INPUTS (D0N-D13N, D0P-D13P, CLKP, CLKN) | LOGIC INPUTS (D0N-D13N, D0P-D13P, CLKP, CLKN) | LOGIC INPUTS (D0N-D13N, D0P-D13P, CLKP, CLKN) | LOGIC INPUTS (D0N-D13N, D0P-D13P, CLKP, CLKN) | LOGIC INPUTS (D0N-D13N, D0P-D13P, CLKP, CLKN) | LOGIC INPUTS (D0N-D13N, D0P-D13P, CLKP, CLKN) | LOGIC INPUTS (D0N-D13N, D0P-D13P, CLKP, CLKN) |
-| Input Logic High                              | V IH                                          |                                               | 2.4                                           |                                               |                                               | V                                             |
-| Input Logic Low                               | V IL                                          |                                               |                                               |                                               | 1.6                                           | V                                             |
-| Input Logic Current, Logic High               | I IH                                          | V IH = 2.4V                                   | -300                                          | 50                                            | +300                                          | µA                                            |
-| Input Logic Current, Logic Low                | I IL                                          | V IL = 1.6V                                   | -300                                          | 10                                            | +300                                          | µA                                            |
-| Digital Input Capacitance                     | CIN                                           |                                               |                                               | 2                                             |                                               | pF                                            |
-| POWER SUPPLIES                                | POWER SUPPLIES                                | POWER SUPPLIES                                | POWER SUPPLIES                                | POWER SUPPLIES                                | POWER SUPPLIES                                | POWER SUPPLIES                                |
-| Analog Supply Voltage Range                   | AV CC                                         |                                               | 4.75                                          | 5                                             | 5.25                                          | V                                             |
-| Digital Supply Voltage Range                  | DV CC                                         |                                               | 4.75                                          | 5                                             | 5.25                                          | V                                             |
-| Analog Supply Current                         | I AVCC                                        | AV CC = DV CC = 5V                            |                                               | 48                                            | 58                                            | mA                                            |
-| Digital Supply Current                        | I DVCC                                        | AV CC = DV CC = 5V                            |                                               | 190                                           | 230                                           | mA                                            |
-| Power Dissipation                             | P DISS                                        | AV CC = DV CC = 5V                            |                                               | 1190                                          | 1440                                          | mW                                            |
-| Power-Supply Rejection Ratio                  | PSRR                                          | AV CC = DV CC = 5V ± 5% (Note 4)              |                                               | 0.2                                           |                                               | %FS/V                                         |
+| Input Logic High | V IH |  | 2.4 |  |  | V |
+| Input Logic Low | V IL |  |  |  | 1.6 | V |
+| Input Logic Current, Logic High | I IH | V IH = 2.4V | -300 | 50 | +300 | µA |
+| Input Logic Current, Logic Low | I IL | V IL = 1.6V | -300 | 10 | +300 | µA |
+| Digital Input Capacitance | CIN |  |  | 2 |  | pF |
+| POWER SUPPLIES | POWER SUPPLIES | POWER SUPPLIES | POWER SUPPLIES | POWER SUPPLIES | POWER SUPPLIES | POWER SUPPLIES |
+| Analog Supply Voltage Range | AV CC |  | 4.75 | 5 | 5.25 | V |
+| Digital Supply Voltage Range | DV CC |  | 4.75 | 5 | 5.25 | V |
+| Analog Supply Current | I AVCC | AV CC = DV CC = 5V |  | 48 | 58 | mA |
+| Digital Supply Current | I DVCC | AV CC = DV CC = 5V |  | 190 | 230 | mA |
+| Power Dissipation | P DISS | AV CC = DV CC = 5V |  | 1190 | 1440 | mW |
+| Power-Supply Rejection Ratio | PSRR | AV CC = DV CC = 5V ± 5% (Note 4) |  | 0.2 |  | %FS/V |
 
 Note 4: Power-supply rejection ratio is the full-scale output change as the supply voltage varies over its specified range.
 
@@ -236,30 +236,30 @@ Note 4: Power-supply rejection ratio is the full-scale output change as the supp
 
 ## Pin Description
 
-| PIN    | NAME   | FUNCTION                                                                                                                                                    |
-|--------|--------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1      | D9P    | Data Bit 9                                                                                                                                                  |
-| 2      | D8N    | Complementary Data Bit 8                                                                                                                                    |
-| 3      | D8P    | Data Bit 8                                                                                                                                                  |
-| 4      | D7N    | Complementary Data Bit 7                                                                                                                                    |
-| 5      | D7P    | Data Bit 7                                                                                                                                                  |
-| 6      | CLKP   | Converter Clock Input. Positive input terminal for LVPECL-compatible differential converter clock.                                                          |
-| 7      | CLKN   | Complementary Converter Clock Input. Negative input terminal for LVPECL-compatible differential converter clock.                                            |
-| 8      | D6N    | Complementary Data Bit 6                                                                                                                                    |
-| 9      | D6P    | Data Bit 6                                                                                                                                                  |
-| 10     | D5N    | Complementary Data Bit 5                                                                                                                                    |
-| 11     | D5P    | Data Bit 5                                                                                                                                                  |
-| 12     | D4N    | Complementary Data Bit 4                                                                                                                                    |
-| 13     | D4P    | Data Bit 4                                                                                                                                                  |
-| 14     | D3N    | Complementary Data Bit 3                                                                                                                                    |
-| 15     | D3P    | Data Bit 3                                                                                                                                                  |
-| 16, 47 | DV CC  | Digital Supply Voltage. Accepts a 4.75V to 5.25V supply voltage range. Bypass to DGND with a capacitor combination of 10µF in parallel with 0.1µF and 47pF. |
-| 17, 46 | DGND   | Digital Ground                                                                                                                                              |
-| 18     | D2N    | Complementary Data Bit 2                                                                                                                                    |
-| 19     | D2P    | Data Bit 2                                                                                                                                                  |
-| 20     | D1N    | Complementary Data Bit 1                                                                                                                                    |
-| 21     | D1P    | Data Bit 1                                                                                                                                                  |
-| 22     | D0N    | Complementary Data Bit 0 (LSB)                                                                                                                              |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | D9P | Data Bit 9 |
+| 2 | D8N | Complementary Data Bit 8 |
+| 3 | D8P | Data Bit 8 |
+| 4 | D7N | Complementary Data Bit 7 |
+| 5 | D7P | Data Bit 7 |
+| 6 | CLKP | Converter Clock Input. Positive input terminal for LVPECL-compatible differential converter clock. |
+| 7 | CLKN | Complementary Converter Clock Input. Negative input terminal for LVPECL-compatible differential converter clock. |
+| 8 | D6N | Complementary Data Bit 6 |
+| 9 | D6P | Data Bit 6 |
+| 10 | D5N | Complementary Data Bit 5 |
+| 11 | D5P | Data Bit 5 |
+| 12 | D4N | Complementary Data Bit 4 |
+| 13 | D4P | Data Bit 4 |
+| 14 | D3N | Complementary Data Bit 3 |
+| 15 | D3P | Data Bit 3 |
+| 16, 47 | DV CC | Digital Supply Voltage. Accepts a 4.75V to 5.25V supply voltage range. Bypass to DGND with a capacitor combination of 10µF in parallel with 0.1µF and 47pF. |
+| 17, 46 | DGND | Digital Ground |
+| 18 | D2N | Complementary Data Bit 2 |
+| 19 | D2P | Data Bit 2 |
+| 20 | D1N | Complementary Data Bit 1 |
+| 21 | D1P | Data Bit 1 |
+| 22 | D0N | Complementary Data Bit 0 (LSB) |
 
 <!-- image -->
 
@@ -269,27 +269,27 @@ Note 4: Power-supply rejection ratio is the full-scale output change as the supp
 
 ## Pin Description (continued)
 
-| PIN                | NAME   | FUNCTION                                                                                                                                                   |
-|--------------------|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 23                 | D0P    | Data Bit 0 (LSB)                                                                                                                                           |
-| 24                 | T.P.   | Test Point. Must be connected to LVPECL high level (2.4V) for optimum dynamic performance.                                                                 |
-| 25, 29, 32, 33, 35 | AV CC  | Analog Supply Voltage. Accepts a 4.75V to 5.25V supply voltage range. Bypass to AGND with a capacitor combination of 10µF in parallel with 0.1µF and 47pF. |
-| 26                 | REFOUT | Reference Output. Output of the internal 1.2V precision bandgap reference. Bypass with a 1µF capacitor to AGND, if an external reference source is used.   |
-| 27, 28             | AGND   | Analog Ground                                                                                                                                              |
-| 30                 | OUTN   | Complementary DAC Output. Negative terminal for differential voltage output.                                                                               |
-| 31                 | OUTP   | DAC Output. Positive terminal for differential voltage output.                                                                                             |
-| 34                 | AMPOUT | Control Amplifier Output. For stable operation, bypass to AGND with a combination of a 3k Ω resistor in parallel with a 1.5µF tantalum capacitor.          |
-| 36                 | RSET   | Output Current Set Resistor. External resistor (3.83k Ω to 7.66k Ω ) sets the full-scale current of the DAC.                                               |
-| 37                 | REFIN  | Reference Input. Accepts an input voltage range of 1.196V ± 8%. Bypass to AGND with a 0.1µF capacitor, when used with the internal bandgap reference.      |
-| 38                 | D13N   | Complementary Data Bit 13 (MSB)                                                                                                                            |
-| 39                 | D13P   | Data Bit 13 (MSB)                                                                                                                                          |
-| 40                 | D12N   | Complementary Data Bit 12                                                                                                                                  |
-| 41                 | D12P   | Data Bit 12                                                                                                                                                |
-| 42                 | D11N   | Complementary Data Bit 11                                                                                                                                  |
-| 43                 | D11P   | Data Bit 11                                                                                                                                                |
-| 44                 | D10N   | Complementary Data Bit 10                                                                                                                                  |
-| 45                 | D10P   | Data Bit 10                                                                                                                                                |
-| 48                 | D9N    | Complementary Data Bit 9                                                                                                                                   |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 23 | D0P | Data Bit 0 (LSB) |
+| 24 | T.P. | Test Point. Must be connected to LVPECL high level (2.4V) for optimum dynamic performance. |
+| 25, 29, 32, 33, 35 | AV CC | Analog Supply Voltage. Accepts a 4.75V to 5.25V supply voltage range. Bypass to AGND with a capacitor combination of 10µF in parallel with 0.1µF and 47pF. |
+| 26 | REFOUT | Reference Output. Output of the internal 1.2V precision bandgap reference. Bypass with a 1µF capacitor to AGND, if an external reference source is used. |
+| 27, 28 | AGND | Analog Ground |
+| 30 | OUTN | Complementary DAC Output. Negative terminal for differential voltage output. |
+| 31 | OUTP | DAC Output. Positive terminal for differential voltage output. |
+| 34 | AMPOUT | Control Amplifier Output. For stable operation, bypass to AGND with a combination of a 3k Ω resistor in parallel with a 1.5µF tantalum capacitor. |
+| 36 | RSET | Output Current Set Resistor. External resistor (3.83k Ω to 7.66k Ω ) sets the full-scale current of the DAC. |
+| 37 | REFIN | Reference Input. Accepts an input voltage range of 1.196V ± 8%. Bypass to AGND with a 0.1µF capacitor, when used with the internal bandgap reference. |
+| 38 | D13N | Complementary Data Bit 13 (MSB) |
+| 39 | D13P | Data Bit 13 (MSB) |
+| 40 | D12N | Complementary Data Bit 12 |
+| 41 | D12P | Data Bit 12 |
+| 42 | D11N | Complementary Data Bit 11 |
+| 43 | D11P | Data Bit 11 |
+| 44 | D10N | Complementary Data Bit 10 |
+| 45 | D10P | Data Bit 10 |
+| 48 | D9N | Complementary Data Bit 9 |
 
 ## 14-Bit, 260Msps High-Dynamic Performance DAC
 
@@ -319,15 +319,15 @@ Figure 1. Simplified MAX5195 Block Diagram
 
 ## Table 1. IFS and RSET Selection Matrix Based on a Typical 1.2V Reference Voltage
 
-| FULL-SCALE CURRENT I FS (mA)   | REFERENCE CURRENT I (µA)   | RSET (k Ω )   | RSET (k Ω )   | OUTPUT VOLTAGE V OUTP/N * (mV P-P )   |
-|--------------------------------|----------------------------|---------------|---------------|---------------------------------------|
-| FULL-SCALE CURRENT I FS (mA)   | REF                        | CALCULATED    | 1% EIA STD    | OUTPUT VOLTAGE V OUTP/N * (mV P-P )   |
-| 10                             | 156.26                     | 7.68          | 7.50          | 500                                   |
-| 12                             | 187.50                     | 6.40          | 6.34          | 600                                   |
-| 14                             | 218.80                     | 5.49          | 5.49          | 700                                   |
-| 16                             | 250.00                     | 4.80          | 4.75          | 800                                   |
-| 18                             | 281.30                     | 4.27          | 4.22          | 900                                   |
-| 20                             | 312.50                     | 3.84          | 3.83          | 1000                                  |
+| FULL-SCALE CURRENT I FS (mA) | REFERENCE CURRENT I (µA) | RSET (k Ω ) | RSET (k Ω ) | OUTPUT VOLTAGE V OUTP/N * (mV P-P ) |
+| - | - | - | - | - |
+| FULL-SCALE CURRENT I FS (mA) | REF | CALCULATED | 1% EIA STD | OUTPUT VOLTAGE V OUTP/N * (mV P-P ) |
+| 10 | 156.26 | 7.68 | 7.50 | 500 |
+| 12 | 187.50 | 6.40 | 6.34 | 600 |
+| 14 | 218.80 | 5.49 | 5.49 | 700 |
+| 16 | 250.00 | 4.80 | 4.75 | 800 |
+| 18 | 281.30 | 4.27 | 4.22 | 900 |
+| 20 | 312.50 | 3.84 | 3.83 | 1000 |
 
 Figure 2. Internal Reference Configuration
 
@@ -353,11 +353,11 @@ Figure 3 illustrates  a  low-impedance reference source applied to the data conv
 
 ## Table 2. LVPECL Voltage Levels
 
-| PARAMETER          | MINIMUM LVPECL SPECIFICATION   | MAXIMUM LVPECL SPECIFICATION   |
-|--------------------|--------------------------------|--------------------------------|
-| Input Voltage High | V CC ** - 1.16V                | V CC ** - 0.88V                |
-| Input Voltage Low  | V CC ** - 1.81V                | V CC ** - 1.48V                |
-| Common-Mode Level  | V CC ** - 1.3V                 | V CC ** - 1.3V                 |
+| PARAMETER | MINIMUM LVPECL SPECIFICATION | MAXIMUM LVPECL SPECIFICATION |
+| - | - | - |
+| Input Voltage High | V CC ** - 1.16V | V CC ** - 0.88V |
+| Input Voltage Low | V CC ** - 1.81V | V CC ** - 1.48V |
+| Common-Mode Level | V CC ** - 1.3V | V CC ** - 1.3V |
 
 ## LVPECL-Compatible Digital Inputs (D0P-D13P, D0N-D13N)
 

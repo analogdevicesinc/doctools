@@ -108,8 +108,8 @@ J6 provides convenient access to the appropriate V IN and VOUT sense points.
 
 ## Ordering Information
 
-| DEVICE TYPE    | TYPE   |
-|----------------|--------|
+| DEVICE TYPE | TYPE |
+| - | - |
 | MAX20734EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -118,39 +118,39 @@ J6 provides convenient access to the appropriate V IN and VOUT sense points.
 
 ## MAX20734 Bill of Materials
 
-| Part Reference                              |   Quantity | Description                                |
-|---------------------------------------------|------------|--------------------------------------------|
-| C1, C74, C75                                |          3 | 100uF, 25V, 20%, TANTALUM                  |
-| C24                                         |          1 | 0.01uF, 25V, 10%, X7R                      |
-| C3                                          |          1 | 0.1uF, 25V, 10%, X7R                       |
-| C32                                         |          1 | 1000pF, 50V, 10%, X7R                      |
-| C5, C6, C10, C11                            |          4 | 47uF, 25V, 20%, X5R                        |
-| C50                                         |          1 | 22uF, 6.3V, 20%, X6S                       |
-| C60, C61                                    |          2 | 1.0uF, 25V, 20%, X5R                       |
-| C62, C63, C66, C67, C69, C70, C71, C76, C77 |          9 | 100uf, 6.3V, 20%, X5R                      |
-| C7                                          |          1 | 1uF, 25V, 10%, X7R                         |
-| C8                                          |          1 | 0.22uF, 16V, 10%, X7R                      |
-| C9, C36, C51                                |          3 | 10uF, 6.3V, 20%, X5R                       |
-| GND1, GND2, GND3, LOOP, VDD1, VX1           |          6 | 1_PIN-1X1 Straight                         |
-| J1, J8                                      |          2 | 2_PIN-2 Pin, Terminal Block w/Screws, Blue |
-| J11                                         |          1 | Shielded Scope Probe Jack, Vertical        |
-| J3                                          |          1 | 2_Pin-Edge Fingers                         |
-| J4                                          |          1 | VOUT-DIF-1X2 Straight                      |
-| J6                                          |          1 | 8_PIN-2X4 Straight                         |
-| J7                                          |          1 | 6_PIN-2X3 Straight                         |
-| J704                                        |          1 | 16_PIN-BoxHeader 2x8                       |
-| L1                                          |          1 | 170nH, 10%, Isat= 66A                      |
-| R1                                          |          1 | 1.78K Ω , 1%, 1/16W                        |
-| R10, R20, R21, R22, R23                     |          5 | 1K Ω , 5%, 1/16W                           |
-| R11, R14                                    |          2 | 0 Ω , 5%, 1/16W                            |
-| R2                                          |          1 | 162K Ω , 1%, 1/16W                         |
-| R4                                          |          1 | 10 Ω , 1%, 1/16W                           |
-| R5, R8                                      |          2 | 20K Ω , 5%, 1/16W                          |
-| R6                                          |          1 | 1.87K Ω , 1%, 1/16W                        |
-| R9                                          |          1 | 3.48K Ω , 1%, 1/16W                        |
-| SW1                                         |          1 | DPDT-DPDT, 6pins, 1switch                  |
-| U1                                          |          1 | MAX20734                                   |
-|                                             |          1 | PCB# 35-900335-01-00                       |
+| Part Reference | Quantity | Description |
+| - | - | - |
+| C1, C74, C75 | 3 | 100uF, 25V, 20%, TANTALUM |
+| C24 | 1 | 0.01uF, 25V, 10%, X7R |
+| C3 | 1 | 0.1uF, 25V, 10%, X7R |
+| C32 | 1 | 1000pF, 50V, 10%, X7R |
+| C5, C6, C10, C11 | 4 | 47uF, 25V, 20%, X5R |
+| C50 | 1 | 22uF, 6.3V, 20%, X6S |
+| C60, C61 | 2 | 1.0uF, 25V, 20%, X5R |
+| C62, C63, C66, C67, C69, C70, C71, C76, C77 | 9 | 100uf, 6.3V, 20%, X5R |
+| C7 | 1 | 1uF, 25V, 10%, X7R |
+| C8 | 1 | 0.22uF, 16V, 10%, X7R |
+| C9, C36, C51 | 3 | 10uF, 6.3V, 20%, X5R |
+| GND1, GND2, GND3, LOOP, VDD1, VX1 | 6 | 1_PIN-1X1 Straight |
+| J1, J8 | 2 | 2_PIN-2 Pin, Terminal Block w/Screws, Blue |
+| J11 | 1 | Shielded Scope Probe Jack, Vertical |
+| J3 | 1 | 2_Pin-Edge Fingers |
+| J4 | 1 | VOUT-DIF-1X2 Straight |
+| J6 | 1 | 8_PIN-2X4 Straight |
+| J7 | 1 | 6_PIN-2X3 Straight |
+| J704 | 1 | 16_PIN-BoxHeader 2x8 |
+| L1 | 1 | 170nH, 10%, Isat= 66A |
+| R1 | 1 | 1.78K Ω , 1%, 1/16W |
+| R10, R20, R21, R22, R23 | 5 | 1K Ω , 5%, 1/16W |
+| R11, R14 | 2 | 0 Ω , 5%, 1/16W |
+| R2 | 1 | 162K Ω , 1%, 1/16W |
+| R4 | 1 | 10 Ω , 1%, 1/16W |
+| R5, R8 | 2 | 20K Ω , 5%, 1/16W |
+| R6 | 1 | 1.87K Ω , 1%, 1/16W |
+| R9 | 1 | 3.48K Ω , 1%, 1/16W |
+| SW1 | 1 | DPDT-DPDT, 6pins, 1switch |
+| U1 | 1 | MAX20734 |
+|  | 1 | PCB# 35-900335-01-00 |
 
 Evaluates: MAX20734
 
@@ -210,9 +210,9 @@ Layer 4
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/16            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

@@ -98,27 +98,27 @@ A  9-pin  0.1  in  spaced  header  allows  for  access  to  SPI port  0.  The  S
 
 ## Table 1. MAX32520 EV Kit Jumper Settings
 
-| JUMPER   | SIGNAL              | SETTINGS   | DESCRIPTION                                                 |
-|----------|---------------------|------------|-------------------------------------------------------------|
-| JP1      | RASP_RSTN           | *Open      | Disconnects Raspberry Pi reset from the DUT reset           |
-| JP1      | RASP_RSTN           | Close      | Connects Raspberry Pi reset from the DUT reset              |
-| JP2      | EXT SENSE           | Open       | Disconnects EXT_SENSE_IN to EXT_SENSE_OUT                   |
-| JP2      | EXT SENSE           | *Close     | Connects EXT_SENSE_IN to EXT_SENSE_OUT                      |
-| JP3      | SCL                 | Open       | Disconnects 4.7kΩ resistor from I 2 C SCL                   |
-| JP3      | SCL                 | *Close     | Connects 4.7kΩ resistor from I 2 C SCL                      |
-| JP4      | SDA                 | Open       | Disconnects 4.7kΩ resistor from I 2 C SDA                   |
-| JP4      | SDA                 | *Close     | Connects 4.7kΩ resistor from I 2 C SDA                      |
-| JP5      | P1_6                | Open       | Disconnects red LED D2 from P1_6                            |
-| JP5      | P1_6                | *Close     | Connects red LED D2 from P1_6                               |
-| JP6      | P1_7                | Open       | Disconnects green LED D3 from P1_7                          |
-| JP6      | P1_7                | *Close     | Connects green LED D3 from P1_7                             |
-| JP7      | UART_RXD            | *2-1       | Connects the USB/serial bridge to DUT serial UART (P0.0)    |
-| JP7      | UART_RXD            | 2-3        | Connects the Raspberry Pi UART to DUT serial UART to (P0.0) |
-| JP8      | UART_TXD            | *2-1       | Connects the USB/serial bridge to DUT serial UART to (P0.1) |
-| JP8      | UART_TXD            | 2-3        | Connects the Raspberry Pi UART to DUT serial UART to (P0.1) |
-| JP9      | VDD/VDDA/VDD AUX EN | *1-2       | 1V8 to VDD, VDDAand VDDAUX EN                               |
-| JP9      | VDD/VDDA/VDD AUX EN | 3-4        | 2V5 to VDD, VDDAand VDDAUX EN                               |
-| JP9      | VDD/VDDA/VDD AUX EN | 5-6        | 3V3 to VDD, VDDAand VDDAUX EN                               |
+| JUMPER | SIGNAL | SETTINGS | DESCRIPTION |
+| - | - | - | - |
+| JP1 | RASP_RSTN | *Open | Disconnects Raspberry Pi reset from the DUT reset |
+| JP1 | RASP_RSTN | Close | Connects Raspberry Pi reset from the DUT reset |
+| JP2 | EXT SENSE | Open | Disconnects EXT_SENSE_IN to EXT_SENSE_OUT |
+| JP2 | EXT SENSE | *Close | Connects EXT_SENSE_IN to EXT_SENSE_OUT |
+| JP3 | SCL | Open | Disconnects 4.7kΩ resistor from I 2 C SCL |
+| JP3 | SCL | *Close | Connects 4.7kΩ resistor from I 2 C SCL |
+| JP4 | SDA | Open | Disconnects 4.7kΩ resistor from I 2 C SDA |
+| JP4 | SDA | *Close | Connects 4.7kΩ resistor from I 2 C SDA |
+| JP5 | P1_6 | Open | Disconnects red LED D2 from P1_6 |
+| JP5 | P1_6 | *Close | Connects red LED D2 from P1_6 |
+| JP6 | P1_7 | Open | Disconnects green LED D3 from P1_7 |
+| JP6 | P1_7 | *Close | Connects green LED D3 from P1_7 |
+| JP7 | UART_RXD | *2-1 | Connects the USB/serial bridge to DUT serial UART (P0.0) |
+| JP7 | UART_RXD | 2-3 | Connects the Raspberry Pi UART to DUT serial UART to (P0.0) |
+| JP8 | UART_TXD | *2-1 | Connects the USB/serial bridge to DUT serial UART to (P0.1) |
+| JP8 | UART_TXD | 2-3 | Connects the Raspberry Pi UART to DUT serial UART to (P0.1) |
+| JP9 | VDD/VDDA/VDD AUX EN | *1-2 | 1V8 to VDD, VDDAand VDDAUX EN |
+| JP9 | VDD/VDDA/VDD AUX EN | 3-4 | 2V5 to VDD, VDDAand VDDAUX EN |
+| JP9 | VDD/VDDA/VDD AUX EN | 5-6 | 3V3 to VDD, VDDAand VDDAUX EN |
 
 Raspberry Pi is a trademark of the Raspberry Pi Foundation.
 
@@ -146,21 +146,21 @@ Since  the  GPIOs  are  on  multifunctional  pins,  they  can be  accessed  thro
 
 ## Table 1. MAX32520 EV Kit Jumper Settings (continued)
 
-| JUMPER   | SIGNAL     | SETTINGS   | DESCRIPTION                                                |
-|----------|------------|------------|------------------------------------------------------------|
-| JP10     | VDD_AUX    | Open       | Disconnects voltage from VDD_AUX                           |
-| JP10     | VDD_AUX    | *Close     | Connects voltage to VDD_AUX                                |
-| JP11     | VDD        | Open       | Disconnects voltage from VDD                               |
-| JP11     | VDD        | *Close     | Connects voltage to VDD                                    |
-| JP12     | VDDA       | Open       | Disconnects voltage from VDDA                              |
-| JP12     | VDDA       | *Close     | Connects voltage to VDDA                                   |
-| JP13     | LDO_SHDN_N | *Open      | Disconnects the LDOs shutdown enable from the Raspberry Pi |
-| JP13     | LDO_SHDN_N | Close      | Connects the LDOs shutdown enable to the Raspberry Pi      |
+| JUMPER | SIGNAL | SETTINGS | DESCRIPTION |
+| - | - | - | - |
+| JP10 | VDD_AUX | Open | Disconnects voltage from VDD_AUX |
+| JP10 | VDD_AUX | *Close | Connects voltage to VDD_AUX |
+| JP11 | VDD | Open | Disconnects voltage from VDD |
+| JP11 | VDD | *Close | Connects voltage to VDD |
+| JP12 | VDDA | Open | Disconnects voltage from VDDA |
+| JP12 | VDDA | *Close | Connects voltage to VDDA |
+| JP13 | LDO_SHDN_N | *Open | Disconnects the LDOs shutdown enable from the Raspberry Pi |
+| JP13 | LDO_SHDN_N | Close | Connects the LDOs shutdown enable to the Raspberry Pi |
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX32520-KIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -171,64 +171,64 @@ Evaluates: MAX32520
 
 ## MAX32520 EV Kit Bill of Materials
 
-| QTY PART REFERENCE                             | BOMDESCRIPTION                        | MANUFACTURER PN      | MANUFACTURER           |
-|------------------------------------------------|---------------------------------------|----------------------|------------------------|
-| 10 C1 C2 C4 C6 C8 C12 C15 C20 C23 C26          | CAP CER 0.1UF 10V 10% X5R 0402        | GRM155R61A104KA01D   | Murata                 |
-| 3 C3 C5 C7                                     | CAP CER 1uF 16V 10% X7R 0603          | GCM188R71C105KA64D   | Murata                 |
-| 1 C9                                           | CAP CER 4.7uF 10V 10% X5R 0603        | C0603C475K8PACTU     | Kemet                  |
-| 2 C10 C11                                      | CAP CER 47PF 50V 1% NP0 0402          | C1005C0G1H470F050BA  | TDK Corporation        |
-| 1 C13                                          | CAP CER 10000PF 25V 10% X7R 0603      | CL10B103KA8NNNC      | Samsung Electro        |
-| 1 C14                                          | CAP CER 0.1uF 16V 10% X7R 0603        | C0603C104K4RACTU     | Kemet                  |
-| 3 C18 C21 C24                                  | CAP CER 1UF 35V 10% X5R 0603          | GMK107BJ105KA-T      | Taiyo Yuden            |
-| 3 C19 C22 C25                                  | CAP CER 10UF 6.3V 20% X5R 0402        | GRJ155R60J106ME11D   | Murata Electronics     |
-| 1 CN1                                          | CONN RCPT 5POS MICRO USB B R/A        | 47346-0001           | Molex                  |
-| 2 D1 D2                                        | LED 660NM RED WTR CLR 1206 SMD        | SML-LX1206SRC-TR     | Lumex Opto             |
-| 4 D3 D7 D8 D9                                  | LED 565NM WTR CLR GREEN 1206 SMD      | SML-LX1206GC-TR      | Lumex Opto             |
-| 2 D4 D5                                        | DIODE SCHOTTKY 30V 2A POWERDI123      | DFLS230L-7           | Diodes Inc             |
-| 1 D6                                           | LED 469NM BLUE DIFF 1206 SMD          | HSMR-C150            | Avago Technologies     |
-| 6 H1 H2 H3 H4 H5 H6                            | DNI MTG 125DRL 300PAD                 |                      |                        |
-| 1 J1                                           | CONN HEADER VERT 40POS 2.54MM         | PRPC020DAAN-RC       | Sullins                |
-| 1 J2                                           | IDC BOX HEADER 0.050 10 POS SMD       | 3220-10-0300-00      | CNC Tech               |
-| 1 J3                                           | CONN HEADER 2.54MM 20POS GOLD         | SBH11-PBPC-D10-ST-BK | Sullins                |
-| 1 JH1                                          | CONN HEADER VERT 16POS 2.54MM         | SBH11-PBPC-D08-ST-BK | Sullins                |
-| 3 JH2 JH3 JH5                                  | CONN HDR 6POS 0.1 GOLD PCB R/A        | PPPC061LGBN-RC       | Sullins                |
-| 10 JP1 JP2 JP3 JP4 JP5 JP6 JP10 JP11 JP12 JP13 | CONN HEADER .100 SINGL STR 2POS (2x1) | PEC02SAAN            | Sullins                |
-| 2 JP7 JP8                                      | CONN HEADER .100 SINGL STR 3POS       | PEC03SAAN            | Sullins                |
-| 1 JP9                                          | CONN HEADER .100 DUAL STR 6POS        | PEC03DAAN            | Sullins                |
-| 1 L1                                           | FERRITE CHIP SIGNAL 2000OHMSMD        | HZ1206C202R-10       | Laird-Signal Integrity |
-| 1 L2                                           | FERRITE CHIP 220 OHM0805              | BLM21PG221SN1D       | Murata Electronics     |
-| 1 PCB1                                         |                                       |                      |                        |
-| 2 Q1 Q2                                        | MOSFET N-CH 20V 2.3A SOT23            | BSS806N H6327        | Infineon Technologies  |
-| 2 Q3 Q4                                        | MOSFET P-CH 100V 0.12A SOT23-3        | VP2110K1-G           | Microchip Technology   |
-| 6 R1 R3 R4 R38 R46 R47                         | RES SMD 0 OHMJUMPER 1/10W 0603        | RC0603JR-070RL       | Yageo                  |
-| 10 R2 R5 R6 R12 R14 R15 R16 R43 R44 R45        | RES SMD 0 OHMJUMPER 1/10W 0603        | RC0603JR-070RL       | Yageo                  |
-| 1 R7                                           | RES 47K OHM1/10W 1% 0603 SMD          | ERJ-3EKF4702V        | Panasonic              |
-| 1 R8                                           | RES 10K OHM1/10W 1% 0603 SMD          | ERJ-3EKF1002V        | Panasonic              |
-| 2 R9 R17                                       | RES 470 OHM1/10W 1% 0603 SMD          | ERJ-3EKF4700V        | Panasonic              |
-| 4 R10 R37 R39 R40                              | RES 150K OHM1/10W 1% 0603 SMD         | ERJ-3EKF1503V        | Panasonic              |
-| 2 R11 R13                                      | RES 4.7K OHM1/10W 1% 0402 SMD         | ERJ-2RKF4701X        | Panasonic              |
-| 3 R18 R32 R36                                  | RES 332 OHM1/10W 1% 0603 SMD          | ERJ-3EKF3320V        | Panasonic              |
-| 1 R19                                          | RES SMD 100 OHM1%1/10W 0603           | RC0603FR-07100RL     | Yageo                  |
-| 5 R20 R23 R31 R34 R35                          | RES 10K OHM1/10W 1% 0603 SMD          | ERJ-3EKF1002V        | Panasonic              |
-| 2 R21 R22                                      | RES 27 OHM1/10W 1% 0603 SMD           | ERJ-3EKF27R0V        | Panasonic              |
-| 1 R24                                          | RES SMD 1M OHM5%1/8W 0805             | ERJ-6GEYJ105V        | Panasonic              |
-| 5 R25 R26 R27 R28 R29                          | DNI 0402                              |                      |                        |
-| 1 R30                                          | RES 2.7K OHM1/10W 1% 0603 SMD         | ERJ-3EKF2701V        | Panasonic              |
-| 1 R33                                          | RES 267 OHM1/10W 1% 0603 SMD          | ERJ-3EKF2670V        | Panasonic              |
-| 2 R41 R42                                      | RES 1K OHM1/10W 1% 0603 SMD           | ERJ-3EKF1001V        | Panasonic              |
-| 1 SW1                                          | SWITCH TACTILE SPST-NO 0.05A 24V      | B3S-1002 BY OMZ      | Omron Electronics      |
-| 1 SW2                                          | SWITCH TACTILE SPST-NO 0.05A 24V      | B3S-1000P            | Omron Electronics      |
-| 2 TP1 TP2                                      | CONN HEADER .100 SINGL STR 1POS       | PEC01SAAN            | Sullins                |
-| 3 TP3 TP4 TP5                                  | TEST POINT PC MULTI PURPOSE BLK       | 5011                 | Keystone Electronics   |
-| 1 TP6                                          | TEST POINT PC MULTI PURPOSE YEL       | 5014                 | Keystone Electronics   |
-| 1 U1                                           | MAX32520                              | MAX32520             | Maxim Integrated       |
-| 1 U2                                           | IC FLASH 64MBIT 104MHZ 8SOP           | MX25L6445EM2I-10G    | Macronix               |
-| 1 U3                                           | IC USB SERIAL BASIC UART 16SSOP       | FT230XS-R            | FTDI                   |
-| 1 U4                                           | ESD PROT DIFF SOT23-6                 | MAX3207EAUT+T        | Maxim Integrated       |
-| 1 U5                                           | IC REG LDO 3.3V/ADJ 0.5A 8UMAX        | MAX1806EUA33+        | Maxim Integrated       |
-| 1 U6                                           | IC REG LDO 2.5V/ADJ 0.5A 8UMAX        | MAX1806EUA25+        | Maxim Integrated       |
-| 1 U7                                           | Low Dropout Linear Regulator          | MAX1806EUA18+        | Maxim Integrated       |
-| 1 XU1                                          | MAX32520 32P QFN SKT                  | 32QN50S15050         | Plastronics            |
+| QTY PART REFERENCE | BOMDESCRIPTION | MANUFACTURER PN | MANUFACTURER |
+| - | - | - | - |
+| 10 C1 C2 C4 C6 C8 C12 C15 C20 C23 C26 | CAP CER 0.1UF 10V 10% X5R 0402 | GRM155R61A104KA01D | Murata |
+| 3 C3 C5 C7 | CAP CER 1uF 16V 10% X7R 0603 | GCM188R71C105KA64D | Murata |
+| 1 C9 | CAP CER 4.7uF 10V 10% X5R 0603 | C0603C475K8PACTU | Kemet |
+| 2 C10 C11 | CAP CER 47PF 50V 1% NP0 0402 | C1005C0G1H470F050BA | TDK Corporation |
+| 1 C13 | CAP CER 10000PF 25V 10% X7R 0603 | CL10B103KA8NNNC | Samsung Electro |
+| 1 C14 | CAP CER 0.1uF 16V 10% X7R 0603 | C0603C104K4RACTU | Kemet |
+| 3 C18 C21 C24 | CAP CER 1UF 35V 10% X5R 0603 | GMK107BJ105KA-T | Taiyo Yuden |
+| 3 C19 C22 C25 | CAP CER 10UF 6.3V 20% X5R 0402 | GRJ155R60J106ME11D | Murata Electronics |
+| 1 CN1 | CONN RCPT 5POS MICRO USB B R/A | 47346-0001 | Molex |
+| 2 D1 D2 | LED 660NM RED WTR CLR 1206 SMD | SML-LX1206SRC-TR | Lumex Opto |
+| 4 D3 D7 D8 D9 | LED 565NM WTR CLR GREEN 1206 SMD | SML-LX1206GC-TR | Lumex Opto |
+| 2 D4 D5 | DIODE SCHOTTKY 30V 2A POWERDI123 | DFLS230L-7 | Diodes Inc |
+| 1 D6 | LED 469NM BLUE DIFF 1206 SMD | HSMR-C150 | Avago Technologies |
+| 6 H1 H2 H3 H4 H5 H6 | DNI MTG 125DRL 300PAD |  |  |
+| 1 J1 | CONN HEADER VERT 40POS 2.54MM | PRPC020DAAN-RC | Sullins |
+| 1 J2 | IDC BOX HEADER 0.050 10 POS SMD | 3220-10-0300-00 | CNC Tech |
+| 1 J3 | CONN HEADER 2.54MM 20POS GOLD | SBH11-PBPC-D10-ST-BK | Sullins |
+| 1 JH1 | CONN HEADER VERT 16POS 2.54MM | SBH11-PBPC-D08-ST-BK | Sullins |
+| 3 JH2 JH3 JH5 | CONN HDR 6POS 0.1 GOLD PCB R/A | PPPC061LGBN-RC | Sullins |
+| 10 JP1 JP2 JP3 JP4 JP5 JP6 JP10 JP11 JP12 JP13 | CONN HEADER .100 SINGL STR 2POS (2x1) | PEC02SAAN | Sullins |
+| 2 JP7 JP8 | CONN HEADER .100 SINGL STR 3POS | PEC03SAAN | Sullins |
+| 1 JP9 | CONN HEADER .100 DUAL STR 6POS | PEC03DAAN | Sullins |
+| 1 L1 | FERRITE CHIP SIGNAL 2000OHMSMD | HZ1206C202R-10 | Laird-Signal Integrity |
+| 1 L2 | FERRITE CHIP 220 OHM0805 | BLM21PG221SN1D | Murata Electronics |
+| 1 PCB1 |  |  |  |
+| 2 Q1 Q2 | MOSFET N-CH 20V 2.3A SOT23 | BSS806N H6327 | Infineon Technologies |
+| 2 Q3 Q4 | MOSFET P-CH 100V 0.12A SOT23-3 | VP2110K1-G | Microchip Technology |
+| 6 R1 R3 R4 R38 R46 R47 | RES SMD 0 OHMJUMPER 1/10W 0603 | RC0603JR-070RL | Yageo |
+| 10 R2 R5 R6 R12 R14 R15 R16 R43 R44 R45 | RES SMD 0 OHMJUMPER 1/10W 0603 | RC0603JR-070RL | Yageo |
+| 1 R7 | RES 47K OHM1/10W 1% 0603 SMD | ERJ-3EKF4702V | Panasonic |
+| 1 R8 | RES 10K OHM1/10W 1% 0603 SMD | ERJ-3EKF1002V | Panasonic |
+| 2 R9 R17 | RES 470 OHM1/10W 1% 0603 SMD | ERJ-3EKF4700V | Panasonic |
+| 4 R10 R37 R39 R40 | RES 150K OHM1/10W 1% 0603 SMD | ERJ-3EKF1503V | Panasonic |
+| 2 R11 R13 | RES 4.7K OHM1/10W 1% 0402 SMD | ERJ-2RKF4701X | Panasonic |
+| 3 R18 R32 R36 | RES 332 OHM1/10W 1% 0603 SMD | ERJ-3EKF3320V | Panasonic |
+| 1 R19 | RES SMD 100 OHM1%1/10W 0603 | RC0603FR-07100RL | Yageo |
+| 5 R20 R23 R31 R34 R35 | RES 10K OHM1/10W 1% 0603 SMD | ERJ-3EKF1002V | Panasonic |
+| 2 R21 R22 | RES 27 OHM1/10W 1% 0603 SMD | ERJ-3EKF27R0V | Panasonic |
+| 1 R24 | RES SMD 1M OHM5%1/8W 0805 | ERJ-6GEYJ105V | Panasonic |
+| 5 R25 R26 R27 R28 R29 | DNI 0402 |  |  |
+| 1 R30 | RES 2.7K OHM1/10W 1% 0603 SMD | ERJ-3EKF2701V | Panasonic |
+| 1 R33 | RES 267 OHM1/10W 1% 0603 SMD | ERJ-3EKF2670V | Panasonic |
+| 2 R41 R42 | RES 1K OHM1/10W 1% 0603 SMD | ERJ-3EKF1001V | Panasonic |
+| 1 SW1 | SWITCH TACTILE SPST-NO 0.05A 24V | B3S-1002 BY OMZ | Omron Electronics |
+| 1 SW2 | SWITCH TACTILE SPST-NO 0.05A 24V | B3S-1000P | Omron Electronics |
+| 2 TP1 TP2 | CONN HEADER .100 SINGL STR 1POS | PEC01SAAN | Sullins |
+| 3 TP3 TP4 TP5 | TEST POINT PC MULTI PURPOSE BLK | 5011 | Keystone Electronics |
+| 1 TP6 | TEST POINT PC MULTI PURPOSE YEL | 5014 | Keystone Electronics |
+| 1 U1 | MAX32520 | MAX32520 | Maxim Integrated |
+| 1 U2 | IC FLASH 64MBIT 104MHZ 8SOP | MX25L6445EM2I-10G | Macronix |
+| 1 U3 | IC USB SERIAL BASIC UART 16SSOP | FT230XS-R | FTDI |
+| 1 U4 | ESD PROT DIFF SOT23-6 | MAX3207EAUT+T | Maxim Integrated |
+| 1 U5 | IC REG LDO 3.3V/ADJ 0.5A 8UMAX | MAX1806EUA33+ | Maxim Integrated |
+| 1 U6 | IC REG LDO 2.5V/ADJ 0.5A 8UMAX | MAX1806EUA25+ | Maxim Integrated |
+| 1 U7 | Low Dropout Linear Regulator | MAX1806EUA18+ | Maxim Integrated |
+| 1 XU1 | MAX32520 32P QFN SKT | 32QN50S15050 | Plastronics |
 
 Evaluates: MAX32520
 
@@ -260,10 +260,10 @@ Evaluates: MAX32520
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                         | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 8/19            | Initial release                                                                                                     | -               |
-|                 1 | 10/19           | Updated Features section, MAX32520 EV Kit Board , MAX32520 EV Kit Schematic , and MAX32520 EV Kit Bill of Materials | 1, 2, 5-10      |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/19 | Initial release | - |
+| 1 | 10/19 | Updated Features section, MAX32520 EV Kit Board , MAX32520 EV Kit Schematic , and MAX32520 EV Kit Bill of Materials | 1, 2, 5-10 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https:/www.maximintegrated.com/en/storefront/storefront.html.
 

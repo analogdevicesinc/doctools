@@ -51,18 +51,18 @@ Active Output Discharge in Shutdown Mode 800kHz Gain-Bandwidth Product 120dB Ope
 
 ## Ordering Information
 
-| PART         | TEMP RANGE     | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX1958EVKIT | -40°C to +85°C | 20 Thin QFN  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1958EVKIT | -40°C to +85°C | 20 Thin QFN |
 
 ## Component Suppliers
 
-| SUPPLIER    | COMPONENT   | PHONE           | WEBSITE         |
-|-------------|-------------|-----------------|-----------------|
-| Kamaya      | Resistors   | 260-489-1533    | www.kamaya.com  |
-| Murata      | Capacitors  | 770-436-1300    | www.murata.com  |
-| Sumida      | Inductors   | 81-03-3667-3381 | www.sumida.com  |
-| Taiyo Yuden | Capacitors  | 408-573-4150    | www.t-yuden.com |
+| SUPPLIER | COMPONENT | PHONE | WEBSITE |
+| - | - | - | - |
+| Kamaya | Resistors | 260-489-1533 | www.kamaya.com |
+| Murata | Capacitors | 770-436-1300 | www.murata.com |
+| Sumida | Inductors | 81-03-3667-3381 | www.sumida.com |
+| Taiyo Yuden | Capacitors | 408-573-4150 | www.t-yuden.com |
 
 Note: When contacting these component suppliers, please specify you are using the MAX1958/MAX1959.
 
@@ -76,27 +76,27 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component List
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                       |
-|-----------------|-------|-------------------------------------------------------------------|
-| C1, C3          |     2 | 4.7µF ± 10%, 6.3V ceramic capacitors Taiyo Yuden JMK212BJ475KG    |
-| C2, C7          |     2 | 0.1µF ± 10%, 50V X7R ceramic capacitors Taiyo Yuden EMK107BJ104KA |
-| C4, C8, C9, C10 |     4 | Not installed                                                     |
-| C5              |     1 | 0.01µF ±10%, 50V X7R ceramic capacitor Taiyo Yuden UMK107 B103KZ  |
-| C6              |     1 | 560pF ± 5%, 50V SL ceramic capacitor Murata GRM1881X1H561J        |
-| C11             |     1 | 22pF ±5%, 50V SL ceramic capacitor Murata GRM1881X1H220J          |
-| C12             |     1 | 100pF ±5%, 50V SL ceramic capacitor Murata GRM1881X1H101J         |
-| JU1             |     1 | Jumper, SIP3, 3-pin header Digikey S1012-3-ND                     |
-| JU2, JU3, JU4   |     3 | Jumpers, SIP2, 2-pin headers Digikey S1012-2-ND                   |
-| L1              |     1 | 4.7µH, 900mA power inductor Sumida CDRH3D16-4R7                   |
-| R1              |     1 | 20 Ω ± 5% resistor                                                |
-| R2              |     1 | 6.8k Ω ± 5% resistor                                              |
-| R3              |     1 | 12k Ω ± 5% resistor                                               |
-| R4              |     1 | 9.1k Ω ± 5% resistor                                              |
-| R5, R9, R10     |     3 | Not installed                                                     |
-| R6, R7, R8      |     3 | 1M Ω ± 5% resistors                                               |
-| R11             |     1 | 100 Ω ± 5% resistor                                               |
-| None            |     2 | BNC connectors A/D Electronics 580-002-00                         |
-| U1              |     1 | MAX1958ETP                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 4.7µF ± 10%, 6.3V ceramic capacitors Taiyo Yuden JMK212BJ475KG |
+| C2, C7 | 2 | 0.1µF ± 10%, 50V X7R ceramic capacitors Taiyo Yuden EMK107BJ104KA |
+| C4, C8, C9, C10 | 4 | Not installed |
+| C5 | 1 | 0.01µF ±10%, 50V X7R ceramic capacitor Taiyo Yuden UMK107 B103KZ |
+| C6 | 1 | 560pF ± 5%, 50V SL ceramic capacitor Murata GRM1881X1H561J |
+| C11 | 1 | 22pF ±5%, 50V SL ceramic capacitor Murata GRM1881X1H220J |
+| C12 | 1 | 100pF ±5%, 50V SL ceramic capacitor Murata GRM1881X1H101J |
+| JU1 | 1 | Jumper, SIP3, 3-pin header Digikey S1012-3-ND |
+| JU2, JU3, JU4 | 3 | Jumpers, SIP2, 2-pin headers Digikey S1012-2-ND |
+| L1 | 1 | 4.7µH, 900mA power inductor Sumida CDRH3D16-4R7 |
+| R1 | 1 | 20 Ω ± 5% resistor |
+| R2 | 1 | 6.8k Ω ± 5% resistor |
+| R3 | 1 | 12k Ω ± 5% resistor |
+| R4 | 1 | 9.1k Ω ± 5% resistor |
+| R5, R9, R10 | 3 | Not installed |
+| R6, R7, R8 | 3 | 1M Ω ± 5% resistors |
+| R11 | 1 | 100 Ω ± 5% resistor |
+| None | 2 | BNC connectors A/D Electronics 580-002-00 |
+| U1 | 1 | MAX1958ETP |
 
 ## Required Equipment
 

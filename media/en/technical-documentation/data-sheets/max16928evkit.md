@@ -7,16 +7,16 @@ The MAX16928 evaluation kit (EV kit) is a fully assembled and tested surface-mou
 
 The EV kit can operate from 4.5V to 5.5V input voltages and  is  optimized  for  automotive  TFT-LCD  applications. The boost converter is configured for a 12V output that provides at least 400mA. The regulator controller output is  3.3V and provides at least 500mA. The positive-gate voltage regulator provides 18V output and the negativegate voltage regulator provides -5.9V.
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                                               |
-|---------------------------|-------|-------------------------------------------------------------------------------------------|
-| C1, C4, C22, C24          |     4 | 10 F F Q 20%, 25V X7R ceramic capacitors (1210) Murata GRM32DR71E106M TDK C3225X7R1E106M  |
-| C2, C3, C5, C14, C25, C27 |     6 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
-| C6                        |     1 | 2.2 F F Q 10%, 10V X7R ceramic capacitor (0805) Murata GRM21BR71A225K                     |
-| C7                        |     1 | 220pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H221K                       |
-| C8                        |     1 | 22pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H220J                         |
-| C9                        |     1 | 150pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H151J                        |
-| C12, C13, C21             |     3 | 1 F F Q 10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E105K                      |
-| C23, C37, C38, C39        |     0 | Not installed, ceramic capacitors (1210)                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4, C22, C24 | 4 | 10 F F Q 20%, 25V X7R ceramic capacitors (1210) Murata GRM32DR71E106M TDK C3225X7R1E106M |
+| C2, C3, C5, C14, C25, C27 | 6 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| C6 | 1 | 2.2 F F Q 10%, 10V X7R ceramic capacitor (0805) Murata GRM21BR71A225K |
+| C7 | 1 | 220pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H221K |
+| C8 | 1 | 22pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H220J |
+| C9 | 1 | 150pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H151J |
+| C12, C13, C21 | 3 | 1 F F Q 10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E105K |
+| C23, C37, C38, C39 | 0 | Not installed, ceramic capacitors (1210) |
 
 <!-- image -->
 
@@ -38,20 +38,20 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|
-| C26           |     1 | 4.7 F F Q 20%, 25V X7R ceramic capacitor (1206) Murata GRM31CR71E475M |
-| D1, D6        |     2 | 200mA, 100V dual-series diodes (SOT23) Fairchild MMBD4148SE           |
-| D2            |     1 | 3A, 30V Schottky diode (M Flat) Toshiba CMS02(TE12L,Q)                |
-| D4            |     1 | 2A, 50V fast-recovery diode (SMB) Fairchild ES2A                      |
-| JU1, JU2      |     2 | 3-pin headers                                                         |
-| L1            |     1 | 3.3 F H, 9A power inductor Würth 744314330                            |
-| P1            |     1 | -20V, -2.4A p-channel MOSFET (3 SuperSOT) Fairchild FDN304P           |
-| Q1            |     1 | npn bipolar transistor (SOT23) Fairchild MMBT3904                     |
-| Q2            |     1 | npn high-gain transistor (SOT89) Zetex ZXTN25012EZ                    |
-| R1            |     1 | 30k I Q 1% resistor (0603)                                            |
-| R2, R13       |     2 | 6.8k I Q 5% resistors (0603)                                          |
-| R5            |     1 | 180k I Q 5% resistor (0603)                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C26 | 1 | 4.7 F F Q 20%, 25V X7R ceramic capacitor (1206) Murata GRM31CR71E475M |
+| D1, D6 | 2 | 200mA, 100V dual-series diodes (SOT23) Fairchild MMBD4148SE |
+| D2 | 1 | 3A, 30V Schottky diode (M Flat) Toshiba CMS02(TE12L,Q) |
+| D4 | 1 | 2A, 50V fast-recovery diode (SMB) Fairchild ES2A |
+| JU1, JU2 | 2 | 3-pin headers |
+| L1 | 1 | 3.3 F H, 9A power inductor Würth 744314330 |
+| P1 | 1 | -20V, -2.4A p-channel MOSFET (3 SuperSOT) Fairchild FDN304P |
+| Q1 | 1 | npn bipolar transistor (SOT23) Fairchild MMBT3904 |
+| Q2 | 1 | npn high-gain transistor (SOT89) Zetex ZXTN25012EZ |
+| R1 | 1 | 30k I Q 1% resistor (0603) |
+| R2, R13 | 2 | 6.8k I Q 5% resistors (0603) |
+| R5 | 1 | 180k I Q 5% resistor (0603) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -61,15 +61,15 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Features
 
-| DESIGNATION   |   QTY | DESCRIPTION                  |
-|---------------|-------|------------------------------|
-| R6            |     1 | 169k I Q 1% resistor (0603)  |
-| R7            |     1 | 10k I Q 1% resistor (0603)   |
-| R9, R16, R17  |     3 | 10k I Q 5% resistors (0603)  |
-| R10           |     1 | 100k I Q 5% resistor (0603)  |
-| R11           |     1 | 133k I Q 1% resistor (0603)  |
-| R12           |     1 | 12.1k I Q 1% resistor (0603) |
-| R14           |     1 | 316k I Q 1% resistor (0603)  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R6 | 1 | 169k I Q 1% resistor (0603) |
+| R7 | 1 | 10k I Q 1% resistor (0603) |
+| R9, R16, R17 | 3 | 10k I Q 5% resistors (0603) |
+| R10 | 1 | 100k I Q 5% resistor (0603) |
+| R11 | 1 | 133k I Q 1% resistor (0603) |
+| R12 | 1 | 12.1k I Q 1% resistor (0603) |
+| R14 | 1 | 316k I Q 1% resistor (0603) |
 
 ## Procedure
 
@@ -91,24 +91,24 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                               |
-|---------------|-------|-----------------------------------------------------------|
-| R15           |     1 | 51.1k I Q 1% resistor (0603)                              |
-| R18           |     1 | 33 I Q 5% resistor (0603)                                 |
-| U1            |     1 | TFT-LCD power supply (20 TSSOP-EP ) Maxim MAX16928AGUP/V+ |
-| -             |     2 | Shunts                                                    |
-| -             |     1 | PCB: MAX16928 EVALUATION KIT                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R15 | 1 | 51.1k I Q 1% resistor (0603) |
+| R18 | 1 | 33 I Q 5% resistor (0603) |
+| U1 | 1 | TFT-LCD power supply (20 TSSOP-EP ) Maxim MAX16928AGUP/V+ |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX16928 EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                                               | PHONE        | WEBSITE                     |
-|--------------------------------------------------------|--------------|-----------------------------|
-| Fairchild Semiconductor                                | 888-522-5372 | www.fairchildsemi.com       |
-| Murata Electronics North America, Inc.                 | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                                              | 847-803-6100 | www.component.tdk.com       |
-| Toshiba America Electronic Components, Inc.            | 949-623-2900 | www.toshiba.com/taec        |
-| Würth Electronik GmbH & Co. KG                         | 201-785-8800 | www.we-online.com           |
-| Zetex Semiconductors (Division of Diodes Incorporated) | 805-446-4800 | www.diodes.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec |
+| Würth Electronik GmbH & Co. KG | 201-785-8800 | www.we-online.com |
+| Zetex Semiconductors (Division of Diodes Incorporated) | 805-446-4800 | www.diodes.com |
 
 Note: Indicate that you are using the MAX16928 when contacting these component suppliers.
 
@@ -134,19 +134,19 @@ The device's ENP pin enables the boost circuitry and the 3.3V regulator controll
 
 ## Table 1. Jumper Functions (JU1)
 
-| SHUNT POSITION   | ENP PIN          | VSH AND 3.3V OUTPUTS   |
-|------------------|------------------|------------------------|
-| 1-2*             | Connected to INA | Enabled                |
-| 2-3              | Connected to GND | Disabled               |
+| SHUNT POSITION | ENP PIN | VSH AND 3.3V OUTPUTS |
+| - | - | - |
+| 1-2* | Connected to INA | Enabled |
+| 2-3 | Connected to GND | Disabled |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 Table 2. Jumper Functions (JU2)
 
-| SHUNT POSITION   | SEQ PIN          | SUPPLY SEQUENCING ORDER   |
-|------------------|------------------|---------------------------|
-| 1-2              | Connected to INA | VSH, VGL, VGH             |
-| 2-3*             | Connected to GND | VSH, VGH, VGL             |
+| SHUNT POSITION | SEQ PIN | SUPPLY SEQUENCING ORDER |
+| - | - | - |
+| 1-2 | Connected to INA | VSH, VGL, VGH |
+| 2-3* | Connected to GND | VSH, VGH, VGL |
 
 ## Supply Sequencing (JU2)
 
@@ -232,8 +232,8 @@ Figure 4. MAX16928 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16928EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -244,8 +244,8 @@ Figure 4. MAX16928 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/11           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

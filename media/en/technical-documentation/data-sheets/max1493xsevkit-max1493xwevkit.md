@@ -120,32 +120,32 @@ MAX14934, MAX14935, MAX14936
 
 ## MAX1493X Bill of Materials
 
-| PART                      |   QTY | MFG PART #        | MOUSER PART NUMBERS   | VALUE           | COMMENTS   |
-|---------------------------|-------|-------------------|-----------------------|-----------------|------------|
-| A1-A4, B1-B4              |     8 | 142-0701-851      | 530-142-0701-801      | 142-0701-851    |            |
-| C1, C2                    |     2 | EMK107BJ104KAH    | 963-EMK107BJ104KAHT   | 0.1UF           |            |
-| C3, C4                    |     2 | LMK212F106ZG-T    | 963-LMK212F106ZG-T    | 10UF            |            |
-| D1-D4                     |     4 | MBR130T1G         | 863-MBR130T3G         | MBR130T1G       |            |
-| ENA, ENB                  |     2 | 961103-6404-AR    | 517-9611036404AR      | PEC03SAAN       |            |
-| HDR3, HDR4                |     2 | 961102-6404-AR    | 517-9611026404AR      | PEC02SAAN       |            |
-| HEADER1, HEADER2          |     2 | 961107-6404-AR    | 517-9611076404AR      | PEC07SAAN       |            |
-| GNDA, GNDB                |     4 | 5001              | 534-5001              | N/A             |            |
-| VDDA, VDDB                |     4 | 5000              | 534-5000              | N/A             |            |
-| PA,PB                     |     2 | 10103593-0001LF   | 649-10103593-0001LF   | 10103593-0001LF |            |
-| R7-R10                    |     4 | RCV0805499KFKEA   | 71-RCV0805499KFKEA    | 499K            |            |
-| TPA1-TPA4, TPB1-TPB4      |     8 | 5004              | 534-5004              | N/A             |            |
-| TP_ENA, TP_ENB            |     2 | 5002              | 534-5002              | N/A             |            |
-|                           |     1 | EPCB1493XW        |                       | PCB             |            |
-| U1                        |     1 | MAX1493X          |                       |                 |            |
-| SU1-SU4                   |     4 | 969102-0000-DA    | 517-9691020000DA      | STC02SYAN, JMP  |            |
-| C5-C8, C18, C19, C23, C24 |     8 | GRM2195C1H103JA01 | 81-GRM215C1H103JA01D  |                 | PACKOUT    |
-| R1-R6, R11, R12           |     8 | ERJ-P06J472V      | 667-ERJ-P06J472V      |                 | PACKOUT    |
+| PART | QTY | MFG PART # | MOUSER PART NUMBERS | VALUE | COMMENTS |
+| - | - | - | - | - | - |
+| A1-A4, B1-B4 | 8 | 142-0701-851 | 530-142-0701-801 | 142-0701-851 |  |
+| C1, C2 | 2 | EMK107BJ104KAH | 963-EMK107BJ104KAHT | 0.1UF |  |
+| C3, C4 | 2 | LMK212F106ZG-T | 963-LMK212F106ZG-T | 10UF |  |
+| D1-D4 | 4 | MBR130T1G | 863-MBR130T3G | MBR130T1G |  |
+| ENA, ENB | 2 | 961103-6404-AR | 517-9611036404AR | PEC03SAAN |  |
+| HDR3, HDR4 | 2 | 961102-6404-AR | 517-9611026404AR | PEC02SAAN |  |
+| HEADER1, HEADER2 | 2 | 961107-6404-AR | 517-9611076404AR | PEC07SAAN |  |
+| GNDA, GNDB | 4 | 5001 | 534-5001 | N/A |  |
+| VDDA, VDDB | 4 | 5000 | 534-5000 | N/A |  |
+| PA,PB | 2 | 10103593-0001LF | 649-10103593-0001LF | 10103593-0001LF |  |
+| R7-R10 | 4 | RCV0805499KFKEA | 71-RCV0805499KFKEA | 499K |  |
+| TPA1-TPA4, TPB1-TPB4 | 8 | 5004 | 534-5004 | N/A |  |
+| TP_ENA, TP_ENB | 2 | 5002 | 534-5002 | N/A |  |
+|  | 1 | EPCB1493XW |  | PCB |  |
+| U1 | 1 | MAX1493X |  |  |  |
+| SU1-SU4 | 4 | 969102-0000-DA | 517-9691020000DA | STC02SYAN, JMP |  |
+| C5-C8, C18, C19, C23, C24 | 8 | GRM2195C1H103JA01 | 81-GRM215C1H103JA01D |  | PACKOUT |
+| R1-R6, R11, R12 | 8 | ERJ-P06J472V | 667-ERJ-P06J472V |  | PACKOUT |
 
 ## Ordering Information
 
-| PART            | TYPE                                  |
-|-----------------|---------------------------------------|
-| MAX1493XWEVKIT# | EVKIT (for wide-body SOIC packages)   |
+| PART | TYPE |
+| - | - |
+| MAX1493XWEVKIT# | EVKIT (for wide-body SOIC packages) |
 | MAX1493XSEVKIT# | EVKIT (for narrow-body SOIC packages) |
 
 #Denotes RoHS compliant.
@@ -162,11 +162,11 @@ MAX14934, MAX14935, MAX14936
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                         | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------|-----------------|
-|                 0 | 6/15            | Initial release                                     | -               |
-|                 1 | 8/15            | Expanded part numbers that this document applies to | 1, 2, 4         |
-|                 2 | 8/16            | Added MAX14130 and MAX14131 part numbers            | 1-6             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/15 | Initial release | - |
+| 1 | 8/15 | Expanded part numbers that this document applies to | 1, 2, 4 |
+| 2 | 8/16 | Added MAX14130 and MAX14131 part numbers | 1-6 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

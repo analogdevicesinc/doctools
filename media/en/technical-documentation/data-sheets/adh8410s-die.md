@@ -25,9 +25,9 @@ ADH8410-000C
 
 ADH8410S
 
-| Die Size            | Die Thickness   | BondPadandBackside Metallization   |
-|---------------------|-----------------|------------------------------------|
-| 24 mils x 37.2 mils | 4mils           | Au                                 |
+| Die Size | Die Thickness | BondPadandBackside Metallization |
+| - | - | - |
+| 24 mils x 37.2 mils | 4mils | Au |
 
 <!-- image -->
 
@@ -71,36 +71,36 @@ In accordance with class-K version of MIL-PRF-38534, Appendix C, Table C-II, exc
 - (b)  Mechanical Shock or Constant Acceleration not performed.
 - (c)  Interim and post burn-in electrical tests will include static tests screened at +25C only.
 
-| TableI-DieElectrical Characteristics   | TableI-DieElectrical Characteristics   | TableI-DieElectrical Characteristics      | TableI-DieElectrical Characteristics   | TableI-DieElectrical Characteristics   | TableI-DieElectrical Characteristics   |
-|----------------------------------------|----------------------------------------|-------------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|
-|                                        |                                        |                                           | Limits                                 | Limits                                 |                                        |
-| Parameter                              | Symbol                                 | Conditions1/2/ Unless otherwise specified | Min                                    | Max                                    | un                                     |
-| QuiescentSupply Current                |                                        | No RF in                                  |                                        | 70                                     | mA                                     |
-| Gain                                   | S21                                    | 0.3GHz&3GHz                               | 17.5                                   |                                        | dB                                     |
-| Gain                                   | S21                                    | 5GHz&8GHz                                 | 15.5                                   |                                        | dB                                     |
-| Gain                                   | S21                                    | 10GHz                                     | 13                                     |                                        | dB                                     |
-| Noise Figure                           | NF                                     | 0.3GHz                                    |                                        | 2.5                                    | dB dB                                  |
-| Noise Figure                           | NF                                     | 3GHz                                      |                                        | 1.6                                    | dB dB                                  |
-| Noise Figure                           | NF                                     | 5GHz&8GHz                                 |                                        | 1.9                                    | dB dB                                  |
-| Noise Figure                           | NF                                     | 10GHz                                     |                                        | 2.2                                    | dB dB                                  |
+| TableI-DieElectrical Characteristics | TableI-DieElectrical Characteristics | TableI-DieElectrical Characteristics | TableI-DieElectrical Characteristics | TableI-DieElectrical Characteristics | TableI-DieElectrical Characteristics |
+| - | - | - | - | - | - |
+|  |  |  | Limits | Limits |  |
+| Parameter | Symbol | Conditions1/2/ Unless otherwise specified | Min | Max | un |
+| QuiescentSupply Current |  | No RF in |  | 70 | mA |
+| Gain | S21 | 0.3GHz&3GHz | 17.5 |  | dB |
+| Gain | S21 | 5GHz&8GHz | 15.5 |  | dB |
+| Gain | S21 | 10GHz | 13 |  | dB |
+| Noise Figure | NF | 0.3GHz |  | 2.5 | dB dB |
+| Noise Figure | NF | 3GHz |  | 1.6 | dB dB |
+| Noise Figure | NF | 5GHz&8GHz |  | 1.9 | dB dB |
+| Noise Figure | NF | 10GHz |  | 2.2 | dB dB |
 
 ## ADH8410S
 
-| Table Il - Electrical Characteristics for Qualification Samples   | Table Il - Electrical Characteristics for Qualification Samples   | Table Il - Electrical Characteristics for Qualification Samples   | Table Il - Electrical Characteristics for Qualification Samples   | Table Il - Electrical Characteristics for Qualification Samples   | Table Il - Electrical Characteristics for Qualification Samples   | Table Il - Electrical Characteristics for Qualification Samples   | Table Il - Electrical Characteristics for Qualification Samples   |
-|-------------------------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------|
-|                                                                   |                                                                   |                                                                   |                                                                   | Limits                                                            | Limits                                                            |                                                                   |                                                                   |
-| Parameter                                                         | Symbol                                                            | Conditions1/2/ Unless otherwise specified                         | Sub-Group                                                         | Min                                                               | Max                                                               | Unit                                                              |                                                                   |
-| Quiescent Supply Current                                          | IDo                                                               | No RF in                                                          | 1,2,3                                                             |                                                                   | 70                                                                | mA                                                                |                                                                   |
-|                                                                   | S21                                                               | 0.3GHz& 3GHz                                                      |                                                                   | 17.5 17.5                                                         |                                                                   | dB                                                                |                                                                   |
-| Gain                                                              | S21                                                               | 5GHz&8GHz                                                         | 4, 5,6                                                            | 15.5 15.5                                                         |                                                                   | dB                                                                |                                                                   |
-| Gain                                                              | S21                                                               | 10GHz                                                             |                                                                   | 13 13                                                             |                                                                   | dB                                                                |                                                                   |
-| Noise Figure Noise Figure                                         | NF                                                                | 0.3GHz                                                            |                                                                   |                                                                   | 2.5                                                               | dB                                                                |                                                                   |
-| Noise Figure Noise Figure                                         | NF                                                                | 3GHz                                                              | 4, 5,6 4,5,6                                                      |                                                                   | 1.6                                                               | dB                                                                |                                                                   |
-| Noise Figure Noise Figure                                         | NF                                                                | 5GHz                                                              |                                                                   |                                                                   | 1.9                                                               | dB                                                                |                                                                   |
-| Noise Figure Noise Figure                                         | NF                                                                | 8GHz                                                              | 4,6 4,6                                                           |                                                                   | 1.9                                                               | dB                                                                |                                                                   |
-| Noise Figure Noise Figure                                         | NF                                                                | 8GHz                                                              | 5 5                                                               |                                                                   | 2.4                                                               | dB                                                                |                                                                   |
-| Noise Figure Noise Figure                                         | NF                                                                | 10GHz                                                             | 4,6 4,6                                                           |                                                                   | 2.2                                                               | dB                                                                |                                                                   |
-| Noise Figure Noise Figure                                         | NF                                                                | 10GHz                                                             | 5 5                                                               |                                                                   | 2.7                                                               | dB                                                                |                                                                   |
+| Table Il - Electrical Characteristics for Qualification Samples | Table Il - Electrical Characteristics for Qualification Samples | Table Il - Electrical Characteristics for Qualification Samples | Table Il - Electrical Characteristics for Qualification Samples | Table Il - Electrical Characteristics for Qualification Samples | Table Il - Electrical Characteristics for Qualification Samples | Table Il - Electrical Characteristics for Qualification Samples | Table Il - Electrical Characteristics for Qualification Samples |
+| - | - | - | - | - | - | - | - |
+|  |  |  |  | Limits | Limits |  |  |
+| Parameter | Symbol | Conditions1/2/ Unless otherwise specified | Sub-Group | Min | Max | Unit |  |
+| Quiescent Supply Current | IDo | No RF in | 1,2,3 |  | 70 | mA |  |
+|  | S21 | 0.3GHz& 3GHz |  | 17.5 17.5 |  | dB |  |
+| Gain | S21 | 5GHz&8GHz | 4, 5,6 | 15.5 15.5 |  | dB |  |
+| Gain | S21 | 10GHz |  | 13 13 |  | dB |  |
+| Noise Figure Noise Figure | NF | 0.3GHz |  |  | 2.5 | dB |  |
+| Noise Figure Noise Figure | NF | 3GHz | 4, 5,6 4,5,6 |  | 1.6 | dB |  |
+| Noise Figure Noise Figure | NF | 5GHz |  |  | 1.9 | dB |  |
+| Noise Figure Noise Figure | NF | 8GHz | 4,6 4,6 |  | 1.9 | dB |  |
+| Noise Figure Noise Figure | NF | 8GHz | 5 5 |  | 2.4 | dB |  |
+| Noise Figure Noise Figure | NF | 10GHz | 4,6 4,6 |  | 2.2 | dB |  |
+| Noise Figure Noise Figure | NF | 10GHz | 5 5 |  | 2.7 | dB |  |
 
 Table II Notes:
 
@@ -108,11 +108,11 @@ Table II Notes:
 
 - 2/ Adjust VGG1 to achieve IDQ = 65 mA typical at TA = -40ºC, +25ºC and +85ºC. Each qualification device shall use the individual VGG1 voltage established at pre burn-in throughout all +25ºC qualification testing.
 
-| Table Ill - Burn-in and operating life test delta parameters 1/ 2/ 3/ 4/   | Table Ill - Burn-in and operating life test delta parameters 1/ 2/ 3/ 4/   | Table Ill - Burn-in and operating life test delta parameters 1/ 2/ 3/ 4/   | Table Ill - Burn-in and operating life test delta parameters 1/ 2/ 3/ 4/   |
-|----------------------------------------------------------------------------|----------------------------------------------------------------------------|----------------------------------------------------------------------------|----------------------------------------------------------------------------|
-| Parameter                                                                  | Symbol                                                                     | Delta                                                                      | Units                                                                      |
-| QuiescentSupplyCurrent                                                     | IDQ                                                                        | ±10                                                                        | %                                                                          |
-| Gain                                                                       | S21                                                                        | ± 1.0                                                                      | dB                                                                         |
+| Table Ill - Burn-in and operating life test delta parameters 1/ 2/ 3/ 4/ | Table Ill - Burn-in and operating life test delta parameters 1/ 2/ 3/ 4/ | Table Ill - Burn-in and operating life test delta parameters 1/ 2/ 3/ 4/ | Table Ill - Burn-in and operating life test delta parameters 1/ 2/ 3/ 4/ |
+| - | - | - | - |
+| Parameter | Symbol | Delta | Units |
+| QuiescentSupplyCurrent | IDQ | ±10 | % |
+| Gain | S21 | ± 1.0 | dB |
 
 Table III Notes:
 
@@ -127,12 +127,12 @@ Table III Notes:
 
 <!-- image -->
 
-|   PAD | DESCRIPTION   | PAD SIZE                  |
-|-------|---------------|---------------------------|
-|     1 | RFIN/VGG1     | .0032[.081] X .0060[.152] |
-|     2 | GND           | .0031[.079] X .0037[.094] |
-|     3 | GND           | .0031[.079] × .0037[.094] |
-|     4 | RFOUT/VDD     | .0032[.081] X .0060[.152] |
+| PAD | DESCRIPTION | PAD SIZE |
+| - | - | - |
+| 1 | RFIN/VGG1 | .0032[.081] X .0060[.152] |
+| 2 | GND | .0031[.079] X .0037[.094] |
+| 3 | GND | .0031[.079] × .0037[.094] |
+| 4 | RFOUT/VDD | .0032[.081] X .0060[.152] |
 
 ## NOTES:
 
@@ -178,14 +178,14 @@ Note:
 
 Figure 6. Die with Moly Tab
 
-| 1/   |
-|------|
+| 1/ |
+| - |
 
 1/ For alternate packaging information, contact Analog Devices Inc.
 
-| Rev   | Description of Change                          | Date              |
-|-------|------------------------------------------------|-------------------|
-| A     | Productionrelease.                             | 24-September-2019 |
-| B     | Add exceptionnotetoSection5and remove Section7 | 25-October-2019   |
+| Rev | Description of Change | Date |
+| - | - | - |
+| A | Productionrelease. | 24-September-2019 |
+| B | Add exceptionnotetoSection5and remove Section7 | 25-October-2019 |
 
 <!-- image -->

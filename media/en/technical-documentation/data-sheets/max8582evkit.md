@@ -5,14 +5,14 @@ The MAX8582 evaluation kit (EV kit) evaluates the MAX8582 1.5MHz pulse-width mod
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| C1, C2        |     2 | 2.2µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J225K |
-| JU1, JU2      |     2 | 3-pin headers                                                        |
-| L1            |     1 | 3.3µH inductor (2.5mm x 2mm) FDK MIPF2520D3R3                        |
-| U1            |     1 | MAX8582ETB+                                                          |
-| -             |     2 | Shunts (2 position)                                                  |
-| -             |     1 | PCB: MAX8582 Evaluation Kit+                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 2.2µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J225K |
+| JU1, JU2 | 2 | 3-pin headers |
+| L1 | 1 | 3.3µH inductor (2.5mm x 2mm) FDK MIPF2520D3R3 |
+| U1 | 1 | MAX8582ETB+ |
+| - | 2 | Shunts (2 position) |
+| - | 1 | PCB: MAX8582 Evaluation Kit+ |
 
 ## Quick Start
 
@@ -48,15 +48,15 @@ Features
 
 ## Ordering Information
 
-| PART          | TEMP RANGE   | IC PACKAGE          |
-|---------------|--------------|---------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8582EVKIT+ | 0°C to +70°C | 10 TDFN (3mm x 3mm) |
 
 ## Component Suppliers
 
-| SUPPLIER             | PHONE        | WEBSITE        |
-|----------------------|--------------|----------------|
-| FDK                  | 408-432-8331 | www.fdk.com    |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| FDK | 408-432-8331 | www.fdk.com |
 | Murata Mfg. Co. Ltd. | 814-237-1431 | www.murata.com |
 
 Note: Indicate that you are using the MAX8582 when contacting these component suppliers.

@@ -13,8 +13,8 @@ An AC-to-DC wall-plug power adapter is included to provide power for the board. 
 
 ## Ordering Information
 
-| PART               | TYPE   |
-|--------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX3845/4814EEVKIT | EV Kit |
 
 ## Features
@@ -41,56 +41,56 @@ TMDS is a registered trademark of Silicon Image, Inc.
 
 ## MAX3845/MAX4814E Evaluation Kit
 
-| DESIGNATION                            |   QTY | DESCRIPTION                            |
-|----------------------------------------|-------|----------------------------------------|
-| C1-C8, C13                             |     9 | 0.01μF ±10% ceramic capacitors (0402)  |
-| C9                                     |     1 | 0.47μF ±10% ceramic capacitor (0402)   |
-| C10                                    |     1 | 1000pF ±10% ceramic capacitor (0402)   |
-| C11, C24                               |     2 | 22μF ±10% ceramic capacitors (1206)    |
-| C12                                    |     1 | 10μF ±10% ceramic capacitor (1206)     |
-| C14-C23, C25-C35                       |    21 | 0.1μF ±10% ceramic capacitors (0402)   |
-| D3-D6                                  |     4 | LEDs, dual color                       |
-| D7-D10                                 |     4 | Switching diodes                       |
-| D11                                    |     1 | LED red                                |
-| J1, J3                                 |     2 | HDMI connectors                        |
-| J2, J4, J5, J6                         |     4 | DVI connectors                         |
-| J9                                     |     1 | Power jack, 2.1mm                      |
-| JU1, JU2                               |     2 | 1 x 2 pin headers (0.1in centers)      |
-| JU3                                    |     1 | 1 x 3 pin header (0.1in center)        |
-| L1                                     |     1 | 3.3μH inductor Coilcraft MSS5131-332MX |
-| L2                                     |     1 | Ferrite bead Murata BLM18EG601         |
-| Q1                                     |     1 | PNP transistor Zetex FMMT591A          |
-| R1-R16, R34                            |    17 | 200 ±5% resistors (0402)               |
-| R17-R20                                |     4 | 47.5k ±1% resistors (0402)             |
-| R21-R24, R47                           |     5 | 100 ±5% resistors (0402)               |
-| R29, R30, R32, R33, R35, R36, R44, R45 |     8 | 121 ±1% resistors (0402)               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C8, C13 | 9 | 0.01μF ±10% ceramic capacitors (0402) |
+| C9 | 1 | 0.47μF ±10% ceramic capacitor (0402) |
+| C10 | 1 | 1000pF ±10% ceramic capacitor (0402) |
+| C11, C24 | 2 | 22μF ±10% ceramic capacitors (1206) |
+| C12 | 1 | 10μF ±10% ceramic capacitor (1206) |
+| C14-C23, C25-C35 | 21 | 0.1μF ±10% ceramic capacitors (0402) |
+| D3-D6 | 4 | LEDs, dual color |
+| D7-D10 | 4 | Switching diodes |
+| D11 | 1 | LED red |
+| J1, J3 | 2 | HDMI connectors |
+| J2, J4, J5, J6 | 4 | DVI connectors |
+| J9 | 1 | Power jack, 2.1mm |
+| JU1, JU2 | 2 | 1 x 2 pin headers (0.1in centers) |
+| JU3 | 1 | 1 x 3 pin header (0.1in center) |
+| L1 | 1 | 3.3μH inductor Coilcraft MSS5131-332MX |
+| L2 | 1 | Ferrite bead Murata BLM18EG601 |
+| Q1 | 1 | PNP transistor Zetex FMMT591A |
+| R1-R16, R34 | 17 | 200 ±5% resistors (0402) |
+| R17-R20 | 4 | 47.5k ±1% resistors (0402) |
+| R21-R24, R47 | 5 | 100 ±5% resistors (0402) |
+| R29, R30, R32, R33, R35, R36, R44, R45 | 8 | 121 ±1% resistors (0402) |
 
 ## Component List
 
-| DESIGNATION                            |   QTY | DESCRIPTION                             |
-|----------------------------------------|-------|-----------------------------------------|
-| R31, R37, R38, R46, R51, R54-R59, R62  |    12 | 4.7k ±5% resistors (0402)               |
-| R39, R40, R43, R48, R63, R64           |     6 | 10k ±5% resistors (0402)                |
-| R49                                    |     1 | 2.21k ±1% resistor (0402)               |
-| R50                                    |     1 | 1k potentiometer                        |
-| R60                                    |     1 | 0 resistor (0402)                       |
-| R61                                    |     1 | OPEN                                    |
-| S1-S8                                  |     8 | SP3T switches                           |
-| S9, S10                                |     2 | BCD dial switches                       |
-| SW1-SW4, SW13, SW14, SW19, SW20        |     8 | SPDT switches                           |
-| TP1-TP10                               |    10 | Test points                             |
-| U1                                     |     1 | MAX3845UCQ+                             |
-| U2, U3, U5-U9, U11, U19, U22, U28, U29 |    12 | MAX3208EAUB+                            |
-| U4                                     |     1 | 74ACT32P                                |
-| U10                                    |     1 | MAX1556ETB+                             |
-| U12                                    |     1 | MAX3815CCM+                             |
-| U15-U18                                |     4 | Dual BJT transistors Zetex ZXTD6717E6   |
-| U20                                    |     1 | MAX4814EECB+                            |
-| U24                                    |     1 | MAX6346XR46+T                           |
-| None                                   |     4 | Bumpers                                 |
-| None                                   |     3 | Shunts                                  |
-| None                                   |     1 | Wall-plug transformer, 120V AC to 5V DC |
-| None                                   |     1 | PCB: MAX3845 Board, Rev D               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R31, R37, R38, R46, R51, R54-R59, R62 | 12 | 4.7k ±5% resistors (0402) |
+| R39, R40, R43, R48, R63, R64 | 6 | 10k ±5% resistors (0402) |
+| R49 | 1 | 2.21k ±1% resistor (0402) |
+| R50 | 1 | 1k potentiometer |
+| R60 | 1 | 0 resistor (0402) |
+| R61 | 1 | OPEN |
+| S1-S8 | 8 | SP3T switches |
+| S9, S10 | 2 | BCD dial switches |
+| SW1-SW4, SW13, SW14, SW19, SW20 | 8 | SPDT switches |
+| TP1-TP10 | 10 | Test points |
+| U1 | 1 | MAX3845UCQ+ |
+| U2, U3, U5-U9, U11, U19, U22, U28, U29 | 12 | MAX3208EAUB+ |
+| U4 | 1 | 74ACT32P |
+| U10 | 1 | MAX1556ETB+ |
+| U12 | 1 | MAX3815CCM+ |
+| U15-U18 | 4 | Dual BJT transistors Zetex ZXTD6717E6 |
+| U20 | 1 | MAX4814EECB+ |
+| U24 | 1 | MAX6346XR46+T |
+| None | 4 | Bumpers |
+| None | 3 | Shunts |
+| None | 1 | Wall-plug transformer, 120V AC to 5V DC |
+| None | 1 | PCB: MAX3845 Board, Rev D |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -132,21 +132,21 @@ Twelve MAX3208E devices are included in this EV kit  to  protect  all  TMDS  I/O
 
 ## Table 1. Adjustment and Control Descriptions (see Quick Start first)
 
-| COMPONENT      | NAME               | FUNCTION                                                                                                                                                                                                                                                                                                                                                  |
-|----------------|--------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU3            | MODE               | Short the bottom two pins of JU3 to control the MAX4814E using the rotary switches S9 and S10. Short the top two pins to control the MAX4814E through I 2 C using TP8 (SDA) and TP9 (SCL).                                                                                                                                                                |
-| R50            | EQ ADJ             | When manual control of the equalizer has been selected using SW19, the level of equalization on the MAX3815 is controlled by R50.                                                                                                                                                                                                                         |
-| S1, S3, S6, S8 | PREEMPHASIS        | These switches are used to set the level of preemphasis on the MAX3845's output drivers (0dB, 3dB, or 6dB).                                                                                                                                                                                                                                               |
-| S2, S4, S5, S7 | INPUT SELECT       | These switches are used to select which input signal appears for each output. The middle position powers down the output.                                                                                                                                                                                                                                 |
-| S9, S10        | DDC SWITCHING      | These rotary switches are used to connect the DDC signals (SDA, SCL, HOTPLUG, and +5V) from one input to one output.                                                                                                                                                                                                                                      |
-| SW1-SW4        | HOTPLUG DETECTION  | These switches allow the HOTPLUG signals from the DVI sinks to power up and power down the MAX3845 outputs. To force operation of an output regardless of the HOTPLUG signal, slide the switch down.                                                                                                                                                      |
-| SW13           | OUTPUT LEVEL       | This switch sets all the MAX3845's outputs to increased current drive (HIGH) or normal current drive (LOW). The increased current drive setting allows for 200 back termination resistors to be used (installed as default on the board).                                                                                                                 |
-| SW14           | POWER DOWN         | This switch powers down input 1 when slid down. Note that any output selected to that input would be powered down as well. The PWRDWN_2 pin is controlled by the loss-of- clock circuit on the MAX3815. If the MAX3815 detects a signal at its RXC_IN input, it powers up input 2 of the MAX3845. If no clock signal is detected, it powers down input 2. |
-| SW19           | EQ MODE            | Slide the switch up to manually control the level of equalization of the MAX3815. Slide it down to have the MAX3815 automatically control the level of equalization.                                                                                                                                                                                      |
-| SW20           | MAX3815 POWER DOWN | This switch powers down the MAX3815 when slid down.                                                                                                                                                                                                                                                                                                       |
-| TP2            | TEMP SENSE         | When the MAX3845 is powered up, the die junction temperature can be estimated by measuring the voltage on TP2 relative to GND. For more information, refer to the MAX3845 data sheet.                                                                                                                                                                     |
-| TP8            | SDA                | Connect an I 2 C source to TP8 (SDA) and TP9 (SCL) to control the MAX4814E.                                                                                                                                                                                                                                                                               |
-| TP9            | SCL                | Connect an I 2 C source to TP8 (SDA) and TP9 (SCL) to control the MAX4814E.                                                                                                                                                                                                                                                                               |
+| COMPONENT | NAME | FUNCTION |
+| - | - | - |
+| JU3 | MODE | Short the bottom two pins of JU3 to control the MAX4814E using the rotary switches S9 and S10. Short the top two pins to control the MAX4814E through I 2 C using TP8 (SDA) and TP9 (SCL). |
+| R50 | EQ ADJ | When manual control of the equalizer has been selected using SW19, the level of equalization on the MAX3815 is controlled by R50. |
+| S1, S3, S6, S8 | PREEMPHASIS | These switches are used to set the level of preemphasis on the MAX3845's output drivers (0dB, 3dB, or 6dB). |
+| S2, S4, S5, S7 | INPUT SELECT | These switches are used to select which input signal appears for each output. The middle position powers down the output. |
+| S9, S10 | DDC SWITCHING | These rotary switches are used to connect the DDC signals (SDA, SCL, HOTPLUG, and +5V) from one input to one output. |
+| SW1-SW4 | HOTPLUG DETECTION | These switches allow the HOTPLUG signals from the DVI sinks to power up and power down the MAX3845 outputs. To force operation of an output regardless of the HOTPLUG signal, slide the switch down. |
+| SW13 | OUTPUT LEVEL | This switch sets all the MAX3845's outputs to increased current drive (HIGH) or normal current drive (LOW). The increased current drive setting allows for 200 back termination resistors to be used (installed as default on the board). |
+| SW14 | POWER DOWN | This switch powers down input 1 when slid down. Note that any output selected to that input would be powered down as well. The PWRDWN_2 pin is controlled by the loss-of- clock circuit on the MAX3815. If the MAX3815 detects a signal at its RXC_IN input, it powers up input 2 of the MAX3845. If no clock signal is detected, it powers down input 2. |
+| SW19 | EQ MODE | Slide the switch up to manually control the level of equalization of the MAX3815. Slide it down to have the MAX3815 automatically control the level of equalization. |
+| SW20 | MAX3815 POWER DOWN | This switch powers down the MAX3815 when slid down. |
+| TP2 | TEMP SENSE | When the MAX3845 is powered up, the die junction temperature can be estimated by measuring the voltage on TP2 relative to GND. For more information, refer to the MAX3845 data sheet. |
+| TP8 | SDA | Connect an I 2 C source to TP8 (SDA) and TP9 (SCL) to control the MAX4814E. |
+| TP9 | SCL | Connect an I 2 C source to TP8 (SDA) and TP9 (SCL) to control the MAX4814E. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

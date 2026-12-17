@@ -7,18 +7,18 @@ The MAX5048C evaluation kit (EV kit) allows evaluation of  the  MAX5048C high-sp
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                       |
-|---------------|-------|-----------------------------------------------------------------------------------|
-| C1            |     1 | 10µF ±20%, 25V electrolytic capacitor (4.30mm x 4.30mm SMD) Panasonic EEEFK1E100R |
-| C2            |     1 | 1µF ±10%, 25V X7R ceramic capacitor (0805) Murata GRM21BR71E105K                  |
-| C3            |     1 | 4700pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H472K               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±20%, 25V electrolytic capacitor (4.30mm x 4.30mm SMD) Panasonic EEEFK1E100R |
+| C2 | 1 | 1µF ±10%, 25V X7R ceramic capacitor (0805) Murata GRM21BR71E105K |
+| C3 | 1 | 4700pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H472K |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
 
 Note:
 
@@ -35,11 +35,11 @@ Indicate that you are using the MAX5048C when contacting these component supplie
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                           |
-|---------------|-------|-------------------------------------------------------|
-| R1, R2        |     2 | 0Ω resistors (0603)                                   |
-| U1            |     1 | High-speed MOSFET driver (6 SOT23) Maxim MAX5048CAUT+ |
-| -             |     1 | PCB: MAX5048C EVALUATION KIT                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R2 | 2 | 0Ω resistors (0603) |
+| U1 | 1 | High-speed MOSFET driver (6 SOT23) Maxim MAX5048CAUT+ |
+| - | 1 | PCB: MAX5048C EVALUATION KIT |
 
 Evaluates: MAX5048C
 
@@ -79,12 +79,12 @@ The EV kit operates from 4V to +14V power supply.
 
 Figure 1. MAX5048C EV Kit Schematic
 
-| IN+   | IN-   | P_OUT   | N_OUT   |
-|-------|-------|---------|---------|
-| L     | L     | Off     | On      |
-| L     | H     | Off     | On      |
-| H     | L     | On      | Off     |
-| H     | H     | Off     | On      |
+| IN+ | IN- | P_OUT | N_OUT |
+| - | - | - | - |
+| L | L | Off | On |
+| L | H | Off | On |
+| H | L | On | Off |
+| H | H | Off | On |
 
 <!-- image -->
 
@@ -106,8 +106,8 @@ Figure 4. MAX5048C EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5048CEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -118,9 +118,9 @@ Evaluates: MAX5048C
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

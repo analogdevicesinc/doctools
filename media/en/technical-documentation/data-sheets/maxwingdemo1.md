@@ -50,23 +50,23 @@ The MAX44009 is a light sensor that can measure luminosity from 0.045 lux to 188
 
 ## MAXWINGDEMO1# EV Kit Bill of Materials
 
-| COMPONENT   | MANUFACTURER   | PART NUMBER         | DESCRIPTION                  |
-|-------------|----------------|---------------------|------------------------------|
-| C1, C3, C4  | TDK            | C1608X7R1E104K080AA | 4.7µF capacitor              |
-| C7          | TDK            | C1608X5R1E106M080AC | 10µF capacitor               |
-| C5, C6      | KEMET          | C0603C102K5RAC      | 1000pF capacitor             |
-| J1          | SULLINS        | PPTC121LFBN-RC      | 12-pin inline connector      |
-| J2          | SULLINS        | PPPC161LFBN-RC      | 16-pin inline connector      |
-| R1, R2      | BOURNS         | CR0603-FX-1001ELF   | 1kΩ resistor                 |
-| R3-R6       | VISHAY         | CRCW06030000Z0      | 0 resistor                   |
-| R7          | VISHAY         | PNM0603E5001BS      | 5kΩ resistor                 |
-| R8, R8      | PANASONIC      | ERJ-3GEYJ104        | 100kΩ resistor               |
-| SP1         | DB UNLIMITED   | SM200808-2          | Speaker                      |
-| U2          | MAXIM          | MAX44009EDT+        | Lux sensor                   |
-| U3          | MAXIM          | MAX5216BGUA+        | DAC                          |
-| U4          | MAXIM          | MAX31723MUA+        | Thermometer                  |
-| U5          | MAXIM          | MAX98300ETA+        | 2.6W Class-D audio amplifier |
-| U6          | MAXIM          | MAX6102EUR+         | Voltage reference            |
+| COMPONENT | MANUFACTURER | PART NUMBER | DESCRIPTION |
+| - | - | - | - |
+| C1, C3, C4 | TDK | C1608X7R1E104K080AA | 4.7µF capacitor |
+| C7 | TDK | C1608X5R1E106M080AC | 10µF capacitor |
+| C5, C6 | KEMET | C0603C102K5RAC | 1000pF capacitor |
+| J1 | SULLINS | PPTC121LFBN-RC | 12-pin inline connector |
+| J2 | SULLINS | PPPC161LFBN-RC | 16-pin inline connector |
+| R1, R2 | BOURNS | CR0603-FX-1001ELF | 1kΩ resistor |
+| R3-R6 | VISHAY | CRCW06030000Z0 | 0 resistor |
+| R7 | VISHAY | PNM0603E5001BS | 5kΩ resistor |
+| R8, R8 | PANASONIC | ERJ-3GEYJ104 | 100kΩ resistor |
+| SP1 | DB UNLIMITED | SM200808-2 | Speaker |
+| U2 | MAXIM | MAX44009EDT+ | Lux sensor |
+| U3 | MAXIM | MAX5216BGUA+ | DAC |
+| U4 | MAXIM | MAX31723MUA+ | Thermometer |
+| U5 | MAXIM | MAX98300ETA+ | 2.6W Class-D audio amplifier |
+| U6 | MAXIM | MAX6102EUR+ | Voltage reference |
 
 │
 
@@ -74,8 +74,8 @@ The MAX44009 is a light sensor that can measure luminosity from 0.045 lux to 188
 
 ## Ordering Information
 
-| PART          | TYPE           |
-|---------------|----------------|
+| PART | TYPE |
+| - | - |
 | MAXWINGDEMO1# | Evaluation Kit |
 
 #Denotes RoHS compliance.
@@ -100,9 +100,9 @@ MAX98300, MAX5216
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/19            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

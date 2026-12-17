@@ -5,25 +5,25 @@
 
 The MAX3948 evaluation kit (EV kit) is a fully tested and assembled  demonstration  board  that  provides  optical  evaluation  of  the  MAX3948  DC-coupled,  1Gbps  to 11.3Gbps laser driver. The controlling software communicates with the EV kit through the USB port and provides simplified  control  of  all  functions  of  the  MAX3948.  The EV kit can be fully powered by the USB port, or the user can choose to power the MAX3948 by a single external 3.3V  supply  while  the  USB  port  supplies  the  on-board microcontroller. The flex-cable connection on the evaluation  board  allows  attachment  of  lasers  incorporating flex-cables.
 
-| DESIGNATION               |   QTY | DESCRIPTION                                     |
-|---------------------------|-------|-------------------------------------------------|
-| C1, C3, C4, C5, C8, C16   |     6 | 0.01 F F Q 10% ceramic capacitors (0402)        |
-| C2                        |     1 | 0.3pF Q 0.1pF ceramic capacitor (0201)          |
-| C6, C9                    |     0 | 0.5pF Q 0.1pF ceramic capacitors (0402)         |
-| C7, C12, C29              |     3 | 0.1 F F Q 20% ceramic capacitors (0204)         |
-| C11, C13, C15             |     3 | 10 F F Q 10% ceramic capacitors (0805)          |
-| C21, C22                  |     2 | 33pF Q 10% ceramic capacitors (0402)            |
-| C25, C26, C27, C49, C52   |     5 | 0.1 F F Q 10% ceramic capacitors (0402)         |
-| C28                       |       | Not installed (0201)                            |
-| C33                       |     1 | 0.01 F F Q 10% ceramic capacitor (0201)         |
-| C34, C55                  |     2 | 1 F F Q 10% ceramic capacitors (0603)           |
-| C35, C37, C38             |     3 | 4.7 F F Q 10% ceramic capacitors (0805)         |
-| D6                        |     1 | Green LED                                       |
-| J1, J2                    |     2 | SMA connectors, edge mount                      |
-| J3, J4, TP1-TP4, TP6-TP15 |    16 | Test points                                     |
-| J5, J6, J7, J9, J10       |     5 | 1 x 2 headers, 0.1in centers                    |
-| J8                        |     1 | Mini-B USB connector                            |
-| L1                        |     1 | 22 F F, Q 20% inductor Taiyo Yuden CBC3225T220M |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C4, C5, C8, C16 | 6 | 0.01 F F Q 10% ceramic capacitors (0402) |
+| C2 | 1 | 0.3pF Q 0.1pF ceramic capacitor (0201) |
+| C6, C9 | 0 | 0.5pF Q 0.1pF ceramic capacitors (0402) |
+| C7, C12, C29 | 3 | 0.1 F F Q 20% ceramic capacitors (0204) |
+| C11, C13, C15 | 3 | 10 F F Q 10% ceramic capacitors (0805) |
+| C21, C22 | 2 | 33pF Q 10% ceramic capacitors (0402) |
+| C25, C26, C27, C49, C52 | 5 | 0.1 F F Q 10% ceramic capacitors (0402) |
+| C28 |  | Not installed (0201) |
+| C33 | 1 | 0.01 F F Q 10% ceramic capacitor (0201) |
+| C34, C55 | 2 | 1 F F Q 10% ceramic capacitors (0603) |
+| C35, C37, C38 | 3 | 4.7 F F Q 10% ceramic capacitors (0805) |
+| D6 | 1 | Green LED |
+| J1, J2 | 2 | SMA connectors, edge mount |
+| J3, J4, TP1-TP4, TP6-TP15 | 16 | Test points |
+| J5, J6, J7, J9, J10 | 5 | 1 x 2 headers, 0.1in centers |
+| J8 | 1 | Mini-B USB connector |
+| L1 | 1 | 22 F F, Q 20% inductor Taiyo Yuden CBC3225T220M |
 
 ## MAX3948 Evaluation Kit Evaluates: MAX3948
 
@@ -41,27 +41,27 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                       |
-|-------------------------|-------|-------------------------------------------------------------------|
-| L2, L3                  |     2 | 18nH Q 2% inductors (0402)                                        |
-| L4                      |     1 | Ferrite bead (0402) Murata BLM15GG471                             |
-| L10, L14                |     2 | 10 F H Q 10% inductors (0603)                                     |
-| R1                      |     1 | 1.00k I Q 1% resistor (0402)                                      |
-| R3                      |     1 | 680 I Q 5% resistor (0402)                                        |
-| R4, R31, R51, R53       |     4 | 10k I Q 5% resistors (0402)                                       |
-| R5, R6                  |     2 | 20 I Q 5% resistors (0402)                                        |
-| R7                      |     1 | 100 I Q 5% resistor (0201)                                        |
-| R12                     |     0 | Not installed (0201)                                              |
-| R15, R50                |     2 | 4.7k I Q 5% resistors (0402)                                      |
-| R18, R52, R55, R66, R73 |     5 | 51 I Q 5% resistors (0402)                                        |
-| R24                     |     1 | 1.5k I Q 5% resistor (0402)                                       |
-| SW1                     |     1 | SPDT switch                                                       |
-| U1                      |     1 | 1Gbps to 11.3Gbps , SFP+ laser driver (16 TQFN) Maxim MAX3948ETE+ |
-| U2                      |     1 | Low-noise LDO regulator (8 TDFN) Maxim MAX8902AATA+               |
-| U6                      |     0 | User-supplied TOSA                                                |
-| U10                     |     1 | Microcontroller (28 SO) Microchip PIC16C745-I/SO                  |
-| Y2                      |     1 | 6MHz crystal ECS Inc. ECS-60-32-5PXDN                             |
-| None                    |     1 | MAX3948 EVALUATION BOARD, REV A                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L2, L3 | 2 | 18nH Q 2% inductors (0402) |
+| L4 | 1 | Ferrite bead (0402) Murata BLM15GG471 |
+| L10, L14 | 2 | 10 F H Q 10% inductors (0603) |
+| R1 | 1 | 1.00k I Q 1% resistor (0402) |
+| R3 | 1 | 680 I Q 5% resistor (0402) |
+| R4, R31, R51, R53 | 4 | 10k I Q 5% resistors (0402) |
+| R5, R6 | 2 | 20 I Q 5% resistors (0402) |
+| R7 | 1 | 100 I Q 5% resistor (0201) |
+| R12 | 0 | Not installed (0201) |
+| R15, R50 | 2 | 4.7k I Q 5% resistors (0402) |
+| R18, R52, R55, R66, R73 | 5 | 51 I Q 5% resistors (0402) |
+| R24 | 1 | 1.5k I Q 5% resistor (0402) |
+| SW1 | 1 | SPDT switch |
+| U1 | 1 | 1Gbps to 11.3Gbps , SFP+ laser driver (16 TQFN) Maxim MAX3948ETE+ |
+| U2 | 1 | Low-noise LDO regulator (8 TDFN) Maxim MAX8902AATA+ |
+| U6 | 0 | User-supplied TOSA |
+| U10 | 1 | Microcontroller (28 SO) Microchip PIC16C745-I/SO |
+| Y2 | 1 | 6MHz crystal ECS Inc. ECS-60-32-5PXDN |
+| None | 1 | MAX3948 EVALUATION BOARD, REV A |
 
 ## Quick Start
 
@@ -154,17 +154,17 @@ Figure 9. MAX3948 EV Kit PC Component Placement GuideSolder Side
 
 ## Ordering Information
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX3948EVKIT | EV Kit |
 
 ## MAX3948 Evaluation Kit Evaluates: MAX3948
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/11           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/11 | Initial release | - |
 
 <!-- image -->
 

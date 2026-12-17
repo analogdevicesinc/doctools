@@ -7,12 +7,12 @@ The MAX11504 evaluation kit (EV kit) is a fully assembled and tested surface-mou
 
 The video input and output signals on the EV kit can be AC- or DC-coupled. The MAX11504 video input terminals are terminated at 75 Ω and the output terminals are 75 Ω back terminated. The EV kit operates from a single 5V DC power supply. The MAX11504 EV kit can also evaluate the MAX11505 IC. Request a free MAX11505 IC  sample  from  the  factory  when  ordering  the MAX11504 EV kit.
 
-| DESIGNATION                                  |   QTY | DESCRIPTION                                                                             |
-|----------------------------------------------|-------|-----------------------------------------------------------------------------------------|
-| C1                                           |     1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J105K TDK C1608X5R0J105K    |
-| C2-C6, C12-C15                               |     9 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K TDK C1608X7R1C104KT |
-| C7-C11                                       |     5 | 220µF ±20%, 6.3V aluminum electrolytic capacitors (6.3 x 6.0) SANYO 6CE220AX            |
-| IN_1-IN_4, OUT_1A, OUT_1B, OUT_2, OUT_3,OUT4 |     9 | 75 Ω BNC PCB-mount connectors                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J105K TDK C1608X5R0J105K |
+| C2-C6, C12-C15 | 9 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K TDK C1608X7R1C104KT |
+| C7-C11 | 5 | 220µF ±20%, 6.3V aluminum electrolytic capacitors (6.3 x 6.0) SANYO 6CE220AX |
+| IN_1-IN_4, OUT_1A, OUT_1B, OUT_2, OUT_3,OUT4 | 9 | 75 Ω BNC PCB-mount connectors |
 
 ## Features
 
@@ -27,33 +27,33 @@ The video input and output signals on the EV kit can be AC- or DC-coupled. The M
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX11504EVKIT+ | EV Kit |
 
 +Denotes lead-free and RoHS-compliant.
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                        |
-|--------------------|-------|------------------------------------------------------------------------------------|
-| IN1-IN4, OUT1-OUT4 |     8 | Test points                                                                        |
-| JU1-JU16           |    16 | 2-pin headers                                                                      |
-| R1-R9              |     9 | 75 Ω ±1% resistors (0603)                                                          |
-| R10, R11, R12      |     3 | 150 Ω ±1% resistors (0603)                                                         |
-| R13-R16            |     4 | 820k Ω ±5% resistors (0603)                                                        |
-| R17-R20            |     4 | 120k Ω ±5% resistors (0603)                                                        |
-| U1                 |     1 | Four-channel, standard-definition video filter (10-pin µMAX ® ) Maxim MAX11504CUB+ |
-| -                  |    16 | Shunts                                                                             |
-| -                  |     1 | PCB: MAX11504 Evaluation Kit+                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| IN1-IN4, OUT1-OUT4 | 8 | Test points |
+| JU1-JU16 | 16 | 2-pin headers |
+| R1-R9 | 9 | 75 Ω ±1% resistors (0603) |
+| R10, R11, R12 | 3 | 150 Ω ±1% resistors (0603) |
+| R13-R16 | 4 | 820k Ω ±5% resistors (0603) |
+| R17-R20 | 4 | 120k Ω ±5% resistors (0603) |
+| U1 | 1 | Four-channel, standard-definition video filter (10-pin µMAX ® ) Maxim MAX11504CUB+ |
+| - | 16 | Shunts |
+| - | 1 | PCB: MAX11504 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLER                   | PHONE        | WEBSITE               |
-|---------------------------|--------------|-----------------------|
-| Murata Mfg. Co., Ltd.     | 770-436-1300 | www.murata.com        |
-| SANYO North America Corp. | 619-661-6835 | www.sanyodevice.com   |
-| TDK Corp.                 | 847-803-6100 | www.component.tdk.com |
+| SUPPLER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| SANYO North America Corp. | 619-661-6835 | www.sanyodevice.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX11504 or MAX11505 when contacting these component suppliers.
 
@@ -109,10 +109,10 @@ The MAX11504 EV kit provides an option to configure the MAX11504 inputs to AC- o
 
 ## Table 1. JU1-JU4 Jumper Selection
 
-| SHUNT POSITION   | COUPLING CONFIGURATION   |
-|------------------|--------------------------|
-| Installed        | DC-coupling              |
-| Not installed*   | AC-coupling              |
+| SHUNT POSITION | COUPLING CONFIGURATION |
+| - | - |
+| Installed | DC-coupling |
+| Not installed* | AC-coupling |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -126,10 +126,10 @@ The MAX11504 EV kit provides an option to configure the MAX11504 outputs to AC- 
 
 Table 2. JU12-JU16 Jumper Selection
 
-| SHUNT POSITION   | COUPLING CONFIGURATION   |
-|------------------|--------------------------|
-| Installed        | DC-coupling              |
-| Not installed*   | AC-coupling              |
+| SHUNT POSITION | COUPLING CONFIGURATION |
+| - | - |
+| Installed | DC-coupling |
+| Not installed* | AC-coupling |
 
 ## Output Channel 2, 3, and 4 Load (OUT\_2, OUT\_3, OUT\_4)
 
@@ -137,10 +137,10 @@ The MAX11504 EV kit provides an option to fully load the output channels (2, 3, 
 
 Table 3. JU9, JU10, JU11 Jumper Selection (OUT\_2, OUT\_3, OUT\_4)
 
-| SHUNT POSITION   |   OUTPUT LOAD ( Ω ) |
-|------------------|---------------------|
-| Installed        |                  75 |
-| Not installed*   |                 150 |
+| SHUNT POSITION | OUTPUT LOAD ( Ω ) |
+| - | - |
+| Installed | 75 |
+| Not installed* | 150 |
 
 <!-- image -->
 
@@ -150,10 +150,10 @@ When configuring the EV kit video inputs for ACcoupled operation, the correct DC
 
 ## Table 4. Input Clamp Operation (JU5-JU8)
 
-| SHUNT POSITION   | EV KIT FUNCTION                              |
-|------------------|----------------------------------------------|
-| Installed        | DC bias enabled: Use for Pb, Pr signals      |
-| Not installed*   | DC bias disabled: Use for R, G, B, Y signals |
+| SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| Installed | DC bias enabled: Use for Pb, Pr signals |
+| Not installed* | DC bias disabled: Use for R, G, B, Y signals |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

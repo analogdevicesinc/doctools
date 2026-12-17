@@ -45,8 +45,8 @@ Evaluates: MAX20342
 
 ## MAX20342 EV Kit Files
 
-| FILE              | DESCRIPTION    |
-|-------------------|----------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX20342EVKit.exe | PC GUI Program |
 
 ## Quick Start
@@ -217,43 +217,43 @@ Figure 8. Register Map Tab
 
 ## Table 1. Jumper Table (JU1-JU24)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                  |
-|----------|------------------|------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Connect VB of U1 to VBUS of USB4. U1 powered from the USB Type-C port.       |
-| JU1      | 2-3              | Connect VB of U1 to the external 5V applied at EXT_5V test point.            |
-| JU2      | 1-2*             | Connect VBAT of U1 to INT_VBAT of U2. U1 powered from USB1 and regulator U2. |
-| JU2      | 2-3              | Connect VBAT of U1 to the external VBAT applied at EXT_VBAT test point.      |
-| JU3      | 1-2*             | Pullup SCL of U1 to VIO 3.3V.                                                |
-| JU4      | 1-2*             | Pullup SDA of U1 to VIO 3.3V.                                                |
-| JU5      | 1-2*             | Pullup INT of U1 to VIO 3.3V.                                                |
-| JU6      | 1-2*             | Pullup CE of U1 to VIO 3.3V.                                                 |
-| JU7      | 1-2*             | Connect VB of U1 to the LED indicator D3.                                    |
-| JU8      | 1-2*             | Connect VBAT of U1 to the LED indicator D4.                                  |
-| JU9      | 1-2*             | Connect OUT of U1 to the LED indicator D5.                                   |
-| JU10     | 1-2              | Select 2.3V for INT_VBAT to supply BAT of U1.                                |
-| JU10     | 1-3              | Select 3.3V for INT_VBAT to supply BAT of U1.                                |
-| JU10     | 1-4*             | Select 4.2V for INT_VBAT to supply BAT of U1.                                |
-| JU11     | 1-2*             | Pullup DB of U1 to VIO 3.3V.                                                 |
-| JU12     | 1-2              | Connect VBUS of USB4 (USB Type-C port) to VBUS2 of USB2 and USB3.            |
-| JU12     | Open             | Disconnect VBUS of USB4 (USB Type-C port) to VBUS2 of USB2 and USB3.         |
-| JU14     | 1-2              | Connect VIO to the 3.3V output of regulator U3.                              |
-| JU14     | 2-3*             | Connect VIO to 3.3V_EXT of J1.                                               |
-| JU15     | 1-2*             | Connect VBUS2 of USB2 and USB3 to OUT of U1.                                 |
-| JU15     | 2-3              | Connect VBUS2 of USB2 and USB3 to 5V supply from USB1.                       |
-| JU16     | 1-2              | Connect SBU1 of U1 to pulldown resistor R18 7.5kΩ.                           |
-| JU16     | 3-4              | Connect SBU1 of U1 to pulldown resistor R19 24kΩ.                            |
-| JU16     | 5-6*             | Connect SBU1 of U1 to pulldown resistor R28 30kΩ.                            |
-| JU16     | 7-8              | Connect SBU1 of U1 to pulldown resistor R40 80.6kΩ.                          |
-| JU16     | 9-10             | Connect SBU1 of U1 to pulldown resistor R20 100kΩ.                           |
-| JU16     | 11-12            | Connect SBU1 of U1 to pulldown resistor R29 150kΩ.                           |
-| JU16     | 13-14            | Connect SBU1 of U1 to pulldown resistor R21 330kΩ.                           |
-| JU17     | 1-2              | Connect SBU2 of U1 to pulldown resistor R22 7.5kΩ.                           |
-| JU17     | 3-4              | Connect SBU2 of U1 to pulldown resistor R23 24kΩ.                            |
-| JU17     | 5-6              | Connect SBU2 of U1 to pulldown resistor R30 30kΩ.                            |
-| JU17     | 7-8*             | Connect SBU2 of U1 to pulldown resistor R41 80.6kΩ.                          |
-| JU17     | 9-10             | Connect SBU2 of U1 to pulldown resistor R24 100kΩ.                           |
-| JU17     | 11-12            | Connect SBU2 of U1 to pulldown resistor R31 150kΩ.                           |
-| JU17     | 13-14            | Connect SBU2 of U1 to pulldown resistor R25 330kΩ.                           |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connect VB of U1 to VBUS of USB4. U1 powered from the USB Type-C port. |
+| JU1 | 2-3 | Connect VB of U1 to the external 5V applied at EXT_5V test point. |
+| JU2 | 1-2* | Connect VBAT of U1 to INT_VBAT of U2. U1 powered from USB1 and regulator U2. |
+| JU2 | 2-3 | Connect VBAT of U1 to the external VBAT applied at EXT_VBAT test point. |
+| JU3 | 1-2* | Pullup SCL of U1 to VIO 3.3V. |
+| JU4 | 1-2* | Pullup SDA of U1 to VIO 3.3V. |
+| JU5 | 1-2* | Pullup INT of U1 to VIO 3.3V. |
+| JU6 | 1-2* | Pullup CE of U1 to VIO 3.3V. |
+| JU7 | 1-2* | Connect VB of U1 to the LED indicator D3. |
+| JU8 | 1-2* | Connect VBAT of U1 to the LED indicator D4. |
+| JU9 | 1-2* | Connect OUT of U1 to the LED indicator D5. |
+| JU10 | 1-2 | Select 2.3V for INT_VBAT to supply BAT of U1. |
+| JU10 | 1-3 | Select 3.3V for INT_VBAT to supply BAT of U1. |
+| JU10 | 1-4* | Select 4.2V for INT_VBAT to supply BAT of U1. |
+| JU11 | 1-2* | Pullup DB of U1 to VIO 3.3V. |
+| JU12 | 1-2 | Connect VBUS of USB4 (USB Type-C port) to VBUS2 of USB2 and USB3. |
+| JU12 | Open | Disconnect VBUS of USB4 (USB Type-C port) to VBUS2 of USB2 and USB3. |
+| JU14 | 1-2 | Connect VIO to the 3.3V output of regulator U3. |
+| JU14 | 2-3* | Connect VIO to 3.3V_EXT of J1. |
+| JU15 | 1-2* | Connect VBUS2 of USB2 and USB3 to OUT of U1. |
+| JU15 | 2-3 | Connect VBUS2 of USB2 and USB3 to 5V supply from USB1. |
+| JU16 | 1-2 | Connect SBU1 of U1 to pulldown resistor R18 7.5kΩ. |
+| JU16 | 3-4 | Connect SBU1 of U1 to pulldown resistor R19 24kΩ. |
+| JU16 | 5-6* | Connect SBU1 of U1 to pulldown resistor R28 30kΩ. |
+| JU16 | 7-8 | Connect SBU1 of U1 to pulldown resistor R40 80.6kΩ. |
+| JU16 | 9-10 | Connect SBU1 of U1 to pulldown resistor R20 100kΩ. |
+| JU16 | 11-12 | Connect SBU1 of U1 to pulldown resistor R29 150kΩ. |
+| JU16 | 13-14 | Connect SBU1 of U1 to pulldown resistor R21 330kΩ. |
+| JU17 | 1-2 | Connect SBU2 of U1 to pulldown resistor R22 7.5kΩ. |
+| JU17 | 3-4 | Connect SBU2 of U1 to pulldown resistor R23 24kΩ. |
+| JU17 | 5-6 | Connect SBU2 of U1 to pulldown resistor R30 30kΩ. |
+| JU17 | 7-8* | Connect SBU2 of U1 to pulldown resistor R41 80.6kΩ. |
+| JU17 | 9-10 | Connect SBU2 of U1 to pulldown resistor R24 100kΩ. |
+| JU17 | 11-12 | Connect SBU2 of U1 to pulldown resistor R31 150kΩ. |
+| JU17 | 13-14 | Connect SBU2 of U1 to pulldown resistor R25 330kΩ. |
 
 │
 
@@ -263,40 +263,40 @@ Evaluates: MAX20342
 
 ## Table 1. Jumper Table (JU1-JU24) (continued)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                |
-|----------|------------------|------------------------------------------------------------|
-| JU18     | 1-2              | Connect VBUS of U1 to the potentiometer selection of JU19. |
-| JU18     | 3-4              | Connect SBU1 of U1 to the potentiometer selection of JU19. |
-| JU18     | 5-6              | Connect SBU2 of U1 to the potentiometer selection of JU19. |
-| JU18     | 7-8              | Connect CC1 of U1 to the potentiometer selection of JU19.  |
-| JU18     | 9-10             | Connect CC2 of U1 to the potentiometer selection of JU19.  |
-| JU18     | 11-12            | Connect CDP of U1 to the potentiometer selection of JU19.  |
-| JU18     | 13-14            | Connect CDN of U1 to the potentiometer selection of JU19.  |
-| JU18     | 15-16            | Connect GND to the potentiometer selection of JU19.        |
-| JU19     | 1-2*             | Select potentiometer R1 50kΩ between JU19 and JU20.        |
-| JU19     | 3-4              | Select potentiometer R26 300kΩ between JU19 and JU20.      |
-| JU19     | 5-6              | Select potentiometer R27 1MΩ between JU19 and JU20.        |
-| JU20     | 1-2              | Connect VBUS of U1 to the potentiometer selection of JU19. |
-| JU20     | 3-4              | Connect SBU1 of U1 to the potentiometer selection of JU19. |
-| JU20     | 5-6              | Connect SBU2 of U1 to the potentiometer selection of JU19. |
-| JU20     | 7-8              | Connect CC1 of U1 to the potentiometer selection of JU19.  |
-| JU20     | 9-10             | Connect CC2 of U1 to the potentiometer selection of JU19.  |
-| JU20     | 11-12            | Connect CDP of U1 to the potentiometer selection of JU19.  |
-| JU20     | 13-14            | Connect CDN of U1 to the potentiometer selection of JU19.  |
-| JU20     | 15-16            | Connect GND to the potentiometer selection of JU19.        |
-| JU21     | 1-2              | Connect CC1 of U1 to resistor R34 56.2kΩ.                  |
-| JU21     | 3-4              | Connect CC1 of U1 to resistor R35 5.1kΩ.                   |
-| JU21     | 5-6              | Connect CC1 of U1 to resistor R36 1kΩ.                     |
-| JU22     | 1-2              | Pullup resistor R34 56.2kΩ to VBUS (R P ).                 |
-| JU22     | 3-4              | Pullup resistor R35 5.1kΩ to GND (R D ).                   |
-| JU22     | 4-6              | Pullup resistor R36 1kΩ to GND (R A ).                     |
-| JU23     | 1-2              | Connect CC2 of U1 to resistor R37 56.2kΩ.                  |
-| JU23     | 3-4              | Connect CC2 of U1 to resistor R38 5.1kΩ.                   |
-|          | 5-6              |                                                            |
-|          |                  | Connect CC2 of U1 to resistor R39 1kΩ.                     |
-| JU24     | 1-2              | Pullup resistor R37 56.2kΩ to VBUS (R P ).                 |
-| JU24     | 3-4              | Pullup resistor R38 5.1kΩ to GND (R D ).                   |
-| JU24     | 4-6              | Pullup resistor R39 1kΩ to GND (R A ).                     |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU18 | 1-2 | Connect VBUS of U1 to the potentiometer selection of JU19. |
+| JU18 | 3-4 | Connect SBU1 of U1 to the potentiometer selection of JU19. |
+| JU18 | 5-6 | Connect SBU2 of U1 to the potentiometer selection of JU19. |
+| JU18 | 7-8 | Connect CC1 of U1 to the potentiometer selection of JU19. |
+| JU18 | 9-10 | Connect CC2 of U1 to the potentiometer selection of JU19. |
+| JU18 | 11-12 | Connect CDP of U1 to the potentiometer selection of JU19. |
+| JU18 | 13-14 | Connect CDN of U1 to the potentiometer selection of JU19. |
+| JU18 | 15-16 | Connect GND to the potentiometer selection of JU19. |
+| JU19 | 1-2* | Select potentiometer R1 50kΩ between JU19 and JU20. |
+| JU19 | 3-4 | Select potentiometer R26 300kΩ between JU19 and JU20. |
+| JU19 | 5-6 | Select potentiometer R27 1MΩ between JU19 and JU20. |
+| JU20 | 1-2 | Connect VBUS of U1 to the potentiometer selection of JU19. |
+| JU20 | 3-4 | Connect SBU1 of U1 to the potentiometer selection of JU19. |
+| JU20 | 5-6 | Connect SBU2 of U1 to the potentiometer selection of JU19. |
+| JU20 | 7-8 | Connect CC1 of U1 to the potentiometer selection of JU19. |
+| JU20 | 9-10 | Connect CC2 of U1 to the potentiometer selection of JU19. |
+| JU20 | 11-12 | Connect CDP of U1 to the potentiometer selection of JU19. |
+| JU20 | 13-14 | Connect CDN of U1 to the potentiometer selection of JU19. |
+| JU20 | 15-16 | Connect GND to the potentiometer selection of JU19. |
+| JU21 | 1-2 | Connect CC1 of U1 to resistor R34 56.2kΩ. |
+| JU21 | 3-4 | Connect CC1 of U1 to resistor R35 5.1kΩ. |
+| JU21 | 5-6 | Connect CC1 of U1 to resistor R36 1kΩ. |
+| JU22 | 1-2 | Pullup resistor R34 56.2kΩ to VBUS (R P ). |
+| JU22 | 3-4 | Pullup resistor R35 5.1kΩ to GND (R D ). |
+| JU22 | 4-6 | Pullup resistor R36 1kΩ to GND (R A ). |
+| JU23 | 1-2 | Connect CC2 of U1 to resistor R37 56.2kΩ. |
+| JU23 | 3-4 | Connect CC2 of U1 to resistor R38 5.1kΩ. |
+|  | 5-6 |  |
+|  |  | Connect CC2 of U1 to resistor R39 1kΩ. |
+| JU24 | 1-2 | Pullup resistor R37 56.2kΩ to VBUS (R P ). |
+| JU24 | 3-4 | Pullup resistor R38 5.1kΩ to GND (R D ). |
+| JU24 | 4-6 | Pullup resistor R39 1kΩ to GND (R A ). |
 
 * Default position
 
@@ -439,72 +439,72 @@ Figure 16. SBU Resistance Result with Resistor Connected to Only SBU2
 
 #Denotes RoHS compliance.
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20342EVKIT# | EV Kit |
 
 ## MAX20342 EV Kit Bill of Materials
 
-|   ITEM |   QTY | REF DES                              | MAXINV                | MFG PART #                                                                                                                                                  | MANUFACTURER                                              | VALUE             | DESCRIPTION                                                                                                                                                                          |
-|--------|-------|--------------------------------------|-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------|-------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1 |     6 | +5V, EXT_5V, EXT_VBAT, OUT, VB, VBAT | 02-TPMINI5000-00      | 5000                                                                                                                                                        | KEYSTONE                                                  | N/A               | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST    |
-|      2 |     6 | C1, C4-C7, C9                        | 20-0001U-04           | GRM21BR71H105KA12; CL21B105KBFNNN; C2012X7R1H105K085AC; UMK212B7105KG                                                                                       | MURATA; SAMSUNG ELECTRONICS; TDK                          | 1µF               | CAPACITOR; SMT (0805); CERAMIC CHIP; 1µF; 50V; TOL=10%; TG =-55°C TO +125°C; TC = X7R                                                                                                |
-|      3 |     5 | C2, C14-C17                          | 20-004U7-72           | GRM31CR71H475KA12; GRJ31CR71H475KE11; GXM31CR71H475KA10                                                                                                     | MURATA;MURATA; MURATA                                     | 4.7µF             | CAPACITOR; SMT (1206); CERAMIC CHIP; 4.7µF; 50V; TOL = 10%; MODEL=; TG = -55°C TO +125°C; TC = X7R                                                                                   |
-|      4 |     4 | C3, C11-C13                          | 20-000U1-91           | C0603C104K5RAC; C1608X7R1H104K; ECJ-1VB1H104K; GRM188R71H104KA93; CGJ3E2X7R1H104K080AA; C1608X7R1H104K080AA; CL10B104KB8NNN; CL10B104KB8NFN; 06035C104KAT2A | KEMET;TDK; PANASONIC;MURATA; TDK;TDK;SAMSUNG; SAMSUNG;AVX | 0.1µF             | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 50V; TOL=10%; TG = -55°C TO +125°C; TC = X7R; NOTE: NOT RECOMMENDED FOR NEW DESIGN USE 20-000U1-01                                       |
-|      5 |     2 | C8, C10                              | EC111000002734        | CL21B106KPQNNN; LMK212AB7106KG; C0805X106K8RACAUTO; GRM21BR71A106KA73                                                                                       | SAMSUNG;TAIYO YUDEN; KEMET;MURATA                         | 10µF              | CAP; SMT (0805); 10µF; 10%; 10V; X7R; CERAMIC CHIP                                                                                                                                   |
-|      6 |     2 | CD+, CD-                             | 02-TPMINI5117-00      | 5117                                                                                                                                                        | KEYSTONE                                                  | N/A               | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; BLUE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS = 0.062IN; NOT FOR COLD TEST |
-|      7 |     5 | CE, DBB, INT, SCL, SDA               | 02-TPMINI5002-00      | 5002                                                                                                                                                        | KEYSTONE                                                  | N/A               | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; NOT FOR COLD TEST                                                        |
-|      8 |     3 | D1, D2, D6                           | 30-LSL29KG1J21Z-00    | LS L29K-G1J2-1-Z                                                                                                                                            | OSRAM                                                     | LS L29K-G1J2-1-Z  | DIODE; LED; SMART; RED; SMT (0603); PIV = 1.8V; IF = 0.02A; -40°C TO +100°C                                                                                                          |
-|      9 |     3 | D3-D5                                | 30-5988070107F-00     | 598-8070-107F                                                                                                                                               | DIALIGHT                                                  | 598-8070-107F     | DIODE; LED; STANDARD; GREEN; SMT (0603); PIV=3.2V; IF=0.02A                                                                                                                          |
-|     10 |     1 | D7                                   | 30-CMPZ5242B-00       | CMPZ5242B                                                                                                                                                   | CENTRAL SEMICONDUCTOR                                     | 12V               | DIODE; ZNR; SMT (SOT-23); VZ = 12V; IZ = 0.02A                                                                                                                                       |
-|     11 |     1 | J1                                   | 01-TSW10608SDRA12P-17 | TSW-106-08-S-D-RA                                                                                                                                           | SAMTEC                                                    | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS; THIS PART IS DEDICATED FOR PMOD PERIPHERAL BOARD                                                                           |
-|     12 |     4 | JU1, JU2, JU14, JU15                 | 01-PEC03SAAN3P-21     | PEC03SAAN                                                                                                                                                   | SULLINS                                                   | PEC03SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                                                                            |
-|     13 |     9 | JU3-JU9, JU11, JU12                  | 01-PEC02SAAN2P-21     | PEC02SAAN                                                                                                                                                   | SULLINS                                                   | PEC02SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                                                                                            |
-|     14 |     1 | JU10                                 | 01-TSW10407LS4P-17    | TSW-104-07-L-S                                                                                                                                              | SAMTEC                                                    | TSW-104-07-L-S    | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 4PINS                                                                                                    |
-|     15 |     2 | JU16, JU17                           | 01-PEC07DAAN14P-21    | PEC07DAAN                                                                                                                                                   | SULLINS ELECTRONICS CORP.                                 | PEC07DAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 14PINS                                                                                                                           |
-|     16 |     2 | JU18, JU20                           | 01-PEC08DAAN16P-21    | PEC08DAAN                                                                                                                                                   | SULLINS ELECTRONICS CORP.                                 | PEC08DAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 16PINS; -65°C TO +125°C                                                                                                          |
-|     17 |     1 | JU19                                 | 01-PEC03DAAN6P-21     | PEC03DAAN                                                                                                                                                   | SULLINS ELECTRONICS CORP.                                 | PEC03DAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 6PINS; -65°C TO +125°C                                                                                                   |
-|     18 |     4 | JU21-JU24                            | 01-PBC03DAAN6P-21     | PBC03DAAN                                                                                                                                                   | SULLINS ELECTRONICS CORP.                                 | PBC03DAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 6PINS; -65°C TO +125°C                                                                                                           |
-|     19 |     1 | R1                                   | 80-0050K-33           | 3266W-1-503LF                                                                                                                                               | BOURNS                                                    | 50K               | RESISTOR; THROUGH-HOLE-RADIAL LEAD; SQUARE TRIMMING POTENTIOMETER; 12 TURNS; 50K Ω ; 10%; 100PPM; ; TADJ; MOLDER CERAMIC OVER METAL FILM                                             |
-|     20 |     5 | R2-R5, R17                           | 80-002K2-53           | CRCW06032K20JN; ERJ-3GEYJ222                                                                                                                                | VISHAY DALE; PANASONIC                                    | 2.2K              | RESISTOR; 0603; 2.2KΩ; 5%; 200PPM; 0.10W; THICK FILM                                                                                                                                 |
-|     21 |     4 | R6-R8, R15                           | 80-0001K-77           | RR0816P-102-B-T5; PCF0603R-1K0B                                                                                                                             | SUSUMU CO LTD; TT ELECTRONICS                             | 1K                | RESISTOR; 0603; 1KΩ; 0.1%; 25PPM; 0.063W; METAL FILM                                                                                                                                 |
-|     22 |     2 | R9, R10                              | 80-0100K-53           | ERJ-3GEYJ104; CRCW0603100KJN                                                                                                                                | PANASONIC;VISHAY                                          | 100K              | RESISTOR; 0603; 100KΩ; 5%; 200PPM; 0.10W; THICK FILM                                                                                                                                 |
-|     23 |     1 | R11                                  | 80-0102K-24           | CRCW0603102KFK                                                                                                                                              | VISHAY DALE                                               | 102K              | RESISTOR; 0603; 102KΩ; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                                 |
-|     24 |     1 | R12                                  | 80-043K2-24           | CRCW060343K2FK; ERJ-3EKF4322                                                                                                                                | VISHAY DALE; PANASONIC                                    | 43.2K             | RESISTOR; 0603; 43.2KΩ; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                                |
-|     25 |     1 | R13                                  | 80-061K9-24           | CRCW060361K9FK                                                                                                                                              | VISHAY DALE                                               | 61.9K             | RESISTOR; 0603; 61.9KΩ; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                                |
-|     26 |     1 | R14                                  | 80-0124K-24           | CRCW0603124KFK                                                                                                                                              | VISHAY DALE                                               | 124K              | RESISTOR; 0603; 124KΩ; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                                 |
-|     27 |     1 | R16                                  | 80-0000R-27A          | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL                                                                                                              | SAMSUNG ELECTRONICS; BOURNS;YAGEO PH                      | 0                 | RESISTOR; 0603; 0Ω; 5%; JUMPER; 0.10W; THICK FILM                                                                                                                                    |
-|     28 |     2 | R18, R22                             | 80-007K5-24           | ERJ-3EKF7501; CRCW06037K50FK                                                                                                                                | PANASONIC;VISHAY                                          | 7.5K              | RESISTOR; 0603; 7.5KΩ; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                                 |
+| ITEM | QTY | REF DES | MAXINV | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | 6 | +5V, EXT_5V, EXT_VBAT, OUT, VB, VBAT | 02-TPMINI5000-00 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
+| 2 | 6 | C1, C4-C7, C9 | 20-0001U-04 | GRM21BR71H105KA12; CL21B105KBFNNN; C2012X7R1H105K085AC; UMK212B7105KG | MURATA; SAMSUNG ELECTRONICS; TDK | 1µF | CAPACITOR; SMT (0805); CERAMIC CHIP; 1µF; 50V; TOL=10%; TG =-55°C TO +125°C; TC = X7R |
+| 3 | 5 | C2, C14-C17 | 20-004U7-72 | GRM31CR71H475KA12; GRJ31CR71H475KE11; GXM31CR71H475KA10 | MURATA;MURATA; MURATA | 4.7µF | CAPACITOR; SMT (1206); CERAMIC CHIP; 4.7µF; 50V; TOL = 10%; MODEL=; TG = -55°C TO +125°C; TC = X7R |
+| 4 | 4 | C3, C11-C13 | 20-000U1-91 | C0603C104K5RAC; C1608X7R1H104K; ECJ-1VB1H104K; GRM188R71H104KA93; CGJ3E2X7R1H104K080AA; C1608X7R1H104K080AA; CL10B104KB8NNN; CL10B104KB8NFN; 06035C104KAT2A | KEMET;TDK; PANASONIC;MURATA; TDK;TDK;SAMSUNG; SAMSUNG;AVX | 0.1µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 50V; TOL=10%; TG = -55°C TO +125°C; TC = X7R; NOTE: NOT RECOMMENDED FOR NEW DESIGN USE 20-000U1-01 |
+| 5 | 2 | C8, C10 | EC111000002734 | CL21B106KPQNNN; LMK212AB7106KG; C0805X106K8RACAUTO; GRM21BR71A106KA73 | SAMSUNG;TAIYO YUDEN; KEMET;MURATA | 10µF | CAP; SMT (0805); 10µF; 10%; 10V; X7R; CERAMIC CHIP |
+| 6 | 2 | CD+, CD- | 02-TPMINI5117-00 | 5117 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; BLUE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS = 0.062IN; NOT FOR COLD TEST |
+| 7 | 5 | CE, DBB, INT, SCL, SDA | 02-TPMINI5002-00 | 5002 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; NOT FOR COLD TEST |
+| 8 | 3 | D1, D2, D6 | 30-LSL29KG1J21Z-00 | LS L29K-G1J2-1-Z | OSRAM | LS L29K-G1J2-1-Z | DIODE; LED; SMART; RED; SMT (0603); PIV = 1.8V; IF = 0.02A; -40°C TO +100°C |
+| 9 | 3 | D3-D5 | 30-5988070107F-00 | 598-8070-107F | DIALIGHT | 598-8070-107F | DIODE; LED; STANDARD; GREEN; SMT (0603); PIV=3.2V; IF=0.02A |
+| 10 | 1 | D7 | 30-CMPZ5242B-00 | CMPZ5242B | CENTRAL SEMICONDUCTOR | 12V | DIODE; ZNR; SMT (SOT-23); VZ = 12V; IZ = 0.02A |
+| 11 | 1 | J1 | 01-TSW10608SDRA12P-17 | TSW-106-08-S-D-RA | SAMTEC | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS; THIS PART IS DEDICATED FOR PMOD PERIPHERAL BOARD |
+| 12 | 4 | JU1, JU2, JU14, JU15 | 01-PEC03SAAN3P-21 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 13 | 9 | JU3-JU9, JU11, JU12 | 01-PEC02SAAN2P-21 | PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| 14 | 1 | JU10 | 01-TSW10407LS4P-17 | TSW-104-07-L-S | SAMTEC | TSW-104-07-L-S | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 4PINS |
+| 15 | 2 | JU16, JU17 | 01-PEC07DAAN14P-21 | PEC07DAAN | SULLINS ELECTRONICS CORP. | PEC07DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 14PINS |
+| 16 | 2 | JU18, JU20 | 01-PEC08DAAN16P-21 | PEC08DAAN | SULLINS ELECTRONICS CORP. | PEC08DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 16PINS; -65°C TO +125°C |
+| 17 | 1 | JU19 | 01-PEC03DAAN6P-21 | PEC03DAAN | SULLINS ELECTRONICS CORP. | PEC03DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 6PINS; -65°C TO +125°C |
+| 18 | 4 | JU21-JU24 | 01-PBC03DAAN6P-21 | PBC03DAAN | SULLINS ELECTRONICS CORP. | PBC03DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 6PINS; -65°C TO +125°C |
+| 19 | 1 | R1 | 80-0050K-33 | 3266W-1-503LF | BOURNS | 50K | RESISTOR; THROUGH-HOLE-RADIAL LEAD; SQUARE TRIMMING POTENTIOMETER; 12 TURNS; 50K Ω ; 10%; 100PPM; ; TADJ; MOLDER CERAMIC OVER METAL FILM |
+| 20 | 5 | R2-R5, R17 | 80-002K2-53 | CRCW06032K20JN; ERJ-3GEYJ222 | VISHAY DALE; PANASONIC | 2.2K | RESISTOR; 0603; 2.2KΩ; 5%; 200PPM; 0.10W; THICK FILM |
+| 21 | 4 | R6-R8, R15 | 80-0001K-77 | RR0816P-102-B-T5; PCF0603R-1K0B | SUSUMU CO LTD; TT ELECTRONICS | 1K | RESISTOR; 0603; 1KΩ; 0.1%; 25PPM; 0.063W; METAL FILM |
+| 22 | 2 | R9, R10 | 80-0100K-53 | ERJ-3GEYJ104; CRCW0603100KJN | PANASONIC;VISHAY | 100K | RESISTOR; 0603; 100KΩ; 5%; 200PPM; 0.10W; THICK FILM |
+| 23 | 1 | R11 | 80-0102K-24 | CRCW0603102KFK | VISHAY DALE | 102K | RESISTOR; 0603; 102KΩ; 1%; 100PPM; 0.10W; THICK FILM |
+| 24 | 1 | R12 | 80-043K2-24 | CRCW060343K2FK; ERJ-3EKF4322 | VISHAY DALE; PANASONIC | 43.2K | RESISTOR; 0603; 43.2KΩ; 1%; 100PPM; 0.10W; THICK FILM |
+| 25 | 1 | R13 | 80-061K9-24 | CRCW060361K9FK | VISHAY DALE | 61.9K | RESISTOR; 0603; 61.9KΩ; 1%; 100PPM; 0.10W; THICK FILM |
+| 26 | 1 | R14 | 80-0124K-24 | CRCW0603124KFK | VISHAY DALE | 124K | RESISTOR; 0603; 124KΩ; 1%; 100PPM; 0.10W; THICK FILM |
+| 27 | 1 | R16 | 80-0000R-27A | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL | SAMSUNG ELECTRONICS; BOURNS;YAGEO PH | 0 | RESISTOR; 0603; 0Ω; 5%; JUMPER; 0.10W; THICK FILM |
+| 28 | 2 | R18, R22 | 80-007K5-24 | ERJ-3EKF7501; CRCW06037K50FK | PANASONIC;VISHAY | 7.5K | RESISTOR; 0603; 7.5KΩ; 1%; 100PPM; 0.10W; THICK FILM |
 
 ## MAX20342 EV Kit Bill of Materials (continued)
 
-|   ITEM |   QTY | REF DES         | MAXINV                 | MFG PART #                                                                         | MANUFACTURER                           | VALUE           | DESCRIPTION                                                                                                                                                                              |
-|--------|-------|-----------------|------------------------|------------------------------------------------------------------------------------|----------------------------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     29 |     2 | R19, R23        | 80-0024K-24            | ERJ-3EKF2402                                                                       | PANASONIC                              | 24K             | RESISTOR; 0603; 24KΩ; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                                      |
-|     30 |     2 | R20, R24        | 80-0100K-24            | CRCW0603100KFK; RC0603FR-07100KL; RC0603FR-13100KL; ERJ-3EKF1003; AC0603FR-07100KL | VISHAY DALE;YAGEO; YAGEO;PANASONIC     | 100K            | RESISTOR; 0603; 100K; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                                      |
-|     31 |     2 | R21, R25        | 80-0330K-24            | CRCW0603330KFK                                                                     | VISHAY DALE                            | 330K            | RESISTOR, 0603, 330KΩ, 1%, 100PPM, 0.10W, THICK FILM                                                                                                                                     |
-|     32 |     1 | R26             | 80-0300K-H4            | 3362P-1-304LF                                                                      | BOURNS                                 | 300K            | RESISTOR; THROUGH-HOLE-RADIAL LEAD; 300KΩ; 10%; 100PPM; 0.5W; SQUARE TRIMMING POTENTIOMETER                                                                                              |
-|     33 |     1 | R27             | 80-0001M-86            | 3214W-1-105E                                                                       | BOURNS                                 | 1M              | RESISTOR; SMT J-LEAD; TRIMMING POTENTIOMETER; 5 TURNS; 1MΩ; 10%; 100PPM; 0.25W; TADJ                                                                                                     |
-|     34 |     2 | R28, R30        | 80-0030K-24            | CRCW060330K0FK                                                                     | VISHAY DALE                            | 30K             | RESISTOR; 0603; 30KΩ; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                                      |
-|     35 |     2 | R29, R31        | 80-0150K-24            | CRCW0603150KFK                                                                     | VISHAY DALE                            | 150K            | RESISTOR, 0603, 150KΩ,1%, 100PPM, 0.10W, THICK FILM                                                                                                                                      |
-|     36 |     2 | R32, R33        | 80-0000R-BA38          | CRCW04020000Z0EDHP; RCS04020000Z0                                                  | VISHAY DRALORIC; VISHAY DALE           | 0               | RESISTOR; 0402; 0Ω; 0%; JUMPER; 0.2W; THICK FILM                                                                                                                                         |
-|     37 |     2 | R34, R37        | 80-056K2-24            | CRCW060356K2FK; ERJ-3EKF5622                                                       | VISHAY;PANASONIC                       | 56.2K           | RESISTOR; 0603; 56.2KΩ; 1%; 100PPM; 0.10W; METAL FILM                                                                                                                                    |
-|     38 |     2 | R35, R38        | 80-005K1-24            | ERJ-3EKF5101                                                                       | PANASONIC                              | 5.1K            | RESISTOR; 0603; 5.1KΩ; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                                     |
-|     39 |     2 | R36, R39        | 80-0001K-24A           | CR0603-FX-1001ELF                                                                  | BOURNS                                 | 1K              | RESISTOR; 0603; 1KΩ; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                                       |
-|     40 |     2 | R40, R41        | 80-080K6-24            | CRCW060380K6FK; ERJ-3EKF8062; RC0603FR-0780K6L                                     | VISHAY;PANASONIC; YAGEO                | 80.6K           | RESISTOR; 0603; 80.6KΩ; 1%; 100PPM; 0.10W; METAL FILM                                                                                                                                    |
-|     41 |     4 | SPACER1-SPACER4 | 02-SOM35016H-00        | 9032                                                                               | KEYSTONE                               | 9032            | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                                                                                                |
-|     42 |    15 | SU1-SU15        | 02-JMPFS1100B-00       | S1100-B;SX1100-B; STC02SYAN                                                        | KYCON;KYCON; SULLINS ELECTRONICS CORP. | SX1100-B        | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT = GOLD PLATED                                                                              |
-|     43 |     2 | TD+, TD-        | 02-TPMINI5116-00       | 5116                                                                               | KEYSTONE                               | N/A             | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; GREEN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST      |
-|     44 |     2 | TP1, TP2        | 02-TPMINI5001-00       | 5001                                                                               | KEYSTONE                               | N/A             | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS = 0.062IN; NOT FOR COLD TEST    |
-|     45 |     2 | TP3, TP4        | 02-TPMINI5011-00       | 5011                                                                               | KEYSTONE                               | N/A             | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
-|     46 |     1 | U1              | 00-SAMPLE-01           | MAX20342                                                                           | MAXIM                                  | MAX20342        | EVKIT PART - IC; MAX20342; WLP24; PACKAGE OUTLINE: 21-100430; PACKAGE CODE: W242A2+1                                                                                                     |
-|     47 |     1 | U2              | 10-MAX8880EUT-U        | MAX8880EUT+                                                                        | MAXIM                                  | MAX8880EUT+     | IC; VREG; ULTRA-LOW-IQ LOW-DROPOUT LINEAR REGULATOR WITH POK; SOT23-6                                                                                                                    |
-|     48 |     1 | U3              | 10-MAX8511EXK33-X      | MAX8511EXK33+                                                                      | MAXIM                                  | MAX8511EXK33+   | IC; VREG; ULTRA-LOW-NOISE, HIGH PSRR, LOW-DROPOUT, LINEAR REGULATOR; SC70-5                                                                                                              |
-|     49 |     2 | UR, UT          | 02-TPMINI5118-00       | 5118                                                                               | KEYSTONE                               | N/A             | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; GREY; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST       |
-|     50 |     1 | USB1            | 01-101181920001LF5P-26 | 10118192-0001LF                                                                    | FCI CONNECT                            | 10118192-0001LF | CONNECTOR; FEMALE; SMT; MICRO USB B TYPE RECEPTACLE; RIGHT ANGLE; 5PINS                                                                                                                  |
-|     51 |     2 | USB2, USB3      | 01-6764339114P-26      | 67643-3911                                                                         | MOLEX                                  | 67643-3911      | CONNECTOR; FEMALE; THROUGH HOLE; USB A-TYPE CONNECTOR; RIGHT ANGLE; 4PINS                                                                                                                |
-|     52 |     1 | USB4            | 01-DX07S024XJ124P-26   | DX07S024XJ1                                                                        | JAE ELECTRONIC INDUSTRY                | DX07S024XJ1     | CONNECTOR; FEMALE; USB TYPE-C RECEPTACLE; THROUGH HOLE; DX07 SERIES; RIGHT ANGLE; 24PINS                                                                                                 |
-|     53 |     1 | PCB             | EPCB                   | MAX                                                                                | MAXIM                                  | PCB             | PCB:MAX                                                                                                                                                                                  |
+| ITEM | QTY | REF DES | MAXINV | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 29 | 2 | R19, R23 | 80-0024K-24 | ERJ-3EKF2402 | PANASONIC | 24K | RESISTOR; 0603; 24KΩ; 1%; 100PPM; 0.10W; THICK FILM |
+| 30 | 2 | R20, R24 | 80-0100K-24 | CRCW0603100KFK; RC0603FR-07100KL; RC0603FR-13100KL; ERJ-3EKF1003; AC0603FR-07100KL | VISHAY DALE;YAGEO; YAGEO;PANASONIC | 100K | RESISTOR; 0603; 100K; 1%; 100PPM; 0.10W; THICK FILM |
+| 31 | 2 | R21, R25 | 80-0330K-24 | CRCW0603330KFK | VISHAY DALE | 330K | RESISTOR, 0603, 330KΩ, 1%, 100PPM, 0.10W, THICK FILM |
+| 32 | 1 | R26 | 80-0300K-H4 | 3362P-1-304LF | BOURNS | 300K | RESISTOR; THROUGH-HOLE-RADIAL LEAD; 300KΩ; 10%; 100PPM; 0.5W; SQUARE TRIMMING POTENTIOMETER |
+| 33 | 1 | R27 | 80-0001M-86 | 3214W-1-105E | BOURNS | 1M | RESISTOR; SMT J-LEAD; TRIMMING POTENTIOMETER; 5 TURNS; 1MΩ; 10%; 100PPM; 0.25W; TADJ |
+| 34 | 2 | R28, R30 | 80-0030K-24 | CRCW060330K0FK | VISHAY DALE | 30K | RESISTOR; 0603; 30KΩ; 1%; 100PPM; 0.10W; THICK FILM |
+| 35 | 2 | R29, R31 | 80-0150K-24 | CRCW0603150KFK | VISHAY DALE | 150K | RESISTOR, 0603, 150KΩ,1%, 100PPM, 0.10W, THICK FILM |
+| 36 | 2 | R32, R33 | 80-0000R-BA38 | CRCW04020000Z0EDHP; RCS04020000Z0 | VISHAY DRALORIC; VISHAY DALE | 0 | RESISTOR; 0402; 0Ω; 0%; JUMPER; 0.2W; THICK FILM |
+| 37 | 2 | R34, R37 | 80-056K2-24 | CRCW060356K2FK; ERJ-3EKF5622 | VISHAY;PANASONIC | 56.2K | RESISTOR; 0603; 56.2KΩ; 1%; 100PPM; 0.10W; METAL FILM |
+| 38 | 2 | R35, R38 | 80-005K1-24 | ERJ-3EKF5101 | PANASONIC | 5.1K | RESISTOR; 0603; 5.1KΩ; 1%; 100PPM; 0.10W; THICK FILM |
+| 39 | 2 | R36, R39 | 80-0001K-24A | CR0603-FX-1001ELF | BOURNS | 1K | RESISTOR; 0603; 1KΩ; 1%; 100PPM; 0.10W; THICK FILM |
+| 40 | 2 | R40, R41 | 80-080K6-24 | CRCW060380K6FK; ERJ-3EKF8062; RC0603FR-0780K6L | VISHAY;PANASONIC; YAGEO | 80.6K | RESISTOR; 0603; 80.6KΩ; 1%; 100PPM; 0.10W; METAL FILM |
+| 41 | 4 | SPACER1-SPACER4 | 02-SOM35016H-00 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| 42 | 15 | SU1-SU15 | 02-JMPFS1100B-00 | S1100-B;SX1100-B; STC02SYAN | KYCON;KYCON; SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT = GOLD PLATED |
+| 43 | 2 | TD+, TD- | 02-TPMINI5116-00 | 5116 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; GREEN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
+| 44 | 2 | TP1, TP2 | 02-TPMINI5001-00 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS = 0.062IN; NOT FOR COLD TEST |
+| 45 | 2 | TP3, TP4 | 02-TPMINI5011-00 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
+| 46 | 1 | U1 | 00-SAMPLE-01 | MAX20342 | MAXIM | MAX20342 | EVKIT PART - IC; MAX20342; WLP24; PACKAGE OUTLINE: 21-100430; PACKAGE CODE: W242A2+1 |
+| 47 | 1 | U2 | 10-MAX8880EUT-U | MAX8880EUT+ | MAXIM | MAX8880EUT+ | IC; VREG; ULTRA-LOW-IQ LOW-DROPOUT LINEAR REGULATOR WITH POK; SOT23-6 |
+| 48 | 1 | U3 | 10-MAX8511EXK33-X | MAX8511EXK33+ | MAXIM | MAX8511EXK33+ | IC; VREG; ULTRA-LOW-NOISE, HIGH PSRR, LOW-DROPOUT, LINEAR REGULATOR; SC70-5 |
+| 49 | 2 | UR, UT | 02-TPMINI5118-00 | 5118 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; GREY; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
+| 50 | 1 | USB1 | 01-101181920001LF5P-26 | 10118192-0001LF | FCI CONNECT | 10118192-0001LF | CONNECTOR; FEMALE; SMT; MICRO USB B TYPE RECEPTACLE; RIGHT ANGLE; 5PINS |
+| 51 | 2 | USB2, USB3 | 01-6764339114P-26 | 67643-3911 | MOLEX | 67643-3911 | CONNECTOR; FEMALE; THROUGH HOLE; USB A-TYPE CONNECTOR; RIGHT ANGLE; 4PINS |
+| 52 | 1 | USB4 | 01-DX07S024XJ124P-26 | DX07S024XJ1 | JAE ELECTRONIC INDUSTRY | DX07S024XJ1 | CONNECTOR; FEMALE; USB TYPE-C RECEPTACLE; THROUGH HOLE; DX07 SERIES; RIGHT ANGLE; 24PINS |
+| 53 | 1 | PCB | EPCB | MAX | MAXIM | PCB | PCB:MAX |
 
 ## MAX20342 EV Kit Schematic Diagrams
 
@@ -560,9 +560,9 @@ MAX20342 EV Kit PCB Layout-Silkscreen Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/20            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

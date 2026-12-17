@@ -7,20 +7,20 @@ The HS I 2 C-compatible module is a reference solution for implementing an inter
 
 The HS I 2 C-compatible module is provided as part of selected Maxim evaluation systems. The main purpose of  the  HS  I 2 C-compatible  module  is  the  evaluation  of Maxim products. The use of the HS I 2 C-compatible module as a development board or any other use not described in selected Maxim evaluation kit (EV kit)/ evaluation system (EV system) data sheets is not supported by Maxim.
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                       |
-|-------------------------|-------|-------------------------------------------------------------------|
-| C1-C15, C19, C20, C21   |    18 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104KT |
-| C16                     |     1 | 1µF ±20%, 10V X5R ceramic capacitor (0805) TDK C2012X5R1A105M     |
-| C17                     |     1 | 10µF ±20%, 25V X5R ceramic capacitor (1210) TDK C3225X5R1E106M    |
-| C18                     |     1 | 100µF, 6.3V, 45m Ω low-ESR POSCAP (D2) Sanyo 6TPC100M             |
-| D1                      |     1 | 1A, 30V Schottky diode Nihon EP10QY03                             |
-| FB1, FB2                |     2 | Surface-mount ferrite beads (0603) TDK MMZ1608B601C               |
-| J1                      |     1 | Not installed,10-pin, 2 x 5 header                                |
-| J2                      |     1 | 20-pin, 2 x 10 male right-angle connector                         |
-| J3                      |     1 | 2 x 20 right-angle female connector                               |
-| JU1, JU2, JU5           |     3 | 3-pin headers                                                     |
-| JU3, JU4, JU6, JU7, JU8 |     5 | 2-pin headers                                                     |
-| L1                      |     1 | 10µH inductor Sumida CDRH6D28-100NC                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C15, C19, C20, C21 | 18 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104KT |
+| C16 | 1 | 1µF ±20%, 10V X5R ceramic capacitor (0805) TDK C2012X5R1A105M |
+| C17 | 1 | 10µF ±20%, 25V X5R ceramic capacitor (1210) TDK C3225X5R1E106M |
+| C18 | 1 | 100µF, 6.3V, 45m Ω low-ESR POSCAP (D2) Sanyo 6TPC100M |
+| D1 | 1 | 1A, 30V Schottky diode Nihon EP10QY03 |
+| FB1, FB2 | 2 | Surface-mount ferrite beads (0603) TDK MMZ1608B601C |
+| J1 | 1 | Not installed,10-pin, 2 x 5 header |
+| J2 | 1 | 20-pin, 2 x 10 male right-angle connector |
+| J3 | 1 | 2 x 20 right-angle female connector |
+| JU1, JU2, JU5 | 3 | 3-pin headers |
+| JU3, JU4, JU6, JU7, JU8 | 5 | 2-pin headers |
+| L1 | 1 | 10µH inductor Sumida CDRH6D28-100NC |
 
 ## Features
 
@@ -34,25 +34,25 @@ The HS I 2 C-compatible module is provided as part of selected Maxim evaluation 
 
 ## Ordering Information
 
-| PART NUMBER   | INTERFACE TYPE                         |
-|---------------|----------------------------------------|
-| HSI2CMOD      | HS/Fast/Standard-Mode I 2 C-Compatible |
+| PART NUMBER | INTERFACE TYPE |
+| - | - |
+| HSI2CMOD | HS/Fast/Standard-Mode I 2 C-Compatible |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| R1, R2        |     2 | 1.5k Ω ±5% resistors (1206) (suitable for a 2-wire bus capacitance of ≤ 200pF)         |
-| R3, R4, R7    |     3 | 0 Ω ±5% resistors (1206)                                                               |
-| R5            |     1 | 165k Ω ±1% resistor (0603)                                                             |
-| R6            |     1 | 100k Ω ±1% resistor (0603)                                                             |
-| SW1           |     1 | DIP switch default: SW: 1-4 (ON) SW: 2-3 (ON)                                          |
-| U1            |     1 | Altera EPM3256AQC208-10 (208-pin PQFP)                                                 |
-| U2            |     1 | Step-down regulator (8-pin µMAX) Maxim MAX1776EUA                                      |
-| U3            |     1 | 40MHzcrystal oscillator (half-size DIP) Oscilent 320-40.0M-5E-TTS                      |
-| U4            |     1 | Tri-state logic buffer (5-pin SOT23) Fairchild Semiconductor NC7SZ126M5X               |
-| U5, U6, U7    |     3 | Schmitt trigger input-logic inverters (5-pin SOT23) Fairchild Semiconductor NC7SZ14M5X |
-| None          |     5 | Shunts                                                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R2 | 2 | 1.5k Ω ±5% resistors (1206) (suitable for a 2-wire bus capacitance of ≤ 200pF) |
+| R3, R4, R7 | 3 | 0 Ω ±5% resistors (1206) |
+| R5 | 1 | 165k Ω ±1% resistor (0603) |
+| R6 | 1 | 100k Ω ±1% resistor (0603) |
+| SW1 | 1 | DIP switch default: SW: 1-4 (ON) SW: 2-3 (ON) |
+| U1 | 1 | Altera EPM3256AQC208-10 (208-pin PQFP) |
+| U2 | 1 | Step-down regulator (8-pin µMAX) Maxim MAX1776EUA |
+| U3 | 1 | 40MHzcrystal oscillator (half-size DIP) Oscilent 320-40.0M-5E-TTS |
+| U4 | 1 | Tri-state logic buffer (5-pin SOT23) Fairchild Semiconductor NC7SZ126M5X |
+| U5, U6, U7 | 3 | Schmitt trigger input-logic inverters (5-pin SOT23) Fairchild Semiconductor NC7SZ14M5X |
+| None | 5 | Shunts |
 
 P,
 
@@ -74,16 +74,16 @@ Maxim Integrated Products
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE          | WEBSITE                   |
-|-------------------------|----------------|---------------------------|
-| Altera Corporation      | 1-800-800-3753 | www.altera.com            |
-| Digital Core Design     | 48-32282-8266  | www.digitalcoredesign.com |
-| Fairchild Semiconductor | 1-888-522-5372 | www.fairchildsemi.com     |
-| Nihon                   | 81-33343-3411  | www.niec.co.jp            |
-| Oscilent                | 1-949-252-0522 | www.oscilent.com          |
-| Sanyo                   | 1-619-661-6322 | www.sanyo.com             |
-| Sumida                  | 1-847-545-6700 | www.sumida.com            |
-| TDK                     | 1-847-803-6100 | www.component.tdk.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Altera Corporation | 1-800-800-3753 | www.altera.com |
+| Digital Core Design | 48-32282-8266 | www.digitalcoredesign.com |
+| Fairchild Semiconductor | 1-888-522-5372 | www.fairchildsemi.com |
+| Nihon | 81-33343-3411 | www.niec.co.jp |
+| Oscilent | 1-949-252-0522 | www.oscilent.com |
+| Sanyo | 1-619-661-6322 | www.sanyo.com |
+| Sumida | 1-847-545-6700 | www.sumida.com |
+| TDK | 1-847-803-6100 | www.component.tdk.com |
 
 Note: Please indicate that you are using a Maxim part when contacting these component suppliers.
 
@@ -103,61 +103,61 @@ The EPM3256AQC208-10 is from Altera's MAX3000A family of PLDs. This 256 product-
 
 ## Table 1. I 2 C-Compatible Logic-Supply Selection
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                     |
-|----------|------------------|---------------------------------|
-| JU1      | 1-2              | 3.3V I 2 C-compatible interface |
-| JU1      | 2-3*             | 5V I 2 C-compatible interface   |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | 3.3V I 2 C-compatible interface |
+| JU1 | 2-3* | 5V I 2 C-compatible interface |
 
 ## Table 2. Crystal Oscillator Enable
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                    |
-|----------|------------------|--------------------------------|
-| JU2      | 1-2*             | Enable the crystal oscillator  |
-| JU2      | 2-3              | Disable the crystal oscillator |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 | 1-2* | Enable the crystal oscillator |
+| JU2 | 2-3 | Disable the crystal oscillator |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ## Table 3. GPIOA
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION      |
-|----------|------------------|------------------|
-| JU3      | ON               | Do not use       |
-| JU3      | OFF*             | Disconnect GPIOA |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU3 | ON | Do not use |
+| JU3 | OFF* | Disconnect GPIOA |
 
 ## Table 4. GPIOB
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION      |
-|----------|------------------|------------------|
-| JU4      | ON               | Do not use       |
-| JU4      | OFF*             | Disconnect GPIOB |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU4 | ON | Do not use |
+| JU4 | OFF* | Disconnect GPIOB |
 
 ## Table 5. Global PLD Clear (GCLR)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION           |
-|----------|------------------|-----------------------|
-| JU5      | 1-2              | Reset the PLD         |
-| JU5      | 2-3*             | Normal operation mode |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU5 | 1-2 | Reset the PLD |
+| JU5 | 2-3* | Normal operation mode |
 
 ## Table 6. Active-High RD-Line Option
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                     |
-|----------|------------------|-------------------------------------------------------------------------------------------------|
-| JU6      | ON               | The RD line to connector J3 pin 9 (J3-9) is active high; remove U5                              |
-| JU6      | OFF*             | The RD line to connector J3 pin 9 (J3-9) is active low; U5 must be present for proper operation |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU6 | ON | The RD line to connector J3 pin 9 (J3-9) is active high; remove U5 |
+| JU6 | OFF* | The RD line to connector J3 pin 9 (J3-9) is active low; U5 must be present for proper operation |
 
 ## Table 7. Active-High CS-Line Option
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                       |
-|----------|------------------|---------------------------------------------------------------------------------------------------|
-| JU7      | ON               | The CS line to connector J3 pin 11 (J3-11) is active high; remove U6                              |
-| JU7      | OFF*             | The CS line to connector J3 pin 11 (J3-11) is active low; U6 must be present for proper operation |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU7 | ON | The CS line to connector J3 pin 11 (J3-11) is active high; remove U6 |
+| JU7 | OFF* | The CS line to connector J3 pin 11 (J3-11) is active low; U6 must be present for proper operation |
 
 ## Table 8. Active-High WR-Line Option
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                       |
-|----------|------------------|---------------------------------------------------------------------------------------------------|
-| JU8      | ON               | The WR line to connector J3 pin 10 (J3-10) is active high; remove U7                              |
-| JU8      | OFF*             | The WR line to connector J3 pin 10 (J3-10) is active low; U7 must be present for proper operation |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU8 | ON | The WR line to connector J3 pin 10 (J3-10) is active high; remove U7 |
+| JU8 | OFF* | The WR line to connector J3 pin 10 (J3-10) is active low; U7 must be present for proper operation |
 
 <!-- image -->
 

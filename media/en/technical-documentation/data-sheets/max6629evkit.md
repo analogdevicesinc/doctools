@@ -7,24 +7,24 @@ Windows 95/98/2000 ® -compatible software provides a user-friendly interface to
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                       |
-|---------------|-------|-------------------------------------------------------------------------------------------------------------------|
-| C1, C4        |     2 | 0.1µF, 16V X7R ceramic capacitors (0603) Taiyo Yuden EMK107BJ104KA, Murata GRM39X7R104K016, or TDK C1608X7R1C104K |
-| C2            |     1 | 0.1µF, 50V X7R ceramic capacitor (0805) Taiyo Yuden UMK212BJ104KG, Murata GRM40X7R104K050, or TDK C2012X7R1H104K  |
-| C3            |     1 | 2.2µF, 16V X7R ceramic capacitor (1206) Taiyo Yuden EMK316BJ225ML, Murata GRM426X7R225K016, or TDK C3216X7R1C225M |
-| J1            |     1 | DB25 male right-angle connector                                                                                   |
-| JU1-JU6       |     0 | Not installed                                                                                                     |
-| U1            |     1 | MAX6629MUT                                                                                                        |
-| U2            |     1 | MAX1615EUK                                                                                                        |
-| U3            |     1 | 74HCT04 hex inverter                                                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4 | 2 | 0.1µF, 16V X7R ceramic capacitors (0603) Taiyo Yuden EMK107BJ104KA, Murata GRM39X7R104K016, or TDK C1608X7R1C104K |
+| C2 | 1 | 0.1µF, 50V X7R ceramic capacitor (0805) Taiyo Yuden UMK212BJ104KG, Murata GRM40X7R104K050, or TDK C2012X7R1H104K |
+| C3 | 1 | 2.2µF, 16V X7R ceramic capacitor (1206) Taiyo Yuden EMK316BJ225ML, Murata GRM426X7R225K016, or TDK C3216X7R1C225M |
+| J1 | 1 | DB25 male right-angle connector |
+| JU1-JU6 | 0 | Not installed |
+| U1 | 1 | MAX6629MUT |
+| U2 | 1 | MAX1615EUK |
+| U3 | 1 | 74HCT04 hex inverter |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
-| Murata      | 814-237-1431 | 814-238-0490 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Murata | 814-237-1431 | 814-238-0490 |
 | Taiyo Yuden | 408-573-4150 | 408-573-4159 |
-| TDK         | 847-803-6100 | 847-803-6296 |
+| TDK | 847-803-6100 | 847-803-6296 |
 
 Windows is a registered trademark of Microsoft Corp. SPI is a trademark of Motorola, Inc.
 
@@ -41,9 +41,9 @@ Windows is a registered trademark of Microsoft Corp. SPI is a trademark of Motor
 
 ## Ordering Information
 
-| PART          | TEMP. RANGE   | IC PACKAGE   |
-|---------------|---------------|--------------|
-| MAX6629EVKIT* | 0°C to +70°C  | 6 SOT23      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX6629EVKIT* | 0°C to +70°C | 6 SOT23 |
 
 ## Quick Start
 

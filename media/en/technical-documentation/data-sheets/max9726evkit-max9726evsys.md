@@ -11,13 +11,13 @@ The MAX9726 evaluation kit is a fully assembled and tested PCB that evaluates th
 
 The Maxim CMAXQUSB command module provides the I 2 C/SMBus interface and is connected to the computer through the universal serial bus (USB) port. The MAX9726 EV kit software provides a graphical user interface (GUI) for exercising the MAX9726 features.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                |
-|---------------|-------|--------------------------------------------------------------------------------------------|
-| C1-C5, C8, C9 |     7 | 1µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K Taiyo Yuden LMK107BJ105KA   |
-| C6, C7        |     2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K Taiyo Yuden EMK107BJ104KA |
-| C10           |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J106M                            |
-| J1            |     1 | 3.5mm stereo jack                                                                          |
-| J2            |     1 | 2 x 10 right-angle receptacle                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C5, C8, C9 | 7 | 1µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K Taiyo Yuden LMK107BJ105KA |
+| C6, C7 | 2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K Taiyo Yuden EMK107BJ104KA |
+| C10 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J106M |
+| J1 | 1 | 3.5mm stereo jack |
+| J2 | 1 | 2 x 10 right-angle receptacle |
 
 Windows is a registered trademark of Microsoft Corp. SMBus is a trademark of Intel Corp.
 
@@ -33,34 +33,34 @@ Windows is a registered trademark of Microsoft Corp. SMBus is a trademark of Int
 
 ## Ordering Information
 
-| PART         | TEMP RANGE          | IC PACKAGE          | COMMAND MODULE              |
-|--------------|---------------------|---------------------|-----------------------------|
-| 0°C to +70°C |                     | 20 TQFN (4mm x 4mm) | MAX9726EVKIT + Not included |
-| 0°C to +70°C | 20 TQFN (4mm x 4mm) |                     | MAX9726EVCMAXQU CMAXQUSB    |
+| PART | TEMP RANGE | IC PACKAGE | COMMAND MODULE |
+| - | - | - | - |
+| 0°C to +70°C |  | 20 TQFN (4mm x 4mm) | MAX9726EVKIT + Not included |
+| 0°C to +70°C | 20 TQFN (4mm x 4mm) |  | MAX9726EVCMAXQU CMAXQUSB |
 
 Note: The Maxim CMAXQUSB command module is required when using the MAX9726 EV kit software.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                           |
-|---------------|-------|---------------------------------------|
-| JU1           |     1 | 2-pin header                          |
-| R1, R3        |     2 | 47k Ω ±5% resistors (0603)            |
-| R2, R4        |     2 | 22k Ω ±5% resistors (0603)            |
-| R5, R6        |     0 | Not installed, resistors (0603)       |
-| R7-R10        |     4 | 10k Ω ±1% resistors (0603)            |
-| R11           |     1 | 100k Ω ±5% resistor (0603)            |
-| TP1, TP2      |     2 | Miniature test points                 |
-| U1            |     1 | MAX9726AETP+ (20-pin TQFN, 4mm x 4mm) |
-| -             |     1 | Shunt                                 |
-| -             |     1 | MAX9726EVKIT+ PCB                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1 | 1 | 2-pin header |
+| R1, R3 | 2 | 47k Ω ±5% resistors (0603) |
+| R2, R4 | 2 | 22k Ω ±5% resistors (0603) |
+| R5, R6 | 0 | Not installed, resistors (0603) |
+| R7-R10 | 4 | 10k Ω ±1% resistors (0603) |
+| R11 | 1 | 100k Ω ±5% resistor (0603) |
+| TP1, TP2 | 2 | Miniature test points |
+| U1 | 1 | MAX9726AETP+ (20-pin TQFN, 4mm x 4mm) |
+| - | 1 | Shunt |
+| - | 1 | MAX9726EVKIT+ PCB |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | WEBSITE               |
-|-------------|--------------|-----------------------|
-| Taiyo Yuden | 408-573-4150 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Taiyo Yuden | 408-573-4150 | www.t-yuden.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9726 when contacting these component suppliers.
 
@@ -163,10 +163,10 @@ The MAX9726 can also be placed in a low-power shutdown mode through jumper JU1 (
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION          | SHDN PIN                     | MAX9726 OUTPUT   |
-|-------------------------|------------------------------|------------------|
-| Not installed (default) | Connected to VDD through R11 | Enabled          |
-| Installed               | Connected to GND             | Disabled         |
+| SHUNT LOCATION | SHDN PIN | MAX9726 OUTPUT |
+| - | - | - |
+| Not installed (default) | Connected to VDD through R11 | Enabled |
+| Installed | Connected to GND | Disabled |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -115,49 +115,49 @@ Information  furnished  by  Analog  Devices  is  believed  to  be  accurate  and
 
 ## TABLE OF CONTENTS
 
-| Features ..............................................................................................                                                                                                                         | 1     |
-|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|
-| Applications.......................................................................................                                                                                                                             | 1     |
-| Functional Block Diagram.................................................................                                                                                                                                       | 1     |
-| Revision History ...............................................................................                                                                                                                                | 2     |
-| General Description.........................................................................                                                                                                                                    | 3     |
-| Product Highlights ...........................................................................                                                                                                                                  | 3     |
-| Specifications.....................................................................................                                                                                                                             | 4     |
-| Operating Conditions and Electrical Characteristics..............                                                                                                                                                               | 4     |
-| Embedded Flash Specifications..................................................                                                                                                                                                 | 4     |
-| Power Supply Current Specifications.........................................                                                                                                                                                    | 5     |
-| ADCSpecifications....................................................................                                                                                                                                           | 10    |
-| Temperature Sensor Specifications ..........................................                                                                                                                                                    | 11    |
-| System Clocks .............................................................................                                                                                                                                     | 12    |
-| Timing Specifications ................................................................                                                                                                                                          | 13    |
-| Absolute Maximum Ratings..........................................................                                                                                                                                              | 20    |
-| Thermal Resistance ....................................................................                                                                                                                                         | 20    |
-| ESD Caution................................................................................                                                                                                                                     | 20    |
-| Pin Configuration and Function Descriptions...........................                                                                                                                                                          | 21    |
-| Typical Performance Characteristics ...........................................                                                                                                                                                 | 26    |
-| REVISION HISTORY 4/2019-Rev. 0 to Rev.A Change to Crystal                                                                                                                                                                       |       |
+| Features .............................................................................................. | 1 |
+| - | - |
+| Applications....................................................................................... | 1 |
+| Functional Block Diagram................................................................. | 1 |
+| Revision History ............................................................................... | 2 |
+| General Description......................................................................... | 3 |
+| Product Highlights ........................................................................... | 3 |
+| Specifications..................................................................................... | 4 |
+| Operating Conditions and Electrical Characteristics.............. | 4 |
+| Embedded Flash Specifications.................................................. | 4 |
+| Power Supply Current Specifications......................................... | 5 |
+| ADCSpecifications.................................................................... | 10 |
+| Temperature Sensor Specifications .......................................... | 11 |
+| System Clocks ............................................................................. | 12 |
+| Timing Specifications ................................................................ | 13 |
+| Absolute Maximum Ratings.......................................................... | 20 |
+| Thermal Resistance .................................................................... | 20 |
+| ESD Caution................................................................................ | 20 |
+| Pin Configuration and Function Descriptions........................... | 21 |
+| Typical Performance Characteristics ........................................... | 26 |
+| REVISION HISTORY 4/2019-Rev. 0 to Rev.A Change to Crystal |  |
 | Equivalent Series Resistance Parameter, Table 10 ............................................................................................ Updated Outline Dimensions....................................................... | 12 45 |
 
-| Theory of Operation ......................................................................    |   28 |
-|-----------------------------------------------------------------------------------------------|------|
-| ARMCortex-M4F Processor....................................................                   |   28 |
-| Memory Architecture ................................................................          |   29 |
-| System Integration Features......................................................             |   30 |
-| On-Chip Peripheral Features....................................................               |   35 |
-| Development Support................................................................           |   36 |
-| Reference Designs ......................................................................      |   36 |
-| Security Features Disclaimer ....................................................             |   36 |
-| MCUTest Conditions................................................................            |   36 |
-| Driver Types................................................................................  |   36 |
-| EEMBC ULPMark™-CP Score..................................................                     |   37 |
-| GPIO Multiplexing.........................................................................    |   38 |
-| Applications Information..............................................................        |   40 |
-| Silicon Anomaly ............................................................................. |   43 |
-| ADuCM4050 Functionality Issues...........................................                     |   43 |
-| Functionality Issues....................................................................      |   43 |
-| Section 1. ADuCM4050 Functionality Issues.........................                            |   44 |
-| Outline Dimensions.......................................................................     |   45 |
-| Ordering Guide ..........................................................................     |   46 |
+| Theory of Operation ...................................................................... | 28 |
+| - | - |
+| ARMCortex-M4F Processor.................................................... | 28 |
+| Memory Architecture ................................................................ | 29 |
+| System Integration Features...................................................... | 30 |
+| On-Chip Peripheral Features.................................................... | 35 |
+| Development Support................................................................ | 36 |
+| Reference Designs ...................................................................... | 36 |
+| Security Features Disclaimer .................................................... | 36 |
+| MCUTest Conditions................................................................ | 36 |
+| Driver Types................................................................................ | 36 |
+| EEMBC ULPMark™-CP Score.................................................. | 37 |
+| GPIO Multiplexing......................................................................... | 38 |
+| Applications Information.............................................................. | 40 |
+| Silicon Anomaly ............................................................................. | 43 |
+| ADuCM4050 Functionality Issues........................................... | 43 |
+| Functionality Issues.................................................................... | 43 |
+| Section 1. ADuCM4050 Functionality Issues......................... | 44 |
+| Outline Dimensions....................................................................... | 45 |
+| Ordering Guide .......................................................................... | 46 |
 
 6/2018-Revision 0: Initial Version
 
@@ -200,29 +200,29 @@ To support low dynamic and hibernate power management, the ADuCM4050 MCU provide
 
 Table 1.
 
-| Parameter                         | Symbol     |   Min |   Typ |   Max | Unit   | Test Conditions/Comments                                                         |
-|-----------------------------------|------------|-------|-------|-------|--------|----------------------------------------------------------------------------------|
-| EXTERNALBATTERYSUPPLYVOLTAGE 1, 2 | V BAT      |  1.74 |   3.0 |   3.6 | V      |                                                                                  |
-| INPUTVOLTAGE                      |            |       |       |       |        |                                                                                  |
-| High Level                        | V IH       |   2.5 |       |       | V      | V BAT = 3.6V                                                                     |
-| Low Level                         | V IL       |       |       |  0.45 | V      | V BAT = 1.74V                                                                    |
-| ADC SUPPLY VOLTAGE                | V BAT_ADC  |  1.74 |   3.0 |   3.6 | V      |                                                                                  |
-| OUTPUTVOLTAGE 3                   |            |       |       |       |        |                                                                                  |
-| High Level                        | V OH       |   1.4 |       |       | V      | V BAT = 1.74 V, I OH = -1.0mA                                                    |
-| Low Level                         | V OL       |       |       |   0.4 | V      | V BAT = 1.74 V, I OL = 1.0mA                                                     |
-| INPUT CURRENT PULL-UP 4           |            |       |       |       |        |                                                                                  |
-| High Level                        | I IHPU     |       |  0.01 |   0.2 | µA     | V BAT = 3.6 V,V IN = 3.6V                                                        |
-| Low Level                         | I ILPU     |       |       |   100 | µA     | V BAT = 3.6 V,V IN = 0V                                                          |
-| THREE-STATE LEAKAGE CURRENT       |            |       |       |       |        |                                                                                  |
-| High Level 5                      | I OZH      |       |  0.01 |  0.15 | µA     | V BAT = 3.6 V,V IN = 3.6V                                                        |
-| Pull-Up 6                         | I OZHPU    |       |       |  0.30 | µA     | V BAT = 3.6 V,V IN = 3.6V                                                        |
-| Pull-Down 7                       | I OZHPD    |       |       |   100 | µA     | V BAT = 3.6 V,V IN = 3.6V                                                        |
-| Low Level 5                       | I OZL      |       |  0.01 |  0.15 | µA     | V BAT = 3.6 V,V IN = 0V                                                          |
-| Pull-Up 6                         | I OZLPU    |       |       |   100 | µA     | V BAT = 3.6 V,V IN = 0V                                                          |
-| Pull-Down 7                       | I OZLPD    |       |       |  0.15 | µA     | V BAT = 3.6 V,V IN = 0V                                                          |
-| INPUT CAPACITANCE                 | C IN       |       |    10 |       | pF     | T J = 25°C                                                                       |
-| V BAT POWER-ONRESET               | V VBAT_POR |  1.49 |  1.59 |  1.64 | V      | Power-on reset level onV BAT ; trip point is detected when battery is decaying 8 |
-| JunctionTemperature               | T J        |   -40 |       |   +85 | °C     | T AMBIENT = -40°C to +85°C                                                       |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| EXTERNALBATTERYSUPPLYVOLTAGE 1, 2 | V BAT | 1.74 | 3.0 | 3.6 | V |  |
+| INPUTVOLTAGE |  |  |  |  |  |  |
+| High Level | V IH | 2.5 |  |  | V | V BAT = 3.6V |
+| Low Level | V IL |  |  | 0.45 | V | V BAT = 1.74V |
+| ADC SUPPLY VOLTAGE | V BAT_ADC | 1.74 | 3.0 | 3.6 | V |  |
+| OUTPUTVOLTAGE 3 |  |  |  |  |  |  |
+| High Level | V OH | 1.4 |  |  | V | V BAT = 1.74 V, I OH = -1.0mA |
+| Low Level | V OL |  |  | 0.4 | V | V BAT = 1.74 V, I OL = 1.0mA |
+| INPUT CURRENT PULL-UP 4 |  |  |  |  |  |  |
+| High Level | I IHPU |  | 0.01 | 0.2 | µA | V BAT = 3.6 V,V IN = 3.6V |
+| Low Level | I ILPU |  |  | 100 | µA | V BAT = 3.6 V,V IN = 0V |
+| THREE-STATE LEAKAGE CURRENT |  |  |  |  |  |  |
+| High Level 5 | I OZH |  | 0.01 | 0.15 | µA | V BAT = 3.6 V,V IN = 3.6V |
+| Pull-Up 6 | I OZHPU |  |  | 0.30 | µA | V BAT = 3.6 V,V IN = 3.6V |
+| Pull-Down 7 | I OZHPD |  |  | 100 | µA | V BAT = 3.6 V,V IN = 3.6V |
+| Low Level 5 | I OZL |  | 0.01 | 0.15 | µA | V BAT = 3.6 V,V IN = 0V |
+| Pull-Up 6 | I OZLPU |  |  | 100 | µA | V BAT = 3.6 V,V IN = 0V |
+| Pull-Down 7 | I OZLPD |  |  | 0.15 | µA | V BAT = 3.6 V,V IN = 0V |
+| INPUT CAPACITANCE | C IN |  | 10 |  | pF | T J = 25°C |
+| V BAT POWER-ONRESET | V VBAT_POR | 1.49 | 1.59 | 1.64 | V | Power-on reset level onV BAT ; trip point is detected when battery is decaying 8 |
+| JunctionTemperature | T J | -40 |  | +85 | °C | T AMBIENT = -40°C to +85°C |
 
 - 5  Applies to the three-state pins: P0\_00 to P0\_05, P0\_08 to P0\_15, P1\_00 to P1\_15, P2\_00 to P2\_15, P3\_00 to P3\_03.
 - 6  Applies to the three-state pins with pull-ups: P0\_00 to P0\_05, P0\_07 to P0\_15, P1\_00 to P1\_15, P2\_00 to P2\_15, and P3\_00 to P3\_03.
@@ -235,11 +235,11 @@ Table 1.
 
 Table 2.
 
-| Parameter      | Symbol   |    Min |   Typ | Max   | Unit   | Test Conditions/Comments   |
-|----------------|----------|--------|-------|-------|--------|----------------------------|
-| FLASH          |          |        |       |       |        |                            |
-| Endurance      |          | 10,000 |       |       | Cycles |                            |
-| Data Retention |          |        |    10 |       | Years  |                            |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| FLASH |  |  |  |  |  |  |
+| Endurance |  | 10,000 |  |  | Cycles |  |
+| Data Retention |  |  | 10 |  | Years |  |
 
 ## POWER SUPPLY CURRENT SPECIFICATIONS
 
@@ -247,35 +247,35 @@ Active Mode
 
 Table 3.
 
-| Parameter       |   Typ 1 |   Max 2 | Unit   | Test Conditions/Comments                                                                                                     |
-|-----------------|---------|---------|--------|------------------------------------------------------------------------------------------------------------------------------|
-| ACTIVEMODE 3    |         |         |        | CurrentconsumptionwhenV BAT =3.0V                                                                                            |
-| Buck Enabled    |    1.27 |    2.71 | mA     | Codeexecuting from flash, cache enabled, system peripheral clock (PCLK) disabled, advancedhighperformanceclock(HCLK)=26MHz 4 |
-|                 |    1.83 |    3.28 | mA     | Codeexecuting from flash, cache disabled,PCLK disabled,HCLK=26MHz 4                                                          |
-|                 |    1.40 |    2.84 | mA     | Codeexecuting from flash, cache enabled,PCLK=26MHz, HCLK=26MHz 4                                                             |
-|                 |    1.97 |    3.41 | mA     | Codeexecuting from flash, cache disabled,PCLK=26MHz,HCLK=26MHz 4                                                             |
-|                 |    2.33 |    3.78 | mA     | Codeexecuting from flash, cache enabled, PCLK disabled,HCLK=52MHz 5                                                          |
-|                 |    2.94 |    4.39 | mA     | Codeexecuting from flash, cache disabled,PCLK disabled,HCLK=52MHz 5                                                          |
-|                 |    2.59 |    4.04 | mA     | Codeexecutingfromflash,cacheenabled,PCLK=52MHz,HCLK=52MHz 5                                                                  |
-|                 |    3.21 |    4.65 | mA     | Codeexecuting from flash, cache disabled,PCLK=52MHz,HCLK=52MHz 5                                                             |
-|                 |    1.43 |    2.87 | mA     | CodeexecutingfromSRAM,PCLK disabled,HCLK=26MHz 4                                                                             |
-|                 |    1.56 |    3.00 | mA     | CodeexecutingfromSRAM,PCLK=26MHz,HCLK=26MHz 4                                                                                |
-|                 |    2.64 |    4.09 | mA     | CodeexecutingfromSRAM,PCLK disabled,HCLK=52MHz 5                                                                             |
-|                 |    2.90 |    4.35 | mA     | CodeexecutingfromSRAM,PCLK=52MHz,HCLK=52MHz 5                                                                                |
-| Dynamic Current |      41 |         | µA/MHz | Codeexecuting from flash, cache enabled                                                                                      |
-| Buck Disabled   |    2.34 |    4.78 | mA     | Codeexecuting from flash, cache enabled, PCLK disabled,HCLK=26MHz 4                                                          |
-|                 |    3.38 |    5.82 | mA     | Codeexecuting from flash, cache disabled,PCLK disabled,HCLK=26MHz 4                                                          |
-|                 |    2.60 |    5.04 | mA     | Codeexecutingfromflash,cacheenabled,PCLK=26MHz,HCLK=26MHz 4                                                                  |
-|                 |    3.65 |    6.09 | mA     | Codeexecuting from flash, cache disabled,PCLK=26MHz,HCLK=26MHz 4                                                             |
-|                 |    4.46 |    6.90 | mA     | Codeexecuting from flash, cache enabled, PCLK disabled,HCLK=52MHz 5                                                          |
-|                 |    5.61 |    8.05 | mA     | Codeexecuting from flash, cache disabled,PCLK disabled,HCLK=52MHz 5                                                          |
-|                 |    4.98 |    7.42 | mA     | Codeexecutingfromflash,cacheenabled,PCLK=52MHz,HCLK=52MHz 5                                                                  |
-|                 |    6.14 |    8.58 | mA     | Codeexecuting from flash, cache disabled,PCLK=52MHz,HCLK=52MHz 5                                                             |
-|                 |    2.66 |    5.10 | mA     | CodeexecutingfromSRAM,PCLK disabled,HCLK=26MHz 4                                                                             |
-|                 |    2.92 |    5.36 | mA     | CodeexecutingfromSRAM,PCLK=26MHz,HCLK=26MHz 4                                                                                |
-|                 |    5.08 |    7.52 | mA     | CodeexecutingfromSRAM,PCLK disabled,HCLK=52MHz 5                                                                             |
-|                 |    5.60 |    8.04 | mA     | CodeexecutingfromSRAM,PCLK=52MHz,HCLK=52MHz 5                                                                                |
-| Dynamic Current |      82 |         | µA/MHz | Codeexecuting from flash, cache enabled                                                                                      |
+| Parameter | Typ 1 | Max 2 | Unit | Test Conditions/Comments |
+| - | - | - | - | - |
+| ACTIVEMODE 3 |  |  |  | CurrentconsumptionwhenV BAT =3.0V |
+| Buck Enabled | 1.27 | 2.71 | mA | Codeexecuting from flash, cache enabled, system peripheral clock (PCLK) disabled, advancedhighperformanceclock(HCLK)=26MHz 4 |
+|  | 1.83 | 3.28 | mA | Codeexecuting from flash, cache disabled,PCLK disabled,HCLK=26MHz 4 |
+|  | 1.40 | 2.84 | mA | Codeexecuting from flash, cache enabled,PCLK=26MHz, HCLK=26MHz 4 |
+|  | 1.97 | 3.41 | mA | Codeexecuting from flash, cache disabled,PCLK=26MHz,HCLK=26MHz 4 |
+|  | 2.33 | 3.78 | mA | Codeexecuting from flash, cache enabled, PCLK disabled,HCLK=52MHz 5 |
+|  | 2.94 | 4.39 | mA | Codeexecuting from flash, cache disabled,PCLK disabled,HCLK=52MHz 5 |
+|  | 2.59 | 4.04 | mA | Codeexecutingfromflash,cacheenabled,PCLK=52MHz,HCLK=52MHz 5 |
+|  | 3.21 | 4.65 | mA | Codeexecuting from flash, cache disabled,PCLK=52MHz,HCLK=52MHz 5 |
+|  | 1.43 | 2.87 | mA | CodeexecutingfromSRAM,PCLK disabled,HCLK=26MHz 4 |
+|  | 1.56 | 3.00 | mA | CodeexecutingfromSRAM,PCLK=26MHz,HCLK=26MHz 4 |
+|  | 2.64 | 4.09 | mA | CodeexecutingfromSRAM,PCLK disabled,HCLK=52MHz 5 |
+|  | 2.90 | 4.35 | mA | CodeexecutingfromSRAM,PCLK=52MHz,HCLK=52MHz 5 |
+| Dynamic Current | 41 |  | µA/MHz | Codeexecuting from flash, cache enabled |
+| Buck Disabled | 2.34 | 4.78 | mA | Codeexecuting from flash, cache enabled, PCLK disabled,HCLK=26MHz 4 |
+|  | 3.38 | 5.82 | mA | Codeexecuting from flash, cache disabled,PCLK disabled,HCLK=26MHz 4 |
+|  | 2.60 | 5.04 | mA | Codeexecutingfromflash,cacheenabled,PCLK=26MHz,HCLK=26MHz 4 |
+|  | 3.65 | 6.09 | mA | Codeexecuting from flash, cache disabled,PCLK=26MHz,HCLK=26MHz 4 |
+|  | 4.46 | 6.90 | mA | Codeexecuting from flash, cache enabled, PCLK disabled,HCLK=52MHz 5 |
+|  | 5.61 | 8.05 | mA | Codeexecuting from flash, cache disabled,PCLK disabled,HCLK=52MHz 5 |
+|  | 4.98 | 7.42 | mA | Codeexecutingfromflash,cacheenabled,PCLK=52MHz,HCLK=52MHz 5 |
+|  | 6.14 | 8.58 | mA | Codeexecuting from flash, cache disabled,PCLK=52MHz,HCLK=52MHz 5 |
+|  | 2.66 | 5.10 | mA | CodeexecutingfromSRAM,PCLK disabled,HCLK=26MHz 4 |
+|  | 2.92 | 5.36 | mA | CodeexecutingfromSRAM,PCLK=26MHz,HCLK=26MHz 4 |
+|  | 5.08 | 7.52 | mA | CodeexecutingfromSRAM,PCLK disabled,HCLK=52MHz 5 |
+|  | 5.60 | 8.04 | mA | CodeexecutingfromSRAM,PCLK=52MHz,HCLK=52MHz 5 |
+| Dynamic Current | 82 |  | µA/MHz | Codeexecuting from flash, cache enabled |
 
 <!-- image -->
 
@@ -285,17 +285,17 @@ Table 3.
 
 Table 4.
 
-| Parameter       | Min   |   Typ 1 |   Max 2 | Unit   | Test Conditions/Comments          |
-|-----------------|-------|---------|---------|--------|-----------------------------------|
-| FLEXI™MODE Buck |       |         |         |        | CurrentconsumptionwhenV BAT =3.0V |
-| Enabled         |       |    0.40 |    1.85 | mA     | PCLK disabled,HCLK=26MHz          |
-|                 |       |    0.54 |    1.98 | mA     | PCLK=26MHz,HCLK=26MHz             |
-|                 |       |    0.62 |    2.06 | mA     | PCLK disabled,HCLK=52MHz          |
-|                 |       |    0.88 |    2.33 | mA     | PCLK=52MHz,HCLK=52MHz             |
-| Buck Disabled   |       |    0.62 |    3.06 | mA     | PCLK disabled,HCLK=26MHz          |
-|                 |       |    0.88 |    3.32 | mA     | PCLK=26MHz,HCLK=26MHz             |
-|                 |       |    1.04 |    3.48 | mA     | PCLK disabled,HCLK=52MHz          |
-|                 |       |    1.57 |    4.01 | mA     | PCLK=52MHz,HCLK=52MHz             |
+| Parameter | Min | Typ 1 | Max 2 | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| FLEXI™MODE Buck |  |  |  |  | CurrentconsumptionwhenV BAT =3.0V |
+| Enabled |  | 0.40 | 1.85 | mA | PCLK disabled,HCLK=26MHz |
+|  |  | 0.54 | 1.98 | mA | PCLK=26MHz,HCLK=26MHz |
+|  |  | 0.62 | 2.06 | mA | PCLK disabled,HCLK=52MHz |
+|  |  | 0.88 | 2.33 | mA | PCLK=52MHz,HCLK=52MHz |
+| Buck Disabled |  | 0.62 | 3.06 | mA | PCLK disabled,HCLK=26MHz |
+|  |  | 0.88 | 3.32 | mA | PCLK=26MHz,HCLK=26MHz |
+|  |  | 1.04 | 3.48 | mA | PCLK disabled,HCLK=52MHz |
+|  |  | 1.57 | 4.01 | mA | PCLK=52MHz,HCLK=52MHz |
 
 ## Data Sheet
 
@@ -303,50 +303,50 @@ Table 4.
 
 Table 5.
 
-| Parameter           | Typ       | Max         | Unit   | Test Conditions/Comments                                                                                            |
-|---------------------|-----------|-------------|--------|---------------------------------------------------------------------------------------------------------------------|
-| HIBERNATEMODE 1     |           |             |        | V BAT = 1.8V                                                                                                        |
-| T J = 25°C          | 0.78      |             | µA     | Real-Time Clock 1 (RTC1) and Real-Time Clock 0 (RTC0) disabled, 16 kB SRAM retained, LFXTAL off                     |
-|                     | 0.89      |             | µA     | RTC1 and RTC0 disabled, 28 kB SRAM retained, LFXTAL off                                                             |
-|                     | 0.96      |             | µA     | RTC1 and RTC0 disabled, 48 kB SRAM retained, LFXTAL off                                                             |
-|                     | 1.06      |             | µA     | RTC1 and RTC0 disabled, 60 kB SRAM retained, LFXTAL off                                                             |
-|                     | 1.35      |             | µA     | RTC1 and RTC0 disabled, 80 kB SRAM retained, LFXTAL off                                                             |
-|                     | 1.44      |             | µA     | RTC1 and RTC0 disabled, 92 kB SRAM retained, LFXTAL off                                                             |
-|                     | 1.51      |             | µA     | RTC1 and RTC0 disabled, 112 kB SRAM retained, LFXTAL off                                                            |
-|                     | 1.60      |             | µA     | RTC1 and RTC0 disabled, 124 kB SRAM retained, LFXTAL off                                                            |
-|                     | 0.85      |             | µA     | RTC1enabled, 16kB SRAMretained, lowfrequencyRC oscillator (LFOSC) as RTC1source                                     |
-|                     | 1.66      |             | µA     | RTC1 enabled, 124 kB SRAM retained, LFOSC as RTC1 source                                                            |
-|                     | 1.08      |             | µA     | RTC1 enabled, 16 kB SRAM retained, LFXTAL as RTC1 source                                                            |
-|                     | 1.11      |             | µA     | RTC0 enabled, 16 kB SRAM retained, LFXTAL as RTC0 source                                                            |
-|                     | 1.14      |             | µA     | RTC1 and RTC0 enabled, 16 kB SRAM retained, LFXTAL as RTC1 and RTC0 source                                          |
-|                     | 1.82      |             | µA     | RTC1 enabled, 124 kB SRAM retained, LFXTAL as RTC1 source                                                           |
-|                     | 1.84      |             | µA     | RTC0 enabled, 124 kB SRAM retained, LFXTAL as RTC0 source                                                           |
-|                     | 1.87      |             | µA     | RTC1 and RTC0 enabled, 124 kB SRAM retained, LFXTAL as RTC1 and RTC0 source                                         |
-| T J = 85°C          | 2.79 3.46 | 6.90 9.00   | µA µA  | RTC1 and RTC0 disabled, 16 kB SRAM retained, LFXTAL off RTC1 and RTC0 disabled, 28 kB SRAM retained, LFXTAL off     |
-|                     | 4.73      | 12.50       | µA     | RTC1 and RTC0 disabled, 48 kB SRAM retained, LFXTAL off                                                             |
-|                     | 5.38      | 14.80       | µA     | RTC1 and RTC0 disabled, 60 kB SRAM retained, LFXTAL off                                                             |
-|                     | 6.26      | 16.70       | µA     | RTC1 and RTC0 disabled, 80 kB SRAM retained, LFXTAL off                                                             |
-|                     | 6.85      | 18.70       | µA     | RTC1 and RTC0 disabled, 92 kB SRAM retained, LFXTAL off                                                             |
-|                     | 8.12      | 22.30       | µA     | RTC1 and RTC0 disabled, 112 kB SRAM retained, LFXTAL off                                                            |
-|                     | 8.74      | 24.50       | µA     | RTC1 and RTC0 disabled, 124 kB SRAM retained, LFXTAL off                                                            |
-|                     | 2.95      | 7.30        | µA     | RTC1 enabled, 16 kB SRAM retained, LFOSC as RTC1 source                                                             |
-|                     | 8.92      | 25.50       | µA     | RTC1 enabled, 124 kB SRAM retained, LFOSC as RTC1 source                                                            |
-|                     | 3.16      | 7.77        | µA     | RTC1 enabled, 16 kB SRAM retained, LFXTAL as RTC1 source                                                            |
-|                     | 3.16      | 7.78        | µA     | RTC0 enabled, 16 kB SRAM retained, LFXTAL as RTC0 source                                                            |
-|                     | 3.22      | 7.92        | µA     | RTC1 and RTC0 enabled, 16 kB SRAM retained, LFXTAL as RTC1 and RTC0 source                                          |
-|                     | 9.07 9.10 | 25.70 25.76 | µA µA  | RTC1 enabled, 124 kB SRAM retained, LFXTAL as RTC1 source RTC0 enabled, 124 kB SRAM retained, LFXTAL as RTC0 source |
-|                     | 9.15      |             |        |                                                                                                                     |
-|                     |           | 25.91       | µA     | RTC1 and RTC0 enabled, 124 kB SRAM retained, LFXTAL as RTC1 and RTC0 source                                         |
-| SHUTDOWNMODE 1      |           |             |        | V BAT = 1.8V                                                                                                        |
-| T J = 25°C          | 0.03      |             | µA     | RTC0 disabled                                                                                                       |
-|                     | 0.37      |             | µA     | RTC0 enabled, LFXTAL as RTC0 source                                                                                 |
-| T J = 85°C          | 0.31      | 1.30        | µA     | RTC0 disabled                                                                                                       |
-|                     | 0.78      | 2.93        | µA     | RTC0 enabled, LFXTAL as RTC0 source                                                                                 |
-| FASTSHUTDOWN MODE 1 |           |             |        | V BAT = 1.8V                                                                                                        |
-| T J = 25°C          | 0.17      |             | µA     | RTC0 disabled                                                                                                       |
-|                     | 0.51      |             | µA     | RTC0 enabled, LFXTAL as RTC0 source                                                                                 |
-| T J = 85°C          | 0.47      | 1.50        | µA     | RTC0 disabled                                                                                                       |
-|                     | 0.94      | 3.53        | µA     | RTC0 enabled, LFXTAL as RTC0 source                                                                                 |
+| Parameter | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - |
+| HIBERNATEMODE 1 |  |  |  | V BAT = 1.8V |
+| T J = 25°C | 0.78 |  | µA | Real-Time Clock 1 (RTC1) and Real-Time Clock 0 (RTC0) disabled, 16 kB SRAM retained, LFXTAL off |
+|  | 0.89 |  | µA | RTC1 and RTC0 disabled, 28 kB SRAM retained, LFXTAL off |
+|  | 0.96 |  | µA | RTC1 and RTC0 disabled, 48 kB SRAM retained, LFXTAL off |
+|  | 1.06 |  | µA | RTC1 and RTC0 disabled, 60 kB SRAM retained, LFXTAL off |
+|  | 1.35 |  | µA | RTC1 and RTC0 disabled, 80 kB SRAM retained, LFXTAL off |
+|  | 1.44 |  | µA | RTC1 and RTC0 disabled, 92 kB SRAM retained, LFXTAL off |
+|  | 1.51 |  | µA | RTC1 and RTC0 disabled, 112 kB SRAM retained, LFXTAL off |
+|  | 1.60 |  | µA | RTC1 and RTC0 disabled, 124 kB SRAM retained, LFXTAL off |
+|  | 0.85 |  | µA | RTC1enabled, 16kB SRAMretained, lowfrequencyRC oscillator (LFOSC) as RTC1source |
+|  | 1.66 |  | µA | RTC1 enabled, 124 kB SRAM retained, LFOSC as RTC1 source |
+|  | 1.08 |  | µA | RTC1 enabled, 16 kB SRAM retained, LFXTAL as RTC1 source |
+|  | 1.11 |  | µA | RTC0 enabled, 16 kB SRAM retained, LFXTAL as RTC0 source |
+|  | 1.14 |  | µA | RTC1 and RTC0 enabled, 16 kB SRAM retained, LFXTAL as RTC1 and RTC0 source |
+|  | 1.82 |  | µA | RTC1 enabled, 124 kB SRAM retained, LFXTAL as RTC1 source |
+|  | 1.84 |  | µA | RTC0 enabled, 124 kB SRAM retained, LFXTAL as RTC0 source |
+|  | 1.87 |  | µA | RTC1 and RTC0 enabled, 124 kB SRAM retained, LFXTAL as RTC1 and RTC0 source |
+| T J = 85°C | 2.79 3.46 | 6.90 9.00 | µA µA | RTC1 and RTC0 disabled, 16 kB SRAM retained, LFXTAL off RTC1 and RTC0 disabled, 28 kB SRAM retained, LFXTAL off |
+|  | 4.73 | 12.50 | µA | RTC1 and RTC0 disabled, 48 kB SRAM retained, LFXTAL off |
+|  | 5.38 | 14.80 | µA | RTC1 and RTC0 disabled, 60 kB SRAM retained, LFXTAL off |
+|  | 6.26 | 16.70 | µA | RTC1 and RTC0 disabled, 80 kB SRAM retained, LFXTAL off |
+|  | 6.85 | 18.70 | µA | RTC1 and RTC0 disabled, 92 kB SRAM retained, LFXTAL off |
+|  | 8.12 | 22.30 | µA | RTC1 and RTC0 disabled, 112 kB SRAM retained, LFXTAL off |
+|  | 8.74 | 24.50 | µA | RTC1 and RTC0 disabled, 124 kB SRAM retained, LFXTAL off |
+|  | 2.95 | 7.30 | µA | RTC1 enabled, 16 kB SRAM retained, LFOSC as RTC1 source |
+|  | 8.92 | 25.50 | µA | RTC1 enabled, 124 kB SRAM retained, LFOSC as RTC1 source |
+|  | 3.16 | 7.77 | µA | RTC1 enabled, 16 kB SRAM retained, LFXTAL as RTC1 source |
+|  | 3.16 | 7.78 | µA | RTC0 enabled, 16 kB SRAM retained, LFXTAL as RTC0 source |
+|  | 3.22 | 7.92 | µA | RTC1 and RTC0 enabled, 16 kB SRAM retained, LFXTAL as RTC1 and RTC0 source |
+|  | 9.07 9.10 | 25.70 25.76 | µA µA | RTC1 enabled, 124 kB SRAM retained, LFXTAL as RTC1 source RTC0 enabled, 124 kB SRAM retained, LFXTAL as RTC0 source |
+|  | 9.15 |  |  |  |
+|  |  | 25.91 | µA | RTC1 and RTC0 enabled, 124 kB SRAM retained, LFXTAL as RTC1 and RTC0 source |
+| SHUTDOWNMODE 1 |  |  |  | V BAT = 1.8V |
+| T J = 25°C | 0.03 |  | µA | RTC0 disabled |
+|  | 0.37 |  | µA | RTC0 enabled, LFXTAL as RTC0 source |
+| T J = 85°C | 0.31 | 1.30 | µA | RTC0 disabled |
+|  | 0.78 | 2.93 | µA | RTC0 enabled, LFXTAL as RTC0 source |
+| FASTSHUTDOWN MODE 1 |  |  |  | V BAT = 1.8V |
+| T J = 25°C | 0.17 |  | µA | RTC0 disabled |
+|  | 0.51 |  | µA | RTC0 enabled, LFXTAL as RTC0 source |
+| T J = 85°C | 0.47 | 1.50 | µA | RTC0 disabled |
+|  | 0.94 | 3.53 | µA | RTC0 enabled, LFXTAL as RTC0 source |
 
 <!-- image -->
 
@@ -358,101 +358,101 @@ Table 5.
 
 Table 6.
 
-| Parameter           |   Typ |   Max | Unit   | TestConditions/Comments                                             |
-|---------------------|-------|-------|--------|---------------------------------------------------------------------|
-| HIBERNATEMODE 1     |       |       |        | V BAT =3.0V                                                         |
-| T J = 25°C          |  0.65 |       | µA     | RTC1andRTC0disabled, 16kB SRAMretained, LFXTALoff                   |
-|                     |  0.72 |       | µA     | RTC1andRTC0disabled, 28kB SRAMretained, LFXTALoff                   |
-|                     |  0.77 |       | µA     | RTC1andRTC0disabled, 48kB SRAMretained, LFXTALoff                   |
-|                     |  0.83 |       | µA     | RTC1andRTC0disabled, 60kB SRAMretained, LFXTALoff                   |
-|                     |  1.09 |       | µA     | RTC1andRTC0disabled, 80kB SRAMretained, LFXTALoff                   |
-|                     |  1.13 |       | µA     | RTC1andRTC0disabled, 92kB SRAMretained, LFXTALoff                   |
-|                     |  1.17 |       | µA     | RTC1andRTC0disabled, 112 kB SRAMretained, LFXTALoff                 |
-|                     |  1.22 |       | µA     | RTC1andRTC0disabled, 124 kB SRAMretained, LFXTALoff                 |
-|                     |  0.68 |       | µA     | RTC1enabled, 16kB SRAMretained, LFOSCas RTC1source                  |
-|                     |  1.26 |       | µA     | RTC1enabled, 124kB SRAMretained, LFOSCas RTC1source                 |
-|                     |  0.87 |       | µA     | RTC1enabled, 16kB SRAMretained, LFXTAL as RTC1source                |
-|                     |  0.95 |       | µA     | RTC0enabled, 16kB SRAMretained, LFXTAL as RTC0source                |
-|                     |  0.97 |       | µA     | RTC1andRTC0enabled, 16 kB SRAMretained, LFXTALas RTC1and RTC0source |
-|                     |  1.38 |       | µA     | RTC1enabled, 124kB SRAMretained, LFXTAL as RTC1source               |
-|                     |  1.46 |       | µA     | RTC0enabled, 124kB SRAMretained, LFXTAL as RTC0source               |
-|                     |  1.48 |       | µA     | RTC1andRTC0enabled, 124kB SRAMretained, LFXTALas RTC1and RTC0source |
-| T J = 85°C          |  2.00 |  4.60 | µA     | RTC1andRTC0disabled, 16kB SRAMretained, LFXTALoff                   |
-|                     |  2.38 |  5.70 | µA     | RTC1andRTC0disabled, 28kB SRAMretained, LFXTALoff                   |
-|                     |  2.98 |  7.80 | µA     | RTC1andRTC0disabled, 48kB SRAMretained, LFXTALoff                   |
-|                     |  3.29 |  9.00 | µA     | RTC1andRTC0disabled, 60kB SRAMretained, LFXTALoff                   |
-|                     |  4.04 | 10.06 | µA     | RTC1andRTC0disabled, 80kB SRAMretained, LFXTALoff                   |
-|                     |  4.41 | 11.80 | µA     | RTC1andRTC0disabled, 92kB SRAMretained, LFXTALoff                   |
-|                     |  4.94 | 13.70 | µA     | RTC1andRTC0disabled, 112 kB SRAMretained, LFXTALoff                 |
-|                     |  5.20 | 15.50 | µA     | RTC1andRTC0disabled, 124 kB SRAMretained, LFXTALoff                 |
-|                     |  2.11 |  5.00 | µA     | RTC1enabled, 16kB SRAMretained, LFOSCas RTC1source                  |
-|                     |  5.32 | 16.00 | µA     | RTC1enabled, 124kB SRAMretained, LFOSCas RTC1source                 |
-|                     |  2.53 |  5.75 | µA     | RTC1enabled, 16kB SRAMretained, LFXTAL as RTC1source                |
-|                     |  2.61 |  5.92 | µA     | RTC0enabled, 16kB SRAMretained, LFXTAL as RTC0source                |
-|                     |  2.64 |  5.98 | µA     | RTC1andRTC0enabled, 16 kB SRAMretained, LFXTALas RTC1and RTC0source |
-|                     |  6.03 | 16.12 | µA     | RTC1enabled, 124kB SRAMretained, LFXTAL as RTC1source               |
-|                     |  6.10 | 16.30 | µA     | RTC0enabled, 124kB SRAMretained, LFXTAL as RTC0source               |
-|                     |  6.12 | 16.37 | µA     | RTC1andRTC0enabled, 124kB SRAMretained, LFXTALas RTC1and RTC0source |
-| SHUTDOWNMODE        |       |       |        | V BAT =3.0V                                                         |
-| T J = 25°C          |  0.05 |       | µA     | RTC0disabled                                                        |
-|                     |  0.68 |       | µA     | RTC0enabled, LFXTAL as RTC0source                                   |
-| T J = 85°C          |  0.45 |  1.60 | µA     | RTC0disabled                                                        |
-|                     |  1.26 |  4.18 | µA     | RTC0enabled, LFXTAL as RTC0source                                   |
-| FASTSHUTDOWN MODE 1 |       |       |        | V BAT =3.0V                                                         |
-| T J = 25°C          |  0.20 |       | µA     | RTC0disabled                                                        |
-|                     |  0.83 |       | µA     | RTC0enabled, LFXTAL as RTC0source                                   |
-| T J = 85°C          |  0.62 |  1.80 | µA     | RTC0disabled                                                        |
-|                     |  1.43 |  4.74 | µA     | RTC0enabled, LFXTAL as RTC0source                                   |
+| Parameter | Typ | Max | Unit | TestConditions/Comments |
+| - | - | - | - | - |
+| HIBERNATEMODE 1 |  |  |  | V BAT =3.0V |
+| T J = 25°C | 0.65 |  | µA | RTC1andRTC0disabled, 16kB SRAMretained, LFXTALoff |
+|  | 0.72 |  | µA | RTC1andRTC0disabled, 28kB SRAMretained, LFXTALoff |
+|  | 0.77 |  | µA | RTC1andRTC0disabled, 48kB SRAMretained, LFXTALoff |
+|  | 0.83 |  | µA | RTC1andRTC0disabled, 60kB SRAMretained, LFXTALoff |
+|  | 1.09 |  | µA | RTC1andRTC0disabled, 80kB SRAMretained, LFXTALoff |
+|  | 1.13 |  | µA | RTC1andRTC0disabled, 92kB SRAMretained, LFXTALoff |
+|  | 1.17 |  | µA | RTC1andRTC0disabled, 112 kB SRAMretained, LFXTALoff |
+|  | 1.22 |  | µA | RTC1andRTC0disabled, 124 kB SRAMretained, LFXTALoff |
+|  | 0.68 |  | µA | RTC1enabled, 16kB SRAMretained, LFOSCas RTC1source |
+|  | 1.26 |  | µA | RTC1enabled, 124kB SRAMretained, LFOSCas RTC1source |
+|  | 0.87 |  | µA | RTC1enabled, 16kB SRAMretained, LFXTAL as RTC1source |
+|  | 0.95 |  | µA | RTC0enabled, 16kB SRAMretained, LFXTAL as RTC0source |
+|  | 0.97 |  | µA | RTC1andRTC0enabled, 16 kB SRAMretained, LFXTALas RTC1and RTC0source |
+|  | 1.38 |  | µA | RTC1enabled, 124kB SRAMretained, LFXTAL as RTC1source |
+|  | 1.46 |  | µA | RTC0enabled, 124kB SRAMretained, LFXTAL as RTC0source |
+|  | 1.48 |  | µA | RTC1andRTC0enabled, 124kB SRAMretained, LFXTALas RTC1and RTC0source |
+| T J = 85°C | 2.00 | 4.60 | µA | RTC1andRTC0disabled, 16kB SRAMretained, LFXTALoff |
+|  | 2.38 | 5.70 | µA | RTC1andRTC0disabled, 28kB SRAMretained, LFXTALoff |
+|  | 2.98 | 7.80 | µA | RTC1andRTC0disabled, 48kB SRAMretained, LFXTALoff |
+|  | 3.29 | 9.00 | µA | RTC1andRTC0disabled, 60kB SRAMretained, LFXTALoff |
+|  | 4.04 | 10.06 | µA | RTC1andRTC0disabled, 80kB SRAMretained, LFXTALoff |
+|  | 4.41 | 11.80 | µA | RTC1andRTC0disabled, 92kB SRAMretained, LFXTALoff |
+|  | 4.94 | 13.70 | µA | RTC1andRTC0disabled, 112 kB SRAMretained, LFXTALoff |
+|  | 5.20 | 15.50 | µA | RTC1andRTC0disabled, 124 kB SRAMretained, LFXTALoff |
+|  | 2.11 | 5.00 | µA | RTC1enabled, 16kB SRAMretained, LFOSCas RTC1source |
+|  | 5.32 | 16.00 | µA | RTC1enabled, 124kB SRAMretained, LFOSCas RTC1source |
+|  | 2.53 | 5.75 | µA | RTC1enabled, 16kB SRAMretained, LFXTAL as RTC1source |
+|  | 2.61 | 5.92 | µA | RTC0enabled, 16kB SRAMretained, LFXTAL as RTC0source |
+|  | 2.64 | 5.98 | µA | RTC1andRTC0enabled, 16 kB SRAMretained, LFXTALas RTC1and RTC0source |
+|  | 6.03 | 16.12 | µA | RTC1enabled, 124kB SRAMretained, LFXTAL as RTC1source |
+|  | 6.10 | 16.30 | µA | RTC0enabled, 124kB SRAMretained, LFXTAL as RTC0source |
+|  | 6.12 | 16.37 | µA | RTC1andRTC0enabled, 124kB SRAMretained, LFXTALas RTC1and RTC0source |
+| SHUTDOWNMODE |  |  |  | V BAT =3.0V |
+| T J = 25°C | 0.05 |  | µA | RTC0disabled |
+|  | 0.68 |  | µA | RTC0enabled, LFXTAL as RTC0source |
+| T J = 85°C | 0.45 | 1.60 | µA | RTC0disabled |
+|  | 1.26 | 4.18 | µA | RTC0enabled, LFXTAL as RTC0source |
+| FASTSHUTDOWN MODE 1 |  |  |  | V BAT =3.0V |
+| T J = 25°C | 0.20 |  | µA | RTC0disabled |
+|  | 0.83 |  | µA | RTC0enabled, LFXTAL as RTC0source |
+| T J = 85°C | 0.62 | 1.80 | µA | RTC0disabled |
+|  | 1.43 | 4.74 | µA | RTC0enabled, LFXTAL as RTC0source |
 
 ## Deep Sleep Modes-VBAT = 3.6 V
 
 Table 7.
 
-| Parameter           |   Typ |   Max | Unit   | TestConditions/Comments                                             |
-|---------------------|-------|-------|--------|---------------------------------------------------------------------|
-| HIBERNATEMODE 1     |       |       |        | V BAT =3.6V                                                         |
-| T J = 25°C          |  0.66 |       | µA     | RTC1andRTC0disabled, 16kB SRAMretained, LFXTALoff                   |
-|                     |  0.73 |       | µA     | RTC1andRTC0disabled, 28kB SRAMretained, LFXTALoff                   |
-|                     |  0.77 |       | µA     | RTC1andRTC0disabled, 48kB SRAMretained, LFXTALoff                   |
-|                     |  0.82 |       | µA     | RTC1andRTC0disabled, 60kB SRAMretained, LFXTALoff                   |
-|                     |  1.04 |       | µA     | RTC1andRTC0disabled, 80kB SRAMretained, LFXTALoff                   |
-|                     |  1.08 |       | µA     | RTC1andRTC0disabled, 92kB SRAMretained, LFXTALoff                   |
-|                     |  1.12 |       | µA     | RTC1andRTC0disabled, 112 kB SRAMretained, LFXTALoff                 |
-|                     |  1.16 |       | µA     | RTC1andRTC0disabled, 124 kB SRAMretained, LFXTALoff                 |
-|                     |  0.69 |       | µA     | RTC1enabled, 16kB SRAMretained, LFOSCas RTC1source                  |
-|                     |  1.19 |       | µA     | RTC1enabled, 124kB SRAMretained, LFOSCas RTC1source                 |
-|                     |  0.85 |       | µA     | RTC1enabled, 16kB SRAMretained, LFXTAL as RTC1source                |
-|                     |  0.96 |       | µA     | RTC0enabled, 16kB SRAMretained, LFXTAL as RTC0source                |
-|                     |  0.98 |       | µA     | RTC1andRTC0enabled, 16 kB SRAMretained, LFXTALas RTC1and RTC0source |
-|                     |  1.32 |       | µA     | RTC1enabled, 124kB SRAMretained, LFXTAL as RTC1source               |
-|                     |  1.43 |       | µA     | RTC0enabled, 124kB SRAMretained, LFXTAL as RTC0source               |
-|                     |  1.45 |       | µA     | RTC1andRTC0enabled, 124kB SRAMretained, LFXTALas RTC1and RTC0source |
-| T J = 85°C          |  1.95 |  5.00 | µA     | RTC1andRTC0disabled, 16kB SRAMretained, LFXTALoff                   |
-|                     |  2.29 |  6.00 | µA     | RTC1andRTC0disabled, 28kB SRAMretained, LFXTALoff                   |
-|                     |  2.82 |  7.20 | µA     | RTC1andRTC0disabled, 48kB SRAMretained, LFXTALoff                   |
-|                     |  3.14 |  8.20 | µA     | RTC1andRTC0disabled, 60kB SRAMretained, LFXTALoff                   |
-|                     |  3.78 | 10.00 | µA     | RTC1andRTC0disabled, 80kB SRAMretained, LFXTALoff                   |
-|                     |  4.10 | 11.00 | µA     | RTC1andRTC0disabled, 92kB SRAMretained, LFXTALoff                   |
-|                     |  4.63 | 12.30 | µA     | RTC1andRTC0disabled, 112 kB SRAMretained, LFXTALoff                 |
-|                     |  4.95 | 14.90 | µA     | RTC1andRTC0disabled, 124 kB SRAMretained, LFXTALoff                 |
-|                     |  2.07 |  5.30 | µA     | RTC1enabled, 16kB SRAMretained, LFOSCas RTC1source                  |
-|                     |  5.06 | 15.20 | µA     | RTC1enabled, 124kB SRAMretained, LFOSCas RTC1source                 |
-|                     |  2.52 |  6.19 | µA     | RTC1enabled, 16kB SRAMretained, LFXTAL as RTC1source                |
-|                     |  2.63 |  6.48 | µA     | RTC0enabled, 16kB SRAMretained, LFXTAL as RTC0source                |
-|                     |  2.65 |  6.53 | µA     | RTC1andRTC0enabled, 16 kB SRAMretained, LFXTALas RTC1and RTC0source |
-|                     |  5.51 | 15.34 | µA     | RTC1enabled, 124kB SRAMretained, LFXTAL as RTC1source               |
-|                     |  5.62 | 15.64 | µA     | RTC0enabled, 124kB SRAMretained, LFXTAL as RTC0source               |
-|                     |  5.64 | 15.71 | µA     | RTC1andRTC0enabled, 124kB SRAMretained, LFXTALas RTC1and RTC0source |
-| SHUTDOWNMODE        |       |       |        | V BAT =3.6V                                                         |
-| T J = 25°C          |  0.07 |       | µA     | RTC0disabled                                                        |
-|                     |  1.05 |       | µA     | RTC0enabled, LFXTAL as RTC0source                                   |
-| T J = 85°C          |  0.58 |  1.90 | µA     | RTC0disabled                                                        |
-|                     |  1.79 |  5.57 | µA     | RTC0enabled, LFXTAL as RTC0source                                   |
-| FASTSHUTDOWN MODE 1 |       |       |        | V BAT =3.6V                                                         |
-| T J = 25°C          |  0.22 |       | µA     | RTC0disabled                                                        |
-|                     |  1.21 |       | µA     | RTC0enabled, LFXTAL as RTC0source                                   |
-| T J = 85°C          |  0.75 |  2.10 | µA     | RTC0disabled                                                        |
-|                     |  1.97 |  6.32 | µA     | RTC0enabled, LFXTAL as RTC0source                                   |
+| Parameter | Typ | Max | Unit | TestConditions/Comments |
+| - | - | - | - | - |
+| HIBERNATEMODE 1 |  |  |  | V BAT =3.6V |
+| T J = 25°C | 0.66 |  | µA | RTC1andRTC0disabled, 16kB SRAMretained, LFXTALoff |
+|  | 0.73 |  | µA | RTC1andRTC0disabled, 28kB SRAMretained, LFXTALoff |
+|  | 0.77 |  | µA | RTC1andRTC0disabled, 48kB SRAMretained, LFXTALoff |
+|  | 0.82 |  | µA | RTC1andRTC0disabled, 60kB SRAMretained, LFXTALoff |
+|  | 1.04 |  | µA | RTC1andRTC0disabled, 80kB SRAMretained, LFXTALoff |
+|  | 1.08 |  | µA | RTC1andRTC0disabled, 92kB SRAMretained, LFXTALoff |
+|  | 1.12 |  | µA | RTC1andRTC0disabled, 112 kB SRAMretained, LFXTALoff |
+|  | 1.16 |  | µA | RTC1andRTC0disabled, 124 kB SRAMretained, LFXTALoff |
+|  | 0.69 |  | µA | RTC1enabled, 16kB SRAMretained, LFOSCas RTC1source |
+|  | 1.19 |  | µA | RTC1enabled, 124kB SRAMretained, LFOSCas RTC1source |
+|  | 0.85 |  | µA | RTC1enabled, 16kB SRAMretained, LFXTAL as RTC1source |
+|  | 0.96 |  | µA | RTC0enabled, 16kB SRAMretained, LFXTAL as RTC0source |
+|  | 0.98 |  | µA | RTC1andRTC0enabled, 16 kB SRAMretained, LFXTALas RTC1and RTC0source |
+|  | 1.32 |  | µA | RTC1enabled, 124kB SRAMretained, LFXTAL as RTC1source |
+|  | 1.43 |  | µA | RTC0enabled, 124kB SRAMretained, LFXTAL as RTC0source |
+|  | 1.45 |  | µA | RTC1andRTC0enabled, 124kB SRAMretained, LFXTALas RTC1and RTC0source |
+| T J = 85°C | 1.95 | 5.00 | µA | RTC1andRTC0disabled, 16kB SRAMretained, LFXTALoff |
+|  | 2.29 | 6.00 | µA | RTC1andRTC0disabled, 28kB SRAMretained, LFXTALoff |
+|  | 2.82 | 7.20 | µA | RTC1andRTC0disabled, 48kB SRAMretained, LFXTALoff |
+|  | 3.14 | 8.20 | µA | RTC1andRTC0disabled, 60kB SRAMretained, LFXTALoff |
+|  | 3.78 | 10.00 | µA | RTC1andRTC0disabled, 80kB SRAMretained, LFXTALoff |
+|  | 4.10 | 11.00 | µA | RTC1andRTC0disabled, 92kB SRAMretained, LFXTALoff |
+|  | 4.63 | 12.30 | µA | RTC1andRTC0disabled, 112 kB SRAMretained, LFXTALoff |
+|  | 4.95 | 14.90 | µA | RTC1andRTC0disabled, 124 kB SRAMretained, LFXTALoff |
+|  | 2.07 | 5.30 | µA | RTC1enabled, 16kB SRAMretained, LFOSCas RTC1source |
+|  | 5.06 | 15.20 | µA | RTC1enabled, 124kB SRAMretained, LFOSCas RTC1source |
+|  | 2.52 | 6.19 | µA | RTC1enabled, 16kB SRAMretained, LFXTAL as RTC1source |
+|  | 2.63 | 6.48 | µA | RTC0enabled, 16kB SRAMretained, LFXTAL as RTC0source |
+|  | 2.65 | 6.53 | µA | RTC1andRTC0enabled, 16 kB SRAMretained, LFXTALas RTC1and RTC0source |
+|  | 5.51 | 15.34 | µA | RTC1enabled, 124kB SRAMretained, LFXTAL as RTC1source |
+|  | 5.62 | 15.64 | µA | RTC0enabled, 124kB SRAMretained, LFXTAL as RTC0source |
+|  | 5.64 | 15.71 | µA | RTC1andRTC0enabled, 124kB SRAMretained, LFXTALas RTC1and RTC0source |
+| SHUTDOWNMODE |  |  |  | V BAT =3.6V |
+| T J = 25°C | 0.07 |  | µA | RTC0disabled |
+|  | 1.05 |  | µA | RTC0enabled, LFXTAL as RTC0source |
+| T J = 85°C | 0.58 | 1.90 | µA | RTC0disabled |
+|  | 1.79 | 5.57 | µA | RTC0enabled, LFXTAL as RTC0source |
+| FASTSHUTDOWN MODE 1 |  |  |  | V BAT =3.6V |
+| T J = 25°C | 0.22 |  | µA | RTC0disabled |
+|  | 1.21 |  | µA | RTC0enabled, LFXTAL as RTC0source |
+| T J = 85°C | 0.75 | 2.10 | µA | RTC0disabled |
+|  | 1.97 | 6.32 | µA | RTC0enabled, LFXTAL as RTC0source |
 
 <!-- image -->
 
@@ -462,44 +462,44 @@ Table 7.
 
 Table 8.
 
-| Parameter 1, 2                  |   Min | Typ 3          |   Max | Unit   | Test Conditions/Comments                                             |
-|---------------------------------|-------|----------------|-------|--------|----------------------------------------------------------------------|
-| INTEGRAL NONLINEARITY ERROR     |       |                |       |        |                                                                      |
-| 64-Lead LFCSP                   |       | ±1.6           |       | LSB    | 1.8V (V BAT )/1.25V (internal/externalV REF ) 4                      |
-| 64-Lead LFCSP                   |       | - 1.7 to +1.3  |       | LSB    | 3.0V (V BAT )/2.5V (internal/externalV REF ) 4                       |
-| 72-BallWLCSP                    |       | ±1.4           |       | LSB    | 1.8V (V BAT )/1.25V (internal/externalV REF ) 4                      |
-| DIFFERENTIAL NONLINEARITY ERROR |       |                |       |        |                                                                      |
-| 64-Lead LFCSP                   |       | - 0.7 to +1.15 |       | LSB    | 1.8V (V BAT )/1.25V (internal/externalV REF ) 4                      |
-| 64-Lead LFCSP                   |       | - 0.7 to +1.1  |       | LSB    | 3.0V (V BAT )/2.5V (internal/externalV REF ) 4                       |
-| 72-BallWLCSP                    |       | - 0.75 to +1.0 |       | LSB    | 1.8V (V BAT )/1.25V (internal/externalV REF ) 4                      |
-| OFFSET ERROR                    |       |                |       |        |                                                                      |
-| 64-Lead LFCSP                   |       | ±0.5           |       | LSB    | 1.8V (V BAT )/1.25V (externalV REF ) 4                               |
-| 64-Lead LFCSP                   |       | ±0.5           |       | LSB    | 3.0V (V BAT )/2.5V (externalV REF ) 4                                |
-| 72-BallWLCSP                    |       | ±0.5           |       | LSB    | 1.8V (V BAT )/1.25V (externalV REF ) 4                               |
-| GAIN ERROR                      |       |                |       |        |                                                                      |
-| 64-Lead LFCSP                   |       | ±2.5           |       | LSB    | 1.8V (V BAT )/1.25V (externalV REF ) 4                               |
-| 64-Lead LFCSP                   |       | ±0.5           |       | LSB    | 3.0V (V BAT )/2.5V (externalV REF ) 4                                |
-| 72-BallWLCSP                    |       | ±3.0           |       | LSB    | 1.8V (V BAT )/1.25V (externalV REF ) 4                               |
-| IV BAT_ADC 5                    |       |                |       |        |                                                                      |
-| 64-Lead LFCSP                   |       | 129            |       | µA     | 1.8V (V BAT )/1.25V (internalV REF ) 6                               |
-| 64-Lead LFCSP                   |       | 157            |       | µA     | 3.0V (V BAT )/2.5V (internalV REF ) 6                                |
-| 72-BallWLCSP                    |       | 124            |       | µA     | 1.8V (V BAT )/1.25V (internalV REF ) 6                               |
-| 64-Lead LFCSP                   |       | 47             |       | µA     | 1.8V (V BAT )/1.25V (externalV REF ) 7                               |
-| 64-Lead LFCSP                   |       | 51             |       | µA     | 3.0V (V BAT )/2.5V (externalV REF ) 7                                |
-| 72-BallWLCSP                    |       | 46             |       | µA     | BAT REF                                                              |
-| INTERNAL                        |       | 1.25           |       | V      | 1.8V (V )/1.25V (externalV ) 7                                       |
-| REFERENCEVOLTAGE                |       | 2.50           |       | V      | Internal reference, 1.25V selected Internal reference, 2.5V selected |
-| ADC SAMPLING FREQUENCY (f S ) 8 |  0.01 |                |   1.8 | MSPS   |                                                                      |
+| Parameter 1, 2 | Min | Typ 3 | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| INTEGRAL NONLINEARITY ERROR |  |  |  |  |  |
+| 64-Lead LFCSP |  | ±1.6 |  | LSB | 1.8V (V BAT )/1.25V (internal/externalV REF ) 4 |
+| 64-Lead LFCSP |  | - 1.7 to +1.3 |  | LSB | 3.0V (V BAT )/2.5V (internal/externalV REF ) 4 |
+| 72-BallWLCSP |  | ±1.4 |  | LSB | 1.8V (V BAT )/1.25V (internal/externalV REF ) 4 |
+| DIFFERENTIAL NONLINEARITY ERROR |  |  |  |  |  |
+| 64-Lead LFCSP |  | - 0.7 to +1.15 |  | LSB | 1.8V (V BAT )/1.25V (internal/externalV REF ) 4 |
+| 64-Lead LFCSP |  | - 0.7 to +1.1 |  | LSB | 3.0V (V BAT )/2.5V (internal/externalV REF ) 4 |
+| 72-BallWLCSP |  | - 0.75 to +1.0 |  | LSB | 1.8V (V BAT )/1.25V (internal/externalV REF ) 4 |
+| OFFSET ERROR |  |  |  |  |  |
+| 64-Lead LFCSP |  | ±0.5 |  | LSB | 1.8V (V BAT )/1.25V (externalV REF ) 4 |
+| 64-Lead LFCSP |  | ±0.5 |  | LSB | 3.0V (V BAT )/2.5V (externalV REF ) 4 |
+| 72-BallWLCSP |  | ±0.5 |  | LSB | 1.8V (V BAT )/1.25V (externalV REF ) 4 |
+| GAIN ERROR |  |  |  |  |  |
+| 64-Lead LFCSP |  | ±2.5 |  | LSB | 1.8V (V BAT )/1.25V (externalV REF ) 4 |
+| 64-Lead LFCSP |  | ±0.5 |  | LSB | 3.0V (V BAT )/2.5V (externalV REF ) 4 |
+| 72-BallWLCSP |  | ±3.0 |  | LSB | 1.8V (V BAT )/1.25V (externalV REF ) 4 |
+| IV BAT_ADC 5 |  |  |  |  |  |
+| 64-Lead LFCSP |  | 129 |  | µA | 1.8V (V BAT )/1.25V (internalV REF ) 6 |
+| 64-Lead LFCSP |  | 157 |  | µA | 3.0V (V BAT )/2.5V (internalV REF ) 6 |
+| 72-BallWLCSP |  | 124 |  | µA | 1.8V (V BAT )/1.25V (internalV REF ) 6 |
+| 64-Lead LFCSP |  | 47 |  | µA | 1.8V (V BAT )/1.25V (externalV REF ) 7 |
+| 64-Lead LFCSP |  | 51 |  | µA | 3.0V (V BAT )/2.5V (externalV REF ) 7 |
+| 72-BallWLCSP |  | 46 |  | µA | BAT REF |
+| INTERNAL |  | 1.25 |  | V | 1.8V (V )/1.25V (externalV ) 7 |
+| REFERENCEVOLTAGE |  | 2.50 |  | V | Internal reference, 1.25V selected Internal reference, 2.5V selected |
+| ADC SAMPLING FREQUENCY (f S ) 8 | 0.01 |  | 1.8 | MSPS |  |
 
 ## TEMPERATURE SENSOR SPECIFICATIONS
 
 Table 9.
 
-| Parameter          | Typ   | Max   | Unit   | Test Conditions/Comments                                                         |
-|--------------------|-------|-------|--------|----------------------------------------------------------------------------------|
-| TEMPERATURE SENSOR |       |       |        | Internal reference = 1.25 V with C LOAD = 0.1 μF and 4.7 μF on the VREFP_ADC pin |
-| Accuracy           | ±2    |       | °C     | T AMBIENT = 25°C to +5°C                                                         |
-|                    | ±3    |       | °C     | T AMBIENT = -40°C to +85°C                                                       |
+| Parameter | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - |
+| TEMPERATURE SENSOR |  |  |  | Internal reference = 1.25 V with C LOAD = 0.1 μF and 4.7 μF on the VREFP_ADC pin |
+| Accuracy | ±2 |  | °C | T AMBIENT = 25°C to +5°C |
+|  | ±3 |  | °C | T AMBIENT = -40°C to +85°C |
 
 <!-- image -->
 
@@ -509,41 +509,41 @@ Table 9.
 
 Table 10.
 
-| Parameter                                                                                   | Symbol     |   Min |    Typ |   Max | Unit   | Test Conditions/Comments                                                                                                                                   |
-|---------------------------------------------------------------------------------------------|------------|-------|--------|-------|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| LOWFREQUENCY EXTERNAL CRYSTAL OSCILLATOR (LFXTAL)                                           |            |       |        |       |        |                                                                                                                                                            |
-| Frequency                                                                                   | f LFXTAL   |       | 32,768 |       | Hz     |                                                                                                                                                            |
-| External Capacitance from SYS_LFXTAL_IN Pin to Ground and from SYS_LFXTAL_OUT Pin to Ground | C LFXTAL   |     6 |        |    10 | pF     | External capacitors on SYS_LFXTAL_IN and SYS_LFXTAL_OUT pins must be selected considering the printed circuit board (PCB) trace capacitance due to routing |
-| Crystal Equivalent Series Resistance                                                        | ESR LFXTAL |    30 |        |    50 | kΩ     |                                                                                                                                                            |
-| Crystal Drive Level 1                                                                       |            |       |        |    50 | nW     |                                                                                                                                                            |
-| Oscillator Transconductance 1                                                               | gm LFXTAL  |     8 |        |       | µS     |                                                                                                                                                            |
-| HIGH FREQUENCY EXTERNAL CRYSTAL OSCILLATOR (HFXTAL)                                         |            |       |        |       |        |                                                                                                                                                            |
-| Frequency                                                                                   | f HFXTAL   |       |     26 |       | MHz    |                                                                                                                                                            |
-| External Capacitance from SYS_HFXTAL_IN Pin to Ground and from SYS_HFXTAL_OUT Pin to Ground | C HFXTAL   |       |        |    20 | pF     | External capacitors on SYS_HFXTAL_IN and SYS_HFXTAL_OUT pins must be selected considering the PCB trace capacitance due to routing                         |
-| Crystal Equivalent Series Resistance                                                        | ESR HFXTAL |       |        |    50 | Ω      |                                                                                                                                                            |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| LOWFREQUENCY EXTERNAL CRYSTAL OSCILLATOR (LFXTAL) |  |  |  |  |  |  |
+| Frequency | f LFXTAL |  | 32,768 |  | Hz |  |
+| External Capacitance from SYS_LFXTAL_IN Pin to Ground and from SYS_LFXTAL_OUT Pin to Ground | C LFXTAL | 6 |  | 10 | pF | External capacitors on SYS_LFXTAL_IN and SYS_LFXTAL_OUT pins must be selected considering the printed circuit board (PCB) trace capacitance due to routing |
+| Crystal Equivalent Series Resistance | ESR LFXTAL | 30 |  | 50 | kΩ |  |
+| Crystal Drive Level 1 |  |  |  | 50 | nW |  |
+| Oscillator Transconductance 1 | gm LFXTAL | 8 |  |  | µS |  |
+| HIGH FREQUENCY EXTERNAL CRYSTAL OSCILLATOR (HFXTAL) |  |  |  |  |  |  |
+| Frequency | f HFXTAL |  | 26 |  | MHz |  |
+| External Capacitance from SYS_HFXTAL_IN Pin to Ground and from SYS_HFXTAL_OUT Pin to Ground | C HFXTAL |  |  | 20 | pF | External capacitors on SYS_HFXTAL_IN and SYS_HFXTAL_OUT pins must be selected considering the PCB trace capacitance due to routing |
+| Crystal Equivalent Series Resistance | ESR HFXTAL |  |  | 50 | Ω |  |
 
 ## On-Chip Resistor-Capacitor (RC) Oscillator Specifications
 
 ## Table 11.
 
-| Parameter                            | Symbol   |    Min |    Typ |    Max | Unit   |
-|--------------------------------------|----------|--------|--------|--------|--------|
-| LOWFREQUENCY RC OSCILLATOR (LFOSC)   |          |        |        |        |        |
-| Frequency                            | f LFOSC  | 30,800 | 32,768 | 35,062 | Hz     |
-| HIGH FREQUENCY RC OSCILLATOR (HFOSC) |          |        |        |        |        |
-| Frequency                            | f HFOSC  |  25.03 |     26 |  27.07 | MHz    |
+| Parameter | Symbol | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| LOWFREQUENCY RC OSCILLATOR (LFOSC) |  |  |  |  |  |
+| Frequency | f LFOSC | 30,800 | 32,768 | 35,062 | Hz |
+| HIGH FREQUENCY RC OSCILLATOR (HFOSC) |  |  |  |  |  |
+| Frequency | f HFOSC | 25.03 | 26 | 27.07 | MHz |
 
 ## System Clocks and Phase-Locked Loop (PLL) Specifications
 
 ## Table 12.
 
-| Parameter                                            | Symbol   |    Min | Typ   |   Max | Unit   |
-|------------------------------------------------------|----------|--------|-------|-------|--------|
-| PLLSPECIFICATIONS                                    |          |        |       |       |        |
-| PLL Input Clock Frequency 1                          | f PLLIN  |     16 |       |    26 | MHz    |
-| PLL Output Clock Frequency 2, 3                      | f PLLOUT |     16 |       |    60 | MHz    |
-| System Peripheral Clock (PCLK) Frequency             | f PCLK   | 0.8125 |       |    52 | MHz    |
-| Advanced High Performance Bus Clock (HCLK) Frequency | f HCLK   | 0.8125 |       |    52 | MHz    |
+| Parameter | Symbol | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| PLLSPECIFICATIONS |  |  |  |  |  |
+| PLL Input Clock Frequency 1 | f PLLIN | 16 |  | 26 | MHz |
+| PLL Output Clock Frequency 2, 3 | f PLLOUT | 16 |  | 60 | MHz |
+| System Peripheral Clock (PCLK) Frequency | f PCLK | 0.8125 |  | 52 | MHz |
+| Advanced High Performance Bus Clock (HCLK) Frequency | f HCLK | 0.8125 |  | 52 | MHz |
 
 1  The input to the PLL can come from either the high frequency external crystal (HFXTAL), SYS\_CLKIN pin or from the high frequency internal RC oscillator (HFOSC).
 
@@ -559,9 +559,9 @@ PLL DIV2 = 1 for PLL input clock = 16 MHz; see the ADuCM4050 Ultra Low Power ARM
 
 Table 13.
 
-| Parameter                                                    | Symbol   |   Min | Typ   | Max   | Unit   |
-|--------------------------------------------------------------|----------|-------|-------|-------|--------|
-| RESETTIMINGREQUIREMENTS SYS_HWRST Asserted Pulse Width Low 1 | t WRST   |     4 |       |       | µs     |
+| Parameter | Symbol | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| RESETTIMINGREQUIREMENTS SYS_HWRST Asserted Pulse Width Low 1 | t WRST | 4 |  |  | µs |
 
 1  Applies after power-up sequence is complete.
 
@@ -571,42 +571,42 @@ Table 13.
 
 Table 14.
 
-| Parameter                                       | Symbol   | Min             | Typ   |   Max | Unit   | Test Conditions/Comments                                    |
-|-------------------------------------------------|----------|-----------------|-------|-------|--------|-------------------------------------------------------------|
-| EXTERNAL CLOCK SERIAL PORTS                     |          |                 |       |       |        |                                                             |
-| Timing Requirements                             |          |                 |       |       |        |                                                             |
-| Frame Sync Setup Before SPORT Clock 1           | t SFSE   | 5               |       |       | ns     | Externally generated frame sync in transmit or receive mode |
-| Frame Sync Hold After SPORT Clock 1             | t HFSE   | 5               |       |       | ns     | Externally generated frame sync in transmit or receive mode |
-| Receive Data Setup Before Receive SPORT Clock 1 | t SDRE   | 5               |       |       | ns     |                                                             |
-| Receive Data Hold After SPORT Clock 1           | t HDRE   | 8               |       |       | ns     |                                                             |
-| SPORT Clock Width 2                             | t SCLKW  | 38.5            |       |       | ns     |                                                             |
-| SPORT Clock Period 2                            | t SPTCLK | 77              |       |       | ns     |                                                             |
-| Switching Characteristics 3                     |          |                 |       |       |        |                                                             |
-| Frame Sync Delay After SPORT Clock              | t DFSE   |                 |       |    20 | ns     | Internally generated frame sync in transmit or receive mode |
-| Frame Sync Hold After SPORT Clock               | t HOFSE  | 2               |       |       | ns     | Internally generated frame sync in transmit or receive mode |
-| Transmit Data Delay After Transmit SPORT Clock  | t DDTE   |                 |       |    20 | ns     |                                                             |
-| Transmit Data Hold After Transmit SPORT Clock   | t HDTE   | 1               |       |       | ns     |                                                             |
-| INTERNAL CLOCK SERIAL PORTS                     |          |                 |       |       |        |                                                             |
-| Timing Requirements 1                           |          |                 |       |       |        |                                                             |
-| Receive Data Setup Before SPORT Clock           | t SDRI   | 25              |       |       | ns     |                                                             |
-| Receive Data Hold After SPORT Clock             | t HDRI   | 0               |       |       | ns     |                                                             |
-| Switching Characteristics                       |          |                 |       |       |        |                                                             |
-| Frame Sync Delay After SPORT Clock 3            | t DFSI   |                 |       |    20 | ns     | Internally generated frame sync in transmit or receive mode |
-| Frame Sync Hold After SPORT Clock 3             | t HOFSI  | -8              |       |       | ns     | Internally generated frame sync in transmit or receive mode |
-| Transmit Data Delay After SPORT Clock 3         | t DDTI   |                 |       |    20 | ns     |                                                             |
-| Transmit Data Hold After SPORT Clock 3          | t HDTI   | -7              |       |       | ns     |                                                             |
-| SPORT Clock Width                               | t SCLKIW | t PCLK - 1.5    |       |       | ns     |                                                             |
-| SPORT Clock Period                              | t SPTCLK | (2 × t PLCK ) - |       |       | ns     |                                                             |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| EXTERNAL CLOCK SERIAL PORTS |  |  |  |  |  |  |
+| Timing Requirements |  |  |  |  |  |  |
+| Frame Sync Setup Before SPORT Clock 1 | t SFSE | 5 |  |  | ns | Externally generated frame sync in transmit or receive mode |
+| Frame Sync Hold After SPORT Clock 1 | t HFSE | 5 |  |  | ns | Externally generated frame sync in transmit or receive mode |
+| Receive Data Setup Before Receive SPORT Clock 1 | t SDRE | 5 |  |  | ns |  |
+| Receive Data Hold After SPORT Clock 1 | t HDRE | 8 |  |  | ns |  |
+| SPORT Clock Width 2 | t SCLKW | 38.5 |  |  | ns |  |
+| SPORT Clock Period 2 | t SPTCLK | 77 |  |  | ns |  |
+| Switching Characteristics 3 |  |  |  |  |  |  |
+| Frame Sync Delay After SPORT Clock | t DFSE |  |  | 20 | ns | Internally generated frame sync in transmit or receive mode |
+| Frame Sync Hold After SPORT Clock | t HOFSE | 2 |  |  | ns | Internally generated frame sync in transmit or receive mode |
+| Transmit Data Delay After Transmit SPORT Clock | t DDTE |  |  | 20 | ns |  |
+| Transmit Data Hold After Transmit SPORT Clock | t HDTE | 1 |  |  | ns |  |
+| INTERNAL CLOCK SERIAL PORTS |  |  |  |  |  |  |
+| Timing Requirements 1 |  |  |  |  |  |  |
+| Receive Data Setup Before SPORT Clock | t SDRI | 25 |  |  | ns |  |
+| Receive Data Hold After SPORT Clock | t HDRI | 0 |  |  | ns |  |
+| Switching Characteristics |  |  |  |  |  |  |
+| Frame Sync Delay After SPORT Clock 3 | t DFSI |  |  | 20 | ns | Internally generated frame sync in transmit or receive mode |
+| Frame Sync Hold After SPORT Clock 3 | t HOFSI | -8 |  |  | ns | Internally generated frame sync in transmit or receive mode |
+| Transmit Data Delay After SPORT Clock 3 | t DDTI |  |  | 20 | ns |  |
+| Transmit Data Hold After SPORT Clock 3 | t HDTI | -7 |  |  | ns |  |
+| SPORT Clock Width | t SCLKIW | t PCLK - 1.5 |  |  | ns |  |
+| SPORT Clock Period | t SPTCLK | (2 × t PLCK ) - |  |  | ns |  |
 
 <!-- image -->
 
 ## [ADuCM4050](https://www.analog.com/aducm4050?doc=aducm4050.pdf)
 
-| Parameter                                         | Symbol   |   Min |   Typ | Max Unit   | Test Conditions/Comments   |
-|---------------------------------------------------|----------|-------|-------|------------|----------------------------|
-| ENABLE ANDTHREE-STATE SERIAL PORTS                |          |       |       |            |                            |
-| Data Enable from Internal Transmit SPORT Clock 3  | t DDTIN  |     5 |       | ns         |                            |
-| Data Disable from Internal Transmit SPORT Clock 3 | t DDTTI  |       |   160 | ns         |                            |
+| Parameter | Symbol | Min | Typ | Max Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| ENABLE ANDTHREE-STATE SERIAL PORTS |  |  |  |  |  |
+| Data Enable from Internal Transmit SPORT Clock 3 | t DDTIN | 5 |  | ns |  |
+| Data Disable from Internal Transmit SPORT Clock 3 | t DDTTI |  | 160 | ns |  |
 
 - 2 This specification indicates the minimum instantaneous width or period that can be tolerated due to duty cycle variation or jitter on the external SPORT Clock.
 
@@ -638,52 +638,52 @@ Figure 6. Serial Ports (Data Transmit Mode through External Clock)
 
 Table 15.
 
-| Parameter 1                                  | Symbol   | Min                | Typ   |   Max | Unit   |
-|----------------------------------------------|----------|--------------------|-------|-------|--------|
-| SPI MASTER MODETIMING                        |          |                    |       |       |        |
-| Timing Requirements                          |          |                    |       |       |        |
-| Chip Select (CS) to Serial Clock (SCLK) Edge | t CS     | (2×t PCLK )-6.5    |       |       | ns     |
-| SCLK Low Pulse Width                         | t SL     | t PCLK - 3.5       |       |       | ns     |
-| SCLK High Pulse Width                        | t SH     | t PCLK - 3.5       |       |       | ns     |
-| Data Input SetupTime Before SCLK Edge        | t DSU    | 5                  |       |       | ns     |
-| Data Input HoldTime After SCLK Edge          | t DHD    | 20                 |       |       | ns     |
-| Switching Characteristics                    |          |                    |       |       |        |
-| Data Output Valid After SCLK Edge            | t DAV    |                    |       |    25 | ns     |
-| Data Output Setup Before SCLK Edge           | t DOSU   | t PCLK - 2.2       |       |       | ns     |
-| CS High After SCLK Edge                      | t SFS    | t PCLK + 2         |       |       | ns     |
-| High Speed SPI (SPIH) MASTER MODETIMING      |          |                    |       |       |        |
-| Timing Requirements                          |          |                    |       |       |        |
-| CS to SCLK Edge                              | t CS     | (2 × t PCLK ) -6.5 |       |       | ns     |
-| SCLK Low Pulse Width                         | t SL     | t PCLK -2          |       |       | ns     |
-| SCLK High Pulse Width                        | t SH     | t PCLK -2          |       |       | ns     |
-| Data Input SetupTime Before SCLK Edge        | t DSU    | 3.5                |       |       | ns     |
-| Data Input HoldTime After SCLK Edge          | t DHD    | 12                 |       |       | ns     |
-| Switching Characteristics                    |          |                    |       |       |        |
-| Data Output Valid After SCLK Edge            | t DAV    |                    |       |  12.5 | ns     |
-| Data Output Setup Before SCLK Edge           | t DOSU   | t PCLK -2.2        |       |       | ns     |
-| CS High After SCLK Edge                      | t SFS    | t PCLK + 2         |       |       | ns     |
-| SPI SLAVE MODETIMING                         |          |                    |       |       |        |
-| Timing Requirements                          |          |                    |       |       |        |
-| CS to SCLK Edge                              | t CS     | 38.5               |       |       | ns     |
-| SCLK Low Pulse Width                         | t SL     | 38.5               |       |       | ns     |
-| SCLK High Pulse Width                        | t SH     | 38.5               |       |       | ns     |
-| Data Input SetupTime Before SCLK Edge        | t DSU    | 6                  |       |       | ns     |
-| Data Input HoldTime After SCLK Edge          | t DHD    | 8                  |       |       | ns     |
-| Switching Characteristics                    |          |                    |       |       |        |
-| Data Output Valid After SCLK Edge            | t DAV    |                    |       |    20 | ns     |
-| Data Output Valid After CS Edge              | t DOCS   |                    |       |    20 | ns     |
-| CS High After SCLK Edge                      | t SFS    | 38.5               |       |       | ns     |
-| SPIH SLAVE MODETIMING                        |          |                    |       |       |        |
-| Timing Requirements                          |          |                    |       |       |        |
-| CS to SCLK Edge                              | t CS     | 19.23              |       |       | ns     |
-| SCLK Low Pulse Width                         | t SL     | 19.23              |       |       | ns     |
-| SCLK High Pulse Width                        | t SH     | 19.23              |       |       | ns     |
-| Data Input SetupTime Before SCLK Edge        | t DSU    | 1                  |       |       |        |
-| Data Input HoldTime After SCLK Edge          | t DHD    | 1                  |       |       |        |
-| Switching Characteristics                    |          |                    |       |       |        |
-| Data Output Valid After SCLK Edge            | t DAV    |                    |       |    15 | ns     |
-| Data Output Valid After CS Edge              | t DOCS   |                    |       |    15 | ns     |
-| CS High After SCLK Edge                      | t SFS    | 19.23              |       |       | ns     |
+| Parameter 1 | Symbol | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| SPI MASTER MODETIMING |  |  |  |  |  |
+| Timing Requirements |  |  |  |  |  |
+| Chip Select (CS) to Serial Clock (SCLK) Edge | t CS | (2×t PCLK )-6.5 |  |  | ns |
+| SCLK Low Pulse Width | t SL | t PCLK - 3.5 |  |  | ns |
+| SCLK High Pulse Width | t SH | t PCLK - 3.5 |  |  | ns |
+| Data Input SetupTime Before SCLK Edge | t DSU | 5 |  |  | ns |
+| Data Input HoldTime After SCLK Edge | t DHD | 20 |  |  | ns |
+| Switching Characteristics |  |  |  |  |  |
+| Data Output Valid After SCLK Edge | t DAV |  |  | 25 | ns |
+| Data Output Setup Before SCLK Edge | t DOSU | t PCLK - 2.2 |  |  | ns |
+| CS High After SCLK Edge | t SFS | t PCLK + 2 |  |  | ns |
+| High Speed SPI (SPIH) MASTER MODETIMING |  |  |  |  |  |
+| Timing Requirements |  |  |  |  |  |
+| CS to SCLK Edge | t CS | (2 × t PCLK ) -6.5 |  |  | ns |
+| SCLK Low Pulse Width | t SL | t PCLK -2 |  |  | ns |
+| SCLK High Pulse Width | t SH | t PCLK -2 |  |  | ns |
+| Data Input SetupTime Before SCLK Edge | t DSU | 3.5 |  |  | ns |
+| Data Input HoldTime After SCLK Edge | t DHD | 12 |  |  | ns |
+| Switching Characteristics |  |  |  |  |  |
+| Data Output Valid After SCLK Edge | t DAV |  |  | 12.5 | ns |
+| Data Output Setup Before SCLK Edge | t DOSU | t PCLK -2.2 |  |  | ns |
+| CS High After SCLK Edge | t SFS | t PCLK + 2 |  |  | ns |
+| SPI SLAVE MODETIMING |  |  |  |  |  |
+| Timing Requirements |  |  |  |  |  |
+| CS to SCLK Edge | t CS | 38.5 |  |  | ns |
+| SCLK Low Pulse Width | t SL | 38.5 |  |  | ns |
+| SCLK High Pulse Width | t SH | 38.5 |  |  | ns |
+| Data Input SetupTime Before SCLK Edge | t DSU | 6 |  |  | ns |
+| Data Input HoldTime After SCLK Edge | t DHD | 8 |  |  | ns |
+| Switching Characteristics |  |  |  |  |  |
+| Data Output Valid After SCLK Edge | t DAV |  |  | 20 | ns |
+| Data Output Valid After CS Edge | t DOCS |  |  | 20 | ns |
+| CS High After SCLK Edge | t SFS | 38.5 |  |  | ns |
+| SPIH SLAVE MODETIMING |  |  |  |  |  |
+| Timing Requirements |  |  |  |  |  |
+| CS to SCLK Edge | t CS | 19.23 |  |  | ns |
+| SCLK Low Pulse Width | t SL | 19.23 |  |  | ns |
+| SCLK High Pulse Width | t SH | 19.23 |  |  | ns |
+| Data Input SetupTime Before SCLK Edge | t DSU | 1 |  |  |  |
+| Data Input HoldTime After SCLK Edge | t DHD | 1 |  |  |  |
+| Switching Characteristics |  |  |  |  |  |
+| Data Output Valid After SCLK Edge | t DAV |  |  | 15 | ns |
+| Data Output Valid After CS Edge | t DOCS |  |  | 15 | ns |
+| CS High After SCLK Edge | t SFS | 19.23 |  |  | ns |
 
 1 These specifications are characterized with respect to double drive strength.
 
@@ -713,20 +713,20 @@ Figure 11. SPI Slave Mode Timing (Phase Mode = 0)
 
 Table 16.
 
-| Parameter            | Symbol   | Min   |   Typ | Max   | Unit   |
-|----------------------|----------|-------|-------|-------|--------|
-| I 2 C SCLK FREQUENCY |          |       |       |       |        |
-| Standard Mode        |          |       |   100 |       | kHz    |
-| Fast Mode            |          |       |   400 |       | kHz    |
+| Parameter | Symbol | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| I 2 C SCLK FREQUENCY |  |  |  |  |  |
+| Standard Mode |  |  | 100 |  | kHz |
+| Fast Mode |  |  | 400 |  | kHz |
 
 ## General-Purpose Port Timing
 
 Table 17.
 
-| Parameter                                  | Symbol   | Min        | Typ   | Max   | Unit   |
-|--------------------------------------------|----------|------------|-------|-------|--------|
-| TIMINGREQUIREMENTS                         |          |            |       |       |        |
-| General-Purpose Port Pin Input Pulse Width | t WFI    | 4 × t PCLK |       |       | ns     |
+| Parameter | Symbol | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| TIMINGREQUIREMENTS |  |  |  |  |  |
+| General-Purpose Port Pin Input Pulse Width | t WFI | 4 × t PCLK |  |  | ns |
 
 14745-012
 
@@ -738,21 +738,21 @@ Figure 12. General-Purpose Timing
 
 Table 18.
 
-| Parameter                | Symbol   | Min   |    Typ | Max   | Unit   |
-|--------------------------|----------|-------|--------|-------|--------|
-| SensorStrobe             |          |       |        |       |        |
-| Minimum Output Frequency |          |       |    0.5 |       | Hz     |
-| Maximum Output Frequency |          |       | 16.384 |       | kHz    |
-| RTC1 ALARM               |          |       |        |       |        |
-| MinimumTime Resolution   |          |       |  30.52 |       | µs     |
+| Parameter | Symbol | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| SensorStrobe |  |  |  |  |  |
+| Minimum Output Frequency |  |  | 0.5 |  | Hz |
+| Maximum Output Frequency |  |  | 16.384 |  | kHz |
+| RTC1 ALARM |  |  |  |  |  |
+| MinimumTime Resolution |  |  | 30.52 |  | µs |
 
 ## Timer Pulse-Width Modulation (PWM) Output Cycle Timing
 
 Table 19.
 
-| Parameter                                                 | Symbol   | Min               | Typ   | Max             | Unit   |
-|-----------------------------------------------------------|----------|-------------------|-------|-----------------|--------|
-| SWITCHINGREQUIREMENTS Timer Pulse Width Modulation Output | t PWMO   | (4 × t PCLK ) - 6 |       | 256 × (216 - 1) | ns     |
+| Parameter | Symbol | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| SWITCHINGREQUIREMENTS Timer Pulse Width Modulation Output | t PWMO | (4 × t PCLK ) - 6 |  | 256 × (216 - 1) | ns |
 
 <!-- image -->
 
@@ -764,15 +764,15 @@ Figure 13. Timer PWM Output Cycle Timing
 
 Table 20.
 
-| Parameter                                                                  | Rating          |
-|----------------------------------------------------------------------------|-----------------|
-| Supply                                                                     |                 |
-| VBAT_ANA1, VBAT_ANA2, VBAT_ADC, VBAT_DIG1,VBAT_DIG2,and VREFP_ADC          | -0.3V to +3.6V  |
-| Analog                                                                     |                 |
-| VDCDC_CAP1N,VDCDC_CAP1P, VDCDC_OUT,VDCDC_CAP2N, and VDCDC_CAP2P            | -0.3V to +3.6V  |
+| Parameter | Rating |
+| - | - |
+| Supply |  |
+| VBAT_ANA1, VBAT_ANA2, VBAT_ADC, VBAT_DIG1,VBAT_DIG2,and VREFP_ADC | -0.3V to +3.6V |
+| Analog |  |
+| VDCDC_CAP1N,VDCDC_CAP1P, VDCDC_OUT,VDCDC_CAP2N, and VDCDC_CAP2P | -0.3V to +3.6V |
 | VLDO_OUT, SYS_HFXTAL_IN, SYS_HFXTAL_OUT, SYS_LFXTAL_IN, and SYS_LFXTAL_OUT | -0.3V to +1.32V |
-| Digital Input/Output                                                       |                 |
-| P0_xx, P1_xx, P2_xx, P3_xx, and SYS_HWRST                                  | -0.3V to +3.6V  |
+| Digital Input/Output |  |
+| P0_xx, P1_xx, P2_xx, P3_xx, and SYS_HWRST | -0.3V to +3.6V |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -792,9 +792,9 @@ PD is power dissipation (to calculate power dissipation.
 
 ## Table 21. Thermal Resistance
 
-| PackageType   |   θ JA |   θ JC | Unit   |
-|---------------|--------|--------|--------|
-| CP-64-17      |   26.3 |    1.0 | °C/W   |
+| PackageType | θ JA | θ JC | Unit |
+| - | - | - | - |
+| CP-64-17 | 26.3 | 1.0 | °C/W |
 
 ## ESD CAUTION
 
@@ -810,93 +810,93 @@ Figure 14. 72-Ball WLCSP Pin Configuration
 
 Table 22. 72-Ball WLCSP Pin Function Descriptions
 
-| Pin No.   | Mnemonic   | Signal Names                          | Description                                                   |
-|-----------|------------|---------------------------------------|---------------------------------------------------------------|
-| A1        | VBAT_DIG2  | Not applicable                        | External Supply for Digital Circuits in the MCU.              |
-| A2        | P0_13      | GPIO13/SYS_WAKE2                      | GPIO. See the GPIO Multiplexing section for more information. |
-| A3        | P1_05      | GPIO21, SPI2_CS0                      | GPIO. See the GPIO Multiplexing section for more information. |
-| A4        | P1_02      | GPIO18, SPI2_CLK                      | GPIO. See the GPIO Multiplexing section for more information. |
-| A5        | P3_02      | GPIO50, RGB_TMR0_3, SPT0_AD0          | GPIO. See the GPIO Multiplexing section for more information. |
-| A6        | P0_10      | GPIO10, UART0_TX                      | GPIO. See the GPIO Multiplexing section for more information. |
-| A7        | P0_03      | GPIO03, SPI0_CS0, SPT0_BCNV, SPI2_RDY | GPIO. See the GPIO Multiplexing section for more information. |
-| A8        | P0_00      | GPIO00, SPI0_CLK, SPT0_BCLK           | GPIO. See the GPIO Multiplexing section for more information. |
-| A9        | VBAT_ANA1  | Not applicable                        | External Supply for Analog Circuits in the MCU.               |
-| B1        | P1_00      | GPIO16/SYS_WAKE1                      | GPIO. See the GPIO Multiplexing section for more information. |
-| B2        | P0_15      | GPIO15/SYS_WAKE0                      | GPIO. See the GPIO Multiplexing section for more information. |
-| B3        | P1_04      | GPIO20, SPI2_MISO                     | GPIO. See the GPIO Multiplexing section for more information. |
-| B4        | P3_00      | GPIO48, RGB_TMR0_1, SPT0_ACLK         | GPIO. See the GPIO Multiplexing section for more information. |
-| B5        | P3_03      | GPIO51, SPT0_ACNV                     | GPIO. See the GPIO Multiplexing section for more information. |
+| Pin No. | Mnemonic | Signal Names | Description |
+| - | - | - | - |
+| A1 | VBAT_DIG2 | Not applicable | External Supply for Digital Circuits in the MCU. |
+| A2 | P0_13 | GPIO13/SYS_WAKE2 | GPIO. See the GPIO Multiplexing section for more information. |
+| A3 | P1_05 | GPIO21, SPI2_CS0 | GPIO. See the GPIO Multiplexing section for more information. |
+| A4 | P1_02 | GPIO18, SPI2_CLK | GPIO. See the GPIO Multiplexing section for more information. |
+| A5 | P3_02 | GPIO50, RGB_TMR0_3, SPT0_AD0 | GPIO. See the GPIO Multiplexing section for more information. |
+| A6 | P0_10 | GPIO10, UART0_TX | GPIO. See the GPIO Multiplexing section for more information. |
+| A7 | P0_03 | GPIO03, SPI0_CS0, SPT0_BCNV, SPI2_RDY | GPIO. See the GPIO Multiplexing section for more information. |
+| A8 | P0_00 | GPIO00, SPI0_CLK, SPT0_BCLK | GPIO. See the GPIO Multiplexing section for more information. |
+| A9 | VBAT_ANA1 | Not applicable | External Supply for Analog Circuits in the MCU. |
+| B1 | P1_00 | GPIO16/SYS_WAKE1 | GPIO. See the GPIO Multiplexing section for more information. |
+| B2 | P0_15 | GPIO15/SYS_WAKE0 | GPIO. See the GPIO Multiplexing section for more information. |
+| B3 | P1_04 | GPIO20, SPI2_MISO | GPIO. See the GPIO Multiplexing section for more information. |
+| B4 | P3_00 | GPIO48, RGB_TMR0_1, SPT0_ACLK | GPIO. See the GPIO Multiplexing section for more information. |
+| B5 | P3_03 | GPIO51, SPT0_ACNV | GPIO. See the GPIO Multiplexing section for more information. |
 
 14745-014
 
 ## [ADuCM4050](https://www.analog.com/aducm4050?doc=aducm4050.pdf)
 
-| Pin No.   | Mnemonic          | Signal Names                                       | Description                                                                               |
-|-----------|-------------------|----------------------------------------------------|-------------------------------------------------------------------------------------------|
-| B6        | P1_10             | GPIO26, SPI0_CS1, SYS_CLKIN, SPI1_CS3              | GPIO. See the GPIO Multiplexing section for more information.                             |
-| B7        | P0_01             | GPIO01, SPI0_MOSI, SPT0_BFS                        | GPIO. See the GPIO Multiplexing section for more information.                             |
-| B8        | SYS_HFXTAL_OUT    | Not applicable                                     | High Frequency Crystal Output.                                                            |
-| B9        | SYS_HFXTAL_IN     | Not applicable                                     | High Frequency Crystal Input.                                                             |
-| C1        | P0_14             | GPIO14, TMR0_OUT, SPI1_RDY                         | GPIO. See the GPIO Multiplexing section for more information.                             |
-| C2        | P2_01             | GPIO33/SYS_WAKE3,TMR2_OUT                          | GPIO. See the GPIO Multiplexing section for more information.                             |
-| C3        | P1_03             | GPIO19, SPI2_MOSI                                  | GPIO. See the GPIO Multiplexing section for more information.                             |
-| C4        | P3_01             | GPIO49, RGB_TMR0_2, SPT0_AFS                       | GPIO. See the GPIO Multiplexing section for more information.                             |
-| C5        | P0_11             | GPIO11, UART0_RX                                   | GPIO. See the GPIO Multiplexing section for more information.                             |
-| C6        | P0_02             | GPIO02, SPI0_MISO, SPT0_BD0                        | GPIO. See the GPIO Multiplexing section for more information.                             |
-| C7        | GND_ANA           | Not applicable                                     | Ground Reference for Analog Circuits in the MCU.                                          |
-| C8        | SYS_LFXTAL_OUT    | Not applicable                                     | Low Frequency Crystal Output.                                                             |
-| C9        | SYS_LFXTAL_IN     | Not applicable                                     | Low Frequency Crystal Input.                                                              |
-| D1        | P1_13             | GPIO29,TMR2_OUT                                    | GPIO. See the GPIO Multiplexing section for more information.                             |
-| D2        | P1_14             | GPIO30, SPI0_RDY                                   | GPIO. See the GPIO Multiplexing section for more information.                             |
-| D3        | P2_02             | GPIO34, SPT0_ACNV, SPI1_CS2                        | GPIO. See the GPIO Multiplexing section for more information.                             |
-| D4        | P1_12             | GPIO28, RTC1_SS2                                   | GPIO. See the GPIO Multiplexing section for more information.                             |
-| D5        | P0_04             | GPIO04, I2C0_SCL                                   | GPIO. See the GPIO Multiplexing section for more information.                             |
-| D6        | P2_06             | GPIO38, ADC0_VIN3                                  | GPIO. See the GPIO Multiplexing section for more information.                             |
-| D7        | P2_05             | GPIO37, ADC0_VIN2                                  | GPIO. See the GPIO Multiplexing section for more information.                             |
-| D8        | VBAT_ANA2         | Not applicable                                     | External Supply for Analog Circuits in the MCU.                                           |
-| D9        | VDCDC_CAP1N       | Not applicable                                     | Buck Converter Capacitor 1 Negative Terminal.                                             |
-| E1        | P1_11             | GPIO27,TMR1_OUT                                    | GPIO. See the GPIO Multiplexing section for more information.                             |
-| E2        | P0_08             | GPIO08, BPR0_TONE_N                                | GPIO. See the GPIO Multiplexing section for more information.                             |
-| E3        | P0_09             | GPIO09, BPR0_TONE_P, SPI2_CS1                      | GPIO. See the GPIO Multiplexing section for more information.                             |
-| E4        | P2_15             | GPIO47, SPI2_CS2, SPI1_CS3, SPI0_CS1               | GPIO. See the GPIO Multiplexing section for more information.                             |
-| E5 E6     | GND_DIG SYS_HWRST | Not applicable                                     | Ground Reference for Digital Circuits in the MCU. Hardware Reset Pin.                     |
-|           |                   | Not applicable                                     |                                                                                           |
-| E7        | VBAT_ADC          | Not applicable                                     | External Supply for Internal ADC.                                                         |
-| E9        | VDCDC_CAP1P       | Not applicable                                     | capacitor. Do not connect to external load. Buck Converter Capacitor 1 Positive Terminal. |
-| F1        | P1_01             | SYS_BMODE0, GPIO17                                 | GPIO. See the GPIO Multiplexing section for more information.                             |
-| F2        | P1_15             |                                                    | GPIO. See the GPIO Multiplexing section for more information.                             |
-| F3        |                   | GPIO31, SPT0_ACLK, UART1_TX                        | GPIO. See the GPIO Multiplexing section for more information.                             |
-| F4        | P1_06 P1_09       | GPIO22, SPI1_CLK, RGB_TMR0_1 GPIO25, SPI1_CS0, SWV | GPIO. See the GPIO Multiplexing section for more information.                             |
-| F5        | P2_14             | GPIO46, SPI0_CS3                                   | GPIO. See the GPIO Multiplexing section for more information.                             |
-| F6        | P2_08             | GPIO40, ADC0_VIN5, SPI0_CS2,                       | GPIO. See the GPIO Multiplexing section for more information.                             |
-| F7        | VREFP_ADC         | RTC1_SS3 Not applicable                            | External Reference Voltage for Internal ADC.                                              |
-| F8        | VDCDC_CAP2P       | Not applicable                                     | Buck Converter Capacitor 2 Positive Terminal.                                             |
-| F9        | VDCDC_CAP2N       | Not applicable                                     | Buck Converter Capacitor 2 Negative Terminal.                                             |
-| G1        | P2_00             | GPIO32, SPT0_AFS, UART1_RX                         | GPIO. See the GPIO Multiplexing section for more information.                             |
-| G2        | P0_12             | GPIO12, SPT0_AD0,                                  | GPIO. See the GPIO Multiplexing section for more information.                             |
-| G3        | P1_07             | UART0_SOUT_EN GPIO23, SPI1_MOSI,                   | GPIO. See the GPIO Multiplexing section for more information.                             |
-| G4        | P0_06             | RGB_TMR0_2 SWD0_CLK, GPIO06                        | GPIO. See the GPIO Multiplexing section for more information.                             |
-| G5        | P2_13             | GPIO45, UART1_RX, SPI0_CS2                         | GPIO. See the GPIO Multiplexing section for more information.                             |
-| G6        | P2_09             | GPIO41, ADC0_VIN6, SPI0_CS3                        | GPIO. See the GPIO Multiplexing section for more information.                             |
+| Pin No. | Mnemonic | Signal Names | Description |
+| - | - | - | - |
+| B6 | P1_10 | GPIO26, SPI0_CS1, SYS_CLKIN, SPI1_CS3 | GPIO. See the GPIO Multiplexing section for more information. |
+| B7 | P0_01 | GPIO01, SPI0_MOSI, SPT0_BFS | GPIO. See the GPIO Multiplexing section for more information. |
+| B8 | SYS_HFXTAL_OUT | Not applicable | High Frequency Crystal Output. |
+| B9 | SYS_HFXTAL_IN | Not applicable | High Frequency Crystal Input. |
+| C1 | P0_14 | GPIO14, TMR0_OUT, SPI1_RDY | GPIO. See the GPIO Multiplexing section for more information. |
+| C2 | P2_01 | GPIO33/SYS_WAKE3,TMR2_OUT | GPIO. See the GPIO Multiplexing section for more information. |
+| C3 | P1_03 | GPIO19, SPI2_MOSI | GPIO. See the GPIO Multiplexing section for more information. |
+| C4 | P3_01 | GPIO49, RGB_TMR0_2, SPT0_AFS | GPIO. See the GPIO Multiplexing section for more information. |
+| C5 | P0_11 | GPIO11, UART0_RX | GPIO. See the GPIO Multiplexing section for more information. |
+| C6 | P0_02 | GPIO02, SPI0_MISO, SPT0_BD0 | GPIO. See the GPIO Multiplexing section for more information. |
+| C7 | GND_ANA | Not applicable | Ground Reference for Analog Circuits in the MCU. |
+| C8 | SYS_LFXTAL_OUT | Not applicable | Low Frequency Crystal Output. |
+| C9 | SYS_LFXTAL_IN | Not applicable | Low Frequency Crystal Input. |
+| D1 | P1_13 | GPIO29,TMR2_OUT | GPIO. See the GPIO Multiplexing section for more information. |
+| D2 | P1_14 | GPIO30, SPI0_RDY | GPIO. See the GPIO Multiplexing section for more information. |
+| D3 | P2_02 | GPIO34, SPT0_ACNV, SPI1_CS2 | GPIO. See the GPIO Multiplexing section for more information. |
+| D4 | P1_12 | GPIO28, RTC1_SS2 | GPIO. See the GPIO Multiplexing section for more information. |
+| D5 | P0_04 | GPIO04, I2C0_SCL | GPIO. See the GPIO Multiplexing section for more information. |
+| D6 | P2_06 | GPIO38, ADC0_VIN3 | GPIO. See the GPIO Multiplexing section for more information. |
+| D7 | P2_05 | GPIO37, ADC0_VIN2 | GPIO. See the GPIO Multiplexing section for more information. |
+| D8 | VBAT_ANA2 | Not applicable | External Supply for Analog Circuits in the MCU. |
+| D9 | VDCDC_CAP1N | Not applicable | Buck Converter Capacitor 1 Negative Terminal. |
+| E1 | P1_11 | GPIO27,TMR1_OUT | GPIO. See the GPIO Multiplexing section for more information. |
+| E2 | P0_08 | GPIO08, BPR0_TONE_N | GPIO. See the GPIO Multiplexing section for more information. |
+| E3 | P0_09 | GPIO09, BPR0_TONE_P, SPI2_CS1 | GPIO. See the GPIO Multiplexing section for more information. |
+| E4 | P2_15 | GPIO47, SPI2_CS2, SPI1_CS3, SPI0_CS1 | GPIO. See the GPIO Multiplexing section for more information. |
+| E5 E6 | GND_DIG SYS_HWRST | Not applicable | Ground Reference for Digital Circuits in the MCU. Hardware Reset Pin. |
+|  |  | Not applicable |  |
+| E7 | VBAT_ADC | Not applicable | External Supply for Internal ADC. |
+| E9 | VDCDC_CAP1P | Not applicable | capacitor. Do not connect to external load. Buck Converter Capacitor 1 Positive Terminal. |
+| F1 | P1_01 | SYS_BMODE0, GPIO17 | GPIO. See the GPIO Multiplexing section for more information. |
+| F2 | P1_15 |  | GPIO. See the GPIO Multiplexing section for more information. |
+| F3 |  | GPIO31, SPT0_ACLK, UART1_TX | GPIO. See the GPIO Multiplexing section for more information. |
+| F4 | P1_06 P1_09 | GPIO22, SPI1_CLK, RGB_TMR0_1 GPIO25, SPI1_CS0, SWV | GPIO. See the GPIO Multiplexing section for more information. |
+| F5 | P2_14 | GPIO46, SPI0_CS3 | GPIO. See the GPIO Multiplexing section for more information. |
+| F6 | P2_08 | GPIO40, ADC0_VIN5, SPI0_CS2, | GPIO. See the GPIO Multiplexing section for more information. |
+| F7 | VREFP_ADC | RTC1_SS3 Not applicable | External Reference Voltage for Internal ADC. |
+| F8 | VDCDC_CAP2P | Not applicable | Buck Converter Capacitor 2 Positive Terminal. |
+| F9 | VDCDC_CAP2N | Not applicable | Buck Converter Capacitor 2 Negative Terminal. |
+| G1 | P2_00 | GPIO32, SPT0_AFS, UART1_RX | GPIO. See the GPIO Multiplexing section for more information. |
+| G2 | P0_12 | GPIO12, SPT0_AD0, | GPIO. See the GPIO Multiplexing section for more information. |
+| G3 | P1_07 | UART0_SOUT_EN GPIO23, SPI1_MOSI, | GPIO. See the GPIO Multiplexing section for more information. |
+| G4 | P0_06 | RGB_TMR0_2 SWD0_CLK, GPIO06 | GPIO. See the GPIO Multiplexing section for more information. |
+| G5 | P2_13 | GPIO45, UART1_RX, SPI0_CS2 | GPIO. See the GPIO Multiplexing section for more information. |
+| G6 | P2_09 | GPIO41, ADC0_VIN6, SPI0_CS3 | GPIO. See the GPIO Multiplexing section for more information. |
 
 ## Data Sheet
 
 <!-- image -->
 
-| Pin No.   | Mnemonic    | Signal Names                           | Description                                                                                                               |
-|-----------|-------------|----------------------------------------|---------------------------------------------------------------------------------------------------------------------------|
-| G7        | P2_04       | GPIO36, ADC0_VIN1                      | GPIO. See the GPIO Multiplexing section for more information.                                                             |
-| G8        | GND_ADC     | Not applicable                         | Ground Pin for Internal ADC.                                                                                              |
-| G9        | VLDO_OUT    | Not applicable                         | Low Drop Out Regulator Output. This pin is only for connecting the decoupling capacitor. Do not connect to external load. |
-| H1        | VBAT_DIG1   | Not applicable                         | External Supply for Digital Circuits in the MCU.                                                                          |
-| H2        | P2_11       | GPIO43, SPI1_CS1, SYS_CLKOUT, RTC1_SS1 | GPIO. See the GPIO Multiplexing section for more information.                                                             |
-| H3        | P1_08       | GPIO24, SPI1_MISO, RGB_TMR0_3          | GPIO. See the GPIO Multiplexing section for more information.                                                             |
-| H4        | P0_07       | SWD0_DATA, GPIO07                      | GPIO. See the GPIO Multiplexing section for more information.                                                             |
-| H5        | P2_12       | GPIO44, UART1_TX, SPI2_CS3             | GPIO. See the GPIO Multiplexing section for more information.                                                             |
-| H6        | P0_05       | GPIO05, I2C0_SDA                       | GPIO. See the GPIO Multiplexing section for more information.                                                             |
-| H7        | P2_07       | GPIO39, ADC0_VIN4, SPI2_CS3            | GPIO. See the GPIO Multiplexing section for more information.                                                             |
-| H8        | P2_03       | GPIO35, ADC0_VIN0                      | GPIO. See the GPIO Multiplexing section for more information.                                                             |
-| H9        | GND_VREFADC | Not applicable                         | Ground for ADC Reference Supply.                                                                                          |
+| Pin No. | Mnemonic | Signal Names | Description |
+| - | - | - | - |
+| G7 | P2_04 | GPIO36, ADC0_VIN1 | GPIO. See the GPIO Multiplexing section for more information. |
+| G8 | GND_ADC | Not applicable | Ground Pin for Internal ADC. |
+| G9 | VLDO_OUT | Not applicable | Low Drop Out Regulator Output. This pin is only for connecting the decoupling capacitor. Do not connect to external load. |
+| H1 | VBAT_DIG1 | Not applicable | External Supply for Digital Circuits in the MCU. |
+| H2 | P2_11 | GPIO43, SPI1_CS1, SYS_CLKOUT, RTC1_SS1 | GPIO. See the GPIO Multiplexing section for more information. |
+| H3 | P1_08 | GPIO24, SPI1_MISO, RGB_TMR0_3 | GPIO. See the GPIO Multiplexing section for more information. |
+| H4 | P0_07 | SWD0_DATA, GPIO07 | GPIO. See the GPIO Multiplexing section for more information. |
+| H5 | P2_12 | GPIO44, UART1_TX, SPI2_CS3 | GPIO. See the GPIO Multiplexing section for more information. |
+| H6 | P0_05 | GPIO05, I2C0_SDA | GPIO. See the GPIO Multiplexing section for more information. |
+| H7 | P2_07 | GPIO39, ADC0_VIN4, SPI2_CS3 | GPIO. See the GPIO Multiplexing section for more information. |
+| H8 | P2_03 | GPIO35, ADC0_VIN0 | GPIO. See the GPIO Multiplexing section for more information. |
+| H9 | GND_VREFADC | Not applicable | Ground for ADC Reference Supply. |
 
 Figure 15. 64-Lead LFCSP Pin Configuration
 
@@ -904,79 +904,79 @@ Figure 15. 64-Lead LFCSP Pin Configuration
 
 Table 23. 64-Lead LFCSP Pin Function Descriptions
 
-|   Pin No. | Mnemonic       | Signal Names                          | Description                                                                                                              |
-|-----------|----------------|---------------------------------------|--------------------------------------------------------------------------------------------------------------------------|
-|         1 | VBAT_ANA1      | Not applicable                        | External Supply for Analog Circuits in the MCU.                                                                          |
-|         2 | SYS_HFXTAL_IN  | Not applicable                        | High Frequency Crystal Input.                                                                                            |
-|         3 | SYS_HFXTAL_OUT | Not applicable                        | High Frequency Crystal Output.                                                                                           |
-|         4 | SYS_LFXTAL_IN  | Not applicable                        | Low Frequency Crystal Input.                                                                                             |
-|         5 | SYS_LFXTAL_OUT | Not applicable                        | Low Frequency Crystal Output.                                                                                            |
-|         6 | VDCDC_CAP1N    | Not applicable                        | Buck Converter Capacitor 1 Negative Terminal.                                                                            |
-|         7 | VDCDC_CAP1P    | Not applicable                        | Buck Converter Capacitor 1 Positive Terminal.                                                                            |
-|         8 | VBAT_ANA2      | Not applicable                        | External Supply for Analog Circuits in the MCU.                                                                          |
-|         9 | VDCDC_OUT      | Not applicable                        | Buck Converter Output. This pin is only for connecting the decoupling capacitor. Do not connect to external load.        |
-|        10 | VDCDC_CAP2N    | Not applicable                        | Buck Converter Capacitor 2 Negative Terminal.                                                                            |
-|        11 | VDCDC_CAP2P    | Not applicable                        | Buck Converter Capacitor 2 Positive Terminal.                                                                            |
-|        12 | VLDO_OUT       | Not applicable                        | Low Dropout Regulator Output. This pin is only for connecting the decoupling capacitor. Do not connect to external load. |
-|        13 | VREF_ADC       | Not applicable                        | External Reference Voltage for Internal ADC.                                                                             |
-|        14 | VBAT_ADC       | Not applicable                        | External Supply for Internal ADC.                                                                                        |
-|        15 | GND_VREFADC    | Not applicable                        | Ground for Internal ADC.                                                                                                 |
-|        16 | P2_03          | GPIO35, ADC0_VIN0                     | GPIO. See the GPIO Multiplexing section for more information.                                                            |
-|        17 | P2_04          | GPIO36, ADC0_VIN1                     | GPIO. See the GPIO Multiplexing section for more information.                                                            |
-|        18 | P2_05          | GPIO37, ADC0_VIN2                     | GPIO. See the GPIO Multiplexing section for more information.                                                            |
-|        19 | P2_06          | GPIO38, ADC0_VIN3                     | GPIO. See the GPIO Multiplexing section for more information.                                                            |
-|        20 | P2_07          | GPIO39, ADC0_VIN4, SPI2_CS3           | GPIO. See the GPIO Multiplexing section for more information.                                                            |
-|        21 | P2_08          | GPIO40, ADC0_VIN5, SPI0_CS2, RTC1_SS3 | GPIO. See the GPIO Multiplexing section for more information.                                                            |
-|        22 | P2_09          | GPIO41, ADC0_VIN6, SPI0_CS3           | GPIO. See the GPIO Multiplexing section for more information.                                                            |
-|        23 | P2_10          | GPIO42, ADC0_VIN7, SPI2_CS2           | GPIO.                                                                                                                    |
-|        24 | P0_05          | GPIO05, I2C0_SDA                      | GPIO. See the GPIO Multiplexing section for more information.                                                            |
-|        25 | SYS_HWRST      | Not applicable                        | Hardware Reset Pin.                                                                                                      |
-|        26 | P0_04          | GPIO04, I2C0_SCL                      | GPIO. See the GPIO Multiplexing section for more information.                                                            |
-|        27 | P0_07          | SWD0_DATA, GPIO07                     | GPIO. See the GPIO Multiplexing section for more information.                                                            |
+| Pin No. | Mnemonic | Signal Names | Description |
+| - | - | - | - |
+| 1 | VBAT_ANA1 | Not applicable | External Supply for Analog Circuits in the MCU. |
+| 2 | SYS_HFXTAL_IN | Not applicable | High Frequency Crystal Input. |
+| 3 | SYS_HFXTAL_OUT | Not applicable | High Frequency Crystal Output. |
+| 4 | SYS_LFXTAL_IN | Not applicable | Low Frequency Crystal Input. |
+| 5 | SYS_LFXTAL_OUT | Not applicable | Low Frequency Crystal Output. |
+| 6 | VDCDC_CAP1N | Not applicable | Buck Converter Capacitor 1 Negative Terminal. |
+| 7 | VDCDC_CAP1P | Not applicable | Buck Converter Capacitor 1 Positive Terminal. |
+| 8 | VBAT_ANA2 | Not applicable | External Supply for Analog Circuits in the MCU. |
+| 9 | VDCDC_OUT | Not applicable | Buck Converter Output. This pin is only for connecting the decoupling capacitor. Do not connect to external load. |
+| 10 | VDCDC_CAP2N | Not applicable | Buck Converter Capacitor 2 Negative Terminal. |
+| 11 | VDCDC_CAP2P | Not applicable | Buck Converter Capacitor 2 Positive Terminal. |
+| 12 | VLDO_OUT | Not applicable | Low Dropout Regulator Output. This pin is only for connecting the decoupling capacitor. Do not connect to external load. |
+| 13 | VREF_ADC | Not applicable | External Reference Voltage for Internal ADC. |
+| 14 | VBAT_ADC | Not applicable | External Supply for Internal ADC. |
+| 15 | GND_VREFADC | Not applicable | Ground for Internal ADC. |
+| 16 | P2_03 | GPIO35, ADC0_VIN0 | GPIO. See the GPIO Multiplexing section for more information. |
+| 17 | P2_04 | GPIO36, ADC0_VIN1 | GPIO. See the GPIO Multiplexing section for more information. |
+| 18 | P2_05 | GPIO37, ADC0_VIN2 | GPIO. See the GPIO Multiplexing section for more information. |
+| 19 | P2_06 | GPIO38, ADC0_VIN3 | GPIO. See the GPIO Multiplexing section for more information. |
+| 20 | P2_07 | GPIO39, ADC0_VIN4, SPI2_CS3 | GPIO. See the GPIO Multiplexing section for more information. |
+| 21 | P2_08 | GPIO40, ADC0_VIN5, SPI0_CS2, RTC1_SS3 | GPIO. See the GPIO Multiplexing section for more information. |
+| 22 | P2_09 | GPIO41, ADC0_VIN6, SPI0_CS3 | GPIO. See the GPIO Multiplexing section for more information. |
+| 23 | P2_10 | GPIO42, ADC0_VIN7, SPI2_CS2 | GPIO. |
+| 24 | P0_05 | GPIO05, I2C0_SDA | GPIO. See the GPIO Multiplexing section for more information. |
+| 25 | SYS_HWRST | Not applicable | Hardware Reset Pin. |
+| 26 | P0_04 | GPIO04, I2C0_SCL | GPIO. See the GPIO Multiplexing section for more information. |
+| 27 | P0_07 | SWD0_DATA, GPIO07 | GPIO. See the GPIO Multiplexing section for more information. |
 
 ## Data Sheet
 
 <!-- image -->
 
-|   Pin No. | Mnemonic   | Signal Names                                   | Description                                                   |
-|-----------|------------|------------------------------------------------|---------------------------------------------------------------|
-|        28 | P0_06      | SWD0_CLK, GPIO06                               | GPIO. See the GPIO Multiplexing section for more information. |
-|        29 | P1_09      | GPIO25, SPI1_CS0, SWV                          | GPIO. See the GPIO Multiplexing section for more information. |
-|        30 | P1_08      | GPIO24, SPI1_MISO, RGB_TMR0_3                  | GPIO. See the GPIO Multiplexing section for more information. |
-|        31 | P1_07      | GPIO23, SPI1_MOSI, RGB_TMR0_2                  | GPIO. See the GPIO Multiplexing section for more information. |
-|        32 | P1_06      | GPIO22, SPI1_CLK, RGB_TMR0_1                   | GPIO. See the GPIO Multiplexing section for more information. |
-|        33 | P2_11      | GPIO43, SPI1_CS1, SYS_CLKOUT, RTC1_SS1         | GPIO. See the GPIO Multiplexing section for more information. |
-|        34 | VBAT_DIG1  | Not applicable                                 | External Supply for Digital Circuits in the MCU.              |
-|        35 | P0_12      | GPIO12, SPT0_AD0, UART0_SOUT_EN                | GPIO. See the GPIO Multiplexing section for more information. |
-|        36 | P2_00      | GPIO32, SPT0_AFS, UART1_RX                     | GPIO. See the GPIO Multiplexing section for more information. |
-|        37 | P1_15      | GPIO31, SPT0_ACLK, UART1_TX                    | GPIO. See the GPIO Multiplexing section for more information. |
-|        38 | P1_01      | SYS_BMODE0, GPIO17                             | GPIO. See the GPIO Multiplexing section for more information. |
-|        39 | P0_09      | GPIO09, BPR0_TONE_P, SPI2_CS1                  | GPIO. See the GPIO Multiplexing section for more information. |
-|        40 | P0_08      | GPIO08, BPR0_TONE_N                            | GPIO. See the GPIO Multiplexing section for more information. |
-|        41 | P1_11      | GPIO27,TMR1_OUT                                | GPIO. See the GPIO Multiplexing section for more information. |
-|        42 | P1_12      | GPIO28, RTC1_SS2                               | GPIO. See the GPIO Multiplexing section for more information. |
-|        43 | P1_13      | GPIO29,TMR2_OUT                                | GPIO. See the GPIO Multiplexing section for more information. |
-|        44 | P1_14      | GPIO30, SPI0_RDY                               | GPIO. See the GPIO Multiplexing section for more information. |
-|        45 | P2_02      | GPIO34, SPT0_ACNV, SPI1_CS2                    | GPIO. See the GPIO Multiplexing section for more information. |
-|        46 | P0_14      | GPIO14, TMR0_OUT, SPI1_RDY                     | GPIO. See the GPIO Multiplexing section for more information. |
-|        47 | P1_00      | GPIO16/SYS_WAKE1                               | GPIO. See the GPIO Multiplexing section for more information. |
-|        48 | GND_DIG    | Not applicable                                 | Ground Reference for Digital Circuits in the MCU.             |
-|        49 | VBAT_DIG2  | Not applicable                                 | External Supply for Digital Circuits in the MCU.              |
-|        50 | P0_15      | GPIO15/SYS_WAKE0                               | GPIO. See the GPIO Multiplexing section for more information. |
-|        51 | P0_13      | GPIO13/SYS_WAKE2                               | GPIO. See the GPIO Multiplexing section for more information. |
-|        52 | P2_01      | GPIO33/SYS_WAKE3,TMR2_OUT                      | GPIO. See the GPIO Multiplexing section for more information. |
-|        53 | P1_05      | GPIO21, SPI2_CS0                               | GPIO. See the GPIO Multiplexing section for more information. |
-|        54 | P1_04      | GPIO20, SPI2_MISO                              | GPIO. See the GPIO Multiplexing section for more information. |
-|        55 | P1_03      | GPIO19, SPI2_MOSI                              | GPIO. See the GPIO Multiplexing section for more information. |
-|        56 | P1_02      | GPIO18, SPI2_CLK                               | GPIO. See the GPIO Multiplexing section for more information. |
-|        57 | P0_11      | GPIO11, UART0_RX                               | GPIO. See the GPIO Multiplexing section for more information. |
-|        58 | P0_10      | GPIO10, UART0_TX                               | GPIO. See the GPIO Multiplexing section for more information. |
-|        59 | P1_10      | GPIO26, SPI0_CS1, SYS_CLKIN,                   | GPIO. See the GPIO Multiplexing section for more information. |
-|        60 | P0_03      | SPI1_CS3 GPIO03, SPI0_CS0, SPT0_BCNV, SPI2_RDY | GPIO. See the GPIO Multiplexing section for more information. |
-|        61 | P0_02      | GPIO02, SPI0_MISO, SPT0_BD0                    | GPIO. See the GPIO Multiplexing section for more information. |
-|        62 | P0_01      | GPIO01, SPI0_MOSI, SPT0_BFS                    | GPIO. See the GPIO Multiplexing section for more information. |
-|        63 | P0_00      | GPIO00, SPI0_CLK, SPT0_BCLK                    | GPIO. See the GPIO Multiplexing section for more information. |
-|           | EPAD       | Not applicable                                 | Exposed Pad. The exposed pad must be grounded.                |
+| Pin No. | Mnemonic | Signal Names | Description |
+| - | - | - | - |
+| 28 | P0_06 | SWD0_CLK, GPIO06 | GPIO. See the GPIO Multiplexing section for more information. |
+| 29 | P1_09 | GPIO25, SPI1_CS0, SWV | GPIO. See the GPIO Multiplexing section for more information. |
+| 30 | P1_08 | GPIO24, SPI1_MISO, RGB_TMR0_3 | GPIO. See the GPIO Multiplexing section for more information. |
+| 31 | P1_07 | GPIO23, SPI1_MOSI, RGB_TMR0_2 | GPIO. See the GPIO Multiplexing section for more information. |
+| 32 | P1_06 | GPIO22, SPI1_CLK, RGB_TMR0_1 | GPIO. See the GPIO Multiplexing section for more information. |
+| 33 | P2_11 | GPIO43, SPI1_CS1, SYS_CLKOUT, RTC1_SS1 | GPIO. See the GPIO Multiplexing section for more information. |
+| 34 | VBAT_DIG1 | Not applicable | External Supply for Digital Circuits in the MCU. |
+| 35 | P0_12 | GPIO12, SPT0_AD0, UART0_SOUT_EN | GPIO. See the GPIO Multiplexing section for more information. |
+| 36 | P2_00 | GPIO32, SPT0_AFS, UART1_RX | GPIO. See the GPIO Multiplexing section for more information. |
+| 37 | P1_15 | GPIO31, SPT0_ACLK, UART1_TX | GPIO. See the GPIO Multiplexing section for more information. |
+| 38 | P1_01 | SYS_BMODE0, GPIO17 | GPIO. See the GPIO Multiplexing section for more information. |
+| 39 | P0_09 | GPIO09, BPR0_TONE_P, SPI2_CS1 | GPIO. See the GPIO Multiplexing section for more information. |
+| 40 | P0_08 | GPIO08, BPR0_TONE_N | GPIO. See the GPIO Multiplexing section for more information. |
+| 41 | P1_11 | GPIO27,TMR1_OUT | GPIO. See the GPIO Multiplexing section for more information. |
+| 42 | P1_12 | GPIO28, RTC1_SS2 | GPIO. See the GPIO Multiplexing section for more information. |
+| 43 | P1_13 | GPIO29,TMR2_OUT | GPIO. See the GPIO Multiplexing section for more information. |
+| 44 | P1_14 | GPIO30, SPI0_RDY | GPIO. See the GPIO Multiplexing section for more information. |
+| 45 | P2_02 | GPIO34, SPT0_ACNV, SPI1_CS2 | GPIO. See the GPIO Multiplexing section for more information. |
+| 46 | P0_14 | GPIO14, TMR0_OUT, SPI1_RDY | GPIO. See the GPIO Multiplexing section for more information. |
+| 47 | P1_00 | GPIO16/SYS_WAKE1 | GPIO. See the GPIO Multiplexing section for more information. |
+| 48 | GND_DIG | Not applicable | Ground Reference for Digital Circuits in the MCU. |
+| 49 | VBAT_DIG2 | Not applicable | External Supply for Digital Circuits in the MCU. |
+| 50 | P0_15 | GPIO15/SYS_WAKE0 | GPIO. See the GPIO Multiplexing section for more information. |
+| 51 | P0_13 | GPIO13/SYS_WAKE2 | GPIO. See the GPIO Multiplexing section for more information. |
+| 52 | P2_01 | GPIO33/SYS_WAKE3,TMR2_OUT | GPIO. See the GPIO Multiplexing section for more information. |
+| 53 | P1_05 | GPIO21, SPI2_CS0 | GPIO. See the GPIO Multiplexing section for more information. |
+| 54 | P1_04 | GPIO20, SPI2_MISO | GPIO. See the GPIO Multiplexing section for more information. |
+| 55 | P1_03 | GPIO19, SPI2_MOSI | GPIO. See the GPIO Multiplexing section for more information. |
+| 56 | P1_02 | GPIO18, SPI2_CLK | GPIO. See the GPIO Multiplexing section for more information. |
+| 57 | P0_11 | GPIO11, UART0_RX | GPIO. See the GPIO Multiplexing section for more information. |
+| 58 | P0_10 | GPIO10, UART0_TX | GPIO. See the GPIO Multiplexing section for more information. |
+| 59 | P1_10 | GPIO26, SPI0_CS1, SYS_CLKIN, | GPIO. See the GPIO Multiplexing section for more information. |
+| 60 | P0_03 | SPI1_CS3 GPIO03, SPI0_CS0, SPT0_BCNV, SPI2_RDY | GPIO. See the GPIO Multiplexing section for more information. |
+| 61 | P0_02 | GPIO02, SPI0_MISO, SPT0_BD0 | GPIO. See the GPIO Multiplexing section for more information. |
+| 62 | P0_01 | GPIO01, SPI0_MOSI, SPT0_BFS | GPIO. See the GPIO Multiplexing section for more information. |
+| 63 | P0_00 | GPIO00, SPI0_CLK, SPT0_BCLK | GPIO. See the GPIO Multiplexing section for more information. |
+|  | EPAD | Not applicable | Exposed Pad. The exposed pad must be grounded. |
 
 ## TYPICAL PERFORMANCE CHARACTERISTICS
 
@@ -1080,26 +1080,26 @@ For the address space containing MMRs, refer to Figure 22. These registers provi
 
 <!-- image -->
 
-| 0x4000_0C3C             | RGB TIMER                                                                        |
-|-------------------------|----------------------------------------------------------------------------------|
-| 0x4000_0C00             | RESERVED                                                                         |
-| 0x4000_082C             | GENERAL-PURPOSE TIMER 2                                                          |
-| 0x4000_0800             | RESERVED                                                                         |
-| 0x4000_042C             | GENERAL-PURPOSE TIMER 1                                                          |
-| 0x4000_0400             | RESERVED                                                                         |
-| 0x4000_002C             |                                                                                  |
-| 0x4000_0000 0x2005_4000 | RESERVED                                                                         |
-|                         | SYSTEM SRAM BANK 6 (16kB)                                                        |
-| 0x2005_0000             | SYSTEM SRAM BANK 5 (32kB)                                                        |
-| 0x2004_8000             | SYSTEM SRAM BANK 4 (16kB)                                                        |
-| 0x2004_4000             |                                                                                  |
-| 0x2004_0000             | SYSTEM SRAM BANK 3 (16kB)                                                        |
-| 0x2000_4000             | RESERVED                                                                         |
-| 0x2000_0000             | SYSTEM SRAM BANK 0 (16kB)                                                        |
-|                         | RESERVED                                                                         |
+| 0x4000_0C3C | RGB TIMER |
+| - | - |
+| 0x4000_0C00 | RESERVED |
+| 0x4000_082C | GENERAL-PURPOSE TIMER 2 |
+| 0x4000_0800 | RESERVED |
+| 0x4000_042C | GENERAL-PURPOSE TIMER 1 |
+| 0x4000_0400 | RESERVED |
+| 0x4000_002C |  |
+| 0x4000_0000 0x2005_4000 | RESERVED |
+|  | SYSTEM SRAM BANK 6 (16kB) |
+| 0x2005_0000 | SYSTEM SRAM BANK 5 (32kB) |
+| 0x2004_8000 | SYSTEM SRAM BANK 4 (16kB) |
+| 0x2004_4000 |  |
+| 0x2004_0000 | SYSTEM SRAM BANK 3 (16kB) |
+| 0x2000_4000 | RESERVED |
+| 0x2000_0000 | SYSTEM SRAM BANK 0 (16kB) |
+|  | RESERVED |
 | 0x1000_0000 0x1000_8000 | INSTRUCTION SRAM BANK 1, INSTRUCTION SRAM BANK 2, INSTRUCTION SRAM BANK 7 (32kB) |
-|                         | RESERVED                                                                         |
-| 0x0000_0000             | 512kB FLASH MEMORY                                                               |
+|  | RESERVED |
+| 0x0000_0000 | 512kB FLASH MEMORY |
 
 [For more information about the MMRs, refer to the ADuCM4050 Ultra Low Power ARM Cortex-M4F MCU with Integrated Power Management Hardware Reference.](http://www.analog.com/ADuCM4050?doc=ADuCM4050.pdf)
 
@@ -1124,47 +1124,47 @@ Figure 22. ADuCM4050 Memory Map-SRAM Mode 0
 
 <!-- image -->
 
-| 0x4000_5C0F 0x4000_7000 0x4000_70C4   | RESERVED ADC0                     |
-|---------------------------------------|-----------------------------------|
-|                                       | RESERVED                          |
-|                                       | BEEPER 0                          |
-| 0x4000_5C00                           | RESERVED                          |
-| 0x4000_544C                           | UART 1                            |
-| 0x4000_5400                           | RESERVED                          |
-| 0x4000_504C                           |                                   |
-| 0x4000_5000                           |                                   |
-| 0x4000_4438                           | RESERVED                          |
-| 0x4000_4400                           |                                   |
-| 0x4000_4038                           | RESERVED                          |
-| 0x4000_4000                           | RESERVED                          |
-| 0x4000_305C                           | I 2 C 0 MASTER/SLAVE              |
-|                                       | RESERVED                          |
-| 0x4000_2C1C 0x4000_3000               | WATCHDOG TIMER                    |
-| 0x4000_2C00                           | RESERVED                          |
-| 0x4000_2040                           | SYSTEM ID AND DEBUG ENABLE        |
-| 0x4000_14E8 0x4000_2000               | RESERVED                          |
-| 0x4000_1400                           | RESERVED REAL TIME CLOCK 1 (RTC1) |
-| 0x4000_10E8                           |                                   |
-|                                       | TIME CLOCK 0 (RTC0)               |
-|                                       | REAL                              |
-| 0x4000_1000                           |                                   |
+| 0x4000_5C0F 0x4000_7000 0x4000_70C4 | RESERVED ADC0 |
+| - | - |
+|  | RESERVED |
+|  | BEEPER 0 |
+| 0x4000_5C00 | RESERVED |
+| 0x4000_544C | UART 1 |
+| 0x4000_5400 | RESERVED |
+| 0x4000_504C |  |
+| 0x4000_5000 |  |
+| 0x4000_4438 | RESERVED |
+| 0x4000_4400 |  |
+| 0x4000_4038 | RESERVED |
+| 0x4000_4000 | RESERVED |
+| 0x4000_305C | I 2 C 0 MASTER/SLAVE |
+|  | RESERVED |
+| 0x4000_2C1C 0x4000_3000 | WATCHDOG TIMER |
+| 0x4000_2C00 | RESERVED |
+| 0x4000_2040 | SYSTEM ID AND DEBUG ENABLE |
+| 0x4000_14E8 0x4000_2000 | RESERVED |
+| 0x4000_1400 | RESERVED REAL TIME CLOCK 1 (RTC1) |
+| 0x4000_10E8 |  |
+|  | TIME CLOCK 0 (RTC0) |
+|  | REAL |
+| 0x4000_1000 |  |
 
 <!-- image -->
 
-| 0x4004_C814             | RESERVED                           |
-|-------------------------|------------------------------------|
+| 0x4004_C814 | RESERVED |
+| - | - |
 | 0x4004_40C8 0x4004_C000 | RESERVED CRYPTOGRAPHIC ACCELERATOR |
-| 0x4004_0418 0x4004_4000 | RESERVED                           |
-| 0x4004_0018 0x4004_0400 | RESERVED PROGRAMMABLE CRC ENGINE   |
-| 0x4003_806C 0x4004_0000 | RESERVED                           |
-| 0x4002_4038 0x4003_8000 |                                    |
-|                         | RESERVED SPIH 0 MASTER/SLAVE       |
-| 0x4002_00F8 0x4002_4000 | RESERVED                           |
-| 0x4001_8064 0x4002_0000 |                                    |
-|                         | RESERVED FLASH CONTROLLER          |
-|                         | RESERVED                           |
-| 0x4001_0FE4             | 0                                  |
-| 0x4001_0000             | DMA                                |
+| 0x4004_0418 0x4004_4000 | RESERVED |
+| 0x4004_0018 0x4004_0400 | RESERVED PROGRAMMABLE CRC ENGINE |
+| 0x4003_806C 0x4004_0000 | RESERVED |
+| 0x4002_4038 0x4003_8000 |  |
+|  | RESERVED SPIH 0 MASTER/SLAVE |
+| 0x4002_00F8 0x4002_4000 | RESERVED |
+| 0x4001_8064 0x4002_0000 |  |
+|  | RESERVED FLASH CONTROLLER |
+|  | RESERVED |
+| 0x4001_0FE4 | 0 |
+| 0x4001_0000 | DMA |
 
 ## SYSTEM INTEGRATION FEATURES
 
@@ -1180,10 +1180,10 @@ The ADuCM4050 MCU supports two boot modes: booting from internal flash and upgra
 
 ## Table 24. Boot Modes
 
-|   BootMode | Description                                    |
-|------------|------------------------------------------------|
-|          0 | UART download mode.                            |
-|          1 | Flash boot. Boot from integrated flash memory. |
+| BootMode | Description |
+| - | - |
+| 0 | UART download mode. |
+| 1 | Flash boot. Boot from integrated flash memory. |
 
 ## Power Management and Modes
 
@@ -1243,18 +1243,18 @@ The following features are available for power management and control:
 
 Table 25. Power Modes Wake-Up Times
 
-| Mode                   | VTOR 1   | RootClock   | HCLK/PCLK   | Wake-UpTime   |
-|------------------------|----------|-------------|-------------|---------------|
-| Flexi                  | Flash    | HFOSC       | 26MHz       | 1.605 µs      |
-| Hibernate              | Flash    | HFOSC       | 26MHz       | 10.356 µs     |
-|                        | SRAM     | HFOSC       | 26MHz       | 4.984 µs      |
-|                        | Flash    | HFXTAL      | 26MHz       | 686.452 µs    |
-|                        | Flash    | PLL_HFOSC   | 26MHz       | 14.487 µs     |
-|                        | Flash    | PLL_HFXTAL  | 26MHz       | 742.668 µs    |
-|                        | Flash    | PLL_HFOSC   | 52MHz       | 15.730 µs     |
-|                        | Flash    | PLL_HFXTAL  | 52MHz       | 726.101 µs    |
-| Shutdown               | Flash    | HFOSC       | 26MHz       | 68.144ms      |
-| Shutdown (FastWake-Up) | Flash    | HFOSC       | 26MHz       | 1.220ms       |
+| Mode | VTOR 1 | RootClock | HCLK/PCLK | Wake-UpTime |
+| - | - | - | - | - |
+| Flexi | Flash | HFOSC | 26MHz | 1.605 µs |
+| Hibernate | Flash | HFOSC | 26MHz | 10.356 µs |
+|  | SRAM | HFOSC | 26MHz | 4.984 µs |
+|  | Flash | HFXTAL | 26MHz | 686.452 µs |
+|  | Flash | PLL_HFOSC | 26MHz | 14.487 µs |
+|  | Flash | PLL_HFXTAL | 26MHz | 742.668 µs |
+|  | Flash | PLL_HFOSC | 52MHz | 15.730 µs |
+|  | Flash | PLL_HFXTAL | 52MHz | 726.101 µs |
+| Shutdown | Flash | HFOSC | 26MHz | 68.144ms |
+| Shutdown (FastWake-Up) | Flash | HFOSC | 26MHz | 1.220ms |
 
 1 VTOR means vector table offset register.
 
@@ -1407,15 +1407,15 @@ The SensorStrobe mechanism allows the ADuCM4050 MCU to be in a lower power state
 
 ## Table 26. RTC Features
 
-| Features                             | RTC0                                                                                                                                                                | RTC1 (FLEX_RTC)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-|--------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Resolution of Time Base (Prescaling) | Counts time at 1Hzinunits of seconds. Operationally, RTC0 always prescales to 1 Hz (for example, divide by 32,768) and always counts real time in units of seconds. | Can prescale the clock by any power of two from 0 to 15. It can count time in units of any of these 16 possible prescale settings. For example, the clock can be prescaled by 1, 2, 4, 8, …, 16,384, or 32,768.                                                                                                                                                                                                                                                                                                                                                                                                      |
-| Source Clock                         | LFXTAL.                                                                                                                                                             | Depending on the low frequency multiplexer configuration, the RTC is clocked by the LFXTAL or the LFOSC.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| Wake-UpTimer                         | Wake-up time is specified in units of seconds.                                                                                                                      | Supports alarm times down to a resolution of 30.52 µs, that is, where the time is specified down to a specific 32 kHz clock cycle.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
-| Number of Alarms                     | One alarm only. Uses an absolute, nonrepeating alarm time, specified in units of 1 sec.                                                                             | Two alarms. One absolute alarm time and one periodic alarm, repeating every 60 prescaled time units.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| SensorStrobe Mechanism               | Not available.                                                                                                                                                      | Four independent channels with fine control on duty cycle and frequency (0.5 Hz to 16.384 kHz). SensorStrobe is an alarm function in the RTC that can send an output pulse via GPIOs to an external device to instruct that device to take a measurement or perform some action at a specific time. SensorStrobe events are scheduled at a specific target time relative to the real-time count of the RTC. SensorStrobe can be enabled in active, flexi, and hibernate modes.                                                                                                                                       |
-| Input Capture                        | Not available.                                                                                                                                                      | Input capture takes a snapshot of the RTC real-time count when an external device signals an event via a transition on one of the GPIO inputs to the ADuCM4050 MCU.Typically, an input capture event is triggered by an autonomous measurement or action on such a device, which then signals to the ADuCM4050 MCUthat the RTC must take a snapshot of time corresponding to the event. Taking this snapshot can wake up the ADuCM4050 MCUand cause an interrupt to the CPU.The CPU can subsequently obtain information from the RTC on the exact 32 kHz cycle on which the input capture event occurred.            |
-| Input Sampling                       | Not available.                                                                                                                                                      | Each SensorStrobe channel has up to three separate GPIO inputs from an external device, which can be sampled based on the output pulse sent to the external device. Each channel can be configured to interrupttheADuCM4050MCUwhen any activity happens on these GPIO inputs from the external device. These inputs can broadcast sensor states such as first in, first out (FIFO) buffer full, switch open, and threshold crossed. This feature allows the ADuCM4050MCUto remain in a low power state and wake up to process the data only when a specific programmed sequence from an external device is detected. |
+| Features | RTC0 | RTC1 (FLEX_RTC) |
+| - | - | - |
+| Resolution of Time Base (Prescaling) | Counts time at 1Hzinunits of seconds. Operationally, RTC0 always prescales to 1 Hz (for example, divide by 32,768) and always counts real time in units of seconds. | Can prescale the clock by any power of two from 0 to 15. It can count time in units of any of these 16 possible prescale settings. For example, the clock can be prescaled by 1, 2, 4, 8, …, 16,384, or 32,768. |
+| Source Clock | LFXTAL. | Depending on the low frequency multiplexer configuration, the RTC is clocked by the LFXTAL or the LFOSC. |
+| Wake-UpTimer | Wake-up time is specified in units of seconds. | Supports alarm times down to a resolution of 30.52 µs, that is, where the time is specified down to a specific 32 kHz clock cycle. |
+| Number of Alarms | One alarm only. Uses an absolute, nonrepeating alarm time, specified in units of 1 sec. | Two alarms. One absolute alarm time and one periodic alarm, repeating every 60 prescaled time units. |
+| SensorStrobe Mechanism | Not available. | Four independent channels with fine control on duty cycle and frequency (0.5 Hz to 16.384 kHz). SensorStrobe is an alarm function in the RTC that can send an output pulse via GPIOs to an external device to instruct that device to take a measurement or perform some action at a specific time. SensorStrobe events are scheduled at a specific target time relative to the real-time count of the RTC. SensorStrobe can be enabled in active, flexi, and hibernate modes. |
+| Input Capture | Not available. | Input capture takes a snapshot of the RTC real-time count when an external device signals an event via a transition on one of the GPIO inputs to the ADuCM4050 MCU.Typically, an input capture event is triggered by an autonomous measurement or action on such a device, which then signals to the ADuCM4050 MCUthat the RTC must take a snapshot of time corresponding to the event. Taking this snapshot can wake up the ADuCM4050 MCUand cause an interrupt to the CPU.The CPU can subsequently obtain information from the RTC on the exact 32 kHz cycle on which the input capture event occurred. |
+| Input Sampling | Not available. | Each SensorStrobe channel has up to three separate GPIO inputs from an external device, which can be sampled based on the output pulse sent to the external device. Each channel can be configured to interrupttheADuCM4050MCUwhen any activity happens on these GPIO inputs from the external device. These inputs can broadcast sensor states such as first in, first out (FIFO) buffer full, switch open, and threshold crossed. This feature allows the ADuCM4050MCUto remain in a low power state and wake up to process the data only when a specific programmed sequence from an external device is detected. |
 
 ## Data Sheet
 
@@ -1530,12 +1530,12 @@ Table 27 shows the driver types.
 
 Table 27. Driver Types
 
-| DriverType 1,2,3   | Associated Pins                                                                                                               |
-|--------------------|-------------------------------------------------------------------------------------------------------------------------------|
-| Type A             | P0_00toP0_03, P0_07, P0_10to P0_13, P0_15, P1_00 to P1_10, P1_15, P2_00, P2_01, P2_04 to P2_14, P3_00 to P3_03, and SYS_HWRST |
-| Type B             | P0_08, P0_09, P0_14, P1_11 to P1_14, andP2_02                                                                                 |
-| Type C             | P0_04 and P0_05                                                                                                               |
-| TypeD              | P0_06                                                                                                                         |
+| DriverType 1,2,3 | Associated Pins |
+| - | - |
+| Type A | P0_00toP0_03, P0_07, P0_10to P0_13, P0_15, P1_00 to P1_10, P1_15, P2_00, P2_01, P2_04 to P2_14, P3_00 to P3_03, and SYS_HWRST |
+| Type B | P0_08, P0_09, P0_14, P1_11 to P1_14, andP2_02 |
+| Type C | P0_04 and P0_05 |
+| TypeD | P0_06 |
 
 - 1  In single drive mode, the maximum source/sink capacity is 2 mA.
 - 2  In double drive mode, the maximum source/sink capacity is 4 mA.
@@ -1563,19 +1563,19 @@ Using the following software configuration and the profile configuration shown i
 
 ## [ADuCM4050](https://www.analog.com/aducm4050?doc=aducm4050.pdf)
 
-| Table 28. EEMBCULPMark™-CP Profile Configuration   | Table 28. EEMBCULPMark™-CP Profile Configuration   |
-|----------------------------------------------------|----------------------------------------------------|
-| Profile Configuration                              | Value                                              |
-| Wake-UpTimer Module                                | RTC1                                               |
-| Wake-UpTimer Clock Source                          | External crystal                                   |
-| Wake-UpTimer Frequency                             | 32768 Hz                                           |
-| Wake-UpTimer Accuracy                              | 20ppm                                              |
-| Active Power Mode Name                             | Active mode                                        |
-| Active ModeClockConfiguration                      | 52MHz (CPU), 32 kHz (RTC)                          |
-| Active ModeVoltage Integrity                       | 1.74V                                              |
-| Inactive Power Mode Name                           | Hibernate                                          |
-| Inactive Clock Configuration                       | Off (CPU), 32 kHz (RTC)                            |
-| Inactive ModeVoltageIntegrity                      | 1.74V                                              |
+| Table 28. EEMBCULPMark™-CP Profile Configuration | Table 28. EEMBCULPMark™-CP Profile Configuration |
+| - | - |
+| Profile Configuration | Value |
+| Wake-UpTimer Module | RTC1 |
+| Wake-UpTimer Clock Source | External crystal |
+| Wake-UpTimer Frequency | 32768 Hz |
+| Wake-UpTimer Accuracy | 20ppm |
+| Active Power Mode Name | Active mode |
+| Active ModeClockConfiguration | 52MHz (CPU), 32 kHz (RTC) |
+| Active ModeVoltage Integrity | 1.74V |
+| Inactive Power Mode Name | Hibernate |
+| Inactive Clock Configuration | Off (CPU), 32 kHz (RTC) |
+| Inactive ModeVoltageIntegrity | 1.74V |
 
 ## GPIO MULTIPLEXING
 
@@ -1583,80 +1583,80 @@ The following tables capture signal multiplexing options for the GPIO pins.
 
 ## Table 29. Signal Multiplexing for Port 0 1
 
-| Pin   | Multiplexed Function 0   | Multiplexed Function 1   | Multiplexed Function 2   | Multiplexed Function 3   |
-|-------|--------------------------|--------------------------|--------------------------|--------------------------|
-| P0_00 | GPIO00                   | SPI0_CLK                 | SPT0_BCLK                | Not applicable           |
-| P0_01 | GPIO01                   | SPI0_MOSI                | SPT0_BFS                 | Not applicable           |
-| P0_02 | GPIO02                   | SPI0_MISO                | SPT0_BD0                 | Not applicable           |
-| P0_03 | GPIO03                   | SPI0_CS0                 | SPT0_BCNV                | SPI2_RDY                 |
-| P0_04 | GPIO04                   | I2C0_SCL                 | Not applicable           | Not applicable           |
-| P0_05 | GPIO05                   | I2C0_SDA                 | Not applicable           | Not applicable           |
-| P0_06 | SWD0_CLK                 | GPIO06                   | Not applicable           | Not applicable           |
-| P0_07 | SWD0_DATA                | GPIO07                   | Not applicable           | Not applicable           |
-| P0_08 | GPIO08                   | BPR0_TONE_N              | Not applicable           | Not applicable           |
-| P0_09 | GPIO09                   | BPR0_TONE_P              | SPI2_CS1                 | Not applicable           |
-| P0_10 | GPIO10                   | UART0_TX                 | Not applicable           | Not applicable           |
-| P0_11 | GPIO11                   | UART0_RX                 | Not applicable           | Not applicable           |
-| P0_12 | GPIO12                   | SPT0_AD0                 | Not applicable           | UART0_SOUT_EN            |
-| P0_13 | GPIO13/SYS_WAKE2         | Not applicable           | Not applicable           | Not applicable           |
-| P0_14 | GPIO14                   | TMR0_OUT                 | SPI1_RDY                 | Not applicable           |
-| P0_15 | GPIO15/SYS_WAKE0         | Not applicable           | Not applicable           | Not applicable           |
+| Pin | Multiplexed Function 0 | Multiplexed Function 1 | Multiplexed Function 2 | Multiplexed Function 3 |
+| - | - | - | - | - |
+| P0_00 | GPIO00 | SPI0_CLK | SPT0_BCLK | Not applicable |
+| P0_01 | GPIO01 | SPI0_MOSI | SPT0_BFS | Not applicable |
+| P0_02 | GPIO02 | SPI0_MISO | SPT0_BD0 | Not applicable |
+| P0_03 | GPIO03 | SPI0_CS0 | SPT0_BCNV | SPI2_RDY |
+| P0_04 | GPIO04 | I2C0_SCL | Not applicable | Not applicable |
+| P0_05 | GPIO05 | I2C0_SDA | Not applicable | Not applicable |
+| P0_06 | SWD0_CLK | GPIO06 | Not applicable | Not applicable |
+| P0_07 | SWD0_DATA | GPIO07 | Not applicable | Not applicable |
+| P0_08 | GPIO08 | BPR0_TONE_N | Not applicable | Not applicable |
+| P0_09 | GPIO09 | BPR0_TONE_P | SPI2_CS1 | Not applicable |
+| P0_10 | GPIO10 | UART0_TX | Not applicable | Not applicable |
+| P0_11 | GPIO11 | UART0_RX | Not applicable | Not applicable |
+| P0_12 | GPIO12 | SPT0_AD0 | Not applicable | UART0_SOUT_EN |
+| P0_13 | GPIO13/SYS_WAKE2 | Not applicable | Not applicable | Not applicable |
+| P0_14 | GPIO14 | TMR0_OUT | SPI1_RDY | Not applicable |
+| P0_15 | GPIO15/SYS_WAKE0 | Not applicable | Not applicable | Not applicable |
 
 1  Available in WLCSP and LFCSP.
 
 ## Table 30. Signal Multiplexing for Port 1 1
 
-| Pin   | Multiplexed Function 0   | Multiplexed Function 1   | Multiplexed Function 2   | Multiplexed Function 3   |
-|-------|--------------------------|--------------------------|--------------------------|--------------------------|
-| P1_00 | GPIO16/SYS_WAKE1         | Not applicable           | Not applicable           | Not applicable           |
-| P1_01 | SYS_BMODE0               | GPIO17                   | Not applicable           | Not applicable           |
-| P1_02 | GPIO18                   | SPI2_CLK                 | Not applicable           | Not applicable           |
-| P1_03 | GPIO19                   | SPI2_MOSI                | Not applicable           | Not applicable           |
-| P1_04 | GPIO20                   | SPI2_MISO                | Not applicable           | Not applicable           |
-| P1_05 | GPIO21                   | SPI2_CS0                 | Not applicable           | Not applicable           |
-| P1_06 | GPIO22                   | SPI1_CLK                 | Not applicable           | RGB_TMR0_1               |
-| P1_07 | GPIO23                   | SPI1_MOSI                | Not applicable           | RGB_TMR0_2               |
-| P1_08 | GPIO24                   | SPI1_MISO                | Not applicable           | RGB_TMR0_3               |
-| P1_09 | GPIO25                   | SPI1_CS0                 | Not applicable           | SWV                      |
-| P1_10 | GPIO26                   | SPI0_CS1                 | SYS_CLKIN                | SPI1_CS3                 |
-| P1_11 | GPIO27                   | Not applicable           | TMR1_OUT                 | Not applicable           |
-| P1_12 | GPIO28                   | Not applicable           | RTC1_SS2                 | Not applicable           |
-| P1_13 | GPIO29                   | TMR2_OUT                 | Not applicable           | Not applicable           |
-| P1_14 | GPIO30                   | Not applicable           | SPI0_RDY                 | Not applicable           |
-| P1_15 | GPIO31                   | SPT0_ACLK                | UART1_TX                 | Not applicable           |
+| Pin | Multiplexed Function 0 | Multiplexed Function 1 | Multiplexed Function 2 | Multiplexed Function 3 |
+| - | - | - | - | - |
+| P1_00 | GPIO16/SYS_WAKE1 | Not applicable | Not applicable | Not applicable |
+| P1_01 | SYS_BMODE0 | GPIO17 | Not applicable | Not applicable |
+| P1_02 | GPIO18 | SPI2_CLK | Not applicable | Not applicable |
+| P1_03 | GPIO19 | SPI2_MOSI | Not applicable | Not applicable |
+| P1_04 | GPIO20 | SPI2_MISO | Not applicable | Not applicable |
+| P1_05 | GPIO21 | SPI2_CS0 | Not applicable | Not applicable |
+| P1_06 | GPIO22 | SPI1_CLK | Not applicable | RGB_TMR0_1 |
+| P1_07 | GPIO23 | SPI1_MOSI | Not applicable | RGB_TMR0_2 |
+| P1_08 | GPIO24 | SPI1_MISO | Not applicable | RGB_TMR0_3 |
+| P1_09 | GPIO25 | SPI1_CS0 | Not applicable | SWV |
+| P1_10 | GPIO26 | SPI0_CS1 | SYS_CLKIN | SPI1_CS3 |
+| P1_11 | GPIO27 | Not applicable | TMR1_OUT | Not applicable |
+| P1_12 | GPIO28 | Not applicable | RTC1_SS2 | Not applicable |
+| P1_13 | GPIO29 | TMR2_OUT | Not applicable | Not applicable |
+| P1_14 | GPIO30 | Not applicable | SPI0_RDY | Not applicable |
+| P1_15 | GPIO31 | SPT0_ACLK | UART1_TX | Not applicable |
 
 1  Available in WLCSP and LFCSP.
 
 Table 31. Signal Multiplexing for Port 2
 
-|       | Availability   | Availability   |                        |                        |                        |                        |
-|-------|----------------|----------------|------------------------|------------------------|------------------------|------------------------|
-| Pin   | WLCSP          | LFCSP          | Multiplexed Function 0 | Multiplexed Function 1 | Multiplexed Function 2 | Multiplexed Function 3 |
-| P2_00 | Yes            | Yes            | GPIO32                 | SPT0_AFS               | UART1_RX               | Not applicable         |
-| P2_01 | Yes            | Yes            | GPIO33/SYS_WAKE3       | Not applicable         | TMR2_OUT               | Not applicable         |
-| P2_02 | Yes            | Yes            | GPIO34                 | SPT0_ACNV              | SPI1_CS2               | Not applicable         |
-| P2_03 | Yes            | Yes            | GPIO35                 | ADC0_VIN0              | Not applicable         | Not applicable         |
-| P2_04 | Yes            | Yes            | GPIO36                 | ADC0_VIN1              | Not applicable         | Not applicable         |
-| P2_05 | Yes            | Yes            | GPIO37                 | ADC0_VIN2              | Not applicable         | Not applicable         |
-| P2_06 | Yes            | Yes            | GPIO38                 | ADC0_VIN3              | Not applicable         | Not applicable         |
-| P2_07 | Yes            | Yes            | GPIO39                 | ADC0_VIN4              | SPI2_CS3               | Not applicable         |
-| P2_08 | Yes            | Yes            | GPIO40                 | ADC0_VIN5              | SPI0_CS2               | RTC1_SS3               |
-| P2_09 | Yes            | Yes            | GPIO41                 | ADC0_VIN6              | SPI0_CS3               | Not applicable         |
-| P2_10 | No             | Yes            | GPIO42                 | ADC0_VIN7              | SPI2_CS2               | Not applicable         |
-| P2_11 | Yes            | Yes            | GPIO43                 | SPI1_CS1               | SYS_CLKOUT             | RTC1_SS1               |
-| P2_12 | Yes            | No             | GPIO44                 | UART1_TX               | SPI2_CS3               | Not applicable         |
-| P2_13 | Yes            | No             | GPIO45                 | UART1_RX               | SPI0_CS2               | Not applicable         |
-| P2_14 | Yes            | No             | GPIO46                 | SPI0_CS3               | Not applicable         | Not applicable         |
-| P2_15 | Yes            | No             | GPIO47                 | SPI2_CS2               | SPI1_CS3               | SPI0_CS1               |
+|  | Availability | Availability |  |  |  |  |
+| - | - | - | - | - | - | - |
+| Pin | WLCSP | LFCSP | Multiplexed Function 0 | Multiplexed Function 1 | Multiplexed Function 2 | Multiplexed Function 3 |
+| P2_00 | Yes | Yes | GPIO32 | SPT0_AFS | UART1_RX | Not applicable |
+| P2_01 | Yes | Yes | GPIO33/SYS_WAKE3 | Not applicable | TMR2_OUT | Not applicable |
+| P2_02 | Yes | Yes | GPIO34 | SPT0_ACNV | SPI1_CS2 | Not applicable |
+| P2_03 | Yes | Yes | GPIO35 | ADC0_VIN0 | Not applicable | Not applicable |
+| P2_04 | Yes | Yes | GPIO36 | ADC0_VIN1 | Not applicable | Not applicable |
+| P2_05 | Yes | Yes | GPIO37 | ADC0_VIN2 | Not applicable | Not applicable |
+| P2_06 | Yes | Yes | GPIO38 | ADC0_VIN3 | Not applicable | Not applicable |
+| P2_07 | Yes | Yes | GPIO39 | ADC0_VIN4 | SPI2_CS3 | Not applicable |
+| P2_08 | Yes | Yes | GPIO40 | ADC0_VIN5 | SPI0_CS2 | RTC1_SS3 |
+| P2_09 | Yes | Yes | GPIO41 | ADC0_VIN6 | SPI0_CS3 | Not applicable |
+| P2_10 | No | Yes | GPIO42 | ADC0_VIN7 | SPI2_CS2 | Not applicable |
+| P2_11 | Yes | Yes | GPIO43 | SPI1_CS1 | SYS_CLKOUT | RTC1_SS1 |
+| P2_12 | Yes | No | GPIO44 | UART1_TX | SPI2_CS3 | Not applicable |
+| P2_13 | Yes | No | GPIO45 | UART1_RX | SPI0_CS2 | Not applicable |
+| P2_14 | Yes | No | GPIO46 | SPI0_CS3 | Not applicable | Not applicable |
+| P2_15 | Yes | No | GPIO47 | SPI2_CS2 | SPI1_CS3 | SPI0_CS1 |
 
 Table 32. Signal Multiplexing for Port 3 1
 
-| Pin   | Multiplexed Function 0   | Multiplexed Function 1   | Multiplexed Function 2   | Multiplexed Function 3   |
-|-------|--------------------------|--------------------------|--------------------------|--------------------------|
-| P3_00 | GPIO48                   | RGB_TMR0_1               | SPT0_ACLK                | Not applicable           |
-| P3_01 | GPIO49                   | RGB_TMR0_2               | SPT0_AFS                 | Not applicable           |
-| P3_02 | GPIO50                   | RGB_TMR0_3               | SPT0_AD0                 | Not applicable           |
-| P3_03 | GPIO51                   | Not applicable           | SPT0_ACNV                | Not applicable           |
+| Pin | Multiplexed Function 0 | Multiplexed Function 1 | Multiplexed Function 2 | Multiplexed Function 3 |
+| - | - | - | - | - |
+| P3_00 | GPIO48 | RGB_TMR0_1 | SPT0_ACLK | Not applicable |
+| P3_01 | GPIO49 | RGB_TMR0_2 | SPT0_AFS | Not applicable |
+| P3_02 | GPIO50 | RGB_TMR0_3 | SPT0_AD0 | Not applicable |
+| P3_03 | GPIO51 | Not applicable | SPT0_ACNV | Not applicable |
 
 <!-- image -->
 
@@ -1694,9 +1694,9 @@ Analog Devices, Inc., is committed, through future silicon revisions, to continu
 
 ## ADuCM4050 FUNCTIONALITY ISSUES
 
-|   Silicon Revision Identifier | SiliconStatus   | No.ofReportedAnomalies           |
-|-------------------------------|-----------------|----------------------------------|
-|                           0.1 | Released        | 3 (21000011, 21000016, 21000017) |
+| Silicon Revision Identifier | SiliconStatus | No.ofReportedAnomalies |
+| - | - | - |
+| 0.1 | Released | 3 (21000011, 21000016, 21000017) |
 
 A silicon revision number with the form x.y is branded on all devices. The silicon revision can be electronically determined by reading Bits[3:0] of the SYS\_CHIPID register. SYS\_CHIPID = 0x1 indicates Silicon Revision 0.1, and SYS\_CHIPID = 0x0 indicates Silicon Revision 0.0.
 
@@ -1704,17 +1704,17 @@ A silicon revision number with the form x.y is branded on all devices. The silic
 
 ## Table 33. 21000011-I 2 C Master Mode Fails to Generate Clock when Clock Dividers are Too Small
 
-| Issue      | When the I 2 C clock dividers are configured in master mode such that the sum of the low and high bit fields in the I2C_DIV register is less than 16, the I 2 C fails to generate a clock.   |
-|------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Workaround | Program the I 2 C clock dividers such that I2C_DIV.LOW + I2C_DIV.HIGH ≥ 16.                                                                                                                  |
-| Revision   | 0.1                                                                                                                                                                                          |
+| Issue | When the I 2 C clock dividers are configured in master mode such that the sum of the low and high bit fields in the I2C_DIV register is less than 16, the I 2 C fails to generate a clock. |
+| - | - |
+| Workaround | Program the I 2 C clock dividers such that I2C_DIV.LOW + I2C_DIV.HIGH ≥ 16. |
+| Revision | 0.1 |
 
 ## Table 34. 21000016-Possible Receive Data Loss with I 2 C Automatic Clock Stretching
 
-| Issue      | When the I 2 C Rx FIFO is full andnew I 2 C data is received, a data overflow occurs.When automatic clock stretching is enabled, the transaction is paused by holding the SCL (Pin P0_04) line low. This function works as expected when the next read happens after the clock is stretched (that is, after the overflow is detected). However, if the read occurs after the last bit of the I 2 C data is received but before the clock is stretched, the received data is not written to the Rx FIFO and is lost.   |
-|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Workaround | When I 2 C automatic clock stretching is enabled, read the FIFO should only after the overflow flag is set in the status register to ensure that that Rx FIFO is never read at the same time that the overflow is asserted.                                                                                                                                                                                                                                                                                           |
-| Revision   | 0.1                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| Issue | When the I 2 C Rx FIFO is full andnew I 2 C data is received, a data overflow occurs.When automatic clock stretching is enabled, the transaction is paused by holding the SCL (Pin P0_04) line low. This function works as expected when the next read happens after the clock is stretched (that is, after the overflow is detected). However, if the read occurs after the last bit of the I 2 C data is received but before the clock is stretched, the received data is not written to the Rx FIFO and is lost. |
+| - | - |
+| Workaround | When I 2 C automatic clock stretching is enabled, read the FIFO should only after the overflow flag is set in the status register to ensure that that Rx FIFO is never read at the same time that the overflow is asserted. |
+| Revision | 0.1 |
 
 ## Table 35. 21000017-SPI Read Command Mode Does Not Work Properly when SPI\_CNT is 1 and DMA is Enabled
 
@@ -1749,11 +1749,11 @@ Alternatively, do not use Tx DMA operation on the SPI transmit side, by taking t
 
 ## Data Sheet
 
-|   ReferenceNo. | Description                                                              | Status     |
-|----------------|--------------------------------------------------------------------------|------------|
-|       21000011 | I 2 Cmaster modefails to generate clock whenclock dividers are too small | Identified |
-|       21000016 | Possible receive data loss with I 2 Cautomatic clock stretching          | Identified |
-|       21000017 | SPIreadcommandmodedoesnotworkproperlywhenSPI_CNTis1andDMAisenabled       | Identified |
+| ReferenceNo. | Description | Status |
+| - | - | - |
+| 21000011 | I 2 Cmaster modefails to generate clock whenclock dividers are too small | Identified |
+| 21000016 | Possible receive data loss with I 2 Cautomatic clock stretching | Identified |
+| 21000017 | SPIreadcommandmodedoesnotworkproperlywhenSPI_CNTis1andDMAisenabled | Identified |
 
 This completes the Silicon Anomaly section.
 
@@ -1765,8 +1765,8 @@ This completes the Silicon Anomaly section.
 
 ## ORDERING GUIDE
 
-| Model 1                                                                                                           | Temperature Range                                                          | Package Description                                                                                                                                                                                                                                                                                                                          | Package Option                             |
-|-------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------|
+| Model 1 | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
 | ADUCM4050BCBZ-RL ADUCM4050BCBZ-R7 ADUCM4050BCPZ ADUCM4050BCPZ-RL ADUCM4050BCPZ-R7 EV-COG-AD4050LZ EV-COG-AD4050WZ | -40°C to +85°C -40°C to +85°C -40°C to +85°C -40°C to +85°C -40°C to +85°C | 72-Ball Wafer Level Chip Scale Package [WLCSP], 13'Reel 72-Ball Wafer Level Chip Scale Package [WLCSP], 7'Reel 64-Lead Lead Frame Chip Scale Package [LFCSP] 64-Lead Lead Frame Chip Scale Package [LFCSP], 13'Reel 64-Lead Lead Frame Chip Scale Package [LFCSP], 7'Reel ADuCM4050 LFCSP Development Board ADuCM4050WLCSP Development Board | CB-72-3 CB-72-3 CP-64-17 CP-64-17 CP-64-17 |
 
 I 2 C refers to a communications protocol originally developed by Philips Semiconductors (now NXP Semiconductors).

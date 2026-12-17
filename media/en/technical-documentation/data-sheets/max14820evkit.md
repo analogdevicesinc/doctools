@@ -92,118 +92,118 @@ See  Table  1  for  a  description  of  all  the  EV  kit  jumper configurations
 
 ## Table 1. Jumper Descriptions
 
-| JUMPER    | SHUNT POSITON   | DESCRIPTION                                                             |
-|-----------|-----------------|-------------------------------------------------------------------------|
-| JU1       | Closed*         | Enables the C/Q LED indicator                                           |
-| JU1       | Open            | Disables the C/Q LED indicator                                          |
-| JU2       | Closed*         | Enables the DO LED indicator                                            |
-| JU2       | Open            | Disables the DO LED indicator                                           |
-| JU4       | 1-2*            | Device is powered by the internal LDO                                   |
-|           | 1-3             | Device is powered by external 5V connected on TP8                       |
-| JU5       | 1-2*            | Device VL is connected to LDO33                                         |
-|           | 2-3             | Device VL is connected to V5                                            |
-| JU6       | 1-3*            | TXEN pin is controlled by the microcontroller through the GUI           |
-| JU6       | 1-2             | TXEN pin is connected to VL                                             |
-| JU6       | 1-4             | TXEN pin is connected to GND                                            |
-| JU7       | 1-3*            | TXQ pin is controlled by the microcontroller through the GUI            |
-| JU7       | 1-2             | TXQ pin is connected to VL                                              |
-| JU7       | 1-4             | TXQ pin is connected to GND                                             |
-| JU8       | 1-3*            | TXC pin is controlled by the microcontroller through the GUI            |
-| JU8       | 1-2             | TXC pin is connected to VL                                              |
-| JU8       | 1-4             | TXC pin is connected to GND                                             |
-| JU9       | 1-3*            | LO pin is controlled by the microcontroller through the GUI             |
-| JU9       | 1-2             | LO pin is connected to VL                                               |
-| JU9       | 1-4             | LO pin is connected to GND                                              |
-| JU10      | Closed*         | Device logic IO pins are connected to the on-board microcontroller      |
-| JU10      | Open            | Device logic IO pins are disconnected from the on-board microcontroller |
-| JU11      | Closed*         | Enables the WU LED indicator                                            |
-| JU11      | Open            | Disables the WU LED indicator                                           |
-| JU13      | Closed*         | Enables the IRQ LED indicator                                           |
-|           | Open            | Disables the IRQ LED indicator                                          |
-| JU14      | Closed*         | Enables the LI LED indicator                                            |
-|           | Open            | Disables the LI LED indicator                                           |
-| JU15      | Closed*         | Enables the RX LED indicator                                            |
-| JU15      | Open            | Disables the RX LED indicator                                           |
-| JU16-JU19 | Closed*         | Device uses the on-board SPI interface                                  |
-| JU16-JU19 | Open            | Device uses an external SPI interface                                   |
-| JU23      | Closed*         | Device LDOIN is bypassed by the 0.1µF capacitor                         |
-| JU23      | Open            | Device LDOIN has no bypass capacitor                                    |
+| JUMPER | SHUNT POSITON | DESCRIPTION |
+| - | - | - |
+| JU1 | Closed* | Enables the C/Q LED indicator |
+| JU1 | Open | Disables the C/Q LED indicator |
+| JU2 | Closed* | Enables the DO LED indicator |
+| JU2 | Open | Disables the DO LED indicator |
+| JU4 | 1-2* | Device is powered by the internal LDO |
+|  | 1-3 | Device is powered by external 5V connected on TP8 |
+| JU5 | 1-2* | Device VL is connected to LDO33 |
+|  | 2-3 | Device VL is connected to V5 |
+| JU6 | 1-3* | TXEN pin is controlled by the microcontroller through the GUI |
+| JU6 | 1-2 | TXEN pin is connected to VL |
+| JU6 | 1-4 | TXEN pin is connected to GND |
+| JU7 | 1-3* | TXQ pin is controlled by the microcontroller through the GUI |
+| JU7 | 1-2 | TXQ pin is connected to VL |
+| JU7 | 1-4 | TXQ pin is connected to GND |
+| JU8 | 1-3* | TXC pin is controlled by the microcontroller through the GUI |
+| JU8 | 1-2 | TXC pin is connected to VL |
+| JU8 | 1-4 | TXC pin is connected to GND |
+| JU9 | 1-3* | LO pin is controlled by the microcontroller through the GUI |
+| JU9 | 1-2 | LO pin is connected to VL |
+| JU9 | 1-4 | LO pin is connected to GND |
+| JU10 | Closed* | Device logic IO pins are connected to the on-board microcontroller |
+| JU10 | Open | Device logic IO pins are disconnected from the on-board microcontroller |
+| JU11 | Closed* | Enables the WU LED indicator |
+| JU11 | Open | Disables the WU LED indicator |
+| JU13 | Closed* | Enables the IRQ LED indicator |
+|  | Open | Disables the IRQ LED indicator |
+| JU14 | Closed* | Enables the LI LED indicator |
+|  | Open | Disables the LI LED indicator |
+| JU15 | Closed* | Enables the RX LED indicator |
+| JU15 | Open | Disables the RX LED indicator |
+| JU16-JU19 | Closed* | Device uses the on-board SPI interface |
+| JU16-JU19 | Open | Device uses an external SPI interface |
+| JU23 | Closed* | Device LDOIN is bypassed by the 0.1µF capacitor |
+| JU23 | Open | Device LDOIN has no bypass capacitor |
 
 *Default position.
 
 ## MAX14820 EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| 14820.EXE               | Application program                        |
-| CDM20600.EXE            | Installs the USB device driver             |
-| UNINST.EXE              | Uninstalls the EV kit software             |
-| USB_Driver_Help_200.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| 14820.EXE | Application program |
+| CDM20600.EXE | Installs the USB device driver |
+| UNINST.EXE | Uninstalls the EV kit software |
+| USB_Driver_Help_200.PDF | USB driver installation help file |
 
 Evaluates: MAX14820/MAX14821
 
 ## Component Suppliers
 
-| SUPPLIER              | WEBSITE                 |
-|-----------------------|-------------------------|
+| SUPPLIER | WEBSITE |
+| - | - |
 | Hong Kong X'tals Ltd. | www.hongkongcrystal.com |
-| Murata Americas       | www.murata.com          |
-| Semtech Corporation   | www.semtech.com         |
+| Murata Americas | www.murata.com |
+| Semtech Corporation | www.semtech.com |
 
 Note: Indicate that you are using the MAX14820 or MAX14821 when contacting these component suppliers.
 
 ## MAX14820 EV Kit Bill of Materials
 
-|   ITEM | DESCRIPTION                                                |   QTY | DESIGNATOR                          | MANUFACTURER / PART NUMBER          |
-|--------|------------------------------------------------------------|-------|-------------------------------------|-------------------------------------|
-|      1 | 470pF ±5%, 50V C0G ceramic capacitors (0805)               |     3 | C1-C3                               | Murata GRM2165C1H471J               |
-|      2 | 1uF ±10%, 50V X7R ceramic capacitor (0805)                 |     2 | C4, C6                              | Murata GRM21BR71H105K               |
-|      3 | 0.1uF ±10%, 50V X7R ceramic capacitors (0603)              |     2 | C28, C29                            | Murata GRM188R71H104K               |
-|      4 | 0.1uF ±10%, 16V X5R ceramic capacitors (0603)              |    12 | C7, C8, C10, C15, C18-C24, C26      | Murata GRM188R61C104K               |
-|      5 | 1uF ±10%, 16V X5R ceramic capacitor (0603)                 |     1 | C9                                  | Murata GRM188R61C105K               |
-|      6 | 0.033uF ±10%, 16V X7R ceramic capacitor (0603)             |     1 | C11                                 | Murata GRM188R71C333K               |
-|      7 | 10pF ±5%, 50V C0G ceramic capacitors (0603)                |     2 | C12, C13                            | MURATA GRM1885C1H100J               |
-|      8 | 10uF ±20%, 6.3V X5R ceramic capacitors (0603)              |     2 | C14, C25                            | Murata GRM188R60J106M               |
-|      9 | 22pF ±5%, 50V C0G ceramic capacitors (0603)                |     2 | C16, C17                            | MURATA GRM1885C1H220J               |
-|     10 | Hyper-bright low current green LED (0603)                  |     8 | D1- D6, D11, D12                    | OSRAM OPTO LG L29K-G2J1-24-Z        |
-|     11 | TVS diode, 33V,4A                                          |     3 | D7-D9                               | Semtech SDC36C.TCT                  |
-|     12 | Ferrite beads, 0.1OHM DCR, 30OHM@100MHz                    |     1 | FB1                                 | MURATA BLM18PG300SN1                |
-|     13 | USB type-B right angle receptacle                          |     1 | J3                                  | ASSMANN AU-Y1007-R                  |
-|     14 | 2-pin headers (36 pin strip, cut to fit)                   |     6 | JU1, JU2, JU11, JU13-JU15           | Sullins PEC36SAAN                   |
-|     15 | 3-pin headers (36 pin strip, cut to fit)                   |     2 | JU4, JU5                            | Sullins PEC36SAAN                   |
-|     16 | 4-pin headers (36 pin strip, cut to fit)                   |     4 | JU6-JU9                             | Sullins PEC36SAAN                   |
-|     17 | 28-pin (2x14) dual-row header (2x36 pin strip, cut to fit) |     1 | JU10                                | Sullins PEC36DAAN                   |
-|     18 | 20k ±5% resistors (0603)                                   |     2 | R1, R2                              |                                     |
-|     19 | 10 ±1% resistors (0603)                                    |     1 | R9                                  |                                     |
-|     20 | 1.5k ±5% resistors (0603)                                  |     7 | R4, R6, R7, R10, R11, R17, R20      |                                     |
-|     21 | 10k ±5% resistors (0603)                                   |     2 | R5, R14                             |                                     |
-|     22 | 2.2k ±5% resistor (0603)                                   |     1 | R12                                 |                                     |
-|     23 | 470 ±5% resistor (0603)                                    |     1 | R13                                 |                                     |
-|     24 | 0 ±5% resistors (0603)                                     |     2 | R15, R16 R18,                       |                                     |
-|     25 | 27 ±5% resistors (0603)                                    |     2 | R19                                 |                                     |
-|     26 | 1 ±1% resistor (2010)                                      |     1 | R23                                 |                                     |
-|     27 | Red multipurpose test points                               |    12 | TP1, TP6-TP10, TP22                 | Keystone 5010                       |
-|     28 | Black multipurpose test points                             |     2 | TP2, TP11                           | Keystone 5011                       |
-|     29 | Yellow multipurpose test points                            |    13 | TP3-TP5, TP12-TP21                  | Keystone 5014                       |
-|     30 | IO-LINK device transceiver (24 TQFN-EP)                    |     1 | U1                                  | Maxim MAX14820ETG+                  |
-|     31 | Microcontroller (68 QFN-EP)                                |     1 | U2                                  | Maxim MAXQ2000-RAX+                 |
-|     32 | LDO regulator (5 SO70)                                     |     1 | U3                                  | Maxim MAX8511EXK25+                 |
-|     33 | USB UART                                                   |     1 | U4                                  | FTDI FT232BL (32 TQFP)              |
-|     34 | 93C46 type (64kx16) 3-wire EEPROM (8 SOIC)                 |     1 | U5                                  | Atmel AT93C46EN-SH-B                |
-|     35 | LDO regulator (5 SO70)                                     |     1 | U6                                  | Maxim MAX8511EXK33+                 |
-|     36 | 16MHz crystal                                              |     1 | Y1                                  | Hongkong X'tals SSM16000N1HK188F0-0 |
-|     37 | 6MHz crystal                                               |     1 | Y2                                  | Hongkong X'tals SSL60000N1HK188F0-0 |
-|     38 | Shunts, 2 position, 0.1 center                             |    26 | See Jumper Table                    | Kycon SX1100-B                      |
-|     39 | Printed Circuit Board                                      |     1 | MAX14820/14821 EVALUATION KIT       | 1 oz copper                         |
-|        | Not installed, 10-pin (2x5) dual-row header                |     0 | J1                                  |                                     |
-|        | Not installed, 0603 resistor                               |     0 | R21                                 |                                     |
-|        | Not installed, 0603 capacitor                              |     0 | C5                                  |                                     |
-|        |                                                            |       | JUMPER TABLE                        | JUMPER TABLE                        |
-|        |                                                            |       | Jumper                              | Shunt Location                      |
-|        |                                                            |       | JU1, JU2, JU4, JU5, JU11, JU13-JU15 | pins 1-2                            |
-|        |                                                            |       | JU10                                | all rows closed.                    |
-|        |                                                            |       | JU6-JU9                             | pins 1-3                            |
+| ITEM | DESCRIPTION | QTY | DESIGNATOR | MANUFACTURER / PART NUMBER |
+| - | - | - | - | - |
+| 1 | 470pF ±5%, 50V C0G ceramic capacitors (0805) | 3 | C1-C3 | Murata GRM2165C1H471J |
+| 2 | 1uF ±10%, 50V X7R ceramic capacitor (0805) | 2 | C4, C6 | Murata GRM21BR71H105K |
+| 3 | 0.1uF ±10%, 50V X7R ceramic capacitors (0603) | 2 | C28, C29 | Murata GRM188R71H104K |
+| 4 | 0.1uF ±10%, 16V X5R ceramic capacitors (0603) | 12 | C7, C8, C10, C15, C18-C24, C26 | Murata GRM188R61C104K |
+| 5 | 1uF ±10%, 16V X5R ceramic capacitor (0603) | 1 | C9 | Murata GRM188R61C105K |
+| 6 | 0.033uF ±10%, 16V X7R ceramic capacitor (0603) | 1 | C11 | Murata GRM188R71C333K |
+| 7 | 10pF ±5%, 50V C0G ceramic capacitors (0603) | 2 | C12, C13 | MURATA GRM1885C1H100J |
+| 8 | 10uF ±20%, 6.3V X5R ceramic capacitors (0603) | 2 | C14, C25 | Murata GRM188R60J106M |
+| 9 | 22pF ±5%, 50V C0G ceramic capacitors (0603) | 2 | C16, C17 | MURATA GRM1885C1H220J |
+| 10 | Hyper-bright low current green LED (0603) | 8 | D1- D6, D11, D12 | OSRAM OPTO LG L29K-G2J1-24-Z |
+| 11 | TVS diode, 33V,4A | 3 | D7-D9 | Semtech SDC36C.TCT |
+| 12 | Ferrite beads, 0.1OHM DCR, 30OHM@100MHz | 1 | FB1 | MURATA BLM18PG300SN1 |
+| 13 | USB type-B right angle receptacle | 1 | J3 | ASSMANN AU-Y1007-R |
+| 14 | 2-pin headers (36 pin strip, cut to fit) | 6 | JU1, JU2, JU11, JU13-JU15 | Sullins PEC36SAAN |
+| 15 | 3-pin headers (36 pin strip, cut to fit) | 2 | JU4, JU5 | Sullins PEC36SAAN |
+| 16 | 4-pin headers (36 pin strip, cut to fit) | 4 | JU6-JU9 | Sullins PEC36SAAN |
+| 17 | 28-pin (2x14) dual-row header (2x36 pin strip, cut to fit) | 1 | JU10 | Sullins PEC36DAAN |
+| 18 | 20k ±5% resistors (0603) | 2 | R1, R2 |  |
+| 19 | 10 ±1% resistors (0603) | 1 | R9 |  |
+| 20 | 1.5k ±5% resistors (0603) | 7 | R4, R6, R7, R10, R11, R17, R20 |  |
+| 21 | 10k ±5% resistors (0603) | 2 | R5, R14 |  |
+| 22 | 2.2k ±5% resistor (0603) | 1 | R12 |  |
+| 23 | 470 ±5% resistor (0603) | 1 | R13 |  |
+| 24 | 0 ±5% resistors (0603) | 2 | R15, R16 R18, |  |
+| 25 | 27 ±5% resistors (0603) | 2 | R19 |  |
+| 26 | 1 ±1% resistor (2010) | 1 | R23 |  |
+| 27 | Red multipurpose test points | 12 | TP1, TP6-TP10, TP22 | Keystone 5010 |
+| 28 | Black multipurpose test points | 2 | TP2, TP11 | Keystone 5011 |
+| 29 | Yellow multipurpose test points | 13 | TP3-TP5, TP12-TP21 | Keystone 5014 |
+| 30 | IO-LINK device transceiver (24 TQFN-EP) | 1 | U1 | Maxim MAX14820ETG+ |
+| 31 | Microcontroller (68 QFN-EP) | 1 | U2 | Maxim MAXQ2000-RAX+ |
+| 32 | LDO regulator (5 SO70) | 1 | U3 | Maxim MAX8511EXK25+ |
+| 33 | USB UART | 1 | U4 | FTDI FT232BL (32 TQFP) |
+| 34 | 93C46 type (64kx16) 3-wire EEPROM (8 SOIC) | 1 | U5 | Atmel AT93C46EN-SH-B |
+| 35 | LDO regulator (5 SO70) | 1 | U6 | Maxim MAX8511EXK33+ |
+| 36 | 16MHz crystal | 1 | Y1 | Hongkong X'tals SSM16000N1HK188F0-0 |
+| 37 | 6MHz crystal | 1 | Y2 | Hongkong X'tals SSL60000N1HK188F0-0 |
+| 38 | Shunts, 2 position, 0.1 center | 26 | See Jumper Table | Kycon SX1100-B |
+| 39 | Printed Circuit Board | 1 | MAX14820/14821 EVALUATION KIT | 1 oz copper |
+|  | Not installed, 10-pin (2x5) dual-row header | 0 | J1 |  |
+|  | Not installed, 0603 resistor | 0 | R21 |  |
+|  | Not installed, 0603 capacitor | 0 | C5 |  |
+|  |  |  | JUMPER TABLE | JUMPER TABLE |
+|  |  |  | Jumper | Shunt Location |
+|  |  |  | JU1, JU2, JU4, JU5, JU11, JU13-JU15 | pins 1-2 |
+|  |  |  | JU10 | all rows closed. |
+|  |  |  | JU6-JU9 | pins 1-3 |
 
 ## MAX14820 EV Kit Schematics
 
@@ -237,8 +237,8 @@ MAX14820 EV Kit-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14820EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -249,10 +249,10 @@ MAX14820 EV Kit-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                             | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------|-----------------|
-|                 0 | 6/11            | Initial release                         | -               |
-|                 1 | 3/15            | Updated schematic, layout and BOM files | 1-2, 7-10       |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/11 | Initial release | - |
+| 1 | 3/15 | Updated schematic, layout and BOM files | 1-2, 7-10 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

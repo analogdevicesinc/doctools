@@ -33,11 +33,11 @@ Click here to ask an associate for production status of specific part numbers.
 
 ## EV Kit Contents
 
-|   QTY | DESCRIPTION                               |
-|-------|-------------------------------------------|
-|     5 | DS28E30X+ interface PCB boards            |
-|     1 | DS9481P-300# USB to I 2 C /1-Wire Adapter |
-|     1 | USB Type-A to Micro-USB Type-B Cable      |
+| QTY | DESCRIPTION |
+| - | - |
+| 5 | DS28E30X+ interface PCB boards |
+| 1 | DS9481P-300# USB to I 2 C /1-Wire Adapter |
+| 1 | USB Type-A to Micro-USB Type-B Cable |
 
 #Denotes RoHS compliance.
 
@@ -155,15 +155,15 @@ The  DS28E30  EV  kit  Lite  requires  the  device  selection for  correct  oper
 
 ## Table 1. GUI Setup and Usage Flows Supported
 
-| FLOW             | DESCRIPTION                                                                                                                      |
-|------------------|----------------------------------------------------------------------------------------------------------------------------------|
+| FLOW | DESCRIPTION |
+| - | - |
 | Generic Commands | Generic non-cryptographic DS28E30 commands (e.g., Read Device, Read and Write Memory, Set and Read Protection, and RNG function) |
-| Auth ECDSAWrite* | Examples to set up device for ECDSAauthentication, certificate generation, and verification.                                     |
+| Auth ECDSAWrite* | Examples to set up device for ECDSAauthentication, certificate generation, and verification. |
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | DS28E30EVKIT# | EV Kit |
 
 #Denotes RoHS compliance.
@@ -178,16 +178,16 @@ The  DS28E30  EV  kit  Lite  requires  the  device  selection for  correct  oper
 
 ## DS28E30 EV Kit Bill of Materials
 
-| DESIGNATOR   |   QTY | DESCRIPTION                                  |
-|--------------|-------|----------------------------------------------|
-| Pack-Out     |     1 | 1-Wire Authenticator EV kit DS28E30EVKIT#    |
-| Pack-Out     |     1 | CABLE, USBA-TO-MICRO-B CABLE (1M) 68784-0001 |
-| Pack-Out     |     1 | BOX, BROWN, 9 3/16' X 7' X 1 1/4' 2          |
-| Pack-Out     |     1 | FOAM, ANTI-STATIC PE 12X12X3.175MM           |
-| Pack-Out     |     1 | LABEL, SATIN 1-3/4' X 1-3/8'                 |
-| Pack-Out     |     1 | 2X3', STATISHIELDING, ZIPTOP                 |
-| Pack-Out     |     1 | INSERT+, MAXIM WEB INSTRUCTION               |
-| Pack-Out     |     1 | DS9481P-300 EVAL KIT# DS9481P-300#           |
+| DESIGNATOR | QTY | DESCRIPTION |
+| - | - | - |
+| Pack-Out | 1 | 1-Wire Authenticator EV kit DS28E30EVKIT# |
+| Pack-Out | 1 | CABLE, USBA-TO-MICRO-B CABLE (1M) 68784-0001 |
+| Pack-Out | 1 | BOX, BROWN, 9 3/16' X 7' X 1 1/4' 2 |
+| Pack-Out | 1 | FOAM, ANTI-STATIC PE 12X12X3.175MM |
+| Pack-Out | 1 | LABEL, SATIN 1-3/4' X 1-3/8' |
+| Pack-Out | 1 | 2X3', STATISHIELDING, ZIPTOP |
+| Pack-Out | 1 | INSERT+, MAXIM WEB INSTRUCTION |
+| Pack-Out | 1 | DS9481P-300 EVAL KIT# DS9481P-300# |
 
 ## DS28E30 EV Kit Schematic
 
@@ -215,15 +215,15 @@ Maxim  Integrated
 
 Evaluates: DS28E30
 
-| DESIGNATOR   |   QTY | DESCRIPTION                                      |
-|--------------|-------|--------------------------------------------------|
-| DS28E30+ PCB |     5 | PCB+, DS28E30+                                   |
-| C1, C2       |     2 | CAP+,0.47UF,10%,10V, X7R,0603                    |
-| J1           |     1 | CONNECTOR, MALE, THROUGH HOLE, .100', R/A, 6PINS |
-| J2           |     1 | CONNECTOR+, RCPT,.100' 6POS, R/AGOLD             |
-| U1           |     1 | 1-WIRE AUTHENTICATOR                             |
-| PACK-OUT     |     1 | LABEL BLANK THT-1-423 0.75 X 0.25                |
-| PACK-OUT     |     1 | BAG, STATIC SHIELDZIP4X6, W/ESD LO               |
+| DESIGNATOR | QTY | DESCRIPTION |
+| - | - | - |
+| DS28E30+ PCB | 5 | PCB+, DS28E30+ |
+| C1, C2 | 2 | CAP+,0.47UF,10%,10V, X7R,0603 |
+| J1 | 1 | CONNECTOR, MALE, THROUGH HOLE, .100', R/A, 6PINS |
+| J2 | 1 | CONNECTOR+, RCPT,.100' 6POS, R/AGOLD |
+| U1 | 1 | 1-WIRE AUTHENTICATOR |
+| PACK-OUT | 1 | LABEL BLANK THT-1-423 0.75 X 0.25 |
+| PACK-OUT | 1 | BAG, STATIC SHIELDZIP4X6, W/ESD LO |
 
 Drawn  B y:
 
@@ -265,10 +265,10 @@ DS28E30 EV Kit PCB-Layer 3
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION             | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------|-----------------|
-|                 0 | 3/21            | Initial release         | -               |
-|                 1 | 1/22            | Updated user guide link | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/21 | Initial release | - |
+| 1 | 1/22 | Updated user guide link | 1 |
 
 <!-- image -->
 

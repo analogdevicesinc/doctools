@@ -54,42 +54,42 @@ Additional application and technical information can be found in the ADM2795E da
 
 ## TABLE OF CONTENTS
 
-| Features................................................................                                                                                                                   | 1                                                                                                                                                                                          | ESD Caution.......................................................8   |
-|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------|
-| Enhanced Product Features..................................1                                                                                                                               | Pin Configuration and                                                                                                                                                                      | Function Descriptions........ 9                                       |
-| Applications...........................................................                                                                                                                    | 1 Typical Performance                                                                                                                                                                      | Characteristics...................10                                  |
-| General Description...............................................1                                                                                                                        | Test                                                                                                                                                                                       | Circuits.........................................................14   |
-| Functional Block Diagram......................................3                                                                                                                            | Switching                                                                                                                                                                                  | Characteristics.................................15                    |
-| Specifications........................................................                                                                                                                     | 4 Theory of                                                                                                                                                                                | Operation.............................................16              |
-| Electrical Specifications......................................4                                                                                                                           | RS-485 With Added DO-160G                                                                                                                                                                  | EMC                                                                   |
-| Timing Specifications......................................... 5                                                                                                                           | Robustness....................................................                                                                                                                             | 16                                                                    |
-| Insulation Specifications.....................................5                                                                                                                            | Certified DO-160G EMC                                                                                                                                                                      | Protection................. 16                                        |
-| Regulatory Information.......................................7                                                                                                                             | DO-160G ADM2795E-EP                                                                                                                                                                        | Test Details.............16                                           |
-| Absolute Maximum Ratings...................................8                                                                                                                               | Outline                                                                                                                                                                                    | Dimensions............................................. 18            |
-| Thermal Resistance........................................... 8                                                                                                                            | Ordering Guide.................................................18                                                                                                                          |                                                                       |
-| Electrostatic Discharge (ESD) Ratings for ADM2795E-EP.................................................8                                                                                    | Evaluation Boards............................................18                                                                                                                            |                                                                       |
-| Electrical Fast Transients (EFT) and Surge                                                                                                                                                 |                                                                                                                                                                                            |                                                                       |
-| Ratings for ADM2795E-EP...............................8                                                                                                                                    |                                                                                                                                                                                            |                                                                       |
-| REVISION HISTORY                                                                                                                                                                           |                                                                                                                                                                                            |                                                                       |
-| 4/2026-Rev. 0 to Rev. A                                                                                                                                                                    |                                                                                                                                                                                            |                                                                       |
-| Changes to Features Section..........................................................................................................................                                      | Changes to Features Section..........................................................................................................................                                      | 1                                                                     |
-| Moved Figure 1................................................................................................................................................3                            | Moved Figure 1................................................................................................................................................3                            |                                                                       |
-| Changes to Specifications Section..................................................................................................................                                        | Changes to Specifications Section..................................................................................................................                                        | 4                                                                     |
-| Added Electrical Specifications Section...........................................................................................................4                                        | Added Electrical Specifications Section...........................................................................................................4                                        |                                                                       |
-| Moved Table 1..................................................................................................................................................4                           | Moved Table 1..................................................................................................................................................4                           |                                                                       |
-| Changes to Input Capacitance Parameter, Table 1.........................................................................................                                                   | Changes to Input Capacitance Parameter, Table 1.........................................................................................                                                   | 4                                                                     |
-| Changed Insulation and Safety Related Specifications Section to Insulation                                                                                                                 | Changed Insulation and Safety Related Specifications Section to Insulation                                                                                                                 | Specifications Section..............5                                 |
-| Changes to Insulation Specifications Section and Table 3..............................................................................                                                     | Changes to Insulation Specifications Section and Table 3..............................................................................                                                     | 5                                                                     |
-| Moved Figure 2................................................................................................................................................6                            | Moved Figure 2................................................................................................................................................6                            |                                                                       |
-| Changes to Figure 2 Caption...........................................................................................................................6                                    | Changes to Figure 2 Caption...........................................................................................................................6                                    |                                                                       |
-| Deleted Package Characteristics Section and Table 4; Renumbered                                                                                                                            | Deleted Package Characteristics Section and Table 4; Renumbered                                                                                                                            | Sequentially.........................................6                |
-| Changes to Regulatory Information Section and Table 4.................................................................................7                                                    | Changes to Regulatory Information Section and Table 4.................................................................................7                                                    |                                                                       |
-| Deleted DIN V VDE V 0884-10 (VDE V 0884-10) Insulation Characteristics Section                                                                                                             | Deleted DIN V VDE V 0884-10 (VDE V 0884-10) Insulation Characteristics Section                                                                                                             | and Table 6..................7                                        |
-| Changes to Table 5..........................................................................................................................................8                              | Changes to Table 5..........................................................................................................................................8                              |                                                                       |
-| Deleted Table 8................................................................................................................................................8                           | Deleted Table 8................................................................................................................................................8                           |                                                                       |
-| Added Electrostatic Discharge (ESD) Ratings for ADM2795E-EP Section and Table                                                                                                              | Added Electrostatic Discharge (ESD) Ratings for ADM2795E-EP Section and Table                                                                                                              | 7..................................8                                  |
-| Electrical Fast Transients (EFT) and Surge Ratings for ADM2795E-EP                                                                                                                         | Electrical Fast Transients (EFT) and Surge Ratings for ADM2795E-EP                                                                                                                         |                                                                       |
-| Added Section, Table 8, Table 9........................................................................................................................................................... | Added Section, Table 8, Table 9........................................................................................................................................................... | 8                                                                     |
+| Features................................................................ | 1 | ESD Caution.......................................................8 |
+| - | - | - |
+| Enhanced Product Features..................................1 | Pin Configuration and | Function Descriptions........ 9 |
+| Applications........................................................... | 1 Typical Performance | Characteristics...................10 |
+| General Description...............................................1 | Test | Circuits.........................................................14 |
+| Functional Block Diagram......................................3 | Switching | Characteristics.................................15 |
+| Specifications........................................................ | 4 Theory of | Operation.............................................16 |
+| Electrical Specifications......................................4 | RS-485 With Added DO-160G | EMC |
+| Timing Specifications......................................... 5 | Robustness.................................................... | 16 |
+| Insulation Specifications.....................................5 | Certified DO-160G EMC | Protection................. 16 |
+| Regulatory Information.......................................7 | DO-160G ADM2795E-EP | Test Details.............16 |
+| Absolute Maximum Ratings...................................8 | Outline | Dimensions............................................. 18 |
+| Thermal Resistance........................................... 8 | Ordering Guide.................................................18 |  |
+| Electrostatic Discharge (ESD) Ratings for ADM2795E-EP.................................................8 | Evaluation Boards............................................18 |  |
+| Electrical Fast Transients (EFT) and Surge |  |  |
+| Ratings for ADM2795E-EP...............................8 |  |  |
+| REVISION HISTORY |  |  |
+| 4/2026-Rev. 0 to Rev. A |  |  |
+| Changes to Features Section.......................................................................................................................... | Changes to Features Section.......................................................................................................................... | 1 |
+| Moved Figure 1................................................................................................................................................3 | Moved Figure 1................................................................................................................................................3 |  |
+| Changes to Specifications Section.................................................................................................................. | Changes to Specifications Section.................................................................................................................. | 4 |
+| Added Electrical Specifications Section...........................................................................................................4 | Added Electrical Specifications Section...........................................................................................................4 |  |
+| Moved Table 1..................................................................................................................................................4 | Moved Table 1..................................................................................................................................................4 |  |
+| Changes to Input Capacitance Parameter, Table 1......................................................................................... | Changes to Input Capacitance Parameter, Table 1......................................................................................... | 4 |
+| Changed Insulation and Safety Related Specifications Section to Insulation | Changed Insulation and Safety Related Specifications Section to Insulation | Specifications Section..............5 |
+| Changes to Insulation Specifications Section and Table 3.............................................................................. | Changes to Insulation Specifications Section and Table 3.............................................................................. | 5 |
+| Moved Figure 2................................................................................................................................................6 | Moved Figure 2................................................................................................................................................6 |  |
+| Changes to Figure 2 Caption...........................................................................................................................6 | Changes to Figure 2 Caption...........................................................................................................................6 |  |
+| Deleted Package Characteristics Section and Table 4; Renumbered | Deleted Package Characteristics Section and Table 4; Renumbered | Sequentially.........................................6 |
+| Changes to Regulatory Information Section and Table 4.................................................................................7 | Changes to Regulatory Information Section and Table 4.................................................................................7 |  |
+| Deleted DIN V VDE V 0884-10 (VDE V 0884-10) Insulation Characteristics Section | Deleted DIN V VDE V 0884-10 (VDE V 0884-10) Insulation Characteristics Section | and Table 6..................7 |
+| Changes to Table 5..........................................................................................................................................8 | Changes to Table 5..........................................................................................................................................8 |  |
+| Deleted Table 8................................................................................................................................................8 | Deleted Table 8................................................................................................................................................8 |  |
+| Added Electrostatic Discharge (ESD) Ratings for ADM2795E-EP Section and Table | Added Electrostatic Discharge (ESD) Ratings for ADM2795E-EP Section and Table | 7..................................8 |
+| Electrical Fast Transients (EFT) and Surge Ratings for ADM2795E-EP | Electrical Fast Transients (EFT) and Surge Ratings for ADM2795E-EP |  |
+| Added Section, Table 8, Table 9........................................................................................................................................................... | Added Section, Table 8, Table 9........................................................................................................................................................... | 8 |
 
 7/2017-Revision 0: Initial Version
 
@@ -107,56 +107,56 @@ Figure 1. ADM2795E-EP Functional Block Diagram
 
 Table 1. Electrical Characteristics
 
-| Parameter                                                             | Symbol             | Min         |   Typ | Max          | Unit   | Test Conditions/Comments                                   |
-|-----------------------------------------------------------------------|--------------------|-------------|-------|--------------|--------|------------------------------------------------------------|
-| SUPPLY CURRENT                                                        |                    |             |       |              |        |                                                            |
-| Power Supply Current                                                  |                    |             |       |              |        |                                                            |
-| Logic Side                                                            | I DD1              |             |       | 10           | mA     | Unloaded output, DE = V DD1 , RE = 0V                      |
-| TxD/RxD Data Rate = 2.5Mbps                                           |                    |             |       | 10           | mA     | Unloaded output, DE = V DD1 , RE = 0V                      |
-| Bus Side                                                              | I DD2              |             |       | 12           | mA     | Unloaded output, DE = V DD1 , RE = 0V                      |
-| TxD/RxD Data Rate = 2.5Mbps                                           |                    |             |       | 90           | mA     | Unloaded output, DE = V DD1 , RE = 0V                      |
-|                                                                       |                    |             |       | 130          | mA     | DE = V DD1 , RE = 0V, V DD2 = 5.5V, R = 27Ω, see Figure 27 |
-|                                                                       |                    |             |    94 |              | mA     | DE = V DD1 , RE = 0V, V DD2 = 5.5V, R = 27Ω, see Figure 27 |
-|                                                                       |                    |             |    46 |              | mA     | DE = V DD1 , RE = 0V, V DD2 = 3.0V, R = 27Ω, see Figure 27 |
-| Supply Current in Shutdown Mode                                       | I SHDN             |             |       | 10           | mA     | DE = 0V, RE = V DD1                                        |
-| DRIVER                                                                |                    |             |       |              |        |                                                            |
-| Differential Outputs                                                  |                    |             |       |              |        |                                                            |
-| Differential Output Voltage                                           | &#124;V OD &#124;  | 1.5         |       | 5.0          | V      | V DD2 ≥ 3.0V, R = 27Ω or 50Ω, see Figure 27                |
-|                                                                       |                    | 2.1         |       | 5.0          | V      | V DD2 ≥ 4.5V, R = 27Ω or 50Ω, see Figure 27                |
-|                                                                       | &#124;V OD3 &#124; | 1.5         |       | 5.0          | V      | V DD2 ≥ 3.0V, V CM = -25V to +25V, see Figure 28           |
-|                                                                       |                    | 2.1         |       | 5.0          | V      | V DD2 ≥ 4.5 V, V CM = -25V to +25V, see Figure 28          |
-| Change in Differential Output Voltage for Complementary Output States | ∆&#124;V OD &#124; |             |       | 0.2          | V      | R = 27Ω or 50Ω, see Figure 27                              |
-| Common-Mode Output Voltage                                            | V OC               |             |       | 3.0          | V      | R = 27Ω or 50Ω, see Figure 27                              |
-| Change in Common-Mode Output Voltage for                              | ∆&#124; VOC &#124; |             |       | 0.2          | V      | R = 27Ω or 50Ω, see Figure 27                              |
-| Complementary Output States                                           |                    |             |       |              |        |                                                            |
-| Short-Circuit Output Current                                          |                    |             |       |              |        |                                                            |
-| V OUT = Low                                                           | I OSL              | -250        |       | +250         | mA     | -42V ≤ V SC ≤ +42V 1                                       |
-| V OUT = High                                                          | I OSH              | -250        |       | +250         | mA     | -42V ≤ V SC ≤ +42V 1                                       |
-| Logic Inputs (DE, RE, TxD)                                            |                    |             |       |              |        |                                                            |
-| Input Threshold Low                                                   | V IL               |             |       | 0.33 × V DD1 | V      | 1.7V ≤ V DD1 ≤ 5.5V                                        |
-| Input Threshold High                                                  | V IH               | 0.7 V DD1   |       |              | V      | 1.7V ≤ V DD1 ≤ 5.5V                                        |
-| Input Capacitance                                                     | C I                |             |   4.0 |              | pF     |                                                            |
-| Input Current                                                         | I TxD              |             |       | +1           | µA     | 0V ≤ V IN ≤ V DD1                                          |
-| RECEIVER                                                              |                    |             |       |              |        |                                                            |
-| Differential Inputs                                                   |                    |             |       |              |        |                                                            |
-| Differential Input Threshold Voltage                                  | V TH               | -200        |  -125 | -30          | mV     | -25V ≤ V CM ≤ +25V                                         |
-| Input Voltage Hysteresis                                              | V HYS              |             |    30 |              | mV     | -25V ≤ V CM ≤ +25V                                         |
-| Input Current (A, B)                                                  | I I                | -1.0        |       | +1.0         | mA     | DE = 0V, V DD2 = 0V/5V, V IN = ±25V                        |
-| Input Capacitance (A, B)                                              | C AB               |             |   150 |              | pF     | T A = 25°C, see Figure 17                                  |
-| Line Input Resistance                                                 | R IN               | 96          |       |              | kΩ     | -25V ≤ V CM ≤ +25V, up to 256 nodes supported              |
-| Logic Outputs                                                         |                    |             |       |              |        |                                                            |
-| Output Voltage Low                                                    | V OLRxD            |             |       | 0.2          | V      | I ORxD = 3.0mA, V A - V B = -0.2V                          |
-| Output Voltage High                                                   | V OHRxD            | V DD1 - 0.2 |       |              | V      | I ORxD = -3. mA, V A - V B = 0.2V                          |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| SUPPLY CURRENT |  |  |  |  |  |  |
+| Power Supply Current |  |  |  |  |  |  |
+| Logic Side | I DD1 |  |  | 10 | mA | Unloaded output, DE = V DD1 , RE = 0V |
+| TxD/RxD Data Rate = 2.5Mbps |  |  |  | 10 | mA | Unloaded output, DE = V DD1 , RE = 0V |
+| Bus Side | I DD2 |  |  | 12 | mA | Unloaded output, DE = V DD1 , RE = 0V |
+| TxD/RxD Data Rate = 2.5Mbps |  |  |  | 90 | mA | Unloaded output, DE = V DD1 , RE = 0V |
+|  |  |  |  | 130 | mA | DE = V DD1 , RE = 0V, V DD2 = 5.5V, R = 27Ω, see Figure 27 |
+|  |  |  | 94 |  | mA | DE = V DD1 , RE = 0V, V DD2 = 5.5V, R = 27Ω, see Figure 27 |
+|  |  |  | 46 |  | mA | DE = V DD1 , RE = 0V, V DD2 = 3.0V, R = 27Ω, see Figure 27 |
+| Supply Current in Shutdown Mode | I SHDN |  |  | 10 | mA | DE = 0V, RE = V DD1 |
+| DRIVER |  |  |  |  |  |  |
+| Differential Outputs |  |  |  |  |  |  |
+| Differential Output Voltage | &#124;V OD &#124; | 1.5 |  | 5.0 | V | V DD2 ≥ 3.0V, R = 27Ω or 50Ω, see Figure 27 |
+|  |  | 2.1 |  | 5.0 | V | V DD2 ≥ 4.5V, R = 27Ω or 50Ω, see Figure 27 |
+|  | &#124;V OD3 &#124; | 1.5 |  | 5.0 | V | V DD2 ≥ 3.0V, V CM = -25V to +25V, see Figure 28 |
+|  |  | 2.1 |  | 5.0 | V | V DD2 ≥ 4.5 V, V CM = -25V to +25V, see Figure 28 |
+| Change in Differential Output Voltage for Complementary Output States | ∆&#124;V OD &#124; |  |  | 0.2 | V | R = 27Ω or 50Ω, see Figure 27 |
+| Common-Mode Output Voltage | V OC |  |  | 3.0 | V | R = 27Ω or 50Ω, see Figure 27 |
+| Change in Common-Mode Output Voltage for | ∆&#124; VOC &#124; |  |  | 0.2 | V | R = 27Ω or 50Ω, see Figure 27 |
+| Complementary Output States |  |  |  |  |  |  |
+| Short-Circuit Output Current |  |  |  |  |  |  |
+| V OUT = Low | I OSL | -250 |  | +250 | mA | -42V ≤ V SC ≤ +42V 1 |
+| V OUT = High | I OSH | -250 |  | +250 | mA | -42V ≤ V SC ≤ +42V 1 |
+| Logic Inputs (DE, RE, TxD) |  |  |  |  |  |  |
+| Input Threshold Low | V IL |  |  | 0.33 × V DD1 | V | 1.7V ≤ V DD1 ≤ 5.5V |
+| Input Threshold High | V IH | 0.7 V DD1 |  |  | V | 1.7V ≤ V DD1 ≤ 5.5V |
+| Input Capacitance | C I |  | 4.0 |  | pF |  |
+| Input Current | I TxD |  |  | +1 | µA | 0V ≤ V IN ≤ V DD1 |
+| RECEIVER |  |  |  |  |  |  |
+| Differential Inputs |  |  |  |  |  |  |
+| Differential Input Threshold Voltage | V TH | -200 | -125 | -30 | mV | -25V ≤ V CM ≤ +25V |
+| Input Voltage Hysteresis | V HYS |  | 30 |  | mV | -25V ≤ V CM ≤ +25V |
+| Input Current (A, B) | I I | -1.0 |  | +1.0 | mA | DE = 0V, V DD2 = 0V/5V, V IN = ±25V |
+| Input Capacitance (A, B) | C AB |  | 150 |  | pF | T A = 25°C, see Figure 17 |
+| Line Input Resistance | R IN | 96 |  |  | kΩ | -25V ≤ V CM ≤ +25V, up to 256 nodes supported |
+| Logic Outputs |  |  |  |  |  |  |
+| Output Voltage Low | V OLRxD |  |  | 0.2 | V | I ORxD = 3.0mA, V A - V B = -0.2V |
+| Output Voltage High | V OHRxD | V DD1 - 0.2 |  |  | V | I ORxD = -3. mA, V A - V B = 0.2V |
 
 ## SPECIFICATIONS
 
 Table 1. Electrical Characteristics (Continued)
 
-| Parameter                          | Symbol   |   Min |   Typ | Max   | Unit   | Test Conditions/Comments             |
-|------------------------------------|----------|-------|-------|-------|--------|--------------------------------------|
-| Short-Circuit Current              |          |       |       | 100   | mA     | V OUT = GND or V DD1 , RE = 0V       |
-| Three-State Output Leakage Current | I OZR    |       |       | ±2    | µA     | RE = V DD1 , RxD = 0V or V DD1       |
-| COMMON-MODE TRANSIENT IMMUNITY 2   |          |    75 |   125 |       | kV/µs  | V CM ≥1kV, transient magnitude ≥800V |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| Short-Circuit Current |  |  |  | 100 | mA | V OUT = GND or V DD1 , RE = 0V |
+| Three-State Output Leakage Current | I OZR |  |  | ±2 | µA | RE = V DD1 , RxD = 0V or V DD1 |
+| COMMON-MODE TRANSIENT IMMUNITY 2 |  | 75 | 125 |  | kV/µs | V CM ≥1kV, transient magnitude ≥800V |
 
 ## TIMING SPECIFICATIONS
 
@@ -164,22 +164,22 @@ VDD1 = 1.7V to 5.5V, V DD2 = 3.0V to 5.5V, T A = T MIN to T MAX (-55°C to +125�
 
 Table 2. Timing Characteristics
 
-| Parameter                          |   Min |   Typ |   Max | Unit   | Test Conditions/Comments                                        |
-|------------------------------------|-------|-------|-------|--------|-----------------------------------------------------------------|
-| DRIVER 1                           |       |       |       |        |                                                                 |
-| Maximum Data Rate                  |   2.5 |       |       | Mbps   |                                                                 |
-| Propagation Delay, t DPLH , t DPHL |       |    30 |   500 | ns     | R LDIFF = 54Ω, C L1 = C L2 = 100pF, see Figure 29 and Figure 33 |
-| Differential Skew, t SKEW          |       |    10 |    50 | ns     | R LDIFF = 54Ω, C L1 = C L2 = 100pF, see Figure 29 and Figure 33 |
-| Rise/Fall Times, t R , t F         |       |    40 |   130 | ns     | R LDIFF = 54Ω, C L1 = C L2 = 100pF, see Figure 29 and Figure 33 |
-| Enable Time, t ZH , t ZL           |       |   500 |  2500 | ns     | R L = 110Ω, C L = 50pF, see Figure 30 and Figure 35             |
-| Disable Time, t HZ , t LZ          |       |   500 |  2500 | ns     | R L = 110Ω, C L = 50pF, see Figure 30 and Figure 35             |
-| RECEIVER 2                         |       |       |       |        |                                                                 |
-| Propagation Delay, t PLH , t PHL   |       |   120 |   200 | ns     | C L = 15pF, see Figure 31 and Figure 34, 10, V ID ≥ ±1.5V       |
-|                                    |       |   140 |   220 | ns     | C L = 15pF, see Figure 31 and Figure 34, V ID ≥ ±600mV          |
-| Skew, t SKEW                       |       |     4 |    40 | ns     | C L = 15pF, see Figure 31 and Figure 34, V ID ≥ ±1.5 V          |
-| Enable Time                        |       |    10 |    50 | ns     | R L = 1kΩ, C L = 15pF, see Figure 32 and Figure 36              |
-| Disable Time                       |       |    10 |    50 | ns     | R L = 1kΩ, C L = 15pF, see Figure 32 and Figure 36              |
-| RxD Pulse Width Distortion         |       |       |    40 | ns     | C L = 15pF, see Figure 31 and Figure 34, V ID ≥ ±1.5V           |
+| Parameter | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| DRIVER 1 |  |  |  |  |  |
+| Maximum Data Rate | 2.5 |  |  | Mbps |  |
+| Propagation Delay, t DPLH , t DPHL |  | 30 | 500 | ns | R LDIFF = 54Ω, C L1 = C L2 = 100pF, see Figure 29 and Figure 33 |
+| Differential Skew, t SKEW |  | 10 | 50 | ns | R LDIFF = 54Ω, C L1 = C L2 = 100pF, see Figure 29 and Figure 33 |
+| Rise/Fall Times, t R , t F |  | 40 | 130 | ns | R LDIFF = 54Ω, C L1 = C L2 = 100pF, see Figure 29 and Figure 33 |
+| Enable Time, t ZH , t ZL |  | 500 | 2500 | ns | R L = 110Ω, C L = 50pF, see Figure 30 and Figure 35 |
+| Disable Time, t HZ , t LZ |  | 500 | 2500 | ns | R L = 110Ω, C L = 50pF, see Figure 30 and Figure 35 |
+| RECEIVER 2 |  |  |  |  |  |
+| Propagation Delay, t PLH , t PHL |  | 120 | 200 | ns | C L = 15pF, see Figure 31 and Figure 34, 10, V ID ≥ ±1.5V |
+|  |  | 140 | 220 | ns | C L = 15pF, see Figure 31 and Figure 34, V ID ≥ ±600mV |
+| Skew, t SKEW |  | 4 | 40 | ns | C L = 15pF, see Figure 31 and Figure 34, V ID ≥ ±1.5 V |
+| Enable Time |  | 10 | 50 | ns | R L = 1kΩ, C L = 15pF, see Figure 32 and Figure 36 |
+| Disable Time |  | 10 | 50 | ns | R L = 1kΩ, C L = 15pF, see Figure 32 and Figure 36 |
+| RxD Pulse Width Distortion |  |  | 40 | ns | C L = 15pF, see Figure 31 and Figure 34, V ID ≥ ±1.5V |
 
 ## INSULATION SPECIFICATIONS
 
@@ -187,42 +187,42 @@ The ADM2795E-EP is suitable for "safe electrical insulation" only within the saf
 
 Table 3. ADM2795E-EP 16-Lead Standard Small Outline Package [SOIC\_W] (RW-16) Insulation Characteristics
 
-| Parameter                            | Symbol   | Value    | Unit   | Test Conditions/Comments                                                                         |
-|--------------------------------------|----------|----------|--------|--------------------------------------------------------------------------------------------------|
-| GENERAL                              |          |          |        |                                                                                                  |
-| Minimum External Clearance Distance  | CLR      | 7.8      | mm     | Measured from input terminals to output terminals, shortest distance through air per IEC 60664-1 |
-| Minimum External Creepage Distance   | CRP      | 7.8      | mm     | Measured from input terminals to output terminals, shortest distance along body per IEC 60664-1  |
-| Distance Through Insulation          | DTI      | 29.0     | μm     | Minimum internal                                                                                 |
-| Comparative Tracking Index           | CTI      | >400     | V      | Per IEC 60112                                                                                    |
-| Material Group                       |          | II       |        | Per IEC 60664-1                                                                                  |
-| Overvoltage Category per IEC 60664-1 |          | I to IV  |        | Rated mains voltage ≤ 300V rms                                                                   |
-|                                      |          | I to III |        | Rated mains voltage ≤ 400V rms                                                                   |
+| Parameter | Symbol | Value | Unit | Test Conditions/Comments |
+| - | - | - | - | - |
+| GENERAL |  |  |  |  |
+| Minimum External Clearance Distance | CLR | 7.8 | mm | Measured from input terminals to output terminals, shortest distance through air per IEC 60664-1 |
+| Minimum External Creepage Distance | CRP | 7.8 | mm | Measured from input terminals to output terminals, shortest distance along body per IEC 60664-1 |
+| Distance Through Insulation | DTI | 29.0 | μm | Minimum internal |
+| Comparative Tracking Index | CTI | >400 | V | Per IEC 60112 |
+| Material Group |  | II |  | Per IEC 60664-1 |
+| Overvoltage Category per IEC 60664-1 |  | I to IV |  | Rated mains voltage ≤ 300V rms |
+|  |  | I to III |  | Rated mains voltage ≤ 400V rms |
 
 ## SPECIFICATIONS
 
 Table 3. ADM2795E-EP 16-Lead Standard Small Outline Package [SOIC\_W] (RW-16) Insulation Characteristics (Continued)
 
-| Parameter                                 | Symbol   | Value     | Unit   | Test Conditions/Comments                                                                                                                                                                     |
-|-------------------------------------------|----------|-----------|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| SAFETY LIMITING VALUES                    |          |           |        |                                                                                                                                                                                              |
-| Maximum Ambient Safety Temperature        | T S      | 150       | °C     |                                                                                                                                                                                              |
-| Maximum Total Power Dissipation           | P TOT    | 1.8       | W      | T A ≤ 25°C , P TOT = P SI = P SO                                                                                                                                                             |
-| Derating Above Ambient (T A )             |          | 14.4      | mW/°C  | T A > 25°C, see Figure 2                                                                                                                                                                     |
-| Junction-to-Air Thermal Impedance         | θ JA     | 59.7      | °C/W   | See the Thermal Resistance section                                                                                                                                                           |
-| IEC 60747-17 (REINFORCED INSULATION)      |          |           |        |                                                                                                                                                                                              |
-| Maximum Repetitive Peak Isolation Voltage | V IORM   | 849       | V peak |                                                                                                                                                                                              |
-| Maximum Isolation Working Voltage         | V IOWM   | 600       | V rms  | AC voltage, end of life test, f = 60Hz                                                                                                                                                       |
-|                                           |          | 849       | V peak | DC voltage                                                                                                                                                                                   |
-| Maximum Transient Isolation Voltage       | V IOTM   | 7000      | V peak | V TEST ≥ 1.2 × V IOTM , t = 1s (100% production)                                                                                                                                             |
-| Maximum Impulse Voltage                   | V IMP    | 7000      | V peak | Surge voltage in air, waveform per IEC 61000-4-5                                                                                                                                             |
-| Maximum Surge Isolation Voltage           | V IOSM   | 12800     | V peak | V TEST ≥ 1.3 × V IMP minimum 10kV (type test), tested in oil, waveform per IEC 61000-4-5                                                                                                     |
-| Apparent Charge                           | q pd     | ≤5        | pC     | Method a (sample test), V ini = V IOTM , t ini = 60s, V pd(m) = 1.6 × V IORM , t m = 10s Method b1 (100% production), V ini ≥ 1.2 × V IOTM , t ini = 1s, V pd(m) = 1.875 × V IORM , t m = 1s |
-| Resistance (Input to Output) 1            | R IO     | >10 13    | Ω      | T A = 25°C, V TEST = 500V DC, t = 60s                                                                                                                                                        |
-| Capacitance (Input to Output) 1           | C IO     | 2.2       | pF     | f TEST = 1MHz                                                                                                                                                                                |
-| Climatic Category                         |          | 55/125/21 |        |                                                                                                                                                                                              |
-| Pollution Degree                          |          | 2         |        | Per IEC 60664-1                                                                                                                                                                              |
-| UL 1577                                   |          |           |        |                                                                                                                                                                                              |
-| Maximum Withstanding Isolation Voltage    | V ISO    | 5000      | V rms  | V TEST = 1.2 × V ISO , t = 1s (100% production)                                                                                                                                              |
+| Parameter | Symbol | Value | Unit | Test Conditions/Comments |
+| - | - | - | - | - |
+| SAFETY LIMITING VALUES |  |  |  |  |
+| Maximum Ambient Safety Temperature | T S | 150 | °C |  |
+| Maximum Total Power Dissipation | P TOT | 1.8 | W | T A ≤ 25°C , P TOT = P SI = P SO |
+| Derating Above Ambient (T A ) |  | 14.4 | mW/°C | T A > 25°C, see Figure 2 |
+| Junction-to-Air Thermal Impedance | θ JA | 59.7 | °C/W | See the Thermal Resistance section |
+| IEC 60747-17 (REINFORCED INSULATION) |  |  |  |  |
+| Maximum Repetitive Peak Isolation Voltage | V IORM | 849 | V peak |  |
+| Maximum Isolation Working Voltage | V IOWM | 600 | V rms | AC voltage, end of life test, f = 60Hz |
+|  |  | 849 | V peak | DC voltage |
+| Maximum Transient Isolation Voltage | V IOTM | 7000 | V peak | V TEST ≥ 1.2 × V IOTM , t = 1s (100% production) |
+| Maximum Impulse Voltage | V IMP | 7000 | V peak | Surge voltage in air, waveform per IEC 61000-4-5 |
+| Maximum Surge Isolation Voltage | V IOSM | 12800 | V peak | V TEST ≥ 1.3 × V IMP minimum 10kV (type test), tested in oil, waveform per IEC 61000-4-5 |
+| Apparent Charge | q pd | ≤5 | pC | Method a (sample test), V ini = V IOTM , t ini = 60s, V pd(m) = 1.6 × V IORM , t m = 10s Method b1 (100% production), V ini ≥ 1.2 × V IOTM , t ini = 1s, V pd(m) = 1.875 × V IORM , t m = 1s |
+| Resistance (Input to Output) 1 | R IO | >10 13 | Ω | T A = 25°C, V TEST = 500V DC, t = 60s |
+| Capacitance (Input to Output) 1 | C IO | 2.2 | pF | f TEST = 1MHz |
+| Climatic Category |  | 55/125/21 |  |  |
+| Pollution Degree |  | 2 |  | Per IEC 60664-1 |
+| UL 1577 |  |  |  |  |
+| Maximum Withstanding Isolation Voltage | V ISO | 5000 | V rms | V TEST = 1.2 × V ISO , t = 1s (100% production) |
 
 Figure 2. Thermal Derating Curve for 16-Lead Standard Small Outline Package [SOIC\_W] (RW-16) Package, Dependence of Safety Limiting Power with Ambient Temperature per IEC 60747-17
 
@@ -236,12 +236,12 @@ The ADM2795E-EP has been approved by the organizations listed in Table 4. Copies
 
 Table 4. ADM2795E-EP 16-Lead Standard Small Outline Package [SOIC\_W] (RW-16) Package Certifications
 
-| Regulatory Agency   | Safety Standard/Rating                                                                                                                                                | File or Certificate Number   |
-|---------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------|
-| UL                  | UL 1577 Single protection, 5000V rms isolation voltage                                                                                                                | File E214100                 |
-| CSA 1               | CSA/EN/IEC 60950-1 Basic insulation at 780V rms Reinforced insulation at 390V rms CSA/IEC 60601-1 2 MOPP at 237.5V rms CSA/IEC 61010-1 Basic insulation at 600V rms 2 | File 205078                  |
-| VDE                 | DIN EN IEC 60747-17 (VDE 0884-17) Reinforced insulation at 849V peak                                                                                                  | Certificate 40051926         |
-| CQC                 | GB 4943.1 Basic insulation at 780V rms Reinforced insulation at 390V rms                                                                                              | Certificate CQC18001204896   |
+| Regulatory Agency | Safety Standard/Rating | File or Certificate Number |
+| - | - | - |
+| UL | UL 1577 Single protection, 5000V rms isolation voltage | File E214100 |
+| CSA 1 | CSA/EN/IEC 60950-1 Basic insulation at 780V rms Reinforced insulation at 390V rms CSA/IEC 60601-1 2 MOPP at 237.5V rms CSA/IEC 61010-1 Basic insulation at 600V rms 2 | File 205078 |
+| VDE | DIN EN IEC 60747-17 (VDE 0884-17) Reinforced insulation at 849V peak | Certificate 40051926 |
+| CQC | GB 4943.1 Basic insulation at 780V rms Reinforced insulation at 390V rms | Certificate CQC18001204896 |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
@@ -249,20 +249,20 @@ TA = 25°C, unless otherwise noted.
 
 Table 5.
 
-| Parameter                                       | Rating                    |
-|-------------------------------------------------|---------------------------|
-| V DD1 V                                         | -0.5V to +7V -0.5V to +7V |
-| DD2                                             |                           |
-| Digital Input/Output Voltage (DE, RE, TxD, RxD) | -0.3V to V DD1 + 0.3V     |
-| Driver Output/Receiver Input Voltage            | ±48V                      |
-| Operating Temperature Range                     | -55°C to +125°C           |
-| Storage Temperature Range                       | -65°C to +150°C           |
-| Maximum Junction Temperature                    | 150°C                     |
-| Continuous Total Power Dissipation              | 405mW                     |
-| Lead Temperature                                | Lead Temperature          |
-| Soldering (10 sec)                              | 300°C                     |
-| Vapor Phase (60 sec)                            | 215°C                     |
-| Infrared (15 sec)                               | 220°C                     |
+| Parameter | Rating |
+| - | - |
+| V DD1 V | -0.5V to +7V -0.5V to +7V |
+| DD2 |  |
+| Digital Input/Output Voltage (DE, RE, TxD, RxD) | -0.3V to V DD1 + 0.3V |
+| Driver Output/Receiver Input Voltage | ±48V |
+| Operating Temperature Range | -55°C to +125°C |
+| Storage Temperature Range | -65°C to +150°C |
+| Maximum Junction Temperature | 150°C |
+| Continuous Total Power Dissipation | 405mW |
+| Lead Temperature | Lead Temperature |
+| Soldering (10 sec) | 300°C |
+| Vapor Phase (60 sec) | 215°C |
+| Infrared (15 sec) | 220°C |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -274,9 +274,9 @@ Thermal performance is directly linked to PCB design and operating environment. 
 
 Table 6. Thermal Resistance
 
-| Package Type   |   θ JA 1 |   θ JC 1 | Unit   |
-|----------------|----------|----------|--------|
-| RW-16          |     59.7 |     28.3 | °C/W   |
+| Package Type | θ JA 1 | θ JC 1 | Unit |
+| - | - | - | - |
+| RW-16 | 59.7 | 28.3 | °C/W |
 
 ## ELECTROSTATIC DISCHARGE (ESD) RATINGS FOR ADM2795E-EP
 
@@ -292,12 +292,12 @@ Air Discharge (DO-160G) per DO-160G Section 25 ESD Protection.
 
 Table 7. ADM2795E-EP, 16-Lead Standard Small Outline Package [SOIC\_W] (RW-16) ESD Characteristics
 
-| ESD Model   | Withstand Threshold (kV)                                                         | Class                                         |
-|-------------|----------------------------------------------------------------------------------|-----------------------------------------------|
-| HBM         | ≥±6 >±30                                                                         | 3A 1 3B 2                                     |
-| CDM         | ±1.250                                                                           | C5 1                                          |
-| IEC         | ±8 (contact) to GND 2 ±15 (air) to GND 2 ±9 (contact) to GND 1 ±8 (air) to GND 1 | Level 4 2 Level 4 2 Level 4 2, 3 Level 3 2, 3 |
-| DO-160G     | ±15 (air) 2                                                                      |                                               |
+| ESD Model | Withstand Threshold (kV) | Class |
+| - | - | - |
+| HBM | ≥±6 >±30 | 3A 1 3B 2 |
+| CDM | ±1.250 | C5 1 |
+| IEC | ±8 (contact) to GND 2 ±15 (air) to GND 2 ±9 (contact) to GND 1 ±8 (air) to GND 1 | Level 4 2 Level 4 2 Level 4 2, 3 Level 3 2, 3 |
+| DO-160G | ±15 (air) 2 |  |
 
 ## ELECTRICAL FAST TRANSIENTS (EFT) AND SURGE RATINGS FOR ADM2795E-EP
 
@@ -305,19 +305,19 @@ International Electrotechnical Commission (IEC) electromagnetic compatibility: P
 
 Table 8. ADM2795E-EP, 16-Lead Standard Small Outline Package [SOIC\_W] (RW-16) EFT Characteristics
 
-| Model       | Withstand Threshold (kV)   | Repetition Frequency (kHz)   | Class     |
-|-------------|----------------------------|------------------------------|-----------|
-| IEC         | ±2 to GND 2                | 5 or 100                     | Level 4 1 |
-| ±2 to GND 1 | 5 or                       | 100                          | Level 4 1 |
+| Model | Withstand Threshold (kV) | Repetition Frequency (kHz) | Class |
+| - | - | - | - |
+| IEC | ±2 to GND 2 | 5 or 100 | Level 4 1 |
+| ±2 to GND 1 | 5 or | 100 | Level 4 1 |
 
 International Electrotechnical Commission (IEC) electromagnetic compatibility: Part 4-5 (IEC) per IEC 61000-4-5.
 
 Table 9. ADM2795E-EP, 16-Lead Standard Small Outline Package [SOIC\_W] (RW-16) Surge Characteristics
 
-| Model   | Withstand Threshold (kV)   | Class     |
-|---------|----------------------------|-----------|
-| IEC     | ±4 to GND 2                | Level 4 1 |
-|         | ±4 to GND 1                | Level 4 1 |
+| Model | Withstand Threshold (kV) | Class |
+| - | - | - |
+| IEC | ±4 to GND 2 | Level 4 1 |
+|  | ±4 to GND 1 | Level 4 1 |
 
 ## ESD CAUTION
 
@@ -335,24 +335,24 @@ Figure 3. Pin Configuration
 
 Table 10. Pin Function Descriptions
 
-|   Pin No. | Mnemonic   | Description                                                                                                                                                                            |
-|-----------|------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|         1 | V DD1      | 1.7V to 5.5V Flexible Logic Interface Supply.                                                                                                                                          |
-|         2 | GND 1      | Ground 1, Logic Side.                                                                                                                                                                  |
-|         3 | TxD        | Transmit Data Input. Data to be transmitted by the driver is applied to this input.                                                                                                    |
-|         4 | DE         | Driver Output Enable. A high level on this pin enables the driver differential outputs, A and B. A low level places them into a high impedance state.                                  |
-|         5 | RE         | Receiver Enable Input. This pin is an active low input. Driving this input low enables the receiver, and driving it high disables the receiver.                                        |
-|         6 | RxD        | Receiver Output Data. This output is high when (A - B) > -30mV and low when (A - B) < -200mV.                                                                                          |
-|         7 | NIC        | Not Internally Connected. This pin is not internally connected.                                                                                                                        |
-|         8 | GND 1      | Ground 1, Logic Side.                                                                                                                                                                  |
-|         9 | GND 2      | Isolated Ground 2, Bus Side.                                                                                                                                                           |
-|        10 | GND 2      | Isolated Ground 2, Bus Side.                                                                                                                                                           |
-|        11 | A          | Noninverting Driver Output/Receiver Input. When the driver is disabled, or when V DD1 or V DD2 is powered down, Pin A is put into a high impedance state to avoid overloading the bus. |
-|        12 | GND 2      | Isolated Ground 2, Bus Side.                                                                                                                                                           |
-|        13 | V DD2      | 3V to 5.5V Power Supply. Pin 13 must be connected externally to Pin 16.                                                                                                                |
-|        14 | B          | Inverting Driver Output/Receiver Input. When the driver is disabled, or when V DD1 or V DD2 is powered down, Pin B is put into a high impedance state to avoid overloading the bus.    |
-|        15 | GND 2      | Isolated Ground 2, Bus Side.                                                                                                                                                           |
-|        16 | V DD2      | 3V to 5.5V Power Supply. Pin 16 must be connected externally to Pin 13.                                                                                                                |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1 | V DD1 | 1.7V to 5.5V Flexible Logic Interface Supply. |
+| 2 | GND 1 | Ground 1, Logic Side. |
+| 3 | TxD | Transmit Data Input. Data to be transmitted by the driver is applied to this input. |
+| 4 | DE | Driver Output Enable. A high level on this pin enables the driver differential outputs, A and B. A low level places them into a high impedance state. |
+| 5 | RE | Receiver Enable Input. This pin is an active low input. Driving this input low enables the receiver, and driving it high disables the receiver. |
+| 6 | RxD | Receiver Output Data. This output is high when (A - B) > -30mV and low when (A - B) < -200mV. |
+| 7 | NIC | Not Internally Connected. This pin is not internally connected. |
+| 8 | GND 1 | Ground 1, Logic Side. |
+| 9 | GND 2 | Isolated Ground 2, Bus Side. |
+| 10 | GND 2 | Isolated Ground 2, Bus Side. |
+| 11 | A | Noninverting Driver Output/Receiver Input. When the driver is disabled, or when V DD1 or V DD2 is powered down, Pin A is put into a high impedance state to avoid overloading the bus. |
+| 12 | GND 2 | Isolated Ground 2, Bus Side. |
+| 13 | V DD2 | 3V to 5.5V Power Supply. Pin 13 must be connected externally to Pin 16. |
+| 14 | B | Inverting Driver Output/Receiver Input. When the driver is disabled, or when V DD1 or V DD2 is powered down, Pin B is put into a high impedance state to avoid overloading the bus. |
+| 15 | GND 2 | Isolated Ground 2, Bus Side. |
+| 16 | V DD2 | 3V to 5.5V Power Supply. Pin 16 must be connected externally to Pin 13. |
 
 ## TYPICAL PERFORMANCE CHARACTERISTICS
 
@@ -522,24 +522,24 @@ Figure 38 and Figure 39 show the Waveform 3 test setup coupling/decoupling netwo
 
 Table 11. DO-160G Section 22 Pin Injection Level 4 and Level 3 Compared to IEC 61000-4-5 Lightning Level 4 and Level 3
 
-|   Level | DO-160G Waveform 3   | DO-160G Waveform 4/Waveform 1   | DO-160G Waveform 5A   | IEC 61000-4-5   |
-|---------|----------------------|---------------------------------|-----------------------|-----------------|
-|       4 | 1500V, 60A           | 750V, 150A                      | 750V, 750A            | 4000V, 49A      |
-|       3 | 600V, 24A            | 300V, 60A                       | 300V, 300A            | 2000V, 24.5A    |
+| Level | DO-160G Waveform 3 | DO-160G Waveform 4/Waveform 1 | DO-160G Waveform 5A | IEC 61000-4-5 |
+| - | - | - | - | - |
+| 4 | 1500V, 60A | 750V, 150A | 750V, 750A | 4000V, 49A |
+| 3 | 600V, 24A | 300V, 60A | 300V, 300A | 2000V, 24.5A |
 
 ## Table 12. DO-160G Section 22 Pin Injection Level 4 Certified Test Results
 
-| Testing to GND x   | Current Limiting Resistor   | DO-160 Waveform 3; 1500V, 60A   | DO-160 Waveform 4/ Waveform 1; 750V, 150A   | DO-160 Waveform 5A; 750V ,750A   |
-|--------------------|-----------------------------|---------------------------------|---------------------------------------------|----------------------------------|
-| GND 1              | None                        | Pass                            | Pass                                        | Pass                             |
-| GND 2              | 47Ω or 33Ω                  | Pass with 47Ω                   | Pass with 33Ω                               | Pass with 33Ω                    |
+| Testing to GND x | Current Limiting Resistor | DO-160 Waveform 3; 1500V, 60A | DO-160 Waveform 4/ Waveform 1; 750V, 150A | DO-160 Waveform 5A; 750V ,750A |
+| - | - | - | - | - |
+| GND 1 | None | Pass | Pass | Pass |
+| GND 2 | 47Ω or 33Ω | Pass with 47Ω | Pass with 33Ω | Pass with 33Ω |
 
 Table 13. DO-160G Section 22 Pin Injection Level 3 Certified Test Results
 
-| Testing to GND x   | Current Limiting Resistor   | DO-160 Waveform 3; 600V, 24A   | DO-160 Waveform 4/ Waveform 1; 300V, 60A   | DO-160 Waveform 5A; 300V ,300A   |
-|--------------------|-----------------------------|--------------------------------|--------------------------------------------|----------------------------------|
-| GND 1              | None                        | Pass                           | Pass                                       | Pass                             |
-| GND 2              | 33Ω                         | Pass                           | Pass                                       | Pass                             |
+| Testing to GND x | Current Limiting Resistor | DO-160 Waveform 3; 600V, 24A | DO-160 Waveform 4/ Waveform 1; 300V, 60A | DO-160 Waveform 5A; 300V ,300A |
+| - | - | - | - | - |
+| GND 1 | None | Pass | Pass | Pass |
+| GND 2 | 33Ω | Pass | Pass | Pass |
 
 ## THEORY OF OPERATION
 
@@ -561,15 +561,15 @@ Figure 40. 16-Lead Standard Small Outline Package [SOIC\_W] Wide Body (RW-16) Di
 
 ## ORDERING GUIDE
 
-| Model 1            | Temperature Range   | Package Description                                      | Packing Quantity   | Package Option   |
-|--------------------|---------------------|----------------------------------------------------------|--------------------|------------------|
-| ADM2795ETRWZ-EP    | -55°C to +125°C     | 16-Lead Standard Small Outline Package [SOIC_W]          | Tube, 47           | RW-16            |
-| ADM2795ETRWZ-EP-R7 | -55°C to +125°C     | 16-Lead Standard Small Outline Package [SOIC_W], 7' Reel | Reel, 400          | RW-16            |
+| Model 1 | Temperature Range | Package Description | Packing Quantity | Package Option |
+| - | - | - | - | - |
+| ADM2795ETRWZ-EP | -55°C to +125°C | 16-Lead Standard Small Outline Package [SOIC_W] | Tube, 47 | RW-16 |
+| ADM2795ETRWZ-EP-R7 | -55°C to +125°C | 16-Lead Standard Small Outline Package [SOIC_W], 7' Reel | Reel, 400 | RW-16 |
 
 ## EVALUATION BOARDS
 
-| Model 1           | Description      |
-|-------------------|------------------|
+| Model 1 | Description |
+| - | - |
 | EVAL-ADM2795EEPBZ | Evaluation Board |
 
 - 1 Z = RoHS Compliant Part.

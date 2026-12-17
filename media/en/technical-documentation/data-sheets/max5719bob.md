@@ -295,21 +295,21 @@ The MAX5719 is a 20-bit, voltage-output DAC with SPI Interface.  The  MAX6126  p
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | STATE   | FUNCTION                                                                                                               |
-|----------|---------|------------------------------------------------------------------------------------------------------------------------|
-| J14      | 1-2*    | +4.096VREF reference force/sense connection point                                                                      |
-| J3       | 1-2*    | +4.096VREF reference drives MAX5719 REFF input                                                                         |
-| J3       | 2-3     | External reference EXT_REFIN drives MAX5719 REFF input                                                                 |
-| J1       | 1-2*    | +4.096VREF reference drives MAX5719 REFS input                                                                         |
-| J1       | Open    | External reference EXT_REFIN drives MAX5719 REFS input                                                                 |
-| JBUF     | 1-2*    | MAX5719 OUT drives noninverting input of MAX44246 op amp buffer; load is connected to BUF_OUT test point               |
-| JBUF     | Open    | MAX44264 op amp is not used; load is connected to OUT test point                                                       |
-| JBIP     | 1-2     | Bipolar configuration: RFB input senses BUF_OUT                                                                        |
-| JBIP     | Open*   | Unipolar configuration: RFB is not connected                                                                           |
-| JUNIBIP  | 1-2*    | Unipolar configuration: MAX44246 is configured as unity-gain buffer                                                    |
-| JUNIBIP  | 2-3     | Bipolar configuration: MAX44264 inverting input is driven by INV; use with JBIP = 1-2 so that RFB input senses BUF_OUT |
-| J4       | 1-2*    | Op amp dual supply ±5V using charge pump U5 MAX889                                                                     |
-| J4       | 2-3     | Op amp single supply 5V; charge pump is not used                                                                       |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| J14 | 1-2* | +4.096VREF reference force/sense connection point |
+| J3 | 1-2* | +4.096VREF reference drives MAX5719 REFF input |
+| J3 | 2-3 | External reference EXT_REFIN drives MAX5719 REFF input |
+| J1 | 1-2* | +4.096VREF reference drives MAX5719 REFS input |
+| J1 | Open | External reference EXT_REFIN drives MAX5719 REFS input |
+| JBUF | 1-2* | MAX5719 OUT drives noninverting input of MAX44246 op amp buffer; load is connected to BUF_OUT test point |
+| JBUF | Open | MAX44264 op amp is not used; load is connected to OUT test point |
+| JBIP | 1-2 | Bipolar configuration: RFB input senses BUF_OUT |
+| JBIP | Open* | Unipolar configuration: RFB is not connected |
+| JUNIBIP | 1-2* | Unipolar configuration: MAX44246 is configured as unity-gain buffer |
+| JUNIBIP | 2-3 | Bipolar configuration: MAX44264 inverting input is driven by INV; use with JBIP = 1-2 so that RFB input senses BUF_OUT |
+| J4 | 1-2* | Op amp dual supply ±5V using charge pump U5 MAX889 |
+| J4 | 2-3 | Op amp single supply 5V; charge pump is not used |
 
 ## Bipolar (-5V to 5V) Wiring Connection
 
@@ -327,59 +327,59 @@ To drive  an  output  in  the  range  0  to  4.096VREF  with  a minimal  compone
 
 ## MAX5719 Breakout Board Bill of Materials
 
-|   ITEM | REF_DES                       | DNI/DNP   |   QTY | MFG PART #                                                                                    | MANUFACTURER                           | VALUE          | DESCRIPTION                                                                                                         |
-|--------|-------------------------------|-----------|-------|-----------------------------------------------------------------------------------------------|----------------------------------------|----------------|---------------------------------------------------------------------------------------------------------------------|
-|      1 | -5V                           | -         |     1 | 5119                                                                                          | KEYSTONE                               | N/A            | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; PURPLE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-|      2 | 5V0                           | -         |     1 | 5000                                                                                          | KEYSTONE                               | N/A            | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;    |
-|      3 | AGND, GND                     | -         |     2 | 5001                                                                                          | KEYSTONE                               | N/A            | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |
-|      4 | BUF_OUT, INV, OUT, REFF, REFS | -         |     5 | 5003                                                                                          | KEYSTONE                               | N/A            | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-|      5 | C1-C4, C7, C11, C18, C19      | -         |     8 | CC0603KRX7R0BB104; GRM188R72A104KA35; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K           | YAGEO;MURATA; TAIYO YUDEN; AVX;MURATA  | 0.1UF          | CAP; SMT (0603); 0.1UF; 10%; 100V; X7R; CERAMIC                                                                     |
-|      6 | C5, C8                        | -         |     2 | GRM21BR61E106K; C2012X5R1E106K085AC125AB; C2012X5R1E106K085AC; TMK212BBJ106KG; CL21A106KAFN3N | MURATA;TDK; TDK;TAIYO YUDEN; SAMSUNG   | 10UF           | CAP; SMT (0805); 10UF; 10%; 25V; X5R; CERAMIC                                                                       |
-|      7 | C6                            | -         |     1 | C0805C225K4RAC; GRM21BR71C225KA12; CGA4J3X7R1C225K125AB                                       | KEMET; MURATA;TDK                      | 2.2UF          | CAP; SMT (0805); 2.2UF; 10%; 16V; X7R; CERAMIC;                                                                     |
-|      8 | C12                           | -         |     1 | C0603C102K5RAC; GRM188R71H102KA01; C0603X7R500-102KNE                                         | KEMET; MURATA;VENKEL                   | 1000PF         | CAP; SMT (0603); 1000PF; 10%; 50V; X7R; CERAMIC;                                                                    |
-|      9 | C13                           | -         |     1 | C0603C0G500-181JNE; GRM1885C1H181J                                                            | VENKEL LTD.; MURATA                    | 180PF          | CAP; SMT (0603); 180PF; 5%; 50V; C0G; CERAMIC                                                                       |
-|     10 | C10, C14                      | -         |     2 | CGA3E2X7R2A103K; C0603C103K1RA; GRM188R72A103KA01; C1608X7R2A103K080AA                        | TDK;KEMET; MURATA;TDK                  | 0.01UF         | CAP;SMT(0603);0.01UF;10%;100V;X7R;CERAMIC;                                                                          |
-|     11 | C17, C20                      | -         |     2 | C0603C105K4RAC; C1608X7R1C105K080AC; EMK107B7105KA; CGA3E1X7R1C105K080AC; 0603YC105KAT2A      | KEMET;MURATA; TDK;TAIYO YUDEN; TDK;AVX | 1UF            | CAP; SMT (0603); 1UF; 10%; 16V; X7R; CERAMIC                                                                        |
-|     12 | D1                            | -         |     1 | CMPSH-3S                                                                                      | CENTRAL SEMICONDUCTOR                  | CMPSH-3S       | DIODE; SCH; SMT (SOT-23); PIV=30V; IF=0.1A                                                                          |
-|     13 | H1, H2                        | -         |     2 | PEC07SAAN                                                                                     | SULLINS ELECTRONICS CORP.              | PEC07SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 7PINS; -65 DEGC TO +125 DEGC                                    |
-|     14 | J1, JBIP, JBUF                | -         |     3 | PEC02SAAN                                                                                     | SULLINS                                | PEC02SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                           |
-|     15 | J3, J4, JUNIBIP               | -         |     3 | PEC03SAAN                                                                                     | SULLINS                                | PEC03SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                           |
-|     16 | J9                            | -         |     1 | SSQ-106-03-G-S                                                                                | SAMTEC                                 | SSQ-106-03-G-S | CONNECTOR; MALE; THROUGH HOLE; THROUGH-HOLE .025 SQ POST SOCKET ; STRAIGHT; 6PINS                                   |
-|     17 | J10, J12                      | -         |     2 | SSQ-108-03-G-S                                                                                | SAMTEC                                 | SSQ-108-03-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 8PINS                                             |
-|     18 | J11                           | -         |     1 | SSQ-110-03-G-S                                                                                | SAMTEC                                 | SSQ-110-03-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 10PINS                                            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | -5V | - | 1 | 5119 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; PURPLE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 2 | 5V0 | - | 1 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 3 | AGND, GND | - | 2 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 4 | BUF_OUT, INV, OUT, REFF, REFS | - | 5 | 5003 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 5 | C1-C4, C7, C11, C18, C19 | - | 8 | CC0603KRX7R0BB104; GRM188R72A104KA35; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K | YAGEO;MURATA; TAIYO YUDEN; AVX;MURATA | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 100V; X7R; CERAMIC |
+| 6 | C5, C8 | - | 2 | GRM21BR61E106K; C2012X5R1E106K085AC125AB; C2012X5R1E106K085AC; TMK212BBJ106KG; CL21A106KAFN3N | MURATA;TDK; TDK;TAIYO YUDEN; SAMSUNG | 10UF | CAP; SMT (0805); 10UF; 10%; 25V; X5R; CERAMIC |
+| 7 | C6 | - | 1 | C0805C225K4RAC; GRM21BR71C225KA12; CGA4J3X7R1C225K125AB | KEMET; MURATA;TDK | 2.2UF | CAP; SMT (0805); 2.2UF; 10%; 16V; X7R; CERAMIC; |
+| 8 | C12 | - | 1 | C0603C102K5RAC; GRM188R71H102KA01; C0603X7R500-102KNE | KEMET; MURATA;VENKEL | 1000PF | CAP; SMT (0603); 1000PF; 10%; 50V; X7R; CERAMIC; |
+| 9 | C13 | - | 1 | C0603C0G500-181JNE; GRM1885C1H181J | VENKEL LTD.; MURATA | 180PF | CAP; SMT (0603); 180PF; 5%; 50V; C0G; CERAMIC |
+| 10 | C10, C14 | - | 2 | CGA3E2X7R2A103K; C0603C103K1RA; GRM188R72A103KA01; C1608X7R2A103K080AA | TDK;KEMET; MURATA;TDK | 0.01UF | CAP;SMT(0603);0.01UF;10%;100V;X7R;CERAMIC; |
+| 11 | C17, C20 | - | 2 | C0603C105K4RAC; C1608X7R1C105K080AC; EMK107B7105KA; CGA3E1X7R1C105K080AC; 0603YC105KAT2A | KEMET;MURATA; TDK;TAIYO YUDEN; TDK;AVX | 1UF | CAP; SMT (0603); 1UF; 10%; 16V; X7R; CERAMIC |
+| 12 | D1 | - | 1 | CMPSH-3S | CENTRAL SEMICONDUCTOR | CMPSH-3S | DIODE; SCH; SMT (SOT-23); PIV=30V; IF=0.1A |
+| 13 | H1, H2 | - | 2 | PEC07SAAN | SULLINS ELECTRONICS CORP. | PEC07SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 7PINS; -65 DEGC TO +125 DEGC |
+| 14 | J1, JBIP, JBUF | - | 3 | PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| 15 | J3, J4, JUNIBIP | - | 3 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 16 | J9 | - | 1 | SSQ-106-03-G-S | SAMTEC | SSQ-106-03-G-S | CONNECTOR; MALE; THROUGH HOLE; THROUGH-HOLE .025 SQ POST SOCKET ; STRAIGHT; 6PINS |
+| 17 | J10, J12 | - | 2 | SSQ-108-03-G-S | SAMTEC | SSQ-108-03-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 8PINS |
+| 18 | J11 | - | 1 | SSQ-110-03-G-S | SAMTEC | SSQ-110-03-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 10PINS |
 
 │
 
 ## Ordering Information
 
-| PART        | TYPE           |
-|-------------|----------------|
+| PART | TYPE |
+| - | - |
 | MAX5719BOB# | Breakout Board |
 
 #Denotes RoHS compliance.
 
 ## MAX5719 Breakout Board Bill of Materials (continued)
 
-| ITEM   | REF_DES    | DNI/DNP   |   QTY | MFG PART #                                                                          | MANUFACTURER                           | VALUE             | DESCRIPTION                                                                                                            |
-|--------|------------|-----------|-------|-------------------------------------------------------------------------------------|----------------------------------------|-------------------|------------------------------------------------------------------------------------------------------------------------|
-| 19     | J21        | -         |     1 | TSW-106-08-S-D-RA                                                                   | SAMTEC                                 | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS                                                               |
-| 20     | R1, R2, R9 | -         |     3 | CRCW06031K00FK; ERJ-3EKF1001; CR0603AFX-1001ELF                                     | VISHAY; PANASONIC;BOURNS               | 1K                | RES; SMT (0603); 1K; 1%; +/-100PPM/DEGC; 0.1000W                                                                       |
-| 21     | R3         | -         |     1 | CRCW06030000Z0EAHP                                                                  | VISHAY DRALORIC                        | 0                 | RES; SMT (0603); 0; JUMPER; JUMPER; 0.2500W                                                                            |
-| 22     | SU1-SU5    | -         |     5 | S1100-B;SX1100-B; STC02SYAN                                                         | KYCON;KYCON; SULLINS ELECTRONICS CORP. | SX1100-B          | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED                |
-| 23     | U1         | -         |     1 | MAX5719AGSD+                                                                        | MAXIM                                  | MAX5719AGSD+      | EVKIT PART - IC; MAX5719AGSD+; PACKAGE OUTLINE DRAWING: 21-0041; PACKAGE LAND PATTERN: 90-0112; PACKAGE CODE: S14+4    |
-| 24     | U2         | -         |     1 | MAX14850ASE+                                                                        | MAXIM                                  | MAX14850ASE+      | IC; DISO; SIX CHANNEL DIGITAL ISOLATOR; NSOIC16 150MIL; -40 DEGC TO +125 DEGC                                          |
-| 25     | U3         | -         |     1 | MAX44246ASA+                                                                        | MAXIM                                  | MAX44246ASA+      | IC; OPAMP; 36V; LOW-NOISE; PRECISION; DUAL OP-AMP; NSOIC8 150MIL                                                       |
-| 26     | U4         | -         |     1 | MAX6126AASA41+                                                                      | MAXIM                                  | MAX6126AASA41     | IC; VREF; ULTRA-HIGH PRECISION; ULTRA-LOW NOISE; SERIES VOLTAGE REFERENCE; NSOIC8 150MIL; -40 DEGC TO +125 DEGC        |
-| 27     | U5         | -         |     1 | MAX889SESA+                                                                         | MAXIM                                  | MAX889SESA+       | IC; VREG; 1MHZ SWITCHING FREQUENCY; HIGH-FREQUENCY; REGULATED; 0.2A; INVERTING CHARGE PUMP; NSOIC8 150MIL              |
-| 28     | PCB        | -         |     1 | MAX5719_ARDUINO_DEMO_A                                                              | MAXIM                                  | PCB               | PCB:MAX5719_ARDUINO_DEMO_A                                                                                             |
-| 29     | C9         | DNP       |     0 | CC0603KRX7R0BB104; GRM188R72A104KA35; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K | YAGEO;MURATA; TAIYO YUDEN; AVX;MURATA  | 0.1UF             | CAP; SMT (0603); 0.1UF; 10%; 100V; X7R; CERAMIC                                                                        |
-| 30     | C15        | DNP       |     0 | C0603C102K5RAC; GRM188R71H102KA01; C0603X7R500-102KNE                               | KEMET;MURATA; VENKEL                   | 1000PF            | CAP; SMT (0603); 1000PF; 10%; 50V; X7R; CERAMIC;                                                                       |
-| 31     | C16        | DNP       |     0 | C0603C0G500-181JNE; GRM1885C1H181J                                                  | VENKEL LTD.; MURATA                    | 180PF             | CAP; SMT (0603); 180PF; 5%; 50V; C0G; CERAMIC                                                                          |
-| 32     | EXT_REF    | DNP       |     0 | 5007                                                                                | KEYSTONE                               | N/A               | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| 33     | R4         | DNP       |     0 | CRCW06030000Z0EAHP                                                                  | VISHAY DRALORIC                        | 0                 | RES; SMT (0603); 0; JUMPER; JUMPER; 0.2500W                                                                            |
-| 34     | R5, R6-R8  | DNP       |     0 | N/A                                                                                 | N/A                                    | SHORT             | PACKAGE OUTLINE 0402 RESISTOR                                                                                          |
-| 35     | TP1        | DNP       |     0 | 5001                                                                                | KEYSTONE                               | N/A               | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;     |
-| TOTAL  | TOTAL      | TOTAL     |    55 |                                                                                     |                                        |                   |                                                                                                                        |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 19 | J21 | - | 1 | TSW-106-08-S-D-RA | SAMTEC | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS |
+| 20 | R1, R2, R9 | - | 3 | CRCW06031K00FK; ERJ-3EKF1001; CR0603AFX-1001ELF | VISHAY; PANASONIC;BOURNS | 1K | RES; SMT (0603); 1K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 21 | R3 | - | 1 | CRCW06030000Z0EAHP | VISHAY DRALORIC | 0 | RES; SMT (0603); 0; JUMPER; JUMPER; 0.2500W |
+| 22 | SU1-SU5 | - | 5 | S1100-B;SX1100-B; STC02SYAN | KYCON;KYCON; SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| 23 | U1 | - | 1 | MAX5719AGSD+ | MAXIM | MAX5719AGSD+ | EVKIT PART - IC; MAX5719AGSD+; PACKAGE OUTLINE DRAWING: 21-0041; PACKAGE LAND PATTERN: 90-0112; PACKAGE CODE: S14+4 |
+| 24 | U2 | - | 1 | MAX14850ASE+ | MAXIM | MAX14850ASE+ | IC; DISO; SIX CHANNEL DIGITAL ISOLATOR; NSOIC16 150MIL; -40 DEGC TO +125 DEGC |
+| 25 | U3 | - | 1 | MAX44246ASA+ | MAXIM | MAX44246ASA+ | IC; OPAMP; 36V; LOW-NOISE; PRECISION; DUAL OP-AMP; NSOIC8 150MIL |
+| 26 | U4 | - | 1 | MAX6126AASA41+ | MAXIM | MAX6126AASA41 | IC; VREF; ULTRA-HIGH PRECISION; ULTRA-LOW NOISE; SERIES VOLTAGE REFERENCE; NSOIC8 150MIL; -40 DEGC TO +125 DEGC |
+| 27 | U5 | - | 1 | MAX889SESA+ | MAXIM | MAX889SESA+ | IC; VREG; 1MHZ SWITCHING FREQUENCY; HIGH-FREQUENCY; REGULATED; 0.2A; INVERTING CHARGE PUMP; NSOIC8 150MIL |
+| 28 | PCB | - | 1 | MAX5719_ARDUINO_DEMO_A | MAXIM | PCB | PCB:MAX5719_ARDUINO_DEMO_A |
+| 29 | C9 | DNP | 0 | CC0603KRX7R0BB104; GRM188R72A104KA35; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K | YAGEO;MURATA; TAIYO YUDEN; AVX;MURATA | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 100V; X7R; CERAMIC |
+| 30 | C15 | DNP | 0 | C0603C102K5RAC; GRM188R71H102KA01; C0603X7R500-102KNE | KEMET;MURATA; VENKEL | 1000PF | CAP; SMT (0603); 1000PF; 10%; 50V; X7R; CERAMIC; |
+| 31 | C16 | DNP | 0 | C0603C0G500-181JNE; GRM1885C1H181J | VENKEL LTD.; MURATA | 180PF | CAP; SMT (0603); 180PF; 5%; 50V; C0G; CERAMIC |
+| 32 | EXT_REF | DNP | 0 | 5007 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 33 | R4 | DNP | 0 | CRCW06030000Z0EAHP | VISHAY DRALORIC | 0 | RES; SMT (0603); 0; JUMPER; JUMPER; 0.2500W |
+| 34 | R5, R6-R8 | DNP | 0 | N/A | N/A | SHORT | PACKAGE OUTLINE 0402 RESISTOR |
+| 35 | TP1 | DNP | 0 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| TOTAL | TOTAL | TOTAL | 55 |  |  |  |  |
 
 │
 
@@ -425,9 +425,9 @@ MAX5719 Breakout Board PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION              | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------|-----------------|
-|                 0 | 4/21            | Release for market intro | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/21 | Release for market intro | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https:/www.maximintegrated.com/en/storefront/storefront.html.
 

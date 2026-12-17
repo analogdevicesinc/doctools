@@ -90,18 +90,18 @@ The EV kit is fully assembled and tested. See Figure 2 and use the following ste
 
 Figure 2. Quick Start Connection Diagram
 
-| REFERENCE DESIGNATOR   | DEFAULT POSITION   | FUNCTION                                                                                                                                                                                                                                                                                                                                                                    |
-|------------------------|--------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1                    | 2-3                | 1-2: Connects a 3.3V onboard LDO output to the VDD input. 2-3: Connects a 1.8V onboard LDO output to the VDD input.                                                                                                                                                                                                                                                         |
-| JU2                    | 1-2                | 1-2: Connects the output of the programmable electronic load to the gate of the onboard power FET for closed-loop load control. 2-3: Connects the gate of the onboard power FET to the J3 BNC connector to enable load transient testing with a function generator.                                                                                                         |
-| JU3                    | 2-3                | 1-2: Connects pin D3 (CS) to the level translator. Used for SPI version only. 2-3: Connects pin D3 to GND.                                                                                                                                                                                                                                                                  |
-| JU6                    | 2-3                | 1-2: Connects EN pin to VCC to enable the MAX8973A through hardware. 2-3: Connects EN pin to GND. The MAX8973A is enabled through software.                                                                                                                                                                                                                                 |
-| JU7                    | 2-3                | 1-2: Connects DVS pin to VCC. DVS = VCC selects the target output voltage set in the VOUT_DVS register (address 0x01h). Default = 1.2V. 2-3: Connects DVS pin to GND. DVS = GND selects the target output voltage set in the VOUT register (address 0x00h). Default = 1.0V.                                                                                                 |
-| JU8                    | 2-3                | 1-2: Connects BIASEN pin to VCC. BIASEN = VCC preenables the bias and reference circuitry, reducing the delay from the rising edge of EN to the MAX8973A switching. 2-3: Connects BIASEN pin to GND. BIASEN = GND does not preenable the bias and reference. The delay from the rising edge of EN to the MAX8973A switching includes the bias and reference settling times. |
-| JU9                    | 1-2                | 1-2: Connects SDA(I 2 C) input/output from the MAXQ2000 to the MAX8973A. 2-3: Connects MOSI (SPI) output from the MAXQ2000 to the MAX8973A.                                                                                                                                                                                                                                 |
-| JU10                   | 1-2                | 1-2: Connects SCL (I 2 C) output from the MAXQ2000 to the MAX8973A. 2-3: Connects SCLK (SPI) output from the MAXQ2000 to the MAX8973A                                                                                                                                                                                                                                       |
-| JU13                   | 1-2                | 1-2: Connects 470Ω pullup resistor from VDD to SDA/MOSI. Open: Disconnects SDA/MOSI pullup resistor from SDA/MOSI.                                                                                                                                                                                                                                                          |
-| JU14                   | 1-2                | 1-2: Connects 470Ω pullup resistor from VDD to SCL/SCLK. Open: Disconnects SDA/MOSI pullup resistor from SCL/SCLK.                                                                                                                                                                                                                                                          |
+| REFERENCE DESIGNATOR | DEFAULT POSITION | FUNCTION |
+| - | - | - |
+| JU1 | 2-3 | 1-2: Connects a 3.3V onboard LDO output to the VDD input. 2-3: Connects a 1.8V onboard LDO output to the VDD input. |
+| JU2 | 1-2 | 1-2: Connects the output of the programmable electronic load to the gate of the onboard power FET for closed-loop load control. 2-3: Connects the gate of the onboard power FET to the J3 BNC connector to enable load transient testing with a function generator. |
+| JU3 | 2-3 | 1-2: Connects pin D3 (CS) to the level translator. Used for SPI version only. 2-3: Connects pin D3 to GND. |
+| JU6 | 2-3 | 1-2: Connects EN pin to VCC to enable the MAX8973A through hardware. 2-3: Connects EN pin to GND. The MAX8973A is enabled through software. |
+| JU7 | 2-3 | 1-2: Connects DVS pin to VCC. DVS = VCC selects the target output voltage set in the VOUT_DVS register (address 0x01h). Default = 1.2V. 2-3: Connects DVS pin to GND. DVS = GND selects the target output voltage set in the VOUT register (address 0x00h). Default = 1.0V. |
+| JU8 | 2-3 | 1-2: Connects BIASEN pin to VCC. BIASEN = VCC preenables the bias and reference circuitry, reducing the delay from the rising edge of EN to the MAX8973A switching. 2-3: Connects BIASEN pin to GND. BIASEN = GND does not preenable the bias and reference. The delay from the rising edge of EN to the MAX8973A switching includes the bias and reference settling times. |
+| JU9 | 1-2 | 1-2: Connects SDA(I 2 C) input/output from the MAXQ2000 to the MAX8973A. 2-3: Connects MOSI (SPI) output from the MAXQ2000 to the MAX8973A. |
+| JU10 | 1-2 | 1-2: Connects SCL (I 2 C) output from the MAXQ2000 to the MAX8973A. 2-3: Connects SCLK (SPI) output from the MAXQ2000 to the MAX8973A |
+| JU13 | 1-2 | 1-2: Connects 470Ω pullup resistor from VDD to SDA/MOSI. Open: Disconnects SDA/MOSI pullup resistor from SDA/MOSI. |
+| JU14 | 1-2 | 1-2: Connects 470Ω pullup resistor from VDD to SCL/SCLK. Open: Disconnects SDA/MOSI pullup resistor from SCL/SCLK. |
 
 <!-- image -->
 
@@ -256,8 +256,8 @@ Figure 5. GUI Window-Electronic Load
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8973AEVKIT# | EV Kit |
 
 #Denotes RoHS compliance.
@@ -270,85 +270,85 @@ Evaluates: MAX8973A
 
 ## MAX8973A EV Kit Bill of Materials
 
-| PART                                                 |   QTY | DESCRIPTION                                                             |
-|------------------------------------------------------|-------|-------------------------------------------------------------------------|
-| C1 C3 C16 C21 C32 C100 C101 C105 C108 C109 C120 C125 |    12 | 0.1µF 16V X5R Ceramic Capacitor 0402 Taiyo Yuden EMK105BJ104MV-F        |
-| C2 C11                                               |     2 | 4.7nF 50V X7R Ceramic Capacitor 0402 Murata GRM155R71H472KA01B          |
-| C5                                                   |     1 | 1nF 50V X7R Ceramic Capacitor 0402 Murata GRM155R71H102KA01B            |
-| C6 C7 C9 C10 C24 C25                                 |     6 | Ceramic Capacitor 0402 Not Installed                                    |
-| C8                                                   |     1 | Ceramic Capacitor 0603 Not Installed                                    |
-| C12 C17 C18                                          |     3 | 10µF 6.3V X5R Ceramic Capacitor 0603 TDK C1608X5R0J106KT                |
-| C13 C15 C19 C20                                      |     4 | 22µF 6.3V X7R Ceramic Capacitor 0805 Taiyo Yuden JMK212BJ226MG-T        |
-| C14 C28-30 C35-38 C115 C116 C126                     |    11 | 1µF 10V X5R Ceramic Capacitor 0402 Taiyo Yuden LMK105BJ05KV             |
-| C22                                                  |     1 | 1µF 10V X5R Ceramic Capacitor 0402 Taiyo Yuden EMK107BJ105MK-T          |
-| C23                                                  |     1 | Ceramic Capacitor 1206 Not installed                                    |
-| C26                                                  |     1 | 100µF 6.3V Tantalum Capacitor 1210 AVX TCJB107M006R0070                 |
-| C27                                                  |     1 | Tantalum Capacitor 1210 Not installed                                   |
-| C31                                                  |     1 | 10nF X7R 50V Ceramic Capacitor 0402 Taiyo Yuden UMK105BJ103KV-F         |
-| C102 C103                                            |     2 | 8pF ±0.5pF 50V C0H Ceramic Capacitor 0402 Taiyo Yuden UMK105CH080DV     |
-| C104                                                 |     1 | 4.7µF 16V X5R Ceramic Capacitor 0603 Taiyo Yuden EMK107ABJ475KA         |
-| C106                                                 |     1 | 0.033µF ±10% 25V X7R Ceramic Capacitor 0402 TDK C1005X7R1E333K          |
-| C127                                                 |     1 | 0.47µF ±10% 6.3V X7R Ceramic Capacitor 0603 Taiyo Yuden JMK107BJ474KA-T |
-| R1                                                   |     1 | 24.9kΩ SMT Resistor 0402 Vishay CRCW040224K9FK                          |
-| R2                                                   |     1 | 49.9Ω SMT Resistor 0603 Yageo RC0603FR-0749R9L                          |
-| R3 R8 R9                                             |     3 | 470Ω SMT Resistor 0402 Vishay, CRCW0402470RFK                           |
-| R4 R7 R10                                            |     3 | 10kΩ SMT Resistor 0402 Panasonic ERJ-2RKF1002                           |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1 C3 C16 C21 C32 C100 C101 C105 C108 C109 C120 C125 | 12 | 0.1µF 16V X5R Ceramic Capacitor 0402 Taiyo Yuden EMK105BJ104MV-F |
+| C2 C11 | 2 | 4.7nF 50V X7R Ceramic Capacitor 0402 Murata GRM155R71H472KA01B |
+| C5 | 1 | 1nF 50V X7R Ceramic Capacitor 0402 Murata GRM155R71H102KA01B |
+| C6 C7 C9 C10 C24 C25 | 6 | Ceramic Capacitor 0402 Not Installed |
+| C8 | 1 | Ceramic Capacitor 0603 Not Installed |
+| C12 C17 C18 | 3 | 10µF 6.3V X5R Ceramic Capacitor 0603 TDK C1608X5R0J106KT |
+| C13 C15 C19 C20 | 4 | 22µF 6.3V X7R Ceramic Capacitor 0805 Taiyo Yuden JMK212BJ226MG-T |
+| C14 C28-30 C35-38 C115 C116 C126 | 11 | 1µF 10V X5R Ceramic Capacitor 0402 Taiyo Yuden LMK105BJ05KV |
+| C22 | 1 | 1µF 10V X5R Ceramic Capacitor 0402 Taiyo Yuden EMK107BJ105MK-T |
+| C23 | 1 | Ceramic Capacitor 1206 Not installed |
+| C26 | 1 | 100µF 6.3V Tantalum Capacitor 1210 AVX TCJB107M006R0070 |
+| C27 | 1 | Tantalum Capacitor 1210 Not installed |
+| C31 | 1 | 10nF X7R 50V Ceramic Capacitor 0402 Taiyo Yuden UMK105BJ103KV-F |
+| C102 C103 | 2 | 8pF ±0.5pF 50V C0H Ceramic Capacitor 0402 Taiyo Yuden UMK105CH080DV |
+| C104 | 1 | 4.7µF 16V X5R Ceramic Capacitor 0603 Taiyo Yuden EMK107ABJ475KA |
+| C106 | 1 | 0.033µF ±10% 25V X7R Ceramic Capacitor 0402 TDK C1005X7R1E333K |
+| C127 | 1 | 0.47µF ±10% 6.3V X7R Ceramic Capacitor 0603 Taiyo Yuden JMK107BJ474KA-T |
+| R1 | 1 | 24.9kΩ SMT Resistor 0402 Vishay CRCW040224K9FK |
+| R2 | 1 | 49.9Ω SMT Resistor 0603 Yageo RC0603FR-0749R9L |
+| R3 R8 R9 | 3 | 470Ω SMT Resistor 0402 Vishay, CRCW0402470RFK |
+| R4 R7 R10 | 3 | 10kΩ SMT Resistor 0402 Panasonic ERJ-2RKF1002 |
 
 Evaluates: MAX8973A
 
 ## MAX8973A EV Kit Bill of Materials (continued)
 
-| PART                          |   QTY | DESCRIPTION                                        |
-|-------------------------------|-------|----------------------------------------------------|
-| R5 R6 R27-29 R31 R35 R36 R111 |     9 | 100kΩ 1% SMT Resistor 0402 Yageo RC0402FR-07100KL  |
-| R11                           |     1 | 1MΩ SMT Resistor 0402 Vishay CRCW04021M00JN        |
-| R12 R24 R25                   |     3 | SMT Resistor 0402 Not Installed                    |
-| R13 R14                       |     2 | SMT Resistor 0402 Not Installed (PCB SHORT)        |
-| R15 R16                       |     2 | 1kΩ SMT Resistor 0402 Stackpole RMCF0402FT1K00     |
-| R17 R18 R26                   |     3 | 20.5kΩ SMT Resistor 0402 Vishay CRCW040220K5FK     |
-| R19                           |     1 | 1kΩ SMT Resistor 0603 Vishay CRCW06031K00JN        |
-| R20                           |     1 | 100mΩ SMT Resistor 2010 Vishay WSLT2010R1000DEA18  |
-| R21                           |     1 | 10mΩ SMT Resistor 2512 Vishay WSLP2512R0100DEA     |
-| R22                           |     1 | 1Ω SMT Resistor 1206 Stackpole RNCP1206FTD1R00     |
-| R23                           |     1 | 10Ω SMT Resistor 1206 Vishay CRCW120610R0FK        |
-| R30                           |     1 | 169kΩ 1% SMT Resistor 0402 Panasonic ERJ-2RKF1693X |
-| R32                           |     1 | 47.5kΩ 1% SMT Resistor 0402 Vishay CRCW040247K5FK  |
-| R33                           |     1 | 102kΩ 1% SMT Resistor 0402 Vishay CRCW0402102KFK   |
-| R34                           |     1 | 105kΩ 1% SMT Resistor 0402 Panasonic ERJ-2RKF1053  |
-| R103 R123                     |     2 | 27Ω SMT Resistor 0402 Vishay CRCW040227R0JN        |
-| R108 R109                     |     2 | 100Ω SMT Resistor 0402 Panasonic ERJ-2RKF1000      |
-| R110                          |     1 | 220Ω SMT Resistor 0402 Vishay, CRCW0402220RJN      |
-| R117                          |     1 | 0Ω SMT Resistor 0402 Yageo RC0402JR-070RL          |
-| R119 R120                     |     2 | 1.5kΩ SMT Resistor 0402 Panasonic ERJ-2GEJ152      |
-| R121                          |     1 | 0Ω SMT Resistor 0603 Yageo RC0603JR-070RL          |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| R5 R6 R27-29 R31 R35 R36 R111 | 9 | 100kΩ 1% SMT Resistor 0402 Yageo RC0402FR-07100KL |
+| R11 | 1 | 1MΩ SMT Resistor 0402 Vishay CRCW04021M00JN |
+| R12 R24 R25 | 3 | SMT Resistor 0402 Not Installed |
+| R13 R14 | 2 | SMT Resistor 0402 Not Installed (PCB SHORT) |
+| R15 R16 | 2 | 1kΩ SMT Resistor 0402 Stackpole RMCF0402FT1K00 |
+| R17 R18 R26 | 3 | 20.5kΩ SMT Resistor 0402 Vishay CRCW040220K5FK |
+| R19 | 1 | 1kΩ SMT Resistor 0603 Vishay CRCW06031K00JN |
+| R20 | 1 | 100mΩ SMT Resistor 2010 Vishay WSLT2010R1000DEA18 |
+| R21 | 1 | 10mΩ SMT Resistor 2512 Vishay WSLP2512R0100DEA |
+| R22 | 1 | 1Ω SMT Resistor 1206 Stackpole RNCP1206FTD1R00 |
+| R23 | 1 | 10Ω SMT Resistor 1206 Vishay CRCW120610R0FK |
+| R30 | 1 | 169kΩ 1% SMT Resistor 0402 Panasonic ERJ-2RKF1693X |
+| R32 | 1 | 47.5kΩ 1% SMT Resistor 0402 Vishay CRCW040247K5FK |
+| R33 | 1 | 102kΩ 1% SMT Resistor 0402 Vishay CRCW0402102KFK |
+| R34 | 1 | 105kΩ 1% SMT Resistor 0402 Panasonic ERJ-2RKF1053 |
+| R103 R123 | 2 | 27Ω SMT Resistor 0402 Vishay CRCW040227R0JN |
+| R108 R109 | 2 | 100Ω SMT Resistor 0402 Panasonic ERJ-2RKF1000 |
+| R110 | 1 | 220Ω SMT Resistor 0402 Vishay, CRCW0402220RJN |
+| R117 | 1 | 0Ω SMT Resistor 0402 Yageo RC0402JR-070RL |
+| R119 R120 | 2 | 1.5kΩ SMT Resistor 0402 Panasonic ERJ-2GEJ152 |
+| R121 | 1 | 0Ω SMT Resistor 0603 Yageo RC0603JR-070RL |
 
 ## MAX8973A Evaluation Kit
 
 ## MAX8973A EV Kit Bill of Materials (continued)
 
-| PART        |   QTY | DESCRIPTION                                                    |
-|-------------|-------|----------------------------------------------------------------|
-| R122        |     1 | 1MΩ SMT Resistor 0603 Vishay CRCW06031M00JN                    |
-| L4 L5 L6    |     3 | 680nH Shielded 3.9A 31mΩ (max) 2520 Murata DFE252012F-R68M     |
-| FB100       |     1 | Ferrite Bead SMT 0603 Murata BLM18PG221SN1                     |
-| D1 D101     |     2 | LED Red 0603 LITE-ON LTST-C190CKT                              |
-| D100 D102   |     2 | LED Yellow 0603 LITE-ON LTST-C190YKT                           |
-| Y101        |     1 | Crystal 16MHz 3.2mm x 2.5mm Kyocera CX3225SB16000D0FLJZZ       |
-| Q1          |     1 | Power MOSFET D2PAK International Rectifier IRF3704ZS           |
-| Q2          |     1 | N CH Power Trench MOSFET SO-8 Fairchild FDS6574A               |
-| Q3          |     1 | Dual N-CH Power Trench MOSFET SO-8 Fairchild FDS6898A          |
-| Q4          |     1 | N-Ch Enhancement Mode FET SOT23 Fairchild 2N7002ET1G           |
-| U2          |     1 | Dual OpAmp SO-8 Maxim MAX4092ASA                               |
-| U3          |     1 | Resistor Programmable Temperature Switch Maxim MAX6509HAUK-T   |
-| U4          |     1 | Analog Multiplexers TQFN 16-pin 3mm x 3mm Maxim MAX4899AEETE+  |
-| U6          |     1 | IC TDFN 8-pin Not Installed                                    |
-| U7          |     1 | 4x7 0.4mm Pitch WLP Maxim MAX8973AEWI+                         |
-| U13         |     1 | 4-Channel Low Power DACs TSSOP-14 Maxim MAX5815AAUD+           |
-| U15         |     1 | General Purpose GPIO Expanders QFN-UT-20 Semtech SX1502IO87TRT |
-| U17 U20 U21 |     3 | Adjustable Voltage Low Noise LDO SC70-5 Maxim MAX8512EXK+T     |
-| U18         |     1 | USB to Serial UART Interface TQFN5X5-32L FTDI FT232RQ          |
-| U100        |     1 | Microcontroller TQFN-56 Maxim MAXQ2000-RBX+                    |
-| U107        |     1 | Level Translator QFN 4X4-12L Maxim MAX3395EETC+                |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| R122 | 1 | 1MΩ SMT Resistor 0603 Vishay CRCW06031M00JN |
+| L4 L5 L6 | 3 | 680nH Shielded 3.9A 31mΩ (max) 2520 Murata DFE252012F-R68M |
+| FB100 | 1 | Ferrite Bead SMT 0603 Murata BLM18PG221SN1 |
+| D1 D101 | 2 | LED Red 0603 LITE-ON LTST-C190CKT |
+| D100 D102 | 2 | LED Yellow 0603 LITE-ON LTST-C190YKT |
+| Y101 | 1 | Crystal 16MHz 3.2mm x 2.5mm Kyocera CX3225SB16000D0FLJZZ |
+| Q1 | 1 | Power MOSFET D2PAK International Rectifier IRF3704ZS |
+| Q2 | 1 | N CH Power Trench MOSFET SO-8 Fairchild FDS6574A |
+| Q3 | 1 | Dual N-CH Power Trench MOSFET SO-8 Fairchild FDS6898A |
+| Q4 | 1 | N-Ch Enhancement Mode FET SOT23 Fairchild 2N7002ET1G |
+| U2 | 1 | Dual OpAmp SO-8 Maxim MAX4092ASA |
+| U3 | 1 | Resistor Programmable Temperature Switch Maxim MAX6509HAUK-T |
+| U4 | 1 | Analog Multiplexers TQFN 16-pin 3mm x 3mm Maxim MAX4899AEETE+ |
+| U6 | 1 | IC TDFN 8-pin Not Installed |
+| U7 | 1 | 4x7 0.4mm Pitch WLP Maxim MAX8973AEWI+ |
+| U13 | 1 | 4-Channel Low Power DACs TSSOP-14 Maxim MAX5815AAUD+ |
+| U15 | 1 | General Purpose GPIO Expanders QFN-UT-20 Semtech SX1502IO87TRT |
+| U17 U20 U21 | 3 | Adjustable Voltage Low Noise LDO SC70-5 Maxim MAX8512EXK+T |
+| U18 | 1 | USB to Serial UART Interface TQFN5X5-32L FTDI FT232RQ |
+| U100 | 1 | Microcontroller TQFN-56 Maxim MAXQ2000-RBX+ |
+| U107 | 1 | Level Translator QFN 4X4-12L Maxim MAX3395EETC+ |
 
 │
 
@@ -356,19 +356,19 @@ Evaluates: MAX8973A
 
 ## MAX8973A EV Kit Bill of Materials (continued)
 
-| PART                                                                       |   QTY | DESCRIPTION                                                                                                  |
-|----------------------------------------------------------------------------|-------|--------------------------------------------------------------------------------------------------------------|
-| J2                                                                         |     1 | Micro B Receptacle SMD Type Amphenol 10118192-0001LF                                                         |
-| J3                                                                         |     1 | BNC RF Connector Amphenol 112404                                                                             |
-| JU1-3 JU6-10                                                               |     8 | 3 Pin Header 0.1'                                                                                            |
-| JU13 J14                                                                   |     2 | 2 Pin Header 0.1'                                                                                            |
-| GND VIN1                                                                   |     2 | Machine Screw, Thumbscrew, Banana, 1/4-32IN, 11/32IN, Nickel Plated Brass Emerson Network Power 111-2223-001 |
-| GNDS                                                                       |     1 | Test Point Big, Black Keystone 5011 (Digikey Part Number 5011K-ND)                                           |
-| VCC VINS VOUTS                                                             |     3 | Test Point Small, Red Keystone 5000 (Digikey Part Number 5000K-ND)                                           |
-| IOUT                                                                       |     1 | Test Point Small Not Installed                                                                               |
-| P01-07                                                                     |     7 | Test Point Via Do Not Stuff                                                                                  |
-| BIASEN CS DVS EN GND5 GND7-9 MISO SCL/SCLK SDA/MOSI VDD-IN VIN VOUT+ VOUT- |    15 | Maxim Loop                                                                                                   |
-| -                                                                          |     1 | PCB: MAX8973A EVKIT                                                                                          |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| J2 | 1 | Micro B Receptacle SMD Type Amphenol 10118192-0001LF |
+| J3 | 1 | BNC RF Connector Amphenol 112404 |
+| JU1-3 JU6-10 | 8 | 3 Pin Header 0.1' |
+| JU13 J14 | 2 | 2 Pin Header 0.1' |
+| GND VIN1 | 2 | Machine Screw, Thumbscrew, Banana, 1/4-32IN, 11/32IN, Nickel Plated Brass Emerson Network Power 111-2223-001 |
+| GNDS | 1 | Test Point Big, Black Keystone 5011 (Digikey Part Number 5011K-ND) |
+| VCC VINS VOUTS | 3 | Test Point Small, Red Keystone 5000 (Digikey Part Number 5000K-ND) |
+| IOUT | 1 | Test Point Small Not Installed |
+| P01-07 | 7 | Test Point Via Do Not Stuff |
+| BIASEN CS DVS EN GND5 GND7-9 MISO SCL/SCLK SDA/MOSI VDD-IN VIN VOUT+ VOUT- | 15 | Maxim Loop |
+| - | 1 | PCB: MAX8973A EVKIT |
 
 │
 
@@ -442,10 +442,10 @@ Figure 16. EV Kit Layout-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                  | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------|-----------------|
-|                 0 | 3/20            | Initial release                              | -               |
-|                 1 | 4/20            | Corrected typo in Ordering Information table | 7               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/20 | Initial release | - |
+| 1 | 4/20 | Corrected typo in Ordering Information table | 7 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

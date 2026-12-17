@@ -54,34 +54,34 @@ Ordering Information appears at end of data sheet.
 
 ## Table 1. Jumper Descriptions
 
-| JuMPER   | SHuNT POSiTiON   | DESCRiPTiON                                                                                                                                                                            |
-|----------|------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J2       | Installed        | Used for a buffered reference voltage. Connects the output voltage from the MAX6126 to the input of the MAX9632.                                                                       |
-| J2       | Not installed*   | Disconnects the output voltage from the MAX6126 to the input of the MAX9632.                                                                                                           |
-| J3       | Installed*       | Powers the MAX6126 using USB supply.                                                                                                                                                   |
-| J3       | Not installed    | Disconnects the USB supply from the MAX6126. User must apply 5V at the IN_U12 test point to use the MAX6126.                                                                           |
-| J4       | 1-2*             | Connects the output voltage from the MAX6126.                                                                                                                                          |
-| J4       | 2-3              | User-Supplied Voltage Reference. Connects to the MAX9632 output. User must apply voltage reference at the EXT_REF test point and 5V at the OP2+ test point to power the MAX9632 (U13). |
-| J5       | 1-2*             | Powers the MAX9632's V CC pin using USB supply.                                                                                                                                        |
-| J5       | 2-3              | User-supplied power to the MAX9632 (U4). Apply 5V to 15V at the OP+ test point. Recommended for use in bipolar mode.                                                                   |
-| J6       | 1-2*             | DIN from on-board master.                                                                                                                                                              |
-| J6       | 2-3              | User-supplied DIN. Apply respective signal at DIN test point.                                                                                                                          |
-| J7       | 1-2*             | SCLK from on-board master.                                                                                                                                                             |
-| J7       | 2-3              | User-supplied SCLK. Apply respective signal at SCLK test point.                                                                                                                        |
-| J8       | 1-2*             | Connects the negative input to the output of the MAX9632.                                                                                                                              |
-| J8       | 2-3              | Connects the MAX5717/MAX5719's INV pin to the negative input of the MAX9632.                                                                                                           |
-| J9       | 1-2*             | CS from on-board master.                                                                                                                                                               |
-| J9       | 2-3              | User-Supplied CS. Apply respective signal at CS test point.                                                                                                                            |
-| J10      | 1-2*             | LDAC from On-Board Master.                                                                                                                                                             |
-| J10      | 2-3              | User-Supplied LDAC. Apply respective signal at LDAC test point.                                                                                                                        |
-| J11      | 1-2              | Do Not Use                                                                                                                                                                             |
-| J11      | 2-3*             | User-Supplied Power to the MAX9632 (U4). Apply -5V to -15V at the OP- test point. Recommended for use in bipolar mode.                                                                 |
-| J12      | Installed*       | Connects the MAX5717/MAX5719's RFB pin to the MAX9632's output.                                                                                                                        |
-| J12      | Not installed    | Disconnects the MAX5717/MAX5719's RFB pin to the MAX9632's output.                                                                                                                     |
-| J13      | Installed*       | Powers the MAX5717/MAX5719 using the USB power.                                                                                                                                        |
-| J13      | Not installed    | User-supplied power. Apply 5V at the V DD test point.                                                                                                                                  |
-| J14      | Installed*       | Connects the MAX5717/MAX5719's OUT pin to the MAX9632's IN+ pin.                                                                                                                       |
-| J14      | Not installed    | Disconnects the MAX5717/MAX5719's OUT pin to the MAX9632's IN+ pin.                                                                                                                    |
+| JuMPER | SHuNT POSiTiON | DESCRiPTiON |
+| - | - | - |
+| J2 | Installed | Used for a buffered reference voltage. Connects the output voltage from the MAX6126 to the input of the MAX9632. |
+| J2 | Not installed* | Disconnects the output voltage from the MAX6126 to the input of the MAX9632. |
+| J3 | Installed* | Powers the MAX6126 using USB supply. |
+| J3 | Not installed | Disconnects the USB supply from the MAX6126. User must apply 5V at the IN_U12 test point to use the MAX6126. |
+| J4 | 1-2* | Connects the output voltage from the MAX6126. |
+| J4 | 2-3 | User-Supplied Voltage Reference. Connects to the MAX9632 output. User must apply voltage reference at the EXT_REF test point and 5V at the OP2+ test point to power the MAX9632 (U13). |
+| J5 | 1-2* | Powers the MAX9632's V CC pin using USB supply. |
+| J5 | 2-3 | User-supplied power to the MAX9632 (U4). Apply 5V to 15V at the OP+ test point. Recommended for use in bipolar mode. |
+| J6 | 1-2* | DIN from on-board master. |
+| J6 | 2-3 | User-supplied DIN. Apply respective signal at DIN test point. |
+| J7 | 1-2* | SCLK from on-board master. |
+| J7 | 2-3 | User-supplied SCLK. Apply respective signal at SCLK test point. |
+| J8 | 1-2* | Connects the negative input to the output of the MAX9632. |
+| J8 | 2-3 | Connects the MAX5717/MAX5719's INV pin to the negative input of the MAX9632. |
+| J9 | 1-2* | CS from on-board master. |
+| J9 | 2-3 | User-Supplied CS. Apply respective signal at CS test point. |
+| J10 | 1-2* | LDAC from On-Board Master. |
+| J10 | 2-3 | User-Supplied LDAC. Apply respective signal at LDAC test point. |
+| J11 | 1-2 | Do Not Use |
+| J11 | 2-3* | User-Supplied Power to the MAX9632 (U4). Apply -5V to -15V at the OP- test point. Recommended for use in bipolar mode. |
+| J12 | Installed* | Connects the MAX5717/MAX5719's RFB pin to the MAX9632's output. |
+| J12 | Not installed | Disconnects the MAX5717/MAX5719's RFB pin to the MAX9632's output. |
+| J13 | Installed* | Powers the MAX5717/MAX5719 using the USB power. |
+| J13 | Not installed | User-supplied power. Apply 5V at the V DD test point. |
+| J14 | Installed* | Connects the MAX5717/MAX5719's OUT pin to the MAX9632's IN+ pin. |
+| J14 | Not installed | Disconnects the MAX5717/MAX5719's OUT pin to the MAX9632's IN+ pin. |
 
 Evaluates: MAX5717/MAX5719
 
@@ -159,8 +159,8 @@ Evaluates: MAX5717/MAX5719
 
 ## Ordering Information
 
-| Part          | TYPE   |
-|---------------|--------|
+| Part | TYPE |
+| - | - |
 | MAX5717EVKIT# | EV KIT |
 | MAX5719EVKIT# | EV KIT |
 
@@ -170,9 +170,9 @@ Evaluates: MAX5717/MAX5719
 
 ## Revision History
 
-|   REViSiON NuMBER | REViSiON DATE   | DESCRiPTiON     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 6/16            | Initial Release | -               |
+| REViSiON NuMBER | REViSiON DATE | DESCRiPTiON | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/16 | Initial Release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -448,44 +448,44 @@ PEC03SA
 
 CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS
 
-|   21 | 1 L3                                    | MPZ1608S601 A                                         | TDK                                  | 600            | INDUCTOR; SMT (0603); FERRITE - BEAD; 600; TOL=+/ - 25%; 1A; - 55 DEGC TO +125 DEGC                                     |
-|------|-----------------------------------------|-------------------------------------------------------|--------------------------------------|----------------|-------------------------------------------------------------------------------------------------------------------------|
-|   22 | 5 OP+, OP - , VDD, REFF, REFS           | 5010 ?                                                | 5010 ?                               | 5010           | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE                                                                       |
-|   23 | 6 R1, R2, RB7, RB9, RB14, RB16          | ERJ - 3EKF28R0V                                       | PANASONIC                            | 28             | RESISTOR; 0603; 28 OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                   |
-|   24 | 2 R4, R9                                | RC1608J000CS ; CR0603 - J/ - 000ELF;RC060 3JR - 070RL | SAMSUNG ELECTRONICS/BOU RNS/YAGEO PH | 0              | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM                                                                    |
-|   25 | 1 R7                                    | CRCW060310 K0JN; ERJ - 3GEYJ103V                      | VISHAY DALE; PANASONIC               | 10K            | RESISTOR; 0603; 10K OHM; 5%; 200PPM; 0.10W; THICK FILM                                                                  |
-|   26 | 1 RB3                                   | CRCW060312 K0FK                                       | VISHAY DALE                          | 12K            | RESISTOR, 0603, 12K OHM, 1%, 100PPM, 0.10W, THICK FILM                                                                  |
-|   27 | 1 RB4                                   | CRCW060315 K0FK                                       | VISHAY DALE                          | 15K            | RESISTOR, 0603, 15K OHM,1%, 100PPM, 0.10W, THICK FILM                                                                   |
-|   28 | 7 RB5, RB6, RB8, RB11, RB13, RB15, RB24 | CRCW060310 K0FK; 9C06031A100 2FK; ERJ - 3EKF1002      | VISHAY DALE/YAGEO PHICOMP/PANASO NIC | 10K            | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM                                                                      |
-|   29 | 1 RB10                                  | CRCW06032K 20FK                                       | VISHAY DALE                          | 2.2K           | RESISTOR, 0603, 2.2K OHM, 1%, 100PPM, 0.10W, THICK FILM                                                                 |
-|   30 | 1 RB17                                  | CRCW06034K 70FK                                       | VISHAY DALE                          | 4.7K           | RESISTOR; 0603; 4.7K; 1%; 100PPM; 0.10W; THICK FILM                                                                     |
-|   31 | 1 U1                                    | MAX5719                                               | MAXIM                                | MAX5719        | EVKIT PART - IC; MAX5719; NSOIC14 150MIL; PKG. DWG. NO.: 21 - 0041                                                      |
-|   32 | 2 U4, U13                               | MAX9632ASA +                                          | MAXIM                                | MAX9632 ASA+   | IC; OPAMP; PRECISION, LOW - NOISE, WIDE - BAND AMPLIFIER; NSOIC8 150MIL; - 40 DEGC TO +125 DEGC                         |
-|   33 | 2 U6, U8                                | MAX1840EUB                                            | MAXIM                                | MAX1840 EUB    | IC; TRANS; LOW - VOLTAGE SIM/SMART CARD LEVEL TRANSLATOR; UMAX10                                                        |
-|   34 | 1 U12                                   | MAX6126AAS A41+                                       | MAXIM                                | MAX6126 AASA41 | IC; VREF; ULTRA - HIGH PRECISION; ULTRA - LOW NOISE; SERIES VOLTAGE REFERENCE; NSOIC8 150MIL; - 40 DEGC TO +125 DEGC    |
-|   35 | 1 U14                                   | MAX15006AA TT+                                        | MAXIM                                | MAX1500 6AATT+ | IC; VREG; ULTRA - LOW QUIESCENT - CURRENT LINEAR REGULATOR; TDFN6 - EP 3X3                                              |
-|   36 | 1 UB1                                   | 93LC66BT - I/OT                                       | MICROCHIP                            | 93LC66BT I/OT  | - IC; EPROM; 4K MICROWIRE SERIAL EEPROM; SOT23 - 6                                                                      |
-|   37 | 1 UB2                                   | FT2232HL                                              | FUTURE TECHNOLOGY DEVICES INTL LTD.  | FT2232HL       | IC; MMRY; DUAL HIGH SPEED USB TO MULTIPURPOSE UART/FIFO; LQFP64                                                         |
-|   38 | 13 XJU1 - XJU13                         | STC02SYAN                                             | SULLINS ELECTRONICS CORP.            | STC02SYA N     | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
+| 21 | 1 L3 | MPZ1608S601 A | TDK | 600 | INDUCTOR; SMT (0603); FERRITE - BEAD; 600; TOL=+/ - 25%; 1A; - 55 DEGC TO +125 DEGC |
+| - | - | - | - | - | - |
+| 22 | 5 OP+, OP - , VDD, REFF, REFS | 5010 ? | 5010 ? | 5010 | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE |
+| 23 | 6 R1, R2, RB7, RB9, RB14, RB16 | ERJ - 3EKF28R0V | PANASONIC | 28 | RESISTOR; 0603; 28 OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| 24 | 2 R4, R9 | RC1608J000CS ; CR0603 - J/ - 000ELF;RC060 3JR - 070RL | SAMSUNG ELECTRONICS/BOU RNS/YAGEO PH | 0 | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM |
+| 25 | 1 R7 | CRCW060310 K0JN; ERJ - 3GEYJ103V | VISHAY DALE; PANASONIC | 10K | RESISTOR; 0603; 10K OHM; 5%; 200PPM; 0.10W; THICK FILM |
+| 26 | 1 RB3 | CRCW060312 K0FK | VISHAY DALE | 12K | RESISTOR, 0603, 12K OHM, 1%, 100PPM, 0.10W, THICK FILM |
+| 27 | 1 RB4 | CRCW060315 K0FK | VISHAY DALE | 15K | RESISTOR, 0603, 15K OHM,1%, 100PPM, 0.10W, THICK FILM |
+| 28 | 7 RB5, RB6, RB8, RB11, RB13, RB15, RB24 | CRCW060310 K0FK; 9C06031A100 2FK; ERJ - 3EKF1002 | VISHAY DALE/YAGEO PHICOMP/PANASO NIC | 10K | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM |
+| 29 | 1 RB10 | CRCW06032K 20FK | VISHAY DALE | 2.2K | RESISTOR, 0603, 2.2K OHM, 1%, 100PPM, 0.10W, THICK FILM |
+| 30 | 1 RB17 | CRCW06034K 70FK | VISHAY DALE | 4.7K | RESISTOR; 0603; 4.7K; 1%; 100PPM; 0.10W; THICK FILM |
+| 31 | 1 U1 | MAX5719 | MAXIM | MAX5719 | EVKIT PART - IC; MAX5719; NSOIC14 150MIL; PKG. DWG. NO.: 21 - 0041 |
+| 32 | 2 U4, U13 | MAX9632ASA + | MAXIM | MAX9632 ASA+ | IC; OPAMP; PRECISION, LOW - NOISE, WIDE - BAND AMPLIFIER; NSOIC8 150MIL; - 40 DEGC TO +125 DEGC |
+| 33 | 2 U6, U8 | MAX1840EUB | MAXIM | MAX1840 EUB | IC; TRANS; LOW - VOLTAGE SIM/SMART CARD LEVEL TRANSLATOR; UMAX10 |
+| 34 | 1 U12 | MAX6126AAS A41+ | MAXIM | MAX6126 AASA41 | IC; VREF; ULTRA - HIGH PRECISION; ULTRA - LOW NOISE; SERIES VOLTAGE REFERENCE; NSOIC8 150MIL; - 40 DEGC TO +125 DEGC |
+| 35 | 1 U14 | MAX15006AA TT+ | MAXIM | MAX1500 6AATT+ | IC; VREG; ULTRA - LOW QUIESCENT - CURRENT LINEAR REGULATOR; TDFN6 - EP 3X3 |
+| 36 | 1 UB1 | 93LC66BT - I/OT | MICROCHIP | 93LC66BT I/OT | - IC; EPROM; 4K MICROWIRE SERIAL EEPROM; SOT23 - 6 |
+| 37 | 1 UB2 | FT2232HL | FUTURE TECHNOLOGY DEVICES INTL LTD. | FT2232HL | IC; MMRY; DUAL HIGH SPEED USB TO MULTIPURPOSE UART/FIFO; LQFP64 |
+| 38 | 13 XJU1 - XJU13 | STC02SYAN | SULLINS ELECTRONICS CORP. | STC02SYA N | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
 
-| 39                                                                                        | 1                                                                                         | YB1                                                                                       | ABRACON                                                                                   | 12MHZ                                                                                     | CRYSTAL; SMT ; 18PF; 12MHZ; +/ - 20PPM; +/ - 30PPM                                        |
-|-------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
-| 40                                                                                        | 1                                                                                         | D2Y - T MAX                                                                               | MAXIM                                                                                     | PCB                                                                                       | PCB: MAX                                                                                  |
-| TOTAL                                                                                     | 117                                                                                       |                                                                                           |                                                                                           |                                                                                           |                                                                                           |
-| DO NOT PURCHASE(DNP)                                                                      | DO NOT PURCHASE(DNP)                                                                      | DO NOT PURCHASE(DNP)                                                                      | DO NOT PURCHASE(DNP)                                                                      | DO NOT PURCHASE(DNP)                                                                      | DO NOT PURCHASE(DNP)                                                                      |
-| ITEM                                                                                      | QTY REF DES                                                                               | MFG PART #                                                                                | MANUFACTURER                                                                              | VALUE                                                                                     | DESCRIPTION                                                                               |
-| 1                                                                                         | 3 C14 - C16                                                                               | N/A                                                                                       | N/A                                                                                       | OPEN                                                                                      | PACKAGE OUTLINE 0603 NON - POLAR CAPACITOR - EVKIT                                        |
-| 2                                                                                         | 2 R3, R5                                                                                  | N/A                                                                                       | N/A                                                                                       | OPEN                                                                                      | PACKAGE OUTLINE 0603 RESISTOR - EVKIT                                                     |
-| 3                                                                                         | 1 R6                                                                                      | N/A                                                                                       | N/A                                                                                       | SHORT                                                                                     | PACKAGE OUTLINE 0805 RESISTOR - EVKIT                                                     |
-| TOTAL                                                                                     | 6                                                                                         |                                                                                           |                                                                                           |                                                                                           |                                                                                           |
+| 39 | 1 | YB1 | ABRACON | 12MHZ | CRYSTAL; SMT ; 18PF; 12MHZ; +/ - 20PPM; +/ - 30PPM |
+| - | - | - | - | - | - |
+| 40 | 1 | D2Y - T MAX | MAXIM | PCB | PCB: MAX |
+| TOTAL | 117 |  |  |  |  |
+| DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) |
+| ITEM | QTY REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| 1 | 3 C14 - C16 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 NON - POLAR CAPACITOR - EVKIT |
+| 2 | 2 R3, R5 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 RESISTOR - EVKIT |
+| 3 | 1 R6 | N/A | N/A | SHORT | PACKAGE OUTLINE 0805 RESISTOR - EVKIT |
+| TOTAL | 6 |  |  |  |  |
 | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) |
-| ITEM                                                                                      | QTY REF DES                                                                               | MFG PART #                                                                                | MANUFACTURER                                                                              | VALUE                                                                                     | DESCRIPTION                                                                               |
-| 1                                                                                         | 1 PACKOUT                                                                                 | 88 - 00711 - SML                                                                          | N/A                                                                                       | ?                                                                                         | BOX;SMALL BROWN 9 3/16X7X1 1/4 - PACKOUT                                                  |
-| 2                                                                                         | 1 PACKOUT                                                                                 | 87 - 02162 - 00                                                                           | N/A                                                                                       | ?                                                                                         | ESD BAG;BAG;STATIC SHIELD ZIP 4inX6in;W/ESD LOGO - PACKOUT                                |
-| 3                                                                                         | 1 PACKOUT                                                                                 | 85 - MAXKIT - PNK                                                                         | N/A                                                                                       | ?                                                                                         | PINK FOAM;FOAM;ANTI - STATIC PE 12inX12inX5MM - PACKOUT                                   |
-| 4                                                                                         | 1 PACKOUT                                                                                 | EVINSERT                                                                                  | N/A                                                                                       | ?                                                                                         | WEB INSTRUCTIONS FOR MAXIM DATA SHEET                                                     |
-| 5                                                                                         | 1 PACKOUT                                                                                 | 85 - 84003 - 006                                                                          | N/A                                                                                       | ?                                                                                         | LABEL(EV KIT BOX) - PACKOUT                                                               |
-| 6                                                                                         | 1 X1                                                                                      | AK67421 - 1 - R                                                                           | ASSMANN                                                                                   | OR; MALE; USB; USB2.0 MICRO CONNECT ION CABLE; USB B MICRO MALE TO USB A                  |                                                                                           |
+| ITEM | QTY REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| 1 | 1 PACKOUT | 88 - 00711 - SML | N/A | ? | BOX;SMALL BROWN 9 3/16X7X1 1/4 - PACKOUT |
+| 2 | 1 PACKOUT | 87 - 02162 - 00 | N/A | ? | ESD BAG;BAG;STATIC SHIELD ZIP 4inX6in;W/ESD LOGO - PACKOUT |
+| 3 | 1 PACKOUT | 85 - MAXKIT - PNK | N/A | ? | PINK FOAM;FOAM;ANTI - STATIC PE 12inX12inX5MM - PACKOUT |
+| 4 | 1 PACKOUT | EVINSERT | N/A | ? | WEB INSTRUCTIONS FOR MAXIM DATA SHEET |
+| 5 | 1 PACKOUT | 85 - 84003 - 006 | N/A | ? | LABEL(EV KIT BOX) - PACKOUT |
+| 6 | 1 X1 | AK67421 - 1 - R | ASSMANN | OR; MALE; USB; USB2.0 MICRO CONNECT ION CABLE; USB B MICRO MALE TO USB A |  |
 
 TOTAL
 

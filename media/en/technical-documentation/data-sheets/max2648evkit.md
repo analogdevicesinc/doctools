@@ -5,13 +5,13 @@ The MAX2648 evaluation kit (EV kit) simplifies the evaluation of the MAX2648 5GH
 
 This EV kit is factory-tuned for operation in the 5150MHz to 5350MHz band but can be retuned for operation in any band from 5000MHz to 6000MHz. Table 1 provides component selection information to retune the MAX2648 for operation in the 5725MHz to 5825MHz band. Consult the MAX2648 device S-parameter and noise parameter data (Tables 1 and 2 of the MAX2648 data sheet) to design a matching network for any other band.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                              |
-|---------------|-------|--------------------------------------------------------------------------|
-| C1, C2, C6    |     3 | 100pF ±5% ceramic capacitors (0402) Murata GRM36COG101J050A              |
-| C3            |     1 | 1000pF ±10% ceramic capacitor (0402) Murata GRM36X7R102K050A             |
-| C4            |     1 | 0.01µF ±10% ceramic capacitor (0402) Murata GRM36X7R103K016A             |
-| C5            |     1 | 0.01µF ±10% ceramic capacitor (1206) Murata GRM42-6X7R103K2000A          |
-| C7            |     1 | 1.0pF ±0.05pF ATC 500-series porcelain capacitor (0603) ATC 5001R0AT100X |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C6 | 3 | 100pF ±5% ceramic capacitors (0402) Murata GRM36COG101J050A |
+| C3 | 1 | 1000pF ±10% ceramic capacitor (0402) Murata GRM36X7R102K050A |
+| C4 | 1 | 0.01µF ±10% ceramic capacitor (0402) Murata GRM36X7R103K016A |
+| C5 | 1 | 0.01µF ±10% ceramic capacitor (1206) Murata GRM42-6X7R103K2000A |
+| C7 | 1 | 1.0pF ±0.05pF ATC 500-series porcelain capacitor (0603) ATC 5001R0AT100X |
 
 ## MAXIM
 
@@ -26,30 +26,30 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE         | IC PACKAGE   |
-|--------------|--------------------|--------------|
-| MAX2648EVKIT | -40 ° C to +85 ° C | 2 ✕ 3 UCSP   |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2648EVKIT | -40 ° C to +85 ° C | 2 ✕ 3 UCSP |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE            |
-|------------|--------------|--------------|--------------------|
-| ATC        | 631-622-4700 | 631-622-4748 | www.atceramics.com |
-| Coilcraft  | 800-322-2645 | 847-639-1469 | www.coilcraft.com  |
-| EFJohnson  | 402-474-4800 | 402-474-4858 | www.efjohnson.com  |
-| Kamaya     | 219-489-1533 | 219-489-2261 | www.kamaya.com     |
-| Murata     | 770-436-1300 | 770-436-3030 | www.murata.com     |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| ATC | 631-622-4700 | 631-622-4748 | www.atceramics.com |
+| Coilcraft | 800-322-2645 | 847-639-1469 | www.coilcraft.com |
+| EFJohnson | 402-474-4800 | 402-474-4858 | www.efjohnson.com |
+| Kamaya | 219-489-1533 | 219-489-2261 | www.kamaya.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| C8            |     1 | 0.9pF ±0.05pF ATC 500-series porcelain capacitor (0603) ATC 500S0R9AT100X |
-| J1, J2        |     2 | SMA connectors, edge mount EFJohnson 142-0701-851                         |
-| L1            |     1 | 22nH wirewound inductor (0805) Coilcraft 0805CS-220XJBC                   |
-| R2            |     1 | 8.2 Ω ±1% resistor (0402) Kamaya RMC16S-08R2FTH                           |
-| U1            |     1 | MAX2648EBT, 2 ✕ 3 UCSP                                                    |
-| VCC, GND      |     2 | Test points DigiKey 5000-ND                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C8 | 1 | 0.9pF ±0.05pF ATC 500-series porcelain capacitor (0603) ATC 500S0R9AT100X |
+| J1, J2 | 2 | SMA connectors, edge mount EFJohnson 142-0701-851 |
+| L1 | 1 | 22nH wirewound inductor (0805) Coilcraft 0805CS-220XJBC |
+| R2 | 1 | 8.2 Ω ±1% resistor (0402) Kamaya RMC16S-08R2FTH |
+| U1 | 1 | MAX2648EBT, 2 ✕ 3 UCSP |
+| VCC, GND | 2 | Test points DigiKey 5000-ND |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -84,11 +84,11 @@ This section lists  the  recommended test equipment to verify the operation of t
 
 ## Table 1. Replacement Matching Elements for 5800MHz Band
 
-| DESIGNATION                                 | QTY                                         | DESCRIPTION                                              |
-|---------------------------------------------|---------------------------------------------|----------------------------------------------------------|
-| 5725MHz to 5825MHz (HiperLAN/2, upper-UNII) | 5725MHz to 5825MHz (HiperLAN/2, upper-UNII) | 5725MHz to 5825MHz (HiperLAN/2, upper-UNII)              |
-| C7                                          | 1                                           | 0.7pF high-Q porcelain capacitor (0603) ATC500S0R7AT100X |
-| C8                                          | 1                                           | 0.8pF high-Q porcelain capacitor (0603) ATC500S0R8AT100X |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| 5725MHz to 5825MHz (HiperLAN/2, upper-UNII) | 5725MHz to 5825MHz (HiperLAN/2, upper-UNII) | 5725MHz to 5825MHz (HiperLAN/2, upper-UNII) |
+| C7 | 1 | 0.7pF high-Q porcelain capacitor (0603) ATC500S0R7AT100X |
+| C8 | 1 | 0.8pF high-Q porcelain capacitor (0603) ATC500S0R8AT100X |
 
 EV kit.  A  good  starting  voltage  is  +3.0V.  Connect the power supply between VCC and GND, and power up the kit.
 

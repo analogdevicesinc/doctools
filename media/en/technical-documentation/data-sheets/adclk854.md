@@ -33,43 +33,43 @@ This device is available in a 48-pin LFCSP package. It is specified for operatio
 
 ## TABLE OF CONTENTS
 
-| Features.............................................................................................. 1                                                                                          |
-|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Applications ...................................................................................... 1                                                                                             |
-| General Description......................................................................... 1                                                                                                    |
-| Functional Block Diagram.............................................................. 1                                                                                                          |
-| Revision History ............................................................................... 2                                                                                                |
-| Specifications .................................................................................... 3                                                                                             |
-| Electrical Characteristics............................................................. 3                                                                                                         |
-| Timing Characteristics ................................................................ 4                                                                                                         |
-| Clock Characteristics ................................................................... 5                                                                                                       |
-| Logic and Power Characteristics................................................ 5                                                                                                                 |
-| Absolute Maximum Ratings ........................................................... 6                                                                                                            |
-| Determining Junction Temperature.......................................... 6                                                                                                                      |
-| ESD Caution.................................................................................. 6                                                                                                   |
-| Thermal Performance.................................................................. 6                                                                                                           |
-| Pin Configuration and Function Descriptions ............................ 7                                                                                                                        |
-| REVISION HISTORY                                                                                                                                                                                  |
+| Features.............................................................................................. 1 |
+| - |
+| Applications ...................................................................................... 1 |
+| General Description......................................................................... 1 |
+| Functional Block Diagram.............................................................. 1 |
+| Revision History ............................................................................... 2 |
+| Specifications .................................................................................... 3 |
+| Electrical Characteristics............................................................. 3 |
+| Timing Characteristics ................................................................ 4 |
+| Clock Characteristics ................................................................... 5 |
+| Logic and Power Characteristics................................................ 5 |
+| Absolute Maximum Ratings ........................................................... 6 |
+| Determining Junction Temperature.......................................... 6 |
+| ESD Caution.................................................................................. 6 |
+| Thermal Performance.................................................................. 6 |
+| Pin Configuration and Function Descriptions ............................ 7 |
+| REVISION HISTORY |
 | 11/2020-Rev. 0 to Rev.A Changed CP-48-6 to CP-48-21....................................Throughout Changes to Figure 2.......................................................................... 7 |
-| Updated Outline Dimensions....................................................... 16 Changes to Ordering Guide.......................................................... 16                       |
+| Updated Outline Dimensions....................................................... 16 Changes to Ordering Guide.......................................................... 16 |
 
 4/2009-Revision 0: Initial Version
 
-| Typical Performance Characteristics .............................................9                                                                           |    |
-|--------------------------------------------------------------------------------------------------------------------------------------------------------------|----|
-| Functional Description..................................................................                                                                     | 12 |
-| Clock Inputs................................................................................                                                                 | 12 |
-| AC-Coupled Input Applications .............................................                                                                                  | 12 |
-| Clock Outputs.............................................................................                                                                   | 12 |
-| Control and Function Pins .......................................................                                                                            | 13 |
-| Power Supply..............................................................................                                                                   | 13 |
-| Applications Information .............................................................                                                                       | 14 |
+| Typical Performance Characteristics .............................................9 |  |
+| - | - |
+| Functional Description.................................................................. | 12 |
+| Clock Inputs................................................................................ | 12 |
+| AC-Coupled Input Applications ............................................. | 12 |
+| Clock Outputs............................................................................. | 12 |
+| Control and Function Pins ....................................................... | 13 |
+| Power Supply.............................................................................. | 13 |
+| Applications Information ............................................................. | 14 |
 | Using the ADCLK854 Outputs for ADCClock Applications ....................................................................................................... | 14 |
-| LVDS Clock Distribution..........................................................                                                                            | 14 |
-| CMOSClock Distribution........................................................                                                                               | 14 |
-| Input Termination Options......................................................                                                                              | 15 |
-| Outline Dimensions.......................................................................                                                                    | 16 |
-| Ordering Guide ..........................................................................                                                                    | 16 |
+| LVDS Clock Distribution.......................................................... | 14 |
+| CMOSClock Distribution........................................................ | 14 |
+| Input Termination Options...................................................... | 15 |
+| Outline Dimensions....................................................................... | 16 |
+| Ordering Guide .......................................................................... | 16 |
 
 ## SPECIFICATIONS
 
@@ -79,65 +79,65 @@ Typical (Typ) values are given for VS = 1.8 V and TA = 25°C, unless otherwise n
 
 ## Table 1. Clock Inputs and Outputs
 
-| Parameter                                                                                                                                                                                                                 | Symbol       | Min          | Typ    | Max          | Unit   | Conditions                                                                             |
-|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------|--------------|--------|--------------|--------|----------------------------------------------------------------------------------------|
-| CLOCK INPUTS Input Frequency Input Sensitivity, Differential Input Level Input Common-Mode Input Common-Mode Range Input Voltage Offset Input Sensitivity, Single-Ended Input Resistance (Differential) Input Capacitance |              | 0            |        | 1200         | MHz    | Differential input                                                                     |
-|                                                                                                                                                                                                                           |              |              | 150    |              | mVp-p  | Jitter performance improves with higher slew rates (greater voltage swing)             |
-|                                                                                                                                                                                                                           |              |              |        | 1.8          | V p-p  | Larger voltage swings can turn on the protection diodes and degrade jitter performance |
-| Voltage                                                                                                                                                                                                                   | V CM         | V S /2 - 0.1 |        | V S /2 + 0.5 | V      | Inputs are self-biased; enables ac coupling                                            |
-|                                                                                                                                                                                                                           | V CMR        | 0.4          |        | V S - 0.4    | V      | Inputs dc-coupled with 200 mVp-psignalapplied                                          |
-|                                                                                                                                                                                                                           |              |              | 30     |              | mV     |                                                                                        |
-|                                                                                                                                                                                                                           |              |              | 150    |              | mVp-p  | CLKx ac-coupled; CLKx E ac bypassed to ground                                          |
-|                                                                                                                                                                                                                           |              |              | 7      |              | kΩ     |                                                                                        |
-|                                                                                                                                                                                                                           | C IN         |              | 2      |              | pF     |                                                                                        |
-| Input Bias Current (Each Pin)                                                                                                                                                                                             |              | -350         |        | +350         | µA     | input                                                                                  |
-| LVDS CLOCK OUTPUTS                                                                                                                                                                                                        |              |              |        |              |        | Full swing Termination = 100 Ω; differential (OUTx, OUTx E )                           |
-| Output Frequency                                                                                                                                                                                                          |              |              |        | 1200         | MHz    | See Figure 9 for swing vs. frequency                                                   |
-| Output Voltage Differential                                                                                                                                                                                               | V OD         | 247          | 344    | 454          | mV     |                                                                                        |
-| Delta V OD                                                                                                                                                                                                                | ∆V OD        |              |        | 50           | mV     |                                                                                        |
-| Offset Voltage                                                                                                                                                                                                            | V OS         | 1.125        | 1.25   | 1.375        | V      |                                                                                        |
-| Delta V OS                                                                                                                                                                                                                | ∆V OS        |              |        | 50           | mV     |                                                                                        |
-|                                                                                                                                                                                                                           |              |              | 3      |              |        |                                                                                        |
-| Short-Circuit                                                                                                                                                                                                             | I S A, I S B |              |        |              | mA     | Each pin (output shorted to                                                            |
-| Current                                                                                                                                                                                                                   |              |              |        | 6            |        | GND)                                                                                   |
-| Output Frequency                                                                                                                                                                                                          |              |              |        | 250          | MHz    | With 10 pF load per output; see Figure 16 for swing vs. frequency                      |
-| Output Voltage High                                                                                                                                                                                                       | V OH         | V S - 0.1    |        |              | V      | @1mAload                                                                               |
-| Output Voltage Low                                                                                                                                                                                                        | V OL         |              |        | 0.1          | V      | @1mAload                                                                               |
-| Output Voltage High                                                                                                                                                                                                       | V OH         | V S - 0.35   |        |              | V      | @10mAload                                                                              |
-| Output Voltage Low                                                                                                                                                                                                        | V OL         |              |        | 0.35         | V      | @10mAload                                                                              |
-| Reference Voltage                                                                                                                                                                                                         | V REF        |              |        |              |        |                                                                                        |
-| Output Voltage                                                                                                                                                                                                            |              | V S /2 - 0.1 | V S /2 | V S /2 + 0.1 | V      | ±500 µA                                                                                |
-| Output Resistance                                                                                                                                                                                                         |              |              | 60     |              | Ω      |                                                                                        |
-| Output Current                                                                                                                                                                                                            |              |              |        | 500          | µA     |                                                                                        |
+| Parameter | Symbol | Min | Typ | Max | Unit | Conditions |
+| - | - | - | - | - | - | - |
+| CLOCK INPUTS Input Frequency Input Sensitivity, Differential Input Level Input Common-Mode Input Common-Mode Range Input Voltage Offset Input Sensitivity, Single-Ended Input Resistance (Differential) Input Capacitance |  | 0 |  | 1200 | MHz | Differential input |
+|  |  |  | 150 |  | mVp-p | Jitter performance improves with higher slew rates (greater voltage swing) |
+|  |  |  |  | 1.8 | V p-p | Larger voltage swings can turn on the protection diodes and degrade jitter performance |
+| Voltage | V CM | V S /2 - 0.1 |  | V S /2 + 0.5 | V | Inputs are self-biased; enables ac coupling |
+|  | V CMR | 0.4 |  | V S - 0.4 | V | Inputs dc-coupled with 200 mVp-psignalapplied |
+|  |  |  | 30 |  | mV |  |
+|  |  |  | 150 |  | mVp-p | CLKx ac-coupled; CLKx E ac bypassed to ground |
+|  |  |  | 7 |  | kΩ |  |
+|  | C IN |  | 2 |  | pF |  |
+| Input Bias Current (Each Pin) |  | -350 |  | +350 | µA | input |
+| LVDS CLOCK OUTPUTS |  |  |  |  |  | Full swing Termination = 100 Ω; differential (OUTx, OUTx E ) |
+| Output Frequency |  |  |  | 1200 | MHz | See Figure 9 for swing vs. frequency |
+| Output Voltage Differential | V OD | 247 | 344 | 454 | mV |  |
+| Delta V OD | ∆V OD |  |  | 50 | mV |  |
+| Offset Voltage | V OS | 1.125 | 1.25 | 1.375 | V |  |
+| Delta V OS | ∆V OS |  |  | 50 | mV |  |
+|  |  |  | 3 |  |  |  |
+| Short-Circuit | I S A, I S B |  |  |  | mA | Each pin (output shorted to |
+| Current |  |  |  | 6 |  | GND) |
+| Output Frequency |  |  |  | 250 | MHz | With 10 pF load per output; see Figure 16 for swing vs. frequency |
+| Output Voltage High | V OH | V S - 0.1 |  |  | V | @1mAload |
+| Output Voltage Low | V OL |  |  | 0.1 | V | @1mAload |
+| Output Voltage High | V OH | V S - 0.35 |  |  | V | @10mAload |
+| Output Voltage Low | V OL |  |  | 0.35 | V | @10mAload |
+| Reference Voltage | V REF |  |  |  |  |  |
+| Output Voltage |  | V S /2 - 0.1 | V S /2 | V S /2 + 0.1 | V | ±500 µA |
+| Output Resistance |  |  | 60 |  | Ω |  |
+| Output Current |  |  |  | 500 | µA |  |
 
 ## TIMING CHARACTERISTICS
 
 ## Table 2. Timing Characteristics
 
-| Parameter                                                                 | Symbol    |   Min | Typ              |   Max | Unit                               | Conditions                                                                                                                                                       |
-|---------------------------------------------------------------------------|-----------|-------|------------------|-------|------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| LVDS OUTPUTS                                                              |           |       |                  |       |                                    | Termination = 100 Ωdifferential; 3.5mA                                                                                                                           |
-| Output Rise/Fall Time                                                     | t R , t F |       | 135              |   235 | ps                                 | 20% to 80% measured differentially                                                                                                                               |
-| Propagation Delay, Clock-to-LVDS Output Temperature Coefficient           | t PD      |   1.5 | 2.0 2.0          |   2.7 | ns ps/°C                           | V ICM = V REF , V ID = 0.5 V                                                                                                                                     |
-| OutputSkew 1                                                              |           |       |                  |       |                                    |                                                                                                                                                                  |
-| LVDSOutputsintheSameBank All LVDSOutputs                                  |           |       |                  |    50 | ps                                 |                                                                                                                                                                  |
-| OntheSamePart                                                             |           |       |                  |    65 | ps                                 |                                                                                                                                                                  |
-| Across Multiple Parts                                                     |           |       |                  |   390 | ps                                 |                                                                                                                                                                  |
-| Additive Time Jitter                                                      |           |       |                  |       |                                    |                                                                                                                                                                  |
-| Integrated RandomJitter Broadband RandomJitter 2 Crosstalk Induced Jitter |           |       | 54 74 86 150 260 |       | fs rms fs rms fs rms fs rms fs rms | BW=12kHzto20MHz;clock=1000MHz BW=50kHzto80MHz;clock=1000MHz BW=10Hzto100MHz;clock=1000MHz Input slew = 1 V/ns, see Figure 11 Calculated from spur energy with an |
-| CMOS OUTPUTS                                                              |           |       |                  |       |                                    |                                                                                                                                                                  |
-| Output Rise/Fall Time                                                     | t R, t F  |       | 525              |   950 | ps                                 | 20%to80%;C LOAD =10pF                                                                                                                                            |
-| Propagation Delay, Clock-to-CMOS Output Temperature Coefficient           | t PD      |   2.5 | 3.2 2.2          |   4.2 | ns ps/°C                           | 10 pF load                                                                                                                                                       |
-| OutputSkew 1                                                              |           |       |                  |       |                                    |                                                                                                                                                                  |
-| CMOSOutputsintheSameBank AllCMOSOutputs                                   |           |       |                  |   155 | ps                                 |                                                                                                                                                                  |
-| OntheSamePart                                                             |           |       |                  |   175 | ps                                 |                                                                                                                                                                  |
-| Across Multiple Parts                                                     |           |       |                  |   640 | ps                                 |                                                                                                                                                                  |
-| Additive Time Jitter                                                      |           |       |                  |       |                                    |                                                                                                                                                                  |
-| Integrated RandomJitter                                                   |           |       | 56               |       | fs rms                             | BW=12kHzto 20 MHz; clock= 200 MHz                                                                                                                                |
-| Broadband RandomJitter 2                                                  |           |       | 100              |       | fs rms                             | Input slew = 2 V/ns, see Figure 11                                                                                                                               |
-| Crosstalk Induced Jitter                                                  |           |       | 260              |       | fs rms                             | Calculated from spur energy with an interferer 10 MHz offset from the carrier                                                                                    |
-| LVDS-TO-CMOS OUTPUT SKEW 3                                                |           |       |                  |       |                                    |                                                                                                                                                                  |
-| LVDSOutput(s) andCMOSOutput(s)onthe SamePart                              |           |   0.8 |                  |   1.6 | ns                                 | CMOSload=10pFandLVDSload=100Ω                                                                                                                                    |
+| Parameter | Symbol | Min | Typ | Max | Unit | Conditions |
+| - | - | - | - | - | - | - |
+| LVDS OUTPUTS |  |  |  |  |  | Termination = 100 Ωdifferential; 3.5mA |
+| Output Rise/Fall Time | t R , t F |  | 135 | 235 | ps | 20% to 80% measured differentially |
+| Propagation Delay, Clock-to-LVDS Output Temperature Coefficient | t PD | 1.5 | 2.0 2.0 | 2.7 | ns ps/°C | V ICM = V REF , V ID = 0.5 V |
+| OutputSkew 1 |  |  |  |  |  |  |
+| LVDSOutputsintheSameBank All LVDSOutputs |  |  |  | 50 | ps |  |
+| OntheSamePart |  |  |  | 65 | ps |  |
+| Across Multiple Parts |  |  |  | 390 | ps |  |
+| Additive Time Jitter |  |  |  |  |  |  |
+| Integrated RandomJitter Broadband RandomJitter 2 Crosstalk Induced Jitter |  |  | 54 74 86 150 260 |  | fs rms fs rms fs rms fs rms fs rms | BW=12kHzto20MHz;clock=1000MHz BW=50kHzto80MHz;clock=1000MHz BW=10Hzto100MHz;clock=1000MHz Input slew = 1 V/ns, see Figure 11 Calculated from spur energy with an |
+| CMOS OUTPUTS |  |  |  |  |  |  |
+| Output Rise/Fall Time | t R, t F |  | 525 | 950 | ps | 20%to80%;C LOAD =10pF |
+| Propagation Delay, Clock-to-CMOS Output Temperature Coefficient | t PD | 2.5 | 3.2 2.2 | 4.2 | ns ps/°C | 10 pF load |
+| OutputSkew 1 |  |  |  |  |  |  |
+| CMOSOutputsintheSameBank AllCMOSOutputs |  |  |  | 155 | ps |  |
+| OntheSamePart |  |  |  | 175 | ps |  |
+| Across Multiple Parts |  |  |  | 640 | ps |  |
+| Additive Time Jitter |  |  |  |  |  |  |
+| Integrated RandomJitter |  |  | 56 |  | fs rms | BW=12kHzto 20 MHz; clock= 200 MHz |
+| Broadband RandomJitter 2 |  |  | 100 |  | fs rms | Input slew = 2 V/ns, see Figure 11 |
+| Crosstalk Induced Jitter |  |  | 260 |  | fs rms | Calculated from spur energy with an interferer 10 MHz offset from the carrier |
+| LVDS-TO-CMOS OUTPUT SKEW 3 |  |  |  |  |  |  |
+| LVDSOutput(s) andCMOSOutput(s)onthe SamePart |  | 0.8 |  | 1.6 | ns | CMOSload=10pFandLVDSload=100Ω |
 
 1  This is the difference between any two similar delay paths while operating at the same voltage and temperature.
 
@@ -149,49 +149,49 @@ Typical (Typ) values are given for VS = 1.8 V and TA = 25°C, unless otherwise n
 
 ## Table 3. Clock Output Phase Noise
 
-| Parameter                                   | Min   |   Typ | Max   | Unit   | Conditions               |
-|---------------------------------------------|-------|-------|-------|--------|--------------------------|
-| CLOCK-TO-LVDS ABSOLUTE PHASE NOISE 1000 MHz |       |       |       |        | Input slew rate > 1 V/ns |
-|                                             |       |   -90 |       | dBc/Hz | @10Hzoffset              |
-|                                             |       |  -108 |       | dBc/Hz | @100 Hz offset           |
-|                                             |       |  -117 |       | dBc/Hz | @1kHz offset             |
-|                                             |       |  -126 |       | dBc/Hz | @10kHz offset            |
-|                                             |       |  -135 |       | dBc/Hz | @100 kHz offset          |
-|                                             |       |  -141 |       | dBc/Hz | @1MHzoffset              |
-|                                             |       |  -146 |       | dBc/Hz | @10MHzoffset             |
-| CLOCK-TO-CMOS ABSOLUTE PHASE NOISE          |       |       |       |        | Input slew rate > 1 V/ns |
-| 200 MHz                                     |       |  -101 |       | dBc/Hz | @10Hzoffset              |
-|                                             |       |  -119 |       | dBc/Hz | @100 Hz offset           |
-|                                             |       |  -127 |       | dBc/Hz | @1kHz offset             |
-|                                             |       |  -138 |       | dBc/Hz | @10kHz offset            |
-|                                             |       |  -147 |       | dBc/Hz | @100 kHz offset          |
-|                                             |       |  -153 |       | dBc/Hz | @1MHzoffset              |
-|                                             |       |  -156 |       | dBc/Hz | @10MHzoffset             |
+| Parameter | Min | Typ | Max | Unit | Conditions |
+| - | - | - | - | - | - |
+| CLOCK-TO-LVDS ABSOLUTE PHASE NOISE 1000 MHz |  |  |  |  | Input slew rate > 1 V/ns |
+|  |  | -90 |  | dBc/Hz | @10Hzoffset |
+|  |  | -108 |  | dBc/Hz | @100 Hz offset |
+|  |  | -117 |  | dBc/Hz | @1kHz offset |
+|  |  | -126 |  | dBc/Hz | @10kHz offset |
+|  |  | -135 |  | dBc/Hz | @100 kHz offset |
+|  |  | -141 |  | dBc/Hz | @1MHzoffset |
+|  |  | -146 |  | dBc/Hz | @10MHzoffset |
+| CLOCK-TO-CMOS ABSOLUTE PHASE NOISE |  |  |  |  | Input slew rate > 1 V/ns |
+| 200 MHz |  | -101 |  | dBc/Hz | @10Hzoffset |
+|  |  | -119 |  | dBc/Hz | @100 Hz offset |
+|  |  | -127 |  | dBc/Hz | @1kHz offset |
+|  |  | -138 |  | dBc/Hz | @10kHz offset |
+|  |  | -147 |  | dBc/Hz | @100 kHz offset |
+|  |  | -153 |  | dBc/Hz | @1MHzoffset |
+|  |  | -156 |  | dBc/Hz | @10MHzoffset |
 
 ## LOGIC AND POWER CHARACTERISTICS
 
 ## Table 4. Control Pin Characteristics
 
-| Parameter                           | Symbol   | Min       |   Typ |   Max | Unit   | Conditions                                                                         |
-|-------------------------------------|----------|-----------|-------|-------|--------|------------------------------------------------------------------------------------|
-| CONTROLPINS(IN_SEL,CTRL_x, SLEEP) 1 |          |           |       |       |        |                                                                                    |
-| Logic 1Voltage                      | V IH     | V S - 0.4 |       |       | V      |                                                                                    |
-| Logic 0Voltage                      | V IL     |           |       |   0.4 | V      |                                                                                    |
-| Logic 1Current                      | I IH     | 5         |     8 |    20 | μA     |                                                                                    |
-| Logic 0Current                      | I IL     | -5        |       |    +5 | μA     |                                                                                    |
-| Capacitance                         |          |           |     2 |       | pF     |                                                                                    |
-| POWER                               |          |           |       |       |        |                                                                                    |
-| Supply Voltage Requirement          | V S      | 1.71      |   1.8 |  1.89 | V      | V S = 1.8V±5%                                                                      |
-| LVDS Outputs                        |          |           |       |       |        | Full operation                                                                     |
-| LVDS@100MHz                         |          |           |    84 |   100 | mA     | All outputs enabled as LVDS and loaded, R L = 100Ω                                 |
-| LVDS@1200MHz                        |          |           |   175 |   215 | mA     | All outputs enabled as LVDS and loaded, R L = 100Ω                                 |
-| CMOS Outputs                        |          |           |       |       |        | Full operation                                                                     |
-| CMOS@100MHz                         |          |           |   115 |   140 | mA     | All outputs enabled as CMOSand loaded, C L = 10 pF                                 |
-| CMOS@250MHz                         |          |           |   265 |   325 | mA     | All outputs enabled as CMOSand loaded, C L = 10 pF                                 |
-| SLEEP                               |          |           |       |     3 | mA     | SLEEP pin pulled high; does not include power dissipated in the external resistors |
-| Power Supply Rejection 2            |          |           |       |       |        |                                                                                    |
-| LVDS                                | PD t PSR |           |   0.9 |       | ps/mV  |                                                                                    |
-| CMOS                                | PD t PSR |           |   1.2 |       | ps/mV  |                                                                                    |
+| Parameter | Symbol | Min | Typ | Max | Unit | Conditions |
+| - | - | - | - | - | - | - |
+| CONTROLPINS(IN_SEL,CTRL_x, SLEEP) 1 |  |  |  |  |  |  |
+| Logic 1Voltage | V IH | V S - 0.4 |  |  | V |  |
+| Logic 0Voltage | V IL |  |  | 0.4 | V |  |
+| Logic 1Current | I IH | 5 | 8 | 20 | μA |  |
+| Logic 0Current | I IL | -5 |  | +5 | μA |  |
+| Capacitance |  |  | 2 |  | pF |  |
+| POWER |  |  |  |  |  |  |
+| Supply Voltage Requirement | V S | 1.71 | 1.8 | 1.89 | V | V S = 1.8V±5% |
+| LVDS Outputs |  |  |  |  |  | Full operation |
+| LVDS@100MHz |  |  | 84 | 100 | mA | All outputs enabled as LVDS and loaded, R L = 100Ω |
+| LVDS@1200MHz |  |  | 175 | 215 | mA | All outputs enabled as LVDS and loaded, R L = 100Ω |
+| CMOS Outputs |  |  |  |  |  | Full operation |
+| CMOS@100MHz |  |  | 115 | 140 | mA | All outputs enabled as CMOSand loaded, C L = 10 pF |
+| CMOS@250MHz |  |  | 265 | 325 | mA | All outputs enabled as CMOSand loaded, C L = 10 pF |
+| SLEEP |  |  |  | 3 | mA | SLEEP pin pulled high; does not include power dissipated in the external resistors |
+| Power Supply Rejection 2 |  |  |  |  |  |  |
+| LVDS | PD t PSR |  | 0.9 |  | ps/mV |  |
+| CMOS | PD t PSR |  | 1.2 |  | ps/mV |  |
 
 1 These pins each have a 200 kΩ internal pull-down resistor.
 
@@ -201,20 +201,20 @@ Typical (Typ) values are given for VS = 1.8 V and TA = 25°C, unless otherwise n
 
 Table 5.
 
-| Parameter                          | Rating          |
-|------------------------------------|-----------------|
-| Supply Voltage                     |                 |
-| V S toGND                          | 2 V             |
-| Inputs                             |                 |
-| CLKx and CLKx E                    | -0.3 V to +2 V  |
-| CMOS Inputs                        | -0.3 V to +2 V  |
-| Outputs                            |                 |
-| Maximum Voltage                    | -0.3 V to +2 V  |
-| Voltage Reference Voltage (V REF ) | -0.3 to +2 V    |
-| Operating Temperature              |                 |
-| Ambient Range                      | -40°C to +85°C  |
-| Junction                           | 150°C           |
-| Storage Temperature Range          | -65°C to +150°C |
+| Parameter | Rating |
+| - | - |
+| Supply Voltage |  |
+| V S toGND | 2 V |
+| Inputs |  |
+| CLKx and CLKx E | -0.3 V to +2 V |
+| CMOS Inputs | -0.3 V to +2 V |
+| Outputs |  |
+| Maximum Voltage | -0.3 V to +2 V |
+| Voltage Reference Voltage (V REF ) | -0.3 to +2 V |
+| Operating Temperature |  |
+| Ambient Range | -40°C to +85°C |
+| Junction | 150°C |
+| Storage Temperature Range | -65°C to +150°C |
 
 Stresses above those listed under Absolute Maximum Ratings may cause permanent damage to the device. This is a stress rating only; functional operation of the device at these or any other conditions above those indicated in the operational section of this specification is not implied. Exposure to absolute maximum rating conditions for extended periods may affect device reliability.
 
@@ -222,23 +222,23 @@ Stresses above those listed under Absolute Maximum Ratings may cause permanent d
 
 ## Table 6.
 
-| Parameter                                                                      | Symbol   | Description (Using a 2S2P Test Board)   |   Value 1 | Unit   |
-|--------------------------------------------------------------------------------|----------|-----------------------------------------|-----------|--------|
-| Junction-to-Ambient Thermal Resistance Still Air 0.0 m/sec Air Flow Moving Air |  JA     |                                         |           |        |
-|                                                                                |          | Per JEDEC JESD51-2                      |           |        |
-|                                                                                |          |                                         |        42 | °C/W   |
-|                                                                                |  JMA    | Per JEDEC JESD51-6                      |           |        |
-| 1.0 m/sec Air Flow                                                             |          |                                         |        37 | °C/W   |
-| 2.5 m/sec Air Flow                                                             |          |                                         |        33 | °C/W   |
-| Junction-to-Board Thermal Resistance                                           |  JB     |                                         |           |        |
-| Moving Air                                                                     |          | Per JEDEC JESD51-8                      |           |        |
-| 1.0 m/sec Air Flow                                                             |          |                                         |        26 | °C/W   |
-| Junction-to-Case Thermal Resistance                                            |  JC     |                                         |           |        |
-| Moving Air                                                                     |          | Per MIL-STD 883, Method 1012.1          |           |        |
-| Die-to-Heat Sink                                                               |          |                                         |         2 | °C/W   |
-| Junction-to-Top-of-Package Characterization Parameter                          |  JT     |                                         |           |        |
-| Still Air                                                                      |          | Per JEDEC JESD51-2                      |           |        |
-| 0 m/sec Air Flow                                                               |          |                                         |       0.5 | °C/W   |
+| Parameter | Symbol | Description (Using a 2S2P Test Board) | Value 1 | Unit |
+| - | - | - | - | - |
+| Junction-to-Ambient Thermal Resistance Still Air 0.0 m/sec Air Flow Moving Air |  JA |  |  |  |
+|  |  | Per JEDEC JESD51-2 |  |  |
+|  |  |  | 42 | °C/W |
+|  |  JMA | Per JEDEC JESD51-6 |  |  |
+| 1.0 m/sec Air Flow |  |  | 37 | °C/W |
+| 2.5 m/sec Air Flow |  |  | 33 | °C/W |
+| Junction-to-Board Thermal Resistance |  JB |  |  |  |
+| Moving Air |  | Per JEDEC JESD51-8 |  |  |
+| 1.0 m/sec Air Flow |  |  | 26 | °C/W |
+| Junction-to-Case Thermal Resistance |  JC |  |  |  |
+| Moving Air |  | Per MIL-STD 883, Method 1012.1 |  |  |
+| Die-to-Heat Sink |  |  | 2 | °C/W |
+| Junction-to-Top-of-Package Characterization Parameter |  JT |  |  |  |
+| Still Air |  | Per JEDEC JESD51-2 |  |  |
+| 0 m/sec Air Flow |  |  | 0.5 | °C/W |
 
 1 Results are from simulations. The PCB is a JEDEC multilayer type. Thermal performance for actual applications requires careful inspection of the conditions in the application to determine if they are similar to those assumed in these calculations.
 
@@ -284,54 +284,54 @@ Figure 2. Pin Configuration
 
 Table 7. Pin Function Descriptions
 
-| Pin No.               | Mnemonic         | Description                                                                                             |
-|-----------------------|------------------|---------------------------------------------------------------------------------------------------------|
-| 1                     | V REF            | Reference Voltage.                                                                                      |
-| 2                     | CLK0 E           | Input (Negative) 0.                                                                                     |
-| 3                     | CLK0             | Input (Positive) 0.                                                                                     |
-| 7, 18, 24, 30, 37, 43 | V S              | Supply Voltage.                                                                                         |
-| 5                     | CLK1 E           | Input (Negative) 1.                                                                                     |
-| 6                     | CLK1             | Input (Positive) 1.                                                                                     |
-| 8                     | OUT11 E (OUT11B) | Complementary Side of Differential LVDS Output 11, or CMOS Output 11 on Channel B.                      |
-| 9                     | OUT11 (OUT11A)   | True Side of Differential LVDS Output 11, or CMOS Output 11 on Channel A.                               |
-| 10                    | IN_SEL           | Input Select. (0 = CLK0, CLK0 E ; 1 = CLK1, CLK1 E ). CMOS logic input with 200 kΩ pull-down resistor.  |
-| 11                    | CTRL_A           | Control for Output 3 to Output 0 (0 = LVDS, 1 = CMOS). CMOS logic input with 200 kΩ pull-down resistor. |
-| 12                    | CTRL_B           | Control for Output 7 to Output 4 (0 = LVDS, 1 = CMOS). CMOS logic input with 200 kΩ pull-down resistor. |
-| 13                    | CTRL_C           | Control for Output 11 to Output 8(0 =LVDS,1=CMOS).CMOSlogicinputwith200kΩpull-downresistor.             |
-| 14                    | SLEEP            | Sleep Mode Control (0 = normal operation, 1 = sleep). CMOS logic input with 200 kΩ pull down resistor.  |
-| 15                    | OUT10 E (OUT10B) | Complementary Side of Differential LVDS Output 10, or CMOS Output 10 on Channel B.                      |
-| 16                    | OUT10 (OUT10A)   | True Side of Differential LVDS Output 10, or CMOS Output 10 on Channel A.                               |
-| 4, 17, 23, 29, 38, 44 | GND              | Ground Pin.                                                                                             |
-| 19                    | OUT9 E (OUT9B)   | Complementary Side of Differential LVDS Output 9, or CMOS Output 9 on Channel B.                        |
-| 20                    | OUT9 (OUT9A)     | True Side of Differential LVDS Output 9, or CMOS Output 9 on Channel A.                                 |
-| 21                    | OUT8 E (OUT8B)   | Complementary Side of Differential LVDS Output 8, or CMOS Output 8 on Channel B.                        |
-| 22                    | OUT8 (OUT8A)     | True Side of Differential LVDS Output 8, or CMOS Output 8 on Channel A.                                 |
-| 25                    | OUT7 E (OUT7B)   | Complementary Side of Differential LVDS Output 7, or CMOS Output 7 on Channel B.                        |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1 | V REF | Reference Voltage. |
+| 2 | CLK0 E | Input (Negative) 0. |
+| 3 | CLK0 | Input (Positive) 0. |
+| 7, 18, 24, 30, 37, 43 | V S | Supply Voltage. |
+| 5 | CLK1 E | Input (Negative) 1. |
+| 6 | CLK1 | Input (Positive) 1. |
+| 8 | OUT11 E (OUT11B) | Complementary Side of Differential LVDS Output 11, or CMOS Output 11 on Channel B. |
+| 9 | OUT11 (OUT11A) | True Side of Differential LVDS Output 11, or CMOS Output 11 on Channel A. |
+| 10 | IN_SEL | Input Select. (0 = CLK0, CLK0 E ; 1 = CLK1, CLK1 E ). CMOS logic input with 200 kΩ pull-down resistor. |
+| 11 | CTRL_A | Control for Output 3 to Output 0 (0 = LVDS, 1 = CMOS). CMOS logic input with 200 kΩ pull-down resistor. |
+| 12 | CTRL_B | Control for Output 7 to Output 4 (0 = LVDS, 1 = CMOS). CMOS logic input with 200 kΩ pull-down resistor. |
+| 13 | CTRL_C | Control for Output 11 to Output 8(0 =LVDS,1=CMOS).CMOSlogicinputwith200kΩpull-downresistor. |
+| 14 | SLEEP | Sleep Mode Control (0 = normal operation, 1 = sleep). CMOS logic input with 200 kΩ pull down resistor. |
+| 15 | OUT10 E (OUT10B) | Complementary Side of Differential LVDS Output 10, or CMOS Output 10 on Channel B. |
+| 16 | OUT10 (OUT10A) | True Side of Differential LVDS Output 10, or CMOS Output 10 on Channel A. |
+| 4, 17, 23, 29, 38, 44 | GND | Ground Pin. |
+| 19 | OUT9 E (OUT9B) | Complementary Side of Differential LVDS Output 9, or CMOS Output 9 on Channel B. |
+| 20 | OUT9 (OUT9A) | True Side of Differential LVDS Output 9, or CMOS Output 9 on Channel A. |
+| 21 | OUT8 E (OUT8B) | Complementary Side of Differential LVDS Output 8, or CMOS Output 8 on Channel B. |
+| 22 | OUT8 (OUT8A) | True Side of Differential LVDS Output 8, or CMOS Output 8 on Channel A. |
+| 25 | OUT7 E (OUT7B) | Complementary Side of Differential LVDS Output 7, or CMOS Output 7 on Channel B. |
 
 07218-002
 
 ## ADCLK854
 
-| Pin No.   | Mnemonic       | Description                                                                      |
-|-----------|----------------|----------------------------------------------------------------------------------|
-| 26        | OUT7 (OUT7A)   | True Side of Differential LVDS Output 7, or CMOS Output 7 on Channel A.          |
-| 27        | OUT6 E (OUT6B) | Complementary Side of Differential LVDS Output 6, or CMOS Output 6 on Channel B. |
-| 28        | OUT6 (OUT6A)   | True Side of Differential LVDS Output 6, or CMOS Output 6 on Channel A.          |
-| 31        | OUT5 E (OUT5B) | Complementary Side of Differential LVDS Output 5, or CMOS Output 5 on Channel B. |
-| 32        | OUT5 (OUT5A)   | True Side of Differential LVDS Output 5, or CMOS Output 5 on Channel A.          |
-| 33        | OUT4 E (OUT4B) | Complementary Side of Differential LVDS Output 4, or CMOS Output 4 on Channel B. |
-| 34        | OUT4 (OUT4A)   | True Side of Differential LVDS Output 4, or CMOS Output 4 on Channel A.          |
-| 35        | NC             | No Connect.                                                                      |
-| 36        | NC             | No Connect.                                                                      |
-| 39        | OUT3 E (OUT3B) | Complementary Side of Differential LVDS Output 3, or CMOS Output 3 on Channel B. |
-| 40        | OUT3 (OUT3A)   | True Side of Differential LVDS Output 3, or CMOS Output 3 on Channel A.          |
-| 41        | OUT2 E (OUT2B) | Complementary Side of Differential LVDS Output 2, or CMOS Output 2 on Channel B. |
-| 42        | OUT2 (OUT2A)   | True Side of Differential LVDS Output 2, or CMOS Output 2 on Channel A.          |
-| 45        | OUT1 E (OUT1B) | Complementary Side of Differential LVDS Output 1, or CMOS Output 1 on Channel B. |
-| 46        | OUT1 (OUT1A)   | True Side of Differential LVDS Output 1, or CMOS Output 1 on Channel A.          |
-| 47        | OUT0 E (OUT0B) | Complementary Side of Differential LVDS Output 0, or CMOS Output 0 on Channel B. |
-| 48        | OUT0 (OUT0A)   | True Side of Differential LVDS Output 0, or CMOS Output 0 on Channel A.          |
-| (49)      | EPAD           | Exposed Paddle. The exposed paddle must be connected to GND.                     |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 26 | OUT7 (OUT7A) | True Side of Differential LVDS Output 7, or CMOS Output 7 on Channel A. |
+| 27 | OUT6 E (OUT6B) | Complementary Side of Differential LVDS Output 6, or CMOS Output 6 on Channel B. |
+| 28 | OUT6 (OUT6A) | True Side of Differential LVDS Output 6, or CMOS Output 6 on Channel A. |
+| 31 | OUT5 E (OUT5B) | Complementary Side of Differential LVDS Output 5, or CMOS Output 5 on Channel B. |
+| 32 | OUT5 (OUT5A) | True Side of Differential LVDS Output 5, or CMOS Output 5 on Channel A. |
+| 33 | OUT4 E (OUT4B) | Complementary Side of Differential LVDS Output 4, or CMOS Output 4 on Channel B. |
+| 34 | OUT4 (OUT4A) | True Side of Differential LVDS Output 4, or CMOS Output 4 on Channel A. |
+| 35 | NC | No Connect. |
+| 36 | NC | No Connect. |
+| 39 | OUT3 E (OUT3B) | Complementary Side of Differential LVDS Output 3, or CMOS Output 3 on Channel B. |
+| 40 | OUT3 (OUT3A) | True Side of Differential LVDS Output 3, or CMOS Output 3 on Channel A. |
+| 41 | OUT2 E (OUT2B) | Complementary Side of Differential LVDS Output 2, or CMOS Output 2 on Channel B. |
+| 42 | OUT2 (OUT2A) | True Side of Differential LVDS Output 2, or CMOS Output 2 on Channel A. |
+| 45 | OUT1 E (OUT1B) | Complementary Side of Differential LVDS Output 1, or CMOS Output 1 on Channel B. |
+| 46 | OUT1 (OUT1A) | True Side of Differential LVDS Output 1, or CMOS Output 1 on Channel A. |
+| 47 | OUT0 E (OUT0B) | Complementary Side of Differential LVDS Output 0, or CMOS Output 0 on Channel B. |
+| 48 | OUT0 (OUT0A) | True Side of Differential LVDS Output 0, or CMOS Output 0 on Channel A. |
+| (49) | EPAD | Exposed Paddle. The exposed paddle must be connected to GND. |
 
 ## TYPICAL PERFORMANCE CHARACTERISTICS
 
@@ -411,19 +411,19 @@ The ADCLK854 offers two options for ac coupling. The first option requires no ex
 
 Table 8. Input Logic Compatibility
 
-|   Supply(V) | Logic   |   CommonMode(V) |   OutputSwing(V) | AC-Coupled   | DC-Coupled   |
-|-------------|---------|-----------------|------------------|--------------|--------------|
-|         3.3 | CML     |             2.9 |              0.8 | Yes          | Not allowed  |
-|         2.5 | CML     |             2.1 |              0.8 | Yes          | Not allowed  |
-|         1.8 | CML     |             1.4 |              0.8 | Yes          | Yes          |
-|         3.3 | CMOS    |            1.65 |              3.3 | Not allowed  | Not allowed  |
-|         2.5 | CMOS    |            1.25 |              2.5 | Not allowed  | Not allowed  |
-|         1.8 | CMOS    |             0.9 |              1.8 | Yes          | Yes          |
-|         1.5 | HSTL    |            0.75 |             0.75 | Yes          | Yes          |
-|             | LVDS    |            1.25 |              0.4 | Yes          | Yes          |
-|         3.3 | LVPECL  |             2.0 |              0.8 | Yes          | Not allowed  |
-|         2.5 | LVPECL  |             1.2 |              0.8 | Yes          | Yes          |
-|         1.8 | LVPECL  |             0.5 |              0.8 | Yes          | Yes          |
+| Supply(V) | Logic | CommonMode(V) | OutputSwing(V) | AC-Coupled | DC-Coupled |
+| - | - | - | - | - | - |
+| 3.3 | CML | 2.9 | 0.8 | Yes | Not allowed |
+| 2.5 | CML | 2.1 | 0.8 | Yes | Not allowed |
+| 1.8 | CML | 1.4 | 0.8 | Yes | Yes |
+| 3.3 | CMOS | 1.65 | 3.3 | Not allowed | Not allowed |
+| 2.5 | CMOS | 1.25 | 2.5 | Not allowed | Not allowed |
+| 1.8 | CMOS | 0.9 | 1.8 | Yes | Yes |
+| 1.5 | HSTL | 0.75 | 0.75 | Yes | Yes |
+|  | LVDS | 1.25 | 0.4 | Yes | Yes |
+| 3.3 | LVPECL | 2.0 | 0.8 | Yes | Not allowed |
+| 2.5 | LVPECL | 1.2 | 0.8 | Yes | Yes |
+| 1.8 | LVPECL | 0.5 | 0.8 | Yes | Yes |
 
 The second option allows the use of the VREF pin to set the dc bias level for the ADCLK854. The VREF pin can be connected to CLKx and CLKx E through resistors. This method allows lower impedance termination of signals at the ADCLK854 (for more information, see Figure 32). The internal bias resistors remain in parallel with the external biasing. However, the relatively high impedance of the internal resistors allows the external termination to VREF to dominate. This method is also useful when offsetting the inputs; using only the internal biasing, as previously mentioned, is not desirable.
 
@@ -571,11 +571,11 @@ CP-48-21
 
 Dimensions shown in millimeters
 
-| Model                                             | Temperature Range   | Package Description   | Package Option   |
-|---------------------------------------------------|---------------------|-----------------------|------------------|
-| ADCLK854BCPZ 1 ADCLK854BCPZ-REEL7 ADCLK854/PCBZ 1 | -40°C to +85°C      | 48-Lead LFCSP         | CP-48-21         |
-| 1                                                 | -40°C to +85°C      | 48-Lead LFCSP         | CP-48-21         |
-|                                                   |                     | Evaluation Board      |                  |
+| Model | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| ADCLK854BCPZ 1 ADCLK854BCPZ-REEL7 ADCLK854/PCBZ 1 | -40°C to +85°C | 48-Lead LFCSP | CP-48-21 |
+| 1 | -40°C to +85°C | 48-Lead LFCSP | CP-48-21 |
+|  |  | Evaluation Board |  |
 
 ## ORDERING GUIDE
 

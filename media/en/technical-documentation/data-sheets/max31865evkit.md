@@ -34,8 +34,8 @@ Windows, Windows XP, and Windows Vista are registered trademarks and registered 
 
 ## MAX31865 EV Kit Files
 
-| FILE                             | DESCRIPTION         |
-|----------------------------------|---------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX31865EVKitSoftwareInstall.EXE | Application program |
 
 Note:
@@ -50,65 +50,65 @@ Evaluates: MAX31865
 
 ## Component List
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                     |
-|--------------------------|-------|-----------------------------------------------------------------|
-| C2, C5, C10, C212        |     4 | 0.1µF X7R ceramic capacitors (0805) TDK C2012X7R1H104K          |
-| C4, C215                 |     2 | Ceramic capacitors (0805), do not populate                      |
-| C201, C202, C204         |     3 | 10µF X7R ceramic capacitors (0805) TDK C2012X7R1A106K           |
-| C203, C214               |     2 | 10nF ceramic capacitors (0805) TDK C2012C0G1H103J               |
-| C211                     |     1 | 1.0µF ceramic capacitor (0805) TDK C2012X7R1H105K               |
-| C213                     |     1 | 220nF ceramic capacitor (0805) TDK C2012X7R1H224K               |
-| CON4                     |     1 | 4-position screw terminal, 2.54mm pitch Phoenix Contact 1725672 |
-| D1                       |     1 | Red LED (1206) Kingbright APTR3216EC                            |
-| D20, D21                 |     2 | Red/green dual LEDs KingbrightAPHB M2012SURKCGKC                |
-| D22                      |     1 | Schottky diode ROHM Semi RB060M-30TR                            |
-| J20                      |     1 | 5-pin mini USB, female Molex 54819-0519                         |
-| J21                      |     1 | 2-pin header, do not populate                                   |
-| R1                       |     1 | Resistor (0805), do not populate                                |
-| R2                       |     2 | Resistor (1206), do not populate                                |
-| R3                       |     1 | 4kΩ ±0.1% resistor (1/8W, through hole) Vishay PTF564K0000BYEB  |
-| R4                       |     1 | 1.2kΩ ±1% resistor (0805) Vishay CRCW08051K20FKEA               |
-| R5-R10, R201, R202, R214 |     9 | 0Ω ±1% resistors (0805) Vishay CRCW08050000Z0EA                 |
-| R11                      |     1 | 10MΩ ±1% resistor (0805) Vishay CRCW251210M0FKEG                |
-| R203, R205               |     2 | 560Ω ±1% resistors (0805) Vishay CRCW0805560RFKEA               |
-| R204                     |     1 | 56kΩ ±1% resistor (0805) Vishay CRCW0805056KFKTA                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C2, C5, C10, C212 | 4 | 0.1µF X7R ceramic capacitors (0805) TDK C2012X7R1H104K |
+| C4, C215 | 2 | Ceramic capacitors (0805), do not populate |
+| C201, C202, C204 | 3 | 10µF X7R ceramic capacitors (0805) TDK C2012X7R1A106K |
+| C203, C214 | 2 | 10nF ceramic capacitors (0805) TDK C2012C0G1H103J |
+| C211 | 1 | 1.0µF ceramic capacitor (0805) TDK C2012X7R1H105K |
+| C213 | 1 | 220nF ceramic capacitor (0805) TDK C2012X7R1H224K |
+| CON4 | 1 | 4-position screw terminal, 2.54mm pitch Phoenix Contact 1725672 |
+| D1 | 1 | Red LED (1206) Kingbright APTR3216EC |
+| D20, D21 | 2 | Red/green dual LEDs KingbrightAPHB M2012SURKCGKC |
+| D22 | 1 | Schottky diode ROHM Semi RB060M-30TR |
+| J20 | 1 | 5-pin mini USB, female Molex 54819-0519 |
+| J21 | 1 | 2-pin header, do not populate |
+| R1 | 1 | Resistor (0805), do not populate |
+| R2 | 2 | Resistor (1206), do not populate |
+| R3 | 1 | 4kΩ ±0.1% resistor (1/8W, through hole) Vishay PTF564K0000BYEB |
+| R4 | 1 | 1.2kΩ ±1% resistor (0805) Vishay CRCW08051K20FKEA |
+| R5-R10, R201, R202, R214 | 9 | 0Ω ±1% resistors (0805) Vishay CRCW08050000Z0EA |
+| R11 | 1 | 10MΩ ±1% resistor (0805) Vishay CRCW251210M0FKEG |
+| R203, R205 | 2 | 560Ω ±1% resistors (0805) Vishay CRCW0805560RFKEA |
+| R204 | 1 | 56kΩ ±1% resistor (0805) Vishay CRCW0805056KFKTA |
 
 Evaluates: MAX31865
 
 *Exposed pad.
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                     |
-|----------------|-------|-----------------------------------------------------------------|
-| R206           |     1 | 45.3kΩ ±1% resistor (0805) Vishay CRCW080545K3FKEA              |
-| R207           |     1 | 10kΩ ±1% resistor (0805) Vishay CRCW0805010KFKTA                |
-| R210           |     1 | 4.7kΩ ±1% resistor (0805) Vishay CRCW08054K70FKEA               |
-| R211, R212     |     2 | 330kΩ ±1% resistors (0805) Vishay CRCW0805330KFKTA              |
-| R213           |     1 | 2.2kΩ ±1% resistor (0805) Vishay CRCW08052K20FKEA               |
-| TP1, TP10      |     2 | Red test points Keystone 5010                                   |
-| TP2-TP6        |     5 | White test points Keystone 5012                                 |
-| TP7, TP9, TP11 |     3 | Black test points Keystone 5011                                 |
-| U1             |     1 | RTD-to-digital converter (20 TQFN-EP*) Maxim MAX31865ATP+       |
-| U20            |     1 | Microcontroller (28 SO) Microchip PIC18LF2550-I/SO              |
-| U21            |     1 | 50mA to 600mA current-limit switch (6 SOT23) Maxim MAX4995AAUT+ |
-| U22            |     1 | 500mALDO regulator (8 TDFN-EP*) Maxim MAX8902BATA+              |
-| X1             |     1 | 48MHz, 3.3V oscillator (SMD) AVX KC3225A48.0000C30E00           |
-| -              |     2 | 0.2in jumper wires                                              |
-| -              |     1 | 1.0kΩ ±1% resistor (0805) Vishay CRCW08051K00FKEA               |
-| -              |     1 | Mini-USB cable                                                  |
-| -              |     1 | PCB: MAX31865 EV kit                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R206 | 1 | 45.3kΩ ±1% resistor (0805) Vishay CRCW080545K3FKEA |
+| R207 | 1 | 10kΩ ±1% resistor (0805) Vishay CRCW0805010KFKTA |
+| R210 | 1 | 4.7kΩ ±1% resistor (0805) Vishay CRCW08054K70FKEA |
+| R211, R212 | 2 | 330kΩ ±1% resistors (0805) Vishay CRCW0805330KFKTA |
+| R213 | 1 | 2.2kΩ ±1% resistor (0805) Vishay CRCW08052K20FKEA |
+| TP1, TP10 | 2 | Red test points Keystone 5010 |
+| TP2-TP6 | 5 | White test points Keystone 5012 |
+| TP7, TP9, TP11 | 3 | Black test points Keystone 5011 |
+| U1 | 1 | RTD-to-digital converter (20 TQFN-EP*) Maxim MAX31865ATP+ |
+| U20 | 1 | Microcontroller (28 SO) Microchip PIC18LF2550-I/SO |
+| U21 | 1 | 50mA to 600mA current-limit switch (6 SOT23) Maxim MAX4995AAUT+ |
+| U22 | 1 | 500mALDO regulator (8 TDFN-EP*) Maxim MAX8902BATA+ |
+| X1 | 1 | 48MHz, 3.3V oscillator (SMD) AVX KC3225A48.0000C30E00 |
+| - | 2 | 0.2in jumper wires |
+| - | 1 | 1.0kΩ ±1% resistor (0805) Vishay CRCW08051K00FKEA |
+| - | 1 | Mini-USB cable |
+| - | 1 | PCB: MAX31865 EV kit |
 
 ## Component Suppliers
 
-| SUPPLIER                   | PHONE        | WEBSITE                |
-|----------------------------|--------------|------------------------|
-| AVX Corporation            | 843-946-0238 | www.avx.com            |
-| Keystone Electronics Corp. | 209-796-2032 | www.keyelco.com        |
-| Kingbright Corporation     | 909-468-0500 | www.kingbrightusa.com  |
-| Molex                      | 800-786-6539 | www.molex.com          |
-| Phoenix Contact            | 800-808-7177 | www.phoenixcontact.com |
-| ROHM Co., Ltd.             | 858-625-3630 | www.rohm.com           |
-| TDK Corp.                  | 847-803-6100 | www.component.tdk.com  |
-| Vishay                     | 402-563-6866 | www.vishay.com         |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avx.com |
+| Keystone Electronics Corp. | 209-796-2032 | www.keyelco.com |
+| Kingbright Corporation | 909-468-0500 | www.kingbrightusa.com |
+| Molex | 800-786-6539 | www.molex.com |
+| Phoenix Contact | 800-808-7177 | www.phoenixcontact.com |
+| ROHM Co., Ltd. | 858-625-3630 | www.rohm.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX31865 when contacting these component suppliers.
 
@@ -168,34 +168,34 @@ Evaluates: MAX31865
 
 Figure 3. MAX31865 Data Table
 
-|     | A                                     | B C                  | D                      | E                  |
-|-----|---------------------------------------|----------------------|------------------------|--------------------|
-| 1   | Graph data                            |                      |                        |                    |
+|  | A | B C | D | E |
+| - | - | - | - | - |
+| 1 | Graph data |  |  |  |
 | 2 3 | Time(s) Raw RTD Conversion Data(Hex)S | Simple Linearize(°C) | Callendar Equation(°C) | Resistance ( Ohm ) |
-| 4   | 0.305 0x4679                          | 25.875               | 25.96101603            | 1101.074219        |
-| 5   | 0.623 0x467B                          | 25.90625             | 25.99249126            | 1101.196289        |
-| 6   | 0.9340x4679                           | 25.875               | 25.96101603            | 1101.074219        |
-| 7   | 1.2430 89x0                           | 25.90625             | 25.99249126            | 1101.196289        |
-| 8   | 1.5540x4678                           | 25.90625             | 25.99249126            | 1101.196289        |
-| 6   | 1.863 0x467B                          | 25.90625             | 25.99249126            | 1101.196289        |
-| 10  | 2.1830x4679                           | 25.875               | 25.96101603            | 1101.074219        |
-| 11  | 2.4940x467B                           | 25.90625             | 25.99249126            | 1101.196289        |
-| 12  | 2.804 0x467B                          | 25.90625             | 25.99249126            | 1101.196289        |
-| 13  | 3.113 69x0                            | 25.875               | 25.96101603            | 1101.074219        |
-| 14  | 3.423 89x0                            | 25.90625             | 25.99249126            | 1101.196289        |
-| 15  | 3.743 0x467B                          | 25.90625             | 25.99249126            | 1101.196289        |
-| 16  | 4.0540 59x0                           | 25.8125              | 25.89806644            | 1100.830078        |
-| 17  | 4.3640x4687                           | 26.09375             | 26.18134888            | 1101.928711        |
-| 18  | 4.673 0x471D                          | 28.4375              | 28.54296603            | 1111.083984        |
-| 19  | 4.986 0x4815                          | 32.3125              | 32.45115662            | 1126.220703        |
-| 20  | 5.3030                                | 35.71875             | 35.89034999            | 1139.526367        |
-| 21  | 5.6150 6x0                            | 39.8125              | 40.0283728             | 1155.517578        |
-| 22  | 5.923 0x4A6F                          | 41.71875             | 41.95698685            | 1162.963867        |
-| 23  | 6.233 0x4BF5                          | 47.8125              | 48.12970828            | 1186.767578        |
-| 24  | 6.5440x4D45                           | 53.0625              | 53.45691964            | 1207.275391        |
-| 25  | 6.864 0x4EE9                          | 59.625               | 60.12794105            | 1232.910156        |
-| 26  | 7.173 0x4F8B                          | 62.15625             | 62.70463037            | 1242.797852        |
-| 27  | 7.4840x5075                           | 65.8125              | 66.43004823            | 1257.080078        |
+| 4 | 0.305 0x4679 | 25.875 | 25.96101603 | 1101.074219 |
+| 5 | 0.623 0x467B | 25.90625 | 25.99249126 | 1101.196289 |
+| 6 | 0.9340x4679 | 25.875 | 25.96101603 | 1101.074219 |
+| 7 | 1.2430 89x0 | 25.90625 | 25.99249126 | 1101.196289 |
+| 8 | 1.5540x4678 | 25.90625 | 25.99249126 | 1101.196289 |
+| 6 | 1.863 0x467B | 25.90625 | 25.99249126 | 1101.196289 |
+| 10 | 2.1830x4679 | 25.875 | 25.96101603 | 1101.074219 |
+| 11 | 2.4940x467B | 25.90625 | 25.99249126 | 1101.196289 |
+| 12 | 2.804 0x467B | 25.90625 | 25.99249126 | 1101.196289 |
+| 13 | 3.113 69x0 | 25.875 | 25.96101603 | 1101.074219 |
+| 14 | 3.423 89x0 | 25.90625 | 25.99249126 | 1101.196289 |
+| 15 | 3.743 0x467B | 25.90625 | 25.99249126 | 1101.196289 |
+| 16 | 4.0540 59x0 | 25.8125 | 25.89806644 | 1100.830078 |
+| 17 | 4.3640x4687 | 26.09375 | 26.18134888 | 1101.928711 |
+| 18 | 4.673 0x471D | 28.4375 | 28.54296603 | 1111.083984 |
+| 19 | 4.986 0x4815 | 32.3125 | 32.45115662 | 1126.220703 |
+| 20 | 5.3030 | 35.71875 | 35.89034999 | 1139.526367 |
+| 21 | 5.6150 6x0 | 39.8125 | 40.0283728 | 1155.517578 |
+| 22 | 5.923 0x4A6F | 41.71875 | 41.95698685 | 1162.963867 |
+| 23 | 6.233 0x4BF5 | 47.8125 | 48.12970828 | 1186.767578 |
+| 24 | 6.5440x4D45 | 53.0625 | 53.45691964 | 1207.275391 |
+| 25 | 6.864 0x4EE9 | 59.625 | 60.12794105 | 1232.910156 |
+| 26 | 7.173 0x4F8B | 62.15625 | 62.70463037 | 1242.797852 |
+| 27 | 7.4840x5075 | 65.8125 | 66.43004823 | 1257.080078 |
 
 registers can be set in the Fault Status group box with the associated input boxes and Write buttons. This data is  input in hexadecimal format only. The master-initiated fault-detection  cycle  can  be  run  from  the Fault  Status group  box  by  selecting  the  corresponding  button.  Note that if using the Manual Timing Mode that once Step 1 has been selected it must be followed by selecting Step 2 .
 
@@ -219,24 +219,24 @@ The	 EV	 kit	 comes	 with	 a	 1kΩ	 resistor	 and	 two	 jumper wires  installed 
 
 Table 1. Hardware Configurations
 
-| HARDWAREACTION                           | COMPONENTS   | DESCRIPTION                                                                                              |
-|------------------------------------------|--------------|----------------------------------------------------------------------------------------------------------|
-| Connect User-Supplied Reference Resistor | R3           | Remove factory-installed reference resistor R3 and populate R1-R3 with user-supplied reference.          |
-| Connect User-Supplied RTD                | CON4         | Remove factory-installed resistor and jumpers from the terminal block CON4 and insert user-supplied RTD. |
-| Connect DRDY Pin to User- Supplied Input | R6           | Remove resistor R6 and connect to the DRDY test point.                                                   |
-| Connect User-Supplied Power Supply       | R5           | Remove resistor R5 and connect the user supply to the 3.3V and GND test points.                          |
-| Connect User-Supplied SPI Interface      | R7-R10       | Remove resistors R7-R10 and connect the user SPI interface to test points.                               |
+| HARDWAREACTION | COMPONENTS | DESCRIPTION |
+| - | - | - |
+| Connect User-Supplied Reference Resistor | R3 | Remove factory-installed reference resistor R3 and populate R1-R3 with user-supplied reference. |
+| Connect User-Supplied RTD | CON4 | Remove factory-installed resistor and jumpers from the terminal block CON4 and insert user-supplied RTD. |
+| Connect DRDY Pin to User- Supplied Input | R6 | Remove resistor R6 and connect to the DRDY test point. |
+| Connect User-Supplied Power Supply | R5 | Remove resistor R5 and connect the user supply to the 3.3V and GND test points. |
+| Connect User-Supplied SPI Interface | R7-R10 | Remove resistors R7-R10 and connect the user SPI interface to test points. |
 
 ## Table 2. Description of LEDs
 
-| LED         | COLOR                   | DESCRIPTION                                                                                                                                        |
-|-------------|-------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-| D1          | Red                     | DRDY : LED connected to the active-low/DRDY data-ready output. The LED is red when a new conversion result is available in the RTD Data registers. |
-| D20 (POWER) | Red                     | USB Power Fault: A fault occurred due to overvoltage limit, current limit, or thermal limit.                                                       |
-| D20 (POWER) | Green                   | USB Power: USB power supply is on.                                                                                                                 |
-| D21 (COM)   | Red                     | Communication: After the software has initialized the hardware, the LED flashes red when a command from the PC is received.                        |
-| D21 (COM)   | Off                     | Initialized: Hardware has been initialized by software.                                                                                            |
-| D21 (COM)   | Red and Flashing Orange | Waiting: Hardware is powered on and waiting for the software to be opened.                                                                         |
+| LED | COLOR | DESCRIPTION |
+| - | - | - |
+| D1 | Red | DRDY : LED connected to the active-low/DRDY data-ready output. The LED is red when a new conversion result is available in the RTD Data registers. |
+| D20 (POWER) | Red | USB Power Fault: A fault occurred due to overvoltage limit, current limit, or thermal limit. |
+| D20 (POWER) | Green | USB Power: USB power supply is on. |
+| D21 (COM) | Red | Communication: After the software has initialized the hardware, the LED flashes red when a command from the PC is received. |
+| D21 (COM) | Off | Initialized: Hardware has been initialized by software. |
+| D21 (COM) | Red and Flashing Orange | Waiting: Hardware is powered on and waiting for the software to be opened. |
 
 Evaluates: MAX31865
 
@@ -250,12 +250,12 @@ The	 EV	 kit	 comes	 equipped	 with	 a	 4kΩ,	 10ppm/ ° C temperature coefficie
 
 All efforts were made to ensure that each kit works on the first try, right out of the box. In the rare occasion that a problem is suspected, refer to the table below to help troubleshoot the issue.
 
-| SYMPTOM                                      | CHECK                                                              | SOLUTION                                                                                                                                                                                                                                                                                                                                                                             |
-|----------------------------------------------|--------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| GUI says hardware not found.                 | Is the D20 LED red?                                                | If yes, then the electronic fuse (U20) is in a fault state. Inspect for electrical shorts on the PCB and ensure that the PCB is not sitting on a conductive surface.                                                                                                                                                                                                                 |
-| GUI says hardware not found.                 | Does the D21 LED turn off when the GUI is running?                 | If not, then exit the GUI and try running it again. If D21 still does not turn off, then exit the GUI and try connecting the USB cable to a different USB port on the PC and wait for a Windows message that states the hardware is ready to use. Run the GUI again. If D21 still does not turn off, unplug the USB cable and reboot the PC. Connect the USB cable and open the GUI. |
-| GUI says hardware not found.                 | Are any of the LEDs illuminated?                                   | If not, then the PCB may not be getting power from the USB. Try a different USB cable or a different USB port.                                                                                                                                                                                                                                                                       |
-| RTD Data register reports all 00s or all FFs | Are all terminal block connections secure and making good contact? | Unscrew all terminals in the terminal block. Remove and reinsert the RTD resistor, paying special attention to the connector diagram on the PCB silkscreen and jumper wires.                                                                                                                                                                                                         |
+| SYMPTOM | CHECK | SOLUTION |
+| - | - | - |
+| GUI says hardware not found. | Is the D20 LED red? | If yes, then the electronic fuse (U20) is in a fault state. Inspect for electrical shorts on the PCB and ensure that the PCB is not sitting on a conductive surface. |
+| GUI says hardware not found. | Does the D21 LED turn off when the GUI is running? | If not, then exit the GUI and try running it again. If D21 still does not turn off, then exit the GUI and try connecting the USB cable to a different USB port on the PC and wait for a Windows message that states the hardware is ready to use. Run the GUI again. If D21 still does not turn off, unplug the USB cable and reboot the PC. Connect the USB cable and open the GUI. |
+| GUI says hardware not found. | Are any of the LEDs illuminated? | If not, then the PCB may not be getting power from the USB. Try a different USB cable or a different USB port. |
+| RTD Data register reports all 00s or all FFs | Are all terminal block connections secure and making good contact? | Unscrew all terminals in the terminal block. Remove and reinsert the RTD resistor, paying special attention to the connector diagram on the PCB silkscreen and jumper wires. |
 
 Evaluates: MAX31865
 
@@ -281,8 +281,8 @@ Figure 7. MAX31865 EV Kit PCB Layout-Bottom
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX31865EVKIT# | EV Kit |
 
 #Denotes an RoHS-compliant device that may include lead(Pb) that is exempt under the RoHS requirements.
@@ -291,9 +291,9 @@ Figure 7. MAX31865 EV Kit PCB Layout-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/12           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/12 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

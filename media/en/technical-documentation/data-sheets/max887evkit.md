@@ -7,35 +7,35 @@ This EV kit is a fully assembled and tested surfacemount circuit board. It can b
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| C1, C2        |     2 | 47µF, 16V tantalum capacitors AVX TPSD47M016R0150 Sprague 593D476X0016D2W |
-| C3            |     1 | 0.33µF ceramic capacitor                                                  |
-| C4            |     1 | 2.2µF, 20V tantalum capacitor Sprague 595D225X0020A2T                     |
-| C5            |     1 | 0.047µF ceramic capacitor                                                 |
-| C6            |     1 | 100pF ceramic capacitor                                                   |
-| C7            |     0 | Open                                                                      |
-| D1            |     1 | Schottky diode Motorola MBRS130T3 Nihon EC10QS02                          |
-| JU1, JU2      |     2 | 3-pin headers                                                             |
-| L1            |     1 | 33µH inductor Sumida CD54-330                                             |
-| R1            |     1 | 165k Ω , 1% resistor                                                      |
-| R2            |     1 | 100k Ω , 1% resistor                                                      |
-| U1            |     1 | MAX887HESA                                                                |
-| None          |     2 | Shunts                                                                    |
-| None          |     1 | MAX887 PC board                                                           |
-| None          |     1 | MAX887 data sheet                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 47µF, 16V tantalum capacitors AVX TPSD47M016R0150 Sprague 593D476X0016D2W |
+| C3 | 1 | 0.33µF ceramic capacitor |
+| C4 | 1 | 2.2µF, 20V tantalum capacitor Sprague 595D225X0020A2T |
+| C5 | 1 | 0.047µF ceramic capacitor |
+| C6 | 1 | 100pF ceramic capacitor |
+| C7 | 0 | Open |
+| D1 | 1 | Schottky diode Motorola MBRS130T3 Nihon EC10QS02 |
+| JU1, JU2 | 2 | 3-pin headers |
+| L1 | 1 | 33µH inductor Sumida CD54-330 |
+| R1 | 1 | 165k Ω , 1% resistor |
+| R2 | 1 | 100k Ω , 1% resistor |
+| U1 | 1 | MAX887HESA |
+| None | 2 | Shunts |
+| None | 1 | MAX887 PC board |
+| None | 1 | MAX887 data sheet |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER        | PHONE                         | FAX            |
-|-----------------|-------------------------------|----------------|
-| AVX             | (803) 946-0690 (800) 282-4975 | (803) 626-3123 |
-| Coilcraft       | (847) 639-6400                | (847) 639-1469 |
-| Motorola        | (602) 303-5454                | (602) 994-6430 |
-| Nihon           | (805) 867-2555                | (805) 867-2698 |
-| Sprague         | (603) 224-1961                | (603) 224-1430 |
-| Sumida          | (847) 956-0666                | (847) 956-0702 |
-| Vishay/Vitramon | (203) 268-6261                | (203) 452-5670 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | (803) 946-0690 (800) 282-4975 | (803) 626-3123 |
+| Coilcraft | (847) 639-6400 | (847) 639-1469 |
+| Motorola | (602) 303-5454 | (602) 994-6430 |
+| Nihon | (805) 867-2555 | (805) 867-2698 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
+| Sumida | (847) 956-0666 | (847) 956-0702 |
+| Vishay/Vitramon | (203) 268-6261 | (203) 452-5670 |
 
 <!-- image -->
 
@@ -55,9 +55,9 @@ This EV kit is a fully assembled and tested surfacemount circuit board. It can b
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART           | TEMP. RANGE   | BOARD TYPE    |
-|----------------|---------------|---------------|
-| MAX887EVKIT-SO | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX887EVKIT-SO | 0°C to +70°C | Surface Mount |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
 
@@ -92,18 +92,18 @@ operation improves efficiency and reduces quiescent current typically to 200µA.
 
 ## Table 1.  Jumper JU1 Functions
 
-| SHUNT LOCATION   | SHDN PIN         | MAX887 OUTPUT               |
-|------------------|------------------|-----------------------------|
-| 1 & 2            | Connected toGND  | Shutdown mode, VOUT = 0V    |
-| 2 & 3            | Connected to VIN | MAX887 enabled, VOUT = 3.3V |
+| SHUNT LOCATION | SHDN PIN | MAX887 OUTPUT |
+| - | - | - |
+| 1 & 2 | Connected toGND | Shutdown mode, VOUT = 0V |
+| 2 & 3 | Connected to VIN | MAX887 enabled, VOUT = 3.3V |
 
 ## Table 2.  Jumper JU2 Functions
 
-| SHUNT LOCATION   | SYNC PIN                          | OPERATING MODE                                                |
-|------------------|-----------------------------------|---------------------------------------------------------------|
-| 1 & 2            | Connected toGND                   | Idle mode, PFM; I QUIESCENT = 200µA                           |
-| 2 & 3            | Connected to VL                   | Low-noise, fixed-frequency PWM operation; I QUIESCENT = 2.7mA |
-| Open             | Connected to an external SYNC pad | Synchronization to an external clock                          |
+| SHUNT LOCATION | SYNC PIN | OPERATING MODE |
+| - | - | - |
+| 1 & 2 | Connected toGND | Idle mode, PFM; I QUIESCENT = 200µA |
+| 2 & 3 | Connected to VL | Low-noise, fixed-frequency PWM operation; I QUIESCENT = 2.7mA |
+| Open | Connected to an external SYNC pad | Synchronization to an external clock |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

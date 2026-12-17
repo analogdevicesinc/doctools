@@ -24,26 +24,26 @@ The EV kit operates from a DC supply voltage of +2.3V to +5.5V. The step-up swit
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17117EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION           |   QTY | DESCRIPTION                                                                               |
-|-----------------------|-------|-------------------------------------------------------------------------------------------|
-| C1                    |     1 | 10 F F Q 10%, 10V X5R ceramic capacitor (0805) TDK C2012X5R1A106K Murata GRM21BR61A106K   |
-| C2, C3, C4            |     3 | 10 F F Q 10%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106K TDK C3216X5R1C106K  |
-| C5                    |     1 | 0.22 F F Q 10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H224K TDK C2012X7R1H224K |
-| C6-C11, C16, C17, C21 |     9 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10 F F Q 10%, 10V X5R ceramic capacitor (0805) TDK C2012X5R1A106K Murata GRM21BR61A106K |
+| C2, C3, C4 | 3 | 10 F F Q 10%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106K TDK C3216X5R1C106K |
+| C5 | 1 | 0.22 F F Q 10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H224K TDK C2012X7R1H224K |
+| C6-C11, C16, C17, C21 | 9 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
 
-| DESIGNATION                            |   QTY | DESCRIPTION                                                                             |
-|----------------------------------------|-------|-----------------------------------------------------------------------------------------|
-| C12, C13                               |     2 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C105K TDK C1608X5R1C105K |
-| C14                                    |     1 | 100pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J                      |
-| C15, C25, C27, C29, C31, C33, C35, C37 |     8 | 4700pF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H472K                   |
-| C18                                    |     1 | 1 F F Q 10%, 25V X5R ceramic capacitor (0805) Murata GRM21BR71E105K TDK C2012X5R1E105K  |
-| C19                                    |     1 | 1000pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K TDK C1608X7R1H102K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C12, C13 | 2 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C105K TDK C1608X5R1C105K |
+| C14 | 1 | 100pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J |
+| C15, C25, C27, C29, C31, C33, C35, C37 | 8 | 4700pF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H472K |
+| C18 | 1 | 1 F F Q 10%, 25V X5R ceramic capacitor (0805) Murata GRM21BR71E105K TDK C2012X5R1E105K |
+| C19 | 1 | 1000pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K TDK C1608X7R1H102K |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -55,52 +55,52 @@ Maxim Integrated Products 1
 
 * EP = Exposed pad.
 
-| DESIGNATION                                 |   QTY | DESCRIPTION                                                                                                |
-|---------------------------------------------|-------|------------------------------------------------------------------------------------------------------------|
-| C20                                         |     1 | 0.33 F F Q 10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A334K TDK C1608X5R1A334K                  |
-| C22                                         |     1 | 0.22 F F Q 10%, 25V X5R ceramic capacitor (0603) Murata GRM188R61E224K TDK C1608X5R1E224K                  |
-| C23                                         |     1 | 2.2 F F Q 10%, X5R 25V ceramic capacitor (0805) Murata GRM219R61E225K TDK C2012X5R1E225K                   |
-| C24, C26, C28, C30, C32, C34, C36, C38, C39 |     0 | Not installed, ceramic capacitors (0603)                                                                   |
-| DTS, LX, POS, RE, RO, SS                    |     6 | PCB mini test points                                                                                       |
-| D1                                          |     1 | 1A, 30V Schottky diode (S-Flat) Central Semi CMMSH1-40 LEAD FREE Nihon EP10QY03 Toshiba CRS02(TE85L,Q,M)   |
-| D2, D3, D4                                  |     3 | 200mA, 100V dual diodes (SOT23) Fairchild MMBD4148SE (Top Mark: D4) Central Semi CMPD7000+ (Top Mark: C5C) |
-| D5                                          |     1 | 6.2V, 200mW zener diode (SOD323) Fairchild MM3Z6V2B                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C20 | 1 | 0.33 F F Q 10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A334K TDK C1608X5R1A334K |
+| C22 | 1 | 0.22 F F Q 10%, 25V X5R ceramic capacitor (0603) Murata GRM188R61E224K TDK C1608X5R1E224K |
+| C23 | 1 | 2.2 F F Q 10%, X5R 25V ceramic capacitor (0805) Murata GRM219R61E225K TDK C2012X5R1E225K |
+| C24, C26, C28, C30, C32, C34, C36, C38, C39 | 0 | Not installed, ceramic capacitors (0603) |
+| DTS, LX, POS, RE, RO, SS | 6 | PCB mini test points |
+| D1 | 1 | 1A, 30V Schottky diode (S-Flat) Central Semi CMMSH1-40 LEAD FREE Nihon EP10QY03 Toshiba CRS02(TE85L,Q,M) |
+| D2, D3, D4 | 3 | 200mA, 100V dual diodes (SOT23) Fairchild MMBD4148SE (Top Mark: D4) Central Semi CMPD7000+ (Top Mark: C5C) |
+| D5 | 1 | 6.2V, 200mW zener diode (SOD323) Fairchild MM3Z6V2B |
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                                 |
-|-------------------|-------|-----------------------------------------------------------------------------|
-| JU1               |     1 | 3-pin header                                                                |
-| L1                |     1 | 10 F H, 1.85A, 74.4m I inductor (6mm x 6mm x 3mm) Sumida CDRH5D28RHPNP-100M |
-| P1                |     0 | Not installed, 100-position right- angle header                             |
-| R1                |     1 | 102k I Q 1% resistor (0603)                                                 |
-| R2                |     1 | 17.4k I Q 1% resistor (0603)                                                |
-| R3, R4, R5        |     3 | 56.2k I Q 1% resistors (0603)                                               |
-| R6, R12           |     2 | 1k I Q 5% resistors (0603)                                                  |
-| R7, R15, R16, R17 |     0 | Not installed, resistors-short (PC trace) (0603)                            |
-| R8                |     1 | 62k I Q 5% resistor (0603)                                                  |
-| R9                |     1 | 51.1k I Q 1% resistor (0603)                                                |
-| R10               |     1 | 49.9k I Q 1% resistor (0603)                                                |
-| R11               |     1 | 29.4k I Q 1% resistor (0603)                                                |
-| R13               |     1 | 49.9 I Q 1% resistor (0603)                                                 |
-| R14               |     1 | 86.6 I Q 1% resistor (0603)                                                 |
-| R18-R24           |     7 | 100k I Q 5% resistors (0603)                                                |
-| R25-R38           |    14 | 100 I Q 1% resistors (1210)                                                 |
-| R39               |     0 | Not installed, resistor (0603)                                              |
-| SW1               |     1 | 7-position, low-profile, surface- mount DIP switch                          |
-| U1                |     1 | High-voltage PWM IC with level shifters (32 TQFN-EP*) Maxim MAX17117ETJ+    |
-| -                 |     1 | Shunt                                                                       |
-| -                 |     1 | PCB: MAX17117 EVALUATION KIT+                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1 | 1 | 3-pin header |
+| L1 | 1 | 10 F H, 1.85A, 74.4m I inductor (6mm x 6mm x 3mm) Sumida CDRH5D28RHPNP-100M |
+| P1 | 0 | Not installed, 100-position right- angle header |
+| R1 | 1 | 102k I Q 1% resistor (0603) |
+| R2 | 1 | 17.4k I Q 1% resistor (0603) |
+| R3, R4, R5 | 3 | 56.2k I Q 1% resistors (0603) |
+| R6, R12 | 2 | 1k I Q 5% resistors (0603) |
+| R7, R15, R16, R17 | 0 | Not installed, resistors-short (PC trace) (0603) |
+| R8 | 1 | 62k I Q 5% resistor (0603) |
+| R9 | 1 | 51.1k I Q 1% resistor (0603) |
+| R10 | 1 | 49.9k I Q 1% resistor (0603) |
+| R11 | 1 | 29.4k I Q 1% resistor (0603) |
+| R13 | 1 | 49.9 I Q 1% resistor (0603) |
+| R14 | 1 | 86.6 I Q 1% resistor (0603) |
+| R18-R24 | 7 | 100k I Q 5% resistors (0603) |
+| R25-R38 | 14 | 100 I Q 1% resistors (1210) |
+| R39 | 0 | Not installed, resistor (0603) |
+| SW1 | 1 | 7-position, low-profile, surface- mount DIP switch |
+| U1 | 1 | High-voltage PWM IC with level shifters (32 TQFN-EP*) Maxim MAX17117ETJ+ |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX17117 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                                    | PHONE        | WEBSITE                     |
-|---------------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.                 | 631-435-1110 | www.centralsemi.com         |
-| Fairchild Semiconductor                     | 888-522-5372 | www.fairchildsemi.com       |
-| Murata Electronics North America, Inc.      | 770-436-1300 | www.murata-northamerica.com |
-| Nihon Inter Electronics Corp.               | 847-843-7500 | www.niec.co.jp              |
-| Sumida Corp.                                | 847-545-6700 | www.sumida.com              |
-| TDK Corp.                                   | 847-803-6100 | www.component.tdk.com       |
-| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| Nihon Inter Electronics Corp. | 847-843-7500 | www.niec.co.jp |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec |
 
 Note: Indicate that you are using the MAX17117 when contacting these component suppliers.
 
@@ -140,10 +140,10 @@ As configured, the step-up switching regulator (VMAIN) generates a +8.5V output 
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT POSITION   | ENA PIN                                   | EV KIT OUTPUTS                  |
-|------------------|-------------------------------------------|---------------------------------|
-| 1-2              | ENA connected to LDOO through resistor R8 | Outputs enabled (VMAIN = +8.5V) |
-| 2-3              | ENA connected to ground                   | Outputs disabled (VMAIN ~ VIN)  |
+| SHUNT POSITION | ENA PIN | EV KIT OUTPUTS |
+| - | - | - |
+| 1-2 | ENA connected to LDOO through resistor R8 | Outputs enabled (VMAIN = +8.5V) |
+| 2-3 | ENA connected to ground | Outputs disabled (VMAIN ~ VIN) |
 
 <!-- image -->
 
@@ -237,9 +237,9 @@ Figure 4. MAX17117 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/10            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

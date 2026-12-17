@@ -3,14 +3,14 @@
 
 The MAX1420 evaluation kit (EV kit) is a fully assembled and tested circuit board that contains all the components necessary to evaluate the performance of the MAX1420, MAX1421, or MAX1422, 12-bit, +3.3V, anal og-to-digital converters (ADCs). The MAX1420/ MAX1421/MAX1422 ADCs accept 2Vp-p differential analog inputs. The offset binary digital output produced by the ADC can be easily sampled with a user-provided high-speed logic analyzer or data-acquisition system. The EV kit comes with the 60Msps part (MAX1420) installed.  Order  a  free  sample  of  the  MAX1421CCM or MAX1422CCM to evaluate the 40Msps or 20Msps parts.
 
-| DESIGNATION                                                                           |   QTY | DESCRIPTION                                                                                                    |
-|---------------------------------------------------------------------------------------|-------|----------------------------------------------------------------------------------------------------------------|
-| C1, C3, C39, C52                                                                      |     4 | 1.0µF, 16V, X7R, 1206 ceramic capacitors Taiyo Yuden EMK316BJ105KF Murata GRM42-6X7R105K016 TDK C3216X7R1C105M |
-| C2, C4, C38                                                                           |     3 | 10µF, 6.3V, X5R, 1206 ceramic capacitors Taiyo Yuden JMK316BJ106KL Murata GRM42-6X5R106K6.3 TDK C3216X5R0J106K |
-| C5, C7, C10, C14, C16, C18, C19, C29, C31, C33, C46, C50                              |    12 | 0.1µF, 16V, X7R, 0603 ceramic capacitors Taiyo Yuden EMK107BJ104KA Murata GRM39X7R104K016 TDK C1608X7R1C104K   |
-| C6, C8, C9, C11, C13, C15, C17, C20, C22, C24, C26, C28, C30, C32, C34, C42, C51, C53 |    18 | 1000pF, 50V, X7R, 0402 ceramic capacitors                                                                      |
-| C12, C21, C23, C25, C27, C41, C47, C48, C56                                           |     9 | 0.22µF, 10V, X7R, 0603 ceramic capacitors Taiyo Yuden LMK107BJ224KA Murata GRM39X7R224K010                     |
-| C35, C43, C44, C45                                                                    |     4 | 22pF, 50V, COG, 0402 ceramic capacitors                                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C39, C52 | 4 | 1.0µF, 16V, X7R, 1206 ceramic capacitors Taiyo Yuden EMK316BJ105KF Murata GRM42-6X7R105K016 TDK C3216X7R1C105M |
+| C2, C4, C38 | 3 | 10µF, 6.3V, X5R, 1206 ceramic capacitors Taiyo Yuden JMK316BJ106KL Murata GRM42-6X5R106K6.3 TDK C3216X5R0J106K |
+| C5, C7, C10, C14, C16, C18, C19, C29, C31, C33, C46, C50 | 12 | 0.1µF, 16V, X7R, 0603 ceramic capacitors Taiyo Yuden EMK107BJ104KA Murata GRM39X7R104K016 TDK C1608X7R1C104K |
+| C6, C8, C9, C11, C13, C15, C17, C20, C22, C24, C26, C28, C30, C32, C34, C42, C51, C53 | 18 | 1000pF, 50V, X7R, 0402 ceramic capacitors |
+| C12, C21, C23, C25, C27, C41, C47, C48, C56 | 9 | 0.22µF, 10V, X7R, 0603 ceramic capacitors Taiyo Yuden LMK107BJ224KA Murata GRM39X7R224K010 |
+| C35, C43, C44, C45 | 4 | 22pF, 50V, COG, 0402 ceramic capacitors |
 
 - ♦ Up to 60Msps Sampling Rate
 - ♦ Low Voltage, Low Power Operation
@@ -20,26 +20,26 @@ The MAX1420 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX1420EVKIT | 0 ° C to +70 ° C | 48 TQFP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1420EVKIT | 0 ° C to +70 ° C | 48 TQFP |
 
 ## Component List
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                                                                                  |
-|-------------------------------|-------|--------------------------------------------------------------------------------------------------------------|
-| C36, C37, C55, C57, C59, C60  |     0 | Not installed                                                                                                |
-| C40                           |     1 | 0.01µF, 50V, X7R, 0603 ceramic capacitor                                                                     |
-| C49                           |     1 | 2200pF, 50V, X7R, 0603 ceramic capacitor                                                                     |
-| C54, C58                      |     2 | 1.0µF, 10V, X7R, 0805 ceramic capacitors Taiyo Yuden LMK212BJ105KG Murata GRM40X7R105K010 TDK C2012X7R1A105K |
-| J1                            |     1 | 2 ✕ 13-pin header                                                                                            |
-| J2, J3                        |     2 | SMA connectors, vertical PC- mount                                                                           |
-| JU1, JU2                      |     2 | 3-pin headers                                                                                                |
-| JU3                           |     0 | Not installed                                                                                                |
-| L1, L2, L3                    |     3 | Ferrite chip beads, 1206 Fair-Rite Products Corp. 2512069007Y0                                               |
-| R1, R2                        |     2 | 10 Ω ±5%, 1206 resistors                                                                                     |
-| R3, R4, R5, R18, R23, R28-R40 |    18 | 49.9 Ω ±1%, 0603 resistors                                                                                   |
-| R6-R17                        |    12 | 100 Ω ±1%, 0603 resistors                                                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C36, C37, C55, C57, C59, C60 | 0 | Not installed |
+| C40 | 1 | 0.01µF, 50V, X7R, 0603 ceramic capacitor |
+| C49 | 1 | 2200pF, 50V, X7R, 0603 ceramic capacitor |
+| C54, C58 | 2 | 1.0µF, 10V, X7R, 0805 ceramic capacitors Taiyo Yuden LMK212BJ105KG Murata GRM40X7R105K010 TDK C2012X7R1A105K |
+| J1 | 1 | 2 ✕ 13-pin header |
+| J2, J3 | 2 | SMA connectors, vertical PC- mount |
+| JU1, JU2 | 2 | 3-pin headers |
+| JU3 | 0 | Not installed |
+| L1, L2, L3 | 3 | Ferrite chip beads, 1206 Fair-Rite Products Corp. 2512069007Y0 |
+| R1, R2 | 2 | 10 Ω ±5%, 1206 resistors |
+| R3, R4, R5, R18, R23, R28-R40 | 18 | 49.9 Ω ±1%, 0603 resistors |
+| R6-R17 | 12 | 100 Ω ±1%, 0603 resistors |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -53,37 +53,37 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                                    |
-|--------------------|-------|----------------------------------------------------------------------------------------------------------------|
-| R19, R20, R24, R25 |     4 | 10k Ω ±5%, 0805 resistors                                                                                      |
-| R21, R22, R26, R27 |     4 | 24.9 Ω ±1%, 0805 resistors                                                                                     |
-| R41                |     1 | 820 Ω ±1%, 0805 resistor                                                                                       |
-| R42                |     1 | 620 Ω ±1%, 0805 resistor                                                                                       |
-| R43                |     0 | Resistor not installed (short PC trace)                                                                        |
-| T1, T2             |     2 | RF transformers Mini-Circuits T1-1T-KK81 Coilcraft WB2010-1-SM                                                 |
-| U1                 |     1 | MAX1420CCM, 48-pin TQFP                                                                                        |
-| U2                 |     1 | 16-bit buffer/driver three-state output, 48-pin TSSOP IDT 74ALVC16244APA Texas Instruments SN74ALVCH16244ADGGR |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R19, R20, R24, R25 | 4 | 10k Ω ±5%, 0805 resistors |
+| R21, R22, R26, R27 | 4 | 24.9 Ω ±1%, 0805 resistors |
+| R41 | 1 | 820 Ω ±1%, 0805 resistor |
+| R42 | 1 | 620 Ω ±1%, 0805 resistor |
+| R43 | 0 | Resistor not installed (short PC trace) |
+| T1, T2 | 2 | RF transformers Mini-Circuits T1-1T-KK81 Coilcraft WB2010-1-SM |
+| U1 | 1 | MAX1420CCM, 48-pin TQFP |
+| U2 | 1 | 16-bit buffer/driver three-state output, 48-pin TSSOP IDT 74ALVC16244APA Texas Instruments SN74ALVCH16244ADGGR |
 
 ## Component Suppliers
 
-| SUPPLIER           | PHONE        | FAX          |
-|--------------------|--------------|--------------|
-| Coilcraft          | 847-639-6400 | 847-639-1469 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
 | Fair-Rite Products | 888-324-7748 | 888-337-7483 |
-| IDT                | 800-345-7015 | 408-492-8674 |
-| Mini-Circuits      | 718-934-4500 | 718-934-7092 |
-| Murata             | 814-237-1431 | 814-238-0490 |
-| Taiyo Yuden        | 408-573-4150 | 408-573-4159 |
-| TDK                | 847-803-6100 | 847-803-6296 |
-| Texas Instruments  | 972-644-5580 | 214-480-7800 |
+| IDT | 800-345-7015 | 408-492-8674 |
+| Mini-Circuits | 718-934-4500 | 718-934-7092 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
+| TDK | 847-803-6100 | 847-803-6296 |
+| Texas Instruments | 972-644-5580 | 214-480-7800 |
 
 ## Part Selection Table
 
-| PART       |   SPEED (Msps) |
-|------------|----------------|
-| MAX1420CCM |             60 |
-| MAX1421CCM |             40 |
-| MAX1422CCM |             20 |
+| PART | SPEED (Msps) |
+| - | - |
+| MAX1420CCM | 60 |
+| MAX1421CCM | 40 |
+| MAX1422CCM | 20 |
 
 - DC power supplies Digital (+3.3V, 100mA) Analog (+3.3V, 100mA)
 - Function generator with low-phase noise and lowjitter for clock input (e.g., HP 8662A or equivalent)
@@ -140,12 +140,12 @@ The MAX1420 EV kit requires a single-ended analog input signal. This single-ende
 
 Table 1. Jumper JU1 and JU2 Functions
 
-| JUMPER   | SHUNT LOCATION   | FUNCTION                                         |
-|----------|------------------|--------------------------------------------------|
-| JU1      | 1-2              | MAX1420 in power-down mode                       |
-| JU1      | 2-3              | MAX1420 operational                              |
-| JU2      | 1-2              | Digital outputs D0-D11 disabled (high impedance) |
-| JU2      | 2-3              | Digital outputs D0-D11 enabled                   |
+| JUMPER | SHUNT LOCATION | FUNCTION |
+| - | - | - |
+| JU1 | 1-2 | MAX1420 in power-down mode |
+| JU1 | 2-3 | MAX1420 operational |
+| JU2 | 1-2 | Digital outputs D0-D11 disabled (high impedance) |
+| JU2 | 2-3 | Digital outputs D0-D11 enabled |
 
 <!-- image -->
 

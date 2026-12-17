@@ -67,28 +67,28 @@ See Table 1 through Table 3 for pin descriptions  of  the three connectors J1-J3
 
 Table 1. Connector J1
 
-|   PIN | MAX14720   | MAX14750   | DESCRIPTION                                                            |
-|-------|------------|------------|------------------------------------------------------------------------|
-|     1 | GND        | GND        | Ground                                                                 |
-|     2 | MON        | MON        | Monitor Multiplexer Output                                             |
-|     3 | N.C.       | N.C.       | Not Connected                                                          |
-|     4 | N.C.       | N.C.       | Not Connected                                                          |
-|     5 | RST        | N.C.       | (MAX14720) Reset Output. (MAX14750) Not Connected                      |
-|     6 | SDA        | SDA        | I 2 C Serial Data Input/Output                                         |
-|     7 | SCL        | SCL        | I 2 C Serial Clock Input                                               |
-|     8 | N.C.       | LEN        | (MAX14720) Not Connected (MAX14750) Linear Regulator Enable Input      |
-|     9 | MPC        | BEN        | (MAX14720) Multipurpose Control Input (MAX14750) Buck Regulator Enable |
-|    10 | KOUT       | HVEN       | (MAX14720) KEY Output (MAX14750) Buck-Boost Regulator Enable Input     |
-|    11 | KIN        | SWEN       | (MAX14720) KEY Input (MAX14750) Power Switch Enable Input              |
-|    12 | GND        | GND        | Ground                                                                 |
+| PIN | MAX14720 | MAX14750 | DESCRIPTION |
+| - | - | - | - |
+| 1 | GND | GND | Ground |
+| 2 | MON | MON | Monitor Multiplexer Output |
+| 3 | N.C. | N.C. | Not Connected |
+| 4 | N.C. | N.C. | Not Connected |
+| 5 | RST | N.C. | (MAX14720) Reset Output. (MAX14750) Not Connected |
+| 6 | SDA | SDA | I 2 C Serial Data Input/Output |
+| 7 | SCL | SCL | I 2 C Serial Clock Input |
+| 8 | N.C. | LEN | (MAX14720) Not Connected (MAX14750) Linear Regulator Enable Input |
+| 9 | MPC | BEN | (MAX14720) Multipurpose Control Input (MAX14750) Buck Regulator Enable |
+| 10 | KOUT | HVEN | (MAX14720) KEY Output (MAX14750) Buck-Boost Regulator Enable Input |
+| 11 | KIN | SWEN | (MAX14720) KEY Input (MAX14750) Power Switch Enable Input |
+| 12 | GND | GND | Ground |
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE               |
-|-----------------|-----------------------|
-| Murata Americas | www.murata.com        |
-| TDK Corp        | www.component.tdk.com |
-| Bourns          | www.bourns.com        |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
+| TDK Corp | www.component.tdk.com |
+| Bourns | www.bourns.com |
 
 Note: Indicate that you are using the MAX14750 when contacting these component suppliers.
 
@@ -102,38 +102,38 @@ The  EV  kit  hardware  is  configured  by  default  for  the evaluation of the 
 
 ## Table 2. Connector J2
 
-|   PIN | SIGNAL   | DESCRIPTION                                            |
-|-------|----------|--------------------------------------------------------|
-|     1 | LIN      | LDO Input                                              |
-|     2 | BIN      | Buck Regulator Input                                   |
-|     3 | HVIN     | Buck-Boost Regulator Input (Must be connected to HVIN) |
-|     4 | SWIN     | Power Switch Input                                     |
-|     5 | LOUT     | LDO Output                                             |
-|     6 | BOUT     | Buck Regulator Output                                  |
-|     7 | HVOUT    | Buck-Boost Regulator Output                            |
-|     8 | SWOUT    | Power Switch Output                                    |
+| PIN | SIGNAL | DESCRIPTION |
+| - | - | - |
+| 1 | LIN | LDO Input |
+| 2 | BIN | Buck Regulator Input |
+| 3 | HVIN | Buck-Boost Regulator Input (Must be connected to HVIN) |
+| 4 | SWIN | Power Switch Input |
+| 5 | LOUT | LDO Output |
+| 6 | BOUT | Buck Regulator Output |
+| 7 | HVOUT | Buck-Boost Regulator Output |
+| 8 | SWOUT | Power Switch Output |
 
 ## Table 3. Connector J3
 
-|   PIN | SIGNAL   | DESCRIPTION               |
-|-------|----------|---------------------------|
-|     1 | GND      | Ground                    |
-|     2 | N.C.     | Not Connected             |
-|     3 | N.C.     | Not Connected             |
-|     4 | VCC      | Chip Power Input          |
-|     5 | N.C.     | Not Connected             |
-|     6 | CAP      | Internal Power Decoupling |
-|     7 | N.C.     | Not Connected             |
-|     8 | N.C.     | Not Connected             |
-|     9 | N.C.     | Not Connected             |
-|    10 | N.C.     | Not Connected             |
-|    11 | N.C.     | Not Connected             |
-|    12 | GND      | Ground                    |
+| PIN | SIGNAL | DESCRIPTION |
+| - | - | - |
+| 1 | GND | Ground |
+| 2 | N.C. | Not Connected |
+| 3 | N.C. | Not Connected |
+| 4 | VCC | Chip Power Input |
+| 5 | N.C. | Not Connected |
+| 6 | CAP | Internal Power Decoupling |
+| 7 | N.C. | Not Connected |
+| 8 | N.C. | Not Connected |
+| 9 | N.C. | Not Connected |
+| 10 | N.C. | Not Connected |
+| 11 | N.C. | Not Connected |
+| 12 | GND | Ground |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14750EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -142,21 +142,21 @@ The  EV  kit  hardware  is  configured  by  default  for  the evaluation of the 
 
 ## MAX14750 EV Kit Bill of Materials
 
-|   ITEM | REF_DES       | DNI/DNP   |   QTY | MFG PART #                                     | MANUFACTURER                         | VALUE         | DESCRIPTION                                                                                                       | COMMENTS   |
-|--------|---------------|-----------|-------|------------------------------------------------|--------------------------------------|---------------|-------------------------------------------------------------------------------------------------------------------|------------|
-|      1 | C1-C3, C11    | -         |     4 | C1608X5R0J226M080AC                            | TDK                                  | 22µF          | CAPACITOR; SMT (0603); CERAMIC CHIP; 22µF; 6.3V; TOL=20%; MODEL=C SERIES; TG=-55°C TO +85°C; TC=X5R               |            |
-|      2 | C4, C5, C8    | -         |     3 | C1005X5R1A475M050BC                            | TDK                                  | 4.7µF         | CAPACITOR; SMT (0402); CERAMIC CHIP; 4.7µF; 10V; TOL=20%; MODEL=C SERIES; TG=-55°C TO +85°C; TC=X5R               |            |
-|      3 | C6, C7        | -         |     2 | C1005X5R1H104K050                              | TDK                                  | 0.1µF         | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1µF; 50V; TOL=10%; MODEL=C SERIES; TG=-55°C TO +85°C; TC=X5R;              |            |
-|      4 | C9            | -         |     1 | C3216X5R1A107M                                 | TDK                                  | 100µF         | CAPACITOR; SMT (1206); CERAMIC CHIP; 100µF; 10V; TOL=20%; MODEL=C SERIES; TG=-55°C TO +85°C; TC=X5R               |            |
-|      5 | J1, J3        | -         |     2 | 90120-0772                                     | MOLEX                                | 90120-0772    | CONNECTOR; THROUGH HOLE; C-GRID III SINGLE ROW STRAIGHT PIN HEADER; GOLD PLATED CONTACT; STRAIGHT THROUGH; 12PINS |            |
-|      6 | J2            | -         |     1 | 90120-0768                                     | MOLEX                                | 90120-0768    | CONNECTOR; THROUGH HOLE; C-GRID III SINGLE ROW STRAIGHT PIN HEADER; GOLD PLATED CONTACT; STRAIGHT THROUGH; 8PINS  |            |
-|      7 | L1            | -         |     1 | VLS201610ET-4R7M                               | TDK                                  | 4.7µH         | INDUCTOR; SMT; WIREWOUND CHIP; 4.7µH; TOL=±20%; 0.72A                                                             |            |
-|      8 | L2            | -         |     1 | SRP2010-2R2M                                   | BOURNS                               | 2.2µH         | INDUCTOR; SMT; POWDERED IRON CORE; 2.2µH; TOL=±20%; 1.7A                                                          |            |
-|      9 | R10, R11      | -         |     2 | CRCW040210K0FK; RC0402FR-0710K                 | VISHAY DALE; YAGEO PHICOMP           | 10K           | RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM                                                              |            |
-|     10 | R1, R3, R4-R9 | DNP       |     0 | N/A                                            | N/A                                  | OPEN          | PACKAGE OUTLINE 0402 RESISTOR                                                                                     |            |
-|     11 | R2            | -         |     0 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL | SAMSUNG ELECTRONICS/ BOURNS/YAGEO PH |               | 0 RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM                                                            |            |
-|     12 | U1            | -         |     1 | MAX14750AEWA+                                  | MAXIM                                | MAX14750AEWA+ | IC; MAX14750A; 25 WLP; PACKAGE CODE W252M2+1; 21-0788                                                             |            |
-|     13 | PCB           | -         |     1 | MAX14720                                       | MAXIM                                | PCB           | PCB Board:MAX14720 EVALUATION KIT                                                                                 |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | C1-C3, C11 | - | 4 | C1608X5R0J226M080AC | TDK | 22µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 22µF; 6.3V; TOL=20%; MODEL=C SERIES; TG=-55°C TO +85°C; TC=X5R |  |
+| 2 | C4, C5, C8 | - | 3 | C1005X5R1A475M050BC | TDK | 4.7µF | CAPACITOR; SMT (0402); CERAMIC CHIP; 4.7µF; 10V; TOL=20%; MODEL=C SERIES; TG=-55°C TO +85°C; TC=X5R |  |
+| 3 | C6, C7 | - | 2 | C1005X5R1H104K050 | TDK | 0.1µF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1µF; 50V; TOL=10%; MODEL=C SERIES; TG=-55°C TO +85°C; TC=X5R; |  |
+| 4 | C9 | - | 1 | C3216X5R1A107M | TDK | 100µF | CAPACITOR; SMT (1206); CERAMIC CHIP; 100µF; 10V; TOL=20%; MODEL=C SERIES; TG=-55°C TO +85°C; TC=X5R |  |
+| 5 | J1, J3 | - | 2 | 90120-0772 | MOLEX | 90120-0772 | CONNECTOR; THROUGH HOLE; C-GRID III SINGLE ROW STRAIGHT PIN HEADER; GOLD PLATED CONTACT; STRAIGHT THROUGH; 12PINS |  |
+| 6 | J2 | - | 1 | 90120-0768 | MOLEX | 90120-0768 | CONNECTOR; THROUGH HOLE; C-GRID III SINGLE ROW STRAIGHT PIN HEADER; GOLD PLATED CONTACT; STRAIGHT THROUGH; 8PINS |  |
+| 7 | L1 | - | 1 | VLS201610ET-4R7M | TDK | 4.7µH | INDUCTOR; SMT; WIREWOUND CHIP; 4.7µH; TOL=±20%; 0.72A |  |
+| 8 | L2 | - | 1 | SRP2010-2R2M | BOURNS | 2.2µH | INDUCTOR; SMT; POWDERED IRON CORE; 2.2µH; TOL=±20%; 1.7A |  |
+| 9 | R10, R11 | - | 2 | CRCW040210K0FK; RC0402FR-0710K | VISHAY DALE; YAGEO PHICOMP | 10K | RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM |  |
+| 10 | R1, R3, R4-R9 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0402 RESISTOR |  |
+| 11 | R2 | - | 0 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL | SAMSUNG ELECTRONICS/ BOURNS/YAGEO PH |  | 0 RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM |  |
+| 12 | U1 | - | 1 | MAX14750AEWA+ | MAXIM | MAX14750AEWA+ | IC; MAX14750A; 25 WLP; PACKAGE CODE W252M2+1; 21-0788 |  |
+| 13 | PCB | - | 1 | MAX14720 | MAXIM | PCB | PCB Board:MAX14720 EVALUATION KIT |  |
 
 ## MAX14750 EV Kit Schematic
 
@@ -200,10 +200,10 @@ MAX14720/MAX14750 EV-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION               | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------|-----------------|
-|                 0 | 10/16           | Initial release           | -               |
-|                 1 | 2/19            | Added Quick Start section | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/16 | Initial release | - |
+| 1 | 2/19 | Added Quick Start section | 1 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

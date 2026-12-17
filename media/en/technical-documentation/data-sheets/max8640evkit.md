@@ -5,15 +5,15 @@ The MAX8640 evaluation kit (EV kit) is a fully assembled and tested circuit for 
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                |
-|---------------|-------|--------------------------------------------------------------------------------------------|
-| C1            |     1 | 2.2µF ±20%, 6.3V X5R ceramic capacitor (0603) Taiyo Yuden JMK107BJ225KA TDK C1608X5R0J225K |
-| C2            |     1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475M                           |
-| JU1           |     1 | 3-pin header                                                                               |
-| L1            |     1 | 2.2µH, 1.3A, 80m Ω inductor (2.5mm x 2.0mm) FDK MIPF2520D2R2                               |
-| L2            |     1 | 2.2µH inductor (0603) Taiyo Yuden CBMF1608T2R2M (not connected in circuit)                 |
-| U1            |     1 | MAX8640YEXT18+ (6-pin SC70-6)                                                              |
-| -             |     1 | Shunt, 2-position                                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 2.2µF ±20%, 6.3V X5R ceramic capacitor (0603) Taiyo Yuden JMK107BJ225KA TDK C1608X5R0J225K |
+| C2 | 1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475M |
+| JU1 | 1 | 3-pin header |
+| L1 | 1 | 2.2µH, 1.3A, 80m Ω inductor (2.5mm x 2.0mm) FDK MIPF2520D2R2 |
+| L2 | 1 | 2.2µH inductor (0603) Taiyo Yuden CBMF1608T2R2M (not connected in circuit) |
+| U1 | 1 | MAX8640YEXT18+ (6-pin SC70-6) |
+| - | 1 | Shunt, 2-position |
 
 <!-- image -->
 
@@ -30,9 +30,9 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX8640EVKIT | 0°C to +70°C | 6 SC70-6     |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX8640EVKIT | 0°C to +70°C | 6 SC70-6 |
 
 ## Quick Start
 
@@ -69,10 +69,10 @@ The MAX8640 EV kit comes with the MAX8640YEXT18+ (1.8V output, 2MHz) version ins
 
 ## Table 1. JU1 Functions
 
-| SHUNT POSITION   | FUNCTION   |
-|------------------|------------|
-| 1-2              | Shutdown   |
-| 2-3              | Enable     |
+| SHUNT POSITION | FUNCTION |
+| - | - |
+| 1-2 | Shutdown |
+| 2-3 | Enable |
 
 Figure 1. SC70 Safe Operating Area
 

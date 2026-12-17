@@ -11,20 +11,20 @@ The  MAX14578A  evaluation  kit  (EV  kit)  provides  a proven  design  to  eval
 
 The  EV  kit  PCB  comes  with  a  MAX14578AEEWC+ installed.
 
-| DESIGNATION                               |   QTY | DESCRIPTION                                                            |
-|-------------------------------------------|-------|------------------------------------------------------------------------|
-| C1-C7                                     |     7 | 0.1 F F Q 10%, 25V X5R ceramic capacitors (0603) Murata GRM188R61E104K |
-| C8, C9                                    |     2 | 10 F F Q 10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71A106K  |
-| C10                                       |     1 | 4.7 F F Q 10%, 25V X5R ceramic capacitor (0805) Murata GRM21BR61E475K  |
-| C11                                       |     1 | 2.2 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM185R60J225K |
-| CE0, CE1, CE2, DM, DP                     |     5 | White multipurpose test points                                         |
-| D1-D4                                     |     4 | Hyper-bright, low-current red LEDs (0603)                              |
-| EXTDC, LOUT, U1_BAT, U2_BAT, VB, VL, VSYS |     7 | Red multipurpose test points                                           |
-| GND                                       |     4 | Black multipurpose test points                                         |
-| JU1, JU4, JU9, JU10                       |     4 | 3-pin headers                                                          |
-| JU2, JU7                                  |     2 | 4-pin headers                                                          |
-| JU3, JU5, JU6, JU8                        |     4 | 2-pin headers                                                          |
-| L1                                        |     1 | 1 F H, 2.2A inductor TOKO FDSD0415-1R0M                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C7 | 7 | 0.1 F F Q 10%, 25V X5R ceramic capacitors (0603) Murata GRM188R61E104K |
+| C8, C9 | 2 | 10 F F Q 10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71A106K |
+| C10 | 1 | 4.7 F F Q 10%, 25V X5R ceramic capacitor (0805) Murata GRM21BR61E475K |
+| C11 | 1 | 2.2 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM185R60J225K |
+| CE0, CE1, CE2, DM, DP | 5 | White multipurpose test points |
+| D1-D4 | 4 | Hyper-bright, low-current red LEDs (0603) |
+| EXTDC, LOUT, U1_BAT, U2_BAT, VB, VL, VSYS | 7 | Red multipurpose test points |
+| GND | 4 | Black multipurpose test points |
+| JU1, JU4, JU9, JU10 | 4 | 3-pin headers |
+| JU2, JU7 | 2 | 4-pin headers |
+| JU3, JU5, JU6, JU8 | 4 | 2-pin headers |
+| L1 | 1 | 1 F H, 2.2A inductor TOKO FDSD0415-1R0M |
 
 <!-- image -->
 
@@ -41,25 +41,25 @@ Ordering Information appears at end of data sheet.
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                   |
-|---------------|-------|-------------------------------------------------------------------------------|
-| NTC           |     1 | 100k I NTC thermistor (0402) Murata NCP15WF104J03RC                           |
-| P1            |     1 | USB micro-B, right-angle PC-mount receptacle                                  |
-| P2            |     1 | USB type-A, right-angle receptacle                                            |
-| R1, R2, R7    |     3 | 10k I Q 5% resistors (0603)                                                   |
-| R3-R6         |     4 | 2k I Q 5% resistors (0603)                                                    |
-| R8            |     1 | 0 I Q 5% resistor (0603)                                                      |
-| R9, R10       |     0 | Not installed, potentiometers                                                 |
-| R11, R12      |     0 | Not installed, resistors (0603)                                               |
-| R13           |     1 | 4.53k I Q 1% resistor (0603)                                                  |
-| R14           |     1 | 1.2k I Q 1% resistor (0603)                                                   |
-| R15           |     1 | 100k I Q 1% resistor (0603)                                                   |
-| U1            |     1 | USB charger detector (12 WLP) Maxim MAX14578AEEWC+                            |
-| U2            |     1 | 1-cell Li+ charger for USB and adapter power (28 TQFN-EP*) Maxim MAX8903AETI+ |
-| -             |     1 | USB high-speed A-to-B cable (6ft)                                             |
-| -             |     1 | USB high-speed A-to-micro-B cable (1m)                                        |
-| -             |    10 | Shunts                                                                        |
-| -             |     1 | PCB: MAX14578A EVALUATION KIT                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| NTC | 1 | 100k I NTC thermistor (0402) Murata NCP15WF104J03RC |
+| P1 | 1 | USB micro-B, right-angle PC-mount receptacle |
+| P2 | 1 | USB type-A, right-angle receptacle |
+| R1, R2, R7 | 3 | 10k I Q 5% resistors (0603) |
+| R3-R6 | 4 | 2k I Q 5% resistors (0603) |
+| R8 | 1 | 0 I Q 5% resistor (0603) |
+| R9, R10 | 0 | Not installed, potentiometers |
+| R11, R12 | 0 | Not installed, resistors (0603) |
+| R13 | 1 | 4.53k I Q 1% resistor (0603) |
+| R14 | 1 | 1.2k I Q 1% resistor (0603) |
+| R15 | 1 | 100k I Q 1% resistor (0603) |
+| U1 | 1 | USB charger detector (12 WLP) Maxim MAX14578AEEWC+ |
+| U2 | 1 | 1-cell Li+ charger for USB and adapter power (28 TQFN-EP*) Maxim MAX8903AETI+ |
+| - | 1 | USB high-speed A-to-B cable (6ft) |
+| - | 1 | USB high-speed A-to-micro-B cable (1m) |
+| - | 10 | Shunts |
+| - | 1 | PCB: MAX14578A EVALUATION KIT |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -78,10 +78,10 @@ Ordering Information appears at end of data sheet.
 
 ## Component Suppliers
 
-| SUPPLIER                              | PHONE        | WEBSITE                     |
-|---------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TOKO America, Inc.                    | 847-297-0070 | www.tokoam.com              |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX14578AE when contacting these component suppliers.
 
@@ -145,19 +145,19 @@ Another  common  charger  is  the  Apple  charger.  The detection involves looki
 
 Table 1. Jumper Descriptions (JU1-JU10)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                          |
-|----------|------------------|------------------------------------------------------|
-| JU1      | 1-2              | EN pin of U1 connected to VB (disabled).             |
-| JU1      | 2-3*             | EN pin of U1 connected to GND (enabled).             |
-| JU2      | 1-2*             | DC pin of U2 connected to GND.                       |
-| JU2      | 1-3              | DC pin of U2 connected to a user- supplied DC power. |
-| JU2      | 1-4              | DC pin of U2 connected to the VB pin of U1.          |
-| JU3      | 1-2              | CE2 pin of U1 connected to the IUSB pin of U2.       |
-| JU3      | Pin 1*           | CE2 pin of U1 disconnected from the IUSB pin of U2.  |
-| JU4      | 1-2              | CEN pin of U2 connected to VL (disabled).            |
-| JU4      | 2-3*             | CEN pin of U2 connected to GND (enabled).            |
-| JU5      | 1-2              | CE1 pin of U1 connected to the DCM pin of U2.        |
-| JU5      | Pin 1*           | CE1 pin of U1 disconnected from the DCM pin of U2.   |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | EN pin of U1 connected to VB (disabled). |
+| JU1 | 2-3* | EN pin of U1 connected to GND (enabled). |
+| JU2 | 1-2* | DC pin of U2 connected to GND. |
+| JU2 | 1-3 | DC pin of U2 connected to a user- supplied DC power. |
+| JU2 | 1-4 | DC pin of U2 connected to the VB pin of U1. |
+| JU3 | 1-2 | CE2 pin of U1 connected to the IUSB pin of U2. |
+| JU3 | Pin 1* | CE2 pin of U1 disconnected from the IUSB pin of U2. |
+| JU4 | 1-2 | CEN pin of U2 connected to VL (disabled). |
+| JU4 | 2-3* | CEN pin of U2 connected to GND (enabled). |
+| JU5 | 1-2 | CE1 pin of U1 connected to the DCM pin of U2. |
+| JU5 | Pin 1* | CE1 pin of U1 disconnected from the DCM pin of U2. |
 
 <!-- image -->
 
@@ -171,19 +171,19 @@ The  U2  device  is  set  for  a  maximum  1.5A  charging current. The current l
 
 The EV kit has various power options and jumpers to separate the supply current from the charging current. The EV kit is USB powered by default. The 5V comes from the P1 VBUS line and powers the inputs to both the U1 and U2 devices. U1 has an LDO with output at 5V and 100mA (LOUT test point). The total USB current is approximately 500mA, so to  test  more  than  500mA  charging  current, use an external supply.
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                     |
-|----------|------------------|-----------------------------------------------------------------|
-| JU6      | 1-2              | CE0 pin of U1 connected to the USUS pin of U2.                  |
-| JU6      | Pin 1*           | CE0 pin of U1 disconnected from the USUS pin of U2.             |
-| JU7      | 1-2*             | USB pin of U2 connected to the VB pin of U1.                    |
-| JU7      | 1-3              | USB pin of U2 connected to a user-supplied DC power.            |
-| JU7      | 1-4              | USB pin of U2 connected to GND.                                 |
-| JU8      | 1-2*             | BAT pin of U1 connected to the BAT pin of U2.                   |
-| JU8      | Pin 1            | BAT pin of U1 disconnected from the BAT pin of U2.              |
-| JU9      | 1-2*             | USB connector P2 VBUS connected to the VB pin of U1.            |
-| JU9      | 1-3              | USB connector P2 VBUS connected to the LOUT pin of U1.          |
-| JU10     | 1-2              | Charger-enable control outputs pulled up to the VL pin of U2.   |
-| JU10     | 2-3*             | Charger-enable control outputs pulled up to the LOUT pin of U1. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU6 | 1-2 | CE0 pin of U1 connected to the USUS pin of U2. |
+| JU6 | Pin 1* | CE0 pin of U1 disconnected from the USUS pin of U2. |
+| JU7 | 1-2* | USB pin of U2 connected to the VB pin of U1. |
+| JU7 | 1-3 | USB pin of U2 connected to a user-supplied DC power. |
+| JU7 | 1-4 | USB pin of U2 connected to GND. |
+| JU8 | 1-2* | BAT pin of U1 connected to the BAT pin of U2. |
+| JU8 | Pin 1 | BAT pin of U1 disconnected from the BAT pin of U2. |
+| JU9 | 1-2* | USB connector P2 VBUS connected to the VB pin of U1. |
+| JU9 | 1-3 | USB connector P2 VBUS connected to the LOUT pin of U1. |
+| JU10 | 1-2 | Charger-enable control outputs pulled up to the VL pin of U2. |
+| JU10 | 2-3* | Charger-enable control outputs pulled up to the LOUT pin of U1. |
 
 * Default position.
 
@@ -249,8 +249,8 @@ Figure 5. MAX14578A EV Kit PCB Layout-Power Layer 3
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14578AEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -261,9 +261,9 @@ Figure 5. MAX14578A EV Kit PCB Layout-Power Layer 3
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/12 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

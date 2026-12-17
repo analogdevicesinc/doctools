@@ -5,32 +5,32 @@ The MAX3803 dc-coupled evaluation kit (EV kit) simplifies  evaluation  of  the  
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART          | TEMP. RANGE      | IC PACKAGE   |
-|---------------|------------------|--------------|
-| MAX3803 EVKIT | 0 ° C to +85 ° C | 5X4 UCSP     |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3803 EVKIT | 0 ° C to +85 ° C | 5X4 UCSP |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                |
-|------------------------------|-------|--------------------------------------------|
-| C2-C7, C9, C12- C14          |    10 | 0.1 µ F 10% Ceramic Capacitor (0402)       |
-| C1, C8, C10, C11             |     4 | 33 µ F 10% Electrolytic Capacitor (B CASE) |
-| J1, J2, J9-J11, TP1, TP4-TP6 |     9 | Test Point                                 |
-| TP2, TP3                     |     2 | Not Installed                              |
-| J3-J8                        |     6 | SMA Connector EDGE MOUNT (TAB CONTACT)     |
-| J15-J17                      |     3 | 1X2 Pin Header (0.1' centers)              |
-| J18, J19                     |     2 | 1X3 Pin Header (0.1' centers)              |
-| L1-L4                        |     4 | 1 µ H Chip Inductor (0805)                 |
-| U1                           |     1 | MAX3803 5X4UCSP                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C2-C7, C9, C12- C14 | 10 | 0.1 µ F 10% Ceramic Capacitor (0402) |
+| C1, C8, C10, C11 | 4 | 33 µ F 10% Electrolytic Capacitor (B CASE) |
+| J1, J2, J9-J11, TP1, TP4-TP6 | 9 | Test Point |
+| TP2, TP3 | 2 | Not Installed |
+| J3-J8 | 6 | SMA Connector EDGE MOUNT (TAB CONTACT) |
+| J15-J17 | 3 | 1X2 Pin Header (0.1' centers) |
+| J18, J19 | 2 | 1X3 Pin Header (0.1' centers) |
+| L1-L4 | 4 | 1 µ H Chip Inductor (0805) |
+| U1 | 1 | MAX3803 5X4UCSP |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_ Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| Digi-Key   | 218-681-6674 | 218-681-3380 |
-| Murata     | 814-237-1431 | 814-238-0490 |
-| Coilcraft  | 847-639-6400 |              |
-| AVX        | 803-946-0690 | 803-626-3123 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Digi-Key | 218-681-6674 | 218-681-3380 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| Coilcraft | 847-639-6400 |  |
+| AVX | 803-946-0690 | 803-626-3123 |
 
 Note: Please indicate that you are using the MAX3803 when ordering from these suppliers.
 

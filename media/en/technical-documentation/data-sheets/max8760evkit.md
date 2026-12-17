@@ -9,24 +9,24 @@ This fully assembled and tested PC board provides a 6-bit digitally adjustable o
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE                  |
-|-----------------------|--------------|--------------------------|
-| Central Semiconductor | 631-435-1110 | www.centralsemi.com      |
-| NEC/Tokin             | 510-324-4110 | www.nec-tokinamerica.com |
-| Nihon Semiconductor   | 847-843-7500 | www.niec.co.jp           |
-| Panasonic             | 714-373-7939 | www.panasonic.com        |
-| Sanyo                 | 619-661-6835 | www.sanyovideo.com       |
-| Taiyo Yuden           | 800-348-2496 | www.t-yuden.com          |
-| TDK                   | 847-803-6100 | www.component.tdk.com    |
-| Vishay/Siliconix      | 402-564-3131 | www.vishay.com           |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| NEC/Tokin | 510-324-4110 | www.nec-tokinamerica.com |
+| Nihon Semiconductor | 847-843-7500 | www.niec.co.jp |
+| Panasonic | 714-373-7939 | www.panasonic.com |
+| Sanyo | 619-661-6835 | www.sanyovideo.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| Vishay/Siliconix | 402-564-3131 | www.vishay.com |
 
 Note: Indicate you are using the MAX8760 when contacting these component suppliers .
 
-| DESIGNATION                         |   QTY | DESCRIPTION                                                                            |
-|-------------------------------------|-------|----------------------------------------------------------------------------------------|
-| C1, C2, C7, C15, C22, C25, C26, C63 |     0 | Not installed (0603)                                                                   |
-| C5                                  |     1 | 1000pF ±10%, 50V C0G ceramic capacitor (0603) TDK 1608X7R1H102K Murata GRM188R71H102K  |
-| C6, C21, C23                        |     3 | 0.22µF, 16V X5R ceramic capacitors (0603) Taiyo Yuden LMK107BJ224MA TDK C1608X7R1C224M |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C7, C15, C22, C25, C26, C63 | 0 | Not installed (0603) |
+| C5 | 1 | 1000pF ±10%, 50V C0G ceramic capacitor (0603) TDK 1608X7R1H102K Murata GRM188R71H102K |
+| C6, C21, C23 | 3 | 0.22µF, 16V X5R ceramic capacitors (0603) Taiyo Yuden LMK107BJ224MA TDK C1608X7R1C224M |
 
 Quick-PWM is a trademark of Maxim Integrated Products, Inc.
 
@@ -53,60 +53,60 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE              |
-|--------------|------------------|-------------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8760EVKIT | 0 ° C to +70 ° C | 40 Thin QFN (6mm x 6mm) |
 
 ## Component List
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                                                                                                                     |
-|-------------------|-------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| C8, C10, C11, C12 |     4 | 330µF, 2.5V, 9m Ω low-ESR polymer capacitors (D case) Sanyo 2R5TPE330M9 or 330µF, 2V, 7m Ω low-ESR specialty polymer capacitors (D case) Panasonic EEFSD0D331XR |
-| C16               |     1 | 2.2µF, 10V X5R ceramic capacitor (0805) Taiyo Yuden LMK212BJ225KG TDK C2012X7R1C225K                                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C8, C10, C11, C12 | 4 | 330µF, 2.5V, 9m Ω low-ESR polymer capacitors (D case) Sanyo 2R5TPE330M9 or 330µF, 2V, 7m Ω low-ESR specialty polymer capacitors (D case) Panasonic EEFSD0D331XR |
+| C16 | 1 | 2.2µF, 10V X5R ceramic capacitor (0805) Taiyo Yuden LMK212BJ225KG TDK C2012X7R1C225K |
 
 1
 
 ## MAX8760 Evaluation Kit
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                                                              |
-|-------------------------|-------|----------------------------------------------------------------------------------------------------------|
-| C17, C18, C19, C43, C65 |     5 | 10µF ±20%, 25V X5R ceramic capacitors (1210) TDK C3225X7R1E106M AVX 12103D106M Taiyo Yuden TMK325BJ106MM |
-| C24                     |     1 | 100pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J                                        |
-| C27                     |     1 | 1µF ±20%, 10V X5R ceramic capacitor (0805) Taiyo Yuden LMK212BJ105KG TDK C2012X7R1C105MKT                |
-| C28                     |     1 | 270pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM188R71H271K                                        |
-| C30                     |     1 | 470pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H471K                                       |
-| C61                     |     1 | 0.1µF ± 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71E104K TDK C1608X7R1E104K                   |
-| C97, C98, C100, C101    |     4 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M Taiyo Yuden AMK212BJ106MG               |
-| D1                      |     1 | 100mA, 30V dual Schottky diode Central Semiconductor CMPSH-3A                                            |
-| D2, D3                  |     2 | 3A, 30V Schottky diodes Nihon EC31QS03Lo Central Semiconductor CMSH3-40                                  |
-| JUA0-JUA5               |     6 | 2-pin headers                                                                                            |
-| JU2                     |     1 | 3-pin header                                                                                             |
-| JU4                     |     1 | 4-pin header                                                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C17, C18, C19, C43, C65 | 5 | 10µF ±20%, 25V X5R ceramic capacitors (1210) TDK C3225X7R1E106M AVX 12103D106M Taiyo Yuden TMK325BJ106MM |
+| C24 | 1 | 100pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J |
+| C27 | 1 | 1µF ±20%, 10V X5R ceramic capacitor (0805) Taiyo Yuden LMK212BJ105KG TDK C2012X7R1C105MKT |
+| C28 | 1 | 270pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM188R71H271K |
+| C30 | 1 | 470pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H471K |
+| C61 | 1 | 0.1µF ± 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71E104K TDK C1608X7R1E104K |
+| C97, C98, C100, C101 | 4 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M Taiyo Yuden AMK212BJ106MG |
+| D1 | 1 | 100mA, 30V dual Schottky diode Central Semiconductor CMPSH-3A |
+| D2, D3 | 2 | 3A, 30V Schottky diodes Nihon EC31QS03Lo Central Semiconductor CMSH3-40 |
+| JUA0-JUA5 | 6 | 2-pin headers |
+| JU2 | 1 | 3-pin header |
+| JU4 | 1 | 4-pin header |
 
 ## Component List (continued)
 
-| DESIGNATION                               |   QTY | DESCRIPTION                                                                                                                                                  |
-|-------------------------------------------|-------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| L1, L2                                    |     2 | 0.56µH, 26A, 1.69m Ω power inductors (10mm x11.5mmx4mm) Panasonic ETQP4LR56WFC or 0.56µH, 29A, 1.30m Ω power inductors (10mmx10mmx4mm) NEC/TOKIN MPC1040LR56 |
-| N1, N6                                    |     2 | n-channel MOSFETs Vishay/Siliconix Si7392DP (Power PAK)                                                                                                      |
-| N3, N4, N8, N9                            |     4 | n-channel MOSFETs Vishay/Siliconix Si7336ADP (Power PAK)                                                                                                     |
-| R1, R8, R11, R17, R20, R25, R62, R63, R70 |     0 | Not installed (short PC trace) (0603)                                                                                                                        |
-| R2, R9                                    |     2 | 0.001 Ω ±1%, 1W resistors (2512) Panasonic ERJM1WTF1M0U                                                                                                      |
-| R3, R107                                  |     2 | 100 Ω ±5% resistors (0603)                                                                                                                                   |
-| R4, R23                                   |     2 | 2k Ω ±1% resistors (0603)                                                                                                                                    |
-| R5, R6, R18, R24                          |     4 | 1k Ω ±1% resistors (0603)                                                                                                                                    |
-| R7                                        |     1 | 30.1k Ω ±1% resistor (0603)                                                                                                                                  |
-| R10                                       |     1 | 100k Ω ±1% resistor (0603)                                                                                                                                   |
-| R12                                       |     1 | 20k Ω ±1% resistor (0603)                                                                                                                                    |
-| R16, R83, R84                             |     3 | 10 Ω ±5% resistors (0603)                                                                                                                                    |
-| R22, R53, R61, R81                        |     0 | Not installed (0603)                                                                                                                                         |
-| R54-R59, R95, R96, R97                    |     9 | 100k Ω ±5% resistors (0603)                                                                                                                                  |
-| R60                                       |     1 | 11k Ω ±1% resistor (0603)                                                                                                                                    |
-| R82                                       |     1 | 1M Ω ±5% resistor (0603)                                                                                                                                     |
-| U1                                        |     1 | MAX8760ETL (40-pin TQFN)                                                                                                                                     |
-| U4                                        |     1 | MAX6509HAUK-T (5-pin SOT23)                                                                                                                                  |
-| -                                         |     7 | Shunts                                                                                                                                                       |
-| -                                         |     1 | MAX8760 PC board                                                                                                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1, L2 | 2 | 0.56µH, 26A, 1.69m Ω power inductors (10mm x11.5mmx4mm) Panasonic ETQP4LR56WFC or 0.56µH, 29A, 1.30m Ω power inductors (10mmx10mmx4mm) NEC/TOKIN MPC1040LR56 |
+| N1, N6 | 2 | n-channel MOSFETs Vishay/Siliconix Si7392DP (Power PAK) |
+| N3, N4, N8, N9 | 4 | n-channel MOSFETs Vishay/Siliconix Si7336ADP (Power PAK) |
+| R1, R8, R11, R17, R20, R25, R62, R63, R70 | 0 | Not installed (short PC trace) (0603) |
+| R2, R9 | 2 | 0.001 Ω ±1%, 1W resistors (2512) Panasonic ERJM1WTF1M0U |
+| R3, R107 | 2 | 100 Ω ±5% resistors (0603) |
+| R4, R23 | 2 | 2k Ω ±1% resistors (0603) |
+| R5, R6, R18, R24 | 4 | 1k Ω ±1% resistors (0603) |
+| R7 | 1 | 30.1k Ω ±1% resistor (0603) |
+| R10 | 1 | 100k Ω ±1% resistor (0603) |
+| R12 | 1 | 20k Ω ±1% resistor (0603) |
+| R16, R83, R84 | 3 | 10 Ω ±5% resistors (0603) |
+| R22, R53, R61, R81 | 0 | Not installed (0603) |
+| R54-R59, R95, R96, R97 | 9 | 100k Ω ±5% resistors (0603) |
+| R60 | 1 | 11k Ω ±1% resistor (0603) |
+| R82 | 1 | 1M Ω ±5% resistor (0603) |
+| U1 | 1 | MAX8760ETL (40-pin TQFN) |
+| U4 | 1 | MAX6509HAUK-T (5-pin SOT23) |
+| - | 7 | Shunts |
+| - | 1 | MAX8760 PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -130,12 +130,12 @@ Ensure that the circuit is connected correctly to the supplies and dummy load pr
 
 ## Table 1. MAX8760 Operating Mode Truth
 
-| SHDN   | SKIP   | OUTPUT VOLTAGE   | OPERATING MODE                                                                                                                                                                                                                        |
-|--------|--------|------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| GND    | X      | GND              | Low-Power Shutdown Mode. DL_ is forced high, DH_ is forced low, and the PWM controller is disabled. The supply current drops to 1µA (typ).                                                                                            |
-| V CC   | REF    | D0-D5            | Dual-Phase Pulse-Skipping Operation. When SKIP is set to 2V, the MAX8760 immediately enters dual-phase pulse-skipping operation allowing automatic PWM/PFM switchover under light loads. The VROK upper threshold is blanked.         |
-| V CC   | GND    | D0-D5            | Single-Phase Pulse-Skipping Operation. When SKIP is pulled to GND, the MAX8760 immediately enters single-phase pulse-skipping operation allowing automatic PWM/PFM switchover under light loads. The VROK upper threshold is blanked. |
-| V CC   | X      | GND              | Fault Mode. The fault latch has been set either by UVP, OVP, or thermal shutdown. The controller remains in FAULT mode until V CC power is cycled or SHDN is toggled.                                                                 |
+| SHDN | SKIP | OUTPUT VOLTAGE | OPERATING MODE |
+| - | - | - | - |
+| GND | X | GND | Low-Power Shutdown Mode. DL_ is forced high, DH_ is forced low, and the PWM controller is disabled. The supply current drops to 1µA (typ). |
+| V CC | REF | D0-D5 | Dual-Phase Pulse-Skipping Operation. When SKIP is set to 2V, the MAX8760 immediately enters dual-phase pulse-skipping operation allowing automatic PWM/PFM switchover under light loads. The VROK upper threshold is blanked. |
+| V CC | GND | D0-D5 | Single-Phase Pulse-Skipping Operation. When SKIP is pulled to GND, the MAX8760 immediately enters single-phase pulse-skipping operation allowing automatic PWM/PFM switchover under light loads. The VROK upper threshold is blanked. |
+| V CC | X | GND | Fault Mode. The fault latch has been set either by UVP, OVP, or thermal shutdown. The controller remains in FAULT mode until V CC power is cycled or SHDN is toggled. |
 
 <!-- image -->
 
@@ -174,41 +174,41 @@ There are two other methods to create an output-voltage transition. Select D0-D5
 
 Table 2. MAX8760 Output-Voltage Adjustment Settings (SUS = GND)
 
-|   D5 JUA5 |   D4 JUA4 |   D3 JUA3 |   D2 JUA2 |   D1 JUA1 |   D0 JUA0 |   V OUT (V) |
-|-----------|-----------|-----------|-----------|-----------|-----------|-------------|
-|         0 |         0 |         0 |         0 |         0 |         0 |      1.5500 |
-|         0 |         0 |         0 |         0 |         0 |         1 |      1.5250 |
-|         0 |         0 |         0 |         0 |         1 |         0 |      1.5000 |
-|         0 |         0 |         0 |         0 |         1 |         1 |      1.4750 |
-|         0 |         0 |         0 |         1 |         0 |         0 |      1.4500 |
-|         0 |         0 |         0 |         1 |         0 |         1 |      1.4250 |
-|         0 |         0 |         0 |         1 |         1 |         0 |      1.4000 |
-|         0 |         0 |         0 |         1 |         1 |         1 |      1.3750 |
-|         0 |         0 |         1 |         0 |         0 |         0 |      1.3500 |
-|         0 |         0 |         1 |         0 |         0 |         1 |      1.3250 |
-|         0 |         0 |         1 |         0 |         1 |         0 |      1.3000 |
-|         0 |         0 |         1 |         0 |         1 |         1 |      1.2750 |
-|         0 |         0 |         1 |         1 |         0 |         0 |      1.2500 |
-|         0 |         0 |         1 |         1 |         0 |         1 |      1.2250 |
-|         0 |         0 |         1 |         1 |         1 |         0 |      1.2000 |
+| D5 JUA5 | D4 JUA4 | D3 JUA3 | D2 JUA2 | D1 JUA1 | D0 JUA0 | V OUT (V) |
+| - | - | - | - | - | - | - |
+| 0 | 0 | 0 | 0 | 0 | 0 | 1.5500 |
+| 0 | 0 | 0 | 0 | 0 | 1 | 1.5250 |
+| 0 | 0 | 0 | 0 | 1 | 0 | 1.5000 |
+| 0 | 0 | 0 | 0 | 1 | 1 | 1.4750 |
+| 0 | 0 | 0 | 1 | 0 | 0 | 1.4500 |
+| 0 | 0 | 0 | 1 | 0 | 1 | 1.4250 |
+| 0 | 0 | 0 | 1 | 1 | 0 | 1.4000 |
+| 0 | 0 | 0 | 1 | 1 | 1 | 1.3750 |
+| 0 | 0 | 1 | 0 | 0 | 0 | 1.3500 |
+| 0 | 0 | 1 | 0 | 0 | 1 | 1.3250 |
+| 0 | 0 | 1 | 0 | 1 | 0 | 1.3000 |
+| 0 | 0 | 1 | 0 | 1 | 1 | 1.2750 |
+| 0 | 0 | 1 | 1 | 0 | 0 | 1.2500 |
+| 0 | 0 | 1 | 1 | 0 | 1 | 1.2250 |
+| 0 | 0 | 1 | 1 | 1 | 0 | 1.2000 |
 
-|   D5 JUA5 |   D4 JUA4 |   D3 JUA3 |   D2 JUA2 |   D1 JUA1 |   D0 JUA0 |   V OUT (V) |
-|-----------|-----------|-----------|-----------|-----------|-----------|-------------|
-|         1 |         0 |         0 |         0 |         0 |         0 |      0.7625 |
-|         1 |         0 |         0 |         0 |         0 |         1 |      0.7500 |
-|         1 |         0 |         0 |         0 |         1 |         0 |      0.7375 |
-|         1 |         0 |         0 |         0 |         1 |         1 |      0.7250 |
-|         1 |         0 |         0 |         1 |         0 |         0 |      0.7125 |
-|         1 |         0 |         0 |         1 |         0 |         1 |      0.7000 |
-|         1 |         0 |         0 |         1 |         1 |         0 |      0.6875 |
-|         1 |         0 |         0 |         1 |         1 |         1 |      0.6750 |
-|         1 |         0 |         1 |         0 |         0 |         0 |      0.6625 |
-|         1 |         0 |         1 |         0 |         0 |         1 |      0.6500 |
-|         1 |         0 |         1 |         0 |         1 |         0 |      0.6375 |
-|         1 |         0 |         1 |         0 |         1 |         1 |      0.6250 |
-|         1 |         0 |         1 |         1 |         0 |         0 |      0.6125 |
-|         1 |         0 |         1 |         1 |         0 |         1 |      0.6000 |
-|         1 |         0 |         1 |         1 |         1 |         0 |      0.5875 |
+| D5 JUA5 | D4 JUA4 | D3 JUA3 | D2 JUA2 | D1 JUA1 | D0 JUA0 | V OUT (V) |
+| - | - | - | - | - | - | - |
+| 1 | 0 | 0 | 0 | 0 | 0 | 0.7625 |
+| 1 | 0 | 0 | 0 | 0 | 1 | 0.7500 |
+| 1 | 0 | 0 | 0 | 1 | 0 | 0.7375 |
+| 1 | 0 | 0 | 0 | 1 | 1 | 0.7250 |
+| 1 | 0 | 0 | 1 | 0 | 0 | 0.7125 |
+| 1 | 0 | 0 | 1 | 0 | 1 | 0.7000 |
+| 1 | 0 | 0 | 1 | 1 | 0 | 0.6875 |
+| 1 | 0 | 0 | 1 | 1 | 1 | 0.6750 |
+| 1 | 0 | 1 | 0 | 0 | 0 | 0.6625 |
+| 1 | 0 | 1 | 0 | 0 | 1 | 0.6500 |
+| 1 | 0 | 1 | 0 | 1 | 0 | 0.6375 |
+| 1 | 0 | 1 | 0 | 1 | 1 | 0.6250 |
+| 1 | 0 | 1 | 1 | 0 | 0 | 0.6125 |
+| 1 | 0 | 1 | 1 | 0 | 1 | 0.6000 |
+| 1 | 0 | 1 | 1 | 1 | 0 | 0.5875 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -218,25 +218,25 @@ Table 2. MAX8760 Output-Voltage Adjustment Settings (SUS = GND)
 
 Table 2. MAX8760 Output-Voltage Adjustment Settings (SUS = GND) (continued)
 
-|   D5 JUA5 |   D4 JUA4 |   D3 JUA3 |   D2 JUA2 |   D1 JUA1 |   D0 JUA0 |   V OUT (V) |
-|-----------|-----------|-----------|-----------|-----------|-----------|-------------|
-|         0 |         0 |         1 |         1 |         1 |         1 |      1.1750 |
-|         0 |         1 |         0 |         0 |         0 |         0 |      1.1500 |
-|         0 |         1 |         0 |         0 |         0 |         1 |      1.1250 |
-|         0 |         1 |         0 |         0 |         1 |         0 |      1.1000 |
-|         0 |         1 |         0 |         0 |         1 |         1 |      1.0750 |
-|         0 |         1 |         0 |         1 |         0 |         0 |      1.0500 |
-|         0 |         1 |         0 |         1 |         0 |         1 |      1.0250 |
-|         0 |         1 |         0 |         1 |         1 |         0 |      1.0000 |
-|         0 |         1 |         0 |         1 |         1 |         1 |      0.9750 |
-|         0 |         1 |         1 |         0 |         0 |         0 |      0.9500 |
-|         0 |         1 |         1 |         0 |         0 |         1 |      0.9250 |
-|         0 |         1 |         1 |         0 |         1 |         0 |      0.9000 |
-|         0 |         1 |         1 |         0 |         1 |         1 |      0.8750 |
-|         0 |         1 |         1 |         1 |         0 |         0 |      0.8500 |
-|         0 |         1 |         1 |         1 |         0 |         1 |      0.8250 |
-|         0 |         1 |         1 |         1 |         1 |         0 |      0.8000 |
-|         0 |         1 |         1 |         1 |         1 |         1 |      0.7750 |
+| D5 JUA5 | D4 JUA4 | D3 JUA3 | D2 JUA2 | D1 JUA1 | D0 JUA0 | V OUT (V) |
+| - | - | - | - | - | - | - |
+| 0 | 0 | 1 | 1 | 1 | 1 | 1.1750 |
+| 0 | 1 | 0 | 0 | 0 | 0 | 1.1500 |
+| 0 | 1 | 0 | 0 | 0 | 1 | 1.1250 |
+| 0 | 1 | 0 | 0 | 1 | 0 | 1.1000 |
+| 0 | 1 | 0 | 0 | 1 | 1 | 1.0750 |
+| 0 | 1 | 0 | 1 | 0 | 0 | 1.0500 |
+| 0 | 1 | 0 | 1 | 0 | 1 | 1.0250 |
+| 0 | 1 | 0 | 1 | 1 | 0 | 1.0000 |
+| 0 | 1 | 0 | 1 | 1 | 1 | 0.9750 |
+| 0 | 1 | 1 | 0 | 0 | 0 | 0.9500 |
+| 0 | 1 | 1 | 0 | 0 | 1 | 0.9250 |
+| 0 | 1 | 1 | 0 | 1 | 0 | 0.9000 |
+| 0 | 1 | 1 | 0 | 1 | 1 | 0.8750 |
+| 0 | 1 | 1 | 1 | 0 | 0 | 0.8500 |
+| 0 | 1 | 1 | 1 | 0 | 1 | 0.8250 |
+| 0 | 1 | 1 | 1 | 1 | 0 | 0.8000 |
+| 0 | 1 | 1 | 1 | 1 | 1 | 0.7750 |
 
 ## TON Settings
 
@@ -246,34 +246,34 @@ Note: When changing the switching frequency, recalculate the inductor and output
 
 <!-- image -->
 
-|   D5 JUA5 |   D4 JUA4 |   D3 JUA3 |   D2 JUA2 |   D1 JUA1 |   D0 JUA0 |   V OUT (V) |
-|-----------|-----------|-----------|-----------|-----------|-----------|-------------|
-|         1 |         0 |         1 |         1 |         1 |         1 |      0.5750 |
-|         1 |         1 |         0 |         0 |         0 |         0 |      0.5625 |
-|         1 |         1 |         0 |         0 |         0 |         1 |      0.5500 |
-|         1 |         1 |         0 |         0 |         1 |         0 |      0.5375 |
-|         1 |         1 |         0 |         0 |         1 |         1 |      0.5250 |
-|         1 |         1 |         0 |         1 |         0 |         0 |      0.5125 |
-|         1 |         1 |         0 |         1 |         0 |         1 |      0.5000 |
-|         1 |         1 |         0 |         1 |         1 |         0 |      0.4875 |
-|         1 |         1 |         0 |         1 |         1 |         1 |      0.4750 |
-|         1 |         1 |         1 |         0 |         0 |         0 |      0.4625 |
-|         1 |         1 |         1 |         0 |         0 |         1 |      0.4500 |
-|         1 |         1 |         1 |         0 |         1 |         0 |      0.4375 |
-|         1 |         1 |         1 |         0 |         1 |         1 |      0.4250 |
-|         1 |         1 |         1 |         1 |         0 |         0 |      0.4125 |
-|         1 |         1 |         1 |         1 |         0 |         1 |      0.4000 |
-|         1 |         1 |         1 |         1 |         1 |         0 |      0.3875 |
-|         1 |         1 |         1 |         1 |         1 |         1 |      0.3750 |
+| D5 JUA5 | D4 JUA4 | D3 JUA3 | D2 JUA2 | D1 JUA1 | D0 JUA0 | V OUT (V) |
+| - | - | - | - | - | - | - |
+| 1 | 0 | 1 | 1 | 1 | 1 | 0.5750 |
+| 1 | 1 | 0 | 0 | 0 | 0 | 0.5625 |
+| 1 | 1 | 0 | 0 | 0 | 1 | 0.5500 |
+| 1 | 1 | 0 | 0 | 1 | 0 | 0.5375 |
+| 1 | 1 | 0 | 0 | 1 | 1 | 0.5250 |
+| 1 | 1 | 0 | 1 | 0 | 0 | 0.5125 |
+| 1 | 1 | 0 | 1 | 0 | 1 | 0.5000 |
+| 1 | 1 | 0 | 1 | 1 | 0 | 0.4875 |
+| 1 | 1 | 0 | 1 | 1 | 1 | 0.4750 |
+| 1 | 1 | 1 | 0 | 0 | 0 | 0.4625 |
+| 1 | 1 | 1 | 0 | 0 | 1 | 0.4500 |
+| 1 | 1 | 1 | 0 | 1 | 0 | 0.4375 |
+| 1 | 1 | 1 | 0 | 1 | 1 | 0.4250 |
+| 1 | 1 | 1 | 1 | 0 | 0 | 0.4125 |
+| 1 | 1 | 1 | 1 | 0 | 1 | 0.4000 |
+| 1 | 1 | 1 | 1 | 1 | 0 | 0.3875 |
+| 1 | 1 | 1 | 1 | 1 | 1 | 0.3750 |
 
 ## Table 3. Jumper JU4 Function (TON Setting)
 
-| SHUNT POSITION    | TON PIN           |   MAX8760 SWITCHING FREQUENCY (kHz) |
-|-------------------|-------------------|-------------------------------------|
-| 1 and 2           | Connected to GND  |                                 550 |
-| 1 and 3 (default) | Connected to REF  |                                 300 |
-| 1 and 4           | Connected to V CC |                                 200 |
-| Not installed     | Open              |                                 100 |
+| SHUNT POSITION | TON PIN | MAX8760 SWITCHING FREQUENCY (kHz) |
+| - | - | - |
+| 1 and 2 | Connected to GND | 550 |
+| 1 and 3 (default) | Connected to REF | 300 |
+| 1 and 4 | Connected to V CC | 200 |
+| Not installed | Open | 100 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

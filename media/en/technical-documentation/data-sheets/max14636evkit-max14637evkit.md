@@ -61,31 +61,31 @@ The EV kit features jumpers to select the power source for the USB transceiver s
 
 ## Table 1. LED Indicator
 
-| LED      | NAME     | DESCRIPTION                                                                       |
-|----------|----------|-----------------------------------------------------------------------------------|
-| MAX14636 | MAX14636 | MAX14636                                                                          |
-| LED1     | SW_OPEN  | LED1 is on when MAX14636 SW_OPEN = low (switches are closed).                     |
-| LED2     | CHG_DET  | LED2 is on when MAX14636 CHG_DET = high.                                          |
-| LED3     | CHG_AL_N | LED3 is on when MAX14636 CHG_AL_N = low (VBUS is valid and charging is allowed).  |
-| LED4     | VHC_GOOD | LED4 is on when VHC1 is powered.                                                  |
-| LED5     | GOOD_BAT | LED5 is on when MAX14636 GOOD_BAT is set to high.                                 |
-| MAX14637 | MAX14637 | MAX14637                                                                          |
-| LED11    | SW_OPEN  | LED11 is on when MAX14637 SW_OPEN = low (switches are closed).                    |
-| LED12    | CHG_DET  | LED12 is on when MAX14637 CHG_DET = high.                                         |
-| LED13    | CHG_AL_N | LED13 is on when MAX14637 CHG_AL_N = low (VBUS is valid and charging is allowed). |
-| LED14    | VHC_GOOD | LED14 is on when VHC2 is powered.                                                 |
-| LED15    | GOOD_BAT | LED15 is on when MAX14637 GOOD_BAT is set to high.                                |
+| LED | NAME | DESCRIPTION |
+| - | - | - |
+| MAX14636 | MAX14636 | MAX14636 |
+| LED1 | SW_OPEN | LED1 is on when MAX14636 SW_OPEN = low (switches are closed). |
+| LED2 | CHG_DET | LED2 is on when MAX14636 CHG_DET = high. |
+| LED3 | CHG_AL_N | LED3 is on when MAX14636 CHG_AL_N = low (VBUS is valid and charging is allowed). |
+| LED4 | VHC_GOOD | LED4 is on when VHC1 is powered. |
+| LED5 | GOOD_BAT | LED5 is on when MAX14636 GOOD_BAT is set to high. |
+| MAX14637 | MAX14637 | MAX14637 |
+| LED11 | SW_OPEN | LED11 is on when MAX14637 SW_OPEN = low (switches are closed). |
+| LED12 | CHG_DET | LED12 is on when MAX14637 CHG_DET = high. |
+| LED13 | CHG_AL_N | LED13 is on when MAX14637 CHG_AL_N = low (VBUS is valid and charging is allowed). |
+| LED14 | VHC_GOOD | LED14 is on when VHC2 is powered. |
+| LED15 | GOOD_BAT | LED15 is on when MAX14637 GOOD_BAT is set to high. |
 
 ## Table 2. USB Transceiver Jumper Selection
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                     |
-|----------|------------------|---------------------------------|
-| MAX14636 | MAX14636         | MAX14636                        |
-| JP1      | 1-2*             | J1 VBUS is connected to J2 VBUS |
-| JP1      | 2-3              | J1 VBUS is connected to J3 VBUS |
-| MAX14637 | MAX14637         | MAX14637                        |
-| JP11     | 1-2*             | J4 VBUS is connected to J5 VBUS |
-| JP11     | 2-3              | J4 VBUS is connected to J3 VBUS |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| MAX14636 | MAX14636 | MAX14636 |
+| JP1 | 1-2* | J1 VBUS is connected to J2 VBUS |
+| JP1 | 2-3 | J1 VBUS is connected to J3 VBUS |
+| MAX14637 | MAX14637 | MAX14637 |
+| JP11 | 1-2* | J4 VBUS is connected to J5 VBUS |
+| JP11 | 2-3 | J4 VBUS is connected to J3 VBUS |
 
 Evaluates: MAX14636/MAX14637
 
@@ -107,40 +107,40 @@ Use  JP4  and  JP14  to  connect  GOOD\_BAT  to  3.3V  or ground. LED5 or LED15 
 
 ## Table 3. Logic Power Jumper Selection
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                         |
-|----------|------------------|-------------------------------------|
-| MAX14636 | MAX14636         | MAX14636                            |
-| JP2      | Installed        | VHC1 is connected to VEXT (TP3)     |
-| JP2      | Not installed*   | VHC1 is not connected to VEXT (TP3) |
-| JP5      | Installed        | VHC1 is connected to J3 VBUS        |
-| JP5      | Not installed*   | VHC1 is not connected to J3 VBUS    |
-| MAX14637 | MAX14637         | MAX14637                            |
-| JP12     | Installed        | VHC2 is connected to VEXT (TP3)     |
-| JP12     | Not installed*   | VHC2 is not connected to VEXT (TP3) |
-| JP15     | Installed        | VHC2 is connected to J3 VBUS        |
-| JP15     | Not installed*   | VHC2 is not connected to J3 VBUS    |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| MAX14636 | MAX14636 | MAX14636 |
+| JP2 | Installed | VHC1 is connected to VEXT (TP3) |
+| JP2 | Not installed* | VHC1 is not connected to VEXT (TP3) |
+| JP5 | Installed | VHC1 is connected to J3 VBUS |
+| JP5 | Not installed* | VHC1 is not connected to J3 VBUS |
+| MAX14637 | MAX14637 | MAX14637 |
+| JP12 | Installed | VHC2 is connected to VEXT (TP3) |
+| JP12 | Not installed* | VHC2 is not connected to VEXT (TP3) |
+| JP15 | Installed | VHC2 is connected to J3 VBUS |
+| JP15 | Not installed* | VHC2 is not connected to J3 VBUS |
 
 ## Table 4. VBUS Jumper Selection
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                          |
-|----------|------------------|--------------------------------------|
-| MAX14636 | MAX14636         | MAX14636                             |
-| JP3      | Installed*       | VBUS pin is connected to J2 VBUS     |
-| JP3      | Not installed    | VBUS pin is not connected to J2 VBUS |
-| MAX14637 | MAX14637         | MAX14637                             |
-| JP13     | Installed*       | VBUS pin is connected to J5 VBUS     |
-| JP13     | Not installed    | VBUS pin is not connected to J5 VBUS |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| MAX14636 | MAX14636 | MAX14636 |
+| JP3 | Installed* | VBUS pin is connected to J2 VBUS |
+| JP3 | Not installed | VBUS pin is not connected to J2 VBUS |
+| MAX14637 | MAX14637 | MAX14637 |
+| JP13 | Installed* | VBUS pin is connected to J5 VBUS |
+| JP13 | Not installed | VBUS pin is not connected to J5 VBUS |
 
 ## Table 5. GOOD\_BAT Jumper Selection
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION      |
-|----------|------------------|------------------|
-| MAX14636 | MAX14636         | MAX14636         |
-| JP4      | Installed        | GOOD_BAT is high |
-| JP4      | Not installed*   | GOOD_BAT is low  |
-| MAX14637 | MAX14637         | MAX14637         |
-| JP14     | Installed        | GOOD_BAT is high |
-| JP14     | Not installed*   | GOOD_BAT is low  |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| MAX14636 | MAX14636 | MAX14636 |
+| JP4 | Installed | GOOD_BAT is high |
+| JP4 | Not installed* | GOOD_BAT is low |
+| MAX14637 | MAX14637 | MAX14637 |
+| JP14 | Installed | GOOD_BAT is high |
+| JP14 | Not installed* | GOOD_BAT is low |
 
 Evaluates: MAX14636/MAX14637
 
@@ -150,18 +150,18 @@ Evaluates: MAX14636/MAX14637
 
 ## Component Suppliers
 
-| SUPPLIER                        | PHONE        | WEBSITE                |
-|---------------------------------|--------------|------------------------|
-| Amphenol                        | 877-267-4366 | www.amphenol.com       |
-| Chicago Miniature Lighting, LLC | 855-877-2465 | www.chml.com           |
-| Fairchild Semiconductor         | 888-522-5372 | www.fairchildsemi.com  |
-| Hirose Electric U.S.A., Inc.    | 805-522-7958 | www.hirose.com/us      |
-| Lite-On, Inc.                   | 408-946-4873 | www.us.liteon.com      |
-| Molex                           | 800-786-6539 | www.molex.com          |
-| Murata Americas                 | 800-241-6574 | www.murataamericas.com |
-| OSRAM Opto Semiconductors       | 888-446-7726 | www.osram-os.com       |
-| Taiyo Yuden                     | 800-348-2496 | www.t-yuden.com        |
-| TDK Corp.                       | 847-803-6100 | www.component.tdk.com  |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Amphenol | 877-267-4366 | www.amphenol.com |
+| Chicago Miniature Lighting, LLC | 855-877-2465 | www.chml.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Hirose Electric U.S.A., Inc. | 805-522-7958 | www.hirose.com/us |
+| Lite-On, Inc. | 408-946-4873 | www.us.liteon.com |
+| Molex | 800-786-6539 | www.molex.com |
+| Murata Americas | 800-241-6574 | www.murataamericas.com |
+| OSRAM Opto Semiconductors | 888-446-7726 | www.osram-os.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -169,8 +169,8 @@ Indicate that you are using the MAX14636/MAX14637 when contacting these componen
 
 ## Ordering Information
 
-| PART             | TYPE   |
-|------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14636/7EVKIT# | EV Kit |
 
 # Denotes RoHS compliance.
@@ -183,38 +183,38 @@ Evaluates: MAX14636/MAX14637
 
 ## MAX14636/MAX14637 EV Kit Bill of Materials
 
-| DESIGNATION                        |   QTY | DESCRIPTION                                                             |
-|------------------------------------|-------|-------------------------------------------------------------------------|
-| C1, C2, C4, C7, C11, C14, C17      |     7 | 1µF ±10%, 35V X5R ceramic capacitors (0603) Taiyo Yuden GMK107BJ105KA-T |
-| C3                                 |     1 | 1µF ±10%, 6.3V X7R ceramic capacitor (0603) Murata GRM188R70J105KA01D   |
-| C5, C15                            |     2 | 2.2µF ±10%, 35V X5R ceramic capacitors (0603) TDK C1608X5R1V225K080AC   |
-| C6, C16                            |     2 | 4.7µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475M080AB  |
-| C8, C9, C18, C19                   |     4 | 0.1µF ±10%, 10V X5R ceramic capacitors (0201) Murata GRM033R61A104K     |
-| J1, J4, J6                         |     3 | USBAconnectors Amphenol UE27AC54100                                     |
-| J2, J5, J7                         |     3 | Micro B USB connectors Hirose ZX62D-B-5P8                               |
-| J3                                 |     1 | USB B connector Molex 0670689000                                        |
-| JP1, JP11                          |     2 | 3-pin single-row headers                                                |
-| JP2-JP5, JP12-JP15                 |     8 | 2-pin single-row headers                                                |
-| LED1, LED4, LED11, LED14           |     4 | Green LEDs OSRAM LG N971-KN-1                                           |
-| LED2, LED5, LED12, LED15           |     4 | Yellow LEDs Chicago CMD15-21VYC/TR8                                     |
-| LED3, LED13                        |     2 | Red LEDs Lite-on LTST-C150CKT                                           |
-| R1-R4, R15, R21-R24, R35           |    10 | 1kΩ ±1% resistors (0805)                                                |
-| R5-R8, R11, R12, R25-R28, R31, R32 |    12 | 100kΩ ±1% resistors (0805)                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C4, C7, C11, C14, C17 | 7 | 1µF ±10%, 35V X5R ceramic capacitors (0603) Taiyo Yuden GMK107BJ105KA-T |
+| C3 | 1 | 1µF ±10%, 6.3V X7R ceramic capacitor (0603) Murata GRM188R70J105KA01D |
+| C5, C15 | 2 | 2.2µF ±10%, 35V X5R ceramic capacitors (0603) TDK C1608X5R1V225K080AC |
+| C6, C16 | 2 | 4.7µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475M080AB |
+| C8, C9, C18, C19 | 4 | 0.1µF ±10%, 10V X5R ceramic capacitors (0201) Murata GRM033R61A104K |
+| J1, J4, J6 | 3 | USBAconnectors Amphenol UE27AC54100 |
+| J2, J5, J7 | 3 | Micro B USB connectors Hirose ZX62D-B-5P8 |
+| J3 | 1 | USB B connector Molex 0670689000 |
+| JP1, JP11 | 2 | 3-pin single-row headers |
+| JP2-JP5, JP12-JP15 | 8 | 2-pin single-row headers |
+| LED1, LED4, LED11, LED14 | 4 | Green LEDs OSRAM LG N971-KN-1 |
+| LED2, LED5, LED12, LED15 | 4 | Yellow LEDs Chicago CMD15-21VYC/TR8 |
+| LED3, LED13 | 2 | Red LEDs Lite-on LTST-C150CKT |
+| R1-R4, R15, R21-R24, R35 | 10 | 1kΩ ±1% resistors (0805) |
+| R5-R8, R11, R12, R25-R28, R31, R32 | 12 | 100kΩ ±1% resistors (0805) |
 
-| DESIGNATION                                                       |   QTY | DESCRIPTION                                                             |
-|-------------------------------------------------------------------|-------|-------------------------------------------------------------------------|
-| R9, R10, R29, R30                                                 |     4 | 0Ω resistors (0805)                                                     |
-| R13, R14, R33, R34                                                |     4 | 1MΩ ±5% resistors (0805)                                                |
-| TP1, TP3, TP5, TP6, TP11, TP21, TP26, TP31                        |     8 | Red test points                                                         |
-| TP2, TP4, TP12, TP13, TP15-TP20, TP22-TP25, TP32, TP33, TP35-TP40 |    22 | Black test points                                                       |
-| TP7-TP10, TP14, TP27-TP30, TP34                                   |    10 | White test points                                                       |
-| U1                                                                |     1 | USB charger detector (10 Ultra TQFN) Maxim MAX14636CVB+ (Top Mark: ABE) |
-| U2, U6                                                            |     2 | 3.3V output LDOs (6 SOT) Maxim MAX8881EUT33+ (Top Mark: AAHU)           |
-| U3, U7                                                            |     2 | Dual buffers (SC70 6L) Fairchild NC7WZ07P6X                             |
-| U4, U8                                                            |     2 | Dual inverters (SC70 6L) Fairchild NC7WZ04P6X                           |
-| U5                                                                |     1 | USB charger detector (10 Ultra TQFN) Maxim MAX14637CVB+ (Top Mark: ABG) |
-| -                                                                 |    10 | Shunts                                                                  |
-| -                                                                 |     1 | PCB: MAX14636/7 EVKIT                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R9, R10, R29, R30 | 4 | 0Ω resistors (0805) |
+| R13, R14, R33, R34 | 4 | 1MΩ ±5% resistors (0805) |
+| TP1, TP3, TP5, TP6, TP11, TP21, TP26, TP31 | 8 | Red test points |
+| TP2, TP4, TP12, TP13, TP15-TP20, TP22-TP25, TP32, TP33, TP35-TP40 | 22 | Black test points |
+| TP7-TP10, TP14, TP27-TP30, TP34 | 10 | White test points |
+| U1 | 1 | USB charger detector (10 Ultra TQFN) Maxim MAX14636CVB+ (Top Mark: ABE) |
+| U2, U6 | 2 | 3.3V output LDOs (6 SOT) Maxim MAX8881EUT33+ (Top Mark: AAHU) |
+| U3, U7 | 2 | Dual buffers (SC70 6L) Fairchild NC7WZ07P6X |
+| U4, U8 | 2 | Dual inverters (SC70 6L) Fairchild NC7WZ04P6X |
+| U5 | 1 | USB charger detector (10 Ultra TQFN) Maxim MAX14637CVB+ (Top Mark: ABG) |
+| - | 10 | Shunts |
+| - | 1 | PCB: MAX14636/7 EVKIT |
 
 │
 
@@ -276,10 +276,10 @@ MAX14636/MAX14637 EV Kit Component Placement GuideSolder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                   | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------|-----------------|
-|                 0 | 9/13            | Initial release               | -               |
-|                 1 | 7/19            | Updated the Bill of Materials | 5               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/13 | Initial release | - |
+| 1 | 7/19 | Updated the Bill of Materials | 5 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

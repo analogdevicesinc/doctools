@@ -17,10 +17,10 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART                      | TYPE INTERFACE                            |
-|---------------------------|-------------------------------------------|
-| EV kit                    | MAX9590EVKIT User-supplied I 2C interface |
-| MAX9590EVCMAXQU EV system | CMAXQUSB interface board                  |
+| PART | TYPE INTERFACE |
+| - | - |
+| EV kit | MAX9590EVKIT User-supplied I 2C interface |
+| MAX9590EVCMAXQU EV system | CMAXQUSB interface board |
 
 ## Features
 
@@ -37,24 +37,24 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Component List MAX9590 EV Kit
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                   |
-|--------------------|-------|-----------------------------------------------------------------------------------------------|
-| C1-C18             |     0 | Not installed, ceramic capacitors (0603)                                                      |
-| C19, C21, C23, C24 |     4 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K or Taiyo Yuden TMK107BJ104KA |
-| C20, C22, C25      |     3 | 10µF ±20%, 25V X5R ceramic capacitors (1210) Murata GRM32DR61E106M                            |
-| J1                 |     1 | 20-pin, 2 x 10 right-angle receptacle                                                         |
-| J2                 |     0 | Not installed, 2 x 20 straight male header                                                    |
-| JU1                |     1 | 3-pin header                                                                                  |
-| JU2                |     1 | 5-pin header                                                                                  |
-| R1-R18             |     0 | Not installed, resistors (0603)                                                               |
-| R19, R20           |     2 | 1k Ω ±5% resistors (0603)                                                                     |
-| R21, R25           |     2 | 100 Ω ±1% resistors (0603)                                                                    |
-| R22, R24           |     2 | 4.32k Ω ±1% resistors (0603)                                                                  |
-| R23                |     1 | 1.21k Ω ±1% resistor (0603)                                                                   |
-| R26, R27           |     0 | Not installed, resistors (0603)                                                               |
-| U1                 |     1 | LCDgammareferencevoltagegenerator (38-pin QFN-EP, 7mm x 5mm) Maxim MAX9590ETU                 |
-| -                  |     2 | Shunts                                                                                        |
-| -                  |     1 | MAX9590 EV kit PC board                                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C18 | 0 | Not installed, ceramic capacitors (0603) |
+| C19, C21, C23, C24 | 4 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K or Taiyo Yuden TMK107BJ104KA |
+| C20, C22, C25 | 3 | 10µF ±20%, 25V X5R ceramic capacitors (1210) Murata GRM32DR61E106M |
+| J1 | 1 | 20-pin, 2 x 10 right-angle receptacle |
+| J2 | 0 | Not installed, 2 x 20 straight male header |
+| JU1 | 1 | 3-pin header |
+| JU2 | 1 | 5-pin header |
+| R1-R18 | 0 | Not installed, resistors (0603) |
+| R19, R20 | 2 | 1k Ω ±5% resistors (0603) |
+| R21, R25 | 2 | 100 Ω ±1% resistors (0603) |
+| R22, R24 | 2 | 4.32k Ω ±1% resistors (0603) |
+| R23 | 1 | 1.21k Ω ±1% resistor (0603) |
+| R26, R27 | 0 | Not installed, resistors (0603) |
+| U1 | 1 | LCDgammareferencevoltagegenerator (38-pin QFN-EP, 7mm x 5mm) Maxim MAX9590ETU |
+| - | 2 | Shunts |
+| - | 1 | MAX9590 EV kit PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -68,31 +68,31 @@ Maxim Integrated Products
 
 ## MAX9590 EV System
 
-| PART         |   QTY | DESCRIPTION    |
-|--------------|-------|----------------|
-| MAX9590EVKIT |     1 | MAX9590 EV kit |
-| CMAXQUSB     |     1 | CMAXQUSB board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX9590EVKIT | 1 | MAX9590 EV kit |
+| CMAXQUSB | 1 | CMAXQUSB board |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | WEBSITE                     |
-|-------------|--------------|-----------------------------|
-| Murata      | 770-436-1300 | www.murata-northamerica.com |
-| Taiyo Yuden | 847-925-0888 | www.t-yuden.com             |
-| TDK         | 847-803-6100 | www.component.tdk.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata | 770-436-1300 | www.murata-northamerica.com |
+| Taiyo Yuden | 847-925-0888 | www.t-yuden.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate you are using the MAX9590 when contacting these component suppliers.
 
 ## MAX9590 EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX9590.EXE             | Application program                        |
-| HELPFILE.MHT            | Help file                                  |
-| FTD2XX.INF              | USB device driver file                     |
-| UNINST.INI              | Uninstalls the EV kit software             |
-| TROUBLESHOOTING_USB.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX9590.EXE | Application program |
+| HELPFILE.MHT | Help file |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| TROUBLESHOOTING_USB.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -215,10 +215,10 @@ Do not plug a power adapter into the P1 power jack because power is provided fro
 
 ## Table 1. CMAXQUSB Jumper JU1
 
-| JUMPER   | SHUNT POSITON   | EV KIT DIGITAL SUPPLY VOLTAGE   |
-|----------|-----------------|---------------------------------|
-| JU1      | 3.3V marking    | 3.3V                            |
-| JU1      | 5V marking      | 5V                              |
+| JUMPER | SHUNT POSITON | EV KIT DIGITAL SUPPLY VOLTAGE |
+| - | - | - |
+| JU1 | 3.3V marking | 3.3V |
+| JU1 | 5V marking | 5V |
 
 ## MAX9590 EV Kit
 
@@ -232,10 +232,10 @@ SPI is a trademark of Motorola, Inc.
 
 ## Table 2. MAX9590 EV Kit Jumper JU1
 
-| JUMPER   | SHUNT POSITON   | EV KIT DIGITAL SUPPLY VOLTAGE           |
-|----------|-----------------|-----------------------------------------|
-| JU1      | 1-2*            | CMAXQUSB interface board supplied       |
-| JU1      | 2-3             | User supplied (from DVDD and DGND pads) |
+| JUMPER | SHUNT POSITON | EV KIT DIGITAL SUPPLY VOLTAGE |
+| - | - | - |
+| JU1 | 1-2* | CMAXQUSB interface board supplied |
+| JU1 | 2-3 | User supplied (from DVDD and DGND pads) |
 
 The analog power supply for the MAX9590 EV kit comes from the AVDD and AGND pads; apply a +9V to +16.5V, 3A power supply on the AVDD and AGND pads on the EV kit.
 
@@ -245,12 +245,12 @@ The MAX9590 I 2 C address can be set by JU2. See Table 3 for address configurati
 
 ## Table 3. MAX9590 EV Kit Jumper JU2
 
-| JUMPER   | SHUNT POSITION              | MAX9590 WRITE ADDRESS (hex)   |
-|----------|-----------------------------|-------------------------------|
-| JU2      | 1-2* (A0 connected to DGND) | 0xE8                          |
-| JU2      | 1-3 (A0 connected to DVDD)  | 0xEA                          |
-| JU2      | 1-4 (A0 connected to SCL)   | 0xEC                          |
-| JU2      | 1-5 (A0 connected to SDA)   | 0xEE                          |
+| JUMPER | SHUNT POSITION | MAX9590 WRITE ADDRESS (hex) |
+| - | - | - |
+| JU2 | 1-2* (A0 connected to DGND) | 0xE8 |
+| JU2 | 1-3 (A0 connected to DVDD) | 0xEA |
+| JU2 | 1-4 (A0 connected to SCL) | 0xEC |
+| JU2 | 1-5 (A0 connected to SDA) | 0xEE |
 
 * Default configuration.
 

@@ -7,29 +7,29 @@ The MAX1797 EV kit is a fully assembled and tested surface-mount printed circuit
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 803-946-0690 | 803-626-3123 |
-| Sprague    | 603-224-1961 | 603-224-1430 |
-| Sumida     | 847-956-0666 | 847-956-0702 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Sprague | 603-224-1961 | 603-224-1430 |
+| Sumida | 847-956-0666 | 847-956-0702 |
 
 Note: Please indicate that you are using the MAX1797 when contacting these component suppliers
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                   |
-|----------------|-------|-------------------------------------------------------------------------------|
-| C1, C2         |     2 | 47 µ F, 16V tantalum capacitors AVX TPSD476M016R0150 or Sprague 593D476X0016D |
-| C3             |     1 | 0.1 µ F ceramic capacitor (1206)                                              |
-| L1             |     1 | 22 µ H, 1.2A inductor Sumida CDRH6D28-220NC                                   |
-| R1, R2, R4, R5 |     0 | Not installed                                                                 |
-| R3             |     1 | 1M Ω ± 1% resistor (1206)                                                     |
-| U1             |     1 | MAX1797EUA (8-pin µ MAX)                                                      |
-| JU1            |     1 | 3-pin header                                                                  |
-| None           |     1 | Shunt                                                                         |
-| None           |     1 | MAX1797 PC board                                                              |
-| None           |     1 | MAX1797EVKIT data sheet                                                       |
-| None           |     1 | MAX1797 data sheet                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 47 µ F, 16V tantalum capacitors AVX TPSD476M016R0150 or Sprague 593D476X0016D |
+| C3 | 1 | 0.1 µ F ceramic capacitor (1206) |
+| L1 | 1 | 22 µ H, 1.2A inductor Sumida CDRH6D28-220NC |
+| R1, R2, R4, R5 | 0 | Not installed |
+| R3 | 1 | 1M Ω ± 1% resistor (1206) |
+| U1 | 1 | MAX1797EUA (8-pin µ MAX) |
+| JU1 | 1 | 3-pin header |
+| None | 1 | Shunt |
+| None | 1 | MAX1797 PC board |
+| None | 1 | MAX1797EVKIT data sheet |
+| None | 1 | MAX1797 data sheet |
 
 <!-- image -->
 
@@ -50,9 +50,9 @@ Note: Please indicate that you are using the MAX1797 when contacting these compo
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE      | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX1797EVKIT | 0 ° C to +70 ° C | 8 µ MAX      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1797EVKIT | 0 ° C to +70 ° C | 8 µ MAX |
 
 Note: To evaluate the MAX1795 or MAX1796, request a free sample of the MAX1795EUA or MAX1796EUA along with the MAX1797 EV kit.
 
@@ -102,10 +102,10 @@ The MAX1797 is initially set for a 3.3V output by connecting the FB pin to OUT, 
 
 ## Table 1. Jumper JU1 Functions (Shutdown Mode)
 
-| SHUNT LOCATION   | SHDN PIN                      | MAX1797 OUTPUT                |
-|------------------|-------------------------------|-------------------------------|
-| 1 and 2          | Connected to VIN, SHDN = high | Shutdown mode, V OUT = 0      |
-| 2 and 3          | Connected to GND, SHDN = low  | MAX1797 enabled, V OUT = 3.3V |
+| SHUNT LOCATION | SHDN PIN | MAX1797 OUTPUT |
+| - | - | - |
+| 1 and 2 | Connected to VIN, SHDN = high | Shutdown mode, V OUT = 0 |
+| 2 and 3 | Connected to GND, SHDN = low | MAX1797 enabled, V OUT = 3.3V |
 
 <!-- image -->
 

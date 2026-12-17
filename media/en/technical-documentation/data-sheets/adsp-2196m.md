@@ -107,47 +107,47 @@ For current information contact Analog Devices at 800/262-5643
 
 ## TABLE OF CONTENTS
 
-| ADSP-219x dSP Core Features . . . . . . . . . . . . . . . .                                                                   | . . 1     |
-|-------------------------------------------------------------------------------------------------------------------------------|-----------|
-| Functional Block Diagram . . . . . . . . . . . . . . . . . .                                                                  | . . 1     |
-| ADSP-2196 DSP Features . . . . . . . . . . . . . . . . . .                                                                    | . . 2     |
-| General Note . . . . . . . . . . . . . . . . . . . . . . . . .                                                                | . . 4     |
-| General Description . . . . . . . . . . . . . . . . . . . . . . .                                                             | . . 4     |
-| DSP Core Architecture . . . . . . . . . . . . . . . . .                                                                       | . . 4     |
-| DSP Peripherals Architecture . . . . . . . . . . . .                                                                          | . . 5     |
-| Memory Architecture . . . . . . . . . . . . . . . . . .                                                                       | . . 6     |
-| Internal (On-Chip) Memory . . . . . . . . . . . . .                                                                           | . . 6     |
-| Internal On-ChipROM . . . . . . . . . . . . . . . . .                                                                         | . . 6     |
-| On-Chip Memory Security . . . . . . . . . . . . . .                                                                           | . . 7     |
-| External (Off-Chip) Memory . . . . . . . . . . . . .                                                                          | . . 7     |
-| External Memory Space . . . . . . . . . . . . . . . . .                                                                       | . . 7     |
-| I/O Memory Space . . . . . . . . . . . . . . . . . . . .                                                                      | . . 7     |
-| Boot Memory Space . . . . . . . . . . . . . . . . . . .                                                                       | . . 7     |
-| Interrupts . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                              | . . 8     |
-| DMAController . . . . . . . . . . . . . . . . . . . . . .                                                                     | . 10      |
-| Host Port . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                             | . 10      |
-| Host Port Acknowledge (HACK) Modes . . . .                                                                                    | . 10      |
-| Host Port Chip Selects . . . . . . . . . . . . . . . . .                                                                      | . 11      |
-| DSP Serial Ports (SPORTs) . . . . . . . . . . . . .                                                                           | . 11      |
-| Serial Peripheral Interface (SPI) Ports . . . . . .                                                                           | . 12      |
-| UARTPort . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                  | . 12      |
-| Programmable Flag (PFx) Pins . . . . . . . . . . .                                                                            | . 13      |
-| Low Power Operation . . . . . . . . . . . . . . . . . .                                                                       | . 13      |
-| Idle Mode . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                               | . 13      |
-| Power-down Core Mode . . . . . . . . . . . . . . . .                                                                          | . 13      |
-| Power-Down Core/Peripherals Mode . . . . . . .                                                                                | . 13      |
-| Power-Down All Mode . . . . . . . . . . . . . . . . .                                                                         | . 14      |
-| Clock Signals . . . . . . . . . . . . . . . . . . . . . . . . .                                                               | . 14      |
-| Reset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                           | . 14      |
-| Power Supplies . . . . . . . . . . . . . . . . . . . . . . .                                                                  | . 15      |
-| Booting Modes . . . . . . . . . . . . . . . . . . . . . . .                                                                   | . 15      |
-| Bus Request and Bus Grant . . . . . . . . . . . . . .                                                                         | . 16      |
-| Instruction Set Description . . . . . . . . . . . . . .                                                                       | . 16      |
-| Development Tools . . . . . . . . . . . . . . . . . . . .                                                                     | . 16      |
-| Designing an Emulator-Compatible DSP Board (Target) . . . . . . . . . . . . . . . . . . . . . . . . .                         | . 17      |
-| Target Board Header . . . . . . . . . . . . . . . . . . .                                                                     | . 17      |
-| JTAG Emulator Pod Connector . . . . . . . . . .                                                                               | . 18      |
-| Design-for-Emulation Circuit Information . . .                                                                                | . 18      |
+| ADSP-219x dSP Core Features . . . . . . . . . . . . . . . . | . . 1 |
+| - | - |
+| Functional Block Diagram . . . . . . . . . . . . . . . . . . | . . 1 |
+| ADSP-2196 DSP Features . . . . . . . . . . . . . . . . . . | . . 2 |
+| General Note . . . . . . . . . . . . . . . . . . . . . . . . . | . . 4 |
+| General Description . . . . . . . . . . . . . . . . . . . . . . . | . . 4 |
+| DSP Core Architecture . . . . . . . . . . . . . . . . . | . . 4 |
+| DSP Peripherals Architecture . . . . . . . . . . . . | . . 5 |
+| Memory Architecture . . . . . . . . . . . . . . . . . . | . . 6 |
+| Internal (On-Chip) Memory . . . . . . . . . . . . . | . . 6 |
+| Internal On-ChipROM . . . . . . . . . . . . . . . . . | . . 6 |
+| On-Chip Memory Security . . . . . . . . . . . . . . | . . 7 |
+| External (Off-Chip) Memory . . . . . . . . . . . . . | . . 7 |
+| External Memory Space . . . . . . . . . . . . . . . . . | . . 7 |
+| I/O Memory Space . . . . . . . . . . . . . . . . . . . . | . . 7 |
+| Boot Memory Space . . . . . . . . . . . . . . . . . . . | . . 7 |
+| Interrupts . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 8 |
+| DMAController . . . . . . . . . . . . . . . . . . . . . . | . 10 |
+| Host Port . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 10 |
+| Host Port Acknowledge (HACK) Modes . . . . | . 10 |
+| Host Port Chip Selects . . . . . . . . . . . . . . . . . | . 11 |
+| DSP Serial Ports (SPORTs) . . . . . . . . . . . . . | . 11 |
+| Serial Peripheral Interface (SPI) Ports . . . . . . | . 12 |
+| UARTPort . . . . . . . . . . . . . . . . . . . . . . . . . . | . 12 |
+| Programmable Flag (PFx) Pins . . . . . . . . . . . | . 13 |
+| Low Power Operation . . . . . . . . . . . . . . . . . . | . 13 |
+| Idle Mode . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 13 |
+| Power-down Core Mode . . . . . . . . . . . . . . . . | . 13 |
+| Power-Down Core/Peripherals Mode . . . . . . . | . 13 |
+| Power-Down All Mode . . . . . . . . . . . . . . . . . | . 14 |
+| Clock Signals . . . . . . . . . . . . . . . . . . . . . . . . . | . 14 |
+| Reset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 14 |
+| Power Supplies . . . . . . . . . . . . . . . . . . . . . . . | . 15 |
+| Booting Modes . . . . . . . . . . . . . . . . . . . . . . . | . 15 |
+| Bus Request and Bus Grant . . . . . . . . . . . . . . | . 16 |
+| Instruction Set Description . . . . . . . . . . . . . . | . 16 |
+| Development Tools . . . . . . . . . . . . . . . . . . . . | . 16 |
+| Designing an Emulator-Compatible DSP Board (Target) . . . . . . . . . . . . . . . . . . . . . . . . . | . 17 |
+| Target Board Header . . . . . . . . . . . . . . . . . . . | . 17 |
+| JTAG Emulator Pod Connector . . . . . . . . . . | . 18 |
+| Design-for-Emulation Circuit Information . . . | . 18 |
 | Additional Information . . . . . . . . . . . . . . . . . Pin Descriptions . . . . . . . . . . . . . . . . . . . . . . . . . . | . 18 . 18 |
 
 Specifications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  22
@@ -435,27 +435,27 @@ The interrupt controller lets the DSP respond to 17 interrupts with minimum over
 
 Table 1.  Interrupt Priorities/Addresses
 
-| Interrupt                        | IMASK/ IRPTL   | Vector Address 1   |
-|----------------------------------|----------------|--------------------|
-| Emulator (NMI)- Highest Priority | NA             | NA                 |
-| Reset (NMI)                      | 0              | 0x00 0000          |
-| Power-Down (NMI)                 | 1              | 0x00 0020          |
-| Loop and PCStack                 | 2              | 0x00 0040          |
+| Interrupt | IMASK/ IRPTL | Vector Address 1 |
+| - | - | - |
+| Emulator (NMI)- Highest Priority | NA | NA |
+| Reset (NMI) | 0 | 0x00 0000 |
+| Power-Down (NMI) | 1 | 0x00 0020 |
+| Loop and PCStack | 2 | 0x00 0040 |
 
 Table 1.  Interrupt Priorities/Addresses  (Continued)
 
-| Interrupt               |   IMASK/ IRPTL | Vector Address 1   |
-|-------------------------|----------------|--------------------|
-| Emulation Kernel        |              3 | 0x00 0060          |
-| User Assigned Interrupt |              4 | 0x00 0080          |
-| User Assigned Interrupt |              5 | 0x00 00A0          |
-| User Assigned Interrupt |              6 | 0x00 00C0          |
-| User Assigned Interrupt |              7 | 0x00 00E0          |
-| User Assigned Interrupt |              8 | 0x00 0100          |
-| User Assigned Interrupt |              9 | 0x00 0120          |
-| User Assigned Interrupt |             10 | 0x00 0140          |
-| User Assigned Interrupt |             11 | 0x00 0160          |
-| User Assigned Interrupt |             12 | 0x00 0180          |
+| Interrupt | IMASK/ IRPTL | Vector Address 1 |
+| - | - | - |
+| Emulation Kernel | 3 | 0x00 0060 |
+| User Assigned Interrupt | 4 | 0x00 0080 |
+| User Assigned Interrupt | 5 | 0x00 00A0 |
+| User Assigned Interrupt | 6 | 0x00 00C0 |
+| User Assigned Interrupt | 7 | 0x00 00E0 |
+| User Assigned Interrupt | 8 | 0x00 0100 |
+| User Assigned Interrupt | 9 | 0x00 0120 |
+| User Assigned Interrupt | 10 | 0x00 0140 |
+| User Assigned Interrupt | 11 | 0x00 0160 |
+| User Assigned Interrupt | 12 | 0x00 0180 |
 
 ## /G33/G35/G28/G2f/G2c/G30/G2c/G31/G24/G35/G3c/G3/G37/G28/G26/G2b/G31/G2c/G26/G24/G2f/G3/G27/G24/G37/G24
 
@@ -465,39 +465,39 @@ For current information contact Analog Devices at 800/262-5643
 
 Table 1.  Interrupt Priorities/Addresses  (Continued)
 
-| Interrupt                                |   IMASK/ IRPTL | Vector Address 1   |
-|------------------------------------------|----------------|--------------------|
-| User Assigned Interrupt                  |             13 | 0x00 01A0          |
-| User Assigned Interrupt                  |             14 | 0x00 01C0          |
-| User Assigned Interrupt- Lowest Priority |             15 | 0x00 01E0          |
+| Interrupt | IMASK/ IRPTL | Vector Address 1 |
+| - | - | - |
+| User Assigned Interrupt | 13 | 0x00 01A0 |
+| User Assigned Interrupt | 14 | 0x00 01C0 |
+| User Assigned Interrupt- Lowest Priority | 15 | 0x00 01E0 |
 
 Table 2 shows the ID and priority at reset of each of the peripheral interrupts. T o assign the peripheral interrupts a different priority, applications write the new priority to their corresponding control bits (determined by their ID) in the Interrupt Priority Control register. The peripheral interrupt's position in the IMASK and IRPTL register and its vector address depend on its priority level, as shown in Table 1. Because the IMASK and IRPTL registers are limited to 16 bits, any peripheral interrupts assigned a priority level of 11 are aliased to the lowest priority bit position (15) in these registers and share vector address 0x00 01E0.
 
 Table 2.  Peripheral Interrupts and Priority at Reset
 
-| Interrupt                     |   ID |   Reset Priority |
-|-------------------------------|------|------------------|
-| Slave DMA/Host Port Interface |    0 |                0 |
-| SPORT0 Receive                |    1 |                1 |
-| SPORT0 Transmit               |    2 |                2 |
-| SPORT1 Receive                |    3 |                3 |
-| SPORT1 Transmit               |    4 |                4 |
-| SPORT2 Receive/SPI0           |    5 |                5 |
-| SPORT2 Transmit/SPI1          |    6 |                6 |
-| UARTReceive                   |    7 |                7 |
-| UARTTransmit                  |    8 |                8 |
-| Timer A                       |    9 |                9 |
-| Timer B                       |   10 |               10 |
-| TimerC                        |   11 |               11 |
+| Interrupt | ID | Reset Priority |
+| - | - | - |
+| Slave DMA/Host Port Interface | 0 | 0 |
+| SPORT0 Receive | 1 | 1 |
+| SPORT0 Transmit | 2 | 2 |
+| SPORT1 Receive | 3 | 3 |
+| SPORT1 Transmit | 4 | 4 |
+| SPORT2 Receive/SPI0 | 5 | 5 |
+| SPORT2 Transmit/SPI1 | 6 | 6 |
+| UARTReceive | 7 | 7 |
+| UARTTransmit | 8 | 8 |
+| Timer A | 9 | 9 |
+| Timer B | 10 | 10 |
+| TimerC | 11 | 11 |
 
 ADSP-2196
 
-| Table 2. Peripheral Interrupts and Priority at Reset   | Table 2. Peripheral Interrupts and Priority at Reset   | Table 2. Peripheral Interrupts and Priority at Reset   |
-|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|
-| Interrupt                                              | ID                                                     | Reset Priority                                         |
-| Programmable Flag 0 (any PFx)                          | 12                                                     | 11                                                     |
-| Programmable Flag 1 (any PFx)                          | 13                                                     | 11                                                     |
-| Memory DMAport                                         | 14                                                     | 11                                                     |
+| Table 2. Peripheral Interrupts and Priority at Reset | Table 2. Peripheral Interrupts and Priority at Reset | Table 2. Peripheral Interrupts and Priority at Reset |
+| - | - | - |
+| Interrupt | ID | Reset Priority |
+| Programmable Flag 0 (any PFx) | 12 | 11 |
+| Programmable Flag 1 (any PFx) | 13 | 11 |
+| Memory DMAport | 14 | 11 |
 
 Interrupt routines can either be nested with higher priority interrupts taking precedence or processed sequentially. Interrupts can be masked or unmasked with the IMASK register. Individual interrupt requests are logically ANDed with the bits in IMASK; the highest priority unmasked interrupt is then selected. The emulation, power-down, and reset interrupts are nonmaskable with the IMASK register, but software can use the DIS INT instruction to mask the power-down interrupt.
 
@@ -505,17 +505,17 @@ The Interrupt Control (ICNTL) register controls interrupt nesting and enables or
 
 Table 3.  Interrupt Control (ICNTL) Register Bits
 
-| Bit   | Description                 |
-|-------|-----------------------------|
-| 0-3   | Reserved                    |
-| 4     | Interrupt Nesting Enable    |
-| 5     | Global Interrupt Enable     |
-| 6     | Reserved                    |
-| 7     | MAC-Biased Rounding Enable  |
-| 8-9   | Reserved                    |
-| 10    | PCStack Interrupt Enable    |
-| 11    | Loop Stack Interrupt Enable |
-| 12-15 | Reserved                    |
+| Bit | Description |
+| - | - |
+| 0-3 | Reserved |
+| 4 | Interrupt Nesting Enable |
+| 5 | Global Interrupt Enable |
+| 6 | Reserved |
+| 7 | MAC-Biased Rounding Enable |
+| 8-9 | Reserved |
+| 10 | PCStack Interrupt Enable |
+| 11 | Loop Stack Interrupt Enable |
+| 12-15 | Reserved |
 
 The IRPTL register is used to force and clear interrupts. On-chip stacks preserve the processor status and are automatically maintained during interrupt handling. T o support interrupt, loop, and subroutine nesting, the PC stack is 33 levels deep, the loop stack is eight levels deep, and the status stack is 16 levels deep. T o prevent stack overflow, the
 
@@ -543,27 +543,27 @@ All DMA transfers use the DMA bus shown in the functional block diagram on page 
 
 Table 4.  I/O Bus Arbitration Priority
 
-| DMABus Master            | Arbitration Priority   |
-|--------------------------|------------------------|
-| SPORT0 ReceiveDMA        | 0-Highest              |
-| SPORT1 ReceiveDMA        | 1                      |
-| SPORT2 ReceiveDMA        | 2                      |
-| SPORT0 TransmitDMA       | 3                      |
-| SPORT1 TransmitDMA       | 4                      |
-| SPORT2 TransmitDMA       | 5                      |
-| SPI0 Receive/TransmitDMA | 6                      |
-| SPI1 Receive/TransmitDMA | 7                      |
+| DMABus Master | Arbitration Priority |
+| - | - |
+| SPORT0 ReceiveDMA | 0-Highest |
+| SPORT1 ReceiveDMA | 1 |
+| SPORT2 ReceiveDMA | 2 |
+| SPORT0 TransmitDMA | 3 |
+| SPORT1 TransmitDMA | 4 |
+| SPORT2 TransmitDMA | 5 |
+| SPI0 Receive/TransmitDMA | 6 |
+| SPI1 Receive/TransmitDMA | 7 |
 
 ## September 2001
 
 Table 4.  I/O Bus Arbitration Priority  (Continued)
 
-| DMABus Master   | Arbitration Priority   |
-|-----------------|------------------------|
-| UARTReceiveDMA  | 8                      |
-| UARTTransmitDMA | 9                      |
-| Host PortDMA    | 10                     |
-| MemoryDMA       | 11-Lowest              |
+| DMABus Master | Arbitration Priority |
+| - | - |
+| UARTReceiveDMA | 8 |
+| UARTTransmitDMA | 9 |
+| Host PortDMA | 10 |
+| MemoryDMA | 11-Lowest |
 
 ## Host Port
 
@@ -591,13 +591,13 @@ Two mode bits in the Host Port configuration register HPCR [7:6] define the func
 
 Table 5.  Host Port Acknowledge Mode Selection
 
-| Values Driven At Reset   | Values Driven At Reset   | HPCR [7:6] Initial Values   | HPCR [7:6] Initial Values   | Acknowledge Mode   |
-|--------------------------|--------------------------|-----------------------------|-----------------------------|--------------------|
-| HACK_P                   | HACK                     | Bit 7                       | Bit 6                       |                    |
-| 0                        | 0                        | 0                           | 1                           | Ready Mode         |
-| 0                        | 1                        | 0                           | 0                           | ACKMode            |
-| 1                        | 0                        | 0                           | 0                           | ACKMode            |
-| 1                        | 1                        | 0                           | 1                           | Ready Mode         |
+| Values Driven At Reset | Values Driven At Reset | HPCR [7:6] Initial Values | HPCR [7:6] Initial Values | Acknowledge Mode |
+| - | - | - | - | - |
+| HACK_P | HACK | Bit 7 | Bit 6 |  |
+| 0 | 0 | 0 | 1 | Ready Mode |
+| 0 | 1 | 0 | 0 | ACKMode |
+| 1 | 0 | 0 | 0 | ACKMode |
+| 1 | 1 | 0 | 1 | Ready Mode |
 
 The functional  modes selected  by  HPCR  [7:6]  are  as  follows (assuming active high signal):
 
@@ -840,16 +840,16 @@ The ADSP-2196 has seven mechanisms (listed in Table 6) for automatically loading
 
 Table 6.  Select Boot Mode (OPMODE, BMODE1, and BMODE0)
 
-|   BMODE1 |   BMODE0 | Function                                       |
-|----------|----------|------------------------------------------------|
-|        0 |        0 | Execute from external memory 16 bits (No Boot) |
-|        0 |        1 | Boot fromEPROM                                 |
-|        1 |        0 | Boot from Host                                 |
-|        1 |        1 | Reserved                                       |
-|        0 |        0 | Execute from external memory 8 bits (No Boot)  |
-|        0 |        1 | Boot fromUART                                  |
-|        1 |        0 | Boot from SPI, up to 4K bits                   |
-|        1 |        1 | Boot from SPI, >4K bits up to 512K bits        |
+| BMODE1 | BMODE0 | Function |
+| - | - | - |
+| 0 | 0 | Execute from external memory 16 bits (No Boot) |
+| 0 | 1 | Boot fromEPROM |
+| 1 | 0 | Boot from Host |
+| 1 | 1 | Reserved |
+| 0 | 0 | Execute from external memory 8 bits (No Boot) |
+| 0 | 1 | Boot fromUART |
+| 1 | 0 | Boot from SPI, up to 4K bits |
+| 1 | 1 | Boot from SPI, >4K bits up to 512K bits |
 
 ADSP-2196
 
@@ -1005,23 +1005,23 @@ For current information contact Analog Devices at 800/262-5643
 
 ADSP-2196
 
-| Pin                  | Type        | Function                                                                                                                                             |
-|----------------------|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
-| A21-0                | O/T         | External Port Address Bus                                                                                                                            |
-| D7-0                 | I/O/T       | External Port Data Bus, least significant 8 bits                                                                                                     |
-| D15 /PF15 /SPI1SEL7  | I/O/T I/O I | Data 15 (if 16-bit external bus)/Programmable Flags 15 (if 8-bit external bus)/SPI1 Slave Select output 7 (if 8-bit external bus, when SPI1 enabled) |
-| D14 /PF14 /SPI0SEL7  | I/O/T I/O I | Data 14 (if 16-bit external bus)/Programmable Flags 14 (if 8-bit external bus)/SPI0 Slave Select output 7 (if 8-bit external bus, when SPI0 enabled) |
-| D13 /PF12 /SPI1SEL6  | I/O/T I/O I | Data 13 (if 16-bit external bus)/Programmable Flags 13 (if 8-bit external bus)/SPI1 Slave Select output 6 (if 8-bit external bus, when SPI1 enabled) |
-| D12 /PF12 /SPI0SEL6  | I/O/T I/O I | Data 12 (if 16-bit external bus)/Programmable Flags 12 (if 8-bit external bus)/SPI0 Slave Select output 6 (if 8-bit external bus, when SPI0 enabled) |
-| D11 /PF11 /SPI1SEL5  | I/O/T I/O I | Data 11 (if 16-bit external bus)/Programmable Flags 11 (if 8-bit external bus)/SPI1 Slave Select output 5 (if 8-bit external bus, when SPI1 enabled) |
-| D10 /PF10 /SPI0SEL5  | I/O/T I/O I | Data 10 (if 16-bit external bus)/Programmable Flags 10 (if 8-bit external bus)/SPI0 Slave Select output 5 (if 8-bit external bus, when SPI0 enabled) |
-| D9 /PF9 /SPI1SEL4    | I/O/T I/O I | Data9(if 16-bit external bus)/ProgrammableFlags 9(if 8-bit external bus)/SPI1 Slave Select output 4 (if 8-bit external bus, when SPI1 enabled)       |
-| D8 /PF8 /SPI0SEL4    | I/O/T I/O I | Data8(if 16-bit external bus)/ProgrammableFlags 8(if 8-bit external bus)/SPI0 Slave Select output 4 (if 8-bit external bus, when SPI0 enabled)       |
-| PF7 /SPI1SEL3 /DF    | I/O/T I I   | Programmable Flags 7/SPI1 Slave Select output 3 (when SPI0 enabled)/Divisor Frequency (divisor select for PLL input during boot)                     |
-| PF6 /SPI0SEL3 /MSEL6 | I/O/T I I   | Programmable Flags 6/SPI0 Slave Select output 3 (when SPI0 enabled)/Multiplier Select 6 (during boot)                                                |
-| PF5 /SPI1SEL2 /MSEL5 | I/O/T I I   | Programmable Flags 5/SPI1 Slave Select output 2 (when SPI0 enabled)/Multiplier Select 5 (during boot)                                                |
-| PF4 /SPI0SEL2 /MSEL4 | I/O/T I I   | Programmable Flags 4/SPI0 Slave Select output 2 (when SPI0 enabled)/Multiplier Select 4 (during boot)                                                |
-| PF3 /SPI1SEL1 /MSEL3 | I/O/T I I   | Programmable Flags 3/SPI1 Slave Select output 1 (when SPI0 enabled)/Multiplier Select 3 (during boot)                                                |
+| Pin | Type | Function |
+| - | - | - |
+| A21-0 | O/T | External Port Address Bus |
+| D7-0 | I/O/T | External Port Data Bus, least significant 8 bits |
+| D15 /PF15 /SPI1SEL7 | I/O/T I/O I | Data 15 (if 16-bit external bus)/Programmable Flags 15 (if 8-bit external bus)/SPI1 Slave Select output 7 (if 8-bit external bus, when SPI1 enabled) |
+| D14 /PF14 /SPI0SEL7 | I/O/T I/O I | Data 14 (if 16-bit external bus)/Programmable Flags 14 (if 8-bit external bus)/SPI0 Slave Select output 7 (if 8-bit external bus, when SPI0 enabled) |
+| D13 /PF12 /SPI1SEL6 | I/O/T I/O I | Data 13 (if 16-bit external bus)/Programmable Flags 13 (if 8-bit external bus)/SPI1 Slave Select output 6 (if 8-bit external bus, when SPI1 enabled) |
+| D12 /PF12 /SPI0SEL6 | I/O/T I/O I | Data 12 (if 16-bit external bus)/Programmable Flags 12 (if 8-bit external bus)/SPI0 Slave Select output 6 (if 8-bit external bus, when SPI0 enabled) |
+| D11 /PF11 /SPI1SEL5 | I/O/T I/O I | Data 11 (if 16-bit external bus)/Programmable Flags 11 (if 8-bit external bus)/SPI1 Slave Select output 5 (if 8-bit external bus, when SPI1 enabled) |
+| D10 /PF10 /SPI0SEL5 | I/O/T I/O I | Data 10 (if 16-bit external bus)/Programmable Flags 10 (if 8-bit external bus)/SPI0 Slave Select output 5 (if 8-bit external bus, when SPI0 enabled) |
+| D9 /PF9 /SPI1SEL4 | I/O/T I/O I | Data9(if 16-bit external bus)/ProgrammableFlags 9(if 8-bit external bus)/SPI1 Slave Select output 4 (if 8-bit external bus, when SPI1 enabled) |
+| D8 /PF8 /SPI0SEL4 | I/O/T I/O I | Data8(if 16-bit external bus)/ProgrammableFlags 8(if 8-bit external bus)/SPI0 Slave Select output 4 (if 8-bit external bus, when SPI0 enabled) |
+| PF7 /SPI1SEL3 /DF | I/O/T I I | Programmable Flags 7/SPI1 Slave Select output 3 (when SPI0 enabled)/Divisor Frequency (divisor select for PLL input during boot) |
+| PF6 /SPI0SEL3 /MSEL6 | I/O/T I I | Programmable Flags 6/SPI0 Slave Select output 3 (when SPI0 enabled)/Multiplier Select 6 (during boot) |
+| PF5 /SPI1SEL2 /MSEL5 | I/O/T I I | Programmable Flags 5/SPI1 Slave Select output 2 (when SPI0 enabled)/Multiplier Select 5 (during boot) |
+| PF4 /SPI0SEL2 /MSEL4 | I/O/T I I | Programmable Flags 4/SPI0 Slave Select output 2 (when SPI0 enabled)/Multiplier Select 4 (during boot) |
+| PF3 /SPI1SEL1 /MSEL3 | I/O/T I I | Programmable Flags 3/SPI1 Slave Select output 1 (when SPI0 enabled)/Multiplier Select 3 (during boot) |
 
 ## ADSP-2196
 
@@ -1033,35 +1033,35 @@ Table 7.  Pin Descriptions  (Continued)
 
 ## September 2001
 
-| Pin                  | Type      | Function                                                                                              |
-|----------------------|-----------|-------------------------------------------------------------------------------------------------------|
+| Pin | Type | Function |
+| - | - | - |
 | PF2 /SPI0SEL1 /MSEL2 | I/O/T I I | Programmable Flags 2/SPI0 Slave Select output 1 (when SPI0 enabled)/Multiplier Select 2 (during boot) |
-| PF1 /SPISS1 /MSEL1   | I/O/T I I | Programmable Flags 1/SPI1 Slave Select input (when SPI1 enabled)/Multiplier Select 1 (during boot)    |
-| PF0 /SPISS0 /MSEL0   | I/O/T I I | Programmable Flags 0/SPI0 Slave Select input (when SPI0 enabled)/Multiplier Select 0 (during boot)    |
-| RD                   | O/T       | External Port Read Strobe                                                                             |
-| WR                   | O/T       | External Port Write Strobe                                                                            |
-| ACK                  | I         | External Port Access Ready Acknowledge                                                                |
-| BMS                  | O/T       | External Port Boot Space Select                                                                       |
-| IOMS                 | O/T       | External Port IO Space Select                                                                         |
-| MS3-0                | O/T       | External Port Memory Space Selects                                                                    |
-| BR                   | I         | External Port Bus Request                                                                             |
-| BG                   | O         | External Port Bus Grant                                                                               |
-| BGH                  | O         | External Port Bus Grant Hang                                                                          |
-| HAD15-0              | I/O/T     | Host Port Multiplexed Address and Data Bus                                                            |
-| HA16                 | I         | Host Port MSBof Address Bus                                                                           |
-| HACK_P               | I         | Host Port ACKPolarity                                                                                 |
-| HRD                  | I         | Host Port Read Strobe                                                                                 |
-| HWR                  | I         | Host Port Write Strobe                                                                                |
-| HACK                 | O         | Host Port Access Ready Acknowledge                                                                    |
-| HALE                 | I         | Host Port Address Latch Strobe or Address Cycle Control                                               |
-| HCMS                 | I         | Host Port Internal Memory-Internal I/O Memory-Boot Memory Select                                      |
-| HCIOMS               | I         | Host Port Internal I/O Memory Select                                                                  |
-| CLKIN                | I         | Clock Input/Oscillator input                                                                          |
-| XTAL                 | O         | Oscillator output                                                                                     |
-| BMODE1-0             | I         | Boot Mode 1-0. TheBMODE1and BMODE0pins have 85 k Ω internal pull-up resistors.                        |
-| OPMODE               | I         | Operating Mode. The OPMODEpin has a 85 k Ω internal pull-up resistor.                                 |
-| CLKOUT               | O         | Clock Output                                                                                          |
-| BYPASS               | I         | Phase-Lock-Loop (PLL) Bypass mode. The BYPASS pin has a 85 k Ω internal pull-up resistor.             |
+| PF1 /SPISS1 /MSEL1 | I/O/T I I | Programmable Flags 1/SPI1 Slave Select input (when SPI1 enabled)/Multiplier Select 1 (during boot) |
+| PF0 /SPISS0 /MSEL0 | I/O/T I I | Programmable Flags 0/SPI0 Slave Select input (when SPI0 enabled)/Multiplier Select 0 (during boot) |
+| RD | O/T | External Port Read Strobe |
+| WR | O/T | External Port Write Strobe |
+| ACK | I | External Port Access Ready Acknowledge |
+| BMS | O/T | External Port Boot Space Select |
+| IOMS | O/T | External Port IO Space Select |
+| MS3-0 | O/T | External Port Memory Space Selects |
+| BR | I | External Port Bus Request |
+| BG | O | External Port Bus Grant |
+| BGH | O | External Port Bus Grant Hang |
+| HAD15-0 | I/O/T | Host Port Multiplexed Address and Data Bus |
+| HA16 | I | Host Port MSBof Address Bus |
+| HACK_P | I | Host Port ACKPolarity |
+| HRD | I | Host Port Read Strobe |
+| HWR | I | Host Port Write Strobe |
+| HACK | O | Host Port Access Ready Acknowledge |
+| HALE | I | Host Port Address Latch Strobe or Address Cycle Control |
+| HCMS | I | Host Port Internal Memory-Internal I/O Memory-Boot Memory Select |
+| HCIOMS | I | Host Port Internal I/O Memory Select |
+| CLKIN | I | Clock Input/Oscillator input |
+| XTAL | O | Oscillator output |
+| BMODE1-0 | I | Boot Mode 1-0. TheBMODE1and BMODE0pins have 85 k Ω internal pull-up resistors. |
+| OPMODE | I | Operating Mode. The OPMODEpin has a 85 k Ω internal pull-up resistor. |
+| CLKOUT | O | Clock Output |
+| BYPASS | I | Phase-Lock-Loop (PLL) Bypass mode. The BYPASS pin has a 85 k Ω internal pull-up resistor. |
 
 ## /G33/G35/G28/G2f/G2c/G30/G2c/G31/G24/G35/G3c/G3/G37/G28/G26/G2b/G31/G2c/G26/G24/G2f/G3/G27/G24/G37/G24
 
@@ -1071,35 +1071,35 @@ For current information contact Analog Devices at 800/262-5643
 
 ADSP-2196
 
-| Table 7. Pin Descriptions (Continued)   | Table 7. Pin Descriptions (Continued)   | Table 7. Pin Descriptions (Continued)                                                                                                                                                                                                                 |
-|-----------------------------------------|-----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Pin                                     | Type                                    | Function                                                                                                                                                                                                                                              |
-| RCLK1-0                                 | I/O/T                                   | SPORT1-0 Receive Clock                                                                                                                                                                                                                                |
-| RCLK2/SCK1                              | I/O/T                                   | SPORT2 Receive Clock/SPI1 Serial Clock                                                                                                                                                                                                                |
-| RFS1-0                                  | I/O/T                                   | SPORT1-0 Receive Frame Sync                                                                                                                                                                                                                           |
-| RFS2/MOSI1                              | I/O/T                                   | SPORT2 Receive Frame Sync/SPI1 Master-Output, Slave-Input data                                                                                                                                                                                        |
-| TCLK1-0                                 | I/O/T                                   | SPORT1-0 Transmit Clock                                                                                                                                                                                                                               |
-| TCLK2/SCK0                              | I/O/T                                   | SPORT2 Transmit Clock/SPI0 Serial Clock                                                                                                                                                                                                               |
-| TFS1-0                                  | I/O/T                                   | SPORT1-0 Transmit Frame Sync                                                                                                                                                                                                                          |
-| TFS2/MOSI0                              | I/O/T                                   | SPORT2 Transmit Frame Sync/SPI0 Master-Output, Slave-Input data                                                                                                                                                                                       |
-| DR1-0                                   | I/T                                     | SPORT1-0 Serial Data Receive                                                                                                                                                                                                                          |
-| DR2/MISO1                               | I/O/T                                   | SPORT2 Serial Data Receive/SPI1 Master-Input, Slave-Output data                                                                                                                                                                                       |
-| DT1-0                                   | O/T                                     | SPORT1-0 Serial Data Transmit                                                                                                                                                                                                                         |
-| DT2/MISO0                               | I/O/T                                   | SPORT2 Serial Data Transmit/SPI0 Master-Input, Slave-Output data                                                                                                                                                                                      |
-| TMR2-0                                  | I/O/T                                   | Timer output or capture                                                                                                                                                                                                                               |
-| RXD                                     | I                                       | UARTSerial Receive Data                                                                                                                                                                                                                               |
-| TXD                                     | O                                       | UARTSerial Transmit Data                                                                                                                                                                                                                              |
-| RESET                                   | I                                       | ProcessorReset.ResetstheADSP-2196toaknownstateandbeginsexecutionattheprogram memory location specified by the hardware reset vector address. The RESETinput must be asserted (low) at power-up. The RESET pin has a 85 k Ω internal pull-up resistor. |
-| TCK                                     | I                                       | Test Clock (JTAG). Provides a clock for JTAG boundary scan. The TCKpin has a 85 k Ω internal pull-up resistor.                                                                                                                                        |
-| TMS                                     | I                                       | Test ModeSelect (JTAG). Used to control the test state machine.TheTMSpinhas a 85 k Ω internal pull-up resistor.                                                                                                                                       |
-| TDI                                     | I                                       | Test Data Input (JTAG). Provides serial data for the boundary scan logic. The TDI pin has a 85 k Ω internal pull-up resistor.                                                                                                                         |
-| TDO                                     | O                                       | Test Data Output (JTAG). Serial scan output of the boundary scan path.                                                                                                                                                                                |
-| TRST                                    | I                                       | Test Reset (JTAG). Resets the test state machine. TRSTmust be asserted (pulsed low) after power-up or held low for proper operation of the ADSP-2196. The TRSTpin has a 65 k Ω internal pull-down resistor.                                           |
-| EMU                                     | O                                       | Emulation Status (JTAG). Must be connected to the ADSP-2196 emulator target board connector only.                                                                                                                                                     |
-| V DDINT                                 | P                                       | Core Power Supply. Nominally 2.5 Vdc and supplies the DSP's core processor. (four pins).                                                                                                                                                              |
-| V DDEXT                                 | P                                       | I/O Power Supply; Nominally 3.3 Vdc. (nine pins).                                                                                                                                                                                                     |
-| GND                                     | G                                       | Power Supply Return. (twelve pins).                                                                                                                                                                                                                   |
-| NC                                      |                                         | Do Not Connect. Reserved pins that must be left open and unconnected.                                                                                                                                                                                 |
+| Table 7. Pin Descriptions (Continued) | Table 7. Pin Descriptions (Continued) | Table 7. Pin Descriptions (Continued) |
+| - | - | - |
+| Pin | Type | Function |
+| RCLK1-0 | I/O/T | SPORT1-0 Receive Clock |
+| RCLK2/SCK1 | I/O/T | SPORT2 Receive Clock/SPI1 Serial Clock |
+| RFS1-0 | I/O/T | SPORT1-0 Receive Frame Sync |
+| RFS2/MOSI1 | I/O/T | SPORT2 Receive Frame Sync/SPI1 Master-Output, Slave-Input data |
+| TCLK1-0 | I/O/T | SPORT1-0 Transmit Clock |
+| TCLK2/SCK0 | I/O/T | SPORT2 Transmit Clock/SPI0 Serial Clock |
+| TFS1-0 | I/O/T | SPORT1-0 Transmit Frame Sync |
+| TFS2/MOSI0 | I/O/T | SPORT2 Transmit Frame Sync/SPI0 Master-Output, Slave-Input data |
+| DR1-0 | I/T | SPORT1-0 Serial Data Receive |
+| DR2/MISO1 | I/O/T | SPORT2 Serial Data Receive/SPI1 Master-Input, Slave-Output data |
+| DT1-0 | O/T | SPORT1-0 Serial Data Transmit |
+| DT2/MISO0 | I/O/T | SPORT2 Serial Data Transmit/SPI0 Master-Input, Slave-Output data |
+| TMR2-0 | I/O/T | Timer output or capture |
+| RXD | I | UARTSerial Receive Data |
+| TXD | O | UARTSerial Transmit Data |
+| RESET | I | ProcessorReset.ResetstheADSP-2196toaknownstateandbeginsexecutionattheprogram memory location specified by the hardware reset vector address. The RESETinput must be asserted (low) at power-up. The RESET pin has a 85 k Ω internal pull-up resistor. |
+| TCK | I | Test Clock (JTAG). Provides a clock for JTAG boundary scan. The TCKpin has a 85 k Ω internal pull-up resistor. |
+| TMS | I | Test ModeSelect (JTAG). Used to control the test state machine.TheTMSpinhas a 85 k Ω internal pull-up resistor. |
+| TDI | I | Test Data Input (JTAG). Provides serial data for the boundary scan logic. The TDI pin has a 85 k Ω internal pull-up resistor. |
+| TDO | O | Test Data Output (JTAG). Serial scan output of the boundary scan path. |
+| TRST | I | Test Reset (JTAG). Resets the test state machine. TRSTmust be asserted (pulsed low) after power-up or held low for proper operation of the ADSP-2196. The TRSTpin has a 65 k Ω internal pull-down resistor. |
+| EMU | O | Emulation Status (JTAG). Must be connected to the ADSP-2196 emulator target board connector only. |
+| V DDINT | P | Core Power Supply. Nominally 2.5 Vdc and supplies the DSP's core processor. (four pins). |
+| V DDEXT | P | I/O Power Supply; Nominally 3.3 Vdc. (nine pins). |
+| GND | G | Power Supply Return. (twelve pins). |
+| NC |  | Do Not Connect. Reserved pins that must be left open and unconnected. |
 
 ## ADSP-2196 SPECIFICATIONS
 
@@ -1109,28 +1109,28 @@ For current information contact Analog Devices at 800/262-5643
 
 ## RECOMMENDED OPERATING CONDITIONS
 
-| Parameter   | Description 1                              | Min   | Max     | Unit   |
-|-------------|--------------------------------------------|-------|---------|--------|
-| V DDINT     | Internal (Core) Supply Voltage             | 2.37  | 2.63    | V      |
-| V DDEXT     | External (I/O) Supply Voltage              | TBD   | 3.6     | V      |
-| V IH1       | High Level Input Voltage 2 ,@V DDINT = max | 2.0   | V DDEXT | V      |
-| V IH2       | High Level Input Voltage 3 ,@V DDINT = max | 2.2   | V DDEXT | V      |
-| V IL        | Low Level Input Voltage 2 ,@V DDINT = min  | -0.3  | 0.6     | V      |
-| T AMB       | Ambient Operating Temperature              | 0     | 70      | ºC     |
+| Parameter | Description 1 | Min | Max | Unit |
+| - | - | - | - | - |
+| V DDINT | Internal (Core) Supply Voltage | 2.37 | 2.63 | V |
+| V DDEXT | External (I/O) Supply Voltage | TBD | 3.6 | V |
+| V IH1 | High Level Input Voltage 2 ,@V DDINT = max | 2.0 | V DDEXT | V |
+| V IH2 | High Level Input Voltage 3 ,@V DDINT = max | 2.2 | V DDEXT | V |
+| V IL | Low Level Input Voltage 2 ,@V DDINT = min | -0.3 | 0.6 | V |
+| T AMB | Ambient Operating Temperature | 0 | 70 | ºC |
 
 ## ELECTRICAL CHARACTERISTICS
 
-| Parameter 1   | Description                   | Test Conditions                 | Min   | Typical   | Max   | Unit   |
-|---------------|-------------------------------|---------------------------------|-------|-----------|-------|--------|
-| V OH          | High Level Output Voltage 2   | @V DDEXT = min, I OH = -0.5mA   | 2.4   |           |       | V      |
-| V OL          | Low Level Output Voltage 2    | @V DDEXT = min, I OL = 2.0mA    |       |           | 0.4   | V      |
-| I IH          | High Level Input Current 3, 4 | @V DDEXT = max, V IN =V DD max  |       |           | TBD   | µA     |
-| I IL          | Low Level Input Current 2     | @V DDEXT = max, V IN =0V        |       |           | TBD   | µA     |
-| I INP         | High Level Input Current 5    | @V DDEXT = max, V IN = V DD max |       |           | TBD   | µA     |
-| I ILP         | Low Level Input Current 3     | @V DDEXT = max, V IN =0V        |       |           | TBD   | µA     |
-| I OZH         | Three-State Leakage Current 6 | @V DDEXT = max, V IN =V DD max  |       |           | 10    | µA     |
-| I OZL         | Three-State Leakage Current 5 | @V DDEXT = max, V IN =0V        |       |           | 10    | µA     |
-| I DD-IDLE1    | Supply Current (Core) Idle1   | PLLEnabled,CCLK = 160 MHz 7     |       |           |       | mA     |
+| Parameter 1 | Description | Test Conditions | Min | Typical | Max | Unit |
+| - | - | - | - | - | - | - |
+| V OH | High Level Output Voltage 2 | @V DDEXT = min, I OH = -0.5mA | 2.4 |  |  | V |
+| V OL | Low Level Output Voltage 2 | @V DDEXT = min, I OL = 2.0mA |  |  | 0.4 | V |
+| I IH | High Level Input Current 3, 4 | @V DDEXT = max, V IN =V DD max |  |  | TBD | µA |
+| I IL | Low Level Input Current 2 | @V DDEXT = max, V IN =0V |  |  | TBD | µA |
+| I INP | High Level Input Current 5 | @V DDEXT = max, V IN = V DD max |  |  | TBD | µA |
+| I ILP | Low Level Input Current 3 | @V DDEXT = max, V IN =0V |  |  | TBD | µA |
+| I OZH | Three-State Leakage Current 6 | @V DDEXT = max, V IN =V DD max |  |  | 10 | µA |
+| I OZL | Three-State Leakage Current 5 | @V DDEXT = max, V IN =0V |  |  | 10 | µA |
+| I DD-IDLE1 | Supply Current (Core) Idle1 | PLLEnabled,CCLK = 160 MHz 7 |  |  |  | mA |
 
 September 2001
 
@@ -1142,15 +1142,15 @@ For current information contact Analog Devices at 800/262-5643
 
 ## ELECTRICAL CHARACTERISTICS  (CONTINUED)
 
-| Parameter 1      | Description                   | Test Conditions                           | Min   | Typical   | Max   | Unit   |
-|------------------|-------------------------------|-------------------------------------------|-------|-----------|-------|--------|
-| I DD-IDLE2       | Supply Current (Core) Idle2   | PLLEnabled,HCLK = 80 MHz, CCLK Disabled 7 |       | 1         |       | mA     |
-| I DD-TYPICAL     | Supply Current (Core) Typical | HCLK=80MHz, CCLK=160 MHz 7,8              |       | 184       |       | mA     |
-| I DD-PEAK        | Supply Current (Core) Peak    | HCLK=80MHz, CCLK=160 MHz 7,8              |       | 215       |       | mA     |
-| I DD-PERIPHERAL1 | Supply Current (Peripheral)   | PLL Enabled, Core, HCLKDisabled 7         |       | 5         |       | mA     |
-| I DD-PERIPHERAL2 | Supply Current (Peripheral)   | HCLK=80MHz 7                              |       | 60        |       | mA     |
-| I DD-POWERDOWN   | Supply Current                | PLL, Core, HCLK, CLKIN Disabled 7         |       | 100       |       | µA     |
-| C IN             | Input Capacitance 9, 10       | f IN = 1 MHz, T CASE = 25°C, V IN = 2.5 V |       |           | TBD   | pF     |
+| Parameter 1 | Description | Test Conditions | Min | Typical | Max | Unit |
+| - | - | - | - | - | - | - |
+| I DD-IDLE2 | Supply Current (Core) Idle2 | PLLEnabled,HCLK = 80 MHz, CCLK Disabled 7 |  | 1 |  | mA |
+| I DD-TYPICAL | Supply Current (Core) Typical | HCLK=80MHz, CCLK=160 MHz 7,8 |  | 184 |  | mA |
+| I DD-PEAK | Supply Current (Core) Peak | HCLK=80MHz, CCLK=160 MHz 7,8 |  | 215 |  | mA |
+| I DD-PERIPHERAL1 | Supply Current (Peripheral) | PLL Enabled, Core, HCLKDisabled 7 |  | 5 |  | mA |
+| I DD-PERIPHERAL2 | Supply Current (Peripheral) | HCLK=80MHz 7 |  | 60 |  | mA |
+| I DD-POWERDOWN | Supply Current | PLL, Core, HCLK, CLKIN Disabled 7 |  | 100 |  | µA |
+| C IN | Input Capacitance 9, 10 | f IN = 1 MHz, T CASE = 25°C, V IN = 2.5 V |  |  | TBD | pF |
 
 ADSP-2196
 
@@ -1162,18 +1162,18 @@ For current information contact Analog Devices at 800/262-5643
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| V DDINT Internal (Core) Supply Voltage 1,2 .......-0.3 to 3.0V          |
-|-------------------------------------------------------------------------|
-| V DDEXT External (I/O) Supply Voltage ............-0.3 to 4.6V          |
-| V IL -V IH Input Voltage ......................-0.5 toV DDEXT +0.5V     |
-| V OL -V OH Output Voltage Swing........-0.5 toV DDEXT +0.5V             |
+| V DDINT Internal (Core) Supply Voltage 1,2 .......-0.3 to 3.0V |
+| - |
+| V DDEXT External (I/O) Supply Voltage ............-0.3 to 4.6V |
+| V IL -V IH Input Voltage ......................-0.5 toV DDEXT +0.5V |
+| V OL -V OH Output Voltage Swing........-0.5 toV DDEXT +0.5V |
 | C L Load Capacitance............................................ 200 pF |
 | t CCLK Core Clock Period........................................6.25 ns |
-| f CCLK Core Clock Frequency.............................. 160MHz        |
-| t HCLK Peripheral Clock Period...................................10 ns  |
-| f HCLK Peripheral Clock Frequency...................... 100MHz          |
-| T STORE Storage Temperature Range ..............-65 to 150ºC            |
-| T LEAD Lead Temperature (5 seconds)...................... 185ºC         |
+| f CCLK Core Clock Frequency.............................. 160MHz |
+| t HCLK Peripheral Clock Period...................................10 ns |
+| f HCLK Peripheral Clock Frequency...................... 100MHz |
+| T STORE Storage Temperature Range ..............-65 to 150ºC |
+| T LEAD Lead Temperature (5 seconds)...................... 185ºC |
 
 ## ESD SENSITIVITY
 
@@ -1201,18 +1201,18 @@ Table 8 and Figure 11 describe clock and reset operations. Per V DDINT Internal 
 
 Table 8.  Clock In and Clock Out Cycle Timing
 
-| Parameter                | Description                                      | Min                      | Max                      | Unit                     |
-|--------------------------|--------------------------------------------------|--------------------------|--------------------------|--------------------------|
-| Switching Characteristic | Switching Characteristic                         | Switching Characteristic | Switching Characteristic | Switching Characteristic |
-| t CKOD                   | CLKOUTdelay from CLKIN                           | 0                        | 5.8                      | ns                       |
-| t CKO                    | CLKOUTperiod 1                                   | 10                       |                          | ns                       |
-| Timing Requirements      | Timing Requirements                              | Timing Requirements      | Timing Requirements      | Timing Requirements      |
-| t CK                     | CLKINperiod 2,3                                  | 6.25                     | 200                      | ns                       |
-| t CKL                    | CLKINlow pulse                                   | 2.2                      |                          | ns                       |
-| t CKH                    | CLKINhigh pulse                                  | 2.2                      |                          | ns                       |
-| t WRST                   | RESET asserted pulsewidth low                    | 200t CLKOUT              |                          | ns                       |
-| t MSLS                   | MSELx/BYPASS stable before RESETasserted setup   | 160                      |                          | µs                       |
-| t MSLH                   | MSELx/BYPASS stable after RESET de-asserted hold | 1000                     |                          | ns                       |
+| Parameter | Description | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristic | Switching Characteristic | Switching Characteristic | Switching Characteristic | Switching Characteristic |
+| t CKOD | CLKOUTdelay from CLKIN | 0 | 5.8 | ns |
+| t CKO | CLKOUTperiod 1 | 10 |  | ns |
+| Timing Requirements | Timing Requirements | Timing Requirements | Timing Requirements | Timing Requirements |
+| t CK | CLKINperiod 2,3 | 6.25 | 200 | ns |
+| t CKL | CLKINlow pulse | 2.2 |  | ns |
+| t CKH | CLKINhigh pulse | 2.2 |  | ns |
+| t WRST | RESET asserted pulsewidth low | 200t CLKOUT |  | ns |
+| t MSLS | MSELx/BYPASS stable before RESETasserted setup | 160 |  | µs |
+| t MSLH | MSELx/BYPASS stable after RESET de-asserted hold | 1000 |  | ns |
 
 Figure 11.  Clock In and Clock Out Cycle Timing
 
@@ -1232,13 +1232,13 @@ Table 9 and Figure 12 describe programmable flag operations.
 
 Table 9.  Programmable Flags Cycle Timing
 
-| Parameter                | Description                           | Min   | Max   | Unit   |
-|--------------------------|---------------------------------------|-------|-------|--------|
-| Switching Characteristic | Switching Characteristic              |       |       |        |
-| t DFO                    | Flag output delay with respect toHCLK |       | 3     | ns     |
-| t HFO                    | Flag output hold after HCLKhigh       | TBD   | TBD   | ns     |
-| Timing Requirement       | Timing Requirement                    |       |       |        |
-| t HFI                    | Flag input hold is asynchronous       | 3     |       | ns     |
+| Parameter | Description | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristic | Switching Characteristic |  |  |  |
+| t DFO | Flag output delay with respect toHCLK |  | 3 | ns |
+| t HFO | Flag output hold after HCLKhigh | TBD | TBD | ns |
+| Timing Requirement | Timing Requirement |  |  |  |
+| t HFI | Flag input hold is asynchronous | 3 |  | ns |
 
 Figure 12.  Programmable Flags Cycle Timing
 
@@ -1258,10 +1258,10 @@ Table 10 and Figure 13 describe timer expired operations. The input signal is as
 
 Table 10.  Timer PWM\_OUT Cycle Timing
 
-| Parameter                | Description               | Min   | Max              | Unit   |
-|--------------------------|---------------------------|-------|------------------|--------|
-| Switching Characteristic | Switching Characteristic  |       |                  |        |
-| t HTO                    | Timer pulsewidth output 1 | 6.25  | (2 32 -1) cycles | ns     |
+| Parameter | Description | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristic | Switching Characteristic |  |  |  |
+| t HTO | Timer pulsewidth output 1 | 6.25 | (2 32 -1) cycles | ns |
 
 Figure 13.  Timer PWM\_OUT Cycle Timing
 
@@ -1283,24 +1283,24 @@ The external port lets systems extend read/write accesses in three ways: waitsta
 
 Table 11.  External Port Write Cycle Timing
 
-| Parameter                 | Description 1, 2, 3                                | Min                       | Max                       | Unit                      |
-|---------------------------|----------------------------------------------------|---------------------------|---------------------------|---------------------------|
-| Switching Characteristics | Switching Characteristics                          | Switching Characteristics | Switching Characteristics | Switching Characteristics |
-| t CWA                     | EMI 4 clock low to WRasserted delay                |                           | 2.8                       | ns                        |
-| t CSWS                    | Chip select asserted to WRde-asserted delay        | 4.3                       | 6.5                       | ns                        |
-| t AWS                     | Address valid to WRsetup and delay                 | 4.9                       | 7.0                       | ns                        |
-| t AKS                     | ACKasserted to EMI clock high delay                | 6.0                       |                           | ns                        |
-| t WSCS                    | WRde-asserted to chip select de-asserted           | 4.8                       | 7.0                       | ns                        |
-| t WSA                     | WRde-asserted to address invalid                   | 4.5                       | 6.6                       | ns                        |
-| t CWD                     | EMI clock low to WRde-asserted delay               | 2.5                       | 2.7                       | ns                        |
-| t WW                      | WRstrobe pulsewidth                                | t HCLK -0.5               |                           | ns                        |
-| t CDA                     | WRto data enable access delay                      | 1.5                       | 4.1                       | ns                        |
-| t CDD                     | WRto data disable access delay                     | 3.3                       | 7.4                       | ns                        |
-| t DSW                     | Data valid to WRde-asserted setup                  | t HCLK -1.4               | t HCLK +4.8               | ns                        |
-| t DHW                     | WRde-asserted to data invalid hold time; wt_hold=0 | 3.4                       | 7.4                       | ns                        |
-| t DHW                     | WRde-asserted to data invalid hold time; wt_hold=1 | t HCLK +3.4               | t HCLK +7.4               | ns                        |
-| Timing Requirement        | Timing Requirement                                 | Timing Requirement        | Timing Requirement        | Timing Requirement        |
-| t AKW                     | ACKstrobe pulsewidth                               | 10.0                      |                           | ns                        |
+| Parameter | Description 1, 2, 3 | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics | Switching Characteristics | Switching Characteristics | Switching Characteristics |
+| t CWA | EMI 4 clock low to WRasserted delay |  | 2.8 | ns |
+| t CSWS | Chip select asserted to WRde-asserted delay | 4.3 | 6.5 | ns |
+| t AWS | Address valid to WRsetup and delay | 4.9 | 7.0 | ns |
+| t AKS | ACKasserted to EMI clock high delay | 6.0 |  | ns |
+| t WSCS | WRde-asserted to chip select de-asserted | 4.8 | 7.0 | ns |
+| t WSA | WRde-asserted to address invalid | 4.5 | 6.6 | ns |
+| t CWD | EMI clock low to WRde-asserted delay | 2.5 | 2.7 | ns |
+| t WW | WRstrobe pulsewidth | t HCLK -0.5 |  | ns |
+| t CDA | WRto data enable access delay | 1.5 | 4.1 | ns |
+| t CDD | WRto data disable access delay | 3.3 | 7.4 | ns |
+| t DSW | Data valid to WRde-asserted setup | t HCLK -1.4 | t HCLK +4.8 | ns |
+| t DHW | WRde-asserted to data invalid hold time; wt_hold=0 | 3.4 | 7.4 | ns |
+| t DHW | WRde-asserted to data invalid hold time; wt_hold=1 | t HCLK +3.4 | t HCLK +7.4 | ns |
+| Timing Requirement | Timing Requirement | Timing Requirement | Timing Requirement | Timing Requirement |
+| t AKW | ACKstrobe pulsewidth | 10.0 |  | ns |
 
 September 2001
 
@@ -1328,25 +1328,25 @@ Table 12 and Figure 15 describe external port read operations. For additional in
 
 Table 12.  External Port Read Cycle Timing
 
-| Parameter                 | Description 1, 2, 3                            | Min                       | Max                       | Unit                      |
-|---------------------------|------------------------------------------------|---------------------------|---------------------------|---------------------------|
-| Switching Characteristics | Switching Characteristics                      | Switching Characteristics | Switching Characteristics | Switching Characteristics |
-| t CRA                     | EMI 4 clock low to RDasserted delay            |                           | 2.8                       | ns                        |
-| t CSRS                    | Chip select asserted to RDasserted delay       | 4.3                       | 6.5                       | ns                        |
-| t ARS                     | Address valid to RDsetup and delay             | 4.9                       | 7.0                       | ns                        |
-| t AKS                     | ACKasserted to EMI clock high delay            | 6.0                       |                           | ns                        |
-| t CRD                     | EMI clock low to RDde-asserted delay           | 2.5                       | 2.7                       | ns                        |
-| t RSCS                    | RDde-asserted to chip select de-asserted setup | 4.8                       | 7.0                       | ns                        |
-| t RW                      | RDstrobe pulsewidth                            | t HCLK -0.5               |                           | ns                        |
-| t RSA                     | RDde-asserted to address invalid setup         | 4.5                       | 6.6                       | ns                        |
-| Timing Requirements       | Timing Requirements                            | Timing Requirements       | Timing Requirements       | Timing Requirements       |
-| t AKW                     | ACKstrobe pulsewidth                           | 10.0                      |                           | ns                        |
-| t CDA                     | RDto data enable access delay                  | 0.0                       |                           | ns                        |
-| t RDA                     | RDasserted to data access setup                |                           | t HCLK -5.5               | ns                        |
-| t ADA                     | Address valid to data access setup             |                           | t HCLK -0.2               | ns                        |
-| t SDA                     | Chip select asserted to data access setup      |                           | t HCLK -0.6               | ns                        |
-| t SD                      | Data valid to RDde-asserted setup              | 1.8                       |                           | ns                        |
-| t HRD                     | RDde-asserted to data invalid hold             | 0.0                       |                           | ns                        |
+| Parameter | Description 1, 2, 3 | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics | Switching Characteristics | Switching Characteristics | Switching Characteristics |
+| t CRA | EMI 4 clock low to RDasserted delay |  | 2.8 | ns |
+| t CSRS | Chip select asserted to RDasserted delay | 4.3 | 6.5 | ns |
+| t ARS | Address valid to RDsetup and delay | 4.9 | 7.0 | ns |
+| t AKS | ACKasserted to EMI clock high delay | 6.0 |  | ns |
+| t CRD | EMI clock low to RDde-asserted delay | 2.5 | 2.7 | ns |
+| t RSCS | RDde-asserted to chip select de-asserted setup | 4.8 | 7.0 | ns |
+| t RW | RDstrobe pulsewidth | t HCLK -0.5 |  | ns |
+| t RSA | RDde-asserted to address invalid setup | 4.5 | 6.6 | ns |
+| Timing Requirements | Timing Requirements | Timing Requirements | Timing Requirements | Timing Requirements |
+| t AKW | ACKstrobe pulsewidth | 10.0 |  | ns |
+| t CDA | RDto data enable access delay | 0.0 |  | ns |
+| t RDA | RDasserted to data access setup |  | t HCLK -5.5 | ns |
+| t ADA | Address valid to data access setup |  | t HCLK -0.2 | ns |
+| t SDA | Chip select asserted to data access setup |  | t HCLK -0.6 | ns |
+| t SD | Data valid to RDde-asserted setup | 1.8 |  | ns |
+| t HRD | RDde-asserted to data invalid hold | 0.0 |  | ns |
 
 September 2001
 
@@ -1374,18 +1374,18 @@ Table 13 and Figure 16 describe external port bus request and bus grant operatio
 
 Table 13.  External Port Bus Request and Grant Cycle Timing
 
-| Parameter                 | Description 1, 2, 3                           | Min   | Max   | Unit   |
-|---------------------------|-----------------------------------------------|-------|-------|--------|
-| Switching Characteristics | Switching Characteristics                     |       |       |        |
-| t SD                      | CLKOUThigh to xMS, address, and RD/WR disable |       | 4.3   | ns     |
-| t SE                      | CLKOUTlowto xMS, address, and RD/WRenable     |       | 4.0   | ns     |
-| t DBG                     | CLKOUThigh to BGasserted setup                |       | 2.2   | ns     |
-| t EBG                     | CLKOUThigh to BGde-asserted hold time         |       | 2.2   | ns     |
-| t DBH                     | CLKOUThigh to BGHasserted setup               |       | 2.4   | ns     |
-| t EBH                     | CLKOUThigh to BGHde-asserted hold time        |       | 2.4   | ns     |
-| Timing Requirements       | Timing Requirements                           |       |       |        |
-| t BS                      | BRasserted to CLKOUThigh setup                | 4.6   |       | ns     |
-| t BH                      | CLKOUThigh to BRde-asserted hold time         | 0.0   |       | ns     |
+| Parameter | Description 1, 2, 3 | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t SD | CLKOUThigh to xMS, address, and RD/WR disable |  | 4.3 | ns |
+| t SE | CLKOUTlowto xMS, address, and RD/WRenable |  | 4.0 | ns |
+| t DBG | CLKOUThigh to BGasserted setup |  | 2.2 | ns |
+| t EBG | CLKOUThigh to BGde-asserted hold time |  | 2.2 | ns |
+| t DBH | CLKOUThigh to BGHasserted setup |  | 2.4 | ns |
+| t EBH | CLKOUThigh to BGHde-asserted hold time |  | 2.4 | ns |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t BS | BRasserted to CLKOUThigh setup | 4.6 |  | ns |
+| t BH | CLKOUThigh to BRde-asserted hold time | 0.0 |  | ns |
 
 September 2001
 
@@ -1413,25 +1413,25 @@ Table 14 and Figure 17 describe host port write operations in Address Latch Enab
 
 Table 14.  Host Port ALE Mode Write Cycle Timing
 
-| Parameter                 | Description                                                                        | Min                       | Max                       | Unit                      |
-|---------------------------|------------------------------------------------------------------------------------|---------------------------|---------------------------|---------------------------|
-| Switching Characteristics | Switching Characteristics                                                          | Switching Characteristics | Switching Characteristics | Switching Characteristics |
-| t WHKS                    | HWRasserted to HACKasserted (setup, ACKMode)                                       | 0.6                       | 0.6+t NH 1                | ns                        |
-| t WHKH                    | HWRde-asserted to HACKde-asserted (hold, ACKMode)                                  |                           | 2                         | ns                        |
-| t WHS                     | HWRasserted to HACKasserted (setup, Ready Mode)                                    |                           | 0.6                       | ns                        |
-| t WHH                     | HWRasserted to HACKde-asserted (hold, Ready Mode)                                  |                           | 2+t NH 1                  | ns                        |
-| Timing Requirements       | Timing Requirements                                                                | Timing Requirements       | Timing Requirements       | Timing Requirements       |
-| t CSAL                    | HCMSor HCIOMS asserted toHALE asserted                                             | 0                         |                           | ns                        |
-| t ALPW                    | HALEasserted pulsewidth                                                            | 4                         |                           | ns                        |
-| t ALCSW                   | HALEde-asserted toHCMSor HCIOMSde-asserted                                         | 1                         |                           | ns                        |
-| t WCSW                    | HWRde-asserted to HCMSor HCIOMS de-asserted                                        | 1                         |                           | ns                        |
-| t ALW                     | HALEde-asserted to HWRasserted                                                     | 1                         |                           | ns                        |
-| t WCS                     | HWRde-asserted (after last byte) toHCMSor HCIOMSde-asserted (ready for next write) | 1                         |                           | ns                        |
-| t HKWD                    | HACKasserted to HWRde-asserted (hold, ACKMode)                                     | 1.5                       |                           | ns                        |
-| t AALS                    | Address valid to HALEde-asserted (setup)                                           | 4                         |                           | ns                        |
-| t ALAH                    | HALEde-asserted to address invalid (hold)                                          | 1.5                       |                           | ns                        |
-| t DWS                     | Data valid to HWRde-asserted (setup)                                               | 4                         |                           | ns                        |
-| t WDH                     | HWRde-asserted to data invalid (hold)                                              | 1                         |                           | ns                        |
+| Parameter | Description | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics | Switching Characteristics | Switching Characteristics | Switching Characteristics |
+| t WHKS | HWRasserted to HACKasserted (setup, ACKMode) | 0.6 | 0.6+t NH 1 | ns |
+| t WHKH | HWRde-asserted to HACKde-asserted (hold, ACKMode) |  | 2 | ns |
+| t WHS | HWRasserted to HACKasserted (setup, Ready Mode) |  | 0.6 | ns |
+| t WHH | HWRasserted to HACKde-asserted (hold, Ready Mode) |  | 2+t NH 1 | ns |
+| Timing Requirements | Timing Requirements | Timing Requirements | Timing Requirements | Timing Requirements |
+| t CSAL | HCMSor HCIOMS asserted toHALE asserted | 0 |  | ns |
+| t ALPW | HALEasserted pulsewidth | 4 |  | ns |
+| t ALCSW | HALEde-asserted toHCMSor HCIOMSde-asserted | 1 |  | ns |
+| t WCSW | HWRde-asserted to HCMSor HCIOMS de-asserted | 1 |  | ns |
+| t ALW | HALEde-asserted to HWRasserted | 1 |  | ns |
+| t WCS | HWRde-asserted (after last byte) toHCMSor HCIOMSde-asserted (ready for next write) | 1 |  | ns |
+| t HKWD | HACKasserted to HWRde-asserted (hold, ACKMode) | 1.5 |  | ns |
+| t AALS | Address valid to HALEde-asserted (setup) | 4 |  | ns |
+| t ALAH | HALEde-asserted to address invalid (hold) | 1.5 |  | ns |
+| t DWS | Data valid to HWRde-asserted (setup) | 4 |  | ns |
+| t WDH | HWRde-asserted to data invalid (hold) | 1 |  | ns |
 
 September 2001
 
@@ -1459,27 +1459,27 @@ Table 15 and Figure 18 describe host port write operations in Address Cycle Cont
 
 Table 15.  Host Port ACC Mode Write Cycle Timing
 
-| Parameter                 | Description                                                                        | Min                       | Max                       | Unit                      |
-|---------------------------|------------------------------------------------------------------------------------|---------------------------|---------------------------|---------------------------|
-| Switching Characteristics | Switching Characteristics                                                          | Switching Characteristics | Switching Characteristics | Switching Characteristics |
-| t WHKS                    | HWRasserted to HACKasserted (setup, ACKMode)                                       | 0.6                       | 0.6+t NH 1                | ns                        |
-| t WHKH                    | HWRde-asserted to HACKde-asserted (hold, ACKMode)                                  |                           | 2                         | ns                        |
-| t WHS                     | HWRasserted to HACKasserted (setup, Ready Mode)                                    |                           | 0.6                       | ns                        |
-| t WHH                     | HWRasserted to HACKde-asserted (hold, Ready Mode)                                  |                           | 2+t NH 1                  | ns                        |
-| Timing Requirements       | Timing Requirements                                                                | Timing Requirements       | Timing Requirements       | Timing Requirements       |
-| t WAL                     | HWRasserted to HALEde-asserted (delay)                                             | 1.5                       |                           | ns                        |
-| t CSAL                    | HCMSor HCIOMS asserted toHALE asserted (delay)                                     | 0                         |                           | ns                        |
-| t ALCS                    | HALEde-asserted to optionalHCMSorHCIOMS de-asserted                                | 1                         |                           | ns                        |
-| t WCSW                    | HWRde-asserted to HCMSor HCIOMS de-asserted                                        | 1                         |                           | ns                        |
-| t ALW                     | HALEasserted to HWRasserted                                                        | 0.5                       |                           | ns                        |
-| t CSW                     | HCMSor HCIOMS asserted to HWRasserted                                              | 1                         | 2                         | ns                        |
-| t WCS                     | HWRde-asserted (after last byte) toHCMSor HCIOMSde-asserted (ready for next write) | 1                         |                           | ns                        |
-| t ALEW                    | HALEde-asserted to HWRasserted                                                     | 1                         |                           | ns                        |
-| t HKWD                    | HACKasserted to HWRde-asserted (hold, ACKMode)                                     | 1.5                       |                           | ns                        |
-| t ADW                     | Address valid to HWRasserted (setup)                                               | 4                         |                           | ns                        |
-| t WAD                     | HWRde-asserted to address invalid (hold)                                           | 1                         |                           | ns                        |
-| t DWS                     | Data valid to HWRde-asserted (setup)                                               | 4                         |                           | ns                        |
-| t WDH                     | HWRde-asserted to data invalid (hold)                                              | 1                         |                           | ns                        |
+| Parameter | Description | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics | Switching Characteristics | Switching Characteristics | Switching Characteristics |
+| t WHKS | HWRasserted to HACKasserted (setup, ACKMode) | 0.6 | 0.6+t NH 1 | ns |
+| t WHKH | HWRde-asserted to HACKde-asserted (hold, ACKMode) |  | 2 | ns |
+| t WHS | HWRasserted to HACKasserted (setup, Ready Mode) |  | 0.6 | ns |
+| t WHH | HWRasserted to HACKde-asserted (hold, Ready Mode) |  | 2+t NH 1 | ns |
+| Timing Requirements | Timing Requirements | Timing Requirements | Timing Requirements | Timing Requirements |
+| t WAL | HWRasserted to HALEde-asserted (delay) | 1.5 |  | ns |
+| t CSAL | HCMSor HCIOMS asserted toHALE asserted (delay) | 0 |  | ns |
+| t ALCS | HALEde-asserted to optionalHCMSorHCIOMS de-asserted | 1 |  | ns |
+| t WCSW | HWRde-asserted to HCMSor HCIOMS de-asserted | 1 |  | ns |
+| t ALW | HALEasserted to HWRasserted | 0.5 |  | ns |
+| t CSW | HCMSor HCIOMS asserted to HWRasserted | 1 | 2 | ns |
+| t WCS | HWRde-asserted (after last byte) toHCMSor HCIOMSde-asserted (ready for next write) | 1 |  | ns |
+| t ALEW | HALEde-asserted to HWRasserted | 1 |  | ns |
+| t HKWD | HACKasserted to HWRde-asserted (hold, ACKMode) | 1.5 |  | ns |
+| t ADW | Address valid to HWRasserted (setup) | 4 |  | ns |
+| t WAD | HWRde-asserted to address invalid (hold) | 1 |  | ns |
+| t DWS | Data valid to HWRde-asserted (setup) | 4 |  | ns |
+| t WDH | HWRde-asserted to data invalid (hold) | 1 |  | ns |
 
 ## September 2001
 
@@ -1507,24 +1507,24 @@ Table 16 and Figure 19 describe host port read operations in Address Latch Enabl
 
 Table 16.  Host Port ALE Mode Read Cycle Timing
 
-| Parameter                 | Description                                                                        | Min                       | Max                       | Unit                      |
-|---------------------------|------------------------------------------------------------------------------------|---------------------------|---------------------------|---------------------------|
-| Switching Characteristics | Switching Characteristics                                                          | Switching Characteristics | Switching Characteristics | Switching Characteristics |
-| t RHKS                    | HRDasserted to HACKasserted (setup, ACKMode)                                       | 2                         | 2+t NH 1                  | ns                        |
-| t RHKH                    | HRDde-asserted to HACKde-asserted (hold, ACKMode)                                  |                           | 2                         | ns                        |
-| t RHS                     | HRDasserted to HACKasserted (setup, Ready Mode)                                    |                           | 2                         | ns                        |
-| t RHH                     | HRDasserted to HACKde-asserted (hold, Ready Mode)                                  |                           | 2+t NH 1                  | ns                        |
-| Timing Requirements       | Timing Requirements                                                                | Timing Requirements       | Timing Requirements       | Timing Requirements       |
-| t CSAL                    | HCMSor HCIOMS asserted toHALE asserted (delay)                                     | 0                         |                           | ns                        |
-| t ALCS                    | HALEde-asserted to optionalHCMSorHCIOMS de-asserted                                | 1                         |                           | ns                        |
-| t RCSW                    | HRDde-asserted toHCMSor HCIOMSde-asserted                                          | 1                         |                           | ns                        |
-| t ALR                     | HALEde-asserted to HRDasserted                                                     | 1                         |                           | ns                        |
-| t RCS                     | HRDde-asserted (after last byte) to HCMSor HCIOMSde-asserted (ready for next read) | 1                         |                           | ns                        |
-| t ALPW                    | HALEasserted pulsewidth                                                            | 4                         |                           | ns                        |
-| t HKRD                    | HACKasserted to HRDde-asserted (hold, ACKMode)                                     | 1.5                       |                           | ns                        |
-| t AALS                    | Address valid to HALEde-asserted (setup)                                           | 4                         |                           | ns                        |
-| t ALAH                    | HALEde-asserted to address invalid (hold)                                          | 1                         |                           | ns                        |
-| t RDH                     | HRDde-asserted to data invalid (hold)                                              | 1                         |                           | ns                        |
+| Parameter | Description | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics | Switching Characteristics | Switching Characteristics | Switching Characteristics |
+| t RHKS | HRDasserted to HACKasserted (setup, ACKMode) | 2 | 2+t NH 1 | ns |
+| t RHKH | HRDde-asserted to HACKde-asserted (hold, ACKMode) |  | 2 | ns |
+| t RHS | HRDasserted to HACKasserted (setup, Ready Mode) |  | 2 | ns |
+| t RHH | HRDasserted to HACKde-asserted (hold, Ready Mode) |  | 2+t NH 1 | ns |
+| Timing Requirements | Timing Requirements | Timing Requirements | Timing Requirements | Timing Requirements |
+| t CSAL | HCMSor HCIOMS asserted toHALE asserted (delay) | 0 |  | ns |
+| t ALCS | HALEde-asserted to optionalHCMSorHCIOMS de-asserted | 1 |  | ns |
+| t RCSW | HRDde-asserted toHCMSor HCIOMSde-asserted | 1 |  | ns |
+| t ALR | HALEde-asserted to HRDasserted | 1 |  | ns |
+| t RCS | HRDde-asserted (after last byte) to HCMSor HCIOMSde-asserted (ready for next read) | 1 |  | ns |
+| t ALPW | HALEasserted pulsewidth | 4 |  | ns |
+| t HKRD | HACKasserted to HRDde-asserted (hold, ACKMode) | 1.5 |  | ns |
+| t AALS | Address valid to HALEde-asserted (setup) | 4 |  | ns |
+| t ALAH | HALEde-asserted to address invalid (hold) | 1 |  | ns |
+| t RDH | HRDde-asserted to data invalid (hold) | 1 |  | ns |
 
 September 2001
 
@@ -1552,26 +1552,26 @@ Table 17 and Figure 20 describe host port read operations in Address Cycle Contr
 
 Table 17.  Host Port ACC Mode Read Cycle Timing
 
-| Parameter                 | Description                                                                        | Min                       | Max                       | Unit                      |
-|---------------------------|------------------------------------------------------------------------------------|---------------------------|---------------------------|---------------------------|
-| Switching Characteristics | Switching Characteristics                                                          | Switching Characteristics | Switching Characteristics | Switching Characteristics |
-| t RHKS                    | HRDasserted to HACKasserted (setup, ACKMode)                                       | 1                         | 1+t NH 1                  | ns                        |
-| t RHKH                    | HRDde-asserted to HACKde-asserted (hold, ACKMode)                                  |                           | 2                         | ns                        |
-| t RHS                     | HRDasserted to HACKasserted (setup, Ready Mode)                                    |                           | 1                         | ns                        |
-| t RHH                     | HRDasserted to HACKde-asserted (hold, Ready Mode)                                  |                           | 2+t NH 1                  | ns                        |
-| Timing Requirements       | Timing Requirements                                                                | Timing Requirements       | Timing Requirements       | Timing Requirements       |
-| t CSAL                    | HCMSor HCIOMS asserted toHALE asserted (delay)                                     | 0                         |                           | ns                        |
-| t ALCS                    | HALEde-asserted to optionalHCMSorHCIOMS de-asserted                                | 1                         |                           | ns                        |
-| t RCSW                    | HRDde-asserted toHCMSor HCIOMSde-asserted                                          | 1                         |                           | ns                        |
-| t ALW                     | HALEasserted to HWRasserted                                                        | 0.5                       |                           | ns                        |
-| t ALER                    | HALEde-asserted to HWRasserted                                                     | 1                         |                           | ns                        |
-| t CSR                     | HCMSor HCIOMS asserted to HRDasserted                                              | 1                         | 2                         | ns                        |
-| t RCS                     | HRDde-asserted (after last byte) to HCMSor HCIOMSde-asserted (ready for next read) | 1                         |                           | ns                        |
-| t WAL                     | HWRde-asserted to HALEde-asserted (delay)                                          | 1.5                       |                           | ns                        |
-| t HKRD                    | HACKasserted to HRDde-asserted (hold, ACKMode)                                     | 1.5                       |                           | ns                        |
-| t ADW                     | Address valid to HWRde-asserted (setup)                                            | 4                         |                           | ns                        |
-| t WAD                     | HWRde-asserted to address invalid (hold)                                           | 1                         |                           | ns                        |
-| t RDH                     | HRDde-asserted to data invalid (hold)                                              | 1                         |                           | ns                        |
+| Parameter | Description | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics | Switching Characteristics | Switching Characteristics | Switching Characteristics |
+| t RHKS | HRDasserted to HACKasserted (setup, ACKMode) | 1 | 1+t NH 1 | ns |
+| t RHKH | HRDde-asserted to HACKde-asserted (hold, ACKMode) |  | 2 | ns |
+| t RHS | HRDasserted to HACKasserted (setup, Ready Mode) |  | 1 | ns |
+| t RHH | HRDasserted to HACKde-asserted (hold, Ready Mode) |  | 2+t NH 1 | ns |
+| Timing Requirements | Timing Requirements | Timing Requirements | Timing Requirements | Timing Requirements |
+| t CSAL | HCMSor HCIOMS asserted toHALE asserted (delay) | 0 |  | ns |
+| t ALCS | HALEde-asserted to optionalHCMSorHCIOMS de-asserted | 1 |  | ns |
+| t RCSW | HRDde-asserted toHCMSor HCIOMSde-asserted | 1 |  | ns |
+| t ALW | HALEasserted to HWRasserted | 0.5 |  | ns |
+| t ALER | HALEde-asserted to HWRasserted | 1 |  | ns |
+| t CSR | HCMSor HCIOMS asserted to HRDasserted | 1 | 2 | ns |
+| t RCS | HRDde-asserted (after last byte) to HCMSor HCIOMSde-asserted (ready for next read) | 1 |  | ns |
+| t WAL | HWRde-asserted to HALEde-asserted (delay) | 1.5 |  | ns |
+| t HKRD | HACKasserted to HRDde-asserted (hold, ACKMode) | 1.5 |  | ns |
+| t ADW | Address valid to HWRde-asserted (setup) | 4 |  | ns |
+| t WAD | HWRde-asserted to address invalid (hold) | 1 |  | ns |
+| t RDH | HRDde-asserted to data invalid (hold) | 1 |  | ns |
 
 September 2001
 
@@ -1599,26 +1599,26 @@ Table 18 and Figure 21 describe SPORT transmit and receive operations.
 
 Table 18.  Serial Port (SPORT) Clocks and Data Timing 1
 
-| Parameter                 | Description                                      | Min                       | Max                       | Unit                      |
-|---------------------------|--------------------------------------------------|---------------------------|---------------------------|---------------------------|
-| Switching Characteristics | Switching Characteristics                        | Switching Characteristics | Switching Characteristics | Switching Characteristics |
-| t HOFSE                   | RFS Hold after RCLK(Internally Generated RFS) 2  | 0                         | 12.4                      | ns                        |
-| t DFSE                    | RFS Delay after RCLK(Internally Generated RFS) 2 | 0                         | 12.4                      | ns                        |
-| t DDTEN                   | Transmit Data Delay after TCLK 2                 | 0                         | 12.1                      | ns                        |
-| t DDTTE                   | Data Disable from External TCLK 2                | 0                         | 12.0                      | ns                        |
-| t DDTIN                   | Data Enable from Internal TCLK 2                 | 0                         | 6.8                       | ns                        |
-| t DDTTI                   | Data Disable from Internal TCLK 2                | 0                         | 6.3                       | ns                        |
-| Timing Requirements       | Timing Requirements                              | Timing Requirements       | Timing Requirements       | Timing Requirements       |
-| t SCLKIW                  | TCLK/RCLKWidth                                   | 20                        |                           | ns                        |
-| t SFSI                    | TFS/RFS Setup before TCLK/RCLK 3                 | -0.6                      |                           | ns                        |
-| t HFSI                    | TFS/RFS Hold after TCLK/RCLK 3, 4                | -0.3                      |                           | ns                        |
-| t SDRI                    | Receive Data Setup before RCLK 3                 | -2.3                      |                           | ns                        |
-| t HDRI                    | Receive Data Hold after RCLK 3                   | 1.9                       |                           | ns                        |
-| t SCLKW                   | TCLK/RCLKWidth                                   | 20                        |                           | ns                        |
-| t SFSE                    | TFS/RFS Setup before TCLK/RCLK 3                 | -0.6                      |                           | ns                        |
-| t HFSE                    | TFS/RFS Hold after TCLK/RCLK 3, 4                | -0.6                      |                           | ns                        |
-| t SDRE                    | Receive Data Setup before RCLK 3                 | -2.2                      |                           | ns                        |
-| t HDRE                    | Receive Data Hold after RCLK 3                   | 1.8                       |                           | ns                        |
+| Parameter | Description | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics | Switching Characteristics | Switching Characteristics | Switching Characteristics |
+| t HOFSE | RFS Hold after RCLK(Internally Generated RFS) 2 | 0 | 12.4 | ns |
+| t DFSE | RFS Delay after RCLK(Internally Generated RFS) 2 | 0 | 12.4 | ns |
+| t DDTEN | Transmit Data Delay after TCLK 2 | 0 | 12.1 | ns |
+| t DDTTE | Data Disable from External TCLK 2 | 0 | 12.0 | ns |
+| t DDTIN | Data Enable from Internal TCLK 2 | 0 | 6.8 | ns |
+| t DDTTI | Data Disable from Internal TCLK 2 | 0 | 6.3 | ns |
+| Timing Requirements | Timing Requirements | Timing Requirements | Timing Requirements | Timing Requirements |
+| t SCLKIW | TCLK/RCLKWidth | 20 |  | ns |
+| t SFSI | TFS/RFS Setup before TCLK/RCLK 3 | -0.6 |  | ns |
+| t HFSI | TFS/RFS Hold after TCLK/RCLK 3, 4 | -0.3 |  | ns |
+| t SDRI | Receive Data Setup before RCLK 3 | -2.3 |  | ns |
+| t HDRI | Receive Data Hold after RCLK 3 | 1.9 |  | ns |
+| t SCLKW | TCLK/RCLKWidth | 20 |  | ns |
+| t SFSE | TFS/RFS Setup before TCLK/RCLK 3 | -0.6 |  | ns |
+| t HFSE | TFS/RFS Hold after TCLK/RCLK 3, 4 | -0.6 |  | ns |
+| t SDRE | Receive Data Setup before RCLK 3 | -2.2 |  | ns |
+| t HDRE | Receive Data Hold after RCLK 3 | 1.8 |  | ns |
 
 September 2001
 
@@ -1648,20 +1648,20 @@ To determine whether communication is possible between two devices at clock spee
 
 Table 19.  Serial Port (SPORT) Frame Synch Timing
 
-| Parameter                 | Description                                                          | Min   | Max   | Unit   |
-|---------------------------|----------------------------------------------------------------------|-------|-------|--------|
-| Switching Characteristics | Switching Characteristics                                            |       |       |        |
-| t HOFSE                   | RFS Hold after RCLK(Internally Generated RFS) 1                      |       | 12.4  | ns     |
-| t HOFSI                   | TFS Hold after TCLK(Internally Generated TFS) 1                      |       | 12.2  | ns     |
-| t DDTENFS                 | Data Enable fromlateFSorMCE=1,MFD=0 2                                |       | 4.7   | ns     |
-| t DDTLFSE                 | Data Delay from Late External TFS or External RFS with MCE=1,MFD=0 3 |       | 4.7   | ns     |
-| t HDTE                    | Transmit Data Hold after TCLK(external clk) 1                        |       | 12.4  | ns     |
-| t HDTI                    | Transmit Data Hold after TCLK(internal clk) 1                        | 0     | 12.2  | ns     |
-| t DDTE                    | Transmit Data Delay after TCLK(external clk) 1                       | 0     | 12.2  | ns     |
-| t DDTI                    | Transmit Data Delay after TCLK(internal clk) 1                       | 0     | 11.1  | ns     |
-| Timing Requirements       | Timing Requirements                                                  |       |       |        |
-| t SFSE                    | TFS/RFS Setup before TCLK/RCLK (external clk) 3                      | -0.6  | TBD   | ns     |
-| t SFSI                    | TFS/RFS Setup before TCLK/RCLK (internal clk) 3                      | -0.6  | TBD   | ns     |
+| Parameter | Description | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t HOFSE | RFS Hold after RCLK(Internally Generated RFS) 1 |  | 12.4 | ns |
+| t HOFSI | TFS Hold after TCLK(Internally Generated TFS) 1 |  | 12.2 | ns |
+| t DDTENFS | Data Enable fromlateFSorMCE=1,MFD=0 2 |  | 4.7 | ns |
+| t DDTLFSE | Data Delay from Late External TFS or External RFS with MCE=1,MFD=0 3 |  | 4.7 | ns |
+| t HDTE | Transmit Data Hold after TCLK(external clk) 1 |  | 12.4 | ns |
+| t HDTI | Transmit Data Hold after TCLK(internal clk) 1 | 0 | 12.2 | ns |
+| t DDTE | Transmit Data Delay after TCLK(external clk) 1 | 0 | 12.2 | ns |
+| t DDTI | Transmit Data Delay after TCLK(internal clk) 1 | 0 | 11.1 | ns |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t SFSE | TFS/RFS Setup before TCLK/RCLK (external clk) 3 | -0.6 | TBD | ns |
+| t SFSI | TFS/RFS Setup before TCLK/RCLK (internal clk) 3 | -0.6 | TBD | ns |
 
 September 2001
 
@@ -1691,20 +1691,20 @@ Table 20 and Figure 23 describe SPI port master operations.
 
 Table 20.  Serial Peripheral Interface (SPI) Port-Master Timing
 
-| Parameter                 | Description                                     | Min                       | Max                       | Unit                      |
-|---------------------------|-------------------------------------------------|---------------------------|---------------------------|---------------------------|
-| Switching Characteristics | Switching Characteristics                       | Switching Characteristics | Switching Characteristics | Switching Characteristics |
-| t SDSCIM                  | SPIxSEL low to first SCLKedge (x=0 or 1)        | 2t HCLK                   |                           | ns                        |
-| t SPICHM                  | Serial clock high period                        | 2t HCLK                   |                           | ns                        |
-| t SPICLM                  | Serial clock low period                         | 2t HCLK                   |                           | ns                        |
-| t SPICLK                  | Serial clock period                             | 4t HCLK                   |                           | ns                        |
-| t HDSM                    | Last SCLKedge to SPIxSEL high (x=0 or 1)        | 2t HCLK                   |                           | ns                        |
-| t SPITDM                  | Sequential transfer delay                       | 2t HCLK                   |                           | ns                        |
-| t DDSPID                  | SCLKedge to data out valid (data out delay)     | 0                         | 6                         | ns                        |
-| t HDSPID                  | SCLKedge to data out invalid (data out hold)    | 0                         | 5                         | ns                        |
-| Timing Requirements       | Timing Requirements                             | Timing Requirements       | Timing Requirements       | Timing Requirements       |
-| t SSPID                   | Data input valid to SCLKedge (data input setup) | 1.6                       |                           | ns                        |
-| t HSPID                   | SCLKsampling edge to data input invalid         | 1.6                       |                           | ns                        |
+| Parameter | Description | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics | Switching Characteristics | Switching Characteristics | Switching Characteristics |
+| t SDSCIM | SPIxSEL low to first SCLKedge (x=0 or 1) | 2t HCLK |  | ns |
+| t SPICHM | Serial clock high period | 2t HCLK |  | ns |
+| t SPICLM | Serial clock low period | 2t HCLK |  | ns |
+| t SPICLK | Serial clock period | 4t HCLK |  | ns |
+| t HDSM | Last SCLKedge to SPIxSEL high (x=0 or 1) | 2t HCLK |  | ns |
+| t SPITDM | Sequential transfer delay | 2t HCLK |  | ns |
+| t DDSPID | SCLKedge to data out valid (data out delay) | 0 | 6 | ns |
+| t HDSPID | SCLKedge to data out invalid (data out hold) | 0 | 5 | ns |
+| Timing Requirements | Timing Requirements | Timing Requirements | Timing Requirements | Timing Requirements |
+| t SSPID | Data input valid to SCLKedge (data input setup) | 1.6 |  | ns |
+| t HSPID | SCLKsampling edge to data input invalid | 1.6 |  | ns |
 
 September 2001
 
@@ -1732,22 +1732,22 @@ Table 21 and Figure 24 describe SPI port slave operations.
 
 Table 21.  Serial Peripheral Interface (SPI) Port-Slave Timing
 
-| Parameter                 | Description                                     | Min                       | Max                       | Unit                      |
-|---------------------------|-------------------------------------------------|---------------------------|---------------------------|---------------------------|
-| Switching Characteristics | Switching Characteristics                       | Switching Characteristics | Switching Characteristics | Switching Characteristics |
-| t DSOE                    | SPISS assertion to data out active              | 0                         | 6                         | ns                        |
-| t DSDHI                   | SPISS deassertion to data high impedance        | 0                         | 6                         | ns                        |
-| t DDSPID                  | SCLKedge to data out valid (data out delay)     | 0                         | 5                         | ns                        |
-| t HDSPID                  | SCLKedge to data out invalid (data out hold)    | 0                         | 5                         | ns                        |
-| Timing Requirements       | Timing Requirements                             | Timing Requirements       | Timing Requirements       | Timing Requirements       |
-| t SPICHS                  | Serial clock high period                        | 2t HCLK                   |                           | ns                        |
-| t SPICLS                  | Serial clock low period                         | 2t HCLK                   |                           | ns                        |
-| t SPICLK                  | Serial clock period                             | 4t HCLK                   |                           | ns                        |
-| t HDS                     | Last SPICLK edge to SPISS not asserted          | 2t HCLK                   |                           | ns                        |
-| t SPITDS                  | Sequential Transfer Delay                       | 2t HCLK                   |                           | ns                        |
-| t SDSCI                   | SPISS assertion to first SPICLK edge            | 2t HCLK                   |                           | ns                        |
-| t SSPID                   | Data input valid to SCLKedge (data input setup) | 1.6                       |                           | ns                        |
-| t HSPID                   | SCLKsampling edge to data input invalid         | 1.6                       |                           | ns                        |
+| Parameter | Description | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics | Switching Characteristics | Switching Characteristics | Switching Characteristics |
+| t DSOE | SPISS assertion to data out active | 0 | 6 | ns |
+| t DSDHI | SPISS deassertion to data high impedance | 0 | 6 | ns |
+| t DDSPID | SCLKedge to data out valid (data out delay) | 0 | 5 | ns |
+| t HDSPID | SCLKedge to data out invalid (data out hold) | 0 | 5 | ns |
+| Timing Requirements | Timing Requirements | Timing Requirements | Timing Requirements | Timing Requirements |
+| t SPICHS | Serial clock high period | 2t HCLK |  | ns |
+| t SPICLS | Serial clock low period | 2t HCLK |  | ns |
+| t SPICLK | Serial clock period | 4t HCLK |  | ns |
+| t HDS | Last SPICLK edge to SPISS not asserted | 2t HCLK |  | ns |
+| t SPITDS | Sequential Transfer Delay | 2t HCLK |  | ns |
+| t SDSCI | SPISS assertion to first SPICLK edge | 2t HCLK |  | ns |
+| t SSPID | Data input valid to SCLKedge (data input setup) | 1.6 |  | ns |
+| t HSPID | SCLKsampling edge to data input invalid | 1.6 |  | ns |
 
 September 2001
 
@@ -1787,18 +1787,18 @@ Figure 25.  UART Port-Receive and Transmit Timing
 
 Table 22.  JTAG Port Timing
 
-| Parameter                 | Description                         | Min   | Max   | Unit   |
-|---------------------------|-------------------------------------|-------|-------|--------|
-| Switching Characteristics | Switching Characteristics           |       |       |        |
-| t DTDO                    | TDODelay fromTCKLow                 |       | 4     | ns     |
-| t DSYS                    | System Outputs Delay After TCKLow 1 | 0     | 5     | ns     |
-| Timing Parameters         | Timing Parameters                   |       |       |        |
-| t TCK                     | TCKPeriod                           | 20    |       | ns     |
-| t STAP                    | TDI, TMSSetup Before TCKHigh        |       | 4     | ns     |
-| t HTAP                    | TDI, TMSHold After TCKHigh          |       | 4     | ns     |
-| t SSYS                    | System Inputs Setup Before TCKLow 2 |       | 4     | ns     |
-| t HSYS                    | System Inputs Hold AfterTCKLow 2    |       | 5     | ns     |
-| t TRSTW                   | TRSTPulsewidth 3                    | 4     |       | ns     |
+| Parameter | Description | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t DTDO | TDODelay fromTCKLow |  | 4 | ns |
+| t DSYS | System Outputs Delay After TCKLow 1 | 0 | 5 | ns |
+| Timing Parameters | Timing Parameters |  |  |  |
+| t TCK | TCKPeriod | 20 |  | ns |
+| t STAP | TDI, TMSSetup Before TCKHigh |  | 4 | ns |
+| t HTAP | TDI, TMSHold After TCKHigh |  | 4 | ns |
+| t SSYS | System Inputs Setup Before TCKLow 2 |  | 4 | ns |
+| t HSYS | System Inputs Hold AfterTCKLow 2 |  | 5 | ns |
+| t TRSTW | TRSTPulsewidth 3 | 4 |  | ns |
 
 Figure 26.  JTAG Port Timing
 
@@ -1834,14 +1834,14 @@ Figure 27.  ADSP-2196 Typical Drive Currents
 
 Table 23.  ADSP-2196 Operation Types Versus Input Current
 
-| Activity     | I DD (mA) 1 CCLK = 80 MHz   | I DD (mA) 1 CCLK = 80 MHz   | I DD (mA) 1 CCLK = 160 MHz   | I DD (mA) 1 CCLK = 160 MHz   |
-|--------------|-----------------------------|-----------------------------|------------------------------|------------------------------|
-|              | Core                        | Peripheral                  | Core                         | Peripheral                   |
-| Power down 2 | 0                           | 0                           | 0                            | 0                            |
-| Idle 1 3     | 0                           | 3                           | 0                            | 5                            |
-| Idle 2 4     | 0                           | 30                          | 0                            | 60                           |
-| Typical 5    | 95                          | 30                          | 184                          | 60                           |
-| Peak 6       | 112                         | 30                          | 215                          | 60                           |
+| Activity | I DD (mA) 1 CCLK = 80 MHz | I DD (mA) 1 CCLK = 80 MHz | I DD (mA) 1 CCLK = 160 MHz | I DD (mA) 1 CCLK = 160 MHz |
+| - | - | - | - | - |
+|  | Core | Peripheral | Core | Peripheral |
+| Power down 2 | 0 | 0 | 0 | 0 |
+| Idle 1 3 | 0 | 3 | 0 | 5 |
+| Idle 2 4 | 0 | 30 | 0 | 60 |
+| Typical 5 | 95 | 30 | 184 | 60 |
+| Peak 6 | 112 | 30 | 215 | 60 |
 
 <!-- formula-not-decoded -->
 
@@ -1884,13 +1884,13 @@ The PEXT equation is calculated for each class of pins that can drive as shown i
 
 Table 24.  P EXT Calculation
 
-| Pin Type   |   # of Pins | %Switching   | × C   | × f       | × V DD 2   | = P EXT   |
-|------------|-------------|--------------|-------|-----------|------------|-----------|
-| Address    |          15 | 50           | TBDpF | × 25.0MHz | × 10.9 V   | =TBDW     |
-| MSx        |           1 | 0            | TBDpF | × 25.0MHz | × 10.9 V   | =TBDW     |
-| WR         |           1 | -            | TBDpF | × 25 MHz  | × 10.9 V   | =TBDW     |
-| Data       |          16 | 50           | TBDpF | × 25.0MHz | × 10.9 V   | =TBDW     |
-| CLKOUT     |           1 | -            | TBDpF | × 100 MHz | × 10.9 V   | =TBDW     |
+| Pin Type | # of Pins | %Switching | × C | × f | × V DD 2 | = P EXT |
+| - | - | - | - | - | - | - |
+| Address | 15 | 50 | TBDpF | × 25.0MHz | × 10.9 V | =TBDW |
+| MSx | 1 | 0 | TBDpF | × 25.0MHz | × 10.9 V | =TBDW |
+| WR | 1 | - | TBDpF | × 25 MHz | × 10.9 V | =TBDW |
+| Data | 16 | 50 | TBDpF | × 25.0MHz | × 10.9 V | =TBDW |
+| CLKOUT | 1 | - | TBDpF | × 100 MHz | × 10.9 V | =TBDW |
 
 PEXT=TBDW
 
@@ -1995,11 +1995,11 @@ Figure 38.  T CASE  Calculation
 
 Table 25. θ CA Values 1
 
-| Airflow (Linear Ft./Min.)   |    0 |   100 |   200 |   400 |   600 |
-|-----------------------------|------|-------|-------|-------|-------|
-| Airflow (Meters/Second)     |  0   |   0.5 |   1   |   2   |   3   |
-| LQFP: θ CA (°C/W)           | 44.3 |  41.4 |  38.5 |  35.3 |  32.1 |
-| Mini-BGA: θ CA (°C/W)       | 26   |  24   |  22   |  20.9 |  19.8 |
+| Airflow (Linear Ft./Min.) | 0 | 100 | 200 | 400 | 600 |
+| - | - | - | - | - | - |
+| Airflow (Meters/Second) | 0 | 0.5 | 1 | 2 | 3 |
+| LQFP: θ CA (°C/W) | 44.3 | 41.4 | 38.5 | 35.3 | 32.1 |
+| Mini-BGA: θ CA (°C/W) | 26 | 24 | 22 | 20.9 | 19.8 |
 
 September 2001
 
@@ -2021,40 +2021,40 @@ For current information contact Analog Devices at 800/262-5643
 
 ## September 2001
 
-| ADSP-2196 144-Lead LQFP Pinout                 | ADSP-2196 144-Lead LQFP Pinout                 | Table 26. 144-Lead LQFP Pins (Alphabetically By Signal) (Continued)   | Table 26. 144-Lead LQFP Pins (Alphabetically By Signal) (Continued)   | Table 26. 144-Lead LQFP Pins (Alphabetically By Signal) (Continued)   | Table 26. 144-Lead LQFP Pins (Alphabetically By Signal) (Continued)   | Table 26. 144-Lead LQFP Pins (Alphabetically By Signal) (Continued)   | Table 26. 144-Lead LQFP Pins (Alphabetically By Signal) (Continued)   |
-|------------------------------------------------|------------------------------------------------|-----------------------------------------------------------------------|-----------------------------------------------------------------------|-----------------------------------------------------------------------|-----------------------------------------------------------------------|-----------------------------------------------------------------------|-----------------------------------------------------------------------|
-| Table 26 lists the LQFP pinout by signal name. | Table 26 lists the LQFP pinout by signal name. | SIGNAL                                                                | PIN #                                                                 | SIGNAL                                                                | PIN #                                                                 | SIGNAL                                                                | PIN #                                                                 |
-| Table 26. 144-Lead LQFP                        | Table 26. 144-Lead LQFP                        | BMODE1                                                                | 71                                                                    | HAD0                                                                  | 3                                                                     | PF0                                                                   | 34                                                                    |
-| Pins (Alphabetically By Signal)                | Pins (Alphabetically By Signal)                | BMS                                                                   | 113                                                                   | HAD1                                                                  | 4                                                                     | PF1                                                                   | 35                                                                    |
-| SIGNAL                                         | PIN #                                          | BR                                                                    | 112                                                                   | HAD2                                                                  | 6                                                                     | PF2                                                                   | 36                                                                    |
-| A0                                             | 84                                             | BYPASS                                                                | 72                                                                    | HAD3                                                                  | 7                                                                     | PF3                                                                   | 37                                                                    |
-| A1                                             | 85                                             | CLKOUT                                                                | 130                                                                   | HAD4                                                                  | 8                                                                     | PF4                                                                   | 38                                                                    |
-| A2                                             | 86                                             | D0                                                                    | 123                                                                   | HAD5                                                                  | 9                                                                     | PF5                                                                   | 39                                                                    |
-| A3                                             | 87                                             | D1                                                                    | 124                                                                   | HAD6                                                                  | 10                                                                    | PF6                                                                   | 41                                                                    |
-| A4                                             | 88                                             | D2                                                                    | 125                                                                   | HAD7                                                                  | 11                                                                    | PF7                                                                   | 42                                                                    |
-| A5                                             | 89                                             | D3                                                                    | 126                                                                   | HAD8                                                                  | 12                                                                    | RCLK0                                                                 | 61                                                                    |
-| A6                                             | 91                                             | D4                                                                    | 128                                                                   | HAD9                                                                  | 14                                                                    | RCLK1                                                                 | 68                                                                    |
-| A7                                             | 92                                             | D5                                                                    | 135                                                                   | HAD10                                                                 | 15                                                                    | RCLK2                                                                 | 50                                                                    |
-| A8                                             | 93                                             | D6                                                                    | 136                                                                   | HAD11                                                                 | 17                                                                    | RESET                                                                 | 73                                                                    |
-| A9                                             | 95                                             | D7                                                                    | 137                                                                   | HAD12                                                                 | 18                                                                    | RFS0                                                                  | 62                                                                    |
-| A10                                            | 96                                             | D8                                                                    | 138                                                                   | HAD13                                                                 | 20                                                                    | RFS1                                                                  | 69                                                                    |
-| A11                                            | 97                                             | D9                                                                    | 139                                                                   | HAD14                                                                 | 21                                                                    | RFS2                                                                  | 51                                                                    |
-| A12                                            | 98                                             | D10                                                                   | 140                                                                   | HAD15                                                                 | 22                                                                    | RD                                                                    | 122                                                                   |
-| A13                                            | 99                                             | D11                                                                   | 141                                                                   | HA16                                                                  | 23                                                                    | RXD                                                                   | 52                                                                    |
-| A14                                            | 101                                            | D12                                                                   | 142                                                                   | HALE                                                                  | 30                                                                    | TCK                                                                   | 78                                                                    |
-| A15                                            | 102                                            | D13                                                                   | 144                                                                   | HCMS                                                                  | 27                                                                    | TCLK0                                                                 | 57                                                                    |
-| A16                                            | 103                                            | D14                                                                   | 1                                                                     | HCIOMS                                                                | 28                                                                    | TCLK1                                                                 | 65                                                                    |
-| A17                                            | 104                                            | D15                                                                   | 2                                                                     | HRD                                                                   | 31                                                                    | TCLK2                                                                 | 47                                                                    |
-| A18                                            | 106                                            | DR0                                                                   | 60                                                                    | HWR                                                                   | 32                                                                    | TDI                                                                   | 75                                                                    |
-| A19                                            | 107                                            | DR1                                                                   | 67                                                                    | IOMS                                                                  | 114                                                                   | TDO                                                                   | 74                                                                    |
-| A20                                            | 108                                            | DR2                                                                   | 49                                                                    | MS0                                                                   | 115                                                                   | TFS0                                                                  | 59                                                                    |
-| A21                                            | 109                                            | DT0                                                                   | 56                                                                    | MS1                                                                   | 116                                                                   | TFS1                                                                  | 66                                                                    |
-| ACK                                            | 120                                            | DT1                                                                   | 64                                                                    | MS2                                                                   | 117                                                                   | TFS2                                                                  | 48                                                                    |
-| BG                                             | 111                                            | DT2                                                                   | 46                                                                    | MS3                                                                   | 119                                                                   | TMR0                                                                  | 43                                                                    |
-| BGH                                            | 110                                            | EMU                                                                   | 81                                                                    | OPMODE                                                                | 83                                                                    | TMR1                                                                  | 44                                                                    |
-|                                                |                                                | HACK                                                                  | 26                                                                    | CLKIN                                                                 |                                                                       | TMR2                                                                  | 45                                                                    |
-| BMODE0                                         | 70                                             |                                                                       |                                                                       |                                                                       | 132                                                                   |                                                                       | 76                                                                    |
-|                                                |                                                | HACK_P                                                                | 24                                                                    | XTAL                                                                  | 133                                                                   | TMS                                                                   |                                                                       |
+| ADSP-2196 144-Lead LQFP Pinout | ADSP-2196 144-Lead LQFP Pinout | Table 26. 144-Lead LQFP Pins (Alphabetically By Signal) (Continued) | Table 26. 144-Lead LQFP Pins (Alphabetically By Signal) (Continued) | Table 26. 144-Lead LQFP Pins (Alphabetically By Signal) (Continued) | Table 26. 144-Lead LQFP Pins (Alphabetically By Signal) (Continued) | Table 26. 144-Lead LQFP Pins (Alphabetically By Signal) (Continued) | Table 26. 144-Lead LQFP Pins (Alphabetically By Signal) (Continued) |
+| - | - | - | - | - | - | - | - |
+| Table 26 lists the LQFP pinout by signal name. | Table 26 lists the LQFP pinout by signal name. | SIGNAL | PIN # | SIGNAL | PIN # | SIGNAL | PIN # |
+| Table 26. 144-Lead LQFP | Table 26. 144-Lead LQFP | BMODE1 | 71 | HAD0 | 3 | PF0 | 34 |
+| Pins (Alphabetically By Signal) | Pins (Alphabetically By Signal) | BMS | 113 | HAD1 | 4 | PF1 | 35 |
+| SIGNAL | PIN # | BR | 112 | HAD2 | 6 | PF2 | 36 |
+| A0 | 84 | BYPASS | 72 | HAD3 | 7 | PF3 | 37 |
+| A1 | 85 | CLKOUT | 130 | HAD4 | 8 | PF4 | 38 |
+| A2 | 86 | D0 | 123 | HAD5 | 9 | PF5 | 39 |
+| A3 | 87 | D1 | 124 | HAD6 | 10 | PF6 | 41 |
+| A4 | 88 | D2 | 125 | HAD7 | 11 | PF7 | 42 |
+| A5 | 89 | D3 | 126 | HAD8 | 12 | RCLK0 | 61 |
+| A6 | 91 | D4 | 128 | HAD9 | 14 | RCLK1 | 68 |
+| A7 | 92 | D5 | 135 | HAD10 | 15 | RCLK2 | 50 |
+| A8 | 93 | D6 | 136 | HAD11 | 17 | RESET | 73 |
+| A9 | 95 | D7 | 137 | HAD12 | 18 | RFS0 | 62 |
+| A10 | 96 | D8 | 138 | HAD13 | 20 | RFS1 | 69 |
+| A11 | 97 | D9 | 139 | HAD14 | 21 | RFS2 | 51 |
+| A12 | 98 | D10 | 140 | HAD15 | 22 | RD | 122 |
+| A13 | 99 | D11 | 141 | HA16 | 23 | RXD | 52 |
+| A14 | 101 | D12 | 142 | HALE | 30 | TCK | 78 |
+| A15 | 102 | D13 | 144 | HCMS | 27 | TCLK0 | 57 |
+| A16 | 103 | D14 | 1 | HCIOMS | 28 | TCLK1 | 65 |
+| A17 | 104 | D15 | 2 | HRD | 31 | TCLK2 | 47 |
+| A18 | 106 | DR0 | 60 | HWR | 32 | TDI | 75 |
+| A19 | 107 | DR1 | 67 | IOMS | 114 | TDO | 74 |
+| A20 | 108 | DR2 | 49 | MS0 | 115 | TFS0 | 59 |
+| A21 | 109 | DT0 | 56 | MS1 | 116 | TFS1 | 66 |
+| ACK | 120 | DT1 | 64 | MS2 | 117 | TFS2 | 48 |
+| BG | 111 | DT2 | 46 | MS3 | 119 | TMR0 | 43 |
+| BGH | 110 | EMU | 81 | OPMODE | 83 | TMR1 | 44 |
+|  |  | HACK | 26 | CLKIN |  | TMR2 | 45 |
+| BMODE0 | 70 |  |  |  | 132 |  | 76 |
+|  |  | HACK_P | 24 | XTAL | 133 | TMS |  |
 
 ## ADSP-2196
 
@@ -2064,39 +2064,39 @@ For current information contact Analog Devices at 800/262-5643
 
 ## September 2001
 
-| Pins (Alphabetically Signal) (Continued)   | Pins (Alphabetically Signal) (Continued)   | pinout by pin number. By Table 27. 144-Lead LQFP   | pinout by pin number. By Table 27. 144-Lead LQFP   | Pins (Numerically By Number (Continued)   | Pins (Numerically By Number (Continued)   | LQFP Pin Table 27. 144-Lead Pins (Numerically By Number (Continued)   | LQFP Pin Table 27. 144-Lead Pins (Numerically By Number (Continued)   |
-|--------------------------------------------|--------------------------------------------|----------------------------------------------------|----------------------------------------------------|-------------------------------------------|-------------------------------------------|-----------------------------------------------------------------------|-----------------------------------------------------------------------|
-| SIGNAL                                     | PIN #                                      | Pins (Numerically Number                           | By Pin                                             | SIGNAL                                    | PIN #                                     | SIGNAL                                                                | PIN #                                                                 |
-| TRST                                       | 79                                         |                                                    |                                                    | GND                                       | 29                                        | TFS0                                                                  | 59                                                                    |
-| TXD                                        | 53                                         | SIGNAL                                             | PIN #                                              | HALE                                      | 30                                        | DR0                                                                   | 60                                                                    |
-| V DDEXT                                    | 13                                         | D14                                                | 1                                                  | HRD                                       | 31                                        | RCLK0                                                                 | 61                                                                    |
-| V DDEXT                                    | 25                                         | D15                                                | 2                                                  | HWR                                       | 32                                        | RFS0                                                                  | 62                                                                    |
-| V DDEXT                                    | 40                                         | HAD0                                               | 3                                                  | GND                                       | 33                                        | V DDEXT                                                               | 63                                                                    |
-| V DDEXT                                    | 63                                         | HAD1                                               | 4                                                  | PF0                                       | 34                                        | DT1                                                                   | 64                                                                    |
-| V DDEXT                                    | 90                                         | GND                                                | 5                                                  | PF1                                       | 35                                        | TCLK1                                                                 | 65                                                                    |
-| V DDEXT                                    | 100                                        | HAD2                                               | 6                                                  | PF2                                       | 36                                        | TFS1                                                                  | 66                                                                    |
-| V DDEXT                                    | 118                                        | HAD3                                               | 7                                                  | PF3                                       | 37                                        | DR1                                                                   | 67                                                                    |
-| V DDEXT                                    | 131                                        | HAD4                                               | 8                                                  | PF4                                       | 38                                        | RCLK1                                                                 | 68                                                                    |
-| V DDEXT                                    | 143                                        | HAD5                                               | 9                                                  | PF5                                       | 39                                        | RFS1                                                                  | 69                                                                    |
-| V DDINT                                    | 19                                         | HAD6                                               | 10                                                 | V DDEXT                                   | 40                                        | BMODE0                                                                | 70                                                                    |
-| V DDINT                                    | 58                                         | HAD7                                               | 11                                                 | PF6                                       | 41                                        | BMODE1                                                                | 71                                                                    |
-| V DDINT                                    | 82                                         | HAD8                                               | 12                                                 | PF7                                       | 42                                        | BYPASS                                                                | 72                                                                    |
-| V DDINT                                    | 127                                        | V DDEXT                                            | 13                                                 | TMR0                                      | 43                                        | RESET                                                                 | 73                                                                    |
-| GND                                        | 5                                          | HAD9                                               | 14                                                 | TMR1                                      | 44                                        | TDO                                                                   | 74                                                                    |
-| GND                                        | 16                                         | HAD10                                              | 15                                                 | TMR2                                      | 45                                        | TDI                                                                   | 75                                                                    |
-| GND                                        | 29                                         | GND                                                | 16                                                 | DT2                                       | 46                                        | TMS                                                                   | 76                                                                    |
-| GND                                        | 33                                         | HAD11                                              | 17                                                 | TCLK2                                     | 47                                        | GND                                                                   | 77                                                                    |
-| GND                                        | 54                                         | HAD12                                              | 18                                                 | TFS2                                      | 48                                        | TCK                                                                   | 78                                                                    |
-| GND                                        | 55                                         | V DDINT                                            | 19                                                 | DR2                                       | 49                                        | TRST                                                                  | 79                                                                    |
-| GND                                        | 77                                         | HAD13                                              | 20                                                 | RCLK2                                     | 50                                        | GND                                                                   | 80                                                                    |
-| GND                                        | 80                                         | HAD14                                              | 21                                                 | RFS2                                      | 51                                        | EMU                                                                   | 81                                                                    |
-| GND                                        | 94                                         | HAD15                                              | 22                                                 | RXD                                       | 52                                        | V DDINT                                                               | 82                                                                    |
-| GND                                        | 105                                        | HA16                                               | 23                                                 | TXD                                       | 53                                        | OPMODE                                                                | 83                                                                    |
-| GND                                        | 129                                        | HACK_P                                             | 24                                                 | GND                                       | 54                                        | A0                                                                    | 84                                                                    |
-| GND                                        | 134                                        | V DDEXT                                            | 25                                                 | GND                                       | 55                                        | A1                                                                    | 85                                                                    |
-| WR                                         | 121                                        | HACK                                               | 26                                                 | DT0                                       | 56                                        | A2                                                                    | 86                                                                    |
-|                                            |                                            | HCMS                                               | 27                                                 | TCLK0                                     | 57                                        | A3                                                                    | 87                                                                    |
-|                                            |                                            | HCIOMS                                             | 28                                                 | V DDINT                                   | 58                                        | A4                                                                    | 88                                                                    |
+| Pins (Alphabetically Signal) (Continued) | Pins (Alphabetically Signal) (Continued) | pinout by pin number. By Table 27. 144-Lead LQFP | pinout by pin number. By Table 27. 144-Lead LQFP | Pins (Numerically By Number (Continued) | Pins (Numerically By Number (Continued) | LQFP Pin Table 27. 144-Lead Pins (Numerically By Number (Continued) | LQFP Pin Table 27. 144-Lead Pins (Numerically By Number (Continued) |
+| - | - | - | - | - | - | - | - |
+| SIGNAL | PIN # | Pins (Numerically Number | By Pin | SIGNAL | PIN # | SIGNAL | PIN # |
+| TRST | 79 |  |  | GND | 29 | TFS0 | 59 |
+| TXD | 53 | SIGNAL | PIN # | HALE | 30 | DR0 | 60 |
+| V DDEXT | 13 | D14 | 1 | HRD | 31 | RCLK0 | 61 |
+| V DDEXT | 25 | D15 | 2 | HWR | 32 | RFS0 | 62 |
+| V DDEXT | 40 | HAD0 | 3 | GND | 33 | V DDEXT | 63 |
+| V DDEXT | 63 | HAD1 | 4 | PF0 | 34 | DT1 | 64 |
+| V DDEXT | 90 | GND | 5 | PF1 | 35 | TCLK1 | 65 |
+| V DDEXT | 100 | HAD2 | 6 | PF2 | 36 | TFS1 | 66 |
+| V DDEXT | 118 | HAD3 | 7 | PF3 | 37 | DR1 | 67 |
+| V DDEXT | 131 | HAD4 | 8 | PF4 | 38 | RCLK1 | 68 |
+| V DDEXT | 143 | HAD5 | 9 | PF5 | 39 | RFS1 | 69 |
+| V DDINT | 19 | HAD6 | 10 | V DDEXT | 40 | BMODE0 | 70 |
+| V DDINT | 58 | HAD7 | 11 | PF6 | 41 | BMODE1 | 71 |
+| V DDINT | 82 | HAD8 | 12 | PF7 | 42 | BYPASS | 72 |
+| V DDINT | 127 | V DDEXT | 13 | TMR0 | 43 | RESET | 73 |
+| GND | 5 | HAD9 | 14 | TMR1 | 44 | TDO | 74 |
+| GND | 16 | HAD10 | 15 | TMR2 | 45 | TDI | 75 |
+| GND | 29 | GND | 16 | DT2 | 46 | TMS | 76 |
+| GND | 33 | HAD11 | 17 | TCLK2 | 47 | GND | 77 |
+| GND | 54 | HAD12 | 18 | TFS2 | 48 | TCK | 78 |
+| GND | 55 | V DDINT | 19 | DR2 | 49 | TRST | 79 |
+| GND | 77 | HAD13 | 20 | RCLK2 | 50 | GND | 80 |
+| GND | 80 | HAD14 | 21 | RFS2 | 51 | EMU | 81 |
+| GND | 94 | HAD15 | 22 | RXD | 52 | V DDINT | 82 |
+| GND | 105 | HA16 | 23 | TXD | 53 | OPMODE | 83 |
+| GND | 129 | HACK_P | 24 | GND | 54 | A0 | 84 |
+| GND | 134 | V DDEXT | 25 | GND | 55 | A1 | 85 |
+| WR | 121 | HACK | 26 | DT0 | 56 | A2 | 86 |
+|  |  | HCMS | 27 | TCLK0 | 57 | A3 | 87 |
+|  |  | HCIOMS | 28 | V DDINT | 58 | A4 | 88 |
 
 ## /G33/G35/G28/G2f/G2c/G30/G2c/G31/G24/G35/G3c/G3/G37/G28/G26/G2b/G31/G2c/G26/G24/G2f/G3/G27/G24/G37/G24
 
@@ -2106,38 +2106,38 @@ For current information contact Analog Devices at 800/262-5643
 
 Table 27.  144-Lead LQFP Pins (Numerically By Pin Number  (Continued)
 
-| SIGNAL   |   PIN # |
-|----------|---------|
-| A5       |      89 |
-| V DDEXT  |      90 |
-| A6       |      91 |
-| A7       |      92 |
-| A8       |      93 |
-| GND      |      94 |
-| A9       |      95 |
-| A10      |      96 |
-| A11      |      97 |
-| A12      |      98 |
-| A13      |      99 |
-| V DDEXT  |     100 |
-| A14      |     101 |
-| A15      |     102 |
-| A16      |     103 |
-| A17      |     104 |
-| GND      |     105 |
-| A18      |     106 |
-| A19      |     107 |
-| A20      |     108 |
-| A21      |     109 |
-| BGH      |     110 |
-| BG       |     111 |
-| BR       |     112 |
-| BMS      |     113 |
-| IOMS     |     114 |
-| MS0      |     115 |
-| MS1      |     116 |
-| MS2      |     117 |
-| V DDEXT  |     118 |
+| SIGNAL | PIN # |
+| - | - |
+| A5 | 89 |
+| V DDEXT | 90 |
+| A6 | 91 |
+| A7 | 92 |
+| A8 | 93 |
+| GND | 94 |
+| A9 | 95 |
+| A10 | 96 |
+| A11 | 97 |
+| A12 | 98 |
+| A13 | 99 |
+| V DDEXT | 100 |
+| A14 | 101 |
+| A15 | 102 |
+| A16 | 103 |
+| A17 | 104 |
+| GND | 105 |
+| A18 | 106 |
+| A19 | 107 |
+| A20 | 108 |
+| A21 | 109 |
+| BGH | 110 |
+| BG | 111 |
+| BR | 112 |
+| BMS | 113 |
+| IOMS | 114 |
+| MS0 | 115 |
+| MS1 | 116 |
+| MS2 | 117 |
+| V DDEXT | 118 |
 
 September 2001
 
@@ -2149,35 +2149,35 @@ For current information contact Analog Devices at 800/262-5643
 
 Table 27.  144-Lead LQFP Pins (Numerically By Pin Number  (Continued)
 
-| Number (Continued)   | Number (Continued)   |
-|----------------------|----------------------|
-| SIGNAL               | PIN #                |
-| MS3                  | 119                  |
-| ACK                  | 120                  |
-| WR                   | 121                  |
-| RD                   | 122                  |
-| D0                   | 123                  |
-| D1                   | 124                  |
-| D2                   | 125                  |
-| D3                   | 126                  |
-| V DDINT              | 127                  |
-| D4                   | 128                  |
-| GND                  | 129                  |
-| CLKOUT               | 130                  |
-| V DDEXT              | 131                  |
-| CLKIN                | 132                  |
-| XTAL                 | 133                  |
-| GND                  | 134                  |
-| D5                   | 135                  |
-| D6                   | 136                  |
-| D7                   | 137                  |
-| D8                   | 138                  |
-| D9                   | 139                  |
-| D10                  | 140                  |
-| D11                  | 141                  |
-| D12                  | 142                  |
-| V DDEXT              | 143                  |
-| D13                  | 144                  |
+| Number (Continued) | Number (Continued) |
+| - | - |
+| SIGNAL | PIN # |
+| MS3 | 119 |
+| ACK | 120 |
+| WR | 121 |
+| RD | 122 |
+| D0 | 123 |
+| D1 | 124 |
+| D2 | 125 |
+| D3 | 126 |
+| V DDINT | 127 |
+| D4 | 128 |
+| GND | 129 |
+| CLKOUT | 130 |
+| V DDEXT | 131 |
+| CLKIN | 132 |
+| XTAL | 133 |
+| GND | 134 |
+| D5 | 135 |
+| D6 | 136 |
+| D7 | 137 |
+| D8 | 138 |
+| D9 | 139 |
+| D10 | 140 |
+| D11 | 141 |
+| D12 | 142 |
+| V DDEXT | 143 |
+| D13 | 144 |
 
 ADSP-2196
 
@@ -2193,74 +2193,74 @@ ADSP-2196
 
 ## Table 28.  144-Lead Mini-BGA Pins (Alphabetically By Signal) (Continued)
 
-| Table 28. 144-Lead Mini-BGA Pins (Alphabetically By   | Table 28. 144-Lead Mini-BGA Pins (Alphabetically By   | SIGNAL   | BALL #   |
-|-------------------------------------------------------|-------------------------------------------------------|----------|----------|
-|                                                       |                                                       | BMS      | A10      |
-| A0                                                    | J11                                                   | BYPASS   | M11      |
-| A1                                                    | H9                                                    | CLKIN    | A5       |
-| A2                                                    | H10                                                   | CLKOUT   | C6       |
-| A3                                                    | G12                                                   | D0       | D7       |
-| A4                                                    | H11                                                   | D1 D2    | A7 C7    |
-| A5                                                    | G10                                                   |          |          |
-| A6                                                    | F12                                                   | D3       | A6       |
-| A7                                                    | G11                                                   | D4       | B7       |
-| A8                                                    | F10                                                   | D5       | A4       |
-| A9                                                    | F11                                                   | D6       | C5       |
-| A10                                                   | E12                                                   | D7       | B5       |
-|                                                       | E10                                                   | D9       | A3       |
-| A12                                                   |                                                       |          |          |
-| A13                                                   | E9                                                    | D10      | C4       |
-| A14                                                   | D11                                                   | D11      | B4       |
-| A15                                                   | D10                                                   | D12 D13  | C3 A2    |
-| A16                                                   | D12                                                   |          |          |
-| A17                                                   | C11                                                   | D14      | B1       |
-| A18                                                   | C12                                                   | D15      | B2       |
-| A19                                                   | B12 B11                                               | DR0 DR1  | L7       |
-| A20                                                   |                                                       |          | K9       |
-| A21                                                   | A11                                                   | DR2      | L5       |
-| ACK                                                   | A8                                                    | TCLK0    | J6       |
-| BG                                                    | C10                                                   | DT1      | L8       |
-| BGH                                                   | B10                                                   | DT2      | H4       |
-| BMODE0                                                | L10                                                   | EMU      | J10      |
-| BMODE1                                                | L9                                                    | HACK     | H3       |
-|                                                       |                                                       | HACK_P   | G1       |
+| Table 28. 144-Lead Mini-BGA Pins (Alphabetically By | Table 28. 144-Lead Mini-BGA Pins (Alphabetically By | SIGNAL | BALL # |
+| - | - | - | - |
+|  |  | BMS | A10 |
+| A0 | J11 | BYPASS | M11 |
+| A1 | H9 | CLKIN | A5 |
+| A2 | H10 | CLKOUT | C6 |
+| A3 | G12 | D0 | D7 |
+| A4 | H11 | D1 D2 | A7 C7 |
+| A5 | G10 |  |  |
+| A6 | F12 | D3 | A6 |
+| A7 | G11 | D4 | B7 |
+| A8 | F10 | D5 | A4 |
+| A9 | F11 | D6 | C5 |
+| A10 | E12 | D7 | B5 |
+|  | E10 | D9 | A3 |
+| A12 |  |  |  |
+| A13 | E9 | D10 | C4 |
+| A14 | D11 | D11 | B4 |
+| A15 | D10 | D12 D13 | C3 A2 |
+| A16 | D12 |  |  |
+| A17 | C11 | D14 | B1 |
+| A18 | C12 | D15 | B2 |
+| A19 | B12 B11 | DR0 DR1 | L7 |
+| A20 |  |  | K9 |
+| A21 | A11 | DR2 | L5 |
+| ACK | A8 | TCLK0 | J6 |
+| BG | C10 | DT1 | L8 |
+| BGH | B10 | DT2 | H4 |
+| BMODE0 | L10 | EMU | J10 |
+| BMODE1 | L9 | HACK | H3 |
+|  |  | HACK_P | G1 |
 
 ## /G33/G35/G28/G2f/G2c/G30/G2c/G31/G24/G35/G3c/G3/G37/G28/G26/G2b/G31/G2c/G26/G24/G2f/G3/G27/G24/G37/G24
 
-| For current information contact Analog Devices at 800/262-5643 September 2001   | For current information contact Analog Devices at 800/262-5643 September 2001   | For current information contact Analog Devices at 800/262-5643 September 2001   | For current information contact Analog Devices at 800/262-5643 September 2001   |
-|---------------------------------------------------------------------------------|---------------------------------------------------------------------------------|---------------------------------------------------------------------------------|---------------------------------------------------------------------------------|
-| Table 28. 144-Lead Mini-BGA Pins Signal) (Continued)                            | Table 28. 144-Lead Mini-BGA Pins Signal) (Continued)                            |                                                                                 |                                                                                 |
-| SIGNAL                                                                          | BALL #                                                                          | SIGNAL BALL #                                                                   |                                                                                 |
-| HAD0                                                                            | C1                                                                              | PF2 M2                                                                          |                                                                                 |
-| HAD1                                                                            | B3                                                                              | PF3 L2                                                                          |                                                                                 |
-| HAD2                                                                            | C2                                                                              | PF4 M3                                                                          |                                                                                 |
-| HAD3                                                                            | D1                                                                              | PF5 L3                                                                          |                                                                                 |
-| HAD4                                                                            | D4                                                                              | PF6 K3                                                                          |                                                                                 |
-| HAD5                                                                            | D3                                                                              | PF7 M4                                                                          |                                                                                 |
-| HAD6                                                                            | D2                                                                              | RCLK0 K7                                                                        |                                                                                 |
-| HAD7                                                                            | E1                                                                              | RCLK1 J9                                                                        |                                                                                 |
-| HAD8                                                                            | E4                                                                              | RCLK2 J5                                                                        |                                                                                 |
-| HAD9                                                                            | E2                                                                              | RD B8                                                                           |                                                                                 |
-| HAD10                                                                           | F1                                                                              | RESET L12                                                                       |                                                                                 |
-| HAD11                                                                           | E3                                                                              | RFS0 K8                                                                         |                                                                                 |
-| HAD12                                                                           | F2                                                                              | RFS1 M10                                                                        |                                                                                 |
-| HAD14                                                                           | F3                                                                              | RFS2 M6                                                                         |                                                                                 |
-| HAD15                                                                           | G3                                                                              | RXD K6                                                                          |                                                                                 |
-| HAD13                                                                           | G2                                                                              | TCK K11                                                                         |                                                                                 |
-| HA16                                                                            | H2                                                                              | DT0 H6                                                                          |                                                                                 |
-| HALE                                                                            | J1                                                                              | TCLK1 M9                                                                        |                                                                                 |
-| HCIOMS                                                                          | J3                                                                              | TCLK2 K5                                                                        |                                                                                 |
-| HCMS                                                                            | H1                                                                              | TDI K12                                                                         |                                                                                 |
-| HRD                                                                             | J2                                                                              | TDO L11                                                                         |                                                                                 |
-| HWR                                                                             | K2                                                                              | TFS0 M8                                                                         |                                                                                 |
-| IOMS                                                                            | E8                                                                              | TFS1 J8                                                                         |                                                                                 |
-| MS0                                                                             | D9                                                                              | TFS2 M5                                                                         |                                                                                 |
-| MS1                                                                             | A9                                                                              | TMR0 K4                                                                         |                                                                                 |
-| MS2                                                                             | C9                                                                              | TMR1 L4                                                                         |                                                                                 |
-| MS3                                                                             | D8                                                                              | TMR2 J4                                                                         |                                                                                 |
-|                                                                                 | H12                                                                             | TMS K10                                                                         | OPMODE                                                                          |
-| PF1                                                                             | L1                                                                              | TXD M7                                                                          |                                                                                 |
-| PF0                                                                             |                                                                                 | TRST J12                                                                        | K1                                                                              |
+| For current information contact Analog Devices at 800/262-5643 September 2001 | For current information contact Analog Devices at 800/262-5643 September 2001 | For current information contact Analog Devices at 800/262-5643 September 2001 | For current information contact Analog Devices at 800/262-5643 September 2001 |
+| - | - | - | - |
+| Table 28. 144-Lead Mini-BGA Pins Signal) (Continued) | Table 28. 144-Lead Mini-BGA Pins Signal) (Continued) |  |  |
+| SIGNAL | BALL # | SIGNAL BALL # |  |
+| HAD0 | C1 | PF2 M2 |  |
+| HAD1 | B3 | PF3 L2 |  |
+| HAD2 | C2 | PF4 M3 |  |
+| HAD3 | D1 | PF5 L3 |  |
+| HAD4 | D4 | PF6 K3 |  |
+| HAD5 | D3 | PF7 M4 |  |
+| HAD6 | D2 | RCLK0 K7 |  |
+| HAD7 | E1 | RCLK1 J9 |  |
+| HAD8 | E4 | RCLK2 J5 |  |
+| HAD9 | E2 | RD B8 |  |
+| HAD10 | F1 | RESET L12 |  |
+| HAD11 | E3 | RFS0 K8 |  |
+| HAD12 | F2 | RFS1 M10 |  |
+| HAD14 | F3 | RFS2 M6 |  |
+| HAD15 | G3 | RXD K6 |  |
+| HAD13 | G2 | TCK K11 |  |
+| HA16 | H2 | DT0 H6 |  |
+| HALE | J1 | TCLK1 M9 |  |
+| HCIOMS | J3 | TCLK2 K5 |  |
+| HCMS | H1 | TDI K12 |  |
+| HRD | J2 | TDO L11 |  |
+| HWR | K2 | TFS0 M8 |  |
+| IOMS | E8 | TFS1 J8 |  |
+| MS0 | D9 | TFS2 M5 |  |
+| MS1 | A9 | TMR0 K4 |  |
+| MS2 | C9 | TMR1 L4 |  |
+| MS3 | D8 | TMR2 J4 |  |
+|  | H12 | TMS K10 | OPMODE |
+| PF1 | L1 | TXD M7 |  |
+| PF0 |  | TRST J12 | K1 |
 
 REV. PrA
 
@@ -2392,74 +2392,74 @@ Table 29 lists the mini-BGA pinout by ball number.
 
 Table 29.  144-Lead Mini-BGA Pins (Numerically By Ball Number)
 
-| SIGNAL   | BALL #   |
-|----------|----------|
-| GND      | A1       |
-| D13      | A2       |
-| D9       | A3       |
-| D5       | A4       |
-| CLKIN    | A5       |
-| D3       | A6       |
-| D1       | A7       |
-| ACK      | A8       |
-| MS1      | A9       |
-| BMS      | A10      |
-| A21      | A11      |
-| GND      | A12      |
-| D14      | B1       |
-| D15      | B2       |
-| HAD1     | B3       |
-| D11      | B4       |
-| D7       | B5       |
-| XTAL     | B6       |
-| D4       | B7       |
-| RD       | B8       |
-| BR       | B9       |
-| BGH      | B10      |
-| A20      | B11      |
-| A19      | B12      |
-| HAD0     | C1       |
-| HAD2     | C2       |
-| D12      | C3       |
-| D10      | C4       |
-| D6       | C5       |
+| SIGNAL | BALL # |
+| - | - |
+| GND | A1 |
+| D13 | A2 |
+| D9 | A3 |
+| D5 | A4 |
+| CLKIN | A5 |
+| D3 | A6 |
+| D1 | A7 |
+| ACK | A8 |
+| MS1 | A9 |
+| BMS | A10 |
+| A21 | A11 |
+| GND | A12 |
+| D14 | B1 |
+| D15 | B2 |
+| HAD1 | B3 |
+| D11 | B4 |
+| D7 | B5 |
+| XTAL | B6 |
+| D4 | B7 |
+| RD | B8 |
+| BR | B9 |
+| BGH | B10 |
+| A20 | B11 |
+| A19 | B12 |
+| HAD0 | C1 |
+| HAD2 | C2 |
+| D12 | C3 |
+| D10 | C4 |
+| D6 | C5 |
 
 ## /G33/G35/G28/G2f/G2c/G30/G2c/G31/G24/G35/G3c/G3/G37/G28/G26/G2b/G31/G2c/G26/G24/G2f/G3/G27/G24/G37/G24
 
-| September 2001                                                         | September 2001                                                         | For current information contact Analog Devices at 800/262-5643   | For current information contact Analog Devices at 800/262-5643   | ADSP-2196       |
-|------------------------------------------------------------------------|------------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|-----------------|
-| Table 29. 144-Lead Mini-BGA Pins (Numerically Ball Number) (Continued) | Table 29. 144-Lead Mini-BGA Pins (Numerically Ball Number) (Continued) |                                                                  |                                                                  | (Numerically By |
-| SIGNAL                                                                 | BALL #                                                                 |                                                                  | SIGNAL BALL #                                                    | (Numerically By |
-| CLKOUT                                                                 | C6                                                                     |                                                                  | A10 E12                                                          |                 |
-| D2                                                                     | C7                                                                     |                                                                  | HAD10 F1                                                         |                 |
-| WR                                                                     | C8                                                                     |                                                                  | HAD12 F2                                                         |                 |
-| MS2                                                                    | C9                                                                     |                                                                  | HAD14 F3                                                         |                 |
-| BG                                                                     | C10                                                                    |                                                                  | V DDINT F4                                                       |                 |
-| A17                                                                    | C11                                                                    |                                                                  | V DDEXT F5                                                       |                 |
-| A18                                                                    | C12                                                                    |                                                                  | V DDEXT F6                                                       |                 |
-| HAD3                                                                   | D1                                                                     |                                                                  | GND F7                                                           |                 |
-| HAD6                                                                   | D2                                                                     |                                                                  | GND F8                                                           |                 |
-| HAD5                                                                   | D3                                                                     |                                                                  | GND F9                                                           |                 |
-| HAD4                                                                   | D4                                                                     |                                                                  | A8 F10                                                           |                 |
-| D8                                                                     | D5                                                                     |                                                                  | A9 F11                                                           |                 |
-| V DDINT                                                                | D6                                                                     |                                                                  | A6 F12                                                           |                 |
-| D0                                                                     | D7                                                                     |                                                                  | HACK_P G1                                                        |                 |
-| MS3                                                                    | D8                                                                     |                                                                  | HAD13 G2                                                         |                 |
-| MS0                                                                    | D9                                                                     |                                                                  | HAD15 G3                                                         |                 |
-| A15                                                                    | D10                                                                    |                                                                  | GND G4                                                           |                 |
-| A14                                                                    | D11                                                                    |                                                                  | GND G5                                                           |                 |
-| A16                                                                    | D12                                                                    |                                                                  | GND G6                                                           |                 |
-| HAD7                                                                   | E1                                                                     |                                                                  | V DDEXT G7                                                       |                 |
-| HAD9                                                                   | E2                                                                     |                                                                  | V DDEXT G8                                                       |                 |
-| HAD11                                                                  | E3                                                                     |                                                                  | V DDINT G9                                                       |                 |
-| HAD8                                                                   | E4                                                                     |                                                                  | A5 G10                                                           |                 |
-| V DDEXT                                                                | E5                                                                     |                                                                  | A7 G11                                                           |                 |
-| V DDEXT                                                                | E6                                                                     |                                                                  | A3 G12                                                           |                 |
-| GND                                                                    | E7                                                                     |                                                                  | HCMS H1                                                          |                 |
-| IOMS                                                                   | E8                                                                     |                                                                  | HA16 H2                                                          |                 |
-| A13                                                                    | E9                                                                     |                                                                  | HACK H3                                                          |                 |
-| A12                                                                    | E10                                                                    |                                                                  | H4                                                               |                 |
-|                                                                        |                                                                        |                                                                  | DT2                                                              |                 |
+| September 2001 | September 2001 | For current information contact Analog Devices at 800/262-5643 | For current information contact Analog Devices at 800/262-5643 | ADSP-2196 |
+| - | - | - | - | - |
+| Table 29. 144-Lead Mini-BGA Pins (Numerically Ball Number) (Continued) | Table 29. 144-Lead Mini-BGA Pins (Numerically Ball Number) (Continued) |  |  | (Numerically By |
+| SIGNAL | BALL # |  | SIGNAL BALL # | (Numerically By |
+| CLKOUT | C6 |  | A10 E12 |  |
+| D2 | C7 |  | HAD10 F1 |  |
+| WR | C8 |  | HAD12 F2 |  |
+| MS2 | C9 |  | HAD14 F3 |  |
+| BG | C10 |  | V DDINT F4 |  |
+| A17 | C11 |  | V DDEXT F5 |  |
+| A18 | C12 |  | V DDEXT F6 |  |
+| HAD3 | D1 |  | GND F7 |  |
+| HAD6 | D2 |  | GND F8 |  |
+| HAD5 | D3 |  | GND F9 |  |
+| HAD4 | D4 |  | A8 F10 |  |
+| D8 | D5 |  | A9 F11 |  |
+| V DDINT | D6 |  | A6 F12 |  |
+| D0 | D7 |  | HACK_P G1 |  |
+| MS3 | D8 |  | HAD13 G2 |  |
+| MS0 | D9 |  | HAD15 G3 |  |
+| A15 | D10 |  | GND G4 |  |
+| A14 | D11 |  | GND G5 |  |
+| A16 | D12 |  | GND G6 |  |
+| HAD7 | E1 |  | V DDEXT G7 |  |
+| HAD9 | E2 |  | V DDEXT G8 |  |
+| HAD11 | E3 |  | V DDINT G9 |  |
+| HAD8 | E4 |  | A5 G10 |  |
+| V DDEXT | E5 |  | A7 G11 |  |
+| V DDEXT | E6 |  | A3 G12 |  |
+| GND | E7 |  | HCMS H1 |  |
+| IOMS | E8 |  | HA16 H2 |  |
+| A13 | E9 |  | HACK H3 |  |
+| A12 | E10 |  | H4 |  |
+|  |  |  | DT2 |  |
 
 REV. PrA
 
@@ -2467,39 +2467,39 @@ This information applies to a product under development. Its characteristics and
 
 ## /G33/G35/G28/G2f/G2c/G30/G2c/G31/G24/G35/G3c/G3/G37/G28/G26/G2b/G31/G2c/G26/G24/G2f/G3/G27/G24/G37/G24
 
-| September 2001                                                         | September 2001                                                         | For current information contact Analog Devices at 800/262-5643   | For current information contact Analog Devices at 800/262-5643   | ADSP-2196       |
-|------------------------------------------------------------------------|------------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|-----------------|
-| Table 29. 144-Lead Mini-BGA Pins (Numerically Ball Number) (Continued) | Table 29. 144-Lead Mini-BGA Pins (Numerically Ball Number) (Continued) | By Table 29. 144-Lead Mini-BGA Ball Number) (Continued)          | By Table 29. 144-Lead Mini-BGA Ball Number) (Continued)          | (Numerically By |
-| SIGNAL                                                                 | BALL #                                                                 | SIGNAL                                                           | BALL #                                                           | (Numerically By |
-| DT0                                                                    | H6                                                                     | TDI                                                              | K12                                                              |                 |
-| V DDEXT                                                                | H7                                                                     | PF1                                                              | L1                                                               |                 |
-| V DDEXT                                                                | H8                                                                     | PF3                                                              | L2                                                               |                 |
-| A1                                                                     | H9                                                                     | PF5                                                              | L3                                                               |                 |
-| A2                                                                     | H10                                                                    | TMR1                                                             | L4                                                               |                 |
-| A4                                                                     | H11                                                                    | DR2                                                              | L5                                                               |                 |
-| OPMODE                                                                 | H12                                                                    | GND                                                              | L6                                                               |                 |
-| HALE                                                                   | J1                                                                     | DR0                                                              | L7                                                               |                 |
-| HRD                                                                    | J2                                                                     | DT1                                                              | L8                                                               |                 |
-| HCIOMS                                                                 | J3                                                                     | BMODE1                                                           | L9                                                               |                 |
-| TMR2                                                                   | J4                                                                     | BMODE0                                                           | L10                                                              |                 |
-| RCLK2                                                                  | J5                                                                     | TDO                                                              | L11                                                              |                 |
-| TCLK0                                                                  | J6                                                                     | RESET                                                            | L12                                                              |                 |
-| V DDINT                                                                | J7                                                                     | GND                                                              | M1                                                               |                 |
-| TFS1                                                                   | J8                                                                     | PF2                                                              | M2                                                               |                 |
-| RCLK1                                                                  | J9                                                                     | PF4                                                              | M3                                                               |                 |
-| EMU                                                                    | J10                                                                    | PF7                                                              | M4                                                               |                 |
-| A0                                                                     | J11                                                                    | TFS2                                                             | M5                                                               |                 |
-| TRST                                                                   | J12                                                                    | RFS2                                                             | M6                                                               |                 |
-| PF0                                                                    | K1                                                                     | TXD                                                              | M7                                                               |                 |
-| HWR                                                                    | K2                                                                     | TFS0                                                             | M8                                                               |                 |
-| PF6                                                                    | K3                                                                     | TCLK1                                                            | M9                                                               |                 |
-| TMR0                                                                   | K4                                                                     | RFS1                                                             | M10                                                              |                 |
-| TCLK2                                                                  | K5                                                                     | BYPASS                                                           | M11                                                              |                 |
-| RXD                                                                    | K6                                                                     | GND                                                              | M12                                                              |                 |
-| RCLK0                                                                  | K7                                                                     |                                                                  |                                                                  |                 |
-| RFS0                                                                   | K8                                                                     |                                                                  |                                                                  |                 |
-| DR1                                                                    | K9                                                                     |                                                                  |                                                                  |                 |
-| TMS                                                                    | K10                                                                    |                                                                  |                                                                  |                 |
+| September 2001 | September 2001 | For current information contact Analog Devices at 800/262-5643 | For current information contact Analog Devices at 800/262-5643 | ADSP-2196 |
+| - | - | - | - | - |
+| Table 29. 144-Lead Mini-BGA Pins (Numerically Ball Number) (Continued) | Table 29. 144-Lead Mini-BGA Pins (Numerically Ball Number) (Continued) | By Table 29. 144-Lead Mini-BGA Ball Number) (Continued) | By Table 29. 144-Lead Mini-BGA Ball Number) (Continued) | (Numerically By |
+| SIGNAL | BALL # | SIGNAL | BALL # | (Numerically By |
+| DT0 | H6 | TDI | K12 |  |
+| V DDEXT | H7 | PF1 | L1 |  |
+| V DDEXT | H8 | PF3 | L2 |  |
+| A1 | H9 | PF5 | L3 |  |
+| A2 | H10 | TMR1 | L4 |  |
+| A4 | H11 | DR2 | L5 |  |
+| OPMODE | H12 | GND | L6 |  |
+| HALE | J1 | DR0 | L7 |  |
+| HRD | J2 | DT1 | L8 |  |
+| HCIOMS | J3 | BMODE1 | L9 |  |
+| TMR2 | J4 | BMODE0 | L10 |  |
+| RCLK2 | J5 | TDO | L11 |  |
+| TCLK0 | J6 | RESET | L12 |  |
+| V DDINT | J7 | GND | M1 |  |
+| TFS1 | J8 | PF2 | M2 |  |
+| RCLK1 | J9 | PF4 | M3 |  |
+| EMU | J10 | PF7 | M4 |  |
+| A0 | J11 | TFS2 | M5 |  |
+| TRST | J12 | RFS2 | M6 |  |
+| PF0 | K1 | TXD | M7 |  |
+| HWR | K2 | TFS0 | M8 |  |
+| PF6 | K3 | TCLK1 | M9 |  |
+| TMR0 | K4 | RFS1 | M10 |  |
+| TCLK2 | K5 | BYPASS | M11 |  |
+| RXD | K6 | GND | M12 |  |
+| RCLK0 | K7 |  |  |  |
+| RFS0 | K8 |  |  |  |
+| DR1 | K9 |  |  |  |
+| TMS | K10 |  |  |  |
 
 REV. PrA
 
@@ -2541,11 +2541,11 @@ For current information contact Analog Devices at 800/262-5643
 
 ## ORDERING GUIDE
 
-| Part Number 1, 2   | Ambient Temperature Range   | Instruction Rate   | On-Chip SRAM   | Operating Voltage   |
-|--------------------|-----------------------------|--------------------|----------------|---------------------|
-| ADSP-2196MKST-160X | 0ºC to 70ºC                 | 160MHz             | 1.3M bit       | 2.5 Int./3.3 Ext. V |
-| ADSP-2196MBST-140X | -40ºC to 85ºC               | 140MHz             | 1.3M bit       | 2.5 Int./3.3 Ext. V |
-| ADSP-2196MKCA-160X | 0ºC to 70ºC                 | 160MHz             | 1.3M bit       | 2.5 Int./3.3 Ext. V |
-| ADSP-2196MBCA-140X | -40ºC to 85ºC               | 140MHz             | 1.3M bit       | 2.5 Int./3.3 Ext. V |
+| Part Number 1, 2 | Ambient Temperature Range | Instruction Rate | On-Chip SRAM | Operating Voltage |
+| - | - | - | - | - |
+| ADSP-2196MKST-160X | 0ºC to 70ºC | 160MHz | 1.3M bit | 2.5 Int./3.3 Ext. V |
+| ADSP-2196MBST-140X | -40ºC to 85ºC | 140MHz | 1.3M bit | 2.5 Int./3.3 Ext. V |
+| ADSP-2196MKCA-160X | 0ºC to 70ºC | 160MHz | 1.3M bit | 2.5 Int./3.3 Ext. V |
+| ADSP-2196MBCA-140X | -40ºC to 85ºC | 140MHz | 1.3M bit | 2.5 Int./3.3 Ext. V |
 
 ADSP-2196

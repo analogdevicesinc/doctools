@@ -5,23 +5,23 @@ The MAX7452 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| C1            |     1 | 1µF ± 10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105K    |
-| C2, C3        |     2 | 0.1µF ± 10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K |
-| IN, OUT       |     2 | 75 Ω PC board mount BNC connectors                                |
-| JU1, JU2      |     2 | 2-pin headers                                                     |
-| JU3, JU4      |     2 | 3-pin headers                                                     |
-| R1, R2        |     2 | 75 Ω ± 1% resistors (0805)                                        |
-| U1            |     1 | MAX7452ESA (8-pin SO-EP)                                          |
-| -             |     4 | Shunts                                                            |
-| -             |     1 | MAX7452 PC board                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ± 10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105K |
+| C2, C3 | 2 | 0.1µF ± 10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K |
+| IN, OUT | 2 | 75 Ω PC board mount BNC connectors |
+| JU1, JU2 | 2 | 2-pin headers |
+| JU3, JU4 | 2 | 3-pin headers |
+| R1, R2 | 2 | 75 Ω ± 1% resistors (0805) |
+| U1 | 1 | MAX7452ESA (8-pin SO-EP) |
+| - | 4 | Shunts |
+| - | 1 | MAX7452 PC board |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE                |
-|------------|--------------|--------------|------------------------|
-| TDK        | 847-803-6100 | 847-390-4405 | www.component .tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| TDK | 847-803-6100 | 847-390-4405 | www.component .tdk.com |
 
 Note: Indicate that you are using the MAX7452 EV kit when contacting this supplier.
 
@@ -43,9 +43,9 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX7452EVKIT | 0 ° C to +70 ° C | 8 SO-EP*     |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX7452EVKIT | 0 ° C to +70 ° C | 8 SO-EP* |
 
 ## Quick Start
 
@@ -108,10 +108,10 @@ The MAX7452 EV kit features an option to terminate the video input channel to 75
 
 ## Table 1. JU1 Jumper Selection
 
-| SHUNT POSITION      | VIDEO INPUT SIGNAL TERMINATION   |
-|---------------------|----------------------------------|
-| Installed (default) | 75 Ω                             |
-| Not installed       | Unterminated                     |
+| SHUNT POSITION | VIDEO INPUT SIGNAL TERMINATION |
+| - | - |
+| Installed (default) | 75 Ω |
+| Not installed | Unterminated |
 
 ## Output Termination
 
@@ -119,10 +119,10 @@ The MAX7452 EV kit features an option to series terminate the video output chann
 
 ## Table 2. JU2 Jumper Selection
 
-| SHUNT POSITION          | VIDEO OUTPUT SIGNAL TERMINATION   |
-|-------------------------|-----------------------------------|
-| Installed               | Unterminated                      |
-| Not installed (default) | 75 Ω                              |
+| SHUNT POSITION | VIDEO OUTPUT SIGNAL TERMINATION |
+| - | - |
+| Installed | Unterminated |
+| Not installed (default) | 75 Ω |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -136,13 +136,13 @@ The MAX7452 EV kit features an option to select the AGC and output buffer gain. 
 
 ## Table 3. JU3 and JU4 Jumper Selection
 
-| SHUNT POSITION   | SHUNT POSITION   | V OUT                  |
-|------------------|------------------|------------------------|
-| JU3 (GSET)       | JU4 (AGCD)       | V OUT                  |
-| 2 and 3 (low)    | 2 and 3 (low)    | 1V P-P fixed           |
-| 1 and 2 (high)   | 2 and 3 (low)    | 2V P-P fixed (default) |
-| 2 and 3 (low)    | 1 and 2 (high)   | V OUT = V IN           |
-| 1 and 2 (high)   | 1 and 2 (high)   | V OUT = 2V IN          |
+| SHUNT POSITION | SHUNT POSITION | V OUT |
+| - | - | - |
+| JU3 (GSET) | JU4 (AGCD) | V OUT |
+| 2 and 3 (low) | 2 and 3 (low) | 1V P-P fixed |
+| 1 and 2 (high) | 2 and 3 (low) | 2V P-P fixed (default) |
+| 2 and 3 (low) | 1 and 2 (high) | V OUT = V IN |
+| 1 and 2 (high) | 1 and 2 (high) | V OUT = 2V IN |
 
 <!-- image -->
 

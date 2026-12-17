@@ -17,9 +17,9 @@ The MAX9502G/MAX9502M consumes only 5.3mA quiescent supply current. An active-lo
 
 ## Component Supplier
 
-| SUPPLIER   | PHONE        | FAX   | WEBSITE               |
-|------------|--------------|-------|-----------------------|
-| TDK Corp.  | 847-803-6100 | -     | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| TDK Corp. | 847-803-6100 | - | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9502G when contacting this component supplier.
 
@@ -38,24 +38,24 @@ Note: Indicate that you are using the MAX9502G when contacting this component su
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9502GEVKIT | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                     |
-|---------------|-------|---------------------------------------------------------------------------------|
-| C1, C3        |     2 | 0.1µF ±10%, 6.3V X7R ceramic capacitors (0603) TDK C1608X7R1E104K               |
-| C2, C4        |     0 | Not installed, capacitor (0.01µF to 1µF, depending on application requirements) |
-| C5            |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M                 |
-| J1, J2        |     2 | BNC connectors, vertical, PCBA                                                  |
-| J3, J4        |     2 | Wire loops                                                                      |
-| JU1-JU4       |     4 | 3-pin headers                                                                   |
-| R1-R4         |     4 | 75 Ω ±1% resistors (R603)                                                       |
-| U1            |     1 | MAX9502GELT+T (6-pin µDFN)                                                      |
-| U2            |     1 | MAX9502GEXK+T (5-pin SC70)                                                      |
-| -             |     1 | PCB: MAX9502G Dual Package Evaluation Kit                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 0.1µF ±10%, 6.3V X7R ceramic capacitors (0603) TDK C1608X7R1E104K |
+| C2, C4 | 0 | Not installed, capacitor (0.01µF to 1µF, depending on application requirements) |
+| C5 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M |
+| J1, J2 | 2 | BNC connectors, vertical, PCBA |
+| J3, J4 | 2 | Wire loops |
+| JU1-JU4 | 4 | 3-pin headers |
+| R1-R4 | 4 | 75 Ω ±1% resistors (R603) |
+| U1 | 1 | MAX9502GELT+T (6-pin µDFN) |
+| U2 | 1 | MAX9502GEXK+T (5-pin SC70) |
+| - | 1 | PCB: MAX9502G Dual Package Evaluation Kit |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -141,12 +141,12 @@ Jumpers JU1 and JU4 control the I/O signal selection. Only one MAX9502G/MAX9502M
 
 ## Table 1. JU1/JU4 Jumper Selection
 
-| JUMPER   | SHUNT POSITION   | FUNCTION                             |
-|----------|------------------|--------------------------------------|
-| JU1      | 1-2*             | Input signal applied to U1 (µDFN)    |
-| JU1      | 2-3              | Input signal applied to U2 (SC70)    |
-| JU4      | 1-2*             | Output signal sourced from U1 (µDFN) |
-| JU4      | 2-3              | Output signal sourced from U2 (SC70) |
+| JUMPER | SHUNT POSITION | FUNCTION |
+| - | - | - |
+| JU1 | 1-2* | Input signal applied to U1 (µDFN) |
+| JU1 | 2-3 | Input signal applied to U2 (SC70) |
+| JU4 | 1-2* | Output signal sourced from U1 (µDFN) |
+| JU4 | 2-3 | Output signal sourced from U2 (SC70) |
 
 *Default position.
 
@@ -156,12 +156,12 @@ Jumpers JU2 and JU3 control the shutdown mode ( SHDN ) of the MAX9502G/MAX9502M 
 
 ## Table 2. JU2/JU3 Jumper Selection
 
-| SHUNT POSITION                                           | SHDN PIN                 | FUNCTION                         |
-|----------------------------------------------------------|--------------------------|----------------------------------|
-| 1-2*                                                     | Logic level high (+3VDC) | Device enabled                   |
-| 2-3                                                      | Logic level low (0VDC)   | Device disabled (low-power mode) |
-| Logic controller connected to center pin (2) and GND (3) | Logic level high         | Device enabled                   |
-| Logic controller connected to center pin (2) and GND (3) | Logic level low          | Device disabled                  |
+| SHUNT POSITION | SHDN PIN | FUNCTION |
+| - | - | - |
+| 1-2* | Logic level high (+3VDC) | Device enabled |
+| 2-3 | Logic level low (0VDC) | Device disabled (low-power mode) |
+| Logic controller connected to center pin (2) and GND (3) | Logic level high | Device enabled |
+| Logic controller connected to center pin (2) and GND (3) | Logic level low | Device disabled |
 
 *Default position.
 

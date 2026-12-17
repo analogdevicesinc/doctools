@@ -230,23 +230,23 @@ MFR\_IOUT\_PEAK ................................................................
 
 <!-- image -->
 
-| MFR_ADC_CONTROL_LT7176....................................................................................................................................................53                          |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MFR_VOUT_PEAK.......................................................................................................................................................................54                |
-| MFR_VIN_PEAK...........................................................................................................................................................................54             |
-| MFR_TEMPERATURE_1_PEAK....................................................................................................................................................54                          |
-| MFR_READ_PWM_CFG ...............................................................................................................................................................54                    |
-| MFR_READ_VOUT_CFG ..............................................................................................................................................................54                    |
-| MFR_CLEAR_PEAKS....................................................................................................................................................................55                 |
-| NVMCommands .............................................................................................................................................................................55           |
-| Store/Restore .............................................................................................................................................................................55         |
-| STORE_USER_ALL......................................................................................................................................................................55                |
-| RESTORE_USER_ALL..................................................................................................................................................................56                  |
-| MFR_COMPARE_USER_ALL........................................................................................................................................................56                        |
-| MFR_USER_DATA_00 and MFR_USER_DATA_01.......................................................................................................................56                                        |
-| MFR_DISABLE_OUTPUT.............................................................................................................................................................56                     |
-| MFR_NVM_USER_WRITES_REMAINING.....................................................................................................................................56                                  |
-| MFR_NVM_USER_WP .................................................................................................................................................................56                   |
+| MFR_ADC_CONTROL_LT7176....................................................................................................................................................53 |
+| - |
+| MFR_VOUT_PEAK.......................................................................................................................................................................54 |
+| MFR_VIN_PEAK...........................................................................................................................................................................54 |
+| MFR_TEMPERATURE_1_PEAK....................................................................................................................................................54 |
+| MFR_READ_PWM_CFG ...............................................................................................................................................................54 |
+| MFR_READ_VOUT_CFG ..............................................................................................................................................................54 |
+| MFR_CLEAR_PEAKS....................................................................................................................................................................55 |
+| NVMCommands .............................................................................................................................................................................55 |
+| Store/Restore .............................................................................................................................................................................55 |
+| STORE_USER_ALL......................................................................................................................................................................55 |
+| RESTORE_USER_ALL..................................................................................................................................................................56 |
+| MFR_COMPARE_USER_ALL........................................................................................................................................................56 |
+| MFR_USER_DATA_00 and MFR_USER_DATA_01.......................................................................................................................56 |
+| MFR_DISABLE_OUTPUT.............................................................................................................................................................56 |
+| MFR_NVM_USER_WRITES_REMAINING.....................................................................................................................................56 |
+| MFR_NVM_USER_WP .................................................................................................................................................................56 |
 | Revision History ..................................................................................................................................................................................58 |
 
 ## PMBus/SMBus/I 2 C
@@ -310,133 +310,133 @@ Some of the unpublished commands are read-only and generate a communications, me
 
 Table 1. Supported PMBus and MFR Commands 1
 
-| COMMANDNAME 2   | COMMAND CODE   | DESCRIPTION                                                                      | TYPE      | DATA FORMAT   | UNIT   | NVM 3   | DEFAULT VALUE   |
-|-----------------|----------------|----------------------------------------------------------------------------------|-----------|---------------|--------|---------|-----------------|
-| PAGE            | 0x00           | Provides integration with multipage PMBus devices.                               | R/W byte  | Register      |        | No      | 0x00            |
-| OPERATION       | 0x01           | Operating modecontrol. On/off, margin high, and margin low.                      | R/W byte  | Register      |        | Yes     | 0x80            |
-| ON_OFF_CONFIG   | 0x02           | RUNpin and PMBus bus on/off command configuration.                               | R/W byte  | Register      |        | Yes     | 0x1E            |
-| CLEAR_FAULTS    | 0x03           | Clears any fault bits that have been set.                                        | Send byte |               |        |         |                 |
-| PAGE_PLUS_WRITE | 0x05           | Writes a command directly to a specified page.                                   | W block   |               |        |         |                 |
-| PAGE_PLUS_READ  | 0x06           | Reads a command directly from a specified page.                                  | Block R/W |               |        |         |                 |
-| ZONE_CONFIG     | 0x07           | Assigns the current page to the specified zone number for ZONE_WRITE operations. | W word    | Register      |        | Yes     | 0xFEFE          |
-| ZONE_ACTIVE     | 0x08           | Selects the active zone for ZONE_WRITE operations.                               | W word    | Register      |        | No      | 0xFEFE          |
-| WRITE_PROTECT   | 0x10           | Level of protection provided by the device against accidental changes.           | R/W byte  | Register      |        | Yes     | 0x00            |
-| STORE_USER_ALL  | 0x15           | Stores user operating memory to NVM. It can be written three times.              | Send byte |               |        |         |                 |
+| COMMANDNAME 2 | COMMAND CODE | DESCRIPTION | TYPE | DATA FORMAT | UNIT | NVM 3 | DEFAULT VALUE |
+| - | - | - | - | - | - | - | - |
+| PAGE | 0x00 | Provides integration with multipage PMBus devices. | R/W byte | Register |  | No | 0x00 |
+| OPERATION | 0x01 | Operating modecontrol. On/off, margin high, and margin low. | R/W byte | Register |  | Yes | 0x80 |
+| ON_OFF_CONFIG | 0x02 | RUNpin and PMBus bus on/off command configuration. | R/W byte | Register |  | Yes | 0x1E |
+| CLEAR_FAULTS | 0x03 | Clears any fault bits that have been set. | Send byte |  |  |  |  |
+| PAGE_PLUS_WRITE | 0x05 | Writes a command directly to a specified page. | W block |  |  |  |  |
+| PAGE_PLUS_READ | 0x06 | Reads a command directly from a specified page. | Block R/W |  |  |  |  |
+| ZONE_CONFIG | 0x07 | Assigns the current page to the specified zone number for ZONE_WRITE operations. | W word | Register |  | Yes | 0xFEFE |
+| ZONE_ACTIVE | 0x08 | Selects the active zone for ZONE_WRITE operations. | W word | Register |  | No | 0xFEFE |
+| WRITE_PROTECT | 0x10 | Level of protection provided by the device against accidental changes. | R/W byte | Register |  | Yes | 0x00 |
+| STORE_USER_ALL | 0x15 | Stores user operating memory to NVM. It can be written three times. | Send byte |  |  |  |  |
 
-| COMMANDNAME 2        | COMMAND CODE   | DESCRIPTION                                                                 | TYPE      | DATA FORMAT   | UNIT   | NVM 3   | DEFAULT VALUE   |
-|----------------------|----------------|-----------------------------------------------------------------------------|-----------|---------------|--------|---------|-----------------|
-| RESTORE_USER_ALL     | 0x16           | Restores user operating memory from NVM.                                    | Send byte |               |        |         |                 |
-| CAPABILITY           | 0x19           | Summary of PMBus optional communication protocols supported by this device. | R byte    | Register      |        | No      | 0xD8            |
-| QUERY                | 0x1A           | Asks if a givencommand is supported, and what data formats are supported.   | Block R/W | Register      |        | No      |                 |
-| SMBALERT_MASK        | 0x1B           | Masks ALERT activity.                                                       | Block R/W | Register      |        | Yes     |                 |
-| VOUT_MODE            | 0x20           | Output voltage format and exponent.                                         | R byte    | Register      |        | No      | 0x60            |
-| VOUT_COMMAND         | 0x21           | Nominal output voltage set point.                                           | R/W word  | IEEE          | V      | Yes     | 0.3, 0x34CD     |
-| VOUT_MAX             | 0x24           | Upper limit on the commanded output voltage.                                | R/W word  | IEEE          | V      | Yes     | 0.323, 0x352B   |
-| VOUT_MARGIN_HIGH     | 0x25           | Margin high output voltage set point.                                       | R/W word  | IEEE          | V      | Yes     | 0.315, 0x350A   |
-| VOUT_MARGIN_LOW      | 0x26           | Margin low output voltage set point.                                        | R/W word  | IEEE          | V      | Yes     | 0.3, 0x34CD     |
-| VOUT_TRANSITION_RATE | 0x27           | Rates the output changes when V OUT is commanded to a new value.            | R/W word  | IEEE          | V/ms   | Yes     | 0.25, 0x3400    |
-| FREQUENCY_SWITCH     | 0x33           | Switching frequency of the regulator.                                       | R/W word  | IEEE          | kHz    | Yes     | 1000.0, 0x63D0  |
-| VIN_ON               | 0x35           | Input voltage at which the unit must start power conversion.                | R/W Word  | IEEE          | V      | Yes     | 1.4, 0x3D9A     |
-| VIN_OFF              | 0x36           | Input voltage at which the unit must stop power conversion.                 | R/W word  | IEEE          | V      | Yes     | 1.35, 0x3D66    |
-| IOUT_CAL_OFFSET      | 0x39           | Offset for READ_IOUT.                                                       | R/W word  | IEEE          | A      | Yes     | 0.32, 0x351F    |
-| VOUT_OV_FAULT_LIMIT  | 0x40           | Output overvoltage (OV) fault limit.                                        | R/W word  | IEEE          | V      | Yes     | 0.33, 0x3548    |
+| COMMANDNAME 2 | COMMAND CODE | DESCRIPTION | TYPE | DATA FORMAT | UNIT | NVM 3 | DEFAULT VALUE |
+| - | - | - | - | - | - | - | - |
+| RESTORE_USER_ALL | 0x16 | Restores user operating memory from NVM. | Send byte |  |  |  |  |
+| CAPABILITY | 0x19 | Summary of PMBus optional communication protocols supported by this device. | R byte | Register |  | No | 0xD8 |
+| QUERY | 0x1A | Asks if a givencommand is supported, and what data formats are supported. | Block R/W | Register |  | No |  |
+| SMBALERT_MASK | 0x1B | Masks ALERT activity. | Block R/W | Register |  | Yes |  |
+| VOUT_MODE | 0x20 | Output voltage format and exponent. | R byte | Register |  | No | 0x60 |
+| VOUT_COMMAND | 0x21 | Nominal output voltage set point. | R/W word | IEEE | V | Yes | 0.3, 0x34CD |
+| VOUT_MAX | 0x24 | Upper limit on the commanded output voltage. | R/W word | IEEE | V | Yes | 0.323, 0x352B |
+| VOUT_MARGIN_HIGH | 0x25 | Margin high output voltage set point. | R/W word | IEEE | V | Yes | 0.315, 0x350A |
+| VOUT_MARGIN_LOW | 0x26 | Margin low output voltage set point. | R/W word | IEEE | V | Yes | 0.3, 0x34CD |
+| VOUT_TRANSITION_RATE | 0x27 | Rates the output changes when V OUT is commanded to a new value. | R/W word | IEEE | V/ms | Yes | 0.25, 0x3400 |
+| FREQUENCY_SWITCH | 0x33 | Switching frequency of the regulator. | R/W word | IEEE | kHz | Yes | 1000.0, 0x63D0 |
+| VIN_ON | 0x35 | Input voltage at which the unit must start power conversion. | R/W Word | IEEE | V | Yes | 1.4, 0x3D9A |
+| VIN_OFF | 0x36 | Input voltage at which the unit must stop power conversion. | R/W word | IEEE | V | Yes | 1.35, 0x3D66 |
+| IOUT_CAL_OFFSET | 0x39 | Offset for READ_IOUT. | R/W word | IEEE | A | Yes | 0.32, 0x351F |
+| VOUT_OV_FAULT_LIMIT | 0x40 | Output overvoltage (OV) fault limit. | R/W word | IEEE | V | Yes | 0.33, 0x3548 |
 
-| COMMANDNAME 2           | COMMAND CODE   | DESCRIPTION                                                                                          | TYPE     | DATA FORMAT   | UNIT   | NVM 3   | DEFAULT VALUE   |
-|-------------------------|----------------|------------------------------------------------------------------------------------------------------|----------|---------------|--------|---------|-----------------|
-| VOUT_OV_FAULT_ RESPONSE | 0x41           | Action to be taken by the device when an output overvoltage fault is detected.                       | R/W byte | Register      |        | Yes     | 0xB8            |
-| VOUT_OV_WARN_LIMIT      | 0x42           | Output overvoltage warning limit.                                                                    | R/W word | IEEE          | V      | Yes     | 0.323, 0x352B   |
-| VOUT_UV_WARN_LIMIT      | 0x43           | Output undervoltage (UV) warning limit.                                                              | R/W word | IEEE          | V      | Yes     | 0.278, 0x3473   |
-| VOUT_UV_FAULT_LIMIT     | 0x44           | Output undervoltage fault limit.                                                                     | R/W word | IEEE          | V      | Yes     | 0.27, 0x3452    |
-| VOUT_UV_FAULT_ RESPONSE | 0x45           | Action to be taken by the device when an output undervoltage fault is detected.                      | R/W byte | Register      |        | Yes     | 0x00            |
-| IOUT_OC_FAULT_ RESPONSE | 0x47           | Action to be taken by the device when an output overcurrent fault is detected.                       | R/W byte | Register      |        | Yes     | 0x00            |
-| IOUT_OC_WARN_LIMIT      | 0x4A           | Output overcurrent warning limit.                                                                    | R/W word | IEEE          | A      | Yes     | 24.0, 0x4E00    |
-| OT_FAULT_LIMIT          | 0x4F           | Internal overtemperature fault limit.                                                                | R/W word | IEEE          | °C     | Yes     | 160.0, 0x5900   |
-| OT_FAULT_RESPONSE       | 0x50           | Action to be taken by the device when an internal overtemperature fault is detected.                 | R/W byte | Register      |        | Yes     | 0xC0            |
-| OT_WARN_LIMIT           | 0x51           | Internal overtemperature warning limit.                                                              | R/W word | IEEE          | °C     | Yes     | 140.0, 0x5860   |
-| VIN_OV_FAULT_ RESPONSE  | 0x56           | Action to be taken by the device when an input overvoltage fault is detected.                        | R/W byte | Register      |        | Yes     | 0xB8            |
-| VIN_UV_WARN_LIMIT       | 0x58           | Input supply undervoltage warning limit.                                                             | R/W word | IEEE          | V      | Yes     | - 1.0, 0xBC00   |
-| TON_DELAY               | 0x60           | Time from RUNand/or OPERATION onto the output rail turn-on.                                          | R/W word | IEEE          | ms     | Yes     | 0.0, 0x0000     |
-| TON_RISE                | 0x61           | Time from when the output starts to rise until the output voltage reaches the V OUT commanded value. | R/W word | IEEE          | ms     | Yes     | 1.0, 0x3C00     |
+| COMMANDNAME 2 | COMMAND CODE | DESCRIPTION | TYPE | DATA FORMAT | UNIT | NVM 3 | DEFAULT VALUE |
+| - | - | - | - | - | - | - | - |
+| VOUT_OV_FAULT_ RESPONSE | 0x41 | Action to be taken by the device when an output overvoltage fault is detected. | R/W byte | Register |  | Yes | 0xB8 |
+| VOUT_OV_WARN_LIMIT | 0x42 | Output overvoltage warning limit. | R/W word | IEEE | V | Yes | 0.323, 0x352B |
+| VOUT_UV_WARN_LIMIT | 0x43 | Output undervoltage (UV) warning limit. | R/W word | IEEE | V | Yes | 0.278, 0x3473 |
+| VOUT_UV_FAULT_LIMIT | 0x44 | Output undervoltage fault limit. | R/W word | IEEE | V | Yes | 0.27, 0x3452 |
+| VOUT_UV_FAULT_ RESPONSE | 0x45 | Action to be taken by the device when an output undervoltage fault is detected. | R/W byte | Register |  | Yes | 0x00 |
+| IOUT_OC_FAULT_ RESPONSE | 0x47 | Action to be taken by the device when an output overcurrent fault is detected. | R/W byte | Register |  | Yes | 0x00 |
+| IOUT_OC_WARN_LIMIT | 0x4A | Output overcurrent warning limit. | R/W word | IEEE | A | Yes | 24.0, 0x4E00 |
+| OT_FAULT_LIMIT | 0x4F | Internal overtemperature fault limit. | R/W word | IEEE | °C | Yes | 160.0, 0x5900 |
+| OT_FAULT_RESPONSE | 0x50 | Action to be taken by the device when an internal overtemperature fault is detected. | R/W byte | Register |  | Yes | 0xC0 |
+| OT_WARN_LIMIT | 0x51 | Internal overtemperature warning limit. | R/W word | IEEE | °C | Yes | 140.0, 0x5860 |
+| VIN_OV_FAULT_ RESPONSE | 0x56 | Action to be taken by the device when an input overvoltage fault is detected. | R/W byte | Register |  | Yes | 0xB8 |
+| VIN_UV_WARN_LIMIT | 0x58 | Input supply undervoltage warning limit. | R/W word | IEEE | V | Yes | - 1.0, 0xBC00 |
+| TON_DELAY | 0x60 | Time from RUNand/or OPERATION onto the output rail turn-on. | R/W word | IEEE | ms | Yes | 0.0, 0x0000 |
+| TON_RISE | 0x61 | Time from when the output starts to rise until the output voltage reaches the V OUT commanded value. | R/W word | IEEE | ms | Yes | 1.0, 0x3C00 |
 
-| COMMANDNAME 2           | COMMAND CODE   | DESCRIPTION                                                                                               | TYPE     | DATA FORMAT   | UNIT   | NVM 3   | DEFAULT VALUE   |
-|-------------------------|----------------|-----------------------------------------------------------------------------------------------------------|----------|---------------|--------|---------|-----------------|
-| TON_MAX_FAULT_LIMIT     | 0x62           | Maximum time from the start of TON_RISE for VOUT to cross the VOUT_UV_FAULT_LIMIT.                        | R/W word | IEEE          | ms     | Yes     | 5.0, 0x4500     |
-| TON_MAX_FAULT_ RESPONSE | 0x63           | Action to be taken by the device when a TON_MAX_FAULT event is detected.                                  | R/W byte | Register      |        | Yes     | 0x00            |
-| TOFF_DELAY              | 0x64           | Time from RUNand/or OPERATION off to the start of TOFF_FALL ramp.                                         | R/W word | IEEE          | ms     | Yes     | 0.0, 0x0000     |
-| TOFF_FALL               | 0x65           | Time from when the output starts to fall until the output reaches zero volts.                             | R/W word | IEEE          | ms     | Yes     | 2.0, 0x4000     |
-| TOFF_MAX_WARN_LIMIT     | 0x66           | Maximum allowed time, after TOFF_FALL is completed, for the unit to decay below MFR_DISCHARGE_THRESH OLD. | R/W word | IEEE          | ms     | Yes     | 0.0, 0x0000     |
-| STATUS_BYTE             | 0x78           | One-byte summary of the unit fault condition.                                                             | R/W byte | Register      |        | No      |                 |
-| STATUS_WORD             | 0x79           | Two-byte summary of the unit fault condition.                                                             | R/W word | Register      |        | No      |                 |
-| STATUS_VOUT             | 0x7A           | Output voltage fault and warning status.                                                                  | R/W byte | Register      |        | No      |                 |
-| STATUS_IOUT             | 0x7B           | Output current fault and warning status.                                                                  | R/W byte | Register      |        | No      |                 |
-| STATUS_INPUT            | 0x7C           | Input supply fault and warning status.                                                                    | R/W byte | Register      |        | No      |                 |
-| STATUS_TEMPERATURE      | 0x7D           | Internal temperature fault and warning status for READ_TEMPERATURE_1.                                     | R/W byte | Register      |        | No      |                 |
-| STATUS_CML              | 0x7E           | Communication, memory fault, and warning status.                                                          | R/W byte | Register      |        | No      |                 |
-| STATUS_MFR_SPECIFIC     | 0x80           | Manufacturer-specific fault and state information.                                                        | R/W byte | Register      |        | No      |                 |
-| READ_VIN                | 0x88           | Measured input supply voltage.                                                                            | R word   | IEEE          | V      | No      |                 |
-| READ_VOUT               | 0x8B           | Measured output voltage.                                                                                  | R word   | IEEE          | V      | No      |                 |
+| COMMANDNAME 2 | COMMAND CODE | DESCRIPTION | TYPE | DATA FORMAT | UNIT | NVM 3 | DEFAULT VALUE |
+| - | - | - | - | - | - | - | - |
+| TON_MAX_FAULT_LIMIT | 0x62 | Maximum time from the start of TON_RISE for VOUT to cross the VOUT_UV_FAULT_LIMIT. | R/W word | IEEE | ms | Yes | 5.0, 0x4500 |
+| TON_MAX_FAULT_ RESPONSE | 0x63 | Action to be taken by the device when a TON_MAX_FAULT event is detected. | R/W byte | Register |  | Yes | 0x00 |
+| TOFF_DELAY | 0x64 | Time from RUNand/or OPERATION off to the start of TOFF_FALL ramp. | R/W word | IEEE | ms | Yes | 0.0, 0x0000 |
+| TOFF_FALL | 0x65 | Time from when the output starts to fall until the output reaches zero volts. | R/W word | IEEE | ms | Yes | 2.0, 0x4000 |
+| TOFF_MAX_WARN_LIMIT | 0x66 | Maximum allowed time, after TOFF_FALL is completed, for the unit to decay below MFR_DISCHARGE_THRESH OLD. | R/W word | IEEE | ms | Yes | 0.0, 0x0000 |
+| STATUS_BYTE | 0x78 | One-byte summary of the unit fault condition. | R/W byte | Register |  | No |  |
+| STATUS_WORD | 0x79 | Two-byte summary of the unit fault condition. | R/W word | Register |  | No |  |
+| STATUS_VOUT | 0x7A | Output voltage fault and warning status. | R/W byte | Register |  | No |  |
+| STATUS_IOUT | 0x7B | Output current fault and warning status. | R/W byte | Register |  | No |  |
+| STATUS_INPUT | 0x7C | Input supply fault and warning status. | R/W byte | Register |  | No |  |
+| STATUS_TEMPERATURE | 0x7D | Internal temperature fault and warning status for READ_TEMPERATURE_1. | R/W byte | Register |  | No |  |
+| STATUS_CML | 0x7E | Communication, memory fault, and warning status. | R/W byte | Register |  | No |  |
+| STATUS_MFR_SPECIFIC | 0x80 | Manufacturer-specific fault and state information. | R/W byte | Register |  | No |  |
+| READ_VIN | 0x88 | Measured input supply voltage. | R word | IEEE | V | No |  |
+| READ_VOUT | 0x8B | Measured output voltage. | R word | IEEE | V | No |  |
 
-| COMMANDNAME 2                  | COMMAND CODE   | DESCRIPTION                                                                    | TYPE     | DATA FORMAT   | UNIT   | NVM 3   | DEFAULT VALUE      |
-|--------------------------------|----------------|--------------------------------------------------------------------------------|----------|---------------|--------|---------|--------------------|
-| READ_IOUT                      | 0x8C           | Measured output current.                                                       | R word   | IEEE          | A      | No      |                    |
-| READ_TEMPERATURE_1             | 0x8D           | Measured internal temperature.                                                 | R word   | IEEE          | °C     | No      |                    |
-| READ_FREQUENCY                 | 0x95           | Measured pulse width modulation (PWM) switching frequency.                     | R word   | IEEE          |        | No      |                    |
-| PMBUS_REVISION                 | 0x98           | PMBus revision supported by this device. Current revision is 1.3.              | R byte   | Register      |        | No      | 0x33               |
-| MFR_ID                         | 0x99           | The manufacturer ID in ASCII.                                                  | R block  |               |        |         | ADI                |
-| MFR_SERIAL                     | 0x9E           | Unique part serial number.                                                     | R block  |               |        |         |                    |
-| IC_DEVICE_ID                   | 0xAD           | Identification of the IC in ASCII.                                             | R block  |               |        |         | LT7176 or LT7176-1 |
-| IC_DEVICE_REV                  | 0xAE           | Revision of the IC.                                                            | R block  |               |        |         |                    |
-| MFR_NVM_UNLOCK                 | 0xBD           | Contact the factory. Only used for MFR_NVM_DATA bulk programming.              |          |               |        |         |                    |
-| MFR_NVM_USER_WRITES _REMAINING | 0xBE           | Number of STORE_USER_ALL writes remaining.                                     | R byte   | Register      |        | No      |                    |
-| MFR_NVM_DATA                   | 0xBF           | Contact the factory. Used for bulk programming. Not needed for STORE_USER_ALL. |          |               |        |         |                    |
-| MFR_USER_DATA_00               | 0xC9           | NVMwordavailable for the user.                                                 | R/W word | Register      |        | Yes     | 0x0000             |
-| MFR_USER_DATA_01               | 0xCA           | NVMwordavailable for the user.                                                 | R/W word | Register      |        | Yes     | 0x0000             |
-| MFR_READ_EXTVCC                | 0xCD           | Measured EXTV CC voltage, when enabled.                                        | R word   | IEEE          | V      | No      |                    |
-| MFR_READ_ITH                   | 0xCE           | Measured I TH voltage, when enabled.                                           | R word   | IEEE          | V      | No      |                    |
-| MFR_CHAN_CONFIG_ LT7176        | 0xD0           | Configuration bits that are channel-specific.                                  | R/W word | Register      |        | Yes     | 0x02C9             |
-| MFR_CONFIG_ALL_ LT7176         | 0xD1           | General configuration bits.                                                    | R/W word | Register      |        | Yes     | 0x0000             |
+| COMMANDNAME 2 | COMMAND CODE | DESCRIPTION | TYPE | DATA FORMAT | UNIT | NVM 3 | DEFAULT VALUE |
+| - | - | - | - | - | - | - | - |
+| READ_IOUT | 0x8C | Measured output current. | R word | IEEE | A | No |  |
+| READ_TEMPERATURE_1 | 0x8D | Measured internal temperature. | R word | IEEE | °C | No |  |
+| READ_FREQUENCY | 0x95 | Measured pulse width modulation (PWM) switching frequency. | R word | IEEE |  | No |  |
+| PMBUS_REVISION | 0x98 | PMBus revision supported by this device. Current revision is 1.3. | R byte | Register |  | No | 0x33 |
+| MFR_ID | 0x99 | The manufacturer ID in ASCII. | R block |  |  |  | ADI |
+| MFR_SERIAL | 0x9E | Unique part serial number. | R block |  |  |  |  |
+| IC_DEVICE_ID | 0xAD | Identification of the IC in ASCII. | R block |  |  |  | LT7176 or LT7176-1 |
+| IC_DEVICE_REV | 0xAE | Revision of the IC. | R block |  |  |  |  |
+| MFR_NVM_UNLOCK | 0xBD | Contact the factory. Only used for MFR_NVM_DATA bulk programming. |  |  |  |  |  |
+| MFR_NVM_USER_WRITES _REMAINING | 0xBE | Number of STORE_USER_ALL writes remaining. | R byte | Register |  | No |  |
+| MFR_NVM_DATA | 0xBF | Contact the factory. Used for bulk programming. Not needed for STORE_USER_ALL. |  |  |  |  |  |
+| MFR_USER_DATA_00 | 0xC9 | NVMwordavailable for the user. | R/W word | Register |  | Yes | 0x0000 |
+| MFR_USER_DATA_01 | 0xCA | NVMwordavailable for the user. | R/W word | Register |  | Yes | 0x0000 |
+| MFR_READ_EXTVCC | 0xCD | Measured EXTV CC voltage, when enabled. | R word | IEEE | V | No |  |
+| MFR_READ_ITH | 0xCE | Measured I TH voltage, when enabled. | R word | IEEE | V | No |  |
+| MFR_CHAN_CONFIG_ LT7176 | 0xD0 | Configuration bits that are channel-specific. | R/W word | Register |  | Yes | 0x02C9 |
+| MFR_CONFIG_ALL_ LT7176 | 0xD1 | General configuration bits. | R/W word | Register |  | Yes | 0x0000 |
 
-| COMMANDNAME 2               | COMMAND CODE   | DESCRIPTION                                                                                     | TYPE      | DATA FORMAT   | UNIT   | NVM 3   | DEFAULT VALUE   |
-|-----------------------------|----------------|-------------------------------------------------------------------------------------------------|-----------|---------------|--------|---------|-----------------|
-| MFR_FAULT_PROPAGATE _LT7176 | 0xD2           | The configuration that determines which faults are propagated to the FAULT pin.                 | R/W word  | Register      |        | Yes     | 0xA097          |
-| MFR_READ_ASEL               | 0xD3           | Read the ASEL pin resistor value                                                                | R word    | R word        | kΩ     | No      |                 |
-| MFR_PWM_MODE_ LT7176        | 0xD4           | Configuration forthePWM engine.                                                                 | R/W word  | Register      |        | Yes     | 0x0FDC          |
-| MFR_FAULT_RESPONSE_ LT7176  | 0xD5           | Action to be taken when the FAULT pin is externally asserted low.                               | R/W byte  | Register      |        | Yes     | 0xC0            |
-| MFR_IOUT_PEAK               | 0xD7           | Reports the maximum measured value of READ_IOUT since the last MFR_CLEAR_PEAKS.                 | R word    | IEEE          | A      | No      |                 |
-| MFR_ADC_CONTROL_ LT7176     | 0xD8           | Configures the update rate for measurements taken by the analog-to-digital converter (ADC).     | R/W byte  | Register      |        | Yes     | 0x0E            |
-| MFR_RETRY_DELAY             | 0xDB           | Retries interval during fault retry mode.                                                       | R/W word  | IEEE          | ms     | Yes     | 10.0, 0x4900    |
-| MFR_VOUT_PEAK               | 0xDD           | Maximum measured value of READ_VOUT since last MFR_CLEAR_PEAKS.                                 | R/W word  | IEEE          | V      | No      |                 |
-| MFR_VIN_PEAK                | 0xDE           | Maximum measured value of READ_VIN since last MFR_CLEAR_PEAKS.                                  | R/W word  | IEEE          | V      | No      |                 |
-| MFR_TEMPERATURE_1_ PEAK     | 0xDF           | Maximum measured value of internal temperature (READ_TEMPERATURE_1) since last MFR_CLEAR_PEAKS. | R/W word  | IEEE          | °C     | No      |                 |
-| MFR_READ_PWM_CFG            | 0xE0           | MeasuredPWM_CFG resistor value.                                                                 | R word    | IEEE          | kΩ     | No      |                 |
-| MFR_READ_VOUT_CFG           | 0xE1           | Measured VOUT_CFG resistor value.                                                               | R word    | IEEE          | kΩ     | No      |                 |
-| MFR_CLEAR_PEAKS             | 0xE3           | Clears all peak values.                                                                         | Send byte |               |        |         |                 |
-| MFR_DISCHARGE_ THRESHOLD    | 0xE4           | The output voltage used to determine output has decayed sufficiently to reenable the channel.   | R/W word  | IEEE          |        | Yes     | 0.2, 0x3266     |
-| MFR_PADS_LT7176             | 0xE5           | Digital status of the I/O pads.                                                                 | R word    | Register      |        | No      |                 |
+| COMMANDNAME 2 | COMMAND CODE | DESCRIPTION | TYPE | DATA FORMAT | UNIT | NVM 3 | DEFAULT VALUE |
+| - | - | - | - | - | - | - | - |
+| MFR_FAULT_PROPAGATE _LT7176 | 0xD2 | The configuration that determines which faults are propagated to the FAULT pin. | R/W word | Register |  | Yes | 0xA097 |
+| MFR_READ_ASEL | 0xD3 | Read the ASEL pin resistor value | R word | R word | kΩ | No |  |
+| MFR_PWM_MODE_ LT7176 | 0xD4 | Configuration forthePWM engine. | R/W word | Register |  | Yes | 0x0FDC |
+| MFR_FAULT_RESPONSE_ LT7176 | 0xD5 | Action to be taken when the FAULT pin is externally asserted low. | R/W byte | Register |  | Yes | 0xC0 |
+| MFR_IOUT_PEAK | 0xD7 | Reports the maximum measured value of READ_IOUT since the last MFR_CLEAR_PEAKS. | R word | IEEE | A | No |  |
+| MFR_ADC_CONTROL_ LT7176 | 0xD8 | Configures the update rate for measurements taken by the analog-to-digital converter (ADC). | R/W byte | Register |  | Yes | 0x0E |
+| MFR_RETRY_DELAY | 0xDB | Retries interval during fault retry mode. | R/W word | IEEE | ms | Yes | 10.0, 0x4900 |
+| MFR_VOUT_PEAK | 0xDD | Maximum measured value of READ_VOUT since last MFR_CLEAR_PEAKS. | R/W word | IEEE | V | No |  |
+| MFR_VIN_PEAK | 0xDE | Maximum measured value of READ_VIN since last MFR_CLEAR_PEAKS. | R/W word | IEEE | V | No |  |
+| MFR_TEMPERATURE_1_ PEAK | 0xDF | Maximum measured value of internal temperature (READ_TEMPERATURE_1) since last MFR_CLEAR_PEAKS. | R/W word | IEEE | °C | No |  |
+| MFR_READ_PWM_CFG | 0xE0 | MeasuredPWM_CFG resistor value. | R word | IEEE | kΩ | No |  |
+| MFR_READ_VOUT_CFG | 0xE1 | Measured VOUT_CFG resistor value. | R word | IEEE | kΩ | No |  |
+| MFR_CLEAR_PEAKS | 0xE3 | Clears all peak values. | Send byte |  |  |  |  |
+| MFR_DISCHARGE_ THRESHOLD | 0xE4 | The output voltage used to determine output has decayed sufficiently to reenable the channel. | R/W word | IEEE |  | Yes | 0.2, 0x3266 |
+| MFR_PADS_LT7176 | 0xE5 | Digital status of the I/O pads. | R word | Register |  | No |  |
 
-| COMMANDNAME 2           | COMMAND CODE   | DESCRIPTION                                                                               | TYPE      | DATA FORMAT   | UNIT   | NVM 3   | DEFAULT VALUE   |
-|-------------------------|----------------|-------------------------------------------------------------------------------------------|-----------|---------------|--------|---------|-----------------|
-| MFR_ADDRESS             | 0xE6           | Sets the 7-bit I 2 C address byte.                                                        | R/W word  | Register      |        | Yes     | 0x4F            |
-| MFR_SPECIAL_ID          | 0xE7           | ID code used by the manufacturer.                                                         | R word    | Register      |        | No      | 0x1C1D          |
-| MFR_COMMON              | 0xEF           | Manufacturer status bits that are commonacross multiple Analog Devices chips.             | R byte    | Register      |        | No      |                 |
-| MFR_COMPARE_ USER_ALL   | 0xF0           | Compares current command contents with NVM.                                               | Send byte |               |        |         |                 |
-| MFR_CHANNEL_STATE       | 0xF1           | Returns the state of the channel.                                                         | R byte    | Register      |        | No      |                 |
-| MFR_PGOOD_DELAY         | 0xF2           | The time output voltage must be between UV and OV before the PGOODpin transitions high.   | R/W word  | IEEE          | ms     | Yes     | 1.0, 0x3C00     |
-| MFR_NOT_PGOOD_ DELAY    | 0xF3           | The time output voltage must be below UV or above OV before the PGOODpin transitions low. | R/W word  | IEEE          | ms     | Yes     | 0.1, 0x2E66     |
-| MFR_PWM_PHASE_ LT7176   | 0xF5           | Sets PWMphase.                                                                            | R/W byte  | Register      |        | Yes     | 0x00            |
-| MFR_SYNC_CONFIG_ LT7176 | 0xF6           | SYNC pin input/output configuration.                                                      | R/W byte  | Register      |        | Yes     | 0x01            |
-| MFR_PIN_CONFIG_ STATUS  | 0xF7           | Pin configuration fault status.                                                           | R byte    | Register      |        | No      |                 |
-| MFR_RAIL_ADDRESS        | 0xFA           | Commonaddress to adjust commonparameters.                                                 | R/W byte  | Register      |        | Yes     | 0x80            |
-| MFR_DISABLE_OUTPUT      | 0xFB           | Disables regulator outputs until reset.                                                   | R/W byte  | Register      |        | No      | 0x00            |
-| MFR_NVM_USER_WP         | 0xFC           | Disables commands that write user NVM.                                                    | R/W byte  | Register      |        | Yes     | 0x00            |
-| MFR_RESET               | 0xFD           | Commanded a reset without requiring a power- down.                                        | Send byte |               |        |         |                 |
+| COMMANDNAME 2 | COMMAND CODE | DESCRIPTION | TYPE | DATA FORMAT | UNIT | NVM 3 | DEFAULT VALUE |
+| - | - | - | - | - | - | - | - |
+| MFR_ADDRESS | 0xE6 | Sets the 7-bit I 2 C address byte. | R/W word | Register |  | Yes | 0x4F |
+| MFR_SPECIAL_ID | 0xE7 | ID code used by the manufacturer. | R word | Register |  | No | 0x1C1D |
+| MFR_COMMON | 0xEF | Manufacturer status bits that are commonacross multiple Analog Devices chips. | R byte | Register |  | No |  |
+| MFR_COMPARE_ USER_ALL | 0xF0 | Compares current command contents with NVM. | Send byte |  |  |  |  |
+| MFR_CHANNEL_STATE | 0xF1 | Returns the state of the channel. | R byte | Register |  | No |  |
+| MFR_PGOOD_DELAY | 0xF2 | The time output voltage must be between UV and OV before the PGOODpin transitions high. | R/W word | IEEE | ms | Yes | 1.0, 0x3C00 |
+| MFR_NOT_PGOOD_ DELAY | 0xF3 | The time output voltage must be below UV or above OV before the PGOODpin transitions low. | R/W word | IEEE | ms | Yes | 0.1, 0x2E66 |
+| MFR_PWM_PHASE_ LT7176 | 0xF5 | Sets PWMphase. | R/W byte | Register |  | Yes | 0x00 |
+| MFR_SYNC_CONFIG_ LT7176 | 0xF6 | SYNC pin input/output configuration. | R/W byte | Register |  | Yes | 0x01 |
+| MFR_PIN_CONFIG_ STATUS | 0xF7 | Pin configuration fault status. | R byte | Register |  | No |  |
+| MFR_RAIL_ADDRESS | 0xFA | Commonaddress to adjust commonparameters. | R/W byte | Register |  | Yes | 0x80 |
+| MFR_DISABLE_OUTPUT | 0xFB | Disables regulator outputs until reset. | R/W byte | Register |  | No | 0x00 |
+| MFR_NVM_USER_WP | 0xFC | Disables commands that write user NVM. | R/W byte | Register |  | Yes | 0x00 |
+| MFR_RESET | 0xFD | Commanded a reset without requiring a power- down. | Send byte |  |  |  |  |
 
 Table 2. Abbreviations of Supported Data Formats 1
 
-| PMBus TERMINOLOGY   | PMBus TERMINOLOGY                       | PMBus SPECIFICATION REFERENCE   | DEFINITION                                                                                                                            | EXAMPLE                                                     |
-|---------------------|-----------------------------------------|---------------------------------|---------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------|
-| Register            |                                         |                                 | Per bit meaning is defined in eachcommand description.                                                                                | PMBus STATUS_BYTE command                                   |
-| IEEE                | IEEE 754 half- precision floating point | Rev 1.3.1 Part II 8.4.4         | Floating point 16-bit data: for normal values, value = (-1) s ×2 N-15 × (1+ M 1024 ) , where S = Bit[15], N=Bits[14:10], M=Bits[9:0]. | Bits[15:0] = 0x4580 = (-1) 0 ×2 17-15 ×(1+ 384 1024 ) = 5.5 |
+| PMBus TERMINOLOGY | PMBus TERMINOLOGY | PMBus SPECIFICATION REFERENCE | DEFINITION | EXAMPLE |
+| - | - | - | - | - |
+| Register |  |  | Per bit meaning is defined in eachcommand description. | PMBus STATUS_BYTE command |
+| IEEE | IEEE 754 half- precision floating point | Rev 1.3.1 Part II 8.4.4 | Floating point 16-bit data: for normal values, value = (-1) s ×2 N-15 × (1+ M 1024 ) , where S = Bit[15], N=Bits[14:10], M=Bits[9:0]. | Bits[15:0] = 0x4580 = (-1) 0 ×2 17-15 ×(1+ 384 1024 ) = 5.5 |
 
 ## PMBus COMMAND DETAILS
 
@@ -444,16 +444,16 @@ Table 2. Abbreviations of Supported Data Formats 1
 
 Table 3. Addressing and Write Protection Commands
 
-| COMMANDNAME      | CODE   | DESCRIPTION                                                                     | TYPE              | NVM   | DEFAULT VALUE 1   |
-|------------------|--------|---------------------------------------------------------------------------------|-------------------|-------|-------------------|
-| PAGE             | 0x00   | Channel (page) selected for any paged command.                                  | R/W byte          | No    | 0x00              |
-| PAGE_PLUS_WRITE  | 0x05   | Writes a commanddirectly to a specified page.                                   | Wblock            | No    | N/A               |
-| PAGE_PLUS_READ   | 0x06   | Reads a commanddirectly from a specified page.                                  | Block R/W process | No    | N/A               |
-| ZONE_CONFIG      | 0x07   | Specifies the zone number for the selected page.                                | R/W word          | Yes   | 0xFEFE            |
-| ZONE_ACTIVE      | 0x08   | Sets active zone number.                                                        | R/W word          | No    | 0xFEFE            |
-| WRITE_PROTECT    | 0x10   | Protects the device from unintended PMBus modifications.                        | R/W byte          | Yes   | 0x00              |
-| MFR_ADDRESS      | 0xE6   | Specifies right-justified 7-bit device address.                                 | R/W byte          | Yes   | 0x4F              |
-| MFR_RAIL_ADDRESS | 0xFA   | Specifies right-justified 7-bit address for channels to be controlled together. | R/W byte          | Yes   | 0x80              |
+| COMMANDNAME | CODE | DESCRIPTION | TYPE | NVM | DEFAULT VALUE 1 |
+| - | - | - | - | - | - |
+| PAGE | 0x00 | Channel (page) selected for any paged command. | R/W byte | No | 0x00 |
+| PAGE_PLUS_WRITE | 0x05 | Writes a commanddirectly to a specified page. | Wblock | No | N/A |
+| PAGE_PLUS_READ | 0x06 | Reads a commanddirectly from a specified page. | Block R/W process | No | N/A |
+| ZONE_CONFIG | 0x07 | Specifies the zone number for the selected page. | R/W word | Yes | 0xFEFE |
+| ZONE_ACTIVE | 0x08 | Sets active zone number. | R/W word | No | 0xFEFE |
+| WRITE_PROTECT | 0x10 | Protects the device from unintended PMBus modifications. | R/W byte | Yes | 0x00 |
+| MFR_ADDRESS | 0xE6 | Specifies right-justified 7-bit device address. | R/W byte | Yes | 0x4F |
+| MFR_RAIL_ADDRESS | 0xFA | Specifies right-justified 7-bit address for channels to be controlled together. | R/W byte | Yes | 0x80 |
 
 ## PAGE
 
@@ -497,10 +497,10 @@ The ZONE\_CONFIG command uses the SMBus word write, and word read protocols.
 
 Table 4. ZONE\_CONFIG Bits and Meaning
 
-| BITS   | MEANING       |
-|--------|---------------|
-| [15:8] | Must be 0xFE  |
-| [7:0]  | Assigned zone |
+| BITS | MEANING |
+| - | - |
+| [15:8] | Must be 0xFE |
+| [7:0] | Assigned zone |
 
 ## ZONE\_ACTIVE
 
@@ -512,10 +512,10 @@ The ZONE\_ACTIVE command must be sent using the ZONE\_WRITE address (0x37) as a 
 
 Table 5. ZONE\_ACTIVE Bits and Meaning
 
-| BITS   | MEANING      |
-|--------|--------------|
+| BITS | MEANING |
+| - | - |
 | [15:8] | Must be 0xFE |
-| [7:0]  | Active zone  |
+| [7:0] | Active zone |
 
 ## WRITE\_PROTECT
 
@@ -525,16 +525,16 @@ The  PAGE\_PLUS\_WRITE  command  can  be  used  to  write  any  command  that  i
 
 Table 6. WRITE\_PROTECT Byte and Meaning
 
-| BITS   | MEANING                                                                                                                                                                                                                                                                       |
-|--------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 0x80   | Disable all writes except to the WRITE_PROTECT, PAGE, MFR_NVM_UNLOCK, and STORE_USER_ALL commands.                                                                                                                                                                            |
-| 0x40   | Disable all writes except to the WRITE_PROTECT, PAGE, MFR_NVM_UNLOCK, MFR_CLEAR_PEAKS, STORE_USER_ALL, OPERATION, and CLEAR_FAULTS commands. Individual fault bits can be cleared by writing a 1 to the respective bits in the STATUS registers.                              |
-| 0x20   | Disable all writes except to the WRITE_PROTECT, OPERATION, MFR_NVM_UNLOCK, MFR_CLEAR_PEAKS, CLEAR_FAULTS, PAGE, ON_OFF_CONFIG, VOUT_COMMAND, and STORE_USER_ALL commands. Individual fault bits can be cleared by writing a 1 to the respective bits in the STATUS registers. |
-| 0x10   | Reserved, must be 0.                                                                                                                                                                                                                                                          |
-| 0x08   | Reserved, must be 0.                                                                                                                                                                                                                                                          |
-| 0x04   | Reserved, must be 0.                                                                                                                                                                                                                                                          |
-| 0x02   | Reserved, must be 0.                                                                                                                                                                                                                                                          |
-| 0x01   | Reserved, must be 0.                                                                                                                                                                                                                                                          |
+| BITS | MEANING |
+| - | - |
+| 0x80 | Disable all writes except to the WRITE_PROTECT, PAGE, MFR_NVM_UNLOCK, and STORE_USER_ALL commands. |
+| 0x40 | Disable all writes except to the WRITE_PROTECT, PAGE, MFR_NVM_UNLOCK, MFR_CLEAR_PEAKS, STORE_USER_ALL, OPERATION, and CLEAR_FAULTS commands. Individual fault bits can be cleared by writing a 1 to the respective bits in the STATUS registers. |
+| 0x20 | Disable all writes except to the WRITE_PROTECT, OPERATION, MFR_NVM_UNLOCK, MFR_CLEAR_PEAKS, CLEAR_FAULTS, PAGE, ON_OFF_CONFIG, VOUT_COMMAND, and STORE_USER_ALL commands. Individual fault bits can be cleared by writing a 1 to the respective bits in the STATUS registers. |
+| 0x10 | Reserved, must be 0. |
+| 0x08 | Reserved, must be 0. |
+| 0x04 | Reserved, must be 0. |
+| 0x02 | Reserved, must be 0. |
+| 0x01 | Reserved, must be 0. |
 
 ## MFR\_Address
 
@@ -552,37 +552,37 @@ The three MSBs 6:4 of the device address are always determined by bits 6:4 of MF
 
 Table 7. LT7176/LT7176-1 Address Configuration Using ASEL Resistor
 
-| ASEL RESISTOR VALUE (±1%)   | VALUE OF PMBusDEVICE ADDRESS LSBs 3:0   |
-|-----------------------------|-----------------------------------------|
-| Floating or V DD18          | NVMvalue of MFR_ADDRESS                 |
-| 124kΩ                       | 0xF                                     |
-| 107kΩ                       | 0xE                                     |
+| ASEL RESISTOR VALUE (±1%) | VALUE OF PMBusDEVICE ADDRESS LSBs 3:0 |
+| - | - |
+| Floating or V DD18 | NVMvalue of MFR_ADDRESS |
+| 124kΩ | 0xF |
+| 107kΩ | 0xE |
 
-| ASEL RESISTOR VALUE (±1%)   | VALUE OF PMBusDEVICE ADDRESS LSBs 3:0   |
-|-----------------------------|-----------------------------------------|
-| 93.1kΩ                      | 0xD                                     |
-| 80.6kΩ                      | 0xC                                     |
-| 69.8kΩ                      | 0xB                                     |
-| 60.4kΩ                      | 0xA                                     |
-| 51.1kΩ                      | 0x9                                     |
-| 43.2kΩ                      | 0x8                                     |
-| 36.5kΩ                      | 0x7                                     |
-| 30.9kΩ                      | 0x6                                     |
-| 25.5kΩ                      | 0x5                                     |
-| 21kΩ                        | 0x4                                     |
-| 16.5kΩ                      | 0x3                                     |
-| 11.8kΩ                      | 0x2                                     |
-| 6.65kΩ                      | 0x1                                     |
-| 0 (SGND)                    | 0x0                                     |
+| ASEL RESISTOR VALUE (±1%) | VALUE OF PMBusDEVICE ADDRESS LSBs 3:0 |
+| - | - |
+| 93.1kΩ | 0xD |
+| 80.6kΩ | 0xC |
+| 69.8kΩ | 0xB |
+| 60.4kΩ | 0xA |
+| 51.1kΩ | 0x9 |
+| 43.2kΩ | 0x8 |
+| 36.5kΩ | 0x7 |
+| 30.9kΩ | 0x6 |
+| 25.5kΩ | 0x5 |
+| 21kΩ | 0x4 |
+| 16.5kΩ | 0x3 |
+| 11.8kΩ | 0x2 |
+| 6.65kΩ | 0x1 |
+| 0 (SGND) | 0x0 |
 
 Table 8. Illegal Values for MFR\_ADDRESS
 
-| ADDRESS   | OTHERUSES               |
-|-----------|-------------------------|
-| 0x0C      | ARA protocol address    |
-| 0x37      | Zone write              |
-| 0x5A      | Global all rail address |
-| 0x5B      | Global address          |
+| ADDRESS | OTHERUSES |
+| - | - |
+| 0x0C | ARA protocol address |
+| 0x37 | Zone write |
+| 0x5A | Global all rail address |
+| 0x5B | Global address |
 
 Attempting to set the MFR\_ADDRESS command to illegal values sets a CML invalid data fault.
 
@@ -606,10 +606,10 @@ After changing the rail address, leave at least 10µs for the new address to tak
 
 ## Table 9. General Configuration Commands
 
-| COMMANDNAME            | CODE   | DESCRIPTION                                   | TYPE     | NVM   | DEFAULT VALUE   |
-|------------------------|--------|-----------------------------------------------|----------|-------|-----------------|
-| MFR_CHAN_CONFIG_LT7176 | 0xD0   | Configuration bits that are channel specific. | R/W word | Yes   | 0x02C9          |
-| MFR_CONFIG_ALL_LT7176  | 0xD1   | Configuration bitscommonto all channels.      | R/W word | Yes   | 0x0000          |
+| COMMANDNAME | CODE | DESCRIPTION | TYPE | NVM | DEFAULT VALUE |
+| - | - | - | - | - | - |
+| MFR_CHAN_CONFIG_LT7176 | 0xD0 | Configuration bits that are channel specific. | R/W word | Yes | 0x02C9 |
+| MFR_CONFIG_ALL_LT7176 | 0xD1 | Configuration bitscommonto all channels. | R/W word | Yes | 0x0000 |
 
 ## MFR\_CHAN\_CONFIG\_LT7176
 
@@ -617,24 +617,24 @@ The MFR\_CHAN\_CONFIG\_LT7176 command sets various per channel configuration bit
 
 ## Table 10. MFR\_CHAN\_CONFIG\_LT7176 Bits
 
-| BITS    | DEFAULT   | MEANING                                                                                                                                                                                                                                                                                                | MEANING                                                                                                                                                                                                                                                                                                | MEANING                                                                                                                                                                                                                                                                                                |
-|---------|-----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [15:11] | 00000     | Reserved.                                                                                                                                                                                                                                                                                              | Reserved.                                                                                                                                                                                                                                                                                              | Reserved.                                                                                                                                                                                                                                                                                              |
-| 10      | 0         | Applies only to the LT7176-1 0 = Both output Phase 0 and Phase 1 are enabled when V OUT is enabled 1 = Follower phase (Phase 1) is disabled                                                                                                                                                            | Applies only to the LT7176-1 0 = Both output Phase 0 and Phase 1 are enabled when V OUT is enabled 1 = Follower phase (Phase 1) is disabled                                                                                                                                                            | Applies only to the LT7176-1 0 = Both output Phase 0 and Phase 1 are enabled when V OUT is enabled 1 = Follower phase (Phase 1) is disabled                                                                                                                                                            |
-| 9       | 1         | 0 = Top switch drive strength normal. 1 = Top switch drive strength high.                                                                                                                                                                                                                              | 0 = Top switch drive strength normal. 1 = Top switch drive strength high.                                                                                                                                                                                                                              | 0 = Top switch drive strength normal. 1 = Top switch drive strength high.                                                                                                                                                                                                                              |
-| 8       | 0         | 0 = Default single-phase application or polyphase leader operation. 1 = Polyphase follower mode. All but one channel in polyphase applications should be set to follower mode. Internal compensation cannot be used in polyphase operation. The channel operates in forced continuous conduction mode. | 0 = Default single-phase application or polyphase leader operation. 1 = Polyphase follower mode. All but one channel in polyphase applications should be set to follower mode. Internal compensation cannot be used in polyphase operation. The channel operates in forced continuous conduction mode. | 0 = Default single-phase application or polyphase leader operation. 1 = Polyphase follower mode. All but one channel in polyphase applications should be set to follower mode. Internal compensation cannot be used in polyphase operation. The channel operates in forced continuous conduction mode. |
-| 7       | 1         | 0 = Device will not pull SHARE_CLKdowndue to V IN voltage level. 1 = Enable SHARE_CLK pull-down until V IN exceeds VIN_ON, or if V IN falls below VIN_OFF.                                                                                                                                             | 0 = Device will not pull SHARE_CLKdowndue to V IN voltage level. 1 = Enable SHARE_CLK pull-down until V IN exceeds VIN_ON, or if V IN falls below VIN_OFF.                                                                                                                                             | 0 = Device will not pull SHARE_CLKdowndue to V IN voltage level. 1 = Enable SHARE_CLK pull-down until V IN exceeds VIN_ON, or if V IN falls below VIN_OFF.                                                                                                                                             |
-| 6       | 1         | 0 = 250Ω output V SENSEP pull-down is disabled. 1 = 250Ω output V SENSEP pull-down is enabled when off and during TOFF_FALL.                                                                                                                                                                           | 0 = 250Ω output V SENSEP pull-down is disabled. 1 = 250Ω output V SENSEP pull-down is enabled when off and during TOFF_FALL.                                                                                                                                                                           | 0 = 250Ω output V SENSEP pull-down is disabled. 1 = 250Ω output V SENSEP pull-down is enabled when off and during TOFF_FALL.                                                                                                                                                                           |
-| [5:4]   | 00        | Reserved.                                                                                                                                                                                                                                                                                              | Reserved.                                                                                                                                                                                                                                                                                              | Reserved.                                                                                                                                                                                                                                                                                              |
-| 3       | 1         | 0 = Channel output remains active if SHARE_CLK is held low. 1 = Channel output is disabled if SHARE_CLK is held low.                                                                                                                                                                                   | 0 = Channel output remains active if SHARE_CLK is held low. 1 = Channel output is disabled if SHARE_CLK is held low.                                                                                                                                                                                   | 0 = Channel output remains active if SHARE_CLK is held low. 1 = Channel output is disabled if SHARE_CLK is held low.                                                                                                                                                                                   |
-| [2:1] 1 | 0         | Output voltage range.                                                                                                                                                                                                                                                                                  | Output voltage range.                                                                                                                                                                                                                                                                                  | Output voltage range.                                                                                                                                                                                                                                                                                  |
-|         |           | VALUE                                                                                                                                                                                                                                                                                                  | MAXIMUMOUTPUT VOLTAGE                                                                                                                                                                                                                                                                                  | MINIMUMRECOMMENDEDOUTPUT VOLTAGE 2                                                                                                                                                                                                                                                                     |
-|         |           | 0 1 2                                                                                                                                                                                                                                                                                                  | 1.375V 2.75V 3.4V                                                                                                                                                                                                                                                                                      | 0.3V 0.8V 1.6V                                                                                                                                                                                                                                                                                         |
-|         |           | 3                                                                                                                                                                                                                                                                                                      | Invalid; writing this causes CMLinvalid data                                                                                                                                                                                                                                                           | Invalid; writing this causes CMLinvalid data                                                                                                                                                                                                                                                           |
+| BITS | DEFAULT | MEANING | MEANING | MEANING |
+| - | - | - | - | - |
+| [15:11] | 00000 | Reserved. | Reserved. | Reserved. |
+| 10 | 0 | Applies only to the LT7176-1 0 = Both output Phase 0 and Phase 1 are enabled when V OUT is enabled 1 = Follower phase (Phase 1) is disabled | Applies only to the LT7176-1 0 = Both output Phase 0 and Phase 1 are enabled when V OUT is enabled 1 = Follower phase (Phase 1) is disabled | Applies only to the LT7176-1 0 = Both output Phase 0 and Phase 1 are enabled when V OUT is enabled 1 = Follower phase (Phase 1) is disabled |
+| 9 | 1 | 0 = Top switch drive strength normal. 1 = Top switch drive strength high. | 0 = Top switch drive strength normal. 1 = Top switch drive strength high. | 0 = Top switch drive strength normal. 1 = Top switch drive strength high. |
+| 8 | 0 | 0 = Default single-phase application or polyphase leader operation. 1 = Polyphase follower mode. All but one channel in polyphase applications should be set to follower mode. Internal compensation cannot be used in polyphase operation. The channel operates in forced continuous conduction mode. | 0 = Default single-phase application or polyphase leader operation. 1 = Polyphase follower mode. All but one channel in polyphase applications should be set to follower mode. Internal compensation cannot be used in polyphase operation. The channel operates in forced continuous conduction mode. | 0 = Default single-phase application or polyphase leader operation. 1 = Polyphase follower mode. All but one channel in polyphase applications should be set to follower mode. Internal compensation cannot be used in polyphase operation. The channel operates in forced continuous conduction mode. |
+| 7 | 1 | 0 = Device will not pull SHARE_CLKdowndue to V IN voltage level. 1 = Enable SHARE_CLK pull-down until V IN exceeds VIN_ON, or if V IN falls below VIN_OFF. | 0 = Device will not pull SHARE_CLKdowndue to V IN voltage level. 1 = Enable SHARE_CLK pull-down until V IN exceeds VIN_ON, or if V IN falls below VIN_OFF. | 0 = Device will not pull SHARE_CLKdowndue to V IN voltage level. 1 = Enable SHARE_CLK pull-down until V IN exceeds VIN_ON, or if V IN falls below VIN_OFF. |
+| 6 | 1 | 0 = 250Ω output V SENSEP pull-down is disabled. 1 = 250Ω output V SENSEP pull-down is enabled when off and during TOFF_FALL. | 0 = 250Ω output V SENSEP pull-down is disabled. 1 = 250Ω output V SENSEP pull-down is enabled when off and during TOFF_FALL. | 0 = 250Ω output V SENSEP pull-down is disabled. 1 = 250Ω output V SENSEP pull-down is enabled when off and during TOFF_FALL. |
+| [5:4] | 00 | Reserved. | Reserved. | Reserved. |
+| 3 | 1 | 0 = Channel output remains active if SHARE_CLK is held low. 1 = Channel output is disabled if SHARE_CLK is held low. | 0 = Channel output remains active if SHARE_CLK is held low. 1 = Channel output is disabled if SHARE_CLK is held low. | 0 = Channel output remains active if SHARE_CLK is held low. 1 = Channel output is disabled if SHARE_CLK is held low. |
+| [2:1] 1 | 0 | Output voltage range. | Output voltage range. | Output voltage range. |
+|  |  | VALUE | MAXIMUMOUTPUT VOLTAGE | MINIMUMRECOMMENDEDOUTPUT VOLTAGE 2 |
+|  |  | 0 1 2 | 1.375V 2.75V 3.4V | 0.3V 0.8V 1.6V |
+|  |  | 3 | Invalid; writing this causes CMLinvalid data | Invalid; writing this causes CMLinvalid data |
 
-|   BITS |   DEFAULT | MEANING                                                                                                                               |
-|--------|-----------|---------------------------------------------------------------------------------------------------------------------------------------|
-|      0 |         1 | 0 = V OUT must be below MFR_DISCHARGE_THRESHOLDbefore the output can be enabled. 1 = The output can be enabled, regardless of V OUT . |
+| BITS | DEFAULT | MEANING |
+| - | - | - |
+| 0 | 1 | 0 = V OUT must be below MFR_DISCHARGE_THRESHOLDbefore the output can be enabled. 1 = The output can be enabled, regardless of V OUT . |
 
 ## MFR\_CONFIG\_ALL\_LT7176
 
@@ -642,24 +642,24 @@ The MFR\_CONFIG\_ALL\_LT7176 command sets various global configuration bits.
 
 ## Table 11. MFR\_CONFIG\_ALL\_LT7176 Bits
 
-| BITS   |   DEFAULT | MEANING                                                                                                                                                                                                                      |
-|--------|-----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [15:7] | 000000000 | Reserved.                                                                                                                                                                                                                    |
-| 6      |         0 | 0 = Configuration resistors are measured and used to configure the LT7176/LT7176-1 during initialization. 1 = CFG pin configuration resistors are ignored on VOUT_CFG and PWM_CFGpins.                                       |
-| [5:3]  |       000 | Reserved.                                                                                                                                                                                                                    |
-| 2      |         0 | 0 = Valid PEC not required. 1 = Valid PEC required.                                                                                                                                                                          |
-| 1      |         0 | 0 = Disable PMBus clock stretching. If the LT7176/LT7176-1 are too busy to process a command, the devices refuse to acknowledge the command and set Bit 7 in STATUS_BYTE and STATUS_WORD. 1 = Enable PMBus clock stretching. |
-| 0      |         0 | Reserved.                                                                                                                                                                                                                    |
+| BITS | DEFAULT | MEANING |
+| - | - | - |
+| [15:7] | 000000000 | Reserved. |
+| 6 | 0 | 0 = Configuration resistors are measured and used to configure the LT7176/LT7176-1 during initialization. 1 = CFG pin configuration resistors are ignored on VOUT_CFG and PWM_CFGpins. |
+| [5:3] | 000 | Reserved. |
+| 2 | 0 | 0 = Valid PEC not required. 1 = Valid PEC required. |
+| 1 | 0 | 0 = Disable PMBus clock stretching. If the LT7176/LT7176-1 are too busy to process a command, the devices refuse to acknowledge the command and set Bit 7 in STATUS_BYTE and STATUS_WORD. 1 = Enable PMBus clock stretching. |
+| 0 | 0 | Reserved. |
 
 ## On, Off, and Margin
 
 Table 12. On, Off, and Margin Commands 1
 
-| COMMANDNAME   | CODE   | DESCRIPTION                                                 | TYPE      | NVM   | DEFAULT VALUE   |
-|---------------|--------|-------------------------------------------------------------|-----------|-------|-----------------|
-| OPERATION     | 0x01   | Operating modecontrol. On/off, margin high, and margin low. | R/W byte  | Yes   | 0x80            |
-| ON_OFF_CONFIG | 0x02   | RUNpin and PMBus OPERATION command configuration.           | R/W byte  | Yes   | 0x1E            |
-| MFR_RESET     | 0xFD   | Commandedreset.                                             | Send byte |       |                 |
+| COMMANDNAME | CODE | DESCRIPTION | TYPE | NVM | DEFAULT VALUE |
+| - | - | - | - | - | - |
+| OPERATION | 0x01 | Operating modecontrol. On/off, margin high, and margin low. | R/W byte | Yes | 0x80 |
+| ON_OFF_CONFIG | 0x02 | RUNpin and PMBus OPERATION command configuration. | R/W byte | Yes | 0x1E |
+| MFR_RESET | 0xFD | Commandedreset. | Send byte |  |  |
 
 ## Operation
 
@@ -671,13 +671,13 @@ Table 13 lists the OPERATION values supported by the LT7176/LT7176-1.
 
 Table 13. Operation Values
 
-| FUNCTION             | VALUE   |
-|----------------------|---------|
-| Turn off immediately | 0×00    |
-| Turn on              | 0×80    |
-| Margin low           | 0×98    |
-| Margin high          | 0×AB    |
-| Sequence off         | 0×40    |
+| FUNCTION | VALUE |
+| - | - |
+| Turn off immediately | 0×00 |
+| Turn on | 0×80 |
+| Margin low | 0×98 |
+| Margin high | 0×AB |
+| Sequence off | 0×40 |
 
 ## ON\_OFF\_CONFIG
 
@@ -703,12 +703,12 @@ Reading the MFR\_RESET command also causes the LT7176/LT7176-1 to reset.
 
 ## Table 14. PWM Configuration Commands
 
-| COMMANDNAME            | CODE   | DESCRIPTION                         | TYPE     | UNIT 1   | NVM   | DEFAULT VALUE   |
-|------------------------|--------|-------------------------------------|----------|----------|-------|-----------------|
-| FREQUENCY_SWITCH       | 0x33   | Controller switching frequency.     | R/W word | kHz      | Yes   | 1000.0          |
-| MFR_PWM_MODE_LT7176    | 0xD4   | PWMconfiguration, includingPWMmode. | R/W word | N/A      | Yes   | 0x0FDC          |
-| MFR_PWM_PHASE_LT7176   | 0xF5   | Sets PWMphase.                      | R/W word | N/A      | Yes   | 0x00            |
-| MFR_SYNC_CONFIG_LT7176 | 0xF6   | SYNC pin configuration.             | R/W byte | N/A      | Yes   | 0x01            |
+| COMMANDNAME | CODE | DESCRIPTION | TYPE | UNIT 1 | NVM | DEFAULT VALUE |
+| - | - | - | - | - | - | - |
+| FREQUENCY_SWITCH | 0x33 | Controller switching frequency. | R/W word | kHz | Yes | 1000.0 |
+| MFR_PWM_MODE_LT7176 | 0xD4 | PWMconfiguration, includingPWMmode. | R/W word | N/A | Yes | 0x0FDC |
+| MFR_PWM_PHASE_LT7176 | 0xF5 | Sets PWMphase. | R/W word | N/A | Yes | 0x00 |
+| MFR_SYNC_CONFIG_LT7176 | 0xF6 | SYNC pin configuration. | R/W byte | N/A | Yes | 0x01 |
 
 ## FREQUENCY\_SWITCH
 
@@ -720,41 +720,41 @@ The FREQUENCY\_SWITCH command has two data bytes encoded in half-precision float
 
 ## MFR\_PWM\_MODE\_LT7176 Table 15. MFR\_PWM\_MODE\_LT7176 Bits
 
-| BITS    | DEFAULT   | MEANING                                                                                                                                                                                                            | MEANING                                                                                                                                                                                                            | MEANING                                                                                                                                                                                                            |
-|---------|-----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [15:11] | 0b00001   | Error Amplifier Transconductance (g MEA ), 0.3V to 1.375V V OUT range: g MEA = (Value + 1) × 150µS, 0.8V to 2.75V V OUT range: g MEA = (Value + 1) × 75µS, 1.6V to 3.4V V OUT range: g MEA = (Value + 1) × 37.5µS. | Error Amplifier Transconductance (g MEA ), 0.3V to 1.375V V OUT range: g MEA = (Value + 1) × 150µS, 0.8V to 2.75V V OUT range: g MEA = (Value + 1) × 75µS, 1.6V to 3.4V V OUT range: g MEA = (Value + 1) × 37.5µS. | Error Amplifier Transconductance (g MEA ), 0.3V to 1.375V V OUT range: g MEA = (Value + 1) × 150µS, 0.8V to 2.75V V OUT range: g MEA = (Value + 1) × 75µS, 1.6V to 3.4V V OUT range: g MEA = (Value + 1) × 37.5µS. |
-| [10:9]  | 0b11      | Current Limit Selection 1                                                                                                                                                                                          | Current Limit Selection 1                                                                                                                                                                                          | Current Limit Selection 1                                                                                                                                                                                          |
-|         |           | Value                                                                                                                                                                                                              | Positive Valley Current Limit, I LIM-POS (Typical)                                                                                                                                                                 | Negative Valley Current Limit, I LIM-NEG (Typical)                                                                                                                                                                 |
-|         |           | 3                                                                                                                                                                                                                  | +24A                                                                                                                                                                                                               | - 13.4A                                                                                                                                                                                                            |
-|         |           | 2                                                                                                                                                                                                                  | +19A                                                                                                                                                                                                               | - 11.4A                                                                                                                                                                                                            |
-|         |           | 1                                                                                                                                                                                                                  | +14A                                                                                                                                                                                                               | - 8.2A                                                                                                                                                                                                             |
-|         |           | 0                                                                                                                                                                                                                  | +10A                                                                                                                                                                                                               | - 6.8A                                                                                                                                                                                                             |
-| [8:6]   | 0b111     | Internal Compensation Capacitor Value, C ITH                                                                                                                                                                       | Internal Compensation Capacitor Value, C ITH                                                                                                                                                                       | Internal Compensation Capacitor Value, C ITH                                                                                                                                                                       |
-|         |           | Value                                                                                                                                                                                                              | Value                                                                                                                                                                                                              | C ITH Capacitor Value                                                                                                                                                                                              |
-|         |           | 7                                                                                                                                                                                                                  | 7                                                                                                                                                                                                                  | 320pF                                                                                                                                                                                                              |
-|         |           | 6                                                                                                                                                                                                                  | 6                                                                                                                                                                                                                  | 280pF                                                                                                                                                                                                              |
-|         |           | 5                                                                                                                                                                                                                  | 5                                                                                                                                                                                                                  | 240pF                                                                                                                                                                                                              |
-|         |           | 4                                                                                                                                                                                                                  | 4                                                                                                                                                                                                                  | 200pF                                                                                                                                                                                                              |
-|         |           | 3                                                                                                                                                                                                                  | 3                                                                                                                                                                                                                  | 160pF                                                                                                                                                                                                              |
-|         |           | 2                                                                                                                                                                                                                  | 2                                                                                                                                                                                                                  | 120pF                                                                                                                                                                                                              |
-|         |           | 1                                                                                                                                                                                                                  | 1                                                                                                                                                                                                                  | 80pF                                                                                                                                                                                                               |
-|         |           | 0                                                                                                                                                                                                                  | 0                                                                                                                                                                                                                  | 40pF                                                                                                                                                                                                               |
+| BITS | DEFAULT | MEANING | MEANING | MEANING |
+| - | - | - | - | - |
+| [15:11] | 0b00001 | Error Amplifier Transconductance (g MEA ), 0.3V to 1.375V V OUT range: g MEA = (Value + 1) × 150µS, 0.8V to 2.75V V OUT range: g MEA = (Value + 1) × 75µS, 1.6V to 3.4V V OUT range: g MEA = (Value + 1) × 37.5µS. | Error Amplifier Transconductance (g MEA ), 0.3V to 1.375V V OUT range: g MEA = (Value + 1) × 150µS, 0.8V to 2.75V V OUT range: g MEA = (Value + 1) × 75µS, 1.6V to 3.4V V OUT range: g MEA = (Value + 1) × 37.5µS. | Error Amplifier Transconductance (g MEA ), 0.3V to 1.375V V OUT range: g MEA = (Value + 1) × 150µS, 0.8V to 2.75V V OUT range: g MEA = (Value + 1) × 75µS, 1.6V to 3.4V V OUT range: g MEA = (Value + 1) × 37.5µS. |
+| [10:9] | 0b11 | Current Limit Selection 1 | Current Limit Selection 1 | Current Limit Selection 1 |
+|  |  | Value | Positive Valley Current Limit, I LIM-POS (Typical) | Negative Valley Current Limit, I LIM-NEG (Typical) |
+|  |  | 3 | +24A | - 13.4A |
+|  |  | 2 | +19A | - 11.4A |
+|  |  | 1 | +14A | - 8.2A |
+|  |  | 0 | +10A | - 6.8A |
+| [8:6] | 0b111 | Internal Compensation Capacitor Value, C ITH | Internal Compensation Capacitor Value, C ITH | Internal Compensation Capacitor Value, C ITH |
+|  |  | Value | Value | C ITH Capacitor Value |
+|  |  | 7 | 7 | 320pF |
+|  |  | 6 | 6 | 280pF |
+|  |  | 5 | 5 | 240pF |
+|  |  | 4 | 4 | 200pF |
+|  |  | 3 | 3 | 160pF |
+|  |  | 2 | 2 | 120pF |
+|  |  | 1 | 1 | 80pF |
+|  |  | 0 | 0 | 40pF |
 
-| BITS   | DEFAULT   | MEANING                                                                                                                                                                    | MEANING                                                                                                                                                                    |
-|--------|-----------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [5:3]  | 0b011     | Internal Compensation Lead Resistor Value, R ITH                                                                                                                           | Internal Compensation Lead Resistor Value, R ITH                                                                                                                           |
-| [5:3]  | 0b011     | Value                                                                                                                                                                      | R ITH Resistor Value                                                                                                                                                       |
-| [5:3]  | 0b011     | 7                                                                                                                                                                          | 60kΩ                                                                                                                                                                       |
-| [5:3]  | 0b011     | 6                                                                                                                                                                          | 42kΩ                                                                                                                                                                       |
-| [5:3]  | 0b011     | 5                                                                                                                                                                          | 29kΩ                                                                                                                                                                       |
-| [5:3]  | 0b011     | 4                                                                                                                                                                          | 20kΩ                                                                                                                                                                       |
-| [5:3]  | 0b011     | 3                                                                                                                                                                          | 14kΩ                                                                                                                                                                       |
-| [5:3]  | 0b011     | 2                                                                                                                                                                          | 10kΩ                                                                                                                                                                       |
-| [5:3]  | 0b011     | 1                                                                                                                                                                          | 7kΩ                                                                                                                                                                        |
-| [5:3]  | 0b011     | 0                                                                                                                                                                          | 5kΩ                                                                                                                                                                        |
-| 2      | 1         | 0 = Bit 0 is used during TOFF_FALL. 1 = Use forced continuous modeduring TOFF_FALL regardless of the value of Bit 0.                                                       | 0 = Bit 0 is used during TOFF_FALL. 1 = Use forced continuous modeduring TOFF_FALL regardless of the value of Bit 0.                                                       |
-| 1      | 0         | Forces the connection of the internal compensation network to I TH , even if there is external compensation.                                                               | Forces the connection of the internal compensation network to I TH , even if there is external compensation.                                                               |
-| 0      | 0         | 0 = Channel operates in forced continuous conductionmodewhenthe output is in regulation at the commandedoutput voltage and during TOFF_FALL 1 = Pulse skipmode is enabled. | 0 = Channel operates in forced continuous conductionmodewhenthe output is in regulation at the commandedoutput voltage and during TOFF_FALL 1 = Pulse skipmode is enabled. |
+| BITS | DEFAULT | MEANING | MEANING |
+| - | - | - | - |
+| [5:3] | 0b011 | Internal Compensation Lead Resistor Value, R ITH | Internal Compensation Lead Resistor Value, R ITH |
+| [5:3] | 0b011 | Value | R ITH Resistor Value |
+| [5:3] | 0b011 | 7 | 60kΩ |
+| [5:3] | 0b011 | 6 | 42kΩ |
+| [5:3] | 0b011 | 5 | 29kΩ |
+| [5:3] | 0b011 | 4 | 20kΩ |
+| [5:3] | 0b011 | 3 | 14kΩ |
+| [5:3] | 0b011 | 2 | 10kΩ |
+| [5:3] | 0b011 | 1 | 7kΩ |
+| [5:3] | 0b011 | 0 | 5kΩ |
+| 2 | 1 | 0 = Bit 0 is used during TOFF_FALL. 1 = Use forced continuous modeduring TOFF_FALL regardless of the value of Bit 0. | 0 = Bit 0 is used during TOFF_FALL. 1 = Use forced continuous modeduring TOFF_FALL regardless of the value of Bit 0. |
+| 1 | 0 | Forces the connection of the internal compensation network to I TH , even if there is external compensation. | Forces the connection of the internal compensation network to I TH , even if there is external compensation. |
+| 0 | 0 | 0 = Channel operates in forced continuous conductionmodewhenthe output is in regulation at the commandedoutput voltage and during TOFF_FALL 1 = Pulse skipmode is enabled. | 0 = Channel operates in forced continuous conductionmodewhenthe output is in regulation at the commandedoutput voltage and during TOFF_FALL 1 = Pulse skipmode is enabled. |
 
 When Bit 6 of the MFR\_CONFIG\_ALL\_LT7176 command is 0, configuration resistors, if populated, override stored NVM values for the MFR\_PWM\_MODE\_LT7176 command at power-up.
 
@@ -764,45 +764,45 @@ The MFR\_PWM\_PHASE\_LT7176 command sets the channel PWM phase.
 
 ## Table 16. MFR\_PWM\_PHASE\_LT7176 Value and Phase
 
-| VALUE   |   PHASE ( ° ) |
-|---------|---------------|
-| 0×00    |             0 |
-| 0×01    |            15 |
-| 0×02    |            30 |
-| 0×03    |            45 |
-| 0×04    |            60 |
-| 0×05    |            75 |
-| 0×06    |            90 |
-| 0×07    |           105 |
+| VALUE | PHASE ( ° ) |
+| - | - |
+| 0×00 | 0 |
+| 0×01 | 15 |
+| 0×02 | 30 |
+| 0×03 | 45 |
+| 0×04 | 60 |
+| 0×05 | 75 |
+| 0×06 | 90 |
+| 0×07 | 105 |
 
-| VALUE   |   PHASE ( ° ) |
-|---------|---------------|
-| 0×08    |           120 |
-| 0×09    |           135 |
-| 0×0a    |           150 |
-| 0×0b    |           165 |
-| 0×0c    |           180 |
-| 0×0d    |           195 |
-| 0×0e    |           210 |
-| 0×0f    |           225 |
-| 0×10    |           240 |
-| 0×11    |           255 |
-| 0×12    |           270 |
-| 0×13    |           285 |
-| 0×14    |           300 |
-| 0×15    |           315 |
-| 0×16    |           330 |
-| 0×17    |           345 |
+| VALUE | PHASE ( ° ) |
+| - | - |
+| 0×08 | 120 |
+| 0×09 | 135 |
+| 0×0a | 150 |
+| 0×0b | 165 |
+| 0×0c | 180 |
+| 0×0d | 195 |
+| 0×0e | 210 |
+| 0×0f | 225 |
+| 0×10 | 240 |
+| 0×11 | 255 |
+| 0×12 | 270 |
+| 0×13 | 285 |
+| 0×14 | 300 |
+| 0×15 | 315 |
+| 0×16 | 330 |
+| 0×17 | 345 |
 
 When Bit 6 of the MFR\_CONFIG\_ALL\_LT7176 command is 0, configuration resistors, if populated, override stored NVM values for the MFR\_PWM\_PHASE\_LT7176 command at power-up.
 
 ## MFR\_SYNC\_CONFIG\_LT7176 Table 17. MFR\_SYNC\_CONFIG\_LT7176 Bits
 
-| BITS   |   DEFAULT | MEANING                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-|--------|-----------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [7:2]  |    000000 | Must be 0.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| 1      |         0 | 0 = SYNC clock input is used if applied. 1 = Ignore SYNC clock input. Note that the SYNC clock input is always ignored if the SYNC output is enabled (Bit 0 high). Note that even if Bit 1 is set, anexternalclockonSYNCmaynot be ignored during reset. If an external clock is applied to SYNC at POR and the configuration resistor function has not been disabled (that is, Bit 6 of the MFR_CONFIG_ALL_LT7176 command is set to its factory default value of 0 in NVM), the LT7176/LT7176-1 configure internal settings as described in the Theory of Operation section in the LT7176 data sheet. |
-| 0      |         1 | 0 = Disable SYNC output clock. 1 = Enable SYNC output clock (after V IN has risen above VIN_ON for the first time after power is applied).                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| BITS | DEFAULT | MEANING |
+| - | - | - |
+| [7:2] | 000000 | Must be 0. |
+| 1 | 0 | 0 = SYNC clock input is used if applied. 1 = Ignore SYNC clock input. Note that the SYNC clock input is always ignored if the SYNC output is enabled (Bit 0 high). Note that even if Bit 1 is set, anexternalclockonSYNCmaynot be ignored during reset. If an external clock is applied to SYNC at POR and the configuration resistor function has not been disabled (that is, Bit 6 of the MFR_CONFIG_ALL_LT7176 command is set to its factory default value of 0 in NVM), the LT7176/LT7176-1 configure internal settings as described in the Theory of Operation section in the LT7176 data sheet. |
+| 0 | 1 | 0 = Disable SYNC output clock. 1 = Enable SYNC output clock (after V IN has risen above VIN_ON for the first time after power is applied). |
 
 When  Bit  6  of  MFR\_CONFIG\_ALL\_LT7176  is  0,  configuration  resistors  may  override  stored  NVM  values  for  the MFR\_SYNC\_CONFIG\_LT7176 command at power-up.
 
@@ -810,11 +810,11 @@ When  Bit  6  of  MFR\_CONFIG\_ALL\_LT7176  is  0,  configuration  resistors  ma
 
 Table 18. Input Voltage and Limits Commands
 
-| COMMANDNAME       | CODE   | DESCRIPTION                                                 | TYPE     | UNIT   | NVM   | DEFAULT VALUE   |
-|-------------------|--------|-------------------------------------------------------------|----------|--------|-------|-----------------|
-| VIN_ON            | 0x35   | Input voltage at which the channel starts power conversion. | R/W word | V      | Yes   | 1.4             |
-| VIN_OFF           | 0x36   | Input voltage at which the channel stops power conversion.  | R/W word | V      | Yes   | 1.35            |
-| VIN_UV_WARN_LIMIT | 0x58   | Input supply undervoltage warning limit.                    | R/W word | V      | Yes   | - 1.0           |
+| COMMANDNAME | CODE | DESCRIPTION | TYPE | UNIT | NVM | DEFAULT VALUE |
+| - | - | - | - | - | - | - |
+| VIN_ON | 0x35 | Input voltage at which the channel starts power conversion. | R/W word | V | Yes | 1.4 |
+| VIN_OFF | 0x36 | Input voltage at which the channel stops power conversion. | R/W word | V | Yes | 1.35 |
+| VIN_UV_WARN_LIMIT | 0x58 | Input supply undervoltage warning limit. | R/W word | V | Yes | - 1.0 |
 
 ## VIN\_ON
 
@@ -861,20 +861,20 @@ The low-input-voltage warning is detected by the ADC. The typical response time 
 
 Table 19. Output Voltage and Limits Commands
 
-| COMMANDNAME              | CODE   | DESCRIPTION                                                                  | TYPE     | UNIT 1   | NVM   | DEFAULT VALUE   |
-|--------------------------|--------|------------------------------------------------------------------------------|----------|----------|-------|-----------------|
-| VOUT_MODE                | 0x20   | Output voltage format and exponent.                                          | R byte   | N/A      | No    | 0x60            |
-| VOUT_COMMAND             | 0x21   | Nominal output voltage set point.                                            | R/W word | V        | Yes   | 0.3             |
-| VOUT_MAX                 | 0x24   | Upper limit on the commanded output voltage.                                 | R/W word | V        | Yes   | 0.323           |
-| VOUT_MARGIN_HIGH         | 0x25   | Margin high output voltage set point.                                        | R/W word | V        | Yes   | 0.315           |
-| VOUT_MARGIN_LOW          | 0x26   | Margin low output voltage set point.                                         | R/W word | V        | Yes   | 0.3             |
-| VOUT_OV_FAULT_LIMIT      | 0x40   | Output overvoltage fault limit.                                              | R/W word | V        | Yes   | 0.33            |
-| VOUT_OV_WARN_LIMIT       | 0x42   | Output overvoltage warning limit.                                            | R/W word | V        | Yes   | 0.323           |
-| VOUT_UV_WARN_LIMIT       | 0x43   | Output undervoltage warning limit.                                           | R/W word | V        | Yes   | 0.278           |
-| VOUT_UV_FAULT_LIMIT      | 0x44   | Output undervoltage fault limit.                                             | R/W word | V        | Yes   | 0.27            |
-| MFR_DISCHARGE_ THRESHOLD | 0xE4   | The voltage threshold that determines output has decayed sufficiently.       | R/W word | V        | Yes   | 0.2             |
-| MFR_PGOOD_DELAY          | 0xF2   | Time output voltage must be betweenUV and OVbeforePGOOD transitions high.    | R/W word | ms       | Yes   | 1.0             |
-| MFR_NOT_PGOOD_DELAY      | 0xF3   | Time output voltage must be below UV or above OVbeforePGOOD transitions low. | R/W word | ms       | Yes   | 0.1             |
+| COMMANDNAME | CODE | DESCRIPTION | TYPE | UNIT 1 | NVM | DEFAULT VALUE |
+| - | - | - | - | - | - | - |
+| VOUT_MODE | 0x20 | Output voltage format and exponent. | R byte | N/A | No | 0x60 |
+| VOUT_COMMAND | 0x21 | Nominal output voltage set point. | R/W word | V | Yes | 0.3 |
+| VOUT_MAX | 0x24 | Upper limit on the commanded output voltage. | R/W word | V | Yes | 0.323 |
+| VOUT_MARGIN_HIGH | 0x25 | Margin high output voltage set point. | R/W word | V | Yes | 0.315 |
+| VOUT_MARGIN_LOW | 0x26 | Margin low output voltage set point. | R/W word | V | Yes | 0.3 |
+| VOUT_OV_FAULT_LIMIT | 0x40 | Output overvoltage fault limit. | R/W word | V | Yes | 0.33 |
+| VOUT_OV_WARN_LIMIT | 0x42 | Output overvoltage warning limit. | R/W word | V | Yes | 0.323 |
+| VOUT_UV_WARN_LIMIT | 0x43 | Output undervoltage warning limit. | R/W word | V | Yes | 0.278 |
+| VOUT_UV_FAULT_LIMIT | 0x44 | Output undervoltage fault limit. | R/W word | V | Yes | 0.27 |
+| MFR_DISCHARGE_ THRESHOLD | 0xE4 | The voltage threshold that determines output has decayed sufficiently. | R/W word | V | Yes | 0.2 |
+| MFR_PGOOD_DELAY | 0xF2 | Time output voltage must be betweenUV and OVbeforePGOOD transitions high. | R/W word | ms | Yes | 1.0 |
+| MFR_NOT_PGOOD_DELAY | 0xF3 | Time output voltage must be below UV or above OVbeforePGOOD transitions low. | R/W word | ms | Yes | 0.1 |
 
 ## VOUT\_MODE
 
@@ -892,10 +892,10 @@ Bits[2:1]  of  MFR\_CHAN\_CONFIG\_LT7176  select  the  output  voltage  range.  
 
 Table 20. Output Voltage Range Maximums and Minimums
 
-| 1.375V V OUT RANGE   | 2.75V V OUT RANGE   | 3.4V V OUT RANGE   |
-|----------------------|---------------------|--------------------|
-| 1.375Vmaximum        | 2.75Vmaximum        | 3.4Vmaximum        |
-| 0.3V minimum         | 0.8V minimum        | 1.6V minimum       |
+| 1.375V V OUT RANGE | 2.75V V OUT RANGE | 3.4V V OUT RANGE |
+| - | - | - |
+| 1.375Vmaximum | 2.75Vmaximum | 3.4Vmaximum |
+| 0.3V minimum | 0.8V minimum | 1.6V minimum |
 
 ## VOUT\_MAX
 
@@ -920,10 +920,10 @@ Bits[2:1] of MFR\_CHAN\_CONFIG\_LT7176 select the output voltage range.
 
 Table 21. Output Voltage Range Maximums and Minimums
 
-| 1.375V V OUT RANGE   | 2.75V V OUT RANGE   | 3.4V V OUT RANGE   |
-|----------------------|---------------------|--------------------|
-| 1.375Vmaximum        | 2.75Vmaximum        | 3.4Vmaximum        |
-| 0.3V minimum         | 0.8V minimum        | 1.6V minimum       |
+| 1.375V V OUT RANGE | 2.75V V OUT RANGE | 3.4V V OUT RANGE |
+| - | - | - |
+| 1.375Vmaximum | 2.75Vmaximum | 3.4Vmaximum |
+| 0.3V minimum | 0.8V minimum | 1.6V minimum |
 
 ## VOUT\_MARGIN\_LOW
 
@@ -937,10 +937,10 @@ Bits[2:1] MFR\_CHAN\_CONFIG\_LT7176 select the output voltage range.
 
 Table 22. Output Voltage Range Maximums and Minimums
 
-| 1.375V V OUT RANGE   | 2.75V V OUT RANGE   | 3.4V V OUT RANGE   |
-|----------------------|---------------------|--------------------|
-| 1.375Vmaximum        | 2.75Vmaximum        | 3.4Vmaximum        |
-| 0.3V minimum         | 0.8V minimum        | 1.6V minimum       |
+| 1.375V V OUT RANGE | 2.75V V OUT RANGE | 3.4V V OUT RANGE |
+| - | - | - |
+| 1.375Vmaximum | 2.75Vmaximum | 3.4Vmaximum |
+| 0.3V minimum | 0.8V minimum | 1.6V minimum |
 
 ## VOUT\_OV\_FAULT\_LIMIT
 
@@ -1043,9 +1043,9 @@ This command uses a half-precision floating-point format.
 
 Table 23. Output Current Limits Commands
 
-| COMMANDNAME        | CODE   | DESCRIPTION                      | TYPE     | UNIT   | NVM   | DEFAULT    |
-|--------------------|--------|----------------------------------|----------|--------|-------|------------|
-| IOUT_OC_WARN_LIMIT | 0x4A   | Output overcurrent warning limit | R/W word | A      | Yes   | VALUE 24.0 |
+| COMMANDNAME | CODE | DESCRIPTION | TYPE | UNIT | NVM | DEFAULT |
+| - | - | - | - | - | - | - |
+| IOUT_OC_WARN_LIMIT | 0x4A | Output overcurrent warning limit | R/W word | A | Yes | VALUE 24.0 |
 
 ## IOUT\_OC\_WARN\_LIMIT
 
@@ -1072,10 +1072,10 @@ The IOUT\_OC\_WARN\_LIMIT command is ignored during TON\_RISE.
 
 ## Table 24. Temperature Commands
 
-| COMMANDNAME    | CODE   | DESCRIPTION                   | TYPE     | UNIT   | NVM   |   DEFAULT VALUE |
-|----------------|--------|-------------------------------|----------|--------|-------|-----------------|
-| OT_FAULT_LIMIT | 0x4F   | Overtemperature fault limit   | R/W word | °C     | Yes   |             160 |
-| OT_WARN_LIMIT  | 0x51   | Overtemperature warning limit | R/W word | °C     | Yes   |             140 |
+| COMMANDNAME | CODE | DESCRIPTION | TYPE | UNIT | NVM | DEFAULT VALUE |
+| - | - | - | - | - | - | - |
+| OT_FAULT_LIMIT | 0x4F | Overtemperature fault limit | R/W word | °C | Yes | 160 |
+| OT_WARN_LIMIT | 0x51 | Overtemperature warning limit | R/W word | °C | Yes | 140 |
 
 ## OT\_FAULT\_LIMIT
 
@@ -1106,12 +1106,12 @@ Sequencing On
 
 ## Table 25. Sequencing On Commands
 
-| COMMANDNAME          | CODE   | DESCRIPTION                                                                     | TYPE     | UNIT   | NVM   |   DEFAULT VALUE |
-|----------------------|--------|---------------------------------------------------------------------------------|----------|--------|-------|-----------------|
-| VOUT_TRANSITION_RATE | 0x27   | Rates the output changes when commandedto a newvalue.                           | R/W word | V/ms   | Yes   |            0.25 |
-| TON_DELAY            | 0x60   | Time fromRUNor OPERATION on to output turn-on.                                  | R/W word | ms     | Yes   |            0    |
-| TON_RISE             | 0x61   | Time from output turn-on to reach the commanded value.                          | R/W word | ms     | Yes   |            1    |
-| TON_MAX_FAULT_LIMIT  | 0x62   | Maximum time from the start of TON_RISE for V OUT to cross VOUT_UV_FAULT_LIMIT. | R/W word | ms     | Yes   |            5    |
+| COMMANDNAME | CODE | DESCRIPTION | TYPE | UNIT | NVM | DEFAULT VALUE |
+| - | - | - | - | - | - | - |
+| VOUT_TRANSITION_RATE | 0x27 | Rates the output changes when commandedto a newvalue. | R/W word | V/ms | Yes | 0.25 |
+| TON_DELAY | 0x60 | Time fromRUNor OPERATION on to output turn-on. | R/W word | ms | Yes | 0 |
+| TON_RISE | 0x61 | Time from output turn-on to reach the commanded value. | R/W word | ms | Yes | 1 |
+| TON_MAX_FAULT_LIMIT | 0x62 | Maximum time from the start of TON_RISE for V OUT to cross VOUT_UV_FAULT_LIMIT. | R/W word | ms | Yes | 5 |
 
 ## VOUT\_TRANSITION\_RATE
 
@@ -1155,11 +1155,11 @@ The TON\_MAX\_FAULT\_LIMIT command uses a half-precision floating-point format.
 
 ## Table 26. Sequencing Off Commands
 
-| COMMANDNAME         | CODE   | DESCRIPTION                                                                                           | TYPE     | UNIT   | NVM   |   DEFAULT VALUE |
-|---------------------|--------|-------------------------------------------------------------------------------------------------------|----------|--------|-------|-----------------|
-| TOFF_DELAY          | 0x64   | Time fromRUN and/or OPERATION off to the start of TOFF_FALL                                           | R/W word | ms     | Yes   |               0 |
-| TOFF_FALL           | 0x65   | Time from when the output starts to fall until the output reaches 0 V                                 | R/W word | ms     | Yes   |               2 |
-| TOFF_MAX_WARN_LIMIT | 0x66   | Maximum allowed time, after TOFF_FALL is completed, for output to decay below MFR_DISCHARGE_THRESHOLD | R/W word | ms     | Yes   |               0 |
+| COMMANDNAME | CODE | DESCRIPTION | TYPE | UNIT | NVM | DEFAULT VALUE |
+| - | - | - | - | - | - | - |
+| TOFF_DELAY | 0x64 | Time fromRUN and/or OPERATION off to the start of TOFF_FALL | R/W word | ms | Yes | 0 |
+| TOFF_FALL | 0x65 | Time from when the output starts to fall until the output reaches 0 V | R/W word | ms | Yes | 2 |
+| TOFF_MAX_WARN_LIMIT | 0x66 | Maximum allowed time, after TOFF_FALL is completed, for output to decay below MFR_DISCHARGE_THRESHOLD | R/W word | ms | Yes | 0 |
 
 ## TOFF\_DELAY
 
@@ -1205,9 +1205,9 @@ The TOFF\_MAX\_WARN\_LIMIT command uses a half-precision floating-point format.
 
 ## Table 27. All Faults Commands
 
-| COMMANDNAME     | CODE   | DESCRIPTION                       | TYPE     | UNIT   | NVM   |   DEFAULT VALUE |
-|-----------------|--------|-----------------------------------|----------|--------|-------|-----------------|
-| MFR_RETRY_DELAY | 0xDB   | Retry interval during fault retry | R/W word | ms     | Yes   |              10 |
+| COMMANDNAME | CODE | DESCRIPTION | TYPE | UNIT | NVM | DEFAULT VALUE |
+| - | - | - | - | - | - | - |
+| MFR_RETRY_DELAY | 0xDB | Retry interval during fault retry | R/W word | ms | Yes | 10 |
 
 ## MFR\_RETRY\_DELAY
 
@@ -1226,9 +1226,9 @@ Input-voltage faults only cause a configured fault response when the associated 
 
 ## Table 28. Input Voltage Commands
 
-| COMMANDNAME           | CODE   | DESCRIPTION                                                     | TYPE     | NVM   | DEFAULT VALUE   |
-|-----------------------|--------|-----------------------------------------------------------------|----------|-------|-----------------|
-| VIN_OV_FAULT_RESPONSE | 0x56   | Action to be taken when an input overvoltage fault is detected. | R/W byte | Yes   | 0xB8            |
+| COMMANDNAME | CODE | DESCRIPTION | TYPE | NVM | DEFAULT VALUE |
+| - | - | - | - | - | - |
+| VIN_OV_FAULT_RESPONSE | 0x56 | Action to be taken when an input overvoltage fault is detected. | R/W byte | Yes | 0xB8 |
 
 ## VIN\_OV\_FAULT\_RESPONSE
 
@@ -1244,15 +1244,15 @@ The LT7176/LT7176-1 also does the following:
 
 Table 29. Data Byte Contents: VIN\_OV\_FAULT\_RESPONSE
 
-| BITS   | DESCRIPTION                                                                                                                                             | VALUE         | MEANING                                                                                                                                                                                                                                                                                                                         |
-|--------|---------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [7:6]  | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the VIN_OV fault bit in the STATUS commands and pulls the ALERT pin low, unless masked. | 00            | Not supported. Writing this value generates a CML fault.                                                                                                                                                                                                                                                                        |
-| [7:6]  | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the VIN_OV fault bit in the STATUS commands and pulls the ALERT pin low, unless masked. | 01            | Not supported. Writing this value generates a CML fault.                                                                                                                                                                                                                                                                        |
-| [7:6]  | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the VIN_OV fault bit in the STATUS commands and pulls the ALERT pin low, unless masked. | 10 (default)  | The LT7176/LT7176-1 shuts down immediately (disables the output) and responds according to the retry setting in Bits[5:3].                                                                                                                                                                                                      |
-| [7:6]  | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the VIN_OV fault bit in the STATUS commands and pulls the ALERT pin low, unless masked. | 11            | Not supported. Writing this value generates a CML fault.                                                                                                                                                                                                                                                                        |
-| [5:3]  | Retry setting.                                                                                                                                          | 000-110       | The LT7176/LT7176-1 does not attempt to restart. The output remains disabled until the devices are commandedoff or bias power is removed by removing V IN and EXTV CC .                                                                                                                                                         |
-| [5:3]  | Retry setting.                                                                                                                                          | 111 (default) | The LT7176/LT7176-1 attempts to restart continuously, without limitation, until the devices are commanded off (by the RUNpin or the OPERATIONcommandor both), bias power is removed, or another fault condition causes the unit to shut down without retry. Note that the retry interval is set by the MFR_RETRY_DELAY command. |
-| [2:0]  | Delay time.                                                                                                                                             | 000 (default) | Mustbe0. Writing this to a non-zero generates a CMLfault.                                                                                                                                                                                                                                                                       |
+| BITS | DESCRIPTION | VALUE | MEANING |
+| - | - | - | - |
+| [7:6] | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the VIN_OV fault bit in the STATUS commands and pulls the ALERT pin low, unless masked. | 00 | Not supported. Writing this value generates a CML fault. |
+| [7:6] | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the VIN_OV fault bit in the STATUS commands and pulls the ALERT pin low, unless masked. | 01 | Not supported. Writing this value generates a CML fault. |
+| [7:6] | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the VIN_OV fault bit in the STATUS commands and pulls the ALERT pin low, unless masked. | 10 (default) | The LT7176/LT7176-1 shuts down immediately (disables the output) and responds according to the retry setting in Bits[5:3]. |
+| [7:6] | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the VIN_OV fault bit in the STATUS commands and pulls the ALERT pin low, unless masked. | 11 | Not supported. Writing this value generates a CML fault. |
+| [5:3] | Retry setting. | 000-110 | The LT7176/LT7176-1 does not attempt to restart. The output remains disabled until the devices are commandedoff or bias power is removed by removing V IN and EXTV CC . |
+| [5:3] | Retry setting. | 111 (default) | The LT7176/LT7176-1 attempts to restart continuously, without limitation, until the devices are commanded off (by the RUNpin or the OPERATIONcommandor both), bias power is removed, or another fault condition causes the unit to shut down without retry. Note that the retry interval is set by the MFR_RETRY_DELAY command. |
+| [2:0] | Delay time. | 000 (default) | Mustbe0. Writing this to a non-zero generates a CMLfault. |
 
 ## Output Voltage
 
@@ -1260,11 +1260,11 @@ Output-voltage faults only cause a configured fault response when the associated
 
 Table 30. Output Voltage Commands
 
-| COMMANDNAME            | CODE   | DESCRIPTION                                                      | TYPE     | NVM   | DEFAULT VALUE   |
-|------------------------|--------|------------------------------------------------------------------|----------|-------|-----------------|
-| VOUT_OV_FAULT_RESPONSE | 0x41   | Action to be taken when an output overvoltage fault is detected  | R/W byte | Yes   | 0xB8            |
-| VOUT_UV_FAULT_RESPONSE | 0x45   | Action to be taken when an output undervoltage fault is detected | R/W byte | Yes   | 0x00            |
-| TON_MAX_FAULT_RESPONSE | 0x63   | Action to be taken when a TON_MAX_FAULT event is detected        | R/W byte | Yes   | 0x00            |
+| COMMANDNAME | CODE | DESCRIPTION | TYPE | NVM | DEFAULT VALUE |
+| - | - | - | - | - | - |
+| VOUT_OV_FAULT_RESPONSE | 0x41 | Action to be taken when an output overvoltage fault is detected | R/W byte | Yes | 0xB8 |
+| VOUT_UV_FAULT_RESPONSE | 0x45 | Action to be taken when an output undervoltage fault is detected | R/W byte | Yes | 0x00 |
+| TON_MAX_FAULT_RESPONSE | 0x63 | Action to be taken when a TON_MAX_FAULT event is detected | R/W byte | Yes | 0x00 |
 
 ## VOUT\_OV\_FAULT\_RESPONSE
 
@@ -1279,15 +1279,15 @@ The VOUT\_OV\_FAULT\_RESPONSE command sets the action the LT7176/LT7176-1 takes 
 
 Table 31. Data Byte Contents: VOUT\_OV\_FAULT\_RESPONSE
 
-| BITS   | DESCRIPTION                                                                                                                                                           | VALUE         | MEANING                                                                                                                                                                                                                                                                                                                            |
-|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [7:6]  | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the VOUT_OV fault and warning bits in the status commands and pulls the ALERT pin low, unless masked. | 00            | The LT7176/LT7176-1 operates in continuous mode while the fault is active, attempting to regulate to the programmed voltage.                                                                                                                                                                                                       |
-| [7:6]  | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the VOUT_OV fault and warning bits in the status commands and pulls the ALERT pin low, unless masked. | 01            | The LT7176/LT7176-1 continues operation for the delay time specified by Bits[2:0] and the delay time unit specified for that particular fault. If the fault condition is still present at the end of the delay time, the devices respond as programmed in the retry setting (Bits[5:3]).                                           |
-| [7:6]  | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the VOUT_OV fault and warning bits in the status commands and pulls the ALERT pin low, unless masked. | 10 (default)  | The LT7176/LT7176-1 shuts downimmediately (disables the output) and responds according to the retry setting in Bits[5:3].                                                                                                                                                                                                          |
-| [7:6]  | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the VOUT_OV fault and warning bits in the status commands and pulls the ALERT pin low, unless masked. | 11            | Not supported. Writing this value generates a CML fault.                                                                                                                                                                                                                                                                           |
-| [5:3]  | Retry setting.                                                                                                                                                        | 000 to 110    | The LT7176/LT7176-1 does not attempt to restart. The output remains disabled until the LT7176/LT7176-1 are commandedofforbiaspowerisremovedbyremovingV IN and EXTV CC .                                                                                                                                                            |
-| [5:3]  | Retry setting.                                                                                                                                                        | 111 (default) | The LT7176/LT7176-1 attempts to restart continuously, without limitation, until the devices are commanded off (by the RUN pin or the OPERATION command or both), bias power is removed, or another fault condition causes the unit to shut down without retry. Note that the retry interval is set by the MFR_RETRY_DELAY command. |
-| [2:0]  | Delay time.                                                                                                                                                           | XXX 1         | The delay time is in 10µs increments. This delay time determines how long the channel continues operating after a fault is detected. 000 is the default.                                                                                                                                                                           |
+| BITS | DESCRIPTION | VALUE | MEANING |
+| - | - | - | - |
+| [7:6] | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the VOUT_OV fault and warning bits in the status commands and pulls the ALERT pin low, unless masked. | 00 | The LT7176/LT7176-1 operates in continuous mode while the fault is active, attempting to regulate to the programmed voltage. |
+| [7:6] | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the VOUT_OV fault and warning bits in the status commands and pulls the ALERT pin low, unless masked. | 01 | The LT7176/LT7176-1 continues operation for the delay time specified by Bits[2:0] and the delay time unit specified for that particular fault. If the fault condition is still present at the end of the delay time, the devices respond as programmed in the retry setting (Bits[5:3]). |
+| [7:6] | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the VOUT_OV fault and warning bits in the status commands and pulls the ALERT pin low, unless masked. | 10 (default) | The LT7176/LT7176-1 shuts downimmediately (disables the output) and responds according to the retry setting in Bits[5:3]. |
+| [7:6] | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the VOUT_OV fault and warning bits in the status commands and pulls the ALERT pin low, unless masked. | 11 | Not supported. Writing this value generates a CML fault. |
+| [5:3] | Retry setting. | 000 to 110 | The LT7176/LT7176-1 does not attempt to restart. The output remains disabled until the LT7176/LT7176-1 are commandedofforbiaspowerisremovedbyremovingV IN and EXTV CC . |
+| [5:3] | Retry setting. | 111 (default) | The LT7176/LT7176-1 attempts to restart continuously, without limitation, until the devices are commanded off (by the RUN pin or the OPERATION command or both), bias power is removed, or another fault condition causes the unit to shut down without retry. Note that the retry interval is set by the MFR_RETRY_DELAY command. |
+| [2:0] | Delay time. | XXX 1 | The delay time is in 10µs increments. This delay time determines how long the channel continues operating after a fault is detected. 000 is the default. |
 
 ## VOUT\_UV\_FAULT\_RESPONSE
 
@@ -1310,15 +1310,15 @@ The UV fault and warning are masked whenever the channel is not active. The UV f
 
 Table 32. Data Byte Contents: VOUT\_UV\_FAULT\_RESPONSE
 
-| BITS   | DESCRIPTION                                                                                                                                                         | VALUE                | MEANING                                                                                                                                                                                                                                                                                                                       |
-|--------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 7:6    | Response. For all values of Bits[7:6], the LT7176/LT7176-1 set the VOUT_UV fault and warning bits in the STATUS commands and pull the ALERT pin low, unless masked. | 00 (default)         | The LT7176/LT7176-1 continues operation without interruption.                                                                                                                                                                                                                                                                 |
-| 7:6    | Response. For all values of Bits[7:6], the LT7176/LT7176-1 set the VOUT_UV fault and warning bits in the STATUS commands and pull the ALERT pin low, unless masked. | 01                   | The LT7176/LT7176-1 continues operation for the delay time specified by Bits[2:0] and the delay time unit specified for that particular fault. If the fault condition is still present at the end of the delay time, the devices respond as programmed in the retry setting (Bits[5:3]).                                      |
-| 7:6    | Response. For all values of Bits[7:6], the LT7176/LT7176-1 set the VOUT_UV fault and warning bits in the STATUS commands and pull the ALERT pin low, unless masked. | 10                   | The LT7176/LT7176-1 shuts downimmediately (disables the output) and responds according to the retry setting in Bits[5:3].                                                                                                                                                                                                     |
-| 7:6    | Response. For all values of Bits[7:6], the LT7176/LT7176-1 set the VOUT_UV fault and warning bits in the STATUS commands and pull the ALERT pin low, unless masked. | 11                   | Not supported. Writing this value generates a CML fault.                                                                                                                                                                                                                                                                      |
-| [5:3]  | Retry setting.                                                                                                                                                      | 000 (default) to 110 | The LT7176/LT7176-1 does not attempt to restart. The output remains disabled until the devices are commandedoff or bias power is removed by removing V IN and EXTV CC .                                                                                                                                                       |
-| [5:3]  | Retry setting.                                                                                                                                                      | 111                  | The LT7176/LT7176-1 attempt to restart continuously, without limitation, until the devices are commanded off (by the RUNpin or OPERATIONcommandor both), bias power is removed, or another fault condition causes the devices to shut down without retry. Note that the retry interval is set by the MFR_RETRY_DELAY command. |
-| [2:0]  | Delay time.                                                                                                                                                         | XXX 1                | The delay time is in 10µs increments. This delay time determines howlong the channel continues operating after a fault is detected. 000 is the default.                                                                                                                                                                       |
+| BITS | DESCRIPTION | VALUE | MEANING |
+| - | - | - | - |
+| 7:6 | Response. For all values of Bits[7:6], the LT7176/LT7176-1 set the VOUT_UV fault and warning bits in the STATUS commands and pull the ALERT pin low, unless masked. | 00 (default) | The LT7176/LT7176-1 continues operation without interruption. |
+| 7:6 | Response. For all values of Bits[7:6], the LT7176/LT7176-1 set the VOUT_UV fault and warning bits in the STATUS commands and pull the ALERT pin low, unless masked. | 01 | The LT7176/LT7176-1 continues operation for the delay time specified by Bits[2:0] and the delay time unit specified for that particular fault. If the fault condition is still present at the end of the delay time, the devices respond as programmed in the retry setting (Bits[5:3]). |
+| 7:6 | Response. For all values of Bits[7:6], the LT7176/LT7176-1 set the VOUT_UV fault and warning bits in the STATUS commands and pull the ALERT pin low, unless masked. | 10 | The LT7176/LT7176-1 shuts downimmediately (disables the output) and responds according to the retry setting in Bits[5:3]. |
+| 7:6 | Response. For all values of Bits[7:6], the LT7176/LT7176-1 set the VOUT_UV fault and warning bits in the STATUS commands and pull the ALERT pin low, unless masked. | 11 | Not supported. Writing this value generates a CML fault. |
+| [5:3] | Retry setting. | 000 (default) to 110 | The LT7176/LT7176-1 does not attempt to restart. The output remains disabled until the devices are commandedoff or bias power is removed by removing V IN and EXTV CC . |
+| [5:3] | Retry setting. | 111 | The LT7176/LT7176-1 attempt to restart continuously, without limitation, until the devices are commanded off (by the RUNpin or OPERATIONcommandor both), bias power is removed, or another fault condition causes the devices to shut down without retry. Note that the retry interval is set by the MFR_RETRY_DELAY command. |
+| [2:0] | Delay time. | XXX 1 | The delay time is in 10µs increments. This delay time determines howlong the channel continues operating after a fault is detected. 000 is the default. |
 
 ## TON\_MAX\_FAULT\_RESPONSE
 
@@ -1335,37 +1335,37 @@ The LT7176/LT7176-1 also does the following:
 
 ## Table 33. Data Byte Contents: TON\_MAX\_FAULT\_RESPONSE
 
-| BITS   | DESCRIPTION                                                                                                                                            | VALUE                | MEANING                                                                                                                                                                                                                                                                                                                           |
-|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [7:6]  | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the TONMAXfault bit in the STATUS commands and pulls the ALERT pin low, unless masked. | 00 (default)         | The LT7176/LT7176-1 continues operation without interruption.                                                                                                                                                                                                                                                                     |
-| [7:6]  | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the TONMAXfault bit in the STATUS commands and pulls the ALERT pin low, unless masked. | 01                   | Not supported. Writing this value generates a CML fault.                                                                                                                                                                                                                                                                          |
-| [7:6]  | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the TONMAXfault bit in the STATUS commands and pulls the ALERT pin low, unless masked. | 10                   | The LT7176/LT7176-1 shuts downimmediately (disables the output) and responds according to the retry setting in Bits[5:3].                                                                                                                                                                                                         |
-| [7:6]  | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the TONMAXfault bit in the STATUS commands and pulls the ALERT pin low, unless masked. | 11                   | Not supported. Writing this value generates a CML fault.                                                                                                                                                                                                                                                                          |
-| [5:3]  | Retry setting.                                                                                                                                         | 000 (default) to 110 | The LT7176/LT7176-1 does not attempt to restart. The output remains disabled until the devices are commandedoff or bias power is removed by removing V IN and EXTV CC .                                                                                                                                                           |
-| [5:3]  | Retry setting.                                                                                                                                         | 111                  | The LT7176/LT7176-1 attempt to restart continuously, without limitation, until the devices are commanded off (by the RUNpin or OPERATION commandor both), the bias power is removed, or another fault condition causes the devices to shut downwithout retry. Note that the retry interval is set by the MFR_RETRY_DELAY command. |
-| [2:0]  | Delay time.                                                                                                                                            | XXX 1                | Must be 0. Writing this to non-zero generates a CML fault. 000 is the default.                                                                                                                                                                                                                                                    |
+| BITS | DESCRIPTION | VALUE | MEANING |
+| - | - | - | - |
+| [7:6] | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the TONMAXfault bit in the STATUS commands and pulls the ALERT pin low, unless masked. | 00 (default) | The LT7176/LT7176-1 continues operation without interruption. |
+| [7:6] | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the TONMAXfault bit in the STATUS commands and pulls the ALERT pin low, unless masked. | 01 | Not supported. Writing this value generates a CML fault. |
+| [7:6] | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the TONMAXfault bit in the STATUS commands and pulls the ALERT pin low, unless masked. | 10 | The LT7176/LT7176-1 shuts downimmediately (disables the output) and responds according to the retry setting in Bits[5:3]. |
+| [7:6] | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the TONMAXfault bit in the STATUS commands and pulls the ALERT pin low, unless masked. | 11 | Not supported. Writing this value generates a CML fault. |
+| [5:3] | Retry setting. | 000 (default) to 110 | The LT7176/LT7176-1 does not attempt to restart. The output remains disabled until the devices are commandedoff or bias power is removed by removing V IN and EXTV CC . |
+| [5:3] | Retry setting. | 111 | The LT7176/LT7176-1 attempt to restart continuously, without limitation, until the devices are commanded off (by the RUNpin or OPERATION commandor both), the bias power is removed, or another fault condition causes the devices to shut downwithout retry. Note that the retry interval is set by the MFR_RETRY_DELAY command. |
+| [2:0] | Delay time. | XXX 1 | Must be 0. Writing this to non-zero generates a CML fault. 000 is the default. |
 
 ## Output Current
 
 ## Table 34. Output Current Commands
 
-| COMMANDNAME            | CODE   | DESCRIPTION                                                     | TYPE     | NVM   | DEFAULT VALUE   |
-|------------------------|--------|-----------------------------------------------------------------|----------|-------|-----------------|
-| IOUT_OC_FAULT_RESPONSE | 0x47   | Action to be taken when an output overcurrent fault is detected | R/W byte | Yes   | 0x00            |
+| COMMANDNAME | CODE | DESCRIPTION | TYPE | NVM | DEFAULT VALUE |
+| - | - | - | - | - | - |
+| IOUT_OC_FAULT_RESPONSE | 0x47 | Action to be taken when an output overcurrent fault is detected | R/W byte | Yes | 0x00 |
 
 ## IOUT\_OC\_FAULT\_RESPONSE
 
 ## Table 35. Data Byte Contents: IOUT\_OC\_FAULT\_RESPONSE
 
-| BITS   | DESCRIPTION                                                                                                                                             | VALUE                | MEANING                                                                                                                                                                                                                                                                                                                      |
-|--------|---------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [7:6]  | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the IOUT OCfault bit in the status commands and pulls the ALERT pin low, unless masked. | 00 (default)         | The LT7176/LT7176-1 continues operation indefinitely while maintaining the output current set by MFR_PWM_MODE_LT7176,regardless of the output voltage (known as constant-current or brick-wall limiting).                                                                                                                    |
-| [7:6]  | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the IOUT OCfault bit in the status commands and pulls the ALERT pin low, unless masked. | 01                   | Not supported. Writing this value generates a CML fault.                                                                                                                                                                                                                                                                     |
-| [7:6]  | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the IOUT OCfault bit in the status commands and pulls the ALERT pin low, unless masked. | 10                   | The LT7176/LT7176-1 continues operation for the delay time specified by Bits[2:0] and the delay time unit specified for that particular fault. If the fault condition is still present at the end of the delay time, the devices respond as programmed in the retry setting (Bits[5:3]).                                     |
-| [7:6]  | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the IOUT OCfault bit in the status commands and pulls the ALERT pin low, unless masked. | 11                   | The LT7176/LT7176-1 shuts downimmediately (disables the output) and responds according to the retry setting in Bits[5:3].                                                                                                                                                                                                    |
-| [5:3]  | Retry setting.                                                                                                                                          | 000 (default) to 110 | The LT7176/LT7176-1 does not attempt to restart. The output remains disabled until the devices are commandedoff or bias power is removed by removing V IN and EXTV CC .                                                                                                                                                      |
-| [5:3]  | Retry setting.                                                                                                                                          | 111                  | The LT7176/LT7176-1 attempt to restart continuously, without limitation, until the devices are commanded off (by the RUNpin or OPERATION commandor both), bias power is removed, or another fault condition causes the units to shut down without retry. Note that the retry interval is set by the MFR_RETRY_DELAY command. |
-| [2:0]  | Delay time.                                                                                                                                             | XXX 1                | The delay time is in 10µs increments. This delay time determines how long the channel continues to operate after a fault is detected. 000 is the default.                                                                                                                                                                    |
+| BITS | DESCRIPTION | VALUE | MEANING |
+| - | - | - | - |
+| [7:6] | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the IOUT OCfault bit in the status commands and pulls the ALERT pin low, unless masked. | 00 (default) | The LT7176/LT7176-1 continues operation indefinitely while maintaining the output current set by MFR_PWM_MODE_LT7176,regardless of the output voltage (known as constant-current or brick-wall limiting). |
+| [7:6] | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the IOUT OCfault bit in the status commands and pulls the ALERT pin low, unless masked. | 01 | Not supported. Writing this value generates a CML fault. |
+| [7:6] | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the IOUT OCfault bit in the status commands and pulls the ALERT pin low, unless masked. | 10 | The LT7176/LT7176-1 continues operation for the delay time specified by Bits[2:0] and the delay time unit specified for that particular fault. If the fault condition is still present at the end of the delay time, the devices respond as programmed in the retry setting (Bits[5:3]). |
+| [7:6] | Response. For all values of Bits[7:6], the LT7176/LT7176-1 sets the IOUT OCfault bit in the status commands and pulls the ALERT pin low, unless masked. | 11 | The LT7176/LT7176-1 shuts downimmediately (disables the output) and responds according to the retry setting in Bits[5:3]. |
+| [5:3] | Retry setting. | 000 (default) to 110 | The LT7176/LT7176-1 does not attempt to restart. The output remains disabled until the devices are commandedoff or bias power is removed by removing V IN and EXTV CC . |
+| [5:3] | Retry setting. | 111 | The LT7176/LT7176-1 attempt to restart continuously, without limitation, until the devices are commanded off (by the RUNpin or OPERATION commandor both), bias power is removed, or another fault condition causes the units to shut down without retry. Note that the retry interval is set by the MFR_RETRY_DELAY command. |
+| [2:0] | Delay time. | XXX 1 | The delay time is in 10µs increments. This delay time determines how long the channel continues to operate after a fault is detected. 000 is the default. |
 
 ## Temperature
 
@@ -1373,9 +1373,9 @@ Internal temperature faults only cause a configured fault response when the asso
 
 Table 36. Temperature Command
 
-| COMMANDNAME       | CODE   | DESCRIPTION                                                           | TYPE     | NVM   | DEFAULT VALUE   |
-|-------------------|--------|-----------------------------------------------------------------------|----------|-------|-----------------|
-| OT_FAULT_RESPONSE | 0x50   | Action to be taken when an internal overtemperature fault is detected | R/W Byte | Yes   | 0xC0            |
+| COMMANDNAME | CODE | DESCRIPTION | TYPE | NVM | DEFAULT VALUE |
+| - | - | - | - | - | - |
+| OT_FAULT_RESPONSE | 0x50 | Action to be taken when an internal overtemperature fault is detected | R/W Byte | Yes | 0xC0 |
 
 ## OT\_FAULT\_RESPONSE
 
@@ -1390,24 +1390,24 @@ The LT7176/LT7176-1 also does the following:
 
 Table 37. Data Byte Contents: OT\_FAULT\_RESPONSE
 
-| BITS   | DESCRIPTION                                                                                                                                      | VALUE                | MEANING                                                                                                                                                                         |
-|--------|--------------------------------------------------------------------------------------------------------------------------------------------------|----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [7:6]  | Response. For all values of Bits[7:6], the LT7176/LT7176-1 set the OTfault bit in the STATUS commands and pull the ALERT pin low, unless masked. | 00                   | Not supported. Writing this value generates a CMLfault.                                                                                                                         |
-| [7:6]  | Response. For all values of Bits[7:6], the LT7176/LT7176-1 set the OTfault bit in the STATUS commands and pull the ALERT pin low, unless masked. | 01                   | Not supported. Writing this value generates a CMLfault.                                                                                                                         |
-| [7:6]  | Response. For all values of Bits[7:6], the LT7176/LT7176-1 set the OTfault bit in the STATUS commands and pull the ALERT pin low, unless masked. | 10                   | The LT7176/LT7176-1 shuts downimmediately (disables the output) and responds according to the retry setting in Bits[5:3].                                                       |
-| [7:6]  | Response. For all values of Bits[7:6], the LT7176/LT7176-1 set the OTfault bit in the STATUS commands and pull the ALERT pin low, unless masked. | 11 (default)         | The output of the LT7176/LT7176-1 is disabled while the fault is present. Operation resumes, and the output is enabled when the fault condition no longer exists.               |
-| [5:3]  | Retry setting.                                                                                                                                   | 000 (default) to 110 | The LT7176/LT7176-1 does not attempt to restart. The output remains disabled until the LT7176/LT7176-1 are commandedoff or bias power is removed by removing V IN and EXTV CC . |
-| [5:3]  |                                                                                                                                                  | 111                  | Not supported. Writing this value generates a CMLfault.                                                                                                                         |
-| [2:0]  | Ignored.                                                                                                                                         | XXX 1                | Ignored. 000 is the default.                                                                                                                                                    |
+| BITS | DESCRIPTION | VALUE | MEANING |
+| - | - | - | - |
+| [7:6] | Response. For all values of Bits[7:6], the LT7176/LT7176-1 set the OTfault bit in the STATUS commands and pull the ALERT pin low, unless masked. | 00 | Not supported. Writing this value generates a CMLfault. |
+| [7:6] | Response. For all values of Bits[7:6], the LT7176/LT7176-1 set the OTfault bit in the STATUS commands and pull the ALERT pin low, unless masked. | 01 | Not supported. Writing this value generates a CMLfault. |
+| [7:6] | Response. For all values of Bits[7:6], the LT7176/LT7176-1 set the OTfault bit in the STATUS commands and pull the ALERT pin low, unless masked. | 10 | The LT7176/LT7176-1 shuts downimmediately (disables the output) and responds according to the retry setting in Bits[5:3]. |
+| [7:6] | Response. For all values of Bits[7:6], the LT7176/LT7176-1 set the OTfault bit in the STATUS commands and pull the ALERT pin low, unless masked. | 11 (default) | The output of the LT7176/LT7176-1 is disabled while the fault is present. Operation resumes, and the output is enabled when the fault condition no longer exists. |
+| [5:3] | Retry setting. | 000 (default) to 110 | The LT7176/LT7176-1 does not attempt to restart. The output remains disabled until the LT7176/LT7176-1 are commandedoff or bias power is removed by removing V IN and EXTV CC . |
+| [5:3] |  | 111 | Not supported. Writing this value generates a CMLfault. |
+| [2:0] | Ignored. | XXX 1 | Ignored. 000 is the default. |
 
 ## Fault Sharing
 
 ## Table 38. Fault Sharing Commands
 
-| COMMANDNAME                | CODE   | DESCRIPTION                                             | TYPE     | NVM   | DEFAULT   |
-|----------------------------|--------|---------------------------------------------------------|----------|-------|-----------|
-| MFR_FAULT_PROPAGATE_LT7176 | 0xD2   | Determines which faults are propagated to the FAULT pin | R/W Word | Y     | 0xA097    |
-| MFR_FAULT_RESPONSE         | 0xD5   | Action to be taken when the FAULT pin is asserted low   | R/W Byte | Y     | 0xC0      |
+| COMMANDNAME | CODE | DESCRIPTION | TYPE | NVM | DEFAULT |
+| - | - | - | - | - | - |
+| MFR_FAULT_PROPAGATE_LT7176 | 0xD2 | Determines which faults are propagated to the FAULT pin | R/W Word | Y | 0xA097 |
+| MFR_FAULT_RESPONSE | 0xD5 | Action to be taken when the FAULT pin is asserted low | R/W Byte | Y | 0xC0 |
 
 ## MFR\_FAULT\_PROPAGATE\_LT7176
 
@@ -1420,19 +1420,19 @@ A fault is only propagated to the FAULT pin if the corresponding fault response 
 
 Table 39. Data Byte Contents: MFR\_FAULT\_PROPAGATE\_LT7176
 
-| BITS    |   DEFAULT | CONDITION                         | DESCRIPTION                                                                                                                                                                                                                                                                         |
-|---------|-----------|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 15      |         1 | V OUT turned on while discharging | Enables propagation of theVOUT discharge condition. This is used when bit 0 of MFR_CHAN_CONFIG_LT7176 is 0 (discharge requirement enabled). If V OUT is turned on while V SENSE is above MFR_DISCHARGE_THRESHOLD, V OUT will be disabled until V SENSE decays below that threshold. |
-| 14      |         0 | Reserved                          |                                                                                                                                                                                                                                                                                     |
-| 13      |         1 | TON maxfault                      |                                                                                                                                                                                                                                                                                     |
-| 12 to 8 |         0 | Reserved                          |                                                                                                                                                                                                                                                                                     |
-| 7       |         1 | Overtemperature fault             |                                                                                                                                                                                                                                                                                     |
-| 6 to 5  |         0 | Reserved                          |                                                                                                                                                                                                                                                                                     |
-| 4       |         1 | Input OVfault                     |                                                                                                                                                                                                                                                                                     |
-| 3       |         0 | Reserved                          |                                                                                                                                                                                                                                                                                     |
-| 2       |         1 | I OUT OCfault                     |                                                                                                                                                                                                                                                                                     |
-| 1       |         1 | V OUT UV fault                    |                                                                                                                                                                                                                                                                                     |
-| 0       |         1 | V OUT OV fault                    |                                                                                                                                                                                                                                                                                     |
+| BITS | DEFAULT | CONDITION | DESCRIPTION |
+| - | - | - | - |
+| 15 | 1 | V OUT turned on while discharging | Enables propagation of theVOUT discharge condition. This is used when bit 0 of MFR_CHAN_CONFIG_LT7176 is 0 (discharge requirement enabled). If V OUT is turned on while V SENSE is above MFR_DISCHARGE_THRESHOLD, V OUT will be disabled until V SENSE decays below that threshold. |
+| 14 | 0 | Reserved |  |
+| 13 | 1 | TON maxfault |  |
+| 12 to 8 | 0 | Reserved |  |
+| 7 | 1 | Overtemperature fault |  |
+| 6 to 5 | 0 | Reserved |  |
+| 4 | 1 | Input OVfault |  |
+| 3 | 0 | Reserved |  |
+| 2 | 1 | I OUT OCfault |  |
+| 1 | 1 | V OUT UV fault |  |
+| 0 | 1 | V OUT OV fault |  |
 
 ## MFR\_FAULT\_RESPONSE
 
@@ -1440,10 +1440,10 @@ This command determines the device's response to the FAULT pin being pulled low.
 
 ## Table 40. MFR\_FAULT\_RESPONSE Command
 
-| VALUE   | MEANING                                                                                                  |
-|---------|----------------------------------------------------------------------------------------------------------|
-| 0xC0    | The device will stop delivering power as fast as possible in response to the FAULT pin being pulled low. |
-| 0x00    | The device continues to operate without interruption.                                                    |
+| VALUE | MEANING |
+| - | - |
+| 0xC0 | The device will stop delivering power as fast as possible in response to the FAULT pin being pulled low. |
+| 0x00 | The device continues to operate without interruption. |
 
 The LT7176/LT7176-1 also does the following:
 
@@ -1456,15 +1456,15 @@ The LT7176/LT7176-1 also does the following:
 
 ## Table 41. Identification Commands 1
 
-| COMMANDNAME    | CODE   | DESCRIPTION                                       | TYPE    | NVM   | DEFAULT VALUE      |
-|----------------|--------|---------------------------------------------------|---------|-------|--------------------|
-| CAPABILITY     | 0x19   | PMBus optional communication protocols supported. | R byte  | No    | 0xD8               |
-| PMBUS_REVISION | 0x98   | PMBus revision supported, currently 1.3.          | R byte  | No    | 0x33               |
-| MFR_ID         | 0x99   | Returns ADI.                                      | R block | No    | ADI                |
-| MFR_SERIAL     | 0x9E   | Unit-specific unique serial number.               | R block | No    | N/A                |
-| IC_DEVICE_ID   | 0xAD   | Returns LT7176 or LT7176-1.                       | R block | No    | LT7176 or LT7176-1 |
-| IC_DEVICE_REV  | 0xAE   | Manufacturer revision number.                     | R block | No    | N/A                |
-| MFR_SPECIAL_ID | 0xE7   | Manufacturer code.                                | R word  | No    | 0x1C1D             |
+| COMMANDNAME | CODE | DESCRIPTION | TYPE | NVM | DEFAULT VALUE |
+| - | - | - | - | - | - |
+| CAPABILITY | 0x19 | PMBus optional communication protocols supported. | R byte | No | 0xD8 |
+| PMBUS_REVISION | 0x98 | PMBus revision supported, currently 1.3. | R byte | No | 0x33 |
+| MFR_ID | 0x99 | Returns ADI. | R block | No | ADI |
+| MFR_SERIAL | 0x9E | Unit-specific unique serial number. | R block | No | N/A |
+| IC_DEVICE_ID | 0xAD | Returns LT7176 or LT7176-1. | R block | No | LT7176 or LT7176-1 |
+| IC_DEVICE_REV | 0xAE | Manufacturer revision number. | R block | No | N/A |
+| MFR_SPECIAL_ID | 0xE7 | Manufacturer code. | R word | No | 0x1C1D |
 
 ## Status
 
@@ -1484,22 +1484,22 @@ Figure 1. Status Register Summary
 
 Table 42. Status Commands
 
-| COMMANDNAME           | CODE   | DESCRIPTION                                                                 | TYPE      | NVM   |
-|-----------------------|--------|-----------------------------------------------------------------------------|-----------|-------|
-| CLEAR_FAULTS          | 0x03   | Clear all fault bits.                                                       | Send byte | No    |
-| SMBALERT_MASK         | 0x1B   | Mask ALERT pin.                                                             | Block R/W | Yes   |
-| STATUS_BYTE           | 0x78   | One-byte summary of the faults and warnings of the LT7176/ LT7176-1.        | R/W byte  | No    |
-| STATUS_WORD           | 0x79   | One-word summary of the faults and warnings of the LT7176/ LT7176-1.        | R/W word  | No    |
-| STATUS_VOUT           | 0x7A   | Output voltage faults and warnings.                                         | R/W byte  | No    |
-| STATUS_IOUT           | 0x7B   | Output current faults and warnings.                                         | R/W byte  | No    |
-| STATUS_INPUT          | 0x7C   | Input supply faults and warnings.                                           | R/W byte  | No    |
-| STATUS_TEMPERATURE    | 0x7D   | Internal temperature faults and warnings.                                   | R/W byte  | No    |
-| STATUS_CML            | 0x7E   | Communications, memory, and logic faults and warnings.                      | R/W byte  | No    |
-| STATUS_MFR_SPECIFIC   | 0x80   | Manufacturer-specific faults and warnings.                                  | R/W byte  | No    |
-| MFR_PADS_LT7176       | 0xE5   | Digital status of I/O pads.                                                 | R word    | No    |
-| MFR_COMMON            | 0xEF   | Manufacturer status bits are commonacross multiple Analog Devices' devices. | R/W byte  | No    |
-| MFR_CHANNEL_STATE     | 0xF1   | Returns the state of the channel.                                           | R byte    | No    |
-| MFR_PIN_CONFIG_STATUS | 0xF7   | Indicates the source of the pin configuration fault.                        | R byte    | No    |
+| COMMANDNAME | CODE | DESCRIPTION | TYPE | NVM |
+| - | - | - | - | - |
+| CLEAR_FAULTS | 0x03 | Clear all fault bits. | Send byte | No |
+| SMBALERT_MASK | 0x1B | Mask ALERT pin. | Block R/W | Yes |
+| STATUS_BYTE | 0x78 | One-byte summary of the faults and warnings of the LT7176/ LT7176-1. | R/W byte | No |
+| STATUS_WORD | 0x79 | One-word summary of the faults and warnings of the LT7176/ LT7176-1. | R/W word | No |
+| STATUS_VOUT | 0x7A | Output voltage faults and warnings. | R/W byte | No |
+| STATUS_IOUT | 0x7B | Output current faults and warnings. | R/W byte | No |
+| STATUS_INPUT | 0x7C | Input supply faults and warnings. | R/W byte | No |
+| STATUS_TEMPERATURE | 0x7D | Internal temperature faults and warnings. | R/W byte | No |
+| STATUS_CML | 0x7E | Communications, memory, and logic faults and warnings. | R/W byte | No |
+| STATUS_MFR_SPECIFIC | 0x80 | Manufacturer-specific faults and warnings. | R/W byte | No |
+| MFR_PADS_LT7176 | 0xE5 | Digital status of I/O pads. | R word | No |
+| MFR_COMMON | 0xEF | Manufacturer status bits are commonacross multiple Analog Devices' devices. | R/W byte | No |
+| MFR_CHANNEL_STATE | 0xF1 | Returns the state of the channel. | R byte | No |
+| MFR_PIN_CONFIG_STATUS | 0xF7 | Indicates the source of the pin configuration fault. | R byte | No |
 
 ## CLEAR\_FAULTS
 
@@ -1524,15 +1524,15 @@ Providing an unsupported command code to SMBALERT\_MASK generates a CML for inva
 
 Table 43. Factory Default SMBALERT\_MASK Settings
 
-| STATUS REGISTER     | MASKVALUE   | MASKEDBITS    |
-|---------------------|-------------|---------------|
-| STATUS_BYTE         | 0x00        | None          |
-| STATUS_VOUT         | 0x00        | None          |
-| STATUS_IOUT         | 0x80        | IOUT_OC fault |
-| STATUS_TEMPERATURE  | 0x00        | None          |
-| STATUS_CML          | 0x00        | None          |
-| STATUS_INPUT        | 0x00        | None          |
-| STATUS_MFR_SPECIFIC | 0x00        | None          |
+| STATUS REGISTER | MASKVALUE | MASKEDBITS |
+| - | - | - |
+| STATUS_BYTE | 0x00 | None |
+| STATUS_VOUT | 0x00 | None |
+| STATUS_IOUT | 0x80 | IOUT_OC fault |
+| STATUS_TEMPERATURE | 0x00 | None |
+| STATUS_CML | 0x00 | None |
+| STATUS_INPUT | 0x00 | None |
+| STATUS_MFR_SPECIFIC | 0x00 | None |
 
 ## STATUS\_BYTE
 
@@ -1540,16 +1540,16 @@ The STATUS\_BYTE command returns a one-byte summary of the most critical faults.
 
 ## Table 44. STATUS\_BYTE Contents
 
-|   BIT | NAME           | DESCRIPTION                                                                                                                        |
-|-------|----------------|------------------------------------------------------------------------------------------------------------------------------------|
-|     7 | BUSY           | A fault is declared because the LT7176/LT7176-1 fails to respond to a command.                                                     |
-|     6 | OFF            | This bit is set if the channel is not providing power to its output, regardless of the reason, including simply not being enabled. |
-|     5 | VOUT OV        | An output overvoltage fault has occurred.                                                                                          |
-|     4 | IOUT OC        | An output overcurrent fault has occurred.                                                                                          |
-|     3 | Unsupported    | Not supported (device returns 0).                                                                                                  |
-|     2 | TEMPERATURE    | A temperature fault or warning has occurred.                                                                                       |
-|     1 | CML            | A communication, memory, or logic fault has occurred.                                                                              |
-|     0 | NONEOFTHEABOVE | A fault or warning not listed in Bits[7:1] has occurred.                                                                           |
+| BIT | NAME | DESCRIPTION |
+| - | - | - |
+| 7 | BUSY | A fault is declared because the LT7176/LT7176-1 fails to respond to a command. |
+| 6 | OFF | This bit is set if the channel is not providing power to its output, regardless of the reason, including simply not being enabled. |
+| 5 | VOUT OV | An output overvoltage fault has occurred. |
+| 4 | IOUT OC | An output overcurrent fault has occurred. |
+| 3 | Unsupported | Not supported (device returns 0). |
+| 2 | TEMPERATURE | A temperature fault or warning has occurred. |
+| 1 | CML | A communication, memory, or logic fault has occurred. |
+| 0 | NONEOFTHEABOVE | A fault or warning not listed in Bits[7:1] has occurred. |
 
 ## STATUS\_WORD
 
@@ -1557,14 +1557,14 @@ The  STATUS\_WORD command returns a two-byte summary of the channel fault condit
 
 ## Table 45. STATUS\_WORD Contents
 
-| BITS   | NAME         | DESCRIPTION                                                          |
-|--------|--------------|----------------------------------------------------------------------|
-| 15     | VOUT         | An output voltage fault or warning has occurred.                     |
-| 14     | IOUT         | An output current fault or warning has occurred.                     |
-| 13     | INPUT        | An input voltage fault or warning has occurred.                      |
-| 12     | MFR_SPECIFIC | A fault or warning specific to the LT7176/LT7176-1 has occurred.     |
-| 11     | POWERNOTGOOD | This bit is set when the LT7176/LT7176-1 is forcing the PGOODpinlow. |
-| [10:8] | Unsupported  | Not supported (device returns 0).                                    |
+| BITS | NAME | DESCRIPTION |
+| - | - | - |
+| 15 | VOUT | An output voltage fault or warning has occurred. |
+| 14 | IOUT | An output current fault or warning has occurred. |
+| 13 | INPUT | An input voltage fault or warning has occurred. |
+| 12 | MFR_SPECIFIC | A fault or warning specific to the LT7176/LT7176-1 has occurred. |
+| 11 | POWERNOTGOOD | This bit is set when the LT7176/LT7176-1 is forcing the PGOODpinlow. |
+| [10:8] | Unsupported | Not supported (device returns 0). |
 
 ## STATUS\_VOUT
 
@@ -1572,16 +1572,16 @@ The STATUS\_VOUT command returns one byte of V OUT status information. An indivi
 
 ## Table 46. STATUS\_VOUT Contents
 
-|   BITS | NAME            | DESCRIPTION                                                       |
-|--------|-----------------|-------------------------------------------------------------------|
-|      7 | VOUT OVFAULT    | V OUT overvoltage fault.                                          |
-|      6 | VOUT OVWARNING  | V OUT overvoltage warning.                                        |
-|      5 | VOUT UV WARNING | V OUT undervoltage warning.                                       |
-|      4 | VOUT UV FAULT   | V OUT undervoltage fault.                                         |
-|      3 | VOUT MAXWARNING | Warning that the LT7176/LT7176-1 is commanded to exceed VOUT_MAX. |
-|      2 | TON MAXFAULT    | TON_MAX fault.                                                    |
-|      1 | TOFF MAXWARNING | TOFF_MAX warning.                                                 |
-|      0 | Unsupported     | Not supported (device returns 0).                                 |
+| BITS | NAME | DESCRIPTION |
+| - | - | - |
+| 7 | VOUT OVFAULT | V OUT overvoltage fault. |
+| 6 | VOUT OVWARNING | V OUT overvoltage warning. |
+| 5 | VOUT UV WARNING | V OUT undervoltage warning. |
+| 4 | VOUT UV FAULT | V OUT undervoltage fault. |
+| 3 | VOUT MAXWARNING | Warning that the LT7176/LT7176-1 is commanded to exceed VOUT_MAX. |
+| 2 | TON MAXFAULT | TON_MAX fault. |
+| 1 | TOFF MAXWARNING | TOFF_MAX warning. |
+| 0 | Unsupported | Not supported (device returns 0). |
 
 ## STATUS\_IOUT
 
@@ -1589,12 +1589,12 @@ The STATUS\_IOUT command returns one byte of I OUT status information. An indivi
 
 ## Table 47. STATUS\_IOUT Contents
 
-| BIT   | NAME           | DESCRIPTION                       |
-|-------|----------------|-----------------------------------|
-| 7     | IOUT OCFAULT   | I OUT overcurrent fault.          |
-| 6     | Unsupported    | Not supported (device returns 0). |
-| 5     | IOUT OCWARNING | I OUT overcurrent warning.        |
-| [4:0] | Unsupported    | Not supported (device returns 0). |
+| BIT | NAME | DESCRIPTION |
+| - | - | - |
+| 7 | IOUT OCFAULT | I OUT overcurrent fault. |
+| 6 | Unsupported | Not supported (device returns 0). |
+| 5 | IOUT OCWARNING | I OUT overcurrent warning. |
+| [4:0] | Unsupported | Not supported (device returns 0). |
 
 ## STATUS\_INPUT
 
@@ -1602,16 +1602,16 @@ The STATUS\_INPUT command returns one byte of input voltage status information. 
 
 ## Table 48. STATUS\_INPUT Contents
 
-|   BIT | NAME                          | DESCRIPTION                                        |
-|-------|-------------------------------|----------------------------------------------------|
-|     7 | VIN OVFAULT                   | V IN overvoltage fault.                            |
-|     6 | Unsupported                   | Not supported (device returns 0).                  |
-|     5 | VIN UV WARNING                | V IN undervoltage warning.                         |
-|     4 | Unsupported                   | Not supported (device returns 0).                  |
-|     3 | UNIT OFF FOR INSUFFICIENT VIN | The unit is off due to insufficient input voltage. |
-|     2 | Unsupported                   | Not supported (device returns 0).                  |
-|     1 | Unsupported                   | Not supported (device returns 0).                  |
-|     0 | Unsupported                   | Not supported (device returns 0).                  |
+| BIT | NAME | DESCRIPTION |
+| - | - | - |
+| 7 | VIN OVFAULT | V IN overvoltage fault. |
+| 6 | Unsupported | Not supported (device returns 0). |
+| 5 | VIN UV WARNING | V IN undervoltage warning. |
+| 4 | Unsupported | Not supported (device returns 0). |
+| 3 | UNIT OFF FOR INSUFFICIENT VIN | The unit is off due to insufficient input voltage. |
+| 2 | Unsupported | Not supported (device returns 0). |
+| 1 | Unsupported | Not supported (device returns 0). |
+| 0 | Unsupported | Not supported (device returns 0). |
 
 ## STATUS\_TEMPERATURE
 
@@ -1619,10 +1619,10 @@ The  STATUS\_TEMPERATURE command returns one byte of  sensed internal  temperatu
 
 ## Table 49. STATUS\_TEMPERATURE Contents
 
-| BIT   | NAME        | DESCRIPTION                       |
-|-------|-------------|-----------------------------------|
-| 7     | OT FAULT    | Internal overtemperature fault.   |
-| 6     | OT WARNING  | Internal overtemperature warning. |
+| BIT | NAME | DESCRIPTION |
+| - | - | - |
+| 7 | OT FAULT | Internal overtemperature fault. |
+| 6 | OT WARNING | Internal overtemperature warning. |
 | [5:0] | Unsupported | Not supported (device returns 0). |
 
 ## STATUS\_CML
@@ -1631,16 +1631,16 @@ The  STATUS\_CML  command  returns  one  byte  of  status  information  regardin
 
 ## Table 50. STATUS\_CML Contents
 
-|   BIT | DESCRIPTION                             |
-|-------|-----------------------------------------|
-|     7 | Invalid or unsupported commandreceived. |
-|     6 | Invalid or unsupported data received.   |
-|     5 | Packet error check failed.              |
-|     4 | Not supported (device returns 0).       |
-|     3 | Not supported (device returns 0).       |
-|     2 | Not supported (device returns 0).       |
-|     1 | Other communication fault.              |
-|     0 | Other memoryor logic fault.             |
+| BIT | DESCRIPTION |
+| - | - |
+| 7 | Invalid or unsupported commandreceived. |
+| 6 | Invalid or unsupported data received. |
+| 5 | Packet error check failed. |
+| 4 | Not supported (device returns 0). |
+| 3 | Not supported (device returns 0). |
+| 2 | Not supported (device returns 0). |
+| 1 | Other communication fault. |
+| 0 | Other memoryor logic fault. |
 
 ## STATUS\_MFR\_SPECIFIC
 
@@ -1648,16 +1648,16 @@ The STATUS\_MFR\_SPECIFIC command returns one byte with the manufacturer-specifi
 
 ## Table 51. STATUS\_MFR\_SPECIFIC Contents
 
-|   BIT | DESCRIPTION                                                                                               |
-|-------|-----------------------------------------------------------------------------------------------------------|
-|     7 | V OUT turned on when the output voltage was above the discharge threshold.                                |
-|     6 | Pin configuration fault (see the MFR_PIN_CONFIG_STATUS section for more information).                     |
-|     5 | NVMfault. Either the CRC does not match, or error correction indicates an uncorrectable error.            |
-|     4 | Sync stuck low while SYNCpin is configured as a clock output (MFR_SYNC_CONFIG_LT7176, Bit 0 is set to 1). |
-|     3 | Not supported (device returns 0).                                                                         |
-|     2 | Not supported (device returns 0).                                                                         |
-|     1 | Not supported (device returns 0).                                                                         |
-|     0 | FAULT pin pulled low by external device.                                                                  |
+| BIT | DESCRIPTION |
+| - | - |
+| 7 | V OUT turned on when the output voltage was above the discharge threshold. |
+| 6 | Pin configuration fault (see the MFR_PIN_CONFIG_STATUS section for more information). |
+| 5 | NVMfault. Either the CRC does not match, or error correction indicates an uncorrectable error. |
+| 4 | Sync stuck low while SYNCpin is configured as a clock output (MFR_SYNC_CONFIG_LT7176, Bit 0 is set to 1). |
+| 3 | Not supported (device returns 0). |
+| 2 | Not supported (device returns 0). |
+| 1 | Not supported (device returns 0). |
+| 0 | FAULT pin pulled low by external device. |
 
 ## MFR\_PIN\_CONFIG\_STATUS
 
@@ -1665,11 +1665,11 @@ During initialization, the LT7176/LT7176-1 checks for various invalid pin config
 
 Table 52. MFR\_PIN\_CONFIG\_STATUS Bit Descriptions
 
-| BIT   | DESCRIPTION                                                                                                                                                                                                                                                                                                                         |
-|-------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 7     | A frequency of less than 300 kHz is detected on the SYNC pin during initialization. Thismay occur if a higher-frequency clock starts during the initialization process. If an external clock is to be applied to the SYNC pin, it must start before the LT7176/LT7176-1 initialization begins, or after initialization is complete. |
-| [6:1] | Not supported (device returns 0).                                                                                                                                                                                                                                                                                                   |
-| 0     | The device is set for polyphase follower (MFR_CHAN_CONFIG_LT7176 bit 8 set high), while internal compensation is selected (I TH pin tied high).                                                                                                                                                                                     |
+| BIT | DESCRIPTION |
+| - | - |
+| 7 | A frequency of less than 300 kHz is detected on the SYNC pin during initialization. Thismay occur if a higher-frequency clock starts during the initialization process. If an external clock is to be applied to the SYNC pin, it must start before the LT7176/LT7176-1 initialization begins, or after initialization is complete. |
+| [6:1] | Not supported (device returns 0). |
+| 0 | The device is set for polyphase follower (MFR_CHAN_CONFIG_LT7176 bit 8 set high), while internal compensation is selected (I TH pin tied high). |
 
 ## MFR\_PADS\_LT7176
 
@@ -1677,19 +1677,19 @@ The read-only MFR\_PADS\_LT7176 command returns the digital status of the listed
 
 ## Table 53. MFR\_PADS\_LT7176 Bit Descriptions
 
-| BIT     | DESCRIPTION                       |
-|---------|-----------------------------------|
+| BIT | DESCRIPTION |
+| - | - |
 | [15:10] | Not supported (device returns 0). |
-| 9       | I TH is tied high externally.     |
-| 8       | Sync input clock active.          |
-| 7       | WP                                |
-| 6       | Device driving ALERT low.         |
-| 5       | ALERT                             |
-| 4       | Device driving PGOODlow.          |
-| 3       | PGOOD.                            |
-| 2       | RUN.                              |
-| 1       | Device driving FAULT low.         |
-| 0       | FAULT                             |
+| 9 | I TH is tied high externally. |
+| 8 | Sync input clock active. |
+| 7 | WP |
+| 6 | Device driving ALERT low. |
+| 5 | ALERT |
+| 4 | Device driving PGOODlow. |
+| 3 | PGOOD. |
+| 2 | RUN. |
+| 1 | Device driving FAULT low. |
+| 0 | FAULT |
 
 ## MFR\_COMMON
 
@@ -1697,16 +1697,16 @@ The MFR\_COMMON command contains bits that are common to all Analog Devices digi
 
 Table 54. MFR\_COMMON Bit Description
 
-|   BIT | DESCRIPTION                    |
-|-------|--------------------------------|
-|     7 | Chip is not driving ALERT low. |
-|     6 | Chip is not busy.              |
-|     5 | Calculations not pending.      |
-|     4 | Reserved (device returns 1).   |
-|     3 | Reserved (device returns 0).   |
-|     2 | Reserved (device returns 0).   |
-|     1 | SHARE_CLK timeout.             |
-|     0 | WPpinstatus.                   |
+| BIT | DESCRIPTION |
+| - | - |
+| 7 | Chip is not driving ALERT low. |
+| 6 | Chip is not busy. |
+| 5 | Calculations not pending. |
+| 4 | Reserved (device returns 1). |
+| 3 | Reserved (device returns 0). |
+| 2 | Reserved (device returns 0). |
+| 1 | SHARE_CLK timeout. |
+| 0 | WPpinstatus. |
 
 ## MFR\_CHANNEL\_STATE
 
@@ -1714,38 +1714,38 @@ The MFR\_CHANNEL\_STATE command returns the state of the channel.
 
 ## Table 55. MFR\_CHANNEL\_STATE Values
 
-| VALUE   | DESCRIPTION                     |
-|---------|---------------------------------|
-| 0, 7    | Off.                            |
-| 2       | Waiting for TON_DELAY.          |
-| 3       | Power-on ramp up (TON_RISE).    |
-| 4, 5    | On.                             |
-| 6       | Waiting for TOFF_DELAY.         |
-| 8       | Power-off ramp down(TOFF_FALL). |
+| VALUE | DESCRIPTION |
+| - | - |
+| 0, 7 | Off. |
+| 2 | Waiting for TON_DELAY. |
+| 3 | Power-on ramp up (TON_RISE). |
+| 4, 5 | On. |
+| 6 | Waiting for TOFF_DELAY. |
+| 8 | Power-off ramp down(TOFF_FALL). |
 
 ## Telemetry
 
 ## Table 56. Telemetry Commands
 
-| COMMANDNAME            | CODE   | DESCRIPTION                       | TYPE      | UNIT1   | NVM   | DEFAULT VALUE 1   |
-|------------------------|--------|-----------------------------------|-----------|---------|-------|-------------------|
-| IOUT_CAL_OFFSET        | 0x39   | Offset for READ_IOUT.             | R/W word  | A       | Yes   | 0.32              |
-| READ_VIN               | 0x88   | Measured input supply voltage.    | R word    | V       | No    | N/A               |
-| READ_VOUT              | 0x8B   | Measured output voltage.          | R word    | V       | No    | N/A               |
-| READ_IOUT              | 0x8C   | Measured output current.          | R word    | A       | No    | N/A               |
-| READ_TEMPERATURE_1     | 0x8D   | Measured internal temperature.    | R word    | °C      | No    | N/A               |
-| READ_FREQUENCY         | 0x95   | Frequency of the top gate.        | R word    | kHz     | No    | N/A               |
-| MFR_READ_EXTVCC        | 0xCD   | Measured EXTV CC pin voltage.     | R word    | V       | No    | N/A               |
-| MFR_READ_ITH           | 0xCE   | Measured ITH pin voltage.         | R word    | V       | No    | N/A               |
-| MFR_READ_ASEL          | 0xD3   | Read the ASEL pin resistor value. | R word    | kΩ      | No    | N/A               |
-| MFR_IOUT_PEAK          | 0xD7   | Maximum READ_IOUT.                | R word    | A       | No    | N/A               |
-| MFR_ADC_CONTROL_LT7176 | 0xD8   | ADC configuration.                | R/W byte  | N/A     | Yes   | 0x06              |
-| MFR_VOUT_PEAK          | 0xDD   | Maximum READ_VOUT.                | R word    | V       | No    | N/A               |
-| MFR_VIN_PEAK           | 0xDE   | Maximum READ_VIN.                 | R word    | V       | No    | N/A               |
-| MFR_TEMPERATURE_1_PEAK | 0xDF   | Maximum READ_TEMPERATURE_1.       | R word    | °C      | No    | N/A               |
-| MFR_READ_PWM_CFG       | 0xE0   | Measured PWM_CFGresistor value.   | R word    | kΩ      | No    | N/A               |
-| MFR_READ_VOUT_CFG      | 0xE1   | Measured VOUT_CFG resistor value. | R word    | kΩ      | No    | N/A               |
-| MFR_CLEAR_PEAKS        | 0xE3   | Clears all recorded peak values.  | Send byte | N/A     | No    | N/A               |
+| COMMANDNAME | CODE | DESCRIPTION | TYPE | UNIT1 | NVM | DEFAULT VALUE 1 |
+| - | - | - | - | - | - | - |
+| IOUT_CAL_OFFSET | 0x39 | Offset for READ_IOUT. | R/W word | A | Yes | 0.32 |
+| READ_VIN | 0x88 | Measured input supply voltage. | R word | V | No | N/A |
+| READ_VOUT | 0x8B | Measured output voltage. | R word | V | No | N/A |
+| READ_IOUT | 0x8C | Measured output current. | R word | A | No | N/A |
+| READ_TEMPERATURE_1 | 0x8D | Measured internal temperature. | R word | °C | No | N/A |
+| READ_FREQUENCY | 0x95 | Frequency of the top gate. | R word | kHz | No | N/A |
+| MFR_READ_EXTVCC | 0xCD | Measured EXTV CC pin voltage. | R word | V | No | N/A |
+| MFR_READ_ITH | 0xCE | Measured ITH pin voltage. | R word | V | No | N/A |
+| MFR_READ_ASEL | 0xD3 | Read the ASEL pin resistor value. | R word | kΩ | No | N/A |
+| MFR_IOUT_PEAK | 0xD7 | Maximum READ_IOUT. | R word | A | No | N/A |
+| MFR_ADC_CONTROL_LT7176 | 0xD8 | ADC configuration. | R/W byte | N/A | Yes | 0x06 |
+| MFR_VOUT_PEAK | 0xDD | Maximum READ_VOUT. | R word | V | No | N/A |
+| MFR_VIN_PEAK | 0xDE | Maximum READ_VIN. | R word | V | No | N/A |
+| MFR_TEMPERATURE_1_PEAK | 0xDF | Maximum READ_TEMPERATURE_1. | R word | °C | No | N/A |
+| MFR_READ_PWM_CFG | 0xE0 | Measured PWM_CFGresistor value. | R word | kΩ | No | N/A |
+| MFR_READ_VOUT_CFG | 0xE1 | Measured VOUT_CFG resistor value. | R word | kΩ | No | N/A |
+| MFR_CLEAR_PEAKS | 0xE3 | Clears all recorded peak values. | Send byte | N/A | No | N/A |
 
 ## IOUT\_CAL\_OFFSET
 
@@ -1827,16 +1827,16 @@ Bits[3:2] select the aperture time for the IOUT measurement. A longer aperture t
 
 Table 57. Mode, IOUT Oversample Ratio (OSR), and Update Times for MFR\_ADC\_CONTROL\_LT7176
 
-| MODE        |   I OUT OSR |   UPDATETIMEFORIOUT MEASUREMENT(ms) |   UPDATETIMEFOROTHER MEASUREMENTS (ms) |
-|-------------|-------------|-------------------------------------|----------------------------------------|
-| Standard    |           3 |                                 8.1 |                                    8.1 |
-| Standard    |           2 |                                 6.3 |                                    6.3 |
-| Standard    |           1 |                                 5.5 |                                    5.5 |
-| Standard    |           0 |                                 5.1 |                                    5.1 |
-| I OUT Scope |           3 |                                 5   |                                   19.4 |
-| I OUT Scope |           2 |                                 3.3 |                                   12.4 |
-| I OUT Scope |           1 |                                 2.5 |                                    9   |
-| I OUT Scope |           0 |                                 2.1 |                                    7.2 |
+| MODE | I OUT OSR | UPDATETIMEFORIOUT MEASUREMENT(ms) | UPDATETIMEFOROTHER MEASUREMENTS (ms) |
+| - | - | - | - |
+| Standard | 3 | 8.1 | 8.1 |
+| Standard | 2 | 6.3 | 6.3 |
+| Standard | 1 | 5.5 | 5.5 |
+| Standard | 0 | 5.1 | 5.1 |
+| I OUT Scope | 3 | 5 | 19.4 |
+| I OUT Scope | 2 | 3.3 | 12.4 |
+| I OUT Scope | 1 | 2.5 | 9 |
+| I OUT Scope | 0 | 2.1 | 7.2 |
 
 Bit 1 enables lower-frequency telemetry measurements to reduce the input supply quiescent current. When this bit is set, the telemetry runs with a typical period of 110ms (compared to a typical period of 5.5ms when this bit is zero).
 
@@ -1844,12 +1844,12 @@ Bit 0 enables the debug telemetry measurements: MFR\_READ\_EXTVCC and MFR\_READ\
 
 ## Table 58. MFR\_ADC\_CONTROL\_LT7176 Bit Descriptions
 
-| BITS   |   DEFAULT VALUE | DESCRIPTION                                                                                      |
-|--------|-----------------|--------------------------------------------------------------------------------------------------|
-| 4      |               0 | Enable scope modefor the I OUT measurement.                                                      |
-| [3:2]  |               1 | IOUT measurement aperture time.                                                                  |
-| 1      |               1 | Enable low-frequency telemetry (110ms typical period, 2mAtypical supply current reduction).      |
-| 0      |               0 | 0 = Standard telemetry measurements. 1 = Debug telemetry measurements: standard + EXTV CC + ITH. |
+| BITS | DEFAULT VALUE | DESCRIPTION |
+| - | - | - |
+| 4 | 0 | Enable scope modefor the I OUT measurement. |
+| [3:2] | 1 | IOUT measurement aperture time. |
+| 1 | 1 | Enable low-frequency telemetry (110ms typical period, 2mAtypical supply current reduction). |
+| 0 | 0 | 0 = Standard telemetry measurements. 1 = Debug telemetry measurements: standard + EXTV CC + ITH. |
 
 ## MFR\_VOUT\_PEAK
 
@@ -1905,16 +1905,16 @@ Most NVM access commands complete in milliseconds.
 
 Table 59. Store/Restore Commands 1
 
-| COMMAND                       | CODE   | DESCRIPTION                                                             | TYPE      | NVM   | DEFAULT VALUE 1   |
-|-------------------------------|--------|-------------------------------------------------------------------------|-----------|-------|-------------------|
-| STORE_USER_ALL                | 0x15   | Stores user operating memoryto NVM. It can only be written three times. | Send byte | No    | N/A               |
-| RESTORE_USER_ALL              | 0x16   | Restores user operating memoryfrom NVM.                                 | Send byte | No    | N/A               |
-| MFR_COMPARE_USER_ALL          | 0xF0   | Compares currentcommand contents with NVM.                              | Send byte | No    | N/A               |
-| MFR_USER_DATA_00              | 0xC9   | NVMwordavailable for the user.                                          | R/W word  | Yes   | 0x0000            |
-| MFR_USER_DATA_01              | 0xCA   | NVMwordavailable for the user.                                          | R/W word  | Yes   | 0x0000            |
-| MFR_DISABLE_OUTPUT            | 0xFB   | Disables regulator outputs until reset.                                 | R/W byte  | No    | 0x00              |
-| MFR_NVM_USER_WRITES_REMAINING | 0xBE   | Number of STORE_USER_ALL writes remaining.                              | R byte    | No    | N/A               |
-| MFR_NVM_USER_WP               | 0xFC   | Disables commands that write user NVM.                                  | R/W byte  | Yes   | 0x00              |
+| COMMAND | CODE | DESCRIPTION | TYPE | NVM | DEFAULT VALUE 1 |
+| - | - | - | - | - | - |
+| STORE_USER_ALL | 0x15 | Stores user operating memoryto NVM. It can only be written three times. | Send byte | No | N/A |
+| RESTORE_USER_ALL | 0x16 | Restores user operating memoryfrom NVM. | Send byte | No | N/A |
+| MFR_COMPARE_USER_ALL | 0xF0 | Compares currentcommand contents with NVM. | Send byte | No | N/A |
+| MFR_USER_DATA_00 | 0xC9 | NVMwordavailable for the user. | R/W word | Yes | 0x0000 |
+| MFR_USER_DATA_01 | 0xCA | NVMwordavailable for the user. | R/W word | Yes | 0x0000 |
+| MFR_DISABLE_OUTPUT | 0xFB | Disables regulator outputs until reset. | R/W byte | No | 0x00 |
+| MFR_NVM_USER_WRITES_REMAINING | 0xBE | Number of STORE_USER_ALL writes remaining. | R byte | No | N/A |
+| MFR_NVM_USER_WP | 0xFC | Disables commands that write user NVM. | R/W byte | Yes | 0x00 |
 
 ## STORE\_USER\_ALL
 
@@ -1960,8 +1960,8 @@ I 2 C refers to a communications protocol originally developed by Philips Semico
 
 ## REVISION HISTORY
 
-|   REVISON NUMBER | REVISION DATE   | DESCRIPTION     | PAGE NUMBER   |
-|------------------|-----------------|-----------------|---------------|
-|                0 | 12/2025         | Initial Release | -             |
+| REVISON NUMBER | REVISION DATE | DESCRIPTION | PAGE NUMBER |
+| - | - | - | - |
+| 0 | 12/2025 | Initial Release | - |
 
 ALL  INFORMATION  CONTAINED  HEREIN  IS  PROVIDED  'AS  IS'  WITHOUT  REPRESENTATION  OR  WARRANTY.  NO  RESPONSIBILITY  IS ASSUMED BY ANALOG DEVICES FOR ITS USE, NOR FOR ANY INFRINGEMENTS OF PATENTS OR OTHER RIGHTS OF THIRD PARTIES THAT MAY  RESULT  FROM  ITS  USE.  SPECIFICATIONS  ARE  SUBJECT  TO  CHANGE  WITHOUT  NOTICE.  NO  LICENCE,  EITHER  EXPRESSED  OR IMPLIED, IS GRANTED UNDER ANY ADI PATENT RIGHT, COPYRIGHT, MASK WORK RIGHT, OR ANY OTHER ADI INTELLECTUAL PROPERTY RIGHT RELATING TO ANY COMBINATION, MACHINE, OR PROCESS, IN WHICH ADI PRODUCTS OR SERVICES ARE USED. TRADEMARKS AND REGISTERED TRADEMARKS ARE THE PROPERTY OF THEIR RESPECTIVE OWNERS. ALL ANALOG DEVICES PRODUCTS CONTAINED HEREIN ARE SUBJECT TO RELEASE AND AVAILABILITY.

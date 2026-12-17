@@ -11,14 +11,14 @@ The  EV  kit  comes  with  a  MAX16993AGJA/VY+  device installed, but is capable
 
 ## Component List
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                                            |
-|---------------------|-------|----------------------------------------------------------------------------------------|
-| C1                  |     1 | 2.2µF ±10%, 50V X7R ceramic capacitor (0805) TDK C2012X7R1H225K                        |
-| C2                  |     1 | 1µF ±10%, 50V X7R ceramic capacitor (0805) TDK C2012X7R1H105K                          |
-| C3, C4, C6, C7, C16 |     5 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GCM188R71H104K                    |
-| C5                  |     1 | 220µF ±20%, 50V aluminum electrolytic capacitor (Case size H13) Panasonic EEV-TG1H221Q |
-| C8, C13, C26        |     0 | Not installed, ceramic capacitors (0402)                                               |
-| C9-C12              |     4 | 47µF ±10%, 10V X7R ceramic capacitors (1210) Murata GRM32ER71A476K                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 2.2µF ±10%, 50V X7R ceramic capacitor (0805) TDK C2012X7R1H225K |
+| C2 | 1 | 1µF ±10%, 50V X7R ceramic capacitor (0805) TDK C2012X7R1H105K |
+| C3, C4, C6, C7, C16 | 5 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GCM188R71H104K |
+| C5 | 1 | 220µF ±20%, 50V aluminum electrolytic capacitor (Case size H13) Panasonic EEV-TG1H221Q |
+| C8, C13, C26 | 0 | Not installed, ceramic capacitors (0402) |
+| C9-C12 | 4 | 47µF ±10%, 10V X7R ceramic capacitors (1210) Murata GRM32ER71A476K |
 
 Evaluates: MAX16993
 
@@ -38,47 +38,47 @@ Evaluates: MAX16993
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                         |
-|--------------------|-------|---------------------------------------------------------------------|
-| C14                |     1 | 120pF ±10%, 50V ceramic capacitor (0402) AVX 04025C121KAT2A         |
-| C15                |     1 | 1.5nF ±10%, 50V ceramic capacitor (0402) TDK C1005X7R1H152K         |
-| C17                |     1 | 1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GCM188R71C105K    |
-| C18, C22           |     2 | 10µF ±10%, 6.3V X7R ceramic capacitors (0805) Murata GCM21BR70J106K |
-| C19, C20, C23, C24 |     4 | 47µF ±10%, 6.3V X7R ceramic capacitors (1210) Murata GCM32ER70J476K |
-| C21                |     1 | 20pF, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H200J        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C14 | 1 | 120pF ±10%, 50V ceramic capacitor (0402) AVX 04025C121KAT2A |
+| C15 | 1 | 1.5nF ±10%, 50V ceramic capacitor (0402) TDK C1005X7R1H152K |
+| C17 | 1 | 1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GCM188R71C105K |
+| C18, C22 | 2 | 10µF ±10%, 6.3V X7R ceramic capacitors (0805) Murata GCM21BR70J106K |
+| C19, C20, C23, C24 | 4 | 47µF ±10%, 6.3V X7R ceramic capacitors (1210) Murata GCM32ER70J476K |
+| C21 | 1 | 20pF, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H200J |
 
 <!-- image -->
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C25           |     1 | 10pF, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H100J            |
-| C27           |     1 | 4.7µF ±10%, 50V X7R ceramic capacitor (1210) Murata GCM32ER71H475K      |
-| D1            |     1 | Switching diode (SOD323) Diodes Inc. 1N4148WS                           |
-| D2            |     1 | 5A low-VF mega Schottky barrier rectifier diode (SOD128) NXP PMEG3050EP |
-| FB1           |     1 | 60Ω, 600mA ferrite bead Murata BLM41PG600SH1                            |
-| FB2, FB3      |     0 | Not installed, ferrite beads- short (PCB trace)                         |
-| JU1-JU5       |     5 | 3-pin headers                                                           |
-| JU6, JU7      |     2 | 2-pin headers                                                           |
-| L1            |     1 | 1.2µH, 12.5A inductor Coilcraft XAL5030-122ME                           |
-| L2            |     1 | 1µH, 8.7A inductor Coilcraft XAL4020-102ME                              |
-| L3            |     1 | 0.6µH, 10.4A inductor Coilcraft XAL4020-601ME                           |
-| N1, N2        |     2 | 40V, 18A, 26mΩ n-channel power trench MOSFETs Fairchild FDMC8015L       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C25 | 1 | 10pF, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H100J |
+| C27 | 1 | 4.7µF ±10%, 50V X7R ceramic capacitor (1210) Murata GCM32ER71H475K |
+| D1 | 1 | Switching diode (SOD323) Diodes Inc. 1N4148WS |
+| D2 | 1 | 5A low-VF mega Schottky barrier rectifier diode (SOD128) NXP PMEG3050EP |
+| FB1 | 1 | 60Ω, 600mA ferrite bead Murata BLM41PG600SH1 |
+| FB2, FB3 | 0 | Not installed, ferrite beads- short (PCB trace) |
+| JU1-JU5 | 5 | 3-pin headers |
+| JU6, JU7 | 2 | 2-pin headers |
+| L1 | 1 | 1.2µH, 12.5A inductor Coilcraft XAL5030-122ME |
+| L2 | 1 | 1µH, 8.7A inductor Coilcraft XAL4020-102ME |
+| L3 | 1 | 0.6µH, 10.4A inductor Coilcraft XAL4020-601ME |
+| N1, N2 | 2 | 40V, 18A, 26mΩ n-channel power trench MOSFETs Fairchild FDMC8015L |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corp.                              | 864-967-2150 | www.avx.com                 |
-| Coilcraft Inc.                         | 847-639-6400 | www.coilcraft.com           |
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corp. | 864-967-2150 | www.avx.com |
+| Coilcraft Inc. | 847-639-6400 | www.coilcraft.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| NXP Semiconductors                     | 408-474-8142 | www.nxp.com                 |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay Dale                            | 402-563-6866 | www.vishay.com              |
+| NXP Semiconductors | 408-474-8142 | www.nxp.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay Dale | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -88,22 +88,22 @@ Evaluates: MAX16993
 
 * EP = Exposed pad.
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                                           |
-|-----------------|-------|-------------------------------------------------------------------------------------------------------|
-| R1-R3, R7, R22  |     5 | 0Ω ±5% resistors (0402)                                                                               |
-| R4-R6, R20, R21 |     5 | Not installed, resistors (0402)                                                                       |
-| R8              |     1 | 22kΩ ±1% (0402) Panasonic ERJ-2RKF2202X                                                               |
-| R9-R11, R13     |     4 | 5.1kΩ ±5% resistors (0402)                                                                            |
-| R12, R14        |     2 | 100kΩ ±5% resistors (0603)                                                                            |
-| R15             |     1 | 10Ω ±1% resistor (0402)                                                                               |
-| R16             |     1 | 10kΩ ±1% resistor (0402)                                                                              |
-| R17             |     1 | 20kΩ ±1% resistor (0402)                                                                              |
-| R18             |     1 | 75kΩ ±1% resistor (0402)                                                                              |
-| R19             |     1 | 24kΩ ±1% resistor (0402)                                                                              |
-| RCS             |     1 | 15mΩ ±1% sense resistor (1206) Vishay Dale WSL1206R0150FEA                                            |
-| U1              |     1 | Step-down controller with dual 2.1MHz step-down DC-DC converters (32 TQFN-EP*) Maxim MAX16993AGJA/VY+ |
-| -               |     7 | Shunts                                                                                                |
-| -               |     1 | PCB: MAX16993 EVKIT                                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1-R3, R7, R22 | 5 | 0Ω ±5% resistors (0402) |
+| R4-R6, R20, R21 | 5 | Not installed, resistors (0402) |
+| R8 | 1 | 22kΩ ±1% (0402) Panasonic ERJ-2RKF2202X |
+| R9-R11, R13 | 4 | 5.1kΩ ±5% resistors (0402) |
+| R12, R14 | 2 | 100kΩ ±5% resistors (0603) |
+| R15 | 1 | 10Ω ±1% resistor (0402) |
+| R16 | 1 | 10kΩ ±1% resistor (0402) |
+| R17 | 1 | 20kΩ ±1% resistor (0402) |
+| R18 | 1 | 75kΩ ±1% resistor (0402) |
+| R19 | 1 | 24kΩ ±1% resistor (0402) |
+| RCS | 1 | 15mΩ ±1% sense resistor (1206) Vishay Dale WSL1206R0150FEA |
+| U1 | 1 | Step-down controller with dual 2.1MHz step-down DC-DC converters (32 TQFN-EP*) Maxim MAX16993AGJA/VY+ |
+| - | 7 | Shunts |
+| - | 1 | PCB: MAX16993 EVKIT |
 
 │
 
@@ -125,23 +125,23 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Table 1. Jumper Descriptions (JU1-JU7)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                                      |
-|----------|------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Connects EN1 to VBAT through a pullup resistor (normal operation).                                                                                                               |
-| JU1      | 2-3              | Connects EN1 to PGND (shutdown).                                                                                                                                                 |
-| JU2      | 1-2*             | Connects EN2 to BIAS (Buck 2 enabled).                                                                                                                                           |
-| JU2      | 2-3              | Connects EN2 to PGND (Buck 2 disabled).                                                                                                                                          |
-| JU3      | 1-2*             | Connects EN3 to BIAS (Buck 3 enabled).                                                                                                                                           |
-| JU3      | 2-3              | Connects EN3 to PGND (Buck 3 disabled).                                                                                                                                          |
-| JU4      | 1-2              | Connects SSEN to BIAS, enabling spread-spectrum operation.                                                                                                                       |
-| JU4      | 2-3*             | Connects SSEN to PGND, disabling spread-spectrum operation.                                                                                                                      |
-| JU5      | 1-2*             | Connects SYNC to BIAS to enable continuous PWM mode.                                                                                                                             |
-| JU5      | 2-3              | Connects SYNC to PGND to enable skip mode under light-load conditions.                                                                                                           |
-| JU5      | Open             | When SYNC is unconnected, or when a clock source is present, continuous PWM mode is enabled. SYNC can be used to synchronize with other supplies when a clock source is present. |
-| JU6      | Closed*          | Connects RESET2 to VOUT1 through a pullup resistor, making the RESET2 output a logic level signal.                                                                               |
-| JU6      | Open             | Disconnects RESET2 from VOUT1, leaving RESET2 as an open-drain output.                                                                                                           |
-| JU7      | Closed*          | Connects RESET3 to VOUT1 through a pullup resistor, making RESET3 output a logic level signal.                                                                                   |
-| JU7      | Open             | Disconnects RESET3 from VOUT1, leaving RESET3 as an open-drain output.                                                                                                           |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connects EN1 to VBAT through a pullup resistor (normal operation). |
+| JU1 | 2-3 | Connects EN1 to PGND (shutdown). |
+| JU2 | 1-2* | Connects EN2 to BIAS (Buck 2 enabled). |
+| JU2 | 2-3 | Connects EN2 to PGND (Buck 2 disabled). |
+| JU3 | 1-2* | Connects EN3 to BIAS (Buck 3 enabled). |
+| JU3 | 2-3 | Connects EN3 to PGND (Buck 3 disabled). |
+| JU4 | 1-2 | Connects SSEN to BIAS, enabling spread-spectrum operation. |
+| JU4 | 2-3* | Connects SSEN to PGND, disabling spread-spectrum operation. |
+| JU5 | 1-2* | Connects SYNC to BIAS to enable continuous PWM mode. |
+| JU5 | 2-3 | Connects SYNC to PGND to enable skip mode under light-load conditions. |
+| JU5 | Open | When SYNC is unconnected, or when a clock source is present, continuous PWM mode is enabled. SYNC can be used to synchronize with other supplies when a clock source is present. |
+| JU6 | Closed* | Connects RESET2 to VOUT1 through a pullup resistor, making the RESET2 output a logic level signal. |
+| JU6 | Open | Disconnects RESET2 from VOUT1, leaving RESET2 as an open-drain output. |
+| JU7 | Closed* | Connects RESET3 to VOUT1 through a pullup resistor, making RESET3 output a logic level signal. |
+| JU7 | Open | Disconnects RESET3 from VOUT1, leaving RESET3 as an open-drain output. |
 
 Evaluates: MAX16993
 
@@ -222,8 +222,8 @@ Figure 7. MAX16993 EV Kit Component Placement GuideSolder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16993EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -234,11 +234,11 @@ Evaluates: MAX16993
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------------------------------------|-----------------|
-|                 0 | 4/13            | Initial release                                                            | -               |
-|                 1 | 2/14            | Corrected typo and updated values in BOM                                   | 1-5             |
-|                 2 | 10/14           | Changed output voltage from 1.8V to 1.2V and R16 value from 25.5kΩ to 10kΩ | 1-5             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/13 | Initial release | - |
+| 1 | 2/14 | Corrected typo and updated values in BOM | 1-5 |
+| 2 | 10/14 | Changed output voltage from 1.8V to 1.2V and R16 value from 25.5kΩ to 10kΩ | 1-5 |
 
 For information on other Maxim Integrated products, visit Maxim Integrated's website at www.maximintegrated.com.
 

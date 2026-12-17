@@ -13,21 +13,21 @@ The CMODUSB board connects to a PC's USB port and allows the transfer of I 2 C  
 
 ## Component Suppliers
 
-| SUPPLIER         | PHONE        | WEBSITE                    |
-|------------------|--------------|----------------------------|
-| Lumileds         | 877-298-9455 | www.lumileds.com           |
-| Nichia           | 248-352-6575 | www.nichia.com             |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Lumileds | 877-298-9455 | www.lumileds.com |
+| Nichia | 248-352-6575 | www.nichia.com |
 | Stanley Electric | 800-533-5231 | www.stanley-components.com |
-| TDK              | 847-803-6100 | www.component.tdk.com      |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate you are using the MAX1707 when contacting these component suppliers.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                              |
-|---------------|-------|----------------------------------------------------------|
-| C1, C2        |     2 | 1µF ±20%, 6.3V X5R capacitors (0402) TDK C1005X5R0J105M  |
-| C3            |     1 | 4.7µF ±10%, 6.3V X5R capacitor (0603) TDK C1608X5R0J475K |
-| C4            |     1 | 0.1µF ±10%, 10V X5R capacitor (0402) TDK C1005X5R1A104K  |
-| C5            |     1 | 10µF ±20%, 6.3V X5R capacitor (0805) TDK C2012X5R0J106M  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 1µF ±20%, 6.3V X5R capacitors (0402) TDK C1005X5R0J105M |
+| C3 | 1 | 4.7µF ±10%, 6.3V X5R capacitor (0603) TDK C1608X5R0J475K |
+| C4 | 1 | 0.1µF ±10%, 10V X5R capacitor (0402) TDK C1005X5R1A104K |
+| C5 | 1 | 10µF ±20%, 6.3V X5R capacitor (0805) TDK C2012X5R0J106M |
 
 Features
 
@@ -40,10 +40,10 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE      | INTERFACE TYPE   |
-|----------------|-----------|------------------|
-| MAX1707EVKIT   | EV kit    | User-supplied    |
-| MAX1707EVCMODU | EV system | CMODUSB board    |
+| PART | TYPE | INTERFACE TYPE |
+| - | - | - |
+| MAX1707EVKIT | EV kit | User-supplied |
+| MAX1707EVCMODU | EV system | CMODUSB board |
 
 Note: The MAX1707 EV kit software is included with the MAX1707 EV kit but is designed for use with the complete EV system. The EV system includes both the Maxim CMODUSB and the EV kit. If the Windows software will not be used, the EV kit board can be purchased without the CMODUSB.
 
@@ -51,17 +51,17 @@ Note: The MAX1707 EV kit software is included with the MAX1707 EV kit but is des
 
 ## MAX1707EVKIT
 
-| DESIGNATION   |   QTY | DESCRIPTION                                        |
-|---------------|-------|----------------------------------------------------|
-| D1-D4         |     4 | White LEDs Nichia NSCW215                          |
-| D5            |     1 | RGB LED Stanley FRGB1304B Lumex SML-LX2832SISUGSBC |
-| D6            |     1 | Flash LED Lumileds LXCL-PWF1                       |
-| D7            |     0 | Not installed Nichia NASW031                       |
-| J1            |     1 | 2 x10right-angle receptacle (0.1in)                |
-| JU1           |     1 | 2-pin header                                       |
-| R1, R2        |     2 | 3.9k Ω ±5% resistors (0402)                        |
-| R3            |     1 | 100k Ω ±5% resistor (0402)                         |
-| SW1           |     1 | Momentary pushbutton switch Panasonic EVQ-PHP03T   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1-D4 | 4 | White LEDs Nichia NSCW215 |
+| D5 | 1 | RGB LED Stanley FRGB1304B Lumex SML-LX2832SISUGSBC |
+| D6 | 1 | Flash LED Lumileds LXCL-PWF1 |
+| D7 | 0 | Not installed Nichia NASW031 |
+| J1 | 1 | 2 x10right-angle receptacle (0.1in) |
+| JU1 | 1 | 2-pin header |
+| R1, R2 | 2 | 3.9k Ω ±5% resistors (0402) |
+| R3 | 1 | 100k Ω ±5% resistor (0402) |
+| SW1 | 1 | Momentary pushbutton switch Panasonic EVQ-PHP03T |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_1
 
@@ -69,29 +69,29 @@ Note: The MAX1707 EV kit software is included with the MAX1707 EV kit but is des
 
 ## Component List (continued) MAX1707 EV Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                       |
-|---------------|-------|---------------------------------------------------|
-| U1            |     1 | LED driver MAX1707ETG (24-pin thin QFN 4mm x 4mm) |
-| -             |     1 | Shunts                                            |
-| -             |     1 | MAX1707 evaluation kit software, CD-ROM           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | LED driver MAX1707ETG (24-pin thin QFN 4mm x 4mm) |
+| - | 1 | Shunts |
+| - | 1 | MAX1707 evaluation kit software, CD-ROM |
 
 ## MAX1707 EV System
 
-| DESIGNATION   |   QTY | DESCRIPTION          |
-|---------------|-------|----------------------|
-| MAX1707EVKIT  |     1 | MAX1707 EV kit       |
-| CMODUSB       |     1 | Maxim command module |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1707EVKIT | 1 | MAX1707 EV kit |
+| CMODUSB | 1 | Maxim command module |
 
 ## MAX1707EVKIT Files
 
-| PROGRAM                 | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX1707.EXE             | Application program                        |
-| HELPFILE.HTM            | MAX1707 EV kit help file                   |
-| UNINST.INI              | Uninstalls the EV kit software             |
-| FTD2XX.INF              | USB device driver file                     |
-| Troubleshooting_USB.PDF | USB device driver help file                |
+| PROGRAM | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX1707.EXE | Application program |
+| HELPFILE.HTM | MAX1707 EV kit help file |
+| UNINST.INI | Uninstalls the EV kit software |
+| FTD2XX.INF | USB device driver file |
+| Troubleshooting_USB.PDF | USB device driver help file |
 
 ## Quick Start
 
@@ -188,10 +188,10 @@ Table 1 explains the functionality of the jumper on the MAX1707 EV kit.
 
 Table 1. Select IN Source
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION             |
-|----------|------------------|-------------------------|
-| JU1      | Short*           | Connect VDD to IN.      |
-| JU1      | Open             | Disconnect VDD from IN. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Short* | Connect VDD to IN. |
+| JU1 | Open | Disconnect VDD from IN. |
 
 Figure 2. MAX1707 EV Kit Schematic
 

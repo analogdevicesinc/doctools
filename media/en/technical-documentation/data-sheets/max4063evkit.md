@@ -5,13 +5,13 @@ The MAX4063 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 The EV kit demonstrates how the MAX4063 can provide a complete microphone solution for a notebook PC. The MAX4063 is available in 14-pin TSSOP and 16-pin QFN (4mm x 4mm x 0.8mm) packages.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                              |
-|---------------|-------|--------------------------------------------------------------------------|
-| C1            |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107BJ104KA   |
-| C2, C3, C4    |     3 | 10µF ±10%, 10V tantalum capacitors (Case A) AVX TAJA106K010R             |
-| C5, C6        |     2 | 1.0µF ±10%, 6.3V X5R ceramic capacitors (0603) Taiyo Yuden JMK107BJ105KA |
-| C7, C8        |     2 | 1.0µF ±10%, 16V tantalum capacitors (Case A) AVX TAJA105K016R            |
-| C9            |     1 | 10pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H100J            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107BJ104KA |
+| C2, C3, C4 | 3 | 10µF ±10%, 10V tantalum capacitors (Case A) AVX TAJA106K010R |
+| C5, C6 | 2 | 1.0µF ±10%, 6.3V X5R ceramic capacitors (0603) Taiyo Yuden JMK107BJ105KA |
+| C7, C8 | 2 | 1.0µF ±10%, 16V tantalum capacitors (Case A) AVX TAJA105K016R |
+| C9 | 1 | 10pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H100J |
 
 <!-- image -->
 
@@ -29,34 +29,34 @@ The EV kit demonstrates how the MAX4063 can provide a complete microphone soluti
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX4063EVKIT | 0°C to +70°C | 14 TSSOP     |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX4063EVKIT | 0°C to +70°C | 14 TSSOP |
 
 ## Component List
 
-| DESIGNATION         |   QTY | DESCRIPTION                    |
-|---------------------|-------|--------------------------------|
-| J1                  |     1 | 3.5mm stereo jack              |
-| J2                  |     1 | Nonswitched PC mount jack, red |
-| R1, R6              |     2 | 2k Ω ±1% resistors (0805)      |
-| R2                  |     1 | 4.75k Ω ±1% resistor (0805)    |
-| R3                  |     1 | 18.2k Ω ±1% resistor (0805)    |
-| R4, R5, R7, R9, R10 |     5 | 100k Ω ±5% resistors (0805)    |
-| R8, R11             |     0 | Not installed resistors (0805) |
-| JU1, JU2, JU3       |     3 | 2-pin headers                  |
-| JU4, JU5            |     2 | 3-pin headers                  |
-| U1                  |     1 | MAX4063EUD (14-pin TSSOP)      |
-| None                |     3 | Shunts (JU1, JU4, JU5)         |
-| None                |     1 | MAX4063 PC board               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | 3.5mm stereo jack |
+| J2 | 1 | Nonswitched PC mount jack, red |
+| R1, R6 | 2 | 2k Ω ±1% resistors (0805) |
+| R2 | 1 | 4.75k Ω ±1% resistor (0805) |
+| R3 | 1 | 18.2k Ω ±1% resistor (0805) |
+| R4, R5, R7, R9, R10 | 5 | 100k Ω ±5% resistors (0805) |
+| R8, R11 | 0 | Not installed resistors (0805) |
+| JU1, JU2, JU3 | 3 | 2-pin headers |
+| JU4, JU5 | 2 | 3-pin headers |
+| U1 | 1 | MAX4063EUD (14-pin TSSOP) |
+| None | 3 | Shunts (JU1, JU4, JU5) |
+| None | 1 | MAX4063 PC board |
 
 ## Component List
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| AVX         | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Please indicate that you are using the MAX4063 when contacting these component suppliers.
 
@@ -119,12 +119,12 @@ JU1, JU2, and JU3 select the differential gain for the MAX4063 EV kit. JU1, JU2,
 
 Table 1. JU1, JU2, JU3 Jumper Selection
 
-| JUMPER        | SHUNT POSITION               |   DIFFERENTIAL GAIN (dB) |
-|---------------|------------------------------|--------------------------|
-| JU1           | Installed (JU2 and JU3 open) |                      +20 |
-| JU2           | Installed (JU1 and JU3 open) |                      +30 |
-| JU3           | Installed (JU1 and JU2 open) |                      +40 |
-| JU1, JU2, JU3 | None                         |                       +6 |
+| JUMPER | SHUNT POSITION | DIFFERENTIAL GAIN (dB) |
+| - | - | - |
+| JU1 | Installed (JU2 and JU3 open) | +20 |
+| JU2 | Installed (JU1 and JU3 open) | +30 |
+| JU3 | Installed (JU1 and JU2 open) | +40 |
+| JU1, JU2, JU3 | None | +6 |
 
 ## Shutdown
 
@@ -132,10 +132,10 @@ Jumper JU4 controls the shutdown pin ( SHDN )  on the MAX4063 IC. The shutdown f
 
 Table 2. JU4 Jumper Selection
 
-| SHUNT POSITION                                   | SHDN PIN                     | EV KIT FUNCTION                                         |
-|--------------------------------------------------|------------------------------|---------------------------------------------------------|
-| 1-2 ( SHDN = high)                               | Pulled up to V CC            | EV kit ON.                                              |
-| 2-3 ( SHDN = low)                                | Pulled down to GND           | EV kit OFF.                                             |
+| SHUNT POSITION | SHDN PIN | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 ( SHDN = high) | Pulled up to V CC | EV kit ON. |
+| 2-3 ( SHDN = low) | Pulled down to GND | EV kit OFF. |
 | None. External controller connected to SHDN pad. | External controller controls | SHDN driven by external source. Shutdown is active low. |
 
 <!-- image -->
@@ -150,10 +150,10 @@ Jumper JU5 provides an option to select between single-ended mode (AUX) and diff
 
 Table 3. JU5 Jumper Selection
 
-| SHUNT POSITION                                          | INT /AUX PIN                 | EV KIT INPUT MODE                     |
-|---------------------------------------------------------|------------------------------|---------------------------------------|
-| 1-2 ( INT )                                             | Pulled down to GND           | Differential                          |
-| 2-3 (AUX)                                               | Pulled up to V CC            | Single ended                          |
+| SHUNT POSITION | INT /AUX PIN | EV KIT INPUT MODE |
+| - | - | - |
+| 1-2 ( INT ) | Pulled down to GND | Differential |
+| 2-3 (AUX) | Pulled up to V CC | Single ended |
 | None. External controller connected to ( INT /AUX) pad. | External controller controls | ( INT /AUX) driven by external source |
 
 ## MAX4063 Evaluation Kit

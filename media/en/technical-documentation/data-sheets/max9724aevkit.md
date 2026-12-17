@@ -9,13 +9,13 @@ The EV kit is configured for a -1.5V/V gain and is designed to operate from a 2.
 
 The MAX9724A EV kit can also be used to evaluate the MAX9724B fixed-gain amplifier. Contact Maxim for a free sample of the MAX9724B IC.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| C1, C2, C4    |     3 | 1µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K    |
-| C3            |     1 | 0.1µF ±10%, 10V X5R ceramic capacitor (0402) Murata GRM155R61A104K   |
-| C5, C6        |     2 | 0.47µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A474K |
-| JU1           |     1 | 3-pin header                                                         |
-| OUT           |     1 | Stereo headphone jack (3.5mm)                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C4 | 3 | 1µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K |
+| C3 | 1 | 0.1µF ±10%, 10V X5R ceramic capacitor (0402) Murata GRM155R61A104K |
+| C5, C6 | 2 | 0.47µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A474K |
+| JU1 | 1 | 3-pin header |
+| OUT | 1 | Stereo headphone jack (3.5mm) |
 
 Features
 
@@ -28,27 +28,27 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9724AEVKIT+ | EV Kit |
 
 ## Component List
 
 *EP = Exposed paddle.
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                        |
-|------------------|-------|------------------------------------------------------------------------------------|
-| OUTL, OUTR, SGND |     0 | Not installed, test points                                                         |
-| R1, R3           |     2 | 10k Ω ±1% resistors (0603)                                                         |
-| R2, R4           |     2 | 15k Ω ±1% resistors (0603)                                                         |
-| U1               |     1 | 60mW, DirectDrive, stereo headphone amplifier (12-pin TQFN-EP*) Maxim MAX9724AETC+ |
-| -                |     1 | Shunt (JU1)                                                                        |
-| -                |     1 | PCB: MAX9724A Evaluation Kit+                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| OUTL, OUTR, SGND | 0 | Not installed, test points |
+| R1, R3 | 2 | 10k Ω ±1% resistors (0603) |
+| R2, R4 | 2 | 15k Ω ±1% resistors (0603) |
+| U1 | 1 | 60mW, DirectDrive, stereo headphone amplifier (12-pin TQFN-EP*) Maxim MAX9724AETC+ |
+| - | 1 | Shunt (JU1) |
+| - | 1 | PCB: MAX9724A Evaluation Kit+ |
 
 ## Component Supplier
 
-| SUPPLIER              | PHONE        | WEBSITE        |
-|-----------------------|--------------|----------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
 
 Note: Indicate that you are using the MAX9724A when contacting this component supplier.
@@ -77,10 +77,10 @@ Jumper JU1 controls the shutdown pin ( SHDN )  of  the MAX9724A that enables and
 
 ## Table 1. Jumper JU1 Shutdown Selection
 
-| SHUNT POSITION   | SHDN PIN         | MAX9724A FUNCTION   |
-|------------------|------------------|---------------------|
-| 1-2              | Connected to VDD | Enabled             |
-| 2-3              | Connected to GND | Disabled            |
+| SHUNT POSITION | SHDN PIN | MAX9724A FUNCTION |
+| - | - | - |
+| 1-2 | Connected to VDD | Enabled |
+| 2-3 | Connected to GND | Disabled |
 
 ## Gain Setting
 
@@ -88,10 +88,10 @@ The default gain-setting resistors R1-R4 configure the gain for  both the left a
 
 ## Table 2. Gain-Setting Resistors
 
-| CHANNEL   | RIN   | RF   |
-|-----------|-------|------|
-| Right     | R1    | R2   |
-| Left      | R3    | R4   |
+| CHANNEL | RIN | RF |
+| - | - | - |
+| Right | R1 | R2 |
+| Left | R3 | R4 |
 
 <!-- formula-not-decoded -->
 

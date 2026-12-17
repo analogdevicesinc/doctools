@@ -95,11 +95,11 @@ The  MAXM15067  EV  kit  PCB  provides  an  optional electrolytic  capacitor  (C
 
 ## Table 1. UVLO Enable/Disable Configuration (J1)
 
-| POSITION       | EN/UVLO PIN                                                  | MAXM15067_ OUTPUT                                     |
-|----------------|--------------------------------------------------------------|-------------------------------------------------------|
+| POSITION | EN/UVLO PIN | MAXM15067_ OUTPUT |
+| - | - | - |
 | Not Installed* | Connected to the center node of resistor- divider R1 and R2. | Programmed to startup at desired input-voltage level. |
-| 1-2            | Connected to V IN                                            | Enabled if V IN is greater than V IN(MIN).            |
-| 2-3            | Connected to GND                                             | Disabled                                              |
+| 1-2 | Connected to V IN | Enabled if V IN is greater than V IN(MIN). |
+| 2-3 | Connected to GND | Disabled |
 
 *Default position
 
@@ -133,9 +133,9 @@ An  internal  regulator  provides  a  5V  nominal  supply  to power the internal
 
 ## Table 2. Mode of Operation (J2)
 
-| POSITION       | MODE PIN                                       |
-|----------------|------------------------------------------------|
-| 1-2            | Operates in PWM mode.                          |
+| POSITION | MODE PIN |
+| - | - |
+| 1-2 | Operates in PWM mode. |
 | Not Installed* | Operates in PFM mode at light-load conditions. |
 
 *Default position
@@ -172,32 +172,32 @@ RE 30MHz-1GHz\_0-360 deg\_90 deg step\_1-4 mtr Height\_QS\_MAXM15067\_5OUT\_0.3O
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXM15067EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
 
 ## MAXM15067 6.3V EV Kit Bill of Materials
 
-|   ITEM |   QTY | DESIGNATION   | Description                                                    | MANUFACTURER PARTNUMBER-1   | MANUFACTURER PARTNUMBER-2          |
-|--------|-------|---------------|----------------------------------------------------------------|-----------------------------|------------------------------------|
-|      1 |     1 | C1            | 0.1µF±10%,100V, X7R ceramic capacitor (0603)                   | MURATA GRM188R72A104KA35    | YAGEO PHICOMP CC0603KRX7R0BB104    |
-|      2 |     1 | C2            | 4.7µF±20%,100V, Aluminimum Capacitor                           | NICHICON UUR2A4R7MCL6GS     |                                    |
-|      3 |     1 | C3            | 1µF±10%,100V, X7R ceramic capacitor (1206)                     | MURATA GRM31CR72A105KA01    | TDK C3216X7R2A105K160AA            |
-|      4 |     1 | C4            | 1µF±10%,16V, X7R ceramic capacitor (0603)                      | MURATA GRM188R71C105KA12    | TDK C1608X7R1C105K080AC            |
-|      5 |     1 | C5            | 10µF±10%,16V, X7R ceramic capacitor (0805)                     | MURATA GRM21BZ71C106KE15    | SAMSUNG ELECTRONICS CL21B106KOQNNN |
-|      6 |     1 | C6            | OPEN (OPTIONAL : 0.1 μ F±10%,50V, X7R ceramic capacitor (0603) | Murata GRM188R71H104KA93    |                                    |
-|      7 |     1 | R1            | 2.2M Ω ±1% resistor (0402)                                     | VISHAY DALE CRCW04022M20FK  |                                    |
-|      8 |     1 | R2            | 324k Ω ±1% resistor (0402)                                     | VISHAY DALE CRCW0402324KFK  | VENKEL LTD CR0402-16W-3243FT       |
-|      9 |     1 | R3            | 453k Ω ±1% resistor (0402)                                     | PANASONIC ERJ-2RKF4533      |                                    |
-|     10 |     1 | R4            | 75k Ω ±1% resistor (0402)                                      | VISHAY DALE CRCW040275K0FK  | YAGEO PHICOMP RC0402FR-0775KL      |
-|     11 |     1 | R5            | 100k Ω ±1% resistor (0402)                                     | VISHAY DALE CRCW0402100KFK  | YAGEO PHICOMP RC0402FR-07100KL     |
-|     12 |     1 | U1            | MAXM15067, 10-pin micro-SLIC Power Module                      | MAXIM MAXM15067AMB+T        |                                    |
-|     13 |     1 | L1            | OPTIONAL : 82µH Shielded Wirewound Inductor(2016)              | Murata LQH2MPN820MGRL       |                                    |
-|     14 |     1 | C7            | OPTIONAL : 0.1 μ F±10%,100V, X7R ceramic capacitor (0603)      | Murata GRM188R72A104KA35    |                                    |
-|     15 |     1 | C8            | OPTIONAL : 0.68 μ F±10%,100V, X7R ceramic capacitor (1206)     | Murata GRM31MR72A684KA35    |                                    |
-|     16 |     1 | C9            | OPTIONAL : 1 μ F±10%100V, X7R ceramic capacitor (1206)         | Murata GRM31CR72A105KA01L   |                                    |
+| ITEM | QTY | DESIGNATION | Description | MANUFACTURER PARTNUMBER-1 | MANUFACTURER PARTNUMBER-2 |
+| - | - | - | - | - | - |
+| 1 | 1 | C1 | 0.1µF±10%,100V, X7R ceramic capacitor (0603) | MURATA GRM188R72A104KA35 | YAGEO PHICOMP CC0603KRX7R0BB104 |
+| 2 | 1 | C2 | 4.7µF±20%,100V, Aluminimum Capacitor | NICHICON UUR2A4R7MCL6GS |  |
+| 3 | 1 | C3 | 1µF±10%,100V, X7R ceramic capacitor (1206) | MURATA GRM31CR72A105KA01 | TDK C3216X7R2A105K160AA |
+| 4 | 1 | C4 | 1µF±10%,16V, X7R ceramic capacitor (0603) | MURATA GRM188R71C105KA12 | TDK C1608X7R1C105K080AC |
+| 5 | 1 | C5 | 10µF±10%,16V, X7R ceramic capacitor (0805) | MURATA GRM21BZ71C106KE15 | SAMSUNG ELECTRONICS CL21B106KOQNNN |
+| 6 | 1 | C6 | OPEN (OPTIONAL : 0.1 μ F±10%,50V, X7R ceramic capacitor (0603) | Murata GRM188R71H104KA93 |  |
+| 7 | 1 | R1 | 2.2M Ω ±1% resistor (0402) | VISHAY DALE CRCW04022M20FK |  |
+| 8 | 1 | R2 | 324k Ω ±1% resistor (0402) | VISHAY DALE CRCW0402324KFK | VENKEL LTD CR0402-16W-3243FT |
+| 9 | 1 | R3 | 453k Ω ±1% resistor (0402) | PANASONIC ERJ-2RKF4533 |  |
+| 10 | 1 | R4 | 75k Ω ±1% resistor (0402) | VISHAY DALE CRCW040275K0FK | YAGEO PHICOMP RC0402FR-0775KL |
+| 11 | 1 | R5 | 100k Ω ±1% resistor (0402) | VISHAY DALE CRCW0402100KFK | YAGEO PHICOMP RC0402FR-07100KL |
+| 12 | 1 | U1 | MAXM15067, 10-pin micro-SLIC Power Module | MAXIM MAXM15067AMB+T |  |
+| 13 | 1 | L1 | OPTIONAL : 82µH Shielded Wirewound Inductor(2016) | Murata LQH2MPN820MGRL |  |
+| 14 | 1 | C7 | OPTIONAL : 0.1 μ F±10%,100V, X7R ceramic capacitor (0603) | Murata GRM188R72A104KA35 |  |
+| 15 | 1 | C8 | OPTIONAL : 0.68 μ F±10%,100V, X7R ceramic capacitor (1206) | Murata GRM31MR72A684KA35 |  |
+| 16 | 1 | C9 | OPTIONAL : 1 μ F±10%100V, X7R ceramic capacitor (1206) | Murata GRM31CR72A105KA01L |  |
 
 Evaluates: MAXM15067 6.3V
 
@@ -205,14 +205,14 @@ Output-Voltage Application
 
 ## Component Suppliers
 
-| SUPPLIER                 | WEBSITE                  |
-|--------------------------|--------------------------|
-| Murata Americas          | www.murata.com           |
-| NEC TOKIN America, Inc.  | www.nec-tokinamerica.com |
-| Panasonic Corp.          | www.panasonic.com        |
-| SANYO Electric Co., Ltd. | www.sanyodevice.com      |
-| TDK Corp.                | www.component.tdk.com    |
-| TOKOAmerica, Inc.        | www.tokoam.com           |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
+| NEC TOKIN America, Inc. | www.nec-tokinamerica.com |
+| Panasonic Corp. | www.panasonic.com |
+| SANYO Electric Co., Ltd. | www.sanyodevice.com |
+| TDK Corp. | www.component.tdk.com |
+| TOKOAmerica, Inc. | www.tokoam.com |
 
 Note: Indicate that you are using the MAXM15067 when contacting these component suppliers.
 
@@ -258,9 +258,9 @@ MAXM15067 EV Kit PCB Layout-Silk Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 6/19            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https:/w.maximintegrated.com/en/storefront/storefront.html.
 

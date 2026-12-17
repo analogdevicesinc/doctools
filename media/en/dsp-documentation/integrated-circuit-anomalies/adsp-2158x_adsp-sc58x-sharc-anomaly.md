@@ -17,11 +17,11 @@ These anomalies represent the currently known differences between revisions of t
 
 A silicon revision number with the form "-x.x" is branded on all parts. The REVID bits &lt;31:28&gt; of the TAPC0\_IDCODE register can be used to differentiate the revisions as shown below.
 
-|   Silicon REVISION | TAPC0_IDCODE.REVID   |
-|--------------------|----------------------|
-|                1.2 | b#0100               |
-|                1.0 | b#0010               |
-|                0.1 | b#0001               |
+| Silicon REVISION | TAPC0_IDCODE.REVID |
+| - | - |
+| 1.2 | b#0100 |
+| 1.0 | b#0010 |
+| 0.1 | b#0001 |
 
 ## APPLICABILITY
 
@@ -29,29 +29,29 @@ Peripheral- and core-specific anomalies may not apply to all processors. See the
 
 ## Non-Automotive:
 
-| Feature         | SC582   | SC583   | SC584   | SC587   | SC589   | 21583   | 21584   | 21587   | Anomalies          |
-|-----------------|---------|---------|---------|---------|---------|---------|---------|---------|--------------------|
-| PCIe            |         |         |         |         | x       |         |         |         | 20000070           |
-| ARM Cortex-A5   | x       | x       | x       | x       | x       |         |         |         | 20000038, 20000082 |
-| SHARC+ Boot ROM |         |         |         |         |         | x       | x       | x       | 20000089           |
+| Feature | SC582 | SC583 | SC584 | SC587 | SC589 | 21583 | 21584 | 21587 | Anomalies |
+| - | - | - | - | - | - | - | - | - | - |
+| PCIe |  |  |  |  | x |  |  |  | 20000070 |
+| ARM Cortex-A5 | x | x | x | x | x |  |  |  | 20000038, 20000082 |
+| SHARC+ Boot ROM |  |  |  |  |  | x | x | x | 20000089 |
 
 ## Automotive:
 
-| Feature         | SC583W   | SC584W   | SC587W   | SC589W   | 21583W   | 21584W   | Anomalies          |
-|-----------------|----------|----------|----------|----------|----------|----------|--------------------|
-| MLB 3-pin/6-pin | x        | x        | x        | x        | x        | x        | 20000079           |
-| ARM Cortex-A5   | x        | x        | x        | x        |          |          | 20000038, 20000082 |
-| SHARC+ Boot ROM |          |          |          |          | x        | x        | 20000089           |
+| Feature | SC583W | SC584W | SC587W | SC589W | 21583W | 21584W | Anomalies |
+| - | - | - | - | - | - | - | - |
+| MLB 3-pin/6-pin | x | x | x | x | x | x | 20000079 |
+| ARM Cortex-A5 | x | x | x | x |  |  | 20000038, 20000082 |
+| SHARC+ Boot ROM |  |  |  |  | x | x | 20000089 |
 
 ## ANOMALY LIST REVISION HISTORY
 
 The following revision history lists the anomaly list revisions and major changes for each anomaly list revision.
 
-| Date       | Anomaly List Revision   | Data Sheet Revision   | Additions and Changes                                                                                                           |
-|------------|-------------------------|-----------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| 04/14/2023 | F                       | B                     | Added Anomaly 20000108, 20000123 Revised Anomalies 20000096, 20000031 for Clarity Fixed Anomaly 20000067 Workaround Description |
-| 05/09/2019 | E                       | B                     | Added Anomaly 20000101                                                                                                          |
-| 10/23/2018 | D                       | A                     | Added Silicon Revision 1.2 Added Anomalies 20000090, 20000091, 20000093, 20000094, 20000096                                     |
+| Date | Anomaly List Revision | Data Sheet Revision | Additions and Changes |
+| - | - | - | - |
+| 04/14/2023 | F | B | Added Anomaly 20000108, 20000123 Revised Anomalies 20000096, 20000031 for Clarity Fixed Anomaly 20000067 Workaround Description |
+| 05/09/2019 | E | B | Added Anomaly 20000101 |
+| 10/23/2018 | D | A | Added Silicon Revision 1.2 Added Anomalies 20000090, 20000091, 20000093, 20000094, 20000096 |
 
 SHARC+ and SHARC are registered trademarks of Analog Devices, Inc.
 
@@ -65,92 +65,92 @@ Information furnished by Analog Devices is believed to be accurate and reliable.
 
 The following table provides a summary of ADSP-SC582/583/584/587/589/ADSP-21583/584/587 anomalies and the applicable silicon revision(s) for each anomaly.
 
-|   No. |       ID | Description                                                                                | Rev 0.1   | Rev 1.0   | Rev 1.2   |
-|-------|----------|--------------------------------------------------------------------------------------------|-----------|-----------|-----------|
-|     1 | 20000002 | Data Forwarding from Rn/Sn to DAG Register May Fail in Presence of Stalls                  | x         | x         | x         |
-|     2 | 20000003 | Transactions on SPU and SMPU MMR Regions May Cause Errors                                  | x         | x         | x         |
-|     3 | 20000005 | I12 Register Restrictions when BTB Is Enabled with Software Return Optimization            | x         | .         | .         |
-|     4 | 20000006 | Consecutive Type1 Instructions with DM/PM Accesses to the Same Non-L1 Address Can Fail     | x         | .         | .         |
-|     5 | 20000007 | Specific Cache Operations Must Be Performed from Critical Code Region to Complete Properly | x         | .         | .         |
-|     6 | 20000009 | IDLE Instruction Cannot Follow within Five Instructions of a Data Cache Access             | x         | .         | .         |
-|     7 | 20000010 | DMA Access Conflicts with Data Cache Accesses Cause DMA Failure                            | x         | .         | .         |
-|     8 | 20000013 | When Data Cache Is Disabled, External Reads Can Cause Instruction Cache Failures           | x         | .         | .         |
-|     9 | 20000016 | In SIMD Mode, Loads of ASTATy for Use in Conditional Code Have 5-Cycle Effect Latency      | x         | .         | .         |
-|    10 | 20000017 | Parity Error Status Gets Stuck when Parity Error Handler Code Is Not in L1 Memory          | x         | .         | .         |
-|    11 | 20000018 | Speculative Read Accesses May Lead to System Hang                                          | x         | .         | .         |
-|    12 | 20000019 | DMC Memory Regions Are Not Fully Accessible As VISA Instruction Memory                     | x         | .         | .         |
-|    13 | 20000020 | Byte Modifiers in Specific DM/PM Data Load Sequence May Fail when Cache Is Enabled         | x         | .         | .         |
-|    14 | 20000021 | L1 Cache Fast Interrupt Mode Feature Not Available                                         | x         | .         | .         |
-|    15 | 20000022 | ASTAT.AZ Cannot Be Used to Determine the Success of an Exclusive Access Instruction        | x         | .         | .         |
-|    16 | 20000023 | Short Word SIMD Data Must Be Short Word Aligned in L2 and External Memories                | x         | .         | .         |
-|    17 | 20000024 | Consecutive Dual External Memory Accesses May Cause Read Data Corruption                   | x         | .         | .         |
-|    18 | 20000028 | Full Data Cache Write-Back Does Not Complete Properly                                      | x         | .         | .         |
-|    19 | 20000029 | L1 Cache Performance Degradation when Range-Based Non-Cacheability Feature Is Enabled      | x         | .         | .         |
-|    20 | 20000030 | VISA Mode Type3C Read Instructions Following Conditional Writes May Fail                   | x         | .         | .         |
-|    21 | 20000031 | GP Timer Generates First Interrupt/Trigger One Edge Late in EXTCLK Mode                    | x         | x         | x         |
-|    22 | 20000032 | System MMR Accesses from L2/External Memory May Fail when Instruction Cache Is Enabled     | x         | .         | .         |
-|    23 | 20000033 | EMDMA Burst Mode Cannot Cross 4KB Boundaries in SHARC+ L1 Memory                           | x         | .         | .         |
-|    24 | 20000034 | IIR Accelerator Save State Operation May Fail                                              | x         | .         | .         |
-|    25 | 20000035 | Instruction Sequences with F0 Register As Compute Destination Cause Pipeline Stalls        | x         | .         | .         |
-|    26 | 20000036 | Data Cache Line Fill May Fail if Preceded by Misaligned Data Cache Writethrough Operation  | x         | .         | .         |
-|    27 | 20000037 | DMC Read State Machine May Not Be in a Correct State after DMC Initialization              | x         | x         | x         |
-|    28 | 20000038 | ADI_ROM_BOOT_CONFIG::errorReturn Field Is Incorrect for ARM-Hosted Boot                    | x         | x         | x         |
-|    29 | 20000039 | OTP API Does Not Report OTP Errors                                                         | x         | x         | x         |
-|    30 | 20000040 | DMC Is Not Reset After PLL Frequency Changes Are Effected via Boot ROM                     | x         | .         | .         |
-|    31 | 20000041 | Indirect Boot Blocks Not Supported                                                         | x         | .         | .         |
-|    32 | 20000042 | ROM Code Does Not Update CGU0_CLKOUTSEL from OTP Memory Values                             | x         | .         | .         |
-|    33 | 20000043 | Key Unwrapping on the SHARC+ Core Fails when Using ROM API                                 | x         | x         | x         |
-|    34 | 20000044 | Ignore Blocks Are Not Supported in Page Mode for Non-Secure Slave Boot Modes               | x         | x         | x         |
-|    35 | 20000045 | SHARC+ Cores Cannot Be Reset Via the RCU by Another Master Core                            | x         | .         | .         |
-|    36 | 20000046 | TMU Fault and Alert Status Bits Cannot Be Cleared Individually                             | x         | .         | .         |
-|    37 | 20000047 | MMR Space Protection via SPU Compromised by Reserved Memory Space Aliasing                 | x         | .         | .         |
-|    38 | 20000048 | CGU0 Lock Write Error Bit Can Be Erroneously Set                                           | x         | x         | x         |
-|    39 | 20000049 | SPI Transmit Collision Error May Be Missed                                                 | x         | .         | .         |
-|    40 | 20000050 | SPORT May Erroneously Drive Data Pins During Inactive Channels in Multichannel Mode        | x         | x         | x         |
-|    41 | 20000051 | Secure SPI Master Boot Only Supported from Memory-Mapped SPI Devices on SPI2               | x         | x         | x         |
+| No. | ID | Description | Rev 0.1 | Rev 1.0 | Rev 1.2 |
+| - | - | - | - | - | - |
+| 1 | 20000002 | Data Forwarding from Rn/Sn to DAG Register May Fail in Presence of Stalls | x | x | x |
+| 2 | 20000003 | Transactions on SPU and SMPU MMR Regions May Cause Errors | x | x | x |
+| 3 | 20000005 | I12 Register Restrictions when BTB Is Enabled with Software Return Optimization | x | . | . |
+| 4 | 20000006 | Consecutive Type1 Instructions with DM/PM Accesses to the Same Non-L1 Address Can Fail | x | . | . |
+| 5 | 20000007 | Specific Cache Operations Must Be Performed from Critical Code Region to Complete Properly | x | . | . |
+| 6 | 20000009 | IDLE Instruction Cannot Follow within Five Instructions of a Data Cache Access | x | . | . |
+| 7 | 20000010 | DMA Access Conflicts with Data Cache Accesses Cause DMA Failure | x | . | . |
+| 8 | 20000013 | When Data Cache Is Disabled, External Reads Can Cause Instruction Cache Failures | x | . | . |
+| 9 | 20000016 | In SIMD Mode, Loads of ASTATy for Use in Conditional Code Have 5-Cycle Effect Latency | x | . | . |
+| 10 | 20000017 | Parity Error Status Gets Stuck when Parity Error Handler Code Is Not in L1 Memory | x | . | . |
+| 11 | 20000018 | Speculative Read Accesses May Lead to System Hang | x | . | . |
+| 12 | 20000019 | DMC Memory Regions Are Not Fully Accessible As VISA Instruction Memory | x | . | . |
+| 13 | 20000020 | Byte Modifiers in Specific DM/PM Data Load Sequence May Fail when Cache Is Enabled | x | . | . |
+| 14 | 20000021 | L1 Cache Fast Interrupt Mode Feature Not Available | x | . | . |
+| 15 | 20000022 | ASTAT.AZ Cannot Be Used to Determine the Success of an Exclusive Access Instruction | x | . | . |
+| 16 | 20000023 | Short Word SIMD Data Must Be Short Word Aligned in L2 and External Memories | x | . | . |
+| 17 | 20000024 | Consecutive Dual External Memory Accesses May Cause Read Data Corruption | x | . | . |
+| 18 | 20000028 | Full Data Cache Write-Back Does Not Complete Properly | x | . | . |
+| 19 | 20000029 | L1 Cache Performance Degradation when Range-Based Non-Cacheability Feature Is Enabled | x | . | . |
+| 20 | 20000030 | VISA Mode Type3C Read Instructions Following Conditional Writes May Fail | x | . | . |
+| 21 | 20000031 | GP Timer Generates First Interrupt/Trigger One Edge Late in EXTCLK Mode | x | x | x |
+| 22 | 20000032 | System MMR Accesses from L2/External Memory May Fail when Instruction Cache Is Enabled | x | . | . |
+| 23 | 20000033 | EMDMA Burst Mode Cannot Cross 4KB Boundaries in SHARC+ L1 Memory | x | . | . |
+| 24 | 20000034 | IIR Accelerator Save State Operation May Fail | x | . | . |
+| 25 | 20000035 | Instruction Sequences with F0 Register As Compute Destination Cause Pipeline Stalls | x | . | . |
+| 26 | 20000036 | Data Cache Line Fill May Fail if Preceded by Misaligned Data Cache Writethrough Operation | x | . | . |
+| 27 | 20000037 | DMC Read State Machine May Not Be in a Correct State after DMC Initialization | x | x | x |
+| 28 | 20000038 | ADI_ROM_BOOT_CONFIG::errorReturn Field Is Incorrect for ARM-Hosted Boot | x | x | x |
+| 29 | 20000039 | OTP API Does Not Report OTP Errors | x | x | x |
+| 30 | 20000040 | DMC Is Not Reset After PLL Frequency Changes Are Effected via Boot ROM | x | . | . |
+| 31 | 20000041 | Indirect Boot Blocks Not Supported | x | . | . |
+| 32 | 20000042 | ROM Code Does Not Update CGU0_CLKOUTSEL from OTP Memory Values | x | . | . |
+| 33 | 20000043 | Key Unwrapping on the SHARC+ Core Fails when Using ROM API | x | x | x |
+| 34 | 20000044 | Ignore Blocks Are Not Supported in Page Mode for Non-Secure Slave Boot Modes | x | x | x |
+| 35 | 20000045 | SHARC+ Cores Cannot Be Reset Via the RCU by Another Master Core | x | . | . |
+| 36 | 20000046 | TMU Fault and Alert Status Bits Cannot Be Cleared Individually | x | . | . |
+| 37 | 20000047 | MMR Space Protection via SPU Compromised by Reserved Memory Space Aliasing | x | . | . |
+| 38 | 20000048 | CGU0 Lock Write Error Bit Can Be Erroneously Set | x | x | x |
+| 39 | 20000049 | SPI Transmit Collision Error May Be Missed | x | . | . |
+| 40 | 20000050 | SPORT May Erroneously Drive Data Pins During Inactive Channels in Multichannel Mode | x | x | x |
+| 41 | 20000051 | Secure SPI Master Boot Only Supported from Memory-Mapped SPI Devices on SPI2 | x | x | x |
 
 ## Silicon Anomaly List
 
 ## ADSP-SC582/583/584/587/589/ADSP-21583/584/587
 
-|   No. |       ID | Description                                                                             | Rev 0.1   | Rev 1.0   | Rev 1.2   |
-|-------|----------|-----------------------------------------------------------------------------------------|-----------|-----------|-----------|
-|    42 | 20000052 | SPI Master Boot Fails When Block Payload Size Exceeds 65,532 Bytes                      | x         | x         | x         |
-|    43 | 20000053 | Reading Certain PKTE Registers May Return Incorrect Data During Packet Processing       | x         | x         | x         |
-|    44 | 20000054 | SPDIF_RX_TDMCLK_O Signal Cannot Be Routed in the SRU                                    | x         | .         | .         |
-|    45 | 20000055 | ADI_ROM_BOOT_BUFFER Is Not Passed to User Callback Routines                             | x         | .         | .         |
-|    46 | 20000061 | SPI Data Pins Are Driven High in Open-Drain Mode                                        | x         | .         | .         |
-|    47 | 20000062 | Writes to the SPI_SLVSEL Register Do Not Take Effect                                    | x         | x         | x         |
-|    48 | 20000063 | Reads of SPU_SECCHK by Non-Secure Masters Result in an Erroneous Violation Interrupt    | x         | .         | .         |
-|    49 | 20000064 | Misaligned Data Cache Accesses May Affect L1 Parity Functionality                       | x         | .         | .         |
-|    50 | 20000065 | L1 Cache Range-Based Functions Are Supported by Subset of Range Register Pairs          | x         | .         | .         |
-|    51 | 20000066 | SMC Byte Enable Signals Tri-State During SMC Read Operations                            | x         | .         | .         |
-|    52 | 20000067 | DMC Clock Signal May Violate JEDEC Timing Specification in Self-Refresh Mode            | x         | x         | x         |
-|    53 | 20000069 | PCSTK and MODE1STK Loads Do Not Occur If Next Instruction Is L2 or L3 Access            | x         | x         | x         |
-|    54 | 20000070 | Special Programming Sequence for PCIE_PHY_TXDEEMPH/PCIE_PHY_TXSWING Registers           | x         | .         | .         |
-|    55 | 20000072 | Floating-Point Computes Targeting F0 Register Can Cause Pipeline Stalls                 | x         | x         | x         |
-|    56 | 20000073 | DDR Frequency Is Limited to 300 MHz When Using OTP for DMC Programming                  | .         | x         | x         |
-|    57 | 20000074 | Peripheral Interrupt Request for Link Port DMA Is Not Supported                         | x         | x         | x         |
-|    58 | 20000075 | Link Port Cannot Trigger TRU Slaves when Deriving Its Clock from CGU1 Sources           | x         | x         | x         |
-|    59 | 20000076 | SPI Slave Transmit DMA Peripheral Interrupt Is Generated Prematurely                    | x         | x         | x         |
-|    60 | 20000077 | Bit Clear Instructions Affecting IRPTL Register Can Cause Core Hang when Single-Stepped | x         | x         | x         |
-|    61 | 20000078 | Bit-Reversed Addressing Mode May Fail for Non-L1 Addresses                              | x         | x         | x         |
-|    62 | 20000079 | MLB Operation at 3072x Fs and 4096x Fs Is Not Functional                                | x         | x         | x         |
-|    63 | 20000080 | Quad-SPI Master Boot Modes Are Not Functional                                           | x         | x         | x         |
-|    64 | 20000081 | SEC Interrupts Do Not Latch when Aligned with an Explicit Core Write to IRPTL Register  | x         | x         | x         |
-|    65 | 20000082 | Unaligned Half-Word Reads of Non-Cacheable Memory Locations Return Incomplete Data      | x         | x         | x         |
-|    66 | 20000083 | Speculatively Executed Pre-Modify DM Reads Can Cause Processor Malfunction              | x         | x         | x         |
-|    67 | 20000084 | Simultaneous OTP Accesses by Multiple Cores Can Cause Core Hang                         | x         | x         | x         |
-|    68 | 20000087 | Computes Targeting F0 Register Can Cause Pipeline Stalls                                | x         | x         | x         |
-|    69 | 20000089 | ADI_ROM_BOOT_CONFIG::errorReturn Field Is Incorrect for SHARC+-Hosted Boot              | x         | .         | .         |
-|    70 | 20000090 | Single-Ended Clock/DQS Measurements May Violate JESD79-3E/-2E Vix and VSWING Specs      | x         | x         | x         |
-|    71 | 20000091 | Accesses to DMC_CPHY_CTL Register Do Not Function As Expected                           | x         | x         | x         |
-|    72 | 20000093 | Power-Up Sequencing May Cause Pins to Be Unexpectedly Driven                            | x         | x         | .         |
-|    73 | 20000094 | SPDIF Receiver Output Clock Is Unreliable                                               | .         | x         | x         |
-|    74 | 20000096 | Type 18a USTAT Instructions Fail When Following Specific Code Sequence                  | x         | x         | x         |
-|    75 | 20000101 | SMPU Hang when Exclusive Read Arrives While Non-Exclusive Write Is Pending              | x         | x         | x         |
-|    76 | 20000108 | Factory Serial Number Cannot Be Read When Device Is Locked                              | x         | x         | x         |
-|    77 | 20000123 | Boot failure with Ignore Block in Page Mode                                             | x         | x         | x         |
+| No. | ID | Description | Rev 0.1 | Rev 1.0 | Rev 1.2 |
+| - | - | - | - | - | - |
+| 42 | 20000052 | SPI Master Boot Fails When Block Payload Size Exceeds 65,532 Bytes | x | x | x |
+| 43 | 20000053 | Reading Certain PKTE Registers May Return Incorrect Data During Packet Processing | x | x | x |
+| 44 | 20000054 | SPDIF_RX_TDMCLK_O Signal Cannot Be Routed in the SRU | x | . | . |
+| 45 | 20000055 | ADI_ROM_BOOT_BUFFER Is Not Passed to User Callback Routines | x | . | . |
+| 46 | 20000061 | SPI Data Pins Are Driven High in Open-Drain Mode | x | . | . |
+| 47 | 20000062 | Writes to the SPI_SLVSEL Register Do Not Take Effect | x | x | x |
+| 48 | 20000063 | Reads of SPU_SECCHK by Non-Secure Masters Result in an Erroneous Violation Interrupt | x | . | . |
+| 49 | 20000064 | Misaligned Data Cache Accesses May Affect L1 Parity Functionality | x | . | . |
+| 50 | 20000065 | L1 Cache Range-Based Functions Are Supported by Subset of Range Register Pairs | x | . | . |
+| 51 | 20000066 | SMC Byte Enable Signals Tri-State During SMC Read Operations | x | . | . |
+| 52 | 20000067 | DMC Clock Signal May Violate JEDEC Timing Specification in Self-Refresh Mode | x | x | x |
+| 53 | 20000069 | PCSTK and MODE1STK Loads Do Not Occur If Next Instruction Is L2 or L3 Access | x | x | x |
+| 54 | 20000070 | Special Programming Sequence for PCIE_PHY_TXDEEMPH/PCIE_PHY_TXSWING Registers | x | . | . |
+| 55 | 20000072 | Floating-Point Computes Targeting F0 Register Can Cause Pipeline Stalls | x | x | x |
+| 56 | 20000073 | DDR Frequency Is Limited to 300 MHz When Using OTP for DMC Programming | . | x | x |
+| 57 | 20000074 | Peripheral Interrupt Request for Link Port DMA Is Not Supported | x | x | x |
+| 58 | 20000075 | Link Port Cannot Trigger TRU Slaves when Deriving Its Clock from CGU1 Sources | x | x | x |
+| 59 | 20000076 | SPI Slave Transmit DMA Peripheral Interrupt Is Generated Prematurely | x | x | x |
+| 60 | 20000077 | Bit Clear Instructions Affecting IRPTL Register Can Cause Core Hang when Single-Stepped | x | x | x |
+| 61 | 20000078 | Bit-Reversed Addressing Mode May Fail for Non-L1 Addresses | x | x | x |
+| 62 | 20000079 | MLB Operation at 3072x Fs and 4096x Fs Is Not Functional | x | x | x |
+| 63 | 20000080 | Quad-SPI Master Boot Modes Are Not Functional | x | x | x |
+| 64 | 20000081 | SEC Interrupts Do Not Latch when Aligned with an Explicit Core Write to IRPTL Register | x | x | x |
+| 65 | 20000082 | Unaligned Half-Word Reads of Non-Cacheable Memory Locations Return Incomplete Data | x | x | x |
+| 66 | 20000083 | Speculatively Executed Pre-Modify DM Reads Can Cause Processor Malfunction | x | x | x |
+| 67 | 20000084 | Simultaneous OTP Accesses by Multiple Cores Can Cause Core Hang | x | x | x |
+| 68 | 20000087 | Computes Targeting F0 Register Can Cause Pipeline Stalls | x | x | x |
+| 69 | 20000089 | ADI_ROM_BOOT_CONFIG::errorReturn Field Is Incorrect for SHARC+-Hosted Boot | x | . | . |
+| 70 | 20000090 | Single-Ended Clock/DQS Measurements May Violate JESD79-3E/-2E Vix and VSWING Specs | x | x | x |
+| 71 | 20000091 | Accesses to DMC_CPHY_CTL Register Do Not Function As Expected | x | x | x |
+| 72 | 20000093 | Power-Up Sequencing May Cause Pins to Be Unexpectedly Driven | x | x | . |
+| 73 | 20000094 | SPDIF Receiver Output Clock Is Unreliable | . | x | x |
+| 74 | 20000096 | Type 18a USTAT Instructions Fail When Following Specific Code Sequence | x | x | x |
+| 75 | 20000101 | SMPU Hang when Exclusive Read Arrives While Non-Exclusive Write Is Pending | x | x | x |
+| 76 | 20000108 | Factory Serial Number Cannot Be Read When Device Is Locked | x | x | x |
+| 77 | 20000123 | Boot failure with Ignore Block in Page Mode | x | x | x |
 
 Key: x = anomaly exists in revision
 
@@ -1219,12 +1219,12 @@ None of the six range register pairs available for use with the L1 cache range-b
 
 For each range-based function listed below, use only the identified range register pairs:
 
-| Range-Based Function                           | Valid Range Register Pairs   |
-|------------------------------------------------|------------------------------|
-| Write Back Invalidation Range                  | 0 only                       |
-| Locking Range for Data (DM and PM) Cache       | 1, 2, or 3                   |
-| Non-Cacheable Range for Data (DM and PM) Cache | 2, 3, 4, or 5                |
-| Write Through Range                            | 4 or 5                       |
+| Range-Based Function | Valid Range Register Pairs |
+| - | - |
+| Write Back Invalidation Range | 0 only |
+| Locking Range for Data (DM and PM) Cache | 1, 2, or 3 |
+| Non-Cacheable Range for Data (DM and PM) Cache | 2, 3, 4, or 5 |
+| Write Through Range | 4 or 5 |
 
 ## APPLIES TO REVISION(S):
 
@@ -1791,9 +1791,9 @@ The Factory Serial Number (FSN) in the One-Time Programmable (OTP) memory space 
 
 Prior to locking the device, application software must first read the FSN from OTP space and store it to OTP memory that can be accessed on a locked device, such as the General Purpose region described in the following table:
 
-| Name              | Byte Address      |   Size (Bits) |
-|-------------------|-------------------|---------------|
-| General Purpose 1 | 0x300 + 0 - 0x33C |           512 |
+| Name | Byte Address | Size (Bits) |
+| - | - | - |
+| General Purpose 1 | 0x300 + 0 - 0x33C | 512 |
 
 ## APPLIES TO REVISION(S):
 

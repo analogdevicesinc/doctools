@@ -30,8 +30,8 @@ Three High-Current Op Amps (±180mA)
 
 ## Ordering Information
 
-| PART          | TEMP RANGE    | IC PACKAGE       |
-|---------------|---------------|------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8784EVKIT+ | 0°C to +70°C* | 40 Thin QFN-EP** |
 
 *This limited temperature range applies to the EV kit PCB only.
@@ -42,60 +42,60 @@ The MAX8784 IC temperature range is -40°C to +85°C.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| C1, C2        |     2 | 10µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J106M   |
-| C3, C4        |     2 | 10µF ±20%, 16V X5R ceramic capacitors (1206) TDK C3216X5R1C106M    |
-| C5            |     1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J105K     |
-| C6            |     0 | Not installed, capacitor (0402)                                    |
-| C7            |     1 | 330pF ±10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H331K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 10µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J106M |
+| C3, C4 | 2 | 10µF ±20%, 16V X5R ceramic capacitors (1206) TDK C3216X5R1C106M |
+| C5 | 1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J105K |
+| C6 | 0 | Not installed, capacitor (0402) |
+| C7 | 1 | 330pF ±10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H331K |
 
 1
 
 ## MAX8784 Evaluation Kit
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                       |
-|-------------------|-------|-------------------------------------------------------------------|
-| C8                |     1 | 0.01µF ±10%, 10V X5R ceramic capacitor (0402) TDK C1005X5R1A103K  |
-| C9, C13, C14, C15 |     4 | 0.1µF ±10%, 25V X5R ceramic capacitors (0402) TDK C1005X5R1E104K  |
-| C10               |     1 | 0.22µF ±10%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J224K |
-| C11, C16          |     2 | 1µF ±10%, 50V X7R ceramic capacitors (1206) TDK C3216X7R1H105K    |
-| C12               |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K   |
-| C17               |     1 | 1500pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H152K  |
-| D1                |     1 | 3A,30V Schottky diode (M-Flat) ToshibaCMS02(TE12L, Q)             |
-| D2                |     1 | 220mA, 100V dual diode (SOT23) Fairchild MMBD4148SE               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C8 | 1 | 0.01µF ±10%, 10V X5R ceramic capacitor (0402) TDK C1005X5R1A103K |
+| C9, C13, C14, C15 | 4 | 0.1µF ±10%, 25V X5R ceramic capacitors (0402) TDK C1005X5R1E104K |
+| C10 | 1 | 0.22µF ±10%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J224K |
+| C11, C16 | 2 | 1µF ±10%, 50V X7R ceramic capacitors (1206) TDK C3216X7R1H105K |
+| C12 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K |
+| C17 | 1 | 1500pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H152K |
+| D1 | 1 | 3A,30V Schottky diode (M-Flat) ToshibaCMS02(TE12L, Q) |
+| D2 | 1 | 220mA, 100V dual diode (SOT23) Fairchild MMBD4148SE |
 
 ## Component List (continued)
 
-| DESIGNATION        |   QTY | DESCRIPTION                                         |
-|--------------------|-------|-----------------------------------------------------|
-| JU1, JU2, JU4, JU5 |     4 | 2-pin headers                                       |
-| JU3                |     1 | 3-pin header                                        |
-| L1                 |     1 | 3µH, 3A DC inductor Sumida CDRH6D28-3R0             |
-| R1                 |     1 | 205k Ω ±1% resistor (0603)                          |
-| R2, R4, R5         |     3 | 20k Ω ±1% resistors (0603)                          |
-| R3                 |     1 | 432k Ω ±1% resistor (0603)                          |
-| R6                 |     1 | 187k Ω ±1% resistor (0603)                          |
-| R7-R12             |     6 | 10k Ω ±5% resistors (0603)                          |
-| R13, R17, R18      |     3 | 100k Ω ±5% resistors (0603)                         |
-| R14, R15           |     0 | Not installed, resistors-short (PC trace) (0603)    |
-| R16                |     1 | 100k Ω ±5% resistor (0402)                          |
-| R19                |     1 | 1k Ω ±5% resistor (0603)                            |
-| R20                |     0 | Not installed, resistor-short (PC trace) (0402)     |
-| R21                |     1 | 82k Ω ±5% resistor (0603)                           |
-| U1                 |     1 | MAX8784ETL+ (40-pin Thin QFN-EP, 5mm x 5mm x 0.8mm) |
-| -                  |     1 | PCB: MAX8784 Evaluation Kit+                        |
-| -                  |     5 | Shunts                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2, JU4, JU5 | 4 | 2-pin headers |
+| JU3 | 1 | 3-pin header |
+| L1 | 1 | 3µH, 3A DC inductor Sumida CDRH6D28-3R0 |
+| R1 | 1 | 205k Ω ±1% resistor (0603) |
+| R2, R4, R5 | 3 | 20k Ω ±1% resistors (0603) |
+| R3 | 1 | 432k Ω ±1% resistor (0603) |
+| R6 | 1 | 187k Ω ±1% resistor (0603) |
+| R7-R12 | 6 | 10k Ω ±5% resistors (0603) |
+| R13, R17, R18 | 3 | 100k Ω ±5% resistors (0603) |
+| R14, R15 | 0 | Not installed, resistors-short (PC trace) (0603) |
+| R16 | 1 | 100k Ω ±5% resistor (0402) |
+| R19 | 1 | 1k Ω ±5% resistor (0603) |
+| R20 | 0 | Not installed, resistor-short (PC trace) (0402) |
+| R21 | 1 | 82k Ω ±5% resistor (0603) |
+| U1 | 1 | MAX8784ETL+ (40-pin Thin QFN-EP, 5mm x 5mm x 0.8mm) |
+| - | 1 | PCB: MAX8784 Evaluation Kit+ |
+| - | 5 | Shunts |
 
 ## Component Suppliers
 
-| SUPPLIER                                    | PHONE        | WEBSITE               |
-|---------------------------------------------|--------------|-----------------------|
-| Fairchild Semiconductor                     | 888-522-5372 | www.fairchildsemi.com |
-| Murata Mfg. Co., Ltd.                       | 770-436-1300 | www.murata.com        |
-| Sumida Corp.                                | 847-545-6700 | www.sumida.com        |
-| TDK Corp.                                   | 847-803-6100 | www.component.tdk.com |
-| Toshiba America Electronic Components, Inc. | 949-455-2000 | www.toshiba.com/taec  |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Toshiba America Electronic Components, Inc. | 949-455-2000 | www.toshiba.com/taec |
 
 Note:
 
@@ -166,19 +166,19 @@ Jumper JU1 controls the shutdown pin ( SHDN )  of  the MAX8784 IC. The shutdown 
 
 ## Table 1. JU1 Jumper Selection ( SHDN )
 
-| SHUNT POSITION                                         | SHDN PIN CONNECTED TO      | EV KIT FUNCTION                                               |
-|--------------------------------------------------------|----------------------------|---------------------------------------------------------------|
-| Installed*                                             | VIN                        | Enabled                                                       |
-| Not installed                                          | GND (through resistor R17) | Shutdown mode                                                 |
-| None (external logic controller connected to SHDN pad) | External logic controller  | SHDN driven by external logic controller. SHDN is active-low. |
+| SHUNT POSITION | SHDN PIN CONNECTED TO | EV KIT FUNCTION |
+| - | - | - |
+| Installed* | VIN | Enabled |
+| Not installed | GND (through resistor R17) | Shutdown mode |
+| None (external logic controller connected to SHDN pad) | External logic controller | SHDN driven by external logic controller. SHDN is active-low. |
 
 Table 2. JU2 Jumper Selection (CTL)
 
-| SHUNT POSITION                                        | CTL PIN CONNECTED TO       | HIGH-VOLTAGE SWITCH CONFIGURATION                                                                                     |
-|-------------------------------------------------------|----------------------------|-----------------------------------------------------------------------------------------------------------------------|
-| Installed                                             | VIN                        | GON pin connected to POUT pin GON pin disconnected from DRN pin                                                       |
-| Not installed*                                        | GND (through resistor R18) | GON pin connected to DRN pin GON pin disconnected from POUT pin                                                       |
-| None (external logic controller connected to CTL pad) | External logic controller  | CTL driven by external logic controller CTL high: GON pin connected to POUT pin CTL low: GON pin connected to DRN pin |
+| SHUNT POSITION | CTL PIN CONNECTED TO | HIGH-VOLTAGE SWITCH CONFIGURATION |
+| - | - | - |
+| Installed | VIN | GON pin connected to POUT pin GON pin disconnected from DRN pin |
+| Not installed* | GND (through resistor R18) | GON pin connected to DRN pin GON pin disconnected from POUT pin |
+| None (external logic controller connected to CTL pad) | External logic controller | CTL driven by external logic controller CTL high: GON pin connected to POUT pin CTL low: GON pin connected to DRN pin |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -192,10 +192,10 @@ The MAX8784 EV kit features a method to configure the VGON discharge path using 
 
 Table 3. JU3 Jumper Selection (DRN)
 
-| SHUNT POSITION   | DRN PIN CONNECTED TO        | GON DISCHARGE TOWARD   |
-|------------------|-----------------------------|------------------------|
-| 1-2*             | AVDD (through resistor R19) | AVDD                   |
-| 2-3              | PGND (through resistor R19) | PGND                   |
+| SHUNT POSITION | DRN PIN CONNECTED TO | GON DISCHARGE TOWARD |
+| - | - | - |
+| 1-2* | AVDD (through resistor R19) | AVDD |
+| 2-3 | PGND (through resistor R19) | PGND |
 
 <!-- image -->
 
@@ -205,10 +205,10 @@ The MAX8784 EV kit features a capacitive dummy load of 1500pF (C17) at the VGON 
 
 ## Table 4. JU4 Jumper Selection (Dummy Load)
 
-| SHUNT POSITION   | VGON                 | EV KIT FUNCTION   |
-|------------------|----------------------|-------------------|
-| Installed        | Connected to C17     | Testing mode      |
-| Not installed*   | Not connected to C17 | Normal operation  |
+| SHUNT POSITION | VGON | EV KIT FUNCTION |
+| - | - | - |
+| Installed | Connected to C17 | Testing mode |
+| Not installed* | Not connected to C17 | Normal operation |
 
 ## High-Voltage Stress Mode (HVS)
 
@@ -216,10 +216,10 @@ The MAX8784 EV kit features an option to increase the output voltage of the step
 
 Table 5. JU5 Jumper Selection (HVS)
 
-| SHUNT POSITION   | HVS PIN CONNECTED TO       | OPERATING MODE            |
-|------------------|----------------------------|---------------------------|
-| Installed        | VIN                        | High-voltage- stress mode |
-| Not installed*   | GND (through resistor R13) | Normal mode               |
+| SHUNT POSITION | HVS PIN CONNECTED TO | OPERATING MODE |
+| - | - | - |
+| Installed | VIN | High-voltage- stress mode |
+| Not installed* | GND (through resistor R13) | Normal mode |
 
 <!-- image -->
 

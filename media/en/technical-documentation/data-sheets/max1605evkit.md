@@ -9,21 +9,21 @@ The MAX1605 EV kit demonstrates low quiescent current and high efficiency up to 
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| C1            |     1 | 0.1µF, 16V, X7R ceramic cap (0603) Taiyo Yuden EMK107BJ104KA        |
-| C2, C3        |     2 | 1.0µF, 25V, X7R ceramic caps (1206) Taiyo Yuden TMK316BJ105KL       |
-| C4            |     1 | 10pF, 50V ceramic cap (0603) Taiyo Yuden UMK107CG100DZ              |
-| D1            |     1 | 500mA, 30V Schottky diode (SOD-123) Nihon EP05Q03L or Toshiba CRS02 |
-| L1            |     1 | 10µH, 700mA inductor Sumida CR32-100                                |
-| R1            |     1 | 2.2M Ω ± 1% resistor (0805)                                         |
-| R2            |     1 | 165k Ω ± 1% resistor (0805)                                         |
-| U1            |     1 | MAX1605EUT (6-pin SOT23)                                            |
-| JU1, JU2      |     2 | 3-pin headers                                                       |
-| None          |     2 | Shunts (JU1, JU2)                                                   |
-| None          |     1 | MAX1605 PC board                                                    |
-| None          |     1 | MAX1605 data sheet                                                  |
-| None          |     1 | MAX1605 EV kit data sheet                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF, 16V, X7R ceramic cap (0603) Taiyo Yuden EMK107BJ104KA |
+| C2, C3 | 2 | 1.0µF, 25V, X7R ceramic caps (1206) Taiyo Yuden TMK316BJ105KL |
+| C4 | 1 | 10pF, 50V ceramic cap (0603) Taiyo Yuden UMK107CG100DZ |
+| D1 | 1 | 500mA, 30V Schottky diode (SOD-123) Nihon EP05Q03L or Toshiba CRS02 |
+| L1 | 1 | 10µH, 700mA inductor Sumida CR32-100 |
+| R1 | 1 | 2.2M Ω ± 1% resistor (0805) |
+| R2 | 1 | 165k Ω ± 1% resistor (0805) |
+| U1 | 1 | MAX1605EUT (6-pin SOT23) |
+| JU1, JU2 | 2 | 3-pin headers |
+| None | 2 | Shunts (JU1, JU2) |
+| None | 1 | MAX1605 PC board |
+| None | 1 | MAX1605 data sheet |
+| None | 1 | MAX1605 EV kit data sheet |
 
 <!-- image -->
 
@@ -44,18 +44,18 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE      | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX1605EVKIT | 0 ° C to +70 ° C | 6 SOT23-6    |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1605EVKIT | 0 ° C to +70 ° C | 6 SOT23-6 |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
-| Nihon USA   | 661-867-2555 | 661-867-2698 |
-| Sumida      | 847-956-0666 | 847-956-0702 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Nihon USA | 661-867-2555 | 661-867-2698 |
+| Sumida | 847-956-0666 | 847-956-0702 |
 | Taiyo Yuden | 408-573-4150 | 408-573-4159 |
-| Toshiba     | 949-455-2000 | 949-859-3963 |
+| Toshiba | 949-455-2000 | 949-859-3963 |
 
 Note: Please indicate that you are using the MAX1605 when contacting these component suppliers.
 
@@ -100,10 +100,10 @@ The MAX1605 EV kit features a shutdown mode that reduces the MAX1605 shutdown cu
 
 Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | SHDN PIN         | MAX1605 OUTPUT                                |
-|------------------|------------------|-----------------------------------------------|
-| 1 and 2          | Connected to VIN | MAX1605 enabled, V OUT = +18V (as configured) |
-| 2 and 3          | Connected to GND | Shutdown mode, V OUT = V IN - V DIODE         |
+| SHUNT LOCATION | SHDN PIN | MAX1605 OUTPUT |
+| - | - | - |
+| 1 and 2 | Connected to VIN | MAX1605 enabled, V OUT = +18V (as configured) |
+| 2 and 3 | Connected to GND | Shutdown mode, V OUT = V IN - V DIODE |
 
 ## Inductor Current Limit
 
@@ -113,11 +113,11 @@ The 3-pin jumper, JU2 selects the inductor current limit for  the  MAX1605 EV ki
 
 ## Table 2. Jumper JU2 Function
 
-| SHUNT LOCATION   | LIM PIN          | INDUCTOR CURRENT LIMIT   |
-|------------------|------------------|--------------------------|
-| 1 and 2          | Connected to VCC | 500mA                    |
-| 2 and 3          | Connected to GND | 125mA                    |
-| None             | Floating         | 250mA                    |
+| SHUNT LOCATION | LIM PIN | INDUCTOR CURRENT LIMIT |
+| - | - | - |
+| 1 and 2 | Connected to VCC | 500mA |
+| 2 and 3 | Connected to GND | 125mA |
+| None | Floating | 250mA |
 
 ## Evaluating Other Output Voltages
 

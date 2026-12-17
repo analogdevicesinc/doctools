@@ -17,18 +17,18 @@ The MAX211E/MAX213E/MAX241E are available in 28-pin SO and SSOP packages. The MA
 
 ## Selector Guide
 
-|   PART |   NO. OF RS-232 DRIVERS |   NO. OF RS-232 RECEIVERS | RECEIVERS ACTIVE IN SHUTDOWN   | NO. OF EXTERNAL CAPACITORS (μF)   | LOW-POWER SHUTDOWN   | TTL TRI- STATE   |
-|--------|-------------------------|---------------------------|--------------------------------|-----------------------------------|----------------------|------------------|
-|      2 |                       2 |                         0 | 4 (0.1)                        | No                                | No                   | MAX202E          |
-|      2 |                       2 |                         0 | None                           | No                                | No                   | MAX203E          |
-|      5 |                       5 |                         0 | None                           | Yes                               | Yes                  | MAX205E          |
-|      4 |                       3 |                         0 | 4 (0.1)                        | Yes                               | Yes                  | MAX206E          |
-|      5 |                       3 |                         0 | 4 (0.1)                        | No                                | No                   | MAX207E          |
-|      4 |                       4 |                         0 | 4 (0.1)                        | No                                | No                   | MAX208E          |
-|      4 |                       5 |                         0 | 4 (0.1)                        | Yes                               | Yes                  | MAX211E          |
-|      4 |                       5 |                         2 | 4 (0.1)                        | Yes                               | Yes                  | MAX213E          |
-|      2 |                       2 |                         0 | 4 (1)                          | No                                | No                   | MAX232E          |
-|      4 |                       5 |                         0 | 4 (1)                          | Yes                               | Yes                  | MAX241E          |
+| PART | NO. OF RS-232 DRIVERS | NO. OF RS-232 RECEIVERS | RECEIVERS ACTIVE IN SHUTDOWN | NO. OF EXTERNAL CAPACITORS (μF) | LOW-POWER SHUTDOWN | TTL TRI- STATE |
+| - | - | - | - | - | - | - |
+| 2 | 2 | 0 | 4 (0.1) | No | No | MAX202E |
+| 2 | 2 | 0 | None | No | No | MAX203E |
+| 5 | 5 | 0 | None | Yes | Yes | MAX205E |
+| 4 | 3 | 0 | 4 (0.1) | Yes | Yes | MAX206E |
+| 5 | 3 | 0 | 4 (0.1) | No | No | MAX207E |
+| 4 | 4 | 0 | 4 (0.1) | No | No | MAX208E |
+| 4 | 5 | 0 | 4 (0.1) | Yes | Yes | MAX211E |
+| 4 | 5 | 2 | 4 (0.1) | Yes | Yes | MAX213E |
+| 2 | 2 | 0 | 4 (1) | No | No | MAX232E |
+| 4 | 5 | 0 | 4 (1) | Yes | Yes | MAX241E |
 
 19-0175; Rev 8; 1/21
 
@@ -59,10 +59,10 @@ Click here to ask an associate for production status of specific part numbers.
 
 ## Ordering Information
 
-| PART        | TEMP RANGE   | PIN-PACKAGE    |
-|-------------|--------------|----------------|
+| PART | TEMP RANGE | PIN-PACKAGE |
+| - | - | - |
 | MAX202E CPE | 0°C to +70°C | 16 Plastic DIP |
-| MAX202ECSE  | 0°C to +70°C | 16 Narrow SO   |
+| MAX202ECSE | 0°C to +70°C | 16 Narrow SO |
 
 Ordering Information continued at end of data sheet.
 
@@ -74,39 +74,39 @@ AutoShutdown and UCSP are trademarks of Maxim Integrated Products, Inc.
 
 ## Absolute Maximum Ratings
 
-| V CC ..........................................................................-0.3V to +6V   |
-|-----------------------------------------------------------------------------------------------|
-| V+.............................................................. (V CC - 0.3V) to +14V        |
-| V- ..........................................................................-14V to +0.3V    |
-| Input Voltages                                                                                |
-| T_IN......................................................... -0.3V to (V+ + 0.3V)            |
-| R_IN.................................................................................±30V     |
-| Output Voltages                                                                               |
-| T_OUT............................................. (V- - 0.3V) to (V+ + 0.3V)                 |
-| R_OUT.................................................. -0.3V to (V CC + 0.3V)                |
-| Short-Circuit Duration, T_OUT..................................Continuous                     |
-| Continuous Power Dissipation (T A = +70°C)                                                    |
-| 16-Pin Plastic DIP (derate 10.53mW/°C above +70°C) ... 842mW                                  |
-| 16-Pin Narrow SO (derate 8.70mW/°C above +70°C) ..... 696mW                                   |
-| 16-Pin Wide SO (derate 9.52mW/°C above +70°C) ... 762mW                                       |
-| 16-Pin TSSOP (derate 9.4mW/°C above +70°C) ........ 755mW                                     |
+| V CC ..........................................................................-0.3V to +6V |
+| - |
+| V+.............................................................. (V CC - 0.3V) to +14V |
+| V- ..........................................................................-14V to +0.3V |
+| Input Voltages |
+| T_IN......................................................... -0.3V to (V+ + 0.3V) |
+| R_IN.................................................................................±30V |
+| Output Voltages |
+| T_OUT............................................. (V- - 0.3V) to (V+ + 0.3V) |
+| R_OUT.................................................. -0.3V to (V CC + 0.3V) |
+| Short-Circuit Duration, T_OUT..................................Continuous |
+| Continuous Power Dissipation (T A = +70°C) |
+| 16-Pin Plastic DIP (derate 10.53mW/°C above +70°C) ... 842mW |
+| 16-Pin Narrow SO (derate 8.70mW/°C above +70°C) ..... 696mW |
+| 16-Pin Wide SO (derate 9.52mW/°C above +70°C) ... 762mW |
+| 16-Pin TSSOP (derate 9.4mW/°C above +70°C) ........ 755mW |
 
 ## ±15kV ESD-Protected, 5V RS-232 Transceivers
 
-| 20-Pin Plastic DIP (derate 11.11mW/°C above +70°C) ..... 889mW 20-Pin SO (derate 10.00mW/°C above +70°C) ........... 800mW   |
-|------------------------------------------------------------------------------------------------------------------------------|
-| 24-Pin Narrow Plastic DIP                                                                                                    |
-| (derate 13.33mW/°C above +70°C) .............................. 1.07W                                                         |
-| 24-Pin Wide Plastic DIP                                                                                                      |
-| (derate 14.29mW/°C above +70°C) .............................. 1.14W                                                         |
-| 24-Pin SO (derate 11.76mW/°C above +70°C) ........... 941mW                                                                  |
-| 24-Pin SSOP (derate 8.00mW/°C above +70°C) ........ 640mW                                                                    |
-| 28-Pin SO (derate 12.50mW/°C above +70°C) .................. 1W                                                              |
-| 28-Pin SSOP (derate 9.52mW/°C above +70°C) ........ 762mW                                                                    |
-| Operating Temperature Ranges MAX2_ _EC_ _...................................................0°C to +70°C                     |
-| MAX2_ _EE_ _............................................... -40°C to +85°C                                                   |
-| Storage Temperature Range..............................65°C to +165°C                                                        |
-| Lead Temperature (soldering, 10s) .................................+300°C                                                    |
+| 20-Pin Plastic DIP (derate 11.11mW/°C above +70°C) ..... 889mW 20-Pin SO (derate 10.00mW/°C above +70°C) ........... 800mW |
+| - |
+| 24-Pin Narrow Plastic DIP |
+| (derate 13.33mW/°C above +70°C) .............................. 1.07W |
+| 24-Pin Wide Plastic DIP |
+| (derate 14.29mW/°C above +70°C) .............................. 1.14W |
+| 24-Pin SO (derate 11.76mW/°C above +70°C) ........... 941mW |
+| 24-Pin SSOP (derate 8.00mW/°C above +70°C) ........ 640mW |
+| 28-Pin SO (derate 12.50mW/°C above +70°C) .................. 1W |
+| 28-Pin SSOP (derate 9.52mW/°C above +70°C) ........ 762mW |
+| Operating Temperature Ranges MAX2_ _EC_ _...................................................0°C to +70°C |
+| MAX2_ _EE_ _............................................... -40°C to +85°C |
+| Storage Temperature Range..............................65°C to +165°C |
+| Lead Temperature (soldering, 10s) .................................+300°C |
 
 Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanent damage to the device. These are stress ratings only, and functional operation of the device at these or any other conditions beyond those indicated in the operational sections of the specifications is not implied. Exposure to absolute maximum rating conditions for extended periods may affect device reliability.
 
@@ -114,26 +114,26 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (V CC  = +5V ±10% for MAX202E/206E/208E/211E/213E/232E/241E; V CC = +5V ±5% for MAX203E/205E/207E; C1-C4 = 0.1μF for MAX202E/206E/207E/208E/211E/213E; C1-C4 = 1μF for MAX232E/241E; T A  = T MIN  to T MAX ; unless otherwise noted. Typical values are at T A = +25°C.)
 
-| PARAMETER               | SYMBOL             |                                                                                         | CONDITIONS                                                                              | MIN                | TYP                | MAX                | UNITS              |
-|-------------------------|--------------------|-----------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|--------------------|--------------------|--------------------|--------------------|
-| DC CHARACTERISTICS      | DC CHARACTERISTICS | DC CHARACTERISTICS                                                                      | DC CHARACTERISTICS                                                                      | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS |
-| V CC Supply Current     | I CC               |                                                                                         | MAX202E/203E                                                                            |                    | 8                  | 15                 | mA                 |
-| V CC Supply Current     |                    |                                                                                         | MAX205E-208E                                                                            |                    | 11                 | 20                 | mA                 |
-| V CC Supply Current     |                    |                                                                                         | MAX211E/213E                                                                            |                    | 14                 | 20                 | mA                 |
-| V CC Supply Current     |                    |                                                                                         | MAX232E                                                                                 |                    | 5                  | 10                 | mA                 |
-| V CC Supply Current     |                    |                                                                                         | MAX241E                                                                                 |                    | 7                  | 15                 | mA                 |
-| Shutdown Supply Current |                    |                                                                                         | MAX205E/206E                                                                            |                    | 1                  | 10                 | μA                 |
-| Shutdown Supply Current |                    |                                                                                         | MAX211E/241E                                                                            |                    | 1                  | 10                 | μA                 |
-| Shutdown Supply Current |                    |                                                                                         | MAX213E                                                                                 |                    | 15                 | 50                 | μA                 |
-| LOGIC                   | LOGIC              | LOGIC                                                                                   | LOGIC                                                                                   | LOGIC              | LOGIC              | LOGIC              | LOGIC              |
-| Input Pullup Current    |                    | T_IN = 0V (MAX205E-208E/211E/213E/241E)                                                 | T_IN = 0V (MAX205E-208E/211E/213E/241E)                                                 |                    | 15                 | 200                | μA                 |
-| Input Leakage Current   |                    | T_IN = 0V to V CC (MAX202E/203E/232E)                                                   | T_IN = 0V to V CC (MAX202E/203E/232E)                                                   |                    |                    | ±10                | μA                 |
-| Input Threshold Low     | V IL               | T_IN; EN, SHDN (MAX213E) or EN , SHDN (MAX205E-208E/211E/241E)                          | T_IN; EN, SHDN (MAX213E) or EN , SHDN (MAX205E-208E/211E/241E)                          |                    |                    | 0.8                | V                  |
-| Input Threshold High    | V                  | T_IN                                                                                    | T_IN                                                                                    | 2.0                |                    |                    | V                  |
-| Input Threshold High    | IH                 | EN, SHDN (MAX213E) or EN , SHDN (MAX205E-208E/211E/241E)                                | EN, SHDN (MAX213E) or EN , SHDN (MAX205E-208E/211E/241E)                                | 2.4                |                    |                    | V                  |
-| Output-Voltage Low      | V OL               | R_OUT; I OUT = 3.2mA (MAX202E/203E/232E) or I OUT = 1.6mA (MAX205E/208E/211E/213E/241E) | R_OUT; I OUT = 3.2mA (MAX202E/203E/232E) or I OUT = 1.6mA (MAX205E/208E/211E/213E/241E) |                    |                    | 0.4                | V                  |
-| Output-Voltage High     | V OH               | R_OUT; I OUT = -1.0mA                                                                   | R_OUT; I OUT = -1.0mA                                                                   | 3.5                | V CC - 0.4         |                    | V                  |
-| Output Leakage Current  |                    | EN = V CC , EN = 0V, 0V ≤ R OUT ≤ V CC , MAX205E-208E/211E/213E/241E outputs disabled   | EN = V CC , EN = 0V, 0V ≤ R OUT ≤ V CC , MAX205E-208E/211E/213E/241E outputs disabled   |                    | ±0.05              | ±10                | μA                 |
+| PARAMETER | SYMBOL |  | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS |
+| V CC Supply Current | I CC |  | MAX202E/203E |  | 8 | 15 | mA |
+| V CC Supply Current |  |  | MAX205E-208E |  | 11 | 20 | mA |
+| V CC Supply Current |  |  | MAX211E/213E |  | 14 | 20 | mA |
+| V CC Supply Current |  |  | MAX232E |  | 5 | 10 | mA |
+| V CC Supply Current |  |  | MAX241E |  | 7 | 15 | mA |
+| Shutdown Supply Current |  |  | MAX205E/206E |  | 1 | 10 | μA |
+| Shutdown Supply Current |  |  | MAX211E/241E |  | 1 | 10 | μA |
+| Shutdown Supply Current |  |  | MAX213E |  | 15 | 50 | μA |
+| LOGIC | LOGIC | LOGIC | LOGIC | LOGIC | LOGIC | LOGIC | LOGIC |
+| Input Pullup Current |  | T_IN = 0V (MAX205E-208E/211E/213E/241E) | T_IN = 0V (MAX205E-208E/211E/213E/241E) |  | 15 | 200 | μA |
+| Input Leakage Current |  | T_IN = 0V to V CC (MAX202E/203E/232E) | T_IN = 0V to V CC (MAX202E/203E/232E) |  |  | ±10 | μA |
+| Input Threshold Low | V IL | T_IN; EN, SHDN (MAX213E) or EN , SHDN (MAX205E-208E/211E/241E) | T_IN; EN, SHDN (MAX213E) or EN , SHDN (MAX205E-208E/211E/241E) |  |  | 0.8 | V |
+| Input Threshold High | V | T_IN | T_IN | 2.0 |  |  | V |
+| Input Threshold High | IH | EN, SHDN (MAX213E) or EN , SHDN (MAX205E-208E/211E/241E) | EN, SHDN (MAX213E) or EN , SHDN (MAX205E-208E/211E/241E) | 2.4 |  |  | V |
+| Output-Voltage Low | V OL | R_OUT; I OUT = 3.2mA (MAX202E/203E/232E) or I OUT = 1.6mA (MAX205E/208E/211E/213E/241E) | R_OUT; I OUT = 3.2mA (MAX202E/203E/232E) or I OUT = 1.6mA (MAX205E/208E/211E/213E/241E) |  |  | 0.4 | V |
+| Output-Voltage High | V OH | R_OUT; I OUT = -1.0mA | R_OUT; I OUT = -1.0mA | 3.5 | V CC - 0.4 |  | V |
+| Output Leakage Current |  | EN = V CC , EN = 0V, 0V ≤ R OUT ≤ V CC , MAX205E-208E/211E/213E/241E outputs disabled | EN = V CC , EN = 0V, 0V ≤ R OUT ≤ V CC , MAX205E-208E/211E/213E/241E outputs disabled |  | ±0.05 | ±10 | μA |
 
 ## MAX202E-MAX213E, MAX232E/MAX241E
 
@@ -141,32 +141,32 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (V CC  = +5V ±10% for MAX202E/206E/208E/211E/213E/232E/241E; V CC = +5V ±5% for MAX203E/205E/207E; C1-C4 = 0.1μF for MAX202E/206E/207E/208E/211E/213E; C1-C4 = 1μF for MAX232E/241E; T A  = T MIN  to T MAX ; unless otherwise noted. Typical values are at T A = +25°C.)
 
-| PARAMETER                                             | SYMBOL                                                |                                                                                                                  | CONDITIONS                                                                                                       | MIN                                                   | TYP                                                   | MAX                                                   | UNITS                                                 |
-|-------------------------------------------------------|-------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------|-------------------------------------------------------|-------------------------------------------------------|-------------------------------------------------------|
-| EIA/TIA-232E RECEIVER INPUTS                          | EIA/TIA-232E RECEIVER INPUTS                          | EIA/TIA-232E RECEIVER INPUTS                                                                                     | EIA/TIA-232E RECEIVER INPUTS                                                                                     | EIA/TIA-232E RECEIVER INPUTS                          | EIA/TIA-232E RECEIVER INPUTS                          | EIA/TIA-232E RECEIVER INPUTS                          | EIA/TIA-232E RECEIVER INPUTS                          |
-| Input Voltage                                         |                                                       | Range                                                                                                            | Range                                                                                                            | -30                                                   |                                                       | 30                                                    | V                                                     |
-| Input Threshold Low                                   |                                                       | T A = +25°C, V CC = 5V                                                                                           | All parts, normal operation                                                                                      | 0.8                                                   | 1.2                                                   |                                                       | V                                                     |
-|                                                       |                                                       | T A = +25°C, V CC = 5V                                                                                           | MAX213E, SHDN = 0V, EN = V CC                                                                                    | 0.6                                                   | 1.5                                                   |                                                       | V                                                     |
-| High                                                  |                                                       | T A = +25°C, V CC = 5V                                                                                           | All parts, normal operation                                                                                      |                                                       | 1.7                                                   | 2.4                                                   | V                                                     |
-| Input Threshold                                       |                                                       | T A = +25°C, V CC = 5V                                                                                           | MAX213E (R4, R5), SHDN = 0V, EN = V CC                                                                           |                                                       | 1.5                                                   | 2.4                                                   | V                                                     |
-| Input Hysteresis                                      |                                                       | V CC = 5V, no hysteresis in shutdown                                                                             | V CC = 5V, no hysteresis in shutdown                                                                             | 0.2                                                   | 0.5                                                   | 1.0                                                   | V                                                     |
-| Input Resistance                                      |                                                       | T A = +25°C, V CC = 5V                                                                                           | T A = +25°C, V CC = 5V                                                                                           | 3                                                     | 5                                                     | 7                                                     | kΩ                                                    |
-| EIA/TIA-232E TRANSMITTER OUTPUTS                      | EIA/TIA-232E TRANSMITTER OUTPUTS                      | EIA/TIA-232E TRANSMITTER OUTPUTS                                                                                 | EIA/TIA-232E TRANSMITTER OUTPUTS                                                                                 | EIA/TIA-232E TRANSMITTER OUTPUTS                      | EIA/TIA-232E TRANSMITTER OUTPUTS                      | EIA/TIA-232E TRANSMITTER OUTPUTS                      | EIA/TIA-232E TRANSMITTER OUTPUTS                      |
-| Output Voltage Swing                                  |                                                       | All drivers loaded with 3kΩ to ground (Note 1)                                                                   | All drivers loaded with 3kΩ to ground (Note 1)                                                                   | ±5                                                    | ±9                                                    |                                                       | V                                                     |
-| Output Resistance                                     |                                                       | V CC = V+ = V- = 0V, V OUT = ±2V                                                                                 | V CC = V+ = V- = 0V, V OUT = ±2V                                                                                 | 300                                                   |                                                       |                                                       | Ω                                                     |
-| Output Short-Circuit Current                          |                                                       |                                                                                                                  |                                                                                                                  |                                                       | ±10                                                   | ±60                                                   | mA                                                    |
-| TIMING CHARACTERISTICS                                | TIMING CHARACTERISTICS                                | TIMING CHARACTERISTICS                                                                                           | TIMING CHARACTERISTICS                                                                                           | TIMING CHARACTERISTICS                                | TIMING CHARACTERISTICS                                | TIMING CHARACTERISTICS                                | TIMING CHARACTERISTICS                                |
-| Maximum Data Rate                                     |                                                       | R L = 3kΩ to 7kΩ, C L = 50pF to 1000pF, one transmitter switching                                                | R L = 3kΩ to 7kΩ, C L = 50pF to 1000pF, one transmitter switching                                                | 120                                                   |                                                       |                                                       | kbps                                                  |
-| Receiver Propagation Delay                            | t PLHR t PHLR                                         |                                                                                                                  | All parts, normal operation                                                                                      |                                                       | 0.5                                                   | 10                                                    | µs                                                    |
-| Receiver Output Enable Time                           | ,                                                     |                                                                                                                  | MAX213E (R4, R5), SHDN = 0V, EN = V CC                                                                           |                                                       | 4 600                                                 | 40                                                    | ns                                                    |
-| Receiver Output Disable Time                          |                                                       | MAX205E/206E/211E/213E/241E normal operation, Figure 2                                                           | MAX205E/206E/211E/213E/241E normal operation, Figure 2                                                           |                                                       | 200                                                   |                                                       | ns                                                    |
-| Transmitter Propagation Delay                         |                                                       | MAX205E/206E/211E/213E/241E normal operation, Figure 2                                                           | MAX205E/206E/211E/213E/241E normal operation, Figure 2                                                           |                                                       | 2                                                     |                                                       |                                                       |
-|                                                       | t PLHT , t PHLT                                       | R L = 3kΩ, C L = 2500pF, all transmitters loaded                                                                 | R L = 3kΩ, C L = 2500pF, all transmitters loaded                                                                 |                                                       |                                                       |                                                       | µs                                                    |
-| Transition-Region Slew Rate                           |                                                       | T A = +25°C, V CC = 5V, R L = 3kΩ to 7kΩ, C L = 50pF to 1000pF, measured from -3V to +3V or +3V to -3V, Figure 3 | T A = +25°C, V CC = 5V, R L = 3kΩ to 7kΩ, C L = 50pF to 1000pF, measured from -3V to +3V or +3V to -3V, Figure 3 | 3                                                     | 6                                                     | 30                                                    | V/μs                                                  |
-| ESD PERFORMANCE: TRANSMITTER OUTPUTS, RECEIVER INPUTS | ESD PERFORMANCE: TRANSMITTER OUTPUTS, RECEIVER INPUTS | ESD PERFORMANCE: TRANSMITTER OUTPUTS, RECEIVER INPUTS                                                            | ESD PERFORMANCE: TRANSMITTER OUTPUTS, RECEIVER INPUTS                                                            | ESD PERFORMANCE: TRANSMITTER OUTPUTS, RECEIVER INPUTS | ESD PERFORMANCE: TRANSMITTER OUTPUTS, RECEIVER INPUTS | ESD PERFORMANCE: TRANSMITTER OUTPUTS, RECEIVER INPUTS | ESD PERFORMANCE: TRANSMITTER OUTPUTS, RECEIVER INPUTS |
-| ESD-Protection Voltage                                |                                                       | Human Body Model                                                                                                 | Human Body Model                                                                                                 |                                                       | ±15                                                   |                                                       | kV                                                    |
-|                                                       |                                                       | IEC1000-4-2, Contact Discharge                                                                                   | IEC1000-4-2, Contact Discharge                                                                                   |                                                       | ±8                                                    |                                                       | kV                                                    |
-|                                                       |                                                       | IEC1000-4-2, Air-Gap Discharge                                                                                   | IEC1000-4-2, Air-Gap Discharge                                                                                   |                                                       | ±15                                                   |                                                       | kV                                                    |
+| PARAMETER | SYMBOL |  | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| EIA/TIA-232E RECEIVER INPUTS | EIA/TIA-232E RECEIVER INPUTS | EIA/TIA-232E RECEIVER INPUTS | EIA/TIA-232E RECEIVER INPUTS | EIA/TIA-232E RECEIVER INPUTS | EIA/TIA-232E RECEIVER INPUTS | EIA/TIA-232E RECEIVER INPUTS | EIA/TIA-232E RECEIVER INPUTS |
+| Input Voltage |  | Range | Range | -30 |  | 30 | V |
+| Input Threshold Low |  | T A = +25°C, V CC = 5V | All parts, normal operation | 0.8 | 1.2 |  | V |
+|  |  | T A = +25°C, V CC = 5V | MAX213E, SHDN = 0V, EN = V CC | 0.6 | 1.5 |  | V |
+| High |  | T A = +25°C, V CC = 5V | All parts, normal operation |  | 1.7 | 2.4 | V |
+| Input Threshold |  | T A = +25°C, V CC = 5V | MAX213E (R4, R5), SHDN = 0V, EN = V CC |  | 1.5 | 2.4 | V |
+| Input Hysteresis |  | V CC = 5V, no hysteresis in shutdown | V CC = 5V, no hysteresis in shutdown | 0.2 | 0.5 | 1.0 | V |
+| Input Resistance |  | T A = +25°C, V CC = 5V | T A = +25°C, V CC = 5V | 3 | 5 | 7 | kΩ |
+| EIA/TIA-232E TRANSMITTER OUTPUTS | EIA/TIA-232E TRANSMITTER OUTPUTS | EIA/TIA-232E TRANSMITTER OUTPUTS | EIA/TIA-232E TRANSMITTER OUTPUTS | EIA/TIA-232E TRANSMITTER OUTPUTS | EIA/TIA-232E TRANSMITTER OUTPUTS | EIA/TIA-232E TRANSMITTER OUTPUTS | EIA/TIA-232E TRANSMITTER OUTPUTS |
+| Output Voltage Swing |  | All drivers loaded with 3kΩ to ground (Note 1) | All drivers loaded with 3kΩ to ground (Note 1) | ±5 | ±9 |  | V |
+| Output Resistance |  | V CC = V+ = V- = 0V, V OUT = ±2V | V CC = V+ = V- = 0V, V OUT = ±2V | 300 |  |  | Ω |
+| Output Short-Circuit Current |  |  |  |  | ±10 | ±60 | mA |
+| TIMING CHARACTERISTICS | TIMING CHARACTERISTICS | TIMING CHARACTERISTICS | TIMING CHARACTERISTICS | TIMING CHARACTERISTICS | TIMING CHARACTERISTICS | TIMING CHARACTERISTICS | TIMING CHARACTERISTICS |
+| Maximum Data Rate |  | R L = 3kΩ to 7kΩ, C L = 50pF to 1000pF, one transmitter switching | R L = 3kΩ to 7kΩ, C L = 50pF to 1000pF, one transmitter switching | 120 |  |  | kbps |
+| Receiver Propagation Delay | t PLHR t PHLR |  | All parts, normal operation |  | 0.5 | 10 | µs |
+| Receiver Output Enable Time | , |  | MAX213E (R4, R5), SHDN = 0V, EN = V CC |  | 4 600 | 40 | ns |
+| Receiver Output Disable Time |  | MAX205E/206E/211E/213E/241E normal operation, Figure 2 | MAX205E/206E/211E/213E/241E normal operation, Figure 2 |  | 200 |  | ns |
+| Transmitter Propagation Delay |  | MAX205E/206E/211E/213E/241E normal operation, Figure 2 | MAX205E/206E/211E/213E/241E normal operation, Figure 2 |  | 2 |  |  |
+|  | t PLHT , t PHLT | R L = 3kΩ, C L = 2500pF, all transmitters loaded | R L = 3kΩ, C L = 2500pF, all transmitters loaded |  |  |  | µs |
+| Transition-Region Slew Rate |  | T A = +25°C, V CC = 5V, R L = 3kΩ to 7kΩ, C L = 50pF to 1000pF, measured from -3V to +3V or +3V to -3V, Figure 3 | T A = +25°C, V CC = 5V, R L = 3kΩ to 7kΩ, C L = 50pF to 1000pF, measured from -3V to +3V or +3V to -3V, Figure 3 | 3 | 6 | 30 | V/μs |
+| ESD PERFORMANCE: TRANSMITTER OUTPUTS, RECEIVER INPUTS | ESD PERFORMANCE: TRANSMITTER OUTPUTS, RECEIVER INPUTS | ESD PERFORMANCE: TRANSMITTER OUTPUTS, RECEIVER INPUTS | ESD PERFORMANCE: TRANSMITTER OUTPUTS, RECEIVER INPUTS | ESD PERFORMANCE: TRANSMITTER OUTPUTS, RECEIVER INPUTS | ESD PERFORMANCE: TRANSMITTER OUTPUTS, RECEIVER INPUTS | ESD PERFORMANCE: TRANSMITTER OUTPUTS, RECEIVER INPUTS | ESD PERFORMANCE: TRANSMITTER OUTPUTS, RECEIVER INPUTS |
+| ESD-Protection Voltage |  | Human Body Model | Human Body Model |  | ±15 |  | kV |
+|  |  | IEC1000-4-2, Contact Discharge | IEC1000-4-2, Contact Discharge |  | ±8 |  | kV |
+|  |  | IEC1000-4-2, Air-Gap Discharge | IEC1000-4-2, Air-Gap Discharge |  | ±15 |  | kV |
 
 Note 1: MAX211EE\_ \_ tested with V CC  = +5V ±5%.
 
@@ -220,51 +220,51 @@ MAX205E-MAX208E TRANSMITTER SLEW RATE vs. LOAD CAPACITANCE
 
 ## MAX202E/MAX232E
 
-| PIN          | PIN          | NAME     | FUNCTION                                     |
-|--------------|--------------|----------|----------------------------------------------|
-| DIP/SO/TSSOP | LCC          | NAME     | FUNCTION                                     |
-| 1, 3         | 2, 4         | C1+, C1- | Terminals for Positive Charge-Pump Capacitor |
-| 2            | 3            | V+       | +2V CC Voltage Generated by the Charge Pump  |
-| 4, 5         | 5, 7         | C2+, C2- | Terminals for Negative Charge-Pump Capacitor |
-| 6            | 8            | V        | -2V CC Voltage Generated by the Charge Pump  |
-| 7, 14        | 9, 18        | T_OUT    | RS-232 Driver Outputs                        |
-| 8, 13        | 10, 17       | R_IN     | RS-232 Receiver Inputs                       |
-| 9, 12        | 12, 15       | R_OUT    | RS-232 Receiver Outputs                      |
-| 10, 11       | 13, 14       | T_IN     | RS-232 Driver Inputs                         |
-| 15           | 19           | GND      | Ground                                       |
-| 16           | 20           | V CC     | +4.5V to +5.5V Supply-Voltage Input          |
-| -            | 1, 6, 11, 16 | N.C.     | No Connection-Not Internally Connected       |
+| PIN | PIN | NAME | FUNCTION |
+| - | - | - | - |
+| DIP/SO/TSSOP | LCC | NAME | FUNCTION |
+| 1, 3 | 2, 4 | C1+, C1- | Terminals for Positive Charge-Pump Capacitor |
+| 2 | 3 | V+ | +2V CC Voltage Generated by the Charge Pump |
+| 4, 5 | 5, 7 | C2+, C2- | Terminals for Negative Charge-Pump Capacitor |
+| 6 | 8 | V | -2V CC Voltage Generated by the Charge Pump |
+| 7, 14 | 9, 18 | T_OUT | RS-232 Driver Outputs |
+| 8, 13 | 10, 17 | R_IN | RS-232 Receiver Inputs |
+| 9, 12 | 12, 15 | R_OUT | RS-232 Receiver Outputs |
+| 10, 11 | 13, 14 | T_IN | RS-232 Driver Inputs |
+| 15 | 19 | GND | Ground |
+| 16 | 20 | V CC | +4.5V to +5.5V Supply-Voltage Input |
+| - | 1, 6, 11, 16 | N.C. | No Connection-Not Internally Connected |
 
 ## MAX203E
 
-| PIN    | PIN    | NAME   |                                                                     |
-|--------|--------|--------|---------------------------------------------------------------------|
-| DIP    | SO     | NAME   | FUNCTION                                                            |
-| 1, 2   | 1, 2   | T_IN   | RS-232 Driver Inputs                                                |
-| 3, 20  | 3, 20  | R_OUT  | RS-232 Receiver Outputs                                             |
-| 4,19   | 4, 19  | R_IN   | RS-232 Receiver Inputs                                              |
-| 5,18   | 5, 18  | T_OUT  | RS-232 Transmitter Outputs                                          |
-| 6, 9   | 6, 9   | GND    | Ground                                                              |
-| 7      | 7      | V CC   | +4.5V to +5.5V Supply-Voltage Input                                 |
-| 8      | 13     | C1+    | Make no connection to this pin.                                     |
-| 10, 16 | 11, 16 | C2-    | Connect pins together.                                              |
-| 12, 17 | 10, 17 | V-     | -2V CC Voltage Generated by the Charge Pump. Connect pins together. |
-| 13     | 14     | C1-    | Make no connection to this pin.                                     |
-| 14     | 8      | V+     | +2V CC Voltage Generated by the Charge Pump                         |
-| 11, 15 | 12, 15 | C2+    | Connect pins together.                                              |
+| PIN | PIN | NAME |  |
+| - | - | - | - |
+| DIP | SO | NAME | FUNCTION |
+| 1, 2 | 1, 2 | T_IN | RS-232 Driver Inputs |
+| 3, 20 | 3, 20 | R_OUT | RS-232 Receiver Outputs |
+| 4,19 | 4, 19 | R_IN | RS-232 Receiver Inputs |
+| 5,18 | 5, 18 | T_OUT | RS-232 Transmitter Outputs |
+| 6, 9 | 6, 9 | GND | Ground |
+| 7 | 7 | V CC | +4.5V to +5.5V Supply-Voltage Input |
+| 8 | 13 | C1+ | Make no connection to this pin. |
+| 10, 16 | 11, 16 | C2- | Connect pins together. |
+| 12, 17 | 10, 17 | V- | -2V CC Voltage Generated by the Charge Pump. Connect pins together. |
+| 13 | 14 | C1- | Make no connection to this pin. |
+| 14 | 8 | V+ | +2V CC Voltage Generated by the Charge Pump |
+| 11, 15 | 12, 15 | C2+ | Connect pins together. |
 
 ## MAX205E
 
-| PIN               | NAME   | FUNCTION                                                           |
-|-------------------|--------|--------------------------------------------------------------------|
-| 1-4, 19           | T_OUT  | RS-232 Driver Outputs                                              |
-| 5, 10, 13, 18, 24 | R_IN   | RS-232 Receiver Inputs                                             |
-| 6, 9, 14, 17, 23  | R_OUT  | TTL/CMOS Receiver Outputs. All receivers are inactive in shutdown. |
-| 7, 8, 15, 16, 22  | T_IN   | TTL/CMOS Driver Inputs. Internal pullups to V CC .                 |
-| 11                | GND    | Ground                                                             |
-| 12                | V CC   | +4.75V to +5.25V Supply Voltage                                    |
-| 20                | EN     | Receiver Enable-Active Low                                         |
-| 21                | SHDN   | Shutdown Control-Active High                                       |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1-4, 19 | T_OUT | RS-232 Driver Outputs |
+| 5, 10, 13, 18, 24 | R_IN | RS-232 Receiver Inputs |
+| 6, 9, 14, 17, 23 | R_OUT | TTL/CMOS Receiver Outputs. All receivers are inactive in shutdown. |
+| 7, 8, 15, 16, 22 | T_IN | TTL/CMOS Driver Inputs. Internal pullups to V CC . |
+| 11 | GND | Ground |
+| 12 | V CC | +4.75V to +5.25V Supply Voltage |
+| 20 | EN | Receiver Enable-Active Low |
+| 21 | SHDN | Shutdown Control-Active High |
 
 ## MAX202E-MAX213E, MAX232E/MAX241E
 
@@ -272,50 +272,50 @@ MAX205E-MAX208E TRANSMITTER SLEW RATE vs. LOAD CAPACITANCE
 
 ## MAX206E
 
-| PIN          | NAME     | FUNCTION                                                           |
-|--------------|----------|--------------------------------------------------------------------|
-| 1, 2, 3, 24  | T_OUT    | RS-232 Driver Outputs                                              |
-| 4, 16, 23    | R_IN     | RS-232 Receiver Inputs                                             |
-| 5, 17, 22    | R_OUT    | TTL/CMOS Receiver Outputs. All receivers are inactive in shutdown. |
-| 6, 7, 18, 19 | T_IN     | TTL/CMOS Driver Inputs. Internal pullups to V CC .                 |
-| 8            | GND      | Ground                                                             |
-| 9            | V CC     | +4.5V to +5.5V Supply Voltage                                      |
-| 10, 12       | C1+, C1- | Terminals for Positive Charge-Pump Capacitor                       |
-| 11           | V+       | +2V CC Generated by the Charge Pump                                |
-| 13, 14       | C2+, C2- | Terminals for Negative Charge-Pump Capacitor                       |
-| 15           | V-       | -2V CC Generated by the Charge Pump                                |
-| 20           | EN       | Receiver Enable-Active Low                                         |
-| 21           | SHDN     | Shutdown Control-Active High                                       |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1, 2, 3, 24 | T_OUT | RS-232 Driver Outputs |
+| 4, 16, 23 | R_IN | RS-232 Receiver Inputs |
+| 5, 17, 22 | R_OUT | TTL/CMOS Receiver Outputs. All receivers are inactive in shutdown. |
+| 6, 7, 18, 19 | T_IN | TTL/CMOS Driver Inputs. Internal pullups to V CC . |
+| 8 | GND | Ground |
+| 9 | V CC | +4.5V to +5.5V Supply Voltage |
+| 10, 12 | C1+, C1- | Terminals for Positive Charge-Pump Capacitor |
+| 11 | V+ | +2V CC Generated by the Charge Pump |
+| 13, 14 | C2+, C2- | Terminals for Negative Charge-Pump Capacitor |
+| 15 | V- | -2V CC Generated by the Charge Pump |
+| 20 | EN | Receiver Enable-Active Low |
+| 21 | SHDN | Shutdown Control-Active High |
 
 ## MAX207E
 
-| PIN              | NAME     | FUNCTION                                                           |
-|------------------|----------|--------------------------------------------------------------------|
-| 1, 2, 3, 20, 24  | T_OUT    | RS-232 Driver Outputs                                              |
-| 4, 16, 23        | R_IN     | RS-232 Receiver Inputs                                             |
-| 5, 17, 22        | R_OUT    | TTL/CMOS Receiver Outputs. All receivers are inactive in shutdown. |
-| 6, 7, 18, 19, 21 | T_IN     | TTL/CMOS Driver Inputs. Internal pullups to V CC .                 |
-| 8                | GND      | Ground                                                             |
-| 9                | V CC     | +4.75V to +5.25V Supply Voltage                                    |
-| 10, 12           | C1+, C1- | Terminals for Positive Charge-Pump Capacitor                       |
-| 11               | V+       | +2V CC Generated by the Charge Pump                                |
-| 13, 14           | C2+, C2- | Terminals for Negative Charge-Pump Capacitor                       |
-| 15               | V-       | -2V CC Generated by the Charge Pump                                |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1, 2, 3, 20, 24 | T_OUT | RS-232 Driver Outputs |
+| 4, 16, 23 | R_IN | RS-232 Receiver Inputs |
+| 5, 17, 22 | R_OUT | TTL/CMOS Receiver Outputs. All receivers are inactive in shutdown. |
+| 6, 7, 18, 19, 21 | T_IN | TTL/CMOS Driver Inputs. Internal pullups to V CC . |
+| 8 | GND | Ground |
+| 9 | V CC | +4.75V to +5.25V Supply Voltage |
+| 10, 12 | C1+, C1- | Terminals for Positive Charge-Pump Capacitor |
+| 11 | V+ | +2V CC Generated by the Charge Pump |
+| 13, 14 | C2+, C2- | Terminals for Negative Charge-Pump Capacitor |
+| 15 | V- | -2V CC Generated by the Charge Pump |
 
 ## MAX208E
 
-| PIN           | NAME     | FUNCTION                                                           |
-|---------------|----------|--------------------------------------------------------------------|
-| 1, 2, 20, 24  | T_OUT    | RS-232 Driver Outputs                                              |
-| 3, 7, 16, 23  | R_IN     | RS-232 Receiver Inputs                                             |
-| 4, 6, 17, 22  | R_OUT    | TTL/CMOS Receiver Outputs. All receivers are inactive in shutdown. |
-| 5, 18, 19, 21 | T_IN     | TTL/CMOS Driver Inputs. Internal pullups to V CC .                 |
-| 8             | GND      | Ground                                                             |
-| 9             | V CC     | +4.5V to +5.5V Supply Voltage                                      |
-| 10, 12        | C1+, C1- | Terminals for Positive Charge-Pump Capacitor                       |
-| 11            | V+       | +2V CC Generated by the Charge Pump                                |
-| 13, 14        | C2+, C2- | Terminals for Negative Charge-Pump Capacitor                       |
-| 15            | V-       | -2V CC Generated by the Charge Pump                                |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1, 2, 20, 24 | T_OUT | RS-232 Driver Outputs |
+| 3, 7, 16, 23 | R_IN | RS-232 Receiver Inputs |
+| 4, 6, 17, 22 | R_OUT | TTL/CMOS Receiver Outputs. All receivers are inactive in shutdown. |
+| 5, 18, 19, 21 | T_IN | TTL/CMOS Driver Inputs. Internal pullups to V CC . |
+| 8 | GND | Ground |
+| 9 | V CC | +4.5V to +5.5V Supply Voltage |
+| 10, 12 | C1+, C1- | Terminals for Positive Charge-Pump Capacitor |
+| 11 | V+ | +2V CC Generated by the Charge Pump |
+| 13, 14 | C2+, C2- | Terminals for Negative Charge-Pump Capacitor |
+| 15 | V- | -2V CC Generated by the Charge Pump |
 
 ## ±15kV ESD-Protected, 5V RS-232 Transceivers
 
@@ -327,22 +327,22 @@ MAX205E-MAX208E TRANSMITTER SLEW RATE vs. LOAD CAPACITANCE
 
 Figure 1. Shutdown-Current Test Circuit (MAX206E, MAX211E/MAX213E/MAX241E)
 
-| PIN              | NAME     | FUNCTION                                                                                                                                                                      |
-|------------------|----------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1, 2, 3, 28      | VT_OUT   | RS-232 Driver Outputs                                                                                                                                                         |
-| 4, 9, 18, 23, 27 | R_IN     | RS-232 Receiver Inputs                                                                                                                                                        |
-| 5, 8, 19, 22, 26 | R_OUT    | TTL/CMOS Receiver Outputs. For the MAX213E, receivers R4 and R5 are active in shutdown mode when EN = 1. For the MAX211E and MAX241E, all receivers are inactive in shutdown. |
-| 6, 7, 20, 21     | T_IN     | TTL/CMOS Driver Inputs. Only the MAX211E, MAX213E, and MAX241E have internal pullups to V CC                                                                                  |
-| 10               | GND      | Ground                                                                                                                                                                        |
-| 11               | V CC     | +4.5V to +5.5V Supply Voltage                                                                                                                                                 |
-| 12, 14           | C1+, C1- | Terminals for Positive Charge-Pump Capacitor                                                                                                                                  |
-| 13               | V+       | +2V CC Voltage Generated by the Charge Pump                                                                                                                                   |
-| 15, 16           | C2+, C2- | Terminals for Negative Charge-Pump Capacitor                                                                                                                                  |
-| 17               | V-       | -2V CC Voltage Generated by the Charge Pump                                                                                                                                   |
-| 24               | EN       | Receiver Enable-Active Low (MAX211E, MAX241E)                                                                                                                                 |
-| 24               | EN       | Receiver Enable-Active High (MAX213E)                                                                                                                                         |
-| 25               | SHDN     | Shutdown Control-Active High (MAX211E, MAX241E)                                                                                                                               |
-| 25               | SHDN     | Shutdown Control-Active Low (MAX213E)                                                                                                                                         |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1, 2, 3, 28 | VT_OUT | RS-232 Driver Outputs |
+| 4, 9, 18, 23, 27 | R_IN | RS-232 Receiver Inputs |
+| 5, 8, 19, 22, 26 | R_OUT | TTL/CMOS Receiver Outputs. For the MAX213E, receivers R4 and R5 are active in shutdown mode when EN = 1. For the MAX211E and MAX241E, all receivers are inactive in shutdown. |
+| 6, 7, 20, 21 | T_IN | TTL/CMOS Driver Inputs. Only the MAX211E, MAX213E, and MAX241E have internal pullups to V CC |
+| 10 | GND | Ground |
+| 11 | V CC | +4.5V to +5.5V Supply Voltage |
+| 12, 14 | C1+, C1- | Terminals for Positive Charge-Pump Capacitor |
+| 13 | V+ | +2V CC Voltage Generated by the Charge Pump |
+| 15, 16 | C2+, C2- | Terminals for Negative Charge-Pump Capacitor |
+| 17 | V- | -2V CC Voltage Generated by the Charge Pump |
+| 24 | EN | Receiver Enable-Active Low (MAX211E, MAX241E) |
+| 24 | EN | Receiver Enable-Active High (MAX213E) |
+| 25 | SHDN | Shutdown Control-Active High (MAX211E, MAX241E) |
+| 25 | SHDN | Shutdown Control-Active Low (MAX213E) |
 
 <!-- image -->
 
@@ -450,23 +450,23 @@ Figure 5. MAX211E V+ and V- when Exiting Shutdown (0.1μF capacitors)
 
 X = Don't care.
 
-|   SHDN | EN   | OPERATION STATUS   | T x        | R x        |
-|--------|------|--------------------|------------|------------|
-|      0 | 0    | Normal Operation   | All Active | All Active |
-|      0 | 1    | Normal Operation   | All Active | All High-Z |
-|      1 | X    | Shutdown           | All High-Z | All High-Z |
+| SHDN | EN | OPERATION STATUS | T x | R x |
+| - | - | - | - | - |
+| 0 | 0 | Normal Operation | All Active | All Active |
+| 0 | 1 | Normal Operation | All Active | All High-Z |
+| 1 | X | Shutdown | All High-Z | All High-Z |
 
 ## Table 1b. MAX213E Control Pin Configurations
 
 *Active = active with reduced performance
 
-| SHDN   | EN   | OPERATION STATUS   | T x 1-4    | R x    | R x     |
-|--------|------|--------------------|------------|--------|---------|
-| SHDN   | EN   | OPERATION STATUS   | T x 1-4    | 1-3    | 4, 5    |
-| 0      | 0    | Shutdown           | All High-Z | High-Z | High-Z  |
-| 0      | 1    | Shutdown           | All High-Z | High-Z | Active* |
-| 1      | 0    | Normal Operation   | All Active | High-Z | High-Z  |
-| 1      | 1    | Normal Operation   | All Active | Active | Active  |
+| SHDN | EN | OPERATION STATUS | T x 1-4 | R x | R x |
+| - | - | - | - | - | - |
+| SHDN | EN | OPERATION STATUS | T x 1-4 | 1-3 | 4, 5 |
+| 0 | 0 | Shutdown | All High-Z | High-Z | High-Z |
+| 0 | 1 | Shutdown | All High-Z | High-Z | Active* |
+| 1 | 0 | Normal Operation | All Active | High-Z | High-Z |
+| 1 | 1 | Normal Operation | All Active | Active | Active |
 
 │
 
@@ -536,17 +536,17 @@ Bypass V CC to ground with at least 0.1μF. In applications sensitive to power-s
 
 Table 2. Summary of EIA/TIA-232E, V.28 Specifications
 
-| PARAMETER                        | 0 Level                          | CONDITIONS EIA/TIA-232E, V.28 SPECIFICATIONS   | Driver Output Voltage                          |
-|----------------------------------|----------------------------------|------------------------------------------------|------------------------------------------------|
-| 3kΩ to 7kΩ load                  | +5V to +15V                      | 1 Level                                        | 3kΩ to 7kΩ load                                |
-| 3kΩ to 7kΩ load                  | -5V to -15V No                   | Driver Output Level, Max                       | load ±25V                                      |
-| Data Rate                        | 3kΩ 0 Level                      | ≤ 7kΩ, C L ≤ 2500pF Up to 20kbps               | ≤ R L Receiver Input Voltage                   |
-|                                  |                                  | +3V to +15V                                    | 1 Level                                        |
-|                                  | -3V to -15V                      | ±25V                                           |                                                |
-|                                  | Instantaneous Slew Rate, Max 3kΩ | ≤ 7kΩ, C L ≤ 2500pF 30V/μs                     | ≤ R L Driver Output Short-Circuit Current, Max |
-| 100mA                            | V.28                             |                                                | 1ms or 3% of the period                        |
-| Transition Rate on Driver Output | Transition Rate on Driver Output | EIA/TIA-232E                                   | 4% of the period                               |
-| -2V < V OUT < +2V                | -2V < V OUT < +2V                | 300Ω                                           |                                                |
+| PARAMETER | 0 Level | CONDITIONS EIA/TIA-232E, V.28 SPECIFICATIONS | Driver Output Voltage |
+| - | - | - | - |
+| 3kΩ to 7kΩ load | +5V to +15V | 1 Level | 3kΩ to 7kΩ load |
+| 3kΩ to 7kΩ load | -5V to -15V No | Driver Output Level, Max | load ±25V |
+| Data Rate | 3kΩ 0 Level | ≤ 7kΩ, C L ≤ 2500pF Up to 20kbps | ≤ R L Receiver Input Voltage |
+|  |  | +3V to +15V | 1 Level |
+|  | -3V to -15V | ±25V |  |
+|  | Instantaneous Slew Rate, Max 3kΩ | ≤ 7kΩ, C L ≤ 2500pF 30V/μs | ≤ R L Driver Output Short-Circuit Current, Max |
+| 100mA | V.28 |  | 1ms or 3% of the period |
+| Transition Rate on Driver Output | Transition Rate on Driver Output | EIA/TIA-232E | 4% of the period |
+| -2V < V OUT < +2V | -2V < V OUT < +2V | 300Ω |  |
 
 │
 
@@ -554,17 +554,17 @@ Table 2. Summary of EIA/TIA-232E, V.28 Specifications
 
 Table 3. DB9 Cable Connections Commonly Used for EIA/TIA-232E and V.24 Asynchronous Interfaces
 
-|   PIN | EIA/TIA-232E, V.28 SPECIFICATIONS                                    | EIA/TIA-232E, V.28 SPECIFICATIONS   |
-|-------|----------------------------------------------------------------------|-------------------------------------|
-|     1 | Received Line Signal Detector (sometimes called Carrier Detect, DCD) | Handshake from DCE                  |
-|     2 | Receive Data (RD)                                                    | Data from DCE                       |
-|     3 | Transmit Data (TD)                                                   | Data from DTE                       |
-|     4 | Data Terminal Ready                                                  | Handshake from DTE                  |
-|     5 | Signal Ground                                                        | Reference point for Signals         |
-|     6 | Data Set Ready (DSR)                                                 | Handshake from DCE                  |
-|     7 | Request to Send (RTS)                                                | Handshake from DTE                  |
-|     8 | Clear to Send (CTS)                                                  | Handshake from DCE                  |
-|     9 | Ring Indicator                                                       | Handshake from DCE                  |
+| PIN | EIA/TIA-232E, V.28 SPECIFICATIONS | EIA/TIA-232E, V.28 SPECIFICATIONS |
+| - | - | - |
+| 1 | Received Line Signal Detector (sometimes called Carrier Detect, DCD) | Handshake from DCE |
+| 2 | Receive Data (RD) | Data from DCE |
+| 3 | Transmit Data (TD) | Data from DTE |
+| 4 | Data Terminal Ready | Handshake from DTE |
+| 5 | Signal Ground | Reference point for Signals |
+| 6 | Data Set Ready (DSR) | Handshake from DCE |
+| 7 | Request to Send (RTS) | Handshake from DTE |
+| 8 | Clear to Send (CTS) | Handshake from DCE |
+| 9 | Ring Indicator | Handshake from DCE |
 
 ## Pin Configurations and Typical Operating Circuits (continued)
 
@@ -620,63 +620,63 @@ Table 3. DB9 Cable Connections Commonly Used for EIA/TIA-232E and V.24 Asynchron
 
 ## Ordering Information (continued)
 
-| PART        | TEMP RANGE     | PIN-PACKAGE           |
-|-------------|----------------|-----------------------|
-| MAX202ECUE  | 0°C to +70°C   | 16 TSSOP              |
-| MAX202ECWE  | 0°C to +70°C   | 16 Wide SO            |
-| MAX202EC/D  | 0°C to +70°C   | Dice*                 |
-| MAX202EEPE  | -40°C to +85°C | 16 Plastic DIP        |
-| MAX202EESE  | -40°C to +85°C | 16 Narrow SO          |
-| MAX202EEUE  | -40°C to +85°C | 16 TSSOP              |
-| MAX202EEWE  | -40°C to +85°C | 16 Wide SO            |
-| MAX203E CPP | 0°C to +70°C   | 20 Plastic DIP        |
-| MAX203ECWP  | 0°C to +70°C   | 20 SO                 |
-| MAX203EEPP  | -40°C to +85°C | 20 Plastic DIP        |
-| MAX203EEWP  | -40°C to +85°C | 20 SO                 |
-| MAX205E CPG | 0°C to +70°C   | 24 Wide Plastic DIP   |
-| MAX205EEPG  | -40°C to +85°C | 24 Wide Plastic DIP   |
-| MAX206E CNG | 0°C to +70°C   | 24 Narrow Plastic DIP |
-| MAX206ECWG  | 0°C to +70°C   | 24 SO                 |
-| MAX206ECAG  | 0°C to +70°C   | 24 SSOP               |
-| MAX206EENG  | -40°C to +85°C | 24 Narrow Plastic DIP |
-| MAX206EEWG  | -40°C to +85°C | 24 SO                 |
-| MAX206EEAG  | -40°C to +85°C | 24 SSOP               |
-| MAX207E CNG | 0°C to +70°C   | 24 Narrow Plastic DIP |
-| MAX207ECWG  | 0°C to +70°C   | 24 SO                 |
-| MAX207ECAG  | 0°C to +70°C   | 24 SSOP               |
-| MAX207EENG  | -40°C to +85°C | 24 Narrow Plastic DIP |
-| MAX207EEWG  | -40°C to +85°C | 24 SO                 |
-| MAX207EEAG  | -40°C to +85°C | 24 SSOP               |
+| PART | TEMP RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX202ECUE | 0°C to +70°C | 16 TSSOP |
+| MAX202ECWE | 0°C to +70°C | 16 Wide SO |
+| MAX202EC/D | 0°C to +70°C | Dice* |
+| MAX202EEPE | -40°C to +85°C | 16 Plastic DIP |
+| MAX202EESE | -40°C to +85°C | 16 Narrow SO |
+| MAX202EEUE | -40°C to +85°C | 16 TSSOP |
+| MAX202EEWE | -40°C to +85°C | 16 Wide SO |
+| MAX203E CPP | 0°C to +70°C | 20 Plastic DIP |
+| MAX203ECWP | 0°C to +70°C | 20 SO |
+| MAX203EEPP | -40°C to +85°C | 20 Plastic DIP |
+| MAX203EEWP | -40°C to +85°C | 20 SO |
+| MAX205E CPG | 0°C to +70°C | 24 Wide Plastic DIP |
+| MAX205EEPG | -40°C to +85°C | 24 Wide Plastic DIP |
+| MAX206E CNG | 0°C to +70°C | 24 Narrow Plastic DIP |
+| MAX206ECWG | 0°C to +70°C | 24 SO |
+| MAX206ECAG | 0°C to +70°C | 24 SSOP |
+| MAX206EENG | -40°C to +85°C | 24 Narrow Plastic DIP |
+| MAX206EEWG | -40°C to +85°C | 24 SO |
+| MAX206EEAG | -40°C to +85°C | 24 SSOP |
+| MAX207E CNG | 0°C to +70°C | 24 Narrow Plastic DIP |
+| MAX207ECWG | 0°C to +70°C | 24 SO |
+| MAX207ECAG | 0°C to +70°C | 24 SSOP |
+| MAX207EENG | -40°C to +85°C | 24 Narrow Plastic DIP |
+| MAX207EEWG | -40°C to +85°C | 24 SO |
+| MAX207EEAG | -40°C to +85°C | 24 SSOP |
 
 ## ±15kV ESD-Protected, 5V RS-232 Transceivers
 
-| PART        | TEMP RANGE     | PIN-PACKAGE           |
-|-------------|----------------|-----------------------|
-| MAX208E CNG | 0°C to +70°C   | 24 Narrow Plastic DIP |
-| MAX208ECWG  | 0°C to +70°C   | 24 SO                 |
-| MAX208ECAG  | 0°C to +70°C   | 24 SSOP               |
-| MAX208EENG  | -40°C to +85°C | 24 Narrow Plastic DIP |
-| MAX208EEWG  | -40°C to +85°C | 24 SO                 |
-| MAX208EEAG  | -40°C to +85°C | 24 SSOP               |
-| MAX211E CWI | 0°C to +70°C   | 28 SO                 |
-| MAX211ECAI  | 0°C to +70°C   | 28 SSOP               |
-| MAX211EEWI  | -40°C to +85°C | 28 SO                 |
-| MAX211EEAI  | -40°C to +85°C | 28 SSOP               |
-| MAX213E CWI | 0°C to +70°C   | 28 SO                 |
-| MAX213ECAI  | 0°C to +70°C   | 28 SSOP               |
-| MAX213EEWI  | -40°C to +85°C | 28 SO                 |
-| MAX213EEAI  | -40°C to +85°C | 28 SSOP               |
-| MAX232E CPE | 0°C to +70°C   | 16 Plastic DIP        |
-| MAX232ECSE  | 0°C to +70°C   | 16 Narrow SO          |
-| MAX232ECWE  | 0°C to +70°C   | 16 Wide SO            |
-| MAX232EC/D  | 0°C to +70°C   | Dice*                 |
-| MAX232EEPE  | -40°C to +85°C | 16 Plastic DIP        |
-| MAX232EESE  | -40°C to +85°C | 16 Narrow SO          |
-| MAX232EEWE  | -40°C to +85°C | 16 Wide SO            |
-| MAX241E CWI | 0°C to +70°C   | 28 SO                 |
-| MAX241ECAI  | 0°C to +70°C   | 28 SSOP               |
-| MAX241EEWI  | -40°C to +85°C | 28 SO                 |
-| MAX241EEAI  | -40°C to +85°C | 28 SSOP               |
+| PART | TEMP RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX208E CNG | 0°C to +70°C | 24 Narrow Plastic DIP |
+| MAX208ECWG | 0°C to +70°C | 24 SO |
+| MAX208ECAG | 0°C to +70°C | 24 SSOP |
+| MAX208EENG | -40°C to +85°C | 24 Narrow Plastic DIP |
+| MAX208EEWG | -40°C to +85°C | 24 SO |
+| MAX208EEAG | -40°C to +85°C | 24 SSOP |
+| MAX211E CWI | 0°C to +70°C | 28 SO |
+| MAX211ECAI | 0°C to +70°C | 28 SSOP |
+| MAX211EEWI | -40°C to +85°C | 28 SO |
+| MAX211EEAI | -40°C to +85°C | 28 SSOP |
+| MAX213E CWI | 0°C to +70°C | 28 SO |
+| MAX213ECAI | 0°C to +70°C | 28 SSOP |
+| MAX213EEWI | -40°C to +85°C | 28 SO |
+| MAX213EEAI | -40°C to +85°C | 28 SSOP |
+| MAX232E CPE | 0°C to +70°C | 16 Plastic DIP |
+| MAX232ECSE | 0°C to +70°C | 16 Narrow SO |
+| MAX232ECWE | 0°C to +70°C | 16 Wide SO |
+| MAX232EC/D | 0°C to +70°C | Dice* |
+| MAX232EEPE | -40°C to +85°C | 16 Plastic DIP |
+| MAX232EESE | -40°C to +85°C | 16 Narrow SO |
+| MAX232EEWE | -40°C to +85°C | 16 Wide SO |
+| MAX241E CWI | 0°C to +70°C | 28 SO |
+| MAX241ECAI | 0°C to +70°C | 28 SSOP |
+| MAX241EEWI | -40°C to +85°C | 28 SO |
+| MAX241EEAI | -40°C to +85°C | 28 SSOP |
 
 *Dice are specified at T A  = +25°C.
 
@@ -734,9 +734,9 @@ For the latest package outline information and land patterns (footprints), go to
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                 |   PAGES CHANGED |
-|-------------------|-----------------|-----------------------------|-----------------|
-|                 8 | 1/21            | Updated Package information |              25 |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 8 | 1/21 | Updated Package information | 25 |
 
 <!-- image -->
 

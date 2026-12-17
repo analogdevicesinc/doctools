@@ -9,23 +9,23 @@ The  MAX19505-MAX19507/MAX19515-MAX19517  EV kits  accept  a  single-ended  anal
 
 ## Part Selection Table
 
-| PART         |   RESOLUTION (Bits) |   SPEED (Msps) |
-|--------------|---------------------|----------------|
-| MAX19505ETM+ |                   8 |             65 |
-| MAX19506ETM+ |                   8 |            100 |
-| MAX19507ETM+ |                   8 |            130 |
-| MAX19515ETM+ |                  10 |             65 |
-| MAX19516ETM+ |                  10 |            100 |
-| MAX19517ETM+ |                  10 |            130 |
+| PART | RESOLUTION (Bits) | SPEED (Msps) |
+| - | - | - |
+| MAX19505ETM+ | 8 | 65 |
+| MAX19506ETM+ | 8 | 100 |
+| MAX19507ETM+ | 8 | 130 |
+| MAX19515ETM+ | 10 | 65 |
+| MAX19516ETM+ | 10 | 100 |
+| MAX19517ETM+ | 10 | 130 |
 
 ## Component List
 
-| REF DES                |   QTY | DESCRIPTION                                            |
-|------------------------|-------|--------------------------------------------------------|
-| C1, C40                |     2 | 4.7µF Tantalum Capacitor SMT (3528), 16V, 20%          |
-| C2, C27, C28, C76, C77 |     5 | 10µF Ceramic Capacitor; SMT (0805), 6.3V, 20%, X5R     |
-| C3                     |     1 | 1µF Ceramic Capacitor SMT (0402), 6.3V; TOL = 10%, X5R |
-| C4, C5                 |     2 | 8pF Ceramic Capacitor SMT (0402), TOL = ±0.25pF        |
+| REF DES | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C40 | 2 | 4.7µF Tantalum Capacitor SMT (3528), 16V, 20% |
+| C2, C27, C28, C76, C77 | 5 | 10µF Ceramic Capacitor; SMT (0805), 6.3V, 20%, X5R |
+| C3 | 1 | 1µF Ceramic Capacitor SMT (0402), 6.3V; TOL = 10%, X5R |
+| C4, C5 | 2 | 8pF Ceramic Capacitor SMT (0402), TOL = ±0.25pF |
 
 Evaluate: MAX19505-MAX19507/
 
@@ -45,8 +45,8 @@ MAX19515-MAX19517
 
 ## Ordering Information
 
-| PART TYPE              |
-|------------------------|
+| PART TYPE |
+| - |
 | MAX19505EVKIT + EV Kit |
 | MAX19506EVKIT + EV Kit |
 | MAX19507EVKIT + EV Kit |
@@ -54,12 +54,12 @@ MAX19515-MAX19517
 | MAX19516EVKIT + EV Kit |
 | MAX19517EVKIT + EV Kit |
 
-| REF DES                       |   QTY | DESCRIPTION                                       |
-|-------------------------------|-------|---------------------------------------------------|
-| C6, C7, C29, C48-C53, C66-C73 |    17 | 0.1µF Ceramic Capacitor SMT (0402), 10V; 10%; X5R |
-| C25, C26                      |     2 | 0.1µF Ceramic Capacitor SMT (0603), 50V, 10%, X7R |
-| C30, C31                      |     2 | 100pF Ceramic Capacitor SMT (0402), 50V, 5%, C0G  |
-| C43, C79, C81-C89             |    11 | 0.1µF Ceramic Capacitor SMT (0402), 10V, 10%, X7R |
+| REF DES | QTY | DESCRIPTION |
+| - | - | - |
+| C6, C7, C29, C48-C53, C66-C73 | 17 | 0.1µF Ceramic Capacitor SMT (0402), 10V; 10%; X5R |
+| C25, C26 | 2 | 0.1µF Ceramic Capacitor SMT (0603), 50V, 10%, X7R |
+| C30, C31 | 2 | 100pF Ceramic Capacitor SMT (0402), 50V, 5%, C0G |
+| C43, C79, C81-C89 | 11 | 0.1µF Ceramic Capacitor SMT (0402), 10V, 10%, X7R |
 
 Windows 7, and Windows 10 are registered trademarks of Microsoft Corp. SPI is a trademark of Motorola, Inc.
 
@@ -71,62 +71,62 @@ Windows 7, and Windows 10 are registered trademarks of Microsoft Corp. SPI is a 
 
 ## Component List (continued)
 
-| REF DES                           |   QTY | DESCRIPTION                                          |
-|-----------------------------------|-------|------------------------------------------------------|
-| C54, C55, C75, C78                |     4 | 0.01µF Ceramic Capacitor SMT (0603), 25V, 10%        |
-| C80                               |     1 | 3.3µF Ceramic Capacitor SMT (0402), 6.3V, 20%, X5R   |
-| CLK, SYNC, VINA, VINB             |     4 | SMAConnector, 5 Pins                                 |
-| D2                                |     1 | Schottky Diode, PIV = 70V, PD = 0.25W                |
-| DS1-DS4                           |     4 | Green LED SMT (0603)                                 |
-| GND, VSUPPLY                      |     2 | Banana Connector                                     |
-| J1, J8-J10, JU6, JU7, JU9, JU10   |     8 | 2 Pin Header                                         |
-| J5                                |     1 | 48 Pin Header                                        |
-| J6                                |     1 | USB MINI B-TYPE SMT Connector, Right Angle, 9 PINS   |
-| J7                                |     1 | 10 Pin Header                                        |
-| JU1-JU3                           |     3 | 4 Pin Header                                         |
-| L1, L2                            |     2 | 28 Ferrite-Bead Inductor SMT (0603), 25%; 4A         |
-| MH1-MH4                           |     4 | 5/8IN Round-Thru Hole Spacer; No Thread; M3.5; Nylon |
-| R1, R3-R12, R45, R58-R63, R70-R75 |    24 | 47 Resistor SMT (0402), 5%, 0.1W                     |
-| R2, R43, R44                      |     3 | 100k Ω Resistor (0603), 5%; 0.1W                     |
-| R19-R22                           |     4 | 75 Ω Resistor (0603), 0.1%, 0.10W                    |
-| R23-R26                           |     4 | 121 Ω Resistor (0603), 0.1%, 0.10W                   |
-| R27-R41, R47-R49                  |    18 | 0 Ω Resistor; 0402, 0%, 0.10W                        |
-| R42, R54, R55                     |     3 | 49.9 Ω Resistor (0603), 1%, 0.10W                    |
-| R46                               |     1 | 10k Ω Resistor, 10%, 0.5W                            |
-| R56, R57, R65                     |     3 | 100 Ω Resistor (0603), 1%, 0.10W                     |
-| R64                               |     1 | 0 Ω Resistor (0603), 5%, 0.10W                       |
-| R66-R68, R83-R85                  |     6 | 10k Ω Resistor (0603), 5%, 0.10W                     |
-| R69                               |     1 | 2.2k Ω Resistor (0603), 2.2k Ω , 5%, 0.10W           |
-| R76-R78                           |     3 | 75 Ω Resistor (0603), 1%, 0.10W                      |
+| REF DES | QTY | DESCRIPTION |
+| - | - | - |
+| C54, C55, C75, C78 | 4 | 0.01µF Ceramic Capacitor SMT (0603), 25V, 10% |
+| C80 | 1 | 3.3µF Ceramic Capacitor SMT (0402), 6.3V, 20%, X5R |
+| CLK, SYNC, VINA, VINB | 4 | SMAConnector, 5 Pins |
+| D2 | 1 | Schottky Diode, PIV = 70V, PD = 0.25W |
+| DS1-DS4 | 4 | Green LED SMT (0603) |
+| GND, VSUPPLY | 2 | Banana Connector |
+| J1, J8-J10, JU6, JU7, JU9, JU10 | 8 | 2 Pin Header |
+| J5 | 1 | 48 Pin Header |
+| J6 | 1 | USB MINI B-TYPE SMT Connector, Right Angle, 9 PINS |
+| J7 | 1 | 10 Pin Header |
+| JU1-JU3 | 3 | 4 Pin Header |
+| L1, L2 | 2 | 28 Ferrite-Bead Inductor SMT (0603), 25%; 4A |
+| MH1-MH4 | 4 | 5/8IN Round-Thru Hole Spacer; No Thread; M3.5; Nylon |
+| R1, R3-R12, R45, R58-R63, R70-R75 | 24 | 47 Resistor SMT (0402), 5%, 0.1W |
+| R2, R43, R44 | 3 | 100k Ω Resistor (0603), 5%; 0.1W |
+| R19-R22 | 4 | 75 Ω Resistor (0603), 0.1%, 0.10W |
+| R23-R26 | 4 | 121 Ω Resistor (0603), 0.1%, 0.10W |
+| R27-R41, R47-R49 | 18 | 0 Ω Resistor; 0402, 0%, 0.10W |
+| R42, R54, R55 | 3 | 49.9 Ω Resistor (0603), 1%, 0.10W |
+| R46 | 1 | 10k Ω Resistor, 10%, 0.5W |
+| R56, R57, R65 | 3 | 100 Ω Resistor (0603), 1%, 0.10W |
+| R64 | 1 | 0 Ω Resistor (0603), 5%, 0.10W |
+| R66-R68, R83-R85 | 6 | 10k Ω Resistor (0603), 5%, 0.10W |
+| R69 | 1 | 2.2k Ω Resistor (0603), 2.2k Ω , 5%, 0.10W |
+| R76-R78 | 3 | 75 Ω Resistor (0603), 1%, 0.10W |
 
 Evaluate: MAX19505-MAX19507/
 
 MAX19515-MAX19517
 
-| REF DES                |   QTY | DESCRIPTION                                                                                          |
-|------------------------|-------|------------------------------------------------------------------------------------------------------|
-| R81                    |     1 | 1k Ω Resistor (0603), 5%, 0.10W                                                                      |
-| R82                    |     1 | 12k Ω Resistor (0603), 1%, 0.10W                                                                     |
-| S1                     |     1 | Surface Mount Tactile Switch, SMT                                                                    |
-| T1-T4                  |     4 | 0.4-800MHz Transformer, SMT                                                                          |
-| T5                     |     1 | 0.20MHz TO 400MHz, Transformer, SMT                                                                  |
-| TP1, TP2               |     2 | Orange Test Point                                                                                    |
-| TP3                    |     1 | Black Test Point                                                                                     |
-| U1                     |     1 | ADC, Dual-Channel, 10-BIT, 130Msps, TQFN 48-EP                                                       |
-| U2                     |     1 | Ultra-Low-Noise, High PSRR, Low-Dropout, Linear Regulator                                            |
-| U3                     |     1 | Usb, Quad High Speed USB to Multipurpose UART/MPSSE IC, LQFP 64 12X12                                |
-| U4                     |     1 | 4-Bit Dual-Supply Bus Transceiver With Configurable Voltage Translation And 3-State Output, TSSOP 16 |
-| U9                     |     1 | EEPROM, 2K, 16-BIT MICROWIRE Compatible Serial EEPROM, NSOIC8 150MIL                                 |
-| U10                    |     1 | TINYLOGIC, ULP-AS Dual Inverter, SC70-6                                                              |
-| U11, U12               |     2 | 16-BIT Buffer/Driver with 3-State Outputs, TSSOP 48                                                  |
-| U14, U15               |     2 | LOW-NOISE LDO regulator PIN-Selectable Output Voltage. TDFN8 2X2                                     |
-| USB3V3                 |     1 | Red Test Point                                                                                       |
-| Y1                     |     1 | Crystal, SMT, 18pF, 12MHz                                                                            |
-| PCB                    |     1 | PCB: MAX19517                                                                                        |
-| J2-J4                  |     0 | Not Installed, 2 Pin Header                                                                          |
-| R13-R18, R50, R52, R53 |     0 | Not Installed, (0603) Resistor                                                                       |
-| C32-C35                |     0 | Not Installed, (0402) Non-Polar Capacitor                                                            |
-| R51                    |     0 | Not Installed, (0402) Resistor                                                                       |
+| REF DES | QTY | DESCRIPTION |
+| - | - | - |
+| R81 | 1 | 1k Ω Resistor (0603), 5%, 0.10W |
+| R82 | 1 | 12k Ω Resistor (0603), 1%, 0.10W |
+| S1 | 1 | Surface Mount Tactile Switch, SMT |
+| T1-T4 | 4 | 0.4-800MHz Transformer, SMT |
+| T5 | 1 | 0.20MHz TO 400MHz, Transformer, SMT |
+| TP1, TP2 | 2 | Orange Test Point |
+| TP3 | 1 | Black Test Point |
+| U1 | 1 | ADC, Dual-Channel, 10-BIT, 130Msps, TQFN 48-EP |
+| U2 | 1 | Ultra-Low-Noise, High PSRR, Low-Dropout, Linear Regulator |
+| U3 | 1 | Usb, Quad High Speed USB to Multipurpose UART/MPSSE IC, LQFP 64 12X12 |
+| U4 | 1 | 4-Bit Dual-Supply Bus Transceiver With Configurable Voltage Translation And 3-State Output, TSSOP 16 |
+| U9 | 1 | EEPROM, 2K, 16-BIT MICROWIRE Compatible Serial EEPROM, NSOIC8 150MIL |
+| U10 | 1 | TINYLOGIC, ULP-AS Dual Inverter, SC70-6 |
+| U11, U12 | 2 | 16-BIT Buffer/Driver with 3-State Outputs, TSSOP 48 |
+| U14, U15 | 2 | LOW-NOISE LDO regulator PIN-Selectable Output Voltage. TDFN8 2X2 |
+| USB3V3 | 1 | Red Test Point |
+| Y1 | 1 | Crystal, SMT, 18pF, 12MHz |
+| PCB | 1 | PCB: MAX19517 |
+| J2-J4 | 0 | Not Installed, 2 Pin Header |
+| R13-R18, R50, R52, R53 | 0 | Not Installed, (0603) Resistor |
+| C32-C35 | 0 | Not Installed, (0402) Non-Polar Capacitor |
+| R51 | 0 | Not Installed, (0402) Resistor |
 
 │
 
@@ -134,33 +134,33 @@ MAX19515-MAX19517
 
 ## EV Kit-Specific Component List
 
-| PART           | DESIGNATION   | DESCRIPTION                                         |
-|----------------|---------------|-----------------------------------------------------|
-| MAX19505EVKIT+ | U1            | 8-bit 65Msps dualADC (48 TQFN) Maxim MAX19505ETM+   |
-| MAX19506EVKIT+ | U1            | 8-bit 100Msps dualADC (48 TQFN) Maxim MAX19506ETM+  |
-| MAX19507EVKIT+ | U1            | 8-bit 130Msps dualADC (48 TQFN) Maxim MAX19507ETM+  |
-| MAX19515EVKIT+ | U1            | 10-bit 65Msps dualADC (48 TQFN) Maxim MAX19515ETM+  |
-| MAX19516EVKIT+ | U1            | 10-bit 100Msps dualADC (48 TQFN) Maxim MAX19516ETM+ |
-| MAX19517EVKIT+ | U1            | 10-bit 130Msps dualADC (48 TQFN) Maxim MAX19517ETM+ |
+| PART | DESIGNATION | DESCRIPTION |
+| - | - | - |
+| MAX19505EVKIT+ | U1 | 8-bit 65Msps dualADC (48 TQFN) Maxim MAX19505ETM+ |
+| MAX19506EVKIT+ | U1 | 8-bit 100Msps dualADC (48 TQFN) Maxim MAX19506ETM+ |
+| MAX19507EVKIT+ | U1 | 8-bit 130Msps dualADC (48 TQFN) Maxim MAX19507ETM+ |
+| MAX19515EVKIT+ | U1 | 10-bit 65Msps dualADC (48 TQFN) Maxim MAX19515ETM+ |
+| MAX19516EVKIT+ | U1 | 10-bit 100Msps dualADC (48 TQFN) Maxim MAX19516ETM+ |
+| MAX19517EVKIT+ | U1 | 10-bit 130Msps dualADC (48 TQFN) Maxim MAX19517ETM+ |
 
 ## Component Suppliers
 
-| SUPPLIER                                     | PHONE        | WEBSITE                     |
-|----------------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.                  | 631-435-1110 | www.centralsemi.com         |
-| Coilcraft, Inc.                              | 847-639-6400 | www.coilcraft.com           |
-| Diodes, Inc.                                 | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                      | 888-522-5372 | www.fairchildsemi.com       |
-| Future Technology Devices International Ltd. | -            | www.ftdichip.com            |
-| IRC, Inc.                                    | 361-992-7900 | www.irctt.com               |
-| Mini-Circuits                                | 718-934-4500 | www.minicircuits.com        |
-| Murata Electronics North America, Inc.       | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                              | 800-344-2112 | www.panasonic.com           |
-| Link Instruments                             | 973-808-8990 | www.linkinstruments.com     |
-| Susumu International USA                     | 208-328-0307 | www.susumu-usa.com          |
-| Taiyo Yuden                                  | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                                    | 847-803-6100 | www.component.tdk.com       |
-| Texas Instruments Inc.                       | 972-644-5580 | www.ti.com                  |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Diodes, Inc. | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Future Technology Devices International Ltd. | - | www.ftdichip.com |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
+| Mini-Circuits | 718-934-4500 | www.minicircuits.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Link Instruments | 973-808-8990 | www.linkinstruments.com |
+| Susumu International USA | 208-328-0307 | www.susumu-usa.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Texas Instruments Inc. | 972-644-5580 | www.ti.com |
 
 Note: Indicate that you are using the MAX19505, MAX19506, MAX19507, MAX19515, MAX19516, or MAX19517 when contacting these component suppliers.
 
@@ -174,15 +174,15 @@ MAX19515-MAX19517
 
 ## MAX19505-MAX19507/ MAX19515-MAX19517 EV Kit Files
 
-| FILE                                       | DESCRIPTION                                |
-|--------------------------------------------|--------------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX195xxDualADCEVKit SoftwareInstaller.exe | Installs the EV kit files on your computer |
-| MAX195xxGUI.exe                            | Application program                        |
-| ftd2xx.dll                                 | Supporting Library                         |
-| MaximStyle.dll                             | Supporting Library                         |
-| libMPSSE.dll                               | Supporting Library                         |
-| FTD2XX_NET.dll                             | Supporting Library                         |
-| unins000.exe                               | Uninstalls the EV kit software             |
+| MAX195xxGUI.exe | Application program |
+| ftd2xx.dll | Supporting Library |
+| MaximStyle.dll | Supporting Library |
+| libMPSSE.dll | Supporting Library |
+| FTD2XX_NET.dll | Supporting Library |
+| unins000.exe | Uninstalls the EV kit software |
 
 ## Quick Start
 
@@ -347,14 +347,14 @@ In  single-ended operation, the clock signal is applied to the ADC through a buf
 
 ## Table 1. J5 Header and IO3232A Pin Relationships
 
-| J5 HEADER FROM EV KIT   | IO3232A PINS                           |
-|-------------------------|----------------------------------------|
-| DCLKA                   | Ext. clk0 (interchangeable with DCLKB) |
-| DORA                    | PIN 10                                 |
-| D9A:D0A                 | PINS 9:0, respectively                 |
-| D9B:D0B                 | PINS 25:16, respectively               |
-| DORB                    | PIN 26                                 |
-| DCLKB                   | Ext. clk0 (interchangeable with DCLKA) |
+| J5 HEADER FROM EV KIT | IO3232A PINS |
+| - | - |
+| DCLKA | Ext. clk0 (interchangeable with DCLKB) |
+| DORA | PIN 10 |
+| D9A:D0A | PINS 9:0, respectively |
+| D9B:D0B | PINS 25:16, respectively |
+| DORB | PIN 26 |
+| DCLKB | Ext. clk0 (interchangeable with DCLKA) |
 
 ## Evaluate: MAX19505-MAX19507/ MAX19515-MAX19517
 
@@ -374,23 +374,23 @@ Although  this  family  of  ADCs  accepts  differential  analog input signals, t
 
 ## Table 2. MAX8902A Output Voltage for AVDD (J1 and J9)
 
-| J1      | J9      | AVDD   | VSUPPLY MIN   |
-|---------|---------|--------|---------------|
-| OPEN    | INSTALL | 1.8V*  | 2.1V          |
-| OPEN    | OPEN    | 2.5V   | 2.8V          |
-| INSTALL | INSTALL | 3.0V   | 3.3V          |
-| INSTALL | OPEN    | 3.3V   | 3.6V          |
+| J1 | J9 | AVDD | VSUPPLY MIN |
+| - | - | - | - |
+| OPEN | INSTALL | 1.8V* | 2.1V |
+| OPEN | OPEN | 2.5V | 2.8V |
+| INSTALL | INSTALL | 3.0V | 3.3V |
+| INSTALL | OPEN | 3.3V | 3.6V |
 
 * Default
 
 ## Table 3. MAX8902A Output Voltage for OVDD and VLOGIC (J8 and J10)
 
-| J8      | J10     | OVDD/VLOGIC   | VSUPPLY MIN   |
-|---------|---------|---------------|---------------|
-| OPEN    | INSTALL | 1.8V*         | 2.1V          |
-| OPEN    | OPEN    | 2.5V          | 2.8V          |
-| INSTALL | INSTALL | 3.0V          | 3.3V          |
-| INSTALL | OPEN    | 3.3V          | 3.6V          |
+| J8 | J10 | OVDD/VLOGIC | VSUPPLY MIN |
+| - | - | - | - |
+| OPEN | INSTALL | 1.8V* | 2.1V |
+| OPEN | OPEN | 2.5V | 2.8V |
+| INSTALL | INSTALL | 3.0V | 3.3V |
+| INSTALL | OPEN | 3.3V | 3.6V |
 
 * Default
 
@@ -412,17 +412,17 @@ The SPEN pin  selects  the  means  of  programming the  internal  registers  of 
 
 ## Table 4. Jumper JU7 Functions
 
-| SHUNT POSITION   | SPEN PIN                                           | 3-WIRE SERIAL PORT                   |
-|------------------|----------------------------------------------------|--------------------------------------|
-| Installed        | Connected toAVDD                                   | Disabled (parallel programming mode) |
-| Not installed*   | Connected to GND though a 100k Ω pulldown resistor | Enabled (SPI programming)            |
+| SHUNT POSITION | SPEN PIN | 3-WIRE SERIAL PORT |
+| - | - | - |
+| Installed | Connected toAVDD | Disabled (parallel programming mode) |
+| Not installed* | Connected to GND though a 100k Ω pulldown resistor | Enabled (SPI programming) |
 
 ## Table 5. Jumper JU6 Functions ( SPEN = AVDD)
 
-| SHUNT POSITION   | SHDN PIN                                            | POWER STATE ( SPEN = AVDD)   |
-|------------------|-----------------------------------------------------|------------------------------|
-| Installed        | Connected toAVDD                                    | Complete power-down          |
-| Not installed*   | Connected to GND through a 100k Ω pulldown resistor | CHA+ CHB active              |
+| SHUNT POSITION | SHDN PIN | POWER STATE ( SPEN = AVDD) |
+| - | - | - |
+| Installed | Connected toAVDD | Complete power-down |
+| Not installed* | Connected to GND through a 100k Ω pulldown resistor | CHA+ CHB active |
 
 Evaluate: MAX19505-MAX19507/
 
@@ -454,18 +454,18 @@ Jumpers JU1, JU2, JU3, and JU7 control the feature selection when the serial por
 
 ## Table 6. Parallel Programming Feature Selection
 
-| SCLK/DIV (JU1)    | SDIN/FORMAT (JU2)   | CS /OUTSEL (JU3)   |   SPEN (JU7) | DESCRIPTION                                                          |
-|-------------------|---------------------|--------------------|--------------|----------------------------------------------------------------------|
-| SCLK              | SDIN                | CS                 |            0 | Serial port active. Features are programmed through the serial port. |
-| X                 | 0                   | X                  |            1 | Two's complement                                                     |
-| X                 | VDD                 | X                  |            1 | Offset binary                                                        |
-| X                 | (Unconnected pin)   | X                  |            1 | Gray code                                                            |
-| 0                 | X                   | X                  |            1 | Clock divide-by-1                                                    |
-| VDD               | X                   | X                  |            1 | Clock divide-by-2                                                    |
-| (Unconnected pin) | X                   | X                  |            1 | Clock divide-by-4                                                    |
-| X                 | X                   | 0                  |            1 | CMOS (dual bus)                                                      |
-| X                 | X                   | VDD                |            1 | MUX CMOS (channel A data bus)                                        |
-| X                 | X                   | (Unconnected pin)  |            1 | MUX CMOS (channel B data bus)                                        |
+| SCLK/DIV (JU1) | SDIN/FORMAT (JU2) | CS /OUTSEL (JU3) | SPEN (JU7) | DESCRIPTION |
+| - | - | - | - | - |
+| SCLK | SDIN | CS | 0 | Serial port active. Features are programmed through the serial port. |
+| X | 0 | X | 1 | Two's complement |
+| X | VDD | X | 1 | Offset binary |
+| X | (Unconnected pin) | X | 1 | Gray code |
+| 0 | X | X | 1 | Clock divide-by-1 |
+| VDD | X | X | 1 | Clock divide-by-2 |
+| (Unconnected pin) | X | X | 1 | Clock divide-by-4 |
+| X | X | 0 | 1 | CMOS (dual bus) |
+| X | X | VDD | 1 | MUX CMOS (channel A data bus) |
+| X | X | (Unconnected pin) | 1 | MUX CMOS (channel B data bus) |
 
 X = Don't care.
 
@@ -651,11 +651,11 @@ MAX19515/MAX19516/MAX19517 EV Kit PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                 | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------------------------|-----------------|
-|                 0 | 11/08           | Initial release                                             | -               |
-|                 1 | 7/09            | Corrected connector name on DCEP board                      | 5, 10           |
-|                 2 | 7/19            | Updated to match Rev C and Rev D hardware, plus updated GUI | 1-30            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/08 | Initial release | - |
+| 1 | 7/09 | Corrected connector name on DCEP board | 5, 10 |
+| 2 | 7/19 | Updated to match Rev C and Rev D hardware, plus updated GUI | 1-30 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

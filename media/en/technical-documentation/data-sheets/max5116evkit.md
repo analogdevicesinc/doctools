@@ -7,8 +7,8 @@ The MAX5116 EV kit printed-circuit board (PCB) comes with the MAX5116EEE+ instal
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5116EVKIT+ | EV Kit |
 
 +Denotes lead-free and RoHS compliant.
@@ -32,36 +32,36 @@ The MAX5116 EV kit printed-circuit board (PCB) comes with the MAX5116EEE+ instal
 
 Windows and Windows Vista are registered trademarks of Microsoft Corp.
 
-| DESIGNATION                                        |   QTY | DESCRIPTION                                                              |
-|----------------------------------------------------|-------|--------------------------------------------------------------------------|
-| C1, C12, C14, C33, C37                             |     5 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M       |
-| C2, C3                                             |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J        |
-| C4                                                 |     1 | 0.033µF ±10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
-| C5-C10, C17, C18, C19, C22, C24, C25, C27-C32, C36 |    19 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K         |
-| C11, C13, C23, C26, C41, C42, C43                  |     7 | 1µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K           |
-| C15, C16                                           |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J        |
-| C20, C21, C34, C35, C38, C39, C40                  |     0 | Not installed, ceramic capacitors (0603)                                 |
-| J1                                                 |     1 | USB series type-B right-angle PC- mount receptacle                       |
-| JU1, JU9, JU11                                     |     3 | 4-pin headers                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C12, C14, C33, C37 | 5 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M |
+| C2, C3 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C4 | 1 | 0.033µF ±10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
+| C5-C10, C17, C18, C19, C22, C24, C25, C27-C32, C36 | 19 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C11, C13, C23, C26, C41, C42, C43 | 7 | 1µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K |
+| C15, C16 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| C20, C21, C34, C35, C38, C39, C40 | 0 | Not installed, ceramic capacitors (0603) |
+| J1 | 1 | USB series type-B right-angle PC- mount receptacle |
+| JU1, JU9, JU11 | 3 | 4-pin headers |
 
 ## Component List
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                                                           |
-|-----------------------------|-------|---------------------------------------------------------------------------------------|
-| JU2-JU8, JU10, JU12         |     9 | 3-pin headers                                                                         |
-| L1                          |     1 | Ferrite bead                                                                          |
-| R1, R2                      |     2 | 27 Ω ±5% resistors (0603)                                                             |
-| R3                          |     1 | 1.5k Ω ±5% resistor (0603)                                                            |
-| R4                          |     1 | 470 Ω ±5% resistor (0603)                                                             |
-| R5                          |     1 | 2.2k Ω ±5% resistor (0603)                                                            |
-| R6                          |     1 | 10k Ω ±5% resistor (0603)                                                             |
-| R10                         |     1 | 169k Ω ±1% resistor (0603)                                                            |
-| R11                         |     1 | 100k Ω ±1% resistor (0603)                                                            |
-| R12-R16, R19, R20, R23, R24 |     0 | Not installed, resistors-short (PC trace) (0603)                                      |
-| R17, R18, R21, R22          |     4 | 2.4k Ω ±5% resistors (0603)                                                           |
-| U1                          |     1 | Nonvolatile, quad, 8-bit DAC with 2-wire serial interface (16 QSOP) Maxim MAX5116EEE+ |
-| U2                          |     1 | Adjustable output LDO regulator (5 SC70) Maxim MAX8512EXK+T                           |
-| U3                          |     1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+T                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU2-JU8, JU10, JU12 | 9 | 3-pin headers |
+| L1 | 1 | Ferrite bead |
+| R1, R2 | 2 | 27 Ω ±5% resistors (0603) |
+| R3 | 1 | 1.5k Ω ±5% resistor (0603) |
+| R4 | 1 | 470 Ω ±5% resistor (0603) |
+| R5 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R6 | 1 | 10k Ω ±5% resistor (0603) |
+| R10 | 1 | 169k Ω ±1% resistor (0603) |
+| R11 | 1 | 100k Ω ±1% resistor (0603) |
+| R12-R16, R19, R20, R23, R24 | 0 | Not installed, resistors-short (PC trace) (0603) |
+| R17, R18, R21, R22 | 4 | 2.4k Ω ±5% resistors (0603) |
+| U1 | 1 | Nonvolatile, quad, 8-bit DAC with 2-wire serial interface (16 QSOP) Maxim MAX5116EEE+ |
+| U2 | 1 | Adjustable output LDO regulator (5 SC70) Maxim MAX8512EXK+T |
+| U3 | 1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+T |
 
 1
 
@@ -73,19 +73,19 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                 |
-|---------------|-------|-------------------------------------------------------------|
-| U4            |     1 | UART-to-USB converter (32 TQFP) FTDI FT232BL                |
-| U5            |     1 | 93C46type3-wireEEPROM (8 SO) Atmel AT93C46A-10SU-2.7        |
-| U6            |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+            |
-| U7, U8        |     2 | Bidirectional level translators (8 TDFN) Maxim MAX3394EETA+ |
-| U9, U10       |     2 | 2.5V voltage references (8 SO) Maxim MAX6126BASA25+         |
-| Y1            |     1 | 16MHz crystal                                               |
-| Y2            |     1 | 6MHz crystal                                                |
-| Y3            |     0 | Not installed                                               |
-| -             |     1 | USBhigh-speed A-to-B cables, 5ft (1.5m)                     |
-| -             |    12 | Shunts                                                      |
-| -             |     1 | PCB: MAX5116 Evaluation Kit+                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U4 | 1 | UART-to-USB converter (32 TQFP) FTDI FT232BL |
+| U5 | 1 | 93C46type3-wireEEPROM (8 SO) Atmel AT93C46A-10SU-2.7 |
+| U6 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U7, U8 | 2 | Bidirectional level translators (8 TDFN) Maxim MAX3394EETA+ |
+| U9, U10 | 2 | 2.5V voltage references (8 SO) Maxim MAX6126BASA25+ |
+| Y1 | 1 | 16MHz crystal |
+| Y2 | 1 | 6MHz crystal |
+| Y3 | 0 | Not installed |
+| - | 1 | USBhigh-speed A-to-B cables, 5ft (1.5m) |
+| - | 12 | Shunts |
+| - | 1 | PCB: MAX5116 Evaluation Kit+ |
 
 ## Quick Start
 
@@ -108,23 +108,23 @@ The MAX5116 EV Kit is fully assembled and tested. Follow the steps below to veri
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com        |
-| Taiyo Yuden           | 800-348-2496 | www.t-yuden.com       |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5116 or MAX5109 when contacting these component suppliers.
 
 ## MAX5116 EV Kit Files
 
-| FILE                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX5116.EXE         | Application program                        |
-| FTDIBUS.INF         | USB device driver file                     |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX5116.EXE | Application program |
+| FTDIBUS.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 - 3) Verify that all jumpers (JU1-JU12) are in their default positions, as shown in Table 1.
 - 4) Connect the USB cable from the PC to the EV kit board. A Building Driver Database window pops up in addition to a New Hardware Found message when installing the USB driver for the first time. If you do not see a window that is similar to the one described above after 30s, remove the USB cable from the board and reconnect it. Administrator privileges are required to install the USB device driver on Windows 2000/XP/Vista. Refer to the USB\_Driver\_Help.PDF document included with the software if you have any problems during this step.
@@ -140,29 +140,29 @@ Note: Indicate that you are using the MAX5116 or MAX5109 when contacting these c
 
 ## Table 1. MAX5116 EV Kit Jumper Descriptions (JU1-JU12)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                                   |
-|----------|------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2              | Connects the VDD to VUSB (5V)                                                                                                                                                 |
-| JU1      | 1-3*             | Connects the VDD to VCC (3.3V)                                                                                                                                                |
-| JU1      | 1-4              | Connect external power supply to the VDD pad                                                                                                                                  |
-| JU2      | 1-2*             | MUTE signal connected to on-board microcontroller                                                                                                                             |
-| JU2      | 2-3              | Connect external MUTE signal to the on-board MUTE pad                                                                                                                         |
-| JU3      | 1-2*             | MAX5116 SCL signal connected to on-board microcontroller                                                                                                                      |
-| JU3      | 2-3              | Connect external SCL signal to the on-board SCL pad                                                                                                                           |
-| JU4      | 1-2*             | MAX5116 SDA signal connected to on-board microcontroller                                                                                                                      |
-| JU4      | 2-3              | Connect external SDA signal to the on-board SDA pad                                                                                                                           |
-| JU5-JU8  | 1-2*             | Connects the address pin to VDD                                                                                                                                               |
-| JU5-JU8  | 2-3              | Connects the address pin to GND                                                                                                                                               |
-| JU9      | 1-2              | Connects REFH (REFH0**) to VDD                                                                                                                                                |
-| JU9      | 1-3*             | Connects REFH (REFH0**) to the on-board MAX6126 voltage reference                                                                                                             |
-| JU9      | 1-4              | Connect external voltage reference to the REFH (REFH0**) pad                                                                                                                  |
-| JU10     | 1-2*             | Connects REFL (REFL0**) to GND                                                                                                                                                |
-| JU10     | 2-3              | Connect external voltage reference to the REFL (REFL0**) pad                                                                                                                  |
-| JU11     | 1-2              | Connects REFH1 to VDD when evaluating the MAX5109                                                                                                                             |
-| JU11     | 1-3              | Connects REFH1 to the on-board MAX6126 voltage reference when evaluating the MAX5109                                                                                          |
-| JU11     | 1-4*             | 1) Disconnects the N.C. pin when evaluating the MAX5116 2) Connect user-supplied voltage reference to the N.C. (REFH1**) pad when evaluating the MAX5109.                     |
-| JU12     | 1-2              | Connects REFL1 to GND when evaluating the MAX5109                                                                                                                             |
-| JU12     | 2-3*             | 1) Connects the OUT pin to the OUT (REFL1**) pad when evaluating the MAX5116 2) Connect user-supplied voltage reference to the OUT (REFL1**) pad when evaluating the MAX5109. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | Connects the VDD to VUSB (5V) |
+| JU1 | 1-3* | Connects the VDD to VCC (3.3V) |
+| JU1 | 1-4 | Connect external power supply to the VDD pad |
+| JU2 | 1-2* | MUTE signal connected to on-board microcontroller |
+| JU2 | 2-3 | Connect external MUTE signal to the on-board MUTE pad |
+| JU3 | 1-2* | MAX5116 SCL signal connected to on-board microcontroller |
+| JU3 | 2-3 | Connect external SCL signal to the on-board SCL pad |
+| JU4 | 1-2* | MAX5116 SDA signal connected to on-board microcontroller |
+| JU4 | 2-3 | Connect external SDA signal to the on-board SDA pad |
+| JU5-JU8 | 1-2* | Connects the address pin to VDD |
+| JU5-JU8 | 2-3 | Connects the address pin to GND |
+| JU9 | 1-2 | Connects REFH (REFH0**) to VDD |
+| JU9 | 1-3* | Connects REFH (REFH0**) to the on-board MAX6126 voltage reference |
+| JU9 | 1-4 | Connect external voltage reference to the REFH (REFH0**) pad |
+| JU10 | 1-2* | Connects REFL (REFL0**) to GND |
+| JU10 | 2-3 | Connect external voltage reference to the REFL (REFL0**) pad |
+| JU11 | 1-2 | Connects REFH1 to VDD when evaluating the MAX5109 |
+| JU11 | 1-3 | Connects REFH1 to the on-board MAX6126 voltage reference when evaluating the MAX5109 |
+| JU11 | 1-4* | 1) Disconnects the N.C. pin when evaluating the MAX5116 2) Connect user-supplied voltage reference to the N.C. (REFH1**) pad when evaluating the MAX5109. |
+| JU12 | 1-2 | Connects REFL1 to GND when evaluating the MAX5109 |
+| JU12 | 2-3* | 1) Connects the OUT pin to the OUT (REFL1**) pad when evaluating the MAX5116 2) Connect user-supplied voltage reference to the OUT (REFL1**) pad when evaluating the MAX5109. |
 
 <!-- image -->
 

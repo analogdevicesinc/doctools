@@ -23,19 +23,19 @@ The  EV  kit  accepts  single-ended  analog  inputs  from an  analog  signal  so
 
 ## Ordering Information
 
-| PART            | TYPE                               |
-|-----------------|------------------------------------|
-| MAX19527EVKIT + | EV Kit                             |
-| DCEP            | Data Converter Evaluation Platform |
+| PART | TYPE |
+| - | - |
+| MAX19527EVKIT + | EV Kit |
+| DCEP | Data Converter Evaluation Platform |
 
 ## Component List
 
-| DESIGNATION                |   QTY | DESCRIPTION                                                                                  |
-|----------------------------|-------|----------------------------------------------------------------------------------------------|
-| B9, CMOUT, TP1-TP8         |    10 | Red PC test points                                                                           |
-| C1-C16, C58, C62-C65, C114 |    22 | 0.1 F F Q 10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K or Murata GRM155R61A104K |
-| C41-C56                    |    16 | 39pF Q 5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H390J or Murata GRM1555C1H390J     |
-| C57, C77, C81              |     3 | 1 F F Q 10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105K or Murata GRM155R60J105K  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| B9, CMOUT, TP1-TP8 | 10 | Red PC test points |
+| C1-C16, C58, C62-C65, C114 | 22 | 0.1 F F Q 10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K or Murata GRM155R61A104K |
+| C41-C56 | 16 | 39pF Q 5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H390J or Murata GRM1555C1H390J |
+| C57, C77, C81 | 3 | 1 F F Q 10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105K or Murata GRM155R60J105K |
 
 Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -43,12 +43,12 @@ SPI is a trademark of Motorola, Inc.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION                                                                                                     |   QTY | DESCRIPTION                                                                                       |
-|-----------------------------------------------------------------------------------------------------------------|-------|---------------------------------------------------------------------------------------------------|
-| C59, C89, C90, C95-C98, C103-C106, C111, C112, C113, C130, C133, C135, C136, C137, C140, C141, C144, C145, C146 |    24 | 0.1 F F Q 10%, 50V X5R ceramic capacitors (0603) TDK C1608X5R1H104K or Murata GRM188R51H104K      |
-| C60, C61, C66-C69                                                                                               |     0 | Not installed, ceramic capacitors (0603)                                                          |
-| C74, C78                                                                                                        |     2 | 220 F F Q 20%, 6.3V tantalum capacitors (C case) AVX TPSC227M006R0250 or KEMET T495C227K006ATE225 |
-| C75, C79                                                                                                        |     0 | Not installed, tantalum capacitors (C case)                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C59, C89, C90, C95-C98, C103-C106, C111, C112, C113, C130, C133, C135, C136, C137, C140, C141, C144, C145, C146 | 24 | 0.1 F F Q 10%, 50V X5R ceramic capacitors (0603) TDK C1608X5R1H104K or Murata GRM188R51H104K |
+| C60, C61, C66-C69 | 0 | Not installed, ceramic capacitors (0603) |
+| C74, C78 | 2 | 220 F F Q 20%, 6.3V tantalum capacitors (C case) AVX TPSC227M006R0250 or KEMET T495C227K006ATE225 |
+| C75, C79 | 0 | Not installed, tantalum capacitors (C case) |
 
 1
 
@@ -56,50 +56,50 @@ SPI is a trademark of Motorola, Inc.
 
 ## Component List (continued)
 
-| DESIGNATION                                        |   QTY | DESCRIPTION                                                                                         |
-|----------------------------------------------------|-------|-----------------------------------------------------------------------------------------------------|
-| C76, C80, C82                                      |     3 | 10 F F Q 20%, 10V X5R ceramic capacitors (1210) TDK C3225X5R1A106M or Murata GRM32ER61A106K         |
-| C83, C85, C86, C88, C131                           |     5 | 10 F F Q 20%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A106K Murata GRM219R61A106K            |
-| C84, C87, C91-C94, C99-C102, C107-C110, C115, C116 |    16 | 0.01 F F Q 10%, 50V X5R ceramic capacitors (0603) Murata GRM188R61H103K or TDK C1608X5R1H103K       |
-| C132                                               |     1 | 1 F F Q 10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105K Murata GRM188R61A105K              |
-| C134                                               |     1 | 0.033 F F Q 10%, 16V (min) X5R ceramic capacitor (0603) Murata GRM188R71E333K or TDK C1608X7R1E333K |
-| C138, C139, C142, C143                             |     4 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J                                     |
-| CLK, IN1-IN8                                       |     9 | SMA PC-mount connectors                                                                             |
-| D1                                                 |     1 | Dual Schottky diode (SOT23) Central Semi CMPD6263S+ (Top Mark: D96)                                 |
-| H1                                                 |     1 | 120-position high-speed connector                                                                   |
-| H2                                                 |     1 | Dual-row (2 x 20) 40-pin header                                                                     |
-| J1                                                 |     1 | Dual-row (2 x 16) 32-pin header                                                                     |
-| J2                                                 |     1 | 2-pin header                                                                                        |
-| J10                                                |     1 | Dual-row (2 x 5) 10-pin header                                                                      |
-| JU1-JU8, JU10, JU14, JU15                          |    11 | 2-pin headers                                                                                       |
-| JU9                                                |     1 | 3-pin header                                                                                        |
-| JU11, JU12, JU13                                   |     3 | 4-pin headers                                                                                       |
-| JU20-JU27                                          |     0 | Not installed, 2-pin headers- short                                                                 |
-| L101                                               |     0 | Not installed, ferrite bead (0603)                                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C76, C80, C82 | 3 | 10 F F Q 20%, 10V X5R ceramic capacitors (1210) TDK C3225X5R1A106M or Murata GRM32ER61A106K |
+| C83, C85, C86, C88, C131 | 5 | 10 F F Q 20%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A106K Murata GRM219R61A106K |
+| C84, C87, C91-C94, C99-C102, C107-C110, C115, C116 | 16 | 0.01 F F Q 10%, 50V X5R ceramic capacitors (0603) Murata GRM188R61H103K or TDK C1608X5R1H103K |
+| C132 | 1 | 1 F F Q 10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105K Murata GRM188R61A105K |
+| C134 | 1 | 0.033 F F Q 10%, 16V (min) X5R ceramic capacitor (0603) Murata GRM188R71E333K or TDK C1608X7R1E333K |
+| C138, C139, C142, C143 | 4 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J |
+| CLK, IN1-IN8 | 9 | SMA PC-mount connectors |
+| D1 | 1 | Dual Schottky diode (SOT23) Central Semi CMPD6263S+ (Top Mark: D96) |
+| H1 | 1 | 120-position high-speed connector |
+| H2 | 1 | Dual-row (2 x 20) 40-pin header |
+| J1 | 1 | Dual-row (2 x 16) 32-pin header |
+| J2 | 1 | 2-pin header |
+| J10 | 1 | Dual-row (2 x 5) 10-pin header |
+| JU1-JU8, JU10, JU14, JU15 | 11 | 2-pin headers |
+| JU9 | 1 | 3-pin header |
+| JU11, JU12, JU13 | 3 | 4-pin headers |
+| JU20-JU27 | 0 | Not installed, 2-pin headers- short |
+| L101 | 0 | Not installed, ferrite bead (0603) |
 
-| DESIGNATION                                                        |   QTY | DESCRIPTION                                                                                   |
-|--------------------------------------------------------------------|-------|-----------------------------------------------------------------------------------------------|
-| P1                                                                 |     1 | USB type-B right-angle PC-mount receptacle                                                    |
-| R1-R32, R73-R76, R81-R84, R89, R90, R93, R95                       |    44 | 100 I Q 1% resistors (0603)                                                                   |
-| R33-R48                                                            |    16 | 10 I Q 1% resistors (0402)                                                                    |
-| R57-R72                                                            |    16 | 0 I ±5% resistors (0805)                                                                      |
-| R77-R80, R85- R88, R91, R92, R96, R98, R99, R102, R103, R104, R105 |     0 | Not installed, resistors (0603) R99, R103, and R104 are short (PC trace); all others are open |
-| R94                                                                |     1 | 10k I potentiometer, 19-turn, 3/8in                                                           |
-| R97                                                                |     1 | 100k I ±1% resistor (0603)                                                                    |
-| R100, R101                                                         |     2 | 49.9 I ±1% resistors (0603)                                                                   |
-| R130, R131                                                         |     2 | 27 I ±5% resistors (0603)                                                                     |
-| R132                                                               |     1 | 1.5k I ±5% resistor (0603)                                                                    |
-| R133                                                               |     1 | 2.2k I ±5% resistor (0603)                                                                    |
-| R134, R137                                                         |     2 | 10k I ±5% resistors (0603)                                                                    |
-| R135                                                               |     1 | 470 I ±5% resistor (0603)                                                                     |
-| R136                                                               |     1 | 1.1 I ±5% resistor (0603)                                                                     |
-| SW1                                                                |     1 | Momentary 6mm pushbutton switch                                                               |
-| T1-T8                                                              |     8 | 1:1, 800MHz RF transformers Mini-Circuits ADT1-1WT+                                           |
-| T9                                                                 |     1 | 1:2 RF transformer Coilcraft TTWB-2-B                                                         |
-| U1                                                                 |     1 | Octal 12-bit 50Msps ADC (144 CTBGA) Maxim MAX19527EXE+                                        |
-| U2, U3                                                             |     2 | 500mA LDO regulators (8 TDFN-EP*) Maxim MAX8902AATA+ (Top Mark: ABG)                          |
-| U4, U5, U6                                                         |     3 | Dual 2 x 2 crosspoint switches (32 TQFP) Maxim MAX9392EHJ+                                    |
-| U7                                                                 |     1 | TinyLogic ULP-A inverter (6 SC70) Fairchild NC7WV04P6X (Top Mark: V07)                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| P1 | 1 | USB type-B right-angle PC-mount receptacle |
+| R1-R32, R73-R76, R81-R84, R89, R90, R93, R95 | 44 | 100 I Q 1% resistors (0603) |
+| R33-R48 | 16 | 10 I Q 1% resistors (0402) |
+| R57-R72 | 16 | 0 I ±5% resistors (0805) |
+| R77-R80, R85- R88, R91, R92, R96, R98, R99, R102, R103, R104, R105 | 0 | Not installed, resistors (0603) R99, R103, and R104 are short (PC trace); all others are open |
+| R94 | 1 | 10k I potentiometer, 19-turn, 3/8in |
+| R97 | 1 | 100k I ±1% resistor (0603) |
+| R100, R101 | 2 | 49.9 I ±1% resistors (0603) |
+| R130, R131 | 2 | 27 I ±5% resistors (0603) |
+| R132 | 1 | 1.5k I ±5% resistor (0603) |
+| R133 | 1 | 2.2k I ±5% resistor (0603) |
+| R134, R137 | 2 | 10k I ±5% resistors (0603) |
+| R135 | 1 | 470 I ±5% resistor (0603) |
+| R136 | 1 | 1.1 I ±5% resistor (0603) |
+| SW1 | 1 | Momentary 6mm pushbutton switch |
+| T1-T8 | 8 | 1:1, 800MHz RF transformers Mini-Circuits ADT1-1WT+ |
+| T9 | 1 | 1:2 RF transformer Coilcraft TTWB-2-B |
+| U1 | 1 | Octal 12-bit 50Msps ADC (144 CTBGA) Maxim MAX19527EXE+ |
+| U2, U3 | 2 | 500mA LDO regulators (8 TDFN-EP*) Maxim MAX8902AATA+ (Top Mark: ABG) |
+| U4, U5, U6 | 3 | Dual 2 x 2 crosspoint switches (32 TQFP) Maxim MAX9392EHJ+ |
+| U7 | 1 | TinyLogic ULP-A inverter (6 SC70) Fairchild NC7WV04P6X (Top Mark: V07) |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -111,48 +111,48 @@ SPI is a trademark of Motorola, Inc.
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                    |
-|---------------|-------|----------------------------------------------------------------|
-| U8            |     1 | UART-to-USB converter (32 TQFP) FTDI FT232BL                   |
-| U9            |     1 | 93C46 type 3-wire EEPROM (8 SO) Atmel AT93C46EN-SH-B           |
-| U10           |     1 | Ultra-high-speed microcontroller (44 TQFP) Maxim DS89C450-ENL+ |
-| U11           |     1 | Level translator (20 TSSOP) Maxim MAX3002EUP+                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U8 | 1 | UART-to-USB converter (32 TQFP) FTDI FT232BL |
+| U9 | 1 | 93C46 type 3-wire EEPROM (8 SO) Atmel AT93C46EN-SH-B |
+| U10 | 1 | Ultra-high-speed microcontroller (44 TQFP) Maxim DS89C450-ENL+ |
+| U11 | 1 | Level translator (20 TSSOP) Maxim MAX3002EUP+ |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                         |
-|---------------|-------|-----------------------------------------------------|
-| U12           |     1 | Quad three-state driver (14 SO) Fairchild 74AC125SC |
-| U13           |     0 | Not installed, LDO regulator (5 SC70)               |
-| U14           |     0 | Not installed, level translator (14 TSSOP)          |
-| Y1            |     1 | 14.7456MHz crystal                                  |
-| Y2            |     1 | 6MHz crystal                                        |
-| -             |    15 | Shunts (JU1-JU15)                                   |
-| -             |     1 | PCB: MAX19527 EVALUATION KIT+                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U12 | 1 | Quad three-state driver (14 SO) Fairchild 74AC125SC |
+| U13 | 0 | Not installed, LDO regulator (5 SC70) |
+| U14 | 0 | Not installed, level translator (14 TSSOP) |
+| Y1 | 1 | 14.7456MHz crystal |
+| Y2 | 1 | 6MHz crystal |
+| - | 15 | Shunts (JU1-JU15) |
+| - | 1 | PCB: MAX19527 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corporation                        | 843-946-0238 | www.avxcorp.com             |
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| KEMET Corp.                            | 864-963-6300 | www.kemet.com               |
-| Mini-Circuits                          | 718-934-4500 | www.minicircuits.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
+| Mini-Circuits | 718-934-4500 | www.minicircuits.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Samtec, Inc.                           | 800-726-8329 | www.samtec.com              |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Samtec, Inc. | 800-726-8329 | www.samtec.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX19527 when contacting these component suppliers.
 
 ## MAX19527 EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX19527.EXE            | Application program                        |
-| FTD2XX.INF              | USB device driver file                     |
-| UNINST.INI              | Uninstalls the EV kit software             |
-| USB_Driver_Help_200.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX19527.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help_200.PDF | USB driver installation help file |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    3
 
@@ -204,44 +204,44 @@ The EV kit is a fully assembled and tested surface-mount board. Follow the steps
 
 Table 1. Jumper Configuration (JU1-JU15)
 
-| JUMPER   | SHUNT POSITION   | EV KIT FUNCTION                                            |
-|----------|------------------|------------------------------------------------------------|
-| JU1      | Not installed    | IN1 input network disconnected from CMOUT                  |
-| JU1      | Installed*       | IN1 input network connected to CMOUT                       |
-| JU2      | Not installed    | IN2 input network disconnected from CMOUT                  |
-| JU2      | Installed*       | IN2 input network connected to CMOUT                       |
-| JU3      | Not installed    | IN3 input network disconnected from CMOUT                  |
-| JU3      | Installed*       | IN3 input network connected to CMOUT                       |
-| JU4      | Not installed    | IN4 input network disconnected from CMOUT                  |
-| JU4      | Installed*       | IN4 input network connected to CMOUT                       |
-| JU5      | Not installed    | IN5 input network disconnected from CMOUT                  |
-| JU5      | Installed*       | IN5 input network connected to CMOUT                       |
-| JU6      | Not installed    | IN6 input network disconnected from CMOUT                  |
-| JU6      | Installed*       | IN6 input network connected to CMOUT                       |
-| JU8      | Not installed    | IN7 input network disconnected from CMOUT                  |
-| JU8      | Installed*       | IN7 input network connected to CMOUT                       |
-|          | Not installed    | IN8 input network disconnected from CMOUT                  |
-|          | Installed*       | IN8 input network connected to CMOUT                       |
-| JU9      | 1-2              | SHDN connected to AVDD (power-management mode to SHDN = 1) |
-| JU9      | 2-3*             | SHDN connected to GND (power-management mode to SHDN = 0)  |
-| JU10     | Not installed    | CMOUT disconnected from input networks                     |
-| JU10     | Installed*       | CMOUT connected to input networks                          |
-| JU11     | 1-2*             | SCLK signal supplied by the USB circuitry                  |
-| JU11     | 1-3              | Maintains the ADC register's content                       |
-| JU11     | 1-4              | For future use                                             |
-| JU11     | Not installed    | SCLK signal supplied by an external source at header J10   |
-| JU12     | 1-2*             | SDIO signal supplied by the USB circuitry                  |
-| JU12     | 1-3              | Maintains the ADC register's content                       |
-| JU12     | 1-4              | For future use                                             |
-| JU12     | Not installed    | SDIO signal supplied by an external source at header J10   |
-| JU13     | 1-2*             | CS signal supplied by the USB circuitry                    |
-| JU13     | 1-3              | Maintains the ADC register's content                       |
-| JU13     | 1-4              | For future use                                             |
-| JU13     | Not installed    | CS signal supplied by an external source at header J10     |
-| JU14     | Installed*       | 1.8V LDO (U2) powers the AVDD input                        |
-| JU14     | Not installed    | 1.8V LDO(U2) output disconnected from the AVDD input       |
-| JU15     | Installed*       | 1.8V LDO (U3) powers the OVDD input                        |
-| JU15     | Not installed    | 1.8V LDO (U3) output disconnected from the OVDD input      |
+| JUMPER | SHUNT POSITION | EV KIT FUNCTION |
+| - | - | - |
+| JU1 | Not installed | IN1 input network disconnected from CMOUT |
+| JU1 | Installed* | IN1 input network connected to CMOUT |
+| JU2 | Not installed | IN2 input network disconnected from CMOUT |
+| JU2 | Installed* | IN2 input network connected to CMOUT |
+| JU3 | Not installed | IN3 input network disconnected from CMOUT |
+| JU3 | Installed* | IN3 input network connected to CMOUT |
+| JU4 | Not installed | IN4 input network disconnected from CMOUT |
+| JU4 | Installed* | IN4 input network connected to CMOUT |
+| JU5 | Not installed | IN5 input network disconnected from CMOUT |
+| JU5 | Installed* | IN5 input network connected to CMOUT |
+| JU6 | Not installed | IN6 input network disconnected from CMOUT |
+| JU6 | Installed* | IN6 input network connected to CMOUT |
+| JU8 | Not installed | IN7 input network disconnected from CMOUT |
+| JU8 | Installed* | IN7 input network connected to CMOUT |
+|  | Not installed | IN8 input network disconnected from CMOUT |
+|  | Installed* | IN8 input network connected to CMOUT |
+| JU9 | 1-2 | SHDN connected to AVDD (power-management mode to SHDN = 1) |
+| JU9 | 2-3* | SHDN connected to GND (power-management mode to SHDN = 0) |
+| JU10 | Not installed | CMOUT disconnected from input networks |
+| JU10 | Installed* | CMOUT connected to input networks |
+| JU11 | 1-2* | SCLK signal supplied by the USB circuitry |
+| JU11 | 1-3 | Maintains the ADC register's content |
+| JU11 | 1-4 | For future use |
+| JU11 | Not installed | SCLK signal supplied by an external source at header J10 |
+| JU12 | 1-2* | SDIO signal supplied by the USB circuitry |
+| JU12 | 1-3 | Maintains the ADC register's content |
+| JU12 | 1-4 | For future use |
+| JU12 | Not installed | SDIO signal supplied by an external source at header J10 |
+| JU13 | 1-2* | CS signal supplied by the USB circuitry |
+| JU13 | 1-3 | Maintains the ADC register's content |
+| JU13 | 1-4 | For future use |
+| JU13 | Not installed | CS signal supplied by an external source at header J10 |
+| JU14 | Installed* | 1.8V LDO (U2) powers the AVDD input |
+| JU14 | Not installed | 1.8V LDO(U2) output disconnected from the AVDD input |
+| JU15 | Installed* | 1.8V LDO (U3) powers the OVDD input |
+| JU15 | Not installed | 1.8V LDO (U3) output disconnected from the OVDD input |
 
 * Default position.
 
@@ -317,14 +317,14 @@ The 100  Ohm  Input  Term checkbox  switches  100 I across differential clock in
 
 ## Table 2. Test Pattern Selection
 
-| TEST PATTERNS   | OUTPUT                                         |
-|-----------------|------------------------------------------------|
-| Skew            | (010101010101) à repeats every frame           |
-| SYNC            | (111111000000) à repeats every frame           |
-| Custom          | Custom test pattern à repeats every two frames |
-| Ramp            | 12-bit ramp from 0 to 4095 and repeats         |
-| Pseudo9         | Pseudorandom data pattern (short 2 9 sequence) |
-| Pseudo23        | Pseudorandom data pattern (long 2 23 sequence) |
+| TEST PATTERNS | OUTPUT |
+| - | - |
+| Skew | (010101010101) à repeats every frame |
+| SYNC | (111111000000) à repeats every frame |
+| Custom | Custom test pattern à repeats every two frames |
+| Ramp | 12-bit ramp from 0 to 4095 and repeats |
+| Pseudo9 | Pseudorandom data pattern (short 2 9 sequence) |
+| Pseudo23 | Pseudorandom data pattern (long 2 23 sequence) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    7
 
@@ -388,10 +388,10 @@ The EV kit is designed as a six-layer PCB to optimize the performance of the ADC
 
 ## Table 3. AVDD Input Power Configuration (JU14)
 
-| SHUNT POSITION   | AVDD (V)                               |
-|------------------|----------------------------------------|
-| Installed*       | 1.8V LDO (U2) powers the AVDD input    |
-| Not installed    | Power disconnected from the AVDD input |
+| SHUNT POSITION | AVDD (V) |
+| - | - |
+| Installed* | 1.8V LDO (U2) powers the AVDD input |
+| Not installed | Power disconnected from the AVDD input |
 
 and  the  LVDS  outputs  use  100 I differential  microstrip transmission lines. All singled-ended digital outputs use 50 I microstrip  transmission  lines.  The  trace  lengths  of the 100 I differential LVDS output lines are matched to within  a  few  thousands  of  an  inch  to  minimize  layoutdependent output-signal skew.
 
@@ -413,10 +413,10 @@ In  single-ended  operation,  the  clock  signal  is  applied at  the  CLK  SMA 
 
 ## Table 4. OVDD Input Power Configuration (JU15)
 
-| SHUNT POSITION   | OVDD (V)                               |
-|------------------|----------------------------------------|
-| Installed*       | 1.8V LDO (U3) powers the OVDD input    |
-| Not installed    | Power disconnected from the OVDD input |
+| SHUNT POSITION | OVDD (V) |
+| - | - |
+| Installed* | 1.8V LDO (U3) powers the OVDD input |
+| Not installed | Power disconnected from the OVDD input |
 
 * Default position.
 
@@ -460,12 +460,12 @@ Place  shunts  across  pins  1-2  of  jumpers  JU11,  JU12, and JU13 to control 
 
 ## Table 5. IN\_ Common-Mode Input-Voltage Configuration (JU10, JU1-JU8)
 
-| SHUNT POSITION   | SHUNT POSITION   | INPUT NETWORKS (IN1-IN8)                          |
-|------------------|------------------|---------------------------------------------------|
-| JU10             | JU1-JU8          | COMMON-MODE SETTING                               |
-| Installed*       | Installed*       | Input network connected to CMOUT                  |
-| Installed*       | Not installed    | Input common-mode voltage disconnected from CMOUT |
-| Not installed    | X                | Input networks disconnected from CMOUT            |
+| SHUNT POSITION | SHUNT POSITION | INPUT NETWORKS (IN1-IN8) |
+| - | - | - |
+| JU10 | JU1-JU8 | COMMON-MODE SETTING |
+| Installed* | Installed* | Input network connected to CMOUT |
+| Installed* | Not installed | Input common-mode voltage disconnected from CMOUT |
+| Not installed | X | Input networks disconnected from CMOUT |
 
 * Default position.
 
@@ -473,12 +473,12 @@ X = Don't care
 
 ## Table 6. SCLK Input Configuration (JU11)
 
-| SHUNT POSITION   | SCLK PIN                                           | EV KIT FUNCTION                                          |
-|------------------|----------------------------------------------------|----------------------------------------------------------|
-| 1-2*             | Connects to SCLK EV kit level translator circuitry | SCLK signal supplied by USB circuitry                    |
-| 1-3              | Connects to ground                                 | Maintains the ADC register's content                     |
-| 1-4              | Connects to SCLK DCEP level translator circuitry   | For future use                                           |
-| Not installed    | Connects to header J10-1                           | SCLK signal supplied by an external source at header J10 |
+| SHUNT POSITION | SCLK PIN | EV KIT FUNCTION |
+| - | - | - |
+| 1-2* | Connects to SCLK EV kit level translator circuitry | SCLK signal supplied by USB circuitry |
+| 1-3 | Connects to ground | Maintains the ADC register's content |
+| 1-4 | Connects to SCLK DCEP level translator circuitry | For future use |
+| Not installed | Connects to header J10-1 | SCLK signal supplied by an external source at header J10 |
 
 * Default position.
 
@@ -496,32 +496,32 @@ The ADC can also be placed in a low-power shutdown mode through  jumper  JU9.  T
 
 Table 7. SDIO Input Configuration (JU12)
 
-| SHUNT POSITION   | SDIO PIN                                           | EV KIT FUNCTION                                          |
-|------------------|----------------------------------------------------|----------------------------------------------------------|
-| 1-2*             | Connects to SDIO EV kit level translator circuitry | SDIO signal supplied by USB circuitry                    |
-| 1-3              | Connects to ground                                 | Maintains the ADC register's content                     |
-| 1-4              | Connects to SDIO DCEP level translator circuitry   | For future use                                           |
-| Not installed    | Connects to header J10-5                           | SDIO signal supplied by an external source at header J10 |
+| SHUNT POSITION | SDIO PIN | EV KIT FUNCTION |
+| - | - | - |
+| 1-2* | Connects to SDIO EV kit level translator circuitry | SDIO signal supplied by USB circuitry |
+| 1-3 | Connects to ground | Maintains the ADC register's content |
+| 1-4 | Connects to SDIO DCEP level translator circuitry | For future use |
+| Not installed | Connects to header J10-5 | SDIO signal supplied by an external source at header J10 |
 
 * Default position.
 
 Table 8. CS Input Configuration (JU13)
 
-| SHUNT POSITION   | CS PIN                                           | EV KIT FUNCTION                                        |
-|------------------|--------------------------------------------------|--------------------------------------------------------|
-| 1-2*             | Connects to CS EV kit level translator circuitry | CS signal supplied by USB circuitry EV kit software    |
-| 1-3              | Connects to ground                               | Maintains the ADC register's content                   |
-| 1-4              | Connects to CS DCEP level translator circuitry   | For future use                                         |
-| Not installed    | Connects to header J10-3                         | CS signal supplied by an external source at header J10 |
+| SHUNT POSITION | CS PIN | EV KIT FUNCTION |
+| - | - | - |
+| 1-2* | Connects to CS EV kit level translator circuitry | CS signal supplied by USB circuitry EV kit software |
+| 1-3 | Connects to ground | Maintains the ADC register's content |
+| 1-4 | Connects to CS DCEP level translator circuitry | For future use |
+| Not installed | Connects to header J10-3 | CS signal supplied by an external source at header J10 |
 
 * Default position.
 
 ## Table 9 SHDN Configuration (JU9)
 
-| SHUNT POSITION   | SHND PIN          | EV KIT FUNCTION                                               |
-|------------------|-------------------|---------------------------------------------------------------|
-| 1-2*             | Connected to AVDD | Use **When SHDN = 1 (IC bump B10)** software GUI box controls |
-| 2-3              | Connected to GND  | Use **When SHDN = 0 (IC bump B10)** software GUI box controls |
+| SHUNT POSITION | SHND PIN | EV KIT FUNCTION |
+| - | - | - |
+| 1-2* | Connected to AVDD | Use **When SHDN = 1 (IC bump B10)** software GUI box controls |
+| 2-3 | Connected to GND | Use **When SHDN = 0 (IC bump B10)** software GUI box controls |
 
 12      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -669,9 +669,9 @@ Figure 14. MAX19527 EV Kit PCB Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/10            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

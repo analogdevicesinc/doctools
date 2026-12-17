@@ -9,13 +9,13 @@ The  EV  kits  can  also  evaluate  various  versions  of  the devices  with  di
 
 ## Component List
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                                             |
-|---------------------------|-------|-----------------------------------------------------------------------------------------|
-| C1, C8                    |     2 | 0.1µF ±10%, 250V X7R ceramic capacitors (1206) Murata GRM31CR72E104K TDK C3216X7R2E104K |
-| C3, C9                    |     0 | Not installed, ceramic capacitors (0805)                                                |
-| C4, C10                   |     2 | 330µF, 35V electrolytic capacitors (10mm x 10.2mm x 12mm) Panasonic EEE-FK1V331GP       |
-| C6, C12                   |     2 | 0.22µF ±10%, 100V X7R ceramic capacitors (0805) Murata GRM21AR72A224KAC5#               |
-| COM, IN, OUT, SYSGND (x2) |     5 | 20G tinned copper bus wire from/ into 'U' shaped loops (0.25in off the PCB)             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C8 | 2 | 0.1µF ±10%, 250V X7R ceramic capacitors (1206) Murata GRM31CR72E104K TDK C3216X7R2E104K |
+| C3, C9 | 0 | Not installed, ceramic capacitors (0805) |
+| C4, C10 | 2 | 330µF, 35V electrolytic capacitors (10mm x 10.2mm x 12mm) Panasonic EEE-FK1V331GP |
+| C6, C12 | 2 | 0.22µF ±10%, 100V X7R ceramic capacitors (0805) Murata GRM21AR72A224KAC5# |
+| COM, IN, OUT, SYSGND (x2) | 5 | 20G tinned copper bus wire from/ into 'U' shaped loops (0.25in off the PCB) |
 
 Evaluate: MAX16128/MAX16129
 
@@ -36,16 +36,16 @@ Evaluate: MAX16128/MAX16129
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                               |
-|--------------------------|-------|---------------------------------------------------------------------------|
-| D1                       |     1 | 75V zener diode (SMA) Central Semi CMZ5946B                               |
-| D3, D6                   |     2 | 15V zener diodes (SOT23) Central Semi CMPZ5245B Diodes Inc. MMBZ5245B-7-F |
-| D4, D7                   |     2 | Green LEDs (1206)                                                         |
-| D5                       |     1 | 100V, 250mA Schottky diode (SOD323) NXP BAT46WJ,115                       |
-| FLAG , FLAG1 , RUN, RUN1 |     5 | Test points (5000)                                                        |
-| IN, OUT, SYSGND (x2)     |     8 | Banana jacks                                                              |
-| JU1-JU4                  |     4 | 2-pin headers, 0.1in centers                                              |
-| Q1, Q2                   |     2 | 100V, 50A n-channel MOSFETs (DPAK) Fairchild FDD86110 IR IRFR4510PbF      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | 75V zener diode (SMA) Central Semi CMZ5946B |
+| D3, D6 | 2 | 15V zener diodes (SOT23) Central Semi CMPZ5245B Diodes Inc. MMBZ5245B-7-F |
+| D4, D7 | 2 | Green LEDs (1206) |
+| D5 | 1 | 100V, 250mA Schottky diode (SOD323) NXP BAT46WJ,115 |
+| FLAG , FLAG1 , RUN, RUN1 | 5 | Test points (5000) |
+| IN, OUT, SYSGND (x2) | 8 | Banana jacks |
+| JU1-JU4 | 4 | 2-pin headers, 0.1in centers |
+| Q1, Q2 | 2 | 100V, 50A n-channel MOSFETs (DPAK) Fairchild FDD86110 IR IRFR4510PbF |
 
 <!-- image -->
 
@@ -53,33 +53,33 @@ Ordering Information appears at end of data sheet.
 
 ## Component List (continued)
 
-| DESIGNATION      |   QTY | DESCRIPTION                                            |
-|------------------|-------|--------------------------------------------------------|
-| Q3               |     1 | Dual n-channel MOSFET (PowerPAK, 8 SO) Vishay Si7964DP |
-| R5               |     1 | 100Ω ±5% resistor (1210) CRCW1210100RNEAHP             |
-| R6, R7, R25, R26 |     4 | 100kΩ ±5% resistors (0603)                             |
-| R8, R17          |     2 | 2.2kΩ ±1% resistors (0603)                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q3 | 1 | Dual n-channel MOSFET (PowerPAK, 8 SO) Vishay Si7964DP |
+| R5 | 1 | 100Ω ±5% resistor (1210) CRCW1210100RNEAHP |
+| R6, R7, R25, R26 | 4 | 100kΩ ±5% resistors (0603) |
+| R8, R17 | 2 | 2.2kΩ ±1% resistors (0603) |
 
 ## EV Kit-Specific Component List
 
-| EV KIT         | DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|----------------|---------------|-------|------------------------------------------------------------------------------|
-| MAX16128EVKIT# | U1, U2        |     2 | Load-dump/reverse-voltage protection circuit (8 µMAX®) Maxim MAX16128UAACAC+ |
-| MAX16129EVKIT# | U1, U2        |     2 | Load-dump/reverse-voltage protection circuit (8 µMAX) Maxim MAX16129UAEBD+   |
+| EV KIT | DESIGNATION | QTY | DESCRIPTION |
+| - | - | - | - |
+| MAX16128EVKIT# | U1, U2 | 2 | Load-dump/reverse-voltage protection circuit (8 µMAX®) Maxim MAX16128UAACAC+ |
+| MAX16129EVKIT# | U1, U2 | 2 | Load-dump/reverse-voltage protection circuit (8 µMAX) Maxim MAX16129UAEBD+ |
 
 ## Component Suppliers
 
-| SUPPLIER                    | PHONE        | WEBSITE                |
-|-----------------------------|--------------|------------------------|
-| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com    |
-| Diodes Incorporated         | 805-446-4800 | www.diodes.com         |
-| Fairchild Semiconductor     | 888-522-5372 | www.fairchildsemi.com  |
-| International Rectifier     | 310-322-3331 | www.irf.com            |
-| Murata Americas             | 800-241-6574 | www.murataamericas.com |
-| NXP Semiconductors          | 408-474-8142 | www.nxp.com            |
-| Panasonic Corp.             | 800-344-2112 | www.panasonic.com      |
-| TDK Corp.                   | 847-803-6100 | www.component.tdk.com  |
-| Vishay                      | 402-563-6866 | www.vishay.com         |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| International Rectifier | 310-322-3331 | www.irf.com |
+| Murata Americas | 800-241-6574 | www.murataamericas.com |
+| NXP Semiconductors | 408-474-8142 | www.nxp.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -89,15 +89,15 @@ Indicate that you are using the MAX16128 and/or MAX16129 when contacting these c
 
 Evaluate: MAX16128/MAX16129
 
-| DESIGNATION   |   QTY | DESCRIPTION                            |
-|---------------|-------|----------------------------------------|
-| R9, R16       |     2 | 56Ω ±5% resistors (0603)               |
-| R10           |     1 | 10Ω ±5% resistor (0603)                |
-| R11, R14, R19 |     0 | Not installed, resistors (0603)        |
-| R12, R13, R24 |     3 | 1kΩ ±5% resistors (0603)               |
-| U1, U2        |     2 | See the EV Kit-Specific Component List |
-| -             |     4 | Shunts                                 |
-| -             |     1 | PCB: MAX16128/9 EVKIT                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R9, R16 | 2 | 56Ω ±5% resistors (0603) |
+| R10 | 1 | 10Ω ±5% resistor (0603) |
+| R11, R14, R19 | 0 | Not installed, resistors (0603) |
+| R12, R13, R24 | 3 | 1kΩ ±5% resistors (0603) |
+| U1, U2 | 2 | See the EV Kit-Specific Component List |
+| - | 4 | Shunts |
+| - | 1 | PCB: MAX16128/9 EVKIT |
 
 ## MAX16128/MAX16129 Evaluation Kits
 
@@ -172,10 +172,10 @@ The  EV  kits  feature  an  optional  RC  (R13/C6  and R24/C12) at the GATE pin 
 
 ## Table 1. Shutdown Input ( SHDN ) Jumpers JU1, JU3 Settings
 
-| SHUNT POSITION   | SHDN PIN                                                                                    | DEVICES   |
-|------------------|---------------------------------------------------------------------------------------------|-----------|
-| Installed*       | Connected to IN                                                                             | Enabled   |
-| Not installed    | Internally pulled low through 1µA shutdown current or RUN/RUN1 test point can be driven low | Disabled  |
+| SHUNT POSITION | SHDN PIN | DEVICES |
+| - | - | - |
+| Installed* | Connected to IN | Enabled |
+| Not installed | Internally pulled low through 1µA shutdown current or RUN/RUN1 test point can be driven low | Disabled |
 
 Evaluate: MAX16128/MAX16129
 
@@ -209,8 +209,8 @@ Figure 4. MAX16128/MAX16129 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16128 EVKIT# | EV Kit |
 | MAX16129 EVKIT# | EV Kit |
 
@@ -222,9 +222,9 @@ Evaluate: MAX16128/MAX16129
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

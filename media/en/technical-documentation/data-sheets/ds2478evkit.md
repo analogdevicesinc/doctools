@@ -9,8 +9,8 @@ The  DS2478  evaluation  system  (EV  system)  provides the  hardware  and  soft
 
 ## DS2478 EV Kit Files
 
-| FILE                                               | DESCRIPTION          |
-|----------------------------------------------------|----------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | DS2478_Evaluation_Kit_Lite_ Version_Setup_V1_0.exe | Installation Package |
 
 ## DS2478 EV Kit Board Photo
@@ -45,14 +45,14 @@ One  Analog  Way,  Wilmington,  MA  01887  U.S.A.    |      Tel:  781.329.4700  
 
 ## DS2478 EV Kit Contents
 
-|   QTY | DESCRIPTION                                             |
-|-------|---------------------------------------------------------|
-|     5 | DS2478ATB/VY+ DeepCover Secure Coprocessor (10 TDFN)    |
-|     5 | DS28E40ATB/VY+ DeepCover Secure Authenticator (10 TDFN) |
-|     5 | DS28C40ATB/VY+ DeepCover Secure Authenticator (10 TDFN) |
-|     2 | DS9121ATB+ Socket Board (10 TDFN)                       |
-|     1 | DS9481P-300# USB to I 2 C/1-Wire Adapter                |
-|     1 | USB Type-A to Micro-USB Type-B Cable                    |
+| QTY | DESCRIPTION |
+| - | - |
+| 5 | DS2478ATB/VY+ DeepCover Secure Coprocessor (10 TDFN) |
+| 5 | DS28E40ATB/VY+ DeepCover Secure Authenticator (10 TDFN) |
+| 5 | DS28C40ATB/VY+ DeepCover Secure Authenticator (10 TDFN) |
+| 2 | DS9121ATB+ Socket Board (10 TDFN) |
+| 1 | DS9481P-300# USB to I 2 C/1-Wire Adapter |
+| 1 | USB Type-A to Micro-USB Type-B Cable |
 
 ## Quick Start
 
@@ -183,17 +183,17 @@ The DS2478 EV Kit Lite supports both the DS28E40 and DS28C40. The program requir
 
 ## Table 1. GUI Setup and Usage Flows Supported
 
-| FLOW                    | DESCRIPTION                                                                                                                                                                              |
-|-------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Generic Commands        | Generic non-cryptographic DS2478 commands (e.g., Read Device, Read and Write Memory, Set and Read Protection and RNG function).                                                          |
-| ECDSA Functions*        | Examples to set up the device for ECDSA authentication, certificate generation, and verification. Examples for ECDSA encryption, authentication, signature generation, and verification. |
-| HMAC SHA-256 Functions* | Examples provided to set up the device for HMAC authentication and verification and for HMAC encryption, authentication, and the SHA-256 generator.                                      |
-| Coprocessor Functions*  | When selecting DS28C40 or DS2840 the DS2478 is used as a coprocessor and provides ECDSA and SHA2 tools required to authenticate the DS28E40 or DS28C40.                                  |
+| FLOW | DESCRIPTION |
+| - | - |
+| Generic Commands | Generic non-cryptographic DS2478 commands (e.g., Read Device, Read and Write Memory, Set and Read Protection and RNG function). |
+| ECDSA Functions* | Examples to set up the device for ECDSA authentication, certificate generation, and verification. Examples for ECDSA encryption, authentication, signature generation, and verification. |
+| HMAC SHA-256 Functions* | Examples provided to set up the device for HMAC authentication and verification and for HMAC encryption, authentication, and the SHA-256 generator. |
+| Coprocessor Functions* | When selecting DS28C40 or DS2840 the DS2478 is used as a coprocessor and provides ECDSA and SHA2 tools required to authenticate the DS28E40 or DS28C40. |
 
 ## Ordering Information
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | DS2478EVKIT# | EV Kit |
 
 #Denotes RoHS compliance.
@@ -204,29 +204,29 @@ The DS2478 EV Kit Lite supports both the DS28E40 and DS28C40. The program requir
 
 ## DS2478 EV Kit Bill of Materials
 
-| DESIGNATOR      |   QTY | DESCRIPTION                                             |
-|-----------------|-------|---------------------------------------------------------|
-| Pack-Out        |     1 | 1-Wire Authenticator EV Kit DS2478EVKIT#                |
-| Pack-Out        |     5 | AUTOMOTIVE 1-WIRE AUTHENTICATOR (DS28E40)               |
-| Pack-Out        |     5 | AUTOMOTIVE I2C AUTHENTICATOR (DS28C40)                  |
-| Pack-Out        |     5 | AUTOMOTIVE I2C COPROCESSOR (DS2478)                     |
-| Pack-Out        |     1 | CABLE, USB A-TO-MICRO-B CABLE (1M) 68784-0001           |
-| Pack-Out        |     2 | 1W/I2C 3x3MM TDFN SOCKET BOARD DS9121ATB+               |
-| Pack-Out        |     1 | DS9481P-300 EVAL KIT# DS9481P-300#                      |
-| DS9121ATB+ PCB  |     1 | PCB+, DS9121ATB+                                        |
-| J4              |     1 | CONN HEADER VERT 10POS 2.54MM 22284103                  |
-| J2              |  0.01 | CONN+, HEADER, 50PS, 100 SGL, R/A, AU TSW-150-08-G-S-RA |
-| J1              |     1 | CONN+, RCPT, 100' 6POS, R/A GOLD PPPC061LGBN-RC         |
-| U1              |     1 | SOCKET+, IC, TDFN10, 3x3MM, CLAMSHELL 10QH50A13030      |
-| Pack-Out        |     1 | LABEL BLANK THT-1-423 0.75 X 0.25                       |
-| Pack-Out        |     1 | BAG, STATIC SHIELDZIP4X6, W/ ESD LO                     |
-| C1              |     1 | CAP+ 1.5µF                                              |
-| D1              |     1 | LED+, GREEN CLEAR, 3.2V, 20MA, 0603 598-8081-107F       |
-| JB1             |   0.1 | HEADER 36-40 PINS (CUT TO FIT) 22-28-4363               |
-| Populate to JB1 |     1 | SHUNT+, LP W/HANDLE 2 POS 30AU 881545-2                 |
-| Q1              |     1 | MOSFET, N-CH ENHANCEMENT BSS138LT1G                     |
-| R3              |     1 | 3.3kΩ 1% RESISTOR (0603 PB FREE) ERJ-3EKF3301V          |
-| R1, R5          |     2 | RES, 10kΩ 1% 060                                        |
+| DESIGNATOR | QTY | DESCRIPTION |
+| - | - | - |
+| Pack-Out | 1 | 1-Wire Authenticator EV Kit DS2478EVKIT# |
+| Pack-Out | 5 | AUTOMOTIVE 1-WIRE AUTHENTICATOR (DS28E40) |
+| Pack-Out | 5 | AUTOMOTIVE I2C AUTHENTICATOR (DS28C40) |
+| Pack-Out | 5 | AUTOMOTIVE I2C COPROCESSOR (DS2478) |
+| Pack-Out | 1 | CABLE, USB A-TO-MICRO-B CABLE (1M) 68784-0001 |
+| Pack-Out | 2 | 1W/I2C 3x3MM TDFN SOCKET BOARD DS9121ATB+ |
+| Pack-Out | 1 | DS9481P-300 EVAL KIT# DS9481P-300# |
+| DS9121ATB+ PCB | 1 | PCB+, DS9121ATB+ |
+| J4 | 1 | CONN HEADER VERT 10POS 2.54MM 22284103 |
+| J2 | 0.01 | CONN+, HEADER, 50PS, 100 SGL, R/A, AU TSW-150-08-G-S-RA |
+| J1 | 1 | CONN+, RCPT, 100' 6POS, R/A GOLD PPPC061LGBN-RC |
+| U1 | 1 | SOCKET+, IC, TDFN10, 3x3MM, CLAMSHELL 10QH50A13030 |
+| Pack-Out | 1 | LABEL BLANK THT-1-423 0.75 X 0.25 |
+| Pack-Out | 1 | BAG, STATIC SHIELDZIP4X6, W/ ESD LO |
+| C1 | 1 | CAP+ 1.5µF |
+| D1 | 1 | LED+, GREEN CLEAR, 3.2V, 20MA, 0603 598-8081-107F |
+| JB1 | 0.1 | HEADER 36-40 PINS (CUT TO FIT) 22-28-4363 |
+| Populate to JB1 | 1 | SHUNT+, LP W/HANDLE 2 POS 30AU 881545-2 |
+| Q1 | 1 | MOSFET, N-CH ENHANCEMENT BSS138LT1G |
+| R3 | 1 | 3.3kΩ 1% RESISTOR (0603 PB FREE) ERJ-3EKF3301V |
+| R1, R5 | 2 | RES, 10kΩ 1% 060 |
 
 │
 
@@ -334,10 +334,10 @@ Evaluates: DS2478
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                    | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------------------------|-----------------|
-|                 0 | 2/22            | Initial release                                                | -               |
-|                 1 | 3/22            | Updated URL for user guide request; updated Required Equipment | 1, 2            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/22 | Initial release | - |
+| 1 | 3/22 | Updated URL for user guide request; updated Required Equipment | 1, 2 |
 
 <!-- image -->
 

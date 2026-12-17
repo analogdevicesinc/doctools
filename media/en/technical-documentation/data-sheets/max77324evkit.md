@@ -53,25 +53,25 @@ Turn on the device by installing a jumper between posi -tions 1-2 on J1. The jum
 
 ## Table 1. Default Shunt Positions and Jumper Descriptions
 
-| REFERENCE DESIGNATOR   | DEFAULT POSITION   | FUNCTION                                                                                                                                                  |
-|------------------------|--------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J1                     | 1-2                | 1-2: Connects EN to V IN to enable the regulator. Open: Disconnect EN from V IN to disable the regulator. EN has an internal pulldown resistor to ground. |
+| REFERENCE DESIGNATOR | DEFAULT POSITION | FUNCTION |
+| - | - | - |
+| J1 | 1-2 | 1-2: Connects EN to V IN to enable the regulator. Open: Disconnect EN from V IN to disable the regulator. EN has an internal pulldown resistor to ground. |
 
 ## Table 2. Setting the Output Voltage
 
-|   V OUT (V) | R TOP (kΩ )   | R BOT (kΩ)   | C TOP (pF)   |
-|-------------|---------------|--------------|--------------|
-|         0.6 | Short         | Open         | Open         |
-|        0.85 | 12.4          | 30.1         | 220          |
-|         0.9 | 15            | 30.1         | 220          |
-|        0.95 | 17.8          | 30.1         | 220          |
-|         1.0 | 20            | 30.1         | 220          |
-|         1.1 | 24.8          | 30.1         | 220          |
-|         1.2 | 30.1          | 30.1         | 220          |
-|        1.35 | 37.4          | 30.1         | 220          |
-|         1.5 | 45.3          | 30.1         | 220          |
-|         1.8 | 60.4          | 30.1         | 220          |
-|         2.0 | 69.8          | 30.1         | 220          |
+| V OUT (V) | R TOP (kΩ ) | R BOT (kΩ) | C TOP (pF) |
+| - | - | - | - |
+| 0.6 | Short | Open | Open |
+| 0.85 | 12.4 | 30.1 | 220 |
+| 0.9 | 15 | 30.1 | 220 |
+| 0.95 | 17.8 | 30.1 | 220 |
+| 1.0 | 20 | 30.1 | 220 |
+| 1.1 | 24.8 | 30.1 | 220 |
+| 1.2 | 30.1 | 30.1 | 220 |
+| 1.35 | 37.4 | 30.1 | 220 |
+| 1.5 | 45.3 | 30.1 | 220 |
+| 1.8 | 60.4 | 30.1 | 220 |
+| 2.0 | 69.8 | 30.1 | 220 |
 
 ## MAX7324 Evaluation Kit
 
@@ -89,8 +89,8 @@ CTOP is to maintain the stability of the device. Suggest CTOP  to  be  220pF  fo
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX77324EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -105,22 +105,22 @@ Figure 2. Setting the Output Voltage for MAX77324
 
 ## MAX77324 EV Kit Bill of Materials
 
-| ITEM   | REF_DES                       | DNI/DNP   |   QTY | MFG PART #                             | MANUFACTURER              | VALUE     | DESCRIPTION                                                                                                      | COMMENTS   |
-|--------|-------------------------------|-----------|-------|----------------------------------------|---------------------------|-----------|------------------------------------------------------------------------------------------------------------------|------------|
-| 1      | C2, C3                        | -         |     2 | C1608X5R0J226M080AC; GRM188R60J226ME15 | TDK;MURATA                | 22UF      | CAP; SMT (0603); 22UF; 20%; 6.3V; X5R; CERAMIC                                                                   |            |
-| 2      | C4                            | -         |     1 | GRM155R71H221KA01; C1005X7R1H221K050BA | MURATA;TDK                | 220PF     | CAP; SMT (0402); 220PF; 10%; 50V; X7R; CERAMIC                                                                   |            |
-| 3      | C7                            | -         |     1 | TCJB107M006R0070                       | AVX                       | 100UF     | CAP; SMT (3528); 100UF; 20%; 6.3V; TANTALUM                                                                      |            |
-| 4      | EN                            | -         |     1 | 5002                                   | KEYSTONE                  | N/A       | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER;            |            |
-| 5      | GNDS, VINS, VOUTS             | -         |     3 | 5000                                   | KEYSTONE                  | N/A       | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |            |
-| 6      | J1                            | -         |     1 | PBC02SAAN                              | SULLINS ELECTRONICS CORP. | PBC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                        |            |
-| 7      | L1                            | -         |     1 | HTTL25201T-R47MSRG-57                  | CYNTEC                    | 0.47UH    | INDUCTOR; SMT; COMPOSITE; 0.47UH; 20%; 6A;                                                                       |            |
-| 8      | PGND, PGND2, PGND3, VIN, VOUT | -         |     5 | 9020 BUSS                              | WEICO WIRE                | MAXIMPAD  | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE- S; 20AWG                        |            |
-| 9      | R1, R2                        | -         |     2 | CRCW04023012FK; CRCW040230K1FK         | VISHAY;VISHAY             | 30.1K     | RES; SMT (0402); 30.1K; 1%; +/-100PPM/DEGC; 0.0630W                                                              |            |
-| 10     | U1                            | -         |     1 | MAX77324EWTAD+                         | MAXIM                     | MAX77324  | EVKIT PART - IC; MAX77324; PACKAGE OUTLINE DRAWING: 21-100169; PACKAGE CODE: N60H1+1; 0.40MM PITCH               |            |
-| 11     | PCB                           | -         |     1 | MAX77324SOLDERDOWN                     | MAXIM                     | PCB       | PCB:MAX77324SOLDERDOWN                                                                                           | -          |
-| 12     | C1, C5                        | DNP       |     0 | N/A                                    | N/A                       | OPEN      | CAPACITOR; SMT (0603); OPEN; FORMFACTOR                                                                          |            |
-| 13     | C6, C8                        | DNP       |     0 | N/A                                    | N/A                       | OPEN      | CAPACITOR; SMT (0402); OPEN; FORMFACTOR                                                                          |            |
-| TOTAL  |                               |           |    19 |                                        |                           |           |                                                                                                                  |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | C2, C3 | - | 2 | C1608X5R0J226M080AC; GRM188R60J226ME15 | TDK;MURATA | 22UF | CAP; SMT (0603); 22UF; 20%; 6.3V; X5R; CERAMIC |  |
+| 2 | C4 | - | 1 | GRM155R71H221KA01; C1005X7R1H221K050BA | MURATA;TDK | 220PF | CAP; SMT (0402); 220PF; 10%; 50V; X7R; CERAMIC |  |
+| 3 | C7 | - | 1 | TCJB107M006R0070 | AVX | 100UF | CAP; SMT (3528); 100UF; 20%; 6.3V; TANTALUM |  |
+| 4 | EN | - | 1 | 5002 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; |  |
+| 5 | GNDS, VINS, VOUTS | - | 3 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 6 | J1 | - | 1 | PBC02SAAN | SULLINS ELECTRONICS CORP. | PBC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |  |
+| 7 | L1 | - | 1 | HTTL25201T-R47MSRG-57 | CYNTEC | 0.47UH | INDUCTOR; SMT; COMPOSITE; 0.47UH; 20%; 6A; |  |
+| 8 | PGND, PGND2, PGND3, VIN, VOUT | - | 5 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE- S; 20AWG |  |
+| 9 | R1, R2 | - | 2 | CRCW04023012FK; CRCW040230K1FK | VISHAY;VISHAY | 30.1K | RES; SMT (0402); 30.1K; 1%; +/-100PPM/DEGC; 0.0630W |  |
+| 10 | U1 | - | 1 | MAX77324EWTAD+ | MAXIM | MAX77324 | EVKIT PART - IC; MAX77324; PACKAGE OUTLINE DRAWING: 21-100169; PACKAGE CODE: N60H1+1; 0.40MM PITCH |  |
+| 11 | PCB | - | 1 | MAX77324SOLDERDOWN | MAXIM | PCB | PCB:MAX77324SOLDERDOWN | - |
+| 12 | C1, C5 | DNP | 0 | N/A | N/A | OPEN | CAPACITOR; SMT (0603); OPEN; FORMFACTOR |  |
+| 13 | C6, C8 | DNP | 0 | N/A | N/A | OPEN | CAPACITOR; SMT (0402); OPEN; FORMFACTOR |  |
+| TOTAL |  |  | 19 |  |  |  |  |  |
 
 Evaluates: MAX77324
 
@@ -156,10 +156,10 @@ MAX77324 EV Kit Component Placement Guide-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                             | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------|-----------------|
-|                 0 | 5/18            | Initial release                         | -               |
-|                 1 | 7/26            | Updated Bill of Materials and Schematic | 4, 5            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/18 | Initial release | - |
+| 1 | 7/26 | Updated Bill of Materials and Schematic | 4, 5 |
 
 <!-- image -->
 

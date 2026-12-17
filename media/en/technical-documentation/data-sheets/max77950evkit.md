@@ -64,16 +64,16 @@ The EV kit GUI allows the user to communicate with the EV kit. The GUI connects 
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER   | NODE OR FUNCTION   | SHUNT POSITION   | FUNCTION                                |
-|----------|--------------------|------------------|-----------------------------------------|
-| J1       | WP_EN              | 1-2              | The device is disabled.                 |
-| J1       | WP_EN              | 2-3*             | The device is enabled.                  |
-| J2       | P2P_EN             | 1-2              | Connecting P2P_EN to VIO.               |
-| J2       | P2P_EN             | 2-3              | Not in use.                             |
-| J2       | P2P_EN             | OPEN*            | PeerPower is disabled.                  |
-| J3       | WP_DET             | 1-2*             | Connect WP_DET to LED.                  |
-| J101     | VIO                | 1-2              | An external source (1.8V) supplies VIO. |
-| J101     | VIO                | 2-3*             | On-board 1.8V LDO (U103) supplies VIO.  |
+| JUMPER | NODE OR FUNCTION | SHUNT POSITION | FUNCTION |
+| - | - | - | - |
+| J1 | WP_EN | 1-2 | The device is disabled. |
+| J1 | WP_EN | 2-3* | The device is enabled. |
+| J2 | P2P_EN | 1-2 | Connecting P2P_EN to VIO. |
+| J2 | P2P_EN | 2-3 | Not in use. |
+| J2 | P2P_EN | OPEN* | PeerPower is disabled. |
+| J3 | WP_DET | 1-2* | Connect WP_DET to LED. |
+| J101 | VIO | 1-2 | An external source (1.8V) supplies VIO. |
+| J101 | VIO | 2-3* | On-board 1.8V LDO (U103) supplies VIO. |
 
 PeerPower is a trademark of Maxim Integrated Products, Inc.
 
@@ -200,8 +200,8 @@ Figure 8. MAX77950 EV Kit GUI (MONITOR Tab)
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX77950EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -210,24 +210,24 @@ Figure 8. MAX77950 EV Kit GUI (MONITOR Tab)
 
 ## MAX77950 EV Kit Bill of Materials
 
-| PART                              |   QTY | DESCRIPTION                                                                                                               |
-|-----------------------------------|-------|---------------------------------------------------------------------------------------------------------------------------|
-| C1-C4                             |     4 | SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; Kemet C0603C104K5RAC; TDK C1608X7R1H104K |
-| C5, C6, C12, C13                  |     4 | SMT (0402); CERAMIC CHIP; 0.047UF; 50V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R; TDK C1005X5R1H473K050                   |
-| C7, C14                           |     2 | SMT (0402); CERAMIC CHIP; 0.015UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; Murata GRM155R71H153KA12               |
-| C8, C9, C11, C20, C21             |     5 | SMT (0805); CERAMIC CHIP; 10UF; 25V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R; Taiyo-Yuden TMK212BBJ106KG-T       |
-| C10                               |     1 | SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; TDK CGA2B3X7R1H104K                      |
-| C15                               |     1 | CAPACITOR; SMT (0402); OPEN                                                                                               |
-| C16-C19                           |     4 | SMT (0402); CERAMIC CHIP; 1UF; 10V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R; Murata GRM155R61A105KE15            |
-| C22                               |     1 | CAPACITOR; SMT (0603); OPEN                                                                                               |
-| C23                               |     1 | SMT (0402); CERAMIC CHIP; 0.01UF; 50V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R; TDK C1005X5R1H103K050                    |
-| C24                               |     1 | SMT (0402); CERAMIC CHIP; 2200PF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; Murata GRM155R71H222KA01                |
-| C25                               |     1 | SMT (0402); CERAMIC CHIP; 1000PF; 50V; TOL=10%; MODEL=C0G; TG=-55 DEGC TO +125 DEGC; TC=+; Kemet C0402C102K5GAC           |
-| C108, C150, C151, C155-C157, C159 |     7 | SMT (0402); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R; TDK C1005X7R1E104K050BB  |
-| C110-C113, C115, C118, C158       |     7 | SMT (0402); CERAMIC CHIP; 1UF; 6.3V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R;                                    |
-| C114                              |     1 | CAPACITOR; SMT; 0603; CERAMIC; 0.47uF; 10V; 10%; X5R; -55DEGC to + 125DEGC; Kemet C0603C474K8PAC                          |
-| C120                              |     1 | SMT (0402); CERAMIC CHIP; 1UF; 6.3V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R; TDK C1005X5R0J105M050BB    |
-| C152, C153                        |     2 | SMT; 0402; CERAMIC; 8.2pF; 50V; 0.25%; C0G; -55DEGC to + 125DEGC; 0 +/- 30PPM/DEGC; Kemet C0402C829C5GAC                  |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; Kemet C0603C104K5RAC; TDK C1608X7R1H104K |
+| C5, C6, C12, C13 | 4 | SMT (0402); CERAMIC CHIP; 0.047UF; 50V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R; TDK C1005X5R1H473K050 |
+| C7, C14 | 2 | SMT (0402); CERAMIC CHIP; 0.015UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; Murata GRM155R71H153KA12 |
+| C8, C9, C11, C20, C21 | 5 | SMT (0805); CERAMIC CHIP; 10UF; 25V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R; Taiyo-Yuden TMK212BBJ106KG-T |
+| C10 | 1 | SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; TDK CGA2B3X7R1H104K |
+| C15 | 1 | CAPACITOR; SMT (0402); OPEN |
+| C16-C19 | 4 | SMT (0402); CERAMIC CHIP; 1UF; 10V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R; Murata GRM155R61A105KE15 |
+| C22 | 1 | CAPACITOR; SMT (0603); OPEN |
+| C23 | 1 | SMT (0402); CERAMIC CHIP; 0.01UF; 50V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R; TDK C1005X5R1H103K050 |
+| C24 | 1 | SMT (0402); CERAMIC CHIP; 2200PF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; Murata GRM155R71H222KA01 |
+| C25 | 1 | SMT (0402); CERAMIC CHIP; 1000PF; 50V; TOL=10%; MODEL=C0G; TG=-55 DEGC TO +125 DEGC; TC=+; Kemet C0402C102K5GAC |
+| C108, C150, C151, C155-C157, C159 | 7 | SMT (0402); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R; TDK C1005X7R1E104K050BB |
+| C110-C113, C115, C118, C158 | 7 | SMT (0402); CERAMIC CHIP; 1UF; 6.3V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R; |
+| C114 | 1 | CAPACITOR; SMT; 0603; CERAMIC; 0.47uF; 10V; 10%; X5R; -55DEGC to + 125DEGC; Kemet C0603C474K8PAC |
+| C120 | 1 | SMT (0402); CERAMIC CHIP; 1UF; 6.3V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R; TDK C1005X5R0J105M050BB |
+| C152, C153 | 2 | SMT; 0402; CERAMIC; 8.2pF; 50V; 0.25%; C0G; -55DEGC to + 125DEGC; 0 +/- 30PPM/DEGC; Kemet C0402C829C5GAC |
 
 Evaluates: MAX77950
 
@@ -235,26 +235,26 @@ Evaluates: MAX77950
 
 ## MAX77950 EV Kit Bill of Materials (continued)
 
-| PART                |   QTY | DESCRIPTION                                                                                                                      |
-|---------------------|-------|----------------------------------------------------------------------------------------------------------------------------------|
-| C154                |     1 | SMT (0603); CERAMIC CHIP; 4.7UF; 16V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R; TDK C1608X5R1C475K080AC                  |
-| D1                  |     1 | SCH; SCHOTTKY BARRIER DIODE; SMT (SOD-723); PIV=30V; IF=0.1A; RB520G-30                                                          |
-| D2, D7              |     2 | TVS; SMT (SOD882); VRM=12V; IPP=7.8A; NXP PESD12VV1BL; OPEN                                                                      |
-| D3-D6               |     4 | SCH; SCHOTTKY BARIER DIODE; SMT; OPEN                                                                                            |
-| D8-D11              |     4 | SCH; SCHOTTKY BARIER DIODE; SMT; OPEN                                                                                            |
-| D100, D101          |     2 | LED; STANDARD; YELLOW; SMT (0603); PIV=5.0V; IF=0.02A; -55 DEGC TO +85 DEGC; Lite-On Electronics LTST-C190YKT                    |
-| DS1, D103           |     2 | LED; STANDARD; RED; SMT (0603); PIV=5.0V; IF=0.04A; -55 DEGC TO +85 DEGC; Lite-On Electronics LTST-C190CKT                       |
-| FB100               |     1 | INDUCTOR; SMT (0603); FERRITE-BEAD; 220; TOL=+/-25%; 1.4A; -55 DEGC TO +125 DEGC; Murata BLM18PG221SN1                           |
-| GND1-GND4           |     4 | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG; Weico Wire 9020 BUSS                   |
-| J1, J2              |     2 | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC; Sullins Electronics Corp. PEC03SAAN |
-| J3                  |     1 | THROUGH HOLE; C-GRID III SINGLE ROW STRAIGHT PIN HEADER; STRAIGHT THROUGH; Molex 90120-0762                                      |
-| J4                  |     1 | CONNECTOR; FEMALE; SMT; MICRO USB B-TYPE REVERSE; RIGHTANGLE; 5PINS FCI Connect 10103592-0001LF                                  |
-| J5, J101            |     2 | THROUGH HOLE; SINGLE ROW; STRAIGHT; 3PINS Samtec TSW-103-07-L-S                                                                  |
-| PGND2, VOUT2, VRECT |     3 | EVK KIT PARTS; MAXIM PAD; NO WIRE TO BE SOLDERED ON THE MAXIMPAD                                                                 |
-| Q1                  |     1 | POWER MOSFET; SINGLE N-CHANNEL; NCH; SC70; PD-(1W); I-(4A); V-(30V) ON Semiconductor MCH3474-TL-W                                |
-| R1,R7               |     2 | RESISTOR; 0402; OPEN                                                                                                             |
-| R2, R11, R13, R15   |     4 | RESISTOR; 0402; 100K; 1%; 100PPM; 0.0625W; THICK FILM Vishay Dale CRCW0402100KFK                                                 |
-| R3, R129, R130      |     3 | RESISTOR; 0402; 100 OHM; 1%; 100PPM; 0.063W; THICK FILM; Vishay Dale CRCW0402100RFK                                              |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C154 | 1 | SMT (0603); CERAMIC CHIP; 4.7UF; 16V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R; TDK C1608X5R1C475K080AC |
+| D1 | 1 | SCH; SCHOTTKY BARRIER DIODE; SMT (SOD-723); PIV=30V; IF=0.1A; RB520G-30 |
+| D2, D7 | 2 | TVS; SMT (SOD882); VRM=12V; IPP=7.8A; NXP PESD12VV1BL; OPEN |
+| D3-D6 | 4 | SCH; SCHOTTKY BARIER DIODE; SMT; OPEN |
+| D8-D11 | 4 | SCH; SCHOTTKY BARIER DIODE; SMT; OPEN |
+| D100, D101 | 2 | LED; STANDARD; YELLOW; SMT (0603); PIV=5.0V; IF=0.02A; -55 DEGC TO +85 DEGC; Lite-On Electronics LTST-C190YKT |
+| DS1, D103 | 2 | LED; STANDARD; RED; SMT (0603); PIV=5.0V; IF=0.04A; -55 DEGC TO +85 DEGC; Lite-On Electronics LTST-C190CKT |
+| FB100 | 1 | INDUCTOR; SMT (0603); FERRITE-BEAD; 220; TOL=+/-25%; 1.4A; -55 DEGC TO +125 DEGC; Murata BLM18PG221SN1 |
+| GND1-GND4 | 4 | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG; Weico Wire 9020 BUSS |
+| J1, J2 | 2 | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC; Sullins Electronics Corp. PEC03SAAN |
+| J3 | 1 | THROUGH HOLE; C-GRID III SINGLE ROW STRAIGHT PIN HEADER; STRAIGHT THROUGH; Molex 90120-0762 |
+| J4 | 1 | CONNECTOR; FEMALE; SMT; MICRO USB B-TYPE REVERSE; RIGHTANGLE; 5PINS FCI Connect 10103592-0001LF |
+| J5, J101 | 2 | THROUGH HOLE; SINGLE ROW; STRAIGHT; 3PINS Samtec TSW-103-07-L-S |
+| PGND2, VOUT2, VRECT | 3 | EVK KIT PARTS; MAXIM PAD; NO WIRE TO BE SOLDERED ON THE MAXIMPAD |
+| Q1 | 1 | POWER MOSFET; SINGLE N-CHANNEL; NCH; SC70; PD-(1W); I-(4A); V-(30V) ON Semiconductor MCH3474-TL-W |
+| R1,R7 | 2 | RESISTOR; 0402; OPEN |
+| R2, R11, R13, R15 | 4 | RESISTOR; 0402; 100K; 1%; 100PPM; 0.0625W; THICK FILM Vishay Dale CRCW0402100KFK |
+| R3, R129, R130 | 3 | RESISTOR; 0402; 100 OHM; 1%; 100PPM; 0.063W; THICK FILM; Vishay Dale CRCW0402100RFK |
 
 Evaluates: MAX77950
 
@@ -262,29 +262,29 @@ Evaluates: MAX77950
 
 ## MAX77950 EV Kit Bill of Materials (continued)
 
-| PART                        |   QTY | DESCRIPTION                                                                                                                             |
-|-----------------------------|-------|-----------------------------------------------------------------------------------------------------------------------------------------|
-| R4, R5                      |     2 | RESISTOR, 0402, 2.2K OHM, 1%, 100PPM, 0.0625W, THICK FILM; Vishay Dale CRCW04022K20FK                                                   |
-| R6                          |     1 | RESISTOR; 0402; 620 OHM; 1%; 100PPM; 0.063W; THICK FILM; Vishay Dale CRCW0402620RFK                                                     |
-| R9                          |     1 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.063W; THICK FILM; Vishay Dale CRCW04020000ZS                                                       |
-| R10                         |     1 | RESISTOR; 0402; 20K OHM; 1%; 100PPM; 0.063W; THICK FILM; Vishay Dale CRCW040220K0FK                                                     |
-| R14                         |     1 | RESISTOR; 0402; OPEN                                                                                                                    |
-| R102                        |     1 | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                                                    |
-| R103                        |     1 | RESISTOR; 0603; 1M; 1%; 100PPM; 0.10W; THICK FILM                                                                                       |
-| R104, R105                  |     2 | RESISTOR, 0402, 22 OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                                                 |
-| R107, R108, R112, R115-R119 |     8 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                                                    |
-| R109, R110                  |     2 | RESISTOR, 0402, 4.7K OHM, 1%, 100PPM, 0.0625W, THICK FILM Vishay Dale CRCW04024K70FK                                                    |
-| R111                        |     1 | RESISTOR, 0402, 470 OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                                                |
-| Coil                        |     1 | COIL; 760308102207; Wurth                                                                                                               |
-| U1                          |     1 | IC; MAX77950; PACKAGE OUTLINE 52 BUMPS WLP PKG. 0.40MM PITCH; W546A9+1; PKG. DWG. NO.: 21-100082; Maxim Integrated MAX77950EWW          |
-| U100                        |     1 | IC; CTRL; LOW-POWER LCD MICROCONTROLLER; TQFN56-EP 8X8 Maxim Integrated MAXQ2000-RBX+                                                   |
-| U101                        |     1 | IC; INFC; UART INTERFACE IC USB TO SERIAL; QFN32-EP 5X5 Future Technology Devices International LTD.FT232RQ                             |
-| U102                        |     1 | IC; VREG; ULTRA-LOW-NOISE, HIGH PSRR, LOW-DROPOUT, LINEAR REGULATOR; SC70-5; -40 DEGC TO +85 DEGC; Maxim Integrated MAX8511EXK33+       |
-| U103                        |     1 | IC; VREG; ULTRA-LOW-NOISE; HIGH PSRR; LOW=DROPOUT; LINEAR REGULATOR; SC70-5 Maxim Integrated MAX8511EXK18+                              |
-| U104                        |     1 | IC; VREG; ULTRA-LOW-NOISE HIGH PSRR LOW-DROPOUT LINEAR REGULATOR; SC70-5; -40 DEGC TO +85 DEGC; Maxim Integrated MAX8511EXK25+          |
-| U107                        |     1 | IC; TRANS; 15KV ESD-PROTECTED HIGH-DRIVE CURRENT QUAD-LEVEL TRANSLATOR WITH SPEED-UP CIRCUITRY; TQFN12 4X4 Maxim Integrated MAX3395EETC |
-| Y101                        |     1 | CRYSTAL; SMT (3225) 3.2X2.5; 8PF; 16MHZ; +/-10PPM; +/-15PPM Kyocera-Kinseki CX3225SB16000D0FLJZZ                                        |
-| PCB                         |     1 | PCB: MAX77950 EVKIT                                                                                                                     |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| R4, R5 | 2 | RESISTOR, 0402, 2.2K OHM, 1%, 100PPM, 0.0625W, THICK FILM; Vishay Dale CRCW04022K20FK |
+| R6 | 1 | RESISTOR; 0402; 620 OHM; 1%; 100PPM; 0.063W; THICK FILM; Vishay Dale CRCW0402620RFK |
+| R9 | 1 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.063W; THICK FILM; Vishay Dale CRCW04020000ZS |
+| R10 | 1 | RESISTOR; 0402; 20K OHM; 1%; 100PPM; 0.063W; THICK FILM; Vishay Dale CRCW040220K0FK |
+| R14 | 1 | RESISTOR; 0402; OPEN |
+| R102 | 1 | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |
+| R103 | 1 | RESISTOR; 0603; 1M; 1%; 100PPM; 0.10W; THICK FILM |
+| R104, R105 | 2 | RESISTOR, 0402, 22 OHM, 1%, 100PPM, 0.0625W, THICK FILM |
+| R107, R108, R112, R115-R119 | 8 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |
+| R109, R110 | 2 | RESISTOR, 0402, 4.7K OHM, 1%, 100PPM, 0.0625W, THICK FILM Vishay Dale CRCW04024K70FK |
+| R111 | 1 | RESISTOR, 0402, 470 OHM, 1%, 100PPM, 0.0625W, THICK FILM |
+| Coil | 1 | COIL; 760308102207; Wurth |
+| U1 | 1 | IC; MAX77950; PACKAGE OUTLINE 52 BUMPS WLP PKG. 0.40MM PITCH; W546A9+1; PKG. DWG. NO.: 21-100082; Maxim Integrated MAX77950EWW |
+| U100 | 1 | IC; CTRL; LOW-POWER LCD MICROCONTROLLER; TQFN56-EP 8X8 Maxim Integrated MAXQ2000-RBX+ |
+| U101 | 1 | IC; INFC; UART INTERFACE IC USB TO SERIAL; QFN32-EP 5X5 Future Technology Devices International LTD.FT232RQ |
+| U102 | 1 | IC; VREG; ULTRA-LOW-NOISE, HIGH PSRR, LOW-DROPOUT, LINEAR REGULATOR; SC70-5; -40 DEGC TO +85 DEGC; Maxim Integrated MAX8511EXK33+ |
+| U103 | 1 | IC; VREG; ULTRA-LOW-NOISE; HIGH PSRR; LOW=DROPOUT; LINEAR REGULATOR; SC70-5 Maxim Integrated MAX8511EXK18+ |
+| U104 | 1 | IC; VREG; ULTRA-LOW-NOISE HIGH PSRR LOW-DROPOUT LINEAR REGULATOR; SC70-5; -40 DEGC TO +85 DEGC; Maxim Integrated MAX8511EXK25+ |
+| U107 | 1 | IC; TRANS; 15KV ESD-PROTECTED HIGH-DRIVE CURRENT QUAD-LEVEL TRANSLATOR WITH SPEED-UP CIRCUITRY; TQFN12 4X4 Maxim Integrated MAX3395EETC |
+| Y101 | 1 | CRYSTAL; SMT (3225) 3.2X2.5; 8PF; 16MHZ; +/-10PPM; +/-15PPM Kyocera-Kinseki CX3225SB16000D0FLJZZ |
+| PCB | 1 | PCB: MAX77950 EVKIT |
 
 Evaluates: MAX77950
 
@@ -334,9 +334,9 @@ MAX77950 EV Kit PCB Layout-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/17            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-8-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

@@ -29,21 +29,21 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART             | TEMP RANGE   | IC PACKAGE   | SPI INTERFACE TYPE   |
-|------------------|--------------|--------------|----------------------|
-| 0 ° C to +70 ° C | 48 TQFN      | Not included | MAX19700EVKIT        |
-| 0 ° C to +70 ° C | 48 TQFN      | CMOD232      | MAX19700EVCMOD2      |
+| PART | TEMP RANGE | IC PACKAGE | SPI INTERFACE TYPE |
+| - | - | - | - |
+| 0 ° C to +70 ° C | 48 TQFN | Not included | MAX19700EVKIT |
+| 0 ° C to +70 ° C | 48 TQFN | CMOD232 | MAX19700EVCMOD2 |
 
 Note: The MAX19700 EV kit software is provided with the MAX19700EVKIT; however, the CMOD232 board is required to interface the EV kit to the computer when using the included software.
 
 ## MAX19700 EV Kit Files
 
-| PROGRAM      | DESCRIPTION                    |
-|--------------|--------------------------------|
-| INSTALL.EXE  | Installs the EV kit software   |
-| MAX19700.EXE | Application program            |
-| HELPFILE.HTM | MAX19700 EV kit help file      |
-| UNINST.INI   | Uninstalls the EV kit software |
+| PROGRAM | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit software |
+| MAX19700.EXE | Application program |
+| HELPFILE.HTM | MAX19700 EV kit help file |
+| UNINST.INI | Uninstalls the EV kit software |
 
 1
 
@@ -51,46 +51,46 @@ Note: The MAX19700 EV kit software is provided with the MAX19700EVKIT; however, 
 
 ## Component List
 
-| DESIGNATION                           |   QTY | DESCRIPTION                                                                                                    |
-|---------------------------------------|-------|----------------------------------------------------------------------------------------------------------------|
-| D1                                    |     1 | Dual Schottky diode (SOT23) Zetex BAS70-04 Central Semiconductor CMPD6263S Vishay BAS70-04 Diodes INC BAS70-04 |
-| J1                                    |     1 | 2 x 20 right-angle female connector                                                                            |
-| J2, J3, J5, J6, J8, J9, J10, J12, J13 |     9 | SMA PC mount connectors                                                                                        |
-| J4, J7                                |     2 | 2-pin headers                                                                                                  |
-| J11                                   |     1 | Dual-row, 40-pin header                                                                                        |
-| JU1                                   |     1 | Jumper, dual-row, 6-pin header                                                                                 |
-| JU2, JU3, JU5, JU6                    |     4 | Jumpers, 3-pin headers                                                                                         |
-| JU4                                   |     1 | Jumper, 2-pin header                                                                                           |
-| R1-R4, R55, R56, R61                  |     7 | 49.9 Ω ±1% resistors (0603)                                                                                    |
-| R5-R16, R37-R42, R64, R65             |     0 | Not installed (0402)                                                                                           |
-| R17-R20                               |     4 | 24.9 Ω ±1% resistors (0402)                                                                                    |
-| R21-R24, R25-R36, R43-R46, R62, R66   |     0 | Not installed (0603)                                                                                           |
-| R47-R54                               |     8 | 10k Ω ±1% resistors (0603)                                                                                     |
-| R57, R58                              |     2 | 4.02k Ω ±1% resistors (0603)                                                                                   |
-| R59                                   |     1 | 6.04k Ω ±1% resistor (0603)                                                                                    |
-| R60                                   |     1 | 2.0k Ω ±1% resistor (0603)                                                                                     |
-| R63                                   |     1 | 5k Ω potentiometer, 19-turn, 3/8in Vishay T93YB-5K-10-D06                                                      |
-| RA1, RA2                              |     2 | 100 Ω ±5% resistor arrays Panasonic EXB-2HV-101J                                                               |
-| RA3, RA4                              |     2 | 51 Ω ±5% resistor arrays Panasonic EXB-2HV-510J                                                                |
-| RA5, RA6                              |     2 | Not installed (1206)                                                                                           |
-| T1, T2                                |     2 | 1:1 RF transformers Coilcraft TTWB3010-1                                                                       |
-| TP1-TP5                               |     5 | Test points (black)                                                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | Dual Schottky diode (SOT23) Zetex BAS70-04 Central Semiconductor CMPD6263S Vishay BAS70-04 Diodes INC BAS70-04 |
+| J1 | 1 | 2 x 20 right-angle female connector |
+| J2, J3, J5, J6, J8, J9, J10, J12, J13 | 9 | SMA PC mount connectors |
+| J4, J7 | 2 | 2-pin headers |
+| J11 | 1 | Dual-row, 40-pin header |
+| JU1 | 1 | Jumper, dual-row, 6-pin header |
+| JU2, JU3, JU5, JU6 | 4 | Jumpers, 3-pin headers |
+| JU4 | 1 | Jumper, 2-pin header |
+| R1-R4, R55, R56, R61 | 7 | 49.9 Ω ±1% resistors (0603) |
+| R5-R16, R37-R42, R64, R65 | 0 | Not installed (0402) |
+| R17-R20 | 4 | 24.9 Ω ±1% resistors (0402) |
+| R21-R24, R25-R36, R43-R46, R62, R66 | 0 | Not installed (0603) |
+| R47-R54 | 8 | 10k Ω ±1% resistors (0603) |
+| R57, R58 | 2 | 4.02k Ω ±1% resistors (0603) |
+| R59 | 1 | 6.04k Ω ±1% resistor (0603) |
+| R60 | 1 | 2.0k Ω ±1% resistor (0603) |
+| R63 | 1 | 5k Ω potentiometer, 19-turn, 3/8in Vishay T93YB-5K-10-D06 |
+| RA1, RA2 | 2 | 100 Ω ±5% resistor arrays Panasonic EXB-2HV-101J |
+| RA3, RA4 | 2 | 51 Ω ±5% resistor arrays Panasonic EXB-2HV-510J |
+| RA5, RA6 | 2 | Not installed (1206) |
+| T1, T2 | 2 | 1:1 RF transformers Coilcraft TTWB3010-1 |
+| TP1-TP5 | 5 | Test points (black) |
 
-| DESIGNATION                                                                             |   QTY | DESCRIPTION                                                        |
-|-----------------------------------------------------------------------------------------|-------|--------------------------------------------------------------------|
-| C1-C6, C17, C21, C23, C25, C28, C29, C37-C40, C45-C48, C73-C76, C78, C80, C81, C84, C85 |    29 | 0.1µF ±20%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104M   |
-| C7-C10                                                                                  |     4 | 22pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H220J     |
-| C11, C31-C36                                                                            |     0 | Not installed (0402)                                               |
-| C12                                                                                     |     0 | Not installed (0603)                                               |
-| C13, C14, C82                                                                           |     3 | 1000pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H102J   |
-| C15, C16                                                                                |     2 | 0.47µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A474K  |
-| C18, C19, C20, C67-C72                                                                  |     9 | 1.0µF ±20%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105M  |
-| C22, C24, C26, C27                                                                      |     4 | 0.1µF ±20%, 6.3V X5R ceramic capacitors (0201) TDK C0603X5R0J104M  |
-| C30, C41-C44, C77, C86                                                                  |     7 | 2.2µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J225M  |
-| C49-C60                                                                                 |    12 | 220µF ±20%, 6.3V tantalum capacitors (C-case) AVX TPSC227M006R0250 |
-| C61-C66                                                                                 |     6 | 10µF ±20%, 10V X5R ceramic capacitors (1210) TDK C3225X5R1A106M    |
-| C79                                                                                     |     1 | 0.01µF ±5%, 25V C0G ceramic capacitor (0603) TDK C1608C0G1E103J    |
-| C83                                                                                     |     1 | 0.47µF ±20%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J474K  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C6, C17, C21, C23, C25, C28, C29, C37-C40, C45-C48, C73-C76, C78, C80, C81, C84, C85 | 29 | 0.1µF ±20%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104M |
+| C7-C10 | 4 | 22pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H220J |
+| C11, C31-C36 | 0 | Not installed (0402) |
+| C12 | 0 | Not installed (0603) |
+| C13, C14, C82 | 3 | 1000pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H102J |
+| C15, C16 | 2 | 0.47µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A474K |
+| C18, C19, C20, C67-C72 | 9 | 1.0µF ±20%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105M |
+| C22, C24, C26, C27 | 4 | 0.1µF ±20%, 6.3V X5R ceramic capacitors (0201) TDK C0603X5R0J104M |
+| C30, C41-C44, C77, C86 | 7 | 2.2µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J225M |
+| C49-C60 | 12 | 220µF ±20%, 6.3V tantalum capacitors (C-case) AVX TPSC227M006R0250 |
+| C61-C66 | 6 | 10µF ±20%, 10V X5R ceramic capacitors (1210) TDK C3225X5R1A106M |
+| C79 | 1 | 0.01µF ±5%, 25V C0G ceramic capacitor (0603) TDK C1608C0G1E103J |
+| C83 | 1 | 0.47µF ±20%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J474K |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -100,28 +100,28 @@ Note: The MAX19700 EV kit software is provided with the MAX19700EVKIT; however, 
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| U7            |     1 | Maxim MAX3023EUD (14-pin TSSOP) Maxim MAX3027EUD (14-pin TSSOP)      |
-| U8            |     1 | Dual-supply 5-bit signal translator (14-pin DQFN) Fairchild FXL5T244 |
-| None          |     8 | Shunts                                                               |
-| None          |     1 | MAX19700 PC board                                                    |
-| None          |     1 | MAX19700 EV kit software (CD-ROM)                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U7 | 1 | Maxim MAX3023EUD (14-pin TSSOP) Maxim MAX3027EUD (14-pin TSSOP) |
+| U8 | 1 | Dual-supply 5-bit signal translator (14-pin DQFN) Fairchild FXL5T244 |
+| None | 8 | Shunts |
+| None | 1 | MAX19700 PC board |
+| None | 1 | MAX19700 EV kit software (CD-ROM) |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE               |
-|-----------------------|--------------|--------------|-----------------------|
-| AVX                   | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Coilcraft             | 847-639-6400 | 847-639-1469 | www.coilcraft.com     |
-| Diodes Inc.           | 805-446-4800 | 805-446-4850 | www.diodes.com        |
-| Fairchild             | 888-522-5372 | -            | www.fairchildsemi.com |
-| Panasonic             | 714-373-7366 | 714-737-7323 | www.panasonic.com     |
-| TDK                   | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Texas Instruments     | 972-644-5580 | 214-480-7800 | www.ti.com            |
-| Vishay/Vitramon       | 203-268-6261 | 203-452-5670 | www.vishay.com        |
-| Zetex USA             | 631-543-7100 | 631-864-7630 | www.zetex.com         |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Coilcraft | 847-639-6400 | 847-639-1469 | www.coilcraft.com |
+| Diodes Inc. | 805-446-4800 | 805-446-4850 | www.diodes.com |
+| Fairchild | 888-522-5372 | - | www.fairchildsemi.com |
+| Panasonic | 714-373-7366 | 714-737-7323 | www.panasonic.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Texas Instruments | 972-644-5580 | 214-480-7800 | www.ti.com |
+| Vishay/Vitramon | 203-268-6261 | 203-452-5670 | www.vishay.com |
+| Zetex USA | 631-543-7100 | 631-864-7630 | www.zetex.com |
 
 Note:
 
@@ -148,25 +148,25 @@ The MAX19700 EV kit is a fully assembled and tested surface-mount board. Follow 
 - Two signal generators with low phase noise for analog signal inputs (e.g., HP 8662A, HP 8644B)
 - Logic analyzer or data-acquisition system (e.g., HP 16500C, TLA621)
 
-| Analog (VDD)          | +3.0V, 100mA   |
-|-----------------------|----------------|
-| Clock (CVDD)          | +3.0V, 100mA   |
-| Digital (OVDD)        | +1.8V, 100mA   |
-| Buffers (BVCC)        | +3.3V, 100mA   |
-| Op-Amp Positive (VOP) | +5.0V, 250mA   |
-| Op-Amp Negative (VON) | -5.0V, 250mA   |
+| Analog (VDD) | +3.0V, 100mA |
+| - | - |
+| Clock (CVDD) | +3.0V, 100mA |
+| Digital (OVDD) | +1.8V, 100mA |
+| Buffers (BVCC) | +3.3V, 100mA |
+| Op-Amp Positive (VOP) | +5.0V, 250mA |
+| Op-Amp Negative (VON) | -5.0V, 250mA |
 
 <!-- image -->
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                          |
-|---------------|-------|--------------------------------------------------------------------------------------|
-| U1            |     1 | Maxim MAX19700ETM (48-pin thin QFN 7mm x 7mm)                                        |
-| U2            |     1 | 20-bit dual-supply bus transceiver (56-pin TSSOP) Texas Instruments SN74AVCH20T245GR |
-| U3            |     1 | Maxim MAX9113ESA (8-pin SO)                                                          |
-| U4, U5        |     2 | Maxim MAX4108ESA (8-pin SO)                                                          |
-| U6            |     1 | Maxim MAX4478AUD (14-pin TSSOP)                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | Maxim MAX19700ETM (48-pin thin QFN 7mm x 7mm) |
+| U2 | 1 | 20-bit dual-supply bus transceiver (56-pin TSSOP) Texas Instruments SN74AVCH20T245GR |
+| U3 | 1 | Maxim MAX9113ESA (8-pin SO) |
+| U4, U5 | 2 | Maxim MAX4108ESA (8-pin SO) |
+| U6 | 1 | Maxim MAX4478AUD (14-pin TSSOP) |
 
 ## MAX19700 Evaluation Kit/Evaluation System
 
@@ -337,10 +337,10 @@ The MAX19700 features a global device power-down pin.  Jumper JU2 controls this 
 
 ## Table 1. Power-Down Shunt Settings (JU2)
 
-| SHUNT POSITION   | PD PIN   | DESCRIPTION           |
-|------------------|----------|-----------------------|
-| 1-2*             | OVDD     | Normal operation      |
-| 2-3              | DGND     | MAX19700 powered down |
+| SHUNT POSITION | PD PIN | DESCRIPTION |
+| - | - | - |
+| 1-2* | OVDD | Normal operation |
+| 2-3 | DGND | MAX19700 powered down |
 
 ## Measuring the OVDD Supply Current
 
@@ -348,10 +348,10 @@ The level-translating buffer (U2) requires a voltage supply  on  each  side  of 
 
 ## Table 2. OVDD Supply Connections (JU5)
 
-| SHUNT POSITION   | DESCRIPTION                                      |
-|------------------|--------------------------------------------------|
-| 1-2*             | Normal operation                                 |
-| 2-3              | OVDD measurement mode; note BVCC must equal OVDD |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2* | Normal operation |
+| 2-3 | OVDD measurement mode; note BVCC must equal OVDD |
 
 ## Rx ADC Inputs
 
@@ -390,10 +390,10 @@ The MAX19700 features two reference operation modes. The EV kit can be configure
 
 Table 3. Reference Shunt Settings (JU4)
 
-| SHUNT POSITION   | DESCRIPTION                                                                  |
-|------------------|------------------------------------------------------------------------------|
-| Installed*       | Internal reference mode                                                      |
-| Not installed    | External reference mode-apply an external reference voltage to the REFIN pad |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| Installed* | Internal reference mode |
+| Not installed | External reference mode-apply an external reference voltage to the REFIN pad |
 
 ## Digital Data Header
 
@@ -405,10 +405,10 @@ The MAX19700 EV kit features an on-board, bidirectional,  level-translating  buf
 
 ## Table 4. Output Format Shunt Settings (JU3)
 
-| SHUNT POSITION   | DESCRIPTION                             |
-|------------------|-----------------------------------------|
-| 1-2              | Transmit path enabled; D0-D9 are inputs |
-| 2-3*             | Receive path enabled; D0-D9 are outputs |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2 | Transmit path enabled; D0-D9 are inputs |
+| 2-3* | Receive path enabled; D0-D9 are outputs |
 
 ## Digital Data Bit Locations
 
@@ -420,22 +420,22 @@ A driver (U2) buffers the digital I/Os of the MAX19700. This driver is able to d
 
 ## Table 5. Digital Data Bit Locations
 
-| SIGNAL   | LOCATION   | TYPE   | DESCRIPTION               |
-|----------|------------|--------|---------------------------|
-| D0       | J11-37     | I/O    | Data Bit 0 (LSB)          |
-| D1       | J11-35     | I/O    | Data Bit 1                |
-| D2       | J11-33     | I/O    | Data Bit 2                |
-| D3       | J11-31     | I/O    | Data Bit 3                |
-| D4       | J11-29     | I/O    | Data Bit 4                |
-| D5       | J11-27     | I/O    | Data Bit 5                |
-| D6       | J11-25     | I/O    | Data Bit 6                |
-| D7       | J11-23     | I/O    | Data Bit 7                |
-| D8       | J11-21     | I/O    | Data Bit 8                |
-| D9       | J11-19     | I/O    | Data Bit 9 (MSB)          |
-| SHDN     | J11-13     | I/O**  | Shutdown Status**         |
-| Tx/ Rx   | J11-9      | I/O**  | Transmit/Receive Status** |
-| DR       | J11-3      | Output | Data-Ready Signal         |
-| CLK      | J11-1      | Output | Incoming Clock Signal     |
+| SIGNAL | LOCATION | TYPE | DESCRIPTION |
+| - | - | - | - |
+| D0 | J11-37 | I/O | Data Bit 0 (LSB) |
+| D1 | J11-35 | I/O | Data Bit 1 |
+| D2 | J11-33 | I/O | Data Bit 2 |
+| D3 | J11-31 | I/O | Data Bit 3 |
+| D4 | J11-29 | I/O | Data Bit 4 |
+| D5 | J11-27 | I/O | Data Bit 5 |
+| D6 | J11-25 | I/O | Data Bit 6 |
+| D7 | J11-23 | I/O | Data Bit 7 |
+| D8 | J11-21 | I/O | Data Bit 8 |
+| D9 | J11-19 | I/O | Data Bit 9 (MSB) |
+| SHDN | J11-13 | I/O** | Shutdown Status** |
+| Tx/ Rx | J11-9 | I/O** | Transmit/Receive Status** |
+| DR | J11-3 | Output | Data-Ready Signal |
+| CLK | J11-1 | Output | Incoming Clock Signal |
 
 Note: All signal directions are with respect to the EV kit. Pins 5, 7, 11, 15, 17, 39, and 40 of J11 are open. All other pins are connected to DGND.
 
@@ -458,10 +458,10 @@ Jumper JU6 is reserved and should not be used. A shunt should always be placed a
 
 ## Table 6. Output Format Shunt Settings (JU6)
 
-| SHUNT POSITION   | DESCRIPTION      |
-|------------------|------------------|
-| 1-2              | Reserved         |
-| 2-3*             | Normal operation |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2 | Reserved |
+| 2-3* | Normal operation |
 
 * Default configuration: JU6 (2-3).
 
@@ -498,10 +498,10 @@ The MAX19700 EV kit provides pads and jumpers that allow an alternative SPI inte
 
 ## Table 7. Alternative SPI Interface (JU1)
 
-| SHUNT POSITION   | DESCRIPTION                                                                                                          |
-|------------------|----------------------------------------------------------------------------------------------------------------------|
-| 1-2 3-4 5-6      | Normal operation-three shunts are installed across pins 1-2, 3-4, and 5-6                                            |
-| Not installed    | Alternative SPI interface-no shunts are installed on JU1, connect the SPI signals to the CS, SCLK, DIN, and GND pads |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2 3-4 5-6 | Normal operation-three shunts are installed across pins 1-2, 3-4, and 5-6 |
+| Not installed | Alternative SPI interface-no shunts are installed on JU1, connect the SPI signals to the CS, SCLK, DIN, and GND pads |
 
 <!-- image -->
 

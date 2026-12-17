@@ -9,17 +9,17 @@ High  efficiency  up  to  95.6%  is  achieved  using  a  boost converter operati
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                          |
-|---------------|-------|--------------------------------------------------------------------------------------|
-| C1            |     1 | 22µF ±20%, 25V aluminum electrolytic capacitor (5.3mm x 5.3mm) Panasonic EEEFK1E220R |
-| C2            |     1 | 1µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E105K                     |
-| C3            |     1 | 0.047µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C473KA01D             |
-| C4            |     1 | 2.2µF ±10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A225K                   |
-| C5            |     1 | 0.033µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71H333KA61D             |
-| C6, C8        |     2 | 330pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H331K                   |
-| C7            |     1 | 10µF ±10%, 25V X7R ceramic capacitor (1210) Murata GRM32DR71E106K                    |
-| C9-C11        |     3 | 4.7µF ±10%, 50V X7R ceramic capacitors (1206) Murata GRM31CR71H475K                  |
-| C13           |     0 | Not installed, ceramic capacitor (1206)                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 22µF ±20%, 25V aluminum electrolytic capacitor (5.3mm x 5.3mm) Panasonic EEEFK1E220R |
+| C2 | 1 | 1µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E105K |
+| C3 | 1 | 0.047µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C473KA01D |
+| C4 | 1 | 2.2µF ±10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A225K |
+| C5 | 1 | 0.033µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71H333KA61D |
+| C6, C8 | 2 | 330pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H331K |
+| C7 | 1 | 10µF ±10%, 25V X7R ceramic capacitor (1210) Murata GRM32DR71E106K |
+| C9-C11 | 3 | 4.7µF ±10%, 50V X7R ceramic capacitors (1206) Murata GRM31CR71H475K |
+| C13 | 0 | Not installed, ceramic capacitor (1206) |
 
 ## Evaluates: MAX17597 in a Step-Up (Boost) Configuration
 
@@ -35,22 +35,22 @@ High  efficiency  up  to  95.6%  is  achieved  using  a  boost converter operati
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| D1            |     1 | 40V, 4A Schottky diode (SMB) Vishay SSB44                           |
-| L1            |     1 | 6.8µH, 3.8A inductor (12mm x 12mm) Coilcraft MSS1246-682ML          |
-| Q1            |     1 | 40V, 21A n-channel MOSFET (PowerPak, 8 SO) Vishay SiR836DP          |
-| R1            |     1 | 32.4kΩ ±1% resistor (0603)                                          |
-| R2, R6, R7    |     3 | 18kΩ ±0.1% resistors (0603)                                         |
-| R3            |     1 | 340kΩ ±1% resistor (0603)                                           |
-| R4            |     1 | 1.96kΩ ±1% resistor (0603)                                          |
-| R5            |     1 | 187kΩ ±1% resistor (0603)                                           |
-| R8            |     1 | 100Ω ±0.1% resistor (0603)                                          |
-| R9, R12       |     2 | 0.13Ω ±1%, 0.5W resistors (1206) Susumu RL1632R-R130-F              |
-| R10           |     1 | 16.5kΩ ±1% resistor (0603)                                          |
-| R11           |     0 | Not installed, resistor (0603)                                      |
-| U1            |     1 | Peak-current-mode boost controller (16 TQFN-EP*) Maxim MAX17597ATE+ |
-| -             |     1 | PCB: MAX17597 EVALUATION KIT                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | 40V, 4A Schottky diode (SMB) Vishay SSB44 |
+| L1 | 1 | 6.8µH, 3.8A inductor (12mm x 12mm) Coilcraft MSS1246-682ML |
+| Q1 | 1 | 40V, 21A n-channel MOSFET (PowerPak, 8 SO) Vishay SiR836DP |
+| R1 | 1 | 32.4kΩ ±1% resistor (0603) |
+| R2, R6, R7 | 3 | 18kΩ ±0.1% resistors (0603) |
+| R3 | 1 | 340kΩ ±1% resistor (0603) |
+| R4 | 1 | 1.96kΩ ±1% resistor (0603) |
+| R5 | 1 | 187kΩ ±1% resistor (0603) |
+| R8 | 1 | 100Ω ±0.1% resistor (0603) |
+| R9, R12 | 2 | 0.13Ω ±1%, 0.5W resistors (1206) Susumu RL1632R-R130-F |
+| R10 | 1 | 16.5kΩ ±1% resistor (0603) |
+| R11 | 0 | Not installed, resistor (0603) |
+| U1 | 1 | Peak-current-mode boost controller (16 TQFN-EP*) Maxim MAX17597ATE+ |
+| - | 1 | PCB: MAX17597 EVALUATION KIT |
 
 * EP = Exposed pad.
 
@@ -58,14 +58,14 @@ Ordering Information appears at end of data sheet.
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp                         | 800-344-2112 | www.panasonic.com           |
-| Susumu International USA               | 208-328-0307 | www.susumu-usa.com          |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Panasonic Corp | 800-344-2112 | www.panasonic.com |
+| Susumu International USA | 208-328-0307 | www.susumu-usa.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX17597ATE+ when contacting these component suppliers.
 
@@ -175,8 +175,8 @@ Figure 4. MAX17597 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17597EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -189,9 +189,9 @@ Step-Up	(Boost)	Con¿guration
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

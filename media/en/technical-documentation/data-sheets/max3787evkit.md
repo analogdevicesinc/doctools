@@ -5,16 +5,16 @@ The  MAX3787  evaluation  kit  (EV  kit)  is  an  assembled demonstration board 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| J1-J8         |     8 | SMA connectors, edge mount, tab contact EF Johnson 142-0701-851 |
-| U1            |     1 | MAX3787ABL 4 UCSP                                               |
-| None          |     1 | MAX3787 EV kit circuit board, Rev A                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1-J8 | 8 | SMA connectors, edge mount, tab contact EF Johnson 142-0701-851 |
+| U1 | 1 | MAX3787ABL 4 UCSP |
+| None | 1 | MAX3787 EV kit circuit board, Rev A |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_ Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
 | EF Johnson | 507-833-8822 | 507-833-8256 |
 
 Note: Please indicate that you are using the MAX3787 when ordering from these suppliers.
@@ -32,9 +32,9 @@ MAX3787 Evaluation Kit
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART         | TEMP RANGE          | IC PACKAGE   |
-|--------------|---------------------|--------------|
-| MAX3787EVKIT | -40 ° C to +125 ° C | 4 UCSP-4     |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3787EVKIT | -40 ° C to +125 ° C | 4 UCSP-4 |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Quick Start
 

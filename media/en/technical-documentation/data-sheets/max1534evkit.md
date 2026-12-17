@@ -3,13 +3,13 @@
 
 The MAX1534 evaluation kit (EV kit) is a fully assembled and tested surface-mount circuit board that demonstrates the MAX1534 triple-output keep-alive power supply  IC.  The  MAX1534 integrates one high-performance step-down converter and two low-dropout regulators (LDOs). The step-down converter is configured for 5.0V and provides up to 500mA. The first and second LDOs are configured for 3.3V and 1.8V at currents up to 160mA each. Power management functions include an accurate shutdown input and power-OK (POK) output. The EV kit also allows for adjustable output voltages by including extra pads for feedback resistors.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                      |
-|---------------|-------|------------------------------------------------------------------|
-| C1            |     1 | 10µF ±20%, 25V X7R ceramic capacitor (1812) TDK C4532X7R1E106M   |
-| C2            |     1 | 47µF ±20%, 6.3V X5R ceramic capacitor (1210) TDK C3225X5R0J476M  |
-| C3, C5, C6    |     3 | 2.2µF ±20%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A225M |
-| C4            |     1 | 0.01µF ±20%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E103M |
-| D1            |     1 | 1A, 30V, Schottky diode (SMA) Nihon EP10QY03                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±20%, 25V X7R ceramic capacitor (1812) TDK C4532X7R1E106M |
+| C2 | 1 | 47µF ±20%, 6.3V X5R ceramic capacitor (1210) TDK C3225X5R0J476M |
+| C3, C5, C6 | 3 | 2.2µF ±20%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A225M |
+| C4 | 1 | 0.01µF ±20%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E103M |
+| D1 | 1 | 1A, 30V, Schottky diode (SMA) Nihon EP10QY03 |
 
 <!-- image -->
 
@@ -34,33 +34,33 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE IC PACKAGE              |
-|--------------|------------------------------------|
+| PART | TEMP RANGE IC PACKAGE |
+| - | - |
 | MAX1534EVKIT | 0°C to +70°C 16 Thin QFN 4mm × 4mm |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                           |
-|---------------|-------|---------------------------------------|
-| L1            |     1 | 15µH, 1A inductor Sumida CDRH6D38-150 |
-| R1-R6         |     0 | Not installed (0603)                  |
-| R7            |     1 | 100k Ω ±5% resistor (0603)            |
-| R8, R9        |     0 | Not installed (2010)                  |
-| R10, R11      |     0 | Not installed (0805)                  |
-| JU1, JU2      |     2 | Jumpers, SIP-3, 3-pin headers (SIP-3) |
-| JU3           |     0 | Not installed (SIP-3)                 |
-| JU4           |     1 | Jumper, 2 × 3 pin header              |
-| U1            |     1 | MAX1534ETE (16-pin thin QFN)          |
-| None          |     3 | Shunts                                |
-| None          |     1 | MAX1534 PC board                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 15µH, 1A inductor Sumida CDRH6D38-150 |
+| R1-R6 | 0 | Not installed (0603) |
+| R7 | 1 | 100k Ω ±5% resistor (0603) |
+| R8, R9 | 0 | Not installed (2010) |
+| R10, R11 | 0 | Not installed (0805) |
+| JU1, JU2 | 2 | Jumpers, SIP-3, 3-pin headers (SIP-3) |
+| JU3 | 0 | Not installed (SIP-3) |
+| JU4 | 1 | Jumper, 2 × 3 pin header |
+| U1 | 1 | MAX1534ETE (16-pin thin QFN) |
+| None | 3 | Shunts |
+| None | 1 | MAX1534 PC board |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE         | FAX           | WEBSITE               |
-|------------|---------------|---------------|-----------------------|
-| Nihon      | 81-33343-3411 | 81-33342-5407 | www.niec.co.jp        |
-| Sumida     | 847-545-6700  | 847-545-6720  | www.sumida.com        |
-| TDK        | 847-803-6100  | 847-390-4405  | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Nihon | 81-33343-3411 | 81-33342-5407 | www.niec.co.jp |
+| Sumida | 847-545-6700 | 847-545-6720 | www.sumida.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note:
 
@@ -112,10 +112,10 @@ The MAX1534 EV kit can be programmed to shut down
 
 Table 1. Shutdown Selection
 
-| JUMPER   | SHUNT POSITION   | SHDN PIN         | DESCRIPTION                                                                        |
-|----------|------------------|------------------|------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Connected to IN  | MAX1534 outputs enabled. POK is high impedance when all outputs are in regulation. |
-| JU1      | 2-3              | Connected to GND | MAX1534 outputs disabled. POK is low impedance.                                    |
+| JUMPER | SHUNT POSITION | SHDN PIN | DESCRIPTION |
+| - | - | - | - |
+| JU1 | 1-2* | Connected to IN | MAX1534 outputs enabled. POK is high impedance when all outputs are in regulation. |
+| JU1 | 2-3 | Connected to GND | MAX1534 outputs disabled. POK is low impedance. |
 
 * Default configuration: JU1 (1-2).
 
@@ -141,10 +141,10 @@ The MAX1534 EV kit can operate at different current limits.  Jumper JU2 selects 
 
 ## Table 2. Inductor Current-Limit Selection
 
-| JUMPER   | SHUNT POSITION   | ILIM PIN         |   INDUCTOR CURRENT LIMIT (mA) |
-|----------|------------------|------------------|-------------------------------|
-| JU2      | 1-2*             | Connected to IN  |                          1000 |
-| JU2      | 2-3              | Connected to GND |                           500 |
+| JUMPER | SHUNT POSITION | ILIM PIN | INDUCTOR CURRENT LIMIT (mA) |
+| - | - | - | - |
+| JU2 | 1-2* | Connected to IN | 1000 |
+| JU2 | 2-3 | Connected to GND | 500 |
 
 * Default configuration: JU2 (1-2).
 
@@ -154,11 +154,11 @@ The POK pin of the MAX1534 indicates the status of the output voltages. Monitor 
 
 Table 3. POK Output Selection
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                              |
-|----------|------------------|------------------------------------------|
-| JU4      | 1-2              | POK pin pulled up to OUT2 (1.8V default) |
-| JU4      | 3-4*             | POK pin pulled up to OUT3 (5.0V default) |
-| JU4      | 5-6              | POK pin pulled up to OUT1 (3.3V default) |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU4 | 1-2 | POK pin pulled up to OUT2 (1.8V default) |
+| JU4 | 3-4* | POK pin pulled up to OUT3 (5.0V default) |
+| JU4 | 5-6 | POK pin pulled up to OUT1 (3.3V default) |
 
 * Default configuration: JU4 (3-4).
 
@@ -172,10 +172,10 @@ The MAX1534 EV kit circuit is configured to regulate the output voltages to pres
 
 ## Table 4. PRESET Shunt Positions
 
-| JUMPER   | SHUNT POSITION   | PRESET PIN       | DESCRIPTION            |
-|----------|------------------|------------------|------------------------|
-| JU3      | 1-2              | Connected to IN  | Adjustable output mode |
-| JU3      | 2-3*             | Connected to GND | Fixed output mode      |
+| JUMPER | SHUNT POSITION | PRESET PIN | DESCRIPTION |
+| - | - | - | - |
+| JU3 | 1-2 | Connected to IN | Adjustable output mode |
+| JU3 | 2-3* | Connected to GND | Fixed output mode |
 
 between pins 2-3 of JU3, shorting pins 1-2 of JU3, and installing resistors R1 through R6. Refer to the instructions below for resistor selection. See Table 4 for PRESET shunt positions.
 

@@ -83,57 +83,57 @@ Six external interrupts
 
 ## TABLE OF CONTENTS
 
-| General Description . . . . . . . . . . . . . . . . . . . . . . . .                     | . . 3   |
-|-----------------------------------------------------------------------------------------|---------|
-| Architecture Overview . . . . . . . . . . . . . . . . . .                               | . . 3   |
-| Modes Of Operation . . . . . . . . . . . . . . . . . . . . .                            | . . 5   |
-| Interrupts . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          | . . 5   |
-| Low-power Operation . . . . . . . . . . . . . . . . . . .                               | . . 6   |
-| System Interface . . . . . . . . . . . . . . . . . . . . . . . . . .                    | . . 7   |
-| Reset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 8   |
-| Power Supplies . . . . . . . . . . . . . . . . . . . . . . . . . . . .                  | . . 8   |
-| Memory Architecture . . . . . . . . . . . . . . . . . . .                               | . . 9   |
-| Bus Request and Bus Grant . . . . . . . . . . . .                                       | 14      |
-| Flag I/O Pins . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .               | 15      |
-| Instruction Set Description . . . . . . . . . . . .                                     | 15      |
-| Development System . . . . . . . . . . . . . . . . . . . .                              | 15      |
-| Additional Information . . . . . . . . . . . . . . . . .                                | 17      |
-| Pin Descriptions . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              | 18      |
-| Memory Interface Pins . . . . . . . . . . . . . . . . . .                               | 19      |
-| Terminating Unused Pins . . . . . . . . . . . . . .                                     | 19      |
-| Specifications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        | 22      |
-| Recommended Operating Conditions                                                        | 22      |
-| Electrical Characteristics . . . . . . . . . . . . . . . .                              | 22      |
-| Absolute Maximum Ratings . . . . . . . . . . .                                          | 23      |
-| ESD Sensitivity . . . . . . . . . . . . . . . . . . . . . . . . . . . .                 | 23      |
-| ESD Diode Protection . . . . . . . . . . . . . . . . . . .                              | 24      |
-| Power Dissipation . . . . . . . . . . . . . . . . . . . . . . . .                       | 24      |
-| Environmental Conditions . . . . . . . . . . . . .                                      | 25      |
-| Test Conditions . . . . . . . . . . . . . . . . . . . . . . . . . . .                   | 25      |
-| Timing Specifications . . . . . . . . . . . . . . . . . . .                             | 26      |
-| LQFP Package Pinout . . . . . . . . . . . . . . . . . . .                               | 40      |
-| BGA Package Pinout . . . . . . . . . . . . . . . . . . . .                              | 42      |
-| Outline Dimensions . . . . . . . . . . . . . . . . . . . . . . . .                      | 45      |
-| Surface Mount Design . . . . . . . . . . . . . . . . . . .                              | 46      |
-| Ordering Guide . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              | 47      |
+| General Description . . . . . . . . . . . . . . . . . . . . . . . . | . . 3 |
+| - | - |
+| Architecture Overview . . . . . . . . . . . . . . . . . . | . . 3 |
+| Modes Of Operation . . . . . . . . . . . . . . . . . . . . . | . . 5 |
+| Interrupts . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 5 |
+| Low-power Operation . . . . . . . . . . . . . . . . . . . | . . 6 |
+| System Interface . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 7 |
+| Reset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 8 |
+| Power Supplies . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 8 |
+| Memory Architecture . . . . . . . . . . . . . . . . . . . | . . 9 |
+| Bus Request and Bus Grant . . . . . . . . . . . . | 14 |
+| Flag I/O Pins . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 15 |
+| Instruction Set Description . . . . . . . . . . . . | 15 |
+| Development System . . . . . . . . . . . . . . . . . . . . | 15 |
+| Additional Information . . . . . . . . . . . . . . . . . | 17 |
+| Pin Descriptions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 18 |
+| Memory Interface Pins . . . . . . . . . . . . . . . . . . | 19 |
+| Terminating Unused Pins . . . . . . . . . . . . . . | 19 |
+| Specifications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 22 |
+| Recommended Operating Conditions | 22 |
+| Electrical Characteristics . . . . . . . . . . . . . . . . | 22 |
+| Absolute Maximum Ratings . . . . . . . . . . . | 23 |
+| ESD Sensitivity . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 23 |
+| ESD Diode Protection . . . . . . . . . . . . . . . . . . . | 24 |
+| Power Dissipation . . . . . . . . . . . . . . . . . . . . . . . . | 24 |
+| Environmental Conditions . . . . . . . . . . . . . | 25 |
+| Test Conditions . . . . . . . . . . . . . . . . . . . . . . . . . . . | 25 |
+| Timing Specifications . . . . . . . . . . . . . . . . . . . | 26 |
+| LQFP Package Pinout . . . . . . . . . . . . . . . . . . . | 40 |
+| BGA Package Pinout . . . . . . . . . . . . . . . . . . . . | 42 |
+| Outline Dimensions . . . . . . . . . . . . . . . . . . . . . . . . | 45 |
+| Surface Mount Design . . . . . . . . . . . . . . . . . . . | 46 |
+| Ordering Guide . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 47 |
 
 ## REVISION HISTORY
 
-| 8/06-Rev. 0 to Rev.A                                                                                     |                       |
-|----------------------------------------------------------------------------------------------------------|-----------------------|
-| Miscellaneous Format Updates..........................                                                   | Universal             |
-| Applied Corrections or Additional Information to:                                                        |                       |
-| Clock Signals . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    | . . . . . . . . . . 8 |
-| External Crystal Connections . . . . . . . . . . . . . . . . . . . . . . .                               | . . . . . . . . . . 8 |
-| ADSP-2185 Memory Architecture . . . . . . . . . . . . . . . . .                                          | . . . . . . . . . . 9 |
-| Electrical Characteristics . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                     | . . . . . . . . . 22  |
-| Absolute Maximum Ratings . . . . . . . . . . . . . . . . . . . . . . . . .                               | . . . . . . . . . 23  |
-| ESD Diode Protection . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                     | . . . . . . . . . 24  |
-| Memory Read . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        | . . . . . . . . . 31  |
-| Memory Write . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         | . . . . . . . . . 32  |
-| Serial Ports . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . 33  |
-| Outline Dimensions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                 | . . . . . . . . . 45  |
-| Ordering Guide . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           | . . . . . . . . . 47  |
+| 8/06-Rev. 0 to Rev.A |  |
+| - | - |
+| Miscellaneous Format Updates.......................... | Universal |
+| Applied Corrections or Additional Information to: |  |
+| Clock Signals . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . . 8 |
+| External Crystal Connections . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . . 8 |
+| ADSP-2185 Memory Architecture . . . . . . . . . . . . . . . . . | . . . . . . . . . . 9 |
+| Electrical Characteristics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . 22 |
+| Absolute Maximum Ratings . . . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . 23 |
+| ESD Diode Protection . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . 24 |
+| Memory Read . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . 31 |
+| Memory Write . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . 32 |
+| Serial Ports . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . 33 |
+| Outline Dimensions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . 45 |
+| Ordering Guide . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . 47 |
 
 ## GENERAL DESCRIPTION
 
@@ -141,14 +141,14 @@ The ADSP-218xN series consists of six single chip microcomputers optimized for d
 
 Table 1. ADSP-218xN DSP Microcomputer Family
 
-| Device     |   ProgramMemory (K words) |   DataMemory (K words) |
-|------------|---------------------------|------------------------|
-| ADSP-2184N |                         4 |                      4 |
-| ADSP-2185N |                        16 |                     16 |
-| ADSP-2186N |                         8 |                      8 |
-| ADSP-2187N |                        32 |                     32 |
-| ADSP-2188N |                        48 |                     56 |
-| ADSP-2189N |                        32 |                     48 |
+| Device | ProgramMemory (K words) | DataMemory (K words) |
+| - | - | - |
+| ADSP-2184N | 4 | 4 |
+| ADSP-2185N | 16 | 16 |
+| ADSP-2186N | 8 | 8 |
+| ADSP-2187N | 32 | 32 |
+| ADSP-2188N | 48 | 56 |
+| ADSP-2189N | 32 | 48 |
 
 ADSP-218xN series members combine the ADSP-2100 family base architecture (three computational units, data address generators, and a program sequencer) with two serial ports, a 16-bit internal DMA port, a byte DMA port, a programmable timer, Flag I/O, extensive interrupt capabilities, and on-chip program and data memory.
 
@@ -234,14 +234,14 @@ The ADSP-218xN series modes of operation appear in Table 2.
 
 Table 2. Modes of Operation
 
-| ModeD   |   ModeC |   ModeB |   ModeA | Booting Method                                                                                                                                                                                                                                   |
-|---------|---------|---------|---------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| X       |       0 |       0 |       0 | BDMAfeatureisusedtoloadthefirst32programmemorywordsfromthebytememory space. Program execution is held off until all 32 words have been loaded. Chip is configured in Full Memory Mode. 1                                                         |
-| X       |       0 |       1 |       0 | No automatic boot operations occur. Program execution starts at external memory location 0. Chip is configured in Full Memory Mode. BDMAcan still be used, but the processor does not automatically use or wait for these operations.            |
-| 0       |       1 |       0 |       0 | BDMAfeatureisusedtoloadthefirst32programmemorywordsfromthebytememory space. Program execution is held off until all 32 words have been loaded. Chip is configured in Host Mode. IACK has active pull-down. (Requires additonal hardware.)        |
-| 0       |       1 |       0 |       1 | IDMAfeature is used to load any internal memoryasdesired. Program execution is held off until the host writes to internal program memory location 0. Chip is configured in Host Mode. IACK has active pull-down. 1                               |
-| 1       |       1 |       0 |       0 | BDMAfeatureisusedtoloadthefirst32programmemorywordsfromthebytememory space. Program execution is held off until all 32 words have been loaded. Chip is configured in Host Mode; IACK requires external pull-down. (Requires additonal hardware.) |
-| 1       |       1 |       0 |       1 | IDMAfeature is used to load any internal memoryasdesired. Program execution is held off until the host writes to internal program memory location 0. Chip is configured in Host Mode. IACK requires external pull-down. 1                        |
+| ModeD | ModeC | ModeB | ModeA | Booting Method |
+| - | - | - | - | - |
+| X | 0 | 0 | 0 | BDMAfeatureisusedtoloadthefirst32programmemorywordsfromthebytememory space. Program execution is held off until all 32 words have been loaded. Chip is configured in Full Memory Mode. 1 |
+| X | 0 | 1 | 0 | No automatic boot operations occur. Program execution starts at external memory location 0. Chip is configured in Full Memory Mode. BDMAcan still be used, but the processor does not automatically use or wait for these operations. |
+| 0 | 1 | 0 | 0 | BDMAfeatureisusedtoloadthefirst32programmemorywordsfromthebytememory space. Program execution is held off until all 32 words have been loaded. Chip is configured in Host Mode. IACK has active pull-down. (Requires additonal hardware.) |
+| 0 | 1 | 0 | 1 | IDMAfeature is used to load any internal memoryasdesired. Program execution is held off until the host writes to internal program memory location 0. Chip is configured in Host Mode. IACK has active pull-down. 1 |
+| 1 | 1 | 0 | 0 | BDMAfeatureisusedtoloadthefirst32programmemorywordsfromthebytememory space. Program execution is held off until all 32 words have been loaded. Chip is configured in Host Mode; IACK requires external pull-down. (Requires additonal hardware.) |
+| 1 | 1 | 0 | 1 | IDMAfeature is used to load any internal memoryasdesired. Program execution is held off until the host writes to internal program memory location 0. Chip is configured in Host Mode. IACK requires external pull-down. 1 |
 
 1 Considered as standard operating settings. Using these configurations allows for easier design and better memory management.
 
@@ -269,20 +269,20 @@ The interrupt controller allows the processor to respond to the eleven possible 
 
 ## Table 3. Interrupt Priority and Interrupt Vector Addresses
 
-| Source Of Interrupt               | Interrupt Vector Address (Hex)   |
-|-----------------------------------|----------------------------------|
-| Reset (or Power-Up with PUCR = 1) | 0x0000 (Highest Priority)        |
-| Power-Down (Nonmaskable)          | 0x002C                           |
-| IRQ2                              | 0x0004                           |
-| IRQL1                             | 0x0008                           |
-| IRQL0                             | 0x000C                           |
-| SPORT0 Transmit                   | 0x0010                           |
-| SPORT0 Receive                    | 0x0014                           |
-| IRQE                              | 0x0018                           |
-| BDMAInterrupt                     | 0x001C                           |
-| SPORT1 Transmit or IRQ1           | 0x0020                           |
-| SPORT1 Receive or IRQ0            | 0x0024                           |
-| Timer                             | 0x0028 (Lowest Priority)         |
+| Source Of Interrupt | Interrupt Vector Address (Hex) |
+| - | - |
+| Reset (or Power-Up with PUCR = 1) | 0x0000 (Highest Priority) |
+| Power-Down (Nonmaskable) | 0x002C |
+| IRQ2 | 0x0004 |
+| IRQL1 | 0x0008 |
+| IRQL0 | 0x000C |
+| SPORT0 Transmit | 0x0010 |
+| SPORT0 Receive | 0x0014 |
+| IRQE | 0x0018 |
+| BDMAInterrupt | 0x001C |
+| SPORT1 Transmit or IRQ1 | 0x0020 |
+| SPORT1 Receive or IRQ0 | 0x0024 |
+| Timer | 0x0028 (Lowest Priority) |
 
 Interrupt routines can either be nested with higher priority interrupts taking precedence or processed sequentially. Interrupts can be masked or unmasked with the IMASK register. Individual interrupt requests are logically ANDed with the bits in IMASK; the highest priority unmasked interrupt is then selected. The power-down interrupt is nonmaskable.
 
@@ -428,16 +428,16 @@ Program Memory (Host Mode) allows access to all internal memory. External overla
 
 ## Table 4. PMOVLAY Bits
 
-| Processor      | PMOVLAY                    | Memory             | A13            | A12-0                                        |
-|----------------|----------------------------|--------------------|----------------|----------------------------------------------|
-| ADSP-2184N     | No Internal Overlay Region | Not Applicable     | Not Applicable | Not Applicable                               |
-| ADSP-2185N     | 0                          | Internal Overlay   | Not Applicable | Not Applicable                               |
-| ADSP-2186N     | No Internal Overlay Region | Not Applicable     | Not Applicable | Not Applicable                               |
-| ADSP-2187N     | 0, 4, 5                    | Internal Overlay   | Not Applicable | Not Applicable                               |
-| ADSP-2188N     | 0, 4, 5, 6, 7              | Internal Overlay   | Not Applicable | Not Applicable                               |
-| ADSP-2189N     | 0, 4, 5                    | Internal Overlay   | Not Applicable | Not Applicable                               |
-| All Processors | 1                          | External Overlay 1 | 0              | 13 LSBs of Address Between 0x2000 and 0x3FFF |
-| All Processors | 2                          | External Overlay 2 | 1              | 13 LSBs of Address Between 0x2000 and 0x3FFF |
+| Processor | PMOVLAY | Memory | A13 | A12-0 |
+| - | - | - | - | - |
+| ADSP-2184N | No Internal Overlay Region | Not Applicable | Not Applicable | Not Applicable |
+| ADSP-2185N | 0 | Internal Overlay | Not Applicable | Not Applicable |
+| ADSP-2186N | No Internal Overlay Region | Not Applicable | Not Applicable | Not Applicable |
+| ADSP-2187N | 0, 4, 5 | Internal Overlay | Not Applicable | Not Applicable |
+| ADSP-2188N | 0, 4, 5, 6, 7 | Internal Overlay | Not Applicable | Not Applicable |
+| ADSP-2189N | 0, 4, 5 | Internal Overlay | Not Applicable | Not Applicable |
+| All Processors | 1 | External Overlay 1 | 0 | 13 LSBs of Address Between 0x2000 and 0x3FFF |
+| All Processors | 2 | External Overlay 2 | 1 | 13 LSBs of Address Between 0x2000 and 0x3FFF |
 
 ## Data Memory
 
@@ -445,16 +445,16 @@ Data Memory (Full Memory Mode) is a 16-bit-wide space used for the storage of da
 
 ## Table 5. DMOVLAY Bits
 
-| Processor      | DMOVLAY                    | Memory             | A13            | A12-0                                        |
-|----------------|----------------------------|--------------------|----------------|----------------------------------------------|
-| ADSP-2184N     | No Internal Overlay Region | Not Applicable     | Not Applicable | Not Applicable                               |
-| ADSP-2185N     | 0                          | Internal Overlay   | Not Applicable | Not Applicable                               |
-| ADSP-2186N     | No Internal Overlay Region | Not Applicable     | Not Applicable | Not Applicable                               |
-| ADSP-2187N     | 0, 4, 5                    | Internal Overlay   | Not Applicable | Not Applicable                               |
-| ADSP-2188N     | 0, 4, 5, 6, 7, 8           | Internal Overlay   | Not Applicable | Not Applicable                               |
-| ADSP-2189N     | 0, 4, 5, 6, 7              | Internal Overlay   | Not Applicable | Not Applicable                               |
-| All Processors | 1                          | External Overlay 1 | 0              | 13 LSBs of Address Between 0x0000 and 0x1FFF |
-| All Processors | 2                          | External Overlay 2 | 1              | 13 LSBs of Address Between 0x0000 and 0x1FFF |
+| Processor | DMOVLAY | Memory | A13 | A12-0 |
+| - | - | - | - | - |
+| ADSP-2184N | No Internal Overlay Region | Not Applicable | Not Applicable | Not Applicable |
+| ADSP-2185N | 0 | Internal Overlay | Not Applicable | Not Applicable |
+| ADSP-2186N | No Internal Overlay Region | Not Applicable | Not Applicable | Not Applicable |
+| ADSP-2187N | 0, 4, 5 | Internal Overlay | Not Applicable | Not Applicable |
+| ADSP-2188N | 0, 4, 5, 6, 7, 8 | Internal Overlay | Not Applicable | Not Applicable |
+| ADSP-2189N | 0, 4, 5, 6, 7 | Internal Overlay | Not Applicable | Not Applicable |
+| All Processors | 1 | External Overlay 1 | 0 | 13 LSBs of Address Between 0x0000 and 0x1FFF |
+| All Processors | 2 | External Overlay 2 | 1 | 13 LSBs of Address Between 0x0000 and 0x1FFF |
 
 ## Memory-Mapped Registers (New to the ADSP-218xM and N series)
 
@@ -480,12 +480,12 @@ Note : In Full Memory Mode, all 2048 locations of I/O space are directly address
 
 Figure 10. Wait State Control Register
 
-| Address Range   | Wait State Register                    |
-|-----------------|----------------------------------------|
-| 0x000-0x1FF     | IOWAIT0 and Wait State Mode Select Bit |
-| 0x200-0x3FF     | IOWAIT1 and Wait State Mode Select Bit |
-| 0x400-0x5FF     | IOWAIT2 and Wait State Mode Select Bit |
-| 0x600-0x7FF     | IOWAIT3 and Wait State Mode Select Bit |
+| Address Range | Wait State Register |
+| - | - |
+| 0x000-0x1FF | IOWAIT0 and Wait State Mode Select Bit |
+| 0x200-0x3FF | IOWAIT1 and Wait State Mode Select Bit |
+| 0x400-0x5FF | IOWAIT2 and Wait State Mode Select Bit |
+| 0x600-0x7FF | IOWAIT3 and Wait State Mode Select Bit |
 
 <!-- image -->
 
@@ -529,12 +529,12 @@ The BDMA circuit supports four different data formats that are selected by the B
 
 ## Table 7. Data Formats
 
-|   BTYPE | InternalMemory Space   |   Word Size | Alignment   |
-|---------|------------------------|-------------|-------------|
-|      00 | Program Memory         |          24 | Full Word   |
-|      01 | Data Memory            |          16 | Full Word   |
-|      10 | Data Memory            |           8 | MSBs        |
-|      11 | Data Memory            |           8 | LSBs        |
+| BTYPE | InternalMemory Space | Word Size | Alignment |
+| - | - | - | - |
+| 00 | Program Memory | 24 | Full Word |
+| 01 | Data Memory | 16 | Full Word |
+| 10 | Data Memory | 8 | MSBs |
+| 11 | Data Memory | 8 | LSBs |
 
 Unused bits in the 8-bit data memory formats are filled with 0s. The BIAD register field is used to specify the starting address for the on-chip memory involved with the transfer. The 14-bit BEAD register specifies the starting address for the external byte memory space. The 8-bit BMPAGE register specifies the starting page for the external byte memory space. The BDIR register field selects the direction of the transfer. Finally, the 14-bit BWCOUNT register specifies the number of DSP words to transfer and initiates the BDMA circuit transfers.
 
@@ -567,14 +567,14 @@ The IDMA Port provides an efficient means of communication between a host system
 
 ## Table 8. IDMA/BDMA Overlay Bits
 
-| Processor   | IDMA/BDMA PMOVLAY   | IDMA/BDMA DMOVLAY   |
-|-------------|---------------------|---------------------|
-| ADSP-2184N  | 0                   | 0                   |
-| ADSP-2185N  | 0                   | 0                   |
-| ADSP-2186N  | 0                   | 0                   |
-| ADSP-2187N  | 0, 4, 5             | 0, 4, 5             |
-| ADSP-2188N  | 0, 4, 5, 6, 7       | 0, 4, 5, 6, 7, 8    |
-| ADSP-2189N  | 0, 4, 5             | 0, 4, 5, 6, 7       |
+| Processor | IDMA/BDMA PMOVLAY | IDMA/BDMA DMOVLAY |
+| - | - | - |
+| ADSP-2184N | 0 | 0 |
+| ADSP-2185N | 0 | 0 |
+| ADSP-2186N | 0 | 0 |
+| ADSP-2187N | 0, 4, 5 | 0, 4, 5 |
+| ADSP-2188N | 0, 4, 5, 6, 7 | 0, 4, 5, 6, 7, 8 |
+| ADSP-2189N | 0, 4, 5 | 0, 4, 5, 6, 7 |
 
 ## ADSP-218xN
 
@@ -767,58 +767,58 @@ ADSP-218xN series members are available in a 100-lead LQFP package and a 144-bal
 
 Table 9. Common-Mode Pins
 
-| PinName        | No. of Pins   | I/O   | Function                                            |
-|----------------|---------------|-------|-----------------------------------------------------|
-| RESET          | 1             | I     | Processor Reset Input                               |
-| BR             | 1             | I     | Bus Request Input                                   |
-| BG             | 1             | O     | Bus Grant Output                                    |
-| BGH            | 1             | O     | Bus Grant Hung Output                               |
-| DMS            | 1             | O     | Data Memory Select Output                           |
-| PMS            | 1             | O     | Program Memory Select Output                        |
-| IOMS           | 1             | O     | Memory Select Output                                |
-| BMS            | 1             | O     | Byte Memory Select Output                           |
-| CMS            | 1             | O     | Combined Memory Select Output                       |
-| RD             | 1             | O     | Memory Read Enable Output                           |
-| WR             | 1             | O     | Memory Write Enable Output                          |
-| IRQ2           | 1             | I     | Edge- or Level-Sensitive Interrupt Request 1        |
-| PF7            |               | I/O   | Programmable I/O Pin                                |
-| IRQL1          | 1             | I     | Level-Sensitive Interrupt Requests 1                |
-| PF6            |               | I/O   | Programmable I/O Pin                                |
-| IRQL0          | 1             | I     | Level-Sensitive Interrupt Requests 1                |
-| PF5            |               | I/O   | Programmable I/O Pin                                |
-| IRQE           | 1             | I     | Edge-Sensitive Interrupt Requests 1                 |
-| PF4            |               | I/O   | Programmable I/O Pin                                |
-| ModeD          | 1             | I     | Mode Select Input-Checked Only During RESET         |
-| PF3            |               | I/O   | Programmable I/O Pin During Normal Operation        |
-| Mode C         | 1             | I     | Mode Select Input-Checked Only During RESET         |
-| PF2            |               | I/O   | Programmable I/O Pin During Normal Operation        |
-| Mode B         | 1             | I     | Mode Select Input-Checked Only During RESET         |
-| PF1            |               | I/O   | Programmable I/O Pin During Normal Operation        |
-| Mode A         | 1             | I     | Mode Select Input-Checked Only During RESET         |
-| PF0            |               | I/O   | Programmable I/O Pin During Normal Operation        |
-| CLKIN          | 1             | I     | Clock Input                                         |
-| XTAL           | 1             | O     | Quartz Crystal Output                               |
-| CLKOUT         | 1             | O     | Processor Clock Output                              |
-| SPORT0         | 5             | I/O   | Serial Port I/O Pins                                |
-| SPORT1         | 5             | I/O   | Serial Port I/O Pins                                |
-| IRQ1-0, FI, FO |               |       | Edge- or Level-Sensitive Interrupts, FI, FO 2       |
-| PWD            | 1             | I     | Power-Down Control Input                            |
-| PWDACK         | 1             | O     | Power-Down Acknowledge Control Output               |
-| FL0, FL1, FL2  | 3             | O     | Output Flags                                        |
-| V DDINT        | 2             | I     | Internal V DD (1.8 V) Power (LQFP)                  |
-| V DDEXT        | 4             | I     | External V DD (1.8 V, 2.5 V, or 3.3 V) Power (LQFP) |
-| GND            | 10            | I     | Ground (LQFP)                                       |
+| PinName | No. of Pins | I/O | Function |
+| - | - | - | - |
+| RESET | 1 | I | Processor Reset Input |
+| BR | 1 | I | Bus Request Input |
+| BG | 1 | O | Bus Grant Output |
+| BGH | 1 | O | Bus Grant Hung Output |
+| DMS | 1 | O | Data Memory Select Output |
+| PMS | 1 | O | Program Memory Select Output |
+| IOMS | 1 | O | Memory Select Output |
+| BMS | 1 | O | Byte Memory Select Output |
+| CMS | 1 | O | Combined Memory Select Output |
+| RD | 1 | O | Memory Read Enable Output |
+| WR | 1 | O | Memory Write Enable Output |
+| IRQ2 | 1 | I | Edge- or Level-Sensitive Interrupt Request 1 |
+| PF7 |  | I/O | Programmable I/O Pin |
+| IRQL1 | 1 | I | Level-Sensitive Interrupt Requests 1 |
+| PF6 |  | I/O | Programmable I/O Pin |
+| IRQL0 | 1 | I | Level-Sensitive Interrupt Requests 1 |
+| PF5 |  | I/O | Programmable I/O Pin |
+| IRQE | 1 | I | Edge-Sensitive Interrupt Requests 1 |
+| PF4 |  | I/O | Programmable I/O Pin |
+| ModeD | 1 | I | Mode Select Input-Checked Only During RESET |
+| PF3 |  | I/O | Programmable I/O Pin During Normal Operation |
+| Mode C | 1 | I | Mode Select Input-Checked Only During RESET |
+| PF2 |  | I/O | Programmable I/O Pin During Normal Operation |
+| Mode B | 1 | I | Mode Select Input-Checked Only During RESET |
+| PF1 |  | I/O | Programmable I/O Pin During Normal Operation |
+| Mode A | 1 | I | Mode Select Input-Checked Only During RESET |
+| PF0 |  | I/O | Programmable I/O Pin During Normal Operation |
+| CLKIN | 1 | I | Clock Input |
+| XTAL | 1 | O | Quartz Crystal Output |
+| CLKOUT | 1 | O | Processor Clock Output |
+| SPORT0 | 5 | I/O | Serial Port I/O Pins |
+| SPORT1 | 5 | I/O | Serial Port I/O Pins |
+| IRQ1-0, FI, FO |  |  | Edge- or Level-Sensitive Interrupts, FI, FO 2 |
+| PWD | 1 | I | Power-Down Control Input |
+| PWDACK | 1 | O | Power-Down Acknowledge Control Output |
+| FL0, FL1, FL2 | 3 | O | Output Flags |
+| V DDINT | 2 | I | Internal V DD (1.8 V) Power (LQFP) |
+| V DDEXT | 4 | I | External V DD (1.8 V, 2.5 V, or 3.3 V) Power (LQFP) |
+| GND | 10 | I | Ground (LQFP) |
 
 software configurable during program execution. Flag and interrupt functionality is retained concurrently on multiplexed pins. In cases where pin functionality is reconfigurable, the default state is shown in plain text in Table 9, while alternate functionality is shown in italics .
 
 Table 9. Common-Mode Pins   (Continued)
 
-| PinName   |   No. of Pins | I/O   | Function                                           |
-|-----------|---------------|-------|----------------------------------------------------|
-| V DDINT   |             4 | I     | Internal V DD (1.8 V) Power (BGA)                  |
-| V DDEXT   |             7 | I     | External V DD (1.8 V, 2.5 V, or 3.3 V) Power (BGA) |
-| GND       |            20 | I     | Ground (BGA)                                       |
-| EZ-Port   |             9 | I/O   | For Emulation Use                                  |
+| PinName | No. of Pins | I/O | Function |
+| - | - | - | - |
+| V DDINT | 4 | I | Internal V DD (1.8 V) Power (BGA) |
+| V DDEXT | 7 | I | External V DD (1.8 V, 2.5 V, or 3.3 V) Power (BGA) |
+| GND | 20 | I | Ground (BGA) |
+| EZ-Port | 9 | I/O | For Emulation Use |
 
 ## MEMORY INTERFACE PINS
 
@@ -826,23 +826,23 @@ ADSP-218xN series members can be used in one of two modes: Full Memory Mode, whi
 
 Table 10. Full Memory Mode Pins (Mode C = 0)
 
-| PinName   |   No. of Pins | I/O   | Function                                                                                             |
-|-----------|---------------|-------|------------------------------------------------------------------------------------------------------|
-| A13-0     |            14 | O     | Address Output Pins for Program, Data, Byte, and I/O Spaces                                          |
-| D23-0     |            24 | I/O   | Data I/O Pins for Program, Data, Byte, and I/O Spaces (8 MSBsare also used as ByteMemory Addresses.) |
+| PinName | No. of Pins | I/O | Function |
+| - | - | - | - |
+| A13-0 | 14 | O | Address Output Pins for Program, Data, Byte, and I/O Spaces |
+| D23-0 | 24 | I/O | Data I/O Pins for Program, Data, Byte, and I/O Spaces (8 MSBsare also used as ByteMemory Addresses.) |
 
 Table 11. Host Mode Pins (Mode C = 1)
 
-| PinName   |   No. of Pins | I/O   | Function                                                      |
-|-----------|---------------|-------|---------------------------------------------------------------|
-| IAD15-0   |            16 | I/O   | IDMA Port Address/Data Bus                                    |
-| A0        |             1 | O     | Address Pin for External I/O, Program, Data, or Byte Access 1 |
-| D23-8     |            16 | I/O   | Data I/O Pins for Program, Data, Byte, and I/O Spaces         |
-| IWR       |             1 | I     | IDMA Write Enable                                             |
-| IRD       |             1 | I     | IDMA Read Enable                                              |
-| IAL       |             1 | I     | IDMA Address Latch Pin                                        |
-| IS        |             1 | I     | IDMA Select                                                   |
-| IACK      |             1 | O     | IDMA Port Acknowledge Configurable in Mode D; Open Drain      |
+| PinName | No. of Pins | I/O | Function |
+| - | - | - | - |
+| IAD15-0 | 16 | I/O | IDMA Port Address/Data Bus |
+| A0 | 1 | O | Address Pin for External I/O, Program, Data, or Byte Access 1 |
+| D23-8 | 16 | I/O | Data I/O Pins for Program, Data, Byte, and I/O Spaces |
+| IWR | 1 | I | IDMA Write Enable |
+| IRD | 1 | I | IDMA Read Enable |
+| IAL | 1 | I | IDMA Address Latch Pin |
+| IS | 1 | I | IDMA Select |
+| IACK | 1 | O | IDMA Port Acknowledge Configurable in Mode D; Open Drain |
 
 ## TERMINATING UNUSED PINS
 
@@ -850,13 +850,13 @@ Table 12 shows the recommendations for terminating unused pins.
 
 Table 12. Unused Pin Terminations
 
-| PinName 1   | I/O 3-State (Z) 2   | Reset State   | Hi-Z 3 Caused By   | Unused Configuration   |
-|-------------|---------------------|---------------|--------------------|------------------------|
-| XTAL        | O                   | O             |                    | Float                  |
-| CLKOUT      | O                   | O             |                    | Float 4                |
-| A13-1 or    | O(Z)                | Hi-Z          | BR, EBR            | Float                  |
-| IAD12-0     | I/O (Z)             | Hi-Z          | IS                 | Float                  |
-| A0          | O(Z)                | Hi-Z          | BR, EBR            | Float                  |
+| PinName 1 | I/O 3-State (Z) 2 | Reset State | Hi-Z 3 Caused By | Unused Configuration |
+| - | - | - | - | - |
+| XTAL | O | O |  | Float |
+| CLKOUT | O | O |  | Float 4 |
+| A13-1 or | O(Z) | Hi-Z | BR, EBR | Float |
+| IAD12-0 | I/O (Z) | Hi-Z | IS | Float |
+| A0 | O(Z) | Hi-Z | BR, EBR | Float |
 
 The operating mode is determined by the state of the Mode C pin during RESET and cannot be changed while the processor is running. Table 10 and Table 11 list the active signals at specific pins of the DSP during either of the two operating modes (Full Memory or Host). A signal in one table shares a pin with a signal from the other table, with the active signal determined by the mode that is set. For the shared pins and their alternate signals (e.g., A4/IAD3), refer to the package pinouts in Table 27 on Page 41 and Table 28 on Page 43.
 
@@ -864,59 +864,59 @@ The operating mode is determined by the state of the Mode C pin during RESET and
 
 Table 12. Unused Pin Terminations  (Continued)
 
-| PinName 1   | I/O 3-State (Z) 2   | Reset State   | Hi-Z 3 Caused By   | Unused Configuration                                              |
-|-------------|---------------------|---------------|--------------------|-------------------------------------------------------------------|
-| D23-8       | I/O (Z)             | Hi-Z          | BR, EBR            | Float                                                             |
-| D7 or       | I/O (Z)             | Hi-Z          | BR, EBR            | Float                                                             |
-| IWR         | I                   | I             |                    | High (Inactive)                                                   |
-| D6 or       | I/O (Z)             | Hi-Z          | BR, EBR            | Float                                                             |
-| IRD         | I                   | I             | BR, EBR            | High (Inactive)                                                   |
-| D5 or       | I/O (Z)             | Hi-Z          |                    | Float                                                             |
-| IAL         | I                   | I             |                    | Low (Inactive)                                                    |
-| D4 or       | I/O (Z)             | Hi-Z          | BR, EBR            | Float                                                             |
-| IS          | I                   | I             |                    | High (Inactive)                                                   |
-| D3 or IACK  | I/O (Z)             | Hi-Z          | BR, EBR            | Float Float                                                       |
-| D2-0 or     | I/O (Z)             | Hi-Z          | BR, EBR            | Float                                                             |
-| IAD15-13    | I/O (Z)             | Hi-Z          | IS                 | Float                                                             |
-| PMS         | O(Z)                | O             | BR, EBR            | Float                                                             |
-| DMS         | O(Z)                | O             | BR, EBR            | Float                                                             |
-| BMS         | O(Z)                | O             | BR, EBR            | Float                                                             |
-| IOMS        | O(Z)                | O             | BR, EBR            | Float                                                             |
-| CMS         | O(Z)                | O             | BR, EBR            | Float                                                             |
-| RD          | O(Z)                | O             | BR, EBR            | Float                                                             |
-| WR          | O(Z)                | O             | BR, EBR            | Float                                                             |
-| BR          | I                   | I             |                    | High (Inactive)                                                   |
-| BG          | O(Z)                | O             | EE                 | Float                                                             |
-| BGH         | O                   | O             |                    | Float                                                             |
-| IRQ2/ PF7   | I/O (Z)             | I             |                    | Input =High(Inactive) or Program as Output, Set to 1, Let Float 5 |
-| IRQL1/ PF6  | I/O (Z)             | I             |                    | Input =High(Inactive) or Program as Output, Set to 1, Let Float 5 |
-| IRQL0/ PF5  | I/O (Z)             | I             |                    | Input =High(Inactive) or Program as Output, Set to 1, Let Float 5 |
-| IRQE/ PF4   | I/O (Z)             | I             |                    | Input =High(Inactive) or Program as Output, Set to 1, Let Float 5 |
-| PWD         | I                   | I             |                    | High                                                              |
-| SCLK0       | I/O                 | I             |                    | Input = High or Low, Output = Float                               |
-| RFS0        | I/O                 | I             |                    | High or Low                                                       |
-| DR0         | I                   | I             |                    | High or Low                                                       |
-| TFS0        | I/O                 | I             |                    | High or Low                                                       |
-| DT0         | O                   | O             |                    | Float                                                             |
-| SCLK1       | I/O                 | I             |                    | Input = High or Low, Output = Float                               |
-| RFS1/IRQ0   | I/O                 | I             |                    | High or Low                                                       |
-| DR1/FI      | I                   | I             |                    | High or Low                                                       |
-| TFS1/IRQ1   | I/O                 | I             |                    | High or Low                                                       |
-| DT1/FO      | O                   | O             |                    | Float                                                             |
-| EE          | I                   | I             |                    | Float                                                             |
-| EBR         | I                   | I             |                    | Float                                                             |
-| EBG         | O                   | O             |                    | Float                                                             |
+| PinName 1 | I/O 3-State (Z) 2 | Reset State | Hi-Z 3 Caused By | Unused Configuration |
+| - | - | - | - | - |
+| D23-8 | I/O (Z) | Hi-Z | BR, EBR | Float |
+| D7 or | I/O (Z) | Hi-Z | BR, EBR | Float |
+| IWR | I | I |  | High (Inactive) |
+| D6 or | I/O (Z) | Hi-Z | BR, EBR | Float |
+| IRD | I | I | BR, EBR | High (Inactive) |
+| D5 or | I/O (Z) | Hi-Z |  | Float |
+| IAL | I | I |  | Low (Inactive) |
+| D4 or | I/O (Z) | Hi-Z | BR, EBR | Float |
+| IS | I | I |  | High (Inactive) |
+| D3 or IACK | I/O (Z) | Hi-Z | BR, EBR | Float Float |
+| D2-0 or | I/O (Z) | Hi-Z | BR, EBR | Float |
+| IAD15-13 | I/O (Z) | Hi-Z | IS | Float |
+| PMS | O(Z) | O | BR, EBR | Float |
+| DMS | O(Z) | O | BR, EBR | Float |
+| BMS | O(Z) | O | BR, EBR | Float |
+| IOMS | O(Z) | O | BR, EBR | Float |
+| CMS | O(Z) | O | BR, EBR | Float |
+| RD | O(Z) | O | BR, EBR | Float |
+| WR | O(Z) | O | BR, EBR | Float |
+| BR | I | I |  | High (Inactive) |
+| BG | O(Z) | O | EE | Float |
+| BGH | O | O |  | Float |
+| IRQ2/ PF7 | I/O (Z) | I |  | Input =High(Inactive) or Program as Output, Set to 1, Let Float 5 |
+| IRQL1/ PF6 | I/O (Z) | I |  | Input =High(Inactive) or Program as Output, Set to 1, Let Float 5 |
+| IRQL0/ PF5 | I/O (Z) | I |  | Input =High(Inactive) or Program as Output, Set to 1, Let Float 5 |
+| IRQE/ PF4 | I/O (Z) | I |  | Input =High(Inactive) or Program as Output, Set to 1, Let Float 5 |
+| PWD | I | I |  | High |
+| SCLK0 | I/O | I |  | Input = High or Low, Output = Float |
+| RFS0 | I/O | I |  | High or Low |
+| DR0 | I | I |  | High or Low |
+| TFS0 | I/O | I |  | High or Low |
+| DT0 | O | O |  | Float |
+| SCLK1 | I/O | I |  | Input = High or Low, Output = Float |
+| RFS1/IRQ0 | I/O | I |  | High or Low |
+| DR1/FI | I | I |  | High or Low |
+| TFS1/IRQ1 | I/O | I |  | High or Low |
+| DT1/FO | O | O |  | Float |
+| EE | I | I |  | Float |
+| EBR | I | I |  | Float |
+| EBG | O | O |  | Float |
 
 Table 12. Unused Pin Terminations  (Continued)
 
-| PinName 1   | I/O 3-State (Z) 2   | Reset State   | Hi-Z 3 Caused By   | Unused Configuration   |
-|-------------|---------------------|---------------|--------------------|------------------------|
-| ERESET      | I                   | I             |                    | Float                  |
-| EMS         | O                   | O             |                    | Float                  |
-| EINT        | I                   | I             |                    | Float                  |
-| ECLK        | I                   | I             |                    | Float                  |
-| ELIN        | I                   | I             |                    | Float                  |
-| ELOUT       | O                   | O             |                    | Float                  |
+| PinName 1 | I/O 3-State (Z) 2 | Reset State | Hi-Z 3 Caused By | Unused Configuration |
+| - | - | - | - | - |
+| ERESET | I | I |  | Float |
+| EMS | O | O |  | Float |
+| EINT | I | I |  | Float |
+| ECLK | I | I |  | Float |
+| ELIN | I | I |  | Float |
+| ELOUT | O | O |  | Float |
 
 ## ADSP-218xN
 
@@ -924,54 +924,54 @@ Table 12. Unused Pin Terminations  (Continued)
 
 ## RECOMMENDED OPERATING CONDITIONS
 
-|             | KGrade (Commercial)   | KGrade (Commercial)   | BGrade (Industrial)   | BGrade (Industrial)   |      |
-|-------------|-----------------------|-----------------------|-----------------------|-----------------------|------|
-| Parameter 1 | Min                   | Max                   | Min                   | Max                   | Unit |
-| V DDINT     | 1.71                  | 1.89                  | 1.8                   | 2.0                   | V    |
-| V DDEXT     | 1.71                  | 3.6                   | 1.8                   | 3.6                   | V    |
-| V INPUT 2   | V IL = - 0.3          | V IH = + 3.6          | V IL = - 0.3          | V IH = + 3.6          | V    |
-| T AMB       | 0                     | 70                    | -40                   | +85                   | ° C  |
+|  | KGrade (Commercial) | KGrade (Commercial) | BGrade (Industrial) | BGrade (Industrial) |  |
+| - | - | - | - | - | - |
+| Parameter 1 | Min | Max | Min | Max | Unit |
+| V DDINT | 1.71 | 1.89 | 1.8 | 2.0 | V |
+| V DDEXT | 1.71 | 3.6 | 1.8 | 3.6 | V |
+| V INPUT 2 | V IL = - 0.3 | V IH = + 3.6 | V IL = - 0.3 | V IH = + 3.6 | V |
+| T AMB | 0 | 70 | -40 | +85 | ° C |
 
 ## ELECTRICAL CHARACTERISTICS
 
-| Parameter 1   | Description                     | Test Conditions                                      | Min           | Typ   | Max   | Unit   |
-|---------------|---------------------------------|------------------------------------------------------|---------------|-------|-------|--------|
-| V IH          | Hi-Level Input Voltage 2, 3     | @V DDEXT = 1.71 V to 2.0 V, V DDINT = max            | 1.25          |       |       | V      |
-|               |                                 | @V DDEXT = 2.1 V to 3.6 V, V = max                   | 1.7           |       |       | V      |
-| V IL          | Lo-Level Input Voltage 2, 3     | DDINT @V DDEXT ≤ 2.0 V, V DDINT = min                |               |       | 0.6   | V      |
-|               |                                 | @V DDEXT ≥ 2.0 V, V DDINT = min                      |               |       | 0.7   | V      |
-| V OH          | Hi-Level Output Voltage 2, 4, 5 | @V DDEXT = 1.71 V to 2.0 V, I = - 0.5mA              | 1.35          |       |       | V      |
-|               |                                 | OH @V DDEXT = 2.1 V to 2.9 V, I OH = - 0.5mA         | 2.0           |       |       | V      |
-|               |                                 | @V DDEXT = 3.0 V to 3.6 V, I = - 0.5mA               | 2.4           |       |       | V      |
-|               |                                 | OH @V DDEXT = 1.71 V to 3.6 V, I OH = - 100 μ A 6    | V DDEXT - 0.3 |       |       | V      |
-| V OL          | Lo-Level Output Voltage 2, 4, 5 | @V DDEXT = 1.71 V to 3.6 V, I OL = 2.0mA             |               |       | 0.4   | V      |
-| I IH          | Hi-Level Input Current 3        | @V DDINT = max, V IN = 3.6 V                         |               |       | 10    | μ A    |
-| I IL          | Lo-Level Input Current 3        | @V DDINT = max, V IN = 0 V                           |               |       | 10    | μ A    |
-| I OZH         | Three-State Leakage Current 7   | @V DDEXT = max, V IN = 3.6 V 8                       |               |       | 10    | μ A    |
-| I OZL         | Three-State Leakage Current 7   | @V DDEXT = max, V IN = 0 V 8                         |               |       | 10    | μ A    |
-| I DD          | Supply Current (Idle) 9         | @V DDINT = 1.8 V, t CK = 12.5 ns, T AMB = 25 ° C     |               | 6     |       | mA     |
-| I DD          | Supply Current (Dynamic) 10     | @V DDINT = 1.8 V, t CK = 12.5 ns 11 , T AMB = 25 ° C |               | 25    |       | mA     |
+| Parameter 1 | Description | Test Conditions | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| V IH | Hi-Level Input Voltage 2, 3 | @V DDEXT = 1.71 V to 2.0 V, V DDINT = max | 1.25 |  |  | V |
+|  |  | @V DDEXT = 2.1 V to 3.6 V, V = max | 1.7 |  |  | V |
+| V IL | Lo-Level Input Voltage 2, 3 | DDINT @V DDEXT ≤ 2.0 V, V DDINT = min |  |  | 0.6 | V |
+|  |  | @V DDEXT ≥ 2.0 V, V DDINT = min |  |  | 0.7 | V |
+| V OH | Hi-Level Output Voltage 2, 4, 5 | @V DDEXT = 1.71 V to 2.0 V, I = - 0.5mA | 1.35 |  |  | V |
+|  |  | OH @V DDEXT = 2.1 V to 2.9 V, I OH = - 0.5mA | 2.0 |  |  | V |
+|  |  | @V DDEXT = 3.0 V to 3.6 V, I = - 0.5mA | 2.4 |  |  | V |
+|  |  | OH @V DDEXT = 1.71 V to 3.6 V, I OH = - 100 μ A 6 | V DDEXT - 0.3 |  |  | V |
+| V OL | Lo-Level Output Voltage 2, 4, 5 | @V DDEXT = 1.71 V to 3.6 V, I OL = 2.0mA |  |  | 0.4 | V |
+| I IH | Hi-Level Input Current 3 | @V DDINT = max, V IN = 3.6 V |  |  | 10 | μ A |
+| I IL | Lo-Level Input Current 3 | @V DDINT = max, V IN = 0 V |  |  | 10 | μ A |
+| I OZH | Three-State Leakage Current 7 | @V DDEXT = max, V IN = 3.6 V 8 |  |  | 10 | μ A |
+| I OZL | Three-State Leakage Current 7 | @V DDEXT = max, V IN = 0 V 8 |  |  | 10 | μ A |
+| I DD | Supply Current (Idle) 9 | @V DDINT = 1.8 V, t CK = 12.5 ns, T AMB = 25 ° C |  | 6 |  | mA |
+| I DD | Supply Current (Dynamic) 10 | @V DDINT = 1.8 V, t CK = 12.5 ns 11 , T AMB = 25 ° C |  | 25 |  | mA |
 
 ## ADSP-218xN
 
-| Parameter 1   | Description                         | Test Conditions                                       | Min   | Typ   | Max   | Unit   |
-|---------------|-------------------------------------|-------------------------------------------------------|-------|-------|-------|--------|
-| I DD          | Supply Current (Idle) 9             | @V DDINT = 1.9 V, t CK = 12.5 ns, T AMB = 25 ° C      |       | 6.5   |       | mA     |
-| I DD          | Supply Current (Dynamic) 10         | @V DDINT = 1.9 V, t CK = 12.5 ns 11 , T AMB = 25 ° C  |       | 26    |       | mA     |
-| I DD          | Supply Current (Power-Down) 12      | @V DDINT = 1.8 V, T AMB = 25 ° C in Lowest Power Mode |       | 100   |       | μ A    |
-| C I           | Input Pin Capacitance 3, 6          | @V IN = 1.8 V, f IN = 1.0 MHz, T AMB = 25 ° C         |       |       | 8     | pF     |
-| C O           | Output Pin Capacitance 6, 7, 12, 13 | @V IN = 1.8 V, f IN = 1.0 MHz, T AMB = 25 ° C         |       |       | 8     | pF     |
+| Parameter 1 | Description | Test Conditions | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| I DD | Supply Current (Idle) 9 | @V DDINT = 1.9 V, t CK = 12.5 ns, T AMB = 25 ° C |  | 6.5 |  | mA |
+| I DD | Supply Current (Dynamic) 10 | @V DDINT = 1.9 V, t CK = 12.5 ns 11 , T AMB = 25 ° C |  | 26 |  | mA |
+| I DD | Supply Current (Power-Down) 12 | @V DDINT = 1.8 V, T AMB = 25 ° C in Lowest Power Mode |  | 100 |  | μ A |
+| C I | Input Pin Capacitance 3, 6 | @V IN = 1.8 V, f IN = 1.0 MHz, T AMB = 25 ° C |  |  | 8 | pF |
+| C O | Output Pin Capacitance 6, 7, 12, 13 | @V IN = 1.8 V, f IN = 1.0 MHz, T AMB = 25 ° C |  |  | 8 | pF |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| Parameter                            | Rating                   |
-|--------------------------------------|--------------------------|
-| Internal Supply Voltage (V DDINT ) 1 | -0.3 V to +2.2 V         |
-| External Supply Voltage (V DDEXT )   | -0.3 V to +4.0 V         |
-| Input Voltage 2                      | -0.5 V to +4.0 V         |
-| Output Voltage Swing 3               | -0.5 V to V DDEXT +0.5 V |
-| Operating Temperature Range          | -40°C to +85°C           |
-| Storage Temperature Range            | -65°C to +150°C          |
+| Parameter | Rating |
+| - | - |
+| Internal Supply Voltage (V DDINT ) 1 | -0.3 V to +2.2 V |
+| External Supply Voltage (V DDEXT ) | -0.3 V to +4.0 V |
+| Input Voltage 2 | -0.5 V to +4.0 V |
+| Output Voltage Swing 3 | -0.5 V to V DDEXT +0.5 V |
+| Operating Temperature Range | -40°C to +85°C |
+| Storage Temperature Range | -65°C to +150°C |
 
 ## ESD SENSITIVITY
 
@@ -995,13 +995,13 @@ Figure 17. Dual Voltage Schottky Diode
 
 Table 13. Example Power Dissipation Calculation 1
 
-| Parameters     | No. of Pins   | × C (pF)   | × V DDEXT 2 (V)   | × f (MHz)   |   PD(mW) |
-|----------------|---------------|------------|-------------------|-------------|----------|
-| Address        | 7             | 10         | 3.3 2             | 20.0        |    15.25 |
-| Data Output,WR | 9             | 10         | 3.3 2             | 20.0        |    19.59 |
-| RD             | 1             | 10         | 3.3 2             | 20.0        |     2.18 |
-| CLKOUT,DMS     | 2             | 10         | 3.3 2             | 40.0        |     8.7  |
-|                |               |            |                   |             |    45.72 |
+| Parameters | No. of Pins | × C (pF) | × V DDEXT 2 (V) | × f (MHz) | PD(mW) |
+| - | - | - | - | - | - |
+| Address | 7 | 10 | 3.3 2 | 20.0 | 15.25 |
+| Data Output,WR | 9 | 10 | 3.3 2 | 20.0 | 19.59 |
+| RD | 1 | 10 | 3.3 2 | 20.0 | 2.18 |
+| CLKOUT,DMS | 2 | 10 | 3.3 2 | 40.0 | 8.7 |
+|  |  |  |  |  | 45.72 |
 
 ## POWER DISSIPATION
 
@@ -1032,11 +1032,11 @@ INT = internal power dissipation from Figure 22 on Page 27. 2
 
 Table 14. Thermal Resistance
 
-| Rating Description 1                     | Symbol   |   LQFP ( ° C/W) |   BGA ( ° C/W) |
-|------------------------------------------|----------|-----------------|----------------|
-| Thermal Resistance (Case- to-Ambient)    | θ CA     |              48 |           63.3 |
-| Thermal Resistance (Junction-to-Ambient) | θ JA     |              50 |           70.7 |
-| Thermal Resistance (Junction-to-Case)    | θ JC     |               2 |            7.4 |
+| Rating Description 1 | Symbol | LQFP ( ° C/W) | BGA ( ° C/W) |
+| - | - | - | - |
+| Thermal Resistance (Case- to-Ambient) | θ CA | 48 | 63.3 |
+| Thermal Resistance (Junction-to-Ambient) | θ JA | 50 | 70.7 |
+| Thermal Resistance (Junction-to-Case) | θ JC | 2 | 7.4 |
 
 TAMB = TCASE - (PD ×
 
@@ -1159,20 +1159,20 @@ Figure 25. Typical Output Valid Delay or Hold vs. Load Capacitance, CL (at Maxim
 
 Table 15. Clock Signals and Reset
 
-| Parameter                            |                                      | Min         | Max   | Unit   |
-|--------------------------------------|--------------------------------------|-------------|-------|--------|
-| Timing Requirements:                 | Timing Requirements:                 |             |       |        |
-| t CKI                                | CLKIN Period                         | 25          | 40    | ns     |
-| t CKIL                               | CLKIN Width Low                      | 8           |       | ns     |
-| t CKIH                               | CLKIN Width High                     | 8           |       | ns     |
-| Switching Characteristics:           | Switching Characteristics:           |             |       |        |
-| t CKL                                | CLKOUT Width Low                     | 0.5t CK - 3 |       | ns     |
-| t CKH                                | CLKOUT Width High                    | 0.5t CK - 3 |       | ns     |
-| t CKOH                               | CLKIN High to CLKOUT High            | 0           | 8     | ns     |
-| Control Signals Timing Requirements: | Control Signals Timing Requirements: |             |       |        |
-| t RSP                                | RESET Width Low                      | 5t CK 1     |       | ns     |
-| t MS                                 | Mode Setup before RESET High         | 7           |       | ns     |
-| t MH                                 | Mode Hold after RESET High           | 5           |       | ns     |
+| Parameter |  | Min | Max | Unit |
+| - | - | - | - | - |
+| Timing Requirements: | Timing Requirements: |  |  |  |
+| t CKI | CLKIN Period | 25 | 40 | ns |
+| t CKIL | CLKIN Width Low | 8 |  | ns |
+| t CKIH | CLKIN Width High | 8 |  | ns |
+| Switching Characteristics: | Switching Characteristics: |  |  |  |
+| t CKL | CLKOUT Width Low | 0.5t CK - 3 |  | ns |
+| t CKH | CLKOUT Width High | 0.5t CK - 3 |  | ns |
+| t CKOH | CLKIN High to CLKOUT High | 0 | 8 | ns |
+| Control Signals Timing Requirements: | Control Signals Timing Requirements: |  |  |  |
+| t RSP | RESET Width Low | 5t CK 1 |  | ns |
+| t MS | Mode Setup before RESET High | 7 |  | ns |
+| t MH | Mode Hold after RESET High | 5 |  | ns |
 
 Figure 26. Clock Signals and Reset
 
@@ -1182,14 +1182,14 @@ Figure 26. Clock Signals and Reset
 
 Table 16. Interrupts and Flags
 
-| Parameter                  | Min                                                 | Max           | Unit   |
-|----------------------------|-----------------------------------------------------|---------------|--------|
-| Timing Requirements:       |                                                     |               |        |
-| t IFS                      | IRQx, FI, or PFx Setup before CLKOUT Low 1, 2, 3, 4 | 0.25t CK + 10 | ns     |
-| t IFH                      | IRQx, FI, or PFx Hold after CLKOUT High 1, 2, 3, 4  | 0.25t CK      | ns     |
-| Switching Characteristics: |                                                     |               |        |
-| t FOH                      | Flag Output Hold after CLKOUT Low 5                 | 0.5t CK - 5   | ns     |
-| t FOD                      | Flag Output Delay from CLKOUT Low 5                 | 0.5t CK + 4   | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Timing Requirements: |  |  |  |
+| t IFS | IRQx, FI, or PFx Setup before CLKOUT Low 1, 2, 3, 4 | 0.25t CK + 10 | ns |
+| t IFH | IRQx, FI, or PFx Hold after CLKOUT High 1, 2, 3, 4 | 0.25t CK | ns |
+| Switching Characteristics: |  |  |  |
+| t FOH | Flag Output Hold after CLKOUT Low 5 | 0.5t CK - 5 | ns |
+| t FOD | Flag Output Delay from CLKOUT Low 5 | 0.5t CK + 4 | ns |
 
 Figure 27. Interrupts and Flags
 
@@ -1201,18 +1201,18 @@ Figure 27. Interrupts and Flags
 
 Table 17. Bus Request-Bus Grant
 
-| Parameter                  |                                     | Min Max      | Unit         |    |
-|----------------------------|-------------------------------------|--------------|--------------|----|
-| Timing Requirements:       | Timing Requirements:                |              |              |    |
-| t BH                       | BR Hold after CLKOUT High 1         | 0.25t CK + 2 |              | ns |
-| t BS                       | BR Setup before CLKOUT Low 1        | 0.25t CK + 8 |              | ns |
-| Switching Characteristics: | Switching Characteristics:          |              |              |    |
-| t SD                       | CLKOUT High to xMS, RD, WRDisable 2 |              | 0.25t CK + 8 | ns |
-| t SDB                      | xMS, RD, WRDisable to BG Low        | 0            |              | ns |
-| t SE                       | BG High to xMS, RD, WREnable        | 0            |              | ns |
-| t SEC                      | xMS, RD, WREnable to CLKOUT High    | 0.25t CK - 3 |              | ns |
-| t SDBH                     | xMS, RD, WRDisable to BGH Low 3     | 0            |              | ns |
-| t SEH                      | BGH High to xMS, RD, WREnable 3     | 0            |              | ns |
+| Parameter |  | Min Max | Unit |  |
+| - | - | - | - | - |
+| Timing Requirements: | Timing Requirements: |  |  |  |
+| t BH | BR Hold after CLKOUT High 1 | 0.25t CK + 2 |  | ns |
+| t BS | BR Setup before CLKOUT Low 1 | 0.25t CK + 8 |  | ns |
+| Switching Characteristics: | Switching Characteristics: |  |  |  |
+| t SD | CLKOUT High to xMS, RD, WRDisable 2 |  | 0.25t CK + 8 | ns |
+| t SDB | xMS, RD, WRDisable to BG Low | 0 |  | ns |
+| t SE | BG High to xMS, RD, WREnable | 0 |  | ns |
+| t SEC | xMS, RD, WREnable to CLKOUT High | 0.25t CK - 3 |  | ns |
+| t SDBH | xMS, RD, WRDisable to BGH Low 3 | 0 |  | ns |
+| t SEH | BGH High to xMS, RD, WREnable 3 | 0 |  | ns |
 
 Figure 28. Bus Request-Bus Grant
 
@@ -1222,18 +1222,18 @@ Figure 28. Bus Request-Bus Grant
 
 Table 18. Memory Read
 
-| Parameter                  |                                     | Min          | Max           | Unit   |
-|----------------------------|-------------------------------------|--------------|---------------|--------|
-| Timing Requirements:       | Timing Requirements:                |              |               |        |
-| t RDD                      | RD Low to Data Valid 1              |              | 0.5t CK -5+w  | ns     |
-| t AA                       | A13-0, xMS to Data Valid 2          |              | 0.75t CK -6+w | ns     |
-| t RDH                      | Data Hold from RD High              | 0            |               | ns     |
-| Switching Characteristics: | Switching Characteristics:          |              |               |        |
-| t RP                       | RD Pulse Width                      | 0.5t CK -3+w |               | ns     |
-| t CRD                      | CLKOUT High to RD Low               | 0.25t CK - 2 | 0.25t CK + 4  | ns     |
-| t ASR                      | A13-0, xMS Setup before RD Low      | 0.25t CK - 3 |               | ns     |
-| t RDA                      | A13-0, xMS Hold after RD Deasserted | 0.25t CK - 3 |               | ns     |
-| t RWR                      | RD High to RD orWRLow               | 0.5t CK - 3  |               | ns     |
+| Parameter |  | Min | Max | Unit |
+| - | - | - | - | - |
+| Timing Requirements: | Timing Requirements: |  |  |  |
+| t RDD | RD Low to Data Valid 1 |  | 0.5t CK -5+w | ns |
+| t AA | A13-0, xMS to Data Valid 2 |  | 0.75t CK -6+w | ns |
+| t RDH | Data Hold from RD High | 0 |  | ns |
+| Switching Characteristics: | Switching Characteristics: |  |  |  |
+| t RP | RD Pulse Width | 0.5t CK -3+w |  | ns |
+| t CRD | CLKOUT High to RD Low | 0.25t CK - 2 | 0.25t CK + 4 | ns |
+| t ASR | A13-0, xMS Setup before RD Low | 0.25t CK - 3 |  | ns |
+| t RDA | A13-0, xMS Hold after RD Deasserted | 0.25t CK - 3 |  | ns |
+| t RWR | RD High to RD orWRLow | 0.5t CK - 3 |  | ns |
 
 Figure 29. Memory Read
 
@@ -1245,19 +1245,19 @@ Figure 29. Memory Read
 
 Table 19. Memory Write
 
-| Parameter                  |                                      | Min           | Max          | Unit   |
-|----------------------------|--------------------------------------|---------------|--------------|--------|
-| Switching Characteristics: | Switching Characteristics:           |               |              |        |
-| t DW                       | Data Setup before WRHigh 1           | 0.5t CK -4+w  |              | ns     |
-| t DH                       | Data Hold after WRHigh               | 0.25t CK - 1  |              | ns     |
-| t WP                       | WRPulse Width                        | 0.5t CK -3+w  |              | ns     |
-| t WDE                      | WRLowto Data Enabled                 | 0             |              | ns     |
-| t ASW                      | A13-0, xMS Setup beforeWRLow 2       | 0.25t CK - 3  |              | ns     |
-| t DDR                      | Data Disable before WRor RD Low      | 0.25t CK - 3  |              | ns     |
-| t CWR                      | CLKOUT High toWRLow                  | 0.25t CK - 2  | 0.25t CK + 4 | ns     |
-| t AW                       | A13-0, xMS Setup before WRDeasserted | 0.75t CK -5+w |              | ns     |
-| t WRA                      | A13-0, xMS Hold after WRDeasserted   | 0.25t CK - 1  |              | ns     |
-| t WWR                      | WRHigh to RD orWRLow                 | 0.5t CK - 3   |              | ns     |
+| Parameter |  | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics: | Switching Characteristics: |  |  |  |
+| t DW | Data Setup before WRHigh 1 | 0.5t CK -4+w |  | ns |
+| t DH | Data Hold after WRHigh | 0.25t CK - 1 |  | ns |
+| t WP | WRPulse Width | 0.5t CK -3+w |  | ns |
+| t WDE | WRLowto Data Enabled | 0 |  | ns |
+| t ASW | A13-0, xMS Setup beforeWRLow 2 | 0.25t CK - 3 |  | ns |
+| t DDR | Data Disable before WRor RD Low | 0.25t CK - 3 |  | ns |
+| t CWR | CLKOUT High toWRLow | 0.25t CK - 2 | 0.25t CK + 4 | ns |
+| t AW | A13-0, xMS Setup before WRDeasserted | 0.75t CK -5+w |  | ns |
+| t WRA | A13-0, xMS Hold after WRDeasserted | 0.25t CK - 1 |  | ns |
+| t WWR | WRHigh to RD orWRLow | 0.5t CK - 3 |  | ns |
 
 <!-- image -->
 
@@ -1271,24 +1271,24 @@ Figure 30. Memory Write
 
 Figure 31. Serial Ports
 
-| Parameter                  |                                                  | Min      | Max          | Unit   |
-|----------------------------|--------------------------------------------------|----------|--------------|--------|
-| Timing Requirements:       | Timing Requirements:                             |          |              |        |
-| t SCK                      | SCLK Period                                      | 30       |              | ns     |
-| t SCS                      | DR/TFS/RFS Setup Before SCLK Low                 | 4        |              | ns     |
-| t SCH                      | DR/TFS/RFS Hold After SCLK Low                   | 7        |              | ns     |
-| t SCP                      | SCLKIN Width                                     | 12       |              | ns     |
-| Switching Characteristics: | Switching Characteristics:                       |          |              |        |
-| t CC                       | CLKOUT High to SCLKOUT                           | 0.25t CK | 0.25t CK + 6 | ns     |
-| t SCDE                     | SCLK High to DT Enable                           | 0        |              | ns     |
-| t SCDV                     | SCLK High to DT Valid                            |          | 7            | ns     |
-| t RH                       | TFS/RFS OUT Hold after SCLK High                 | 0        |              | ns     |
-| t RD                       | TFS/RFS OUT Delay from SCLK High                 |          | 7            | ns     |
-| t SCDH                     | DT Hold after SCLK High                          | 0        |              | ns     |
-| t TDE                      | TFS (Alt) to DT Enable                           | 0        |              | ns     |
-| t TDV                      | TFS (Alt) to DT Valid                            |          | 7            | ns     |
-| t SCDD                     | SCLK High to DT Disable                          |          | 7            | ns     |
-| t RDV                      | RFS (Multichannel, Frame Delay Zero) to DT Valid |          | 7            | ns     |
+| Parameter |  | Min | Max | Unit |
+| - | - | - | - | - |
+| Timing Requirements: | Timing Requirements: |  |  |  |
+| t SCK | SCLK Period | 30 |  | ns |
+| t SCS | DR/TFS/RFS Setup Before SCLK Low | 4 |  | ns |
+| t SCH | DR/TFS/RFS Hold After SCLK Low | 7 |  | ns |
+| t SCP | SCLKIN Width | 12 |  | ns |
+| Switching Characteristics: | Switching Characteristics: |  |  |  |
+| t CC | CLKOUT High to SCLKOUT | 0.25t CK | 0.25t CK + 6 | ns |
+| t SCDE | SCLK High to DT Enable | 0 |  | ns |
+| t SCDV | SCLK High to DT Valid |  | 7 | ns |
+| t RH | TFS/RFS OUT Hold after SCLK High | 0 |  | ns |
+| t RD | TFS/RFS OUT Delay from SCLK High |  | 7 | ns |
+| t SCDH | DT Hold after SCLK High | 0 |  | ns |
+| t TDE | TFS (Alt) to DT Enable | 0 |  | ns |
+| t TDV | TFS (Alt) to DT Valid |  | 7 | ns |
+| t SCDD | SCLK High to DT Disable |  | 7 | ns |
+| t RDV | RFS (Multichannel, Frame Delay Zero) to DT Valid |  | 7 | ns |
 
 <!-- image -->
 
@@ -1298,15 +1298,15 @@ Figure 31. Serial Ports
 
 ## Table 21. IDMA Address Latch
 
-| Parameter            |                                                     | Min   | Max   | Unit   |
-|----------------------|-----------------------------------------------------|-------|-------|--------|
-| Timing Requirements: | Timing Requirements:                                |       |       |        |
-| t IALP               | Duration of Address Latch 1, 2                      | 10    |       | ns     |
-| t IASU               | IAD15-0 Address Setup Before Address Latch End 2    | 5     |       | ns     |
-| t IAH                | IAD15-0 Address Hold After Address Latch End 2      | 3     |       | ns     |
-| t IKA                | IACK Low before Start of Address Latch 2, 3         | 0     |       | ns     |
-| t IALS               | Start of Write or Read After Address Latch End 2, 3 | 3     |       | ns     |
-| t IALD               | Address Latch Start After Address Latch End 1, 2    | 2     |       | ns     |
+| Parameter |  | Min | Max | Unit |
+| - | - | - | - | - |
+| Timing Requirements: | Timing Requirements: |  |  |  |
+| t IALP | Duration of Address Latch 1, 2 | 10 |  | ns |
+| t IASU | IAD15-0 Address Setup Before Address Latch End 2 | 5 |  | ns |
+| t IAH | IAD15-0 Address Hold After Address Latch End 2 | 3 |  | ns |
+| t IKA | IACK Low before Start of Address Latch 2, 3 | 0 |  | ns |
+| t IALS | Start of Write or Read After Address Latch End 2, 3 | 3 |  | ns |
+| t IALD | Address Latch Start After Address Latch End 1, 2 | 2 |  | ns |
 
 Figure 32. IDMA Address Latch
 
@@ -1316,15 +1316,15 @@ Figure 32. IDMA Address Latch
 
 Table 22. IDMA Write, Short Write Cycle
 
-| Parameter                 |                                                | Min   | Max   | Unit   |
-|---------------------------|------------------------------------------------|-------|-------|--------|
-| Timing Requirements:      | Timing Requirements:                           |       |       |        |
-| t IKW                     | IACK Low Before Start of Write 1               | 0     |       | ns     |
-| t IWP                     | Duration of Write 1, 2                         | 10    |       | ns     |
-| t IDSU                    | IAD15-0 Data Setup Before End of Write 2, 3, 4 | 3     |       | ns     |
-| t IDH                     | IAD15-0 Data Hold After End of Write 2, 3, 4   | 2     |       | ns     |
-| Switching Characteristic: | Switching Characteristic:                      |       |       |        |
-| t IKHW                    | Start of Write to IACK High                    |       | 10    | ns     |
+| Parameter |  | Min | Max | Unit |
+| - | - | - | - | - |
+| Timing Requirements: | Timing Requirements: |  |  |  |
+| t IKW | IACK Low Before Start of Write 1 | 0 |  | ns |
+| t IWP | Duration of Write 1, 2 | 10 |  | ns |
+| t IDSU | IAD15-0 Data Setup Before End of Write 2, 3, 4 | 3 |  | ns |
+| t IDH | IAD15-0 Data Hold After End of Write 2, 3, 4 | 2 |  | ns |
+| Switching Characteristic: | Switching Characteristic: |  |  |  |
+| t IKHW | Start of Write to IACK High |  | 10 | ns |
 
 Figure 33. IDMA Write, Short Write Cycle
 
@@ -1336,15 +1336,15 @@ Figure 33. IDMA Write, Short Write Cycle
 
 ## Table 23. IDMA Write, Long Write Cycle
 
-| Parameter                  |                                                | Min         | Max   | Unit   |
-|----------------------------|------------------------------------------------|-------------|-------|--------|
-| Timing Requirements:       | Timing Requirements:                           |             |       |        |
-| t IKW                      | IACK Low Before Start of Write 1               | 0           |       | ns     |
-| t IKSU                     | IAD15-0 Data Setup Before End of Write 2, 3, 4 | 0.5t CK + 5 |       | ns     |
-| t IKH                      | IAD15-0 Data Hold After End of Write 2, 3, 4   | 0           |       | ns     |
-| Switching Characteristics: | Switching Characteristics:                     |             |       |        |
-| t IKLW                     | Start of Write to IACK Low 4                   | 1.5t CK     |       | ns     |
-| t IKHW                     | Start of Write to IACK High                    |             | 10    | ns     |
+| Parameter |  | Min | Max | Unit |
+| - | - | - | - | - |
+| Timing Requirements: | Timing Requirements: |  |  |  |
+| t IKW | IACK Low Before Start of Write 1 | 0 |  | ns |
+| t IKSU | IAD15-0 Data Setup Before End of Write 2, 3, 4 | 0.5t CK + 5 |  | ns |
+| t IKH | IAD15-0 Data Hold After End of Write 2, 3, 4 | 0 |  | ns |
+| Switching Characteristics: | Switching Characteristics: |  |  |  |
+| t IKLW | Start of Write to IACK Low 4 | 1.5t CK |  | ns |
+| t IKHW | Start of Write to IACK High |  | 10 | ns |
 
 Figure 34. IDMA Write, Long Write Cycle
 
@@ -1354,20 +1354,20 @@ Figure 34. IDMA Write, Long Write Cycle
 
 ## Table 24. IDMA Read, Long Read Cycle
 
-| Parameter                  |                                                         | Min         | Max   | Unit   |
-|----------------------------|---------------------------------------------------------|-------------|-------|--------|
-| Timing Requirements:       | Timing Requirements:                                    |             |       |        |
-| t IKR                      | IACK Low Before Start of Read 1                         | 0           |       | ns     |
-| t IRK                      | End of read After IACK Low 2                            | 2           |       | ns     |
-| Switching Characteristics: | Switching Characteristics:                              |             |       |        |
-| t IKHR                     | IACK High After Start of Read 1                         |             | 10    | ns     |
-| t IKDS                     | IAD15-0 Data Setup Before IACK Low                      | 0.5t CK - 3 |       | ns     |
-| t IKDH                     | IAD15-0 Data Hold After End of Read 2                   | 0           |       | ns     |
-| t IKDD                     | IAD15-0 Data Disabled After End of Read 2               |             | 10    | ns     |
-| t IRDE                     | IAD15-0 Previous Data Enabled After Start of Read       | 0           |       | ns     |
-| t IRDV                     | IAD15-0 Previous Data Valid After Start of Read         |             | 11    | ns     |
-| t IRDH1                    | IAD15-0 Previous Data Hold After Start of Read (DM/PM1) | 2t CK - 5   |       | ns     |
-| t IRDH2                    | IAD15-0 Previous Data Hold After Start of Read (PM2) 4  | t CK - 5    |       | ns     |
+| Parameter |  | Min | Max | Unit |
+| - | - | - | - | - |
+| Timing Requirements: | Timing Requirements: |  |  |  |
+| t IKR | IACK Low Before Start of Read 1 | 0 |  | ns |
+| t IRK | End of read After IACK Low 2 | 2 |  | ns |
+| Switching Characteristics: | Switching Characteristics: |  |  |  |
+| t IKHR | IACK High After Start of Read 1 |  | 10 | ns |
+| t IKDS | IAD15-0 Data Setup Before IACK Low | 0.5t CK - 3 |  | ns |
+| t IKDH | IAD15-0 Data Hold After End of Read 2 | 0 |  | ns |
+| t IKDD | IAD15-0 Data Disabled After End of Read 2 |  | 10 | ns |
+| t IRDE | IAD15-0 Previous Data Enabled After Start of Read | 0 |  | ns |
+| t IRDV | IAD15-0 Previous Data Valid After Start of Read |  | 11 | ns |
+| t IRDH1 | IAD15-0 Previous Data Hold After Start of Read (DM/PM1) | 2t CK - 5 |  | ns |
+| t IRDH2 | IAD15-0 Previous Data Hold After Start of Read (PM2) 4 | t CK - 5 |  | ns |
 
 Figure 35. IDMA Read, Long Read Cycle
 
@@ -1379,18 +1379,18 @@ Figure 35. IDMA Read, Long Read Cycle
 
 ## Table 25. IDMA Read, Short Read Cycle
 
-| Parameter 1, 2             |                                                   | Min   | Max       | Unit   |
-|----------------------------|---------------------------------------------------|-------|-----------|--------|
-| Timing Requirements:       | Timing Requirements:                              |       |           |        |
-| t IKR                      | IACK Low Before Start of Read 3                   | 0     |           | ns     |
-| t IRP1                     | Duration of Read (DM/PM1) 4                       | 10    | 2t CK - 5 | ns     |
-| t IRP2                     | Duration of Read (PM2) 5                          | 10    | t CK - 5  | ns     |
-| Switching Characteristics: | Switching Characteristics:                        |       |           |        |
-| t IKHR                     | IACK High After Start of Read 3                   |       | 10        | ns     |
-| t IKDH                     | IAD15-0 Data Hold After End of Read 6             | 0     |           | ns     |
-| t IKDD                     | IAD15-0 Data Disabled After End of Read 6         |       | 10        | ns     |
-| t IRDE                     | IAD15-0 Previous Data Enabled After Start of Read | 0     |           | ns     |
-| t IRDV                     | IAD15-0 Previous Data Valid After Start of Read   |       | 10        | ns     |
+| Parameter 1, 2 |  | Min | Max | Unit |
+| - | - | - | - | - |
+| Timing Requirements: | Timing Requirements: |  |  |  |
+| t IKR | IACK Low Before Start of Read 3 | 0 |  | ns |
+| t IRP1 | Duration of Read (DM/PM1) 4 | 10 | 2t CK - 5 | ns |
+| t IRP2 | Duration of Read (PM2) 5 | 10 | t CK - 5 | ns |
+| Switching Characteristics: | Switching Characteristics: |  |  |  |
+| t IKHR | IACK High After Start of Read 3 |  | 10 | ns |
+| t IKDH | IAD15-0 Data Hold After End of Read 6 | 0 |  | ns |
+| t IKDD | IAD15-0 Data Disabled After End of Read 6 |  | 10 | ns |
+| t IRDE | IAD15-0 Previous Data Enabled After Start of Read | 0 |  | ns |
+| t IRDV | IAD15-0 Previous Data Valid After Start of Read |  | 10 | ns |
 
 Figure 36. IDMA Read, Short Read Cycle
 
@@ -1400,17 +1400,17 @@ Figure 36. IDMA Read, Short Read Cycle
 
 ## Table 26. IDMA Read, Short Read Cycle in Short Read Only Mode
 
-| Parameter 1                |                                                    | Min Max   |    | Unit   |
-|----------------------------|----------------------------------------------------|-----------|----|--------|
-| Timing Requirements:       | Timing Requirements:                               |           |    |        |
-| t IKR                      | IACK Low Before Start of Read 2                    | 0         |    | ns     |
-| t IRP                      | Duration of Read 3                                 | 10        |    | ns     |
-| Switching Characteristics: | Switching Characteristics:                         |           |    |        |
-| t IKHR                     | IACK High After Start of Read 2                    |           | 10 | ns     |
-| t IKDH                     | IAD15-0 Previous Data Hold After End of Read 3     | 0         |    | ns     |
-| t IKDD                     | IAD15-0 Previous Data Disabled After End of Read 3 |           | 10 | ns     |
-| t IRDE                     | IAD15-0 Previous Data Enabled After Start of Read  | 0         |    | ns     |
-| t IRDV                     | IAD15-0 Previous Data Valid After Start of Read    |           | 10 | ns     |
+| Parameter 1 |  | Min Max |  | Unit |
+| - | - | - | - | - |
+| Timing Requirements: | Timing Requirements: |  |  |  |
+| t IKR | IACK Low Before Start of Read 2 | 0 |  | ns |
+| t IRP | Duration of Read 3 | 10 |  | ns |
+| Switching Characteristics: | Switching Characteristics: |  |  |  |
+| t IKHR | IACK High After Start of Read 2 |  | 10 | ns |
+| t IKDH | IAD15-0 Previous Data Hold After End of Read 3 | 0 |  | ns |
+| t IKDD | IAD15-0 Previous Data Disabled After End of Read 3 |  | 10 | ns |
+| t IRDE | IAD15-0 Previous Data Enabled After Start of Read | 0 |  | ns |
+| t IRDV | IAD15-0 Previous Data Valid After Start of Read |  | 10 | ns |
 
 Figure 37. IDMA Read, Short Read Cycle in Short Read Only Mode
 
@@ -1430,58 +1430,58 @@ Table 27. LQFP Package Pinout
 
 Table 27. LQFP Package Pinout  (Continued)
 
-| Pin No.   | PinName     | Pin No.   | PinName      |
-|-----------|-------------|-----------|--------------|
-| 1         | A4/ IAD3    | 51        | EBR          |
-| 2         | A5/ IAD4    | 52        | BR           |
-| 3         | GND         | 53        | EBG          |
-| 4         | A6/ IAD5    | 54        | BG           |
-| 5         | A7/ IAD6    | 55        | D0/ IAD13    |
-| 6         | A8/ IAD7    | 56        | D1/ IAD14    |
-| 7         | A9/ IAD8    | 57        | D2/ IAD15    |
-| 8         | A10/ IAD9   | 58        | D3/ IACK     |
-| 9         | A11/ IAD10  | 59        | V DDINT      |
-| 10        | A12/ IAD11  | 60        | GND          |
-| 11        | A13/ IAD12  | 61        | D4/ IS       |
-| 12        | GND         | 62        | D5/ IAL      |
-| 13        | CLKIN       | 63        | D6/ IRD      |
-| 14        | XTAL        | 64        | D7/ IWR      |
-| 15        | V DDEXT     | 65        | D8           |
-| 16        | CLKOUT      | 66        | GND          |
-| 17        | GND         | 67        | V DDEXT      |
-| 18        | V DDINT     | 68        | D9           |
-| 19        | WR          | 69        | D10          |
-| 20        | RD          | 70        | D11          |
-| 21        | BMS         | 71        | GND          |
-| 22        | DMS         | 72        | D12          |
-| 23        | PMS         | 73        | D13          |
-| 24        | IOMS        | 74        | D14          |
-| 25        | CMS         | 75        | D15          |
-| 26        | IRQE + PF4  | 76        | D16          |
-| 27        | IRQL0 + PF5 | 77        | D17          |
-| 28        | GND         | 78        | D18          |
-| 29        | IRQL1 + PF6 | 79        | D19          |
-| 30        | IRQ2 + PF7  | 80        | GND          |
-| 31        | DT0         | 81        | D20          |
-| 32        | TFS0        | 82        | D21          |
-| 33        | RFS0        | 83        | D22          |
-| 34        | DR0         | 84        | D23          |
-| 35        | SCLK0       | 85        | FL2          |
-| 36        | V DDEXT     | 86        | FL1          |
-| 37        | DT1/FO      | 87        | FL0          |
-| 38        | TFS1/IRQ1   | 88        | PF3 [Mode D] |
-| 39        | RFS1/IRQ0   | 89        | PF2 [Mode C] |
-| 40        | DR1/FI      | 90        | V DDEXT      |
-| 41        | GND         | 91        | PWD          |
-| 42        | SCLK1       | 92        | GND          |
-| 43        | ERESET      | 93        | PF1 [Mode B] |
-| 44        | RESET       | 94        | PF0 [Mode A] |
-| 45        | EMS         | 95        | BGH          |
-| 46        | EE          | 96        | PWDACK       |
-| 47        | ECLK        | 97        | A0           |
-| 48        | ELOUT       | 98        | A1/ IAD0     |
-| 49 50     | ELIN EINT   | 99 100    | A2/ IAD1     |
-|           |             |           | A3/ IAD2     |
+| Pin No. | PinName | Pin No. | PinName |
+| - | - | - | - |
+| 1 | A4/ IAD3 | 51 | EBR |
+| 2 | A5/ IAD4 | 52 | BR |
+| 3 | GND | 53 | EBG |
+| 4 | A6/ IAD5 | 54 | BG |
+| 5 | A7/ IAD6 | 55 | D0/ IAD13 |
+| 6 | A8/ IAD7 | 56 | D1/ IAD14 |
+| 7 | A9/ IAD8 | 57 | D2/ IAD15 |
+| 8 | A10/ IAD9 | 58 | D3/ IACK |
+| 9 | A11/ IAD10 | 59 | V DDINT |
+| 10 | A12/ IAD11 | 60 | GND |
+| 11 | A13/ IAD12 | 61 | D4/ IS |
+| 12 | GND | 62 | D5/ IAL |
+| 13 | CLKIN | 63 | D6/ IRD |
+| 14 | XTAL | 64 | D7/ IWR |
+| 15 | V DDEXT | 65 | D8 |
+| 16 | CLKOUT | 66 | GND |
+| 17 | GND | 67 | V DDEXT |
+| 18 | V DDINT | 68 | D9 |
+| 19 | WR | 69 | D10 |
+| 20 | RD | 70 | D11 |
+| 21 | BMS | 71 | GND |
+| 22 | DMS | 72 | D12 |
+| 23 | PMS | 73 | D13 |
+| 24 | IOMS | 74 | D14 |
+| 25 | CMS | 75 | D15 |
+| 26 | IRQE + PF4 | 76 | D16 |
+| 27 | IRQL0 + PF5 | 77 | D17 |
+| 28 | GND | 78 | D18 |
+| 29 | IRQL1 + PF6 | 79 | D19 |
+| 30 | IRQ2 + PF7 | 80 | GND |
+| 31 | DT0 | 81 | D20 |
+| 32 | TFS0 | 82 | D21 |
+| 33 | RFS0 | 83 | D22 |
+| 34 | DR0 | 84 | D23 |
+| 35 | SCLK0 | 85 | FL2 |
+| 36 | V DDEXT | 86 | FL1 |
+| 37 | DT1/FO | 87 | FL0 |
+| 38 | TFS1/IRQ1 | 88 | PF3 [Mode D] |
+| 39 | RFS1/IRQ0 | 89 | PF2 [Mode C] |
+| 40 | DR1/FI | 90 | V DDEXT |
+| 41 | GND | 91 | PWD |
+| 42 | SCLK1 | 92 | GND |
+| 43 | ERESET | 93 | PF1 [Mode B] |
+| 44 | RESET | 94 | PF0 [Mode A] |
+| 45 | EMS | 95 | BGH |
+| 46 | EE | 96 | PWDACK |
+| 47 | ECLK | 97 | A0 |
+| 48 | ELOUT | 98 | A1/ IAD0 |
+| 49 50 | ELIN EINT | 99 100 | A2/ IAD1 |
+|  |  |  | A3/ IAD2 |
 
 ## ADSP-218xN
 
@@ -1489,20 +1489,20 @@ Table 27. LQFP Package Pinout  (Continued)
 
 The BGA package pinout is shown in Figure 39 and in Table 28. Pin names in bold text in the table replace the plain text named functions when Mode C = 1. A + sign separates two functions when either function can be active for either major I/O mode. Signals enclosed in brackets [ ] are state bits latched from the value of the pin at the deassertion of RESET. The multiplexed pins DT1/FO, TFS1/IRQ1, RFS1/IRQ0, and DR1/FI, are mode selectable by setting Bit 10 (SPORT1 configure) of the System Control Register. If Bit 10 = 1, these pins have serial port functionality. If Bit 10 = 0, these pins are the external interrupt and flag pins. This bit is set to 1 by default upon reset.
 
-| 12      | 11      | 10       | 9        | 8          | 7            | 6            | 5            | 4         | 3           | 2          | 1           |    |
-|---------|---------|----------|----------|------------|--------------|--------------|--------------|-----------|-------------|------------|-------------|----|
-| GND     | GND     | D22      | NC       | NC         | NC           | GND          | NC           | A0        | GND         | A1/IAD0    | A2/IAD1     | A  |
-| D16     | D17     | D18      | D20      | D23        | V DDEXT      | GND          | NC           | NC        | GND         | A3/IAD2    | A4/IAD3     | B  |
-| D14     | NC      | D15      | D19      | D21        | V DDEXT      | PWD          | A7/IAD6      | A5/IAD4   | RD          | A6/IAD5    | PWDACK      | C  |
-| GND     | NC      | D12      | D13      | NC         | PF2 [MODE C] | PF1 [MODE B] | A9/IAD8      | BGH       | NC          | WR         | NC          | D  |
-| D10     | GND     | V DDEXT  | GND      | GND        | PF3 [MODE D] | FL2          | PF0 [MODE A] | FL0       | A8/IAD7     | V DDEXT    | V DDEXT     | E  |
-| D9      | NC      | D8       | D11      | D7/ IWR    | NC           | NC           | FL1          | A11/IAD10 | A12/IAD11   | NC         | A13/IAD12   | F  |
-| D4/ IS  | NC      | NC       | D5/IAL   | D6/ IRD    | NC           | NC           | NC           | A10/IAD9  | GND         | NC         | XTAL        | G  |
-| GND     | NC      | GND      | D3/ IACK | D2/IAD15   | TFS0         | DT0          | V DDINT      | GND       | GND         | GND        | CLKIN       | H  |
-| V DDINT | V DDINT | D1/IAD14 | BG       | RFS1/ IRQ0 | D0/IAD13     | SCLK0        | V DDEXT      | V DDEXT   | NC          | V DDINT    | CLKOUT      | J  |
-| EBG     | BR      | EBR      | ERESET   | SCLK1      | TFS1/ IRQ1   | RFS0         | DMS          | BMS       | NC          | NC         | NC          | K  |
-| EINT    | ELOUT   | ELIN     | RESET    | GND        | DR0          | PMS          | GND          | IOMS      | IRQL1 + PF6 | NC         | IRQE + PF4  | L  |
-| ECLK    | EE      | EMS      | NC       | GND        | DR1/FI       | DT1/FO       | GND          | CMS       | NC          | IRQ2 + PF7 | IRQL0 + PF5 | M  |
+| 12 | 11 | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 |  |
+| - | - | - | - | - | - | - | - | - | - | - | - | - |
+| GND | GND | D22 | NC | NC | NC | GND | NC | A0 | GND | A1/IAD0 | A2/IAD1 | A |
+| D16 | D17 | D18 | D20 | D23 | V DDEXT | GND | NC | NC | GND | A3/IAD2 | A4/IAD3 | B |
+| D14 | NC | D15 | D19 | D21 | V DDEXT | PWD | A7/IAD6 | A5/IAD4 | RD | A6/IAD5 | PWDACK | C |
+| GND | NC | D12 | D13 | NC | PF2 [MODE C] | PF1 [MODE B] | A9/IAD8 | BGH | NC | WR | NC | D |
+| D10 | GND | V DDEXT | GND | GND | PF3 [MODE D] | FL2 | PF0 [MODE A] | FL0 | A8/IAD7 | V DDEXT | V DDEXT | E |
+| D9 | NC | D8 | D11 | D7/ IWR | NC | NC | FL1 | A11/IAD10 | A12/IAD11 | NC | A13/IAD12 | F |
+| D4/ IS | NC | NC | D5/IAL | D6/ IRD | NC | NC | NC | A10/IAD9 | GND | NC | XTAL | G |
+| GND | NC | GND | D3/ IACK | D2/IAD15 | TFS0 | DT0 | V DDINT | GND | GND | GND | CLKIN | H |
+| V DDINT | V DDINT | D1/IAD14 | BG | RFS1/ IRQ0 | D0/IAD13 | SCLK0 | V DDEXT | V DDEXT | NC | V DDINT | CLKOUT | J |
+| EBG | BR | EBR | ERESET | SCLK1 | TFS1/ IRQ1 | RFS0 | DMS | BMS | NC | NC | NC | K |
+| EINT | ELOUT | ELIN | RESET | GND | DR0 | PMS | GND | IOMS | IRQL1 + PF6 | NC | IRQE + PF4 | L |
+| ECLK | EE | EMS | NC | GND | DR1/FI | DT1/FO | GND | CMS | NC | IRQ2 + PF7 | IRQL0 + PF5 | M |
 
 Figure 39. 144-Ball BGA Package Pinout (Bottom View)
 
@@ -1510,109 +1510,109 @@ Table 28. BGA Package Pinout
 
 Table 28. BGA Package Pinout (Continued)
 
-| Ball No.   | PinName      | Ball No.   | PinName      |
-|------------|--------------|------------|--------------|
-| A01        | A2/ IAD1     | E02        | V DDEXT      |
-| A02        | A1/ IAD0     | E03        | A8/ IAD7     |
-| A03        | GND          | E04        | FL0          |
-| A04        | A0           | E05        | PF0 [MODE A] |
-| A05        | NC           | E06        | FL2          |
-| A06        | GND          | E07        | PF3 [MODE D] |
-| A07        | NC           | E08        | GND          |
-| A08        | NC           | E09        | GND          |
-| A09        | NC           | E10        | V DDEXT      |
-| A10        | D22          | E11        | GND          |
-| A11        | GND          | E12        | D10          |
-| A12        | GND          | F01        | A13/ IAD12   |
-| B01        | A4/ IAD3     | F02        | NC           |
-| B02        | A3/ IAD2     | F03        | A12/ IAD11   |
-| B03        | GND          | F04        | A11/ IAD10   |
-| B04        | NC           | F05        | FL1          |
-| B05        | NC           | F06        | NC           |
-| B06        | GND          | F07        | NC           |
-| B07        | V DDEXT      | F08        | D7/ IWR      |
-| B08        | D23          | F09        | D11          |
-| B09        | D20          | F10        | D8           |
-| B10        | D18          | F11        | NC           |
-| B11        | D17          | F12        | D9           |
-| B12        | D16          | G01        | XTAL         |
-| C01        | PWDACK       | G02        | NC           |
-| C02        | A6/ IAD5     | G03        | GND          |
-| C03        | RD           | G04        | A10/ IAD9    |
-| C04        | A5/ IAD4     | G05        | NC           |
-| C05        | A7/ IAD6     | G06        | NC           |
-| C06        | PWD          | G07        | NC           |
-| C07        | V DDEXT      | G08        | D6/ IRD      |
-| C08        | D21          | G09        | D5/ IAL      |
-| C09        | D19          | G10        | NC           |
-| C10        | D15          | G11        | NC           |
-| C11        | NC           | G12        | D4/ IS       |
-| C12        | D14          | H01        | CLKIN        |
-| D01        | NC           | H02        | GND          |
-| D02        | WR           | H03        | GND          |
-| D03        | NC           | H04        | GND          |
-| D04        | BGH          | H05        | V DDINT      |
-| D05        | A9/ IAD8     | H06        | DT0          |
-| D06        | PF1 [MODE B] | H07        | TFS0         |
-| D07        | PF2 [MODE C] | H08        | D2/ IAD15    |
-| D08        | NC           | H09        | D3/ IACK     |
-| D09        | D13          | H10        | GND          |
-| D10        | D12          | H11        | NC           |
-| D11 D12    | NC GND       | H12 J01    | GND CLKOUT   |
-| E01        | V DDEXT      | J02        | V DDINT      |
+| Ball No. | PinName | Ball No. | PinName |
+| - | - | - | - |
+| A01 | A2/ IAD1 | E02 | V DDEXT |
+| A02 | A1/ IAD0 | E03 | A8/ IAD7 |
+| A03 | GND | E04 | FL0 |
+| A04 | A0 | E05 | PF0 [MODE A] |
+| A05 | NC | E06 | FL2 |
+| A06 | GND | E07 | PF3 [MODE D] |
+| A07 | NC | E08 | GND |
+| A08 | NC | E09 | GND |
+| A09 | NC | E10 | V DDEXT |
+| A10 | D22 | E11 | GND |
+| A11 | GND | E12 | D10 |
+| A12 | GND | F01 | A13/ IAD12 |
+| B01 | A4/ IAD3 | F02 | NC |
+| B02 | A3/ IAD2 | F03 | A12/ IAD11 |
+| B03 | GND | F04 | A11/ IAD10 |
+| B04 | NC | F05 | FL1 |
+| B05 | NC | F06 | NC |
+| B06 | GND | F07 | NC |
+| B07 | V DDEXT | F08 | D7/ IWR |
+| B08 | D23 | F09 | D11 |
+| B09 | D20 | F10 | D8 |
+| B10 | D18 | F11 | NC |
+| B11 | D17 | F12 | D9 |
+| B12 | D16 | G01 | XTAL |
+| C01 | PWDACK | G02 | NC |
+| C02 | A6/ IAD5 | G03 | GND |
+| C03 | RD | G04 | A10/ IAD9 |
+| C04 | A5/ IAD4 | G05 | NC |
+| C05 | A7/ IAD6 | G06 | NC |
+| C06 | PWD | G07 | NC |
+| C07 | V DDEXT | G08 | D6/ IRD |
+| C08 | D21 | G09 | D5/ IAL |
+| C09 | D19 | G10 | NC |
+| C10 | D15 | G11 | NC |
+| C11 | NC | G12 | D4/ IS |
+| C12 | D14 | H01 | CLKIN |
+| D01 | NC | H02 | GND |
+| D02 | WR | H03 | GND |
+| D03 | NC | H04 | GND |
+| D04 | BGH | H05 | V DDINT |
+| D05 | A9/ IAD8 | H06 | DT0 |
+| D06 | PF1 [MODE B] | H07 | TFS0 |
+| D07 | PF2 [MODE C] | H08 | D2/ IAD15 |
+| D08 | NC | H09 | D3/ IACK |
+| D09 | D13 | H10 | GND |
+| D10 | D12 | H11 | NC |
+| D11 D12 | NC GND | H12 J01 | GND CLKOUT |
+| E01 | V DDEXT | J02 | V DDINT |
 
 ## ADSP-218xN
 
 Table 28. BGA Package Pinout (Continued)
 
-| Ball No.   | PinName     |
-|------------|-------------|
-| J03        | NC          |
-| J04        | V DDEXT     |
-| J05        | V DDEXT     |
-| J06        | SCLK0       |
-| J07        | D0/ IAD13   |
-| J08        | RFS1/IRQ0   |
-| J09        | BG          |
-| J10        | D1/ IAD14   |
-| J11        | V DDINT     |
-| J12        | V DDINT     |
-| K01        | NC          |
-| K02        | NC          |
-| K03        | NC          |
-| K04        | BMS         |
-| K05        | DMS         |
-| K06        | RFS0        |
-| K07        | TFS1/IRQ1   |
-| K08        | SCLK1       |
-| K09        | ERESET      |
-| K10        | EBR         |
-| K11        | BR          |
-| K12        | EBG         |
-| L01        | IRQE + PF4  |
-| L02        | NC          |
-| L03        | IRQL1 + PF6 |
-| L04        | IOMS        |
-| L05        | GND         |
-| L06        | PMS         |
-| L07        | DR0         |
-| L08        | GND         |
-| L09        | RESET       |
-| L10        | ELIN        |
-| L11        | ELOUT       |
-| L12        | EINT        |
-| M01        | IRQL0 + PF5 |
-| M02        | IRQL2 + PF7 |
-| M03        | NC          |
-| M04        | CMS         |
-| M05        | GND         |
-| M06        | DT1/FO      |
-| M07        | DR1/FI      |
-| M08        | GND         |
-| M09        | NC          |
-| M10        | EMS         |
-| M11        | EE          |
-| M12        | ECLK        |
+| Ball No. | PinName |
+| - | - |
+| J03 | NC |
+| J04 | V DDEXT |
+| J05 | V DDEXT |
+| J06 | SCLK0 |
+| J07 | D0/ IAD13 |
+| J08 | RFS1/IRQ0 |
+| J09 | BG |
+| J10 | D1/ IAD14 |
+| J11 | V DDINT |
+| J12 | V DDINT |
+| K01 | NC |
+| K02 | NC |
+| K03 | NC |
+| K04 | BMS |
+| K05 | DMS |
+| K06 | RFS0 |
+| K07 | TFS1/IRQ1 |
+| K08 | SCLK1 |
+| K09 | ERESET |
+| K10 | EBR |
+| K11 | BR |
+| K12 | EBG |
+| L01 | IRQE + PF4 |
+| L02 | NC |
+| L03 | IRQL1 + PF6 |
+| L04 | IOMS |
+| L05 | GND |
+| L06 | PMS |
+| L07 | DR0 |
+| L08 | GND |
+| L09 | RESET |
+| L10 | ELIN |
+| L11 | ELOUT |
+| L12 | EINT |
+| M01 | IRQL0 + PF5 |
+| M02 | IRQL2 + PF7 |
+| M03 | NC |
+| M04 | CMS |
+| M05 | GND |
+| M06 | DT1/FO |
+| M07 | DR1/FI |
+| M08 | GND |
+| M09 | NC |
+| M10 | EMS |
+| M11 | EE |
+| M12 | ECLK |
 
 ## OUTLINE DIMENSIONS
 
@@ -1634,53 +1634,53 @@ Table 29 is provided as an aid to PCB design. For industry-standard design recom
 
 Table 29. BGA Data for Use with Surface Mount Design
 
-| Package      | Ball Attach Type   | Solder Mask Opening   | Ball Pad Size   |
-|--------------|--------------------|-----------------------|-----------------|
-| 144-Ball BGA | Solder Mask        | 0.40mm                | 0.50mm          |
-| (BC-144-6)   | Defined            | diameter              | diameter        |
+| Package | Ball Attach Type | Solder Mask Opening | Ball Pad Size |
+| - | - | - | - |
+| 144-Ball BGA | Solder Mask | 0.40mm | 0.50mm |
+| (BC-144-6) | Defined | diameter | diameter |
 
 ## ORDERING GUIDE
 
-| Model                | Temperature Range 1   |   Instruction Rate (MHz) | Package Description   | Package Option   |
-|----------------------|-----------------------|--------------------------|-----------------------|------------------|
-| ADSP-2184NBCA-320    | -40°C to +85°C        |                       80 | 144-Ball CSP_BGA      | BC-144-6         |
-| ADSP-2184NBST-320    | -40°C to +85°C        |                       80 | 100-Lead LQFP         | ST-100-1         |
-| ADSP-2184NKCA-320    | 0°C to 70°C           |                       80 | 144-Ball CSP_BGA      | BC-144-6         |
-| ADSP-2184NKST-320    | 0°C to 70°C           |                       80 | 100-Lead LQFP         | ST-100-1         |
-| ADSP-2184NKSTZ-320 2 | 0°C to 70°C           |                       80 | 100-Lead LQFP         | ST-100-1         |
-| ADSP-2185NBCA-320    | -40°C to +85°C        |                       80 | 144-Ball CSP_BGA      | BC-144-6         |
-| ADSP-2185NBST-320    | -40°C to +85°C        |                       80 | 100-Lead LQFP         | ST-100-1         |
-| ADSP-2185NBSTZ-320 2 | -40°C to +85°C        |                       80 | 100-Lead LQFP         | ST-100-1         |
-| ADSP-2185NKCA-320    | 0°C to 70°C           |                       80 | 144-Ball CSP_BGA      | BC-144-6         |
-| ADSP-2185NKST-320    | 0°C to 70°C           |                       80 | 100-Lead LQFP         | ST-100-1         |
-| ADSP-2185NKSTZ-320 2 | 0°C to 70°C           |                       80 | 100-Lead LQFP         | ST-100-1         |
-| ADSP-2186NBCA-320    | -40°C to +85°C        |                       80 | 144-Ball CSP_BGA      | BC-144-6         |
-| ADSP-2186NBST-320    | -40°C to +85°C        |                       80 | 100-Lead LQFP         | ST-100-1         |
-| ADSP-2186NBSTZ-320 2 | -40°C to +85°C        |                       80 | 100-Lead LQFP         | ST-100-1         |
-| ADSP-2186NKCA-320    | 0°C to 70°C           |                       80 | 144-Ball CSP_BGA      | BC-144-6         |
-| ADSP-2186NKST-320    | 0°C to 70°C           |                       80 | 100-Lead LQFP         | ST-100-1         |
-| ADSP-2186NKSTZ-320 2 | 0°C to 70°C           |                       80 | 100-Lead LQFP         | ST-100-1         |
-| ADSP-2187NBCA-320    | -40°C to +85°C        |                       80 | 144-Ball CSP_BGA      | BC-144-6         |
-| ADSP-2187NBST-320    | -40°C to +85°C        |                       80 | 100-Lead LQFP         | ST-100-1         |
-| ADSP-2187NBSTZ-320 2 | -40°C to +85°C        |                       80 | 100-Lead LQFP         | ST-100-1         |
-| ADSP-2187NKCA-320    | 0°C to 70°C           |                       80 | 144-Ball CSP_BGA      | BC-144-6         |
-| ADSP-2187NKST-320    | 0°C to 70°C           |                       80 | 100-Lead LQFP         | ST-100-1         |
-| ADSP-2187NKSTZ-320 2 | 0°C to 70°C           |                       80 | 100-Lead LQFP         | ST-100-1         |
-| ADSP-2188NBCA-320    | -40°C to +85°C        |                       80 | 144-Ball CSP_BGA      | BC-144-6         |
-| ADSP-2188NBST-320    | -40°C to +85°C        |                       80 | 100-Lead LQFP         | ST-100-1         |
-| ADSP-2188NBSTZ-320 2 | -40°C to +85°C        |                       80 | 100-Lead LQFP         | ST-100-1         |
-| ADSP-2188NKCA-320    | 0°C to 70°C           |                       80 | 144-Ball CSP_BGA      | BC-144-6         |
-| ADSP-2188NKCAZ-320 2 | 0°C to 70°C           |                       80 | 144-Ball CSP_BGA      | BC-144-6         |
-| ADSP-2188NKST-320    | 0°C to 70°C           |                       80 | 100-Lead LQFP         | ST-100-1         |
-| ADSP-2188NKSTZ-320 2 | 0°C to 70°C           |                       80 | 100-Lead LQFP         | ST-100-1         |
-| ADSP-2189NBCA-320    | -40°C to +85°C        |                       80 | 144-Ball CSP_BGA      | BC-144-6         |
-| ADSP-2189NBCAZ-320 2 | -40°C to +85°C        |                       80 | 144-Ball CSP_BGA      | BC-144-6         |
-| ADSP-2189NBST-320    | -40°C to +85°C        |                       80 | 100-Lead LQFP         | ST-100-1         |
-| ADSP-2189NBSTZ-320 2 | -40°C to +85°C        |                       80 | 100-Lead LQFP         | ST-100-1         |
-| ADSP-2189NKCA-320    | 0°C to 70°C           |                       80 | 144-Ball CSP_BGA      | BC-144-6         |
-| ADSP-2189NKCAZ-320 2 | 0°C to 70°C           |                       80 | 144-Ball CSP_BGA      | BC-144-6         |
-| ADSP-2189NKST-320    | 0°C to 70°C           |                       80 | 100-Lead LQFP         | ST-100-1         |
-| ADSP-2189NKSTZ-320 2 | 0°C to 70°C           |                       80 | 100-Lead LQFP         | ST-100-1         |
+| Model | Temperature Range 1 | Instruction Rate (MHz) | Package Description | Package Option |
+| - | - | - | - | - |
+| ADSP-2184NBCA-320 | -40°C to +85°C | 80 | 144-Ball CSP_BGA | BC-144-6 |
+| ADSP-2184NBST-320 | -40°C to +85°C | 80 | 100-Lead LQFP | ST-100-1 |
+| ADSP-2184NKCA-320 | 0°C to 70°C | 80 | 144-Ball CSP_BGA | BC-144-6 |
+| ADSP-2184NKST-320 | 0°C to 70°C | 80 | 100-Lead LQFP | ST-100-1 |
+| ADSP-2184NKSTZ-320 2 | 0°C to 70°C | 80 | 100-Lead LQFP | ST-100-1 |
+| ADSP-2185NBCA-320 | -40°C to +85°C | 80 | 144-Ball CSP_BGA | BC-144-6 |
+| ADSP-2185NBST-320 | -40°C to +85°C | 80 | 100-Lead LQFP | ST-100-1 |
+| ADSP-2185NBSTZ-320 2 | -40°C to +85°C | 80 | 100-Lead LQFP | ST-100-1 |
+| ADSP-2185NKCA-320 | 0°C to 70°C | 80 | 144-Ball CSP_BGA | BC-144-6 |
+| ADSP-2185NKST-320 | 0°C to 70°C | 80 | 100-Lead LQFP | ST-100-1 |
+| ADSP-2185NKSTZ-320 2 | 0°C to 70°C | 80 | 100-Lead LQFP | ST-100-1 |
+| ADSP-2186NBCA-320 | -40°C to +85°C | 80 | 144-Ball CSP_BGA | BC-144-6 |
+| ADSP-2186NBST-320 | -40°C to +85°C | 80 | 100-Lead LQFP | ST-100-1 |
+| ADSP-2186NBSTZ-320 2 | -40°C to +85°C | 80 | 100-Lead LQFP | ST-100-1 |
+| ADSP-2186NKCA-320 | 0°C to 70°C | 80 | 144-Ball CSP_BGA | BC-144-6 |
+| ADSP-2186NKST-320 | 0°C to 70°C | 80 | 100-Lead LQFP | ST-100-1 |
+| ADSP-2186NKSTZ-320 2 | 0°C to 70°C | 80 | 100-Lead LQFP | ST-100-1 |
+| ADSP-2187NBCA-320 | -40°C to +85°C | 80 | 144-Ball CSP_BGA | BC-144-6 |
+| ADSP-2187NBST-320 | -40°C to +85°C | 80 | 100-Lead LQFP | ST-100-1 |
+| ADSP-2187NBSTZ-320 2 | -40°C to +85°C | 80 | 100-Lead LQFP | ST-100-1 |
+| ADSP-2187NKCA-320 | 0°C to 70°C | 80 | 144-Ball CSP_BGA | BC-144-6 |
+| ADSP-2187NKST-320 | 0°C to 70°C | 80 | 100-Lead LQFP | ST-100-1 |
+| ADSP-2187NKSTZ-320 2 | 0°C to 70°C | 80 | 100-Lead LQFP | ST-100-1 |
+| ADSP-2188NBCA-320 | -40°C to +85°C | 80 | 144-Ball CSP_BGA | BC-144-6 |
+| ADSP-2188NBST-320 | -40°C to +85°C | 80 | 100-Lead LQFP | ST-100-1 |
+| ADSP-2188NBSTZ-320 2 | -40°C to +85°C | 80 | 100-Lead LQFP | ST-100-1 |
+| ADSP-2188NKCA-320 | 0°C to 70°C | 80 | 144-Ball CSP_BGA | BC-144-6 |
+| ADSP-2188NKCAZ-320 2 | 0°C to 70°C | 80 | 144-Ball CSP_BGA | BC-144-6 |
+| ADSP-2188NKST-320 | 0°C to 70°C | 80 | 100-Lead LQFP | ST-100-1 |
+| ADSP-2188NKSTZ-320 2 | 0°C to 70°C | 80 | 100-Lead LQFP | ST-100-1 |
+| ADSP-2189NBCA-320 | -40°C to +85°C | 80 | 144-Ball CSP_BGA | BC-144-6 |
+| ADSP-2189NBCAZ-320 2 | -40°C to +85°C | 80 | 144-Ball CSP_BGA | BC-144-6 |
+| ADSP-2189NBST-320 | -40°C to +85°C | 80 | 100-Lead LQFP | ST-100-1 |
+| ADSP-2189NBSTZ-320 2 | -40°C to +85°C | 80 | 100-Lead LQFP | ST-100-1 |
+| ADSP-2189NKCA-320 | 0°C to 70°C | 80 | 144-Ball CSP_BGA | BC-144-6 |
+| ADSP-2189NKCAZ-320 2 | 0°C to 70°C | 80 | 144-Ball CSP_BGA | BC-144-6 |
+| ADSP-2189NKST-320 | 0°C to 70°C | 80 | 100-Lead LQFP | ST-100-1 |
+| ADSP-2189NKSTZ-320 2 | 0°C to 70°C | 80 | 100-Lead LQFP | ST-100-1 |
 
 ADSP-218xN
 

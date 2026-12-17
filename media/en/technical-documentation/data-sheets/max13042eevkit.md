@@ -9,20 +9,20 @@ As configured, the EV kit dedicates two channels for translation between VL to V
 
 ## Component List
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                                                                         |
-|--------------------------|-------|---------------------------------------------------------------------------------------------------------------------|
-| C1, C2                   |     2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K TDK C1005X7R1C104K                              |
-| C3                       |     1 | 1µF ±10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J105K TDK C1005X5R0J105K                               |
-| IVL1, IVL2, IVCC3, IVCC4 |     4 | SMA PCB vertical mounts                                                                                             |
-| JU1                      |     1 | 3-pin header                                                                                                        |
-| JU2-JU5                  |     4 | 2-pin headers                                                                                                       |
-| OVCC1, OVCC2, OVL3, OVL4 |     4 | 5mm scope probe jacks                                                                                               |
-| R1-R8                    |     8 | 0 Ω resistors (0603)                                                                                                |
-| R9-R12                   |     4 | 49.9 Ω ±1% resistors (0402)                                                                                         |
-| TP1-TP4                  |     0 | Not installed, test points                                                                                          |
-| U1                       |     1 | 4-channel, bidirectional logic-level translator (12-bump UCSP, 1.54mm x 2.12mm) Maxim MAX13042EEBC+ (Top Mark: ADQ) |
-| -                        |     5 | Shunts                                                                                                              |
-| -                        |     1 | PCB: MAX13042E EV Kit+                                                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K TDK C1005X7R1C104K |
+| C3 | 1 | 1µF ±10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J105K TDK C1005X5R0J105K |
+| IVL1, IVL2, IVCC3, IVCC4 | 4 | SMA PCB vertical mounts |
+| JU1 | 1 | 3-pin header |
+| JU2-JU5 | 4 | 2-pin headers |
+| OVCC1, OVCC2, OVL3, OVL4 | 4 | 5mm scope probe jacks |
+| R1-R8 | 8 | 0 Ω resistors (0603) |
+| R9-R12 | 4 | 49.9 Ω ±1% resistors (0402) |
+| TP1-TP4 | 0 | Not installed, test points |
+| U1 | 1 | 4-channel, bidirectional logic-level translator (12-bump UCSP, 1.54mm x 2.12mm) Maxim MAX13042EEBC+ (Top Mark: ADQ) |
+| - | 5 | Shunts |
+| - | 1 | PCB: MAX13042E EV Kit+ |
 
 UCSP is a trademark of Maxim Integrated Products, Inc.
 
@@ -40,16 +40,16 @@ Features
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX13042EEVKIT+ | EV Kit |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com        |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX13042E when contacting these component suppliers.
 
@@ -79,10 +79,10 @@ Jumper  JU1  controls  the  enable  input  of  the MAX13042E. See Table 1 for JU
 
 ## Table 1. Enable (EN) Pin Setting (Jumper JU1)
 
-| SHUNT POSITION   | ENABLE PIN (EN)   | EV KIT FUNCTION                |
-|------------------|-------------------|--------------------------------|
-| 1-2*             | Connected to V L  | Enabled (normal operation)     |
-| 2-3              | Connected to GND  | Disabled (tri-state operation) |
+| SHUNT POSITION | ENABLE PIN (EN) | EV KIT FUNCTION |
+| - | - | - |
+| 1-2* | Connected to V L | Enabled (normal operation) |
+| 2-3 | Connected to GND | Disabled (tri-state operation) |
 
 ## SMA Inputs (IVL1, IVL2, IVCC3, and IVCC4)
 
@@ -90,10 +90,10 @@ To utilize the SMA connectors to apply input signals to the EV kit, these connec
 
 ## Table 2. SMA Input Termination (Jumpers JU2-JU5)
 
-| SHUNT POSITION   | INPUT TERMINATION   |
-|------------------|---------------------|
-| Installed        | 49.9 Ω termination  |
-| Not installed*   | None**              |
+| SHUNT POSITION | INPUT TERMINATION |
+| - | - |
+| Installed | 49.9 Ω termination |
+| Not installed* | None** |
 
 ## Test Point Input Option (TP1-TP4)
 
@@ -158,10 +158,10 @@ Figure 4. MAX13042E EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                      | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------|-----------------|
-|                 0 | 10/07           | Initial release                  | -               |
-|                 1 | 2/08            | Corrected labeling on schematic. | 3               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/07 | Initial release | - |
+| 1 | 2/08 | Corrected labeling on schematic. | 3 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

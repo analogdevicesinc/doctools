@@ -15,20 +15,20 @@ Evaluation Board with DS3900 Communication Module Serial  Cable Not Included (se
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                              |
-|---------------|-------|----------------------------------------------------------|
-| C1, C2        |     2 | 1.0µF ceramic capacitors, 0805                           |
-| C3            |     1 | 0.1µF ceramic capacitor, 0805                            |
-| J1            |     1 | Banana jack, 4mm, red, PCboard mount, Deltron 164-6219   |
-| J2            |     1 | Banana jack, 4mm, black,PC board mount, Deltron 164-6218 |
-| JP1, JP2, JP3 |     3 | Header connectors, male, 100-mil, 1 x 6                  |
-| JP4           |     1 | Header connector, male, 100-mil, 2 x 4                   |
-| JP5, JP6      |     2 | Header connectors, male, 100-mil, 2 x 8                  |
-| JP8           |     1 | Header connector, male, 100-mil, 1 x 2                   |
-| TP1-TP19      |    19 | Test points                                              |
-| M1            |     1 | DS3900 serial communication module                       |
-| U1            |     1 | Test socket, ENPLAS, OTS-24-0.65-01                      |
-| U2            |     1 | LM50,SOT 23 (optional)                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 1.0µF ceramic capacitors, 0805 |
+| C3 | 1 | 0.1µF ceramic capacitor, 0805 |
+| J1 | 1 | Banana jack, 4mm, red, PCboard mount, Deltron 164-6219 |
+| J2 | 1 | Banana jack, 4mm, black,PC board mount, Deltron 164-6218 |
+| JP1, JP2, JP3 | 3 | Header connectors, male, 100-mil, 1 x 6 |
+| JP4 | 1 | Header connector, male, 100-mil, 2 x 4 |
+| JP5, JP6 | 2 | Header connectors, male, 100-mil, 2 x 8 |
+| JP8 | 1 | Header connector, male, 100-mil, 1 x 2 |
+| TP1-TP19 | 19 | Test points |
+| M1 | 1 | DS3900 serial communication module |
+| U1 | 1 | Test socket, ENPLAS, OTS-24-0.65-01 |
+| U2 | 1 | LM50,SOT 23 (optional) |
 
 <!-- image -->
 
@@ -44,8 +44,8 @@ Evaluation Board with DS3900 Communication Module Serial  Cable Not Included (se
 
 ## Ordering Information
 
-| PART        | EVALUATES        | IC PACKAGE   |
-|-------------|------------------|--------------|
+| PART | EVALUATES | IC PACKAGE |
+| - | - | - |
 | DS185XEVKIT | DS1854/57/58/59* | 16-pin TSSOP |
 
 Microsoft and Windows are registered trademarks of Microsoft Corp.
@@ -133,15 +133,15 @@ The resistor test points can be used to attach the DS1854's resistors to externa
 
 ## Table 1. DS1854 Jumper Settings
 
-| DS1854 JUMPER NAME         | JUMPER SETTINGS   | FUNCTION                                                                                                                                                                       |
-|----------------------------|-------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| OUT1                       | Do Not Connect    | Output 1. Open-collector output for IN1.                                                                                                                                       |
-| IN1                        | V CC or GND       | Input 1. Digital input corresponding with OUT1.                                                                                                                                |
-| OUT2                       | Do Not Connect    | Output 2. Open-collector output for IN2.                                                                                                                                       |
-| IN2                        | V CC or GND       | Input 2. Digital input corresponding with OUT2.                                                                                                                                |
-| WP                         | V CC , NC, or GND | Write Protect. Connect to GND to allow the EEPROM to be written. Disconnect or connect to V CC to write protect the memory.                                                    |
-| RHIZ                       | V CC , NC, or GND | Resistor High-Impedance Enable. Connect to V CC or leave disconnected to force the resistor terminals to enter a high-impedance state. Connect to GND to enable the resistors. |
-| LM50 (right side of board) | Do Not Connect    | Used for DS1857 only.                                                                                                                                                          |
+| DS1854 JUMPER NAME | JUMPER SETTINGS | FUNCTION |
+| - | - | - |
+| OUT1 | Do Not Connect | Output 1. Open-collector output for IN1. |
+| IN1 | V CC or GND | Input 1. Digital input corresponding with OUT1. |
+| OUT2 | Do Not Connect | Output 2. Open-collector output for IN2. |
+| IN2 | V CC or GND | Input 2. Digital input corresponding with OUT2. |
+| WP | V CC , NC, or GND | Write Protect. Connect to GND to allow the EEPROM to be written. Disconnect or connect to V CC to write protect the memory. |
+| RHIZ | V CC , NC, or GND | Resistor High-Impedance Enable. Connect to V CC or leave disconnected to force the resistor terminals to enter a high-impedance state. Connect to GND to enable the resistors. |
+| LM50 (right side of board) | Do Not Connect | Used for DS1857 only. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -165,28 +165,28 @@ Typically, the monitor inputs are driven by a bench supply during evaluation. Th
 
 ## Table 2. DS1857 Jumper Settings
 
-| DS1857 JUMPER NAME         | JUMPER SETTINGS           | FUNCTION                                                                                                                                                                                                                                                                                    |
-|----------------------------|---------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| A0                         | V CC or GND               | Address Input A0. See the Address Inputs section.                                                                                                                                                                                                                                           |
-| A1                         | V CC or GND               | Address Input A1. See the Address Inputs section.                                                                                                                                                                                                                                           |
-| A2                         | V CC or GND               | Address Input A2. See the Address Inputs section.                                                                                                                                                                                                                                           |
-| WP                         | V CC , NC, or GND         | Write Protect. Connect to GND to allow the EEPROM to be written. Disconnect or connect to V CC to write protect the memory.                                                                                                                                                                 |
-| RHIZ                       | V CC , NC, or GND         | Resistor High-Impedance Enable. Connect to V CC or leave disconnected to force the resistor terminals to enter a high-impedance state. Connect to GND to enable the resistors.                                                                                                              |
-| MON1                       | Do Not Connect            | Monitor Input 1. Connect to an external analog source through the test point for evaluating the A/D converter.                                                                                                                                                                              |
+| DS1857 JUMPER NAME | JUMPER SETTINGS | FUNCTION |
+| - | - | - |
+| A0 | V CC or GND | Address Input A0. See the Address Inputs section. |
+| A1 | V CC or GND | Address Input A1. See the Address Inputs section. |
+| A2 | V CC or GND | Address Input A2. See the Address Inputs section. |
+| WP | V CC , NC, or GND | Write Protect. Connect to GND to allow the EEPROM to be written. Disconnect or connect to V CC to write protect the memory. |
+| RHIZ | V CC , NC, or GND | Resistor High-Impedance Enable. Connect to V CC or leave disconnected to force the resistor terminals to enter a high-impedance state. Connect to GND to enable the resistors. |
+| MON1 | Do Not Connect | Monitor Input 1. Connect to an external analog source through the test point for evaluating the A/D converter. |
 | LM50 (right side of board) | Connected or Disconnected | External Temperature Sensor. Add this jumper to connect the LM50 (if populated by customer) to the DS1857's external temperature sensor pin. Remove this jumper to disconnect the temperature sensor, which allows the pin to be driven by an external voltage connected to the test point. |
 
 ## Table 3. DS1857 Address Settings
 
-|   A2 |   A1 |   A0 | CORRESPONDING MAIN DEVICE ADDRESS (hex)   |
-|------|------|------|-------------------------------------------|
-|    0 |    0 |    0 | A0                                        |
-|    0 |    0 |    1 | A2*                                       |
-|    0 |    1 |    0 | A4                                        |
-|    0 |    1 |    1 | A6                                        |
-|    1 |    0 |    0 | A8                                        |
-|    1 |    0 |    1 | AA                                        |
-|    1 |    1 |    0 | AC                                        |
-|    1 |    1 |    1 | AE                                        |
+| A2 | A1 | A0 | CORRESPONDING MAIN DEVICE ADDRESS (hex) |
+| - | - | - | - |
+| 0 | 0 | 0 | A0 |
+| 0 | 0 | 1 | A2* |
+| 0 | 1 | 0 | A4 |
+| 0 | 1 | 1 | A6 |
+| 1 | 0 | 0 | A8 |
+| 1 | 0 | 1 | AA |
+| 1 | 1 | 0 | AC |
+| 1 | 1 | 1 | AE |
 
 ## External Temperature Sensor
 
@@ -212,15 +212,15 @@ Typically, the monitor inputs are driven by a bench supply during evaluation. Th
 
 ## Table 4. DS1858/DS1859 Jumper Settings
 
-| DS1858/DS1859 JUMPER NAME   | JUMPER SETTINGS   | FUNCTION                                                                                                                    |
-|-----------------------------|-------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| OUT1                        | Do Not Connect    | Output 1. Open-collector output for IN1.                                                                                    |
-| IN1                         | V CC or GND       | Input 1. Digital input corresponding with OUT1.                                                                             |
-| OUT2                        | Do Not Connect    | Output 2. Open-collector output for IN2.                                                                                    |
-| IN2                         | V CC or GND       | Input 2. Digital input corresponding with OUT2.                                                                             |
-| WP                          | V CC , NC, or GND | Write Protect. Connect to GND to allow the EEPROM to be written. Disconnect or connect to V CC to write protect the memory. |
-| MON1                        | Do Not Connect    | Monitor Input 1. Connect to an external analog source through the test point for evaluating the ADC.                        |
-| LM50 (right side of board)  | Do Not Connect    | Used for DS1857 only.                                                                                                       |
+| DS1858/DS1859 JUMPER NAME | JUMPER SETTINGS | FUNCTION |
+| - | - | - |
+| OUT1 | Do Not Connect | Output 1. Open-collector output for IN1. |
+| IN1 | V CC or GND | Input 1. Digital input corresponding with OUT1. |
+| OUT2 | Do Not Connect | Output 2. Open-collector output for IN2. |
+| IN2 | V CC or GND | Input 2. Digital input corresponding with OUT2. |
+| WP | V CC , NC, or GND | Write Protect. Connect to GND to allow the EEPROM to be written. Disconnect or connect to V CC to write protect the memory. |
+| MON1 | Do Not Connect | Monitor Input 1. Connect to an external analog source through the test point for evaluating the ADC. |
+| LM50 (right side of board) | Do Not Connect | Used for DS1857 only. |
 
 ## Digital Outputs
 
@@ -365,17 +365,17 @@ Figure 11. Real-Time Monitoring Page
 
 ## Table 5. 2-Wire Page Functions Description
 
-| FUNCTIONS   | DESCRIPTION                                                                                                                                                                                                                                                                                 |
-|-------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Send Start  | Performs 2-wire start and repeated start functions.                                                                                                                                                                                                                                         |
-| Send Write  | Writes the main device address listed in the Software 2-Wire Settings section over the 2-wire bus.                                                                                                                                                                                          |
-| Send Read   | Writes the main device address +1 (if A2h is listed it writes A3h) over the 2-wire bus. The main device address is listed in the Software 2-Wire Settings section.                                                                                                                          |
-| Send Byte   | Sends the byte to the right of the button over the 2-wire bus.                                                                                                                                                                                                                              |
-| Read w/ACK  | Reads one byte and acknowledges (ACK) the data transfer during the 9th clock cycle.                                                                                                                                                                                                         |
-| Read w/NACK | Reads one byte and does not acknowledge (NACK) the data transfer during the 9th clock cycle.                                                                                                                                                                                                |
-| Send Stop   | Performs 2-wire stop function.                                                                                                                                                                                                                                                              |
-| 9 Clocks    | Clocks the 2-wire bus nine times. This can be used followed by the STOP command to reset the 2-wire bus.                                                                                                                                                                                    |
-| Find        | The find button searches for all 2-wire devices present on the 2-wire bus and lists their addresses. This is useful if the address register has been modified from the default value, because a device cannot be addressed to read the address register if its device address is not known. |
+| FUNCTIONS | DESCRIPTION |
+| - | - |
+| Send Start | Performs 2-wire start and repeated start functions. |
+| Send Write | Writes the main device address listed in the Software 2-Wire Settings section over the 2-wire bus. |
+| Send Read | Writes the main device address +1 (if A2h is listed it writes A3h) over the 2-wire bus. The main device address is listed in the Software 2-Wire Settings section. |
+| Send Byte | Sends the byte to the right of the button over the 2-wire bus. |
+| Read w/ACK | Reads one byte and acknowledges (ACK) the data transfer during the 9th clock cycle. |
+| Read w/NACK | Reads one byte and does not acknowledge (NACK) the data transfer during the 9th clock cycle. |
+| Send Stop | Performs 2-wire stop function. |
+| 9 Clocks | Clocks the 2-wire bus nine times. This can be used followed by the STOP command to reset the 2-wire bus. |
+| Find | The find button searches for all 2-wire devices present on the 2-wire bus and lists their addresses. This is useful if the address register has been modified from the default value, because a device cannot be addressed to read the address register if its device address is not known. |
 
 <!-- image -->
 
@@ -385,13 +385,13 @@ Figure 11. Real-Time Monitoring Page
 
 ## Troubleshooting
 
-| SYMPTOM                           | CAUSE                                | SOLUTION                                                                                                                                                                                                                                               |
-|-----------------------------------|--------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Evaluation board not found.       | Board not connected properly.        | Make sure to connect the cable from the DB9 connector on the DS3900 to the PC. Verify the DS3900 is firmly in place. Verify the power is on.                                                                                                           |
-| No output on OUT1/OUT2.           | No input on IN1/IN2.                 | Verify jumper settings.                                                                                                                                                                                                                                |
-| Resistance not reading correctly. | Type of multimeter used.             | Force a current and measure the voltage to get resistance.                                                                                                                                                                                             |
-| Communication Error               | Device is not communicating with PC. | Verify main device address in the software matches the address set on the board (DS1857). Verify the device is in the socket and the device type is the one you intended to evaluate. Verify the DS3900 is firmly in place. Make sure switches are on. |
-| Not able to write to EEPROM.      | Device is write protected.           | Verify that WP is connected to GND.                                                                                                                                                                                                                    |
+| SYMPTOM | CAUSE | SOLUTION |
+| - | - | - |
+| Evaluation board not found. | Board not connected properly. | Make sure to connect the cable from the DB9 connector on the DS3900 to the PC. Verify the DS3900 is firmly in place. Verify the power is on. |
+| No output on OUT1/OUT2. | No input on IN1/IN2. | Verify jumper settings. |
+| Resistance not reading correctly. | Type of multimeter used. | Force a current and measure the voltage to get resistance. |
+| Communication Error | Device is not communicating with PC. | Verify main device address in the software matches the address set on the board (DS1857). Verify the device is in the socket and the device type is the one you intended to evaluate. Verify the DS3900 is firmly in place. Make sure switches are on. |
+| Not able to write to EEPROM. | Device is write protected. | Verify that WP is connected to GND. |
 
 ## Programming a Device from a Text File
 

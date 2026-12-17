@@ -15,11 +15,11 @@ Order the MAX6698EVCMOD2 for complete PC-based evaluation of the MAX6698. Order 
 
 ## MAX6698EVCMOD2 (MAX6698 EV System) Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                              |
-|---------------|-------|------------------------------------------|
-| MAX6698EVKIT  |     1 | MAX6698 evaluation kit                   |
-| CMOD232       |     1 | SMBus/I 2C interface board               |
-| AC adapter    |     1 | 9VDC at 200mA (powers the CMOD232 board) |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| MAX6698EVKIT | 1 | MAX6698 evaluation kit |
+| CMOD232 | 1 | SMBus/I 2C interface board |
+| AC adapter | 1 | 9VDC at 200mA (powers the CMOD232 board) |
 
 SMBus is a trademark of Intel Corp. Windows is a registered trademark of Microsoft Corp.
 
@@ -35,25 +35,25 @@ SMBus is a trademark of Intel Corp. Windows is a registered trademark of Microso
 
 ## Ordering Information
 
-| PART           | TEMP RANGE   | SMBus INTERFACE TYPE   |
-|----------------|--------------|------------------------|
-| MAX6698EVKIT   | 0°C to +70°C | Not included           |
-| MAX6698EVCMOD2 | 0°C to +70°C | CMOD232                |
+| PART | TEMP RANGE | SMBus INTERFACE TYPE |
+| - | - | - |
+| MAX6698EVKIT | 0°C to +70°C | Not included |
+| MAX6698EVCMOD2 | 0°C to +70°C | CMOD232 |
 
 Note: The MAX6698 EV kit software is provided with the MAX6698EVKIT. However, the CMOD232 board is required to interface the EV kit to the computer when using the software.
 
 ## MAX6698EVKIT Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                   |
-|---------------|-------|-------------------------------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104KA01 TDK C1608X7R1C104K                                      |
-| C2, C3, C4    |     3 | 2200pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H222K TDK C1608X7R1H222K                                       |
-| C5, C6, C7    |     3 | 100pF ±50V, C0G, 0603 ceramic capacitors Murata GRM1885C1H101J TDK C1608CH1H101J                                              |
-| J1            |     1 | 2 x 10 right-angle female receptacle                                                                                          |
-| JU1-JU7       |     0 | Not installed                                                                                                                 |
-| Q1, Q2, Q3    |     3 | 2N3906-type pnp transistors, SOT23 Central Semiconductor CMPT3906 Diodes Incorporated MMBT3906 Vishay Semiconductors MMBT3906 |
-| R1, R2, R4    |     3 | 10k Ω ±5% resistors (0603)                                                                                                    |
-| R3, R5        |     0 | Not installed, resistors (0603)                                                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104KA01 TDK C1608X7R1C104K |
+| C2, C3, C4 | 3 | 2200pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H222K TDK C1608X7R1H222K |
+| C5, C6, C7 | 3 | 100pF ±50V, C0G, 0603 ceramic capacitors Murata GRM1885C1H101J TDK C1608CH1H101J |
+| J1 | 1 | 2 x 10 right-angle female receptacle |
+| JU1-JU7 | 0 | Not installed |
+| Q1, Q2, Q3 | 3 | 2N3906-type pnp transistors, SOT23 Central Semiconductor CMPT3906 Diodes Incorporated MMBT3906 Vishay Semiconductors MMBT3906 |
+| R1, R2, R4 | 3 | 10k Ω ±5% resistors (0603) |
+| R3, R5 | 0 | Not installed, resistors (0603) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -63,12 +63,12 @@ Maxim Integrated Products 1
 
 ## MAX6698EVKIT Component List (continued)
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                                    |
-|------------------------|-------|--------------------------------------------------------------------------------|
-| REXT1, REXT2, REXT3    |     3 | 1.60k Ω ±1% resistors (0805)                                                   |
-| RTHER1, RTHER2, RTHER3 |     3 | 10k Ω ±1% through-hole, 0.095in diameter thermistors BetaTHERM Sensors 10K3A1C |
-| U1                     |     1 | MAX6698EE99 (16-pin QSOP)                                                      |
-| -                      |     1 | MAX6698 EV kit PC board                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| REXT1, REXT2, REXT3 | 3 | 1.60k Ω ±1% resistors (0805) |
+| RTHER1, RTHER2, RTHER3 | 3 | 10k Ω ±1% through-hole, 0.095in diameter thermistors BetaTHERM Sensors 10K3A1C |
+| U1 | 1 | MAX6698EE99 (16-pin QSOP) |
+| - | 1 | MAX6698 EV kit PC board |
 
 ## Quick Start
 
@@ -109,14 +109,14 @@ Read the temperatures by clicking on the Read Temp buttons. The temperature is s
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE               |
-|-----------------------|--------------|--------------|-----------------------|
-| BetaTHERM             | 508-842-0516 | 508-842-0748 | www.betatherm.com     |
-| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Diodes Incorporated   | 805-446-4800 | 805-446-4850 | www.diodes.com        |
-| Murata                | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| TDK                   | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Vishay Semiconductors | 402-564-3131 | 402-563-6296 | www.vishay.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| BetaTHERM | 508-842-0516 | 508-842-0748 | www.betatherm.com |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Diodes Incorporated | 805-446-4800 | 805-446-4850 | www.diodes.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Vishay Semiconductors | 402-564-3131 | 402-563-6296 | www.vishay.com |
 
 Note: Indicate you are using the MAX6698 when contacting these manufacturers.
 
@@ -152,21 +152,21 @@ Read the register by clicking on the Read button. Change the register by selecti
 
 Table 1. Configuration 1 Register Checkboxes
 
-|   BIT | NAME                     | STATE      | DESCRIPTION                                                                                                                                                         |
-|-------|--------------------------|------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     7 | STOP                     | Checked    | Places the MAX6698 in software standby mode.                                                                                                                        |
-|     7 | STOP                     | Unchecked* | Places the MAX6698 in operational mode.                                                                                                                             |
-|     6 | POR                      | Checked    | Resets all registers to their default values including the configuration 1 register. After selecting the POR checkbox, the checkbox returns to the unchecked state. |
-|     6 | POR                      | Unchecked* | Normal operation.                                                                                                                                                   |
-|     5 | SMB Timeout Disabled     | Checked    | Disables the SMBus timeout, as well as alert response, thus providing true I 2C compatibility.                                                                      |
-|     5 | SMB Timeout Disabled     | Unchecked* | Enables the SMBus timeout.                                                                                                                                          |
-|     4 | Remote 1 Fast Conversion | Checked    | Enables more frequent conversions on remote channel 1.                                                                                                              |
-|     4 | Remote 1 Fast Conversion | Unchecked* | Disables fast conversion.                                                                                                                                           |
-|     3 | Resistance Cancellation  | Checked    | The MAX6698 cancels series resistance in the remote channel 1 diode.                                                                                                |
-|     3 | Resistance Cancellation  | Unchecked* | Disables resistance cancellation.                                                                                                                                   |
-|     2 | Reserved                 | -          | Not used.                                                                                                                                                           |
-|     1 | Reserved                 | -          | Not used.                                                                                                                                                           |
-|     0 | Reserved                 | -          | Not used.                                                                                                                                                           |
+| BIT | NAME | STATE | DESCRIPTION |
+| - | - | - | - |
+| 7 | STOP | Checked | Places the MAX6698 in software standby mode. |
+| 7 | STOP | Unchecked* | Places the MAX6698 in operational mode. |
+| 6 | POR | Checked | Resets all registers to their default values including the configuration 1 register. After selecting the POR checkbox, the checkbox returns to the unchecked state. |
+| 6 | POR | Unchecked* | Normal operation. |
+| 5 | SMB Timeout Disabled | Checked | Disables the SMBus timeout, as well as alert response, thus providing true I 2C compatibility. |
+| 5 | SMB Timeout Disabled | Unchecked* | Enables the SMBus timeout. |
+| 4 | Remote 1 Fast Conversion | Checked | Enables more frequent conversions on remote channel 1. |
+| 4 | Remote 1 Fast Conversion | Unchecked* | Disables fast conversion. |
+| 3 | Resistance Cancellation | Checked | The MAX6698 cancels series resistance in the remote channel 1 diode. |
+| 3 | Resistance Cancellation | Unchecked* | Disables resistance cancellation. |
+| 2 | Reserved | - | Not used. |
+| 1 | Reserved | - | Not used. |
+| 0 | Reserved | - | Not used. |
 
 * POR state.
 
@@ -178,42 +178,42 @@ Table 1. Configuration 1 Register Checkboxes
 
 ## Table 2. Configuration 2 Register Checkboxes
 
-|   BIT | NAME                      | STATE      | DESCRIPTION                                  |
-|-------|---------------------------|------------|----------------------------------------------|
-|     7 | Reserved                  | -          | Not used.                                    |
-|     6 | Mask Local ALERT          | Checked    | Disables the local ALERT interrupt.          |
-|     6 | Mask Local ALERT          | Unchecked* | Enables the local ALERT interrupt.           |
-|     5 | Mask Thermistor 3 ALERT   | Checked    | Disables the thermistor 3 ALERT interrupt.   |
-|     5 | Mask Thermistor 3 ALERT   | Unchecked* | Enables the thermistor 3 ALERT interrupt.    |
-|     4 | Mask Thermistor 2 ALERT   | Checked    | Disables the thermistor 2 ALERT interrupt.   |
-|     4 | Mask Thermistor 2 ALERT   | Unchecked* | Enables the thermistor 2 ALERT interrupt.    |
-|     3 | Mask Thermistor 1 ALERT   | Checked    | Disables the thermistor 1 ALERT interrupt.   |
-|     3 | Mask Thermistor 1 ALERT   | Unchecked* | Enables the thermistor 1 ALERT interrupt.    |
-|     2 | Mask Remote-Diode 3 ALERT | Checked    | Disables the remote-diode 3 ALERT interrupt. |
-|     2 | Mask Remote-Diode 3 ALERT | Unchecked* | Enables the remote-diode 3 ALERT interrupt.  |
-|     1 | Mask Remote-Diode 2 ALERT | Checked    | Disables the remote-diode 2 ALERT interrupt. |
-|     1 | Mask Remote-Diode 2 ALERT | Unchecked* | Enables the remote-diode 2 ALERT interrupt.  |
-|     0 | Mask Remote-Diode 1 ALERT | Checked    | Disables the remote-diode 1 ALERT interrupt. |
-|     0 | Mask Remote-Diode 1 ALERT | Unchecked* | Enables the remote-diode 1 ALERT interrupt.  |
+| BIT | NAME | STATE | DESCRIPTION |
+| - | - | - | - |
+| 7 | Reserved | - | Not used. |
+| 6 | Mask Local ALERT | Checked | Disables the local ALERT interrupt. |
+| 6 | Mask Local ALERT | Unchecked* | Enables the local ALERT interrupt. |
+| 5 | Mask Thermistor 3 ALERT | Checked | Disables the thermistor 3 ALERT interrupt. |
+| 5 | Mask Thermistor 3 ALERT | Unchecked* | Enables the thermistor 3 ALERT interrupt. |
+| 4 | Mask Thermistor 2 ALERT | Checked | Disables the thermistor 2 ALERT interrupt. |
+| 4 | Mask Thermistor 2 ALERT | Unchecked* | Enables the thermistor 2 ALERT interrupt. |
+| 3 | Mask Thermistor 1 ALERT | Checked | Disables the thermistor 1 ALERT interrupt. |
+| 3 | Mask Thermistor 1 ALERT | Unchecked* | Enables the thermistor 1 ALERT interrupt. |
+| 2 | Mask Remote-Diode 3 ALERT | Checked | Disables the remote-diode 3 ALERT interrupt. |
+| 2 | Mask Remote-Diode 3 ALERT | Unchecked* | Enables the remote-diode 3 ALERT interrupt. |
+| 1 | Mask Remote-Diode 2 ALERT | Checked | Disables the remote-diode 2 ALERT interrupt. |
+| 1 | Mask Remote-Diode 2 ALERT | Unchecked* | Enables the remote-diode 2 ALERT interrupt. |
+| 0 | Mask Remote-Diode 1 ALERT | Checked | Disables the remote-diode 1 ALERT interrupt. |
+| 0 | Mask Remote-Diode 1 ALERT | Unchecked* | Enables the remote-diode 1 ALERT interrupt. |
 
 * POR state.
 
 ## Table 3. Configuration 3 Register Checkboxes
 
-|   BIT | NAME                         | STATE      | DESCRIPTION                                                   |
-|-------|------------------------------|------------|---------------------------------------------------------------|
-|     7 | Reserved                     | -          | Not used.                                                     |
-|     6 | Reserved                     | -          | Not used.                                                     |
-|     5 | Mask Thermistor 3 Overtemp   | Checked    | Prevents OVERT from being asserted by a thermistor 3 fault.   |
-|     5 | Mask Thermistor 3 Overtemp   | Unchecked* | Allows OVERT to be asserted by a thermistor 3 fault.          |
-|     4 | Mask Thermistor 2 Overtemp   | Checked    | Prevents OVERT from being asserted by a thermistor 2 fault.   |
-|     4 | Mask Thermistor 2 Overtemp   | Unchecked* | Allows OVERT to be asserted by a thermistor 1 fault.          |
-|     3 | Mask Thermistor 1 Overtemp   | Checked    | Prevents OVERT from being asserted by a thermistor 1 fault.   |
-|     3 | Mask Thermistor 1 Overtemp   | Unchecked* | Allows OVERT to be asserted by a thermistor 1 fault.          |
-|     2 | Reserved                     | -          | Not used.                                                     |
-|     1 | Reserved                     | -          | Not used.                                                     |
-|     0 | Mask Remote-Diode 1 Overtemp | Checked    | Prevents OVERT from being asserted by a remote-diode 1 fault. |
-|     0 | Mask Remote-Diode 1 Overtemp | Unchecked* | Allows OVERT to be asserted by a remote-diode 1 fault.        |
+| BIT | NAME | STATE | DESCRIPTION |
+| - | - | - | - |
+| 7 | Reserved | - | Not used. |
+| 6 | Reserved | - | Not used. |
+| 5 | Mask Thermistor 3 Overtemp | Checked | Prevents OVERT from being asserted by a thermistor 3 fault. |
+| 5 | Mask Thermistor 3 Overtemp | Unchecked* | Allows OVERT to be asserted by a thermistor 3 fault. |
+| 4 | Mask Thermistor 2 Overtemp | Checked | Prevents OVERT from being asserted by a thermistor 2 fault. |
+| 4 | Mask Thermistor 2 Overtemp | Unchecked* | Allows OVERT to be asserted by a thermistor 1 fault. |
+| 3 | Mask Thermistor 1 Overtemp | Checked | Prevents OVERT from being asserted by a thermistor 1 fault. |
+| 3 | Mask Thermistor 1 Overtemp | Unchecked* | Allows OVERT to be asserted by a thermistor 1 fault. |
+| 2 | Reserved | - | Not used. |
+| 1 | Reserved | - | Not used. |
+| 0 | Mask Remote-Diode 1 Overtemp | Checked | Prevents OVERT from being asserted by a remote-diode 1 fault. |
+| 0 | Mask Remote-Diode 1 Overtemp | Unchecked* | Allows OVERT to be asserted by a remote-diode 1 fault. |
 
 * POR state.
 
@@ -229,29 +229,29 @@ The status 1, 2, and 3 boxes display the critical and fault conditions that occu
 
 ## Table 4. Status 1 Register
 
-|   BIT | NAME                 | DESCRIPTION                                                                                          |
-|-------|----------------------|------------------------------------------------------------------------------------------------------|
-|     7 | Reserved             | Not used.                                                                                            |
-|     6 | Local ALERT          | The temperature of the MAX6698 is above the value set in the local ALERT limit register.             |
-|     5 | Thermistor 3 ALERT   | The voltage of thermistor 3 is above the value set in the thermistor 3 ALERT limit register.         |
-|     4 | Thermistor 2 ALERT   | The voltage of thermistor 2 is above the value set in the thermistor 2 ALERT limit register.         |
-|     3 | Thermistor 1 ALERT   | The voltage of thermistor 1 is above the value set in the thermistor 1 ALERT limit register.         |
-|     2 | Remote-Diode 3 ALERT | The temperature of remote-diode 3 is above the value set in the remote-diode 3 ALERT limit register. |
-|     1 | Remote-Diode 2 ALERT | The temperature of remote-diode 2 is above the value set in the remote-diode 2 ALERT limit register. |
-|     0 | Remote-Diode 1 ALERT | The temperature of remote-diode 1 is above the value set in the remote-diode 1 ALERT limit register. |
+| BIT | NAME | DESCRIPTION |
+| - | - | - |
+| 7 | Reserved | Not used. |
+| 6 | Local ALERT | The temperature of the MAX6698 is above the value set in the local ALERT limit register. |
+| 5 | Thermistor 3 ALERT | The voltage of thermistor 3 is above the value set in the thermistor 3 ALERT limit register. |
+| 4 | Thermistor 2 ALERT | The voltage of thermistor 2 is above the value set in the thermistor 2 ALERT limit register. |
+| 3 | Thermistor 1 ALERT | The voltage of thermistor 1 is above the value set in the thermistor 1 ALERT limit register. |
+| 2 | Remote-Diode 3 ALERT | The temperature of remote-diode 3 is above the value set in the remote-diode 3 ALERT limit register. |
+| 1 | Remote-Diode 2 ALERT | The temperature of remote-diode 2 is above the value set in the remote-diode 2 ALERT limit register. |
+| 0 | Remote-Diode 1 ALERT | The temperature of remote-diode 1 is above the value set in the remote-diode 1 ALERT limit register. |
 
 ## Table 5. Status 2 Register
 
-|   BIT | NAME                    | DESCRIPTION                                                                                                    |
-|-------|-------------------------|----------------------------------------------------------------------------------------------------------------|
-|     7 | Reserved                | Not used.                                                                                                      |
-|     6 | Reserved                | Not used.                                                                                                      |
-|     5 | Thermistor 3 Overtemp   | The voltage of thermistor 3 is above the value set in the thermistor 3 overtemperature limit register.         |
-|     4 | Thermistor 2 Overtemp   | The voltage of thermistor 2 is above the value set in the thermistor 2 overtemperature limit register.         |
-|     3 | Thermistor 1 Overtemp   | The voltage of thermistor 1 is above the value set in the thermistor 1 overtemperature limit register.         |
-|     2 | Reserved                | Not used.                                                                                                      |
-|     1 | Reserved                | Not used.                                                                                                      |
-|     0 | Remote-Diode 1 Overtemp | The temperature of remote-diode 1 is above the value set in the remote-diode 1 overtemperature limit register. |
+| BIT | NAME | DESCRIPTION |
+| - | - | - |
+| 7 | Reserved | Not used. |
+| 6 | Reserved | Not used. |
+| 5 | Thermistor 3 Overtemp | The voltage of thermistor 3 is above the value set in the thermistor 3 overtemperature limit register. |
+| 4 | Thermistor 2 Overtemp | The voltage of thermistor 2 is above the value set in the thermistor 2 overtemperature limit register. |
+| 3 | Thermistor 1 Overtemp | The voltage of thermistor 1 is above the value set in the thermistor 1 overtemperature limit register. |
+| 2 | Reserved | Not used. |
+| 1 | Reserved | Not used. |
+| 0 | Remote-Diode 1 Overtemp | The temperature of remote-diode 1 is above the value set in the remote-diode 1 overtemperature limit register. |
 
 <!-- image -->
 
@@ -265,16 +265,16 @@ Read the status by clicking on the Read Status button.
 
 ## Table 6. Status 3 Register
 
-|   BIT | NAME                 | DESCRIPTION                                       |
-|-------|----------------------|---------------------------------------------------|
-|     7 | Reserved             | Not used.                                         |
-|     6 | Reserved             | Not used.                                         |
-|     5 | Reserved             | Not used.                                         |
-|     4 | Reserved             | Not used.                                         |
-|     3 | Reserved             | Not used.                                         |
-|     2 | Remote-Diode 3 Fault | DXP3 and DXN3 are either shorted or open circuit. |
-|     1 | Remote-Diode 2 Fault | DXP2 and DXN2 are either shorted or open circuit. |
-|     0 | Remote-Diode 1 Fault | DXP1 and DXN1 are either shorted or open circuit. |
+| BIT | NAME | DESCRIPTION |
+| - | - | - |
+| 7 | Reserved | Not used. |
+| 6 | Reserved | Not used. |
+| 5 | Reserved | Not used. |
+| 4 | Reserved | Not used. |
+| 3 | Reserved | Not used. |
+| 2 | Remote-Diode 3 Fault | DXP3 and DXN3 are either shorted or open circuit. |
+| 1 | Remote-Diode 2 Fault | DXP2 and DXN2 are either shorted or open circuit. |
+| 0 | Remote-Diode 1 Fault | DXP1 and DXN1 are either shorted or open circuit. |
 
 ## Alert
 

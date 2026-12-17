@@ -17,43 +17,43 @@ The MAX4885AE evaluation kit (EV kit) is a fully assembled and tested circuit bo
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX4885AEEVKIT+ | EV Kit |
 
 ## Component List
 
 * EP = Exposed pad.
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                                            |
-|-----------------------------|-------|------------------------------------------------------------------------|
-| C1, C3, C5, C7, C9, C11-C14 |     9 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
-| C2, C4, C6, C8, C10         |     5 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
-| D1, D2, D3                  |     3 | 40V, 500mA Schottky diodes (SOT563) Central Semi CMLSH05-4+            |
-| D4, D5, D6                  |     3 | Red LEDs (0603)                                                        |
-| JU1, JU2, JU3               |     3 | 3-pin headers                                                          |
-| JU4-JU7                     |     4 | 2-headers                                                              |
-| Q1, Q2                      |     2 | n-channel FETs (SOT23) Fairchild FDV303N                               |
-| R1                          |     1 | 300 I Q 5% resistor (0603)                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C5, C7, C9, C11-C14 | 9 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C2, C4, C6, C8, C10 | 5 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
+| D1, D2, D3 | 3 | 40V, 500mA Schottky diodes (SOT563) Central Semi CMLSH05-4+ |
+| D4, D5, D6 | 3 | Red LEDs (0603) |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| JU4-JU7 | 4 | 2-headers |
+| Q1, Q2 | 2 | n-channel FETs (SOT23) Fairchild FDV303N |
+| R1 | 1 | 300 I Q 5% resistor (0603) |
 
-| DESIGNATION              |   QTY | DESCRIPTION                                       |
-|--------------------------|-------|---------------------------------------------------|
-| R2, R4                   |     2 | 51k I Q 5% resistors (0603)                       |
-| R3, R5                   |     2 | 270 I Q 5% resistors (0603)                       |
-| TP1, TP3, TP5, TP7, TP30 |     5 | Red multipurpose test points                      |
-| TP2, TP4, TP6, TP8, TP31 |     5 | Black multipurpose test points                    |
-| TP9-TP29                 |    21 | Red miniature test points                         |
-| U1                       |     1 | VGA multiplexer (28 TQFN-EP*) Maxim MAX4885AEETI+ |
-| VGA0, VGA1, VGA2         |     3 | 15-pin VGA, HD sub-D female connectors            |
-| -                        |     7 | Shunts                                            |
-| -                        |     1 | PCB: MAX4885AE EVALUATION KIT+                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2, R4 | 2 | 51k I Q 5% resistors (0603) |
+| R3, R5 | 2 | 270 I Q 5% resistors (0603) |
+| TP1, TP3, TP5, TP7, TP30 | 5 | Red multipurpose test points |
+| TP2, TP4, TP6, TP8, TP31 | 5 | Black multipurpose test points |
+| TP9-TP29 | 21 | Red miniature test points |
+| U1 | 1 | VGA multiplexer (28 TQFN-EP*) Maxim MAX4885AEETI+ |
+| VGA0, VGA1, VGA2 | 3 | 15-pin VGA, HD sub-D female connectors |
+| - | 7 | Shunts |
+| - | 1 | PCB: MAX4885AE EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLER                                | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Central Semiconductor                  | 631-435-1110 | www.centralsemi.com         |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
+| SUPPLER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX4885AE when contacting these component suppliers.
@@ -95,18 +95,18 @@ The MAX4885AE EV kit is a fully assembled and tested circuit board that contains
 
 ## Table 1. MAX4885AE EV Kit Jumper Descriptions (JU1-JU7)
 
-| JUMPER        | SHUNT POSITION   | DESCRIPTION                                                                               |
-|---------------|------------------|-------------------------------------------------------------------------------------------|
-| JU1           | 1-2*             | VL is powered by on-board 5V power                                                        |
-| JU1           | 2-3              | VL is powered externally by applying a voltage to EXTVCL (TP30)                           |
-| JU2           | 1-2              | SEL2 input: Monitor data lines (SCL and SDA) are connected to VGA2 data lines             |
-| JU2           | 2-3*             | SEL2 input: Monitor data lines (SCL and SDA) are connected to VGA1 data lines             |
-| JU3           | 1-2              | SEL1 input: Monitor video lines (R, G, B, H, V) are connected to VGA2 data lines          |
-| JU3           | 2-3*             | SEL1 input: Monitor video lines (R, G, B, H, V) are connected to VGA1 data lines          |
-| JU4, JU5, JU6 | 1-2*             | Connects a red LED from the VGA power line for a visual display of the connections        |
-| JU4, JU5, JU6 | Open             | Disconnects red LED from VGA power                                                        |
-| JU7           | 1-2              | Connects SEL1 to SEL2; when the jumper is in this position, use one jumper for JU2 or JU3 |
-| JU7           | Open*            | Does not connect SEL1 to SEL2; jumpers must be placed on JU2 and JU3                      |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | VL is powered by on-board 5V power |
+| JU1 | 2-3 | VL is powered externally by applying a voltage to EXTVCL (TP30) |
+| JU2 | 1-2 | SEL2 input: Monitor data lines (SCL and SDA) are connected to VGA2 data lines |
+| JU2 | 2-3* | SEL2 input: Monitor data lines (SCL and SDA) are connected to VGA1 data lines |
+| JU3 | 1-2 | SEL1 input: Monitor video lines (R, G, B, H, V) are connected to VGA2 data lines |
+| JU3 | 2-3* | SEL1 input: Monitor video lines (R, G, B, H, V) are connected to VGA1 data lines |
+| JU4, JU5, JU6 | 1-2* | Connects a red LED from the VGA power line for a visual display of the connections |
+| JU4, JU5, JU6 | Open | Disconnects red LED from VGA power |
+| JU7 | 1-2 | Connects SEL1 to SEL2; when the jumper is in this position, use one jumper for JU2 or JU3 |
+| JU7 | Open* | Does not connect SEL1 to SEL2; jumpers must be placed on JU2 and JU3 |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -7,24 +7,24 @@ The MAX7474 EV kit operates from a single 5V DC power supply. The EV kit accepts
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE         |
-|-----------------------|--------------|-----------------|
-| AVX Corp.             | 843-946-0238 | www.avxcorp.com |
-| KEMET Corp.           | 864-963-6300 | www.kemet.com   |
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com  |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corp. | 843-946-0238 | www.avxcorp.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
 
 Note: Indicate that you are using the MAX7474 when contacting these component suppliers.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                        |
-|---------------|-------|------------------------------------------------------------------------------------|
-| BP_LVL, VOUT  |     2 | 75 Ω BNC PCB-mount connectors                                                      |
-| C1, C2        |     2 | 1µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J105K                 |
-| C3, C6        |     2 | 0.1µF ±10%, 16V X7R, ceramic capacitors (0603) Murata GRM188R71C104K               |
-| C4, C5        |     2 | 0.022µF ±10%, 50V X7R, ceramic capacitors (0603) Murata GRM188R71H223K             |
-| C7            |     1 | 470µF ±20%, 6.3V tantalum capacitor (D Case) AVX TAJD477M006R KEMET T491D477M006AT |
-| GND           |     1 | PC test point, black                                                               |
-| J1            |     1 | 3-pin header                                                                       |
-| JU1, JU2, JU3 |     3 | 3-pin headers                                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| BP_LVL, VOUT | 2 | 75 Ω BNC PCB-mount connectors |
+| C1, C2 | 2 | 1µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J105K |
+| C3, C6 | 2 | 0.1µF ±10%, 16V X7R, ceramic capacitors (0603) Murata GRM188R71C104K |
+| C4, C5 | 2 | 0.022µF ±10%, 50V X7R, ceramic capacitors (0603) Murata GRM188R71H223K |
+| C7 | 1 | 470µF ±20%, 6.3V tantalum capacitor (D Case) AVX TAJD477M006R KEMET T491D477M006AT |
+| GND | 1 | PC test point, black |
+| J1 | 1 | 3-pin header |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
 
 <!-- image -->
 
@@ -43,25 +43,25 @@ Note: Indicate that you are using the MAX7474 when contacting these component su
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX7474EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|
-| JU4           |     1 | 2-pin header                                                          |
-| R1, R2        |     2 | 49.9 Ω ±1% resistors (0603)                                           |
-| R3            |     1 | 0 Ω ±5% resistor (0603)                                               |
-| R4            |     1 | 10k Ω ±10%, 3/8in square 19-turn cermet trimmer                       |
-| U1            |     1 | Twisted-pair adaptive video equalizer (16-pin SSOP) Maxim MAX7474EAE+ |
-| U2            |     1 | Low-power voltage reference (5-pin SOT23) Maxim MAX6037AAUK25+        |
-| VIN           |     1 | RJ-45 black through-hole connector, 8P-8C                             |
-| V_INN         |     1 | PC test point, white                                                  |
-| V_INP         |     1 | PC test point, red                                                    |
-| -             |     4 | Shunts                                                                |
-| -             |     1 | PCB: MAX7474 Evaluation Kit+                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU4 | 1 | 2-pin header |
+| R1, R2 | 2 | 49.9 Ω ±1% resistors (0603) |
+| R3 | 1 | 0 Ω ±5% resistor (0603) |
+| R4 | 1 | 10k Ω ±10%, 3/8in square 19-turn cermet trimmer |
+| U1 | 1 | Twisted-pair adaptive video equalizer (16-pin SSOP) Maxim MAX7474EAE+ |
+| U2 | 1 | Low-power voltage reference (5-pin SOT23) Maxim MAX6037AAUK25+ |
+| VIN | 1 | RJ-45 black through-hole connector, 8P-8C |
+| V_INN | 1 | PC test point, white |
+| V_INP | 1 | PC test point, red |
+| - | 4 | Shunts |
+| - | 1 | PCB: MAX7474 Evaluation Kit+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 
@@ -115,13 +115,13 @@ The MAX7474 EV kit provides an option to set the fixed equalization level for th
 
 ## Table 1. JU1 and JU2 Jumper Selection (FEQ0, FEQ1)
 
-| SHUNT POSITION   | SHUNT POSITION   |   EQUALIZATION LEVEL (dB) | COMPENSATED CABLE   |
-|------------------|------------------|---------------------------|---------------------|
-| JU2 (FEQ1)       | JU1 (FEQ0)       |                           | LENGTH (m)          |
-| 2-3 (low)        | 2-3 (low)        |                         0 | 0 to 75             |
-| 2-3 (low)        | 1-2 (high)       |                      +4.5 | 75 to 225           |
-| 1-2* (high)      | 2-3* (low)       |                     +10.5 | ≥ 225               |
-| 1-2 (high)       | 1-2 (high)       |                     +10.5 | ≥ 225               |
+| SHUNT POSITION | SHUNT POSITION | EQUALIZATION LEVEL (dB) | COMPENSATED CABLE |
+| - | - | - | - |
+| JU2 (FEQ1) | JU1 (FEQ0) |  | LENGTH (m) |
+| 2-3 (low) | 2-3 (low) | 0 | 0 to 75 |
+| 2-3 (low) | 1-2 (high) | +4.5 | 75 to 225 |
+| 1-2* (high) | 2-3* (low) | +10.5 | ≥ 225 |
+| 1-2 (high) | 1-2 (high) | +10.5 | ≥ 225 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -133,10 +133,10 @@ The MAX7474 EV kit provides an option to set the back-porch DC level for the vid
 
 Table 2. JU3 Jumper Selection (BPLVL)
 
-| SHUNT POSITION   | MAX7474 BPLVL PIN                                               | BACK-PORCH DC LEVEL                 |
-|------------------|-----------------------------------------------------------------|-------------------------------------|
-| 1-2*             | Connected to U2, pin 5 (through potentiometer R4; 1.4V default) | 0 to 2.5V (set by potentiometer R4) |
-| 2-3              | Connected to BP_LVL BNC connector                               | External reference source           |
+| SHUNT POSITION | MAX7474 BPLVL PIN | BACK-PORCH DC LEVEL |
+| - | - | - |
+| 1-2* | Connected to U2, pin 5 (through potentiometer R4; 1.4V default) | 0 to 2.5V (set by potentiometer R4) |
+| 2-3 | Connected to BP_LVL BNC connector | External reference source |
 
 ## Output Coupling (VOUT)
 
@@ -144,10 +144,10 @@ The MAX7474 EV kit provides an option to select the output coupling of the video
 
 Table 3. JU4 Jumper Selection (VOUT)
 
-| SHUNT POSITION   | MAX7474 OUTPUT   |
-|------------------|------------------|
-| Installed        | DC-coupled       |
-| Not installed*   | AC-coupled       |
+| SHUNT POSITION | MAX7474 OUTPUT |
+| - | - |
+| Installed | DC-coupled |
+| Not installed* | AC-coupled |
 
 <!-- image -->
 
@@ -159,11 +159,11 @@ The MAX7474 EV kit provides an RJ-45 connector to accept a differential video in
 
 Table 4. RJ-45 Connector Pin Configuration (VIN)
 
-| RJ-45 (VIN) PIN   | SIGNAL        |
-|-------------------|---------------|
-| 1-6               | No connection |
-| 7                 | V_INN         |
-| 8                 | V_INP         |
+| RJ-45 (VIN) PIN | SIGNAL |
+| - | - |
+| 1-6 | No connection |
+| 7 | V_INN |
+| 8 | V_INP |
 
 ## Header J1 (LOB, LOS)
 
@@ -171,13 +171,13 @@ The MAX7474 EV kit provides a 3-pin header to access the LOB and LOS status outp
 
 Table 5. Header J1 Pinout (LOB, LOS, GND)
 
-|   HEADER J1 PIN | SIGNAL LEVEL   | FUNCTION             |
-|-----------------|----------------|----------------------|
-|               1 | LOB = high     | No color burst       |
-|               1 | LOB = low      | Color burst detected |
-|               2 | LOS = high     | No sync signal       |
-|               2 | LOS = low      | Sync signal detected |
-|               3 | GND            | GND                  |
+| HEADER J1 PIN | SIGNAL LEVEL | FUNCTION |
+| - | - | - |
+| 1 | LOB = high | No color burst |
+| 1 | LOB = low | Color burst detected |
+| 2 | LOS = high | No sync signal |
+| 2 | LOS = low | Sync signal detected |
+| 3 | GND | GND |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

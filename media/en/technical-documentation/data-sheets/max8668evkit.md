@@ -3,14 +3,14 @@
 
 The MAX8668 evaluation kit (EV kit) is a fully assembled and tested printed-circuit board (PCB) for evaluating the MAX8668 dual step-down DC-DC converter with dual LDOs. The MAX8668 EV kit operates from a 2.6V to  5.5V  supply  and  provides  a  600mA step-down output, a 1200mA step-down output, and two 300mA LDO outputs. The EV kit comes with the MAX8668ETEA+ installed,  providing  two  adjustable  step-down outputs and two 2.8V preset LDO outputs. The adjustable output voltages for the two step-down converters are set to 1.2V (OUT1) and 1.8V (OUT2), and can be adjusted from 0.6V to 3.3V by changing resistors on the board. The MAX8668 EV kit can also be used to evaluate any version of the MAX8667 (preset step-down/preset LDO) or MAX8668 (adjustable step-down/preset LDO). Refer to the Selector Guide in the MAX8667/MAX8668 IC data sheet for a list of available preset output voltages.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                             |
-|---------------|-------|-----------------------------------------------------------------------------------------|
-| C1            |     1 | 0.01µF ±10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E103K Murata GRM155R71E103KA |
-| C2            |     1 | 10µF ±10%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106K                         |
-| C3, C7        |     2 | 4.7µF ±10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475K                       |
-| C4            |     1 | 68pF, 50V C0G ceramic capacitor (0402) TDK C1005C0G1H680J Murata GRM1555C1H680J         |
-| C5            |     1 | 27pF, 50V C0G ceramic capacitor (0402) TDK C1005C0G1H270J Murata GRM1555C1H270J         |
-| C6            |     1 | 2.2µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225K                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.01µF ±10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E103K Murata GRM155R71E103KA |
+| C2 | 1 | 10µF ±10%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106K |
+| C3, C7 | 2 | 4.7µF ±10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475K |
+| C4 | 1 | 68pF, 50V C0G ceramic capacitor (0402) TDK C1005C0G1H680J Murata GRM1555C1H680J |
+| C5 | 1 | 27pF, 50V C0G ceramic capacitor (0402) TDK C1005C0G1H270J Murata GRM1555C1H270J |
+| C6 | 1 | 2.2µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225K |
 
 <!-- image -->
 
@@ -24,26 +24,26 @@ The MAX8668 evaluation kit (EV kit) is a fully assembled and tested printed-circ
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8668EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C8, C9        |     2 | 4.7µF ±10%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A475K Murata GRM21BR61A475K |
-| C10           |     1 | 56pF, 50V C0G ceramic capacitor (0402) TDK C1005C0G1H560J Murata GRM1555C1H560J        |
-| JU1-JU5       |     5 | 3-pin headers                                                                          |
-| L1            |     1 | 2.2µH inductor Murata LQH32CN2R2M53                                                    |
-| L2            |     1 | 2.3µH inductor Sumida CDRH4D22-2R3                                                     |
-| R1, R6        |     2 | 200k Ω ±1% resistors (0402)                                                            |
-| R2, R4        |     2 | 100k Ω ±1% resistors (0402)                                                            |
-| R3, R5        |     2 | 402k Ω ±1% resistors (0402)                                                            |
-| TP1, TP2      |     0 | Not installed, test points                                                             |
-| U1            |     1 | MAX8668ETEA+ (16-pin Thin QFN, 3mm x 3mm)                                              |
-| -             |     5 | Shunts, 2 positions                                                                    |
-| -             |     1 | PCB: MAX8668 Evaluation Kit+                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C8, C9 | 2 | 4.7µF ±10%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A475K Murata GRM21BR61A475K |
+| C10 | 1 | 56pF, 50V C0G ceramic capacitor (0402) TDK C1005C0G1H560J Murata GRM1555C1H560J |
+| JU1-JU5 | 5 | 3-pin headers |
+| L1 | 1 | 2.2µH inductor Murata LQH32CN2R2M53 |
+| L2 | 1 | 2.3µH inductor Sumida CDRH4D22-2R3 |
+| R1, R6 | 2 | 200k Ω ±1% resistors (0402) |
+| R2, R4 | 2 | 100k Ω ±1% resistors (0402) |
+| R3, R5 | 2 | 402k Ω ±1% resistors (0402) |
+| TP1, TP2 | 0 | Not installed, test points |
+| U1 | 1 | MAX8668ETEA+ (16-pin Thin QFN, 3mm x 3mm) |
+| - | 5 | Shunts, 2 positions |
+| - | 1 | PCB: MAX8668 Evaluation Kit+ |
 
 ## MAX8668 Evaluation Kit
 
@@ -71,12 +71,12 @@ The MAX8668 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Table 1. Default Output Voltages and Maximum Load Current
 
-| OUTPUT   | CONVERTER TYPE   |   DEFAULT VOLTAGE (V) |   MAXIMUM LOAD CURRENT (mA) |
-|----------|------------------|-----------------------|-----------------------------|
-| OUT1     | Step-down        |                   1.2 |                         600 |
-| OUT2     | Step-down        |                   1.8 |                        1200 |
-| OUT3     | LDO              |                   2.8 |                         300 |
-| OUT4     | LDO              |                   2.8 |                         300 |
+| OUTPUT | CONVERTER TYPE | DEFAULT VOLTAGE (V) | MAXIMUM LOAD CURRENT (mA) |
+| - | - | - | - |
+| OUT1 | Step-down | 1.2 | 600 |
+| OUT2 | Step-down | 1.8 | 1200 |
+| OUT3 | LDO | 2.8 | 300 |
+| OUT4 | LDO | 2.8 | 300 |
 
 ## Detailed Description
 
@@ -102,19 +102,19 @@ The MAX8667 has factory-preset output voltages for both the step-down converters
 
 Table 2. Jumper Functions
 
-| JUMPER   | POSITION   | FUNCTION                                                                     |
-|----------|------------|------------------------------------------------------------------------------|
-| JU1      | 1-2        | Disable OUT1                                                                 |
-| JU1      | 2-3        | Enable OUT1                                                                  |
-| JU2      | 1-2        | Disable OUT2                                                                 |
-| JU2      | 2-3        | Enable OUT2                                                                  |
-| JU3      | 1-2        | Disable OUT3                                                                 |
-| JU3      | 2-3        | Enable OUT3                                                                  |
-| JU4      | 1-2        | Disable OUT4                                                                 |
-| JU4      | 2-3        | Enable OUT4                                                                  |
-| JU5      | 1-2        | LDOs are powered from OUT2                                                   |
-| JU5      | 2-3        | LDOs are powered from IN12                                                   |
-| JU5      | Open       | LDOs are powered from IN34 (external voltage supply between 1.7V to V IN12 ) |
+| JUMPER | POSITION | FUNCTION |
+| - | - | - |
+| JU1 | 1-2 | Disable OUT1 |
+| JU1 | 2-3 | Enable OUT1 |
+| JU2 | 1-2 | Disable OUT2 |
+| JU2 | 2-3 | Enable OUT2 |
+| JU3 | 1-2 | Disable OUT3 |
+| JU3 | 2-3 | Enable OUT3 |
+| JU4 | 1-2 | Disable OUT4 |
+| JU4 | 2-3 | Enable OUT4 |
+| JU5 | 1-2 | LDOs are powered from OUT2 |
+| JU5 | 2-3 | LDOs are powered from IN12 |
+| JU5 | Open | LDOs are powered from IN34 (external voltage supply between 1.7V to V IN12 ) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

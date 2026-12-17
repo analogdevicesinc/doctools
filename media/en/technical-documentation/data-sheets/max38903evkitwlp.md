@@ -18,11 +18,11 @@ The  MAX38903  wafer-level  package  (WLP)  evaluation kit  (EV  kit)  evaluates
 
 ## MAX38903 WLP EV Kit Files
 
-| FILE                           | DECRIPTION              |
-|--------------------------------|-------------------------|
-| MAX38903 WLP EV Kit BOM        | EV Kit Bill of Material |
-| MAX38903 WLP EV Kit PCB Layout | EV Kit Layout           |
-| MAX38903 WLP EV Kit Schematic  | EV Kit Schematic        |
+| FILE | DECRIPTION |
+| - | - |
+| MAX38903 WLP EV Kit BOM | EV Kit Bill of Material |
+| MAX38903 WLP EV Kit PCB Layout | EV Kit Layout |
+| MAX38903 WLP EV Kit Schematic | EV Kit Schematic |
 
 Ordering Information appears at end of data sheet.
 
@@ -61,10 +61,10 @@ The  MAX38903  WLP  EV  kit  operates  over  an  input range  of  1.7V  to  5.5V
 
 ## Component Suppliers
 
-| SUPPLIER                                | WEBSITE            |
-|-----------------------------------------|--------------------|
-| Murata/TOKO                             | www.murata.com     |
-| TDK                                     | www.tdk.com        |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata/TOKO | www.murata.com |
+| TDK | www.tdk.com |
 | Samsung Electro-Mechanics America. Inc. | www.samsungsem.com |
 
 Note: Indicate that you are using the MAX38903C/D when contacting these component suppliers.
@@ -81,17 +81,17 @@ The EV Kit can evaluate the MAX38903D after IC (U1) replacement.  The  MAX38903D
 
 ## Table 1. EN on MAX38903C/D (JU1)
 
-| JU1 SHUNT POSITION   | DESCRIPTION         |
-|----------------------|---------------------|
-| 1-2*                 | Enabled. EN = IN1   |
-| 2-3                  | Disabled. EN = GND1 |
+| JU1 SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2* | Enabled. EN = IN1 |
+| 2-3 | Disabled. EN = GND1 |
 
 * Default position.
 
 ## Ordering Information
 
-| PART              | TYPE   |
-|-------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX38903EVKIT#WLP | EV Kit |
 
 # Denotes RoHS compliant.
@@ -100,24 +100,24 @@ The EV Kit can evaluate the MAX38903D after IC (U1) replacement.  The  MAX38903D
 
 ## MAX38903 WLP EV Bill of Materials
 
-| ITEM REF_ DES     | DNI/ DNP   | QTY MFG PART #                                                               | MFG                              | VALUE           | DESCRIPTION                                                                                                                                              |
-|-------------------|------------|------------------------------------------------------------------------------|----------------------------------|-----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1 C1              | -          | 1 C0603C473K5RAC; GRM188R71H473KA61; GCM188R71H473KA55; CGA3E2X7R1H473K080AA | KEMET; MURATA; MURATA;TDK        | 0.047UF         | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.047UF; 50V; TOL=10%; MODEL=X7R; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                  |
-| 2 C2, C3          | -          | 2 CL10B106MQ8NRN                                                             | SAMSUNG ELECTRONICS              | 10UF            | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 6.3V; TOL=20%; MODEL=CL SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R                                              |
-| 3 GND1, IN1, OUT1 | -          | 3 108-0740-001                                                               | EMERSON NETWORK POWER            | 108-0740-001    | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN                                                                                                 |
-| 4 JU1             | -          | 1 PEC03SAAN                                                                  | SULLINS                          | PEC03SAAN       | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                                                |
-| 5 R1              | -          | 1 CRCW0603909KFK                                                             | VISHAY DALE                      | 909K            | RESISTOR; 0603; 909K OHM; 1%; 100PPM; 0.1W; THICK FILM                                                                                                   |
-| 6 R2              | -          | 1 CRCW06032003FK                                                             | VISHAY DALE                      | 200K            | RESISTOR; 0603; 200K; 1%; 100PPM; 0.10W; THICK FILM                                                                                                      |
-| 7 SU1             | -          | 1 STC02SYAN                                                                  | SULLINS ELECTRONICS CORP.        | STC02SYAN       | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL                                  |
-| 8 TP4, TP5        | -          | 2 131-4353-00                                                                | TEKTRONICS                       | 131-4353-00     | CONNECTOR;WIREMOUNT;CIRCUITBOARDTESTPOINTMINIATUREPROBE;STRAIGHT;4PINS TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR |
-| 9 TP_GND1         | -          | 1                                                                            | 5001 KEYSTONE                    | N/A             | BRONZE WIRE SILVER PLATE FINISH; RED; PHOSPHOR                                                                                                           |
-| 10 TP_OUT1        | -          | 1                                                                            | 5000 KEYSTONE                    | N/A             | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BRONZE WIRE SILVER PLATE FINISH;                                                       |
-| 11 U1             | -          | 1 MAX38903CANL+                                                              | MAXIM                            | MAX38903CAN L+  | EVKIT PART-IC; PKG. CODE: N91D1-1; PKG. OUTLINE NO.: 21-100257                                                                                           |
-| 12 PCB            | -          | 1 MAX38903WLP                                                                | MAXIM                            | PCB             | PCB:MAX38903WLP                                                                                                                                          |
-| 13 BUMP1- BUMP4   | DNI        | 4 SJ-5003(BLACK)                                                             | 3M ELECTRONIC SOLUTIONS DIVISION | SJ- 5003(BLACK) | BUMPER; BLACK-HEMISPHERICAL SHAPE EVKIT EH0231; 0.44D/0.2BH; RESILIENT ELASTOMER POLYURETHANE                                                            |
-| 14 C4             | DNP        | 0 N/A                                                                        | N/A                              | OPEN            | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                                                                                                                 |
-| 15 R3             | DNP        | 0 N/A                                                                        | N/A                              | SHORT           | PACKAGE OUTLINE 0603 RESISTOR                                                                                                                            |
-| TOTAL             |            | 20                                                                           |                                  |                 |                                                                                                                                                          |
+| ITEM REF_ DES | DNI/ DNP | QTY MFG PART # | MFG | VALUE | DESCRIPTION |
+| - | - | - | - | - | - |
+| 1 C1 | - | 1 C0603C473K5RAC; GRM188R71H473KA61; GCM188R71H473KA55; CGA3E2X7R1H473K080AA | KEMET; MURATA; MURATA;TDK | 0.047UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.047UF; 50V; TOL=10%; MODEL=X7R; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 2 C2, C3 | - | 2 CL10B106MQ8NRN | SAMSUNG ELECTRONICS | 10UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 6.3V; TOL=20%; MODEL=CL SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 3 GND1, IN1, OUT1 | - | 3 108-0740-001 | EMERSON NETWORK POWER | 108-0740-001 | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN |
+| 4 JU1 | - | 1 PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 5 R1 | - | 1 CRCW0603909KFK | VISHAY DALE | 909K | RESISTOR; 0603; 909K OHM; 1%; 100PPM; 0.1W; THICK FILM |
+| 6 R2 | - | 1 CRCW06032003FK | VISHAY DALE | 200K | RESISTOR; 0603; 200K; 1%; 100PPM; 0.10W; THICK FILM |
+| 7 SU1 | - | 1 STC02SYAN | SULLINS ELECTRONICS CORP. | STC02SYAN | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
+| 8 TP4, TP5 | - | 2 131-4353-00 | TEKTRONICS | 131-4353-00 | CONNECTOR;WIREMOUNT;CIRCUITBOARDTESTPOINTMINIATUREPROBE;STRAIGHT;4PINS TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR |
+| 9 TP_GND1 | - | 1 | 5001 KEYSTONE | N/A | BRONZE WIRE SILVER PLATE FINISH; RED; PHOSPHOR |
+| 10 TP_OUT1 | - | 1 | 5000 KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BRONZE WIRE SILVER PLATE FINISH; |
+| 11 U1 | - | 1 MAX38903CANL+ | MAXIM | MAX38903CAN L+ | EVKIT PART-IC; PKG. CODE: N91D1-1; PKG. OUTLINE NO.: 21-100257 |
+| 12 PCB | - | 1 MAX38903WLP | MAXIM | PCB | PCB:MAX38903WLP |
+| 13 BUMP1- BUMP4 | DNI | 4 SJ-5003(BLACK) | 3M ELECTRONIC SOLUTIONS DIVISION | SJ- 5003(BLACK) | BUMPER; BLACK-HEMISPHERICAL SHAPE EVKIT EH0231; 0.44D/0.2BH; RESILIENT ELASTOMER POLYURETHANE |
+| 14 C4 | DNP | 0 N/A | N/A | OPEN | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR |
+| 15 R3 | DNP | 0 N/A | N/A | SHORT | PACKAGE OUTLINE 0603 RESISTOR |
+| TOTAL |  | 20 |  |  |  |
 
 NOTE: DNI--&gt; DO NOT INSTALL(PACKOUT) ; DNP--&gt; DO NOT PROCURE
 
@@ -151,9 +151,9 @@ MAX38903 WLP EV-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 12/18           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

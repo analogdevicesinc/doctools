@@ -40,9 +40,9 @@ SMBus is a trademark of Intel Corp.
 
 ## Ordering Information
 
-| PART               | TYPE      |
-|--------------------|-----------|
-| MAX17088EVKIT +    | EV Kit    |
+| PART | TYPE |
+| - | - |
+| MAX17088EVKIT + | EV Kit |
 | MAX17088EVCMAXQU + | EV System |
 
 +Denotes lead(Pb)-free and RoHS compliant.
@@ -51,12 +51,12 @@ Note: The Maxim command module (CMAXQUSB) is required when using the MAX17088 EV
 
 ## Component List
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                                             |
-|------------------------|-------|-----------------------------------------------------------------------------------------|
-| C1                     |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J106M                         |
-| C2, C18, C19, C20, C24 |     0 | Not installed, ceramic capacitors (0603)                                                |
-| C3                     |     1 | 68pF±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H680J TDK C1608C0G1H680J      |
-| C4                     |     1 | 0.047µF ±10%, 50V X5R ceramic capacitor (0603) Murata GRM188R71H473K TDK C1608X7R1H473K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J106M |
+| C2, C18, C19, C20, C24 | 0 | Not installed, ceramic capacitors (0603) |
+| C3 | 1 | 68pF±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H680J TDK C1608C0G1H680J |
+| C4 | 1 | 0.047µF ±10%, 50V X5R ceramic capacitor (0603) Murata GRM188R71H473K TDK C1608X7R1H473K |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 
@@ -68,49 +68,49 @@ Features
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                          |
-|---------------|-------|----------------------------------------------------------------------------------------------------------------------|
-| C5            |     1 | 0.22µF ±20%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C224M                                                     |
-| C6, C7        |     2 | 1µF ±20%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105M                                                       |
-| C8-C16        |     9 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K                                                     |
-| C17           |     0 | Not installed, electrolytic capacitor (6.3mm x 5mm)                                                                  |
-| C21, C22      |     2 | 4.7µF ±10%, 16V X5R ceramic capacitors (1206) Murata GRM319R61C475kA88D TDK C3216X5R1C475K                           |
-| C23           |     0 | Not installed, ceramic capacitor (1206)                                                                              |
-| D1            |     1 | 1A, 30V Schottky diode (S-Flat) Central Semi CMMSH1-40 Nihon EP10QY03 Toshiba CRS02(TE85L)                           |
-| D2-D5         |     4 | 200mA, 100V dual diodes (SOT23) Fairchild MMBD4148SE (Top Mark: D4) Central Semi CMPD7000, lead free (Top Mark: C5C) |
-| J1            |     1 | Dual-row (2 x 10) right-angle receptacle                                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C5 | 1 | 0.22µF ±20%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C224M |
+| C6, C7 | 2 | 1µF ±20%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105M |
+| C8-C16 | 9 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K |
+| C17 | 0 | Not installed, electrolytic capacitor (6.3mm x 5mm) |
+| C21, C22 | 2 | 4.7µF ±10%, 16V X5R ceramic capacitors (1206) Murata GRM319R61C475kA88D TDK C3216X5R1C475K |
+| C23 | 0 | Not installed, ceramic capacitor (1206) |
+| D1 | 1 | 1A, 30V Schottky diode (S-Flat) Central Semi CMMSH1-40 Nihon EP10QY03 Toshiba CRS02(TE85L) |
+| D2-D5 | 4 | 200mA, 100V dual diodes (SOT23) Fairchild MMBD4148SE (Top Mark: D4) Central Semi CMPD7000, lead free (Top Mark: C5C) |
+| J1 | 1 | Dual-row (2 x 10) right-angle receptacle |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                          |
-|---------------|-------|------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1, JU2      |     2 | 2-pin headers                                                                                                                                        |
-| L1            |     1 | Low-profile 4.7µH, 1.7A inductor (1.5mm max height) Würth S07100060 or low-profile 5.1µH, 1.5A inductor (1.5mm max height) Sumida CDRH5D14HPNP-5R1NC |
-| OECON         |     0 | Not installed, test point                                                                                                                            |
-| R1, R6, R7    |     3 | 200k Ω ±1% resistors (0603)                                                                                                                          |
-| R2            |     1 | 36.5k Ω ±1% resistor (0603)                                                                                                                          |
-| R3            |     1 | 100k Ω ±1% resistor (0603)                                                                                                                           |
-| R4            |     1 | 10 Ω ±5% resistor (0603)                                                                                                                             |
-| R5, R15       |     2 | 100k Ω ±5% resistors (0603)                                                                                                                          |
-| R8            |     1 | 24.9k Ω ±1% resistor (0805)                                                                                                                          |
-| R9            |     1 | 20k Ω ±5% resistor (0603)                                                                                                                            |
-| R10, R11      |     2 | 200 Ω ±5% resistors (0603)                                                                                                                           |
-| R12, R13, R14 |     3 | 10k Ω ±5% resistors (0603)                                                                                                                           |
-| R16           |     0 | Not installed, resistor-short (PC trace) (0603)                                                                                                      |
-| U1            |     1 | Internal-switch boost regulator (36 TQFN-EP*) Maxim MAX17088ETX+                                                                                     |
-| -             |     2 | Shunts                                                                                                                                               |
-| -             |     1 | PCB: MAX17088 EVALUATION KIT+                                                                                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2 | 2 | 2-pin headers |
+| L1 | 1 | Low-profile 4.7µH, 1.7A inductor (1.5mm max height) Würth S07100060 or low-profile 5.1µH, 1.5A inductor (1.5mm max height) Sumida CDRH5D14HPNP-5R1NC |
+| OECON | 0 | Not installed, test point |
+| R1, R6, R7 | 3 | 200k Ω ±1% resistors (0603) |
+| R2 | 1 | 36.5k Ω ±1% resistor (0603) |
+| R3 | 1 | 100k Ω ±1% resistor (0603) |
+| R4 | 1 | 10 Ω ±5% resistor (0603) |
+| R5, R15 | 2 | 100k Ω ±5% resistors (0603) |
+| R8 | 1 | 24.9k Ω ±1% resistor (0805) |
+| R9 | 1 | 20k Ω ±5% resistor (0603) |
+| R10, R11 | 2 | 200 Ω ±5% resistors (0603) |
+| R12, R13, R14 | 3 | 10k Ω ±5% resistors (0603) |
+| R16 | 0 | Not installed, resistor-short (PC trace) (0603) |
+| U1 | 1 | Internal-switch boost regulator (36 TQFN-EP*) Maxim MAX17088ETX+ |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX17088 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                                    | PHONE        | WEBSITE                     |
-|---------------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.                 | 631-435-1110 | www.centralsemi.com         |
-| Fairchild Semiconductor                     | 888-522-5372 | www.fairchildsemi.com       |
-| Murata Electronics North America, Inc.      | 770-436-1300 | www.murata-northamerica.com |
-| Nihon Inter Electronics Corp.               | 847-843-7500 | www.niec.co.jp              |
-| Sumida Corp.                                | 847-545-6700 | www.sumida.com              |
-| TDK Corp.                                   | 847-803-6100 | www.component.tdk.com       |
-| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec        |
-| Würth Electronik GmbH & Co. KG              | 201-785-8800 | www.we-online.com           |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| Nihon Inter Electronics Corp. | 847-843-7500 | www.niec.co.jp |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec |
+| Würth Electronik GmbH & Co. KG | 201-785-8800 | www.we-online.com |
 
 Note: Indicate that you are using the MAX17088 when contacting these component suppliers.
 
@@ -120,13 +120,13 @@ Note: Indicate that you are using the MAX17088 when contacting these component s
 
 ## MAX17088 EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX17088.EXE            | Application program                        |
-| FTD2XX.INF              | USB device driver file                     |
-| UNINST.INI              | Uninstalls the EV kit software             |
-| TROUBLESHOOTING_USB.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX17088.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| TROUBLESHOOTING_USB.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -195,10 +195,10 @@ The MAX17088 EV kit incorporates jumper JU1 to enable/disable the IC outputs and
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT POSITION   | SHDN PIN                         | EV KIT OUTPUTS                |
-|------------------|----------------------------------|-------------------------------|
-| Installed*       | SHDN connected to PIN            | Outputs enabled (MAIN = +8V)  |
-| Not installed    | SHDN connected to GND through R5 | Outputs disabled (MAIN ≈ PIN) |
+| SHUNT POSITION | SHDN PIN | EV KIT OUTPUTS |
+| - | - | - |
+| Installed* | SHDN connected to PIN | Outputs enabled (MAIN = +8V) |
+| Not installed | SHDN connected to GND through R5 | Outputs disabled (MAIN ≈ PIN) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -208,10 +208,10 @@ The MAX17088 EV kit incorporates jumper JU1 to enable/disable the IC outputs and
 
 Table 2. Jumper JU2 Functions
 
-| SHUNT POSITION   | WPN PIN                          | VCOM CALIBRATOR WRITE PROTECTION   |
-|------------------|----------------------------------|------------------------------------|
-| Installed        | WPN connected to GND             | Enabled                            |
-| Not installed*   | WPN connected to VDD through R15 | Disabled                           |
+| SHUNT POSITION | WPN PIN | VCOM CALIBRATOR WRITE PROTECTION |
+| - | - | - |
+| Installed | WPN connected to GND | Enabled |
+| Not installed* | WPN connected to VDD through R15 | Disabled |
 
 ## Loading 7-Bit DAC Setting
 
@@ -251,12 +251,12 @@ Figure 2. Command Module Interface Window
 
 ## Table 3. SMBus Commands
 
-| CONTROL              | SMBus COMMAND    | FORMAT                                                                                                                                                               |
-|----------------------|------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Load DAC             | SMBusSendByte    | Input the desired 7-bit DAC setting into the Command byte combo box. The 7-bit DAC value should be stored in the upper 7 bits (b7-b1) of the byte, with the LSB = 1. |
-| Load DAC/program MTP | SMBusSendByte    | Input the desired 7-bit DAC setting into the Command byte combo box. The 7-bit DAC value should be stored in the upper 7 bits (b7-b1) of the byte, with the LSB = 0. |
-| Read DAC             | SMBusReceiveByte | Receives 8 bits from the device. The upper 7 bits correspond to the current DAC setting and the LSB = 0.                                                             |
-| Device search        | SMBusQuick       | Search for device address shown in the Target Device Address combo box. The MAX17088 device address is 0x9E.                                                         |
+| CONTROL | SMBus COMMAND | FORMAT |
+| - | - | - |
+| Load DAC | SMBusSendByte | Input the desired 7-bit DAC setting into the Command byte combo box. The 7-bit DAC value should be stored in the upper 7 bits (b7-b1) of the byte, with the LSB = 1. |
+| Load DAC/program MTP | SMBusSendByte | Input the desired 7-bit DAC setting into the Command byte combo box. The 7-bit DAC value should be stored in the upper 7 bits (b7-b1) of the byte, with the LSB = 0. |
+| Read DAC | SMBusReceiveByte | Receives 8 bits from the device. The upper 7 bits correspond to the current DAC setting and the LSB = 0. |
+| Device search | SMBusQuick | Search for device address shown in the Target Device Address combo box. The MAX17088 device address is 0x9E. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

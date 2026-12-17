@@ -3,16 +3,16 @@
 
 The MAX1576 evaluation kit (EV kit) is a fully assembled and tested circuit for evaluating the MAX1576 white LED 1x/1.5x/2x charge pump. This MAX1576 EV kit drives four white LEDs for backlighting and uses four flash LED drivers to drive one flash LED at a high current. In addition to the LED driver circuit, the EV kit includes one pulse-generator circuit and momentary pushbutton switches that are used for testing the single-wire serial pulse-dimming and flash feature of the MAX1576.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| C1, C5        |     2 | 4.7µF ±10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475K |
-| C2, C3, C4    |     3 | 1µF ±20%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105M   |
-| C6            |     1 | 0.01µF ±10%, 6.3V X7R ceramic capacitor (0402) TDK C1005X7R1E103K |
-| C7            |     1 | 2.2µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225K  |
-| D1-D4         |     4 | Diodes Nichia NSCW215T                                            |
-| D5            |     0 | Not installed, diode (Nichia NBCW011T)                            |
-| D6            |     1 | Lumileds LXCL-PWF1                                                |
-| D9            |     1 | SOD-523, CMOSH-3 Central Semiconductor                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C5 | 2 | 4.7µF ±10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475K |
+| C2, C3, C4 | 3 | 1µF ±20%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105M |
+| C6 | 1 | 0.01µF ±10%, 6.3V X7R ceramic capacitor (0402) TDK C1005X7R1E103K |
+| C7 | 1 | 2.2µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225K |
+| D1-D4 | 4 | Diodes Nichia NSCW215T |
+| D5 | 0 | Not installed, diode (Nichia NBCW011T) |
+| D6 | 1 | Lumileds LXCL-PWF1 |
+| D9 | 1 | SOD-523, CMOSH-3 Central Semiconductor |
 
 <!-- image -->
 
@@ -32,24 +32,24 @@ EV Kit Powers 4 Main LEDs and 1 Flash LED
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX1576EVKIT | 0°C to +70°C | 24 Thin QFN  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1576EVKIT | 0°C to +70°C | 24 Thin QFN |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                        |
-|---------------|-------|----------------------------------------------------|
-| JU1           |     1 | 3-pin header                                       |
-| JU2, JU3      |     2 | 2-pin headers                                      |
-| JU4-JU8       |     0 | Not installed, PC board short                      |
-| R1            |     1 | 6.98k Ω ±1% resistor (0402)                        |
-| R2, R3, R5    |     3 | 10k Ω ±5% resistors (0402)                         |
-| R4            |     1 | 4.12k Ω ±1% resistor (0402)                        |
-| S1, S2        |     2 | Momentary pushbutton switches Panasonic EVQ-PHP03T |
-| U1            |     1 | MAX1576ETG (24-pin thin QFN)                       |
-| U2            |     1 | MAX6816EUS-T                                       |
-| None          |     0 | Shunts, 2 position                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1 | 1 | 3-pin header |
+| JU2, JU3 | 2 | 2-pin headers |
+| JU4-JU8 | 0 | Not installed, PC board short |
+| R1 | 1 | 6.98k Ω ±1% resistor (0402) |
+| R2, R3, R5 | 3 | 10k Ω ±5% resistors (0402) |
+| R4 | 1 | 4.12k Ω ±1% resistor (0402) |
+| S1, S2 | 2 | Momentary pushbutton switches Panasonic EVQ-PHP03T |
+| U1 | 1 | MAX1576ETG (24-pin thin QFN) |
+| U2 | 1 | MAX6816EUS-T |
+| None | 0 | Shunts, 2 position |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -59,14 +59,14 @@ EV Kit Powers 4 Main LEDs and 1 Flash LED
 
 ## Component Suppliers
 
-| SUPPLIER              | COMPONENT        | PHONE        | WEBSITE               |
-|-----------------------|------------------|--------------|-----------------------|
-| Central Semiconductor | Diode            | 631-435-1110 | www.centralsemi.com   |
-| Kamaya                | Resistors        | 260-489-1533 | www.kamaya.com        |
-| Lumileds              | LED              | 408-435-6111 | www.lumileds.com      |
-| Nichia                | LED              | 248-352-6575 | www.nichia.com        |
-| Panasonic             | Momentary switch | 714-373-7939 | www.panasonic.com     |
-| TDK                   | Capacitor        | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | COMPONENT | PHONE | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | Diode | 631-435-1110 | www.centralsemi.com |
+| Kamaya | Resistors | 260-489-1533 | www.kamaya.com |
+| Lumileds | LED | 408-435-6111 | www.lumileds.com |
+| Nichia | LED | 248-352-6575 | www.nichia.com |
+| Panasonic | Momentary switch | 714-373-7939 | www.panasonic.com |
+| TDK | Capacitor | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX1576 EV kit when contacting these component suppliers.
 

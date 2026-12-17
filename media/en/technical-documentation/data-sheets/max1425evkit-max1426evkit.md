@@ -3,19 +3,19 @@
 
 The MAX1425 evaluation kit (EV kit) is an assembled and tested board for prototyping designs using the MAX1425 or MAX1426 analog-to-digital converters (ADCs). The board interfaces to a user-provided logic analyzer or data-acquisition system. An external clock generator and +5V power supply are required.
 
-| DESIGNATION                                                 |   QTY | DESCRIPTION                                      |
-|-------------------------------------------------------------|-------|--------------------------------------------------|
-| C1, C4-C8, C15, C16, C20, C22, C25, C27, C30, C34, C35, C37 |    16 | 0.1µF ceramic capacitors (0805)                  |
-| C2, C10                                                     |     2 | 100pF ceramic capacitors (0805)                  |
-| C3, C9                                                      |     2 | 22pF ceramic capacitors (0805)                   |
-| C11, C17, C18, C21, C26, C28, C29, C31, C32, C33            |    10 | 2.2µF, 10V capacitors Sprague 595D 'A' case size |
-| C12, C13, C14, C23                                          |     4 | 100µF, 25V capacitors Sprague 595D 'R' case size |
-| J1                                                          |     1 | 2x10-pin header                                  |
-| REF IN, IN1, CLK IN                                         |     3 | SMA connectors                                   |
-| JU1                                                         |     1 | 2-pin header                                     |
-| JU2                                                         |     1 | 3-pin header                                     |
-| R1                                                          |     1 | 2k Ω ±5% resistor (0805)                         |
-| R2, R3, R35, R38                                            |     4 | 100 Ω ±5% resistors (0805)                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4-C8, C15, C16, C20, C22, C25, C27, C30, C34, C35, C37 | 16 | 0.1µF ceramic capacitors (0805) |
+| C2, C10 | 2 | 100pF ceramic capacitors (0805) |
+| C3, C9 | 2 | 22pF ceramic capacitors (0805) |
+| C11, C17, C18, C21, C26, C28, C29, C31, C32, C33 | 10 | 2.2µF, 10V capacitors Sprague 595D 'A' case size |
+| C12, C13, C14, C23 | 4 | 100µF, 25V capacitors Sprague 595D 'R' case size |
+| J1 | 1 | 2x10-pin header |
+| REF IN, IN1, CLK IN | 3 | SMA connectors |
+| JU1 | 1 | 2-pin header |
+| JU2 | 1 | 3-pin header |
+| R1 | 1 | 2k Ω ±5% resistor (0805) |
+| R2, R3, R35, R38 | 4 | 100 Ω ±5% resistors (0805) |
 
 - ♦ 20Msps Conversion Rate
 - ♦ Clock Shaping Circuit
@@ -25,29 +25,29 @@ The MAX1425 evaluation kit (EV kit) is an assembled and tested board for prototy
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE    | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX1425EVKIT | -40°C to +85°C | 28 SSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1425EVKIT | -40°C to +85°C | 28 SSOP |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                         |
-|---------------|-------|-------------------------------------|
-| R4, R5        |     2 | 25 Ω ±5% resistors (1206)           |
-| R6, R7, R8    |     3 | 51 Ω ±5% resistors (1206)           |
-| R9            |     1 | 2.5k Ω ±5% resistor (1206)          |
-| R10           |     1 | 2.5k Ω ±5% resistor (0805)          |
-| R11           |     1 | 1k Ω ±5% resistor (0805)            |
-| R12           |     1 | 4k Ω ±5% resistor (0805)            |
-| R13-R33       |    21 | 200 Ω ±5% resistors (0805)          |
-| R34           |     1 | 2k Ω potentiometer                  |
-| R36           |     1 | 3k Ω ±5% resistor (0805)            |
-| R37           |     1 | 100 Ω ±5% resistor (1206)           |
-| T1            |     1 | Transformer Minicircuits T1-1T-KK81 |
-| U1            |     1 | Maxim MAX1425EAI                    |
-| U2, U3        |     2 | 74ALS541A                           |
-| U4            |     1 | Maxim MAX473ACSA                    |
-| U5            |     1 | Maxim MAX961CSA                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R4, R5 | 2 | 25 Ω ±5% resistors (1206) |
+| R6, R7, R8 | 3 | 51 Ω ±5% resistors (1206) |
+| R9 | 1 | 2.5k Ω ±5% resistor (1206) |
+| R10 | 1 | 2.5k Ω ±5% resistor (0805) |
+| R11 | 1 | 1k Ω ±5% resistor (0805) |
+| R12 | 1 | 4k Ω ±5% resistor (0805) |
+| R13-R33 | 21 | 200 Ω ±5% resistors (0805) |
+| R34 | 1 | 2k Ω potentiometer |
+| R36 | 1 | 3k Ω ±5% resistor (0805) |
+| R37 | 1 | 100 Ω ±5% resistor (1206) |
+| T1 | 1 | Transformer Minicircuits T1-1T-KK81 |
+| U1 | 1 | Maxim MAX1425EAI |
+| U2, U3 | 2 | 74ALS541A |
+| U4 | 1 | Maxim MAX473ACSA |
+| U5 | 1 | Maxim MAX961CSA |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -100,23 +100,23 @@ Careful attention to setup and testing is necessary to achieve optimum results w
 
 ## Table 1. Power Connections
 
-| TERMINAL   | FUNCTION                                         |
-|------------|--------------------------------------------------|
-| +5VA       | Analog Supply to the Signal Conditioning Op Amps |
-| +5VADUT    | Analog Supply to the Device Under Test           |
-| AGND       | Analog Ground Return                             |
-| DGND       | Digital Ground Return                            |
-| +5VDDUT    | Digital Supply to the Device Under Test          |
-| +5VD       | Digital Supply to the Digital Buffers            |
+| TERMINAL | FUNCTION |
+| - | - |
+| +5VA | Analog Supply to the Signal Conditioning Op Amps |
+| +5VADUT | Analog Supply to the Device Under Test |
+| AGND | Analog Ground Return |
+| DGND | Digital Ground Return |
+| +5VDDUT | Digital Supply to the Device Under Test |
+| +5VD | Digital Supply to the Digital Buffers |
 
 ## Table 2. Jumper Settings
 
-| JUMPER   | SETTING               | FUNCTION                                 |
-|----------|-----------------------|------------------------------------------|
-| JU1      | Open                  | Output Enable = low (enabled)            |
-| JU1      | Closed                | Output Enable = high (disabled)          |
-| JU2      | 1-2 (bottom position) | STROBEIN polarity is the same as CLK     |
-| JU2      | 2-3 (top position)    | STROBEIN polarity is the opposite of CLK |
+| JUMPER | SETTING | FUNCTION |
+| - | - | - |
+| JU1 | Open | Output Enable = low (enabled) |
+| JU1 | Closed | Output Enable = high (disabled) |
+| JU2 | 1-2 (bottom position) | STROBEIN polarity is the same as CLK |
+| JU2 | 2-3 (top position) | STROBEIN polarity is the opposite of CLK |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

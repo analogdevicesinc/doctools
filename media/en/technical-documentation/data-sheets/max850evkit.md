@@ -27,22 +27,22 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                 |
-|---------------|-------|-------------------------------------------------------------|
-| C1, C2, C3    |     3 | 1µF, 25V low-ESR tantalum capacitors, Matsuo 267E 2502 105K |
-| C4            |     1 | 10µF, 16V low-ESR tantalum capacitor, Matsuo 267E 1602 106K |
-| R1, R2        |     0 | Open                                                        |
-| J1            |     1 | 3-pin header                                                |
-| J3            |     1 | Scope probe connector, Specialty Connectors 33JR135-1       |
-| U1            |     1 | Maxim MAX850ISA 8-pin SO                                    |
-| None          |     1 | Shunt                                                       |
-| None          |     1 | 2.50" x 1.75" printed circuit board                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 1µF, 25V low-ESR tantalum capacitors, Matsuo 267E 2502 105K |
+| C4 | 1 | 10µF, 16V low-ESR tantalum capacitor, Matsuo 267E 1602 106K |
+| R1, R2 | 0 | Open |
+| J1 | 1 | 3-pin header |
+| J3 | 1 | Scope probe connector, Specialty Connectors 33JR135-1 |
+| U1 | 1 | Maxim MAX850ISA 8-pin SO |
+| None | 1 | Shunt |
+| None | 1 | 2.50" x 1.75" printed circuit board |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART           | TEMP. RANGE   | BOARD TYPE    |
-|----------------|---------------|---------------|
-| MAX850EVKIT-SO | 0˚C to +70˚C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX850EVKIT-SO | 0˚C to +70˚C | Surface Mount |
 
 1
 
@@ -63,11 +63,11 @@ The 3-pin header, J1, controls pin 4 on the IC.  Pin 4's function depends on the
 
 Table 1.  J1 Shunt Positions
 
-| SHUNT POSITION   | PIN 4 CONNECTION   | MAX850 FUNCTION                                          |
-|------------------|--------------------|----------------------------------------------------------|
-| 1 & 2            | V IN               | S - H - D - N - high, device enabled                     |
-| 2 & 3            | GND                | S - H - D - N - low, device disabled                     |
-| Open             | Connected to pad   | Pin 4 is driven by user signal connected to SHDN/OSC pad |
+| SHUNT POSITION | PIN 4 CONNECTION | MAX850 FUNCTION |
+| - | - | - |
+| 1 & 2 | V IN | S - H - D - N - high, device enabled |
+| 2 & 3 | GND | S - H - D - N - low, device disabled |
+| Open | Connected to pad | Pin 4 is driven by user signal connected to SHDN/OSC pad |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -77,9 +77,9 @@ For the MAX850, MAX851, and MAX852, connect VCTRL to GND.  For the MAX853, conne
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER             | PHONE          | FAX            |
-|----------------------|----------------|----------------|
-| Matsuo               | (714) 969-2491 | (714) 960-6492 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Matsuo | (714) 969-2491 | (714) 960-6492 |
 | Specialty Connectors | (317) 738-2800 | (317) 738-2858 |
 
 <!-- image -->

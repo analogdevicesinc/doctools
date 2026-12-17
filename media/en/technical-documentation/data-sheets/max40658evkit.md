@@ -87,16 +87,16 @@ This  EV  kit  ships  with  the  MAX40658ETA+  included. To  evaluate  the  MAX4
 
 ## Table 1. Different Values of Rs (R5+R7) for Different Input Current Pulse Amplitudes.
 
-|   INPUT SERIES RESISTANCER S (Ω) |   GENERATOR INPUTAMPLITUDE STEP (V) |   GENERATED INPUT CURRENT STEP (MA) |
-|----------------------------------|-------------------------------------|-------------------------------------|
-|                             2200 |                                0.55 |                                 0.1 |
-|                              100 |                                0.35 |                                   1 |
-|                              9.4 |                                 4.6 |                                  92 |
+| INPUT SERIES RESISTANCER S (Ω) | GENERATOR INPUTAMPLITUDE STEP (V) | GENERATED INPUT CURRENT STEP (MA) |
+| - | - | - |
+| 2200 | 0.55 | 0.1 |
+| 100 | 0.35 | 1 |
+| 9.4 | 4.6 | 92 |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX40658EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -105,28 +105,28 @@ This  EV  kit  ships  with  the  MAX40658ETA+  included. To  evaluate  the  MAX4
 
 ## MAX40658 EV Kit Bill of Materials
 
-| ITEM   | REF_DES                              | DNI/DNP   |   QTY | MFG PART #                                                                              | MANUFACTURER                                         | VALUE        | DESCRIPTION                                                                                                             | COMMENTS   |
-|--------|--------------------------------------|-----------|-------|-----------------------------------------------------------------------------------------|------------------------------------------------------|--------------|-------------------------------------------------------------------------------------------------------------------------|------------|
-| 1      | C1, C3, C5, C7, C8, C24              | -         |     6 | GRM155R61C104KA88                                                                       | MURATA                                               | 0.1UF        | CAPACITOR; SMT (0402); CERAMIC; 0.1UF; 16V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC to +85 DEGC; TC=X5R                  |            |
-| 2      | C2, C6, C17, C18                     | -         |     4 | C0402C101J5GAC; NMC0402NPO101J; CC0402JRNPO9BN101; GRM1555C1H101JA01; C1005C0G1H101J050 | KEMET/NIC COMPONENTS CORP./ YAGEO PHICOMP/MURATA/TDK | 100PF        | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G                               |            |
-| 3      | C4, C23                              | -         |     2 | C0402X5R6R3-225MNP; C0402C225M9PAC; GRM155R60J225ME; JMK105BJ225MV                      | VENKEL/KEMET/MURATA/ TAIYO YUDEN                     | 2.2UF        | CAPACITOR; SMT; 0402; CERAMIC; 2.2uF; 6.3V; 20%; X5R; -55degC to + 85degC; 0 +/-15% degC MAX.                           |            |
-| 4      | C11, C12                             | -         |     2 | C0402X7R500-222KNE; GRM155R71H222KA01                                                   | VENKEL LTD./MURATA                                   | 2200PF       | CAPACITOR; SMT (0402); CERAMIC CHIP; 2200PF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                             |            |
-| 5      | C13-C16, C19-C22, C25, C26           | -         |    10 | C0402X5R100-105KNE; GRM155R61A105KE15                                                   | VENKEL LTD./MURATA                                   | 1UF          | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 10V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R                         |            |
-| 6      | J1, J2, J7-J10                       | -         |     6 | 32K243-40ML5                                                                            | ROSENBERGER                                          | 32K243-40ML5 | CONNECTOR; FEMALE; SMT; SMA JACK PCB; RIGHT ANGLE; 2PINS                                                                |            |
-| 7      | J3, J5, J11, J12                     | -         |     4 | 131-3701-266                                                                            | JOHNSON COMPONENTS                                   | 131-3701-266 | CONNECTOR; MALE; THROUGH HOLE; SMB JACK VERTICAL PCB MOUNT; STRAIGHT; 5PINS                                             |            |
-| 8      | L1, L2                               | -         |     2 | BLM15BD601SN1                                                                           | MURATA                                               |              | 600 INDUCTOR; SMT (0402); FERRITE-BEAD; 600; TOL=+/-25%; 0.2A                                                           |            |
-| 9      | OUT+_U1, OUT+_U2, OUT-_U1, OUT-_U2   | -         |     4 |                                                                                         | 5012 KEYSTONE                                        | N/A          | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |            |
-| 10     | R1, R2                               | -         |     2 | TNPW040249R9BE; RG1005P-49R9-B-T; ERA-2AEB49R9X                                         | SUSUMU CO LTD./PANASONIC/ VISHAY                     |              | 49.9 RESISTOR; 0402; 49.9 OHM; 0.1%; 25PPM; 0.063W; THICK FILM                                                          |            |
-| 11     | R3, R4                               | -         |     2 | CRCW04025K10FK                                                                          | VISHAY DALE                                          | 5.1K         | RESISTOR; 0402; 5.1K; 1%; 100PPM; 0.0625W; THICK FILM                                                                   |            |
-| 12     | R5, R7                               | -         |     2 | RG1005P-101-B-T5; ERA-2AEB101X                                                          | SUSUMU CO LTD./PANASONIC                             |              | 100 RESISTOR, 0402, 100 OHM, 0.1%, 25PPM, 0.0625W, THICK FILM                                                           |            |
-| 13     | R6, R8                               | -         |     2 | CRCW04022K55FK                                                                          | VISHAY DALE                                          | 2.55K        | RESISTOR, 0402, 2.55K OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                              |            |
-| 14     | R9, R10                              | -         |     2 | ERJ-2RKF4992X                                                                           | PANASONIC                                            | 49.9K        | RESISTOR; 0402; 49.9K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                |            |
-| 15     | R11-R14                              | -         |     4 | CRCW0402150RFK; 9C04021A1500FL                                                          | VISHAY DALE                                          |              | 150 RESISTOR; 0402; 150 OHM; 1%; 100PPM; 0.0625W; THICK FILM                                                            |            |
-| 16     | U1, U2                               | -         |     2 | MAX40658                                                                                | MAXIM                                                | MAX40658     | EVKIT PART-IC; PACKAGE OUTLINE: 21-0137                                                                                 |            |
-| 17     | V1_GND, V2_GND, V1_SUPPLY, V2_SUPPLY | -         |     4 | 9020 BUSS                                                                               | WEICO WIRE                                           | MAXIMPAD     | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                                |            |
-| 18     | PCB                                  | -         |     1 | MAX40658                                                                                | MAXIM                                                | PCB          | PCB:MAX40658                                                                                                            |            |
-| 19     | C9, C10                              | DNP       |     0 | C0402C109C1GAC                                                                          | KEMET                                                | 1PF          | CAPACITOR; SMT; 0402; CERAMIC; 1pF; 100V; 0.25pF; C0G; -55degC to + 125degC;                                            |            |
-| TOTAL  |                                      |           |    61 |                                                                                         |                                                      |              |                                                                                                                         |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | C1, C3, C5, C7, C8, C24 | - | 6 | GRM155R61C104KA88 | MURATA | 0.1UF | CAPACITOR; SMT (0402); CERAMIC; 0.1UF; 16V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC to +85 DEGC; TC=X5R |  |
+| 2 | C2, C6, C17, C18 | - | 4 | C0402C101J5GAC; NMC0402NPO101J; CC0402JRNPO9BN101; GRM1555C1H101JA01; C1005C0G1H101J050 | KEMET/NIC COMPONENTS CORP./ YAGEO PHICOMP/MURATA/TDK | 100PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G |  |
+| 3 | C4, C23 | - | 2 | C0402X5R6R3-225MNP; C0402C225M9PAC; GRM155R60J225ME; JMK105BJ225MV | VENKEL/KEMET/MURATA/ TAIYO YUDEN | 2.2UF | CAPACITOR; SMT; 0402; CERAMIC; 2.2uF; 6.3V; 20%; X5R; -55degC to + 85degC; 0 +/-15% degC MAX. |  |
+| 4 | C11, C12 | - | 2 | C0402X7R500-222KNE; GRM155R71H222KA01 | VENKEL LTD./MURATA | 2200PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 2200PF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 5 | C13-C16, C19-C22, C25, C26 | - | 10 | C0402X5R100-105KNE; GRM155R61A105KE15 | VENKEL LTD./MURATA | 1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 10V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R |  |
+| 6 | J1, J2, J7-J10 | - | 6 | 32K243-40ML5 | ROSENBERGER | 32K243-40ML5 | CONNECTOR; FEMALE; SMT; SMA JACK PCB; RIGHT ANGLE; 2PINS |  |
+| 7 | J3, J5, J11, J12 | - | 4 | 131-3701-266 | JOHNSON COMPONENTS | 131-3701-266 | CONNECTOR; MALE; THROUGH HOLE; SMB JACK VERTICAL PCB MOUNT; STRAIGHT; 5PINS |  |
+| 8 | L1, L2 | - | 2 | BLM15BD601SN1 | MURATA |  | 600 INDUCTOR; SMT (0402); FERRITE-BEAD; 600; TOL=+/-25%; 0.2A |  |
+| 9 | OUT+_U1, OUT+_U2, OUT-_U1, OUT-_U2 | - | 4 |  | 5012 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 10 | R1, R2 | - | 2 | TNPW040249R9BE; RG1005P-49R9-B-T; ERA-2AEB49R9X | SUSUMU CO LTD./PANASONIC/ VISHAY |  | 49.9 RESISTOR; 0402; 49.9 OHM; 0.1%; 25PPM; 0.063W; THICK FILM |  |
+| 11 | R3, R4 | - | 2 | CRCW04025K10FK | VISHAY DALE | 5.1K | RESISTOR; 0402; 5.1K; 1%; 100PPM; 0.0625W; THICK FILM |  |
+| 12 | R5, R7 | - | 2 | RG1005P-101-B-T5; ERA-2AEB101X | SUSUMU CO LTD./PANASONIC |  | 100 RESISTOR, 0402, 100 OHM, 0.1%, 25PPM, 0.0625W, THICK FILM |  |
+| 13 | R6, R8 | - | 2 | CRCW04022K55FK | VISHAY DALE | 2.55K | RESISTOR, 0402, 2.55K OHM, 1%, 100PPM, 0.0625W, THICK FILM |  |
+| 14 | R9, R10 | - | 2 | ERJ-2RKF4992X | PANASONIC | 49.9K | RESISTOR; 0402; 49.9K OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 15 | R11-R14 | - | 4 | CRCW0402150RFK; 9C04021A1500FL | VISHAY DALE |  | 150 RESISTOR; 0402; 150 OHM; 1%; 100PPM; 0.0625W; THICK FILM |  |
+| 16 | U1, U2 | - | 2 | MAX40658 | MAXIM | MAX40658 | EVKIT PART-IC; PACKAGE OUTLINE: 21-0137 |  |
+| 17 | V1_GND, V2_GND, V1_SUPPLY, V2_SUPPLY | - | 4 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |  |
+| 18 | PCB | - | 1 | MAX40658 | MAXIM | PCB | PCB:MAX40658 |  |
+| 19 | C9, C10 | DNP | 0 | C0402C109C1GAC | KEMET | 1PF | CAPACITOR; SMT; 0402; CERAMIC; 1pF; 100V; 0.25pF; C0G; -55degC to + 125degC; |  |
+| TOTAL |  |  | 61 |  |  |  |  |  |
 
 ## MAX40658 EV Kit Schematic
 
@@ -168,10 +168,10 @@ MAX40658 EV Kit-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                    | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------|-----------------|
-|                 0 | 7/17            | Initial release                                | -               |
-|                 1 | 10/18           | Updated evaluation options to include MAX40659 | 1-8             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/17 | Initial release | - |
+| 1 | 10/18 | Updated evaluation options to include MAX40659 | 1-8 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

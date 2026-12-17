@@ -103,8 +103,8 @@ As  previously  mentioned,  resistor  jumpers  are  used  to configure the signa
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX2670EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -119,21 +119,21 @@ Taking full  advantage of the MAX2670's excellent noise performance  requires  c
 
 ## MAX2670 EV Kit Bill of Materials
 
-| REFERENCE DESIGNATOR   |   QTY | VALUE          | DESCRIPTION                           | MANUFACTURER              | MFG. PART NO.     |
-|------------------------|-------|----------------|---------------------------------------|---------------------------|-------------------|
-| C1, C4                 |     2 | 33pF           | 0402 Capacitor                        | Murata                    | GRM1555C1H330J    |
-| C5                     |     2 | 0.1uF          | 0402 Capacitor                        | Murata                    | GRM155R71C104K    |
-| C6                     |     1 | 1.5pF          | 0402 Capacitor                        | Murata                    | GRM1555C1H1R5B    |
-| C7                     |     2 | 100pF          | 0402 Capacitor                        | Murata                    | GRM1555C1H101J    |
-| FL1                    |     0 | 1575.42MHz DNI | Low Loss SAW Filter                   | RF Monolithics Inc        | SF1186B-2         |
-| FL2                    |     0 | 1575.42MHz DNI | Low Loss SAW Filter                   | Epcos                     | B39162-B4059-U810 |
-| J4, J5, J6, J7         |     4 | Connector      | SMA End Launch Jack Receptacle 0.062" | Johnson                   | 142-0711-821      |
-| JU1                    |     1 | 1X2 Header     | Two Pin Header; 100 Mil Centers       | Sullins                   | PEC36SAAN         |
-| L2                     |     1 | 4.3nH          | 0603 Inductor                         | Murata                    | LQW18AN4N3C00     |
-| R1, R2, R5, R6, R7     |     0 | DNI            | 0402 Resistor                         |                           |                   |
-| R3, R4                 |     2 | 0 ohm          | 0402 Resistor                         |                           |                   |
-| U1                     |     1 | MAX2670        | MAX2670 GPS LNA                       | Maxim Integrated Products | MAX2670GTB/V+     |
-| -                      |     1 | -              | PCB: MAX2670 EVALUATION KIT#          | Maxim Integrated Products | -                 |
+| REFERENCE DESIGNATOR | QTY | VALUE | DESCRIPTION | MANUFACTURER | MFG. PART NO. |
+| - | - | - | - | - | - |
+| C1, C4 | 2 | 33pF | 0402 Capacitor | Murata | GRM1555C1H330J |
+| C5 | 2 | 0.1uF | 0402 Capacitor | Murata | GRM155R71C104K |
+| C6 | 1 | 1.5pF | 0402 Capacitor | Murata | GRM1555C1H1R5B |
+| C7 | 2 | 100pF | 0402 Capacitor | Murata | GRM1555C1H101J |
+| FL1 | 0 | 1575.42MHz DNI | Low Loss SAW Filter | RF Monolithics Inc | SF1186B-2 |
+| FL2 | 0 | 1575.42MHz DNI | Low Loss SAW Filter | Epcos | B39162-B4059-U810 |
+| J4, J5, J6, J7 | 4 | Connector | SMA End Launch Jack Receptacle 0.062" | Johnson | 142-0711-821 |
+| JU1 | 1 | 1X2 Header | Two Pin Header; 100 Mil Centers | Sullins | PEC36SAAN |
+| L2 | 1 | 4.3nH | 0603 Inductor | Murata | LQW18AN4N3C00 |
+| R1, R2, R5, R6, R7 | 0 | DNI | 0402 Resistor |  |  |
+| R3, R4 | 2 | 0 ohm | 0402 Resistor |  |  |
+| U1 | 1 | MAX2670 | MAX2670 GPS LNA | Maxim Integrated Products | MAX2670GTB/V+ |
+| - | 1 | - | PCB: MAX2670 EVALUATION KIT# | Maxim Integrated Products | - |
 
 Evaluates: MAX2670
 
@@ -171,9 +171,9 @@ MAX2670 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 12/16           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

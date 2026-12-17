@@ -62,29 +62,29 @@ The MAX22421BS EV kit is fully assembled and ready for evaluation. The MAX2242XS
 
 ## Table 1. EV Kit Options
 
-| EVKIT PART #     | TARGET DEVICE   | PACKAGE TYPE   | COMMENT                                       |
-|------------------|-----------------|----------------|-----------------------------------------------|
-| MAX22421BSEVKIT# | MAX22421BASA+   | 8-pin NSOIC    | IC Populated                                  |
-| MAX2242XSEVKIT#  | Not Populated   | 8-pin NSOIC    | Request Samples of Target Device from Factory |
+| EVKIT PART # | TARGET DEVICE | PACKAGE TYPE | COMMENT |
+| - | - | - | - |
+| MAX22421BSEVKIT# | MAX22421BASA+ | 8-pin NSOIC | IC Populated |
+| MAX2242XSEVKIT# | Not Populated | 8-pin NSOIC | Request Samples of Target Device from Factory |
 
 ## Table 2. MAX22421BS and MAX2242XS EV Kits Connector Configurations
 
-| CONNECTOR   | SHUNT POSITION   | U1 DEVICE                                           | U1 DEVICE                                           |
-|-------------|------------------|-----------------------------------------------------|-----------------------------------------------------|
-| CONNECTOR   | SHUNT POSITION   | MAX22420                                            | MAX22421                                            |
-| SIDE A      | SIDE A           | SIDE A                                              | SIDE A                                              |
-| A1 (SMA)    | -                | IN1                                                 | OUT1                                                |
-| A2 (SMA)    | -                | IN2                                                 | IN2                                                 |
-| REFA1 (SMA) | -                | I/O on side A                                       | I/O on side A                                       |
-| REFA2 (SMA) | -                | I/O on side A                                       | I/O on side A                                       |
-| J1          | 1                | Test point or input header for V DDA .              | Test point or input header for V DDA .              |
-| J1          | 2                | Test point or input header for I/O; same as A1 SMA. | Test point or input header for I/O; same as A1 SMA. |
-| J1          | 3                | Test point or input header for I/O; same as A2 SMA. | Test point or input header for I/O; same as A2 SMA. |
-| J1          | 4                | Test point or input header for GNDA.                | Test point or input header for GNDA.                |
-| SIDE B      | SIDE B           | SIDE B                                              | SIDE B                                              |
-| B1 (SMA)    | -                | OUT1                                                | IN1                                                 |
-| B2 (SMA)    | -                | OUT2                                                | OUT2                                                |
-| REFB1 (SMA) | -                | I/O on side B                                       | I/O on side B                                       |
+| CONNECTOR | SHUNT POSITION | U1 DEVICE | U1 DEVICE |
+| - | - | - | - |
+| CONNECTOR | SHUNT POSITION | MAX22420 | MAX22421 |
+| SIDE A | SIDE A | SIDE A | SIDE A |
+| A1 (SMA) | - | IN1 | OUT1 |
+| A2 (SMA) | - | IN2 | IN2 |
+| REFA1 (SMA) | - | I/O on side A | I/O on side A |
+| REFA2 (SMA) | - | I/O on side A | I/O on side A |
+| J1 | 1 | Test point or input header for V DDA . | Test point or input header for V DDA . |
+| J1 | 2 | Test point or input header for I/O; same as A1 SMA. | Test point or input header for I/O; same as A1 SMA. |
+| J1 | 3 | Test point or input header for I/O; same as A2 SMA. | Test point or input header for I/O; same as A2 SMA. |
+| J1 | 4 | Test point or input header for GNDA. | Test point or input header for GNDA. |
+| SIDE B | SIDE B | SIDE B | SIDE B |
+| B1 (SMA) | - | OUT1 | IN1 |
+| B2 (SMA) | - | OUT2 | OUT2 |
+| REFB1 (SMA) | - | I/O on side B | I/O on side B |
 
 Evaluates: MAX22420,
 
@@ -98,12 +98,12 @@ MAX22421,
 
 MAX22820, MAX22821
 
-| REFB2 (SMA)   |    | I/O on side B                                       |
-|---------------|----|-----------------------------------------------------|
-| J2            |  1 | Test point or input header for V DDB .              |
-| J2            |  2 | Test point or input header for I/O; same as B1 SMA. |
-| J2            |  3 | Test point or input header for I/O; same as B2 SMA. |
-| J2            |  4 | Test point or input header for GNDB.                |
+| REFB2 (SMA) |  | I/O on side B |
+| - | - | - |
+| J2 | 1 | Test point or input header for V DDB . |
+| J2 | 2 | Test point or input header for I/O; same as B1 SMA. |
+| J2 | 3 | Test point or input header for I/O; same as B2 SMA. |
+| J2 | 4 | Test point or input header for GNDB. |
 
 ## Detailed Description of Hardware
 
@@ -145,10 +145,10 @@ When installing U1, make sure pin 1 of the device is mounted onto pin 1 of U1 on
 
 ## Ordering Information
 
-| PART             | TYPE                                |
-|------------------|-------------------------------------|
+| PART | TYPE |
+| - | - |
 | MAX22421BSEVKIT# | EV kit Installed with MAX22421BASA+ |
-| MAX2242XSEVKIT#  | EV Kit for 8-pin NSOIC Package      |
+| MAX2242XSEVKIT# | EV Kit for 8-pin NSOIC Package |
 
 Evaluates: MAX22420,
 
@@ -160,20 +160,20 @@ MAX22820, MAX22821
 
 ## MAX22420/MAX22421 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                                    | DNP   |   QTY | MFG PART #                                                                          | MANUFACTURER                                  | VALUE         | DESCRIPTION                                                                                                                                                                        |
-|--------|--------------------------------------------|-------|-------|-------------------------------------------------------------------------------------|-----------------------------------------------|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1 | A1, A2, B1, B2, REFA1, REFA2, REFB1, REFB2 | -     |     8 | 142-0701-851                                                                        | JOHNSON COMPONENTS                            | 142-0701-851  | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS;                                                                                                        |
-|      2 | C1, C2                                     | -     |     2 | CC0603KRX7R0BB104; GRM188R72A104KA35; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K | YAGEO; MURATA; TAIYO YUDEN; AVX; MURATA       | 0.1UF         | CAP; SMT (0603); 0.1UF; 10%; 100V; X7R; CERAMIC                                                                                                                                    |
-|      3 | C3, C4                                     | -     |     2 | GRM21BR71H105KA12; CL21B105KBFNNN; C2012X7R1H105K085AC; UMK212B7105KG               | MURATA; SAMSUNG ELECTRONICS; TDK; TAIYO YUDEN | 1UF           | CAP; SMT (0805); 1UF; 10%; 50V; X7R; CERAMIC                                                                                                                                       |
-|      4 | GNDA, GNDB                                 | -     |     2 | 5011                                                                                | KEYSTONE                                      | N/A           | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
-|      5 | J1, J2                                     | -     |     2 | 5-146128-2                                                                          | TE CONNECTIVITY                               | 5-146128-2    | CONNECTOR; HEADER ASSEMBLY; BREAKAWAY MALE; SMT; STRAIGHT; 4PINS                                                                                                                   |
-|      6 | MTH1-MTH4                                  | -     |     4 | 9032                                                                                | KEYSTONE                                      | 9032          | MACHINE FABRICATED; ROUND- THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                                                                                         |
-|      7 | R1-R4                                      | -     |     4 | CRCW040220R0FK                                                                      | VISHAY DALE                                   | 20            | RES; SMT (0402); 20; 1%; +/-100PPM/DEGC; 0.0630W                                                                                                                                   |
-|      8 | U1                                         | -     |     1 | MAX22421BASA+                                                                       | MAXIM                                         | MAX22421BASA+ | EVKIT PART - IC; MAX22421; ULTRA-LOW POWER 2CH REINFORCED DIGITAL ISOLATOR; PACKAGE LAND PATTERN: 90-0096; NSOIC8                                                                  |
-|      9 | VDDA, VDDB                                 | -     |     2 | 5010                                                                                | KEYSTONE                                      | N/A           | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; NOT FOR COLD TEST                                                            |
-|     10 | PCB                                        | -     |     1 | MAX2242XS                                                                           | MAXIM                                         | PCB           | PCB:MAX2242XS                                                                                                                                                                      |
-|     11 | CA1, CA2, CB1, CB2                         | DNP   |     4 | N/A                                                                                 | N/A                                           | OPEN          | PACKAGE OUTLINE 0402 NON- POLAR CAPACITOR - EVKIT                                                                                                                                  |
-|     12 | RA1, RA2, RB1, RB2                         | DNP   |     4 | N/A                                                                                 | N/A                                           | OPEN          | PACKAGE OUTLINE 0402 RESISTOR - EVKIT                                                                                                                                              |
+| ITEM | REF_DES | DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | A1, A2, B1, B2, REFA1, REFA2, REFB1, REFB2 | - | 8 | 142-0701-851 | JOHNSON COMPONENTS | 142-0701-851 | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS; |
+| 2 | C1, C2 | - | 2 | CC0603KRX7R0BB104; GRM188R72A104KA35; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K | YAGEO; MURATA; TAIYO YUDEN; AVX; MURATA | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 100V; X7R; CERAMIC |
+| 3 | C3, C4 | - | 2 | GRM21BR71H105KA12; CL21B105KBFNNN; C2012X7R1H105K085AC; UMK212B7105KG | MURATA; SAMSUNG ELECTRONICS; TDK; TAIYO YUDEN | 1UF | CAP; SMT (0805); 1UF; 10%; 50V; X7R; CERAMIC |
+| 4 | GNDA, GNDB | - | 2 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
+| 5 | J1, J2 | - | 2 | 5-146128-2 | TE CONNECTIVITY | 5-146128-2 | CONNECTOR; HEADER ASSEMBLY; BREAKAWAY MALE; SMT; STRAIGHT; 4PINS |
+| 6 | MTH1-MTH4 | - | 4 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND- THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| 7 | R1-R4 | - | 4 | CRCW040220R0FK | VISHAY DALE | 20 | RES; SMT (0402); 20; 1%; +/-100PPM/DEGC; 0.0630W |
+| 8 | U1 | - | 1 | MAX22421BASA+ | MAXIM | MAX22421BASA+ | EVKIT PART - IC; MAX22421; ULTRA-LOW POWER 2CH REINFORCED DIGITAL ISOLATOR; PACKAGE LAND PATTERN: 90-0096; NSOIC8 |
+| 9 | VDDA, VDDB | - | 2 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; NOT FOR COLD TEST |
+| 10 | PCB | - | 1 | MAX2242XS | MAXIM | PCB | PCB:MAX2242XS |
+| 11 | CA1, CA2, CB1, CB2 | DNP | 4 | N/A | N/A | OPEN | PACKAGE OUTLINE 0402 NON- POLAR CAPACITOR - EVKIT |
+| 12 | RA1, RA2, RB1, RB2 | DNP | 4 | N/A | N/A | OPEN | PACKAGE OUTLINE 0402 RESISTOR - EVKIT |
 
 Evaluates: MAX22420,
 
@@ -247,9 +247,9 @@ MAX22820, MAX22821
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 02/22           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 02/22 | Initial release | - |
 
 <!-- image -->
 

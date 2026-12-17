@@ -25,97 +25,97 @@ Smart Power Selector is a trademark of Maxim Integrated Products, Inc.
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8671EVKIT+ | EV Kit |
 
 +Denotes lead-free and RoHS-compliant.
 
 ## Component List
 
-| DESIGNATION           |   QTY | DESCRIPTION                                                                                                       |
-|-----------------------|-------|-------------------------------------------------------------------------------------------------------------------|
-| C1, C2                |     2 | 4.7µF ±10%, 16V X5R ceramic capacitors (0805) TDK C2012X5R1C475K Murata GRM21BR61C475KA Taiyo Yuden EMK212BJ475MG |
-| C3, C11               |     2 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K Murata GRM155R61A104K                            |
-| C4, C7                |     2 | 1µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J105M Murata GRM188R60J105K                             |
-| C5, C6                |     2 | 2.2µF ±10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J225K                                                 |
-| C8, C13-C16, C18, C19 |     7 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M Murata GRM21BR60J106K                            |
-| C9, C12, C17, C20     |     4 | 4.7µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475M Murata GRM188R60J475K                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 4.7µF ±10%, 16V X5R ceramic capacitors (0805) TDK C2012X5R1C475K Murata GRM21BR61C475KA Taiyo Yuden EMK212BJ475MG |
+| C3, C11 | 2 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K Murata GRM155R61A104K |
+| C4, C7 | 2 | 1µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J105M Murata GRM188R60J105K |
+| C5, C6 | 2 | 2.2µF ±10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J225K |
+| C8, C13-C16, C18, C19 | 7 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M Murata GRM21BR60J106K |
+| C9, C12, C17, C20 | 4 | 4.7µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475M Murata GRM188R60J475K |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim's website at www.maxim-ic.com.
 
 ## MAX8671 Evaluation Kit
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                                                                                                 |
-|-------------------------|-------|---------------------------------------------------------------------------------------------------------------------------------------------|
-| C10                     |     1 | 4700pF ±10%, 50V X7R ceramic capacitor (0402) TDK C1005X7R1H472K                                                                            |
-| C21                     |     1 | 0.01µF ±10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E103K                                                                            |
-| C22                     |     1 | 0.022µF ±10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E223K                                                                           |
-| C23                     |     1 | 0.047µF ±10%, 10V X5R ceramic capacitor (0402) TDK C1005X5R1A473K                                                                           |
-| C24, C27, C28, C29      |     0 | Not installed, capacitors (0402)                                                                                                            |
-| C25, C26                |     0 | Not installed, capacitors (1206)                                                                                                            |
-| D1-D4                   |     4 | Green surface-mount LEDs (0805) Lumex SML-LXT0805GW-TR                                                                                      |
-| J1, J4                  |     2 | USB mini-AB receptacles Cypress 131-0050-5110 Molex 67803-8021 or USB mini-B receptacle without position posts Hirose Electric UX60A-MB-5ST |
-| J2                      |     1 | Male 2.1mm power connector CUI PJ-002A-SMT                                                                                                  |
-| J3                      |     1 | 10-circuit, 1.25mm (0.049in) pitch surface-mount right-angle header, lead-free Molex 53261-1071                                             |
-| JU1, JU3-JU6, JU8, JU18 |     7 | 3-pin headers (0.1in)                                                                                                                       |
-| JU2, JU7                |     0 | Not installed, 3-pin headers                                                                                                                |
-| JU9                     |     1 | 4-pin header, three-way (0.1in)                                                                                                             |
-| JU10                    |     1 | 3 x 2-pin header (0.1in)                                                                                                                    |
-| JU11, JU12              |     2 | 4 x 2-pin headers (0.1in)                                                                                                                   |
-| JU13                    |     1 | 5 x 2-pin header (0.1in)                                                                                                                    |
-| JU14-JU17               |     4 | 2-pin headers (0.1in)                                                                                                                       |
-| L1, L2, L3              |     3 | 4.7µH, 770mA, 130m Ω inductors (3mm x 3mm x 1.2mm) Taiyo Yuden NR3012T4R7M                                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C10 | 1 | 4700pF ±10%, 50V X7R ceramic capacitor (0402) TDK C1005X7R1H472K |
+| C21 | 1 | 0.01µF ±10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E103K |
+| C22 | 1 | 0.022µF ±10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E223K |
+| C23 | 1 | 0.047µF ±10%, 10V X5R ceramic capacitor (0402) TDK C1005X5R1A473K |
+| C24, C27, C28, C29 | 0 | Not installed, capacitors (0402) |
+| C25, C26 | 0 | Not installed, capacitors (1206) |
+| D1-D4 | 4 | Green surface-mount LEDs (0805) Lumex SML-LXT0805GW-TR |
+| J1, J4 | 2 | USB mini-AB receptacles Cypress 131-0050-5110 Molex 67803-8021 or USB mini-B receptacle without position posts Hirose Electric UX60A-MB-5ST |
+| J2 | 1 | Male 2.1mm power connector CUI PJ-002A-SMT |
+| J3 | 1 | 10-circuit, 1.25mm (0.049in) pitch surface-mount right-angle header, lead-free Molex 53261-1071 |
+| JU1, JU3-JU6, JU8, JU18 | 7 | 3-pin headers (0.1in) |
+| JU2, JU7 | 0 | Not installed, 3-pin headers |
+| JU9 | 1 | 4-pin header, three-way (0.1in) |
+| JU10 | 1 | 3 x 2-pin header (0.1in) |
+| JU11, JU12 | 2 | 4 x 2-pin headers (0.1in) |
+| JU13 | 1 | 5 x 2-pin header (0.1in) |
+| JU14-JU17 | 4 | 2-pin headers (0.1in) |
+| L1, L2, L3 | 3 | 4.7µH, 770mA, 130m Ω inductors (3mm x 3mm x 1.2mm) Taiyo Yuden NR3012T4R7M |
 
 ## Component List (continued)
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                   |
-|-------------------|-------|---------------------------------------------------------------|
-| R1                |     1 | 200k Ω ±1% resistor (0402)                                    |
-| R2                |     1 | 61.9k Ω ±1% resistor (0402)                                   |
-| R3                |     1 | 332k Ω ±1% resistor (0402)                                    |
-| R4                |     1 | 75k Ω ±1% resistor (0402)                                     |
-| R5, R13, R14, R15 |     0 | Not installed, resistors (0402)                               |
-| R6-R9             |     4 | 560k Ω ±5% resistors (0402)                                   |
-| R10               |     1 | 100k Ω ±5% resistor (0603)                                    |
-| R11, R30          |     2 | 10k Ω ±1% resistors (0603)                                    |
-| R12               |     0 | Not installed, resistor (0603)                                |
-| R16, R28          |     2 | 0 Ω resistors (0402)                                          |
-| R17               |     1 | 20k Ω ±1% resistor (0402)                                     |
-| R18, R19, R21     |     3 | 100k Ω ±1% resistors (0402)                                   |
-| R20               |     1 | 80.6k Ω ±1% resistor (0402)                                   |
-| R22               |     1 | 232k Ω ±1% resistor (0402)                                    |
-| R23, R43, R46     |     0 | Not installed, resistors-PCB short (1206)                     |
-| R24-R27           |     4 | 221 Ω ±1% resistors (0402)                                    |
-| R29               |     1 | 10k Ω NTC thermistor (0402) Murata NCP15XH103F03 ( β = 3380K) |
-| R32               |     1 | 200k Ω , 25-turn potentiometer Bourns 3296Y-1-204 LF          |
-| R33, R39          |     2 | 50k Ω , 25-turn potentiometers Bourns 3296Y-1-503 LF          |
-| R34               |     1 | 6.04k Ω ±1% resistor (0603)                                   |
-| R35               |     1 | 4.02k Ω ±1% resistor (0603)                                   |
-| R36, R40          |     2 | 3.01k Ω ±1% resistors (0603)                                  |
-| R37               |     1 | 3.74k Ω ±1% resistor (0603)                                   |
-| R38               |     1 | 15k Ω ±1% resistor (0603)                                     |
-| R41, R42          |     0 | Not installed, resistors (0805)                               |
-| R44, R45          |     2 | 0 Ω resistors (0603)                                          |
-| R47               |     1 | 49.9k Ω ±1% resistor (0603)                                   |
-| U1                |     1 | MAX8671XETL+ (40-pin thin QFN, 5mm x 5mm x 0.8mm)             |
-| -                 |     1 | PCB: MAX8671 Evaluation Kit+                                  |
-| -                 |    16 | Shunts 2 position                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 200k Ω ±1% resistor (0402) |
+| R2 | 1 | 61.9k Ω ±1% resistor (0402) |
+| R3 | 1 | 332k Ω ±1% resistor (0402) |
+| R4 | 1 | 75k Ω ±1% resistor (0402) |
+| R5, R13, R14, R15 | 0 | Not installed, resistors (0402) |
+| R6-R9 | 4 | 560k Ω ±5% resistors (0402) |
+| R10 | 1 | 100k Ω ±5% resistor (0603) |
+| R11, R30 | 2 | 10k Ω ±1% resistors (0603) |
+| R12 | 0 | Not installed, resistor (0603) |
+| R16, R28 | 2 | 0 Ω resistors (0402) |
+| R17 | 1 | 20k Ω ±1% resistor (0402) |
+| R18, R19, R21 | 3 | 100k Ω ±1% resistors (0402) |
+| R20 | 1 | 80.6k Ω ±1% resistor (0402) |
+| R22 | 1 | 232k Ω ±1% resistor (0402) |
+| R23, R43, R46 | 0 | Not installed, resistors-PCB short (1206) |
+| R24-R27 | 4 | 221 Ω ±1% resistors (0402) |
+| R29 | 1 | 10k Ω NTC thermistor (0402) Murata NCP15XH103F03 ( β = 3380K) |
+| R32 | 1 | 200k Ω , 25-turn potentiometer Bourns 3296Y-1-204 LF |
+| R33, R39 | 2 | 50k Ω , 25-turn potentiometers Bourns 3296Y-1-503 LF |
+| R34 | 1 | 6.04k Ω ±1% resistor (0603) |
+| R35 | 1 | 4.02k Ω ±1% resistor (0603) |
+| R36, R40 | 2 | 3.01k Ω ±1% resistors (0603) |
+| R37 | 1 | 3.74k Ω ±1% resistor (0603) |
+| R38 | 1 | 15k Ω ±1% resistor (0603) |
+| R41, R42 | 0 | Not installed, resistors (0805) |
+| R44, R45 | 2 | 0 Ω resistors (0603) |
+| R47 | 1 | 49.9k Ω ±1% resistor (0603) |
+| U1 | 1 | MAX8671XETL+ (40-pin thin QFN, 5mm x 5mm x 0.8mm) |
+| - | 1 | PCB: MAX8671 Evaluation Kit+ |
+| - | 16 | Shunts 2 position |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| Bourns, Inc.          | 951-781-5690 | www.bourns.com        |
-| CUI Inc.              | 503-612-2300 | www.cui.com           |
-| Molex                 | 630-969-4550 | www.molex.com         |
-| Murata Mfg. Co., Ltd. | 814-237-1431 | www.murata.com        |
-| Taiyo Yuden           | 408-573-4150 | www.t-yuden.com       |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com |
-| TOKO                  | 847-297-0070 | www.toko.com          |
-| Vishay                | 402-563-6866 | www.vishay.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Bourns, Inc. | 951-781-5690 | www.bourns.com |
+| CUI Inc. | 503-612-2300 | www.cui.com |
+| Molex | 630-969-4550 | www.molex.com |
+| Murata Mfg. Co., Ltd. | 814-237-1431 | www.murata.com |
+| Taiyo Yuden | 408-573-4150 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO | 847-297-0070 | www.toko.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX8671 when contacting these component suppliers.
 
@@ -164,13 +164,13 @@ All  regulators are powered from the system supply (SYS) by default. An option i
 
 ## Table 1. Default Output Voltages and Maximum Load Currents
 
-| OUTPUT   | TYPE      |   DEFAULT VOLTAGE (V) |   MAX CURRENT (mA) |
-|----------|-----------|-----------------------|--------------------|
-| OUT1     | Step-Down |                   3.3 |                425 |
-| OUT2     | Step-Down |                   1.8 |                425 |
-| OUT3     | Step-Down |                   1.2 |                425 |
-| OUT4     | LDO       |                   2.5 |                180 |
-| OUT5     | LDO       |                   3.3 |                180 |
+| OUTPUT | TYPE | DEFAULT VOLTAGE (V) | MAX CURRENT (mA) |
+| - | - | - | - |
+| OUT1 | Step-Down | 3.3 | 425 |
+| OUT2 | Step-Down | 1.8 | 425 |
+| OUT3 | Step-Down | 1.2 | 425 |
+| OUT4 | LDO | 2.5 | 180 |
+| OUT5 | LDO | 3.3 | 180 |
 
 ## Setting the Output Voltages
 
@@ -216,47 +216,47 @@ Output indicators are provided on the MAX8671 EV kit for  the  two  charge  stat
 
 ## Table 2. Jumper Functions
 
-| JUMPER              | NODE OR FUNCTION               | POSITION     | LOGIC LEVEL   | FUNCTION                                                               |
-|---------------------|--------------------------------|--------------|---------------|------------------------------------------------------------------------|
-| JU1                 | EN                             | 1-2          | Low           | All regulators disabled                                                |
-| JU1                 | EN                             | 2-3*         | High          | All regulators enabled                                                 |
-| JU2 (not installed) | PWM                            | 1-2 or Open* | Low           | Auto PWM                                                               |
-| JU2 (not installed) | PWM                            | 2-3          | High          | Forced PWM                                                             |
-| JU3                 | PEN1                           | 1-2*         | Low           | USB mode                                                               |
-| JU3                 | PEN1                           | 2-3          | High          | DC mode                                                                |
-| JU4                 | PEN2                           | 1-2*         | Low           | USB 100mA limit                                                        |
-| JU4                 | PEN2                           | 2-3          | High          | USB 500mA limit                                                        |
-| JU5                 | USUS                           | 1-2*         | Low           | USB enabled                                                            |
-| JU5                 | USUS                           | 2-3          | High          | USB suspended                                                          |
-| JU6                 | CEN                            | 1-2*         | Low           | Charger enabled                                                        |
-| JU6                 | CEN                            | 2-3          | High          | Charger disabled                                                       |
-| JU7 (not installed) | REG3L                          | -            | -             | Not used by the MAX8671X                                               |
-| JU8                 | VLOGIC                         | 1-2          | -             | Logic pulled up to OUT1                                                |
-| JU8                 | VLOGIC                         | 2-3*         | -             | Logic pulled up to SYS                                                 |
-| JU8                 | VLOGIC                         | Open         | -             | External VLOGIC                                                        |
-| JU9                 | BVSET                          | 1-2          | Low           | 4.1V battery                                                           |
-| JU9                 | BVSET                          | 1-3          | Mid           | 4.4V battery                                                           |
-| JU9                 | BVSET                          | 1-4*         | High          | 4.2V battery                                                           |
-| JU9                 | BVSET                          | Open         | High          | 4.2V battery                                                           |
-| JU10                | Thermistor Select              | 1-2          | -             | On-board thermistor R29                                                |
-| JU10                | Thermistor Select              | 3-4*         | -             | Simulate room temp R30                                                 |
-| JU10                | Thermistor Select              | 5-6          | -             | Simulate any temperature with trim potentiometer R32                   |
-| JU10                | Thermistor Select              | Open         | -             | Simulate cold or connect an external thermistor to the THM pad or J3-6 |
-| JU11                | DC Input Current Select        | 1-2*         | -             | 1A                                                                     |
-| JU11                | DC Input Current Select        | 3-4          | -             | 750mA                                                                  |
-| JU11                | DC Input Current Select        | 5-6          | -             | 500mA                                                                  |
-| JU11                | DC Input Current Select        | 7-8          | -             | Adjustable with trim potentiometer R33                                 |
-| JU11                | DC Input Current Select        | Open         | -             | No DC current                                                          |
-| JU12                | Charger Maximum Current Select | 1-2          | -             | 1A                                                                     |
-| JU12                | Charger Maximum Current Select | 3-4*         | -             | 800mA                                                                  |
-| JU12                | Charger Maximum Current Select | 5-6          | -             | 200mA                                                                  |
-| JU12                | Charger Maximum Current Select | 7-8          | -             | Adjustable with trim potentiometer R39                                 |
-| JU12                | Charger Maximum Current Select | Open         | -             | No charge current                                                      |
-| JU13                | Charge Timer Select            | -            | -             | See Table 3                                                            |
-| JU14                | CST1 Indicator LED             | Open*        | -             | No indicator LED                                                       |
-| JU14                | CST1 Indicator LED             | Short        | -             | Indicator LED                                                          |
-| JU15                | CST2 Indicator LED             | Open*        | -             | No indicator LED                                                       |
-| JU15                | CST2 Indicator LED             | Short        | -             | Indicator LED                                                          |
+| JUMPER | NODE OR FUNCTION | POSITION | LOGIC LEVEL | FUNCTION |
+| - | - | - | - | - |
+| JU1 | EN | 1-2 | Low | All regulators disabled |
+| JU1 | EN | 2-3* | High | All regulators enabled |
+| JU2 (not installed) | PWM | 1-2 or Open* | Low | Auto PWM |
+| JU2 (not installed) | PWM | 2-3 | High | Forced PWM |
+| JU3 | PEN1 | 1-2* | Low | USB mode |
+| JU3 | PEN1 | 2-3 | High | DC mode |
+| JU4 | PEN2 | 1-2* | Low | USB 100mA limit |
+| JU4 | PEN2 | 2-3 | High | USB 500mA limit |
+| JU5 | USUS | 1-2* | Low | USB enabled |
+| JU5 | USUS | 2-3 | High | USB suspended |
+| JU6 | CEN | 1-2* | Low | Charger enabled |
+| JU6 | CEN | 2-3 | High | Charger disabled |
+| JU7 (not installed) | REG3L | - | - | Not used by the MAX8671X |
+| JU8 | VLOGIC | 1-2 | - | Logic pulled up to OUT1 |
+| JU8 | VLOGIC | 2-3* | - | Logic pulled up to SYS |
+| JU8 | VLOGIC | Open | - | External VLOGIC |
+| JU9 | BVSET | 1-2 | Low | 4.1V battery |
+| JU9 | BVSET | 1-3 | Mid | 4.4V battery |
+| JU9 | BVSET | 1-4* | High | 4.2V battery |
+| JU9 | BVSET | Open | High | 4.2V battery |
+| JU10 | Thermistor Select | 1-2 | - | On-board thermistor R29 |
+| JU10 | Thermistor Select | 3-4* | - | Simulate room temp R30 |
+| JU10 | Thermistor Select | 5-6 | - | Simulate any temperature with trim potentiometer R32 |
+| JU10 | Thermistor Select | Open | - | Simulate cold or connect an external thermistor to the THM pad or J3-6 |
+| JU11 | DC Input Current Select | 1-2* | - | 1A |
+| JU11 | DC Input Current Select | 3-4 | - | 750mA |
+| JU11 | DC Input Current Select | 5-6 | - | 500mA |
+| JU11 | DC Input Current Select | 7-8 | - | Adjustable with trim potentiometer R33 |
+| JU11 | DC Input Current Select | Open | - | No DC current |
+| JU12 | Charger Maximum Current Select | 1-2 | - | 1A |
+| JU12 | Charger Maximum Current Select | 3-4* | - | 800mA |
+| JU12 | Charger Maximum Current Select | 5-6 | - | 200mA |
+| JU12 | Charger Maximum Current Select | 7-8 | - | Adjustable with trim potentiometer R39 |
+| JU12 | Charger Maximum Current Select | Open | - | No charge current |
+| JU13 | Charge Timer Select | - | - | See Table 3 |
+| JU14 | CST1 Indicator LED | Open* | - | No indicator LED |
+| JU14 | CST1 Indicator LED | Short | - | Indicator LED |
+| JU15 | CST2 Indicator LED | Open* | - | No indicator LED |
+| JU15 | CST2 Indicator LED | Short | - | Indicator LED |
 
 ## MAX8671 Evaluation Kit
 
@@ -266,51 +266,51 @@ Output indicators are provided on the MAX8671 EV kit for  the  two  charge  stat
 
 ## Table 2. Jumper Functions (continued)
 
-| JUMPER   | NODE OR FUNCTION   | POSITION   | LOGIC LEVEL   | FUNCTION            |
-|----------|--------------------|------------|---------------|---------------------|
-| JU16     | DOK Indicator LED  | Open*      | -             | No indicator LED    |
-| JU16     | DOK Indicator LED  | Short      | -             | Indicator LED       |
-| JU17     | UOK Indicator LED  | Open*      | -             | No indicator LED    |
-| JU17     | UOK Indicator LED  | Short      | -             | Indicator LED       |
-| JU18     | DC Input Connector | 1-2*       | -             | Barrel connector J2 |
-| JU18     | DC Input Connector | 2-3        | -             | USB connector J4    |
-| JU18     | DC Input Connector | Open       | -             | DC pad              |
+| JUMPER | NODE OR FUNCTION | POSITION | LOGIC LEVEL | FUNCTION |
+| - | - | - | - | - |
+| JU16 | DOK Indicator LED | Open* | - | No indicator LED |
+| JU16 | DOK Indicator LED | Short | - | Indicator LED |
+| JU17 | UOK Indicator LED | Open* | - | No indicator LED |
+| JU17 | UOK Indicator LED | Short | - | Indicator LED |
+| JU18 | DC Input Connector | 1-2* | - | Barrel connector J2 |
+| JU18 | DC Input Connector | 2-3 | - | USB connector J4 |
+| JU18 | DC Input Connector | Open | - | DC pad |
 
 *Default position.
 
 ## Table 3. JU13 Charge Timer Select
 
-| JU13: 9-10   | JU13: 7-8   | JU13: 5-6   | JU13: 3-4   | JU13: 1-2   |           |            |            |
-|--------------|-------------|-------------|-------------|-------------|-----------|------------|------------|
-| -            | C23         | C22         | C21         | C10         | CCT (nF)  | t PQ (min) | t FC (min) |
-| -            | 0.047µF     | 0.022µF     | 0.01µF      | 4700pF      |           |            |            |
-| 0            | 0           | 0           | 0           | 0           | 0         | 0          | 0          |
-| 0            | 0           | 0           | 0           | 1           | 4.70      | 10.5       | 21         |
-| 0            | 0           | 0           | 1           | 0           | 10.0      | 2.20       | 44         |
-| 0            | 0           | 0           | 1           | 1           | 14.7      | 3.25       | 65         |
-| 0            | 0           | 1           | 0           | 0           | 22.0      | 5.00       | 100        |
-| 0            | 0           | 1           | 0           | 1           | 26.7      | 6.05       | 121        |
-| 0            | 0           | 1           | 1           | 0           | 32.0      | 7.20       | 144        |
-| 0            | 0           | 1           | 1           | 1           | 36.7      | 8.25       | 165        |
-| 0            | 1           | 0           | 0           | 0           | 47.0      | 10.5       | 210        |
-| 0            | 1           | 0           | 0           | 1           | 51.7      | 11.6       | 231        |
-| 0            | 1           | 0           | 1           | 0           | 57.0      | 12.7       | 254        |
-| 0            | 1           | 0           | 1           | 1           | 61.7      | 13.8       | 275        |
-| 0            | 1           | 1           | 0           | 0           | 69.0      | 15.5       | 310        |
-| 0            | 1           | 1           | 0           | 1 0         | 73.7 79.0 | 16.6       | 331        |
-| 0            | 1           | 1 1         | 1           | 1           | 83.7      | 17.7 18.8  | 354 375    |
-| 0 1          | 1 0         | 0           | 1 0         | 0           | -         | ∞          | ∞          |
+| JU13: 9-10 | JU13: 7-8 | JU13: 5-6 | JU13: 3-4 | JU13: 1-2 |  |  |  |
+| - | - | - | - | - | - | - | - |
+| - | C23 | C22 | C21 | C10 | CCT (nF) | t PQ (min) | t FC (min) |
+| - | 0.047µF | 0.022µF | 0.01µF | 4700pF |  |  |  |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 1 | 4.70 | 10.5 | 21 |
+| 0 | 0 | 0 | 1 | 0 | 10.0 | 2.20 | 44 |
+| 0 | 0 | 0 | 1 | 1 | 14.7 | 3.25 | 65 |
+| 0 | 0 | 1 | 0 | 0 | 22.0 | 5.00 | 100 |
+| 0 | 0 | 1 | 0 | 1 | 26.7 | 6.05 | 121 |
+| 0 | 0 | 1 | 1 | 0 | 32.0 | 7.20 | 144 |
+| 0 | 0 | 1 | 1 | 1 | 36.7 | 8.25 | 165 |
+| 0 | 1 | 0 | 0 | 0 | 47.0 | 10.5 | 210 |
+| 0 | 1 | 0 | 0 | 1 | 51.7 | 11.6 | 231 |
+| 0 | 1 | 0 | 1 | 0 | 57.0 | 12.7 | 254 |
+| 0 | 1 | 0 | 1 | 1 | 61.7 | 13.8 | 275 |
+| 0 | 1 | 1 | 0 | 0 | 69.0 | 15.5 | 310 |
+| 0 | 1 | 1 | 0 | 1 0 | 73.7 79.0 | 16.6 | 331 |
+| 0 | 1 | 1 1 | 1 | 1 | 83.7 | 17.7 18.8 | 354 375 |
+| 0 1 | 1 0 | 0 | 1 0 | 0 | - | ∞ | ∞ |
 
 ## Table 4. Modifications to Support
 
 ## a 100k Ω Thermistor
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| R11           |     1 | 100k Ω ±1% resistor (0603)                                         |
-| R29           |     1 | 100k Ω ±1% NTC thermistor (0402) Murata NCP15WF104F03 ( β = 4250K) |
-| R30           |     1 | 100k Ω ±5% resistor (0603)                                         |
-| R32           |     1 | 500k Ω 25-turn potentiometer Bourns 3296Y-1-504 LF                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R11 | 1 | 100k Ω ±1% resistor (0603) |
+| R29 | 1 | 100k Ω ±1% NTC thermistor (0402) Murata NCP15WF104F03 ( β = 4250K) |
+| R30 | 1 | 100k Ω ±5% resistor (0603) |
+| R32 | 1 | 500k Ω 25-turn potentiometer Bourns 3296Y-1-504 LF |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

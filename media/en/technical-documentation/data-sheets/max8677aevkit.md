@@ -7,16 +7,16 @@ The MAX8677A evaluation kit (EV kit) demonstrates the MAX8677A dual-input charge
 
 Smart Power Selector is a trademark of Maxim Integrated Products, Inc.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                             |
-|---------------|-------|-------------------------------------------------------------------------------------------------------------------------|
-| C1, C2, C3    |     3 | 4.7µF ±10%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A475K                                                        |
-| C4            |     1 | 10µF ±10%, 16V X5R ceramic capacitor (1206) Taiyo Yuden EMK316BJ106KL                                                   |
-| C5            |     1 | 0.068µF ±10%, 10V X7R ceramic capacitor (0402) TDK C1005X5R1A683K                                                       |
-| C6            |     1 | 0.1µF ±10%, 10V X7R ceramic capacitor (0402) TDK C1005X5R1A683K                                                         |
-| C7, C8        |     0 | Not installed, capacitors                                                                                               |
-| D1-D5         |     5 | Small red LEDs Panasonic LNJ208R8ARA                                                                                    |
-| J1            |     1 | USB type-AB mini jack, right-angle Molex 56579-0576                                                                     |
-| JU1-JU5       |     5 | 3-pin headers 36-pin header, 0.1in centers (comes in 36-pin strips, cut to fit) Sullins PEC36SAAN Digi-Key S1012E-36-ND |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 4.7µF ±10%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A475K |
+| C4 | 1 | 10µF ±10%, 16V X5R ceramic capacitor (1206) Taiyo Yuden EMK316BJ106KL |
+| C5 | 1 | 0.068µF ±10%, 10V X7R ceramic capacitor (0402) TDK C1005X5R1A683K |
+| C6 | 1 | 0.1µF ±10%, 10V X7R ceramic capacitor (0402) TDK C1005X5R1A683K |
+| C7, C8 | 0 | Not installed, capacitors |
+| D1-D5 | 5 | Small red LEDs Panasonic LNJ208R8ARA |
+| J1 | 1 | USB type-AB mini jack, right-angle Molex 56579-0576 |
+| JU1-JU5 | 5 | 3-pin headers 36-pin header, 0.1in centers (comes in 36-pin strips, cut to fit) Sullins PEC36SAAN Digi-Key S1012E-36-ND |
 
 ## Features
 
@@ -30,24 +30,24 @@ Smart Power Selector is a trademark of Maxim Integrated Products, Inc.
 
 ## Ordering Information
 
-| PART           | TEMP RANGE   | IC PACKAGE              |
-|----------------|--------------|-------------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8677AEVKIT+ | 0°C to +70°C | 24 Thin QFN (4mm x 4mm) |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                             |
-|---------------|-------|-------------------------------------------------------------------------------------------------------------------------|
-| JU6, JU7      |     2 | 2-pin headers 36-pin header, 0.1in centers (comes in 36-pin strips, cut to fit) Sullins PEC36SAAN Digi-Key S1012E-36-ND |
-| R1-R5,        |     5 | 4.7k Ω ±5% resistors (0402), lead free                                                                                  |
-| R6            |     1 | 1.5k Ω ±1% resistor (0402), lead free                                                                                   |
-| R7            |     1 | 3.01k Ω ±1% resistor (0402), lead free                                                                                  |
-| R8, R9        |     2 | 10k Ω ±1% resistors (0402), lead free                                                                                   |
-| R10           |     1 | Not installed, resistor (0402)                                                                                          |
-| NTC           |     0 | Not installed, NTC thermistor (0603)                                                                                    |
-| U1            |     1 | MAX8677AETG+                                                                                                            |
-| -             |     5 | Shunts Sullins Electronics Corp. STC02SYAN Mouser 151-8000 or Digi-Key # S9000-ND or equivalent                         |
-| -             |     1 | PCB: MAX8677A Evaluation Kit+                                                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU6, JU7 | 2 | 2-pin headers 36-pin header, 0.1in centers (comes in 36-pin strips, cut to fit) Sullins PEC36SAAN Digi-Key S1012E-36-ND |
+| R1-R5, | 5 | 4.7k Ω ±5% resistors (0402), lead free |
+| R6 | 1 | 1.5k Ω ±1% resistor (0402), lead free |
+| R7 | 1 | 3.01k Ω ±1% resistor (0402), lead free |
+| R8, R9 | 2 | 10k Ω ±1% resistors (0402), lead free |
+| R10 | 1 | Not installed, resistor (0402) |
+| NTC | 0 | Not installed, NTC thermistor (0603) |
+| U1 | 1 | MAX8677AETG+ |
+| - | 5 | Shunts Sullins Electronics Corp. STC02SYAN Mouser 151-8000 or Digi-Key # S9000-ND or equivalent |
+| - | 1 | PCB: MAX8677A Evaluation Kit+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products 1
 
@@ -57,14 +57,14 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component Suppliers
 
-| SUPPLIER        | PHONE        | WEBSITE               |
-|-----------------|--------------|-----------------------|
-| Kamaya Inc.     | 260-489-1533 | www.kamaya.com        |
-| Mouser/Molex    | 800-346-6873 | www.mouser.com/molex  |
-| Panasonic Corp. | 714-373-7366 | www.panasonic.com     |
-| Taiyo Yuden     | 408-573-4150 | www.t-yuden.com       |
-| TDK Corp.       | 847-803-6100 | www.component.tdk.com |
-| Vishay          | 402-563-6866 | www.vishay.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Kamaya Inc. | 260-489-1533 | www.kamaya.com |
+| Mouser/Molex | 800-346-6873 | www.mouser.com/molex |
+| Panasonic Corp. | 714-373-7366 | www.panasonic.com |
+| Taiyo Yuden | 408-573-4150 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX8677A when contacting these component suppliers.
 
@@ -91,15 +91,15 @@ Figure 1. Test Procedure Setup
 
 ## Table 1. Jumper Settings
 
-| JUMPER   | LABEL   | DEFAULT POSITION   | NOTES                                         |
-|----------|---------|--------------------|-----------------------------------------------|
-| JU1      | CEN     | 2-3                | Enables charger                               |
-| JU2      | PEN1    | 1-2                | Configures DC input as adapter source         |
-| JU3      | PEN2    | 1-2                | 500mA setting for USB power at DC input       |
-| JU4      | TSET    | Open               | 5% (1-2), 10% (open), 15% (2-3)               |
-| JU5      | USUS    | 2-3                | Not in USB suspend mode                       |
-| JU6      | -       | Open               | Ties THM to GND to bypass thermistor function |
-| JU7      | -       | Short              | Connects V LOGIC to VL                        |
+| JUMPER | LABEL | DEFAULT POSITION | NOTES |
+| - | - | - | - |
+| JU1 | CEN | 2-3 | Enables charger |
+| JU2 | PEN1 | 1-2 | Configures DC input as adapter source |
+| JU3 | PEN2 | 1-2 | 500mA setting for USB power at DC input |
+| JU4 | TSET | Open | 5% (1-2), 10% (open), 15% (2-3) |
+| JU5 | USUS | 2-3 | Not in USB suspend mode |
+| JU6 | - | Open | Ties THM to GND to bypass thermistor function |
+| JU7 | - | Short | Connects V LOGIC to VL |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -134,16 +134,16 @@ Follow the steps below to ensure that the EV kit is configured for operation in 
 
 Table 2. Input Limiter Control Logic
 
-| POWER SOURCE                           | DOK   | UOK   | PEN1   | PEN2   | USUS   | DC INPUT CURRENT LIMIT   | USB INPUT CURRENT LIMIT               | MAXIMUM CHARGE CURRENT*   |
-|----------------------------------------|-------|-------|--------|--------|--------|--------------------------|---------------------------------------|---------------------------|
-| AC adapter at DC input                 | L     | x     | H      | x      | x      | 3000/R6                  | USB input off. DC input has priority. | 3000/R7                   |
-| USB power at DC input                  | L     | x     | L      | L      | L      | 100mA                    | USB input off. DC input has priority. | 100mA                     |
-| USB power at DC input                  | L     | x     | L      | H      | L      | 500mA                    | USB input off. DC input has priority. | 500mA                     |
-| USB power at DC input                  | L     | x     | L      | X      | H      | USB suspend              | USB input off. DC input has priority. | 0                         |
-| USB power at USB input, DC unconnected | H     | L     | x      | L      | L      | No DC input              | 100mA                                 | 3000/R7                   |
-| USB power at USB input, DC unconnected | H     | L     | x      | H      | L      | No DC input              | 500mA                                 | 3000/R7                   |
-| USB power at USB input, DC unconnected | H     | L     | x      | x      | H      | No DC input              | USB suspend                           | 0                         |
-| DC and USB unconnected                 | H     | H     | x      | x      | x      | No DC input              | No USB input                          | 0                         |
+| POWER SOURCE | DOK | UOK | PEN1 | PEN2 | USUS | DC INPUT CURRENT LIMIT | USB INPUT CURRENT LIMIT | MAXIMUM CHARGE CURRENT* |
+| - | - | - | - | - | - | - | - | - |
+| AC adapter at DC input | L | x | H | x | x | 3000/R6 | USB input off. DC input has priority. | 3000/R7 |
+| USB power at DC input | L | x | L | L | L | 100mA | USB input off. DC input has priority. | 100mA |
+| USB power at DC input | L | x | L | H | L | 500mA | USB input off. DC input has priority. | 500mA |
+| USB power at DC input | L | x | L | X | H | USB suspend | USB input off. DC input has priority. | 0 |
+| USB power at USB input, DC unconnected | H | L | x | L | L | No DC input | 100mA | 3000/R7 |
+| USB power at USB input, DC unconnected | H | L | x | H | L | No DC input | 500mA | 3000/R7 |
+| USB power at USB input, DC unconnected | H | L | x | x | H | No DC input | USB suspend | 0 |
+| DC and USB unconnected | H | H | x | x | x | No DC input | No USB input | 0 |
 
 <!-- image -->
 

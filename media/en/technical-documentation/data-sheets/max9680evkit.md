@@ -21,33 +21,33 @@ The MAX9680 provides an internal fixed gain of 5.2V/V and has an internal 2-pole
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9680EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                              |
-|---------------|-------|------------------------------------------------------------------------------------------|
-| C1            |     1 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
-| C2            |     1 | 10 F F Q 20%, 6.3V X7R ceramic capacitor (0805) Murata GRM21BR70J106K TDK C2012X7R0J106K |
-| IN, OUT       |     2 | 75 I BNC PCB vertical-mount connectors                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| C2 | 1 | 10 F F Q 20%, 6.3V X7R ceramic capacitor (0805) Murata GRM21BR70J106K TDK C2012X7R0J106K |
+| IN, OUT | 2 | 75 I BNC PCB vertical-mount connectors |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                      |
-|---------------|-------|------------------------------------------------------------------|
-| JU1, JU2      |     2 | 3-pin headers                                                    |
-| JU3, JU4      |     2 | 2-pin headers                                                    |
-| R1            |     1 | 75 I Q 1% resistor (0603)                                        |
-| R2, R3, R4    |     0 | Not installed, resistors (0603)                                  |
-| U1            |     1 | Single-channel video-filter amplifier (6 SC70) Maxim MAX9680AXT+ |
-| -             |     1 | PCB: MAX9680 EVALUATION KIT+                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2 | 2 | 3-pin headers |
+| JU3, JU4 | 2 | 2-pin headers |
+| R1 | 1 | 75 I Q 1% resistor (0603) |
+| R2, R3, R4 | 0 | Not installed, resistors (0603) |
+| U1 | 1 | Single-channel video-filter amplifier (6 SC70) Maxim MAX9680AXT+ |
+| - | 1 | PCB: MAX9680 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9680 when contacting these component suppliers.
 
@@ -109,10 +109,10 @@ The MAX9680 EV kit connects directly to the video cable through a 75 I series ba
 
 ## Table 1. Jumper JU1 Settings
 
-| SHUNT POSITION   | ENABLE PIN       | OUTPUT   |
-|------------------|------------------|----------|
-| 1-2*             | Connected to VDD | Enabled  |
-| 2-3              | Connected to GND | Disabled |
+| SHUNT POSITION | ENABLE PIN | OUTPUT |
+| - | - | - |
+| 1-2* | Connected to VDD | Enabled |
+| 2-3 | Connected to GND | Disabled |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

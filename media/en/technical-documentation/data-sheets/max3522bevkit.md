@@ -92,12 +92,12 @@ The voltage gain should be between 24.2dB and 26.2dB under gain code 63.
 
 ## Component Suppliers
 
-| SUPPLIER                   | WEBSITE                     |
-|----------------------------|-----------------------------|
-| Emerson Network Power      | www.emersonnetworkpower.com |
-| Keystone Electronics Corp. | www.keyelco.com             |
-| Murata Americas            | www.murata.com              |
-| MACOM                      | www.macom.com               |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Emerson Network Power | www.emersonnetworkpower.com |
+| Keystone Electronics Corp. | www.keyelco.com |
+| Murata Americas | www.murata.com |
+| MACOM | www.macom.com |
 
 │
 
@@ -117,9 +117,9 @@ To  minimize  coupling  between  different  sections  of  the device, the ideal 
 
 <!-- image -->
 
-| Description   | FERRITE-BEAD (0805) MURATA BLM21AG601SN1D FERRITE-BEAD(1206) MURATA BLM31PG121SN1   | C13 8 0.01 μ F ±10% ceramic capacitors (0603) MURATA GRM188R71C103KA01 1 10 μ F ±10% ceramic capacitors (0805) MURATA GRM21BR71A106KE51   | 2 6.8pF ±0.25PF ceramic capacitors (0603) MURATA GRM39C0G6R8C050   | 2 12pF ±0.25PF ceramic capacitors (0603) MURATA GRM1885C1H120FZ01 1 5.6PF ±0.25PF ceramic capacitors (0603) MURATA GRM1885C1H5R6CA01   | SMA end-launch jack receptacles Emerson JOHNSON COMPONENTS 142-0701-801 3   | 1 2X 13 FEMALE HEADERS and FUTURE TECHNOLOGY DEVICES INTL LTD, FT4232H_MINI_MODULE   | 2 PC mini red test point KEYSTONE 5000   | 3 PC mini black test point KEYSTONE 5001   | PC mini yellow test point KEYSTONE 5004   | 47nH ±5% ceramic chip inductor (0603)   | 2 2 33nH ±2% wire wound chip inductor (0603)   | 100K Ω ±5% resistor (0603)   | 1         | 2 33.2 Ω ±1% resistor (0805) 2 43.2 Ω ±1% resistor(1206)   | 2 86.6 Ω ±1% resistor(1206) 1 0 Ω resistor (0603)   | 2 100 Ω ±1% resistor (0603)   | 10K Ω ±1% resistor (0603)   | 71.5 Ω ±1% resistor (0603)   | 1:4 transformer MACOM MABA-011061 1:1 transformer MACOM MABA-011026   | DOCSIS 3.1 upstream amplifier (56L TQFN) MAXIM MAX3522BCTN+   | PCB: MAX3522B EVALUATION KIT#   | Mini-USB type A-to-type B cable   |
-|---------------|-------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------|--------------------------------------------------------------------------------------|------------------------------------------|--------------------------------------------|-------------------------------------------|-----------------------------------------|------------------------------------------------|------------------------------|-----------|------------------------------------------------------------|-----------------------------------------------------|-------------------------------|-----------------------------|------------------------------|-----------------------------------------------------------------------|---------------------------------------------------------------|---------------------------------|-----------------------------------|
-| Qty           | Designation B1, B2 2 B3, B4 2                                                       | C1-C3, C5, C7, C8, C10, C6                                                                                                                | C14, C15 C16, C17                                                  | C18                                                                                                                                    | J1-J3                                                                       | J4                                                                                   | JP3, JP5                                 | JP4, JP6, JP7                              | TP1-TP3, TP8 3                            | L1, L2                                  | L3, L4                                         | R4                           | R2 R5, R7 | R3,                                                        | R6, R8 R9 R12, R13                                  | R15, R16 2                    | R17, R18 2                  | T1, T2 2                     | T3 1                                                                  | U1 1                                                          | - 1                             | - 1                               |
+| Description | FERRITE-BEAD (0805) MURATA BLM21AG601SN1D FERRITE-BEAD(1206) MURATA BLM31PG121SN1 | C13 8 0.01 μ F ±10% ceramic capacitors (0603) MURATA GRM188R71C103KA01 1 10 μ F ±10% ceramic capacitors (0805) MURATA GRM21BR71A106KE51 | 2 6.8pF ±0.25PF ceramic capacitors (0603) MURATA GRM39C0G6R8C050 | 2 12pF ±0.25PF ceramic capacitors (0603) MURATA GRM1885C1H120FZ01 1 5.6PF ±0.25PF ceramic capacitors (0603) MURATA GRM1885C1H5R6CA01 | SMA end-launch jack receptacles Emerson JOHNSON COMPONENTS 142-0701-801 3 | 1 2X 13 FEMALE HEADERS and FUTURE TECHNOLOGY DEVICES INTL LTD, FT4232H_MINI_MODULE | 2 PC mini red test point KEYSTONE 5000 | 3 PC mini black test point KEYSTONE 5001 | PC mini yellow test point KEYSTONE 5004 | 47nH ±5% ceramic chip inductor (0603) | 2 2 33nH ±2% wire wound chip inductor (0603) | 100K Ω ±5% resistor (0603) | 1 | 2 33.2 Ω ±1% resistor (0805) 2 43.2 Ω ±1% resistor(1206) | 2 86.6 Ω ±1% resistor(1206) 1 0 Ω resistor (0603) | 2 100 Ω ±1% resistor (0603) | 10K Ω ±1% resistor (0603) | 71.5 Ω ±1% resistor (0603) | 1:4 transformer MACOM MABA-011061 1:1 transformer MACOM MABA-011026 | DOCSIS 3.1 upstream amplifier (56L TQFN) MAXIM MAX3522BCTN+ | PCB: MAX3522B EVALUATION KIT# | Mini-USB type A-to-type B cable |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Qty | Designation B1, B2 2 B3, B4 2 | C1-C3, C5, C7, C8, C10, C6 | C14, C15 C16, C17 | C18 | J1-J3 | J4 | JP3, JP5 | JP4, JP6, JP7 | TP1-TP3, TP8 3 | L1, L2 | L3, L4 | R4 | R2 R5, R7 | R3, | R6, R8 R9 R12, R13 | R15, R16 2 | R17, R18 2 | T1, T2 2 | T3 1 | U1 1 | - 1 | - 1 |
 
 Evaluates: MAX3522B
 
@@ -161,17 +161,17 @@ MAX3522B EV Kit-Bottom
 
 #Denotes RoHS compliant.
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX3522BEVKIT# | EV Kit |
 
 │
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/17            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-8629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

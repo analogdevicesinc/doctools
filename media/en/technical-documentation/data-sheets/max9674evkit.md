@@ -19,33 +19,33 @@ The  EV  kit  includes  Windows®  2000,  Windows  XP®-, and Windows Vista®-co
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9674EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                                                              |   QTY | DESCRIPTION                                                                |
-|--------------------------------------------------------------------------|-------|----------------------------------------------------------------------------|
-| C1-C8, C13-C16, C22, C48, C49, C50                                       |     0 | Not installed, ceramic capac- itors (0603)                                 |
-| C9, C12, C18, C19, C23, C25, C27- C30, C32, C33, C34, C40, C41, C42, C44 |    17 | 0.1 F F Q 10%, 25V X5R ceramic capacitors (0603) Murata GRM188R6E104K      |
-| C10, C11, C20, C21, C24                                                  |     5 | 10 F F Q 10%, 25V X5R ceram- ic capacitors (1206) Taiyo Yuden MK316BJ106KL |
-| C17, C26, C45, C47                                                       |     4 | 10 F F Q 10%, 16V X5R ceram- ic capacitors (0805) KEMET 0805C106K4PACTU    |
-| C31, C43, C46                                                            |     3 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K          |
-| C35, C36                                                                 |     2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C8, C13-C16, C22, C48, C49, C50 | 0 | Not installed, ceramic capac- itors (0603) |
+| C9, C12, C18, C19, C23, C25, C27- C30, C32, C33, C34, C40, C41, C42, C44 | 17 | 0.1 F F Q 10%, 25V X5R ceramic capacitors (0603) Murata GRM188R6E104K |
+| C10, C11, C20, C21, C24 | 5 | 10 F F Q 10%, 25V X5R ceram- ic capacitors (1206) Taiyo Yuden MK316BJ106KL |
+| C17, C26, C45, C47 | 4 | 10 F F Q 10%, 16V X5R ceram- ic capacitors (0805) KEMET 0805C106K4PACTU |
+| C31, C43, C46 | 3 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K |
+| C35, C36 | 2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
 
-| DESIGNATION                |   QTY | DESCRIPTION                                                          |
-|----------------------------|-------|----------------------------------------------------------------------|
-| C37                        |     1 | 0.033 F F Q 10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E333K |
-| C38, C39                   |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J   |
-| D1                         |     1 | Green LED (0603)                                                     |
-| FB1                        |     0 | Not installed, ferrite bead- shorted by PC trace (0603)              |
-| H1                         |     1 | 2 x 20-pin header                                                    |
-| JU1-JU4                    |     4 | 3-pin header                                                         |
-| P1                         |     1 | USB type-B right-angle PC-mount receptacle                           |
-| R1-R16, R45                |    17 | 0 I Q 5% resistors (0603)                                            |
-| R17-R25, R28, R30-R35, R46 |     0 | Not installed, resistors (0603)                                      |
-| R26, R27, R39, R41, R42    |     5 | 2.2k I Q 5% resistors (0603)                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C37 | 1 | 0.033 F F Q 10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E333K |
+| C38, C39 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| D1 | 1 | Green LED (0603) |
+| FB1 | 0 | Not installed, ferrite bead- shorted by PC trace (0603) |
+| H1 | 1 | 2 x 20-pin header |
+| JU1-JU4 | 4 | 3-pin header |
+| P1 | 1 | USB type-B right-angle PC-mount receptacle |
+| R1-R16, R45 | 17 | 0 I Q 5% resistors (0603) |
+| R17-R25, R28, R30-R35, R46 | 0 | Not installed, resistors (0603) |
+| R26, R27, R39, R41, R42 | 5 | 2.2k I Q 5% resistors (0603) |
 
 Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -59,39 +59,39 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                 |
-|---------------|-------|-------------------------------------------------------------|
-| R29           |     1 | 1k I Q 5% resistor (0603)                                   |
-| R36, R37      |     2 | 27 I Q 5% resistors (0603)                                  |
-| R38           |     1 | 1.5k I Q 5% resistor (0603)                                 |
-| R40           |     1 | 10k I Q 5% resistor (0603)                                  |
-| R43           |     1 | 220 I Q 5% resistor (0603)                                  |
-| R44           |     0 | Not installed, resistor (0402)                              |
-| U1            |     1 | Reference voltage generator (28 TQFN EP*) Maxim MAX9674ETI+ |
-| U2            |     1 | Microcontroller (68 QFN-EP* Maxim MAXQ2000-RAX+             |
-| U3            |     1 | 93C46 type 3-wire EEPROM (8 SO)                             |
-| U4            |     1 | UART-to-USB converter (32 TQFP)                             |
-| U5            |     1 | 3.3V LDO regulator (5 SC70) Maxim MAX8511EXK33+             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R29 | 1 | 1k I Q 5% resistor (0603) |
+| R36, R37 | 2 | 27 I Q 5% resistors (0603) |
+| R38 | 1 | 1.5k I Q 5% resistor (0603) |
+| R40 | 1 | 10k I Q 5% resistor (0603) |
+| R43 | 1 | 220 I Q 5% resistor (0603) |
+| R44 | 0 | Not installed, resistor (0402) |
+| U1 | 1 | Reference voltage generator (28 TQFN EP*) Maxim MAX9674ETI+ |
+| U2 | 1 | Microcontroller (68 QFN-EP* Maxim MAXQ2000-RAX+ |
+| U3 | 1 | 93C46 type 3-wire EEPROM (8 SO) |
+| U4 | 1 | UART-to-USB converter (32 TQFP) |
+| U5 | 1 | 3.3V LDO regulator (5 SC70) Maxim MAX8511EXK33+ |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                |
-|---------------|-------|------------------------------------------------------------|
-| U6            |     1 | 2.5V LDO regulator (5 SC70) Maxim MAX8511EXK25+            |
-| U7            |     1 | Level translator (8 TDFN-EP*) Maxim MAX3394EETA+           |
-| Y1            |     1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM16000N1HK188F0-0 |
-| Y2            |     1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL60000N1HK188F0-0  |
-| -             |     4 | Shunts                                                     |
-| -             |     1 | USB high-speed A-to-B cable, 6ft                           |
-| -             |     1 | PCB: MAX9674 EVALUATION KIT+                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U6 | 1 | 2.5V LDO regulator (5 SC70) Maxim MAX8511EXK25+ |
+| U7 | 1 | Level translator (8 TDFN-EP*) Maxim MAX3394EETA+ |
+| Y1 | 1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM16000N1HK188F0-0 |
+| Y2 | 1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL60000N1HK188F0-0 |
+| - | 4 | Shunts |
+| - | 1 | USB high-speed A-to-B cable, 6ft |
+| - | 1 | PCB: MAX9674 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
-| KEMET Corp.                            | 864-963-6300 | www.kemet.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Indicate that you are using the MAX9674 when contacting these component suppliers.
 
@@ -99,13 +99,13 @@ Note:
 
 ## MAX9674 EV Kit Files
 
-| FILE                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX9674.EXE         | Application program                        |
-| FTD2XX.INF          | USB driver file                            |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX9674.EXE | Application program |
+| FTD2XX.INF | USB driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -143,16 +143,16 @@ The  MAX9674  EV  kit  is  fully  assembled  and  tested.  Follow  the  steps  b
 
 ## Table 1. MAX9674 EV Kit Jumper Description
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                        |
-|----------|------------------|------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Connects the MAX9674 to the on-board +3.3V supply                                  |
-| JU1      | 2-3              | Connects the MAX9674 to user- supplied 3.3V to 3.6V supply                         |
-| JU2      | 1-2*             | Connects pin A0 of the MAX9674 to DVDD (write address = 0xEA; read address = 0xEB) |
-| JU2      | 2-3              | Connects pin A0 of the MAX9674 to GND (write address = 0xE8; read address = 0xE9)  |
-| JU3      | 1-2*             | Connects the VDD_AMP pin of the MAX9674 to AVDD                                    |
-| JU3      | 2-3              | Connects the VDD_AMP pin of the MAX9674 to user-supplied AVDD                      |
-| JU4      | 1-2*             | Connects the REF pin of the MAX9674 to AVDD                                        |
-| JU4      | 2-3              | Connects the REF pin of the MAX9674 to user-supplied REF                           |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connects the MAX9674 to the on-board +3.3V supply |
+| JU1 | 2-3 | Connects the MAX9674 to user- supplied 3.3V to 3.6V supply |
+| JU2 | 1-2* | Connects pin A0 of the MAX9674 to DVDD (write address = 0xEA; read address = 0xEB) |
+| JU2 | 2-3 | Connects pin A0 of the MAX9674 to GND (write address = 0xE8; read address = 0xE9) |
+| JU3 | 1-2* | Connects the VDD_AMP pin of the MAX9674 to AVDD |
+| JU3 | 2-3 | Connects the VDD_AMP pin of the MAX9674 to user-supplied AVDD |
+| JU4 | 1-2* | Connects the REF pin of the MAX9674 to AVDD |
+| JU4 | 2-3 | Connects the REF pin of the MAX9674 to user-supplied REF |
 
 * Default position.
 
@@ -237,41 +237,41 @@ All outputs are available at header H1 (see Table 2 for configuration).
 
 Table 2. Output Description
 
-| EV KIT OUTPUT   | H1 PIN   | SERIES RESISTOR   | DESCRIPTION                  | RANGE   | RANGE   |
-|-----------------|----------|-------------------|------------------------------|---------|---------|
-| EV KIT OUTPUT   | H1 PIN   | SERIES RESISTOR   | DESCRIPTION                  | MIN (V) | MAX (V) |
-| GMA1            | 1        | R1                | Gamma output                 | 0       | AVDD    |
-| GMA2            | 3        | R2                | Gamma output                 | 0       | AVDD    |
-| GMA3            | 5        | R3                | Gamma output                 | 0       | AVDD    |
-| GMA4            | 7        | R4                | Gamma output                 | 0       | AVDD    |
-| GMA5            | 9        | R5                | Gamma output                 | 0       | AVDD    |
-| GMA6            | 11       | R6                | Gamma output                 | 0       | AVDD    |
-| GMA7            | 13       | R7                | Gamma output                 | 0       | AVDD    |
-| GMA8            | 15       | R8                | Gamma output                 | 0       | AVDD    |
-| VCOM            | 17       | N/A               | LCD backplane common voltage | 0       | AVDD    |
-| GMA9            | 19       | R9                | Gamma output                 | 0       | AVDD    |
-| GMA10           | 21       | R10               | Gamma output                 | 0       | AVDD    |
-| GMA11           | 23       | R11               | Gamma output                 | 0       | AVDD    |
-| GMA12           | 25       | R12               | Gamma output                 | 0       | AVDD    |
-| GMA13*          | 27       | R13               | Gamma output                 | 0       | AVDD    |
-| GMA14*          | 29       | R14               | Gamma output                 | 0       | AVDD    |
-| GMA15**         | 31       | R15               | Gamma output                 | 0       | AVDD    |
-| GMA16**         | 33       | R16               | Gamma output                 | 0       | AVDD    |
+| EV KIT OUTPUT | H1 PIN | SERIES RESISTOR | DESCRIPTION | RANGE | RANGE |
+| - | - | - | - | - | - |
+| EV KIT OUTPUT | H1 PIN | SERIES RESISTOR | DESCRIPTION | MIN (V) | MAX (V) |
+| GMA1 | 1 | R1 | Gamma output | 0 | AVDD |
+| GMA2 | 3 | R2 | Gamma output | 0 | AVDD |
+| GMA3 | 5 | R3 | Gamma output | 0 | AVDD |
+| GMA4 | 7 | R4 | Gamma output | 0 | AVDD |
+| GMA5 | 9 | R5 | Gamma output | 0 | AVDD |
+| GMA6 | 11 | R6 | Gamma output | 0 | AVDD |
+| GMA7 | 13 | R7 | Gamma output | 0 | AVDD |
+| GMA8 | 15 | R8 | Gamma output | 0 | AVDD |
+| VCOM | 17 | N/A | LCD backplane common voltage | 0 | AVDD |
+| GMA9 | 19 | R9 | Gamma output | 0 | AVDD |
+| GMA10 | 21 | R10 | Gamma output | 0 | AVDD |
+| GMA11 | 23 | R11 | Gamma output | 0 | AVDD |
+| GMA12 | 25 | R12 | Gamma output | 0 | AVDD |
+| GMA13* | 27 | R13 | Gamma output | 0 | AVDD |
+| GMA14* | 29 | R14 | Gamma output | 0 | AVDD |
+| GMA15** | 31 | R15 | Gamma output | 0 | AVDD |
+| GMA16** | 33 | R16 | Gamma output | 0 | AVDD |
 
 Table 3. Digital Supply (JU1)
 
-| SHUNT POSITION   | DVDD PIN CONNECTED TO   |
-|------------------|-------------------------|
-| 1-2*             | On-board +3.3V          |
-| 2-3              | DVDD external supply    |
+| SHUNT POSITION | DVDD PIN CONNECTED TO |
+| - | - |
+| 1-2* | On-board +3.3V |
+| 2-3 | DVDD external supply |
 
 Table 4. Device Address Setting (JU2)
 
-| SHUNT POSITION   | A0 PIN TO   | DEVICE ADDRESS   | DEVICE ADDRESS   |
-|------------------|-------------|------------------|------------------|
-|                  | CONNECTED   | WRITE            | READ             |
-| 1-2*             | DVDD        | 0xEA             | 0xEB             |
-| 2-3              | GND         | 0xE8             | 0xE9             |
+| SHUNT POSITION | A0 PIN TO | DEVICE ADDRESS | DEVICE ADDRESS |
+| - | - | - | - |
+|  | CONNECTED | WRITE | READ |
+| 1-2* | DVDD | 0xEA | 0xEB |
+| 2-3 | GND | 0xE8 | 0xE9 |
 
 6      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -289,10 +289,10 @@ If a user-supplied I²C interface is used, the user-supplied DVDD can be set wit
 
 ## Table 5. AVDD\_AMP (JU3)
 
-| SHUNT POSITION   | AVDD_AMP PIN CONNECTED TO   |
-|------------------|-----------------------------|
-| 1-2*             | AVDD                        |
-| 2-3              | AVDD_AMP external supply    |
+| SHUNT POSITION | AVDD_AMP PIN CONNECTED TO |
+| - | - |
+| 1-2* | AVDD |
+| 2-3 | AVDD_AMP external supply |
 
 ## Device Address Setting
 
@@ -312,10 +312,10 @@ Jumper JU4 sets the reference voltage of the MAX9674 by connecting the REF pin t
 
 ## Table 6. REF (JU4)
 
-| SHUNT POSITION   | REF CONNECTED TO    |
-|------------------|---------------------|
-| 1-2*             | AVDD                |
-| 2-3              | REF external supply |
+| SHUNT POSITION | REF CONNECTED TO |
+| - | - |
+| 1-2* | AVDD |
+| 2-3 | REF external supply |
 
 ## User-Supplied I 2 C Interface
 

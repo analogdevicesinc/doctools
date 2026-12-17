@@ -9,23 +9,23 @@ The  EV  kit  PCB  comes  with  a  MAX16904RAUE50/ V+ installed.  The  EV  kit  
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| C1            |     1 | 4.7µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31CR71H475K |
-| C4            |     1 | 0.1µF ±10%, 16V ceramic capacitor (0402) TDK C1005X7R1C104K        |
-| C5            |     1 | 10µF ±10%, 25V X7R ceramic capacitor (1210) TDK C3225X7R1E106M     |
-| C6            |     1 | 2.2µF ±10%, 16V X7R ceramic capacitor (0805) TDK C2012X7R1C225K    |
-| C8            |     0 | Not installed, ceramic capacitor (0603)                            |
-| D2            |     1 | Green LED (0603)                                                   |
-| JU1, JU2      |     2 | 3-pin headers                                                      |
-| JU3           |     1 | 2-pin header                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 4.7µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31CR71H475K |
+| C4 | 1 | 0.1µF ±10%, 16V ceramic capacitor (0402) TDK C1005X7R1C104K |
+| C5 | 1 | 10µF ±10%, 25V X7R ceramic capacitor (1210) TDK C3225X7R1E106M |
+| C6 | 1 | 2.2µF ±10%, 16V X7R ceramic capacitor (0805) TDK C2012X7R1C225K |
+| C8 | 0 | Not installed, ceramic capacitor (0603) |
+| D2 | 1 | Green LED (0603) |
+| JU1, JU2 | 2 | 3-pin headers |
+| JU3 | 1 | 2-pin header |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -42,24 +42,24 @@ Indicate that you are using the MAX16904 when contacting these component supplie
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16904EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                      |
-|----------------------|-------|------------------------------------------------------------------|
-| L1                   |     1 | 4.7µH, 2.0A power inductor TDK LTF5022T-4R7N2R0                  |
-| R1, R2               |     0 | Not installed, resistors (0603)                                  |
-| R4                   |     1 | 3kΩ ±5% resistor (0603)                                          |
-| TP2, TP9, TP10, TP11 |     4 | Black multipurpose test points                                   |
-| TP3, TP4             |     2 | Red multipurpose test points                                     |
-| TP5, TP6             |     2 | Red miniature test points                                        |
-| TP8                  |     0 | Not installed, miniature test point                              |
-| U1                   |     1 | 2.1MHz mini-buck converter (16 TSSOP-EP) Maxim MAX16904SAUE50/V+ |
-| -                    |     3 | Shunts                                                           |
-| -                    |     1 | PCB: MAX16904 EVALUATION KIT                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 4.7µH, 2.0A power inductor TDK LTF5022T-4R7N2R0 |
+| R1, R2 | 0 | Not installed, resistors (0603) |
+| R4 | 1 | 3kΩ ±5% resistor (0603) |
+| TP2, TP9, TP10, TP11 | 4 | Black multipurpose test points |
+| TP3, TP4 | 2 | Red multipurpose test points |
+| TP5, TP6 | 2 | Red miniature test points |
+| TP8 | 0 | Not installed, miniature test point |
+| U1 | 1 | 2.1MHz mini-buck converter (16 TSSOP-EP) Maxim MAX16904SAUE50/V+ |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX16904 EVALUATION KIT |
 
 Evaluates: MAX16904
 
@@ -93,15 +93,15 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Table 1. Jumper Descriptions (JU1, JU2, JU3)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                                 |
-|----------|------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Connects EN to VSUP (normal operation).                                                                                                                                     |
-| JU1      | 2-3              | Connects EN to PGND (shutdown).                                                                                                                                             |
-| JU2      | 1-2*             | Connects SYNC to VBIAS to enable forced-PWM mode.                                                                                                                           |
-| JU2      | 2-3              | Connects SYNC toAGND to enable skip mode under light-load conditions.                                                                                                       |
-| JU2      | Open             | When SYNC is unconnected or when a clock source is present, forced-PWM mode is enabled. SYNC can be used to synchronize with other supplies when a clock source is present. |
-| JU3      | 1-2*             | Powers the green LED from the VBIAS supply.                                                                                                                                 |
-| JU3      | Open             | Does not power the green LED from the VBIAS supply.                                                                                                                         |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connects EN to VSUP (normal operation). |
+| JU1 | 2-3 | Connects EN to PGND (shutdown). |
+| JU2 | 1-2* | Connects SYNC to VBIAS to enable forced-PWM mode. |
+| JU2 | 2-3 | Connects SYNC toAGND to enable skip mode under light-load conditions. |
+| JU2 | Open | When SYNC is unconnected or when a clock source is present, forced-PWM mode is enabled. SYNC can be used to synchronize with other supplies when a clock source is present. |
+| JU3 | 1-2* | Powers the green LED from the VBIAS supply. |
+| JU3 | Open | Does not power the green LED from the VBIAS supply. |
 
 *Default position.
 
@@ -155,10 +155,10 @@ Figure 5. MAX16904 EV Kit Component Placement GuideSolder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION            | PAGES CHANGED   |
-|-------------------|-----------------|------------------------|-----------------|
-|                 0 | 11/11           | Initial release        | -               |
-|                 1 | 5/20            | Updated Component List | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/11 | Initial release | - |
+| 1 | 5/20 | Updated Component List | 1 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

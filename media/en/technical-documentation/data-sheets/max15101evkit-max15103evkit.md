@@ -7,12 +7,12 @@
 
 The  MAX15101/MAX15102/MAX15103  evaluation  kits (EV  kits)  provide  a  proven  design  to  evaluate  the MAX15101/MAX15102/MAX15103  small,  low-dropout linear  regulators capable of delivering up to 1A, 2A, or 3A in a wafer-level package (WLP). The EV kits are preset for 1.5V output at load currents of 1A for the MAX15101, 2A for the MAX15102, and 3A for the MAX15103. The EV kits offer an enable input and power-good output and are capable of operating from a 1.7V to 5.5V supply. Refer to the Operating Region and Power Dissipation section  in the respective IC data sheet when operating at the higher end of the input supply range.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                          |
-|---------------|-------|------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 2.2 F F Q 10%, 10V X7R ceramic capacitor (0603) TDK C1608X5R1A225M                                   |
-| C2            |     1 | 22 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Samsung CL10A226MQ8NRNE Taiyo Yuden AMK107BBJ226MA-T |
-| C3            |     1 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K TDK C1608X7R1H104K             |
-| C4            |     0 | Not installed, aluminum electrolytic capacitor (12.5mm x 25mm)                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 2.2 F F Q 10%, 10V X7R ceramic capacitor (0603) TDK C1608X5R1A225M |
+| C2 | 1 | 22 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Samsung CL10A226MQ8NRNE Taiyo Yuden AMK107BBJ226MA-T |
+| C3 | 1 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| C4 | 0 | Not installed, aluminum electrolytic capacitor (12.5mm x 25mm) |
 
 Features
 
@@ -35,37 +35,37 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                              |
-|---------------|-------|------------------------------------------|
-| C5, C7        |     0 | Not installed, ceramic capacitors (0805) |
-| C6, C8        |     0 | Not installed, ceramic capacitors (1206) |
-| JU1           |     1 | 2-pin header                             |
-| R1            |     1 | 909 I Q 1% resistor (0603)               |
-| R2            |     1 | 604 I Q 1% resistor (0603)               |
-| R5, R7        |     2 | 100k I Q 5% resistors (0603)             |
-| R6            |     0 | Not installed, resistor (0603)           |
-| U1            |     1 | See the EV Kit-Specific Component List   |
-| -             |     1 | Shunt                                    |
-| -             |     1 | PCB: MAX15101/2/3 EVALUATION KIT         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C5, C7 | 0 | Not installed, ceramic capacitors (0805) |
+| C6, C8 | 0 | Not installed, ceramic capacitors (1206) |
+| JU1 | 1 | 2-pin header |
+| R1 | 1 | 909 I Q 1% resistor (0603) |
+| R2 | 1 | 604 I Q 1% resistor (0603) |
+| R5, R7 | 2 | 100k I Q 5% resistors (0603) |
+| R6 | 0 | Not installed, resistor (0603) |
+| U1 | 1 | See the EV Kit-Specific Component List |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX15101/2/3 EVALUATION KIT |
 
 ## EV Kit-Specific Component List
 
-| PART           | DESIGNATION   | DESCRIPTION                                                  |
-|----------------|---------------|--------------------------------------------------------------|
-| MAX15101EVKIT# | U1            | 1A low-dropout linear regulator (15 WLP) Maxim MAX15101EWL+T |
-| MAX15102EVKIT# | U1            | 2A low-dropout linear regulator (15 WLP) Maxim MAX15102EWL+T |
-| MAX15103EVKIT# | U1            | 3A low-dropout linear regulator (15 WLP) Maxim MAX15103EWL+T |
+| PART | DESIGNATION | DESCRIPTION |
+| - | - | - |
+| MAX15101EVKIT# | U1 | 1A low-dropout linear regulator (15 WLP) Maxim MAX15101EWL+T |
+| MAX15102EVKIT# | U1 | 2A low-dropout linear regulator (15 WLP) Maxim MAX15102EWL+T |
+| MAX15103EVKIT# | U1 | 3A low-dropout linear regulator (15 WLP) Maxim MAX15103EWL+T |
 
 ## MAX15101/MAX15102/MAX15103 Evaluation Kits Evaluate: MAX15101/MAX15102 /MAX15103
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Samsung Electro-Mechanics              | 949-797-8047 | www.sem.samsung.com         |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Samsung Electro-Mechanics | 949-797-8047 | www.sem.samsung.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX15101, MAX15102, or MAX15103 when contacting these component suppliers.
 
@@ -80,10 +80,10 @@ Note: Indicate that you are using the MAX15101, MAX15102, or MAX15103 when conta
 
 ## Table 1. Regulator Enable (EN) Jumper JU1 Description
 
-| SHUNT POSITION   | EN PIN                   | DEVICE OUTPUT   |
-|------------------|--------------------------|-----------------|
-| Installed*       | Connected to IN          | Enabled         |
-| Not installed    | Pulled to GND through R7 | Disabled        |
+| SHUNT POSITION | EN PIN | DEVICE OUTPUT |
+| - | - | - |
+| Installed* | Connected to IN | Enabled |
+| Not installed | Pulled to GND through R7 | Disabled |
 
 ## Bypass/Soft-Start Input (SS\_BYP)
 
@@ -163,8 +163,8 @@ Figure 8. MAX15101/MAX15102/MAX15103 EV Kits PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX15101EVKIT # | EV Kit |
 | MAX15102EVKIT # | EV Kit |
 | MAX15103EVKIT # | EV Kit |
@@ -177,9 +177,9 @@ Figure 8. MAX15101/MAX15102/MAX15103 EV Kits PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/11 | Initial release | - |
 
 <!-- image -->
 

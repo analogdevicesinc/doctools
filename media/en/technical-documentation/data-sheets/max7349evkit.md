@@ -5,17 +5,17 @@ The MAX7349 evaluation kit (EV kit) is an assembled and tested circuit board tha
 
 Windows is a registered trademark of Microsoft Corp.
 
-| DESIGNATION           |   QTY | DESCRIPTION                                                                                                       |
-|-----------------------|-------|-------------------------------------------------------------------------------------------------------------------|
-| C1, C12-C16, C23, C24 |     8 | 0.1µF, 10V min X7R ceramic capacitors (0603) TDK C1608X7R1E104K                                                   |
-| C3                    |     1 | 22µF, 16V ceramic capacitor (1210) TDK C3225X5R1C226K TDK C3225X5R1C226M                                          |
-| C5                    |     1 | 0.033µF, 6.3V min X7R ceramic capacitor (0603) TDK C1608X7R1E333K Murata GRM188R71E333K Taiyo Yuden EMK107BJ333KA |
-| C6, C7                |     2 | 22pF C0G ceramic capacitors (0603) TDK C1608C0G1H220J Murata GRM1885C1H220J                                       |
-| C8, C9                |     2 | 10pF C0G ceramic capacitors (0603) Murata GRM1885C1H100J TDK C1608C0G1H100J                                       |
-| C18, C19              |     2 | 1µF, 6.3V min X7R ceramic capacitors (0603) TDK C1608X5R0J105K Murata GRM188R60J105K Taiyo Yuden JMK107BJ105MA    |
-| C31                   |     0 | 0.22µF ceramic capacitor (0603), not installed TDK C1608X7R1A224K                                                 |
-| C32                   |     0 | 0.068µF ceramic capacitor (0603), not installed TDK C1608X7R1E683K                                                |
-| C33                   |     0 | 0.022µF ceramic capacitor (0603), not installed TDK C1608X7R1H223K                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C12-C16, C23, C24 | 8 | 0.1µF, 10V min X7R ceramic capacitors (0603) TDK C1608X7R1E104K |
+| C3 | 1 | 22µF, 16V ceramic capacitor (1210) TDK C3225X5R1C226K TDK C3225X5R1C226M |
+| C5 | 1 | 0.033µF, 6.3V min X7R ceramic capacitor (0603) TDK C1608X7R1E333K Murata GRM188R71E333K Taiyo Yuden EMK107BJ333KA |
+| C6, C7 | 2 | 22pF C0G ceramic capacitors (0603) TDK C1608C0G1H220J Murata GRM1885C1H220J |
+| C8, C9 | 2 | 10pF C0G ceramic capacitors (0603) Murata GRM1885C1H100J TDK C1608C0G1H100J |
+| C18, C19 | 2 | 1µF, 6.3V min X7R ceramic capacitors (0603) TDK C1608X5R0J105K Murata GRM188R60J105K Taiyo Yuden JMK107BJ105MA |
+| C31 | 0 | 0.22µF ceramic capacitor (0603), not installed TDK C1608X7R1A224K |
+| C32 | 0 | 0.068µF ceramic capacitor (0603), not installed TDK C1608X7R1E683K |
+| C33 | 0 | 0.022µF ceramic capacitor (0603), not installed TDK C1608X7R1H223K |
 
 - ♦ Proven PC Board Layout
 - ♦ Complete Evaluation System
@@ -25,32 +25,32 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | INTERFACE TYPE   |
-|--------------|--------------|------------------|
+| PART | TEMP RANGE | INTERFACE TYPE |
+| - | - | - |
 | MAX7349EVKIT | 0°C to +70°C | Windows software |
 
 ## Component List
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                      |
-|---------------------|-------|------------------------------------------------------------------|
-| C34                 |     0 | 220pF ceramic capacitor (0603), not installed TDK C1608X7R1H221K |
-| C35                 |     0 | 0.1µF ceramic capacitor (0603), not installed TDK C1608X7R1C104K |
-| H1, H2              |     2 | 12-pin headers                                                   |
-| JU1                 |     1 | 2 x 4 dual-row vertical header                                   |
-| JU2, JU3, JU6       |     3 | 3-pin headers                                                    |
-| JU4, JU5, JU9, JU10 |     4 | 2-pin headers                                                    |
-| JU7, JU8, JU11      |     0 | 2-pin headers, not installed                                     |
-| KEY0-KEY55          |    56 | Momentary 6mmpushbutton switches Omron B3F1000                   |
-| LED1, LED2          |     2 | Red LEDs (T1-3/4)                                                |
-| P1                  |     1 | Pizeoelectric sounder Murata PKM22EPPH-4001-B0                   |
-| P2                  |     1 | USB series B right-angle PC mount receptacle                     |
-| P5 (JTAG)           |     0 | Vertical header, 2 x 5 pins, keyed pin 7                         |
-| R1                  |     1 | 2.2k Ω ±5% resistor (1206)                                       |
-| R2, R5, R6          |     3 | 1.5k Ω ±5% resistors (1206)                                      |
-| R7, R8, R9          |     3 | 470 Ω ±5% resistors (1206)                                       |
-| R12, R13            |     2 | 27 Ω ±5% resistors (1206)                                        |
-| R14, R15            |     2 | 10k Ω ±5% resistors (1206)                                       |
-| R21                 |     0 | 2.61k Ω ±1% resistor (1206), not installed                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C34 | 0 | 220pF ceramic capacitor (0603), not installed TDK C1608X7R1H221K |
+| C35 | 0 | 0.1µF ceramic capacitor (0603), not installed TDK C1608X7R1C104K |
+| H1, H2 | 2 | 12-pin headers |
+| JU1 | 1 | 2 x 4 dual-row vertical header |
+| JU2, JU3, JU6 | 3 | 3-pin headers |
+| JU4, JU5, JU9, JU10 | 4 | 2-pin headers |
+| JU7, JU8, JU11 | 0 | 2-pin headers, not installed |
+| KEY0-KEY55 | 56 | Momentary 6mmpushbutton switches Omron B3F1000 |
+| LED1, LED2 | 2 | Red LEDs (T1-3/4) |
+| P1 | 1 | Pizeoelectric sounder Murata PKM22EPPH-4001-B0 |
+| P2 | 1 | USB series B right-angle PC mount receptacle |
+| P5 (JTAG) | 0 | Vertical header, 2 x 5 pins, keyed pin 7 |
+| R1 | 1 | 2.2k Ω ±5% resistor (1206) |
+| R2, R5, R6 | 3 | 1.5k Ω ±5% resistors (1206) |
+| R7, R8, R9 | 3 | 470 Ω ±5% resistors (1206) |
+| R12, R13 | 2 | 27 Ω ±5% resistors (1206) |
+| R14, R15 | 2 | 10k Ω ±5% resistors (1206) |
+| R21 | 0 | 2.61k Ω ±1% resistor (1206), not installed |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -64,30 +64,30 @@ Features
 
 ## MAX7349 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                             |
-|---------------|-------|---------------------------------------------------------|
-| R22           |     0 | 21.5k Ω ±1% resistor (1206), not installed              |
-| R23           |     0 | 32.4k Ω ±1% resistor (1206), not installed              |
-| R24           |     0 | 21.5k Ω ±1% resistor (1206), not installed              |
-| R25           |     0 | 10 Ω ±5% resistor (1206), not installed                 |
-| U1            |     1 | Maxim MAX7349AEG (24-pin QSOP)                          |
-| U2            |     1 | FTDI FT232BM (32-pin TQFP, 7mm x 7mm)                   |
-| U3            |     1 | Maxim MAX8511EXK25-T ADV top mark (5-pin SC70)          |
-| U4            |     1 | 93C46 type 3-wire EEPROM 16-bit architecture (8-pin SO) |
-| U5            |     1 | Maxim MAXQ2000-RAX (68-pin QFN)                         |
-| U6            |     0 | Maxim MAX4366EUA+ (8-pin µMAX)                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R22 | 0 | 21.5k Ω ±1% resistor (1206), not installed |
+| R23 | 0 | 32.4k Ω ±1% resistor (1206), not installed |
+| R24 | 0 | 21.5k Ω ±1% resistor (1206), not installed |
+| R25 | 0 | 10 Ω ±5% resistor (1206), not installed |
+| U1 | 1 | Maxim MAX7349AEG (24-pin QSOP) |
+| U2 | 1 | FTDI FT232BM (32-pin TQFP, 7mm x 7mm) |
+| U3 | 1 | Maxim MAX8511EXK25-T ADV top mark (5-pin SC70) |
+| U4 | 1 | 93C46 type 3-wire EEPROM 16-bit architecture (8-pin SO) |
+| U5 | 1 | Maxim MAXQ2000-RAX (68-pin QFN) |
+| U6 | 0 | Maxim MAX4366EUA+ (8-pin µMAX) |
 
 MAXQ is a registered trademark of Maxim Integrated Products, Inc.
 
 ## Component Suppliers
 
-| SUPPLIER                 | PHONE        | WEBSITE               |
-|--------------------------|--------------|-----------------------|
-| Murata                   | 770-436-1300 | www.murata.com        |
-| Panasonic                | 714-373-7366 | www.panasonic.com     |
-| Suntsu Frequency Control | 949-305-0220 | www.suntsuinc.com     |
-| Taiyo Yuden              | 800-348-2496 | www.t-yuden.com       |
-| TDK                      | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata | 770-436-1300 | www.murata.com |
+| Panasonic | 714-373-7366 | www.panasonic.com |
+| Suntsu Frequency Control | 949-305-0220 | www.suntsuinc.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX7349 when contacting these component suppliers.
 
@@ -106,16 +106,16 @@ Before you begin, you need the following equipment:
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                               |
-|---------------|-------|---------------------------------------------------------------------------------------------------------------------------|
-| VR1           |     1 | Volume control, 5k Ω Panasonic EVL-HFAA01A53                                                                              |
-| Y1            |     1 | 16MHz crystal (HC49/US), parallel resonant, 20pF load Citizen HC49US16.000MABJ ECS ECS-160-20-4 Suntsu SCS20B-16.000MHZ-I |
-| Y2            |     1 | 6MHz crystal (HC49/US) Citizen HC49US6.000MABJ Suntsu SCS22B-6.000MHZ-I                                                   |
-| Y3            |     1 | 32.768kHz watch crystal, 12.5pF cylindrical Epson C-001R 32.7680K-A Suntsu SCT3-32.768KHZ                                 |
-| -             |     8 | Shunts                                                                                                                    |
-| -             |     1 | MAX7349 EV kit PC board                                                                                                   |
-| -             |     4 | Rubber bumpers, 0.100in (H) x 0.400in (W) square                                                                          |
-| -             |     1 | USB high-speed A-to-B cable, 5ft (1.5m)                                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| VR1 | 1 | Volume control, 5k Ω Panasonic EVL-HFAA01A53 |
+| Y1 | 1 | 16MHz crystal (HC49/US), parallel resonant, 20pF load Citizen HC49US16.000MABJ ECS ECS-160-20-4 Suntsu SCS20B-16.000MHZ-I |
+| Y2 | 1 | 6MHz crystal (HC49/US) Citizen HC49US6.000MABJ Suntsu SCS22B-6.000MHZ-I |
+| Y3 | 1 | 32.768kHz watch crystal, 12.5pF cylindrical Epson C-001R 32.7680K-A Suntsu SCT3-32.768KHZ |
+| - | 8 | Shunts |
+| - | 1 | MAX7349 EV kit PC board |
+| - | 4 | Rubber bumpers, 0.100in (H) x 0.400in (W) square |
+| - | 1 | USB high-speed A-to-B cable, 5ft (1.5m) |
 
 ## Procedure
 
@@ -132,34 +132,34 @@ Before you begin, you need the following equipment:
 
 Table 1. Jumper Functions
 
-| JUMPER   | SHUNT LOCATION          | FUNCTION                                                                                                      |
-|----------|-------------------------|---------------------------------------------------------------------------------------------------------------|
-| JU1      | Pins 1 and 2*           | AD0 = GND; I 2 C address 0x70 / 0x72                                                                          |
-| JU1      | Pins 3 and 4            | AD0 = SCL; I 2 C address 0x7C / 0x7E                                                                          |
-| JU1      | Pins 5 and 6            | AD0 = VDD; I 2 C address 0x74 / 0x76                                                                          |
-| JU1      | Pins 7 and 8            | AD0 = SDA; I 2 C address 0x78 / 0x7A                                                                          |
-| JU2      | Pins 1 and 2*           | Pizeo Sounder. P1 driven directly by SOUNDER output.                                                          |
-| JU2      | Pins 2 and 3            | Pizeo Sounder. P1 driven through optional active filter circuit. Requires installing U6 and other components. |
-| JU3      | Pins 1 and 2*           | ALERT Input. Connected to VDD.                                                                                |
-| JU3      | Pins 2 and 3            | ALERT Input. Connected to GND.                                                                                |
-| JU3      | No shunt                | ALERT Input. Must be connected to an external drive signal.                                                   |
-| JU4      | Pins 1 and 2*           | SDA. Connected to on-board I 2 C bus                                                                          |
-| JU4      | No shunt                | SDA. Must be connected to an external I 2 C bus.                                                              |
-| JU5      | Pins 1 and 2*           | SCL. Connected to on-board I 2 C bus.                                                                         |
-| JU5      | No shunt                | SCL. Must be connected to an external I 2 C bus                                                               |
-| JU6      | Pins 1 and 2*           | INT. Pulled up to on-board VDD supply.                                                                        |
-| JU6      | Pins 2 and 3            | INT. Pulled up to external INTVDD supply.                                                                     |
-| JU6      | No shunt                | Invalid Configuration. Do not use.                                                                            |
-| JU7      | Not installed*          | V DDIO = 2.5V from U3                                                                                         |
-| JU7      | PC board trace cut open | V DDIO . Must be provided externally. 2.5V < V DDIO < 3.6V.                                                   |
-| JU8      | Not installed*          | V DD = V DDIO                                                                                                 |
-| JU8      | PC board trace cut open | V DD Power to MAX7349. Must be provided externally. V DD ≤ V DDIO .                                           |
-| JU9      | Pins 1 and 2*           | SDA. Connected to on-board pullup resistor.                                                                   |
-| JU9      | No shunt                | SDA. Pullup resistor must be provided externally.                                                             |
-| JU10     | Pins 1 and 2*           | SCL. Connected to on-board pullup resistor.                                                                   |
-| JU10     | No shunt                | SCL. Pullup resistor must be provided externally.                                                             |
-| JU11     | Not installed*          | JTAG Power. Not connected to USB power.                                                                       |
-| JU11     | Pins 1 and 2            | JTAG Power. Connected to USB power.                                                                           |
+| JUMPER | SHUNT LOCATION | FUNCTION |
+| - | - | - |
+| JU1 | Pins 1 and 2* | AD0 = GND; I 2 C address 0x70 / 0x72 |
+| JU1 | Pins 3 and 4 | AD0 = SCL; I 2 C address 0x7C / 0x7E |
+| JU1 | Pins 5 and 6 | AD0 = VDD; I 2 C address 0x74 / 0x76 |
+| JU1 | Pins 7 and 8 | AD0 = SDA; I 2 C address 0x78 / 0x7A |
+| JU2 | Pins 1 and 2* | Pizeo Sounder. P1 driven directly by SOUNDER output. |
+| JU2 | Pins 2 and 3 | Pizeo Sounder. P1 driven through optional active filter circuit. Requires installing U6 and other components. |
+| JU3 | Pins 1 and 2* | ALERT Input. Connected to VDD. |
+| JU3 | Pins 2 and 3 | ALERT Input. Connected to GND. |
+| JU3 | No shunt | ALERT Input. Must be connected to an external drive signal. |
+| JU4 | Pins 1 and 2* | SDA. Connected to on-board I 2 C bus |
+| JU4 | No shunt | SDA. Must be connected to an external I 2 C bus. |
+| JU5 | Pins 1 and 2* | SCL. Connected to on-board I 2 C bus. |
+| JU5 | No shunt | SCL. Must be connected to an external I 2 C bus |
+| JU6 | Pins 1 and 2* | INT. Pulled up to on-board VDD supply. |
+| JU6 | Pins 2 and 3 | INT. Pulled up to external INTVDD supply. |
+| JU6 | No shunt | Invalid Configuration. Do not use. |
+| JU7 | Not installed* | V DDIO = 2.5V from U3 |
+| JU7 | PC board trace cut open | V DDIO . Must be provided externally. 2.5V < V DDIO < 3.6V. |
+| JU8 | Not installed* | V DD = V DDIO |
+| JU8 | PC board trace cut open | V DD Power to MAX7349. Must be provided externally. V DD ≤ V DDIO . |
+| JU9 | Pins 1 and 2* | SDA. Connected to on-board pullup resistor. |
+| JU9 | No shunt | SDA. Pullup resistor must be provided externally. |
+| JU10 | Pins 1 and 2* | SCL. Connected to on-board pullup resistor. |
+| JU10 | No shunt | SCL. Pullup resistor must be provided externally. |
+| JU11 | Not installed* | JTAG Power. Not connected to USB power. |
+| JU11 | Pins 1 and 2 | JTAG Power. Connected to USB power. |
 
 device driver Maxim uses does not contain a digital signature. This is not an error condition. It is safe to proceed with the installation.
 
@@ -259,32 +259,32 @@ The MAX7347 behaves just like the MAX7349, except it has fewer columns (COL0-COL
 
 ## Table 2. Pin Configuration when Emulating Other Devices
 
-|   PIN | MAX7349 EV KIT SIGNAL   | PIN   | MAX7348 FUNCTION   | PIN   | MAX7347 FUNCTION   |
-|-------|-------------------------|-------|--------------------|-------|--------------------|
-|     1 | COL7/PORT7              | -     | -                  | -     | -                  |
-|     2 | ROW0                    | 1     | ROW0               | 1     | ROW0               |
-|     3 | ROW1                    | 2     | ROW1               | 2     | ROW1               |
-|     4 | ROW2                    | 3     | ROW2               | 3     | ROW2               |
-|     5 | ROW3                    | 4     | ROW3               | 4     | ROW3               |
-|     6 | COL3/PORT3              | 5     | COL3/PORT3         | -     | -                  |
-|     7 | COL4/PORT4              | 6     | COL4/PORT4         | -     | -                  |
-|     8 | ROW4                    | 7     | ROW4               | 5     | ROW4               |
-|     9 | ROW5                    | 8     | ROW5               | 6     | ROW5               |
-|    10 | ROW6                    | 9     | ROW6               | 7     | ROW6               |
-|    11 | ROW7                    | 10    | ROW7               | 8     | ROW7               |
-|    12 | COL6/PORT6              | -     | -                  | -     | -                  |
-|    24 | ALERT                   | -     | -                  | -     | -                  |
-|    23 | V+                      | 20    | V+                 | 16    | V+                 |
-|    22 | INT                     | 19    | INT                | 15    | INT                |
-|    21 | SCL                     | 18    | SCL                | 14    | SCL                |
-|    20 | SDA                     | 17    | SDA                | 13    | SDA                |
-|    19 | AD0                     | 16    | AD0                | -     | -                  |
-|    18 | GND                     | 15    | GND                | 12    | GND                |
-|    17 | SOUNDER                 | 14    | SOUNDER            | -     | -                  |
-|    16 | COL0                    | 13    | COL0               | 11    | COL0               |
-|    15 | COL1                    | 12    | COL1               | 10    | COL1               |
-|    14 | COL2/PORT2              | 11    | COL2/PORT2         | 9     | COL2/PORT2         |
-|    13 | COL5/PORT5              | -     | -                  | -     | -                  |
+| PIN | MAX7349 EV KIT SIGNAL | PIN | MAX7348 FUNCTION | PIN | MAX7347 FUNCTION |
+| - | - | - | - | - | - |
+| 1 | COL7/PORT7 | - | - | - | - |
+| 2 | ROW0 | 1 | ROW0 | 1 | ROW0 |
+| 3 | ROW1 | 2 | ROW1 | 2 | ROW1 |
+| 4 | ROW2 | 3 | ROW2 | 3 | ROW2 |
+| 5 | ROW3 | 4 | ROW3 | 4 | ROW3 |
+| 6 | COL3/PORT3 | 5 | COL3/PORT3 | - | - |
+| 7 | COL4/PORT4 | 6 | COL4/PORT4 | - | - |
+| 8 | ROW4 | 7 | ROW4 | 5 | ROW4 |
+| 9 | ROW5 | 8 | ROW5 | 6 | ROW5 |
+| 10 | ROW6 | 9 | ROW6 | 7 | ROW6 |
+| 11 | ROW7 | 10 | ROW7 | 8 | ROW7 |
+| 12 | COL6/PORT6 | - | - | - | - |
+| 24 | ALERT | - | - | - | - |
+| 23 | V+ | 20 | V+ | 16 | V+ |
+| 22 | INT | 19 | INT | 15 | INT |
+| 21 | SCL | 18 | SCL | 14 | SCL |
+| 20 | SDA | 17 | SDA | 13 | SDA |
+| 19 | AD0 | 16 | AD0 | - | - |
+| 18 | GND | 15 | GND | 12 | GND |
+| 17 | SOUNDER | 14 | SOUNDER | - | - |
+| 16 | COL0 | 13 | COL0 | 11 | COL0 |
+| 15 | COL1 | 12 | COL1 | 10 | COL1 |
+| 14 | COL2/PORT2 | 11 | COL2/PORT2 | 9 | COL2/PORT2 |
+| 13 | COL5/PORT5 | - | - | - | - |
 
 6
 
@@ -294,17 +294,17 @@ The MAX7347 behaves just like the MAX7349, except it has fewer columns (COL0-COL
 
 Table 3. Registers Affected when Emulating Other Devices
 
-| I 2 C ADDRESS   | REGISTER                 | MAX7348                                   | MAX7347                                                               |
-|-----------------|--------------------------|-------------------------------------------|-----------------------------------------------------------------------|
-| 0111 xx0 R/W    | 0 FIFO                   | -                                         | -                                                                     |
-| 0111 xx0 R/W    | 1 Debounce / Port Enable | No COL7/PORT7 No COL6/PORT6 No COL5/PORT5 | No COL7/PORT7 No COL6/PORT6 No COL5/PORT5 No COL4/PORT4 No COL3/PORT3 |
-| 0111 xx0 R/W    | 2 Auto Repeat            | -                                         | -                                                                     |
-| 0111 xx0 R/W    | 3 Interrupt              | -                                         | -                                                                     |
-| 0111 xx0 R/W    | 4 Configuration          | No ALERT                                  | No ALERT                                                              |
-| 0111 xx0 R/W    | 5 Ports                  | No GPO7 No GPO6 No GOP5                   | No GPO7 No GPO6 No GPO5 No GPO4 No GPO3                               |
-| 0111 xx0 R/W    | 6 Key Sound              | -                                         | No SOUNDER                                                            |
-| 0111 xx0 R/W    | 7 Alert Sound            | -                                         | No SOUNDER                                                            |
-| 0111 xx1 R/W    | Sounder command          | -                                         | No SOUNDER                                                            |
+| I 2 C ADDRESS | REGISTER | MAX7348 | MAX7347 |
+| - | - | - | - |
+| 0111 xx0 R/W | 0 FIFO | - | - |
+| 0111 xx0 R/W | 1 Debounce / Port Enable | No COL7/PORT7 No COL6/PORT6 No COL5/PORT5 | No COL7/PORT7 No COL6/PORT6 No COL5/PORT5 No COL4/PORT4 No COL3/PORT3 |
+| 0111 xx0 R/W | 2 Auto Repeat | - | - |
+| 0111 xx0 R/W | 3 Interrupt | - | - |
+| 0111 xx0 R/W | 4 Configuration | No ALERT | No ALERT |
+| 0111 xx0 R/W | 5 Ports | No GPO7 No GPO6 No GOP5 | No GPO7 No GPO6 No GPO5 No GPO4 No GPO3 |
+| 0111 xx0 R/W | 6 Key Sound | - | No SOUNDER |
+| 0111 xx0 R/W | 7 Alert Sound | - | No SOUNDER |
+| 0111 xx1 R/W | Sounder command | - | No SOUNDER |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

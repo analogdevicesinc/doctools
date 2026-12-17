@@ -11,17 +11,17 @@ The  MAX5216  evaluation  kit  (EV  kit)  demonstrates  the MAX5216 16-bit low-p
 
 The  EV  kit  comes  with  the  MAX5216GUA+  installed. Contact  the  factory  for  samples  of  the  pin-compatible MAX5214GUA+ (14-bit, low-power version).
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                                 |
-|---------------------|-------|-----------------------------------------------------------------------------|
-| C1, C3-C10, C21-C24 |    13 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K      |
-| C2, C13, C15        |     3 | 10 F F Q 10%, 16V X5R ceramic capacitors (0805) Murata GRM188R71C104K       |
-| C11, C12            |     2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J          |
-| C14, C16            |     2 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K           |
-| C17, C18            |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J          |
-| C19                 |     1 | 10 F F Q 10%, 10V X7R ceramic capacitor (0805) Murata GRM21BR71A106K        |
-| C20                 |     1 | 0.033 F F Q 10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
-| D1                  |     1 | Green LED (0603)                                                            |
-| H1                  |     0 | Not installed, 10-pin (2 x 5) JTAG header                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3-C10, C21-C24 | 13 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C2, C13, C15 | 3 | 10 F F Q 10%, 16V X5R ceramic capacitors (0805) Murata GRM188R71C104K |
+| C11, C12 | 2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| C14, C16 | 2 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K |
+| C17, C18 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C19 | 1 | 10 F F Q 10%, 10V X7R ceramic capacitor (0805) Murata GRM21BR71A106K |
+| C20 | 1 | 0.033 F F Q 10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
+| D1 | 1 | Green LED (0603) |
+| H1 | 0 | Not installed, 10-pin (2 x 5) JTAG header |
 
 Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -44,37 +44,37 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                     |
-|---------------|-------|-------------------------------------------------|
-| H2            |     1 | 2-pin header                                    |
-| H3            |     1 | 8-pin (2 x 4) header                            |
-| JUA-JUE       |     0 | Not installed, 2-pin headers-short (PC trace)   |
-| JU1-JU6       |     6 | 3-pin headers                                   |
-| L1            |     1 | Ferrite bead (0603) TDK MMZ1608R301A            |
-| P1            |     1 | USB type-B right-angle female receptacle        |
-| R1            |     1 | 0 I Q 5% resistor (0603)                        |
-| R2            |     1 | 220 I Q 5% resistor (0603)                      |
-| R3            |     1 | 10k I Q 5% resistor (0603)                      |
-| R4            |     1 | 2.2k I Q 5% resistor (0603)                     |
-| R5            |     1 | 1.5k I Q 5% resistor (0603)                     |
-| R6, R7        |     2 | 27 I Q 5% resistors (0603)                      |
-| R8            |     0 | Not installed, resistor (0603)                  |
-| U1            |     1 | 16-bit DAC (8 F MAX M ) Maxim MAX5216GUA+       |
-| U2            |     1 | Microcontroller (68 QFN-EP) Maxim MAXQ2000-RAX+ |
-| U3            |     1 | 93C46-type 3-wire EEPROM (8 SO)                 |
-| U4            |     1 | UART-to-USB converter (32 TQFP)                 |
-| U5            |     1 | LDO regulator (5 SC70) Maxim MAX8511EXK33+      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| H2 | 1 | 2-pin header |
+| H3 | 1 | 8-pin (2 x 4) header |
+| JUA-JUE | 0 | Not installed, 2-pin headers-short (PC trace) |
+| JU1-JU6 | 6 | 3-pin headers |
+| L1 | 1 | Ferrite bead (0603) TDK MMZ1608R301A |
+| P1 | 1 | USB type-B right-angle female receptacle |
+| R1 | 1 | 0 I Q 5% resistor (0603) |
+| R2 | 1 | 220 I Q 5% resistor (0603) |
+| R3 | 1 | 10k I Q 5% resistor (0603) |
+| R4 | 1 | 2.2k I Q 5% resistor (0603) |
+| R5 | 1 | 1.5k I Q 5% resistor (0603) |
+| R6, R7 | 2 | 27 I Q 5% resistors (0603) |
+| R8 | 0 | Not installed, resistor (0603) |
+| U1 | 1 | 16-bit DAC (8 F MAX M ) Maxim MAX5216GUA+ |
+| U2 | 1 | Microcontroller (68 QFN-EP) Maxim MAXQ2000-RAX+ |
+| U3 | 1 | 93C46-type 3-wire EEPROM (8 SO) |
+| U4 | 1 | UART-to-USB converter (32 TQFP) |
+| U5 | 1 | LDO regulator (5 SC70) Maxim MAX8511EXK33+ |
 
 1
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim's website at www.maxim-ic.com.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                |
-|---------------|-------|------------------------------------------------------------|
-| U6            |     1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+                 |
-| U7            |     1 | Voltage reference (8 F MAX) Maxim MAX6133A25+              |
-| Y1            |     1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM16000N1HK188F0-0 |
-| Y2            |     1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL60000N1HK188F0-0  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U6 | 1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+ |
+| U7 | 1 | Voltage reference (8 F MAX) Maxim MAX6133A25+ |
+| Y1 | 1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM16000N1HK188F0-0 |
+| Y2 | 1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL60000N1HK188F0-0 |
 
 ## MAX5216 Evaluation Kit
 
@@ -82,32 +82,32 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                       |
-|---------------|-------|-----------------------------------|
-| -             |     1 | USB high-speed A-to-B cables, 6ft |
-| -             |     6 | Shunts                            |
-| -             |     1 | PCB: MAX5216 EVALUATION KIT+      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| - | 1 | USB high-speed A-to-B cables, 6ft |
+| - | 6 | Shunts |
+| - | 1 | PCB: MAX5216 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5216 when contacting these component suppliers.
 
 ## MAX5216 EV Kit Files
 
-| FILES                   | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX5216.EXE             | Application program                        |
-| CDM20600.EXE            | Installs the USB device driver             |
-| UNINSTALL.EXE           | Uninstalls the EV kit software             |
-| USB_Driver_Help_200.PDF | USB driver installation help file          |
+| FILES | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX5216.EXE | Application program |
+| CDM20600.EXE | Installs the USB device driver |
+| UNINSTALL.EXE | Uninstalls the EV kit software |
+| USB_Driver_Help_200.PDF | USB driver installation help file |
 
 <!-- image -->
 
@@ -137,20 +137,20 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Table 1. Jumper Descriptions (JU1-JU6)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                        |
-|----------|------------------|------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Connects the VDD pin of the DAC to the on-board +3.3V supply.                      |
-| JU1      | 2-3              | Connects the VDD pin of the DAC to a user-supplied supply between +2.7V to +5.25V. |
-| JU2      | 1-2*             | Connects the CS pin of the DAC to the on-board microcontroller.                    |
-| JU2      | 2-3              | Connects the CS pin of the DAC to a user-supplied CS signal.                       |
-| JU3      | 1-2*             | Connects the SCLK pin of the DAC to the on-board microcontroller.                  |
-| JU3      | 2-3              | Connects the SCLK pin of the DAC to a user-supplied SCLK signal.                   |
-| JU4      | 1-2*             | Connects the DIN pin of the DAC to the on-board microcontroller.                   |
-| JU4      | 2-3              | Connects the DIN pin of the DAC to a user-supplied DIN signal.                     |
-| JU5      | 1-2*             | Connects the CLR pin of the DAC to the on-board microcontroller.                   |
-| JU5      | 2-3              | Connects the CLR pin of the DAC to a user-supplied CLR signal.                     |
-| JU6      | 1-2*             | Connects the REF pin of the DAC to the voltage at VDD.                             |
-| JU6      | 2-3              | Connects the REF pin of the DAC to the on-board MAX6133 voltage reference.         |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connects the VDD pin of the DAC to the on-board +3.3V supply. |
+| JU1 | 2-3 | Connects the VDD pin of the DAC to a user-supplied supply between +2.7V to +5.25V. |
+| JU2 | 1-2* | Connects the CS pin of the DAC to the on-board microcontroller. |
+| JU2 | 2-3 | Connects the CS pin of the DAC to a user-supplied CS signal. |
+| JU3 | 1-2* | Connects the SCLK pin of the DAC to the on-board microcontroller. |
+| JU3 | 2-3 | Connects the SCLK pin of the DAC to a user-supplied SCLK signal. |
+| JU4 | 1-2* | Connects the DIN pin of the DAC to the on-board microcontroller. |
+| JU4 | 2-3 | Connects the DIN pin of the DAC to a user-supplied DIN signal. |
+| JU5 | 1-2* | Connects the CLR pin of the DAC to the on-board microcontroller. |
+| JU5 | 2-3 | Connects the CLR pin of the DAC to a user-supplied CLR signal. |
+| JU6 | 1-2* | Connects the REF pin of the DAC to the voltage at VDD. |
+| JU6 | 2-3 | Connects the REF pin of the DAC to the on-board MAX6133 voltage reference. |
 
 <!-- image -->
 
@@ -309,8 +309,8 @@ Figure 10. MAX5216 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5216EVKIT+ | EV Kit |
 
 +Denotes lead(Pb)-free and RoHS compliant.
@@ -323,8 +323,8 @@ Figure 10. MAX5216 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 6/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

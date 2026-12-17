@@ -5,25 +5,25 @@ The MAX4447 evaluation kit (EV kit) simplifies evaluation of  the  MAX4447 high-
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                          |
-|----------------|-------|------------------------------------------------------|
-| C1, C3         |     2 | 4.7µF ±20%, 10V tantalum capacitors AVX TAJA475M010R |
-| C2, C4         |     2 | 0.1µF ceramic capacitors                             |
-| R1, R2, R3     |     3 | 49.9 Ω ±1% resistors                                 |
-| RG             |     0 | Not installed                                        |
-| JU1            |     1 | 2-pin header                                         |
-| None           |     1 | Shunt (JU1)                                          |
-| IN, OUT-, OUT+ |     3 | SMA connectors                                       |
-| U1             |     1 | MAX4447ESE                                           |
-| None           |     1 | MAX4447 EV kit PC board                              |
-| None           |     1 | MAX4447 EV kit data sheet                            |
-| None           |     1 | MAX4447/MAX4448/MAX4449 data sheet                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 4.7µF ±20%, 10V tantalum capacitors AVX TAJA475M010R |
+| C2, C4 | 2 | 0.1µF ceramic capacitors |
+| R1, R2, R3 | 3 | 49.9 Ω ±1% resistors |
+| RG | 0 | Not installed |
+| JU1 | 1 | 2-pin header |
+| None | 1 | Shunt (JU1) |
+| IN, OUT-, OUT+ | 3 | SMA connectors |
+| U1 | 1 | MAX4447ESE |
+| None | 1 | MAX4447 EV kit PC board |
+| None | 1 | MAX4447 EV kit data sheet |
+| None | 1 | MAX4447/MAX4448/MAX4449 data sheet |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 803-946-0690 | 803-626-3123 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
 
 Note: Please indicate that you are using the MAX4447, MAX4448, or MAX4449 when contacting the component supplier above.
 
@@ -38,9 +38,9 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX4447EVKIT | 0°C to +70°C  | 16 SO        |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX4447EVKIT | 0°C to +70°C | 16 SO |
 
 ## Quick Start
 
@@ -76,10 +76,10 @@ Note that the gain must be at least +2V/V for the MAX4448 and must be at least +
 
 Table 1.  Jumper JU1 Functions
 
-| SHUNT         | MAX4447 ENABLE PIN              | MAX4447 OUTPUT      |
-|---------------|---------------------------------|---------------------|
-| Installed     | Connected to GND                | MAX4447 in shutdown |
-| Not installed | Floating (internally pulled up) | MAX4447 enabled     |
+| SHUNT | MAX4447 ENABLE PIN | MAX4447 OUTPUT |
+| - | - | - |
+| Installed | Connected to GND | MAX4447 in shutdown |
+| Not installed | Floating (internally pulled up) | MAX4447 enabled |
 
 Figure 1.  MAX4447 EV Kit Schematic
 

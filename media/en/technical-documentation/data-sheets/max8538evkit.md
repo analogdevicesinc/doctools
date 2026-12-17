@@ -3,15 +3,15 @@
 
 The MAX8538 evaluation kit (EV kit) is a fully assembled and tested circuit for evaluating the MAX8538 dual, PWM, synchronous buck controller. The EV kit uses an all-ceramic-capacitor solution to generate a 2.5V output voltage and a second 3.3V output voltage both at load currents up to 5A and an input voltage range of 4.5V to 23V. The switching frequency is set to 600kHz.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                           |
-|---------------|-------|---------------------------------------------------------------------------------------|
-| C1, C3        |     2 | 10µF ±20%, 25V X5R ceramic capacitors (1210) Taiyo Yuden TMK325BJ106MM or equivalent  |
-| C2, C4, C12   |     3 | 1µF ±10%, 25V X7R ceramic capacitors (1206) TDK C3216X7R1E105K or equivalent          |
-| C5, C7        |     2 | 47µF ±20%, 6.3V X5R ceramic capacitors (1812) Taiyo Yuden JMK432BJ476MM or equivalent |
-| C6, C8        |     0 | Not installed                                                                         |
-| C9, C10       |     2 | 0.47µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A474K or equivalent       |
-| C11           |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M or equivalent         |
-| C13           |     1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105K or equivalent           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 10µF ±20%, 25V X5R ceramic capacitors (1210) Taiyo Yuden TMK325BJ106MM or equivalent |
+| C2, C4, C12 | 3 | 1µF ±10%, 25V X7R ceramic capacitors (1206) TDK C3216X7R1E105K or equivalent |
+| C5, C7 | 2 | 47µF ±20%, 6.3V X5R ceramic capacitors (1812) Taiyo Yuden JMK432BJ476MM or equivalent |
+| C6, C8 | 0 | Not installed |
+| C9, C10 | 2 | 0.47µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A474K or equivalent |
+| C11 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M or equivalent |
+| C13 | 1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105K or equivalent |
 
 - ♦ Out-of-Phase Operation
 - ♦ 91% Efficiency
@@ -25,20 +25,20 @@ The MAX8538 evaluation kit (EV kit) is a fully assembled and tested circuit for 
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX8538EVKIT | 0°C to +70°C | 28 QSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX8538EVKIT | 0°C to +70°C | 28 QSOP |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                       |
-|---------------|-------|-----------------------------------------------------------------------------------|
-| C14, C15      |     2 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H103K or equivalent   |
-| C16           |     1 | 27pF ±5%, 50V C0G ceramic capacitor (0402) TDK C1005C0G1H270K or equivalent       |
-| C17           |     1 | 2200pF ±10%, 50V X7R ceramic capacitor (0402) TDK C1005X7R1H222K or equivalent    |
-| C18           |     1 | 330pF ±10%, 50V X7R ceramic capacitor (0402) TDK C1005X7R1H331K or equivalent     |
-| C19           |     1 | 39pF ±5%, 50V C0G ceramic capacitor (0402) TDK C1005C0G1H390J or equivalent       |
-| C20           |     1 | 2700pF ±10%, 25V X7R ceramic capacitor (0402) Vishay VJ0402Y272KXXA or equivalent |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C14, C15 | 2 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H103K or equivalent |
+| C16 | 1 | 27pF ±5%, 50V C0G ceramic capacitor (0402) TDK C1005C0G1H270K or equivalent |
+| C17 | 1 | 2200pF ±10%, 50V X7R ceramic capacitor (0402) TDK C1005X7R1H222K or equivalent |
+| C18 | 1 | 330pF ±10%, 50V X7R ceramic capacitor (0402) TDK C1005X7R1H331K or equivalent |
+| C19 | 1 | 39pF ±5%, 50V C0G ceramic capacitor (0402) TDK C1005C0G1H390J or equivalent |
+| C20 | 1 | 2700pF ±10%, 25V X7R ceramic capacitor (0402) Vishay VJ0402Y272KXXA or equivalent |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -52,15 +52,15 @@ Features
 
 ## MAX8538 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                               |
-|---------------|-------|-----------------------------------------------------------------------------------------------------------|
-| C21           |     1 | 470pF ±10%, 50V X7R ceramic capacitor (0402) TDK C1005X7R1H471K or equivalent                             |
-| C22, C23      |     0 | Not installed (optional: 0.01µF ±10%, 25V X7R ceramic capacitors (0402)) TDK C1005X7R1E103K or equivalent |
-| C24, C25      |     0 | Not installed (optional: 2200pF ±10%, 50V X7R ceramic capacitors (0603)) TDK C1608X7R1H222K or equivalent |
-| D1, D2        |     2 | Schottky diodes, 0.1A, 30V SOD-323 Central Semiconductor CMDSH-3 (top mark = S1)                          |
-| JU1, JU2      |     2 | 3-pin headers                                                                                             |
-| L1, L2        |     2 | 2.2µH inductors, 7.3A, 9.8m Ω Sumida CDEP104L-2R2                                                         |
-| N1, N2        |     2 | n-channel MOSFETs, dual, 20V, 18m Ω (max), SO-8 Fairchild Semiconductor FDS6898A                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C21 | 1 | 470pF ±10%, 50V X7R ceramic capacitor (0402) TDK C1005X7R1H471K or equivalent |
+| C22, C23 | 0 | Not installed (optional: 0.01µF ±10%, 25V X7R ceramic capacitors (0402)) TDK C1005X7R1E103K or equivalent |
+| C24, C25 | 0 | Not installed (optional: 2200pF ±10%, 50V X7R ceramic capacitors (0603)) TDK C1608X7R1H222K or equivalent |
+| D1, D2 | 2 | Schottky diodes, 0.1A, 30V SOD-323 Central Semiconductor CMDSH-3 (top mark = S1) |
+| JU1, JU2 | 2 | 3-pin headers |
+| L1, L2 | 2 | 2.2µH inductors, 7.3A, 9.8m Ω Sumida CDEP104L-2R2 |
+| N1, N2 | 2 | n-channel MOSFETs, dual, 20V, 18m Ω (max), SO-8 Fairchild Semiconductor FDS6898A |
 
 ## Procedure
 
@@ -68,35 +68,35 @@ The MAX8538 EV kit is a fully assembled and tested. Follow the steps below to ve
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                       |
-|---------------|-------|---------------------------------------------------|
-| R1            |     1 | 31.6k Ω ±1% resistor (0402)                       |
-| R2, R6        |     2 | 10k Ω ±1% resistors (0402)                        |
-| R3            |     1 | 20k Ω ±5% resistor (0402)                         |
-| R4            |     1 | 750 Ω ±1% resistor (0402)                         |
-| R5            |     1 | 21.5k Ω ±1% resistor (0402)                       |
-| R7            |     1 | 14k Ω ±1% resistor (0402)                         |
-| R8            |     1 | 510 Ω ±5% resistor (0402)                         |
-| R9            |     1 | 33.2k Ω ±1% resistor (0402)                       |
-| R10           |     1 | 2.2 Ω ±5% resistor (0603)                         |
-| R11           |     1 | 4.75 Ω ±1% resistor (0603)                        |
-| R12-R15       |     4 | 100k Ω ±5% resistors (0402)                       |
-| R16, R17      |     2 | 536 Ω ±1% resistors (0603)                        |
-| R18, R19      |     0 | Not installed (optional: 2 Ω ±1% resistor (1206)) |
-| U1            |     1 | MAX8538EEI                                        |
-| -             |     1 | MAX8538 EV kit PC board                           |
-| -             |     2 | Shunts (position 2)                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 31.6k Ω ±1% resistor (0402) |
+| R2, R6 | 2 | 10k Ω ±1% resistors (0402) |
+| R3 | 1 | 20k Ω ±5% resistor (0402) |
+| R4 | 1 | 750 Ω ±1% resistor (0402) |
+| R5 | 1 | 21.5k Ω ±1% resistor (0402) |
+| R7 | 1 | 14k Ω ±1% resistor (0402) |
+| R8 | 1 | 510 Ω ±5% resistor (0402) |
+| R9 | 1 | 33.2k Ω ±1% resistor (0402) |
+| R10 | 1 | 2.2 Ω ±5% resistor (0603) |
+| R11 | 1 | 4.75 Ω ±1% resistor (0603) |
+| R12-R15 | 4 | 100k Ω ±5% resistors (0402) |
+| R16, R17 | 2 | 536 Ω ±1% resistors (0603) |
+| R18, R19 | 0 | Not installed (optional: 2 Ω ±1% resistor (1206)) |
+| U1 | 1 | MAX8538EEI |
+| - | 1 | MAX8538 EV kit PC board |
+| - | 2 | Shunts (position 2) |
 
 ## Component Suppliers
 
-| SUPPLIER                | COMPONENT             | PHONE        | WEBSITE               |
-|-------------------------|-----------------------|--------------|-----------------------|
-| Central Semiconductor   | Diode                 | 631-435-1110 | www.centralsemi.com   |
-| Fairchild Semiconductor | MOSFET                | 972-910-8000 | www.fairchildsemi.com |
-| Kamaya                  | Resistors             | 260-489-1533 | www.kamaya.com        |
-| Taiyo Yuden             | Capacitor             | 408-573-4150 | www.t-yuden.com       |
-| TDK                     | Capacitor             | 847-803-6100 | www.component.tdk.com |
-| Vishay                  | Capacitors, resistors | 402-563-6866 | www.vishay.com        |
+| SUPPLIER | COMPONENT | PHONE | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | Diode | 631-435-1110 | www.centralsemi.com |
+| Fairchild Semiconductor | MOSFET | 972-910-8000 | www.fairchildsemi.com |
+| Kamaya | Resistors | 260-489-1533 | www.kamaya.com |
+| Taiyo Yuden | Capacitor | 408-573-4150 | www.t-yuden.com |
+| TDK | Capacitor | 847-803-6100 | www.component.tdk.com |
+| Vishay | Capacitors, resistors | 402-563-6866 | www.vishay.com |
 
 Note: Indicate you are using the MAX8538 when contacting these component suppliers.
 

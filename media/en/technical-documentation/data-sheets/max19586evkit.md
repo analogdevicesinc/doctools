@@ -9,32 +9,32 @@ The MAX19586/MAX19588 evaluation kits (EV kits) are fully  assembled and tested 
 
 ## Part Selection Table
 
-| PART NUMBER   |   BITS |   SPEED (Msps) |
-|---------------|--------|----------------|
-| MAX19586ETN+  |     16 |             80 |
-| MAX19588ETN+  |     16 |            100 |
+| PART NUMBER | BITS | SPEED (Msps) |
+| - | - | - |
+| MAX19586ETN+ | 16 | 80 |
+| MAX19588ETN+ | 16 | 100 |
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                                |
-|---------------------------|-------|----------------------------------------------------------------------------|
-| C1, C6, C10, C18, C28-C33 |    10 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K           |
-| C2-C5, C8, C9, C11, C12   |     0 | Not installed capacitors (0603)                                            |
-| C13, C14                  |     2 | 1µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K             |
-| C19, C22, C25             |     3 | 220µF ±20%, 6.3V low-ESR tantalum capacitors (D-case) AVX TPSD227M006R0100 |
-| C20, C23, C26             |     3 | 47µF ±20%, 6.3V X5R ceramic capacitors (1210) TDK C3225X5R0J476M           |
-| C21, C24, C27             |     3 | 2.2µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J225M          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C6, C10, C18, C28-C33 | 10 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K |
+| C2-C5, C8, C9, C11, C12 | 0 | Not installed capacitors (0603) |
+| C13, C14 | 2 | 1µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K |
+| C19, C22, C25 | 3 | 220µF ±20%, 6.3V low-ESR tantalum capacitors (D-case) AVX TPSD227M006R0100 |
+| C20, C23, C26 | 3 | 47µF ±20%, 6.3V X5R ceramic capacitors (1210) TDK C3225X5R0J476M |
+| C21, C24, C27 | 3 | 2.2µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J225M |
 
 ## Component List
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                                                    |
-|-------------------------|-------|------------------------------------------------------------------------------------------------|
-| C34, C38, C39, C40      |     4 | 0.01µF ±10%, 16V X7R ceramic capacitors (0306) TDK C0816X7R1C103K                              |
-| C35, C36, C41, C42, C43 |     5 | 0.1µF ±20%, 16V X7R ceramic capacitors (0306) TDK C0816X7R1C104M                               |
-| C37                     |     1 | 0.1µF ±10%, 6.3V X5R ceramic capacitor (0201) TDK C0603X5R0J104K Murata GRM33R60J104K          |
-| D1                      |     1 | 15mA, 70V, dual Schottky diode (SOT23) Diodes Inc. BAS70-04 or Central Semiconductor CMPD6263S |
-| CLOCK, INPUT+           |     2 | SMA PC mount connectors                                                                        |
-| INPUT-                  |     0 | Not installedSMAPC mount connector                                                             |
-| J1, J2                  |     2 | 2-pin headers                                                                                  |
-| J3, J4                  |     2 | 2 x 8-pin headers                                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C34, C38, C39, C40 | 4 | 0.01µF ±10%, 16V X7R ceramic capacitors (0306) TDK C0816X7R1C103K |
+| C35, C36, C41, C42, C43 | 5 | 0.1µF ±20%, 16V X7R ceramic capacitors (0306) TDK C0816X7R1C104M |
+| C37 | 1 | 0.1µF ±10%, 6.3V X5R ceramic capacitor (0201) TDK C0603X5R0J104K Murata GRM33R60J104K |
+| D1 | 1 | 15mA, 70V, dual Schottky diode (SOT23) Diodes Inc. BAS70-04 or Central Semiconductor CMPD6263S |
+| CLOCK, INPUT+ | 2 | SMA PC mount connectors |
+| INPUT- | 0 | Not installedSMAPC mount connector |
+| J1, J2 | 2 | 2-pin headers |
+| J3, J4 | 2 | 2 x 8-pin headers |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -54,8 +54,8 @@ Maxim Integrated Products
 
 ## Ordering Information
 
-| PART            | TEMP RANGE    | IC PACKAGE       |
-|-----------------|---------------|------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX19586EVKIT + | 0°C to +70°C* | 56 Thin QFN-EP** |
 | MAX19588EVKIT + | 0°C to +70°C* | 56 Thin QFN-EP** |
 
@@ -63,48 +63,48 @@ Maxim Integrated Products
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                       |
-|---------------|-------|-----------------------------------------------------------------------------------|
-| T1, T3        |     2 | 1:2 RF transformers Mini-Circuits ADT2-1T+                                        |
-| T2            |     1 | 1:1 RF transformer Mini-Circuits T1-1T-KK81+                                      |
-| U1            |     1 | See the EV Kit-Specific Component List section                                    |
-| U2            |     1 | Low-voltage, 22-bit register (64-pin TSSOP) Fairchild 74VCX16722MTD               |
-| U3            |     1 | TinyLogic ULP-A inverter with Schmitt trigger input (SC70-5) Fairchild NC7SV14P5X |
-| -             |     1 | PC board terminal block (plug onto the J6 pin strip) 6pins, 5mmpitch, 250V,10A    |
-| -             |     1 | PCB: MAX19586/MAX19588 evaluation kits+                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| T1, T3 | 2 | 1:2 RF transformers Mini-Circuits ADT2-1T+ |
+| T2 | 1 | 1:1 RF transformer Mini-Circuits T1-1T-KK81+ |
+| U1 | 1 | See the EV Kit-Specific Component List section |
+| U2 | 1 | Low-voltage, 22-bit register (64-pin TSSOP) Fairchild 74VCX16722MTD |
+| U3 | 1 | TinyLogic ULP-A inverter with Schmitt trigger input (SC70-5) Fairchild NC7SV14P5X |
+| - | 1 | PC board terminal block (plug onto the J6 pin strip) 6pins, 5mmpitch, 250V,10A |
+| - | 1 | PCB: MAX19586/MAX19588 evaluation kits+ |
 
 ## EV Kit-Specific Component List
 
-| EV KIT PART NUMBER   | REFERENCE DESIGNATOR   | DESCRIPTION                                            |
-|----------------------|------------------------|--------------------------------------------------------|
-| MAX19586EVKIT+       | U1                     | MAX19586ETN+ (56-pin, 8mm x 8mm x 0.8mm Thin QFN-EP**) |
-| MAX19588EVKIT+       | U1                     | MAX19588ETN+ (56-pin, 8mm x 8mm x 0.8mm Thin QFN-EP**) |
+| EV KIT PART NUMBER | REFERENCE DESIGNATOR | DESCRIPTION |
+| - | - | - |
+| MAX19586EVKIT+ | U1 | MAX19586ETN+ (56-pin, 8mm x 8mm x 0.8mm Thin QFN-EP**) |
+| MAX19588EVKIT+ | U1 | MAX19588ETN+ (56-pin, 8mm x 8mm x 0.8mm Thin QFN-EP**) |
 
-| DESIGNATION        |   QTY | DESCRIPTION                                      |
-|--------------------|-------|--------------------------------------------------|
-| J5                 |     1 | 2 x 20-pin header                                |
-| J6                 |     1 | PCB pin strip, 6 pins, 5mm pitch, 250V, 10A      |
-| L1, L2, L3         |     3 | EMI filters (1806) Murata NFM41PC204F1H3B        |
-| L4                 |     0 | Not installed, high-Q chip inductor (0603)       |
-| R1-R5, R8, R9, R13 |     0 | Not installed, resistors (0603)                  |
-| R6, R7, R10, R11   |     4 | 49.9 Ω ±1% resistors (0603)                      |
-| R12                |     1 | 10k Ω ±1% resistor (0603)                        |
-| R14                |     1 | 120 Ω ±5% resistor (0603)                        |
-| R15                |     1 | 49.9 Ω ±1% resistor (0402)                       |
-| RA1, RA2           |     2 | 120 Ω ±5% resistor arrays Panasonic EXB-2HV-121J |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J5 | 1 | 2 x 20-pin header |
+| J6 | 1 | PCB pin strip, 6 pins, 5mm pitch, 250V, 10A |
+| L1, L2, L3 | 3 | EMI filters (1806) Murata NFM41PC204F1H3B |
+| L4 | 0 | Not installed, high-Q chip inductor (0603) |
+| R1-R5, R8, R9, R13 | 0 | Not installed, resistors (0603) |
+| R6, R7, R10, R11 | 4 | 49.9 Ω ±1% resistors (0603) |
+| R12 | 1 | 10k Ω ±1% resistor (0603) |
+| R14 | 1 | 120 Ω ±5% resistor (0603) |
+| R15 | 1 | 49.9 Ω ±1% resistor (0402) |
+| RA1, RA2 | 2 | 120 Ω ±5% resistor arrays Panasonic EXB-2HV-121J |
 
 ## Component Suppliers
 
-| SUPPLIER                    | PHONE        | WEBSITE               |
-|-----------------------------|--------------|-----------------------|
-| AVX Corp.                   | 843-946-0238 | www.avxcorp.com       |
-| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com   |
-| Diodes Inc.                 | 805-446-4800 | www.diodes.com        |
-| Fairchild Semiconductor     | 888-522-5372 | www.fairchildsemi.com |
-| Mini-Circuits               | 718-934-4500 | www.minicircuits.com  |
-| Murata Mfg. Co., Ltd.       | 770-436-1300 | www.murata.com        |
-| Panasonic Corp.             | 714-373-7366 | www.panasonic.com     |
-| TDK Corp.                   | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corp. | 843-946-0238 | www.avxcorp.com |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Diodes Inc. | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Mini-Circuits | 718-934-4500 | www.minicircuits.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Panasonic Corp. | 714-373-7366 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -217,26 +217,26 @@ Note that a poor-quality connection may lead to apparent performance degradation
 
 Table 1. Digital Output Bit Locations
 
-| BIT   | HEADERS J1-J4   | HEADER J5   |
-|-------|-----------------|-------------|
-| CLKO  | J1-1            | J5-3        |
-| DOR   | J2-1            | -           |
-| D15   | J3-1            | J5-7        |
-| D14   | J3-3            | J5-9        |
-| D13   | J3-5            | J5-11       |
-| D12   | J3-7            | J5-13       |
-| D11   | J3-9            | J5-15       |
-| D10   | J3-11           | J5-17       |
-| D9    | J3-13           | J5-19       |
-| D8    | J3-15           | J5-21       |
-| D7    | J4-1            | J5-23       |
-| D6    | J4-3            | J5-25       |
-| D5    | J4-5            | J5-27       |
-| D4    | J4-7            | J5-29       |
-| D3    | J4-9            | J5-31       |
-| D2    | J4-11           | J5-33       |
-| D1    | J4-13           | J5-35       |
-| D0    | J4-15           | J5-37       |
+| BIT | HEADERS J1-J4 | HEADER J5 |
+| - | - | - |
+| CLKO | J1-1 | J5-3 |
+| DOR | J2-1 | - |
+| D15 | J3-1 | J5-7 |
+| D14 | J3-3 | J5-9 |
+| D13 | J3-5 | J5-11 |
+| D12 | J3-7 | J5-13 |
+| D11 | J3-9 | J5-15 |
+| D10 | J3-11 | J5-17 |
+| D9 | J3-13 | J5-19 |
+| D8 | J3-15 | J5-21 |
+| D7 | J4-1 | J5-23 |
+| D6 | J4-3 | J5-25 |
+| D5 | J4-5 | J5-27 |
+| D4 | J4-7 | J5-29 |
+| D3 | J4-9 | J5-31 |
+| D2 | J4-11 | J5-33 |
+| D1 | J4-13 | J5-35 |
+| D0 | J4-15 | J5-37 |
 
 Note:
 

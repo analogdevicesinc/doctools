@@ -59,64 +59,64 @@ Typical Performance Characteristics..................... 6
 
 8/2022-Revision 0: Initial Version
 
-| Theory of Operation...............................................9   |    |
-|-----------------------------------------------------------------------|----|
-| Applications Information......................................        | 10 |
-| Filter Architecture.............................................10    |    |
-| Typical Application Circuit................................           | 10 |
-| Input and Output Matching Circuit....................10               |    |
-| Mounting and Bonding Techniques..................12                   |    |
-| Handling Precautions.......................................12         |    |
-| Mounting...........................................................12 |    |
-| Wire Bonding....................................................12    |    |
-| Outline Dimensions.............................................       | 14 |
-| Ordering Guide.................................................14     |    |
+| Theory of Operation...............................................9 |  |
+| - | - |
+| Applications Information...................................... | 10 |
+| Filter Architecture.............................................10 |  |
+| Typical Application Circuit................................ | 10 |
+| Input and Output Matching Circuit....................10 |  |
+| Mounting and Bonding Techniques..................12 |  |
+| Handling Precautions.......................................12 |  |
+| Mounting...........................................................12 |  |
+| Wire Bonding....................................................12 |  |
+| Outline Dimensions............................................. | 14 |
+| Ordering Guide.................................................14 |  |
 
 ## SPECIFICATIONS
 
 TA = 25°C and center frequency control voltage (V FCTL ) is swept from 0 V to 15 V, unless otherwise noted.
 
-| Table 1. Parameter                                               |   Min | Typ    | Max   | Unit    | Test Conditions/Comments                   |
-|------------------------------------------------------------------|-------|--------|-------|---------|--------------------------------------------|
-| CENTER FREQUENCY (f CENTER )                                     |       | 19 38  |       | GHz GHz | V FCTL = 0 V V FCTL = 15 V                 |
-| USABLE PASS-BAND FREQUENCY Lower Pass-Band Frequency (f L3dB ) ) |       |        |       |         |                                            |
-|                                                                  |       |        | 20    | GHz     | V FCTL = 0 V                               |
-| Upper Pass-Band Frequency (f U3dB                                |    40 |        |       | GHz     | V FCTL = 15 V                              |
-| BANDWIDTH (3 dB)                                                 |       | 27     |       | %       | V FCTL = 7 V                               |
-| LOSS                                                             |       |        |       |         |                                            |
-| Insertion Loss                                                   |       | 7      |       | dB      |                                            |
-| Return Loss                                                      |       | 10     |       | dB      |                                            |
-| WIDEBAND REJECTION (≤60 GHz)                                     |       |        |       |         |                                            |
-| Low Side at 0.5 × f CENTER                                       |    40 |        |       | dB      |                                            |
-| High Side at 1.5 × f CENTER                                      |    40 |        |       | dB      |                                            |
-| RE-ENTRY FREQUENCY                                               |       | >67    |       | GHz     | ≤30 dB                                     |
-| DYNAMIC PERFORMANCE                                              |       |        |       |         |                                            |
-| Input Power at 5° Shift in Insertion Phase                       |       | 17     |       | dBm     | V FCTL = 0 V                               |
-| Input Third-Order Intercept (IP3)                                |       | 28     |       | dBm     | V FCTL = 7 V                               |
-| Group Delay Flatness                                             |       | 0.05   |       | ns      | V FCTL = 7 V                               |
-| Phase Sensitivity                                                |       | 1      |       | Rad/V   | V FCTL = 7 V                               |
-| Amplitude Settling                                               |       | 200    |       | ns      | To within ≤0.5 dB of static insertion loss |
-| Drift Rate                                                       |       |        |       |         |                                            |
-| Amplitude                                                        |       | -0.012 |       | dB/°C   | V FCTL = 7 V                               |
-| Frequency                                                        |       | -75    |       | ppm/°C  | V FCTL = 7 V                               |
-| RESIDUAL PHASE NOISE                                             |       |        |       |         |                                            |
-| 1 MHz Offset                                                     |       | -157   |       | dBc/Hz  | V FCTL = 7 V                               |
-| TUNING VOLTAGE (V FCTL )                                         |     0 |        | 15    | V       |                                            |
-| TUNING CURRENT (I FCTL )                                         |       |        | ±1    | mA      |                                            |
+| Table 1. Parameter | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| CENTER FREQUENCY (f CENTER ) |  | 19 38 |  | GHz GHz | V FCTL = 0 V V FCTL = 15 V |
+| USABLE PASS-BAND FREQUENCY Lower Pass-Band Frequency (f L3dB ) ) |  |  |  |  |  |
+|  |  |  | 20 | GHz | V FCTL = 0 V |
+| Upper Pass-Band Frequency (f U3dB | 40 |  |  | GHz | V FCTL = 15 V |
+| BANDWIDTH (3 dB) |  | 27 |  | % | V FCTL = 7 V |
+| LOSS |  |  |  |  |  |
+| Insertion Loss |  | 7 |  | dB |  |
+| Return Loss |  | 10 |  | dB |  |
+| WIDEBAND REJECTION (≤60 GHz) |  |  |  |  |  |
+| Low Side at 0.5 × f CENTER | 40 |  |  | dB |  |
+| High Side at 1.5 × f CENTER | 40 |  |  | dB |  |
+| RE-ENTRY FREQUENCY |  | >67 |  | GHz | ≤30 dB |
+| DYNAMIC PERFORMANCE |  |  |  |  |  |
+| Input Power at 5° Shift in Insertion Phase |  | 17 |  | dBm | V FCTL = 0 V |
+| Input Third-Order Intercept (IP3) |  | 28 |  | dBm | V FCTL = 7 V |
+| Group Delay Flatness |  | 0.05 |  | ns | V FCTL = 7 V |
+| Phase Sensitivity |  | 1 |  | Rad/V | V FCTL = 7 V |
+| Amplitude Settling |  | 200 |  | ns | To within ≤0.5 dB of static insertion loss |
+| Drift Rate |  |  |  |  |  |
+| Amplitude |  | -0.012 |  | dB/°C | V FCTL = 7 V |
+| Frequency |  | -75 |  | ppm/°C | V FCTL = 7 V |
+| RESIDUAL PHASE NOISE |  |  |  |  |  |
+| 1 MHz Offset |  | -157 |  | dBc/Hz | V FCTL = 7 V |
+| TUNING VOLTAGE (V FCTL ) | 0 |  | 15 | V |  |
+| TUNING CURRENT (I FCTL ) |  |  | ±1 | mA |  |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| Table 2. Parameter                                                 | Rating          |
-|--------------------------------------------------------------------|-----------------|
-| Tuning                                                             |                 |
-| V FCTL                                                             | -0.5 V to +15 V |
-| I FCTL                                                             | ±1 mA           |
-| RF Input Power                                                     | 20 dBm          |
-| Temperature                                                        |                 |
-| Operating Range                                                    | -55°C to +85°C  |
-| Storage Range                                                      | -65°C to +150°C |
-| Junction to Maintain 1,000,000 Hours Mean Time to Failure (MTTF)   | 150°C           |
-| Nominal Junction (T PADDLE 1 = 85°C, Input Power (P IN ) = 20 dBm) | 93°C            |
+| Table 2. Parameter | Rating |
+| - | - |
+| Tuning |  |
+| V FCTL | -0.5 V to +15 V |
+| I FCTL | ±1 mA |
+| RF Input Power | 20 dBm |
+| Temperature |  |
+| Operating Range | -55°C to +85°C |
+| Storage Range | -65°C to +150°C |
+| Junction to Maintain 1,000,000 Hours Mean Time to Failure (MTTF) | 150°C |
+| Nominal Junction (T PADDLE 1 = 85°C, Input Power (P IN ) = 20 dBm) | 93°C |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -132,10 +132,10 @@ Field induced charged device model (FICDM) per JEDEC JESD22C101E and ANSI/ESDA/J
 
 Table 3. ADMV8440CHIPS, 8-Pad Bare Die
 
-| ESD Model   |   Withstand Threshold (V) | Class   |
-|-------------|---------------------------|---------|
-| HBM         |                      2500 | 2       |
-| FICDM       |                      1250 | C3      |
+| ESD Model | Withstand Threshold (V) | Class |
+| - | - | - |
+| HBM | 2500 | 2 |
+| FICDM | 1250 | C3 |
 
 ## ESD CAUTION
 
@@ -149,13 +149,13 @@ ESD (electrostatic discharge) sensitive device . Charged devices and circuit boa
 
 Figure 2. Pin Configuration
 
-| Pad No.    | Mnemonic   | Description                                                                                                                                                        |
-|------------|------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1, 3, 4, 6 | GND        | Ground. These pads can be connected to the RF and DC ground. The metallization of these pads is gold.                                                              |
-| 2          | RF1        | RF1. This pad is dc-coupled and matched to 50 Ω. Do not apply an external voltage to this pad. The metallization of this pad is gold.                              |
-| 5          | RF2        | RF2. This pad is dc-coupled and matched to 50 Ω. Do not apply an external voltage to this pad. The metallization of this pad is gold.                              |
-| 7, 8       | V FCTL     | Center Frequency Control Voltage. These pads control the f CENTER of the device. Connection to only one pad is necessary. The metallization of these pads is gold. |
-|            | Backside   | Die Backside. The die backside must be connected to RF and DC ground. The die backside metallization is gold.                                                      |
+| Pad No. | Mnemonic | Description |
+| - | - | - |
+| 1, 3, 4, 6 | GND | Ground. These pads can be connected to the RF and DC ground. The metallization of these pads is gold. |
+| 2 | RF1 | RF1. This pad is dc-coupled and matched to 50 Ω. Do not apply an external voltage to this pad. The metallization of this pad is gold. |
+| 5 | RF2 | RF2. This pad is dc-coupled and matched to 50 Ω. Do not apply an external voltage to this pad. The metallization of this pad is gold. |
+| 7, 8 | V FCTL | Center Frequency Control Voltage. These pads control the f CENTER of the device. Connection to only one pad is necessary. The metallization of these pads is gold. |
+|  | Backside | Die Backside. The die backside must be connected to RF and DC ground. The die backside metallization is gold. |
 
 ## Table 4. Pin Function Descriptions
 
@@ -380,10 +380,10 @@ Figure 34. 8-Pad Bare Die [CHIP] (C-8-27) Dimensions shown in millimeters
 
 ## ORDERING GUIDE
 
-| Model 1          | Temperature Range   | Package Description   | Package Option   |
-|------------------|---------------------|-----------------------|------------------|
-| ADMV8440CHIPS    | -55°C to +85°C      | 8-Pad Bare Die [CHIP] | C-8-27           |
-| ADMV8440CHIPS-SX | -55°C to +85°C      | 8-Pad Bare Die [CHIP] | C-8-27           |
+| Model 1 | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| ADMV8440CHIPS | -55°C to +85°C | 8-Pad Bare Die [CHIP] | C-8-27 |
+| ADMV8440CHIPS-SX | -55°C to +85°C | 8-Pad Bare Die [CHIP] | C-8-27 |
 
 <!-- image -->
 

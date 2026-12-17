@@ -33,43 +33,43 @@ QBL4208-x-1k is a NEMA17 (42mm) 3-phase BLDC motor including a small size optica
 
 ## Contents
 
-| 1 Order Codes                                                    | 1 Order Codes                                                           | 1 Order Codes                                                           | 3     |
-|------------------------------------------------------------------|-------------------------------------------------------------------------|-------------------------------------------------------------------------|-------|
-| 2 Motor Speci/uniFB01cations and Characteristics 2.1             | 2 Motor Speci/uniFB01cations and Characteristics 2.1                    | 2 Motor Speci/uniFB01cations and Characteristics 2.1                    | 4     |
-|                                                                  | Technical and Mechanical Parameters Torque-Speed Diagrams . . . . . . . | Technical and Mechanical Parameters Torque-Speed Diagrams . . . . . . . | 4 5   |
-| 2.2                                                              | 2.2.1                                                                   | 2.2.1                                                                   |       |
-|                                                                  |                                                                         | QBL4208-61-04-013-1k QBL4208-100-04-025-1k                              | 5 6   |
-|                                                                  | 2.2.2                                                                   |                                                                         |       |
-| . . . . . . . . . . . . . . . . . . . . . . .                    | . . . . . . . . . . . . . . . . . . . . . . .                           | . . . . . . . . . . . . . . . . . . . . . . .                           |       |
-| 3 Technical Speci/uniFB01cations of the Encoders 3.1 . . . .     | 3 Technical Speci/uniFB01cations of the Encoders 3.1 . . . .            | 3 Technical Speci/uniFB01cations of the Encoders 3.1 . . . .            | 6     |
-| Electrical Encoder Parameters Mechanical Encoder                 | Electrical Encoder Parameters Mechanical Encoder                        | Electrical Encoder Parameters Mechanical Encoder                        | 6     |
-| 3.2 3.3                                                          | Parameters                                                              | Parameters                                                              | 7     |
-|                                                                  | . . Environmental Encoder Parameters                                    | . . Environmental Encoder Parameters                                    | 7     |
-| 4 Connectors and Signals .                                       | 4 Connectors and Signals .                                              | 4 Connectors and Signals .                                              |       |
-|                                                                  |                                                                         |                                                                         | 7     |
-| 4.1 4.2                                                          | Motor Connector . . . . . . . . .                                       | .                                                                       | 7     |
-|                                                                  | Hall Signal Connector . .                                               | . .                                                                     | 8     |
-| 4.3 4.4                                                          | Encoder Connector .                                                     | . . .                                                                   | 8 9   |
-|                                                                  | . . Encoder Wave Form . . .                                             | . . .                                                                   |       |
-| 5 Mechanical Drawings                                            | 5 Mechanical Drawings                                                   | 5 Mechanical Drawings                                                   | 9     |
-| 6 Motor Sizing                                                   | 6 Motor Sizing                                                          | 6 Motor Sizing                                                          | 11    |
-|                                                                  |                                                                         | . .                                                                     | 11    |
-| 6.1 Peak Torque Requirement . 6.2 RMS Torque Requirement .       | 6.1 Peak Torque Requirement . 6.2 RMS Torque Requirement .              | . .                                                                     | 11    |
-| 6.3 Motor Velocity . . . . . . . .                               | 6.3 Motor Velocity . . . . . . . .                                      | 6.3 Motor Velocity . . . . . . . .                                      | 11    |
-|                                                                  |                                                                         | . .                                                                     |       |
-| 7 Figures Index                                                  | 7 Figures Index                                                         | 7 Figures Index                                                         | 13    |
-| 8 Tables Index                                                   | 8 Tables Index                                                          | 8 Tables Index                                                          | 14    |
-| Supplemental Directives 9.1 Producer Information . . . . . . . . | Supplemental Directives 9.1 Producer Information . . . . . . . .        | . . . . .                                                               | 15    |
-| 9.2 Copyright 9.3 Trademark                                      | 9.2 Copyright 9.3 Trademark                                             | . . . . .                                                               | 15 15 |
-|                                                                  |                                                                         | and Symbols                                                             | 15    |
-| Designations 9.4 Target User                                     | Designations 9.4 Target User                                            | . . . . . . . . . . .                                                   | 15    |
-| 9.5 Disclaimer: 9.6 Disclaimer:                                  | 9.5 Disclaimer: 9.6 Disclaimer:                                         | Systems                                                                 | 15    |
-| Life Support Intended                                            | Life Support Intended                                                   | Use . . .                                                               |       |
-| 9.7 Collateral Documents 10                                      | 9.7 Collateral Documents 10                                             | & Tools .                                                               | 16    |
-| Revision History 10.1 Hardware                                   | Revision History 10.1 Hardware                                          | Revision History 10.1 Hardware                                          |       |
-|                                                                  |                                                                         |                                                                         | 17    |
-| Revision                                                         | Revision                                                                | . . . . . . .                                                           | 17    |
-| 10.2 Document Revision                                           | 10.2 Document Revision                                                  | . . . . . . .                                                           | 17    |
+| 1 Order Codes | 1 Order Codes | 1 Order Codes | 3 |
+| - | - | - | - |
+| 2 Motor Speci/uniFB01cations and Characteristics 2.1 | 2 Motor Speci/uniFB01cations and Characteristics 2.1 | 2 Motor Speci/uniFB01cations and Characteristics 2.1 | 4 |
+|  | Technical and Mechanical Parameters Torque-Speed Diagrams . . . . . . . | Technical and Mechanical Parameters Torque-Speed Diagrams . . . . . . . | 4 5 |
+| 2.2 | 2.2.1 | 2.2.1 |  |
+|  |  | QBL4208-61-04-013-1k QBL4208-100-04-025-1k | 5 6 |
+|  | 2.2.2 |  |  |
+| . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . . . . . . . . . . . . . . . |  |
+| 3 Technical Speci/uniFB01cations of the Encoders 3.1 . . . . | 3 Technical Speci/uniFB01cations of the Encoders 3.1 . . . . | 3 Technical Speci/uniFB01cations of the Encoders 3.1 . . . . | 6 |
+| Electrical Encoder Parameters Mechanical Encoder | Electrical Encoder Parameters Mechanical Encoder | Electrical Encoder Parameters Mechanical Encoder | 6 |
+| 3.2 3.3 | Parameters | Parameters | 7 |
+|  | . . Environmental Encoder Parameters | . . Environmental Encoder Parameters | 7 |
+| 4 Connectors and Signals . | 4 Connectors and Signals . | 4 Connectors and Signals . |  |
+|  |  |  | 7 |
+| 4.1 4.2 | Motor Connector . . . . . . . . . | . | 7 |
+|  | Hall Signal Connector . . | . . | 8 |
+| 4.3 4.4 | Encoder Connector . | . . . | 8 9 |
+|  | . . Encoder Wave Form . . . | . . . |  |
+| 5 Mechanical Drawings | 5 Mechanical Drawings | 5 Mechanical Drawings | 9 |
+| 6 Motor Sizing | 6 Motor Sizing | 6 Motor Sizing | 11 |
+|  |  | . . | 11 |
+| 6.1 Peak Torque Requirement . 6.2 RMS Torque Requirement . | 6.1 Peak Torque Requirement . 6.2 RMS Torque Requirement . | . . | 11 |
+| 6.3 Motor Velocity . . . . . . . . | 6.3 Motor Velocity . . . . . . . . | 6.3 Motor Velocity . . . . . . . . | 11 |
+|  |  | . . |  |
+| 7 Figures Index | 7 Figures Index | 7 Figures Index | 13 |
+| 8 Tables Index | 8 Tables Index | 8 Tables Index | 14 |
+| Supplemental Directives 9.1 Producer Information . . . . . . . . | Supplemental Directives 9.1 Producer Information . . . . . . . . | . . . . . | 15 |
+| 9.2 Copyright 9.3 Trademark | 9.2 Copyright 9.3 Trademark | . . . . . | 15 15 |
+|  |  | and Symbols | 15 |
+| Designations 9.4 Target User | Designations 9.4 Target User | . . . . . . . . . . . | 15 |
+| 9.5 Disclaimer: 9.6 Disclaimer: | 9.5 Disclaimer: 9.6 Disclaimer: | Systems | 15 |
+| Life Support Intended | Life Support Intended | Use . . . |  |
+| 9.7 Collateral Documents 10 | 9.7 Collateral Documents 10 | & Tools . | 16 |
+| Revision History 10.1 Hardware | Revision History 10.1 Hardware | Revision History 10.1 Hardware |  |
+|  |  |  | 17 |
+| Revision | Revision | . . . . . . . | 17 |
+| 10.2 Document Revision | 10.2 Document Revision | . . . . . . . | 17 |
 
 <!-- image -->
 
@@ -77,9 +77,9 @@ QBL4208-x-1k is a NEMA17 (42mm) 3-phase BLDC motor including a small size optica
 
 Order Code
 
-| QBL4208-61-04-013-1k   | QBL4208-61-04-013-1024-AT   | Motor + Encoder Mod- ule, NEMA17 3-phase BLDC motor (3.5A / 0.13Nm, 4000rpm, round shaft) with inte- grated HALL sensors and incremental en- coder kit, resolution of 64lpr (4.096cpr), ABN, TTL   | 42 x 42 x 79   |
-|------------------------|-----------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------|
-| QBL4208-100-04-025-1k  | QBL4208-100-04-025-1024-AT  | Motor + Encoder Mod- ule, NEMA17 3-phase BLDC motor (7.0A / 0.25Nm, 4000rpm, round shaft) with inte- grated HALL sensors and incremental en- coder kit, resolution of 64lpr (4.096cpr), ABN, TTL   | 42 x 42 x 118  |
+| QBL4208-61-04-013-1k | QBL4208-61-04-013-1024-AT | Motor + Encoder Mod- ule, NEMA17 3-phase BLDC motor (3.5A / 0.13Nm, 4000rpm, round shaft) with inte- grated HALL sensors and incremental en- coder kit, resolution of 64lpr (4.096cpr), ABN, TTL | 42 x 42 x 79 |
+| - | - | - | - |
+| QBL4208-100-04-025-1k | QBL4208-100-04-025-1024-AT | Motor + Encoder Mod- ule, NEMA17 3-phase BLDC motor (7.0A / 0.25Nm, 4000rpm, round shaft) with inte- grated HALL sensors and incremental en- coder kit, resolution of 64lpr (4.096cpr), ABN, TTL | 42 x 42 x 118 |
 
 Old Order Code
 
@@ -122,21 +122,21 @@ QBL4208-61-04-013-1k
 
 Table 2: Electrical and Mechanical Characteristics Motor
 
-| No. of Poles            |               |        8 |        8 |
-|-------------------------|---------------|----------|----------|
-| No. of Phases           |               |    3     |    3     |
-| Rated Voltage           | V             |   24     |   24     |
-| Rated Phase Current     | A             |    3.47  |    6.95  |
-| Rated Speed             | RPM           | 4000     | 4000     |
-| Rated Torque            | Nm            |    0.125 |    0.25  |
-| Max Peak Torque         | Nm            |    0.38  |    0.75  |
-| Torque Constant         | Nm/A          |    0.036 |    0.036 |
-| Line to Line Resistance | Ω             |    0.72  |    0.28  |
-| Line to Line Inductance | mH            |    1.2   |    0.54  |
-| Max Peak Current        | A             |   10.6   |   20     |
-| Length (LMAX)           | mm            |   61     |  100     |
-| Rotor Inertia           | kgm 2 x10 - 6 |   48     |   96     |
-| Mass                    | kg            |    0.45  |    0.8   |
+| No. of Poles |  | 8 | 8 |
+| - | - | - | - |
+| No. of Phases |  | 3 | 3 |
+| Rated Voltage | V | 24 | 24 |
+| Rated Phase Current | A | 3.47 | 6.95 |
+| Rated Speed | RPM | 4000 | 4000 |
+| Rated Torque | Nm | 0.125 | 0.25 |
+| Max Peak Torque | Nm | 0.38 | 0.75 |
+| Torque Constant | Nm/A | 0.036 | 0.036 |
+| Line to Line Resistance | Ω | 0.72 | 0.28 |
+| Line to Line Inductance | mH | 1.2 | 0.54 |
+| Max Peak Current | A | 10.6 | 20 |
+| Length (LMAX) | mm | 61 | 100 |
+| Rotor Inertia | kgm 2 x10 - 6 | 48 | 96 |
+| Mass | kg | 0.45 | 0.8 |
 
 QBL4208-100-04-025-1k
 
@@ -170,16 +170,16 @@ Figure 2: QBL4208-100-04-025-1k velocity vs. torque characteristics
 
 Parameter
 
-| Supply voltage       | 4.5   | 5    | 5.5   | V          |
-|----------------------|-------|------|-------|------------|
-| Supply current       |       |      | 110   | mA         |
-| Rise/fall time       |       |      | 10    | ns         |
-| Frequency            |       |      | 1500  | kHz        |
-| Output Voltage "'H"' | 2.4   |      |       | V          |
-| Input Voltage "'L"'  |       |      | 0.4   | V          |
-| Max. output current  |       |      | 20    | mA         |
-| Disc lines           |       | 64   |       | lines      |
-| Resolution           |       | 4096 |       | increments |
+| Supply voltage | 4.5 | 5 | 5.5 | V |
+| - | - | - | - | - |
+| Supply current |  |  | 110 | mA |
+| Rise/fall time |  |  | 10 | ns |
+| Frequency |  |  | 1500 | kHz |
+| Output Voltage "'H"' | 2.4 |  |  | V |
+| Input Voltage "'L"' |  |  | 0.4 | V |
+| Max. output current |  |  | 20 | mA |
+| Disc lines |  | 64 |  | lines |
+| Resolution |  | 4096 |  | increments |
 
 Min
 
@@ -199,13 +199,13 @@ Parameter
 
 Table 4: Mechanical Speci/uniFB01cations
 
-| Hollow Diameter (symbol D in drawings)   | 5 / 6.35   |      | mm   |
-|------------------------------------------|------------|------|------|
-| Starting Torque                          |            | 0.8  | Ncm  |
-| Shaft Loading Axial                      |            | 50   | N    |
-| Shaft Loading Radial                     |            | 80   | N    |
-| Max. RPM                                 |            | 6000 | rpm  |
-| Net weight                               | 30         |      | g    |
+| Hollow Diameter (symbol D in drawings) | 5 / 6.35 |  | mm |
+| - | - | - | - |
+| Starting Torque |  | 0.8 | Ncm |
+| Shaft Loading Axial |  | 50 | N |
+| Shaft Loading Radial |  | 80 | N |
+| Max. RPM |  | 6000 | rpm |
+| Net weight | 30 |  | g |
 
 ## 3.3 Environmental Encoder Parameters
 
@@ -213,22 +213,22 @@ Parameter
 
 Table 5: Environmental Speci/uniFB01cations
 
-| Operating Temperature   | -20 - +85°C                |
-|-------------------------|----------------------------|
-| Storage Temperature     | -20 - +85°C                |
-| Operating Humidity      | RH 85% max, non collecting |
-| Shock                   | 490 m/s 2 , 3Dx2 times     |
-| Vibration               | 1.2mm, 10-55kHz, 3Dx30min  |
-| Protection              | IP40                       |
+| Operating Temperature | -20 - +85°C |
+| - | - |
+| Storage Temperature | -20 - +85°C |
+| Operating Humidity | RH 85% max, non collecting |
+| Shock | 490 m/s 2 , 3Dx2 times |
+| Vibration | 1.2mm, 10-55kHz, 3Dx30min |
+| Protection | IP40 |
 
 ## 4 Connectors and Signals
 
 ## 4.1 Motor Connector
 
-|   1 | Yellow   | UL1430 AWG20   | Phase U   |
-|-----|----------|----------------|-----------|
-|   2 | Red      | UL1430 AWG20   | Phase V   |
-|   3 | Black    | UL1430 AWG20   | PhaseW    |
+| 1 | Yellow | UL1430 AWG20 | Phase U |
+| - | - | - | - |
+| 2 | Red | UL1430 AWG20 | Phase V |
+| 3 | Black | UL1430 AWG20 | PhaseW |
 
 Color
 
@@ -262,12 +262,12 @@ Signal Name
 
 Table 9: HALL sensor connector and signals
 
-|   1 | Red   | UL1430 AWG26   | VCC Hall Sensor +5VDC to +24VDC   |
-|-----|-------|----------------|-----------------------------------|
-|   2 | Blue  | UL1430 AWG26   | HALL A                            |
-|   3 | Green | UL1430 AWG26   | HALL B                            |
-|   4 | White | UL1430 AWG26   | HALL C                            |
-|   5 | Black | UL1430 AWG26   | GND, Sensor Ground                |
+| 1 | Red | UL1430 AWG26 | VCC Hall Sensor +5VDC to +24VDC |
+| - | - | - | - |
+| 2 | Blue | UL1430 AWG26 | HALL A |
+| 3 | Green | UL1430 AWG26 | HALL B |
+| 4 | White | UL1430 AWG26 | HALL C |
+| 5 | Black | UL1430 AWG26 | GND, Sensor Ground |
 
 Signal Name
 
@@ -283,16 +283,16 @@ Wire Type
 
 Table 11: Connector and signals of the encoder
 
-|   1 | Red          | UL2517 AWG28      | VCC    |
-|-----|--------------|-------------------|--------|
-|   2 | Black        | UL2517 AWG28      | GND    |
-|   3 | White        | UL2517 AWG28      | A+     |
-|   4 | White/Black  | UL2517 AWG28Black | A-     |
-|   5 | Green        | UL2517 AWG28      | B+     |
-|   6 | Green/Black  | UL2517 AWG28      | B-     |
-|   7 | Yellow       | UL2517 AWG28      | Z+     |
-|   8 | Yellow/Black | UL2517 AWG28      | Z-     |
-|   9 | Blue         | UL2517 AWG28      | Shield |
+| 1 | Red | UL2517 AWG28 | VCC |
+| - | - | - | - |
+| 2 | Black | UL2517 AWG28 | GND |
+| 3 | White | UL2517 AWG28 | A+ |
+| 4 | White/Black | UL2517 AWG28Black | A- |
+| 5 | Green | UL2517 AWG28 | B+ |
+| 6 | Green/Black | UL2517 AWG28 | B- |
+| 7 | Yellow | UL2517 AWG28 | Z+ |
+| 8 | Yellow/Black | UL2517 AWG28 | Z- |
+| 9 | Blue | UL2517 AWG28 | Shield |
 
 The required encoder cable connector is a Molex type 5023800900 CLIK-MATE™ crimp housing using Molex type 5023810000 CLIK-MATE™ crimp terminals.
 
@@ -318,9 +318,9 @@ Motor Type
 
 Body Length
 
-| QBL4208-61-04-013-1k   | 61mm   |
-|------------------------|--------|
-| QBL4208-100-04-013-1k  | 100mm  |
+| QBL4208-61-04-013-1k | 61mm |
+| - | - |
+| QBL4208-100-04-013-1k | 100mm |
 
 Table 13: Motor length
 
@@ -374,15 +374,15 @@ Description
 
 <!-- image -->
 
-| ω max   | rated operating speed of motor RPM                                          |
-|---------|-----------------------------------------------------------------------------|
-| ω trap  | average speed of motor required for a speci/uniFB01ed trapezoidal move, RPM |
-| ω tri   | average speed of motor required for a speci/uniFB01ed triangular move, RPM  |
-| D       | total distance traveled, motor shaft revolutions                            |
-| t 1     | acceleration time, seconds                                                  |
-| t 2     | run time, seconds                                                           |
-| t 3     | deceleration time, seconds                                                  |
-| t 4     | dwell time, seconds                                                         |
+| ω max | rated operating speed of motor RPM |
+| - | - |
+| ω trap | average speed of motor required for a speci/uniFB01ed trapezoidal move, RPM |
+| ω tri | average speed of motor required for a speci/uniFB01ed triangular move, RPM |
+| D | total distance traveled, motor shaft revolutions |
+| t 1 | acceleration time, seconds |
+| t 2 | run time, seconds |
+| t 3 | deceleration time, seconds |
+| t 4 | dwell time, seconds |
 
 Table 14: Trapezoidal and triangular move symbols
 
@@ -390,10 +390,10 @@ Table 14: Trapezoidal and triangular move symbols
 
 ## 7 Figures Index
 
-|    | torque characteristic . . . . . . . . . .                                    |
-|----|------------------------------------------------------------------------------|
-|  2 | QBL4208-100-04-025-1k velocity vs. torque characteristics . . . . . . . . .  |
-|  3 | Connection and circuit diagram for the line driver outputs . . . . . . . . . |
+|  | torque characteristic . . . . . . . . . . |
+| - | - |
+| 2 | QBL4208-100-04-025-1k velocity vs. torque characteristics . . . . . . . . . |
+| 3 | Connection and circuit diagram for the line driver outputs . . . . . . . . . |
 
 4
 
@@ -401,21 +401,21 @@ Example wave form for CCW rotation
 
 9
 
-|   5 | Dimensions of motor & encoder kit (all units = mm) . . . . . . . . . . . . .   |   9 |
-|-----|--------------------------------------------------------------------------------|-----|
-|   6 | Length of motor wires/cables (all units = mm) . . . . . . . . . . . . . . .    |  10 |
+| 5 | Dimensions of motor & encoder kit (all units = mm) . . . . . . . . . . . . . | 9 |
+| - | - | - |
+| 6 | Length of motor wires/cables (all units = mm) . . . . . . . . . . . . . . . | 10 |
 
 <!-- image -->
 
 ## 8 Tables Index
 
-| 2   | Electrical and Mechanical Characteris- tics Motor . . . . . . . . . . . . . . . . . .   | 11 13   | Connector and signals of the encoder Motor length . . . . . . . . . . . . . .       | 8 9   |
-|-----|-----------------------------------------------------------------------------------------|---------|-------------------------------------------------------------------------------------|-------|
-| 3   |                                                                                         | 4 6     |                                                                                     |       |
-| 4   | Electrical Characteristics Encoder . Mechanical Speci/uniFB01cations . . . . .          | 14      | . Trapezoidal and triangular move sym- bols . . . . . . . . . . . . . . . . . . . . | 12    |
-|     | . . Environmental . . .                                                                 | 7       | . . . . . . . . . . .                                                               | 17    |
-| 5   | Speci/uniFB01cations . . .                                                              | 7 15    | Hardware Revision . . . . . . . . . .                                               | 17    |
-| 7   | . . Connector and signals of motor                                                      | 7 16    | Document Revision .                                                                 |       |
+| 2 | Electrical and Mechanical Characteris- tics Motor . . . . . . . . . . . . . . . . . . | 11 13 | Connector and signals of the encoder Motor length . . . . . . . . . . . . . . | 8 9 |
+| - | - | - | - | - |
+| 3 |  | 4 6 |  |  |
+| 4 | Electrical Characteristics Encoder . Mechanical Speci/uniFB01cations . . . . . | 14 | . Trapezoidal and triangular move sym- bols . . . . . . . . . . . . . . . . . . . . | 12 |
+|  | . . Environmental . . . | 7 | . . . . . . . . . . . | 17 |
+| 5 | Speci/uniFB01cations . . . | 7 15 | Hardware Revision . . . . . . . . . . | 17 |
+| 7 | . . Connector and signals of motor | 7 16 | Document Revision . |  |
 
 HALL sensor connector and signals
 
@@ -529,19 +529,19 @@ Date
 
 Author
 
-|   1.00 | 22.02.2019   | SK   | Initial release.                                             |
-|--------|--------------|------|--------------------------------------------------------------|
-|    1.1 | 11.12.2019   | SK   | Motor wires type update to UL1430.                           |
-|    1.2 | 27.04.2020   | SK   | HALL sensors and signals updated.                            |
-|    1.3 | 11.08.2020   | SK   | Lpr parameter updated. Motor cable length information added. |
-|    1.4 | 16.04.2021   | SK   | Order codes updated.                                         |
+| 1.00 | 22.02.2019 | SK | Initial release. |
+| - | - | - | - |
+| 1.1 | 11.12.2019 | SK | Motor wires type update to UL1430. |
+| 1.2 | 27.04.2020 | SK | HALL sensors and signals updated. |
+| 1.3 | 11.08.2020 | SK | Lpr parameter updated. Motor cable length information added. |
+| 1.4 | 16.04.2021 | SK | Order codes updated. |
 
 Description
 
 Table 15: Hardware Revision
 
-| 1.00   | 24.01.2019   | TMC   | Initial release   |
-|--------|--------------|-------|-------------------|
+| 1.00 | 24.01.2019 | TMC | Initial release |
+| - | - | - | - |
 
 Description
 

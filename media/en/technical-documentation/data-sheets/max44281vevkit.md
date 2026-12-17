@@ -9,17 +9,17 @@ The EV kit comes with a MAX44281VANS+ installed.
 
 ## Component List
 
-| DESIGNATION               | QTY         | DESCRIPTION                                                                                           |
-|---------------------------|-------------|-------------------------------------------------------------------------------------------------------|
-| C1                        | 1           | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GCM188R71C104K                                    |
-| C2                        | 1           | 4.7µF ±10%, 25V X5R ceramic capacitor (0805) Murata GRM21BR61E475K                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GCM188R71C104K |
+| C2 | 1 | 4.7µF ±10%, 25V X5R ceramic capacitor (0805) Murata GRM21BR61E475K |
 | Component Component C5-C9 | List List 0 | (continued) Not installed, ceramic capacitors (0603) C5, C7, C8 are open; C6, C9 are short (PC trace) |
-| IN, OUT                   | 2           | 50Ω PCB vertical-mount BNC connectors                                                                 |
+| IN, OUT | 2 | 50Ω PCB vertical-mount BNC connectors |
 
 ## Component Supplier
 
-| SUPPLIER                              | PHONE        | WEBSITE                     |
-|---------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note:
@@ -36,14 +36,14 @@ Indicate that you are using the MAX44281V when contacting this component supplie
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION        |   QTY | DESCRIPTION                                            |
-|--------------------|-------|--------------------------------------------------------|
-| IN, OUT            |     2 | Red multipurpose test points                           |
-| R1, R3, R4, R6, R8 |     0 | Not installed, resistors (0603)                        |
-| R2, R5, R7         |     3 | 0Ω ±5% resistors (0603)                                |
-| TP1                |     1 | Miniature test point                                   |
-| U1                 |     1 | Ultra-small, 4-bump op amp (4 WLP) Maxim MAX44281VANS+ |
-| -                  |     1 | PCB: MAX44281V EVALUATION KIT                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| IN, OUT | 2 | Red multipurpose test points |
+| R1, R3, R4, R6, R8 | 0 | Not installed, resistors (0603) |
+| R2, R5, R7 | 3 | 0Ω ±5% resistors (0603) |
+| TP1 | 1 | Miniature test point |
+| U1 | 1 | Ultra-small, 4-bump op amp (4 WLP) Maxim MAX44281VANS+ |
+| - | 1 | PCB: MAX44281V EVALUATION KIT |
 
 Evaluates: MAX44281V
 
@@ -124,8 +124,8 @@ Figure 4. MAX44281V EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX44281VEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -134,9 +134,9 @@ Evaluates: MAX44281V
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim's website at www.maximintegrated.com.
 

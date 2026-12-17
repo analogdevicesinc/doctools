@@ -7,23 +7,23 @@ The MAX710 EV kit is a fully assembled and tested surface-mount circuit board. I
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                            |
-|----------------|-------|----------------------------------------------------------------------------------------|
-| C1, C2         |     2 | 100µF, 16V low-ESR tantalum capacitors AVX TPSE107M016R0100 or Sprague 593D107X0016E2W |
-| C3             |     1 | 0.1µF ceramic capacitor                                                                |
-| C4             |     1 | 4.7µF, 16V tantalum capacitor Sprague 595D475X0016A2T                                  |
-| C5             |     0 | Open                                                                                   |
-| D1             |     1 | Schottky diode Motorola MBRS130LT3                                                     |
-| L1             |     1 | 22µH inductor Sumida CD75-220, Coiltronics UP2-220, or Coilcraft DO3316P-223           |
-| R1, R2, R7, R8 |     0 | Open                                                                                   |
-| R3, R4, R5     |     3 | 100k Ω , 5% resistors                                                                  |
-| U1             |     1 | MAX710ESE (SO-16)                                                                      |
-| JU1, JU6       |     2 | 3-pin headers                                                                          |
-| JU2, JU3, JU4  |     3 | 2-pin headers                                                                          |
-| JU5            |     1 | 4-pin header                                                                           |
-| None           |     3 | Shunts                                                                                 |
-| None           |     1 | MAX710 PC board                                                                        |
-| None           |     1 | MAX710 data sheet                                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 100µF, 16V low-ESR tantalum capacitors AVX TPSE107M016R0100 or Sprague 593D107X0016E2W |
+| C3 | 1 | 0.1µF ceramic capacitor |
+| C4 | 1 | 4.7µF, 16V tantalum capacitor Sprague 595D475X0016A2T |
+| C5 | 0 | Open |
+| D1 | 1 | Schottky diode Motorola MBRS130LT3 |
+| L1 | 1 | 22µH inductor Sumida CD75-220, Coiltronics UP2-220, or Coilcraft DO3316P-223 |
+| R1, R2, R7, R8 | 0 | Open |
+| R3, R4, R5 | 3 | 100k Ω , 5% resistors |
+| U1 | 1 | MAX710ESE (SO-16) |
+| JU1, JU6 | 2 | 3-pin headers |
+| JU2, JU3, JU4 | 3 | 2-pin headers |
+| JU5 | 1 | 4-pin header |
+| None | 3 | Shunts |
+| None | 1 | MAX710 PC board |
+| None | 1 | MAX710 data sheet |
 
 <!-- image -->
 
@@ -44,23 +44,23 @@ The MAX710 EV kit is a fully assembled and tested surface-mount circuit board. I
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART        | TEMP. RANGE   | BOARD TYPE    |
-|-------------|---------------|---------------|
-| MAX710EVKIT | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX710EVKIT | 0°C to +70°C | Surface Mount |
 
 Note: To evaluate the MAX711, request a MAX711ESE free sample with the MAX710 EV kit.
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER        | PHONE          | FAX            |
-|-----------------|----------------|----------------|
-| AVX             | (803) 946-0690 | (803) 626-3123 |
-| Coilcraft       | (847) 639-6400 | (847) 639-1469 |
-| Coiltronics     | (561) 241-7876 | (561) 241-9339 |
-| Dale-Vishay     | (402) 564-3131 | (402) 563-6418 |
-| Motorola        | (602) 303-5454 | (602) 994-6430 |
-| Sprague         | (603) 224-1961 | (603) 224-1430 |
-| Sumida          | (847) 956-0666 | (847) 956-0702 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | (803) 946-0690 | (803) 626-3123 |
+| Coilcraft | (847) 639-6400 | (847) 639-1469 |
+| Coiltronics | (561) 241-7876 | (561) 241-9339 |
+| Dale-Vishay | (402) 564-3131 | (402) 563-6418 |
+| Motorola | (602) 303-5454 | (602) 994-6430 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
+| Sumida | (847) 956-0666 | (847) 956-0702 |
 | Vishay/Vitramon | (203) 268-6261 | (203) 452-5670 |
 
 Note: Please indicate that you are using the MAX710 when contacting these component suppliers.
@@ -90,56 +90,56 @@ The 3-pin header JU1 selects output voltage. Table 1 lists the selectable jumper
 
 ## Table 1.  Jumper JU1 Functions
 
-| SHUNT LOCATION   | 3/ 5 PIN         | OUTPUT       |
-|------------------|------------------|--------------|
-| 1 and 2          | Connected to V+  | V OUT = 3.3V |
-| 2 and 3          | Connected to GND | V OUT = 5V   |
+| SHUNT LOCATION | 3/ 5 PIN | OUTPUT |
+| - | - | - |
+| 1 and 2 | Connected to V+ | V OUT = 3.3V |
+| 2 and 3 | Connected to GND | V OUT = 5V |
 
 The 2-pin header JU2 selects shutdown mode. Table 2 lists the selectable jumper options.
 
 Table 2.  Jumper JU2 Functions
 
-| SHUNT LOCATION   | SHDN PIN         | OUTPUT                             |
-|------------------|------------------|------------------------------------|
-| On               | Connected to GND | Shutdown mode, V OUT = 0V          |
-| Off              | Connected to V+  | MAX710 enabled, V OUT = 3.3V or 5V |
+| SHUNT LOCATION | SHDN PIN | OUTPUT |
+| - | - | - |
+| On | Connected to GND | Shutdown mode, V OUT = 0V |
+| Off | Connected to V+ | MAX710 enabled, V OUT = 3.3V or 5V |
 
 The 2-pin header JU3 selects standby mode. Table 3 lists the selectable jumper options.
 
 Table 3.  Jumper JU3 Functions
 
-| SHUNT LOCATION   | STDBY PIN        | OUTPUT           |
-|------------------|------------------|------------------|
-| On               | Connected to GND | Standby mode     |
-| Off              | Connected to V+  | Normal operation |
+| SHUNT LOCATION | STDBY PIN | OUTPUT |
+| - | - | - |
+| On | Connected to GND | Standby mode |
+| Off | Connected to V+ | Normal operation |
 
 The 2-pin header JU4 selects the current limit. Table 4 lists the selectable jumper options.
 
 ## Table 4.  Jumper JU4 Functions
 
-| SHUNT LOCATION   | ILIM PIN         | CURRENT LIMIT   |
-|------------------|------------------|-----------------|
-| On               | Connected to V+  | ILIM = 0.8A     |
-| Off              | Connected to GND | ILIM = 1.5A     |
+| SHUNT LOCATION | ILIM PIN | CURRENT LIMIT |
+| - | - | - |
+| On | Connected to V+ | ILIM = 0.8A |
+| Off | Connected to GND | ILIM = 1.5A |
 
 The 4-pin header JU5 selects low-noise or high-efficiency mode. Refer to the MAX710/MAX711 data sheet for information on operating configurations. Table 5 lists the selectable jumper options.
 
 Table 5.  Jumper JU5 Functions
 
-| SHUNT LOCATION   | N/ E PIN         | OPERATING MODE                                                                      |
-|------------------|------------------|-------------------------------------------------------------------------------------|
-| 1 and 2          | Connected to LBO | High-efficiency, V IN(MAX) = 11V (LBI- must be con- nected to V OUT (JU6, 2 and 3)) |
-| 1 and 3          | Connected to GND | High-efficiency, V IN(MAX) = 7V                                                     |
-| 1 and 4          | Connected to V+  | Low-noise, V IN(MAX) = 11V                                                          |
+| SHUNT LOCATION | N/ E PIN | OPERATING MODE |
+| - | - | - |
+| 1 and 2 | Connected to LBO | High-efficiency, V IN(MAX) = 11V (LBI- must be con- nected to V OUT (JU6, 2 and 3)) |
+| 1 and 3 | Connected to GND | High-efficiency, V IN(MAX) = 7V |
+| 1 and 4 | Connected to V+ | Low-noise, V IN(MAX) = 11V |
 
 The 3-pin header JU6 connects LBI- to either the output voltage or the reference voltage. Table 6 lists the selectable jumper options.
 
 Table 6.  Jumper JU6 Functions
 
-| SHUNT LOCATION   | LBI- PIN          |
-|------------------|-------------------|
-| 1 and 2          | Connected to REF  |
-| 2 and 3          | Connected to VOUT |
+| SHUNT LOCATION | LBI- PIN |
+| - | - |
+| 1 and 2 | Connected to REF |
+| 2 and 3 | Connected to VOUT |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

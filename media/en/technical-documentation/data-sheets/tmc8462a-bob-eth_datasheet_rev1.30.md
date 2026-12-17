@@ -15,21 +15,21 @@ Signal
 
 ## Bill of Materials
 
-|   1 | VCC (3.3V / = VCCIO)   |   15 | PDI_SPI_SCK      |
-|-----|------------------------|------|------------------|
-|   2 | GND                    |   16 | PDI_SPI_MISO     |
-|   3 | nRESET                 |   17 | PDI_SPI_MOSI     |
-|   4 | SYNC_OUT0              |   18 | PDI_SPI_CSN      |
-|   5 | RESET_OUT              |   19 | MFC_CTRL_SPI_CSN |
-|   6 | LATCH_IN0              |   20 | PDI_SPI_IRQ      |
-|   7 | LATCH_IN1              |   21 | PROM_INIT        |
-|   8 | PDI_SOF                |   22 | MFCIO00          |
-|   9 | PDI_EOF                |   23 | MFCIO01          |
-|  10 | PDI_WDSTATE            |   24 | MFCIO02          |
-|  11 | PDI_WDTRIGGER          |   25 | MFCIO03          |
-|  12 | MFCIO09                |   26 | MFCIO04          |
-|  13 | MFCIO08                |   27 | MFCIO05          |
-|  14 | MFCIO07                |   28 | MFCIO06          |
+| 1 | VCC (3.3V / = VCCIO) | 15 | PDI_SPI_SCK |
+| - | - | - | - |
+| 2 | GND | 16 | PDI_SPI_MISO |
+| 3 | nRESET | 17 | PDI_SPI_MOSI |
+| 4 | SYNC_OUT0 | 18 | PDI_SPI_CSN |
+| 5 | RESET_OUT | 19 | MFC_CTRL_SPI_CSN |
+| 6 | LATCH_IN0 | 20 | PDI_SPI_IRQ |
+| 7 | LATCH_IN1 | 21 | PROM_INIT |
+| 8 | PDI_SOF | 22 | MFCIO00 |
+| 9 | PDI_EOF | 23 | MFCIO01 |
+| 10 | PDI_WDSTATE | 24 | MFCIO02 |
+| 11 | PDI_WDTRIGGER | 25 | MFCIO03 |
+| 12 | MFCIO09 | 26 | MFCIO04 |
+| 13 | MFCIO08 | 27 | MFCIO05 |
+| 14 | MFCIO07 | 28 | MFCIO06 |
 
 Pcs.
 
@@ -59,27 +59,27 @@ Description
 
 Right
 
-|   17 | MC0603B104K100CT      | 100nF, 10V              | 0603            | Cap, Multicomp                                 |
-|------|-----------------------|-------------------------|-----------------|------------------------------------------------|
-|    2 | LMK107BJ106MALTD      | 10uF, 10V               | 0603            | Cap, Taiyo Yuden                               |
-|    1 | MC0603B103K500CT      | 10nF                    | 0603            | Cap, various manufacturers                     |
-|    3 | LTST-C191KGKT         | V f = 2V@ I f = 20mA    | 0603            | LED, Lite-On                                   |
-|    1 | LTST-C191KRKT         | V f = 2V@ I f = 20mA    | 0603            | LED, Lite-On                                   |
-|    1 | LTST-C191KBKT         | V f = 2V@ I f = 20mA    | 0603            | LED, Lite-On                                   |
-|    1 | 24LC64-I/SN           | 24LC64-I/SN             | SO8 (150mil)    | EEPROM, Microchip                              |
-|    1 | 7499021125            | dual RJ45 conn.         | dual RJ45 conn. | Würth Elektronik                               |
-|    1 | TMC8462A-BA           | TMC8462A-BA             | BGA121 (9x9)    | ECAT Slave Controller, TRINAMIC Motion Control |
-|    2 | MPZ1608S101A          | 100R@100MHz             | 0603            | Ferrite bead, TDK                              |
-|    1 | 742792641             | 300R@100MHz             | 0603            | Ferrite bead, Würth                            |
-|    1 | 74279265              | 600R@100MHz             | 0603            | Ferrite bead, Würth                            |
-|    2 | SP3304NUTG            | 3.3V, 20A               | 10-UFDFN        | TVS, Littelfuse                                |
-|    1 | ASFLMB-25.000MHZ-LR-T | 25MHz, 25ppm, 1.8V-3.3V | 4-SMD, no lead  | Oscillator, Abracon LLC                        |
-|    2 | MCWR06X000PTL         | 0R                      | 0603            | Res, Multicomp                                 |
-|    1 | MCWR06W1R00FTL        | 1R, 1/10W, 1%           | 0603            | Res, Multicomp                                 |
-|    1 | MCWR06X22R0FTLV       | 22R, 1/10W, 1%          | 0603            | Res, Multicomp                                 |
-|    2 | WR06X4701FTL          | 4k7, 1/10W, 1%          | 0603            | Res, Walsin                                    |
-|    2 | MC0063W060311K        | 1k, 1/10W, 1%           | 0603            | Res, Multicomp                                 |
-|    7 | MCWR06X1800FTL        | 180R, 1/10W, 1%         | 0603            | Res, Multicomp                                 |
+| 17 | MC0603B104K100CT | 100nF, 10V | 0603 | Cap, Multicomp |
+| - | - | - | - | - |
+| 2 | LMK107BJ106MALTD | 10uF, 10V | 0603 | Cap, Taiyo Yuden |
+| 1 | MC0603B103K500CT | 10nF | 0603 | Cap, various manufacturers |
+| 3 | LTST-C191KGKT | V f = 2V@ I f = 20mA | 0603 | LED, Lite-On |
+| 1 | LTST-C191KRKT | V f = 2V@ I f = 20mA | 0603 | LED, Lite-On |
+| 1 | LTST-C191KBKT | V f = 2V@ I f = 20mA | 0603 | LED, Lite-On |
+| 1 | 24LC64-I/SN | 24LC64-I/SN | SO8 (150mil) | EEPROM, Microchip |
+| 1 | 7499021125 | dual RJ45 conn. | dual RJ45 conn. | Würth Elektronik |
+| 1 | TMC8462A-BA | TMC8462A-BA | BGA121 (9x9) | ECAT Slave Controller, TRINAMIC Motion Control |
+| 2 | MPZ1608S101A | 100R@100MHz | 0603 | Ferrite bead, TDK |
+| 1 | 742792641 | 300R@100MHz | 0603 | Ferrite bead, Würth |
+| 1 | 74279265 | 600R@100MHz | 0603 | Ferrite bead, Würth |
+| 2 | SP3304NUTG | 3.3V, 20A | 10-UFDFN | TVS, Littelfuse |
+| 1 | ASFLMB-25.000MHZ-LR-T | 25MHz, 25ppm, 1.8V-3.3V | 4-SMD, no lead | Oscillator, Abracon LLC |
+| 2 | MCWR06X000PTL | 0R | 0603 | Res, Multicomp |
+| 1 | MCWR06W1R00FTL | 1R, 1/10W, 1% | 0603 | Res, Multicomp |
+| 1 | MCWR06X22R0FTLV | 22R, 1/10W, 1% | 0603 | Res, Multicomp |
+| 2 | WR06X4701FTL | 4k7, 1/10W, 1% | 0603 | Res, Walsin |
+| 2 | MC0063W060311K | 1k, 1/10W, 1% | 0603 | Res, Multicomp |
+| 7 | MCWR06X1800FTL | 180R, 1/10W, 1% | 0603 | Res, Multicomp |
 
 <!-- image -->
 

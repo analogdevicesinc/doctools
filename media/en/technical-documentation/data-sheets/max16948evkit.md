@@ -7,19 +7,19 @@ The  MAX16948  evaluation  kit  (EV  kit)  is  an  assembled and  tested  PCB  u
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                        |
-|----------------|-------|------------------------------------------------------------------------------------|
-| C1             |     1 | 22 F F Q 50V aluminum electrolytic capacitor (8.0mm x 6.2mm) Panasonic EEETG1H220P |
-| C2, C10-C13    |     5 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K                |
-| C3             |     1 | 1 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E105K                |
-| C4, C5         |     2 | 2.2 F F Q 10%, 25V X7R ceramic capacitors (1206) TDK C3216X7R1E225K                |
-| C8, C9         |     0 | Not installed, ceramic capacitors (1206)                                           |
-| D1             |     1 | 50V, 1A Schottky diode (SMA) Diodes Inc. B150-13-F                                 |
-| D2             |     1 | Red LED (0805)                                                                     |
-| D3             |     1 | Yellow LED (0805)                                                                  |
-| D4, D5         |     2 | 20V, 1A Schottky diodes (MicroSMP) Vishay MSS1P2U                                  |
-| IN, LIM1, LIM2 |     3 | Red test points                                                                    |
-| JU1, JU2       |     2 | 4-pin headers                                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 22 F F Q 50V aluminum electrolytic capacitor (8.0mm x 6.2mm) Panasonic EEETG1H220P |
+| C2, C10-C13 | 5 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K |
+| C3 | 1 | 1 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E105K |
+| C4, C5 | 2 | 2.2 F F Q 10%, 25V X7R ceramic capacitors (1206) TDK C3216X7R1E225K |
+| C8, C9 | 0 | Not installed, ceramic capacitors (1206) |
+| D1 | 1 | 50V, 1A Schottky diode (SMA) Diodes Inc. B150-13-F |
+| D2 | 1 | Red LED (0805) |
+| D3 | 1 | Yellow LED (0805) |
+| D4, D5 | 2 | 20V, 1A Schottky diodes (MicroSMP) Vishay MSS1P2U |
+| IN, LIM1, LIM2 | 3 | Red test points |
+| JU1, JU2 | 2 | 4-pin headers |
 
 <!-- image -->
 
@@ -40,26 +40,26 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                    |
-|---------------|-------|----------------------------------------------------------------|
-| JU3, JU4      |     2 | 3-pin headers                                                  |
-| JU5           |     1 | 2-pin header                                                   |
-| L1, L3        |     2 | 1mH, 480mA inductors (10.5mm x 10.3mm) Sumida CDRH105RNP-102NC |
-| L2, L4        |     0 | Not installed, inductors (1206)                                |
-| P1, P3        |     2 | 50 I BNC connectors                                            |
-| P2, P4        |     0 | Not installed, BNC connectors                                  |
-| R1, R3        |     2 | 3.01k I Q 1% resistors (0603)                                  |
-| R2, R4        |     2 | 750 I Q 1% resistors (0603)                                    |
-| R5, R6        |     2 | 0 I Q 5% resistors (0603)                                      |
-| R7,R8         |     2 | 2.49k I Q 1% resistors (0603)                                  |
-| R9, R13       |     2 | 4.02k I Q 1% resistors (0603)                                  |
-| R10, R11      |     2 | 2.71k I Q 5% resistors (0603)                                  |
-| R14, R15      |     2 | 10k I Q 5% resistors (0603)                                    |
-| R16, R17      |     2 | 100 I Q 5% resistors (0603)                                    |
-| SW1, SW2      |     2 | Momentary pushbutton switches                                  |
-| U1            |     1 | Dual current-sensing LDO (16 TQFN-EP) Maxim MAX16948AGTE/V+    |
-| -             |     5 | Shunts                                                         |
-| -             |     1 | PCB: MAX16948 EVALUATION KIT                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU3, JU4 | 2 | 3-pin headers |
+| JU5 | 1 | 2-pin header |
+| L1, L3 | 2 | 1mH, 480mA inductors (10.5mm x 10.3mm) Sumida CDRH105RNP-102NC |
+| L2, L4 | 0 | Not installed, inductors (1206) |
+| P1, P3 | 2 | 50 I BNC connectors |
+| P2, P4 | 0 | Not installed, BNC connectors |
+| R1, R3 | 2 | 3.01k I Q 1% resistors (0603) |
+| R2, R4 | 2 | 750 I Q 1% resistors (0603) |
+| R5, R6 | 2 | 0 I Q 5% resistors (0603) |
+| R7,R8 | 2 | 2.49k I Q 1% resistors (0603) |
+| R9, R13 | 2 | 4.02k I Q 1% resistors (0603) |
+| R10, R11 | 2 | 2.71k I Q 5% resistors (0603) |
+| R14, R15 | 2 | 10k I Q 5% resistors (0603) |
+| R16, R17 | 2 | 100 I Q 5% resistors (0603) |
+| SW1, SW2 | 2 | Momentary pushbutton switches |
+| U1 | 1 | Dual current-sensing LDO (16 TQFN-EP) Maxim MAX16948AGTE/V+ |
+| - | 5 | Shunts |
+| - | 1 | PCB: MAX16948 EVALUATION KIT |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -89,14 +89,14 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| Sumida Corp.                           | 847-545-6700 | www.sumida.com              |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Indicate you are using the MAX16948 when contacting these component suppliers.
 
@@ -111,20 +111,20 @@ Indicate you are using the MAX16948 when contacting these component suppliers.
 
 ## Table 1. Jumper Descriptions (JU1-JU5)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                               |
-|----------|------------------|-----------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Connects the FB1 pin to the resistor-divider (R1 and R2), which sets VOUT1 to 5V.                         |
-| JU1      | 1-3              | Connects the FB1 pin to the REG pin, which sets VOUT1 to 8.5V.                                            |
-| JU1      | 1-4              | Connects the FB1 pin to GND, which sets channel 1 as a switch.                                            |
-| JU2      | 1-2*             | Connects the FB2 pin to the resistor-divider (R3 and R4), which sets VOUT2 to 5V.                         |
-| JU2      | 1-3              | Connects the FB2 pin to the REG pin, which sets VOUT2 to 8.5V.                                            |
-| JU2      | 1-4              | Connects the FB2 pin to GND, which sets channel 2 as a switch.                                            |
-| JU3      | 1-2              | Connects the SHDN1 pin to GND for shutdown mode.                                                          |
-| JU3      | 2-3*             | Connects the SHDN1 pin to the input voltage for normal operation.                                         |
-| JU4      | 1-2              | Connects the SHDN2 pin to GND for shutdown mode.                                                          |
-| JU4      | 2-3*             | Connects the SHDN2 pin to the input voltage for normal operation.                                         |
-| JU5      | Installed*       | D2 and D3 LEDs are used as fault indicators for ERR1 and ERR2 .                                           |
-| JU5      | Open             | LEDs D2 and D3 are not used. The ERR1 and ERR2 test pads on the EV kit are used to monitor fault signals. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connects the FB1 pin to the resistor-divider (R1 and R2), which sets VOUT1 to 5V. |
+| JU1 | 1-3 | Connects the FB1 pin to the REG pin, which sets VOUT1 to 8.5V. |
+| JU1 | 1-4 | Connects the FB1 pin to GND, which sets channel 1 as a switch. |
+| JU2 | 1-2* | Connects the FB2 pin to the resistor-divider (R3 and R4), which sets VOUT2 to 5V. |
+| JU2 | 1-3 | Connects the FB2 pin to the REG pin, which sets VOUT2 to 8.5V. |
+| JU2 | 1-4 | Connects the FB2 pin to GND, which sets channel 2 as a switch. |
+| JU3 | 1-2 | Connects the SHDN1 pin to GND for shutdown mode. |
+| JU3 | 2-3* | Connects the SHDN1 pin to the input voltage for normal operation. |
+| JU4 | 1-2 | Connects the SHDN2 pin to GND for shutdown mode. |
+| JU4 | 2-3* | Connects the SHDN2 pin to the input voltage for normal operation. |
+| JU5 | Installed* | D2 and D3 LEDs are used as fault indicators for ERR1 and ERR2 . |
+| JU5 | Open | LEDs D2 and D3 are not used. The ERR1 and ERR2 test pads on the EV kit are used to monitor fault signals. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -206,8 +206,8 @@ Figure 4. MAX16948 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16948EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -216,9 +216,9 @@ Figure 4. MAX16948 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 12/11           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

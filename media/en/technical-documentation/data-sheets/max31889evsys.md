@@ -23,11 +23,11 @@ Windows is a registered trademark of Microsoft Corporation.
 
 ## MAX31889 EV System Files
 
-| FILE                 | DESCRIPTION          |
-|----------------------|----------------------|
-| MAX31889EVKit.exe    | PC GUI Program       |
+| FILE | DESCRIPTION |
+| - | - |
+| MAX31889EVKit.exe | PC GUI Program |
 | MAX31889_EVKIT_A.zip | Sch, BOM, PCB Layout |
-| MAX32630FTHR.zip     | Sch, BOM, PCB Layout |
+| MAX32630FTHR.zip | Sch, BOM, PCB Layout |
 
 Note: EVKIT design files are attached at the end of this document.
 
@@ -171,24 +171,24 @@ The MAX31889 EV system provides a single platform to evaluate the functionality 
 
 ## Table 1. Description of Jumpers
 
-| JUMPER   | DESCRIPTION                                  |
-|----------|----------------------------------------------|
-| JP3      | Connect SCL to 4.7kΩ pullup                  |
-| JP2      | Connect SDAto 4.7kΩ pullup                   |
-| JP1      | Connect VCC to 1.8V/3.3V of the MAX32630FTHR |
+| JUMPER | DESCRIPTION |
+| - | - |
+| JP3 | Connect SCL to 4.7kΩ pullup |
+| JP2 | Connect SDAto 4.7kΩ pullup |
+| JP1 | Connect VCC to 1.8V/3.3V of the MAX32630FTHR |
 
 ## Component  Suppliers
 
-| SUPPLIER        | WEBSITE                      |
-|-----------------|------------------------------|
-| Keystone        | www.keyelco.com              |
-| Analog Devices  | www.analog.com               |
-| Molex           | www.molex.com                |
-| Murata          | www.murata.com               |
-| Panasonic       | www.industrial.panasonic.com |
-| Samtec          | www.samtec.com               |
-| Sullins         | www.sullinscorp.com          |
-| TE Connectivity | www.te.com                   |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Keystone | www.keyelco.com |
+| Analog Devices | www.analog.com |
+| Molex | www.molex.com |
+| Murata | www.murata.com |
+| Panasonic | www.industrial.panasonic.com |
+| Samtec | www.samtec.com |
+| Sullins | www.sullinscorp.com |
+| TE Connectivity | www.te.com |
 
 Note: Indicate that you are using the MAX31889 when contacting these component suppliers.
 
@@ -202,11 +202,11 @@ The MAX31889 EV system is powered directly from the MAX32630FTHR through either 
 
 ## Ordering Information
 
-| PART           | TYPE                              |
-|----------------|-----------------------------------|
+| PART | TYPE |
+| - | - |
 | MAX31889EVSYS# | EV System (EV Kit + Master Board) |
-| MAX31889EVKIT# | EV Kit                            |
-| MAX32630FTHR#  | Master Board                      |
+| MAX31889EVKIT# | EV Kit |
+| MAX32630FTHR# | Master Board |
 
 #Denotes RoHS compliance.
 
@@ -218,26 +218,26 @@ Other documentation to use this EV system are available in the MAX31889EVSYS# EV
 
 ## MAX31889EVKIT# Bill of Materials
 
-| ITEM    | QTY    | REF DES                                                                   | MAXINV                                                                    | MFG PART #                                                                | MANUFACTURER                                                              | VALUE          | DESCRIPTION                                                                                                                                                                            | COMMENTS   |
-|---------|--------|---------------------------------------------------------------------------|---------------------------------------------------------------------------|---------------------------------------------------------------------------|---------------------------------------------------------------------------|----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
-| 1       | 1      | C1                                                                        | EC111000003641                                                            | GCM155L81E104KE02                                                         | MURATA                                                                    | 0.1UF          | CAP; SMT (0402); 0.1UF; 10%; 25V; X8L; CERAMIC                                                                                                                                         |            |
-| 2       | 3      | GND, SCL, SDA                                                             | 02-TPCOMP5006-00                                                          | 5006 KEYSTONE                                                             | 5006 KEYSTONE                                                             | N/A            | CHIP TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |            |
-| 3       | 1      | J1                                                                        | 01-PPPC161LFBN16P-19                                                      | PPPC161LFBN-RC                                                            | SULLINS ELECTRONICS CORP.                                                 | PPPC161LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; LFB SERIES; 2.54MM CONTACT CENTER; STRAIGHT; 16PINS                                                                                                   |            |
-| 4       | 1      | J2                                                                        | 01-PPPC121LFBN12P-19                                                      | PPPC121LFBN-RC                                                            | SULLINS ELECTRONICS CORP                                                  | PPPC121LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; HEADER FEMALE; STRAIGHT; 12PINS                                                                                                                       |            |
-| 5       | 1      | J3                                                                        | 01-28283466P-25                                                           | 282834-6                                                                  | TE CONNECTIVITY                                                           | 282834-6       | CONNECTOR; FEMALE; THROUGH HOLE; TERMINAL BLOCK PCB MOUNT SIDE WIRE ENTRY STACKING; STRAIGHT; 6PINS                                                                                    |            |
-| 6       | 1      | JP1                                                                       | 01-PBC03SABN3P-21                                                         | PBC03SABN                                                                 | SULLINS                                                                   | PBC03SABN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                                                                              |            |
-| 7       | 2      | JP2, JP3                                                                  | 01-220320212P-21                                                          | 22-03-2021                                                                | MOLEX                                                                     | 22-03-2021     | CONNECTOR; SIP; THROUGH HOLE; MALE; STRAIGHT THROUGH; 2PINS                                                                                                                            |            |
-| 8       | 2      | R1, R2                                                                    | 80-004K7-Q6                                                               | ERJ-2GEJ472                                                               | PANASONIC                                                                 | 4.7K           | RESISTOR; 0402; 4.7K OHM; 5%; 200PPM; 0.10W; THICK FILM                                                                                                                                |            |
-| 9       | 3      | SU1-SU3                                                                   | 02-JMPFS1100B-00                                                          | S1100-B;SX1100-B; STC02SYAN                                               | KYCON;KYCON;SULLINS ELECTRONICS CORP.                                     | SX1100-B       | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED                                                                                |            |
-| 10      | 1      | U1                                                                        | 00-SAMPLE-01                                                              | MAX31889                                                                  | ANALOG DEVICES                                                            | MAX31889       | EVKIT PART - IC; MAX31889; +/- 0.25 DEGC ACCURATE I2C TEMPERATURE SENSOR; PACKAGE OUTLINE DRAWING: 21- 0164; PACKAGE LAND PATTERN: 90-0004; PACKAGE CODE: L622-1                       |            |
-| 11      | 3      | V1P8, V3P3, VDD                                                           | 02-TPCOMP5005-00                                                          | 5005 KEYSTONE                                                             | 5005 KEYSTONE                                                             | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN                           |            |
-| 12      | 1      | PCB                                                                       | EPCB31889                                                                 | MAX31889                                                                  | ANALOG DEVICES                                                            | PCB            | PCB:MAX31889                                                                                                                                                                           | -          |
-| TOTAL   | 20     |                                                                           |                                                                           |                                                                           |                                                                           |                |                                                                                                                                                                                        |            |
-| DO NOT  |        | PURCHASE(DNP)                                                             |                                                                           |                                                                           |                                                                           |                |                                                                                                                                                                                        |            |
-| ITEM    | QTY    | REF DES                                                                   | MAXINV                                                                    | MFG PART #                                                                | MANUFACTURER                                                              | VALUE          | DESCRIPTION                                                                                                                                                                            | COMMENTS   |
-| TOTAL   | 0      |                                                                           |                                                                           |                                                                           |                                                                           |                |                                                                                                                                                                                        |            |
-| PACKOUT | (These | are purchased parts but not assembled onPCB and will be shipped with PCB) | are purchased parts but not assembled onPCB and will be shipped with PCB) | are purchased parts but not assembled onPCB and will be shipped with PCB) | are purchased parts but not assembled onPCB and will be shipped with PCB) |                |                                                                                                                                                                                        |            |
-| ITEM    | QTY    | REF DES                                                                   | MAXINV                                                                    | MFG PART #                                                                | MANUFACTURER                                                              | VALUE          | DESCRIPTION                                                                                                                                                                            | COMMENTS   |
+| ITEM | QTY | REF DES | MAXINV | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | 1 | C1 | EC111000003641 | GCM155L81E104KE02 | MURATA | 0.1UF | CAP; SMT (0402); 0.1UF; 10%; 25V; X8L; CERAMIC |  |
+| 2 | 3 | GND, SCL, SDA | 02-TPCOMP5006-00 | 5006 KEYSTONE | 5006 KEYSTONE | N/A | CHIP TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |  |
+| 3 | 1 | J1 | 01-PPPC161LFBN16P-19 | PPPC161LFBN-RC | SULLINS ELECTRONICS CORP. | PPPC161LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; LFB SERIES; 2.54MM CONTACT CENTER; STRAIGHT; 16PINS |  |
+| 4 | 1 | J2 | 01-PPPC121LFBN12P-19 | PPPC121LFBN-RC | SULLINS ELECTRONICS CORP | PPPC121LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; HEADER FEMALE; STRAIGHT; 12PINS |  |
+| 5 | 1 | J3 | 01-28283466P-25 | 282834-6 | TE CONNECTIVITY | 282834-6 | CONNECTOR; FEMALE; THROUGH HOLE; TERMINAL BLOCK PCB MOUNT SIDE WIRE ENTRY STACKING; STRAIGHT; 6PINS |  |
+| 6 | 1 | JP1 | 01-PBC03SABN3P-21 | PBC03SABN | SULLINS | PBC03SABN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |  |
+| 7 | 2 | JP2, JP3 | 01-220320212P-21 | 22-03-2021 | MOLEX | 22-03-2021 | CONNECTOR; SIP; THROUGH HOLE; MALE; STRAIGHT THROUGH; 2PINS |  |
+| 8 | 2 | R1, R2 | 80-004K7-Q6 | ERJ-2GEJ472 | PANASONIC | 4.7K | RESISTOR; 0402; 4.7K OHM; 5%; 200PPM; 0.10W; THICK FILM |  |
+| 9 | 3 | SU1-SU3 | 02-JMPFS1100B-00 | S1100-B;SX1100-B; STC02SYAN | KYCON;KYCON;SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |  |
+| 10 | 1 | U1 | 00-SAMPLE-01 | MAX31889 | ANALOG DEVICES | MAX31889 | EVKIT PART - IC; MAX31889; +/- 0.25 DEGC ACCURATE I2C TEMPERATURE SENSOR; PACKAGE OUTLINE DRAWING: 21- 0164; PACKAGE LAND PATTERN: 90-0004; PACKAGE CODE: L622-1 |  |
+| 11 | 3 | V1P8, V3P3, VDD | 02-TPCOMP5005-00 | 5005 KEYSTONE | 5005 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN |  |
+| 12 | 1 | PCB | EPCB31889 | MAX31889 | ANALOG DEVICES | PCB | PCB:MAX31889 | - |
+| TOTAL | 20 |  |  |  |  |  |  |  |
+| DO NOT |  | PURCHASE(DNP) |  |  |  |  |  |  |
+| ITEM | QTY | REF DES | MAXINV | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| TOTAL | 0 |  |  |  |  |  |  |  |
+| PACKOUT | (These | are purchased parts but not assembled onPCB and will be shipped with PCB) | are purchased parts but not assembled onPCB and will be shipped with PCB) | are purchased parts but not assembled onPCB and will be shipped with PCB) | are purchased parts but not assembled onPCB and will be shipped with PCB) |  |  |  |
+| ITEM | QTY | REF DES | MAXINV | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
 
 TOTAL
 
@@ -295,12 +295,12 @@ Evaluates: MAX31889
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                            | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 11/19           | Initial release                                                                                                                        | -               |
-|                 1 | 8/20            | Updated Detailed Description of Software section, replaced figure 4 and 5, updated links and PCB layout diagrams                       | 2, 5, 9-11      |
-|                 2 | 11/20           | Updated Ordering Information table, added heading MAX31889EVKIT# Bill of Materials to the MAX31889 EV System Bill of Materials section | 7, 8            |
-|                 3 | 4/24            | Added Note and Updated Quick Start section.                                                                                            | 1, 2            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/19 | Initial release | - |
+| 1 | 8/20 | Updated Detailed Description of Software section, replaced figure 4 and 5, updated links and PCB layout diagrams | 2, 5, 9-11 |
+| 2 | 11/20 | Updated Ordering Information table, added heading MAX31889EVKIT# Bill of Materials to the MAX31889 EV System Bill of Materials section | 7, 8 |
+| 3 | 4/24 | Added Note and Updated Quick Start section. | 1, 2 |
 
 <!-- image -->
 

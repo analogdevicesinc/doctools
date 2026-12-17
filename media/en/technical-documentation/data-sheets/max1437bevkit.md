@@ -7,15 +7,15 @@ The MAX1437B evaluation kit (EV kit) is a fully assembled and tested circuit boa
 
 The MAX1437B EV kit comes standard with the MAX1437B installed. However, the EV kit can also be used to evaluate the MAX1438B by replacing the MAX1437B (U1) with a MAX1438B octal 64Msps ADC IC.
 
-| DESIGNATION                                                   |   QTY | DESCRIPTION                                                                                                      |
-|---------------------------------------------------------------|-------|------------------------------------------------------------------------------------------------------------------|
-| CLOCK, IN0-IN7                                                |     9 | SMA PC-mount connectors                                                                                          |
-| C1-C8, C10, C11, C12, C57-C64, C81-C85, C139, C140, C147-C156 |    36 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K Murata GRM155R61A104K                           |
-| C9, C29-C44, C56, C77, C78, C80, C92, C93, C146               |    24 | 1.0µF ±10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105K Murata GRM155R60J105K                          |
-| C13-C20, C65-C72                                              |     0 | Not installed, ceramic capacitors-shorted by PCB (0603)                                                          |
-| C21-C28, C126-C133                                            |    16 | 39pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H390J Murata GRM1555C1H390J                             |
-| C45, C46, C47, C86-C89, C143                                  |     8 | 220µF ±20%, 6.3V tantalum capacitors (C case) AVX TPSC227M006R0250 AVX TPSC227M006R0125 KEMET T495C227K006ATE225 |
-| C48, C49, C50, C144                                           |     0 | Not installed, ceramic capacitors (C case)                                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| CLOCK, IN0-IN7 | 9 | SMA PC-mount connectors |
+| C1-C8, C10, C11, C12, C57-C64, C81-C85, C139, C140, C147-C156 | 36 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K Murata GRM155R61A104K |
+| C9, C29-C44, C56, C77, C78, C80, C92, C93, C146 | 24 | 1.0µF ±10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105K Murata GRM155R60J105K |
+| C13-C20, C65-C72 | 0 | Not installed, ceramic capacitors-shorted by PCB (0603) |
+| C21-C28, C126-C133 | 16 | 39pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H390J Murata GRM1555C1H390J |
+| C45, C46, C47, C86-C89, C143 | 8 | 220µF ±20%, 6.3V tantalum capacitors (C case) AVX TPSC227M006R0250 AVX TPSC227M006R0125 KEMET T495C227K006ATE225 |
+| C48, C49, C50, C144 | 0 | Not installed, ceramic capacitors (C case) |
 
 ## Features
 
@@ -29,21 +29,21 @@ The MAX1437B EV kit comes standard with the MAX1437B installed. However, the EV 
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX1437BEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                                                             |
-|-------------------------------|-------|-----------------------------------------------------------------------------------------|
-| C51, C52, C53, C90, C91, C145 |     6 | 10µF ±20%, 10V X5R ceramic capacitors (1210) TDK C3225X5R1A106M Murata GRM32ER61A106K   |
-| C54                           |     1 | 2.2µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225M Murata GRM188R60J225K  |
-| C55, C157-C176                |    21 | 0.01µF±10%, 25V X7R ceramic capacitors (0402) TDK C1005X7R1E103K Murata GRM155R71E103K  |
-| C73-C76, C122-C125            |     0 | Not installed, ceramic capacitors (0402)                                                |
-| C79, C138, C142               |     3 | 10µF ±20%, 4V X5R ceramic capacitors (0603) TDK C1608X5R0G106M Murata GRM188R60J106M    |
-| C94-C121                      |    28 | 0.1µF ±20%, 6.3V X5R ceramic capacitors (0201) TDK C0603X5R0J104M Murata GRM033R60J104K |
-| C141                          |     1 | 100µF ±20%, 6.3V X5R ceramic capacitor (1210) TDK C3225X5R0J107M Murata GRM32ER60J107M  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C51, C52, C53, C90, C91, C145 | 6 | 10µF ±20%, 10V X5R ceramic capacitors (1210) TDK C3225X5R1A106M Murata GRM32ER61A106K |
+| C54 | 1 | 2.2µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225M Murata GRM188R60J225K |
+| C55, C157-C176 | 21 | 0.01µF±10%, 25V X7R ceramic capacitors (0402) TDK C1005X7R1E103K Murata GRM155R71E103K |
+| C73-C76, C122-C125 | 0 | Not installed, ceramic capacitors (0402) |
+| C79, C138, C142 | 3 | 10µF ±20%, 4V X5R ceramic capacitors (0603) TDK C1608X5R0G106M Murata GRM188R60J106M |
+| C94-C121 | 28 | 0.1µF ±20%, 6.3V X5R ceramic capacitors (0201) TDK C0603X5R0J104M Murata GRM033R60J104K |
+| C141 | 1 | 100µF ±20%, 6.3V X5R ceramic capacitor (1210) TDK C3225X5R0J107M Murata GRM32ER60J107M |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim's website at www.maxim-ic.com.
 
@@ -51,50 +51,50 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component List (continued)
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                                       |
-|---------------------------|-------|-----------------------------------------------------------------------------------|
-| R57                       |     1 | 13.0k Ω ±1% resistor (0603)                                                       |
-| R94, R95                  |     2 | 4.7k Ω ±5% resistors (0603)                                                       |
-| R96, R97                  |     2 | 330 Ω ±5% resistors (1206)                                                        |
-| R99                       |     1 | 162 Ω ±1% resistor (0603)                                                         |
-| R104                      |     1 | 10k Ω ±5% resistor (0603)                                                         |
-| SW1                       |     1 | Momentary tact switch                                                             |
-| T1-T8                     |     8 | 1:1 800MHz RF transformers Mini-Circuits ADT1-1WT+                                |
-| TP1-TP8, TP13, TP14, TP15 |     0 | Not installed, test points                                                        |
-| TP9-TP12                  |     4 | PC test points (red)                                                              |
-| TP16                      |     1 | PC test point (black)                                                             |
-| U1                        |     1 | Octal 12-bit serial ADC (68 TQFN-EP*) Maxim MAX1437BETK+                          |
-| U2                        |     1 | Single LVDS line receiver (8 SO) Maxim MAX9111ESA+                                |
-| U3                        |     1 | Low-noise, low-distortion op amp (5 SOT23) Maxim MAX4250EUK+                      |
-| U4                        |     1 | TinyLogic UHS dual inverter (6 SC70) Fairchild NC7WZ04P6X_NL (Top Mark: Z04)      |
-| U5                        |     1 | Virtex II Platform FPGA (256 FGBGA) Xilinx XC2V80-5FGG256C Xilinx XC2V80-5FGG256I |
-| U6                        |     1 | PROM (20 SO) Xilinx XC18V01SOG20C                                                 |
-| U7-U16                    |    10 | LVDS/Anything-to-LVPECL translator (8 µMAX ® ) Maxim MAX9375EUA+                  |
-| -                         |    13 | Shunts                                                                            |
-| -                         |     1 | PCB: MAX1437B EVALUATION KIT+                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R57 | 1 | 13.0k Ω ±1% resistor (0603) |
+| R94, R95 | 2 | 4.7k Ω ±5% resistors (0603) |
+| R96, R97 | 2 | 330 Ω ±5% resistors (1206) |
+| R99 | 1 | 162 Ω ±1% resistor (0603) |
+| R104 | 1 | 10k Ω ±5% resistor (0603) |
+| SW1 | 1 | Momentary tact switch |
+| T1-T8 | 8 | 1:1 800MHz RF transformers Mini-Circuits ADT1-1WT+ |
+| TP1-TP8, TP13, TP14, TP15 | 0 | Not installed, test points |
+| TP9-TP12 | 4 | PC test points (red) |
+| TP16 | 1 | PC test point (black) |
+| U1 | 1 | Octal 12-bit serial ADC (68 TQFN-EP*) Maxim MAX1437BETK+ |
+| U2 | 1 | Single LVDS line receiver (8 SO) Maxim MAX9111ESA+ |
+| U3 | 1 | Low-noise, low-distortion op amp (5 SOT23) Maxim MAX4250EUK+ |
+| U4 | 1 | TinyLogic UHS dual inverter (6 SC70) Fairchild NC7WZ04P6X_NL (Top Mark: Z04) |
+| U5 | 1 | Virtex II Platform FPGA (256 FGBGA) Xilinx XC2V80-5FGG256C Xilinx XC2V80-5FGG256I |
+| U6 | 1 | PROM (20 SO) Xilinx XC18V01SOG20C |
+| U7-U16 | 10 | LVDS/Anything-to-LVPECL translator (8 µMAX ® ) Maxim MAX9375EUA+ |
+| - | 13 | Shunts |
+| - | 1 | PCB: MAX1437B EVALUATION KIT+ |
 
 *EP = Exposed pad.
 
-| DESIGNATION                                      |   QTY | DESCRIPTION                                                                                                          |
-|--------------------------------------------------|-------|----------------------------------------------------------------------------------------------------------------------|
-| D1                                               |     1 | Dual Schottky diode (SOT23) Central Semiconductor CMPD6263S+ or Zetex BAT54S                                         |
-| D2, D3                                           |     2 | Green surface-mount LEDs (0603)                                                                                      |
-| J1-J8, JU14                                      |     9 | 2-pin headers (cut to fit)                                                                                           |
-| J9-J13, J15                                      |     6 | Dual-row (2 x 20) 40-pin headers                                                                                     |
-| J14                                              |     1 | 9-pin header (cut to fit)                                                                                            |
-| JU1-JU6, JU8-JU11, JU13                          |    11 | 3-pin headers (cut to fit)                                                                                           |
-| JU12                                             |     1 | Dual-row (2 x 4) 8-pin header                                                                                        |
-| N1                                               |     1 | Digital logic n-channel MOSFET (SOT23) Central Semiconductor 2N7002FC (Top Mark: 702) Zetex 2N7002TA                 |
-| R1-R8, R22-R25, R62-R73                          |     0 | Not installed, resistors-shorted by PCB (0603)                                                                       |
-| R9-R16, R26-R34, R35, R77, R78-R81, R87-R93, R98 |     0 | Not installed, resistors (0402) R9-R16, R35, and R77 are open; R26-R34, R78-R81, R87-R93, and R98 are shorted by PCB |
-| R17-R21, R58-R61                                 |     9 | 49.9 Ω ±1% resistors (0603)                                                                                          |
-| R36, R105-R133                                   |    30 | 49.9 Ω ±1% resistors (0402)                                                                                          |
-| R37-R44, R74, R75, R76, R82-R86                  |    16 | 10 Ω ±1% resistors (0805)                                                                                            |
-| R45-R50, R100-R103                               |    10 | 100 Ω ±1% resistors (0603)                                                                                           |
-| R51                                              |     1 | 100k Ω potentiometer, 19-turn, 3/8in                                                                                 |
-| R52, R53, R56                                    |     3 | 4.02k Ω ±1% resistors (0603)                                                                                         |
-| R54                                              |     1 | 5k Ω potentiometer, 19-turn, 3/8in                                                                                   |
-| R55                                              |     1 | 2k Ω ±1% resistor (0603)                                                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | Dual Schottky diode (SOT23) Central Semiconductor CMPD6263S+ or Zetex BAT54S |
+| D2, D3 | 2 | Green surface-mount LEDs (0603) |
+| J1-J8, JU14 | 9 | 2-pin headers (cut to fit) |
+| J9-J13, J15 | 6 | Dual-row (2 x 20) 40-pin headers |
+| J14 | 1 | 9-pin header (cut to fit) |
+| JU1-JU6, JU8-JU11, JU13 | 11 | 3-pin headers (cut to fit) |
+| JU12 | 1 | Dual-row (2 x 4) 8-pin header |
+| N1 | 1 | Digital logic n-channel MOSFET (SOT23) Central Semiconductor 2N7002FC (Top Mark: 702) Zetex 2N7002TA |
+| R1-R8, R22-R25, R62-R73 | 0 | Not installed, resistors-shorted by PCB (0603) |
+| R9-R16, R26-R34, R35, R77, R78-R81, R87-R93, R98 | 0 | Not installed, resistors (0402) R9-R16, R35, and R77 are open; R26-R34, R78-R81, R87-R93, and R98 are shorted by PCB |
+| R17-R21, R58-R61 | 9 | 49.9 Ω ±1% resistors (0603) |
+| R36, R105-R133 | 30 | 49.9 Ω ±1% resistors (0402) |
+| R37-R44, R74, R75, R76, R82-R86 | 16 | 10 Ω ±1% resistors (0805) |
+| R45-R50, R100-R103 | 10 | 100 Ω ±1% resistors (0603) |
+| R51 | 1 | 100k Ω potentiometer, 19-turn, 3/8in |
+| R52, R53, R56 | 3 | 4.02k Ω ±1% resistors (0603) |
+| R54 | 1 | 5k Ω potentiometer, 19-turn, 3/8in |
+| R55 | 1 | 2k Ω ±1% resistor (0603) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -102,16 +102,16 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corporation                        | 843-946-0238 | www.avxcorp.com             |
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| KEMET Corp.                            | 864-963-6300 | www.kemet.com               |
-| Mini-Circuits                          | 718-934-4500 | www.minicircuits.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
+| Mini-Circuits | 718-934-4500 | www.minicircuits.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Zetex Semiconductors                   | 631-543-7100 | www.zetex.com               |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Zetex Semiconductors | 631-543-7100 | www.zetex.com |
 
 Note: Indicate that you are using the MAX1437B when contacting these component suppliers.
 
@@ -210,10 +210,10 @@ Jumper JU4 controls the power-management standby feature of data converter U1. S
 
 Table 1. Standby Shunt Settings (JU4)
 
-| SHUNT POSITION   | POWER-DOWN CONNECTIONS   | EV KIT FUNCTION    |
-|------------------|--------------------------|--------------------|
-| 1-2              | AVDD                     | U1 in standby mode |
-| 2-3*             | GND                      | U1 enabled         |
+| SHUNT POSITION | POWER-DOWN CONNECTIONS | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | AVDD | U1 in standby mode |
+| 2-3* | GND | U1 enabled |
 
 ## MAX1437B Evaluation Kit
 
@@ -225,24 +225,24 @@ Table 3. Reference Shunt Settings (JU12)
 
 ## Table 2. MAX1437B PLL Shunt Settings (JU5, JU6, JU13)
 
-| SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | CLOCK INPUT RANGE (MHz)   | CLOCK INPUT RANGE (MHz)   |
-|------------------|------------------|------------------|---------------------------|---------------------------|
-| JU13 (PLL1)      | JU6 (PLL2)       | JU5 (PLL3)       | MIN                       | MAX                       |
-| 2-3*             | 2-3*             | 2-3*             | 45.0                      | 50.0                      |
-| 2-3              | 2-3              | 1-2              | 32.5                      | 45.0                      |
-| 2-3              | 1-2              | 2-3              | 22.5                      | 32.5                      |
-| 2-3              | 1-2              | 1-2              | 16.3                      | 22.5                      |
-| 1-2              | 2-3              | 2-3              | 11.3                      | 16.3                      |
-| 1-2              | 2-3              | 1-2              | 8.1                       | 11.3                      |
-| 1-2              | 1-2              | 2-3              | 5.6                       | 8.1                       |
-| 1-2              | 1-2              | 1-2              | 4.0                       | 5.6                       |
+| SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | CLOCK INPUT RANGE (MHz) | CLOCK INPUT RANGE (MHz) |
+| - | - | - | - | - |
+| JU13 (PLL1) | JU6 (PLL2) | JU5 (PLL3) | MIN | MAX |
+| 2-3* | 2-3* | 2-3* | 45.0 | 50.0 |
+| 2-3 | 2-3 | 1-2 | 32.5 | 45.0 |
+| 2-3 | 1-2 | 2-3 | 22.5 | 32.5 |
+| 2-3 | 1-2 | 1-2 | 16.3 | 22.5 |
+| 1-2 | 2-3 | 2-3 | 11.3 | 16.3 |
+| 1-2 | 2-3 | 1-2 | 8.1 | 11.3 |
+| 1-2 | 1-2 | 2-3 | 5.6 | 8.1 |
+| 1-2 | 1-2 | 1-2 | 4.0 | 5.6 |
 
-| SHUNT POSITION   | REFADJ PIN CONNECTION                  | EV KIT FUNCTION                                                                                                                     |
-|------------------|----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
-| 1-2              | Connected to AVDD                      | Internal reference disabled. Apply an external reference voltage at the REFIO pad. Verify that a shunt is installed on jumper JU14. |
-| 3-4*             | Connected to GND                       | Internal reference enabled. Verify that a shunt is not installed on jumper JU14.                                                    |
-| 5-6**            | Connected to REFIO through R57 and R51 | Increase full-scale range by adjusting potentiometer R51.                                                                           |
-| 7-8**            | Connected to GND through R57 and R51   | Compensate for gain errors by adjusting potentiometer R51.                                                                          |
+| SHUNT POSITION | REFADJ PIN CONNECTION | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | Connected to AVDD | Internal reference disabled. Apply an external reference voltage at the REFIO pad. Verify that a shunt is installed on jumper JU14. |
+| 3-4* | Connected to GND | Internal reference enabled. Verify that a shunt is not installed on jumper JU14. |
+| 5-6** | Connected to REFIO through R57 and R51 | Increase full-scale range by adjusting potentiometer R51. |
+| 7-8** | Connected to GND through R57 and R51 | Compensate for gain errors by adjusting potentiometer R51. |
 
 ## Output Signal
 
@@ -254,10 +254,10 @@ The MAX1437B ADC features trimmed, internal 100 Ω termination resistors between
 
 ## Table 4. Double-Termination Shunt Settings (JU1)
 
-| SHUNT POSITION   | DT PIN CONNECTION   | EV KIT FUNCTION                                             |
-|------------------|---------------------|-------------------------------------------------------------|
-| 1-2              | AVDD                | Double termination selected (outputs are double terminated) |
-| 2-3*             | GND                 | Single termination selected (outputs are single terminated) |
+| SHUNT POSITION | DT PIN CONNECTION | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | AVDD | Double termination selected (outputs are double terminated) |
+| 2-3* | GND | Single termination selected (outputs are single terminated) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -279,17 +279,17 @@ The MAX1437B ADC is capable of generating SLVS or LVDS signals at its outputs. J
 
 ## Table 5. SLVS/LVDS Shunt Settings (JU2)
 
-| SHUNT POSITION   | SLVS/LVDS PIN CONNECTION   | ADC OUTPUT   |
-|------------------|----------------------------|--------------|
-| 1-2              | AVDD                       | SLVS         |
-| 2-3*             | GND                        | LVDS         |
+| SHUNT POSITION | SLVS/LVDS PIN CONNECTION | ADC OUTPUT |
+| - | - | - |
+| 1-2 | AVDD | SLVS |
+| 2-3* | GND | LVDS |
 
 ## Table 6. LVDS Test Pattern Shunt Settings (JU3)
 
-| SHUNT POSITION   | LVDSTEST PIN CONNECTION   | EV KIT FUNCTION                                               |
-|------------------|---------------------------|---------------------------------------------------------------|
-| 1-2              | AVDD                      | Test pattern transmitted, LSB first, on all SLVS/LVDS outputs |
-| 2-3*             | GND                       | Normal operation                                              |
+| SHUNT POSITION | LVDSTEST PIN CONNECTION | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | AVDD | Test pattern transmitted, LSB first, on all SLVS/LVDS outputs |
+| 2-3* | GND | Normal operation |
 
 ## LVDS Test Pattern
 
@@ -297,28 +297,28 @@ To debug signal integrity problems, the MAX1437B ADC can generate a factory-set 
 
 ## Table 7. Output Bit Locations
 
-| SIGNAL   | SIGNAL   | UNBUFFERED (LVDS or SLVS)   | BUFFERED (LVPECL)   | DESCRIPTION   |
-|----------|----------|-----------------------------|---------------------|---------------|
-| CH0      | P        | J9-1                        | J15-1               | Channel 0     |
-| CH0      | N        | J9-2                        | J15-2               | Channel 0     |
-| CH1      | P        | J9-5                        | J15-5               | Channel 1     |
-| CH1      | N        | J9-6                        | J15-6               | Channel 1     |
-| CH2      | P        | J9-9                        | J15-9               | Channel 2     |
-| CH2      | N        | J9-10                       | J15-10              | Channel 2     |
-| CH3      | P        | J9-13                       | J15-13              | Channel 3     |
-| CH3      | N        | J9-14                       | J15-14              | Channel 3     |
-| CLKOUT   | P        | J9-17                       | J15-17              | Clock         |
-| CLKOUT   | N        | J9-18                       | J15-18              | Clock         |
-| FRAME    | P        | J9-21                       | J15-21              | Frame         |
-| FRAME    | N        | J9-22                       | J15-22              | Frame         |
-| CH4      | P        | J9-25                       | J15-25              | Channel 4     |
-| CH4      | N        | J9-26                       | J15-26              | Channel 4     |
-| CH5      | P        | J9-29                       | J15-29              | Channel 5     |
-| CH5      | N        | J9-30                       | J15-30              | Channel 5     |
-| CH6      | P        | J9-33                       | J15-33              | Channel 6     |
-| CH6      | N        | J9-34                       | J15-34              | Channel 6     |
-| CH7      | P        | J9-37                       | J15-37              | Channel 7     |
-| CH7      | N        | J9-38                       | J15-38              | Channel 7     |
+| SIGNAL | SIGNAL | UNBUFFERED (LVDS or SLVS) | BUFFERED (LVPECL) | DESCRIPTION |
+| - | - | - | - | - |
+| CH0 | P | J9-1 | J15-1 | Channel 0 |
+| CH0 | N | J9-2 | J15-2 | Channel 0 |
+| CH1 | P | J9-5 | J15-5 | Channel 1 |
+| CH1 | N | J9-6 | J15-6 | Channel 1 |
+| CH2 | P | J9-9 | J15-9 | Channel 2 |
+| CH2 | N | J9-10 | J15-10 | Channel 2 |
+| CH3 | P | J9-13 | J15-13 | Channel 3 |
+| CH3 | N | J9-14 | J15-14 | Channel 3 |
+| CLKOUT | P | J9-17 | J15-17 | Clock |
+| CLKOUT | N | J9-18 | J15-18 | Clock |
+| FRAME | P | J9-21 | J15-21 | Frame |
+| FRAME | N | J9-22 | J15-22 | Frame |
+| CH4 | P | J9-25 | J15-25 | Channel 4 |
+| CH4 | N | J9-26 | J15-26 | Channel 4 |
+| CH5 | P | J9-29 | J15-29 | Channel 5 |
+| CH5 | N | J9-30 | J15-30 | Channel 5 |
+| CH6 | P | J9-33 | J15-33 | Channel 6 |
+| CH6 | N | J9-34 | J15-34 | Channel 6 |
+| CH7 | P | J9-37 | J15-37 | Channel 7 |
+| CH7 | N | J9-38 | J15-38 | Channel 7 |
 
 P = True.
 
@@ -344,33 +344,33 @@ Channel 0-channel 7 data is captured on headers J10-J13. Only 4 channels can be 
 
 Table 8. Output Channel Locations (JU9, JU10, JU11)
 
-| SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | CHANNEL LOCATION   | CHANNEL LOCATION   | CHANNEL LOCATION   | CHANNEL LOCATION   |
-|------------------|------------------|------------------|--------------------|--------------------|--------------------|--------------------|
-| JU9 (S2)         | JU10 (S1)        | JU11 (S0)        | J10                | J11                | J12                | J13                |
-| 2-3              | 2-3              | 2-3              | CH0                | CH1                | CH2                | CH3                |
-| 2-3              | 2-3              | 1-2              | CH4                | CH5                | CH6                | CH7                |
-| 2-3              | 1-2              | 2-3              | CH0                | CH4                | CH1                | CH5                |
-| 2-3              | 1-2              | 1-2              | CH0                | CH6                | CH1                | CH7                |
-| 1-2              | 2-3              | 2-3              | CH2                | CH4                | CH3                | CH5                |
-| 1-2              | 2-3              | 1-2              | CH2                | CH6                | CH3                | CH7                |
+| SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | CHANNEL LOCATION | CHANNEL LOCATION | CHANNEL LOCATION | CHANNEL LOCATION |
+| - | - | - | - | - | - | - |
+| JU9 (S2) | JU10 (S1) | JU11 (S0) | J10 | J11 | J12 | J13 |
+| 2-3 | 2-3 | 2-3 | CH0 | CH1 | CH2 | CH3 |
+| 2-3 | 2-3 | 1-2 | CH4 | CH5 | CH6 | CH7 |
+| 2-3 | 1-2 | 2-3 | CH0 | CH4 | CH1 | CH5 |
+| 2-3 | 1-2 | 1-2 | CH0 | CH6 | CH1 | CH7 |
+| 1-2 | 2-3 | 2-3 | CH2 | CH4 | CH3 | CH5 |
+| 1-2 | 2-3 | 1-2 | CH2 | CH6 | CH3 | CH7 |
 
 <!-- image -->
 
-| BIT   | LOCATION   | LOCATION   | LOCATION   | LOCATION   |
-|-------|------------|------------|------------|------------|
-| CLK   | J10-38     | J11-38     | J12-38     | J13-38     |
-| D11   | J10-26     | J11-26     | J12-26     | J13-26     |
-| D10   | J10-24     | J11-24     | J12-24     | J13-24     |
-| D9    | J10-22     | J11-22     | J12-22     | J13-22     |
-| D8    | J10-20     | J11-20     | J12-20     | J13-20     |
-| D7    | J10-18     | J11-18     | J12-18     | J13-18     |
-| D6    | J10-16     | J11-16     | J12-16     | J13-16     |
-| D5    | J10-14     | J11-14     | J12-14     | J13-14     |
-| D4    | J10-12     | J11-12     | J12-12     | J13-12     |
-| D3    | J10-10     | J11-10     | J12-10     | J13-10     |
-| D2    | J10-8      | J11-8      | J12-8      | J13-8      |
-| D1    | J10-6      | J11-6      | J12-6      | J13-6      |
-| D0    | J10-4      | J11-4      | J12-4      | J13-4      |
+| BIT | LOCATION | LOCATION | LOCATION | LOCATION |
+| - | - | - | - | - |
+| CLK | J10-38 | J11-38 | J12-38 | J13-38 |
+| D11 | J10-26 | J11-26 | J12-26 | J13-26 |
+| D10 | J10-24 | J11-24 | J12-24 | J13-24 |
+| D9 | J10-22 | J11-22 | J12-22 | J13-22 |
+| D8 | J10-20 | J11-20 | J12-20 | J13-20 |
+| D7 | J10-18 | J11-18 | J12-18 | J13-18 |
+| D6 | J10-16 | J11-16 | J12-16 | J13-16 |
+| D5 | J10-14 | J11-14 | J12-14 | J13-14 |
+| D4 | J10-12 | J11-12 | J12-12 | J13-12 |
+| D3 | J10-10 | J11-10 | J12-10 | J13-10 |
+| D2 | J10-8 | J11-8 | J12-8 | J13-8 |
+| D1 | J10-6 | J11-6 | J12-6 | J13-6 |
+| D0 | J10-4 | J11-4 | J12-4 | J13-4 |
 
 Note: Odd-numbered pins are connected to ground. Remaining pins are not connected.
 
@@ -380,10 +380,10 @@ Jumper JU8 controls the output enables of the deserializer. See Table 10 for jum
 
 Table 10. Deserializer Output Enables (JU8)
 
-| SHUNT POSITION   | EV KIT FUNCTION              |
-|------------------|------------------------------|
-| 1-2              | Deserializer output disabled |
-| 2-3*             | Deserializer output enabled  |
+| SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| 1-2 | Deserializer output disabled |
+| 2-3* | Deserializer output enabled |
 
 *Default position.
 
@@ -523,10 +523,10 @@ Figure 9. MAX1437B EV Kit Component Placement Guide-Solder Side
 
 ## MAX1437B Evaluation Kit
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                       | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------|-----------------|
-|                 0 | 9/08            | Initial release                   | -               |
-|                 1 | 8/09            | Added MAX1438B to parts evaluated | 1-21            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/08 | Initial release | - |
+| 1 | 8/09 | Added MAX1438B to parts evaluated | 1-21 |
 
 ## Revision History
 

@@ -13,12 +13,12 @@ SPI is a trademark of Motorola, Inc.
 
 Windows Vista is a registered trademark of Microsoft Corp.
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                                               |
-|--------------------------|-------|-------------------------------------------------------------------------------------------|
-| C1, C3-C10, C17, C21-C25 |    15 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K or TDK C1608X7R1C104K |
-| C2, C13, C15             |     3 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106M or TDK C2012X5R0J106M |
-| C11, C12                 |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J o r TDK C1608C0G1H100J  |
-| C14, C16, C26            |     3 | 1µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K or TDK C1608X5R1A105K   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3-C10, C17, C21-C25 | 15 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K or TDK C1608X7R1C104K |
+| C2, C13, C15 | 3 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106M or TDK C2012X5R0J106M |
+| C11, C12 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J o r TDK C1608C0G1H100J |
+| C14, C16, C26 | 3 | 1µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K or TDK C1608X5R1A105K |
 
 <!-- image -->
 
@@ -35,42 +35,42 @@ Windows Vista is a registered trademark of Microsoft Corp.
 - ♦ Windows 2000/XP/Vista (32-Bit)-Compatible Software
 - ♦ Fully Assembled and Tested
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5422EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------|
-| C18, C19      |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J or TDK C1608C0G1H220J   |
-| C20           |     1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K or TDK C1608X7R1H332K |
-| D1            |     1 | Green LED (0603) Panasonic LNJ314G8TRA                                                    |
-| FB1           |     0 | Not installed, ferrite bead inductor (0603)                                               |
-| J1, J2        |     2 | 2 x 6-pin headers                                                                         |
-| JU1, JU2      |     2 | 3-pin headers                                                                             |
-| JU3           |     1 | 2-pin header                                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C18, C19 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J or TDK C1608C0G1H220J |
+| C20 | 1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K or TDK C1608X7R1H332K |
+| D1 | 1 | Green LED (0603) Panasonic LNJ314G8TRA |
+| FB1 | 0 | Not installed, ferrite bead inductor (0603) |
+| J1, J2 | 2 | 2 x 6-pin headers |
+| JU1, JU2 | 2 | 3-pin headers |
+| JU3 | 1 | 2-pin header |
 
 ## MAX5422 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|---------------|-------|------------------------------------------------------------------------------|
-| P1            |     1 | USB type-B right-angle male receptacle                                       |
-| R1            |     1 | 0 Ω ±5% resistor (0603)                                                      |
-| R2            |     1 | 220 Ω ±5% resistor (0603)                                                    |
-| R3            |     1 | 10k Ω ±5% resistor (0603)                                                    |
-| R4            |     1 | 2.2k Ω ±5% resistor (0603)                                                   |
-| R5            |     1 | 1.5k Ω ±5% resistor (0603)                                                   |
-| R6, R7        |     2 | 27 Ω ±5% resistors (0603)                                                    |
-| U1            |     1 | 256-tap digital potentiometer (8 TDFN-EP*) Maxim MAX5422ETA+ (Top Mark: AIJ) |
-| U2            |     1 | 32-bit microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+                      |
-| U3            |     1 | 93C46 type 3-wire EEPROM (8 SO)                                              |
-| U4            |     1 | UART-to-USB converter (32 TQFP)                                              |
-| U5            |     1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+ (Top Mark: AEI)                  |
-| U6            |     1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+ (Top Mark: ADV)                  |
-| U7            |     1 | Dual 1.8V to 5V level translator (8 SSOP)                                    |
-| U8            |     1 | Single 1.8V to 5V level translator (6 SOT23)                                 |
-| Y1            |     1 | 16MHz crystal Hong Kong X'tals SSM1600000E18FAF                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| P1 | 1 | USB type-B right-angle male receptacle |
+| R1 | 1 | 0 Ω ±5% resistor (0603) |
+| R2 | 1 | 220 Ω ±5% resistor (0603) |
+| R3 | 1 | 10k Ω ±5% resistor (0603) |
+| R4 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R5 | 1 | 1.5k Ω ±5% resistor (0603) |
+| R6, R7 | 2 | 27 Ω ±5% resistors (0603) |
+| U1 | 1 | 256-tap digital potentiometer (8 TDFN-EP*) Maxim MAX5422ETA+ (Top Mark: AIJ) |
+| U2 | 1 | 32-bit microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U3 | 1 | 93C46 type 3-wire EEPROM (8 SO) |
+| U4 | 1 | UART-to-USB converter (32 TQFP) |
+| U5 | 1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+ (Top Mark: AEI) |
+| U6 | 1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+ (Top Mark: ADV) |
+| U7 | 1 | Dual 1.8V to 5V level translator (8 SSOP) |
+| U8 | 1 | Single 1.8V to 5V level translator (6 SOT23) |
+| Y1 | 1 | 16MHz crystal Hong Kong X'tals SSM1600000E18FAF |
 
 ## Quick Start
 
@@ -86,24 +86,24 @@ Note: In  the  following sections, software-related items are identified by bold
 
 ## Component Suppliers
 
-| SUPPLIER                            | PHONE        | WEBSITE                     |
-|-------------------------------------|--------------|-----------------------------|
-| Hong Kong X'tals Ltd.               | 852-35112388 | www.hongkongcrystal.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
 | MurataElectronics NorthAmerica,Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                     | 800-344-2112 | www.panasonic.com           |
-| TDK Corp.                           | 847-803-6100 | www.component.tdk.com       |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5422, MAX5423, or MAX5424 when contacting these component suppliers.
 
 ## MAX5422 EV Kit Files
 
-| FILE                | DESCRIPTION                               |
-|---------------------|-------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on the computer |
-| MAX5422.EXE         | Application program                       |
-| FTD2XX.INF          | USB driver file                           |
-| UNINST.INI          | Uninstalls the EV kit software            |
-| USB_Driver_Help.PDF | USB driver installation help file         |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on the computer |
+| MAX5422.EXE | Application program |
+| FTD2XX.INF | USB driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 ## Procedure
 
@@ -120,32 +120,32 @@ The MAX5422 EV kit is fully assembled and tested. Follow the steps below to veri
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                    |
-|---------------|-------|------------------------------------------------|
-| Y2            |     1 | 6MHz crystal Hong Kong X'tals SSL6000000E18FAF |
-| -             |     8 | Shunts                                         |
-| -             |     1 | PCB: MAX5422 Evaluation Kit+                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Y2 | 1 | 6MHz crystal Hong Kong X'tals SSL6000000E18FAF |
+| - | 8 | Shunts |
+| - | 1 | PCB: MAX5422 Evaluation Kit+ |
 
 - 3) Verify that shunts are correctly installed on the following jumpers and headers listed in the table below:
 - 4) Connect the ohmmeter across the W and L PCB pads.
 
-| JUMPER     | SHUNT POSITION          | EV KIT FUNCTION                                                       |
-|------------|-------------------------|-----------------------------------------------------------------------|
-| JU1        | 1-2                     | EV kit powered by the 3.3V gener- ated from the USB interface circuit |
-| JU2        | Install on one pin only | H PCB pad is not connected to VDD or the WPCB pad                     |
-| JU3        | Installed               | L PCB pad is connected to GND                                         |
-| J1 (1-2)   | Installed               | Connects 3.3V from USB interface to MAX5422                           |
-| J1 (3-4)   | Installed               | Connects VDD from MAX5422 to USB interface                            |
-| J1 (5-6)   | Installed               | Connects SCLK from USB interface to MAX5422                           |
-| J1 (7-8)   | Installed               | Connects DIN from USB interface to MAX5422                            |
-| J1 (9-10)  | Installed               | Connects CS from USB interface to MAX5422                             |
-| J1 (11-12) | Not installed           | Shunt not required Do not install shunts                              |
-| J2 (1-2)   |                         |                                                                       |
-| J2 (3-4)   |                         | on these                                                              |
-| J2 (5-6)   | Not installed           | pins; shunts will short the power                                     |
-| J2 (7-8)   |                         | and signal lines to ground                                            |
-| J2 (9-10)  |                         |                                                                       |
-| J2 (11-12) | Not installed           | Shunt not required                                                    |
+| JUMPER | SHUNT POSITION | EV KIT FUNCTION |
+| - | - | - |
+| JU1 | 1-2 | EV kit powered by the 3.3V gener- ated from the USB interface circuit |
+| JU2 | Install on one pin only | H PCB pad is not connected to VDD or the WPCB pad |
+| JU3 | Installed | L PCB pad is connected to GND |
+| J1 (1-2) | Installed | Connects 3.3V from USB interface to MAX5422 |
+| J1 (3-4) | Installed | Connects VDD from MAX5422 to USB interface |
+| J1 (5-6) | Installed | Connects SCLK from USB interface to MAX5422 |
+| J1 (7-8) | Installed | Connects DIN from USB interface to MAX5422 |
+| J1 (9-10) | Installed | Connects CS from USB interface to MAX5422 |
+| J1 (11-12) | Not installed | Shunt not required Do not install shunts |
+| J2 (1-2) |  |  |
+| J2 (3-4) |  | on these |
+| J2 (5-6) | Not installed | pins; shunts will short the power |
+| J2 (7-8) |  | and signal lines to ground |
+| J2 (9-10) |  |  |
+| J2 (11-12) | Not installed | Shunt not required |
 
 <!-- image -->
 
@@ -197,13 +197,13 @@ The H-W Nonvolatile and L-W Nonvolatile spin boxes in  the Potentiometer Control
 
 Table 1. MAX5422 SPI Command
 
-| MAX5422 REGISTER   | COMMAND   | COMMAND   |                                                                                     | MAX5422 EV KIT                  |
-|--------------------|-----------|-----------|-------------------------------------------------------------------------------------|---------------------------------|
-|                    | BINARY    | HEX       | DESCRIPTION                                                                         | SOFTWARE CONTROL                |
-| VREG               | 00000000  | 0x00      | SPI data is written to VREG Wiper position updates with SPI data No change to NVREG | H-W Volatile L-W Volatile       |
-| NVREG              | 00010000  | 0x10      | SPI data is written to NVREG No change to wiper position No change to VREG          | H-W Nonvolatile L-W Nonvolatile |
-| VREGxNVREG         | 00100000  | 0x20      | Copy VREG to NVREG No change to wiper position No change to VREG                    | Store                           |
-| NVREGxVREG         | 00110000  | 0x30      | Copy NVREG to VREG Wiper position updates with NVREG No change to NVREG             | Recall                          |
+| MAX5422 REGISTER | COMMAND | COMMAND |  | MAX5422 EV KIT |
+| - | - | - | - | - |
+|  | BINARY | HEX | DESCRIPTION | SOFTWARE CONTROL |
+| VREG | 00000000 | 0x00 | SPI data is written to VREG Wiper position updates with SPI data No change to NVREG | H-W Volatile L-W Volatile |
+| NVREG | 00010000 | 0x10 | SPI data is written to NVREG No change to wiper position No change to VREG | H-W Nonvolatile L-W Nonvolatile |
+| VREGxNVREG | 00100000 | 0x20 | Copy VREG to NVREG No change to wiper position No change to VREG | Store |
+| NVREGxVREG | 00110000 | 0x30 | Copy NVREG to VREG Wiper position updates with NVREG No change to NVREG | Recall |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -290,11 +290,11 @@ The MAX5422 EV kit can be powered by an external 2.7V to 5.25V DC power supply. 
 
 Table 2. JU1 Jumper Functions (VDD)
 
-| SHUNT POSITION   | V DD PIN CONNECTED TO   | EV KIT POWERED FROM                   |
-|------------------|-------------------------|---------------------------------------|
-| 1-2*             | 3.3V                    | USB interface circuit                 |
-| 2-3              | V CC                    | External power supply (2.7V to 5.25V) |
-| Open             | Not connected           | Do not use (EV kit is not powered)    |
+| SHUNT POSITION | V DD PIN CONNECTED TO | EV KIT POWERED FROM |
+| - | - | - |
+| 1-2* | 3.3V | USB interface circuit |
+| 2-3 | V CC | External power supply (2.7V to 5.25V) |
+| Open | Not connected | Do not use (EV kit is not powered) |
 
 *Default position.
 
@@ -306,25 +306,25 @@ Headers J1 and J2 select the SPI serial-interface signalcontrol sources for the 
 
 Table 3. J1, J2 Header Functions (+3.3V, VDD, SCLK, DIN, CS , GND)
 
-| HEADER POSITION   | SHUNT POSITION   | EV KIT FUNCTION                                                                              |
-|-------------------|------------------|----------------------------------------------------------------------------------------------|
-| J1 (1-2)          | Installed*       | Connects +3.3V from USB interface to MAX5422                                                 |
-| J1 (1-2)          | Not installed    | Disconnect +3.3V from USB interface to MAX5422                                               |
-| J1 (3-4)          | Installed*       | Connects VDD from MAX5422 to USB interface                                                   |
-| J1 (3-4)          | Not installed    | Disconnect VDD from MAX5422 to USB interface                                                 |
-| J1 (5-6)          | Installed*       | Connects SCLK from USB interface to MAX5422                                                  |
-| J1 (5-6)          | Not installed    | Disconnect SCLK from USB interface to MAX5422                                                |
-| J1 (7-8)          | Installed*       | Connects DIN from USB interface to MAX5422                                                   |
-| J1 (7-8)          | Not installed    | Disconnect DIN from USB interface to MAX5422                                                 |
-| J1 (9-10)         | Installed*       | Connects CS from USB interface to MAX5422                                                    |
-| J1 (9-10)         | Not installed    | Disconnect CS from USB interface to MAX5422                                                  |
-| J1 (11-12)        | Not installed    | Shunt not required                                                                           |
-| J2 (1-2)          | Not installed    | Do not install shunts on these pins. Shunts will short the power and signal lines to ground. |
-| J2 (3-4)          | Not installed    | Do not install shunts on these pins. Shunts will short the power and signal lines to ground. |
-| J2 (5-6)          | Not installed    | Do not install shunts on these pins. Shunts will short the power and signal lines to ground. |
-| J2 (7-8)          | Not installed    | Do not install shunts on these pins. Shunts will short the power and signal lines to ground. |
-| J2 (9-10)         | Not installed    | Do not install shunts on these pins. Shunts will short the power and signal lines to ground. |
-| J2 (11-12)        | Not installed    | Shunt not required                                                                           |
+| HEADER POSITION | SHUNT POSITION | EV KIT FUNCTION |
+| - | - | - |
+| J1 (1-2) | Installed* | Connects +3.3V from USB interface to MAX5422 |
+| J1 (1-2) | Not installed | Disconnect +3.3V from USB interface to MAX5422 |
+| J1 (3-4) | Installed* | Connects VDD from MAX5422 to USB interface |
+| J1 (3-4) | Not installed | Disconnect VDD from MAX5422 to USB interface |
+| J1 (5-6) | Installed* | Connects SCLK from USB interface to MAX5422 |
+| J1 (5-6) | Not installed | Disconnect SCLK from USB interface to MAX5422 |
+| J1 (7-8) | Installed* | Connects DIN from USB interface to MAX5422 |
+| J1 (7-8) | Not installed | Disconnect DIN from USB interface to MAX5422 |
+| J1 (9-10) | Installed* | Connects CS from USB interface to MAX5422 |
+| J1 (9-10) | Not installed | Disconnect CS from USB interface to MAX5422 |
+| J1 (11-12) | Not installed | Shunt not required |
+| J2 (1-2) | Not installed | Do not install shunts on these pins. Shunts will short the power and signal lines to ground. |
+| J2 (3-4) | Not installed | Do not install shunts on these pins. Shunts will short the power and signal lines to ground. |
+| J2 (5-6) | Not installed | Do not install shunts on these pins. Shunts will short the power and signal lines to ground. |
+| J2 (7-8) | Not installed | Do not install shunts on these pins. Shunts will short the power and signal lines to ground. |
+| J2 (9-10) | Not installed | Do not install shunts on these pins. Shunts will short the power and signal lines to ground. |
+| J2 (11-12) | Not installed | Shunt not required |
 
 *Default position.
 
@@ -348,15 +348,15 @@ The  MAX5422  EV  kit  can  also  evaluate  the MAX5423ETA or the MAX5424ETA. Re
 
 ## Table 4. JU2 and JU3 Jumper Functions (L Signal and GND)
 
-| SHUNT POSITION   | SHUNT POSITION   |                   | L PAD            | MAX5422 FUNCTION                        |
-|------------------|------------------|-------------------|------------------|-----------------------------------------|
-| JU2              | JU3              |                   |                  |                                         |
-| Not installed*   | Not installed*   | Not connected     | Not connected    | Potentiometer open ends                 |
-| Not installed*   | Installed        | Not connected     | Connected to GND | Potentiometer with ground reference     |
-| 1-2              | Not installed    | Connected to VDD  | Not connected    | Voltage-divider open end                |
-| 1-2              | Installed        | Connected to VDD  | Connected to GND | Voltage-divider with ground reference   |
-| 2-3**            | Not installed    | Connected to Wpad | Not connected    | Variable resistor open ends             |
-| 2-3**            | Installed        | Connected to Wpad | Connected to GND | Variable resistor with ground reference |
+| SHUNT POSITION | SHUNT POSITION |  | L PAD | MAX5422 FUNCTION |
+| - | - | - | - | - |
+| JU2 | JU3 |  |  |  |
+| Not installed* | Not installed* | Not connected | Not connected | Potentiometer open ends |
+| Not installed* | Installed | Not connected | Connected to GND | Potentiometer with ground reference |
+| 1-2 | Not installed | Connected to VDD | Not connected | Voltage-divider open end |
+| 1-2 | Installed | Connected to VDD | Connected to GND | Voltage-divider with ground reference |
+| 2-3** | Not installed | Connected to Wpad | Not connected | Variable resistor open ends |
+| 2-3** | Installed | Connected to Wpad | Connected to GND | Variable resistor with ground reference |
 
 <!-- image -->
 

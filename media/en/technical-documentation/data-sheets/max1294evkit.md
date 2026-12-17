@@ -9,20 +9,20 @@ The MAX1294 EV kit may also be used to evaluate the MAX1295. Request a free samp
 
 ## Component List
 
-| DESIGNATION                            |   QTY | DESCRIPTION                                     |
-|----------------------------------------|-------|-------------------------------------------------|
-| C1, C3                                 |     2 | 4.7µF, 10V tantalum capacitors AVX TAJB475M010R |
-| C2, C6-C12                             |     8 | 0.1µF ceramic capacitors                        |
-| C4, C5                                 |     2 | 0.01µF ceramic capacitors                       |
-| INT , RD , WR , CLK, CS , COM, CH0-CH5 |    12 | BNC connectors                                  |
-| J1                                     |     1 | 40-pin header                                   |
-| JU1, JU2                               |     2 | 2-pin headers                                   |
-| R1, R2                                 |     2 | 47k Ω , 9-resistor, 10-pin SIPs                 |
-| R4-R14                                 |    11 | 51 Ω ±5% resistors                              |
-| U1                                     |     1 | MAX1294BCEI                                     |
-| None                                   |     2 | Shunts                                          |
-| None                                   |     1 | MAX1294 printed circuit board                   |
-| None                                   |     1 | MAX1294 data sheet                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 4.7µF, 10V tantalum capacitors AVX TAJB475M010R |
+| C2, C6-C12 | 8 | 0.1µF ceramic capacitors |
+| C4, C5 | 2 | 0.01µF ceramic capacitors |
+| INT , RD , WR , CLK, CS , COM, CH0-CH5 | 12 | BNC connectors |
+| J1 | 1 | 40-pin header |
+| JU1, JU2 | 2 | 2-pin headers |
+| R1, R2 | 2 | 47k Ω , 9-resistor, 10-pin SIPs |
+| R4-R14 | 11 | 51 Ω ±5% resistors |
+| U1 | 1 | MAX1294BCEI |
+| None | 2 | Shunts |
+| None | 1 | MAX1294 printed circuit board |
+| None | 1 | MAX1294 data sheet |
 
 <!-- image -->
 
@@ -40,9 +40,9 @@ The MAX1294 EV kit may also be used to evaluate the MAX1295. Request a free samp
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX1294EVKIT | 0°C to +70°C  | 28 QSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1294EVKIT | 0°C to +70°C | 28 QSOP |
 
 ## Quick Start
 
@@ -90,36 +90,36 @@ The MAX1294 evaluation board uses two separate ground planes to reduce noise. Al
 
 ## Table 1. Jumper Functions
 
-| SHUNT LOCATION   | SHDN PIN   | MAX1294 OUTPUT                       |
-|------------------|------------|--------------------------------------|
-| JU1              | Open       | REFADJ pin open or driven externally |
-| JU1              | Shorted    | REFADJ pin shorted to VDD*           |
-| JU2              | Open       | COM pin open or driven exter- nally  |
-| JU2              | Shorted    | COM pin shorted to AGND              |
+| SHUNT LOCATION | SHDN PIN | MAX1294 OUTPUT |
+| - | - | - |
+| JU1 | Open | REFADJ pin open or driven externally |
+| JU1 | Shorted | REFADJ pin shorted to VDD* |
+| JU2 | Open | COM pin open or driven exter- nally |
+| JU2 | Shorted | COM pin shorted to AGND |
 
 Table 2. 40-Pin Header (J1) Signals
 
-| PIN                                                                       | SIGNAL   |
-|---------------------------------------------------------------------------|----------|
-| 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39 | GND      |
-| 2                                                                         | D0       |
-| 4                                                                         | D1       |
-| 6                                                                         | D2       |
-| 8                                                                         | D3       |
-| 10                                                                        | D4       |
-| 12                                                                        | D5       |
-| 14                                                                        | D6       |
-| 16                                                                        | D7       |
-| 18                                                                        | D8       |
-| 20                                                                        | D9       |
-| 22                                                                        | D10      |
-| 24                                                                        | D11      |
-| 26                                                                        | INT      |
-| 28                                                                        | RD       |
-| 30                                                                        | WR       |
-| 32                                                                        | CLK      |
-| 34                                                                        | CS       |
-| 36, 38, 40                                                                | N.C.     |
+| PIN | SIGNAL |
+| - | - |
+| 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39 | GND |
+| 2 | D0 |
+| 4 | D1 |
+| 6 | D2 |
+| 8 | D3 |
+| 10 | D4 |
+| 12 | D5 |
+| 14 | D6 |
+| 16 | D7 |
+| 18 | D8 |
+| 20 | D9 |
+| 22 | D10 |
+| 24 | D11 |
+| 26 | INT |
+| 28 | RD |
+| 30 | WR |
+| 32 | CLK |
+| 34 | CS |
+| 36, 38, 40 | N.C. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

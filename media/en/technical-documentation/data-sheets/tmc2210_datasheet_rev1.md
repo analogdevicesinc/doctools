@@ -72,135 +72,135 @@ Ordering Information appears at end of data sheet.
 
 ## 36V 2A RMS + Standalone Integrated S/D Stepper Driver
 
-| TABLE OF CONTENTS                                                                | TABLE OF CONTENTS   |
-|----------------------------------------------------------------------------------|---------------------|
-| General Description. . . . . . . . . . . . . . . . . . . . . . . . . . . .       | . . 1               |
-| Applications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 1               |
-| Benefits and Features . . . . . . . . . . . . . . . . . . . . . . . . . .        | . . 1               |
-| Simplified Block Diagram . . . . . . . . . . . . . . . . . . . . . . .           | . . 2               |
-| Absolute Maximum Ratings. . . . . . . . . . . . . . . . . . . . . .              | . . 7               |
-| Package Information . . . . . . . . . . . . . . . . . . . . . . . . . . .        | . . 7               |
-| TQFN32 5mm x 5mm. . . . . . . . . . . . . . . . . . . . . . . .                  | . . 7               |
-| TSSOP38 9.7mm x 4.4mm EP. . . . . . . . . . . . . . . . .                        | . . 7               |
-| Electrical Characteristics . . . . . . . . . . . . . . . . . . . . . . .         | . . 7               |
-| Pin Configurations . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     | . 11                |
-| TMC2210 TQFN Pin Configuration . . . . . . . . . . . . .                         | . 11                |
-| TMC2210 TSSOP Pin Configuration . . . . . . . . . . . .                          | . 11                |
-| Pin Description . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    | . 12                |
-| Functional Diagrams . . . . . . . . . . . . . . . . . . . . . . . . . . .        | . 14                |
-| TMC2210 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        | . 14                |
-| Detailed Description . . . . . . . . . . . . . . . . . . . . . . . . . . .       | . 15                |
-| Pin-Configurable Step and Direction Driver . . . . . . .                         | . 15                |
-| Step/Direction Interface . . . . . . . . . . . . . . . . . . . . . .             | . 16                |
-| Timing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         | . 16                |
-| MicroPlyer Step Interpolator and Standstill Detection.                           | . 17                |
-| Pin Configuration Options . . . . . . . . . . . . . . . . . . . .                | . 18                |
-| StealthChop2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         | . 19                |
-| SpreadCycle. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         | . 19                |
-| Integrated Current Sense. . . . . . . . . . . . . . . . . . . . .                | . 21                |
-| Setting the Full Scale Current Range . . . . . . . . .                           | . 21                |
-| Diagnostic Outputs. . . . . . . . . . . . . . . . . . . . . . . . . .            | . 22                |
-| External Reset, Sleep Mode, and Bridge Three State                               | . 23                |
-| Protections and Driver Diagnostics . . . . . . . . . . . . .                     | . 23                |
-| Overcurrent Protection . . . . . . . . . . . . . . . . . . . .                   | . 23                |
-| Thermal Protection and Shutdown . . . . . . . . . . .                            | . 24                |
-| Overvoltage Protection and Pin OV . . . . . . . . . .                            | . 24                |
-| Short to GND Protection . . . . . . . . . . . . . . . . . . .                    | . 25                |
-| Undervoltage Lockout Protection . . . . . . . . . . . .                          | . 25                |
-| ESD Protections . . . . . . . . . . . . . . . . . . . . . . . . .                | . 25                |
-| Typical Application Circuits . . . . . . . . . . . . . . . . . . . . . .         | . 26                |
-| Standard Application Circuit . . . . . . . . . . . . . . . . . . .               | . 26 26             |
-| High Motor Current. . . . . . . . . . . . . . . . . . . . . . . . . .            | .                   |
-| Driver Protection and EME Circuitry. . . . . . . . . . . . .                     | . 26                |
-| Ordering Information . . . . . . . . . . . . . . . . . . . . . . . . . . .       | . 28                |
+| TABLE OF CONTENTS | TABLE OF CONTENTS |
+| - | - |
+| General Description. . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 1 |
+| Applications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 1 |
+| Benefits and Features . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 1 |
+| Simplified Block Diagram . . . . . . . . . . . . . . . . . . . . . . . | . . 2 |
+| Absolute Maximum Ratings. . . . . . . . . . . . . . . . . . . . . . | . . 7 |
+| Package Information . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 7 |
+| TQFN32 5mm x 5mm. . . . . . . . . . . . . . . . . . . . . . . . | . . 7 |
+| TSSOP38 9.7mm x 4.4mm EP. . . . . . . . . . . . . . . . . | . . 7 |
+| Electrical Characteristics . . . . . . . . . . . . . . . . . . . . . . . | . . 7 |
+| Pin Configurations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 11 |
+| TMC2210 TQFN Pin Configuration . . . . . . . . . . . . . | . 11 |
+| TMC2210 TSSOP Pin Configuration . . . . . . . . . . . . | . 11 |
+| Pin Description . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 12 |
+| Functional Diagrams . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 14 |
+| TMC2210 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 14 |
+| Detailed Description . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 15 |
+| Pin-Configurable Step and Direction Driver . . . . . . . | . 15 |
+| Step/Direction Interface . . . . . . . . . . . . . . . . . . . . . . | . 16 |
+| Timing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 16 |
+| MicroPlyer Step Interpolator and Standstill Detection. | . 17 |
+| Pin Configuration Options . . . . . . . . . . . . . . . . . . . . | . 18 |
+| StealthChop2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 19 |
+| SpreadCycle. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 19 |
+| Integrated Current Sense. . . . . . . . . . . . . . . . . . . . . | . 21 |
+| Setting the Full Scale Current Range . . . . . . . . . | . 21 |
+| Diagnostic Outputs. . . . . . . . . . . . . . . . . . . . . . . . . . | . 22 |
+| External Reset, Sleep Mode, and Bridge Three State | . 23 |
+| Protections and Driver Diagnostics . . . . . . . . . . . . . | . 23 |
+| Overcurrent Protection . . . . . . . . . . . . . . . . . . . . | . 23 |
+| Thermal Protection and Shutdown . . . . . . . . . . . | . 24 |
+| Overvoltage Protection and Pin OV . . . . . . . . . . | . 24 |
+| Short to GND Protection . . . . . . . . . . . . . . . . . . . | . 25 |
+| Undervoltage Lockout Protection . . . . . . . . . . . . | . 25 |
+| ESD Protections . . . . . . . . . . . . . . . . . . . . . . . . . | . 25 |
+| Typical Application Circuits . . . . . . . . . . . . . . . . . . . . . . | . 26 |
+| Standard Application Circuit . . . . . . . . . . . . . . . . . . . | . 26 26 |
+| High Motor Current. . . . . . . . . . . . . . . . . . . . . . . . . . | . |
+| Driver Protection and EME Circuitry. . . . . . . . . . . . . | . 26 |
+| Ordering Information . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 28 |
 
-| TABLE OF CONTENTS (CONTINUED)   |   TABLE OF CONTENTS (CONTINUED) |
-|---------------------------------|---------------------------------|
-| Revision History                |                              29 |
+| TABLE OF CONTENTS (CONTINUED) | TABLE OF CONTENTS (CONTINUED) |
+| - | - |
+| Revision History | 29 |
 
 TMC2210
 
 ## 36V 2A RMS + Standalone Integrated S/D Stepper Driver
 
-| LIST OF FIGURES                                                                                                                         |   LIST OF FIGURES |
-|-----------------------------------------------------------------------------------------------------------------------------------------|-------------------|
-| Figure 1. Block Diagram . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |                14 |
-| Figure 2. Block Diagram with Typical External Components . . . . . . . . . . . . . . . . . . . . . . . . . . . .                        |                16 |
-| Figure 3. STEP/DIR Signal Timing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        |                17 |
-| Figure 4. STEP/DIR Signal Internal Input Filter Structure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                 |                17 |
-| Figure 5. MicroPlyer Microstep Interpolation with Rising STEP Frequency (Example: 16 to 256)                                            |                18 |
-| Figure 6. SpreadCycle Chopper Decay Phases . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                  |                20 |
-| Figure 7. Phase Current Profile During one SpreadCycle Chopper Cycle . . . . . . . . . . . . . . . . . .                                |                20 |
-| Figure 8. Diagnostic Outputs INDEX and ERROR . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                    |                22 |
-| Figure 9. Index Signal Pulse at Positive Zero Transition of the Coil B Microstep Wave . . . . . . . .                                   |                23 |
-| Figure 10. Brake Chopper Circuit Example. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .             |                25 |
-| Figure 11. Standard Application Circuit. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        |                26 |
-| Figure 12. Simple ESD Enhancement. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            |                27 |
-| Figure 13. Extended Motor Output Protection. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              |                28 |
+| LIST OF FIGURES | LIST OF FIGURES |
+| - | - |
+| Figure 1. Block Diagram . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 14 |
+| Figure 2. Block Diagram with Typical External Components . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 16 |
+| Figure 3. STEP/DIR Signal Timing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 17 |
+| Figure 4. STEP/DIR Signal Internal Input Filter Structure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 17 |
+| Figure 5. MicroPlyer Microstep Interpolation with Rising STEP Frequency (Example: 16 to 256) | 18 |
+| Figure 6. SpreadCycle Chopper Decay Phases . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 20 |
+| Figure 7. Phase Current Profile During one SpreadCycle Chopper Cycle . . . . . . . . . . . . . . . . . . | 20 |
+| Figure 8. Diagnostic Outputs INDEX and ERROR . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 22 |
+| Figure 9. Index Signal Pulse at Positive Zero Transition of the Coil B Microstep Wave . . . . . . . . | 23 |
+| Figure 10. Brake Chopper Circuit Example. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 25 |
+| Figure 11. Standard Application Circuit. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 26 |
+| Figure 12. Simple ESD Enhancement. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 27 |
+| Figure 13. Extended Motor Output Protection. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 28 |
 
 ## 36V 2A RMS + Standalone Integrated S/D Stepper Driver
 
-| LIST OF TABLES                                                                                                                                                     |   LIST OF TABLES |
-|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|
-| Table 1. TMC2210 Advanced Features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       |               15 |
-| Table 2. Microstep Resolution Configuration for the Step Input . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .               |               18 |
-| Table 3. Run Current (IRUN) Configuration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      |               18 |
-| Table 4. Digital Current Scale Configuration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   |               18 |
-| Table 5. Chopper Mode Selection. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |               19 |
-| Table 6. Hold Current (IHOLD) Reduction Configuration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              |               19 |
-| Table 7. StealthChop2 PWM Frequency. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       |               19 |
-| Table 8. SpreadCycle Parameters . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  |               21 |
-| Table 9. I FS Full Scale Current Range Settings (Example for R REF = 12KΩ) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                         |               21 |
-| Table 10. IFS Full Scale RMS Current in Ampere (A RMS) based on CFG2/CFG3 Pin Settings and different R . .                                                         |               21 |
+| LIST OF TABLES | LIST OF TABLES |
+| - | - |
+| Table 1. TMC2210 Advanced Features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 15 |
+| Table 2. Microstep Resolution Configuration for the Step Input . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 18 |
+| Table 3. Run Current (IRUN) Configuration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 18 |
+| Table 4. Digital Current Scale Configuration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 18 |
+| Table 5. Chopper Mode Selection. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 19 |
+| Table 6. Hold Current (IHOLD) Reduction Configuration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 19 |
+| Table 7. StealthChop2 PWM Frequency. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 19 |
+| Table 8. SpreadCycle Parameters . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 21 |
+| Table 9. I FS Full Scale Current Range Settings (Example for R REF = 12KΩ) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 21 |
+| Table 10. IFS Full Scale RMS Current in Ampere (A RMS) based on CFG2/CFG3 Pin Settings and different R . . | 21 |
 
 ## 36V 2A RMS + Standalone Integrated S/D Stepper Driver
 
 ## Absolute Maximum Ratings
 
-| V S to GND................................................................ -0.3V to 41V   |
-|-------------------------------------------------------------------------------------------|
-| V DD1V8 to GND...............................-0.3V to min (2.2, V S + 0.3)V               |
-| AGND to GND....................................................... -0.3V to +0.3V         |
-| OUT1A, OUT2A, OUT1B, OUT2B...................-0.3V to V S + 0.3V                          |
-| V CP to GND.................................. V S - 0.3V to min (44, V S + 6)V            |
-| CPO to GND................................. V S - 0.3V to min (44, V S + 6)V              |
-| CPI to GND.......................................-0.3V to min (41, V S + 0.3)V            |
-| SLEEPN to GND.............................................-0.3V to V S + 0.3V             |
+| V S to GND................................................................ -0.3V to 41V |
+| - |
+| V DD1V8 to GND...............................-0.3V to min (2.2, V S + 0.3)V |
+| AGND to GND....................................................... -0.3V to +0.3V |
+| OUT1A, OUT2A, OUT1B, OUT2B...................-0.3V to V S + 0.3V |
+| V CP to GND.................................. V S - 0.3V to min (44, V S + 6)V |
+| CPO to GND................................. V S - 0.3V to min (44, V S + 6)V |
+| CPI to GND.......................................-0.3V to min (41, V S + 0.3)V |
+| SLEEPN to GND.............................................-0.3V to V S + 0.3V |
 
-| IREF to GND........................... -0.3V to min (2.2, V DD1V8 + 0.3)V               |
-|-----------------------------------------------------------------------------------------|
-| V CC_IO to GND........................................................ -0.3V to 5.5V    |
-| Logic Input/Output Voltage to GND.........-0.3V to V CC_IO + 0.3V                       |
+| IREF to GND........................... -0.3V to min (2.2, V DD1V8 + 0.3)V |
+| - |
+| V CC_IO to GND........................................................ -0.3V to 5.5V |
+| Logic Input/Output Voltage to GND.........-0.3V to V CC_IO + 0.3V |
 | OV to GND.................................................................. -0.3V to 6V |
-| Operating Temperature Range.............................-40°C to 125°C                  |
-| Junction Temperature.......................................................+165°C       |
-| Storage Temperature Range..............................-65°C to +150°C                  |
-| Soldering Temperature (reflow) ........................................+260°C           |
+| Operating Temperature Range.............................-40°C to 125°C |
+| Junction Temperature.......................................................+165°C |
+| Storage Temperature Range..............................-65°C to +150°C |
+| Soldering Temperature (reflow) ........................................+260°C |
 
 ## Package Information
 
 ## TQFN32 5mm x 5mm
 
-| Package Code                            | T3255+5C                                |
-|-----------------------------------------|-----------------------------------------|
-| Outline Number                          | 21-0140                                 |
-| Land Pattern Number                     | 90-0013                                 |
+| Package Code | T3255+5C |
+| - | - |
+| Outline Number | 21-0140 |
+| Land Pattern Number | 90-0013 |
 | Thermal Resistance, Single-Layer Board: | Thermal Resistance, Single-Layer Board: |
-| Junction to Ambient (θ JA )             | 47°C/W                                  |
-| Junction to Case (θ JC )                | 1.7°C/W                                 |
-| Thermal Resistance, Four-Layer Board:   | Thermal Resistance, Four-Layer Board:   |
-| Junction to Ambient (θ JA )             | 29°C/W                                  |
-| Junction to Case (θ JC )                | 1.7°C/W                                 |
+| Junction to Ambient (θ JA ) | 47°C/W |
+| Junction to Case (θ JC ) | 1.7°C/W |
+| Thermal Resistance, Four-Layer Board: | Thermal Resistance, Four-Layer Board: |
+| Junction to Ambient (θ JA ) | 29°C/W |
+| Junction to Case (θ JC ) | 1.7°C/W |
 
 ## TSSOP38 9.7mm x 4.4mm EP
 
-| Package Code                          | U38E+3C                               |
-|---------------------------------------|---------------------------------------|
-| Outline Number                        | 21-0714                               |
-| Land Pattern Number                   | 90-0435                               |
+| Package Code | U38E+3C |
+| - | - |
+| Outline Number | 21-0714 |
+| Land Pattern Number | 90-0435 |
 | Thermal Resistance, Four-Layer Board: | Thermal Resistance, Four-Layer Board: |
-| Junction to Ambient (θ JA )           | 25°C/W                                |
-| Junction to Case (θ JC )              | 1°C/W                                 |
+| Junction to Ambient (θ JA ) | 25°C/W |
+| Junction to Case (θ JC ) | 1°C/W |
 
 For the latest package outline information and land patterns (footprints), go to www.maximintegrated.com/packages . Note that a '+', '#', or '-' in the package code indicates RoHS status only. Package drawings may show a different suffix character, but the drawing pertains to the package regardless of RoHS status.
 
@@ -210,11 +210,11 @@ Package thermal resistances were obtained using the method described in JEDEC sp
 
 (V S  = 4.5V to 36V, R REF  = from 12kΩ to 24kΩ , Typical values assume T A  = 25ºC and V S  = 24V, Limits are 100% tested at T A  = +25°C. Limits over the operating temperature range and relevant supply voltage range are guaranteed by design and characterization.)
 
-| PARAMETER                      | SYMBOL       | CONDITIONS    | MIN          | TYP          | MAX          | UNITS        |
-|--------------------------------|--------------|---------------|--------------|--------------|--------------|--------------|
-| POWER SUPPLY                   | POWER SUPPLY | POWER SUPPLY  | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY |
-| Supply Voltage Range           | S            | V             | 4.5          |              | 36           | V            |
-| Sleep Mode Current Consumption | I VS         | V(SLEEPN) = 0 |              | 4            | 18           | μA           |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY |
+| Supply Voltage Range | S | V | 4.5 |  | 36 | V |
+| Sleep Mode Current Consumption | I VS | V(SLEEPN) = 0 |  | 4 | 18 | μA |
 
 ## 36V 2A RMS + Standalone Integrated S/D Stepper Driver
 
@@ -222,34 +222,34 @@ Package thermal resistances were obtained using the method described in JEDEC sp
 
 (V S  = 4.5V to 36V, R REF  = from 12kΩ to 24kΩ , Typical values assume T A  = 25ºC and V S  = 24V, Limits are 100% tested at T A  = +25°C. Limits over the operating temperature range and relevant supply voltage range are guaranteed by design and characterization.)
 
-| PARAMETER                                    | SYMBOL                     | CONDITIONS                                | MIN                        | TYP                        | MAX                        | UNITS                      |
-|----------------------------------------------|----------------------------|-------------------------------------------|----------------------------|----------------------------|----------------------------|----------------------------|
-| Quiescent Current Consumption                | I VS                       | V(SLEEPN) = 1, V(DRV_ENN) = 1             |                            | 3.5                        | 5                          | mA                         |
-| 1.8V Regulator Output Voltage                | V VDD                      | V S = 4.5V                                |                            | 1.8                        |                            | V                          |
-| V DD Current Limit                           | IV18 LIM                   |                                           | 20                         |                            |                            | mA                         |
-| Charge Pump Voltage                          | V CP                       |                                           |                            | V S + 2.7                  |                            | V                          |
-| Logic I/O Supply Voltage Range               | V CC_IO                    |                                           | 2.2                        |                            | 5.5                        | V                          |
-| Sleep Mode Current Consumption               | I VCC_IO                   | V(SLEEPN) = 0                             |                            | 5                          | 10                         | μA                         |
-| Quiescent Current Consumption                | I VCC_IO                   | V(SLEEPN) = 1                             |                            | 35                         | 60                         | μA                         |
-| LOGIC LEVEL INPUTS-OUTPUTS                   | LOGIC LEVEL INPUTS-OUTPUTS | LOGIC LEVEL INPUTS-OUTPUTS                | LOGIC LEVEL INPUTS-OUTPUTS | LOGIC LEVEL INPUTS-OUTPUTS | LOGIC LEVEL INPUTS-OUTPUTS | LOGIC LEVEL INPUTS-OUTPUTS |
-| Input Voltage Level - High                   | V IH                       |                                           | 0.7 x V CC_IO              |                            |                            | V                          |
-| Input Voltage Level - Low                    | V IL                       |                                           |                            |                            | 0.3 x V CC_IO              | V                          |
-| Input Hysteresis                             | V HYS                      |                                           |                            | 0.15 x V CC_IO             |                            | V                          |
-| Internal Pullup/Pulldown Resistance          | R PULL                     | to GND or to V CC_IO                      | 60                         | 100                        | 140                        | kΩ                         |
-| Input Leakage                                | In Leak                    | Inputs without pullup/pulldown resistance | -1                         |                            | +1                         | μA                         |
-| Output Logic-Low Voltage                     | V OL                       | I LOAD = 5mA                              |                            |                            | 0.4                        | V                          |
-| Push-Pull Output Logic- High Voltage         | V OH                       | I LOAD = 5mA                              | V CC_IO - 400mV            |                            |                            |                            |
-| Open-Drain Output Logic High Leakage Current | I OH                       | V(PIN) = 5.5V                             | -1                         |                            | +1                         | μA                         |
-| SLEEPN Voltage Level High                    | VIH SLEEPN                 |                                           | 0.9                        |                            |                            | V                          |
-| SLEEPN Voltage Level Low                     | VIL SLEEPN                 |                                           |                            |                            | 0.6                        | V                          |
-| SLEEPN Pulldown Input Resistance             | RPD SLEEPN                 |                                           | 0.8                        | 1.5                        |                            | MΩ                         |
-| OUTPUT SPECIFICATIONS                        | OUTPUT SPECIFICATIONS      | OUTPUT SPECIFICATIONS                     | OUTPUT SPECIFICATIONS      | OUTPUT SPECIFICATIONS      | OUTPUT SPECIFICATIONS      | OUTPUT SPECIFICATIONS      |
-| Output ON-Resistance Low Side                | RON LS                     | CFG3/CFG2 = 10                            |                            | 0.11                       | 0.2                        | Ω                          |
-| Output ON-Resistance Low Side                | RON LS                     | CFG3/CFG2 = 01                            |                            | 0.15                       | 0.28                       | Ω                          |
-| Output ON-Resistance Low Side                | RON LS                     | CFG3/CFG2 = 00                            |                            | 0.28                       | 0.54                       | Ω                          |
-| Output ON-Resistance High Side               | RON HS                     |                                           |                            | 0.12                       | 0.22                       | Ω                          |
-| Output Leakage                               | I LEAK                     |                                           | -5                         |                            | +5                         | μA                         |
-| Output Slew Rate                             | SR                         |                                           |                            | 400                        |                            | V/μs                       |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Quiescent Current Consumption | I VS | V(SLEEPN) = 1, V(DRV_ENN) = 1 |  | 3.5 | 5 | mA |
+| 1.8V Regulator Output Voltage | V VDD | V S = 4.5V |  | 1.8 |  | V |
+| V DD Current Limit | IV18 LIM |  | 20 |  |  | mA |
+| Charge Pump Voltage | V CP |  |  | V S + 2.7 |  | V |
+| Logic I/O Supply Voltage Range | V CC_IO |  | 2.2 |  | 5.5 | V |
+| Sleep Mode Current Consumption | I VCC_IO | V(SLEEPN) = 0 |  | 5 | 10 | μA |
+| Quiescent Current Consumption | I VCC_IO | V(SLEEPN) = 1 |  | 35 | 60 | μA |
+| LOGIC LEVEL INPUTS-OUTPUTS | LOGIC LEVEL INPUTS-OUTPUTS | LOGIC LEVEL INPUTS-OUTPUTS | LOGIC LEVEL INPUTS-OUTPUTS | LOGIC LEVEL INPUTS-OUTPUTS | LOGIC LEVEL INPUTS-OUTPUTS | LOGIC LEVEL INPUTS-OUTPUTS |
+| Input Voltage Level - High | V IH |  | 0.7 x V CC_IO |  |  | V |
+| Input Voltage Level - Low | V IL |  |  |  | 0.3 x V CC_IO | V |
+| Input Hysteresis | V HYS |  |  | 0.15 x V CC_IO |  | V |
+| Internal Pullup/Pulldown Resistance | R PULL | to GND or to V CC_IO | 60 | 100 | 140 | kΩ |
+| Input Leakage | In Leak | Inputs without pullup/pulldown resistance | -1 |  | +1 | μA |
+| Output Logic-Low Voltage | V OL | I LOAD = 5mA |  |  | 0.4 | V |
+| Push-Pull Output Logic- High Voltage | V OH | I LOAD = 5mA | V CC_IO - 400mV |  |  |  |
+| Open-Drain Output Logic High Leakage Current | I OH | V(PIN) = 5.5V | -1 |  | +1 | μA |
+| SLEEPN Voltage Level High | VIH SLEEPN |  | 0.9 |  |  | V |
+| SLEEPN Voltage Level Low | VIL SLEEPN |  |  |  | 0.6 | V |
+| SLEEPN Pulldown Input Resistance | RPD SLEEPN |  | 0.8 | 1.5 |  | MΩ |
+| OUTPUT SPECIFICATIONS | OUTPUT SPECIFICATIONS | OUTPUT SPECIFICATIONS | OUTPUT SPECIFICATIONS | OUTPUT SPECIFICATIONS | OUTPUT SPECIFICATIONS | OUTPUT SPECIFICATIONS |
+| Output ON-Resistance Low Side | RON LS | CFG3/CFG2 = 10 |  | 0.11 | 0.2 | Ω |
+| Output ON-Resistance Low Side | RON LS | CFG3/CFG2 = 01 |  | 0.15 | 0.28 | Ω |
+| Output ON-Resistance Low Side | RON LS | CFG3/CFG2 = 00 |  | 0.28 | 0.54 | Ω |
+| Output ON-Resistance High Side | RON HS |  |  | 0.12 | 0.22 | Ω |
+| Output Leakage | I LEAK |  | -5 |  | +5 | μA |
+| Output Slew Rate | SR |  |  | 400 |  | V/μs |
 
 ## 36V 2A RMS + Standalone Integrated S/D Stepper Driver
 
@@ -257,36 +257,36 @@ Package thermal resistances were obtained using the method described in JEDEC sp
 
 (V S  = 4.5V to 36V, R REF  = from 12kΩ to 24kΩ , Typical values assume T A  = 25ºC and V S  = 24V, Limits are 100% tested at T A  = +25°C. Limits over the operating temperature range and relevant supply voltage range are guaranteed by design and characterization.)
 
-| PARAMETER                                 | SYMBOL              | CONDITIONS                                               | MIN                 | TYP                 | MAX                 | UNITS               |
-|-------------------------------------------|---------------------|----------------------------------------------------------|---------------------|---------------------|---------------------|---------------------|
-| PROTECTION CIRCUITS                       | PROTECTION CIRCUITS | PROTECTION CIRCUITS                                      | PROTECTION CIRCUITS | PROTECTION CIRCUITS | PROTECTION CIRCUITS | PROTECTION CIRCUITS |
-| Overcurrent Protection Threshold          | OCP                 | CFG3/CFG2 = 10                                           | 5.0                 |                     |                     | A                   |
-|                                           | OCP                 | CFG3/CFG2 = 01                                           | 3.33                |                     |                     | A                   |
-|                                           | OCP                 | CFG3/CFG2 = 00                                           | 1.67                |                     |                     | A                   |
-| Overcurrent Protection Blanking Time      | T OCP               |                                                          | 0.9                 | 1.5                 | 2.3                 | μs                  |
-| UVLO Threshold on V S                     | UVLO                | V S falling                                              | 3.75                | 3.9                 | 4.05                | V                   |
-| UVLO Threshold on V S Hysteris            | UVLOHYS             |                                                          |                     | 0.12                |                     | V                   |
-| UVLO Threshold on V CC_IO                 | UVLO                | V CC_IO falling                                          | 0.9                 | 1.5                 | 1.95                |                     |
-| V CC_IO UVLO Hysteresis                   | UVLOVCCH            |                                                          |                     | 100                 |                     | mV                  |
-| Thermal Protection Threshold Temperature  | TSD                 |                                                          |                     | 165                 |                     | °C                  |
-| Thermal Protection Temperature Hysteresis |                     |                                                          |                     | 20                  |                     | °C                  |
-| CURRENT REGULATION                        | CURRENT REGULATION  | CURRENT REGULATION                                       | CURRENT REGULATION  | CURRENT REGULATION  | CURRENT REGULATION  | CURRENT REGULATION  |
-| IREF Pin Resistor Range                   | R REF               |                                                          | 12                  |                     | 60                  | kΩ                  |
-| IREF Output Voltage                       | V REF               |                                                          | 0.882               | 0.9                 | 0.918               | V                   |
-| Full-Scale Current Constant               | KIFS                | IFS = 1A                                                 |                     | 11.75               |                     | A x kΩ              |
-| Full-Scale Current Constant               | KIFS                | IFS = 2A                                                 |                     | 24                  |                     | A x kΩ              |
-| Full-Scale Current Constant               | KIFS                | IFS = 3A                                                 |                     | 36                  |                     | A x kΩ              |
-| Regulation Accuracy                       | DITRIP1             | Output current from 7% to 100% FS, R REF = 12kΩ          | -5                  |                     | +5                  | %                   |
-| FUNCTIONAL TIMINGS                        | FUNCTIONAL TIMINGS  | FUNCTIONAL TIMINGS                                       | FUNCTIONAL TIMINGS  | FUNCTIONAL TIMINGS  | FUNCTIONAL TIMINGS  | FUNCTIONAL TIMINGS  |
-| SLEEP Time                                | t SLEEP             | SLEEPN = 0 to OUT_ three state                           |                     |                     | 50                  | μs                  |
-| Wake-Up Time from Sleep                   | TWAKE               | SLEEPN = 1 to normal operation                           |                     |                     | 2.5                 | ms                  |
-| Enable Time                               | TEN                 | Time from DRV_ENN pin falling edge to driver on          |                     |                     | 1.5                 | μs                  |
-| Disable Time                              | TEN                 | Time from DRV_ENN pin rising edge to driver off          |                     |                     | 6                   | μs                  |
-| CLOCK                                     | CLOCK               | CLOCK                                                    | CLOCK               | CLOCK               | CLOCK               | CLOCK               |
-| Internal Clock Frequency                  | f CLK               | min/max values take temperature coefficient into account | 11.9                | 12.5                | 13.2                | MHz                 |
-| STEP/DIR TIMINGS                          | STEP/DIR TIMINGS    | STEP/DIR TIMINGS                                         | STEP/DIR TIMINGS    | STEP/DIR TIMINGS    | STEP/DIR TIMINGS    | STEP/DIR TIMINGS    |
-| Step Frequency                            | f STEP              |                                                          |                     |                     | f CLK /4            |                     |
-| Fullstep Frequency                        | f FS                |                                                          |                     |                     | f CLK /512          |                     |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| PROTECTION CIRCUITS | PROTECTION CIRCUITS | PROTECTION CIRCUITS | PROTECTION CIRCUITS | PROTECTION CIRCUITS | PROTECTION CIRCUITS | PROTECTION CIRCUITS |
+| Overcurrent Protection Threshold | OCP | CFG3/CFG2 = 10 | 5.0 |  |  | A |
+|  | OCP | CFG3/CFG2 = 01 | 3.33 |  |  | A |
+|  | OCP | CFG3/CFG2 = 00 | 1.67 |  |  | A |
+| Overcurrent Protection Blanking Time | T OCP |  | 0.9 | 1.5 | 2.3 | μs |
+| UVLO Threshold on V S | UVLO | V S falling | 3.75 | 3.9 | 4.05 | V |
+| UVLO Threshold on V S Hysteris | UVLOHYS |  |  | 0.12 |  | V |
+| UVLO Threshold on V CC_IO | UVLO | V CC_IO falling | 0.9 | 1.5 | 1.95 |  |
+| V CC_IO UVLO Hysteresis | UVLOVCCH |  |  | 100 |  | mV |
+| Thermal Protection Threshold Temperature | TSD |  |  | 165 |  | °C |
+| Thermal Protection Temperature Hysteresis |  |  |  | 20 |  | °C |
+| CURRENT REGULATION | CURRENT REGULATION | CURRENT REGULATION | CURRENT REGULATION | CURRENT REGULATION | CURRENT REGULATION | CURRENT REGULATION |
+| IREF Pin Resistor Range | R REF |  | 12 |  | 60 | kΩ |
+| IREF Output Voltage | V REF |  | 0.882 | 0.9 | 0.918 | V |
+| Full-Scale Current Constant | KIFS | IFS = 1A |  | 11.75 |  | A x kΩ |
+| Full-Scale Current Constant | KIFS | IFS = 2A |  | 24 |  | A x kΩ |
+| Full-Scale Current Constant | KIFS | IFS = 3A |  | 36 |  | A x kΩ |
+| Regulation Accuracy | DITRIP1 | Output current from 7% to 100% FS, R REF = 12kΩ | -5 |  | +5 | % |
+| FUNCTIONAL TIMINGS | FUNCTIONAL TIMINGS | FUNCTIONAL TIMINGS | FUNCTIONAL TIMINGS | FUNCTIONAL TIMINGS | FUNCTIONAL TIMINGS | FUNCTIONAL TIMINGS |
+| SLEEP Time | t SLEEP | SLEEPN = 0 to OUT_ three state |  |  | 50 | μs |
+| Wake-Up Time from Sleep | TWAKE | SLEEPN = 1 to normal operation |  |  | 2.5 | ms |
+| Enable Time | TEN | Time from DRV_ENN pin falling edge to driver on |  |  | 1.5 | μs |
+| Disable Time | TEN | Time from DRV_ENN pin rising edge to driver off |  |  | 6 | μs |
+| CLOCK | CLOCK | CLOCK | CLOCK | CLOCK | CLOCK | CLOCK |
+| Internal Clock Frequency | f CLK | min/max values take temperature coefficient into account | 11.9 | 12.5 | 13.2 | MHz |
+| STEP/DIR TIMINGS | STEP/DIR TIMINGS | STEP/DIR TIMINGS | STEP/DIR TIMINGS | STEP/DIR TIMINGS | STEP/DIR TIMINGS | STEP/DIR TIMINGS |
+| Step Frequency | f STEP |  |  |  | f CLK /4 |  |
+| Fullstep Frequency | f FS |  |  |  | f CLK /512 |  |
 
 ## 36V 2A RMS + Standalone Integrated S/D Stepper Driver
 
@@ -294,12 +294,12 @@ Package thermal resistances were obtained using the method described in JEDEC sp
 
 (V S  = 4.5V to 36V, R REF  = from 12kΩ to 24kΩ , Typical values assume T A  = 25ºC and V S  = 24V, Limits are 100% tested at T A  = +25°C. Limits over the operating temperature range and relevant supply voltage range are guaranteed by design and characterization.)
 
-| PARAMETER              | SYMBOL   | MIN        | TYP   | MAX   | UNITS   |
-|------------------------|----------|------------|-------|-------|---------|
-| STEP High Time         | t SH     | t CLK + 20 |       |       | ns      |
-| STEP Low Time          | t SL     | t CLK + 20 |       |       | ns      |
-| DIR to STEP Setup Time | t SU     | 20         |       |       | ns      |
-| DIR to STEP HoldTime   | t H      | 20         |       |       | ns      |
+| PARAMETER | SYMBOL | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - |
+| STEP High Time | t SH | t CLK + 20 |  |  | ns |
+| STEP Low Time | t SL | t CLK + 20 |  |  | ns |
+| DIR to STEP Setup Time | t SU | 20 |  |  | ns |
+| DIR to STEP HoldTime | t H | 20 |  |  | ns |
 
 ## Pin Configurations
 
@@ -313,51 +313,51 @@ Package thermal resistances were obtained using the method described in JEDEC sp
 
 ## Pin Description
 
-| PIN            | PIN        | NAME    |                                                                                                                                                                   | REF     | TYPE                        |
-|----------------|------------|---------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|-----------------------------|
-| TQFN32         | TSSOP38    |         | FUNCTION                                                                                                                                                          | SUPPLY  |                             |
-| 4              | 10         | AGND    | Analog Ground. Connect to ground plane.                                                                                                                           |         | GND                         |
-| -              | 27, 31     | PGND    | Power ground. Connect to ground plane.                                                                                                                            |         | GND                         |
-| 17, 20, 21, 24 | 25, 29, 33 | V S     | Motor supply voltage. Provide filtering capacity near pin with shortest loop to GND plane/exposed pad.                                                            |         | Supply                      |
-| 3              | 9          | V DD1V8 | Output of internal 1.8V regulator. Attach 2.2µF or larger ceramic capacitor to AGND near to pin for best performance.                                             |         | Supply                      |
-| 16             | 23         | V CP    | Charge pump voltage. Tie to V S using 1.0µF capacitor. Connect positive end of capacitor close to V S pin to avoid inductive peaks.                               |         | Analog Output               |
-| 5              | 11         | V CC_IO | Digital IO supply voltage provided from external source to define circuit IO level. Required for proper voltage level settings on output pins.                    | V CC_IO | Analog Input                |
-| 15             | 22         | CPO     | Charge pump capacitor output.                                                                                                                                     |         | Analog Output               |
-| 14             | 20         | CPI     | Charge pump capacitor input. Tie to CPO using 22nF 50V capacitor.                                                                                                 |         | Analog Output               |
-| 31             | 5          | STEP    | STEP input.                                                                                                                                                       | V CC_IO | Digital Input               |
-| 32             | 6          | DIR     | Direction input.                                                                                                                                                  | V CC_IO | Digital Input               |
-| 1              | 7          | IREF    | Analog reference current for current scaling. Provide external resistor to GND.                                                                                   | V CC_IO | Analog Input                |
-| 9              | 15         | DRV_ENN | Enable input. The power stage becomes switched off (all motor outputs floating) when this pin becomes driven to a high level.                                     | V CC_IO | Digital Input (pull up)     |
-| 11             | 17         | ERROR   | Open-drain error output. Use external pullup resistor. In system reset state, this pin is actively pulled low to indicate reset condition to external controller. | V CC_IO | Digital Output (open drain) |
-| 12             | 18         | INDEX   | Open drain index pulse output indicating microstep 0 position of coil B.                                                                                          | V CC_IO | Digital Output (open drain) |
+| PIN | PIN | NAME |  | REF | TYPE |
+| - | - | - | - | - | - |
+| TQFN32 | TSSOP38 |  | FUNCTION | SUPPLY |  |
+| 4 | 10 | AGND | Analog Ground. Connect to ground plane. |  | GND |
+| - | 27, 31 | PGND | Power ground. Connect to ground plane. |  | GND |
+| 17, 20, 21, 24 | 25, 29, 33 | V S | Motor supply voltage. Provide filtering capacity near pin with shortest loop to GND plane/exposed pad. |  | Supply |
+| 3 | 9 | V DD1V8 | Output of internal 1.8V regulator. Attach 2.2µF or larger ceramic capacitor to AGND near to pin for best performance. |  | Supply |
+| 16 | 23 | V CP | Charge pump voltage. Tie to V S using 1.0µF capacitor. Connect positive end of capacitor close to V S pin to avoid inductive peaks. |  | Analog Output |
+| 5 | 11 | V CC_IO | Digital IO supply voltage provided from external source to define circuit IO level. Required for proper voltage level settings on output pins. | V CC_IO | Analog Input |
+| 15 | 22 | CPO | Charge pump capacitor output. |  | Analog Output |
+| 14 | 20 | CPI | Charge pump capacitor input. Tie to CPO using 22nF 50V capacitor. |  | Analog Output |
+| 31 | 5 | STEP | STEP input. | V CC_IO | Digital Input |
+| 32 | 6 | DIR | Direction input. | V CC_IO | Digital Input |
+| 1 | 7 | IREF | Analog reference current for current scaling. Provide external resistor to GND. | V CC_IO | Analog Input |
+| 9 | 15 | DRV_ENN | Enable input. The power stage becomes switched off (all motor outputs floating) when this pin becomes driven to a high level. | V CC_IO | Digital Input (pull up) |
+| 11 | 17 | ERROR | Open-drain error output. Use external pullup resistor. In system reset state, this pin is actively pulled low to indicate reset condition to external controller. | V CC_IO | Digital Output (open drain) |
+| 12 | 18 | INDEX | Open drain index pulse output indicating microstep 0 position of coil B. | V CC_IO | Digital Output (open drain) |
 
 ## Pin Description (continued)
 
-| PIN    | PIN                     | NAME   | FUNCTION                                                                                                                                                                                                                                                                                                                                                                            | REF     | TYPE                      |
-|--------|-------------------------|--------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|---------------------------|
-| TQFN32 | TSSOP38                 |        |                                                                                                                                                                                                                                                                                                                                                                                     | SUPPLY  |                           |
-| 25     | 35                      | SLEEPN | Low active power down input / reset input. Apply a continuous low level to bring the device to sleep mode. SLEEPN has an internal pulldown. If not used connect to V S or V CC_IO (this is a high voltage pin). Once the IC returns from sleep mode/reset the configuration inputs are read and internal registers are set accordingly. Do not toggle while at high motor velocity! | V S     | Analog Input (pull down)  |
-| 19     | 28                      | OUT2B  | Motor coil B output 2                                                                                                                                                                                                                                                                                                                                                               | V S     | Analog Output             |
-| 18     | 26                      | OUT1B  | Motor coil B output 1                                                                                                                                                                                                                                                                                                                                                               | V S     | Analog Output             |
-| 22     | 30                      | OUT2A  | Motor coil A output 2                                                                                                                                                                                                                                                                                                                                                               | V S     | Analog Output             |
-| 23     | 32                      | OUT1A  | Motor coil A output 1                                                                                                                                                                                                                                                                                                                                                               | V S     | Analog Output             |
-| EP     | EP                      | GND    | Exposed die pad. Connect the exposed die pad to a GND plane. Provide as many as possible vias for heat transfer to GND plane. Serves as GND pin for power stage and internal circuitry.                                                                                                                                                                                             |         | GND                       |
-| 2, 30  | 3, 4, 8, 21, 24, 34, 37 | N.C.   | Not connected, keep open or connect to GND for additional cooling                                                                                                                                                                                                                                                                                                                   |         | N.C.                      |
-| 29     | 2                       | CFG0   | Configuration input, see Table 1 to Table 5 for details on the configuration options                                                                                                                                                                                                                                                                                                | V CC_IO | Digital Input             |
-| 28     | 1                       | CFG1   | Configuration input, see Table 1 to Table 5 for details on the configuration options                                                                                                                                                                                                                                                                                                | V CC_IO | Digital Input (pull up)   |
-| 27     | 38                      | CFG2   | Configuration input, see Table 1 to Table 5 for details on the configuration options                                                                                                                                                                                                                                                                                                | V CC_IO | Digital Input (pull up)   |
-| 26     | 36                      | CFG3   | Configuration input, see Table 1 to Table 5 for details on the configuration options                                                                                                                                                                                                                                                                                                | V CC_IO | Digital Input (pull up)   |
-| 7      | 13                      | CFG4   | Configuration input, see Table 1 to Table 5 for details on the configuration options                                                                                                                                                                                                                                                                                                | V CC_IO | Digital Input (pull up)   |
-| 8      | 14                      | CFG5   | Configuration input, see Table 1 to Table 5 for details on the configuration options                                                                                                                                                                                                                                                                                                | V CC_IO | Digital Input (pull up)   |
-| 6      | 12                      | CFG6   | Configuration input, see Table 1 to Table 5 for details on the configuration options                                                                                                                                                                                                                                                                                                | V CC_IO | Digital Input (pull up)   |
-| 10     | 16                      | CFG7   | Configuration input , see Table 1 to Table 5 for details on the configuration options                                                                                                                                                                                                                                                                                               | V CC_IO | Digital Input (pull down) |
+| PIN | PIN | NAME | FUNCTION | REF | TYPE |
+| - | - | - | - | - | - |
+| TQFN32 | TSSOP38 |  |  | SUPPLY |  |
+| 25 | 35 | SLEEPN | Low active power down input / reset input. Apply a continuous low level to bring the device to sleep mode. SLEEPN has an internal pulldown. If not used connect to V S or V CC_IO (this is a high voltage pin). Once the IC returns from sleep mode/reset the configuration inputs are read and internal registers are set accordingly. Do not toggle while at high motor velocity! | V S | Analog Input (pull down) |
+| 19 | 28 | OUT2B | Motor coil B output 2 | V S | Analog Output |
+| 18 | 26 | OUT1B | Motor coil B output 1 | V S | Analog Output |
+| 22 | 30 | OUT2A | Motor coil A output 2 | V S | Analog Output |
+| 23 | 32 | OUT1A | Motor coil A output 1 | V S | Analog Output |
+| EP | EP | GND | Exposed die pad. Connect the exposed die pad to a GND plane. Provide as many as possible vias for heat transfer to GND plane. Serves as GND pin for power stage and internal circuitry. |  | GND |
+| 2, 30 | 3, 4, 8, 21, 24, 34, 37 | N.C. | Not connected, keep open or connect to GND for additional cooling |  | N.C. |
+| 29 | 2 | CFG0 | Configuration input, see Table 1 to Table 5 for details on the configuration options | V CC_IO | Digital Input |
+| 28 | 1 | CFG1 | Configuration input, see Table 1 to Table 5 for details on the configuration options | V CC_IO | Digital Input (pull up) |
+| 27 | 38 | CFG2 | Configuration input, see Table 1 to Table 5 for details on the configuration options | V CC_IO | Digital Input (pull up) |
+| 26 | 36 | CFG3 | Configuration input, see Table 1 to Table 5 for details on the configuration options | V CC_IO | Digital Input (pull up) |
+| 7 | 13 | CFG4 | Configuration input, see Table 1 to Table 5 for details on the configuration options | V CC_IO | Digital Input (pull up) |
+| 8 | 14 | CFG5 | Configuration input, see Table 1 to Table 5 for details on the configuration options | V CC_IO | Digital Input (pull up) |
+| 6 | 12 | CFG6 | Configuration input, see Table 1 to Table 5 for details on the configuration options | V CC_IO | Digital Input (pull up) |
+| 10 | 16 | CFG7 | Configuration input , see Table 1 to Table 5 for details on the configuration options | V CC_IO | Digital Input (pull down) |
 
 ## Pin Description (continued)
 
-| PIN    | PIN     | NAME   | FUNCTION                                                                                                                                                                                                               | REF     | TYPE                        |
-|--------|---------|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|-----------------------------|
-| TQFN32 | TSSOP38 |        |                                                                                                                                                                                                                        | SUPPLY  |                             |
-| 13     | 19      | OV     | Overvoltage indicator output (open drain) with fixed threshold voltage for maximum voltage rating of the device. Attach external MOSFET with load resistor to limit supply voltage. External pullup resistor required. | V CC_IO | Digital Output (open drain) |
+| PIN | PIN | NAME | FUNCTION | REF | TYPE |
+| - | - | - | - | - | - |
+| TQFN32 | TSSOP38 |  |  | SUPPLY |  |
+| 13 | 19 | OV | Overvoltage indicator output (open drain) with fixed threshold voltage for maximum voltage rating of the device. Attach external MOSFET with load resistor to limit supply voltage. External pullup resistor required. | V CC_IO | Digital Output (open drain) |
 
 ## Functional Diagrams
 
@@ -375,10 +375,10 @@ The TMC2210 is a step and direction stepper motor driver with pin-configurable s
 
 Table 1. TMC2210 Advanced Features
 
-| StealthChop2   | No-noise, high-precision chopper algorithm for inaudible motion and standstill of the motor.   |
-|----------------|------------------------------------------------------------------------------------------------|
-| SpreadCycle    | High-precision cycle-by-cycle current control for highest dynamic movements.                   |
-| MicroPlyer     | Microstep interpolator for full 256-microstep smoothness with low-resolution step inputs.      |
+| StealthChop2 | No-noise, high-precision chopper algorithm for inaudible motion and standstill of the motor. |
+| - | - |
+| SpreadCycle | High-precision cycle-by-cycle current control for highest dynamic movements. |
+| MicroPlyer | Microstep interpolator for full 256-microstep smoothness with low-resolution step inputs. |
 
 ## 36V 2A RMS + Standalone Integrated S/D Stepper Driver
 
@@ -432,53 +432,53 @@ The following settings can be adjusted using the CFGx pins:
 
 ## Table 2. Microstep Resolution Configuration for the Step Input
 
-| CFG0/CFG1: CONFIGURATION OF MICROSTEP RESOLUTION FOR STEP INPUT   | CFG0/CFG1: CONFIGURATION OF MICROSTEP RESOLUTION FOR STEP INPUT   | CFG0/CFG1: CONFIGURATION OF MICROSTEP RESOLUTION FOR STEP INPUT   |
-|-------------------------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------|
-| CFG1                                                              | CFG0                                                              | MICROSTEP SETTING                                                 |
-| GND                                                               | GND                                                               | 8 microsteps                                                      |
-| GND                                                               | V CC_IO                                                           | 16 microsteps                                                     |
-| V CC_IO                                                           | GND                                                               | 32 microsteps                                                     |
-| V CC_IO                                                           | V CC_IO                                                           | 64 microsteps                                                     |
+| CFG0/CFG1: CONFIGURATION OF MICROSTEP RESOLUTION FOR STEP INPUT | CFG0/CFG1: CONFIGURATION OF MICROSTEP RESOLUTION FOR STEP INPUT | CFG0/CFG1: CONFIGURATION OF MICROSTEP RESOLUTION FOR STEP INPUT |
+| - | - | - |
+| CFG1 | CFG0 | MICROSTEP SETTING |
+| GND | GND | 8 microsteps |
+| GND | V CC_IO | 16 microsteps |
+| V CC_IO | GND | 32 microsteps |
+| V CC_IO | V CC_IO | 64 microsteps |
 
 Hint: A change during motor rotation leads to a velocity jerk unless the step frequency is adapted at the same moment.
 
 ## Table 3. Run Current (IRUN) Configuration
 
-| CFG3/CFG2: CONFIGURATION OF RUN CURRENT IRUN (ALONG WITH IREF RESISTOR), DO NOT CHANGE DURING OPERATION   | CFG3/CFG2: CONFIGURATION OF RUN CURRENT IRUN (ALONG WITH IREF RESISTOR), DO NOT CHANGE DURING OPERATION   | CFG3/CFG2: CONFIGURATION OF RUN CURRENT IRUN (ALONG WITH IREF RESISTOR), DO NOT CHANGE DURING OPERATION   |
-|-----------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|
-| CFG3                                                                                                      | CFG2                                                                                                      | CURRENT RANGE SETTING                                                                                     |
-| GND                                                                                                       | GND                                                                                                       | Current Scaling = 1A peak                                                                                 |
-| GND                                                                                                       | V CC_IO                                                                                                   | Current Scaling = 2A peak                                                                                 |
-| V CC_IO                                                                                                   | GND                                                                                                       | Current Scaling = 3A peak                                                                                 |
-| V CC_IO                                                                                                   | V CC_IO                                                                                                   | Not used (3A peak)                                                                                        |
+| CFG3/CFG2: CONFIGURATION OF RUN CURRENT IRUN (ALONG WITH IREF RESISTOR), DO NOT CHANGE DURING OPERATION | CFG3/CFG2: CONFIGURATION OF RUN CURRENT IRUN (ALONG WITH IREF RESISTOR), DO NOT CHANGE DURING OPERATION | CFG3/CFG2: CONFIGURATION OF RUN CURRENT IRUN (ALONG WITH IREF RESISTOR), DO NOT CHANGE DURING OPERATION |
+| - | - | - |
+| CFG3 | CFG2 | CURRENT RANGE SETTING |
+| GND | GND | Current Scaling = 1A peak |
+| GND | V CC_IO | Current Scaling = 2A peak |
+| V CC_IO | GND | Current Scaling = 3A peak |
+| V CC_IO | V CC_IO | Not used (3A peak) |
 
 ## Table 4. Digital Current Scale Configuration
 
-| CFG4: DIGITAL CURRENT SCALE (MAY BE CHANGED DURING OPERATION)   | CFG4: DIGITAL CURRENT SCALE (MAY BE CHANGED DURING OPERATION)   |
-|-----------------------------------------------------------------|-----------------------------------------------------------------|
-| CFG4                                                            | CURRENT SCALE                                                   |
-| GND                                                             | I = 75% of full scale current IRUN                              |
-| V CC_IO                                                         | I = 100% of full scale current IRUN                             |
+| CFG4: DIGITAL CURRENT SCALE (MAY BE CHANGED DURING OPERATION) | CFG4: DIGITAL CURRENT SCALE (MAY BE CHANGED DURING OPERATION) |
+| - | - |
+| CFG4 | CURRENT SCALE |
+| GND | I = 75% of full scale current IRUN |
+| V CC_IO | I = 100% of full scale current IRUN |
 
 ## Table 5. Chopper Mode Selection
 
-| CFG5: SELECTION OF CHOPPER MODE   | CFG5: SELECTION OF CHOPPER MODE   |
-|-----------------------------------|-----------------------------------|
-| CFG5                              | CHOPPER MODE                      |
-| GND                               | SpreadCycle operation             |
-| V CC_IO                           | StealthChop2 operation            |
+| CFG5: SELECTION OF CHOPPER MODE | CFG5: SELECTION OF CHOPPER MODE |
+| - | - |
+| CFG5 | CHOPPER MODE |
+| GND | SpreadCycle operation |
+| V CC_IO | StealthChop2 operation |
 
 Hint : First operation with StealthChop2 can only be enabled during standstill to allow for tuning of the integrated current scaling algorithm.
 
 ## Table 6. Hold Current (IHOLD) Reduction Configuration
 
-| CFG7/CFG6: CONFIGURATION OF HOLD CURRENT REDUCTION   | CFG7/CFG6: CONFIGURATION OF HOLD CURRENT REDUCTION   | CFG7/CFG6: CONFIGURATION OF HOLD CURRENT REDUCTION   |
-|------------------------------------------------------|------------------------------------------------------|------------------------------------------------------|
-| CFG7                                                 | CFG6                                                 | HOLD CURRENT REDUCTION                               |
-| GND                                                  | GND                                                  | No hold current reduction. IHOLD = IRUN              |
-| GND                                                  | V CC_IO                                              | Reduction to 50%. IHOLD = 1/2 IRUN                   |
-| V CC_IO                                              | GND                                                  | Reduction to 25%. IHOLD = 1/4 IRUN                   |
-| V CC_IO                                              | V CC_IO                                              | Reduction to 12.5%. IHOLD = 1/8 IRUN                 |
+| CFG7/CFG6: CONFIGURATION OF HOLD CURRENT REDUCTION | CFG7/CFG6: CONFIGURATION OF HOLD CURRENT REDUCTION | CFG7/CFG6: CONFIGURATION OF HOLD CURRENT REDUCTION |
+| - | - | - |
+| CFG7 | CFG6 | HOLD CURRENT REDUCTION |
+| GND | GND | No hold current reduction. IHOLD = IRUN |
+| GND | V CC_IO | Reduction to 50%. IHOLD = 1/2 IRUN |
+| V CC_IO | GND | Reduction to 25%. IHOLD = 1/4 IRUN |
+| V CC_IO | V CC_IO | Reduction to 12.5%. IHOLD = 1/8 IRUN |
 
 ## StealthChop2
 
@@ -494,9 +494,9 @@ Attention :  A  motor  stall,  or  abrupt  stop  of  the  motion  during  operat
 
 ## Table 7. StealthChop2 PWM Frequency
 
-| CLOCK FREQUENCY f CLK   | PWM FREQUENCY f PWM = 2/1024 f CLK   |
-|-------------------------|--------------------------------------|
-| 12.5MHz (internal)      | 24.4kHz                              |
+| CLOCK FREQUENCY f CLK | PWM FREQUENCY f PWM = 2/1024 f CLK |
+| - | - |
+| 12.5MHz (internal) | 24.4kHz |
 
 ## SpreadCycle
 
@@ -522,10 +522,10 @@ The high-performance chopper algorithm called SpreadCycle cycles through four ph
 
 ## Table 8. SpreadCycle Parameters
 
-| PARAMETER   | DESCRIPTION                                                                                                              | SETTING   |
-|-------------|--------------------------------------------------------------------------------------------------------------------------|-----------|
-| TOFF        | The slow decay time ( off time ) is set to 120 t CLK .                                                                   | 120 t CLK |
-| TBL         | The comparator blank time safely covers the switching event and the duration of the ringing on the R DS(ON) measurement. | 36 t CLK  |
+| PARAMETER | DESCRIPTION | SETTING |
+| - | - | - |
+| TOFF | The slow decay time ( off time ) is set to 120 t CLK . | 120 t CLK |
+| TBL | The comparator blank time safely covers the switching event and the duration of the ringing on the R DS(ON) measurement. | 36 t CLK |
 
 ## Integrated Current Sense
 
@@ -545,23 +545,23 @@ I FS = K IFS (KV) / R REF (kΩ)
 
 ## Table 9. I FS  Full Scale Current Range Settings (Example for R REF  = 12KΩ)
 
-| PIN CONFIG IN STANDALONE MODE   | PIN CONFIG IN STANDALONE MODE   | K IFS (A x   | MAX FS SETTING   | TYPICAL R DS(ON)   | NOTES                                                                  |
-|---------------------------------|---------------------------------|--------------|------------------|--------------------|------------------------------------------------------------------------|
-| CFG3                            | CFG2                            | kΩ)          |                  | (HS + LS)          |                                                                        |
-| 1                               | 1                               | 36           | 3A               | 0.23Ω              | Optimized efficiency for motors and applications rated up to 2.1A rms. |
-| 1                               | 0                               | 36           | 3A               | 0.23Ω              | Optimized efficiency for motors and applications rated up to 2.1A rms. |
-| 0                               | 1                               | 24           | 2A               | 0.27Ω              | Optimized efficiency for motors and applications rated up to 1.4A rms. |
-| 0                               | 0                               | 11.75        | 1A               | 0.40Ω              | Optimized efficiency for motors and applications rated up to 0.7A rms. |
+| PIN CONFIG IN STANDALONE MODE | PIN CONFIG IN STANDALONE MODE | K IFS (A x | MAX FS SETTING | TYPICAL R DS(ON) | NOTES |
+| - | - | - | - | - | - |
+| CFG3 | CFG2 | kΩ) |  | (HS + LS) |  |
+| 1 | 1 | 36 | 3A | 0.23Ω | Optimized efficiency for motors and applications rated up to 2.1A rms. |
+| 1 | 0 | 36 | 3A | 0.23Ω | Optimized efficiency for motors and applications rated up to 2.1A rms. |
+| 0 | 1 | 24 | 2A | 0.27Ω | Optimized efficiency for motors and applications rated up to 1.4A rms. |
+| 0 | 0 | 11.75 | 1A | 0.40Ω | Optimized efficiency for motors and applications rated up to 0.7A rms. |
 
 The following table is a matrix of different reference resistor values (at pin I REF ) versus the different pin configurations for the full-scale current. The resulting maximum RMS current is given in each cell.
 
 ## Table 10. IFS Full Scale RMS Current in Ampere (A RMS) based on CFG2/CFG3 Pin Settings and different R REF
 
-|           | MAX FULL SCALE CURRENT (A RMS) BASED ON CFG PIN SETTING AND K IFS (A x kΩ)   | MAX FULL SCALE CURRENT (A RMS) BASED ON CFG PIN SETTING AND K IFS (A x kΩ)   | MAX FULL SCALE CURRENT (A RMS) BASED ON CFG PIN SETTING AND K IFS (A x kΩ)   | MAX FULL SCALE CURRENT (A RMS) BASED ON CFG PIN SETTING AND K IFS (A x kΩ)   |
-|-----------|------------------------------------------------------------------------------|------------------------------------------------------------------------------|------------------------------------------------------------------------------|------------------------------------------------------------------------------|
-| RREF (kΩ) | CFG3/CFG2 = 1/1                                                              | CFG3/CFG2 = 1/0                                                              | CFG3/CFG2 = 0/1                                                              | CFG3/CFG2 = 0/0                                                              |
-|           | K IFS = 36                                                                   | K IFS = 36                                                                   | K IFS = 24                                                                   | K IFS = 11.75                                                                |
-| 12        | 2,12                                                                         | 2,12                                                                         | 1,41                                                                         | 0,69                                                                         |
+|  | MAX FULL SCALE CURRENT (A RMS) BASED ON CFG PIN SETTING AND K IFS (A x kΩ) | MAX FULL SCALE CURRENT (A RMS) BASED ON CFG PIN SETTING AND K IFS (A x kΩ) | MAX FULL SCALE CURRENT (A RMS) BASED ON CFG PIN SETTING AND K IFS (A x kΩ) | MAX FULL SCALE CURRENT (A RMS) BASED ON CFG PIN SETTING AND K IFS (A x kΩ) |
+| - | - | - | - | - |
+| RREF (kΩ) | CFG3/CFG2 = 1/1 | CFG3/CFG2 = 1/0 | CFG3/CFG2 = 0/1 | CFG3/CFG2 = 0/0 |
+|  | K IFS = 36 | K IFS = 36 | K IFS = 24 | K IFS = 11.75 |
+| 12 | 2,12 | 2,12 | 1,41 | 0,69 |
 
 ## 36V 2A RMS + Standalone Integrated S/D Stepper Driver
 
@@ -569,15 +569,15 @@ The following table is a matrix of different reference resistor values (at pin I
 
 ## Table 10. IFS Full Scale RMS Current in Ampere (A RMS) based on CFG2/CFG3 Pin Settings and different R REF  (continued)
 
-|   15 | 1,70   | 1,70   | 1,13   | 0,55   |
-|------|--------|--------|--------|--------|
-|   18 | 1,41   | 1,41   | 0,94   | 0,46   |
-|   22 | 1,16   | 1,16   | 0,77   | 0,38   |
-|   27 | 0,94   | 0,94   | 0,63   | 0,31   |
-|   33 | 0,77   | 0,77   | 0,51   | 0,25   |
-|   39 | 0,65   | 0,65   | 0,44   | 0,21   |
-|   47 | 0,54   | 0,54   | 0,36   | 0,18   |
-|   56 | 0,45   | 0,45   | 0,30   | 0,15   |
+| 15 | 1,70 | 1,70 | 1,13 | 0,55 |
+| - | - | - | - | - |
+| 18 | 1,41 | 1,41 | 0,94 | 0,46 |
+| 22 | 1,16 | 1,16 | 0,77 | 0,38 |
+| 27 | 0,94 | 0,94 | 0,63 | 0,31 |
+| 33 | 0,77 | 0,77 | 0,51 | 0,25 |
+| 39 | 0,65 | 0,65 | 0,44 | 0,21 |
+| 47 | 0,54 | 0,54 | 0,36 | 0,18 |
+| 56 | 0,45 | 0,45 | 0,30 | 0,15 |
 
 Additional options to scale and adapt the motor run and hold current is the digital current scale configuration and hold current reduction configuration using the configuration pins.
 
@@ -759,20 +759,20 @@ Figure 13. Extended Motor Output Protection
 
 ## Ordering Information
 
-| PART NUMBER   | TEMPERATURE RANGE   | PIN-PACKAGE               |
-|---------------|---------------------|---------------------------|
-| TMC2210ATJ+   | -40°C to +125°C     | 32 TQFN - 5mm x 5mm       |
-| TMC2210ATJ+T  | -40°C to +125°C     | 32 TQFN - 5mm x 5mm       |
-| TMC2210AUU+   | -40°C to +125°C     | 38 TSSOP-EP 4.4mm x 9.7mm |
-| TMC2210AUU+T  | -40°C to +125°C     | 38 TSSOP-EP 4.4mm x 9.7mm |
+| PART NUMBER | TEMPERATURE RANGE | PIN-PACKAGE |
+| - | - | - |
+| TMC2210ATJ+ | -40°C to +125°C | 32 TQFN - 5mm x 5mm |
+| TMC2210ATJ+T | -40°C to +125°C | 32 TQFN - 5mm x 5mm |
+| TMC2210AUU+ | -40°C to +125°C | 38 TSSOP-EP 4.4mm x 9.7mm |
+| TMC2210AUU+T | -40°C to +125°C | 38 TSSOP-EP 4.4mm x 9.7mm |
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                       | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------------------------------|-----------------|
-|                 0 | 9/22            | Release for Market Intro                                          | -               |
-|                 1 | 1/23            | Made changes in Pin Description. Updated the Ordering Information | 13, 28          |
-|                 2 | 4/24            | Updated Overvoltage Protection and OV Pin                         | 24              |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/22 | Release for Market Intro | - |
+| 1 | 1/23 | Made changes in Pin Description. Updated the Ordering Information | 13, 28 |
+| 2 | 4/24 | Updated Overvoltage Protection and OV Pin | 24 |
 
 <!-- image -->
 

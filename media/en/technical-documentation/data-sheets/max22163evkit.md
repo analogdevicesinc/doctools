@@ -49,10 +49,10 @@ Figure 2. MAX2256XA EV Kit
 
 ## Table 1. EV Kit Options
 
-| EVKIT PART #     | TARGET DEVICE   | PACKAGE TYPE   | COMMENT                                              |
-|------------------|-----------------|----------------|------------------------------------------------------|
-| MAX22565CAEVKIT# | MAX22565CAAP+   | 20-pin SSOP    | 200Mbps IC Populated                                 |
-| MAX2256XAEVKIT#  | Not Populated   | 20-pin SSOP    | Request Samples of Target Device from Analog Devices |
+| EVKIT PART # | TARGET DEVICE | PACKAGE TYPE | COMMENT |
+| - | - | - | - |
+| MAX22565CAEVKIT# | MAX22565CAAP+ | 20-pin SSOP | 200Mbps IC Populated |
+| MAX2256XAEVKIT# | Not Populated | 20-pin SSOP | Request Samples of Target Device from Analog Devices |
 
 ## MAX22563 -MAX22566
 
@@ -91,35 +91,35 @@ MAX22663-MAX22666
 
 ## Table 2. MAX22565CA and MAX2256XA EV Kits Shunt Positions
 
-| CONNECTOR   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                                 |
-|-------------|------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| SIDE A      | SIDE A           | SIDE A                                                                                                                                                                      |
-| J1          | 1                | Test point or input header for VDDA.                                                                                                                                        |
-| J1          | 2                | Test point or input header for I/O; same as A1 SMA.                                                                                                                         |
-| J1          | 3                | Test point or input header for I/O; same as A2 SMA.                                                                                                                         |
-| J1          | 4                | Test point or input header for I/O; same as A3 SMA.                                                                                                                         |
-| J1          | 5                | Test point or input header for I/O; same as A4 SMA.                                                                                                                         |
-| J1          | 6                | Test point or input header for I/O; same as A5 SMA.                                                                                                                         |
-| J1          | 7                | Test point or input header for I/O; same as A6 SMA.                                                                                                                         |
-| J1          | 8                | Test point or input header for GNDA.                                                                                                                                        |
-| ENA         | 1-2*             | Connect side A enable pin ENA to VDDA. Side A outputs are enabled when ENA is connected to VDDA.                                                                            |
-| ENA         | 2-3              | Connect side A enable pin ENA to GNDA. Side A outputs are high-impedance when ENA is connected to GNDA.                                                                     |
-| ENA         | Open             | Side A enable pin is not connected when U1 is installed with the MAX22566.                                                                                                  |
-| DEFA        | 1-2*             | Connect side A default control pin DEFA to VDDA. Side A output default is set to high when DEFA is connected to VDDA. Jumper DEFA must be set in the same position as DEFB. |
-| DEFA        | 2-3              | Connect side A default control pin DEFA to GNDA. Side A output default is set to low when DEFA is connected to GNDA. Jumper DEFA must be set in the same position as DEFB.  |
-| SIDE B      | SIDE B           | SIDE B                                                                                                                                                                      |
-| J2          | 1                | Test point or input header for VDDB.                                                                                                                                        |
-| J2          | 2                | Test point or input header for I/O; same as B1 SMA.                                                                                                                         |
-| J2          | 3                | Test point or input header for I/O; same as B2 SMA.                                                                                                                         |
-| J2          | 4                | Test point or input header for I/O; same as B3 SMA.                                                                                                                         |
-| J2          | 5                | Test point or input header for I/O; same as B4 SMA.                                                                                                                         |
-| J2          | 6                | Test point or input header for I/O; same as B5 SMA.                                                                                                                         |
-| J2          | 7                | Test point or input header for I/O; same as B6 SMA.                                                                                                                         |
-| J2          | 8                | Test point or input header for GNDB.                                                                                                                                        |
-| ENA         | 1-2*             | Connect side B enable pin ENB to VDDB. Side B outputs are enabled when ENB is connected to VDDB.                                                                            |
-| ENA         | 2-3              | Connect side B enable pin ENB to GNDB. Side B outputs are high-impedance when ENB is connected to GNDB.                                                                     |
-| DEFB        | 1-2*             | Connect side B default control pin DEFB to VDDB. Side B output default is set to high when DEFB is connected to VDDB. Jumper DEFB must be set in the same position as DEFA. |
-| DEFB        | 2-3              | Connect side B default control pin DEFB to GNDB. Side B output default is set to low when DEFB is connected to GNDB. Jumper DEFB must be set in the same position as DEFA.  |
+| CONNECTOR | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| SIDE A | SIDE A | SIDE A |
+| J1 | 1 | Test point or input header for VDDA. |
+| J1 | 2 | Test point or input header for I/O; same as A1 SMA. |
+| J1 | 3 | Test point or input header for I/O; same as A2 SMA. |
+| J1 | 4 | Test point or input header for I/O; same as A3 SMA. |
+| J1 | 5 | Test point or input header for I/O; same as A4 SMA. |
+| J1 | 6 | Test point or input header for I/O; same as A5 SMA. |
+| J1 | 7 | Test point or input header for I/O; same as A6 SMA. |
+| J1 | 8 | Test point or input header for GNDA. |
+| ENA | 1-2* | Connect side A enable pin ENA to VDDA. Side A outputs are enabled when ENA is connected to VDDA. |
+| ENA | 2-3 | Connect side A enable pin ENA to GNDA. Side A outputs are high-impedance when ENA is connected to GNDA. |
+| ENA | Open | Side A enable pin is not connected when U1 is installed with the MAX22566. |
+| DEFA | 1-2* | Connect side A default control pin DEFA to VDDA. Side A output default is set to high when DEFA is connected to VDDA. Jumper DEFA must be set in the same position as DEFB. |
+| DEFA | 2-3 | Connect side A default control pin DEFA to GNDA. Side A output default is set to low when DEFA is connected to GNDA. Jumper DEFA must be set in the same position as DEFB. |
+| SIDE B | SIDE B | SIDE B |
+| J2 | 1 | Test point or input header for VDDB. |
+| J2 | 2 | Test point or input header for I/O; same as B1 SMA. |
+| J2 | 3 | Test point or input header for I/O; same as B2 SMA. |
+| J2 | 4 | Test point or input header for I/O; same as B3 SMA. |
+| J2 | 5 | Test point or input header for I/O; same as B4 SMA. |
+| J2 | 6 | Test point or input header for I/O; same as B5 SMA. |
+| J2 | 7 | Test point or input header for I/O; same as B6 SMA. |
+| J2 | 8 | Test point or input header for GNDB. |
+| ENA | 1-2* | Connect side B enable pin ENB to VDDB. Side B outputs are enabled when ENB is connected to VDDB. |
+| ENA | 2-3 | Connect side B enable pin ENB to GNDB. Side B outputs are high-impedance when ENB is connected to GNDB. |
+| DEFB | 1-2* | Connect side B default control pin DEFB to VDDB. Side B output default is set to high when DEFB is connected to VDDB. Jumper DEFB must be set in the same position as DEFA. |
+| DEFB | 2-3 | Connect side B default control pin DEFB to GNDB. Side B output default is set to low when DEFB is connected to GNDB. Jumper DEFB must be set in the same position as DEFA. |
 
 *Default Configuration.
 
@@ -127,25 +127,25 @@ Evaluates:MAX22163 - MAX22166, MAX22563 - MAX22566, MAX22663-MAX22666
 
 Table 3. MAX22565CA and MAX2256XA EV Kits Connector Configurations
 
-| CONNECTOR   | U1 DEVICE     | U1 DEVICE     | U1 DEVICE     | U1 DEVICE     |
-|-------------|---------------|---------------|---------------|---------------|
-|             | MAX22563      | MAX22564      | MAX22565      | MAX22566      |
-| SIDE A      | SIDE A        | SIDE A        | SIDE A        | SIDE A        |
-| A1 (SMA)    | IN1           | IN1           | IN1           | IN1           |
-| A2 (SMA)    | IN2           | IN2           | IN2           | IN2           |
-| A3 (SMA)    | IN3           | IN3           | IN3           | IN3           |
-| A4 (SMA)    | OUT4          | IN4           | IN4           | IN4           |
-| A5 (SMA)    | OUT5          | OUT5          | IN5           | IN5           |
-| A6 (SMA)    | OUT6          | OUT6          | OUT6          | IN6           |
+| CONNECTOR | U1 DEVICE | U1 DEVICE | U1 DEVICE | U1 DEVICE |
+| - | - | - | - | - |
+|  | MAX22563 | MAX22564 | MAX22565 | MAX22566 |
+| SIDE A | SIDE A | SIDE A | SIDE A | SIDE A |
+| A1 (SMA) | IN1 | IN1 | IN1 | IN1 |
+| A2 (SMA) | IN2 | IN2 | IN2 | IN2 |
+| A3 (SMA) | IN3 | IN3 | IN3 | IN3 |
+| A4 (SMA) | OUT4 | IN4 | IN4 | IN4 |
+| A5 (SMA) | OUT5 | OUT5 | IN5 | IN5 |
+| A6 (SMA) | OUT6 | OUT6 | OUT6 | IN6 |
 | REFA1 (SMA) | I/O on Side A | I/O on Side A | I/O on Side A | I/O on Side A |
 | REFA2 (SMA) | I/O on Side A | I/O on Side A | I/O on Side A | I/O on Side A |
-| SIDE B      | SIDE B        | SIDE B        | SIDE B        | SIDE B        |
-| B1 (SMA)    | OUT1          | OUT1          | OUT1          | OUT1          |
-| B2 (SMA)    | OUT2          | OUT2          | OUT2          | OUT2          |
-| B3 (SMA)    | OUT3          | OUT3          | OUT3          | OUT3          |
-| B4 (SMA)    | IN4           | OUT4          | OUT4          | OUT4          |
-| B5 (SMA)    | IN5           | IN5           | OUT5          | OUT5          |
-| B6 (SMA)    | IN6           | IN6           | IN6           | OUT6          |
+| SIDE B | SIDE B | SIDE B | SIDE B | SIDE B |
+| B1 (SMA) | OUT1 | OUT1 | OUT1 | OUT1 |
+| B2 (SMA) | OUT2 | OUT2 | OUT2 | OUT2 |
+| B3 (SMA) | OUT3 | OUT3 | OUT3 | OUT3 |
+| B4 (SMA) | IN4 | OUT4 | OUT4 | OUT4 |
+| B5 (SMA) | IN5 | IN5 | OUT5 | OUT5 |
+| B6 (SMA) | IN6 | IN6 | IN6 | OUT6 |
 | REFB1 (SMA) | I/O on Side B | I/O on Side B | I/O on Side B | I/O on Side B |
 | REFB2 (SMA) | I/O on Side B | I/O on Side B | I/O on Side B | I/O on Side B |
 
@@ -207,10 +207,10 @@ When installing U1, make sure pin 1 of the device is mounted onto pin 1 of U1 on
 
 ## Ordering Information
 
-| PART             | TYPE                                |
-|------------------|-------------------------------------|
+| PART | TYPE |
+| - | - |
 | MAX22565CAEVKIT# | EV Kit with Installed MAX22565CAAP+ |
-| MAX2256XAEVKIT#  | EV Kit for 20-pin SSOP Package      |
+| MAX2256XAEVKIT# | EV Kit for 20-pin SSOP Package |
 
 #Denotes RoHS-compliant.
 
@@ -222,22 +222,22 @@ MAX22663-MAX22666
 
 ## MAX22563 -MAX22566 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                                   | DNP   |   QTY | MFG PART #                                                                            | MANUFACTURER                            | VALUE        | DESCRIPTION                                                                                                                                                                                |
-|--------|-------------------------------------------|-------|-------|---------------------------------------------------------------------------------------|-----------------------------------------|--------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1 | A1-A6, B1- B6, REFA1, REFA2, REFB1, REFB2 |       |    16 | 142-0701-851                                                                          | JOHNSON COMPONENTS                      | 142-0701-851 | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS;                                                                                                                |
-|      2 | C1, C2                                    |       |     2 | CC0603KRX7R0BB 104; GRM188R72A104K A35; HMK107B7104KA;0 6031C104KAT2A; GRM188R72A104K | YAGEO; MURATA; TAIYO YUDEN; AVX; MURATA | 0.1UF        | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                                                |
-|      3 | C3, C4                                    |       |     2 | GRM21BR71H105K A12; CL21B105KBFNNN; C2012X7R1H105K0 85AC; UMK212B7105KG               | MURATA; SAMSUNG ELECTRONICS; TDK        | 1UF          | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                                                   |
-|      4 | DEFA, DEFB, ENA, ENB                      |       |     4 | PEC03SAAN                                                                             | SULLINS                                 | PEC03SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                                                                                  |
-|      5 | J1, J2                                    |       |     2 | 5-146128-6                                                                            | TE CONNECTIVITY                         | 5-146128-6   | CONNECTOR; MALE; SMT; BREAKAWAY; STRAIGHT; 8PINS                                                                                                                                           |
-|      6 | R1-R12                                    |       |    12 | CRCW040220R0FK                                                                        | VISHAY DALE                             | 20           | RESISTOR; 0402; 20 OHM; 1%; 100PPM; 0.063W; THICK FILM                                                                                                                                     |
-|      7 | SPACER1- SPACER4                          |       |     4 | 9032                                                                                  | KEYSTONE                                | 9032         | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                                                                                                  |
-|      8 | SU1-SU4                                   |       |     4 | S1100-B; SX1100-B; STC02SYAN                                                          | KYCON; KYCON; SULLINS ELECTRONICS CORP. | SX1100-B     | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT; PHOSPHOR BRONZE CONTACT=GOLD PLATED                                                                                   |
-|      9 | A, TP1_GND B, TP2_GND A, TP2_GND B        |       |     4 | 5011                                                                                  | KEYSTONE                                | N/A          | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                                    |
-|     10 | U1                                        |       |     1 | MAX2256X                                                                              | MAXIM                                   | MAX2256X     | EVKIT PART - IC; MAX2256X; OPTION FOR IMPROVED HV ISOLATION; CLEARANCE/CREEPAGE OF 5.5MM; PACKAGE OUTLINE DRAWING: 21- 0056; LAND PATTERN DRAWING: 90- 0094; PACKAGE CODE: A20MS+7; SSOP20 |
-|     11 | VDDA, VDDB                                |       |     2 | 5010                                                                                  | KEYSTONE                                | N/A          | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                                                                                      |
-|     12 | PCB                                       |       |     1 | MAX2256XA                                                                             | MAXIM                                   | PCB          | PCB:MAX2256XA                                                                                                                                                                              |
-|     13 | RA1-RA6, RB1-RB6                          | DNP   |     0 | N/A                                                                                   | N/A                                     | OPEN         | PACKAGE OUTLINE 0402 RESISTOR                                                                                                                                                              |
-|     14 | CA1-CA6, CB1-CB6                          | DNP   |     0 | N/A                                                                                   | N/A                                     | OPEN         | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR                                                                                                                                                   |
+| ITEM | REF_DES | DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | A1-A6, B1- B6, REFA1, REFA2, REFB1, REFB2 |  | 16 | 142-0701-851 | JOHNSON COMPONENTS | 142-0701-851 | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS; |
+| 2 | C1, C2 |  | 2 | CC0603KRX7R0BB 104; GRM188R72A104K A35; HMK107B7104KA;0 6031C104KAT2A; GRM188R72A104K | YAGEO; MURATA; TAIYO YUDEN; AVX; MURATA | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 3 | C3, C4 |  | 2 | GRM21BR71H105K A12; CL21B105KBFNNN; C2012X7R1H105K0 85AC; UMK212B7105KG | MURATA; SAMSUNG ELECTRONICS; TDK | 1UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 4 | DEFA, DEFB, ENA, ENB |  | 4 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 5 | J1, J2 |  | 2 | 5-146128-6 | TE CONNECTIVITY | 5-146128-6 | CONNECTOR; MALE; SMT; BREAKAWAY; STRAIGHT; 8PINS |
+| 6 | R1-R12 |  | 12 | CRCW040220R0FK | VISHAY DALE | 20 | RESISTOR; 0402; 20 OHM; 1%; 100PPM; 0.063W; THICK FILM |
+| 7 | SPACER1- SPACER4 |  | 4 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| 8 | SU1-SU4 |  | 4 | S1100-B; SX1100-B; STC02SYAN | KYCON; KYCON; SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT; PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| 9 | A, TP1_GND B, TP2_GND A, TP2_GND B |  | 4 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 10 | U1 |  | 1 | MAX2256X | MAXIM | MAX2256X | EVKIT PART - IC; MAX2256X; OPTION FOR IMPROVED HV ISOLATION; CLEARANCE/CREEPAGE OF 5.5MM; PACKAGE OUTLINE DRAWING: 21- 0056; LAND PATTERN DRAWING: 90- 0094; PACKAGE CODE: A20MS+7; SSOP20 |
+| 11 | VDDA, VDDB |  | 2 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| 12 | PCB |  | 1 | MAX2256XA | MAXIM | PCB | PCB:MAX2256XA |
+| 13 | RA1-RA6, RB1-RB6 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0402 RESISTOR |
+| 14 | CA1-CA6, CB1-CB6 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR |
 
 ## MAX22563 -MAX22566 Evaluation Kits
 
@@ -289,10 +289,10 @@ MAX22663-MAX22666
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                  | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------|-----------------|
-|                 0 | 10/21           | Release for Market Intro                                     | -               |
-|                 1 | 02/23           | Added evaluation for MAX22163-MAX22166 and MAX22663-MAX22666 | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/21 | Release for Market Intro | - |
+| 1 | 02/23 | Added evaluation for MAX22163-MAX22166 and MAX22663-MAX22666 | - |
 
 <!-- image -->
 

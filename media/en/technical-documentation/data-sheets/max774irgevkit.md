@@ -27,35 +27,35 @@ Caution: Touching the MAX774 IRG EV kit's -70V output can result in electrical s
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART           | TEMP. RANGE   | BOARD TYPE                           |
-|----------------|---------------|--------------------------------------|
-| MAX774IRGEVKIT | 0°C to +70°C  | Mixed Surface Mount and Through-Hole |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX774IRGEVKIT | 0°C to +70°C | Mixed Surface Mount and Through-Hole |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| C1            |     1 | 100pF, 100V ceramic capacitor                                       |
-| C2            |     1 | 1nF, 50V ceramic capacitor                                          |
-| C3, C7        |     2 | 0.1µF, 50V ceramic capacitors                                       |
-| C4            |     1 | 0.33µF, 25V ceramic capacitor                                       |
-| C5, C6        |     2 | 68µF, 20V, low-ESR tantalum capacitors AVX TPSE686M020R0150         |
-| C8            |     1 | 0.1µF, 100V ceramic capacitor                                       |
-| C9            |     1 | 220µF, 35V, low-ESR aluminum-electrolytic capacitor Sanyo 35CV220GX |
-| C10           |     1 | 120µF, 63V, low-ESR aluminum-electrolytic capacitor Sanyo 63MV120GX |
-| D1            |     1 | 1A, 100V Schottky diode Motorola MBRS1100T3                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 100pF, 100V ceramic capacitor |
+| C2 | 1 | 1nF, 50V ceramic capacitor |
+| C3, C7 | 2 | 0.1µF, 50V ceramic capacitors |
+| C4 | 1 | 0.33µF, 25V ceramic capacitor |
+| C5, C6 | 2 | 68µF, 20V, low-ESR tantalum capacitors AVX TPSE686M020R0150 |
+| C8 | 1 | 0.1µF, 100V ceramic capacitor |
+| C9 | 1 | 220µF, 35V, low-ESR aluminum-electrolytic capacitor Sanyo 35CV220GX |
+| C10 | 1 | 120µF, 63V, low-ESR aluminum-electrolytic capacitor Sanyo 63MV120GX |
+| D1 | 1 | 1A, 100V Schottky diode Motorola MBRS1100T3 |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| D2            |     1 | 1A, 200V, ultra-fast diode Nihon EC11FS2                     |
-| L1            |     1 | 10µH, 3.2A transformer Coiltronics VP2-0216                  |
-| P1            |     1 | 60V, R DS(ON) = 0.15 Ω P-MOSFET (D-PAK) Motorola MTD20P06HDL |
-| R1            |     1 | 1M Ω , 1% resistor                                           |
-| R2            |     1 | 63.4k Ω , 1% resistor                                        |
-| R3            |     1 | 68m Ω , 1/2W, metal-strip resistor Dale WSL-2010-R068-F      |
-| R4            |     1 | 330k Ω , 100V, 5% resistor                                   |
-| R5, R6        |     2 | 8.2k Ω , 5% resistors                                        |
-| U1            |     1 | Inverting controller IC (8 SO) Maxim MAX774CSA               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D2 | 1 | 1A, 200V, ultra-fast diode Nihon EC11FS2 |
+| L1 | 1 | 10µH, 3.2A transformer Coiltronics VP2-0216 |
+| P1 | 1 | 60V, R DS(ON) = 0.15 Ω P-MOSFET (D-PAK) Motorola MTD20P06HDL |
+| R1 | 1 | 1M Ω , 1% resistor |
+| R2 | 1 | 63.4k Ω , 1% resistor |
+| R3 | 1 | 68m Ω , 1/2W, metal-strip resistor Dale WSL-2010-R068-F |
+| R4 | 1 | 330k Ω , 100V, 5% resistor |
+| R5, R6 | 2 | 8.2k Ω , 5% resistors |
+| U1 | 1 | Inverting controller IC (8 SO) Maxim MAX774CSA |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -67,18 +67,18 @@ For free samples &amp; the latest literature: http://www.maxim-ic.com, or phone 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER        | PHONE          | FAX            |
-|-----------------|----------------|----------------|
-| AVX             | (803) 946-0690 | (803) 626-3123 |
-| Coiltronics     | (561) 241-7876 | (561) 241-9339 |
-| Dale-Vishay     | (402) 564-3131 | (402) 563-6418 |
-| IRC             | (512) 992-7900 | (512) 992-3377 |
-| Motorola        | (602) 303-5454 | (602) 994-6430 |
-| Nichicon        | (847) 843-7500 | (847) 843-2798 |
-| Nihon           | (805) 867-2555 | (805) 867-2698 |
-| Raychem         | (650) 361-6900 | (650) 361-5575 |
-| Sanyo           | (619) 661-6835 | (619) 661-1055 |
-| Sprague         | (603) 224-1961 | (603) 224-1430 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | (803) 946-0690 | (803) 626-3123 |
+| Coiltronics | (561) 241-7876 | (561) 241-9339 |
+| Dale-Vishay | (402) 564-3131 | (402) 563-6418 |
+| IRC | (512) 992-7900 | (512) 992-3377 |
+| Motorola | (602) 303-5454 | (602) 994-6430 |
+| Nichicon | (847) 843-7500 | (847) 843-2798 |
+| Nihon | (805) 867-2555 | (805) 867-2698 |
+| Raychem | (650) 361-6900 | (650) 361-5575 |
+| Sanyo | (619) 661-6835 | (619) 661-1055 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
 | Vishay/Vitramon | (203) 268-6261 | (203) 452-5670 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start

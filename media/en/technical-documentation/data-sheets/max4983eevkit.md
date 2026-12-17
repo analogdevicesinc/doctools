@@ -9,16 +9,16 @@ The MAX4983E evaluation kit (EV kit) provides a proven design to evaluate the MA
 
 The MAX4983E EV kit PCB comes with a MAX4983EEVB+ installed.
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                            |
-|----------------|-------|----------------------------------------------------------------------------------------|
-| C1, C3, C5, C6 |     4 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K TDK C1608X7R1C104K |
-| C2, C4         |     2 | 10µF ±10%, 16V X5R ceramic capacitors (0805) Murata GRM21BR61C106K                     |
-| C7             |     1 | 1µF ±10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C105K TDK C1608X5R1C105K    |
-| D1             |     1 | Green LED (0603)                                                                       |
-| FB1            |     1 | Ferrite bead (0603) TDK MMZ1608R301A                                                   |
-| JU1, JU2, JU3  |     3 | 3 pin headers, 0.1in centers                                                           |
-| L1, L2         |     0 | Not installed, chip inductors-short (PCB trace) (0603)                                 |
-| P1             |     1 | USB series-B right-angle PC-mount receptacle                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C5, C6 | 4 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K TDK C1608X7R1C104K |
+| C2, C4 | 2 | 10µF ±10%, 16V X5R ceramic capacitors (0805) Murata GRM21BR61C106K |
+| C7 | 1 | 1µF ±10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C105K TDK C1608X5R1C105K |
+| D1 | 1 | Green LED (0603) |
+| FB1 | 1 | Ferrite bead (0603) TDK MMZ1608R301A |
+| JU1, JU2, JU3 | 3 | 3 pin headers, 0.1in centers |
+| L1, L2 | 0 | Not installed, chip inductors-short (PCB trace) (0603) |
+| P1 | 1 | USB series-B right-angle PC-mount receptacle |
 
 Features
 
@@ -31,31 +31,31 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX4983EEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| P2, P3        |     2 | USB series-A right-angle PC-mount receptacles                             |
-| Q1            |     1 | Dual n-channel MOSFET (6 SSOT) Fairchild Semi FDC6305N                    |
-| Q2            |     1 | Dual p-channel MOSFET (6 SSOT) Fairchild Semi FDC6312P                    |
-| R1            |     1 | 270 Ω ±5% resistor (0603)                                                 |
-| R2, R3        |     2 | 10k Ω ±5% resistors (0603)                                                |
-| U1            |     1 | High-speed USB 2.0 switches (10 UTQFN) Maxim MAX4983EEVB+ (Top Mark: AAA) |
-| U2            |     1 | 3.3V linear regulator (5 SC70) Maxim MAX8511EXK33+T (Top Mark: AEI)       |
-| -             |     3 | Shunts                                                                    |
-| -             |     1 | PCB: MAX4983E Evaluation Kit+                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| P2, P3 | 2 | USB series-A right-angle PC-mount receptacles |
+| Q1 | 1 | Dual n-channel MOSFET (6 SSOT) Fairchild Semi FDC6305N |
+| Q2 | 1 | Dual p-channel MOSFET (6 SSOT) Fairchild Semi FDC6312P |
+| R1 | 1 | 270 Ω ±5% resistor (0603) |
+| R2, R3 | 2 | 10k Ω ±5% resistors (0603) |
+| U1 | 1 | High-speed USB 2.0 switches (10 UTQFN) Maxim MAX4983EEVB+ (Top Mark: AAA) |
+| U2 | 1 | 3.3V linear regulator (5 SC70) Maxim MAX8511EXK33+T (Top Mark: AEI) |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX4983E Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX4983E or MAX4984E when contacting these component suppliers.
 
@@ -84,11 +84,11 @@ The MAX4983E EV kit is fully assembled and tested. Follow the steps below to ver
 
 ## Table 1. Default Shunt Positions
 
-| JUMPER   | SHUNT POSITION   |
-|----------|------------------|
-| JU1      | 1-2              |
-| JU2      | 1-2              |
-| JU3      | 1-2              |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| JU1 | 1-2 |
+| JU2 | 1-2 |
+| JU3 | 1-2 |
 
 ## Detailed Description
 
@@ -102,10 +102,10 @@ The MAX4983E is enabled/disabled by configuring jumper JU2 (Table 3). When disab
 
 ## Table 3. Jumper JU2 Function
 
-| SHUNT POSITION   | EN PIN           | DESCRIPTION                                   |
-|------------------|------------------|-----------------------------------------------|
-| 1-2*             | Connected to GND | Switches enabled for normal operation         |
-| 2-3              | Connected to VCC | Switches are off and in high- impedance state |
+| SHUNT POSITION | EN PIN | DESCRIPTION |
+| - | - | - |
+| 1-2* | Connected to GND | Switches enabled for normal operation |
+| 2-3 | Connected to VCC | Switches are off and in high- impedance state |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -119,10 +119,10 @@ The USB signals are routed between P1 and P2 or between P1 and P3, depending on 
 
 ## Table 2. Jumper JU1 Function
 
-| SHUNT POSITION   | CB PIN           | DESCRIPTION                                                |
-|------------------|------------------|------------------------------------------------------------|
-| 1-2*             | Connected to GND | COM1 and COM2 connected to NC1 and NC2 (P1 /bleftright P2) |
-| 2-3              | Connected to VCC | COM1 and COM2 connected to NO1 and NO2 (P1 /bleftright P3) |
+| SHUNT POSITION | CB PIN | DESCRIPTION |
+| - | - | - |
+| 1-2* | Connected to GND | COM1 and COM2 connected to NC1 and NC2 (P1 /bleftright P2) |
+| 2-3 | Connected to VCC | COM1 and COM2 connected to NO1 and NO2 (P1 /bleftright P3) |
 
 <!-- image -->
 
@@ -146,17 +146,17 @@ Figure 1. VBUS Power Switching
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| SHUNT POSITION   | VCC SUPPLY      | DESCRIPTION                                                                              |
-|------------------|-----------------|------------------------------------------------------------------------------------------|
-| 1-2*             | On-board supply | Device powered by on-board linear regulator (3.3V)                                       |
-| 2-3              | External supply | Device powered by user- supplied 2.8V to 5.5V power supply connected to VIN and GND pads |
+| SHUNT POSITION | VCC SUPPLY | DESCRIPTION |
+| - | - | - |
+| 1-2* | On-board supply | Device powered by on-board linear regulator (3.3V) |
+| 2-3 | External supply | Device powered by user- supplied 2.8V to 5.5V power supply connected to VIN and GND pads |
 
 ## Table 5. Relay Operation (Jumper JU1)
 
-| SHUNT POSITION   | CB PIN           | DESCRIPTION                                            |
-|------------------|------------------|--------------------------------------------------------|
-| 1-2*             | Connected to GND | P1USB bus voltage (V1) routed to USB port P2 (V2 = V1) |
-| 2-3              | Connected to VCC | P1USB bus voltage (V1) routed to USB port P3 (V3 = V1) |
+| SHUNT POSITION | CB PIN | DESCRIPTION |
+| - | - | - |
+| 1-2* | Connected to GND | P1USB bus voltage (V1) routed to USB port P2 (V2 = V1) |
+| 2-3 | Connected to VCC | P1USB bus voltage (V1) routed to USB port P3 (V3 = V1) |
 
 ## MAX4983E Evaluation Kit
 

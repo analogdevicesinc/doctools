@@ -55,10 +55,10 @@ For supply voltages of ±5V, +5V, and +3V, refer to the MAX4711/MAX4712/MAX4713 
 
 ## Ordering Information
 
-| PART        | TEMP RANGE     | PIN-PACKAGE    |
-|-------------|----------------|----------------|
-| MAX312F ESE | -40°C to +85°C | 16 SO          |
-| MAX312FEPE  | -40°C to +85°C | 16 Plastic DIP |
+| PART | TEMP RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX312F ESE | -40°C to +85°C | 16 SO |
+| MAX312FEPE | -40°C to +85°C | 16 Plastic DIP |
 
 Ordering Information continued at end of data sheet.
 
@@ -76,16 +76,16 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| (Voltages Referenced to GND.)                                                                |                                                                                           |
-|----------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
-| V+...........................................................................-0.3V           | to +44V                                                                                   |
-| V-                                                                                           | ............................................................................-44V to +0.3V |
-| V+ to V-...................................................................-0.3V             | to +44V                                                                                   |
-| IN_ .........................................................                                | (V- - 0.3V) to (V- + 40V)                                                                 |
-| NO_, NC_ to COM_ (Note 1) ..................................                                 | -40V to +40V                                                                              |
-| COM_, NO_, NC_ Voltage with Power On (Note 1)..............................................  | -36V to +36V                                                                              |
-| COM_, NO_, NC_ Voltage with Power Off (Note 1).............................................. | -40V to +40V                                                                              |
-| Peak Current COM_, NO_, NC_ (pulsed at 1ms, 10% duty cycle)                                  | ................................ ± 300mA                                                  |
+| (Voltages Referenced to GND.) |  |
+| - | - |
+| V+...........................................................................-0.3V | to +44V |
+| V- | ............................................................................-44V to +0.3V |
+| V+ to V-...................................................................-0.3V | to +44V |
+| IN_ ......................................................... | (V- - 0.3V) to (V- + 40V) |
+| NO_, NC_ to COM_ (Note 1) .................................. | -40V to +40V |
+| COM_, NO_, NC_ Voltage with Power On (Note 1).............................................. | -36V to +36V |
+| COM_, NO_, NC_ Voltage with Power Off (Note 1).............................................. | -40V to +40V |
+| Peak Current COM_, NO_, NC_ (pulsed at 1ms, 10% duty cycle) | ................................ ± 300mA |
 
 Continuous Current (any other terminal)..........................
 
@@ -119,30 +119,30 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (V+ = +15V, V- = -15V, VIH = +2.4V, VIL = +0.8V, GND = 0V, TA = TMIN to TMAX, unless otherwise noted. Typical values are at TA = +25 ° C.) (Notes 2, 3)
 
-| PARAMETER                                     | SYMBOL                  | CONDITIONS                                        | T A   | MIN   |   TYP | MAX   | UNITS   |
-|-----------------------------------------------|-------------------------|---------------------------------------------------|-------|-------|-------|-------|---------|
-| ANALOG SWITCH                                 |                         |                                                   |       |       |       |       |         |
-| Fault-Free Analog Signal Range                | V COM_ , V NO_ , V      | NC_                                               | E     | V-    |       | V+    | V       |
-| On-Resistance                                 | R ON                    | I COM_ = 10mA; V NO_ , V NC_ = ± 10V              | +25°C |       |     8 | 10    | Ω       |
-|                                               | R ON                    | I COM_ = 10mA; V NO_ , V NC_ = ± 10V              | E     |       |       | 13    | Ω       |
-| On-Resistance Match Between Channels (Note 4) | ∆ R ON                  | I COM_ = 10mA; V NO_ , V NC_ = ± 10V              | +25°C |       |  0.05 | 0.5   | Ω       |
-| On-Resistance Match Between Channels (Note 4) | ∆ R ON                  | I COM_ = 10mA; V NO_ , V NC_ = ± 10V              | E     |       |       | 0.75  | Ω       |
-| On-Resistance Flatness (Note 5)               | R FLAT(ON)              | I COM_ = 10mA; V NO_ , V NC_ = ± 5V, 0V           | +25°C |       |  0.25 | 1     | Ω       |
-| On-Resistance Flatness (Note 5)               | R FLAT(ON)              | I COM_ = 10mA; V NO_ , V NC_ = ± 5V, 0V           | E     |       |       | 1.25  | Ω       |
-| NO_, NC_ Off-Leakage Current (Note 6)         | I NO_(OFF) , I NC_(OFF) | V COM_ = ± 10V; V NO_ , V NC_ = ± 10V             | +25°C | -1    |       | +1    | nA      |
-| NO_, NC_ Off-Leakage Current (Note 6)         | I NO_(OFF) , I NC_(OFF) | V COM_ = ± 10V; V NO_ , V NC_ = ± 10V             | E     | -60   |       | +60   | nA      |
-| COM_ Off-Leakage Current (Note 6)             | I COM_(OFF)             | V COM_ = ± 10V; V NO_ , V NC_ = ± 10V             | +25°C | -1    |       | +1    | nA      |
-| COM_ Off-Leakage Current (Note 6)             | I COM_(OFF)             | V COM_ = ± 10V; V NO_ , V NC_ = ± 10V             | E     | -60   |       | +60   | nA      |
-| COM_ On-Leakage Current (Note 6)              | I COM_(ON)              | V COM_ = ± 10V; V NO_ , V NC_ = ± 10V or floating | +25°C | -2    |       | +2    | nA      |
-| COM_ On-Leakage Current (Note 6)              | I COM_(ON)              | V COM_ = ± 10V; V NO_ , V NC_ = ± 10V or floating | E     | -60   |       | +60   | nA      |
-| FAULT                                         |                         |                                                   |       |       |       |       |         |
-| Fault-Protected Analog Signal Range           | V COM_ , V NO_, V NC_   | V+ = +15V, V- = -15V                              | E     | -36   |       | +36   | V       |
-| Fault-Protected Analog Signal Range           | V COM_ , V NO_, V NC_   | V+ = 0V, V- = -15V                                | E     | -36   |       | +36   | V       |
-| Fault-Protected Analog Signal Range           | V COM_ , V NO_, V NC_   | V+ = V- = 0V                                      | E     | -40   |       | +40   | V       |
-| NO_ or NC_ Off-Leakage Current (Note 6)       | I NO_(OFF) , I NC_(OFF) | V NO_ , V NC_ = ± 36V; V+ = +15V, 0V; V- = -15V   | +25°C | -1    |       | +1    | µA      |
-| NO_ or NC_ Off-Leakage Current (Note 6)       | I NO_(OFF) , I NC_(OFF) | V NO_ , V NC_ = ± 36V; V+ = +15V, 0V; V- = -15V   | E     | -10   |       | +10   | µA      |
-| COM_ Off-Leakage Current (Note 6)             | I COM_(OFF)             | V COM_ = ± 36V; V+ = +15V, 0V; V- = -15V          | +25°C | -1    |       | +1    | µA      |
-| COM_ Off-Leakage Current (Note 6)             | I COM_(OFF)             | V COM_ = ± 36V; V+ = +15V, 0V; V- = -15V          | E     | -10   |       | +10   | µA      |
+| PARAMETER | SYMBOL | CONDITIONS | T A | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| ANALOG SWITCH |  |  |  |  |  |  |  |
+| Fault-Free Analog Signal Range | V COM_ , V NO_ , V | NC_ | E | V- |  | V+ | V |
+| On-Resistance | R ON | I COM_ = 10mA; V NO_ , V NC_ = ± 10V | +25°C |  | 8 | 10 | Ω |
+|  | R ON | I COM_ = 10mA; V NO_ , V NC_ = ± 10V | E |  |  | 13 | Ω |
+| On-Resistance Match Between Channels (Note 4) | ∆ R ON | I COM_ = 10mA; V NO_ , V NC_ = ± 10V | +25°C |  | 0.05 | 0.5 | Ω |
+| On-Resistance Match Between Channels (Note 4) | ∆ R ON | I COM_ = 10mA; V NO_ , V NC_ = ± 10V | E |  |  | 0.75 | Ω |
+| On-Resistance Flatness (Note 5) | R FLAT(ON) | I COM_ = 10mA; V NO_ , V NC_ = ± 5V, 0V | +25°C |  | 0.25 | 1 | Ω |
+| On-Resistance Flatness (Note 5) | R FLAT(ON) | I COM_ = 10mA; V NO_ , V NC_ = ± 5V, 0V | E |  |  | 1.25 | Ω |
+| NO_, NC_ Off-Leakage Current (Note 6) | I NO_(OFF) , I NC_(OFF) | V COM_ = ± 10V; V NO_ , V NC_ = ± 10V | +25°C | -1 |  | +1 | nA |
+| NO_, NC_ Off-Leakage Current (Note 6) | I NO_(OFF) , I NC_(OFF) | V COM_ = ± 10V; V NO_ , V NC_ = ± 10V | E | -60 |  | +60 | nA |
+| COM_ Off-Leakage Current (Note 6) | I COM_(OFF) | V COM_ = ± 10V; V NO_ , V NC_ = ± 10V | +25°C | -1 |  | +1 | nA |
+| COM_ Off-Leakage Current (Note 6) | I COM_(OFF) | V COM_ = ± 10V; V NO_ , V NC_ = ± 10V | E | -60 |  | +60 | nA |
+| COM_ On-Leakage Current (Note 6) | I COM_(ON) | V COM_ = ± 10V; V NO_ , V NC_ = ± 10V or floating | +25°C | -2 |  | +2 | nA |
+| COM_ On-Leakage Current (Note 6) | I COM_(ON) | V COM_ = ± 10V; V NO_ , V NC_ = ± 10V or floating | E | -60 |  | +60 | nA |
+| FAULT |  |  |  |  |  |  |  |
+| Fault-Protected Analog Signal Range | V COM_ , V NO_, V NC_ | V+ = +15V, V- = -15V | E | -36 |  | +36 | V |
+| Fault-Protected Analog Signal Range | V COM_ , V NO_, V NC_ | V+ = 0V, V- = -15V | E | -36 |  | +36 | V |
+| Fault-Protected Analog Signal Range | V COM_ , V NO_, V NC_ | V+ = V- = 0V | E | -40 |  | +40 | V |
+| NO_ or NC_ Off-Leakage Current (Note 6) | I NO_(OFF) , I NC_(OFF) | V NO_ , V NC_ = ± 36V; V+ = +15V, 0V; V- = -15V | +25°C | -1 |  | +1 | µA |
+| NO_ or NC_ Off-Leakage Current (Note 6) | I NO_(OFF) , I NC_(OFF) | V NO_ , V NC_ = ± 36V; V+ = +15V, 0V; V- = -15V | E | -10 |  | +10 | µA |
+| COM_ Off-Leakage Current (Note 6) | I COM_(OFF) | V COM_ = ± 36V; V+ = +15V, 0V; V- = -15V | +25°C | -1 |  | +1 | µA |
+| COM_ Off-Leakage Current (Note 6) | I COM_(OFF) | V COM_ = ± 36V; V+ = +15V, 0V; V- = -15V | E | -10 |  | +10 | µA |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -154,38 +154,38 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (V+ = +15V, V- = -15V, VIH = +2.4V, VIL = +0.8V, GND = 0V, TA = TMIN to TMAX, unless otherwise noted. Typical values are at TA = +25 ° C.) (Notes 2, 3)
 
-| PARAMETER                                            | SYMBOL        | CONDITIONS                                                | T A   | MIN      |   TYP | MAX      | UNITS   |
-|------------------------------------------------------|---------------|-----------------------------------------------------------|-------|----------|-------|----------|---------|
-| NO_ or NC_ Leakage Current (Note 6)                  | I NO_ , I NC_ | V NO_ , V NC_ = ± 40V; V+ = V- = 0V                       | +25°C | -1       |       | +1       | µA      |
-| NO_ or NC_ Leakage Current (Note 6)                  | I NO_ , I NC_ | V NO_ , V NC_ = ± 40V; V+ = V- = 0V                       | E     | -10      |       | +10      | µA      |
-| COM_ Leakage Current                                 | I COM_        | V COM_ = ± 40V; V+ = V- = 0V                              | +25°C | -1       |       | +1       | µA      |
-| (Note 6)                                             | I COM_        | V COM_ = ± 40V; V+ = V- = 0V                              | E     | -10      |       | +10      |         |
-| Fault-Trip Threshold                                 |               |                                                           | E     | V- - 0.4 |       | V+ + 0.4 | V       |
-| ± Fault Response Time                                | t RES         | V NO_ , V NC_ = ± 36V; R L = 300 Ω                        | E     |          |   600 |          | ns      |
-| ± Fault Recovery Time                                | t REC         | V NO_ , V NC_ = ± 36V; R L = 300 Ω                        | E     |          |     1 |          | µs      |
-| SWITCH DYNAMICS                                      |               |                                                           |       |          |       |          |         |
-| Turn-On Time                                         | t ON          | V NO_ or V NC_ = ± 10V, R L = 300 Ω , CL = 35pF, Figure 2 | +25°C |          |   115 | 225      | ns      |
-| Turn-On Time                                         | t ON          | V NO_ or V NC_ = ± 10V, R L = 300 Ω , CL = 35pF, Figure 2 | E     |          |       | 275      | ns      |
-| Turn-Off Time                                        | t OFF         | V NO_ or V NC_ = ± 10V, R L = 300 Ω , CL = 35pF, Figure 2 | +25°C |          |    70 | 185      | ns      |
-| Turn-Off Time                                        | t OFF         | V NO_ or V NC_ = ± 10V, R L = 300 Ω , CL = 35pF, Figure 2 | E     |          |       | 235      | ns      |
-| Break-Before-Make Time Delay (MAX314F Only) (Note 7) | t BBM         | V NO_ or V NC_ = ± 10V, R L = 100 Ω , CL = 10pF, Figure 3 | +25°C | 5        |    45 |          | ns      |
-| Break-Before-Make Time Delay (MAX314F Only) (Note 7) | t BBM         | V NO_ or V NC_ = ± 10V, R L = 100 Ω , CL = 10pF, Figure 3 | E     | 2        |       |          | ns      |
-| Charge Injection                                     | Q             | V GEN = 0V, R GEN = 0 Ω , CL = 1nF, Figure 4              | +25°C |          |    70 |          | pC      |
-| NO_ or NC_ Off-Capacitance                           | CN_(OFF)      | f = 1MHz, Figure 5                                        | +25°C |          |    20 |          | pF      |
-| COM_ Off-Capacitance                                 | CCOM_(OFF)    | f = 1MHz, Figure 5                                        | +25°C |          |    20 |          | pF      |
-| COM_ On-Capacitance                                  | CCOM_(ON)     | f = 1MHz, Figure 5                                        | +25°C |          |    43 |          | pF      |
-| Off-Isolation (Note 8)                               | V ISO         | f = 1MHz, R L = 50 Ω , CL = 15pF, P IN = 0dBm, Figure 6   | +25°C |          |   -55 |          | dB      |
-| Channel-to-Channel Crosstalk (Note 9)                | V CT          | f = 1MHz, R L = 50 Ω , CL = 15pF, P IN = 0dBm, Figure 6   | +25°C |          |  -104 |          | dB      |
-| LOGIC INPUT                                          |               |                                                           |       |          |       |          |         |
-| Input Logic High                                     | V IH          |                                                           | E     | 2.4      |       |          | V       |
-| Input Logic Low                                      | V IL          |                                                           | E     |          |       | 0.8      | V       |
-| Input Leakage Current                                | I IN          | V IN_ = 0V or V+                                          | E     | -1       |       | +1       | µA      |
-| POWER SUPPLY                                         |               |                                                           |       |          |       |          |         |
-| Power-Supply Range                                   | V+, V-        |                                                           | E     | ± 4.5    |       | ± 20     | V       |
-| V+ Supply Current                                    | I+            | All V IN_ = +5V, V COM_ = 0V                              | +25°C | 340      |       | 500      | µA      |
-| V+ Supply Current                                    | I+            | All V IN_ = +5V, V COM_ = 0V                              | E     |          |       | 700      | µA      |
-| V+ Supply Current                                    | I+            | All V IN_ = 0V or V+, V COM_ = 0V                         | +25°C |          |   140 | 250      | µA      |
-| V+ Supply Current                                    | I+            | All V IN_ = 0V or V+, V COM_ = 0V                         | E     |          |       | 350      | µA      |
+| PARAMETER | SYMBOL | CONDITIONS | T A | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| NO_ or NC_ Leakage Current (Note 6) | I NO_ , I NC_ | V NO_ , V NC_ = ± 40V; V+ = V- = 0V | +25°C | -1 |  | +1 | µA |
+| NO_ or NC_ Leakage Current (Note 6) | I NO_ , I NC_ | V NO_ , V NC_ = ± 40V; V+ = V- = 0V | E | -10 |  | +10 | µA |
+| COM_ Leakage Current | I COM_ | V COM_ = ± 40V; V+ = V- = 0V | +25°C | -1 |  | +1 | µA |
+| (Note 6) | I COM_ | V COM_ = ± 40V; V+ = V- = 0V | E | -10 |  | +10 |  |
+| Fault-Trip Threshold |  |  | E | V- - 0.4 |  | V+ + 0.4 | V |
+| ± Fault Response Time | t RES | V NO_ , V NC_ = ± 36V; R L = 300 Ω | E |  | 600 |  | ns |
+| ± Fault Recovery Time | t REC | V NO_ , V NC_ = ± 36V; R L = 300 Ω | E |  | 1 |  | µs |
+| SWITCH DYNAMICS |  |  |  |  |  |  |  |
+| Turn-On Time | t ON | V NO_ or V NC_ = ± 10V, R L = 300 Ω , CL = 35pF, Figure 2 | +25°C |  | 115 | 225 | ns |
+| Turn-On Time | t ON | V NO_ or V NC_ = ± 10V, R L = 300 Ω , CL = 35pF, Figure 2 | E |  |  | 275 | ns |
+| Turn-Off Time | t OFF | V NO_ or V NC_ = ± 10V, R L = 300 Ω , CL = 35pF, Figure 2 | +25°C |  | 70 | 185 | ns |
+| Turn-Off Time | t OFF | V NO_ or V NC_ = ± 10V, R L = 300 Ω , CL = 35pF, Figure 2 | E |  |  | 235 | ns |
+| Break-Before-Make Time Delay (MAX314F Only) (Note 7) | t BBM | V NO_ or V NC_ = ± 10V, R L = 100 Ω , CL = 10pF, Figure 3 | +25°C | 5 | 45 |  | ns |
+| Break-Before-Make Time Delay (MAX314F Only) (Note 7) | t BBM | V NO_ or V NC_ = ± 10V, R L = 100 Ω , CL = 10pF, Figure 3 | E | 2 |  |  | ns |
+| Charge Injection | Q | V GEN = 0V, R GEN = 0 Ω , CL = 1nF, Figure 4 | +25°C |  | 70 |  | pC |
+| NO_ or NC_ Off-Capacitance | CN_(OFF) | f = 1MHz, Figure 5 | +25°C |  | 20 |  | pF |
+| COM_ Off-Capacitance | CCOM_(OFF) | f = 1MHz, Figure 5 | +25°C |  | 20 |  | pF |
+| COM_ On-Capacitance | CCOM_(ON) | f = 1MHz, Figure 5 | +25°C |  | 43 |  | pF |
+| Off-Isolation (Note 8) | V ISO | f = 1MHz, R L = 50 Ω , CL = 15pF, P IN = 0dBm, Figure 6 | +25°C |  | -55 |  | dB |
+| Channel-to-Channel Crosstalk (Note 9) | V CT | f = 1MHz, R L = 50 Ω , CL = 15pF, P IN = 0dBm, Figure 6 | +25°C |  | -104 |  | dB |
+| LOGIC INPUT |  |  |  |  |  |  |  |
+| Input Logic High | V IH |  | E | 2.4 |  |  | V |
+| Input Logic Low | V IL |  | E |  |  | 0.8 | V |
+| Input Leakage Current | I IN | V IN_ = 0V or V+ | E | -1 |  | +1 | µA |
+| POWER SUPPLY |  |  |  |  |  |  |  |
+| Power-Supply Range | V+, V- |  | E | ± 4.5 |  | ± 20 | V |
+| V+ Supply Current | I+ | All V IN_ = +5V, V COM_ = 0V | +25°C | 340 |  | 500 | µA |
+| V+ Supply Current | I+ | All V IN_ = +5V, V COM_ = 0V | E |  |  | 700 | µA |
+| V+ Supply Current | I+ | All V IN_ = 0V or V+, V COM_ = 0V | +25°C |  | 140 | 250 | µA |
+| V+ Supply Current | I+ | All V IN_ = 0V or V+, V COM_ = 0V | E |  |  | 350 | µA |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -195,46 +195,46 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (V+ = +15V, V- = -15V, VIH = +2.4V, VIL = +0.8V, GND = 0V, TA = TMIN to TMAX, unless otherwise noted. Typical values are at TA = +25 ° C.) (Notes 2, 3)
 
-| PARAMETER          | SYMBOL   | CONDITIONS                        | T A   |   TYP |   MAX | UNITS   |
-|--------------------|----------|-----------------------------------|-------|-------|-------|---------|
-| V- Supply Current  | I-       | All V IN_ = +5V, V COM_ = 0V      | +25°C |   140 |   200 | µA      |
-| V- Supply Current  | I-       | All V IN_ = +5V, V COM_ = 0V      | E     |       |   300 | µA      |
-| V- Supply Current  | I-       | All V IN_ = 0V or V+, V COM_ = 0V | +25°C |   140 |   250 | µA      |
-| V- Supply Current  | I-       | All V IN_ = 0V or V+, V COM_ = 0V | E     |       |   350 | µA      |
-| GND Supply Current | I GND    | All V IN_ = +5V, V COM_ = 0V      | +25°C |   200 |   300 | µA      |
-| GND Supply Current | I GND    | All V IN_ = +5V, V COM_ = 0V      | E     |       |   400 | µA      |
-| GND Supply Current | I GND    | All V IN_ = 0V or V+, V COM_ = 0V | +25°C |     0 |     1 | µA      |
-| GND Supply Current | I GND    | All V IN_ = 0V or V+, V COM_ = 0V | E     |       |    10 | µA      |
+| PARAMETER | SYMBOL | CONDITIONS | T A | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| V- Supply Current | I- | All V IN_ = +5V, V COM_ = 0V | +25°C | 140 | 200 | µA |
+| V- Supply Current | I- | All V IN_ = +5V, V COM_ = 0V | E |  | 300 | µA |
+| V- Supply Current | I- | All V IN_ = 0V or V+, V COM_ = 0V | +25°C | 140 | 250 | µA |
+| V- Supply Current | I- | All V IN_ = 0V or V+, V COM_ = 0V | E |  | 350 | µA |
+| GND Supply Current | I GND | All V IN_ = +5V, V COM_ = 0V | +25°C | 200 | 300 | µA |
+| GND Supply Current | I GND | All V IN_ = +5V, V COM_ = 0V | E |  | 400 | µA |
+| GND Supply Current | I GND | All V IN_ = 0V or V+, V COM_ = 0V | +25°C | 0 | 1 | µA |
+| GND Supply Current | I GND | All V IN_ = 0V or V+, V COM_ = 0V | E |  | 10 | µA |
 
 ## ELECTRICAL CHARACTERISTICS-Single +12V Supply
 
 (V+ = +12V, V- = 0V, VIH = +2.4V, VIL = +0.8V, GND = 0V, TA = TMIN to TMAX, unless otherwise noted. Typical values are at TA = +25 ° C.) (Notes 2, 3)
 
-| PARAMETER                                     | SYMBOL                  | CONDITIONS                                                 | T A           | MIN           | TYP           | MAX           | UNITS         |
-|-----------------------------------------------|-------------------------|------------------------------------------------------------|---------------|---------------|---------------|---------------|---------------|
-| ANALOG SWITCH                                 | ANALOG SWITCH           | ANALOG SWITCH                                              | ANALOG SWITCH | ANALOG SWITCH | ANALOG SWITCH | ANALOG SWITCH | ANALOG SWITCH |
-| Fault-Free Analog Signal Range                | V COM_ , V NO_ , V NC_  |                                                            | E             | 0             |               | V+            | V             |
-| On-Resistance                                 | R ON                    | I COM_ = 10mA; V NO_ , V NC_ = +10V                        | +25 ° C       |               | 16            | 25            | Ω             |
-| On-Resistance                                 | R ON                    | I COM_ = 10mA; V NO_ , V NC_ = +10V                        | E             |               |               | 30            | Ω             |
-| On-Resistance Match Between Channels (Note 4) | ∆ R ON                  | I COM_ = 10mA; V NO_ , V NC_ = +10V                        | +25 ° C       |               | 0.4           | 1.5           | Ω             |
-| On-Resistance Match Between Channels (Note 4) | ∆ R ON                  | I COM_ = 10mA; V NO_ , V NC_ = +10V                        | E             |               |               | 2             | Ω             |
-| On-Resistance Flatness                        | R FLAT(ON)              | I COM_ = 10mA; V NO_ , V NC_ = +2V, +6V, +10V              | +25 ° C       |               | 3             | 6             | Ω             |
-| On-Resistance Flatness                        | R FLAT(ON)              | I COM_ = 10mA; V NO_ , V NC_ = +2V, +6V, +10V              | E             |               |               | 7             | Ω             |
-| NO_, NC_ Off-Leakage Current (Note 6)         | I NO_(OFF) , I NC_(OFF) | V COM_ = +1V, +10V; V NO_ , V NC_ = +10V, +1V              | +25 ° C       | -1            |               | +1            | nA            |
-| NO_, NC_ Off-Leakage Current (Note 6)         | I NO_(OFF) , I NC_(OFF) | V COM_ = +1V, +10V; V NO_ , V NC_ = +10V, +1V              | E             | -60           |               | +60           | nA            |
-| COM_ Off-Leakage Current (Note 6)             | I COM_(OFF)             | V COM_ = +1V, +10V; V NO_ , V NC_ = +10V, +1V              | +25 ° C       | -1            |               | +1            | nA            |
-| COM_ Off-Leakage Current (Note 6)             | I COM_(OFF)             | V COM_ = +1V, +10V; V NO_ , V NC_ = +10V, +1V              | E             | -60           |               | +60           | nA            |
-| COM_ On-Leakage Current (Note 6)              | I COM_(ON)              | V COM_ = +1V, +10V; V NO_ , V NC_ = +1V, +10V, or floating | +25 ° C       | -2            |               | +2            | nA            |
-| COM_ On-Leakage Current (Note 6)              | I COM_(ON)              | V COM_ = +1V, +10V; V NO_ , V NC_ = +1V, +10V, or floating | E             | -60           |               | +60           | nA            |
-| FAULT                                         | FAULT                   | FAULT                                                      | FAULT         | FAULT         | FAULT         | FAULT         | FAULT         |
-| Fault-Protected Analog Signal Range           | V COM_ , V NO_ , V NC_  | V+ = +12V, V- = 0V                                         | E             | -36           |               | +36           | V             |
-| Fault-Protected Analog Signal Range           | V COM_ , V NO_ , V NC_  | V+ = V- = 0V                                               | E             | -40           |               | +40           | V             |
-| NO_ or NC_ Off-Leakage Current (Note 6)       | I NO_(OFF) , I NC_(OFF) | V NO_ , V NC_ = ± 36V; V+ = +12V; V- = 0V                  | +25 ° C       | -1            |               | +1            | µA            |
-| NO_ or NC_ Off-Leakage Current (Note 6)       | I NO_(OFF) , I NC_(OFF) | V NO_ , V NC_ = ± 36V; V+ = +12V; V- = 0V                  | E             | -10           |               | +10           | µA            |
-| COM_ Off-Leakage Current (Note 6)             | I COM_(OFF)             | V NO_ , V NC_ = ± 36V; V+ = +12V; V- = 0V                  | +25 ° C       | -1            |               | +1            | µA            |
-| COM_ Off-Leakage Current (Note 6)             | I COM_(OFF)             | V NO_ , V NC_ = ± 36V; V+ = +12V; V- = 0V                  | E             | -10           |               | +10           | µA            |
-| NO_ or NC_ Leakage Current (Note 6)           | I NO_ , I NC_           | V+ = V- = 0V; V NO_ , V NC_ = ± 40V                        | +25 ° C       | -1            |               | +1            | µA            |
-| NO_ or NC_ Leakage Current (Note 6)           | I NO_ , I NC_           | V+ = V- = 0V; V NO_ , V NC_ = ± 40V                        | E             | -10           |               | +10           | µA            |
+| PARAMETER | SYMBOL | CONDITIONS | T A | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| ANALOG SWITCH | ANALOG SWITCH | ANALOG SWITCH | ANALOG SWITCH | ANALOG SWITCH | ANALOG SWITCH | ANALOG SWITCH | ANALOG SWITCH |
+| Fault-Free Analog Signal Range | V COM_ , V NO_ , V NC_ |  | E | 0 |  | V+ | V |
+| On-Resistance | R ON | I COM_ = 10mA; V NO_ , V NC_ = +10V | +25 ° C |  | 16 | 25 | Ω |
+| On-Resistance | R ON | I COM_ = 10mA; V NO_ , V NC_ = +10V | E |  |  | 30 | Ω |
+| On-Resistance Match Between Channels (Note 4) | ∆ R ON | I COM_ = 10mA; V NO_ , V NC_ = +10V | +25 ° C |  | 0.4 | 1.5 | Ω |
+| On-Resistance Match Between Channels (Note 4) | ∆ R ON | I COM_ = 10mA; V NO_ , V NC_ = +10V | E |  |  | 2 | Ω |
+| On-Resistance Flatness | R FLAT(ON) | I COM_ = 10mA; V NO_ , V NC_ = +2V, +6V, +10V | +25 ° C |  | 3 | 6 | Ω |
+| On-Resistance Flatness | R FLAT(ON) | I COM_ = 10mA; V NO_ , V NC_ = +2V, +6V, +10V | E |  |  | 7 | Ω |
+| NO_, NC_ Off-Leakage Current (Note 6) | I NO_(OFF) , I NC_(OFF) | V COM_ = +1V, +10V; V NO_ , V NC_ = +10V, +1V | +25 ° C | -1 |  | +1 | nA |
+| NO_, NC_ Off-Leakage Current (Note 6) | I NO_(OFF) , I NC_(OFF) | V COM_ = +1V, +10V; V NO_ , V NC_ = +10V, +1V | E | -60 |  | +60 | nA |
+| COM_ Off-Leakage Current (Note 6) | I COM_(OFF) | V COM_ = +1V, +10V; V NO_ , V NC_ = +10V, +1V | +25 ° C | -1 |  | +1 | nA |
+| COM_ Off-Leakage Current (Note 6) | I COM_(OFF) | V COM_ = +1V, +10V; V NO_ , V NC_ = +10V, +1V | E | -60 |  | +60 | nA |
+| COM_ On-Leakage Current (Note 6) | I COM_(ON) | V COM_ = +1V, +10V; V NO_ , V NC_ = +1V, +10V, or floating | +25 ° C | -2 |  | +2 | nA |
+| COM_ On-Leakage Current (Note 6) | I COM_(ON) | V COM_ = +1V, +10V; V NO_ , V NC_ = +1V, +10V, or floating | E | -60 |  | +60 | nA |
+| FAULT | FAULT | FAULT | FAULT | FAULT | FAULT | FAULT | FAULT |
+| Fault-Protected Analog Signal Range | V COM_ , V NO_ , V NC_ | V+ = +12V, V- = 0V | E | -36 |  | +36 | V |
+| Fault-Protected Analog Signal Range | V COM_ , V NO_ , V NC_ | V+ = V- = 0V | E | -40 |  | +40 | V |
+| NO_ or NC_ Off-Leakage Current (Note 6) | I NO_(OFF) , I NC_(OFF) | V NO_ , V NC_ = ± 36V; V+ = +12V; V- = 0V | +25 ° C | -1 |  | +1 | µA |
+| NO_ or NC_ Off-Leakage Current (Note 6) | I NO_(OFF) , I NC_(OFF) | V NO_ , V NC_ = ± 36V; V+ = +12V; V- = 0V | E | -10 |  | +10 | µA |
+| COM_ Off-Leakage Current (Note 6) | I COM_(OFF) | V NO_ , V NC_ = ± 36V; V+ = +12V; V- = 0V | +25 ° C | -1 |  | +1 | µA |
+| COM_ Off-Leakage Current (Note 6) | I COM_(OFF) | V NO_ , V NC_ = ± 36V; V+ = +12V; V- = 0V | E | -10 |  | +10 | µA |
+| NO_ or NC_ Leakage Current (Note 6) | I NO_ , I NC_ | V+ = V- = 0V; V NO_ , V NC_ = ± 40V | +25 ° C | -1 |  | +1 | µA |
+| NO_ or NC_ Leakage Current (Note 6) | I NO_ , I NC_ | V+ = V- = 0V; V NO_ , V NC_ = ± 40V | E | -10 |  | +10 | µA |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -244,30 +244,30 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (V+ = +12V, V- = 0V, VIH = +2.4V, VIL = +0.8V, GND = 0V, TA = TMIN to TMAX, unless otherwise noted. Typical values are at TA = +25 ° C.) (Notes 2, 3)
 
-| PARAMETER                                            | SYMBOL          | CONDITIONS                                               | T A             | MIN             | TYP             | MAX             | UNITS           |
-|------------------------------------------------------|-----------------|----------------------------------------------------------|-----------------|-----------------|-----------------|-----------------|-----------------|
-| COM_ Leakage Current (Note 6)                        | I COM_          | V+ = V- = 0V; V NO_ , V NC_ = ± 40V                      | +25 ° C         | -1              |                 | +1              | µA              |
-| COM_ Leakage Current (Note 6)                        | I COM_          | V+ = V- = 0V; V NO_ , V NC_ = ± 40V                      | E               | -10             |                 | +10             | µA              |
-| Fault Response Time                                  | t RES           | V NO_ , V NC_ = +36V; R L = 300 Ω                        | E               |                 | 200             |                 | ns              |
-| Fault Recovery Time                                  | t REC           | V NO_ , V NC_ = +36V; R L = 300 Ω                        | E               |                 | 1               |                 | µs              |
-| SWITCH DYNAMICS                                      | SWITCH DYNAMICS | SWITCH DYNAMICS                                          | SWITCH DYNAMICS | SWITCH DYNAMICS | SWITCH DYNAMICS | SWITCH DYNAMICS | SWITCH DYNAMICS |
-| Turn-On Time                                         | t ON            | V NO_ or V NC_ = +10V, R L = 300 Ω , CL = 35pF, Figure 2 | +25 ° C         |                 | 140             | 325             | ns              |
-| Turn-On Time                                         | t ON            | V NO_ or V NC_ = +10V, R L = 300 Ω , CL = 35pF, Figure 2 | E               |                 |                 | 425             | ns              |
-| Turn-Off Time                                        | t OFF           | V NO_ or V NC_ = +10V, R L = 300 Ω , CL = 35pF, Figure 2 | +25 ° C         |                 | 75              | 175             | ns              |
-| Turn-Off Time                                        | t OFF           | V NO_ or V NC_ = +10V, R L = 300 Ω , CL = 35pF, Figure 2 | E               |                 |                 | 225             | ns              |
-| Break-Before-Make Time Delay (MAX314F Only) (Note 6) | t BBM           | V NO_ or V NC_ = +10V, R L = 100 Ω , CL = 10pF, Figure 3 | +25 ° C         | 10              | 65              |                 | ns              |
-| Break-Before-Make Time Delay (MAX314F Only) (Note 6) | t BBM           | V NO_ or V NC_ = +10V, R L = 100 Ω , CL = 10pF, Figure 3 | E               | 5               |                 |                 | ns              |
-| Charge Injection                                     | Q               | V GEN = 0V, R GEN = 0 Ω , CL = 1nF, Figure 4             | +25 ° C         |                 | -10             |                 | pC              |
-| LOGIC INPUT                                          | LOGIC INPUT     | LOGIC INPUT                                              | LOGIC INPUT     | LOGIC INPUT     | LOGIC INPUT     | LOGIC INPUT     | LOGIC INPUT     |
-| Input Logic High                                     | V IH            |                                                          | E               | 2.4             |                 |                 | V               |
-| Input Logic Low                                      | V IL            |                                                          | E               |                 |                 | 0.8             | V               |
-| Input Leakage Current (Note 6)                       | I IN            | V IN_ = 0V or V+                                         | E               | -1              |                 | +1              | µA              |
-| POWER SUPPLY                                         | POWER SUPPLY    | POWER SUPPLY                                             | POWER SUPPLY    | POWER SUPPLY    | POWER SUPPLY    | POWER SUPPLY    | POWER SUPPLY    |
-| Power-Supply Range                                   | V+              |                                                          | E               | +9              |                 | +36             | V               |
-| V+ Supply Current                                    | I+              | All V IN_ = +5V, V COM_ = +6V                            | +25 ° C         |                 | 160             | 300             | µA              |
-| V+ Supply Current                                    | I+              | All V IN_ = +5V, V COM_ = +6V                            | E               |                 |                 | 400             | µA              |
-| V+ Supply Current                                    | I+              | All V IN_ = 0V or V+, V COM_ = +6V                       | +25 ° C         |                 | 70              | 150             | µA              |
-| V+ Supply Current                                    | I+              | All V IN_ = 0V or V+, V COM_ = +6V                       | E               |                 |                 | 250             | µA              |
+| PARAMETER | SYMBOL | CONDITIONS | T A | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| COM_ Leakage Current (Note 6) | I COM_ | V+ = V- = 0V; V NO_ , V NC_ = ± 40V | +25 ° C | -1 |  | +1 | µA |
+| COM_ Leakage Current (Note 6) | I COM_ | V+ = V- = 0V; V NO_ , V NC_ = ± 40V | E | -10 |  | +10 | µA |
+| Fault Response Time | t RES | V NO_ , V NC_ = +36V; R L = 300 Ω | E |  | 200 |  | ns |
+| Fault Recovery Time | t REC | V NO_ , V NC_ = +36V; R L = 300 Ω | E |  | 1 |  | µs |
+| SWITCH DYNAMICS | SWITCH DYNAMICS | SWITCH DYNAMICS | SWITCH DYNAMICS | SWITCH DYNAMICS | SWITCH DYNAMICS | SWITCH DYNAMICS | SWITCH DYNAMICS |
+| Turn-On Time | t ON | V NO_ or V NC_ = +10V, R L = 300 Ω , CL = 35pF, Figure 2 | +25 ° C |  | 140 | 325 | ns |
+| Turn-On Time | t ON | V NO_ or V NC_ = +10V, R L = 300 Ω , CL = 35pF, Figure 2 | E |  |  | 425 | ns |
+| Turn-Off Time | t OFF | V NO_ or V NC_ = +10V, R L = 300 Ω , CL = 35pF, Figure 2 | +25 ° C |  | 75 | 175 | ns |
+| Turn-Off Time | t OFF | V NO_ or V NC_ = +10V, R L = 300 Ω , CL = 35pF, Figure 2 | E |  |  | 225 | ns |
+| Break-Before-Make Time Delay (MAX314F Only) (Note 6) | t BBM | V NO_ or V NC_ = +10V, R L = 100 Ω , CL = 10pF, Figure 3 | +25 ° C | 10 | 65 |  | ns |
+| Break-Before-Make Time Delay (MAX314F Only) (Note 6) | t BBM | V NO_ or V NC_ = +10V, R L = 100 Ω , CL = 10pF, Figure 3 | E | 5 |  |  | ns |
+| Charge Injection | Q | V GEN = 0V, R GEN = 0 Ω , CL = 1nF, Figure 4 | +25 ° C |  | -10 |  | pC |
+| LOGIC INPUT | LOGIC INPUT | LOGIC INPUT | LOGIC INPUT | LOGIC INPUT | LOGIC INPUT | LOGIC INPUT | LOGIC INPUT |
+| Input Logic High | V IH |  | E | 2.4 |  |  | V |
+| Input Logic Low | V IL |  | E |  |  | 0.8 | V |
+| Input Leakage Current (Note 6) | I IN | V IN_ = 0V or V+ | E | -1 |  | +1 | µA |
+| POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY |
+| Power-Supply Range | V+ |  | E | +9 |  | +36 | V |
+| V+ Supply Current | I+ | All V IN_ = +5V, V COM_ = +6V | +25 ° C |  | 160 | 300 | µA |
+| V+ Supply Current | I+ | All V IN_ = +5V, V COM_ = +6V | E |  |  | 400 | µA |
+| V+ Supply Current | I+ | All V IN_ = 0V or V+, V COM_ = +6V | +25 ° C |  | 70 | 150 | µA |
+| V+ Supply Current | I+ | All V IN_ = 0V or V+, V COM_ = +6V | E |  |  | 250 | µA |
 
 Note 3: Electrical specifications at -40 ° C are guaranteed by design and not production tested.
 
@@ -321,19 +321,19 @@ Typical Operating Characteristics (continued)
 
 ## Pin Description
 
-| PIN          | PIN          | PIN          | NAME                   | FUNCTION                                                                                                          |
-|--------------|--------------|--------------|------------------------|-------------------------------------------------------------------------------------------------------------------|
-| MAX312F      | MAX313F      | MAX314F      | NAME                   | FUNCTION                                                                                                          |
-| 1, 16, 9, 8  | 1, 16, 9, 8  | 1, 16, 9, 8  | IN1, IN2, IN3, IN4     | Logic-Control Digital Inputs                                                                                      |
-| 2, 15, 10, 7 | 2, 15, 10, 7 | 2, 15, 10, 7 | COM1, COM2, COM3, COM4 | Analog Switch Common Terminals                                                                                    |
-| 3, 14, 11, 6 | -            | -            | NC1, NC2, NC3, NC4     | Analog Switch Normally Closed Terminals                                                                           |
-| -            | 3, 14, 11, 6 | -            | NO1, NO2, NO3, NO4     | Analog Switch Normally Open Terminals                                                                             |
-| -            | -            | 3, 6         | NO1, NO4               | Analog Switch Normally Open Terminals                                                                             |
-| -            | -            | 14, 11       | NC2, NC3               | Analog Switch Normally Closed Terminals                                                                           |
-| 4            | 4            | 4            | V-                     | Negative-Supply Voltage Input. Connect to GND for single- supply operation. Bypass with a 0.1µF capacitor to GND. |
-| 5            | 5            | 5            | GND                    | Ground. Connect to digital ground.                                                                                |
-| 12           | 12           | 12           | N.C.                   | No Connection. Not internally connected.                                                                          |
-| 13           | 13           | 13           | V+                     | Positive-Supply Voltage Input. Bypass with a 0.1µF capacitor to GND.                                              |
+| PIN | PIN | PIN | NAME | FUNCTION |
+| - | - | - | - | - |
+| MAX312F | MAX313F | MAX314F | NAME | FUNCTION |
+| 1, 16, 9, 8 | 1, 16, 9, 8 | 1, 16, 9, 8 | IN1, IN2, IN3, IN4 | Logic-Control Digital Inputs |
+| 2, 15, 10, 7 | 2, 15, 10, 7 | 2, 15, 10, 7 | COM1, COM2, COM3, COM4 | Analog Switch Common Terminals |
+| 3, 14, 11, 6 | - | - | NC1, NC2, NC3, NC4 | Analog Switch Normally Closed Terminals |
+| - | 3, 14, 11, 6 | - | NO1, NO2, NO3, NO4 | Analog Switch Normally Open Terminals |
+| - | - | 3, 6 | NO1, NO4 | Analog Switch Normally Open Terminals |
+| - | - | 14, 11 | NC2, NC3 | Analog Switch Normally Closed Terminals |
+| 4 | 4 | 4 | V- | Negative-Supply Voltage Input. Connect to GND for single- supply operation. Bypass with a 0.1µF capacitor to GND. |
+| 5 | 5 | 5 | GND | Ground. Connect to digital ground. |
+| 12 | 12 | 12 | N.C. | No Connection. Not internally connected. |
+| 13 | 13 | 13 | V+ | Positive-Supply Voltage Input. Bypass with a 0.1µF capacitor to GND. |
 
 ## Detailed Description
 
@@ -397,12 +397,12 @@ The MAX312F/MAX313F/MAX314F operate from a single supply between +9V and +36V wh
 
 ## Ordering Information (continued)
 
-| PART        | TEMP RANGE     | PIN-PACKAGE    |
-|-------------|----------------|----------------|
-| MAX313F ESE | -40°C to +85°C | 16 SO          |
-| MAX313FEPE  | -40°C to +85°C | 16 Plastic DIP |
-| MAX314F ESE | -40°C to +85°C | 16 SO          |
-| MAX314FEPE  | -40°C to +85°C | 16 Plastic DIP |
+| PART | TEMP RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX313F ESE | -40°C to +85°C | 16 SO |
+| MAX313FEPE | -40°C to +85°C | 16 Plastic DIP |
+| MAX314F ESE | -40°C to +85°C | 16 SO |
+| MAX314FEPE | -40°C to +85°C | 16 Plastic DIP |
 
 ## Chip Information
 

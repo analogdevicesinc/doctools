@@ -7,21 +7,21 @@ The MAX1833 EV kit is a fully assembled and tested surface-mount printed circuit
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                |
-|---------------|-------|--------------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 10 µ F, 6.3V X5R ceramic capacitors (1206) Taiyo Yuden JMK325BJ106MN or TDK C3225X5R1A106M |
-| C3            |     1 | 0.01µF ceramic capacitor (0805)                                                            |
-| JU1           |     1 | 3-pin header                                                                               |
-| L1            |     1 | 10µH power inductor Sumida CDRH5D18-100                                                    |
-| R1            |     1 | 309k Ω ± 1% resistor (0805)                                                                |
-| R2            |     0 | Not installed (0805)                                                                       |
-| R3            |     1 | 1M Ω ± 5% resistor (0805)                                                                  |
-| R4            |     1 | 220k Ω ± 5% resistor (0805)                                                                |
-| U1            |     1 | MAX1833EUT (6-pin SOT23)                                                                   |
-| None          |     1 | Shunt                                                                                      |
-| None          |     1 | MAX1833 PC board                                                                           |
-| None          |     1 | MAX1832 - MAX1835 data sheet                                                               |
-| None          |     1 | MAX1833EVKIT data sheet                                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 10 µ F, 6.3V X5R ceramic capacitors (1206) Taiyo Yuden JMK325BJ106MN or TDK C3225X5R1A106M |
+| C3 | 1 | 0.01µF ceramic capacitor (0805) |
+| JU1 | 1 | 3-pin header |
+| L1 | 1 | 10µH power inductor Sumida CDRH5D18-100 |
+| R1 | 1 | 309k Ω ± 1% resistor (0805) |
+| R2 | 0 | Not installed (0805) |
+| R3 | 1 | 1M Ω ± 5% resistor (0805) |
+| R4 | 1 | 220k Ω ± 5% resistor (0805) |
+| U1 | 1 | MAX1833EUT (6-pin SOT23) |
+| None | 1 | Shunt |
+| None | 1 | MAX1833 PC board |
+| None | 1 | MAX1832 - MAX1835 data sheet |
+| None | 1 | MAX1833EVKIT data sheet |
 
 <!-- image -->
 
@@ -42,28 +42,28 @@ The MAX1833 EV kit is a fully assembled and tested surface-mount printed circuit
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE      | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX1833EVKIT | 0 ° C to +70 ° C | 6 SOT23      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1833EVKIT | 0 ° C to +70 ° C | 6 SOT23 |
 
 Note: To evaluate the MAX1832/MAX1834/MAX1835, request a MAX1832EUT-T/MAX1834EUT-T/MAX1835EUT-T free sample with the MAX1833EVKIT.
 
 ## Selector Guide
 
-| PART       | OUTPUT VOLTAGE   | V OUT IN SHUTDOWN   |
-|------------|------------------|---------------------|
-| MAX1832EUT | Adjustable       | VBATT               |
-| MAX1833EUT | Fixed 3.3V       | VBATT               |
-| MAX1834EUT | Adjustable       | VBATT - 0.7V        |
-| MAX1835EUT | Fixed 3.3V       | VBATT - 0.7V        |
+| PART | OUTPUT VOLTAGE | V OUT IN SHUTDOWN |
+| - | - | - |
+| MAX1832EUT | Adjustable | VBATT |
+| MAX1833EUT | Fixed 3.3V | VBATT |
+| MAX1834EUT | Adjustable | VBATT - 0.7V |
+| MAX1835EUT | Fixed 3.3V | VBATT - 0.7V |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
-| Sumida      | 847-956-0666 | 847-956-0702 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Sumida | 847-956-0666 | 847-956-0702 |
 | Taiyo Yuden | 408-573-4150 | 408-573-4159 |
-| TDK         | 847-390-4373 | 847-390-4428 |
+| TDK | 847-390-4373 | 847-390-4428 |
 
 Note: Please indicate that you are using the MAX1832, MAX1833, MAX1834, or MAX1835 when contacting these component suppliers
 
@@ -89,10 +89,10 @@ The MAX1833 EV kit features a shutdown mode that reduces quiescent current to &l
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | SHDN PIN          | MAX1833 OUTPUT                |
-|------------------|-------------------|-------------------------------|
-| 1 and 2          | Connected to VOUT | MAX1833 enabled, V OUT = 3.3V |
-| 2 and 3          | Connected to GND  | Shutdown mode, V OUT = VBATT  |
+| SHUNT LOCATION | SHDN PIN | MAX1833 OUTPUT |
+| - | - | - |
+| 1 and 2 | Connected to VOUT | MAX1833 enabled, V OUT = 3.3V |
+| 2 and 3 | Connected to GND | Shutdown mode, V OUT = VBATT |
 
 ## Evaluating Other Output Voltages (MAX1832/MAX1834)
 

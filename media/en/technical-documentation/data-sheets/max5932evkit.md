@@ -27,22 +27,22 @@ Under severe fault or failure conditions, this EV kit may dissipate large amount
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX5932EVKIT | 0°C to +70°C | 8 SO         |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX5932EVKIT | 0°C to +70°C | 8 SO |
 
 Note: To evaluate versions of the MAX5933 or MAX5947, request the specific free IC sample with the MAX5932 EV kit.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                          |
-|---------------|-------|--------------------------------------------------------------------------------------|
-| C1            |     1 | 0.01µF ±10%, 100V X7R ceramic capacitor (0805) TDK C2012X7R2A103K                    |
-| C2            |     1 | 0.68µF ±10%, 16V X7R ceramic capacitor (0805) AVX 0805YD684KAT or TDK C2012X7R1C684K |
-| C3            |     0 | Not installed, ceramic capacitor (0805)                                              |
-| C4            |     1 | 220µF ±20%, 100V electrolytic capacitor (12.5mm x 25mm) Sanyo 100MV220HC             |
-| C5, C6        |     0 | Not installed, electrolytic capacitors (12.5mm x 25mm)                               |
-| C7            |     1 | 0.1µF ±10%, 100V X7R ceramic capacitor (1206) TDK C3216X7R2A104K                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.01µF ±10%, 100V X7R ceramic capacitor (0805) TDK C2012X7R2A103K |
+| C2 | 1 | 0.68µF ±10%, 16V X7R ceramic capacitor (0805) AVX 0805YD684KAT or TDK C2012X7R1C684K |
+| C3 | 0 | Not installed, ceramic capacitor (0805) |
+| C4 | 1 | 220µF ±20%, 100V electrolytic capacitor (12.5mm x 25mm) Sanyo 100MV220HC |
+| C5, C6 | 0 | Not installed, electrolytic capacitors (12.5mm x 25mm) |
+| C7 | 1 | 0.1µF ±10%, 100V X7R ceramic capacitor (1206) TDK C3216X7R2A104K |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -50,18 +50,18 @@ Maxim Integrated Products 1
 
 ## MAX5932 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| C8            |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K           |
-| C9            |     1 | 1000µF ±20%, 100V electrolytic capacitor (22mm x 30mm) Sanyo 100PL1000DAA |
-| C10           |     1 | 1µF ±20%, 100V X7R ceramic capacitor (1210) TDK C3225X7R2A105M            |
-| R1            |     1 | 294k Ω ±1% resistor (0805)                                                |
-| R2            |     1 | 10.2k Ω ±1% resistor (0805)                                               |
-| R3            |     1 | 143k Ω ±1% resistor (0805)                                                |
-| R4            |     1 | 4.22k Ω 1% resistor (0805)                                                |
-| R5            |     1 | 10 Ω ±5% resistor (0603)                                                  |
-| R6            |     1 | 10k Ω ±1% resistor (0603)                                                 |
-| R7            |     1 | 0.01 Ω ±1%, 0.5W sense resistor (1206) IRC LRF-1206-01-R010-F             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C8 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K |
+| C9 | 1 | 1000µF ±20%, 100V electrolytic capacitor (22mm x 30mm) Sanyo 100PL1000DAA |
+| C10 | 1 | 1µF ±20%, 100V X7R ceramic capacitor (1210) TDK C3225X7R2A105M |
+| R1 | 1 | 294k Ω ±1% resistor (0805) |
+| R2 | 1 | 10.2k Ω ±1% resistor (0805) |
+| R3 | 1 | 143k Ω ±1% resistor (0805) |
+| R4 | 1 | 4.22k Ω 1% resistor (0805) |
+| R5 | 1 | 10 Ω ±5% resistor (0603) |
+| R6 | 1 | 10k Ω ±1% resistor (0603) |
+| R7 | 1 | 0.01 Ω ±1%, 0.5W sense resistor (1206) IRC LRF-1206-01-R010-F |
 
 ## Required Equipment
 
@@ -73,30 +73,30 @@ The MAX5932 EV kit is fully assembled and tested. Follow these steps to verify b
 
 ## Component List (continued)
 
-| DESIGNATION                           |   QTY | DESCRIPTION                                                    |
-|---------------------------------------|-------|----------------------------------------------------------------|
-| R8                                    |     1 | 47k Ω ±5% resistor (0805)                                      |
-| D1                                    |     1 | 54V TVS diode (SMB) Diodes Inc. SMBJ54A                        |
-| D2                                    |     1 | 2A, 100V Schottky diode (SMB) Diodes Inc. B2100                |
-| D3                                    |     1 | 18V, 350mW Zener diode (SOT23) Central Semiconductor CMPZ5248B |
-| N1                                    |     1 | 100V, 17A, n-MOSFET (D 2 PAK) International Rectifier IRF530NS |
-| U1                                    |     1 | MAX5932ESA (8-pin SO)                                          |
-| +48VIN, +48VOUT, VIN, +VOUT, GND, GND |     6 | Noninsulated banana jack connectors                            |
-| TP1                                   |     1 | PC test point, red                                             |
-| SW1                                   |     1 | Momentary contact switch                                       |
-| None                                  |     1 | MAX5932 PC board                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R8 | 1 | 47k Ω ±5% resistor (0805) |
+| D1 | 1 | 54V TVS diode (SMB) Diodes Inc. SMBJ54A |
+| D2 | 1 | 2A, 100V Schottky diode (SMB) Diodes Inc. B2100 |
+| D3 | 1 | 18V, 350mW Zener diode (SOT23) Central Semiconductor CMPZ5248B |
+| N1 | 1 | 100V, 17A, n-MOSFET (D 2 PAK) International Rectifier IRF530NS |
+| U1 | 1 | MAX5932ESA (8-pin SO) |
+| +48VIN, +48VOUT, VIN, +VOUT, GND, GND | 6 | Noninsulated banana jack connectors |
+| TP1 | 1 | PC test point, red |
+| SW1 | 1 | Momentary contact switch |
+| None | 1 | MAX5932 PC board |
 
 ## Component Suppliers
 
-| SUPPLIER                      | PHONE        | FAX          | WEBSITE               |
-|-------------------------------|--------------|--------------|-----------------------|
-| AVX                           | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Central Semiconductor         | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Diodes Inc.                   | 805-446-4800 | 805-446-4850 | www.diodes.com        |
-| International Rectifier       | 310-322-3331 | 310-726-8721 | www.irf.com           |
-| IRC                           | 361-992-7900 | 361-992-3377 | www.irctt.com         |
-| Sanyo Electronic Device Corp. | 619-661-6835 | 619-661-1055 | www.sanyodevice.com   |
-| TDK                           | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Diodes Inc. | 805-446-4800 | 805-446-4850 | www.diodes.com |
+| International Rectifier | 310-322-3331 | 310-726-8721 | www.irf.com |
+| IRC | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Sanyo Electronic Device Corp. | 619-661-6835 | 619-661-1055 | www.sanyodevice.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5932 when contacting these component suppliers.
 

@@ -7,26 +7,26 @@ The MAX4180 EV kit uses a PC board design optimized for  high-frequency amplifie
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| C1, C2        |     2 | 0.1µF, 10% ceramic capacitors                                               |
-| C3, C4        |     2 | 10µF, 10V, 20% tantalum capacitors AVX TAJB106M010 or Sprague 293D106X0010B |
-| IN, OUT       |     2 | SMA connectors                                                              |
-| JU1           |     1 | 3-pin header                                                                |
-| R1, R2        |     2 | 49.9 Ω , 1% resistors                                                       |
-| RF            |     1 | 680 Ω , 5% resistor                                                         |
-| RG            |     1 | 680 Ω , 5% resistor                                                         |
-| U1            |     1 | MAX4180ESA                                                                  |
-| None          |     1 | Shunt for JU1                                                               |
-| None          |     1 | Single SO-8 HF amp PC board                                                 |
-| None          |     1 | MAX4180 data sheet                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 0.1µF, 10% ceramic capacitors |
+| C3, C4 | 2 | 10µF, 10V, 20% tantalum capacitors AVX TAJB106M010 or Sprague 293D106X0010B |
+| IN, OUT | 2 | SMA connectors |
+| JU1 | 1 | 3-pin header |
+| R1, R2 | 2 | 49.9 Ω , 1% resistors |
+| RF | 1 | 680 Ω , 5% resistor |
+| RG | 1 | 680 Ω , 5% resistor |
+| U1 | 1 | MAX4180ESA |
+| None | 1 | Shunt for JU1 |
+| None | 1 | Single SO-8 HF amp PC board |
+| None | 1 | MAX4180 data sheet |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER   | PHONE          | FAX            |
-|------------|----------------|----------------|
-| AVX        | (803) 946-0690 | (803) 626-3123 |
-| Sprague    | (603) 224-1961 | (603) 224-1430 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | (803) 946-0690 | (803) 626-3123 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
 
 Note: Please indicate that you are using the MAX4180 when contacting these component suppliers.
 
@@ -45,8 +45,8 @@ Note: Please indicate that you are using the MAX4180 when contacting these compo
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART            | TEMP. RANGE    | BOARD TYPE    |
-|-----------------|----------------|---------------|
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
 | MAX4180EVKIT-SO | -40°C to +85°C | Surface Mount |
 
 Note: To evaluate the MAX4181, request a MAX4181ESA free sample.
@@ -77,10 +77,10 @@ The MAX4180 provides a shutdown pin ( SHDN )  to enable or disable the output. T
 
 ## Table 1.  Jumper JU1 Functions
 
-| SHUNT LOCATION   | SHDN PIN         | OUTPUT   |
-|------------------|------------------|----------|
-| 1 and 2          | Connected to VCC | Enabled  |
-| 2 and 3          | Connected to GND | Disabled |
+| SHUNT LOCATION | SHDN PIN | OUTPUT |
+| - | - | - |
+| 1 and 2 | Connected to VCC | Enabled |
+| 2 and 3 | Connected to GND | Disabled |
 
 ## Voltage-Gain Adjustment
 

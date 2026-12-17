@@ -7,14 +7,14 @@ The MAX15015A evaluation kit (EV kit) is a fully assembled and tested PCB that e
 
 The MAX15015A normally operates as a PWM converter and automatically switches to PFM mode at light loads to  improve efficiency. The MAX15015A switching frequency is preset to 500kHz and features a SYNC input to provide external frequency synchronization for sensitive applications. The EV kit provides PCB pads to evaluate  the  SYNC  and  ENABLE  features  of  the MAX15015A. The EV kit board can also be used to evaluate the MAX15015B. The MAX15015A can operate over the automotive temperature range of -40°C to +125°C.
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                           |
-|---------------------|-------|-----------------------------------------------------------------------|
-| C1                  |     1 | 10µF ±10%, 50V X5R ceramic capacitor (2220) Murata GRM55DR61H106K     |
-| C2, C4, C5, C6, C15 |     5 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK CI608X7R1H104K      |
-| C3                  |     1 | 0.22µF ±10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H224K   |
-| C7                  |     1 | 47µF ±20%, 6.3V X5R ceramic capacitor (1206) TDK C3216X5RUJ476M       |
-| C8, C13             |     2 | 0.033µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H333K |
-| C9                  |     1 | 0.47µF ±10%, 10V X7R ceramic capacitor (0603) TDK CI608X7R1A474K      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±10%, 50V X5R ceramic capacitor (2220) Murata GRM55DR61H106K |
+| C2, C4, C5, C6, C15 | 5 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK CI608X7R1H104K |
+| C3 | 1 | 0.22µF ±10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H224K |
+| C7 | 1 | 47µF ±20%, 6.3V X5R ceramic capacitor (1206) TDK C3216X5RUJ476M |
+| C8, C13 | 2 | 0.033µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H333K |
+| C9 | 1 | 0.47µF ±10%, 10V X7R ceramic capacitor (0603) TDK CI608X7R1A474K |
 
 Component List continued on next page.
 
@@ -32,53 +32,53 @@ Component List continued on next page.
 
 ## Ordering Information
 
-| PART            | TEMP RANGE    | IC PACKAGE   |
-|-----------------|---------------|--------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX15015AEVKIT+ | 0°C to +70°C* | 36 TQFN-EP** |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| C10           |     1 | 1µF ±10%, 25V X7R ceramic capacitor (0805) TDK C2012X7R1E105K       |
-| C11           |     1 | 10µF ±10%, 16V X7R ceramic capacitor (1206) Murata GRM31CR61C106K   |
-| C12           |     1 | 220pF ±5%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H221J      |
-| C14           |     1 | 4700pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H472K |
-| D1            |     1 | 150mA, 100V Schotky diode (SOD-123) Vishay BAT46W                   |
-| D2            |     1 | 2A, 60V Schotky diode (SMB) Diode Inc. B260                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C10 | 1 | 1µF ±10%, 25V X7R ceramic capacitor (0805) TDK C2012X7R1E105K |
+| C11 | 1 | 10µF ±10%, 16V X7R ceramic capacitor (1206) Murata GRM31CR61C106K |
+| C12 | 1 | 220pF ±5%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H221J |
+| C14 | 1 | 4700pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H472K |
+| D1 | 1 | 150mA, 100V Schotky diode (SOD-123) Vishay BAT46W |
+| D2 | 1 | 2A, 60V Schotky diode (SMB) Diode Inc. B260 |
 
 ## MAX15015A Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                     |
-|---------------|-------|-------------------------------------------------|
-| JU1, JU2, JU3 |     3 | 2-pin headers                                   |
-| L1            |     1 | 27µH, 2.8A inductor Sumida CDRH124NP-270MC      |
-| R1, R2        |     2 | 332k Ω ±1% resistors (0603)                     |
-| R3            |     0 | Not installed, resistor (0603)                  |
-| R4, R11       |     2 | 10k Ω ±5% resistors (0402)                      |
-| R5            |     1 | 1 Ω ±5% resistor (0603)                         |
-| R6            |     1 | 2.26k Ω ±1% resistor (0603)                     |
-| R7            |     1 | 4.53k Ω ±1% resistor (0603)                     |
-| R8            |     1 | 133 Ω ±1% resistor (0603)                       |
-| R9            |     1 | 7.5k Ω ±1% resistor (0603)                      |
-| R10           |     1 | 61.9k Ω ±1% resistor (0603)                     |
-| R12           |     1 | 63.4k Ω ±1% resistor (0603)                     |
-| TP1           |     1 | PC mini red test point                          |
-| U1            |     1 | MAX15015AATX+ (36-pin, 6mm x 6mm x 0.8mm, TQFN) |
-| -             |     3 | Shunts (JU1, JU2, JU3)                          |
-| -             |     1 | MAX15015AEVKIT+ PCB                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2, JU3 | 3 | 2-pin headers |
+| L1 | 1 | 27µH, 2.8A inductor Sumida CDRH124NP-270MC |
+| R1, R2 | 2 | 332k Ω ±1% resistors (0603) |
+| R3 | 0 | Not installed, resistor (0603) |
+| R4, R11 | 2 | 10k Ω ±5% resistors (0402) |
+| R5 | 1 | 1 Ω ±5% resistor (0603) |
+| R6 | 1 | 2.26k Ω ±1% resistor (0603) |
+| R7 | 1 | 4.53k Ω ±1% resistor (0603) |
+| R8 | 1 | 133 Ω ±1% resistor (0603) |
+| R9 | 1 | 7.5k Ω ±1% resistor (0603) |
+| R10 | 1 | 61.9k Ω ±1% resistor (0603) |
+| R12 | 1 | 63.4k Ω ±1% resistor (0603) |
+| TP1 | 1 | PC mini red test point |
+| U1 | 1 | MAX15015AATX+ (36-pin, 6mm x 6mm x 0.8mm, TQFN) |
+| - | 3 | Shunts (JU1, JU2, JU3) |
+| - | 1 | MAX15015AEVKIT+ PCB |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | WEBSITE               |
-|-------------|--------------|-----------------------|
-| Diodes Inc. | 805-446-4800 | www.diodes.com        |
-| Murata      | 770-436-1300 | www.murata.com        |
-| Sumida      | 847-545-6700 | www.sumida.com        |
-| TDK         | 847-803-6100 | www.component.tdk.com |
-| Vishay      | 203-268-6261 | www.vishay.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Inc. | 805-446-4800 | www.diodes.com |
+| Murata | 770-436-1300 | www.murata.com |
+| Sumida | 847-545-6700 | www.sumida.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| Vishay | 203-268-6261 | www.vishay.com |
 
 Note: Indicate that you are using the MAX15015A when contacting these component suppliers.
 
@@ -128,13 +128,13 @@ The MAX15015A features input pads EN\_SW and EN\_SYS that can be used to enable 
 
 ## Table 1. EN\_SYS and EN\_SW Configuration
 
-| JU1 SHUNT POSITION   | JU2 SHUNT POSITION   | EV KIT FUNCTION   | EV KIT FUNCTION   |
-|----------------------|----------------------|-------------------|-------------------|
-|                      |                      | VOUT              | LDO_OUT           |
-| Not installed        | Not installed        | Off               | Off               |
-| Not installed        | Installed            | Off               | Off               |
-| Installed            | Not installed        | Off               | On                |
-| Installed            | Installed            | On                | On                |
+| JU1 SHUNT POSITION | JU2 SHUNT POSITION | EV KIT FUNCTION | EV KIT FUNCTION |
+| - | - | - | - |
+|  |  | VOUT | LDO_OUT |
+| Not installed | Not installed | Off | Off |
+| Not installed | Installed | Off | Off |
+| Installed | Not installed | Off | On |
+| Installed | Installed | On | On |
 
 The MAX15015A EV kit shutdown current can be evaluated by removing jumper JU1.
 
@@ -146,10 +146,10 @@ Jumper JU3 sets the linear regulator output voltage to 2.5V or 5V. See Table 2 f
 
 ## Table 2. LDO Configuration (JU3)
 
-| JU3 SHUNT POSITION   | SET_LDO PIN CONNECTION                     | LDO_OUT OUTPUT VOLTAGE   |
-|----------------------|--------------------------------------------|--------------------------|
-| Not installed        | Connected to GND                           | 5V                       |
-| Installed            | Connects to feedback resistors R10 and R12 | 2.5V                     |
+| JU3 SHUNT POSITION | SET_LDO PIN CONNECTION | LDO_OUT OUTPUT VOLTAGE |
+| - | - | - |
+| Not installed | Connected to GND | 5V |
+| Installed | Connects to feedback resistors R10 and R12 | 2.5V |
 
 ## Configuring the Output Voltage (VOUT)
 

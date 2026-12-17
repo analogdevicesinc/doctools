@@ -21,20 +21,20 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## MAX1587A EV System
 
-| PART          |   QTY | DESCRIPTION            |
-|---------------|-------|------------------------|
-| MAX1587AEVKIT |     1 | MAX1587A EV kit        |
-| CMAXQUSB+     |     1 | Serial interface board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1587AEVKIT | 1 | MAX1587A EV kit |
+| CMAXQUSB+ | 1 | Serial interface board |
 
 ## MAX1587A EV Kit
 
-| DESIGNATION                     |   QTY | DESCRIPTION                                                       |
-|---------------------------------|-------|-------------------------------------------------------------------|
-| C1                              |     0 | Not installed (0805)                                              |
-| C2-C5                           |     0 | Not installed (0603)                                              |
-| C6, C7, C8                      |     0 | Not installed (0402)                                              |
-| C9, C13, C14, C15 C26, C27, C29 |     7 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M  |
-| C10, C11, C12, C28              |     4 | 4.7µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J475M |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 0 | Not installed (0805) |
+| C2-C5 | 0 | Not installed (0603) |
+| C6, C7, C8 | 0 | Not installed (0402) |
+| C9, C13, C14, C15 C26, C27, C29 | 7 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M |
+| C10, C11, C12, C28 | 4 | 4.7µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J475M |
 
 ## Features
 
@@ -55,18 +55,18 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART             | TEMP RANGE   | IC PACKAGE   | SMBus INTERFACE TYPE   |
-|------------------|--------------|--------------|------------------------|
-| MAX1587AEVKIT    | 0°C to +70°C | 40 QFN       | Not included           |
-| MAX1587AEVCMAXQU | 0°C to +70°C | 40 QFN       | CMAXQUSB               |
+| PART | TEMP RANGE | IC PACKAGE | SMBus INTERFACE TYPE |
+| - | - | - | - |
+| MAX1587AEVKIT | 0°C to +70°C | 40 QFN | Not included |
+| MAX1587AEVCMAXQU | 0°C to +70°C | 40 QFN | CMAXQUSB |
 
 Note: The MAX1587AEVCMAXQU includes both the EV kit and the CMAXQUSB  interface board. The MAX1587A EV kit software is provided with the MAX1587AEVKIT; however, the CMAXQUSB board is required to interface the EV kit to the computer when using the included software.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                      |
-|---------------|-------|------------------------------------------------------------------|
-| C16           |     1 | 1500pF ±10%, 50V X7R ceramic capacitor (0402) TDK C1005X7R1H152K |
-| C17           |     1 | 0.1µF ±20%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J104M |
-| C18           |     1 | 0.01µF ±20%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E103M |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C16 | 1 | 1500pF ±10%, 50V X7R ceramic capacitor (0402) TDK C1005X7R1H152K |
+| C17 | 1 | 0.1µF ±20%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J104M |
+| C18 | 1 | 0.01µF ±20%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E103M |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -78,38 +78,38 @@ Maxim Integrated Products
 
 ## Component Lists (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                      |
-|---------------|-------|------------------------------------------------------------------|
-| C19-C22       |     4 | 1.0µF ±20%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105M |
-| C24           |     1 | 270pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H271J   |
-| C23, C25      |     2 | 330pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H331J  |
-| D1            |     1 | Switching diode (SOT323) Central Semiconductor CMSD4448          |
-| J1            |     1 | 2 x 10 right-angle female receptacle                             |
-| JU1-JU7       |     7 | Jumpers, 3-pin headers                                           |
-| L1            |     1 | 3.3µH, 2.66A inductor TOKO A915AY-3R3M                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C19-C22 | 4 | 1.0µF ±20%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105M |
+| C24 | 1 | 270pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H271J |
+| C23, C25 | 2 | 330pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H331J |
+| D1 | 1 | Switching diode (SOT323) Central Semiconductor CMSD4448 |
+| J1 | 1 | 2 x 10 right-angle female receptacle |
+| JU1-JU7 | 7 | Jumpers, 3-pin headers |
+| L1 | 1 | 3.3µH, 2.66A inductor TOKO A915AY-3R3M |
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                  |
-|--------------------------|-------|--------------------------------------------------------------|
-| L2                       |     1 | 6.8µH, 1.51A inductor TOKO A915AY-6R8M                       |
-| L3                       |     1 | 10µH, 0.85A inductor Sumida CDRH2D18/HP-100 TOKO A960AW-100M |
-| R1, R2, R3, R6, R17, R18 |     0 | Not installed, resistors (0402)                              |
-| R4, R5, R7-R10           |     0 | Not installed, resistors (0603)                              |
-| R11, R12, R13            |     3 | 1M Ω ±5% resistors (0402)                                    |
-| R14, R15, R16            |     3 | 240k Ω ±1% resistors (0402)                                  |
-| SW1                      |     1 | Momentary pushbutton switch (NO)                             |
-| U1                       |     1 | Maxim MAX1587AETL (40-pin thin QFN)                          |
-| -                        |     7 | Shunts                                                       |
-| -                        |     1 | PCB: MAX1587A Evaluation Kit                                 |
-| -                        |     1 | Software disk (CD-ROM) 'MAX1587A Evaluation Kit'             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L2 | 1 | 6.8µH, 1.51A inductor TOKO A915AY-6R8M |
+| L3 | 1 | 10µH, 0.85A inductor Sumida CDRH2D18/HP-100 TOKO A960AW-100M |
+| R1, R2, R3, R6, R17, R18 | 0 | Not installed, resistors (0402) |
+| R4, R5, R7-R10 | 0 | Not installed, resistors (0603) |
+| R11, R12, R13 | 3 | 1M Ω ±5% resistors (0402) |
+| R14, R15, R16 | 3 | 240k Ω ±1% resistors (0402) |
+| SW1 | 1 | Momentary pushbutton switch (NO) |
+| U1 | 1 | Maxim MAX1587AETL (40-pin thin QFN) |
+| - | 7 | Shunts |
+| - | 1 | PCB: MAX1587A Evaluation Kit |
+| - | 1 | Software disk (CD-ROM) 'MAX1587A Evaluation Kit' |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE               |
-|-----------------------|--------------|--------------|-----------------------|
-| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Sumida USA            | 847-545-6700 | 847-545-6720 | www.sumida.com        |
-| TDK Corp.             | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| TOKO America          | 847-297-0070 | 847-699-1194 | www.tokoam.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Sumida USA | 847-545-6700 | 847-545-6720 | www.sumida.com |
+| TDK Corp. | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| TOKO America | 847-297-0070 | 847-699-1194 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX1587A when contacting these component suppliers.
 
@@ -238,38 +238,38 @@ where R6 = 100k Ω , VCC\_MEM = desired MEM voltage, and VFB2 = 1.25V.
 
 ## Table 1. Shunts Settings for SMBus Address (JU6)
 
-| SHUNT POSITION   | MAX1587A ADDRESS PIN   | MAX1587A ADDRESS   | MAX1587A ADDRESS   |
-|------------------|------------------------|--------------------|--------------------|
-|                  |                        | BINARY             | HEXADECIMAL        |
-| 1-2              | VIN                    | 0010 1010          | 0x2A               |
-| 2-3*             | GND                    | 0010 1000          | 0x28               |
+| SHUNT POSITION | MAX1587A ADDRESS PIN | MAX1587A ADDRESS | MAX1587A ADDRESS |
+| - | - | - | - |
+|  |  | BINARY | HEXADECIMAL |
+| 1-2 | VIN | 0010 1010 | 0x2A |
+| 2-3* | GND | 0010 1000 | 0x28 |
 
 ## Table 2. Sleep Selection (JU1)
 
-| SHUNT POSITION   | DESCRIPTION                                                           |
-|------------------|-----------------------------------------------------------------------|
-| 1-2*             | I/O and MEM DC-DC converters enabled                                  |
-| 2-3              | I/O and MEM DC-DC converters disabled; I/O and MEM sleep LDOs enabled |
-| Not Installed    | SLP function controlled by an external signal source                  |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2* | I/O and MEM DC-DC converters enabled |
+| 2-3 | I/O and MEM DC-DC converters disabled; I/O and MEM sleep LDOs enabled |
+| Not Installed | SLP function controlled by an external signal source |
 
 ## MAX1587A Evaluation Kit/ Evaluation System
 
 ## Table 3. Output Enable (JU2-JU5)
 
-| JUMPER     | SHUNT POSITION   | DESCRIPTION                                  |
-|------------|------------------|----------------------------------------------|
-| JU2 (ON2)  | 1-2*             | VCC_MEM output enabled                       |
-| JU2 (ON2)  | 2-3              | VCC_MEM output disabled                      |
-| JU2 (ON2)  | Not Installed    | ON2 controlled by an external signal source  |
-| JU3 (ON1)  | 1-2*             | VCC_I/O output enabled                       |
-| JU3 (ON1)  | 2-3              | VCC_I/O output disabled                      |
-| JU3 (ON1)  | Not Installed    | ON1 controlled by an external signal source  |
-| JU4 (ON45) | 1-2*             | VCC_PLL/VCC_SRAM output enabled              |
-| JU4 (ON45) | 2-3              | VCC_PLL/VCC_SRAM output disabled             |
-| JU4 (ON45) | Not Installed    | ON45 controlled by an external signal source |
-| JU5 (ON3)  | 1-2*             | VCC_CORE output enabled                      |
-| JU5 (ON3)  | 2-3              | VCC_CORE output disabled                     |
-| JU5 (ON3)  | Not Installed    | ON3 controlled by an external signal source  |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 (ON2) | 1-2* | VCC_MEM output enabled |
+| JU2 (ON2) | 2-3 | VCC_MEM output disabled |
+| JU2 (ON2) | Not Installed | ON2 controlled by an external signal source |
+| JU3 (ON1) | 1-2* | VCC_I/O output enabled |
+| JU3 (ON1) | 2-3 | VCC_I/O output disabled |
+| JU3 (ON1) | Not Installed | ON1 controlled by an external signal source |
+| JU4 (ON45) | 1-2* | VCC_PLL/VCC_SRAM output enabled |
+| JU4 (ON45) | 2-3 | VCC_PLL/VCC_SRAM output disabled |
+| JU4 (ON45) | Not Installed | ON45 controlled by an external signal source |
+| JU5 (ON3) | 1-2* | VCC_CORE output enabled |
+| JU5 (ON3) | 2-3 | VCC_CORE output disabled |
+| JU5 (ON3) | Not Installed | ON3 controlled by an external signal source |
 
 ## Optional Power-Sequencing Circuitry
 
@@ -300,10 +300,10 @@ t = desired startup time
 
 ## Table 4. Pulse-Skipping Mode Selection (JU7)
 
-| SHUNT POSITION   | DESCRIPTION                                        |
-|------------------|----------------------------------------------------|
-| 1-2              | VCC_CORE pulse-skipping mode disabled (forced PWM) |
-| 2-3*             | VCC_CORE pulse-skipping mode enabled               |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2 | VCC_CORE pulse-skipping mode disabled (forced PWM) |
+| 2-3* | VCC_CORE pulse-skipping mode enabled |
 
 ## Using an Alternative SMBus Interface
 

@@ -60,23 +60,23 @@ Some industrial applications require extra components on the A and B lines to pr
 
 ## Table 1. Jumper Table (J1-J5)
 
-| JUMPER   | SHUNT PO- SITION   | DESCRIPTION                                                            |
-|----------|--------------------|------------------------------------------------------------------------|
-| J1       | Open*              | DE and RE are not connected together.                                  |
-| J1       | Closed             | DE and RE are connected together.                                      |
-| J2       | Open*              | A and B are connected through the on-board 120Ω termination resistor.  |
-| J2       | Closed             | A and B are not connected through the on-board termina- tion resistor. |
-| J4       | 1-2                | RE is high. The RS-485 receiver is disabled.                           |
-| J4       | 2-3*               | RE is low. The RS-485 receiver is enabled.                             |
-| J5       | 1-2*               | DE is high. The RS-485 driver outputs are enabled.                     |
-| J5       | 2-3                | DE is low. The RS-485 driver outputs are disabled.                     |
+| JUMPER | SHUNT PO- SITION | DESCRIPTION |
+| - | - | - |
+| J1 | Open* | DE and RE are not connected together. |
+| J1 | Closed | DE and RE are connected together. |
+| J2 | Open* | A and B are connected through the on-board 120Ω termination resistor. |
+| J2 | Closed | A and B are not connected through the on-board termina- tion resistor. |
+| J4 | 1-2 | RE is high. The RS-485 receiver is disabled. |
+| J4 | 2-3* | RE is low. The RS-485 receiver is enabled. |
+| J5 | 1-2* | DE is high. The RS-485 driver outputs are enabled. |
+| J5 | 2-3 | DE is low. The RS-485 driver outputs are disabled. |
 
 *Default position.
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14775EEVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -85,22 +85,22 @@ Some industrial applications require extra components on the A and B lines to pr
 
 ## MAX14775E EV Kit Bill of Materials
 
-| ITEM                  | REF_DES   | DNI/DNP QTY   | MFG PART #                                                    | MANUFACTURER                     | VALUE         | DESCRIPTION                                                                                                              |
-|-----------------------|-----------|---------------|---------------------------------------------------------------|----------------------------------|---------------|--------------------------------------------------------------------------------------------------------------------------|
-| 1 C1                  | -         |               | 1 C1608X5R1A106M080AC                                         | TDK                              | 10UF          | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 10V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R                 |
-| 2 C2                  | -         |               | 1 C0603C104K8RAC                                              | KEMET                            | 0.1UF         | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 10V; TOL=10%; MODEL=C0603 SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R           |
-| 3 J1, J2              | -         |               | 2 PCC02SAAN                                                   | SULLINS                          | PCC02SAAN     | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC                                 |
-| 4 J3                  | -         |               | 1                                                             | 1935789 PHOENIX CONTACT          | 1935789       | CONNECTOR; FEMALE; THROUGH HOLE; SCREW COMPACT TERMINAL BLOCK; RIGHT ANGLE; 3PINS                                        |
-| 5 J4, J5              | -         |               | 2 PEC03SAAN                                                   | SULLINS                          | PEC03SAAN     | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS;                                                               |
-| 6 R2                  | -         |               | 1 MCR10EZPJ121                                                | ROHM SEMICONDUCTOR               | 120           | RESISTOR; 0805; 120 OHM; 5%; 200PPM; 0.125W; METAL FILM TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD         |
-| 7 TP1-TP5             | -         |               | 5                                                             | 5011 KEYSTONE                    | N/A           | HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                           |
-| 8 TP6-TP9, TP11, TP12 | -         |               | 6                                                             | 5014 KEYSTONE                    | N/A           | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| 9 TP10                | -         |               | 1                                                             | 5010 KEYSTONE                    | N/A           | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE;                                                                       |
-| 10 U1                 | -         |               | 1 MAX14775EATA+                                               | MAXIM                            | MAX14775EATA+ | IC; TXRX; +/-65V FAULT PROTECTED 20MBPS HALF-DUPLEX RS- 485/RS-422 TRANSCEIVER; TDFN8-EP                                 |
-| 11 PCB                | -         |               | 1 MAX14775E                                                   | MAXIM                            | PCB           | PCB:MAX14775E                                                                                                            |
-| 12 D1, D2             | DNP       |               | 0 SMAJ30CA                                                    | ST MICROELECTRONICS              | 30V           | DIODE; TVS; SMA (DO-214AC); VRM=30V; IPP=8.3A                                                                            |
-| 13 R1, R3             | DNP       |               | 0 CRCW08051K00FK;ERJ- 6ENF1001V;MCR10EZHF10 01;RC0805FR-071KL | VISHAY DALE;PANASONIC;ROHM;YAGEO | 1K            | RESISTOR; 0805; 1K; 1%; 100PPM; 0.125W; THICK FILM                                                                       |
-| TOTAL                 |           |               | 22                                                            |                                  |               |                                                                                                                          |
+| ITEM | REF_DES | DNI/DNP QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 C1 | - |  | 1 C1608X5R1A106M080AC | TDK | 10UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 10V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| 2 C2 | - |  | 1 C0603C104K8RAC | KEMET | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 10V; TOL=10%; MODEL=C0603 SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 3 J1, J2 | - |  | 2 PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC |
+| 4 J3 | - |  | 1 | 1935789 PHOENIX CONTACT | 1935789 | CONNECTOR; FEMALE; THROUGH HOLE; SCREW COMPACT TERMINAL BLOCK; RIGHT ANGLE; 3PINS |
+| 5 J4, J5 | - |  | 2 PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; |
+| 6 R2 | - |  | 1 MCR10EZPJ121 | ROHM SEMICONDUCTOR | 120 | RESISTOR; 0805; 120 OHM; 5%; 200PPM; 0.125W; METAL FILM TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD |
+| 7 TP1-TP5 | - |  | 5 | 5011 KEYSTONE | N/A | HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 8 TP6-TP9, TP11, TP12 | - |  | 6 | 5014 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 9 TP10 | - |  | 1 | 5010 KEYSTONE | N/A | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; |
+| 10 U1 | - |  | 1 MAX14775EATA+ | MAXIM | MAX14775EATA+ | IC; TXRX; +/-65V FAULT PROTECTED 20MBPS HALF-DUPLEX RS- 485/RS-422 TRANSCEIVER; TDFN8-EP |
+| 11 PCB | - |  | 1 MAX14775E | MAXIM | PCB | PCB:MAX14775E |
+| 12 D1, D2 | DNP |  | 0 SMAJ30CA | ST MICROELECTRONICS | 30V | DIODE; TVS; SMA (DO-214AC); VRM=30V; IPP=8.3A |
+| 13 R1, R3 | DNP |  | 0 CRCW08051K00FK;ERJ- 6ENF1001V;MCR10EZHF10 01;RC0805FR-071KL | VISHAY DALE;PANASONIC;ROHM;YAGEO | 1K | RESISTOR; 0805; 1K; 1%; 100PPM; 0.125W; THICK FILM |
+| TOTAL |  |  | 22 |  |  |  |
 
 ## MAX14775E EV Kit Schematic
 
@@ -124,10 +124,10 @@ MAX14775E EV Kit-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                             | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------|-----------------|
-|                 0 | 11/16           | Initial release                         | -               |
-|                 1 | 10/18           | Updated Bill of Materials and Schematic | 3-4             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/16 | Initial release | - |
+| 1 | 10/18 | Updated Bill of Materials and Schematic | 3-4 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront. html .
 

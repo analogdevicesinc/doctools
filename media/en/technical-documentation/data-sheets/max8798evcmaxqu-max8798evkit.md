@@ -38,21 +38,21 @@ SMBus is a trademark of Intel Corp.
 
 ## Ordering Information
 
-| TYPE      |
-|-----------|
-| EV Kit    |
+| TYPE |
+| - |
+| EV Kit |
 | EV System |
 
 Note: The Maxim command module (CMAXQUSB) is required when using the MAX8798 EV kit software.
 
 ## Component List
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                                                           |
-|-------------------|-------|-------------------------------------------------------------------------------------------------------|
-| C1                |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J106M or equivalent                         |
-| C2, C18, C19, C20 |     0 | Not installed, ceramic capacitors (0603)                                                              |
-| C3                |     1 | 220pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H221KA TDK C1608X7R1H221K or equivalent  |
-| C4                |     1 | 0.047µF ±10%, 50V X5R ceramic capacitor (0603) Murata GRM188R71H473K TDK C1608X7R1H473K or equivalent |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J106M or equivalent |
+| C2, C18, C19, C20 | 0 | Not installed, ceramic capacitors (0603) |
+| C3 | 1 | 220pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H221KA TDK C1608X7R1H221K or equivalent |
+| C4 | 1 | 0.047µF ±10%, 50V X5R ceramic capacitor (0603) Murata GRM188R71H473K TDK C1608X7R1H473K or equivalent |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -64,62 +64,62 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                    |
-|---------------|-------|--------------------------------------------------------------------------------|
-| J1            |     1 | Dual-row (2 x 10) right-angle receptacle                                       |
-| JU1, JU2      |     2 | 2-pin headers                                                                  |
-| L1            |     1 | 3.6µH, 1.8A power inductor Sumida CMD6D11BHPNP-3R6MC                           |
-| OECON         |     0 | Not installed, test point                                                      |
-| R1, R6, R7    |     3 | 200k Ω ±1% resistors (0603)                                                    |
-| R2            |     1 | 36.5k Ω ±1% resistor (0603)                                                    |
-| R3            |     1 | 60.4k Ω ±1% resistor (0603)                                                    |
-| R4            |     1 | 10 Ω ±5% resistor (0603)                                                       |
-| R5, R15       |     2 | 100k Ω ±5% resistors (0603)                                                    |
-| R8            |     1 | 24.9k Ω ±1% resistor (0805)                                                    |
-| R9            |     1 | 20k Ω ±5% resistor (0603)                                                      |
-| R10, R11      |     2 | 200 Ω ±5% resistors (0603)                                                     |
-| R12, R13, R14 |     3 | 10k Ω ±5% resistors (0603)                                                     |
-| R16           |     0 | Not installed, resistor-short (PC trace) (0603)                                |
-| U1            |     1 | Maxim internal-switch boost regulator MAX8798ETX+ (36-pin thin QFN, 6mm x 6mm) |
-| -             |     2 | Shunts                                                                         |
-| -             |     1 | PCB: MAX8798 Evaluation Kit+                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | Dual-row (2 x 10) right-angle receptacle |
+| JU1, JU2 | 2 | 2-pin headers |
+| L1 | 1 | 3.6µH, 1.8A power inductor Sumida CMD6D11BHPNP-3R6MC |
+| OECON | 0 | Not installed, test point |
+| R1, R6, R7 | 3 | 200k Ω ±1% resistors (0603) |
+| R2 | 1 | 36.5k Ω ±1% resistor (0603) |
+| R3 | 1 | 60.4k Ω ±1% resistor (0603) |
+| R4 | 1 | 10 Ω ±5% resistor (0603) |
+| R5, R15 | 2 | 100k Ω ±5% resistors (0603) |
+| R8 | 1 | 24.9k Ω ±1% resistor (0805) |
+| R9 | 1 | 20k Ω ±5% resistor (0603) |
+| R10, R11 | 2 | 200 Ω ±5% resistors (0603) |
+| R12, R13, R14 | 3 | 10k Ω ±5% resistors (0603) |
+| R16 | 0 | Not installed, resistor-short (PC trace) (0603) |
+| U1 | 1 | Maxim internal-switch boost regulator MAX8798ETX+ (36-pin thin QFN, 6mm x 6mm) |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX8798 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                                    | PHONE        | WEBSITE                     |
-|---------------------------------------------|--------------|-----------------------------|
-| Central Semiconductor                       | 631-435-1110 | www.centralsemi.com         |
-| Fairchild Semiconductor                     | 888-522-5372 | www.fairchildsemi.com       |
-| Murata Electronics North America, Inc.      | 770-436-1300 | www.murata-northamerica.com |
-| Nihon Inter Electronics Corp.               | 847-843-7500 | www.niec.co.jp              |
-| Sumida Corp.                                | 847-545-6700 | www.sumida.com              |
-| TDK Corp.                                   | 847-803-6100 | www.component.tdk.com       |
-| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| Nihon Inter Electronics Corp. | 847-843-7500 | www.niec.co.jp |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec |
 
 Note: Indicate that you are using the MAX8798 when contacting these component suppliers.
 
 ## MAX8798 EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX8798.EXE             | Application program                        |
-| FTD2XX.INF              | USB device driver file                     |
-| UNINST.INI              | Uninstalls the EV kit software             |
-| TROUBLESHOOTING_USB.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX8798.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| TROUBLESHOOTING_USB.PDF | USB driver installation help file |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                  |
-|---------------|-------|--------------------------------------------------------------------------------------------------------------|
-| C5            |     1 | 0.22µF ±20%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C224M or equivalent                               |
-| C6, C7        |     2 | 1µF ±20%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105M or equivalent                                 |
-| C8-C16        |     9 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K or equivalent                               |
-| C17           |     0 | Not installed, electrolytic capacitor (6.3mm x 5mm)                                                          |
-| C21, C22      |     2 | 4.7µF ±10%, 16V X5R ceramic capacitors (1206) Murata GRM319R61C475KA88D TDK C3216X5R1C475K                   |
-| C23           |     0 | Not installed, ceramic capacitor (1206)                                                                      |
-| D1            |     1 | 1A, 30V Schottky diode (S-Flat) Central CMMSH1-40LEADFREE Nihon EP10QY03 Toshiba CRS02(TE85L)                |
-| D2-D5         |     4 | 200mA, 100V dual diodes (SOT23) Fairchild MMBD4148SE (Top Mark: D4) Central CMPD7000LEADFREE (Top Mark: C5C) |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C5 | 1 | 0.22µF ±20%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C224M or equivalent |
+| C6, C7 | 2 | 1µF ±20%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105M or equivalent |
+| C8-C16 | 9 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K or equivalent |
+| C17 | 0 | Not installed, electrolytic capacitor (6.3mm x 5mm) |
+| C21, C22 | 2 | 4.7µF ±10%, 16V X5R ceramic capacitors (1206) Murata GRM319R61C475KA88D TDK C3216X5R1C475K |
+| C23 | 0 | Not installed, ceramic capacitor (1206) |
+| D1 | 1 | 1A, 30V Schottky diode (S-Flat) Central CMMSH1-40LEADFREE Nihon EP10QY03 Toshiba CRS02(TE85L) |
+| D2-D5 | 4 | 200mA, 100V dual diodes (SOT23) Fairchild MMBD4148SE (Top Mark: D4) Central CMPD7000LEADFREE (Top Mark: C5C) |
 
 ## MAX8798 Evaluation Kit/Evaluation System
 
@@ -198,17 +198,17 @@ The MAX8798 EV kit incorporates jumper JU1 to enable/disable the IC outputs and 
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT POSITION   | SHDN PIN                         | EV KIT OUTPUTS                |
-|------------------|----------------------------------|-------------------------------|
-| Installed*       | SHDN connected to PIN            | Outputs enabled (MAIN = +8V)  |
-| Not installed    | SHDN connected to GND through R5 | Outputs disabled (MAIN ≈ PIN) |
+| SHUNT POSITION | SHDN PIN | EV KIT OUTPUTS |
+| - | - | - |
+| Installed* | SHDN connected to PIN | Outputs enabled (MAIN = +8V) |
+| Not installed | SHDN connected to GND through R5 | Outputs disabled (MAIN ≈ PIN) |
 
 ## Table 2. Jumper JU2 Functions
 
-| SHUNT POSITION   | WPN PIN                          | VCOM CALIBRATOR WRITE PROTECTION   |
-|------------------|----------------------------------|------------------------------------|
-| Installed        | WPN connected to GND             | Enabled                            |
-| Not installed*   | WPN connected to VDD through R15 | Disabled                           |
+| SHUNT POSITION | WPN PIN | VCOM CALIBRATOR WRITE PROTECTION |
+| - | - | - |
+| Installed | WPN connected to GND | Enabled |
+| Not installed* | WPN connected to VDD through R15 | Disabled |
 
 ## Output-Voltage Selection
 
@@ -252,12 +252,12 @@ Figure 2. Command Module Interface Window
 
 ## Table 3. SMBus Commands
 
-| CONTROL                 | SMBus COMMAND    | FORMAT                                                                                                                                                               |
-|-------------------------|------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Load DAC                | SMBusSendByte    | Input the desired 7-bit DAC setting into the Command byte combo box. The 7-bit DAC value should be stored in the upper 7 bits (b7-b1) of the byte, with the LSB = 1. |
-| Load DAC/program EEPROM | SMBusSendByte    | Input the desired 7-bit DAC setting into the Command byte combo box. The 7-bit DAC value should be stored in the upper 7 bits (b7-b1) of the byte, with the LSB = 0. |
-| Read DAC                | SMBusReceiveByte | Receives 8 bits from the device. The upper 7 bits correspond to the current DAC setting and the LSB = 0.                                                             |
-| Device search           | SMBusQuick       | Search for device address shown in the Target Device Address combo box. The MAX8798 device address is 0x9E.                                                          |
+| CONTROL | SMBus COMMAND | FORMAT |
+| - | - | - |
+| Load DAC | SMBusSendByte | Input the desired 7-bit DAC setting into the Command byte combo box. The 7-bit DAC value should be stored in the upper 7 bits (b7-b1) of the byte, with the LSB = 1. |
+| Load DAC/program EEPROM | SMBusSendByte | Input the desired 7-bit DAC setting into the Command byte combo box. The 7-bit DAC value should be stored in the upper 7 bits (b7-b1) of the byte, with the LSB = 0. |
+| Read DAC | SMBusReceiveByte | Receives 8 bits from the device. The upper 7 bits correspond to the current DAC setting and the LSB = 0. |
+| Device search | SMBusQuick | Search for device address shown in the Target Device Address combo box. The MAX8798 device address is 0x9E. |
 
 6
 
@@ -325,9 +325,9 @@ Figure 8. MAX8798 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                             | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------|-----------------|
-|                 0 | 9/07            | Initial release                         | -               |
-|                 1 | 9/08            | Corrected part number for component L1. | 2               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/07 | Initial release | - |
+| 1 | 9/08 | Corrected part number for component L1. | 2 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

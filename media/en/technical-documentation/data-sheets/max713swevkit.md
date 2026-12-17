@@ -11,36 +11,36 @@ The MAX713SWEVKIT can also be used to evaluate the MAX712 just by replacing the 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART             | TEMP. RANGE   | BOARD TYPE    |
-|------------------|---------------|---------------|
-| MAX713SWEVKIT-SO | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX713SWEVKIT-SO | 0°C to +70°C | Surface Mount |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| C1            |     1 | 1µF, 25V capacitor Sprague 595D105X0025A                                    |
-| C2            |     1 | 220pF, 50V capacitor                                                        |
-| C3, C5, C6    |     3 | 10µF, 50V capacitors Sprague 595D106X0050R                                  |
-| C4            |     1 | 0.1µF, 50V capacitor                                                        |
-| D1, D2        |     2 | 3A, 40V Schottky diodes Motorola MBRS340T3                                  |
-| D3            |     1 | Red LED                                                                     |
-| D4            |     1 | 8.2mA, 50V current-limiting diode Central Semiconductor CCLHM080            |
-| J1, J2        |     2 | 2-pin power connectors                                                      |
-| L1            |     1 | 220µH, 1.5A inductor CoilCraft DO3340-224                                   |
-| M1            |     1 | 0.3 Ω , 50V P-channel MOSFET International Rectifier IRFR9024               |
-| Q1, Q3, Q4    |     3 | 50V NPN transistors Central Semiconductor CMPTA06 or Motorola MMBTA06LT1    |
-| Q2            |     1 | 50V PNP transistor Central Semiconductor CMPT2907A or Motorola MMBT2907ALT1 |
-| R1, R6        |     0 | Reserved for optional resistors                                             |
-| R2            |     1 | 5.1k Ω , 5% resistor                                                        |
-| R3            |     1 | 0.25 Ω , 1/2W resistor Dale WSL-2512-R250-J or IRC LR2010-01-R250-K         |
-| R4            |     1 | 1.5k Ω , 5% resistor                                                        |
-| R5            |     1 | 470 Ω , 5% resistor                                                         |
-| R7            |     1 | 68k Ω , 5% resistor                                                         |
-| R8            |     1 | 22k Ω , 5% resistor                                                         |
-| U1            |     1 | Maxim MAX713CSE IC                                                          |
-| None          |     1 | MAX712/MAX713 data sheet                                                    |
-| None          |     1 | 3.0 " x 3.0 " printed circuit board                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF, 25V capacitor Sprague 595D105X0025A |
+| C2 | 1 | 220pF, 50V capacitor |
+| C3, C5, C6 | 3 | 10µF, 50V capacitors Sprague 595D106X0050R |
+| C4 | 1 | 0.1µF, 50V capacitor |
+| D1, D2 | 2 | 3A, 40V Schottky diodes Motorola MBRS340T3 |
+| D3 | 1 | Red LED |
+| D4 | 1 | 8.2mA, 50V current-limiting diode Central Semiconductor CCLHM080 |
+| J1, J2 | 2 | 2-pin power connectors |
+| L1 | 1 | 220µH, 1.5A inductor CoilCraft DO3340-224 |
+| M1 | 1 | 0.3 Ω , 50V P-channel MOSFET International Rectifier IRFR9024 |
+| Q1, Q3, Q4 | 3 | 50V NPN transistors Central Semiconductor CMPTA06 or Motorola MMBTA06LT1 |
+| Q2 | 1 | 50V PNP transistor Central Semiconductor CMPT2907A or Motorola MMBT2907ALT1 |
+| R1, R6 | 0 | Reserved for optional resistors |
+| R2 | 1 | 5.1k Ω , 5% resistor |
+| R3 | 1 | 0.25 Ω , 1/2W resistor Dale WSL-2512-R250-J or IRC LR2010-01-R250-K |
+| R4 | 1 | 1.5k Ω , 5% resistor |
+| R5 | 1 | 470 Ω , 5% resistor |
+| R7 | 1 | 68k Ω , 5% resistor |
+| R8 | 1 | 22k Ω , 5% resistor |
+| U1 | 1 | Maxim MAX713CSE IC |
+| None | 1 | MAX712/MAX713 data sheet |
+| None | 1 | 3.0 " x 3.0 " printed circuit board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Features
 
@@ -52,19 +52,19 @@ The MAX713SWEVKIT can also be used to evaluate the MAX712 just by replacing the 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER                                                                       | PHONE                         | FAX                           |
-|--------------------------------------------------------------------------------|-------------------------------|-------------------------------|
-| Tantalum Capacitors                                                            | Tantalum Capacitors           | Tantalum Capacitors           |
-| AVX Sprague                                                                    | (207) 282-5111 (603) 224-1961 | (207) 283-1941 (603) 224-1430 |
-| Low-Value Resistors                                                            | Low-Value Resistors           | Low-Value Resistors           |
-| Dale-Vishay IRC                                                                | (402) 564-3131 (512) 992-7900 | (402) 563-1841 (512) 992-3377 |
-| High-Current Inductor                                                          | High-Current Inductor         | High-Current Inductor         |
-| CoilCraft                                                                      | (708) 241-7876                | (708) 639-1469                |
-| Semiconductors                                                                 | Semiconductors                | Semiconductors                |
-| Central Semiconductor International Rectifier Motorola Nihon: USA Nihon: Japan | (516) 435-1110                | (516) 435-1824                |
-|                                                                                | (310) 322-3331                | (310) 322-3332                |
-|                                                                                | (602) 244-3576 (805) 867-2555 | (602) 244-4015 (805) 867-2556 |
-|                                                                                | 81-3-3494-7411                | 81-3-3494-7414                |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Tantalum Capacitors | Tantalum Capacitors | Tantalum Capacitors |
+| AVX Sprague | (207) 282-5111 (603) 224-1961 | (207) 283-1941 (603) 224-1430 |
+| Low-Value Resistors | Low-Value Resistors | Low-Value Resistors |
+| Dale-Vishay IRC | (402) 564-3131 (512) 992-7900 | (402) 563-1841 (512) 992-3377 |
+| High-Current Inductor | High-Current Inductor | High-Current Inductor |
+| CoilCraft | (708) 241-7876 | (708) 639-1469 |
+| Semiconductors | Semiconductors | Semiconductors |
+| Central Semiconductor International Rectifier Motorola Nihon: USA Nihon: Japan | (516) 435-1110 | (516) 435-1824 |
+|  | (310) 322-3331 | (310) 322-3332 |
+|  | (602) 244-3576 (805) 867-2555 | (602) 244-4015 (805) 867-2556 |
+|  | 81-3-3494-7411 | 81-3-3494-7414 |
 
 Please indicate that you are using these parts with the MAX713 when contacting the above vendors.
 
@@ -107,24 +107,24 @@ The EV kit is shipped with PGM0 and PGM1 open, which sets the number of cells at
 
 Table 1.  Programming the Number of Cells
 
-|   NUMBER OF CELLS | PGM0 CONNECTION   | SW1 JUMPER   | PGM1 CONNECTION   | SW2 JUMPER   |
-|-------------------|-------------------|--------------|-------------------|--------------|
-|                 1 | V+                | 1-4          | V+                | 1-4          |
-|                 2 | V+                | 1-4          | Open              | -            |
-|                 3 | V+                | 1-4          | REF               | 1-3          |
-|                 4 | V+                | 1-4          | BATT-             | 1-2          |
-|                 5 | Open              | -            | V+                | 1-4          |
-|                 6 | Open              | -            | Open              | -            |
-|                 7 | Open              | -            | REF               | 1-3          |
-|                 8 | Open              | -            | BATT-             | 1-2          |
-|                 9 | REF               | 1-3          | V+                | 1-4          |
-|                10 | REF               | 1-3          | Open              | -            |
-|                11 | REF               | 1-3          | REF               | 1-3          |
-|                12 | REF               | 1-3          | BATT-             | 1-2          |
-|                13 | BATT-             | 1-2          | V+                | 1-4          |
-|                14 | BATT-             | 1-2          | Open              | -            |
-|                15 | BATT-             | 1-2          | REF               | 1-3          |
-|                16 | BATT-             | 1-2          | BATT-             | 1-2          |
+| NUMBER OF CELLS | PGM0 CONNECTION | SW1 JUMPER | PGM1 CONNECTION | SW2 JUMPER |
+| - | - | - | - | - |
+| 1 | V+ | 1-4 | V+ | 1-4 |
+| 2 | V+ | 1-4 | Open | - |
+| 3 | V+ | 1-4 | REF | 1-3 |
+| 4 | V+ | 1-4 | BATT- | 1-2 |
+| 5 | Open | - | V+ | 1-4 |
+| 6 | Open | - | Open | - |
+| 7 | Open | - | REF | 1-3 |
+| 8 | Open | - | BATT- | 1-2 |
+| 9 | REF | 1-3 | V+ | 1-4 |
+| 10 | REF | 1-3 | Open | - |
+| 11 | REF | 1-3 | REF | 1-3 |
+| 12 | REF | 1-3 | BATT- | 1-2 |
+| 13 | BATT- | 1-2 | V+ | 1-4 |
+| 14 | BATT- | 1-2 | Open | - |
+| 15 | BATT- | 1-2 | REF | 1-3 |
+| 16 | BATT- | 1-2 | BATT- | 1-2 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -136,24 +136,24 @@ Figure 1.  MAX713 Switch-Mode EV Kit Schematic
 
 Table 2.  Programming the Timing Functions
 
-|   TIMEOUT (MINUTES) |   SAMPLE INTERVAL (SECONDS) | SLOPE LIMIT   |   TRICKLE VOLTAGE (mV) | PGM2 CONNECTION   | SW3 JUMPER   | PGM3 CONNECTION   | SW4 JUMPER   |
-|---------------------|-----------------------------|---------------|------------------------|-------------------|--------------|-------------------|--------------|
-|                  22 |                          21 | Off           |                      4 | Open              | -            | V+                | 1-4          |
-|                  22 |                          21 | On            |                      4 | REF               | 1-3          | V+                | 1-4          |
-|                  33 |                          21 | Off           |                      4 | V+                | 1-4          | V+                | 1-4          |
-|                  33 |                          21 | On            |                      4 | BATT-             | 1-2          | V+                | 1-4          |
-|                  45 |                          42 | Off           |                      8 | Open              | -            | Open              | -            |
-|                  45 |                          42 | On            |                      8 | REF               | 1-3          | Open              | -            |
-|                  66 |                          42 | Off           |                      8 | V+                | 1-4          | Open              | -            |
-|                  66 |                          42 | On            |                      8 | BATT-             | 1-2          | Open              | -            |
-|                  90 |                          84 | Off           |                     16 | Open              | -            | REF               | 1-3          |
-|                  90 |                          84 | On            |                     16 | REF               | 1-3          | REF               | 1-3          |
-|                 132 |                          84 | Off           |                     16 | V+                | 1-4          | REF               | 1-3          |
-|                 132 |                          84 | On            |                     16 | BATT-             | 1-2          | REF               | 1-3          |
-|                 180 |                         168 | Off           |                     32 | Open              | -            | BATT-             | 1-2          |
-|                 180 |                         168 | On            |                     32 | REF               | 1-3          | BATT-             | 1-2          |
-|                 264 |                         168 | Off           |                     32 | V+                | 1-4          | BATT-             | 1-2          |
-|                 264 |                         168 | On            |                     32 | BATT-             | 1-2          | BATT-             | 1-2          |
+| TIMEOUT (MINUTES) | SAMPLE INTERVAL (SECONDS) | SLOPE LIMIT | TRICKLE VOLTAGE (mV) | PGM2 CONNECTION | SW3 JUMPER | PGM3 CONNECTION | SW4 JUMPER |
+| - | - | - | - | - | - | - | - |
+| 22 | 21 | Off | 4 | Open | - | V+ | 1-4 |
+| 22 | 21 | On | 4 | REF | 1-3 | V+ | 1-4 |
+| 33 | 21 | Off | 4 | V+ | 1-4 | V+ | 1-4 |
+| 33 | 21 | On | 4 | BATT- | 1-2 | V+ | 1-4 |
+| 45 | 42 | Off | 8 | Open | - | Open | - |
+| 45 | 42 | On | 8 | REF | 1-3 | Open | - |
+| 66 | 42 | Off | 8 | V+ | 1-4 | Open | - |
+| 66 | 42 | On | 8 | BATT- | 1-2 | Open | - |
+| 90 | 84 | Off | 16 | Open | - | REF | 1-3 |
+| 90 | 84 | On | 16 | REF | 1-3 | REF | 1-3 |
+| 132 | 84 | Off | 16 | V+ | 1-4 | REF | 1-3 |
+| 132 | 84 | On | 16 | BATT- | 1-2 | REF | 1-3 |
+| 180 | 168 | Off | 32 | Open | - | BATT- | 1-2 |
+| 180 | 168 | On | 32 | REF | 1-3 | BATT- | 1-2 |
+| 264 | 168 | Off | 32 | V+ | 1-4 | BATT- | 1-2 |
+| 264 | 168 | On | 32 | BATT- | 1-2 | BATT- | 1-2 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

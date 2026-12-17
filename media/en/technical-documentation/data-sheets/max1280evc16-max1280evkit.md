@@ -13,36 +13,36 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Component Lists MAX1280 EV System
 
-| PART             |   QTY | DESCRIPTION                   |
-|------------------|-------|-------------------------------|
-| MAX1280EVKIT     |     1 | MAX1280 EV kit                |
-| 68HC16MODULE-DIP |     1 | 68HC16 µC module              |
-| USBTO232+        |     1 | USB-to-COM port adapter board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1280EVKIT | 1 | MAX1280 EV kit |
+| 68HC16MODULE-DIP | 1 | 68HC16 µC module |
+| USBTO232+ | 1 | USB-to-COM port adapter board |
 
 ## MAX1280 EV Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                   |
-|---------------|-------|-------------------------------|
-| C1-C8, C10    |     9 | 0.01µF ceramic capacitors     |
-| C9            |     1 | 4.7µF, 10V tantalum capacitor |
-| C11, C13      |     2 | 0.1µF ceramic capacitors      |
-| C12, C14      |     2 | 10µF, 10V tantalum capacitors |
-| J1            |     1 | 2 x 20 right-angle socket     |
-| JU1           |     1 | 2-pin header                  |
-| JU2           |     1 | 3-pin header                  |
-| R1-R8         |     8 | 300 Ω ±5% resistors           |
-| R9, R10       |     2 | 10 Ω ±1% resistors            |
-| TP1           |     1 | 8-pin header                  |
-| U1            |     1 | MAX1280BCUP (20-pin TSOP)     |
-| -             |     1 | PCB: MAX1280 Evaluation Kit   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C8, C10 | 9 | 0.01µF ceramic capacitors |
+| C9 | 1 | 4.7µF, 10V tantalum capacitor |
+| C11, C13 | 2 | 0.1µF ceramic capacitors |
+| C12, C14 | 2 | 10µF, 10V tantalum capacitors |
+| J1 | 1 | 2 x 20 right-angle socket |
+| JU1 | 1 | 2-pin header |
+| JU2 | 1 | 3-pin header |
+| R1-R8 | 8 | 300 Ω ±5% resistors |
+| R9, R10 | 2 | 10 Ω ±1% resistors |
+| TP1 | 1 | 8-pin header |
+| U1 | 1 | MAX1280BCUP (20-pin TSOP) |
+| - | 1 | PCB: MAX1280 Evaluation Kit |
 
 ## MAX1280 EV Kit Files
 
-| FILE        | DESCRIPTION                                  |
-|-------------|----------------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | INSTALL.EXE | Installs the EV kit files on user's computer |
-| MAX1280.EXE | Application program                          |
-| KIT1280.C16 | Software loaded into 68HC16 µC module        |
+| MAX1280.EXE | Application program |
+| KIT1280.C16 | Software loaded into 68HC16 µC module |
 
 - ♦ Proven PCB Layout
 - ♦ Convenient On-Board Test Points
@@ -53,9 +53,9 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | INTERFACE TYPE   |
-|--------------|--------------|------------------|
-| MAX1280EVKIT | 0°C to +70°C | User supplied    |
+| PART | TEMP RANGE | INTERFACE TYPE |
+| - | - | - |
+| MAX1280EVKIT | 0°C to +70°C | User supplied |
 | MAX1280EVC16 | 0°C to +70°C | Windows software |
 
 Note: The MAX1280 software is designed for use with the complete MAX1280EVC16 EV system (includes 68HC16MODULEDIP module, USBTO232, and MAX1280EVKIT). If the MAX1280 evaluation software will not be used, the MAX1280EVKIT board can be purchased by itself, without the µC.
@@ -184,12 +184,12 @@ U1, the MAX1280, is a high-speed, multichannel, 12-bit data-acquisition system. 
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | POSITION   | FUNCTION                                                                                                                    |
-|----------|------------|-----------------------------------------------------------------------------------------------------------------------------|
-| JU1      | Closed*    | COM is connected to GND                                                                                                     |
-| JU1      | Open       | COM is disconnected from GND. All analog inputs, including COM, must still be within the MAX1280's common-mode input range. |
-| JU2      | 1-2*       | Operate                                                                                                                     |
-| JU2      | 2-3        | Shutdown                                                                                                                    |
+| JUMPER | POSITION | FUNCTION |
+| - | - | - |
+| JU1 | Closed* | COM is connected to GND |
+| JU1 | Open | COM is disconnected from GND. All analog inputs, including COM, must still be within the MAX1280's common-mode input range. |
+| JU2 | 1-2* | Operate |
+| JU2 | 2-3 | Shutdown |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

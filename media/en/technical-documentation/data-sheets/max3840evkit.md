@@ -7,22 +7,22 @@ The MAX3840 EV kit is fully assembled and tested.
 
 ## Component List
 
-| DESIGNATION          |   QTY | DESCRIPTION                                      |
-|----------------------|-------|--------------------------------------------------|
-| C1                   |     1 | 33 µ F ± 10% tantalum capacitor                  |
-| C2                   |     1 | 2.2 µ F ± 10% tantalum capacitor AVX TAJC225K016 |
-| C3-C24, C27, C29-C31 |    26 | 0.1 µ F ± 10% ceramic capacitors (0402)          |
-| R1-R8                |     8 | 1k Ω ± 1% (0402) resistors                       |
-| R9-R12               |     4 | 100 Ω ± 1% (0402) resistors                      |
-| L1                   |     1 | 4.7 µ H inductor, Coilcraft                      |
-| U1                   |     1 | MAX3840EGJ, 32-pin QFN EP                        |
-| JP1-JP8              |     8 | 1x2 pin headers (0.1in centers)                  |
-| JP1-JP8              |     8 | Shunts Digi-Key S9000-ND                         |
-| J1-J20               |    20 | SMA connectors (edge-mount)                      |
-| J21, J22             |     2 | Test points                                      |
-| None                 |     1 | MAX3840 Evaluation Kit circuit board             |
-| None                 |     1 | MAX3840 Evaluation Kit data sheet                |
-| None                 |     1 | MAX3840 data sheet                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 33 µ F ± 10% tantalum capacitor |
+| C2 | 1 | 2.2 µ F ± 10% tantalum capacitor AVX TAJC225K016 |
+| C3-C24, C27, C29-C31 | 26 | 0.1 µ F ± 10% ceramic capacitors (0402) |
+| R1-R8 | 8 | 1k Ω ± 1% (0402) resistors |
+| R9-R12 | 4 | 100 Ω ± 1% (0402) resistors |
+| L1 | 1 | 4.7 µ H inductor, Coilcraft |
+| U1 | 1 | MAX3840EGJ, 32-pin QFN EP |
+| JP1-JP8 | 8 | 1x2 pin headers (0.1in centers) |
+| JP1-JP8 | 8 | Shunts Digi-Key S9000-ND |
+| J1-J20 | 20 | SMA connectors (edge-mount) |
+| J21, J22 | 2 | Test points |
+| None | 1 | MAX3840 Evaluation Kit circuit board |
+| None | 1 | MAX3840 Evaluation Kit data sheet |
+| None | 1 | MAX3840 data sheet |
 
 <!-- image -->
 
@@ -35,17 +35,17 @@ The MAX3840 EV kit is fully assembled and tested.
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE    | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX3840EVKIT | -40°C to +85°C | 32 QFN-EP    |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3840EVKIT | -40°C to +85°C | 32 QFN-EP |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 803-946-0690 | 843-626-3123 |
-| Digi-Key   | 218-681-6674 | 218-681-3380 |
-| Murata     | 814-237-1431 | 814-238-0490 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 843-626-3123 |
+| Digi-Key | 218-681-6674 | 218-681-3380 |
+| Murata | 814-237-1431 | 814-238-0490 |
 
 Note: Please indicate that you are using the MAX3840 when contacting these component suppliers.
 
@@ -67,14 +67,14 @@ To monitor one or more CML signals with 50 Ω oscilloscope inputs, leave the co
 
 ## Table 1. Output Routing
 
-| ROUTING CONTROLS   | ROUTING CONTROLS   | OUTPUT CONTROLS   | OUTPUT CONTROLS   | OUTPUT SIGNALS      | OUTPUT SIGNALS      |
-|--------------------|--------------------|-------------------|-------------------|---------------------|---------------------|
-| SELA0/SELB0        | SELA1/SELB1        | ENA0/1            | ENB0/1            | SIGNAL AT DOA0/DOB0 | SIGNAL AT DOA1/DOB1 |
-| 0                  | 0                  | 1                 | 1                 | DIA0/DIB0           | DIA0/DIB0           |
-| 0                  | 1                  | 1                 | 1                 | DIA0/DIB0           | DIA1/DIB1           |
-| 1                  | 0                  | 1                 | 1                 | DIA1/DIB1           | DIA0/DIB0           |
-| 1                  | 1                  | 1                 | 1                 | DIA1/DIB1           | DIA1/DIB1           |
-| X                  | X                  | 0                 | 0                 | Power Down          | Power Down          |
+| ROUTING CONTROLS | ROUTING CONTROLS | OUTPUT CONTROLS | OUTPUT CONTROLS | OUTPUT SIGNALS | OUTPUT SIGNALS |
+| - | - | - | - | - | - |
+| SELA0/SELB0 | SELA1/SELB1 | ENA0/1 | ENB0/1 | SIGNAL AT DOA0/DOB0 | SIGNAL AT DOA1/DOB1 |
+| 0 | 0 | 1 | 1 | DIA0/DIB0 | DIA0/DIB0 |
+| 0 | 1 | 1 | 1 | DIA0/DIB0 | DIA1/DIB1 |
+| 1 | 0 | 1 | 1 | DIA1/DIB1 | DIA0/DIB0 |
+| 1 | 1 | 1 | 1 | DIA1/DIB1 | DIA1/DIB1 |
+| X | X | 0 | 0 | Power Down | Power Down |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

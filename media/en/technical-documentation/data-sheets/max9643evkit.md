@@ -5,12 +5,12 @@
 
 The MAX9643 evaluation kit (EV kit) is an assembled and tested  PCB  used  to  evaluate  the  MAX9643  60V,  highspeed,  precision,  unidirectional  current-sense  amplifier. The EV kit  features  a  wide  -1.5V  to  60V  input  commonmode range.
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                            |
-|----------------|-------|------------------------------------------------------------------------|
-| C1, C2, C5, C7 |     4 | 1 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H105K   |
-| C3, C4         |     2 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K |
-| C6             |     0 | Not installed, ceramic capacitor (0603)                                |
-| R1             |     1 | 0.1 I Q 1%, 0.5W sense resistor (2010) IRC LRC-LRF2010LF-01-R100-F     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C5, C7 | 4 | 1 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H105K |
+| C3, C4 | 2 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K |
+| C6 | 0 | Not installed, ceramic capacitor (0603) |
+| R1 | 1 | 0.1 I Q 1%, 0.5W sense resistor (2010) IRC LRC-LRF2010LF-01-R100-F |
 
 ## MAX9643 Evaluation Kit Evaluates: MAX9643
 
@@ -25,18 +25,18 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                        |
-|---------------|-------|------------------------------------------------------------------------------------|
-| R3, R4, R5    |     0 | Not installed, resistors-short (PC trace) (0603)                                   |
-| RS+, RS-      |     2 | Test points                                                                        |
-| U1            |     1 | 60V, high-speed, precision, current-sense amplifier (8 TDFN-EP) Maxim MAX9643TATA+ |
-| -             |     1 | PCB: MAX9643 EVALUATION KIT                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R3, R4, R5 | 0 | Not installed, resistors-short (PC trace) (0603) |
+| RS+, RS- | 2 | Test points |
+| U1 | 1 | 60V, high-speed, precision, current-sense amplifier (8 TDFN-EP) Maxim MAX9643TATA+ |
+| - | 1 | PCB: MAX9643 EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER        | PHONE        | WEBSITE                |
-|-----------------|--------------|------------------------|
-| IRC, Inc.       | 361-992-7900 | www.irctt.com          |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
 | Murata Americas | 770-436-1300 | www.murataamericas.com |
 
 Note:
@@ -124,8 +124,8 @@ Figure 4. MAX9643 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9643EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -134,10 +134,10 @@ Figure 4. MAX9643 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------------------------------------|-----------------|
-|                 0 | 5/11            | Initial release                                                            | -               |
-|                 1 | 5/15            | Deleted automotive reference from Detailed Description of Hardware section | 2               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/11 | Initial release | - |
+| 1 | 5/15 | Deleted automotive reference from Detailed Description of Hardware section | 2 |
 
 <!-- image -->
 

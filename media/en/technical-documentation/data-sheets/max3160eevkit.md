@@ -9,19 +9,19 @@ In  RS-485/RS-422 mode, the EV kit demonstrates fullduplex or half-duplex commun
 
 ## Component List
 
-| DESIGNATION        |   QTY | PART DESCRIPTION                                                     |
-|--------------------|-------|----------------------------------------------------------------------|
-| C1, C2, C3, C5     |     4 | 0.47µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A474K |
-| C4                 |     1 | 0.1µF ±10%, 10V X5R ceramic capacitor (0402) Murata GRM155R61A104K   |
-| C6                 |     1 | 10µF ±10%, 10V X5R ceramic capacitor (0805) Murata GRM21BR61A106K    |
-| J1                 |     1 | DB9 male right-angle connector                                       |
-| JU1-JU4, JU9, JU10 |     6 | 2-pin headers                                                        |
-| JU5-JU8            |     4 | 3-pin headers                                                        |
-| R1-R4              |     4 | 100k Ω ±5% resistors (0603)                                          |
-| R5, R6             |     2 | 120 Ω ±1% resistors (1206)                                           |
-| U1                 |     1 | MAX3160EEAP+ (20-pin SSOP)                                           |
-| -                  |    10 | Shunts (JU1-JU10)                                                    |
-| -                  |     1 | PCB: MAX3160E Evaluation Kit+                                        |
+| DESIGNATION | QTY | PART DESCRIPTION |
+| - | - | - |
+| C1, C2, C3, C5 | 4 | 0.47µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A474K |
+| C4 | 1 | 0.1µF ±10%, 10V X5R ceramic capacitor (0402) Murata GRM155R61A104K |
+| C6 | 1 | 10µF ±10%, 10V X5R ceramic capacitor (0805) Murata GRM21BR61A106K |
+| J1 | 1 | DB9 male right-angle connector |
+| JU1-JU4, JU9, JU10 | 6 | 2-pin headers |
+| JU5-JU8 | 4 | 3-pin headers |
+| R1-R4 | 4 | 100k Ω ±5% resistors (0603) |
+| R5, R6 | 2 | 120 Ω ±1% resistors (1206) |
+| U1 | 1 | MAX3160EEAP+ (20-pin SSOP) |
+| - | 10 | Shunts (JU1-JU10) |
+| - | 1 | PCB: MAX3160E Evaluation Kit+ |
 
 ## Features
 
@@ -34,14 +34,14 @@ In  RS-485/RS-422 mode, the EV kit demonstrates fullduplex or half-duplex commun
 
 ## Ordering Information
 
-| PART           | TEMP RANGE    | IC PACKAGE   |
-|----------------|---------------|--------------|
-| MAX3160EEVKIT+ | 0°C to +70°C* | 20 SSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3160EEVKIT+ | 0°C to +70°C* | 20 SSOP |
 
 ## Component Supplier
 
-| SUPPLIER              | PHONE        | WEBSITE        |
-|-----------------------|--------------|----------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
 
 Note: Indicate that you are using the MAX3160E when contacting this component supplier.
@@ -70,10 +70,10 @@ The MAX3160E EV kit features jumper JU1 to enable the MAX3160E or place the IC i
 
 ## Table 1. MAX3160E Enable (Jumper JU1)
 
-| SHUNT POSITION   | SHDN PIN                             | EV KIT FUNCTION   |
-|------------------|--------------------------------------|-------------------|
-| Installed        | Connected to GND                     | MAX3160E shutdown |
-| Not installed    | Connected to VCC through resistor R1 | MAX3160E enabled  |
+| SHUNT POSITION | SHDN PIN | EV KIT FUNCTION |
+| - | - | - |
+| Installed | Connected to GND | MAX3160E shutdown |
+| Not installed | Connected to VCC through resistor R1 | MAX3160E enabled |
 
 ## Slew-Rate Selection
 
@@ -81,10 +81,10 @@ Jumper JU2 on the EV kit configures the MAX3160E communication slew-rate mode. S
 
 ## Table 2. Slew Rate (Jumper JU2)
 
-| SHUNT POSITION   | FAST PIN                             | EV KIT FUNCTION                                                                   |
-|------------------|--------------------------------------|-----------------------------------------------------------------------------------|
-| Installed        | Connected to GND                     | Slew-rate limited mode. RS-232/RS-485/RS-422 250kbps maximum data rate            |
-| Not installed    | Connected to VCC through resistor R2 | Fast mode. RS-232 1Mbps maximum data rate; RS-485/RS-422 10Mbps maximum data rate |
+| SHUNT POSITION | FAST PIN | EV KIT FUNCTION |
+| - | - | - |
+| Installed | Connected to GND | Slew-rate limited mode. RS-232/RS-485/RS-422 250kbps maximum data rate |
+| Not installed | Connected to VCC through resistor R2 | Fast mode. RS-232 1Mbps maximum data rate; RS-485/RS-422 10Mbps maximum data rate |
 
 ## Procedure
 
@@ -127,10 +127,10 @@ The EV kit features jumpers JU5, JU6, JU7, and JU8 to configure the RS-232 conne
 
 ## Table 3. RS-232/RS-485/RS-422 Protocol (Jumper JU3)
 
-| SHUNT POSITION   | RS-485/RS-232 PIN                    | EV KIT FUNCTION    |
-|------------------|--------------------------------------|--------------------|
-| Installed        | Connected to GND                     | RS-232 mode        |
-| Not installed    | Connected to VCC through resistor R3 | RS-485/RS-422 mode |
+| SHUNT POSITION | RS-485/RS-232 PIN | EV KIT FUNCTION |
+| - | - | - |
+| Installed | Connected to GND | RS-232 mode |
+| Not installed | Connected to VCC through resistor R3 | RS-485/RS-422 mode |
 
 ## RS-485/RS-422 Termination
 
@@ -144,25 +144,25 @@ The RS-232/RS-485/RS-422 input range is ±25V and the output range is ±5V.
 
 ## Table 4. Communication Mode (Jumper JU4)
 
-| SHUNT POSITION   | HDPLX PIN                            | RS-485/RS-422 MODE   |
-|------------------|--------------------------------------|----------------------|
-| Installed        | Connected to GND                     | Full-duplex mode     |
-| Not installed    | Connected to VCC through resistor R4 | Half-duplex mode     |
+| SHUNT POSITION | HDPLX PIN | RS-485/RS-422 MODE |
+| - | - | - |
+| Installed | Connected to GND | Full-duplex mode |
+| Not installed | Connected to VCC through resistor R4 | Half-duplex mode |
 
 Table 5. DTE/DCE Modes (Jumpers JU5, JU6, JU7, and JU8)
 
-| SHUNT    | JU5                   | JU6                   | JU7 J1 PIN 7   | JU8 J1 PIN 8   | J1 CONNECTION MODE   |
-|----------|-----------------------|-----------------------|----------------|----------------|----------------------|
-| POSITION | J1 PIN 2 CONNECTED TO | J1 PIN 3 CONNECTED TO | CONNECTED TO   | CONNECTED TO   |                      |
-| 1-2      | B/R1IN                | Z(B)/T1OUT            | Y(A)/T2OUT     | A/R2IN         | DCE                  |
-| 2-3      | Z(B)/T1OUT            | B/R1IN                | A/R2IN         | Y(A)/T2OUT     | DTE                  |
+| SHUNT | JU5 | JU6 | JU7 J1 PIN 7 | JU8 J1 PIN 8 | J1 CONNECTION MODE |
+| - | - | - | - | - | - |
+| POSITION | J1 PIN 2 CONNECTED TO | J1 PIN 3 CONNECTED TO | CONNECTED TO | CONNECTED TO |  |
+| 1-2 | B/R1IN | Z(B)/T1OUT | Y(A)/T2OUT | A/R2IN | DCE |
+| 2-3 | Z(B)/T1OUT | B/R1IN | A/R2IN | Y(A)/T2OUT | DTE |
 
 Table 6. RS-485/RS-422 Termination (Jumpers JU9 and JU10)
 
-| SHUNT POSITION   | JU9 RS-485 INPUT                               | JU10 RS-485 OUTPUT                                     | TERMINATION VALUE   |
-|------------------|------------------------------------------------|--------------------------------------------------------|---------------------|
-| Installed        | A/R2IN connected to B/R1IN through resistor R6 | Y(A)/T2OUT connected to Z(B)/T1OUT through resistor R5 | 120 Ω termination   |
-| Not installed    | Not connected                                  | Not connected                                          | -                   |
+| SHUNT POSITION | JU9 RS-485 INPUT | JU10 RS-485 OUTPUT | TERMINATION VALUE |
+| - | - | - | - |
+| Installed | A/R2IN connected to B/R1IN through resistor R6 | Y(A)/T2OUT connected to Z(B)/T1OUT through resistor R5 | 120 Ω termination |
+| Not installed | Not connected | Not connected | - |
 
 <!-- image -->
 

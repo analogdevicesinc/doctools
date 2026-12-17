@@ -88,11 +88,11 @@ where V INU  is the voltage at which the device is required to turn on.
 
 Table 1. Regulator Enable (EN/UVLO) Description (JU1)
 
-| SHUNT POSITION   | EN/UVLO PIN                                                | MAX17574_ OUTPUT                                        |
-|------------------|------------------------------------------------------------|---------------------------------------------------------|
-| 1-2*             | Connected to VIN                                           | Enabled                                                 |
-| Not installed    | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
-| 2-3              | Connected to SGND                                          | Disabled                                                |
+| SHUNT POSITION | EN/UVLO PIN | MAX17574_ OUTPUT |
+| - | - | - |
+| 1-2* | Connected to VIN | Enabled |
+| Not installed | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
+| 2-3 | Connected to SGND | Disabled |
 
 * Default position.
 
@@ -110,11 +110,11 @@ The internal oscillator of the device can be synchronized to an external clock s
 
 ## Table 2. MODE/SYNC Description (JU2)
 
-| SHUNT POSITION   | MODE/SYNC PIN     | MAX17574_ MODE        |
-|------------------|-------------------|-----------------------|
-| Not installed*   | Unconnected       | PFM mode of operation |
-| 2-3              | Connected to SGND | PWM mode of operation |
-| 1-2              | Connected to VCC  | DCM mode of operation |
+| SHUNT POSITION | MODE/SYNC PIN | MAX17574_ MODE |
+| - | - | - |
+| Not installed* | Unconnected | PFM mode of operation |
+| 2-3 | Connected to SGND | PWM mode of operation |
+| 1-2 | Connected to VCC | DCM mode of operation |
 
 * Default position.
 
@@ -164,20 +164,20 @@ Evaluates: MAX17574
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE           |
-|-----------------|-------------------|
+| SUPPLIER | WEBSITE |
+| - | - |
 | Coilcraft, Inc. | www.coilcraft.com |
-| Murata Americas | www.murata.com    |
+| Murata Americas | www.murata.com |
 | Panasonic Corp. | www.panasonic.com |
-| Taiyo Yuden     | www.t-yuden.com   |
-| TDK Corp.       | www.tdk.com       |
+| Taiyo Yuden | www.t-yuden.com |
+| TDK Corp. | www.tdk.com |
 
 Note: Indicate that you are using the MAX17574 when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17574EVKITB# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -192,41 +192,41 @@ Evaluates: MAX17574
 
 ## MAX17574 5V EV System Bill of Materials
 
-|   SERIAL NO. | DESCRIPTION                                    |   QUANTITY | DESIGNATOR                                                | PART NUMBER              |
-|--------------|------------------------------------------------|------------|-----------------------------------------------------------|--------------------------|
-|            1 | 2.2μF ±10%, 100V X7R ceramic capacitor (1210)  |          2 | C1,C2                                                     | MURATA GRM32ER72A225KA35 |
-|            2 | 22μF ±10%, 10V X7R ceramic capacitor (1210)    |          2 | C3,C4                                                     | MURATA GRM32ER71A226K    |
-|            3 | 0.1μF ±10%, 50V X7R ceramic capacitor (0402)   |          2 | C5,C9                                                     | MURATA GRM155R71H104KE14 |
-|            4 | 2.2μF ±10%, 10V X7R ceramic capacitor (0603)   |          1 | C6                                                        | MURATA GRM188R71A225KE15 |
-|            5 | 47uF, 80V electrolytic capacitor (10mm. Dia.)  |          1 | C7                                                        | PANASONIC EEE-FK1K470P   |
-|            6 | 0.022μF ±10%, 50V X7R ceramic capacitor (0402) |          1 | C8                                                        | MURATA GRM155R71H223KA12 |
-|            7 | 0.1μF ±10%, 100V X7R ceramic capacitor (0603)  |          1 | C11                                                       | MURATA GRM188R72A104KA35 |
-|            8 | 2-pin header (36-pin header 0.1' centers )     |          2 | JU1, JU2                                                  | Sullins: PEC03SAAN       |
-|            9 | 10uH Inductor (8.6mm x 8.1mm x 8mm)            |          1 | L1                                                        | Coilcraft XAL8080-103ME  |
-|           10 | 3.3M ohm ±1%, resistor (0603)                  |          1 | R1                                                        | Any                      |
-|           11 | 604k ohm ±1%, resistor (0603)                  |          1 | R2                                                        | Any                      |
-|           12 | 10k ohm ±1%, resistor (0402)                   |          1 | R4                                                        | Any                      |
-|           13 | 4.7 ohm ±1%, resistor (0402)                   |          1 | R5                                                        | Any                      |
-|           14 | 105k ohm ±1%, resistor (0402)                  |          1 | R6                                                        | Any                      |
-|           15 | 22.6k ohm ±1%, resistor (0402)                 |          1 | R7                                                        | Any                      |
-|           16 | Buck Converter MAX17574ATG+                    |          1 | U1                                                        | MAX17574ATG+             |
-|           17 | OPEN                                           |          1 | C10                                                       |                          |
-|           18 | OPEN                                           |          1 | R3                                                        |                          |
-|           19 | Shunt                                          |          2 | See the jumper table                                      | SULLINS STC02SYAN        |
-|           20 | Test Loops                                     |          8 | VIN, SGND, VOUT, PGND1, PGND2, RESET/, EN/UVLO, MODE/SYNC | 9020 BUSS WEICO WIRE     |
-|           21 | MEDIUM BROWN 9 3/8' X 7 1/4' X 2 1/2           |          1 | Pack-out                                                  |                          |
-|           22 | WEB instructions for Maxim Data Sheet          |          1 | Pack-out                                                  |                          |
-|           23 | Label                                          |          1 | Pack-out                                                  |                          |
-|           24 | BAG; STATIC SHIELD 5X8;W/ESD LOGO              |          1 | Pack-out                                                  |                          |
-|           25 | FOAM, ANTI-STATIC PE 12'x12'X5MM               |          1 | Pack-out                                                  |                          |
-|           26 | Rubber bumpers, 3M SJ-5003                     |          4 | Pack-out                                                  |                          |
+| SERIAL NO. | DESCRIPTION | QUANTITY | DESIGNATOR | PART NUMBER |
+| - | - | - | - | - |
+| 1 | 2.2μF ±10%, 100V X7R ceramic capacitor (1210) | 2 | C1,C2 | MURATA GRM32ER72A225KA35 |
+| 2 | 22μF ±10%, 10V X7R ceramic capacitor (1210) | 2 | C3,C4 | MURATA GRM32ER71A226K |
+| 3 | 0.1μF ±10%, 50V X7R ceramic capacitor (0402) | 2 | C5,C9 | MURATA GRM155R71H104KE14 |
+| 4 | 2.2μF ±10%, 10V X7R ceramic capacitor (0603) | 1 | C6 | MURATA GRM188R71A225KE15 |
+| 5 | 47uF, 80V electrolytic capacitor (10mm. Dia.) | 1 | C7 | PANASONIC EEE-FK1K470P |
+| 6 | 0.022μF ±10%, 50V X7R ceramic capacitor (0402) | 1 | C8 | MURATA GRM155R71H223KA12 |
+| 7 | 0.1μF ±10%, 100V X7R ceramic capacitor (0603) | 1 | C11 | MURATA GRM188R72A104KA35 |
+| 8 | 2-pin header (36-pin header 0.1' centers ) | 2 | JU1, JU2 | Sullins: PEC03SAAN |
+| 9 | 10uH Inductor (8.6mm x 8.1mm x 8mm) | 1 | L1 | Coilcraft XAL8080-103ME |
+| 10 | 3.3M ohm ±1%, resistor (0603) | 1 | R1 | Any |
+| 11 | 604k ohm ±1%, resistor (0603) | 1 | R2 | Any |
+| 12 | 10k ohm ±1%, resistor (0402) | 1 | R4 | Any |
+| 13 | 4.7 ohm ±1%, resistor (0402) | 1 | R5 | Any |
+| 14 | 105k ohm ±1%, resistor (0402) | 1 | R6 | Any |
+| 15 | 22.6k ohm ±1%, resistor (0402) | 1 | R7 | Any |
+| 16 | Buck Converter MAX17574ATG+ | 1 | U1 | MAX17574ATG+ |
+| 17 | OPEN | 1 | C10 |  |
+| 18 | OPEN | 1 | R3 |  |
+| 19 | Shunt | 2 | See the jumper table | SULLINS STC02SYAN |
+| 20 | Test Loops | 8 | VIN, SGND, VOUT, PGND1, PGND2, RESET/, EN/UVLO, MODE/SYNC | 9020 BUSS WEICO WIRE |
+| 21 | MEDIUM BROWN 9 3/8' X 7 1/4' X 2 1/2 | 1 | Pack-out |  |
+| 22 | WEB instructions for Maxim Data Sheet | 1 | Pack-out |  |
+| 23 | Label | 1 | Pack-out |  |
+| 24 | BAG; STATIC SHIELD 5X8;W/ESD LOGO | 1 | Pack-out |  |
+| 25 | FOAM, ANTI-STATIC PE 12'x12'X5MM | 1 | Pack-out |  |
+| 26 | Rubber bumpers, 3M SJ-5003 | 4 | Pack-out |  |
 
 ## Jumper Table
 
-| JUMPER   | SHUNT POSITION                                 |
-|----------|------------------------------------------------|
-| JU1      | 1-2                                            |
-| JU2      | 1-2 for DCM, 2-3 for PWM and OPEN for PFM mode |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| JU1 | 1-2 |
+| JU2 | 1-2 for DCM, 2-3 for PWM and OPEN for PFM mode |
 
 Evaluates: MAX17574
 
@@ -276,12 +276,12 @@ MAX17574 5V EV Kit-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                   | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 12/16           | Initial release                                                                                                                                                                                               | -               |
-|                 1 | 7/17            | Updated Quick Start, Detailed Description, and Regulator Enable/ Undervoltage-Lockout Level (EN/UVLO) sections. Added a note to Table 2, replaced TOC06, and updated the Bill of Materials and Jumper tables. | 2-3, 5, 7       |
-|               1.1 |                 | Corrected Copyright date                                                                                                                                                                                      | 11              |
-|                 2 | 5/18            | Updated Table 2 and Jumper table.                                                                                                                                                                             | 3, 7            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/16 | Initial release | - |
+| 1 | 7/17 | Updated Quick Start, Detailed Description, and Regulator Enable/ Undervoltage-Lockout Level (EN/UVLO) sections. Added a note to Table 2, replaced TOC06, and updated the Bill of Materials and Jumper tables. | 2-3, 5, 7 |
+| 1.1 |  | Corrected Copyright date | 11 |
+| 2 | 5/18 | Updated Table 2 and Jumper table. | 3, 7 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

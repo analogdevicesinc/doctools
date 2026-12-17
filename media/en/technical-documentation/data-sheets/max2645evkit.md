@@ -5,42 +5,42 @@ The MAX2645 evaluation kit (EV kit) simplifies evaluation of the MAX2645 3.4GHz 
 
 The MAX2645 is a versatile, high-performance, lownoise amplifier with adjustable IP3. These features allow the MAX2645 to be used in a variety of applications, from a low-noise amplifier to a PA predriver. As assembled, the MAX2645 EV kit is configured for lowest noise figure performance (NF = 2.3dB, IIP3 = +4dBm). A few minor component changes configure the device as a low-noise amplifier with higher linearity and slightly degraded noise figure performance (NF = 2.6dB, IIP3 = +10dBm) or as a PA predriver with high output P1dB performance (output P1dB = +12dBm). Refer to the MAX2645 data sheet for application-specific performance data.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                    |
-|---------------|-------|----------------------------------------------------------------|
-| C1            |     1 | 1.5pF ± 0.1pF ceramic capacitor (0402) Murata GRM36COG1R5B050  |
-| C2            |     1 | 220pF ±10%ceramiccapacitor (0402) Murata GRM36X7R221K050       |
-| C3            |     1 | 47pF ±5% ceramic capacitor (0402) Murata GRM36COG470J050       |
-| C4            |     1 | 0.75pF ± 0.1pF ceramic capacitor (0402) Murata GRM36COGR75B050 |
-| C5, C6, C8    |     3 | 0.1µF ±10% ceramic capacitors (0603) Murata GRM39X7R104K016    |
-| C7            |     1 | 10µF, 16V tantalum capacitor AVX TAJC106K016                   |
-| C9            |     1 | 1000pF ±10% ceramic capacitor (0402) Murata GRM36X7R102K050    |
-| Z1            |     1 | 1.8nH inductor Toko LL1005-FH1N8S                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1.5pF ± 0.1pF ceramic capacitor (0402) Murata GRM36COG1R5B050 |
+| C2 | 1 | 220pF ±10%ceramiccapacitor (0402) Murata GRM36X7R221K050 |
+| C3 | 1 | 47pF ±5% ceramic capacitor (0402) Murata GRM36COG470J050 |
+| C4 | 1 | 0.75pF ± 0.1pF ceramic capacitor (0402) Murata GRM36COGR75B050 |
+| C5, C6, C8 | 3 | 0.1µF ±10% ceramic capacitors (0603) Murata GRM39X7R104K016 |
+| C7 | 1 | 10µF, 16V tantalum capacitor AVX TAJC106K016 |
+| C9 | 1 | 1000pF ±10% ceramic capacitor (0402) Murata GRM36X7R102K050 |
+| Z1 | 1 | 1.8nH inductor Toko LL1005-FH1N8S |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEB           |
-|-------------|--------------|--------------|---------------|
-| AVX         | 843-448-9411 | 843-448-1943 | Avxcorp.com   |
-| EFJohnson   | 402-474-4800 | 402-474-4858 | Efjohnson.com |
-| Kamaya      | 219-489-1533 | 219-489-2261 | Kamaya.com    |
-| Murata      | 800-831-9172 | 814-238-0490 | Murata.com    |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | T-Yuden.com   |
-| Toko        | 800-PIK-TOKO | 708-699-1194 | Tokoam.com    |
+| SUPPLIER | PHONE | FAX | WEB |
+| - | - | - | - |
+| AVX | 843-448-9411 | 843-448-1943 | Avxcorp.com |
+| EFJohnson | 402-474-4800 | 402-474-4858 | Efjohnson.com |
+| Kamaya | 219-489-1533 | 219-489-2261 | Kamaya.com |
+| Murata | 800-831-9172 | 814-238-0490 | Murata.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | T-Yuden.com |
+| Toko | 800-PIK-TOKO | 708-699-1194 | Tokoam.com |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                        |
-|---------------|-------|----------------------------------------------------|
-| R1            |     1 | 20k Ω ±1% resistor (0603)                          |
-| R2, R3        |     2 | 1k Ω ±5% resistors (0603)                          |
-| JU1, JU2      |     2 | 3-pin headers                                      |
-| None          |     2 | Shunts (JU1, JU2)                                  |
-| J1, J2        |     2 | Test points (VCC, GND)                             |
-| J3, J4        |     2 | SMA connectors (edge mount) EFJohnson 142-0701-801 |
-| U1            |     1 | MAX2645EUB                                         |
-| None          |     1 | MAX2645 PC board (GETek)                           |
-| None          |     1 | MAX2645 data sheet                                 |
-| None          |     1 | MAX2645 EV kit data sheet                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 20k Ω ±1% resistor (0603) |
+| R2, R3 | 2 | 1k Ω ±5% resistors (0603) |
+| JU1, JU2 | 2 | 3-pin headers |
+| None | 2 | Shunts (JU1, JU2) |
+| J1, J2 | 2 | Test points (VCC, GND) |
+| J3, J4 | 2 | SMA connectors (edge mount) EFJohnson 142-0701-801 |
+| U1 | 1 | MAX2645EUB |
+| None | 1 | MAX2645 PC board (GETek) |
+| None | 1 | MAX2645 data sheet |
+| None | 1 | MAX2645 EV kit data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -62,9 +62,9 @@ For free samples and the latest literature, visit www.maxim-ic.com or phone 1-80
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE    | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX2645EVKIT | -40°C to +85°C | 10 µMAX-EP*  |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2645EVKIT | -40°C to +85°C | 10 µMAX-EP* |
 
 *Exposed paddle
 
@@ -88,11 +88,11 @@ This section provides step-by-step instructions for setting up the EV kit and en
 - 1) DC Power Supply: Set the DC power supply voltage to +3.3V. Turn the power supply off and connect it to the VCC and GND connections on the EV kit.  If  desired,  place an ammeter in series with the power supply to measure supply current and a voltmeter in parallel with the VCC and GND connections to measure supply voltage at the device.
 - 2) RF Signal Generator: Connect one of the 50 Ω SMA cables to the RF output of the signal generator. Set the RF frequency of the signal generator to 3.55GHz at an output power level of -20dBm. To improve measurement accuracy, use a power
 
-| APPLICATION CIRCUIT   | C1       | Z1     |   R BIAS (k Ω ) |   V CC (V) |
-|-----------------------|----------|--------|-----------------|------------|
-| LNA, LOW NF           | 1.5pF    | 1.8nH  |              20 |        3.3 |
-| LNA, HIGH INPUT IP3   | 1000pF   | 0.75pF |              20 |        3.3 |
-| PA PREDRIVER          | 0.01 µ F | 0.75pF |              15 |        5.0 |
+| APPLICATION CIRCUIT | C1 | Z1 | R BIAS (k Ω ) | V CC (V) |
+| - | - | - | - | - |
+| LNA, LOW NF | 1.5pF | 1.8nH | 20 | 3.3 |
+| LNA, HIGH INPUT IP3 | 1000pF | 0.75pF | 20 | 3.3 |
+| PA PREDRIVER | 0.01 µ F | 0.75pF | 15 | 5.0 |
 
 Figure 1. MAX2645 EV Kit Schematic
 

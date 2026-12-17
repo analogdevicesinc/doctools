@@ -142,29 +142,29 @@ The  EV  kit  provides  USB  connectors  to  accommodate the USB devices. Connec
 
 ## Table 1. Jumper Table (JU1-JU13)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                        |
-|----------|------------------|------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | On-board VB supply. Connects VBUS (USB4-1) to VB.                                  |
-| JU1      | 2-3              | External VB supply. Externally supply VB with 3.5V to 36V.                         |
-| JU2      | 1-2*             | On-board VBAT supply. Connect INT_VBAT to VBAT.                                    |
-| JU2      | 2-3              | External VBAT supply. Externally supply VBAT with 2.8V to 5.5V.                    |
-| JU3      | Closed*          | On-board I2C. Connects the on-board SCL signal to the SCL test point.              |
-| JU3      | Open             | User-supplied I2C. Open the jumper and apply the SCL signal to the SCL test point. |
-| JU4      | Closed*          | On-board I2C. Connects on-board SDAsignal to the SDAtest point.                    |
-|          | Open             | User-supplied I2C. Open the jumper and apply the SDAsignal to the SDAtest point.   |
-| JU5      | Closed*          | Connects the INT test point to an LED indicator.                                   |
-| JU5      | Open             | Disconnects the INT test point from an LED indicator.                              |
-| JU6      | Closed*          | Connects the CE test point to an LED indicator.                                    |
-| JU6      | Open             | Disconnects the CE test point from an LED indicator.                               |
-| JU7      | Closed*          | Connects the VB test point to an LED indicator.                                    |
-| JU7      | Open             | Disconnects the VB test point from an LED indicator.                               |
-| JU8      | Closed*          | Connects the VBAT test point to an LED indicator.                                  |
-| JU8      | Open             | Disconnects the VBAT test point from an LED indicator.                             |
-| JU9      | Closed*          | Connects the OUT test point to an LED indicator.                                   |
-| JU9      | Open             | Disconnects the OUT test point from an LED indicator.                              |
-| JU10     | 1-2*             | INT_VBAT = 2.3V.                                                                   |
-| JU10     | 1-3              | INT_VBAT = 3.3V.                                                                   |
-| JU10     | 1-4              | INT_VBAT = 4.2V.                                                                   |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | On-board VB supply. Connects VBUS (USB4-1) to VB. |
+| JU1 | 2-3 | External VB supply. Externally supply VB with 3.5V to 36V. |
+| JU2 | 1-2* | On-board VBAT supply. Connect INT_VBAT to VBAT. |
+| JU2 | 2-3 | External VBAT supply. Externally supply VBAT with 2.8V to 5.5V. |
+| JU3 | Closed* | On-board I2C. Connects the on-board SCL signal to the SCL test point. |
+| JU3 | Open | User-supplied I2C. Open the jumper and apply the SCL signal to the SCL test point. |
+| JU4 | Closed* | On-board I2C. Connects on-board SDAsignal to the SDAtest point. |
+|  | Open | User-supplied I2C. Open the jumper and apply the SDAsignal to the SDAtest point. |
+| JU5 | Closed* | Connects the INT test point to an LED indicator. |
+| JU5 | Open | Disconnects the INT test point from an LED indicator. |
+| JU6 | Closed* | Connects the CE test point to an LED indicator. |
+| JU6 | Open | Disconnects the CE test point from an LED indicator. |
+| JU7 | Closed* | Connects the VB test point to an LED indicator. |
+| JU7 | Open | Disconnects the VB test point from an LED indicator. |
+| JU8 | Closed* | Connects the VBAT test point to an LED indicator. |
+| JU8 | Open | Disconnects the VBAT test point from an LED indicator. |
+| JU9 | Closed* | Connects the OUT test point to an LED indicator. |
+| JU9 | Open | Disconnects the OUT test point from an LED indicator. |
+| JU10 | 1-2* | INT_VBAT = 2.3V. |
+| JU10 | 1-3 | INT_VBAT = 3.3V. |
+| JU10 | 1-4 | INT_VBAT = 4.2V. |
 
 │
 
@@ -180,29 +180,29 @@ Evaluates: MAX20332
 
 ## Table 1. Jumper Table (JU1-JU13) (continued)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                 |
-|----------|------------------|---------------------------------------------|
-| JU11     | 1-2              | ADC detection resistor = 30.1k W .          |
-| JU11     | 3-4              | ADC detection resistor = 80.6k W .          |
-| JU11     | 5-6              | ADC detection resistor = 150k W .           |
-| JU11     | 7-8              | ADC detection resistor = 200k W .           |
-| JU11     | 9-10             | ADC detection resistor < 1.50k W .          |
-| JU11     | Open*            | ADC detection resistor > 750k W .           |
-| JU12     | Closed           | USB1 shield connected to GND.               |
-| JU12     | Open*            | USB1 shield not connected to GND.           |
-| JU13     | Closed*          | DB circuit powered by OUT.                  |
-| JU13     | Open             | DB circuit not used.                        |
-| JU14     | 1-2              | On-board 3.3V supply. Connect +3.3V to VIO. |
-| JU14     | 2-3*             | External VIO supply. Externally supply VIO. |
-| JU15     | 1-2              | Connects VBUS2 to OUT.                      |
-| JU15     | 2-3*             | Connects VBUS2 to +5V                       |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU11 | 1-2 | ADC detection resistor = 30.1k W . |
+| JU11 | 3-4 | ADC detection resistor = 80.6k W . |
+| JU11 | 5-6 | ADC detection resistor = 150k W . |
+| JU11 | 7-8 | ADC detection resistor = 200k W . |
+| JU11 | 9-10 | ADC detection resistor < 1.50k W . |
+| JU11 | Open* | ADC detection resistor > 750k W . |
+| JU12 | Closed | USB1 shield connected to GND. |
+| JU12 | Open* | USB1 shield not connected to GND. |
+| JU13 | Closed* | DB circuit powered by OUT. |
+| JU13 | Open | DB circuit not used. |
+| JU14 | 1-2 | On-board 3.3V supply. Connect +3.3V to VIO. |
+| JU14 | 2-3* | External VIO supply. Externally supply VIO. |
+| JU15 | 1-2 | Connects VBUS2 to OUT. |
+| JU15 | 2-3* | Connects VBUS2 to +5V |
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE               |
-|-----------------|-----------------------|
+| SUPPLIER | WEBSITE |
+| - | - |
 | Murata Americas | www.muratamericas.com |
-| TDK Corp        | www.component.tdk.com |
+| TDK Corp | www.component.tdk.com |
 
 Note:
 
@@ -210,8 +210,8 @@ Indicate that you are using the MAX20332 when contacting these component supplie
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20332EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -224,57 +224,57 @@ Evaluates: MAX20332
 
 ## MAX20332 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                                                |   QTY | MFG PART #                                                             | MANUFACTURER                                 | VALUE             | DESCRIPTION                                                                                                      | COMMENTS   |
-|--------|--------------------------------------------------------|-------|------------------------------------------------------------------------|----------------------------------------------|-------------------|------------------------------------------------------------------------------------------------------------------|------------|
-|      1 | UR, UT, VB, +5V, OUT, TD+, TD-, VBAT, EXT_5V, EXT_VBAT |    10 | 5000 KEYSTONE                                                          | 5000 KEYSTONE                                | N/A               | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |            |
-|      2 | C1, C3, C7, C9-C11, C115                               |     7 | GRM21BR71H105KA12; CL21B105KBFNNNE; C2012X7R1H105K085AC; UMK212B7105KG | MURATA; SAMSUNG ELECTRONICS;TDK; TAIYO YUDEN | 1UF               | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                         |            |
-|      3 | C2, C100, C102, C103                                   |     4 | C0603C104K5RAC; C1608X7R1H104K                                         | KEMET;TDK                                    | 0.1UF             | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;                      |            |
-|      4 | C4-C6, C101                                            |     4 | GRM31CR71H475KA12                                                      | MURATA                                       | 4.7UF             | CAPACITOR; SMT (1206); CERAMIC CHIP; 4.7UF; 50V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R               |            |
-|      5 | C8, C114                                               |     2 | GRM21BR71A106KE51                                                      | MURATA                                       | 10UF              | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 10V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R      |            |
-|      6 | CE, DB, CD+, CD-, INT, SCL, SDA                        |     7 | 5002 KEYSTONE                                                          | 5002 KEYSTONE                                | N/A               | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER;            |            |
-|      7 | D1, D2, D9                                             |     3 | LS L29K-G1J2-1-Z                                                       | OSRAM                                        | LS L29K-G1J2-1-Z  | DIODE; LED; SMART; RED; SMT (0603); PIV=1.8V; IF=0.02A; - 40 DEGC TO +100 DEGC                                   |            |
-|      8 | D3-D5, D8                                              |     4 | 598-8070-107F                                                          | DIALIGHT                                     | 598-8070-107F     | DIODE; LED; STANDARD; GREEN; SMT (0603); PIV=3.2V; IF=0.02A                                                      |            |
-|      9 | D7                                                     |     1 | CMPZ5242B                                                              | CENTRAL SEMICONDUCTOR                        | 12V               | DIODE; ZNR; SMT (SOT-23); VZ=12V; IZ=0.02A                                                                       |            |
-|     10 | D10                                                    |     1 | LTST-C150KSKT                                                          | LITE-ON ELECTRONICS INC.                     | LTST-C150KSKT     | DIODE; LED; ULTRA BRIGHT CHIP LED; YELLOW; SMT (1206); PIV=2.1V; IF=0.02A                                        |            |
-|     11 | J1                                                     |     1 | TSW-106-08-S-D-RA                                                      | SAMTEC                                       | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS;                                                        |            |
-|     12 | JU1, JU2, JU14, JU15                                   |     4 | PEC03SAAN                                                              | SULLINS                                      | PEC03SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                        |            |
-|     13 | JU3-JU9, JU12, JU13, JU16                              |    10 | PEC02SAAN                                                              | SULLINS                                      | PEC02SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                        |            |
-|     14 | JU10                                                   |     1 | TSW-104-07-L-S                                                         | SAMTEC                                       | TSW-104-07-L-S    | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 4PINS                                |            |
-|     15 | JU11                                                   |     1 | PEC05DAAN                                                              | SULLINS ELECTRONICS CORP.                    | PEC05DAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 10PINS; -65 DEGC TO +125 DEGC                                |            |
-|     16 | N1, N2                                                 |     2 | FDV303N                                                                | FAIRCHILD SEMICONDUCTOR                      | FDV303N           | TRAN; DIGITAL FET; NCH; SOT-23; PD-(0.35W); IC-(0.68A); VCEO-(25V); -55 DEGC TO +150 DEGC                        |            |
-|     17 | R1, R16, R21                                           |     3 | RC1608J000CS; CR0603-J/- 000ELF;RC0603JR-070RL                         | SAMSUNG ELECTRONICS; BOURNS;YAGEO PH         |                   | 0 RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM                                                           |            |
-|     18 | R2-R5                                                  |     4 | CRCW06032K20JN; ERJ-3GEYJ222V                                          | VISHAY DALE; PANASONIC                       | 2.2K              | RESISTOR; 0603; 2.2K OHM; 5%; 200PPM; 0.10W; THICK FILM                                                          |            |
-|     19 | R6-R8, R15, R27-R29                                    |     7 | RR0816P-102-B-T5; PCF0603R-1K0B                                        | SUSUMU CO LTD; TT ELECTRONICS                | 1K                | RESISTOR; 0603; 1K OHM; 0.1%; 25PPM; 0.063W; METAL FILM                                                          |            |
-|     20 | R9, R10, R30, R31                                      |     4 | ERJ-3GEYJ104V                                                          | PANASONIC                                    | 100K              | RESISTOR; 0603; 100K OHM; 5%; 200PPM; 0.10W; THICK FILM                                                          |            |
-|     21 | R11                                                    |     1 | CRCW0603102KFK                                                         | VISHAY DALE                                  | 102K              | RESISTOR; 0603; 102K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                          |            |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - |
+| 1 | UR, UT, VB, +5V, OUT, TD+, TD-, VBAT, EXT_5V, EXT_VBAT | 10 | 5000 KEYSTONE | 5000 KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 2 | C1, C3, C7, C9-C11, C115 | 7 | GRM21BR71H105KA12; CL21B105KBFNNNE; C2012X7R1H105K085AC; UMK212B7105KG | MURATA; SAMSUNG ELECTRONICS;TDK; TAIYO YUDEN | 1UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 3 | C2, C100, C102, C103 | 4 | C0603C104K5RAC; C1608X7R1H104K | KEMET;TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; |  |
+| 4 | C4-C6, C101 | 4 | GRM31CR71H475KA12 | MURATA | 4.7UF | CAPACITOR; SMT (1206); CERAMIC CHIP; 4.7UF; 50V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 5 | C8, C114 | 2 | GRM21BR71A106KE51 | MURATA | 10UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 10V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 6 | CE, DB, CD+, CD-, INT, SCL, SDA | 7 | 5002 KEYSTONE | 5002 KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; |  |
+| 7 | D1, D2, D9 | 3 | LS L29K-G1J2-1-Z | OSRAM | LS L29K-G1J2-1-Z | DIODE; LED; SMART; RED; SMT (0603); PIV=1.8V; IF=0.02A; - 40 DEGC TO +100 DEGC |  |
+| 8 | D3-D5, D8 | 4 | 598-8070-107F | DIALIGHT | 598-8070-107F | DIODE; LED; STANDARD; GREEN; SMT (0603); PIV=3.2V; IF=0.02A |  |
+| 9 | D7 | 1 | CMPZ5242B | CENTRAL SEMICONDUCTOR | 12V | DIODE; ZNR; SMT (SOT-23); VZ=12V; IZ=0.02A |  |
+| 10 | D10 | 1 | LTST-C150KSKT | LITE-ON ELECTRONICS INC. | LTST-C150KSKT | DIODE; LED; ULTRA BRIGHT CHIP LED; YELLOW; SMT (1206); PIV=2.1V; IF=0.02A |  |
+| 11 | J1 | 1 | TSW-106-08-S-D-RA | SAMTEC | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS; |  |
+| 12 | JU1, JU2, JU14, JU15 | 4 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |  |
+| 13 | JU3-JU9, JU12, JU13, JU16 | 10 | PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |  |
+| 14 | JU10 | 1 | TSW-104-07-L-S | SAMTEC | TSW-104-07-L-S | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 4PINS |  |
+| 15 | JU11 | 1 | PEC05DAAN | SULLINS ELECTRONICS CORP. | PEC05DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 10PINS; -65 DEGC TO +125 DEGC |  |
+| 16 | N1, N2 | 2 | FDV303N | FAIRCHILD SEMICONDUCTOR | FDV303N | TRAN; DIGITAL FET; NCH; SOT-23; PD-(0.35W); IC-(0.68A); VCEO-(25V); -55 DEGC TO +150 DEGC |  |
+| 17 | R1, R16, R21 | 3 | RC1608J000CS; CR0603-J/- 000ELF;RC0603JR-070RL | SAMSUNG ELECTRONICS; BOURNS;YAGEO PH |  | 0 RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM |  |
+| 18 | R2-R5 | 4 | CRCW06032K20JN; ERJ-3GEYJ222V | VISHAY DALE; PANASONIC | 2.2K | RESISTOR; 0603; 2.2K OHM; 5%; 200PPM; 0.10W; THICK FILM |  |
+| 19 | R6-R8, R15, R27-R29 | 7 | RR0816P-102-B-T5; PCF0603R-1K0B | SUSUMU CO LTD; TT ELECTRONICS | 1K | RESISTOR; 0603; 1K OHM; 0.1%; 25PPM; 0.063W; METAL FILM |  |
+| 20 | R9, R10, R30, R31 | 4 | ERJ-3GEYJ104V | PANASONIC | 100K | RESISTOR; 0603; 100K OHM; 5%; 200PPM; 0.10W; THICK FILM |  |
+| 21 | R11 | 1 | CRCW0603102KFK | VISHAY DALE | 102K | RESISTOR; 0603; 102K OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
 
 Evaluates: MAX20332
 
 ## MAX20332 EV Kit Bill of Materials (continued)
 
-|   ITEM | REF_DES    |   QTY | MFG PART #                    | MANUFACTURER              | VALUE           | DESCRIPTION                                                                                                                           | COMMENTS   |
-|--------|------------|-------|-------------------------------|---------------------------|-----------------|---------------------------------------------------------------------------------------------------------------------------------------|------------|
-|     22 | R12        |     1 | CRCW060343K2FK; ERJ-3EKF4322V | VISHAY DALE; PANASONIC    | 43.2K           | RESISTOR; 0603; 43.2K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                              |            |
-|     23 | R13        |     1 | CRCW060361K9FK                | VISHAY DALE               | 61.9K           | RESISTOR; 0603; 61.9K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                              |            |
-|     24 | R14        |     1 | CRCW0603124KFK                | VISHAY DALE               | 124K            | RESISTOR; 0603; 124K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                               |            |
-|     25 | R17        |     1 | CRCW06033012FK                | VISHAY DALE               | 30.1K           | RESISTOR; 0603; 30.1K; 1%; 100PPM; 0.10W; THICK FILM                                                                                  |            |
-|     26 | R18        |     1 | CRCW060380K6FK                | VISHAY DALE               | 80.6K           | RESISTOR; 0603; 80.6K OHM; 1%; 100PPM; 0.10W; METAL FILM                                                                              |            |
-|     27 | R19        |     1 | CRCW0603150KFK                | VISHAY DALE               | 150K            | RESISTOR, 0603, 150K OHM, 1%, 100PPM, 0.10W, THICK FILM                                                                               |            |
-|     28 | R20        |     1 | CRCW06032003FK                | VISHAY DALE               | 200K            | RESISTOR; 0603; 200K; 1%; 100PPM; 0.10W; THICK FILM                                                                                   |            |
-|     29 | R22        |     1 | CRCW060347K5FK                | VISHAY DALE               | 47.5K           | RESISTOR; 0603; 47.5K; 1%; 100PPM; 0.1W; THICK FILM                                                                                   |            |
-|     30 | R23        |     1 | RT0603BRD0764K9L              | YAGEO PHYCOMP             | 64.9K           | RESISTOR; 0603; 64.9K OHM; 0.1%; 25PPM; 0.1W; THIN FILM                                                                               |            |
-|     31 | R24        |     1 | ERJ-3EKF4422V                 | PANASONIC                 | 44.2K           | RESISTOR; 0603; 44.2K OHM; 1%; 100PPM; 0.1W ; THICK FILM                                                                              |            |
-|     32 | R25, R26   |     2 | CPF-A-0603B4K7E               | TE CONNECTIVITY           | 4.7K            | RESISTOR; 0603; 4.7K OHM; 0.1%; 25PPM; 0.063W; THIN FILM                                                                              |            |
-|     33 | SU1-SU15   |    15 | STC02SYAN                     | SULLINS ELECTRONICS CORP. | STC02SYAN       | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL               |            |
-|     34 | TP1, TP2   |     2 | 5001                          | KEYSTONE                  | N/A             | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                    | GND        |
-|     35 | U1         |     1 | MAX20332EWE+                  | MAXIM                     | MAX20332EWE+    | EVKIT PART - IC; DET; USB CHARGER DETECTION WITH INTEGRATED OVERVOLTAGE PROTECTOR; PACKAGE CODE: W161C1+2; PACKAGE OUTLINE: 21-100246 |            |
-|     36 | U2         |     1 | MAX8880EUT+                   | MAXIM                     | MAX8880EUT+     | IC; VREG; ULTRA-LOW-IQ LOW-DROPOUT LINEAR REGULATOR WITH POK; SOT23-6                                                                 |            |
-|     37 | U3         |     1 | MAX9032AUA+                   | MAXIM                     | MAX9032AUA      | IC; COMP; LOW-COST, ULTRA-SMALL, DUAL SINGLE- SUPPLY COMPARATOR; UMAX8                                                                |            |
-|     38 | U4         |     1 | 74LVC1G86W5                   | DIODES INCORPORATED       | 74LVC1G86W5-7   | IC; OR; SINGLE 2 INPUT EXCLUSIVE OR GATE; SOT25                                                                                       |            |
-|     39 | U103       |     1 | MAX8511EXK33+                 | MAXIM                     | MAX8511EXK33    | IC; VREG; ULTRA-LOW-NOISE, HIGH PSRR, LOW-DROPOUT, LINEAR REGULATOR; SC70-5 ; -40 DEGC TO +85 DEGC                                    |            |
-|     40 | USB1, USB4 |     2 | 10118192-0001LF               | FCI CONNECT               | 10118192-0001LF | CONNECTOR; FEMALE; SMT; MICRO USB B TYPE RECEPTACLE; RIGHT ANGLE; 5PINS                                                               |            |
-|     41 | USB2, USB3 |     2 | 67643-3911                    | MOLEX                     | 67643-3911      | CONNECTOR; FEMALE; THROUGH HOLE; USB A-TYPE CONNECTOR; RIGHT ANGLE; 4PINS                                                             |            |
-|     42 | PCB        |     1 | MAX                           | MAXIM                     | PCB             | PCB:MAX                                                                                                                               | -          |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - |
+| 22 | R12 | 1 | CRCW060343K2FK; ERJ-3EKF4322V | VISHAY DALE; PANASONIC | 43.2K | RESISTOR; 0603; 43.2K OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 23 | R13 | 1 | CRCW060361K9FK | VISHAY DALE | 61.9K | RESISTOR; 0603; 61.9K OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 24 | R14 | 1 | CRCW0603124KFK | VISHAY DALE | 124K | RESISTOR; 0603; 124K OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 25 | R17 | 1 | CRCW06033012FK | VISHAY DALE | 30.1K | RESISTOR; 0603; 30.1K; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 26 | R18 | 1 | CRCW060380K6FK | VISHAY DALE | 80.6K | RESISTOR; 0603; 80.6K OHM; 1%; 100PPM; 0.10W; METAL FILM |  |
+| 27 | R19 | 1 | CRCW0603150KFK | VISHAY DALE | 150K | RESISTOR, 0603, 150K OHM, 1%, 100PPM, 0.10W, THICK FILM |  |
+| 28 | R20 | 1 | CRCW06032003FK | VISHAY DALE | 200K | RESISTOR; 0603; 200K; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 29 | R22 | 1 | CRCW060347K5FK | VISHAY DALE | 47.5K | RESISTOR; 0603; 47.5K; 1%; 100PPM; 0.1W; THICK FILM |  |
+| 30 | R23 | 1 | RT0603BRD0764K9L | YAGEO PHYCOMP | 64.9K | RESISTOR; 0603; 64.9K OHM; 0.1%; 25PPM; 0.1W; THIN FILM |  |
+| 31 | R24 | 1 | ERJ-3EKF4422V | PANASONIC | 44.2K | RESISTOR; 0603; 44.2K OHM; 1%; 100PPM; 0.1W ; THICK FILM |  |
+| 32 | R25, R26 | 2 | CPF-A-0603B4K7E | TE CONNECTIVITY | 4.7K | RESISTOR; 0603; 4.7K OHM; 0.1%; 25PPM; 0.063W; THIN FILM |  |
+| 33 | SU1-SU15 | 15 | STC02SYAN | SULLINS ELECTRONICS CORP. | STC02SYAN | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |  |
+| 34 | TP1, TP2 | 2 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; | GND |
+| 35 | U1 | 1 | MAX20332EWE+ | MAXIM | MAX20332EWE+ | EVKIT PART - IC; DET; USB CHARGER DETECTION WITH INTEGRATED OVERVOLTAGE PROTECTOR; PACKAGE CODE: W161C1+2; PACKAGE OUTLINE: 21-100246 |  |
+| 36 | U2 | 1 | MAX8880EUT+ | MAXIM | MAX8880EUT+ | IC; VREG; ULTRA-LOW-IQ LOW-DROPOUT LINEAR REGULATOR WITH POK; SOT23-6 |  |
+| 37 | U3 | 1 | MAX9032AUA+ | MAXIM | MAX9032AUA | IC; COMP; LOW-COST, ULTRA-SMALL, DUAL SINGLE- SUPPLY COMPARATOR; UMAX8 |  |
+| 38 | U4 | 1 | 74LVC1G86W5 | DIODES INCORPORATED | 74LVC1G86W5-7 | IC; OR; SINGLE 2 INPUT EXCLUSIVE OR GATE; SOT25 |  |
+| 39 | U103 | 1 | MAX8511EXK33+ | MAXIM | MAX8511EXK33 | IC; VREG; ULTRA-LOW-NOISE, HIGH PSRR, LOW-DROPOUT, LINEAR REGULATOR; SC70-5 ; -40 DEGC TO +85 DEGC |  |
+| 40 | USB1, USB4 | 2 | 10118192-0001LF | FCI CONNECT | 10118192-0001LF | CONNECTOR; FEMALE; SMT; MICRO USB B TYPE RECEPTACLE; RIGHT ANGLE; 5PINS |  |
+| 41 | USB2, USB3 | 2 | 67643-3911 | MOLEX | 67643-3911 | CONNECTOR; FEMALE; THROUGH HOLE; USB A-TYPE CONNECTOR; RIGHT ANGLE; 4PINS |  |
+| 42 | PCB | 1 | MAX | MAXIM | PCB | PCB:MAX | - |
 
 ## MAX20332 EV Kit Schematic
 
@@ -318,9 +318,9 @@ MAX20332 EV Kit-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

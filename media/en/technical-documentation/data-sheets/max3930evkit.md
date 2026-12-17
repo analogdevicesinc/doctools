@@ -3,58 +3,58 @@
 
 The MAX3930 evaluation kit (EV kit) is an assembled demonstration board that provides electrical evaluation of the MAX3930 10.7Gbps laser driver. The output of the evaluation board is interfaced to an SMA connector that can be connected to a 50 Ω terminated oscilloscope.
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                                                                                              |
-|------------------------------|-------|--------------------------------------------------------------------------------------------------------------------------|
-| C1, C2, C3, C6, C7, C17, C18 |     7 | 1000pF ± 10% ceramic capacitors (0201) Murata GRM33X3R102K016A                                                           |
-| C4, C5                       |     2 | 0.01 µ F ± 10% ceramic capacitors (0201) Panasonic EJC-ZEBOJ103K                                                         |
-| C8, C10, C12, C13, C14       |     5 | 0.01 µ F 10% ceramic capacitors (0402) Murata GRM36X7R103K016A                                                           |
-| C9, C11                      |     2 | 10 µ F ± 10% tantalum capacitors AVX TAJB106K010                                                                         |
-| C15                          |     1 | 100pF ± 10% ceramic capacitor (0201) Murata GRM33X7R101K010A                                                             |
-| C16                          |     0 | Not installed                                                                                                            |
-| R1                           |     1 | 2k Ω variable resistor Bourns 3296W-202 or Digi-Key 3296W-202-ND                                                         |
-| R2, R3, R9, R10              |     4 | 4.99k Ω ± 1% resistors (0402)                                                                                            |
-| R4, R11                      |     2 | 15k Ω ± 1% resistors (0402)                                                                                              |
-| R5, R12                      |     2 | 200k Ω variable resistors Bourns 3296W-204 or Digi-Key 3296W-204-ND                                                      |
-| R6                           |     1 | 15 Ω ± 1% resistor (0402)                                                                                                |
-| R7, R8                       |     2 | 66.5 Ω ± 1% resistors (0402) Note: R7 and R8 will be installed with resistive material facing down on the circuit board. |
-| R13, R14                     |     2 | 49.9 Ω ± 1% resistors (0402)                                                                                             |
-| R15, R16                     |     0 | Not installed                                                                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3, C6, C7, C17, C18 | 7 | 1000pF ± 10% ceramic capacitors (0201) Murata GRM33X3R102K016A |
+| C4, C5 | 2 | 0.01 µ F ± 10% ceramic capacitors (0201) Panasonic EJC-ZEBOJ103K |
+| C8, C10, C12, C13, C14 | 5 | 0.01 µ F 10% ceramic capacitors (0402) Murata GRM36X7R103K016A |
+| C9, C11 | 2 | 10 µ F ± 10% tantalum capacitors AVX TAJB106K010 |
+| C15 | 1 | 100pF ± 10% ceramic capacitor (0201) Murata GRM33X7R101K010A |
+| C16 | 0 | Not installed |
+| R1 | 1 | 2k Ω variable resistor Bourns 3296W-202 or Digi-Key 3296W-202-ND |
+| R2, R3, R9, R10 | 4 | 4.99k Ω ± 1% resistors (0402) |
+| R4, R11 | 2 | 15k Ω ± 1% resistors (0402) |
+| R5, R12 | 2 | 200k Ω variable resistors Bourns 3296W-204 or Digi-Key 3296W-204-ND |
+| R6 | 1 | 15 Ω ± 1% resistor (0402) |
+| R7, R8 | 2 | 66.5 Ω ± 1% resistors (0402) Note: R7 and R8 will be installed with resistive material facing down on the circuit board. |
+| R13, R14 | 2 | 49.9 Ω ± 1% resistors (0402) |
+| R15, R16 | 0 | Not installed |
 
 - ♦ Fully Assembled and Tested
 - ♦ Fully Matched for Best Return Loss
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE        | IC PACKAGE    |
-|--------------|--------------------|---------------|
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
 | MAX3930EVKIT | -40 ° C to +85 ° C | Chip On Board |
 
 ## Component List
 
-| DESIGNATION               |   QTY | DESCRIPTION                                            |
-|---------------------------|-------|--------------------------------------------------------|
-| R17, R18                  |     2 | 100 Ω ± 1% resistors (0402)                            |
-| L1, L2                    |     2 | 220nH inductors Coilcraft 0805CS-221XKBC               |
-| U1                        |     1 | MAX3930E/D (die) 81X46                                 |
-| U2, U3                    |     2 | MAX480ESA 8-pin SOs                                    |
-| U4                        |     1 | MAX6190AESA 8-pin SO                                   |
-| J3-J7                     |     5 | SMA connectors (edge-mount)                            |
-| TP1, TP3-TP12, J1, J2, J8 |    14 | Test points Digi-Key 5000K-ND                          |
-| JU1, JU2                  |     2 | 1 × 2 pin headers (0.1in centers) Digi-Key S1012-36-ND |
-| JU1, JU2                  |     2 | Shunts Digi-Key S9000-ND                               |
-| None                      |     1 | MAX3930 Rev C EV kit circuit board                     |
-| None                      |     1 | MAX3930 EV kit data sheet                              |
-| None                      |     1 | MAX3930 data sheet                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R17, R18 | 2 | 100 Ω ± 1% resistors (0402) |
+| L1, L2 | 2 | 220nH inductors Coilcraft 0805CS-221XKBC |
+| U1 | 1 | MAX3930E/D (die) 81X46 |
+| U2, U3 | 2 | MAX480ESA 8-pin SOs |
+| U4 | 1 | MAX6190AESA 8-pin SO |
+| J3-J7 | 5 | SMA connectors (edge-mount) |
+| TP1, TP3-TP12, J1, J2, J8 | 14 | Test points Digi-Key 5000K-ND |
+| JU1, JU2 | 2 | 1 × 2 pin headers (0.1in centers) Digi-Key S1012-36-ND |
+| JU1, JU2 | 2 | Shunts Digi-Key S9000-ND |
+| None | 1 | MAX3930 Rev C EV kit circuit board |
+| None | 1 | MAX3930 EV kit data sheet |
+| None | 1 | MAX3930 data sheet |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-444-2863 | 843-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Digi-Key   | 218-681-6674 | 218-681-3380 |
-| EFJohnson  | 402-474-4800 | 402-474-4858 |
-| Murata     | 415-964-6321 | 415-964-8165 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-444-2863 | 843-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Digi-Key | 218-681-6674 | 218-681-3380 |
+| EFJohnson | 402-474-4800 | 402-474-4858 |
+| Murata | 415-964-6321 | 415-964-8165 |
 
 Note: Please indicate that you are using the MAX3930 when contacting these component suppliers.
 
@@ -81,13 +81,13 @@ Features
 
 ## Adjustment and Control Descriptions (see Quick Start first)
 
-| COMPONENT   | NAME               | FUNCTION                                                                                                           |
-|-------------|--------------------|--------------------------------------------------------------------------------------------------------------------|
-| JU1         | RETIMING ENABLE    | Enables/disables data retiming. Shunt to enable data retiming. Remove shunt for direct data transmission.          |
-| JU2         | MODULATION ENABLE  | Enables/disables the modulation outputs. Shunt for normal operation. Remove shunt to switch modulation output off. |
-| R1          | PULSE-WIDTH ADJUST | Pulse-Width Control. Adjusts the pulse width.                                                                      |
-| R5          | MOD ADJUST         | Adjusts the laser modulation current.                                                                              |
-| R12         | BIAS ADJUST        | Adjusts the laser bias current.                                                                                    |
+| COMPONENT | NAME | FUNCTION |
+| - | - | - |
+| JU1 | RETIMING ENABLE | Enables/disables data retiming. Shunt to enable data retiming. Remove shunt for direct data transmission. |
+| JU2 | MODULATION ENABLE | Enables/disables the modulation outputs. Shunt for normal operation. Remove shunt to switch modulation output off. |
+| R1 | PULSE-WIDTH ADJUST | Pulse-Width Control. Adjusts the pulse width. |
+| R5 | MOD ADJUST | Adjusts the laser modulation current. |
+| R12 | BIAS ADJUST | Adjusts the laser bias current. |
 
 ## Recommendations for Interconnect Between the MAX3930 EV Kit and an Oscilloscope
 

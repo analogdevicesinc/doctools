@@ -18,10 +18,10 @@ Ordering Information appears at end of data sheet.
 
 ## EV Kit Contents List
 
-|   QTY | DESCRIPTION                                  |
-|-------|----------------------------------------------|
-|     1 | Circuit board assembly: MAX12005 EV kit      |
-|     1 | USB high-speed A-to-mini B cable, 5ft (1.5m) |
+| QTY | DESCRIPTION |
+| - | - |
+| 1 | Circuit board assembly: MAX12005 EV kit |
+| 1 | USB high-speed A-to-mini B cable, 5ft (1.5m) |
 
 ## Quick Start
 
@@ -71,12 +71,12 @@ In Cascade mode,  two  EV  kits  are  required.  See  the MAX12005 IC data sheet
 
 ## Table 1. Software GUI Labels and Functions
 
-| FUNCTION                          |
-|-----------------------------------|
+| FUNCTION |
+| - |
 | 0 = Master/Single IC 1 = Slave IC |
-| 0 = Sat A 1 = Sat B               |
-| 0 = Vertical 1 = Horizontal       |
-| 0 = low 1 = high                  |
+| 0 = Sat A 1 = Sat B |
+| 0 = Vertical 1 = Horizontal |
+| 0 = low 1 = high |
 
 ## Hardware Setup
 
@@ -100,16 +100,16 @@ Evaluates: MAX12005
 
 ## Table 2: Switching Options
 
-|   SATELLITE BIT |   POLARIZATION BIT |   BAND BIT | GUI LABEL               | INPUT SELECTED   |
-|-----------------|--------------------|------------|-------------------------|------------------|
-|               0 |                  0 |          0 | Sat A, vertical, low    | RFIN1            |
-|               0 |                  0 |          1 | Sat A, vertical, high   | RFIN3            |
-|               0 |                  1 |          0 | Sat A, horizontal, low  | RFIN2            |
-|               0 |                  1 |          1 | Sat A, horizontal, high | RFIN4            |
-|               1 |                  0 |          0 | 0 Sat B, vertical, low  | RFIN5            |
-|               1 |                  0 |          1 | Sat B, vertical, high 0 | RFIN7            |
-|               1 |                  1 |          0 | Sat B, horizontal, low  | RFIN6            |
-|               1 |                  1 |          1 | Sat B, horizontal, high | RFIN8            |
+| SATELLITE BIT | POLARIZATION BIT | BAND BIT | GUI LABEL | INPUT SELECTED |
+| - | - | - | - | - |
+| 0 | 0 | 0 | Sat A, vertical, low | RFIN1 |
+| 0 | 0 | 1 | Sat A, vertical, high | RFIN3 |
+| 0 | 1 | 0 | Sat A, horizontal, low | RFIN2 |
+| 0 | 1 | 1 | Sat A, horizontal, high | RFIN4 |
+| 1 | 0 | 0 | 0 Sat B, vertical, low | RFIN5 |
+| 1 | 0 | 1 | Sat B, vertical, high 0 | RFIN7 |
+| 1 | 1 | 0 | Sat B, horizontal, low | RFIN6 |
+| 1 | 1 | 1 | Sat B, horizontal, high | RFIN8 |
 
 Figure 1. MAX12005 EV KIT.
 
@@ -141,28 +141,28 @@ Figure 5. Cascade Mode Allows for Up to Four Satellite Inputs (Labeled A-D).
 
 Address range 00 to 11 registers are write only.
 
-| ADDRESS             | BIT   | NAME                    | FUNCTION                                                                                                                                    | DEFAULT   |
-|---------------------|-------|-------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|-----------|
-| (Configuration_reg) | 15:11 | Unused                  | -                                                                                                                                           | -         |
-| (Configuration_reg) | 10    | tone_env_en4            | 0 = Normal DiSEqC_TX4 output. 1 = DiSEqC_TX1 outputs 22kHz envelope as received by DiSEqC_RX4.                                              | 0         |
-| (Configuration_reg) | 9     | tone_env_en3            | 0 = Normal DiSEqC_TX4 output. 1 = DiSEqC_TX1 outputs 22kHz envelope as received by DiSEqC_RX3.                                              | 0         |
-| (Configuration_reg) | 8     | tone_env_en2            | 0 = Normal DiSEqC_TX4 output. 1 = DiSEqC_TX1 outputs 22kHz envelope as received by DiSEqC_R2.                                               | 0         |
-| (Configuration_reg) | 7     | tone_env_en1            | 0 = Normal DiSEqC_TX4 output. 1 = DiSEqC_TX1 outputs 22kHz envelope as received by DiSEqC_RX1.                                              | 0         |
-| (Configuration_reg) | 6     | option                  | 0 = Master/single IC, 1 = Slave IC                                                                                                          | 0         |
-| (Configuration_reg) | 5     | cascade                 | 0 = Single, 1 = Cascaded                                                                                                                    | 0         |
-| (Configuration_reg) | 4     | mode                    | 0 = Switch, 1 = LNB                                                                                                                         | 0         |
-| (Configuration_reg) | 3:0   | mux_ctrl                | Switch matrix controlled by: 0 = DiSEqC 1 = SPI Separately for each receiver: Bit 0 = RFOUT1, Bit 1 = RFOUT2 Bit 2 = RFOUT3, Bit 3 = RFOUT4 | 0000      |
-| (Mode & Switch_reg) | 15    | option 3 (RFOUT4)       | 0 = Master/single IC, 1 = Slave IC                                                                                                          | 0         |
-| (Mode & Switch_reg) | 14    | satellite 3 (RFOUT4)    | 0 = RFIN1-RFIN4 (Satellite A) 1 = RFIN5-RFIN8 (Satellite B)                                                                                 | 0         |
-| (Mode & Switch_reg) | 13    | polarization 3 (RFOUT4) | 0 = RFIN1, RFIN3, RFIN5, RFIN7 1 = RFIN2, RFIN4, RFIN6, RFIN8                                                                               | 0         |
-| (Mode & Switch_reg) | 12    | band 3 (RFOUT4)         | 0 = RFIN1, RFIN2, RFIN5, RFIN6 1 = RFIN3, RFIN4, RFIN7, RFIN8                                                                               | 0         |
-| (Mode & Switch_reg) | 11    | option 2 (RFOUT3)       | 0 = Master/single IC, 1 = Slave IC                                                                                                          | 0         |
-|                     | 10    | satellite 2 (RFOUT3)    | 0 = RFIN1-RFIN4, 1 = RFIN5-RFIN8                                                                                                            | 0         |
-|                     | 9     | polarization 2 (RFOUT3) | 0 = RFIN1, RFIN3, RFIN5, RFIN7 1 = RFIN2, RFIN4, RFIN6, RFIN8                                                                               | 0         |
-|                     | 8     | band 2 (RFOUT3)         | 0 = RFIN1, RFIN2, RFIN5, RFIN6 1 = RFIN3, RFIN4, RFIN7, RFIN8                                                                               | 0         |
-|                     | 7     | option 1 (RFOUT2)       | 0 = Master/single IC, 1 = Slave IC                                                                                                          | 0         |
-|                     | 6     | satellite1 (RFOUT2)     | 0 = RFIN1-RFIN4, 1 = RFIN5-RFIN8                                                                                                            | 0         |
-|                     | 5     | polarization 1 (RFOUT2) | 0 = RFIN1, RFIN3, RFIN5, RFIN7 1 = RFIN2, RFIN4, RFIN6, RFIN8                                                                               | 0         |
+| ADDRESS | BIT | NAME | FUNCTION | DEFAULT |
+| - | - | - | - | - |
+| (Configuration_reg) | 15:11 | Unused | - | - |
+| (Configuration_reg) | 10 | tone_env_en4 | 0 = Normal DiSEqC_TX4 output. 1 = DiSEqC_TX1 outputs 22kHz envelope as received by DiSEqC_RX4. | 0 |
+| (Configuration_reg) | 9 | tone_env_en3 | 0 = Normal DiSEqC_TX4 output. 1 = DiSEqC_TX1 outputs 22kHz envelope as received by DiSEqC_RX3. | 0 |
+| (Configuration_reg) | 8 | tone_env_en2 | 0 = Normal DiSEqC_TX4 output. 1 = DiSEqC_TX1 outputs 22kHz envelope as received by DiSEqC_R2. | 0 |
+| (Configuration_reg) | 7 | tone_env_en1 | 0 = Normal DiSEqC_TX4 output. 1 = DiSEqC_TX1 outputs 22kHz envelope as received by DiSEqC_RX1. | 0 |
+| (Configuration_reg) | 6 | option | 0 = Master/single IC, 1 = Slave IC | 0 |
+| (Configuration_reg) | 5 | cascade | 0 = Single, 1 = Cascaded | 0 |
+| (Configuration_reg) | 4 | mode | 0 = Switch, 1 = LNB | 0 |
+| (Configuration_reg) | 3:0 | mux_ctrl | Switch matrix controlled by: 0 = DiSEqC 1 = SPI Separately for each receiver: Bit 0 = RFOUT1, Bit 1 = RFOUT2 Bit 2 = RFOUT3, Bit 3 = RFOUT4 | 0000 |
+| (Mode & Switch_reg) | 15 | option 3 (RFOUT4) | 0 = Master/single IC, 1 = Slave IC | 0 |
+| (Mode & Switch_reg) | 14 | satellite 3 (RFOUT4) | 0 = RFIN1-RFIN4 (Satellite A) 1 = RFIN5-RFIN8 (Satellite B) | 0 |
+| (Mode & Switch_reg) | 13 | polarization 3 (RFOUT4) | 0 = RFIN1, RFIN3, RFIN5, RFIN7 1 = RFIN2, RFIN4, RFIN6, RFIN8 | 0 |
+| (Mode & Switch_reg) | 12 | band 3 (RFOUT4) | 0 = RFIN1, RFIN2, RFIN5, RFIN6 1 = RFIN3, RFIN4, RFIN7, RFIN8 | 0 |
+| (Mode & Switch_reg) | 11 | option 2 (RFOUT3) | 0 = Master/single IC, 1 = Slave IC | 0 |
+|  | 10 | satellite 2 (RFOUT3) | 0 = RFIN1-RFIN4, 1 = RFIN5-RFIN8 | 0 |
+|  | 9 | polarization 2 (RFOUT3) | 0 = RFIN1, RFIN3, RFIN5, RFIN7 1 = RFIN2, RFIN4, RFIN6, RFIN8 | 0 |
+|  | 8 | band 2 (RFOUT3) | 0 = RFIN1, RFIN2, RFIN5, RFIN6 1 = RFIN3, RFIN4, RFIN7, RFIN8 | 0 |
+|  | 7 | option 1 (RFOUT2) | 0 = Master/single IC, 1 = Slave IC | 0 |
+|  | 6 | satellite1 (RFOUT2) | 0 = RFIN1-RFIN4, 1 = RFIN5-RFIN8 | 0 |
+|  | 5 | polarization 1 (RFOUT2) | 0 = RFIN1, RFIN3, RFIN5, RFIN7 1 = RFIN2, RFIN4, RFIN6, RFIN8 | 0 |
 
 Evaluates: MAX12005
 
@@ -172,26 +172,26 @@ Evaluates: MAX12005
 
 Address range 00 to 11 registers are write only.
 
-| ADDRESS                                    | BIT   | NAME                    | FUNCTION                                                                                                                        |   DEFAULT |
-|--------------------------------------------|-------|-------------------------|---------------------------------------------------------------------------------------------------------------------------------|-----------|
-| (Mode & Switch_reg)                        | 4     | band 1 (RFOUT2)         | 0 = RFIN1, RFIN2, RFIN5, RFIN6 1 = RFIN3, RFIN4, RFIN7, RFIN8                                                                   |         0 |
-| (Mode & Switch_reg)                        | 3     | option 0 (RFOUT1)       | 0 = Master/single IC, 1 = Slave IC                                                                                              |         0 |
-| (Mode & Switch_reg)                        | 2     | satellite 0 (RFOUT1)    | 0 = RFIN1-RFIN4, 1 = RFIN5-RFIN8                                                                                                |         0 |
-| (Mode & Switch_reg)                        | 1     | polarization 0 (RFOUT1) | 0 = RFIN1, RFIN3, RFIN5, RFIN7 1 = RFIN2, RFIN4, RFIN6, RFIN8                                                                   |         0 |
-| (Mode & Switch_reg)                        | 0     | band 0 (RFOUT1)         | 0 = RFIN1, RFIN2, RFIN5, RFIN6 1 = RFIN3, RFIN4, RFIN7, RFIN8                                                                   |         0 |
-| (Gain_reg)                                 | 15:10 | unused                  | -                                                                                                                               |         0 |
-| (Gain_reg)                                 | 9:8   | in_gain                 | Common input gain RFIN1 through RFIN8: Bit 8 = 0, Bit 9 = 0: 0dB Bit 8 = 1, Bit 9 = 0: 6dB Bit 8 = 0, Bit 9 = 1: 12dB           |        00 |
-| (Gain_reg)                                 | 7:6   | out_gain3               | Output gain RFOUT4 (see address 11, bits 15:10) Bit 6 = 0, Bit 7 = 0: 0dB Bit 6 = 1, Bit 7 = 0: -6dB Bit 6 = 0, Bit 7 = 1: +6dB |        00 |
-| (Gain_reg)                                 | 5:4   | out_gain2               | Output gain RFOUT3 (see address 11, bits 15:10) Bit 4 = 0, Bit 5 = 0: 0dB Bit 4 = 1, Bit 5 = 0: -6dB Bit 4 = 0, Bit 5 = 1: +6dB |        00 |
-| (Gain_reg)                                 | 3:2   | out_gain1               | Output gain RFOUT2 (see address 11, bits 15:10) Bit 2 = 0, Bit 3 = 0: 0dB Bit 2 = 1, Bit 3 = 0: -6dB Bit 2 = 0, Bit 3 = 1: +6dB |        00 |
-| (Gain_reg)                                 | 1:0   | out_gain0               | Output gain RFOUT1 (see address 11, bits 15:10) Bit 0 = 0, Bit 1 = 0: 0dB Bit 0 = 1, Bit 1 = 0: -6dB Bit 0 = 0, Bit 1 = 1: +6dB |        00 |
-| (Output Gain Select & Calibrate_reg) 9 8 7 | 15:10 | unused                  | -                                                                                                                               |    000000 |
-| (Output Gain Select & Calibrate_reg) 9 8 7 |       | External test clock     | 0 = Pin 16 inactive 1 = Pin 16 is clock input for DiSEqC interface.                                                             |         0 |
-| (Output Gain Select & Calibrate_reg) 9 8 7 |       | fuse output impedance   | 0 = 10kΩ (no need to use or test) 1 = 100kΩ                                                                                     |         0 |
-| (Output Gain Select & Calibrate_reg) 9 8 7 |       | output cut_off          | Cut-off oscillator calibration output (burn = 1)                                                                                |         0 |
-| (Output Gain Select & Calibrate_reg) 9 8 7 | 6     | burn_gasket             | Burn gasket (burn = 1)                                                                                                          |         0 |
-| (Output Gain Select & Calibrate_reg) 9 8 7 | 5     | burn_in                 | Burn_in calibration value (burn = 1)                                                                                            |         0 |
-| (Output Gain Select & Calibrate_reg) 9 8 7 | 4:0   | calibrate               | DiSEqC clock frequency calibration value                                                                                        |     01100 |
+| ADDRESS | BIT | NAME | FUNCTION | DEFAULT |
+| - | - | - | - | - |
+| (Mode & Switch_reg) | 4 | band 1 (RFOUT2) | 0 = RFIN1, RFIN2, RFIN5, RFIN6 1 = RFIN3, RFIN4, RFIN7, RFIN8 | 0 |
+| (Mode & Switch_reg) | 3 | option 0 (RFOUT1) | 0 = Master/single IC, 1 = Slave IC | 0 |
+| (Mode & Switch_reg) | 2 | satellite 0 (RFOUT1) | 0 = RFIN1-RFIN4, 1 = RFIN5-RFIN8 | 0 |
+| (Mode & Switch_reg) | 1 | polarization 0 (RFOUT1) | 0 = RFIN1, RFIN3, RFIN5, RFIN7 1 = RFIN2, RFIN4, RFIN6, RFIN8 | 0 |
+| (Mode & Switch_reg) | 0 | band 0 (RFOUT1) | 0 = RFIN1, RFIN2, RFIN5, RFIN6 1 = RFIN3, RFIN4, RFIN7, RFIN8 | 0 |
+| (Gain_reg) | 15:10 | unused | - | 0 |
+| (Gain_reg) | 9:8 | in_gain | Common input gain RFIN1 through RFIN8: Bit 8 = 0, Bit 9 = 0: 0dB Bit 8 = 1, Bit 9 = 0: 6dB Bit 8 = 0, Bit 9 = 1: 12dB | 00 |
+| (Gain_reg) | 7:6 | out_gain3 | Output gain RFOUT4 (see address 11, bits 15:10) Bit 6 = 0, Bit 7 = 0: 0dB Bit 6 = 1, Bit 7 = 0: -6dB Bit 6 = 0, Bit 7 = 1: +6dB | 00 |
+| (Gain_reg) | 5:4 | out_gain2 | Output gain RFOUT3 (see address 11, bits 15:10) Bit 4 = 0, Bit 5 = 0: 0dB Bit 4 = 1, Bit 5 = 0: -6dB Bit 4 = 0, Bit 5 = 1: +6dB | 00 |
+| (Gain_reg) | 3:2 | out_gain1 | Output gain RFOUT2 (see address 11, bits 15:10) Bit 2 = 0, Bit 3 = 0: 0dB Bit 2 = 1, Bit 3 = 0: -6dB Bit 2 = 0, Bit 3 = 1: +6dB | 00 |
+| (Gain_reg) | 1:0 | out_gain0 | Output gain RFOUT1 (see address 11, bits 15:10) Bit 0 = 0, Bit 1 = 0: 0dB Bit 0 = 1, Bit 1 = 0: -6dB Bit 0 = 0, Bit 1 = 1: +6dB | 00 |
+| (Output Gain Select & Calibrate_reg) 9 8 7 | 15:10 | unused | - | 000000 |
+| (Output Gain Select & Calibrate_reg) 9 8 7 |  | External test clock | 0 = Pin 16 inactive 1 = Pin 16 is clock input for DiSEqC interface. | 0 |
+| (Output Gain Select & Calibrate_reg) 9 8 7 |  | fuse output impedance | 0 = 10kΩ (no need to use or test) 1 = 100kΩ | 0 |
+| (Output Gain Select & Calibrate_reg) 9 8 7 |  | output cut_off | Cut-off oscillator calibration output (burn = 1) | 0 |
+| (Output Gain Select & Calibrate_reg) 9 8 7 | 6 | burn_gasket | Burn gasket (burn = 1) | 0 |
+| (Output Gain Select & Calibrate_reg) 9 8 7 | 5 | burn_in | Burn_in calibration value (burn = 1) | 0 |
+| (Output Gain Select & Calibrate_reg) 9 8 7 | 4:0 | calibrate | DiSEqC clock frequency calibration value | 01100 |
 
 Evaluates: MAX12005
 
@@ -207,8 +207,8 @@ Evaluates: MAX12005
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX12005EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -217,11 +217,11 @@ Evaluates: MAX12005
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                       | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------|-----------------|
-|                 0 | 5/12            | Initial release                                   | -               |
-|                 1 | 5/16            | Updated Quick Start section                       | 1-10            |
-|                 2 | 5/16            | Updated part number in Ordering Information table | 9               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/12 | Initial release | - |
+| 1 | 5/16 | Updated Quick Start section | 1-10 |
+| 2 | 5/16 | Updated part number in Ordering Information table | 9 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -229,85 +229,51 @@ Maxim Integrated cannot assume responsibility for use of any circuitry other tha
 
 Evaluates: MAX12005
 
-| DESIGNATION                                                              |   QTY | DESCRIPTION                                                       |
-|--------------------------------------------------------------------------|-------|-------------------------------------------------------------------|
-| +8V, 3V, ADDR, ARM_MONITOR, DSQOUT, EXTM, EXT_CLK, GROUND, START_MONITOR |     9 | Single gold pin Sullins PBC36SAAN                                 |
-| ARM, START                                                               |     2 | Normally off momentary SPST switches Tyco FSM2JSMA                |
-| C1, C71                                                                  |     2 | 30pF ±5% ceramic capacitors (0603) Murata GRM1885C1H300J          |
-| C1L, C3L, C5L, C9L                                                       |     4 | 100µF electrolytic capacitors SANYO 35MV100AX                     |
-| C2                                                                       |     1 | 0.1µF ±10%, ceramic capacitor (0603) Murata GRM188R71C104K        |
-| C2L, C7L                                                                 |     2 | 0.1µF ±10%, ceramic capacitors (0603) Murata GRM188R71E104K       |
-| C3, C21, C24, C12L, C12L1, C13L, C13L1, CD1- CD4                         |    11 | 0.01µF ±10%, ceramic capacitors (0603) Murata GRM188R71E103K      |
-| C4L, C6L                                                                 |     2 | 0.47µF ±10%, ceramic capacitors (0603) Murata GRM188R71E474K      |
-| C8L, C10L, C11L                                                          |     3 | 0.22µF ±10%, 0603 ceramic capacitors (0603) Murata GRM188R71E224K |
-| C22                                                                      |     1 | 4.7µF ±10%, ceramic capacitor (0603) Murata GRM188R60J475K        |
-| COMP, RF_BOARD                                                           |     2 | 20-pin (2 x 10) headers, 0.1in centers Sullins PEC36DAAN          |
-| D1                                                                       |     1 | 25V Schottky diode (SOD123) Nihon EP05Q03L                        |
-| D2, D4                                                                   |     2 | 25V Schottky diodes (SOD123) General Semi BAT43W                  |
-| D3                                                                       |     1 | 25V Schottky diode (Radial) Philips Semi 1N4001                   |
-| DRXA-DRXD, DTXA-DTXD, JEN, JGAIN, JMODE, USB_J1-USB_J19                  |    30 | 2-pin jumper blocks, 0.1in spacing Sullins PEC36SAAN              |
-| FBEAD                                                                    |     1 | 470 Ω ±2%, 10MHz ferrite bead (0603) Murata BLM18HG471SN1D        |
-| J1                                                                       |     1 | USB type-B connector Assmann AU_Y1007                             |
-| L1L                                                                      |     1 | 22µH ±10% inductor (1210) Murata LQH3C221K34                      |
-| L2L                                                                      |     1 | 1k Ω , 100mA ferrite bead (0603) Murata BLM18BD102 SN1D           |
-| L3L                                                                      |     1 | 220µH ±10% inductor (1812) Murata LQH43CN221K03                   |
-| R1                                                                       |     1 | 100 Ω ±5% resistor (1206)                                         |
-| R2                                                                       |     1 | 11k Ω ±1% resistor (1206)                                         |
-| R3                                                                       |     1 | 10k Ω ±1% resistor (1206)                                         |
-| R4                                                                       |     1 | 15 Ω ±5% resistor (1206)                                          |
-| R5                                                                       |     1 | 100 Ω ±5% resistor (2010)                                         |
-| R7, R45-R50                                                              |     7 | 47k Ω , 5V SIP resistors Bourns 4310R-101-473                     |
-| R33, R34                                                                 |     2 | 1k Ω ±1% resistors (0603)                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| +8V, 3V, ADDR, ARM_MONITOR, DSQOUT, EXTM, EXT_CLK, GROUND, START_MONITOR | 9 | Single gold pin Sullins PBC36SAAN |
+| ARM, START | 2 | Normally off momentary SPST switches Tyco FSM2JSMA |
+| C1, C71 | 2 | 30pF ±5% ceramic capacitors (0603) Murata GRM1885C1H300J |
+| C1L, C3L, C5L, C9L | 4 | 100µF electrolytic capacitors SANYO 35MV100AX |
+| C2 | 1 | 0.1µF ±10%, ceramic capacitor (0603) Murata GRM188R71C104K |
+| C2L, C7L | 2 | 0.1µF ±10%, ceramic capacitors (0603) Murata GRM188R71E104K |
+| C3, C21, C24, C12L, C12L1, C13L, C13L1, CD1- CD4 | 11 | 0.01µF ±10%, ceramic capacitors (0603) Murata GRM188R71E103K |
+| C4L, C6L | 2 | 0.47µF ±10%, ceramic capacitors (0603) Murata GRM188R71E474K |
+| C8L, C10L, C11L | 3 | 0.22µF ±10%, 0603 ceramic capacitors (0603) Murata GRM188R71E224K |
+| C22 | 1 | 4.7µF ±10%, ceramic capacitor (0603) Murata GRM188R60J475K |
+| COMP, RF_BOARD | 2 | 20-pin (2 x 10) headers, 0.1in centers Sullins PEC36DAAN |
+| D1 | 1 | 25V Schottky diode (SOD123) Nihon EP05Q03L |
+| D2, D4 | 2 | 25V Schottky diodes (SOD123) General Semi BAT43W |
+| D3 | 1 | 25V Schottky diode (Radial) Philips Semi 1N4001 |
+| DRXA-DRXD, DTXA-DTXD, JEN, JGAIN, JMODE, USB_J1-USB_J19 | 30 | 2-pin jumper blocks, 0.1in spacing Sullins PEC36SAAN |
+| FBEAD | 1 | 470 Ω ±2%, 10MHz ferrite bead (0603) Murata BLM18HG471SN1D |
+| J1 | 1 | USB type-B connector Assmann AU_Y1007 |
+| L1L | 1 | 22µH ±10% inductor (1210) Murata LQH3C221K34 |
+| L2L | 1 | 1k Ω , 100mA ferrite bead (0603) Murata BLM18BD102 SN1D |
+| L3L | 1 | 220µH ±10% inductor (1812) Murata LQH43CN221K03 |
+| R1 | 1 | 100 Ω ±5% resistor (1206) |
+| R2 | 1 | 11k Ω ±1% resistor (1206) |
+| R3 | 1 | 10k Ω ±1% resistor (1206) |
+| R4 | 1 | 15 Ω ±5% resistor (1206) |
+| R5 | 1 | 100 Ω ±5% resistor (2010) |
+| R7, R45-R50 | 7 | 47k Ω , 5V SIP resistors Bourns 4310R-101-473 |
+| R33, R34 | 2 | 1k Ω ±1% resistors (0603) |
 
-| R39, R40, R41   |   3 | 2k Ω ±1% resistors (1206)                                                 |
-|-----------------|-----|---------------------------------------------------------------------------|
-| R42             |   1 | 47k Ω ±1% resistor (1206)                                                 |
-| R43             |   1 | 2.7k Ω ±5% resistor (2010)                                                |
-| R44             |   1 | 1.02k Ω ±5% resistor (2010)                                               |
-| R51, R59-R65    |   8 | 10k Ω ±5% resistors (2010)                                                |
-| R54, R55        |   2 | 47k Ω ±5% resistors (1206)                                                |
-| S1-S7           |   7 | 8-position DIP switches CTS Corp. 206-8                                   |
-| U1-U6           |   6 | 8-bit parallel-load shift registers TI 74HC165                            |
-| U7-U12, U17-U20 |  10 | Quad 2-input positive-nand gates TI 74HC00                                |
-| U13, U14        |   2 | Sync 4-bit up/down binary counters TI 74HC193                             |
-| U15, U16        |   2 | Dual D-type positive edge-triggered flip-flops TI 74HC74                  |
-| U21             |   1 | Decade counter Motorola MC74HC4017(J,N,D)                                 |
-| U22             |   1 | LNB supply and control IC with step-up and I 2 C interface STMicro LNBH23 |
-| U23             |   1 | FTDI USB-to-parallel RS-245 IC Saelig Co. FT245R                          |
-
-COJ109
-
-COJ111
-
-COJ113
-
-COJ114
-
-COJ107
-
-COJ100
-
-COJ101
-
-COJ102
-
-COJ103
-
-COJ104
-
-COJ105
-
-COJ106
-
-<!-- image -->
-
-COJ115
-
-COJ112
-
-COJ110
-
-COJ108
+| R39, R40, R41 | 3 | 2k Ω ±1% resistors (1206) |
+| - | - | - |
+| R42 | 1 | 47k Ω ±1% resistor (1206) |
+| R43 | 1 | 2.7k Ω ±5% resistor (2010) |
+| R44 | 1 | 1.02k Ω ±5% resistor (2010) |
+| R51, R59-R65 | 8 | 10k Ω ±5% resistors (2010) |
+| R54, R55 | 2 | 47k Ω ±5% resistors (1206) |
+| S1-S7 | 7 | 8-position DIP switches CTS Corp. 206-8 |
+| U1-U6 | 6 | 8-bit parallel-load shift registers TI 74HC165 |
+| U7-U12, U17-U20 | 10 | Quad 2-input positive-nand gates TI 74HC00 |
+| U13, U14 | 2 | Sync 4-bit up/down binary counters TI 74HC193 |
+| U15, U16 | 2 | Dual D-type positive edge-triggered flip-flops TI 74HC74 |
+| U21 | 1 | Decade counter Motorola MC74HC4017(J,N,D) |
+| U22 | 1 | LNB supply and control IC with step-up and I 2 C interface STMicro LNBH23 |
+| U23 | 1 | FTDI USB-to-parallel RS-245 IC Saelig Co. FT245R |
 
 COJ109
 
@@ -521,6 +487,40 @@ COJ113
 
 COJ114
 
+COJ107
+
+COJ100
+
+COJ101
+
+COJ102
+
+COJ103
+
+COJ104
+
+COJ105
+
+COJ106
+
+<!-- image -->
+
+COJ115
+
+COJ112
+
+COJ110
+
+COJ108
+
+COJ109
+
+COJ111
+
+COJ113
+
+COJ114
+
 <!-- image -->
 
 <!-- image -->
@@ -559,19 +559,19 @@ COJ110
 
 COJ108
 
-| Symbol   | Hit Count   | Tool Size          | Plated   | Hole Type   |
-|----------|-------------|--------------------|----------|-------------|
-|          | 25          | 0.254mm (10mil)    | PTH      | Round       |
-|          | 1229        | 0.3mm (11.811mil)  | PTH      | Round       |
-|          | 9           | 0.4mm (15.748mil)  | PTH      | Round       |
-|          | 4           | 0.5mm (19.685mil)  | PTH      | Round       |
-|          | 25          | 0.8mm (31.496mil)  | PTH      | Round       |
-|          | 4           | 0.9mm (35.433mil)  | PTH      | Round       |
-|          | 28          | 1mm (39.37mil)     | PTH      | Round       |
-|          | 2           | 1.02mm (40.157mil) | PTH      | Round       |
-|          | 4           | 1.8mm (70.866mil)  | PTH      | Round       |
-|          | 4           | 3.175mm (125mil)   | PTH      | Round       |
-|          | 1334 Total  |                    |          |             |
+| Symbol | Hit Count | Tool Size | Plated | Hole Type |
+| - | - | - | - | - |
+|  | 25 | 0.254mm (10mil) | PTH | Round |
+|  | 1229 | 0.3mm (11.811mil) | PTH | Round |
+|  | 9 | 0.4mm (15.748mil) | PTH | Round |
+|  | 4 | 0.5mm (19.685mil) | PTH | Round |
+|  | 25 | 0.8mm (31.496mil) | PTH | Round |
+|  | 4 | 0.9mm (35.433mil) | PTH | Round |
+|  | 28 | 1mm (39.37mil) | PTH | Round |
+|  | 2 | 1.02mm (40.157mil) | PTH | Round |
+|  | 4 | 1.8mm (70.866mil) | PTH | Round |
+|  | 4 | 3.175mm (125mil) | PTH | Round |
+|  | 1334 Total |  |  |  |
 
 AGND
 

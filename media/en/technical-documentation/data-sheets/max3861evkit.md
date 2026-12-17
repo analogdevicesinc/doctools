@@ -5,26 +5,26 @@ The MAX3861 EV kit is a fully assembled demonstration kit  that  provides easy e
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-448-9411 | 843-448-1943 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Murata     | 814-237-1431 | 814-238-0490 |
-| Venkel     | 800-950-8365 | 512-794-0087 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-448-9411 | 843-448-1943 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| Venkel | 800-950-8365 | 512-794-0087 |
 
 Note: Please indicate that you are using the MAX3861 when ordering from these suppliers.
 
-| DESIGNATION       |   QTY | DESCRIPTION                                      |
-|-------------------|-------|--------------------------------------------------|
-| C1-C8             |     8 | 0.1µF ± 10% ceramic capacitors (0402)            |
-| C9, C12           |     2 | 0.22µF ± 10% ceramic capacitors (0603)           |
-| C10, C11, C13-C17 |     7 | 0.1µF ± 10% ceramic capacitors (0603)            |
-| C18               |     1 | 2200pF ± 10% ceramic capacitor (0603)            |
-| C19               |     1 | 2.2µF ± 10% ceramic capacitor (1206)             |
-| C20               |     1 | 33µF ± 10% tantalum capacitor (1808)             |
-| J1-J8             |     8 | SMA connectors, edge mount                       |
-| JU1               |     1 | 1 ✕ 3-pin header (0.1in centers)                 |
-| JU2-JU7, JU9      |     0 | 1 ✕ 2-pin headers (0.1in centers) DO NOT INSTALL |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C8 | 8 | 0.1µF ± 10% ceramic capacitors (0402) |
+| C9, C12 | 2 | 0.22µF ± 10% ceramic capacitors (0603) |
+| C10, C11, C13-C17 | 7 | 0.1µF ± 10% ceramic capacitors (0603) |
+| C18 | 1 | 2200pF ± 10% ceramic capacitor (0603) |
+| C19 | 1 | 2.2µF ± 10% ceramic capacitor (1206) |
+| C20 | 1 | 33µF ± 10% tantalum capacitor (1808) |
+| J1-J8 | 8 | SMA connectors, edge mount |
+| JU1 | 1 | 1 ✕ 3-pin header (0.1in centers) |
+| JU2-JU7, JU9 | 0 | 1 ✕ 2-pin headers (0.1in centers) DO NOT INSTALL |
 
 <!-- image -->
 
@@ -36,25 +36,25 @@ Note: Please indicate that you are using the MAX3861 when ordering from these su
 
 ## Ordering Information
 
-| PART         | TEMP RANGE     | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX3861EVKIT | -40°C to +85°C | 24 QFN       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3861EVKIT | -40°C to +85°C | 24 QFN |
 
 ## Component List
 
-| DESIGNATION             |   QTY | DESCRIPTION                             |
-|-------------------------|-------|-----------------------------------------|
-| L1, L2, L3              |     3 | 56nH inductors Coilcraft 1206CS-560XKBC |
-| LED1                    |     1 | Red LED                                 |
-| R1                      |     1 | 221 Ω ± 1% resistor (0603)              |
-| R2, R3                  |     2 | 49.9k Ω ± 1% resistors (0603)           |
-| R4                      |     1 | 392 Ω ± 1% resistor (0603)              |
-| R5                      |     1 | 500 Ω potentiometer                     |
-| R6, R7                  |     2 | 50k Ω potentiometers                    |
-| TP1-TP7, VCC, GND (JU8) |    10 | Test points                             |
-| U1                      |     1 | MAX3861EGG 24-pin QFN*                  |
-| None                    |     1 | MAX3861 evaluation circuit board, rev C |
-| None                    |     1 | MAX3861 data sheet                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1, L2, L3 | 3 | 56nH inductors Coilcraft 1206CS-560XKBC |
+| LED1 | 1 | Red LED |
+| R1 | 1 | 221 Ω ± 1% resistor (0603) |
+| R2, R3 | 2 | 49.9k Ω ± 1% resistors (0603) |
+| R4 | 1 | 392 Ω ± 1% resistor (0603) |
+| R5 | 1 | 500 Ω potentiometer |
+| R6, R7 | 2 | 50k Ω potentiometers |
+| TP1-TP7, VCC, GND (JU8) | 10 | Test points |
+| U1 | 1 | MAX3861EGG 24-pin QFN* |
+| None | 1 | MAX3861 evaluation circuit board, rev C |
+| None | 1 | MAX3861 data sheet |
 
 * U1 has an exposed pad that requires it to be solder-attached to the circuit board to ensure proper part functionality.
 

@@ -7,14 +7,14 @@
 
 The MAX1567 step-up main evaluation kit (EV kit) is a fully  assembled and tested circuit that accepts input voltages of 1.5V to 3.2V and provides all the output voltages required for a typical digital still camera. The outputs consist of the main step-up output (3.3V), a stepdown output (1.8V), a general-purpose 5V output, outputs for driving white LED backlighting, and outputs for charge-coupled device (CCD) and LCD bias. The EV kit comes with the MAX1567 installed, but can also be used to evaluate the MAX1566. For applications with a higher battery voltage, such as Li+ battery applications, another version of the EV kit is available with the main output configured as a step-down converter (MAX1567EVKIT).
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C1, C18       |     2 | 1µF ± 10%, 25V X7R ceramic capacitors (1206) TDK C3216X7R1E105K or equivalent          |
-| C2            |     1 | 0.1µF ± 10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C104K or equivalent         |
-| C3            |     1 | 100pF ± 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H101J or equivalent          |
-| C4            |     1 | 0.01µF ± 10%, 16V X7R ceramic capacitor (0402) TDK C1005X7R1E103K or equivalent        |
-| C5, C9        |     2 | 4700pF ± 10%, 25V X7R ceramic capacitors (0402) Taiyo Yuden TMK105B472KW or equivalent |
-| C6            |     1 | 6800pF ± 10%, 25V X7R ceramic capacitor (0402) Taiyo Yuden TMK105B682KW or equivalent  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C18 | 2 | 1µF ± 10%, 25V X7R ceramic capacitors (1206) TDK C3216X7R1E105K or equivalent |
+| C2 | 1 | 0.1µF ± 10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C104K or equivalent |
+| C3 | 1 | 100pF ± 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H101J or equivalent |
+| C4 | 1 | 0.01µF ± 10%, 16V X7R ceramic capacitor (0402) TDK C1005X7R1E103K or equivalent |
+| C5, C9 | 2 | 4700pF ± 10%, 25V X7R ceramic capacitors (0402) Taiyo Yuden TMK105B472KW or equivalent |
+| C6 | 1 | 6800pF ± 10%, 25V X7R ceramic capacitor (0402) Taiyo Yuden TMK105B682KW or equivalent |
 
 - ♦ Up to 95% Efficient
 - ♦ 1.5V to 3.2V Input Voltage Range
@@ -28,22 +28,22 @@ The MAX1567 step-up main evaluation kit (EV kit) is a fully  assembled and teste
 
 ## Ordering Information
 
-| PART            | TEMP RANGE       | IC PACKAGE            |
-|-----------------|------------------|-----------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1567SUMEVKIT | 0 ° C to +70 ° C | 40 Thin QFN 6mm x 6mm |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C7            |     1 | 3300pF ± 10%, 50V X7R ceramic capacitor (0402) Taiyo Yuden UMK105BJ332KW or equivalent |
-| C8            |     1 | 2200pF ± 10%, 50V X7R ceramic capacitor (0402) Taiyo Yuden UMK105BJ222KW or equivalent |
-| C10, C14, C21 |     3 | 47µF ± 20%, 6.3V X5R ceramic capacitors (1812) Taiyo Yuden JMK432BJ476MM or equivalent |
-| C11, C13      |     0 | Not installed (0805)                                                                   |
-| C12, C15, C16 |     3 | 10µF ± 20%, 6.3V X5R ceramic capacitors (0805) Taiyo Yuden JMK212BJ106MG or equivalent |
-| C17           |     1 | 1µF ± 10%, 25V X7R ceramic capacitor (0805) TDK C2012X7R1E105K or equivalent           |
-| C19           |     0 | Not installed (0805)                                                                   |
-| C20           |     0 | Not installed (1206)                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C7 | 1 | 3300pF ± 10%, 50V X7R ceramic capacitor (0402) Taiyo Yuden UMK105BJ332KW or equivalent |
+| C8 | 1 | 2200pF ± 10%, 50V X7R ceramic capacitor (0402) Taiyo Yuden UMK105BJ222KW or equivalent |
+| C10, C14, C21 | 3 | 47µF ± 20%, 6.3V X5R ceramic capacitors (1812) Taiyo Yuden JMK432BJ476MM or equivalent |
+| C11, C13 | 0 | Not installed (0805) |
+| C12, C15, C16 | 3 | 10µF ± 20%, 6.3V X5R ceramic capacitors (0805) Taiyo Yuden JMK212BJ106MG or equivalent |
+| C17 | 1 | 1µF ± 10%, 25V X7R ceramic capacitor (0805) TDK C2012X7R1E105K or equivalent |
+| C19 | 0 | Not installed (0805) |
+| C20 | 0 | Not installed (1206) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -57,43 +57,43 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                   |
-|---------------|-------|-------------------------------|
-| R3            |     1 | 10 Ω ± 5% resistor (0603)     |
-| R4            |     1 | 51k Ω ± 5% resistor (0603)    |
-| R5            |     1 | 68k Ω ± 5% resistor (0603)    |
-| R6            |     1 | 47k Ω ± 5% resistor (0603)    |
-| R7            |     1 | 33k Ω ± 5% resistor (0603)    |
-| R8, R9        |     2 | 100k Ω ± 5% resistors (0603)  |
-| R10           |     1 | 8.2k Ω ± 5% resistor (0603)   |
-| R11           |     1 | 1M Ω ± 1% resistor (0603)     |
-| R13           |     1 | 549k Ω ± 1% resistor (0603)   |
-| R15           |     1 | 274k Ω ± 1% resistor (0603)   |
-| R17           |     1 | 150k Ω ± 1% resistor (0603)   |
-| R19           |     1 | 40.2k Ω ± 1% resistor (0603)  |
-| R21, R22, R23 |     3 | 100k Ω ± 5% resistors (0603)  |
-| R24-R29       |     0 | Not installed (1206)          |
-| R30, R31      |     0 | Not installed (0603)          |
-| T1            |     0 | Transformer (not installed)   |
-| U1            |     1 | MAX1567ETL (40-lead thin QFN) |
-| None          |     6 | Shunts                        |
-| None          |     1 | MAX1567 EV kit PC board       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R3 | 1 | 10 Ω ± 5% resistor (0603) |
+| R4 | 1 | 51k Ω ± 5% resistor (0603) |
+| R5 | 1 | 68k Ω ± 5% resistor (0603) |
+| R6 | 1 | 47k Ω ± 5% resistor (0603) |
+| R7 | 1 | 33k Ω ± 5% resistor (0603) |
+| R8, R9 | 2 | 100k Ω ± 5% resistors (0603) |
+| R10 | 1 | 8.2k Ω ± 5% resistor (0603) |
+| R11 | 1 | 1M Ω ± 1% resistor (0603) |
+| R13 | 1 | 549k Ω ± 1% resistor (0603) |
+| R15 | 1 | 274k Ω ± 1% resistor (0603) |
+| R17 | 1 | 150k Ω ± 1% resistor (0603) |
+| R19 | 1 | 40.2k Ω ± 1% resistor (0603) |
+| R21, R22, R23 | 3 | 100k Ω ± 5% resistors (0603) |
+| R24-R29 | 0 | Not installed (1206) |
+| R30, R31 | 0 | Not installed (0603) |
+| T1 | 0 | Transformer (not installed) |
+| U1 | 1 | MAX1567ETL (40-lead thin QFN) |
+| None | 6 | Shunts |
+| None | 1 | MAX1567 EV kit PC board |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
-| Central Semiconductor   | 631-435-1110 | www.centralsemi.com   |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
 | Fairchild Semiconductor | 408-721-2181 | www.fairchildsemi.com |
-| International Rectifier | 310-322-3331 | www.irf.com           |
-| Kamaya                  | 260-489-1533 | www.kamaya.com        |
-| Murata                  | 814-237-1431 | www.murata.com        |
-| Panasonic               | 714-373-7939 | www.panasonic.com     |
-| Sumida                  | 847-956-0666 | www.sumida.com        |
-| Taiyo Yuden             | 408-573-4150 | www.t-yuden.com       |
-| TDK                     | 847-803-6100 | www.component.tdk.com |
-| TOKO                    | 847-297-0070 | www.toko.com          |
-| Vishay                  | 402-563-6866 | www.vishay.com        |
+| International Rectifier | 310-322-3331 | www.irf.com |
+| Kamaya | 260-489-1533 | www.kamaya.com |
+| Murata | 814-237-1431 | www.murata.com |
+| Panasonic | 714-373-7939 | www.panasonic.com |
+| Sumida | 847-956-0666 | www.sumida.com |
+| Taiyo Yuden | 408-573-4150 | www.t-yuden.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| TOKO | 847-297-0070 | www.toko.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Please indicate you are using the MAX1566/MAX1567 when contacting these component suppliers.
 
@@ -101,28 +101,28 @@ Note: Please indicate you are using the MAX1566/MAX1567 when contacting these co
 
 <!-- image -->
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                            |
-|-----------------------------|-------|--------------------------------------------------------|
-| D1, D7, D10                 |     3 | Schottky diodes 20V, 500mA (SOD-123) Central CMHSH5-2L |
-| D2-D5                       |     4 | White LEDs Nichia NSCW215T                             |
-| D6                          |     1 | Schottky diode 40V, 500mA (SOD-123) Central CMHSH5-4   |
-| D8, D9                      |     0 | Not installed (SOD-123)                                |
-| D11                         |     1 | Schottky diode 1A, 30V (SMA) Nihon EC10QS03            |
-| JU1-JU6                     |     6 | 3-pin headers                                          |
-| JU8, JU9, JU11, JU13        |     0 | Not installed Cut here-short                           |
-| JU7, JU10, JU12             |     0 | Not installed Cut here-open                            |
-| L1                          |     1 | 1.5µH inductor Sumida CDRH3D16-1R5                     |
-| L2                          |     1 | 1.5µH inductor TOKO A921CY-1R5M                        |
-| L3                          |     1 | 22µH inductor TOKO A921CY-220M                         |
-| L4                          |     1 | 10µH inductor Sumida CDRH8D28-100                      |
-| L5                          |     1 | 3.0µH inductor Sumida CDRH5D28-3R0                     |
-| L6                          |     1 | 10µH inductor Sumida CDRH5D28-100                      |
-| L7                          |     0 | Not installed                                          |
-| N1, N2                      |     2 | N-channel MOSFETs (SOT23) Fairchild FDN337N            |
-| N3                          |     0 | Not installed (SOT23)                                  |
-| P1                          |     1 | P-channel MOSFET (SOT23) Fairchild FDN360P             |
-| R1                          |     1 | 1M Ω ± 5% resistor (0603)                              |
-| R2, R12, R14, R16, R18, R20 |     6 | 90.9k Ω ± 1% resistors (0603)                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1, D7, D10 | 3 | Schottky diodes 20V, 500mA (SOD-123) Central CMHSH5-2L |
+| D2-D5 | 4 | White LEDs Nichia NSCW215T |
+| D6 | 1 | Schottky diode 40V, 500mA (SOD-123) Central CMHSH5-4 |
+| D8, D9 | 0 | Not installed (SOD-123) |
+| D11 | 1 | Schottky diode 1A, 30V (SMA) Nihon EC10QS03 |
+| JU1-JU6 | 6 | 3-pin headers |
+| JU8, JU9, JU11, JU13 | 0 | Not installed Cut here-short |
+| JU7, JU10, JU12 | 0 | Not installed Cut here-open |
+| L1 | 1 | 1.5µH inductor Sumida CDRH3D16-1R5 |
+| L2 | 1 | 1.5µH inductor TOKO A921CY-1R5M |
+| L3 | 1 | 22µH inductor TOKO A921CY-220M |
+| L4 | 1 | 10µH inductor Sumida CDRH8D28-100 |
+| L5 | 1 | 3.0µH inductor Sumida CDRH5D28-3R0 |
+| L6 | 1 | 10µH inductor Sumida CDRH5D28-100 |
+| L7 | 0 | Not installed |
+| N1, N2 | 2 | N-channel MOSFETs (SOT23) Fairchild FDN337N |
+| N3 | 0 | Not installed (SOT23) |
+| P1 | 1 | P-channel MOSFET (SOT23) Fairchild FDN360P |
+| R1 | 1 | 1M Ω ± 5% resistor (0603) |
+| R2, R12, R14, R16, R18, R20 | 6 | 90.9k Ω ± 1% resistors (0603) |
 
 ## MAX1567 Step-Up Main Evaluation Kit
 
@@ -136,14 +136,14 @@ Note: Please indicate you are using the MAX1566/MAX1567 when contacting these co
 
 ## Table 1. Output Voltages and Maximum Currents
 
-| OUTPUT             | VOLTAGE (V)       | MAXIMUM CURRENT (mA)   |
-|--------------------|-------------------|------------------------|
-| VSU                | 5.0               | 350 (Note 1)           |
-| VM                 | 3.3               | 600                    |
-| VSD                | 1.8               | 350                    |
-| OUT1A              | 15.0              | 40                     |
-| OUT2               | -7.5              | -80                    |
-| LEDOUT+ to LEDOUT- | 15.0 max (Note 2) | 20                     |
+| OUTPUT | VOLTAGE (V) | MAXIMUM CURRENT (mA) |
+| - | - | - |
+| VSU | 5.0 | 350 (Note 1) |
+| VM | 3.3 | 600 |
+| VSD | 1.8 | 350 |
+| OUT1A | 15.0 | 40 |
+| OUT2 | -7.5 | -80 |
+| LEDOUT+ to LEDOUT- | 15.0 max (Note 2) | 20 |
 
 Note 1: If both VSU and VSD are operating, subtract half the VSD load current from the maximum load capability of VSU.
 
@@ -230,26 +230,26 @@ The main step-up output (VSU) is adjustable from 2.7V to 5.5V using the followin
 
 ## Table 2. Jumper Functions
 
-| JUMPER   | SHORT PINS 1-2                | SHORT PINS 2-3              |
-|----------|-------------------------------|-----------------------------|
-| JU1      | All outputs are shut down.    | VSU enabled.                |
-| JU2      | VM shut down.                 | VM enabled.                 |
-| JU3      | VSD shut down.                | VSD enabled.                |
-| JU4      | LEDs (OUT3+/OUT3-) shut down. | LEDs (OUT3+/OUT3-) enabled. |
-| JU5      | OUT1 shut down.               | OUT1 enabled.               |
-| JU6      | OUT2 shut down.               | OUT2 enabled.               |
+| JUMPER | SHORT PINS 1-2 | SHORT PINS 2-3 |
+| - | - | - |
+| JU1 | All outputs are shut down. | VSU enabled. |
+| JU2 | VM shut down. | VM enabled. |
+| JU3 | VSD shut down. | VSD enabled. |
+| JU4 | LEDs (OUT3+/OUT3-) shut down. | LEDs (OUT3+/OUT3-) enabled. |
+| JU5 | OUT1 shut down. | OUT1 enabled. |
+| JU6 | OUT2 shut down. | OUT2 enabled. |
 
 Table 3. PC Board Jumper Functions
 
-| JUMPER   | FUNCTION                                                                                                                                                                                 | DEFAULT   |
-|----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
-| JU7      | Select the input power for the OUT2 converter. Short only one of these jumpers. Short JU7 to connect the OUT2 input power to BATT, or short JU8 to connect to VSU.                       | Open      |
-| JU8      | Select the input power for the OUT2 converter. Short only one of these jumpers. Short JU7 to connect the OUT2 input power to BATT, or short JU8 to connect to VSU.                       | Short     |
-| JU9      | Connects the ground planes together. This must remain shorted for proper circuit operation.                                                                                              | Short     |
-| JU10     | Select the input power for the step- down converter. Short only one of these jumpers. Short JU10 to connect the step-down input power to BATT, short JU11 for VSU, or short JU12 for VM. | Open      |
-| JU11     | Select the input power for the step- down converter. Short only one of these jumpers. Short JU10 to connect the step-down input power to BATT, short JU11 for VSU, or short JU12 for VM. | Short     |
-| JU12     | Select the input power for the step- down converter. Short only one of these jumpers. Short JU10 to connect the step-down input power to BATT, short JU11 for VSU, or short JU12 for VM. | Open      |
-| JU13     | Selects topology for OUT1A/OUT1B. Short for OUT1A step-up, or open for OUT1A/OUT1Btransformer flyback.                                                                                   | Short     |
+| JUMPER | FUNCTION | DEFAULT |
+| - | - | - |
+| JU7 | Select the input power for the OUT2 converter. Short only one of these jumpers. Short JU7 to connect the OUT2 input power to BATT, or short JU8 to connect to VSU. | Open |
+| JU8 | Select the input power for the OUT2 converter. Short only one of these jumpers. Short JU7 to connect the OUT2 input power to BATT, or short JU8 to connect to VSU. | Short |
+| JU9 | Connects the ground planes together. This must remain shorted for proper circuit operation. | Short |
+| JU10 | Select the input power for the step- down converter. Short only one of these jumpers. Short JU10 to connect the step-down input power to BATT, short JU11 for VSU, or short JU12 for VM. | Open |
+| JU11 | Select the input power for the step- down converter. Short only one of these jumpers. Short JU10 to connect the step-down input power to BATT, short JU11 for VSU, or short JU12 for VM. | Short |
+| JU12 | Select the input power for the step- down converter. Short only one of these jumpers. Short JU10 to connect the step-down input power to BATT, short JU11 for VSU, or short JU12 for VM. | Open |
+| JU13 | Selects topology for OUT1A/OUT1B. Short for OUT1A step-up, or open for OUT1A/OUT1Btransformer flyback. | Short |
 
 ## Adjusting the Main Step-Up Output (VM)
 
@@ -340,14 +340,14 @@ To configure OUT2 as a boost converter, remove components C17, R13, R14, D7, and
 
 Table 4. Typical Components for OUT2 Boost Circuit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                    |
-|---------------|-------|----------------------------------------------------------------|
-| C19           |     1 | 1µF ± 10%, 25V X7R ceramic capacitor (0805) TDK C2012X7R1E105K |
-| D8            |     1 | Schottky diode 40V, 500mA (SOD-123) Central CMHSH5-4           |
-| L7            |     1 | 1.5µH inductor Sumida CDRH3D16-1R5                             |
-| N3            |     1 | N-channel MOSFET (SOT23) Fairchild FDN337N                     |
-| R30           |     1 | 1M Ω ± 1% resistor (0603)                                      |
-| R31           |     1 | 90.9k Ω ± 1% resistor (0603)                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C19 | 1 | 1µF ± 10%, 25V X7R ceramic capacitor (0805) TDK C2012X7R1E105K |
+| D8 | 1 | Schottky diode 40V, 500mA (SOD-123) Central CMHSH5-4 |
+| L7 | 1 | 1.5µH inductor Sumida CDRH3D16-1R5 |
+| N3 | 1 | N-channel MOSFET (SOT23) Fairchild FDN337N |
+| R30 | 1 | 1M Ω ± 1% resistor (0603) |
+| R31 | 1 | 90.9k Ω ± 1% resistor (0603) |
 
 ## Flyback Transformer Configuration for OUT1A/OUT1B
 
@@ -355,15 +355,15 @@ OUT1 can be configured to provide two outputs using a transformer. This is usual
 
 ## Table 5. Typical Components for OUT1A/OUT1B Transformer Circuit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| C18, C20      |     2 | 1µF ± 10%, 25V X7R ceramic capacitors (1206) TDK C3216X7R1E105K |
-| D6            |     1 | Schottky diode 40V, 500mA (SOD-123) Central CMHSH5-4            |
-| D9            |     1 | Schottky diode 20V, 500mA (SOD-123) Central CMHSH5-2L           |
-| N2            |     1 | N-channel MOSFET (SOT23) Fairchild FDN337N                      |
-| R11           |     1 | 1M Ω ± 1% resistor (0603)                                       |
-| R12           |     1 | 90.9k Ω ± 1% resistor (0603)                                    |
-| T1            |     1 | Transformer TDK 565630T                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C18, C20 | 2 | 1µF ± 10%, 25V X7R ceramic capacitors (1206) TDK C3216X7R1E105K |
+| D6 | 1 | Schottky diode 40V, 500mA (SOD-123) Central CMHSH5-4 |
+| D9 | 1 | Schottky diode 20V, 500mA (SOD-123) Central CMHSH5-2L |
+| N2 | 1 | N-channel MOSFET (SOT23) Fairchild FDN337N |
+| R11 | 1 | 1M Ω ± 1% resistor (0603) |
+| R12 | 1 | 90.9k Ω ± 1% resistor (0603) |
+| T1 | 1 | Transformer TDK 565630T |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

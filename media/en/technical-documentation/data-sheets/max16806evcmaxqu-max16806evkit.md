@@ -15,9 +15,9 @@ The MAX16806 evaluation system (EV system) consists of the MAX16806 EV kit and a
 
 ## Ordering Information
 
-| PART               | TYPE      |
-|--------------------|-----------|
-| MAX16806EVKIT +    | EV Kit    |
+| PART | TYPE |
+| - | - |
+| MAX16806EVKIT + | EV Kit |
 | MAX16806EVCMAXQU + | EV System |
 
 Note: The MAX16806 EV kit software is included with the MAX16806 EV kit, but is designed for use with the complete EV system. The EV system includes both the Maxim CMAXQUSB+ interface board and the EV kit. If the evaluation software will not be used, the EV kit board can be purchased without the Maxim CMAXQUSB+ board.
@@ -47,10 +47,10 @@ Figure 1. MAX16806 EV Kit Board
 
 ## MAX16806 EV System
 
-| PART           |   QTY | DESCRIPTION           |
-|----------------|-------|-----------------------|
-| MAX16806EVKIT+ |     1 | MAX16806 EV kit       |
-| CMAXQUSB+      |     1 | I 2 C interface board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX16806EVKIT+ | 1 | MAX16806 EV kit |
+| CMAXQUSB+ | 1 | I 2 C interface board |
 
 ## MAX16806 Evaluation Kit/ Evaluation System
 
@@ -58,37 +58,37 @@ Figure 1. MAX16806 EV Kit Board
 
 *EP = Exposed pad.
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                                                              |
-|-------------------------------|-------|------------------------------------------------------------------------------------------|
-| C1                            |     1 | 0.1µF, 10V X7R ceramic capacitor (0402) Murata GRM155R71C104KA88D KEMET C0402C104K8RACTU |
-| C2                            |     1 | 0.1µF, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104KA93D TDK C1608X7R1H104K     |
-| C3                            |     1 | Not installed, capacitor                                                                 |
-| CFD, PWM, RSNS, TFIN, VIN, V5 |     6 | 0.1in 2-pin headers (through hole)                                                       |
-| I 2 C                         |     1 | 0.1in 4-pin header (through hole)                                                        |
-| J1, J2, J3                    |     3 | 0.1in 3-pin headers (through hole)                                                       |
-| LED+, LED-                    |     2 | 0.1in 1-pin headers (through hole)                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF, 10V X7R ceramic capacitor (0402) Murata GRM155R71C104KA88D KEMET C0402C104K8RACTU |
+| C2 | 1 | 0.1µF, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104KA93D TDK C1608X7R1H104K |
+| C3 | 1 | Not installed, capacitor |
+| CFD, PWM, RSNS, TFIN, VIN, V5 | 6 | 0.1in 2-pin headers (through hole) |
+| I 2 C | 1 | 0.1in 4-pin header (through hole) |
+| J1, J2, J3 | 3 | 0.1in 3-pin headers (through hole) |
+| LED+, LED- | 2 | 0.1in 1-pin headers (through hole) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                              |
-|---------------|-------|----------------------------------------------------------|
-| R1            |     1 | 0.82 Ω ±1%, 1/4W resistor (0805) Susumu RP2012T-R82-F    |
-| R2            |     1 | 0.56 Ω ±1%, 1/4W resistor (0805) Susumu RP2012T-R56-F    |
-| R3            |     1 | 100k Ω ±20%, 3MM trim pot BI Technologies 22AR100KLFTR   |
-| R4            |     1 | Short (PCB trace)                                        |
-| R5, R6        |     2 | 50k Ω ±1%, 1/8W resistors (0603)                         |
-| S1            |     1 | SMD tactile momentary switch ALPS SKRAACE010             |
-| U1            |     1 | High-current LED driver (20 TQFN-EP*) Maxim MAX16806ATP+ |
-| -             |     1 | PCB: MAX16806 Evaluation Kit+                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 0.82 Ω ±1%, 1/4W resistor (0805) Susumu RP2012T-R82-F |
+| R2 | 1 | 0.56 Ω ±1%, 1/4W resistor (0805) Susumu RP2012T-R56-F |
+| R3 | 1 | 100k Ω ±20%, 3MM trim pot BI Technologies 22AR100KLFTR |
+| R4 | 1 | Short (PCB trace) |
+| R5, R6 | 2 | 50k Ω ±1%, 1/8W resistors (0603) |
+| S1 | 1 | SMD tactile momentary switch ALPS SKRAACE010 |
+| U1 | 1 | High-current LED driver (20 TQFN-EP*) Maxim MAX16806ATP+ |
+| - | 1 | PCB: MAX16806 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| ALPS Electric                          | 408-361-6400 | www.alps.com                |
-| BI Technologies                        | 714-447-2345 | www.bitechnologies.com      |
-| KEMET Corporation                      | 978-658-1663 | www.kemet.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| ALPS Electric | 408-361-6400 | www.alps.com |
+| BI Technologies | 714-447-2345 | www.bitechnologies.com |
+| KEMET Corporation | 978-658-1663 | www.kemet.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Susumu International USA               | 208-328-0307 | www.susumu-usa.com          |
-| TDK Corp.                              | 847-390-4373 | www.component.tdk.com       |
+| Susumu International USA | 208-328-0307 | www.susumu-usa.com |
+| TDK Corp. | 847-390-4373 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX16806 when contacting these component suppliers.
 
@@ -208,13 +208,13 @@ Three-pin jumper J1 selects between three different output current settings. Thr
 
 ## Table 1. Jumpers J1, J2, J3 and CFD Functions
 
-| JUMPER   | SHUNT POSITION AND FUNCTION                                      | SHUNT POSITION AND FUNCTION                                      | SHUNT POSITION AND FUNCTION                                      |
-|----------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|
-| JUMPER   | 1-2                                                              | 2-3                                                              | Open                                                             |
-| J1       | 350mA                                                            | 250mA                                                            | 150mA                                                            |
-| J2       | U1 disabled                                                      | U1 enabled                                                       | -                                                                |
-| J3       | PWM dimming                                                      | Analog dimming                                                   | -                                                                |
-| CFD      | Closed: current foldback disabled Open: current foldback enabled | Closed: current foldback disabled Open: current foldback enabled | Closed: current foldback disabled Open: current foldback enabled |
+| JUMPER | SHUNT POSITION AND FUNCTION | SHUNT POSITION AND FUNCTION | SHUNT POSITION AND FUNCTION |
+| - | - | - | - |
+| JUMPER | 1-2 | 2-3 | Open |
+| J1 | 350mA | 250mA | 150mA |
+| J2 | U1 disabled | U1 enabled | - |
+| J3 | PWM dimming | Analog dimming | - |
+| CFD | Closed: current foldback disabled Open: current foldback enabled | Closed: current foldback disabled Open: current foldback enabled | Closed: current foldback disabled Open: current foldback enabled |
 
 The  MAX16806  EV  kit  GUI  software  is  used  to evaluate the features of the MAX16806 device that are controllable through the I 2 C interface. The software uses the CMAXQUSB+ board to generate the I 2 C interface signals at 400KHz to communicate to the MAX16806 device. The software writes data into, as well as reads data from, the dynamic registers and the nonvolatile EEPROM registers of the MAX16806. Modifying contents of the dynamic registers directly controls the respective device function. Writing to EEPROM stores all the dynamic register contents to the corresponding EEPROM registers, which are copied to dynamic re-gisters every time during power-up.
 
@@ -322,12 +322,12 @@ Figure 7. MAX16806 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                              | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 11/06           | Initial release                                                                                          | -               |
-|                 1 | 3/07            | -                                                                                                        | 1, 2, 3, 7-11   |
-|                 2 | 12/07           | Updated Ordering Information table format; corrected errors in Quick Start section; various style edits. | 1, 2, 3, 7      |
-|                 3 | 11/08           | Removed LED from EV kit.                                                                                 | 1, 2            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/06 | Initial release | - |
+| 1 | 3/07 | - | 1, 2, 3, 7-11 |
+| 2 | 12/07 | Updated Ordering Information table format; corrected errors in Quick Start section; various style edits. | 1, 2, 3, 7 |
+| 3 | 11/08 | Removed LED from EV kit. | 1, 2 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

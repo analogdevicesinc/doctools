@@ -155,20 +155,20 @@ Figure 6. MAX8971 Register Dashboard
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | NODE OR FUNCTION      | SHUNT POSITION   | FUNCTION                                            |
-|----------|-----------------------|------------------|-----------------------------------------------------|
-| JU1      | I2CIN input selector  | Open             | Requires an external source to I2CIN.               |
-| JU1      | I2CIN input selector  | 1-2*             | I2CIN is powered from the MINIQUSB.                 |
-| JU2      | THM                   | Installed        | Shunt to disable the thermistor temperature sensor. |
-| JU2      | THM                   | Open             | Open for normal thermistor function.                |
-| JU3      | I2CIN                 | 1-2*             | R6/R7 (SCL/SDA) resistors pull up to I2CIN.         |
-| JU3      | I2CIN                 | 2-3              | R6/R7 (SCL/SDA) resistors pull up to BATT.          |
-| JU4      | DC_INPUT selector     | 1-2              | Powers DC_INPUT from USB1 (Micro-USB).              |
-| JU4      | DC_INPUT selector     | 2-3              | Powers DC_INPUT from J4 (DC adapter).               |
-| JU4      | DC_INPUT selector     | Open*            | Powers DC_INPUT from power supply.                  |
-| JU5      | Thermistor adjustment | 1-2*             | THRM1 (10kΩ) is connected to THM.                   |
-| JU5      | Thermistor adjustment | 3-4              | R3 (10kΩ) is connected to THM.                      |
-| JU5      | Thermistor adjustment | 5-6              | R4 (20kΩ potentiometer) is connected to THM.        |
+| JUMPER | NODE OR FUNCTION | SHUNT POSITION | FUNCTION |
+| - | - | - | - |
+| JU1 | I2CIN input selector | Open | Requires an external source to I2CIN. |
+| JU1 | I2CIN input selector | 1-2* | I2CIN is powered from the MINIQUSB. |
+| JU2 | THM | Installed | Shunt to disable the thermistor temperature sensor. |
+| JU2 | THM | Open | Open for normal thermistor function. |
+| JU3 | I2CIN | 1-2* | R6/R7 (SCL/SDA) resistors pull up to I2CIN. |
+| JU3 | I2CIN | 2-3 | R6/R7 (SCL/SDA) resistors pull up to BATT. |
+| JU4 | DC_INPUT selector | 1-2 | Powers DC_INPUT from USB1 (Micro-USB). |
+| JU4 | DC_INPUT selector | 2-3 | Powers DC_INPUT from J4 (DC adapter). |
+| JU4 | DC_INPUT selector | Open* | Powers DC_INPUT from power supply. |
+| JU5 | Thermistor adjustment | 1-2* | THRM1 (10kΩ) is connected to THM. |
+| JU5 | Thermistor adjustment | 3-4 | R3 (10kΩ) is connected to THM. |
+| JU5 | Thermistor adjustment | 5-6 | R4 (20kΩ potentiometer) is connected to THM. |
 
 *Default position.
 
@@ -178,19 +178,19 @@ Figure 7. Battery Options for Evaluating the MAX8971 EV Kit
 
 ## Component  Suppliers
 
-| SUPPLIER                               | PHONE          | WEBSITE                     |
-|----------------------------------------|----------------|-----------------------------|
-| Bourns, Inc.                           | 408-496-0706   | www.bourns.com              |
-| CUI Inc.                               | 503-612-2300   | www.cui.com                 |
-| Digi-Key Corp.                         | 800-344-4539   | www.digikey.com             |
-| Hirose Electric Co., Ltd.              | 81-3-3491-9741 | www.hirose.com              |
-| Murata Electronics North America, Inc. | 770-436-1300   | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112   | www.panasonic.com           |
-| Sullins Electronics Corp.              | 760-744-0125   | www.sullinselectronics.com  |
-| Taiyo Yuden                            | 800-348-2496   | www.t-yuden.com             |
-| TDK Corp                               | 847-803-6100   | www.component.tdk.com       |
-| TOKOAmerica, Inc.                      | 847-297-0070   | www.tokoam.com              |
-| Vishay                                 | 402-563-6866   | www.vishay.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Bourns, Inc. | 408-496-0706 | www.bourns.com |
+| CUI Inc. | 503-612-2300 | www.cui.com |
+| Digi-Key Corp. | 800-344-4539 | www.digikey.com |
+| Hirose Electric Co., Ltd. | 81-3-3491-9741 | www.hirose.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Sullins Electronics Corp. | 760-744-0125 | www.sullinselectronics.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp | 847-803-6100 | www.component.tdk.com |
+| TOKOAmerica, Inc. | 847-297-0070 | www.tokoam.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX8971 when contacting these component suppliers.
 
@@ -200,45 +200,45 @@ Evaluates: MAX8971
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8971EVKIT # | EV Kit |
 
 # Denotes RoHS compliant.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                              |
-|---------------|-------|----------------------------------------------------------------------------------------------------------|
-| C1, C3        |     2 | 4.7µF ±20%, 6.3V X5R ceramic capacitors (0402) Taiyo Yuden JMK105BBJ475MV-F or Murata GRM155R60J475ME87D |
-| C2            |     1 | 1µF ±20%, 6.3V X5R ceramic capacitor (0402) Taiyo Yuden JMK105BJ105KV-M or equivalent                    |
-| C4, C5, C8    |     3 | 1µF, 25V X5R ceramic capacitors (0603) Vishay VJ0603Y105KXXAC                                            |
-| C6            |     1 | 2.2µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225M or equivalent                           |
-| C7, C12       |     2 | 0.1µF, 10V X5R ceramic capacitors (0402)                                                                 |
-| C9            |     1 | 47µF ±20%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ476MG-T                                 |
-| C10, C11      |     0 | Not installed, ceramic capacitors                                                                        |
-| D1            |     0 | Not installed, diode                                                                                     |
-| J1            |     1 | 2 x 10 right-angle female receptacle                                                                     |
-| J2            |     0 | Not installed, 1.25mm (0.049in) lead-free, surface-mount, right-angle-pitch header (10 circuits)         |
-| J3            |     0 | Not installed, Micro-USB Hirose Electric ZX62-AB-5PA                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 4.7µF ±20%, 6.3V X5R ceramic capacitors (0402) Taiyo Yuden JMK105BBJ475MV-F or Murata GRM155R60J475ME87D |
+| C2 | 1 | 1µF ±20%, 6.3V X5R ceramic capacitor (0402) Taiyo Yuden JMK105BJ105KV-M or equivalent |
+| C4, C5, C8 | 3 | 1µF, 25V X5R ceramic capacitors (0603) Vishay VJ0603Y105KXXAC |
+| C6 | 1 | 2.2µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225M or equivalent |
+| C7, C12 | 2 | 0.1µF, 10V X5R ceramic capacitors (0402) |
+| C9 | 1 | 47µF ±20%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ476MG-T |
+| C10, C11 | 0 | Not installed, ceramic capacitors |
+| D1 | 0 | Not installed, diode |
+| J1 | 1 | 2 x 10 right-angle female receptacle |
+| J2 | 0 | Not installed, 1.25mm (0.049in) lead-free, surface-mount, right-angle-pitch header (10 circuits) |
+| J3 | 0 | Not installed, Micro-USB Hirose Electric ZX62-AB-5PA |
 
 Evaluates: MAX8971
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                |
-|---------------|-------|----------------------------------------------------------------------------|
-| J4            |     0 | Not installed, 2.1mm male power connector CUI Inc. PJ-002A-SMT             |
-| JU1, JU2      |     2 | 2-pin headers Sullins PEC36SAAN Digi-Key S1012E-36-ND                      |
-| JU3, JU4      |     2 | 3-pin headers Sullins PEC36SAAN Digi-Key S1012E-36-ND                      |
-| JU5           |     1 | 6-pin (2 x 3) header Sullins PEC36SAAN                                     |
-| L1            |     1 | 1µH, 0.050Ω, 2.7A inductor TOKO DFE25202C-1R0N                             |
-| R1            |     1 | 0.047Ω ±1%, 0.125W resistor (0402) Panasonic ERJ2BWGR047                   |
-| R2, R3, R5-R7 |     5 | 10kΩ ±1% resistors (0402)                                                  |
-| R4            |     1 | 200kΩ, 25-turn potentiometer Bourns 3296Y-1-204LF                          |
-| THRM          |     0 | Not installed, 20kΩ NTC thermistor (0402) Murata NCP15XH103F03 (β = 3380K) |
-| U1            |     1 | 1-cell Li+ DC-DC charger (20 WLP) Maxim MAX8971EWP+                        |
-| U2            |     1 | Not installed                                                              |
-| -             |     2 | Shunts (see Table 1) Digi-Key S9000-ND or equivalent                       |
-| -             |     1 | PCB: MAX8971 EVALUATION KIT                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J4 | 0 | Not installed, 2.1mm male power connector CUI Inc. PJ-002A-SMT |
+| JU1, JU2 | 2 | 2-pin headers Sullins PEC36SAAN Digi-Key S1012E-36-ND |
+| JU3, JU4 | 2 | 3-pin headers Sullins PEC36SAAN Digi-Key S1012E-36-ND |
+| JU5 | 1 | 6-pin (2 x 3) header Sullins PEC36SAAN |
+| L1 | 1 | 1µH, 0.050Ω, 2.7A inductor TOKO DFE25202C-1R0N |
+| R1 | 1 | 0.047Ω ±1%, 0.125W resistor (0402) Panasonic ERJ2BWGR047 |
+| R2, R3, R5-R7 | 5 | 10kΩ ±1% resistors (0402) |
+| R4 | 1 | 200kΩ, 25-turn potentiometer Bourns 3296Y-1-204LF |
+| THRM | 0 | Not installed, 20kΩ NTC thermistor (0402) Murata NCP15XH103F03 (β = 3380K) |
+| U1 | 1 | 1-cell Li+ DC-DC charger (20 WLP) Maxim MAX8971EWP+ |
+| U2 | 1 | Not installed |
+| - | 2 | Shunts (see Table 1) Digi-Key S9000-ND or equivalent |
+| - | 1 | PCB: MAX8971 EVALUATION KIT |
 
 │
 
@@ -284,11 +284,11 @@ MAX8971 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                              | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 5/12            | Initial release                                                                          | -               |
-|                 1 | 9/12            | Added R6 and R7 to Component List and Figure 5                                           | 2, 8            |
-|                 2 | 5/19            | Updated General Description and Quick Start sections, updated Ordering Information table | 1-13            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/12 | Initial release | - |
+| 1 | 9/12 | Added R6 and R7 to Component List and Figure 5 | 2, 8 |
+| 2 | 5/19 | Updated General Description and Quick Start sections, updated Ordering Information table | 1-13 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html .
 

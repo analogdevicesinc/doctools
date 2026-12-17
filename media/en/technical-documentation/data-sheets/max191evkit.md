@@ -26,11 +26,11 @@ Features
 
 ## Ordering Information
 
-| PART            | TEMP. RANGE   | BOARD TYPE   |
-|-----------------|---------------|--------------|
-| MAX191EVSYS-DIP | 0°C to +70°C  | Through-Hole |
-| MAX191EVKIT-DIP | 0°C to +70°C  | Through-Hole |
-| 80C32MODULE-DIP | 0°C to +70°C  | Through-Hole |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX191EVSYS-DIP | 0°C to +70°C | Through-Hole |
+| MAX191EVKIT-DIP | 0°C to +70°C | Through-Hole |
+| 80C32MODULE-DIP | 0°C to +70°C | Through-Hole |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_EV System
 
@@ -44,31 +44,31 @@ Features
 
 ## EV System Component List
 
-|   QTY | DESCRIPTION                             |
-|-------|-----------------------------------------|
-|     1 | MAX191 evaluation kit (MAX191EVKIT-DIP) |
-|     1 | Maxim 80C32 µC module (80C32MODULE-DIP) |
+| QTY | DESCRIPTION |
+| - | - |
+| 1 | MAX191 evaluation kit (MAX191EVKIT-DIP) |
+| 1 | Maxim 80C32 µC module (80C32MODULE-DIP) |
 
 ## EV Kit Component List
 
-| DESIGNATION             |   QTY | DESCRIPTION                      |
-|-------------------------|-------|----------------------------------|
-| C1                      |     1 | 200pF ceramic capacitor          |
-| C2, C3, C4, C5, C6, C13 |     6 | 10µF 16V electrolytic capacitors |
-| C7                      |     1 | 22µF ceramic capacitor           |
-| C8, C9, C11, C12, C14   |     5 | 0.1µF ceramic capacitors         |
-| C10                     |     1 | 0.01µF ceramic capacitor         |
-| R1, R2                  |     2 | 1k Ω 5% resistors                |
-| RS1                     |     1 | 10k Ω 9-resistor SIP             |
-| U1                      |     1 | 74HCT157A                        |
-| U2                      |     1 | Maxim DG413DJ                    |
-| U3                      |     1 | Maxim ICL7660CPA                 |
-| U4                      |     1 | Maxim MAX191BCNG                 |
-| H1                      |     1 | 10-pin header                    |
-| J1                      |     1 | Female data connector            |
-| None                    |     1 | Software on 5 1/4" floppy disk   |
-| None                    |     1 | 3.00" x 3.00" PC board           |
-| None                    |     1 | MAX191 data sheet                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 200pF ceramic capacitor |
+| C2, C3, C4, C5, C6, C13 | 6 | 10µF 16V electrolytic capacitors |
+| C7 | 1 | 22µF ceramic capacitor |
+| C8, C9, C11, C12, C14 | 5 | 0.1µF ceramic capacitors |
+| C10 | 1 | 0.01µF ceramic capacitor |
+| R1, R2 | 2 | 1k Ω 5% resistors |
+| RS1 | 1 | 10k Ω 9-resistor SIP |
+| U1 | 1 | 74HCT157A |
+| U2 | 1 | Maxim DG413DJ |
+| U3 | 1 | Maxim ICL7660CPA |
+| U4 | 1 | Maxim MAX191BCNG |
+| H1 | 1 | 10-pin header |
+| J1 | 1 | Female data connector |
+| None | 1 | Software on 5 1/4" floppy disk |
+| None | 1 | 3.00" x 3.00" PC board |
+| None | 1 | MAX191 data sheet |
 
 ## EV System Quick Start
 
@@ -115,16 +115,16 @@ The ICL7660 provides a -5V source with minimal additional  circuitry.  The  ICL7
 
 ## Table 1.  Port 1 Bit Functions
 
-| BIT   | NAME   | FUNCTION                                                                     |
-|-------|--------|------------------------------------------------------------------------------|
-| P1.0  | SCK    | Clock signal for serial mode                                                 |
-| P1.1  | VSEL   | Selects 0V or -5V for MAX191's V SS pin: Low = 0V, High = -5                 |
-| P1.2  | BSY    | The MAX191 BUSY output                                                       |
-| P1.3  | PAR    | The MAX191 PARallel mode select pin. Also controls the 74HCT157 multiplexer. |
-| P1.4  | BIP    | The MAX191 BIPolar pin                                                       |
-| P1.5  | HBE    | The MAX191 HBEN (high-byte enable) pin                                       |
-| P1.6  | SRD    | The MAX191 D7/SDATA (serial data) pin                                        |
-| P1.7  | SCS    | Serial mode chip-select signal                                               |
+| BIT | NAME | FUNCTION |
+| - | - | - |
+| P1.0 | SCK | Clock signal for serial mode |
+| P1.1 | VSEL | Selects 0V or -5V for MAX191's V SS pin: Low = 0V, High = -5 |
+| P1.2 | BSY | The MAX191 BUSY output |
+| P1.3 | PAR | The MAX191 PARallel mode select pin. Also controls the 74HCT157 multiplexer. |
+| P1.4 | BIP | The MAX191 BIPolar pin |
+| P1.5 | HBE | The MAX191 HBEN (high-byte enable) pin |
+| P1.6 | SRD | The MAX191 D7/SDATA (serial data) pin |
+| P1.7 | SCS | Serial mode chip-select signal |
 
 ## Interface Modes
 
@@ -270,33 +270,33 @@ Figure 4.  MAX191 EV Kit Solder-Side Layout
 
 ## \_\_\_\_80C32 Module Component List
 
-| DESIGNATION                           |   QTY | DESCRIPTION                               |
-|---------------------------------------|-------|-------------------------------------------|
-| C1, C2                                |     2 | 15pF ceramic capacitors                   |
-| C4, C5, C6, C7, C8, C9, C10, C11, C12 |     9 | 0.1µF, 50V ceramic capacitors             |
-| C3, C13, C14                          |     3 | 22µF, 16V radial electrolytic capacitors  |
-| D1                                    |     1 | 1N4001 diode                              |
-| J1                                    |     1 | 40-pin right-angle male connector         |
-| J2                                    |     1 | DB9 right-angle socket                    |
-| R1                                    |     1 | 620 Ω resistor                            |
-| RS1                                   |     1 | Reset switch                              |
-| SW1                                   |     1 | Reset switch                              |
-| SW2                                   |     1 | 80C32                                     |
-| IC1                                   |     1 | MAX233CPP                                 |
-| IC2                                   |     1 | MAX233CPP                                 |
-| IC3                                   |     1 | 27C64                                     |
-| IC4                                   |     1 | 74HCT573                                  |
-| IC5                                   |     1 | 74HCT139                                  |
-| IC6                                   |     1 | 74HCT08                                   |
-| IC7                                   |     1 | 74HCT245                                  |
-| IC8                                   |     1 | 62256                                     |
-| IC9                                   |     1 | 78M05                                     |
-| IC10                                  |     1 | MAX707CPA                                 |
-| Y1                                    |     1 | 11.059MHz crystal                         |
-| None                                  |     1 | 2-pin power connector                     |
-| None                                  |     1 | 28-pin 600-mil socket for IC3 (the EPROM) |
-| None                                  |     4 | Rubber feet                               |
-| None                                  |     1 | 3.00" x 5.50" PC board                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 15pF ceramic capacitors |
+| C4, C5, C6, C7, C8, C9, C10, C11, C12 | 9 | 0.1µF, 50V ceramic capacitors |
+| C3, C13, C14 | 3 | 22µF, 16V radial electrolytic capacitors |
+| D1 | 1 | 1N4001 diode |
+| J1 | 1 | 40-pin right-angle male connector |
+| J2 | 1 | DB9 right-angle socket |
+| R1 | 1 | 620 Ω resistor |
+| RS1 | 1 | Reset switch |
+| SW1 | 1 | Reset switch |
+| SW2 | 1 | 80C32 |
+| IC1 | 1 | MAX233CPP |
+| IC2 | 1 | MAX233CPP |
+| IC3 | 1 | 27C64 |
+| IC4 | 1 | 74HCT573 |
+| IC5 | 1 | 74HCT139 |
+| IC6 | 1 | 74HCT08 |
+| IC7 | 1 | 74HCT245 |
+| IC8 | 1 | 62256 |
+| IC9 | 1 | 78M05 |
+| IC10 | 1 | MAX707CPA |
+| Y1 | 1 | 11.059MHz crystal |
+| None | 1 | 2-pin power connector |
+| None | 1 | 28-pin 600-mil socket for IC3 (the EPROM) |
+| None | 4 | Rubber feet |
+| None | 1 | 3.00" x 5.50" PC board |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_80C32 Module
 
@@ -346,14 +346,14 @@ Logic on the module board generates various enable signals for different address
 
 ## Table 2.  Address Ranges in Hexadecimal
 
-| ADDRESS RANGE (HEX)   | ADDRESS RANGE (HEX)   | ENABLE SIGNAL   |
-|-----------------------|-----------------------|-----------------|
-| 0000                  | 3FFF                  | ROM             |
-| 4000                  | BFFF                  | RAM             |
-| C000                  | CFFF                  | CS0             |
-| D000                  | DFFF                  | CS1             |
-| E000                  | EFFF                  | CS2             |
-| F000                  | FFFF                  | CS3             |
+| ADDRESS RANGE (HEX) | ADDRESS RANGE (HEX) | ENABLE SIGNAL |
+| - | - | - |
+| 0000 | 3FFF | ROM |
+| 4000 | BFFF | RAM |
+| C000 | CFFF | CS0 |
+| D000 | DFFF | CS1 |
+| E000 | EFFF | CS2 |
+| F000 | FFFF | CS3 |
 
 ## Data I/O Connector
 
@@ -361,21 +361,21 @@ A 40-pin connector mounted on the edge of the printed circuit  board provides co
 
 ## Table 3.  I/O Connector Pin Functions
 
-| PIN   | FUNCTION            | DESCRIPTION              |
-|-------|---------------------|--------------------------|
-| 1-4   | Ground              |                          |
-| 5, 6  | Pre-regulator input |                          |
-| 7, 8  | Regulated +5V       |                          |
-| 9     | RD                  | Read strobe              |
-| 10    | WR                  | Write strobe             |
-| 11    | CS0                 | Address C000-CFFF        |
-| 12    | CS1                 | Address D000-DFFF        |
-| 13    | CS2                 | Address E000-EFFF        |
-| 14    | CS3                 | Address F000-FFFF        |
-| 15-18 | ADDR0-ADDR3         | Lowest 4 bits of address |
-| 19-26 | DB0-DB7             | 8-bit data bus           |
-| 27-34 | P1.0-P1.7           | 8 bits of port 1         |
-| 35-40 | Reserved            |                          |
+| PIN | FUNCTION | DESCRIPTION |
+| - | - | - |
+| 1-4 | Ground |  |
+| 5, 6 | Pre-regulator input |  |
+| 7, 8 | Regulated +5V |  |
+| 9 | RD | Read strobe |
+| 10 | WR | Write strobe |
+| 11 | CS0 | Address C000-CFFF |
+| 12 | CS1 | Address D000-DFFF |
+| 13 | CS2 | Address E000-EFFF |
+| 14 | CS3 | Address F000-FFFF |
+| 15-18 | ADDR0-ADDR3 | Lowest 4 bits of address |
+| 19-26 | DB0-DB7 | 8-bit data bus |
+| 27-34 | P1.0-P1.7 | 8 bits of port 1 |
+| 35-40 | Reserved |  |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

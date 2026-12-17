@@ -37,20 +37,20 @@ components or matching circuitry. The HMC554ALC3B provides excellent local oscil
 
 ## TABLE OF CONTENTS
 
-| Features .............................................................................................. 1   |
-|-------------------------------------------------------------------------------------------------------------|
-| Applications....................................................................................... 1       |
-| Functional Block Diagram .............................................................. 1                   |
-| General Description......................................................................... 1              |
-| Revision History ............................................................................... 2          |
-| Specifications..................................................................................... 3       |
-| Absolute Maximum Ratings............................................................ 4                      |
-| Thermal Resistance ...................................................................... 4                 |
-| ESD Caution.................................................................................. 4             |
-| Pin Configuration and Function Descriptions............................. 5                                  |
-| Interface Schematics..................................................................... 5                 |
-| Typical Performance Characteristics ............................................. 6                         |
-| Downconverter Performance, IF = 100 MHz........................... 6                                        |
+| Features .............................................................................................. 1 |
+| - |
+| Applications....................................................................................... 1 |
+| Functional Block Diagram .............................................................. 1 |
+| General Description......................................................................... 1 |
+| Revision History ............................................................................... 2 |
+| Specifications..................................................................................... 3 |
+| Absolute Maximum Ratings............................................................ 4 |
+| Thermal Resistance ...................................................................... 4 |
+| ESD Caution.................................................................................. 4 |
+| Pin Configuration and Function Descriptions............................. 5 |
+| Interface Schematics..................................................................... 5 |
+| Typical Performance Characteristics ............................................. 6 |
+| Downconverter Performance, IF = 100 MHz........................... 6 |
 
 ## REVISION HISTORY
 
@@ -70,19 +70,19 @@ Changes to Figure 27 and Figure 30  ............................................
 
 4/2018-Revision 0: Initial Version
 
-| Downconverter Performance, IF = 3000 MHz......................                             |   10 |
-|--------------------------------------------------------------------------------------------|------|
-| Upconverter Performance, IF IN = 100 MHz...........................                        |   13 |
-| Upconverter Performance, IF IN = 3000 MHz.........................                         |   16 |
-| Isolation and Return Loss .........................................................        |   19 |
-| IF Bandwidth-Downconverter...............................................                  |   21 |
-| Spurious and Harmonics Performance...................................                      |   23 |
-| Theory of Operation ...................................................................... |   24 |
-| Applications Information..............................................................     |   25 |
-| Typical Application Circuit.......................................................         |   25 |
-| Evaluation PCB Information ....................................................            |   25 |
-| Outline Dimensions.......................................................................  |   26 |
-| Ordering Guide ..........................................................................  |   26 |
+| Downconverter Performance, IF = 3000 MHz...................... | 10 |
+| - | - |
+| Upconverter Performance, IF IN = 100 MHz........................... | 13 |
+| Upconverter Performance, IF IN = 3000 MHz......................... | 16 |
+| Isolation and Return Loss ......................................................... | 19 |
+| IF Bandwidth-Downconverter............................................... | 21 |
+| Spurious and Harmonics Performance................................... | 23 |
+| Theory of Operation ...................................................................... | 24 |
+| Applications Information.............................................................. | 25 |
+| Typical Application Circuit....................................................... | 25 |
+| Evaluation PCB Information .................................................... | 25 |
+| Outline Dimensions....................................................................... | 26 |
+| Ordering Guide .......................................................................... | 26 |
 
 ## SPECIFICATIONS
 
@@ -90,57 +90,57 @@ TA = 25°C, IF = 100 MHz, LO = 13 dBm, upper side band. All measurements perform
 
 Table 1.
 
-| Parameter                    | Symbol   | Min   |   Typ |   Max | Unit   |
-|------------------------------|----------|-------|-------|-------|--------|
-| FREQUENCY                    |          |       |       |       |        |
-| RF Pin                       |          | 10    |       |    20 | GHz    |
-| IF Pin                       |          | DC    |       |     6 | GHz    |
-| LO Pin                       |          | 10    |       |    20 | GHz    |
-| LO AMPLITUDE                 |          | 9     |    13 |    15 | dBm    |
-| 10 GHzTO 20 GHz PERFORMANCE  |          |       |       |       |        |
-| Downconverter                |          |       |       |       |        |
-| Conversion Loss              |          |       |   8.5 |  11.5 | dB     |
-| Single Sideband Noise Figure | SSB NF   |       |   9.5 |       | dB     |
-| Input Third-Order Intercept  | IP3      | 19    |    20 |       | dBm    |
-| Input 1 dB Compression Point | P1dB     |       |    10 |       | dBm    |
-| Input Second-Order Intercept | IP2      |       |    46 |       | dBm    |
-| Upconverter                  | IF IN    |       |       |       |        |
-| Conversion Loss              |          |       |     7 |       | dB     |
-| Input Third-Order Intercept  | IP3      |       |  19.5 |       | dBm    |
-| Input 1 dB Compression Point | P1dB     |       |    10 |       | dBm    |
-| Isolation                    |          |       |       |       |        |
-| RF to IF                     |          | 24    |    41 |       | dB     |
-| LO to RF                     |          | 25    |    37 |       | dB     |
-| LO to IF                     |          | 23    |    41 |       | dB     |
-| 12 GHzTO 16 GHz PERFORMANCE  |          |       |       |       |        |
-| Downconverter                |          |       |       |       |        |
-| Conversion Loss              |          |       |     8 |       | dB     |
-| Single Sideband Noise Figure | SSB NF   |       |     9 |       | dB     |
-| Input Third-Order Intercept  | IP3      | 16    |  19.5 |       | dBm    |
-| Input 1 dB Compression Point | P1dB     |       |   9.5 |       | dBm    |
-| Input Second-Order Intercept | IP2      |       |    45 |       | dBm    |
-| Upconverter                  | IF IN    |       |       |       |        |
-| Conversion Loss              |          |       |   6.5 |       | dB     |
-| Input Third-Order Intercept  | IP3      |       |    18 |       | dBm    |
-| Input 1 dB Compression Point | P1dB     |       |    10 |       | dBm    |
+| Parameter | Symbol | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| FREQUENCY |  |  |  |  |  |
+| RF Pin |  | 10 |  | 20 | GHz |
+| IF Pin |  | DC |  | 6 | GHz |
+| LO Pin |  | 10 |  | 20 | GHz |
+| LO AMPLITUDE |  | 9 | 13 | 15 | dBm |
+| 10 GHzTO 20 GHz PERFORMANCE |  |  |  |  |  |
+| Downconverter |  |  |  |  |  |
+| Conversion Loss |  |  | 8.5 | 11.5 | dB |
+| Single Sideband Noise Figure | SSB NF |  | 9.5 |  | dB |
+| Input Third-Order Intercept | IP3 | 19 | 20 |  | dBm |
+| Input 1 dB Compression Point | P1dB |  | 10 |  | dBm |
+| Input Second-Order Intercept | IP2 |  | 46 |  | dBm |
+| Upconverter | IF IN |  |  |  |  |
+| Conversion Loss |  |  | 7 |  | dB |
+| Input Third-Order Intercept | IP3 |  | 19.5 |  | dBm |
+| Input 1 dB Compression Point | P1dB |  | 10 |  | dBm |
+| Isolation |  |  |  |  |  |
+| RF to IF |  | 24 | 41 |  | dB |
+| LO to RF |  | 25 | 37 |  | dB |
+| LO to IF |  | 23 | 41 |  | dB |
+| 12 GHzTO 16 GHz PERFORMANCE |  |  |  |  |  |
+| Downconverter |  |  |  |  |  |
+| Conversion Loss |  |  | 8 |  | dB |
+| Single Sideband Noise Figure | SSB NF |  | 9 |  | dB |
+| Input Third-Order Intercept | IP3 | 16 | 19.5 |  | dBm |
+| Input 1 dB Compression Point | P1dB |  | 9.5 |  | dBm |
+| Input Second-Order Intercept | IP2 |  | 45 |  | dBm |
+| Upconverter | IF IN |  |  |  |  |
+| Conversion Loss |  |  | 6.5 |  | dB |
+| Input Third-Order Intercept | IP3 |  | 18 |  | dBm |
+| Input 1 dB Compression Point | P1dB |  | 10 |  | dBm |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
 Table 2.
 
-| Parameter                                                                  | Rating           |
-|----------------------------------------------------------------------------|------------------|
-| RF Input Power                                                             | 25dBm            |
-| LO Input Power                                                             | 26 dBm           |
-| IF Input Power                                                             | 25dBm            |
-| IF Source/Sink Current                                                     | 3mA              |
-| Reflow Temperature                                                         | 260°C            |
-| Maximum Junction Temperature                                               | 175°C            |
-| Continuous Power Dissipation, P DISS (T A =85°C, Derate 3.7mW/°CAbove85°C) | 333mW            |
-| Operating Temperature Range                                                | -40°C to +85°C   |
-| Storage Temperature Range                                                  | -65°C to +150°C  |
-| Electrostatic Discharge (ESD) Sensitivity HumanBodyModel(HBM)              | 250 V; Class 0B  |
-| Field Induced Charged Device Model (FICDM)                                 | 1250 V; Class IV |
+| Parameter | Rating |
+| - | - |
+| RF Input Power | 25dBm |
+| LO Input Power | 26 dBm |
+| IF Input Power | 25dBm |
+| IF Source/Sink Current | 3mA |
+| Reflow Temperature | 260°C |
+| Maximum Junction Temperature | 175°C |
+| Continuous Power Dissipation, P DISS (T A =85°C, Derate 3.7mW/°CAbove85°C) | 333mW |
+| Operating Temperature Range | -40°C to +85°C |
+| Storage Temperature Range | -65°C to +150°C |
+| Electrostatic Discharge (ESD) Sensitivity HumanBodyModel(HBM) | 250 V; Class 0B |
+| Field Induced Charged Device Model (FICDM) | 1250 V; Class IV |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -152,9 +152,9 @@ Thermal performance is directly linked to PCB design and operating environment. 
 
 ## Table 3. Thermal Resistance
 
-| PackageType   |   θ JA |   θ JC | Unit   |
-|---------------|--------|--------|--------|
-| E-12-4 1      |    120 |    195 | °C/W   |
+| PackageType | θ JA | θ JC | Unit |
+| - | - | - | - |
+| E-12-4 1 | 120 | 195 | °C/W |
 
 1  Test Condition 1: JEDEC standard JESD51-2.
 
@@ -168,13 +168,13 @@ Thermal performance is directly linked to PCB design and operating environment. 
 
 Figure 2. Pin Configuration
 
-| Pin No.          | Mnemonic   | Description                                                                                                                                                                                                                                                                                                                             |
-|------------------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1, 3, 4, 6, 7, 9 | GND        | Ground. These pins and package bottom must be connected to RF/dc ground.                                                                                                                                                                                                                                                                |
-| 2                | LO         | LO Port. This pin is ac-coupled and matched to 50 Ω.                                                                                                                                                                                                                                                                                    |
-| 5                | IF         | IF Port. This pin is dc-coupled. For applications not requiring operation to dc, dc block this port externally using a series capacitor of a value chosen to pass the necessary IF frequency range. For operation to dc, this pin must not source/sink more than 3 mAof current or die malfunction and possible die failure may result. |
-| 8                | RF         | RF Port. This pin is ac-coupled and matched to 50 Ω.                                                                                                                                                                                                                                                                                    |
-| 10, 11, 12       | NIC EPAD   | Not Internally Connected. These pins can be connected to RF/dc ground. Performance is not affected. Exposed Pad. The exposed pad must be connected to RF/dc ground.                                                                                                                                                                     |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1, 3, 4, 6, 7, 9 | GND | Ground. These pins and package bottom must be connected to RF/dc ground. |
+| 2 | LO | LO Port. This pin is ac-coupled and matched to 50 Ω. |
+| 5 | IF | IF Port. This pin is dc-coupled. For applications not requiring operation to dc, dc block this port externally using a series capacitor of a value chosen to pass the necessary IF frequency range. For operation to dc, this pin must not source/sink more than 3 mAof current or die malfunction and possible die failure may result. |
+| 8 | RF | RF Port. This pin is ac-coupled and matched to 50 Ω. |
+| 10, 11, 12 | NIC EPAD | Not Internally Connected. These pins can be connected to RF/dc ground. Performance is not affected. Exposed Pad. The exposed pad must be connected to RF/dc ground. |
 
 ## Table 4. Pin Function Descriptions
 
@@ -546,31 +546,31 @@ LO = 13 dBm, all values in dBc below input LO level and measured at RF port.
 
 ## Table 5. LO Harmonics at RF
 
-|                    |   N×LOSpuratRFPort |   N×LOSpuratRFPort | N×LOSpuratRFPort   | N×LOSpuratRFPort   |
-|--------------------|--------------------|--------------------|--------------------|--------------------|
-| LO Frequency (GHz) |                  1 |                  2 | 3                  | 4                  |
-| 12                 |                 39 |                 39 | 59                 | 57                 |
-| 13                 |                 38 |                 40 | 70                 | N/A                |
-| 15                 |                 38 |                 48 | 49                 | N/A                |
-| 16                 |                 37 |                 56 | 50                 | N/A                |
-| 18                 |                 36 |                 54 | N/A                | N/A                |
-| 19                 |                 36 |                 53 | N/A                | N/A                |
-| 21                 |                 36 |                 46 | N/A                | N/A                |
+|  | N×LOSpuratRFPort | N×LOSpuratRFPort | N×LOSpuratRFPort | N×LOSpuratRFPort |
+| - | - | - | - | - |
+| LO Frequency (GHz) | 1 | 2 | 3 | 4 |
+| 12 | 39 | 39 | 59 | 57 |
+| 13 | 38 | 40 | 70 | N/A |
+| 15 | 38 | 48 | 49 | N/A |
+| 16 | 37 | 56 | 50 | N/A |
+| 18 | 36 | 54 | N/A | N/A |
+| 19 | 36 | 53 | N/A | N/A |
+| 21 | 36 | 46 | N/A | N/A |
 
 LO = 13 dBm, all values in dBc below input LO level and measured at IF port.
 
 ## Table 6. LO Harmonics at IF
 
-|                    |   N×LOSpuratIFPort |   N×LOSpuratIFPort | N×LOSpuratIFPort   | N×LOSpuratIFPort   |
-|--------------------|--------------------|--------------------|--------------------|--------------------|
-| LO Frequency (GHz) |                  1 |                  2 | 3                  | 4                  |
-| 12                 |                 38 |                 77 | 67                 | 89                 |
-| 13                 |                 41 |                 63 | 74                 | N/A                |
-| 15                 |                 44 |                 72 | 56                 | N/A                |
-| 16                 |                 42 |                 53 | 56                 | N/A                |
-| 18                 |                 44 |                 79 | N/A                | N/A                |
-| 19                 |                 53 |                 70 | N/A                | N/A                |
-| 21                 |                 47 |                 75 | N/A                | N/A                |
+|  | N×LOSpuratIFPort | N×LOSpuratIFPort | N×LOSpuratIFPort | N×LOSpuratIFPort |
+| - | - | - | - | - |
+| LO Frequency (GHz) | 1 | 2 | 3 | 4 |
+| 12 | 38 | 77 | 67 | 89 |
+| 13 | 41 | 63 | 74 | N/A |
+| 15 | 44 | 72 | 56 | N/A |
+| 16 | 42 | 53 | 56 | N/A |
+| 18 | 44 | 79 | N/A | N/A |
+| 19 | 53 | 70 | N/A | N/A |
+| 21 | 47 | 75 | N/A | N/A |
 
 ## M × N Spurious Outputs
 
@@ -580,15 +580,15 @@ Spur values are (M × RF) - (N × LO).
 
 RF = 15.1 GHz at -10 dBm, LO = 15 GHz at 13 dBm.
 
-|      |    | N×LO   | N×LO   |   N×LO |   N×LO | N×LO   | N×LO   |
-|------|----|--------|--------|--------|--------|--------|--------|
-|      |    | 0      | 1      |      2 |      3 | 4      | 5      |
-| M×RF |  0 | N/A    | 14     |     47 |     27 | N/A    | N/A    |
-| M×RF |  1 | 48     | 0      |     70 |     72 | 65     | N/A    |
-| M×RF |  2 | 75     | 77     |     60 |     79 | 74     | 68     |
-| M×RF |  3 | 65     | 74     |     79 |     70 | 78     | 71     |
-| M×RF |  4 | N/A    | 60     |     74 |     80 | 88     | 78     |
-| M×RF |  5 | N/A    | N/A    |     56 |     72 | 81     | 88     |
+|  |  | N×LO | N×LO | N×LO | N×LO | N×LO | N×LO |
+| - | - | - | - | - | - | - | - |
+|  |  | 0 | 1 | 2 | 3 | 4 | 5 |
+| M×RF | 0 | N/A | 14 | 47 | 27 | N/A | N/A |
+| M×RF | 1 | 48 | 0 | 70 | 72 | 65 | N/A |
+| M×RF | 2 | 75 | 77 | 60 | 79 | 74 | 68 |
+| M×RF | 3 | 65 | 74 | 79 | 70 | 78 | 71 |
+| M×RF | 4 | N/A | 60 | 74 | 80 | 88 | 78 |
+| M×RF | 5 | N/A | N/A | 56 | 72 | 81 | 88 |
 
 ## Upconverter, Upper Sideband
 
@@ -596,20 +596,20 @@ Spur values are (M × IF) + (N × LO).
 
 IFIN = 100 MHz at -10 dBm, LO = 15 GHz at 13 dBm.
 
-|      |    | N×LO   |   N×LO |   N×LO |   N×LO |
-|------|----|--------|--------|--------|--------|
-|      |    | 0      |      1 |      2 |      3 |
-| M×IF | -5 | 89     |     80 |     73 |     67 |
-| M×IF | -4 | 88     |     79 |     73 |     68 |
-| M×IF | -3 | 91     |     66 |     74 |     66 |
-| M×IF | -2 | 91     |     67 |     74 |     66 |
-| M×IF | -1 | 36     |      0 |     35 |     20 |
-| M×IF |  0 | N/A    |      6 |     17 |     22 |
-| M×IF | +1 | 36     |      0 |     35 |     19 |
-| M×IF | +2 | 88     |     63 |     73 |     65 |
-| M×IF | +3 | 90     |     63 |     74 |     66 |
-| M×IF | +4 | 90     |     80 |     73 |     65 |
-| M×IF | +5 | 88     |     78 |     72 |     66 |
+|  |  | N×LO | N×LO | N×LO | N×LO |
+| - | - | - | - | - | - |
+|  |  | 0 | 1 | 2 | 3 |
+| M×IF | -5 | 89 | 80 | 73 | 67 |
+| M×IF | -4 | 88 | 79 | 73 | 68 |
+| M×IF | -3 | 91 | 66 | 74 | 66 |
+| M×IF | -2 | 91 | 67 | 74 | 66 |
+| M×IF | -1 | 36 | 0 | 35 | 20 |
+| M×IF | 0 | N/A | 6 | 17 | 22 |
+| M×IF | +1 | 36 | 0 | 35 | 19 |
+| M×IF | +2 | 88 | 63 | 73 | 65 |
+| M×IF | +3 | 90 | 63 | 74 | 66 |
+| M×IF | +4 | 90 | 80 | 73 | 65 |
+| M×IF | +5 | 88 | 78 | 72 | 66 |
 
 ## THEORY OF OPERATION
 
@@ -637,12 +637,12 @@ Use RF circuit design techniques for the circuit board used in the application. 
 
 ## Table 7. List of Materials for Evaluation PCB EV1HMC554ALC3B
 
-| Item   | Description                              |
-|--------|------------------------------------------|
-| J1, J2 | PCB mount SRI 2.92 mmconnectors          |
-| J3     | PCB mount Johnson SMA connector          |
-| U1     | HMC554ALC3B                              |
-| PCB 1  | 117611-1 evaluation board on Rogers 4350 |
+| Item | Description |
+| - | - |
+| J1, J2 | PCB mount SRI 2.92 mmconnectors |
+| J3 | PCB mount Johnson SMA connector |
+| U1 | HMC554ALC3B |
+| PCB 1 | 117611-1 evaluation board on Rogers 4350 |
 
 - 1  117611-1 is the raw bare PCB identifier. Reference EV1HMC554ALC3B when ordering complete evaluation PCB.
 
@@ -666,12 +666,12 @@ SIDE VIEW
 
 Figure 86. 12-Terminal Ceramic Leadless Chip Carrier (LCC) (E-12-4) Dimensions shown in millimeters
 
-| Model 1          | Temperature Range   | MSLRating 2   | Package Description       | Package Option   |
-|------------------|---------------------|---------------|---------------------------|------------------|
-| HMC554ALC3B      | -40°C to +85°C      | MSL3          | 12-Terminal Ceramic [LCC] | E-12-4           |
-| HMC554ALC3BTR    | -40°C to +85°C      | MSL3          | 12-Terminal Ceramic [LCC] | E-12-4           |
-| HMC554ALC3BTR-R5 | -40°C to +85°C      | MSL3          | 12-Terminal Ceramic [LCC] | E-12-4           |
-| EV1HMC554ALC3B   |                     |               | Evaluation PCB Assembly   |                  |
+| Model 1 | Temperature Range | MSLRating 2 | Package Description | Package Option |
+| - | - | - | - | - |
+| HMC554ALC3B | -40°C to +85°C | MSL3 | 12-Terminal Ceramic [LCC] | E-12-4 |
+| HMC554ALC3BTR | -40°C to +85°C | MSL3 | 12-Terminal Ceramic [LCC] | E-12-4 |
+| HMC554ALC3BTR-R5 | -40°C to +85°C | MSL3 | 12-Terminal Ceramic [LCC] | E-12-4 |
+| EV1HMC554ALC3B |  |  | Evaluation PCB Assembly |  |
 
 PKG-004837
 

@@ -11,16 +11,16 @@ The MAX16834 EV kit operates from a DC supply voltage of 7V to 28V and requires 
 
 The MAX16834 EV kit features two different types of dimming control using either an analog linear input voltage or digital PWM input signal to control the LED brightness. This EV kit has an undervoltage lockout (UVLO) feature that disables the EV kit and overvoltage protection that protects the circuit under no-load conditions. The EV kit also features a FLT PCB pad to monitor for  open or short-circuit LED conditions at the LED+ and LED- PCB pads. The MAX16834 EV kit is a fully assembled and tested surface-mount board.
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                            |
-|-------------------|-------|------------------------------------------------------------------------|
-| C1                |     0 | Not installed, ceramic capacitor (10.3mm x 10.3mm)                     |
-| C2, C7, C8        |     3 | 10µF ±10%, 50V X7S ceramic capacitors (1210) Taiyo Yuden UMK325BJI06KM |
-| C3                |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H104K     |
-| C4                |     0 | Not installed, ceramic capacitor (0805)                                |
-| C5, C14, C15, C16 |     4 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K    |
-| C6, C17, C19      |     0 | Not installed, ceramic capacitors (0603)                               |
-| C9, C10           |     0 | Not installed, ceramic capacitors (1210)                               |
-| C11               |     1 | 10µF ±10%, 16V X7R ceramic capacitor (1206) Murata GRM31CR71C106K      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 0 | Not installed, ceramic capacitor (10.3mm x 10.3mm) |
+| C2, C7, C8 | 3 | 10µF ±10%, 50V X7S ceramic capacitors (1210) Taiyo Yuden UMK325BJI06KM |
+| C3 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H104K |
+| C4 | 0 | Not installed, ceramic capacitor (0805) |
+| C5, C14, C15, C16 | 4 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K |
+| C6, C17, C19 | 0 | Not installed, ceramic capacitors (0603) |
+| C9, C10 | 0 | Not installed, ceramic capacitors (1210) |
+| C11 | 1 | 10µF ±10%, 16V X7R ceramic capacitor (1206) Murata GRM31CR71C106K |
 
 Features
 
@@ -37,23 +37,23 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16834EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C12           |     1 | 0.22µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E224K TDK C1608X7R1E224K |
-| C13, C18      |     2 | 1000pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H102J                    |
-| D1            |     0 | Not installed, diode (SOD323)                                                          |
-| D2            |     1 | 60V, 3A Schottky diode (SMB) Diodes Inc. B360B-13-F                                    |
-| D3, D5        |     0 | Not installed, diodes (SOD123)                                                         |
-| D4            |     1 | 100V, 300mA diode (SOD123) Diodes Inc. 1N4148W-7-F                                     |
-| JU1           |     1 | 2-pin header                                                                           |
-| L1            |     1 | 9.5µH, 11.2A inductor Sumida CDEP147NP-9R5M-95                                         |
-| N1            |     1 | 60V, 3.2A n-channel MOSFET (6 TSOP) Vishay Si3458DV-E3 (Top Mark: 58)                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C12 | 1 | 0.22µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E224K TDK C1608X7R1E224K |
+| C13, C18 | 2 | 1000pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H102J |
+| D1 | 0 | Not installed, diode (SOD323) |
+| D2 | 1 | 60V, 3A Schottky diode (SMB) Diodes Inc. B360B-13-F |
+| D3, D5 | 0 | Not installed, diodes (SOD123) |
+| D4 | 1 | 100V, 300mA diode (SOD123) Diodes Inc. 1N4148W-7-F |
+| JU1 | 1 | 2-pin header |
+| L1 | 1 | 9.5µH, 11.2A inductor Sumida CDEP147NP-9R5M-95 |
+| N1 | 1 | 60V, 3.2A n-channel MOSFET (6 TSOP) Vishay Si3458DV-E3 (Top Mark: 58) |
 
 1
 
@@ -63,47 +63,47 @@ Features
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                       |
-|---------------|-------|-----------------------------------------------------------------------------------|
-| N2            |     1 | 60V, 4.2A n-channel MOSFET (8 SO) International Rectifier IRF7478                 |
-| Q1            |     0 | Not installed, transistor (3 SOT23)                                               |
-| R1            |     1 | 34k Ω ±1% resistor (0603)                                                         |
-| R2, R12       |     2 | 10k Ω ±1% resistors (0603)                                                        |
-| R3, R21       |     0 | Not installed, resistors (0805)                                                   |
-| R4, R8, R22   |     3 | 0 Ω ±5% resistors (0805)                                                          |
-| R5            |     1 | 0.1 Ω ±1%, 500mW sense resistor (1206) IRC/TT Electronics LRC-LR-1206LF-01-R100-F |
-| R6, R19       |     0 | Not installed, resistors (0603)                                                   |
-| R7            |     0 | Not installed, resistor (1206)                                                    |
-| R9            |     1 | 0.04 Ω ±1%, 2W sense resistor (2512) IRC/TT Electronics LRC-LR-2512LF-01-R040-F   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| N2 | 1 | 60V, 4.2A n-channel MOSFET (8 SO) International Rectifier IRF7478 |
+| Q1 | 0 | Not installed, transistor (3 SOT23) |
+| R1 | 1 | 34k Ω ±1% resistor (0603) |
+| R2, R12 | 2 | 10k Ω ±1% resistors (0603) |
+| R3, R21 | 0 | Not installed, resistors (0805) |
+| R4, R8, R22 | 3 | 0 Ω ±5% resistors (0805) |
+| R5 | 1 | 0.1 Ω ±1%, 500mW sense resistor (1206) IRC/TT Electronics LRC-LR-1206LF-01-R100-F |
+| R6, R19 | 0 | Not installed, resistors (0603) |
+| R7 | 0 | Not installed, resistor (1206) |
+| R9 | 1 | 0.04 Ω ±1%, 2W sense resistor (2512) IRC/TT Electronics LRC-LR-2512LF-01-R040-F |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                    |
-|---------------|-------|----------------------------------------------------------------|
-| R10           |     1 | 499 Ω ±1% resistor (0603)                                      |
-| R11           |     1 | 232k Ω ±1% resistor (0603)                                     |
-| R13           |     1 | 5.1k Ω ±5% resistor (0603)                                     |
-| R14           |     1 | 10k Ω ±5% resistor (0603)                                      |
-| R15           |     1 | 8.25k Ω ±1% resistor (0603)                                    |
-| R16           |     1 | 23.2k Ω ±1% resistor (0603)                                    |
-| R17           |     1 | 10k Ω potentiometer (single turn)                              |
-| R18           |     1 | Not installed, resistor (0805)                                 |
-| R20           |     1 | 100k Ω ±5% resistor (0603)                                     |
-| TP1, TP2      |     2 | PC mini red test points                                        |
-| U1            |     1 | Current control HB LED driver (20 TQFN-EP*) Maxim MAX16834ATP+ |
-| -             |     1 | Shunt (JU1)                                                    |
-| -             |     1 | PCB: MAX16834 Evaluation Kit+                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R10 | 1 | 499 Ω ±1% resistor (0603) |
+| R11 | 1 | 232k Ω ±1% resistor (0603) |
+| R13 | 1 | 5.1k Ω ±5% resistor (0603) |
+| R14 | 1 | 10k Ω ±5% resistor (0603) |
+| R15 | 1 | 8.25k Ω ±1% resistor (0603) |
+| R16 | 1 | 23.2k Ω ±1% resistor (0603) |
+| R17 | 1 | 10k Ω potentiometer (single turn) |
+| R18 | 1 | Not installed, resistor (0805) |
+| R20 | 1 | 100k Ω ±5% resistor (0603) |
+| TP1, TP2 | 2 | PC mini red test points |
+| U1 | 1 | Current control HB LED driver (20 TQFN-EP*) Maxim MAX16834ATP+ |
+| - | 1 | Shunt (JU1) |
+| - | 1 | PCB: MAX16834 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Diodes Inc.                            | 805-446-4800 | www.diodes.com              |
-| International Rectifier                | 310-322-3331 | www.irf.com                 |
-| IRC, Inc.                              | 361-992-7900 | www.irctt.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Inc. | 805-446-4800 | www.diodes.com |
+| International Rectifier | 310-322-3331 | www.irf.com |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Sumida Corp.                           | 847-545-6700 | www.sumida.com              |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -174,10 +174,10 @@ Jumper JU1 configures the MAX16834 EV kit for analog linear dimming or PWM dimmi
 
 ## Table 1. JU1 Jumper Selection
 
-| SHUNT POSITION   | PWMDIM PIN                      | EV KIT DIMMING OPERATION   |
-|------------------|---------------------------------|----------------------------|
-| Installed        | Connects to R14/R20 network     | Linear dimming control     |
-| Not installed    | Connects to external PWM signal | PWM dimming control        |
+| SHUNT POSITION | PWMDIM PIN | EV KIT DIMMING OPERATION |
+| - | - | - |
+| Installed | Connects to R14/R20 network | Linear dimming control |
+| Not installed | Connects to external PWM signal | PWM dimming control |
 
 ## Linear Dimming Control
 

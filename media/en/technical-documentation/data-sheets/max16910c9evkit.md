@@ -11,12 +11,12 @@ The MAX16910C9 evaluation kit (EV kit) is a fully assembled and tested PCB for e
 
 The  EV  kit  comes  with  the  MAX16910CASA9  92.5% output-voltage  reset-threshold  IC  installed.  The  EV  kit can also evaluate the MAX16910CASA8 IC, which has an 87% output voltage reset threshold.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| C1            |     0 | Not installed, electrolytic capacitor                              |
-| C2            |     1 | 1 F F Q 10%, 50V X7R ceramic capacitor (0805) TDK C2012X7R1H105K   |
-| C3            |     1 | 4.7 F F Q 10%, 25V X7R ceramic capacitor (0805) TDK C2012X7R1E475K |
-| C4            |     1 | 1000pF 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H102k    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 0 | Not installed, electrolytic capacitor |
+| C2 | 1 | 1 F F Q 10%, 50V X7R ceramic capacitor (0805) TDK C2012X7R1H105K |
+| C3 | 1 | 4.7 F F Q 10%, 25V X7R ceramic capacitor (0805) TDK C2012X7R1E475K |
+| C4 | 1 | 1000pF 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H102k |
 
 <!-- image -->
 
@@ -37,20 +37,20 @@ Ordering Information appears at end of data sheet.
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| JU1, JU2, JU3 |     3 | 3-pin headers                                                       |
-| R1, R2        |     0 | Not installed, resistors (0805)                                     |
-| R3            |     1 | 10k I Q 5% resistor (0603)                                          |
-| U1            |     1 | 200mA automotive linear regulator (8 SO-EP*) Maxim MAX16910CASA9/V+ |
-| -             |     3 | Shunts                                                              |
-| -             |     1 | PCB: MAX16910C9 EVALUATION KIT                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| R1, R2 | 0 | Not installed, resistors (0805) |
+| R3 | 1 | 10k I Q 5% resistor (0603) |
+| U1 | 1 | 200mA automotive linear regulator (8 SO-EP*) Maxim MAX16910CASA9/V+ |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX16910C9 EVALUATION KIT |
 
 ## Component Supplier
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| TDK Corp.  | 847-699-2299 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| TDK Corp. | 847-699-2299 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX16910C9 when contacting this component supplier.
 
@@ -118,19 +118,19 @@ The IC has an open-drain RESET output that goes high impedance after the output 
 
 ## Table 1. Enable Control (JU1)
 
-| SHUNT POSITION   | ENABLE PIN       | OUTPUT   |
-|------------------|------------------|----------|
-| 1- 2             | Connected to IN  | Enabled  |
-| 2-3              | Connected to GND | Disabled |
+| SHUNT POSITION | ENABLE PIN | OUTPUT |
+| - | - | - |
+| 1- 2 | Connected to IN | Enabled |
+| 2-3 | Connected to GND | Disabled |
 
 ## Table 2. Output-Voltage Configurations (JU2, JU3)
 
-| SHUNT POSITION   | SHUNT POSITION   | OUTPUT VOLTAGE                               |
-|------------------|------------------|----------------------------------------------|
-| JU2              | JU3              | OUTPUT VOLTAGE                               |
-| 1 -2             | Not installed    | Set by external feedback resistors R1 and R2 |
-| 2 -3             | 1-2              | 5V                                           |
-| 2 -3             | 2-3              | 3.3V                                         |
+| SHUNT POSITION | SHUNT POSITION | OUTPUT VOLTAGE |
+| - | - | - |
+| JU2 | JU3 | OUTPUT VOLTAGE |
+| 1 -2 | Not installed | Set by external feedback resistors R1 and R2 |
+| 2 -3 | 1-2 | 5V |
+| 2 -3 | 2-3 | 3.3V |
 
 ## MAX16910C9 Evaluation Kit
 
@@ -166,9 +166,9 @@ Figure 4. MAX16910C9 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART             | EV Kit   |
-|------------------|----------|
-| MAX16910C9EVKIT# | EV Kit   |
+| PART | EV Kit |
+| - | - |
+| MAX16910C9EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
 
@@ -178,9 +178,9 @@ Figure 4. MAX16910C9 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/12 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

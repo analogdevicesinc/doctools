@@ -5,15 +5,15 @@ The MAX8655 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 A reference input is provided for use with a highaccuracy external reference (REFIN) or for DDR and tracking applications. The MAX8655 EV kit operates at 600kHz. The MAX8655 IC has a programmable internal oscillator  with  frequency  range  from  200kHz to 1MHz. The MAX8655 can also be synchronized to an external clock by connecting the clock signal to FSYNC. A synchronization output (SYNCO) is provided to synchronize a second MAX8655 180° out-of-phase with the first by connecting SYNCO of the first MAX8655 to FSYNC of the second.
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                           |
-|----------------|-------|-----------------------------------------------------------------------|
-| C1             |     1 | Not installed, ceramic capacitor (1210)                               |
-| C2, C3, C4     |     3 | 10µF, 25V X5R ceramic capacitors (1210) Murata GRM32DR61E106KA12B     |
-| C6             |     1 | 2.2µF ±20%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A225KE34 |
-| C6A1, C7A, C8A |     0 | Not installed, ceramic capacitors                                     |
-| C7             |     1 | 0.22µF, 10V ceramic capacitor (0603) Murata GRM188R71A224KA01         |
-| C8             |     1 | 0.22µF, 25V X7R ceramic capacitor (0603) Murata GRM188R71E224KA88D    |
-| C9-C12         |     4 | 100µF, 6.3V X5R ceramic capacitors (1210) Murata GRM32ER60J107ME20    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | Not installed, ceramic capacitor (1210) |
+| C2, C3, C4 | 3 | 10µF, 25V X5R ceramic capacitors (1210) Murata GRM32DR61E106KA12B |
+| C6 | 1 | 2.2µF ±20%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A225KE34 |
+| C6A1, C7A, C8A | 0 | Not installed, ceramic capacitors |
+| C7 | 1 | 0.22µF, 10V ceramic capacitor (0603) Murata GRM188R71A224KA01 |
+| C8 | 1 | 0.22µF, 25V X7R ceramic capacitor (0603) Murata GRM188R71E224KA88D |
+| C9-C12 | 4 | 100µF, 6.3V X5R ceramic capacitors (1210) Murata GRM32ER60J107ME20 |
 
 <!-- image -->
 
@@ -33,23 +33,23 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8655EVKIT+ | EV Kit |
 
 ## Component Lists
 
 ## MAX8655 Circuit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| C13, C17      |     2 | 0.47µF, 10V X5R ceramic capacitors (0402) Murata GRM155R61A474KE15  |
-| C14           |     1 | 1µF ±20%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A105KA61 |
-| C15           |     1 | 1000pF ±10%, 50V ceramic capacitor (0603) Murata GRM188R71H102KA01  |
-| C16           |     1 | 0.022µF, 50V X5R ceramic capacitor (0402) Murata GRM155R71H223KA12D |
-| C18           |     1 | 100pF, 50V X7R ceramic capacitor (0402) Murata GRM1555C1H101JZ01    |
-| C19           |     1 | 470pF, 50V ceramic capacitor (0402) Murata GRM155R71H471KA01        |
-| C20, R1       |     0 | Not installed, ceramic capacitors (0402)                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C13, C17 | 2 | 0.47µF, 10V X5R ceramic capacitors (0402) Murata GRM155R61A474KE15 |
+| C14 | 1 | 1µF ±20%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A105KA61 |
+| C15 | 1 | 1000pF ±10%, 50V ceramic capacitor (0603) Murata GRM188R71H102KA01 |
+| C16 | 1 | 0.022µF, 50V X5R ceramic capacitor (0402) Murata GRM155R71H223KA12D |
+| C18 | 1 | 100pF, 50V X7R ceramic capacitor (0402) Murata GRM1555C1H101JZ01 |
+| C19 | 1 | 470pF, 50V ceramic capacitor (0402) Murata GRM155R71H471KA01 |
+| C20, R1 | 0 | Not installed, ceramic capacitors (0402) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products 1
 
@@ -57,75 +57,75 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## MAX8655 Evaluation Kit
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                         |
-|--------------------|-------|-------------------------------------------------------------------------------------|
-| D1                 |     1 | SMD Schottky diode Central Semi CM0SH-3 BK                                          |
-| JP1, JP3, JP9      |     3 | Terminal blocks, 5mm On Shore EDZ500/2DS Digi-Key ED1975-ND                         |
-| JP2, JP5, JP6, JP7 |     4 | 2-pin headers, 0.1in                                                                |
-| JP4                |     1 | 4-pin header, 0.1in                                                                 |
-| JP8, JP10          |     2 | 3-pin headers, 0.1in                                                                |
-| L1                 |     1 | 0.56µH, 1.8m Ω , 27.5A inductor (11.5mm x 10.3mm x 4mm) Vishay IHLP-4040DZ-ERR56M01 |
-| R2, R17            |     2 | 0 Ω ±1% resistors (0402), lead-free                                                 |
-| R3                 |     1 | 3.3 Ω ±1% resistor (1206), lead-free                                                |
-| R4                 |     1 | 681 Ω ±1% resistor (0402), lead-free                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | SMD Schottky diode Central Semi CM0SH-3 BK |
+| JP1, JP3, JP9 | 3 | Terminal blocks, 5mm On Shore EDZ500/2DS Digi-Key ED1975-ND |
+| JP2, JP5, JP6, JP7 | 4 | 2-pin headers, 0.1in |
+| JP4 | 1 | 4-pin header, 0.1in |
+| JP8, JP10 | 2 | 3-pin headers, 0.1in |
+| L1 | 1 | 0.56µH, 1.8m Ω , 27.5A inductor (11.5mm x 10.3mm x 4mm) Vishay IHLP-4040DZ-ERR56M01 |
+| R2, R17 | 2 | 0 Ω ±1% resistors (0402), lead-free |
+| R3 | 1 | 3.3 Ω ±1% resistor (1206), lead-free |
+| R4 | 1 | 681 Ω ±1% resistor (0402), lead-free |
 
-| DESIGNATION                        |   QTY | DESCRIPTION                                                                  |
-|------------------------------------|-------|------------------------------------------------------------------------------|
-| C201, C202, C203, C205, C206, C207 |     0 | 100nF ±10%, 50V X7R ceramic capacitors (0603), open Murata GRM188R71H104KA93 |
-| C204                               |     0 | 1µF ±10%, 10V X5R ceramic capacitor (0603), open Murata GRM188R61A105KA61    |
-| C208                               |     0 | 2.2µF ±10%, 10V X5R ceramic capacitor (0603), open Murata GRM188R61A225KE34  |
-| C209                               |     0 | Ceramic capacitor, open                                                      |
-| C210                               |     0 | 0.47µF ±10%, 10V X5R ceramic capacitor (0603), open Murata GRM188R61A474KA61 |
-| JP201                              |     0 | 4-pin header, open                                                           |
-| JP202, JP203, JP204                |     0 | 3-pin headers, open                                                          |
-| R19                                |     0 | 100k Ω ±1% resistor, open (0402)                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C201, C202, C203, C205, C206, C207 | 0 | 100nF ±10%, 50V X7R ceramic capacitors (0603), open Murata GRM188R71H104KA93 |
+| C204 | 0 | 1µF ±10%, 10V X5R ceramic capacitor (0603), open Murata GRM188R61A105KA61 |
+| C208 | 0 | 2.2µF ±10%, 10V X5R ceramic capacitor (0603), open Murata GRM188R61A225KE34 |
+| C209 | 0 | Ceramic capacitor, open |
+| C210 | 0 | 0.47µF ±10%, 10V X5R ceramic capacitor (0603), open Murata GRM188R61A474KA61 |
+| JP201 | 0 | 4-pin header, open |
+| JP202, JP203, JP204 | 0 | 3-pin headers, open |
+| R19 | 0 | 100k Ω ±1% resistor, open (0402) |
 
 ## Component Lists (continued)
 
 ## MAX8655 Circuit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                    |
-|---------------|-------|----------------------------------------------------------------|
-| R5, R9, R14   |     0 | Not installed, resistors (0402)                                |
-| R6            |     1 | 357 Ω ±1% resistor (0402), lead-free                           |
-| R7            |     1 | 40.2k Ω ±1% resistor (0402), lead-free                         |
-| R8            |     1 | 2.87k Ω ±1% resistor (0402), lead-free                         |
-| R10           |     1 | 4.02k Ω ±1% resistor (0402), lead-free                         |
-| R11           |     1 | 80.6k Ω ±1% resistor (0402), lead-free                         |
-| R12, R35      |     2 | 100k Ω ±1% resistors (0402), lead-free                         |
-| R13           |     1 | 56.2k Ω ±1% resistor (0402), lead-free                         |
-| R15           |     1 | 41.2k Ω ±1% resistor (0402), lead-free                         |
-| R16           |     1 | 51.1k Ω ±1% resistor (0402), lead-free                         |
-| R18           |     1 | 10 Ω ±1% resistor (0402), lead-free                            |
-| U1            |     1 | Synchronous-PWM buck regulator (56 TQFN-EP*) Maxim MAX8655ETN+ |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R5, R9, R14 | 0 | Not installed, resistors (0402) |
+| R6 | 1 | 357 Ω ±1% resistor (0402), lead-free |
+| R7 | 1 | 40.2k Ω ±1% resistor (0402), lead-free |
+| R8 | 1 | 2.87k Ω ±1% resistor (0402), lead-free |
+| R10 | 1 | 4.02k Ω ±1% resistor (0402), lead-free |
+| R11 | 1 | 80.6k Ω ±1% resistor (0402), lead-free |
+| R12, R35 | 2 | 100k Ω ±1% resistors (0402), lead-free |
+| R13 | 1 | 56.2k Ω ±1% resistor (0402), lead-free |
+| R15 | 1 | 41.2k Ω ±1% resistor (0402), lead-free |
+| R16 | 1 | 51.1k Ω ±1% resistor (0402), lead-free |
+| R18 | 1 | 10 Ω ±1% resistor (0402), lead-free |
+| U1 | 1 | Synchronous-PWM buck regulator (56 TQFN-EP*) Maxim MAX8655ETN+ |
 
 *EP = Exposed pad.
 
 ## MAX8688 Circuit-Not Installed
 
-| DESIGNATION                        |   QTY | DESCRIPTION                                          |
-|------------------------------------|-------|------------------------------------------------------|
-| R201, R204, R206, R208, R209, R214 |     0 | Resistors, open (0402)                               |
-| R202                               |     0 | 0 Ω resistor (0603)                                  |
-| R203                               |     0 | 1k Ω ±1% resistor (0402), open                       |
-| R205, R207, R210                   |     0 | 33k Ω ±1% resistors (0402), open                     |
-| R211                               |     0 | 300 Ω ±5% resistor (0603), open                      |
-| R212                               |     0 | 499 Ω ±1% resistor (0603)                            |
-| R213                               |     0 | 100k Ω ±1% resistor (0603), open                     |
-| R215                               |     0 | 10k Ω ±1% resistor (0402), open                      |
-| R216, R217                         |     0 | 100 Ω ±1% resistors (0402), open                     |
-| U201                               |     0 | Digital power-supply controller, open Maxim MAX8688+ |
-| U202                               |     0 | AT24C01A-10TSU-1.8, open                             |
-| U203                               |     0 | Voltage regulator (SOT-223) NS LM317EMP              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R201, R204, R206, R208, R209, R214 | 0 | Resistors, open (0402) |
+| R202 | 0 | 0 Ω resistor (0603) |
+| R203 | 0 | 1k Ω ±1% resistor (0402), open |
+| R205, R207, R210 | 0 | 33k Ω ±1% resistors (0402), open |
+| R211 | 0 | 300 Ω ±5% resistor (0603), open |
+| R212 | 0 | 499 Ω ±1% resistor (0603) |
+| R213 | 0 | 100k Ω ±1% resistor (0603), open |
+| R215 | 0 | 10k Ω ±1% resistor (0402), open |
+| R216, R217 | 0 | 100 Ω ±1% resistors (0402), open |
+| U201 | 0 | Digital power-supply controller, open Maxim MAX8688+ |
+| U202 | 0 | AT24C01A-10TSU-1.8, open |
+| U203 | 0 | Voltage regulator (SOT-223) NS LM317EMP |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Central Semiconductor                  | 631-435-1110 | www.centralsemi.com         |
-| Digi-Key Corp.                         | 800-344-4539 | www.digikey.com             |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| Digi-Key Corp. | 800-344-4539 | www.digikey.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX8655 when contacting these component suppliers.
 

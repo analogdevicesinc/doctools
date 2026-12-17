@@ -29,20 +29,20 @@ Smart Power Selector is a trademark of Maxim Integrated Products, Inc.
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8819AEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                                                     |
-|------------------|-------|-----------------------------------------------------------------------------------------------------------------|
-| C1               |     1 | 4.7µF ±10%, 10V X5R ceramic capacitor (0805) Murata GRM21BR61A475K TDK C2012X5R1A475K Taiyo Yuden LMK212BJ475MG |
-| C2               |     0 | Not installed, capacitor (0603)                                                                                 |
-| C3               |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K                                                 |
-| C4, C14          |     2 | 0.022µF ±10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A223K or TDK C1005X5R1E223K                     |
-| C5, C8, C10, C11 |     4 | 10µF ±10%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR61A106K TDK C2012X5R0J106M                          |
-| C6, C7           |     2 | 4.7µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R61A475K TDK C1608X5R0J475M                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 4.7µF ±10%, 10V X5R ceramic capacitor (0805) Murata GRM21BR61A475K TDK C2012X5R1A475K Taiyo Yuden LMK212BJ475MG |
+| C2 | 0 | Not installed, capacitor (0603) |
+| C3 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K |
+| C4, C14 | 2 | 0.022µF ±10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A223K or TDK C1005X5R1E223K |
+| C5, C8, C10, C11 | 4 | 10µF ±10%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR61A106K TDK C2012X5R0J106M |
+| C6, C7 | 2 | 4.7µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R61A475K TDK C1608X5R0J475M |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 
@@ -54,53 +54,53 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component List (continued)
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                                                    |
-|----------------|-------|----------------------------------------------------------------------------------------------------------------|
-| C9             |     1 | 2.2µF ±10%, 6.3V X5R ceramic capacitor TDK C1608X5R0J225K                                                      |
-| C12, C13, C15  |     3 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K or equivalent Murata GRM155R61A104K           |
-| C16, C17       |     2 | 1µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61C105K TDK C1608X5R1C105K Taiyo Yuden EMK107BJ105KA |
-| D1-D6          |     6 | White LEDs Nichia NSCW215T                                                                                     |
-| D7             |     1 | 500mA, 30V Schottky diode (SOD-523) NXP PMEG3005EB                                                             |
-| J1             |     1 | 10-pin header, 1.25mm pitch, right- angle, surface-mount, lead-free Molex 53261-1071                           |
-| JU1, JU2, JU10 |     3 | 3-pin headers, 0.1in Sullins PEC36SAAN or equivalent (36-pin strip, cut to size as needed)                     |
-| JU3-JU9        |     7 | 2-pin headers, 0.1in Sullins PEC36SAAN or equivalent (36-pin strip, cut to size as needed)                     |
-| L1, L2, L3     |     3 | 4.7µH, 0.88A, 130m Ω inductors (3.2mm x 3mm x 1.2mm) TOKO1098AS-4R7M (DE2812C series)                          |
-| L4             |     1 | 10µH, 0.77A, 290m Ω inductor (3.2mm x 3mm x 1.2mm) TOKO1098AS-4R7M (DE2812C series)                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C9 | 1 | 2.2µF ±10%, 6.3V X5R ceramic capacitor TDK C1608X5R0J225K |
+| C12, C13, C15 | 3 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K or equivalent Murata GRM155R61A104K |
+| C16, C17 | 2 | 1µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61C105K TDK C1608X5R1C105K Taiyo Yuden EMK107BJ105KA |
+| D1-D6 | 6 | White LEDs Nichia NSCW215T |
+| D7 | 1 | 500mA, 30V Schottky diode (SOD-523) NXP PMEG3005EB |
+| J1 | 1 | 10-pin header, 1.25mm pitch, right- angle, surface-mount, lead-free Molex 53261-1071 |
+| JU1, JU2, JU10 | 3 | 3-pin headers, 0.1in Sullins PEC36SAAN or equivalent (36-pin strip, cut to size as needed) |
+| JU3-JU9 | 7 | 2-pin headers, 0.1in Sullins PEC36SAAN or equivalent (36-pin strip, cut to size as needed) |
+| L1, L2, L3 | 3 | 4.7µH, 0.88A, 130m Ω inductors (3.2mm x 3mm x 1.2mm) TOKO1098AS-4R7M (DE2812C series) |
+| L4 | 1 | 10µH, 0.77A, 290m Ω inductor (3.2mm x 3mm x 1.2mm) TOKO1098AS-4R7M (DE2812C series) |
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                                      |
-|-------------------|-------|----------------------------------------------------------------------------------|
-| R1                |     1 | 20 Ω ±1% resistor (0402)                                                         |
-| R2, R3, R5        |     3 | 15k Ω ±1% resistors (0402)                                                       |
-| R4                |     1 | 7.5k Ω ±1% resistor (0402)                                                       |
-| R6, R10           |     2 | 470k Ω ±1% resistors (0402)                                                      |
-| R7, R11           |     0 | Not installed, resistors (0402)                                                  |
-| R8                |     1 | 200k Ω ±1% resistor (0402)                                                       |
-| R9, R13, R15, R17 |     4 | 100k Ω ±1% resistors (0402)                                                      |
-| R12               |     1 | 80.6k Ω ±1% resistor (0402)                                                      |
-| R14               |     1 | 20k Ω ±1% resistor (0402)                                                        |
-| R18, R19          |     2 | 10k Ω ±1% resistors (0402)                                                       |
-| R20               |     1 | 221k Ω ±1% resistor (0402)                                                       |
-| R21, R22          |     2 | 1M Ω ±5% resistors (0402)                                                        |
-| S1                |     1 | Momentary pushbutton switch Panasonic EVQ-Q2K03W                                 |
-| U1                |     1 | Power-management IC (28 TQFN-EP*) Maxim MAX8819AETI+                             |
-| U2                |     1 | 74HC series monostable multivibrator Texas Instruments CD74HC123PW or equivalent |
-| U3                |     1 | LDO linear regulator (5 SOT23) Maxim MAX8875EUK25+                               |
-| -                 |     1 | PCB: MAX8819A Evaluation Kit+                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 20 Ω ±1% resistor (0402) |
+| R2, R3, R5 | 3 | 15k Ω ±1% resistors (0402) |
+| R4 | 1 | 7.5k Ω ±1% resistor (0402) |
+| R6, R10 | 2 | 470k Ω ±1% resistors (0402) |
+| R7, R11 | 0 | Not installed, resistors (0402) |
+| R8 | 1 | 200k Ω ±1% resistor (0402) |
+| R9, R13, R15, R17 | 4 | 100k Ω ±1% resistors (0402) |
+| R12 | 1 | 80.6k Ω ±1% resistor (0402) |
+| R14 | 1 | 20k Ω ±1% resistor (0402) |
+| R18, R19 | 2 | 10k Ω ±1% resistors (0402) |
+| R20 | 1 | 221k Ω ±1% resistor (0402) |
+| R21, R22 | 2 | 1M Ω ±5% resistors (0402) |
+| S1 | 1 | Momentary pushbutton switch Panasonic EVQ-Q2K03W |
+| U1 | 1 | Power-management IC (28 TQFN-EP*) Maxim MAX8819AETI+ |
+| U2 | 1 | 74HC series monostable multivibrator Texas Instruments CD74HC123PW or equivalent |
+| U3 | 1 | LDO linear regulator (5 SOT23) Maxim MAX8875EUK25+ |
+| - | 1 | PCB: MAX8819A Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Molex                                  | 800-768-6539 | www.molex.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Molex | 800-768-6539 | www.molex.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Nichia Corp.                           | 248-352-6575 | www.nichia.com              |
-| NXP Semiconductors                     | 408-474-8142 | www.nxp.com                 |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| Sullins Electronics Corp.              | 760-744-0125 | www.sullinselectronics.com  |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Texas Instruments Inc.                 | 972-644-5580 | www.ti.com                  |
-| TOKO America, Inc.                     | 847-297-0070 | www.tokoam.com              |
+| Nichia Corp. | 248-352-6575 | www.nichia.com |
+| NXP Semiconductors | 408-474-8142 | www.nxp.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Sullins Electronics Corp. | 760-744-0125 | www.sullinselectronics.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Texas Instruments Inc. | 972-644-5580 | www.ti.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note:
 
@@ -126,36 +126,36 @@ Preloaded power supply (Figure 2B)
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | NODE OR FUNCTION           | SHUNT POSITION   | LOGIC LEVEL   | FUNCTION                                                                                                          |
-|----------|----------------------------|------------------|---------------|-------------------------------------------------------------------------------------------------------------------|
-| JU1      | DLIM2                      | 1-2              | High          | If DLIM1 = high, then suspend If DLIM1 = low, then 475mA DC current limit                                         |
-| JU1      | DLIM2                      | 2-3*             | Low           | If DLIM1 = high, then 95mA DC current limit If DLIM1 = low, then 1000mA DC current limit                          |
-| JU2      | DLIM1                      | 1-2              | High          | If DLIM2 = high, then suspend If DLIM2 = low, then 95mA DC current limit                                          |
-| JU2      | DLIM1                      | 2-3*             | Low           | If DLIM2 = high, then 475mA DC current limit If DLIM2 = low, then 1000mA DC current limit                         |
-| JU3      | CEN                        | Open*            | -             | Battery charge disabled                                                                                           |
-| JU3      | CEN                        | Short            | -             | Battery charge enabled                                                                                            |
-| JU4      | EN123                      | Open             | -             | V1, V2, V3, and IC off, if VDC is invalid; otherwise V1, V2, V3, and IC are on.                                   |
-| JU4      | EN123                      | Short*           | -             | V1, V2, V3, and IC on                                                                                             |
-| JU5      | OVP4 (OUT4)                | Open             | -             | LED string disconnected from REG4. If REG4 is enabled, it enters its overvoltage protection mode and latches off. |
-| JU5      | OVP4 (OUT4)                | Short*           | -             | LED string connected to REG4 output                                                                               |
-| JU6      | CISET                      | Short*           | -             | For evaluating other charge currents, see the Evaluating Other Charge Currents section and Table 3.               |
-| JU7      | CISET                      | Short*           | -             | For evaluating other charge currents, see the Evaluating Other Charge Currents section and Table 3.               |
-| JU8      | CISET                      | Short*           | -             | For evaluating other charge currents, see the Evaluating Other Charge Currents section and Table 3.               |
-| JU9      | EN4                        | Open             | -             | Disconnects the pulse circuit from EN4                                                                            |
-| JU9      | EN4                        | Short*           | -             | Connects the pulse circuit to EN4                                                                                 |
-| JU10     | IN supply for U3 (MAX8875) | 1-2*             | High          | Enable the series pulse circuit                                                                                   |
-| JU10     | IN supply for U3 (MAX8875) | 2-3              | Low           | Disable the series pulse circuit                                                                                  |
+| JUMPER | NODE OR FUNCTION | SHUNT POSITION | LOGIC LEVEL | FUNCTION |
+| - | - | - | - | - |
+| JU1 | DLIM2 | 1-2 | High | If DLIM1 = high, then suspend If DLIM1 = low, then 475mA DC current limit |
+| JU1 | DLIM2 | 2-3* | Low | If DLIM1 = high, then 95mA DC current limit If DLIM1 = low, then 1000mA DC current limit |
+| JU2 | DLIM1 | 1-2 | High | If DLIM2 = high, then suspend If DLIM2 = low, then 95mA DC current limit |
+| JU2 | DLIM1 | 2-3* | Low | If DLIM2 = high, then 475mA DC current limit If DLIM2 = low, then 1000mA DC current limit |
+| JU3 | CEN | Open* | - | Battery charge disabled |
+| JU3 | CEN | Short | - | Battery charge enabled |
+| JU4 | EN123 | Open | - | V1, V2, V3, and IC off, if VDC is invalid; otherwise V1, V2, V3, and IC are on. |
+| JU4 | EN123 | Short* | - | V1, V2, V3, and IC on |
+| JU5 | OVP4 (OUT4) | Open | - | LED string disconnected from REG4. If REG4 is enabled, it enters its overvoltage protection mode and latches off. |
+| JU5 | OVP4 (OUT4) | Short* | - | LED string connected to REG4 output |
+| JU6 | CISET | Short* | - | For evaluating other charge currents, see the Evaluating Other Charge Currents section and Table 3. |
+| JU7 | CISET | Short* | - | For evaluating other charge currents, see the Evaluating Other Charge Currents section and Table 3. |
+| JU8 | CISET | Short* | - | For evaluating other charge currents, see the Evaluating Other Charge Currents section and Table 3. |
+| JU9 | EN4 | Open | - | Disconnects the pulse circuit from EN4 |
+| JU9 | EN4 | Short* | - | Connects the pulse circuit to EN4 |
+| JU10 | IN supply for U3 (MAX8875) | 1-2* | High | Enable the series pulse circuit |
+| JU10 | IN supply for U3 (MAX8875) | 2-3 | Low | Disable the series pulse circuit |
 
 *Default position.
 
 ## Table 2. Default Output Voltages and Maximum Load Currents
 
-|        | MAX8819A/MAX8819B   | MAX8819A/MAX8819B         | MAX8819C/MAX8819D   | MAX8819C/MAX8819D         |
-|--------|---------------------|---------------------------|---------------------|---------------------------|
+|  | MAX8819A/MAX8819B | MAX8819A/MAX8819B | MAX8819C/MAX8819D | MAX8819C/MAX8819D |
+| - | - | - | - | - |
 | OUTPUT | DEFAULT VOLTAGE (V) | MAXIMUM LOAD CURRENT (mA) | DEFAULT VOLTAGE (V) | MAXIMUM LOAD CURRENT (mA) |
-| V1     | 3                   | 400                       | 3                   | 550                       |
-| V2     | 1.8                 | 300                       | 1.8                 | 500                       |
-| V3     | 1.2                 | 300                       | 1.2                 | 500                       |
+| V1 | 3 | 400 | 3 | 550 |
+| V2 | 1.8 | 300 | 1.8 | 500 |
+| V3 | 1.2 | 300 | 1.2 | 500 |
 
 <!-- image -->
 
@@ -249,17 +249,17 @@ The PCB and components of the MAX8819A EV kit allow for operation with ambient t
 
 ## Table 3. Maximum Fast-Charge Current Settings
 
-| JU6                | JU7                | JU8                | MAXIMUM FAST-CHARGE CURRENT (mA)   |
-|--------------------|--------------------|--------------------|------------------------------------|
-| Short              | Short              | Short              | 1000                               |
-| Short              | Short              | Open               | 800                                |
-| Short              | Open               | Open               | 400                                |
-| Open               | Open               | Open               | 200                                |
-| ALTERNATE SETTINGS | ALTERNATE SETTINGS | ALTERNATE SETTINGS | ALTERNATE SETTINGS                 |
-| Open               | Open               | Short              | 400                                |
-| Open               | Short              | Open               | 600                                |
-| Open               | Short              | Short              | 800                                |
-| Short              | Open               | Short              | 600                                |
+| JU6 | JU7 | JU8 | MAXIMUM FAST-CHARGE CURRENT (mA) |
+| - | - | - | - |
+| Short | Short | Short | 1000 |
+| Short | Short | Open | 800 |
+| Short | Open | Open | 400 |
+| Open | Open | Open | 200 |
+| ALTERNATE SETTINGS | ALTERNATE SETTINGS | ALTERNATE SETTINGS | ALTERNATE SETTINGS |
+| Open | Open | Short | 400 |
+| Open | Short | Open | 600 |
+| Open | Short | Short | 800 |
+| Short | Open | Short | 600 |
 
 <!-- image -->
 

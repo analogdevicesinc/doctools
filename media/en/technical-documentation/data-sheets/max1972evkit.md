@@ -5,27 +5,27 @@ The MAX1972 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Selector Guide
 
-| PART       | POR DELAY TIME (TYP)   | RSI   | PFO   | FREQUENCY   |
-|------------|------------------------|-------|-------|-------------|
-| MAX1970EEE | 16.6ms                 | No    | Yes   | 1.4MHz      |
-| MAX1971EEE | 175ms                  | Yes   | No    | 0.7MHz      |
-| MAX1972EEE | 175ms                  | No    | Yes   | 1.4MHz      |
+| PART | POR DELAY TIME (TYP) | RSI | PFO | FREQUENCY |
+| - | - | - | - | - |
+| MAX1970EEE | 16.6ms | No | Yes | 1.4MHz |
+| MAX1971EEE | 175ms | Yes | No | 0.7MHz |
+| MAX1972EEE | 175ms | No | Yes | 1.4MHz |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | WEBSITE             |
-|-------------|--------------|---------------------|
-| Murata      | 770-436-1300 | www.murata.com      |
-| Sumida      | 847-956-0666 | www.sumida.com      |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata | 770-436-1300 | www.murata.com |
+| Sumida | 847-956-0666 | www.sumida.com |
 | Taiyo-Yuden | 408-573-4150 | www.taiyo-yuden.com |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C1            |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (1206) Taiyo-Yuden JMK316BJ106ML  |
-| C2, C3        |     2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Taiyo-Yuden EMK107BJ104KA |
-| C4, C7        |     2 | 620pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM39X7R621K050AD  |
-| C5, C6        |     2 | 10µF ±20%, 4V X5R ceramic capacitors (0805) Taiyo-Yuden AMK212BJ106MG   |
-| JU1, JU2, JU3 |     3 | 3-pin headers                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (1206) Taiyo-Yuden JMK316BJ106ML |
+| C2, C3 | 2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Taiyo-Yuden EMK107BJ104KA |
+| C4, C7 | 2 | 620pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM39X7R621K050AD |
+| C5, C6 | 2 | 10µF ±20%, 4V X5R ceramic capacitors (0805) Taiyo-Yuden AMK212BJ106MG |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
 
 ## MAXI
 
@@ -50,27 +50,27 @@ The MAX1972 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Ordering Information
 
-| PART         | TEMP RANGE     | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX1972EVKIT | -40°C to +85°C | 16 QSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1972EVKIT | -40°C to +85°C | 16 QSOP |
 
 Note: To evaluate the MAX1970 or MAX1971, request free samples of these parts with the MAX1972EVKIT.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| L1, L2        |     2 | 4.7µH ± 30% , 0.9A, 80m Ω i nd uctor s S um i d a C D RH 3D 16- 4R7 |
-| R1            |     1 | 10 Ω ±5% resistor (0603)                                            |
-| R2, R3        |     2 | 100k Ω ±5% resistors (0603)                                         |
-| R4            |     1 | 82k Ω ±5% resistor (0603)                                           |
-| R5, R8        |     2 | 0 Ω resistors (0603)                                                |
-| R6, R9, R10   |     0 | Not installed                                                       |
-| R7            |     1 | 39k Ω ±5% resistor (0603)                                           |
-| U1            |     1 | MAX1972EEE (16-pin QSOP)                                            |
-| None          |     3 | Shunts                                                              |
-| None          |     1 | MAX1972EVKIT PC board                                               |
-| None          |     1 | MAX1970/MAX1971/MAX1972 data sheet                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1, L2 | 2 | 4.7µH ± 30% , 0.9A, 80m Ω i nd uctor s S um i d a C D RH 3D 16- 4R7 |
+| R1 | 1 | 10 Ω ±5% resistor (0603) |
+| R2, R3 | 2 | 100k Ω ±5% resistors (0603) |
+| R4 | 1 | 82k Ω ±5% resistor (0603) |
+| R5, R8 | 2 | 0 Ω resistors (0603) |
+| R6, R9, R10 | 0 | Not installed |
+| R7 | 1 | 39k Ω ±5% resistor (0603) |
+| U1 | 1 | MAX1972EEE (16-pin QSOP) |
+| None | 3 | Shunts |
+| None | 1 | MAX1972EVKIT PC board |
+| None | 1 | MAX1970/MAX1971/MAX1972 data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -108,26 +108,26 @@ The installed compensation resistors (R4 and R7) are selected for VOUT1 = 3.3V a
 
 ## Table 1. JU2 Functions
 
-| SHUNT LOCATION   | FBSEL1 PIN    | OUT1                    |
-|------------------|---------------|-------------------------|
-| 1, 2             | V CC          | 3.3V                    |
-| 2, 3             | GND           | 1.8V                    |
-| None             | Not Connected | Adjustable 0.8V to V IN |
+| SHUNT LOCATION | FBSEL1 PIN | OUT1 |
+| - | - | - |
+| 1, 2 | V CC | 3.3V |
+| 2, 3 | GND | 1.8V |
+| None | Not Connected | Adjustable 0.8V to V IN |
 
 ## Table 2. JU3 Functions
 
-| SHUNT LOCATION   | FBSEL2 PIN    | OUT2                    |
-|------------------|---------------|-------------------------|
-| 1, 2             | V CC          | 2.5V                    |
-| 2, 3             | GND           | 1.5V                    |
-| None             | Not Connected | Adjustable 1.2V to V IN |
+| SHUNT LOCATION | FBSEL2 PIN | OUT2 |
+| - | - | - |
+| 1, 2 | V CC | 2.5V |
+| 2, 3 | GND | 1.5V |
+| None | Not Connected | Adjustable 1.2V to V IN |
 
 ## Table 3. JU1 Functions
 
-| SHUNT LOCATION   | FBSEL3 PIN   | OUT3     |
-|------------------|--------------|----------|
-| 1, 2             | V CC         | Enabled  |
-| 2, 3             | GND          | Shutdown |
+| SHUNT LOCATION | FBSEL3 PIN | OUT3 |
+| - | - | - |
+| 1, 2 | V CC | Enabled |
+| 2, 3 | GND | Shutdown |
 
 ## Adjusting the Output Voltage
 

@@ -44,8 +44,8 @@ Windows is a registered trademark and registered service mark of Microsoft Corpo
 
 ## MAX30001G EV kit Files
 
-| FILE                | DECRIPTION     |
-|---------------------|----------------|
+| FILE | DECRIPTION |
+| - | - |
 | MAX30001G EVKit.exe | PC GUI Program |
 
 ## Quick Start
@@ -277,28 +277,28 @@ The  EV  kit  utilizes  the  MAX32630FTHR  Cortex-M4F Microcontroller  for  Wear
 
 ## Table 1. Description Of Jumpers
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                         |
-|----------|------------------|-------------------------------------------------------------------------------------|
-| J_ECGN   | 1-2*             | Connects ECGN on the IC to C_ECGN on the EV kit.                                    |
-| J_ECGP   | 1-2*             | Connects ECGP on the IC to C_ECGP on the EV kit.                                    |
-| EN_BN    | 1-2              | Connects ECGN to BIN.                                                               |
-| EP_BP    | 1-2              | Connects ECGP to BIP.                                                               |
-| EN_UNBAL | 1-2*             | Bypasses the ECG electrode unbalance on ECGN.                                       |
-| EP_UNBAL | 1-2*             | Bypasses the ECG electrode unbalance on ECGP.                                       |
-| EP_EN    | 1-2              | Short ECGP to ECGN.                                                                 |
-| J_BIN    | 1-2*             | Connects BIN on the IC to C_BIN on the EV kit.                                      |
-| J_BIP    | 1-2*             | Connects BIN on the IC to C_BIN on the EV kit.                                      |
-| RN       | 1-2              | Connects one end of R28 to BIN.                                                     |
-| RP       | 1-2              | Connects one end of R28 to BIP.                                                     |
-| DN_BN    | 1-2*             | Connects DRVN to BIN.                                                               |
-| DP_BP    | 1-2*             | Connects DRVP to BIP.                                                               |
-| BP_BN    | 1-2              | Short BIP to BIN.                                                                   |
-| J_DRVN   | 1-2*             | Connects DRVN on the IC to C_DRVN on the EV kit.                                    |
-| J_DRVP   | 1-2*             | Connects DRVP on the IC to C_DRVP on the EV kit.                                    |
-| BB_SEL   | 1-2*             | Use VCM as the body bias.                                                           |
-| BB_SEL   | 2-3              | Use an adjustable voltage from 0V to OVDD as the body bias. Adjust voltage with R7. |
-| J_RBIAS  | 1-2*             | Connect an external 324kΩ resistor to RBIAS.                                        |
-| BUFF1_IN | 1-2              | Input to second buffer of U4.                                                       |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J_ECGN | 1-2* | Connects ECGN on the IC to C_ECGN on the EV kit. |
+| J_ECGP | 1-2* | Connects ECGP on the IC to C_ECGP on the EV kit. |
+| EN_BN | 1-2 | Connects ECGN to BIN. |
+| EP_BP | 1-2 | Connects ECGP to BIP. |
+| EN_UNBAL | 1-2* | Bypasses the ECG electrode unbalance on ECGN. |
+| EP_UNBAL | 1-2* | Bypasses the ECG electrode unbalance on ECGP. |
+| EP_EN | 1-2 | Short ECGP to ECGN. |
+| J_BIN | 1-2* | Connects BIN on the IC to C_BIN on the EV kit. |
+| J_BIP | 1-2* | Connects BIN on the IC to C_BIN on the EV kit. |
+| RN | 1-2 | Connects one end of R28 to BIN. |
+| RP | 1-2 | Connects one end of R28 to BIP. |
+| DN_BN | 1-2* | Connects DRVN to BIN. |
+| DP_BP | 1-2* | Connects DRVP to BIP. |
+| BP_BN | 1-2 | Short BIP to BIN. |
+| J_DRVN | 1-2* | Connects DRVN on the IC to C_DRVN on the EV kit. |
+| J_DRVP | 1-2* | Connects DRVP on the IC to C_DRVP on the EV kit. |
+| BB_SEL | 1-2* | Use VCM as the body bias. |
+| BB_SEL | 2-3 | Use an adjustable voltage from 0V to OVDD as the body bias. Adjust voltage with R7. |
+| J_RBIAS | 1-2* | Connect an external 324kΩ resistor to RBIAS. |
+| BUFF1_IN | 1-2 | Input to second buffer of U4. |
 
 directly from a Li+ battery. If an SD card is present in the MAX32630FTHR,  register  settings  and  measurement configurations can be saved through the GUI. When the EV kit operates without a host PC, pressing SW2 on the MAX32630FTHR  initiates  the  measurement  and  saves log files to the SD card. Logging is stopped by pressing SW2 a second time.
 
@@ -308,30 +308,30 @@ Note: Ball  C2  on  the  MAX30001G  is  called N.C. and should not  be  connecte
 
 ## Table 1. Description Of Jumpers (continued)
 
-| JUMPER     | SHUNT POSITION   | DESCRIPTION                                                         |
-|------------|------------------|---------------------------------------------------------------------|
-| 1V8        | 1-2              | Supply 1.8V to J_AVDD and J_DVDD from the MAX32630FTHR.             |
-| 1V8        | 2-3*             | Supply an adjustable voltage to J_AVDD and J_DVDD from an LDO (U2). |
-| 3V3        | 1-2              | Supply 3.3V to J_OVDD and OVDDX from the MAX32630FTHR.              |
-| 3V3        | 2-3*             | Supply an adjustable voltage to J_OVDD and OVDDX from an LDO (U3).  |
-| J_AVDD     | 1-2*             | Connect AVDD to pin 2 of jumper 1V8.                                |
-| J_DVDD     | 1-2*             | Connect DVDD to pin 2 of Jumper 1V8.                                |
-| J_OVDD     | 1-2*             | Connect OVDD to pin 2 of jumper 3V3.                                |
-| XTL_PWR    | 1-2*             | Power the onboard crystal from OVDDX.                               |
-| ONBRD_FCLK | 1-2*             | Connect the onboard crystal to FCLK.                                |
-| GND1       | 1-2**            | Connect GND of the MAX32630FTHR to AGND1.                           |
-| GND2       | 1-2**            | Connect GND of the MAX32630FTHR to AGND2.                           |
-| J_EXT_PWR  | 1-2              | Connect an external supply to the 5V rail.                          |
-| J_EXT_PWR  | 2-3              | Do not use.                                                         |
-| J_SYS      | 1-2**            | Connect SYS on the MAX32630FTHR to the 5V rail.                     |
-| J_INTB     | 1-2**            | Connect INTB to the MAX32630FTHR.                                   |
-| J_INT2B    | 1-2**            | Connect INT2B to the MAX32630FTHR.                                  |
-| J_SDO      | 1-2**            | Connect SDO to MISO of the MAX32630FTHR.                            |
-| J_SDI      | 1-2**            | Connect SDI to MOSI of the MAX32630FTHR.                            |
-| J_SCLK     | 1-2**            | Connect SCLK to SCLK of the MAX32630FTHR.                           |
-| J_CSB      | 1-2**            | Connect CSB to the MAX32630FTHR.                                    |
-| P_UP       | 1-2              | Connect R8-11 to OVDDX.                                             |
-| P_DWN      | 1-2*             | Connect R15-17 to GND.                                              |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| 1V8 | 1-2 | Supply 1.8V to J_AVDD and J_DVDD from the MAX32630FTHR. |
+| 1V8 | 2-3* | Supply an adjustable voltage to J_AVDD and J_DVDD from an LDO (U2). |
+| 3V3 | 1-2 | Supply 3.3V to J_OVDD and OVDDX from the MAX32630FTHR. |
+| 3V3 | 2-3* | Supply an adjustable voltage to J_OVDD and OVDDX from an LDO (U3). |
+| J_AVDD | 1-2* | Connect AVDD to pin 2 of jumper 1V8. |
+| J_DVDD | 1-2* | Connect DVDD to pin 2 of Jumper 1V8. |
+| J_OVDD | 1-2* | Connect OVDD to pin 2 of jumper 3V3. |
+| XTL_PWR | 1-2* | Power the onboard crystal from OVDDX. |
+| ONBRD_FCLK | 1-2* | Connect the onboard crystal to FCLK. |
+| GND1 | 1-2** | Connect GND of the MAX32630FTHR to AGND1. |
+| GND2 | 1-2** | Connect GND of the MAX32630FTHR to AGND2. |
+| J_EXT_PWR | 1-2 | Connect an external supply to the 5V rail. |
+| J_EXT_PWR | 2-3 | Do not use. |
+| J_SYS | 1-2** | Connect SYS on the MAX32630FTHR to the 5V rail. |
+| J_INTB | 1-2** | Connect INTB to the MAX32630FTHR. |
+| J_INT2B | 1-2** | Connect INT2B to the MAX32630FTHR. |
+| J_SDO | 1-2** | Connect SDO to MISO of the MAX32630FTHR. |
+| J_SDI | 1-2** | Connect SDI to MOSI of the MAX32630FTHR. |
+| J_SCLK | 1-2** | Connect SCLK to SCLK of the MAX32630FTHR. |
+| J_CSB | 1-2** | Connect CSB to the MAX32630FTHR. |
+| P_UP | 1-2 | Connect R8-11 to OVDDX. |
+| P_DWN | 1-2* | Connect R15-17 to GND. |
 
 │
 
@@ -393,78 +393,78 @@ Figure 19. Configuring the EV Kit to measure GSR.
 
 ## Component Suppliers
 
-| SUPPLIER                    | WEBSITE             |
-|-----------------------------|---------------------|
-| Bourns                      | www.bourns.com      |
-| Epson                       | www.epson.com       |
-| Kemet                       | www.kemet.com       |
-| Keystone                    | www.keyelco.com     |
-| Lite-On Electronics         | us.liteon.com       |
-| Analog Devices              | www.analog.com      |
-| Murata                      | www.murata.com      |
-| Panasonic                   | www.panasonic.com   |
-| Plastics One                | www.plasticsone.com |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Bourns | www.bourns.com |
+| Epson | www.epson.com |
+| Kemet | www.kemet.com |
+| Keystone | www.keyelco.com |
+| Lite-On Electronics | us.liteon.com |
+| Analog Devices | www.analog.com |
+| Murata | www.murata.com |
+| Panasonic | www.panasonic.com |
+| Plastics One | www.plasticsone.com |
 | Sullins Connector Solutions | www.sullinscorp.com |
-| Susuma                      | www.susuma-usa.com  |
-| Taiyo Yuden                 | www.t-yuden.com     |
-| TDK                         | www.global.tdk.com  |
-| TE Connectivity             | www.te.com          |
-| Vishay Dale                 | www.vishay.com      |
+| Susuma | www.susuma-usa.com |
+| Taiyo Yuden | www.t-yuden.com |
+| TDK | www.global.tdk.com |
+| TE Connectivity | www.te.com |
+| Vishay Dale | www.vishay.com |
 
 Note: Indicate that you are using the MAX30001G EV kit when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX30001GEVKIT# | EV kit |
 
 Evaluates: MAX30001G
 
 ## MAX30001G\_EVSYS\_EVKIT Bill of Materials
 
-|   ITEM | REF_DES                                                                                                                                                                                          | DNI/DNP   |   QTY | MFG PART #                        | MANUFACTURER              | VALUE          | DESCRIPTION                                                                                                                                         |
-|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|-------|-----------------------------------|---------------------------|----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1 | 1V8, 3V3, BB_SEL, GND1, GND2, J_CSB, J_EXT_PWR, J_INT2B, J_INTB, J_SCLK, J_SDI, J_SDO, J_SYS                                                                                                     | -         |    13 | PCC03SAAN                         | SULLINS                   | PCC03SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC                                                            |
-|      2 | AGND, AGND1-AGND4, AOUT, BB, BIN, BIP, BUFF1_OUT, CSB, DRVN, DRVP, ECGN, ECGP, FCLK, FTHR_GND, INT2B, INTB, RBIAS, SCLK, SDI, SDO, VBG, VCM, VREF                                                | -         |    26 | 5011                              | KEYSTONE                  | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                             |
-|      3 | AVDD, DVDD, EXT_PWR, OVDD                                                                                                                                                                        | -         |     4 | 5010                              | KEYSTONE                  | N/A            | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE;                                                                                                  |
-|      4 | BP_BN, BUFF1_IN, DN_BN, DP_BP, EN_BN, EN_UNBAL, EP_BP, EP_EN, EP_UNBAL, J_AVDD, J_BIN, J_BIP, J_DRVN, J_DRVP, J_DVDD, J_ECGN, J_ECGP, J_OVDD, J_RBIAS, ONBRD_FCLK, P_DOWN, P_UP, RN, RP, XTL_PWR | -         |    25 | 5-146280-2                        | TE CONNECTIVITY           | 5-146280-2     | CONNECTOR; MALE; THROUGH HOLE; HEADER ASSEMBLY; MOD II; BREAKWAY; SINGLE ROW; HIGH TEMPERATURE; VERTICAL W/ 0.025 SQ POST; 0.100 C; STRAIGHT; 2PINS |
-|      5 | C1, C2                                                                                                                                                                                           | -         |     2 | C0805C473J3GACTU                  | KEMET                     | 0.047UF        | CAP; SMT (0805); 0.047UF; 5%; 25V; C0G; CERAMIC                                                                                                     |
-|      6 | C3, C30                                                                                                                                                                                          | -         |     2 | C0805C224J3RAC                    | KEMET                     | 0.22UF         | CAP; SMT (0805); 0.22UF; 5%; 25V; X7R; CERAMIC                                                                                                      |
-|      7 | C4                                                                                                                                                                                               | -         |     1 | UMK107AB7105KA; CC0603KRX7R9BB105 | TAIYO YUDEN;YAGEO         | 1UF            | CAP; SMT (0603); 1UF; 10%; 50V; X7R; CERAMIC                                                                                                        |
-|      8 | C5-C7, C16-C21, C23                                                                                                                                                                              | -         |    10 | GRM188R61E106MA73                 | MURATA                    | 10UF           | CAPACITOR; SMT (0603); CERAMIC; 10UF; 25V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R; GRM SERIES; MURATA;                                            |
-|      9 | C9, C10, C14, C15                                                                                                                                                                                | -         |     4 | C3216X7R1H335M160AC               | TDK                       | 3.3UF          | CAP; SMT (1206); 3.3UF; 20%; 50V; X7R; CERAMIC;                                                                                                     |
-|     10 | C11-C13, C22                                                                                                                                                                                     | -         |     4 | C1608X7R1E104K080AA               | TDK                       | 0.1UF          | CAPACITOR; SMT (0603); CERAMIC; 0.1UF; 25V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R;                                              |
-|     11 | C27, C31                                                                                                                                                                                         | -         |     2 | KRM31KR72A225KH01                 | MURATA                    | 2.2UF          | CAP; SMT (1206); 2.2UF; 10%; 100V; X7R; CERAMIC                                                                                                     |
-|     12 | C32                                                                                                                                                                                              | -         |     1 | C0603C102J5GAC; 06035A102JAT2A    | KEMET;AVX                 | 1000PF         | CAP; SMT (0603); 1000PF; 5%; 50V; C0G; CERAMIC;                                                                                                     |
-|     13 | C_BB, C_BIN, C_BIP, C_DRVN, C_DRVP, C_ECGN, C_ECGP                                                                                                                                               | -         |     7 | 41828-50                          | PLASTICS ONE              | 41828-50       | CONNECTOR; FEMALE; THROUGH HOLE; JACK; PCB; 1.5MM; TOUCHPROOF WAVE SOLDER VERSION WITH STAMPING; RIGHT ANGLE; 3PINS                                 |
-|     14 | D1                                                                                                                                                                                               | -         |     1 | LTST-C194KGKT                     | LITE-ON ELECTRONICS INC   | LTST-C194KGKT  | DIODE; LED; SMD CHIP LED; WATER CLEAR LENS; AlInGaP GREEN; GREEN; SMT (0603); VF=2.1V; IF=0.02A                                                     |
-|     15 | J8                                                                                                                                                                                               | -         |     1 | PPPC161LFBN-RC                    | SULLINS ELECTRONICS CORP. | PPPC161LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; LFB SERIES; 2.54MM CONTACT CENTER; STRAIGHT; 16PINS                                                                |
-|     16 | J9                                                                                                                                                                                               | -         |     1 | PPPC121LFBN-RC                    | SULLINS ELECTRONICS CORP  | PPPC121LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; HEADER FEMALE; STRAIGHT; 12PINS                                                                                    |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | 1V8, 3V3, BB_SEL, GND1, GND2, J_CSB, J_EXT_PWR, J_INT2B, J_INTB, J_SCLK, J_SDI, J_SDO, J_SYS | - | 13 | PCC03SAAN | SULLINS | PCC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC |
+| 2 | AGND, AGND1-AGND4, AOUT, BB, BIN, BIP, BUFF1_OUT, CSB, DRVN, DRVP, ECGN, ECGP, FCLK, FTHR_GND, INT2B, INTB, RBIAS, SCLK, SDI, SDO, VBG, VCM, VREF | - | 26 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 3 | AVDD, DVDD, EXT_PWR, OVDD | - | 4 | 5010 | KEYSTONE | N/A | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; |
+| 4 | BP_BN, BUFF1_IN, DN_BN, DP_BP, EN_BN, EN_UNBAL, EP_BP, EP_EN, EP_UNBAL, J_AVDD, J_BIN, J_BIP, J_DRVN, J_DRVP, J_DVDD, J_ECGN, J_ECGP, J_OVDD, J_RBIAS, ONBRD_FCLK, P_DOWN, P_UP, RN, RP, XTL_PWR | - | 25 | 5-146280-2 | TE CONNECTIVITY | 5-146280-2 | CONNECTOR; MALE; THROUGH HOLE; HEADER ASSEMBLY; MOD II; BREAKWAY; SINGLE ROW; HIGH TEMPERATURE; VERTICAL W/ 0.025 SQ POST; 0.100 C; STRAIGHT; 2PINS |
+| 5 | C1, C2 | - | 2 | C0805C473J3GACTU | KEMET | 0.047UF | CAP; SMT (0805); 0.047UF; 5%; 25V; C0G; CERAMIC |
+| 6 | C3, C30 | - | 2 | C0805C224J3RAC | KEMET | 0.22UF | CAP; SMT (0805); 0.22UF; 5%; 25V; X7R; CERAMIC |
+| 7 | C4 | - | 1 | UMK107AB7105KA; CC0603KRX7R9BB105 | TAIYO YUDEN;YAGEO | 1UF | CAP; SMT (0603); 1UF; 10%; 50V; X7R; CERAMIC |
+| 8 | C5-C7, C16-C21, C23 | - | 10 | GRM188R61E106MA73 | MURATA | 10UF | CAPACITOR; SMT (0603); CERAMIC; 10UF; 25V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R; GRM SERIES; MURATA; |
+| 9 | C9, C10, C14, C15 | - | 4 | C3216X7R1H335M160AC | TDK | 3.3UF | CAP; SMT (1206); 3.3UF; 20%; 50V; X7R; CERAMIC; |
+| 10 | C11-C13, C22 | - | 4 | C1608X7R1E104K080AA | TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC; 0.1UF; 25V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R; |
+| 11 | C27, C31 | - | 2 | KRM31KR72A225KH01 | MURATA | 2.2UF | CAP; SMT (1206); 2.2UF; 10%; 100V; X7R; CERAMIC |
+| 12 | C32 | - | 1 | C0603C102J5GAC; 06035A102JAT2A | KEMET;AVX | 1000PF | CAP; SMT (0603); 1000PF; 5%; 50V; C0G; CERAMIC; |
+| 13 | C_BB, C_BIN, C_BIP, C_DRVN, C_DRVP, C_ECGN, C_ECGP | - | 7 | 41828-50 | PLASTICS ONE | 41828-50 | CONNECTOR; FEMALE; THROUGH HOLE; JACK; PCB; 1.5MM; TOUCHPROOF WAVE SOLDER VERSION WITH STAMPING; RIGHT ANGLE; 3PINS |
+| 14 | D1 | - | 1 | LTST-C194KGKT | LITE-ON ELECTRONICS INC | LTST-C194KGKT | DIODE; LED; SMD CHIP LED; WATER CLEAR LENS; AlInGaP GREEN; GREEN; SMT (0603); VF=2.1V; IF=0.02A |
+| 15 | J8 | - | 1 | PPPC161LFBN-RC | SULLINS ELECTRONICS CORP. | PPPC161LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; LFB SERIES; 2.54MM CONTACT CENTER; STRAIGHT; 16PINS |
+| 16 | J9 | - | 1 | PPPC121LFBN-RC | SULLINS ELECTRONICS CORP | PPPC121LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; HEADER FEMALE; STRAIGHT; 12PINS |
 
 ## MAX30001G\_EVSYS\_EVKIT Bill of Materials (continued)
 
-|   ITEM | REF_DES               | DNI/DNP   |   QTY | MFG PART #                                                                         | MANUFACTURER                                 | VALUE         | DESCRIPTION                                                                                                             |
-|--------|-----------------------|-----------|-------|------------------------------------------------------------------------------------|----------------------------------------------|---------------|-------------------------------------------------------------------------------------------------------------------------|
-|     17 | R1, R31               | -         |     2 | ERA-6ARW513                                                                        | PANASONIC                                    | 51K           | RES; SMT (0805); 51K; 0.05%; +/-10PPM/DEGC; 0.1250W                                                                     |
-|     18 | R2, R3                | -         |     2 | CRCW06031K00FK; ERJ-3EKF1001; CR0603AFX-1001ELF                                    | VISHAY; PANASONIC; BOURNS                    | 1K            | RES; SMT (0603); 1K; 1%; +/-100PPM/DEGC; 0.1000W                                                                        |
-|     19 | R4, R10               | -         |     2 | 3296Y-202LF                                                                        | BOURNS                                       | 2K            | RESISTOR; THROUGH HOLE-RADIAL LEAD; 3296Y SERIES; 2K OHM; 10%; 100PPM; 0.5W                                             |
-|     20 | R5, R6                | -         |     2 | CRCW06031K33FK                                                                     | VISHAY DALE                                  | 1.33K         | RES; SMT (0603); 1.33K; 1%; +/-100PPM/DEGC; 0.1000W                                                                     |
-|     21 | R7                    | -         |     1 | 3296Y-1-103LF                                                                      | BOURNS                                       | 10K           | RESISTOR; THROUGH-HOLE; 10K OHM; 10%; 100PPM; 0.5W; MOLDER CERAMIC OVER METAL FILM                                      |
-|     22 | R9, R11, R36          | -         |     3 | CRCW0603100KFK; RC0603FR-07100KL; RC0603FR-13100KL; ERJ-3EKF1003; AC0603FR-07100KL | VISHAY DALE; YAGEO;YAGEO; PANASONIC          | 100K          | RES; SMT (0603); 100K; 1%; +/-100PPM/DEGC; 0.1000W                                                                      |
-|     23 | R12                   | -         |     1 | RN73C1J324KB; 4-1879135-8                                                          | TE CONNECTIVITY; TE CONNECTIVITY             | 324K          | RES; SMT (0603); 324K; 0.10%; +/-10PPM/DEGC; 0.0630W                                                                    |
-|     24 | R13, R18, R19, R28    | -         |     4 | RG1608P-101-B; ERA-3YEB101; ERA-3AEB101                                            | SUSUMU CO LTD.; PANASONIC; PANASONIC         | 100           | RES; SMT (0603); 100; 0.10%; +/-25PPM/DEGC; 0.1000W                                                                     |
-|     25 | R14                   | -         |     1 | RG1608P-471-B                                                                      | SUSUMU CO LTD.                               | 470           | RES; SMT (0603); 470; 0.10%; +/-25PPM/DEGC; 0.1000W                                                                     |
-|     26 | R20, R25              | -         |     2 | ERA-3ARB103                                                                        | PANASONIC                                    | 10K           | RES; SMT (0603); 10K; 0.10%; +/-10PPM/DEGC; 0.1000W                                                                     |
-|     27 | R26, R27, R29, R30    | -         |     4 | CRCW06030000ZS; MCR03EZPJ000; ERJ-3GEY0R00; CR0603AJ/-000ELF                       | VISHAY; ROHM SEMICONDUCTOR; PANASONIC;BOURNS | 0             | RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W                                                                             |
-|     28 | U1                    | -         |     1 | MAX30001GCWV+                                                                      | ANALOG DEVICES                               | MAX30001GCWV+ | IC; AFEC; ULTRA-LOW-POWER; SINGLE-CHANNEL INTEGRATED BIOPOTENTIAL (ECG AND R-TO- R) AND BIOIMPEDANCE (BIOZ) AFE ; WLP30 |
-|     29 | U2                    | -         |     1 | MAX1806EUA18+                                                                      | ANALOG DEVICES                               | MAX1806EUA18+ | IC; VREG; LOW-VOLTAGE LINEAR REGULATOR; UMAX8-EP                                                                        |
-|     30 | U3                    | -         |     1 | MAX8512EXK+                                                                        | ANALOG DEVICES                               | MAX8512EXK    | IC, VREG, Ultra-Low-Noise, High PSRR, Adjustable Vout, SC70-5                                                           |
-|     31 | U4                    | -         |     1 | MAX44263AXA+                                                                       | ANALOG DEVICES                               | MAX44263AXA+  | IC; OPAMP; 1.8V; 15MHZ LOW-OFFSET; LOW-POWER; RAIL-TO-RAIL I/O DUAL OPERATIONAL AMPLIFIER; SC70-8;                      |
-|     32 | U5                    | -         |     1 | SG-3030-JF-32.768000KHZ-B                                                          | EPSON                                        | 32.768KHZ     | CRYSTAL; SMT; 32.768KHZ                                                                                                 |
-|     33 | PCB                   | -         |     1 | MAX30001EVSYS                                                                      | ANALOG DEVICES                               | PCB           | PCB:MAX30001EVSYS                                                                                                       |
-|     34 | R8, R15-R17           | DNP       |     0 | CRCW0603100KFK; RC0603FR-07100KL; RC0603FR-13100KL; ERJ-3EKF1003; AC0603FR-07100KL | VISHAY DALE; YAGEO;YAGEO; PANASONIC          | 100K          | RES; SMT (0603); 100K; 1%; +/-100PPM/DEGC; 0.1000W                                                                      |
-|     35 | C8, C24-C26, C28, C29 | DNP       |     0 | N/A                                                                                | N/A                                          | OPEN          | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                                                                                |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 17 | R1, R31 | - | 2 | ERA-6ARW513 | PANASONIC | 51K | RES; SMT (0805); 51K; 0.05%; +/-10PPM/DEGC; 0.1250W |
+| 18 | R2, R3 | - | 2 | CRCW06031K00FK; ERJ-3EKF1001; CR0603AFX-1001ELF | VISHAY; PANASONIC; BOURNS | 1K | RES; SMT (0603); 1K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 19 | R4, R10 | - | 2 | 3296Y-202LF | BOURNS | 2K | RESISTOR; THROUGH HOLE-RADIAL LEAD; 3296Y SERIES; 2K OHM; 10%; 100PPM; 0.5W |
+| 20 | R5, R6 | - | 2 | CRCW06031K33FK | VISHAY DALE | 1.33K | RES; SMT (0603); 1.33K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 21 | R7 | - | 1 | 3296Y-1-103LF | BOURNS | 10K | RESISTOR; THROUGH-HOLE; 10K OHM; 10%; 100PPM; 0.5W; MOLDER CERAMIC OVER METAL FILM |
+| 22 | R9, R11, R36 | - | 3 | CRCW0603100KFK; RC0603FR-07100KL; RC0603FR-13100KL; ERJ-3EKF1003; AC0603FR-07100KL | VISHAY DALE; YAGEO;YAGEO; PANASONIC | 100K | RES; SMT (0603); 100K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 23 | R12 | - | 1 | RN73C1J324KB; 4-1879135-8 | TE CONNECTIVITY; TE CONNECTIVITY | 324K | RES; SMT (0603); 324K; 0.10%; +/-10PPM/DEGC; 0.0630W |
+| 24 | R13, R18, R19, R28 | - | 4 | RG1608P-101-B; ERA-3YEB101; ERA-3AEB101 | SUSUMU CO LTD.; PANASONIC; PANASONIC | 100 | RES; SMT (0603); 100; 0.10%; +/-25PPM/DEGC; 0.1000W |
+| 25 | R14 | - | 1 | RG1608P-471-B | SUSUMU CO LTD. | 470 | RES; SMT (0603); 470; 0.10%; +/-25PPM/DEGC; 0.1000W |
+| 26 | R20, R25 | - | 2 | ERA-3ARB103 | PANASONIC | 10K | RES; SMT (0603); 10K; 0.10%; +/-10PPM/DEGC; 0.1000W |
+| 27 | R26, R27, R29, R30 | - | 4 | CRCW06030000ZS; MCR03EZPJ000; ERJ-3GEY0R00; CR0603AJ/-000ELF | VISHAY; ROHM SEMICONDUCTOR; PANASONIC;BOURNS | 0 | RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W |
+| 28 | U1 | - | 1 | MAX30001GCWV+ | ANALOG DEVICES | MAX30001GCWV+ | IC; AFEC; ULTRA-LOW-POWER; SINGLE-CHANNEL INTEGRATED BIOPOTENTIAL (ECG AND R-TO- R) AND BIOIMPEDANCE (BIOZ) AFE ; WLP30 |
+| 29 | U2 | - | 1 | MAX1806EUA18+ | ANALOG DEVICES | MAX1806EUA18+ | IC; VREG; LOW-VOLTAGE LINEAR REGULATOR; UMAX8-EP |
+| 30 | U3 | - | 1 | MAX8512EXK+ | ANALOG DEVICES | MAX8512EXK | IC, VREG, Ultra-Low-Noise, High PSRR, Adjustable Vout, SC70-5 |
+| 31 | U4 | - | 1 | MAX44263AXA+ | ANALOG DEVICES | MAX44263AXA+ | IC; OPAMP; 1.8V; 15MHZ LOW-OFFSET; LOW-POWER; RAIL-TO-RAIL I/O DUAL OPERATIONAL AMPLIFIER; SC70-8; |
+| 32 | U5 | - | 1 | SG-3030-JF-32.768000KHZ-B | EPSON | 32.768KHZ | CRYSTAL; SMT; 32.768KHZ |
+| 33 | PCB | - | 1 | MAX30001EVSYS | ANALOG DEVICES | PCB | PCB:MAX30001EVSYS |
+| 34 | R8, R15-R17 | DNP | 0 | CRCW0603100KFK; RC0603FR-07100KL; RC0603FR-13100KL; ERJ-3EKF1003; AC0603FR-07100KL | VISHAY DALE; YAGEO;YAGEO; PANASONIC | 100K | RES; SMT (0603); 100K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 35 | C8, C24-C26, C28, C29 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR |
 
 │
 
@@ -530,10 +530,10 @@ MAX30001G\_EVSYS\_EVKIT-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                             | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 11/21           | Initial Release                                                                                                                                                                                         | -               |
-|                 1 | 4 /24           | Added a note at the end of EV System contents. Added the latest Analog product page link to the Quick start section. Replaced 'Maxim' with 'Analog devices' in the Component Suppliers and BOM section. | 1, 2, 4, 23, 25 |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/21 | Initial Release | - |
+| 1 | 4 /24 | Added a note at the end of EV System contents. Added the latest Analog product page link to the Quick start section. Replaced 'Maxim' with 'Analog devices' in the Component Suppliers and BOM section. | 1, 2, 4, 23, 25 |
 
 <!-- image -->
 

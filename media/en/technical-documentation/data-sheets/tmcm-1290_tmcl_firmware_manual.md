@@ -45,59 +45,59 @@ Firmware Version V1.01 | Rev 0: 02/24
 
 ## Contents
 
-| . . . . . . . . . . . . . . . . . . . .                                               | . . . . . . . . . . . . . . . . . . . .                                                   | . . . . . . . . . . . . . . . . . . . .                                                   |       |
-|---------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|-------|
-| 1.1                                                                                   | StallGuard2 CoolStep .                                                                    | StallGuard2 CoolStep .                                                                    | 6     |
-| 1.2 1.3                                                                               | .                                                                                         | . . . .                                                                                   | 6     |
-|                                                                                       | . . . . . . . . . . . EightPoint Motion Controller .                                      | . . . .                                                                                   | 7     |
-|                                                                                       |                                                                                           |                                                                                           | 8     |
-| 2 First Steps with TMCL . . . . . . . . . . . . .                                     | 2 First Steps with TMCL . . . . . . . . . . . . .                                         | 2 First Steps with TMCL . . . . . . . . . . . . .                                         | 8     |
-| 2.1                                                                                   | Basic Setup .                                                                             | .                                                                                         |       |
-| 2.2                                                                                   | Using the TMCL Direct Mode . . . . . .                                                    | . .                                                                                       | 8     |
-| 2.3                                                                                   | Changing Axis Parameters . Testing with a Simple TMCL                                     | Changing Axis Parameters . Testing with a Simple TMCL                                     | 8 9   |
-| 2.4                                                                                   | . . . . Program . .                                                                       | . . . . Program . .                                                                       |       |
-| 3 TMCL and the TMCL-IDE -AnIntroduction 3.1 . . . . . . . . . . . . . . . . . . . . . | 3 TMCL and the TMCL-IDE -AnIntroduction 3.1 . . . . . . . . . . . . . . . . . . . . .     | 3 TMCL and the TMCL-IDE -AnIntroduction 3.1 . . . . . . . . . . . . . . . . . . . . .     |       |
-|                                                                                       |                                                                                           |                                                                                           | 11 11 |
-|                                                                                       | Binary Command Format . 3.1.1 Checksum Calculation Reply Format . . . . . . . . .         | . . . . .                                                                                 | 12    |
-| 3.2                                                                                   |                                                                                           | . . . . .                                                                                 | 13    |
-| 3.2.1                                                                                 |                                                                                           | .                                                                                         | 13 14 |
-| 3.3                                                                                   |                                                                                           | .                                                                                         |       |
-|                                                                                       | Status Codes . . . . . . . . . Standalone Applications . . . . . . . . .                  | Status Codes . . . . . . . . . Standalone Applications . . . . . . . . .                  | 15    |
-| 3.4 3.5                                                                               | TMCL Command Overview . . TMCL Commands by Subject                                        | TMCL Command Overview . . TMCL Commands by Subject                                        | 17    |
-|                                                                                       | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           |       |
-|                                                                                       | 3.5.1                                                                                     | Motion Commands                                                                           | 17    |
-|                                                                                       | 3.5.2                                                                                     | Parameter Commands . . . . . Branch Commands . . .                                        | 17    |
-|                                                                                       | 3.5.3 3.5.4                                                                               | . . . .                                                                                   | 18    |
-|                                                                                       |                                                                                           | I/O Port Commands . . . .                                                                 | 18    |
-|                                                                                       | 3.5.5                                                                                     | . . Calculation Commands . . .                                                            | 19    |
-|                                                                                       | 3.5.6                                                                                     | . Interrupt Processing Commands .                                                         | 19 21 |
-|                                                                                       | 3.5.7                                                                                     | New TMCL Commands .                                                                       | 23    |
-| 3.6                                                                                   | . . . . . . Detailed TMCL Command Descriptions . . ROR (Rotate Right) . . . . . . . . . . | . . . . . . Detailed TMCL Command Descriptions . . ROR (Rotate Right) . . . . . . . . . . | 23    |
-|                                                                                       | 3.6.1                                                                                     | ROL (Rotate Left) .                                                                       |       |
-|                                                                                       | 3.6.2                                                                                     | . . . . . . .                                                                             | 24    |
-|                                                                                       | 3.6.3                                                                                     | MST (Motor Stop) . . . .                                                                  | 25 26 |
-|                                                                                       | 3.6.4                                                                                     | . . . . MVP (Move to Position) . . . SAP (Set Axis Parameter)                             |       |
-|                                                                                       | 3.6.5                                                                                     | . . . GAP (Get Axis Parameter)                                                            | 29    |
-|                                                                                       | 3.6.6 3.6.7                                                                               | . . . . SGP (Set Global                                                                   | 30    |
-|                                                                                       |                                                                                           | Parameter) . GGP (Get Global                                                              | 31 33 |
-|                                                                                       | 3.6.8 3.6.9                                                                               | . Parameter) STGP (Store Global                                                           | 35    |
-|                                                                                       | 3.6.10                                                                                    | . Parameter)                                                                              |       |
-|                                                                                       |                                                                                           | RSGP (Restore Global Parameter) . . . .                                                   | 36 37 |
-|                                                                                       | 3.6.11 RFS (Reference Search) 3.6.12 SIO (Set Output) . . . . .                           | 3.6.11 RFS (Reference Search) 3.6.12 SIO (Set Output) . . . . .                           |       |
-| 3.6.13                                                                                | GIO (Get Input) . . . .                                                                   | GIO (Get Input) . . . .                                                                   | 39    |
-|                                                                                       |                                                                                           | . . . . .                                                                                 | 41    |
-| 3.6.14 3.6.15                                                                         | CALC (Calculate) . . . . . . .                                                            | . . . . .                                                                                 | 44    |
-|                                                                                       | COMP (Compare) JC (Jump                                                                   | . . . . .                                                                                 | 46    |
-| 3.6.16 3.6.17                                                                         | Conditional) . JA (Jump Always) . . .                                                     | . . . . .                                                                                 | 47 49 |
-|                                                                                       | CSUB (Call                                                                                | CSUB (Call                                                                                |       |
-| 3.6.18 3.6.19                                                                         | . Subroutine) .                                                                           | . Subroutine) .                                                                           | 50 51 |
-| 3.6.20                                                                                | . . . . . RSUB (Return from Subroutine) WAIT (Wait for an Event to Occur)                 | . . . . . RSUB (Return from Subroutine) WAIT (Wait for an Event to Occur)                 | 52    |
-|                                                                                       | . . . . . STOP (Stop TMCL Program Execution                                               | . . . . . STOP (Stop TMCL Program Execution                                               | 54    |
-| 3.6.21                                                                                | SCO (Set Coordinate) . . . . . . . GCO (Get Coordinate) . . . . . .                       | SCO (Set Coordinate) . . . . . . . GCO (Get Coordinate) . . . . . .                       |       |
-| 3.6.22                                                                                |                                                                                           |                                                                                           | 55    |
-| 3.6.23                                                                                |                                                                                           |                                                                                           | 56 58 |
-| 3.6.24 3.6.25                                                                         | CCO (Capture Coordinate) . . . . . . . . ACO (Accumulator to Coordinate) . . .            | CCO (Capture Coordinate) . . . . . . . . ACO (Accumulator to Coordinate) . . .            | 59    |
-|                                                                                       | . .                                                                                       | . .                                                                                       |       |
+| . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . . . . . . . . . . . . |  |
+| - | - | - | - |
+| 1.1 | StallGuard2 CoolStep . | StallGuard2 CoolStep . | 6 |
+| 1.2 1.3 | . | . . . . | 6 |
+|  | . . . . . . . . . . . EightPoint Motion Controller . | . . . . | 7 |
+|  |  |  | 8 |
+| 2 First Steps with TMCL . . . . . . . . . . . . . | 2 First Steps with TMCL . . . . . . . . . . . . . | 2 First Steps with TMCL . . . . . . . . . . . . . | 8 |
+| 2.1 | Basic Setup . | . |  |
+| 2.2 | Using the TMCL Direct Mode . . . . . . | . . | 8 |
+| 2.3 | Changing Axis Parameters . Testing with a Simple TMCL | Changing Axis Parameters . Testing with a Simple TMCL | 8 9 |
+| 2.4 | . . . . Program . . | . . . . Program . . |  |
+| 3 TMCL and the TMCL-IDE -AnIntroduction 3.1 . . . . . . . . . . . . . . . . . . . . . | 3 TMCL and the TMCL-IDE -AnIntroduction 3.1 . . . . . . . . . . . . . . . . . . . . . | 3 TMCL and the TMCL-IDE -AnIntroduction 3.1 . . . . . . . . . . . . . . . . . . . . . |  |
+|  |  |  | 11 11 |
+|  | Binary Command Format . 3.1.1 Checksum Calculation Reply Format . . . . . . . . . | . . . . . | 12 |
+| 3.2 |  | . . . . . | 13 |
+| 3.2.1 |  | . | 13 14 |
+| 3.3 |  | . |  |
+|  | Status Codes . . . . . . . . . Standalone Applications . . . . . . . . . | Status Codes . . . . . . . . . Standalone Applications . . . . . . . . . | 15 |
+| 3.4 3.5 | TMCL Command Overview . . TMCL Commands by Subject | TMCL Command Overview . . TMCL Commands by Subject | 17 |
+|  | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |
+|  | 3.5.1 | Motion Commands | 17 |
+|  | 3.5.2 | Parameter Commands . . . . . Branch Commands . . . | 17 |
+|  | 3.5.3 3.5.4 | . . . . | 18 |
+|  |  | I/O Port Commands . . . . | 18 |
+|  | 3.5.5 | . . Calculation Commands . . . | 19 |
+|  | 3.5.6 | . Interrupt Processing Commands . | 19 21 |
+|  | 3.5.7 | New TMCL Commands . | 23 |
+| 3.6 | . . . . . . Detailed TMCL Command Descriptions . . ROR (Rotate Right) . . . . . . . . . . | . . . . . . Detailed TMCL Command Descriptions . . ROR (Rotate Right) . . . . . . . . . . | 23 |
+|  | 3.6.1 | ROL (Rotate Left) . |  |
+|  | 3.6.2 | . . . . . . . | 24 |
+|  | 3.6.3 | MST (Motor Stop) . . . . | 25 26 |
+|  | 3.6.4 | . . . . MVP (Move to Position) . . . SAP (Set Axis Parameter) |  |
+|  | 3.6.5 | . . . GAP (Get Axis Parameter) | 29 |
+|  | 3.6.6 3.6.7 | . . . . SGP (Set Global | 30 |
+|  |  | Parameter) . GGP (Get Global | 31 33 |
+|  | 3.6.8 3.6.9 | . Parameter) STGP (Store Global | 35 |
+|  | 3.6.10 | . Parameter) |  |
+|  |  | RSGP (Restore Global Parameter) . . . . | 36 37 |
+|  | 3.6.11 RFS (Reference Search) 3.6.12 SIO (Set Output) . . . . . | 3.6.11 RFS (Reference Search) 3.6.12 SIO (Set Output) . . . . . |  |
+| 3.6.13 | GIO (Get Input) . . . . | GIO (Get Input) . . . . | 39 |
+|  |  | . . . . . | 41 |
+| 3.6.14 3.6.15 | CALC (Calculate) . . . . . . . | . . . . . | 44 |
+|  | COMP (Compare) JC (Jump | . . . . . | 46 |
+| 3.6.16 3.6.17 | Conditional) . JA (Jump Always) . . . | . . . . . | 47 49 |
+|  | CSUB (Call | CSUB (Call |  |
+| 3.6.18 3.6.19 | . Subroutine) . | . Subroutine) . | 50 51 |
+| 3.6.20 | . . . . . RSUB (Return from Subroutine) WAIT (Wait for an Event to Occur) | . . . . . RSUB (Return from Subroutine) WAIT (Wait for an Event to Occur) | 52 |
+|  | . . . . . STOP (Stop TMCL Program Execution | . . . . . STOP (Stop TMCL Program Execution | 54 |
+| 3.6.21 | SCO (Set Coordinate) . . . . . . . GCO (Get Coordinate) . . . . . . | SCO (Set Coordinate) . . . . . . . GCO (Get Coordinate) . . . . . . |  |
+| 3.6.22 |  |  | 55 |
+| 3.6.23 |  |  | 56 58 |
+| 3.6.24 3.6.25 | CCO (Capture Coordinate) . . . . . . . . ACO (Accumulator to Coordinate) . . . | CCO (Capture Coordinate) . . . . . . . . ACO (Accumulator to Coordinate) . . . | 59 |
+|  | . . | . . |  |
 
 5
 
@@ -167,57 +167,57 @@ CALCX (Calculate Using the X Register)
 
 60
 
-| 3.6.27                                            | 3.6.27                                                                                                                                                       | AAP                                                                                                                                                                                                                       | 62        |
-|---------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
-|                                                   |                                                                                                                                                              | (Accumulator to Axis Parameter) . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                 | .         |
-|                                                   | 3.6.28                                                                                                                                                       | AGP (Accumulator to Global Parameter) . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                           | . 63 64   |
-|                                                   | 3.6.29 3.6.30                                                                                                                                                | CLE (Clear Error Flags) . . . . . . . . . . . . . . . . . . . . EI (Enable Interrupt) . .                                                                                                                                 | .         |
-|                                                   |                                                                                                                                                              | . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                                 | . 66 67   |
-|                                                   | 3.6.31                                                                                                                                                       | DI (Disable Interrupt) . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                    | .         |
-|                                                   | 3.6.32 3.6.33                                                                                                                                                | . . . . . . . VECT (De/uniFB01ne Interrupt Vector) . . . . . . . . . . . . . . . . . . . . . . . . . RETI (Return from Interrupt) . .                                                                                     | . 68      |
-|                                                   |                                                                                                                                                              | . . . . . . . . . . . . . . . . . CALCVV (Calculate Using                                                                                                                                                                 | . 70      |
-|                                                   | 3.6.34 3.6.35                                                                                                                                                | . . . . . . . Two User Variables)                                                                                                                                                                                         | . 71      |
-|                                                   |                                                                                                                                                              | . . . . . . . . . . . . . . . . CALCVA (Calculate Using a User Variable and the Accumulator Register)                                                                                                                     | . 73      |
-|                                                   | 3.6.36                                                                                                                                                       | CALCAV (Calculate Using the Accumulator Register and a User Variable) . . . . . .                                                                                                                                         | . 75 .    |
-|                                                   | 3.6.37                                                                                                                                                       | CALCVX (Calculate Using a User Variable and the X Register) . CALCXV (Calculate Using the X Register and a User Variable) . . . . . . .                                                                                   | 77 . 79   |
-|                                                   | 3.6.38 3.6.39                                                                                                                                                | CALCV Value) . . . . . . . . . . . . .                                                                                                                                                                                    | .         |
-|                                                   | 3.6.40                                                                                                                                                       | (Calculate Using a User Variable and a Direct (Restart) . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                 | 81        |
-|                                                   |                                                                                                                                                              | RST . . . . . .                                                                                                                                                                                                           | . 83      |
-|                                                   | 3.6.41                                                                                                                                                       | DJNZ (Decrement and Jump if not Zero) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                       | . 84 . 85 |
-|                                                   | 3.6.42 3.6.43                                                                                                                                                | CALL (Conditional Subroutine Call) . . . . . . . .                                                                                                                                                                        | . 87      |
-|                                                   |                                                                                                                                                              | . . . . . . . . . . . MVPA (Move to Position Speci/uniFB01ed by Accumulator Register) . . . . . . . . . . .                                                                                                               | . 89      |
-|                                                   | 3.6.44 3.6.45                                                                                                                                                | ROLA (Rotate Left Using the Accumulator Register) . . RORA (Rotate Right Using the Accumulator Register) . . . . . . . . . . . .                                                                                          | .         |
-|                                                   |                                                                                                                                                              | SIV (Set Indexed Variable) . . . . . . . . . . . . . . . . . . . .                                                                                                                                                        | 90 91     |
-|                                                   | 3.6.46 3.6.47                                                                                                                                                | . . . . . . . . . . . . .                                                                                                                                                                                                 | .         |
-|                                                   |                                                                                                                                                              | GIV (Get Indexed Variable) . . . . . . . . . . . .                                                                                                                                                                        | . 92 93   |
-|                                                   | 3.6.48 3.6.49                                                                                                                                                | . . . . . . . . . . AIV (Accumulator to Indexed Variable) . . . . .                                                                                                                                                       | . 94      |
-|                                                   | 3.6.50                                                                                                                                                       | . . . . . . . . . . . . . . . Customer Speci/uniFB01c Command Extensions (UF0...UF7 - User Functions) . Request Target Position Reached Event . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | .         |
-|                                                   |                                                                                                                                                              | . . . . . .                                                                                                                                                                                                               | . 95 97   |
-|                                                   | 3.6.51                                                                                                                                                       | TMCL Control Commands . . . .                                                                                                                                                                                             | .         |
-| 4                                                 | Axis Parameters                                                                                                                                              | Axis Parameters                                                                                                                                                                                                           | 99        |
-| 5                                                 | Global Parameters .                                                                                                                                          | Global Parameters .                                                                                                                                                                                                       | 112 .112  |
-| 5.1 5.2                                           | Bank 0 . . . . . . . . . . . . . . . .                                                                                                                       | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                         |           |
-| 5.3                                               | Bank 1 . . . . Bank 2 . . . .                                                                                                                                | . . . . . . . .                                                                                                                                                                                                           | .115      |
-| 5.4                                               |                                                                                                                                                              | . . . . . . . .                                                                                                                                                                                                           | .115 .115 |
-| 6                                                 | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Bank 3 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                   | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Bank 3 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                |           |
-| Module 6.1                                        | Speci/uniFB01c Hints TMCL over SPI . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . .                                                                                                                                                                                                                   | 117 . 117 |
-| 6.2                                               | Motor Current Settings . .                                                                                                                                   | . . . .                                                                                                                                                                                                                   | .118      |
-| 6.3                                               | General Purpose Inputs and Outputs . . . . . . .                                                                                                             | . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                                           | .118      |
-| 6.4                                               | Position Compare Outputs .                                                                                                                                   | . . . . . . . . . . . .                                                                                                                                                                                                   | .119 .119 |
-| 6.5                                               | . . . . . . . . . . . . Target Reached Outputs . . . . . . . . . . . . . . . . . . . . Motion Start Inputs . . . . . . . . . . . . . . . . . . . . . . .     | . . . . . . . . . . . .                                                                                                                                                                                                   | .119      |
-| 6.6 6.7                                           |                                                                                                                                                              | . . . . . . . . . . .                                                                                                                                                                                                     | .120      |
-|                                                   | Synchronized Start of Motion Using RS485 Only . . . . . .                                                                                                    | . . . . . . . . . . .                                                                                                                                                                                                     |           |
-| 7                                                 | . .                                                                                                                                                          | . .                                                                                                                                                                                                                       |           |
-| Hints and Tips                                    | Hints and Tips                                                                                                                                               | Hints and Tips                                                                                                                                                                                                            | 121 . 121 |
-| 7.1 Reference Search . . . 7.1.1 Mode 1 . . . . . | 7.1 Reference Search . . . 7.1.1 Mode 1 . . . . .                                                                                                            | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                       |           |
-| 2 . .                                             | 2 . .                                                                                                                                                        | 2 . .                                                                                                                                                                                                                     | .122      |
-| 7.1.2 7.1.3                                       | 7.1.2 7.1.3                                                                                                                                                  | Mode . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                            | .122 .122 |
-| 7.1.4                                             | 7.1.4                                                                                                                                                        | Mode 3 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Mode 4                                                                                                                               | .123      |
-|                                                   |                                                                                                                                                              | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Mode . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                          | .123      |
-| 7.1.5 7.1.6                                       | 7.1.5 7.1.6                                                                                                                                                  | 5 6 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                         | .         |
-|                                                   |                                                                                                                                                              | Mode                                                                                                                                                                                                                      | 124 124   |
-| 7.1.7                                             | 7.1.7                                                                                                                                                        | Mode 7 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Mode 8 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                 | .         |
-| 7.1.8 7.1.9                                       | 7.1.8 7.1.9                                                                                                                                                  | Mode 9 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                      | .125 .125 |
+| 3.6.27 | 3.6.27 | AAP | 62 |
+| - | - | - | - |
+|  |  | (Accumulator to Axis Parameter) . . . . . . . . . . . . . . . . . . . . . | . |
+|  | 3.6.28 | AGP (Accumulator to Global Parameter) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 63 64 |
+|  | 3.6.29 3.6.30 | CLE (Clear Error Flags) . . . . . . . . . . . . . . . . . . . . EI (Enable Interrupt) . . | . |
+|  |  | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 66 67 |
+|  | 3.6.31 | DI (Disable Interrupt) . . . . . . . . . . . . . . . . . . . . . . . . | . |
+|  | 3.6.32 3.6.33 | . . . . . . . VECT (De/uniFB01ne Interrupt Vector) . . . . . . . . . . . . . . . . . . . . . . . . . RETI (Return from Interrupt) . . | . 68 |
+|  |  | . . . . . . . . . . . . . . . . . CALCVV (Calculate Using | . 70 |
+|  | 3.6.34 3.6.35 | . . . . . . . Two User Variables) | . 71 |
+|  |  | . . . . . . . . . . . . . . . . CALCVA (Calculate Using a User Variable and the Accumulator Register) | . 73 |
+|  | 3.6.36 | CALCAV (Calculate Using the Accumulator Register and a User Variable) . . . . . . | . 75 . |
+|  | 3.6.37 | CALCVX (Calculate Using a User Variable and the X Register) . CALCXV (Calculate Using the X Register and a User Variable) . . . . . . . | 77 . 79 |
+|  | 3.6.38 3.6.39 | CALCV Value) . . . . . . . . . . . . . | . |
+|  | 3.6.40 | (Calculate Using a User Variable and a Direct (Restart) . . . . . . . . . . . . . . . . . . . . . . . . . | 81 |
+|  |  | RST . . . . . . | . 83 |
+|  | 3.6.41 | DJNZ (Decrement and Jump if not Zero) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 84 . 85 |
+|  | 3.6.42 3.6.43 | CALL (Conditional Subroutine Call) . . . . . . . . | . 87 |
+|  |  | . . . . . . . . . . . MVPA (Move to Position Speci/uniFB01ed by Accumulator Register) . . . . . . . . . . . | . 89 |
+|  | 3.6.44 3.6.45 | ROLA (Rotate Left Using the Accumulator Register) . . RORA (Rotate Right Using the Accumulator Register) . . . . . . . . . . . . | . |
+|  |  | SIV (Set Indexed Variable) . . . . . . . . . . . . . . . . . . . . | 90 91 |
+|  | 3.6.46 3.6.47 | . . . . . . . . . . . . . | . |
+|  |  | GIV (Get Indexed Variable) . . . . . . . . . . . . | . 92 93 |
+|  | 3.6.48 3.6.49 | . . . . . . . . . . AIV (Accumulator to Indexed Variable) . . . . . | . 94 |
+|  | 3.6.50 | . . . . . . . . . . . . . . . Customer Speci/uniFB01c Command Extensions (UF0...UF7 - User Functions) . Request Target Position Reached Event . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . |
+|  |  | . . . . . . | . 95 97 |
+|  | 3.6.51 | TMCL Control Commands . . . . | . |
+| 4 | Axis Parameters | Axis Parameters | 99 |
+| 5 | Global Parameters . | Global Parameters . | 112 .112 |
+| 5.1 5.2 | Bank 0 . . . . . . . . . . . . . . . . | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |
+| 5.3 | Bank 1 . . . . Bank 2 . . . . | . . . . . . . . | .115 |
+| 5.4 |  | . . . . . . . . | .115 .115 |
+| 6 | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Bank 3 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Bank 3 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |
+| Module 6.1 | Speci/uniFB01c Hints TMCL over SPI . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . . | 117 . 117 |
+| 6.2 | Motor Current Settings . . | . . . . | .118 |
+| 6.3 | General Purpose Inputs and Outputs . . . . . . . | . . . . . . . . . . . . . . . . . . . . . . . . | .118 |
+| 6.4 | Position Compare Outputs . | . . . . . . . . . . . . | .119 .119 |
+| 6.5 | . . . . . . . . . . . . Target Reached Outputs . . . . . . . . . . . . . . . . . . . . Motion Start Inputs . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . . . . | .119 |
+| 6.6 6.7 |  | . . . . . . . . . . . | .120 |
+|  | Synchronized Start of Motion Using RS485 Only . . . . . . | . . . . . . . . . . . |  |
+| 7 | . . | . . |  |
+| Hints and Tips | Hints and Tips | Hints and Tips | 121 . 121 |
+| 7.1 Reference Search . . . 7.1.1 Mode 1 . . . . . | 7.1 Reference Search . . . 7.1.1 Mode 1 . . . . . | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |
+| 2 . . | 2 . . | 2 . . | .122 |
+| 7.1.2 7.1.3 | 7.1.2 7.1.3 | Mode . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | .122 .122 |
+| 7.1.4 | 7.1.4 | Mode 3 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Mode 4 | .123 |
+|  |  | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Mode . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | .123 |
+| 7.1.5 7.1.6 | 7.1.5 7.1.6 | 5 6 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . |
+|  |  | Mode | 124 124 |
+| 7.1.7 | 7.1.7 | Mode 7 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Mode 8 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . |
+| 7.1.8 7.1.9 | 7.1.8 7.1.9 | Mode 9 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | .125 .125 |
 
 <!-- image -->
 
@@ -315,37 +315,37 @@ Mode 10
 
 . 125
 
-|                                                                                                    |                                                                                                                         | .           |
-|----------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|-------------|
-| 7.2 7.3                                                                                            | Using Encoders . . . . . . . . . . . . . . . . . . StallGuard2 . .                                                      | 127 .       |
-|                                                                                                    | . . . . . . . . . . . . . . . . . . .                                                                                   | 127 .128    |
-| 7.4                                                                                                | CoolStep . . . . .                                                                                                      | . 131       |
-| 7.5 7.6                                                                                            | . . . . . . . . . . . . . . . . Velocity and Acceleration Calculation . . . . . EightPoint Ramp . . . . . . . . . . . . | .132        |
-| 7.7                                                                                                | . . . . . StealthChop . . .                                                                                             |             |
-|                                                                                                    | . . . . . . . . . . . . . . . . .                                                                                       | .133        |
-| 7.8                                                                                                | Freewheeling . . . . . . . . . . . .                                                                                    | .133 .135   |
-| 7.9                                                                                                | . . . . . . . Secondary Serial Address . . . . . . . . . . . .                                                          |             |
-| 8 TMCL Programming Techniques and Structure 8.1 Initialization . . . . . . . . . . . . . . . . . . | 8 TMCL Programming Techniques and Structure 8.1 Initialization . . . . . . . . . . . . . . . . . .                      | 136         |
-|                                                                                                    | . . Loop .                                                                                                              | .136        |
-| 8.2                                                                                                | Main . . . . . . . . . . . . Using                                                                                      | .136 .136   |
-| 8.3 8.4                                                                                            | . . . . . . . . Symbolic Constants . . . . . . . . . . . Using Variables . . . . . .                                    | .           |
-| 8.5                                                                                                | . . . . . . . . . . . .                                                                                                 | 137 .138    |
-| 8.6                                                                                                | Using Subroutines                                                                                                       |             |
-| 8.7                                                                                                | . . . . . . . . . . . . . . . . Combining Direct Mode and Standalone Mode                                               | .138 .139   |
-|                                                                                                    | Make the TMCL Program Start Automatically                                                                               |             |
-| 9                                                                                                  | Figures Index                                                                                                           | 140         |
-| 10 Tables Index                                                                                    | 10 Tables Index                                                                                                         | 141         |
-| 11 Supplemental Directives                                                                         | 11 Supplemental Directives                                                                                              | 142         |
-| 11.1 11.2                                                                                          | Producer Information . . . . . . . . . . . . . . Copyright . . . . . . .                                                | .142        |
-|                                                                                                    | . . . .                                                                                                                 | .142        |
-| 11.3                                                                                               | . . . . . . . . . . Trademark Designations and Symbols . . . . Target User . . . . . . . . . . . . . . . .              | .142 .142   |
-| 11.4 11.5                                                                                          | . . . . Disclaimer:                                                                                                     |             |
-| 11.6                                                                                               | Life Support Systems . . . . . . . Disclaimer: Intended Use . . . . .                                                   | .142        |
-| 11.7                                                                                               | . . . . . . .                                                                                                           | .142        |
-|                                                                                                    | Collateral Documents & Tools . . . . . . . . .                                                                          | .143        |
-| 12 Revision History 12.1 Firmware                                                                  | 12 Revision History 12.1 Firmware                                                                                       | 144         |
-|                                                                                                    | Revision . . . . . . . . . . . . . . . . Document                                                                       | . 144 . 144 |
-| 12.2                                                                                               | Revision . . . . . . . . . . . . . . .                                                                                  |             |
+|  |  | . |
+| - | - | - |
+| 7.2 7.3 | Using Encoders . . . . . . . . . . . . . . . . . . StallGuard2 . . | 127 . |
+|  | . . . . . . . . . . . . . . . . . . . | 127 .128 |
+| 7.4 | CoolStep . . . . . | . 131 |
+| 7.5 7.6 | . . . . . . . . . . . . . . . . Velocity and Acceleration Calculation . . . . . EightPoint Ramp . . . . . . . . . . . . | .132 |
+| 7.7 | . . . . . StealthChop . . . |  |
+|  | . . . . . . . . . . . . . . . . . | .133 |
+| 7.8 | Freewheeling . . . . . . . . . . . . | .133 .135 |
+| 7.9 | . . . . . . . Secondary Serial Address . . . . . . . . . . . . |  |
+| 8 TMCL Programming Techniques and Structure 8.1 Initialization . . . . . . . . . . . . . . . . . . | 8 TMCL Programming Techniques and Structure 8.1 Initialization . . . . . . . . . . . . . . . . . . | 136 |
+|  | . . Loop . | .136 |
+| 8.2 | Main . . . . . . . . . . . . Using | .136 .136 |
+| 8.3 8.4 | . . . . . . . . Symbolic Constants . . . . . . . . . . . Using Variables . . . . . . | . |
+| 8.5 | . . . . . . . . . . . . | 137 .138 |
+| 8.6 | Using Subroutines |  |
+| 8.7 | . . . . . . . . . . . . . . . . Combining Direct Mode and Standalone Mode | .138 .139 |
+|  | Make the TMCL Program Start Automatically |  |
+| 9 | Figures Index | 140 |
+| 10 Tables Index | 10 Tables Index | 141 |
+| 11 Supplemental Directives | 11 Supplemental Directives | 142 |
+| 11.1 11.2 | Producer Information . . . . . . . . . . . . . . Copyright . . . . . . . | .142 |
+|  | . . . . | .142 |
+| 11.3 | . . . . . . . . . . Trademark Designations and Symbols . . . . Target User . . . . . . . . . . . . . . . . | .142 .142 |
+| 11.4 11.5 | . . . . Disclaimer: |  |
+| 11.6 | Life Support Systems . . . . . . . Disclaimer: Intended Use . . . . . | .142 |
+| 11.7 | . . . . . . . | .142 |
+|  | Collateral Documents & Tools . . . . . . . . . | .143 |
+| 12 Revision History 12.1 Firmware | 12 Revision History 12.1 Firmware | 144 |
+|  | Revision . . . . . . . . . . . . . . . . Document | . 144 . 144 |
+| 12.2 | Revision . . . . . . . . . . . . . . . |  |
 
 <!-- image -->
 
@@ -459,22 +459,22 @@ Important Axis Parameters
 
 Table 1: Important Axis Parameters
 
-|   Number | Axis Parameter            | Description                                                                                                                                                                                                                     | Description                                                                                                                                                                                                                     | Description                                                                                                                                                                                                                     | Range [Units]           | Access   |
-|----------|---------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------|----------|
-|        4 | Maximum positioning speed | The maximum speed used for positioning ramps.                                                                                                                                                                                   | The maximum speed used for positioning ramps.                                                                                                                                                                                   | The maximum speed used for positioning ramps.                                                                                                                                                                                   | 0...7999774 [pps]       | RW       |
-|        5 | Maximum acceleration      | Maximum acceleration in positioning ramps. Ac- celeration and deceleration value in velocity mode.                                                                                                                              | Maximum acceleration in positioning ramps. Ac- celeration and deceleration value in velocity mode.                                                                                                                              | Maximum acceleration in positioning ramps. Ac- celeration and deceleration value in velocity mode.                                                                                                                              | 117... 7629278 [pps 2 ] | RW       |
-|        6 | Maximum current           | Motor current used when motor is running. The maximum value is 255, which means 100% the maximum current of the module. The current can be adjusted in 32 steps: 240...247                                                      | Motor current used when motor is running. The maximum value is 255, which means 100% the maximum current of the module. The current can be adjusted in 32 steps: 240...247                                                      | Motor current used when motor is running. The maximum value is 255, which means 100% the maximum current of the module. The current can be adjusted in 32 steps: 240...247                                                      | 0...255                 | RW       |
-|        6 | Maximum current           | 0...7 8...15                                                                                                                                                                                                                    | 79...87                                                                                                                                                                                                                         | 160...167 248...255                                                                                                                                                                                                             | 0...255                 | RW       |
-|        6 | Maximum current           | 16...23                                                                                                                                                                                                                         | 88...95 96...103                                                                                                                                                                                                                | 168...175 176...183                                                                                                                                                                                                             | 0...255                 | RW       |
-|        6 | Maximum current           | 24...31                                                                                                                                                                                                                         | 104...111                                                                                                                                                                                                                       | 184...191                                                                                                                                                                                                                       | 0...255                 | RW       |
-|        6 | Maximum current           | 32...39                                                                                                                                                                                                                         | 112...119                                                                                                                                                                                                                       | 192...199                                                                                                                                                                                                                       | 0...255                 | RW       |
-|        6 | Maximum current           | 40...47                                                                                                                                                                                                                         | 120...127                                                                                                                                                                                                                       | 200...207                                                                                                                                                                                                                       | 0...255                 | RW       |
-|        6 | Maximum current           | 48...55                                                                                                                                                                                                                         | 128...135                                                                                                                                                                                                                       | 208...215                                                                                                                                                                                                                       | 0...255                 | RW       |
-|        6 | Maximum current           | 56...63                                                                                                                                                                                                                         | 136...143                                                                                                                                                                                                                       | 216...223                                                                                                                                                                                                                       | 0...255                 | RW       |
-|        6 | Maximum current           | 64...71                                                                                                                                                                                                                         | 144...151                                                                                                                                                                                                                       | 224...231                                                                                                                                                                                                                       | 0...255                 | RW       |
-|        6 | Maximum current           |                                                                                                                                                                                                                                 | 152...159                                                                                                                                                                                                                       |                                                                                                                                                                                                                                 | 0...255                 | RW       |
-|        6 | Maximum current           | 72...79 The most important cause motor                                                                                                                                                                                          | setting,                                                                                                                                                                                                                        | 232...239 as too high values can                                                                                                                                                                                                | 0...255                 | RW       |
-|        7 | Standby current           | The current used when the motor is not running. The maximum value is 255, which means 100% of the maximum current of the module. This value should be as low as possible so that the motor can cool down when it is not moving. | The current used when the motor is not running. The maximum value is 255, which means 100% of the maximum current of the module. This value should be as low as possible so that the motor can cool down when it is not moving. | The current used when the motor is not running. The maximum value is 255, which means 100% of the maximum current of the module. This value should be as low as possible so that the motor can cool down when it is not moving. | 0...255                 | RW       |
+| Number | Axis Parameter | Description | Description | Description | Range [Units] | Access |
+| - | - | - | - | - | - | - |
+| 4 | Maximum positioning speed | The maximum speed used for positioning ramps. | The maximum speed used for positioning ramps. | The maximum speed used for positioning ramps. | 0...7999774 [pps] | RW |
+| 5 | Maximum acceleration | Maximum acceleration in positioning ramps. Ac- celeration and deceleration value in velocity mode. | Maximum acceleration in positioning ramps. Ac- celeration and deceleration value in velocity mode. | Maximum acceleration in positioning ramps. Ac- celeration and deceleration value in velocity mode. | 117... 7629278 [pps 2 ] | RW |
+| 6 | Maximum current | Motor current used when motor is running. The maximum value is 255, which means 100% the maximum current of the module. The current can be adjusted in 32 steps: 240...247 | Motor current used when motor is running. The maximum value is 255, which means 100% the maximum current of the module. The current can be adjusted in 32 steps: 240...247 | Motor current used when motor is running. The maximum value is 255, which means 100% the maximum current of the module. The current can be adjusted in 32 steps: 240...247 | 0...255 | RW |
+| 6 | Maximum current | 0...7 8...15 | 79...87 | 160...167 248...255 | 0...255 | RW |
+| 6 | Maximum current | 16...23 | 88...95 96...103 | 168...175 176...183 | 0...255 | RW |
+| 6 | Maximum current | 24...31 | 104...111 | 184...191 | 0...255 | RW |
+| 6 | Maximum current | 32...39 | 112...119 | 192...199 | 0...255 | RW |
+| 6 | Maximum current | 40...47 | 120...127 | 200...207 | 0...255 | RW |
+| 6 | Maximum current | 48...55 | 128...135 | 208...215 | 0...255 | RW |
+| 6 | Maximum current | 56...63 | 136...143 | 216...223 | 0...255 | RW |
+| 6 | Maximum current | 64...71 | 144...151 | 224...231 | 0...255 | RW |
+| 6 | Maximum current |  | 152...159 |  | 0...255 | RW |
+| 6 | Maximum current | 72...79 The most important cause motor | setting, | 232...239 as too high values can | 0...255 | RW |
+| 7 | Standby current | The current used when the motor is not running. The maximum value is 255, which means 100% of the maximum current of the module. This value should be as low as possible so that the motor can cool down when it is not moving. | The current used when the motor is not running. The maximum value is 255, which means 100% of the maximum current of the module. This value should be as low as possible so that the motor can cool down when it is not moving. | The current used when the motor is not running. The maximum value is 255, which means 100% of the maximum current of the module. This value should be as low as possible so that the motor can cool down when it is not moving. | 0...255 | RW |
 
 ## 2.4 Testing with a Simple TMCL Program
 
@@ -536,20 +536,20 @@ The binary command format with RS-232, RS-485, RS-422, and USB is as follows:
 
 Table 2: TMCL Command Format
 
-|   Bytes | Meaning                  |
-|---------|--------------------------|
-|       1 | Module address           |
-|       1 | Command number           |
-|       1 | Type number              |
-|       1 | Motor or Bank number     |
-|       4 | Value (MSB /uniFB01rst!) |
-|       1 | Checksum                 |
+| Bytes | Meaning |
+| - | - |
+| 1 | Module address |
+| 1 | Command number |
+| 1 | Type number |
+| 1 | Motor or Bank number |
+| 4 | Value (MSB /uniFB01rst!) |
+| 1 | Checksum |
 
 The checksum is calculated by accumulating all the other bytes using an 8-bit addition.
 
-| Info   | addition.                                                                                                                                                                                                     |
-|--------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Note   | When using the CAN interface, leave out the address byte and checksum byte. With CAN, the CAN-ID is used as the module address and the checksum is not needed because the CAN bus uses hardware CRC checking. |
+| Info | addition. |
+| - | - |
+| Note | When using the CAN interface, leave out the address byte and checksum byte. With CAN, the CAN-ID is used as the module address and the checksum is not needed because the CAN bus uses hardware CRC checking. |
 
 ## 3.1.1 Checksum Calculation
 
@@ -577,20 +577,20 @@ TMCL Reply Format
 
 Table 3: TMCL Reply Format
 
-|   Bytes | Meaning                              |
-|---------|--------------------------------------|
-|       1 | Reply address                        |
-|       1 | Module address                       |
-|       1 | Status (example, 100 means no error) |
-|       1 | Command number                       |
-|       4 | Value (MSB /uniFB01rst!)             |
-|       1 | Checksum                             |
+| Bytes | Meaning |
+| - | - |
+| 1 | Reply address |
+| 1 | Module address |
+| 1 | Status (example, 100 means no error) |
+| 1 | Command number |
+| 4 | Value (MSB /uniFB01rst!) |
+| 1 | Checksum |
 
 The checksum is also calculated by adding up all the other bytes using an 8-bit
 
-| Info   | addition. Do not send the next command before having received the reply!                                                                                                                                                     |
-|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Note   | When using CAN interface, the reply does not contain an address byte and a checksum byte. With CAN, the CAN-ID is used as the reply address and the check- sum is not needed because the CAN bus uses hardware CRC checking. |
+| Info | addition. Do not send the next command before having received the reply! |
+| - | - |
+| Note | When using CAN interface, the reply does not contain an address byte and a checksum byte. With CAN, the CAN-ID is used as the reply address and the check- sum is not needed because the CAN bus uses hardware CRC checking. |
 
 ## 3.2.1 Status Codes
 
@@ -598,16 +598,16 @@ The reply contains a status code. The status code can have one of the following 
 
 TMCL Status Codes
 
-|   Code | Meaning                                 |
-|--------|-----------------------------------------|
-|    100 | Successfully executed, no error         |
-|    101 | Command loaded into TMCL program EEPROM |
-|      1 | Wrong checksum                          |
-|      2 | Invalid command                         |
-|      3 | Wrong type                              |
-|      4 | Invalid value                           |
-|      5 | Con/uniFB01guration EEPROM locked       |
-|      6 | Command not available                   |
+| Code | Meaning |
+| - | - |
+| 100 | Successfully executed, no error |
+| 101 | Command loaded into TMCL program EEPROM |
+| 1 | Wrong checksum |
+| 2 | Invalid command |
+| 3 | Wrong type |
+| 4 | Invalid value |
+| 5 | Con/uniFB01guration EEPROM locked |
+| 6 | Command not available |
 
 Table 4: TMCL Status Codes
 
@@ -625,29 +625,29 @@ This section gives a short overview of all TMCL commands.
 
 Overview of All TMCL Commands
 
-| Command   |   Number | Parameter                                                       | Description                                                                                                                 |
-|-----------|----------|-----------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| ROR       |        1 | <motor number>, <velocity>                                      | Rotate right with speci/uniFB01ed velocity                                                                                  |
-| ROL       |        2 | <motor number>, <velocity>                                      | Rotate left with speci/uniFB01ed velocity                                                                                   |
-| MST       |        3 | <motor number>                                                  | Stop motor movement                                                                                                         |
-| MVP       |        4 | ABS&#124;REL&#124;COORD, <motor number>, <position&#124;offset> | Move to position (absolute or rela- tive)                                                                                   |
-| SAP       |        5 | <parameter>, <motor number>, <value>                            | Set axis parameter (motion control speci/uniFB01c settings)                                                                 |
-| GAP       |        6 | <parameter>, <motor number>                                     | Get axis parameter (read out motion control speci/uniFB01c settings)                                                        |
-| SGP       |        9 | <parameter>, <bank number>, <value>                             | Set global parameter (module spe- ci/uniFB01c settings). Example: communica- tion settings or TMCL user variables.          |
-| GGP       |       10 | <parameter>, <bank number>                                      | Get global parameter (read out mod- ule speci/uniFB01c settings). Example: com- munication settings or TMCL user variables. |
-| STGP      |       11 | <parameter>, <bank number>                                      | Store global parameter (TMCL user variables only)                                                                           |
-| RSGP      |       12 | <parameter>, <bank number>                                      | Restore global parameter (TMCL user variables only)                                                                         |
-| RFS       |       13 | <START&#124;STOP&#124;STATUS>, <motor number>                   | Reference search                                                                                                            |
-| SIO       |       14 | <port number>, <bank number>, <value>                           | Set digital output to speci/uniFB01ed value                                                                                 |
-| GIO       |       15 | <port number>, <bank number>                                    | Get value of analog/digital input                                                                                           |
-| CALC      |       19 | <operation>, <value>                                            | Aithmetical operation between accu- mulator and direct value                                                                |
-| COMP      |       20 | <value>                                                         | Compare accumulator with value                                                                                              |
-| JC        |       21 | <condition>, <jump address>                                     | Jump conditional                                                                                                            |
-| JA        |       22 | <jump address>                                                  | Jump absolute                                                                                                               |
-| CSUB      |       23 | <subroutine address>                                            | Call subroutine                                                                                                             |
-| RSUB      |       24 |                                                                 | Return from subroutine                                                                                                      |
-| EI        |       25 | <interrupt number>                                              | Enable interrupt                                                                                                            |
-| DI        |       26 | <interrupt number>                                              | Disable interrupt                                                                                                           |
+| Command | Number | Parameter | Description |
+| - | - | - | - |
+| ROR | 1 | <motor number>, <velocity> | Rotate right with speci/uniFB01ed velocity |
+| ROL | 2 | <motor number>, <velocity> | Rotate left with speci/uniFB01ed velocity |
+| MST | 3 | <motor number> | Stop motor movement |
+| MVP | 4 | ABS&#124;REL&#124;COORD, <motor number>, <position&#124;offset> | Move to position (absolute or rela- tive) |
+| SAP | 5 | <parameter>, <motor number>, <value> | Set axis parameter (motion control speci/uniFB01c settings) |
+| GAP | 6 | <parameter>, <motor number> | Get axis parameter (read out motion control speci/uniFB01c settings) |
+| SGP | 9 | <parameter>, <bank number>, <value> | Set global parameter (module spe- ci/uniFB01c settings). Example: communica- tion settings or TMCL user variables. |
+| GGP | 10 | <parameter>, <bank number> | Get global parameter (read out mod- ule speci/uniFB01c settings). Example: com- munication settings or TMCL user variables. |
+| STGP | 11 | <parameter>, <bank number> | Store global parameter (TMCL user variables only) |
+| RSGP | 12 | <parameter>, <bank number> | Restore global parameter (TMCL user variables only) |
+| RFS | 13 | <START&#124;STOP&#124;STATUS>, <motor number> | Reference search |
+| SIO | 14 | <port number>, <bank number>, <value> | Set digital output to speci/uniFB01ed value |
+| GIO | 15 | <port number>, <bank number> | Get value of analog/digital input |
+| CALC | 19 | <operation>, <value> | Aithmetical operation between accu- mulator and direct value |
+| COMP | 20 | <value> | Compare accumulator with value |
+| JC | 21 | <condition>, <jump address> | Jump conditional |
+| JA | 22 | <jump address> | Jump absolute |
+| CSUB | 23 | <subroutine address> | Call subroutine |
+| RSUB | 24 |  | Return from subroutine |
+| EI | 25 | <interrupt number> | Enable interrupt |
+| DI | 26 | <interrupt number> | Disable interrupt |
 
 <!-- image -->
 
@@ -659,30 +659,30 @@ Parameter
 
 Description
 
-| WAIT   |   27 | <condition>, <motor number>, <ticks>              | Wait with further program execution                           |
-|--------|------|---------------------------------------------------|---------------------------------------------------------------|
-| STOP   |   28 |                                                   | Stop program execution                                        |
-| SCO    |   30 | <coordinate number>, <motor num- ber>, <position> | Set coordinate                                                |
-| GCO    |   31 | <coordinate number>, <motor num- ber>             | Get coordinate                                                |
-| CCO    |   32 | <coordinate number>, <motor num- ber>             | Capture coordinate                                            |
-| CALCX  |   33 | <operation>                                       | Arithmetical operationbetweenaccu- mulator and X-register     |
-| AAP    |   34 | <parameter>, <motor number>                       | Accumulator to axis parameter                                 |
-| AGP    |   35 | <parameter>, <bank number>                        | Accumulator to global parameter                               |
-| CLE    |   36 | </uniFB02ag>                                      | Clear an error /uniFB02ag                                     |
-| VECT   |   37 | <interrupt number>, <address>                     | De/uniFB01ne interrupt vector                                 |
-| RETI   |   38 |                                                   | Return from interrupt                                         |
-| ACO    |   39 | <coordinate number>, <motor num- ber>             | Accumulator to coordinate                                     |
-| CALCVV |   40 | <operation>, <user variable 1>, <user variable 2> | Arithmetical operation between two user variables             |
-| CALCVA |   41 | <operation>, <user variable>                      | Arithmetical operation between user variable and accumulator  |
-| CALCAV |   42 | <operation>, <user variable>                      | Arithmetical operationbetweenaccu- mulator and user variable  |
-| CALCVX |   43 | <operation>, <user variable>                      | Arithmetical operation between user variable and X register   |
-| CALCXV |   44 | <operation>, <user variable>                      | Arithmetical operation between X register and user variable   |
-| CALCV  |   45 | <operation>, <value>                              | Arithmetical operation between user variable and direct value |
-| MVPA   |   46 | ABS&#124;REL&#124;COORD, <motor number>           | Move to position speci/uniFB01ed by accu- mulator             |
-| RST    |   48 | <jump address>                                    | Restart the program from the given address                    |
-| DJNZ   |   49 | <user variable>, <jump address>                   | Decrement and jump if not zero                                |
-| ROLA   |   50 | <motor number>                                    | Rotate left, velocity speci/uniFB01ed by accu- mulator        |
-| RORA   |   51 | <motor number>                                    | Rotate right, velocity speci/uniFB01ed by ac- cumulator       |
+| WAIT | 27 | <condition>, <motor number>, <ticks> | Wait with further program execution |
+| - | - | - | - |
+| STOP | 28 |  | Stop program execution |
+| SCO | 30 | <coordinate number>, <motor num- ber>, <position> | Set coordinate |
+| GCO | 31 | <coordinate number>, <motor num- ber> | Get coordinate |
+| CCO | 32 | <coordinate number>, <motor num- ber> | Capture coordinate |
+| CALCX | 33 | <operation> | Arithmetical operationbetweenaccu- mulator and X-register |
+| AAP | 34 | <parameter>, <motor number> | Accumulator to axis parameter |
+| AGP | 35 | <parameter>, <bank number> | Accumulator to global parameter |
+| CLE | 36 | </uniFB02ag> | Clear an error /uniFB02ag |
+| VECT | 37 | <interrupt number>, <address> | De/uniFB01ne interrupt vector |
+| RETI | 38 |  | Return from interrupt |
+| ACO | 39 | <coordinate number>, <motor num- ber> | Accumulator to coordinate |
+| CALCVV | 40 | <operation>, <user variable 1>, <user variable 2> | Arithmetical operation between two user variables |
+| CALCVA | 41 | <operation>, <user variable> | Arithmetical operation between user variable and accumulator |
+| CALCAV | 42 | <operation>, <user variable> | Arithmetical operationbetweenaccu- mulator and user variable |
+| CALCVX | 43 | <operation>, <user variable> | Arithmetical operation between user variable and X register |
+| CALCXV | 44 | <operation>, <user variable> | Arithmetical operation between X register and user variable |
+| CALCV | 45 | <operation>, <value> | Arithmetical operation between user variable and direct value |
+| MVPA | 46 | ABS&#124;REL&#124;COORD, <motor number> | Move to position speci/uniFB01ed by accu- mulator |
+| RST | 48 | <jump address> | Restart the program from the given address |
+| DJNZ | 49 | <user variable>, <jump address> | Decrement and jump if not zero |
+| ROLA | 50 | <motor number> | Rotate left, velocity speci/uniFB01ed by accu- mulator |
+| RORA | 51 | <motor number> | Rotate right, velocity speci/uniFB01ed by ac- cumulator |
 
 <!-- image -->
 
@@ -698,10 +698,10 @@ Description
 
 Table 5: Overview of All TMCL Commands
 
-| SIV   |   55 | <value>   | Set indexed variable            |
-|-------|------|-----------|---------------------------------|
-| GIV   |   56 |           | Get indexed variable            |
-| AIV   |   57 |           | Accumulator to indexed variable |
+| SIV | 55 | <value> | Set indexed variable |
+| - | - | - | - |
+| GIV | 56 |  | Get indexed variable |
+| AIV | 57 |  | Accumulator to indexed variable |
 
 ## 3.5 TMCL Commands by Subject
 
@@ -711,15 +711,15 @@ Motion Commands
 
 Table 6: Motion Commands
 
-| Mnemonic   |   Command Number | Meaning            |
-|------------|------------------|--------------------|
-| ROL        |                2 | Rotate left        |
-| ROR        |                1 | Rotate right       |
-| MVP        |                4 | Move to position   |
-| MST        |                3 | Motor stop         |
-| SCO        |               30 | Store coordinate   |
-| CCO        |               32 | Capture coordinate |
-| GCO        |               31 | Get coordinate     |
+| Mnemonic | Command Number | Meaning |
+| - | - | - |
+| ROL | 2 | Rotate left |
+| ROR | 1 | Rotate right |
+| MVP | 4 | Move to position |
+| MST | 3 | Motor stop |
+| SCO | 30 | Store coordinate |
+| CCO | 32 | Capture coordinate |
+| GCO | 31 | Get coordinate |
 
 These commands are used to set, read, and store axis parameters or global parameters. Axis parameters can be set independently for each axis, whereas global parameters control the behavior of the module itself. These commands can also be used in direct mode and standalone mode.
 
@@ -731,14 +731,14 @@ Parameter Commands
 
 Table 7: Parameter Commands
 
-| Mnemonic   |   Command Number | Meaning                  |
-|------------|------------------|--------------------------|
-| SAP        |                5 | Set axis parameter       |
-| GAP        |                6 | Get axis parameter       |
-| SGP        |                9 | Set global parameter     |
-| GGP        |               10 | Get global parameter     |
-| STGP       |               11 | Store global parameter   |
-| RSGP       |               12 | Restore global parameter |
+| Mnemonic | Command Number | Meaning |
+| - | - | - |
+| SAP | 5 | Set axis parameter |
+| GAP | 6 | Get axis parameter |
+| SGP | 9 | Set global parameter |
+| GGP | 10 | Get global parameter |
+| STGP | 11 | Store global parameter |
+| RSGP | 12 | Restore global parameter |
 
 These commands are used to control the program /uniFB02ow (loops, conditions, jumps, etc.). Using them in direct mode does not make sense. They are intended for standalone mode only.
 
@@ -748,15 +748,15 @@ Branch Commands
 
 Table 8: Branch Commands
 
-| Mnemonic   |   Command Number | Meaning                                 |
-|------------|------------------|-----------------------------------------|
-| JA         |               22 | Jump always                             |
-| JC         |               21 | Jump conditional                        |
-| COMP       |               20 | Compare accumulator with constant value |
-| CSUB       |               23 | Call subroutine                         |
-| RSUB       |               24 | Return from subroutine                  |
-| WAIT       |               27 | Wait for a speci/uniFB01ed event        |
-| STOP       |               28 | End of a TMCL program                   |
+| Mnemonic | Command Number | Meaning |
+| - | - | - |
+| JA | 22 | Jump always |
+| JC | 21 | Jump conditional |
+| COMP | 20 | Compare accumulator with constant value |
+| CSUB | 23 | Call subroutine |
+| RSUB | 24 | Return from subroutine |
+| WAIT | 27 | Wait for a speci/uniFB01ed event |
+| STOP | 28 | End of a TMCL program |
 
 These commands control the external I/O ports and can be used in direct mode as well as standalone mode.
 
@@ -764,10 +764,10 @@ I/O Port Commands
 
 ## 3.5.4 I/O Port Commands
 
-| Mnemonic   |   Command Number | Meaning    |
-|------------|------------------|------------|
-| SIO        |               14 | Set output |
-| GIO        |               15 | Get input  |
+| Mnemonic | Command Number | Meaning |
+| - | - | - |
+| SIO | 14 | Set output |
+| GIO | 15 | Get input |
 
 Table 9: I/O Port Commands
 
@@ -781,13 +781,13 @@ Calculation Commands
 
 Table 10: Calculation Commands
 
-| Mnemonic   |   Command Number | Meaning                                              |
-|------------|------------------|------------------------------------------------------|
-| CALC       |               19 | Calculate using the accumulator and a constant value |
-| CALCX      |               33 | Calculate using the accumulator and the X register   |
-| AAP        |               34 | Copy accumulator to an axis parameter                |
-| AGP        |               35 | Copy accumulator to a global parameter               |
-| ACO        |               39 | Copy accumulator to coordinate                       |
+| Mnemonic | Command Number | Meaning |
+| - | - | - |
+| CALC | 19 | Calculate using the accumulator and a constant value |
+| CALCX | 33 | Calculate using the accumulator and the X register |
+| AAP | 34 | Copy accumulator to an axis parameter |
+| AGP | 35 | Copy accumulator to a global parameter |
+| ACO | 39 | Copy accumulator to coordinate |
 
 For calculating purposes, there is an accumulator (also called accu or A register) and an X register. When executed in a TMCL program (in standalone mode), all TMCL commands that read a value store the result in the accumulator. The X register can be used as an additional memory when doing calculations. It can be loaded from the accumulator.
 
@@ -803,12 +803,12 @@ Interrupt Processing Commands
 
 Table 11: Interrupt Processing Commands
 
-| Mnemonic   |   Command Number | Meaning               |
-|------------|------------------|-----------------------|
-| EI         |               25 | Enable interrupt      |
-| DI         |               26 | Disable interrupt     |
-| VECT       |               37 | Set interrupt vector  |
-| RETI       |               38 | Return from interrupt |
+| Mnemonic | Command Number | Meaning |
+| - | - | - |
+| EI | 25 | Enable interrupt |
+| DI | 26 | Disable interrupt |
+| VECT | 37 | Set interrupt vector |
+| RETI | 38 | Return from interrupt |
 
 There are many different interrupts in TMCL, like timer interrupts, stop switch interrupts, position reached interrupts, and input pin change interrupts. Each of these interrupts has its own interrupt vector. Each
 
@@ -822,21 +822,21 @@ Interrupt Vectors
 
 Table 12: Interrupt Vectors
 
-|   Interrupt number | Interrupt type            |
-|--------------------|---------------------------|
-|                  0 | Timer 0                   |
-|                  1 | Timer 1                   |
-|                  2 | Timer 2                   |
-|                  3 | Target position reached 0 |
-|                  9 | Position compare 0        |
-|                 15 | StallGuard axis 0         |
-|                 21 | Deviation axis 0          |
-|                 27 | Left stop switch 0        |
-|                 28 | Right stop switch 0       |
-|                 39 | Input change 0            |
-|                 40 | Input change 1            |
-|                 41 | Input change 2            |
-|                255 | Global interrupts         |
+| Interrupt number | Interrupt type |
+| - | - |
+| 0 | Timer 0 |
+| 1 | Timer 1 |
+| 2 | Timer 2 |
+| 3 | Target position reached 0 |
+| 9 | Position compare 0 |
+| 15 | StallGuard axis 0 |
+| 21 | Deviation axis 0 |
+| 27 | Left stop switch 0 |
+| 28 | Right stop switch 0 |
+| 39 | Input change 0 |
+| 40 | Input change 1 |
+| 41 | Input change 2 |
+| 255 | Global interrupts |
 
 When an interrupt occurs and this interrupt is enabled, and a valid interrupt vector is de/uniFB01ned for that interrupt, the normal TMCL program /uniFB02ow is interrupted, and the interrupt handling routine is called. Before an interrupt handling routine gets called, the context of the normal program (that is, accumulator register, X register, /uniFB02ags) is saved automatically.
 
@@ -886,10 +886,10 @@ To make several operations easier, the following new commands have been introduc
 
 New TMCL Commands
 
-| Mnemonic   |   Command Number | Meaning                                             |
-|------------|------------------|-----------------------------------------------------|
-| CALCVV     |               40 | Calculate using two user variables                  |
-| CALCVA     |               41 | Calculate using a user variable and the accumulator |
+| Mnemonic | Command Number | Meaning |
+| - | - | - |
+| CALCVV | 40 | Calculate using two user variables |
+| CALCVA | 41 | Calculate using a user variable and the accumulator |
 
 <!-- image -->
 
@@ -899,20 +899,20 @@ Command Number
 
 Meaning
 
-| CALCAV   |   42 | Calculate using the accumulator and a user variable   |
-|----------|------|-------------------------------------------------------|
-| CALCVX   |   43 | Calculate using a user variable and the X register    |
-| CALCXV   |   44 | Calculate using the X register and a user variable    |
-| CALCV    |   45 | Calculate using a user variable and a direct value    |
-| MVPA     |   46 | Move to position speci/uniFB01ed by accumulator       |
-| RST      |   48 | Restart the program                                   |
-| DJNZ     |   49 | Decrement and jump if not zero                        |
-| CALL     |   80 | Conditional subroutine call                           |
-| ROLA     |   50 | Rotate left using the accumulator                     |
-| RORA     |   51 | Rotate right using the accumulator                    |
-| SIV      |   55 | Set indexed variable                                  |
-| GIV      |   56 | Get indexed variable                                  |
-| AIV      |   57 | Accu to indexed variable                              |
+| CALCAV | 42 | Calculate using the accumulator and a user variable |
+| - | - | - |
+| CALCVX | 43 | Calculate using a user variable and the X register |
+| CALCXV | 44 | Calculate using the X register and a user variable |
+| CALCV | 45 | Calculate using a user variable and a direct value |
+| MVPA | 46 | Move to position speci/uniFB01ed by accumulator |
+| RST | 48 | Restart the program |
+| DJNZ | 49 | Decrement and jump if not zero |
+| CALL | 80 | Conditional subroutine call |
+| ROLA | 50 | Rotate left using the accumulator |
+| RORA | 51 | Rotate right using the accumulator |
+| SIV | 55 | Set indexed variable |
+| GIV | 56 | Get indexed variable |
+| AIV | 57 | Accu to indexed variable |
 
 Table 13: New TMCL Commands
 
@@ -938,14 +938,14 @@ Binary Representation
 
 Related commands:
 
-|   Instruction |   Type |   Motor/Bank | Value                    |
-|---------------|--------|--------------|--------------------------|
-|             1 |      0 |            0 | -2147483648...2147583647 |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 1 | 0 | 0 | -2147483648...2147583647 |
 
 Reply in Direct Mode
 
-| Status   | Value      |
-|----------|------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Don't care |
 
 ## Example
@@ -954,17 +954,17 @@ Rotate right motor 0, velocity 51200. Mnemonic: ROR 0, 51200.
 
 Binary Form of ROR 0, 51200
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 01 h    |
-| Type               | 00 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | C8 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | CA h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 01 h |
+| Type | 00 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | C8 h |
+| Value (Byte 0) | 00 h |
+| Checksum | CA h |
 
 <!-- image -->
 
@@ -984,14 +984,14 @@ ROL &lt; axis &gt; , &lt; velocity &gt;
 
 Binary Representation
 
-|   Instruction |   Type |   Motor/Bank | Value                    |
-|---------------|--------|--------------|--------------------------|
-|             2 |      0 |            0 | -2147483648...2147583647 |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 2 | 0 | 0 | -2147483648...2147583647 |
 
 Reply in Direct Mode
 
-| Status   | Value      |
-|----------|------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Don't care |
 
 ## Example
@@ -1000,17 +1000,17 @@ Rotate left motor 0, velocity 51200. Mnemonic: ROL 0, 51200.
 
 ## Binary Form of ROL 0, 51200
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 02 h    |
-| Type               | 00 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | C8 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | CB h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 02 h |
+| Type | 00 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | C8 h |
+| Value (Byte 0) | 00 h |
+| Checksum | CB h |
 
 <!-- image -->
 
@@ -1030,14 +1030,14 @@ ROR, ROL, SAP, GAP
 
 Binary Representation
 
-|   Instruction |   Type |   Motor/Bank |   Value |
-|---------------|--------|--------------|---------|
-|             3 |      0 |            0 |       0 |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 3 | 0 | 0 | 0 |
 
 Reply in Direct Mode
 
-| Status   | Value      |
-|----------|------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Don't care |
 
 ## Example
@@ -1050,17 +1050,17 @@ MST 0.
 
 Binary Form of MST 0
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 03 h    |
-| Type               | 00 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | 04 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 03 h |
+| Type | 00 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 04 h |
 
 <!-- image -->
 
@@ -1090,16 +1090,16 @@ Related commands: SAP, GAP, SCO, GCO, CCO, ACO, MST
 
 Binary Representation
 
-|   Instruction | Type                   | Motor/Bank   | Value                         |
-|---------------|------------------------|--------------|-------------------------------|
-|             4 | 0 - ABS - absolute     | 0            | < position >                  |
-|             4 | 1 - REL - relative     | 0            | < offset >                    |
-|             4 | 2 - COORD - coordinate | 0...255      | < coordinate number (0..20) > |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 4 | 0 - ABS - absolute | 0 | < position > |
+| 4 | 1 - REL - relative | 0 | < offset > |
+| 4 | 2 - COORD - coordinate | 0...255 | < coordinate number (0..20) > |
 
 Reply in Direct Mode
 
-| Status   | Value      |
-|----------|------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Don't care |
 
 ## Example
@@ -1108,17 +1108,17 @@ Move motor 0 to position 90000. Mnemonic: MVP ABS, 0, 90000
 
 <!-- image -->
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 04 h    |
-| Type               | 00 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 01 h    |
-| Value (Byte 1)     | 5F h    |
-| Value (Byte 0)     | 90 h    |
-| Checksum           | F5 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 04 h |
+| Type | 00 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 01 h |
+| Value (Byte 1) | 5F h |
+| Value (Byte 0) | 90 h |
+| Checksum | F5 h |
 
 ## Example
 
@@ -1126,17 +1126,17 @@ Move motor 0 from current position 10000 steps backward. Mnemonic: MVP REL, 0, -
 
 ## Binary Form of MVP REL, 0, -10000
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 04 h    |
-| Type               | 01 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | FF h    |
-| Value (Byte 2)     | FF h    |
-| Value (Byte 1)     | D8 h    |
-| Value (Byte 0)     | F0 h    |
-| Checksum           | CC h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 04 h |
+| Type | 01 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | FF h |
+| Value (Byte 2) | FF h |
+| Value (Byte 1) | D8 h |
+| Value (Byte 0) | F0 h |
+| Checksum | CC h |
 
 ## Example
 
@@ -1148,17 +1148,17 @@ MVP COORD, 0, 8
 
 <!-- image -->
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 04 h    |
-| Type               | 02 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 08 h    |
-| Checksum           | 0F h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 04 h |
+| Type | 02 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 08 h |
+| Checksum | 0F h |
 
 Note
 
@@ -1172,8 +1172,8 @@ With this command, most of the motion control parameters of the module can be sp
 
 For a table with parameters and values that can be used together with this command, refer to section 4.
 
-| Info   | mand, refer to section 4.   |
-|--------|-----------------------------|
+| Info | mand, refer to section 4. |
+| - | - |
 
 Internal function: The speci/uniFB01ed value is written to the axis parameter speci/uniFB01ed by the parameter number.
 
@@ -1189,14 +1189,14 @@ GAP, AAP
 
 Binary Representation
 
-|   Instruction | Type          |   Motor/Bank | Value   |
-|---------------|---------------|--------------|---------|
-|             5 | See chapter 4 |            0 | <value> |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 5 | See chapter 4 | 0 | <value> |
 
 Reply in Direct Mode
 
-| Status   | Value      |
-|----------|------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Don't care |
 
 ## Example
@@ -1209,17 +1209,17 @@ SAP 4, 0, 51200.
 
 Binary Form of SAP 4, 0, 51200
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 05 h    |
-| Type               | 4 h     |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | C8 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | D2 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 05 h |
+| Type | 4 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | C8 h |
+| Value (Byte 0) | 00 h |
+| Checksum | D2 h |
 
 <!-- image -->
 
@@ -1245,14 +1245,14 @@ GAP &lt;parameter number&gt;, &lt;axis&gt;
 
 Binary Representation
 
-|   Instruction | Type          |   Motor/Bank | Value   |
-|---------------|---------------|--------------|---------|
-|             6 | See chapter 4 |            0 | <value> |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 6 | See chapter 4 | 0 | <value> |
 
 Reply in Direct Mode
 
-| Status   | Value                      |
-|----------|----------------------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Value read by this command |
 
 ## Example
@@ -1261,17 +1261,17 @@ Get the actual position of motor #0. Mnemonic: GAP 1, 0.
 
 Binary Form of GAP 1, 0
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 06 h    |
-| Type               | 01 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | 08 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 06 h |
+| Type | 01 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 08 h |
 
 <!-- image -->
 
@@ -1297,14 +1297,14 @@ GGP, AGP
 
 Binary Representation
 
-|   Instruction | Type          | Motor/Bank   | Value   |
-|---------------|---------------|--------------|---------|
-|             9 | See chapter 5 | 0/2/3        | <value> |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 9 | See chapter 5 | 0/2/3 | <value> |
 
 Reply in Direct Mode
 
-| Status   | Value      |
-|----------|------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Don't care |
 
 ## Example
@@ -1313,17 +1313,17 @@ Set the serial address of the device to 3. Mnemonic: SGP 66, 0, 3.
 
 <!-- image -->
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 09 h    |
-| Type               | 42 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 03 h    |
-| Checksum           | 4F h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 09 h |
+| Type | 42 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 03 h |
+| Checksum | 4F h |
 
 <!-- image -->
 
@@ -1349,14 +1349,14 @@ GGP &lt;parameter number&gt;, &lt;bank&gt;
 
 Binary Representation
 
-|   Instruction | Type          | Motor/Bank   | Value          |
-|---------------|---------------|--------------|----------------|
-|            10 | See chapter 5 | 0/2/3        | 0 (Don't care) |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 10 | See chapter 5 | 0/2/3 | 0 (Don't care) |
 
 Reply in Direct Mode
 
-| Status   | Value                      |
-|----------|----------------------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Value read by this command |
 
 ## Example
@@ -1367,17 +1367,17 @@ Get the serial address of the device. Mnemonic: GGP 66, 0.
 
 ## Binary Form of GGP 66, 0
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 0A h    |
-| Type               | 42 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | 4D h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 0A h |
+| Type | 42 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 4D h |
 
 <!-- image -->
 
@@ -1403,14 +1403,14 @@ STGP &lt;parameter number&gt;, &lt;bank&gt;
 
 Binary Representation
 
-|   Instruction | Type            |   Motor/Bank | Value          |
-|---------------|-----------------|--------------|----------------|
-|            11 | See chapter 5.3 |            2 | 0 (don't care) |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 11 | See chapter 5.3 | 2 | 0 (don't care) |
 
 Reply in Direct Mode
 
-| Status   | Value          |
-|----------|----------------|
+| Status | Value |
+| - | - |
 | 100 - OK | 0 (Don't care) |
 
 ## Example
@@ -1419,17 +1419,17 @@ Store user variable #42. Mnemonic: STGP 42, 2.
 
 Binary Form of STGP 42, 2
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 0B h    |
-| Type               | 2A h    |
-| Motor/Bank         | 02 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | 38 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 0B h |
+| Type | 2A h |
+| Motor/Bank | 02 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 38 h |
 
 <!-- image -->
 
@@ -1439,8 +1439,8 @@ With this command, the contents of a TMCL user variable can be restored from the
 
 For a table with parameters and values that can be used together with this command, see section 5.3.
 
-| Info   | mand, see section 5.3.   |
-|--------|--------------------------|
+| Info | mand, see section 5.3. |
+| - | - |
 
 Internal function: The global parameter speci/uniFB01ed by the type and bank number is restored from the EEPROM.
 
@@ -1454,14 +1454,14 @@ SGP, AGP, GGP, STGP
 
 Binary Representation
 
-|   Instruction | Type            |   Motor/Bank | Value          |
-|---------------|-----------------|--------------|----------------|
-|            12 | See chapter 5.3 |            2 | 0 (don't care) |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 12 | See chapter 5.3 | 2 | 0 (don't care) |
 
 Reply in Direct Mode
 
-| Status   | Value          |
-|----------|----------------|
+| Status | Value |
+| - | - |
 | 100 - OK | 0 (Don't care) |
 
 ## Example
@@ -1470,17 +1470,17 @@ Restore user variable #42. Mnemonic: RSGP 42, 2.
 
 Binary Form of RSGP 42, 2
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 0C h    |
-| Type               | 2A h    |
-| Motor/Bank         | 02 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | 39 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 0C h |
+| Type | 2A h |
+| Motor/Bank | 02 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 39 h |
 
 <!-- image -->
 
@@ -1500,22 +1500,22 @@ Binary Representation
 
 Related commands:
 
-|   Instruction | Type                                                                               |   Motor/Bank | Value          |
-|---------------|------------------------------------------------------------------------------------|--------------|----------------|
-|            13 | 0 START -start reference search 1 STOP -stop reference search 2 STATUS -get status |            0 | 0 (Don't care) |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 13 | 0 START -start reference search 1 STOP -stop reference search 2 STATUS -get status | 0 | 0 (Don't care) |
 
 Reply in Direct Mode (RFS START or RFS STOP)
 
-| Status   | Value          |
-|----------|----------------|
+| Status | Value |
+| - | - |
 | 100 - OK | 0 (Don't care) |
 
 Reply in Direct Mode (RFS STATUS)
 
-| Status   | Value        | Value                      |
-|----------|--------------|----------------------------|
-| 100 - OK | 0            | No reference search active |
-| 100 - OK | Other values | Reference search active    |
+| Status | Value | Value |
+| - | - | - |
+| 100 - OK | 0 | No reference search active |
+| 100 - OK | Other values | Reference search active |
 
 ## Example
 
@@ -1525,17 +1525,17 @@ Start reference search of motor 0. Mnemonic: RFS START, 0.
 
 ## Binary Form of RFS START
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 0D h    |
-| Type               | 00 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | 0E h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 0D h |
+| Type | 00 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 0E h |
 
 <!-- image -->
 
@@ -1553,31 +1553,31 @@ Related commands: GIO.
 
 Binary Representation
 
-|   Instruction | Type          | Motor/Bank        | Value   |
-|---------------|---------------|-------------------|---------|
-|            14 | <port number> | <bank number> (2) | 0/1     |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 14 | <port number> | <bank number> (2) | 0/1 |
 
 Reply in Direct Mode
 
-| Status   | Value          |
-|----------|----------------|
+| Status | Value |
+| - | - |
 | 100 - OK | 0 (don't care) |
 
 Example Set output 0 (bank 2) to high. Mnemonic: SIO 0, 2, 1.
 
 ## Binary Form of SIO 0, 2, 1
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 0E h    |
-| Type               | 00 h    |
-| Motor/Bank         | 02 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 01 h    |
-| Checksum           | 12 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 0E h |
+| Type | 00 h |
+| Motor/Bank | 02 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 01 h |
+| Checksum | 12 h |
 
 ## Bank 2 - Digital Outputs
 
@@ -1587,11 +1587,11 @@ The following output lines can be set by the SIO command using bank 2.
 
 Digital Outputs in Bank 2
 
-| Port   | Command           | Range   |
-|--------|-------------------|---------|
-| GPIO0  | SIO 0, 2, <value> | 0/1     |
-| GPIO1  | SIO 1, 2, <value> | 0/1     |
-| GPIO2  | SIO 2, 2, <value> | 0/1     |
+| Port | Command | Range |
+| - | - | - |
+| GPIO0 | SIO 0, 2, <value> | 0/1 |
+| GPIO1 | SIO 1, 2, <value> | 0/1 |
+| GPIO2 | SIO 2, 2, <value> | 0/1 |
 
 Special case : SIO 255, 2, &lt;x&gt; can be used to change all general purpose digital output lines simultaneously. The value &lt;x&gt; is then interpreted as a bit vector, where each of the lower eight bits represents one of the digital outputs. So, the range for &lt;x&gt; is 0...255. The value &lt;x&gt; can also be -1. In this case, the value is taken from the accumulator register.
 
@@ -1619,14 +1619,14 @@ GIO &lt;port number&gt;, &lt;bank number&gt;
 
 Binary Representation
 
-|   Instruction | Type          | Motor/Bank    | Value          |
-|---------------|---------------|---------------|----------------|
-|            15 | <port number> | <bank number> | 0 (don't care) |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 15 | <port number> | <bank number> | 0 (don't care) |
 
 Reply in Direct Mode
 
-| Status   | Value              |
-|----------|--------------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Status of the port |
 
 ## Example
@@ -1635,31 +1635,31 @@ Get the value of ADC channel 0. Mnemonic: GIO 0, 1.
 
 Binary Form of GIO 0, 1
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 0F h    |
-| Type               | 00 h    |
-| Motor/Bank         | 01 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | 11 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 0F h |
+| Type | 00 h |
+| Motor/Bank | 01 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 11 h |
 
 <!-- image -->
 
-| Field          | Value   |
-|----------------|---------|
-| Host address   | 02 h    |
-| Target address | 01 h    |
-| Status         | 64 h    |
-| Instruction    | 0F h    |
-| Value (Byte 3) | 00 h    |
-| Value (Byte 2) | 00 h    |
-| Value (Byte 1) | 01 h    |
-| Value (Byte 0) | 2E h    |
-| Checksum       | A5 h    |
+| Field | Value |
+| - | - |
+| Host address | 02 h |
+| Target address | 01 h |
+| Status | 64 h |
+| Instruction | 0F h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 01 h |
+| Value (Byte 0) | 2E h |
+| Checksum | A5 h |
 
 ## Bank 0 - Digital Inputs
 
@@ -1667,11 +1667,11 @@ The analog input lines can be read as digital or analog inputs at the same time.
 
 Digital Inputs in Bank 0
 
-| Port   | Command   | Range   |
-|--------|-----------|---------|
-| GPIO0  | GIO 0, 0  | 0/1     |
-| GPIO1  | GIO 1, 0  | 0/1     |
-| GPIO2  | GIO 2, 0  | 0/1     |
+| Port | Command | Range |
+| - | - | - |
+| GPIO0 | GIO 0, 0 | 0/1 |
+| GPIO1 | GIO 1, 0 | 0/1 |
+| GPIO2 | GIO 2, 0 | 0/1 |
 
 Special case: GIO 255, 0 reads all general purpose inputs simulataneously and puts the result into the lower eight bits of the accumulator register.
 
@@ -1681,11 +1681,11 @@ The analog input lines can be read back as digital or analog inputs at the same 
 
 Analog Inputs in Bank 1
 
-| Port        | Command   | Range / Units   |
-|-------------|-----------|-----------------|
-| AIN0        | GIO 0, 1  | 0...4095        |
-| Voltage     | GIO 8, 1  | [1/10V]         |
-| Temperature | GIO 9, 1  | [°C]            |
+| Port | Command | Range / Units |
+| - | - | - |
+| AIN0 | GIO 0, 1 | 0...4095 |
+| Voltage | GIO 8, 1 | [1/10V] |
+| Temperature | GIO 9, 1 | [°C] |
 
 ## Bank 2 - States of the Digital Outputs
 
@@ -1695,11 +1695,11 @@ The states of the output lines (set by SIO commands) can be read back using bank
 
 Digital Outputs in Bank 2
 
-| Port   | Command   | Range   |
-|--------|-----------|---------|
-| GPIO0  | GIO 0, 2  | 0/1     |
-| GPIO1  | GIO 1, 2  | 0/1     |
-| GPIO2  | GIO 2, 2  | 0/1     |
+| Port | Command | Range |
+| - | - | - |
+| GPIO0 | GIO 0, 2 | 0/1 |
+| GPIO1 | GIO 1, 2 | 0/1 |
+| GPIO2 | GIO 2, 2 | 0/1 |
 
 <!-- image -->
 
@@ -1719,14 +1719,14 @@ CALCX, COMP, AAP, AGP, GAP, GGP, GIO
 
 ## Binary representation
 
-|   Instruction | Type                                                                                                                                                                                                                                                                                                                                                  | Motor/Bank     | Value     |
-|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------|-----------|
-|            19 | 0 ADD - add to accumulator 1 SUB - subtract from accumulator 2 MUL - multiply accumulator by 3 DIV - divide accumulator by 4 MOD-modulo divide accumulator by 5 AND - logical and accumulator with 6 OR - logical or accumulator with 7 XOR - logical exor accumulator with 8 NOT - logical invert accumulator 9 LOAD - load operand into accumulator | 0 (don't care) | <operand> |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 19 | 0 ADD - add to accumulator 1 SUB - subtract from accumulator 2 MUL - multiply accumulator by 3 DIV - divide accumulator by 4 MOD-modulo divide accumulator by 5 AND - logical and accumulator with 6 OR - logical or accumulator with 7 XOR - logical exor accumulator with 8 NOT - logical invert accumulator 9 LOAD - load operand into accumulator | 0 (don't care) | <operand> |
 
 Reply in Direct Mode
 
-| Status   | Value                    |
-|----------|--------------------------|
+| Status | Value |
+| - | - |
 | 100 - OK | The operand (don't care) |
 
 ## Example
@@ -1735,31 +1735,31 @@ Multiply accumulator by -5000. Mnemonic: CALC MUL, -5000
 
 <!-- image -->
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 13 h    |
-| Type               | 02 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | FF h    |
-| Value (Byte 2)     | FF h    |
-| Value (Byte 1)     | EC h    |
-| Value (Byte 0)     | 78 h    |
-| Checksum           | 78 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 13 h |
+| Type | 02 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | FF h |
+| Value (Byte 2) | FF h |
+| Value (Byte 1) | EC h |
+| Value (Byte 0) | 78 h |
+| Checksum | 78 h |
 
 Reply (Status = No error, value = -5000:
 
-| Field          | Value   |
-|----------------|---------|
-| Host address   | 02 h    |
-| Target address | 01 h    |
-| Status         | 64 h    |
-| Instruction    | 13 h    |
-| Value (Byte 3) | FF h    |
-| Value (Byte 2) | FF h    |
-| Value (Byte 1) | EC h    |
-| Value (Byte 0) | 78 h    |
-| Checksum       | DC h    |
+| Field | Value |
+| - | - |
+| Host address | 02 h |
+| Target address | 01 h |
+| Status | 64 h |
+| Instruction | 13 h |
+| Value (Byte 3) | FF h |
+| Value (Byte 2) | FF h |
+| Value (Byte 1) | EC h |
+| Value (Byte 0) | 78 h |
+| Checksum | DC h |
 
 <!-- image -->
 
@@ -1777,9 +1777,9 @@ Binary Representation
 
 Mnemonic:
 
-|   Instruction | Type           | Motor/Bank     | Value     |
-|---------------|----------------|----------------|-----------|
-|            20 | 0 (don't care) | 0 (don't care) | <operand> |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 20 | 0 (don't care) | 0 (don't care) | <operand> |
 
 ## Example
 
@@ -1791,17 +1791,17 @@ Jump to the address given by the label when the position of motor #0 is greater 
 
 Binary Form of COMP 1000
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 14 h    |
-| Type               | 00 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 03 h    |
-| Value (Byte 0)     | E8 h    |
-| Checksum           | 00 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 14 h |
+| Type | 00 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 03 h |
+| Value (Byte 0) | E8 h |
+| Checksum | 00 h |
 
 ```
 1000
@@ -1823,20 +1823,20 @@ JC &lt;condition&gt;, &lt;label&gt;
 
 Binary Representation
 
-|   Instruction | Type                                                                                                                                                                                           | Motor/Bank     | Value          |
-|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------|----------------|
-|            21 | 0 ZE - zero 1 NZ - not zero 2 EQ - equal 3 NE - not equal 4 GT - greater 5 GE - greater/equal 6 LT - lower 7 LE - lower/equal 8 ETO - time out error 9 EAL - external alarm 10 EDV - deviation | 0 (don't care) | <jump address> |
-|            21 | error                                                                                                                                                                                          |                |                |
-|            21 | 11 EPO - position error                                                                                                                                                                        |                |                |
-|            21 |                                                                                                                                                                                                |                |                |
-|            21 |                                                                                                                                                                                                |                |                |
-|            21 |                                                                                                                                                                                                |                |                |
-|            21 |                                                                                                                                                                                                |                |                |
-|            21 |                                                                                                                                                                                                |                |                |
-|            21 |                                                                                                                                                                                                |                |                |
-|            21 |                                                                                                                                                                                                |                |                |
-|            21 |                                                                                                                                                                                                |                |                |
-|            21 |                                                                                                                                                                                                |                |                |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 21 | 0 ZE - zero 1 NZ - not zero 2 EQ - equal 3 NE - not equal 4 GT - greater 5 GE - greater/equal 6 LT - lower 7 LE - lower/equal 8 ETO - time out error 9 EAL - external alarm 10 EDV - deviation | 0 (don't care) | <jump address> |
+| 21 | error |  |  |
+| 21 | 11 EPO - position error |  |  |
+| 21 |  |  |  |
+| 21 |  |  |  |
+| 21 |  |  |  |
+| 21 |  |  |  |
+| 21 |  |  |  |
+| 21 |  |  |  |
+| 21 |  |  |  |
+| 21 |  |  |  |
+| 21 |  |  |  |
 
 ## Example
 
@@ -1847,18 +1847,18 @@ Jump to the address given by the label when the position of motor #0 is greater 
 
 <!-- image -->
 
-| Assuming Label at Address 10   | Assuming Label at Address 10   |
-|--------------------------------|--------------------------------|
-| Field                          | Value                          |
-| Target address                 | 01 h                           |
-| Instruction number             | 15 h                           |
-| Type                           | 05 h                           |
-| Motor/Bank                     | 00 h                           |
-| Value (Byte 3)                 | 00 h                           |
-| Value (Byte 2)                 | 00 h                           |
-| Value (Byte 1)                 | 00 h                           |
-| Value (Byte 0)                 | 0A h                           |
-| Checksum                       | 25 h                           |
+| Assuming Label at Address 10 | Assuming Label at Address 10 |
+| - | - |
+| Field | Value |
+| Target address | 01 h |
+| Instruction number | 15 h |
+| Type | 05 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 0A h |
+| Checksum | 25 h |
 
 <!-- image -->
 
@@ -1874,9 +1874,9 @@ Mnemonic: JA &lt;label&gt;
 
 Binary Representation
 
-|   Instruction | Type           | Motor/Bank     | Value          |
-|---------------|----------------|----------------|----------------|
-|            22 | 0 (don't care) | 0 (don't care) | <jump address> |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 22 | 0 (don't care) | 0 (don't care) | <jump address> |
 
 ## Example
 
@@ -1890,18 +1890,18 @@ Binary form of the JA Loop command when the label Loop is at address 10:
 
 Binary Form of 'JA Loop' (As-
 
-| suming Loop at Address 10)   | suming Loop at Address 10)   |
-|------------------------------|------------------------------|
-| Field                        | Value                        |
-| Target address               | 01 h                         |
-| Instruction number           | 16 h                         |
-| Type                         | 00 h                         |
-| Motor/Bank                   | 00 h                         |
-| Value (Byte 3)               | 00 h                         |
-| Value (Byte 2)               | 00 h                         |
-| Value (Byte 1)               | 00 h                         |
-| Value (Byte 0)               | 0A h                         |
-| Checksum                     | 21 h                         |
+| suming Loop at Address 10) | suming Loop at Address 10) |
+| - | - |
+| Field | Value |
+| Target address | 01 h |
+| Instruction number | 16 h |
+| Type | 00 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 0A h |
+| Checksum | 21 h |
 
 <!-- image -->
 
@@ -1917,9 +1917,9 @@ Mnemonic: CSUB &lt;label&gt;
 
 Binary Representation
 
-|   Instruction | Type           | Motor/Bank     | Value                |
-|---------------|----------------|----------------|----------------------|
-|            23 | 0 (don't care) | 0 (don't care) | <subroutine address> |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 23 | 0 (don't care) | 0 (don't care) | <subroutine address> |
 
 ## Example
 
@@ -1929,18 +1929,18 @@ Call a subroutine:
 Loop: 2 MVP ABS, 0, 10000 CSUB SubW //Save program counter and jump to label SubW 4 MVP ABS, 0, 0 CSUB SubW //Save program counter and jump to label SubW 6 JA Loop 8 SubW: WAIT POS, 0, 0 10 WAIT TICKS , 0, 50 RSUB //Continue with the command following the CSUB command
 ```
 
-| (Assuming SubW at Address 100)   | (Assuming SubW at Address 100)   |
-|----------------------------------|----------------------------------|
-| Field                            | Value                            |
-| Target address                   | 01 h                             |
-| Instruction number               | 17 h                             |
-| Type                             | 00 h                             |
-| Motor/Bank                       | 00 h                             |
-| Value (Byte 3)                   | 00 h                             |
-| Value (Byte 2)                   | 00 h                             |
-| Value (Byte 1)                   | 00 h                             |
-| Value (Byte 0)                   | 64 h                             |
-| Checksum                         | 7C h                             |
+| (Assuming SubW at Address 100) | (Assuming SubW at Address 100) |
+| - | - |
+| Field | Value |
+| Target address | 01 h |
+| Instruction number | 17 h |
+| Type | 00 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 64 h |
+| Checksum | 7C h |
 
 <!-- image -->
 
@@ -1960,9 +1960,9 @@ CSUB
 
 Binary Representation
 
-|   Instruction | Type           | Motor/Bank     | Value          |
-|---------------|----------------|----------------|----------------|
-|            24 | 0 (don't care) | 0 (don't care) | 0 (don't care) |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 24 | 0 (don't care) | 0 (don't care) | 0 (don't care) |
 
 ## Example
 
@@ -1972,17 +1972,17 @@ See the CSUB example (section 3.6.18).
 
 Binary Form of RSUB
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 18 h    |
-| Type               | 00 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | 19 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 18 h |
+| Type | 00 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 19 h |
 
 <!-- image -->
 
@@ -2009,13 +2009,13 @@ Mnemonic: WAIT &lt;condition&gt;, &lt;motor number&gt;, &lt;ticks&gt;
 
 Binary Representation
 
-|   Instruction | Type                               | Motor/Bank     | Value                                          |
-|---------------|------------------------------------|----------------|------------------------------------------------|
-|            27 | 0 TICKS - timer ticks              | 0 (don't care) | <no. of ticks to wait 1 >                      |
-|            27 | 1 POS - target position reached    | <motor number> | <no. of ticks for timeout 1 > 0 for no timeout |
-|            27 | 2 REFSW - reference switch         | <motor number> | <no. of ticks for timeout 1 > 0 for no timeout |
-|            27 | 3 LIMSW - limit switch             | <motor number> | <no. of ticks for timeout 1 > 0 for no timeout |
-|            27 | 4 RFS - reference search completed | <motor number> | <no. of ticks for timeout 1 > 0 for no timeout |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 27 | 0 TICKS - timer ticks | 0 (don't care) | <no. of ticks to wait 1 > |
+| 27 | 1 POS - target position reached | <motor number> | <no. of ticks for timeout 1 > 0 for no timeout |
+| 27 | 2 REFSW - reference switch | <motor number> | <no. of ticks for timeout 1 > 0 for no timeout |
+| 27 | 3 LIMSW - limit switch | <motor number> | <no. of ticks for timeout 1 > 0 for no timeout |
+| 27 | 4 RFS - reference search completed | <motor number> | <no. of ticks for timeout 1 > 0 for no timeout |
 
 ## Example
 
@@ -2027,17 +2027,17 @@ Wait for motor 0 to reach its target position, without timeout. Mnemonic: WAIT P
 
 ## Binary Form of WAIT POS, 0, 0
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 1B h    |
-| Type               | 01 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | 1D h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 1B h |
+| Type | 01 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 1D h |
 
 <!-- image -->
 
@@ -2059,9 +2059,9 @@ STOP
 
 Binary Representation
 
-|   Instruction | Type           | Motor/Bank     | Value          |
-|---------------|----------------|----------------|----------------|
-|            28 | 0 (don't care) | 0 (don't care) | 0 (don't care) |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 28 | 0 (don't care) | 0 (don't care) | 0 (don't care) |
 
 ## Example
 
@@ -2071,17 +2071,17 @@ STOP
 
 Binary Form of STOP
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 1C h    |
-| Type               | 00 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | 1D h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 1C h |
+| Type | 00 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 1D h |
 
 <!-- image -->
 
@@ -2107,10 +2107,10 @@ SCO &lt;coordinate number&gt;, &lt;motor number&gt;, &lt;position&gt;
 
 Binary Representation
 
-| Instruction   | Type                | Motor/Bank     | Value                 |
-|---------------|---------------------|----------------|-----------------------|
-| 30            | <coordinate number> | <motor number> | <position>            |
-|               | 0...20              | 0              | - 2 31 . . . 2 31 - 1 |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 30 | <coordinate number> | <motor number> | <position> |
+|  | 0...20 | 0 | - 2 31 . . . 2 31 - 1 |
 
 ## Example
 
@@ -2122,17 +2122,17 @@ SCO 1, 0, 1000
 
 Binary Form of SCO 1, 0, 1000
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 1E h    |
-| Type               | 01 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 03 h    |
-| Value (Byte 0)     | E8 h    |
-| Checksum           | 0B h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 1E h |
+| Type | 01 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 03 h |
+| Value (Byte 0) | E8 h |
+| Checksum | 0B h |
 
 Two special functions of this command have been introduced to copy all coordinates or one selected coordinate to the EEPROM. These functions can be accessed using the following special forms of the SCO command:
 
@@ -2147,8 +2147,8 @@ Using this command, a previously stored coordinate can be read back. In standalo
 
 Coordinate #0 is always stored in RAM only.
 
-| Note   |
-|--------|
+| Note |
+| - |
 
 Internal function: The desired value is read out of the internal coordinate array, copied to the accumulator register and, in direct mode, returned in the value /uniFB01eld of the reply.
 
@@ -2162,14 +2162,14 @@ SCO, CCO, ACO, MVP COORD
 
 Binary Representation
 
-|   Instruction | Type                       | Motor/Bank       | Value          |
-|---------------|----------------------------|------------------|----------------|
-|            31 | <coordinate number> 0...20 | <motor number> 0 | 0 (don't care) |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 31 | <coordinate number> 0...20 | <motor number> 0 | 0 (don't care) |
 
 Reply in Direct Mode
 
-| Status   | Value                      |
-|----------|----------------------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Value read by this command |
 
 ## Example
@@ -2178,17 +2178,17 @@ Get coordinate #1 of motor #0. Mnemonic: GCO 1, 0
 
 ## Binary Form of GCO 1, 0
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 1F h    |
-| Type               | 01 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | 21 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 1F h |
+| Type | 01 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 21 h |
 
 <!-- image -->
 
@@ -2221,14 +2221,14 @@ CCO &lt;coordinate number&gt;, &lt;motor number&gt;
 
 Binary Representation
 
-|   Instruction | Type                       | Motor/Bank       | Value          |
-|---------------|----------------------------|------------------|----------------|
-|            32 | <coordinate number> 0...20 | <motor number> 0 | 0 (don't care) |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 32 | <coordinate number> 0...20 | <motor number> 0 | 0 (don't care) |
 
 Reply in Direct Mode
 
-| Status   | Value                      |
-|----------|----------------------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Value read by this command |
 
 ## Example
@@ -2241,17 +2241,17 @@ CCO 3, 0
 
 Binary Form of CCO 3, 0
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 20 h    |
-| Type               | 01 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | 22 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 20 h |
+| Type | 01 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 22 h |
 
 <!-- image -->
 
@@ -2275,14 +2275,14 @@ ACO &lt;coordinate number&gt;, &lt;motor number&gt;
 
 Binary Representation
 
-|   Instruction | Type                       | Motor/Bank       | Value          |
-|---------------|----------------------------|------------------|----------------|
-|            39 | <coordinate number> 0...20 | <motor number> 0 | 0 (don't care) |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 39 | <coordinate number> 0...20 | <motor number> 0 | 0 (don't care) |
 
 Reply in Direct Mode
 
-| Status   | Value      |
-|----------|------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Don't care |
 
 ## Example
@@ -2295,17 +2295,17 @@ ACO 1, 0
 
 Binary Form of ACO 1, 0
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 27 h    |
-| Type               | 01 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | 29 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 27 h |
+| Type | 01 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 29 h |
 
 <!-- image -->
 
@@ -2323,14 +2323,14 @@ Binary Representation
 
 Related commands:
 
-|   Instruction | Type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | Motor/Bank     | Value          |
-|---------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------|----------------|
-|            33 | 0 ADD - add X register to accumulator 1 SUB - subtract X register from accumulator 2 MUL - multiply accumulator by X register 3 DIV - divide accumulator by X register 4 MOD-modulo divide accumulator by X register 5 AND - logical and accumulator with X register 6 OR - logical or accumulator with X register 7 XOR - logical exor accumulator with X register 8 NOT - logical invert X register 9 LOAD - copy accumulator to X register 10 SWAP - swap accumulator and X register | 0 (don't care) | 0 (don't care) |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 33 | 0 ADD - add X register to accumulator 1 SUB - subtract X register from accumulator 2 MUL - multiply accumulator by X register 3 DIV - divide accumulator by X register 4 MOD-modulo divide accumulator by X register 5 AND - logical and accumulator with X register 6 OR - logical or accumulator with X register 7 XOR - logical exor accumulator with X register 8 NOT - logical invert X register 9 LOAD - copy accumulator to X register 10 SWAP - swap accumulator and X register | 0 (don't care) | 0 (don't care) |
 
 Reply in Direct Mode
 
-| Status   | Value      |
-|----------|------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Don't care |
 
 ## Example
@@ -2341,17 +2341,17 @@ Multiply accumulator and X register. Mnemonic: CALCX MUL
 
 ## Binary Form of CALCX MUL
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 21 h    |
-| Type               | 02 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | 24 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 21 h |
+| Type | 02 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 24 h |
 
 <!-- image -->
 
@@ -2369,16 +2369,16 @@ Mnemonic: AAP &lt;parameter number&gt;, &lt;motor number&gt;
 
 Binary Representation
 
-|   Instruction | Type          |   Motor/Bank | Value   |
-|---------------|---------------|--------------|---------|
-|            34 | See chapter 4 |            0 | <value> |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 34 | See chapter 4 | 0 | <value> |
 
 Reply in Direct Mode
 
 ## Example
 
-| Status   | Value      |
-|----------|------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Don't care |
 
 Position motor #0 by a potentiometer connected to analog input #0:
@@ -2389,17 +2389,17 @@ Position motor #0 by a potentiometer connected to analog input #0:
 
 ## Binary Form of AAP 0, 0
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 22 h    |
-| Type               | 00 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | 23 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 22 h |
+| Type | 00 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 23 h |
 
 <!-- image -->
 
@@ -2421,14 +2421,14 @@ Binary Representation
 
 Related commands:
 
-|   Instruction | Type               | Motor/Bank          | Value          |
-|---------------|--------------------|---------------------|----------------|
-|            35 | <parameter number> | 0/2/3 <bank number> | 0 (don't care) |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 35 | <parameter number> | 0/2/3 <bank number> | 0 (don't care) |
 
 Reply in Direct Mode
 
-| Status   | Value      |
-|----------|------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Don't care |
 
 ## Example
@@ -2437,17 +2437,17 @@ Copy accumulator to user variable #42: Mnemonic: AGP 42, 2
 
 Binary Form of AGP 42, 2
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 23 h    |
-| Type               | 2A h    |
-| Motor/Bank         | 02 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | 50 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 23 h |
+| Type | 2A h |
+| Motor/Bank | 02 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 50 h |
 
 <!-- image -->
 
@@ -2470,14 +2470,14 @@ Binary Representation
 
 CLE &lt;/uniFB02ags&gt;
 
-|   Instruction | Type                                                                                                                                                                       | Motor/Bank     | Value          |
-|---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------|----------------|
-|            36 | 0 ALL - all /uniFB02ags 1 - (ETO) timeout /uniFB02ag 2 - (EAL) alarm /uniFB02ag 3 - (EDV) deviation /uniFB02ag 4 - (EPO) position /uniFB02ag 5 - (ESD) shutdown /uniFB02ag | 0 (don't care) | 0 (don't care) |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 36 | 0 ALL - all /uniFB02ags 1 - (ETO) timeout /uniFB02ag 2 - (EAL) alarm /uniFB02ag 3 - (EDV) deviation /uniFB02ag 4 - (EPO) position /uniFB02ag 5 - (ESD) shutdown /uniFB02ag | 0 (don't care) | 0 (don't care) |
 
 Reply in Direct Mode
 
-| Status   | Value      |
-|----------|------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Don't care |
 
 ## Example
@@ -2488,17 +2488,17 @@ Reset the timeout /uniFB02ag. Mnemonic: CLE ETO
 
 ## Binary Form of CLE ETO
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 24 h    |
-| Type               | 01 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | 26 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 24 h |
+| Type | 01 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 26 h |
 
 <!-- image -->
 
@@ -2520,14 +2520,14 @@ EI &lt;interrupt number&gt;
 
 Binary Representation
 
-|   Instruction | Type               | Motor/Bank     | Value          |
-|---------------|--------------------|----------------|----------------|
-|            25 | <interrupt number> | 0 (don't care) | 0 (don't care) |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 25 | <interrupt number> | 0 (don't care) | 0 (don't care) |
 
 Reply in Direct Mode
 
-| Status   | Value      |
-|----------|------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Don't care |
 
 ## Example
@@ -2536,17 +2536,17 @@ Globally enable interrupt processing: Mnemonic: EI 255
 
 Binary Form of EI 255
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 19 h    |
-| Type               | FF h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | 19 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 19 h |
+| Type | FF h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 19 h |
 
 <!-- image -->
 
@@ -2568,14 +2568,14 @@ DI &lt;interrupt number&gt;
 
 Binary Representation
 
-|   Instruction | Type               | Motor/Bank     | Value          |
-|---------------|--------------------|----------------|----------------|
-|            26 | <interrupt number> | 0 (don't care) | 0 (don't care) |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 26 | <interrupt number> | 0 (don't care) | 0 (don't care) |
 
 Reply in Direct Mode
 
-| Status   | Value      |
-|----------|------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Don't care |
 
 ## Example
@@ -2584,17 +2584,17 @@ Globally disable interrupt processing: Mnemonic: DI 255
 
 Binary Form of DI 255
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 1A h    |
-| Type               | FF h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | 1A h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 1A h |
+| Type | FF h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 1A h |
 
 <!-- image -->
 
@@ -2614,12 +2614,12 @@ VECT &lt;interrupt number&gt;, &lt;label&gt;
 
 Binary Representation
 
-|   Instruction | Type               | Motor/Bank     | Value   |
-|---------------|--------------------|----------------|---------|
-|            37 | <interrupt number> | 0 (don't care) | <label> |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 37 | <interrupt number> | 0 (don't care) | <label> |
 
-| Status   | Value      |
-|----------|------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Don't care |
 
 ## Example
@@ -2634,18 +2634,18 @@ De/uniFB01ne interrupt vector for timer #0 interrupt:
 
 ## Binary Form of VECT (Assuming Label is at Address 50)
 
-| ing Label is at Address 50)   | ing Label is at Address 50)   |
-|-------------------------------|-------------------------------|
-| Field                         | Value                         |
-| Target address                | 01 h                          |
-| Instruction number            | 25 h                          |
-| Type                          | FF h                          |
-| Motor/Bank                    | 00 h                          |
-| Value (Byte 3)                | 00 h                          |
-| Value (Byte 2)                | 00 h                          |
-| Value (Byte 1)                | 00 h                          |
-| Value (Byte 0)                | 32 h                          |
-| Checksum                      | 58 h                          |
+| ing Label is at Address 50) | ing Label is at Address 50) |
+| - | - |
+| Field | Value |
+| Target address | 01 h |
+| Instruction number | 25 h |
+| Type | FF h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 32 h |
+| Checksum | 58 h |
 
 <!-- image -->
 
@@ -2667,14 +2667,14 @@ EI, DI, VECT
 
 Binary Representation
 
-|   Instruction | Type               | Motor/Bank     | Value          |
-|---------------|--------------------|----------------|----------------|
-|            38 | <interrupt number> | 0 (don't care) | 0 (don't care) |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 38 | <interrupt number> | 0 (don't care) | 0 (don't care) |
 
 Reply in Direct Mode
 
-| Status   | Value      |
-|----------|------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Don't care |
 
 ## Example
@@ -2683,17 +2683,17 @@ Return from an interrupt handling routine. Mnemonic: RETI
 
 Binary Form of RETI
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 26 h    |
-| Type               | FF h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | 27 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 26 h |
+| Type | FF h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 27 h |
 
 <!-- image -->
 
@@ -2713,14 +2713,14 @@ CALCVV &lt;operation&gt;, &lt;var1&gt;, &lt;var2&gt;
 
 Binary Representation
 
-|   Instruction | Type                                                                                                                                                                                                                                                                                                                                                                                                                                                          | Motor/Bank         | Value            |
-|---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------|------------------|
-|            40 | 0 ADD - add <var2> to <var1> 1 SUB - subtract <var2> from <var1> 2 MUL - multiply <var2> with <var1> 3 DIV - divide <var2> by <var1> 4 MOD-modulo divide <var2> by <var1> 5 AND - logical and <var2> with <var1> 6 OR - logical or <var2> with <var1> 7 XOR - logical exor <var2> with <var1> 8 NOT - copy logical inverted <var2> to <var1> 9 LOAD - copy <var2> to <var1> 10 SWAP - swap contents of <var1> and <var2> 11 COMP - compare <var1> with <var2> | 0 <var1> (0...255) | <var2> (0...255) |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 40 | 0 ADD - add <var2> to <var1> 1 SUB - subtract <var2> from <var1> 2 MUL - multiply <var2> with <var1> 3 DIV - divide <var2> by <var1> 4 MOD-modulo divide <var2> by <var1> 5 AND - logical and <var2> with <var1> 6 OR - logical or <var2> with <var1> 7 XOR - logical exor <var2> with <var1> 8 NOT - copy logical inverted <var2> to <var1> 9 LOAD - copy <var2> to <var1> 10 SWAP - swap contents of <var1> and <var2> 11 COMP - compare <var1> with <var2> | 0 <var1> (0...255) | <var2> (0...255) |
 
 Reply in Direct Mode
 
-| Status   | Value      |
-|----------|------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Don't care |
 
 ## Example
@@ -2733,31 +2733,31 @@ CALCVV SUB, 65, 42
 
 <!-- image -->
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 28 h    |
-| Type               | 01 h    |
-| Motor/Bank         | 41 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 2A h    |
-| Checksum           | 95 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 28 h |
+| Type | 01 h |
+| Motor/Bank | 41 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 2A h |
+| Checksum | 95 h |
 
 Reply (Status = No Error, Value = 0:
 
-| Field          | Value   |
-|----------------|---------|
-| Host address   | 02 h    |
-| Target address | 01 h    |
-| Status         | 64 h    |
-| Instruction    | 28 h    |
-| Value (Byte 3) | 00 h    |
-| Value (Byte 2) | 00 h    |
-| Value (Byte 1) | 00 h    |
-| Value (Byte 0) | 00 h    |
-| Checksum       | 8F h    |
+| Field | Value |
+| - | - |
+| Host address | 02 h |
+| Target address | 01 h |
+| Status | 64 h |
+| Instruction | 28 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 8F h |
 
 <!-- image -->
 
@@ -2777,14 +2777,14 @@ Binary Representation
 
 Related commands:
 
-|   Instruction | Type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          | Motor/Bank        | Value          |
-|---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|----------------|
-|            41 | 0 ADD - add accumulator to <var> 1 SUB - subtract accumulator from <var> 2 MUL - multiply <var> with accumulator 3 DIV - divide <var> by accumulator 4 MOD-modulo divide <var> by accumulator 5 AND - logical and <var> with accumulator 6 OR - logical or <var> with accumulator 7 XOR - logical exor <var> with accumulator 8 NOT - copy logical inverted accumulator to <var> 9 LOAD - copy accumulator to <var> 10 SWAP - swap contents of <var> and accumulator 11 COMP - compare <var> with accumulator | 0 <var> (0...255) | 0 (don't care) |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 41 | 0 ADD - add accumulator to <var> 1 SUB - subtract accumulator from <var> 2 MUL - multiply <var> with accumulator 3 DIV - divide <var> by accumulator 4 MOD-modulo divide <var> by accumulator 5 AND - logical and <var> with accumulator 6 OR - logical or <var> with accumulator 7 XOR - logical exor <var> with accumulator 8 NOT - copy logical inverted accumulator to <var> 9 LOAD - copy accumulator to <var> 10 SWAP - swap contents of <var> and accumulator 11 COMP - compare <var> with accumulator | 0 <var> (0...255) | 0 (don't care) |
 
 Reply in Direct Mode
 
-| Status   | Value      |
-|----------|------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Don't care |
 
 ## Example
@@ -2797,31 +2797,31 @@ CALCVA SUB, 27
 
 <!-- image -->
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 29 h    |
-| Type               | 01 h    |
-| Motor/Bank         | 1B h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | 46 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 29 h |
+| Type | 01 h |
+| Motor/Bank | 1B h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 46 h |
 
 Reply (Status = No Error, Value=0:
 
-| Field          | Value   |
-|----------------|---------|
-| Host address   | 02 h    |
-| Target address | 01 h    |
-| Status         | 64 h    |
-| Instruction    | 29 h    |
-| Value (Byte 3) | 00 h    |
-| Value (Byte 2) | 00 h    |
-| Value (Byte 1) | 00 h    |
-| Value (Byte 0) | 00 h    |
-| Checksum       | 90 h    |
+| Field | Value |
+| - | - |
+| Host address | 02 h |
+| Target address | 01 h |
+| Status | 64 h |
+| Instruction | 29 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 90 h |
 
 <!-- image -->
 
@@ -2841,14 +2841,14 @@ Binary Representation
 
 Related commands:
 
-|   Instruction | Type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          | Motor/Bank        | Value          |
-|---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|----------------|
-|            42 | 0 ADD - add <var> to accumulator 1 SUB - subtract <var> from accumulator 2 MUL - multiply accumulator with <var> 3 DIV - divide accumulator by <var> 4 MOD-modulo divide accumulator by <var> 5 AND - logical and accumulator with <var> 6 OR - logical or accumulator with <var> 7 XOR - logical exor accumulator with <var> 8 NOT - copy logical inverted <var> to accumulator 9 LOAD - copy <var> to accumulator 10 SWAP - swap contents of <var> and accumulator 11 COMP - compare accumulator with <var> | 0 <var> (0...255) | 0 (don't care) |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 42 | 0 ADD - add <var> to accumulator 1 SUB - subtract <var> from accumulator 2 MUL - multiply accumulator with <var> 3 DIV - divide accumulator by <var> 4 MOD-modulo divide accumulator by <var> 5 AND - logical and accumulator with <var> 6 OR - logical or accumulator with <var> 7 XOR - logical exor accumulator with <var> 8 NOT - copy logical inverted <var> to accumulator 9 LOAD - copy <var> to accumulator 10 SWAP - swap contents of <var> and accumulator 11 COMP - compare accumulator with <var> | 0 <var> (0...255) | 0 (don't care) |
 
 Reply in Direct Mode
 
-| Status   | Value      |
-|----------|------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Don't care |
 
 ## Example
@@ -2857,31 +2857,31 @@ Subtract user variable #27 from accumulator. Mnemonic: CALCXV SUB, 27
 
 <!-- image -->
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 2A h    |
-| Type               | 01 h    |
-| Motor/Bank         | 1B h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | 47 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 2A h |
+| Type | 01 h |
+| Motor/Bank | 1B h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 47 h |
 
 Reply (Status = No Error, Value = 0:
 
-| Field          | Value   |
-|----------------|---------|
-| Host address   | 02 h    |
-| Target address | 01 h    |
-| Status         | 64 h    |
-| Instruction    | 2A h    |
-| Value (Byte 3) | 00 h    |
-| Value (Byte 2) | 00 h    |
-| Value (Byte 1) | 00 h    |
-| Value (Byte 0) | 00 h    |
-| Checksum       | 91 h    |
+| Field | Value |
+| - | - |
+| Host address | 02 h |
+| Target address | 01 h |
+| Status | 64 h |
+| Instruction | 2A h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 91 h |
 
 <!-- image -->
 
@@ -2901,14 +2901,14 @@ Binary Representation
 
 Related commands:
 
-|   Instruction | Type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              | Motor/Bank        | Value          |
-|---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|----------------|
-|            43 | 0 ADD - add X register to <var> 1 SUB - subtract X register from <var> 2 MUL - multiply <var> with X register 3 DIV - divide <var> by X register 4 MOD-modulo divide <var> by X register 5 AND - logical and <var> with X register 6 OR - logical or <var> with X register 7 XOR - logical exor <var> with X register 8 NOT - copy logical inverted X register to <var> 9 LOAD - copy X register to <var> 10 SWAP - swap contents of <var> and X register 11 COMP - compare <var> with X register | 0 <var> (0...255) | 0 (don't care) |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 43 | 0 ADD - add X register to <var> 1 SUB - subtract X register from <var> 2 MUL - multiply <var> with X register 3 DIV - divide <var> by X register 4 MOD-modulo divide <var> by X register 5 AND - logical and <var> with X register 6 OR - logical or <var> with X register 7 XOR - logical exor <var> with X register 8 NOT - copy logical inverted X register to <var> 9 LOAD - copy X register to <var> 10 SWAP - swap contents of <var> and X register 11 COMP - compare <var> with X register | 0 <var> (0...255) | 0 (don't care) |
 
 Reply in Direct Mode
 
-| Status   | Value      |
-|----------|------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Don't care |
 
 ## Example
@@ -2917,31 +2917,31 @@ Subtract X register from user variable #27. Mnemonic: CALCVX SUB, 27
 
 <!-- image -->
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 2B h    |
-| Type               | 01 h    |
-| Motor/Bank         | 1B h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | 48 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 2B h |
+| Type | 01 h |
+| Motor/Bank | 1B h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 48 h |
 
 Reply (Status = No Error, Value = 0:
 
-| Field          | Value   |
-|----------------|---------|
-| Host address   | 02 h    |
-| Target address | 01 h    |
-| Status         | 64 h    |
-| Instruction    | 2B h    |
-| Value (Byte 3) | 00 h    |
-| Value (Byte 2) | 00 h    |
-| Value (Byte 1) | 00 h    |
-| Value (Byte 0) | 00 h    |
-| Checksum       | 92 h    |
+| Field | Value |
+| - | - |
+| Host address | 02 h |
+| Target address | 01 h |
+| Status | 64 h |
+| Instruction | 2B h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 92 h |
 
 <!-- image -->
 
@@ -2959,14 +2959,14 @@ Binary Representation
 
 ## Binary representation
 
-|   Instruction | Type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              | Motor/Bank        | Value          |
-|---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|----------------|
-|            44 | 0 ADD - add <var> to X register 1 SUB - subtract <var> from X register 2 MUL - multiply X register with <var> 3 DIV - divide X register by <var> 4 MOD-modulo divide X register by <var> 5 AND - logical and X register with <var> 6 OR - logical or X register with <var> 7 XOR - logical exor X register with <var> 8 NOT - copy logical inverted <var> to X register 9 LOAD - copy <var> to X register 10 SWAP - swap contents of <var> and X register 11 COMP - compare X register with <var> | 0 <var> (0...255) | 0 (don't care) |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 44 | 0 ADD - add <var> to X register 1 SUB - subtract <var> from X register 2 MUL - multiply X register with <var> 3 DIV - divide X register by <var> 4 MOD-modulo divide X register by <var> 5 AND - logical and X register with <var> 6 OR - logical or X register with <var> 7 XOR - logical exor X register with <var> 8 NOT - copy logical inverted <var> to X register 9 LOAD - copy <var> to X register 10 SWAP - swap contents of <var> and X register 11 COMP - compare X register with <var> | 0 <var> (0...255) | 0 (don't care) |
 
 Reply in Direct Mode
 
-| Status   | Value      |
-|----------|------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Don't care |
 
 ## Example
@@ -2975,31 +2975,31 @@ Subtract user variable #27 from X register. Mnemonic: CALCXV SUB, 27
 
 <!-- image -->
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 2C h    |
-| Type               | 01 h    |
-| Motor/Bank         | 1B h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | 49 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 2C h |
+| Type | 01 h |
+| Motor/Bank | 1B h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 49 h |
 
 Reply (Status = No Error, Value = 0:
 
-| Field          | Value   |
-|----------------|---------|
-| Host address   | 02 h    |
-| Target address | 01 h    |
-| Status         | 64 h    |
-| Instruction    | 2C h    |
-| Value (Byte 3) | 00 h    |
-| Value (Byte 2) | 00 h    |
-| Value (Byte 1) | 00 h    |
-| Value (Byte 0) | 00 h    |
-| Checksum       | 93 h    |
+| Field | Value |
+| - | - |
+| Host address | 02 h |
+| Target address | 01 h |
+| Status | 64 h |
+| Instruction | 2C h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 93 h |
 
 <!-- image -->
 
@@ -3019,14 +3019,14 @@ CALCVA, CALCAV, CALCVX, CALCXV, CALCVV
 
 ## Binary representation
 
-|   Instruction | Type                                                                                                                                                                                                                                                                                                                                                                                                             | Motor/Bank        | Value   |
-|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|---------|
-|            45 | 0 ADD - add <value> to <var> 1 SUB - subtract <value> from <var> 2 MUL - multiply <var> with <value> 3 DIV - divide <var> by <value> 4 MOD-modulo divide <var> by <value> 5 AND - logical and <var> with <value> 6 OR - logical or <var> with <value> 7 XOR - logical exor <var> with <value> 8 NOT - logical invert <var> (<value> ignored) 9 LOAD - copy <value> to <var> 11 COMP - compare <var> with <value> | 0 <var> (0...255) | <value> |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 45 | 0 ADD - add <value> to <var> 1 SUB - subtract <value> from <var> 2 MUL - multiply <var> with <value> 3 DIV - divide <var> by <value> 4 MOD-modulo divide <var> by <value> 5 AND - logical and <var> with <value> 6 OR - logical or <var> with <value> 7 XOR - logical exor <var> with <value> 8 NOT - logical invert <var> (<value> ignored) 9 LOAD - copy <value> to <var> 11 COMP - compare <var> with <value> | 0 <var> (0...255) | <value> |
 
 Reply in Direct Mode
 
-| Status   | Value      |
-|----------|------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Don't care |
 
 ## Example
@@ -3039,31 +3039,31 @@ CALCV SUB, 27, 5000
 
 <!-- image -->
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 2D h    |
-| Type               | 01 h    |
-| Motor/Bank         | 1B h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 13 h    |
-| Value (Byte 0)     | 88 h    |
-| Checksum           | E5 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 2D h |
+| Type | 01 h |
+| Motor/Bank | 1B h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 13 h |
+| Value (Byte 0) | 88 h |
+| Checksum | E5 h |
 
 Reply (Status= No Error, Value = 5000:
 
-| Field          | Value   |
-|----------------|---------|
-| Host address   | 02 h    |
-| Target address | 01 h    |
-| Status         | 64 h    |
-| Instruction    | 2D h    |
-| Value (Byte 3) | 00 h    |
-| Value (Byte 2) | 00 h    |
-| Value (Byte 1) | 13 h    |
-| Value (Byte 0) | 88 h    |
-| Checksum       | 2F h    |
+| Field | Value |
+| - | - |
+| Host address | 02 h |
+| Target address | 01 h |
+| Status | 64 h |
+| Instruction | 2D h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 13 h |
+| Value (Byte 0) | 88 h |
+| Checksum | 2F h |
 
 <!-- image -->
 
@@ -3079,9 +3079,9 @@ Mnemonic: RST &lt;label&gt;
 
 Binary Representation
 
-|   Instruction | Type           | Motor/Bank     | Value             |
-|---------------|----------------|----------------|-------------------|
-|            48 | 0 (don't care) | 0 (don't care) | <restart address> |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 48 | 0 (don't care) | 0 (don't care) | <restart address> |
 
 ## Example
 
@@ -3099,18 +3099,18 @@ Binary form of the RST Entry command when the label Entry is at address 10:
 
 Binary Form of RST Entry (As-
 
-| suming 'Entry' at Address 10)   | suming 'Entry' at Address 10)   |
-|---------------------------------|---------------------------------|
-| Field                           | Value                           |
-| Target address                  | 01 h                            |
-| Instruction number              | 30 h                            |
-| Type                            | 00 h                            |
-| Motor/Bank                      | 00 h                            |
-| Value (Byte 3)                  | 00 h                            |
-| Value (Byte 2)                  | 00 h                            |
-| Value (Byte 1)                  | 00 h                            |
-| Value (Byte 0)                  | 0A h                            |
-| Checksum                        | 3A h                            |
+| suming 'Entry' at Address 10) | suming 'Entry' at Address 10) |
+| - | - |
+| Field | Value |
+| Target address | 01 h |
+| Instruction number | 30 h |
+| Type | 00 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 0A h |
+| Checksum | 3A h |
 
 <!-- image -->
 
@@ -3128,9 +3128,9 @@ DJNZ &lt;var&gt;, &lt;label&gt;
 
 Binary Representation
 
-|   Instruction | Type                      | Motor/Bank     | Value          |
-|---------------|---------------------------|----------------|----------------|
-|            49 | <user variable> (0...255) | 0 (don't care) | <jump address> |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 49 | <user variable> (0...255) | 0 (don't care) | <jump address> |
 
 ## Example
 
@@ -3146,18 +3146,18 @@ Binary form of the DJNZ 42, Loop command when the label Loop is at address 1:
 
 Binary Form of DJNZ Loop (As-
 
-| suming 'Loop' at Address 1)   | suming 'Loop' at Address 1)   |
-|-------------------------------|-------------------------------|
-| Field                         | Value                         |
-| Target address                | 01 h                          |
-| Instruction number            | 31 h                          |
-| Type                          | 64 h                          |
-| Motor/Bank                    | 00 h                          |
-| Value (Byte 3)                | 00 h                          |
-| Value (Byte 2)                | 00 h                          |
-| Value (Byte 1)                | 00 h                          |
-| Value (Byte 0)                | 01 h                          |
-| Checksum                      | 97 h                          |
+| suming 'Loop' at Address 1) | suming 'Loop' at Address 1) |
+| - | - |
+| Field | Value |
+| Target address | 01 h |
+| Instruction number | 31 h |
+| Type | 64 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 01 h |
+| Checksum | 97 h |
 
 <!-- image -->
 
@@ -3173,9 +3173,9 @@ Mnemonic: CALL &lt;condition&gt;, &lt;label&gt;
 
 Binary Representation
 
-|   Instruction | Type                                                                                                                                                                                                                         | Motor/Bank     | Value          |
-|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------|----------------|
-|            21 | 0 ZE - zero 1 NZ - not zero 2 EQ - equal 3 NE - not equal 4 GT - greater 5 GE - greater/equal 6 LT - lower 7 LE - lower/equal 8 ETO - time out error 9 EAL - external alarm 10 EDV - deviation error 11 EPO - position error | 0 (don't care) | <jump address> |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 21 | 0 ZE - zero 1 NZ - not zero 2 EQ - equal 3 NE - not equal 4 GT - greater 5 GE - greater/equal 6 LT - lower 7 LE - lower/equal 8 ETO - time out error 9 EAL - external alarm 10 EDV - deviation error 11 EPO - position error | 0 (don't care) | <jump address> |
 
 ## Example
 
@@ -3193,18 +3193,18 @@ Loop: 2 GIO 0, 1 //read analog value CALC SUB, 512 //subtract 512 4 COMP 0 //com
 
 Binary Form of
 
-| CALL LT, RunLeft (Assuming 'RunLeft' at Address 100)   | CALL LT, RunLeft (Assuming 'RunLeft' at Address 100)   |
-|--------------------------------------------------------|--------------------------------------------------------|
-| Field                                                  | Value                                                  |
-| Target address                                         | 01 h                                                   |
-| Instruction number                                     | 50 h                                                   |
-| Type                                                   | 06 h                                                   |
-| Motor/Bank                                             | 00 h                                                   |
-| Value (Byte 3)                                         | 00 h                                                   |
-| Value (Byte 2)                                         | 00 h                                                   |
-| Value (Byte 1)                                         | 00 h                                                   |
-| Value (Byte 0)                                         | 64 h                                                   |
-| Checksum                                               | BB h                                                   |
+| CALL LT, RunLeft (Assuming 'RunLeft' at Address 100) | CALL LT, RunLeft (Assuming 'RunLeft' at Address 100) |
+| - | - |
+| Field | Value |
+| Target address | 01 h |
+| Instruction number | 50 h |
+| Type | 06 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 64 h |
+| Checksum | BB h |
 
 <!-- image -->
 
@@ -3234,16 +3234,16 @@ Binary Representation
 
 Related commands:
 
-|   Instruction | Type                   | Motor/Bank   | Value          |
-|---------------|------------------------|--------------|----------------|
-|            46 | 0 - ABS - absolute     | 0            | 0 (don't care) |
-|            46 | 1 - REL - relative     | 0            | 0 (don't care) |
-|            46 | 2 - COORD - coordinate | 0...255      | 0 (don't care) |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 46 | 0 - ABS - absolute | 0 | 0 (don't care) |
+| 46 | 1 - REL - relative | 0 | 0 (don't care) |
+| 46 | 2 - COORD - coordinate | 0...255 | 0 (don't care) |
 
 Reply in Direct Mode
 
-| Status   | Value      |
-|----------|------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Don't care |
 
 ## Example
@@ -3252,17 +3252,17 @@ Move motor 0 to position speci/uniFB01ed by accumulator. Mnemonic: MVPA ABS, 0
 
 <!-- image -->
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 2E h    |
-| Type               | 00 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | 2F h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 2E h |
+| Type | 00 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 2F h |
 
 <!-- image -->
 
@@ -3282,14 +3282,14 @@ RORA, MST, SAP, GAP
 
 Binary Representation
 
-|   Instruction | Type           | Motor/Bank     | Value          |
-|---------------|----------------|----------------|----------------|
-|            50 | 0 (don't care) | 0 (don't care) | 0 (don't care) |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 50 | 0 (don't care) | 0 (don't care) | 0 (don't care) |
 
 Reply in Direct Mode
 
-| Status   | Value      |
-|----------|------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Don't care |
 
 ## Example
@@ -3298,17 +3298,17 @@ Rotate left motor 0, velocity speci/uniFB01ed by accumulator. Mnemonic: ROLA 0.
 
 Binary Form of ROLA 0
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 32 h    |
-| Type               | 00 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | 33 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 32 h |
+| Type | 00 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 33 h |
 
 <!-- image -->
 
@@ -3328,14 +3328,14 @@ ROLA, MST, SAP, GAP
 
 Binary Representation
 
-|   Instruction | Type           | Motor/Bank     | Value          |
-|---------------|----------------|----------------|----------------|
-|            51 | 0 (don't care) | 0 (don't care) | 0 (don't care) |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 51 | 0 (don't care) | 0 (don't care) | 0 (don't care) |
 
 Reply in Direct Mode
 
-| Status   | Value      |
-|----------|------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Don't care |
 
 ## Example
@@ -3344,17 +3344,17 @@ Rotate right motor 0, velocity speci/uniFB01ed by accumulator. Mnemonic: RORA 0.
 
 Binary Form of RORA 0
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 33 h    |
-| Type               | 00 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | 33 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 33 h |
+| Type | 00 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 33 h |
 
 <!-- image -->
 
@@ -3374,14 +3374,14 @@ AIV, GIV
 
 Binary Representation
 
-|   Instruction | Type           | Motor/Bank     | Value   |
-|---------------|----------------|----------------|---------|
-|            55 | 0 (don't care) | 0 (don't care) | <value> |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 55 | 0 (don't care) | 0 (don't care) | <value> |
 
 Reply in Direct Mode
 
-| Status   | Value      |
-|----------|------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Don't care |
 
 ## Example
@@ -3390,17 +3390,17 @@ Copy the value 3 to the user variable indexed by the X register. Mnemonic: SIV 3
 
 Binary Form of SIV 3
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 37 h    |
-| Type               | 00 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 03 h    |
-| Checksum           | 3B h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 37 h |
+| Type | 00 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 03 h |
+| Checksum | 3B h |
 
 <!-- image -->
 
@@ -3422,14 +3422,14 @@ GIV
 
 Binary Representation
 
-|   Instruction | Type           | Motor/Bank     | Value          |
-|---------------|----------------|----------------|----------------|
-|            55 | 0 (don't care) | 0 (don't care) | 0 (don't care) |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 55 | 0 (don't care) | 0 (don't care) | 0 (don't care) |
 
 Reply in Direct Mode
 
-| Status   | Value      |
-|----------|------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Don't care |
 
 ## Example
@@ -3438,17 +3438,17 @@ Read the user variable indexed by the X register. Mnemonic: GIV.
 
 Binary Form of GIV
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 38 h    |
-| Type               | 00 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 03 h    |
-| Checksum           | 39 h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 38 h |
+| Type | 00 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 03 h |
+| Checksum | 39 h |
 
 <!-- image -->
 
@@ -3470,14 +3470,14 @@ AIV
 
 Binary Representation
 
-|   Instruction | Type           | Motor/Bank     | Value   |
-|---------------|----------------|----------------|---------|
-|            55 | 0 (don't care) | 0 (don't care) | <value> |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 55 | 0 (don't care) | 0 (don't care) | <value> |
 
 Reply in Direct Mode
 
-| Status   | Value      |
-|----------|------------|
+| Status | Value |
+| - | - |
 | 100 - OK | Don't care |
 
 ## Example
@@ -3486,17 +3486,17 @@ Copy the accumulator to the user variable indexed by the X register. Mnemonic: A
 
 Binary Form of AIV
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 39 h    |
-| Type               | 00 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 00 h    |
-| Checksum           | 3A h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 39 h |
+| Type | 00 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 00 h |
+| Checksum | 3A h |
 
 <!-- image -->
 
@@ -3514,14 +3514,14 @@ None
 
 Binary Representation
 
-| Instruction   | Type                 | Motor/Bank             | Value                  |
-|---------------|----------------------|------------------------|------------------------|
-| 64...71       | <user de/uniFB01ned> | 0 <user de/uniFB01ned> | 0 <user de/uniFB01ned> |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 64...71 | <user de/uniFB01ned> | 0 <user de/uniFB01ned> | 0 <user de/uniFB01ned> |
 
 Reply in Direct Mode
 
-| Status   | Value              |
-|----------|--------------------|
+| Status | Value |
+| - | - |
 | 100 - OK | User de/uniFB01ned |
 
 <!-- image -->
@@ -3538,9 +3538,9 @@ Send an additional reply when a motor has reached its target position.
 
 Binary Representation
 
-|   Instruction | Type   | Motor/Bank     | Value    |
-|---------------|--------|----------------|----------|
-|           138 | 0/1    | 0 (don't care) | Always 1 |
+| Instruction | Type | Motor/Bank | Value |
+| - | - | - | - |
+| 138 | 0/1 | 0 (don't care) | Always 1 |
 
 With command 138, the value /uniFB01eld is a bit vector. It shows for which motors one would like to have a position reached message. The value /uniFB01eld contains a bit mask where every bit stands for one motor. For one motor modules like the TMCM-1290, it only makes sense to have bit 0 set. So, always set this parameter to 1 with the TMCM-1290 module. With the type /uniFB01eld set to 0, a position reached message is generated only for the next MVP command that follows this command. With type set to 1, a position reached message is generated for every MVP command that follows this command. It is recommended to use the latter option.
 
@@ -3550,47 +3550,47 @@ Get a target position reached message for each MVP command that follows.
 
 ## Binary Form for This Example
 
-| Field              | Value   |
-|--------------------|---------|
-| Target address     | 01 h    |
-| Instruction number | 8A h    |
-| Type               | 01 h    |
-| Motor/Bank         | 00 h    |
-| Value (Byte 3)     | 00 h    |
-| Value (Byte 2)     | 00 h    |
-| Value (Byte 1)     | 00 h    |
-| Value (Byte 0)     | 01 h    |
-| Checksum           | 8D h    |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Instruction number | 8A h |
+| Type | 01 h |
+| Motor/Bank | 00 h |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | 01 h |
+| Checksum | 8D h |
 
 <!-- image -->
 
 Reply in Direct Mode
 
-| Field          | Value                          |
-|----------------|--------------------------------|
-| Target address | 01 h                           |
-| Host address   | 02 h                           |
-| Status         | 64 h (100)                     |
-| Command        | 8A h (138)                     |
-| Value (Byte 3) | 00 h                           |
-| Value (Byte 2) | 00 h                           |
-| Value (Byte 1) | 00 h                           |
-| Value (Byte 0) | Motor bit mask                 |
-| Checksum       | Depends also on motor bit mask |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Host address | 02 h |
+| Status | 64 h (100) |
+| Command | 8A h (138) |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | Motor bit mask |
+| Checksum | Depends also on motor bit mask |
 
 Additional Reply after Motor Reaches Target Position
 
-| Field          | Value                          |
-|----------------|--------------------------------|
-| Target address | 01 h                           |
-| Host address   | 02 h                           |
-| Status         | 80 h (128)                     |
-| Command        | 8A h (138)                     |
-| Value (Byte 3) | 00 h                           |
-| Value (Byte 2) | 00 h                           |
-| Value (Byte 1) | 00 h                           |
-| Value (Byte 0) | Motor bit mask                 |
-| Checksum       | Depends also on motor bit mask |
+| Field | Value |
+| - | - |
+| Target address | 01 h |
+| Host address | 02 h |
+| Status | 80 h (128) |
+| Command | 8A h (138) |
+| Value (Byte 3) | 00 h |
+| Value (Byte 2) | 00 h |
+| Value (Byte 1) | 00 h |
+| Value (Byte 0) | Motor bit mask |
+| Checksum | Depends also on motor bit mask |
 
 <!-- image -->
 
@@ -3602,15 +3602,15 @@ There is a set of TMCL commands that are called TMCL control commands. These com
 
 TMCL Control Commands
 
-| Instruction               | Description                                                                                                                                    | Type                                                     | Value                             |
-|---------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------|-----------------------------------|
-| 128 - stop application    | Stop a running TMCL application.                                                                                                               | 0 (don't care)                                           | 0 (don't care)                    |
-| 129 - run application     | Start or continue TMCL program execution.                                                                                                      | 0 - from current address 1 - from speci/uniFB01c address | 0 (don't care) Starting ad- dress |
-| 130 - step application    | Execute only the next TMCL command.                                                                                                            | 0 (don't care)                                           | 0 (don't care)                    |
-| 131 - reset application   | Stop a running TMCL program. Reset program counter and stack pointer to zero. Reset accumulator and X register to zero. Reset all /uniFB02ags. | 0 (don't care)                                           | 0 (don't care)                    |
-| 132 - enter download mode | All following commands (except control commands) are not executed but stored in the TMCL memory.                                               | 0 (don't care)                                           | Start address for download        |
-| 133 - exit download mode  | End the download mode. All following commands are executed normally again.                                                                     | 0 (don't care)                                           | 0 (don't care)                    |
-| 134 - read program memory | Return contents of the speci/uniFB01ed program memory location (special reply format).                                                         | 0 (don't care)                                           | Address of memory loca- tion      |
+| Instruction | Description | Type | Value |
+| - | - | - | - |
+| 128 - stop application | Stop a running TMCL application. | 0 (don't care) | 0 (don't care) |
+| 129 - run application | Start or continue TMCL program execution. | 0 - from current address 1 - from speci/uniFB01c address | 0 (don't care) Starting ad- dress |
+| 130 - step application | Execute only the next TMCL command. | 0 (don't care) | 0 (don't care) |
+| 131 - reset application | Stop a running TMCL program. Reset program counter and stack pointer to zero. Reset accumulator and X register to zero. Reset all /uniFB02ags. | 0 (don't care) | 0 (don't care) |
+| 132 - enter download mode | All following commands (except control commands) are not executed but stored in the TMCL memory. | 0 (don't care) | Start address for download |
+| 133 - exit download mode | End the download mode. All following commands are executed normally again. | 0 (don't care) | 0 (don't care) |
+| 134 - read program memory | Return contents of the speci/uniFB01ed program memory location (special reply format). | 0 (don't care) | Address of memory loca- tion |
 
 <!-- image -->
 
@@ -3622,11 +3622,11 @@ Type
 
 Table 14: TMCL Control Commands
 
-| 135 - get application status     | Return information about the current status, depending on the type /uniFB01eld.                             | 0 - return mode, wait /uniFB02ag, memory pointer 1 - return mode, wait /uniFB02ag, program counter 2 - return accumulator 3 - return X register   | 0 (don't care)   |
-|----------------------------------|-------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|------------------|
-| 136 - get /uniFB01rmware version | Return /uniFB01rmware version in string format (special reply) or binary format).                           | 0 - string format 1 - binary format                                                                                                               | 0 (don't care)   |
-| 137 - restore factory settings   | Reset all settings in the EEPROM to their factory defaults. This command does not send a reply.             | 0 (don't care)                                                                                                                                    | Set to 1234      |
-| 255 - software reset             | Restart the CPU of the module (like a power cycle). The reply of this command might not always get through. | 0 (don't care)                                                                                                                                    | Set to 1234      |
+| 135 - get application status | Return information about the current status, depending on the type /uniFB01eld. | 0 - return mode, wait /uniFB02ag, memory pointer 1 - return mode, wait /uniFB02ag, program counter 2 - return accumulator 3 - return X register | 0 (don't care) |
+| - | - | - | - |
+| 136 - get /uniFB01rmware version | Return /uniFB01rmware version in string format (special reply) or binary format). | 0 - string format 1 - binary format | 0 (don't care) |
+| 137 - restore factory settings | Reset all settings in the EEPROM to their factory defaults. This command does not send a reply. | 0 (don't care) | Set to 1234 |
+| 255 - software reset | Restart the CPU of the module (like a power cycle). The reply of this command might not always get through. | 0 (don't care) | Set to 1234 |
 
 The commands 128, 129, 131, 136, and 255 are interesting for use in custom host applications. The other control commands are mainly being used by the TMCL-IDE.
 
@@ -3644,21 +3644,21 @@ Meaning of the Letters in the Access Column
 
 Table 15: Meaning of the Letters in the Access Column
 
-| Access Type   | Command   | Description        |
-|---------------|-----------|--------------------|
-| R             | GAP       | Parameter readable |
-| W             | SAP, AAP  | Parameter writable |
+| Access Type | Command | Description |
+| - | - | - |
+| R | GAP | Parameter readable |
+| W | SAP, AAP | Parameter writable |
 
 All Axis Parameters of the TMCM-1290 Module
 
-|   Number | Axis Parameter            | Description                                                                                                                                   | Range [Units]                        | Access   |
-|----------|---------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------|----------|
-|        0 | Target position           | The desired target position in position mode.                                                                                                 | -2147483648 ...2147483647 [ µ steps] | RW       |
-|        1 | Actual position           | The actual position of the motor. Stop the mo- tor before overwriting it. Should normally only be overwritten for reference position setting. | -2147483648 ...2147483647 [ µ steps] | RW       |
-|        2 | Target speed              | The desired speed in velocity mode. Not valid in position mode.                                                                               | -7999774 ...7999774 [pps]            | RW       |
-|        3 | Actual speed              | The actual speed of the motor.                                                                                                                | -7999774 ...7999774 [pps]            | R        |
-|        4 | Maximum positioning speed | The maximum speed used for positioning ramps.                                                                                                 | 0...7999774 [pps]                    | RW       |
-|        5 | Maximum acceleration      | Maximum acceleration in positioning ramps. Acceleration and deceleration value in velocity mode.                                              | 117...7629278 [pps 2 ]               | RW       |
+| Number | Axis Parameter | Description | Range [Units] | Access |
+| - | - | - | - | - |
+| 0 | Target position | The desired target position in position mode. | -2147483648 ...2147483647 [ µ steps] | RW |
+| 1 | Actual position | The actual position of the motor. Stop the mo- tor before overwriting it. Should normally only be overwritten for reference position setting. | -2147483648 ...2147483647 [ µ steps] | RW |
+| 2 | Target speed | The desired speed in velocity mode. Not valid in position mode. | -7999774 ...7999774 [pps] | RW |
+| 3 | Actual speed | The actual speed of the motor. | -7999774 ...7999774 [pps] | R |
+| 4 | Maximum positioning speed | The maximum speed used for positioning ramps. | 0...7999774 [pps] | RW |
+| 5 | Maximum acceleration | Maximum acceleration in positioning ramps. Acceleration and deceleration value in velocity mode. | 117...7629278 [pps 2 ] | RW |
 
 <!-- image -->
 
@@ -3672,27 +3672,27 @@ Range [Units]
 
 Access
 
-|   6 | Maximum current             | Motor current used when motor is running. The maximum value is 255, which means 100% of the maximum current of the module. The current can be adjusted in 32 steps:                                                                      | Motor current used when motor is running. The maximum value is 255, which means 100% of the maximum current of the module. The current can be adjusted in 32 steps:                                                                      | Motor current used when motor is running. The maximum value is 255, which means 100% of the maximum current of the module. The current can be adjusted in 32 steps:                                                                      | Motor current used when motor is running. The maximum value is 255, which means 100% of the maximum current of the module. The current can be adjusted in 32 steps:                                                                      | 0...255                | RW   |
-|-----|-----------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|------|
-|   6 | Maximum current             | 0...7                                                                                                                                                                                                                                    | 79...87                                                                                                                                                                                                                                  | 160...167                                                                                                                                                                                                                                | 240...247                                                                                                                                                                                                                                | 0...255                | RW   |
-|   6 | Maximum current             | 8...15                                                                                                                                                                                                                                   | 88...95                                                                                                                                                                                                                                  | 168...175                                                                                                                                                                                                                                | 248...255                                                                                                                                                                                                                                | 0...255                | RW   |
-|   6 | Maximum current             | 16...23                                                                                                                                                                                                                                  | 96...103                                                                                                                                                                                                                                 | 176...183                                                                                                                                                                                                                                |                                                                                                                                                                                                                                          | 0...255                | RW   |
-|   6 | Maximum current             | 24...31                                                                                                                                                                                                                                  | 104...111                                                                                                                                                                                                                                | 184...191                                                                                                                                                                                                                                |                                                                                                                                                                                                                                          | 0...255                | RW   |
-|   6 | Maximum current             | 32...39                                                                                                                                                                                                                                  | 112...119                                                                                                                                                                                                                                | 192...199                                                                                                                                                                                                                                |                                                                                                                                                                                                                                          | 0...255                | RW   |
-|   6 | Maximum current             | 40...47                                                                                                                                                                                                                                  | 120...127                                                                                                                                                                                                                                | 200...207                                                                                                                                                                                                                                |                                                                                                                                                                                                                                          | 0...255                | RW   |
-|   6 | Maximum current             | 48...55                                                                                                                                                                                                                                  | 128...135                                                                                                                                                                                                                                | 208...215                                                                                                                                                                                                                                |                                                                                                                                                                                                                                          | 0...255                | RW   |
-|   6 | Maximum current             | 56...63                                                                                                                                                                                                                                  | 136...143                                                                                                                                                                                                                                | 216...223                                                                                                                                                                                                                                |                                                                                                                                                                                                                                          | 0...255                | RW   |
-|   6 | Maximum current             | 64...71                                                                                                                                                                                                                                  | 144...151                                                                                                                                                                                                                                | 224...231                                                                                                                                                                                                                                |                                                                                                                                                                                                                                          | 0...255                | RW   |
-|   6 | Maximum current             | 72...79                                                                                                                                                                                                                                  | 152...159                                                                                                                                                                                                                                | 232...239                                                                                                                                                                                                                                |                                                                                                                                                                                                                                          | 0...255                | RW   |
-|   7 | Standby current             | cause motor damage. Thecurrentusedwhenthemotorisnotrunning. The maximum value is 255, which means 100% of the maximum current of the module. This value should be as low as possible so that the motorcancooldownwhenitisnotmoving. Also | cause motor damage. Thecurrentusedwhenthemotorisnotrunning. The maximum value is 255, which means 100% of the maximum current of the module. This value should be as low as possible so that the motorcancooldownwhenitisnotmoving. Also | cause motor damage. Thecurrentusedwhenthemotorisnotrunning. The maximum value is 255, which means 100% of the maximum current of the module. This value should be as low as possible so that the motorcancooldownwhenitisnotmoving. Also | cause motor damage. Thecurrentusedwhenthemotorisnotrunning. The maximum value is 255, which means 100% of the maximum current of the module. This value should be as low as possible so that the motorcancooldownwhenitisnotmoving. Also | 0...255                | RW   |
-|   8 | Position reached /uniFB02ag | see parameter This /uniFB02ag is always set when target position and actual position are equal.                                                                                                                                          | 214.                                                                                                                                                                                                                                     | see parameter This /uniFB02ag is always set when target position and actual position are equal.                                                                                                                                          | see parameter This /uniFB02ag is always set when target position and actual position are equal.                                                                                                                                          | 0/1                    | R    |
-|   9 | Home switch state           | The logical state of the home switch input.                                                                                                                                                                                              | The logical state of the home switch input.                                                                                                                                                                                              | The logical state of the home switch input.                                                                                                                                                                                              | The logical state of the home switch input.                                                                                                                                                                                              | 0/1                    | R    |
-|  10 | Right limit switch state    | The logical state of the right limit switch input.                                                                                                                                                                                       | The logical state of the right limit switch input.                                                                                                                                                                                       | The logical state of the right limit switch input.                                                                                                                                                                                       | The logical state of the right limit switch input.                                                                                                                                                                                       | 0/1                    | R    |
-|  11 | Left limit switch state     | The logical state of the left limit switch input.                                                                                                                                                                                        | The logical state of the left limit switch input.                                                                                                                                                                                        | The logical state of the left limit switch input.                                                                                                                                                                                        | The logical state of the left limit switch input.                                                                                                                                                                                        | 0/1                    | R    |
-|  12 | Right limit switch disable  | Deactivates the stop function of the right limit switch if set to 1.                                                                                                                                                                     | Deactivates the stop function of the right limit switch if set to 1.                                                                                                                                                                     | Deactivates the stop function of the right limit switch if set to 1.                                                                                                                                                                     | Deactivates the stop function of the right limit switch if set to 1.                                                                                                                                                                     | 0/1                    | RW   |
-|  13 | Left limit switch disable   | Deactivates the stop function of the left limit switch if set to 1.                                                                                                                                                                      | Deactivates the stop function of the left limit switch if set to 1.                                                                                                                                                                      | Deactivates the stop function of the left limit switch if set to 1.                                                                                                                                                                      | Deactivates the stop function of the left limit switch if set to 1.                                                                                                                                                                      | 0/1                    | RW   |
-|  14 | Swap limit switches         | Swap the left and right limit switches when set to 1.                                                                                                                                                                                    | Swap the left and right limit switches when set to 1.                                                                                                                                                                                    | Swap the left and right limit switches when set to 1.                                                                                                                                                                                    | Swap the left and right limit switches when set to 1.                                                                                                                                                                                    | 0/1                    | RW   |
-|  15 | Acceleration A1             | First acceleration between VSTART and V1 (in position mode only).                                                                                                                                                                        | First acceleration between VSTART and V1 (in position mode only).                                                                                                                                                                        | First acceleration between VSTART and V1 (in position mode only).                                                                                                                                                                        | First acceleration between VSTART and V1 (in position mode only).                                                                                                                                                                        | 117...7629278 [pps 2 ] | RW   |
+| 6 | Maximum current | Motor current used when motor is running. The maximum value is 255, which means 100% of the maximum current of the module. The current can be adjusted in 32 steps: | Motor current used when motor is running. The maximum value is 255, which means 100% of the maximum current of the module. The current can be adjusted in 32 steps: | Motor current used when motor is running. The maximum value is 255, which means 100% of the maximum current of the module. The current can be adjusted in 32 steps: | Motor current used when motor is running. The maximum value is 255, which means 100% of the maximum current of the module. The current can be adjusted in 32 steps: | 0...255 | RW |
+| - | - | - | - | - | - | - | - |
+| 6 | Maximum current | 0...7 | 79...87 | 160...167 | 240...247 | 0...255 | RW |
+| 6 | Maximum current | 8...15 | 88...95 | 168...175 | 248...255 | 0...255 | RW |
+| 6 | Maximum current | 16...23 | 96...103 | 176...183 |  | 0...255 | RW |
+| 6 | Maximum current | 24...31 | 104...111 | 184...191 |  | 0...255 | RW |
+| 6 | Maximum current | 32...39 | 112...119 | 192...199 |  | 0...255 | RW |
+| 6 | Maximum current | 40...47 | 120...127 | 200...207 |  | 0...255 | RW |
+| 6 | Maximum current | 48...55 | 128...135 | 208...215 |  | 0...255 | RW |
+| 6 | Maximum current | 56...63 | 136...143 | 216...223 |  | 0...255 | RW |
+| 6 | Maximum current | 64...71 | 144...151 | 224...231 |  | 0...255 | RW |
+| 6 | Maximum current | 72...79 | 152...159 | 232...239 |  | 0...255 | RW |
+| 7 | Standby current | cause motor damage. Thecurrentusedwhenthemotorisnotrunning. The maximum value is 255, which means 100% of the maximum current of the module. This value should be as low as possible so that the motorcancooldownwhenitisnotmoving. Also | cause motor damage. Thecurrentusedwhenthemotorisnotrunning. The maximum value is 255, which means 100% of the maximum current of the module. This value should be as low as possible so that the motorcancooldownwhenitisnotmoving. Also | cause motor damage. Thecurrentusedwhenthemotorisnotrunning. The maximum value is 255, which means 100% of the maximum current of the module. This value should be as low as possible so that the motorcancooldownwhenitisnotmoving. Also | cause motor damage. Thecurrentusedwhenthemotorisnotrunning. The maximum value is 255, which means 100% of the maximum current of the module. This value should be as low as possible so that the motorcancooldownwhenitisnotmoving. Also | 0...255 | RW |
+| 8 | Position reached /uniFB02ag | see parameter This /uniFB02ag is always set when target position and actual position are equal. | 214. | see parameter This /uniFB02ag is always set when target position and actual position are equal. | see parameter This /uniFB02ag is always set when target position and actual position are equal. | 0/1 | R |
+| 9 | Home switch state | The logical state of the home switch input. | The logical state of the home switch input. | The logical state of the home switch input. | The logical state of the home switch input. | 0/1 | R |
+| 10 | Right limit switch state | The logical state of the right limit switch input. | The logical state of the right limit switch input. | The logical state of the right limit switch input. | The logical state of the right limit switch input. | 0/1 | R |
+| 11 | Left limit switch state | The logical state of the left limit switch input. | The logical state of the left limit switch input. | The logical state of the left limit switch input. | The logical state of the left limit switch input. | 0/1 | R |
+| 12 | Right limit switch disable | Deactivates the stop function of the right limit switch if set to 1. | Deactivates the stop function of the right limit switch if set to 1. | Deactivates the stop function of the right limit switch if set to 1. | Deactivates the stop function of the right limit switch if set to 1. | 0/1 | RW |
+| 13 | Left limit switch disable | Deactivates the stop function of the left limit switch if set to 1. | Deactivates the stop function of the left limit switch if set to 1. | Deactivates the stop function of the left limit switch if set to 1. | Deactivates the stop function of the left limit switch if set to 1. | 0/1 | RW |
+| 14 | Swap limit switches | Swap the left and right limit switches when set to 1. | Swap the left and right limit switches when set to 1. | Swap the left and right limit switches when set to 1. | Swap the left and right limit switches when set to 1. | 0/1 | RW |
+| 15 | Acceleration A1 | First acceleration between VSTART and V1 (in position mode only). | First acceleration between VSTART and V1 (in position mode only). | First acceleration between VSTART and V1 (in position mode only). | First acceleration between VSTART and V1 (in position mode only). | 117...7629278 [pps 2 ] | RW |
 
 <!-- image -->
 
@@ -3706,21 +3706,21 @@ Range [Units]
 
 Access
 
-|   16 | Velocity V1                            | First acceleration/deceleration phase target ve- locity (in position mode only). Setting this value to 0 turns off the /uniFB01rst acceleration/deceleration phase. In this case, only maximum acceleration (axis parameter 5) and maximum decleration (axis parameter 17) are used.   | 0...1000000 [pps]      | RW   |
-|------|----------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|------|
-|   17 | Maximum deceleration                   | Maximum deceleration in positioning ramps. Used to decelerate from maximum positiong speed (axis parameter 4) to velocity V1.                                                                                                                                                          | 117...7629278 [pps 2 ] | RW   |
-|   18 | Deceleration D1                        | Deceleration between V1 and VSTOP (in posi- tioning mode only).                                                                                                                                                                                                                        | 117...7629278 [pps 2 ] | RW   |
-|   19 | Velocity VSTART                        | Motor start velocity (in position mode only). Do not set VSTART higher than VSTOP.                                                                                                                                                                                                     | 0...249999 [pps]       | RW   |
-|   20 | Velocity VSTOP                         | Motor stop velocity (in position mode only). Do not set lower than 10.                                                                                                                                                                                                                 | 0...249999 [pps]       | RW   |
-|   21 | Ramp wait time                         | De/uniFB01nes the waiting time after ramping down to zero velocity before next movement or direc- tion inversion can start. Time range is 0s to 2s. This setting avoids excess acceleration, exam- ple, from VSTOP to -VSTART.                                                         | 0...65535 [0.000032s]  | RW   |
-|   22 | Speed threshold for CoolStep/ fullstep | Speed threshold for deactivating CoolStep or switching to fullstep mode.                                                                                                                                                                                                               | 0...7999774 [pps]      | RW   |
-|   23 | Minimum speed for DcStep               | Minimum speed for switching to DcStep                                                                                                                                                                                                                                                  | 0...7999774 [pps]      | RW   |
-|   24 | Right limit switch polarity            | Setting this parameter to 1 inverts the logic state of the right limit switch input.                                                                                                                                                                                                   | 0/1                    | RW   |
-|   25 | Left limit switch polarity             | Setting this parameter to 1 inverts the logic state of the left limit switch input.                                                                                                                                                                                                    | 0/1                    | RW   |
-|   26 | Soft stop enable                       | Use soft stop when motor is stopped by a limit switch.                                                                                                                                                                                                                                 | 0/1                    | RW   |
-|   27 | High speed chopper mode                | Switch to other chopper mode when measured speed is higher than axis parameter 22 when set to 1.                                                                                                                                                                                       | 0/1                    | RW   |
-|   28 | High speed fullstep mode               | Switch to fullstep mode when measured speed is higher than axis parameter 22 when set to 1.                                                                                                                                                                                            | 0/1                    | RW   |
-|   29 | Measured speed                         | Speed measured by the motor driver.                                                                                                                                                                                                                                                    | 0...7999774 [pps]      | R    |
+| 16 | Velocity V1 | First acceleration/deceleration phase target ve- locity (in position mode only). Setting this value to 0 turns off the /uniFB01rst acceleration/deceleration phase. In this case, only maximum acceleration (axis parameter 5) and maximum decleration (axis parameter 17) are used. | 0...1000000 [pps] | RW |
+| - | - | - | - | - |
+| 17 | Maximum deceleration | Maximum deceleration in positioning ramps. Used to decelerate from maximum positiong speed (axis parameter 4) to velocity V1. | 117...7629278 [pps 2 ] | RW |
+| 18 | Deceleration D1 | Deceleration between V1 and VSTOP (in posi- tioning mode only). | 117...7629278 [pps 2 ] | RW |
+| 19 | Velocity VSTART | Motor start velocity (in position mode only). Do not set VSTART higher than VSTOP. | 0...249999 [pps] | RW |
+| 20 | Velocity VSTOP | Motor stop velocity (in position mode only). Do not set lower than 10. | 0...249999 [pps] | RW |
+| 21 | Ramp wait time | De/uniFB01nes the waiting time after ramping down to zero velocity before next movement or direc- tion inversion can start. Time range is 0s to 2s. This setting avoids excess acceleration, exam- ple, from VSTOP to -VSTART. | 0...65535 [0.000032s] | RW |
+| 22 | Speed threshold for CoolStep/ fullstep | Speed threshold for deactivating CoolStep or switching to fullstep mode. | 0...7999774 [pps] | RW |
+| 23 | Minimum speed for DcStep | Minimum speed for switching to DcStep | 0...7999774 [pps] | RW |
+| 24 | Right limit switch polarity | Setting this parameter to 1 inverts the logic state of the right limit switch input. | 0/1 | RW |
+| 25 | Left limit switch polarity | Setting this parameter to 1 inverts the logic state of the left limit switch input. | 0/1 | RW |
+| 26 | Soft stop enable | Use soft stop when motor is stopped by a limit switch. | 0/1 | RW |
+| 27 | High speed chopper mode | Switch to other chopper mode when measured speed is higher than axis parameter 22 when set to 1. | 0/1 | RW |
+| 28 | High speed fullstep mode | Switch to fullstep mode when measured speed is higher than axis parameter 22 when set to 1. | 0/1 | RW |
+| 29 | Measured speed | Speed measured by the motor driver. | 0...7999774 [pps] | R |
 
 <!-- image -->
 
@@ -3734,25 +3734,25 @@ Range [Units]
 
 Access
 
-|   31 | Power down ramp           | Controls the number of clock cycles for motor power down after a motion as soon as the mo- tor has stopped and the setting time has ex- pired. The smooth transition avoids a motor jerk upon power down. 0 = instant power down, 15 = longest possible power down ramp.                                 | Controls the number of clock cycles for motor power down after a motion as soon as the mo- tor has stopped and the setting time has ex- pired. The smooth transition avoids a motor jerk upon power down. 0 = instant power down, 15 = longest possible power down ramp.                                 | 0...15 [0.16384s]                    | RW   |
-|------|---------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------|------|
-|   32 | DcStep time               | This setting controls the reference pulse width for DcStep load measurement. It must be opti- mized for robust operation with maximum mo- tor torque. A higher value allows higher torque and higher velocity, a lower value allows opera- tion down to a lower velocity as set by axis pa- rameter #23. | This setting controls the reference pulse width for DcStep load measurement. It must be opti- mized for robust operation with maximum mo- tor torque. A higher value allows higher torque and higher velocity, a lower value allows opera- tion down to a lower velocity as set by axis pa- rameter #23. | 0...1023                             | RW   |
-|   33 | DcStep StallGuard         | This setting controls stall detection in DcStep mode. Increase for higher sensitivity.                                                                                                                                                                                                                   | This setting controls stall detection in DcStep mode. Increase for higher sensitivity.                                                                                                                                                                                                                   | 0...255                              | RW   |
-|   34 | Acceleration A2           | Second acceleration between V1 and V2 (in po- sition mode only).                                                                                                                                                                                                                                         | Second acceleration between V1 and V2 (in po- sition mode only).                                                                                                                                                                                                                                         | 117...7629278 [pps 2 ]               | RW   |
-|   35 | Velocity V2               | Second acceleration/deceleration phase target velocity (in position mode only).                                                                                                                                                                                                                          | Second acceleration/deceleration phase target velocity (in position mode only).                                                                                                                                                                                                                          | 0...1000000 [pps]                    | RW   |
-|   36 | Deceleration D2           | Deceleration between V2 and V1 (in positioning mode only).                                                                                                                                                                                                                                               | Deceleration between V2 and V1 (in positioning mode only).                                                                                                                                                                                                                                               | 117...7629278 [pps 2 ]               | RW   |
-|   37 | Waiting time at V Max     | Minimum time for constant velocity segments.                                                                                                                                                                                                                                                             | Minimum time for constant velocity segments.                                                                                                                                                                                                                                                             | 0...65535 []                         | RW   |
-|   38 | Virtual stop left         | Position of the left virtual stop.                                                                                                                                                                                                                                                                       | Position of the left virtual stop.                                                                                                                                                                                                                                                                       | -2147483648 ...2147483647 [ µ steps] | RW   |
-|   39 | Virtual stop right        | Position of the right virtual stop.                                                                                                                                                                                                                                                                      | Position of the right virtual stop.                                                                                                                                                                                                                                                                      | -2147483648 ...2147483647 [ µ steps] | RW   |
-|   40 | Virtual stop /uniFB02ags  | Shows if the motor/encoder is at one of the vir- tual stops:                                                                                                                                                                                                                                             | Shows if the motor/encoder is at one of the vir- tual stops:                                                                                                                                                                                                                                             | 0...2                                | R    |
-|   40 | Virtual stop /uniFB02ags  | 0                                                                                                                                                                                                                                                                                                        | not at virtual stop                                                                                                                                                                                                                                                                                      | 0...2                                | R    |
-|   40 | Virtual stop /uniFB02ags  | 1                                                                                                                                                                                                                                                                                                        | at left virtual stop                                                                                                                                                                                                                                                                                     | 0...2                                | R    |
-|   40 | Virtual stop /uniFB02ags  | 2                                                                                                                                                                                                                                                                                                        | at right virtual stop                                                                                                                                                                                                                                                                                    | 0...2                                | R    |
-|   41 | Virtual stop enable       | Enables the virtual stops: 0 no virtual stop                                                                                                                                                                                                                                                             | Enables the virtual stops: 0 no virtual stop                                                                                                                                                                                                                                                             | 0...3                                | RW   |
-|   41 | Virtual stop enable       |                                                                                                                                                                                                                                                                                                          | only left virtual                                                                                                                                                                                                                                                                                        | 0...3                                | RW   |
-|   41 | Virtual stop enable       | 1 2                                                                                                                                                                                                                                                                                                      | stop enabled only right virtual stop enabled                                                                                                                                                                                                                                                             | 0...3                                | RW   |
-|   41 | Virtual stop enable       | 3                                                                                                                                                                                                                                                                                                        | both virtual stops enabled                                                                                                                                                                                                                                                                               | 0...3                                | RW   |
-|   42 | Virtual stop encoder mode | 0 -use actual motor position for virtual stops 1-useactualencoderposition for virtual stops                                                                                                                                                                                                              | 0 -use actual motor position for virtual stops 1-useactualencoderposition for virtual stops                                                                                                                                                                                                              | 0/1                                  | RW   |
+| 31 | Power down ramp | Controls the number of clock cycles for motor power down after a motion as soon as the mo- tor has stopped and the setting time has ex- pired. The smooth transition avoids a motor jerk upon power down. 0 = instant power down, 15 = longest possible power down ramp. | Controls the number of clock cycles for motor power down after a motion as soon as the mo- tor has stopped and the setting time has ex- pired. The smooth transition avoids a motor jerk upon power down. 0 = instant power down, 15 = longest possible power down ramp. | 0...15 [0.16384s] | RW |
+| - | - | - | - | - | - |
+| 32 | DcStep time | This setting controls the reference pulse width for DcStep load measurement. It must be opti- mized for robust operation with maximum mo- tor torque. A higher value allows higher torque and higher velocity, a lower value allows opera- tion down to a lower velocity as set by axis pa- rameter #23. | This setting controls the reference pulse width for DcStep load measurement. It must be opti- mized for robust operation with maximum mo- tor torque. A higher value allows higher torque and higher velocity, a lower value allows opera- tion down to a lower velocity as set by axis pa- rameter #23. | 0...1023 | RW |
+| 33 | DcStep StallGuard | This setting controls stall detection in DcStep mode. Increase for higher sensitivity. | This setting controls stall detection in DcStep mode. Increase for higher sensitivity. | 0...255 | RW |
+| 34 | Acceleration A2 | Second acceleration between V1 and V2 (in po- sition mode only). | Second acceleration between V1 and V2 (in po- sition mode only). | 117...7629278 [pps 2 ] | RW |
+| 35 | Velocity V2 | Second acceleration/deceleration phase target velocity (in position mode only). | Second acceleration/deceleration phase target velocity (in position mode only). | 0...1000000 [pps] | RW |
+| 36 | Deceleration D2 | Deceleration between V2 and V1 (in positioning mode only). | Deceleration between V2 and V1 (in positioning mode only). | 117...7629278 [pps 2 ] | RW |
+| 37 | Waiting time at V Max | Minimum time for constant velocity segments. | Minimum time for constant velocity segments. | 0...65535 [] | RW |
+| 38 | Virtual stop left | Position of the left virtual stop. | Position of the left virtual stop. | -2147483648 ...2147483647 [ µ steps] | RW |
+| 39 | Virtual stop right | Position of the right virtual stop. | Position of the right virtual stop. | -2147483648 ...2147483647 [ µ steps] | RW |
+| 40 | Virtual stop /uniFB02ags | Shows if the motor/encoder is at one of the vir- tual stops: | Shows if the motor/encoder is at one of the vir- tual stops: | 0...2 | R |
+| 40 | Virtual stop /uniFB02ags | 0 | not at virtual stop | 0...2 | R |
+| 40 | Virtual stop /uniFB02ags | 1 | at left virtual stop | 0...2 | R |
+| 40 | Virtual stop /uniFB02ags | 2 | at right virtual stop | 0...2 | R |
+| 41 | Virtual stop enable | Enables the virtual stops: 0 no virtual stop | Enables the virtual stops: 0 no virtual stop | 0...3 | RW |
+| 41 | Virtual stop enable |  | only left virtual | 0...3 | RW |
+| 41 | Virtual stop enable | 1 2 | stop enabled only right virtual stop enabled | 0...3 | RW |
+| 41 | Virtual stop enable | 3 | both virtual stops enabled | 0...3 | RW |
+| 42 | Virtual stop encoder mode | 0 -use actual motor position for virtual stops 1-useactualencoderposition for virtual stops | 0 -use actual motor position for virtual stops 1-useactualencoderposition for virtual stops | 0/1 | RW |
 
 <!-- image -->
 
@@ -3766,19 +3766,19 @@ Range [Units]
 
 Access
 
-| 43   | Compare position              | First position wheretheTMCLposition interrupt and the DIAG1 output as well as the position compare outputs (if con/uniFB01gured) are triggered.                                                                                                                                                                                                                                                                                                                             | First position wheretheTMCLposition interrupt and the DIAG1 output as well as the position compare outputs (if con/uniFB01gured) are triggered.                                                                                                                                                                                                                                                                                                                             | -2147483648 ...2147483647 [ µ steps]   | RW   |
-|------|-------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------|------|
-| 44   | Compare repeat                | This parameter de/uniFB01nes a relative distance. If set to a value greater than 1, the position com- pare interrupt is raised every time a multiple of this number of microsteps are made. Each time the position interrupt is triggered, this value is added to or subtracted from the compare posi- tion (depending on the direction of movement) so that the position interrupt, DIAG1outputand position compare outputs can be triggered re- peatedly during a motion. | This parameter de/uniFB01nes a relative distance. If set to a value greater than 1, the position com- pare interrupt is raised every time a multiple of this number of microsteps are made. Each time the position interrupt is triggered, this value is added to or subtracted from the compare posi- tion (depending on the direction of movement) so that the position interrupt, DIAG1outputand position compare outputs can be triggered re- peatedly during a motion. | 0...16777215 [ µ steps]                | RW   |
-| 45   | Position compare output mask  | Using this bit vector, one or more general pur- pose outputs can be declared to be additional position compare outputs. These are then trig- gered by the position compare event de/uniFB01ned by axis parameters #43 and #44. Each bit is used for oneofthegeneral purpose outputs. Each bit that is set to 1de/uniFB01nes the corresponding output to be a position compare output. Bit Output                                                                            | Using this bit vector, one or more general pur- pose outputs can be declared to be additional position compare outputs. These are then trig- gered by the position compare event de/uniFB01ned by axis parameters #43 and #44. Each bit is used for oneofthegeneral purpose outputs. Each bit that is set to 1de/uniFB01nes the corresponding output to be a position compare output. Bit Output                                                                            | 0...7                                  | RW   |
-|      |                               | 0                                                                                                                                                                                                                                                                                                                                                                                                                                                                           | GPIO0                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |                                        |      |
-|      |                               | 1                                                                                                                                                                                                                                                                                                                                                                                                                                                                           | GPIO1                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |                                        |      |
-|      |                               | 2                                                                                                                                                                                                                                                                                                                                                                                                                                                                           | GPIO2                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |                                        |      |
-| 46   | Position compare pulse length | De/uniFB01nes the length of the position compare out- put pulses in milliseconds.                                                                                                                                                                                                                                                                                                                                                                                           | De/uniFB01nes the length of the position compare out- put pulses in milliseconds.                                                                                                                                                                                                                                                                                                                                                                                           | 0...255 [ms]                           | RW   |
-| 47   | Target reached output mask    | This bit vector de/uniFB01nes one or more general pur- pose outputs to be target reached outputs. A target reached output is high as long as the ac- tual position (axis parameter #1) and the target position (axis parameter #0) are equal. Other- wise it is low. Each bit that is set to 1 de/uniFB01nes the corresponding output to be a target reached output.                                                                                                        | This bit vector de/uniFB01nes one or more general pur- pose outputs to be target reached outputs. A target reached output is high as long as the ac- tual position (axis parameter #1) and the target position (axis parameter #0) are equal. Other- wise it is low. Each bit that is set to 1 de/uniFB01nes the corresponding output to be a target reached output.                                                                                                        | 0...7                                  | RW   |
-|      |                               | Bit                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | Output                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |                                        |      |
-|      |                               | 0                                                                                                                                                                                                                                                                                                                                                                                                                                                                           | GPIO0                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |                                        |      |
-|      |                               | 1                                                                                                                                                                                                                                                                                                                                                                                                                                                                           | GPIO1                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |                                        |      |
-|      |                               | 2                                                                                                                                                                                                                                                                                                                                                                                                                                                                           | GPIO2                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |                                        |      |
+| 43 | Compare position | First position wheretheTMCLposition interrupt and the DIAG1 output as well as the position compare outputs (if con/uniFB01gured) are triggered. | First position wheretheTMCLposition interrupt and the DIAG1 output as well as the position compare outputs (if con/uniFB01gured) are triggered. | -2147483648 ...2147483647 [ µ steps] | RW |
+| - | - | - | - | - | - |
+| 44 | Compare repeat | This parameter de/uniFB01nes a relative distance. If set to a value greater than 1, the position com- pare interrupt is raised every time a multiple of this number of microsteps are made. Each time the position interrupt is triggered, this value is added to or subtracted from the compare posi- tion (depending on the direction of movement) so that the position interrupt, DIAG1outputand position compare outputs can be triggered re- peatedly during a motion. | This parameter de/uniFB01nes a relative distance. If set to a value greater than 1, the position com- pare interrupt is raised every time a multiple of this number of microsteps are made. Each time the position interrupt is triggered, this value is added to or subtracted from the compare posi- tion (depending on the direction of movement) so that the position interrupt, DIAG1outputand position compare outputs can be triggered re- peatedly during a motion. | 0...16777215 [ µ steps] | RW |
+| 45 | Position compare output mask | Using this bit vector, one or more general pur- pose outputs can be declared to be additional position compare outputs. These are then trig- gered by the position compare event de/uniFB01ned by axis parameters #43 and #44. Each bit is used for oneofthegeneral purpose outputs. Each bit that is set to 1de/uniFB01nes the corresponding output to be a position compare output. Bit Output | Using this bit vector, one or more general pur- pose outputs can be declared to be additional position compare outputs. These are then trig- gered by the position compare event de/uniFB01ned by axis parameters #43 and #44. Each bit is used for oneofthegeneral purpose outputs. Each bit that is set to 1de/uniFB01nes the corresponding output to be a position compare output. Bit Output | 0...7 | RW |
+|  |  | 0 | GPIO0 |  |  |
+|  |  | 1 | GPIO1 |  |  |
+|  |  | 2 | GPIO2 |  |  |
+| 46 | Position compare pulse length | De/uniFB01nes the length of the position compare out- put pulses in milliseconds. | De/uniFB01nes the length of the position compare out- put pulses in milliseconds. | 0...255 [ms] | RW |
+| 47 | Target reached output mask | This bit vector de/uniFB01nes one or more general pur- pose outputs to be target reached outputs. A target reached output is high as long as the ac- tual position (axis parameter #1) and the target position (axis parameter #0) are equal. Other- wise it is low. Each bit that is set to 1 de/uniFB01nes the corresponding output to be a target reached output. | This bit vector de/uniFB01nes one or more general pur- pose outputs to be target reached outputs. A target reached output is high as long as the ac- tual position (axis parameter #1) and the target position (axis parameter #0) are equal. Other- wise it is low. Each bit that is set to 1 de/uniFB01nes the corresponding output to be a target reached output. | 0...7 | RW |
+|  |  | Bit | Output |  |  |
+|  |  | 0 | GPIO0 |  |  |
+|  |  | 1 | GPIO1 |  |  |
+|  |  | 2 | GPIO2 |  |  |
 
 <!-- image -->
 
@@ -3792,24 +3792,24 @@ Range [Units]
 
 Access
 
-| 48   | Motion start input mask     | pose inputs can be declared to be motion start inputs. If at least one input is de/uniFB01ned as motion start input, each motion commanded by a ROR, ROL, or MVP command does not start until a low-to-high transition on at least one of the mo- tion start inputs is detected. If morethanonein- put is declared as motion start inputs, their sig- nals are internally ORed. Each bit that is set to 1 de/uniFB01nes the corresponding input to be a motion start input. Bit Input 0 GPIO0 1 GPIO1 2 GPIO2   | Using this bit vector, one or more general pur-                                                                                                                                                                                                                                                                                        | 0...7   | RW   |
-|------|-----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|------|
-| 127  | Relative positioning option | Start position for MVP REL command: 0 last target position 1 actual position                                                                                                                                                                                                                                                                                                                                                                                                                                    | Start position for MVP REL command: 0 last target position 1 actual position                                                                                                                                                                                                                                                           | 0/1     | RW   |
-| 140  | Microstep resolution        | Microstep resolutions per full step: 0 fullstep                                                                                                                                                                                                                                                                                                                                                                                                                                                                 | Microstep resolutions per full step: 0 fullstep                                                                                                                                                                                                                                                                                        | 0..8    | RW   |
-|      |                             | 1                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               | halfstep                                                                                                                                                                                                                                                                                                                               |         |      |
-|      |                             | 2                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |                                                                                                                                                                                                                                                                                                                                        |         |      |
-|      |                             |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 | 4 microsteps                                                                                                                                                                                                                                                                                                                           |         |      |
-|      |                             | 3                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               | 8 microsteps                                                                                                                                                                                                                                                                                                                           |         |      |
-|      |                             | 4                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               | 16                                                                                                                                                                                                                                                                                                                                     |         |      |
-|      |                             | 5                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               | microsteps                                                                                                                                                                                                                                                                                                                             |         |      |
-|      |                             |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 | 32 microsteps                                                                                                                                                                                                                                                                                                                          |         |      |
-|      |                             | 6                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |                                                                                                                                                                                                                                                                                                                                        |         |      |
-|      |                             |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 | 64 microsteps                                                                                                                                                                                                                                                                                                                          |         |      |
-|      |                             | 7                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |                                                                                                                                                                                                                                                                                                                                        |         |      |
-|      |                             |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 | 128 microsteps                                                                                                                                                                                                                                                                                                                         |         |      |
-|      |                             | 8                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               | 256 microsteps                                                                                                                                                                                                                                                                                                                         |         |      |
-| 160  | Step interpolation enable   | The selected microstep resolution becomes ex- trapolated to 256 microsteps for smoothestmo- tor operation also with low microstep resolu- tion settings. This is useful in some legacy ap- plications when low microstep settings are re- quired. In new applications, always consider using the highest microstep resolution (256 mi-                                                                                                                                                                          | The selected microstep resolution becomes ex- trapolated to 256 microsteps for smoothestmo- tor operation also with low microstep resolu- tion settings. This is useful in some legacy ap- plications when low microstep settings are re- quired. In new applications, always consider using the highest microstep resolution (256 mi- | 0/1     | RW   |
-| 162  | Chopper blank time          | 1 - step interpolation on Selects the comparator blank time. This time needs to safely cover the switching event and the duration of the ringing on the sense resis- tor. Normally leave at the default value.                                                                                                                                                                                                                                                                                                  | 1 - step interpolation on Selects the comparator blank time. This time needs to safely cover the switching event and the duration of the ringing on the sense resis- tor. Normally leave at the default value.                                                                                                                         | 0..3    | RW   |
+| 48 | Motion start input mask | pose inputs can be declared to be motion start inputs. If at least one input is de/uniFB01ned as motion start input, each motion commanded by a ROR, ROL, or MVP command does not start until a low-to-high transition on at least one of the mo- tion start inputs is detected. If morethanonein- put is declared as motion start inputs, their sig- nals are internally ORed. Each bit that is set to 1 de/uniFB01nes the corresponding input to be a motion start input. Bit Input 0 GPIO0 1 GPIO1 2 GPIO2 | Using this bit vector, one or more general pur- | 0...7 | RW |
+| - | - | - | - | - | - |
+| 127 | Relative positioning option | Start position for MVP REL command: 0 last target position 1 actual position | Start position for MVP REL command: 0 last target position 1 actual position | 0/1 | RW |
+| 140 | Microstep resolution | Microstep resolutions per full step: 0 fullstep | Microstep resolutions per full step: 0 fullstep | 0..8 | RW |
+|  |  | 1 | halfstep |  |  |
+|  |  | 2 |  |  |  |
+|  |  |  | 4 microsteps |  |  |
+|  |  | 3 | 8 microsteps |  |  |
+|  |  | 4 | 16 |  |  |
+|  |  | 5 | microsteps |  |  |
+|  |  |  | 32 microsteps |  |  |
+|  |  | 6 |  |  |  |
+|  |  |  | 64 microsteps |  |  |
+|  |  | 7 |  |  |  |
+|  |  |  | 128 microsteps |  |  |
+|  |  | 8 | 256 microsteps |  |  |
+| 160 | Step interpolation enable | The selected microstep resolution becomes ex- trapolated to 256 microsteps for smoothestmo- tor operation also with low microstep resolu- tion settings. This is useful in some legacy ap- plications when low microstep settings are re- quired. In new applications, always consider using the highest microstep resolution (256 mi- | The selected microstep resolution becomes ex- trapolated to 256 microsteps for smoothestmo- tor operation also with low microstep resolu- tion settings. This is useful in some legacy ap- plications when low microstep settings are re- quired. In new applications, always consider using the highest microstep resolution (256 mi- | 0/1 | RW |
+| 162 | Chopper blank time | 1 - step interpolation on Selects the comparator blank time. This time needs to safely cover the switching event and the duration of the ringing on the sense resis- tor. Normally leave at the default value. | 1 - step interpolation on Selects the comparator blank time. This time needs to safely cover the switching event and the duration of the ringing on the sense resis- tor. Normally leave at the default value. | 0..3 | RW |
 
 <!-- image -->
 
@@ -3823,15 +3823,15 @@ Range [Units]
 
 Access
 
-|   163 | Constant TOff mode                        | Selection of the chopper mode: 0 - spread cycle 1 - classic constant off time                                                                                                                                                                                                                                                 | 0/1    | RW   |
-|-------|-------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|------|
-|   164 | Disable fast decay comperator             | See parameter 163. For 'classic const. off time', setting this parameter to '1' disables current comparator usage for termination of fast decay cycle.                                                                                                                                                                        | 0/1    | RW   |
-|   165 | Chopper hysteresis end/fast decay time    | See parameter 163. For 'spread cycle' chopper mode, this parameter sets/returns the hystere- sis endsetting (hysteresisendvalueafteranum- ber of decrements). For 'classic const. off time' chopper mode, this parameter sets/returns the fast decay time.                                                                    | 0...15 | RW   |
-|   166 | Chopper hysteresis start/sine wave offset | See parameter 163. For 'spread cycle' chopper mode, this parameter will sets/returns the hys- teresis start setting (note that this value is an offset to the hysteresis end value). For 'classic const. off time' chopper mode, this parameter sets/returns the sine wave offset.                                            | 0...8  | RW   |
-|   167 | Chopper off time (TOff)                   | The off time setting controls the minimum chopper frequency. An off time within the range of 5 µ s to 20 µ s /uniFB01ts. Off time setting for constant t Off chopper: N CLK = 12 +32 × t OFF (Minimum is 64 clocks) Setting this parameter to zero completely dis- ables all driver transistors and the motor can free-wheel. | 0...15 | RW   |
-|   168 | SmartEnergy current minimum (SEIMIN)      | Sets the lower motor current limit for CoolStep operation by scaling the maximum current (see axis parameter 6) value. Minimum motor current: 0 - 1 2 of CS 1 - 1 of CS                                                                                                                                                       | 0/1    | RW   |
-|   169 | SmartEnergy current down step             | Sets the number of StallGuard2 readings above the upper threshold necessary for each current decrement of the motor current. Number of StallGuard2 measurements per decrement: Scaling: 0...3: 32, 8, 2, 1 0: slow decrement 3: fast decrement                                                                                | 0...3  | RW   |
-|   170 | SmartEnergy hysteresis                    | Sets the distance between the lower and the up- per threshold for StallGuard2 reading. Above the upper threshold the motor current be- comes decreased. Hysteresis: ([ AP 172]+1) × 32 Upper StallGuard threshold: ([ AP 172] + [ AP 170] +1) × 32                                                                            | 0...15 | RW   |
+| 163 | Constant TOff mode | Selection of the chopper mode: 0 - spread cycle 1 - classic constant off time | 0/1 | RW |
+| - | - | - | - | - |
+| 164 | Disable fast decay comperator | See parameter 163. For 'classic const. off time', setting this parameter to '1' disables current comparator usage for termination of fast decay cycle. | 0/1 | RW |
+| 165 | Chopper hysteresis end/fast decay time | See parameter 163. For 'spread cycle' chopper mode, this parameter sets/returns the hystere- sis endsetting (hysteresisendvalueafteranum- ber of decrements). For 'classic const. off time' chopper mode, this parameter sets/returns the fast decay time. | 0...15 | RW |
+| 166 | Chopper hysteresis start/sine wave offset | See parameter 163. For 'spread cycle' chopper mode, this parameter will sets/returns the hys- teresis start setting (note that this value is an offset to the hysteresis end value). For 'classic const. off time' chopper mode, this parameter sets/returns the sine wave offset. | 0...8 | RW |
+| 167 | Chopper off time (TOff) | The off time setting controls the minimum chopper frequency. An off time within the range of 5 µ s to 20 µ s /uniFB01ts. Off time setting for constant t Off chopper: N CLK = 12 +32 × t OFF (Minimum is 64 clocks) Setting this parameter to zero completely dis- ables all driver transistors and the motor can free-wheel. | 0...15 | RW |
+| 168 | SmartEnergy current minimum (SEIMIN) | Sets the lower motor current limit for CoolStep operation by scaling the maximum current (see axis parameter 6) value. Minimum motor current: 0 - 1 2 of CS 1 - 1 of CS | 0/1 | RW |
+| 169 | SmartEnergy current down step | Sets the number of StallGuard2 readings above the upper threshold necessary for each current decrement of the motor current. Number of StallGuard2 measurements per decrement: Scaling: 0...3: 32, 8, 2, 1 0: slow decrement 3: fast decrement | 0...3 | RW |
+| 170 | SmartEnergy hysteresis | Sets the distance between the lower and the up- per threshold for StallGuard2 reading. Above the upper threshold the motor current be- comes decreased. Hysteresis: ([ AP 172]+1) × 32 Upper StallGuard threshold: ([ AP 172] + [ AP 170] +1) × 32 | 0...15 | RW |
 
 <!-- image -->
 
@@ -3845,15 +3845,15 @@ Range [Units]
 
 Access
 
-|   171 | SmartEnergy current up step     | Sets the current increment step. The current becomes incremented for each measured Stall- Guard2 value below the lower threshold see SmartEnergy hysteresis start). Current incre- ment step size: Scaling: 0...3: 1, 2, 4, 8 0: slow increment 3: fast increment/fast reaction to rising load                                                                                            | Sets the current increment step. The current becomes incremented for each measured Stall- Guard2 value below the lower threshold see SmartEnergy hysteresis start). Current incre- ment step size: Scaling: 0...3: 1, 2, 4, 8 0: slow increment 3: fast increment/fast reaction to rising load                                                                                            | 0...3     | RW   |
-|-------|---------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|------|
-|   172 | SmartEnergy hysteresis start    | The lower threshold for the StallGuard2 value (see SmartEnergy current up step). Setting this to 0 (default) turns off CoolStep.                                                                                                                                                                                                                                                          | The lower threshold for the StallGuard2 value (see SmartEnergy current up step). Setting this to 0 (default) turns off CoolStep.                                                                                                                                                                                                                                                          | 0..15     | RW   |
-|   173 | StallGuard2 /uniFB01lter enable | Enables the StallGuard2 /uniFB01lter for more preci- sion of the measurement. If set, reduces the measurement frequency to one measurement per four fullsteps. In most cases, it is expedient to set the /uniFB01ltered mode before using CoolStep. Use the standard mode for step loss detection. 0 - standard mode 1 - /uniFB01ltered mode                                              | Enables the StallGuard2 /uniFB01lter for more preci- sion of the measurement. If set, reduces the measurement frequency to one measurement per four fullsteps. In most cases, it is expedient to set the /uniFB01ltered mode before using CoolStep. Use the standard mode for step loss detection. 0 - standard mode 1 - /uniFB01ltered mode                                              | 0/1       | RW   |
-|   174 | StallGuard2 threshold           | This signed value controls StallGuard2 thresh- old level for stall output and sets the optimum measurement range for readout. A lower value gives a higher sensitivity. Zero is the starting value. A higher value makes StallGuard2 less sensitive and requires more torque to indicate a stall.                                                                                         | This signed value controls StallGuard2 thresh- old level for stall output and sets the optimum measurement range for readout. A lower value gives a higher sensitivity. Zero is the starting value. A higher value makes StallGuard2 less sensitive and requires more torque to indicate a stall.                                                                                         | -64...+63 | RW   |
-|   178 | Global scaler                   | Global scaling of the motorcurrent. This value is multiplied with the current scaling to adapt the driver to a certain motor type. It should be cho- sen before tuning other parameters as it also in/uniFB02uences the chopper hysteresis. This setting is intended for /uniFB01ne tuning the maximum motor current. The following settings are possible: 0 Full scale (100% of maximum) | Global scaling of the motorcurrent. This value is multiplied with the current scaling to adapt the driver to a certain motor type. It should be cho- sen before tuning other parameters as it also in/uniFB02uences the chopper hysteresis. This setting is intended for /uniFB01ne tuning the maximum motor current. The following settings are possible: 0 Full scale (100% of maximum) | 0...255   | RW   |
-|   178 | Global scaler                   | 1...31                                                                                                                                                                                                                                                                                                                                                                                    | Do not use                                                                                                                                                                                                                                                                                                                                                                                | 0...255   | RW   |
-|   178 | Global scaler                   | 32...255                                                                                                                                                                                                                                                                                                                                                                                  | 32/256...255/256 of maximum                                                                                                                                                                                                                                                                                                                                                               | 0...255   | RW   |
-|   178 | Global scaler                   |                                                                                                                                                                                                                                                                                                                                                                                           |                                                                                                                                                                                                                                                                                                                                                                                           | 0...255   | RW   |
+| 171 | SmartEnergy current up step | Sets the current increment step. The current becomes incremented for each measured Stall- Guard2 value below the lower threshold see SmartEnergy hysteresis start). Current incre- ment step size: Scaling: 0...3: 1, 2, 4, 8 0: slow increment 3: fast increment/fast reaction to rising load | Sets the current increment step. The current becomes incremented for each measured Stall- Guard2 value below the lower threshold see SmartEnergy hysteresis start). Current incre- ment step size: Scaling: 0...3: 1, 2, 4, 8 0: slow increment 3: fast increment/fast reaction to rising load | 0...3 | RW |
+| - | - | - | - | - | - |
+| 172 | SmartEnergy hysteresis start | The lower threshold for the StallGuard2 value (see SmartEnergy current up step). Setting this to 0 (default) turns off CoolStep. | The lower threshold for the StallGuard2 value (see SmartEnergy current up step). Setting this to 0 (default) turns off CoolStep. | 0..15 | RW |
+| 173 | StallGuard2 /uniFB01lter enable | Enables the StallGuard2 /uniFB01lter for more preci- sion of the measurement. If set, reduces the measurement frequency to one measurement per four fullsteps. In most cases, it is expedient to set the /uniFB01ltered mode before using CoolStep. Use the standard mode for step loss detection. 0 - standard mode 1 - /uniFB01ltered mode | Enables the StallGuard2 /uniFB01lter for more preci- sion of the measurement. If set, reduces the measurement frequency to one measurement per four fullsteps. In most cases, it is expedient to set the /uniFB01ltered mode before using CoolStep. Use the standard mode for step loss detection. 0 - standard mode 1 - /uniFB01ltered mode | 0/1 | RW |
+| 174 | StallGuard2 threshold | This signed value controls StallGuard2 thresh- old level for stall output and sets the optimum measurement range for readout. A lower value gives a higher sensitivity. Zero is the starting value. A higher value makes StallGuard2 less sensitive and requires more torque to indicate a stall. | This signed value controls StallGuard2 thresh- old level for stall output and sets the optimum measurement range for readout. A lower value gives a higher sensitivity. Zero is the starting value. A higher value makes StallGuard2 less sensitive and requires more torque to indicate a stall. | -64...+63 | RW |
+| 178 | Global scaler | Global scaling of the motorcurrent. This value is multiplied with the current scaling to adapt the driver to a certain motor type. It should be cho- sen before tuning other parameters as it also in/uniFB02uences the chopper hysteresis. This setting is intended for /uniFB01ne tuning the maximum motor current. The following settings are possible: 0 Full scale (100% of maximum) | Global scaling of the motorcurrent. This value is multiplied with the current scaling to adapt the driver to a certain motor type. It should be cho- sen before tuning other parameters as it also in/uniFB02uences the chopper hysteresis. This setting is intended for /uniFB01ne tuning the maximum motor current. The following settings are possible: 0 Full scale (100% of maximum) | 0...255 | RW |
+| 178 | Global scaler | 1...31 | Do not use | 0...255 | RW |
+| 178 | Global scaler | 32...255 | 32/256...255/256 of maximum | 0...255 | RW |
+| 178 | Global scaler |  |  | 0...255 | RW |
 
 <!-- image -->
 
@@ -3867,20 +3867,20 @@ Range [Units]
 
 Access
 
-| 179   | Full scale current range    | The absolute maximum current of the motor driver depends on the externally connected re- sistor and this setting. This setting allows a ba- sic adaption of the driver current sensing to the motor current range. Select the lowest /uniFB01tting range for best current precision. With a resistor of 12kΩ the following settings are possible:   | The absolute maximum current of the motor driver depends on the externally connected re- sistor and this setting. This setting allows a ba- sic adaption of the driver current sensing to the motor current range. Select the lowest /uniFB01tting range for best current precision. With a resistor of 12kΩ the following settings are possible:   | 0...3             | RW   |
-|-------|-----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|------|
-|       |                             | 0                                                                                                                                                                                                                                                                                                                                                   | 0.7A RMS /1A peak                                                                                                                                                                                                                                                                                                                                   |                   |      |
-|       |                             | 1                                                                                                                                                                                                                                                                                                                                                   | 1.4A RMS /2A peak                                                                                                                                                                                                                                                                                                                                   |                   |      |
-|       |                             | 2                                                                                                                                                                                                                                                                                                                                                   | 2.1A RMS /3A peak                                                                                                                                                                                                                                                                                                                                   |                   |      |
-|       |                             | 3                                                                                                                                                                                                                                                                                                                                                   | 2.1A RMS /3A peak                                                                                                                                                                                                                                                                                                                                   |                   |      |
-| 180   | SmartEnergy actual current  | This status value provides the actual motor cur- rent setting as controlled by CoolStep. The value goes up to the CS value and down to the portion of CS as speci/uniFB01ed by SEIMIN. Actual motor current scaling factor: 0...31: 1/32, 2/32, ...32/32                                                                                            | This status value provides the actual motor cur- rent setting as controlled by CoolStep. The value goes up to the CS value and down to the portion of CS as speci/uniFB01ed by SEIMIN. Actual motor current scaling factor: 0...31: 1/32, 2/32, ...32/32                                                                                            | 0...31            | R    |
-| 181   | Stop on stall               | Below this speed, motor is not stopped. Above this speed, motorstopsin case StallGuard2 load value reaches zero.                                                                                                                                                                                                                                    | Below this speed, motor is not stopped. Above this speed, motorstopsin case StallGuard2 load value reaches zero.                                                                                                                                                                                                                                    | 0...7999774 [pps] | RW   |
-| 182   | SmartEnergy threshold speed | Above this speed, CoolStep becomes enabled.                                                                                                                                                                                                                                                                                                         | Above this speed, CoolStep becomes enabled.                                                                                                                                                                                                                                                                                                         | 0...7999774 [pps] | RW   |
-| 185   | Passive fast decay time     | Passive fast decay allows dampening of motor mid-range resonances. This parameter controls the duration of the fast decay phase inserted af- ter bridge polarity change. 0: off 1...15: time in units of 128 clock cycles.                                                                                                                          | Passive fast decay allows dampening of motor mid-range resonances. This parameter controls the duration of the fast decay phase inserted af- ter bridge polarity change. 0: off 1...15: time in units of 128 clock cycles.                                                                                                                          | 0...15            | RW   |
-| 186   | PWM threshold speed         | The StealthChop feature is switched off when the actual velocity is higher than this value. It is switched on when the actual velocity is below this value (and parameter #187 is greater than zero).                                                                                                                                               | The StealthChop feature is switched off when the actual velocity is higher than this value. It is switched on when the actual velocity is below this value (and parameter #187 is greater than zero).                                                                                                                                               | 0...7999774 [pps] | RW   |
-| 187   | PWMgradient                 | Velocity dependent gradient for PWM ampli- tude (StealthChop). Setting this value to 0 turns off StealthChop.                                                                                                                                                                                                                                       | Velocity dependent gradient for PWM ampli- tude (StealthChop). Setting this value to 0 turns off StealthChop.                                                                                                                                                                                                                                       | 0..15             | RW   |
-| 188   | PWM amplitude               | Maximum PWM amplitude when switching to StealthChop mode. Do not set too low. Values above 64 recommended.                                                                                                                                                                                                                                          | Maximum PWM amplitude when switching to StealthChop mode. Do not set too low. Values above 64 recommended.                                                                                                                                                                                                                                          | 0..255            | RW   |
-| 189   | PWMscale                    | Actual PWM amplitude scaler (255 = maximum voltage). In voltage mode PWM, this value al- lows to detect a motor stall.                                                                                                                                                                                                                              | Actual PWM amplitude scaler (255 = maximum voltage). In voltage mode PWM, this value al- lows to detect a motor stall.                                                                                                                                                                                                                              | 0...255           | R    |
+| 179 | Full scale current range | The absolute maximum current of the motor driver depends on the externally connected re- sistor and this setting. This setting allows a ba- sic adaption of the driver current sensing to the motor current range. Select the lowest /uniFB01tting range for best current precision. With a resistor of 12kΩ the following settings are possible: | The absolute maximum current of the motor driver depends on the externally connected re- sistor and this setting. This setting allows a ba- sic adaption of the driver current sensing to the motor current range. Select the lowest /uniFB01tting range for best current precision. With a resistor of 12kΩ the following settings are possible: | 0...3 | RW |
+| - | - | - | - | - | - |
+|  |  | 0 | 0.7A RMS /1A peak |  |  |
+|  |  | 1 | 1.4A RMS /2A peak |  |  |
+|  |  | 2 | 2.1A RMS /3A peak |  |  |
+|  |  | 3 | 2.1A RMS /3A peak |  |  |
+| 180 | SmartEnergy actual current | This status value provides the actual motor cur- rent setting as controlled by CoolStep. The value goes up to the CS value and down to the portion of CS as speci/uniFB01ed by SEIMIN. Actual motor current scaling factor: 0...31: 1/32, 2/32, ...32/32 | This status value provides the actual motor cur- rent setting as controlled by CoolStep. The value goes up to the CS value and down to the portion of CS as speci/uniFB01ed by SEIMIN. Actual motor current scaling factor: 0...31: 1/32, 2/32, ...32/32 | 0...31 | R |
+| 181 | Stop on stall | Below this speed, motor is not stopped. Above this speed, motorstopsin case StallGuard2 load value reaches zero. | Below this speed, motor is not stopped. Above this speed, motorstopsin case StallGuard2 load value reaches zero. | 0...7999774 [pps] | RW |
+| 182 | SmartEnergy threshold speed | Above this speed, CoolStep becomes enabled. | Above this speed, CoolStep becomes enabled. | 0...7999774 [pps] | RW |
+| 185 | Passive fast decay time | Passive fast decay allows dampening of motor mid-range resonances. This parameter controls the duration of the fast decay phase inserted af- ter bridge polarity change. 0: off 1...15: time in units of 128 clock cycles. | Passive fast decay allows dampening of motor mid-range resonances. This parameter controls the duration of the fast decay phase inserted af- ter bridge polarity change. 0: off 1...15: time in units of 128 clock cycles. | 0...15 | RW |
+| 186 | PWM threshold speed | The StealthChop feature is switched off when the actual velocity is higher than this value. It is switched on when the actual velocity is below this value (and parameter #187 is greater than zero). | The StealthChop feature is switched off when the actual velocity is higher than this value. It is switched on when the actual velocity is below this value (and parameter #187 is greater than zero). | 0...7999774 [pps] | RW |
+| 187 | PWMgradient | Velocity dependent gradient for PWM ampli- tude (StealthChop). Setting this value to 0 turns off StealthChop. | Velocity dependent gradient for PWM ampli- tude (StealthChop). Setting this value to 0 turns off StealthChop. | 0..15 | RW |
+| 188 | PWM amplitude | Maximum PWM amplitude when switching to StealthChop mode. Do not set too low. Values above 64 recommended. | Maximum PWM amplitude when switching to StealthChop mode. Do not set too low. Values above 64 recommended. | 0..255 | RW |
+| 189 | PWMscale | Actual PWM amplitude scaler (255 = maximum voltage). In voltage mode PWM, this value al- lows to detect a motor stall. | Actual PWM amplitude scaler (255 = maximum voltage). In voltage mode PWM, this value al- lows to detect a motor stall. | 0...255 | R |
 
 <!-- image -->
 
@@ -3894,10 +3894,10 @@ Range [Units]
 
 Access
 
-|   190 | PWMmode       | Status of StealthChop voltage PWM mode (de- pending on velocity thresholds). 0 - StealthChop disabled 1 - StealthChop enabled                                                        | 0/1   | R   |
-|-------|---------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-----|
-|   191 | PWM frequency | PWMfrequency selection for StealthChop. 0 - f PWM = 15.625kHz 1 - f PWM = 23.426kHz 2 - f PWM = 31.250kHz 3 - f PWM = 39.024kHz                                                      | 0...3 | RW  |
-|   192 | PWMautoscale  | PWM automatic amplitude scaling for Stealth- Chop. 0 - User-de/uniFB01ned PWM amplitude. The current settings do not have any in/uniFB02uence. 1 - Enable automatic current control. | 0...1 | RW  |
+| 190 | PWMmode | Status of StealthChop voltage PWM mode (de- pending on velocity thresholds). 0 - StealthChop disabled 1 - StealthChop enabled | 0/1 | R |
+| - | - | - | - | - |
+| 191 | PWM frequency | PWMfrequency selection for StealthChop. 0 - f PWM = 15.625kHz 1 - f PWM = 23.426kHz 2 - f PWM = 31.250kHz 3 - f PWM = 39.024kHz | 0...3 | RW |
+| 192 | PWMautoscale | PWM automatic amplitude scaling for Stealth- Chop. 0 - User-de/uniFB01ned PWM amplitude. The current settings do not have any in/uniFB02uence. 1 - Enable automatic current control. | 0...1 | RW |
 
 <!-- image -->
 
@@ -3911,23 +3911,23 @@ Range [Units]
 
 Access
 
-|     |                         | 1                                                                                                                                                                              | 1                                                                                                                                                                              |                                      |    |
-|-----|-------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------|----|
-| 193 | Reference search mode   | 3 4                                                                                                                                                                            | Search left stop switch only.                                                                                                                                                  | 1..10                                | RW |
-| 193 | Reference search mode   | 2                                                                                                                                                                              | Search right stop switch, then search left stop switch.                                                                                                                        | 1..10                                | RW |
-| 193 | Reference search mode   |                                                                                                                                                                                | Search right stop switch, then search left stop switch from both sides.                                                                                                        | 1..10                                | RW |
-| 193 | Reference search mode   |                                                                                                                                                                                | Search left stop switch from both sides.                                                                                                                                       | 1..10                                | RW |
-| 193 | Reference search mode   | 5                                                                                                                                                                              | Search home switch in negative direction, reverse the direction when left stop switch reached.                                                                                 | 1..10                                | RW |
-| 193 | Reference search mode   | 6                                                                                                                                                                              | Search home switch in positive direction, reverse the direction when right stop switch reached.                                                                                | 1..10                                | RW |
-| 193 | Reference search mode   | 7                                                                                                                                                                              | Search home switch in positive di- rection, ignore end switches.                                                                                                               | 1..10                                | RW |
-| 193 | Reference search mode   | 8                                                                                                                                                                              | Search homeswitch in negative di- rection, ignore end switches.                                                                                                                | 1..10                                | RW |
-| 193 | Reference search mode   | 9                                                                                                                                                                              | Search encoder index pulse in positive direction.                                                                                                                              | 1..10                                | RW |
-| 193 | Reference search mode   | 10                                                                                                                                                                             | Search encoder index pulse in negative direction. Additional functions:                                                                                                        | 1..10                                | RW |
-| 193 | Reference search mode   | • Add 128 to a mode value for inverting the home switch (can be used with mode 5...8). • Add 64 to a mode for searching the right instead of the left reference switch (can be | • Add 128 to a mode value for inverting the home switch (can be used with mode 5...8). • Add 64 to a mode for searching the right instead of the left reference switch (can be | 1..10                                | RW |
-| 194 | Reference search speed  |                                                                                                                                                                                | This value speci/uniFB01es the speed for roughly searching the reference switch.                                                                                               | 0...7999774 [pps]                    | RW |
-| 195 | Reference switch speed  |                                                                                                                                                                                | This parameter speci/uniFB01es the speed for search- ing the switching point. It should be slower than parameter 194.                                                          | 0...7999774 [pps]                    | RW |
-| 196 | End switch distance     | This the                                                                                                                                                                       | parameter provides the distance between end switches after executing the RFS com- mand (with reference search mode 2 or 3).                                                    | -2147483648 ...2147483647 [ µ steps] | R  |
-| 197 | Last reference position |                                                                                                                                                                                | This parameter contains the last position value before the position counter is set to zero during reference search.                                                            | -2147483648 ...2147483647 [ µ steps] | R  |
+|  |  | 1 | 1 |  |  |
+| - | - | - | - | - | - |
+| 193 | Reference search mode | 3 4 | Search left stop switch only. | 1..10 | RW |
+| 193 | Reference search mode | 2 | Search right stop switch, then search left stop switch. | 1..10 | RW |
+| 193 | Reference search mode |  | Search right stop switch, then search left stop switch from both sides. | 1..10 | RW |
+| 193 | Reference search mode |  | Search left stop switch from both sides. | 1..10 | RW |
+| 193 | Reference search mode | 5 | Search home switch in negative direction, reverse the direction when left stop switch reached. | 1..10 | RW |
+| 193 | Reference search mode | 6 | Search home switch in positive direction, reverse the direction when right stop switch reached. | 1..10 | RW |
+| 193 | Reference search mode | 7 | Search home switch in positive di- rection, ignore end switches. | 1..10 | RW |
+| 193 | Reference search mode | 8 | Search homeswitch in negative di- rection, ignore end switches. | 1..10 | RW |
+| 193 | Reference search mode | 9 | Search encoder index pulse in positive direction. | 1..10 | RW |
+| 193 | Reference search mode | 10 | Search encoder index pulse in negative direction. Additional functions: | 1..10 | RW |
+| 193 | Reference search mode | • Add 128 to a mode value for inverting the home switch (can be used with mode 5...8). • Add 64 to a mode for searching the right instead of the left reference switch (can be | • Add 128 to a mode value for inverting the home switch (can be used with mode 5...8). • Add 64 to a mode for searching the right instead of the left reference switch (can be | 1..10 | RW |
+| 194 | Reference search speed |  | This value speci/uniFB01es the speed for roughly searching the reference switch. | 0...7999774 [pps] | RW |
+| 195 | Reference switch speed |  | This parameter speci/uniFB01es the speed for search- ing the switching point. It should be slower than parameter 194. | 0...7999774 [pps] | RW |
+| 196 | End switch distance | This the | parameter provides the distance between end switches after executing the RFS com- mand (with reference search mode 2 or 3). | -2147483648 ...2147483647 [ µ steps] | R |
+| 197 | Last reference position |  | This parameter contains the last position value before the position counter is set to zero during reference search. | -2147483648 ...2147483647 [ µ steps] | R |
 
 <!-- image -->
 
@@ -3941,23 +3941,23 @@ Range [Units]
 
 Access
 
-|   201 | Encoder mode               | A combination of the following values:                                                                                                    | A combination of the following values:                                                                                                    | 0...511                | RW   |
-|-------|----------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|------------------------|------|
-|   201 | Encoder mode               | Bit 0                                                                                                                                     | Required channel A polarity for null channel event. (0: low, 1: high)                                                                     | 0...511                | RW   |
-|   201 | Encoder mode               | Bit 1                                                                                                                                     | Required channel B polarity for null channel event. (0: low, 1: high)                                                                     | 0...511                | RW   |
-|   201 | Encoder mode               | Bit 2                                                                                                                                     | Null channel polarity. (0:low, 1: high)                                                                                                   | 0...511                | RW   |
-|   201 | Encoder mode               | Bit 3                                                                                                                                     | Ignore channel A and B polarity for null channel event.                                                                                   | 0...511                | RW   |
-|   201 | Encoder mode               | Bit 4                                                                                                                                     | Clear/latch encoder at every null channel event.                                                                                          | 0...511                | RW   |
-|   201 | Encoder mode               | Bit 5                                                                                                                                     | Clear/latch encoder only at next null channel event.                                                                                      | 0...511                | RW   |
-|   201 | Encoder mode               | Bit 8                                                                                                                                     | 0: Latch encoder and actual posi- tion on N event. 1: Also clear encoder counter on N event.                                              | 0...511                | RW   |
-|   202 | Motor fullstep resolution  | The fullstep resolution of the stepper motor used with the drive. The default value is 200.                                               | The fullstep resolution of the stepper motor used with the drive. The default value is 200.                                               | 0...32768 [full steps] | RW   |
-|   204 | Freewheeling mode          | Stand still option when the standby current (pa- rameter 7) is set to zero and StealthChop is ac- tive. 0 normal operation                | Stand still option when the standby current (pa- rameter 7) is set to zero and StealthChop is ac- tive. 0 normal operation                | 0...3                  | RW   |
-|   204 | Freewheeling mode          | 1                                                                                                                                         | freewheeling                                                                                                                              | 0...3                  | RW   |
-|   204 | Freewheeling mode          | 2                                                                                                                                         | coil shorted using low side drivers                                                                                                       | 0...3                  | RW   |
-|   204 | Freewheeling mode          | 3                                                                                                                                         | coil shorted using high side drivers                                                                                                      | 0...3                  | RW   |
-|   206 | Actual load value          | Readout of the actual load value used for stall detection (StallGuard2).                                                                  | Readout of the actual load value used for stall detection (StallGuard2).                                                                  | 0...1023               | R    |
-|   207 | Extended error /uniFB02ags | A combination of the following values: 1 StallGuard error                                                                                 | A combination of the following values: 1 StallGuard error                                                                                 | 0...3                  | R    |
-|   207 | Extended error /uniFB02ags | 2 deviation error These error /uniFB02ags are cleared automatically when this parameter is read out or when a motion command is executed. | 2 deviation error These error /uniFB02ags are cleared automatically when this parameter is read out or when a motion command is executed. | 0...3                  | R    |
+| 201 | Encoder mode | A combination of the following values: | A combination of the following values: | 0...511 | RW |
+| - | - | - | - | - | - |
+| 201 | Encoder mode | Bit 0 | Required channel A polarity for null channel event. (0: low, 1: high) | 0...511 | RW |
+| 201 | Encoder mode | Bit 1 | Required channel B polarity for null channel event. (0: low, 1: high) | 0...511 | RW |
+| 201 | Encoder mode | Bit 2 | Null channel polarity. (0:low, 1: high) | 0...511 | RW |
+| 201 | Encoder mode | Bit 3 | Ignore channel A and B polarity for null channel event. | 0...511 | RW |
+| 201 | Encoder mode | Bit 4 | Clear/latch encoder at every null channel event. | 0...511 | RW |
+| 201 | Encoder mode | Bit 5 | Clear/latch encoder only at next null channel event. | 0...511 | RW |
+| 201 | Encoder mode | Bit 8 | 0: Latch encoder and actual posi- tion on N event. 1: Also clear encoder counter on N event. | 0...511 | RW |
+| 202 | Motor fullstep resolution | The fullstep resolution of the stepper motor used with the drive. The default value is 200. | The fullstep resolution of the stepper motor used with the drive. The default value is 200. | 0...32768 [full steps] | RW |
+| 204 | Freewheeling mode | Stand still option when the standby current (pa- rameter 7) is set to zero and StealthChop is ac- tive. 0 normal operation | Stand still option when the standby current (pa- rameter 7) is set to zero and StealthChop is ac- tive. 0 normal operation | 0...3 | RW |
+| 204 | Freewheeling mode | 1 | freewheeling | 0...3 | RW |
+| 204 | Freewheeling mode | 2 | coil shorted using low side drivers | 0...3 | RW |
+| 204 | Freewheeling mode | 3 | coil shorted using high side drivers | 0...3 | RW |
+| 206 | Actual load value | Readout of the actual load value used for stall detection (StallGuard2). | Readout of the actual load value used for stall detection (StallGuard2). | 0...1023 | R |
+| 207 | Extended error /uniFB02ags | A combination of the following values: 1 StallGuard error | A combination of the following values: 1 StallGuard error | 0...3 | R |
+| 207 | Extended error /uniFB02ags | 2 deviation error These error /uniFB02ags are cleared automatically when this parameter is read out or when a motion command is executed. | 2 deviation error These error /uniFB02ags are cleared automatically when this parameter is read out or when a motion command is executed. | 0...3 | R |
 
 <!-- image -->
 
@@ -3969,20 +3969,20 @@ Description
 
 Table 16: All TMCM-1290 Axis Parameters
 
-|   208 | Motor driver error /uniFB02ags   | A Bit 0                                                                                                                                                                                                                                                                                                                                                                     | combination of the following values: StallGuard2 status (1: stall detected)                                                                                                                                                                                                                                                                                                 | 0...255                              | R   |
-|-------|----------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------|-----|
-|   208 | Motor driver error /uniFB02ags   | Bit 1                                                                                                                                                                                                                                                                                                                                                                       | Overtemperature (1: driver is shut down due to overtemper- ature)                                                                                                                                                                                                                                                                                                           | 0...255                              | R   |
-|   208 | Motor driver error /uniFB02ags   | Bit 2                                                                                                                                                                                                                                                                                                                                                                       | Overtemperature pre-warning (1: temperature threshold is exceeded)                                                                                                                                                                                                                                                                                                          | 0...255                              | R   |
-|   208 | Motor driver error /uniFB02ags   | Bit 3                                                                                                                                                                                                                                                                                                                                                                       | Short to ground A (1: short condition detected, driver cur- rently shut down)                                                                                                                                                                                                                                                                                               | 0...255                              | R   |
-|   208 | Motor driver error /uniFB02ags   | Bit 4                                                                                                                                                                                                                                                                                                                                                                       | Short to ground B (1: short condition detected, driver cur- rently shut down)                                                                                                                                                                                                                                                                                               | 0...255                              | R   |
-|   208 | Motor driver error /uniFB02ags   | Bit 5                                                                                                                                                                                                                                                                                                                                                                       | Open load A (1: no chopper event has happened during the last period with constant coil polarity)                                                                                                                                                                                                                                                                           | 0...255                              | R   |
-|   208 | Motor driver error /uniFB02ags   | Bit 6                                                                                                                                                                                                                                                                                                                                                                       | Open load B (1: no chopper event has happened during the last period with constant coil polarity)                                                                                                                                                                                                                                                                           | 0...255                              | R   |
-|   208 | Motor driver error /uniFB02ags   | Bit 7                                                                                                                                                                                                                                                                                                                                                                       | Stand still (1: no step pulse occurred during the last 2 20 clock cycles)                                                                                                                                                                                                                                                                                                   | 0...255                              | R   |
-|   209 | Encoder position                 | Encoder counter value.                                                                                                                                                                                                                                                                                                                                                      | Encoder counter value.                                                                                                                                                                                                                                                                                                                                                      | -2147483648 ...2147483647 [ µ steps] | RW  |
-|   210 | Encoder resolution               | Encoder counts per round. A negative value re- verses the encoder counting direction. The min- imum/maximumvaluesalso depend on themo- tor fullstep and microstep resolution.                                                                                                                                                                                               | Encoder counts per round. A negative value re- verses the encoder counting direction. The min- imum/maximumvaluesalso depend on themo- tor fullstep and microstep resolution.                                                                                                                                                                                               | -2147483648 ...2147483647 [cpr]      | RW  |
-|   212 | Maximum encoder deviation        | When the actual position (parameter #1) and the encoder position (parameter #209) differ more than set, here the motor is stopped. Set- ting this parametertozeroturnsoffthisfeature.                                                                                                                                                                                       | When the actual position (parameter #1) and the encoder position (parameter #209) differ more than set, here the motor is stopped. Set- ting this parametertozeroturnsoffthisfeature.                                                                                                                                                                                       | 0 ...2147483647 [encoder steps]      | RW  |
-|   214 | Power down delay                 | Standstill period before the current is ramped down to standby current. The standard value is 0, which means that the current is immedi- atelyrampeddowntostandbycurrentusingthe power down ramp (see parameter #31) after the motor has stopped. The delay time is given in units of 10ms, which meansthat, for example, a value of 200 results in a delay time of 2000ms. | Standstill period before the current is ramped down to standby current. The standard value is 0, which means that the current is immedi- atelyrampeddowntostandbycurrentusingthe power down ramp (see parameter #31) after the motor has stopped. The delay time is given in units of 10ms, which meansthat, for example, a value of 200 results in a delay time of 2000ms. | 0...417 [10ms]                       | RW  |
-|   251 | Reverse shaft                    | Reverse the rotation direction of the motor shaft.                                                                                                                                                                                                                                                                                                                          | Reverse the rotation direction of the motor shaft.                                                                                                                                                                                                                                                                                                                          | 0/1                                  | RW  |
+| 208 | Motor driver error /uniFB02ags | A Bit 0 | combination of the following values: StallGuard2 status (1: stall detected) | 0...255 | R |
+| - | - | - | - | - | - |
+| 208 | Motor driver error /uniFB02ags | Bit 1 | Overtemperature (1: driver is shut down due to overtemper- ature) | 0...255 | R |
+| 208 | Motor driver error /uniFB02ags | Bit 2 | Overtemperature pre-warning (1: temperature threshold is exceeded) | 0...255 | R |
+| 208 | Motor driver error /uniFB02ags | Bit 3 | Short to ground A (1: short condition detected, driver cur- rently shut down) | 0...255 | R |
+| 208 | Motor driver error /uniFB02ags | Bit 4 | Short to ground B (1: short condition detected, driver cur- rently shut down) | 0...255 | R |
+| 208 | Motor driver error /uniFB02ags | Bit 5 | Open load A (1: no chopper event has happened during the last period with constant coil polarity) | 0...255 | R |
+| 208 | Motor driver error /uniFB02ags | Bit 6 | Open load B (1: no chopper event has happened during the last period with constant coil polarity) | 0...255 | R |
+| 208 | Motor driver error /uniFB02ags | Bit 7 | Stand still (1: no step pulse occurred during the last 2 20 clock cycles) | 0...255 | R |
+| 209 | Encoder position | Encoder counter value. | Encoder counter value. | -2147483648 ...2147483647 [ µ steps] | RW |
+| 210 | Encoder resolution | Encoder counts per round. A negative value re- verses the encoder counting direction. The min- imum/maximumvaluesalso depend on themo- tor fullstep and microstep resolution. | Encoder counts per round. A negative value re- verses the encoder counting direction. The min- imum/maximumvaluesalso depend on themo- tor fullstep and microstep resolution. | -2147483648 ...2147483647 [cpr] | RW |
+| 212 | Maximum encoder deviation | When the actual position (parameter #1) and the encoder position (parameter #209) differ more than set, here the motor is stopped. Set- ting this parametertozeroturnsoffthisfeature. | When the actual position (parameter #1) and the encoder position (parameter #209) differ more than set, here the motor is stopped. Set- ting this parametertozeroturnsoffthisfeature. | 0 ...2147483647 [encoder steps] | RW |
+| 214 | Power down delay | Standstill period before the current is ramped down to standby current. The standard value is 0, which means that the current is immedi- atelyrampeddowntostandbycurrentusingthe power down ramp (see parameter #31) after the motor has stopped. The delay time is given in units of 10ms, which meansthat, for example, a value of 200 results in a delay time of 2000ms. | Standstill period before the current is ramped down to standby current. The standard value is 0, which means that the current is immedi- atelyrampeddowntostandbycurrentusingthe power down ramp (see parameter #31) after the motor has stopped. The delay time is given in units of 10ms, which meansthat, for example, a value of 200 results in a delay time of 2000ms. | 0...417 [10ms] | RW |
+| 251 | Reverse shaft | Reverse the rotation direction of the motor shaft. | Reverse the rotation direction of the motor shaft. | 0/1 | RW |
 
 Range [Units]
 
@@ -4015,12 +4015,12 @@ There are different parameter access types, like read only or read/write. Table 
 
 Meaning of the Letters in the Access Column
 
-| Access Type   | Command    | Description                           |
-|---------------|------------|---------------------------------------|
-| R             | GGP        | Parameter readable                    |
-| W             | SGP, AGP   | Parameter writable                    |
-| E             | STGP, RSGP | Parameter can be stored in the EEPROM |
-| A             | SGP        | Automatically stored in the EEPROM    |
+| Access Type | Command | Description |
+| - | - | - |
+| R | GGP | Parameter readable |
+| W | SGP, AGP | Parameter writable |
+| E | STGP, RSGP | Parameter can be stored in the EEPROM |
+| A | SGP | Automatically stored in the EEPROM |
 
 Table 17: Meaning of the Letters in the Access Column
 
@@ -4028,13 +4028,13 @@ Table 17: Meaning of the Letters in the Access Column
 
 ## All Global Parameters of the TMCM-1290 Module in Bank 0
 
-| Number   | Global Parameter                | Description                                                                                                                                                                                                                                                     | Description                                                                                                                                                                                                                                                     | Range [Units]   | Access   |
-|----------|---------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|----------|
-| 65       | RS485 baud rate                 | 0 1 2 3 4 5 6 7 8 9 10 11                                                                                                                                                                                                                                       | 9600 14400 19200 28800 38400 57600 76800 115200 230400 250000 500000 1000000                                                                                                                                                                                    | 0...11 1...255  | RWA RWA  |
-| 66 68    | Serial address Serial heartbeat | Module (target) address for RS485. Serial heartbeat for RS485 interface. When this time limit is reached and no further command is received by the module, the motor is stopped. Setting this parameter to 0 (default) turns off the serial heartbeat function. | Module (target) address for RS485. Serial heartbeat for RS485 interface. When this time limit is reached and no further command is received by the module, the motor is stopped. Setting this parameter to 0 (default) turns off the serial heartbeat function. | 0...65535 [ms]  | RWA      |
-| 76       | Serial host address             | Host address used in the reply telegrams sent back through RS485.                                                                                                                                                                                               | Host address used in the reply telegrams sent back through RS485.                                                                                                                                                                                               | 0...255         | RWA      |
-| 77       | Auto start mode                 | 0 - Do not start TMCL application after power up (default). 1 - Start TMCL application automatically af- ter power up.                                                                                                                                          | 0 - Do not start TMCL application after power up (default). 1 - Start TMCL application automatically af- ter power up.                                                                                                                                          | 0/1             | RWA      |
-| 78       | I/O mode                        | Bit vector that selects input or outputmode for each general purpose input/output. A bit that is clear selects input modeandabit that is set selects output mode. Add up the values of the bits that are to be set. Bit Value Input/Output 0 1 GPIO0            | Bit vector that selects input or outputmode for each general purpose input/output. A bit that is clear selects input modeandabit that is set selects output mode. Add up the values of the bits that are to be set. Bit Value Input/Output 0 1 GPIO0            | 0...7           | RWA      |
+| Number | Global Parameter | Description | Description | Range [Units] | Access |
+| - | - | - | - | - | - |
+| 65 | RS485 baud rate | 0 1 2 3 4 5 6 7 8 9 10 11 | 9600 14400 19200 28800 38400 57600 76800 115200 230400 250000 500000 1000000 | 0...11 1...255 | RWA RWA |
+| 66 68 | Serial address Serial heartbeat | Module (target) address for RS485. Serial heartbeat for RS485 interface. When this time limit is reached and no further command is received by the module, the motor is stopped. Setting this parameter to 0 (default) turns off the serial heartbeat function. | Module (target) address for RS485. Serial heartbeat for RS485 interface. When this time limit is reached and no further command is received by the module, the motor is stopped. Setting this parameter to 0 (default) turns off the serial heartbeat function. | 0...65535 [ms] | RWA |
+| 76 | Serial host address | Host address used in the reply telegrams sent back through RS485. | Host address used in the reply telegrams sent back through RS485. | 0...255 | RWA |
+| 77 | Auto start mode | 0 - Do not start TMCL application after power up (default). 1 - Start TMCL application automatically af- ter power up. | 0 - Do not start TMCL application after power up (default). 1 - Start TMCL application automatically af- ter power up. | 0/1 | RWA |
+| 78 | I/O mode | Bit vector that selects input or outputmode for each general purpose input/output. A bit that is clear selects input modeandabit that is set selects output mode. Add up the values of the bits that are to be set. Bit Value Input/Output 0 1 GPIO0 | Bit vector that selects input or outputmode for each general purpose input/output. A bit that is clear selects input modeandabit that is set selects output mode. Add up the values of the bits that are to be set. Bit Value Input/Output 0 1 GPIO0 | 0...7 | RWA |
 
 <!-- image -->
 
@@ -4046,17 +4046,17 @@ Description
 
 Range [Units]
 
-|   81 | TMCL code protection          | Protect a TMCL program against disassem- bling or overwriting. 0 - no protection 1 - protection against disassembling 2 - protection against overwriting 3 - protection against disassembling and overwriting When switching off the protection against disassembling (changing this parameter from 1 or 3 to 0 or 2, the program is erased /uniFB01rst!   | 0/1/2/3        | RWA   |
-|------|-------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------|-------|
-|   84 | Coordinate storage            | 0 - coordinates are stored in RAM only (but can be copied explicitly between RAM and EEPROM) 1 - coordinates are always also stored in the EEPROM and restored on startup                                                                                                                                                                                  | 0/1            | RWA   |
-|   85 | Do not restore user variables | Determines if TMCLuservariables are to be restored from the EEPROM automatically on startup. 0 - user variables are restored (default) 1 - user variables are not restored                                                                                                                                                                                 | 0/1            | RWA   |
-|   87 | Serial secondary address      | Second module (target) address for RS485. Setting this parameter to 0 switches off the secondary address. See section 7.9.                                                                                                                                                                                                                                 | 0...255        | RWA   |
-|  128 | TMCL application status       | 0 - stop 1 - run 2 - step 3 - reset                                                                                                                                                                                                                                                                                                                        | 0...3          | R     |
-|  129 | Download mode                 | 0 - normal mode 1 - download mode                                                                                                                                                                                                                                                                                                                          | 0/1            | R     |
-|  130 | TMCL program counter          | Contains the address of the currently exe- cuted TMCL command.                                                                                                                                                                                                                                                                                             |                | R     |
-|  132 | TMCL tick timer               | A 32-bit counter that gets incremented by one every millisecond. It can also be reset to any start value.                                                                                                                                                                                                                                                  | 0...2147483647 | RW    |
-|  133 | Random number                 | Returns a random number. The seed value can be set by writing to this parameter.                                                                                                                                                                                                                                                                           | 0...2147483647 | RW    |
-|  255 | Suppress reply                | The reply in direct mode is suppressed when this parameter is set to 1. This pa- rameter cannot be stored to EEPROM and is reset to 0 on startup. The reply is not sup- pressed for GAP, GGP, and GIO commands.                                                                                                                                            | 0/1            | RW    |
+| 81 | TMCL code protection | Protect a TMCL program against disassem- bling or overwriting. 0 - no protection 1 - protection against disassembling 2 - protection against overwriting 3 - protection against disassembling and overwriting When switching off the protection against disassembling (changing this parameter from 1 or 3 to 0 or 2, the program is erased /uniFB01rst! | 0/1/2/3 | RWA |
+| - | - | - | - | - |
+| 84 | Coordinate storage | 0 - coordinates are stored in RAM only (but can be copied explicitly between RAM and EEPROM) 1 - coordinates are always also stored in the EEPROM and restored on startup | 0/1 | RWA |
+| 85 | Do not restore user variables | Determines if TMCLuservariables are to be restored from the EEPROM automatically on startup. 0 - user variables are restored (default) 1 - user variables are not restored | 0/1 | RWA |
+| 87 | Serial secondary address | Second module (target) address for RS485. Setting this parameter to 0 switches off the secondary address. See section 7.9. | 0...255 | RWA |
+| 128 | TMCL application status | 0 - stop 1 - run 2 - step 3 - reset | 0...3 | R |
+| 129 | Download mode | 0 - normal mode 1 - download mode | 0/1 | R |
+| 130 | TMCL program counter | Contains the address of the currently exe- cuted TMCL command. |  | R |
+| 132 | TMCL tick timer | A 32-bit counter that gets incremented by one every millisecond. It can also be reset to any start value. | 0...2147483647 | RW |
+| 133 | Random number | Returns a random number. The seed value can be set by writing to this parameter. | 0...2147483647 | RW |
+| 255 | Suppress reply | The reply in direct mode is suppressed when this parameter is set to 1. This pa- rameter cannot be stored to EEPROM and is reset to 0 on startup. The reply is not sup- pressed for GAP, GGP, and GIO commands. | 0/1 | RW |
 
 Table 18: All Global Parameters of the TMCM-1290 Module in Bank 0
 
@@ -4076,10 +4076,10 @@ User Variables in Bank 2
 
 Table 19: User Variables in Bank 2
 
-| Number   | Global Parameter          | Description         | Range [Units]                | Access   |
-|----------|---------------------------|---------------------|------------------------------|----------|
-| 0...55   | user variables #0...#55   | TMCL user variables | -2147483648 . . . 2147483647 | RWE      |
-| 56...255 | user variables #56...#255 | TMCL user variables | -2147483648 . . . 2147483647 | RW       |
+| Number | Global Parameter | Description | Range [Units] | Access |
+| - | - | - | - | - |
+| 0...55 | user variables #0...#55 | TMCL user variables | -2147483648 . . . 2147483647 | RWE |
+| 56...255 | user variables #56...#255 | TMCL user variables | -2147483648 . . . 2147483647 | RW |
 
 Bank 3 contains interrupt parameters. Some interrupts need con/uniFB01guration (example, the timer interval of a timer interrupt). This can be done using the SGP commands with parameter bank 3 (SGP &lt;type&gt;, 3, &lt;value&gt;). The priority of an interrupt depends on its number. Interrupts with a lower number have a higher priority.
 
@@ -4089,15 +4089,15 @@ Table 20 shows all interrupt parameters that can be set. See table 17 for an exp
 
 Interrupt Parameters in Bank 3
 
-|   Number | Global Parameter                | Description                                   | Range [Units]       | Access   |
-|----------|---------------------------------|-----------------------------------------------|---------------------|----------|
-|        0 | Timer 0 period (ms)             | Time between two interrupts                   | 0...4294967295 [ms] | RW       |
-|        1 | Timer 1 period (ms)             | Time between two interrupts                   | 0...4294967295 [ms] | RW       |
-|        2 | Timer 2 period (ms)             | Time between two interrupts                   | 0...4294967295 [ms] | RW       |
-|       27 | Stop left 0 trigger transition  | 0 = off, 1 = low-high, 2 = high-low, 3 = both | 0...3               | RW       |
-|       28 | Stop right 0 trigger transition | 0 = off, 1 = low-high, 2 = high-low, 3 = both | 0...3               | RW       |
-|       39 | Input 0 trigger transition      | 0 = off, 1 = low-high, 2 = high-low, 3 = both | 0...3               | RW       |
-|       40 | Input 1 trigger transition      | 0 = off, 1 = low-high, 2 = high-low, 3 = both | 0...3               | RW       |
+| Number | Global Parameter | Description | Range [Units] | Access |
+| - | - | - | - | - |
+| 0 | Timer 0 period (ms) | Time between two interrupts | 0...4294967295 [ms] | RW |
+| 1 | Timer 1 period (ms) | Time between two interrupts | 0...4294967295 [ms] | RW |
+| 2 | Timer 2 period (ms) | Time between two interrupts | 0...4294967295 [ms] | RW |
+| 27 | Stop left 0 trigger transition | 0 = off, 1 = low-high, 2 = high-low, 3 = both | 0...3 | RW |
+| 28 | Stop right 0 trigger transition | 0 = off, 1 = low-high, 2 = high-low, 3 = both | 0...3 | RW |
+| 39 | Input 0 trigger transition | 0 = off, 1 = low-high, 2 = high-low, 3 = both | 0...3 | RW |
+| 40 | Input 1 trigger transition | 0 = off, 1 = low-high, 2 = high-low, 3 = both | 0...3 | RW |
 
 <!-- image -->
 
@@ -4109,8 +4109,8 @@ Description
 
 Table 20: Interrupt Parameters in Bank 3
 
-| 41   | Input 2 trigger transition   | 0 = off, 1 = low-high, 2 = high-low, 3 = both   | 0...3   | RW   |
-|------|------------------------------|-------------------------------------------------|---------|------|
+| 41 | Input 2 trigger transition | 0 = off, 1 = low-high, 2 = high-low, 3 = both | 0...3 | RW |
+| - | - | - | - | - |
 
 Range [Units]
 
@@ -4136,8 +4136,8 @@ When using SPI communication, the RS485\_DIR pin is used as SPI\_BUSY pin. At th
 
 Instead of fetching the result using an SPI datagram of eight FF h bytes, it is also possible to send the next command. The receive data of the SPI datagram then contains the result of the last command.
 
-| Note   | overwrites the result of the last command or even overwrites a command not yet processed. So, before sending any new SPI datagram, always wait until the SPI_BUSY pin has gone low again.   |
-|--------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Note | overwrites the result of the last command or even overwrites a command not yet processed. So, before sending any new SPI datagram, always wait until the SPI_BUSY pin has gone low again. |
+| - | - |
 
 For normal TMCL replies, the eight reply bytes contain the following data:
 
@@ -4186,11 +4186,11 @@ Global parameter #78 is a bit vector, where each bit determines if the correspon
 
 Table 21: Selection of Inputs and Outputs
 
-|   Bit |   Value | Digital I/O line   |
-|-------|---------|--------------------|
-|     0 |       1 | GPIO0              |
-|     1 |       2 | GPIO1              |
-|     2 |       4 | GPIO2              |
+| Bit | Value | Digital I/O line |
+| - | - | - |
+| 0 | 1 | GPIO0 |
+| 1 | 2 | GPIO1 |
+| 2 | 4 | GPIO2 |
 
 For example, setting global parameter #78 to 5 programs GPIO0 and GPIO2 as outputs and GPIO1 as an input.
 
@@ -4244,18 +4244,18 @@ Axis parameter 193 de/uniFB01nes the reference search mode to be used. Choose on
 
 Reference Search Modes
 
-|   Value | Description                                                                                    |
-|---------|------------------------------------------------------------------------------------------------|
-|       1 | Search left stop switch only                                                                   |
-|       2 | Search right stop switch, then search left stop switch                                         |
-|       3 | Search right stop switch, then search left stop switch from both sides                         |
-|       4 | Search left stop switch from both sides                                                        |
-|       5 | Search homeswitch in negative direction, reverse the direction when left stop switch reached   |
-|       6 | Search home switch in positive direction, reverse the direction when right stop switch reached |
-|       7 | Search home switch in negative direction, ignore end switches                                  |
-|       8 | Search home switch in positive direction, ignore end switches                                  |
-|       9 | Search encoder null channel in positive direction                                              |
-|      10 | Search encoder null channel in negative direction                                              |
+| Value | Description |
+| - | - |
+| 1 | Search left stop switch only |
+| 2 | Search right stop switch, then search left stop switch |
+| 3 | Search right stop switch, then search left stop switch from both sides |
+| 4 | Search left stop switch from both sides |
+| 5 | Search homeswitch in negative direction, reverse the direction when left stop switch reached |
+| 6 | Search home switch in positive direction, reverse the direction when right stop switch reached |
+| 7 | Search home switch in negative direction, ignore end switches |
+| 8 | Search home switch in positive direction, ignore end switches |
+| 9 | Search encoder null channel in positive direction |
+| 10 | Search encoder null channel in negative direction |
 
 Table 22: Reference Search Modes
 
@@ -4416,16 +4416,16 @@ Figure 15: CoolStep Adjustment Points and Thresholds
 
 CoolStep Adjustment Points and Thresholds
 
-| Number   | Axis Parameter                | Description                                                                                                                                                                                                                                                                                         |
-|----------|-------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| I6       | Absolute maximum current      | The maximum value is 255. This value means 100% of the maximum current of the module. The current adjustment is within the range 0...255 and can be ad- justed in 32 steps (0...255 divided by eight; example, step 0 = 0...7, step 1 = 8...15, and so on). Too high values may cause motor damage! |
-| I7       | Standby current               | The current limit two seconds after the mo- tor has stopped.                                                                                                                                                                                                                                        |
-| I168     | smartEnergy current minimum   | Sets the lower motor current limit for Cool- Step operation by scaling the CS (current scale, see axis parameter 6) value. Minimum motor current: 0 - 1/2 of CS 1 - 1/4 of CS                                                                                                                       |
-| I169     | smartEnergy current down step | Sets the number of StallGuard2 readings above the upper threshold necessary for each current decrement of the motor current. Number of StallGuard2 measure- ments per decrement: Scaling: 0...3: 32, 8, 2, 1 0: slow decrement 3: fast decrement                                                    |
-| I171     | smartEnergy current up step   | Sets the current increment step. The current becomes incremented for each measured StallGuard2 value below the lower threshold (see smartEnergy hystere- sis start). Current increment step size: Scaling: 0...3: 1, 2, 4, 8 0: slow increment 3: fast increment                                    |
-| SG170    | smartEnergy hysteresis        | Sets the distance between the lower and upper threshold for StallGuard2 reading. Above the upper threshold, the motor cur- rent becomes decreased.                                                                                                                                                  |
-| SG181    | Stop on stall                 | Below this speed, motor is not stopped. Above this speed motor stops in case Stall- Guard2 load value reaches zero.                                                                                                                                                                                 |
-| V182     | smartEnergy threshold speed   | Above this speed, CoolStep becomes en- abled.                                                                                                                                                                                                                                                       |
+| Number | Axis Parameter | Description |
+| - | - | - |
+| I6 | Absolute maximum current | The maximum value is 255. This value means 100% of the maximum current of the module. The current adjustment is within the range 0...255 and can be ad- justed in 32 steps (0...255 divided by eight; example, step 0 = 0...7, step 1 = 8...15, and so on). Too high values may cause motor damage! |
+| I7 | Standby current | The current limit two seconds after the mo- tor has stopped. |
+| I168 | smartEnergy current minimum | Sets the lower motor current limit for Cool- Step operation by scaling the CS (current scale, see axis parameter 6) value. Minimum motor current: 0 - 1/2 of CS 1 - 1/4 of CS |
+| I169 | smartEnergy current down step | Sets the number of StallGuard2 readings above the upper threshold necessary for each current decrement of the motor current. Number of StallGuard2 measure- ments per decrement: Scaling: 0...3: 32, 8, 2, 1 0: slow decrement 3: fast decrement |
+| I171 | smartEnergy current up step | Sets the current increment step. The current becomes incremented for each measured StallGuard2 value below the lower threshold (see smartEnergy hystere- sis start). Current increment step size: Scaling: 0...3: 1, 2, 4, 8 0: slow increment 3: fast increment |
+| SG170 | smartEnergy hysteresis | Sets the distance between the lower and upper threshold for StallGuard2 reading. Above the upper threshold, the motor cur- rent becomes decreased. |
+| SG181 | Stop on stall | Below this speed, motor is not stopped. Above this speed motor stops in case Stall- Guard2 load value reaches zero. |
+| V182 | smartEnergy threshold speed | Above this speed, CoolStep becomes en- abled. |
 
 <!-- image -->
 
@@ -4435,8 +4435,8 @@ Axis Parameter
 
 Description
 
-| T214   | Power down delay   | Standstill period before the current is changed down to standby current. The standard value is 200 (which means 2000ms).   |
-|--------|--------------------|----------------------------------------------------------------------------------------------------------------------------|
+| T214 | Power down delay | Standstill period before the current is changed down to standby current. The standard value is 200 (which means 2000ms). |
+| - | - | - |
 
 Table 23: CoolStep Adjustment Points and Thresholds
 
@@ -4479,20 +4479,20 @@ TMCL Axis Parameter Number
 
 Table 24: EightPoint Ramp Parameters
 
-| Start velocity (VSTART)             |   19 |
-|-------------------------------------|------|
-| Acceleration A1                     |   15 |
-| Velocity V1                         |   16 |
-| Acceleration A2                     |   34 |
-| Acceleration V2                     |   35 |
-| Maximum acceleration (AMAX)         |    5 |
-| Maximum positioning velocity (VMAX) |    4 |
-| Maximum deceleration (DMAX)         |   17 |
-| Deceleration D2                     |   36 |
-| Deceleration D1                     |   18 |
-| Stop velocity (VSTOP)               |   20 |
-| Ramp wait time (TZEROWAIT)          |   21 |
-| Waiting time at V MAX (TVMAX)       |   37 |
+| Start velocity (VSTART) | 19 |
+| - | - |
+| Acceleration A1 | 15 |
+| Velocity V1 | 16 |
+| Acceleration A2 | 34 |
+| Acceleration V2 | 35 |
+| Maximum acceleration (AMAX) | 5 |
+| Maximum positioning velocity (VMAX) | 4 |
+| Maximum deceleration (DMAX) | 17 |
+| Deceleration D2 | 36 |
+| Deceleration D1 | 18 |
+| Stop velocity (VSTOP) | 20 |
+| Ramp wait time (TZEROWAIT) | 21 |
+| Waiting time at V MAX (TVMAX) | 37 |
 
 Setting the velocity V1 (axis parameter #16) to zero switches off the EightPoint ramp. In this case, a trapezoidal ramp de/uniFB01ned by parameters 5, 4, 17, 19, 20, and 21 is used.
 
@@ -4648,17 +4648,17 @@ For standalone operation, the module has to start the TMCL program in its memory
 
 ## 9 Figures Index
 
-|    | Function of Load . . . . . . . . . . .                                                      | 6       |       |                                              |         |
-|----|---------------------------------------------------------------------------------------------|---------|-------|----------------------------------------------|---------|
-| 2  |                                                                                             |         | 9     | Reference Search Mode 5 . . .                | 124     |
-|    | . Energy E/uniFB03ciency Example with Cool- Step . . . . . . . . . . . . . . . . . . . .    | 6       | 10    | Reference Search Mode 6 . . .                | 124     |
-| 3  |                                                                                             |         | 11    | Reference Search Mode 7 . . .                | 125     |
-|    | Typical Motion Pro/uniFB01le with TRINAMIC EightPoint Motion Controller . . . . . . . . . . | 7       | 12    | Reference Search Mode 8 . . .                | 125     |
-| 4  | TMCL SPI Timing . . . . . . .                                                               |         |       | Reference Search Mode 9 . . .                |         |
-|    |                                                                                             | 118     | 13    | . .                                          | 125 126 |
-| 5  | Reference Search Mode 1 . . . . . . . Reference Search Mode                                 | 122 122 | 14 15 | Reference Search Mode 10 CoolStep Adjustment |         |
-| 6  | 2 . . . . . . .                                                                             |         |       | Points . . . . .                             |         |
-| 7  | Reference Search Mode 3 . . . . . . .                                                       | 123     |       | Thresholds . . . . . . .                     | 128     |
+|  | Function of Load . . . . . . . . . . . | 6 |  |  |  |
+| - | - | - | - | - | - |
+| 2 |  |  | 9 | Reference Search Mode 5 . . . | 124 |
+|  | . Energy E/uniFB03ciency Example with Cool- Step . . . . . . . . . . . . . . . . . . . . | 6 | 10 | Reference Search Mode 6 . . . | 124 |
+| 3 |  |  | 11 | Reference Search Mode 7 . . . | 125 |
+|  | Typical Motion Pro/uniFB01le with TRINAMIC EightPoint Motion Controller . . . . . . . . . . | 7 | 12 | Reference Search Mode 8 . . . | 125 |
+| 4 | TMCL SPI Timing . . . . . . . |  |  | Reference Search Mode 9 . . . |  |
+|  |  | 118 | 13 | . . | 125 126 |
+| 5 | Reference Search Mode 1 . . . . . . . Reference Search Mode | 122 122 | 14 15 | Reference Search Mode 10 CoolStep Adjustment |  |
+| 6 | 2 . . . . . . . |  |  | Points . . . . . |  |
+| 7 | Reference Search Mode 3 . . . . . . . | 123 |  | Thresholds . . . . . . . | 128 |
 
 Reference Search Mode 4
 
@@ -4688,22 +4688,22 @@ StallGuard2 Load Measurement as a
 
 ## 10 Tables Index
 
-|       | . .                                                                                           |       |       |                                                                               |         |
-|-------|-----------------------------------------------------------------------------------------------|-------|-------|-------------------------------------------------------------------------------|---------|
-| 2 3   | TMCL Command Format . . . . . . TMCL Reply Format . . .                                       | 12 13 | 17    | Meaning of the Letters in the Access Column . . . . . . . . . . . . . . . . . | 112     |
-|       | . . . . . . . .                                                                               |       |       |                                                                               |         |
-| 4     | TMCL Status Codes . .                                                                         | 13 17 | 18    | All Global Parameters of the TMCM- 1290 Module in Bank 0 . . . . . . .        |         |
-| 5 6   | . . . . . . . . . Overview of All TMCL Commands . . Motion Commands . . . . . . . . .         | 17    | 19    | . User Variables in Bank                                                      | 114     |
-|       | . .                                                                                           |       |       | 2 . . .                                                                       | 115     |
-| 7     | Parameter Commands . . . . . . . . . . .                                                      | 18    | 20 21 | . . . . Interrupt Parameters in Bank 3 . . . Outputs                          | 116 119 |
-| 8     | Branch Commands . . . . . . . . .                                                             | 18 18 |       | Selection of Inputs and . . . . .                                             | 121     |
-| 9     | I/O Port Commands . . . . . . . . . Calculation                                               |       | 22 23 | Reference Search Modes . . . CoolStep Adjustment                              |         |
-| 10 11 | . Commands . . .                                                                              | 19    |       | Points and Thresholds . . . . . . . . . . . .                                 |         |
-|       | . . . . . Interrupt Processing Commands . . . Interrupt Vectors . . . . . . . . .             | 19    |       | . . .                                                                         | 130     |
-| 12 13 | . . .                                                                                         | 20 22 | 24 25 | EightPoint Ramp Parameters . . . . Firmware Revision . . . . . .              | 132     |
-|       | New TMCL Commands . . . . . . . TMCL Control                                                  | 98    | 26    | . . . . Document Revision                                                     | 144 144 |
-| 14 15 | . . Commands                                                                                  |       |       | . .                                                                           |         |
-|       | . . . . . . . Meaning of the Letters in the Access Column . . . . . . . . . . . . . . . . . . | 99    |       | . . . . . . . .                                                               |         |
+|  | . . |  |  |  |  |
+| - | - | - | - | - | - |
+| 2 3 | TMCL Command Format . . . . . . TMCL Reply Format . . . | 12 13 | 17 | Meaning of the Letters in the Access Column . . . . . . . . . . . . . . . . . | 112 |
+|  | . . . . . . . . |  |  |  |  |
+| 4 | TMCL Status Codes . . | 13 17 | 18 | All Global Parameters of the TMCM- 1290 Module in Bank 0 . . . . . . . |  |
+| 5 6 | . . . . . . . . . Overview of All TMCL Commands . . Motion Commands . . . . . . . . . | 17 | 19 | . User Variables in Bank | 114 |
+|  | . . |  |  | 2 . . . | 115 |
+| 7 | Parameter Commands . . . . . . . . . . . | 18 | 20 21 | . . . . Interrupt Parameters in Bank 3 . . . Outputs | 116 119 |
+| 8 | Branch Commands . . . . . . . . . | 18 18 |  | Selection of Inputs and . . . . . | 121 |
+| 9 | I/O Port Commands . . . . . . . . . Calculation |  | 22 23 | Reference Search Modes . . . CoolStep Adjustment |  |
+| 10 11 | . Commands . . . | 19 |  | Points and Thresholds . . . . . . . . . . . . |  |
+|  | . . . . . Interrupt Processing Commands . . . Interrupt Vectors . . . . . . . . . | 19 |  | . . . | 130 |
+| 12 13 | . . . | 20 22 | 24 25 | EightPoint Ramp Parameters . . . . Firmware Revision . . . . . . | 132 |
+|  | New TMCL Commands . . . . . . . TMCL Control | 98 | 26 | . . . . Document Revision | 144 144 |
+| 14 15 | . . Commands |  |  | . . |  |
+|  | . . . . . . . Meaning of the Letters in the Access Column . . . . . . . . . . . . . . . . . . | 99 |  | . . . . . . . . |  |
 
 All TMCM-1290 Axis Parameters
 
@@ -4797,9 +4797,9 @@ Date
 
 Description
 
-| V1.00   | 2022-DEC-21   | Initial version                 |
-|---------|---------------|---------------------------------|
-| V1.01   | 2024-JAN-30   | Higher RS485 baud rate accuracy |
+| V1.00 | 2022-DEC-21 | Initial version |
+| - | - | - |
+| V1.01 | 2024-JAN-30 | Higher RS485 baud rate accuracy |
 
 ## 12.2 Document Revision
 
@@ -4811,8 +4811,8 @@ Description
 
 Table 26: Document Revision
 
-| 0   | 01/24   | Initial version   |
-|-----|---------|-------------------|
+| 0 | 01/24 | Initial version |
+| - | - | - |
 
 Date
 

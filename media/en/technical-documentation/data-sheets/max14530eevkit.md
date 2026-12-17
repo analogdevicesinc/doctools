@@ -5,11 +5,11 @@
 
 The MAX14530E evaluation kit (EV kit) is a fully assembled and tested circuit board that contains all the components necessary to evaluate the MAX14530E IC. The MAX14530E is an overvoltage-protection device with a low-dropout (LDO) regulator, ESD protection, and USB charger detection. The EV kit operates from the 5V DC available from the USB VBUS and the 3.3V pullup available from the system input/output voltage (VIO).
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                              |
-|---------------|-------|------------------------------------------------------------------------------------------|
-| C1            |     1 | 1µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31MR71H105K or TDK C3216X7R1H105K   |
-| C2            |     1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A105K or TDK C1608X5R1A105K   |
-| C3            |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K or TDK C1608X7R1H104K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31MR71H105K or TDK C3216X7R1H105K |
+| C2 | 1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A105K or TDK C1608X5R1A105K |
+| C3 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K or TDK C1608X7R1H104K |
 
 ## Features
 
@@ -23,29 +23,29 @@ The MAX14530E evaluation kit (EV kit) is a fully assembled and tested circuit bo
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14530EEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| JU1, JU2      |     2 | 3-pin headers                                                      |
-| JU3, JU4      |     2 | 2-pin headers                                                      |
-| P1            |     1 | USB type-AB right-angle mini jack                                  |
-| R1-R4         |     4 | 10k Ω ±5% resistors (0603)                                         |
-| R5            |     1 | 1.5k Ω ±5% resistor (0603)                                         |
-| U1            |     1 | Overvoltage protector (12 WLP) Maxim MAX14530EEWC+ (Top Mark: AAQ) |
-| -             |     4 | Shunts (JU1-JU4)                                                   |
-| -             |     1 | PCB: MAX14530E EVALUATION KIT+                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2 | 2 | 3-pin headers |
+| JU3, JU4 | 2 | 2-pin headers |
+| P1 | 1 | USB type-AB right-angle mini jack |
+| R1-R4 | 4 | 10k Ω ±5% resistors (0603) |
+| R5 | 1 | 1.5k Ω ±5% resistor (0603) |
+| U1 | 1 | Overvoltage protector (12 WLP) Maxim MAX14530EEWC+ (Top Mark: AAQ) |
+| - | 4 | Shunts (JU1-JU4) |
+| - | 1 | PCB: MAX14530E EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -79,10 +79,10 @@ The MAX14530E EV kit provides jumper JU1 to enable or  disable the overvoltage-p
 
 ## Table 1. JU1 Jumper Functions ( OEN )
 
-| SHUNT POSITION   | OEN PIN CONNECTED TO       | MAX14530E OVERVOLTAGE PROTECTION   |
-|------------------|----------------------------|------------------------------------|
-| 1-2              | +3V3 (through resistor R1) | Disabled                           |
-| 2-3*             | GND                        | Enabled                            |
+| SHUNT POSITION | OEN PIN CONNECTED TO | MAX14530E OVERVOLTAGE PROTECTION |
+| - | - | - |
+| 1-2 | +3V3 (through resistor R1) | Disabled |
+| 2-3* | GND | Enabled |
 
 ## Procedure
 
@@ -119,24 +119,24 @@ The MAX14530E EV kit is fully assembled and tested. Follow the steps below to ve
 
 ## Table 2. JU2 Jumper Functions ( LEN )
 
-| SHUNT POSITION   | LEN PIN CONNECTED TO       | MAX14530E LDO REGULATOR OUTPUT   |
-|------------------|----------------------------|----------------------------------|
-| 1-2              | +3V3 (through resistor R2) | Disabled                         |
-| 2-3*             | GND                        | Enabled                          |
+| SHUNT POSITION | LEN PIN CONNECTED TO | MAX14530E LDO REGULATOR OUTPUT |
+| - | - | - |
+| 1-2 | +3V3 (through resistor R2) | Disabled |
+| 2-3* | GND | Enabled |
 
 ## Table 3. JU3 Jumper Functions (VPU and +3V3)
 
-| SHUNT POSITION   | VPU PAD AND +3V3 PAD   | CHARGER SIMULATION PULLUP (VPU) CONNECTED TO   |
-|------------------|------------------------|------------------------------------------------|
-| Installed        | Connected              | +3V3                                           |
-| Not installed*   | Not connected          | External pullup voltage required for VPU       |
+| SHUNT POSITION | VPU PAD AND +3V3 PAD | CHARGER SIMULATION PULLUP (VPU) CONNECTED TO |
+| - | - | - |
+| Installed | Connected | +3V3 |
+| Not installed* | Not connected | External pullup voltage required for VPU |
 
 ## Table 4. JU4 Jumper Functions (D- and D+)
 
-| SHUNT POSITION   | D- AND D+ PAD   | CHARGER SIMULATION MODE   |
-|------------------|-----------------|---------------------------|
-| Installed        | Connected       | Charger connected         |
-| Not installed*   | Not connected   | No charger connected      |
+| SHUNT POSITION | D- AND D+ PAD | CHARGER SIMULATION MODE |
+| - | - | - |
+| Installed | Connected | Charger connected |
+| Not installed* | Not connected | No charger connected |
 
 <!-- image -->
 

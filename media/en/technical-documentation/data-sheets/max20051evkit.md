@@ -91,27 +91,27 @@ The EV kit is capable of evaluating the MAX20053 with some minor modifications. 
 
 ## Component List
 
-| PART               |   QTY | DESCRIPTION                                          |
-|--------------------|-------|------------------------------------------------------|
-| C1, C2, C4, C6, C7 |     5 | 2.2µF ±10%, 100V X7R ceramic capacitors (1210)       |
-| C3                 |     1 | 22µF, 100V electrolytic capacitor (Size F)           |
-| C5, C10            |     2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603)        |
-| C8                 |     1 | 0.01µF ±10%, 16V X7R ceramic capacitor (0603)        |
-| C9                 |     1 | 1µF ±10%, 25V X7R ceramic capacitor (0603)           |
-| C11, C12, C16      |     0 | Not installed, ceramic capacitors                    |
-| C18                |     1 | 100pF ±5%, 50V C0G ceramic capacitor (0603)          |
-| D2                 |     1 | 80V, 1A Schottky diode (SMA) Diodes, Inc. B180A-13-F |
-| D3                 |     0 | Not installed, Schottky diode                        |
-| FB1                |     1 | Inductor-PCB short                                   |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C4, C6, C7 | 5 | 2.2µF ±10%, 100V X7R ceramic capacitors (1210) |
+| C3 | 1 | 22µF, 100V electrolytic capacitor (Size F) |
+| C5, C10 | 2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) |
+| C8 | 1 | 0.01µF ±10%, 16V X7R ceramic capacitor (0603) |
+| C9 | 1 | 1µF ±10%, 25V X7R ceramic capacitor (0603) |
+| C11, C12, C16 | 0 | Not installed, ceramic capacitors |
+| C18 | 1 | 100pF ±5%, 50V C0G ceramic capacitor (0603) |
+| D2 | 1 | 80V, 1A Schottky diode (SMA) Diodes, Inc. B180A-13-F |
+| D3 | 0 | Not installed, Schottky diode |
+| FB1 | 1 | Inductor-PCB short |
 
 ## Component Suppliers
 
-| SUPPLIER            | PHONE        | WEBSITE                |
-|---------------------|--------------|------------------------|
-| Bourns Inc.         | 951-781-5500 | www.bourns.com         |
-| Coilcraft Inc.      | 847-639-6400 | www.coilcraft.com      |
-| Diodes Incorporated | 805-446-4800 | www.diodes.com         |
-| Murata Americas     | 770-436-1300 | www.murataamericas.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Bourns Inc. | 951-781-5500 | www.bourns.com |
+| Coilcraft Inc. | 847-639-6400 | www.coilcraft.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Murata Americas | 770-436-1300 | www.murataamericas.com |
 
 Note: Indicate that you are using the MAX20051 when contacting these component suppliers.
 
@@ -125,19 +125,19 @@ The  MAX20050  and  MAX20052  offer  internal  erroramplifier  compensation  in 
 
 * EP = Exposed pad.
 
-| PART         |   QTY | DESCRIPTION                                        |
-|--------------|-------|----------------------------------------------------|
-| L1           |     1 | 4.7µH ±20%, 6.2A inductor Coilcraft MSS1278T-472ML |
-| L2           |     1 | 47µH ±20%, 2.9A inductor Coilcraft MSS1278T-473ML  |
-| R1, R2       |     2 | 0.2Ω ±1% resistors (1206)                          |
-| R3, R4       |     2 | 10Ω ±1% resistors (0603)                           |
-| R5           |     1 | 2.74kΩ ±1% resistor (0603)                         |
-| R6, R13, R14 |     3 | 10kΩ ±1% resistors (0603)                          |
-| R7           |     1 | 10kΩ ±10% potentiometer Bourns Inc. 3296W-1-103LF  |
-| R12          |     1 | 0Ω ±5% resistor (0603)                             |
-| U1           |     1 | LED driver (14 TSSOP-EP*) Maxim MAX20051AUD/V+     |
-| -            |     1 | LED driver (14 TSSOP-EP*) Maxim MAX20053AUD/V+     |
-| -            |     1 | PCB: MAX20051 EVKIT                                |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 4.7µH ±20%, 6.2A inductor Coilcraft MSS1278T-472ML |
+| L2 | 1 | 47µH ±20%, 2.9A inductor Coilcraft MSS1278T-473ML |
+| R1, R2 | 2 | 0.2Ω ±1% resistors (1206) |
+| R3, R4 | 2 | 10Ω ±1% resistors (0603) |
+| R5 | 1 | 2.74kΩ ±1% resistor (0603) |
+| R6, R13, R14 | 3 | 10kΩ ±1% resistors (0603) |
+| R7 | 1 | 10kΩ ±10% potentiometer Bourns Inc. 3296W-1-103LF |
+| R12 | 1 | 0Ω ±5% resistor (0603) |
+| U1 | 1 | LED driver (14 TSSOP-EP*) Maxim MAX20051AUD/V+ |
+| - | 1 | LED driver (14 TSSOP-EP*) Maxim MAX20053AUD/V+ |
+| - | 1 | PCB: MAX20051 EVKIT |
 
 <!-- image -->
 
@@ -165,8 +165,8 @@ Figure 6. MAX20051 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20051EVKIT# | EV kit |
 
 # Denotes RoHS compliant.
@@ -175,9 +175,9 @@ Evaluates: MAX20051/MAX20053
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/14           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/14 | Initial release | - |
 
 For information on other Maxim Integrated products, visit Maxim Integrated's website at www.maximintegrated.com.
 

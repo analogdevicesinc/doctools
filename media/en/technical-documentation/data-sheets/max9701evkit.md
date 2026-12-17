@@ -7,19 +7,19 @@ The EV kit accepts differential or single-ended input signals and provides an op
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX9701EVKIT | 0°C to +70°C | 24 TQFN-EP*  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX9701EVKIT | 0°C to +70°C | 24 TQFN-EP* |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                       |
-|---------------|-------|-------------------------------------------------------------------------------------------------------------------|
-| C1-C4         |     4 | 1.0µF ±10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J105K Taiyo Yuden JMK107BJ105KA Murata GRM188R60J105K |
-| C5            |     0 | Not installed, capacitor (0805)                                                                                   |
-| C6            |     1 | 10µF ±10%, 6.3V ceramic capacitor (0805) Murata GRM21BR60J106K                                                    |
-| C7, C8, C9    |     3 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K Taiyo Yuden EMK107BJ104KA Murata GRM188R71C104K  |
-| C10-C23       |     0 | Not installed, capacitors (0603)                                                                                  |
-| C24           |     1 | 100pF ±5%, 50V ceramic capacitor (0603) TDK C1608C0G1H101J Taiyo Yuden UMK107CH101JZ Murata GRM1885C1H101J        |
-| L1-L5         |     5 | 100 Ω at 100MHz ferrite beads, 50m Ω DCR at 3A (0603) TDK MPZ1608S101A                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 1.0µF ±10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J105K Taiyo Yuden JMK107BJ105KA Murata GRM188R60J105K |
+| C5 | 0 | Not installed, capacitor (0805) |
+| C6 | 1 | 10µF ±10%, 6.3V ceramic capacitor (0805) Murata GRM21BR60J106K |
+| C7, C8, C9 | 3 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K Taiyo Yuden EMK107BJ104KA Murata GRM188R71C104K |
+| C10-C23 | 0 | Not installed, capacitors (0603) |
+| C24 | 1 | 100pF ±5%, 50V ceramic capacitor (0603) TDK C1608C0G1H101J Taiyo Yuden UMK107CH101JZ Murata GRM1885C1H101J |
+| L1-L5 | 5 | 100 Ω at 100MHz ferrite beads, 50m Ω DCR at 3A (0603) TDK MPZ1608S101A |
 
 <!-- image -->
 
@@ -40,18 +40,18 @@ The EV kit accepts differential or single-ended input signals and provides an op
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                    |
-|---------------|-------|------------------------------------------------------------------------------------------------|
-| L6-L9         |     0 | Not installed, inductors Recommended TOKO D53LC series                                         |
-| R1            |     1 | 49.9 Ω ±1% resistor (0603)                                                                     |
-| R2-R5         |     0 | Not installed, resistors (0603)                                                                |
-| T1, T2        |     0 | Not installed, common-mode chokes 50VDC, 1ADC 800 Ω at 100MHz Recommended TDK ACM4532-801-2P-X |
-| JU1           |     1 | 5-pin header                                                                                   |
-| JU2, JU3, JU4 |     3 | 3-pin headers                                                                                  |
-| JU5, JU6      |     2 | 2-pin headers                                                                                  |
-| None          |     6 | Shunts Digikey S9000-ND or equivalent                                                          |
-| U1            |     1 | MAX9701ETG (24-pin TQFN, 4mm x 4mm x 0.8mm)                                                    |
-| U2            |     0 | Not installed, MAX9700EBP-T (20-pin UCSP™)                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L6-L9 | 0 | Not installed, inductors Recommended TOKO D53LC series |
+| R1 | 1 | 49.9 Ω ±1% resistor (0603) |
+| R2-R5 | 0 | Not installed, resistors (0603) |
+| T1, T2 | 0 | Not installed, common-mode chokes 50VDC, 1ADC 800 Ω at 100MHz Recommended TDK ACM4532-801-2P-X |
+| JU1 | 1 | 5-pin header |
+| JU2, JU3, JU4 | 3 | 3-pin headers |
+| JU5, JU6 | 2 | 2-pin headers |
+| None | 6 | Shunts Digikey S9000-ND or equivalent |
+| U1 | 1 | MAX9701ETG (24-pin TQFN, 4mm x 4mm x 0.8mm) |
+| U2 | 0 | Not installed, MAX9700EBP-T (20-pin UCSP™) |
 
 UCSP is a trademark of Maxim Integrated Products, Inc.
 
@@ -81,13 +81,13 @@ The MAX9701 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| Murata      | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| TOKO        | 847-297-0070 | 847-699-1194 | www.tokoam.com        |
-| Vishay      | 619-336-0860 | 619-474-8920 | www.vishay.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| TOKO | 847-297-0070 | 847-699-1194 | www.tokoam.com |
+| Vishay | 619-336-0860 | 619-474-8920 | www.vishay.com |
 
 Note: Indicate that you are using the MAX9701 EV kit when contacting these component suppliers.
 
@@ -115,13 +115,13 @@ Figure 1. Common-Mode Choke
 
 Table 1. Suggested Filtering Components for an 8 Ω load and a 30kHz Cutoff
 
-| COMPONENT          | VALUE   |
-|--------------------|---------|
-| L6-L9              | 15µH    |
+| COMPONENT | VALUE |
+| - | - |
+| L6-L9 | 15µH |
 | C14, C18, C19, C23 | 0.033µF |
-| C16, C21           | 0.15µF  |
+| C16, C21 | 0.15µF |
 | C15, C17, C20, C22 | 0.068µF |
-| R2-R5              | 22 Ω    |
+| R2-R5 | 22 Ω |
 
 ## Jumper Selection
 
@@ -131,12 +131,12 @@ Jumper JU1 provides an option to select the switching frequency of the MAX9701. 
 
 ## Table 2. JU1 Jumper Selection
 
-| SHUNT POSITION   | EV KIT FUNCTION                                                            |
-|------------------|----------------------------------------------------------------------------|
-| 1-2 (V DD )      | Spread-spectrum mode with f OSC = 1200kHz ±60kHz                           |
-| 1-3 (FLOAT)      | Fixed-frequency mode with f OSC = 1400kHz                                  |
-| 1-4 (Clocked)    | Fixed-frequency mode with f OSC = external, TTL-compatible clock frequency |
-| 1-5 (GND)        | Fixed-frequency mode with f OSC = 1100kHz                                  |
+| SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| 1-2 (V DD ) | Spread-spectrum mode with f OSC = 1200kHz ±60kHz |
+| 1-3 (FLOAT) | Fixed-frequency mode with f OSC = 1400kHz |
+| 1-4 (Clocked) | Fixed-frequency mode with f OSC = external, TTL-compatible clock frequency |
+| 1-5 (GND) | Fixed-frequency mode with f OSC = 1100kHz |
 
 ## Shutdown Mode ( SHDN )
 
@@ -144,10 +144,10 @@ Jumper JU2 controls the shutdown pin ( SHDN )  of  the MAX9701. See Table 3 for 
 
 Table 3. JU2 Jumper Selection
 
-| SHUNT POSITION                                         | EV KIT FUNCTION                                             |
-|--------------------------------------------------------|-------------------------------------------------------------|
-| 1-2 ( SHDN = high)                                     | EV kit enabled                                              |
-| 2-3 ( SHDN = low)                                      | Shutdown mode                                               |
+| SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| 1-2 ( SHDN = high) | EV kit enabled |
+| 2-3 ( SHDN = low) | Shutdown mode |
 | None. External controller connected to SHDN pad (TTL). | SHDN driven by external controller. Shutdown is active low. |
 
 <!-- image -->
@@ -160,12 +160,12 @@ Jumpers JU3 and JU4 provide an option to select the output voltage gain. See Tab
 
 ## Table 4. JU3 (GAIN2) and JU4 (GAIN1) Jumper Selection
 
-| GAIN2    | GAIN1    | GAIN (dB)    |
-|----------|----------|--------------|
-| Pins 2-3 | Pins 2-3 | 18           |
+| GAIN2 | GAIN1 | GAIN (dB) |
+| - | - | - |
+| Pins 2-3 | Pins 2-3 | 18 |
 | Pins 2-3 | Pins 1-2 | 12 (default) |
-| Pins 1-2 | Pins 2-3 | 6            |
-| Pins 1-2 | Pins 1-2 | 0            |
+| Pins 1-2 | Pins 2-3 | 6 |
+| Pins 1-2 | Pins 1-2 | 0 |
 
 ## Input Mode
 
@@ -173,9 +173,9 @@ Jumpers JU5 and JU6 provide an option to select between a differential or single
 
 ## Table 5. JU5/JU6 Jumper Selection
 
-| SHUNT POSITION                           | EV KIT INPUT MODE       |
-|------------------------------------------|-------------------------|
-| None (default)                           | Differential input mode |
+| SHUNT POSITION | EV KIT INPUT MODE |
+| - | - |
+| None (default) | Differential input mode |
 | Installed (IN_- pads AC- coupled to GND) | Single-ended input mode |
 
 ## 2.1 System Configuration

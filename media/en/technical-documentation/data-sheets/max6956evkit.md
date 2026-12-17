@@ -11,18 +11,18 @@ Windows and Windows Vista are registered trademarks of Microsoft Corp.
 
 ## Component List
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                                              |
-|-------------------------------|-------|--------------------------------------------------------------------------|
-| C1, C5-C9, C12, C17, C18, C37 |    10 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K         |
-| C2                            |     0 | Not installed, ceramic capacitor (0603)                                  |
-| C3, C11, C38, C40             |     4 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M       |
-| C4                            |     1 | 0.033µF ±10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
-| C10, C39                      |     2 | 1µF 10%, ±16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K           |
-| C15, C16                      |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J        |
-| C30, C31                      |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J        |
-| H1-H4                         |     4 | 10-pin headers                                                           |
-| J1                            |     1 | USB type-B, right-angle PC-mount receptacle                              |
-| J3                            |     0 | Not installed                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C5-C9, C12, C17, C18, C37 | 10 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C2 | 0 | Not installed, ceramic capacitor (0603) |
+| C3, C11, C38, C40 | 4 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M |
+| C4 | 1 | 0.033µF ±10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
+| C10, C39 | 2 | 1µF 10%, ±16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K |
+| C15, C16 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| C30, C31 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| H1-H4 | 4 | 10-pin headers |
+| J1 | 1 | USB type-B, right-angle PC-mount receptacle |
+| J3 | 0 | Not installed |
 
 ## Features
 
@@ -36,30 +36,30 @@ Windows and Windows Vista are registered trademarks of Microsoft Corp.
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX6956EVKIT+ | EV Kit |
 
-| DESIGNATION            |   QTY | DESCRIPTION                              |
-|------------------------|-------|------------------------------------------|
-| JU1, JU3               |     2 | Dual-row (2 x 4) vertical headers        |
-| JU2, JU4, JU7, JU8     |     4 | 3-pin headers                            |
-| JU5, JU6, JU9-JU13     |     0 | Not installed, 2-pin headers             |
-| JU14                   |     1 | 2-pin header                             |
-| L1                     |     1 | Ferrite bead TDK MMZ1608R301A (0603)     |
-| LED1, LED3-LED14       |    13 | Red LEDs (0805)                          |
-| LED2                   |     1 | Dual-digit 0.56in, 7-segment display     |
-| Q1, Q2                 |     0 | Not installed, 2N7002 (SOT23)            |
-| R1, R2                 |     2 | 27Ω ±5% resistors (0603)                 |
-| R3                     |     1 | 1.5kΩ ±5% resistor (0603)                |
-| R4                     |     1 | 470Ω ±5% resistor (0603)                 |
-| R5                     |     1 | 2.2kΩ ±5% resistor (0603)                |
-| R6                     |     1 | 10kΩ ±5% resistor (0603)                 |
-| R7, R8                 |     2 | 4.7kΩ ±5% resistors (0603)               |
-| R11                    |     1 | 100kΩ ±5% resistor (0603)                |
-| R12, R14               |     0 | Not installed, 10kΩ ±5% resistors (0603) |
-| R13                    |     1 | 150kΩ ±5% resistor (0603)                |
-| R15, R16, R18, R24-R48 |    28 | 0Ω resistors (0603)                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU3 | 2 | Dual-row (2 x 4) vertical headers |
+| JU2, JU4, JU7, JU8 | 4 | 3-pin headers |
+| JU5, JU6, JU9-JU13 | 0 | Not installed, 2-pin headers |
+| JU14 | 1 | 2-pin header |
+| L1 | 1 | Ferrite bead TDK MMZ1608R301A (0603) |
+| LED1, LED3-LED14 | 13 | Red LEDs (0805) |
+| LED2 | 1 | Dual-digit 0.56in, 7-segment display |
+| Q1, Q2 | 0 | Not installed, 2N7002 (SOT23) |
+| R1, R2 | 2 | 27Ω ±5% resistors (0603) |
+| R3 | 1 | 1.5kΩ ±5% resistor (0603) |
+| R4 | 1 | 470Ω ±5% resistor (0603) |
+| R5 | 1 | 2.2kΩ ±5% resistor (0603) |
+| R6 | 1 | 10kΩ ±5% resistor (0603) |
+| R7, R8 | 2 | 4.7kΩ ±5% resistors (0603) |
+| R11 | 1 | 100kΩ ±5% resistor (0603) |
+| R12, R14 | 0 | Not installed, 10kΩ ±5% resistors (0603) |
+| R13 | 1 | 150kΩ ±5% resistor (0603) |
+| R15, R16, R18, R24-R48 | 28 | 0Ω resistors (0603) |
 
 <!-- image -->
 
@@ -69,24 +69,24 @@ Evaluates: MAX6956
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| R17           |     1 | 330Ω ±5% resistor (0603)                                            |
-| R19-R23       |     0 | Not installed, resistors (0402)                                     |
-| SW1           |     1 | Momentary 6mm pushbutton switch                                     |
-| U1            |     1 | 28-port LED driver and I/O expander (40 TQFN-EP*) Maxim MAX6956ATL+ |
-| U2            |     1 | 2.5V LDO regulator (5 SC70) Maxim MAX8511EXK25+ (Top Mark: ADV)     |
-| U3            |     1 | 3.3V LDO regulator (5 SC70) Maxim MAX8511EXK33+ (Top Mark: AEI)     |
-| U4            |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R17 | 1 | 330Ω ±5% resistor (0603) |
+| R19-R23 | 0 | Not installed, resistors (0402) |
+| SW1 | 1 | Momentary 6mm pushbutton switch |
+| U1 | 1 | 28-port LED driver and I/O expander (40 TQFN-EP*) Maxim MAX6956ATL+ |
+| U2 | 1 | 2.5V LDO regulator (5 SC70) Maxim MAX8511EXK25+ (Top Mark: ADV) |
+| U3 | 1 | 3.3V LDO regulator (5 SC70) Maxim MAX8511EXK33+ (Top Mark: AEI) |
+| U4 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -94,12 +94,12 @@ Indicate that you are using the MAX6956 when contacting these component supplier
 
 ## MAX6956 EV Kit Files
 
-| FILE                | DESCRIPTION                            |
-|---------------------|----------------------------------------|
-| INSTALL.EXE         | Installs EV kit files on your computer |
-| MAX6956.EXE         | Application program                    |
-| FTD2XX.INF          | USB device driver file                 |
-| USB_Driver_Help.PDF | USB driver installation help file      |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs EV kit files on your computer |
+| MAX6956.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -124,16 +124,16 @@ Caution:  Do  not  turn  on  the  power  supply  until  all connections are comp
 
 Evaluates: MAX6956
 
-| DESIGNATION   |   QTY | DESCRIPTION                                             |
-|---------------|-------|---------------------------------------------------------|
-| U5            |     1 | USB-to-UART converter (32 TQFP) FTDI FT232BL            |
-| U6            |     1 | 93C46 type 3-wire EEPROM (8 SO) Atmel AT93C46A-10SU-2.7 |
-| Y2            |     1 | 16Hz crystal (HCM49) Hong Kong X'tals SSM1600000E18FAF  |
-| Y3            |     0 | Not installed, crystal                                  |
-| Y4            |     1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL6000000E18FAF  |
-| -             |     7 | Shunts                                                  |
-| -             |     1 | USB high-speed A-to-B cables, 6ft                       |
-| -             |     1 | PCB: MAX6956 Evaluation Kit+                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U5 | 1 | USB-to-UART converter (32 TQFP) FTDI FT232BL |
+| U6 | 1 | 93C46 type 3-wire EEPROM (8 SO) Atmel AT93C46A-10SU-2.7 |
+| Y2 | 1 | 16Hz crystal (HCM49) Hong Kong X'tals SSM1600000E18FAF |
+| Y3 | 0 | Not installed, crystal |
+| Y4 | 1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL6000000E18FAF |
+| - | 7 | Shunts |
+| - | 1 | USB high-speed A-to-B cables, 6ft |
+| - | 1 | PCB: MAX6956 Evaluation Kit+ |
 
 ## MAX6956 Evaluation Kit
 
@@ -146,28 +146,28 @@ Evaluates: MAX6956
 
 ## Table 1. Jumper Selection (JU1-JU14)
 
-| JUMPER   | FUNCTION         | SHUNT POSITION     | DESCRIPTION                                                                     |
-|----------|------------------|--------------------|---------------------------------------------------------------------------------|
-| JU1      | AD0              | 1-2*               | I 2 C address selection (see Table 2)                                           |
-| JU1      | AD0              | 3-4                | I 2 C address selection (see Table 2)                                           |
-| JU1      | AD0              | 5-6                | I 2 C address selection (see Table 2)                                           |
-| JU1      | AD0              | 7-8                | I 2 C address selection (see Table 2)                                           |
-| JU2      | V+               | 1-2*               | U1 V+ powered by VDDIO 3.3V                                                     |
-| JU2      | V+               | 2-3                | U1 V+ from external power EXT_V+                                                |
-| JU3      | AD1              | 1-2*               | I 2 C address selection (see Table 2)                                           |
-| JU3      | AD1              | 3-4                | I 2 C address selection (see Table 2)                                           |
-| JU3      | AD1              | 5-6                | I 2 C address selection (see Table 2)                                           |
-| JU3      | AD1              | 7-8                | I 2 C address selection (see Table 2)                                           |
-| JU4      | VLED             | 1-2*               | VLED powered by VDDIO 3.3V                                                      |
-| JU4      | VLED             | 2-3                | VLED from external power EXT_VLED                                               |
-| JU5      | Level translator | Not installed*     | SDAconnects directly to MAXQ2000                                                |
-| JU5      | Level translator | PCB trace cut open | See the Operation with External 2.5V to 5.5V Supply section                     |
-| JU6      | Level translator | Not installed*     | SCL connects directly to MAXQ2000                                               |
-| JU6      | Level translator | PCB trace cut open | See the Operation with External 2.5V to 5.5V Supply section                     |
-| JU7      | P31              | 1-2*               | U1 P31 port connected to LED2 right decimal point                               |
-| JU7      | P31              | 2-3                | U1 P31 port connected to interrupt input and LED15                              |
-| JU8      | P30              | 1-2*               | U1 P30 port connected to LED2 left decimal point; pushbutton switch is not used |
-| JU8      | P30              | 2-3                | U1 P30 port connected to switch SW1                                             |
+| JUMPER | FUNCTION | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU1 | AD0 | 1-2* | I 2 C address selection (see Table 2) |
+| JU1 | AD0 | 3-4 | I 2 C address selection (see Table 2) |
+| JU1 | AD0 | 5-6 | I 2 C address selection (see Table 2) |
+| JU1 | AD0 | 7-8 | I 2 C address selection (see Table 2) |
+| JU2 | V+ | 1-2* | U1 V+ powered by VDDIO 3.3V |
+| JU2 | V+ | 2-3 | U1 V+ from external power EXT_V+ |
+| JU3 | AD1 | 1-2* | I 2 C address selection (see Table 2) |
+| JU3 | AD1 | 3-4 | I 2 C address selection (see Table 2) |
+| JU3 | AD1 | 5-6 | I 2 C address selection (see Table 2) |
+| JU3 | AD1 | 7-8 | I 2 C address selection (see Table 2) |
+| JU4 | VLED | 1-2* | VLED powered by VDDIO 3.3V |
+| JU4 | VLED | 2-3 | VLED from external power EXT_VLED |
+| JU5 | Level translator | Not installed* | SDAconnects directly to MAXQ2000 |
+| JU5 | Level translator | PCB trace cut open | See the Operation with External 2.5V to 5.5V Supply section |
+| JU6 | Level translator | Not installed* | SCL connects directly to MAXQ2000 |
+| JU6 | Level translator | PCB trace cut open | See the Operation with External 2.5V to 5.5V Supply section |
+| JU7 | P31 | 1-2* | U1 P31 port connected to LED2 right decimal point |
+| JU7 | P31 | 2-3 | U1 P31 port connected to interrupt input and LED15 |
+| JU8 | P30 | 1-2* | U1 P30 port connected to LED2 left decimal point; pushbutton switch is not used |
+| JU8 | P30 | 2-3 | U1 P30 port connected to switch SW1 |
 
 *Default position.
 
@@ -183,43 +183,43 @@ installation,  Windows  may  show  a  warning  message indicating that the devic
 
 ## Table 1. Jumper Selection (JU1-JU14) (continued)
 
-| JUMPER   | FUNCTION       | SHUNT POSITION     | DESCRIPTION                                    |
-|----------|----------------|--------------------|------------------------------------------------|
-| JU9      | INT            | Not installed*     | INT connected to MAXQ2000                      |
-| JU9      | INT            | PCB trace cut open | MAXQ2000 INT not connected                     |
-| JU10     | SDA            | Not installed*     | SDAconnected to on-board I 2 C bus             |
-| JU10     | SDA            | PCB trace cut open | SDAmust be connected to an external I 2 C bus  |
-| JU11     | SCL            | Not installed*     | SCL connected to on-board I 2 C bus            |
-| JU11     | SCL            | PCB trace cut open | SCL must be connected to an external I 2 C bus |
-| JU12     | SDA            | Not installed*     | SDApullup resistor R7 connected                |
-| JU12     | SDA            | PCB trace cut open | SDApullup must be user-supplied                |
-| JU13     | SCL            | Not installed*     | SCL pullup resistor R8 connected               |
-| JU13     | SCL            | PCB trace cut open | SCL pullup must be user-supplied               |
-| JU14     | P30/SW1 pullup | 1-2*               | R11 pulls up P30 pushbutton switch             |
-| JU14     | P30/SW1 pullup | Open               | R11 not connected; SW1 pulls down only         |
+| JUMPER | FUNCTION | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU9 | INT | Not installed* | INT connected to MAXQ2000 |
+| JU9 | INT | PCB trace cut open | MAXQ2000 INT not connected |
+| JU10 | SDA | Not installed* | SDAconnected to on-board I 2 C bus |
+| JU10 | SDA | PCB trace cut open | SDAmust be connected to an external I 2 C bus |
+| JU11 | SCL | Not installed* | SCL connected to on-board I 2 C bus |
+| JU11 | SCL | PCB trace cut open | SCL must be connected to an external I 2 C bus |
+| JU12 | SDA | Not installed* | SDApullup resistor R7 connected |
+| JU12 | SDA | PCB trace cut open | SDApullup must be user-supplied |
+| JU13 | SCL | Not installed* | SCL pullup resistor R8 connected |
+| JU13 | SCL | PCB trace cut open | SCL pullup must be user-supplied |
+| JU14 | P30/SW1 pullup | 1-2* | R11 pulls up P30 pushbutton switch |
+| JU14 | P30/SW1 pullup | Open | R11 not connected; SW1 pulls down only |
 
 *Default position.
 
 ## Table 2. U1 MAX6956 I 2 C Device Address I 2 C Device Address
 
-| JU3   | AD1   | JU1   | AD0   | I 2 C ADDRESS   |
-|-------|-------|-------|-------|-----------------|
-| 1-2 * | GND   | 1-2*  | GND   | 1000 000 r/w    |
-| 1-2   | GND   | 5-6   | V+    | 1000 001 r/w    |
-| 1-2   | GND   | 7-8   | SDA   | 1000 010 r/w    |
-| 1-2   | GND   | 3-4   | SCL   | 1000 011 r/w    |
-| 5-6   | V+    | 1-2   | GND   | 1000 100 r/w    |
-| 5-6   | V+    | 5-6   | V+    | 1000 101 r/w    |
-| 5-6   | V+    | 7-8   | SDA   | 1000 110 r/w    |
-| 5-6   | V+    | 3-4   | SCL   | 1000 111 r/w    |
-| 7-8   | SDA   | 1-2   | GND   | 1001 000 r/w    |
-| 7-8   | SDA   | 5-6   | V+    | 1001 001 r/w    |
-| 7-8   | SDA   | 7-8   | SDA   | 1001 010 r/w    |
-| 7-8   | SDA   | 3-4   | SCL   | 1001 011 r/w    |
-| 3-4   | SCL   | 1-2   | GND   | 1001 100 r/w    |
-| 3-4   | SCL   | 5-6   | V+    | 1001 101 r/w    |
-| 3-4   | SCL   | 7-8   | SDA   | 1001 110 r/w    |
-| 3-4   | SCL   | 3-4   | SCL   | 1001 111 r/w    |
+| JU3 | AD1 | JU1 | AD0 | I 2 C ADDRESS |
+| - | - | - | - | - |
+| 1-2 * | GND | 1-2* | GND | 1000 000 r/w |
+| 1-2 | GND | 5-6 | V+ | 1000 001 r/w |
+| 1-2 | GND | 7-8 | SDA | 1000 010 r/w |
+| 1-2 | GND | 3-4 | SCL | 1000 011 r/w |
+| 5-6 | V+ | 1-2 | GND | 1000 100 r/w |
+| 5-6 | V+ | 5-6 | V+ | 1000 101 r/w |
+| 5-6 | V+ | 7-8 | SDA | 1000 110 r/w |
+| 5-6 | V+ | 3-4 | SCL | 1000 111 r/w |
+| 7-8 | SDA | 1-2 | GND | 1001 000 r/w |
+| 7-8 | SDA | 5-6 | V+ | 1001 001 r/w |
+| 7-8 | SDA | 7-8 | SDA | 1001 010 r/w |
+| 7-8 | SDA | 3-4 | SCL | 1001 011 r/w |
+| 3-4 | SCL | 1-2 | GND | 1001 100 r/w |
+| 3-4 | SCL | 5-6 | V+ | 1001 101 r/w |
+| 3-4 | SCL | 7-8 | SDA | 1001 110 r/w |
+| 3-4 | SCL | 3-4 | SCL | 1001 111 r/w |
 
 *Default position.
 
@@ -305,10 +305,10 @@ Configuring  the  EV  kit  to  accept  user-supplied  power between  2.5V  and  
 - 4)  Connect external power supply between the EXT V+ oval pad and the GND oval pad.
 - 5)  Move JU2 shunt to 2-3 position.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                      |
-|---------------|-------|----------------------------------------------------------------------------------------------------------------------------------|
-| Q1, Q2        |     2 | 2N7002 (SOT23) Central Semiconductor 2N7002FC Diodes, Inc. 2N7002-7-F Fairchild 2N7002_NL Vishay/General Semiconductor 2N7002-E3 |
-| R12, R14      |     2 | 10kΩ ±5% resistors (0603)                                                                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q1, Q2 | 2 | 2N7002 (SOT23) Central Semiconductor 2N7002FC Diodes, Inc. 2N7002-7-F Fairchild 2N7002_NL Vishay/General Semiconductor 2N7002-E3 |
+| R12, R14 | 2 | 10kΩ ±5% resistors (0603) |
 
 To restore the EV kit, remove Q1 and Q2. Then install shunts at JU5 and JU6 . If Q1 and Q2 are not removed, the  2N7002's  body  diode  will  be  forward-biased,  which may prevent the SCL and SDA signals from meeting minimum logic-high threshold V IH(min) .
 
@@ -338,10 +338,10 @@ Figure 9. MAX6956 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                               | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------|-----------------|
-|                 0 | 10/08           | Initial release                           | -               |
-|                 1 | 7/21            | Updated Features and Quick Start sections | 1-3             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/08 | Initial release | - |
+| 1 | 7/21 | Updated Features and Quick Start sections | 1-3 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

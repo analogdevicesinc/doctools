@@ -5,21 +5,21 @@ The MAX1193 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Selector Guide
 
-| PART       |   SPEED (Msps) |
-|------------|----------------|
-| MAX1191ETI |            7.5 |
-| MAX1192ETI |             22 |
-| MAX1193ETI |             45 |
+| PART | SPEED (Msps) |
+| - | - |
+| MAX1191ETI | 7.5 |
+| MAX1192ETI | 22 |
+| MAX1193ETI | 45 |
 
-| DESIGNATION                                                |   QTY | DESCRIPTION                                                        |
-|------------------------------------------------------------|-------|--------------------------------------------------------------------|
-| C1-C6, C9, C19, C21-C27, C29, C31, C33, C35, C37, C39, C41 |    22 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K   |
-| C7, C12, C14, C20                                          |     4 | 1000pF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H102K  |
-| C8, C13, C15                                               |     3 | 0.33µF ±10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J334K |
-| C10, C11, C16, C17                                         |     4 | 22pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J     |
-| C18, C36, C38, C40, C42                                    |     5 | 2.2µF ±10%, 10V tantalum capacitors (A case) AVX TAJA225K010R      |
-| C28, C30, C32, C34                                         |     4 | 10µF ±20%, 10V tantalum capacitors (B case) AVX TAJB106M010R       |
-| J1                                                         |     1 | Header 2 x 10                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C6, C9, C19, C21-C27, C29, C31, C33, C35, C37, C39, C41 | 22 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C7, C12, C14, C20 | 4 | 1000pF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H102K |
+| C8, C13, C15 | 3 | 0.33µF ±10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J334K |
+| C10, C11, C16, C17 | 4 | 22pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J |
+| C18, C36, C38, C40, C42 | 5 | 2.2µF ±10%, 10V tantalum capacitors (A case) AVX TAJA225K010R |
+| C28, C30, C32, C34 | 4 | 10µF ±20%, 10V tantalum capacitors (B case) AVX TAJB106M010R |
+| J1 | 1 | Header 2 x 10 |
 
 ## MAXIM
 
@@ -38,30 +38,30 @@ The MAX1193 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX1193EVKIT | 0°C to +70°C | 28-Thin QFN  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1193EVKIT | 0°C to +70°C | 28-Thin QFN |
 
 Note: To evaluate the MAX1191/MAX1192, request a free sam- ple with the MAX1193 EV kit.
 
 ## Component List
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                 |
-|-------------------------|-------|-------------------------------------------------------------|
-| JU1-JU4, JU7, JU8, JU11 |     7 | 3-pin headers                                               |
-| JU5, JU6, JU9, JU10     |     4 | 2-pin headers                                               |
-| R1-R4, R18, R31-R40     |    15 | 49.9 Ω ±1% resistors (0603)                                 |
-| R5, R6, R41-R44         |     0 | Not installed, resistors (0603)                             |
-| R7-R10, R17             |     5 | 2k Ω ±1% resistors (0603)                                   |
-| R11-R14                 |     4 | 24.9 Ω ±1% resistors (0603)                                 |
-| R15, R20                |     2 | 4.02k Ω ±1% resistors (0603)                                |
-| R16                     |     1 | 5k Ω 1/4in potentiometer, 12 turn                           |
-| R19                     |     1 | 6.04k Ω ±1% resistor (0603)                                 |
-| R21-R30                 |    10 | 100 Ω ±1% resistors (0603)                                  |
-| R45, R46                |     0 | Not installed, resistors (0402)                             |
-| T1, T2                  |     2 | RF transformers Mini-Circuits TT1-6-KK81                    |
-| U1                      |     1 | MAX1193ETI (28-pin TQFN)                                    |
-| U2                      |     1 | Dual CMOS differential line receiver (8-pin SO), MAX9113ESA |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1-JU4, JU7, JU8, JU11 | 7 | 3-pin headers |
+| JU5, JU6, JU9, JU10 | 4 | 2-pin headers |
+| R1-R4, R18, R31-R40 | 15 | 49.9 Ω ±1% resistors (0603) |
+| R5, R6, R41-R44 | 0 | Not installed, resistors (0603) |
+| R7-R10, R17 | 5 | 2k Ω ±1% resistors (0603) |
+| R11-R14 | 4 | 24.9 Ω ±1% resistors (0603) |
+| R15, R20 | 2 | 4.02k Ω ±1% resistors (0603) |
+| R16 | 1 | 5k Ω 1/4in potentiometer, 12 turn |
+| R19 | 1 | 6.04k Ω ±1% resistor (0603) |
+| R21-R30 | 10 | 100 Ω ±1% resistors (0603) |
+| R45, R46 | 0 | Not installed, resistors (0402) |
+| T1, T2 | 2 | RF transformers Mini-Circuits TT1-6-KK81 |
+| U1 | 1 | MAX1193ETI (28-pin TQFN) |
+| U2 | 1 | Dual CMOS differential line receiver (8-pin SO), MAX9113ESA |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -73,12 +73,12 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component List (continued)
 
-| DESIGNATION                                                                            |   QTY | DESCRIPTION                                                                        |
-|----------------------------------------------------------------------------------------|-------|------------------------------------------------------------------------------------|
-| U3                                                                                     |     1 | Buffer/drivers tri-state output (48-pin TSSOP) Texas Instruments SN74ALVCH16244DGG |
-| C LKIN , D /E _IN A, D /E _IN B, S /E _IN A+ , S /E _IN A- , S /E _IN B+ , S /E _IN B- |     7 | SMA PC-mount connectors                                                            |
-| None                                                                                   |    11 | Shunts (JU1-JU11)                                                                  |
-| None                                                                                   |     1 | MAX1193 PC board                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U3 | 1 | Buffer/drivers tri-state output (48-pin TSSOP) Texas Instruments SN74ALVCH16244DGG |
+| C LKIN , D /E _IN A, D /E _IN B, S /E _IN A+ , S /E _IN A- , S /E _IN B+ , S /E _IN B- | 7 | SMA PC-mount connectors |
+| None | 11 | Shunts (JU1-JU11) |
+| None | 1 | MAX1193 PC board |
 
 ## Quick Start
 
@@ -113,12 +113,12 @@ The MAX1193 EV kit is a fully assembled and tested surface-mount board. Follow t
 
 ## Component Suppliers
 
-| SUPPLIER          | PHONE        | FAX          | WEBSITE               |
-|-------------------|--------------|--------------|-----------------------|
-| AVX               | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Mini-Circuits     | 718-934-4500 | 718-934-7092 | www.minicircuits.com  |
-| TDK               | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Texas Instruments | 972-644-5580 | 214-480-7800 | www.ti.com            |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Mini-Circuits | 718-934-4500 | 718-934-7092 | www.minicircuits.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Texas Instruments | 972-644-5580 | 214-480-7800 | www.ti.com |
 
 Note:
 
@@ -166,27 +166,27 @@ Note: When a differential signal is applied to the ADC, the  positive  and  nega
 
 Table 1. Single-Ended/Differential, AC-/DC-Coupled Jumper Configuration
 
-| JUMPER        | SHUNT POSITION                                                   | PIN CONNECTION                                                                                                                                | EV KIT OPERATION                              |
-|---------------|------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------|
-| 1 and 2       | INA- pin connected to COM pin through R11                        | Analog input signal is applied to channel A. Single-ended input, AC-coupled. • R5 opened (default)                                            | JU1                                           |
-| 1 and 2       | INA+ pin AC-coupled to SMA connector S/E_INA+ through R12 and C2 | Analog input signal is applied to channel A. Single-ended input, AC-coupled. • R5 opened (default)                                            | JU2                                           |
-| Installed     | INA+ pin assumes the DC offset at the REFP and REFN common       | Analog input signal is applied to channel A. Single-ended input, AC-coupled. • R5 opened (default)                                            | JU5                                           |
-| Not installed | INA- pin assumes no DC offset                                    | Analog input signal is applied to channel A. Single-ended input, DC-coupled. • R5 shorted (0 Ω )) • C2 opened (removed)                       | JU1                                           |
-| 1 and 2       | INA+ pin DC-coupled to SMA connector S/E_INA+ through R12 and R5 | Analog input signal is applied to channel A. Single-ended input, DC-coupled. • R5 shorted (0 Ω )) • C2 opened (removed)                       | JU2                                           |
-| Not installed | INA+ pin assumes the DC offset from the analog input source      | Analog input signal is applied to channel A. Single-ended input, DC-coupled. • R5 shorted (0 Ω )) • C2 opened (removed)                       | JU5 • R2 opened (removed)                     |
-| 2 and 3       | INA- pin connected to low-side of transformer T1 through R11     | Analog input signal is applied to channel A. Differential input, AC-coupled.                                                                  | JU1                                           |
-| 2 and 3       | INA+ pin connected to high-side of transformer T1 through R12    | Analog input signal is applied to channel A. Differential input, AC-coupled.                                                                  | JU2                                           |
-| Not installed | INA- pin DC-coupled to SMA connector S/E_INA- through R11        | Differential input, DC-coupled. • R5 shorted (0 Ω )) • C2 opened (removed) • R2 opened (removed)                                              | JU1 Analog input signal is applied to channel |
-| 1 and 2       | INA+ pin DC-coupled to SMA connector S/E_INA+ through R12 and R5 | Differential input, DC-coupled. • R5 shorted (0 Ω )) • C2 opened (removed) • R2 opened (removed)                                              | JU2                                           |
-| Not installed | INA+ pin assumes the DC offset from the analog input source      | Differential input, DC-coupled. • R5 shorted (0 Ω )) • C2 opened (removed) • R2 opened (removed)                                              | JU5                                           |
-| 1 and 2       | INB+ pin AC-coupled to SMA connector S/E_INB+ through R13 and C3 | Analog input signal is applied to channel B. Single-ended input, AC-coupled. • R6 opened (default)                                            | JU3                                           |
-| 1 and 2       | INB- pin connected to COM pin through R14                        | Analog input signal is applied to channel B. Single-ended input, AC-coupled. • R6 opened (default)                                            | JU4                                           |
-| Installed     | INB+ pin assumes the DC offset at the REFP and REFN common       | Analog input signal is applied to channel B. Single-ended input, AC-coupled. • R6 opened (default)                                            | JU6                                           |
-| 1 and 2       | INB+ pin DC-coupled to SMA connector S/E_INB+ through R13 and R6 | Analog input signal is applied to channel B. Single-ended input, DC-coupled. • R6 shorted (0 Ω )) • C3 opened (removed) • R3 opened (removed) | JU3                                           |
-| Not installed | INB- pin assumes no DC offset                                    | Analog input signal is applied to channel B. Single-ended input, DC-coupled. • R6 shorted (0 Ω )) • C3 opened (removed) • R3 opened (removed) | JU4                                           |
-| Not installed | INB+ pin assumes the DC offset from the analog input source      | Analog input signal is applied to channel B. Single-ended input, DC-coupled. • R6 shorted (0 Ω )) • C3 opened (removed) • R3 opened (removed) | JU6                                           |
-| 2 and 3       | INB+ pin connected to high side of transformer T1 through R13    | Analog input signal is applied to channel B. Differential input, AC-coupled.                                                                  | JU3                                           |
-| 2 and 3       | INB- pin connected to low side of transformer T1 through R14     | Analog input signal is applied to channel B. Differential input, AC-coupled.                                                                  | JU4                                           |
+| JUMPER | SHUNT POSITION | PIN CONNECTION | EV KIT OPERATION |
+| - | - | - | - |
+| 1 and 2 | INA- pin connected to COM pin through R11 | Analog input signal is applied to channel A. Single-ended input, AC-coupled. • R5 opened (default) | JU1 |
+| 1 and 2 | INA+ pin AC-coupled to SMA connector S/E_INA+ through R12 and C2 | Analog input signal is applied to channel A. Single-ended input, AC-coupled. • R5 opened (default) | JU2 |
+| Installed | INA+ pin assumes the DC offset at the REFP and REFN common | Analog input signal is applied to channel A. Single-ended input, AC-coupled. • R5 opened (default) | JU5 |
+| Not installed | INA- pin assumes no DC offset | Analog input signal is applied to channel A. Single-ended input, DC-coupled. • R5 shorted (0 Ω )) • C2 opened (removed) | JU1 |
+| 1 and 2 | INA+ pin DC-coupled to SMA connector S/E_INA+ through R12 and R5 | Analog input signal is applied to channel A. Single-ended input, DC-coupled. • R5 shorted (0 Ω )) • C2 opened (removed) | JU2 |
+| Not installed | INA+ pin assumes the DC offset from the analog input source | Analog input signal is applied to channel A. Single-ended input, DC-coupled. • R5 shorted (0 Ω )) • C2 opened (removed) | JU5 • R2 opened (removed) |
+| 2 and 3 | INA- pin connected to low-side of transformer T1 through R11 | Analog input signal is applied to channel A. Differential input, AC-coupled. | JU1 |
+| 2 and 3 | INA+ pin connected to high-side of transformer T1 through R12 | Analog input signal is applied to channel A. Differential input, AC-coupled. | JU2 |
+| Not installed | INA- pin DC-coupled to SMA connector S/E_INA- through R11 | Differential input, DC-coupled. • R5 shorted (0 Ω )) • C2 opened (removed) • R2 opened (removed) | JU1 Analog input signal is applied to channel |
+| 1 and 2 | INA+ pin DC-coupled to SMA connector S/E_INA+ through R12 and R5 | Differential input, DC-coupled. • R5 shorted (0 Ω )) • C2 opened (removed) • R2 opened (removed) | JU2 |
+| Not installed | INA+ pin assumes the DC offset from the analog input source | Differential input, DC-coupled. • R5 shorted (0 Ω )) • C2 opened (removed) • R2 opened (removed) | JU5 |
+| 1 and 2 | INB+ pin AC-coupled to SMA connector S/E_INB+ through R13 and C3 | Analog input signal is applied to channel B. Single-ended input, AC-coupled. • R6 opened (default) | JU3 |
+| 1 and 2 | INB- pin connected to COM pin through R14 | Analog input signal is applied to channel B. Single-ended input, AC-coupled. • R6 opened (default) | JU4 |
+| Installed | INB+ pin assumes the DC offset at the REFP and REFN common | Analog input signal is applied to channel B. Single-ended input, AC-coupled. • R6 opened (default) | JU6 |
+| 1 and 2 | INB+ pin DC-coupled to SMA connector S/E_INB+ through R13 and R6 | Analog input signal is applied to channel B. Single-ended input, DC-coupled. • R6 shorted (0 Ω )) • C3 opened (removed) • R3 opened (removed) | JU3 |
+| Not installed | INB- pin assumes no DC offset | Analog input signal is applied to channel B. Single-ended input, DC-coupled. • R6 shorted (0 Ω )) • C3 opened (removed) • R3 opened (removed) | JU4 |
+| Not installed | INB+ pin assumes the DC offset from the analog input source | Analog input signal is applied to channel B. Single-ended input, DC-coupled. • R6 shorted (0 Ω )) • C3 opened (removed) • R3 opened (removed) | JU6 |
+| 2 and 3 | INB+ pin connected to high side of transformer T1 through R13 | Analog input signal is applied to channel B. Differential input, AC-coupled. | JU3 |
+| 2 and 3 | INB- pin connected to low side of transformer T1 through R14 | Analog input signal is applied to channel B. Differential input, AC-coupled. | JU4 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -194,25 +194,25 @@ Table 1. Single-Ended/Differential, AC-/DC-Coupled Jumper Configuration
 
 Table 1. Single-Ended/Differential, AC-/DC-Coupled Jumper Configuration (continued)
 
-| JUMPER        | SHUNT POSITION                                                   | PIN CONNECTION                                                                                                                               | EV KIT OPERATION   |
-|---------------|------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|--------------------|
-| 1 and 2       | INB+ pin DC-coupled to SMA connector S/E_INB+ through R13 and R6 | Analog input signal is applied to channel B. Differential input, DC-coupled. • R6 shorted (0 Ω ) • C3 opened (removed) • R3 opened (removed) | JU3                |
-| Not installed | INB- pin DC-coupled to SMA connector S/E_INB- through R14        | Analog input signal is applied to channel B. Differential input, DC-coupled. • R6 shorted (0 Ω ) • C3 opened (removed) • R3 opened (removed) | JU4                |
-| Not installed | INB+ pin assumes the DC offset from the analog input source      | Analog input signal is applied to channel B. Differential input, DC-coupled. • R6 shorted (0 Ω ) • C3 opened (removed) • R3 opened (removed) | JU6                |
+| JUMPER | SHUNT POSITION | PIN CONNECTION | EV KIT OPERATION |
+| - | - | - | - |
+| 1 and 2 | INB+ pin DC-coupled to SMA connector S/E_INB+ through R13 and R6 | Analog input signal is applied to channel B. Differential input, DC-coupled. • R6 shorted (0 Ω ) • C3 opened (removed) • R3 opened (removed) | JU3 |
+| Not installed | INB- pin DC-coupled to SMA connector S/E_INB- through R14 | Analog input signal is applied to channel B. Differential input, DC-coupled. • R6 shorted (0 Ω ) • C3 opened (removed) • R3 opened (removed) | JU4 |
+| Not installed | INB+ pin assumes the DC offset from the analog input source | Analog input signal is applied to channel B. Differential input, DC-coupled. • R6 shorted (0 Ω ) • C3 opened (removed) • R3 opened (removed) | JU6 |
 
 Table 2. Power-Down/Standby/Idle/Operating Mode Configurations
 
-| JUMPER   | SHUNT POSITION                                                           | PIN CONNECTION                                                                                                   | EV KIT OPERATION   |
-|----------|--------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|--------------------|
-| 1 and 2  | PD0 connected to OGND                                                    | MAX1193 in power-down mode-ADC off, Ref off, output Three-stated                                                 | JU7                |
-| 1 and 2  | PD1 connected to OGND                                                    | MAX1193 in power-down mode-ADC off, Ref off, output Three-stated                                                 | JU8                |
-| 1 and 2  | PD0 connected to OGND                                                    | MAX1193 in standby mode-ADC off, Ref on, output Three-stated                                                     | JU7                |
-| 2 and 3  | PD1 connected to VODUT                                                   | MAX1193 in standby mode-ADC off, Ref on, output Three-stated                                                     | JU8                |
-| 2 and 3  | PD0 connected to VODUT                                                   | MAX1193 in idle mode-ADC on, Ref on, output Three-stated                                                         | JU7                |
-| 1 and 2  | PD1 connected to OGND                                                    | MAX1193 in idle mode-ADC on, Ref on, output Three-stated                                                         | JU8                |
-| 2 and 3  | PD0 connected to VODUT                                                   | MAX1193 in operating mode-ADC on, Ref on, output enabled                                                         | JU7                |
-| 2 and 3  | PD1 connected to VODUT                                                   | MAX1193 in operating mode-ADC on, Ref on, output enabled                                                         | JU8                |
-| None     | PD0, PD1 pads connected to external control source (TTL/CMOS compatible) | PD0, PD1 = 00; power-down mode PD0, PD1 = 01; standby mode PD0, PD1 = 10; idle mode PD0, PD1 = 11; operting mode | JU7, JU8           |
+| JUMPER | SHUNT POSITION | PIN CONNECTION | EV KIT OPERATION |
+| - | - | - | - |
+| 1 and 2 | PD0 connected to OGND | MAX1193 in power-down mode-ADC off, Ref off, output Three-stated | JU7 |
+| 1 and 2 | PD1 connected to OGND | MAX1193 in power-down mode-ADC off, Ref off, output Three-stated | JU8 |
+| 1 and 2 | PD0 connected to OGND | MAX1193 in standby mode-ADC off, Ref on, output Three-stated | JU7 |
+| 2 and 3 | PD1 connected to VODUT | MAX1193 in standby mode-ADC off, Ref on, output Three-stated | JU8 |
+| 2 and 3 | PD0 connected to VODUT | MAX1193 in idle mode-ADC on, Ref on, output Three-stated | JU7 |
+| 1 and 2 | PD1 connected to OGND | MAX1193 in idle mode-ADC on, Ref on, output Three-stated | JU8 |
+| 2 and 3 | PD0 connected to VODUT | MAX1193 in operating mode-ADC on, Ref on, output enabled | JU7 |
+| 2 and 3 | PD1 connected to VODUT | MAX1193 in operating mode-ADC on, Ref on, output enabled | JU8 |
+| None | PD0, PD1 pads connected to external control source (TTL/CMOS compatible) | PD0, PD1 = 00; power-down mode PD0, PD1 = 01; standby mode PD0, PD1 = 10; idle mode PD0, PD1 = 11; operting mode | JU7, JU8 |
 
 ## Power-Down/Standby/ Idle/Operating Modes
 
@@ -226,11 +226,11 @@ The MAX1193 EV kit provides three modes of operation for  the  reference:  inter
 
 ## Table 3. Reference Modes Configuration (Jumper JU11)
 
-| SHUNT POSITION   | REFIN PIN CONNECTION                            | EV KIT OPERATION                                                                    |
-|------------------|-------------------------------------------------|-------------------------------------------------------------------------------------|
-| 1 and 2          | Connected to VADUT                              | Internal reference mode. V REF = V REFP - V REFN = 0.512V                           |
-| 2 and 3          | Connected to GND                                | Unbuffered external reference mode. REFP, REFN, COM pins driven by external sources |
-| None             | Connected to external reference source (1.024V) | Buffered external reference mode. V REF = V REFP - V REFN = 0.512V                  |
+| SHUNT POSITION | REFIN PIN CONNECTION | EV KIT OPERATION |
+| - | - | - |
+| 1 and 2 | Connected to VADUT | Internal reference mode. V REF = V REFP - V REFN = 0.512V |
+| 2 and 3 | Connected to GND | Unbuffered external reference mode. REFP, REFN, COM pins driven by external sources |
+| None | Connected to external reference source (1.024V) | Buffered external reference mode. V REF = V REFP - V REFN = 0.512V |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -246,10 +246,10 @@ All  even-number pins on header J1 are connected to OGND.
 
 Table 4. Header J1 Output Bit Location (Multiplexed Output Operation)
 
-| CHANNEL             |   A/ B | BIT D0   | BIT D1   | BIT D2   | BIT D3   | BIT D4   | BIT D5   | BIT D6   | BIT D7   |
-|---------------------|--------|----------|----------|----------|----------|----------|----------|----------|----------|
-| A (CLK barb2down )* |      1 | J1-3 A0  | J1-5 A1  | J1-7 A2  | J1-9 A3  | J1-13 A4 | J1-15 A5 | J1-17 A6 | J1-19 A7 |
-| B (CLK barb2up )*   |      0 | J1-3 B0  | J1-5 B1  | J1-7 B2  | J1-9 B3  | J1-13 B4 | J1-15 B5 | J1-17 B6 | J1-19 B7 |
+| CHANNEL | A/ B | BIT D0 | BIT D1 | BIT D2 | BIT D3 | BIT D4 | BIT D5 | BIT D6 | BIT D7 |
+| - | - | - | - | - | - | - | - | - | - |
+| A (CLK barb2down )* | 1 | J1-3 A0 | J1-5 A1 | J1-7 A2 | J1-9 A3 | J1-13 A4 | J1-15 A5 | J1-17 A6 | J1-19 A7 |
+| B (CLK barb2up )* | 0 | J1-3 B0 | J1-5 B1 | J1-7 B2 | J1-9 B3 | J1-13 B4 | J1-15 B5 | J1-17 B6 | J1-19 B7 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

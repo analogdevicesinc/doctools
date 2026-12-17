@@ -9,15 +9,15 @@ The EV kit includes an on-board USB-to-JTAG and I 2 C interface  facilitating  c
 
 This EV kit data sheet assumes basic familiarity with the MAX16031. Refer to the MAX16031/MAX16032 IC data sheet for more detailed information.
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                                                |
-|------------------------|-------|--------------------------------------------------------------------------------------------|
-| C1, C2, C4, C100, C108 |     5 | 1µF ±10%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A105K KEMET C0805C105K4PAC        |
-| C3, C5, C6             |     3 | 0.1µF ±10%, 25V X7R ceramic capacitors (0805) TDK C2012X7R1E104K Taiyo Yuden TMK212B104KT  |
-| C7                     |     0 | Not installed, capacitor (0805)                                                            |
-| C101, C102, C103       |     3 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K Taiyo Yuden TMK107BJ104KA |
-| C104, C105, C106, C107 |     4 | 18pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H180J Taiyo Yuden UMK107CG180JZ   |
-| C110                   |     1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J475M Taiyo Yuden JMK212BJ475MG |
-| C111                   |     1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H103K Taiyo Yuden UMK107B103KZ  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C4, C100, C108 | 5 | 1µF ±10%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A105K KEMET C0805C105K4PAC |
+| C3, C5, C6 | 3 | 0.1µF ±10%, 25V X7R ceramic capacitors (0805) TDK C2012X7R1E104K Taiyo Yuden TMK212B104KT |
+| C7 | 0 | Not installed, capacitor (0805) |
+| C101, C102, C103 | 3 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K Taiyo Yuden TMK107BJ104KA |
+| C104, C105, C106, C107 | 4 | 18pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H180J Taiyo Yuden UMK107CG180JZ |
+| C110 | 1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J475M Taiyo Yuden JMK212BJ475MG |
+| C111 | 1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H103K Taiyo Yuden UMK107B103KZ |
 
 Features
 
@@ -31,30 +31,30 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16031EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                                                |
-|--------------------------|-------|--------------------------------------------------------------------------------------------|
-| C112, C113               |     2 | 2.2µF ±20%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A225M Taiyo Yuden LMK212BJ225MG |
-| C114                     |     1 | 33pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H330J Taiyo Yuden UMK107CG330JZ    |
-| EXT PWR                  |     1 | Test point, red                                                                            |
-| F100                     |     1 | 500mA fast-acting fuse (2405)                                                              |
-| GND, REF                 |     2 | Test points, black                                                                         |
-| J1, J2, J4               |     3 | 3-pin headers                                                                              |
-| J3                       |     1 | 2-pin header                                                                               |
-| J100                     |     1 | 2 x 3-pin header                                                                           |
-| LED1-LED7, LED100-LED103 |    11 | Green LEDs (1206)                                                                          |
-| P100                     |     1 | USB_B right-angle connector                                                                |
-| P101, P102               |     0 | Not installed                                                                              |
-| P1                       |     1 | 5-pin header                                                                               |
-| P2                       |     1 | 2 x 5-pin header                                                                           |
-| P3                       |     1 | 11-pin header                                                                              |
-| P4                       |     1 | 9-pin header                                                                               |
-| P5                       |     1 | 4-pin header                                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C112, C113 | 2 | 2.2µF ±20%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A225M Taiyo Yuden LMK212BJ225MG |
+| C114 | 1 | 33pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H330J Taiyo Yuden UMK107CG330JZ |
+| EXT PWR | 1 | Test point, red |
+| F100 | 1 | 500mA fast-acting fuse (2405) |
+| GND, REF | 2 | Test points, black |
+| J1, J2, J4 | 3 | 3-pin headers |
+| J3 | 1 | 2-pin header |
+| J100 | 1 | 2 x 3-pin header |
+| LED1-LED7, LED100-LED103 | 11 | Green LEDs (1206) |
+| P100 | 1 | USB_B right-angle connector |
+| P101, P102 | 0 | Not installed |
+| P1 | 1 | 5-pin header |
+| P2 | 1 | 2 x 5-pin header |
+| P3 | 1 | 11-pin header |
+| P4 | 1 | 9-pin header |
+| P5 | 1 | 4-pin header |
 
 1
 
@@ -66,40 +66,40 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 *EP = Exposed paddle.
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                            |
-|------------------|-------|----------------------------------------------------------------------------------------|
-| Q1, Q2           |     2 | npn bipolar transistors Fairchild MMBT3904 Diodes Inc. MMBT3904-7-F                    |
-| R1-R7, R100-R103 |    11 | 221 ±1% resistors (0805)                                                               |
-| R8-R14, R104     |     8 | 10k ±1% resistors (0805)                                                               |
-| R23, R112        |     0 | Not installed, resistors                                                               |
-| R105, R106       |     2 | 33.2 ±1% resistors (0805)                                                              |
-| R108, R109, R110 |     3 | 4.75k ±1% resistors (0805)                                                             |
-| S1, S2, S3       |     3 | 8-row DIP switches                                                                     |
-| U1               |     1 | Maxim EEPROM-based system monitor MAX16031ETM+ (48-pin TQFN)                           |
-| U2               |     1 | Maxim octal 12-bit voltage-output DAC with serial interface MAX5306EUE+ (16-pin TSSOP) |
-| U3               |     1 | Maxim precision, low-dropout, micropower voltage reference MAX6025AEUR+ (3-pin SOT23)  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q1, Q2 | 2 | npn bipolar transistors Fairchild MMBT3904 Diodes Inc. MMBT3904-7-F |
+| R1-R7, R100-R103 | 11 | 221 ±1% resistors (0805) |
+| R8-R14, R104 | 8 | 10k ±1% resistors (0805) |
+| R23, R112 | 0 | Not installed, resistors |
+| R105, R106 | 2 | 33.2 ±1% resistors (0805) |
+| R108, R109, R110 | 3 | 4.75k ±1% resistors (0805) |
+| S1, S2, S3 | 3 | 8-row DIP switches |
+| U1 | 1 | Maxim EEPROM-based system monitor MAX16031ETM+ (48-pin TQFN) |
+| U2 | 1 | Maxim octal 12-bit voltage-output DAC with serial interface MAX5306EUE+ (16-pin TSSOP) |
+| U3 | 1 | Maxim precision, low-dropout, micropower voltage reference MAX6025AEUR+ (3-pin SOT23) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                      |
-|---------------|-------|----------------------------------------------------------------------------------|
-| U100          |     1 | Maxim dual, low-noise, low- dropout linear regulator MAX8882EUTAQ+ (6-pin SOT23) |
-| U101          |     1 | Maxim USB peripheral controller MAX3420EECJ+ (32-pin LQFP)                       |
-| U102          |     1 | Maxim microcontroller MAXQ2000-RAX+ (68-pin QFN-EP*)                             |
-| Y100          |     1 | 12MHz crystal (HCM49) Citizen HCM49-12.000MABJ-UT                                |
-| Y101          |     0 | Not installed, 32kHz crystal                                                     |
-| Y102          |     1 | 20MHz crystal (HCM49) Citizen HCM49-20.000MABJ-UT                                |
-| -             |     5 | Shunts                                                                           |
-| -             |     1 | USB high-speed A-to-B cable, 5ft (1.5m)                                          |
-| -             |     1 | PCB: MAX16031 Evaluation Kit+                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U100 | 1 | Maxim dual, low-noise, low- dropout linear regulator MAX8882EUTAQ+ (6-pin SOT23) |
+| U101 | 1 | Maxim USB peripheral controller MAX3420EECJ+ (32-pin LQFP) |
+| U102 | 1 | Maxim microcontroller MAXQ2000-RAX+ (68-pin QFN-EP*) |
+| Y100 | 1 | 12MHz crystal (HCM49) Citizen HCM49-12.000MABJ-UT |
+| Y101 | 0 | Not installed, 32kHz crystal |
+| Y102 | 1 | 20MHz crystal (HCM49) Citizen HCM49-20.000MABJ-UT |
+| - | 5 | Shunts |
+| - | 1 | USB high-speed A-to-B cable, 5ft (1.5m) |
+| - | 1 | PCB: MAX16031 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
-| Diodes, Inc.            | 805-446-4800 | www.diodes.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes, Inc. | 805-446-4800 | www.diodes.com |
 | Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
-| KEMET Corp.             | 864-963-6300 | www.kemet.com         |
-| Taiyo Yuden             | 800-348-2496 | www.t-yuden.com       |
-| TDK Corp.               | 847-390-4373 | www.component.tdk.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-390-4373 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX16031 when contacting these component suppliers.
 
@@ -362,39 +362,39 @@ A test point (REF) is provided to confirm the reference voltage of the MAX16031,
 
 ## Table 1. Jumper Function Table (J100, J3, J4, S1, S2, S3)
 
-| JUMPER   | POSITION   | FUNCTION                                                   |
-|----------|------------|------------------------------------------------------------|
-| J100     | 5V*        | MAX16031 powered from 5V USB power                         |
-| J100     | 3.3V       | MAX16031 powered from 3.3V regulator                       |
-| J100     | EXT        | MAX16031 powered from EXT PWR test point                   |
-| J3       | Open       | Current-sense amplifier biased externally (CS+ test point) |
-| J3       | Closed*    | Current-sense amplifier biased from MAX16031 V CC          |
-| J4       | 1-2*       | Output pullup resistors connected to 3.3V                  |
-| J4       | 2-3        | Output pullup resistors connected to VPU test point        |
-| S1       | 1          | Connects IN1 to DAC channel 1 when closed                  |
-| S1       | 2          | Connects IN2 to DAC channel 2 when closed                  |
-| S1       | 3          | Connects IN3 to DAC channel 3 when closed                  |
-| S1       | 4          | Connects IN4 to DAC channel 4 when closed                  |
-| S1       | 5          | Connects IN5 to DAC channel 5 when closed                  |
-| S1       | 6          | Connects IN6 to DAC channel 6 when closed                  |
-| S1       | 7          | Connects IN7 to DAC channel 7 when closed                  |
-| S1       | 8          | Connects IN8 to DAC channel 8 when closed                  |
-| S2       | 1          | Connects P1 (I 2C) to on-board MAX16031 when closed        |
-| S2       | 2          |                                                            |
-| S2       | 3          |                                                            |
-| S2       | 4          | Connects P2 (JTAG) to on-board MAX16031 when closed        |
-| S2       | 5          | Connects P2 (JTAG) to on-board MAX16031 when closed        |
-| S2       | 6          | Connects P2 (JTAG) to on-board MAX16031 when closed        |
-| S2       | 7          | Connects P2 (JTAG) to on-board MAX16031 when closed        |
-| S3       | 1          | Enables output LEDs when closed                            |
-|          |            | Connects I2C bus of host interface to P1 when closed       |
-|          | 2          | Connects I2C bus of host interface to P1 when closed       |
-|          | 3          | Connects I2C bus of host interface to P1 when closed       |
-|          | 4          | Connects JTAG bus of host interface to P2 when closed      |
-|          | 5          | Connects JTAG bus of host interface to P2 when closed      |
-|          | 6          | Connects JTAG bus of host interface to P2 when closed      |
-|          | 7          |                                                            |
-|          | 8          | Not used                                                   |
+| JUMPER | POSITION | FUNCTION |
+| - | - | - |
+| J100 | 5V* | MAX16031 powered from 5V USB power |
+| J100 | 3.3V | MAX16031 powered from 3.3V regulator |
+| J100 | EXT | MAX16031 powered from EXT PWR test point |
+| J3 | Open | Current-sense amplifier biased externally (CS+ test point) |
+| J3 | Closed* | Current-sense amplifier biased from MAX16031 V CC |
+| J4 | 1-2* | Output pullup resistors connected to 3.3V |
+| J4 | 2-3 | Output pullup resistors connected to VPU test point |
+| S1 | 1 | Connects IN1 to DAC channel 1 when closed |
+| S1 | 2 | Connects IN2 to DAC channel 2 when closed |
+| S1 | 3 | Connects IN3 to DAC channel 3 when closed |
+| S1 | 4 | Connects IN4 to DAC channel 4 when closed |
+| S1 | 5 | Connects IN5 to DAC channel 5 when closed |
+| S1 | 6 | Connects IN6 to DAC channel 6 when closed |
+| S1 | 7 | Connects IN7 to DAC channel 7 when closed |
+| S1 | 8 | Connects IN8 to DAC channel 8 when closed |
+| S2 | 1 | Connects P1 (I 2C) to on-board MAX16031 when closed |
+| S2 | 2 |  |
+| S2 | 3 |  |
+| S2 | 4 | Connects P2 (JTAG) to on-board MAX16031 when closed |
+| S2 | 5 | Connects P2 (JTAG) to on-board MAX16031 when closed |
+| S2 | 6 | Connects P2 (JTAG) to on-board MAX16031 when closed |
+| S2 | 7 | Connects P2 (JTAG) to on-board MAX16031 when closed |
+| S3 | 1 | Enables output LEDs when closed |
+|  |  | Connects I2C bus of host interface to P1 when closed |
+|  | 2 | Connects I2C bus of host interface to P1 when closed |
+|  | 3 | Connects I2C bus of host interface to P1 when closed |
+|  | 4 | Connects JTAG bus of host interface to P2 when closed |
+|  | 5 | Connects JTAG bus of host interface to P2 when closed |
+|  | 6 | Connects JTAG bus of host interface to P2 when closed |
+|  | 7 |  |
+|  | 8 | Not used |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -408,42 +408,42 @@ Table 2. I 2 C Connector Pinout (P1)
 
 Table 4. Jumper Function Table (J1, J2)
 
-|   PIN | FUNCTION           |
-|-------|--------------------|
-|     1 | 3.3V (output only) |
-|     2 | SDA                |
-|     3 | Ground             |
-|     4 | SCL                |
-|     5 | SMBALERT#          |
+| PIN | FUNCTION |
+| - | - |
+| 1 | 3.3V (output only) |
+| 2 | SDA |
+| 3 | Ground |
+| 4 | SCL |
+| 5 | SMBALERT# |
 
 Table 3. JTAG Connector Pinout (P2)
 
-|   PIN | FUNCTION           |
-|-------|--------------------|
-|     1 | TCK                |
-|     2 | Ground             |
-|     3 | TDO                |
-|     4 | 3.3V (output only) |
-|     5 | TMS                |
-|     6 | -                  |
-|     7 | -(Key)             |
-|     8 | -                  |
-|     9 | TDI                |
-|    10 | Ground             |
+| PIN | FUNCTION |
+| - | - |
+| 1 | TCK |
+| 2 | Ground |
+| 3 | TDO |
+| 4 | 3.3V (output only) |
+| 5 | TMS |
+| 6 | - |
+| 7 | -(Key) |
+| 8 | - |
+| 9 | TDI |
+| 10 | Ground |
 
 <!-- image -->
 
-| J1 SHUNT POSITION (A1)   | J2 SHUNT POSITION (A0)   | I2C SLAVE ADDRESS   |
-|--------------------------|--------------------------|---------------------|
-| 0*                       | 0*                       | 0011_000 (18h)      |
-| 0                        | Z                        | 0011_001 (19h)      |
-| 0                        | 1                        | 0011_010 (1Ah)      |
-| Z                        | 0                        | 0101_001 (29h)      |
-| Z                        | Z                        | 0101_010 (2Ah)      |
-| Z                        | 1                        | 0101_011 (2Bh)      |
-| 1                        | 0                        | 1001_100 (4Ch)      |
-| 1                        | Z                        | 1001_111 (4Fh)      |
-| 1                        | 1                        | 1001_110 (4Eh)      |
+| J1 SHUNT POSITION (A1) | J2 SHUNT POSITION (A0) | I2C SLAVE ADDRESS |
+| - | - | - |
+| 0* | 0* | 0011_000 (18h) |
+| 0 | Z | 0011_001 (19h) |
+| 0 | 1 | 0011_010 (1Ah) |
+| Z | 0 | 0101_001 (29h) |
+| Z | Z | 0101_010 (2Ah) |
+| Z | 1 | 0101_011 (2Bh) |
+| 1 | 0 | 1001_100 (4Ch) |
+| 1 | Z | 1001_111 (4Fh) |
+| 1 | 1 | 1001_110 (4Eh) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

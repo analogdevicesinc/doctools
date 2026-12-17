@@ -21,38 +21,38 @@ The characterization circuit is  provided  for  eye  diagram evaluation  using  
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX4952BEVKIT+ | EV Kit |
 
 ## Component List
 
 * EP = Exposed pad.
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                                                 |
-|--------------------------|-------|---------------------------------------------------------------------------------------------|
-| C1-C8, C14- C17, C22-C25 |    16 | 0.01 F F Q 10%, 25V X7R ceramic capacitors (0402) Murata GRM155R71E103KA TDK C1005X7R1E103K |
-| C9, C18, C26, C27        |     4 | 1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K TDK C1608X7R1C105K     |
-| C10-C13, C19, C20, C21   |     7 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K TDK C1005X7R1C104K   |
-| C28                      |     1 | 4.7 F F Q 10%, 10V X7R ceramic capacitor (0805) Murata GRM21BR71A475K                       |
-| D1                       |     1 | Green LED (0603)                                                                            |
-| H1                       |     1 | Disk-drive power connector                                                                  |
-| J1, J2                   |     2 | 7-position SATA vertical connectors                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C8, C14- C17, C22-C25 | 16 | 0.01 F F Q 10%, 25V X7R ceramic capacitors (0402) Murata GRM155R71E103KA TDK C1005X7R1E103K |
+| C9, C18, C26, C27 | 4 | 1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K TDK C1608X7R1C105K |
+| C10-C13, C19, C20, C21 | 7 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K TDK C1005X7R1C104K |
+| C28 | 1 | 4.7 F F Q 10%, 10V X7R ceramic capacitor (0805) Murata GRM21BR71A475K |
+| D1 | 1 | Green LED (0603) |
+| H1 | 1 | Disk-drive power connector |
+| J1, J2 | 2 | 7-position SATA vertical connectors |
 
-| DESIGNATION                       |   QTY | DESCRIPTION                                                       |
-|-----------------------------------|-------|-------------------------------------------------------------------|
-| JU1, JU2, JU3, JU5, JU7, JU8, JU9 |     7 | 3-pin headers, 0.1in centers                                      |
-| JU4                               |     1 | 2-pin header, 0.1in centers                                       |
-| JU6                               |     0 | Not installed, 3-pin header                                       |
-| P1-P10                            |    10 | Edge-mount receptacle SMA connectors                              |
-| R1                                |     1 | 200 I Q 5% resistor (0603)                                        |
-| R2, R3                            |     2 | 49.9 I Q 1% resistors (0603)                                      |
-| R4, R6                            |     0 | Not installed, resistors (0603)                                   |
-| R5                                |     1 | 0 I Q 5% resistor (0603)                                          |
-| U1, U2                            |     2 | SATA/SAS bidirectional redrivers (20 TQFN-EP*) Maxim MAX4952BCTP+ |
-| U3                                |     1 | 3.3V regulator (6 SOT23) Maxim MAX6329TPUT-T+ (Top Mark: AAIP)    |
-| -                                 |     8 | Shunts                                                            |
-| -                                 |     1 | PCB: MAX4952B EVALUATION KIT+                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2, JU3, JU5, JU7, JU8, JU9 | 7 | 3-pin headers, 0.1in centers |
+| JU4 | 1 | 2-pin header, 0.1in centers |
+| JU6 | 0 | Not installed, 3-pin header |
+| P1-P10 | 10 | Edge-mount receptacle SMA connectors |
+| R1 | 1 | 200 I Q 5% resistor (0603) |
+| R2, R3 | 2 | 49.9 I Q 1% resistors (0603) |
+| R4, R6 | 0 | Not installed, resistors (0603) |
+| R5 | 1 | 0 I Q 5% resistor (0603) |
+| U1, U2 | 2 | SATA/SAS bidirectional redrivers (20 TQFN-EP*) Maxim MAX4952BCTP+ |
+| U3 | 1 | 3.3V regulator (6 SOT23) Maxim MAX6329TPUT-T+ (Top Mark: AAIP) |
+| - | 8 | Shunts |
+| - | 1 | PCB: MAX4952B EVALUATION KIT+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -60,10 +60,10 @@ The characterization circuit is  provided  for  eye  diagram evaluation  using  
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX4952B when contacting these component suppliers.
 
@@ -102,12 +102,12 @@ The  MAX4952B  EV  kit  is  fully  assembled  and  tested. Follow the steps belo
 
 Table 1. Default Shunt Positions
 
-| JUMPER        | SHUNT POSITION   |
-|---------------|------------------|
-| JU1, JU5      | 1-2              |
-| JU2, JU3, JU7 | 2-3              |
-| JU4           | Installed        |
-| JU8, JU9      | 2-3              |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| JU1, JU5 | 1-2 |
+| JU2, JU3, JU7 | 2-3 |
+| JU4 | Installed |
+| JU8, JU9 | 2-3 |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -117,36 +117,36 @@ Table 1. Default Shunt Positions
 
 Table 2. Jumper JU4 Function
 
-| SHUNT POSITION   | VCC PIN (U1)                      | DESCRIPTION                              |
-|------------------|-----------------------------------|------------------------------------------|
-| Installed*       | Connected to on- board LDO output | U1 powered by LDO output, +3.3V          |
-| Not installed    | Connected to external supply      | Powered by +3.3V from an external supply |
+| SHUNT POSITION | VCC PIN (U1) | DESCRIPTION |
+| - | - | - |
+| Installed* | Connected to on- board LDO output | U1 powered by LDO output, +3.3V |
+| Not installed | Connected to external supply | Powered by +3.3V from an external supply |
 
 * Default position.
 
 Table 3. Jumper JU8 Function
 
-| SHUNT POSITION   | M PIN (U1)         | DESCRIPTION                         |
-|------------------|--------------------|-------------------------------------|
-| 1-2              | Connected to +3.3V | OOB threshold high (120mV to 220mV) |
-| 2-3*             | Connected to GND   | OOB threshold low (50mV to 150mV)   |
-| Not installed    | Not connected      | OOB threshold low (50mV to 150mV)   |
+| SHUNT POSITION | M PIN (U1) | DESCRIPTION |
+| - | - | - |
+| 1-2 | Connected to +3.3V | OOB threshold high (120mV to 220mV) |
+| 2-3* | Connected to GND | OOB threshold low (50mV to 150mV) |
+| Not installed | Not connected | OOB threshold low (50mV to 150mV) |
 
 ## Table 4. Jumper JU1 Function
 
-| SHUNT POSITION   | EN PIN (U1)        | DESCRIPTION                           |
-|------------------|--------------------|---------------------------------------|
-| 1-2*             | Connected to +3.3V | MAX4952B enabled for normal operation |
-| 2-3              | Connected to GND   | MAX4952B in low-power mode            |
-| Not installed    | Not connected      | MAX4952B in low-power mode            |
+| SHUNT POSITION | EN PIN (U1) | DESCRIPTION |
+| - | - | - |
+| 1-2* | Connected to +3.3V | MAX4952B enabled for normal operation |
+| 2-3 | Connected to GND | MAX4952B in low-power mode |
+| Not installed | Not connected | MAX4952B in low-power mode |
 
 Table 5. Jumper JU2 Function
 
-| SHUNT POSITION   | BB PIN (U1)        | DESCRIPTION                                              |
-|------------------|--------------------|----------------------------------------------------------|
-| 1-2              | Connected to +3.3V | Host output boost enabled                                |
-| 2-3*             | Connected to GND   | Host output boost disabled (standard SATA output levels) |
-| Not installed    | Not connected      | Host output boost disabled (standard SATA output levels) |
+| SHUNT POSITION | BB PIN (U1) | DESCRIPTION |
+| - | - | - |
+| 1-2 | Connected to +3.3V | Host output boost enabled |
+| 2-3* | Connected to GND | Host output boost disabled (standard SATA output levels) |
+| Not installed | Not connected | Host output boost disabled (standard SATA output levels) |
 
 <!-- image -->
 
@@ -170,11 +170,11 @@ The MAX4952B host and device can be evaluated with standard SATA output levels o
 
 Table 6. Jumper JU3 Function
 
-| SHUNT POSITION   | BA PIN (U1)        | DESCRIPTION                                                |
-|------------------|--------------------|------------------------------------------------------------|
-| 1-2              | Connected to +3.3V | Device output boost enabled                                |
-| 2-3*             | Connected to GND   | Device output boost disabled (standard SATA output levels) |
-| Not installed    | Not connected      | Device output boost disabled (standard SATA output levels) |
+| SHUNT POSITION | BA PIN (U1) | DESCRIPTION |
+| - | - | - |
+| 1-2 | Connected to +3.3V | Device output boost enabled |
+| 2-3* | Connected to GND | Device output boost disabled (standard SATA output levels) |
+| Not installed | Not connected | Device output boost disabled (standard SATA output levels) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    3
 
@@ -182,27 +182,27 @@ Table 6. Jumper JU3 Function
 
 ## Table 7. Jumper JU9 Function
 
-| SHUNT POSITION   | M PIN (U2)         | DESCRIPTION                         |
-|------------------|--------------------|-------------------------------------|
-| 1-2              | Connected to +3.3V | OOB threshold high (120mV to 220mV) |
-| 2-3*             | Connected to GND   | OOB threshold low (50mV to 150mV)   |
-| Not installed    | Not connected      | OOB threshold low (50mV to 150mV)   |
+| SHUNT POSITION | M PIN (U2) | DESCRIPTION |
+| - | - | - |
+| 1-2 | Connected to +3.3V | OOB threshold high (120mV to 220mV) |
+| 2-3* | Connected to GND | OOB threshold low (50mV to 150mV) |
+| Not installed | Not connected | OOB threshold low (50mV to 150mV) |
 
 ## Table 8. Jumper JU5 Function
 
-| SHUNT POSITION   | EN PIN (U2)        | DESCRIPTION                           |
-|------------------|--------------------|---------------------------------------|
-| 1-2*             | Connected to +3.3V | MAX4952B enabled for normal operation |
-| 2-3              | Connected to GND   | MAX4952B in low-power mode            |
-| Not installed    | Not connected      | MAX4952B in low-power mode            |
+| SHUNT POSITION | EN PIN (U2) | DESCRIPTION |
+| - | - | - |
+| 1-2* | Connected to +3.3V | MAX4952B enabled for normal operation |
+| 2-3 | Connected to GND | MAX4952B in low-power mode |
+| Not installed | Not connected | MAX4952B in low-power mode |
 
 ## Table 9. Jumper JU7 Function
 
-| SHUNT POSITION   | BA PIN (U2)        | DESCRIPTION                                                   |
-|------------------|--------------------|---------------------------------------------------------------|
-| 1-2              | Connected to +3.3V | Channel A output boost enabled                                |
-| 2-3*             | Connected to GND   | Channel A output boost disabled (standard SATA output levels) |
-| Not installed    | Not connected      | Channel A output boost disabled (standard SATA output levels) |
+| SHUNT POSITION | BA PIN (U2) | DESCRIPTION |
+| - | - | - |
+| 1-2 | Connected to +3.3V | Channel A output boost enabled |
+| 2-3* | Connected to GND | Channel A output boost disabled (standard SATA output levels) |
+| Not installed | Not connected | Channel A output boost disabled (standard SATA output levels) |
 
 ## Characterization Circuit (U2)
 

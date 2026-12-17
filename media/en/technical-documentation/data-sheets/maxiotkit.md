@@ -93,28 +93,28 @@ Evaluates: MAX32630, MAX11301, MAX30003, MAX30101, MAX30205, MAX30205EVSYS, MAX3
 
 ## MAXIOTKIT EV Kit Bill of Materials
 
-| PART                                          |   QTY | DESCRIPTION                                                    | MANUFACTURER            | PART NUMBER       |
-|-----------------------------------------------|-------|----------------------------------------------------------------|-------------------------|-------------------|
-| MAX32630FTHR#                                 |     1 | Assembled and Tested MAX32630FTHR (PCB Only)                   | Maxim Integrated        | MAX32630FTHR#     |
-| MAX32625PICO#                                 |     1 | Assembled and Tested MAX32625PICO (PCB Only)                   | Maxim Integrated        | MAX32625PICO#     |
-| MAX30101WING#                                 |     1 | Assembled and Tested MAX30101WING (PCB Only)                   | Maxim Integrated        | MAX30101WING#     |
-| MAX11301WING#                                 |     1 | Assembled and Tested MAX11301WING (PCB Only)                   | Maxim Integrated        | MAX11301WING#     |
-| MAX30003WING#                                 |     1 | Assembled and Tested MAX30003WING (PCB Only)                   | Maxim Integrated        | MAX30003WING#     |
-| MAX30205EVKIT#                                |     1 | Assembled and Tested MAX30205 (PCB Only)                       | Maxim Integrated        | MAX30205EVKIT#    |
-| FeatherWing Tripler                           |     1 | Break out board for the feather to make it easier to interface | Adafruit Industries LLC | 3417              |
-| 16 Position Receptacle Connector Through Hole |     4 | CONN+,RCPT,.100',16POS,SNGL, GOLD,TH                           | Samtec Inc.             | SSQ-116-23-G-S-ND |
-| 12 Position Receptacle Connector Through Hole |     4 | CONN+,RCPT,.100',12POS,SNGL, GOLD,TH                           | Samtec Inc.             | SSQ-112-23-G-S    |
-| MIKROE-2457                                   |     1 | ECG Click - Cable Assembly                                     | MikroElektronika        | MIKROE-2457       |
-| Mikroe-2456                                   |   0.2 | ECG pads bag of 30 (each kit uses only 6 pads)                 | MikroElektronika        | MIKROE-2456       |
-| Micro USB Cable B                             |     2 | USB 2.0,A MALE-MICRO B MALE,1m                                 | QUALTEK                 | 3025010-03        |
-| Female/Male Jumper wires x20                  |     1 | Jumper wires for connecting things to the Pixi                 | Adafruit Industries LLC | 1954              |
-| 10-Pin Flex cable                             |     1 | CABLE+,FFC,.5MM,TYPE 1,10P,200MM                               | Wurth Electronics       | 687610200002      |
-| SWD cable                                     |     1 | CABLE+,IDC,2X5 SOCKET,1.27X150MM                               | Adafruit Industries LLC | 1675              |
+| PART | QTY | DESCRIPTION | MANUFACTURER | PART NUMBER |
+| - | - | - | - | - |
+| MAX32630FTHR# | 1 | Assembled and Tested MAX32630FTHR (PCB Only) | Maxim Integrated | MAX32630FTHR# |
+| MAX32625PICO# | 1 | Assembled and Tested MAX32625PICO (PCB Only) | Maxim Integrated | MAX32625PICO# |
+| MAX30101WING# | 1 | Assembled and Tested MAX30101WING (PCB Only) | Maxim Integrated | MAX30101WING# |
+| MAX11301WING# | 1 | Assembled and Tested MAX11301WING (PCB Only) | Maxim Integrated | MAX11301WING# |
+| MAX30003WING# | 1 | Assembled and Tested MAX30003WING (PCB Only) | Maxim Integrated | MAX30003WING# |
+| MAX30205EVKIT# | 1 | Assembled and Tested MAX30205 (PCB Only) | Maxim Integrated | MAX30205EVKIT# |
+| FeatherWing Tripler | 1 | Break out board for the feather to make it easier to interface | Adafruit Industries LLC | 3417 |
+| 16 Position Receptacle Connector Through Hole | 4 | CONN+,RCPT,.100',16POS,SNGL, GOLD,TH | Samtec Inc. | SSQ-116-23-G-S-ND |
+| 12 Position Receptacle Connector Through Hole | 4 | CONN+,RCPT,.100',12POS,SNGL, GOLD,TH | Samtec Inc. | SSQ-112-23-G-S |
+| MIKROE-2457 | 1 | ECG Click - Cable Assembly | MikroElektronika | MIKROE-2457 |
+| Mikroe-2456 | 0.2 | ECG pads bag of 30 (each kit uses only 6 pads) | MikroElektronika | MIKROE-2456 |
+| Micro USB Cable B | 2 | USB 2.0,A MALE-MICRO B MALE,1m | QUALTEK | 3025010-03 |
+| Female/Male Jumper wires x20 | 1 | Jumper wires for connecting things to the Pixi | Adafruit Industries LLC | 1954 |
+| 10-Pin Flex cable | 1 | CABLE+,FFC,.5MM,TYPE 1,10P,200MM | Wurth Electronics | 687610200002 |
+| SWD cable | 1 | CABLE+,IDC,2X5 SOCKET,1.27X150MM | Adafruit Industries LLC | 1675 |
 
 ## Ordering Information
 
-| PART       | TYPE           |
-|------------|----------------|
+| PART | TYPE |
+| - | - |
 | MAXIOTKIT# | Evaluation Kit |
 
 Evaluates: MAX32630, MAX11301, MAX30003, MAX30101, MAX30205, MAX30205EVSYS, MAX32630FTHR, MAX11301WING, MAX30003WING, MAX30101WING
@@ -125,9 +125,9 @@ Evaluates: MAX32630, MAX11301, MAX30003, MAX30101, MAX30205, MAX30205EVSYS, MAX3
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 12/20           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

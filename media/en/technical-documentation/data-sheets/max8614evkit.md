@@ -7,25 +7,25 @@ The MAX8614 EV kit can also be used to evaluate the MAX8614A, a dual-output, ste
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | WEBSITE               |
-|-------------|--------------|-----------------------|
-| AVX         | 843-946-0238 | www.avxcorp.com       |
-| Central     | 631-435-1110 | www.centralsemi.com   |
-| Murata      | 770-436-1300 | www.murata.com        |
-| Taiyo Yuden | 800-348-2496 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | www.component.tdk.com |
-| TOKO        | 847-297-0070 | www.tokoam.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX | 843-946-0238 | www.avxcorp.com |
+| Central | 631-435-1110 | www.centralsemi.com |
+| Murata | 770-436-1300 | www.murata.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| TOKO | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate you are using the MAX8614A/MAX8614B when contacting these manufacturers.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                              |
-|---------------|-------|----------------------------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) Taiyo Yuden JMKBJ212106MG TDK C2012X5R0J106M or equivalent |
-| C3            |     1 | 4.7µF ±20%, 25V X5R ceramic capacitor (0805) AVX 08053D475MAT or equivalent                              |
-| C4            |     1 | 2.2µF ±10%, 25V X5R ceramic capacitor (0805) Murata FRM219R61E225KA TDK C2012S5R1E225K or equivalent     |
-| C5            |     1 | 1µF ±20%, 6.3V X5R ceramic capacitor (0402) Taiyo Yuden JMK105BJ105MV TDK C1005X5R0J105M or equivalent   |
-| C6            |     1 | 1µF ±10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C1405K TDK C1608X5R1C105K or equivalent       |
-| C7            |     1 | 0.22µF ±20%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J224M or equivalent                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) Taiyo Yuden JMKBJ212106MG TDK C2012X5R0J106M or equivalent |
+| C3 | 1 | 4.7µF ±20%, 25V X5R ceramic capacitor (0805) AVX 08053D475MAT or equivalent |
+| C4 | 1 | 2.2µF ±10%, 25V X5R ceramic capacitor (0805) Murata FRM219R61E225KA TDK C2012S5R1E225K or equivalent |
+| C5 | 1 | 1µF ±20%, 6.3V X5R ceramic capacitor (0402) Taiyo Yuden JMK105BJ105MV TDK C1005X5R0J105M or equivalent |
+| C6 | 1 | 1µF ±10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C1405K TDK C1608X5R1C105K or equivalent |
+| C7 | 1 | 0.22µF ±20%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J224M or equivalent |
 
 - ♦ 2.7V to 5.5V Input Range
 - ♦ Adjustable Output VBST = +15V (At 20mA) VINV = -7.5V (At 80mA)
@@ -37,26 +37,26 @@ Note: Indicate you are using the MAX8614A/MAX8614B when contacting these manufac
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE          |
-|--------------|--------------|---------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8614EVKIT | 0°C to +70°C | 14 TDFN (3mm x 3mm) |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|
-| D1, D2        |     2 | 20V, 0.5A Schottky diodes (SOD-123) Central CMHSH5-2L (top mark: C2L) |
-| JU1, JU2, JU3 |     3 | 3-pin headers                                                         |
-| L1            |     1 | 2.0µH, 1.4A power inductor TOKO 1098AS-2R0M                           |
-| L2            |     1 | 4.7µH, 0.8A power inductor TOKO 1068AS-4R7N (top mark: AJ)            |
-| R1            |     1 | 150k Ω ±1% resistor (0402)                                            |
-| R2            |     1 | 24.9k Ω ±1% resistor (0402)                                           |
-| R3            |     1 | 698k Ω ±1% resistor (0402)                                            |
-| R4            |     1 | 49.9k Ω ±1% resistor (0402)                                           |
-| R5            |     1 | 100k Ω ±5% resistor (0402)                                            |
-| U1            |     1 | MAX8614BETD+ (14-pin TDFN, 3mm x 3mm)                                 |
-| -             |     3 | Shunts                                                                |
-| -             |     1 | MAX8614 PC board                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1, D2 | 2 | 20V, 0.5A Schottky diodes (SOD-123) Central CMHSH5-2L (top mark: C2L) |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| L1 | 1 | 2.0µH, 1.4A power inductor TOKO 1098AS-2R0M |
+| L2 | 1 | 4.7µH, 0.8A power inductor TOKO 1068AS-4R7N (top mark: AJ) |
+| R1 | 1 | 150k Ω ±1% resistor (0402) |
+| R2 | 1 | 24.9k Ω ±1% resistor (0402) |
+| R3 | 1 | 698k Ω ±1% resistor (0402) |
+| R4 | 1 | 49.9k Ω ±1% resistor (0402) |
+| R5 | 1 | 100k Ω ±5% resistor (0402) |
+| U1 | 1 | MAX8614BETD+ (14-pin TDFN, 3mm x 3mm) |
+| - | 3 | Shunts |
+| - | 1 | MAX8614 PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -97,27 +97,27 @@ The MAX8614 EV kit incorporates jumpers JU1, JU2, and JU3 to control the ONBST, 
 
 ## Table 1. JU1 Functions (ONBST)
 
-| JU1 SHUNT LOCATION     | ONBST PIN              | VBST OUTPUT                                                  |
-|------------------------|------------------------|--------------------------------------------------------------|
-| Pins 1 and 2 (default) | Connected to VPWR      | Enabled                                                      |
-| Pins 2 and 3           | Connected to GND       | Disabled                                                     |
-| Open                   | Connected to ONBST pad | VBST output state depends on the external ONBST signal level |
+| JU1 SHUNT LOCATION | ONBST PIN | VBST OUTPUT |
+| - | - | - |
+| Pins 1 and 2 (default) | Connected to VPWR | Enabled |
+| Pins 2 and 3 | Connected to GND | Disabled |
+| Open | Connected to ONBST pad | VBST output state depends on the external ONBST signal level |
 
 ## Table 2. JU2 Functions (SEQ)
 
-| JU2 SHUNT LOCATION     | SEQ PIN              | EV KIT POWER-ON SEQUENCING                                                                                        |
-|------------------------|----------------------|-------------------------------------------------------------------------------------------------------------------|
-| Pins 1 and 2           | Connected to VPWR    | Boost output power on first                                                                                       |
-| Pins 2 and 3 (default) | Connected to GND     | Both outputs power on at the same time (if ONBST = ONINV or can be controlled independently with ONBST and ONINV) |
-| Open                   | Connected to SEQ pad | Power-on sequencing depends on the external SEQ signal level                                                      |
+| JU2 SHUNT LOCATION | SEQ PIN | EV KIT POWER-ON SEQUENCING |
+| - | - | - |
+| Pins 1 and 2 | Connected to VPWR | Boost output power on first |
+| Pins 2 and 3 (default) | Connected to GND | Both outputs power on at the same time (if ONBST = ONINV or can be controlled independently with ONBST and ONINV) |
+| Open | Connected to SEQ pad | Power-on sequencing depends on the external SEQ signal level |
 
 ## Table 3. JU3 Functions (ONINV)
 
-| JU3 SHUNT LOCATION     | ONINV PIN              | VINV OUTPUT                                                  |
-|------------------------|------------------------|--------------------------------------------------------------|
-| Pins 1 and 2 (default) | Connected to VPWR      | Enabled                                                      |
-| Pins 2 and 3           | Connected to GND       | Disabled                                                     |
-| Open                   | Connected to ONINV pad | VBST output state depends on the external ONINV signal level |
+| JU3 SHUNT LOCATION | ONINV PIN | VINV OUTPUT |
+| - | - | - |
+| Pins 1 and 2 (default) | Connected to VPWR | Enabled |
+| Pins 2 and 3 | Connected to GND | Disabled |
+| Open | Connected to ONINV pad | VBST output state depends on the external ONINV signal level |
 
 ## Evaluating Other Output Voltages
 

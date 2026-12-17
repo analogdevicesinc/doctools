@@ -80,26 +80,26 @@ Refer  to  the  MAX2679  EV  kit  schematic,  Gerber  data, PADS layout file, an
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
-| MAX2679EVKIT#  | EV Kit |
+| PART | TYPE |
+| - | - |
+| MAX2679EVKIT# | EV Kit |
 | MAX2679BEVKIT# | EV Kit |
 
 ## MAX2679 EV Kit Bill of Materials
 
-|   ITEM | REF_DES     |   QTY | MFG PART #                                              | MANUFACTURER       | VALUE        | DESCRIPTION                                                                                                              |
-|--------|-------------|-------|---------------------------------------------------------|--------------------|--------------|--------------------------------------------------------------------------------------------------------------------------|
-|      1 | C2, C8      |     2 | CGA2B3X7R1H104K; C1005X7R1H104K050BB; GRM155R71H104KE14 | TDK; MURATA        | 0.1UF        | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R                               |
-|      2 | C3          |     1 | TAJC106K016RNJ                                          | AVX                | 10UF         | CAPACITOR; SMT (6032); TANTALUM CHIP; 10UF; 16V; TOL = 10%; MODEL = TAJ SERIES; TG = -55°C TO +125°C                     |
-|      3 | C5, C9      |     2 | GRM155R71H102JA01D                                      | MURATA             | 1000PF       | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 50V; TOL = 5%; MODEL = GRM SERIES; TG = -55°C TO +125°C; TC = X7R           |
-|      4 | GND         |     1 | 5001                                                    | KEYSTONE           | N/A          | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-|      5 | L1          |     1 | LQW15AN12NG80                                           | MURATA             | 12NH         | INDUCTOR; SMT (0402); WIREWOUND CHIP; 12NH; TOL = ±2%; 1.24A                                                             |
-|      6 | R1          |     1 | CRCW040224K9FKEDHP                                      | VISHAY DALE        | 24.9K        | RESISTOR; 0402; 24.9K OHM; 1%; 100PPM; 0.125W; THICK FILM                                                                |
-|      7 | RFIN, RFOUT |     2 | 142-0701-851                                            | JOHNSON COMPONENTS | 142-0701-851 | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS;                                              |
-|      8 | SHDNB       |     1 | 800-10-003-10-001000                                    | MILLMAX            | HEADER_3P    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS;                                                       |
-|      9 | U1          |     1 | MAX2679                                                 | MAXIM              | MAX2679      | EVKIT PART - IC; MAX2679L; PACKAGE CODE W40A0+1; PACKAGE OUTLINE 21-0480                                                 |
-|     10 | VCC         |     1 | 5000                                                    | KEYSTONE           | N/A          | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;   |
-|     11 | PCB         |     1 | MAX2679                                                 | MAXIM              | PCB          | PCB:MAX2679                                                                                                              |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 | C2, C8 | 2 | CGA2B3X7R1H104K; C1005X7R1H104K050BB; GRM155R71H104KE14 | TDK; MURATA | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R |
+| 2 | C3 | 1 | TAJC106K016RNJ | AVX | 10UF | CAPACITOR; SMT (6032); TANTALUM CHIP; 10UF; 16V; TOL = 10%; MODEL = TAJ SERIES; TG = -55°C TO +125°C |
+| 3 | C5, C9 | 2 | GRM155R71H102JA01D | MURATA | 1000PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 50V; TOL = 5%; MODEL = GRM SERIES; TG = -55°C TO +125°C; TC = X7R |
+| 4 | GND | 1 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 5 | L1 | 1 | LQW15AN12NG80 | MURATA | 12NH | INDUCTOR; SMT (0402); WIREWOUND CHIP; 12NH; TOL = ±2%; 1.24A |
+| 6 | R1 | 1 | CRCW040224K9FKEDHP | VISHAY DALE | 24.9K | RESISTOR; 0402; 24.9K OHM; 1%; 100PPM; 0.125W; THICK FILM |
+| 7 | RFIN, RFOUT | 2 | 142-0701-851 | JOHNSON COMPONENTS | 142-0701-851 | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS; |
+| 8 | SHDNB | 1 | 800-10-003-10-001000 | MILLMAX | HEADER_3P | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; |
+| 9 | U1 | 1 | MAX2679 | MAXIM | MAX2679 | EVKIT PART - IC; MAX2679L; PACKAGE CODE W40A0+1; PACKAGE OUTLINE 21-0480 |
+| 10 | VCC | 1 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 11 | PCB | 1 | MAX2679 | MAXIM | PCB | PCB:MAX2679 |
 
 TOTAL 14
 
@@ -107,16 +107,16 @@ Evaluates: MAX2679, MAX2679B
 
 ## Component Suppliers
 
-| SUPPLIER                                          | WEBSITE                        |
-|---------------------------------------------------|--------------------------------|
-| AVX                                               | http://www.avx.com/            |
-| Murata                                            | http://www.murata.com/         |
-| TDK                                               | http://www.tdk.com/            |
-| Keystone Electronics                              | http://www.keyelco.com/        |
-| Vishay Dale                                       | http://www.vishay.com/         |
-| Del-Tron                                          | http://deltron.com/            |
+| SUPPLIER | WEBSITE |
+| - | - |
+| AVX | http://www.avx.com/ |
+| Murata | http://www.murata.com/ |
+| TDK | http://www.tdk.com/ |
+| Keystone Electronics | http://www.keyelco.com/ |
+| Vishay Dale | http://www.vishay.com/ |
+| Del-Tron | http://deltron.com/ |
 | Johnson Components (Cinch Connectivity Solutions) | https://cinchconnectivity.com/ |
-| Mill-Max                                          | https://www.mill-max.com/      |
+| Mill-Max | https://www.mill-max.com/ |
 
 Note: Indicate that you are using the MAX2769 when contacting these component suppliers.
 
@@ -124,19 +124,19 @@ Note: Indicate that you are using the MAX2769 when contacting these component su
 
 ## MAX2679B EV Kit Bill of Materials
 
-|   ITEM | REF_DES     |   QTY | MFG PART #                                              | MANUFACTURER       | VALUE        | DESCRIPTION                                                                                                                |
-|--------|-------------|-------|---------------------------------------------------------|--------------------|--------------|----------------------------------------------------------------------------------------------------------------------------|
-|      1 | C2, C8      |     2 | CGA2B3X7R1H104K; C1005X7R1H104K050BB; GRM155R71H104KE14 | TDK; MURATA        | 0.1UF        | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R                                 |
-|      2 | C3          |     1 | TAJC106K016RNJ                                          | AVX                | 10UF         | CAPACITOR; SMT (6032); TANTALUM CHIP; 10UF; 16V; TOL = 10%; MODEL = TAJ SERIES; TG = -55°C TO +125°C                       |
-|      3 | C5, C9      |     2 | GRM155R71H102JA01D                                      | MURATA             | 1000PF       | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 50V; TOL = 5%; MODEL = GRM SERIES; TG = -55°C TO +125°C; TC = X7R             |
-|      4 | GND         |     1 | 5001                                                    | KEYSTONE           | N/A          | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;   |
-|      5 | L1          |     1 | LQW15AN13NG80                                           | MURATA             | 13NH         | INDUCTOR; SMT (0402); WIREWOUND CHIP; 13NH; TOL = ± 2%; 1.24A                                                              |
-|      6 | R1          |     1 | CRCW040224K9FKEDHP                                      | VISHAY DALE        | 24.9K        | RESISTOR; 0402; 24.9KΩ; 1%; 100PPM; 0.125W; THICK FILM                                                                     |
-|      7 | RFIN, RFOUT |     2 | 142-0701-851                                            | JOHNSON COMPONENTS | 142-0701-851 | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS;                                                |
-|      8 | SHDNB       |     1 | 800-10-003-10-001000                                    | MILLMAX            | HEADER_3P    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS;                                                         |
-|      9 | U1          |     1 | MAX2679BENS+                                            | MAXIM              | MAX2679BENS+ | EVKIT PART - IC; GPS/GNSS ULTRA-LOW CURRENT LOW-NOISE AMPLIFIER; MAX2679B; PACKAGE CODE N40D0+1; PACKAGE OUTLINE 21-100107 |
-|     10 | VCC         |     1 | 5000                                                    | KEYSTONE           | N/A          | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE = 0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;         |
-|     11 | PCB         |     1 | MAX2679B                                                | MAXIM              | PCB          | PCB:MAX2679B                                                                                                               |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 | C2, C8 | 2 | CGA2B3X7R1H104K; C1005X7R1H104K050BB; GRM155R71H104KE14 | TDK; MURATA | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R |
+| 2 | C3 | 1 | TAJC106K016RNJ | AVX | 10UF | CAPACITOR; SMT (6032); TANTALUM CHIP; 10UF; 16V; TOL = 10%; MODEL = TAJ SERIES; TG = -55°C TO +125°C |
+| 3 | C5, C9 | 2 | GRM155R71H102JA01D | MURATA | 1000PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 50V; TOL = 5%; MODEL = GRM SERIES; TG = -55°C TO +125°C; TC = X7R |
+| 4 | GND | 1 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 5 | L1 | 1 | LQW15AN13NG80 | MURATA | 13NH | INDUCTOR; SMT (0402); WIREWOUND CHIP; 13NH; TOL = ± 2%; 1.24A |
+| 6 | R1 | 1 | CRCW040224K9FKEDHP | VISHAY DALE | 24.9K | RESISTOR; 0402; 24.9KΩ; 1%; 100PPM; 0.125W; THICK FILM |
+| 7 | RFIN, RFOUT | 2 | 142-0701-851 | JOHNSON COMPONENTS | 142-0701-851 | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS; |
+| 8 | SHDNB | 1 | 800-10-003-10-001000 | MILLMAX | HEADER_3P | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; |
+| 9 | U1 | 1 | MAX2679BENS+ | MAXIM | MAX2679BENS+ | EVKIT PART - IC; GPS/GNSS ULTRA-LOW CURRENT LOW-NOISE AMPLIFIER; MAX2679B; PACKAGE CODE N40D0+1; PACKAGE OUTLINE 21-100107 |
+| 10 | VCC | 1 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE = 0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 11 | PCB | 1 | MAX2679B | MAXIM | PCB | PCB:MAX2679B |
 
 TOTAL
 
@@ -210,9 +210,9 @@ MAX2679/MAX2679B EV Kit-Assembly Top
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/17            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-8-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

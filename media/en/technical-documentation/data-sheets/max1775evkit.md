@@ -7,15 +7,15 @@ Power for the circuit can be provided from a +2.7V to +5.5V DC source. The EV ki
 
 The MAX1775 EV kit demonstrates low quiescent current and high efficiency up to 95% for maximum battery life. Operation up to 1.25MHz allows the use of tiny surface-mount components.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                               |
-|---------------|-------|-----------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 10µF, 25V X5R ceramic capacitor (1812) Taiyo YudenTMK432BJ106KM                                           |
-| C2, C5        |     2 | 1µF, 25V X7R ceramic capacitors (1206) Taiyo Yuden TMK316BJ105KL                                          |
-| C3            |     1 | 47µF, 6.3V low-ESR electrolytic capacitor (POSCAP) Sanyo 6TPA47M                                          |
-| C4            |     1 | 47µF ±20%, 6.3V tantalum capacitor (C) Sprague-Vishay 592D476X06R3C2T or AVX TPSC476M016R0350 recommended |
-| C6            |     1 | 0.22µF, 25V X7R ceramic capacitor (1206) Taiyo Yuden TMK316BJ224KF                                        |
-| C7, C8        |     2 | 10µF, 6.3V X5R ceramic capacitors (1206) Taiyo Yuden JMK316BJ106KL                                        |
-| C9, C10       |     0 | Not installed, capacitors (0805)                                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF, 25V X5R ceramic capacitor (1812) Taiyo YudenTMK432BJ106KM |
+| C2, C5 | 2 | 1µF, 25V X7R ceramic capacitors (1206) Taiyo Yuden TMK316BJ105KL |
+| C3 | 1 | 47µF, 6.3V low-ESR electrolytic capacitor (POSCAP) Sanyo 6TPA47M |
+| C4 | 1 | 47µF ±20%, 6.3V tantalum capacitor (C) Sprague-Vishay 592D476X06R3C2T or AVX TPSC476M016R0350 recommended |
+| C6 | 1 | 0.22µF, 25V X7R ceramic capacitor (1206) Taiyo Yuden TMK316BJ224KF |
+| C7, C8 | 2 | 10µF, 6.3V X5R ceramic capacitors (1206) Taiyo Yuden JMK316BJ106KL |
+| C9, C10 | 0 | Not installed, capacitors (0805) |
 
 - ♦ +2.7V to +5.5V Input Range
 - ♦ Output Voltages
@@ -30,29 +30,29 @@ The MAX1775 EV kit demonstrates low quiescent current and high efficiency up to 
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX1775EVKIT | 0°C to +70°C  | 16 QSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1775EVKIT | 0°C to +70°C | 16 QSOP |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                     |
-|---------------|-------|---------------------------------------------------------------------------------|
-| D1            |     0 | Not installed, Schottky diode Nihon EC31QS04 optional                           |
-| L1            |     1 | 5.0µH, 2.4A inductor Sumida CDRH6D28-5R0NC                                      |
-| L2            |     1 | 5.4µH, 1.6A inductor Sumida CDRH5D18-5R4NC                                      |
-| P1A/P1B       |     1 | +30V/-20V, 5.5A/4.0A N/P-channel MOSFET (SO-8) Fairchild Semiconductor FDS8928A |
-| R1            |     1 | 24.3k Ω ± 1% resistor (0805)                                                    |
-| R2            |     1 | 30.1k Ω ± 1% resistor (0805)                                                    |
-| R3            |     1 | 0.033 Ω ±1%, 0.5W resistor (2010) DaleWSL-2010-R033-1%                          |
-| R4            |     1 | 66.5k Ω ± 1% resistor (0805)                                                    |
-| R5            |     1 | 40.2k Ω ± 1% resistor (0805)                                                    |
-| U1            |     1 | MAX1775EEE (16 QSOP)                                                            |
-| JU1, JU2      |     2 | 3-pin headers                                                                   |
-| None          |     2 | Shunts (JU1, JU2)                                                               |
-| None          |     1 | MAX1775 PC board                                                                |
-| None          |     1 | MAX1775 data sheet                                                              |
-| None          |     1 | MAX1775 EV kit data sheet                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 0 | Not installed, Schottky diode Nihon EC31QS04 optional |
+| L1 | 1 | 5.0µH, 2.4A inductor Sumida CDRH6D28-5R0NC |
+| L2 | 1 | 5.4µH, 1.6A inductor Sumida CDRH5D18-5R4NC |
+| P1A/P1B | 1 | +30V/-20V, 5.5A/4.0A N/P-channel MOSFET (SO-8) Fairchild Semiconductor FDS8928A |
+| R1 | 1 | 24.3k Ω ± 1% resistor (0805) |
+| R2 | 1 | 30.1k Ω ± 1% resistor (0805) |
+| R3 | 1 | 0.033 Ω ±1%, 0.5W resistor (2010) DaleWSL-2010-R033-1% |
+| R4 | 1 | 66.5k Ω ± 1% resistor (0805) |
+| R5 | 1 | 40.2k Ω ± 1% resistor (0805) |
+| U1 | 1 | MAX1775EEE (16 QSOP) |
+| JU1, JU2 | 2 | 3-pin headers |
+| None | 2 | Shunts (JU1, JU2) |
+| None | 1 | MAX1775 PC board |
+| None | 1 | MAX1775 data sheet |
+| None | 1 | MAX1775 EV kit data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -70,16 +70,16 @@ Features
 
 ## Component Suppliers
 
-| SUPPLIER       | PHONE        | FAX          |
-|----------------|--------------|--------------|
-| AVX            | 803-946-0690 | 803-626-3123 |
-| Dale-Vishay    | 402-564-3131 | 402-563-6418 |
-| Fairchild      | 408-822-2000 | 408-822-2102 |
-| Nihon USA      | 661-867-2555 | 661-867-2698 |
-| Sanyo USA      | 619-661-6835 | 619-661-1055 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Dale-Vishay | 402-564-3131 | 402-563-6418 |
+| Fairchild | 408-822-2000 | 408-822-2102 |
+| Nihon USA | 661-867-2555 | 661-867-2698 |
+| Sanyo USA | 619-661-6835 | 619-661-1055 |
 | Sprague-Vishay | 603-224-1961 | 603-224-1430 |
-| Sumida         | 847-956-0666 | 847-956-0702 |
-| Taiyo Yuden    | 408-573-4150 | 408-573-4159 |
+| Sumida | 847-956-0666 | 847-956-0702 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 
 Note: Please indicate that you are using the MAX1775 when contacting these component suppliers.
 
@@ -115,10 +115,10 @@ The MAX1775 EV kit features a shutdown mode that reduces the MAX1775 shutdown cu
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | SHDNM PIN          | MAX1775 OUTPUT                 |
-|------------------|--------------------|--------------------------------|
-| 1 and 2          | Connected to VBATT | MAX1775 enabled, VMAIN = +3.3V |
-| 2 and 3          | Connected to GND   | Shutdown mode, VMAIN = 0       |
+| SHUNT LOCATION | SHDNM PIN | MAX1775 OUTPUT |
+| - | - | - |
+| 1 and 2 | Connected to VBATT | MAX1775 enabled, VMAIN = +3.3V |
+| 2 and 3 | Connected to GND | Shutdown mode, VMAIN = 0 |
 
 ## Shutdown Mode (Core Output)
 
@@ -126,10 +126,10 @@ The MAX1775 EV kit features a core shutdown mode that  reduces the MAX1775 shutd
 
 ## Table 2. Jumper JU2 Functions
 
-| SHUNT LOCATION   | SHDNC PIN        | MAX1775 OUTPUT                    |
-|------------------|------------------|-----------------------------------|
-| 1 and 2          | Connected to CVL | COREoutput enabled, VCORE = +1.8V |
-| 2 and 3          | Connected to GND | Shutdown mode, VCORE = 0          |
+| SHUNT LOCATION | SHDNC PIN | MAX1775 OUTPUT |
+| - | - | - |
+| 1 and 2 | Connected to CVL | COREoutput enabled, VCORE = +1.8V |
+| 2 and 3 | Connected to GND | Shutdown mode, VCORE = 0 |
 
 ## Core Input Supply
 
@@ -139,9 +139,9 @@ The MAX1775 EV kit features an option that allows the main output voltage source
 
 ## Table 3. Jumper JU3 Functions
 
-| PIN-HOLE TRACE                                          | INC PIN                            | OPERATING MODE                        |
-|---------------------------------------------------------|------------------------------------|---------------------------------------|
-| 1 and 2 (PC trace shorts 1 and 2)                       | Connected to VBATT                 | VBATT voltage source feeds core input |
+| PIN-HOLE TRACE | INC PIN | OPERATING MODE |
+| - | - | - |
+| 1 and 2 (PC trace shorts 1 and 2) | Connected to VBATT | VBATT voltage source feeds core input |
 | Short 2 and 3 (Cut open trace across pin holes 1 and 2) | Connected to VMAIN (core cascaded) | VMAIN voltage source feeds core input |
 
 ## Evaluating Other Output Voltages

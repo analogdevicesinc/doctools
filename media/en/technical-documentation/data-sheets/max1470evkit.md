@@ -7,15 +7,15 @@ The MAX1470 EV kit comes in two versions: a 315MHz version and a 433.92MHz versi
 
 For easy implementation into the customer's design, the MAX1470 EV kit also features a proven PC board layout, which can be easily duplicated for quicker time to market. The EV kit Gerber files are available for download at www.maxim-ic.com.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C1, C2, C12   |     3 | 0.01µF ± 10% ceramic capacitors (0603) Murata GRM188R71H103KA01         |
-| C3            |     1 | 1500pF ± 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H152KA01 |
-| C4            |     1 | 0.47µF +80% - 20% ceramic capacitor (0603) Murata GRM188F51C474ZA01     |
-| C5            |     1 | 470pF ± 5% ceramic capacitor (0603) Murata GRM1885C1H471JA01            |
-| C6, C10       |     2 | 220pF ± 5% ceramic capacitors (0603) Murata GRM1885C1H221JA01           |
-| C7, C8, C11   |     3 | 100pF ± 5% ceramic capacitors (0603) Murata GRM1885C1H101JA01           |
-| C9 (315MHz)   |     1 | 4.7pF ± 0.1pF ceramic capacitor (0603) Murata GRM1885C1H4R7BZ01         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C12 | 3 | 0.01µF ± 10% ceramic capacitors (0603) Murata GRM188R71H103KA01 |
+| C3 | 1 | 1500pF ± 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H152KA01 |
+| C4 | 1 | 0.47µF +80% - 20% ceramic capacitor (0603) Murata GRM188F51C474ZA01 |
+| C5 | 1 | 470pF ± 5% ceramic capacitor (0603) Murata GRM1885C1H471JA01 |
+| C6, C10 | 2 | 220pF ± 5% ceramic capacitors (0603) Murata GRM1885C1H221JA01 |
+| C7, C8, C11 | 3 | 100pF ± 5% ceramic capacitors (0603) Murata GRM1885C1H101JA01 |
+| C9 (315MHz) | 1 | 4.7pF ± 0.1pF ceramic capacitor (0603) Murata GRM1885C1H4R7BZ01 |
 
 <!-- image -->
 
@@ -33,49 +33,49 @@ For easy implementation into the customer's design, the MAX1470 EV kit also feat
 
 ## Ordering Information
 
-| PART             | TEMP RANGE     | IC PACKAGE   |
-|------------------|----------------|--------------|
-| MAX1470EVKIT-315 | -40°C to +85°C | 28 TSSOP     |
-| MAX1470EVKIT-433 | -40°C to +85°C | 28 TSSOP     |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1470EVKIT-315 | -40°C to +85°C | 28 TSSOP |
+| MAX1470EVKIT-433 | -40°C to +85°C | 28 TSSOP |
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                       |
-|--------------------|-------|-----------------------------------------------------------------------------------|
-| C9 (433MHz)        |     1 | 3.0pF ± 0.1pF ceramic capacitor (0603) Murata GRM1885C1H3R0BD01                   |
-| C13, C16, C18, C19 |     0 | Not installed                                                                     |
-| C14, C15           |     2 | 15pF ± 5%, 50V ceramic capacitors (0603) Murata GRM1885C1H150JZ01                 |
-| C17                |     0 | 0.1µF +80% - 20% ceramic capacitor (0603) Murata GRM188R71H103KA01, not installed |
-| F_IN               |     1 | SMA connector edge mount, not installed EFJohnson 142-0701-801                    |
-| JU1                |     1 | 3-pin header Digi-Key S1012-36-ND or equivalent                                   |
-| -                  |     1 | Shunt (JU1) Digi-Key S9000-ND or equivalent                                       |
-| JU3, JU4           |     0 | Not installed                                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C9 (433MHz) | 1 | 3.0pF ± 0.1pF ceramic capacitor (0603) Murata GRM1885C1H3R0BD01 |
+| C13, C16, C18, C19 | 0 | Not installed |
+| C14, C15 | 2 | 15pF ± 5%, 50V ceramic capacitors (0603) Murata GRM1885C1H150JZ01 |
+| C17 | 0 | 0.1µF +80% - 20% ceramic capacitor (0603) Murata GRM188R71H103KA01, not installed |
+| F_IN | 1 | SMA connector edge mount, not installed EFJohnson 142-0701-801 |
+| JU1 | 1 | 3-pin header Digi-Key S1012-36-ND or equivalent |
+| - | 1 | Shunt (JU1) Digi-Key S9000-ND or equivalent |
+| JU3, JU4 | 0 | Not installed |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ## MAX1470 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| L1 (315MHz)   |     1 | 27nH ± 5% inductor (0603) Murata LQG18HN27NJ00                       |
-| L1 (433MHz)   |     1 | 15nH ± 5% inductor (0603) Murata LQG18HN15NJ00                       |
-| L2 (315MHz)   |     1 | 120nH ± 5% inductor (0603) Toko LL1608FSR12J or Murata LQW18ANR12J00 |
-| L2 (433MHz)   |     1 | 68nH ± 5% inductor (0603) Toko LL1608FH68J or Murata LQG18HN68NJ00   |
-| L3            |     1 | 15nH ± 5% inductor (0603) Murata LQG18HN15NJ00                       |
-| R1            |     1 | 5k Ω resistor (0603) Any supplier                                    |
-| R2, R4        |     0 | Resistor (0603), not installed                                       |
-| R3            |     0 | 270 Ω resistor (0603), not installed Any supplier                    |
-| R5            |     1 | 10k Ω resistor (0603) Any supplier                                   |
-| RF_IN         |     1 | SMA connector top mount EFJohnson 142-0701-201                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 (315MHz) | 1 | 27nH ± 5% inductor (0603) Murata LQG18HN27NJ00 |
+| L1 (433MHz) | 1 | 15nH ± 5% inductor (0603) Murata LQG18HN15NJ00 |
+| L2 (315MHz) | 1 | 120nH ± 5% inductor (0603) Toko LL1608FSR12J or Murata LQW18ANR12J00 |
+| L2 (433MHz) | 1 | 68nH ± 5% inductor (0603) Toko LL1608FH68J or Murata LQG18HN68NJ00 |
+| L3 | 1 | 15nH ± 5% inductor (0603) Murata LQG18HN15NJ00 |
+| R1 | 1 | 5k Ω resistor (0603) Any supplier |
+| R2, R4 | 0 | Resistor (0603), not installed |
+| R3 | 0 | 270 Ω resistor (0603), not installed Any supplier |
+| R5 | 1 | 10k Ω resistor (0603) Any supplier |
+| RF_IN | 1 | SMA connector top mount EFJohnson 142-0701-201 |
 
 ## Component Suppliers
 
-| SUPPLIER           | PHONE         | FAX           |
-|--------------------|---------------|---------------|
-| Crystek            | 800-237-3061  | 941-561-1025  |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Crystek | 800-237-3061 | 941-561-1025 |
 | Hong Kong Crystals | 852-2412-0121 | 852-2498-5908 |
-| Murata             | 800-831-9172  | 814-238-0490  |
-| Toko               | 408-432-8281  | 408-943-9790  |
+| Murata | 800-831-9172 | 814-238-0490 |
+| Toko | 408-432-8281 | 408-943-9790 |
 
 Note: Please indicate that you are using the MAX1470 when contacting these component suppliers.
 
@@ -102,16 +102,16 @@ This section provides a step-by-step guide to operating the EV kit and testing t
 
 ## Component List (continued)
 
-| DESIGNATION                    |   QTY | DESCRIPTION                                                                   |
-|--------------------------------|-------|-------------------------------------------------------------------------------|
-| MIX_OUT                        |     0 | SMA connector top mount, not installed EFJohnson 142-0701-201                 |
-| TP1, TP2, TP4-TP8              |     0 | Not installed                                                                 |
-| 3.3V, GND, SHDN, DATA_OUT, TP3 |     5 | Test points Mouser 151-203 or equivalent                                      |
-| Y1 (315MHz)                    |     1 | Crystal 4.754687MHz Hong Kong Crystals SSL4754687E03FAFZ8A0 or Crystek 016867 |
-| Y1 (433MHz)                    |     1 | Crystal 6.6128 MHz Hong Kong Crystals SSL6612813E03FAFZ8A0 or Crystek 016868  |
-| Y2                             |     1 | 10.7MHz ceramic filter Murata SFTLA10M7FA00-B0                                |
-| U1                             |     1 | MAX1470EUI                                                                    |
-| -                              |     1 | MAX1470 EV kit PC board                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| MIX_OUT | 0 | SMA connector top mount, not installed EFJohnson 142-0701-201 |
+| TP1, TP2, TP4-TP8 | 0 | Not installed |
+| 3.3V, GND, SHDN, DATA_OUT, TP3 | 5 | Test points Mouser 151-203 or equivalent |
+| Y1 (315MHz) | 1 | Crystal 4.754687MHz Hong Kong Crystals SSL4754687E03FAFZ8A0 or Crystek 016867 |
+| Y1 (433MHz) | 1 | Crystal 6.6128 MHz Hong Kong Crystals SSL6612813E03FAFZ8A0 or Crystek 016868 |
+| Y2 | 1 | 10.7MHz ceramic filter Murata SFTLA10M7FA00-B0 |
+| U1 | 1 | MAX1470EUI |
+| - | 1 | MAX1470 EV kit PC board |
 
 - Optional ammeter for measuring supply current
 - Oscilloscope
@@ -128,16 +128,16 @@ This section provides a step-by-step guide to operating the EV kit and testing t
 
 ## Table 1. Jumper Function Table
 
-| JUMPER   | STATE   | FUNCTION                                |
-|----------|---------|-----------------------------------------|
-| JU1      | 1-2     | Normal operation                        |
-| JU1      | 2-3     | Power-down mode                         |
-| JU1      | N.C.    | External power-down control             |
-| JU3      | 1-2     | Mixer output to MIX_OUT                 |
-| JU3      | 2-3     | External IF input                       |
-| JU3      | N.C.    | Normal operation                        |
-| JU4      | 1-2     | Uses PDOUT for faster receiver startup  |
-| JU4      | 2-3     | GND connection for peak detector filter |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| JU1 | 1-2 | Normal operation |
+| JU1 | 2-3 | Power-down mode |
+| JU1 | N.C. | External power-down control |
+| JU3 | 1-2 | Mixer output to MIX_OUT |
+| JU3 | 2-3 | External IF input |
+| JU3 | N.C. | Normal operation |
+| JU4 | 1-2 | Uses PDOUT for faster receiver startup |
+| JU4 | 2-3 | GND connection for peak detector filter |
 
 <!-- image -->
 
@@ -157,17 +157,17 @@ The EV kit PC board can serve as a reference design for laying out a board using
 
 ## Table 2. Test Points
 
-|   TP | DESCRIPTION                                                                                  |
-|------|----------------------------------------------------------------------------------------------|
-|    1 | PLL control voltage ( Note: Connecting anything to this test point degrades RF performance.) |
-|    2 | Data slicer negative input                                                                   |
-|    3 | Data slicer positive input                                                                   |
-|    4 | Peak detector out                                                                            |
-|    5 | VDD                                                                                          |
-|    6 | GND                                                                                          |
-|    7 | Data filter feedback node                                                                    |
-|    8 | Data out                                                                                     |
-|    9 | Power-down select input                                                                      |
+| TP | DESCRIPTION |
+| - | - |
+| 1 | PLL control voltage ( Note: Connecting anything to this test point degrades RF performance.) |
+| 2 | Data slicer negative input |
+| 3 | Data slicer positive input |
+| 4 | Peak detector out |
+| 5 | VDD |
+| 6 | GND |
+| 7 | Data filter feedback node |
+| 8 | Data out |
+| 9 | Power-down select input |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -197,15 +197,15 @@ Figure 1. MAX1470 EV Kit
 
 ## Table 3. I/O Connectors
 
-| SIGNAL   | DESCRIPTION                        |
-|----------|------------------------------------|
-| RF_IN    | RF input                           |
-| F_IN     | External reference frequency input |
-| MIX_OUT  | IF input/output                    |
-| GND      | Ground                             |
-| 3.3V     | 3.3V power input                   |
-| DATA_OUT | Sliced data output                 |
-| SHDN     | External power-down control        |
+| SIGNAL | DESCRIPTION |
+| - | - |
+| RF_IN | RF input |
+| F_IN | External reference frequency input |
+| MIX_OUT | IF input/output |
+| GND | Ground |
+| 3.3V | 3.3V power input |
+| DATA_OUT | Sliced data output |
+| SHDN | External power-down control |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -105,19 +105,19 @@ Mbed is a trademark of Arm Limited (or its subsidiaries) in the US and/or elsewh
 
 ## Table 1. MAX7044 EV Kit Installed Files and Folders
 
-| FILE NAME                | DESCRIPTION                                         |
-|--------------------------|-----------------------------------------------------|
-| ISMRadiosGUISetup.msi    | Application GUI                                     |
-| MaximStyle.dll           | Supporting DLL file for software operation          |
-| MAX4147X_Registers.xml*  | Register definition file for MAX4147X               |
-| MAX4146X_Registers.xml*  | Register definition file for MAX4146X               |
-| MAX1471_Registers.xml*   | Register definition file for MAX1471                |
-| MAX7032_Registers.xml*   | Register definition file for MAX7032                |
-| MAX4147X_QuickStart.xml* | Quick start configuration file for MAX4147X         |
-| MAX1471_QuickStart.xml*  | Quick start configuration file for MAX1471          |
-| MAX7032_RxQuickStart.xml | Quick start configuration file for MAX7032 receive  |
+| FILE NAME | DESCRIPTION |
+| - | - |
+| ISMRadiosGUISetup.msi | Application GUI |
+| MaximStyle.dll | Supporting DLL file for software operation |
+| MAX4147X_Registers.xml* | Register definition file for MAX4147X |
+| MAX4146X_Registers.xml* | Register definition file for MAX4146X |
+| MAX1471_Registers.xml* | Register definition file for MAX1471 |
+| MAX7032_Registers.xml* | Register definition file for MAX7032 |
+| MAX4147X_QuickStart.xml* | Quick start configuration file for MAX4147X |
+| MAX1471_QuickStart.xml* | Quick start configuration file for MAX1471 |
+| MAX7032_RxQuickStart.xml | Quick start configuration file for MAX7032 receive |
 | MAX7032 TxQuickStart.xml | Quick start configuration file for MAX7032 transmit |
-| Firmware                 | Folder for current FW at the time of GUI download   |
+| Firmware | Folder for current FW at the time of GUI download |
 
 *Not used in this evaluation, but provided with the common platform.
 
@@ -125,11 +125,11 @@ Mbed is a trademark of Arm Limited (or its subsidiaries) in the US and/or elsewh
 
 ## Table 2. MAX7044 EV Kit Jumper Settings
 
-| JUMPERS   | POSITION       | EV KIT FUNCTION                                       |
-|-----------|----------------|-------------------------------------------------------|
-| JU4       | 1-2            | Power from L3OUT (FTHR board: 3.3V)                   |
-| JU4       | 2-3            | Power from PMOD interface (V DD , pin 6 of JU3 (DNP)) |
-| JU4       | Not Installed* | Power from external source on VDD and GND test points |
+| JUMPERS | POSITION | EV KIT FUNCTION |
+| - | - | - |
+| JU4 | 1-2 | Power from L3OUT (FTHR board: 3.3V) |
+| JU4 | 2-3 | Power from PMOD interface (V DD , pin 6 of JU3 (DNP)) |
+| JU4 | Not Installed* | Power from external source on VDD and GND test points |
 
 *Default position
 
@@ -220,12 +220,12 @@ Evaluates: MAX7044
 
 ## Table 3. MAX7044EVKIT Test Points
 
-| NAME       | COLOR   | EV KIT FUNCTION               |
-|------------|---------|-------------------------------|
-| VDD        | Black   | 2.1V to 3.6V power supply pin |
-| GND        | Black   | Ground                        |
-| DATAIN/SDI | Yellow  | TX data                       |
-| CLKOUT/SDO | Green   | Clock output                  |
+| NAME | COLOR | EV KIT FUNCTION |
+| - | - | - |
+| VDD | Black | 2.1V to 3.6V power supply pin |
+| GND | Black | Ground |
+| DATAIN/SDI | Yellow | TX data |
+| CLKOUT/SDO | Green | Clock output |
 
 │
 
@@ -331,16 +331,16 @@ The tool bar along the top of the GUI software provides a couple of options to t
 
 ## Component List
 
-| PART        |   QTY | DESCRIPTION                                                                                                           |
-|-------------|-------|-----------------------------------------------------------------------------------------------------------------------|
-| C1          |     1 | Capacitor; smt (0603); ceramic chip; 12pf; 50V; tol = 2%; model = accu-p; tg = -55°C to +125°C; tc = c0g              |
-| C1 (433MHz) |     1 | Capacitor; smt (0603); ceramic chip; 15pf; 50V; tol = 5%; model = ; tg = -55°C to +125°C; tc = c0g                    |
-| C2          |     1 | Capacitor; smt (0603); ceramic chip; 18pf; 50V; tol = 5%; model = ; tg = -55°C to +125°C; tc = c0g                    |
-| C2 (433MHz) |     1 | Capacitor; smt (0603); ceramic chip; 12pf; 50V; tol = 2%; model = accu-p; tg = -55°C to +125°C; tc = c0g              |
-| C4, C10     |     2 | Capacitor; smt (0603); ceramic chip; 0.01uf; 100V; tol = 10%; Model = X7R; tg = -55°C to +125°C; tc = USE 20-00u01-M8 |
-| C6          |     1 | Capacitor; smt (0603); ceramic chip; 15pf; 50V; tol = 5%; model = ; tg = -55°C to +125°C; tc = c0g                    |
-| C6 (433MHz) |     1 | Capacitor; smt (0603); ceramic chip; 12pf; 50V; tol = 2%; model = accu-p; tg = -55°C to +125°C; tc = c0g              |
-| C11, C12    |     2 | Capacitor; smt (0603); ceramic chip; 220pf; 50V; tol = 5%; tg = -55°C to +125°C; tc = c0g                             |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | Capacitor; smt (0603); ceramic chip; 12pf; 50V; tol = 2%; model = accu-p; tg = -55°C to +125°C; tc = c0g |
+| C1 (433MHz) | 1 | Capacitor; smt (0603); ceramic chip; 15pf; 50V; tol = 5%; model = ; tg = -55°C to +125°C; tc = c0g |
+| C2 | 1 | Capacitor; smt (0603); ceramic chip; 18pf; 50V; tol = 5%; model = ; tg = -55°C to +125°C; tc = c0g |
+| C2 (433MHz) | 1 | Capacitor; smt (0603); ceramic chip; 12pf; 50V; tol = 2%; model = accu-p; tg = -55°C to +125°C; tc = c0g |
+| C4, C10 | 2 | Capacitor; smt (0603); ceramic chip; 0.01uf; 100V; tol = 10%; Model = X7R; tg = -55°C to +125°C; tc = USE 20-00u01-M8 |
+| C6 | 1 | Capacitor; smt (0603); ceramic chip; 15pf; 50V; tol = 5%; model = ; tg = -55°C to +125°C; tc = c0g |
+| C6 (433MHz) | 1 | Capacitor; smt (0603); ceramic chip; 12pf; 50V; tol = 2%; model = accu-p; tg = -55°C to +125°C; tc = c0g |
+| C11, C12 | 2 | Capacitor; smt (0603); ceramic chip; 220pf; 50V; tol = 5%; tg = -55°C to +125°C; tc = c0g |
 
 ## File and Help Menu
 
@@ -348,15 +348,15 @@ Selecting File  &gt;  Exit from  the  tool  bar  will  close  the  GUI program. 
 
 Selecting Help &gt; About from the tool bar will display the splash  screen. This  window  shows  the  name  of  the  software, the revision number, a copyright notice, a link to the Maxim website, a link to the support website, and a checkbox to enable or disable the splash screen during startup. Click the OK button to close the About window.
 
-| PART           |   QTY | DESCRIPTION                                                                                                                                                                                 |
-|----------------|-------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| CLKOUT         |     1 | Test point; pin dia = 0.125in; total length = 0.445in; board hole = 0.063in; green; phosphor bronze wire silver plate finish; recommended for board thickness = 0.062in; not for cold test  |
-| DATA           |     1 | Test point; pin dia = 0.125in; total length = 0.445in; board hole = 0.063in; yellow; phosphor bronze wire silver plate finish; recommended for board thickness = 0.062in; not for cold test |
-| GND, GND1, VDD |     3 | Test point; pin dia = 0.125in; total length = 0.445in; board hole = 0.063in; black; phosphor bronze wire silver plate finish; recommended for board thickness = 0.062in; not for cold test  |
-| H1             |     1 | Connector; male; through hole; prpc series; straight; 16pins                                                                                                                                |
-| H2             |     1 | Connector; male; through hole; prpc series; straight; 12pins                                                                                                                                |
-| J1             |     1 | Connector; female; through hole; lfb series; 2.54mm contact center; straight; 16pins                                                                                                        |
-| J2             |     1 | Connector; female; through hole; header female; straight; 12pins                                                                                                                            |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| CLKOUT | 1 | Test point; pin dia = 0.125in; total length = 0.445in; board hole = 0.063in; green; phosphor bronze wire silver plate finish; recommended for board thickness = 0.062in; not for cold test |
+| DATA | 1 | Test point; pin dia = 0.125in; total length = 0.445in; board hole = 0.063in; yellow; phosphor bronze wire silver plate finish; recommended for board thickness = 0.062in; not for cold test |
+| GND, GND1, VDD | 3 | Test point; pin dia = 0.125in; total length = 0.445in; board hole = 0.063in; black; phosphor bronze wire silver plate finish; recommended for board thickness = 0.062in; not for cold test |
+| H1 | 1 | Connector; male; through hole; prpc series; straight; 16pins |
+| H2 | 1 | Connector; male; through hole; prpc series; straight; 12pins |
+| J1 | 1 | Connector; female; through hole; lfb series; 2.54mm contact center; straight; 16pins |
+| J2 | 1 | Connector; female; through hole; header female; straight; 12pins |
 
 │
 
@@ -366,28 +366,28 @@ Selecting Help &gt; About from the tool bar will display the splash  screen. Thi
 
 ## Component List (continued)
 
-| PART        |   QTY | DESCRIPTION                                                                                                    |
-|-------------|-------|----------------------------------------------------------------------------------------------------------------|
-| JU4         |     1 | Connector; male; through hole; breakaway; straight; 3pins                                                      |
-| L1          |     1 | Inductor; smt (0603); ceramic chip; 27nh; tol = ±5%; 0.6a; -40°C to +125°C                                     |
-| L3          |     1 | Inductor; 0603; 18nh; 5%; 700ma; -40°C to +125°C                                                               |
-| L3 (433MHz) |     1 | Inductor; smt (0603); ceramic chip; 16nh; tol = ±5%; 0.7a; -40°C to +125°C                                     |
-| R1, R3, R8  |     3 | Resistor; 0603; 0 Ω ; 0%; jumper; 0.1W; thick film                                                             |
-| RFOUT       |     1 | Connector; end launch jack receptacle; boardmount; straight through; 2pins;                                    |
-| SU1         |     1 | Test point; jumper; str; total length = 0.24in; black; insulation = pbt; phosphor bronze contact = gold plated |
-| U1          |     1 | Ic; xmtr; 300mhz to 450mhz high- efficiency; crystal-based +13dbm ask transmitter; sot23-8                     |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| JU4 | 1 | Connector; male; through hole; breakaway; straight; 3pins |
+| L1 | 1 | Inductor; smt (0603); ceramic chip; 27nh; tol = ±5%; 0.6a; -40°C to +125°C |
+| L3 | 1 | Inductor; 0603; 18nh; 5%; 700ma; -40°C to +125°C |
+| L3 (433MHz) | 1 | Inductor; smt (0603); ceramic chip; 16nh; tol = ±5%; 0.7a; -40°C to +125°C |
+| R1, R3, R8 | 3 | Resistor; 0603; 0 Ω ; 0%; jumper; 0.1W; thick film |
+| RFOUT | 1 | Connector; end launch jack receptacle; boardmount; straight through; 2pins; |
+| SU1 | 1 | Test point; jumper; str; total length = 0.24in; black; insulation = pbt; phosphor bronze contact = gold plated |
+| U1 | 1 | Ic; xmtr; 300mhz to 450mhz high- efficiency; crystal-based +13dbm ask transmitter; sot23-8 |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE             |
-|----------------------------------------|--------------|---------------------|
-| YXC Crystal                            | -            | www.yxcxtal.com     |
-| NDK Crystal                            | -            | www.ndk.com         |
-| Keystone                               | 800-221-5510 | www.keyelco.com     |
-| Murata Electronics North America, Inc. | 770-436-1300 | www.murata.com      |
-| Coilcraft                              | 847-639-6400 | www.coilcraft.com   |
-| Sullins                                | 760-744-0125 | www.sullinscorp.com |
-| Vishay Dale                            | 800-433-5700 | www.vishay.com      |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| YXC Crystal | - | www.yxcxtal.com |
+| NDK Crystal | - | www.ndk.com |
+| Keystone | 800-221-5510 | www.keyelco.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata.com |
+| Coilcraft | 847-639-6400 | www.coilcraft.com |
+| Sullins | 760-744-0125 | www.sullinscorp.com |
+| Vishay Dale | 800-433-5700 | www.vishay.com |
 
 Note:
 
@@ -395,8 +395,8 @@ Indicate that you are using the MAX7044 when contacting these component supplier
 
 ## Ordering Information
 
-| PART             | TYPE                           |
-|------------------|--------------------------------|
+| PART | TYPE |
+| - | - |
 | MAX7044EVKIT-315 | MAX7044 EV kit tuned to 315MHz |
 | MAX7044EVKIT-433 | MAX7044 EV kit tuned to 433MHz |
 
@@ -404,48 +404,48 @@ Indicate that you are using the MAX7044 when contacting these component supplier
 
 Evaluates: MAX7044
 
-| PART                 | QTY                  | DESCRIPTION                                                                                         |
-|----------------------|----------------------|-----------------------------------------------------------------------------------------------------|
-| Y1                   | 1                    | Crystal; smt; 6.27pf; 9.84375MHz; ±80ppm; note: special order only                                  |
-| Y1 (433MHz)          | 1                    | Crystal; smt; 6.27pf; 13.56MHz; ±80ppm ;                                                            |
-| MOD1                 | DNI                  | Module; board assembly; through hole; MAX32630FTHR# laminated plastic with copper clad              |
-| PCB                  | 1                    | PCB: MAX7044                                                                                        |
-| DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP)                                                                                |
-| C14, C15             | 2                    | Cap; smt (01005); 5pf; ±0.25pf; 50V; c0g; ceramic chip; note: purchase direct from the manufacturer |
-| JU3                  | 1                    | Connector; male; through hole; 0.025in sq post header; right angle; 6pins                           |
-| R2, R4, R5, R9       | 4                    | Resistor; 0603; 0 Ω ; 0%; jumper; 0.1w; thick film                                                  |
-| Y1                   | 0                    | Crystal; smt 3.2 x 2.5; 10pf; 9.84375MHz; ±10ppm; Note: special order only                          |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| Y1 | 1 | Crystal; smt; 6.27pf; 9.84375MHz; ±80ppm; note: special order only |
+| Y1 (433MHz) | 1 | Crystal; smt; 6.27pf; 13.56MHz; ±80ppm ; |
+| MOD1 | DNI | Module; board assembly; through hole; MAX32630FTHR# laminated plastic with copper clad |
+| PCB | 1 | PCB: MAX7044 |
+| DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) |
+| C14, C15 | 2 | Cap; smt (01005); 5pf; ±0.25pf; 50V; c0g; ceramic chip; note: purchase direct from the manufacturer |
+| JU3 | 1 | Connector; male; through hole; 0.025in sq post header; right angle; 6pins |
+| R2, R4, R5, R9 | 4 | Resistor; 0603; 0 Ω ; 0%; jumper; 0.1w; thick film |
+| Y1 | 0 | Crystal; smt 3.2 x 2.5; 10pf; 9.84375MHz; ±10ppm; Note: special order only |
 
 ## MAX7044 EV Kit Bill of Materials
 
-|   ITEM | REF_DES        | DNI/DNP   |   QTY | MFG PART #                                                             | MANUFACTURER                           | VALUE             | DESCRIPTION                                                                                                              |
-|--------|----------------|-----------|-------|------------------------------------------------------------------------|----------------------------------------|-------------------|--------------------------------------------------------------------------------------------------------------------------|
-|      1 | C1             | -         |     1 | 06035J120GBT; GRM1885C1H120GA01                                        | AVX; MURATA                            | 12PF              | CAP; SMT (0603); 12PF; 2%; 50V; +/- 0 TO 30PPM/DEGC; CERAMIC                                                             |
-|      2 | C2             | -         |     1 | C0603C0G500-180JNE; C1608C0G1H180J080AA; GRM1885C1H180J                | VENKEL LTD.; TDK;MURATA                | 18PF              | CAP; SMT (0603); 18PF; 5%; 50V; C0G; CERAMIC                                                                             |
-|      3 | C4, C10        | -         |     2 | CGA3E2X7R2A103K; C0603C103K1RA; GRM188R72A103KA01; C1608X7R2A103K080AA | TDK;KEMET; MURATA;TDK                  | 0.01UF            | CAP; SMT (0603); 0.01UF; 10%; 100V; X7R; CERAMIC;                                                                        |
-|      4 | C6             | -         |     1 | GRM39C0G150J50V; GRM1885C1H150JA01                                     | MURATA; MURATA                         | 15PF              | CAP; SMT (0603); 15PF; 5%; 50V; C0G; CERAMIC                                                                             |
-|      5 | C11, C12       | -         |     2 | GRM1885C1H221JA01                                                      | MURATA                                 | 220PF             | CAP; SMT (0603); 220PF; 5%; 50V; C0G; CERAMIC                                                                            |
-|      6 | CLKOUT         | -         |     1 | 5126                                                                   | KEYSTONE                               | N/A               | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; GREEN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |
-|      7 | DATA           | -         |     1 | 5014                                                                   | KEYSTONE                               | N/A               | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-|      8 | GND, GND1, VDD | -         |     3 | 5011                                                                   | KEYSTONE                               | N/A               | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |
-|      9 | H1             | -         |     1 | PRPC016SFAN-RC                                                         | SULLINS ELECTRONICS CORP               | PRPC016SFAN-RC    | CONNECTOR; MALE; THROUGH HOLE; PRPC SERIES; STRAIGHT; 16PINS                                                             |
-|     10 | H2             | -         |     1 | PRPC012SFAN-RC                                                         | SULLINS ELECTRONICS CORP               | PRPC012SFAN-RC    | CONNECTOR; MALE; THROUGH HOLE; PRPC SERIES; STRAIGHT; 12PINS                                                             |
-|     11 | J1             | -         |     1 | PPPC161LFBN-RC                                                         | SULLINS ELECTRONICS CORP               | PPPC161LFBN-RC    | CONNECTOR; FEMALE; THROUGH HOLE; LFB SERIES; 2.54MM CONTACT CENTER; STRAIGHT; 16PINS                                     |
-|     12 | J2             | -         |     1 | PPPC121LFBN-RC                                                         | SULLINS ELECTRONICS CORP               | PPPC121LFBN-RC    | CONNECTOR; FEMALE; THROUGH HOLE; HEADER FEMALE; STRAIGHT; 12PINS                                                         |
-|     13 | JU4            | -         |     1 | PEC03SAAN                                                              | SULLINS                                | PEC03SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                |
-|     14 | L1             | -         |     1 | 0603CS-27NXJL                                                          | COILCRAFT                              | 27NH              | INDUCTOR; SMT (0603); CERAMIC CHIP; 27NH; TOL=+/-5%; 0.6A; -40 DEGC TO +125 DEGC                                         |
-|     15 | L3             | -         |     1 | 0603CS-18NXJL                                                          | COIL CRAFT                             | 18NH              | INDUCTOR; 0603; 18nH; 5%; 700mA; -40degC TO +125degC                                                                     |
-|     16 | R1, R3, R8     | -         |     3 | CRCW06030000Z0                                                         | VISHAY DALE                            | 0                 | RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W                                                                              |
-|     17 | RFOUT          | -         |     1 | 142-0701-851                                                           | JOHNSON COMPONENTS                     | 142-0701-851      | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS;                                              |
-|     18 | SU1            | -         |     1 | S1100-B;SX1100-B; STC02SYAN                                            | KYCON;KYCON; SULLINS ELECTRONICS CORP. | SX1100-B          | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED                  |
-|     19 | U1             | -         |     1 | MAX7044AKA+                                                            | MAXIM                                  | MAX7044AKA+       | IC; XMTR; 300MHZ TO 450MHZ HIGH-EFFICIENCY; CRYSTAL-BASED +13DBM ASK TRANSMITTER; SOT23-8                                |
-|     20 | Y1             | -         |     1 | NX3225GA-9.84375MHZ -EXS00A-CG08008                                    | NIHON DEMPA KOGYO CO                   | 9.84375MHZ        | CRYSTAL; SMT; 6.27PF; 9.84375MHZ; +/-80PPM ;                                                                             |
-|     21 | PCB            | -         |     1 | MAX7044                                                                | MAXIM                                  | PCB               | PCB:MAX7044                                                                                                              |
-|     22 | MOD1           | DNI       |     1 | 89-32630#KFT                                                           | MAXIM                                  | 89-32630#KFT      | MODULE; BOARD ASSEMBLY; THROUGH HOLE; MAX32630FTHR# LAMINATED PLASTIC WITH COPPER CLAD                                   |
-|     23 | C14, C15       | DNP       |     0 | GRM0225C1H5R0CA03                                                      | MURATA                                 | 5PF               | CAP; SMT (01005); 5PF; +/-0.25PF; 50V; C0G; CERAMIC;                                                                     |
-|     24 | JU3            | DNP       |     0 | TSW-106-25-T-S-RA                                                      | SAMTEC                                 | TSW-106-25-T-S-RA | CONNECTOR; MALE; THROUGH HOLE; 0.025IN SQ POST HEADER; RIGHT ANGLE; 6PINS                                                |
-|     25 | R2, R4, R5, R9 | DNP       |     0 | CRCW06030000Z0                                                         | VISHAY DALE                            | 0                 | RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W                                                                              |
-|     26 | Y1             | DNP       |     0 | X3225984375MSB4SI                                                      | YXC                                    | 9.84375MHZ        | CRYSTAL; SMT 3.2X2.5; 10PF; 9.84375MHZ; +/-10PPM;                                                                        |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1 | - | 1 | 06035J120GBT; GRM1885C1H120GA01 | AVX; MURATA | 12PF | CAP; SMT (0603); 12PF; 2%; 50V; +/- 0 TO 30PPM/DEGC; CERAMIC |
+| 2 | C2 | - | 1 | C0603C0G500-180JNE; C1608C0G1H180J080AA; GRM1885C1H180J | VENKEL LTD.; TDK;MURATA | 18PF | CAP; SMT (0603); 18PF; 5%; 50V; C0G; CERAMIC |
+| 3 | C4, C10 | - | 2 | CGA3E2X7R2A103K; C0603C103K1RA; GRM188R72A103KA01; C1608X7R2A103K080AA | TDK;KEMET; MURATA;TDK | 0.01UF | CAP; SMT (0603); 0.01UF; 10%; 100V; X7R; CERAMIC; |
+| 4 | C6 | - | 1 | GRM39C0G150J50V; GRM1885C1H150JA01 | MURATA; MURATA | 15PF | CAP; SMT (0603); 15PF; 5%; 50V; C0G; CERAMIC |
+| 5 | C11, C12 | - | 2 | GRM1885C1H221JA01 | MURATA | 220PF | CAP; SMT (0603); 220PF; 5%; 50V; C0G; CERAMIC |
+| 6 | CLKOUT | - | 1 | 5126 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; GREEN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 7 | DATA | - | 1 | 5014 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 8 | GND, GND1, VDD | - | 3 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 9 | H1 | - | 1 | PRPC016SFAN-RC | SULLINS ELECTRONICS CORP | PRPC016SFAN-RC | CONNECTOR; MALE; THROUGH HOLE; PRPC SERIES; STRAIGHT; 16PINS |
+| 10 | H2 | - | 1 | PRPC012SFAN-RC | SULLINS ELECTRONICS CORP | PRPC012SFAN-RC | CONNECTOR; MALE; THROUGH HOLE; PRPC SERIES; STRAIGHT; 12PINS |
+| 11 | J1 | - | 1 | PPPC161LFBN-RC | SULLINS ELECTRONICS CORP | PPPC161LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; LFB SERIES; 2.54MM CONTACT CENTER; STRAIGHT; 16PINS |
+| 12 | J2 | - | 1 | PPPC121LFBN-RC | SULLINS ELECTRONICS CORP | PPPC121LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; HEADER FEMALE; STRAIGHT; 12PINS |
+| 13 | JU4 | - | 1 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 14 | L1 | - | 1 | 0603CS-27NXJL | COILCRAFT | 27NH | INDUCTOR; SMT (0603); CERAMIC CHIP; 27NH; TOL=+/-5%; 0.6A; -40 DEGC TO +125 DEGC |
+| 15 | L3 | - | 1 | 0603CS-18NXJL | COIL CRAFT | 18NH | INDUCTOR; 0603; 18nH; 5%; 700mA; -40degC TO +125degC |
+| 16 | R1, R3, R8 | - | 3 | CRCW06030000Z0 | VISHAY DALE | 0 | RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W |
+| 17 | RFOUT | - | 1 | 142-0701-851 | JOHNSON COMPONENTS | 142-0701-851 | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS; |
+| 18 | SU1 | - | 1 | S1100-B;SX1100-B; STC02SYAN | KYCON;KYCON; SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| 19 | U1 | - | 1 | MAX7044AKA+ | MAXIM | MAX7044AKA+ | IC; XMTR; 300MHZ TO 450MHZ HIGH-EFFICIENCY; CRYSTAL-BASED +13DBM ASK TRANSMITTER; SOT23-8 |
+| 20 | Y1 | - | 1 | NX3225GA-9.84375MHZ -EXS00A-CG08008 | NIHON DEMPA KOGYO CO | 9.84375MHZ | CRYSTAL; SMT; 6.27PF; 9.84375MHZ; +/-80PPM ; |
+| 21 | PCB | - | 1 | MAX7044 | MAXIM | PCB | PCB:MAX7044 |
+| 22 | MOD1 | DNI | 1 | 89-32630#KFT | MAXIM | 89-32630#KFT | MODULE; BOARD ASSEMBLY; THROUGH HOLE; MAX32630FTHR# LAMINATED PLASTIC WITH COPPER CLAD |
+| 23 | C14, C15 | DNP | 0 | GRM0225C1H5R0CA03 | MURATA | 5PF | CAP; SMT (01005); 5PF; +/-0.25PF; 50V; C0G; CERAMIC; |
+| 24 | JU3 | DNP | 0 | TSW-106-25-T-S-RA | SAMTEC | TSW-106-25-T-S-RA | CONNECTOR; MALE; THROUGH HOLE; 0.025IN SQ POST HEADER; RIGHT ANGLE; 6PINS |
+| 25 | R2, R4, R5, R9 | DNP | 0 | CRCW06030000Z0 | VISHAY DALE | 0 | RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W |
+| 26 | Y1 | DNP | 0 | X3225984375MSB4SI | YXC | 9.84375MHZ | CRYSTAL; SMT 3.2X2.5; 10PF; 9.84375MHZ; +/-10PPM; |
 
 │
 
@@ -651,14 +651,14 @@ To change the tuning of the matching network, two inductors (L1 and L3) and thre
 
 ## Table A2-1. MAX7044 EV Kit Matching Network Component Values
 
-| KIT   | MAX7044EVKIT-315MHz   | MAX7044EVKIT-433MHz   |
-|-------|-----------------------|-----------------------|
-| C1    | 12pF                  | 15pF                  |
-| C2    | 18pF                  | 12pF                  |
-| C6    | 15pF                  | 12pF                  |
-| L1    | 27nH                  | 27nH                  |
-| L3    | 18nH                  | 16nH                  |
-| Y1    | 9.84375MHz            | 13.56MHz              |
+| KIT | MAX7044EVKIT-315MHz | MAX7044EVKIT-433MHz |
+| - | - | - |
+| C1 | 12pF | 15pF |
+| C2 | 18pF | 12pF |
+| C6 | 15pF | 12pF |
+| L1 | 27nH | 27nH |
+| L3 | 18nH | 16nH |
+| Y1 | 9.84375MHz | 13.56MHz |
 
 ## PMOD Header Interface
 
@@ -694,12 +694,12 @@ Evaluates: MAX7044
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                                | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 3/05            | Initial release                                                                                                                                                                                                            | -               |
-|                 1 | 2/12            | Updated Component List and Figure 1                                                                                                                                                                                        | 1, 4            |
-|                 2 | 1/21            | Updated the entire EV kit                                                                                                                                                                                                  | 1-32            |
-|                 3 | 6/21            | Updated the Quick Start section, updated FTHR Board Quick Start Procedure - SPI and I 2 C Interface section, replaced Component list and replaced figure 12 , MAX32630FTHR Board Photo , and MAX7044 ASK Transmitter Photo | 2-11, 30, 31    |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/05 | Initial release | - |
+| 1 | 2/12 | Updated Component List and Figure 1 | 1, 4 |
+| 2 | 1/21 | Updated the entire EV kit | 1-32 |
+| 3 | 6/21 | Updated the Quick Start section, updated FTHR Board Quick Start Procedure - SPI and I 2 C Interface section, replaced Component list and replaced figure 12 , MAX32630FTHR Board Photo , and MAX7044 ASK Transmitter Photo | 2-11, 30, 31 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

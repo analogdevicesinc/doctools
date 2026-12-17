@@ -68,41 +68,41 @@ The default connection for the J4 jumper (1-3) connects the LED2IN input to the 
 
 ## Table 1. Jumper Descriptions
 
-| JUMPER   | SHUNT POSITON   | DESCRIPTION                                                                                                                                                             |
-|----------|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J1       | 1-2             | DIN is high.                                                                                                                                                            |
-| J1       | 2-3*            | DIN is low.                                                                                                                                                             |
-| J2       | 1-2             | NO is high.                                                                                                                                                             |
-| J2       | 2-3*            | NO is low.                                                                                                                                                              |
-| J3       | 1-2             | PP is high.                                                                                                                                                             |
-| J3       | 2-3*            | PP is low.                                                                                                                                                              |
-| J4       | 1-2             | LED2IN is high. The LED2 LED is off.                                                                                                                                    |
-| J4       | 1-3*            | LED2IN is connected to FAULT . In this configuration, the LED2 LED is used a fault indicator. LED2 turns on when an overcurrent or thermal shutdown fault occurs on DO. |
-| J4       | 1-4             | LED2IN is high is low. The LED2 LED is turned on.                                                                                                                       |
-| J5       | 1-2             | NPN is high.                                                                                                                                                            |
-| J5       | 2-3*            | NPN Is low.                                                                                                                                                             |
+| JUMPER | SHUNT POSITON | DESCRIPTION |
+| - | - | - |
+| J1 | 1-2 | DIN is high. |
+| J1 | 2-3* | DIN is low. |
+| J2 | 1-2 | NO is high. |
+| J2 | 2-3* | NO is low. |
+| J3 | 1-2 | PP is high. |
+| J3 | 2-3* | PP is low. |
+| J4 | 1-2 | LED2IN is high. The LED2 LED is off. |
+| J4 | 1-3* | LED2IN is connected to FAULT . In this configuration, the LED2 LED is used a fault indicator. LED2 turns on when an overcurrent or thermal shutdown fault occurs on DO. |
+| J4 | 1-4 | LED2IN is high is low. The LED2 LED is turned on. |
+| J5 | 1-2 | NPN is high. |
+| J5 | 2-3* | NPN Is low. |
 
 ## Table 2. DO Configuration Settings
 
-| INPUTS   | INPUTS   | INPUTS   | INPUTS   | OPERATION    | OPERATION            | OPERATION   |
-|----------|----------|----------|----------|--------------|----------------------|-------------|
-| NO       | PP       | NPN      | DIN      | MODE         | DO STATUS            | LEDS        |
-| L        | L        | L        | L        | PNP NC       | ON (High)            | ON          |
-| L        | L        | L        | H        | PNP NC       | OFF (High Impedance) | OFF         |
-| L        | L        | H        | L        | NPN NC       | ON (Low)             | ON          |
-| L        | L        | H        | H        | NPN NC       | OFF (High Impedance) | OFF         |
-| L        | H        | L        | L        | Push-Pull NH | HIGH                 | ON          |
-| L        | H        | L        | H        | Push-Pull NH | LOW                  | OFF         |
-| L        | H        | H        | L        | Push-Pull NL | LOW                  | ON          |
-| L        | H        | H        | H        | Push-Pull NL | HIGH                 | OFF         |
-| H        | L        | L        | L        | PNP NO       | OFF (High Impedance) | OFF         |
-| H        | L        | L        | H        | PNP NO       | ON (High)            | ON          |
-| H        | L        | H        | L        | NPN NO       | OFF (High Impedance) | OFF         |
-| H        | L        | H        | H        | NPN NO       | ON (Low)             | ON          |
-| H        | H        | L        | L        | Push-Pull NL | LOW                  | OFF         |
-| H        | H        | L        | H        | Push-Pull NL | HIGH                 | ON          |
-| H        | H        | H        | L        | Push-Pull NH | HIGH                 | OFF         |
-| H        | H        | H        | H        | Push-Pull NH | LOW                  | ON          |
+| INPUTS | INPUTS | INPUTS | INPUTS | OPERATION | OPERATION | OPERATION |
+| - | - | - | - | - | - | - |
+| NO | PP | NPN | DIN | MODE | DO STATUS | LEDS |
+| L | L | L | L | PNP NC | ON (High) | ON |
+| L | L | L | H | PNP NC | OFF (High Impedance) | OFF |
+| L | L | H | L | NPN NC | ON (Low) | ON |
+| L | L | H | H | NPN NC | OFF (High Impedance) | OFF |
+| L | H | L | L | Push-Pull NH | HIGH | ON |
+| L | H | L | H | Push-Pull NH | LOW | OFF |
+| L | H | H | L | Push-Pull NL | LOW | ON |
+| L | H | H | H | Push-Pull NL | HIGH | OFF |
+| H | L | L | L | PNP NO | OFF (High Impedance) | OFF |
+| H | L | L | H | PNP NO | ON (High) | ON |
+| H | L | H | L | NPN NO | OFF (High Impedance) | OFF |
+| H | L | H | H | NPN NO | ON (Low) | ON |
+| H | H | L | L | Push-Pull NL | LOW | OFF |
+| H | H | L | H | Push-Pull NL | HIGH | ON |
+| H | H | H | L | Push-Pull NH | HIGH | OFF |
+| H | H | H | H | Push-Pull NH | LOW | ON |
 
 │
 
@@ -112,21 +112,21 @@ Evaluates: MAX14838/MAX14839
 
 ## MAX14838 EV Bill of Materials
 
-| PART         |   QTY | DESCRIPTION                                                                                                               |
-|--------------|-------|---------------------------------------------------------------------------------------------------------------------------|
-| C1, C3       |     2 | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                               |
-| J1-J3, J5    |     4 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC                                  |
-| J4           |     1 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS                                                                 |
-| LED1         |     1 | DIODE; LED; LY L29K SERIES; SMARTLED; YELLOW; SMT (1608); VF=1.8V; IF=0.02A                                               |
-| LED2         |     1 | DIODE; LED; SMART; RED; SMT (0603); PIV=1.8V; IF=0.02A; -40 DEGC TO +100 DEGC                                             |
-| R1           |     1 | RESISTOR; 0603; 5K OHM; 0.1%; 25PPM; 0.15W; THIN FILM                                                                     |
-| SU1-SU5      |     5 | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED                   |
-| TP1          |     1 | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE;                                                                        |
-| TP2-TP6, TP8 |     6 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOS- PHOR BRONZE WIRE SILVER PLATE FINISH; |
-| TP9-TP11     |     3 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOS- PHOR BRONZE WIRE SILVER PLATE FINISH; |
-| U1           |     1 | IC; DRV; 24V PIN-CONFIGURABLE INDUSTRIAL SENSOR OUTPUT DRIVERS; TDFN12-EP                                                 |
-| C4           |     0 | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                                                                                  |
-| PCB          |     1 | PCB Board:MAX14838 EVALUATION KIT                                                                                         |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| J1-J3, J5 | 4 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC |
+| J4 | 1 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS |
+| LED1 | 1 | DIODE; LED; LY L29K SERIES; SMARTLED; YELLOW; SMT (1608); VF=1.8V; IF=0.02A |
+| LED2 | 1 | DIODE; LED; SMART; RED; SMT (0603); PIV=1.8V; IF=0.02A; -40 DEGC TO +100 DEGC |
+| R1 | 1 | RESISTOR; 0603; 5K OHM; 0.1%; 25PPM; 0.15W; THIN FILM |
+| SU1-SU5 | 5 | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| TP1 | 1 | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; |
+| TP2-TP6, TP8 | 6 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOS- PHOR BRONZE WIRE SILVER PLATE FINISH; |
+| TP9-TP11 | 3 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOS- PHOR BRONZE WIRE SILVER PLATE FINISH; |
+| U1 | 1 | IC; DRV; 24V PIN-CONFIGURABLE INDUSTRIAL SENSOR OUTPUT DRIVERS; TDFN12-EP |
+| C4 | 0 | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR |
+| PCB | 1 | PCB Board:MAX14838 EVALUATION KIT |
 
 │
 
@@ -150,8 +150,8 @@ MAX14838 EV Bottom
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14838EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -160,9 +160,9 @@ MAX14838 EV Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/16            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

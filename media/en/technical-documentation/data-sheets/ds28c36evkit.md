@@ -15,13 +15,13 @@ The DS28C36 evaluation system (EV system) provides the  hardware  and  software 
 
 ## EV System Contents
 
-|   QTY | DESCRIPTION                                                           |
-|-------|-----------------------------------------------------------------------|
-|     5 | Includes five DS28C36BQ+ DeepCover Secure Authenticators (6-pin TDFN) |
-|     5 | DS2476BQ+ DeepCover Secure Coprocessor (6-pin TDFN)                   |
-|     1 | DS9121AQ+ socket board (6-pin TDFN)                                   |
-|     1 | DS9481P-300# USB-to-I 2 C/1-Wire Adapter                              |
-|     1 | USB Type-A to USB Mini Type-B cable                                   |
+| QTY | DESCRIPTION |
+| - | - |
+| 5 | Includes five DS28C36BQ+ DeepCover Secure Authenticators (6-pin TDFN) |
+| 5 | DS2476BQ+ DeepCover Secure Coprocessor (6-pin TDFN) |
+| 1 | DS9121AQ+ socket board (6-pin TDFN) |
+| 1 | DS9481P-300# USB-to-I 2 C/1-Wire Adapter |
+| 1 | USB Type-A to USB Mini Type-B cable |
 
 ## DS28C36 EV System
 
@@ -80,8 +80,8 @@ Figure 13. DS28C36 EVKIT Program (Default View Upon Opening)
 
 ## Ordering Information
 
-| PART          | TYPE      |
-|---------------|-----------|
+| PART | TYPE |
+| - | - |
 | DS28C36EVKIT# | EV System |
 
 #Denotes RoHS compliant.

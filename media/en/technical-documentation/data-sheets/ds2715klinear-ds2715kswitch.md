@@ -9,8 +9,8 @@ The DS2715 demonstration board displays all features of the DS2715 NiMH charge c
 
 ## ORDERING INFORMATION
 
-| PART           | TYPE                 |
-|----------------|----------------------|
+| PART | TYPE |
+| - | - |
 | DS2715KLINEAR+ | EV Kit (Linear Mode) |
 | DS2715KSWITCH+ | EV Kit (Switch Mode) |
 
@@ -58,6 +58,6 @@ The default value for R16 is 86K Ω giving a charge time out of ~130 minutes in
 
 ## REVISION HISTORY
 
-| REVISION DATE   | DESCRIPTION                                                                                     | PAGES CHANGED   |
-|-----------------|-------------------------------------------------------------------------------------------------|-----------------|
-| 10/09           | Changed the part number from DS2715K to DS2715KLINEAR+ and DS2715KSWITCH+; added the schematic. | 1, 2            |
+| REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - |
+| 10/09 | Changed the part number from DS2715K to DS2715KLINEAR+ and DS2715KSWITCH+; added the schematic. | 1, 2 |

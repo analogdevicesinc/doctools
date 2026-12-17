@@ -100,18 +100,18 @@ Connect  the  battery-voltage  input  between  the  VBAT and GND test loops and 
 
 ## Table 1. External Header (J1)
 
-|   PIN | NAME         | DESCRIPTION                                |
-|-------|--------------|--------------------------------------------|
-|     1 | 3V3          | EV kit 3.30V (input)                       |
-|     2 | SYNC         | Buck regulator SYNC (input/output)         |
-|     3 | CDP/DCP      | Charge-detection configuration pin (input) |
-|     4 | HVEN         | Active-high IC enable (input)              |
-|     5 | ENBUCK       | Active-high DC-DC enable (input)           |
-|     6 | FAULT        | Active-low fault indicator (output)        |
-|     7 | INT (ATTACH) | I 2 C interrupt (output)                   |
-|     8 | SCL          | I 2 C clock                                |
-|     9 | SDA          | I 2 C data                                 |
-|    10 | GND          | EV kit ground                              |
+| PIN | NAME | DESCRIPTION |
+| - | - | - |
+| 1 | 3V3 | EV kit 3.30V (input) |
+| 2 | SYNC | Buck regulator SYNC (input/output) |
+| 3 | CDP/DCP | Charge-detection configuration pin (input) |
+| 4 | HVEN | Active-high IC enable (input) |
+| 5 | ENBUCK | Active-high DC-DC enable (input) |
+| 6 | FAULT | Active-low fault indicator (output) |
+| 7 | INT (ATTACH) | I 2 C interrupt (output) |
+| 8 | SCL | I 2 C clock |
+| 9 | SDA | I 2 C data |
+| 10 | GND | EV kit ground |
 
 Evaluates: MAX20037
 
@@ -125,21 +125,21 @@ USB traces must be routed as a 90Ω differential pair with an appropriate keep-
 
 ## Table 2. External Switch (SW1)
 
-| PIN     |   POSITION | DESCRIPTION                                |
-|---------|------------|--------------------------------------------|
-| HVEN    |          0 | Device disabled                            |
-| HVEN    |          1 | Device enabled                             |
-| ENBUCK  |          0 | Buck output disabled                       |
-| ENBUCK  |          1 | Buck output enabled                        |
-| SYNC    |          0 | Skip mode (only if configured as an input) |
-| SYNC    |          1 | Forced-PWM mode                            |
-| CDP_DCP |          0 | Default to Auto-CDP mode                   |
-| CDP_DCP |          1 | Keep pin low on I 2 C variant              |
+| PIN | POSITION | DESCRIPTION |
+| - | - | - |
+| HVEN | 0 | Device disabled |
+| HVEN | 1 | Device enabled |
+| ENBUCK | 0 | Buck output disabled |
+| ENBUCK | 1 | Buck output enabled |
+| SYNC | 0 | Skip mode (only if configured as an input) |
+| SYNC | 1 | Forced-PWM mode |
+| CDP_DCP | 0 | Default to Auto-CDP mode |
+| CDP_DCP | 1 | Keep pin low on I 2 C variant |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20037EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -148,39 +148,39 @@ USB traces must be routed as a 90Ω differential pair with an appropriate keep-
 
 ## MAX20037 EV Kit Bill of Materials
 
-| REFERENCE                           |   QTY | DESCRIPTION                                 | MANUFACTURER     | MFG. PART NO.        |
-|-------------------------------------|-------|---------------------------------------------|------------------|----------------------|
-| C1                                  |     1 | Ceramic Capacitor (0805) 2.2nF 100V 10% X6S | Murata           | GCM216R72A222KA37D   |
-| C2                                  |     1 | Electrolytic Capacitor (SMD) 47uF 25V 20%   | Panasonic        | EEE-HC1E470XP        |
-| C3                                  |     1 | Ceramic Capacitor (0402) 0.22uF 35V 10% X7R | TDK              | CGA2B1X7R1V224KC     |
-| C4                                  |     1 | Open                                        |                  |                      |
-| C5                                  |     1 | Ceramic Capacitor (1206)10uF 35V 10% X7R    | TDK              | CGA5L1X7R1V106KC     |
-| C6, C7                              |     2 | Ceramic Capacitor (1210) 22uF 25V 10% X7R   | Murata           | GRM32ER71E226KE5L    |
-| C8, C9                              |     2 | Ceramic Capacitor (0402) 1uF 16V 10% X6S    | TDK              | C1005X6S1C105K       |
-| C10, C11                            |     2 | Ceramic Capacitor (0402) 6pF 50V 10% C0G    | Murata           | GRM1555C1H6R0BZ01D   |
-| C12, C20                            |     1 | Ceramic Capacitor (0402) 0.1uF 50V 10% X7R  | TDK              | CGA2B3X7R1H104K050BD |
-| C13, L14                            |     2 | Ceramic Capacitor (0402) 2pF 50V 10% C0G    | Murata           | GRM1555C1H2R0BA01D   |
-| C15                                 |     1 | Ceramic Capacitor (0603) 2.2uF 16V 10% X7S  | TDK              | CGA3E1X7S1C225KC     |
-| C16                                 |     1 | Ceramic Capacitor (0402) 100pF 50V 5% C0G   | TDK              | CGA2B2C0G1H101J050BA |
-| C17, C21, C22, C23                  |     4 | Open                                        |                  |                      |
-| D1                                  |     1 | Open                                        |                  |                      |
-| D2                                  |     1 | Schottky Diode (SMB) 3A 60V                 | Diodes Inc       | B360B-13-F           |
-| GND, GND1, USB_5V, VBAT             |     4 | Wire Loop                                   | Any              | Any                  |
-| J1                                  |     1 | 1x10 .100" Gold Header + 1 Jumper           | Any              | Any                  |
-| J2                                  |     1 | USB A Receptacle                            | Kycon            | KUSBX-SMT-AS1N-B30   |
-| J3                                  |     1 | USB A Plug                                  | Kycon            | KUSBX-SMT2AP5S-B     |
-| L1                                  |     1 | Ferrite Bead (1206)                         | Wurth            | 74279218             |
-| L2                                  |     1 | Ferrite Bead (1806)                         | Murata           | BLM41P600S           |
-| L3, L4                              |     2 | Inductor (0402) 12nH ±2% wire-wound         | Murata           | LQW15AN12NG00        |
-| L5                                  |     1 | Inductor, 1.5uH, 8.5A Isat                  | Coilcraft        | XEL4030-152MEB       |
-| L6, L7                              |     2 | Inductor (0402) 4.7nH ±1nH wire-wound       | Murata           | LQW15AN4N7B00        |
-| R1                                  |     1 | Resistor (1206) .033 Ohm 0.5%               | Ohmite           | LVK12R033DER         |
-| R2, R8, R9, R10, R11, R12, R13, R14 |     8 | Resistor (0402) 100k Ohm 1%                 | Any              | Any                  |
-| R3, R4, R5, R6, R7, R15, R16        |     7 | Open                                        |                  |                      |
-| R17                                 |     1 | Resistor (0402) 0 Ohm                       | Any              | Any                  |
-| SW1                                 |     1 | 1.27mm Pitch DIP Switch                     | C&K Components   | TDA04H0SB1R          |
-| U1                                  |     1 | USB Protection and Power IC                 | Maxim Integrated | MAX20037ATIA/V+      |
-| -                                   |     1 | PCB: MAX20037 EVALUATION KIT                | Maxim Integrated | -                    |
+| REFERENCE | QTY | DESCRIPTION | MANUFACTURER | MFG. PART NO. |
+| - | - | - | - | - |
+| C1 | 1 | Ceramic Capacitor (0805) 2.2nF 100V 10% X6S | Murata | GCM216R72A222KA37D |
+| C2 | 1 | Electrolytic Capacitor (SMD) 47uF 25V 20% | Panasonic | EEE-HC1E470XP |
+| C3 | 1 | Ceramic Capacitor (0402) 0.22uF 35V 10% X7R | TDK | CGA2B1X7R1V224KC |
+| C4 | 1 | Open |  |  |
+| C5 | 1 | Ceramic Capacitor (1206)10uF 35V 10% X7R | TDK | CGA5L1X7R1V106KC |
+| C6, C7 | 2 | Ceramic Capacitor (1210) 22uF 25V 10% X7R | Murata | GRM32ER71E226KE5L |
+| C8, C9 | 2 | Ceramic Capacitor (0402) 1uF 16V 10% X6S | TDK | C1005X6S1C105K |
+| C10, C11 | 2 | Ceramic Capacitor (0402) 6pF 50V 10% C0G | Murata | GRM1555C1H6R0BZ01D |
+| C12, C20 | 1 | Ceramic Capacitor (0402) 0.1uF 50V 10% X7R | TDK | CGA2B3X7R1H104K050BD |
+| C13, L14 | 2 | Ceramic Capacitor (0402) 2pF 50V 10% C0G | Murata | GRM1555C1H2R0BA01D |
+| C15 | 1 | Ceramic Capacitor (0603) 2.2uF 16V 10% X7S | TDK | CGA3E1X7S1C225KC |
+| C16 | 1 | Ceramic Capacitor (0402) 100pF 50V 5% C0G | TDK | CGA2B2C0G1H101J050BA |
+| C17, C21, C22, C23 | 4 | Open |  |  |
+| D1 | 1 | Open |  |  |
+| D2 | 1 | Schottky Diode (SMB) 3A 60V | Diodes Inc | B360B-13-F |
+| GND, GND1, USB_5V, VBAT | 4 | Wire Loop | Any | Any |
+| J1 | 1 | 1x10 .100" Gold Header + 1 Jumper | Any | Any |
+| J2 | 1 | USB A Receptacle | Kycon | KUSBX-SMT-AS1N-B30 |
+| J3 | 1 | USB A Plug | Kycon | KUSBX-SMT2AP5S-B |
+| L1 | 1 | Ferrite Bead (1206) | Wurth | 74279218 |
+| L2 | 1 | Ferrite Bead (1806) | Murata | BLM41P600S |
+| L3, L4 | 2 | Inductor (0402) 12nH ±2% wire-wound | Murata | LQW15AN12NG00 |
+| L5 | 1 | Inductor, 1.5uH, 8.5A Isat | Coilcraft | XEL4030-152MEB |
+| L6, L7 | 2 | Inductor (0402) 4.7nH ±1nH wire-wound | Murata | LQW15AN4N7B00 |
+| R1 | 1 | Resistor (1206) .033 Ohm 0.5% | Ohmite | LVK12R033DER |
+| R2, R8, R9, R10, R11, R12, R13, R14 | 8 | Resistor (0402) 100k Ohm 1% | Any | Any |
+| R3, R4, R5, R6, R7, R15, R16 | 7 | Open |  |  |
+| R17 | 1 | Resistor (0402) 0 Ohm | Any | Any |
+| SW1 | 1 | 1.27mm Pitch DIP Switch | C&K Components | TDA04H0SB1R |
+| U1 | 1 | USB Protection and Power IC | Maxim Integrated | MAX20037ATIA/V+ |
+| - | 1 | PCB: MAX20037 EVALUATION KIT | Maxim Integrated | - |
 
 Evaluates: MAX20037
 
@@ -230,9 +230,9 @@ MAX20037 EV Kit Component Placement Guide-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

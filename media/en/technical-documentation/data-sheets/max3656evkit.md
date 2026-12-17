@@ -20,50 +20,50 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX3656EVKIT+ | EV Kit |
 
 ## Component List
 
 * EP = Exposed pad.
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                       |
-|--------------------|-------|-------------------------------------------------------------------|
-| C1                 |     1 | 1 F F Q 10% ceramic capacitor (0402) Murata GRM155R61A105KE15D    |
-| C2                 |     1 | 1000pF Q 10% ceramic capacitor (0402) Murata GRM155R71H102KA01D   |
-| C3, C10-C15        |     7 | 0.1 F F Q 10% ceramic capacitors (0402) Murata GRM155R61A104KA01D |
-| C19                |     1 | 10 F F Q 10% tantalum capacitor (B case) AVX TAJB106K010RNJ       |
-| C20                |     1 | 0.1 F F Q 10% ceramic capacitor (0603) Murata GRM188R71H104KA93D  |
-| C21                |     1 | 0.01 F F Q 10% ceramic capacitor (0603) TDK C1005X8R1E103K        |
-| C24                |     1 | 27pF Q 5% ceramic capacitor (0402) Murata GRM1555C1H270JZ01D      |
-| D2                 |     1 | Green LED, SMD Panasonic LNJ311G8PRA                              |
-| D3, D4             |     2 | Diodes Panasonic MA27P0100L                                       |
-| D5                 |     0 | Laser, user supplied                                              |
-| J18, J20, TP1, TP2 |     4 | Test points Keystone 5000                                         |
-| J23-J26            |     4 | SMA connectors, edge mount, tab contact Johnson 142-0701-851      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1 F F Q 10% ceramic capacitor (0402) Murata GRM155R61A105KE15D |
+| C2 | 1 | 1000pF Q 10% ceramic capacitor (0402) Murata GRM155R71H102KA01D |
+| C3, C10-C15 | 7 | 0.1 F F Q 10% ceramic capacitors (0402) Murata GRM155R61A104KA01D |
+| C19 | 1 | 10 F F Q 10% tantalum capacitor (B case) AVX TAJB106K010RNJ |
+| C20 | 1 | 0.1 F F Q 10% ceramic capacitor (0603) Murata GRM188R71H104KA93D |
+| C21 | 1 | 0.01 F F Q 10% ceramic capacitor (0603) TDK C1005X8R1E103K |
+| C24 | 1 | 27pF Q 5% ceramic capacitor (0402) Murata GRM1555C1H270JZ01D |
+| D2 | 1 | Green LED, SMD Panasonic LNJ311G8PRA |
+| D3, D4 | 2 | Diodes Panasonic MA27P0100L |
+| D5 | 0 | Laser, user supplied |
+| J18, J20, TP1, TP2 | 4 | Test points Keystone 5000 |
+| J23-J26 | 4 | SMA connectors, edge mount, tab contact Johnson 142-0701-851 |
 
-| DESIGNATION                              |   QTY | DESCRIPTION                                             |
-|------------------------------------------|-------|---------------------------------------------------------|
-| JP26, JP28, JP30, JP32, JP33             |     5 | 3-pin headers, 0.1in center Sullins PEC36SAAN           |
-| JP26, JP28, JP30, JP32, JP33             |     5 | Shunts Sullins SSC02SYAN                                |
-| L1                                       |     1 | 10nH Q 5% inductor (0402) Murata LQG15HS10NJ02          |
-| Q1                                       |     1 | npn transistor Zetex FMMT491ATA                         |
-| R1                                       |     1 | 15 I Q 5% resistor (0402)                               |
-| R2, R3                                   |     2 | 10 I Q 5% resistors (0402)                              |
-| R12, R126                                |     2 | 5.6 I Q 5% resistors (0402)                             |
-| R43                                      |     1 | 200 I Q 5% resistor (0603)                              |
-| R59, R79, R90                            |     3 | 50k I variable resistors Bourns 3296W-1-503LF           |
-| R61, R82, R118                           |     0 | Not installed, resistors (0603)                         |
-| R88                                      |     1 | 4.3k I Q 5% resistor (0603)                             |
-| R91, R92, R94, R95, R97, R98, R100, R101 |     0 | Not installed, resistors (0402)                         |
-| R103, R104                               |     2 | 100 I Q 1% resistors (0402)                             |
-| R113-R116                                |     4 | 0 I Q 5% resistors (0402)                               |
-| R119                                     |     1 | 3k I Q 5% resistor (0603)                               |
-| R120                                     |     1 | 1.5k I Q 5% resistor (0603)                             |
-| R121                                     |     1 | 75 I Q 5% resistor (0402)                               |
-| U1                                       |     1 | Burst-mode laser driver (24 TQFN-EP*) Maxim MAX3656ETG+ |
-| -                                        |     1 | PCB: MAX3656 EVALUATION BOARD+, Rev D                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JP26, JP28, JP30, JP32, JP33 | 5 | 3-pin headers, 0.1in center Sullins PEC36SAAN |
+| JP26, JP28, JP30, JP32, JP33 | 5 | Shunts Sullins SSC02SYAN |
+| L1 | 1 | 10nH Q 5% inductor (0402) Murata LQG15HS10NJ02 |
+| Q1 | 1 | npn transistor Zetex FMMT491ATA |
+| R1 | 1 | 15 I Q 5% resistor (0402) |
+| R2, R3 | 2 | 10 I Q 5% resistors (0402) |
+| R12, R126 | 2 | 5.6 I Q 5% resistors (0402) |
+| R43 | 1 | 200 I Q 5% resistor (0603) |
+| R59, R79, R90 | 3 | 50k I variable resistors Bourns 3296W-1-503LF |
+| R61, R82, R118 | 0 | Not installed, resistors (0603) |
+| R88 | 1 | 4.3k I Q 5% resistor (0603) |
+| R91, R92, R94, R95, R97, R98, R100, R101 | 0 | Not installed, resistors (0402) |
+| R103, R104 | 2 | 100 I Q 1% resistors (0402) |
+| R113-R116 | 4 | 0 I Q 5% resistors (0402) |
+| R119 | 1 | 3k I Q 5% resistor (0603) |
+| R120 | 1 | 1.5k I Q 5% resistor (0603) |
+| R121 | 1 | 75 I Q 5% resistor (0402) |
+| U1 | 1 | Burst-mode laser driver (24 TQFN-EP*) Maxim MAX3656ETG+ |
+| - | 1 | PCB: MAX3656 EVALUATION BOARD+, Rev D |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -129,17 +129,17 @@ Figure 1. Laser Attachment
 
 ## Table 1. Adjustment and Control Descriptions
 
-| COMPONENT   | NAME             | FUNCTION                                                                                                                                                                                                                                                                                         |
-|-------------|------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JP33        | APCSET SELECT    | This jumper connects a fixed resistance (R82, not installed) or a variable resistance (R120 + R79) between the APCSET pin and GND.                                                                                                                                                               |
-| R79         | APCSET RESISTOR  | This 50k I variable resistor, in addition to a 1.5k I series resistor (R120), sets the external resistance between the APCSET pin and GND when a shunt is installed on the VAR side of jumper JP33. Turning the variable resistor clockwise increases the average optical power.                 |
-| JP30        | MODSET SELECT    | This jumper connects a fixed resistance (R61, not installed) or a variable resistance (R119 + R59) between the MODSET pin and GND.                                                                                                                                                               |
-| R59         | MODSET RESISTOR  | This 50k I variable resistor, in addition to a 3k I series resistor (R119), sets the external resistance between the MODSET pin and GND when a shunt is installed on the VAR side of jumper JP30. Turning the variable resistor clockwise increases the modulation current and extinction ratio. |
-| JP32        | BIASMAX SELECT   | This jumper connects a fixed resistance (R118, not installed) or a variable resistance (R88 + R90) between the BIASMAX pin and GND.                                                                                                                                                              |
-| R90         | BIASMAX RESISTOR | This 50k I variable resistor, in addition to a 4.3k I series resistor (R88), sets the external resistance between the BIASMAX pin and GND when a shunt is installed on the VAR side of jumper JP32. Turning the variable resistor clockwise increases the maximum bias current.                  |
-| JP26        | EN               | This jumper is used to connect the EN pin to VCC (driver disabled) or to GND (driver enabled).                                                                                                                                                                                                   |
-| JP28        | LONGB            | This jumper is used to connect the LONGB pin to VCC (burst on-time > 1.2 F s) or to GND (burst on-time ≤ 1.2 F s).                                                                                                                                                                               |
-| D2          | FAIL             | The APC loop is functional when the LED is on. The LED is off if the BIASMAX is set too low, the monitor diode (MD) pin is not connected, or the modulation current is set too high.                                                                                                             |
+| COMPONENT | NAME | FUNCTION |
+| - | - | - |
+| JP33 | APCSET SELECT | This jumper connects a fixed resistance (R82, not installed) or a variable resistance (R120 + R79) between the APCSET pin and GND. |
+| R79 | APCSET RESISTOR | This 50k I variable resistor, in addition to a 1.5k I series resistor (R120), sets the external resistance between the APCSET pin and GND when a shunt is installed on the VAR side of jumper JP33. Turning the variable resistor clockwise increases the average optical power. |
+| JP30 | MODSET SELECT | This jumper connects a fixed resistance (R61, not installed) or a variable resistance (R119 + R59) between the MODSET pin and GND. |
+| R59 | MODSET RESISTOR | This 50k I variable resistor, in addition to a 3k I series resistor (R119), sets the external resistance between the MODSET pin and GND when a shunt is installed on the VAR side of jumper JP30. Turning the variable resistor clockwise increases the modulation current and extinction ratio. |
+| JP32 | BIASMAX SELECT | This jumper connects a fixed resistance (R118, not installed) or a variable resistance (R88 + R90) between the BIASMAX pin and GND. |
+| R90 | BIASMAX RESISTOR | This 50k I variable resistor, in addition to a 4.3k I series resistor (R88), sets the external resistance between the BIASMAX pin and GND when a shunt is installed on the VAR side of jumper JP32. Turning the variable resistor clockwise increases the maximum bias current. |
+| JP26 | EN | This jumper is used to connect the EN pin to VCC (driver disabled) or to GND (driver enabled). |
+| JP28 | LONGB | This jumper is used to connect the LONGB pin to VCC (burst on-time > 1.2 F s) or to GND (burst on-time ≤ 1.2 F s). |
+| D2 | FAIL | The APC loop is functional when the LED is on. The LED is off if the BIASMAX is set too low, the monitor diode (MD) pin is not connected, or the modulation current is set too high. |
 
 <!-- image -->
 
@@ -219,10 +219,10 @@ Figure 8. MAX3656 EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                               | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 7/03            | Initial release                                                                                                                                                                           | -               |
-|                 1 | 10/04           | Corrected the electrical and optical component list, corrected the quick start steps, added text about diodes to OUT- and BIAS-, corrected the schematics and replaced the layout figures | 1 - 4, 7 - 11   |
-|                 2 | 8/10            | Redesigned the EV kit to work up to 2.5Gbps                                                                                                                                               | All             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/03 | Initial release | - |
+| 1 | 10/04 | Corrected the electrical and optical component list, corrected the quick start steps, added text about diodes to OUT- and BIAS-, corrected the schematics and replaced the layout figures | 1 - 4, 7 - 11 |
+| 2 | 8/10 | Redesigned the EV kit to work up to 2.5Gbps | All |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

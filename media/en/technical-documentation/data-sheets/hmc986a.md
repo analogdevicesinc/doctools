@@ -33,27 +33,27 @@ This switch operates with two negative logic control voltages from -5 V to -3 V 
 
 ## TABLE OF CONTENTS
 
-| Features .............................................................................................. 1                                                                            |
-|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Applications....................................................................................... 1                                                                                |
-| Functional Block Diagram .............................................................. 1                                                                                            |
-| General Description......................................................................... 1                                                                                       |
-| Revision History ............................................................................... 2                                                                                   |
-| Specifications..................................................................................... 3                                                                                |
-| Absolute Maximum Ratings............................................................ 4                                                                                               |
-| Power Derating Curve ................................................................. 4                                                                                             |
-| ESD Caution.................................................................................. 4                                                                                      |
-| Pin Configuration and Function Descriptions............................. 5                                                                                                           |
-| Interface Schematics..................................................................... 5                                                                                          |
-| REVISION HISTORY                                                                                                                                                                     |
-| Deleted Figure 1; Renumbered Sequentially................................. 1                                                                                                         |
-| Added Figure 1; Renumbered Sequentially .................................. 1                                                                                                         |
-| Changes to Features Section and General Description Section .... 1                                                                                                                   |
-| Changes to Specifications Section and Table 1............................. 3                                                                                                         |
-| Added Figure 2, Thermal Resistance Section, and Table 3; Renumbered Sequentially................................................................ 4                                   |
-| Changes to Table 2............................................................................ 4                                                                                     |
-| Added Figure 3, Figure 4, and Figure 5 ......................................... 5                                                                                                   |
-| Changes to Table 4............................................................................ 5                                                                                     |
+| Features .............................................................................................. 1 |
+| - |
+| Applications....................................................................................... 1 |
+| Functional Block Diagram .............................................................. 1 |
+| General Description......................................................................... 1 |
+| Revision History ............................................................................... 2 |
+| Specifications..................................................................................... 3 |
+| Absolute Maximum Ratings............................................................ 4 |
+| Power Derating Curve ................................................................. 4 |
+| ESD Caution.................................................................................. 4 |
+| Pin Configuration and Function Descriptions............................. 5 |
+| Interface Schematics..................................................................... 5 |
+| REVISION HISTORY |
+| Deleted Figure 1; Renumbered Sequentially................................. 1 |
+| Added Figure 1; Renumbered Sequentially .................................. 1 |
+| Changes to Features Section and General Description Section .... 1 |
+| Changes to Specifications Section and Table 1............................. 3 |
+| Added Figure 2, Thermal Resistance Section, and Table 3; Renumbered Sequentially................................................................ 4 |
+| Changes to Table 2............................................................................ 4 |
+| Added Figure 3, Figure 4, and Figure 5 ......................................... 5 |
+| Changes to Table 4............................................................................ 5 |
 | Added Figure 6 to Figure 9.............................................................. 6 Added Figure 10 to Figure 15............................................................. |
 
 Typical Performance Characteristics ..............................................6
@@ -82,38 +82,38 @@ VCTL = -5 V to -3 V or 0V , TDIE = 25°C, 50 Ω system, unless otherwise noted.
 
 ## Table 1.
 
-| Parameter                  | Symbol          | Test Conditions/Comments     |   Min |   Typ |   Max | Unit   |
-|----------------------------|-----------------|------------------------------|-------|-------|-------|--------|
-| BROADBAND FREQUENCY RANGE  | f               |                              |   0.1 |       |    50 | GHz    |
-| INSERTION LOSS             |                 | 0.1 GHz to 18 GHz            |       |   1.7 |   2.3 | dB     |
-|                            |                 | 18 GHz to 40 GHz             |       |   1.9 |   2.5 | dB     |
-|                            |                 | 40 GHz to 50 GHz             |       |   2.3 |   2.8 | dB     |
-| ISOLATION                  |                 |                              |       |       |       |        |
-| Between RFC and RF1 to RF2 |                 | 0.1 GHz to 18 GHz            |    30 |    36 |       | dB     |
-|                            |                 | 18 GHz to 40 GHz             |    25 |    32 |       | dB     |
-|                            |                 | 40 GHz to 50 GHz             |    22 |    30 |       | dB     |
-| RETURN LOSS                |                 |                              |       |       |       |        |
-| RFC and RF1/RF2            |                 | 0.1 GHz to 18 GHz            |       |    15 |       | dB     |
-|                            |                 | 18 GHz to 40 GHz             |       |    15 |       | dB     |
-|                            |                 | 40 GHz to 50 GHz             |       |    13 |       | dB     |
-| SWITCHING CHARACTERISTICS  |                 |                              |       |       |       |        |
-| Rise and Fall Time         | t RISE , t FALL | 10% to 90% of RF output      |       |     2 |       | ns     |
-| On and Off Time            | t ON , t OFF    | 50%V CTL to 90% of RF output |       |    11 |       | ns     |
-| INPUT LINEARITY 1          |                 | 2 GHz to 50 GHz              |       |       |       |        |
-| 1 dB Compression           | P1dB            | V CTL = -5V/0V               |    22 |    28 |       | dBm    |
-|                            |                 | V CTL = -3V/0V               |       |    25 |       | dBm    |
-| 0.1 dB Compression         | P0.1dB          | V CTL = -5V/0V               |       |    25 |       | dBm    |
-|                            |                 | V CTL = -3V/0V               |       |    22 |       | dBm    |
-| Third-Order Intercept      | IP3             | 0 dBmper tone, 1 MHz spacing |       |       |       |        |
-|                            |                 | V CTL = -5V/0V               |       |    40 |       | dBm    |
-|                            |                 | V CTL = -3V/0V               |       |    40 |       | dBm    |
-| DIGITAL CONTROL INPUTS     |                 | V 1 andV 2 pins              |       |       |       |        |
-| Voltage                    | V CTL           |                              |       |       |       |        |
-| Low                        | V INL           |                              |  -0.2 |     0 |  +0.2 | V      |
-| High                       | V INH           |                              |    -5 |       |    -3 | V      |
-| Current                    | I CTL           |                              |       |       |       |        |
-| Low                        | I INL           | V CTL = 0V                   |       |     1 |       | µA     |
-| High                       | I INH           | V CTL = -5V to -3V           |       |    10 |       | µA     |
+| Parameter | Symbol | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| BROADBAND FREQUENCY RANGE | f |  | 0.1 |  | 50 | GHz |
+| INSERTION LOSS |  | 0.1 GHz to 18 GHz |  | 1.7 | 2.3 | dB |
+|  |  | 18 GHz to 40 GHz |  | 1.9 | 2.5 | dB |
+|  |  | 40 GHz to 50 GHz |  | 2.3 | 2.8 | dB |
+| ISOLATION |  |  |  |  |  |  |
+| Between RFC and RF1 to RF2 |  | 0.1 GHz to 18 GHz | 30 | 36 |  | dB |
+|  |  | 18 GHz to 40 GHz | 25 | 32 |  | dB |
+|  |  | 40 GHz to 50 GHz | 22 | 30 |  | dB |
+| RETURN LOSS |  |  |  |  |  |  |
+| RFC and RF1/RF2 |  | 0.1 GHz to 18 GHz |  | 15 |  | dB |
+|  |  | 18 GHz to 40 GHz |  | 15 |  | dB |
+|  |  | 40 GHz to 50 GHz |  | 13 |  | dB |
+| SWITCHING CHARACTERISTICS |  |  |  |  |  |  |
+| Rise and Fall Time | t RISE , t FALL | 10% to 90% of RF output |  | 2 |  | ns |
+| On and Off Time | t ON , t OFF | 50%V CTL to 90% of RF output |  | 11 |  | ns |
+| INPUT LINEARITY 1 |  | 2 GHz to 50 GHz |  |  |  |  |
+| 1 dB Compression | P1dB | V CTL = -5V/0V | 22 | 28 |  | dBm |
+|  |  | V CTL = -3V/0V |  | 25 |  | dBm |
+| 0.1 dB Compression | P0.1dB | V CTL = -5V/0V |  | 25 |  | dBm |
+|  |  | V CTL = -3V/0V |  | 22 |  | dBm |
+| Third-Order Intercept | IP3 | 0 dBmper tone, 1 MHz spacing |  |  |  |  |
+|  |  | V CTL = -5V/0V |  | 40 |  | dBm |
+|  |  | V CTL = -3V/0V |  | 40 |  | dBm |
+| DIGITAL CONTROL INPUTS |  | V 1 andV 2 pins |  |  |  |  |
+| Voltage | V CTL |  |  |  |  |  |
+| Low | V INL |  | -0.2 | 0 | +0.2 | V |
+| High | V INH |  | -5 |  | -3 | V |
+| Current | I CTL |  |  |  |  |  |
+| Low | I INL | V CTL = 0V |  | 1 |  | µA |
+| High | I INH | V CTL = -5V to -3V |  | 10 |  | µA |
 
 <!-- image -->
 
@@ -121,22 +121,22 @@ VCTL = -5 V to -3 V or 0V , TDIE = 25°C, 50 Ω system, unless otherwise noted.
 
 Table 2.
 
-| Parameter                                            | Rating          |
-|------------------------------------------------------|-----------------|
-| Digital Control Input Voltage                        | -5.5V to +0.5V  |
-| RF Input Power 1 (f = 2 GHz to 50 GHz, T DIE = 85°C) |                 |
-| V CTL = -5V/0V                                       |                 |
-| Through Path                                         | 27 dBm          |
-| Hot Switching                                        | 24 dBm          |
-| V CTL = -3V/0V                                       |                 |
-| Through Path                                         | 24 dBm          |
-| Hot Switching                                        | 21 dBm          |
-| Temperature                                          |                 |
-| Junction Temperature, T J                            | 150°C           |
-| Die Bottom Temperature Range, T DIE                  | -55°C to +85°C  |
-| Storage Temperature Range                            | -65°C to +150°C |
-| ESD Sensitivity                                      |                 |
-| Human Body Model (HBM)                               | 150V (Class 0)  |
+| Parameter | Rating |
+| - | - |
+| Digital Control Input Voltage | -5.5V to +0.5V |
+| RF Input Power 1 (f = 2 GHz to 50 GHz, T DIE = 85°C) |  |
+| V CTL = -5V/0V |  |
+| Through Path | 27 dBm |
+| Hot Switching | 24 dBm |
+| V CTL = -3V/0V |  |
+| Through Path | 24 dBm |
+| Hot Switching | 21 dBm |
+| Temperature |  |
+| Junction Temperature, T J | 150°C |
+| Die Bottom Temperature Range, T DIE | -55°C to +85°C |
+| Storage Temperature Range | -65°C to +150°C |
+| ESD Sensitivity |  |
+| Human Body Model (HBM) | 150V (Class 0) |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -154,9 +154,9 @@ Thermal performance is directly linked to printed circuit board (PCB) design and
 
 Table 3.
 
-| Package Option   |   θ JC | Unit   |
-|------------------|--------|--------|
-| C-13-1           |    260 | °C/W   |
+| Package Option | θ JC | Unit |
+| - | - | - |
+| C-13-1 | 260 | °C/W |
 
 <!-- image -->
 
@@ -168,16 +168,16 @@ Figure 3. Pin Configuration
 
 ## Table 4. Pad Function Descriptions
 
-| Pad No.          | Mnemonic   | Description                                                                                                                                                                                                                                                        |
-|------------------|------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1, 3, 4, 6, 7, 9 | GND        | Analog Ground. These pads are connected to die backside ground and can be used to achieve a ground to signal to ground interface for optimum RF performance.The performance of the HMC986A is measured with a Ground-Signal-Ground interface on RF1, RFC, and RF2. |
-| 2                | RF1        | RFThrow Pad 1. This pad is dc-coupled to 0V and ac matched to 50 Ω. No dc blocking capacitor is necessary when the RF line potential is equal to 0Vdc. See Figure 4 for the interface schematic.                                                                   |
-| 5                | RFC        | RF CommonPad.This pad is dc-coupled to 0V and ac matched to 50 Ω. No dc blocking capacitor is necessary when the RF line potential is equal to 0Vdc. See Figure 4 for the interface schematic.                                                                     |
-| 8                | RF2        | RFThrow Pad 2. This pad is dc-coupled to 0V and ac matched to 50 Ω. No dc blocking capacitor is necessary when the RF line potential is equal to 0Vdc. See Figure 4 for the interface schematic.                                                                   |
-| 10, 13           | GND        | Ground. These pads are connected to die backside ground and are optional for use asV 1 ,V 2 control signal ground return.                                                                                                                                          |
-| 11               | V 2        | Control Input 2. See Table 5. See Figure 5 for the interface schematic.                                                                                                                                                                                            |
-| 12               | V 1        | Control Input 1. See Table 5. See Figure 5 for the interface schematic.                                                                                                                                                                                            |
-| Die Bottom       | GND        | Ground.TheDiebottom must beattached directly to the ground plane eutectically or with conductive epoxy.                                                                                                                                                            |
+| Pad No. | Mnemonic | Description |
+| - | - | - |
+| 1, 3, 4, 6, 7, 9 | GND | Analog Ground. These pads are connected to die backside ground and can be used to achieve a ground to signal to ground interface for optimum RF performance.The performance of the HMC986A is measured with a Ground-Signal-Ground interface on RF1, RFC, and RF2. |
+| 2 | RF1 | RFThrow Pad 1. This pad is dc-coupled to 0V and ac matched to 50 Ω. No dc blocking capacitor is necessary when the RF line potential is equal to 0Vdc. See Figure 4 for the interface schematic. |
+| 5 | RFC | RF CommonPad.This pad is dc-coupled to 0V and ac matched to 50 Ω. No dc blocking capacitor is necessary when the RF line potential is equal to 0Vdc. See Figure 4 for the interface schematic. |
+| 8 | RF2 | RFThrow Pad 2. This pad is dc-coupled to 0V and ac matched to 50 Ω. No dc blocking capacitor is necessary when the RF line potential is equal to 0Vdc. See Figure 4 for the interface schematic. |
+| 10, 13 | GND | Ground. These pads are connected to die backside ground and are optional for use asV 1 ,V 2 control signal ground return. |
+| 11 | V 2 | Control Input 2. See Table 5. See Figure 5 for the interface schematic. |
+| 12 | V 1 | Control Input 1. See Table 5. See Figure 5 for the interface schematic. |
+| Die Bottom | GND | Ground.TheDiebottom must beattached directly to the ground plane eutectically or with conductive epoxy. |
 
 ## INTERFACE SCHEMATICS
 
@@ -277,11 +277,11 @@ Depending on the logic level applied to the V1 and V2 pads, one RF path is in th
 
 Table 5. Control Voltage Truth Table
 
-| Digital Control Input   |      |                     |                     |
-|-------------------------|------|---------------------|---------------------|
-|                         | Low  | Insertion loss (on) | Isolation           |
-| High                    |      |                     | (off)               |
-| Low                     | High | Isolation (off)     | Insertion loss (on) |
+| Digital Control Input |  |  |  |
+| - | - | - | - |
+|  | Low | Insertion loss (on) | Isolation |
+| High |  |  | (off) |
+| Low | High | Isolation (off) | Insertion loss (on) |
 
 The ideal power-up sequence is as follows:
 
@@ -325,10 +325,10 @@ An assembly diagram of the HMC986A is shown in Figure 24.
 
 Figure 25. 13-Pad Bare Die [CHIP] (C-13-1) Dimensions shown in millimeters
 
-| Model 1, 2   | Temperature Range   | Package Description    | Package Option   |
-|--------------|---------------------|------------------------|------------------|
-| HMC986A      | -55°C to +85°C      | 13-Pad Bare Die [CHIP] | C-13-1           |
-| HMC986A-SX   | -55°C to +85°C      | 13-Pad Bare Die [CHIP] | C-13-1           |
+| Model 1, 2 | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| HMC986A | -55°C to +85°C | 13-Pad Bare Die [CHIP] | C-13-1 |
+| HMC986A-SX | -55°C to +85°C | 13-Pad Bare Die [CHIP] | C-13-1 |
 
 ## ORDERING GUIDE
 

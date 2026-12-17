@@ -47,8 +47,8 @@ Evaluates: MAX14917
 
 ## MAX14917 EV Kit Files
 
-| FILE                            | DECRIPTION                |
-|---------------------------------|---------------------------|
+| FILE | DECRIPTION |
+| - | - |
 | MAX14915_6_7EVKITSetupV1.15.exe | Application Program (GUI) |
 
 ## Quick Start
@@ -108,14 +108,14 @@ The  MAX14917EVKIT#  can  be  used  as  a  standalone board connected to the SPI
 
 Table 1. MAX14917 Board Shunt Positions and Settings
 
-| HEADER   | SHUNT POSITION   | DESCIPTION                                                                                                                                      |
-|----------|------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
-| J8       | 1-2*             | V LED supplied from V DD .                                                                                                                      |
-| J8       | Open             | Use an external V LED source. Apply V LED power between V LED (TP11) test point and GND (TP12).                                                 |
-| J4       | 1-2              | Select 3.3V logic level (V L = V A ). USB2GPIO board should be replaced by user host controller.                                                |
-| J4       | Open*            | Logic voltage (V L ) supplied from USB2GPIO board (3.3V). Use an external source between V L and GND (TP12) if another host controller is used. |
-| J7       | Open*            | Internal 3.3V V A regulator enabled.                                                                                                            |
-| J7       | 1-2              | Internal V A regulator disabled (REGEN = GND). Use an external V A source between V A test point and GND (TP7).                                 |
+| HEADER | SHUNT POSITION | DESCIPTION |
+| - | - | - |
+| J8 | 1-2* | V LED supplied from V DD . |
+| J8 | Open | Use an external V LED source. Apply V LED power between V LED (TP11) test point and GND (TP12). |
+| J4 | 1-2 | Select 3.3V logic level (V L = V A ). USB2GPIO board should be replaced by user host controller. |
+| J4 | Open* | Logic voltage (V L ) supplied from USB2GPIO board (3.3V). Use an external source between V L and GND (TP12) if another host controller is used. |
+| J7 | Open* | Internal 3.3V V A regulator enabled. |
+| J7 | 1-2 | Internal V A regulator disabled (REGEN = GND). Use an external V A source between V A test point and GND (TP7). |
 
 * Default configuration
 
@@ -159,46 +159,46 @@ Figure 4. Register Settings Tab
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14917EVKIT# | EV Kit |
 
 #Denotes a RoHS-compliant device that may include lead(Pb) that is exempt under the RoHS requirements.
 
 ## MAX14917 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                   | DNI/DNP   |   QTY | MFG PART #                                                                                           | MANUFACTURER                                | VALUE                                                                              | DESCRIPTION                                                                                                              | COMMENTS   |
-|--------|---------------------------|-----------|-------|------------------------------------------------------------------------------------------------------|---------------------------------------------|------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|------------|
-|      1 | C1                        | -         |     1 | C3225X7S1H106K250AB; CGA6P3X7S1H106K250AB; GCM32EC71H106K                                            | TDK;TDK;MURATA                              | 10UF                                                                               | CAPACITOR; SMT (1210); CERAMIC CHIP; 10UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S                                |            |
-|      2 | C2, C6                    | -         |     2 | GMK212B7105KG; GRM219R7YA105KA12                                                                     | TAIYO YUDEN;MURATA                          | 1.0UF                                                                              | CAPACITOR; SMT (0805); CERAMIC; 1UF; 35V; TOL=10%; MODEL=GMK SERIES; TG=- 55 DEGC TO +125 DEGC; TC=X7R                   |            |
-|      3 | C3                        | -         |     1 | CGA4J1X7S1C106K125; GCM21BC71C106KE35                                                                | TDK;MURATA                                  | 10UF                                                                               | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S; AUTO                          |            |
-|      4 | C4, C5                    | -         |     2 | CC0603KRX7R0BB104; GRM188R72A104KA35; GCJ188R72A104KA01;HMK107B7104KA; 06031C104KAT2A;GRM188R72A104K | YAGEO;MURATA;MURATA; TAIYO YUDEN;AVX;MURATA | 0.1UF                                                                              | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                              |            |
-|      5 | C7-C14                    | -         |     8 | CGA3EANP02A103J080AC                                                                                 | TDK                                         | 0.01UF                                                                             | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 100V; TOL=5%; MODEL=MULTILAYER CERAMIC CHIP CAPACITOR; TC=NPO               |            |
-|      6 | D1                        | -         |     1 | SMBJ36A-E3                                                                                           | VISHAY GENERAL SEMICONDUCTOR                | 36V                                                                                | DIODE; TVS; SMB (DO-214AA); VRM=36V; IPP=10.3A                                                                           |            |
-|      7 | DS1-DS8                   | -         |     8 | LGL29K-G2J1-24-Z                                                                                     | OSRAM                                       | LGL29K-G2J1-24-Z                                                                   | DIODE; LED; SMARTLED; GREEN; SMT; PIV=1.7V; IF=0.02A                                                                     |            |
-|      8 | DS9                       | -         |     1 | LTST-C171GKT                                                                                         | LITE-ON ELECTRONICS INC.                    | LTST-C171GKT                                                                       | DIODE; LED; STANDARD; GREEN; SMT (0805); PIV=5.0V; IF=0.12A; -55 DEGC TO +85 DEGC                                        |            |
-|      9 | DS10-DS19                 | -         |    10 | LS L29K-G1J2-1-Z                                                                                     | OSRAM                                       | LS L29K-G1J2-1-Z                                                                   | DIODE; LED; SMART; RED; SMT (0603); PIV=1.8V; IF=0.02A; -40 DEGC TO +100 DEGC                                            |            |
-|     10 | J1, J2                    | -         |     2 |                                                                                                      | 3267 POMONA ELECTRONICS                     | 3267 CONNECTOR; MALE; PANELMOUNT; STANDARD UNINSULATED BANANA JACK; STRAIGHT; 1PIN | 3267 CONNECTOR; MALE; PANELMOUNT; STANDARD UNINSULATED BANANA JACK; STRAIGHT; 1PIN                                       |            |
-|     11 | J4, J7, J8                | -         |     3 | PCC02SAAN                                                                                            | SULLINS                                     | PCC02SAAN                                                                          | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC                                 |            |
-|     12 | J5                        | -         |     1 | 68021-220HLF                                                                                         | AMPHENOL ICC                                | 68021-220HLF                                                                       | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BERGSTIK II BREAKAWAY HEADER; RIGHT ANGLE; 20PINS;                             |            |
-|     13 | J6                        | -         |     1 | PBC08DAAN                                                                                            | SULLINS ELECTRONICS CORP.                   | PBC08DAAN                                                                          | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 16PINS; -65 DEGC TO +125 DEGC                                        |            |
-|     14 | J9, J10                   | -         |     2 | OSTTE080104                                                                                          | ON-SHORE TECHNOLOGY INC.                    | OSTTE080104                                                                        | CONNECTOR; MALE; THROUGH HOLE; TERMINAL BLOCKS-WIRE TO BOARD; STRAIGHT; 8PINS                                            |            |
-|     15 | R1, R5                    | -         |     2 | CRCW060310K0FK;ERJ-3EKF1002                                                                          | VISHAY DALE;PANASONIC                       | 10K                                                                                | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM                                                                       |            |
-|     16 | R3, R4, R15, R17, R18     | -         |     5 | CRCW06031K00FK;ERJ-3EKF1001                                                                          | VISHAY DALE;PANASONIC                       | 1K                                                                                 | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM                                                                        |            |
-|     17 | R6                        | -         |     1 | ERJ-3EKF28R0                                                                                         | PANASONIC                                   |                                                                                    | 28 RESISTOR; 0603; 28 OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                 |            |
-|     18 | R11, R12, R14, R16        | -         |     4 | CRCW06035K60FK                                                                                       | VISHAY DALE                                 | 5.6K                                                                               | RESISTOR, 0603, 5.6K OHM, 1%, 100PPM, 0.10W, THICK FILM                                                                  |            |
-|     19 | R13                       | -         |     1 | CRCW060324K9FK;ERJ-3EKF2492                                                                          | VISHAY DALE;PANASONIC                       | 24.9K                                                                              | RESISTOR; 0603; 24.9K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                 |            |
-|     20 | SPACER1-SPACER4           | -         |     4 |                                                                                                      | 9032 KEYSTONE                               | 9032 HOLE                                                                          | MACHINE FABRICATED; ROUND-THRU SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                                     |            |
-|     21 | SU2                       | -         |     1 | S1100-B;SX1100-B;STC02SYAN                                                                           | KYCON;KYCON;SULLINS ELECTRONICS CORP.       | SX1100-B                                                                           | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED                  |            |
-|     22 | TP1                       | -         |     1 |                                                                                                      | 5010 KEYSTONE                               | N/A                                                                                | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                    |            |
-|     23 | TP2, TP7, TP12, TP21-TP23 | -         |     6 |                                                                                                      | 5011 KEYSTONE                               | N/A                                                                                | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |            |
-|     24 | TP4-TP6, TP8              | -         |     4 |                                                                                                      | 5004 KEYSTONE                               | N/A                                                                                | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;      |            |
-|     25 | TP9-TP11                  | -         |     3 |                                                                                                      | 5005 KEYSTONE                               | N/A                                                                                | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;     |            |
-|     26 | TP13-TP20                 | -         |     8 |                                                                                                      | 5013 KEYSTONE                               | N/A                                                                                | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |            |
-|     27 | U1                        | -         |     1 | MAX14917AFM+                                                                                         | MAXIM                                       | MAX14917AFM+                                                                       | EVKIT PART - IC; SWTC; SPI CONTROLLED OCTAL HIGH-SIDE SWITCH;                                                            |            |
-|     28 | PCB                       | -         |     1 | MAX14917                                                                                             | MAXIM                                       | PCB                                                                                | PCB:MAX14917                                                                                                             | -          |
-|     29 | SU3, SU5                  | DNI       |     2 | S1100-B;SX1100-B;STC02SYAN                                                                           | KYCON;KYCON; SULLINS ELECTRONICS CORP.      | SX1100-B                                                                           | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED                  |            |
-|     30 | R7-R10, R19-R22           | DNP       |     0 | CRCW0603499KFK;ERJ-3EKF4993                                                                          | VISHAY DALE;PANASONIC                       | 499K                                                                               | RESISTOR; 0603; 499K OHM; 1%; 100PPM; 0.1W; THICK FILM                                                                   |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | C1 | - | 1 | C3225X7S1H106K250AB; CGA6P3X7S1H106K250AB; GCM32EC71H106K | TDK;TDK;MURATA | 10UF | CAPACITOR; SMT (1210); CERAMIC CHIP; 10UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S |  |
+| 2 | C2, C6 | - | 2 | GMK212B7105KG; GRM219R7YA105KA12 | TAIYO YUDEN;MURATA | 1.0UF | CAPACITOR; SMT (0805); CERAMIC; 1UF; 35V; TOL=10%; MODEL=GMK SERIES; TG=- 55 DEGC TO +125 DEGC; TC=X7R |  |
+| 3 | C3 | - | 1 | CGA4J1X7S1C106K125; GCM21BC71C106KE35 | TDK;MURATA | 10UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S; AUTO |  |
+| 4 | C4, C5 | - | 2 | CC0603KRX7R0BB104; GRM188R72A104KA35; GCJ188R72A104KA01;HMK107B7104KA; 06031C104KAT2A;GRM188R72A104K | YAGEO;MURATA;MURATA; TAIYO YUDEN;AVX;MURATA | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 5 | C7-C14 | - | 8 | CGA3EANP02A103J080AC | TDK | 0.01UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 100V; TOL=5%; MODEL=MULTILAYER CERAMIC CHIP CAPACITOR; TC=NPO |  |
+| 6 | D1 | - | 1 | SMBJ36A-E3 | VISHAY GENERAL SEMICONDUCTOR | 36V | DIODE; TVS; SMB (DO-214AA); VRM=36V; IPP=10.3A |  |
+| 7 | DS1-DS8 | - | 8 | LGL29K-G2J1-24-Z | OSRAM | LGL29K-G2J1-24-Z | DIODE; LED; SMARTLED; GREEN; SMT; PIV=1.7V; IF=0.02A |  |
+| 8 | DS9 | - | 1 | LTST-C171GKT | LITE-ON ELECTRONICS INC. | LTST-C171GKT | DIODE; LED; STANDARD; GREEN; SMT (0805); PIV=5.0V; IF=0.12A; -55 DEGC TO +85 DEGC |  |
+| 9 | DS10-DS19 | - | 10 | LS L29K-G1J2-1-Z | OSRAM | LS L29K-G1J2-1-Z | DIODE; LED; SMART; RED; SMT (0603); PIV=1.8V; IF=0.02A; -40 DEGC TO +100 DEGC |  |
+| 10 | J1, J2 | - | 2 |  | 3267 POMONA ELECTRONICS | 3267 CONNECTOR; MALE; PANELMOUNT; STANDARD UNINSULATED BANANA JACK; STRAIGHT; 1PIN | 3267 CONNECTOR; MALE; PANELMOUNT; STANDARD UNINSULATED BANANA JACK; STRAIGHT; 1PIN |  |
+| 11 | J4, J7, J8 | - | 3 | PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC |  |
+| 12 | J5 | - | 1 | 68021-220HLF | AMPHENOL ICC | 68021-220HLF | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BERGSTIK II BREAKAWAY HEADER; RIGHT ANGLE; 20PINS; |  |
+| 13 | J6 | - | 1 | PBC08DAAN | SULLINS ELECTRONICS CORP. | PBC08DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 16PINS; -65 DEGC TO +125 DEGC |  |
+| 14 | J9, J10 | - | 2 | OSTTE080104 | ON-SHORE TECHNOLOGY INC. | OSTTE080104 | CONNECTOR; MALE; THROUGH HOLE; TERMINAL BLOCKS-WIRE TO BOARD; STRAIGHT; 8PINS |  |
+| 15 | R1, R5 | - | 2 | CRCW060310K0FK;ERJ-3EKF1002 | VISHAY DALE;PANASONIC | 10K | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 16 | R3, R4, R15, R17, R18 | - | 5 | CRCW06031K00FK;ERJ-3EKF1001 | VISHAY DALE;PANASONIC | 1K | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 17 | R6 | - | 1 | ERJ-3EKF28R0 | PANASONIC |  | 28 RESISTOR; 0603; 28 OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 18 | R11, R12, R14, R16 | - | 4 | CRCW06035K60FK | VISHAY DALE | 5.6K | RESISTOR, 0603, 5.6K OHM, 1%, 100PPM, 0.10W, THICK FILM |  |
+| 19 | R13 | - | 1 | CRCW060324K9FK;ERJ-3EKF2492 | VISHAY DALE;PANASONIC | 24.9K | RESISTOR; 0603; 24.9K OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 20 | SPACER1-SPACER4 | - | 4 |  | 9032 KEYSTONE | 9032 HOLE | MACHINE FABRICATED; ROUND-THRU SPACER; NO THREAD; M3.5; 5/8IN; NYLON |  |
+| 21 | SU2 | - | 1 | S1100-B;SX1100-B;STC02SYAN | KYCON;KYCON;SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |  |
+| 22 | TP1 | - | 1 |  | 5010 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |  |
+| 23 | TP2, TP7, TP12, TP21-TP23 | - | 6 |  | 5011 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 24 | TP4-TP6, TP8 | - | 4 |  | 5004 KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 25 | TP9-TP11 | - | 3 |  | 5005 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 26 | TP13-TP20 | - | 8 |  | 5013 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 27 | U1 | - | 1 | MAX14917AFM+ | MAXIM | MAX14917AFM+ | EVKIT PART - IC; SWTC; SPI CONTROLLED OCTAL HIGH-SIDE SWITCH; |  |
+| 28 | PCB | - | 1 | MAX14917 | MAXIM | PCB | PCB:MAX14917 | - |
+| 29 | SU3, SU5 | DNI | 2 | S1100-B;SX1100-B;STC02SYAN | KYCON;KYCON; SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |  |
+| 30 | R7-R10, R19-R22 | DNP | 0 | CRCW0603499KFK;ERJ-3EKF4993 | VISHAY DALE;PANASONIC | 499K | RESISTOR; 0603; 499K OHM; 1%; 100PPM; 0.1W; THICK FILM |  |
 
 Evaluates: MAX14917
 
@@ -242,9 +242,9 @@ MAX14917 EV Kit-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/20            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

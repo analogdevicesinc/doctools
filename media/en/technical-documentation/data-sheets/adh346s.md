@@ -21,9 +21,9 @@ MMIC Voltage-Variable Attenuator DC-20GHz Die
 
 ## 3.1 Die Dimensions
 
-| Die Size        | DieThickness    | Bond Pad and Backside Metalization   |
-|-----------------|-----------------|--------------------------------------|
-| 33 mil x 33 mil | 4 mil ± 0.5 mil | Au                                   |
+| Die Size | DieThickness | Bond Pad and Backside Metalization |
+| - | - | - |
+| 33 mil x 33 mil | 4 mil ± 0.5 mil | Au |
 
 ## 3.2 Die Picture
 
@@ -51,13 +51,13 @@ ADH346S
 
 ## ADH346S
 
-| 3.3   | Absolute Maximum Ratings 1/                                                                                               |
-|-------|---------------------------------------------------------------------------------------------------------------------------|
-|       | Control Voltage Range.....................................................................................+1 to -5 VDC    |
-|       | RF input power (RFIN)............................................................................................+18 dBm  |
-|       | Ambient Operating Temperature Range (T A )................................................-40  C to +85  C              |
-|       | Storage Temperature..................................................................................-65  C to +150  C  |
-|       | ESD Sensitivity (HBM)............................................................................................Class 1A |
+| 3.3 | Absolute Maximum Ratings 1/ |
+| - | - |
+|  | Control Voltage Range.....................................................................................+1 to -5 VDC |
+|  | RF input power (RFIN)............................................................................................+18 dBm |
+|  | Ambient Operating Temperature Range (T A )................................................-40  C to +85  C |
+|  | Storage Temperature..................................................................................-65  C to +150  C |
+|  | ESD Sensitivity (HBM)............................................................................................Class 1A |
 
 Absolute Maximum Ratings Notes:
 
@@ -71,12 +71,12 @@ In accordance with class-K version of MIL-PRF-38534, Appendix C, Table C-II, exc
 - (b) Mechanical Shock or Constant Acceleration not performed; die qualification is performed in an open carrier.
 - (c) Interim and post burn-in electrical tests will include static tests screened at +25  C only.
 
-| Table I - Dice Electrical Characteristics   | Table I - Dice Electrical Characteristics   | Table I - Dice Electrical Characteristics   | Table I - Dice Electrical Characteristics   | Table I - Dice Electrical Characteristics   | Table I - Dice Electrical Characteristics   |
-|---------------------------------------------|---------------------------------------------|---------------------------------------------|---------------------------------------------|---------------------------------------------|---------------------------------------------|
-| Parameter                                   | Symbol                                      | Conditions 1/, 2/, 3/ 50 ΩSystem            | Limit Min                                   | Limit Max                                   | Units                                       |
-| Insertion Loss                              | IL                                          | DC - 12 GHz 12 GHz - 20 GHz                 |                                             | 2.0 2.5                                     | dB                                          |
-| Attenuation Range                           | AR                                          | DC - 12 GHz 12 GHz - 20 GHz                 | 27 22                                       |                                             | dB                                          |
-| Return Loss                                 | RL                                          | DC - 12 GHz 12 GHz - 20 GHz                 | 6 10                                        |                                             | dB                                          |
+| Table I - Dice Electrical Characteristics | Table I - Dice Electrical Characteristics | Table I - Dice Electrical Characteristics | Table I - Dice Electrical Characteristics | Table I - Dice Electrical Characteristics | Table I - Dice Electrical Characteristics |
+| - | - | - | - | - | - |
+| Parameter | Symbol | Conditions 1/, 2/, 3/ 50 ΩSystem | Limit Min | Limit Max | Units |
+| Insertion Loss | IL | DC - 12 GHz 12 GHz - 20 GHz |  | 2.0 2.5 | dB |
+| Attenuation Range | AR | DC - 12 GHz 12 GHz - 20 GHz | 27 22 |  | dB |
+| Return Loss | RL | DC - 12 GHz 12 GHz - 20 GHz | 6 10 |  | dB |
 
 Table I Notes:
 
@@ -88,20 +88,20 @@ C
 
 ## ADH346S
 
-| Table II - Electrical Characteristics for Qual Samples                                                         | Table II - Electrical Characteristics for Qual Samples   | Table II - Electrical Characteristics for Qual Samples                                   | Table II - Electrical Characteristics for Qual Samples   | Table II - Electrical Characteristics for Qual Samples   | Table II - Electrical Characteristics for Qual Samples   | Table II - Electrical Characteristics for Qual Samples   |
-|----------------------------------------------------------------------------------------------------------------|----------------------------------------------------------|------------------------------------------------------------------------------------------|----------------------------------------------------------|----------------------------------------------------------|----------------------------------------------------------|----------------------------------------------------------|
-| Parameter                                                                                                      | Symbol                                                   | Conditions 1/, 2/, 3/, 4/, 5/ -40°C ≤ T A ≤ 85°C unless otherwise specified,50Ohm System | Sub- groups                                              | Min Limit                                                | MaxLimit                                                 | Units                                                    |
-| Insertion Loss                                                                                                 | IL                                                       | DC - 12.0 GHz                                                                            | 4,5,6                                                    |                                                          | 2.0                                                      | dB                                                       |
-| Insertion Loss                                                                                                 | IL                                                       | 12.0 - 20.0 GHz                                                                          | 4,5,6                                                    |                                                          | 2.5                                                      | dB                                                       |
-| Attenuation Range                                                                                              | AR                                                       | DC - 12.0 GHz                                                                            | 4,5,6                                                    | 27                                                       |                                                          | dB                                                       |
-| Attenuation Range                                                                                              | AR                                                       | 12.0 - 20.0 GHz                                                                          | 4,5,6                                                    | 22                                                       |                                                          | dB                                                       |
-| Return Loss                                                                                                    | RL                                                       | DC - 12.0 GHz                                                                            | 4,5,6                                                    | 6                                                        |                                                          | dB                                                       |
-| Return Loss                                                                                                    | RL                                                       | 12.0 - 20.0 GHz                                                                          | 4,5,6                                                    | 10                                                       |                                                          | dB                                                       |
-| Input Power for 0.25dB Compression (Min Attenuation)                                                           | IP0.25dB                                                 | 0.5 - 20.0 GHz                                                                           | 4,5,6                                                    | 7                                                        |                                                          | dBm                                                      |
-| Input Third Order Intercept Point (Min Attenuation) Two-Tone Input Power -8dBm each tone, 1MHz tone separation | IIP3                                                     | DC - 12.0 GHz                                                                            | 4                                                        | 20                                                       |                                                          | dBm                                                      |
-| Input Third Order Intercept Point (Min Attenuation) Two-Tone Input Power -8dBm each tone, 1MHz tone separation | IIP3                                                     | DC - 12.0 GHz                                                                            | 5,6                                                      | 17                                                       |                                                          | dBm                                                      |
-| Input Third Order Intercept Point (Min Attenuation) Two-Tone Input Power -8dBm each tone, 1MHz tone separation | IIP3                                                     | 12.0 - 20.0 GHz                                                                          | 4                                                        | 16                                                       |                                                          | dBm                                                      |
-| Input Third Order Intercept Point (Min Attenuation) Two-Tone Input Power -8dBm each tone, 1MHz tone separation | IIP3                                                     | DC - 12.0 GHz                                                                            | 5,6                                                      | 13                                                       |                                                          | dBm                                                      |
+| Table II - Electrical Characteristics for Qual Samples | Table II - Electrical Characteristics for Qual Samples | Table II - Electrical Characteristics for Qual Samples | Table II - Electrical Characteristics for Qual Samples | Table II - Electrical Characteristics for Qual Samples | Table II - Electrical Characteristics for Qual Samples | Table II - Electrical Characteristics for Qual Samples |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions 1/, 2/, 3/, 4/, 5/ -40°C ≤ T A ≤ 85°C unless otherwise specified,50Ohm System | Sub- groups | Min Limit | MaxLimit | Units |
+| Insertion Loss | IL | DC - 12.0 GHz | 4,5,6 |  | 2.0 | dB |
+| Insertion Loss | IL | 12.0 - 20.0 GHz | 4,5,6 |  | 2.5 | dB |
+| Attenuation Range | AR | DC - 12.0 GHz | 4,5,6 | 27 |  | dB |
+| Attenuation Range | AR | 12.0 - 20.0 GHz | 4,5,6 | 22 |  | dB |
+| Return Loss | RL | DC - 12.0 GHz | 4,5,6 | 6 |  | dB |
+| Return Loss | RL | 12.0 - 20.0 GHz | 4,5,6 | 10 |  | dB |
+| Input Power for 0.25dB Compression (Min Attenuation) | IP0.25dB | 0.5 - 20.0 GHz | 4,5,6 | 7 |  | dBm |
+| Input Third Order Intercept Point (Min Attenuation) Two-Tone Input Power -8dBm each tone, 1MHz tone separation | IIP3 | DC - 12.0 GHz | 4 | 20 |  | dBm |
+| Input Third Order Intercept Point (Min Attenuation) Two-Tone Input Power -8dBm each tone, 1MHz tone separation | IIP3 | DC - 12.0 GHz | 5,6 | 17 |  | dBm |
+| Input Third Order Intercept Point (Min Attenuation) Two-Tone Input Power -8dBm each tone, 1MHz tone separation | IIP3 | 12.0 - 20.0 GHz | 4 | 16 |  | dBm |
+| Input Third Order Intercept Point (Min Attenuation) Two-Tone Input Power -8dBm each tone, 1MHz tone separation | IIP3 | DC - 12.0 GHz | 5,6 | 13 |  | dBm |
 
 Table II Notes:
 
@@ -111,11 +111,11 @@ Table II Notes:
 - 4/ S-par data to be tabulated at 50 MHz, 1 GHz, 3 GHz, 6 GHz, 12 GHz, 16 GHz, and 20 GHz. Pin = -25 dBm
 - 5/ P0.25dB and IP3 shall be measured at 0.5 GHz, 3 GHz, 6 GHz, 12 GHz, and 20 GHz at Min Attenuation only
 
-| Table III - Endpoint and Delta Limits (+25°C) (Product is tested in accordance with Table II with the following exceptions)   | Table III - Endpoint and Delta Limits (+25°C) (Product is tested in accordance with Table II with the following exceptions)   | Table III - Endpoint and Delta Limits (+25°C) (Product is tested in accordance with Table II with the following exceptions)   | Table III - Endpoint and Delta Limits (+25°C) (Product is tested in accordance with Table II with the following exceptions)   | Table III - Endpoint and Delta Limits (+25°C) (Product is tested in accordance with Table II with the following exceptions)   | Table III - Endpoint and Delta Limits (+25°C) (Product is tested in accordance with Table II with the following exceptions)   | Table III - Endpoint and Delta Limits (+25°C) (Product is tested in accordance with Table II with the following exceptions)   |
-|-------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
-| Parameter                                                                                                                     | Symbol                                                                                                                        | Sub- groups                                                                                                                   | End-point                                                                                                                     | End-point                                                                                                                     | Delta                                                                                                                         | Units                                                                                                                         |
-| Parameter                                                                                                                     | Symbol                                                                                                                        | Sub- groups                                                                                                                   |                                                                                                                               | Max                                                                                                                           | Delta                                                                                                                         | Units                                                                                                                         |
-| Insertion Loss                                                                                                                | IL                                                                                                                            | 4                                                                                                                             |                                                                                                                               | 2.5                                                                                                                           | ±1.0                                                                                                                          | dB                                                                                                                            |
+| Table III - Endpoint and Delta Limits (+25°C) (Product is tested in accordance with Table II with the following exceptions) | Table III - Endpoint and Delta Limits (+25°C) (Product is tested in accordance with Table II with the following exceptions) | Table III - Endpoint and Delta Limits (+25°C) (Product is tested in accordance with Table II with the following exceptions) | Table III - Endpoint and Delta Limits (+25°C) (Product is tested in accordance with Table II with the following exceptions) | Table III - Endpoint and Delta Limits (+25°C) (Product is tested in accordance with Table II with the following exceptions) | Table III - Endpoint and Delta Limits (+25°C) (Product is tested in accordance with Table II with the following exceptions) | Table III - Endpoint and Delta Limits (+25°C) (Product is tested in accordance with Table II with the following exceptions) |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Sub- groups | End-point | End-point | Delta | Units |
+| Parameter | Symbol | Sub- groups |  | Max | Delta | Units |
+| Insertion Loss | IL | 4 |  | 2.5 | ±1.0 | dB |
 
 Table III Notes:
 
@@ -145,10 +145,10 @@ Table III Notes:
 -  No connection required for unlabeled bond pads
 * Blocking capacitors required if RF line potential is not equal to 0V
 
-| Rev   | Description of Change                                                                 | Date             |
-|-------|---------------------------------------------------------------------------------------|------------------|
-| A     | Initiate                                                                              | 27-October-2015  |
-| B     | Added Clarification to sections 3.2, 5.0 and Table II                                 | 11-December-2015 |
-| C     | Added note to clarify test temperatures for interim and post burn-in electrical tests | 5-June-2019      |
+| Rev | Description of Change | Date |
+| - | - | - |
+| A | Initiate | 27-October-2015 |
+| B | Added Clarification to sections 3.2, 5.0 and Table II | 11-December-2015 |
+| C | Added note to clarify test temperatures for interim and post burn-in electrical tests | 5-June-2019 |
 
 <!-- image -->

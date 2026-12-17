@@ -13,9 +13,9 @@ The MAX17021 includes latched output undervoltagefault  protection,  overvoltage
 
 This fully assembled and tested circuit board provides a digitally adjustable 0 to 1.5000V output voltage (7-bit on-board DAC) from a 7V to 24V battery input range. Each phase is designed for a 20A thermal design current, and delivers up to 30A peak output current for a total  of  60A.  The  EV  kit  operates  at  300kHz  switching frequency (per phase) and has superior line- and loadtransient response.
 
-| DESIGNATION                                                                               |   QTY | DESCRIPTION   |
-|-------------------------------------------------------------------------------------------|-------|---------------|
-| CLKEN , DPRSLPVR, GND_SENSE, PGDIN, PHASEGD, PSI , PWRGD, V3P3, VOUT_SENSE, VRHOT , VR_ON |    11 | Test points   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| CLKEN , DPRSLPVR, GND_SENSE, PGDIN, PHASEGD, PSI , PWRGD, V3P3, VOUT_SENSE, VRHOT , VR_ON | 11 | Test points |
 
 Quick-PWM is a trademark of Maxim Integrated Products, Inc.
 
@@ -42,57 +42,57 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17021EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                             |
-|---------------|-------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
-| C1-C4         |     4 | 10µF ±20%, 25V X5R ceramic capacitors (1210) Murata GRM32DR61E106KA12L TDK C3225X7R1E106M AVX 12103D106M Taiyo Yuden TMK325BJ106MM KEMET C1210C106M3RAC |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 10µF ±20%, 25V X5R ceramic capacitors (1210) Murata GRM32DR61E106KA12L TDK C3225X7R1E106M AVX 12103D106M Taiyo Yuden TMK325BJ106MM KEMET C1210C106M3RAC |
 
 ## MAX17021 Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                                                                        |
-|--------------------------|-------|--------------------------------------------------------------------------------------------------------------------|
-| L1, L2                   |     2 | 0.36µH, 36A, 0.82m power inductors Panasonic ETQP4LR36ZFJ NEC TOKIN MPC1055LR36 TOKO FDUE1040D-R36M                |
-| N1, N2                   |     2 | n-channel MOSFETs (PowerPAK 8 SO) Fairchild FDS6298 (8 SO) Vishay (Siliconix) SI4386DY                             |
-| N3-N6                    |     4 | n-channel MOSFETs (PowerPAK 8 SO) Fairchild FDS8670 (8 SO) Vishay (Siliconix) SI4626ADY                            |
-| N7                       |     0 | Not installed, n-channel MOSFET (D-PAK)                                                                            |
-| N8, N9                   |     0 | Not installed, n-channel MOSFETs (PowerPAK 8 SO)                                                                   |
-| R1, R15, R16, R43, R44   |     5 | 10 ±5% resistors (0603)                                                                                            |
-| R2                       |     1 | 59k ±1% resistor (0603)                                                                                            |
-| R3                       |     1 | 12.1k ±1% resistor (0603)                                                                                          |
-| R4                       |     1 | 200k ±1% resistor (0603)                                                                                           |
-| R5, R6                   |     2 | 0 resistors (0603)                                                                                                 |
-| R7, R11                  |     2 | 1.21k ±1% resistors (0603)                                                                                         |
-| R8, R12                  |     2 | 1.50k ±1% resistors (0603)                                                                                         |
-| R9, R13                  |     2 | 20k ±1% resistors (0603)                                                                                           |
-| R10, R14                 |     2 | 10k ±1% NTC thermistors, ß = 3380 (0603) Murata NCP18XH103F03RB TDK NTCG163JH103F                                  |
-| R17                      |     1 | 4.32k ±1% resistor (0603)                                                                                          |
-| R18, R24, R33, R34, R35, |     0 | Not installed, resistors (0603) R18, R24, and R33 are open; R34 and R35 are short (PC trace)                       |
-| R19                      |     1 | 51 ±5% resistor (0603)                                                                                             |
-| R20                      |     0 | Not installed, 1W resistor (2512)                                                                                  |
-| R21, R22, R23, R30       |     4 | 1k ±5% resistors (0603)                                                                                            |
-| R25                      |     1 | 13k ±1% resistor (0603)                                                                                            |
-| R26                      |     1 | 100k ±5% NTC thermistor, ß = 4250 (0603) Murata NCP18WF104J03RB TDK NTCG163JF104J (0402) or Panasonic ERT-J1VR104J |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1, L2 | 2 | 0.36µH, 36A, 0.82m power inductors Panasonic ETQP4LR36ZFJ NEC TOKIN MPC1055LR36 TOKO FDUE1040D-R36M |
+| N1, N2 | 2 | n-channel MOSFETs (PowerPAK 8 SO) Fairchild FDS6298 (8 SO) Vishay (Siliconix) SI4386DY |
+| N3-N6 | 4 | n-channel MOSFETs (PowerPAK 8 SO) Fairchild FDS8670 (8 SO) Vishay (Siliconix) SI4626ADY |
+| N7 | 0 | Not installed, n-channel MOSFET (D-PAK) |
+| N8, N9 | 0 | Not installed, n-channel MOSFETs (PowerPAK 8 SO) |
+| R1, R15, R16, R43, R44 | 5 | 10 ±5% resistors (0603) |
+| R2 | 1 | 59k ±1% resistor (0603) |
+| R3 | 1 | 12.1k ±1% resistor (0603) |
+| R4 | 1 | 200k ±1% resistor (0603) |
+| R5, R6 | 2 | 0 resistors (0603) |
+| R7, R11 | 2 | 1.21k ±1% resistors (0603) |
+| R8, R12 | 2 | 1.50k ±1% resistors (0603) |
+| R9, R13 | 2 | 20k ±1% resistors (0603) |
+| R10, R14 | 2 | 10k ±1% NTC thermistors, ß = 3380 (0603) Murata NCP18XH103F03RB TDK NTCG163JH103F |
+| R17 | 1 | 4.32k ±1% resistor (0603) |
+| R18, R24, R33, R34, R35, | 0 | Not installed, resistors (0603) R18, R24, and R33 are open; R34 and R35 are short (PC trace) |
+| R19 | 1 | 51 ±5% resistor (0603) |
+| R20 | 0 | Not installed, 1W resistor (2512) |
+| R21, R22, R23, R30 | 4 | 1k ±5% resistors (0603) |
+| R25 | 1 | 13k ±1% resistor (0603) |
+| R26 | 1 | 100k ±5% NTC thermistor, ß = 4250 (0603) Murata NCP18WF104J03RB TDK NTCG163JF104J (0402) or Panasonic ERT-J1VR104J |
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                                                                                        |
-|-------------------|-------|------------------------------------------------------------------------------------------------------------------------------------|
-| C5-C8             |     4 | 330µF, 2V, 4.5m low-ESR polymer capacitors (D case) Panasonic EEFSX0D331E4 or NEC TOKIN PSGV0E337M4.5 KEMET T520V337M2R5ATE4R5     |
-| C9                |     0 | Not installed, ceramic capacitor (0805)                                                                                            |
-| C10, C11          |     2 | 1µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K Taiyo Yuden EMK107BJ683MA Murata GRM188R61C105K                     |
-| C12, C20-C27      |     0 | Not installed, ceramic capacitors (0603) C12, C20-C26 are open; C27 is short (PC trace)                                            |
-| C13-C16, C28, C29 |     6 | 0.22µF ±20%, 10V X7R ceramic capacitors (0603) Murata GRM188R71A224K Taiyo Yuden LMK107BJ224MA TDK C1608X7R1C224M AVX 06033D224KAT |
-| C17, C18, C19     |     3 | 1000pF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H102K or Murata GRM188R71H102K or equivalent                           |
-| C30-C39, C62-C65  |    14 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M or Taiyo Yuden AMK212BJ106MG AVX 08056D106MAT                     |
-| C40-C49           |    10 | 22µF, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J226MT Taiyo Yuden JMK212BJ226MG                                             |
-| D1, D2            |     2 | 3A, 30V Schottky diodes Nihon EC31QS03L Central Semi CMSH3-40M                                                                     |
-| D3-D6             |     4 | LEDs, green clear SMD (0805) LITE-ON Electronics LTST-C170GKT Digi-Key 160-1179-1-ND                                               |
-| JU1               |     0 | Not installed, 3-pin header                                                                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C5-C8 | 4 | 330µF, 2V, 4.5m low-ESR polymer capacitors (D case) Panasonic EEFSX0D331E4 or NEC TOKIN PSGV0E337M4.5 KEMET T520V337M2R5ATE4R5 |
+| C9 | 0 | Not installed, ceramic capacitor (0805) |
+| C10, C11 | 2 | 1µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K Taiyo Yuden EMK107BJ683MA Murata GRM188R61C105K |
+| C12, C20-C27 | 0 | Not installed, ceramic capacitors (0603) C12, C20-C26 are open; C27 is short (PC trace) |
+| C13-C16, C28, C29 | 6 | 0.22µF ±20%, 10V X7R ceramic capacitors (0603) Murata GRM188R71A224K Taiyo Yuden LMK107BJ224MA TDK C1608X7R1C224M AVX 06033D224KAT |
+| C17, C18, C19 | 3 | 1000pF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H102K or Murata GRM188R71H102K or equivalent |
+| C30-C39, C62-C65 | 14 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M or Taiyo Yuden AMK212BJ106MG AVX 08056D106MAT |
+| C40-C49 | 10 | 22µF, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J226MT Taiyo Yuden JMK212BJ226MG |
+| D1, D2 | 2 | 3A, 30V Schottky diodes Nihon EC31QS03L Central Semi CMSH3-40M |
+| D3-D6 | 4 | LEDs, green clear SMD (0805) LITE-ON Electronics LTST-C170GKT Digi-Key 160-1179-1-ND |
+| JU1 | 0 | Not installed, 3-pin header |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -109,18 +109,18 @@ Features
 
 *EP = Exposed pad.
 
-| DESIGNATION                      |   QTY | DESCRIPTION                       |
-|----------------------------------|-------|-----------------------------------|
-| R27, R28, R29, R31, R32, R36-R42 |    12 | 100k ±5% resistors (0603)         |
-| R45, R46                         |     2 | 2 ±5% resistors (0603)            |
-| SW1                              |     1 | 7-position low-profile DIP switch |
-| SW2                              |     1 | 5-position low-profile DIP switch |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R27, R28, R29, R31, R32, R36-R42 | 12 | 100k ±5% resistors (0603) |
+| R45, R46 | 2 | 2 ±5% resistors (0603) |
+| SW1 | 1 | 7-position low-profile DIP switch |
+| SW2 | 1 | 5-position low-profile DIP switch |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|
-| U1            |     1 | Dual-phase, Quick-PWM VID controller (40 TQFN-EP*) Maxim MAX17021GTL+ |
-| U2            |     1 | CPU socket MPGA479                                                    |
-| -             |     1 | PCB: MAX17021 Evaluation Kit+                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | Dual-phase, Quick-PWM VID controller (40 TQFN-EP*) Maxim MAX17021GTL+ |
+| U2 | 1 | CPU socket MPGA479 |
+| - | 1 | PCB: MAX17021 Evaluation Kit+ |
 
 ## Procedure
 
@@ -133,21 +133,21 @@ The MAX17021 EV kit is fully assembled and tested. Follow the steps below to ver
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corporation                        | 843-946-0238 | www.avxcorp.com             |
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
-| Digi-Key Corp.                         | 800-344-4539 | www.digikey.com             |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| KEMET Corp.                            | 864-963-6300 | www.kemet.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Digi-Key Corp. | 800-344-4539 | www.digikey.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| NEC TOKIN America, Inc.                | 408-324-1790 | www.nec-tokinamerica.com    |
-| Nihon Inter Electronics Corp.          | 847-843-7500 | www.niec.co.jp              |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| TOKO America, Inc.                     | 847-297-0070 | www.tokoam.com              |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| NEC TOKIN America, Inc. | 408-324-1790 | www.nec-tokinamerica.com |
+| Nihon Inter Electronics Corp. | 847-843-7500 | www.niec.co.jp |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX17021 when contacting these component suppliers.
 
@@ -175,17 +175,17 @@ The MAX17021 has an internal digital-to-analog converter (DAC) that programs the
 
 Table 1. MAX17021 Operating Mode Truth Table
 
-| INPUTS           | INPUTS            | INPUTS              | INPUTS         | PHASE OPERATION*                               |                                                                                                                                                                                                                                                                                                                                                                              |
-|------------------|-------------------|---------------------|----------------|------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| SHDN SW2 (1, 10) | DPRSTP SW2 (5, 6) | DPRSLPVR SW2 (2, 9) | PSI SW2 (3, 8) | PHASE OPERATION*                               | OPERATING MODE                                                                                                                                                                                                                                                                                                                                                               |
-| GND              | X                 | X                   | X              | Disabled                                       | Low-Power Shutdown Mode. DL1 and DL2 are forced low and the controller is disabled. The supply current drops to 1µA (max).                                                                                                                                                                                                                                                   |
-| Rising           | X                 | X                   | X              | Multiphase Pulse Skipping 1/8 R TIME Slew Rate | Startup/Boot. When SHDN is pulled high, the MAX17021 begins the startup sequence. The controller enables the PWM controller and ramps the output voltage up to the boot voltage.                                                                                                                                                                                             |
-| High             | High              | Low                 | High           | Multiphase Forced-PWM Normal R TIME Slew Rate  | Full Power. The no-load output voltage is determined by the selected VID DAC code (D0-D6, Table 2).                                                                                                                                                                                                                                                                          |
-| High             | High              | Low                 | Low            | 1-Phase Forced-PWM Normal R TIME Slew Rate     | Intermediate Power. The no-load output voltage is determined by the selected VID DAC code (D0-D6, Table 2). When PSI is pulled low, the MAX17021 immediately disables phase 2. DH2 and DL2 are pulled low.                                                                                                                                                                   |
-| High             | Low               | High                | X              | 1-Phase Pulse Skipping Normal R TIME Slew Rate | Deeper Sleep Mode. The no-load output voltage is determined by the selected VID DAC code (D0-D6, Table 2). When DPRSLPVR is pulled high, the MAX17021 immediately enters 1-phase pulse-skipping operation allowing automatic PWM/PFM switchover under light loads. The PWRGD and CLKEN upper thresholds are blanked during downward transitions. DH2 and DL2 are pulled low. |
-| High             | High              | High                | X              | 1-Phase Pulse Skipping 1/4 R TIME Slew Rate    | Deeper Sleep Slow Exit Mode. The no-load output voltage is determined by the selected VID DAC code (D0-D6, Table 2). When DPRSTP is pulled high while DPRSLPVR is already high, the MAX17021 remains in one-phase pulse-skipping operation, allowing automatic PWM/PFM switchover under light loads, but reduces its slew rate to 1/4 of normal.                             |
-| Falling          | X                 | X                   | X              | Multiphase Forced-PWM 1/8 R TIME Slew Rate     | Shutdown. When SHDN is pulled low, the MAX17021 immediately pulls PWRGD and PHASEGD low, CLKEN becomes high impedance, all enabled phases are activated, and the output voltage is ramped down to ground. Once the output reaches 0V, the controller enters the low-power shutdown state.                                                                                    |
-| High             | X                 | X                   | X              | Disabled                                       | Fault Mode. The fault latch has been set by the MAX17021 UVP or thermal-shutdown protection, or by the OVP protection. The controller remains in fault mode until V CC power is cycled or SHDN toggled.                                                                                                                                                                      |
+| INPUTS | INPUTS | INPUTS | INPUTS | PHASE OPERATION* |  |
+| - | - | - | - | - | - |
+| SHDN SW2 (1, 10) | DPRSTP SW2 (5, 6) | DPRSLPVR SW2 (2, 9) | PSI SW2 (3, 8) | PHASE OPERATION* | OPERATING MODE |
+| GND | X | X | X | Disabled | Low-Power Shutdown Mode. DL1 and DL2 are forced low and the controller is disabled. The supply current drops to 1µA (max). |
+| Rising | X | X | X | Multiphase Pulse Skipping 1/8 R TIME Slew Rate | Startup/Boot. When SHDN is pulled high, the MAX17021 begins the startup sequence. The controller enables the PWM controller and ramps the output voltage up to the boot voltage. |
+| High | High | Low | High | Multiphase Forced-PWM Normal R TIME Slew Rate | Full Power. The no-load output voltage is determined by the selected VID DAC code (D0-D6, Table 2). |
+| High | High | Low | Low | 1-Phase Forced-PWM Normal R TIME Slew Rate | Intermediate Power. The no-load output voltage is determined by the selected VID DAC code (D0-D6, Table 2). When PSI is pulled low, the MAX17021 immediately disables phase 2. DH2 and DL2 are pulled low. |
+| High | Low | High | X | 1-Phase Pulse Skipping Normal R TIME Slew Rate | Deeper Sleep Mode. The no-load output voltage is determined by the selected VID DAC code (D0-D6, Table 2). When DPRSLPVR is pulled high, the MAX17021 immediately enters 1-phase pulse-skipping operation allowing automatic PWM/PFM switchover under light loads. The PWRGD and CLKEN upper thresholds are blanked during downward transitions. DH2 and DL2 are pulled low. |
+| High | High | High | X | 1-Phase Pulse Skipping 1/4 R TIME Slew Rate | Deeper Sleep Slow Exit Mode. The no-load output voltage is determined by the selected VID DAC code (D0-D6, Table 2). When DPRSTP is pulled high while DPRSLPVR is already high, the MAX17021 remains in one-phase pulse-skipping operation, allowing automatic PWM/PFM switchover under light loads, but reduces its slew rate to 1/4 of normal. |
+| Falling | X | X | X | Multiphase Forced-PWM 1/8 R TIME Slew Rate | Shutdown. When SHDN is pulled low, the MAX17021 immediately pulls PWRGD and PHASEGD low, CLKEN becomes high impedance, all enabled phases are activated, and the output voltage is ramped down to ground. Once the output reaches 0V, the controller enters the low-power shutdown state. |
+| High | X | X | X | Disabled | Fault Mode. The fault latch has been set by the MAX17021 UVP or thermal-shutdown protection, or by the OVP protection. The controller remains in fault mode until V CC power is cycled or SHDN toggled. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -195,47 +195,47 @@ Table 1. MAX17021 Operating Mode Truth Table
 
 ## Table 2. MAX17021 IMVP-6.5+ Output-Voltage VID DAC Codes
 
-| D6   | D5   | D4   | D3   | D2   | D1   | D0   | OUTPUT VOLTAGE (V)   | D6   | D5   | D4   | D3 D2   |     | D1   | D0   | OUTPUT VOLTAGE (V)   |
-|------|------|------|------|------|------|------|----------------------|------|------|------|---------|-----|------|------|----------------------|
-| 0    | 0    | 0    | 0    | 0    | 0    | 0    | 1.5000               | 1    | 0    | 0    | 0       | 0   | 0    | 0    | 0.7000               |
-| 0    | 0    | 0    | 0    | 0    | 0    | 1    | 1.4875               | 1    | 0    | 0    | 0       | 0   | 0    | 1    | 0.6875               |
-| 0    | 0    | 0    | 0    | 0    | 1    | 0    | 1.4750               | 1    | 0    | 0    | 0       | 0   | 1    | 0    | 0.6750               |
-| 0    | 0    | 0    | 0    | 0    | 1    | 1    | 1.4625               | 1    | 0    | 0    | 0       | 0   | 1    | 1    | 0.6625               |
-| 0    | 0    | 0    | 0    | 1    | 0    | 0    | 1.4500               | 1    | 0    | 0    | 0       | 1   | 0    | 0    | 0.6500               |
-| 0    | 0    | 0    | 0    | 1    | 0    | 1    | 1.4375               | 1    | 0    | 0    | 0       | 1   | 0    | 1    | 0.6375               |
-| 0    | 0    | 0    | 0    | 1    | 1    | 0    | 1.4250               | 1    | 0    | 0    | 0       | 1   | 1    | 0    | 0.6250               |
-| 0    | 0    | 0    | 0    | 1    | 1    | 1    | 1.4125               | 1    | 0    | 0    | 0       | 1   | 1    | 1    | 0.6125               |
-| 0    | 0    | 0    | 1    | 0    | 0    | 0    | 1.4000               | 1    | 0    | 0    | 1       | 0   | 0    | 0    | 0.6000               |
-| 0    | 0    | 0    | 1    | 0    | 0    | 1    | 1.3875               | 1    | 0    | 0    | 1       | 0   | 0    | 1    | 0.5875               |
-| 0    | 0    | 0    | 1    | 0    | 1    | 0    | 1.3750               | 1    | 0    | 0    | 1       | 0   | 1    | 0    | 0.5750               |
-| 0    | 0    | 0    | 1    | 0    | 1    | 1    | 1.3625               | 1    | 0    | 0    | 1       | 0   | 1    | 1    | 0.5625               |
-| 0    | 0    | 0    | 1    | 1    | 0    | 0    | 1.3500               | 1    | 0    | 0    | 1       | 1   | 0    | 0    | 0.5500               |
-| 0    | 0    | 0    | 1    | 1    | 0    | 1    | 1.3375               | 1    | 0    | 0    | 1       | 1   | 0    | 1    | 0.5375               |
-| 0    | 0    | 0    | 1    | 1    | 1    | 0    | 1.3250               | 1    | 0    | 0    | 1       | 1   | 1    | 0    | 0.5250               |
-| 0    | 0    | 0    | 1    | 1    | 1    | 1    | 1.3125               | 1    | 0    | 0    | 1       | 1   | 1    | 1    | 0.5125               |
-| 0    | 0    | 1    | 0    | 0    | 0    | 0    | 1.3000               | 1    | 0    | 1    | 0       | 0   | 0    | 0    | 0.5000               |
-| 0    | 0    | 1    | 0    | 0    | 0    | 1    | 1.2875               | 1    | 0    | 1    | 0       | 0   | 0    | 1    | 0.4875               |
-| 0 0  | 0 0  | 1 1  | 0    | 0    | 1 1  | 0 1  | 1.2750               | 1 1  | 0 0  | 1 1  | 0 0     | 0 0 | 1 1  | 0 1  | 0.4750 0.4625        |
-| 0    | 0    | 1    | 0 0  | 0 1  | 0    | 0    | 1.2625 1.2500        | 1    | 0    | 1    | 0       | 1   | 0    | 0    | 0.4500               |
-| 0    | 0    | 1    |      |      |      |      | 1.2375               |      | 0    | 1    |         | 1   | 0    | 1    | 0.4375               |
-| 0    | 0    | 1    | 0 0  | 1 1  | 0 1  | 1 0  | 1.2250               | 1 1  | 0    | 1    | 0 0     | 1   | 1    | 0    |                      |
-| 0    | 0    | 1    | 0    | 1    | 1    | 1    | 1.2125               | 1    | 0    | 1 1  | 0 1     | 1   | 1 0  | 1    | 0.4250 0.4125        |
-| 0 0  | 0    | 1 1  | 1    | 0    | 0    | 0    | 1.2000               | 1    | 0    |      |         | 0   |      | 0    | 0.4000               |
-|      | 0    |      | 1    | 0    | 0    | 1    | 1.1875               | 1    | 0    | 1    | 1       | 0   | 0    | 1    | 0.3875               |
-| 0    | 0    | 1    | 1    | 0    | 1    | 0    | 1.1750               | 1    | 0    | 1    | 1       | 0   | 1    | 0    | 0.3750               |
-| 0    | 0    | 1    | 1    | 0    | 1    | 1    | 1.1625               | 1    | 0    | 1    | 1       | 0   | 1    | 1    | 0.3625               |
-| 0    | 0    | 1    | 1    | 1    | 0    | 0    | 1.1500               | 1    | 0    | 1    | 1       | 1   | 0    | 0    | 0.3500               |
-| 0    | 0    | 1    | 1    | 1    | 0    | 1    | 1.1375               | 1    | 0    | 1    | 1       | 1   | 0    | 1    | 0.3375               |
-| 0    | 0    | 1    | 1    | 1    | 1    | 0    | 1.1250               | 1    | 0    | 1    | 1       | 1   | 1    | 0    | 0.3250               |
-| 0    | 0    | 1    | 1    | 1    | 1    | 1    | 1.1125               | 1    | 0    | 1    | 1       | 1   | 1    | 1    | 0.3125               |
-| 0    | 1    | 0    | 0    | 0    | 0    | 0    | 1.1000               | 1    | 1    | 0    | 0       | 0   | 0    | 0    | 0.3000               |
-|      |      |      |      | 0    | 0    |      | 1.0875               |      |      | 0    | 0       | 0   | 0    |      |                      |
-| 0 0  | 1 1  | 0 0  | 0 0  | 0    | 1    | 1 0  | 1.0750               | 1 1  | 1 1  | 0    | 0       | 0   | 1    | 1 0  | 0.2875 0.2750        |
-| 0    |      | 0    | 0    | 0    | 1    | 1    | 1.0625               | 1    | 1    | 0    | 0       | 0   | 1    | 1    | 0.2625               |
-|      | 1    |      |      |      |      |      |                      |      |      |      | 0       | 1   |      | 0    |                      |
-| 0 0  | 1 1  | 0 0  | 0 0  | 1 1  | 0 0  | 0 1  | 1.0500 1.0375        | 1 1  | 1 1  | 0 0  | 0       | 1   | 0 0  | 1    | 0.2500 0.2375        |
-| 0    | 1    | 0    | 0    | 1    | 1    | 0    | 1.0250               | 1    | 1    | 0    | 0       | 1   | 1    | 0    | 0.2250               |
-| 0    | 1    | 0    | 0    | 1    | 1    | 1    | 1.0125               | 1    | 1    | 0    | 0       | 1   | 1    | 1    | 0.2125               |
+| D6 | D5 | D4 | D3 | D2 | D1 | D0 | OUTPUT VOLTAGE (V) | D6 | D5 | D4 | D3 D2 |  | D1 | D0 | OUTPUT VOLTAGE (V) |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1.5000 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0.7000 |
+| 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1.4875 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 0.6875 |
+| 0 | 0 | 0 | 0 | 0 | 1 | 0 | 1.4750 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0.6750 |
+| 0 | 0 | 0 | 0 | 0 | 1 | 1 | 1.4625 | 1 | 0 | 0 | 0 | 0 | 1 | 1 | 0.6625 |
+| 0 | 0 | 0 | 0 | 1 | 0 | 0 | 1.4500 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0.6500 |
+| 0 | 0 | 0 | 0 | 1 | 0 | 1 | 1.4375 | 1 | 0 | 0 | 0 | 1 | 0 | 1 | 0.6375 |
+| 0 | 0 | 0 | 0 | 1 | 1 | 0 | 1.4250 | 1 | 0 | 0 | 0 | 1 | 1 | 0 | 0.6250 |
+| 0 | 0 | 0 | 0 | 1 | 1 | 1 | 1.4125 | 1 | 0 | 0 | 0 | 1 | 1 | 1 | 0.6125 |
+| 0 | 0 | 0 | 1 | 0 | 0 | 0 | 1.4000 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0.6000 |
+| 0 | 0 | 0 | 1 | 0 | 0 | 1 | 1.3875 | 1 | 0 | 0 | 1 | 0 | 0 | 1 | 0.5875 |
+| 0 | 0 | 0 | 1 | 0 | 1 | 0 | 1.3750 | 1 | 0 | 0 | 1 | 0 | 1 | 0 | 0.5750 |
+| 0 | 0 | 0 | 1 | 0 | 1 | 1 | 1.3625 | 1 | 0 | 0 | 1 | 0 | 1 | 1 | 0.5625 |
+| 0 | 0 | 0 | 1 | 1 | 0 | 0 | 1.3500 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0.5500 |
+| 0 | 0 | 0 | 1 | 1 | 0 | 1 | 1.3375 | 1 | 0 | 0 | 1 | 1 | 0 | 1 | 0.5375 |
+| 0 | 0 | 0 | 1 | 1 | 1 | 0 | 1.3250 | 1 | 0 | 0 | 1 | 1 | 1 | 0 | 0.5250 |
+| 0 | 0 | 0 | 1 | 1 | 1 | 1 | 1.3125 | 1 | 0 | 0 | 1 | 1 | 1 | 1 | 0.5125 |
+| 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1.3000 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0.5000 |
+| 0 | 0 | 1 | 0 | 0 | 0 | 1 | 1.2875 | 1 | 0 | 1 | 0 | 0 | 0 | 1 | 0.4875 |
+| 0 0 | 0 0 | 1 1 | 0 | 0 | 1 1 | 0 1 | 1.2750 | 1 1 | 0 0 | 1 1 | 0 0 | 0 0 | 1 1 | 0 1 | 0.4750 0.4625 |
+| 0 | 0 | 1 | 0 0 | 0 1 | 0 | 0 | 1.2625 1.2500 | 1 | 0 | 1 | 0 | 1 | 0 | 0 | 0.4500 |
+| 0 | 0 | 1 |  |  |  |  | 1.2375 |  | 0 | 1 |  | 1 | 0 | 1 | 0.4375 |
+| 0 | 0 | 1 | 0 0 | 1 1 | 0 1 | 1 0 | 1.2250 | 1 1 | 0 | 1 | 0 0 | 1 | 1 | 0 |  |
+| 0 | 0 | 1 | 0 | 1 | 1 | 1 | 1.2125 | 1 | 0 | 1 1 | 0 1 | 1 | 1 0 | 1 | 0.4250 0.4125 |
+| 0 0 | 0 | 1 1 | 1 | 0 | 0 | 0 | 1.2000 | 1 | 0 |  |  | 0 |  | 0 | 0.4000 |
+|  | 0 |  | 1 | 0 | 0 | 1 | 1.1875 | 1 | 0 | 1 | 1 | 0 | 0 | 1 | 0.3875 |
+| 0 | 0 | 1 | 1 | 0 | 1 | 0 | 1.1750 | 1 | 0 | 1 | 1 | 0 | 1 | 0 | 0.3750 |
+| 0 | 0 | 1 | 1 | 0 | 1 | 1 | 1.1625 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0.3625 |
+| 0 | 0 | 1 | 1 | 1 | 0 | 0 | 1.1500 | 1 | 0 | 1 | 1 | 1 | 0 | 0 | 0.3500 |
+| 0 | 0 | 1 | 1 | 1 | 0 | 1 | 1.1375 | 1 | 0 | 1 | 1 | 1 | 0 | 1 | 0.3375 |
+| 0 | 0 | 1 | 1 | 1 | 1 | 0 | 1.1250 | 1 | 0 | 1 | 1 | 1 | 1 | 0 | 0.3250 |
+| 0 | 0 | 1 | 1 | 1 | 1 | 1 | 1.1125 | 1 | 0 | 1 | 1 | 1 | 1 | 1 | 0.3125 |
+| 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1.1000 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0.3000 |
+|  |  |  |  | 0 | 0 |  | 1.0875 |  |  | 0 | 0 | 0 | 0 |  |  |
+| 0 0 | 1 1 | 0 0 | 0 0 | 0 | 1 | 1 0 | 1.0750 | 1 1 | 1 1 | 0 | 0 | 0 | 1 | 1 0 | 0.2875 0.2750 |
+| 0 |  | 0 | 0 | 0 | 1 | 1 | 1.0625 | 1 | 1 | 0 | 0 | 0 | 1 | 1 | 0.2625 |
+|  | 1 |  |  |  |  |  |  |  |  |  | 0 | 1 |  | 0 |  |
+| 0 0 | 1 1 | 0 0 | 0 0 | 1 1 | 0 0 | 0 1 | 1.0500 1.0375 | 1 1 | 1 1 | 0 0 | 0 | 1 | 0 0 | 1 | 0.2500 0.2375 |
+| 0 | 1 | 0 | 0 | 1 | 1 | 0 | 1.0250 | 1 | 1 | 0 | 0 | 1 | 1 | 0 | 0.2250 |
+| 0 | 1 | 0 | 0 | 1 | 1 | 1 | 1.0125 | 1 | 1 | 0 | 0 | 1 | 1 | 1 | 0.2125 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -243,32 +243,32 @@ Table 1. MAX17021 Operating Mode Truth Table
 
 ## Table 2. MAX17021 IMVP-6.5+ Output-Voltage VID DAC Codes (continued)
 
-|   D6 |   D5 |   D4 |   D3 |   D2 |   D1 |   D0 |   OUTPUT VOLTAGE (V) |   D6 |   D5 |   D4 |   D3 |   D2 |   D1 |   D0 |   OUTPUT VOLTAGE (V) |
-|------|------|------|------|------|------|------|----------------------|------|------|------|------|------|------|------|----------------------|
-|    0 |    1 |    0 |    1 |    0 |    0 |    0 |               1.0000 |    1 |    1 |    0 |    1 |    0 |    0 |    0 |               0.2000 |
-|    0 |    1 |    0 |    1 |    0 |    0 |    1 |               0.9875 |    1 |    1 |    0 |    1 |    0 |    0 |    1 |               0.1875 |
-|    0 |    1 |    0 |    1 |    0 |    1 |    0 |               0.9750 |    1 |    1 |    0 |    1 |    0 |    1 |    0 |               0.1750 |
-|    0 |    1 |    0 |    1 |    0 |    1 |    1 |               0.9625 |    1 |    1 |    0 |    1 |    0 |    1 |    1 |               0.1625 |
-|    0 |    1 |    0 |    1 |    1 |    0 |    0 |               0.9500 |    1 |    1 |    0 |    1 |    1 |    0 |    0 |               0.1500 |
-|    0 |    1 |    0 |    1 |    1 |    0 |    1 |               0.9375 |    1 |    1 |    0 |    1 |    1 |    0 |    1 |               0.1375 |
-|    0 |    1 |    0 |    1 |    1 |    1 |    0 |               0.9250 |    1 |    1 |    0 |    1 |    1 |    1 |    0 |               0.1250 |
-|    0 |    1 |    0 |    1 |    1 |    1 |    1 |               0.9125 |    1 |    1 |    0 |    1 |    1 |    1 |    1 |               0.1125 |
-|    0 |    1 |    1 |    0 |    0 |    0 |    0 |               0.9000 |    1 |    1 |    1 |    0 |    0 |    0 |    0 |               0.1000 |
-|    0 |    1 |    1 |    0 |    0 |    0 |    1 |               0.8875 |    1 |    1 |    1 |    0 |    0 |    0 |    1 |               0.0875 |
-|    0 |    1 |    1 |    0 |    0 |    1 |    0 |               0.8750 |    1 |    1 |    1 |    0 |    0 |    1 |    0 |               0.0750 |
-|    0 |    1 |    1 |    0 |    0 |    1 |    1 |               0.8625 |    1 |    1 |    1 |    0 |    0 |    1 |    1 |               0.0625 |
-|    0 |    1 |    1 |    0 |    1 |    0 |    0 |               0.8500 |    1 |    1 |    1 |    0 |    1 |    0 |    0 |               0.0500 |
-|    0 |    1 |    1 |    0 |    1 |    0 |    1 |               0.8375 |    1 |    1 |    1 |    0 |    1 |    0 |    1 |               0.0375 |
-|    0 |    1 |    1 |    0 |    1 |    1 |    0 |               0.8250 |    1 |    1 |    1 |    0 |    1 |    1 |    0 |               0.0250 |
-|    0 |    1 |    1 |    0 |    1 |    1 |    1 |               0.8125 |    1 |    1 |    1 |    0 |    1 |    1 |    1 |               0.0125 |
-|    0 |    1 |    1 |    1 |    0 |    0 |    0 |               0.8000 |    1 |    1 |    1 |    1 |    0 |    0 |    0 |                    0 |
-|    0 |    1 |    1 |    1 |    0 |    0 |    1 |               0.7875 |    1 |    1 |    1 |    1 |    0 |    0 |    1 |                    0 |
-|    0 |    1 |    1 |    1 |    0 |    1 |    0 |               0.7750 |    1 |    1 |    1 |    1 |    0 |    1 |    0 |                    0 |
-|    0 |    1 |    1 |    1 |    0 |    1 |    1 |               0.7625 |    1 |    1 |    1 |    1 |    0 |    1 |    1 |                    0 |
-|    0 |    1 |    1 |    1 |    1 |    0 |    0 |               0.7500 |    1 |    1 |    1 |    1 |    1 |    0 |    0 |                    0 |
-|    0 |    1 |    1 |    1 |    1 |    0 |    1 |               0.7375 |    1 |    1 |    1 |    1 |    1 |    0 |    1 |                    0 |
-|    0 |    1 |    1 |    1 |    1 |    1 |    0 |               0.7250 |    1 |    1 |    1 |    1 |    1 |    1 |    0 |                    0 |
-|    0 |    1 |    1 |    1 |    1 |    1 |    1 |               0.7125 |    1 |    1 |    1 |    1 |    1 |    1 |    1 |                    0 |
+| D6 | D5 | D4 | D3 | D2 | D1 | D0 | OUTPUT VOLTAGE (V) | D6 | D5 | D4 | D3 | D2 | D1 | D0 | OUTPUT VOLTAGE (V) |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| 0 | 1 | 0 | 1 | 0 | 0 | 0 | 1.0000 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0.2000 |
+| 0 | 1 | 0 | 1 | 0 | 0 | 1 | 0.9875 | 1 | 1 | 0 | 1 | 0 | 0 | 1 | 0.1875 |
+| 0 | 1 | 0 | 1 | 0 | 1 | 0 | 0.9750 | 1 | 1 | 0 | 1 | 0 | 1 | 0 | 0.1750 |
+| 0 | 1 | 0 | 1 | 0 | 1 | 1 | 0.9625 | 1 | 1 | 0 | 1 | 0 | 1 | 1 | 0.1625 |
+| 0 | 1 | 0 | 1 | 1 | 0 | 0 | 0.9500 | 1 | 1 | 0 | 1 | 1 | 0 | 0 | 0.1500 |
+| 0 | 1 | 0 | 1 | 1 | 0 | 1 | 0.9375 | 1 | 1 | 0 | 1 | 1 | 0 | 1 | 0.1375 |
+| 0 | 1 | 0 | 1 | 1 | 1 | 0 | 0.9250 | 1 | 1 | 0 | 1 | 1 | 1 | 0 | 0.1250 |
+| 0 | 1 | 0 | 1 | 1 | 1 | 1 | 0.9125 | 1 | 1 | 0 | 1 | 1 | 1 | 1 | 0.1125 |
+| 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0.9000 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0.1000 |
+| 0 | 1 | 1 | 0 | 0 | 0 | 1 | 0.8875 | 1 | 1 | 1 | 0 | 0 | 0 | 1 | 0.0875 |
+| 0 | 1 | 1 | 0 | 0 | 1 | 0 | 0.8750 | 1 | 1 | 1 | 0 | 0 | 1 | 0 | 0.0750 |
+| 0 | 1 | 1 | 0 | 0 | 1 | 1 | 0.8625 | 1 | 1 | 1 | 0 | 0 | 1 | 1 | 0.0625 |
+| 0 | 1 | 1 | 0 | 1 | 0 | 0 | 0.8500 | 1 | 1 | 1 | 0 | 1 | 0 | 0 | 0.0500 |
+| 0 | 1 | 1 | 0 | 1 | 0 | 1 | 0.8375 | 1 | 1 | 1 | 0 | 1 | 0 | 1 | 0.0375 |
+| 0 | 1 | 1 | 0 | 1 | 1 | 0 | 0.8250 | 1 | 1 | 1 | 0 | 1 | 1 | 0 | 0.0250 |
+| 0 | 1 | 1 | 0 | 1 | 1 | 1 | 0.8125 | 1 | 1 | 1 | 0 | 1 | 1 | 1 | 0.0125 |
+| 0 | 1 | 1 | 1 | 0 | 0 | 0 | 0.8000 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 |
+| 0 | 1 | 1 | 1 | 0 | 0 | 1 | 0.7875 | 1 | 1 | 1 | 1 | 0 | 0 | 1 | 0 |
+| 0 | 1 | 1 | 1 | 0 | 1 | 0 | 0.7750 | 1 | 1 | 1 | 1 | 0 | 1 | 0 | 0 |
+| 0 | 1 | 1 | 1 | 0 | 1 | 1 | 0.7625 | 1 | 1 | 1 | 1 | 0 | 1 | 1 | 0 |
+| 0 | 1 | 1 | 1 | 1 | 0 | 0 | 0.7500 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 0 |
+| 0 | 1 | 1 | 1 | 1 | 0 | 1 | 0.7375 | 1 | 1 | 1 | 1 | 1 | 0 | 1 | 0 |
+| 0 | 1 | 1 | 1 | 1 | 1 | 0 | 0.7250 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 |
+| 0 | 1 | 1 | 1 | 1 | 1 | 1 | 0.7125 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 |
 
 - 2) Switch SW1. When SW1 positions are off, the MAX17021's D0-D6 inputs are at logic 1 (connected to VDD). When SW1 positions are on, D0-D6 inputs are at logic 0 (connected to GND). The output voltage can be changed during operation by activating SW1 on and off. As shipped, the EV kit is configured with SW1 positions set for 1.050V output (Table 2). Refer to the MAX17021 IC data sheet for more information.
 
@@ -300,20 +300,20 @@ Most benchtop electronic loads intended for powersupply testing lack the ability
 
 ## Table 3. Shutdown Mode ( SHDN )
 
-| SW2 (1, 10)   | SHDN PIN         | MAX17021 OUTPUT                                                   |
-|---------------|------------------|-------------------------------------------------------------------|
-| Off*          | Connected to VDD | Output enabled-V OUT is selected by VID DAC code (D0-D6) settings |
-| On            | Connected to GND | Shutdown mode, V OUT = 0V                                         |
+| SW2 (1, 10) | SHDN PIN | MAX17021 OUTPUT |
+| - | - | - |
+| Off* | Connected to VDD | Output enabled-V OUT is selected by VID DAC code (D0-D6) settings |
+| On | Connected to GND | Shutdown mode, V OUT = 0V |
 
 *Default position.
 
 ## Table 4. DPRSLPVR, PSI
 
-| DPRSLPVR SW2 (2, 9)   | PSI SW2 (3, 8)   | POWER LEVEL   | OPERATING MODE                                          |
-|-----------------------|------------------|---------------|---------------------------------------------------------|
-| On (VDD)              | X                | Low current   | 1-phase pulse-skipping mode                             |
-| Off (GND)             | On (GND)         | Intermediate  | 1-phase forced-PWM mode                                 |
-| Off (GND)*            | Off (VDD)*       | Full          | Normal operation-all phases are active, forced-PWM mode |
+| DPRSLPVR SW2 (2, 9) | PSI SW2 (3, 8) | POWER LEVEL | OPERATING MODE |
+| - | - | - | - |
+| On (VDD) | X | Low current | 1-phase pulse-skipping mode |
+| Off (GND) | On (GND) | Intermediate | 1-phase forced-PWM mode |
+| Off (GND)* | Off (VDD)* | Full | Normal operation-all phases are active, forced-PWM mode |
 
 *Default position.
 
@@ -321,10 +321,10 @@ X = Don't care.
 
 ## Table 5. DPRSTP
 
-| SW2 (5, 6)   | DPRSTP PIN       | MAX17021                                                              |
-|--------------|------------------|-----------------------------------------------------------------------|
-| Off          | Connected to VDD | 1/4 of nominal slew rate is set by R2 and R3 if DPRSLPVR is also high |
-| On*          | Connected to GND | Nominal slew rate                                                     |
+| SW2 (5, 6) | DPRSTP PIN | MAX17021 |
+| - | - | - |
+| Off | Connected to VDD | 1/4 of nominal slew rate is set by R2 and R3 if DPRSLPVR is also high |
+| On* | Connected to GND | Nominal slew rate |
 
 *Default position.
 
@@ -356,10 +356,10 @@ This 1V logic input signal together with the DPRSLPVR signal selects between the
 
 ## Table 6. PGDIN
 
-| SW2 (4, 7)   | PGDIN PIN        | MAX17021 OUTPUT                                                              |
-|--------------|------------------|------------------------------------------------------------------------------|
-| Off          | Connected to GND | VOUT remains at the boot voltage. CLKEN remains high, and PWRGD remains low. |
-| On*          | Connected to VDD | VOUT transitions to selected VID voltage, and CLKEN is pulled low.           |
+| SW2 (4, 7) | PGDIN PIN | MAX17021 OUTPUT |
+| - | - | - |
+| Off | Connected to GND | VOUT remains at the boot voltage. CLKEN remains high, and PWRGD remains low. |
+| On* | Connected to VDD | VOUT transitions to selected VID voltage, and CLKEN is pulled low. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

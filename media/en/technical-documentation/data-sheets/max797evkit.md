@@ -26,8 +26,8 @@ In addition to the standard components, the EV kit has some extra pull-up and pu
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| EV KIT         | V OUT        | BOARD TYPE    |
-|----------------|--------------|---------------|
+| EV KIT | V OUT | BOARD TYPE |
+| - | - | - |
 | MAX797EVKIT-SO | +3.3V or Adj | Surface Mount |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_MAX797 EV Kit
@@ -40,27 +40,27 @@ In addition to the standard components, the EV kit has some extra pull-up and pu
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                |
-|---------------|-------|------------------------------------------------------------------------------------------------------------|
-| C1, C11       |     2 | 22µF, 35V low-ESR capacitors AVX TPSE226M035R0300 Sprague 595D226X0035R2T                                  |
-| C2            |     1 | Kemet T510 X 477(1) 006 AS 470µF, 0.030 Ω low-ESR capacitor                                                |
-| C3, C8        |     2 | 0.1µF ceramic capacitors                                                                                   |
-| C4            |     1 | 4.7µF, 16V tantalum capacitors Sprague 595D475X0016A2T                                                     |
-| C5            |     1 | 0.33µF ceramic capacitor                                                                                   |
-| C6            |     1 | 0.01µF ceramic capacitor                                                                                   |
-| C21           |     0 | Open                                                                                                       |
-| D1            |     1 | 100mA, 30V Schottky diode Central Semiconductor CMPSH-3 Motorola MBR0530                                   |
-| D2            |     1 | 1A, 40V Schottky diode Motorola MBRS140T3 Nihon EC10QS04 International Rectifier 10BQ040                   |
-| J1, J2        |     2 | 2-pin headers                                                                                              |
-| J3, J4        |     0 | Leave these sites open                                                                                     |
-| L1            |     1 | 10µH, 2A inductor Sumida CDRH-125-100 (shielded) Coiltronics UP2-100 Coilcraft DO3316-103                  |
-| Q1, Q2        |     2 | 5A, 30V logic-level N-channel MOSFETs Motorola MMSF5N03HD International Rectifier IRF7201 Siliconix Si9410 |
-| R1            |     1 | 0.025 Ω sense resistor Dale WSL-2010-R025-F IRC LR2010-R025-F                                              |
-| R2, R3        |     0 | Unused reference designators                                                                               |
-| R4, R5        |     0 | Leave these sites open                                                                                     |
-| R6, R8        |     2 | 1M Ω , 5% resistors                                                                                        |
-| R7            |     1 | 100k Ω , 5% resistor                                                                                       |
-| U1            |     1 | Maxim MAX797CSE                                                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C11 | 2 | 22µF, 35V low-ESR capacitors AVX TPSE226M035R0300 Sprague 595D226X0035R2T |
+| C2 | 1 | Kemet T510 X 477(1) 006 AS 470µF, 0.030 Ω low-ESR capacitor |
+| C3, C8 | 2 | 0.1µF ceramic capacitors |
+| C4 | 1 | 4.7µF, 16V tantalum capacitors Sprague 595D475X0016A2T |
+| C5 | 1 | 0.33µF ceramic capacitor |
+| C6 | 1 | 0.01µF ceramic capacitor |
+| C21 | 0 | Open |
+| D1 | 1 | 100mA, 30V Schottky diode Central Semiconductor CMPSH-3 Motorola MBR0530 |
+| D2 | 1 | 1A, 40V Schottky diode Motorola MBRS140T3 Nihon EC10QS04 International Rectifier 10BQ040 |
+| J1, J2 | 2 | 2-pin headers |
+| J3, J4 | 0 | Leave these sites open |
+| L1 | 1 | 10µH, 2A inductor Sumida CDRH-125-100 (shielded) Coiltronics UP2-100 Coilcraft DO3316-103 |
+| Q1, Q2 | 2 | 5A, 30V logic-level N-channel MOSFETs Motorola MMSF5N03HD International Rectifier IRF7201 Siliconix Si9410 |
+| R1 | 1 | 0.025 Ω sense resistor Dale WSL-2010-R025-F IRC LR2010-R025-F |
+| R2, R3 | 0 | Unused reference designators |
+| R4, R5 | 0 | Leave these sites open |
+| R6, R8 | 2 | 1M Ω , 5% resistors |
+| R7 | 1 | 100k Ω , 5% resistor |
+| U1 | 1 | Maxim MAX797CSE |
 
 See Table 2 in the MAX796/MAX797/MAX799 data sheet for component supplier phone/fax numbers.
 
@@ -78,21 +78,21 @@ Jumper J4 comes installed for 300kHz operation. Component values may need to be 
 
 ## Table 1. Pull-Up/Down Resistors
 
-| RESISTOR   | FUNCTION                                                                      |
-|------------|-------------------------------------------------------------------------------|
-| R4, R5     | Adjustable-mode resistor dividers, not installed. V OUT = 2.505V (1 + R4/R5). |
-| R6         | 1M Ω , low-noise-mode pull-up resistor, usu- ally shorted out (SKIP to GND).  |
-| R7         | 100k Ω SYNC pull-up resistor, usually short- ed out (SYNC to REF).            |
-| R8         | 1M Ω SHDN pull-down resistor, usually shorted out (SHDN to V+).               |
+| RESISTOR | FUNCTION |
+| - | - |
+| R4, R5 | Adjustable-mode resistor dividers, not installed. V OUT = 2.505V (1 + R4/R5). |
+| R6 | 1M Ω , low-noise-mode pull-up resistor, usu- ally shorted out (SKIP to GND). |
+| R7 | 100k Ω SYNC pull-up resistor, usually short- ed out (SYNC to REF). |
+| R8 | 1M Ω SHDN pull-down resistor, usually shorted out (SHDN to V+). |
 
 ## Table 2. Jumper Connections
 
-| JUMPER   | FUNCTION                                                              |
-|----------|-----------------------------------------------------------------------|
-| J1       | On/off control. Remove to force shutdown mode.                        |
-| J2       | Low-noise mode select. Remove to force low-noise mode.                |
-| J3       | Output voltage select. Install in position 1-2 for 5V, 2-3 for 3.3V.  |
-| J4       | Frequency select. Install in position 1-2 for 300kHz, 2-3 for 150kHz. |
+| JUMPER | FUNCTION |
+| - | - |
+| J1 | On/off control. Remove to force shutdown mode. |
+| J2 | Low-noise mode select. Remove to force low-noise mode. |
+| J3 | Output voltage select. Install in position 1-2 for 5V, 2-3 for 3.3V. |
+| J4 | Frequency select. Install in position 1-2 for 300kHz, 2-3 for 150kHz. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

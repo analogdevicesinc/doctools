@@ -28,11 +28,11 @@ Evaluates: MAX38902A/B/C/D
 
 ## MAX38902 EV Kit Files
 
-| FILE                                    | DESCRIPTION               |
-|-----------------------------------------|---------------------------|
-| MAX38902 EV BOM                         | EV Kit Bill of Material   |
-| MAX38902 EV PCB Layout                  | EV Kit Layout             |
-| MAX38902 EV Schematic                   | EV Kit Schematic          |
+| FILE | DESCRIPTION |
+| - | - |
+| MAX38902 EV BOM | EV Kit Bill of Material |
+| MAX38902 EV PCB Layout | EV Kit Layout |
+| MAX38902 EV Schematic | EV Kit Schematic |
 | MAX38902 EV Minimal Component Schematic | Minimal Component Circuit |
 
 ## Quick Start
@@ -82,10 +82,10 @@ The MAX38902 EV kit evaluates the MAX38902A/B/C/D IC  family.  The  MAX38902A/B/
 
 ## Table 1. EN on MAX38902C/D (JU1)
 
-| JU1 SHUNT POSITION   | DESCRIPTION         |
-|----------------------|---------------------|
-| 1-2*                 | Enabled. EN = IN1   |
-| 2-3                  | Disabled. EN = GND1 |
+| JU1 SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2* | Enabled. EN = IN1 |
+| 2-3 | Disabled. EN = GND1 |
 
 *Default Position
 
@@ -107,10 +107,10 @@ The MAX38902A/B (TDFN) circuit on the EV kit provide a jumper JU101 to enable or
 
 ## Table 2. EN on MAX38902A/B (JU101)
 
-| JU1 SHUNT POSITION   | DESCRIPTION        |
-|----------------------|--------------------|
-| 1-2*                 | Enabled. EN = IN   |
-| 2-3                  | Disabled. EN = GND |
+| JU1 SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2* | Enabled. EN = IN |
+| 2-3 | Disabled. EN = GND |
 
 *Default Position
 
@@ -138,35 +138,35 @@ The  MAX38902C/D  (WLP)  circuit  can  evaluate  the MAX38902D after IC (U1) rep
 
 ## Table 3. SELA and SELB on MAX38902A (SELA, SELB)
 
-| SELA           | SELA            | SELB           | SELB            | OUTPUT VOLTAGE   |
-|----------------|-----------------|----------------|-----------------|------------------|
-| SHUNT POSITION | SELA CONNECTION | SHUNT POSITION | SELB CONNECTION | OUTPUT VOLTAGE   |
-| Not Installed  | Hi-Z            | 1-2            | IN              | 1.2              |
-| 1-2            | IN              | Not Installed  | Hi-Z            | 1.5              |
-| Not Installed  | Hi-Z            | 2-3            | GND             | 1.8              |
-| Not Installed  | Hi-Z            | Not Installed  | Hi-Z            | 2.5              |
-| 2-3            | GND             | 2-3            | GND             | 3.0              |
-| 2-3            | GND             | 1-2            | IN              | 3.1              |
-| 2-3            | GND             | Not Installed  | Hi-Z            | 3.3              |
-| 1-2            | IN              | 2-3            | GND             | 4.0              |
-| 1-2*           | IN              | 1-2*           | IN              | 5.0              |
+| SELA | SELA | SELB | SELB | OUTPUT VOLTAGE |
+| - | - | - | - | - |
+| SHUNT POSITION | SELA CONNECTION | SHUNT POSITION | SELB CONNECTION | OUTPUT VOLTAGE |
+| Not Installed | Hi-Z | 1-2 | IN | 1.2 |
+| 1-2 | IN | Not Installed | Hi-Z | 1.5 |
+| Not Installed | Hi-Z | 2-3 | GND | 1.8 |
+| Not Installed | Hi-Z | Not Installed | Hi-Z | 2.5 |
+| 2-3 | GND | 2-3 | GND | 3.0 |
+| 2-3 | GND | 1-2 | IN | 3.1 |
+| 2-3 | GND | Not Installed | Hi-Z | 3.3 |
+| 1-2 | IN | 2-3 | GND | 4.0 |
+| 1-2* | IN | 1-2* | IN | 5.0 |
 
 *Default Position
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX38902EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
 
 ## Component Suppliers
 
-| SUPPLIER                                | WEBSITE            |
-|-----------------------------------------|--------------------|
-| Murata/TOKO                             | www.murata.com     |
-| TDK                                     | www.tdk.com        |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata/TOKO | www.murata.com |
+| TDK | www.tdk.com |
 | Samsung Electro-Mechanics America. Inc. | www.samsungsem.com |
 
 Note: Indicate that you are using the MAX38902A/B/C/D when contacting these component suppliers.
@@ -175,23 +175,23 @@ Note: Indicate that you are using the MAX38902A/B/C/D when contacting these comp
 
 ## MAX38902 EV Kit Bill of Materials
 
-|   ITEM |   QTY | REF DES                                          | VAR STATUS   | MAXINV              | MFG PART #                                              | MANUFACTURER                         | VALUE          | DESCRIPTION                                                                                                                                                                           |
-|--------|-------|--------------------------------------------------|--------------|---------------------|---------------------------------------------------------|--------------------------------------|----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1 |     2 | C1, C101                                         | Pref         | 20-00U01-77         | C1608C0G1H103J; CGA3E2C0G1H103J080AD; GRM1885C1H103JA01 | TDK; MURATA                          | 0.01µF         | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01µF; 50V; TOL = 5%; TG = -55°C to +125°C; TC = C0G                                                                                            |
-|      2 |     4 | C2, C3, C102, C103                               | Pref         | 20-004U7-R1         | GMC10X7R475K6R3NT; CL10B475KQ8NQNC                      | CAL-CHIP ELECTRONIC INC./ SAMSUNG EL | 4.7µF          | CAPACITOR; SMT (0603); CERAMIC CHIP; 4.7µF; 6.3V; TOL = 10%; MODEL = TG = -55°C TO +125°C; TC = X7R; NOT RECOMMENDED FOR NEW DESIGN-USE 20-004u7-16                                   |
-|      3 |     8 | IN, GND, IN1, OUT, GND1, OUT1, GND_OUT, GND1_OUT | Pref         | 02-15142-00         | 1514-2                                                  | KEYSTONE                             | 1514-2         | TERMINAL; TURRET; PIN DIA = 0.090IN; TOTAL LENGTH = 0.105IN; BOARD HOLE = 0.098IN; BRASS; TIN PLATING; RECOMMENDED FOR BOARD THICKNESS = 0.062IN                                      |
-|      4 |     4 | JU1, JU101, SELECTA, SELECTB                     | Pref         | 01-PEC03SAAN3P-21   | PEC03SAAN                                               | SULLINS                              | PEC03SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                                                                             |
-|      5 |     1 | POK                                              | Pref         | 02-TPMINI5002-00    | 5002                                                    | KEYSTONE                             | N/A            | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; NOT FOR COLD TEST                                                         |
-|      6 |     1 | R1                                               | Pref         | 80-0909K-AA4        | CRCW0603909KFK                                          | VISHAY DALE                          | 909K           | RESISTOR; 0603; 909K Ω ; 1%; 100PPM; 0.1W; THICK FILM                                                                                                                                 |
-|      7 |     1 | R2                                               | Pref         | 80-0200K-24         | CRCW06032003FK                                          | VISHAY DALE                          | 200K           | RESISTOR; 0603; 200K; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                                   |
-|      8 |     1 | R101                                             | Pref         | 80-0000R-AA6        | CRCW06030000Z0                                          | VISHAY DALE                          | 0              | RESISTOR; 0603; 0Ω; 0%; JUMPER; 0.1W; THICK FILM                                                                                                                                      |
-|      9 |     4 | SU1-SU4                                          | Pref         | 02-JMPFSTC02SYAN-00 | STC02SYAN                                               | SULLINS ELECTRONICS CORP.            | STC02SYAN      | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.256IN; BLACK; INSULATION = PBT CONTACT = PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL                                                         |
-|     10 |     4 | TP3, TP4, TP5, TP6                               | Pref         | 01-131435300-10     | 131-4353-00                                             | TEKTRONICS                           | 131-4353-00    | CONNECTOR; WIREMOUNT; CIRCUIT BOARD TEST POINT MINIATURE PROBE; STRAIGHT; 4PINS                                                                                                       |
-|     11 |     2 | TP_GND, TP_GND1                                  | Pref         | 02-TPMINI5001-00    | 5001                                                    | KEYSTONE                             | N/A            | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS = 0.062IN; NOT FOR COLD TEST |
-|     12 |     2 | TP_OUT, TP_OUT1                                  | Pref         | 02-TPMINI5000-00    | 5000                                                    | KEYSTONE                             | N/A            | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS = 0.062IN; NOT FOR COLD TEST   |
-|     13 |     1 | U1                                               | Pref         | 00-SAMPLE-01        | MAX38902C-ANT+                                          | MAXIM                                | MAX38902C-ANT+ | EVKIT PART - IC; MAX38902C-ANT+; WLP6; PACKAGE OUTLINE DEVICE: 21-100055; PKG. CODE: N60C1+1                                                                                          |
-|     14 |     1 | U101                                             | Pref         | 00-SAMPLE-02        | MAX38902A-ATA+                                          | MAXIM                                | MAX38902A-ATA+ | EVKIT PART - IC; MAX38902A-ATA+; PACKAGE OUTLINE DEVICE: 21-0168; PACKAGE CODE XXXX                                                                                                   |
-|     15 |     1 | PCB                                              | -            | EPCB                | MAX                                                     | MAXIM                                | PCB            | PCB:MAX                                                                                                                                                                               |
+| ITEM | QTY | REF DES | VAR STATUS | MAXINV | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - | - |
+| 1 | 2 | C1, C101 | Pref | 20-00U01-77 | C1608C0G1H103J; CGA3E2C0G1H103J080AD; GRM1885C1H103JA01 | TDK; MURATA | 0.01µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01µF; 50V; TOL = 5%; TG = -55°C to +125°C; TC = C0G |
+| 2 | 4 | C2, C3, C102, C103 | Pref | 20-004U7-R1 | GMC10X7R475K6R3NT; CL10B475KQ8NQNC | CAL-CHIP ELECTRONIC INC./ SAMSUNG EL | 4.7µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 4.7µF; 6.3V; TOL = 10%; MODEL = TG = -55°C TO +125°C; TC = X7R; NOT RECOMMENDED FOR NEW DESIGN-USE 20-004u7-16 |
+| 3 | 8 | IN, GND, IN1, OUT, GND1, OUT1, GND_OUT, GND1_OUT | Pref | 02-15142-00 | 1514-2 | KEYSTONE | 1514-2 | TERMINAL; TURRET; PIN DIA = 0.090IN; TOTAL LENGTH = 0.105IN; BOARD HOLE = 0.098IN; BRASS; TIN PLATING; RECOMMENDED FOR BOARD THICKNESS = 0.062IN |
+| 4 | 4 | JU1, JU101, SELECTA, SELECTB | Pref | 01-PEC03SAAN3P-21 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 5 | 1 | POK | Pref | 02-TPMINI5002-00 | 5002 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; NOT FOR COLD TEST |
+| 6 | 1 | R1 | Pref | 80-0909K-AA4 | CRCW0603909KFK | VISHAY DALE | 909K | RESISTOR; 0603; 909K Ω ; 1%; 100PPM; 0.1W; THICK FILM |
+| 7 | 1 | R2 | Pref | 80-0200K-24 | CRCW06032003FK | VISHAY DALE | 200K | RESISTOR; 0603; 200K; 1%; 100PPM; 0.10W; THICK FILM |
+| 8 | 1 | R101 | Pref | 80-0000R-AA6 | CRCW06030000Z0 | VISHAY DALE | 0 | RESISTOR; 0603; 0Ω; 0%; JUMPER; 0.1W; THICK FILM |
+| 9 | 4 | SU1-SU4 | Pref | 02-JMPFSTC02SYAN-00 | STC02SYAN | SULLINS ELECTRONICS CORP. | STC02SYAN | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.256IN; BLACK; INSULATION = PBT CONTACT = PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
+| 10 | 4 | TP3, TP4, TP5, TP6 | Pref | 01-131435300-10 | 131-4353-00 | TEKTRONICS | 131-4353-00 | CONNECTOR; WIREMOUNT; CIRCUIT BOARD TEST POINT MINIATURE PROBE; STRAIGHT; 4PINS |
+| 11 | 2 | TP_GND, TP_GND1 | Pref | 02-TPMINI5001-00 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS = 0.062IN; NOT FOR COLD TEST |
+| 12 | 2 | TP_OUT, TP_OUT1 | Pref | 02-TPMINI5000-00 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS = 0.062IN; NOT FOR COLD TEST |
+| 13 | 1 | U1 | Pref | 00-SAMPLE-01 | MAX38902C-ANT+ | MAXIM | MAX38902C-ANT+ | EVKIT PART - IC; MAX38902C-ANT+; WLP6; PACKAGE OUTLINE DEVICE: 21-100055; PKG. CODE: N60C1+1 |
+| 14 | 1 | U101 | Pref | 00-SAMPLE-02 | MAX38902A-ATA+ | MAXIM | MAX38902A-ATA+ | EVKIT PART - IC; MAX38902A-ATA+; PACKAGE OUTLINE DEVICE: 21-0168; PACKAGE CODE XXXX |
+| 15 | 1 | PCB | - | EPCB | MAX | MAXIM | PCB | PCB:MAX |
 
 TOTAL
 
@@ -199,15 +199,15 @@ TOTAL
 
 DO NOT PURCHASE(DNP)
 
-|   ITEM |   QTY | REF DES                                                                            | VAR STATUS   | MAXINV           | MFG PART #                             | MANUFACTURER    | VALUE   | DESCRIPTION                                                                                                                   |
-|--------|-------|------------------------------------------------------------------------------------|--------------|------------------|----------------------------------------|-----------------|---------|-------------------------------------------------------------------------------------------------------------------------------|
-|      1 |     8 | TP_IN, TP_IN1, TP1_OUT, TP1_OUT1, TP_GND_IN, TP_GND1_IN, TP1_GND_OUT, TP1_GND1_OUT | DNP          | 02-TPMINI5002-00 | 5002                                   | KEYSTONE        | N/A     | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; NOT FOR COLD TEST |
-|      2 |     0 | C1                                                                                 | DNP          | 20-00U01-R0      | C1608C0G1E103J                         | TDK             | 0.01UF  | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01µF; 25V; TOL = 5%; MODEL=; TG = -55°C TO +125°C; TC = C0G                            |
-|      3 |     0 | C2                                                                                 | DNP          | 20-004U7-18      | C1608X5R1C475K080AC                    | TDK/TAIYO YUDEN | 4.7µF   | CAPACITOR; SMT (0603); CERAMIC CHIP; 4.7µF; 16V; TOL = 10%; MODEL=; TG = -55°C TO +85°C; TC = X5R                             |
-|      4 |     0 | C2                                                                                 | DNP          | 20-004U7-A66     | GRM188C71A475KE11; C1608X7S1A475K080AC | MURATA; TDK     | 4.7µF   | CAPACITOR; SMT (0603); CERAMIC CHIP; 4.7µF; 10V; TOL = 10%; TG = -55°C TO +125°C; TC = X7S                                    |
-|      5 |     2 | C4, C104                                                                           | DNP          | N/A              | N/A                                    | N/A             | OPEN    | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR - EVKIT                                                                              |
-|      6 |     2 | R3, R105                                                                           | DNP          | N/A              | N/A                                    | N/A             | SHORT   | PACKAGE OUTLINE 0603 RESISTOR - EVKIT                                                                                         |
-|      7 |     3 | R102-R104                                                                          | DNP          | N/A              | N/A                                    | N/A             | OPEN    | PACKAGE OUTLINE 0603 RESISTOR - EVKIT                                                                                         |
+| ITEM | QTY | REF DES | VAR STATUS | MAXINV | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - | - |
+| 1 | 8 | TP_IN, TP_IN1, TP1_OUT, TP1_OUT1, TP_GND_IN, TP_GND1_IN, TP1_GND_OUT, TP1_GND1_OUT | DNP | 02-TPMINI5002-00 | 5002 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; NOT FOR COLD TEST |
+| 2 | 0 | C1 | DNP | 20-00U01-R0 | C1608C0G1E103J | TDK | 0.01UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01µF; 25V; TOL = 5%; MODEL=; TG = -55°C TO +125°C; TC = C0G |
+| 3 | 0 | C2 | DNP | 20-004U7-18 | C1608X5R1C475K080AC | TDK/TAIYO YUDEN | 4.7µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 4.7µF; 16V; TOL = 10%; MODEL=; TG = -55°C TO +85°C; TC = X5R |
+| 4 | 0 | C2 | DNP | 20-004U7-A66 | GRM188C71A475KE11; C1608X7S1A475K080AC | MURATA; TDK | 4.7µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 4.7µF; 10V; TOL = 10%; TG = -55°C TO +125°C; TC = X7S |
+| 5 | 2 | C4, C104 | DNP | N/A | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR - EVKIT |
+| 6 | 2 | R3, R105 | DNP | N/A | N/A | N/A | SHORT | PACKAGE OUTLINE 0603 RESISTOR - EVKIT |
+| 7 | 3 | R102-R104 | DNP | N/A | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 RESISTOR - EVKIT |
 
 TOTAL
 
@@ -215,14 +215,14 @@ TOTAL
 
 PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB)
 
-|   ITEM |   QTY | REF DES     | VAR STATUS   | MAXINV        | MFG PART #     | MANUFACTURER                     | VALUE          | DESCRIPTION                                                                                   |
-|--------|-------|-------------|--------------|---------------|----------------|----------------------------------|----------------|-----------------------------------------------------------------------------------------------|
-|      1 |     1 | PACKOUT_BOX | Pref         | 88-00711-SML  | 88-00711-SML   | N/A                              | ?              | BOX;SMALL BROWN 9 3/16X7X1 1/4 - PACKOUT                                                      |
-|      2 |     1 | PACKOUT_BOX | Pref         | 87-02162-00   | 87-02162-00    | N/A                              | ?              | ESD BAG;BAG;STATIC SHIELD ZIP 4inX6in;W/ESD LOGO - PACKOUT                                    |
-|      3 |     1 | PACKOUT_BOX | Pref         | 85-MAXKIT-PNK | 85-MAXKIT-PNK  | N/A                              | ?              | PINK FOAM;FOAM;ANTI-STATIC PE 12inX12inX5MM - PACKOUT                                         |
-|      4 |     1 | PACKOUT_BOX | Pref         | EVINSERT      | EVINSERT       | N/A                              | ?              | WEB INSTRUCTIONS FOR MAXIM DATA SHEET                                                         |
-|      5 |     1 | PACKOUT_BOX | Pref         | 85-84003-006  | 85-84003-006   | N/A                              | ?              | LABEL(EV KIT BOX) - PACKOUT                                                                   |
-|      6 |     4 | BUMP1-BUMP4 | DNI          | 02-SJ5003-00  | SJ-5003(BLACK) | 3M ELECTRONIC SOLUTIONS DIVISION | SJ-5003(BLACK) | BUMPER; BLACK-HEMISPHERICAL SHAPE EVKIT EH0231; 0.44D/0.2BH; RESILIENT ELASTOMER POLYURETHANE |
+| ITEM | QTY | REF DES | VAR STATUS | MAXINV | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - | - |
+| 1 | 1 | PACKOUT_BOX | Pref | 88-00711-SML | 88-00711-SML | N/A | ? | BOX;SMALL BROWN 9 3/16X7X1 1/4 - PACKOUT |
+| 2 | 1 | PACKOUT_BOX | Pref | 87-02162-00 | 87-02162-00 | N/A | ? | ESD BAG;BAG;STATIC SHIELD ZIP 4inX6in;W/ESD LOGO - PACKOUT |
+| 3 | 1 | PACKOUT_BOX | Pref | 85-MAXKIT-PNK | 85-MAXKIT-PNK | N/A | ? | PINK FOAM;FOAM;ANTI-STATIC PE 12inX12inX5MM - PACKOUT |
+| 4 | 1 | PACKOUT_BOX | Pref | EVINSERT | EVINSERT | N/A | ? | WEB INSTRUCTIONS FOR MAXIM DATA SHEET |
+| 5 | 1 | PACKOUT_BOX | Pref | 85-84003-006 | 85-84003-006 | N/A | ? | LABEL(EV KIT BOX) - PACKOUT |
+| 6 | 4 | BUMP1-BUMP4 | DNI | 02-SJ5003-00 | SJ-5003(BLACK) | 3M ELECTRONIC SOLUTIONS DIVISION | SJ-5003(BLACK) | BUMPER; BLACK-HEMISPHERICAL SHAPE EVKIT EH0231; 0.44D/0.2BH; RESILIENT ELASTOMER POLYURETHANE |
 
 TOTAL
 
@@ -256,9 +256,9 @@ MAX38902 EV Kit-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/17           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

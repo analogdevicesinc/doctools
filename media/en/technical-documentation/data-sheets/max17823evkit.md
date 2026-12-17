@@ -9,21 +9,21 @@ The MAX17823 evaluation kit (EV kit) demonstrates the capabilities of the MAX178
 
 ## Table 1. MAX17823 EV System
 
-| PART           |   QTY | DESCRIPTION     |
-|----------------|-------|-----------------|
-| MAX17823EVKIT# |     2 | MAX17823 EV kit |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX17823EVKIT# | 2 | MAX17823 EV kit |
 
 ## MAX17823 EV Kit
 
 ## Table 2. Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -31,13 +31,13 @@ Indicate that you are using the MAX17823 when contacting these component supplie
 
 ## Table 3. MAX17823 EV Kit Files
 
-| FILE                  | DESCRIPTION                                |
-|-----------------------|--------------------------------------------|
-| INSTALL.EXE           | Installs the EV kit files on your computer |
-| MAX17823_MAX17880.EXE | Application program                        |
-| CDM20600.EXE          | Installs the USB device driver             |
-| UNINSTALL.EXE         | Uninstalls the EV kit software             |
-| USB_Driver_Help.pdf   | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX17823_MAX17880.EXE | Application program |
+| CDM20600.EXE | Installs the USB device driver |
+| UNINSTALL.EXE | Uninstalls the EV kit software |
+| USB_Driver_Help.pdf | USB driver installation help file |
 
 Ordering Information appears at end of data sheet.
 
@@ -110,23 +110,23 @@ option. Specify the location of the device driver to be C:\Program Files\MAX1782
 
 ## Table 4. MAX17823 EV Kit Default Jumper Settings
 
-| JUMPER                           | SHUNT POSITION   |
-|----------------------------------|------------------|
-| JU0-JU3, JU15-JU18, CELL2-CELL12 | On one pin only  |
-| JU14, JU19                       | Installed        |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| JU0-JU3, JU15-JU18, CELL2-CELL12 | On one pin only |
+| JU14, JU19 | Installed |
 
 ## Table 5. MAX17841 EV Kit Default Jumper Settings
 
-| JUMPER            | SHUNT POSITION   |
-|-------------------|------------------|
-| JU1-JU4, JU6, JU7 | On one pin only  |
-| JU5               | 1-2              |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| JU1-JU4, JU6, JU7 | On one pin only |
+| JU5 | 1-2 |
 
 ## Table 6. MAX17823 EV Kit Quick Start Switch Settings
 
-| SWITCH   | SETTING                       |
-|----------|-------------------------------|
-| SW1      | ON (actuators toward the top) |
+| SWITCH | SETTING |
+| - | - |
+| SW1 | ON (actuators toward the top) |
 
 ## Note:
 
@@ -170,16 +170,16 @@ Note: When re-initializing the device, the address unlock bit  (ADDRUNLOCK)  mus
 
 Table 7. ADDRESS Register
 
-| ADDRESS REGISTER ADDRESS       | ADDRESS REGISTER ADDRESS       | ADDRESS REGISTER ADDRESS       | ADDRESS REGISTER ADDRESS       | ADDRESS REGISTER ADDRESS       | ADDRESS REGISTER ADDRESS       | ADDRESS REGISTER ADDRESS       | ADDRESS REGISTER ADDRESS       |
-|--------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|
-| Bit 7                          | Bit 6                          | Bit 5                          | Bit 4                          | Bit 3                          | Bit 2                          | Bit 1                          | Bit0                           |
-| 0                              | 0                              | 0                              | 0                              | 0                              | 0                              | 0                              | 1                              |
+| ADDRESS REGISTER ADDRESS | ADDRESS REGISTER ADDRESS | ADDRESS REGISTER ADDRESS | ADDRESS REGISTER ADDRESS | ADDRESS REGISTER ADDRESS | ADDRESS REGISTER ADDRESS | ADDRESS REGISTER ADDRESS | ADDRESS REGISTER ADDRESS |
+| - | - | - | - | - | - | - | - |
+| Bit 7 | Bit 6 | Bit 5 | Bit 4 | Bit 3 | Bit 2 | Bit 1 | Bit0 |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 | ADDRESS REGISTER (Upper 8bits) | ADDRESS REGISTER (Upper 8bits) | ADDRESS REGISTER (Upper 8bits) | ADDRESS REGISTER (Upper 8bits) | ADDRESS REGISTER (Upper 8bits) | ADDRESS REGISTER (Upper 8bits) | ADDRESS REGISTER (Upper 8bits) | ADDRESS REGISTER (Upper 8bits) |
-| Bit 15                         | Bit 14                         | Bit 13                         | Bit 12                         | Bit 11                         | Bit 10                         | Bit 9                          | Bit 8                          |
-| 0                              | 0                              | 0                              | FA4                            | FA3                            | FA2                            | FA1                            | FA0                            |
+| Bit 15 | Bit 14 | Bit 13 | Bit 12 | Bit 11 | Bit 10 | Bit 9 | Bit 8 |
+| 0 | 0 | 0 | FA4 | FA3 | FA2 | FA1 | FA0 |
 | ADDRESS REGISTER (Lower 8bits) | ADDRESS REGISTER (Lower 8bits) | ADDRESS REGISTER (Lower 8bits) | ADDRESS REGISTER (Lower 8bits) | ADDRESS REGISTER (Lower 8bits) | ADDRESS REGISTER (Lower 8bits) | ADDRESS REGISTER (Lower 8bits) | ADDRESS REGISTER (Lower 8bits) |
-| Bit 7                          | Bit 6                          | Bit 5                          | Bit 4                          | Bit 3                          | Bit 2                          | Bit 1                          | Bit 0                          |
-| 0                              | 0                              | 0                              | DA4                            | DA3                            | DA2                            | DA1                            | DA0                            |
+| Bit 7 | Bit 6 | Bit 5 | Bit 4 | Bit 3 | Bit 2 | Bit 1 | Bit 0 |
+| 0 | 0 | 0 | DA4 | DA3 | DA2 | DA1 | DA0 |
 
 │
 
@@ -219,10 +219,10 @@ Figure 1. MAX17823 EV Kit Software-Device Address Grid
 
 <!-- image -->
 
-| 1        | 0x02   | F0x0   | 0:05   | L.0x0   | 80x0   |
-|----------|--------|--------|--------|---------|--------|
-| Device 1 | 0008X0 | 0000X0 | 0000X0 | 0000X0  | 0000X0 |
-| Device 2 | 0008×0 | 0000X0 | 0000X0 | 0000X0  | 0000X0 |
+| 1 | 0x02 | F0x0 | 0:05 | L.0x0 | 80x0 |
+| - | - | - | - | - | - |
+| Device 1 | 0008X0 | 0000X0 | 0000X0 | 0000X0 | 0000X0 |
+| Device 2 | 0008×0 | 0000X0 | 0000X0 | 0000X0 | 0000X0 |
 
 Figure 2. MAX17823 EV Kit Software-Device Rows
 
@@ -288,12 +288,12 @@ Figure 6. Enables Tab After Executing Set All
 
 ## Table 8. Read Controls
 
-| CONTROL NAME               | CONTROL TYPE       | FUNCTION                                                                                 |
-|----------------------------|--------------------|------------------------------------------------------------------------------------------|
-| Read Active Device         | Button             | Reads the active MAX17823 register of the active MAX17823 device                         |
-| Read All Devices           | Button             | Reads the active MAX17823 register of all devices                                        |
-| Refresh Active Tab F8      | Button*, Menu item | Performs a read of all selected registers on the active/visible register tab             |
-| Auto Refresh on Tab Change | Checkbox*          | When checked, the register tabs are automatically refreshed when becoming active/visible |
+| CONTROL NAME | CONTROL TYPE | FUNCTION |
+| - | - | - |
+| Read Active Device | Button | Reads the active MAX17823 register of the active MAX17823 device |
+| Read All Devices | Button | Reads the active MAX17823 register of all devices |
+| Refresh Active Tab F8 | Button*, Menu item | Performs a read of all selected registers on the active/visible register tab |
+| Auto Refresh on Tab Change | Checkbox* | When checked, the register tabs are automatically refreshed when becoming active/visible |
 
 ## Scan
 
@@ -301,15 +301,15 @@ Figure 6. Enables Tab After Executing Set All
 
 Figure 7. Scan Tab Snapshot
 
-| CONTROL NAME       | CONTROL TYPE   | FUNCTION                                                                                                        |
-|--------------------|----------------|-----------------------------------------------------------------------------------------------------------------|
-| Start ADC Scanning | Checkbox       | When checked, a scan of theADC is initiated every x milliseconds, where x is set by the Interval controls below |
-| Interval (msec)    | Edit box       | Used to enter the time interval betweenADC scans                                                                |
-| Set Interval       | Button         | Sets the time interval shown in the Interval (msec) edit box                                                    |
-| Scan DONE          | Button         | Clears the SCANDONE bit                                                                                         |
-| DATA ready         | Button         | Clears the DATARDY bit                                                                                          |
-| TIMEOUT            | Button         | Clears the SCANTIMEOUT bit                                                                                      |
-| Data Move          | Button         | Sets the DATAMOVE bit. Moves the data from internal registers to user- accessible registers                     |
+| CONTROL NAME | CONTROL TYPE | FUNCTION |
+| - | - | - |
+| Start ADC Scanning | Checkbox | When checked, a scan of theADC is initiated every x milliseconds, where x is set by the Interval controls below |
+| Interval (msec) | Edit box | Used to enter the time interval betweenADC scans |
+| Set Interval | Button | Sets the time interval shown in the Interval (msec) edit box |
+| Scan DONE | Button | Clears the SCANDONE bit |
+| DATA ready | Button | Clears the DATARDY bit |
+| TIMEOUT | Button | Clears the SCANTIMEOUT bit |
+| Data Move | Button | Sets the DATAMOVE bit. Moves the data from internal registers to user- accessible registers |
 
 <!-- image -->
 
@@ -327,15 +327,15 @@ The Thresholds tab  (Figure 8) is used to configure the seven  threshold  regist
 
 ## Table 10. Threshold Registers
 
-| THRESHOLD REGISTER (ADDRESS)                   | GUI CONTROL   | DISPLAY/DATA INPUT FORMAT   |
-|------------------------------------------------|---------------|-----------------------------|
-| Overvoltage Clear (0x40)                       | OVTHRCLR      | Voltage*                    |
-| Overvoltage Set (0x42)                         | OVTHRSET      | Voltage*                    |
-| Undervoltage Set (0x44)                        | UVTHRSET      | Voltage*                    |
-| Undervoltage Clear (0x46)                      | UVTHRCLR      | Voltage*                    |
-| Cell Mismatch (0x48)                           | MSMTCH        | Voltage*                    |
-| Auxiliary Analog Input Overtemperature (0x49)  | AINOT         | Hex                         |
-| Auxiliary Analog Input Undertemperature (0x4A) | AINUT         | Hex                         |
+| THRESHOLD REGISTER (ADDRESS) | GUI CONTROL | DISPLAY/DATA INPUT FORMAT |
+| - | - | - |
+| Overvoltage Clear (0x40) | OVTHRCLR | Voltage* |
+| Overvoltage Set (0x42) | OVTHRSET | Voltage* |
+| Undervoltage Set (0x44) | UVTHRSET | Voltage* |
+| Undervoltage Clear (0x46) | UVTHRCLR | Voltage* |
+| Cell Mismatch (0x48) | MSMTCH | Voltage* |
+| Auxiliary Analog Input Overtemperature (0x49) | AINOT | Hex |
+| Auxiliary Analog Input Undertemperature (0x4A) | AINUT | Hex |
 
 │
 
@@ -420,35 +420,35 @@ The  Configuration  tab  (Figure  13)  is  divided  into  nine group  boxes: Mea
 
 ## Table 11. Configuration Controls
 
-| General Purpose I/O (GPIO)        | General Purpose I/O (GPIO)        | General Purpose I/O (GPIO)                                                                 |
-|-----------------------------------|-----------------------------------|--------------------------------------------------------------------------------------------|
-| Input                             | Radio button                      | Configures the GPIO pin as an input                                                        |
-| Output                            | Radio button                      | Configures the GPIO pin as an output                                                       |
-| GPIO Logic State                  | Label                             | Displays the current state of the GPIO pin                                                 |
-| GPIO_OUT                          | Checkbox                          | Controls the GPIO pin when configured as an output                                         |
-| ADC Acquisition Time (ACQCFG)     | ADC Acquisition Time (ACQCFG)     | ADC Acquisition Time (ACQCFG)                                                              |
-| Acquisition Time                  | Edit box                          | 6-bit acquisition time for AUXIN1/AUXIN2                                                   |
-| Watchdog Configuration (WATCHDOG) | Watchdog Configuration (WATCHDOG) | Watchdog Configuration (WATCHDOG)                                                          |
-| Timer Value                       | Edit Box                          | Sets the cell-balancing timer                                                              |
-| Timer Pre-Divider                 | Drop-Down List                    | Sets the step size of the cell-balancing timer                                             |
-| Device Configurat i on (DEVCFG)   | Device Configurat i on (DEVCFG)   | Device Configurat i on (DEVCFG)                                                            |
-| Scan Timeout                      | Radio Button                      | Enables/disables watchdog timeout                                                          |
-| Packet Error Checking             | Radio button                      | Enables/disables packet error checking                                                     |
-| Double Buffering                  | Radio Button                      | Enables/disables double buffering of the measurement registers                             |
-| ADC Datapath Test                 | Radio Button                      | Enables/disablesADC datapath diagnostic test                                               |
-| Alive Counter                     | Radio Button                      | Enables/disables alive counter                                                             |
-| Measurement Enable (MEASUREEN)    | Measurement Enable (MEASUREEN)    | Measurement Enable (MEASUREEN)                                                             |
-| CELL1 - CELL12                    | Checkbox                          | Selects which cell to enable for measurement                                               |
-| Set All >>                        | Button                            | Enables all cells for measurement                                                          |
-| Clear All >>                      | Button                            | Disables all cells for measurement                                                         |
-| BLOCK                             | Checkbox                          | Enables Block voltage measurement                                                          |
-| VBLK Divider                      | Radio Button                      | Connects/disconnects VBLK measurement path                                                 |
-| AIN1, AIN2                        | Checkbox                          | Selects whichAUX to enable for measurement                                                 |
-| Configure Active Device           | Button                            | Writes the configuration settings to the device listed in the Active Device drop-down list |
-| Configure All Devices             | Button                            | Writes the configuration settings to all devices in the daisy chain                        |
-| Unlock Device Address             | Button                            | Sets the address unlock bit (ADDRUNLOCK) high to allow a new HELLOALL command              |
-| Initiate Soft Reset               | Button                            | Sets the SPOR bit high, initiating a digital power-on-reset event                          |
-| Initiate Hardware Reset           | Button                            | Sets the FORCEPOR bit high, initiating a hardware power-on-reset event                     |
+| General Purpose I/O (GPIO) | General Purpose I/O (GPIO) | General Purpose I/O (GPIO) |
+| - | - | - |
+| Input | Radio button | Configures the GPIO pin as an input |
+| Output | Radio button | Configures the GPIO pin as an output |
+| GPIO Logic State | Label | Displays the current state of the GPIO pin |
+| GPIO_OUT | Checkbox | Controls the GPIO pin when configured as an output |
+| ADC Acquisition Time (ACQCFG) | ADC Acquisition Time (ACQCFG) | ADC Acquisition Time (ACQCFG) |
+| Acquisition Time | Edit box | 6-bit acquisition time for AUXIN1/AUXIN2 |
+| Watchdog Configuration (WATCHDOG) | Watchdog Configuration (WATCHDOG) | Watchdog Configuration (WATCHDOG) |
+| Timer Value | Edit Box | Sets the cell-balancing timer |
+| Timer Pre-Divider | Drop-Down List | Sets the step size of the cell-balancing timer |
+| Device Configurat i on (DEVCFG) | Device Configurat i on (DEVCFG) | Device Configurat i on (DEVCFG) |
+| Scan Timeout | Radio Button | Enables/disables watchdog timeout |
+| Packet Error Checking | Radio button | Enables/disables packet error checking |
+| Double Buffering | Radio Button | Enables/disables double buffering of the measurement registers |
+| ADC Datapath Test | Radio Button | Enables/disablesADC datapath diagnostic test |
+| Alive Counter | Radio Button | Enables/disables alive counter |
+| Measurement Enable (MEASUREEN) | Measurement Enable (MEASUREEN) | Measurement Enable (MEASUREEN) |
+| CELL1 - CELL12 | Checkbox | Selects which cell to enable for measurement |
+| Set All >> | Button | Enables all cells for measurement |
+| Clear All >> | Button | Disables all cells for measurement |
+| BLOCK | Checkbox | Enables Block voltage measurement |
+| VBLK Divider | Radio Button | Connects/disconnects VBLK measurement path |
+| AIN1, AIN2 | Checkbox | Selects whichAUX to enable for measurement |
+| Configure Active Device | Button | Writes the configuration settings to the device listed in the Active Device drop-down list |
+| Configure All Devices | Button | Writes the configuration settings to all devices in the daisy chain |
+| Unlock Device Address | Button | Sets the address unlock bit (ADDRUNLOCK) high to allow a new HELLOALL command |
+| Initiate Soft Reset | Button | Sets the SPOR bit high, initiating a digital power-on-reset event |
+| Initiate Hardware Reset | Button | Sets the FORCEPOR bit high, initiating a hardware power-on-reset event |
 
 │
 
@@ -470,19 +470,19 @@ The  BALSW  tab  (Figure  14)  is  divided  into  four  group  boxes: CELLTEST ,
 
 Figure 14. MAX17823 Evaluation Kit Software (Switches Tab)
 
-| Cell Input Test Switches (CELLTEST)    | Cell Input Test Switches (CELLTEST)    | Cell Input Test Switches (CELLTEST)          |
-|----------------------------------------|----------------------------------------|----------------------------------------------|
-| CTSTEN0 - CTSTEN12                     | Checkboxes                             | Enables unconnected cell input detection     |
-| Cell Balancing Switch Enable (BALSWEN) | Cell Balancing Switch Enable (BALSWEN) | Cell Balancing Switch Enable (BALSWEN)       |
-| BAL1 - BAL12                           | Checkboxes                             | Enables external cell balancing              |
-| Balancing Diagnostic (BALDIAGCFG1)     | Balancing Diagnostic (BALDIAGCFG1)     | Balancing Diagnostic (BALDIAGCFG1)           |
-| CELLxxEN_M                             | Checkboxes                             | Selects which cell to enable for measurement |
-| Cell Input MUX Selection               | Radio Button                           | Selects multiplexer (HV-MUX, ALT-MUX)        |
-| Scan Polarity                          | Radio Button                           | SelectsADC mode (Uni-polar, Bi-polar)        |
-| Balancing Switch Thresholds            | Balancing Switch Thresholds            | Balancing Switch Thresholds                  |
-| Short Circuit Threshold                | Edit box                               | Set the threshold voltage by HEX format      |
-| Voltage Low Threshold                  | Edit box                               | Set the threshold voltage by HEX format      |
-| Voltage High Threshold                 | Edit box                               | Set the threshold voltage by HEX format      |
+| Cell Input Test Switches (CELLTEST) | Cell Input Test Switches (CELLTEST) | Cell Input Test Switches (CELLTEST) |
+| - | - | - |
+| CTSTEN0 - CTSTEN12 | Checkboxes | Enables unconnected cell input detection |
+| Cell Balancing Switch Enable (BALSWEN) | Cell Balancing Switch Enable (BALSWEN) | Cell Balancing Switch Enable (BALSWEN) |
+| BAL1 - BAL12 | Checkboxes | Enables external cell balancing |
+| Balancing Diagnostic (BALDIAGCFG1) | Balancing Diagnostic (BALDIAGCFG1) | Balancing Diagnostic (BALDIAGCFG1) |
+| CELLxxEN_M | Checkboxes | Selects which cell to enable for measurement |
+| Cell Input MUX Selection | Radio Button | Selects multiplexer (HV-MUX, ALT-MUX) |
+| Scan Polarity | Radio Button | SelectsADC mode (Uni-polar, Bi-polar) |
+| Balancing Switch Thresholds | Balancing Switch Thresholds | Balancing Switch Thresholds |
+| Short Circuit Threshold | Edit box | Set the threshold voltage by HEX format |
+| Voltage Low Threshold | Edit box | Set the threshold voltage by HEX format |
+| Voltage High Threshold | Edit box | Set the threshold voltage by HEX format |
 
 <!-- image -->
 
@@ -500,11 +500,11 @@ This register tab (Figure 15) displays the contents of each devices'  ADDRESS  a
 
 Figure 15. MAX17823 Evaluation Kit Software (Model/Version/ADC Test Tab)
 
-| Bit 15   | Bit 14   | Bit 13   | Bit 12   | Bit 11   | Bit 10   | Bit 9    | Bit 8    |
-|----------|----------|----------|----------|----------|----------|----------|----------|
-| 1        | 0        | 0        | 0        | 0        | 0        | 1        | 0        |
-| Bit 7    | Bit 6    | Bit 5    | Bit 4    | Bit 3    | Bit 2    | Bit 1    | Bit 0    |
-| 0        | 0        | 1        | 1        | VER[3:0] | VER[3:0] | VER[3:0] | VER[3:0] |
+| Bit 15 | Bit 14 | Bit 13 | Bit 12 | Bit 11 | Bit 10 | Bit 9 | Bit 8 |
+| - | - | - | - | - | - | - | - |
+| 1 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
+| Bit 7 | Bit 6 | Bit 5 | Bit 4 | Bit 3 | Bit 2 | Bit 1 | Bit 0 |
+| 0 | 0 | 1 | 1 | VER[3:0] | VER[3:0] | VER[3:0] | VER[3:0] |
 
 <!-- image -->
 
@@ -635,26 +635,26 @@ When using actual or emulated battery cells, keep in mind the following cell-con
 
 ## Table 14. Switch SW1 Description
 
-| SW1      | CELL-STACK VOLTAGE                 | CONNECTION                                         |
-|----------|------------------------------------|----------------------------------------------------|
-| All off* | 2-12 battery cells                 | Cells cascaded between BAT0 and BAT12              |
-| All on   | DC power supply to emulate battery | See step 10 in the Quick Star t, Procedure section |
+| SW1 | CELL-STACK VOLTAGE | CONNECTION |
+| - | - | - |
+| All off* | 2-12 battery cells | Cells cascaded between BAT0 and BAT12 |
+| All on | DC power supply to emulate battery | See step 10 in the Quick Star t, Procedure section |
 
 ## Table 15. Jumpers JU2-JU12and JU102-JU112 Description
 
-| NO. OF CELLS   | SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   |
-|----------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|
-| NO. OF CELLS   | CELL 2           | CELL 3           | CELL 4           | CELL 5           | CELL 6           | CELL 7           | CELL 8           | CELL 9           | CELL 10          | CELL 11          | CELL12           |
-| 3              | Off              | Off              | On               | On               | On               | On               | On               | On               | On               | On               | On               |
-| 4              | Off              | Off              | Off              | On               | On               | On               | On               | On               | On               | On               | On               |
-| 5              | Off              | Off              | Off              | Off              | On               | On               | On               | On               | On               | On               | On               |
-| 6              | Off              | Off              | Off              | Off              | Off              | On               | On               | On               | On               | On               | On               |
-| 7              | Off              | Off              | Off              | Off              | Off              | Off              | On               | On               | On               | On               | On               |
-| 8              | Off              | Off              | Off              | Off              | Off              | Off              | Off              | On               | On               | On               | On               |
-| 9              | Off              | Off              | Off              | Off              | Off              | Off              | Off              | Off              | On               | On               | On               |
-| 10             | Off              | Off              | Off              | Off              | Off              | Off              | Off              | Off              | Off              | On               | On               |
-| 11             | Off              | Off              | Off              | Off              | Off              | Off              | Off              | Off              | Off              | Off              | On               |
-| 12*            | Off              | Off              | Off              | Off              | Off              | Off              | Off              | Off              | Off              | Off              | Off              |
+| NO. OF CELLS | SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | SHUNT POSITION |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| NO. OF CELLS | CELL 2 | CELL 3 | CELL 4 | CELL 5 | CELL 6 | CELL 7 | CELL 8 | CELL 9 | CELL 10 | CELL 11 | CELL12 |
+| 3 | Off | Off | On | On | On | On | On | On | On | On | On |
+| 4 | Off | Off | Off | On | On | On | On | On | On | On | On |
+| 5 | Off | Off | Off | Off | On | On | On | On | On | On | On |
+| 6 | Off | Off | Off | Off | Off | On | On | On | On | On | On |
+| 7 | Off | Off | Off | Off | Off | Off | On | On | On | On | On |
+| 8 | Off | Off | Off | Off | Off | Off | Off | On | On | On | On |
+| 9 | Off | Off | Off | Off | Off | Off | Off | Off | On | On | On |
+| 10 | Off | Off | Off | Off | Off | Off | Off | Off | Off | On | On |
+| 11 | Off | Off | Off | Off | Off | Off | Off | Off | Off | Off | On |
+| 12* | Off | Off | Off | Off | Off | Off | Off | Off | Off | Off | Off |
 
 Evaluates: MAX17823B
 
@@ -674,37 +674,37 @@ When  using  actual  battery  cells,  connect  them  across the  appropriate  BA
 
 ## Table 16. 8-Cell Connection
 
-| CELL   | + TERMINAL              | - TERMINAL              |
-|--------|-------------------------|-------------------------|
-| 1      | BAT1_                   | BAT0_                   |
-| 2      | BAT2_                   | BAT1_                   |
-| 3      | BAT3_                   | BAT2_                   |
-| 4      | BAT4_                   | BAT3_                   |
-| 5      | BAT5_                   | BAT4_                   |
-| 6      | BAT6_                   | BAT5_                   |
-| 7      | BAT7_                   | BAT6_                   |
-| 8      | BAT8_                   | BAT7_                   |
-| -      | BAT9_shorted to BAT8_   | BAT9_shorted to BAT8_   |
-| -      | BAT10_shorted to BAT9_  | BAT10_shorted to BAT9_  |
-| -      | BAT11_shorted to BAT10_ | BAT11_shorted to BAT10_ |
-| -      | BAT12_shorted to BAT11_ | BAT12_shorted to BAT11_ |
+| CELL | + TERMINAL | - TERMINAL |
+| - | - | - |
+| 1 | BAT1_ | BAT0_ |
+| 2 | BAT2_ | BAT1_ |
+| 3 | BAT3_ | BAT2_ |
+| 4 | BAT4_ | BAT3_ |
+| 5 | BAT5_ | BAT4_ |
+| 6 | BAT6_ | BAT5_ |
+| 7 | BAT7_ | BAT6_ |
+| 8 | BAT8_ | BAT7_ |
+| - | BAT9_shorted to BAT8_ | BAT9_shorted to BAT8_ |
+| - | BAT10_shorted to BAT9_ | BAT10_shorted to BAT9_ |
+| - | BAT11_shorted to BAT10_ | BAT11_shorted to BAT10_ |
+| - | BAT12_shorted to BAT11_ | BAT12_shorted to BAT11_ |
 
 ## Table 17. Header P1 Cell Connections
 
-|   CELL | + TERMINAL   | - TERMINAL   |
-|--------|--------------|--------------|
-|      1 | P1-1         | P1-3         |
-|      2 | P1-3         | P1-5         |
-|      3 | P1-5         | P1-7         |
-|      4 | P1-7         | P1-9         |
-|      5 | P1-9         | P1-11        |
-|      6 | P1-11        | P1-13        |
-|      7 | P1-13        | P1-15        |
-|      8 | P1-15        | P1-17        |
-|      9 | P1-17        | P1-19        |
-|     10 | P1-19        | P1-21        |
-|     11 | P1-21        | P1-23        |
-|     12 | P1-23        | P1-25        |
+| CELL | + TERMINAL | - TERMINAL |
+| - | - | - |
+| 1 | P1-1 | P1-3 |
+| 2 | P1-3 | P1-5 |
+| 3 | P1-5 | P1-7 |
+| 4 | P1-7 | P1-9 |
+| 5 | P1-9 | P1-11 |
+| 6 | P1-11 | P1-13 |
+| 7 | P1-13 | P1-15 |
+| 8 | P1-15 | P1-17 |
+| 9 | P1-17 | P1-19 |
+| 10 | P1-19 | P1-21 |
+| 11 | P1-21 | P1-23 |
+| 12 | P1-23 | P1-25 |
 
 ## Daisy-chain
 
@@ -714,31 +714,31 @@ Table 18 - Table 21 provide the complete pinouts for the interboard connectors p
 
 ## Table 18. Header P2
 
-|   PIN | NET    |
-|-------|--------|
-|     1 | TXUN_A |
-|     2 | TXUP_A |
+| PIN | NET |
+| - | - |
+| 1 | TXUN_A |
+| 2 | TXUP_A |
 
 ## Table 19. Header P3
 
-|   PIN | NET    |
-|-------|--------|
-|     1 | RXUN_A |
-|     2 | RXUP_A |
+| PIN | NET |
+| - | - |
+| 1 | RXUN_A |
+| 2 | RXUP_A |
 
 ## Table 20. Header P5
 
-|   PIN | NET    |
-|-------|--------|
-|     1 | TXLP_A |
-|     2 | TXLN_A |
+| PIN | NET |
+| - | - |
+| 1 | TXLP_A |
+| 2 | TXLN_A |
 
 ## Table 21. Header P6
 
-|   PIN | NET    |
-|-------|--------|
-|     1 | RXLP_A |
-|     2 | RXLN_A |
+| PIN | NET |
+| - | - |
+| 1 | RXLP_A |
+| 2 | RXLN_A |
 
 │
 
@@ -764,53 +764,53 @@ The J4 and J5 header footprints provide direct access to the MAX17823B IC.
 
 ## Table 22. Auxiliary Jumpers
 
-| AUXILIARY INPUT (DEVICE)   | JUMPER*   |
-|----------------------------|-----------|
-| AUXIN1A (U1)               | JU0       |
-| AUXIN2A (U1)               | JU1       |
+| AUXILIARY INPUT (DEVICE) | JUMPER* |
+| - | - |
+| AUXIN1A (U1) | JU0 |
+| AUXIN2A (U1) | JU1 |
 
 ## Table 23. MAX17841 EV kit's J3 Header
 
-|   PIN | NAME     |
-|-------|----------|
-|     1 | GND      |
-|     2 | INT      |
-|     3 | GPIO7    |
-|     4 | COMP_OUT |
-|     5 | GPIO8    |
-|     6 | ALRMUV/  |
-|     7 | DIN      |
-|     8 | ALRMOV/  |
-|     9 | CS/      |
-|    10 | MCLR/    |
-|    11 | SCLK     |
-|    12 | USHDN/   |
-|    13 | DOUT     |
-|    14 | NC       |
-|    15 | VDD      |
-|    16 | NC       |
+| PIN | NAME |
+| - | - |
+| 1 | GND |
+| 2 | INT |
+| 3 | GPIO7 |
+| 4 | COMP_OUT |
+| 5 | GPIO8 |
+| 6 | ALRMUV/ |
+| 7 | DIN |
+| 8 | ALRMOV/ |
+| 9 | CS/ |
+| 10 | MCLR/ |
+| 11 | SCLK |
+| 12 | USHDN/ |
+| 13 | DOUT |
+| 14 | NC |
+| 15 | VDD |
+| 16 | NC |
 
 ## Table 24. HeadersJ1-J4
 
-| PIN NO.   | PIN NAME   | PIN NAME   | PIN NAME   | PIN NAME   |
-|-----------|------------|------------|------------|------------|
-| PIN NO.   | J1         | J2         | J3         | J4         |
-| 1         | NC         | GPIO0      | SW0        | SW8        |
-| 2         | AGND       | NC         | C0         | C8         |
-| 3         | SHDNL/     | NC         | SW1        | SW9        |
-| 4         | AGND       | TXLP       | C1         | C9         |
-| 5         | VAA        | TXLN       | SW2        | SW10       |
-| 6         | TXUN       | VDDL2      | C2         | C10        |
-| 7         | TXUP       | GNDL2      | SW3        | SW11       |
-| 8         | GNDL1      | RXLP       | C3         | C11        |
-| 9         | VDDL1      | RXLN       | SW4        | SW12       |
-| 10        | GNDL3      | NC         | C4         | C12        |
-| 11        | VDDL3      | NC         | SW5        | VBLKP      |
-| 12        | RXUN       | CTG        | C5         | NC         |
-| 13        | RXUP       | AUXIN2     | SW6        | HV         |
-| 14        | GPIO3      | AUXIN1     | C6         | DCIN       |
-| 15        | GPIO2      | AGND       | SW7        | CPP        |
-| 16        | GPIO1      | THRM       | C7         | CPN        |
+| PIN NO. | PIN NAME | PIN NAME | PIN NAME | PIN NAME |
+| - | - | - | - | - |
+| PIN NO. | J1 | J2 | J3 | J4 |
+| 1 | NC | GPIO0 | SW0 | SW8 |
+| 2 | AGND | NC | C0 | C8 |
+| 3 | SHDNL/ | NC | SW1 | SW9 |
+| 4 | AGND | TXLP | C1 | C9 |
+| 5 | VAA | TXLN | SW2 | SW10 |
+| 6 | TXUN | VDDL2 | C2 | C10 |
+| 7 | TXUP | GNDL2 | SW3 | SW11 |
+| 8 | GNDL1 | RXLP | C3 | C11 |
+| 9 | VDDL1 | RXLN | SW4 | SW12 |
+| 10 | GNDL3 | NC | C4 | C12 |
+| 11 | VDDL3 | NC | SW5 | VBLKP |
+| 12 | RXUN | CTG | C5 | NC |
+| 13 | RXUP | AUXIN2 | SW6 | HV |
+| 14 | GPIO3 | AUXIN1 | C6 | DCIN |
+| 15 | GPIO2 | AGND | SW7 | CPP |
+| 16 | GPIO1 | THRM | C7 | CPN |
 
 │
 
@@ -966,9 +966,9 @@ Note: Input voltage is floating in this case, so measurement values will not be 
 
 Note: For C0 and AGND open test, a Schottky diode was added in parallel with the C0/C1 ESD diode on the EV kit to allow return current path through C1.
 
-| Cell No         |   Cell1 |   Cell2 |   Cell3 |   Cell4 |   Cell5 |   Cell6 |   Cell7 |   Cell8 |   Cell9 |   Cell10 |   Cell11 |   Cell12 |
-|-----------------|---------|---------|---------|---------|---------|---------|---------|---------|---------|----------|----------|----------|
-| Voltage (Volts) |    2.48 |    0.00 |    2.77 |    0.00 |    2.77 |    0.00 |    2.77 |    0.00 |    2.80 |     0.00 |     2.77 |     0.00 |
+| Cell No | Cell1 | Cell2 | Cell3 | Cell4 | Cell5 | Cell6 | Cell7 | Cell8 | Cell9 | Cell10 | Cell11 | Cell12 |
+| - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Voltage (Volts) | 2.48 | 0.00 | 2.77 | 0.00 | 2.77 | 0.00 | 2.77 | 0.00 | 2.80 | 0.00 | 2.77 | 0.00 |
 
 - ALRTFMEA in STATUS register set to 1.
 - ALRTBALSW in FMEA register set to 1.
@@ -976,9 +976,9 @@ Note: For C0 and AGND open test, a Schottky diode was added in parallel with the
 
 ## Sub-test2: C12 and DCIN
 
-| Cell No         |   Cell1 |   Cell2 |   Cell3 |   Cell4 |   Cell5 |   Cell6 |   Cell7 |   Cell8 |   Cell9 |   Cell10 |   Cell11 |   Cell12 |
-|-----------------|---------|---------|---------|---------|---------|---------|---------|---------|---------|----------|----------|----------|
-| Voltage (Volts) |    0.00 |    2.77 |    0.00 |    2.77 |    0.00 |    2.77 |    0.00 |    2.77 |    0.00 |     2.75 |     0.00 |     2.49 |
+| Cell No | Cell1 | Cell2 | Cell3 | Cell4 | Cell5 | Cell6 | Cell7 | Cell8 | Cell9 | Cell10 | Cell11 | Cell12 |
+| - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Voltage (Volts) | 0.00 | 2.77 | 0.00 | 2.77 | 0.00 | 2.77 | 0.00 | 2.77 | 0.00 | 2.75 | 0.00 | 2.49 |
 
 - ALRTFMEA in STATUS register set to 1.
 - ALRTBALSW in FMEA register set to 1.
@@ -986,9 +986,9 @@ Note: For C0 and AGND open test, a Schottky diode was added in parallel with the
 
 ## Sub-test3: C1
 
-| Cell No         |   Cell1 |   Cell2 |   Cell3 |   Cell4 |   Cell5 |   Cell6 |   Cell7 |   Cell8 |   Cell9 |   Cell10 |   Cell11 |   Cell12 |
-|-----------------|---------|---------|---------|---------|---------|---------|---------|---------|---------|----------|----------|----------|
-| Voltage (Volts) |    2.56 |    0.00 |    2.78 |    0.00 |    2.77 |    0.00 |    2.80 |    0.00 |    2.77 |     0.00 |     2.78 |     0.00 |
+| Cell No | Cell1 | Cell2 | Cell3 | Cell4 | Cell5 | Cell6 | Cell7 | Cell8 | Cell9 | Cell10 | Cell11 | Cell12 |
+| - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Voltage (Volts) | 2.56 | 0.00 | 2.78 | 0.00 | 2.77 | 0.00 | 2.80 | 0.00 | 2.77 | 0.00 | 2.78 | 0.00 |
 
 - ALRTFMEA in STATUS register set to 1.
 - ALRTBALSW in FMEA register set to 1.
@@ -1011,9 +1011,9 @@ The  preceding  values  were  chosen  as  typical Vds  =  0.75V  using  the  150
 
 ## Sub-test4: C4:
 
-| Cell No         |   Cell1 |   Cell2 |   Cell3 |   Cell4 |   Cell5 |   Cell6 |   Cell7 |   Cell8 |   Cell9 |   Cell10 |   Cell11 |   Cell12 |
-|-----------------|---------|---------|---------|---------|---------|---------|---------|---------|---------|----------|----------|----------|
-| Voltage (Volts) |    0.00 |    2.78 |    0.00 |    2.54 |    0.00 |    2.77 |    0.00 |    2.77 |    0.00 |     2.75 |     0.00 |     2.77 |
+| Cell No | Cell1 | Cell2 | Cell3 | Cell4 | Cell5 | Cell6 | Cell7 | Cell8 | Cell9 | Cell10 | Cell11 | Cell12 |
+| - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Voltage (Volts) | 0.00 | 2.78 | 0.00 | 2.54 | 0.00 | 2.77 | 0.00 | 2.77 | 0.00 | 2.75 | 0.00 | 2.77 |
 
 - ALRTFMEA in STATUS register set to 1.
 - ALRTBALSW in FMEA register set to 1.
@@ -1021,9 +1021,9 @@ The  preceding  values  were  chosen  as  typical Vds  =  0.75V  using  the  150
 
 ## Sub-test5: C8:
 
-| Cell No         |   Cell1 |   Cell2 |   Cell3 |   Cell4 |   Cell5 |   Cell6 |   Cell7 |   Cell8 |   Cell9 |   Cell10 |   Cell11 |   Cell12 |
-|-----------------|---------|---------|---------|---------|---------|---------|---------|---------|---------|----------|----------|----------|
-| Voltage (Volts) |    0.00 |    2.77 |    0.00 |    2.77 |    0.00 |    2.77 |    0.00 |    2.54 |    0.00 |     2.75 |     0.00 |     2.49 |
+| Cell No | Cell1 | Cell2 | Cell3 | Cell4 | Cell5 | Cell6 | Cell7 | Cell8 | Cell9 | Cell10 | Cell11 | Cell12 |
+| - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Voltage (Volts) | 0.00 | 2.77 | 0.00 | 2.77 | 0.00 | 2.77 | 0.00 | 2.54 | 0.00 | 2.75 | 0.00 | 2.49 |
 
 - ALRTFMEA in STATUS register set to 1.
 - ALRTBALSW in FMEA register set to 1.
@@ -1031,8 +1031,8 @@ The  preceding  values  were  chosen  as  typical Vds  =  0.75V  using  the  150
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17823EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -1045,40 +1045,40 @@ Evaluates: MAX17823B
 
 ## MAX17823 EV Kit Bill of Materials
 
-| REF_DES                                                     |   QTY | DESCRIPTION                                                       | MFG PART #            | MFG          |
-|-------------------------------------------------------------|-------|-------------------------------------------------------------------|-----------------------|--------------|
-| C2, C84, C102                                               |     4 | 0.47μF ±10%, 16V X7R ceramic capacitor (0603)                     | C1608X7R1C474K        | TDK          |
-| C3                                                          |     1 | 1μF ±10%, 16V X7R ceramic capacitor (0603)                        | GRM188R71C105K        | MURATA       |
-| C5                                                          |     1 | 2.2µ F ±10%, 100V X7R ceramic capacitor (1210)                    | GRM32ER72A225K        | MURATA       |
-| C23                                                         |     1 | 4.7µ F ±10%, 50V X7R ceramic capacitor (1210)                     | GRM32ER71H475KA88L    | MURATA       |
-| C6-C17, C25                                                 |    37 | 0.1μF ±10%, 100V X7R ceramic capacitor, automotive grade (0805)   | GCM21BR72A104KA37L    | MURATA       |
-| C41-C52, C67-C78                                            |    37 | 0.1μF ±10%, 100V X7R ceramic capacitor, automotive grade (0805)   | GCM21BR72A104KA37L    | MURATA       |
-| C24                                                         |     1 | 0.1μF ±10%, 100V X7R ceramic capacitor automotive grade (0603)    | GCM188R72A104KA64D    | MURATA       |
-| C18, C19, C20                                               |     3 | 100pF ±5%, 50V C0G ceramic capacitor (0402)                       | GRM1555C1H101J        | MURATA       |
-| C21                                                         |     1 | 1000pF ±10%, 25V X7R ceramic capacitor, automotive grade (0603)   | GCM188R71E102K        | MURATA       |
-| C40                                                         |     1 | 1µ F ±10%, 100V X7R ceramic capacitor (1206)                      | GRM31CR72A105K        | MURATA       |
-| C53, C54, C79, C81                                          |     4 | 15pF ±5%, 100V C0G ceramic capacitor, automotive grade (0603)     | GCM1885C2A150J        | MURATA       |
-| C1, C57, C58, C83                                           |     4 | 2200pF ±5%, 630V C0G ceramic capacitor, auto grade (1206)         | CGA5H4C0G2J222J       | TDK          |
-| C27                                                         |     1 | 0.47µ F ±10%, 100V X7S ceramic capacitor, automotive grade (0805) | CGA4J3X7S2A474K/ SOFT | TDK          |
-| C1001, C1002, C1003                                         |     3 | 0.1μF ±10%, 50V X7R ceramic capacitor (0603)                      | GRM188R71H104K        | MURATA       |
-| D14, D27                                                    |     2 | Unidirectional ESD protection diode (SOD323)                      | PESD5V0U1UA           | NXP          |
-| D1, D2, D7, D11                                             |     4 | ESD protection diode (SOT-23)                                     | PESD1CAN              | NXP          |
-| D9, D10, D12, D13                                           |     4 | 1A, 150V diode POWERDI®123                                        | DFLS1150-7            | DIODES INC   |
-| D28,D29                                                     |     2 | Dual switching common cathode diode                               | BAV70LT3              | ON           |
-| J5                                                          |     1 | 26-pin dual row (2x13) header (0.1in centers)                     | PEC36DAAN             | SULLINS      |
-| JU0-JU3, JU14-JU19, CELL2-CELL12                            |    21 | 2-pin header (0.1in centers)                                      | PEC36SAAN             | SULLINS      |
-| L1, L2                                                      |     2 | 2-Line common-mode filter (SMD)                                   | ACT45B-101-2P         | TDK          |
-| P1                                                          |     1 | 15-circuit CLIK-Mate vertical PCB receptacle, 1.50mm pitch        | 5025841570            | MOLEX        |
-| P2, P3, P5, P6, P8,P9                                       |     6 | 2-circuit CLIK-Mate vertical PCB receptacle, 1.50mm pitch         | 5025840270            | MOLEX        |
-| R1                                                          |     1 | 100Ω ±5% resistor (1206)                                          |                       |              |
-| R2                                                          |     1 | 1kΩ ±5% resistor (0603)                                           |                       |              |
-| R3-R15                                                      |    13 | 1kΩ ±1%, resistor (0603)                                          |                       |              |
-| R16-R27,R30,R80,R87- R92,R96,R100,R102- R104,R107,R113-R125 |    39 | 12Ω, 0.5W resistor (1210)                                         | CRCW251212R0F         | VISHAY/ DALE |
-| R28, R29, R56, R57, R60, R61, R64, R65, R75, R76            |    10 | 10kΩ ±1%, resistor (0603)                                         |                       |              |
-| R32, R33, R34, R35                                          |     4 | 150kΩ ±5% resistor (0402)                                         |                       |              |
-| R36-R39, R79, R95, R105, R106, R111, R1016                  |    10 | 0Ω resistor (0603)                                                |                       |              |
-| R40, R62, R63, R66                                          |     4 | 100kΩ ±5%, resistor (0603)                                        |                       |              |
-| R42-R53                                                     |    12 | 2.0kΩ ±0.1% resistor (0805)                                       | ECG ERA-6YEB202V      | PANASONIC    |
+| REF_DES | QTY | DESCRIPTION | MFG PART # | MFG |
+| - | - | - | - | - |
+| C2, C84, C102 | 4 | 0.47μF ±10%, 16V X7R ceramic capacitor (0603) | C1608X7R1C474K | TDK |
+| C3 | 1 | 1μF ±10%, 16V X7R ceramic capacitor (0603) | GRM188R71C105K | MURATA |
+| C5 | 1 | 2.2µ F ±10%, 100V X7R ceramic capacitor (1210) | GRM32ER72A225K | MURATA |
+| C23 | 1 | 4.7µ F ±10%, 50V X7R ceramic capacitor (1210) | GRM32ER71H475KA88L | MURATA |
+| C6-C17, C25 | 37 | 0.1μF ±10%, 100V X7R ceramic capacitor, automotive grade (0805) | GCM21BR72A104KA37L | MURATA |
+| C41-C52, C67-C78 | 37 | 0.1μF ±10%, 100V X7R ceramic capacitor, automotive grade (0805) | GCM21BR72A104KA37L | MURATA |
+| C24 | 1 | 0.1μF ±10%, 100V X7R ceramic capacitor automotive grade (0603) | GCM188R72A104KA64D | MURATA |
+| C18, C19, C20 | 3 | 100pF ±5%, 50V C0G ceramic capacitor (0402) | GRM1555C1H101J | MURATA |
+| C21 | 1 | 1000pF ±10%, 25V X7R ceramic capacitor, automotive grade (0603) | GCM188R71E102K | MURATA |
+| C40 | 1 | 1µ F ±10%, 100V X7R ceramic capacitor (1206) | GRM31CR72A105K | MURATA |
+| C53, C54, C79, C81 | 4 | 15pF ±5%, 100V C0G ceramic capacitor, automotive grade (0603) | GCM1885C2A150J | MURATA |
+| C1, C57, C58, C83 | 4 | 2200pF ±5%, 630V C0G ceramic capacitor, auto grade (1206) | CGA5H4C0G2J222J | TDK |
+| C27 | 1 | 0.47µ F ±10%, 100V X7S ceramic capacitor, automotive grade (0805) | CGA4J3X7S2A474K/ SOFT | TDK |
+| C1001, C1002, C1003 | 3 | 0.1μF ±10%, 50V X7R ceramic capacitor (0603) | GRM188R71H104K | MURATA |
+| D14, D27 | 2 | Unidirectional ESD protection diode (SOD323) | PESD5V0U1UA | NXP |
+| D1, D2, D7, D11 | 4 | ESD protection diode (SOT-23) | PESD1CAN | NXP |
+| D9, D10, D12, D13 | 4 | 1A, 150V diode POWERDI®123 | DFLS1150-7 | DIODES INC |
+| D28,D29 | 2 | Dual switching common cathode diode | BAV70LT3 | ON |
+| J5 | 1 | 26-pin dual row (2x13) header (0.1in centers) | PEC36DAAN | SULLINS |
+| JU0-JU3, JU14-JU19, CELL2-CELL12 | 21 | 2-pin header (0.1in centers) | PEC36SAAN | SULLINS |
+| L1, L2 | 2 | 2-Line common-mode filter (SMD) | ACT45B-101-2P | TDK |
+| P1 | 1 | 15-circuit CLIK-Mate vertical PCB receptacle, 1.50mm pitch | 5025841570 | MOLEX |
+| P2, P3, P5, P6, P8,P9 | 6 | 2-circuit CLIK-Mate vertical PCB receptacle, 1.50mm pitch | 5025840270 | MOLEX |
+| R1 | 1 | 100Ω ±5% resistor (1206) |  |  |
+| R2 | 1 | 1kΩ ±5% resistor (0603) |  |  |
+| R3-R15 | 13 | 1kΩ ±1%, resistor (0603) |  |  |
+| R16-R27,R30,R80,R87- R92,R96,R100,R102- R104,R107,R113-R125 | 39 | 12Ω, 0.5W resistor (1210) | CRCW251212R0F | VISHAY/ DALE |
+| R28, R29, R56, R57, R60, R61, R64, R65, R75, R76 | 10 | 10kΩ ±1%, resistor (0603) |  |  |
+| R32, R33, R34, R35 | 4 | 150kΩ ±5% resistor (0402) |  |  |
+| R36-R39, R79, R95, R105, R106, R111, R1016 | 10 | 0Ω resistor (0603) |  |  |
+| R40, R62, R63, R66 | 4 | 100kΩ ±5%, resistor (0603) |  |  |
+| R42-R53 | 12 | 2.0kΩ ±0.1% resistor (0805) | ECG ERA-6YEB202V | PANASONIC |
 
 │
 
@@ -1086,38 +1086,38 @@ Evaluates: MAX17823B
 
 ## MAX17823 EV Kit Bill of Materials (continued)
 
-| REF_DES                                                                                                                                                                                                           |   QTY | DESCRIPTION                                                                     | MFG PART #           | MFG        |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|---------------------------------------------------------------------------------|----------------------|------------|
-| R31, R41, R58, R59                                                                                                                                                                                                |     4 | 100Ω ±1% resistor (1206)                                                        |                      |            |
-| R54, R55, R77, R78, R67, R68, R70, R72                                                                                                                                                                            |     8 | 26.1Ω ±1% resistor (1206)                                                       |                      |            |
-| R69, R71, R83-R86, R93, R94                                                                                                                                                                                       |     8 | 0Ω resistor (1206)                                                              |                      |            |
-| R73, R74, R81, R82                                                                                                                                                                                                |     4 | 1.5kΩ ±1% resistor (1206)                                                       |                      |            |
-| R110                                                                                                                                                                                                              |     1 | 10.0Ω ±1% resistor (0805)                                                       | ERJ-6ENF10R0V        | PANASONIC  |
-| SW1                                                                                                                                                                                                               |     1 | 12-position SPST DIP switch                                                     | CTS 206-12ST         |            |
-| DCIN, THRM, VDDL1, VDDL2, VDDL3, VDDL4, VAA, VAA, GPIO3_A, GPIO2_A, GPIO1_A, GPIO0_A, HV, TXUP, TXUN, RXUP, RXUN, TXUP_A, TXUN_A, RXUP_A, RXUN_A, TXLP, TXLN, RXLP, RXLN, TXLP_A, TXLN_A, RXLP_A, RXLN_A, /SHDNL\ |    30 | Multipurpose test point, red                                                    | 5010                 | KEYSTONE   |
-| AGND (x6)                                                                                                                                                                                                         |     6 | Multipurpose test point, black                                                  | 5011                 | KEYSTONE   |
-| PACK+, PACK-, BAT0-BAT12, AGND                                                                                                                                                                                    |    16 | 20G tinned copper bus wire formed into 'U' shaped loop (0.25' off the PC board) |                      |            |
-| U1                                                                                                                                                                                                                |     1 | Daisy-chainable analog front end (64L LQFP)                                     | MAX17823GCB/V+       | MAXIM      |
-| U2, U3                                                                                                                                                                                                            |     2 | FMB3906A dual PNP SSOT-6                                                        | FMB3906              | FAIRCHILD  |
-|                                                                                                                                                                                                                   |    21 | Shunt                                                                           | STC02SYAN            | SULLINS    |
-| C4                                                                                                                                                                                                                |     0 | Not Installed, ceramic capacitor (2220)                                         |                      |            |
-| C22                                                                                                                                                                                                               |     0 | Not Installed, ceramic capacitor (1210)                                         |                      |            |
-| C28-C39, C65, C66, C85, C86, C87, C90, C91, C100, C101, C103                                                                                                                                                      |     0 | Not Installed, ceramic capacitor (0603)                                         |                      |            |
-| C61, C62, C92, C93                                                                                                                                                                                                |     0 | Not Installed, ceramic capacitor (0805)                                         |                      |            |
-| C80, C82, C94, C95                                                                                                                                                                                                |     0 | Not Installed, 3-terminal capacitor (0805)                                      |                      |            |
-| D3, D4, D5, D6                                                                                                                                                                                                    |     0 | Not Installed, Zener diode (SOD123)                                             |                      |            |
-| D15-D26                                                                                                                                                                                                           |     0 | Not Installed, unidirectional ESD protection diodes (SOD323)                    | PESD5V0U1UA          | NXP        |
-| D30, D31, D32, D33                                                                                                                                                                                                |     0 | Not Installed, 100V, 1A Schottky diode (SOD123-FL)                              | MBR1H100SF           | ON         |
-| D34                                                                                                                                                                                                               |     0 | 1A, 150V diode POWERDI®123                                                      | DFLS1150-7           | DIODES INC |
-| J1, J2, J3, J4                                                                                                                                                                                                    |     0 | Not Installed, 16 -in receptacle (0.1in centers)                                | SSW-116-01-T-S       | SAMTEC     |
-| J6                                                                                                                                                                                                                |     0 | Not Installed, 14-pin dual row shrouded (7x2) header (0.1 in centers)           | SBH11-PBPC-D07-ST-BK | SULLINS    |
-| L3, L4                                                                                                                                                                                                            |     0 | Not Installed, automotive common mode filter                                    |                      |            |
-| R98, R99, R108, R109, R1014, R1015, R112                                                                                                                                                                          |     0 | Not Installed, resistor (0603)                                                  |                      |            |
-| R97, R101                                                                                                                                                                                                         |     0 | Not Installed, 0Ω resistor (1206)                                               |                      |            |
-| D8                                                                                                                                                                                                                |     0 | Not Installed 500mW, 4.3V Zener diode                                           | MMSZ5229BT1G         | ON         |
-| D38                                                                                                                                                                                                               |     0 | Not Installed 1A, 100V diode (SMA)                                              | Semiconductor S1B    | FAIRCHILD  |
-| C26                                                                                                                                                                                                               |     0 | Not Installed 2.2uF ±10%, 100V X7R ceramic capacitor (1210)                     | GRM32ER72A225K       | MURATA     |
-| Pack-out                                                                                                                                                                                                          |     2 | CLIK-MATE crossover cable (2-wire) Rev 3                                        | MAXCLICK-MATE        |            |
+| REF_DES | QTY | DESCRIPTION | MFG PART # | MFG |
+| - | - | - | - | - |
+| R31, R41, R58, R59 | 4 | 100Ω ±1% resistor (1206) |  |  |
+| R54, R55, R77, R78, R67, R68, R70, R72 | 8 | 26.1Ω ±1% resistor (1206) |  |  |
+| R69, R71, R83-R86, R93, R94 | 8 | 0Ω resistor (1206) |  |  |
+| R73, R74, R81, R82 | 4 | 1.5kΩ ±1% resistor (1206) |  |  |
+| R110 | 1 | 10.0Ω ±1% resistor (0805) | ERJ-6ENF10R0V | PANASONIC |
+| SW1 | 1 | 12-position SPST DIP switch | CTS 206-12ST |  |
+| DCIN, THRM, VDDL1, VDDL2, VDDL3, VDDL4, VAA, VAA, GPIO3_A, GPIO2_A, GPIO1_A, GPIO0_A, HV, TXUP, TXUN, RXUP, RXUN, TXUP_A, TXUN_A, RXUP_A, RXUN_A, TXLP, TXLN, RXLP, RXLN, TXLP_A, TXLN_A, RXLP_A, RXLN_A, /SHDNL\ | 30 | Multipurpose test point, red | 5010 | KEYSTONE |
+| AGND (x6) | 6 | Multipurpose test point, black | 5011 | KEYSTONE |
+| PACK+, PACK-, BAT0-BAT12, AGND | 16 | 20G tinned copper bus wire formed into 'U' shaped loop (0.25' off the PC board) |  |  |
+| U1 | 1 | Daisy-chainable analog front end (64L LQFP) | MAX17823GCB/V+ | MAXIM |
+| U2, U3 | 2 | FMB3906A dual PNP SSOT-6 | FMB3906 | FAIRCHILD |
+|  | 21 | Shunt | STC02SYAN | SULLINS |
+| C4 | 0 | Not Installed, ceramic capacitor (2220) |  |  |
+| C22 | 0 | Not Installed, ceramic capacitor (1210) |  |  |
+| C28-C39, C65, C66, C85, C86, C87, C90, C91, C100, C101, C103 | 0 | Not Installed, ceramic capacitor (0603) |  |  |
+| C61, C62, C92, C93 | 0 | Not Installed, ceramic capacitor (0805) |  |  |
+| C80, C82, C94, C95 | 0 | Not Installed, 3-terminal capacitor (0805) |  |  |
+| D3, D4, D5, D6 | 0 | Not Installed, Zener diode (SOD123) |  |  |
+| D15-D26 | 0 | Not Installed, unidirectional ESD protection diodes (SOD323) | PESD5V0U1UA | NXP |
+| D30, D31, D32, D33 | 0 | Not Installed, 100V, 1A Schottky diode (SOD123-FL) | MBR1H100SF | ON |
+| D34 | 0 | 1A, 150V diode POWERDI®123 | DFLS1150-7 | DIODES INC |
+| J1, J2, J3, J4 | 0 | Not Installed, 16 -in receptacle (0.1in centers) | SSW-116-01-T-S | SAMTEC |
+| J6 | 0 | Not Installed, 14-pin dual row shrouded (7x2) header (0.1 in centers) | SBH11-PBPC-D07-ST-BK | SULLINS |
+| L3, L4 | 0 | Not Installed, automotive common mode filter |  |  |
+| R98, R99, R108, R109, R1014, R1015, R112 | 0 | Not Installed, resistor (0603) |  |  |
+| R97, R101 | 0 | Not Installed, 0Ω resistor (1206) |  |  |
+| D8 | 0 | Not Installed 500mW, 4.3V Zener diode | MMSZ5229BT1G | ON |
+| D38 | 0 | Not Installed 1A, 100V diode (SMA) | Semiconductor S1B | FAIRCHILD |
+| C26 | 0 | Not Installed 2.2uF ±10%, 100V X7R ceramic capacitor (1210) | GRM32ER72A225K | MURATA |
+| Pack-out | 2 | CLIK-MATE crossover cable (2-wire) Rev 3 | MAXCLICK-MATE |  |
 
 Evaluates: MAX17823B
 
@@ -1209,10 +1209,10 @@ Evaluates: MAX17823B
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                      | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------|-----------------|
-|                 0 | 7/19            | Initial Release                                                  | -               |
-|                 1 | 10/19           | Updated globally to indicate that the EV kit evaluates MAX17823B | 1-40            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/19 | Initial Release | - |
+| 1 | 10/19 | Updated globally to indicate that the EV kit evaluates MAX17823B | 1-40 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

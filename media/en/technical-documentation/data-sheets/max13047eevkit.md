@@ -7,17 +7,17 @@ The MAX13047E evaluation kit (EV kit) provides a proven design to evaluate the M
 
 The  MAX13047E  EV  kit  PCB  comes  with  a MAX13047EEVB+ installed.
 
-| DESCRIPTION              |   QTY | DESCRIPTION                                                         |
-|--------------------------|-------|---------------------------------------------------------------------|
-| C1, C3, C4, C6           |     4 | 0.1µF ±10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K |
-| C2, C5, C7, C8, C10, C11 |     6 | 1µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K      |
-| C9, C12                  |     2 | 0.01µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C03K |
-| JU1-JU5, JU8, JU9, JU10  |     8 | 3-pin headers                                                       |
-| JU6, JU7                 |     2 | 2-pin headers                                                       |
-| R1-R4                    |     4 | 0 Ω ±5% resistors (0603)                                            |
-| R5                       |     1 | 45.3k Ω ±1% resistor (0603)                                         |
-| R6, R10                  |     2 | 90.9k Ω ±1% resistors (0603)                                        |
-| R7, R8, R9               |     3 | 301 Ω ±1% resistors (0603)                                          |
+| DESCRIPTION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C4, C6 | 4 | 0.1µF ±10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K |
+| C2, C5, C7, C8, C10, C11 | 6 | 1µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K |
+| C9, C12 | 2 | 0.01µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C03K |
+| JU1-JU5, JU8, JU9, JU10 | 8 | 3-pin headers |
+| JU6, JU7 | 2 | 2-pin headers |
+| R1-R4 | 4 | 0 Ω ±5% resistors (0603) |
+| R5 | 1 | 45.3k Ω ±1% resistor (0603) |
+| R6, R10 | 2 | 90.9k Ω ±1% resistors (0603) |
+| R7, R8, R9 | 3 | 301 Ω ±1% resistors (0603) |
 
 ## Features
 
@@ -30,30 +30,30 @@ The  MAX13047E  EV  kit  PCB  comes  with  a MAX13047EEVB+ installed.
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX13047EEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESCRIPTION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| R11-R14       |     0 | Not installed, resistors (0603)                              |
-| U1            |     1 | Dual-channel level translator (10 UTQFN) Maxim MAX13047EEVB+ |
-| U2            |     1 | 1.8V LDO (5 SC70) Maxim MAX8510EXK18+                        |
-| U3            |     1 | 3V LDO (5 SC70) Maxim MAX8510EXK30+                          |
-| U4            |     1 | Resistor-programmable oscillator (8 µSOP) Maxim DS1090U-1+   |
-| U5            |     1 | Resistor-programmable oscillator (8 µSOP) Maxim DS1090U-4+   |
-| U6            |     1 | Dual inverter (6 SC70)                                       |
-| -             |     8 | Shunts                                                       |
-| -             |     1 | PCB: MAX13047E Evaluation Kit+                               |
+| DESCRIPTION | QTY | DESCRIPTION |
+| - | - | - |
+| R11-R14 | 0 | Not installed, resistors (0603) |
+| U1 | 1 | Dual-channel level translator (10 UTQFN) Maxim MAX13047EEVB+ |
+| U2 | 1 | 1.8V LDO (5 SC70) Maxim MAX8510EXK18+ |
+| U3 | 1 | 3V LDO (5 SC70) Maxim MAX8510EXK30+ |
+| U4 | 1 | Resistor-programmable oscillator (8 µSOP) Maxim DS1090U-1+ |
+| U5 | 1 | Resistor-programmable oscillator (8 µSOP) Maxim DS1090U-4+ |
+| U6 | 1 | Dual inverter (6 SC70) |
+| - | 8 | Shunts |
+| - | 1 | PCB: MAX13047E Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX13047E when contacting these component suppliers.
 
@@ -120,28 +120,28 @@ Users can apply a +3V to +5.5V power supply to the VCLK and GND pads once JU8 is
 
 Table 1. MAX13047E EV Kit Jumper Description (JU1-JU10)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                     |
-|----------|------------------|---------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Sets the clock generator to 8MHz for the input signals of I/O_VL1 or I/O_VCC1   |
-| JU1      | 2-3              | Sets the clock generator to 4MHz for the input signals of I/O_VL1 or I/O_VCC1   |
-| JU2      | 1-2*             | Enables the inverter (U6) and sets the inverter's output to VL logic level      |
-| JU2      | 2-3              | Enables the inverter (U6) and sets the inverter's output to VCC logic level     |
-| JU3      | 1-2*             | Connects the 8MHz or 4MHz signal from the inverter to the I/O_VL1 input signal  |
-| JU3      | 2-3              | Connects the 8MHz or 4MHz signal from the inverter to the I/O_VCC1 input signal |
-| JU4      | 1-2*             | Connects the 1MHz signal from the inverter to the I/O_VL2 input signal          |
-| JU4      | 2-3              | Connects the 1MHz signal from the inverter to the I/O_VCC2 input signal         |
-| JU5      | 1-2*             | Enables the MAX13047E for normal operation                                      |
-| JU5      | 2-3              | Sets the MAX13047E to shutdown mode                                             |
-| JU6      | Open*            | Separates the I/O_VL1 signal from the I/O_VL2 signal                            |
-| JU6      | 1-2              | Connects the I/O_VL1 signal to the I/O_VL2 signal                               |
-| JU7      | Open*            | Separates the I/O_VCC1 signal from the I/O_VCC2 signal                          |
-| JU7      | 1-2              | Connects the I/O_VCC1 signal to the I/O_VCC2 signal                             |
-| JU8      | 1-2*             | Enables the clock generators using the MAX13047E VCC logic level                |
-| JU8      | 2-3              | Enables the clock generators using an external supply                           |
-| JU9      | 1-2*             | Sets the MAX13047E VL logic level using the on-board 1.8V LDO                   |
-| JU9      | 2-3              | Sets the MAX13047E VL logic level using an external supply                      |
-| JU10     | 1-2*             | Sets the MAX13047E VCC logic level using the on-board 3.0V LDO                  |
-| JU10     | 2-3              | Sets the MAX13047E VCC logic level using an external supply                     |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Sets the clock generator to 8MHz for the input signals of I/O_VL1 or I/O_VCC1 |
+| JU1 | 2-3 | Sets the clock generator to 4MHz for the input signals of I/O_VL1 or I/O_VCC1 |
+| JU2 | 1-2* | Enables the inverter (U6) and sets the inverter's output to VL logic level |
+| JU2 | 2-3 | Enables the inverter (U6) and sets the inverter's output to VCC logic level |
+| JU3 | 1-2* | Connects the 8MHz or 4MHz signal from the inverter to the I/O_VL1 input signal |
+| JU3 | 2-3 | Connects the 8MHz or 4MHz signal from the inverter to the I/O_VCC1 input signal |
+| JU4 | 1-2* | Connects the 1MHz signal from the inverter to the I/O_VL2 input signal |
+| JU4 | 2-3 | Connects the 1MHz signal from the inverter to the I/O_VCC2 input signal |
+| JU5 | 1-2* | Enables the MAX13047E for normal operation |
+| JU5 | 2-3 | Sets the MAX13047E to shutdown mode |
+| JU6 | Open* | Separates the I/O_VL1 signal from the I/O_VL2 signal |
+| JU6 | 1-2 | Connects the I/O_VL1 signal to the I/O_VL2 signal |
+| JU7 | Open* | Separates the I/O_VCC1 signal from the I/O_VCC2 signal |
+| JU7 | 1-2 | Connects the I/O_VCC1 signal to the I/O_VCC2 signal |
+| JU8 | 1-2* | Enables the clock generators using the MAX13047E VCC logic level |
+| JU8 | 2-3 | Enables the clock generators using an external supply |
+| JU9 | 1-2* | Sets the MAX13047E VL logic level using the on-board 1.8V LDO |
+| JU9 | 2-3 | Sets the MAX13047E VL logic level using an external supply |
+| JU10 | 1-2* | Sets the MAX13047E VCC logic level using the on-board 3.0V LDO |
+| JU10 | 2-3 | Sets the MAX13047E VCC logic level using an external supply |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

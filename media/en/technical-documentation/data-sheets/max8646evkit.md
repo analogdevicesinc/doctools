@@ -5,21 +5,21 @@ The MAX8646 evaluation kit (EV kit) is a fully assembled and tested PCB that dem
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8646EVKIT+ | EV Kit |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| C1, C2A, C2B  |     3 | 22µF ±10%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J226K  |
-| C3, C9        |     2 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K  |
-| C4, C6        |     2 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H103K |
-| C5            |     1 | 1µF ±10%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C105K     |
-| C7, C13, C14  |     0 | Not installed, ceramic capacitors (0603)                          |
-| C8            |     1 | 1000pF, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H102K       |
-| C10           |     1 | 680pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H681K   |
-| C11           |     1 | 1500pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H152K  |
-| C12           |     1 | 33pF ±5pF, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H330CT   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2A, C2B | 3 | 22µF ±10%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J226K |
+| C3, C9 | 2 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K |
+| C4, C6 | 2 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H103K |
+| C5 | 1 | 1µF ±10%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C105K |
+| C7, C13, C14 | 0 | Not installed, ceramic capacitors (0603) |
+| C8 | 1 | 1000pF, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H102K |
+| C10 | 1 | 680pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H681K |
+| C11 | 1 | 1500pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H152K |
+| C12 | 1 | 33pF ±5pF, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H330CT |
 
 ## MAXIM
 
@@ -42,21 +42,21 @@ The MAX8646 evaluation kit (EV kit) is a fully assembled and tested PCB that dem
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                   |
-|---------------|-------|-------------------------------------------------------------------------------------------------------------------------------|
-| C15           |     1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H102K                                                              |
-| JU1, JU2      |     2 | 2-pin headers                                                                                                                 |
-| JU3, JU4      |     2 | 3-pin headers                                                                                                                 |
-| L1            |     1 | 0.47µH, 7.6m Ω , 9.6A inductor (7.7mm x 7mm x 2mm) TOKO FDV0620-R47                                                           |
-| R1            |     1 | 10 Ω ±5% resistor (0603) lead free                                                                                            |
-| R2            |     1 | 10k Ω ±5% resistor (0603) lead free                                                                                           |
-| R3            |     1 | 1k Ω ±5% resistor (0603) lead free                                                                                            |
-| R4            |     1 | 3.57k Ω ±1% resistor (0603) lead free                                                                                         |
-| R5            |     1 | 20k Ω ±5% resistor (0603) lead free                                                                                           |
-| R6            |     1 | 432 Ω ±1% resistor (0603) lead free                                                                                           |
-| R7            |     1 | 49.9k Ω ±1% resistor (0603) lead free                                                                                         |
-| R8            |     0 | Not installed, resistor (0603). Must be 8.06k Ω ±1% resistor (0603) when populated for adjustable output voltage programming. |
-| R9            |     0 | Not installed, resistor (0603) for adjustable output voltage programming                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C15 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H102K |
+| JU1, JU2 | 2 | 2-pin headers |
+| JU3, JU4 | 2 | 3-pin headers |
+| L1 | 1 | 0.47µH, 7.6m Ω , 9.6A inductor (7.7mm x 7mm x 2mm) TOKO FDV0620-R47 |
+| R1 | 1 | 10 Ω ±5% resistor (0603) lead free |
+| R2 | 1 | 10k Ω ±5% resistor (0603) lead free |
+| R3 | 1 | 1k Ω ±5% resistor (0603) lead free |
+| R4 | 1 | 3.57k Ω ±1% resistor (0603) lead free |
+| R5 | 1 | 20k Ω ±5% resistor (0603) lead free |
+| R6 | 1 | 432 Ω ±1% resistor (0603) lead free |
+| R7 | 1 | 49.9k Ω ±1% resistor (0603) lead free |
+| R8 | 0 | Not installed, resistor (0603). Must be 8.06k Ω ±1% resistor (0603) when populated for adjustable output voltage programming. |
+| R9 | 0 | Not installed, resistor (0603) for adjustable output voltage programming |
 
 1
 
@@ -66,12 +66,12 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                     |
-|---------------|-------|-------------------------------------------------|
-| R10           |     1 | 2.2 Ω ±5% resistor (0603) lead free             |
-| U1            |     1 | Step-down regulator (24 TQFN) Maxim MAX8646ETG+ |
-| -             |     5 | Shunts                                          |
-| -             |     1 | PCB: MAX8646 Evaluation Kit+                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R10 | 1 | 2.2 Ω ±5% resistor (0603) lead free |
+| U1 | 1 | Step-down regulator (24 TQFN) Maxim MAX8646ETG+ |
+| - | 5 | Shunts |
+| - | 1 | PCB: MAX8646 Evaluation Kit+ |
 
 ## Quick Start
 
@@ -101,10 +101,10 @@ The MAX8646 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Component Suppliers
 
-| SUPPLIER           | PHONE        | WEBSITE               |
-|--------------------|--------------|-----------------------|
-| TDK Corp.          | 847-803-6100 | www.component.tdk.com |
-| TOKO America, Inc. | 847-297-0070 | www.tokoam.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX8646 when contacting these component suppliers.
 
@@ -116,17 +116,17 @@ The MAX8646 EV kit comes preset to a 2.5V output voltage. As shown in Table 1, t
 
 ## Table 1. CTL1 and CTL2 Output Voltage Selection
 
-| CTL1/JU3    | CTL2/JU4    | V OUT (V)               |
-|-------------|-------------|-------------------------|
-| 2-3         | 2-3         | 0.6 or external divider |
-| 1-2         | 1-2         | 0.7                     |
-| 2-3         | Unconnected | 0.8                     |
-| 2-3         | 1-2         | 1.0                     |
-| Unconnected | 2-3         | 1.2                     |
-| Unconnected | Unconnected | 1.5                     |
-| Unconnected | 1-2         | 1.8                     |
-| 1-2         | 2-3         | 2.0                     |
-| 1-2         | Unconnected | 2.5                     |
+| CTL1/JU3 | CTL2/JU4 | V OUT (V) |
+| - | - | - |
+| 2-3 | 2-3 | 0.6 or external divider |
+| 1-2 | 1-2 | 0.7 |
+| 2-3 | Unconnected | 0.8 |
+| 2-3 | 1-2 | 1.0 |
+| Unconnected | 2-3 | 1.2 |
+| Unconnected | Unconnected | 1.5 |
+| Unconnected | 1-2 | 1.8 |
+| 1-2 | 2-3 | 2.0 |
+| 1-2 | Unconnected | 2.5 |
 
 When the output voltage of the MAX8646 is programmed to a preset voltage, Ri is internal to the IC and R9 is not installed (Figure 1b).
 
@@ -224,10 +224,10 @@ Figure 7. MAX8646 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                              | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------------------|-----------------|
-|                 0 | 10/06           | Initial release                                                          | -               |
-|                 1 | 6/08            | Changed value of soft-start capacitor C8 to incorporate prebias feature. | 1, 3, 4         |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/06 | Initial release | - |
+| 1 | 6/08 | Changed value of soft-start capacitor C8 to incorporate prebias feature. | 1, 3, 4 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

@@ -9,29 +9,29 @@ The MAX2306/MAX2308/MAX2309 evaluation kits (EV kits)  simplify testing of the M
 
 The EV kits provide 50 Ω SMA connectors for all signal inputs and outputs. A varactor-based tank circuit is provided for the on-chip VCO and can be tuned by a potentiometer or an external voltage or phase-locked with the on-chip phase-locked loop (PLL).
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                                     |
-|-----------------------------|-------|-----------------------------------------------------------------|
-| C1, C33, C34                |     3 | 47pF ± 10%, 25V min ceramic capacitors (0402)                   |
-| C2                          |     1 | 2pF ± 0.1pF, 25V min ceramic capacitor (0402) (MAX2306)         |
-| C3                          |     1 | 33pF ± 10%, 25V min ceramic capacitor (0402) (MAX2306)          |
-| C4                          |     1 | 33pF ± 10%, 25V min ceramic capacitor (0402) (MAX2306/MAX2309)  |
-| C5                          |     1 | 2pF ± 0.1pF, 25V min ceramic capacitor (0402) (MAX2306/MAX2308) |
-| C6                          |     1 | 33pF ± 10%, 25V min ceramic capacitor (0402)                    |
-| C7                          |     1 | 33pF ± 10%, 25V min ceramic capacitor (0402) (MAX2306/MAX2308)  |
-| C8, C12, C23, C24, C25, C31 |     6 | 330pF ± 10%, 25V min ceramic capacitors (0402)                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C33, C34 | 3 | 47pF ± 10%, 25V min ceramic capacitors (0402) |
+| C2 | 1 | 2pF ± 0.1pF, 25V min ceramic capacitor (0402) (MAX2306) |
+| C3 | 1 | 33pF ± 10%, 25V min ceramic capacitor (0402) (MAX2306) |
+| C4 | 1 | 33pF ± 10%, 25V min ceramic capacitor (0402) (MAX2306/MAX2309) |
+| C5 | 1 | 2pF ± 0.1pF, 25V min ceramic capacitor (0402) (MAX2306/MAX2308) |
+| C6 | 1 | 33pF ± 10%, 25V min ceramic capacitor (0402) |
+| C7 | 1 | 33pF ± 10%, 25V min ceramic capacitor (0402) (MAX2306/MAX2308) |
+| C8, C12, C23, C24, C25, C31 | 6 | 330pF ± 10%, 25V min ceramic capacitors (0402) |
 
 ## Component List
 
-| DESIGNATION                                                                        |   QTY | DESCRIPTION                                                       |
-|------------------------------------------------------------------------------------|-------|-------------------------------------------------------------------|
-| C9, C10, C11, C13, C14, C15, C21, C22, C28, C30, C35, C37, C38, C42, C46, C57, C59 |    15 | 0.01µF ± 10%, 25V min ceramic capacitors (0402)                   |
-| C16                                                                                |     1 | 3.0pF ± 0.1pF, 25V min ceramic capacitor (0402) (MAX2306/MAX2308) |
-| C18                                                                                |     1 | 0.01µF ± 1%, 25V min ceramic capacitor (0402) (MAX2306/MAX2308)   |
-| C19, C20                                                                           |     2 | 10pF ± 10%, 25V min ceramic capacitors (0402)                     |
-| C27, C56, C58                                                                      |     3 | 10µF ± 10%, 16V min tantalum capacitors AVX TAJC106K016           |
-| C29                                                                                |     1 | 0.068µF ± 10%, 25V min ceramic capacitor (0402)                   |
-| C36                                                                                |     0 | Open                                                              |
-| C43                                                                                |     1 | 1000pF ± 10% capacitor (0402) (MAX2309)                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C9, C10, C11, C13, C14, C15, C21, C22, C28, C30, C35, C37, C38, C42, C46, C57, C59 | 15 | 0.01µF ± 10%, 25V min ceramic capacitors (0402) |
+| C16 | 1 | 3.0pF ± 0.1pF, 25V min ceramic capacitor (0402) (MAX2306/MAX2308) |
+| C18 | 1 | 0.01µF ± 1%, 25V min ceramic capacitor (0402) (MAX2306/MAX2308) |
+| C19, C20 | 2 | 10pF ± 10%, 25V min ceramic capacitors (0402) |
+| C27, C56, C58 | 3 | 10µF ± 10%, 16V min tantalum capacitors AVX TAJC106K016 |
+| C29 | 1 | 0.068µF ± 10%, 25V min ceramic capacitor (0402) |
+| C36 | 0 | Open |
+| C43 | 1 | 1000pF ± 10% capacitor (0402) (MAX2309) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -51,64 +51,64 @@ Features
 
 ## Ordering Information
 
-| PART TEMP. RANGE            | IC PACKAGE   |
-|-----------------------------|--------------|
-| MAX2306EVKIT -40°C to +85°C | 28 QSOP-EP*  |
-| MAX2308EVKIT -40°C to +85°C | 28 QSOP-EP*  |
-| MAX2309EVKIT -40°C to +85°C | 28 QSOP-EP*  |
+| PART TEMP. RANGE | IC PACKAGE |
+| - | - |
+| MAX2306EVKIT -40°C to +85°C | 28 QSOP-EP* |
+| MAX2308EVKIT -40°C to +85°C | 28 QSOP-EP* |
+| MAX2309EVKIT -40°C to +85°C | 28 QSOP-EP* |
 
 ## MAX2306/MAX2308/MAX2309 Evaluation Kits
 
 ## Component List (continued)
 
-| DESIGNATION                            |   QTY | DESCRIPTION                                            |
-|----------------------------------------|-------|--------------------------------------------------------|
-| R5                                     |       | 10k Ω ± 5% resistor (0402) (MAX2306/MAX2308)           |
-| R6                                     |     1 | 100 Ω ± 5% resistor (0402) (MAX2306/MAX2309)           |
-| R8, R14, R16, R18                      |     4 | 100 Ω ±5% resistors (0402)                             |
-| R7                                     |     1 | 49.9 Ω ± 1% resistor (0402)                            |
-| R9                                     |     1 | 681 Ω ± 1% resistor (0402)                             |
-| R10                                    |     1 | 4.7k Ω ± 5% resistor (0402)                            |
-| R11, R19, R31, R32, R33, R34, R40, R81 |     8 | 5k Ω ± 5% resistors (0402)                             |
-| R12, R22                               |     2 | 47k Ω ± 5% resistors (0402)                            |
-| R13, R24                               |     2 | 10k Ω Bourns variable resistors, Digi-Key 3296W-104-ND |
-| R15, R17                               |     2 | 100 Ω ± 5% resistors (0402) (MAX2309)                  |
-| R20, R21, R25, R35                     |     0 | Open                                                   |
-| R23                                    |     1 | 2.4k Ω ± 5% resistor (0402)                            |
-| R26                                    |     1 | 47k Ω ± 5% resistor (0402)                             |
-| R41                                    |     1 | 0 Ω resistor (0402) (MAX2306)                          |
-| R44                                    |     1 | 0 Ω resistor (0402) (MAX2309)                          |
-| J18                                    |     1 | 20-pin header                                          |
-| JU3, JU9, JU10, JU11                   |     4 | Two-pin headers                                        |
-| T1                                     |     1 | Balun transformer, Toko DB458-1011                     |
-| U1                                     |     1 | MAX2306EGI, MAX2308EGI, or MAX2309EGI IC               |
-| U2, U3                                 |     2 | MAX4108ESA                                             |
-| None                                   |     1 | MAX2306/MAX2308/MAX2309 circuit board                  |
-| None                                   |     1 | MAX2306/MAX2308/MAX2309 data sheet                     |
-| INTF2300 Interface Board               |     1 | 3-wire programming and interface board                 |
-| None                                   |     1 | 20-pin ribbon cable                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R5 |  | 10k Ω ± 5% resistor (0402) (MAX2306/MAX2308) |
+| R6 | 1 | 100 Ω ± 5% resistor (0402) (MAX2306/MAX2309) |
+| R8, R14, R16, R18 | 4 | 100 Ω ±5% resistors (0402) |
+| R7 | 1 | 49.9 Ω ± 1% resistor (0402) |
+| R9 | 1 | 681 Ω ± 1% resistor (0402) |
+| R10 | 1 | 4.7k Ω ± 5% resistor (0402) |
+| R11, R19, R31, R32, R33, R34, R40, R81 | 8 | 5k Ω ± 5% resistors (0402) |
+| R12, R22 | 2 | 47k Ω ± 5% resistors (0402) |
+| R13, R24 | 2 | 10k Ω Bourns variable resistors, Digi-Key 3296W-104-ND |
+| R15, R17 | 2 | 100 Ω ± 5% resistors (0402) (MAX2309) |
+| R20, R21, R25, R35 | 0 | Open |
+| R23 | 1 | 2.4k Ω ± 5% resistor (0402) |
+| R26 | 1 | 47k Ω ± 5% resistor (0402) |
+| R41 | 1 | 0 Ω resistor (0402) (MAX2306) |
+| R44 | 1 | 0 Ω resistor (0402) (MAX2309) |
+| J18 | 1 | 20-pin header |
+| JU3, JU9, JU10, JU11 | 4 | Two-pin headers |
+| T1 | 1 | Balun transformer, Toko DB458-1011 |
+| U1 | 1 | MAX2306EGI, MAX2308EGI, or MAX2309EGI IC |
+| U2, U3 | 2 | MAX4108ESA |
+| None | 1 | MAX2306/MAX2308/MAX2309 circuit board |
+| None | 1 | MAX2306/MAX2308/MAX2309 data sheet |
+| INTF2300 Interface Board | 1 | 3-wire programming and interface board |
+| None | 1 | 20-pin ribbon cable |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                               |
-|---------------|-------|-----------------------------------------------------------|
-| C44, C47-C53  |     8 | 0.1µF ± 10%, 25V min ceramic capacitors (0402)            |
-| C54, C55      |     2 | 0.1µF ± 10%, 25V min ceramic capacitors (0805)            |
-| C60           |     1 | 0 Ω resistor (0402) (MAX2309)                             |
-| C61           |     1 | 2pF ± 0.1pF, 25V min ceramic capacitor (0402) (MAX2309)   |
-| D2            |     1 | Varactor diode (MAX2306) Alpha SMV1763-079                |
-| D3            |     1 | Varactor diode Alpha SMV1763-079                          |
-| D4            |     1 | Varactor diode (MAX2306/MAX2308) Alpha SMV1763-079        |
-| D5            |     1 | Varactor diode (MAX2306/MAX2309) Alpha SMV1763-079        |
-| L1            |     1 | 33nH inductor (MAX2306) Coilcraft 0603CS-33NXGBC          |
-| L2            |     1 | 33nH inductor (MAX2306/MAX2308) Coilcraft 0603CS-33NXGBC  |
-| L3            |     1 | 120nH inductor (MAX2306/MAX2308) Coilcraft 0603CS-33NXGBC |
-| L4            |     1 | 220nH inductor Coilcraft 0603CS-R22TKBC                   |
-| L5            |     1 | 33nH inductor (MAX2309) Coilcraft 0603CS-33NXGBC          |
-| L6            |     1 | 270nH inductor Toko LL1608-PSR275                         |
-| Q1            |     1 | Open                                                      |
-| R1, R38, R39  |     3 | 0 Ω resistors (0402)                                      |
-| R2            |     1 | 10k Ω ± 5% resistor (0402) (MAX2306)                      |
-| R3            |     1 | 10k Ω ± 5% resistor (0402) (MAX2306/MAX2309)              |
-| R4            |     1 | 10k Ω ± 5% resistor (0402)                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C44, C47-C53 | 8 | 0.1µF ± 10%, 25V min ceramic capacitors (0402) |
+| C54, C55 | 2 | 0.1µF ± 10%, 25V min ceramic capacitors (0805) |
+| C60 | 1 | 0 Ω resistor (0402) (MAX2309) |
+| C61 | 1 | 2pF ± 0.1pF, 25V min ceramic capacitor (0402) (MAX2309) |
+| D2 | 1 | Varactor diode (MAX2306) Alpha SMV1763-079 |
+| D3 | 1 | Varactor diode Alpha SMV1763-079 |
+| D4 | 1 | Varactor diode (MAX2306/MAX2308) Alpha SMV1763-079 |
+| D5 | 1 | Varactor diode (MAX2306/MAX2309) Alpha SMV1763-079 |
+| L1 | 1 | 33nH inductor (MAX2306) Coilcraft 0603CS-33NXGBC |
+| L2 | 1 | 33nH inductor (MAX2306/MAX2308) Coilcraft 0603CS-33NXGBC |
+| L3 | 1 | 120nH inductor (MAX2306/MAX2308) Coilcraft 0603CS-33NXGBC |
+| L4 | 1 | 220nH inductor Coilcraft 0603CS-R22TKBC |
+| L5 | 1 | 33nH inductor (MAX2309) Coilcraft 0603CS-33NXGBC |
+| L6 | 1 | 270nH inductor Toko LL1608-PSR275 |
+| Q1 | 1 | Open |
+| R1, R38, R39 | 3 | 0 Ω resistors (0402) |
+| R2 | 1 | 10k Ω ± 5% resistor (0402) (MAX2306) |
+| R3 | 1 | 10k Ω ± 5% resistor (0402) (MAX2306/MAX2309) |
+| R4 | 1 | 10k Ω ± 5% resistor (0402) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -116,13 +116,13 @@ Features
 
 ## Component Suppliers
 
-| SUPPLIER         | PHONE        | FAX          |
-|------------------|--------------|--------------|
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
 | Alpha Industries | 617-935-5150 | 617-933-2359 |
-| AVX              | 803-946-0690 | 803-626-3123 |
-| Coilcraft        | 847-639-6400 | 847-639-1469 |
-| Murata           | 770-436-1300 | 770-436-3030 |
-| Toko             | 708-297-0070 | 708-699-1194 |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Murata | 770-436-1300 | 770-436-3030 |
+| Toko | 708-297-0070 | 708-699-1194 |
 
 ## Quick Start
 
@@ -144,14 +144,14 @@ Perform the following steps to evaluate the MAX2306/ MAX2308/MAX2309 in CDMA mod
 
 Table 1. Recommended Equipment
 
-| EQUIPMENT                 | DESCRIPTION                                                                                                                                                                                                                    |
-|---------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| RF Signal Generators (2)  | HP 8648A or equivalent. Capable of delivering -70dBm to -10dBm of output power in the 10MHz to 500MHz frequency range. One generator is required to test the receive signal path and the other is for the reference frequency. |
-| Oscilloscope              | For viewing the demodulator outputs.                                                                                                                                                                                           |
-| Power Supply (3)          | Capable of providing at least 100mA at +2.7V to +5.5V.                                                                                                                                                                         |
-| Additional Voltage Source | For external control of VGA (optional).                                                                                                                                                                                        |
-| Personal Computer         | 486DX33 or better, with Windows95 ® or later version of Windows ® operating system and a parallel port.                                                                                                                        |
-| INTF2300 Interface Board  | Provided with EV kit.                                                                                                                                                                                                          |
+| EQUIPMENT | DESCRIPTION |
+| - | - |
+| RF Signal Generators (2) | HP 8648A or equivalent. Capable of delivering -70dBm to -10dBm of output power in the 10MHz to 500MHz frequency range. One generator is required to test the receive signal path and the other is for the reference frequency. |
+| Oscilloscope | For viewing the demodulator outputs. |
+| Power Supply (3) | Capable of providing at least 100mA at +2.7V to +5.5V. |
+| Additional Voltage Source | For external control of VGA (optional). |
+| Personal Computer | 486DX33 or better, with Windows95 ® or later version of Windows ® operating system and a parallel port. |
+| INTF2300 Interface Board | Provided with EV kit. |
 
 Windows95 and Windows are registered trademarks of Microsoft Corp.
 

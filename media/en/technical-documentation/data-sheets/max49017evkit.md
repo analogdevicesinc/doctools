@@ -61,14 +61,14 @@ Similarly,  Hysteresis  to  CHB  is  added  by  appropriately choosing R4, R5 re
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                            |
-|----------|------------------|--------------------------------------------------------|
-| J1       | Installed        | Positive feedback for external hysteresis              |
-| J1       | Not Installed*   | No feedback is connected                               |
-| J2       | Installed        | Inbuilt voltage reference connected to INB+            |
-| J2       | Not Installed*   | Inbuilt voltage reference is not used for driving INB+ |
-| J6       | Installed*       | Connect V DD pin to test point V DD                    |
-| J6       | Not Installed    | V DD pin disconnect from test point V DD               |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J1 | Installed | Positive feedback for external hysteresis |
+| J1 | Not Installed* | No feedback is connected |
+| J2 | Installed | Inbuilt voltage reference connected to INB+ |
+| J2 | Not Installed* | Inbuilt voltage reference is not used for driving INB+ |
+| J6 | Installed* | Connect V DD pin to test point V DD |
+| J6 | Not Installed | V DD pin disconnect from test point V DD |
 
 Evaluates: MAX49017
 
@@ -84,8 +84,8 @@ To configure the EV kit in the window detector application, install jumper J2 an
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX49017EVKIT# | EV Kit |
 
 # RoHS compliant.
@@ -96,24 +96,24 @@ To configure the EV kit in the window detector application, install jumper J2 an
 
 NOTE: DNI--&gt; DO NOT INSTALL(PACKOUT) ; DNP--&gt; DO NOT PROCURE
 
-| ITEM     | REF_ DES                               | DNI/ DNP   | QTY      | MFG PART #                                                                                                                      | MFG                                                   | VALUE             | DESCRIPTION                                                                                                                                                                                          |
-|----------|----------------------------------------|------------|----------|---------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------|-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1        | A1, TP1-TP3                            | -          | 4        | 5011                                                                                                                            | KEYSTONE                                              | N/A               | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                                              |
-| 2        | C1                                     | -          | 1        | C1005X5R1A104K050BA;LMK 105BJ104KV                                                                                              | TDK;TAIYO YUDEN                                       | 0.1UF             | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 10V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 25V;                                                           |
-| 3        | C2                                     | -          | 1        | C1608X8R1E104K080AA                                                                                                             | TDK                                                   | 0.1UF             | TOL=10%; TG=-55 DEGC TO +150 DEGC; TC=X8R                                                                                                                                                            |
-| 4        | C3                                     | -          | 1        | GRM188R71E105KA12; CGA3E1X7R1E105K; TMK107B7105KA; 06033C105KAT2A; GCM188R71E105KA64; C1608X7R1E105K080AE; CGA3E1X7R1E105K080AC | MURATA; TDK;TAIYO YUDEN; AVX; MURATA; TAIYO YUDEN;TDK | 1UF               | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                                                             |
-| 5        | INA+, INB+, INB-, OUTA, OUTB, REF/INA- | -          | 6        | 5012                                                                                                                            | KEYSTONE                                              | N/A               | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                                              |
-| 6        | J1, J2                                 | -          | 2        | PBC02SAAN                                                                                                                       | SULLINS ELECTRONIC S CORP.                            | PBC02SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                                                                                                            |
-| 7        | J6                                     | -          | 1        | 800-10-002-10-001000                                                                                                            | MILLMAX                                               | HEADER_2P         | CONNECTOR, FEMALE, TH, BREAKAWAY, STR, 2PINS                                                                                                                                                         |
-| 8        | R3, R4                                 | -          | 2        | RC1608J000CS;CR0603-J/- 000ELF;RC0603JR-070RL                                                                                   | SAMSUNG ELECTRONIC S;BOURNS; YAGEO PH                 | 0                 | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM                                                                                                                                                 |
-| 9        | SPACER 1- SPACER 4                     | -          | 4        | 9032                                                                                                                            | KEYSTONE KYCON;                                       | 9032              | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                                                                                                            |
-| 10       | SU1, SU2, SU6                          | -          | 3        | S1100-B;SX1100- B;STC02SYAN                                                                                                     | KYCON; SULLINS ELECTRONIC S CORP.                     | SX1100-B          | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED                                                                                              |
-| 11       | U1                                     | -          | 1        | MAX49017ATA/VY+T                                                                                                                | MAXIM                                                 | MAX49017A TA/VY+T | EVKIT PART - IC; MAX49017ATA/VY+T; 1.7V; DUAL NANOPOWER COMPARATOR WITH BUILT-IN REFERENCE; PACKAGE OUTLINE: 21-100185; PACKAGE LAND PATTERN: 90- TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; |
-| 12       | VDD                                    | -          | 1        | 5010                                                                                                                            | KEYSTONE                                              | N/A               | BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                                                                                                                                                   |
-| 13       | PCB                                    | -          | 1        | MAX49017                                                                                                                        | MAXIM                                                 | PCB               | PCB:MAX49017                                                                                                                                                                                         |
-| 14       | C4                                     | DNP        | 0        | C0603C102M3GAC                                                                                                                  | KEMET                                                 | 0.001UF           | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.001UF; 25V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC                                                                                                 |
-| 15       | R1, R2, R5, R6                         | DNP        | 0        | N/A                                                                                                                             | N/A                                                   | OPEN              | PACKAGE OUTLINE 0603 RESISTOR                                                                                                                                                                        |
-| 28 TOTAL | 28 TOTAL                               | 28 TOTAL   | 28 TOTAL | 28 TOTAL                                                                                                                        | 28 TOTAL                                              | 28 TOTAL          | 28 TOTAL                                                                                                                                                                                             |
+| ITEM | REF_ DES | DNI/ DNP | QTY | MFG PART # | MFG | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | A1, TP1-TP3 | - | 4 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 2 | C1 | - | 1 | C1005X5R1A104K050BA;LMK 105BJ104KV | TDK;TAIYO YUDEN | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 10V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 25V; |
+| 3 | C2 | - | 1 | C1608X8R1E104K080AA | TDK | 0.1UF | TOL=10%; TG=-55 DEGC TO +150 DEGC; TC=X8R |
+| 4 | C3 | - | 1 | GRM188R71E105KA12; CGA3E1X7R1E105K; TMK107B7105KA; 06033C105KAT2A; GCM188R71E105KA64; C1608X7R1E105K080AE; CGA3E1X7R1E105K080AC | MURATA; TDK;TAIYO YUDEN; AVX; MURATA; TAIYO YUDEN;TDK | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 5 | INA+, INB+, INB-, OUTA, OUTB, REF/INA- | - | 6 | 5012 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 6 | J1, J2 | - | 2 | PBC02SAAN | SULLINS ELECTRONIC S CORP. | PBC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| 7 | J6 | - | 1 | 800-10-002-10-001000 | MILLMAX | HEADER_2P | CONNECTOR, FEMALE, TH, BREAKAWAY, STR, 2PINS |
+| 8 | R3, R4 | - | 2 | RC1608J000CS;CR0603-J/- 000ELF;RC0603JR-070RL | SAMSUNG ELECTRONIC S;BOURNS; YAGEO PH | 0 | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM |
+| 9 | SPACER 1- SPACER 4 | - | 4 | 9032 | KEYSTONE KYCON; | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| 10 | SU1, SU2, SU6 | - | 3 | S1100-B;SX1100- B;STC02SYAN | KYCON; SULLINS ELECTRONIC S CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| 11 | U1 | - | 1 | MAX49017ATA/VY+T | MAXIM | MAX49017A TA/VY+T | EVKIT PART - IC; MAX49017ATA/VY+T; 1.7V; DUAL NANOPOWER COMPARATOR WITH BUILT-IN REFERENCE; PACKAGE OUTLINE: 21-100185; PACKAGE LAND PATTERN: 90- TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; |
+| 12 | VDD | - | 1 | 5010 | KEYSTONE | N/A | BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| 13 | PCB | - | 1 | MAX49017 | MAXIM | PCB | PCB:MAX49017 |
+| 14 | C4 | DNP | 0 | C0603C102M3GAC | KEMET | 0.001UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.001UF; 25V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC |
+| 15 | R1, R2, R5, R6 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 RESISTOR |
+| 28 TOTAL | 28 TOTAL | 28 TOTAL | 28 TOTAL | 28 TOTAL | 28 TOTAL | 28 TOTAL | 28 TOTAL |
 
 Evaluates: MAX49017
 
@@ -147,10 +147,10 @@ MAX49017 EV Kit-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION               | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------|-----------------|
-|                 0 | 8/19            | Initial release           | -               |
-|                 1 | 8/19            | Updated Bill of Materials | 3               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/19 | Initial release | - |
+| 1 | 8/19 | Updated Bill of Materials | 3 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

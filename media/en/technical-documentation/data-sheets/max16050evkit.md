@@ -11,14 +11,14 @@ The EV kit features RESET output signals to indicate an undervoltage condition, 
 
 The MAX16050 EV kit utilizes two power supplies, one for each IC. Each power supply can range from 2.7V to 13.2V, allowing the user to operate directly from an intermediate bus voltage. The MAX16050 EV kit also requires an additional 2.2V to 5.5V power supply for the pullup resistors' open-drain logic outputs.
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                          |
-|---------------------|-------|----------------------------------------------------------------------|
-| C1, C2, C12         |     0 | Not installed, ceramic capacitors (1206)                             |
-| C3, C13             |     0 | Not installed, ceramic capacitors (0805)                             |
-| C4, C15             |     2 | 0.1µF ±10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E104K  |
-| C5, C14             |     2 | 1µF ±10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E105K    |
-| C6-C9, C16-C19, C22 |     9 | 0.01µF ±10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E103K |
-| C10, C20            |     2 | 1200pF ±5%, 50V C0G ceramic capacitors (0805) Murata GRM2195C1H122J  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C12 | 0 | Not installed, ceramic capacitors (1206) |
+| C3, C13 | 0 | Not installed, ceramic capacitors (0805) |
+| C4, C15 | 2 | 0.1µF ±10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E104K |
+| C5, C14 | 2 | 1µF ±10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E105K |
+| C6-C9, C16-C19, C22 | 9 | 0.01µF ±10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E103K |
+| C10, C20 | 2 | 1200pF ±5%, 50V C0G ceramic capacitors (0805) Murata GRM2195C1H122J |
 
 Features
 
@@ -32,23 +32,23 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16050EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                     |   QTY | DESCRIPTION                                                         |
-|---------------------------------|-------|---------------------------------------------------------------------|
-| C11, C21                        |     2 | 2200pF ±5%, 50V C0G ceramic capacitors (0805) Murata GRM2165C1H222J |
-| GND (3)                         |     3 | PC large black test points                                          |
-| GND (2)                         |     2 | PC mini black test points                                           |
-| J1                              |     1 | 2 x 16 header                                                       |
-| J2                              |     1 | 2 x 20 header                                                       |
-| J3-J6                           |     4 | 2-pin headers                                                       |
-| JU1-JU7, JU10, JU11, JU12, JU15 |    11 | 3-pin headers                                                       |
-| JU8, JU9, JU13, JU14            |     4 | 2-pin headers                                                       |
-| N1, N2                          |     0 | Not installed, n-channel MOSFETs (3 SOT23)                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C11, C21 | 2 | 2200pF ±5%, 50V C0G ceramic capacitors (0805) Murata GRM2165C1H222J |
+| GND (3) | 3 | PC large black test points |
+| GND (2) | 2 | PC mini black test points |
+| J1 | 1 | 2 x 16 header |
+| J2 | 1 | 2 x 20 header |
+| J3-J6 | 4 | 2-pin headers |
+| JU1-JU7, JU10, JU11, JU12, JU15 | 11 | 3-pin headers |
+| JU8, JU9, JU13, JU14 | 4 | 2-pin headers |
+| N1, N2 | 0 | Not installed, n-channel MOSFETs (3 SOT23) |
 
 1
 
@@ -56,19 +56,19 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION                                                                                                           |   QTY | DESCRIPTION                           |
-|-----------------------------------------------------------------------------------------------------------------------|-------|---------------------------------------|
-| OUTPUT1, OUTPUT2, U1_CP_OUT, U1_EN, U1_ OV_OUT , U1_REM, U1_ RESET , U2_CP_OUT, U2_EN, U2_ OV_OUT , U2_REM, U2_ RESET |    12 | PC mini red test points               |
-| R1, R12, R20, R32                                                                                                     |     4 | 86.6k Ω ±1% resistors (0805)          |
-| R2, R4, R10, R13, R22, R24, R30, R33, R36                                                                             |     9 | 16.5k Ω ±1% resistors (0805)          |
-| R3, R23                                                                                                               |     2 | 30.1k Ω ±1% resistors (0805)          |
-| R5, R11, R14, R25, R31, R34, R37                                                                                      |     7 | 10k Ω ±1% resistors (0805)            |
-| R6, R26                                                                                                               |     2 | 634k Ω ±1% resistors (0805)           |
-| R7, R27                                                                                                               |     2 | 261k Ω ±1% resistors (0805)           |
-| R8, R28                                                                                                               |     2 | 698k Ω ±1% resistors (0805)           |
-| R9, R29                                                                                                               |     2 | 61.9k Ω ±1% resistors (0805)          |
-| R15, R21                                                                                                              |     0 | Not installed, resistors-short (0805) |
-| R16-R19, R38-R41                                                                                                      |     8 | 10k Ω ±5% resistor (0805)             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| OUTPUT1, OUTPUT2, U1_CP_OUT, U1_EN, U1_ OV_OUT , U1_REM, U1_ RESET , U2_CP_OUT, U2_EN, U2_ OV_OUT , U2_REM, U2_ RESET | 12 | PC mini red test points |
+| R1, R12, R20, R32 | 4 | 86.6k Ω ±1% resistors (0805) |
+| R2, R4, R10, R13, R22, R24, R30, R33, R36 | 9 | 16.5k Ω ±1% resistors (0805) |
+| R3, R23 | 2 | 30.1k Ω ±1% resistors (0805) |
+| R5, R11, R14, R25, R31, R34, R37 | 7 | 10k Ω ±1% resistors (0805) |
+| R6, R26 | 2 | 634k Ω ±1% resistors (0805) |
+| R7, R27 | 2 | 261k Ω ±1% resistors (0805) |
+| R8, R28 | 2 | 698k Ω ±1% resistors (0805) |
+| R9, R29 | 2 | 61.9k Ω ±1% resistors (0805) |
+| R15, R21 | 0 | Not installed, resistors-short (0805) |
+| R16-R19, R38-R41 | 8 | 10k Ω ±5% resistor (0805) |
 
 ## Quick Start
 
@@ -91,8 +91,8 @@ The MAX16050 EV kit is a fully assembled and tested surface-mount board. Follow 
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX16050 or MAX16051 when contacting these component suppliers.
@@ -109,41 +109,41 @@ Note: Indicate that you are using the MAX16050 or MAX16051 when contacting these
 
 <!-- image -->
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                  |
-|-------------------------|-------|--------------------------------------------------------------|
-| R35                     |     1 | 20.5k Ω ±1% resistor (0805)                                  |
-| SW1                     |     1 | 4-position DIP switch                                        |
-| SW2                     |     1 | 10-position DIP switch                                       |
-| U1_VCC, U2_VCC, VPULLUP |     3 | PC large red test points                                     |
-| U1                      |     1 | 4-channel voltage sequencer (28 TQFN-EP*) Maxim MAX16050ETI+ |
-| U2                      |     1 | 5-channel voltage sequencer (28 TQFN-EP*) Maxim MAX16051ETI+ |
-| -                       |    32 | Shunts (J1, J2, JU1-JU15)                                    |
-| -                       |     1 | PCB: MAX16050 Evaluation Kit+                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R35 | 1 | 20.5k Ω ±1% resistor (0805) |
+| SW1 | 1 | 4-position DIP switch |
+| SW2 | 1 | 10-position DIP switch |
+| U1_VCC, U2_VCC, VPULLUP | 3 | PC large red test points |
+| U1 | 1 | 4-channel voltage sequencer (28 TQFN-EP*) Maxim MAX16050ETI+ |
+| U2 | 1 | 5-channel voltage sequencer (28 TQFN-EP*) Maxim MAX16051ETI+ |
+| - | 32 | Shunts (J1, J2, JU1-JU15) |
+| - | 1 | PCB: MAX16050 Evaluation Kit+ |
 
 ## MAX16050 Evaluation Kit
 
 Table 1. MAX16050/MAX16051 EV Kit Jumper Description
 
-| JUMPER   | JUMPER   | SIGNAL           | SHUNT POSITION   | FUNCTION                                                                          |
-|----------|----------|------------------|------------------|-----------------------------------------------------------------------------------|
-| MAX16050 | MAX16051 | SIGNAL           | SHUNT POSITION   | FUNCTION                                                                          |
-| J1       | J2       | EV kit operation | 1-2*, 2-3        | Demo mode (see Figure 1)                                                          |
-| J1       | J2       | EV kit operation | 2-3 only         | DC-DC mode (see Figure 1)                                                         |
-| JU1      | JU10     | OUT_             | 1-2              | OUT_ connects to VCC through resistor                                             |
-| JU1      | JU10     | OUT_             | 2-3*             | OUT_ connects to VPULLUP through resistor                                         |
-| JU2      | JU11     | EN               | 1-2*             | Controllers enabled at U1_VCC/U2_VCC > 3.2V                                       |
-| JU2      | JU11     | EN               | 2-3              | Controllers disabled                                                              |
-| JU3      | JU12     | OUT3             | 1-2              | Connects to CP_OUT through resistor                                               |
-| JU3      | JU12     | OUT3             | 2-3*             | Connection dependent on jumpers JU1 and JU10 configuration                        |
-| JU4      | -        | SEQ1             | Not installed*   | Sequence order: OUT1, OUT2, OUT3, OUT4                                            |
-| JU5      | -        | SEQ2             | Not installed*   | Sequence order: OUT1, OUT2, OUT3, OUT4                                            |
-| JU6      | -        | SEQ3             | Not installed*   | Sequence order: OUT1, OUT2, OUT3, OUT4                                            |
-| JU7      | JU15     | EN_HOLD          | 1-2*             | Normal operation of EN and SHDN functions                                         |
-| JU7      | JU15     | EN_HOLD          | 2-3              | Ignores high-to-low transitions at SHDN and EN                                    |
-| JU8      | JU13     | SHDN             | Not installed*   | Controller enabled or externally driven                                           |
-| JU8      | JU13     | SHDN             | Installed        | Controllers disabled. Reverse power-down sequencing. RESET asserts low.           |
-| JU9      | JU14     | FAULT            | Not installed*   | Normal operation                                                                  |
-| JU9      | JU14     | FAULT            | Installed        | Disables controller. Initiates simultaneous power-down of OUT. RESET asserts low. |
+| JUMPER | JUMPER | SIGNAL | SHUNT POSITION | FUNCTION |
+| - | - | - | - | - |
+| MAX16050 | MAX16051 | SIGNAL | SHUNT POSITION | FUNCTION |
+| J1 | J2 | EV kit operation | 1-2*, 2-3 | Demo mode (see Figure 1) |
+| J1 | J2 | EV kit operation | 2-3 only | DC-DC mode (see Figure 1) |
+| JU1 | JU10 | OUT_ | 1-2 | OUT_ connects to VCC through resistor |
+| JU1 | JU10 | OUT_ | 2-3* | OUT_ connects to VPULLUP through resistor |
+| JU2 | JU11 | EN | 1-2* | Controllers enabled at U1_VCC/U2_VCC > 3.2V |
+| JU2 | JU11 | EN | 2-3 | Controllers disabled |
+| JU3 | JU12 | OUT3 | 1-2 | Connects to CP_OUT through resistor |
+| JU3 | JU12 | OUT3 | 2-3* | Connection dependent on jumpers JU1 and JU10 configuration |
+| JU4 | - | SEQ1 | Not installed* | Sequence order: OUT1, OUT2, OUT3, OUT4 |
+| JU5 | - | SEQ2 | Not installed* | Sequence order: OUT1, OUT2, OUT3, OUT4 |
+| JU6 | - | SEQ3 | Not installed* | Sequence order: OUT1, OUT2, OUT3, OUT4 |
+| JU7 | JU15 | EN_HOLD | 1-2* | Normal operation of EN and SHDN functions |
+| JU7 | JU15 | EN_HOLD | 2-3 | Ignores high-to-low transitions at SHDN and EN |
+| JU8 | JU13 | SHDN | Not installed* | Controller enabled or externally driven |
+| JU8 | JU13 | SHDN | Installed | Controllers disabled. Reverse power-down sequencing. RESET asserts low. |
+| JU9 | JU14 | FAULT | Not installed* | Normal operation |
+| JU9 | JU14 | FAULT | Installed | Disables controller. Initiates simultaneous power-down of OUT. RESET asserts low. |
 
 *Default position (demo mode operation).
 
@@ -179,13 +179,13 @@ Figure 1. Headers J1/J2 Shunt Configurations for DC-DC and Demo Mode Operation
 
 ## Table 2. Input Channel Threshold Voltages
 
-| INPUT CHANNEL   |   INPUT THRESHOLD VOLTAGE (V) | RESISTORS        |
-|-----------------|-------------------------------|------------------|
-| U1_IN1, U2_IN1  |                          3.13 | R12/R13, R32/R33 |
-| U1_IN2, U2_IN2  |                          2.28 | R9/R10, R29/R30  |
-| U1_IN3, U2_IN3  |                          1.71 | R6/R7, R26/R27   |
-| U1_IN4, U2_IN4  |                          1.43 | R3/R4, R23/R24   |
-| U2_IN5          |                          1.14 | R35/R36          |
+| INPUT CHANNEL | INPUT THRESHOLD VOLTAGE (V) | RESISTORS |
+| - | - | - |
+| U1_IN1, U2_IN1 | 3.13 | R12/R13, R32/R33 |
+| U1_IN2, U2_IN2 | 2.28 | R9/R10, R29/R30 |
+| U1_IN3, U2_IN3 | 1.71 | R6/R7, R26/R27 |
+| U1_IN4, U2_IN4 | 1.43 | R3/R4, R23/R24 |
+| U2_IN5 | 1.14 | R35/R36 |
 
 ## Demo Mode
 
@@ -209,10 +209,10 @@ Caution: When operating the MAX16050 EV kit U1\_VCC or U2\_VCC inputs with power
 
 ## Table 3. Jumpers JU1, JU10 Configuration
 
-| SHUNT POSITION   | OUT_ PULLUP RESISTOR VOLTAGE SOURCE       |
-|------------------|-------------------------------------------|
-| 1-2              | OUT_ connects to VCC through resistor     |
-| 2-3              | OUT_ connects to VPULLUP through resistor |
+| SHUNT POSITION | OUT_ PULLUP RESISTOR VOLTAGE SOURCE |
+| - | - |
+| 1-2 | OUT_ connects to VCC through resistor |
+| 2-3 | OUT_ connects to VPULLUP through resistor |
 
 ## EN Control (JU2, JU11)
 
@@ -220,10 +220,10 @@ Jumpers JU2 and JU11 enable or disable the MAX16050 and MAX16051, respectively, 
 
 ## Table 4. Jumpers JU2, JU11 Configuration
 
-| SHUNT POSITION   | EN INPUT SETTING                                       |
-|------------------|--------------------------------------------------------|
-| 1-2              | EN connected to resistor-divider (controllers enabled) |
-| 2-3              | EN = GND (controllers disabled)                        |
+| SHUNT POSITION | EN INPUT SETTING |
+| - | - |
+| 1-2 | EN connected to resistor-divider (controllers enabled) |
+| 2-3 | EN = GND (controllers disabled) |
 
 The voltage threshold of each analog EN input is configured to 3.17V using resistors R1/R2 (U1) and R20/R22 (U2). Use the following equation to calculate a new R1 or R20 resistor value to change the enable threshold:
 
@@ -237,10 +237,10 @@ The EV kit's charge-pump outputs can also be used as the  pullup  voltages  for 
 
 ## Table 5. Jumpers JU3, JU12 Configuration
 
-| SHUNT POSITION   | OUT3 PULLUP VOLTAGE                                                  |
-|------------------|----------------------------------------------------------------------|
-| 1-2              | Connects to CP_OUT through resistor                                  |
-| 2-3              | Connection dependent on jumpers JU1/JU10 configuration (see Table 3) |
+| SHUNT POSITION | OUT3 PULLUP VOLTAGE |
+| - | - |
+| 1-2 | Connects to CP_OUT through resistor |
+| 2-3 | Connection dependent on jumpers JU1/JU10 configuration (see Table 3) |
 
 ## MAX16050 Sequence Order (JU4, JU5, JU6)
 
@@ -250,18 +250,18 @@ Jumpers JU4, JU5, and JU6 configure the MAX16050 sequencing order. The jumper se
 
 Table 6. MAX16050 Sequencing Control (JU4, JU5, JU6)
 
-| SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | SEQUENCE ORDER   | SEQUENCE ORDER   | SEQUENCE ORDER   | SEQUENCE ORDER   |
-|------------------|------------------|------------------|------------------|------------------|------------------|------------------|
-| JU4              | JU5              | JU6              | 1ST              | 2ND              | 3RD              | 4TH              |
-| Not installed    | Not installed    | Not installed    | U1_OUT1          | U1_OUT2          | U1_OUT3          | U1_OUT4          |
-| Not installed    | Not installed    | 2-3              | U1_OUT1          | U1_OUT2          | U1_OUT4          | U1_OUT3          |
-| Not installed    | Not installed    | 1-2              | U1_OUT1          | U1_OUT3          | U1_OUT2          | U1_OUT4          |
-| Not installed    | 2-3              | Not installed    | U1_OUT1          | U1_OUT3          | U1_OUT4          | U1_OUT2          |
-| Not installed    | 2-3              | 2-3              | U1_OUT1          | U1_OUT4          | U1_OUT2          | U1_OUT3          |
-| Not installed    | 2-3              | 1-2              | U1_OUT1          | U1_OUT4          | U1_OUT3          | U1_OUT2          |
-| Not installed    | 1-2              | Not installed    | U1_OUT2          | U1_OUT1          | U1_OUT3          | U1_OUT4          |
-| Not installed    | 1-2              | 2-3              | U1_OUT2          | U1_OUT1          | U1_OUT4          | U1_OUT3          |
-| Not installed    | 1-2              | 1-2              | U1_OUT2          | U1_OUT3          | U1_OUT1          | U1_OUT4          |
+| SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | SEQUENCE ORDER | SEQUENCE ORDER | SEQUENCE ORDER | SEQUENCE ORDER |
+| - | - | - | - | - | - | - |
+| JU4 | JU5 | JU6 | 1ST | 2ND | 3RD | 4TH |
+| Not installed | Not installed | Not installed | U1_OUT1 | U1_OUT2 | U1_OUT3 | U1_OUT4 |
+| Not installed | Not installed | 2-3 | U1_OUT1 | U1_OUT2 | U1_OUT4 | U1_OUT3 |
+| Not installed | Not installed | 1-2 | U1_OUT1 | U1_OUT3 | U1_OUT2 | U1_OUT4 |
+| Not installed | 2-3 | Not installed | U1_OUT1 | U1_OUT3 | U1_OUT4 | U1_OUT2 |
+| Not installed | 2-3 | 2-3 | U1_OUT1 | U1_OUT4 | U1_OUT2 | U1_OUT3 |
+| Not installed | 2-3 | 1-2 | U1_OUT1 | U1_OUT4 | U1_OUT3 | U1_OUT2 |
+| Not installed | 1-2 | Not installed | U1_OUT2 | U1_OUT1 | U1_OUT3 | U1_OUT4 |
+| Not installed | 1-2 | 2-3 | U1_OUT2 | U1_OUT1 | U1_OUT4 | U1_OUT3 |
+| Not installed | 1-2 | 1-2 | U1_OUT2 | U1_OUT3 | U1_OUT1 | U1_OUT4 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -269,24 +269,24 @@ Table 6. MAX16050 Sequencing Control (JU4, JU5, JU6)
 
 Table 6. MAX16050 Sequencing Control (JU4, JU5, JU6) (continued)
 
-| SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | SEQUENCE ORDER   | SEQUENCE ORDER   | SEQUENCE ORDER   | SEQUENCE ORDER   |
-|------------------|------------------|------------------|------------------|------------------|------------------|------------------|
-| JU4              | JU5              | JU6              | 1ST              | 2ND              | 3RD              | 4TH              |
-| 2-3              | Not installed    | Not installed    | U1_OUT2          | U1_OUT3          | U1_OUT4          | U1_OUT1          |
-| 2-3              | Not installed    | 2-3              | U1_OUT2          | U1_OUT4          | U1_OUT1          | U1_OUT3          |
-| 2-3              | Not installed    | 1-2              | U1_OUT2          | U1_OUT4          | U1_OUT3          | U1_OUT1          |
-| 2-3              | 2-3              | Not installed    | U1_OUT3          | U1_OUT1          | U1_OUT2          | U1_OUT4          |
-| 2-3              | 2-3              | 2-3              | U1_OUT3          | U1_OUT1          | U1_OUT4          | U1_OUT2          |
-| 2-3              | 2-3              | 1-2              | U1_OUT3          | U1_OUT2          | U1_OUT1          | U1_OUT4          |
-| 2-3              | 1-2              | Not installed    | U1_OUT3          | U1_OUT2          | U1_OUT4          | U1_OUT1          |
-| 2-3              | 1-2              | 2-3              | U1_OUT3          | U1_OUT4          | U1_OUT1          | U1_OUT2          |
-| 2-3              | 1-2              | 1-2              | U1_OUT3          | U1_OUT4          | U1_OUT2          | U1_OUT1          |
-| 1-2              | Not installed    | Not installed    | U1_OUT4          | U1_OUT1          | U1_OUT2          | U1_OUT3          |
-| 1-2              | Not installed    | 2-3              | U1_OUT4          | U1_OUT1          | U1_OUT3          | U1_OUT2          |
-| 1-2              | Not installed    | 1-2              | U1_OUT4          | U1_OUT2          | U1_OUT1          | U1_OUT3          |
-| 1-2              | 2-3              | Not installed    | U1_OUT4          | U1_OUT2          | U1_OUT3          | U1_OUT1          |
-| 1-2              | 2-3              | 2-3              | U1_OUT4          | U1_OUT3          | U1_OUT1          | U1_OUT2          |
-| 1-2              | 2-3              | 1-2              | U1_OUT4          | U1_OUT3          | U1_OUT2          | U1_OUT1          |
+| SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | SEQUENCE ORDER | SEQUENCE ORDER | SEQUENCE ORDER | SEQUENCE ORDER |
+| - | - | - | - | - | - | - |
+| JU4 | JU5 | JU6 | 1ST | 2ND | 3RD | 4TH |
+| 2-3 | Not installed | Not installed | U1_OUT2 | U1_OUT3 | U1_OUT4 | U1_OUT1 |
+| 2-3 | Not installed | 2-3 | U1_OUT2 | U1_OUT4 | U1_OUT1 | U1_OUT3 |
+| 2-3 | Not installed | 1-2 | U1_OUT2 | U1_OUT4 | U1_OUT3 | U1_OUT1 |
+| 2-3 | 2-3 | Not installed | U1_OUT3 | U1_OUT1 | U1_OUT2 | U1_OUT4 |
+| 2-3 | 2-3 | 2-3 | U1_OUT3 | U1_OUT1 | U1_OUT4 | U1_OUT2 |
+| 2-3 | 2-3 | 1-2 | U1_OUT3 | U1_OUT2 | U1_OUT1 | U1_OUT4 |
+| 2-3 | 1-2 | Not installed | U1_OUT3 | U1_OUT2 | U1_OUT4 | U1_OUT1 |
+| 2-3 | 1-2 | 2-3 | U1_OUT3 | U1_OUT4 | U1_OUT1 | U1_OUT2 |
+| 2-3 | 1-2 | 1-2 | U1_OUT3 | U1_OUT4 | U1_OUT2 | U1_OUT1 |
+| 1-2 | Not installed | Not installed | U1_OUT4 | U1_OUT1 | U1_OUT2 | U1_OUT3 |
+| 1-2 | Not installed | 2-3 | U1_OUT4 | U1_OUT1 | U1_OUT3 | U1_OUT2 |
+| 1-2 | Not installed | 1-2 | U1_OUT4 | U1_OUT2 | U1_OUT1 | U1_OUT3 |
+| 1-2 | 2-3 | Not installed | U1_OUT4 | U1_OUT2 | U1_OUT3 | U1_OUT1 |
+| 1-2 | 2-3 | 2-3 | U1_OUT4 | U1_OUT3 | U1_OUT1 | U1_OUT2 |
+| 1-2 | 2-3 | 1-2 | U1_OUT4 | U1_OUT3 | U1_OUT2 | U1_OUT1 |
 
 ## EN\_HOLD (JU7, JU15)
 
@@ -302,24 +302,24 @@ Jumpers JU9 and JU14 control the MAX16050 and MAX16051 input/output FAULT signal
 
 Table 7. Jumpers JU7, JU15 Configuration
 
-| SHUNT POSITION   | EN_HOLD INPUT SETTING                          |
-|------------------|------------------------------------------------|
-| 1-2              | Normal operation of EN and SHDN functions      |
-| 2-3              | Ignores high-to-low transitions at EN and SHDN |
+| SHUNT POSITION | EN_HOLD INPUT SETTING |
+| - | - |
+| 1-2 | Normal operation of EN and SHDN functions |
+| 2-3 | Ignores high-to-low transitions at EN and SHDN |
 
 ## Table 8. Jumpers JU8, JU13 Configuration
 
-| SHUNT POSITION   | SHDN INPUT SETTING                                |
-|------------------|---------------------------------------------------|
-| Not installed    | Controller enabled or externally driven           |
-| Installed        | Reverse power-down sequencing. RESET asserts low. |
+| SHUNT POSITION | SHDN INPUT SETTING |
+| - | - |
+| Not installed | Controller enabled or externally driven |
+| Installed | Reverse power-down sequencing. RESET asserts low. |
 
 Table 9. Jumpers JU9, JU14 Configuration
 
-| SHUNT POSITION   | FAULT INPUT SETTING                                                                |
-|------------------|------------------------------------------------------------------------------------|
-| Not installed    | Normal operation                                                                   |
-| Installed        | Disables controller. Initiates simultaneous power down of OUT_. RESET asserts low. |
+| SHUNT POSITION | FAULT INPUT SETTING |
+| - | - |
+| Not installed | Normal operation |
+| Installed | Disables controller. Initiates simultaneous power down of OUT_. RESET asserts low. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -362,28 +362,28 @@ The EV kit RESET signals assert low under the following conditions:
 
 ## Table 10. SW2 Channel Bypass
 
-|   SWITCH | BYPASS CHANNEL   |
-|----------|------------------|
-|        1 | U1_IN4           |
-|        2 | U1_IN3           |
-|        3 | U1_IN2           |
-|        4 | U1_IN1           |
-|        5 | U2_IN5           |
-|        6 | U2_IN4           |
-|        7 | U2_IN3           |
-|        8 | U2_IN2           |
-|        9 | U2_IN1           |
-|       10 | Not used         |
+| SWITCH | BYPASS CHANNEL |
+| - | - |
+| 1 | U1_IN4 |
+| 2 | U1_IN3 |
+| 3 | U1_IN2 |
+| 4 | U1_IN1 |
+| 5 | U2_IN5 |
+| 6 | U2_IN4 |
+| 7 | U2_IN3 |
+| 8 | U2_IN2 |
+| 9 | U2_IN1 |
+| 10 | Not used |
 
 ## Table 11. Input Overvoltage Thresholds
 
-| INPUT CHANNEL       |   INPUT OVERVOLTAGE THRESHOLD (V) |
-|---------------------|-----------------------------------|
-| _IN1                |                              3.43 |
-| _IN2                |                              2.61 |
-| _IN3                |                              1.89 |
-| _IN4                |                              1.55 |
-| IN5 (MAX16051 only) |                              1.23 |
+| INPUT CHANNEL | INPUT OVERVOLTAGE THRESHOLD (V) |
+| - | - |
+| _IN1 | 3.43 |
+| _IN2 | 2.61 |
+| _IN3 | 1.89 |
+| _IN4 | 1.55 |
+| IN5 (MAX16051 only) | 1.23 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -397,23 +397,23 @@ To initiate a power-up sequence, install a shunt across pins 1-2 of jumper JU2 (
 
 Table 12. SW1 Switch Functions
 
-| SW1 DESIGNATION   | SWITCH POSITION   | EV KIT OPERATION                                                                                                              |
-|-------------------|-------------------|-------------------------------------------------------------------------------------------------------------------------------|
-| SHDN              | On                | U1 and U2 SHDN inputs connected and controlled by one signal.                                                                 |
-| REV_SEQ           | On                | Connects U2_REM to U1_ EN_HOLD . Reverse-sequence U2_OUT and then U1_OUT when a shunt is installed across jumper JU8 or JU13. |
-| FAULT             | On                | Connects UI_ FAULT and U2_ FAULT . All outputs power down simultaneously during fault conditions.                             |
-| SEQ               | On                | Connects U1_ RESET to U2_EN. Sequences U1 OUT_ and then U2 OUT_.                                                              |
+| SW1 DESIGNATION | SWITCH POSITION | EV KIT OPERATION |
+| - | - | - |
+| SHDN | On | U1 and U2 SHDN inputs connected and controlled by one signal. |
+| REV_SEQ | On | Connects U2_REM to U1_ EN_HOLD . Reverse-sequence U2_OUT and then U1_OUT when a shunt is installed across jumper JU8 or JU13. |
+| FAULT | On | Connects UI_ FAULT and U2_ FAULT . All outputs power down simultaneously during fault conditions. |
+| SEQ | On | Connects U1_ RESET to U2_EN. Sequences U1 OUT_ and then U2 OUT_. |
 
 Table 13. Jumper Configuration for Daisy-Chain Operation
 
-| JUMPER    | SHUNT POSITION   | EV KIT OPERATION                                     |
-|-----------|------------------|------------------------------------------------------|
-| JU2       | 1-2              | U1 controllers enabled at U1_VCC = 3.3V (DC-DC mode) |
-| JU7       | Not installed    | U1_ EN_HOLD controlled by U2_REM                     |
-| JU8, JU13 | Not installed    | U1_ SHDN and U2_ SHDN = high                         |
-| JU9, JU14 | Not installed    | U1_ FAULT and U2_ FAULT connected together           |
-| JU11      | Not installed    | U2_EN controlled by switch SW1-4                     |
-| JU15      | 1-2              | U2_ EN_HOLD = high                                   |
+| JUMPER | SHUNT POSITION | EV KIT OPERATION |
+| - | - | - |
+| JU2 | 1-2 | U1 controllers enabled at U1_VCC = 3.3V (DC-DC mode) |
+| JU7 | Not installed | U1_ EN_HOLD controlled by U2_REM |
+| JU8, JU13 | Not installed | U1_ SHDN and U2_ SHDN = high |
+| JU9, JU14 | Not installed | U1_ FAULT and U2_ FAULT connected together |
+| JU11 | Not installed | U2_EN controlled by switch SW1-4 |
+| JU15 | 1-2 | U2_ EN_HOLD = high |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

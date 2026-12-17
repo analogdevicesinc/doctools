@@ -74,12 +74,12 @@ Evaluates: MAX98091
 - 16) Verify that audio can be heard through the connected headphones.
 - 17) Quick start complete. Refer to the MAX98091 IC data sheet for additional information.
 
-| ITEM                              | DESCRIPTION                                 |
-|-----------------------------------|---------------------------------------------|
-| MAX98091.exe                      | MAX98091 evaluation software                |
-| USBDriver/FTDI/CDM21000.exe       | USB driver installer                        |
-| USBDriver/USB_Driver_Help_300.pdf | USB driver installation help file           |
-| Uninstall.exe                     | Uninstalls the MAX98091 evaluation software |
+| ITEM | DESCRIPTION |
+| - | - |
+| MAX98091.exe | MAX98091 evaluation software |
+| USBDriver/FTDI/CDM21000.exe | USB driver installer |
+| USBDriver/USB_Driver_Help_300.pdf | USB driver installation help file |
+| Uninstall.exe | Uninstalls the MAX98091 evaluation software |
 
 │
 
@@ -289,30 +289,30 @@ Integrated into the EV kit design are a stereo digital audio transceiver  (U201)
 
 ## Table 1. Menu Bar Items
 
-| MENU                              | ITEM                              | DESCRIPTION                                                                                                                                                                                                                              |
-|-----------------------------------|-----------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| FILE                              |                                   |                                                                                                                                                                                                                                          |
-| Load Settings                     | Ctrl+O                            | Loads a configuration file (as saved by the Save Settings option).                                                                                                                                                                       |
-| Save Settings                     | Ctrl+S                            | Saves a configuration file containing the current device settings.                                                                                                                                                                       |
-|                                   | Exit                              | Closes the MAX98091 software.                                                                                                                                                                                                            |
-| VIEW                              |                                   |                                                                                                                                                                                                                                          |
-| Show S/PDIF Transceiver Registers | Show S/PDIF Transceiver Registers | Toggles the visibility of the S/PDIF Transceiver register tab, allowing for more control of the on-board S/PDIF transceiver (U201).                                                                                                      |
-| OPTIONS                           |                                   |                                                                                                                                                                                                                                          |
-| Autoconnect                       | Autoconnect                       | When selected, the software checks the connection status of the MAXQ2000 interface and the MAX98091 device approximately every second. If not connected, the software attempts to establish a connection.                                |
-| Autoread Status                   | Autoread Status                   | When selected, the device's status registers read approximately every second. The Status panel and Control Registers tab are refreshed after each read.                                                                                  |
-| Autoshutdown for Register Writes  | Autoshutdown for Register Writes  | When selected, the software ensures that the MAX98091 is in shutdown before writing to certain registers. Refer to Table 90 of the MAX98091 data sheet for the registers that should only be programmed while the device is in shutdown. |
-| I 2 C CLOCK                       | SPEED                             |                                                                                                                                                                                                                                          |
-| 100kHz 400kHz                     | 100kHz 400kHz                     | Configures the clock speed of the I 2 C interface.                                                                                                                                                                                       |
-| Configure MCLK Routing            | Configure MCLK Routing            | Opens the MCLK Routing dialog window that is used to select a clock source for the MAX98091 master clock (MCLK) input. In order for this clock to drive the MAX98091, a shunt must be placed on pins 1-4 of header JU14.                 |
-| Connect Options                   | Connect Options                   | Sets the interface method between the EV kit and MAX98091 software.                                                                                                                                                                      |
-| Cmod USB                          | Cmod USB                          | The MAX98091 EV kit interfaces to a local PC through its USB Control (J1) port.                                                                                                                                                          |
-| TCP                               | TCP                               | The MAX98091 EV kit interfaces to a remote PC through a TCP connection. Additional hardware setup required.                                                                                                                              |
-| ACTIONS                           |                                   |                                                                                                                                                                                                                                          |
-| Read All Registers F4             | Read All Registers F4             | Reads all MAX98091 registers and updates the GUI. Also reads all of the S/PDIF transceiver (U201) registers.                                                                                                                             |
-| Write All Registers F8            | Write All Registers F8            | Writes the data from the Edit boxes, on the Control Registers tab, to the MAX98091 device and updates the GUI. Also writes to the S/PDIF transceiver (U201) registers and updates all configurable GPIO pins.                            |
-| Reset All RegistersF12            | Reset All RegistersF12            | Resets the device according to the check box selections on the Reset dialog window.                                                                                                                                                      |
-| HELP                              |                                   |                                                                                                                                                                                                                                          |
-| About                             | About                             | Pop-up window that provides information about the software.                                                                                                                                                                              |
+| MENU | ITEM | DESCRIPTION |
+| - | - | - |
+| FILE |  |  |
+| Load Settings | Ctrl+O | Loads a configuration file (as saved by the Save Settings option). |
+| Save Settings | Ctrl+S | Saves a configuration file containing the current device settings. |
+|  | Exit | Closes the MAX98091 software. |
+| VIEW |  |  |
+| Show S/PDIF Transceiver Registers | Show S/PDIF Transceiver Registers | Toggles the visibility of the S/PDIF Transceiver register tab, allowing for more control of the on-board S/PDIF transceiver (U201). |
+| OPTIONS |  |  |
+| Autoconnect | Autoconnect | When selected, the software checks the connection status of the MAXQ2000 interface and the MAX98091 device approximately every second. If not connected, the software attempts to establish a connection. |
+| Autoread Status | Autoread Status | When selected, the device's status registers read approximately every second. The Status panel and Control Registers tab are refreshed after each read. |
+| Autoshutdown for Register Writes | Autoshutdown for Register Writes | When selected, the software ensures that the MAX98091 is in shutdown before writing to certain registers. Refer to Table 90 of the MAX98091 data sheet for the registers that should only be programmed while the device is in shutdown. |
+| I 2 C CLOCK | SPEED |  |
+| 100kHz 400kHz | 100kHz 400kHz | Configures the clock speed of the I 2 C interface. |
+| Configure MCLK Routing | Configure MCLK Routing | Opens the MCLK Routing dialog window that is used to select a clock source for the MAX98091 master clock (MCLK) input. In order for this clock to drive the MAX98091, a shunt must be placed on pins 1-4 of header JU14. |
+| Connect Options | Connect Options | Sets the interface method between the EV kit and MAX98091 software. |
+| Cmod USB | Cmod USB | The MAX98091 EV kit interfaces to a local PC through its USB Control (J1) port. |
+| TCP | TCP | The MAX98091 EV kit interfaces to a remote PC through a TCP connection. Additional hardware setup required. |
+| ACTIONS |  |  |
+| Read All Registers F4 | Read All Registers F4 | Reads all MAX98091 registers and updates the GUI. Also reads all of the S/PDIF transceiver (U201) registers. |
+| Write All Registers F8 | Write All Registers F8 | Writes the data from the Edit boxes, on the Control Registers tab, to the MAX98091 device and updates the GUI. Also writes to the S/PDIF transceiver (U201) registers and updates all configurable GPIO pins. |
+| Reset All RegistersF12 | Reset All RegistersF12 | Resets the device according to the check box selections on the Reset dialog window. |
+| HELP |  |  |
+| About | About | Pop-up window that provides information about the software. |
 
 │
 
@@ -371,44 +371,44 @@ Header  JU15  provides  access  to  the  MAX98091  digital  audio  interface  (D
 
 ## Table 2. Jumper Configuration
 
-| HEADER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                      |
-|----------|------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | DVDD connected to +1.2V                                                                                                                          |
-| JU1      | 2-3              | DVDD connected to +1.8V                                                                                                                          |
-| JU1      | Open             | DVDD externally supplied                                                                                                                         |
-| JU2      | 1-2              | DVDDIO connected to +3.3V                                                                                                                        |
-| JU2      | 2-3*             | DVDDIO connected to +1.8V                                                                                                                        |
-| JU2      | Open             | DVDDIO externally supplied                                                                                                                       |
-| JU3      | Installed*       | AVDD connected to +1.8V                                                                                                                          |
-| JU3      | Open             | AVDD externally supplied                                                                                                                         |
-| JU4      | Installed*       | HPVDD connected to +1.8V                                                                                                                         |
-| JU4      | Open             | HPVDD externally supplied                                                                                                                        |
-| JU5      | Installed        | Connects JACKSNS to headphone jack, HP, for jack detection; ensure that a shunt is installed on JU27/JU6 or JU28/JU22 for proper jack detection. |
-| JU5      | Open*            | Disconnects JACKSNS from the headphone jack, HP                                                                                                  |
-| JU6      | Installed        | Connects MICBIAS to the IN1 input through a 2.2kΩ resistor (for microphone input)                                                                |
-| JU6      | Open*            | Disconnects MICBIAS from the IN1 input                                                                                                           |
-| JU7      | Installed        | Connects MICBIAS to the IN3 input through a 2.2kΩ resistor (for microphone input)                                                                |
-| JU7      | Open*            | Disconnects MICBIAS from the IN3 input                                                                                                           |
-| JU8      | Installed        | Connects IN2 directly to ground for single-ended operation                                                                                       |
-| JU8      | Open*            | Allows for differential operation                                                                                                                |
-| JU9      | Installed        | Connects IN2 to ground through a 2.2kΩ resistor (used when IN1 is mic biased)                                                                    |
-| JU9      | Open*            | Disconnects IN2 from ground                                                                                                                      |
-| JU10     | Installed        | Connects IN4 directly to ground for single-ended operation                                                                                       |
-| JU10     | Open*            | Allows for differential operation                                                                                                                |
-| JU11     | Installed        | Connects IN4 to ground through a 2.2kΩ resistor (used when IN3 is mic biased)                                                                    |
-| JU11     | Open*            | Disconnects IN4 from ground                                                                                                                      |
-| JU14     | -                | See Table 3                                                                                                                                      |
-| JU15     | -                | See Table 4                                                                                                                                      |
-| JU16     | 2-3, 5-6*        | Connects the on-board I 2 C master to MAX98091                                                                                                   |
-|          | Open             | Allows external I 2 C control of MAX98091                                                                                                        |
-| JU17     | Installed        | Removes AC-coupling capacitor, C4, from LOUTL line output                                                                                        |
-|          | Open*            | Adds AC-coupling capacitor, C4, to LOUTL line output                                                                                             |
-| JU18     | Installed        | Removes AC-coupling capacitor, C5, from LOUTR line output                                                                                        |
-|          | Open*            | Adds AC-coupling capacitor, C5, to LOUTR line output                                                                                             |
-| JU19     | Installed        | Connects MICBIAS to IN5 through a Schottky diode and 2.2kΩ resistor                                                                              |
-|          | Open*            | Disconnects MICBIAS from IN5                                                                                                                     |
-| JU20     | Installed        | Connects IN5 to the headphone jack, HP (for microphone input)                                                                                    |
-|          | Open*            | Disconnects IN5 from the headphone jack, HP                                                                                                      |
+| HEADER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | DVDD connected to +1.2V |
+| JU1 | 2-3 | DVDD connected to +1.8V |
+| JU1 | Open | DVDD externally supplied |
+| JU2 | 1-2 | DVDDIO connected to +3.3V |
+| JU2 | 2-3* | DVDDIO connected to +1.8V |
+| JU2 | Open | DVDDIO externally supplied |
+| JU3 | Installed* | AVDD connected to +1.8V |
+| JU3 | Open | AVDD externally supplied |
+| JU4 | Installed* | HPVDD connected to +1.8V |
+| JU4 | Open | HPVDD externally supplied |
+| JU5 | Installed | Connects JACKSNS to headphone jack, HP, for jack detection; ensure that a shunt is installed on JU27/JU6 or JU28/JU22 for proper jack detection. |
+| JU5 | Open* | Disconnects JACKSNS from the headphone jack, HP |
+| JU6 | Installed | Connects MICBIAS to the IN1 input through a 2.2kΩ resistor (for microphone input) |
+| JU6 | Open* | Disconnects MICBIAS from the IN1 input |
+| JU7 | Installed | Connects MICBIAS to the IN3 input through a 2.2kΩ resistor (for microphone input) |
+| JU7 | Open* | Disconnects MICBIAS from the IN3 input |
+| JU8 | Installed | Connects IN2 directly to ground for single-ended operation |
+| JU8 | Open* | Allows for differential operation |
+| JU9 | Installed | Connects IN2 to ground through a 2.2kΩ resistor (used when IN1 is mic biased) |
+| JU9 | Open* | Disconnects IN2 from ground |
+| JU10 | Installed | Connects IN4 directly to ground for single-ended operation |
+| JU10 | Open* | Allows for differential operation |
+| JU11 | Installed | Connects IN4 to ground through a 2.2kΩ resistor (used when IN3 is mic biased) |
+| JU11 | Open* | Disconnects IN4 from ground |
+| JU14 | - | See Table 3 |
+| JU15 | - | See Table 4 |
+| JU16 | 2-3, 5-6* | Connects the on-board I 2 C master to MAX98091 |
+|  | Open | Allows external I 2 C control of MAX98091 |
+| JU17 | Installed | Removes AC-coupling capacitor, C4, from LOUTL line output |
+|  | Open* | Adds AC-coupling capacitor, C4, to LOUTL line output |
+| JU18 | Installed | Removes AC-coupling capacitor, C5, from LOUTR line output |
+|  | Open* | Adds AC-coupling capacitor, C5, to LOUTR line output |
+| JU19 | Installed | Connects MICBIAS to IN5 through a Schottky diode and 2.2kΩ resistor |
+|  | Open* | Disconnects MICBIAS from IN5 |
+| JU20 | Installed | Connects IN5 to the headphone jack, HP (for microphone input) |
+|  | Open* | Disconnects IN5 from the headphone jack, HP |
 
 │
 
@@ -416,39 +416,39 @@ Evaluates: MAX98091
 
 ## Table 2. Jumper Configuration (continued)
 
-| HEADER   | SHUNT POSITION   | DESCRIPTION                                                                         |
-|----------|------------------|-------------------------------------------------------------------------------------|
-| JU21     | -                | See Table 8.                                                                        |
-| JU22     | Installed        | Connects MICBIAS to IN5 through a 2.2kΩ resistor                                    |
-| JU22     | Open*            | Disconnects MICBIAS from IN5                                                        |
-| JU23     | Installed        | Connects IN6 to ground through a 2.2kΩ resistor (when IN5 is microphone biased)     |
-| JU23     | Open*            | Disconnects IN6 from ground                                                         |
-| JU24     | Installed        | Connects IN6 directly to ground for single-ended operation                          |
-| JU24     | Open*            | Allows for differential operation                                                   |
-| JU27     | Installed        | Connects IN1 to the headphone jack, HP (for microphone input)                       |
-| JU27     | Open*            | Disconnects IN1 from the headphone jack, HP                                         |
-| JU100    | Installed*       | Connects the MAX98091 interrupt output ( IRQ ) to the on-board microcontroller      |
-| JU100    | Open             | Disconnects the MAX98091 interrupt output ( IRQ ) from the on-board microcontroller |
+| HEADER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU21 | - | See Table 8. |
+| JU22 | Installed | Connects MICBIAS to IN5 through a 2.2kΩ resistor |
+| JU22 | Open* | Disconnects MICBIAS from IN5 |
+| JU23 | Installed | Connects IN6 to ground through a 2.2kΩ resistor (when IN5 is microphone biased) |
+| JU23 | Open* | Disconnects IN6 from ground |
+| JU24 | Installed | Connects IN6 directly to ground for single-ended operation |
+| JU24 | Open* | Allows for differential operation |
+| JU27 | Installed | Connects IN1 to the headphone jack, HP (for microphone input) |
+| JU27 | Open* | Disconnects IN1 from the headphone jack, HP |
+| JU100 | Installed* | Connects the MAX98091 interrupt output ( IRQ ) to the on-board microcontroller |
+| JU100 | Open | Disconnects the MAX98091 interrupt output ( IRQ ) from the on-board microcontroller |
 
 ## Table 3. Master Clock Source Configuration (JU14)
 
-| SHUNT POSITION   | CLOCK SOURCE                   |
-|------------------|--------------------------------|
-| 1-2              | Disabled                       |
-| 1-3              | 13MHz oscillator               |
-| 1-4*             | Software-selected clock source |
+| SHUNT POSITION | CLOCK SOURCE |
+| - | - |
+| 1-2 | Disabled |
+| 1-3 | 13MHz oscillator |
+| 1-4* | Software-selected clock source |
 
 ## Table 4. DAI Header (JU15)
 
 Figure 12. I 2 S Routing
 
-| JU16              | JU16                | JU16               |
-|-------------------|---------------------|--------------------|
+| JU16 | JU16 | JU16 |
+| - | - | - |
 | POSITION 1 (LEFT) | POSITION 2 (CENTER) | POSITION 3 (RIGHT) |
-| GND               | CODEC_BCLK          | I2S_BCLK           |
-| GND               | CODEC_LRCLK         | I2S_LRCLK          |
-| GND               | CODEC_SDIN          | I2S_DAC            |
-| GND               | CODEC_SDOUT         | I2S_ADC            |
+| GND | CODEC_BCLK | I2S_BCLK |
+| GND | CODEC_LRCLK | I2S_LRCLK |
+| GND | CODEC_SDIN | I2S_DAC |
+| GND | CODEC_SDOUT | I2S_ADC |
 
 <!-- image -->
 
@@ -476,21 +476,21 @@ The USB audio DAC supports standard class drivers that are included with most op
 
 ## Table 5. Analog Input Headers
 
-| INPUT PAIR   | SINGLE-ENDED/ DIFFERENTIAL HEADER   | DIFFERENTIAL MICROPHONE HEADER   | MICBIAS HEADER   |
-|--------------|-------------------------------------|----------------------------------|------------------|
-| IN1/IN2*     | JU8                                 | JU9                              | JU6              |
-| IN3/IN4      | JU10                                | JU11                             | JU7              |
-| IN5/IN6*     | JU24                                | JU23                             | JU22 or JU19     |
+| INPUT PAIR | SINGLE-ENDED/ DIFFERENTIAL HEADER | DIFFERENTIAL MICROPHONE HEADER | MICBIAS HEADER |
+| - | - | - | - |
+| IN1/IN2* | JU8 | JU9 | JU6 |
+| IN3/IN4 | JU10 | JU11 | JU7 |
+| IN5/IN6* | JU24 | JU23 | JU22 or JU19 |
 
 *The microphone input from the HP headset is routed to IN1 and IN5 of these input pairs.
 
 ## Table 6. Analog Input Header Configuration
 
-| INPUT   | SINGLE-ENDED   | DIFFERENTIAL          | DIFFERENTIAL MICROPHONE (W/ MICBIAS)   |
-|---------|----------------|-----------------------|----------------------------------------|
-| IN1/IN2 | JU8 = On       | JU8 = Off JU9 = Off   | JU8 = Off JU9 = On                     |
-| IN3/IN4 | JU10 = On      | JU10 = Off JU11 = Off | JU10 = Off JU11 = On                   |
-| IN5/IN6 | JU24 = On      | JU24 = Off JU23 = Off | JU24 = Off JU23 = On                   |
+| INPUT | SINGLE-ENDED | DIFFERENTIAL | DIFFERENTIAL MICROPHONE (W/ MICBIAS) |
+| - | - | - | - |
+| IN1/IN2 | JU8 = On | JU8 = Off JU9 = Off | JU8 = Off JU9 = On |
+| IN3/IN4 | JU10 = On | JU10 = Off JU11 = Off | JU10 = Off JU11 = On |
+| IN5/IN6 | JU24 = On | JU24 = Off JU23 = Off | JU24 = Off JU23 = On |
 
 drivers are required for this device, and it appears as a sound card in the PC. This allows for audio playback from the PC through the MAX98091 audio codec.
 
@@ -526,12 +526,12 @@ Figure 13. Headphone Jack
 
 ## Table 7. MICBIAS Connection
 
-| MICROPHONE CONNECTION   | MICBIAS CONNECTED    | MICBIAS DISCONNECTED   |
-|-------------------------|----------------------|------------------------|
-| IN1                     | JU6 = On             | JU6 = Off              |
-| IN3                     | JU7 = On             | JU7 = Off              |
-| IN5                     | JU22 = On JU19 = Off | JU22 = Off JU19 = Off  |
-| IN5*                    | JU22 = Off JU19 = On | JU22 = Off JU19 = Off  |
+| MICROPHONE CONNECTION | MICBIAS CONNECTED | MICBIAS DISCONNECTED |
+| - | - | - |
+| IN1 | JU6 = On | JU6 = Off |
+| IN3 | JU7 = On | JU7 = Off |
+| IN5 | JU22 = On JU19 = Off | JU22 = Off JU19 = Off |
+| IN5* | JU22 = Off JU19 = On | JU22 = Off JU19 = Off |
 
 ## Analog Outputs
 
@@ -553,26 +553,26 @@ To allow analysis of the audio output with an oscilloscope, or  an  analyzer  no
 
 ## Table 8. Digital Microphone Configuration (JU21)
 
-| SHUNT POSITION   | CONNECTIONS                                                                                                    |
-|------------------|----------------------------------------------------------------------------------------------------------------|
-| 8-9, 11-12       | Digital microphones (U2, U3) connected to the MAX98091 digital microphone 1 interface (IN1/DMD1 and IN2/DMC1). |
-| 2-3, 5-6         | Digital microphones (U2, U3) connected to the MAX98091 digital microphone 2 interface (IN5/DMD2 and IN6/DMC2). |
+| SHUNT POSITION | CONNECTIONS |
+| - | - |
+| 8-9, 11-12 | Digital microphones (U2, U3) connected to the MAX98091 digital microphone 1 interface (IN1/DMD1 and IN2/DMC1). |
+| 2-3, 5-6 | Digital microphones (U2, U3) connected to the MAX98091 digital microphone 2 interface (IN5/DMD2 and IN6/DMC2). |
 
 ## Table 9. Analog Outputs
 
-| OUTPUT            | CONNECTIONS                                                                |
-|-------------------|----------------------------------------------------------------------------|
-| Headphone         | 3.5mm audio jack (HP)                                                      |
-| Speaker           | Unfiltered and filtered connection options (SPK_P/SPK_N and FSPK_P/FSPK_N) |
-| Receiver/Line-Out | RCAconnectors (LOUTL and LOUTR)                                            |
+| OUTPUT | CONNECTIONS |
+| - | - |
+| Headphone | 3.5mm audio jack (HP) |
+| Speaker | Unfiltered and filtered connection options (SPK_P/SPK_N and FSPK_P/FSPK_N) |
+| Receiver/Line-Out | RCAconnectors (LOUTL and LOUTR) |
 
 ## Table 10. I 2 C Header (JU16)
 
-| JU16              | JU16                | JU16               |
-|-------------------|---------------------|--------------------|
+| JU16 | JU16 | JU16 |
+| - | - | - |
 | POSITION 1 (LEFT) | POSITION 2 (CENTER) | POSITION 3 (RIGHT) |
-| GND               | CODEC_SCL           | SCL                |
-| GND               | CODEC_SDA           | SDA                |
+| GND | CODEC_SCL | SCL |
+| GND | CODEC_SDA | SDA |
 
 ## Receiver/Line Output
 
@@ -610,17 +610,17 @@ See  the  following  links  for  component,  schematic,  and PCB information:
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX98091EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/16            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -632,92 +632,92 @@ Evaluates: MAX98091
 
 ## BILL OF MATERIALS (BOM); Rev 0; 4/16
 
-| Parent Number Item   | Component                                                                   | Description Qty   | Primary Part   | Alternate Part(s)   | Assembly DNI = Do Not DNP                     | Procurement = Do Not Reference Designator                            | Manufacturer Manufacturer Part Number         | Assembly Comments   |
-|----------------------|-----------------------------------------------------------------------------|-------------------|----------------|---------------------|-----------------------------------------------|----------------------------------------------------------------------|-----------------------------------------------|---------------------|
-| MAX98091EVKIT# 1     | 10uF ±20%, 6.3V X5R CER CAP                                                 | (0805) 4          |                |                     | Install Purchase C1, C3, C104, C202           | TDK                                                                  | C2012X5R0J106M                                |                     |
-| 2                    | 1uF ±10%, 6.3V X5R CER CAP (0402)                                           | 19                |                |                     | C2, C11, C12, C13, C15, C18, C200, C201, C204 | C24, C26, C27, C29-C35, TDK                                          | C1005X5R0J105K                                |                     |
-| 3                    | 1uF ±20%, 6.3V X5R CER CAP (0603) 0.1uF ±10%, 10V X7R CER CAP (0402)        | 10                |                |                     |                                               | C4, C5, C23, C25, C36, C37, C115-C118 Taiyo Yuden                    | JMK107B7105MA                                 |                     |
-| 4                    |                                                                             | 11                |                |                     |                                               | C6, C10, C40, C41, C61-C63, C66, C203, C215, Kemet                   | C0402C104K8RAC                                |                     |
-| 5                    | 10pF ±5%, 50V C0G CER CAP (0402)                                            | 2                 |                |                     |                                               | C216 C8, C9 Murata                                                   | GRM1555C1H100J                                |                     |
-| 6                    | 0.01uF ±10%, 50V X7R CER CAP (0603)                                         | 4                 |                |                     |                                               | C20, C43, C211, C212 Murata                                          | GRM188R71H103K                                |                     |
-| 7                    | 2.2uF ±10%, 6.3V X5R CER CAP (0603)                                         | 2                 |                |                     |                                               | C21, Murata                                                          | GRM188R60J225K                                |                     |
-| 8                    | 2.2uF ±20%, 6.3V X5R CER CAP (0402)                                         | 1                 |                |                     |                                               | C22 C28                                                              | JMK105BJ225MV                                 |                     |
-| 9                    | 0.22uF ±10%, 6.3V XR5 CER CAP (0402)                                        |                   |                |                     |                                               | Taiyo Yuden C38, C39, C52-C59 TDK                                    | C1005X5R0J224K                                |                     |
-| 10                   | OPEN, capacitor (0402)                                                      | 10 0              |                |                     |                                               | C42, C44-C51                                                         |                                               |                     |
-| 11                   | 10uF ±20%, 6.3V X5R CER CAP (0603)                                          | 1                 |                |                     |                                               | C65 Murata                                                           | GRM188R60J106M                                |                     |
-| 12                   | 0.1uF ±10%, 50V X5R CER CAP (0603)                                          | 11                |                |                     |                                               | C100, C101, C105, C107-C110, C113, C114, C209, C210 TDK              | C1608X5R1H104K                                |                     |
-|                      | 8pF ±0.5pF, 50V C0H CER CAP (0402)                                          | 4                 |                |                     |                                               | C102, C103, C207, C208 Taiyo Yuden                                   | UMK105CH080DV                                 |                     |
-| 13                   |                                                                             |                   |                |                     |                                               | Murata                                                               |                                               |                     |
-| 14                   | 33000pF ±10%, 25V X7R CER CAP (0603)                                        | 1                 |                |                     |                                               | C106                                                                 | GRM188R71E333K                                |                     |
-| 15                   | 18pF ±5%, 50V C0G CER CAP (0603)                                            | 2                 |                |                     |                                               | C111, C112 TDK                                                       | C1608C0G1H180J                                |                     |
-| 16                   | 47uF ±20%, 6.3V X5R CER CAP (1206)                                          | 2                 |                |                     |                                               | C206 Murata                                                          | GRM31CR60J476M                                |                     |
-| 17                   | 0.47uF ±10%, 6.3V X5R CER CAP (0603)                                        | 1                 |                |                     | C205, C213                                    | Murata                                                               | GRM188R60J474K                                |                     |
-| 18                   | 47000pF ±10%, 25V X7R CER CAP (0603)                                        | 1                 |                |                     | C214 D2                                       | Murata                                                               | GRM188R71E473K                                |                     |
-| 19                   | Schottky Diode (SOT23)                                                      | 1                 |                |                     |                                               | Rohm                                                                 | RB411DT146                                    |                     |
-| 20                   | LED, YELLOW (0603)                                                          | 1                 |                |                     |                                               | D100 Lite-On                                                         | LTST-C190YKT                                  |                     |
-| 21                   | LED, RED (0603)                                                             | 1                 |                |                     |                                               | Lite-On                                                              | LTST-C190CKT                                  |                     |
-| 22                   | 0Ohms ±5% Resistor                                                          | 4                 |                |                     |                                               |                                                                      |                                               |                     |
-|                      | (0603)                                                                      |                   |                |                     |                                               | D101 FB1-FB4 FB5,                                                    |                                               |                     |
-| 23 24                | 0Ohms ±5% Resistor (0402) FERRITE BEAD (0402)                               | 2                 |                |                     |                                               | FB6 FB7-FB12                                                         | Murata BLM15HD182SN1                          |                     |
-| 25                   | FERRITE BEAD (0603)                                                         | 6 2               |                |                     |                                               | FB100, FB200 USB1,                                                   | Murata BLM18PG221SN1                          |                     |
-| 26                   | Receptacle, USB Mini B Receptacle                                           | 2                 |                |                     |                                               | USB2                                                                 | Hirose Electric UX60A-MB-5ST                  |                     |
-| 27                   | Jack, Stereo Headphone 3.5MM, 4 positions JACK, PC MOUNT NON-SWITCHED , RED | 1                 |                |                     |                                               | HP CUI Inc.                                                          | SJ-43514-SMT                                  |                     |
-| 28                   | 3-pin header, 0.1" centers                                                  | 8 2               |                |                     |                                               | IN1, IN2, IN3, IN4, IN5, IN6, LOUTL, LOUTR Kobiconn JU1, JU2 Sullins | 161-0096-E PEC36SAAN                          | Cut To Fit          |
-| 29 30                | 2-pin header, 0.1" centers                                                  | 18                |                |                     |                                               | JU3-JU11, JU17-JU20, JU22-JU24, JU27, JU100 Sullins                  | PEC36SAAN                                     | Cut To Fit          |
-|                      | 4-pin header, 0.1" centers                                                  |                   |                |                     |                                               | JU14                                                                 |                                               | Cut To Fit          |
-| 31                   |                                                                             | 1                 |                |                     |                                               | Sullins                                                              | PEC36SAAN                                     | Cut To Fit          |
-| 32                   | 12-pin header (3x4), 0.1" centers                                           | 1                 |                |                     |                                               | JU15 Sullins                                                         | PEC36DAAN                                     | Cut To Fit          |
-| 33                   | 6-pin header (2x3), 0.1" centers                                            | 1                 |                |                     |                                               | JU16 Sullins                                                         | PEC36DAAN                                     |                     |
-| 34                   | 12-pin header (4x3), 0.1" centers                                           | 1                 |                |                     |                                               | JU21 Sullins                                                         | PEC36DAAN                                     | Cut To Fit          |
-| 35                   | OPEN, inductor, 22uH, 1A (6.2mm x 6.3mm)                                    | 4 1               |                |                     | DNI                                           | L1-L4 Toko                                                           | D63CB series part, 22uH                       |                     |
-| 36 37                | FERRITE BEAD, 47uH 220mA (1812) MOSFET, -20V, -2.4A, P-Channel (SuperSOT-3) | 1 1/2             |                |                     | L200 P100                                     | Murata Fairchild                                                     | LQH43MN470J03L FDN304P                        | Top mark 304        |
-| 37                   | MOSFET, -20V, -2.4A, P-Channel (SuperSOT-3)                                 | 1                 |                | 2/2                 |                                               | Fairchild                                                            | FDN304PZ                                      | Top mark 04Z        |
-| 38                   | 0Ohms ±5% Resistor (0402)                                                   | 15                |                |                     |                                               | P100 R1, R2, R9-R13, R32, R33, R38-R41, R111, R207                   |                                               |                     |
-| 39                   | 10KOhms ±5% Resistor (0402)                                                 | 1                 |                |                     |                                               | R5                                                                   |                                               |                     |
-| 40 41                | OPEN, resistor (0402) 2.2KOhms ±5% Resistor (0402)                          | 0 6               |                |                     | DNI DNP                                       | R6, R15, R16, R19 R14, R17, R18, R20, R29, R37                       |                                               |                     |
-| 42                   | 22Ohms ±5% Resistor (0402)                                                  | 6                 |                |                     |                                               | R21, R22, R23, R24, R200, R201                                       |                                               |                     |
-| 43                   | 1.5KOhms ±5% Resistor (0603)                                                | 5                 |                |                     |                                               | R100, R101, R104, R202, R204                                         |                                               |                     |
-| 44                   | 27Ohms ±5% Resistor (0603)                                                  | 2                 |                |                     |                                               | R102, R103                                                           |                                               |                     |
-| 45                   | 470Ohms ±5% Resistor (0603)                                                 | 1                 |                |                     |                                               | R105                                                                 |                                               |                     |
-| 46                   | 2.2KOhms ±5% Resistor (0603)                                                | 1                 |                |                     |                                               | R106                                                                 |                                               |                     |
-| 47 48                | 10KOhms ±5% Resistor (0603) 220Ohms ±5% Resistor (0603)                     | 1                 |                |                     |                                               | R107                                                                 |                                               |                     |
-| 49                   | 1KOhms ±5% Resistor (0603)                                                  | 2                 |                |                     |                                               | R108, R110                                                           |                                               |                     |
-| 50                   | 1MOhms ±5% Resistor (0603)                                                  | 1                 |                |                     |                                               | R109                                                                 |                                               |                     |
-| 51                   | 47KOhms ±5% Resistor (0603)                                                 | 1                 |                |                     |                                               | R203                                                                 |                                               |                     |
-|                      |                                                                             | 1                 |                |                     |                                               | R205                                                                 |                                               |                     |
-| 52 53                | 402Ohms ±1% Resistor (0603)                                                 |                   |                |                     |                                               |                                                                      |                                               |                     |
-|                      | CONNECTOR, Digital Audio Optical Transmitter                                | 1                 |                |                     |                                               | R206 SPDIFOUT                                                        | Everligth Electronics PLT133/T9               |                     |
-| 54 55                | CONNECTOR, Digital Audio Optical Receiver                                   | 1 1               |                |                     |                                               | SPDFIIN SW1                                                          | Everligth Electronics PLR135/T9 TL3302AF260QJ |                     |
-| 56 57                | SPST, tactile switch                                                        | 1                 |                |                     | U1 U2,                                        |                                                                      | E-switch MAX98091EWN+ SPM0423HD4H-WB          |                     |
-|                      | STEREO AUDIO CODEC (56 WLP)                                                 | 1 2               | 1/2            |                     |                                               |                                                                      | Maxim Knowles Acoustics                       | DO NOT WASH         |
-| 57                   | DIGITAL MICROPHONE (6 LGA) DIGITAL MICROPHONE (6 LGA)                       | 2                 |                | 2/2                 |                                               | U3 U2, U3 U4                                                         | Knowles Acoustics SPM0423HE4H-WB              | DO NOT WASH         |
-| 58                   | Single CMOS Switch Debouncer (4 SOT143)                                     | 1                 |                |                     |                                               |                                                                      | Maxim MAX6816EUS+                             | Top mark: KABA      |
-| 59                   | 1.8V LOW NOISE LINEAR REGULATOR (5 SOT23)                                   | 1                 |                |                     |                                               | U5                                                                   | Maxim MAX8887EZK18+                           | Top mark: ADPX      |
-| 60                   | 300mA LDO regulator (SOT23-6) 3.3V LOW NOISE LINEAR REGULATOR (5 SC70)      | 1 2               |                |                     |                                               | U6 U7, U104                                                          | Maxim MAX1963AEZT120+ MAX8511EXK33+           | Top mark: AEI       |
-| 61 62                | Low Voltage SPDT CMOS analog switch (6 SC70-6)                              | 2                 |                |                     |                                               | Maxim U8, U9 Maxim                                                   | MAX4729EXT+                                   |                     |
-| 63                   | Low Voltage Quad-SPDT analog switch (16 TQFN)                               | 1                 |                |                     |                                               | Maxim                                                                | MAX4735ETE+                                   |                     |
-| 64                   | Analog Switch (10-pin uDFN)                                                 | 1                 |                |                     |                                               | U10 U11                                                              | MAX4906ELB+                                   |                     |
-|                      | MICROCONTROLLER (56 TQFN)                                                   | 1                 |                |                     | U100                                          |                                                                      | MAXQ2000-RBX+                                 | SEE ASSEMBLY NOTES  |
-| 65                   |                                                                             |                   |                |                     |                                               | Maxim Maxim                                                          |                                               |                     |
+| Parent Number Item | Component | Description Qty | Primary Part | Alternate Part(s) | Assembly DNI = Do Not DNP | Procurement = Do Not Reference Designator | Manufacturer Manufacturer Part Number | Assembly Comments |
+| - | - | - | - | - | - | - | - | - |
+| MAX98091EVKIT# 1 | 10uF ±20%, 6.3V X5R CER CAP | (0805) 4 |  |  | Install Purchase C1, C3, C104, C202 | TDK | C2012X5R0J106M |  |
+| 2 | 1uF ±10%, 6.3V X5R CER CAP (0402) | 19 |  |  | C2, C11, C12, C13, C15, C18, C200, C201, C204 | C24, C26, C27, C29-C35, TDK | C1005X5R0J105K |  |
+| 3 | 1uF ±20%, 6.3V X5R CER CAP (0603) 0.1uF ±10%, 10V X7R CER CAP (0402) | 10 |  |  |  | C4, C5, C23, C25, C36, C37, C115-C118 Taiyo Yuden | JMK107B7105MA |  |
+| 4 |  | 11 |  |  |  | C6, C10, C40, C41, C61-C63, C66, C203, C215, Kemet | C0402C104K8RAC |  |
+| 5 | 10pF ±5%, 50V C0G CER CAP (0402) | 2 |  |  |  | C216 C8, C9 Murata | GRM1555C1H100J |  |
+| 6 | 0.01uF ±10%, 50V X7R CER CAP (0603) | 4 |  |  |  | C20, C43, C211, C212 Murata | GRM188R71H103K |  |
+| 7 | 2.2uF ±10%, 6.3V X5R CER CAP (0603) | 2 |  |  |  | C21, Murata | GRM188R60J225K |  |
+| 8 | 2.2uF ±20%, 6.3V X5R CER CAP (0402) | 1 |  |  |  | C22 C28 | JMK105BJ225MV |  |
+| 9 | 0.22uF ±10%, 6.3V XR5 CER CAP (0402) |  |  |  |  | Taiyo Yuden C38, C39, C52-C59 TDK | C1005X5R0J224K |  |
+| 10 | OPEN, capacitor (0402) | 10 0 |  |  |  | C42, C44-C51 |  |  |
+| 11 | 10uF ±20%, 6.3V X5R CER CAP (0603) | 1 |  |  |  | C65 Murata | GRM188R60J106M |  |
+| 12 | 0.1uF ±10%, 50V X5R CER CAP (0603) | 11 |  |  |  | C100, C101, C105, C107-C110, C113, C114, C209, C210 TDK | C1608X5R1H104K |  |
+|  | 8pF ±0.5pF, 50V C0H CER CAP (0402) | 4 |  |  |  | C102, C103, C207, C208 Taiyo Yuden | UMK105CH080DV |  |
+| 13 |  |  |  |  |  | Murata |  |  |
+| 14 | 33000pF ±10%, 25V X7R CER CAP (0603) | 1 |  |  |  | C106 | GRM188R71E333K |  |
+| 15 | 18pF ±5%, 50V C0G CER CAP (0603) | 2 |  |  |  | C111, C112 TDK | C1608C0G1H180J |  |
+| 16 | 47uF ±20%, 6.3V X5R CER CAP (1206) | 2 |  |  |  | C206 Murata | GRM31CR60J476M |  |
+| 17 | 0.47uF ±10%, 6.3V X5R CER CAP (0603) | 1 |  |  | C205, C213 | Murata | GRM188R60J474K |  |
+| 18 | 47000pF ±10%, 25V X7R CER CAP (0603) | 1 |  |  | C214 D2 | Murata | GRM188R71E473K |  |
+| 19 | Schottky Diode (SOT23) | 1 |  |  |  | Rohm | RB411DT146 |  |
+| 20 | LED, YELLOW (0603) | 1 |  |  |  | D100 Lite-On | LTST-C190YKT |  |
+| 21 | LED, RED (0603) | 1 |  |  |  | Lite-On | LTST-C190CKT |  |
+| 22 | 0Ohms ±5% Resistor | 4 |  |  |  |  |  |  |
+|  | (0603) |  |  |  |  | D101 FB1-FB4 FB5, |  |  |
+| 23 24 | 0Ohms ±5% Resistor (0402) FERRITE BEAD (0402) | 2 |  |  |  | FB6 FB7-FB12 | Murata BLM15HD182SN1 |  |
+| 25 | FERRITE BEAD (0603) | 6 2 |  |  |  | FB100, FB200 USB1, | Murata BLM18PG221SN1 |  |
+| 26 | Receptacle, USB Mini B Receptacle | 2 |  |  |  | USB2 | Hirose Electric UX60A-MB-5ST |  |
+| 27 | Jack, Stereo Headphone 3.5MM, 4 positions JACK, PC MOUNT NON-SWITCHED , RED | 1 |  |  |  | HP CUI Inc. | SJ-43514-SMT |  |
+| 28 | 3-pin header, 0.1" centers | 8 2 |  |  |  | IN1, IN2, IN3, IN4, IN5, IN6, LOUTL, LOUTR Kobiconn JU1, JU2 Sullins | 161-0096-E PEC36SAAN | Cut To Fit |
+| 29 30 | 2-pin header, 0.1" centers | 18 |  |  |  | JU3-JU11, JU17-JU20, JU22-JU24, JU27, JU100 Sullins | PEC36SAAN | Cut To Fit |
+|  | 4-pin header, 0.1" centers |  |  |  |  | JU14 |  | Cut To Fit |
+| 31 |  | 1 |  |  |  | Sullins | PEC36SAAN | Cut To Fit |
+| 32 | 12-pin header (3x4), 0.1" centers | 1 |  |  |  | JU15 Sullins | PEC36DAAN | Cut To Fit |
+| 33 | 6-pin header (2x3), 0.1" centers | 1 |  |  |  | JU16 Sullins | PEC36DAAN |  |
+| 34 | 12-pin header (4x3), 0.1" centers | 1 |  |  |  | JU21 Sullins | PEC36DAAN | Cut To Fit |
+| 35 | OPEN, inductor, 22uH, 1A (6.2mm x 6.3mm) | 4 1 |  |  | DNI | L1-L4 Toko | D63CB series part, 22uH |  |
+| 36 37 | FERRITE BEAD, 47uH 220mA (1812) MOSFET, -20V, -2.4A, P-Channel (SuperSOT-3) | 1 1/2 |  |  | L200 P100 | Murata Fairchild | LQH43MN470J03L FDN304P | Top mark 304 |
+| 37 | MOSFET, -20V, -2.4A, P-Channel (SuperSOT-3) | 1 |  | 2/2 |  | Fairchild | FDN304PZ | Top mark 04Z |
+| 38 | 0Ohms ±5% Resistor (0402) | 15 |  |  |  | P100 R1, R2, R9-R13, R32, R33, R38-R41, R111, R207 |  |  |
+| 39 | 10KOhms ±5% Resistor (0402) | 1 |  |  |  | R5 |  |  |
+| 40 41 | OPEN, resistor (0402) 2.2KOhms ±5% Resistor (0402) | 0 6 |  |  | DNI DNP | R6, R15, R16, R19 R14, R17, R18, R20, R29, R37 |  |  |
+| 42 | 22Ohms ±5% Resistor (0402) | 6 |  |  |  | R21, R22, R23, R24, R200, R201 |  |  |
+| 43 | 1.5KOhms ±5% Resistor (0603) | 5 |  |  |  | R100, R101, R104, R202, R204 |  |  |
+| 44 | 27Ohms ±5% Resistor (0603) | 2 |  |  |  | R102, R103 |  |  |
+| 45 | 470Ohms ±5% Resistor (0603) | 1 |  |  |  | R105 |  |  |
+| 46 | 2.2KOhms ±5% Resistor (0603) | 1 |  |  |  | R106 |  |  |
+| 47 48 | 10KOhms ±5% Resistor (0603) 220Ohms ±5% Resistor (0603) | 1 |  |  |  | R107 |  |  |
+| 49 | 1KOhms ±5% Resistor (0603) | 2 |  |  |  | R108, R110 |  |  |
+| 50 | 1MOhms ±5% Resistor (0603) | 1 |  |  |  | R109 |  |  |
+| 51 | 47KOhms ±5% Resistor (0603) | 1 |  |  |  | R203 |  |  |
+|  |  | 1 |  |  |  | R205 |  |  |
+| 52 53 | 402Ohms ±1% Resistor (0603) |  |  |  |  |  |  |  |
+|  | CONNECTOR, Digital Audio Optical Transmitter | 1 |  |  |  | R206 SPDIFOUT | Everligth Electronics PLT133/T9 |  |
+| 54 55 | CONNECTOR, Digital Audio Optical Receiver | 1 1 |  |  |  | SPDFIIN SW1 | Everligth Electronics PLR135/T9 TL3302AF260QJ |  |
+| 56 57 | SPST, tactile switch | 1 |  |  | U1 U2, |  | E-switch MAX98091EWN+ SPM0423HD4H-WB |  |
+|  | STEREO AUDIO CODEC (56 WLP) | 1 2 | 1/2 |  |  |  | Maxim Knowles Acoustics | DO NOT WASH |
+| 57 | DIGITAL MICROPHONE (6 LGA) DIGITAL MICROPHONE (6 LGA) | 2 |  | 2/2 |  | U3 U2, U3 U4 | Knowles Acoustics SPM0423HE4H-WB | DO NOT WASH |
+| 58 | Single CMOS Switch Debouncer (4 SOT143) | 1 |  |  |  |  | Maxim MAX6816EUS+ | Top mark: KABA |
+| 59 | 1.8V LOW NOISE LINEAR REGULATOR (5 SOT23) | 1 |  |  |  | U5 | Maxim MAX8887EZK18+ | Top mark: ADPX |
+| 60 | 300mA LDO regulator (SOT23-6) 3.3V LOW NOISE LINEAR REGULATOR (5 SC70) | 1 2 |  |  |  | U6 U7, U104 | Maxim MAX1963AEZT120+ MAX8511EXK33+ | Top mark: AEI |
+| 61 62 | Low Voltage SPDT CMOS analog switch (6 SC70-6) | 2 |  |  |  | Maxim U8, U9 Maxim | MAX4729EXT+ |  |
+| 63 | Low Voltage Quad-SPDT analog switch (16 TQFN) | 1 |  |  |  | Maxim | MAX4735ETE+ |  |
+| 64 | Analog Switch (10-pin uDFN) | 1 |  |  |  | U10 U11 | MAX4906ELB+ |  |
+|  | MICROCONTROLLER (56 TQFN) | 1 |  |  | U100 |  | MAXQ2000-RBX+ | SEE ASSEMBLY NOTES |
+| 65 |  |  |  |  |  | Maxim Maxim |  |  |
 
-|   66 | USB to Serial UART (QFN-32)                                     |   1 |     |     | U101                                                                                                                                     | FTDI             | FT232BQ              |                    |
-|------|-----------------------------------------------------------------|-----|-----|-----|------------------------------------------------------------------------------------------------------------------------------------------|------------------|----------------------|--------------------|
-|   67 | EEPROM, 93C46 TYPE 3-WIRE (SOIC-8)                              |   1 |     |     | U102                                                                                                                                     | Atmel            | AT93C46EN-SH-B       |                    |
-|   68 | 2.5V LOW NOISE LINEAR REGULATOR (5 SC70)                        |   1 |     |     | U103                                                                                                                                     | Maxim            | MAX8511EXK25+        | Topmark: ADV       |
-|   69 | USB AUDIO CODEC (32 QFP)                                        |   1 |     |     | U200                                                                                                                                     | TI               | PCM2707PJT           |                    |
-|   70 | DIGITAL AUDIO TRANSCEIVER (28 SO)                               |   1 |     |     | U201                                                                                                                                     | Cirrus Logic     | CS8427-CSZ           |                    |
-|   71 | 13Mhz Clock Oscillator (2.5mm x 2.0mm)                          |   1 |     |     | Y1                                                                                                                                       | ECS Inc          | ECS-2033-130-BN      |                    |
-|   72 | 6MHz crystal                                                    |   1 |     |     | Y100                                                                                                                                     | Hong Kong X'tals | SSL60000N1HK188F0-0  |                    |
-|   73 | CRYSTAL, 16MHz (3.2mm x 2.5mm)                                  |   1 |     |     | Y101                                                                                                                                     | Kyocera          | CX3225SB16000D0FLJZZ |                    |
-|   74 | CRYSTAL, 12MHz (3.2mm x 2.5mm)                                  |   1 |     |     | Y200                                                                                                                                     | Kyocera          | CX3225SB12000D0FLJZZ |                    |
-|   75 | Test Point 'Miniature' 40mil drill size (Red)                   |   6 |     |     | BCLK, LRCLK, SDIN, SDOUT, /IRQ\, MCLK                                                                                                    | Keystone         | 5000                 |                    |
-|   76 | Test points                                                     |   6 | DNI | DNP | CPVDD, CPVSS, C1N, C1P, VCM, REF                                                                                                         |                  |                      |                    |
-|   77 | Test Point 'Multipurpose' 63mil drill size (Red)                |   4 |     |     | SPKLP, SPKRP, HPR, HPL                                                                                                                   | Keystone         | 5010                 |                    |
-|   78 | Test Point 'Multipurpose' 63mil drill size (Black)              |  10 |     |     | SPKLN, SPKRN, GND(x7), HPGND                                                                                                             | Keystone         | 5011                 |                    |
-|   79 | 1-pin header                                                    |   2 |     |     | +1.8V, GND                                                                                                                               | Sullins          | PEC36SAAN            |                    |
-|   80 | Shunt, Shorting Jumper, 2 position, 0.1 center                  |  31 |     |     |                                                                                                                                          | Kycon            | SX1100-B             | SEE ASSEMBLY NOTES |
-|   81 | WIRE, BUSS, 20G plated solid copper 0.25 inch U-shape wire loop |  24 |     |     | IN1, IN2, IN3, IN4, IN5, IN6, JCKSNS, RCVP/LOUTL, RCVN/LOUTR, FSPKLP, FSPKLN, FSPKRP, FSPKRN, DVDD, DVDDIO, AVDD, HPVDD, SPKVDD, GND(x6) | Weico Wire       | 9020 Buss            |                    |
-|   82 | PCB                                                             |   1 |     |     | MAX98091 EVKIT                                                                                                                           |                  |                      |                    |
+| 66 | USB to Serial UART (QFN-32) | 1 |  |  | U101 | FTDI | FT232BQ |  |
+| - | - | - | - | - | - | - | - | - |
+| 67 | EEPROM, 93C46 TYPE 3-WIRE (SOIC-8) | 1 |  |  | U102 | Atmel | AT93C46EN-SH-B |  |
+| 68 | 2.5V LOW NOISE LINEAR REGULATOR (5 SC70) | 1 |  |  | U103 | Maxim | MAX8511EXK25+ | Topmark: ADV |
+| 69 | USB AUDIO CODEC (32 QFP) | 1 |  |  | U200 | TI | PCM2707PJT |  |
+| 70 | DIGITAL AUDIO TRANSCEIVER (28 SO) | 1 |  |  | U201 | Cirrus Logic | CS8427-CSZ |  |
+| 71 | 13Mhz Clock Oscillator (2.5mm x 2.0mm) | 1 |  |  | Y1 | ECS Inc | ECS-2033-130-BN |  |
+| 72 | 6MHz crystal | 1 |  |  | Y100 | Hong Kong X'tals | SSL60000N1HK188F0-0 |  |
+| 73 | CRYSTAL, 16MHz (3.2mm x 2.5mm) | 1 |  |  | Y101 | Kyocera | CX3225SB16000D0FLJZZ |  |
+| 74 | CRYSTAL, 12MHz (3.2mm x 2.5mm) | 1 |  |  | Y200 | Kyocera | CX3225SB12000D0FLJZZ |  |
+| 75 | Test Point 'Miniature' 40mil drill size (Red) | 6 |  |  | BCLK, LRCLK, SDIN, SDOUT, /IRQ\, MCLK | Keystone | 5000 |  |
+| 76 | Test points | 6 | DNI | DNP | CPVDD, CPVSS, C1N, C1P, VCM, REF |  |  |  |
+| 77 | Test Point 'Multipurpose' 63mil drill size (Red) | 4 |  |  | SPKLP, SPKRP, HPR, HPL | Keystone | 5010 |  |
+| 78 | Test Point 'Multipurpose' 63mil drill size (Black) | 10 |  |  | SPKLN, SPKRN, GND(x7), HPGND | Keystone | 5011 |  |
+| 79 | 1-pin header | 2 |  |  | +1.8V, GND | Sullins | PEC36SAAN |  |
+| 80 | Shunt, Shorting Jumper, 2 position, 0.1 center | 31 |  |  |  | Kycon | SX1100-B | SEE ASSEMBLY NOTES |
+| 81 | WIRE, BUSS, 20G plated solid copper 0.25 inch U-shape wire loop | 24 |  |  | IN1, IN2, IN3, IN4, IN5, IN6, JCKSNS, RCVP/LOUTL, RCVN/LOUTR, FSPKLP, FSPKLN, FSPKRP, FSPKRN, DVDD, DVDDIO, AVDD, HPVDD, SPKVDD, GND(x6) | Weico Wire | 9020 Buss |  |
+| 82 | PCB | 1 |  |  | MAX98091 EVKIT |  |  |  |
 
 MICBIAS
 

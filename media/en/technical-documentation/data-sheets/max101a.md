@@ -44,9 +44,9 @@ Communications
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART        | TEMP. RANGE   | PIN-PACKAGE                          |
-|-------------|---------------|--------------------------------------|
-| MAX101ACFR* | 0°C to +70°C  | 84 Ceramic Flat Pack (with heatsink) |
+| PART | TEMP. RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX101ACFR* | 0°C to +70°C | 84 Ceramic Flat Pack (with heatsink) |
 
 *Contact factory for 84-pin ceramic flat pack without heatsink.
 
@@ -64,24 +64,24 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| Supply Voltages (Note 1)                                                                    |
-|---------------------------------------------------------------------------------------------|
-| V CC ...........................................................................0V to +7V   |
+| Supply Voltages (Note 1) |
+| - |
+| V CC ...........................................................................0V to +7V |
 | V EE .............................................................................-7V to 0V |
-| V CC - V EE .........................................................................+12V   |
-| Analog Input Voltage .............................................................±2V       |
-| Reference Voltage (VA RT , VB RT )...........................-0.3V to +1.5V                 |
-| Reference Voltage (VA RB , VB RB ) ..........................-1.5V to +0.3V                 |
-| Clock Input Voltage (V IH , V IL ).....................................-2.3V to 0V          |
+| V CC - V EE .........................................................................+12V |
+| Analog Input Voltage .............................................................±2V |
+| Reference Voltage (VA RT , VB RT )...........................-0.3V to +1.5V |
+| Reference Voltage (VA RB , VB RB ) ..........................-1.5V to +0.3V |
+| Clock Input Voltage (V IH , V IL ).....................................-2.3V to 0V |
 
-| DIV10 Input Voltage (V IH , V IL ).......................................V EE to 0V   |
-|---------------------------------------------------------------------------------------|
-| Output Current, (I OUT(max) )                                                         |
-| 100°C < T J <120°C.........................................................12mA       |
-| Operating Temperature Range...............................0°C to +70°C                |
-| Operating Junction Temperature (Note 2)............0°C to +120°C                      |
-| Storage Temperature Range.............................-65°C to +150°C                 |
-| Lead Temperature (soldering, 10sec) .............................+250°C               |
+| DIV10 Input Voltage (V IH , V IL ).......................................V EE to 0V |
+| - |
+| Output Current, (I OUT(max) ) |
+| 100°C < T J <120°C.........................................................12mA |
+| Operating Temperature Range...............................0°C to +70°C |
+| Operating Junction Temperature (Note 2)............0°C to +120°C |
+| Storage Temperature Range.............................-65°C to +150°C |
+| Lead Temperature (soldering, 10sec) .............................+250°C |
 
 Note 1: The digital control inputs are diode protected. However, limited protection is provided on other pins. Permanent damage may occur on unconnected units under high-energy electrostatic fields. Keep unused units in supplied conductive carrier or shunt the terminals together.
 
@@ -93,31 +93,31 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VEE = -5.2V, VCC = +5V, RL = 100 Ω to -2V, VART, VBRT = 0.95V, VARB, VBRB = -0.95V, TA = +25°C, unless otherwise noted. TMIN to TMAX = 0°C to +70°C.)  (Note 3)
 
-| PARAMETER                      | SYMBOL                 | CONDITIONS                                                     | CONDITIONS                                                     | MIN                    | TYP                    | MAX                    | UNITS                  |
-|--------------------------------|------------------------|----------------------------------------------------------------|----------------------------------------------------------------|------------------------|------------------------|------------------------|------------------------|
-| ACCURACY                       |                        |                                                                |                                                                |                        |                        |                        |                        |
-| Resolution                     |                        |                                                                |                                                                | 8                      |                        |                        | Bits                   |
-| Integral Nonlinearity (Note 4) | INL                    | AData, BData                                                   | T A = +25°C                                                    |                        |                        | ±0.50                  | LSB                    |
-| Integral Nonlinearity (Note 4) | INL                    | AData, BData                                                   | T A = T MIN to T MAX                                           |                        |                        | ±0.75                  | LSB                    |
-| Differential Nonlinearity      | DNL                    | AData, BData, no missing codes                                 | T A = +25°C                                                    |                        |                        | ±0.75                  | LSB                    |
-| Differential Nonlinearity      | DNL                    | AData, BData, no missing codes                                 | T A = T MIN to T MAX                                           |                        |                        | ±0.85                  | LSB                    |
-| DYNAMIC SPECIFICATIONS         | DYNAMIC SPECIFICATIONS | DYNAMIC SPECIFICATIONS                                         | DYNAMIC SPECIFICATIONS                                         | DYNAMIC SPECIFICATIONS | DYNAMIC SPECIFICATIONS | DYNAMIC SPECIFICATIONS | DYNAMIC SPECIFICATIONS |
-| Effective Bits                 | ENOB                   | f CLK = 500MHz, V IN = 95% full scale (Note 5)                 | f AIN = 10MHz                                                  |                        | 7.6                    |                        | Bits                   |
-| Effective Bits                 | ENOB                   | f CLK = 500MHz, V IN = 95% full scale (Note 5)                 | f AIN = 125MHz                                                 |                        | 7.1                    |                        | Bits                   |
-| Effective Bits                 | ENOB                   | f CLK = 500MHz, V IN = 95% full scale (Note 5)                 | f AIN = 250MHz                                                 | 6.7                    | 7.0                    |                        | Bits                   |
-| Signal-to-Noise Ratio          | SNR                    | f AIN = 125MHz, f CLK = 500MHz, V IN = 95% full scale (Note 6) | f AIN = 125MHz, f CLK = 500MHz, V IN = 95% full scale (Note 6) |                        | 44.5                   |                        | dB                     |
-| Maximum Conversion Rate        | f CLK                  | (Note 7)                                                       | (Note 7)                                                       | 500                    |                        |                        | Msps                   |
-| Analog Input Bandwidth         | BW3dB                  |                                                                |                                                                |                        | 1.2                    |                        | GHz                    |
-| Aperture Width                 | t AW                   | Figure 4                                                       | Figure 4                                                       |                        | 270                    |                        | ps                     |
-| Aperture Delay                 | t AD                   | Figure 4                                                       | Figure 4                                                       |                        | 1                      |                        | ns                     |
-| Aperture Jitter                | t AJ                   | Figure 4                                                       | Figure 4                                                       |                        | 2                      |                        | ps                     |
-| ANALOG INPUT                   | ANALOG INPUT           | ANALOG INPUT                                                   | ANALOG INPUT                                                   | ANALOG INPUT           | ANALOG INPUT           | ANALOG INPUT           | ANALOG INPUT           |
-| Input Voltage Range            | V IN                   | AIN+ to AIN-, Table 2, T A = T MIN to T MAX                    | Full scale                                                     | 205                    |                        | 290                    | mV                     |
-| Input Voltage Range            | V IN                   | AIN+ to AIN-, Table 2, T A = T MIN to T MAX                    | Zero scale                                                     | -290                   |                        | -205                   | mV                     |
-| Input Offset Voltage           | V IO                   | AIN+, AIN-, T A = T MIN to T MAX                               | AIN+, AIN-, T A = T MIN to T MAX                               | -23                    |                        | 23                     | mV                     |
-| Least Significant Bit Size     | LSB                    | T A = T MIN to T MAX                                           | T A = T MIN to T MAX                                           | 1.65                   |                        | 2.35                   | mV                     |
-| Input Resistance               | R I                    | AIN+, AIN-, to GND                                             | AIN+, AIN-, to GND                                             | 49                     |                        | 51                     | Ω                      |
-| Input Resistance               |                        | Temperature Coefficient                                        | Temperature Coefficient                                        | 0.008                  | 0.008                  | 0.008                  | Ω /°C                  |
+| PARAMETER | SYMBOL | CONDITIONS | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| ACCURACY |  |  |  |  |  |  |  |
+| Resolution |  |  |  | 8 |  |  | Bits |
+| Integral Nonlinearity (Note 4) | INL | AData, BData | T A = +25°C |  |  | ±0.50 | LSB |
+| Integral Nonlinearity (Note 4) | INL | AData, BData | T A = T MIN to T MAX |  |  | ±0.75 | LSB |
+| Differential Nonlinearity | DNL | AData, BData, no missing codes | T A = +25°C |  |  | ±0.75 | LSB |
+| Differential Nonlinearity | DNL | AData, BData, no missing codes | T A = T MIN to T MAX |  |  | ±0.85 | LSB |
+| DYNAMIC SPECIFICATIONS | DYNAMIC SPECIFICATIONS | DYNAMIC SPECIFICATIONS | DYNAMIC SPECIFICATIONS | DYNAMIC SPECIFICATIONS | DYNAMIC SPECIFICATIONS | DYNAMIC SPECIFICATIONS | DYNAMIC SPECIFICATIONS |
+| Effective Bits | ENOB | f CLK = 500MHz, V IN = 95% full scale (Note 5) | f AIN = 10MHz |  | 7.6 |  | Bits |
+| Effective Bits | ENOB | f CLK = 500MHz, V IN = 95% full scale (Note 5) | f AIN = 125MHz |  | 7.1 |  | Bits |
+| Effective Bits | ENOB | f CLK = 500MHz, V IN = 95% full scale (Note 5) | f AIN = 250MHz | 6.7 | 7.0 |  | Bits |
+| Signal-to-Noise Ratio | SNR | f AIN = 125MHz, f CLK = 500MHz, V IN = 95% full scale (Note 6) | f AIN = 125MHz, f CLK = 500MHz, V IN = 95% full scale (Note 6) |  | 44.5 |  | dB |
+| Maximum Conversion Rate | f CLK | (Note 7) | (Note 7) | 500 |  |  | Msps |
+| Analog Input Bandwidth | BW3dB |  |  |  | 1.2 |  | GHz |
+| Aperture Width | t AW | Figure 4 | Figure 4 |  | 270 |  | ps |
+| Aperture Delay | t AD | Figure 4 | Figure 4 |  | 1 |  | ns |
+| Aperture Jitter | t AJ | Figure 4 | Figure 4 |  | 2 |  | ps |
+| ANALOG INPUT | ANALOG INPUT | ANALOG INPUT | ANALOG INPUT | ANALOG INPUT | ANALOG INPUT | ANALOG INPUT | ANALOG INPUT |
+| Input Voltage Range | V IN | AIN+ to AIN-, Table 2, T A = T MIN to T MAX | Full scale | 205 |  | 290 | mV |
+| Input Voltage Range | V IN | AIN+ to AIN-, Table 2, T A = T MIN to T MAX | Zero scale | -290 |  | -205 | mV |
+| Input Offset Voltage | V IO | AIN+, AIN-, T A = T MIN to T MAX | AIN+, AIN-, T A = T MIN to T MAX | -23 |  | 23 | mV |
+| Least Significant Bit Size | LSB | T A = T MIN to T MAX | T A = T MIN to T MAX | 1.65 |  | 2.35 | mV |
+| Input Resistance | R I | AIN+, AIN-, to GND | AIN+, AIN-, to GND | 49 |  | 51 | Ω |
+| Input Resistance |  | Temperature Coefficient | Temperature Coefficient | 0.008 | 0.008 | 0.008 | Ω /°C |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -129,32 +129,32 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VEE = -5.2V, VCC = +5V, RL = 100 Ω to -2V, VART, VBRT = 0.95V, VARB, VBRB = -0.95V, TA = +25°C, unless otherwise noted. TMIN to TMAX = 0°C to +70°C.) (Note 3)
 
-| PARAMETER                                           | SYMBOL                 | CONDITIONS                                              | CONDITIONS                                              | MIN                | TYP                | MAX                | UNITS              |
-|-----------------------------------------------------|------------------------|---------------------------------------------------------|---------------------------------------------------------|--------------------|--------------------|--------------------|--------------------|
-| REFERENCE INPUT                                     |                        |                                                         |                                                         |                    |                    |                    |                    |
-| Reference String Resistance                         | R REF                  | VA RT to VA RB                                          | VA RT to VA RB                                          | 100                |                    | 190                | Ω                  |
-| Reference String Resistance Temperature Coefficient |                        |                                                         |                                                         |                    | 0.02               |                    | Ω /°C              |
-| LOGIC INPUTS                                        |                        |                                                         |                                                         |                    |                    |                    |                    |
-| Digital Input Low Voltage                           | V IL                   | CLK, CLK , T A = T MIN to T MAX                         | CLK, CLK , T A = T MIN to T MAX                         |                    |                    | -1.50              | V                  |
-| Digital Input High Voltage                          | V IH                   | CLK, CLK , T A = T MIN to T MAX                         | CLK, CLK , T A = T MIN to T MAX                         | -1.1               |                    |                    | V                  |
-| Digital Input High Current                          | I IH                   | DIV10 = 0V, T A = T MIN to T MAX                        | DIV10 = 0V, T A = T MIN to T MAX                        | 1.1                |                    | 3.1                | mA                 |
-| Input Bias Current                                  | I B                    | PH ADJ = 0V, T A = T MIN to T MAX                       | PH ADJ = 0V, T A = T MIN to T MAX                       | -40                |                    | 40                 | µA                 |
-| Clock Input Bias Current                            | I CLK                  | CLK, CLK = -0.8V (no termination), T A = T MIN to T MAX | CLK, CLK = -0.8V (no termination), T A = T MIN to T MAX | -50                |                    | 50                 | µA                 |
-| LOGIC OUTPUTS (Note 8)                              | LOGIC OUTPUTS (Note 8) | LOGIC OUTPUTS (Note 8)                                  |                                                         |                    |                    |                    |                    |
-| Digital Output Low Voltage                          | V OL                   | AData, BData                                            | T A = +25°C                                             | -1.95              |                    | -1.60              | V                  |
-| Digital Output Low Voltage                          | V OL                   | AData, BData                                            | T A = T MIN to T MAX                                    | -1.95              |                    | -1.50              | V                  |
-| Digital Output Low Voltage                          | V OL                   | DCLK, DCLK                                              | T A = +25°C                                             | -1.3               |                    | -1.00              | V                  |
-| Digital Output Low Voltage                          | V OL                   | DCLK, DCLK                                              | T A = T MIN to T MAX                                    | -1.4               |                    | -0.9               | V                  |
-| Digital Output High Voltage                         | V OH                   | AData, BData, DCLK, DCLK                                | T A = +25°C                                             | -1.02              |                    | -0.70              | V                  |
-| Digital Output High Voltage                         | V OH                   | AData, BData, DCLK, DCLK                                | T A = T MIN to T MAX                                    | -1.10              |                    | -0.60              | V                  |
-| Digital Output Voltage                              | V OH - V OL            | DCLK, DCLK , T A = T MIN to T MAX                       | DCLK, DCLK , T A = T MIN to T MAX                       | 275                |                    | 445                | mV                 |
-| POWER REQUIREMENTS                                  | POWER REQUIREMENTS     | POWER REQUIREMENTS                                      | POWER REQUIREMENTS                                      | POWER REQUIREMENTS | POWER REQUIREMENTS | POWER REQUIREMENTS | POWER REQUIREMENTS |
-| Positive Supply Current                             | I VCC                  | V CC = 5.0V                                             | T A = +25°C                                             | 415                |                    | 855                | mA                 |
-| Positive Supply Current                             | I VCC                  | V CC = 5.0V                                             | T A = T MIN to T MAX                                    |                    |                    | 910                | mA                 |
-| Negative Supply Current                             | I VEE                  | V EE = -5.2V                                            | T A = +25°C                                             | -895               |                    | -500               | mA                 |
-| Negative Supply Current                             | I VEE                  | V EE = -5.2V                                            | T A = T MIN to T MAX                                    | -935               |                    |                    | mA                 |
-| Common-Mode Rejection Ratio                         | CMRR                   | V INCM = ±0.5V                                          | T A = T MIN to T MAX                                    | 35                 |                    |                    | dB                 |
-| Power-Supply Rejection Ratio                        | PSRR                   | V CC (nom) = ±0.25V T A = T MIN to T MAX                | V CC (nom) = ±0.25V V EE (nom) = ±0.25V                 | 40 40              |                    |                    | dB                 |
+| PARAMETER | SYMBOL | CONDITIONS | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| REFERENCE INPUT |  |  |  |  |  |  |  |
+| Reference String Resistance | R REF | VA RT to VA RB | VA RT to VA RB | 100 |  | 190 | Ω |
+| Reference String Resistance Temperature Coefficient |  |  |  |  | 0.02 |  | Ω /°C |
+| LOGIC INPUTS |  |  |  |  |  |  |  |
+| Digital Input Low Voltage | V IL | CLK, CLK , T A = T MIN to T MAX | CLK, CLK , T A = T MIN to T MAX |  |  | -1.50 | V |
+| Digital Input High Voltage | V IH | CLK, CLK , T A = T MIN to T MAX | CLK, CLK , T A = T MIN to T MAX | -1.1 |  |  | V |
+| Digital Input High Current | I IH | DIV10 = 0V, T A = T MIN to T MAX | DIV10 = 0V, T A = T MIN to T MAX | 1.1 |  | 3.1 | mA |
+| Input Bias Current | I B | PH ADJ = 0V, T A = T MIN to T MAX | PH ADJ = 0V, T A = T MIN to T MAX | -40 |  | 40 | µA |
+| Clock Input Bias Current | I CLK | CLK, CLK = -0.8V (no termination), T A = T MIN to T MAX | CLK, CLK = -0.8V (no termination), T A = T MIN to T MAX | -50 |  | 50 | µA |
+| LOGIC OUTPUTS (Note 8) | LOGIC OUTPUTS (Note 8) | LOGIC OUTPUTS (Note 8) |  |  |  |  |  |
+| Digital Output Low Voltage | V OL | AData, BData | T A = +25°C | -1.95 |  | -1.60 | V |
+| Digital Output Low Voltage | V OL | AData, BData | T A = T MIN to T MAX | -1.95 |  | -1.50 | V |
+| Digital Output Low Voltage | V OL | DCLK, DCLK | T A = +25°C | -1.3 |  | -1.00 | V |
+| Digital Output Low Voltage | V OL | DCLK, DCLK | T A = T MIN to T MAX | -1.4 |  | -0.9 | V |
+| Digital Output High Voltage | V OH | AData, BData, DCLK, DCLK | T A = +25°C | -1.02 |  | -0.70 | V |
+| Digital Output High Voltage | V OH | AData, BData, DCLK, DCLK | T A = T MIN to T MAX | -1.10 |  | -0.60 | V |
+| Digital Output Voltage | V OH - V OL | DCLK, DCLK , T A = T MIN to T MAX | DCLK, DCLK , T A = T MIN to T MAX | 275 |  | 445 | mV |
+| POWER REQUIREMENTS | POWER REQUIREMENTS | POWER REQUIREMENTS | POWER REQUIREMENTS | POWER REQUIREMENTS | POWER REQUIREMENTS | POWER REQUIREMENTS | POWER REQUIREMENTS |
+| Positive Supply Current | I VCC | V CC = 5.0V | T A = +25°C | 415 |  | 855 | mA |
+| Positive Supply Current | I VCC | V CC = 5.0V | T A = T MIN to T MAX |  |  | 910 | mA |
+| Negative Supply Current | I VEE | V EE = -5.2V | T A = +25°C | -895 |  | -500 | mA |
+| Negative Supply Current | I VEE | V EE = -5.2V | T A = T MIN to T MAX | -935 |  |  | mA |
+| Common-Mode Rejection Ratio | CMRR | V INCM = ±0.5V | T A = T MIN to T MAX | 35 |  |  | dB |
+| Power-Supply Rejection Ratio | PSRR | V CC (nom) = ±0.25V T A = T MIN to T MAX | V CC (nom) = ±0.25V V EE (nom) = ±0.25V | 40 40 |  |  | dB |
 
 <!-- image -->
 
@@ -166,17 +166,17 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VEE = -5.2V, VCC = +5V, RL = 100 Ω to -2V, VART, VBRT = 0.95V, VARB, VBRB = -0.95V, TA = +25°C, unless otherwise noted.)
 
-| PARAMETER                         | SYMBOL   | CONDITIONS                                                                   | CONDITIONS                                                                   |   MIN |   TYP |   MAX | UNITS        |
-|-----------------------------------|----------|------------------------------------------------------------------------------|------------------------------------------------------------------------------|-------|-------|-------|--------------|
-| Clock Pulse Width Low             | t PWL    | CLK, CLK                                                                     | CLK, CLK                                                                     |   0.9 |       |   2.5 | ns           |
-| Clock Pulse Width High            | t PWH    | CLK, CLK                                                                     | CLK, CLK                                                                     |   0.9 |       |   2.5 | ns           |
-| CLK to DCLK Propagation Delay     | t PD1    | DIV10 = 0, Figures 1 and 2                                                   | DIV10 = 0, Figures 1 and 2                                                   |   1.2 |   2.3 |   3.4 | ns           |
-| DCLK to A/BData Propagation Delay | t PD2    | DIV10 = 0, Figures 1 and 2                                                   | DIV10 = 0, Figures 1 and 2                                                   |   0.7 |   1.3 |   1.8 | ns           |
-| Rise Time                         | t R      | 20% to 80%                                                                   | DCLK                                                                         |       |   300 |       | ps           |
-| Rise Time                         | t R      | 20% to 80%                                                                   | DATA                                                                         |       |   500 |       | ps           |
-| Fall Time                         | t F      | 20% to 80%                                                                   | DCLK                                                                         |       |   300 |       | ps           |
-| Fall Time                         | t F      | 20% to 80%                                                                   | DATA                                                                         |       |   800 |       | ps           |
-| Pipeline Delay (Latency)          | t NPD    | Divide-by-1 mode See Figures 2, 3 Divide-by-1 mode, Figures 2 and 3, Table 1 | Divide-by-1 mode See Figures 2, 3 Divide-by-1 mode, Figures 2 and 3, Table 1 |    15 |       |    15 | Clock Cycles |
+| PARAMETER | SYMBOL | CONDITIONS | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| Clock Pulse Width Low | t PWL | CLK, CLK | CLK, CLK | 0.9 |  | 2.5 | ns |
+| Clock Pulse Width High | t PWH | CLK, CLK | CLK, CLK | 0.9 |  | 2.5 | ns |
+| CLK to DCLK Propagation Delay | t PD1 | DIV10 = 0, Figures 1 and 2 | DIV10 = 0, Figures 1 and 2 | 1.2 | 2.3 | 3.4 | ns |
+| DCLK to A/BData Propagation Delay | t PD2 | DIV10 = 0, Figures 1 and 2 | DIV10 = 0, Figures 1 and 2 | 0.7 | 1.3 | 1.8 | ns |
+| Rise Time | t R | 20% to 80% | DCLK |  | 300 |  | ps |
+| Rise Time | t R | 20% to 80% | DATA |  | 500 |  | ps |
+| Fall Time | t F | 20% to 80% | DCLK |  | 300 |  | ps |
+| Fall Time | t F | 20% to 80% | DATA |  | 800 |  | ps |
+| Pipeline Delay (Latency) | t NPD | Divide-by-1 mode See Figures 2, 3 Divide-by-1 mode, Figures 2 and 3, Table 1 | Divide-by-1 mode See Figures 2, 3 Divide-by-1 mode, Figures 2 and 3, Table 1 | 15 |  | 15 | Clock Cycles |
 
 Note 3: All devices are 100% production tested at +25°C and are guaranteed by design for TA = TMIN to TMAX as specified.
 
@@ -242,29 +242,29 @@ MAX101 TOC1
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Pin Description
 
-| PIN                                                                                              | NAME   | FUNCTION                                                                                                                                                                                                                                                                                             |
-|--------------------------------------------------------------------------------------------------|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1                                                                                                | PAD    | Internal connection, leave open.                                                                                                                                                                                                                                                                     |
-| 2, 62                                                                                            | CLK    | Complementary Differential Clock Inputs. Can be driven from standard 10KH ECL with the following considerations: Internally, pins 2, 62 and 3, 61 are the ends of a 50 Ω transmission line. Either end can be driven with the other end terminated with 50 Ω to -2V. See Typical Operating Circuit . |
-| 3, 61                                                                                            | CLK    | Complementary Differential Clock Inputs. Can be driven from standard 10KH ECL with the following considerations: Internally, pins 2, 62 and 3, 61 are the ends of a 50 Ω transmission line. Either end can be driven with the other end terminated with 50 Ω to -2V. See Typical Operating Circuit . |
-| 4, 7, 15, 18, 24, 27, 30, 34, 37, 40, 46, 49, 57, 60, 64, 67, 68, 70, 71, 74, 77, 78, 79, 82, 84 | GND    | Power-Supply Ground                                                                                                                                                                                                                                                                                  |
-| 5, 59                                                                                            | TRK1   | Phasing inputs (normally left open). See Applications Information section.                                                                                                                                                                                                                           |
-| 6, 58                                                                                            | TRK1   | Phasing inputs (normally left open). See Applications Information section.                                                                                                                                                                                                                           |
-| 8, 21, 43, 56, 81                                                                                | V CC   | Positive Power Supply, +5V ±5% nominal                                                                                                                                                                                                                                                               |
-| 9                                                                                                | VB RB  | 'B' side negative reference voltage input (Note 9)                                                                                                                                                                                                                                                   |
-| 10                                                                                               | VB RBS | 'B' side negative reference voltage sense (Note 9)                                                                                                                                                                                                                                                   |
-| 11                                                                                               | TP4    | Internal connection, leave pin open.                                                                                                                                                                                                                                                                 |
-| 12                                                                                               | TP3    | Internal connection, leave pin open.                                                                                                                                                                                                                                                                 |
-| 13                                                                                               | VB RTS | 'B' side positive reference voltage sense (Note 9)                                                                                                                                                                                                                                                   |
-| 14                                                                                               | VB RT  | 'B' side positive reference voltage input (Note 9)                                                                                                                                                                                                                                                   |
-| 16, 48, 63                                                                                       | N.C.   | No Connect-no internal connection to these pins.                                                                                                                                                                                                                                                     |
-| 29                                                                                               | SUB    | Circuit Substrate contact. This pin must be connected to V EE .                                                                                                                                                                                                                                      |
-| 31                                                                                               | DCLK   | Complementary Differential Clock Outputs. Used to synchronize following circuitry: Outputs A0-A7 are valid after DCLK's rising edge. B0-B7 output data are valid after DCLK's falling edge (see Figure 1                                                                                             |
-| 33                                                                                               | DCLK   | for output timing information).                                                                                                                                                                                                                                                                      |
-| 32, 69, 80                                                                                       | V EE   | Negative Power Supply, -5.2V ±5% nominal                                                                                                                                                                                                                                                             |
-| 35                                                                                               | DIV10  | Divide by 10 mode. Leave open for normal operation. Selects test mode when grounded.                                                                                                                                                                                                                 |
-| 36, 38, 39, 41, 42, 44, 45, 47                                                                   | A7-A0  | AData and BData Outputs. A0 and B0 are the LSBs, and A7 and B7 are the MSBs. AData and BData outputs conform to ECL logic swings and drive 100 Ω transmission lines. Terminate with 100 Ω to -2V (120 Ω for Tj > +100°C). See Figures 1-3.                                                           |
-| 28, 26, 25, 23, 22, 20, 19, 17                                                                   | B7-B0  | AData and BData Outputs. A0 and B0 are the LSBs, and A7 and B7 are the MSBs. AData and BData outputs conform to ECL logic swings and drive 100 Ω transmission lines. Terminate with 100 Ω to -2V (120 Ω for Tj > +100°C). See Figures 1-3.                                                           |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | PAD | Internal connection, leave open. |
+| 2, 62 | CLK | Complementary Differential Clock Inputs. Can be driven from standard 10KH ECL with the following considerations: Internally, pins 2, 62 and 3, 61 are the ends of a 50 Ω transmission line. Either end can be driven with the other end terminated with 50 Ω to -2V. See Typical Operating Circuit . |
+| 3, 61 | CLK | Complementary Differential Clock Inputs. Can be driven from standard 10KH ECL with the following considerations: Internally, pins 2, 62 and 3, 61 are the ends of a 50 Ω transmission line. Either end can be driven with the other end terminated with 50 Ω to -2V. See Typical Operating Circuit . |
+| 4, 7, 15, 18, 24, 27, 30, 34, 37, 40, 46, 49, 57, 60, 64, 67, 68, 70, 71, 74, 77, 78, 79, 82, 84 | GND | Power-Supply Ground |
+| 5, 59 | TRK1 | Phasing inputs (normally left open). See Applications Information section. |
+| 6, 58 | TRK1 | Phasing inputs (normally left open). See Applications Information section. |
+| 8, 21, 43, 56, 81 | V CC | Positive Power Supply, +5V ±5% nominal |
+| 9 | VB RB | 'B' side negative reference voltage input (Note 9) |
+| 10 | VB RBS | 'B' side negative reference voltage sense (Note 9) |
+| 11 | TP4 | Internal connection, leave pin open. |
+| 12 | TP3 | Internal connection, leave pin open. |
+| 13 | VB RTS | 'B' side positive reference voltage sense (Note 9) |
+| 14 | VB RT | 'B' side positive reference voltage input (Note 9) |
+| 16, 48, 63 | N.C. | No Connect-no internal connection to these pins. |
+| 29 | SUB | Circuit Substrate contact. This pin must be connected to V EE . |
+| 31 | DCLK | Complementary Differential Clock Outputs. Used to synchronize following circuitry: Outputs A0-A7 are valid after DCLK's rising edge. B0-B7 output data are valid after DCLK's falling edge (see Figure 1 |
+| 33 | DCLK | for output timing information). |
+| 32, 69, 80 | V EE | Negative Power Supply, -5.2V ±5% nominal |
+| 35 | DIV10 | Divide by 10 mode. Leave open for normal operation. Selects test mode when grounded. |
+| 36, 38, 39, 41, 42, 44, 45, 47 | A7-A0 | AData and BData Outputs. A0 and B0 are the LSBs, and A7 and B7 are the MSBs. AData and BData outputs conform to ECL logic swings and drive 100 Ω transmission lines. Terminate with 100 Ω to -2V (120 Ω for Tj > +100°C). See Figures 1-3. |
+| 28, 26, 25, 23, 22, 20, 19, 17 | B7-B0 | AData and BData Outputs. A0 and B0 are the LSBs, and A7 and B7 are the MSBs. AData and BData outputs conform to ECL logic swings and drive 100 Ω transmission lines. Terminate with 100 Ω to -2V (120 Ω for Tj > +100°C). See Figures 1-3. |
 
 <!-- image -->
 
@@ -274,19 +274,19 @@ MAX101 TOC1
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Pin Description (continued)
 
-| PIN    | NAME   | FUNCTION                                                                                                                                                                                                 |
-|--------|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 50     | VA RT  | 'A' side positive reference voltage input (Note 9)                                                                                                                                                       |
-| 51     | VA RTS | 'A' side positive reference voltage sense (Note 9)                                                                                                                                                       |
-| 52     | TP1    | Internal connection, leave pin open.                                                                                                                                                                     |
-| 53     | TP2    | Internal connection, leave pin open.                                                                                                                                                                     |
-| 54     | VA RBS | 'A' side negative reference voltage sense (Note 9)                                                                                                                                                       |
-| 55     | VA RB  | 'A' side negative reference voltage input (Note 9)                                                                                                                                                       |
-| 65     | TP5    | Internal connection, leave pin open.                                                                                                                                                                     |
-| 66     | TP6    | Internal connection, leave pin open.                                                                                                                                                                     |
-| 72, 73 | AIN+   | Analog Inputs, internally terminated with 50 Ω to ground. Full-scale linear input range is approximately ±250mV. Drive AIN+ and AIN- differentially for best high-frequency performance.                 |
-| 75, 76 | AIN-   | Analog Inputs, internally terminated with 50 Ω to ground. Full-scale linear input range is approximately ±250mV. Drive AIN+ and AIN- differentially for best high-frequency performance.                 |
-| 83     | PH ADJ | Phase adjustment for T/H. Normally connected to ground. A phase adjustment of approximately ±18ps can be made by varying this pin's bias point to optimize interleaving between sides A and B (Note 10). |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 50 | VA RT | 'A' side positive reference voltage input (Note 9) |
+| 51 | VA RTS | 'A' side positive reference voltage sense (Note 9) |
+| 52 | TP1 | Internal connection, leave pin open. |
+| 53 | TP2 | Internal connection, leave pin open. |
+| 54 | VA RBS | 'A' side negative reference voltage sense (Note 9) |
+| 55 | VA RB | 'A' side negative reference voltage input (Note 9) |
+| 65 | TP5 | Internal connection, leave pin open. |
+| 66 | TP6 | Internal connection, leave pin open. |
+| 72, 73 | AIN+ | Analog Inputs, internally terminated with 50 Ω to ground. Full-scale linear input range is approximately ±250mV. Drive AIN+ and AIN- differentially for best high-frequency performance. |
+| 75, 76 | AIN- | Analog Inputs, internally terminated with 50 Ω to ground. Full-scale linear input range is approximately ±250mV. Drive AIN+ and AIN- differentially for best high-frequency performance. |
+| 83 | PH ADJ | Phase adjustment for T/H. Normally connected to ground. A phase adjustment of approximately ±18ps can be made by varying this pin's bias point to optimize interleaving between sides A and B (Note 10). |
 
 Note 9: VART, VARB, VBRT, and VBRB should be adjusted separately from a well bypassed reference circuit to ensure proper amplitude and offset matching. The sense connections to each of these terminals allows precision setting of the reference voltage. The reference ladder is similar for both converter halves (check electrical section for values). Any noise on these terminals will severely reduce overall performance.
 
@@ -385,10 +385,10 @@ The internal T/H circuit provides two important circuit functions for the MAX101
 
 ## Table 1.  Output Mode Control
 
-| DIV10   |   DCLK* (MHz) | MODE               | DESCRIPTION                                                                                                                                           |
-|---------|---------------|--------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| OPEN    |           250 | Normal Divide by 2 | AData and BData valid on oppo- site DCLK edges (AData on rise, BData on fall).                                                                        |
-| GND     |            50 | Test Divide by 10  | AData and BData valid on oppo- site DCLK edges (AData on rise, BData on fall). Data sampled at input CLK rate but 4 out of every 5 samples discarded. |
+| DIV10 | DCLK* (MHz) | MODE | DESCRIPTION |
+| - | - | - | - |
+| OPEN | 250 | Normal Divide by 2 | AData and BData valid on oppo- site DCLK edges (AData on rise, BData on fall). |
+| GND | 50 | Test Divide by 10 | AData and BData valid on oppo- site DCLK edges (AData on rise, BData on fall). Data sampled at input CLK rate but 4 out of every 5 samples discarded. |
 
 * Input clocks (CLK, CLK ) = 500MHz for all above combinations.  In all modes, the output clock DCLK will be a 50% duty-cycle signal.
 
@@ -410,14 +410,14 @@ To obtain full-scale digital  output  with  differential input drive, a nominal 
 
 ## Table 2.  Input Voltage Range
 
-| INPUT        |   AIN+ (mV) |   AIN- (mV) | OUTPUT CODE     | MSB to LSB   |
-|--------------|-------------|-------------|-----------------|--------------|
-| Differential |        +125 |        -125 | 1 1 1 1 1 1 1 1 | full scale   |
-| Differential |           0 |           0 | 1 0 0 0 0 0 0 0 | mid scale    |
-| Differential |        -125 |        +125 | 0 0 0 0 0 0 0 0 | zero scale   |
-| Single Ended |        +250 |           0 | 1 1 1 1 1 1 1 1 | full scale   |
-| Single Ended |           0 |           0 | 1 0 0 0 0 0 0 0 | mid scale    |
-| Single Ended |        -250 |           0 | 0 0 0 0 0 0 0 0 | zero scale   |
+| INPUT | AIN+ (mV) | AIN- (mV) | OUTPUT CODE | MSB to LSB |
+| - | - | - | - | - |
+| Differential | +125 | -125 | 1 1 1 1 1 1 1 1 | full scale |
+| Differential | 0 | 0 | 1 0 0 0 0 0 0 0 | mid scale |
+| Differential | -125 | +125 | 0 0 0 0 0 0 0 0 | zero scale |
+| Single Ended | +250 | 0 | 1 1 1 1 1 1 1 1 | full scale |
+| Single Ended | 0 | 0 | 1 0 0 0 0 0 0 0 | mid scale |
+| Single Ended | -250 | 0 | 0 0 0 0 0 0 0 0 | zero scale |
 
 * An offset VIO, as specified in the DC electrical parameters, will be present at the input.  Compensate for this offset by adjusting the reference voltage.  Offsets may be different between side A and side B.
 
@@ -498,24 +498,24 @@ TRK1 and TRK1 are differential inputs that are used in addition to the normal in
 
 <!-- image -->
 
-| DIM   | MILLIMETERS   | MILLIMETERS   | INCHES   | INCHES   |
-|-------|---------------|---------------|----------|----------|
-|       | MIN           | MAX           | MIN      | MAX      |
-| A     | 17.272        | 18.288        | 0.680    | 0.720    |
-| A1    | 1.041         | 1.270         | 0.041    | 0.050    |
-| A2    | 3.048         | 3.302         | 0.120    | 0.130    |
-| b     | 0.406         | 0.508         | 0.016    | 0.020    |
-| C     | 0.228         | 0.279         | 0.009    | 0.011    |
-| D     | 29.184        | 29.794        | 1.149    | 1.173    |
-| D1    | 44.196        | 44.704        | 1.740    | 1.760    |
-| D2    | 25.298        | 25.502        | 0.996    | 1.004    |
-| D3    | 28.448        | 28.829        | 1.120    | 1.135    |
-| e     | 1.270         | BSC           | 0.050    | BSC      |
-| E     | 29.184        | 29.794        | 1.149    | 1.173    |
-| E1    | 44.196        | 44.704        | 1.740    | 1.760    |
-| E2    | 25.298        | 25.502        | 0.996    | 1.004    |
-| E3    | 28.194        | 28.702        | 1.110    | 1.130    |
-| S     | 1.930         | 2.184         | 0.076    | 0.086    |
+| DIM | MILLIMETERS | MILLIMETERS | INCHES | INCHES |
+| - | - | - | - | - |
+|  | MIN | MAX | MIN | MAX |
+| A | 17.272 | 18.288 | 0.680 | 0.720 |
+| A1 | 1.041 | 1.270 | 0.041 | 0.050 |
+| A2 | 3.048 | 3.302 | 0.120 | 0.130 |
+| b | 0.406 | 0.508 | 0.016 | 0.020 |
+| C | 0.228 | 0.279 | 0.009 | 0.011 |
+| D | 29.184 | 29.794 | 1.149 | 1.173 |
+| D1 | 44.196 | 44.704 | 1.740 | 1.760 |
+| D2 | 25.298 | 25.502 | 0.996 | 1.004 |
+| D3 | 28.448 | 28.829 | 1.120 | 1.135 |
+| e | 1.270 | BSC | 0.050 | BSC |
+| E | 29.184 | 29.794 | 1.149 | 1.173 |
+| E1 | 44.196 | 44.704 | 1.740 | 1.760 |
+| E2 | 25.298 | 25.502 | 0.996 | 1.004 |
+| E3 | 28.194 | 28.702 | 1.110 | 1.130 |
+| S | 1.930 | 2.184 | 0.076 | 0.086 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

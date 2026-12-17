@@ -9,16 +9,16 @@ The MAX16913A evaluation kit (EV kit) is a fully assembled and tested surface-mo
 
 The MAX16913A EV kit can also be used to evaluate the MAX16913, which features an internally set openload threshold. To evaluate the MAX16913, request a free sample of the MAX16913GEE+ when ordering the MAX16913A EV kit.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                   |
-|---------------|-------|-----------------------------------------------------------------------------------------------|
-| C1            |     1 | 0.01µF ±10%, 100V X7R ceramic capacitor (0805) Murata GRM21BR72A103KA TDK C2012X7R2A103K      |
-| C2, C5        |     2 | 100µF ±10%, 63V electrolytic capacitors (10mm x 10.2mm) SANYO 63CE100PC Panasonic EEEFK1J101P |
-| C3, C6        |     2 | 0.1µF ±10%, 100V X7R ceramic capacitors (0603) Murata GRM188R72A104KA                         |
-| C4            |     1 | 2.2µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31CR71H225K KEMET C1206C225K5RACTU     |
-| D1            |     1 | 1A diode (SMA) Fairchild S1G Vishay S1G                                                       |
-| IN, REF, SENS |     3 | Miniature test points                                                                         |
-| JU1, JU4      |     2 | 2-pin headers, 0.1in centers                                                                  |
-| JU2           |     1 | 3-pin header, 0.1in centers                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.01µF ±10%, 100V X7R ceramic capacitor (0805) Murata GRM21BR72A103KA TDK C2012X7R2A103K |
+| C2, C5 | 2 | 100µF ±10%, 63V electrolytic capacitors (10mm x 10.2mm) SANYO 63CE100PC Panasonic EEEFK1J101P |
+| C3, C6 | 2 | 0.1µF ±10%, 100V X7R ceramic capacitors (0603) Murata GRM188R72A104KA |
+| C4 | 1 | 2.2µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31CR71H225K KEMET C1206C225K5RACTU |
+| D1 | 1 | 1A diode (SMA) Fairchild S1G Vishay S1G |
+| IN, REF, SENS | 3 | Miniature test points |
+| JU1, JU4 | 2 | 2-pin headers, 0.1in centers |
+| JU2 | 1 | 3-pin header, 0.1in centers |
 
 Features
 
@@ -33,26 +33,26 @@ Features
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16913AEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| JU3           |     0 | Not installed, 2-pin header, 0.1in centers                                  |
-| LED1          |     1 | Yellow LED (0805)                                                           |
-| LED2          |     1 | Red LED (0805)                                                              |
-| R1            |     1 | 1 Ω ±1% sense resistor (0805) IRC LVC-LVC0805LF-1R00-F Vishay L0805M1R00FST |
-| R2            |     1 | 10k Ω ±5% resistor (0805)                                                   |
-| R3            |     1 | 464k Ω ±1% resistor (0805)                                                  |
-| R4            |     1 | 100k Ω ±1% resistor (0805)                                                  |
-| R5            |     1 | 115k Ω ±1% resistor (0805)                                                  |
-| R6, R7        |     2 | 1k Ω ±5% resistors (0805)                                                   |
-| U1            |     1 | Remote antenna current-sense amplifier (16 QSOP) Maxim MAX16913AGEE+        |
-| U2            |     1 | 5V linear regulator (8 SO-EP*) Maxim MAX15006BASA+                          |
-| -             |     1 | PCB: MAX16913A Evaluation Kit+                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU3 | 0 | Not installed, 2-pin header, 0.1in centers |
+| LED1 | 1 | Yellow LED (0805) |
+| LED2 | 1 | Red LED (0805) |
+| R1 | 1 | 1 Ω ±1% sense resistor (0805) IRC LVC-LVC0805LF-1R00-F Vishay L0805M1R00FST |
+| R2 | 1 | 10k Ω ±5% resistor (0805) |
+| R3 | 1 | 464k Ω ±1% resistor (0805) |
+| R4 | 1 | 100k Ω ±1% resistor (0805) |
+| R5 | 1 | 115k Ω ±1% resistor (0805) |
+| R6, R7 | 2 | 1k Ω ±5% resistors (0805) |
+| U1 | 1 | Remote antenna current-sense amplifier (16 QSOP) Maxim MAX16913AGEE+ |
+| U2 | 1 | 5V linear regulator (8 SO-EP*) Maxim MAX15006BASA+ |
+| - | 1 | PCB: MAX16913A Evaluation Kit+ |
 
 1
 
@@ -73,15 +73,15 @@ The MAX16913A EV kit is fully assembled and tested. Follow the steps below to ve
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| KEMET Corp.                            | 864-963-6300 | www.kemet.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| SANYOSemiconductor (U.S.A.) Corp.      | 201-825-8080 | http://semicon.us.sanyo.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| SANYOSemiconductor (U.S.A.) Corp. | 201-825-8080 | http://semicon.us.sanyo.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX16913/MAX16913A when contacting these component suppliers.
 
@@ -111,10 +111,10 @@ The MAX16913A EV kit provides jumper JU1 to configure the devices shutdown pin (
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT POSITION   | SHDN PIN                         | DESCRIPTION     |
-|------------------|----------------------------------|-----------------|
-| Installed*       | Connected to GND                 | Device enabled  |
-| Not installed    | Connected to LDO (5V) through R2 | Device disabled |
+| SHUNT POSITION | SHDN PIN | DESCRIPTION |
+| - | - | - |
+| Installed* | Connected to GND | Device enabled |
+| Not installed | Connected to LDO (5V) through R2 | Device disabled |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -124,28 +124,28 @@ The MAX16913A EV kit provides jumper JU1 to configure the devices shutdown pin (
 
 Table 2. Jumper JU2 Functions
 
-| SHUNT POSITION   |   OPEN-LOAD THRESHOLD (mA) |
-|------------------|----------------------------|
-| 1-2              |                         10 |
-| 2-3*             |                         15 |
+| SHUNT POSITION | OPEN-LOAD THRESHOLD (mA) |
+| - | - |
+| 1-2 | 10 |
+| 2-3* | 15 |
 
 *Default position.
 
 ## Table 3. Jumper JU4 Function
 
-| SHUNT POSITION   | DESCRIPTION                                                                            |
-|------------------|----------------------------------------------------------------------------------------|
-| Installed*       | Indicator LEDs (LED1 and LED2) used to monitor fault signals                           |
-| Not installed    | Indicator LEDs (LED1 and LED2) not used. OL and SC pads used to monitor fault signals. |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| Installed* | Indicator LEDs (LED1 and LED2) used to monitor fault signals |
+| Not installed | Indicator LEDs (LED1 and LED2) not used. OL and SC pads used to monitor fault signals. |
 
 *Default position.
 
 ## Table 4. Jumper JU3 Function (2-Pin Header Not Installed)
 
-| SHUNT POSITION   | OLT PIN                       | DESCRIPTION                                 |
-|------------------|-------------------------------|---------------------------------------------|
-| Installed        | Connected to GND              | EV kit configured to evaluate the MAX16913  |
-| Not installed    | Connected to resistor-divider | EV kit configured to evaluate the MAX16913A |
+| SHUNT POSITION | OLT PIN | DESCRIPTION |
+| - | - | - |
+| Installed | Connected to GND | EV kit configured to evaluate the MAX16913 |
+| Not installed | Connected to resistor-divider | EV kit configured to evaluate the MAX16913A |
 
 <!-- image -->
 

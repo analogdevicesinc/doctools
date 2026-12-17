@@ -69,13 +69,13 @@ For  example,  to  program  a  2ms  soft-start  time,  a  12nF capacitor should 
 
 Table 1. Default Jumper Settings
 
-| JUMPER   | DEFAULT SHUNT POSITION     | FUNCTION             |
-|----------|----------------------------|----------------------|
-| JU1      | Installed, across pins 2-3 | Enable for VOUT      |
-| JU2      | Open                       | PFM/1.6A peak ILIM   |
-| JU3      | Open                       | PFM/1.14A peak ILIM  |
-| JU4      | Installed                  | FPWM/1.6A peak ILIM  |
-| JU5      | Open                       | FPWM/1.14A peak ILIM |
+| JUMPER | DEFAULT SHUNT POSITION | FUNCTION |
+| - | - | - |
+| JU1 | Installed, across pins 2-3 | Enable for VOUT |
+| JU2 | Open | PFM/1.6A peak ILIM |
+| JU3 | Open | PFM/1.14A peak ILIM |
+| JU4 | Installed | FPWM/1.6A peak ILIM |
+| JU5 | Open | FPWM/1.14A peak ILIM |
 
 Note: Only 1 jumper between JU2-5 should be installed. For 3-pin connectors, pin 1 is denoted by a silkscreen circle.
 
@@ -99,12 +99,12 @@ On the EV kit, jumpers JU2-JU5 are connected to each of  the  above  values  for
 
 ## Table 2. RILIM Resistor vs. Modes of Operation and Peak Current Limit
 
-| R ILIM (kΩ)   | MODE OF OPERATION   |   PEAK CURRENT LIMIT (A) |
-|---------------|---------------------|--------------------------|
-| OPEN          | PFM                 |                      1.6 |
-| 422           | PFM                 |                     1.14 |
-| 243           | PWM                 |                      1.6 |
-| 121           | PWM                 |                     1.14 |
+| R ILIM (kΩ) | MODE OF OPERATION | PEAK CURRENT LIMIT (A) |
+| - | - | - |
+| OPEN | PFM | 1.6 |
+| 422 | PFM | 1.14 |
+| 243 | PWM | 1.6 |
+| 121 | PWM | 1.14 |
 
 ## Switching-Frequency Selection and External-Frequency Synchronization
 
@@ -114,12 +114,12 @@ The internal oscillator of the MAX20059 can be synchro -nized  to  an  external 
 
 ## Table 3. Switching Frequency vs. RT Resistor
 
-|   SWITCHING FREQUENCY (kHz) |   R T (kΩ) |
-|-----------------------------|------------|
-|                         200 |        210 |
-|                         400 |        105 |
-|                         600 |       69.8 |
-|                        2000 |       19.1 |
+| SWITCHING FREQUENCY (kHz) | R T (kΩ) |
+| - | - |
+| 200 | 210 |
+| 400 | 105 |
+| 600 | 69.8 |
+| 2000 | 19.1 |
 
 Evaluates: MAX20059
 
@@ -135,16 +135,16 @@ While the detailed inductor calculations can be found in the  MAX20059  IC  data
 
 ## Table 4. Recommended Inductor for Common Operating Conditions
 
-|   NOMINAL V IN (V) |   V OUT (V) |   SWITCHING FREQUENCY (kHz) |   RECOMMENDED INDUCTOR (µH) |
-|--------------------|-------------|-----------------------------|-----------------------------|
-|                 48 |          12 |                         400 |                          75 |
-|                 48 |           5 |                         400 |                          37 |
-|                 48 |          12 |                        2000 |                          15 |
+| NOMINAL V IN (V) | V OUT (V) | SWITCHING FREQUENCY (kHz) | RECOMMENDED INDUCTOR (µH) |
+| - | - | - | - |
+| 48 | 12 | 400 | 75 |
+| 48 | 5 | 400 | 37 |
+| 48 | 12 | 2000 | 15 |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20059EVKIT# | EV kit |
 
 # Denotes RoHS compliant.
@@ -153,36 +153,36 @@ While the detailed inductor calculations can be found in the  MAX20059  IC  data
 
 ## MAX20059 EV Kit Bill of Materials
 
-|   QTY | REF DES                                                                     | VALUE          | DESCRIPTION                                                                                              | TEMP_RANGE      | MFG PART #           | MANUFACTURER          |
-|-------|-----------------------------------------------------------------------------|----------------|----------------------------------------------------------------------------------------------------------|-----------------|----------------------|-----------------------|
-|     1 | C1                                                                          | 0.1UF          | CAPACITOR; SMT (0805); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=- 55 ° TO +125 °; TC=X7R; AUTO             | -55 ° TO +125 ° | CGA4J2X7R2A104K125AA | TDK                   |
-|     1 | C2                                                                          | 2.2UF          | CAPACITOR; SMT (1210); CERAMIC CHIP; 2.2UF; 100V; TOL=10%; MODEL=GRM SERIES; TG=-55 ° to +125 °; TC=X7R  | -55 ° TO +125 ° | CGA6N3X7R2A225K230   | TDK                   |
-|     1 | C3                                                                          | 22UF           | CAPACITOR; SMT (CASE_F); ALUMINUM-ELECTROLYTIC; 22UF; 100V; TOL=20%; MODEL=TG SERIES; TG=-40 ° TO +125 ° | -40 ° TO +125 ° | EEE-TG2A220UP        | PANASONIC             |
-|     1 | C4                                                                          | 47PF           | CAPACITOR; SMT (0402); CERAMIC CHIP; 47PF; 50V; TOL=5%; TG=-55 ° TO +125 °; TC=C0G; AUTO                 | -55 ° TO +125 ° | CGA2B2C0G1H470J      | MURATA                |
-|     1 | C5                                                                          | 1UF            | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 16V; TOL=10%; TG=-55 ° TO +125 °; TC=X7R; AUTO                 | -55 ° TO +125 ° | CGA3E1X7R1C105K080AC | TDK                   |
-|     1 | C6                                                                          | 0.012UF        | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.012UF; 50V; TOL=10%; TG=-55 ° TO +125 °; TC=X7R                   | -55 ° TO +125 ° | GRM155R71H123KA12    | MURATA                |
-|     1 | C7                                                                          | 0.1UF          | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 35V; TOL=10%; TG=- 55 ° TO +125 °; TC=X7R; AUTO              | -55 ° TO +125 ° | CGA2B3X7R1V104K050BB | TDK                   |
-|     2 | C8                                                                          | 22UF           | CAPACITOR; SMT (1210); CERAMIC CHIP; 22UF ; 16V; TOL=20%; TG=-                                           | -55 ° TO +125 ° | CGA6P1X7R1C226M      | TDK                   |
-|       | C9                                                                          | DNP            | DO NOT POPULATE                                                                                          | -               | -                    | -                     |
-|     1 | C10                                                                         | 4700PF         | CAPACITOR; SMT; 0402; CERAMIC; 4700pF; 50V; 5%; X7R; -55° to + 125°; 0 +/-15% ° MAX.                     | -55° to +125°   | C0402C472J5RAC       | KEMET                 |
-|     1 | JU1                                                                         | PEC03SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; NOTE: SET TO OBSOLETE DUE TO FOOTPRINT UPDATE | -65 ° TO +125 ° | PEC03SAAN            | SULLINS               |
-|     4 | JU2, JU3, JU4, JU5                                                          | TSW-102-07-T-S | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 2PINS; - 55 ° TO +105 °                       | -55 ° TO +125 ° | TSW-102-07-T-S       | SAMTEC                |
-|     1 | L1                                                                          | 33UH           | INDUCTOR; SMT; FERRITE CORE; 33UH; TOL=+/-20%; 1.45A                                                     | -40 ° TO +125 ° | 74404064330          | WURTH ELECTRONICS INC |
-|     1 | R1                                                                          | 3.32M          | RESISTOR; 0402; 3.32M OHM; 1%; 100PPM; 0.063W; METAL FILM                                                | -55 ° TO +155 ° | CRCW04023M32FK       | VISHAY DALE           |
-|     1 | R2                                                                          | 750K           | RESISTOR; 0402; 750K OHM; 1%; 100PPM; 0.063W; METAL FILM                                                 | -55 ° TO +155 ° | CRCW0402750KFK       | VISHAY DALE           |
-|     1 | R3                                                                          | 10K            | RESISTOR; 0402; 10K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                   | -55 ° TO +155 ° | ERJ-2RKF1002         | PANASONIC             |
-|     1 | R4                                                                          | 105K           | RESISTOR; 0402; 105K OHM; 1%; 100PPM; 0.063W ; THICK FILM                                                | -55 ° TO +155 ° | CRCW0402105KFK       | VISHAY DALE           |
-|     1 | R5                                                                          | 95.3K          | RESISTOR; 0402; 95.3K; 1%; 100PPM; 0.0625W; THICK FILM                                                   | -55 ° TO +155 ° | CRCW040295K3FK       | VISHAY DALE           |
-|     1 | R6                                                                          | 18.2K          | RESISTOR; 0402; 18.2K OHM; 1%; 100PPM; 0.063W; THICK FILM                                                | -55 ° TO +155 ° | CRCW040218K2FK       | VISHAY DALE           |
-|       | R7                                                                          | DNP            | DO NOT POPULATE                                                                                          | -               | -                    | -                     |
-|     1 | R8                                                                          | 422K           | RESISTOR; 0402; 422K OHM; 1%; 100PPM; 0.063W; METAL FILM                                                 | -55 ° TO +155 ° | CRCW0402422KFK       | VISHAY DALE           |
-|     1 | R9                                                                          | 243K           | RESISTOR; 0402; 243K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                  | -55 ° TO +125 ° | ERJ-2RKF2433X        | PANASONIC             |
-|     1 | R10                                                                         | 121K           | RESISTOR; 0402; 121K OHM; 1%; 100PPM; 0.1W; THICK FILM                                                   | -55 ° TO +155 ° | ERJ-2RKF1213         | PANASONIC             |
-|     1 | R11                                                                         | 16.9K          | RESISTOR; 0402; 16.9K OHM; 1%; 100PPM; 0.1W; THICK FILM                                                  | -55 ° TO +155 ° | CRCW040216K9FK       | VISHAY DALE           |
-|     2 | R12                                                                         | 4.7            | RESISTOR; 0402; 4.7 OHM; 5%; 200PPM; 0.10W; THICK FILM                                                   | -55 ° TO +155 ° | ERJ-2GEJ4R7X         | PANASONIC             |
-|     1 | U1                                                                          | -              | MAX20059 72V, 1A, Automotive Synchronous Step-Down DC-DC Converter                                       | -40 ° TO +125 ° | MAX20059ATCA/VY+     | MAXIM                 |
-|     1 | -                                                                           | -              | PCB: MAX20059 EVKIT                                                                                      | -               | MAX20059EVKIT#       | MAXIM                 |
-|    10 | EN/UVLO, MODE/ILIM, PGND, PGND2, RESETB, RT/SYNC_IN, SGND, SGND2, VIN, VOUT | MAXIMPAD       | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                 | N/A             | 9020 BUSS            | WEICO WIRE            |
+| QTY | REF DES | VALUE | DESCRIPTION | TEMP_RANGE | MFG PART # | MANUFACTURER |
+| - | - | - | - | - | - | - |
+| 1 | C1 | 0.1UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=- 55 ° TO +125 °; TC=X7R; AUTO | -55 ° TO +125 ° | CGA4J2X7R2A104K125AA | TDK |
+| 1 | C2 | 2.2UF | CAPACITOR; SMT (1210); CERAMIC CHIP; 2.2UF; 100V; TOL=10%; MODEL=GRM SERIES; TG=-55 ° to +125 °; TC=X7R | -55 ° TO +125 ° | CGA6N3X7R2A225K230 | TDK |
+| 1 | C3 | 22UF | CAPACITOR; SMT (CASE_F); ALUMINUM-ELECTROLYTIC; 22UF; 100V; TOL=20%; MODEL=TG SERIES; TG=-40 ° TO +125 ° | -40 ° TO +125 ° | EEE-TG2A220UP | PANASONIC |
+| 1 | C4 | 47PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 47PF; 50V; TOL=5%; TG=-55 ° TO +125 °; TC=C0G; AUTO | -55 ° TO +125 ° | CGA2B2C0G1H470J | MURATA |
+| 1 | C5 | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 16V; TOL=10%; TG=-55 ° TO +125 °; TC=X7R; AUTO | -55 ° TO +125 ° | CGA3E1X7R1C105K080AC | TDK |
+| 1 | C6 | 0.012UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.012UF; 50V; TOL=10%; TG=-55 ° TO +125 °; TC=X7R | -55 ° TO +125 ° | GRM155R71H123KA12 | MURATA |
+| 1 | C7 | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 35V; TOL=10%; TG=- 55 ° TO +125 °; TC=X7R; AUTO | -55 ° TO +125 ° | CGA2B3X7R1V104K050BB | TDK |
+| 2 | C8 | 22UF | CAPACITOR; SMT (1210); CERAMIC CHIP; 22UF ; 16V; TOL=20%; TG=- | -55 ° TO +125 ° | CGA6P1X7R1C226M | TDK |
+|  | C9 | DNP | DO NOT POPULATE | - | - | - |
+| 1 | C10 | 4700PF | CAPACITOR; SMT; 0402; CERAMIC; 4700pF; 50V; 5%; X7R; -55° to + 125°; 0 +/-15% ° MAX. | -55° to +125° | C0402C472J5RAC | KEMET |
+| 1 | JU1 | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; NOTE: SET TO OBSOLETE DUE TO FOOTPRINT UPDATE | -65 ° TO +125 ° | PEC03SAAN | SULLINS |
+| 4 | JU2, JU3, JU4, JU5 | TSW-102-07-T-S | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 2PINS; - 55 ° TO +105 ° | -55 ° TO +125 ° | TSW-102-07-T-S | SAMTEC |
+| 1 | L1 | 33UH | INDUCTOR; SMT; FERRITE CORE; 33UH; TOL=+/-20%; 1.45A | -40 ° TO +125 ° | 74404064330 | WURTH ELECTRONICS INC |
+| 1 | R1 | 3.32M | RESISTOR; 0402; 3.32M OHM; 1%; 100PPM; 0.063W; METAL FILM | -55 ° TO +155 ° | CRCW04023M32FK | VISHAY DALE |
+| 1 | R2 | 750K | RESISTOR; 0402; 750K OHM; 1%; 100PPM; 0.063W; METAL FILM | -55 ° TO +155 ° | CRCW0402750KFK | VISHAY DALE |
+| 1 | R3 | 10K | RESISTOR; 0402; 10K OHM; 1%; 100PPM; 0.10W; THICK FILM | -55 ° TO +155 ° | ERJ-2RKF1002 | PANASONIC |
+| 1 | R4 | 105K | RESISTOR; 0402; 105K OHM; 1%; 100PPM; 0.063W ; THICK FILM | -55 ° TO +155 ° | CRCW0402105KFK | VISHAY DALE |
+| 1 | R5 | 95.3K | RESISTOR; 0402; 95.3K; 1%; 100PPM; 0.0625W; THICK FILM | -55 ° TO +155 ° | CRCW040295K3FK | VISHAY DALE |
+| 1 | R6 | 18.2K | RESISTOR; 0402; 18.2K OHM; 1%; 100PPM; 0.063W; THICK FILM | -55 ° TO +155 ° | CRCW040218K2FK | VISHAY DALE |
+|  | R7 | DNP | DO NOT POPULATE | - | - | - |
+| 1 | R8 | 422K | RESISTOR; 0402; 422K OHM; 1%; 100PPM; 0.063W; METAL FILM | -55 ° TO +155 ° | CRCW0402422KFK | VISHAY DALE |
+| 1 | R9 | 243K | RESISTOR; 0402; 243K OHM; 1%; 100PPM; 0.10W; THICK FILM | -55 ° TO +125 ° | ERJ-2RKF2433X | PANASONIC |
+| 1 | R10 | 121K | RESISTOR; 0402; 121K OHM; 1%; 100PPM; 0.1W; THICK FILM | -55 ° TO +155 ° | ERJ-2RKF1213 | PANASONIC |
+| 1 | R11 | 16.9K | RESISTOR; 0402; 16.9K OHM; 1%; 100PPM; 0.1W; THICK FILM | -55 ° TO +155 ° | CRCW040216K9FK | VISHAY DALE |
+| 2 | R12 | 4.7 | RESISTOR; 0402; 4.7 OHM; 5%; 200PPM; 0.10W; THICK FILM | -55 ° TO +155 ° | ERJ-2GEJ4R7X | PANASONIC |
+| 1 | U1 | - | MAX20059 72V, 1A, Automotive Synchronous Step-Down DC-DC Converter | -40 ° TO +125 ° | MAX20059ATCA/VY+ | MAXIM |
+| 1 | - | - | PCB: MAX20059 EVKIT | - | MAX20059EVKIT# | MAXIM |
+| 10 | EN/UVLO, MODE/ILIM, PGND, PGND2, RESETB, RT/SYNC_IN, SGND, SGND2, VIN, VOUT | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG | N/A | 9020 BUSS | WEICO WIRE |
 
 Evaluates: MAX20059
 
@@ -204,9 +204,9 @@ MAX20059 EV Kit Component Placement Guide-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/18           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https:/www.maximintegrated.com/en/storefront/storefront.html.
 

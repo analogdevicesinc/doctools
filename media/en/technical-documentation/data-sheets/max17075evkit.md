@@ -9,13 +9,13 @@ The MAX17075 EV kit is designed to operate from a DC supply voltage of +2.5V to 
 
 The MAX17075 switches at 1.2MHz, allowing the use of tiny  surface-mount components. The MAX17075 thin QFN package (0.8mm maximum height) with low-profile external components allows this circuit to be less than 3mm high.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 10µF ±20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M TDK C1608X5R0J106M |
-| C3, C4        |     2 | 10µF ±20%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106M TDK C3216X5R1E106M  |
-| C5            |     1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J105K TDK C1005X5R0J105K   |
-| C6            |     1 | 1µF ±10%, 25V X5R ceramic capacitor (0603) Murata GRM188R61E105K TDK C1608X5R1E105K    |
-| C7            |     1 | 1000pF ±10%, 50V X7R ceramic capacitor (0805) Murata GRM216R71H102K TDK C2012X7R1H102K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 10µF ±20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M TDK C1608X5R0J106M |
+| C3, C4 | 2 | 10µF ±20%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106M TDK C3216X5R1E106M |
+| C5 | 1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J105K TDK C1005X5R0J105K |
+| C6 | 1 | 1µF ±10%, 25V X5R ceramic capacitor (0603) Murata GRM188R61E105K TDK C1608X5R1E105K |
+| C7 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0805) Murata GRM216R71H102K TDK C2012X7R1H102K |
 
 Features
 
@@ -34,19 +34,19 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17075EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                             |
-|--------------------|-------|-----------------------------------------------------------------------------------------|
-| C8                 |     1 | 0.033µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C333K TDK C1608X7R1E333K |
-| C9                 |     1 | 0.22µF ±10%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J224K TDK C1005X5R0J224K |
-| C10, C14           |     2 | 1µF ±10%, 50V X7R ceramic capacitors (1206) Murata GRM31MR71H105KA TDK C3216X7R1H105K   |
-| C11, C15, C16, C17 |     4 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K  |
-| C12                |     1 | 220pF ±10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H221K TDK C1005X7R1H221K   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C8 | 1 | 0.033µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C333K TDK C1608X7R1E333K |
+| C9 | 1 | 0.22µF ±10%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J224K TDK C1005X5R0J224K |
+| C10, C14 | 2 | 1µF ±10%, 50V X7R ceramic capacitors (1206) Murata GRM31MR71H105KA TDK C3216X7R1H105K |
+| C11, C15, C16, C17 | 4 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| C12 | 1 | 220pF ±10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H221K TDK C1005X7R1H221K |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products 1
 
@@ -56,49 +56,49 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                     |
-|---------------|-------|-------------------------------------------------------------------------------------------------|
-| C13           |     1 | 0.01µF ±10%, 10V X5R ceramic capacitor (0402) Murata GRM155R61A103K TDK C1005X5R1A103K          |
-| C18           |     1 | 1500pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H152K TDK C1608X7R1H152K          |
-| C19           |     0 | Not installed, capacitor (1206)                                                                 |
-| C20           |     0 | Not installed, capacitor (0402)                                                                 |
-| C21           |     1 | 0.22µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E224K TDK C1608X7R1E224K          |
-| D1            |     1 | 3A, 30V Schottky diode (M-Flat) Toshiba CMS02 (Top Mark: S2)                                    |
-| D2, D3, D4    |     3 | 220mA, 100V dual diodes (SOT23) Fairchild MMBD4148SE (Top Mark: D4)                             |
-| JU1           |     1 | 3-pin header                                                                                    |
-| JU2, JU3      |     2 | 2-pin headers                                                                                   |
-| L1            |     1 | 3µH, 3A DC inductor Sumida CDRH6D28-3R0                                                         |
-| Q1            |     0 | Not installed, transistor (SOT223) Recommended: 20V, 1A npn transistor (SOT223) Fairchild BCP68 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C13 | 1 | 0.01µF ±10%, 10V X5R ceramic capacitor (0402) Murata GRM155R61A103K TDK C1005X5R1A103K |
+| C18 | 1 | 1500pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H152K TDK C1608X7R1H152K |
+| C19 | 0 | Not installed, capacitor (1206) |
+| C20 | 0 | Not installed, capacitor (0402) |
+| C21 | 1 | 0.22µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E224K TDK C1608X7R1E224K |
+| D1 | 1 | 3A, 30V Schottky diode (M-Flat) Toshiba CMS02 (Top Mark: S2) |
+| D2, D3, D4 | 3 | 220mA, 100V dual diodes (SOT23) Fairchild MMBD4148SE (Top Mark: D4) |
+| JU1 | 1 | 3-pin header |
+| JU2, JU3 | 2 | 2-pin headers |
+| L1 | 1 | 3µH, 3A DC inductor Sumida CDRH6D28-3R0 |
+| Q1 | 0 | Not installed, transistor (SOT223) Recommended: 20V, 1A npn transistor (SOT223) Fairchild BCP68 |
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                                         |
-|----------------|-------|-----------------------------------------------------------------------------------------------------|
-| Q2             |     0 | Not installed, transistor (SOT223) Recommended: -20V, -1.5A pnp transistor (SOT223) Fairchild BCP69 |
-| R1             |     1 | 10 Ω ±5% resistor (0603)                                                                            |
-| R2             |     0 | Not installed, 100 Ω ±5% resistor (0603) recommended                                                |
-| R3, R4, R5, R7 |     4 | 100k Ω ±1% resistors (0603)                                                                         |
-| R6             |     1 | 13.7k Ω ±1% resistor (0603)                                                                         |
-| R8             |     1 | 187k Ω ±1% resistor (0603)                                                                          |
-| R9, R16        |     2 | 20k Ω ±1% resistors (0603)                                                                          |
-| R10            |     1 | 82k Ω ±5% resistor (0603)                                                                           |
-| R11            |     1 | 8.45k Ω ±1% resistor (0603)                                                                         |
-| R12            |     1 | 10k Ω ±1% resistor (0603)                                                                           |
-| R13            |     1 | 10k Ω ±5% resistor (0603)                                                                           |
-| R14            |     1 | 1k Ω ±5% resistor (0603)                                                                            |
-| R15            |     1 | 464k Ω ±1% resistor (0603)                                                                          |
-| R17            |     1 | 10k Ω SMT cermet trimmer, 9 to 15 turns                                                             |
-| U1             |     1 | Boost regulator (24 TQFN) Maxim MAX17075ETG+                                                        |
-| -              |     3 | Shunts                                                                                              |
-| -              |     1 | PCB: MAX17075 Evaluation Kit+                                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q2 | 0 | Not installed, transistor (SOT223) Recommended: -20V, -1.5A pnp transistor (SOT223) Fairchild BCP69 |
+| R1 | 1 | 10 Ω ±5% resistor (0603) |
+| R2 | 0 | Not installed, 100 Ω ±5% resistor (0603) recommended |
+| R3, R4, R5, R7 | 4 | 100k Ω ±1% resistors (0603) |
+| R6 | 1 | 13.7k Ω ±1% resistor (0603) |
+| R8 | 1 | 187k Ω ±1% resistor (0603) |
+| R9, R16 | 2 | 20k Ω ±1% resistors (0603) |
+| R10 | 1 | 82k Ω ±5% resistor (0603) |
+| R11 | 1 | 8.45k Ω ±1% resistor (0603) |
+| R12 | 1 | 10k Ω ±1% resistor (0603) |
+| R13 | 1 | 10k Ω ±5% resistor (0603) |
+| R14 | 1 | 1k Ω ±5% resistor (0603) |
+| R15 | 1 | 464k Ω ±1% resistor (0603) |
+| R17 | 1 | 10k Ω SMT cermet trimmer, 9 to 15 turns |
+| U1 | 1 | Boost regulator (24 TQFN) Maxim MAX17075ETG+ |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX17075 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                                    | PHONE        | WEBSITE                     |
-|---------------------------------------------|--------------|-----------------------------|
-| Fairchild Semiconductor                     | 888-522-5372 | www.fairchildsemi.com       |
-| Murata Electronics North America, Inc.      | 770-436-1300 | www.murata-northamerica.com |
-| Sumida Corp.                                | 847-545-6700 | www.sumida.com              |
-| TDK Corp.                                   | 847-803-6100 | www.component.tdk.com       |
-| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec |
 
 Note: Indicate that you are using the MAX17075 when contacting these component suppliers.
 
@@ -158,11 +158,11 @@ Jumper JU1 configures the op-amp output (VCOM) on the MAX17075 EV kit. The op-am
 
 ## Table 1. JU1 Jumper Selection (VCOM)
 
-| SHUNT POSITION   | VCOM          |
-|------------------|---------------|
-| 1-2*             | Buffered      |
-| 2-3**            | Unbuffered    |
-| None             | Not connected |
+| SHUNT POSITION | VCOM |
+| - | - |
+| 1-2* | Buffered |
+| 2-3** | Unbuffered |
+| None | Not connected |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -184,18 +184,18 @@ The MAX17075 EV kit's step-up switching-regulator output (AVDD) is set to +13V b
 
 Table 2. JU2 Jumper Selection (CTL)
 
-| SHUNT POSITION   | CTL PIN CONNECTED TO                          | HIGH-VOLTAGE SWITCH CONFIGURATION                                                                                    |
-|------------------|-----------------------------------------------|----------------------------------------------------------------------------------------------------------------------|
-| Installed        | VIN                                           | COM pin connected to SRC pin COM pin disconnected from DRN pin                                                       |
-| Not installed*   | GND through resistor R5                       | COM pin connected to DRN pin COM pin disconnected from SRC pin                                                       |
-| None             | External logic controller through the CTL pad | CTL driven by external logic controller CTL high: COM pin connected to SRC pin CTL low: COM pin connected to DRN pin |
+| SHUNT POSITION | CTL PIN CONNECTED TO | HIGH-VOLTAGE SWITCH CONFIGURATION |
+| - | - | - |
+| Installed | VIN | COM pin connected to SRC pin COM pin disconnected from DRN pin |
+| Not installed* | GND through resistor R5 | COM pin connected to DRN pin COM pin disconnected from SRC pin |
+| None | External logic controller through the CTL pad | CTL driven by external logic controller CTL high: COM pin connected to SRC pin CTL low: COM pin connected to DRN pin |
 
 ## Table 3. JU3 Jumper Selection (C18)
 
-| SHUNT POSITION   | VGON                 | OPERATION                 |
-|------------------|----------------------|---------------------------|
-| Installed        | Connected to C18     | Dummy load testing        |
-| Not installed*   | Not connected to C18 | Normal operation, no load |
+| SHUNT POSITION | VGON | OPERATION |
+| - | - | - |
+| Installed | Connected to C18 | Dummy load testing |
+| Not installed* | Not connected to C18 | Normal operation, no load |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

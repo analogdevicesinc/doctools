@@ -60,10 +60,10 @@ Ordering Information appears at end of data sheet.
 
 ## MAX1115X/MAX1116X EV Kit Files
 
-| FILE                          | DESCRIPTION                              |
-|-------------------------------|------------------------------------------|
-| MAX1115X_6XEVKitSetupV1.0.exe | Application Program (GUI)                |
-| Boot.bin                      | ZedBoard firmware (SD card to boot Zynq) |
+| FILE | DESCRIPTION |
+| - | - |
+| MAX1115X_6XEVKitSetupV1.0.exe | Application Program (GUI) |
+| Boot.bin | ZedBoard firmware (SD card to boot Zynq) |
 
 ## Quick Start
 
@@ -113,13 +113,13 @@ MAX11163/MAX11168/MAX11169
 
 ## Table 1. ZedBoard Jumper Settings
 
-| JUMPER                     | SHUNT POSITION      | DESCRIPTION                                        |
-|----------------------------|---------------------|----------------------------------------------------|
-| J18                        | 1-2                 | VDDIO set for 3.3V.                                |
-| JP11 JP10 JP9 JP8 JP7 JP10 | 2-3 1-2 1-2 2-3 2-3 | Boot from SD card                                  |
-| J12                        | -                   | SD card installed                                  |
-| J20                        | -                   | Connected to 12V wall adapter                      |
-| SW8                        | OFF                 | ZedBoard power switch, OFF while connecting boards |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J18 | 1-2 | VDDIO set for 3.3V. |
+| JP11 JP10 JP9 JP8 JP7 JP10 | 2-3 1-2 1-2 2-3 2-3 | Boot from SD card |
+| J12 | - | SD card installed |
+| J20 | - | Connected to 12V wall adapter |
+| SW8 | OFF | ZedBoard power switch, OFF while connecting boards |
 
 │
 
@@ -145,45 +145,45 @@ MAX11163/MAX11168/MAX11169
 
 ## Table 2. EV kit Jumper Settings †
 
-| JUMPER      | JUMPER POSITION   | DESCRIPTION                                                                                                                    |
-|-------------|-------------------|--------------------------------------------------------------------------------------------------------------------------------|
-| J3 (Red)    | OPEN*             | Set output of U5 to 3.3V                                                                                                       |
-| J3 (Red)    | 1-2               | Set output of U5 to 2.5V                                                                                                       |
-| J4 (Red)    | 1-2               | Power U23 with 12V for 5V FPGApower (Do not populate 1-2 and 3-4 at same time)                                                 |
-| J4 (Red)    | 3-4*              | Power U23 with 20V for 5V FPGApower (Do not populate 1-2 and 3-4 at same time)                                                 |
-| J5 (Black)  | 1-2*              | Connect BIN0- toAGND                                                                                                           |
-| J5 (Black)  | 3-4               | Connect BIN0+ toAGND                                                                                                           |
-| J6 (Black)  | 1-2*              | Connect BIN2- toAGND                                                                                                           |
-| J6 (Black)  | 3-4               | Connect BIN2+ toAGND                                                                                                           |
-| J7 (Black)  | 1-2*              | Connect BIN3- toAGND                                                                                                           |
-| J7 (Black)  | 3-4               | Connect BIN3+ toAGND                                                                                                           |
-| J8 (Red)    | 1-2               | Power U20 with +12V from FPGA                                                                                                  |
-| J8 (Red)    | 3-4*              | Power U20 with 5V from USB                                                                                                     |
-|             | 1-2*              | Connect BIN1- toAGND                                                                                                           |
-| J9 (Black)  | 3-4               | Connect BIN1+ toAGND                                                                                                           |
-| J10 (Black) | 1-2               | Connects output of U27 (BIN0) to inverting input of U28                                                                        |
-| J10 (Black) | 3-4*              | Connects BIN1- to inverting input of U28                                                                                       |
-| J10 (Black) | 5-6*              | Connects output of U27 (BIN0) to noninverting input of U28                                                                     |
-| J10 (Black) | 7-8               | Connects BIN1+ to noninverting input of U28                                                                                    |
-| J11 (Black) | 1-2               | Connects output of U26A (BIN2) to inverting input of U26B                                                                      |
-| J11 (Black) | 3-4*              | Connects BIN3- to inverting input of U26B                                                                                      |
-| J11 (Black) | 5-6*              | Connects output of U26A (BIN2) to noninverting input of U28                                                                    |
-| J11 (Black) | 7-8               | Connects BIN3+ to noninverting input of U28                                                                                    |
-| J12 (Black) | OPEN              | Disable on-board power supplies                                                                                                |
-| J12 (Black) | 1-2*              | Enable on-board power supplies                                                                                                 |
-| J13 (Black) | OPEN*             | User connect external reference to TP12 - ADC_EXT_REF (If the target device has an internal reference J13 should be left open) |
-| J13 (Black) | 1-2               | MAX6070 is VREF source                                                                                                         |
-| J13 (Black) | 2-3**             | MAX6126 is VREF source                                                                                                         |
-| J14 (Red)   | OPEN              | Disable +3V3_USB power for FTDI chip                                                                                           |
-| J14 (Red)   | 1-2*              | Enable +3V3_USB power for FTDI chip                                                                                            |
-| J15 (Red)   | 1-2               | Power U2 from EXTERNAL +18V source                                                                                             |
-| J15 (Red)   | 3-4*              | Power U2 from T1 +18V output                                                                                                   |
-| J16 (Red)   | 1-2               | Power U3 from EXTERNAL -18V source                                                                                             |
-| J16 (Red)   | 3-4*              | Power U3 from T2 -18V output                                                                                                   |
-| J17 (Red)   | 1-2               | Use external +10V applied at TP9                                                                                               |
-| J17 (Red)   | 3-4*              | Use U2 output for +10V, 100mA supply                                                                                           |
-| J19 (Black) | 1-2*              | Connect U10 SDI to DVDD (CS mode)                                                                                              |
-| J19 (Black) | 3-4               | Connect U10 SDI to U14 SDO (daisy-chain mode)                                                                                  |
+| JUMPER | JUMPER POSITION | DESCRIPTION |
+| - | - | - |
+| J3 (Red) | OPEN* | Set output of U5 to 3.3V |
+| J3 (Red) | 1-2 | Set output of U5 to 2.5V |
+| J4 (Red) | 1-2 | Power U23 with 12V for 5V FPGApower (Do not populate 1-2 and 3-4 at same time) |
+| J4 (Red) | 3-4* | Power U23 with 20V for 5V FPGApower (Do not populate 1-2 and 3-4 at same time) |
+| J5 (Black) | 1-2* | Connect BIN0- toAGND |
+| J5 (Black) | 3-4 | Connect BIN0+ toAGND |
+| J6 (Black) | 1-2* | Connect BIN2- toAGND |
+| J6 (Black) | 3-4 | Connect BIN2+ toAGND |
+| J7 (Black) | 1-2* | Connect BIN3- toAGND |
+| J7 (Black) | 3-4 | Connect BIN3+ toAGND |
+| J8 (Red) | 1-2 | Power U20 with +12V from FPGA |
+| J8 (Red) | 3-4* | Power U20 with 5V from USB |
+|  | 1-2* | Connect BIN1- toAGND |
+| J9 (Black) | 3-4 | Connect BIN1+ toAGND |
+| J10 (Black) | 1-2 | Connects output of U27 (BIN0) to inverting input of U28 |
+| J10 (Black) | 3-4* | Connects BIN1- to inverting input of U28 |
+| J10 (Black) | 5-6* | Connects output of U27 (BIN0) to noninverting input of U28 |
+| J10 (Black) | 7-8 | Connects BIN1+ to noninverting input of U28 |
+| J11 (Black) | 1-2 | Connects output of U26A (BIN2) to inverting input of U26B |
+| J11 (Black) | 3-4* | Connects BIN3- to inverting input of U26B |
+| J11 (Black) | 5-6* | Connects output of U26A (BIN2) to noninverting input of U28 |
+| J11 (Black) | 7-8 | Connects BIN3+ to noninverting input of U28 |
+| J12 (Black) | OPEN | Disable on-board power supplies |
+| J12 (Black) | 1-2* | Enable on-board power supplies |
+| J13 (Black) | OPEN* | User connect external reference to TP12 - ADC_EXT_REF (If the target device has an internal reference J13 should be left open) |
+| J13 (Black) | 1-2 | MAX6070 is VREF source |
+| J13 (Black) | 2-3** | MAX6126 is VREF source |
+| J14 (Red) | OPEN | Disable +3V3_USB power for FTDI chip |
+| J14 (Red) | 1-2* | Enable +3V3_USB power for FTDI chip |
+| J15 (Red) | 1-2 | Power U2 from EXTERNAL +18V source |
+| J15 (Red) | 3-4* | Power U2 from T1 +18V output |
+| J16 (Red) | 1-2 | Power U3 from EXTERNAL -18V source |
+| J16 (Red) | 3-4* | Power U3 from T2 -18V output |
+| J17 (Red) | 1-2 | Use external +10V applied at TP9 |
+| J17 (Red) | 3-4* | Use U2 output for +10V, 100mA supply |
+| J19 (Black) | 1-2* | Connect U10 SDI to DVDD (CS mode) |
+| J19 (Black) | 3-4 | Connect U10 SDI to U14 SDO (daisy-chain mode) |
 
 │
 
@@ -203,44 +203,44 @@ MAX11163/MAX11168/MAX11169
 
 ## Table 2. EV kit Jumper Settings †  (continued)
 
-| JUMPER      | JUMPER POSITION   | DESCRIPTION                                                                      |
-|-------------|-------------------|----------------------------------------------------------------------------------|
-| J20 (Black) | 1-2               | Connects U10 SDO to DVDD (enable busy bit)                                       |
-| J20 (Black) | OPEN*             | No pullup on U10 SDO                                                             |
-| J21         | -                 | ADC2 SPI Port Test Points (header - no jumpers)                                  |
-| J22         | -                 | ADC1 SPI Port Test Points (header - no jumpers)                                  |
-| J23         | -                 | Serial EEPROM Test Points (header - no jumpers)                                  |
-| J24 (Red)   | 1-2               | Changes the -10V supply to ground                                                |
-| J24 (Red)   | 3-4               | -10V supplied by external test point (TP23)                                      |
-| J24 (Red)   | 5-6*              | -10V supplied by U3                                                              |
-| J25         | -                 | PMOD-style connector. Connects to ADC1 and ADC2 SPI ports, 12 pins (no jumpers). |
-| J26 (Red)   | 1-2               | +15V supplied from external test point (TP38)                                    |
-| J26 (Red)   | 3-4*              | +15V supplied by U6                                                              |
-|             | 1-2               | Changes the -15V supply to ground                                                |
-| J27 (Red)   | 3-4               | -15V supplied by external test point (TP37)                                      |
-|             | 5-6*              | -15V supplied by U13                                                             |
-| J28 (Black) | 1-2*              | Connect AIN0- toAGND                                                             |
-| J28 (Black) | 3-4               | Connect AIN0+ toAGND                                                             |
-| J29 (Black) | 1-2*              | Connect AIN1- toAGND                                                             |
-| J29 (Black) | 3-4               | Connect AIN1+ toAGND                                                             |
-| J31 (Black) | 1-2*              | Connect AIN3- toAGND                                                             |
-| J31 (Black) | 3-4               | Connect AIN3+ toAGND                                                             |
-| J32 (Black) | 1-2               | Connect U7 output (AIN0) to U8 inverting input                                   |
-| J32 (Black) | 3-4*              | Connect AIN1- to U8 inverting input                                              |
-| J32 (Black) | 5-6*              | Connect U7 output (AIN0) to U8 noninverting input                                |
-| J32 (Black) | 7-8               | Connect AIN1+ to U8 noninverting input                                           |
-| J33 (Black) | 1-2*              | Connect AIN2- toAGND                                                             |
-| J33 (Black) | 3-4               | Connect AIN2+ toAGND                                                             |
-| J34 (Black) | 1-2*              | Connect U8 output to U10 AIN+                                                    |
-| J34 (Black) | 3-4               | Connect U9B output to U10 AIN+                                                   |
-| J34 (Black) | 5-6               | Connect GND_SENSE (TP26) to U10 AIN-                                             |
-| J34 (Black) | 7-8*              | Connect U10 AIN- toAGND                                                          |
-| J35 (Black) | 1-2               | Connect U14 CVNST to CNVST1_ADC                                                  |
-| J35 (Black) | 3-4*              | Connect U14 CVNST to CNVST2_ADC                                                  |
-| J35 (Black) | 5-6               | Connect U14 SCLK to SCLK1_ADC                                                    |
-| J35 (Black) | 7-8*              | Connect U14 SCLK to SCLK2_ADC                                                    |
-| J35 (Black) | 9-10              | Connect U14 SDI toAGND                                                           |
-| J35 (Black) | 11-12*            | Connect U14 SDI to DVDD                                                          |
+| JUMPER | JUMPER POSITION | DESCRIPTION |
+| - | - | - |
+| J20 (Black) | 1-2 | Connects U10 SDO to DVDD (enable busy bit) |
+| J20 (Black) | OPEN* | No pullup on U10 SDO |
+| J21 | - | ADC2 SPI Port Test Points (header - no jumpers) |
+| J22 | - | ADC1 SPI Port Test Points (header - no jumpers) |
+| J23 | - | Serial EEPROM Test Points (header - no jumpers) |
+| J24 (Red) | 1-2 | Changes the -10V supply to ground |
+| J24 (Red) | 3-4 | -10V supplied by external test point (TP23) |
+| J24 (Red) | 5-6* | -10V supplied by U3 |
+| J25 | - | PMOD-style connector. Connects to ADC1 and ADC2 SPI ports, 12 pins (no jumpers). |
+| J26 (Red) | 1-2 | +15V supplied from external test point (TP38) |
+| J26 (Red) | 3-4* | +15V supplied by U6 |
+|  | 1-2 | Changes the -15V supply to ground |
+| J27 (Red) | 3-4 | -15V supplied by external test point (TP37) |
+|  | 5-6* | -15V supplied by U13 |
+| J28 (Black) | 1-2* | Connect AIN0- toAGND |
+| J28 (Black) | 3-4 | Connect AIN0+ toAGND |
+| J29 (Black) | 1-2* | Connect AIN1- toAGND |
+| J29 (Black) | 3-4 | Connect AIN1+ toAGND |
+| J31 (Black) | 1-2* | Connect AIN3- toAGND |
+| J31 (Black) | 3-4 | Connect AIN3+ toAGND |
+| J32 (Black) | 1-2 | Connect U7 output (AIN0) to U8 inverting input |
+| J32 (Black) | 3-4* | Connect AIN1- to U8 inverting input |
+| J32 (Black) | 5-6* | Connect U7 output (AIN0) to U8 noninverting input |
+| J32 (Black) | 7-8 | Connect AIN1+ to U8 noninverting input |
+| J33 (Black) | 1-2* | Connect AIN2- toAGND |
+| J33 (Black) | 3-4 | Connect AIN2+ toAGND |
+| J34 (Black) | 1-2* | Connect U8 output to U10 AIN+ |
+| J34 (Black) | 3-4 | Connect U9B output to U10 AIN+ |
+| J34 (Black) | 5-6 | Connect GND_SENSE (TP26) to U10 AIN- |
+| J34 (Black) | 7-8* | Connect U10 AIN- toAGND |
+| J35 (Black) | 1-2 | Connect U14 CVNST to CNVST1_ADC |
+| J35 (Black) | 3-4* | Connect U14 CVNST to CNVST2_ADC |
+| J35 (Black) | 5-6 | Connect U14 SCLK to SCLK1_ADC |
+| J35 (Black) | 7-8* | Connect U14 SCLK to SCLK2_ADC |
+| J35 (Black) | 9-10 | Connect U14 SDI toAGND |
+| J35 (Black) | 11-12* | Connect U14 SDI to DVDD |
 
 │
 
@@ -254,24 +254,24 @@ MAX11163/MAX11168/MAX11169
 
 ## Table 2. EV kit Jumper Settings †  (continued)
 
-| JUMPER      | JUMPER POSITION   | DESCRIPTION                                         |
-|-------------|-------------------|-----------------------------------------------------|
-| J36 (Black) | 1-2               | Connect U9A output (AIN2) to U9B inverting input    |
-| J36 (Black) | 3-4*              | Connect AIN3- to U9B inverting input                |
-| J36 (Black) | 5-6*              | Connect U9A output (AIN2) to U9B noninverting input |
-| J36 (Black) | 7-8               | Connect AIN3+ to U9B noninverting input             |
-| J37 (Black) | 1-2**             | Connect ADC_EXT_REF to U10 REF (ADC1)               |
-| J37 (Black) | 3-4               | Connect ADC_EXT_REF to U9 VREF2                     |
-| J37 (Black) | 5-6               | Connect ADC_EXT_REF to U8 VREF1                     |
-| J37 (Black) | 7-8               | Connect ADC_EXT_REF to U26 VREF4                    |
-| J37 (Black) | 9-10              | Connect ADC_EXT_REF to U28 VREF3                    |
-| J37 (Black) | 11-12**           | Connect ADC_EXT_REF to U14 REF (ADC2)               |
-| J38 (Bue)   | 1-2*              | Connect U14 SDO to DOUT2_ADC                        |
-| J38 (Bue)   | 3-4               | Connect U14 SDO to DOUT_DAISY                       |
-| J39 (Black) | 1-2*              | Connect U28 output to U14 AIN+                      |
-| J39 (Black) | 3-4               | Connect U26B output to U14 AIN+                     |
-| J39 (Black) | 5-6               | Connect GND_SENSE to U14 AIN-                       |
-| J39 (Black) | 7-8*              | ConnectAGND to U14 AIN-                             |
+| JUMPER | JUMPER POSITION | DESCRIPTION |
+| - | - | - |
+| J36 (Black) | 1-2 | Connect U9A output (AIN2) to U9B inverting input |
+| J36 (Black) | 3-4* | Connect AIN3- to U9B inverting input |
+| J36 (Black) | 5-6* | Connect U9A output (AIN2) to U9B noninverting input |
+| J36 (Black) | 7-8 | Connect AIN3+ to U9B noninverting input |
+| J37 (Black) | 1-2** | Connect ADC_EXT_REF to U10 REF (ADC1) |
+| J37 (Black) | 3-4 | Connect ADC_EXT_REF to U9 VREF2 |
+| J37 (Black) | 5-6 | Connect ADC_EXT_REF to U8 VREF1 |
+| J37 (Black) | 7-8 | Connect ADC_EXT_REF to U26 VREF4 |
+| J37 (Black) | 9-10 | Connect ADC_EXT_REF to U28 VREF3 |
+| J37 (Black) | 11-12** | Connect ADC_EXT_REF to U14 REF (ADC2) |
+| J38 (Bue) | 1-2* | Connect U14 SDO to DOUT2_ADC |
+| J38 (Bue) | 3-4 | Connect U14 SDO to DOUT_DAISY |
+| J39 (Black) | 1-2* | Connect U28 output to U14 AIN+ |
+| J39 (Black) | 3-4 | Connect U26B output to U14 AIN+ |
+| J39 (Black) | 5-6 | Connect GND_SENSE to U14 AIN- |
+| J39 (Black) | 7-8* | ConnectAGND to U14 AIN- |
 
 │
 
@@ -291,11 +291,11 @@ The two ADCs on the EV kit have a variety of interface modes to the master. The 
 
 ## Table 3. Interface Mode Jumper Settings
 
-| INTERFACE MODE     | J35                                     | J38              | J19              | J20   |
-|--------------------|-----------------------------------------|------------------|------------------|-------|
-| CS Mode, No Busy   | CNVST2 (3-4), SCLK2 (7-8), DVDD (11-12) | DOUT2 (1-2)      | DVDD (1-2)       | OPEN  |
-| CS Mode, With Busy | CNVST2 (3-4), SCLK2 (7-8), DVDD (11-12) | DOUT2 (1-2)      | DVDD (1-2)       | SHORT |
-| Daisy Chain        | CNVST1 (1-2), SCLK1 (5-6),AGND (9-10)   | DOUT_DAISY (3-4) | DOUT_DAISY (3-4) | OPEN  |
+| INTERFACE MODE | J35 | J38 | J19 | J20 |
+| - | - | - | - | - |
+| CS Mode, No Busy | CNVST2 (3-4), SCLK2 (7-8), DVDD (11-12) | DOUT2 (1-2) | DVDD (1-2) | OPEN |
+| CS Mode, With Busy | CNVST2 (3-4), SCLK2 (7-8), DVDD (11-12) | DOUT2 (1-2) | DVDD (1-2) | SHORT |
+| Daisy Chain | CNVST1 (1-2), SCLK1 (5-6),AGND (9-10) | DOUT_DAISY (3-4) | DOUT_DAISY (3-4) | OPEN |
 
 │
 
@@ -419,14 +419,14 @@ For  the  MAX11156  and  MAX11154  in  a  12-pin  TDFN package, please refer to 
 
 ## Table 4. Products Supported with MAX1115X/MAX1116X EV Kit
 
-| PART NO.            |   RESOLUTION (BITS) | MAX. SAMPLE RATE (ksps)   | INPUT RANGE (V)   | VOLTAGE REFERENCE   |
-|---------------------|---------------------|---------------------------|-------------------|---------------------|
-| MAX11150            |                  18 | 500                       | 0 to +5           | Internal REF        |
-| MAX11152            |                  18 | 500                       | 0 to +5           | External REF        |
-| MAX11158            |                  18 | 500                       | ±5                | Internal REF        |
-| MAX11160 (MAX11161) |                  16 | 500 (250)                 | 0 to +5           | Internal REF        |
-| MAX11162 (MAX11163) |                  16 | 500 (250)                 | 0 to +5           | External REF        |
-| MAX11168 (MAX11169) |                  16 | 500 (250)                 | ±5                | Internal REF        |
+| PART NO. | RESOLUTION (BITS) | MAX. SAMPLE RATE (ksps) | INPUT RANGE (V) | VOLTAGE REFERENCE |
+| - | - | - | - | - |
+| MAX11150 | 18 | 500 | 0 to +5 | Internal REF |
+| MAX11152 | 18 | 500 | 0 to +5 | External REF |
+| MAX11158 | 18 | 500 | ±5 | Internal REF |
+| MAX11160 (MAX11161) | 16 | 500 (250) | 0 to +5 | Internal REF |
+| MAX11162 (MAX11163) | 16 | 500 (250) | 0 to +5 | External REF |
+| MAX11168 (MAX11169) | 16 | 500 (250) | ±5 | Internal REF |
 
 │
 
@@ -450,16 +450,16 @@ WARNING:  DO  NOT  PLUG  THIS  HEADER  INTO  A STANDARD  PMOD  INTERFACE  FOUND 
 
 ## Table 5. Reference Source Options
 
-| REF SOURCE     | JUMPER   | CONNECTION    | FUNCTION                                 |
-|----------------|----------|---------------|------------------------------------------|
-| MAX6070        | J13      | 1-2           | Select U12 MAX6070                       |
-| MAX6070        | J37      | 1-2 and 11-12 | VREF1_ADC, VREF2_ADC                     |
-| MAX6126        | J13      | 2-3           | Select U11 MAX6126                       |
-| MAX6126        | J37      | 1-2 and 11-12 | VREF1_ADC, VREF2_ADC                     |
-| EXT_REF (TP12) | J13      | OPEN          | Select ADC_EXT_REF                       |
-| EXT_REF (TP12) | J37      | 1-2 and 11-12 | VREF1_ADC, VREF2_ADC                     |
-| INT_REF        | J13      | OPEN          | -                                        |
-| INT_REF        | J37      | OPEN          | MAX11150/MAX11158/MAX11160/MAX11168 only |
+| REF SOURCE | JUMPER | CONNECTION | FUNCTION |
+| - | - | - | - |
+| MAX6070 | J13 | 1-2 | Select U12 MAX6070 |
+| MAX6070 | J37 | 1-2 and 11-12 | VREF1_ADC, VREF2_ADC |
+| MAX6126 | J13 | 2-3 | Select U11 MAX6126 |
+| MAX6126 | J37 | 1-2 and 11-12 | VREF1_ADC, VREF2_ADC |
+| EXT_REF (TP12) | J13 | OPEN | Select ADC_EXT_REF |
+| EXT_REF (TP12) | J37 | 1-2 and 11-12 | VREF1_ADC, VREF2_ADC |
+| INT_REF | J13 | OPEN | - |
+| INT_REF | J37 | OPEN | MAX11150/MAX11158/MAX11160/MAX11168 only |
 
 │
 
@@ -485,12 +485,12 @@ The  EV  kit  receives  power  from  a  single  DC  source  of 20V,  500mA  thro
 
 Table 6. Power Supply to the Board
 
-| POWER                                 | INPUT CONNECTORS        | JUMPERS                                      |
-|---------------------------------------|-------------------------|----------------------------------------------|
-| Single +20V input from a wall adapter | J1                      | (default) J16: 3-4 J26: 3-4                  |
-| An external ±18V                      | TP35 (+18V) TP30 (-18V) | J16: 1-2 J26: 3-4 J27: 5-6                   |
-|                                       | TP38 (+15V) TP37 (-15V) | An external ±15V J16: Open J26: 1-2 J27: 3-4 |
-| An external ±10V                      | TP9 (+10V) TP23 (-10V)  | J16: Open J26: 3-4 J27: 5-6                  |
+| POWER | INPUT CONNECTORS | JUMPERS |
+| - | - | - |
+| Single +20V input from a wall adapter | J1 | (default) J16: 3-4 J26: 3-4 |
+| An external ±18V | TP35 (+18V) TP30 (-18V) | J16: 1-2 J26: 3-4 J27: 5-6 |
+|  | TP38 (+15V) TP37 (-15V) | An external ±15V J16: Open J26: 1-2 J27: 3-4 |
+| An external ±10V | TP9 (+10V) TP23 (-10V) | J16: Open J26: 3-4 J27: 5-6 |
 
 │
 
@@ -512,10 +512,10 @@ The input amplifiers allow for significant flexibility, supporting bipolar or un
 
 ## Table 7. Analog Input Voltage Ranges
 
-| ADC                                    | ADC INPUT RANGE   | MAX9632 INPUT RANGE                                                                                       | MAX44242 INPUT RANGE                                                                                        | COMMENTS                                                                                                                                                                                                                                                                                    |
-|----------------------------------------|-------------------|-----------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MAX11158, MAX11168                     | ±5V               | ±10V                                                                                                      | ±10V                                                                                                        | Beyond-the-Rail ADCs work from unipolar supply                                                                                                                                                                                                                                              |
-| MAX11150, MAX11152, MAX11160, MAX11162 | 0 to +5V          | ±5V VREF1 bias's common mode for U8 (MAX9632) at 2.5V. VREF3 bias's common mode for U28 (MAX9632) at 2.5V | ±5V VREF2 bias's common mode for U9 (MAX44242) at 2.5V. VREF4 bias's common mode for U26 (MAX44242) at 2.5V | V REF is used to bias the op amp common mode to support 0 to +5V input to the ADC. The firstADC (U10) Common Mode (CM) bias is set with VREF1 and VREF2 depending upon the op amp selected, and the secondADC (U14) CM bias is set with VREF3 and VREF4 depending upon the op amp selected. |
+| ADC | ADC INPUT RANGE | MAX9632 INPUT RANGE | MAX44242 INPUT RANGE | COMMENTS |
+| - | - | - | - | - |
+| MAX11158, MAX11168 | ±5V | ±10V | ±10V | Beyond-the-Rail ADCs work from unipolar supply |
+| MAX11150, MAX11152, MAX11160, MAX11162 | 0 to +5V | ±5V VREF1 bias's common mode for U8 (MAX9632) at 2.5V. VREF3 bias's common mode for U28 (MAX9632) at 2.5V | ±5V VREF2 bias's common mode for U9 (MAX44242) at 2.5V. VREF4 bias's common mode for U26 (MAX44242) at 2.5V | V REF is used to bias the op amp common mode to support 0 to +5V input to the ADC. The firstADC (U10) Common Mode (CM) bias is set with VREF1 and VREF2 depending upon the op amp selected, and the secondADC (U14) CM bias is set with VREF3 and VREF4 depending upon the op amp selected. |
 
 │
 
@@ -537,19 +537,19 @@ MAX11163/MAX11168/MAX11169
 
 Table 8. Analog Input Configurations (Channel A0-A3)
 
-| CONFIGURATION   | CONFIGURATION        | SIGNAL-PATH INPUT                                      | INPUT CONNECTORS                        | POSITIONS                                             |
-|-----------------|----------------------|--------------------------------------------------------|-----------------------------------------|-------------------------------------------------------|
-| NO.             | DESCRIPTION          | CONFIGURATION                                          |                                         | JUMPER                                                |
-| 1               | MAX9632, Channel A0  | Noninverting, single-ended, second-order LPF (default) | CON3: AIN0+ (or TP2) andAGND (or TP8)   | J28: 1-2 J29: 1-2 J32: 5-6 and 3-4 J34: 1-2 and 7-8   |
-| 2               | MAX9632, Channel A0  | Noninverting, differential, second- order LPF          | CON3 (TP2): AIN0+ CON2 (TP1): AIN0-     | J28: Open J29: 1-2 J32: 5-6 and 3-4 J34: 1-2 and 7-8  |
-| 3               | MAX9632, Channel A0  | Inverting, single-ended, second- order LPF             | CON3: AIN0+ or (TP2) andAGND (or TP8)   | J28: 1-2 J29: 3-4 J32: 1-2 and 7-8 J34: 1-2 and 7-8   |
-| 4               | MAX9632, Channel A0  | Inverting, differential, second-order LPF              | CON2 (TP1): AIN0- CON3 (TP2): AIN0+     | J28: Open J29: 3-4 J32: 1-2 and 7-8 J34: 1-2 and 7-8  |
-| 5               | MAX9632, Channel A1  | Noninverting, single-ended, first- order LPF           | CON5: AIN1+ (or TP7) andAGND (or TP15)  | J28: Open J29: 1-2 J32: 3-4 and 7-8 J34: 1-2 and 7-8  |
-| 6               | MAX9632, Channel A1  | Differential, first-order LPF                          | CON5 (TP7): AIN1+ CON4 (TP10): AIN1-    | J28: Open J29: Open J32: 3-4 and 7-8 J34: 1-2 and 7-8 |
-| 7               | MAX9632, Channel A1  | Inverting, single-ended, first-order LPF               | CON4: AIN1- (or TP10) andAGND (or TP15) | J28: Open J29: 3-4 J32: 3-4 and 7-8 J34: 1-2 and 7-8  |
-| 8               | MAX44242, Channel A2 | Noninverting, single-ended, second-order LPF (default) | TP19: AIN2+ andAGND (or TP11)           | J33: 1-2 J31: 1-2 J36: 5-6 and 3-4 J34: 3-4 and 7-8   |
-| 9               | MAX44242, Channel A2 | Noninverting, differential, second- order LPF          | TP19: AIN2+ TP18: AIN2-                 | J33: Open J31: 1-2 J36: 5-6 and 3-4 J34: 3-4 and 7-8  |
-| 10              | MAX44242, Channel A2 | Inverting, single-ended, second- order LPF             | TP19: AIN2+ andAGND (or TP11)           | J33: 1-2 J31: 3-4 J36: 1-2 and 7-8 J34: 3-4 and 7-8   |
+| CONFIGURATION | CONFIGURATION | SIGNAL-PATH INPUT | INPUT CONNECTORS | POSITIONS |
+| - | - | - | - | - |
+| NO. | DESCRIPTION | CONFIGURATION |  | JUMPER |
+| 1 | MAX9632, Channel A0 | Noninverting, single-ended, second-order LPF (default) | CON3: AIN0+ (or TP2) andAGND (or TP8) | J28: 1-2 J29: 1-2 J32: 5-6 and 3-4 J34: 1-2 and 7-8 |
+| 2 | MAX9632, Channel A0 | Noninverting, differential, second- order LPF | CON3 (TP2): AIN0+ CON2 (TP1): AIN0- | J28: Open J29: 1-2 J32: 5-6 and 3-4 J34: 1-2 and 7-8 |
+| 3 | MAX9632, Channel A0 | Inverting, single-ended, second- order LPF | CON3: AIN0+ or (TP2) andAGND (or TP8) | J28: 1-2 J29: 3-4 J32: 1-2 and 7-8 J34: 1-2 and 7-8 |
+| 4 | MAX9632, Channel A0 | Inverting, differential, second-order LPF | CON2 (TP1): AIN0- CON3 (TP2): AIN0+ | J28: Open J29: 3-4 J32: 1-2 and 7-8 J34: 1-2 and 7-8 |
+| 5 | MAX9632, Channel A1 | Noninverting, single-ended, first- order LPF | CON5: AIN1+ (or TP7) andAGND (or TP15) | J28: Open J29: 1-2 J32: 3-4 and 7-8 J34: 1-2 and 7-8 |
+| 6 | MAX9632, Channel A1 | Differential, first-order LPF | CON5 (TP7): AIN1+ CON4 (TP10): AIN1- | J28: Open J29: Open J32: 3-4 and 7-8 J34: 1-2 and 7-8 |
+| 7 | MAX9632, Channel A1 | Inverting, single-ended, first-order LPF | CON4: AIN1- (or TP10) andAGND (or TP15) | J28: Open J29: 3-4 J32: 3-4 and 7-8 J34: 1-2 and 7-8 |
+| 8 | MAX44242, Channel A2 | Noninverting, single-ended, second-order LPF (default) | TP19: AIN2+ andAGND (or TP11) | J33: 1-2 J31: 1-2 J36: 5-6 and 3-4 J34: 3-4 and 7-8 |
+| 9 | MAX44242, Channel A2 | Noninverting, differential, second- order LPF | TP19: AIN2+ TP18: AIN2- | J33: Open J31: 1-2 J36: 5-6 and 3-4 J34: 3-4 and 7-8 |
+| 10 | MAX44242, Channel A2 | Inverting, single-ended, second- order LPF | TP19: AIN2+ andAGND (or TP11) | J33: 1-2 J31: 3-4 J36: 1-2 and 7-8 J34: 3-4 and 7-8 |
 
 │
 
@@ -565,13 +565,13 @@ MAX11163/MAX11168/MAX11169
 
 Figure 6. Noninverting, Single-Ended, Second-Order LPF
 
-| CONFIGURATION   | CONFIGURATION        | SIGNAL-PATH INPUT CONFIGURATION              | INPUT CONNECTORS              | JUMPER POSITIONS                                     |
-|-----------------|----------------------|----------------------------------------------|-------------------------------|------------------------------------------------------|
-| NO.             | DESCRIPTION          |                                              |                               |                                                      |
-| 11              | MAX44242, Channel A2 | Inverting, differential, second-order LPF    | TP18: AIN2- TP19: AIN2+       | J33: Open J31: 3-4 J36: 1-2 and 7-8 J34: 3-4 and 7-8 |
-| 12              | MAX44242, Channel A3 | Noninverting, single-ended, first- order LPF | TP14: AIN3+ andAGND (or TP17) | J31: 1-2 J36: 3-4 and 7-8 J34: 3-4 and 7-8           |
-| 13              | MAX44242, Channel A3 | Differential, first-order LPF                | TP14: AIN3+ TP16: AIN3-       | J31: Open J36: 3-4 and 7-8 J34: 3-4 and 7-8          |
-| 14              | MAX44242, Channel A3 | Inverting, single-ended, first-order LPF     | TP16: AIN3- andAGND (or TP17) | J31: 3-4 J36: 3-4 and 7-8 J34: 3-4 and 7-8           |
+| CONFIGURATION | CONFIGURATION | SIGNAL-PATH INPUT CONFIGURATION | INPUT CONNECTORS | JUMPER POSITIONS |
+| - | - | - | - | - |
+| NO. | DESCRIPTION |  |  |  |
+| 11 | MAX44242, Channel A2 | Inverting, differential, second-order LPF | TP18: AIN2- TP19: AIN2+ | J33: Open J31: 3-4 J36: 1-2 and 7-8 J34: 3-4 and 7-8 |
+| 12 | MAX44242, Channel A3 | Noninverting, single-ended, first- order LPF | TP14: AIN3+ andAGND (or TP17) | J31: 1-2 J36: 3-4 and 7-8 J34: 3-4 and 7-8 |
+| 13 | MAX44242, Channel A3 | Differential, first-order LPF | TP14: AIN3+ TP16: AIN3- | J31: Open J36: 3-4 and 7-8 J34: 3-4 and 7-8 |
+| 14 | MAX44242, Channel A3 | Inverting, single-ended, first-order LPF | TP16: AIN3- andAGND (or TP17) | J31: 3-4 J36: 3-4 and 7-8 J34: 3-4 and 7-8 |
 
 <!-- image -->
 
@@ -641,19 +641,19 @@ MAX11163/MAX11168/MAX11169
 
 Table 9. Analog Input Configurations (Channel B0-B3)
 
-| CONFIGURATION   | CONFIGURATION        | SIGNAL-PATH INPUT CONFIGURATION                        | INPUT CONNECTORS                          | JUMPER POSITIONS                                   |
-|-----------------|----------------------|--------------------------------------------------------|-------------------------------------------|----------------------------------------------------|
-| No.             | DESCRIPTION          |                                                        |                                           |                                                    |
-| 1               | MAX9632, Channel B0  | Noninverting, single-ended, second-order LPF (default) | CON11: BIN0+ (or TP54): andAGND (or TP39) | J5: 1-2 J9: 1-2 J10: 5-6 and 3-4 J39: 1-2 and 7-8  |
-| 2               | MAX9632, Channel B0  | Noninverting, differential, second-order LPF           | CON11 (TP54): BIN0+ CON10 (TP53): BIN0-   | J5: Open J9: 1-2 J10: 5-6 and 3-4 J39: 1-2 and 7-8 |
-| 3               | MAX9632, Channel B0  | Inverting, single-ended, second- order LPF             | CON11: BIN0+ or (TP54): andAGND (or TP39) | J5: 1-2 J9: 3-4 J10: 1-2 and 7-8 J39: 1-2 and 7-8  |
-| 4               | MAX9632, Channel B0  | Inverting, differential, second- order LPF             | CON10 (TP53): BIN0- CON11 (TP54): BIN0+   | J5: Open J9: 3-4 J10: 1-2 and 7-8 J39: 1-2 and 7-8 |
-| 5               | MAX9632, Channel B1  | Noninverting, single-ended, first- order LPF           | CON13: BIN1+ or (TP56): andAGND (or TP41) | J9: 1-2 J10: 3-4 and 7-8 J39: 1-2 and 7-8          |
-| 6               | MAX9632, Channel B1  | Differential, first-order LPF                          | CON13 (TP56): BIN1+ CON12 (TP55): BIN1-   | J9: Open J10: 3-4 and 7-8 J39: 1-2 and 7-8         |
-| 7               | MAX9632, Channel B1  | Inverting, single-ended, first- order LPF              | CON12: BIN1- or (TP55): andAGND (or TP41) | J9: 3-4 J10: 3-4 and 7-8 J39: 1-2 and 7-8          |
-| 8               | MAX44242, Channel B2 | Noninverting, single-ended, second-order LPF (default) | TP58: BIN2+ andAGND (or TP40)             | J6: 1-2 J7: 1-2 J11: 5-6 and 3-4 J39: 3-4 and 7-8  |
-| 9               | MAX44242, Channel B2 | Noninverting, differential, second-order LPF           | TP58: BIN2+ TP57: BIN2-                   | J6: Open J7: 1-2 J11: 5-6 and 3-4 J39: 3-4 and 7-8 |
-| 10              | MAX44242, Channel B2 | Inverting, single-ended, second- order LPF             | TP58: BIN2+ andAGND (or TP40)             | J5: 1-2 J7: 3-4 J11: 1-2 and 7-8 J39: 3-4 and 7-8  |
+| CONFIGURATION | CONFIGURATION | SIGNAL-PATH INPUT CONFIGURATION | INPUT CONNECTORS | JUMPER POSITIONS |
+| - | - | - | - | - |
+| No. | DESCRIPTION |  |  |  |
+| 1 | MAX9632, Channel B0 | Noninverting, single-ended, second-order LPF (default) | CON11: BIN0+ (or TP54): andAGND (or TP39) | J5: 1-2 J9: 1-2 J10: 5-6 and 3-4 J39: 1-2 and 7-8 |
+| 2 | MAX9632, Channel B0 | Noninverting, differential, second-order LPF | CON11 (TP54): BIN0+ CON10 (TP53): BIN0- | J5: Open J9: 1-2 J10: 5-6 and 3-4 J39: 1-2 and 7-8 |
+| 3 | MAX9632, Channel B0 | Inverting, single-ended, second- order LPF | CON11: BIN0+ or (TP54): andAGND (or TP39) | J5: 1-2 J9: 3-4 J10: 1-2 and 7-8 J39: 1-2 and 7-8 |
+| 4 | MAX9632, Channel B0 | Inverting, differential, second- order LPF | CON10 (TP53): BIN0- CON11 (TP54): BIN0+ | J5: Open J9: 3-4 J10: 1-2 and 7-8 J39: 1-2 and 7-8 |
+| 5 | MAX9632, Channel B1 | Noninverting, single-ended, first- order LPF | CON13: BIN1+ or (TP56): andAGND (or TP41) | J9: 1-2 J10: 3-4 and 7-8 J39: 1-2 and 7-8 |
+| 6 | MAX9632, Channel B1 | Differential, first-order LPF | CON13 (TP56): BIN1+ CON12 (TP55): BIN1- | J9: Open J10: 3-4 and 7-8 J39: 1-2 and 7-8 |
+| 7 | MAX9632, Channel B1 | Inverting, single-ended, first- order LPF | CON12: BIN1- or (TP55): andAGND (or TP41) | J9: 3-4 J10: 3-4 and 7-8 J39: 1-2 and 7-8 |
+| 8 | MAX44242, Channel B2 | Noninverting, single-ended, second-order LPF (default) | TP58: BIN2+ andAGND (or TP40) | J6: 1-2 J7: 1-2 J11: 5-6 and 3-4 J39: 3-4 and 7-8 |
+| 9 | MAX44242, Channel B2 | Noninverting, differential, second-order LPF | TP58: BIN2+ TP57: BIN2- | J6: Open J7: 1-2 J11: 5-6 and 3-4 J39: 3-4 and 7-8 |
+| 10 | MAX44242, Channel B2 | Inverting, single-ended, second- order LPF | TP58: BIN2+ andAGND (or TP40) | J5: 1-2 J7: 3-4 J11: 1-2 and 7-8 J39: 3-4 and 7-8 |
 
 │
 
@@ -667,13 +667,13 @@ MAX11163/MAX11168/MAX11169
 
 ## Table 9. Analog Input Configurations (Channel B0-B3) (continued)
 
-| CONFIGURATION   | CONFIGURATION        | SIGNAL-PATH INPUT CONFIGURATION              | INPUT CONNECTORS              | JUMPER POSITIONS                                   |
-|-----------------|----------------------|----------------------------------------------|-------------------------------|----------------------------------------------------|
-| No.             | DESCRIPTION          |                                              |                               |                                                    |
-| 11              | MAX44242, Channel B2 | Inverting, differential, second- order LPF   | TP57: BIN2- TP58: BIN2+       | J6: Open J7: 3-4 J11: 1-2 and 7-8 J39: 3-4 and 7-8 |
-| 12              | MAX44242, Channel B3 | Noninverting, single-ended, first- order LPF | TP60: BIN3+ andAGND (or TP42) | J7: 1-2 J11: 3-4 and 7-8 J39: 3-4 and 7-8          |
-| 13              | MAX44242, Channel B3 | Differential, first-order LPF                | TP60: BIN3+ TP59: BIN3-       | J7: Open J11: 3-4 and 7-8 J39: 3-4 and 7-8         |
-| 14              | MAX44242, Channel B3 | Inverting, single-ended, first- order LPF    | TP59: BIN3- andAGND (or TP42) | J7: 3-4 J11: 3-4 and 7-8 J39: 3-4 and 7-8          |
+| CONFIGURATION | CONFIGURATION | SIGNAL-PATH INPUT CONFIGURATION | INPUT CONNECTORS | JUMPER POSITIONS |
+| - | - | - | - | - |
+| No. | DESCRIPTION |  |  |  |
+| 11 | MAX44242, Channel B2 | Inverting, differential, second- order LPF | TP57: BIN2- TP58: BIN2+ | J6: Open J7: 3-4 J11: 1-2 and 7-8 J39: 3-4 and 7-8 |
+| 12 | MAX44242, Channel B3 | Noninverting, single-ended, first- order LPF | TP60: BIN3+ andAGND (or TP42) | J7: 1-2 J11: 3-4 and 7-8 J39: 3-4 and 7-8 |
+| 13 | MAX44242, Channel B3 | Differential, first-order LPF | TP60: BIN3+ TP59: BIN3- | J7: Open J11: 3-4 and 7-8 J39: 3-4 and 7-8 |
+| 14 | MAX44242, Channel B3 | Inverting, single-ended, first- order LPF | TP59: BIN3- andAGND (or TP42) | J7: 3-4 J11: 3-4 and 7-8 J39: 3-4 and 7-8 |
 
 Note:
 
@@ -827,14 +827,14 @@ Contact Avnet to purchase a ZedBoard (AES-Z7EV-7Z020-G) to communicate with the 
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
-| MAX11150EVKIT# | EVKIT  |
-| MAX11152EVKIT# | EVKIT  |
-| MAX11158EVKIT# | EVKIT  |
-| MAX11160EVKIT# | EVKIT  |
-| MAX11162EVKIT# | EVKIT  |
-| MAX11168EVKIT# | EVKIT  |
+| PART | TYPE |
+| - | - |
+| MAX11150EVKIT# | EVKIT |
+| MAX11152EVKIT# | EVKIT |
+| MAX11158EVKIT# | EVKIT |
+| MAX11160EVKIT# | EVKIT |
+| MAX11162EVKIT# | EVKIT |
+| MAX11168EVKIT# | EVKIT |
 
 │
 
@@ -842,9 +842,9 @@ Contact Avnet to purchase a ZedBoard (AES-Z7EV-7Z020-G) to communicate with the 
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

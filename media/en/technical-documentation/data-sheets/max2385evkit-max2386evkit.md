@@ -9,17 +9,17 @@ The MAX2385/MAX2386 evaluation kits (EV kits) simplify  evaluation  of  the  MAX
 
 The MAX2385/MAX2386 EV kits are assembled with an associated IC and incorporate input and output matching components optimized for RF frequencies from 832MHz to 870MHz and an IF frequency of 110MHz.
 
-| DESIGNATION                     |   QTY | DESCRIPTION                                                     |
-|---------------------------------|-------|-----------------------------------------------------------------|
-| C1, C42                         |     2 | 1000pF ± 10% ceramic capacitors (0402) Murata GRM36X7R102K050A  |
-| C3, C4, C39, C40                |     4 | 7.0pF ± 0.1pF ceramic capacitors (0402) Murata GRM36COG070B050A |
-| C5, C6, C13, C37, C38           |     5 | 0.5pF ± 0.1pF ceramic capacitors (0402) Murata GRM36COG0R5B050A |
-| C7, C8, C22, C24, C30, C34, C35 |     7 | 100pF ± 5% ceramic capacitors (0402) Murata GRM36COG101J050A    |
-| C9, C26                         |     2 | 0.01 µ F 10% ceramic capacitors (0402) Murata GRM36X7R103K016A  |
-| C12                             |     1 | 3.0pF ± 0.1pF ceramic capacitor (0402) Murata GRM36COG030B050A  |
-| C16, C23, C29, C33              |     4 | 6.8nF ± 10% ceramic capacitors Murata GRM36COG682B050A          |
-| C19                             |     1 | 2.2pF ± 0.1pF ceramic capacitor (0402) Murata GRM36COG2R2B050A  |
-| C25, C32                        |     2 | 2.0pF ± 0.1pF ceramic capacitors Murata GRM36COG020B050A        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C42 | 2 | 1000pF ± 10% ceramic capacitors (0402) Murata GRM36X7R102K050A |
+| C3, C4, C39, C40 | 4 | 7.0pF ± 0.1pF ceramic capacitors (0402) Murata GRM36COG070B050A |
+| C5, C6, C13, C37, C38 | 5 | 0.5pF ± 0.1pF ceramic capacitors (0402) Murata GRM36COG0R5B050A |
+| C7, C8, C22, C24, C30, C34, C35 | 7 | 100pF ± 5% ceramic capacitors (0402) Murata GRM36COG101J050A |
+| C9, C26 | 2 | 0.01 µ F 10% ceramic capacitors (0402) Murata GRM36X7R103K016A |
+| C12 | 1 | 3.0pF ± 0.1pF ceramic capacitor (0402) Murata GRM36COG030B050A |
+| C16, C23, C29, C33 | 4 | 6.8nF ± 10% ceramic capacitors Murata GRM36COG682B050A |
+| C19 | 1 | 2.2pF ± 0.1pF ceramic capacitor (0402) Murata GRM36COG2R2B050A |
+| C25, C32 | 2 | 2.0pF ± 0.1pF ceramic capacitors Murata GRM36COG020B050A |
 
 UCSP is a trademark of Maxim Integrated Products, Inc.
 
@@ -30,27 +30,27 @@ UCSP is a trademark of Maxim Integrated Products, Inc.
 
 ## Ordering Information
 
-| PART          | TEMP. RANGE    | IC PACKAGE   |
-|---------------|----------------|--------------|
-| MAX2385 EVKIT | -40°C to +85°C | 5 ✕ 4 UCSP™  |
-| MAX2386 EVKIT | -40°C to +85°C | 5 ✕ 4 UCSP™  |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2385 EVKIT | -40°C to +85°C | 5 ✕ 4 UCSP™ |
+| MAX2386 EVKIT | -40°C to +85°C | 5 ✕ 4 UCSP™ |
 
 ## Component List
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                                    |
-|------------------------------|-------|----------------------------------------------------------------|
-| C27                          |     1 | 22 µ F ± 10% tantalum capacitor, C case AVX TAJC226K016        |
-| C28                          |     1 | 1.8pF ± 0.1pF ceramic capacitor (0402) Murata GRM36COG1R8B050A |
-| J1, J2, J3, J5, J9, J11, J12 |     7 | SMA edge mounts EFJohnson 142-0701-801                         |
-| J4, J7, J10                  |     3 | SMA PC mounts EFJohnson 142-0701-201                           |
-| JU1, JU2, JU3, JU8           |     4 | 1 ✕ 2 headers (0.1in centers) Digi-Key S1012-36-ND             |
-| JU4-JU7                      |     4 | 1 ✕ 3 headers (0.1in centers) Digi-Key S1012-36-ND             |
-| JU1-JU9                      |     9 | Shunts Digi-Key S9000-ND                                       |
-| L2, L3, L10, L11             |     4 | 180nH 5% inductors Toko 1608-FSR18J                            |
-| L4                           |     1 | 2.7nH ± 0.3nH inductor Toko 1608-FS2N7S                        |
-| L5, L6                       |     2 | 5.6nH ± 0.3nH inductors Toko 1608-FS5N6S                       |
-| L7                           |     1 | 22nH ± 2% inductor Murata LQW1608A22NG00                       |
-| L8                           |     1 | 3.9nH ± 0.3nH inductor Toko 1608 FS3N9S                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C27 | 1 | 22 µ F ± 10% tantalum capacitor, C case AVX TAJC226K016 |
+| C28 | 1 | 1.8pF ± 0.1pF ceramic capacitor (0402) Murata GRM36COG1R8B050A |
+| J1, J2, J3, J5, J9, J11, J12 | 7 | SMA edge mounts EFJohnson 142-0701-801 |
+| J4, J7, J10 | 3 | SMA PC mounts EFJohnson 142-0701-201 |
+| JU1, JU2, JU3, JU8 | 4 | 1 ✕ 2 headers (0.1in centers) Digi-Key S1012-36-ND |
+| JU4-JU7 | 4 | 1 ✕ 3 headers (0.1in centers) Digi-Key S1012-36-ND |
+| JU1-JU9 | 9 | Shunts Digi-Key S9000-ND |
+| L2, L3, L10, L11 | 4 | 180nH 5% inductors Toko 1608-FSR18J |
+| L4 | 1 | 2.7nH ± 0.3nH inductor Toko 1608-FS2N7S |
+| L5, L6 | 2 | 5.6nH ± 0.3nH inductors Toko 1608-FS5N6S |
+| L7 | 1 | 22nH ± 2% inductor Murata LQW1608A22NG00 |
+| L8 | 1 | 3.9nH ± 0.3nH inductor Toko 1608 FS3N9S |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -64,24 +64,24 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component List (continued)
 
-| DESIGNATION     |   QTY | DESCRIPTION                              |
-|-----------------|-------|------------------------------------------|
-| L9              |     1 | 10nH ± 2% inductor Murata LQW1608A10NG00 |
-| R2, R3, R4, R10 |     4 | 0 Ω ± 1% resistors (0402)                |
-| R5              |     1 | 47.5k Ω ± 1% resistor (0402)             |
-| R6, R7          |     2 | 69.8 Ω ± 1% resistors (0402)             |
-| R8              |     1 | 20k Ω ± 1% resistor (0402)               |
-| T1, T2          |     2 | Transformers Macom ETC1-1T               |
-| U1              |     1 | MAX2385EBP/MAX2386EBP 5 ✕ 4 UCSP         |
-| VCC, GND, TP1   |     3 | Test points Digi-Key 5000K-ND            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L9 | 1 | 10nH ± 2% inductor Murata LQW1608A10NG00 |
+| R2, R3, R4, R10 | 4 | 0 Ω ± 1% resistors (0402) |
+| R5 | 1 | 47.5k Ω ± 1% resistor (0402) |
+| R6, R7 | 2 | 69.8 Ω ± 1% resistors (0402) |
+| R8 | 1 | 20k Ω ± 1% resistor (0402) |
+| T1, T2 | 2 | Transformers Macom ETC1-1T |
+| U1 | 1 | MAX2385EBP/MAX2386EBP 5 ✕ 4 UCSP |
+| VCC, GND, TP1 | 3 | Test points Digi-Key 5000K-ND |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-448-9411 | 843-448-1943 |
-| Murata     | 770-436-1300 | 770-436-3030 |
-| Toko       | 408-432-8281 | 408-943-9790 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-448-9411 | 843-448-1943 |
+| Murata | 770-436-1300 | 770-436-3030 |
+| Toko | 408-432-8281 | 408-943-9790 |
 
 ## Quick Start
 
@@ -93,14 +93,14 @@ Table 1 lists the required test equipment to verify MAX2385/MAX2386 operation. I
 
 ## Table 1. Required Test Equipment
 
-| EQUIPMENT            | DESCRIPTION                                                                                                      |
-|----------------------|------------------------------------------------------------------------------------------------------------------|
-| RF Signal Generators | Capable of delivering at least 0dBm of output power up to 1.6GHz (HP 8648C or equivalent)                        |
+| EQUIPMENT | DESCRIPTION |
+| - | - |
+| RF Signal Generators | Capable of delivering at least 0dBm of output power up to 1.6GHz (HP 8648C or equivalent) |
 | RF Spectrum Analyzer | Capable of covering the operating frequencies of the device, as well as a few harmonics (HP 8561E or equivalent) |
-| Power Supply         | Capable of up to 40mA at +2.7V to +3.6V                                                                          |
-| Power Meter          | Capable of measuring up to 20dBm                                                                                 |
-| Ammeter              | To measure supply current (optional)                                                                             |
-| Network Analyzer     | To measure small-signal return loss and gain (optional, HP 8753D or equivalent)                                  |
+| Power Supply | Capable of up to 40mA at +2.7V to +3.6V |
+| Power Meter | Capable of measuring up to 20dBm |
+| Ammeter | To measure supply current (optional) |
+| Network Analyzer | To measure small-signal return loss and gain (optional, HP 8753D or equivalent) |
 
 ## Connections and Setup
 
@@ -130,17 +130,17 @@ This section provides a step-by-step guide to operating the  EV  kits  and  test
 
 Table 2. Mode Selection Truth Table
 
-|                                  |         |         |      | FUNCTION   | FUNCTION   | FUNCTION   | FUNCTION   | FUNCTION   | FUNCTION   | FUNCTION   | FUNCTION   | FUNCTION   | FUNCTION   |
-|----------------------------------|---------|---------|------|------------|------------|------------|------------|------------|------------|------------|------------|------------|------------|
-| MODES                            | CONTROL | CONTROL | PINS | LNA        | LNA        | LNA        | LNA        | LNA        | MIXER      | MIXER      | MIXER      | MIXER      | MIXER      |
-|                                  | G1      | G2      | MODE | HGHL       | HGLL       | MG         | LGHL       | GPS        | HG         | MG         | LG         | ULG        | GPS        |
-| High Gain, High Linearity (HGHL) | 0       | 0       | 1    | ●          | -          | -          | -          | -          | ●          | -          | -          | -          | -          |
-| High Gain, Low Linearity (HGLL)  | 1       | 1       | 0    | -          | ●          | -          | -          | -          | ●          | -          | -          | -          | -          |
-| Midgain (MG)                     | 1       | 0       | 1    | -          | -          | ●          | -          | -          | -          | ●          | -          | -          |            |
-| Low Gain (LG)                    | 1       | 1       | 1    | -          | -          |            | ●          | -          | -          | -          | ●          | -          | -          |
-| Ultra-Low Gain (ULG)             | 1       | 0       | 0    | -          | -          | -          | ●          | -          | -          | -          | -          | ●          | -          |
-| GPS                              | 0       | 1       | 1    | -          | -          | -          | -          | ●          | -          | -          | -          | -          | ●          |
-| Shutdown (SHDN)                  | 0       | X       | -    | -          | -          | -          | -          | -          | -          | -          | -          | -          | -          |
+|  |  |  |  | FUNCTION | FUNCTION | FUNCTION | FUNCTION | FUNCTION | FUNCTION | FUNCTION | FUNCTION | FUNCTION | FUNCTION |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| MODES | CONTROL | CONTROL | PINS | LNA | LNA | LNA | LNA | LNA | MIXER | MIXER | MIXER | MIXER | MIXER |
+|  | G1 | G2 | MODE | HGHL | HGLL | MG | LGHL | GPS | HG | MG | LG | ULG | GPS |
+| High Gain, High Linearity (HGHL) | 0 | 0 | 1 | ● | - | - | - | - | ● | - | - | - | - |
+| High Gain, Low Linearity (HGLL) | 1 | 1 | 0 | - | ● | - | - | - | ● | - | - | - | - |
+| Midgain (MG) | 1 | 0 | 1 | - | - | ● | - | - | - | ● | - | - |  |
+| Low Gain (LG) | 1 | 1 | 1 | - | - |  | ● | - | - | - | ● | - | - |
+| Ultra-Low Gain (ULG) | 1 | 0 | 0 | - | - | - | ● | - | - | - | - | ● | - |
+| GPS | 0 | 1 | 1 | - | - | - | - | ● | - | - | - | - | ● |
+| Shutdown (SHDN) | 0 | X | - | - | - | - | - | - | - | - | - | - | - |
 
 displaying gain over a swept frequency band, in addition to displaying input and output return loss. Refer to the network analyzer manufacturer's user manual for setup details.
 

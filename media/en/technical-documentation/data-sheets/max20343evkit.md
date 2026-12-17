@@ -18,8 +18,8 @@ Ordering Information appears at end of data sheet.
 
 ## MAX20343 EV Kit Files
 
-| FILE                       | DESCRIPTION                  |
-|----------------------------|------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX20343EVKitSetupV140.zip | MAX20343 Evaluation Kit Tool |
 
 Evaluates: MAX20343/MAX20344
@@ -239,13 +239,13 @@ Note that the U2 buffer that drives the INT /PGOOD LED is inverting. If the EV k
 
 ## Table 1. LED Status Signals
 
-| LED   | SIGNAL/FUNCTION                                                                                                                                                                      |
-|-------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| D1    | FAST Control. Indicates the state of the external FAST control pin when controlled by the FT2232.                                                                                    |
-| D2    | INT /PGOOD. Indicates when an unmasked interrupt is triggered (I 2 C version) or that the output voltage is high enough to support full load operation (single-pin-enabled version). |
-| D3    | Enable. Indicates the state of the EN pin (single-pin-enabled version).                                                                                                              |
-| D4    | INGOOD. Indicates that the input voltage is high enough to support full load operation (single-pin-enabled version).                                                                 |
-| D5    | Device Connected. Indicates that the GUI is connected to the EV kit.                                                                                                                 |
+| LED | SIGNAL/FUNCTION |
+| - | - |
+| D1 | FAST Control. Indicates the state of the external FAST control pin when controlled by the FT2232. |
+| D2 | INT /PGOOD. Indicates when an unmasked interrupt is triggered (I 2 C version) or that the output voltage is high enough to support full load operation (single-pin-enabled version). |
+| D3 | Enable. Indicates the state of the EN pin (single-pin-enabled version). |
+| D4 | INGOOD. Indicates that the input voltage is high enough to support full load operation (single-pin-enabled version). |
+| D5 | Device Connected. Indicates that the GUI is connected to the EV kit. |
 
 ## Evaluates: MAX20343/MAX20344
 
@@ -257,27 +257,27 @@ The  uninstalled  test  points  TP16-TP19  can  be  used to  make  an  oscillosc
 
 Table 2. Test Point Assignments
 
-| TEST POINT   | SIGNAL                                                                                                 |
-|--------------|--------------------------------------------------------------------------------------------------------|
-| TP1          | External V IN Supply. Select the external supply by placing a shunt jumper on J1 in the 2-3 position.  |
-| TP2          | GND                                                                                                    |
-| TP3          | Jumper J2 Connection. Connect to output load if a shunt jumper is installed on J2.                     |
-| TP4          | GND                                                                                                    |
-| TP5          | V IN . Connect to input voltage to bypass J1.                                                          |
-| TP6          | GND                                                                                                    |
-| TP7          | SDA(I 2 C version) or EN (single-pin-enabled version)                                                  |
-| TP8          | GND                                                                                                    |
-| TP9          | SCL (I 2 C version) or INGOOD (single-pin-enabled version)                                             |
-| TP10         | GND                                                                                                    |
-| TP11         | INT (I 2 C version) or PGOOD (single-pin-enabled version)                                              |
-| TP12         | GND                                                                                                    |
-| TP13         | FAST Control (I 2 C version)                                                                           |
-| TP14         | External Logic Supply. Select the external supply by placing a shunt jumper on J8 in the 1-2 position. |
-| TP15         | GND                                                                                                    |
-| TP16         | V OUT                                                                                                  |
-| TP17         | GND                                                                                                    |
-| TP18         | GND                                                                                                    |
-| TP19         | GND                                                                                                    |
+| TEST POINT | SIGNAL |
+| - | - |
+| TP1 | External V IN Supply. Select the external supply by placing a shunt jumper on J1 in the 2-3 position. |
+| TP2 | GND |
+| TP3 | Jumper J2 Connection. Connect to output load if a shunt jumper is installed on J2. |
+| TP4 | GND |
+| TP5 | V IN . Connect to input voltage to bypass J1. |
+| TP6 | GND |
+| TP7 | SDA(I 2 C version) or EN (single-pin-enabled version) |
+| TP8 | GND |
+| TP9 | SCL (I 2 C version) or INGOOD (single-pin-enabled version) |
+| TP10 | GND |
+| TP11 | INT (I 2 C version) or PGOOD (single-pin-enabled version) |
+| TP12 | GND |
+| TP13 | FAST Control (I 2 C version) |
+| TP14 | External Logic Supply. Select the external supply by placing a shunt jumper on J8 in the 1-2 position. |
+| TP15 | GND |
+| TP16 | V OUT |
+| TP17 | GND |
+| TP18 | GND |
+| TP19 | GND |
 
 │
 
@@ -285,33 +285,33 @@ Table 2. Test Point Assignments
 
 ## Table 3. Jumper Configurations
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                           |
-|----------|------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J1       | 1-2              | Connects V IN of the MAX20343 to the Board 3.3V Supply.                                                                                               |
-| J1       | 2-3*             | Connects V IN of the MAX20343 to TP1.                                                                                                                 |
-| J2       | Installed*       | Connects V OUT of the MAX20343 to TP3.                                                                                                                |
-| J2       | Not Installed    | V OUT of the MAX20343 disconnected from TP3.                                                                                                          |
-| J3       | 1-2*             | Connects SDAof the MAX20343 to the FT2232. If a shunt jumper is also installed in the 1-2 position of J4, the GUI can communicate with the MAX20343.  |
-| J3       | 2-3              | Connects EN of the MAX20343 to J6.                                                                                                                    |
-| J4       | 1-2*             | Connects SCL of the MAX20343 to the FT2232. If a shunt jumper is also installed in the 1-2 position of J3, the GUI can communicate with the MAX20343. |
-| J4       | 2-3              | Connects a 10kΩ pullup resistor from INGOOD to 3.3V.                                                                                                  |
-| J5       | Installed*       | Connects FAST to the output of U2 for GUI FAST control.                                                                                               |
-| J5       | Not Installed    | FAST not controllable by the GUI.                                                                                                                     |
-| J6       | Installed        | Connects pin 3 of J3 to 3.3V.                                                                                                                         |
-| J6       | Not Installed*   | Pin 3 of J3 connected to a 10kΩ pulldown resistor to GND.                                                                                             |
-| J7       | Installed*       | Connects INT to the FT2232. The GUI can read the INT state.                                                                                           |
-| J7       | Not Installed    | INT not connected to the FT2232. The GUI cannot read the INT state.                                                                                   |
-| J8       | 1-2              | MAX20343 logic voltage connected to TP14.                                                                                                             |
-| J8       | 2-3*             | MAX20343 logic voltage connected to board 3.3V supply.                                                                                                |
-| J9       | Installed*       | Connects the board 3.3V Supply to U2.                                                                                                                 |
-| J9       | Not Installed    | U2 Unpowered                                                                                                                                          |
-| J10      | Installed        | Connects the Board 3.3V Supply to U3.                                                                                                                 |
-| J10      | Not Installed*   | U3 Unpowered                                                                                                                                          |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J1 | 1-2 | Connects V IN of the MAX20343 to the Board 3.3V Supply. |
+| J1 | 2-3* | Connects V IN of the MAX20343 to TP1. |
+| J2 | Installed* | Connects V OUT of the MAX20343 to TP3. |
+| J2 | Not Installed | V OUT of the MAX20343 disconnected from TP3. |
+| J3 | 1-2* | Connects SDAof the MAX20343 to the FT2232. If a shunt jumper is also installed in the 1-2 position of J4, the GUI can communicate with the MAX20343. |
+| J3 | 2-3 | Connects EN of the MAX20343 to J6. |
+| J4 | 1-2* | Connects SCL of the MAX20343 to the FT2232. If a shunt jumper is also installed in the 1-2 position of J3, the GUI can communicate with the MAX20343. |
+| J4 | 2-3 | Connects a 10kΩ pullup resistor from INGOOD to 3.3V. |
+| J5 | Installed* | Connects FAST to the output of U2 for GUI FAST control. |
+| J5 | Not Installed | FAST not controllable by the GUI. |
+| J6 | Installed | Connects pin 3 of J3 to 3.3V. |
+| J6 | Not Installed* | Pin 3 of J3 connected to a 10kΩ pulldown resistor to GND. |
+| J7 | Installed* | Connects INT to the FT2232. The GUI can read the INT state. |
+| J7 | Not Installed | INT not connected to the FT2232. The GUI cannot read the INT state. |
+| J8 | 1-2 | MAX20343 logic voltage connected to TP14. |
+| J8 | 2-3* | MAX20343 logic voltage connected to board 3.3V supply. |
+| J9 | Installed* | Connects the board 3.3V Supply to U2. |
+| J9 | Not Installed | U2 Unpowered |
+| J10 | Installed | Connects the Board 3.3V Supply to U3. |
+| J10 | Not Installed* | U3 Unpowered |
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE              |
-|-----------------|----------------------|
+| SUPPLIER | WEBSITE |
+| - | - |
 | Murata Americas | www.murata.com/en-us |
 
 Note: Indicate that you are using the MAX20343 when contact- ing these component suppliers.
@@ -320,8 +320,8 @@ Evaluates: MAX20343/MAX20344
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20343EVKIT# | EV Kit |
 
 # Denotes a RoHS-compliant device that may include lead(Pb) that is exempt under the RoHS requirements.
@@ -332,10 +332,10 @@ Evaluates: MAX20343/MAX20344
 
 ## MAX20343 EV Kit Bill of Materials
 
-| CAPACITOR; SMT (0201); CERAMIC CHIP; 1UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 35V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R CAPACITOR; SMT; 0603; CERAMIC; 0.01uF; 50V; 10%; X7R; -55degC to + 125degC CAPACITOR; SMT (0805); CERAMIC CHIP; 4.7UF; 16V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R   | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; CAPACITOR; SMT; 0603; CERAMIC; 33pF; 50V; 5%; C0G; -55degC to + 125degC; 0 +/-30PPM/degC CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 16V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 50V; TOL=10%; MODEL=_MK SERIES; TG=-55 DEGC TO +85   | DEGC CAPACITOR; SMT; 0603; CERAMIC; 1000pF; 50V; 10%; X7R; -55degC to + 125degC; +/-15% from -55degC to +125degC                                                                                                     | IF=0.02A SMT (0805); FERRITE-BEAD; 330; TOL=+/-25%; 1.5A MALE; THROUGH HOLE; FLAT VERTICAL BREAKAWAY; STRAIGHT; 3PINS MALE; THROUGH HOLE; FLAT VERTICAL BREAKAWAY; STRAIGHT; 2PINS CONNECTOR; MALE; THROUGH HOLE; MICRO-USB CONNECTOR MEETING REQUIREMENTS OF USB 2.0 STANDARD; RIGHT ANGLE; 5PINS INDUCTOR; SMT (1008); SHIELDED; 2.2UH; 20%; 2.3A INDUCTOR; SMT (1812); FERRITE CORE; 3.3UH; TOL=+/-10%; 0.9A RESISTOR; 0402; 6.65K OHM; 1%; 100PPM; 0.10W; THICK FILM RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM 0 RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.2W; THICK FILM RESISTOR; 0402; 470 OHM; 5%; 200PPM; 0.10W; THICK FILM RESISTOR; 0402; 10K OHM; 1%; 100PPM; 0.10W; THICK FILM RESISTOR; 0402; 15K OHM; 1%; 100PPM; 0.1W; THICK FILM RESISTOR; 0402; 12.1K OHM; 1%; 100PPM; 0.1W; THICK FILM RESISTOR; 0603; 10 OHM; 1%; 100PPM; 0.10W; THICK FILM RESISTOR, 0402, 2.2K OHM, 1%, 100PPM, 0.0625W, THICK FILM RESISTOR; 0603; 100 OHM; 1%; 100PPM; 0.10W; THICK FILM TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE   | WIRE SIL; TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;   | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; GREEN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; YELLOW; PHOSPHOR BRONZE   | WIRE SILVER PLATE FINISH; TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; EVKIT PART - IC; ULTRA-LOW QUIESCENT CURRENT; LOWNOISE 3.5W BUCKBOOST REGULATOR; WLP16; PACKAGE OUTLINE: 21-100328; PACKAGE CODE: W161C2+1   | IC; BUF; TINYLOGIC UHS DUAL INVERTING BUFFER WITH 3-STATE OUTPUTS; US8-8 IC; BUF; TINYLOGIC UHS DUAL BUFFER WITH 3-STATE OUTPUT; US8-8 IC; MMRY; DUAL HIGH SPEED USB TO MULTIPURPOSE UART/FIFO; LQFP64 IC; EPROM; 4K MICROWIRE SERIAL EEPROM; SOT23-6 IC; CONV; PWMSTEP-DOWNDC-DC CONVERTER; TDFN10-EP 3X3   | CRYSTAL; SMT; 20PF; 12MHZ; +/-50PPM; +/-50PPM PCB:MAX20343 CAPACITOR; SMT (0402); CERAMIC CHIP; 22UF; 6.3V; TOL=20%; TC=X5R ; CAPACITOR; SMT (0204); CERAMIC CHIP; 0.1UF; 6.3V; TOL=20%; MODEL=LLL SERIES; TG=-55 DEGC TO +105 DEGC; TC=X6S   | RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;   |
-|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1UF 1.0UF LTD. 0.01UF 4.7UF                                                                                                                                                                                                                                                                                                                                               | ELECTRONICS 0.1UF 33PF ELECTRONICS;MURATA;TAIYO YUDEN 10UF                                                                                                                                                                                                                                                                                                                   | 1UF 1000PF                                                                                                                                                                                                           | ELECTRONICS INC 150060VS75000 VF=2V; 330 INDUCTOR; " 22-28-4033" CONNECTOR; " 22-28-4023" CONNECTOR; CO LTD. ZX62RD-AB-5P8(30) 2.2UH 3.3UH 6.65K PHICOMP 10K DALE                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | 470 10K 15K 12.1K 10 PHICOMP 2.2K 100 ELECTRONICS CORP. SX1100-B                                                                    | N/A N/A N/A                                                                                                                                                                                                                                                                                                                       | KEYSTONE N/A N/A N/A                                                                                                                                                                                                                                                         | MAX20343EEWE+ NC7WZ240K8X NC7WZ125K8X TECHNOLOGY DEVICES INTL LTD. FT2232HL 93LC66BT-I/OT MAX1556ETB+ 12MHZ                                                                                                                                                                                                  | PCB MURATA 22UF 0.1UF DALE;YAGEO PHICOMP 10K                                                                                                                                                                                                  | N/A                                                                                                                                                                       |
-| 1 GRM033R61A105ME15 MURATA 1 GMK107BJ105KA; C1608X5R1V105K080AB TAIYO YUDEN;TDK 1 C0603C103K5RAC;GRM188R71H103K;C0603X7R500-103KNE KEMET;MURATA;VENKEL 3 GRM21BR71C475KA73;0805YC475KAT2A MURATA;AVX                                                                                                                                                                      | 11 1VB1H104K;GRM188R71H104KA93;CGJ3E2X7R1H104K080A A;C1608X7R1H104K080AA;CL10B104KB8NNN;CL10B104KB8 NFN KEMET;TDK;PANASONIC;MURATA;TDK;TDK;SAMSUNG ELECTRO-MECHANICS;SAMSUNG 2 C0603C330J5GAC;GRM1885C1H330JA01;ECU-V1H330JCV KEMET;MURATA;PANASONIC 1 CL21A106KOQNNN; GRM21BR61C106KE15; EMK212ABJ106KD SAMSUNG                                                             | 1 UMK107BJ105KA;C1608X5R1H105K080AB;CL10A105KB8NN N;GRM188R61H105KAAL TAIYO YUDEN;TDK;SAMSUNG;MURATA 1 C0603C102K5RAC; GRM188R71H102KA01; C0603X7R500- 102KNE KEMET;MURATA;VENKEL C0805C226M9PAC; GRM21BR60J226ME39; | 5 150060VS75000 WURTH 3 BLM21PG331SN1 MURATA 4 " 22-28-4033" MOLEX 6 " 22-28-4023" MOLEX 1 ZX62RD-AB-5P8(30) HIROSE ELECTRIC 1 DFE252012F-2R2M MURATA 1 B82432T1332K000 TDK 1 ERJ-2RKF6651 PANASONIC 7 CRCW040210K0FK;RC0402FR-0710KL VISHAY DALE;YAGEO 5 CRCW04020000Z0EDHP; RCS04020000Z0 VISHAY DRALORIC;VISHAY 5 ERJ-2GEJ471 PANASONIC 1 ERJ-2RKF1002 PANASONIC 1 ERJ-2RKF1502 PANASONIC ERJ-2RKF1212 PANASONIC CRCW060310R0FK; MCR03EZPFX10R0;ERJ-3EKF10R0 VISHAY DALE;ROHM CRCW04022K20FK;RC0402FR-072K2L VISHAY DALE;YAGEO VISHAY DALE;PANASONIC KYCON;KYCON;SULLINS                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  | 1 2 1 1 CRCW0603100RFK;ERJ-3EKF1000;RC0603FR-07100RL 8 S1100-B;SX1100-B;STC02SYAN                                                   | 3 5010 KEYSTONE 3 5011 KEYSTONE 2 5116 KEYSTONE 5 5001                                                                                                                                                                                                                                                                            | 1 5004 KEYSTONE 2 5002 KEYSTONE 1                                                                                                                                                                                                                                            | MAX20343EEWE+ MAXIM 1 NC7WZ240K8X ONSEMICONDUCTOR 1 NC7WZ125K8X ONSEMICONDUCTOR 1 FT2232HL FUTURE 1 93LC66BT-I/OT MICROCHIP 1 MAX1556ETB+ MAXIM ECS-120-20-33 ECS INC MAX20343 MAXIM                                                                                                                         | 1 1 0 GRM155R60J226ME11 0 LLL153C80J104ME01 MURATA 0 CRCW040210K0FK;RC0402FR-0710KL VISHAY                                                                                                                                                    | 0 5001 KEYSTONE 103                                                                                                                                                       |
+| CAPACITOR; SMT (0201); CERAMIC CHIP; 1UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 35V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R CAPACITOR; SMT; 0603; CERAMIC; 0.01uF; 50V; 10%; X7R; -55degC to + 125degC CAPACITOR; SMT (0805); CERAMIC CHIP; 4.7UF; 16V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; CAPACITOR; SMT; 0603; CERAMIC; 33pF; 50V; 5%; C0G; -55degC to + 125degC; 0 +/-30PPM/degC CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 16V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 50V; TOL=10%; MODEL=_MK SERIES; TG=-55 DEGC TO +85 | DEGC CAPACITOR; SMT; 0603; CERAMIC; 1000pF; 50V; 10%; X7R; -55degC to + 125degC; +/-15% from -55degC to +125degC | IF=0.02A SMT (0805); FERRITE-BEAD; 330; TOL=+/-25%; 1.5A MALE; THROUGH HOLE; FLAT VERTICAL BREAKAWAY; STRAIGHT; 3PINS MALE; THROUGH HOLE; FLAT VERTICAL BREAKAWAY; STRAIGHT; 2PINS CONNECTOR; MALE; THROUGH HOLE; MICRO-USB CONNECTOR MEETING REQUIREMENTS OF USB 2.0 STANDARD; RIGHT ANGLE; 5PINS INDUCTOR; SMT (1008); SHIELDED; 2.2UH; 20%; 2.3A INDUCTOR; SMT (1812); FERRITE CORE; 3.3UH; TOL=+/-10%; 0.9A RESISTOR; 0402; 6.65K OHM; 1%; 100PPM; 0.10W; THICK FILM RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM 0 RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.2W; THICK FILM RESISTOR; 0402; 470 OHM; 5%; 200PPM; 0.10W; THICK FILM RESISTOR; 0402; 10K OHM; 1%; 100PPM; 0.10W; THICK FILM RESISTOR; 0402; 15K OHM; 1%; 100PPM; 0.1W; THICK FILM RESISTOR; 0402; 12.1K OHM; 1%; 100PPM; 0.1W; THICK FILM RESISTOR; 0603; 10 OHM; 1%; 100PPM; 0.10W; THICK FILM RESISTOR, 0402, 2.2K OHM, 1%, 100PPM, 0.0625W, THICK FILM RESISTOR; 0603; 100 OHM; 1%; 100PPM; 0.10W; THICK FILM TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE | WIRE SIL; TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; GREEN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; YELLOW; PHOSPHOR BRONZE | WIRE SILVER PLATE FINISH; TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; EVKIT PART - IC; ULTRA-LOW QUIESCENT CURRENT; LOWNOISE 3.5W BUCKBOOST REGULATOR; WLP16; PACKAGE OUTLINE: 21-100328; PACKAGE CODE: W161C2+1 | IC; BUF; TINYLOGIC UHS DUAL INVERTING BUFFER WITH 3-STATE OUTPUTS; US8-8 IC; BUF; TINYLOGIC UHS DUAL BUFFER WITH 3-STATE OUTPUT; US8-8 IC; MMRY; DUAL HIGH SPEED USB TO MULTIPURPOSE UART/FIFO; LQFP64 IC; EPROM; 4K MICROWIRE SERIAL EEPROM; SOT23-6 IC; CONV; PWMSTEP-DOWNDC-DC CONVERTER; TDFN10-EP 3X3 | CRYSTAL; SMT; 20PF; 12MHZ; +/-50PPM; +/-50PPM PCB:MAX20343 CAPACITOR; SMT (0402); CERAMIC CHIP; 22UF; 6.3V; TOL=20%; TC=X5R ; CAPACITOR; SMT (0204); CERAMIC CHIP; 0.1UF; 6.3V; TOL=20%; MODEL=LLL SERIES; TG=-55 DEGC TO +105 DEGC; TC=X6S | RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| - | - | - | - | - | - | - | - | - | - |
+| 1UF 1.0UF LTD. 0.01UF 4.7UF | ELECTRONICS 0.1UF 33PF ELECTRONICS;MURATA;TAIYO YUDEN 10UF | 1UF 1000PF | ELECTRONICS INC 150060VS75000 VF=2V; 330 INDUCTOR; " 22-28-4033" CONNECTOR; " 22-28-4023" CONNECTOR; CO LTD. ZX62RD-AB-5P8(30) 2.2UH 3.3UH 6.65K PHICOMP 10K DALE | 470 10K 15K 12.1K 10 PHICOMP 2.2K 100 ELECTRONICS CORP. SX1100-B | N/A N/A N/A | KEYSTONE N/A N/A N/A | MAX20343EEWE+ NC7WZ240K8X NC7WZ125K8X TECHNOLOGY DEVICES INTL LTD. FT2232HL 93LC66BT-I/OT MAX1556ETB+ 12MHZ | PCB MURATA 22UF 0.1UF DALE;YAGEO PHICOMP 10K | N/A |
+| 1 GRM033R61A105ME15 MURATA 1 GMK107BJ105KA; C1608X5R1V105K080AB TAIYO YUDEN;TDK 1 C0603C103K5RAC;GRM188R71H103K;C0603X7R500-103KNE KEMET;MURATA;VENKEL 3 GRM21BR71C475KA73;0805YC475KAT2A MURATA;AVX | 11 1VB1H104K;GRM188R71H104KA93;CGJ3E2X7R1H104K080A A;C1608X7R1H104K080AA;CL10B104KB8NNN;CL10B104KB8 NFN KEMET;TDK;PANASONIC;MURATA;TDK;TDK;SAMSUNG ELECTRO-MECHANICS;SAMSUNG 2 C0603C330J5GAC;GRM1885C1H330JA01;ECU-V1H330JCV KEMET;MURATA;PANASONIC 1 CL21A106KOQNNN; GRM21BR61C106KE15; EMK212ABJ106KD SAMSUNG | 1 UMK107BJ105KA;C1608X5R1H105K080AB;CL10A105KB8NN N;GRM188R61H105KAAL TAIYO YUDEN;TDK;SAMSUNG;MURATA 1 C0603C102K5RAC; GRM188R71H102KA01; C0603X7R500- 102KNE KEMET;MURATA;VENKEL C0805C226M9PAC; GRM21BR60J226ME39; | 5 150060VS75000 WURTH 3 BLM21PG331SN1 MURATA 4 " 22-28-4033" MOLEX 6 " 22-28-4023" MOLEX 1 ZX62RD-AB-5P8(30) HIROSE ELECTRIC 1 DFE252012F-2R2M MURATA 1 B82432T1332K000 TDK 1 ERJ-2RKF6651 PANASONIC 7 CRCW040210K0FK;RC0402FR-0710KL VISHAY DALE;YAGEO 5 CRCW04020000Z0EDHP; RCS04020000Z0 VISHAY DRALORIC;VISHAY 5 ERJ-2GEJ471 PANASONIC 1 ERJ-2RKF1002 PANASONIC 1 ERJ-2RKF1502 PANASONIC ERJ-2RKF1212 PANASONIC CRCW060310R0FK; MCR03EZPFX10R0;ERJ-3EKF10R0 VISHAY DALE;ROHM CRCW04022K20FK;RC0402FR-072K2L VISHAY DALE;YAGEO VISHAY DALE;PANASONIC KYCON;KYCON;SULLINS | 1 2 1 1 CRCW0603100RFK;ERJ-3EKF1000;RC0603FR-07100RL 8 S1100-B;SX1100-B;STC02SYAN | 3 5010 KEYSTONE 3 5011 KEYSTONE 2 5116 KEYSTONE 5 5001 | 1 5004 KEYSTONE 2 5002 KEYSTONE 1 | MAX20343EEWE+ MAXIM 1 NC7WZ240K8X ONSEMICONDUCTOR 1 NC7WZ125K8X ONSEMICONDUCTOR 1 FT2232HL FUTURE 1 93LC66BT-I/OT MICROCHIP 1 MAX1556ETB+ MAXIM ECS-120-20-33 ECS INC MAX20343 MAXIM | 1 1 0 GRM155R60J226ME11 0 LLL153C80J104ME01 MURATA 0 CRCW040210K0FK;RC0402FR-0710KL VISHAY | 0 5001 KEYSTONE 103 |
 
 │
 
@@ -399,10 +399,10 @@ MAX20343 EV Kit PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                           | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 3/19            | Initial release                                                                                                                                                                       | -               |
-|                 1 | 12/20           | Updated the title, General Description, Quick Start, MAX20343 EV Kit Files, Buck- Boost Tab, Description of Hardware, Status Indicators , and Table 3; replaced Figures 1-2, and 6-14 | 1-13            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/19 | Initial release | - |
+| 1 | 12/20 | Updated the title, General Description, Quick Start, MAX20343 EV Kit Files, Buck- Boost Tab, Description of Hardware, Status Indicators , and Table 3; replaced Figures 1-2, and 6-14 | 1-13 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

@@ -31,9 +31,9 @@ DC to 4.5 GHz, 3.3 V Low Noise 1:9 Fanout Buffer
 
 The case outline is as follows:
 
-| Outline Letter   | Descriptive Designator   | Terminals   | Lead Finish   | Package style                  |
-|------------------|--------------------------|-------------|---------------|--------------------------------|
-| X                | FR-32-1                  | 32 Lead     | Gold          | Glass/Metal Hermetic SMT (G32) |
+| Outline Letter | Descriptive Designator | Terminals | Lead Finish | Package style |
+| - | - | - | - | - |
+| X | FR-32-1 | 32 Lead | Gold | Glass/Metal Hermetic SMT (G32) |
 
 ASD0016580                                                                            Rev.  B
 
@@ -45,42 +45,42 @@ Figure 1 Functional Block Diagram 1/
 
 Figure 2 - Terminal Connections
 
-| Pin Number     | Terminal Symbol   | Pin Type       | Pin Description                                                                                                                                                                                                               |
-|----------------|-------------------|----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1              | VCCHF             | Power          | Power Supply                                                                                                                                                                                                                  |
-| 2              | CLKP              | Analog Input   | Differential clock inputs                                                                                                                                                                                                     |
-| 3              | CLKN              | Analog Input   |                                                                                                                                                                                                                               |
-| 4              | SDI               | Digital Input  | Serial port data input                                                                                                                                                                                                        |
-| 5              | SDO               | Digital Output | Serial port data output                                                                                                                                                                                                       |
-| 6              | PMODE-SEL         | Digital Input  | In Parallel mode (PMODE-SEL =1): Pins (SCLK, SDI, SEN) are interpreted as a control-word which enables different buffers In Serial mode (PMODE-SEL =0): Reg02h enables which buffer combination(s) can be enabled or disabled |
-| 7              | RFOUTP            | Analog Output  | Differential RF output buffer signal output                                                                                                                                                                                   |
-| 8              | RFOUTN            | Analog Output  |                                                                                                                                                                                                                               |
-| 9              | VCCRF             | Power          | Power supply                                                                                                                                                                                                                  |
-| 10             | SCLK              | Digital Input  | Serial port clock                                                                                                                                                                                                             |
-| 11             | SEN               | Digital Input  | Serial port latch enable                                                                                                                                                                                                      |
-| 12             | OUTP8             | Analog Output  | Differential signal output                                                                                                                                                                                                    |
-| 13             | OUTN8             | Analog Output  |                                                                                                                                                                                                                               |
-| 14             | OUTP7             | Analog Output  | Differential signal output                                                                                                                                                                                                    |
-| 15             | OUTN7             | Analog Output  |                                                                                                                                                                                                                               |
-| 16             | VCCB              | Power          | Power Supply                                                                                                                                                                                                                  |
-| 17             | OUTN6             | Analog Output  | Differential signal output                                                                                                                                                                                                    |
-| 18             | OUTP6             | Analog Output  |                                                                                                                                                                                                                               |
-| 19             | OUTN5             | Analog Output  | Differential signal output                                                                                                                                                                                                    |
-| 20             | OUTP5             | Analog Output  |                                                                                                                                                                                                                               |
-| 21             | OUTP4             | Analog Output  | Differential signal output                                                                                                                                                                                                    |
-| 22             | OUTN4             | Analog Output  |                                                                                                                                                                                                                               |
-| 23             | OUTP3             | Analog Output  | Differential signal output                                                                                                                                                                                                    |
-| 24             | OUTN3             | Analog Output  |                                                                                                                                                                                                                               |
-| 25             | VCCA              | Power          | Power Supply                                                                                                                                                                                                                  |
-| 26             | OUTN2             | Analog Output  | Differential signal output                                                                                                                                                                                                    |
-| 27             | OUTP2             | Analog Output  |                                                                                                                                                                                                                               |
-| 28             | OUTN1             | Analog Output  | Differential signal output                                                                                                                                                                                                    |
-| 29             | OUTP1             | Analog Output  |                                                                                                                                                                                                                               |
-| 30             | REFBUFEN          | Digital Input  | Active high RF buffer enable. The polarity of this control input can be swapped via SPI bit Reg 0x3[4]                                                                                                                        |
-| 31             | CEN               | Digital Input  | Hardware Chip Enable. Logic 0 = Power Down Logic 1 = Active                                                                                                                                                                   |
-| 32             | GND               | Power          | RF/DC Ground                                                                                                                                                                                                                  |
-| Package Bottom | GND               | Power          | RF/DC Ground 1/                                                                                                                                                                                                               |
-| Package Lid    |                   | NIC            | No Internal Connection. Package Lid is not connected to RF/DC ground.                                                                                                                                                         |
+| Pin Number | Terminal Symbol | Pin Type | Pin Description |
+| - | - | - | - |
+| 1 | VCCHF | Power | Power Supply |
+| 2 | CLKP | Analog Input | Differential clock inputs |
+| 3 | CLKN | Analog Input |  |
+| 4 | SDI | Digital Input | Serial port data input |
+| 5 | SDO | Digital Output | Serial port data output |
+| 6 | PMODE-SEL | Digital Input | In Parallel mode (PMODE-SEL =1): Pins (SCLK, SDI, SEN) are interpreted as a control-word which enables different buffers In Serial mode (PMODE-SEL =0): Reg02h enables which buffer combination(s) can be enabled or disabled |
+| 7 | RFOUTP | Analog Output | Differential RF output buffer signal output |
+| 8 | RFOUTN | Analog Output |  |
+| 9 | VCCRF | Power | Power supply |
+| 10 | SCLK | Digital Input | Serial port clock |
+| 11 | SEN | Digital Input | Serial port latch enable |
+| 12 | OUTP8 | Analog Output | Differential signal output |
+| 13 | OUTN8 | Analog Output |  |
+| 14 | OUTP7 | Analog Output | Differential signal output |
+| 15 | OUTN7 | Analog Output |  |
+| 16 | VCCB | Power | Power Supply |
+| 17 | OUTN6 | Analog Output | Differential signal output |
+| 18 | OUTP6 | Analog Output |  |
+| 19 | OUTN5 | Analog Output | Differential signal output |
+| 20 | OUTP5 | Analog Output |  |
+| 21 | OUTP4 | Analog Output | Differential signal output |
+| 22 | OUTN4 | Analog Output |  |
+| 23 | OUTP3 | Analog Output | Differential signal output |
+| 24 | OUTN3 | Analog Output |  |
+| 25 | VCCA | Power | Power Supply |
+| 26 | OUTN2 | Analog Output | Differential signal output |
+| 27 | OUTP2 | Analog Output |  |
+| 28 | OUTN1 | Analog Output | Differential signal output |
+| 29 | OUTP1 | Analog Output |  |
+| 30 | REFBUFEN | Digital Input | Active high RF buffer enable. The polarity of this control input can be swapped via SPI bit Reg 0x3[4] |
+| 31 | CEN | Digital Input | Hardware Chip Enable. Logic 0 = Power Down Logic 1 = Active |
+| 32 | GND | Power | RF/DC Ground |
+| Package Bottom | GND | Power | RF/DC Ground 1/ |
+| Package Lid |  | NIC | No Internal Connection. Package Lid is not connected to RF/DC ground. |
 
 ## ADH987S
 
@@ -166,56 +166,56 @@ No single event latchup (SEL) occurs at effective linear energy transfer (LET)  
 
 TABLE IA - ELECTRICAL PERFORMANCE CHARACTERISTICS (VDD = +3.3 V)
 
-| Parameter See notes at end of table   | Symbol   | Conditions 1/ Unless otherwise specified   | Sub-Group   |   Limit Min |   Limit Max | Units   |
-|---------------------------------------|----------|--------------------------------------------|-------------|-------------|-------------|---------|
-| Frequency = 0.5GHz 3/                 |          |                                            |             |             |             |         |
-| OUTP1 & OUTN1                         |          |                                            | 4           |        -0.5 |             | dBm     |
-| Output Power                          | Pout     | RF Pin = -10 dBm                           | 5, 6        |        -1.5 |             | dBm     |
-| RF Buffer RFOUTP & RFOUTN             |          |                                            | 4           |        -0.5 |             | dBm     |
-| Output Power                          | Pout     | RF Pin = -10 dBm                           | 5, 6        |        -1.5 |             | dBm     |
-| Frequency = 1.5GHz 2/                 |          |                                            |             |             |             |         |
-|                                       |          |                                            | 4           |        -1.5 |             | dBm     |
-| OUTP1-8 & OUTN1-8                     |          | RF Pin = -10 dBm                           | 5, 6        |        -2.5 |             | dBm     |
-| Output Power                          | Pout     |                                            | 4           |        -0.5 |             | dBm     |
-|                                       |          | RF Pin = +5 dBm                            | 5, 6        |        -1.5 |             | dBm     |
-|                                       |          |                                            | 4           |        -0.5 |             | dBm     |
-| RF Buffer RFOUTP & RFOUTN             | Pout     |                                            | 5, 6        |        -1.5 |             | dBm     |
-| Output Power                          |          | RF Pin = -10 dBm                           | 4           |         1.0 |             | dBm     |
-|                                       | Pout     | RF Pin = +5 dBm                            | 5, 6        |         0.0 |             | dBm     |
-| Frequency = 2.5GHz 3/                 |          |                                            |             |             |             |         |
-| OUTP1 & OUTN1                         |          |                                            | 4           |        -3.0 |             | dBm     |
-| Output Power                          | Pout     | RF Pin = -10 dBm                           | 5, 6        |        -4.0 |             | dBm     |
-| RF Buffer RFOUTP & RFOUTN             |          |                                            | 4           |        -0.5 |             | dBm     |
-| Output Power                          | Pout     | RF Pin = -10 dBm                           | 5, 6        |        -1.5 |             | dBm     |
-| Frequency = 3.5GHz 3/                 |          |                                            |             |             |             |         |
-| OUTP1 & OUTN1                         |          |                                            | 4           |        -4.0 |             | dBm     |
-| Output Power                          | Pout     | RF Pin = -10 dBm                           | 5, 6        |        -5.0 |             | dBm     |
-| RF Buffer RFOUTP & RFOUTN             |          |                                            | 4           |        -2.0 |             | dBm     |
-| Output Power                          | Pout     | RF Pin = -10 dBm                           | 5, 6        |        -3.0 |             | dBm     |
-| Frequency = 4.5GHz 3/                 |          |                                            |             |             |             |         |
-| OUTP1 & OUTN1                         |          |                                            | 4           |        -6.0 |             | dBm     |
-| Output Power                          | Pout     | RF Pin = -10 dBm                           | 5, 6        |        -7.0 |             | dBm     |
-| RF Buffer RFOUTP & RFOUTN             |          |                                            | 4           |        -6.0 |             | dBm     |
-| Power                                 | Pout     | RF Pin = -10 dBm                           |             |             |             |         |
-| Output                                |          |                                            | 5, 6        |        -7.0 |             | dBm     |
-| Noise                                 |          |                                            |             |             |             |         |
-| Harmonics 7/                          | Fo       | RF Pin = 6 dBm, 4.2 GHz 3/4/               | 4,5,6       |        -5.0 |             | dBm     |
-|                                       | 2Fo      |                                            | 4,5,6       |             |         -16 | dBc     |
-|                                       | 3Fo      |                                            | 4,5,6       |             |         -27 | dBc     |
-|                                       | 4Fo      |                                            | 4,5,6       |             |         -34 | dBc     |
-|                                       | 5Fo      |                                            | 4,5,6       |             |         -36 | dBc     |
-| Phase Noise Floor                     |          | RF Pin = 3 dBm, 4.2 GHz 3/ 4/              | 4,5,6       |             |        -157 | dBc/Hz  |
-|                                       | PNF      | RF Pin = 6 dBm, 4.2 GHz 4/                 | 4,5,6       |             |        -159 | dBc/Hz  |
-|                                       |          | 5/ RF Pin = 6 dBm, 2 GHz 4/ 5/6/           | 4,5,6       |             |        -155 | dBc/Hz  |
-| Quiescent                             |          |                                            |             |             |             |         |
-| Supply Current                        | Idd      | All Ports On                               | 1, 2, 3     |             |         440 |         |
-|                                       |          | MDPL                                       | 1           |             |         440 | mA      |
-| Power Down Current 8/                 |          | CEN = 0 V                                  | 1           |             |           2 | uA      |
-|                                       | IDDQ     | MDPL                                       | 1           |             |           2 | uA      |
-| Digital Input Leakage Current 8/      | IIH      | V I = 2 V                                  | 1           |         -10 |          10 | uA      |
-|                                       |          | MDPL                                       | 1           |         -10 |          10 | uA      |
-|                                       | IIL      | V I = 0 V                                  | 1           |         -10 |          10 | uA      |
-|                                       |          | MDPL                                       | 1           |         -10 |          10 | uA      |
+| Parameter See notes at end of table | Symbol | Conditions 1/ Unless otherwise specified | Sub-Group | Limit Min | Limit Max | Units |
+| - | - | - | - | - | - | - |
+| Frequency = 0.5GHz 3/ |  |  |  |  |  |  |
+| OUTP1 & OUTN1 |  |  | 4 | -0.5 |  | dBm |
+| Output Power | Pout | RF Pin = -10 dBm | 5, 6 | -1.5 |  | dBm |
+| RF Buffer RFOUTP & RFOUTN |  |  | 4 | -0.5 |  | dBm |
+| Output Power | Pout | RF Pin = -10 dBm | 5, 6 | -1.5 |  | dBm |
+| Frequency = 1.5GHz 2/ |  |  |  |  |  |  |
+|  |  |  | 4 | -1.5 |  | dBm |
+| OUTP1-8 & OUTN1-8 |  | RF Pin = -10 dBm | 5, 6 | -2.5 |  | dBm |
+| Output Power | Pout |  | 4 | -0.5 |  | dBm |
+|  |  | RF Pin = +5 dBm | 5, 6 | -1.5 |  | dBm |
+|  |  |  | 4 | -0.5 |  | dBm |
+| RF Buffer RFOUTP & RFOUTN | Pout |  | 5, 6 | -1.5 |  | dBm |
+| Output Power |  | RF Pin = -10 dBm | 4 | 1.0 |  | dBm |
+|  | Pout | RF Pin = +5 dBm | 5, 6 | 0.0 |  | dBm |
+| Frequency = 2.5GHz 3/ |  |  |  |  |  |  |
+| OUTP1 & OUTN1 |  |  | 4 | -3.0 |  | dBm |
+| Output Power | Pout | RF Pin = -10 dBm | 5, 6 | -4.0 |  | dBm |
+| RF Buffer RFOUTP & RFOUTN |  |  | 4 | -0.5 |  | dBm |
+| Output Power | Pout | RF Pin = -10 dBm | 5, 6 | -1.5 |  | dBm |
+| Frequency = 3.5GHz 3/ |  |  |  |  |  |  |
+| OUTP1 & OUTN1 |  |  | 4 | -4.0 |  | dBm |
+| Output Power | Pout | RF Pin = -10 dBm | 5, 6 | -5.0 |  | dBm |
+| RF Buffer RFOUTP & RFOUTN |  |  | 4 | -2.0 |  | dBm |
+| Output Power | Pout | RF Pin = -10 dBm | 5, 6 | -3.0 |  | dBm |
+| Frequency = 4.5GHz 3/ |  |  |  |  |  |  |
+| OUTP1 & OUTN1 |  |  | 4 | -6.0 |  | dBm |
+| Output Power | Pout | RF Pin = -10 dBm | 5, 6 | -7.0 |  | dBm |
+| RF Buffer RFOUTP & RFOUTN |  |  | 4 | -6.0 |  | dBm |
+| Power | Pout | RF Pin = -10 dBm |  |  |  |  |
+| Output |  |  | 5, 6 | -7.0 |  | dBm |
+| Noise |  |  |  |  |  |  |
+| Harmonics 7/ | Fo | RF Pin = 6 dBm, 4.2 GHz 3/4/ | 4,5,6 | -5.0 |  | dBm |
+|  | 2Fo |  | 4,5,6 |  | -16 | dBc |
+|  | 3Fo |  | 4,5,6 |  | -27 | dBc |
+|  | 4Fo |  | 4,5,6 |  | -34 | dBc |
+|  | 5Fo |  | 4,5,6 |  | -36 | dBc |
+| Phase Noise Floor |  | RF Pin = 3 dBm, 4.2 GHz 3/ 4/ | 4,5,6 |  | -157 | dBc/Hz |
+|  | PNF | RF Pin = 6 dBm, 4.2 GHz 4/ | 4,5,6 |  | -159 | dBc/Hz |
+|  |  | 5/ RF Pin = 6 dBm, 2 GHz 4/ 5/6/ | 4,5,6 |  | -155 | dBc/Hz |
+| Quiescent |  |  |  |  |  |  |
+| Supply Current | Idd | All Ports On | 1, 2, 3 |  | 440 |  |
+|  |  | MDPL | 1 |  | 440 | mA |
+| Power Down Current 8/ |  | CEN = 0 V | 1 |  | 2 | uA |
+|  | IDDQ | MDPL | 1 |  | 2 | uA |
+| Digital Input Leakage Current 8/ | IIH | V I = 2 V | 1 | -10 | 10 | uA |
+|  |  | MDPL | 1 | -10 | 10 | uA |
+|  | IIL | V I = 0 V | 1 | -10 | 10 | uA |
+|  |  | MDPL | 1 | -10 | 10 | uA |
 
 TABLE IA NOTES:
 
@@ -232,15 +232,15 @@ TABLE IA NOTES:
 
 ## TABLE IIA - ELECTRICAL TEST REQUIREMENTS:
 
-| Table IIA                               | Table IIA                                               |
-|-----------------------------------------|---------------------------------------------------------|
-| Test Requirements                       | Subgroups (in accordance with MIL-PRF-38535, Table III) |
-| Interim Electrical Parameters           | 1, 4                                                    |
-| Final Electrical Parameters             | 1,4 1/ 2/                                               |
-| Group A Test Requirements               | 1,2,3, 4,5,6                                            |
-| Group C end-point electrical parameters | 1, 4 2/                                                 |
-| Group Dend-point electrical parameters  | 1, 4                                                    |
-| Group E end-point electrical parameters | 1 3/                                                    |
+| Table IIA | Table IIA |
+| - | - |
+| Test Requirements | Subgroups (in accordance with MIL-PRF-38535, Table III) |
+| Interim Electrical Parameters | 1, 4 |
+| Final Electrical Parameters | 1,4 1/ 2/ |
+| Group A Test Requirements | 1,2,3, 4,5,6 |
+| Group C end-point electrical parameters | 1, 4 2/ |
+| Group Dend-point electrical parameters | 1, 4 |
+| Group E end-point electrical parameters | 1 3/ |
 
 Table IIA Notes:
 
@@ -252,18 +252,18 @@ Table IIA Notes:
 
 ## TABLE IIB - BURN-IN / LIFE TEST DELTA LIMITS 1/ 2/ 3/
 
-| Table IIB                           | Table IIB                                 | Table IIB   | Table IIB   | Table IIB   |
-|-------------------------------------|-------------------------------------------|-------------|-------------|-------------|
-| Parameter                           | Test Conditions                           | Symbol      | Delta       | Units       |
-| OUTP1-8 & OUTN1-8 Output Power      | Pin = -10 dBm, Single Ended AC CLKP Input | Pout        | ± 1.0       | dB          |
-| OUTP1-8 & OUTN1-8 Output Power      | Pin = -10 dBm, Single Ended AC CLKN Input | Pout        | ± 1.0       | dB          |
-| OUTP1-8 & OUTN1-8 Output Power      | Pin = +5 dBm, Single Ended AC CLKP Input  | Pout        | ± 1.0       | dB          |
-| OUTP1-8 & OUTN1-8 Output Power      | Pin = +5 dBm, Single Ended AC CLKN Input  | Pout        | ± 1.0       | dB          |
-| Buffer RFOUTP & RFOUTN Output Power | Pin = -10 dBm, Single Ended AC CLKP Input | Pout        | ± 1.0       | dB          |
-| Buffer RFOUTP & RFOUTN Output Power | Pin = -10 dBm, Single Ended AC CLKN Input | Pout        | ± 1.0       | dB          |
-| Buffer RFOUTP & RFOUTN Output Power | Pin = +5 dBm, Single Ended AC CLKP Input  | Pout        | ± 1.0       | dB          |
-| Buffer RFOUTP & RFOUTN Output Power | Pin = +5 dBm, Single Ended AC CLKN Input  | Pout        | ± 1.0       | dB          |
-| Supply Current                      | All Ports On, No RF Input signal          | Icc         | ± 10        | %           |
+| Table IIB | Table IIB | Table IIB | Table IIB | Table IIB |
+| - | - | - | - | - |
+| Parameter | Test Conditions | Symbol | Delta | Units |
+| OUTP1-8 & OUTN1-8 Output Power | Pin = -10 dBm, Single Ended AC CLKP Input | Pout | ± 1.0 | dB |
+| OUTP1-8 & OUTN1-8 Output Power | Pin = -10 dBm, Single Ended AC CLKN Input | Pout | ± 1.0 | dB |
+| OUTP1-8 & OUTN1-8 Output Power | Pin = +5 dBm, Single Ended AC CLKP Input | Pout | ± 1.0 | dB |
+| OUTP1-8 & OUTN1-8 Output Power | Pin = +5 dBm, Single Ended AC CLKN Input | Pout | ± 1.0 | dB |
+| Buffer RFOUTP & RFOUTN Output Power | Pin = -10 dBm, Single Ended AC CLKP Input | Pout | ± 1.0 | dB |
+| Buffer RFOUTP & RFOUTN Output Power | Pin = -10 dBm, Single Ended AC CLKN Input | Pout | ± 1.0 | dB |
+| Buffer RFOUTP & RFOUTN Output Power | Pin = +5 dBm, Single Ended AC CLKP Input | Pout | ± 1.0 | dB |
+| Buffer RFOUTP & RFOUTN Output Power | Pin = +5 dBm, Single Ended AC CLKN Input | Pout | ± 1.0 | dB |
+| Supply Current | All Ports On, No RF Input signal | Icc | ± 10 | % |
 
 ## ADH987S
 
@@ -376,18 +376,18 @@ Figure 13 Recommended Interface Diagram
 
 ## TABLE III.  INTERFACE  VALUES
 
-| Rs - Used to increase Roto match to 50Ω environmentalready has - 10Ω internally   | Rs - Used to increase Roto match to 50Ω environmentalready has - 10Ω internally   |
-|-----------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|
-| 0Ω                                                                                | EVB: Largest signal swing,lowest common mode shift                                |
-| 10Ω                                                                               | Better S22                                                                        |
-| RL - DCcurrent termination forLVPECL output stage                                 | RL - DCcurrent termination forLVPECL output stage                                 |
-| 120Ω                                                                              | EVB default: Standard LVPECL termination voltages                                 |
-| 200Ω                                                                              | Reduced current, no performance degradation                                       |
-| 300Ω                                                                              | Further reduced current,lower output power but flatter frequency response         |
-| OPEN                                                                              | If using internal DC termination network at the Rx                                |
-| Cac- ACcoupling cap                                                               | Cac- ACcoupling cap                                                               |
-| BIG CAP                                                                           | EVB default: Ifusing ACcoupling                                                   |
-| SHORT                                                                             | If using internal DC termination network at the Rx                                |
+| Rs - Used to increase Roto match to 50Ω environmentalready has - 10Ω internally | Rs - Used to increase Roto match to 50Ω environmentalready has - 10Ω internally |
+| - | - |
+| 0Ω | EVB: Largest signal swing,lowest common mode shift |
+| 10Ω | Better S22 |
+| RL - DCcurrent termination forLVPECL output stage | RL - DCcurrent termination forLVPECL output stage |
+| 120Ω | EVB default: Standard LVPECL termination voltages |
+| 200Ω | Reduced current, no performance degradation |
+| 300Ω | Further reduced current,lower output power but flatter frequency response |
+| OPEN | If using internal DC termination network at the Rx |
+| Cac- ACcoupling cap | Cac- ACcoupling cap |
+| BIG CAP | EVB default: Ifusing ACcoupling |
+| SHORT | If using internal DC termination network at the Rx |
 
 ## RF OUTPUT STAGE
 
@@ -414,15 +414,15 @@ Serial Port Interface features:
 
 ## TABLE IV. SPI OPEN  MODE- WRITE TIMING CHARACTERISTICS
 
-| Parameter   | Conditions                            | Min   |   Typ | Max   | Units   |
-|-------------|---------------------------------------|-------|-------|-------|---------|
-| t1          | SDI setup time                        | 3     |       |       | ns      |
-| t2          | SDI hold time                         | 3     |       |       | ns      |
-| t3          | SEN low duration                      | 10    |       |       | ns      |
-| t4          | SEN high duration                     | 10    |       |       | ns      |
-| t5          | SCLK 9 Rising Edge to SEN Rising Edge | 10    |       |       | ns      |
-|             | Serial port Clock Speed               | DC    |    50 |       | MHZ     |
-| t6          | SEN to SCLK Recovery Time             | 10    |       |       | ns      |
+| Parameter | Conditions | Min | Typ | Max | Units |
+| - | - | - | - | - | - |
+| t1 | SDI setup time | 3 |  |  | ns |
+| t2 | SDI hold time | 3 |  |  | ns |
+| t3 | SEN low duration | 10 |  |  | ns |
+| t4 | SEN high duration | 10 |  |  | ns |
+| t5 | SCLK 9 Rising Edge to SEN Rising Edge | 10 |  |  | ns |
+|  | Serial port Clock Speed | DC | 50 |  | MHZ |
+| t6 | SEN to SCLK Recovery Time | 10 |  |  | ns |
 
 A typical  WRITE cycle  is shown in Figure 14.
 
@@ -471,15 +471,15 @@ Note  that  if  the  chip  address  bits  are  unrecognized  (a2:a0),  the  slav
 
 Figure 16 SPI Diagram, Read Operation 2- Cycles
 
-| Parameter   | Conditions                             |   Min | Typ          | Max   | Units   |
-|-------------|----------------------------------------|-------|--------------|-------|---------|
-| t1          | SDI setup time                         |     3 |              |       | ns      |
-| t2          | SDI hold time                          |     3 |              |       | ns      |
-| t3          | SEN low duration                       |    10 |              |       | ns      |
-| t4          | SEN high duration                      |    10 |              |       | ns      |
-| t5          | SCLK Rising Edge to SDO time           |       | 8.2+0.2ns/pF |       | ns      |
-| t6          | SEN to SCLK Recovery Time              |    10 |              |       | ns      |
-| t7          | SCLK 16 Rising Edge to SEN Rising Edge |    10 |              |       | ns      |
+| Parameter | Conditions | Min | Typ | Max | Units |
+| - | - | - | - | - | - |
+| t1 | SDI setup time | 3 |  |  | ns |
+| t2 | SDI hold time | 3 |  |  | ns |
+| t3 | SEN low duration | 10 |  |  | ns |
+| t4 | SEN high duration | 10 |  |  | ns |
+| t5 | SCLK Rising Edge to SDO time |  | 8.2+0.2ns/pF |  | ns |
+| t6 | SEN to SCLK Recovery Time | 10 |  |  | ns |
+| t7 | SCLK 16 Rising Edge to SEN Rising Edge | 10 |  |  | ns |
 
 <!-- image -->
 
@@ -487,63 +487,63 @@ Figure 16 SPI Diagram, Read Operation 2- Cycles
 
 ## ADH987S
 
-| ADH987S   |
-|-----------|
+| ADH987S |
+| - |
 
 REGISTER MAP
 
 ## TABLE VI. REG 0x00 ID READ REGISTER
 
-| Bit   | Name         |   Width | Default   | Description                                          |
-|-------|--------------|---------|-----------|------------------------------------------------------|
-| [3:0] | Read Control |       4 |           | Enter Register Address to be Read From               |
-| [4]   | Soft Reset   |       1 | 0         | 1: Reset, Registers are set to the Default Condition |
-| [8:0] | Chip ID      |       9 | 0x197     | Reading register 00 will return the Chip ID, 0x197   |
+| Bit | Name | Width | Default | Description |
+| - | - | - | - | - |
+| [3:0] | Read Control | 4 |  | Enter Register Address to be Read From |
+| [4] | Soft Reset | 1 | 0 | 1: Reset, Registers are set to the Default Condition |
+| [8:0] | Chip ID | 9 | 0x197 | Reading register 00 will return the Chip ID, 0x197 |
 
 TABLE VII. REG 0x01 MASTER ENABLE
 
-| Bit   | Name               |   Width |   Default | Description             |
-|-------|--------------------|---------|-----------|-------------------------|
-| [0]   | Master Chip Enable |       1 |         1 | 1= Active, 0=Power Down |
+| Bit | Name | Width | Default | Description |
+| - | - | - | - | - |
+| [0] | Master Chip Enable | 1 | 1 | 1= Active, 0=Power Down |
 
 TABLE VIII. REG 0x02 INDIVIDUAL ENABLES
 
-| Bit   | Name   |   Width |   Default | Description     |
-|-------|--------|---------|-----------|-----------------|
-| [0]   | en1    |       1 |         1 | Enable Buffer 1 |
-| [1]   | en2    |       1 |         1 | Enable Buffer 2 |
-| [2]   | en3    |       1 |         1 | Enable Buffer 3 |
-| [3]   | en4    |       1 |         1 | Enable Buffer 4 |
-| [4]   | en5    |       1 |         1 | Enable Buffer 5 |
-| [5]   | en6    |       1 |         1 | Enable Buffer 6 |
-| [6]   | en7    |       1 |         1 | Enable Buffer 7 |
-| [7]   | en8    |       1 |         1 | Enable Buffer 8 |
+| Bit | Name | Width | Default | Description |
+| - | - | - | - | - |
+| [0] | en1 | 1 | 1 | Enable Buffer 1 |
+| [1] | en2 | 1 | 1 | Enable Buffer 2 |
+| [2] | en3 | 1 | 1 | Enable Buffer 3 |
+| [3] | en4 | 1 | 1 | Enable Buffer 4 |
+| [4] | en5 | 1 | 1 | Enable Buffer 5 |
+| [5] | en6 | 1 | 1 | Enable Buffer 6 |
+| [6] | en7 | 1 | 1 | Enable Buffer 7 |
+| [7] | en8 | 1 | 1 | Enable Buffer 8 |
 
 TABLE IX. REG 0x03 RX BUFFER CONFIGURATION
 
-| Bit   | Name        |   Width |   Default | Description                                                                                               |
-|-------|-------------|---------|-----------|-----------------------------------------------------------------------------------------------------------|
-| [0]   |             |       1 |         0 | Reserved 0                                                                                                |
-| [1]   | DC Internal |       1 |         1 | Use internal DC bias string                                                                               |
-| [2]   | DC LVPECL   |       1 |         0 | Use internal LVPECL Rx termination                                                                        |
-| [3]   | Zin 50      |       1 |         1 | Input termination select 1 - 50 Ωsingle-ended, 100 Ωdifferential 0 - 150 Ωsingle-ended, 300 Ωdifferential |
-| [4]   | RFBUF XOR   |       1 |         0 | Toggle (XOR with RFBUFEN pin) the internal RF Buffer on/off                                               |
-| [8:5] |             |       4 |         0 | Reserved 0                                                                                                |
+| Bit | Name | Width | Default | Description |
+| - | - | - | - | - |
+| [0] |  | 1 | 0 | Reserved 0 |
+| [1] | DC Internal | 1 | 1 | Use internal DC bias string |
+| [2] | DC LVPECL | 1 | 0 | Use internal LVPECL Rx termination |
+| [3] | Zin 50 | 1 | 1 | Input termination select 1 - 50 Ωsingle-ended, 100 Ωdifferential 0 - 150 Ωsingle-ended, 300 Ωdifferential |
+| [4] | RFBUF XOR | 1 | 0 | Toggle (XOR with RFBUFEN pin) the internal RF Buffer on/off |
+| [8:5] |  | 4 | 0 | Reserved 0 |
 
 TABLE X. REG 0x04 GAIN SELECT
 
-| Bit   | Name           |   Width |   Default | Description                                                                                                               |
-|-------|----------------|---------|-----------|---------------------------------------------------------------------------------------------------------------------------|
-| [2:0] | RF Buffer Gain |       3 |         7 | 0: Disabled 1: -9 dBmsingle-ended 2: - 6 dBmsingle-ended 3: -3 dBmsingle-ended 4: 0 dBmsingle-ended >4: 3 dBmsingle-ended |
+| Bit | Name | Width | Default | Description |
+| - | - | - | - | - |
+| [2:0] | RF Buffer Gain | 3 | 7 | 0: Disabled 1: -9 dBmsingle-ended 2: - 6 dBmsingle-ended 3: -3 dBmsingle-ended 4: 0 dBmsingle-ended >4: 3 dBmsingle-ended |
 
 TABLE XI. REG 0x05 BIASES
 
-| Bit   | Name     |   Width |   Default | Description   |
-|-------|----------|---------|-----------|---------------|
-| [1:0] | Reserved |       2 |         2 | Reserved - 2  |
-| [3:2] | Reserved |       2 |         2 | Reserved - 2  |
-| [5:4] | Reserved |       2 |         3 | Reserved - 3  |
-| [8:6] | Reserved |       3 |         0 | Reserved - 0  |
+| Bit | Name | Width | Default | Description |
+| - | - | - | - | - |
+| [1:0] | Reserved | 2 | 2 | Reserved - 2 |
+| [3:2] | Reserved | 2 | 2 | Reserved - 2 |
+| [5:4] | Reserved | 2 | 3 | Reserved - 3 |
+| [8:6] | Reserved | 3 | 0 | Reserved - 0 |
 
 ## ADH987S
 
@@ -553,16 +553,16 @@ The G32 package and outline dimensions can be found at http://www.analog.com or 
 
 ## ORDERING GUIDE
 
-| Model         | Temperature Range   | Package Description              | Package Option   |
-|---------------|---------------------|----------------------------------|------------------|
-| ADH987R701G32 | -40°C to +85°C      | 32 Lead Glass/Metal Hermetic SMT | G32( FR-32-1)    |
+| Model | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| ADH987R701G32 | -40°C to +85°C | 32 Lead Glass/Metal Hermetic SMT | G32( FR-32-1) |
 
 G32( FR-32-1)
 
-| Revision History   | Revision History                                                                 | Revision History   |
-|--------------------|----------------------------------------------------------------------------------|--------------------|
-| Rev                | Description of Change                                                            | Date               |
-| A                  | Initial Release                                                                  | 7/31/2019          |
-| B                  | Delete ADH987L701G32 and add ADH987R701G32. Remove Table IIA Group E Subgroup 4. | 4/8/2021           |
+| Revision History | Revision History | Revision History |
+| - | - | - |
+| Rev | Description of Change | Date |
+| A | Initial Release | 7/31/2019 |
+| B | Delete ADH987L701G32 and add ADH987R701G32. Remove Table IIA Group E Subgroup 4. | 4/8/2021 |
 
 <!-- image -->

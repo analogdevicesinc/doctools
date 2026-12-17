@@ -72,23 +72,23 @@ The  MAX31875  EV  kit  demonstrates  the  MAX31875 ±2°C-accurate local temper
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX31875EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
 
 ## MAX31875 EV Kit Bill of Materials
 
-| ITEM   | REF_DES   | DNI/DNP   |   QTY | MFG PART #          | MANUFACTURER              | VALUE             | DESCRIPTION                                                                                | COMMENTS   |
-|--------|-----------|-----------|-------|---------------------|---------------------------|-------------------|--------------------------------------------------------------------------------------------|------------|
-| 1      | C1        |           |     1 | C1608X8R1E104K080AA | TDK                       | 0.1UF             | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; TG=-55 DEGC TO +150 DEGC; TC=X8R |            |
-| 2      | J1        |           |     1 | PEC06SAAN           | SULLINS ELECTRONICS CORP. | PEC06SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 6PINS                                  |            |
-| 3      | JU4       |           |     1 | TSW-106-08-S-D-RA   | SAMTEC                    | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS;                                  |            |
-| 4      | U1        |           |     1 | MAX31875            | MAXIM                     | MAX31875          | EVKIT PART-IC; MAX31875; PACKAGE OUTLINE: 21-100151A; PACKAGE CODE: Z40A0+1; WLP4;         |            |
-| 5      | J2        | DNI       |     1 | PEC06SABN           | SULLINS ELECTRONICS CORP. | PEC06SABN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 6PINS; HEAD=0.230IN; TAIL=0.230IN      |            |
-| 6      | PCB       | -         |     1 | MAX31875PMB         | MAXIM                     | PCB               | PCB Board:MAX31875PMB1 EVALUATION KIT                                                      |            |
-| TOTAL  |           |           |     6 |                     |                           |                   |                                                                                            |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | C1 |  | 1 | C1608X8R1E104K080AA | TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; TG=-55 DEGC TO +150 DEGC; TC=X8R |  |
+| 2 | J1 |  | 1 | PEC06SAAN | SULLINS ELECTRONICS CORP. | PEC06SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 6PINS |  |
+| 3 | JU4 |  | 1 | TSW-106-08-S-D-RA | SAMTEC | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS; |  |
+| 4 | U1 |  | 1 | MAX31875 | MAXIM | MAX31875 | EVKIT PART-IC; MAX31875; PACKAGE OUTLINE: 21-100151A; PACKAGE CODE: Z40A0+1; WLP4; |  |
+| 5 | J2 | DNI | 1 | PEC06SABN | SULLINS ELECTRONICS CORP. | PEC06SABN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 6PINS; HEAD=0.230IN; TAIL=0.230IN |  |
+| 6 | PCB | - | 1 | MAX31875PMB | MAXIM | PCB | PCB Board:MAX31875PMB1 EVALUATION KIT |  |
+| TOTAL |  |  | 6 |  |  |  |  |  |
 
 ## Extension Cable
 
@@ -136,9 +136,9 @@ MAX31875 EV Kit-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/17            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

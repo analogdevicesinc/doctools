@@ -13,14 +13,14 @@ The MAX1366 EV kit also supports the MAX1365/ MAX1367/MAX1368.
 
 ## MAX1366 EV Kit
 
-| DESIGNATION                                    |   QTY | DESCRIPTION                                                                            |
-|------------------------------------------------|-------|----------------------------------------------------------------------------------------|
-| C1-C4, C6, C7, C9-C13, C19, C20, C22, C23, C24 |    16 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A104K TDK C1005X5R1A104K |
-| C5, C14-C18, C21                               |     7 | 4.7µF ±20%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A475M                       |
-| C8                                             |     1 | 1.0µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31MR71H105KA TDK C3216X7R1H105K |
-| D0-D4                                          |     5 | Super-red 7-segment common cathode LEDs Lite-On LTS-4301JR                             |
-| FB1                                            |     1 | Ferrite bead (0603) TDK MMZ1608R301A                                                   |
-| J1                                             |     1 | 6-position terminal block Phoenix Contact 1725698 (or equivalent)                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4, C6, C7, C9-C13, C19, C20, C22, C23, C24 | 16 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A104K TDK C1005X5R1A104K |
+| C5, C14-C18, C21 | 7 | 4.7µF ±20%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A475M |
+| C8 | 1 | 1.0µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31MR71H105KA TDK C3216X7R1H105K |
+| D0-D4 | 5 | Super-red 7-segment common cathode LEDs Lite-On LTS-4301JR |
+| FB1 | 1 | Ferrite bead (0603) TDK MMZ1608R301A |
+| J1 | 1 | 6-position terminal block Phoenix Contact 1725698 (or equivalent) |
 
 Windows is a registered trademark of Microsoft Corp. SPI is a trademark of Motorola, Inc.
 
@@ -35,30 +35,30 @@ Features
 
 ## Ordering Information
 
-| PART NUMBER     | TYPE      | INTERFACE                   |
-|-----------------|-----------|-----------------------------|
-| MAX1366EVKIT    | EV kit    | User-supplied SPI interface |
-| MAX1366EVCMAXQU | EV system | CMAXQUSB interface board    |
+| PART NUMBER | TYPE | INTERFACE |
+| - | - | - |
+| MAX1366EVKIT | EV kit | User-supplied SPI interface |
+| MAX1366EVCMAXQU | EV system | CMAXQUSB interface board |
 
 Note: The MAX1366 EV kit software is included with the MAX1366 EV kit, but is designed for use with the complete EV system. The EV system includes both the Maxim CMAXQUSB interface board and the EV kit. If the Windows software will not be used, the EV kit board can be purchased without the Maxim CMAXQUSB board.
 
 ## Component List
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                                   |
-|-------------------|-------|-------------------------------------------------------------------------------|
-| J2                |     1 | 2 x 20 right-angle female receptacle Samtec SSW-120-02-S-D-RA (or equivalent) |
-| JU1               |     0 | Not installed, shorted by PCB trace                                           |
-| JU2               |     1 | 3-way pin header                                                              |
-| JU3-JU7, JU9-JU15 |    12 | 2-pin headers                                                                 |
-| JU8               |     1 | Single-line 3-pin header                                                      |
-| Q1                |     1 | N-channel depletion-mode MOSFET                                               |
-| Q2                |     0 | Not installed, dual n-channel enhancement MOSFET                              |
-| R1                |     1 | 100 Ω ±1% resistor (0402)                                                     |
-| R2, R3            |     2 | 47k Ω ±5%, array of 8 bussed resistors CTS 745C101473JTR                      |
-| R4                |     1 | 24k Ω ±5% resistor (0402)                                                     |
-| R5                |     1 | 51k Ω ±5% resistor (0402)                                                     |
-| R6                |     1 | 100k Ω ±5% resistor (0402)                                                    |
-| R7                |     1 | 510k Ω ±5% resistor (0402)                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J2 | 1 | 2 x 20 right-angle female receptacle Samtec SSW-120-02-S-D-RA (or equivalent) |
+| JU1 | 0 | Not installed, shorted by PCB trace |
+| JU2 | 1 | 3-way pin header |
+| JU3-JU7, JU9-JU15 | 12 | 2-pin headers |
+| JU8 | 1 | Single-line 3-pin header |
+| Q1 | 1 | N-channel depletion-mode MOSFET |
+| Q2 | 0 | Not installed, dual n-channel enhancement MOSFET |
+| R1 | 1 | 100 Ω ±1% resistor (0402) |
+| R2, R3 | 2 | 47k Ω ±5%, array of 8 bussed resistors CTS 745C101473JTR |
+| R4 | 1 | 24k Ω ±5% resistor (0402) |
+| R5 | 1 | 51k Ω ±5% resistor (0402) |
+| R6 | 1 | 100k Ω ±5% resistor (0402) |
+| R7 | 1 | 510k Ω ±5% resistor (0402) |
 
 ## MAX1366 Evaluation Kit/Evaluation System
 
@@ -66,27 +66,27 @@ Note: The MAX1366 EV kit software is included with the MAX1366 EV kit, but is de
 
 ## MAX1366 EV Kit (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|
-| R8            |     1 | 30.9k Ω ±1% resistor (0402)                                           |
-| R9            |     1 | 100k Ω ±1% resistor (0402)                                            |
-| R10           |     0 | Not installed, 51 Ω ±1% resistor (0402)                               |
-| SW1           |     1 | 8-position DIP switch, top-slide surface mount CTS 219-8MST           |
-| SW2           |     1 | 10-position DIP switch, top-slide surface mount CTS 219-10MST         |
-| TP1-TP5       |     0 | Test points, not installed                                            |
-| U1            |     1 | MAX1366ECM (48 TQFP) 4.5-digit single-chip ADC with LED driver        |
-| U2            |     1 | MAX6126A21+ (8 µMAX ® ) High-precision, low-noise reference generator |
-| -             |    14 | Shunts                                                                |
-| -             |     1 | MAX1366 EV kit blank PCB                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R8 | 1 | 30.9k Ω ±1% resistor (0402) |
+| R9 | 1 | 100k Ω ±1% resistor (0402) |
+| R10 | 0 | Not installed, 51 Ω ±1% resistor (0402) |
+| SW1 | 1 | 8-position DIP switch, top-slide surface mount CTS 219-8MST |
+| SW2 | 1 | 10-position DIP switch, top-slide surface mount CTS 219-10MST |
+| TP1-TP5 | 0 | Test points, not installed |
+| U1 | 1 | MAX1366ECM (48 TQFP) 4.5-digit single-chip ADC with LED driver |
+| U2 | 1 | MAX6126A21+ (8 µMAX ® ) High-precision, low-noise reference generator |
+| - | 14 | Shunts |
+| - | 1 | MAX1366 EV kit blank PCB |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc. +Indicates lead-free package.
 
 ## MAX1366 EV System
 
-| PART         |   QTY | DESCRIPTION            |
-|--------------|-------|------------------------|
-| MAX1366EVKIT |     1 | MAX1366 EV kit         |
-| CMAXQUSB     |     1 | Serial-interface board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1366EVKIT | 1 | MAX1366 EV kit |
+| CMAXQUSB | 1 | Serial-interface board |
 
 ## Quick Start
 
@@ -104,20 +104,20 @@ Note: In  the  following  sections,  software-related  items are identified by b
 
 ## MAX1366 EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX1366.EXE             | Application program                        |
-| FTD2XX.INF              | USB device driver file                     |
-| UNINST.INI              | Uninstalls the EV kit software             |
-| TROUBLESHOOTING_USB.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX1366.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| TROUBLESHOOTING_USB.PDF | USB driver installation help file |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| Murata     | 770-436-1300 | www.murata.com        |
-| TDK        | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata | 770-436-1300 | www.murata.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX1366 when contacting these component suppliers.
 
@@ -158,27 +158,27 @@ Caution: Do not turn on the power supply until all connections are completed.
 
 ## Table 1. MAX1366 EV Kit Jumper and Switch Positions
 
-| JUMPER                | PINS                  | DESCRIPTION                                                           |
-|-----------------------|-----------------------|-----------------------------------------------------------------------|
-| JU1                   | 1-2* (shorted by PCB) | V/I converter input follows DAC output                                |
-| JU1                   | Cut open              | V/I converter input follows an external voltage signal (Note 1)       |
-| JU2                   | 1-3*                  | Evaluate MAX1366/MAX1368 microcontroller-interfaced LED drivers       |
-| JU2                   | 1-2                   | Evaluate MAX1365/MAX1367 stand-alone LED drivers, decimal point ON    |
-| JU2                   | 1-4                   | Evaluate MAX1365/MAX1367 stand-alone LED drivers, decimal point OFF   |
-| JU3                   | Open*                 | 4-20mA current output does not flow into the on-board resistor R1     |
-| JU3                   | 1-2                   | 4-20mA current output flows into the on-board 100 Ω resistor (Note 2) |
-| JU4                   | 1-2*                  | DAC_VDD connected to AVDD                                             |
-| JU4                   | Open                  | DAC_VDD connected to an external power supply                         |
-| JU5                   | 1-2*                  | DVDD connected to the CMAXQUSB interface-board power supply           |
-| JU5                   | Open                  | DVDD connected to an external power supply                            |
-| JU6                   | 1-2*                  | AVDD connected to DVDD                                                |
-| JU6                   | Open                  | AVDD connected to an external power supply                            |
-| JU7                   | Open*                 | Evaluate MAX1366/MAX1368 microcontroller-interfaced LED drivers       |
-| JU7                   | 1-2                   | Evaluate MAX1365/MAX1367 stand-alone LED drivers                      |
-| JU8                   | 2-1*                  | 4-20mA current output drives an external load                         |
-| JU8                   | 2-3                   | 4-20mA current output drives the on-board current mirror (Note 3)     |
-| JU9, JU11, JU13, JU15 | 1-2*                  | Use the on-board MAX6126 voltage source as ADC reference              |
-| JU9, JU11, JU13, JU15 | Open                  | Use the internal 2.048V voltage source as ADC reference               |
+| JUMPER | PINS | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* (shorted by PCB) | V/I converter input follows DAC output |
+| JU1 | Cut open | V/I converter input follows an external voltage signal (Note 1) |
+| JU2 | 1-3* | Evaluate MAX1366/MAX1368 microcontroller-interfaced LED drivers |
+| JU2 | 1-2 | Evaluate MAX1365/MAX1367 stand-alone LED drivers, decimal point ON |
+| JU2 | 1-4 | Evaluate MAX1365/MAX1367 stand-alone LED drivers, decimal point OFF |
+| JU3 | Open* | 4-20mA current output does not flow into the on-board resistor R1 |
+| JU3 | 1-2 | 4-20mA current output flows into the on-board 100 Ω resistor (Note 2) |
+| JU4 | 1-2* | DAC_VDD connected to AVDD |
+| JU4 | Open | DAC_VDD connected to an external power supply |
+| JU5 | 1-2* | DVDD connected to the CMAXQUSB interface-board power supply |
+| JU5 | Open | DVDD connected to an external power supply |
+| JU6 | 1-2* | AVDD connected to DVDD |
+| JU6 | Open | AVDD connected to an external power supply |
+| JU7 | Open* | Evaluate MAX1366/MAX1368 microcontroller-interfaced LED drivers |
+| JU7 | 1-2 | Evaluate MAX1365/MAX1367 stand-alone LED drivers |
+| JU8 | 2-1* | 4-20mA current output drives an external load |
+| JU8 | 2-3 | 4-20mA current output drives the on-board current mirror (Note 3) |
+| JU9, JU11, JU13, JU15 | 1-2* | Use the on-board MAX6126 voltage source as ADC reference |
+| JU9, JU11, JU13, JU15 | Open | Use the internal 2.048V voltage source as ADC reference |
 
 <!-- image -->
 
@@ -188,12 +188,12 @@ Caution: Do not turn on the power supply until all connections are completed.
 
 ## Table 1. MAX1366 EV Kit Jumper and Switch Positions (continued)
 
-| JUMPER      | PINS                            | DESCRIPTION                                                                                                                         |
-|-------------|---------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
-| JU10, JU12, | 1-2*                            | Use the on-board MAX6126 voltage source as DAC reference                                                                            |
-| JU14        | Open                            | Use the internal 2.048V voltage source as DAC reference                                                                             |
-| SW1         | Switch 5 ON, other switches OFF | Switches 5, 6, 7, and 8 set the LED current. Default current is set to 20mA (refer to the MAX1366 data sheet for current settings). |
-| SW2         | All switches OFF                | Evaluate MAX1366/MAX1368 microcontroller-interfaced LED drivers (see Table 2 for evaluating other devices)                          |
+| JUMPER | PINS | DESCRIPTION |
+| - | - | - |
+| JU10, JU12, | 1-2* | Use the on-board MAX6126 voltage source as DAC reference |
+| JU14 | Open | Use the internal 2.048V voltage source as DAC reference |
+| SW1 | Switch 5 ON, other switches OFF | Switches 5, 6, 7, and 8 set the LED current. Default current is set to 20mA (refer to the MAX1366 data sheet for current settings). |
+| SW2 | All switches OFF | Evaluate MAX1366/MAX1368 microcontroller-interfaced LED drivers (see Table 2 for evaluating other devices) |
 
 Note 1: The MAX1366/MAX1368 expects a 6.2k Ω (typ) source impedance from the voltage source driving CONV\_IN (normally driven by the on-chip DAC).
 
@@ -341,28 +341,28 @@ LED power supply should be connected on VLED and LEDG pads (see the IC data shee
 
 ## Table 2. DIP Switch SW2 Settings for Evaluating MAX1365/MAX1367
 
-|   SW2 POSITION | FUNCTION   | DESCRIPTION                                             |
-|----------------|------------|---------------------------------------------------------|
-|              1 | EN_BPM     | OFF (V/I converter bipolar mode enabled)                |
-|              1 | EN_BPM     | ON (V/I converter bipolar mode disabled)                |
-|              2 | EN_I       | OFF (V/I converter 4mA offset enabled)                  |
-|              2 | EN_I       | ON (V/I converter 4mA offset disabled)                  |
-|              3 | REFSELE    | OFF (DAC uses internal reference)                       |
-|              3 | REFSELE    | ON (DAC uses external reference)                        |
-|              4 | INTREF     | OFF (ADC uses internal reference)                       |
-|              4 | INTREF     | ON (ADC uses external reference)                        |
-|              5 | RANGE      | OFF (ADC input voltage range is ±2V)                    |
-|              5 | RANGE      | ON (ADC input voltage range is ±200mV)                  |
-|              6 | PEAK       | OFF (display the ADC peak value on the LED)             |
-|              6 | PEAK       | ON (PEAK function disabled)                             |
-|              7 | HOLD       | OFF (Hold the current ADC value on the LED)             |
-|              7 | HOLD       | ON (HOLD function disabled)                             |
-|              8 | DPSET2     | OFF (see IC data sheet for decimal point control table) |
-|              8 | DPSET2     | ON (see IC data sheet for decimal point control table)  |
-|              9 | DPSET1     | OFF (see IC data sheet for decimal point control table) |
-|              9 | DPSET1     | ON (see IC data sheet for decimal point control table)  |
-|             10 | LED_EN     | OFF (LED enabled)                                       |
-|             10 | LED_EN     | ON (LED disabled)                                       |
+| SW2 POSITION | FUNCTION | DESCRIPTION |
+| - | - | - |
+| 1 | EN_BPM | OFF (V/I converter bipolar mode enabled) |
+| 1 | EN_BPM | ON (V/I converter bipolar mode disabled) |
+| 2 | EN_I | OFF (V/I converter 4mA offset enabled) |
+| 2 | EN_I | ON (V/I converter 4mA offset disabled) |
+| 3 | REFSELE | OFF (DAC uses internal reference) |
+| 3 | REFSELE | ON (DAC uses external reference) |
+| 4 | INTREF | OFF (ADC uses internal reference) |
+| 4 | INTREF | ON (ADC uses external reference) |
+| 5 | RANGE | OFF (ADC input voltage range is ±2V) |
+| 5 | RANGE | ON (ADC input voltage range is ±200mV) |
+| 6 | PEAK | OFF (display the ADC peak value on the LED) |
+| 6 | PEAK | ON (PEAK function disabled) |
+| 7 | HOLD | OFF (Hold the current ADC value on the LED) |
+| 7 | HOLD | ON (HOLD function disabled) |
+| 8 | DPSET2 | OFF (see IC data sheet for decimal point control table) |
+| 8 | DPSET2 | ON (see IC data sheet for decimal point control table) |
+| 9 | DPSET1 | OFF (see IC data sheet for decimal point control table) |
+| 9 | DPSET1 | ON (see IC data sheet for decimal point control table) |
+| 10 | LED_EN | OFF (LED enabled) |
+| 10 | LED_EN | ON (LED disabled) |
 
 <!-- image -->
 

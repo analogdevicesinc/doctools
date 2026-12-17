@@ -62,12 +62,12 @@ Connect the J4 jumper to 1-2 to monitor the motor current during operation when 
 
 ## Table 1. Jumper Descriptions
 
-| JUMPER   | SHUNT POSITON   | DESCRIPTION                                                 |
-|----------|-----------------|-------------------------------------------------------------|
-| J1       | Open*           | COM is connected to ground through a 100mΩ resistor.        |
-| J1       | Closed          | COM is connected to ground.                                 |
-| J4       | 1-2*            | SNS is connected to COM.                                    |
-| J4       | 2-3             | SNS is connected to ground. Current regulation is disabled. |
+| JUMPER | SHUNT POSITON | DESCRIPTION |
+| - | - | - |
+| J1 | Open* | COM is connected to ground through a 100mΩ resistor. |
+| J1 | Closed | COM is connected to ground. |
+| J4 | 1-2* | SNS is connected to COM. |
+| J4 | 2-3 | SNS is connected to ground. Current regulation is disabled. |
 
 ## Evaluates: MAX14870, MAX14872
 
@@ -83,8 +83,8 @@ NOTE: To ensure that LED1 turns on during a short-circuit event, use a power sup
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14870EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -93,25 +93,25 @@ NOTE: To ensure that LED1 turns on during a short-circuit event, use a power sup
 
 ## MAX14870 EV Kit Bill of Materials
 
-| ITEM                 | REF_DES DNI/DNP   | QTY MFG                                                                                                 | MANUFACTURER                          | VALUE                                                                          | DESCRIPTION                                                                                                              |
-|----------------------|-------------------|---------------------------------------------------------------------------------------------------------|---------------------------------------|--------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|
-| 1 C1,                | C2 -              | PART # 2 GRM21BR71H105KA12 ; CL21B105KBFNNN; C2012X7R1H105K085A C; UMK212B7105KG; CGA4J3X7R1H105K125 AB | MURATA; SAMSUNG ELECTRONICS; TDK;TAIY | 1UF                                                                            | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                 |
-| 2 J1                 | -                 | 1 PCC02SAAN                                                                                             | SULLINS                               | PCC02SAAN                                                                      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC                                 |
-| 3 J2                 | -                 | 1 TSW-106-08-S-S-RA                                                                                     | SAMTEC                                | TSW-106-08-S-S-RA                                                              | CONNECTOR; MALE; THROUGH HOLE; 0.025 INCH SQUARE POST HEADER; RIGHT ANGLE; 6PINS                                         |
-| 4 J3                 | -                 | 1 1935161                                                                                               | PHOENIX CONTACT                       | 1935161 CONNECTOR; FEMALE; THROUGH HOLE; GREEN TERMINAL BLOCK; STRAIGHT; 2PINS | 1935161 CONNECTOR; FEMALE; THROUGH HOLE; GREEN TERMINAL BLOCK; STRAIGHT; 2PINS                                           |
-| 5 J4                 | -                 | 1 PCC03SAAN                                                                                             | SULLINS                               | PCC03SAAN                                                                      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC                                 |
-| 6 LED1               | -                 | 1 597-3111-407F                                                                                         | DIALIGHT                              | 597-3111-407F                                                                  | DIODE; LED; SMT LED; RED; SMT (1206); PIV=4V; IF=0.03A                                                                   |
-| 7 MH1-MH4            | -                 | 4 9032 KEYSTONE                                                                                         | 4 9032 KEYSTONE                       | 9032 MACHINE FABRICATED; ROUND-THRU HOLE SPACER;NO THREAD; M3.5; 5/8IN; NYLON  | 9032 MACHINE FABRICATED; ROUND-THRU HOLE SPACER;NO THREAD; M3.5; 5/8IN; NYLON                                            |
-| 8 R1                 | -                 | 1 CRCW0402270RFK                                                                                        | VISHAY DALE                           | 270 RESISTOR; 0402; 270 OHM; 1%; 100PPM; 0.0625W; THICK FILM                   | 270 RESISTOR; 0402; 270 OHM; 1%; 100PPM; 0.0625W; THICK FILM                                                             |
-| 9 R2                 | -                 | 1 CRA2512-FZ-R100ELF                                                                                    | BOURNS                                | 0.1 RESISTOR; 2512; 0.1 OHM; 1%; 75PPM; 3W; METAL FILM                         | 0.1 RESISTOR; 2512; 0.1 OHM; 1%; 75PPM; 3W; METAL FILM                                                                   |
-| 10 R3                | -                 | 1 CRCW040210K0FK; RC0402FR-0710KL                                                                       | VISHAY DALE; YAGEO PHICOMP            | 10K                                                                            | RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM                                                                     |
-| 11 R5, R6            | -                 | 2 CRCW06031K00FK; ERJ-3EKF1001                                                                          | VISHAY DALE; PANASONIC                | 1K                                                                             | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM                                                                        |
-| 12 TP1-TP6, TP9-TP12 | -                 | 10                                                                                                      | 5014 KEYSTONE                         | N/A                                                                            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| 13 TP8               | -                 | 1                                                                                                       | 5010 KEYSTONE                         | N/A                                                                            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                    |
-| 14 U1                | -                 | 1 MAX14870ETC+                                                                                          | MAXIM                                 | MAX14870ETC+                                                                   | IC; DRV; FULL-BRIDGE DC MOTOR DRIVER; TDFN12-EP 3X3                                                                      |
-| 15 PCB               | -                 | 1 MAX14870                                                                                              | MAXIM                                 | PCB                                                                            | PCB:MAX14870                                                                                                             |
-| 16 D1, D2            | DNP               | 0 MURA205T3G                                                                                            | ONSEMICONDUCTOR                       | MURA205T3G                                                                     | DIODE; RECT; SMA (DO-214AC); PIV=50V; IF=2A                                                                              |
-| TOTAL                |                   | 29                                                                                                      |                                       |                                                                                |                                                                                                                          |
+| ITEM | REF_DES DNI/DNP | QTY MFG | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - |
+| 1 C1, | C2 - | PART # 2 GRM21BR71H105KA12 ; CL21B105KBFNNN; C2012X7R1H105K085A C; UMK212B7105KG; CGA4J3X7R1H105K125 AB | MURATA; SAMSUNG ELECTRONICS; TDK;TAIY | 1UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 2 J1 | - | 1 PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC |
+| 3 J2 | - | 1 TSW-106-08-S-S-RA | SAMTEC | TSW-106-08-S-S-RA | CONNECTOR; MALE; THROUGH HOLE; 0.025 INCH SQUARE POST HEADER; RIGHT ANGLE; 6PINS |
+| 4 J3 | - | 1 1935161 | PHOENIX CONTACT | 1935161 CONNECTOR; FEMALE; THROUGH HOLE; GREEN TERMINAL BLOCK; STRAIGHT; 2PINS | 1935161 CONNECTOR; FEMALE; THROUGH HOLE; GREEN TERMINAL BLOCK; STRAIGHT; 2PINS |
+| 5 J4 | - | 1 PCC03SAAN | SULLINS | PCC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC |
+| 6 LED1 | - | 1 597-3111-407F | DIALIGHT | 597-3111-407F | DIODE; LED; SMT LED; RED; SMT (1206); PIV=4V; IF=0.03A |
+| 7 MH1-MH4 | - | 4 9032 KEYSTONE | 4 9032 KEYSTONE | 9032 MACHINE FABRICATED; ROUND-THRU HOLE SPACER;NO THREAD; M3.5; 5/8IN; NYLON | 9032 MACHINE FABRICATED; ROUND-THRU HOLE SPACER;NO THREAD; M3.5; 5/8IN; NYLON |
+| 8 R1 | - | 1 CRCW0402270RFK | VISHAY DALE | 270 RESISTOR; 0402; 270 OHM; 1%; 100PPM; 0.0625W; THICK FILM | 270 RESISTOR; 0402; 270 OHM; 1%; 100PPM; 0.0625W; THICK FILM |
+| 9 R2 | - | 1 CRA2512-FZ-R100ELF | BOURNS | 0.1 RESISTOR; 2512; 0.1 OHM; 1%; 75PPM; 3W; METAL FILM | 0.1 RESISTOR; 2512; 0.1 OHM; 1%; 75PPM; 3W; METAL FILM |
+| 10 R3 | - | 1 CRCW040210K0FK; RC0402FR-0710KL | VISHAY DALE; YAGEO PHICOMP | 10K | RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM |
+| 11 R5, R6 | - | 2 CRCW06031K00FK; ERJ-3EKF1001 | VISHAY DALE; PANASONIC | 1K | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM |
+| 12 TP1-TP6, TP9-TP12 | - | 10 | 5014 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 13 TP8 | - | 1 | 5010 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| 14 U1 | - | 1 MAX14870ETC+ | MAXIM | MAX14870ETC+ | IC; DRV; FULL-BRIDGE DC MOTOR DRIVER; TDFN12-EP 3X3 |
+| 15 PCB | - | 1 MAX14870 | MAXIM | PCB | PCB:MAX14870 |
+| 16 D1, D2 | DNP | 0 MURA205T3G | ONSEMICONDUCTOR | MURA205T3G | DIODE; RECT; SMA (DO-214AC); PIV=50V; IF=2A |
+| TOTAL |  | 29 |  |  |  |
 
 ## MAX14870 EV Kit Schematic
 
@@ -439,11 +439,11 @@ MAX14870 EV Kit PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                       | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 6/15            | Initial release                                                                                                                   | -               |
-|                 1 | 9/19            | Updated all sections                                                                                                              | 1-7             |
-|                 2 | 10/19           | Updated the Quick Start section and added the Current Regulation, Current Sensing, and High-Voltage Transient Protection sections | 1-2             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/15 | Initial release | - |
+| 1 | 9/19 | Updated all sections | 1-7 |
+| 2 | 10/19 | Updated the Quick Start section and added the Current Regulation, Current Sensing, and High-Voltage Transient Protection sections | 1-2 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

@@ -37,20 +37,20 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                   |
-|---------------|-------|---------------------------------------------------------------|
-| JP1           |     1 | 4-pin (2 x 2) straight male header                            |
-| R1-R4         |     4 | 150 I Q 5% resistors (0603)                                   |
-| U1            |     1 | 3.0V to 5.5V RS-232 transceiver (16 TSSOP) Maxim MAX3232EEUE+ |
-| -             |     2 | Shorting jumper                                               |
-| -             |     1 | PCB: EPCB3232PM1                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JP1 | 1 | 4-pin (2 x 2) straight male header |
+| R1-R4 | 4 | 150 I Q 5% resistors (0603) |
+| U1 | 1 | 3.0V to 5.5V RS-232 transceiver (16 TSSOP) Maxim MAX3232EEUE+ |
+| - | 2 | Shorting jumper |
+| - | 1 | PCB: EPCB3232PM1 |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX3232PMB1 when contacting these component suppliers.
 
@@ -72,39 +72,39 @@ This  jumper  port  allows  CTS  and  RTS  to  be  passed through,  looped  back
 
 ## Table 1. Connector J1 (UART Communication)
 
-|   PIN | SIGNAL   | DESCRIPTION                                                                                                            |
-|-------|----------|------------------------------------------------------------------------------------------------------------------------|
-|     1 | CTS-H    | Clear to send. This pin carries the clear- to-send signal from the connected DTE to the Pmod system.                   |
-|     2 | TXD-H    | Host transmit. This pin carries the transmit data from the Pmod system UART transmitter to a connected DTE receiver.   |
-|     3 | RXD-H    | Host receive. This pin carries the receive data from the connected DTE transmitter to the Pmod system's UART receiver. |
-|     4 | RTS-H    | Ready to send. This pin carries the ready to send signal from the Pmod system to a connected DTE.                      |
-|     5 | GND      | Ground                                                                                                                 |
-|     6 | VCC      | Power supply                                                                                                           |
+| PIN | SIGNAL | DESCRIPTION |
+| - | - | - |
+| 1 | CTS-H | Clear to send. This pin carries the clear- to-send signal from the connected DTE to the Pmod system. |
+| 2 | TXD-H | Host transmit. This pin carries the transmit data from the Pmod system UART transmitter to a connected DTE receiver. |
+| 3 | RXD-H | Host receive. This pin carries the receive data from the connected DTE transmitter to the Pmod system's UART receiver. |
+| 4 | RTS-H | Ready to send. This pin carries the ready to send signal from the Pmod system to a connected DTE. |
+| 5 | GND | Ground |
+| 6 | VCC | Power supply |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                |
-|---------------|-------|----------------------------------------------------------------------------|
-| C1            |     1 | 2.2 F F Q 10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A225K/0.80    |
-| C2-C6         |     5 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104KA01D |
-| J1            |     1 | 6-pin right-angle male header                                              |
-| J2            |     1 | Right-angle DB9 female connector                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 2.2 F F Q 10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A225K/0.80 |
+| C2-C6 | 5 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104KA01D |
+| J1 | 1 | 6-pin right-angle male header |
+| J2 | 1 | Right-angle DB9 female connector |
 
 ## MAX3232PMB1 Peripheral Module
 
 ## Table 2. Connector J2 (Female DB9)
 
-|   PIN | SIGNAL   | DESCRIPTION                                                    |
-|-------|----------|----------------------------------------------------------------|
-|     1 | DCD      | Carrier detect. Carrier detect is shorted to pins 1, 4, and 6. |
-|     2 | TXD      | RS-232 transmit from Pmod system to the DTE                    |
-|     3 | RXD      | RS-232 receive from the DTE to the Pmod system                 |
-|     4 | DTR      | Data terminal ready. Shorted to pins 1, 4, and 6.              |
-|     5 | GND      | RS-232 signal and shield ground                                |
-|     6 | DSR      | Data set ready. Shorted to pins 1, 4, and 6.                   |
-|     7 | CTS      | Clear to send. CTS from DTE to the Pmod system.                |
-|     8 | RTS      | Ready to send. RTS from Pmod system to the DTE.                |
-|     9 | RI       | Ring indicator. Not connected.                                 |
+| PIN | SIGNAL | DESCRIPTION |
+| - | - | - |
+| 1 | DCD | Carrier detect. Carrier detect is shorted to pins 1, 4, and 6. |
+| 2 | TXD | RS-232 transmit from Pmod system to the DTE |
+| 3 | RXD | RS-232 receive from the DTE to the Pmod system |
+| 4 | DTR | Data terminal ready. Shorted to pins 1, 4, and 6. |
+| 5 | GND | RS-232 signal and shield ground |
+| 6 | DSR | Data set ready. Shorted to pins 1, 4, and 6. |
+| 7 | CTS | Clear to send. CTS from DTE to the Pmod system. |
+| 8 | RTS | Ready to send. RTS from Pmod system to the DTE. |
+| 9 | RI | Ring indicator. Not connected. |
 
 <!-- image -->
 
@@ -174,8 +174,8 @@ Figure 7. MAX3232PMB1 Peripheral Module Component Placement Guide-Solder Side
 
 ## Ordering Information
 
-| PART         | TYPE              |
-|--------------|-------------------|
+| PART | TYPE |
+| - | - |
 | MAX3232PMB1# | Peripheral Module |
 
 # Denotes RoHS compliant.
@@ -184,9 +184,9 @@ Figure 7. MAX3232PMB1 Peripheral Module Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/12 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

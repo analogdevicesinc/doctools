@@ -7,25 +7,25 @@ The MAX1522 and MAX1524 feature soft-start and faultdetect. The EV kit allows th
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
-| Fairchild   | 408-822-2000 | 408-822-2102 |
-| Murata      | 814-237-1431 | 814-238-0490 |
-| Nihon USA   | 661-867-2555 | 661-867-2698 |
-| Sanyo       | 619-661-6835 | 619-661-1055 |
-| Sumida      | 847-956-0666 | 847-956-0702 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Fairchild | 408-822-2000 | 408-822-2102 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| Nihon USA | 661-867-2555 | 661-867-2698 |
+| Sanyo | 619-661-6835 | 619-661-1055 |
+| Sumida | 847-956-0666 | 847-956-0702 |
 | Taiyo Yuden | 408-573-4150 | 408-573-4159 |
-| TDK         | 847-803-6100 | 847-803-6296 |
-| Toshiba     | 949-455-2000 | 949-859-3963 |
+| TDK | 847-803-6100 | 847-803-6296 |
+| Toshiba | 949-455-2000 | 949-859-3963 |
 
 Note: Please indicate that you are using the MAX1522, MAX1523, or MAX1524 when contacting these component suppliers.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                              |
-|---------------|-------|------------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 100pF, 50V COG ceramic capacitors (0603) TDK C1608COG1H101JT or Murata GRM39COG101J050AD |
-| C3            |     1 | 47pF, 50V COG ceramic capacitor (0603) TDK C1608COG1H470JT                               |
-| C4            |     1 | 330pF, 50V COG ceramic capacitor (0603) TDK C1608X7R1H331KT or Murata GRM39COG331J050AD  |
-| C5            |     1 | 1µF, 16V X7R ceramic capacitor (1206) Taiyo Yuden EMK316BJ105KF or TDK C3216X7R1C105KT   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 100pF, 50V COG ceramic capacitors (0603) TDK C1608COG1H101JT or Murata GRM39COG101J050AD |
+| C3 | 1 | 47pF, 50V COG ceramic capacitor (0603) TDK C1608COG1H470JT |
+| C4 | 1 | 330pF, 50V COG ceramic capacitor (0603) TDK C1608X7R1H331KT or Murata GRM39COG331J050AD |
+| C5 | 1 | 1µF, 16V X7R ceramic capacitor (1206) Taiyo Yuden EMK316BJ105KF or TDK C3216X7R1C105KT |
 
 ## MAXIM
 
@@ -46,22 +46,22 @@ Note: Please indicate that you are using the MAX1522, MAX1523, or MAX1524 when c
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX1522EVKIT | 0°C to +70°C  | 6 SOT23      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1522EVKIT | 0°C to +70°C | 6 SOT23 |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------|
-| C6, C7        |     2 | 10µF, 6.3V X5R ceramic capacitors (1206) TDK C3216X5R0J106KT or Taiyo Yuden JMK316BJ106KL |
-| C8            |     1 | 47µF ±20%, 20V aluminum electrolytic capacitor Sanyo 25CV47AX                             |
-| C9            |     1 | 33µF, 10V Poscap capacitor (C) Sanyo 10TPA33M                                             |
-| R1            |     1 | 301k Ω ±1% resistor (0805)                                                                |
-| R2, R4        |     2 | 100k Ω ±1% resistors (0805)                                                               |
-| R3            |     1 | 866k Ω ±1% resistor (0805)                                                                |
-| R5            |     1 | 10 Ω ±5% resistor (0805)                                                                  |
-| N1, N2        |     2 | 30V, 5.2A N-channel MOSFET Fairchild FDC633N (6-pin SuperSOT)                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C6, C7 | 2 | 10µF, 6.3V X5R ceramic capacitors (1206) TDK C3216X5R0J106KT or Taiyo Yuden JMK316BJ106KL |
+| C8 | 1 | 47µF ±20%, 20V aluminum electrolytic capacitor Sanyo 25CV47AX |
+| C9 | 1 | 33µF, 10V Poscap capacitor (C) Sanyo 10TPA33M |
+| R1 | 1 | 301k Ω ±1% resistor (0805) |
+| R2, R4 | 2 | 100k Ω ±1% resistors (0805) |
+| R3 | 1 | 866k Ω ±1% resistor (0805) |
+| R5 | 1 | 10 Ω ±5% resistor (0805) |
+| N1, N2 | 2 | 30V, 5.2A N-channel MOSFET Fairchild FDC633N (6-pin SuperSOT) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -77,19 +77,19 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| D1            |     1 | 2.2A, 30V Schottky diode (SMD) Nihon EC31QS03L                  |
-| D2            |     1 | 1A, 30V Schottky diode (SOT123) Toshiba CRS02 or Nihon EP10QY03 |
-| L1            |     1 | 3.3µH, 1.44A inductor Sumida CR43-3R3                           |
-| L2            |     1 | 33µH, 0.88A Inductor Sumida CDR74B-330                          |
-| U1            |     1 | MAX1524EUT (6-pin SOT23) (Top mark - AAOZ)                      |
-| U2            |     1 | MAX1522EUT (6-pin SOT23) (Top mark - AAOX)                      |
-| JU1-JU4       |     4 | 3-pin headers                                                   |
-| None          |     4 | Shunts (JU1-JU4)                                                |
-| None          |     1 | MAX1522 PC board                                                |
-| None          |     1 | MAX1522 data sheet                                              |
-| None          |     1 | MAX1522 EV kit data sheet                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | 2.2A, 30V Schottky diode (SMD) Nihon EC31QS03L |
+| D2 | 1 | 1A, 30V Schottky diode (SOT123) Toshiba CRS02 or Nihon EP10QY03 |
+| L1 | 1 | 3.3µH, 1.44A inductor Sumida CR43-3R3 |
+| L2 | 1 | 33µH, 0.88A Inductor Sumida CDR74B-330 |
+| U1 | 1 | MAX1524EUT (6-pin SOT23) (Top mark - AAOZ) |
+| U2 | 1 | MAX1522EUT (6-pin SOT23) (Top mark - AAOX) |
+| JU1-JU4 | 4 | 3-pin headers |
+| None | 4 | Shunts (JU1-JU4) |
+| None | 1 | MAX1522 PC board |
+| None | 1 | MAX1522 data sheet |
+| None | 1 | MAX1522 EV kit data sheet |
 
 ## Quick Start
 
@@ -135,12 +135,12 @@ The MAX1522 EV kit features 3-pin jumpers (JU2 and JU4) to shut down or power up
 
 Table 1. Jumper JU2 and JU4 Functions
 
-| SHUNT LOCATION   | JUMPER   | SHDN PIN         | FUNCTION         |
-|------------------|----------|------------------|------------------|
-| 1 and 2          | JU2      | Connected to VIN | MAX1524 Enable   |
-| 1 and 2          | JU4      | Connected to VIN | MAX1522* Enable  |
-| 2 and 3          | JU2      | Connected to GND | MAX1524 Disable  |
-| 2 and 3          | JU4      | Connected to GND | MAX1522* Disable |
+| SHUNT LOCATION | JUMPER | SHDN PIN | FUNCTION |
+| - | - | - | - |
+| 1 and 2 | JU2 | Connected to VIN | MAX1524 Enable |
+| 1 and 2 | JU4 | Connected to VIN | MAX1522* Enable |
+| 2 and 3 | JU2 | Connected to GND | MAX1524 Disable |
+| 2 and 3 | JU4 | Connected to GND | MAX1522* Disable |
 
 ## Setting the On-Time
 
@@ -152,10 +152,10 @@ On the right circuit (NON-BOOTSTRAPPED) of the MAX1522EVKIT, the inductor and th
 
 Table 2. Jumper JU1 and JU3 Functions
 
-| SHUNT LOCATION   | SET PIN            | FUNCTION      |
-|------------------|--------------------|---------------|
-| 1 and 2          | C onnected to V CC | 3.0µs On-Time |
-| 2 and 3          | Connected to GND   | 0.5µs On-Time |
+| SHUNT LOCATION | SET PIN | FUNCTION |
+| - | - | - |
+| 1 and 2 | C onnected to V CC | 3.0µs On-Time |
+| 2 and 3 | Connected to GND | 0.5µs On-Time |
 
 ## Evaluating Other Output Voltages
 

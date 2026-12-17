@@ -7,22 +7,22 @@ The MAX1973/MAX1974 evaluation kit (EV kit) is a fully assembled and tested circ
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | WEBSITE         |
-|-------------|--------------|-----------------|
-| Murata      | 770-436-1300 | www.murata.com  |
-| Sumida      | 847-956-0666 | www.sumida.com  |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata | 770-436-1300 | www.murata.com |
+| Sumida | 847-956-0666 | www.sumida.com |
 | Taiyo Yuden | 408-573-4150 | www.t-yuden.com |
 
 Note: Please indicate that you are using the MAX1973/MAX1974 when contacting these component suppliers.
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                       |
-|----------------|-------|-------------------------------------------------------------------|
-| C1, C3, C5, C7 |     4 | 4.7µF ± 10%, 6.3V X5R capacitors (0805) Taiyo Yuden JMK212BJ475KG |
-| C2             |     1 | 560pF ± 5%, 50V (0603) capacitor Murata GRM39COG561J50            |
-| C4, C8         |     2 | 0.1µF ± 10%, 16V X7R capacitors (0603) Taiyo Yuden EMK107BJ104KA  |
-| C6             |     1 | 330pF ± 5%, 50V (0603) capacitor Murata GRM39COG331J50            |
-| JU1-JU5        |     5 | 3-pin headers                                                     |
-| -              |     5 | Shunts                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C5, C7 | 4 | 4.7µF ± 10%, 6.3V X5R capacitors (0805) Taiyo Yuden JMK212BJ475KG |
+| C2 | 1 | 560pF ± 5%, 50V (0603) capacitor Murata GRM39COG561J50 |
+| C4, C8 | 2 | 0.1µF ± 10%, 16V X7R capacitors (0603) Taiyo Yuden EMK107BJ104KA |
+| C6 | 1 | 330pF ± 5%, 50V (0603) capacitor Murata GRM39COG331J50 |
+| JU1-JU5 | 5 | 3-pin headers |
+| - | 5 | Shunts |
 
 - ♦ Tiny 0.19in 2  Circuit Footprint
 - ♦ Ultra-Low 1.8mm Circuit Height
@@ -40,24 +40,24 @@ Note: Please indicate that you are using the MAX1973/MAX1974 when contacting the
 
 ## Ordering Information
 
-| PART         | TEMP RANGE         | IC PACKAGE   |
-|--------------|--------------------|--------------|
-| MAX1973EVKIT | -40 ° C to +85 ° C | 10 µMAX      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1973EVKIT | -40 ° C to +85 ° C | 10 µMAX |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                               |
-|---------------|-------|-------------------------------------------|
-| L1, L2        |     2 | 3.3µH, 1.1A inductors Sumida CDRH3D16-3R3 |
-| R1            |     1 | 43k Ω ± 5% resistor (0603)                |
-| R2, R4        |     0 | Not installed, PC board short (0603)      |
-| R3, R5        |     0 | Not installed (0603)                      |
-| R6            |     1 | 43k Ω ± 5% resistor (0603)                |
-| R7            |     1 | 100k Ω ± 5% resistor (0603)               |
-| U1            |     1 | MAX1973EUB, 10-pin µMAX                   |
-| U2            |     1 | MAX1974EUB, 10-pin µMAX                   |
-| None          |     1 | MAX1973 EV kit PC board                   |
-| None          |     1 | MAX1973 EV kit data sheet                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1, L2 | 2 | 3.3µH, 1.1A inductors Sumida CDRH3D16-3R3 |
+| R1 | 1 | 43k Ω ± 5% resistor (0603) |
+| R2, R4 | 0 | Not installed, PC board short (0603) |
+| R3, R5 | 0 | Not installed (0603) |
+| R6 | 1 | 43k Ω ± 5% resistor (0603) |
+| R7 | 1 | 100k Ω ± 5% resistor (0603) |
+| U1 | 1 | MAX1973EUB, 10-pin µMAX |
+| U2 | 1 | MAX1974EUB, 10-pin µMAX |
+| None | 1 | MAX1973 EV kit PC board |
+| None | 1 | MAX1973 EV kit data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -103,10 +103,10 @@ The MAX1973 circuit is configured for preset output voltages, selected with jump
 
 ## Table 1. JU1 Functions
 
-| SHUNT LOCATION   | FBSEL PIN   |   OUT1 (V) |
-|------------------|-------------|------------|
-| 1-2              | IN1         |        2.5 |
-| 2-3              | GND1        |        1.8 |
+| SHUNT LOCATION | FBSEL PIN | OUT1 (V) |
+| - | - | - |
+| 1-2 | IN1 | 2.5 |
+| 2-3 | GND1 | 1.8 |
 
 ## Adjustable Output Voltage (MAX1973)
 
@@ -128,12 +128,12 @@ Voltage margining and shutdown are selected using jumpers JU2 and JU3 (see Table
 
 ## Table 2. JU2 and JU3 Functions
 
-| JU2   | JU3   | CTL1 PIN   | CTL2 PIN   | OUT1     |
-|-------|-------|------------|------------|----------|
-| 1-2   | 1-2   | IN1        | IN1        | Nominal  |
-| 2-3   | 1-2   | GND1       | IN1        | +4%      |
-| 1-2   | 2-3   | IN1        | GND1       | -4%      |
-| 2-3   | 2-3   | GND1       | GND1       | Shutdown |
+| JU2 | JU3 | CTL1 PIN | CTL2 PIN | OUT1 |
+| - | - | - | - | - |
+| 1-2 | 1-2 | IN1 | IN1 | Nominal |
+| 2-3 | 1-2 | GND1 | IN1 | +4% |
+| 1-2 | 2-3 | IN1 | GND1 | -4% |
+| 2-3 | 2-3 | GND1 | GND1 | Shutdown |
 
 ## MAX1974 Circuit
 
@@ -143,10 +143,10 @@ The MAX1974 circuit is configured for preset output voltages, selected with jump
 
 ## Table 3. JU4 Functions
 
-| SHUNT LOCATION   | FBSEL PIN   |   OUT2 (V) |
-|------------------|-------------|------------|
-| 1-2              | IN2         |        1.5 |
-| 2-3              | GND2        |          1 |
+| SHUNT LOCATION | FBSEL PIN | OUT2 (V) |
+| - | - | - |
+| 1-2 | IN2 | 1.5 |
+| 2-3 | GND2 | 1 |
 
 ## Adjustable Output Voltage (MAX1974)
 
@@ -168,10 +168,10 @@ The output voltage of the MAX1974 circuit can also be adjusted from 0.75V to VIN
 
 ## Table 4. JU5 Functions
 
-| SHUNT LOCATION   | EN PIN   | OUT2     |
-|------------------|----------|----------|
-| 1-2              | IN2      | Active   |
-| 2-3              | GND2     | Shutdown |
+| SHUNT LOCATION | EN PIN | OUT2 |
+| - | - | - |
+| 1-2 | IN2 | Active |
+| 2-3 | GND2 | Shutdown |
 
 ## Shutdown (MAX1974)
 

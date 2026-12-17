@@ -5,16 +5,16 @@
 
 The MAX2700/MAX2701 evaluation kits (EV kits) simplify  evaluation  of  the  MAX2700/MAX2701 direct downconverter receivers. These kits allow evaluation of the devices' low-noise amplifier (LNA), I/Q demodulator, and variable gain amplifiers (VGAs). Figure 1 shows the MAX2700/MAX2701 EV kits schematic. The EV kits provide 50 Ω SMA connectors for all RF input and output signals, and BNC connectors for all baseband input and output signals.
 
-| DESIGNATION                                                    |   QTY | DESCRIPTION                                                  |
-|----------------------------------------------------------------|-------|--------------------------------------------------------------|
-| C1, C17, C18, C19, C21, C22, C23, C30, C31, C32, C36, C37, C38 |    13 | 0.1µF 10% ceramic capacitors (0603) Murata GRM39X7R104K016A  |
-| C2, C10, C11, C25, C43, C46                                    |     6 | 68pF 5% ceramic capacitors (0402) Murata GRM36COG680J050A    |
-| C3, C6, C7, C45                                                |     4 | 1000pF 10% ceramic capacitors (0402) Murata GRM36X7R102K050A |
-| C4, C50                                                        |     2 | 2.0pF ± 0.1pF ceramic capacitors Murata GRM36COG020B050A     |
-| C5                                                             |     1 | 0 Ω resistor (0603)                                          |
-| C8, C14, C33                                                   |     3 | 100pF 5% ceramic capacitors (0402) Murata GRM36COG101J050A   |
-| C9, C16, C34                                                   |     3 | 0.01µF 10% ceramic capacitors (0402) Murata GRM36X7R103K016A |
-| C12, C26, C27, C40                                             |     4 | 22pF 5% ceramic capacitors (0402) Murata GRM36COG220J050A    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C17, C18, C19, C21, C22, C23, C30, C31, C32, C36, C37, C38 | 13 | 0.1µF 10% ceramic capacitors (0603) Murata GRM39X7R104K016A |
+| C2, C10, C11, C25, C43, C46 | 6 | 68pF 5% ceramic capacitors (0402) Murata GRM36COG680J050A |
+| C3, C6, C7, C45 | 4 | 1000pF 10% ceramic capacitors (0402) Murata GRM36X7R102K050A |
+| C4, C50 | 2 | 2.0pF ± 0.1pF ceramic capacitors Murata GRM36COG020B050A |
+| C5 | 1 | 0 Ω resistor (0603) |
+| C8, C14, C33 | 3 | 100pF 5% ceramic capacitors (0402) Murata GRM36COG101J050A |
+| C9, C16, C34 | 3 | 0.01µF 10% ceramic capacitors (0402) Murata GRM36X7R103K016A |
+| C12, C26, C27, C40 | 4 | 22pF 5% ceramic capacitors (0402) Murata GRM36COG220J050A |
 
 ## Features
 
@@ -28,25 +28,25 @@ The MAX2700/MAX2701 evaluation kits (EV kits) simplify  evaluation  of  the  MAX
 
 ## Ordering Information
 
-| PART          | TEMP.RANGE         | IC PACKAGE   |
-|---------------|--------------------|--------------|
-| MAX2700 EVKIT | -40 ° C to +85 ° C | 48 TQFP-EP   |
-| MAX2701 EVKIT | -40 ° C to +85 ° C | 48 TQFP-EP   |
+| PART | TEMP.RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2700 EVKIT | -40 ° C to +85 ° C | 48 TQFP-EP |
+| MAX2701 EVKIT | -40 ° C to +85 ° C | 48 TQFP-EP |
 
 ## MAX2700 Component List
 
-| DESIGNATION                             |   QTY | DESCRIPTION                                                   |
-|-----------------------------------------|-------|---------------------------------------------------------------|
-| C13, C41, C42, C47, C48                 |     5 | Not installed                                                 |
-| C15, C20, C35, C39                      |     4 | 0.056µF 10% ceramic capacitors (0603) Murata GRM39X7R563K016A |
-| C24, C29                                |     2 | 0.56µF 10% ceramic capacitors (0805) Murata GRM40X7R564K016A  |
-| C28                                     |     1 | Not installed                                                 |
-| C44                                     |     1 | 10µF tantalum capacitor ±10% 16V min AVX TAJC106K016          |
-| C49                                     |     1 | 5pF ±0.1pF ceramic capacitor (0402) Murata GRM36COG050B050A   |
-| R1, R12, R15, R26, R32, R40, R45        |     7 | 0 Ω resistors (0805)                                          |
-| R2, R5, R6, R11                         |     4 | 100 Ω ±5% resistors (0402)                                    |
-| R3, R4, R7, R8, R9, R10                 |     6 | 0 Ω resistors (0402)                                          |
-| R13, R14, R19, R20, R33, R34, R38, R39, |     8 | 1k Ω ±5% resistors (0402)                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C13, C41, C42, C47, C48 | 5 | Not installed |
+| C15, C20, C35, C39 | 4 | 0.056µF 10% ceramic capacitors (0603) Murata GRM39X7R563K016A |
+| C24, C29 | 2 | 0.56µF 10% ceramic capacitors (0805) Murata GRM40X7R564K016A |
+| C28 | 1 | Not installed |
+| C44 | 1 | 10µF tantalum capacitor ±10% 16V min AVX TAJC106K016 |
+| C49 | 1 | 5pF ±0.1pF ceramic capacitor (0402) Murata GRM36COG050B050A |
+| R1, R12, R15, R26, R32, R40, R45 | 7 | 0 Ω resistors (0805) |
+| R2, R5, R6, R11 | 4 | 100 Ω ±5% resistors (0402) |
+| R3, R4, R7, R8, R9, R10 | 6 | 0 Ω resistors (0402) |
+| R13, R14, R19, R20, R33, R34, R38, R39, | 8 | 1k Ω ±5% resistors (0402) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -60,49 +60,49 @@ For price, delivery, and to place orders, please contact Maxim Distribution at 1
 
 ## MAX2700 Component List (continued)
 
-| DESIGNATION                            |   QTY | DESCRIPTION                                                  |
-|----------------------------------------|-------|--------------------------------------------------------------|
-| R16, R22, R30, R36                     |     4 | 1.1k Ω ±5% resistors (0402)                                  |
-| R17, R21, R31, R37                     |     4 | 3.6k Ω ±5% resistors (0402)                                  |
-| R18, R23, R29, R35                     |     4 | 820 Ω ±5% resistors (0402)                                   |
-| R24, R25, R27, R28, R41, R42, R43, R44 |     8 | 51 Ω ±5% resistors (0402)                                    |
-| T1                                     |     1 | Balun transformer Murata LDB15C500A1900                      |
-| Z1                                     |     1 | 4.7nH inductor Toko LL1608-FH4N7J                            |
-| Z4                                     |     1 | 6pF ± 0.1pF ceramic capacitor (0402) Murata GRM36COG060B050A |
-| L2                                     |     1 | Not installed                                                |
-| L3                                     |     1 | 1.5nH inductor Toko LL1608-FH1N5S                            |
-| L4                                     |     1 | 5.6nH inductor Toko LL1005-FH5N6S                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R16, R22, R30, R36 | 4 | 1.1k Ω ±5% resistors (0402) |
+| R17, R21, R31, R37 | 4 | 3.6k Ω ±5% resistors (0402) |
+| R18, R23, R29, R35 | 4 | 820 Ω ±5% resistors (0402) |
+| R24, R25, R27, R28, R41, R42, R43, R44 | 8 | 51 Ω ±5% resistors (0402) |
+| T1 | 1 | Balun transformer Murata LDB15C500A1900 |
+| Z1 | 1 | 4.7nH inductor Toko LL1608-FH4N7J |
+| Z4 | 1 | 6pF ± 0.1pF ceramic capacitor (0402) Murata GRM36COG060B050A |
+| L2 | 1 | Not installed |
+| L3 | 1 | 1.5nH inductor Toko LL1608-FH1N5S |
+| L4 | 1 | 5.6nH inductor Toko LL1005-FH5N6S |
 
-| DESIGNATION                                                   |   QTY | DESCRIPTION                                                  |
-|---------------------------------------------------------------|-------|--------------------------------------------------------------|
-| C1, C17, C18,C19, C21, C22, C23, C30, C31, C32, C36, C37, C38 |    13 | 0.1µF 10% ceramic capacitors (0603) Murata GRM39X7R104K016A  |
-| C2, C10, C11, C25, C43, C46                                   |     6 | 68pF 5% ceramic capacitors (0402) Murata GRM36COG680J050A    |
-| C3, C6, C7, C45                                               |     4 | 1000pF 10% ceramic capacitors (0402) Murata GRM36X7R102K050A |
-| C4, C50                                                       |     2 | 1.5pF ± 0.1pF ceramic capacitors Murata GRM36COG1R5B050A     |
-| C5                                                            |     1 | 10pF ±0.1pF ceramic capacitor (0603) Murata GRM39COG100B050A |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C17, C18,C19, C21, C22, C23, C30, C31, C32, C36, C37, C38 | 13 | 0.1µF 10% ceramic capacitors (0603) Murata GRM39X7R104K016A |
+| C2, C10, C11, C25, C43, C46 | 6 | 68pF 5% ceramic capacitors (0402) Murata GRM36COG680J050A |
+| C3, C6, C7, C45 | 4 | 1000pF 10% ceramic capacitors (0402) Murata GRM36X7R102K050A |
+| C4, C50 | 2 | 1.5pF ± 0.1pF ceramic capacitors Murata GRM36COG1R5B050A |
+| C5 | 1 | 10pF ±0.1pF ceramic capacitor (0603) Murata GRM39COG100B050A |
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                                                                                                 |
-|------------------|-------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| L5, L6           |     2 | 3.9nH inductors Toko LL1608-FH3N9J                                                                                                                          |
-| L7               |     1 | 0 Ω resistor (0603)                                                                                                                                         |
-| U1               |     1 | MAX2700ECM 48-pin TQFP-EP NOTE: U1 has an exposed paddle which needs to be solder-attached to the circuit board to ensure proper functionality of the part. |
-| J3, J6, J12, J18 |     4 | SMA PC-mount connectors Johnson 142-0701-201 or Digi-Key J500-ND                                                                                            |
-| J7-J11, J13-J17  |    10 | BNC connectors A/D Electronics 580-002-00                                                                                                                   |
-| VCC, GND         |     2 | Test points, Digi-Key 5000K-ND                                                                                                                              |
-| J1, TP1          |     2 | 1 × 2 headers (0.1in centers) Digi-Key S1012-36-ND                                                                                                          |
-| J2, J4, J5       |     3 | 1 × 3 headers (0.1in centers) Digi-Key S1012-36-ND                                                                                                          |
-| J2, J4, J5       |     3 | Shunts, Digi-Key S9000-ND                                                                                                                                   |
-| -                |     1 | MAX2700/2701 evaluation kit circuit board, rev. E                                                                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L5, L6 | 2 | 3.9nH inductors Toko LL1608-FH3N9J |
+| L7 | 1 | 0 Ω resistor (0603) |
+| U1 | 1 | MAX2700ECM 48-pin TQFP-EP NOTE: U1 has an exposed paddle which needs to be solder-attached to the circuit board to ensure proper functionality of the part. |
+| J3, J6, J12, J18 | 4 | SMA PC-mount connectors Johnson 142-0701-201 or Digi-Key J500-ND |
+| J7-J11, J13-J17 | 10 | BNC connectors A/D Electronics 580-002-00 |
+| VCC, GND | 2 | Test points, Digi-Key 5000K-ND |
+| J1, TP1 | 2 | 1 × 2 headers (0.1in centers) Digi-Key S1012-36-ND |
+| J2, J4, J5 | 3 | 1 × 3 headers (0.1in centers) Digi-Key S1012-36-ND |
+| J2, J4, J5 | 3 | Shunts, Digi-Key S9000-ND |
+| - | 1 | MAX2700/2701 evaluation kit circuit board, rev. E |
 
 ## MAX2701 Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                   |
-|--------------------|-------|---------------------------------------------------------------|
-| C8, C14, C33       |     3 | 100pF 5% ceramic capacitors (0402) Murata GRM36COG101J050A    |
-| C9, C16, C34       |     3 | 0.01µF 10% ceramic capacitors (0402) Murata GRM36X7R103K016A  |
-| C12, C26, C27, C40 |     4 | 22pF 5% ceramic capacitors (0402) Murata GRM36COG220J050A     |
-| C13                |     1 | 2pF ±0.1pF ceramic capacitor (0402) Murata GRM36COG020B050A   |
-| C15, C20, C35, C39 |     4 | 0.056µF 10% ceramic capacitors (0603) Murata GRM39X7R563K016A |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C8, C14, C33 | 3 | 100pF 5% ceramic capacitors (0402) Murata GRM36COG101J050A |
+| C9, C16, C34 | 3 | 0.01µF 10% ceramic capacitors (0402) Murata GRM36X7R103K016A |
+| C12, C26, C27, C40 | 4 | 22pF 5% ceramic capacitors (0402) Murata GRM36COG220J050A |
+| C13 | 1 | 2pF ±0.1pF ceramic capacitor (0402) Murata GRM36COG020B050A |
+| C15, C20, C35, C39 | 4 | 0.056µF 10% ceramic capacitors (0603) Murata GRM39X7R563K016A |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -112,50 +112,50 @@ For price, delivery, and to place orders, please contact Maxim Distribution at 1
 
 ## MAX2701 Component List (continued)
 
-| DESIGNATION                            |   QTY | DESCRIPTION                                                   |
-|----------------------------------------|-------|---------------------------------------------------------------|
-| C24, C29                               |     2 | 0.56µF 10% ceramic capacitors (0805) Murata GRM40X7R564K016A  |
-| C28, C41, C42, C47, C48                |     5 | Not installed                                                 |
-| C44                                    |     1 | 10µF tantalum capacitor ±10% 16V min AVX TAJC106K016          |
-| C49                                    |     1 | 3pF ±0.1pF ceramic capacitor (0402) Murata GRM36COG030B050A   |
-| R1, R12, R15, R26, R32, R40, R45       |     7 | 0 Ω resistors (0805)                                          |
-| R2, R5, R6, R11                        |     4 | 100 Ω ±5% resistors (0402)                                    |
-| R3, R4, R7, R8, R9, R10                |     6 | 0 Ω resistors (0402)                                          |
-| R13, R14, R19, R20, R33, R34, R38, R39 |     8 | 1k Ω 5% resistors (0402)                                      |
-| R16, R22, R30, R36                     |     4 | 1.1k Ω ±5% resistors (0402)                                   |
-| R17, R21, R31, R37                     |     4 | 3.6k Ω ±5% resistors (0402)                                   |
-| R18, R23, R29, R35                     |     4 | 820 Ω ±5% resistors (0402)                                    |
-| R24, R25, R27, R28, R41, R42, R43, R44 |     8 | 51 Ω ±5% resistors (0402)                                     |
-| T1                                     |     1 | Balun transformer Murata LDB15C500A2400                       |
-| Z1                                     |     1 | 0.5pF ±0.1pF ceramic capacitor (0603) Murata GRM39COG0R5B050A |
-| Z4                                     |     1 | 1nH inductor Toko LL1005-FH1N0S                               |
-| L2                                     |     1 | Not installed                                                 |
-| L3, L5, L6                             |     3 | 2.7nH inductors Toko LL1608-FH2N7S                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C24, C29 | 2 | 0.56µF 10% ceramic capacitors (0805) Murata GRM40X7R564K016A |
+| C28, C41, C42, C47, C48 | 5 | Not installed |
+| C44 | 1 | 10µF tantalum capacitor ±10% 16V min AVX TAJC106K016 |
+| C49 | 1 | 3pF ±0.1pF ceramic capacitor (0402) Murata GRM36COG030B050A |
+| R1, R12, R15, R26, R32, R40, R45 | 7 | 0 Ω resistors (0805) |
+| R2, R5, R6, R11 | 4 | 100 Ω ±5% resistors (0402) |
+| R3, R4, R7, R8, R9, R10 | 6 | 0 Ω resistors (0402) |
+| R13, R14, R19, R20, R33, R34, R38, R39 | 8 | 1k Ω 5% resistors (0402) |
+| R16, R22, R30, R36 | 4 | 1.1k Ω ±5% resistors (0402) |
+| R17, R21, R31, R37 | 4 | 3.6k Ω ±5% resistors (0402) |
+| R18, R23, R29, R35 | 4 | 820 Ω ±5% resistors (0402) |
+| R24, R25, R27, R28, R41, R42, R43, R44 | 8 | 51 Ω ±5% resistors (0402) |
+| T1 | 1 | Balun transformer Murata LDB15C500A2400 |
+| Z1 | 1 | 0.5pF ±0.1pF ceramic capacitor (0603) Murata GRM39COG0R5B050A |
+| Z4 | 1 | 1nH inductor Toko LL1005-FH1N0S |
+| L2 | 1 | Not installed |
+| L3, L5, L6 | 3 | 2.7nH inductors Toko LL1608-FH2N7S |
 
 <!-- image -->
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                                                                                                 |
-|------------------|-------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| L4               |     1 | 5.6nH inductor Toko LL1005-FH5N6S                                                                                                                           |
-| L7               |     1 | 0 Ω resistor (0603)                                                                                                                                         |
-| U1               |     1 | MAX2701ECM 48-pin TQFP-EP NOTE: U1 has an exposed paddle which needs to be solder-attached to the circuit board to ensure proper functionality of the part. |
-| J3, J6, J12, J18 |     4 | SMA PC-mount connectors Johnson 142-0701-201 or Digi-Key J500-ND                                                                                            |
-| J7-J11, J13-J17  |    10 | BNC connectors A/D Electronics 580-002-00                                                                                                                   |
-| VCC, GND         |     2 | Test points, Digi-Key 5000K-ND                                                                                                                              |
-| J1, TP1          |     2 | 1 × 2 headers (0.1in centers) Digi-Key S1012-36-ND                                                                                                          |
-| J2, J4, J5       |     3 | 1 × 3 headers (0.1in centers) Digi-Key S1012-36-ND                                                                                                          |
-| J2, J4, J5       |     3 | Shunts, Digi-Key S9000-ND                                                                                                                                   |
-| -                |     1 | MAX2700/MAX2701 evaluation kit circuit board, rev. E                                                                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L4 | 1 | 5.6nH inductor Toko LL1005-FH5N6S |
+| L7 | 1 | 0 Ω resistor (0603) |
+| U1 | 1 | MAX2701ECM 48-pin TQFP-EP NOTE: U1 has an exposed paddle which needs to be solder-attached to the circuit board to ensure proper functionality of the part. |
+| J3, J6, J12, J18 | 4 | SMA PC-mount connectors Johnson 142-0701-201 or Digi-Key J500-ND |
+| J7-J11, J13-J17 | 10 | BNC connectors A/D Electronics 580-002-00 |
+| VCC, GND | 2 | Test points, Digi-Key 5000K-ND |
+| J1, TP1 | 2 | 1 × 2 headers (0.1in centers) Digi-Key S1012-36-ND |
+| J2, J4, J5 | 3 | 1 × 3 headers (0.1in centers) Digi-Key S1012-36-ND |
+| J2, J4, J5 | 3 | Shunts, Digi-Key S9000-ND |
+| - | 1 | MAX2700/MAX2701 evaluation kit circuit board, rev. E |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 803-946-0690 | 803-626-3123 |
-| EFJohnson  | 402-474-4800 | 402-474-4858 |
-| Kamaya     | 219-489-1533 | 219-489-2261 |
-| Murata     | 949-852-2001 | 949-852-2002 |
-| Toko       | 708-297-0070 | 708-699-1194 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| EFJohnson | 402-474-4800 | 402-474-4858 |
+| Kamaya | 219-489-1533 | 219-489-2261 |
+| Murata | 949-852-2001 | 949-852-2002 |
+| Toko | 708-297-0070 | 708-699-1194 |
 
 Note: Please indicate that you are using the MAX2700 or MAX2701 when contacting these component suppliers.
 
@@ -165,18 +165,18 @@ Note: Please indicate that you are using the MAX2700 or MAX2701 when contacting 
 
 ## Table 1. Recommended Test Equipment
 
-| EQUIPMENT                          | DESCRIPTION                                                                                           |
-|------------------------------------|-------------------------------------------------------------------------------------------------------|
-| RF Signal Generators (2)           | HP 8648C or equivalent, capable of delivering -50dBm to -10dBm of output power from 900MHz to 2500MHz |
-| Dual-Channel Oscilloscope          | For viewing the demodulator outputs                                                                   |
-| Power Supply                       | Capable of providing at least 200mA at +2.7V to +3.3V                                                 |
-| Additional Variable Voltage Source | For external control of VGA function                                                                  |
-| Spectrum Analyzer                  | HP 8561E or equivalent, covering MAX2700/MAX2701 operating frequency range                            |
-| Cables (50 Ω )                     | (2) 50 Ω cables with SMA connectors                                                                   |
-| Cables with BNC Connectors         | (2) BNC cables to check baseband signals                                                              |
-| Ammeter (optional)                 | For measuring supply current                                                                          |
-| Noise Figure Meter (optional)      | HP 8970B or equivalent, for measuring the noise figure of the LNA and I/Q demodulator                 |
-| Network Analyzer                   | HP 8753D or equivalent, for measuring return loss and gain simultaneously                             |
+| EQUIPMENT | DESCRIPTION |
+| - | - |
+| RF Signal Generators (2) | HP 8648C or equivalent, capable of delivering -50dBm to -10dBm of output power from 900MHz to 2500MHz |
+| Dual-Channel Oscilloscope | For viewing the demodulator outputs |
+| Power Supply | Capable of providing at least 200mA at +2.7V to +3.3V |
+| Additional Variable Voltage Source | For external control of VGA function |
+| Spectrum Analyzer | HP 8561E or equivalent, covering MAX2700/MAX2701 operating frequency range |
+| Cables (50 Ω ) | (2) 50 Ω cables with SMA connectors |
+| Cables with BNC Connectors | (2) BNC cables to check baseband signals |
+| Ammeter (optional) | For measuring supply current |
+| Noise Figure Meter (optional) | HP 8970B or equivalent, for measuring the noise figure of the LNA and I/Q demodulator |
+| Network Analyzer | HP 8753D or equivalent, for measuring return loss and gain simultaneously |
 
 ## Quick Start
 

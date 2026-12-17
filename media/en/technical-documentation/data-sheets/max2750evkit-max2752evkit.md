@@ -9,21 +9,21 @@ The MAX2750/MAX2751/MAX2752 evaluation kits (EV kits) simplify evaluation of the
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                   |
-|----------------|-------|---------------------------------------------------------------|
-| C2, C3, C4, C5 |     4 | 220pF ±5% ceramic capacitors (0603) Murata GRM39COH0G221J50   |
-| C1, C6         |     2 | 0.1µF ±5% ceramic capacitors (0603) Taiyo Yuden EMK107BJ104KA |
-| R1, R2         |     2 | 1k Ω ±5% resistors (0603)                                     |
-| OUT            |     1 | SMA connector (PC edge mount) EFJohnson 142-0701-801          |
-| JU1            |     4 | 3-pin headers                                                 |
-| U1             |     1 | MAX2750EUA, MAX2751EUA, or MAX2752EUA                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C2, C3, C4, C5 | 4 | 220pF ±5% ceramic capacitors (0603) Murata GRM39COH0G221J50 |
+| C1, C6 | 2 | 0.1µF ±5% ceramic capacitors (0603) Taiyo Yuden EMK107BJ104KA |
+| R1, R2 | 2 | 1k Ω ±5% resistors (0603) |
+| OUT | 1 | SMA connector (PC edge mount) EFJohnson 142-0701-801 |
+| JU1 | 4 | 3-pin headers |
+| U1 | 1 | MAX2750EUA, MAX2751EUA, or MAX2752EUA |
 
 ## Component Suppliers
 
-| SUPPLIER           | PHONE        | FAX          |
-|--------------------|--------------|--------------|
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
 | Murata Electronics | 800-831-9172 | 814-238-0490 |
-| Taiyo Yuden        | 408-573-4150 | 408-573-4159 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 
 NOTE: Please indicate that you are using the MAX2750, MAX2751, or MAX2752 when contacting these component suppliers.
 
@@ -40,11 +40,11 @@ The MAX2750/MAX2751/MAX2752 EV kits are fully assembled and factory tested. Foll
 
 ## Ordering Information
 
-| PART          | TEMP. RANGE    | IC-PACKAGE   |
-|---------------|----------------|--------------|
-| MAX2750 EVKIT | -40°C to +85°C | 8 µMAX       |
-| MAX2751 EVKIT | -40°C to +85°C | 8 µMAX       |
-| MAX2752 EVKIT | -40°C to +85°C | 8 µMAX       |
+| PART | TEMP. RANGE | IC-PACKAGE |
+| - | - | - |
+| MAX2750 EVKIT | -40°C to +85°C | 8 µMAX |
+| MAX2751 EVKIT | -40°C to +85°C | 8 µMAX |
+| MAX2752 EVKIT | -40°C to +85°C | 8 µMAX |
 
 ## Test Equipment Required
 

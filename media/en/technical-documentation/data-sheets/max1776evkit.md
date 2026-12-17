@@ -7,21 +7,21 @@ The EV kit is a fully assembled and tested surfacemount PC board. It can also be
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                   |
-|---------------|-------|-----------------------------------------------------------------------------------------------|
-| C1            |     1 | 10µF ± 10%, 25V, X5R ceramic capacitor (1812) Taiyo Yuden TMK432BJ106KM or TDK C4532X5R1E106M |
-| C2            |     1 | 100µF, 6.3V, 45m Ω low-ESR electrolytic capacitor (POSCAP) (D2) Sanyo 6TPC100M                |
-| D1            |     1 | 1A, 30V Schottky diode Nihon EP10QY03                                                         |
-| L1            |     1 | 10µH inductor Sumida CDRH6D28-100NC                                                           |
-| R1            |     0 | Not installed (0603)                                                                          |
-| R2            |     0 | Not installed, pads shorted with PC                                                           |
-| JU1, JU4      |     2 | 3-pin headers                                                                                 |
-| JU2, JU3      |     0 | Not installed, pins 1 and 2 shorted with PC trace                                             |
-| U1            |     1 | MAX1776EUA (8-pin µ MAX)                                                                      |
-| None          |     2 | Shunts                                                                                        |
-| None          |     1 | MAX1776 PC board                                                                              |
-| None          |     1 | MAX1776 EV kit data sheet                                                                     |
-| None          |     1 | MAX1776 data sheet                                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ± 10%, 25V, X5R ceramic capacitor (1812) Taiyo Yuden TMK432BJ106KM or TDK C4532X5R1E106M |
+| C2 | 1 | 100µF, 6.3V, 45m Ω low-ESR electrolytic capacitor (POSCAP) (D2) Sanyo 6TPC100M |
+| D1 | 1 | 1A, 30V Schottky diode Nihon EP10QY03 |
+| L1 | 1 | 10µH inductor Sumida CDRH6D28-100NC |
+| R1 | 0 | Not installed (0603) |
+| R2 | 0 | Not installed, pads shorted with PC |
+| JU1, JU4 | 2 | 3-pin headers |
+| JU2, JU3 | 0 | Not installed, pins 1 and 2 shorted with PC trace |
+| U1 | 1 | MAX1776EUA (8-pin µ MAX) |
+| None | 2 | Shunts |
+| None | 1 | MAX1776 PC board |
+| None | 1 | MAX1776 EV kit data sheet |
+| None | 1 | MAX1776 data sheet |
 
 - ♦ +5.5V to +24V Input Voltage Range (for Fixed +5V Output)
 - ♦ +4.5V to +24V Input Voltage Range (for +3.3V Output)
@@ -34,19 +34,19 @@ The EV kit is a fully assembled and tested surfacemount PC board. It can also be
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE        | IC PACKAGE   |
-|--------------|--------------------|--------------|
-| MAX1776EVKIT | -40 ° C to +85 ° C | 8 µMAX       |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1776EVKIT | -40 ° C to +85 ° C | 8 µMAX |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
-| Nihon       | 847-843-7500 | 847-843-2798 |
-| Sanyo       | 619-661-6835 | 619-661-1055 |
-| Sumida      | 847-956-0666 | 847-956-0702 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Nihon | 847-843-7500 | 847-843-2798 |
+| Sanyo | 619-661-6835 | 619-661-1055 |
+| Sumida | 847-956-0666 | 847-956-0702 |
 | Taiyo Yuden | 408-573-4150 | 408-573-4159 |
-| TDK         | 847-390-4373 | 847-390-4428 |
+| TDK | 847-390-4373 | 847-390-4428 |
 
 Note: Please indicate that you are using the MAX1776 when contacting these component suppliers.
 
@@ -83,11 +83,11 @@ The MAX1776 EV kit can operate at different current limits after modification. J
 
 Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | SHDN PIN                            | MAX1776 OUTPUT                                 |
-|------------------|-------------------------------------|------------------------------------------------|
-| 1 and 2          | Connected to VIN                    | MAX1776 enabled, V OUT = +5.0V                 |
-| 2 and 3          | Connected to GND                    | Shutdown mode, V OUT = 0V                      |
-| None             | Connect external source to SHDN pad | MAX1776 output depends on external SHDN signal |
+| SHUNT LOCATION | SHDN PIN | MAX1776 OUTPUT |
+| - | - | - |
+| 1 and 2 | Connected to VIN | MAX1776 enabled, V OUT = +5.0V |
+| 2 and 3 | Connected to GND | Shutdown mode, V OUT = 0V |
+| None | Connect external source to SHDN pad | MAX1776 output depends on external SHDN signal |
 
 kit's default setting provides the maximum 1.2A switch current limit.  To  change the switch current limit, cut open the PC board traces, shorting pins 1 and 2 of JU2 and JU3, and short the appropriate pins for the desired current limit (Table 2). Changing the current limit requires inductor L1 and output capacitor C2 to be replaced. Refer to the Recommended Components Table (Table 3) of the MAX1776 data sheet.
 
@@ -99,19 +99,19 @@ R1 = R2 [(VOUT / 1.25V) - 1]
 
 ## Table 2. Jumper JU2 and JU3 Functions
 
-| JU2 SHUNT LOCATION   | JU3 SHUNT LOCATION   |   MAX1776 SWITCH CURRENT LIMIT (A) |
-|----------------------|----------------------|------------------------------------|
-| 2 and 3              | 2 and 3              |                               0.15 |
-| 1 and 2              | 2 and 3              |                               0.30 |
-| 2 and 3              | 1 and 2              |                               0.60 |
-| 1 and 2*             | 1 and 2*             |                               1.20 |
+| JU2 SHUNT LOCATION | JU3 SHUNT LOCATION | MAX1776 SWITCH CURRENT LIMIT (A) |
+| - | - | - |
+| 2 and 3 | 2 and 3 | 0.15 |
+| 1 and 2 | 2 and 3 | 0.30 |
+| 2 and 3 | 1 and 2 | 0.60 |
+| 1 and 2* | 1 and 2* | 1.20 |
 
 Table 3. Jumper JU4 Functions
 
-| SHUNT LOCATION   | JUMPER CONNECTION              | MAX1776 OUTPUT              |
-|------------------|--------------------------------|-----------------------------|
-| 1 and 2          | Connected to OUT               | Fixed output, V OUT = +5.0V |
-| 2 and 3          | Connected to a voltage-divider | Adjustable output           |
+| SHUNT LOCATION | JUMPER CONNECTION | MAX1776 OUTPUT |
+| - | - | - |
+| 1 and 2 | Connected to OUT | Fixed output, V OUT = +5.0V |
+| 2 and 3 | Connected to a voltage-divider | Adjustable output |
 
 Note: Do not switch JU4 shunt location or leave JU4 floating (no shunt across JU4) when power is on.
 

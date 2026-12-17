@@ -46,8 +46,8 @@ The  MAX15020  EV  kit  is  fully  assembled  and  tested. Follow the steps belo
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX15020EVKIT+ | EV Kit |
 
 <!-- image -->
@@ -70,11 +70,11 @@ The MAX15020 features a reference input for the internal error  amplifier.  The 
 
 ## Table 1. Jumper JU1 ON/ OFF Mode
 
-| SHUNT LOCATION   | ON/ OFF PIN                                  | MAX15020 OUTPUT                |
-|------------------|----------------------------------------------|--------------------------------|
-| 1-2              | Connects to V IN directly                    | MAX15020 enabled               |
-| 2-3              | Connects to GND                              | MAX15020 disabled              |
-| None*            | Connects to V IN through R1 and R2 resistors | MAX15020 enabled at V IN @ 32V |
+| SHUNT LOCATION | ON/ OFF PIN | MAX15020 OUTPUT |
+| - | - | - |
+| 1-2 | Connects to V IN directly | MAX15020 enabled |
+| 2-3 | Connects to GND | MAX15020 disabled |
+| None* | Connects to V IN through R1 and R2 resistors | MAX15020 enabled at V IN @ 32V |
 
 * Default position.
 
@@ -82,10 +82,10 @@ Evaluates: MAX15020
 
 Table 2. Jumper JU2 Reference-Voltage Input
 
-| SHUNT LOCATION   | REFIN PIN                                  | V OUT                             |
-|------------------|--------------------------------------------|-----------------------------------|
-| 1-2*             | Connects directly to REFOUT                | 30V                               |
-| 2-3              | Externally controlled by REFIN_EXT voltage | Dependent on voltage at REFIN_EXT |
+| SHUNT LOCATION | REFIN PIN | V OUT |
+| - | - | - |
+| 1-2* | Connects directly to REFOUT | 30V |
+| 2-3 | Externally controlled by REFIN_EXT voltage | Dependent on voltage at REFIN_EXT |
 
 * Default position.
 
@@ -105,10 +105,10 @@ The  MAX15020  output  voltage  can  also  be  adjusted dynamically by driving R
 
 ## Table 3. Jumper JU3 Frequency Selection
 
-| SHUNT LOCATION   | FSEL PIN         | MAX15020 SWITCHING FREQUENCY   |
-|------------------|------------------|--------------------------------|
-| 1-2*             | Connects to VREG | 300kHz                         |
-| 2-3              | Connects to GND  | 500kHz                         |
+| SHUNT LOCATION | FSEL PIN | MAX15020 SWITCHING FREQUENCY |
+| - | - | - |
+| 1-2* | Connects to VREG | 300kHz |
+| 2-3 | Connects to GND | 500kHz |
 
 * Default position. When operating the MAX15020 with an external clock signal at SYNC, place the shunt on pins 1-2. Refer to the Oscillator/Sychronization Input section of the MAX15020 IC data sheet for more information.
 
@@ -146,28 +146,28 @@ To  use  external  synchronization,  connect  the  external square-wave clock to
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                     |
-|----------------|-------|---------------------------------------------------------------------------------|
-| C1, C6         |     2 | 560µF ±20%, 50V low ESR electrolytic capacitors (12.5mm x 25mm) SANYO 50ME560WX |
-| C2, C4, C10    |     3 | 1µF ±10%, 25V X7R ceramic capacitors (0805) TDK C2012X7R1E105K                  |
-| C3, C5, C7, C9 |     4 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K                |
-| C8             |     1 | 0.22µF ±10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H224K             |
-| C11            |     1 | 0.027µF ±10%, 50V X7R ceramic capacitor (0603) AVX 06035C273KAT2A               |
-| C12            |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0805) TDK C2012X7R1H104K                 |
-| C13            |     1 | 330pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H331J                  |
-| D1             |     1 | 60V, 3A Schottky diode (SMA) Diodes Inc. B360A                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C6 | 2 | 560µF ±20%, 50V low ESR electrolytic capacitors (12.5mm x 25mm) SANYO 50ME560WX |
+| C2, C4, C10 | 3 | 1µF ±10%, 25V X7R ceramic capacitors (0805) TDK C2012X7R1E105K |
+| C3, C5, C7, C9 | 4 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K |
+| C8 | 1 | 0.22µF ±10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H224K |
+| C11 | 1 | 0.027µF ±10%, 50V X7R ceramic capacitor (0603) AVX 06035C273KAT2A |
+| C12 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0805) TDK C2012X7R1H104K |
+| C13 | 1 | 330pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H331J |
+| D1 | 1 | 60V, 3A Schottky diode (SMA) Diodes Inc. B360A |
 
 ## Component Suppliers
 
-| SUPPLIER        | PHONE        | WEBSITE                |
-|-----------------|--------------|------------------------|
-| AVX Corp.       | 843-448-9411 | www.avxcorp.com        |
-| Diodes Inc.     | 805-446-4800 | www.diodes.com         |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corp. | 843-448-9411 | www.avxcorp.com |
+| Diodes Inc. | 805-446-4800 | www.diodes.com |
 | Murata Americas | 770-436-1300 | www.murataamericas.com |
-| SANYO           | 619-661-6835 | www.sanyodevice.com    |
-| Sumida Corp.    | 847-545-6700 | www.sumida.com         |
-| TDK Corp.       | 847-803-6100 | www.component.tdk.com  |
-| Vishay          | 203-268-6261 | www.vishay.com         |
+| SANYO | 619-661-6835 | www.sanyodevice.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 203-268-6261 | www.vishay.com |
 
 Note: Indicate that you are using the MAX15020 when contact-
 
@@ -175,24 +175,24 @@ ing these component suppliers.
 
 Evaluates: MAX15020
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                              |
-|---------------|-------|--------------------------------------------------------------------------|
-| D2            |     1 | 100V, 150mA Schottky diode (SOD-123) Vishay BAT46W                       |
-| JU1-JU3       |     3 | 3-pin headers                                                            |
-| L1            |     1 | 22µH, 4.7A inductor Sumida CDRH127/LDNP-220MC                            |
-| R1            |     1 | 97.6kΩ ±1% resistor (0603)                                               |
-| R2            |     1 | 4.02kΩ ±1% resistor (0603)                                               |
-| R3, R4        |     2 | 10kΩ ±5% resistors (0603)                                                |
-| R5            |     1 | 10Ω ±5% resistor (0603)                                                  |
-| R6, R7        |     2 | 10kΩ ±1% resistors (0603)                                                |
-| R8            |     1 | 340Ω ±1% resistor (0603)                                                 |
-| R9            |     1 | 15.8kΩ ±1% resistor (0603)                                               |
-| R10           |     1 | 0Ω ±5% resistor (0603)                                                   |
-| R11           |     1 | 20kΩ ±1% resistor (0603)                                                 |
-| TP1-TP4       |     4 | PC mini red test points                                                  |
-| U1            |     1 | PWM step-down regulator (20 TQFN) (5mm x 5mm x 0.8mm) Maxim MAX15020ATP+ |
-| -             |     3 | Shunts (JU1-JU3)                                                         |
-| -             |     1 | PCB: MAX15020 E VALUATION KIT+                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D2 | 1 | 100V, 150mA Schottky diode (SOD-123) Vishay BAT46W |
+| JU1-JU3 | 3 | 3-pin headers |
+| L1 | 1 | 22µH, 4.7A inductor Sumida CDRH127/LDNP-220MC |
+| R1 | 1 | 97.6kΩ ±1% resistor (0603) |
+| R2 | 1 | 4.02kΩ ±1% resistor (0603) |
+| R3, R4 | 2 | 10kΩ ±5% resistors (0603) |
+| R5 | 1 | 10Ω ±5% resistor (0603) |
+| R6, R7 | 2 | 10kΩ ±1% resistors (0603) |
+| R8 | 1 | 340Ω ±1% resistor (0603) |
+| R9 | 1 | 15.8kΩ ±1% resistor (0603) |
+| R10 | 1 | 0Ω ±5% resistor (0603) |
+| R11 | 1 | 20kΩ ±1% resistor (0603) |
+| TP1-TP4 | 4 | PC mini red test points |
+| U1 | 1 | PWM step-down regulator (20 TQFN) (5mm x 5mm x 0.8mm) Maxim MAX15020ATP+ |
+| - | 3 | Shunts (JU1-JU3) |
+| - | 1 | PCB: MAX15020 E VALUATION KIT+ |
 
 │
 
@@ -218,12 +218,12 @@ Figure 4. MAX15020 EV Kit PCB Layout-GND Layer 2
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | REVISION DESCRIPTION                                                                                                                                         | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 4/07            | Initial release                                                                                                                                              | -               |
-|                 1 | 11/07           | Updated Ordering Information table format; corrections to Procedures (step 2) , Configuring ON/ OFF Threshold , and Figure 1.                                | 1-4             |
-|                 2 | 6/08            | Changed part number for C13 in Component List .                                                                                                              | 1               |
-|                 3 | 5/15            | Deleted automotive reference in General Description section; moved Quick Start section to page 1 and Component List and Component Suppliers tables to page 4 | 1, 4            |
+| REVISION NUMBER | REVISION DATE | REVISION DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/07 | Initial release | - |
+| 1 | 11/07 | Updated Ordering Information table format; corrections to Procedures (step 2) , Configuring ON/ OFF Threshold , and Figure 1. | 1-4 |
+| 2 | 6/08 | Changed part number for C13 in Component List . | 1 |
+| 3 | 5/15 | Deleted automotive reference in General Description section; moved Quick Start section to page 1 and Component List and Component Suppliers tables to page 4 | 1, 4 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

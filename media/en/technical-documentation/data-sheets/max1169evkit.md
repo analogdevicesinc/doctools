@@ -15,13 +15,13 @@ To evaluate the MAX1169A\_UD or MAX1169B\_UD, request  a  free  sample  of  the 
 
 Windows is a registered trademark of Microsoft Corp.
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                       |
-|---------------------|-------|-------------------------------------------------------------------|
-| C1                  |     1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H103K  |
-| C2, C4, C7, C9, C11 |     5 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M  |
-| C3, C5, C6, C8, C10 |     5 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104KT |
-| FB1                 |     1 | Surface-mount ferrite bead (0603) TDK MMZ1608B601C                |
-| J1                  |     1 | 2 x 10 right-angle female connector                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H103K |
+| C2, C4, C7, C9, C11 | 5 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M |
+| C3, C5, C6, C8, C10 | 5 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104KT |
+| FB1 | 1 | Surface-mount ferrite bead (0603) TDK MMZ1608B601C |
+| J1 | 1 | 2 x 10 right-angle female connector |
 
 ## Features
 
@@ -36,28 +36,28 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART                                            | INTERFACE                           |
-|-------------------------------------------------|-------------------------------------|
-| User-supplied HS/fast/standard I 2 C-compatible | MAX1169EVKIT                        |
-| MAX1169EVC16                                    | Windows GUI and HS I 2 C compatible |
+| PART | INTERFACE |
+| - | - |
+| User-supplied HS/fast/standard I 2 C-compatible | MAX1169EVKIT |
+| MAX1169EVC16 | Windows GUI and HS I 2 C compatible |
 
 Note: The MAX1169 software is included with the MAX1169 EV kit, but is designed for use with the complete EV system. The EV system includes the EV kit, the 68HC16 µC module, USBTO232, and the HS I 2 C-compatible module. If the Windows software or HS I 2 C-compatible module is not required, order only the MAX1169 EV kit (instead of the entire EV system).
 
 ## MAX1169EVKIT Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                 |
-|---------------|-------|---------------------------------------------|
-| JU0-JU3       |     4 | 3-pin headers                               |
-| JU4, JU5      |     2 | 2-pin headers                               |
-| R1            |     1 | 4.7 Ω ±5% resistor (0603)                   |
-| R2            |     1 | 10 Ω ±5% resistor (0603)                    |
-| R3, R4        |     0 | Not installed, resistors                    |
-| R5            |     1 | 4.7k Ω ±5% resistor (0603)                  |
-| U1            |     1 | 16-bit ADC (14-pin TSSOP) Maxim MAX1169CCUD |
-| U2            |     1 | Op amp (5-pin SOT23) Maxim MAX4430EUK       |
-| -             |     1 | PCB: MAX1169EVKIT                           |
-| -             |     1 | MAX1169 EV kit software CD ROM              |
-| -             |     6 | Shunts                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU0-JU3 | 4 | 3-pin headers |
+| JU4, JU5 | 2 | 2-pin headers |
+| R1 | 1 | 4.7 Ω ±5% resistor (0603) |
+| R2 | 1 | 10 Ω ±5% resistor (0603) |
+| R3, R4 | 0 | Not installed, resistors |
+| R5 | 1 | 4.7k Ω ±5% resistor (0603) |
+| U1 | 1 | 16-bit ADC (14-pin TSSOP) Maxim MAX1169CCUD |
+| U2 | 1 | Op amp (5-pin SOT23) Maxim MAX4430EUK |
+| - | 1 | PCB: MAX1169EVKIT |
+| - | 1 | MAX1169 EV kit software CD ROM |
+| - | 6 | Shunts |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -67,31 +67,31 @@ Note: The MAX1169 software is included with the MAX1169 EV kit, but is designed 
 
 ## Component List
 
-| PART             |   QTY | DESCRIPTION                   |
-|------------------|-------|-------------------------------|
-| MAX1169EVKIT     |     1 | MAX1169 EV kit                |
-| 68HC16MODULE-DIP |     1 | 68HC16 µC module              |
-| HSI2CMOD         |     1 | HS I 2 C-compatible module    |
-| USBTO232+        |     1 | USB-to-COM port adapter board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1169EVKIT | 1 | MAX1169 EV kit |
+| 68HC16MODULE-DIP | 1 | 68HC16 µC module |
+| HSI2CMOD | 1 | HS I 2 C-compatible module |
+| USBTO232+ | 1 | USB-to-COM port adapter board |
 
 ## MAX1169EVKIT Files
 
-| FILE         | DESCRIPTION                                |
-|--------------|--------------------------------------------|
-| HELPFILE.HTM | MAX1169 EV kit help file                   |
-| INSTALL.EXE  | Installs the EV kit files on your computer |
-| KIT1169.C16  | Software loaded into the 68HC16 µC         |
-| MAX1169.EXE  | Application program                        |
-| UNINST.INI   | Uninstalls the EV kit software             |
+| FILE | DESCRIPTION |
+| - | - |
+| HELPFILE.HTM | MAX1169 EV kit help file |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| KIT1169.C16 | Software loaded into the 68HC16 µC |
+| MAX1169.EXE | Application program |
+| UNINST.INI | Uninstalls the EV kit software |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE             | WEBSITE                   |
-|-------------------------|-------------------|---------------------------|
-| Altera Corporation      | 800-800-3753      | www.altera.com            |
-| Digital Core Design     | (48) 32-282-82-66 | www.digitalcoredesign.com |
-| Fairchild Semiconductor | 888-522-5372      | www.fairchildsemi.com     |
-| TDK Corp.               | 847-803-6100      | www.component.tdk.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Altera Corporation | 800-800-3753 | www.altera.com |
+| Digital Core Design | (48) 32-282-82-66 | www.digitalcoredesign.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX1169 when contacting these component suppliers.
 
@@ -205,18 +205,18 @@ The MAX1169 EV kit board provides a proven layout for evaluating the MAX1169 16-
 
 Table 1. Software-Control Descriptions
 
-| DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                       |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Allows the COM port (virtual COM port) debug form to be visible or checks for module status                                                                                                                                                                                                                                                                                       |
-| Allows the user to view the help file or the software's about box                                                                                                                                                                                                                                                                                                                 |
-| Displays the AIN voltage and code                                                                                                                                                                                                                                                                                                                                                 |
-| Selects the I 2 C-compatible slave address while reading                                                                                                                                                                                                                                                                                                                          |
+| DESCRIPTION |
+| - |
+| Allows the COM port (virtual COM port) debug form to be visible or checks for module status |
+| Allows the user to view the help file or the software's about box |
+| Displays the AIN voltage and code |
+| Selects the I 2 C-compatible slave address while reading |
 | Allows the user to specify the actual reference value in the software. The EV kit software uses the value typed in the V REF field to translate the digital code to a voltage. The default is a +4.096V reference value. First measure the reference voltage of the MAX1169. Then, after typing in the measured reference value into the V REF field, press the Set V REF button. |
-| Performs a single-shot read operation                                                                                                                                                                                                                                                                                                                                             |
-| Performs a read operation specified by the control byte every 250ms. A blinking asterisk indicates AutoRead is active.                                                                                                                                                                                                                                                            |
-| Selects the I 2 C-compatible SCL frequency for data reception                                                                                                                                                                                                                                                                                                                     |
-| Selects the I 2 C-compatible SCL frequency for communication and arbitration                                                                                                                                                                                                                                                                                                      |
-| Displays the status of the 68HC16 module and HS I 2 C-compatible module when the module status is requested in the View menu                                                                                                                                                                                                                                                      |
+| Performs a single-shot read operation |
+| Performs a read operation specified by the control byte every 250ms. A blinking asterisk indicates AutoRead is active. |
+| Selects the I 2 C-compatible SCL frequency for data reception |
+| Selects the I 2 C-compatible SCL frequency for communication and arbitration |
+| Displays the status of the 68HC16 module and HS I 2 C-compatible module when the module status is requested in the View menu |
 
 <!-- image -->
 
@@ -226,37 +226,37 @@ Table 1. Software-Control Descriptions
 
 ## Table 2. Slave Address Bit 0 (ADD0)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION     |
-|----------|------------------|-----------------|
-| JU0      | 1-2*             | DVDD. ADD0 = 1. |
-| JU0      | 2-3              | DGND. ADD0 = 0. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU0 | 1-2* | DVDD. ADD0 = 1. |
+| JU0 | 2-3 | DGND. ADD0 = 0. |
 
 *Default configuration.
 
 ## Table 3. Slave Address Bit 1 (ADD1)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION     |
-|----------|------------------|-----------------|
-| JU1      | 1-2*             | DVDD. ADD1 = 1. |
-| JU1      | 2-3              | DGND. ADD1 = 0. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | DVDD. ADD1 = 1. |
+| JU1 | 2-3 | DGND. ADD1 = 0. |
 
 *Default configuration.
 
 ## Table 4. Slave Address Bit 2 (ADD2)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION     |
-|----------|------------------|-----------------|
-| JU2      | 1-2*             | DVDD. ADD2 = 1. |
-| JU2      | 2-3              | DGND. ADD2 = 0. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 | 1-2* | DVDD. ADD2 = 1. |
+| JU2 | 2-3 | DGND. ADD2 = 0. |
 
 *Default configuration.
 
 ## Table 5. Slave Address Bit 3 (ADD3)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION     |
-|----------|------------------|-----------------|
-| JU3      | 1-2*             | DVDD. ADD3 = 1. |
-| JU3      | 2-3              | DGND. ADD3 = 0. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU3 | 1-2* | DVDD. ADD3 = 1. |
+| JU3 | 2-3 | DGND. ADD3 = 0. |
 
 Figure 1. Main Window of the MAX1169 Evaluation Software
 
@@ -266,17 +266,17 @@ Figure 1. Main Window of the MAX1169 Evaluation Software
 
 ## Table 6. Reference Mode Select
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                            |
-|----------|------------------|------------------------------------------------------------------------|
-| JU4      | ON               | External reference mode enabled. Connect an external reference to REF. |
-| JU4      | OFF*             | Internal +4.096V reference mode enabled.                               |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU4 | ON | External reference mode enabled. Connect an external reference to REF. |
+| JU4 | OFF* | Internal +4.096V reference mode enabled. |
 
 ## Table 7. Analog Input Buffer
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                                                                      |
-|----------|------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU5      | ON               | The analog input buffer is connected to AIN. Ensure +5V is applied to the BUF+5 pad and -5V is applied to the BUF-5 pad. Ensure that the noninverting (+) input to the analog input buffer is not left floating. |
-| JU5      | OFF*             | The analog input buffer is disconnected from AIN.                                                                                                                                                                |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU5 | ON | The analog input buffer is connected to AIN. Ensure +5V is applied to the BUF+5 pad and -5V is applied to the BUF-5 pad. Ensure that the noninverting (+) input to the analog input buffer is not left floating. |
+| JU5 | OFF* | The analog input buffer is disconnected from AIN. |
 
 <!-- image -->
 

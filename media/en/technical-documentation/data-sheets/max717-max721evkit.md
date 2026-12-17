@@ -31,26 +31,26 @@ MAXIM
 
 <!-- image -->
 
-| Features                                                              |                |
-|-----------------------------------------------------------------------|----------------|
-| ← Low 0.9V to 5.5V Battery Operating Range                            |                |
-| ←Dual Regulated Outputs Main Output: 3.3V/5V Auxiliary Output: 5V/12V |                |
-| ◆ 87% Efficiency at 200mA                                             |                |
-| ← Efficiency PRAM Keep-Alive: 80% at 1mA ◆ 8W/in? Power Density       |                |
-| ◆ 60μA Quiescent Current                                              |                |
-| 20uA Shutdown Mode with VREF Alive (MAX720/MAX721 only)               | 717-721/EV Kit |
-| ← 500kHz Maximum Switching Frequency                                  |                |
-| ← ±1.5% VREF Tolerance Over Temp                                      |                |
-| ← Detect Output Power Failures                                        |                |
-| ◆ Detect Presence of AC Power                                         |                |
-| ← 16-Pin Narrow SO Packages                                           |                |
+| Features |  |
+| - | - |
+| ← Low 0.9V to 5.5V Battery Operating Range |  |
+| ←Dual Regulated Outputs Main Output: 3.3V/5V Auxiliary Output: 5V/12V |  |
+| ◆ 87% Efficiency at 200mA |  |
+| ← Efficiency PRAM Keep-Alive: 80% at 1mA ◆ 8W/in? Power Density |  |
+| ◆ 60μA Quiescent Current |  |
+| 20uA Shutdown Mode with VREF Alive (MAX720/MAX721 only) | 717-721/EV Kit |
+| ← 500kHz Maximum Switching Frequency |  |
+| ← ±1.5% VREF Tolerance Over Temp |  |
+| ← Detect Output Power Failures |  |
+| ◆ Detect Presence of AC Power |  |
+| ← 16-Pin Narrow SO Packages |  |
 
 ## Ordering Information
 
-| PART      | TEMP. RANGE   | PIN-PACKAGE   |
-|-----------|---------------|---------------|
-| MAX717CSE | 0°℃to+70℃     | 16 Narrow SO  |
-| MAX717C/D | 0°℃ to +70℃   | Dice*         |
+| PART | TEMP. RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX717CSE | 0°℃to+70℃ | 16 Narrow SO |
+| MAX717C/D | 0°℃ to +70℃ | Dice* |
 
 Ordering Information continued on last page.
 
@@ -66,16 +66,16 @@ Maxim Integrated Products 1
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| Supply Voltage (V+ to GND)                      | ..+7V, -0.3V         | ContinuousPowerDissipation            |                   |
-|-------------------------------------------------|----------------------|---------------------------------------|-------------------|
-| Switch Voltage (LX3 to GND) ....                | ...+7V,-0.3V         | up to +70°℃ .                         | ..696mW           |
-| Linear-Regulator Voltage (LIN to GND).          | ..+20V,-0.3V         | derate above +70°℃ .                  | .8.70mW/C         |
-| FeedbackVoltage(FB12 to GND).....               | ..+13V, -0.3V        | OperatingTemperatureRanges:           |                   |
-| AuxiliaryPin_Voltages                           |                      | MAX7__CSE                             | 0°C to +70°℃      |
-| (12ON,3/5,12/5,SHDN,LXB,BKUP,VREF,              |                      | MAX7__ESE                             | -40°℃ to +85°℃    |
-| PFO,DCIN,CS12,D12 toGND)...                     | -0.3V to (V+ + 0.3V) | JunctionTemperature                   | ...+150C          |
-| Ground Voltage Difference(AGND to GND)......... | ..±0.3V              | StorageTemperatureRange               | . -65°C to +160°℃ |
-| ReferenceCurrent(lvREF)....                     | 2.5mA                | LeadTemperature(soldering,10sec)..... | .·...+300°℃       |
+| Supply Voltage (V+ to GND) | ..+7V, -0.3V | ContinuousPowerDissipation |  |
+| - | - | - | - |
+| Switch Voltage (LX3 to GND) .... | ...+7V,-0.3V | up to +70°℃ . | ..696mW |
+| Linear-Regulator Voltage (LIN to GND). | ..+20V,-0.3V | derate above +70°℃ . | .8.70mW/C |
+| FeedbackVoltage(FB12 to GND)..... | ..+13V, -0.3V | OperatingTemperatureRanges: |  |
+| AuxiliaryPin_Voltages |  | MAX7__CSE | 0°C to +70°℃ |
+| (12ON,3/5,12/5,SHDN,LXB,BKUP,VREF, |  | MAX7__ESE | -40°℃ to +85°℃ |
+| PFO,DCIN,CS12,D12 toGND)... | -0.3V to (V+ + 0.3V) | JunctionTemperature | ...+150C |
+| Ground Voltage Difference(AGND to GND)......... | ..±0.3V | StorageTemperatureRange | . -65°C to +160°℃ |
+| ReferenceCurrent(lvREF).... | 2.5mA | LeadTemperature(soldering,10sec)..... | .·...+300°℃ |
 
 Stressesbeyondthoselistedunder'AbsoluteMaximumRatings'maycausepermanentdamagetothedevice.Thesearestressratingsonly,andfunctional operationofthedeviceattheseoranyotherconditionsbeyondthoseindicatedintheoperationalsectionsofthespecificationsisnotimplied.Exposureto absolutemaximumratingconditionsforextendedperiodsmayaffectdevicereliability.
 
@@ -83,29 +83,29 @@ Stressesbeyondthoselistedunder'AbsoluteMaximumRatings'maycausepermanentdamagetot
 
 (Circuit of Figure 1,VBATT1 =VBATT2 = 2.5V,TA = TMIN to,TMAX,unless otherwise noted.)
 
-| PARAMETER                                        | CONDITIONS                                                                                             |                          |                |   MIN | TYP   |   MAX | UNITS   |
-|--------------------------------------------------|--------------------------------------------------------------------------------------------------------|--------------------------|----------------|-------|-------|-------|---------|
-| Main Output Voltage- MainSMPS Mode               | 2V<VBATT1<3V, OmA<1LOAD<200mA, DCSOURCE=BKUP=OV (Note 1)                                               | 3/5 = 3V                 | MAX717/718/720 |  3.17 | 3.30  |  3.43 |         |
-|                                                  |                                                                                                        |                          | MAX719/MAX721  |  2.88 | 3.00  |  3.12 |         |
-|                                                  |                                                                                                        | 3/5=0V                   |                |  4.80 | 5.00  |  5.20 |         |
-| MainOutputVoltage- Linear-Regulator Mode         | 7V<DCSOURCE<18V, OmA<ILOAD<500mA, BKUP = OV                                                            | 3/5 = 3V                 | MAX717/718/720 |  3.17 | 3.30  |  3.43 | V       |
-|                                                  |                                                                                                        |                          | MAX719/MAX721  |  2.88 | 3.00  |  3.12 |         |
-|                                                  |                                                                                                        | 3/5 = 0V                 |                |  4.80 | 5.00  |  5.20 |         |
-| Main Output Voltage- Backup Mode                 | BKUP = 3V. 3/5 = 3V, OmA<ILOAD<1mA 2V<VBATT3<3V，                                                       |                          | MAX717/MAX718  |  3.17 | 3.30  |  3.43 | V       |
-|                                                  |                                                                                                        |                          | MAX719         |  2.88 | 3.00  |  3.12 |         |
-| Auxiliary Output Voltage                         | 2V<VBATT2<4V,                                                                                          |                          | 12/5 = 0V      |  4.80 | 5.00  |  5.20 | V       |
-|                                                  |                                                                                                        | VBATT1 = 2.5V,ILOAD= 0mA | 12/5 = 3V      | 11.54 | 12.00 | 12.48 |         |
-| Minimum Start-Up Supply Voltage(VBATT1)          | ILOAD = OmA                                                                                            |                          |                |       | 1.4   |   1.8 | V       |
-| Minimum Start-Up Supply Voltage (DCIN)           |                                                                                                        |                          |                |       | 7.3   |   7.6 | V       |
-| Current-SenseLimit Threshold                     | Measured at CS12, 3/5 =.3V                                                                             |                          |                |   170 | 200   |   230 | mv      |
-| Drive Output Current                             | Measured at D12,3/5=3V                                                                                 |                          |                |       | ±150  |       | mA      |
-| Linear-RegulatorOutput Sink Current              | LIN = 6V, 3/5 = 3V, measured at LIN                                                                    |                          |                |    20 | 50    |       | mA      |
-| Quiescent SupplyCurrent from3VouT(Note2)         | 12ON = OV,3/5= 3V,BKUP = OV or 3V,FB3 forced to 3.47V (MAX717/718/720),FB3forcedto3.15V(MAX719/MAX721) |                          |                |       |       |    60 | μA      |
-| BatteryQuiescentCurrent (VBATT1+VBATT2)          | 12ON = OV, 3/5 = 3V, BKUP = 0V or 3V                                                                   |                          |                |       | 09    |       | μA      |
-| Shutdown Battery Current                         | MAX720/MAX721,SHDN=0V                                                                                  |                          |                |       | 20    |    40 | μA      |
-| Battery Quiescent Current- Linear-Regulator Mode | DC source = 7V, 3/5 = 0V, measured at VBATT1                                                           |                          |                |   -10 |       |    10 | μA      |
-| Current-Backup Mode Backup-BatteryQuiescent      | DC source = OV, BKUP = 3V, 3/5 = 3V, measured at VBATT3, forced to3V                                   |                          |                |       | 70    |       | μA      |
-| Backup-Battery Current- Main Mode                | DC source =OV,BKUP=OV,3/5=OV,measured at VBATT3, forced to 3V                                          |                          |                |    -1 |       |     1 | mA      |
+| PARAMETER | CONDITIONS |  |  | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| Main Output Voltage- MainSMPS Mode | 2V<VBATT1<3V, OmA<1LOAD<200mA, DCSOURCE=BKUP=OV (Note 1) | 3/5 = 3V | MAX717/718/720 | 3.17 | 3.30 | 3.43 |  |
+|  |  |  | MAX719/MAX721 | 2.88 | 3.00 | 3.12 |  |
+|  |  | 3/5=0V |  | 4.80 | 5.00 | 5.20 |  |
+| MainOutputVoltage- Linear-Regulator Mode | 7V<DCSOURCE<18V, OmA<ILOAD<500mA, BKUP = OV | 3/5 = 3V | MAX717/718/720 | 3.17 | 3.30 | 3.43 | V |
+|  |  |  | MAX719/MAX721 | 2.88 | 3.00 | 3.12 |  |
+|  |  | 3/5 = 0V |  | 4.80 | 5.00 | 5.20 |  |
+| Main Output Voltage- Backup Mode | BKUP = 3V. 3/5 = 3V, OmA<ILOAD<1mA 2V<VBATT3<3V， |  | MAX717/MAX718 | 3.17 | 3.30 | 3.43 | V |
+|  |  |  | MAX719 | 2.88 | 3.00 | 3.12 |  |
+| Auxiliary Output Voltage | 2V<VBATT2<4V, |  | 12/5 = 0V | 4.80 | 5.00 | 5.20 | V |
+|  |  | VBATT1 = 2.5V,ILOAD= 0mA | 12/5 = 3V | 11.54 | 12.00 | 12.48 |  |
+| Minimum Start-Up Supply Voltage(VBATT1) | ILOAD = OmA |  |  |  | 1.4 | 1.8 | V |
+| Minimum Start-Up Supply Voltage (DCIN) |  |  |  |  | 7.3 | 7.6 | V |
+| Current-SenseLimit Threshold | Measured at CS12, 3/5 =.3V |  |  | 170 | 200 | 230 | mv |
+| Drive Output Current | Measured at D12,3/5=3V |  |  |  | ±150 |  | mA |
+| Linear-RegulatorOutput Sink Current | LIN = 6V, 3/5 = 3V, measured at LIN |  |  | 20 | 50 |  | mA |
+| Quiescent SupplyCurrent from3VouT(Note2) | 12ON = OV,3/5= 3V,BKUP = OV or 3V,FB3 forced to 3.47V (MAX717/718/720),FB3forcedto3.15V(MAX719/MAX721) |  |  |  |  | 60 | μA |
+| BatteryQuiescentCurrent (VBATT1+VBATT2) | 12ON = OV, 3/5 = 3V, BKUP = 0V or 3V |  |  |  | 09 |  | μA |
+| Shutdown Battery Current | MAX720/MAX721,SHDN=0V |  |  |  | 20 | 40 | μA |
+| Battery Quiescent Current- Linear-Regulator Mode | DC source = 7V, 3/5 = 0V, measured at VBATT1 |  |  | -10 |  | 10 | μA |
+| Current-Backup Mode Backup-BatteryQuiescent | DC source = OV, BKUP = 3V, 3/5 = 3V, measured at VBATT3, forced to3V |  |  |  | 70 |  | μA |
+| Backup-Battery Current- Main Mode | DC source =OV,BKUP=OV,3/5=OV,measured at VBATT3, forced to 3V |  |  | -1 |  | 1 | mA |
 
 MAXIM
 
@@ -117,19 +117,19 @@ MAXIM
 
 (Circuit of Figure 1, VBATT1 =VBATT2 = 2.5V, TA = TMIN to TMAX,unless otherwise noted.)
 
-| PARAMETER                                    | CONDITIONS                                              | MIN               |   TYP | MAX   |    |
-|----------------------------------------------|---------------------------------------------------------|-------------------|-------|-------|----|
-| Backup-Battery Current- Linear-RegulatorMode | DCsource=7V,3/5=0V,measured atVBATT3,forced to3V        | -1                |       | 1     | μA |
-| Reference Voltage                            | No VREFload                                             | 1.23              |  1.25 | 1.27  | V  |
-| Reference Load Regulation                    | 3/5=3V,-20μA<VREFload<250uA TA = +25°C                  |                   |    10 | 20    | mV |
-| Reference Load Regulation                    | 3/5=3V,-20μA<VREFload<250uA TA = +25°C                  | TA = TMIN to TMAX |       | 25    | mV |
-| Power-FailThreshold                          | 3/5=oVor3V,fallingedge,referred tono-load outputvoltage | -4                |    -6 | -8    | %  |
-| Power-FailHysteresis                         | 3/5 = 0V or 3V                                          |                   |     2 |       | %  |
-| PFO, DCIN Output Voltage Low                 | ISINK = 2mA, 3/5 = 12ON = 0V ‘                          |                   |       | 0.4   | V  |
-| PFO, DCIN Output Current High                | VoUT = 2.8V, 3/5 = 3V                                   |                   |       | 1     | μA |
-| Logic Input Voltage Low                      | Measuredat 12ON,12/5,BKUP,3/5.SHDN                      |                   |       | 0.4   | v  |
-| Logic Input Voltage High                     | Measuredat12ON,12/5,BKUP,3/5,SHDN                       | 1.6               |       |       | V  |
-| Logic Input Current                          |                                                         |                   |       | ±100  | nA |
+| PARAMETER | CONDITIONS | MIN | TYP | MAX |  |
+| - | - | - | - | - | - |
+| Backup-Battery Current- Linear-RegulatorMode | DCsource=7V,3/5=0V,measured atVBATT3,forced to3V | -1 |  | 1 | μA |
+| Reference Voltage | No VREFload | 1.23 | 1.25 | 1.27 | V |
+| Reference Load Regulation | 3/5=3V,-20μA<VREFload<250uA TA = +25°C |  | 10 | 20 | mV |
+| Reference Load Regulation | 3/5=3V,-20μA<VREFload<250uA TA = +25°C | TA = TMIN to TMAX |  | 25 | mV |
+| Power-FailThreshold | 3/5=oVor3V,fallingedge,referred tono-load outputvoltage | -4 | -6 | -8 | % |
+| Power-FailHysteresis | 3/5 = 0V or 3V |  | 2 |  | % |
+| PFO, DCIN Output Voltage Low | ISINK = 2mA, 3/5 = 12ON = 0V ‘ |  |  | 0.4 | V |
+| PFO, DCIN Output Current High | VoUT = 2.8V, 3/5 = 3V |  |  | 1 | μA |
+| Logic Input Voltage Low | Measuredat 12ON,12/5,BKUP,3/5.SHDN |  |  | 0.4 | v |
+| Logic Input Voltage High | Measuredat12ON,12/5,BKUP,3/5,SHDN | 1.6 |  |  | V |
+| Logic Input Current |  |  |  | ±100 | nA |
 
 Note 1: The main SMPS output voltage at fulload current is guaranteed by measuring LX3 switch on resistance and peak current-limit threshold.
 
@@ -157,39 +157,39 @@ MAX717-721/EV Kit
 
 ## Pin Description
 
-| PIN    | PIN        | PIN        | NAME   | FUNCTION                                                                                                                                                                                        |
-|--------|------------|------------|--------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MAX717 | MAX718/719 | MAX720/721 | NAME   | FUNCTION                                                                                                                                                                                        |
-| 1      | 1          | 一          | BKUP   | Battery.Backup.WhenBKUP input ishigh,the lithiumbackupSMPSison and the main SMPS is off.                                                                                                        |
-| 一      | 一          | 1          | SHDN   | If thelinearregulatorispoweredup,SHDNisoverridden. ShutdownInputdisablesbothSMPSs_whenlow,butthereferenceremainsalive.                                                                          |
-| 2      | 2          | 2          | 12ON   | 12V SMPS On/Off Control Input enables the auxiliary (5V/12V) SMPS when high.                                                                                                                    |
-| 二      |            |            | 3/5    | Selects themainoutputvoltagesetting:5Vwhenlow.                                                                                                                                                  |
-| 3      | 二          | 4          | DCIN   | Detects presence of a DC souirce. Open-drain output; goes low when LIN is pulled high.                                                                                                          |
-| 4      | 4          | 5          | 12/5   | Selects the auxiliaryoutputvoltagesetting,12Vwhen high.                                                                                                                                         |
-| 5      | 5          | 6          | VREF   | 1.250VReferenceVoltageOutput.Bypasswith0.22uFcapacitortoAGND (0.1uFif thereisnoexternal referenceload).Maximumloadcapabilityis250uA source,20uA sink.                                           |
-| 6      | 6          | 7          | AGND   | QuietAnalogGround                                                                                                                                                                               |
-| 7      | 7          | 二          | LXB    | N-Channel MOSFETDrainforthelithiumbackupSMPS                                                                                                                                                    |
-| 8      | 8          | 8          | FB3    | FeedbackInput forthemainoutput(forallmodes)                                                                                                                                                     |
-| 6      | 9          | 6          | PFO    | put isoutofregulationby6%ormore.                                                                                                                                                                |
-| 10     | 10         | 10         | FB12   | FeedbackInput for the auxiliary (+12V)SMPS                                                                                                                                                      |
-| 11     | 11         | 11         | CS12   | Current-SenseInputforthe+12VSMPScontroller.200mVcorrespondswiththe maximumcurrent-limitthreshold.                                                                                               |
-| 12     | 12         | 12         | D12    | Driverforthe+12VSMPSN-Channel PowerMOSFET.SwingsfromGND toV+.                                                                                                                                   |
-| 13     | 13         | 13         | LIN    | Linear-RegulatorControllerOutputdrivesexternalPNPpasstransistor.Open- drainN-channeloutput.ThemainSMPSautomaticallyshutsoffwhenthevolt- ageat LINreaches7.3V,and turnsbackonwhenLiNfallsto6.5V. |
-| 14     | 14         | 14         | GND    | PowerGround                                                                                                                                                                                     |
-| 15     | 15         | 15         | LX3    | 1.2A,0.4QN-ChannelPowerMOSFETDrainforthe mainSMPS                                                                                                                                               |
-| 16     | 16         | 16         | V+     | ICSubstrate,automaticallyswitchedtothemostpositiveofeitherthemainout- put or the auxiliary(+12V)output.Bypass toGNDwith 0.1μF.                                                                  |
+| PIN | PIN | PIN | NAME | FUNCTION |
+| - | - | - | - | - |
+| MAX717 | MAX718/719 | MAX720/721 | NAME | FUNCTION |
+| 1 | 1 | 一 | BKUP | Battery.Backup.WhenBKUP input ishigh,the lithiumbackupSMPSison and the main SMPS is off. |
+| 一 | 一 | 1 | SHDN | If thelinearregulatorispoweredup,SHDNisoverridden. ShutdownInputdisablesbothSMPSs_whenlow,butthereferenceremainsalive. |
+| 2 | 2 | 2 | 12ON | 12V SMPS On/Off Control Input enables the auxiliary (5V/12V) SMPS when high. |
+| 二 |  |  | 3/5 | Selects themainoutputvoltagesetting:5Vwhenlow. |
+| 3 | 二 | 4 | DCIN | Detects presence of a DC souirce. Open-drain output; goes low when LIN is pulled high. |
+| 4 | 4 | 5 | 12/5 | Selects the auxiliaryoutputvoltagesetting,12Vwhen high. |
+| 5 | 5 | 6 | VREF | 1.250VReferenceVoltageOutput.Bypasswith0.22uFcapacitortoAGND (0.1uFif thereisnoexternal referenceload).Maximumloadcapabilityis250uA source,20uA sink. |
+| 6 | 6 | 7 | AGND | QuietAnalogGround |
+| 7 | 7 | 二 | LXB | N-Channel MOSFETDrainforthelithiumbackupSMPS |
+| 8 | 8 | 8 | FB3 | FeedbackInput forthemainoutput(forallmodes) |
+| 6 | 9 | 6 | PFO | put isoutofregulationby6%ormore. |
+| 10 | 10 | 10 | FB12 | FeedbackInput for the auxiliary (+12V)SMPS |
+| 11 | 11 | 11 | CS12 | Current-SenseInputforthe+12VSMPScontroller.200mVcorrespondswiththe maximumcurrent-limitthreshold. |
+| 12 | 12 | 12 | D12 | Driverforthe+12VSMPSN-Channel PowerMOSFET.SwingsfromGND toV+. |
+| 13 | 13 | 13 | LIN | Linear-RegulatorControllerOutputdrivesexternalPNPpasstransistor.Open- drainN-channeloutput.ThemainSMPSautomaticallyshutsoffwhenthevolt- ageat LINreaches7.3V,and turnsbackonwhenLiNfallsto6.5V. |
+| 14 | 14 | 14 | GND | PowerGround |
+| 15 | 15 | 15 | LX3 | 1.2A,0.4QN-ChannelPowerMOSFETDrainforthe mainSMPS |
+| 16 | 16 | 16 | V+ | ICSubstrate,automaticallyswitchedtothemostpositiveofeitherthemainout- put or the auxiliary(+12V)output.Bypass toGNDwith 0.1μF. |
 
 ## Possible Dua!-Output Voltage Combinations
 
 Therefore,thosedeviceshaveatotalshutdownmodein place of thelow-powerlithium-backupSMPSmode.The MAX717 has no 5V setting for its main SMPS.
 
-| Device   | Main jndino      | DCIN Detect Output   | Lithium- Backup Power Supply   | Shutdown   |
-|----------|------------------|----------------------|--------------------------------|------------|
-| MAX717   | 3.3V Fixed       | Yes                  | Yes                            | No         |
-| MAX718   | 3.3V/5V Switched | No                   | Yes                            | No         |
-| MAX719   | 3.0V/5V Switched | No                   | Yes                            | No         |
-| MAX720   | 3.3V/5V Switched | Yes                  | No                             | Yes        |
-| MAX721   | 3.0V/5V Switched | Yes                  | No                             | Yes        |
+| Device | Main jndino | DCIN Detect Output | Lithium- Backup Power Supply | Shutdown |
+| - | - | - | - | - |
+| MAX717 | 3.3V Fixed | Yes | Yes | No |
+| MAX718 | 3.3V/5V Switched | No | Yes | No |
+| MAX719 | 3.0V/5V Switched | No | Yes | No |
+| MAX720 | 3.3V/5V Switched | Yes | No | Yes |
+| MAX721 | 3.0V/5V Switched | Yes | No | Yes |
 
 <!-- image -->
 
@@ -369,22 +369,22 @@ Adjust the supply up to two or three volts. Set the BKUP and 3/5 switches low, a
 
 ## MAX718 EV Kit Componont List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                   | SOURCE                               |
-|---------------|-------|-----------------------------------------------|--------------------------------------|
-| C1            |     1 | 100uF, 10V E-size SMT tantalum capacitor      | Matsuo 267M1002-107                  |
-| C2            |     1 | 47uF, 16V E-size SMT tantalum capacitor       | Matsuo 267M1602-476                  |
-| C3            |     1 | 0.22uF 1206-size ceramic capacitor            | Murata-ErieGRM42-6X7R224K025V        |
-| C4            |     1 | 0.1μF1206-size ceramic capacitor              | Murata-ErieGRM42-6X7R104K025V        |
-| C5            |     1 | 150uF,6.3VE-size SMT tantalumcapacitor        | Matsuo267M6301-157                   |
-| L1, L2        |     2 | 22uH,1A SMT inductors                         | Sumida CD54-220                      |
-| L3            |     1 | 220uH 1210-size chip inductor                 | Sprague GLA22110                     |
-| R1            |     1 | 0.22Ω±10%1206-sizechipresistor                | OhmtekL1206LR220LBT or IMS RC-I-1206 |
-| R2            |     1 | 330Ω±5%1206-size chipresistor                 |                                      |
-| D1,D2         |     2 | 1ASchottkyrectifiers,1N5817equivalent         | NIEC EC15QS02L                       |
-| D3            |     1 | 1A silicon rectifier, 1N4001 equivalent       | NIEC EC10DS1                         |
-| D4            |     1 | Signal diode                                  | Motorola1N4148or1N914                |
-| Q1            |     1 | 0.25Ωlogic-level N-channel MOSFET,SO-8package | 1/2 Siliconix Si9942DY.              |
-| Q2            |     1 | Power PNP transistor, D-PAK                   | Motorola MJD2955                     |
+| DESIGNATION | QTY | DESCRIPTION | SOURCE |
+| - | - | - | - |
+| C1 | 1 | 100uF, 10V E-size SMT tantalum capacitor | Matsuo 267M1002-107 |
+| C2 | 1 | 47uF, 16V E-size SMT tantalum capacitor | Matsuo 267M1602-476 |
+| C3 | 1 | 0.22uF 1206-size ceramic capacitor | Murata-ErieGRM42-6X7R224K025V |
+| C4 | 1 | 0.1μF1206-size ceramic capacitor | Murata-ErieGRM42-6X7R104K025V |
+| C5 | 1 | 150uF,6.3VE-size SMT tantalumcapacitor | Matsuo267M6301-157 |
+| L1, L2 | 2 | 22uH,1A SMT inductors | Sumida CD54-220 |
+| L3 | 1 | 220uH 1210-size chip inductor | Sprague GLA22110 |
+| R1 | 1 | 0.22Ω±10%1206-sizechipresistor | OhmtekL1206LR220LBT or IMS RC-I-1206 |
+| R2 | 1 | 330Ω±5%1206-size chipresistor |  |
+| D1,D2 | 2 | 1ASchottkyrectifiers,1N5817equivalent | NIEC EC15QS02L |
+| D3 | 1 | 1A silicon rectifier, 1N4001 equivalent | NIEC EC10DS1 |
+| D4 | 1 | Signal diode | Motorola1N4148or1N914 |
+| Q1 | 1 | 0.25Ωlogic-level N-channel MOSFET,SO-8package | 1/2 Siliconix Si9942DY. |
+| Q2 | 1 | Power PNP transistor, D-PAK | Motorola MJD2955 |
 
 IMS Matsuo USA Matsuo Japan Motorola Murata-Erie NIEC
 
@@ -452,22 +452,22 @@ Figure10.MAx718EVKIT-SOcanalsobefittedfortheMAx717 andMAX719.
 
 ## Ordoring Informatlon (continued)
 
-| PART           | TEMP. RANGE    | PIN-PACKAGE                   |
-|----------------|----------------|-------------------------------|
-| MAX717ESE      | -40'℃to +85'℃  | 16 NarrowSO                   |
-| MAX718CSE      | 0'C to +70°℃   | 16 NarrowSO                   |
-| MAX718C/D      | 0'C to+70℃     | Dice*                         |
-| MAX718ESE      | -40'℃ to +85'℃ | 16 NarrowSO                   |
-| MAX719CSE      | 0'C to +70'℃   | 16 NarrowSO                   |
-| MAX719C/D      | 0'C to +70'℃   | Dice*                         |
-| MAX719ESE      | -40'℃ to +85°℃ | 16 NarrowSO                   |
-| MAX720CSE      | 0°℃ to+70'℃    | 16 NarrowSO                   |
-| MAX720C/D      | 0'℃ to +70'℃   | Dice*                         |
-| MAX720ESE      | -40'C to +85°℃ | 16 Narrow SO                  |
-| MAX721CSE      | o°℃ to +70'℃   | 16NarrowSO                    |
-| MAX721C/D      | 0'C to+70'℃    | Dice*                         |
-| MAX721ESE      | -40°℃ to +85°℃ | 16 Narrow SO                  |
-| MAX718EVKIT-SO | 0°℃ to +70°℃   | Surface-Mount EvaluationBoard |
+| PART | TEMP. RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX717ESE | -40'℃to +85'℃ | 16 NarrowSO |
+| MAX718CSE | 0'C to +70°℃ | 16 NarrowSO |
+| MAX718C/D | 0'C to+70℃ | Dice* |
+| MAX718ESE | -40'℃ to +85'℃ | 16 NarrowSO |
+| MAX719CSE | 0'C to +70'℃ | 16 NarrowSO |
+| MAX719C/D | 0'C to +70'℃ | Dice* |
+| MAX719ESE | -40'℃ to +85°℃ | 16 NarrowSO |
+| MAX720CSE | 0°℃ to+70'℃ | 16 NarrowSO |
+| MAX720C/D | 0'℃ to +70'℃ | Dice* |
+| MAX720ESE | -40'C to +85°℃ | 16 Narrow SO |
+| MAX721CSE | o°℃ to +70'℃ | 16NarrowSO |
+| MAX721C/D | 0'C to+70'℃ | Dice* |
+| MAX721ESE | -40°℃ to +85°℃ | 16 Narrow SO |
+| MAX718EVKIT-SO | 0°℃ to +70°℃ | Surface-Mount EvaluationBoard |
 
 ## Pin Conflgurations (continued)
 

@@ -35,26 +35,26 @@ REV. A
 
 ## ADSP-2191M
 
-| INTEGRATION FEATURES 160K Bytes On-Chip RAMConfigured as 32K Words 24-Bit Memory RAM and 32K Words 16-Bit Memory RAM                                                                                                 |
-|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Dual-Purpose 24-Bit Memory for Both Instruction and Data Storage                                                                                                                                                     |
-| Independent ALU, Multiplier/Accumulator, and Barrel Shifter Computational Units with Dual 40-Bit Accumulators                                                                                                        |
-| Unified Memory Space Allows Flexible Address Genera- tion, Using Two Independent DAG Units                                                                                                                           |
-| Powerful Program Sequencer Provides Zero-Overhead Looping and Conditional Instruction Execution Enhanced Interrupt Controller Enables Programming of Interrupt Priorities and Nesting Modes                          |
-| SYSTEM INTERFACE FEATURES Host Port with DMA Capability for Glueless 8- or 16-Bit                                                                                                                                    |
-| Host Interface 16-Bit External Memory Interface for up to 16M Words of Addressable Memory Space                                                                                                                      |
+| INTEGRATION FEATURES 160K Bytes On-Chip RAMConfigured as 32K Words 24-Bit Memory RAM and 32K Words 16-Bit Memory RAM |
+| - |
+| Dual-Purpose 24-Bit Memory for Both Instruction and Data Storage |
+| Independent ALU, Multiplier/Accumulator, and Barrel Shifter Computational Units with Dual 40-Bit Accumulators |
+| Unified Memory Space Allows Flexible Address Genera- tion, Using Two Independent DAG Units |
+| Powerful Program Sequencer Provides Zero-Overhead Looping and Conditional Instruction Execution Enhanced Interrupt Controller Enables Programming of Interrupt Priorities and Nesting Modes |
+| SYSTEM INTERFACE FEATURES Host Port with DMA Capability for Glueless 8- or 16-Bit |
+| Host Interface 16-Bit External Memory Interface for up to 16M Words of Addressable Memory Space |
 | Three Full-Duplex Multichannel Serial Ports, with Support for H.100 and up to 128 TDM Channels with A-Law and 𝛍 -Law Companding Optimized for Telecom- munications Systems Two SPI-Compatible Ports with DMA Support |
-| 16 General-Purpose I/O Pins with Integrated Interrupt Support Three Programmable Interval Timers withPWM                                                                                                             |
-| Generation, PWMCapture/Pulsewidth Measurement, and External Event Counter Capabilities                                                                                                                               |
-| for High I/O Throughput Boot ROM for Automatic Booting from External 8- or 16-Bit Host Device, SPI ROM, or UART with Autobaud Detection                                                                              |
-| Programmable PLL Supports 1 × to 32 × Input Frequency Multiplication and Can Be Altered during Runtime IEEE JTAG Standard 1149.1 Test Access Port Supports On-Chip Emulation and System Debugging                    |
-| 2.5 V Internal Operation and 3.3 V I/O                                                                                                                                                                               |
-| 144-Lead LQFP and 144-Ball Mini-BGA                                                                                                                                                                                  |
-| Packages                                                                                                                                                                                                             |
-| to 11 DMAChannels Can Be Active at Any Given                                                                                                                                                                         |
-| Up On-Chip                                                                                                                                                                                                           |
-| UART Port with DMA Support                                                                                                                                                                                           |
-| Time                                                                                                                                                                                                                 |
+| 16 General-Purpose I/O Pins with Integrated Interrupt Support Three Programmable Interval Timers withPWM |
+| Generation, PWMCapture/Pulsewidth Measurement, and External Event Counter Capabilities |
+| for High I/O Throughput Boot ROM for Automatic Booting from External 8- or 16-Bit Host Device, SPI ROM, or UART with Autobaud Detection |
+| Programmable PLL Supports 1 × to 32 × Input Frequency Multiplication and Can Be Altered during Runtime IEEE JTAG Standard 1149.1 Test Access Port Supports On-Chip Emulation and System Debugging |
+| 2.5 V Internal Operation and 3.3 V I/O |
+| 144-Lead LQFP and 144-Ball Mini-BGA |
+| Packages |
+| to 11 DMAChannels Can Be Active at Any Given |
+| Up On-Chip |
+| UART Port with DMA Support |
+| Time |
 
 TABLE OF CONTENTS
 
@@ -281,16 +281,16 @@ Table 2 shows the ID and priority at reset of each of the peripheral interrupts.
 
 ## Table 1. Interrupt Priorities/Addresses
 
-| Interrupt                                                                                                                                                                                                                                                                | IMASK/ IRPTL              | Vector Address 1                                                                                                 |
-|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------|------------------------------------------------------------------------------------------------------------------|
+| Interrupt | IMASK/ IRPTL | Vector Address 1 |
+| - | - | - |
 | Emulator (NMI)- Highest Priority Reset (NMI) Power-Down (NMI) Loop and PC Stack Emulation Kernel User Assigned Interrupt User Assigned Interrupt User Assigned Interrupt User Assigned Interrupt User Assigned Interrupt User Assigned Interrupt User Assigned Interrupt | NA 0 1 2 3 4 5 6 7 8 9 10 | NA 0x00 0000 0x00 0020 0x00 0040 0x00 0060 0x00 0080 0x00 00A0 0x00 00C0 0x00 00E0 0x00 0100 0x00 0120 0x00 0140 |
 
 1 These interrupt vectors start at address 0x10000 when the DSP is in 'no-boot,' run from external memory mode.
 
 Table 2. Peripheral Interrupts and Priority at Reset
 
-| Interrupt                                                                                                                                                                               | ID                        | Reset Priority            |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------|---------------------------|
+| Interrupt | ID | Reset Priority |
+| - | - | - |
 | Slave DMA/Host Port Interface SPORT0 Receive SPORT0 Transmit SPORT1 Receive SPORT1 Transmit SPORT2 Receive/SPI0 SPORT2 Transmit/SPI1 UART Receive UART Transmit Timer 0 Timer 1 Timer 2 | 0 1 2 3 4 5 6 7 8 9 10 11 | 0 1 2 3 4 5 6 7 8 9 10 11 |
 
 Interrupt routines can either be nested with higher priority interrupts taking precedence or processed sequentially. Interrupts can be masked or unmasked with the IMASK register. Individual interrupt requests are logically ANDed with the bits in IMASK; the highest priority unmasked interrupt is then selected. The emulation, power-down, and reset interrupts are nonmaskable with the IMASK register, but software can use the DIS INT instruction to mask the power-down interrupt.
@@ -301,17 +301,17 @@ The general-purpose Programmable Flag (PFx) pins can be configured as outputs, c
 
 Table 3. Interrupt Control (ICNTL) Register Bits
 
-| Bit   | Description                 |
-|-------|-----------------------------|
-| 0-3   | Reserved                    |
-| 4     | Interrupt Nesting Enable    |
-| 5     | Global Interrupt Enable     |
-| 6     | Reserved                    |
-| 7     | MAC-Biased Rounding Enable  |
-| 8-9   | Reserved                    |
-| 10    | PC Stack Interrupt Enable   |
-| 11    | Loop Stack Interrupt Enable |
-| 12-15 | Reserved                    |
+| Bit | Description |
+| - | - |
+| 0-3 | Reserved |
+| 4 | Interrupt Nesting Enable |
+| 5 | Global Interrupt Enable |
+| 6 | Reserved |
+| 7 | MAC-Biased Rounding Enable |
+| 8-9 | Reserved |
+| 10 | PC Stack Interrupt Enable |
+| 11 | Loop Stack Interrupt Enable |
+| 12-15 | Reserved |
 
 The IRPTL register is used to force and clear interrupts. Onchip stacks preserve the processor status and are automatically maintained during interrupt handling. To support interrupt, loop, and subroutine nesting, the PC stack is 33 levels deep, the loop stack is eight levels deep, and the status stack is 16 levels deep. To prevent stack overflow, the PC stack can generate a stack-level interrupt if the PC stack falls below three locations full or rises above 28 locations full.
 
@@ -331,8 +331,8 @@ All DMA transfers use the DMA bus shown in the functional block diagram on Page 
 
 Table 4. I/O Bus Arbitration Priority
 
-| DMABus Master                                                                                                                                                                                                            | Arbitration Priority                     |
-|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------|
+| DMABus Master | Arbitration Priority |
+| - | - |
 | SPORT0 ReceiveDMA SPORT1 ReceiveDMA SPORT2 ReceiveDMA SPORT0 TransmitDMA SPORT1 TransmitDMA SPORT2 TransmitDMA SPI0 Receive/TransmitDMA SPI1 Receive/TransmitDMA UART ReceiveDMA UART TransmitDMA Host PortDMA MemoryDMA | 0-Highest 1 2 3 4 5 6 7 8 9 10 11-Lowest |
 
 ## Host Port
@@ -359,13 +359,13 @@ Two mode bits in the Host Port configuration register HPCR [7:6] define the func
 
 Table 5. Host Port Acknowledge Mode Selection
 
-| Values Driven At Reset   | Values Driven At Reset   | HPCR [7:6] Initial Values   | HPCR [7:6] Initial Values   | Acknowledge   |
-|--------------------------|--------------------------|-----------------------------|-----------------------------|---------------|
-| HACK_P                   | HACK                     | Bit 7                       | Bit 6                       | Mode          |
-| 0                        | 0                        | 0                           | 1                           | Ready Mode    |
-| 0                        | 1                        | 0                           | 0                           | ACK Mode      |
-| 1                        | 0                        | 0                           | 0                           | ACK Mode      |
-| 1                        | 1                        | 0                           | 1                           | Ready Mode    |
+| Values Driven At Reset | Values Driven At Reset | HPCR [7:6] Initial Values | HPCR [7:6] Initial Values | Acknowledge |
+| - | - | - | - | - |
+| HACK_P | HACK | Bit 7 | Bit 6 | Mode |
+| 0 | 0 | 0 | 1 | Ready Mode |
+| 0 | 1 | 0 | 0 | ACK Mode |
+| 1 | 0 | 0 | 0 | ACK Mode |
+| 1 | 1 | 0 | 1 | Ready Mode |
 
 The functional modes selected by HPCR [7:6] are as follows (assuming active high signal):
 
@@ -559,16 +559,16 @@ The ADSP-2191M has five mechanisms (listed in Table 6) for automatically loading
 
 ## Table 6. Select Boot Mode (OPMODE, BMODE1, and BMODE0)
 
-|   OPMODE |   BMODE1 |   BMODE0 | Function                                       |
-|----------|----------|----------|------------------------------------------------|
-|        0 |        0 |        0 | Execute from external memory 16 bits (No Boot) |
-|        0 |        0 |        1 | Boot from EPROM                                |
-|        0 |        1 |        0 | Boot from Host                                 |
-|        0 |        1 |        1 | Reserved                                       |
-|        1 |        0 |        0 | Execute from external memory 8 bits (No Boot)  |
-|        1 |        0 |        1 | Boot from UART                                 |
-|        1 |        1 |        0 | Boot from SPI, up to 4K bits                   |
-|        1 |        1 |        1 | Boot from SPI, >4K bits up to 512K bits        |
+| OPMODE | BMODE1 | BMODE0 | Function |
+| - | - | - | - |
+| 0 | 0 | 0 | Execute from external memory 16 bits (No Boot) |
+| 0 | 0 | 1 | Boot from EPROM |
+| 0 | 1 | 0 | Boot from Host |
+| 0 | 1 | 1 | Reserved |
+| 1 | 0 | 0 | Execute from external memory 8 bits (No Boot) |
+| 1 | 0 | 1 | Boot from UART |
+| 1 | 1 | 0 | Boot from SPI, up to 4K bits |
+| 1 | 1 | 1 | Boot from SPI, >4K bits up to 512K bits |
 
 The OPMODE, BMODE1, and BMODE0 pins, sampled during hardware reset, and three bits in the Reset Configuration Register implement these modes:
 
@@ -685,8 +685,8 @@ For details on target board design issues including: single processor connection
 
 Table 7. Pin Function Descriptions
 
-|                                                                                                                                                             | Type                                                                                                | Function                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|  | Type | Function |
+| - | - | - |
 | Pin A21-0 D7-0 D15 /PF15 /SPI1SEL7 D14 /PF14 /SPI0SEL7 D13 /PF12 /SPI1SEL6 D12 /PF12 /SPI0SEL6 D11 /PF11 /SPI1SEL5 D10 /PF10 /SPI0SEL5 D9 /PF9 /SPI1SEL4 D8 | O/T I/O/T I/O/T I/O I I/O/T I/O I I/O/T I/O I I/O/T I/O I I/O/T I/O I I/O/T I/O I I/O/T I/O I I/O/T | External Port Address Bus External Port Data Bus, least significant 8 bits Data 15 (if 16-bit external bus)/Programmable Flags 15 (if 8-bit external bus)/SPI1 Slave Select output 7 (if 8-bit external bus, when SPI1 enabled) Data 14 (if 16-bit external bus)/Programmable Flags 14 (if 8-bit external bus)/SPI0 Slave Select output 7 (if 8-bit external bus, when SPI0 enabled) Data 13 (if 16-bit external bus)/Programmable Flags 13 (if 8-bit external bus)/SPI1 Slave Select output 6 (if 8-bit external bus, when SPI1 enabled) Data 12 (if 16-bit external bus)/Programmable Flags 12 (if 8-bit external bus)/SPI0 Slave Select output 6 (if 8-bit external bus, when SPI0 enabled) Data 11 (if 16-bit external bus)/Programmable Flags 11 (if 8-bit external bus)/SPI1 Slave Select output 5 (if 8-bit external bus, when SPI1 enabled) Data 10 (if 16-bit external bus)/Programmable Flags 10 (if 8-bit external bus)/SPI0 Slave Select output 5 (if 8-bit external bus, when SPI0 enabled) Data 9 (if 16-bit external bus)/Programmable Flags 9 (if 8-bit external bus)/SPI1 Slave Select output 4 (if 8-bit external bus, when SPI1 enabled) Data 8 (if 16-bit external bus)/Programmable Flags 8 (if 8-bit external bus)/SPI0 Slave Select |
 
 ## Additional Information
@@ -707,70 +707,70 @@ The following symbols appear in the Type column of Table 7: G = Ground, I = Inpu
 
 Table 7. Pin Function Descriptions  (continued)
 
-| Pin                  | Type        | Function                                                                                              |
-|----------------------|-------------|-------------------------------------------------------------------------------------------------------|
-| PF5 /SPI1SEL2 /MSEL5 | I/O/T I I   | Programmable Flags 5/SPI1 Slave Select output 2 (when SPI0 enabled)/Multiplier Select 5 (during boot) |
-| PF4                  | I/O/T       | Programmable Flags 4/SPI0 Slave Select output 2 (when SPI0 enabled)/Multiplier Select 4               |
-| /SPI0SEL2 /MSEL4     | I I         | (during boot)                                                                                         |
-| PF3 /SPI1SEL1 /MSEL3 | I/O/T I I   | Programmable Flags 3/SPI1 Slave Select output 1 (when SPI0 enabled)/Multiplier Select 3 (during boot) |
-| PF2 /SPI0SEL1 /MSEL2 | I/O/T I     | Programmable Flags 2/SPI0 Slave Select output 1 (when SPI0 enabled)/Multiplier Select 2 (during boot) |
-| PF1 /SPISS1 /MSEL1   | I I/O/T I I | Programmable Flags 1/SPI1 Slave Select input (when SPI1 enabled)/Multiplier Select 1 (during boot)    |
-| PF0 /SPISS0 /MSEL0   | I/O/T I I   | Programmable Flags 0/SPI0 Slave Select input (when SPI0 enabled)/Multiplier Select 0 (during boot)    |
-| RD                   | O/T         | External Port Read Strobe                                                                             |
-| WR                   | O/T         | External Port Write Strobe                                                                            |
-| ACK                  | I           | External Port Access Ready Acknowledge                                                                |
-| BMS                  | O/T         | External Port Boot Space Select                                                                       |
-| IOMS                 | O/T         | External Port IO Space Select                                                                         |
-| MS3-0                | O/T         | External Port Memory Space Selects                                                                    |
-| BR                   | I           | External Port Bus Request                                                                             |
-| BG BGH               | O           | External Port Bus Grant External Port Bus Grant                                                       |
-|                      | O I/O/T     | Hang                                                                                                  |
-| HAD15-0              |             | Host Port Multiplexed Address and Data Bus                                                            |
-| HA16                 | I           | Host Port MSB of Address Bus                                                                          |
-| HACK_P               | I           | Host Port ACK Polarity                                                                                |
-| HRD                  | I           | Host Port Read Strobe                                                                                 |
-| HWR                  | I           | Host Port Write Strobe                                                                                |
-| HACK                 | O           | Host Port Access Ready Acknowledge                                                                    |
-| HALE                 | I           | Host Port Address Latch Strobe or Address Cycle Control                                               |
-| HCMS                 | I           | Host Port Internal Memory-Internal I/O Memory-Boot Memory Select                                      |
-| HCIOMS               | I           | Host Port Internal I/O Memory Select                                                                  |
-| CLKIN                | I           | Clock Input/Oscillator Input                                                                          |
-| XTAL                 | O           | Oscillator Output                                                                                     |
-| BMODE1-0             | I           | Boot Mode 1-0. The BMODE1 and BMODE0 pins have 85 k Ω internal pull-up resistors.                     |
-| OPMODE               | I           | Operating Mode. The OPMODE pin has a 85 k Ω internal pull-up resistor.                                |
-| CLKOUT               | O           | Clock Output                                                                                          |
-| BYPASS               | I           | Phase-Lock-Loop(PLL)BypassMode.TheBYPASSpinhasa85 k Ω internal pull-up resistor.                      |
-| RCLK1-0              | I/O/T       | SPORT1-0 Receive Clock                                                                                |
-| RCLK2/SCK1 RFS1-0    | I/O/T I/O/T | SPORT2 Receive Clock/SPI1 Serial Clock                                                                |
-| RFS2/MOSI1           |             | SPORT1-0 Receive Frame Sync                                                                           |
-|                      | I/O/T       | SPORT2 Receive Frame Sync/SPI1 Master-Output, Slave-Input Data                                        |
-| TCLK1-0              | I/O/T       | SPORT1-0 Transmit Clock                                                                               |
-| TCLK2/SCK0           | I/O/T I/O/T | SPORT2 Transmit Clock/SPI0 Serial Clock SPORT1-0 Transmit Frame Sync                                  |
-| TFS1-0               |             |                                                                                                       |
-| TFS2/MOSI0           | I/O/T I/T   | SPORT2 Transmit Frame Sync/SPI0 Master-Output, Slave-Input Data SPORT1-0 Serial Data Receive          |
-| DR1-0                | I/O/T       | SPORT2 Serial Data Receive/SPI1 Master-Input, Slave-Output                                            |
-| DR2/MISO1 DT1-0      | O/T         | Data SPORT1-0 Serial Data Transmit                                                                    |
-|                      |             | SPORT2 Serial Data Transmit/SPI0 Master-Input, Slave-Output                                           |
-| DT2/MISO0            | I/O/T       | Data                                                                                                  |
+| Pin | Type | Function |
+| - | - | - |
+| PF5 /SPI1SEL2 /MSEL5 | I/O/T I I | Programmable Flags 5/SPI1 Slave Select output 2 (when SPI0 enabled)/Multiplier Select 5 (during boot) |
+| PF4 | I/O/T | Programmable Flags 4/SPI0 Slave Select output 2 (when SPI0 enabled)/Multiplier Select 4 |
+| /SPI0SEL2 /MSEL4 | I I | (during boot) |
+| PF3 /SPI1SEL1 /MSEL3 | I/O/T I I | Programmable Flags 3/SPI1 Slave Select output 1 (when SPI0 enabled)/Multiplier Select 3 (during boot) |
+| PF2 /SPI0SEL1 /MSEL2 | I/O/T I | Programmable Flags 2/SPI0 Slave Select output 1 (when SPI0 enabled)/Multiplier Select 2 (during boot) |
+| PF1 /SPISS1 /MSEL1 | I I/O/T I I | Programmable Flags 1/SPI1 Slave Select input (when SPI1 enabled)/Multiplier Select 1 (during boot) |
+| PF0 /SPISS0 /MSEL0 | I/O/T I I | Programmable Flags 0/SPI0 Slave Select input (when SPI0 enabled)/Multiplier Select 0 (during boot) |
+| RD | O/T | External Port Read Strobe |
+| WR | O/T | External Port Write Strobe |
+| ACK | I | External Port Access Ready Acknowledge |
+| BMS | O/T | External Port Boot Space Select |
+| IOMS | O/T | External Port IO Space Select |
+| MS3-0 | O/T | External Port Memory Space Selects |
+| BR | I | External Port Bus Request |
+| BG BGH | O | External Port Bus Grant External Port Bus Grant |
+|  | O I/O/T | Hang |
+| HAD15-0 |  | Host Port Multiplexed Address and Data Bus |
+| HA16 | I | Host Port MSB of Address Bus |
+| HACK_P | I | Host Port ACK Polarity |
+| HRD | I | Host Port Read Strobe |
+| HWR | I | Host Port Write Strobe |
+| HACK | O | Host Port Access Ready Acknowledge |
+| HALE | I | Host Port Address Latch Strobe or Address Cycle Control |
+| HCMS | I | Host Port Internal Memory-Internal I/O Memory-Boot Memory Select |
+| HCIOMS | I | Host Port Internal I/O Memory Select |
+| CLKIN | I | Clock Input/Oscillator Input |
+| XTAL | O | Oscillator Output |
+| BMODE1-0 | I | Boot Mode 1-0. The BMODE1 and BMODE0 pins have 85 k Ω internal pull-up resistors. |
+| OPMODE | I | Operating Mode. The OPMODE pin has a 85 k Ω internal pull-up resistor. |
+| CLKOUT | O | Clock Output |
+| BYPASS | I | Phase-Lock-Loop(PLL)BypassMode.TheBYPASSpinhasa85 k Ω internal pull-up resistor. |
+| RCLK1-0 | I/O/T | SPORT1-0 Receive Clock |
+| RCLK2/SCK1 RFS1-0 | I/O/T I/O/T | SPORT2 Receive Clock/SPI1 Serial Clock |
+| RFS2/MOSI1 |  | SPORT1-0 Receive Frame Sync |
+|  | I/O/T | SPORT2 Receive Frame Sync/SPI1 Master-Output, Slave-Input Data |
+| TCLK1-0 | I/O/T | SPORT1-0 Transmit Clock |
+| TCLK2/SCK0 | I/O/T I/O/T | SPORT2 Transmit Clock/SPI0 Serial Clock SPORT1-0 Transmit Frame Sync |
+| TFS1-0 |  |  |
+| TFS2/MOSI0 | I/O/T I/T | SPORT2 Transmit Frame Sync/SPI0 Master-Output, Slave-Input Data SPORT1-0 Serial Data Receive |
+| DR1-0 | I/O/T | SPORT2 Serial Data Receive/SPI1 Master-Input, Slave-Output |
+| DR2/MISO1 DT1-0 | O/T | Data SPORT1-0 Serial Data Transmit |
+|  |  | SPORT2 Serial Data Transmit/SPI0 Master-Input, Slave-Output |
+| DT2/MISO0 | I/O/T | Data |
 
 Table 7. Pin Function Descriptions  (continued)
 
-| Pin     | Type   | Function                                                                                                                                                                                                                                                              |
-|---------|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| TMR2-0  | I/O/T  | Timer Output or Capture                                                                                                                                                                                                                                               |
-| RXD     | I      | UART Serial Receive Data                                                                                                                                                                                                                                              |
-| TXD     | O      | UART Serial Transmit Data                                                                                                                                                                                                                                             |
-| RESET   | I      | Processor Reset. Resets the ADSP-2191M to a known state and begins execution at the program memory location specified by the hardware reset vector address. The RESET input must be asserted (low) at powerup. The RESET pin has an 85 k Ω internal pull-up resistor. |
-| TCK     | I      | Test Clock (JTAG). Provides a clock for JTAG boundary scan. The TCK pin has an 85 k Ω internal pull-up resistor.                                                                                                                                                      |
-| TMS     | I      | Test ModeSelect (JTAG). Used to control the test state machine. The TMSpinhas an 85 k Ω internal pull-up resistor.                                                                                                                                                    |
-| TDI     | I      | Test Data Input (JTAG). Provides serial data for the boundary scan logic. The TDI pin has a 85 k Ω internal pull-up resistor.                                                                                                                                         |
-| TDO     | O      | Test Data Output (JTAG). Serial scan output of the boundary scan path.                                                                                                                                                                                                |
-| TRST    | I      | Test Reset (JTAG). Resets the test state machine. TRST must be asserted (pulsed low) after powerup or held low for proper operation of the ADSP-2191M. The TRST pin has a 65 k Ω internal pull-down resistor.                                                         |
-| EMU     | O      | Emulation Status (JTAG). Must be connected to the ADSP-2191M emulator target board connector only.                                                                                                                                                                    |
-| V DDINT | P      | Core Power Supply. Nominally 2.5 V dc and supplies the DSP's core processor. (four pins)                                                                                                                                                                              |
-| V DDEXT | P      | I/O Power Supply. Nominally 3.3 V dc. (nine pins)                                                                                                                                                                                                                     |
-| GND     | G      | Power Supply Return. (twelve pins)                                                                                                                                                                                                                                    |
-| NC      |        | Do Not Connect. Reserved pins that must be left open and unconnected.                                                                                                                                                                                                 |
+| Pin | Type | Function |
+| - | - | - |
+| TMR2-0 | I/O/T | Timer Output or Capture |
+| RXD | I | UART Serial Receive Data |
+| TXD | O | UART Serial Transmit Data |
+| RESET | I | Processor Reset. Resets the ADSP-2191M to a known state and begins execution at the program memory location specified by the hardware reset vector address. The RESET input must be asserted (low) at powerup. The RESET pin has an 85 k Ω internal pull-up resistor. |
+| TCK | I | Test Clock (JTAG). Provides a clock for JTAG boundary scan. The TCK pin has an 85 k Ω internal pull-up resistor. |
+| TMS | I | Test ModeSelect (JTAG). Used to control the test state machine. The TMSpinhas an 85 k Ω internal pull-up resistor. |
+| TDI | I | Test Data Input (JTAG). Provides serial data for the boundary scan logic. The TDI pin has a 85 k Ω internal pull-up resistor. |
+| TDO | O | Test Data Output (JTAG). Serial scan output of the boundary scan path. |
+| TRST | I | Test Reset (JTAG). Resets the test state machine. TRST must be asserted (pulsed low) after powerup or held low for proper operation of the ADSP-2191M. The TRST pin has a 65 k Ω internal pull-down resistor. |
+| EMU | O | Emulation Status (JTAG). Must be connected to the ADSP-2191M emulator target board connector only. |
+| V DDINT | P | Core Power Supply. Nominally 2.5 V dc and supplies the DSP's core processor. (four pins) |
+| V DDEXT | P | I/O Power Supply. Nominally 3.3 V dc. (nine pins) |
+| GND | G | Power Supply Return. (twelve pins) |
+| NC |  | Do Not Connect. Reserved pins that must be left open and unconnected. |
 
 ## ADSP-2191M
 
@@ -778,31 +778,31 @@ Table 7. Pin Function Descriptions  (continued)
 
 ## RECOMMENDED OPERATING CONDITIONS
 
-| Parameter   |                                |                               | K Grade (Commercial)   | K Grade (Commercial)   | B Grade (Industrial)   | B Grade (Industrial)   |      |
-|-------------|--------------------------------|-------------------------------|------------------------|------------------------|------------------------|------------------------|------|
-|             |                                | Test Conditions               | Min                    | Max                    | Min                    | Max                    | Unit |
-| V DDINT     | Internal (Core) Supply Voltage |                               | 2.37                   | 2.63                   | 2.37                   | 2.63                   | V    |
-| V DDEXT     | External (I/O) Supply Voltage  |                               | 2.97                   | 3.6                    | 2.97                   | 3.6                    | V    |
-| V IH        | High Level Input Voltage       | @V DDINT = max, V DDEXT = max | 2.0                    | V DDEXT +0.3           | 2.0                    | V DDEXT +0.3           | V    |
-| V IL        | Low Level Input Voltage        | @V DDINT = min, V DDEXT = min | -0.3                   | +0.8                   | -0.3                   | +0.8                   | V    |
-| T AMB       | Ambient Operating Temperature  |                               | 0                      | 70                     | -40                    | +85                    | ºC   |
+| Parameter |  |  | K Grade (Commercial) | K Grade (Commercial) | B Grade (Industrial) | B Grade (Industrial) |  |
+| - | - | - | - | - | - | - | - |
+|  |  | Test Conditions | Min | Max | Min | Max | Unit |
+| V DDINT | Internal (Core) Supply Voltage |  | 2.37 | 2.63 | 2.37 | 2.63 | V |
+| V DDEXT | External (I/O) Supply Voltage |  | 2.97 | 3.6 | 2.97 | 3.6 | V |
+| V IH | High Level Input Voltage | @V DDINT = max, V DDEXT = max | 2.0 | V DDEXT +0.3 | 2.0 | V DDEXT +0.3 | V |
+| V IL | Low Level Input Voltage | @V DDINT = min, V DDEXT = min | -0.3 | +0.8 | -0.3 | +0.8 | V |
+| T AMB | Ambient Operating Temperature |  | 0 | 70 | -40 | +85 | ºC |
 
 Specifications subject to change without notice.
 
 ## ELECTRICAL CHARACTERISTICS
 
-|           |                               |                                              | K and B Grades   | K and B Grades   | K and B Grades   |      |
-|-----------|-------------------------------|----------------------------------------------|------------------|------------------|------------------|------|
-| Parameter |                               | Test Conditions                              | Min              | Typ              | Max              | Unit |
-| V OH      | High Level Output Voltage 1   | @V DDEXT = min, I OH = -0.5 mA               | 2.4              |                  |                  | V    |
-| V OL      | Low Level Output Voltage 1    | @V DDEXT = min, I OL = 2.0 mA                |                  |                  | 0.4              | V    |
-| I IH      | High Level Input Current 2, 3 | @V DDEXT = max, V IN = V DD max              |                  |                  | 10               | µA   |
-| I IL      | Low Level Input Current 3, 4  | @V DDEXT = max, V IN = 0 V                   |                  |                  | 10               | µA   |
-| I IHP     | High Level Input Current 5    | @V DDEXT = max, V IN = V DD max              | 30               |                  | 100              | µA   |
-| I ILP     | Low Level Input Current 4     | @V DDEXT = max, V IN = 0 V                   | 20               |                  | 70               | µA   |
-| I OZH     | Three-State Leakage Current 5 | @V DDEXT = max, V IN = V DD max              |                  |                  | 10               | µA   |
-| I OZL     | Three-State Leakage Current 6 | @V DDEXT = max, V = 0 V                      |                  |                  | 10               | µA   |
-| C IN      | Input Capacitance 6, 7        | IN f IN = 1 MHz, T CASE = 25°C, V IN = 2.5 V |                  |                  | 8                | pF   |
+|  |  |  | K and B Grades | K and B Grades | K and B Grades |  |
+| - | - | - | - | - | - | - |
+| Parameter |  | Test Conditions | Min | Typ | Max | Unit |
+| V OH | High Level Output Voltage 1 | @V DDEXT = min, I OH = -0.5 mA | 2.4 |  |  | V |
+| V OL | Low Level Output Voltage 1 | @V DDEXT = min, I OL = 2.0 mA |  |  | 0.4 | V |
+| I IH | High Level Input Current 2, 3 | @V DDEXT = max, V IN = V DD max |  |  | 10 | µA |
+| I IL | Low Level Input Current 3, 4 | @V DDEXT = max, V IN = 0 V |  |  | 10 | µA |
+| I IHP | High Level Input Current 5 | @V DDEXT = max, V IN = V DD max | 30 |  | 100 | µA |
+| I ILP | Low Level Input Current 4 | @V DDEXT = max, V IN = 0 V | 20 |  | 70 | µA |
+| I OZH | Three-State Leakage Current 5 | @V DDEXT = max, V IN = V DD max |  |  | 10 | µA |
+| I OZL | Three-State Leakage Current 6 | @V DDEXT = max, V = 0 V |  |  | 10 | µA |
+| C IN | Input Capacitance 6, 7 | IN f IN = 1 MHz, T CASE = 25°C, V IN = 2.5 V |  |  | 8 | pF |
 
 Specifications subject to change without notice.
 
@@ -822,13 +822,13 @@ Specifications subject to change without notice.
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| V DDINT Internal (Core) Supply Voltage 1 . . . -0.3 V to +3.0 V       |
-|-----------------------------------------------------------------------|
-| V DDEXT External (I/O) Supply Voltage . . . . -0.3 V to +4.6 V        |
+| V DDINT Internal (Core) Supply Voltage 1 . . . -0.3 V to +3.0 V |
+| - |
+| V DDEXT External (I/O) Supply Voltage . . . . -0.3 V to +4.6 V |
 | V IL -V IH Input Voltage . . . . . . . . . . -0.5 V to V DDEXT +0.5 V |
-| V OL -V OH Output Voltage Swing. . . -0.5 V to V DDEXT +0.5 V         |
-| T STORE Storage Temperature Range. . . . . .-65ºC to +150ºC           |
-| T LEAD Lead Temperature of ST-144 (5 seconds) . . . . 185ºC           |
+| V OL -V OH Output Voltage Swing. . . -0.5 V to V DDEXT +0.5 V |
+| T STORE Storage Temperature Range. . . . . .-65ºC to +150ºC |
+| T LEAD Lead Temperature of ST-144 (5 seconds) . . . . 185ºC |
 
 ## ESD SENSITIVITY
 
@@ -842,15 +842,15 @@ Using the operation-versus-current information in Table 8, designers can estimat
 
 ## Table 8. Operation Types Versus Input Current
 
-|              | K-Grade I DDINT (mA) CCLK = 160 MHz   | K-Grade I DDINT (mA) CCLK = 160 MHz   | K-Grade I DDINT (mA) CCLK = 160 MHz   | K-Grade I DDINT (mA) CCLK = 160 MHz   | B-Grade I DDINT (mA) 1 CCLK = 140 MHz   | B-Grade I DDINT (mA) 1 CCLK = 140 MHz   | B-Grade I DDINT (mA) 1 CCLK = 140 MHz   | B-Grade I DDINT (mA) 1 CCLK = 140 MHz   |
-|--------------|---------------------------------------|---------------------------------------|---------------------------------------|---------------------------------------|-----------------------------------------|-----------------------------------------|-----------------------------------------|-----------------------------------------|
-|              | Core                                  | Core                                  | Peripheral                            | Peripheral                            | Core                                    | Core                                    | Peripheral                              | Peripheral                              |
-| Activity     | Typ 1                                 | Max 2                                 | Typ 1                                 | Max 2                                 | Typ 1                                   | Max 2                                   | Typ 1                                   | Max 2                                   |
-| Power Down 3 | 100 µA                                | 600 µA                                | 0                                     | 50 µA                                 | 100 µA                                  | 500 µA                                  | 0                                       | 50 µA                                   |
-| Idle 1 4     | 1                                     | 2                                     | 5                                     | 8                                     | 1                                       | 2                                       | 4                                       | 7                                       |
-| Idle 2 5     | 1                                     | 2                                     | 60                                    | 70                                    | 1                                       | 2                                       | 55                                      | 62                                      |
-| Typical 6    | 184                                   | 210                                   | 60                                    | 70                                    | 165                                     | 185                                     | 55                                      | 62                                      |
-| Peak 7       | 215                                   | 240                                   | 60                                    | 70                                    | 195                                     | 210                                     | 55                                      | 62                                      |
+|  | K-Grade I DDINT (mA) CCLK = 160 MHz | K-Grade I DDINT (mA) CCLK = 160 MHz | K-Grade I DDINT (mA) CCLK = 160 MHz | K-Grade I DDINT (mA) CCLK = 160 MHz | B-Grade I DDINT (mA) 1 CCLK = 140 MHz | B-Grade I DDINT (mA) 1 CCLK = 140 MHz | B-Grade I DDINT (mA) 1 CCLK = 140 MHz | B-Grade I DDINT (mA) 1 CCLK = 140 MHz |
+| - | - | - | - | - | - | - | - | - |
+|  | Core | Core | Peripheral | Peripheral | Core | Core | Peripheral | Peripheral |
+| Activity | Typ 1 | Max 2 | Typ 1 | Max 2 | Typ 1 | Max 2 | Typ 1 | Max 2 |
+| Power Down 3 | 100 µA | 600 µA | 0 | 50 µA | 100 µA | 500 µA | 0 | 50 µA |
+| Idle 1 4 | 1 | 2 | 5 | 8 | 1 | 2 | 4 | 7 |
+| Idle 2 5 | 1 | 2 | 60 | 70 | 1 | 2 | 55 | 62 |
+| Typical 6 | 184 | 210 | 60 | 70 | 165 | 185 | 55 | 62 |
+| Peak 7 | 215 | 240 | 60 | 70 | 195 | 210 | 55 | 62 |
 
 1 Test conditions: V DDINT = 2.50 V; HCLK (peripheral clock) frequency = CCLK/2 (core clock/2) frequency; T AMB  = 25ºC.
 
@@ -878,20 +878,20 @@ Switching characteristics specify how the processor changes its signals. No cont
 
 Table 9. Clock In and Clock Out Cycle Timing
 
-| Parameter                 |                                                   | Min         | Max   | Unit   |
-|---------------------------|---------------------------------------------------|-------------|-------|--------|
-| Switching Characteristics | Switching Characteristics                         |             |       |        |
-| t CKOD                    | CLKOUT Delay from CLKIN                           | 0           | 5.8   | ns     |
-| t CKO                     | CLKOUT Period 1                                   | 12.5        |       | ns     |
-| Timing Requirements       | Timing Requirements                               |             |       |        |
-| t CK                      | CLKIN Period 2, 3                                 | 10          | 200   | ns     |
-| t CKL                     | CLKIN Low Pulse                                   | 4.5         |       | ns     |
-| t CKH                     | CLKIN High Pulse                                  | 4.5         |       | ns     |
-| t WRST                    | RESET Asserted Pulsewidth Low                     | 200t CLKOUT |       | ns     |
-| t MSS                     | MSELx/BYPASS Stable Before RESET Deasserted Setup | 40          |       | µs     |
-| t MSH                     | MSELx/BYPASS Stable After RESET Deasserted Hold   | 1000        |       | ns     |
-| t MSD                     | MSELx/BYPASS Stable After RESET Asserted          | 200         |       | ns     |
-| t PFD                     | Flag Output Disable Time After RESET Asserted     |             | 10    | ns     |
+| Parameter |  | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t CKOD | CLKOUT Delay from CLKIN | 0 | 5.8 | ns |
+| t CKO | CLKOUT Period 1 | 12.5 |  | ns |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t CK | CLKIN Period 2, 3 | 10 | 200 | ns |
+| t CKL | CLKIN Low Pulse | 4.5 |  | ns |
+| t CKH | CLKIN High Pulse | 4.5 |  | ns |
+| t WRST | RESET Asserted Pulsewidth Low | 200t CLKOUT |  | ns |
+| t MSS | MSELx/BYPASS Stable Before RESET Deasserted Setup | 40 |  | µs |
+| t MSH | MSELx/BYPASS Stable After RESET Deasserted Hold | 1000 |  | ns |
+| t MSD | MSELx/BYPASS Stable After RESET Asserted | 200 |  | ns |
+| t PFD | Flag Output Disable Time After RESET Asserted |  | 10 | ns |
 
 1 CLKOUT jitter can be as great as 8 ns when CLKOUT frequency is less than 20 MHz. For frequencies greater than 20 MHz, jitter is less than 1 ns. 2 In clock multiplier mode and MSEL6-0 set for 1:1 (or CLKIN = CCLK), t CK  = t CCLK .
 
@@ -917,13 +917,13 @@ Table 10 and Figure 9 describe Programmable Flag operations.
 
 Figure 9. Programmable Flags Cycle Timing
 
-| Parameter                 | Min                                      | Max   | Unit   |
-|---------------------------|------------------------------------------|-------|--------|
-| Switching Characteristics |                                          |       |        |
-| t DFO                     | Flag Output Delay with Respect to CLKOUT | 7     | ns     |
-| t HFO                     | Flag Output Hold After CLKOUT High       | 6     | ns     |
-| Timing Requirement        |                                          |       |        |
-| t HFI                     | Flag Input Hold is Asynchronous          | 3     | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Switching Characteristics |  |  |  |
+| t DFO | Flag Output Delay with Respect to CLKOUT | 7 | ns |
+| t HFO | Flag Output Hold After CLKOUT High | 6 | ns |
+| Timing Requirement |  |  |  |
+| t HFI | Flag Input Hold is Asynchronous | 3 | ns |
 
 <!-- image -->
 
@@ -933,10 +933,10 @@ Table 11 and Figure 10 describe timer expired operations. The input signal is as
 
 Table 11. Timer PWM\_OUT Cycle Timing
 
-| Parameter                       | Min   | Max              | Unit   |
-|---------------------------------|-------|------------------|--------|
-| Switching Characteristic        |       |                  |        |
-| t HTO Timer Pulsewidth Output 1 | 12.5  | (2 32 -1) cycles | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Switching Characteristic |  |  |  |
+| t HTO Timer Pulsewidth Output 1 | 12.5 | (2 32 -1) cycles | ns |
 
 Figure 10. Timer PWM\_OUT Cycle Timing
 
@@ -952,13 +952,13 @@ The external port lets systems extend read/write accesses in three ways: waitsta
 
 Table 12. External Port Write Cycle Timing
 
-| Parameter 1, 2                                                     | Parameter 1, 2                                                                                                                                                                                                                                                                                                                                                                                                   | Min                                                                                                                 | Max                          | Unit                          |
-|--------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------|------------------------------|-------------------------------|
-| Switching Characteristics                                          | Switching Characteristics                                                                                                                                                                                                                                                                                                                                                                                        |                                                                                                                     |                              |                               |
+| Parameter 1, 2 | Parameter 1, 2 | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |  |
 | t CSWS t AWS t WSCS t WSA t WW t CDA t CDD t DSW t DHW t DHW t WWR | Chip Select Asserted to WR Asserted Delay Address Valid to WR Setup and Delay WR Deasserted to Chip Select Deasserted WR Deasserted to Address Invalid WR Strobe Pulsewidth WR to Data Enable Access Delay WR to Data Disable Access Delay Data Valid to WR Deasserted Setup WR Deasserted to Data Invalid Hold Time; E_WHC 4 WR Deasserted to Data Invalid Hold Time; E_WHC 4 WR Deasserted to WR , RD Asserted | 0.5t HCLK -4 0.5t HCLK -3 0.5t HCLK -4 0.5t HCLK -3 t HCLK -2+W 3 0.5t HCLK -3 t HCLK +1+W 3 3.4 t HCLK +3.4 t HCLK | 0 0.5t HCLK +4 t HCLK +7+W 3 | ns ns ns ns ns ns ns ns ns ns |
-| Timing Requirements                                                |                                                                                                                                                                                                                                                                                                                                                                                                                  |                                                                                                                     |                              |                               |
-| t AKW                                                              | ACK Strobe Pulsewidth                                                                                                                                                                                                                                                                                                                                                                                            | 12.5                                                                                                                |                              | ns                            |
-| t DWSAK                                                            | ACK Delay from WR Low                                                                                                                                                                                                                                                                                                                                                                                            | 0                                                                                                                   |                              | ns                            |
+| Timing Requirements |  |  |  |  |
+| t AKW | ACK Strobe Pulsewidth | 12.5 |  | ns |
+| t DWSAK | ACK Delay from WR Low | 0 |  | ns |
 
 1 t HCLK  is the peripheral clock period.
 
@@ -980,23 +980,23 @@ Table 13 and Figure 12 describe external port read operations. For additional in
 
 Table 13. External Port Read Cycle Timing
 
-| Parameter 1, 2            | Parameter 1, 2                                | Min                                                         | Max    | Unit   |
-|---------------------------|-----------------------------------------------|-------------------------------------------------------------|--------|--------|
-| Switching Characteristics | Switching Characteristics                     |                                                             |        |        |
-| t CSRS                    | Chip Select Asserted to RD Asserted Delay     | 0.5t HCLK -3 0.5t HCLK 0.5t HCLK t HCLK 0.5t HCLK -2 t HCLK |        | ns     |
-| t ARS                     | Address Valid to RD Setup and Delay           | -3                                                          |        | ns     |
-| t RSCS                    | RD Deasserted to Chip Select Deasserted Setup | -2                                                          |        | ns     |
-| t RW                      | RD Strobe Pulsewidth                          | -2+W 3                                                      |        | ns     |
-| t RSA                     | RD Deasserted to Address Invalid Setup        |                                                             |        | ns     |
-| t RWR                     | RD Deasserted to WR , RD Asserted             |                                                             |        |        |
-| Timing Requirements       | Timing Requirements                           |                                                             |        |        |
-| t AKW                     | ACK Strobe Pulsewidth                         | t HCLK                                                      | 3      | ns     |
-| t RDA                     | RD Asserted to Data Access Setup              |                                                             | 3      | ns     |
-| t ADA                     | Address Valid to Data Access Setup            |                                                             | t HCLK | ns     |
-| t SDA                     | Chip Select Asserted to Data Access Setup     |                                                             | t HCLK | ns     |
-| t SD                      | Data Valid to RD Deasserted Setup             | 7                                                           |        | ns     |
-| t HRD                     | RD Deasserted to Data Invalid Hold            | 0                                                           |        | ns     |
-| t DRSAK                   | ACK Delay from RD Low                         | 0                                                           |        | ns     |
+| Parameter 1, 2 | Parameter 1, 2 | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t CSRS | Chip Select Asserted to RD Asserted Delay | 0.5t HCLK -3 0.5t HCLK 0.5t HCLK t HCLK 0.5t HCLK -2 t HCLK |  | ns |
+| t ARS | Address Valid to RD Setup and Delay | -3 |  | ns |
+| t RSCS | RD Deasserted to Chip Select Deasserted Setup | -2 |  | ns |
+| t RW | RD Strobe Pulsewidth | -2+W 3 |  | ns |
+| t RSA | RD Deasserted to Address Invalid Setup |  |  | ns |
+| t RWR | RD Deasserted to WR , RD Asserted |  |  |  |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t AKW | ACK Strobe Pulsewidth | t HCLK | 3 | ns |
+| t RDA | RD Asserted to Data Access Setup |  | 3 | ns |
+| t ADA | Address Valid to Data Access Setup |  | t HCLK | ns |
+| t SDA | Chip Select Asserted to Data Access Setup |  | t HCLK | ns |
+| t SD | Data Valid to RD Deasserted Setup | 7 |  | ns |
+| t HRD | RD Deasserted to Data Invalid Hold | 0 |  | ns |
+| t DRSAK | ACK Delay from RD Low | 0 |  | ns |
 
 1 t HCLK  is the peripheral clock period.
 
@@ -1016,18 +1016,18 @@ Table 14 and Figure 13 describe external port bus request and bus grant operatio
 
 Table 14. External Port Bus Request and Grant Cycle Timing
 
-| Parameter 1, 2            |                                                   | Min   | Max          | Unit   |
-|---------------------------|---------------------------------------------------|-------|--------------|--------|
-| Switching Characteristics | Switching Characteristics                         |       |              |        |
-| t SD                      | CLKOUT High to xMS , Address, and RD / WR Disable |       | 0.5t HCLK +1 | ns     |
-| t SE                      | CLKOUT Low to xMS , Address, and RD / WR Enable   | 0     | 4            | ns     |
-| t DBG                     | CLKOUT High to BG Asserted Setup                  | 0     | 4            | ns     |
-| t EBG                     | CLKOUT High to BG Deasserted Hold Time            | 0     | 4            | ns     |
-| t DBH                     | CLKOUT High to BGH Asserted Setup                 | 0     | 4            | ns     |
-| t EBH                     | CLKOUT High to BGH Deasserted Hold Time           | 0     | 4            | ns     |
-| Timing Requirements       | Timing Requirements                               |       |              |        |
-| t BS                      | BR Asserted to CLKOUT High Setup                  | 4.6   |              | ns     |
-| t BH                      | CLKOUT High to BR Deasserted Hold Time            | 0     |              | ns     |
+| Parameter 1, 2 |  | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t SD | CLKOUT High to xMS , Address, and RD / WR Disable |  | 0.5t HCLK +1 | ns |
+| t SE | CLKOUT Low to xMS , Address, and RD / WR Enable | 0 | 4 | ns |
+| t DBG | CLKOUT High to BG Asserted Setup | 0 | 4 | ns |
+| t EBG | CLKOUT High to BG Deasserted Hold Time | 0 | 4 | ns |
+| t DBH | CLKOUT High to BGH Asserted Setup | 0 | 4 | ns |
+| t EBH | CLKOUT High to BGH Deasserted Hold Time | 0 | 4 | ns |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t BS | BR Asserted to CLKOUT High Setup | 4.6 |  | ns |
+| t BH | CLKOUT High to BR Deasserted Hold Time | 0 |  | ns |
 
 1 t HCLK  is the peripheral clock period.
 
@@ -1043,26 +1043,26 @@ Table 15 and Figure 14 describe Host port write operations in Address Latch Enab
 
 Table 15. Host Port ALE Mode Write Cycle Timing
 
-| Parameter                 | Parameter                                                                            | Min   | Max             | Unit   |
-|---------------------------|--------------------------------------------------------------------------------------|-------|-----------------|--------|
-| Switching Characteristics | Switching Characteristics                                                            |       |                 |        |
-| t WHKS1                   | HWR Asserted to HACK Asserted (Setup, ACK Mode) First Byte                           | 10    | 5t HCLK +t NH 1 | ns     |
-| t WHKS2                   | HWR Asserted to HACK Asserted (Setup, ACK Mode) 2                                    |       | 10              | ns     |
-| t WHKH                    | HWR Deasserted to HACK Deasserted (Hold, ACK Mode)                                   |       | 10              | ns     |
-| t WHS                     | HWR Asserted to HACK Asserted (Setup, Ready Mode)                                    |       | 10              | ns     |
-| t WHH                     | HWR Asserted to HACK Deasserted (Hold, Ready Mode) First Byte                        | 0     | 5t HCLK +t NH 1 | ns     |
-| Timing Requirements       | Timing Requirements                                                                  |       |                 |        |
-| t CSAL                    | HCMS or HCIOMS Asserted to HALE Asserted                                             | 0     |                 | ns     |
-| t ALPW                    | HALE Asserted Pulsewidth                                                             | 4     |                 | ns     |
-| t ALCSW                   | HALE Deasserted to HCMS or HCIOMS Deasserted                                         | 1     |                 | ns     |
-| t WCSW                    | HWR Deasserted to HCMS or HCIOMS Deasserted                                          | 0     |                 | ns     |
-| t ALW                     | HALE Deasserted to HWR Asserted                                                      | 1     |                 | ns     |
-| t WCS                     | HWR Deasserted (After Last Byte) to HCMS or HCIOMS Deasserted (Ready for Next Write) | 0     |                 | ns     |
-| t HKWD                    | HACK Asserted to HWR Deasserted (Hold, ACK Mode)                                     | 1.5   |                 | ns     |
-| t AALS                    | Address Valid to HALE Deasserted (Setup)                                             | 2     |                 | ns     |
-| t ALAH                    | HALE Deasserted to Address Invalid (Hold)                                            | 4     |                 | ns     |
-| t DWS                     | Data Valid to HWR Deasserted (Setup)                                                 | 4     |                 | ns     |
-| t WDH                     | HWR Deasserted to Data Invalid (Hold)                                                | 1     |                 | ns     |
+| Parameter | Parameter | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t WHKS1 | HWR Asserted to HACK Asserted (Setup, ACK Mode) First Byte | 10 | 5t HCLK +t NH 1 | ns |
+| t WHKS2 | HWR Asserted to HACK Asserted (Setup, ACK Mode) 2 |  | 10 | ns |
+| t WHKH | HWR Deasserted to HACK Deasserted (Hold, ACK Mode) |  | 10 | ns |
+| t WHS | HWR Asserted to HACK Asserted (Setup, Ready Mode) |  | 10 | ns |
+| t WHH | HWR Asserted to HACK Deasserted (Hold, Ready Mode) First Byte | 0 | 5t HCLK +t NH 1 | ns |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t CSAL | HCMS or HCIOMS Asserted to HALE Asserted | 0 |  | ns |
+| t ALPW | HALE Asserted Pulsewidth | 4 |  | ns |
+| t ALCSW | HALE Deasserted to HCMS or HCIOMS Deasserted | 1 |  | ns |
+| t WCSW | HWR Deasserted to HCMS or HCIOMS Deasserted | 0 |  | ns |
+| t ALW | HALE Deasserted to HWR Asserted | 1 |  | ns |
+| t WCS | HWR Deasserted (After Last Byte) to HCMS or HCIOMS Deasserted (Ready for Next Write) | 0 |  | ns |
+| t HKWD | HACK Asserted to HWR Deasserted (Hold, ACK Mode) | 1.5 |  | ns |
+| t AALS | Address Valid to HALE Deasserted (Setup) | 2 |  | ns |
+| t ALAH | HALE Deasserted to Address Invalid (Hold) | 4 |  | ns |
+| t DWS | Data Valid to HWR Deasserted (Setup) | 4 |  | ns |
+| t WDH | HWR Deasserted to Data Invalid (Hold) | 1 |  | ns |
 
 1 t NH are peripheral bus latencies (n × t HCLK ); these are internal DSP latencies related to the number of peripheral DMAs attempting to access DSP memory at the same time.
 
@@ -1080,31 +1080,31 @@ Table 16 and Figure 15 describe Host port write operations in Address Cycle Cont
 
 Table 16. Host Port ACC Mode Write Cycle Timing
 
-| Parameter                 |                                                                                      | Min   | Max             | Unit   |
-|---------------------------|--------------------------------------------------------------------------------------|-------|-----------------|--------|
-| Switching Characteristics | Switching Characteristics                                                            |       |                 |        |
-| t WHKS1                   | HWR Asserted to HACK Asserted (ACK Mode) First Byte                                  | 10    | 5t HCLK +t NH 1 | ns     |
-| t WHKS2                   | HWR Asserted to HACK Asserted (Setup, ACK Mode) 2                                    |       | 12              | ns     |
-| t WHKH                    | HWR Deasserted to HACK Deasserted (Hold, ACK Mode)                                   |       | 10              | ns     |
-| t WHS                     | HWR Asserted to HACK Asserted (Setup, Ready Mode)                                    |       | 10              | ns     |
-| t WHH                     | HWR Asserted to HACK Deasserted (Hold, Ready Mode) First Byte                        | 0     | 5t HCLK +t NH 1 | ns     |
-| t WSHKS                   | HWR Asserted to HACK Asserted (Setup) During Address Latch                           |       | 10              | ns     |
-| t WHHKH                   | HWR Deasserted to HACK Deasserted (Hold) During Address Latch                        |       | 10              | ns     |
-| Timing Requirements       | Timing Requirements                                                                  |       |                 |        |
-| t WAL                     | HWR Asserted to HALE Deasserted (Delay)                                              | 1.5   |                 | ns     |
-| t CSAL                    | HCMS or HCIOMS Asserted to HALE Asserted (Delay)                                     | 0     |                 | ns     |
-| t ALCS                    | HALE Deasserted to Optional HCMS or HCIOMS Deasserted                                | 1     |                 | ns     |
-| t WCSW                    | HWR Deasserted to HCMS or HCIOMS Deasserted                                          | 0     |                 | ns     |
-| t ALW                     | HALE Asserted to HWRAsserted                                                         | 0.5   |                 | ns     |
-| t CSW                     | HCMS or HCIOMS Asserted to HWR Asserted                                              | 0     |                 | ns     |
-| t WCS                     | HWR Deasserted (After Last Byte) to HCMS or HCIOMS Deasserted (Ready for Next Write) | 0     |                 | ns     |
-| t ALEW                    | HALE Deasserted to HWRAsserted                                                       | 1     |                 | ns     |
-| t HKWD                    | HACK Asserted to HWR Deasserted (Hold, ACK Mode)                                     | 1.5   |                 | ns     |
-| t ADW                     | Address Valid to HWR Asserted (Setup)                                                | 3     |                 | ns     |
-| t WAD                     | HWR Deasserted to Address Invalid (Hold)                                             | 3     |                 | ns     |
-| t DWS                     | Data Valid to HWR Deasserted (Setup)                                                 | 2     |                 | ns     |
-| t WDH                     | HWR Deasserted to Data Invalid (Hold)                                                | 2     |                 | ns     |
-| t HKWAL                   | HACKAsserted to HWR Deasserted (Hold) During Address Latch 2                         | 2     |                 | ns     |
+| Parameter |  | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t WHKS1 | HWR Asserted to HACK Asserted (ACK Mode) First Byte | 10 | 5t HCLK +t NH 1 | ns |
+| t WHKS2 | HWR Asserted to HACK Asserted (Setup, ACK Mode) 2 |  | 12 | ns |
+| t WHKH | HWR Deasserted to HACK Deasserted (Hold, ACK Mode) |  | 10 | ns |
+| t WHS | HWR Asserted to HACK Asserted (Setup, Ready Mode) |  | 10 | ns |
+| t WHH | HWR Asserted to HACK Deasserted (Hold, Ready Mode) First Byte | 0 | 5t HCLK +t NH 1 | ns |
+| t WSHKS | HWR Asserted to HACK Asserted (Setup) During Address Latch |  | 10 | ns |
+| t WHHKH | HWR Deasserted to HACK Deasserted (Hold) During Address Latch |  | 10 | ns |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t WAL | HWR Asserted to HALE Deasserted (Delay) | 1.5 |  | ns |
+| t CSAL | HCMS or HCIOMS Asserted to HALE Asserted (Delay) | 0 |  | ns |
+| t ALCS | HALE Deasserted to Optional HCMS or HCIOMS Deasserted | 1 |  | ns |
+| t WCSW | HWR Deasserted to HCMS or HCIOMS Deasserted | 0 |  | ns |
+| t ALW | HALE Asserted to HWRAsserted | 0.5 |  | ns |
+| t CSW | HCMS or HCIOMS Asserted to HWR Asserted | 0 |  | ns |
+| t WCS | HWR Deasserted (After Last Byte) to HCMS or HCIOMS Deasserted (Ready for Next Write) | 0 |  | ns |
+| t ALEW | HALE Deasserted to HWRAsserted | 1 |  | ns |
+| t HKWD | HACK Asserted to HWR Deasserted (Hold, ACK Mode) | 1.5 |  | ns |
+| t ADW | Address Valid to HWR Asserted (Setup) | 3 |  | ns |
+| t WAD | HWR Deasserted to Address Invalid (Hold) | 3 |  | ns |
+| t DWS | Data Valid to HWR Deasserted (Setup) | 2 |  | ns |
+| t WDH | HWR Deasserted to Data Invalid (Hold) | 2 |  | ns |
+| t HKWAL | HACKAsserted to HWR Deasserted (Hold) During Address Latch 2 | 2 |  | ns |
 
 ## ADSP-2191M
 
@@ -1118,26 +1118,26 @@ Table 17 and Figure 16 describe Host port read operations in Address Latch Enabl
 
 Table 17. Host Port ALE Mode Read Cycle Timing
 
-| Parameter                 | Parameter                                                                           | Min      | Max              | Unit   |
-|---------------------------|-------------------------------------------------------------------------------------|----------|------------------|--------|
-| Switching Characteristics | Switching Characteristics                                                           |          |                  |        |
-| t RHKS1                   | HRD Asserted to HACK Asserted (ACK Mode) First Byte                                 | 12t HCLK | 15t HCLK +t NH 1 | ns     |
-| t RHKS2                   | HRD Asserted to HACK Asserted (Setup, ACK Mode) 2                                   |          | 12               | ns     |
-| t RHKH                    | HRD Deasserted to HACK Deasserted (Hold, ACK Mode)                                  |          | 10               | ns     |
-| t RHS                     | HRD Asserted to HACK Asserted (Setup, Ready Mode)                                   |          | 10               | ns     |
-| t RHH                     | HRD Asserted to HACK Deasserted (Hold, Ready Mode) First Byte                       | 12t HCLK | 15t HCLK +t NH 1 | ns     |
-| t RDH                     | HRD Deasserted to Data Invalid (Hold)                                               | 1        |                  | ns     |
-| t RDD                     | HRD Deasserted to Data Disable                                                      |          | 10               | ns     |
-| Timing Requirements       | Timing Requirements                                                                 |          |                  |        |
-| t CSAL                    | HCMS or HCIOMS Asserted to HALE Asserted (Delay)                                    | 0        |                  | ns     |
-| t ALCS                    | HALE Deasserted to Optional HCMS or HCIOMS Deasserted                               | 1        |                  | ns     |
-| t RCSW                    | HRD Deasserted to HCMS or HCIOMS Deasserted                                         | 0        |                  | ns     |
-| t ALR                     | HALE Deasserted to HRD Asserted                                                     | 5        |                  | ns     |
-| t RCS                     | HRD Deasserted (After Last Byte) to HCMS or HCIOMS Deasserted (Ready for Next Read) | 0        |                  | ns     |
-| t ALPW                    | HALE Asserted Pulsewidth                                                            | 4        |                  | ns     |
-| t HKRD                    | HACK Asserted to HRD Deasserted (Hold, ACK Mode)                                    | 1.5      |                  | ns     |
-| t AALS                    | Address Valid to HALE Deasserted (Setup)                                            | 2        |                  | ns     |
-| t ALAH                    | HALE Deasserted to Address Invalid (Hold)                                           | 4        |                  | ns     |
+| Parameter | Parameter | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t RHKS1 | HRD Asserted to HACK Asserted (ACK Mode) First Byte | 12t HCLK | 15t HCLK +t NH 1 | ns |
+| t RHKS2 | HRD Asserted to HACK Asserted (Setup, ACK Mode) 2 |  | 12 | ns |
+| t RHKH | HRD Deasserted to HACK Deasserted (Hold, ACK Mode) |  | 10 | ns |
+| t RHS | HRD Asserted to HACK Asserted (Setup, Ready Mode) |  | 10 | ns |
+| t RHH | HRD Asserted to HACK Deasserted (Hold, Ready Mode) First Byte | 12t HCLK | 15t HCLK +t NH 1 | ns |
+| t RDH | HRD Deasserted to Data Invalid (Hold) | 1 |  | ns |
+| t RDD | HRD Deasserted to Data Disable |  | 10 | ns |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t CSAL | HCMS or HCIOMS Asserted to HALE Asserted (Delay) | 0 |  | ns |
+| t ALCS | HALE Deasserted to Optional HCMS or HCIOMS Deasserted | 1 |  | ns |
+| t RCSW | HRD Deasserted to HCMS or HCIOMS Deasserted | 0 |  | ns |
+| t ALR | HALE Deasserted to HRD Asserted | 5 |  | ns |
+| t RCS | HRD Deasserted (After Last Byte) to HCMS or HCIOMS Deasserted (Ready for Next Read) | 0 |  | ns |
+| t ALPW | HALE Asserted Pulsewidth | 4 |  | ns |
+| t HKRD | HACK Asserted to HRD Deasserted (Hold, ACK Mode) | 1.5 |  | ns |
+| t AALS | Address Valid to HALE Deasserted (Setup) | 2 |  | ns |
+| t ALAH | HALE Deasserted to Address Invalid (Hold) | 4 |  | ns |
 
 1 t NH are peripheral bus latencies (n × t HCLK ); these are internal DSP latencies related to the number of peripherals attempting to access DSP memory at the same time.
 
@@ -1155,31 +1155,31 @@ Table 18 and Figure 17 describe Host port read operations in Address Cycle Contr
 
 Table 18. Host Port ACC Mode Read Cycle Timing
 
-| Parameter                 |                                                                                     | Min      | Max              | Unit   |
-|---------------------------|-------------------------------------------------------------------------------------|----------|------------------|--------|
-| Switching Characteristics | Switching Characteristics                                                           |          |                  |        |
-| t RHKS1                   | HRD Asserted to HACK Asserted (ACK Mode) First Byte                                 | 12t HCLK | 15t HCLK +t NH 1 | ns     |
-| t RHKS2                   | HRD Asserted to HACK Asserted (Setup, ACK Mode) 2                                   |          | 10               | ns     |
-| t RHKH                    | HRD Deasserted to HACK Deasserted (Hold, ACK Mode)                                  |          | 10               | ns     |
-| t RHS                     | HRD Asserted to HACK Asserted (Setup, Ready Mode)                                   |          | 10               | ns     |
-| t RHH                     | HRD Asserted to HACK Deasserted (Hold, Ready Mode) First Byte                       | 12t HCLK | 15t HCLK +t NH 1 | ns     |
-| t RDH                     | HRD Deasserted to Data Invalid (Hold)                                               | 1        |                  | ns     |
-| t WSHKS                   | HWR Asserted to HACK Asserted (Setup) During Address Latch                          |          | 10               | ns     |
-| t WHHKH                   | HWR Deasserted to HACK Deasserted (Hold) During Address Latch                       |          | 10               | ns     |
-| t RDD                     | HRD Deasserted to Data Disable                                                      |          | 10               | ns     |
-| Timing Requirements       | Timing Requirements                                                                 |          |                  |        |
-| t CSAL                    | HCMS or HCIOMS Asserted to HALE Asserted (Delay)                                    | 0        |                  | ns     |
-| t ALCS                    | HALE Deasserted to Optional HCMS or HCIOMS Deasserted                               | 1        |                  | ns     |
-| t RCSW                    | HRD Deasserted to HCMS or HCIOMS Deasserted                                         | 0        |                  | ns     |
-| t ALW                     | HALE Asserted to HWRAsserted                                                        | 0.5      |                  | ns     |
-| t ALER                    | HALE Deasserted to HWRAsserted                                                      | 1        |                  | ns     |
-| t CSR                     | HCMS or HCIOMS Asserted to HRD Asserted                                             | 0        |                  | ns     |
-| t RCS                     | HRD Deasserted (After Last Byte) to HCMS or HCIOMS Deasserted (Ready for Next Read) | 0        |                  | ns     |
-| t WAL                     | HWRDeasserted to HALE Deasserted (Delay)                                            | 2.5      |                  | ns     |
-| t HKRD                    | HACK Asserted to HRD Deasserted (Hold, ACK Mode)                                    | 1.5      |                  | ns     |
-| t ADW                     | Address Valid to HWR Deasserted (Setup)                                             | 2        |                  | ns     |
-| t WAD                     | HWR Deasserted to Address Invalid (Hold)                                            | 1        |                  | ns     |
-| t HKWAL                   | HACKAsserted to HWR Deasserted (Hold) During Address Latch 2                        | 2        |                  | ns     |
+| Parameter |  | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t RHKS1 | HRD Asserted to HACK Asserted (ACK Mode) First Byte | 12t HCLK | 15t HCLK +t NH 1 | ns |
+| t RHKS2 | HRD Asserted to HACK Asserted (Setup, ACK Mode) 2 |  | 10 | ns |
+| t RHKH | HRD Deasserted to HACK Deasserted (Hold, ACK Mode) |  | 10 | ns |
+| t RHS | HRD Asserted to HACK Asserted (Setup, Ready Mode) |  | 10 | ns |
+| t RHH | HRD Asserted to HACK Deasserted (Hold, Ready Mode) First Byte | 12t HCLK | 15t HCLK +t NH 1 | ns |
+| t RDH | HRD Deasserted to Data Invalid (Hold) | 1 |  | ns |
+| t WSHKS | HWR Asserted to HACK Asserted (Setup) During Address Latch |  | 10 | ns |
+| t WHHKH | HWR Deasserted to HACK Deasserted (Hold) During Address Latch |  | 10 | ns |
+| t RDD | HRD Deasserted to Data Disable |  | 10 | ns |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t CSAL | HCMS or HCIOMS Asserted to HALE Asserted (Delay) | 0 |  | ns |
+| t ALCS | HALE Deasserted to Optional HCMS or HCIOMS Deasserted | 1 |  | ns |
+| t RCSW | HRD Deasserted to HCMS or HCIOMS Deasserted | 0 |  | ns |
+| t ALW | HALE Asserted to HWRAsserted | 0.5 |  | ns |
+| t ALER | HALE Deasserted to HWRAsserted | 1 |  | ns |
+| t CSR | HCMS or HCIOMS Asserted to HRD Asserted | 0 |  | ns |
+| t RCS | HRD Deasserted (After Last Byte) to HCMS or HCIOMS Deasserted (Ready for Next Read) | 0 |  | ns |
+| t WAL | HWRDeasserted to HALE Deasserted (Delay) | 2.5 |  | ns |
+| t HKRD | HACK Asserted to HRD Deasserted (Hold, ACK Mode) | 1.5 |  | ns |
+| t ADW | Address Valid to HWR Deasserted (Setup) | 2 |  | ns |
+| t WAD | HWR Deasserted to Address Invalid (Hold) | 1 |  | ns |
+| t HKWAL | HACKAsserted to HWR Deasserted (Hold) During Address Latch 2 | 2 |  | ns |
 
 ## ADSP-2191M
 
@@ -1193,38 +1193,38 @@ Table 19 and Figure 18 describe SPORT transmit and receive operations, while Fig
 
 Table 19. Serial Ports 1, 2
 
-| Parameter                                            |                                                           | Min            | Max            | Unit   |
-|------------------------------------------------------|-----------------------------------------------------------|----------------|----------------|--------|
-| External Clock Timing Requirements                   | External Clock Timing Requirements                        |                |                |        |
-| t SFSE                                               | TFS/RFS Setup Before TCLK/RCLK 3                          | 4              |                | ns     |
-| t HFSE                                               | TFS/RFS Hold After TCLK/RCLK 3                            | 4              |                | ns     |
-| t SDRE                                               | Receive Data Setup Before RCLK 3                          | 1.5            |                | ns     |
-| t HDRE                                               | Receive Data Hold After RCLK 3                            | 4              |                | ns     |
-| t SCLKW                                              | TCLK/RCLK Width                                           | 0.5t HCLK -1   |                | ns     |
-| t SCLK                                               | TCLK/RCLK Period                                          | 2t HCLK        |                | ns     |
-| Internal Clock Timing Requirements                   | Internal Clock Timing Requirements                        |                |                |        |
-| t SFSI                                               | TFS Setup Before TCLK 4 ; RFS Setup Before RCLK 3 3       | 4              |                | ns     |
-| t HFSI                                               | TFS/RFS Hold After TCLK/RCLK                              | 3              |                | ns     |
-| t SDRI                                               | Receive Data Setup Before RCLK 3                          | 2              |                | ns     |
-| t HDRI                                               | Receive Data Hold After RCLK 3                            | 5              |                | ns     |
-| External or Internal Clock Switching Characteristics | External or Internal Clock Switching Characteristics      |                |                |        |
-| t DFSE                                               | TFS/RFS Delay After TCLK/RCLK (Internally Generated FS) 4 |                | 14             | ns     |
-| t HOFSE                                              | TFS/RFS Hold After TCLK/RCLK (Internally Generated FS) 4  | 3              |                | ns     |
-| External Clock Switching Characteristics             | External Clock Switching Characteristics                  |                |                |        |
-| t DDTE                                               | Transmit Data Delay After TCLK 4                          |                | 13.4           | ns     |
-| t HDTE                                               | Transmit Data Hold After TCLK 4                           | 4              |                | ns     |
-| Internal Clock Switching Characteristics             | Internal Clock Switching Characteristics                  |                |                |        |
-| t DDTI                                               | Transmit Data Delay After TCLK 4                          |                | 13.4           | ns     |
-| t HDTI                                               | Transmit Data Hold After TCLK 4                           | 4              |                | ns     |
-| t SCLKIW                                             | TCLK/RCLK Width                                           | 0.5t HCLK -3.5 | 0.5t HCLK +2.5 | ns     |
-| Enable and Three-State 5 Switching Characteristics   | Enable and Three-State 5 Switching Characteristics        |                |                |        |
-| t DTENE                                              | Data Enable from External TCLK 4                          | 0              | 12.1           | ns     |
-| t DDTTE                                              | Data Disable from External TCLK 4                         |                | 13             | ns     |
-| t DTENI                                              | Data Enable from Internal TCLK 4                          | 0              | 13             | ns     |
-| t DDTTI                                              | Data Disable from External TCLK 4                         |                | 12             | ns     |
-| External Late Frame Sync Switching Characteristics   | External Late Frame Sync Switching Characteristics        |                |                |        |
-| t DDTLFSE                                            | Data Delay from Late External TFS with MCE=1, MFD=0 6, 7  |                | 10.5           | ns     |
-| t DTENLFSE                                           | Data Enable from Late FS or MCE=1, MFD=0 6, 7             | 3.5            |                | ns     |
+| Parameter |  | Min | Max | Unit |
+| - | - | - | - | - |
+| External Clock Timing Requirements | External Clock Timing Requirements |  |  |  |
+| t SFSE | TFS/RFS Setup Before TCLK/RCLK 3 | 4 |  | ns |
+| t HFSE | TFS/RFS Hold After TCLK/RCLK 3 | 4 |  | ns |
+| t SDRE | Receive Data Setup Before RCLK 3 | 1.5 |  | ns |
+| t HDRE | Receive Data Hold After RCLK 3 | 4 |  | ns |
+| t SCLKW | TCLK/RCLK Width | 0.5t HCLK -1 |  | ns |
+| t SCLK | TCLK/RCLK Period | 2t HCLK |  | ns |
+| Internal Clock Timing Requirements | Internal Clock Timing Requirements |  |  |  |
+| t SFSI | TFS Setup Before TCLK 4 ; RFS Setup Before RCLK 3 3 | 4 |  | ns |
+| t HFSI | TFS/RFS Hold After TCLK/RCLK | 3 |  | ns |
+| t SDRI | Receive Data Setup Before RCLK 3 | 2 |  | ns |
+| t HDRI | Receive Data Hold After RCLK 3 | 5 |  | ns |
+| External or Internal Clock Switching Characteristics | External or Internal Clock Switching Characteristics |  |  |  |
+| t DFSE | TFS/RFS Delay After TCLK/RCLK (Internally Generated FS) 4 |  | 14 | ns |
+| t HOFSE | TFS/RFS Hold After TCLK/RCLK (Internally Generated FS) 4 | 3 |  | ns |
+| External Clock Switching Characteristics | External Clock Switching Characteristics |  |  |  |
+| t DDTE | Transmit Data Delay After TCLK 4 |  | 13.4 | ns |
+| t HDTE | Transmit Data Hold After TCLK 4 | 4 |  | ns |
+| Internal Clock Switching Characteristics | Internal Clock Switching Characteristics |  |  |  |
+| t DDTI | Transmit Data Delay After TCLK 4 |  | 13.4 | ns |
+| t HDTI | Transmit Data Hold After TCLK 4 | 4 |  | ns |
+| t SCLKIW | TCLK/RCLK Width | 0.5t HCLK -3.5 | 0.5t HCLK +2.5 | ns |
+| Enable and Three-State 5 Switching Characteristics | Enable and Three-State 5 Switching Characteristics |  |  |  |
+| t DTENE | Data Enable from External TCLK 4 | 0 | 12.1 | ns |
+| t DDTTE | Data Disable from External TCLK 4 |  | 13 | ns |
+| t DTENI | Data Enable from Internal TCLK 4 | 0 | 13 | ns |
+| t DDTTI | Data Disable from External TCLK 4 |  | 12 | ns |
+| External Late Frame Sync Switching Characteristics | External Late Frame Sync Switching Characteristics |  |  |  |
+| t DDTLFSE | Data Delay from Late External TFS with MCE=1, MFD=0 6, 7 |  | 10.5 | ns |
+| t DTENLFSE | Data Enable from Late FS or MCE=1, MFD=0 6, 7 | 3.5 |  | ns |
 
 ## ADSP-2191M
 
@@ -1254,20 +1254,20 @@ Table 20 and Figure 21 describe SPI port master operations.
 
 Table 20. Serial Peripheral Interface (SPI) Port-Master Timing
 
-| Parameter                 |                                                         | Min        | Max   | Unit   |
-|---------------------------|---------------------------------------------------------|------------|-------|--------|
-| Switching Characteristics | Switching Characteristics                               |            |       |        |
-| t SDSCIM                  | SPIxSEL Low to First SCLK edge (x=0 or 1)               | 2t HCLK -3 |       | ns     |
-| t SPICHM                  | Serial Clock High Period                                | 2t HCLK -3 |       | ns     |
-| t SPICLM                  | Serial Clock Low Period                                 | 2t HCLK -3 |       | ns     |
-| t SPICLK                  | Serial Clock Period                                     | 4t HCLK -1 |       | ns     |
-| t HDSM                    | Last SCLK Edge to SPIxSEL High (x=0 or 1)               | 2t HCLK -3 |       | ns     |
-| t SPITDM                  | Sequential Transfer Delay                               | 2t HCLK -2 |       | ns     |
-| t DDSPID                  | SCLK Edge to Data Output Valid (Data Out Delay)         | 0          | 6     | ns     |
-| t HDSPID                  | SCLK Edge to Data Output Invalid (Data Out Hold)        | 0          | 5     | ns     |
-| Timing Requirements       | Timing Requirements                                     |            |       |        |
-| t SSPID                   | Data Input Valid to SCLK Edge (Data Input Setup)        | 8          |       | ns     |
-| t HSPID                   | SCLK Sampling Edge to Data Input Invalid (Data In Hold) | 1          |       | ns     |
+| Parameter |  | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t SDSCIM | SPIxSEL Low to First SCLK edge (x=0 or 1) | 2t HCLK -3 |  | ns |
+| t SPICHM | Serial Clock High Period | 2t HCLK -3 |  | ns |
+| t SPICLM | Serial Clock Low Period | 2t HCLK -3 |  | ns |
+| t SPICLK | Serial Clock Period | 4t HCLK -1 |  | ns |
+| t HDSM | Last SCLK Edge to SPIxSEL High (x=0 or 1) | 2t HCLK -3 |  | ns |
+| t SPITDM | Sequential Transfer Delay | 2t HCLK -2 |  | ns |
+| t DDSPID | SCLK Edge to Data Output Valid (Data Out Delay) | 0 | 6 | ns |
+| t HDSPID | SCLK Edge to Data Output Invalid (Data Out Hold) | 0 | 5 | ns |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t SSPID | Data Input Valid to SCLK Edge (Data Input Setup) | 8 |  | ns |
+| t HSPID | SCLK Sampling Edge to Data Input Invalid (Data In Hold) | 1 |  | ns |
 
 Figure 21. Serial Peripheral Interface (SPI) Port-Master Timing
 
@@ -1279,22 +1279,22 @@ Table 21 and Figure 22 describe SPI port slave operations.
 
 Table 21. Serial Peripheral Interface (SPI) Port-Slave Timing
 
-| Parameter                 | Parameter                                               | Min        | Max   | Unit   |
-|---------------------------|---------------------------------------------------------|------------|-------|--------|
-| Switching Characteristics | Switching Characteristics                               |            |       |        |
-| t DSOE                    | SPISS Assertion to Data Out Active                      | 0          | 8     | ns     |
-| t DSDHI                   | SPISS Deassertion to Data High Impedance                | 0          | 10    | ns     |
-| t DDSPID                  | SCLK Edge to Data Out Valid (Data Out Delay)            | 0          | 10    | ns     |
-| t HDSPID                  | SCLK Edge to Data Out Invalid (Data Out Hold)           | 0          | 10    | ns     |
-| Timing Requirements       | Timing Requirements                                     |            |       |        |
-| t SPICHS                  | Serial Clock High Period                                | 2t HCLK    |       | ns     |
-| t SPICLS                  | Serial Clock Low Period                                 | 2t HCLK    |       | ns     |
-| t SPICLK                  | Serial Clock Period                                     | 4t HCLK    |       | ns     |
-| t HDS                     | Last SPICLK Edge to SPISS Not Asserted                  | 2t HCLK    |       | ns     |
-| t SPITDS                  | Sequential Transfer Delay                               | 2t HCLK +4 |       | ns     |
-| t SDSCI                   | SPISS Assertion to First SPICLK Edge                    | 2t HCLK    |       | ns     |
-| t SSPID                   | Data Input Valid to SCLK Edge (Data Input Setup)        | 1.6        |       | ns     |
-| t HSPID                   | SCLK Sampling Edge to Data Input Invalid (Data In Hold) | 2.4        |       | ns     |
+| Parameter | Parameter | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t DSOE | SPISS Assertion to Data Out Active | 0 | 8 | ns |
+| t DSDHI | SPISS Deassertion to Data High Impedance | 0 | 10 | ns |
+| t DDSPID | SCLK Edge to Data Out Valid (Data Out Delay) | 0 | 10 | ns |
+| t HDSPID | SCLK Edge to Data Out Invalid (Data Out Hold) | 0 | 10 | ns |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t SPICHS | Serial Clock High Period | 2t HCLK |  | ns |
+| t SPICLS | Serial Clock Low Period | 2t HCLK |  | ns |
+| t SPICLK | Serial Clock Period | 4t HCLK |  | ns |
+| t HDS | Last SPICLK Edge to SPISS Not Asserted | 2t HCLK |  | ns |
+| t SPITDS | Sequential Transfer Delay | 2t HCLK +4 |  | ns |
+| t SDSCI | SPISS Assertion to First SPICLK Edge | 2t HCLK |  | ns |
+| t SSPID | Data Input Valid to SCLK Edge (Data Input Setup) | 1.6 |  | ns |
+| t HSPID | SCLK Sampling Edge to Data Input Invalid (Data In Hold) | 2.4 |  | ns |
 
 Figure 22. Serial Peripheral Interface (SPI) Port-Slave Timing
 
@@ -1316,18 +1316,18 @@ Table 22 and Figure 24 describe JTAG port operations.
 
 ## Table 22. JTAG Port Timing
 
-| Parameter                 | Parameter                            | Min    | Max   | Unit   |
-|---------------------------|--------------------------------------|--------|-------|--------|
-| Switching Characteristics | Switching Characteristics            |        |       |        |
-| t DTDO                    | TDO Delay from TCK Low               |        | 8     | ns     |
-| t DSYS                    | System Outputs Delay After TCK Low 1 | 0      | 22    | ns     |
-| Timing Requirements       | Timing Requirements                  |        |       |        |
-| t TCK                     | TCK Period                           | 20     |       | ns     |
-| t STAP                    | TDI, TMS Setup Before TCK High       |        | 4     | ns     |
-| t HTAP                    | TDI, TMS Hold After TCK High         |        | 4     | ns     |
-| t SSYS                    | System Inputs Setup Before TCK Low 2 |        | 4     | ns     |
-| t HSYS                    | System Inputs Hold After TCK Low 2   |        | 5     | ns     |
-| t TRSTW                   | TRST Pulsewidth 3                    | 4t TCK |       | ns     |
+| Parameter | Parameter | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t DTDO | TDO Delay from TCK Low |  | 8 | ns |
+| t DSYS | System Outputs Delay After TCK Low 1 | 0 | 22 | ns |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t TCK | TCK Period | 20 |  | ns |
+| t STAP | TDI, TMS Setup Before TCK High |  | 4 | ns |
+| t HTAP | TDI, TMS Hold After TCK High |  | 4 | ns |
+| t SSYS | System Inputs Setup Before TCK Low 2 |  | 4 | ns |
+| t HSYS | System Inputs Hold After TCK Low 2 |  | 5 | ns |
+| t TRSTW | TRST Pulsewidth 3 | 4t TCK |  | ns |
 
 Figure 24. JTAG Port Timing
 
@@ -1349,13 +1349,13 @@ Total power dissipation has two components, one due to internal circuitry and on
 
 Table 23. PEXT Calculation Example
 
-| Pin Type   |   # of Pins | %Switching   | × C   | × f      | × VDD2   | = P EXT    |
-|------------|-------------|--------------|-------|----------|----------|------------|
-| Address    |          15 | 50           | 10 pF | × 20 MHz | × 10.9 V | = 0.01635W |
-| MSx        |           1 | 0            | 10 pF | × 20 MHz | × 10.9 V | = 0.0W     |
-| WR         |           1 | -            | 10 pF | × 40 MHz | × 10.9 V | = 0.00436W |
-| Data       |          16 | 50           | 10 pF | × 20 MHz | × 10.9 V | = 0.01744W |
-| CLKOUT     |           1 | -            | 10 pF | × 80 MHz | × 10.9 V | = 0.00872W |
+| Pin Type | # of Pins | %Switching | × C | × f | × VDD2 | = P EXT |
+| - | - | - | - | - | - | - |
+| Address | 15 | 50 | 10 pF | × 20 MHz | × 10.9 V | = 0.01635W |
+| MSx | 1 | 0 | 10 pF | × 20 MHz | × 10.9 V | = 0.0W |
+| WR | 1 | - | 10 pF | × 40 MHz | × 10.9 V | = 0.00436W |
+| Data | 16 | 50 | 10 pF | × 20 MHz | × 10.9 V | = 0.01744W |
+| CLKOUT | 1 | - | 10 pF | × 80 MHz | × 10.9 V | = 0.00872W |
 
 A typical power consumption can now be calculated for these conditions by adding a typical internal power dissipation with the following formula.
 
@@ -1458,12 +1458,12 @@ To ensure that the T AMB data sheet specification is not exceeded, a heatsink an
 
 Table 24. θ CA Values
 
-| Airflow                   | 0    | 100   | 200   | 400   | 600   |
-|---------------------------|------|-------|-------|-------|-------|
-| (Linear Ft./Min.) Airflow | 0    | 0.5   | 1     | 2     | 3     |
-| (Meters/Second) LQFP:     | 44.3 | 41.4  | 38.5  | 35.3  | 32.1  |
-| θ CA (°C/W) Mini-BGA:     | 26   | 24    | 22    | 20.9  | 19.8  |
-| θ CA (°C/W)               |      |       |       |       |       |
+| Airflow | 0 | 100 | 200 | 400 | 600 |
+| - | - | - | - | - | - |
+| (Linear Ft./Min.) Airflow | 0 | 0.5 | 1 | 2 | 3 |
+| (Meters/Second) LQFP: | 44.3 | 41.4 | 38.5 | 35.3 | 32.1 |
+| θ CA (°C/W) Mini-BGA: | 26 | 24 | 22 | 20.9 | 19.8 |
+| θ CA (°C/W) |  |  |  |  |  |
 
 <!-- formula-not-decoded -->
 
@@ -1473,74 +1473,74 @@ Table 25 lists the LQFP pinout by signal name. Table 26 lists the LQFP pinout by
 
 Table 25. 144-Lead LQFP Pins (Alphabetically by Signal)
 
-| Signal   | Pin No.   | Signal   |   Pin No. | Signal   |   Pin No. | Signal   |   Pin No. | Signal   | Pin No.   |
-|----------|-----------|----------|-----------|----------|-----------|----------|-----------|----------|-----------|
-| A0       | 84        | BYPASS   |        72 | GND      |        33 | HCMS     |        27 | TCLK1    | 65        |
-| A1       | 85        | CLKIN    |       132 | GND      |        54 | HCIOMS   |        28 | TCLK2    | 47        |
-| A2       | 86        | CLKOUT   |       130 | GND      |        55 | HRD      |        31 | TDI      | 75        |
-| A3       | 87        | D0       |       123 | GND      |        77 | HWR      |        32 | TDO      | 74        |
-| A4       | 88        | D1       |       124 | GND      |        80 | IOMS     |       114 | TFS0     | 59        |
-| A5       | 89        | D2       |       125 | GND      |        94 | MS0      |       115 | TFS1     | 66        |
-| A6       | 91        | D3       |       126 | GND      |       105 | MS1      |       116 | TFS2     | 48        |
-| A7       | 92        | D4       |       128 | GND      |       129 | MS2      |       117 | TMR0     | 43        |
-| A8       | 93        | D5       |       135 | GND      |       134 | MS3      |       119 | TMR1     | 44        |
-| A9       | 95        | D6       |       136 | HA16     |        23 | OPMODE   |        83 | TMR2     | 45        |
-| A10      | 96        | D7       |       137 | HACK     |        26 | PF0      |        34 | TMS      | 76        |
-| A11      | 97        | D8       |       138 | HACK_P   |        24 | PF1      |        35 | TRST     | 79        |
-| A12      | 98        | D9       |       139 | HAD0     |         3 | PF2      |        36 | TXD      | 53        |
-| A13      | 99        | D10      |       140 | HAD1     |         4 | PF3      |        37 | V DDEXT  | 13        |
-| A14      | 101       | D11      |       141 | HAD2     |         6 | PF4      |        38 | V DDEXT  | 25        |
-| A15      | 102       | D12      |       142 | HAD3     |         7 | PF5      |        39 | V DDEXT  | 40        |
-| A16      | 103       | D13      |       144 | HAD4     |         8 | PF6      |        41 | V DDEXT  | 63        |
-| A17      | 104       | D14      |         1 | HAD5     |         9 | PF7      |        42 | V DDEXT  | 90        |
-| A18      | 106 D15   |          |         2 | HAD6     |        10 | RCLK0    |        61 | V DDEXT  | 100       |
-| A19      | 107 DR0   |          |        60 | HAD7     |        11 | RCLK1    |        68 | V DDEXT  | 118       |
-| A20      | 108 DR1   |          |        67 | HAD8     |        12 | RCLK2    |        50 | V DDEXT  | 131       |
-| A21      | 109 DR2   |          |        49 | HAD9     |        14 | RD       |       122 | V DDEXT  | 143       |
-| ACK      | 120 DT0   |          |        56 | HAD10    |        15 | RESET    |        73 | V DDINT  | 19        |
-| BG       | 111 DT1   |          |        64 | HAD11    |        17 | RFS0     |        62 | V DDINT  | 58        |
-| BGH      | 110       | DT2      |        46 | HAD12    |        18 | RFS1     |        69 | V DDINT  | 82        |
-| BMODE0   | 70        | EMU      |        81 | HAD13    |        20 | RFS2     |        51 | V DDINT  | 127       |
-| BMODE1   | 71        | GND      |         5 | HAD14    |        21 | RXD      |        52 | WR       | 121       |
-| BMS      | 113       | GND      |        16 | HAD15    |        22 | TCK      |        78 | XTAL     | 133       |
-| BR       | 112       | GND      |        29 | HALE     |        30 | TCLK0    |        57 |          |           |
+| Signal | Pin No. | Signal | Pin No. | Signal | Pin No. | Signal | Pin No. | Signal | Pin No. |
+| - | - | - | - | - | - | - | - | - | - |
+| A0 | 84 | BYPASS | 72 | GND | 33 | HCMS | 27 | TCLK1 | 65 |
+| A1 | 85 | CLKIN | 132 | GND | 54 | HCIOMS | 28 | TCLK2 | 47 |
+| A2 | 86 | CLKOUT | 130 | GND | 55 | HRD | 31 | TDI | 75 |
+| A3 | 87 | D0 | 123 | GND | 77 | HWR | 32 | TDO | 74 |
+| A4 | 88 | D1 | 124 | GND | 80 | IOMS | 114 | TFS0 | 59 |
+| A5 | 89 | D2 | 125 | GND | 94 | MS0 | 115 | TFS1 | 66 |
+| A6 | 91 | D3 | 126 | GND | 105 | MS1 | 116 | TFS2 | 48 |
+| A7 | 92 | D4 | 128 | GND | 129 | MS2 | 117 | TMR0 | 43 |
+| A8 | 93 | D5 | 135 | GND | 134 | MS3 | 119 | TMR1 | 44 |
+| A9 | 95 | D6 | 136 | HA16 | 23 | OPMODE | 83 | TMR2 | 45 |
+| A10 | 96 | D7 | 137 | HACK | 26 | PF0 | 34 | TMS | 76 |
+| A11 | 97 | D8 | 138 | HACK_P | 24 | PF1 | 35 | TRST | 79 |
+| A12 | 98 | D9 | 139 | HAD0 | 3 | PF2 | 36 | TXD | 53 |
+| A13 | 99 | D10 | 140 | HAD1 | 4 | PF3 | 37 | V DDEXT | 13 |
+| A14 | 101 | D11 | 141 | HAD2 | 6 | PF4 | 38 | V DDEXT | 25 |
+| A15 | 102 | D12 | 142 | HAD3 | 7 | PF5 | 39 | V DDEXT | 40 |
+| A16 | 103 | D13 | 144 | HAD4 | 8 | PF6 | 41 | V DDEXT | 63 |
+| A17 | 104 | D14 | 1 | HAD5 | 9 | PF7 | 42 | V DDEXT | 90 |
+| A18 | 106 D15 |  | 2 | HAD6 | 10 | RCLK0 | 61 | V DDEXT | 100 |
+| A19 | 107 DR0 |  | 60 | HAD7 | 11 | RCLK1 | 68 | V DDEXT | 118 |
+| A20 | 108 DR1 |  | 67 | HAD8 | 12 | RCLK2 | 50 | V DDEXT | 131 |
+| A21 | 109 DR2 |  | 49 | HAD9 | 14 | RD | 122 | V DDEXT | 143 |
+| ACK | 120 DT0 |  | 56 | HAD10 | 15 | RESET | 73 | V DDINT | 19 |
+| BG | 111 DT1 |  | 64 | HAD11 | 17 | RFS0 | 62 | V DDINT | 58 |
+| BGH | 110 | DT2 | 46 | HAD12 | 18 | RFS1 | 69 | V DDINT | 82 |
+| BMODE0 | 70 | EMU | 81 | HAD13 | 20 | RFS2 | 51 | V DDINT | 127 |
+| BMODE1 | 71 | GND | 5 | HAD14 | 21 | RXD | 52 | WR | 121 |
+| BMS | 113 | GND | 16 | HAD15 | 22 | TCK | 78 | XTAL | 133 |
+| BR | 112 | GND | 29 | HALE | 30 | TCLK0 | 57 |  |  |
 
 ## ADSP-2191M
 
 Table 26. 144-Lead LQFP Pins (Numerically by Pin Number)
 
-| Pin   |         | Pin   | Pin     | Pin   | Pin     | Pin   | Pin     | Pin   | Pin     |
-|-------|---------|-------|---------|-------|---------|-------|---------|-------|---------|
-| No.   | Signal  | No.   | Signal  | No.   | Signal  | No.   | Signal  | No.   | Signal  |
-| 1     | D14     | 30    | HALE    | 59    | TFS0    | 88    | A4      | 117   | MS2     |
-| 2     | D15     | 31    | HRD     | 60    | DR0     | 89    | A5      | 118   | V DDEXT |
-| 3     | HAD0    | 32    | HWR     | 61    | RCLK0   | 90    | V DDEXT | 119   | MS3     |
-| 4     | HAD1    | 33    | GND     | 62    | RFS0    | 91    | A6      | 120   | ACK     |
-| 5     | GND     | 34    | PF0     | 63    | V DDEXT | 92    | A7      | 121   | WR      |
-| 6     | HAD2    | 35    | PF1     | 64    | DT1     | 93    | A8      | 122   | RD      |
-| 7     | HAD3    | 36    | PF2     | 65    | TCLK1   | 94    | GND     | 123   | D0      |
-| 8     | HAD4    | 37    | PF3     | 66    | TFS1    | 95    | A9      | 124   | D1      |
-| 9     | HAD5    | 38    | PF4     | 67    | DR1     | 96    | A10     | 125   | D2      |
-| 10    | HAD6    | 39    | PF5     | 68    | RCLK1   | 97    | A11     | 126   | D3      |
-| 11    | HAD7    | 40    | V DDEXT | 69    | RFS1    | 98    | A12     | 127   | V DDINT |
-| 12    | HAD8    | 41    | PF6     | 70    | BMODE0  | 99    | A13     | 128   | D4      |
-| 13    | V DDEXT | 42    | PF7     | 71    | BMODE1  | 100   | V DDEXT | 129   | GND     |
-| 14    | HAD9    | 43    | TMR0    | 72    | BYPASS  | 101   | A14     | 130   | CLKOUT  |
-| 15    | HAD10   | 44    | TMR1    | 73    | RESET   | 102   | A15     | 131   | V DDEXT |
-| 16    | GND     | 45    | TMR2    | 74    | TDO     | 103   | A16     | 132   | CLKIN   |
-| 17    | HAD11   | 46    | DT2     | 75    | TDI     | 104   | A17     | 133   | XTAL    |
-| 18    | HAD12   | 47    | TCLK2   | 76    | TMS     | 105   | GND     | 134   | GND     |
-| 19    | V DDINT | 48    | TFS2    | 77    | GND     | 106   | A18     | 135   | D5      |
-| 20    | HAD13   | 49    | DR2     | 78    | TCK     | 107   | A19     | 136   | D6      |
-| 21    | HAD14   | 50    | RCLK2   | 79    | TRST    | 108   | A20     | 137   | D7      |
-| 22    | HAD15   | 51    | RFS2    | 80    | GND     | 109   | A21     | 138   | D8      |
-| 23    | HA16    | 52    | RXD     | 81    | EMU     | 110   | BGH     | 139   | D9      |
-| 24    | HACK_P  | 53    | TXD     | 82    | V DDINT | 111   | BG      | 140   | D10     |
-| 25    | V DDEXT | 54    | GND     | 83    | OPMODE  | 112   | BR      | 141   | D11     |
-| 26    | HACK    | 55    | GND     | 84    | A0      | 113   | BMS     | 142   | D12     |
-| 27    | HCMS    | 56    | DT0     | 85    | A1      | 114   | IOMS    | 143   | V DDEXT |
-| 28    | HCIOMS  | 57    | TCLK0   | 86    | A2      | 115   | MS0     | 144   | D13     |
-| 29    | GND     | 58    | V DDINT | 87    | A3      | 116   | MS1     |       |         |
+| Pin |  | Pin | Pin | Pin | Pin | Pin | Pin | Pin | Pin |
+| - | - | - | - | - | - | - | - | - | - |
+| No. | Signal | No. | Signal | No. | Signal | No. | Signal | No. | Signal |
+| 1 | D14 | 30 | HALE | 59 | TFS0 | 88 | A4 | 117 | MS2 |
+| 2 | D15 | 31 | HRD | 60 | DR0 | 89 | A5 | 118 | V DDEXT |
+| 3 | HAD0 | 32 | HWR | 61 | RCLK0 | 90 | V DDEXT | 119 | MS3 |
+| 4 | HAD1 | 33 | GND | 62 | RFS0 | 91 | A6 | 120 | ACK |
+| 5 | GND | 34 | PF0 | 63 | V DDEXT | 92 | A7 | 121 | WR |
+| 6 | HAD2 | 35 | PF1 | 64 | DT1 | 93 | A8 | 122 | RD |
+| 7 | HAD3 | 36 | PF2 | 65 | TCLK1 | 94 | GND | 123 | D0 |
+| 8 | HAD4 | 37 | PF3 | 66 | TFS1 | 95 | A9 | 124 | D1 |
+| 9 | HAD5 | 38 | PF4 | 67 | DR1 | 96 | A10 | 125 | D2 |
+| 10 | HAD6 | 39 | PF5 | 68 | RCLK1 | 97 | A11 | 126 | D3 |
+| 11 | HAD7 | 40 | V DDEXT | 69 | RFS1 | 98 | A12 | 127 | V DDINT |
+| 12 | HAD8 | 41 | PF6 | 70 | BMODE0 | 99 | A13 | 128 | D4 |
+| 13 | V DDEXT | 42 | PF7 | 71 | BMODE1 | 100 | V DDEXT | 129 | GND |
+| 14 | HAD9 | 43 | TMR0 | 72 | BYPASS | 101 | A14 | 130 | CLKOUT |
+| 15 | HAD10 | 44 | TMR1 | 73 | RESET | 102 | A15 | 131 | V DDEXT |
+| 16 | GND | 45 | TMR2 | 74 | TDO | 103 | A16 | 132 | CLKIN |
+| 17 | HAD11 | 46 | DT2 | 75 | TDI | 104 | A17 | 133 | XTAL |
+| 18 | HAD12 | 47 | TCLK2 | 76 | TMS | 105 | GND | 134 | GND |
+| 19 | V DDINT | 48 | TFS2 | 77 | GND | 106 | A18 | 135 | D5 |
+| 20 | HAD13 | 49 | DR2 | 78 | TCK | 107 | A19 | 136 | D6 |
+| 21 | HAD14 | 50 | RCLK2 | 79 | TRST | 108 | A20 | 137 | D7 |
+| 22 | HAD15 | 51 | RFS2 | 80 | GND | 109 | A21 | 138 | D8 |
+| 23 | HA16 | 52 | RXD | 81 | EMU | 110 | BGH | 139 | D9 |
+| 24 | HACK_P | 53 | TXD | 82 | V DDINT | 111 | BG | 140 | D10 |
+| 25 | V DDEXT | 54 | GND | 83 | OPMODE | 112 | BR | 141 | D11 |
+| 26 | HACK | 55 | GND | 84 | A0 | 113 | BMS | 142 | D12 |
+| 27 | HCMS | 56 | DT0 | 85 | A1 | 114 | IOMS | 143 | V DDEXT |
+| 28 | HCIOMS | 57 | TCLK0 | 86 | A2 | 115 | MS0 | 144 | D13 |
+| 29 | GND | 58 | V DDINT | 87 | A3 | 116 | MS1 |  |  |
 
 ## 144-Lead Mini-BGA Pinout
 
@@ -1548,73 +1548,73 @@ Table 27 lists the mini-BGA pinout by signal name. Table 28 lists the mini-BGA p
 
 Table 27. 144-Lead Mini-BGA Pins (Alphabetically by Signal)
 
-| Signal   | Ball No.   | Signal   | Ball No.   | Signal   | Ball No.   | Signal   | Ball No.   | Signal   | Ball No.   |
-|----------|------------|----------|------------|----------|------------|----------|------------|----------|------------|
-| A0       | J11        | BYPASS   | M11        | GND      | F7         | HALE     | J1         | TCLK0    | J6         |
-| A1       | H9         | CLKIN    | A5         | GND      | F8         | HCIOMS   | J3         | TCLK1    | M9         |
-| A2       | H10        | CLKOUT   | C6         | GND      | F9         | HCMS     | H1         | TCLK2    | K5         |
-| A3       | G12 D0     |          | D7         | GND      | G4         | HRD      | J2         | TDI      | K12        |
-| A4       | H11 D1     |          | A7         | GND      | G5         | HWR      | K2         | TDO      | L11        |
-| A5       | G10 D2     |          | C7         | GND      | G6         | IOMS     | E8         | TFS0     | M8         |
-| A6       | F12 D3     |          | A6         | GND      | H5         | MS0      | D9         | TFS1     | J8         |
-| A7       | G11 D4     |          | B7         | GND      | L6         | MS1      | A9         | TFS2     | M5         |
-| A8       | F10        | D5       | A4         | GND      | M1         | MS2      | C9         | TMR0     | K4         |
-| A9       | F11        | D6       | C5         | GND      | M12        | MS3      | D8         | TMR1     | L4         |
-| A10      | E12        | D7       | B5         | HACK     | H3         | OPMODE   | H12        | TMR2     | J4         |
-| A11      | E11        | D8       | D5         | HACK_P   | G1         | PF0      | K1         | TMS      | K10        |
-| A12      | E10        | D9       | A3         | HAD0     | C1         | PF1      | L1         | TRST     | J12        |
-| A13      | E9         | D10      | C4         | HAD1     | B3         | PF2      | M2         | TXD      | M7         |
-| A14      | D11        | D11      | B4         | HAD2     | C2         | PF3      | L2         | V DDEXT  | E5         |
-| A15      | D10        | D12      | C3         | HAD3     | D1         | PF4      | M3         | V DDEXT  | E6         |
-| A16      | D12        | D13      | A2         | HAD4     | D4         | PF5      | L3         | V DDEXT  | F5         |
-| A17      | C11        | D14      | B1         | HAD5     | D3         | PF6      | K3         | V DDEXT  | F6         |
-| A18      | C12        | D15      | B2         | HAD6     | D2         | PF7      | M4         | V DDEXT  | G7         |
-| A19      | B12        | DR0      | L7         | HAD7     | E1         | RCLK0    | K7         | V DDEXT  | G8         |
-| A20      | B11        | DR1      | K9         | HAD8     | E4         | RCLK1    | J9         | V DDEXT  | H7         |
-| A21      | A11        | DR2      | L5         | HAD9     | E2         | RCLK2    | J5         | V DDEXT  | H8         |
-| ACK      | A8         | DT0      | H6         | HAD10    | F1         | RD       | B8         | V DDINT  | D6         |
-| BG       | C10 DT1    |          | L8         | HAD11    | E3         | RESET    | L12        | V DDINT  | F4         |
-| BGH      | B10 DT2    |          | H4         | HAD12    | F2         | RFS0     | K8         | V DDINT  | G9         |
-| BMODE0   | L10        | EMU      | J10        | HAD13    | G2         | RFS1     | M10        | V DDINT  | J7         |
-| BMODE1   | L9         | GND      | A1         | HAD14    | F3         | RFS2     | M6         | WR       | C8         |
-| BMS      | A10        | GND      | A12        | HAD15    | G3         | RXD      | K6         | XTAL     | B6         |
-| BR       | B9         | GND      | E7         | HA16     | H2         | TCK      | K11        |          |            |
+| Signal | Ball No. | Signal | Ball No. | Signal | Ball No. | Signal | Ball No. | Signal | Ball No. |
+| - | - | - | - | - | - | - | - | - | - |
+| A0 | J11 | BYPASS | M11 | GND | F7 | HALE | J1 | TCLK0 | J6 |
+| A1 | H9 | CLKIN | A5 | GND | F8 | HCIOMS | J3 | TCLK1 | M9 |
+| A2 | H10 | CLKOUT | C6 | GND | F9 | HCMS | H1 | TCLK2 | K5 |
+| A3 | G12 D0 |  | D7 | GND | G4 | HRD | J2 | TDI | K12 |
+| A4 | H11 D1 |  | A7 | GND | G5 | HWR | K2 | TDO | L11 |
+| A5 | G10 D2 |  | C7 | GND | G6 | IOMS | E8 | TFS0 | M8 |
+| A6 | F12 D3 |  | A6 | GND | H5 | MS0 | D9 | TFS1 | J8 |
+| A7 | G11 D4 |  | B7 | GND | L6 | MS1 | A9 | TFS2 | M5 |
+| A8 | F10 | D5 | A4 | GND | M1 | MS2 | C9 | TMR0 | K4 |
+| A9 | F11 | D6 | C5 | GND | M12 | MS3 | D8 | TMR1 | L4 |
+| A10 | E12 | D7 | B5 | HACK | H3 | OPMODE | H12 | TMR2 | J4 |
+| A11 | E11 | D8 | D5 | HACK_P | G1 | PF0 | K1 | TMS | K10 |
+| A12 | E10 | D9 | A3 | HAD0 | C1 | PF1 | L1 | TRST | J12 |
+| A13 | E9 | D10 | C4 | HAD1 | B3 | PF2 | M2 | TXD | M7 |
+| A14 | D11 | D11 | B4 | HAD2 | C2 | PF3 | L2 | V DDEXT | E5 |
+| A15 | D10 | D12 | C3 | HAD3 | D1 | PF4 | M3 | V DDEXT | E6 |
+| A16 | D12 | D13 | A2 | HAD4 | D4 | PF5 | L3 | V DDEXT | F5 |
+| A17 | C11 | D14 | B1 | HAD5 | D3 | PF6 | K3 | V DDEXT | F6 |
+| A18 | C12 | D15 | B2 | HAD6 | D2 | PF7 | M4 | V DDEXT | G7 |
+| A19 | B12 | DR0 | L7 | HAD7 | E1 | RCLK0 | K7 | V DDEXT | G8 |
+| A20 | B11 | DR1 | K9 | HAD8 | E4 | RCLK1 | J9 | V DDEXT | H7 |
+| A21 | A11 | DR2 | L5 | HAD9 | E2 | RCLK2 | J5 | V DDEXT | H8 |
+| ACK | A8 | DT0 | H6 | HAD10 | F1 | RD | B8 | V DDINT | D6 |
+| BG | C10 DT1 |  | L8 | HAD11 | E3 | RESET | L12 | V DDINT | F4 |
+| BGH | B10 DT2 |  | H4 | HAD12 | F2 | RFS0 | K8 | V DDINT | G9 |
+| BMODE0 | L10 | EMU | J10 | HAD13 | G2 | RFS1 | M10 | V DDINT | J7 |
+| BMODE1 | L9 | GND | A1 | HAD14 | F3 | RFS2 | M6 | WR | C8 |
+| BMS | A10 | GND | A12 | HAD15 | G3 | RXD | K6 | XTAL | B6 |
+| BR | B9 | GND | E7 | HA16 | H2 | TCK | K11 |  |  |
 
 ## ADSP-2191M
 
 Table 28. 144-Lead Mini-BGA Pins (Numerically by Ball Number)
 
-| Ball No.   | Signal   | Ball No.   | Signal   | Ball No.   | Signal   | Ball No.   | Signal   | Ball No.   | Signal   |
-|------------|----------|------------|----------|------------|----------|------------|----------|------------|----------|
-| A1         | GND      | C6         | CLKOUT   | E11        | A11      | H4         | DT2      | K9         | DR1      |
-| A2         | D13      | C7         | D2       | E12        | A10      | H5         | GND      | K10        | TMS      |
-| A3         | D9       | C8         | WR       | F1         | HAD10    | H6         | DT0      | K11        | TCK      |
-| A4         | D5       | C9         | MS2      | F2         | HAD12    | H7         | V DDEXT  | K12        | TDI      |
-| A5         | CLKIN    | C10        | BG       | F3         | HAD14    | H8         | V DDEXT  | L1         | PF1      |
-| A6         | D3       | C11        | A17      | F4         | V DDINT  | H9         | A1       | L2         | PF3      |
-| A7         | D1       | C12        | A18      | F5         | V DDEXT  | H10        | A2       | L3         | PF5      |
-| A8         | ACK      | D1         | HAD3     | F6         | V DDEXT  | H11        | A4       | L4         | TMR1     |
-| A9         | MS1      | D2         | HAD6     | F7         | GND      | H12        | OPMODE   | L5         | DR2      |
-| A10        | BMS      | D3         | HAD5     | F8         | GND      | J1         | HALE     | L6         | GND      |
-| A11        | A21      | D4         | HAD4     | F9         | GND      | J2         | HRD      | L7         | DR0      |
-| A12        | GND      | D5 D8      |          | F10        | A8       | J3         | HCIOMS   | L8         | DT1      |
-| B1         | D14      | D6 V       | DDINT    | F11        | A9       | J4         | TMR2     | L9         | BMODE1   |
-| B2         | D15      | D7 D0      |          | F12        | A6       | J5         | RCLK2    | L10        | BMODE0   |
-| B3         | HAD1     | D8         | MS3      | G1         | HACK_P   | J6         | TCLK0    | L11        | TDO      |
-| B4         | D11      | D9         | MS0      | G2         | HAD13    | J7         | V DDINT  | L12        | RESET    |
-| B5         | D7       | D10 A15    |          | G3         | HAD15    | J8         | TFS1     | M1         | GND      |
-| B6         | XTAL     | D11 A14    |          | G4         | GND      | J9         | RCLK1    | M2         | PF2      |
-| B7         | D4       | D12 A16    |          | G5         | GND      | J10        | EMU      | M3         | PF4      |
-| B8         | RD       | E1         | HAD7     | G6         | GND      | J11        | A0       | M4         | PF7      |
-| B9         | BR       | E2         | HAD9     | G7         | V DDEXT  | J12        | TRST     | M5         | TFS2     |
-| B10        | BGH      | E3         | HAD11    | G8         | V DDEXT  | K1         | PF0      | M6         | RFS2     |
-| B11        | A20      | E4         | HAD8     | G9         | V DDINT  | K2         | HWR      | M7         | TXD      |
-| B12        | A19      | E5 V       | DDEXT    | G10        | A5       | K3         | PF6      | M8         | TFS0     |
-| C1         | HAD0     | E6 V       | DDEXT    | G11        | A7       | K4         | TMR0     | M9         | TCLK1    |
-| C2         | HAD2     | E7         | GND      | G12        | A3       | K5         | TCLK2    | M10        | RFS1     |
-| C3         | D12      | E8         | IOMS     | H1         | HCMS     | K6         | RXD      | M11        | BYPASS   |
-| C4         | D10      | E9         | A13      | H2         | HA16     | K7         | RCLK0    | M12        | GND      |
-| C5         | D6       | E10        | A12      | H3         | HACK     | K8         | RFS0     |            |          |
+| Ball No. | Signal | Ball No. | Signal | Ball No. | Signal | Ball No. | Signal | Ball No. | Signal |
+| - | - | - | - | - | - | - | - | - | - |
+| A1 | GND | C6 | CLKOUT | E11 | A11 | H4 | DT2 | K9 | DR1 |
+| A2 | D13 | C7 | D2 | E12 | A10 | H5 | GND | K10 | TMS |
+| A3 | D9 | C8 | WR | F1 | HAD10 | H6 | DT0 | K11 | TCK |
+| A4 | D5 | C9 | MS2 | F2 | HAD12 | H7 | V DDEXT | K12 | TDI |
+| A5 | CLKIN | C10 | BG | F3 | HAD14 | H8 | V DDEXT | L1 | PF1 |
+| A6 | D3 | C11 | A17 | F4 | V DDINT | H9 | A1 | L2 | PF3 |
+| A7 | D1 | C12 | A18 | F5 | V DDEXT | H10 | A2 | L3 | PF5 |
+| A8 | ACK | D1 | HAD3 | F6 | V DDEXT | H11 | A4 | L4 | TMR1 |
+| A9 | MS1 | D2 | HAD6 | F7 | GND | H12 | OPMODE | L5 | DR2 |
+| A10 | BMS | D3 | HAD5 | F8 | GND | J1 | HALE | L6 | GND |
+| A11 | A21 | D4 | HAD4 | F9 | GND | J2 | HRD | L7 | DR0 |
+| A12 | GND | D5 D8 |  | F10 | A8 | J3 | HCIOMS | L8 | DT1 |
+| B1 | D14 | D6 V | DDINT | F11 | A9 | J4 | TMR2 | L9 | BMODE1 |
+| B2 | D15 | D7 D0 |  | F12 | A6 | J5 | RCLK2 | L10 | BMODE0 |
+| B3 | HAD1 | D8 | MS3 | G1 | HACK_P | J6 | TCLK0 | L11 | TDO |
+| B4 | D11 | D9 | MS0 | G2 | HAD13 | J7 | V DDINT | L12 | RESET |
+| B5 | D7 | D10 A15 |  | G3 | HAD15 | J8 | TFS1 | M1 | GND |
+| B6 | XTAL | D11 A14 |  | G4 | GND | J9 | RCLK1 | M2 | PF2 |
+| B7 | D4 | D12 A16 |  | G5 | GND | J10 | EMU | M3 | PF4 |
+| B8 | RD | E1 | HAD7 | G6 | GND | J11 | A0 | M4 | PF7 |
+| B9 | BR | E2 | HAD9 | G7 | V DDEXT | J12 | TRST | M5 | TFS2 |
+| B10 | BGH | E3 | HAD11 | G8 | V DDEXT | K1 | PF0 | M6 | RFS2 |
+| B11 | A20 | E4 | HAD8 | G9 | V DDINT | K2 | HWR | M7 | TXD |
+| B12 | A19 | E5 V | DDEXT | G10 | A5 | K3 | PF6 | M8 | TFS0 |
+| C1 | HAD0 | E6 V | DDEXT | G11 | A7 | K4 | TMR0 | M9 | TCLK1 |
+| C2 | HAD2 | E7 | GND | G12 | A3 | K5 | TCLK2 | M10 | RFS1 |
+| C3 | D12 | E8 | IOMS | H1 | HCMS | K6 | RXD | M11 | BYPASS |
+| C4 | D10 | E9 | A13 | H2 | HA16 | K7 | RCLK0 | M12 | GND |
+| C5 | D6 | E10 | A12 | H3 | HACK | K8 | RFS0 |  |  |
 
 ## OUTLINE DIMENSIONS
 
@@ -1639,16 +1639,16 @@ Table 28. 144-Lead Mini-BGA Pins (Numerically by Ball Number)
 
 ## ORDERING GUIDE
 
-| Part Number 1, 2   | Ambient Temperature Range   |   Instruction Rate (MHz) | Package Description   | Operating Voltage   |
-|--------------------|-----------------------------|--------------------------|-----------------------|---------------------|
-| ADSP-2191MKST-160  | 0ºC to 70ºC                 |                      160 | 144-Lead LQFP         | 2.5 Int./3.3 Ext. V |
-| ADSP-2191MBST-140  | -40ºC to +85ºC              |                      140 | 144-Lead LQFP         | 2.5 Int./3.3 Ext. V |
-| ADSP-2191MKCA-160  | 0ºC to 70ºC                 |                      160 | 144-Ball Mini-BGA     | 2.5 Int./3.3 Ext. V |
-| ADSP-2191MBCA-140  | -40ºC to +85ºC              |                      140 | 144-Ball Mini-BGA     | 2.5 Int./3.3 Ext. V |
+| Part Number 1, 2 | Ambient Temperature Range | Instruction Rate (MHz) | Package Description | Operating Voltage |
+| - | - | - | - | - |
+| ADSP-2191MKST-160 | 0ºC to 70ºC | 160 | 144-Lead LQFP | 2.5 Int./3.3 Ext. V |
+| ADSP-2191MBST-140 | -40ºC to +85ºC | 140 | 144-Lead LQFP | 2.5 Int./3.3 Ext. V |
+| ADSP-2191MKCA-160 | 0ºC to 70ºC | 160 | 144-Ball Mini-BGA | 2.5 Int./3.3 Ext. V |
+| ADSP-2191MBCA-140 | -40ºC to +85ºC | 140 | 144-Ball Mini-BGA | 2.5 Int./3.3 Ext. V |
 
 ## Revision History
 
-| Location                                       | Page    |
-|------------------------------------------------|---------|
-| 7/02-Changed from Rev. 0 to Rev. A             |         |
+| Location | Page |
+| - | - |
+| 7/02-Changed from Rev. 0 to Rev. A |  |
 | Changes to formatting only . . . . . . . . . . | .Global |

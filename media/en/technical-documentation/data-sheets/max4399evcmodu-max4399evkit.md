@@ -1,17 +1,17 @@
 <!-- lastmod 2022-08-05 -->
 ## MAX4399 EV System
 
-| PART         |   QTY | DESCRIPTION            |
-|--------------|-------|------------------------|
-| MAX4399EVKIT |     1 | MAX4399 EV kit         |
-| CMODUSB+     |     1 | Serial interface board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX4399EVKIT | 1 | MAX4399 EV kit |
+| CMODUSB+ | 1 | Serial interface board |
 
 ## MAX4399 EV Kit
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                      |
-|-----------------|-------|------------------------------------------------------------------|
-| C1-C12, C14-C21 |    20 | 0.1µF ±20%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104M |
-| C13, C34-C41    |     9 | 0.1µF ±10%, 20V tantalum capacitors (R-Case) AVX TAJR104K020     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C12, C14-C21 | 20 | 0.1µF ±20%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104M |
+| C13, C34-C41 | 9 | 0.1µF ±10%, 20V tantalum capacitors (R-Case) AVX TAJR104K020 |
 
 SMBus is a trademark of Intel Corp.
 
@@ -43,22 +43,22 @@ The Maxim SMBus™ interface board (CMODUSB) allows an IBM-compatible PC to use 
 
 ## Ordering Information
 
-| PART           | TEMP RANGE   | IC PACKAGE   | SMBus INTERFACE TYPE   |
-|----------------|--------------|--------------|------------------------|
-| MAX4399EVKIT   | 0°C to +70°C | 68 QFN       | Not included           |
-| MAX4399EVCMODU | 0°C to +70°C | 68 QFN       | CMODUSB                |
+| PART | TEMP RANGE | IC PACKAGE | SMBus INTERFACE TYPE |
+| - | - | - | - |
+| MAX4399EVKIT | 0°C to +70°C | 68 QFN | Not included |
+| MAX4399EVCMODU | 0°C to +70°C | 68 QFN | CMODUSB |
 
 Note: The MAX4399 EV kit software is provided with the MAX4399EVKIT; however, the CMODUSB board is required to interface the EV kit to the computer when using the included software.
 
 ## Component Lists
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                |
-|------------------|-------|----------------------------------------------------------------------------|
-| C22              |     1 | 0.47µF ±20%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A474M           |
-| C23, C24         |     2 | 10µF ±20%, 16V X7R ceramic capacitors (1210) TDK C3225X7R1C106M            |
-| C28-C33, C45-C47 |     9 | 10µF ±20%, 10V 900m Ω ESR tantalum capacitors (A-Case) AVX TPSA106M010-900 |
-| C42, C43, C44    |     3 | 0.01µF ±20%, 25V X7R ceramic capacitors (0402) TDK C1005X7R1E103M          |
-| C48              |     1 | 22pF ±5%, 50V C0G ceramic capacitor (0402) TDK C1005C0G1H220J              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C22 | 1 | 0.47µF ±20%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A474M |
+| C23, C24 | 2 | 10µF ±20%, 16V X7R ceramic capacitors (1210) TDK C3225X7R1C106M |
+| C28-C33, C45-C47 | 9 | 10µF ±20%, 10V 900m Ω ESR tantalum capacitors (A-Case) AVX TPSA106M010-900 |
+| C42, C43, C44 | 3 | 0.01µF ±20%, 25V X7R ceramic capacitors (0402) TDK C1005X7R1E103M |
+| C48 | 1 | 22pF ±5%, 50V C0G ceramic capacitor (0402) TDK C1005C0G1H220J |
 
 Component List continued on next page.
 
@@ -68,25 +68,25 @@ Component List continued on next page.
 
 ## Component Lists (continued)
 
-| DESIGNATION                                                                                                                  | QTY   | DESCRIPTION                                           |
-|------------------------------------------------------------------------------------------------------------------------------|-------|-------------------------------------------------------|
-| R17-R73                                                                                                                      | 57    | 75 Ω ±5% resistors (0402)                             |
-| R74, R75, R76                                                                                                                | 0     | Not installed, resistors (0402)                       |
-| R77, R78 R79                                                                                                                 | 2 1   | 1k Ω ±5% resistors (0402) 1.82k Ω ±1% resistor (0402) |
-| U1                                                                                                                           | 1     | AV SCART multiplexer (68-pin QFN) MAX4399CTK          |
-| AUX_R/C_in, ENC_B_in, ENC_C_in, ENC_FS_in, ENC_G_in, ENC_R/C_in, ENC_Y/CVBS_in, ENC_Y_in, RF_CVBS_out, TV_R/C_in, VCR_R/C_in | 11    | 75 Ω BNC connectors                                   |
-| -                                                                                                                            | 1     | Shunts                                                |
-| -                                                                                                                            | 1     | PCB: MAX4399 Evaluation Kit                           |
-| -                                                                                                                            | 1     | Software disk (CD-ROM) 'MAX4399 Evaluation Kit'       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R17-R73 | 57 | 75 Ω ±5% resistors (0402) |
+| R74, R75, R76 | 0 | Not installed, resistors (0402) |
+| R77, R78 R79 | 2 1 | 1k Ω ±5% resistors (0402) 1.82k Ω ±1% resistor (0402) |
+| U1 | 1 | AV SCART multiplexer (68-pin QFN) MAX4399CTK |
+| AUX_R/C_in, ENC_B_in, ENC_C_in, ENC_FS_in, ENC_G_in, ENC_R/C_in, ENC_Y/CVBS_in, ENC_Y_in, RF_CVBS_out, TV_R/C_in, VCR_R/C_in | 11 | 75 Ω BNC connectors |
+| - | 1 | Shunts |
+| - | 1 | PCB: MAX4399 Evaluation Kit |
+| - | 1 | Software disk (CD-ROM) 'MAX4399 Evaluation Kit' |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| API Delevan | 408-865-0344 | 408-865-0343 | www.delevan.com       |
-| AVX Corp.`  | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| KYCON, Inc. | 888-592-6622 | 408-494-0325 | www.kycon.com         |
-| TDK Corp.   | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| API Delevan | 408-865-0344 | 408-865-0343 | www.delevan.com |
+| AVX Corp.` | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| KYCON, Inc. | 888-592-6622 | 408-494-0325 | www.kycon.com |
+| TDK Corp. | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX4399 when contacting these component suppliers.
 
@@ -112,21 +112,21 @@ Note: In the following sections, software-related items are identified by boldin
 
 <!-- image -->
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                    |
-|----------------------|-------|----------------------------------------------------------------|
-| C49                  |     1 | 3-10pF NPO variable capacitor                                  |
-| J1                   |     1 | 2 x 10 right-angle female receptacle                           |
-| J2, J3, J4           |     3 | SCART connectors Kycon K-SCART-021                             |
-| J5, J6               |     2 | Phono jacks (red)                                              |
-| J7, J8               |     2 | Phono jacks (white)                                            |
-| J9                   |     1 | Phono jack (black)                                             |
-| J10                  |     1 | Phono jack (yellow)                                            |
-| JU1, JU2, JU3        |     0 | Not installed, jumpers (SIP-2)                                 |
-| JU4                  |     1 | Jumper, 3-pin header                                           |
-| L1                   |     1 | 220nH ±20%, 0.67A chip inductor (1206) Coilcraft 1206CS-221XMB |
-| L2                   |     1 | 22µH ±5% shielded inductor (1210) API Delevan S1210-223K       |
-| R1-R6, R80, R81, R82 |     9 | 1M Ω ±5% resistors (0402)                                      |
-| R7-R16               |    10 | 10k Ω ±5% resistors (0402)                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C49 | 1 | 3-10pF NPO variable capacitor |
+| J1 | 1 | 2 x 10 right-angle female receptacle |
+| J2, J3, J4 | 3 | SCART connectors Kycon K-SCART-021 |
+| J5, J6 | 2 | Phono jacks (red) |
+| J7, J8 | 2 | Phono jacks (white) |
+| J9 | 1 | Phono jack (black) |
+| J10 | 1 | Phono jack (yellow) |
+| JU1, JU2, JU3 | 0 | Not installed, jumpers (SIP-2) |
+| JU4 | 1 | Jumper, 3-pin header |
+| L1 | 1 | 220nH ±20%, 0.67A chip inductor (1206) Coilcraft 1206CS-221XMB |
+| L2 | 1 | 22µH ±5% shielded inductor (1210) API Delevan S1210-223K |
+| R1-R6, R80, R81, R82 | 9 | 1M Ω ±5% resistors (0402) |
+| R7-R16 | 10 | 10k Ω ±5% resistors (0402) |
 
 ## MAX4399 Evaluation System/Evaluation Kit
 
@@ -271,11 +271,11 @@ Note: The first 7 bits shown are the address. Y (bit 0) is the SMBus read/write 
 
 ## Table 1. Shunt Settings for SMBus Address (JU4)
 
-| SHUNT POSITION   | MAX4399 ADDRESSPIN   | MAX4399 ADDRESS   | MAX4399 ADDRESS   |
-|------------------|----------------------|-------------------|-------------------|
-| SHUNT POSITION   | MAX4399 ADDRESSPIN   | BINARY            | HEXADECIMAL       |
-| 1-2*             | V_DIG                | 1001 011Y         | 0x96              |
-| 2-3              | G_DIG                | 1001 010Y         | 0x94              |
+| SHUNT POSITION | MAX4399 ADDRESSPIN | MAX4399 ADDRESS | MAX4399 ADDRESS |
+| - | - | - | - |
+| SHUNT POSITION | MAX4399 ADDRESSPIN | BINARY | HEXADECIMAL |
+| 1-2* | V_DIG | 1001 011Y | 0x96 |
+| 2-3 | G_DIG | 1001 010Y | 0x94 |
 
 * Default configuration: JU4 (1-2).
 

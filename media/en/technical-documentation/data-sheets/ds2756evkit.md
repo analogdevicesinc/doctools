@@ -231,36 +231,36 @@ The Battery Data and Fuel Gauging Data sub-tabs demonstrate how the pack manufac
 
 ## MEMORY MAP OF PACK INFORMATION DATA
 
-| 0x20 0x21   | Fuel Gauging - Full Point at 0  C                                  |
-|-------------|---------------------------------------------------------------------|
-| 0x22        | Fuel Gauging - Full Point difference from 10  C to 0  C           |
-| 0x23        | Fuel Gauging - Full Point difference from 20  C to 10  C          |
-| 0x24        | Fuel Gauging - Full Point difference from 30  C to 20  C          |
-| 0x25        | Fuel Gauging - Full Point difference from 40  C to 30  C          |
-| 0x26 0x27   | Total Accumulated Discharge - Divided by 20 to store in 2 bytes     |
-| 0x28 0x29   | Fuel Gauging - Age Scalar                                           |
-| 0x2A        | Fuel Gauging - Time from Break Point to Full at 40  C              |
-| 0x2B        | Fuel Gauging - Time from Break Point to Full at 20  C              |
-| 0x2C        | Fuel Gauging - Time from Break Point to Full at 0  C               |
-| 0x2D        | Fuel Gauging - Time from Empty to Full at 40  C                    |
-| 0x2E        | Fuel Gauging - Time from Empty to Full at 20  C                    |
-| 0x2F        | Fuel Gauging - Time from Empty to Full at 0  C                     |
-| 0x30        | Sense Resistor (1/4m  resolution)*                                 |
-| 0x31        | PMOD RNAOP SWEN                                                     |
-| 0x32        | Fuel Gauging - Charge Estimation Break Point in mAH                 |
-| 0x33        | Current Offset - Do not overwrite                                   |
-| 0x34        | Discharge Suspend Threshold                                         |
-| 0x35        | Charge Suspend Threshold                                            |
-| 0x36        | Date Code                                                           |
-| 0x37        | Fuel Gauging - Standby Empty Point difference from 0  C to 10  C  |
-| 0x38        | Fuel Gauging - Standby Empty Point difference from 10  C to 20  C |
-| 0x39        | Fuel Gauging - Standby Empty Point difference from 20  C to 30  C |
-| 0x3A        | Fuel Gauging - Standby Empty Point difference from 30  C to 40  C |
-| 0x3B        | Fuel Gauging - Active Empty Point difference from 0  C to 10  C   |
-| 0x3C        | Fuel Gauging - Active Empty Point difference from 10  C to 20  C  |
-| 0x3D        | Fuel Gauging - Active Empty Point difference from 20  C to 30  C  |
-| 0x3E        | Fuel Gauging - Active Empty Point difference from 30  C to 40  C  |
-| 0x3F        | Fuel Gauging - Active Empty Point at 40  C                         |
+| 0x20 0x21 | Fuel Gauging - Full Point at 0  C |
+| - | - |
+| 0x22 | Fuel Gauging - Full Point difference from 10  C to 0  C |
+| 0x23 | Fuel Gauging - Full Point difference from 20  C to 10  C |
+| 0x24 | Fuel Gauging - Full Point difference from 30  C to 20  C |
+| 0x25 | Fuel Gauging - Full Point difference from 40  C to 30  C |
+| 0x26 0x27 | Total Accumulated Discharge - Divided by 20 to store in 2 bytes |
+| 0x28 0x29 | Fuel Gauging - Age Scalar |
+| 0x2A | Fuel Gauging - Time from Break Point to Full at 40  C |
+| 0x2B | Fuel Gauging - Time from Break Point to Full at 20  C |
+| 0x2C | Fuel Gauging - Time from Break Point to Full at 0  C |
+| 0x2D | Fuel Gauging - Time from Empty to Full at 40  C |
+| 0x2E | Fuel Gauging - Time from Empty to Full at 20  C |
+| 0x2F | Fuel Gauging - Time from Empty to Full at 0  C |
+| 0x30 | Sense Resistor (1/4m  resolution)* |
+| 0x31 | PMOD RNAOP SWEN |
+| 0x32 | Fuel Gauging - Charge Estimation Break Point in mAH |
+| 0x33 | Current Offset - Do not overwrite |
+| 0x34 | Discharge Suspend Threshold |
+| 0x35 | Charge Suspend Threshold |
+| 0x36 | Date Code |
+| 0x37 | Fuel Gauging - Standby Empty Point difference from 0  C to 10  C |
+| 0x38 | Fuel Gauging - Standby Empty Point difference from 10  C to 20  C |
+| 0x39 | Fuel Gauging - Standby Empty Point difference from 20  C to 30  C |
+| 0x3A | Fuel Gauging - Standby Empty Point difference from 30  C to 40  C |
+| 0x3B | Fuel Gauging - Active Empty Point difference from 0  C to 10  C |
+| 0x3C | Fuel Gauging - Active Empty Point difference from 10  C to 20  C |
+| 0x3D | Fuel Gauging - Active Empty Point difference from 20  C to 30  C |
+| 0x3E | Fuel Gauging - Active Empty Point difference from 30  C to 40  C |
+| 0x3F | Fuel Gauging - Active Empty Point at 40  C |
 
 The memory map above shows the format in which the data is stored within the device.
 
@@ -280,6 +280,6 @@ If  this  example  were  part  of  a  fully  integrated  fuel  gauging  system, 
 
 ## REVISION HISTORY
 
-| REVISION DATE   | DESCRIPTION                                           | PAGES CHANGED   |
-|-----------------|-------------------------------------------------------|-----------------|
-| 9/09            | Changed the part number from DS2756K to DS2756EVKIT+. | All             |
+| REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - |
+| 9/09 | Changed the part number from DS2756K to DS2756EVKIT+. | All |

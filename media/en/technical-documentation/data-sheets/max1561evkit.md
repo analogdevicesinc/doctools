@@ -5,23 +5,23 @@ The MAX1561 evaluation kit is a fully assembled and tested circuit board that ev
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                         |
-|---------------|-------|-----------------------------------------------------------------------------------------------------|
-| C1            |     1 | 2.2µF, 6.3V X5R capacitor (0603) Taiyo-Yuden JMK107BJ225MA or Panasonic ECJ1VB0J225M                |
-| C2            |     1 | 0.1µF, 50V X7R capacitor (0805) Taiyo-Yuden UMK212BJ104MG or Panasonic ECJ2FB1H104M                 |
-| C3            |     1 | 0.1µF, 10V X7R capacitor (0603) Taiyo-Yuden LMK107BJ104MA or Panasonic ECJ1VB1A104M                 |
-| R1            |     1 | 7.5 Ω ±1% resistor (0603)                                                                           |
-| R2            |     1 | 100k Ω ±5% resistor (0603)                                                                          |
-| L1            |     1 | 22µH, 250mA, 0.710 Ω , 2.5mm x 2.2mm x 2.0mm inductor (1210) Murata LQH32CN220K                     |
-| L2            |     1 | 22µH, 210mA, 0.770 Ω , 2.5mm x 1.8mm x 1.8mm inductor (1206) Taiyo Yuden LBC2518-220M (unconnected) |
-| L3            |     1 | 22µH, 350mA, 1.46 Ω , 3.6mm x 3.6mm x 1.2mm inductor TOKO 976AS-220M (D312F) (unconnected)          |
-| D1            |     1 | Schottky diode, 200mA Central CMDSH2-3                                                              |
-| D2-D7         |     6 | White LEDs Nichia NSCW215T                                                                          |
-| JU1           |     1 | 2-pin header                                                                                        |
-| JU2           |     1 | Not installed, PC board jumper-open                                                                 |
-| U1            |     1 | MAX1561ETA (8-pin thin QFN)                                                                         |
-| -             |     1 | Shunt                                                                                               |
-| -             |     1 | MAX1561 EV kit PC board                                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 2.2µF, 6.3V X5R capacitor (0603) Taiyo-Yuden JMK107BJ225MA or Panasonic ECJ1VB0J225M |
+| C2 | 1 | 0.1µF, 50V X7R capacitor (0805) Taiyo-Yuden UMK212BJ104MG or Panasonic ECJ2FB1H104M |
+| C3 | 1 | 0.1µF, 10V X7R capacitor (0603) Taiyo-Yuden LMK107BJ104MA or Panasonic ECJ1VB1A104M |
+| R1 | 1 | 7.5 Ω ±1% resistor (0603) |
+| R2 | 1 | 100k Ω ±5% resistor (0603) |
+| L1 | 1 | 22µH, 250mA, 0.710 Ω , 2.5mm x 2.2mm x 2.0mm inductor (1210) Murata LQH32CN220K |
+| L2 | 1 | 22µH, 210mA, 0.770 Ω , 2.5mm x 1.8mm x 1.8mm inductor (1206) Taiyo Yuden LBC2518-220M (unconnected) |
+| L3 | 1 | 22µH, 350mA, 1.46 Ω , 3.6mm x 3.6mm x 1.2mm inductor TOKO 976AS-220M (D312F) (unconnected) |
+| D1 | 1 | Schottky diode, 200mA Central CMDSH2-3 |
+| D2-D7 | 6 | White LEDs Nichia NSCW215T |
+| JU1 | 1 | 2-pin header |
+| JU2 | 1 | Not installed, PC board jumper-open |
+| U1 | 1 | MAX1561ETA (8-pin thin QFN) |
+| - | 1 | Shunt |
+| - | 1 | MAX1561 EV kit PC board |
 
 <!-- image -->
 
@@ -41,8 +41,8 @@ The MAX1561 evaluation kit is a fully assembled and tested circuit board that ev
 
 ## Ordering Information
 
-| PART         | TEMP RANGE     | IC PACKAGE             |
-|--------------|----------------|------------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1561EVKIT | -30°C to +85°C | 8 Thin QFN (3mm x 3mm) |
 
 ## Quick Start
@@ -58,17 +58,17 @@ Follow the steps below to verify board operation. Do not turn on the power suppl
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE             |
-|-----------------------|--------------|---------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Central Semiconductor | 631-435-1110 | www.centralsemi.com |
-| Kamaya                | 260-489-1533 | www.kamaya.com      |
-| Kingbright            | 888-546-4533 | www.kingbright.com  |
-| Murata                | 814-237-1431 | www.murata.com      |
-| Nichia                | 248-352-6575 | www.nichia.com      |
-| Panasonic             | 714-373-7939 | www.panasonic.com   |
-| Sumida                | 847-956-0666 | www.sumida.com      |
-| Taiyo Yuden           | 408-573-4150 | www.t-yuden.com     |
-| TOKO                  | 847-297-0070 | www.toko.com        |
+| Kamaya | 260-489-1533 | www.kamaya.com |
+| Kingbright | 888-546-4533 | www.kingbright.com |
+| Murata | 814-237-1431 | www.murata.com |
+| Nichia | 248-352-6575 | www.nichia.com |
+| Panasonic | 714-373-7939 | www.panasonic.com |
+| Sumida | 847-956-0666 | www.sumida.com |
+| Taiyo Yuden | 408-573-4150 | www.t-yuden.com |
+| TOKO | 847-297-0070 | www.toko.com |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

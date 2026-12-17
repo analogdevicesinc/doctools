@@ -15,21 +15,21 @@ To evaluate the MAX1062, request a MAX1062AEUB free sample when ordering this EV
 
 ## MAX1162 EV Kit Files
 
-| PROGRAM     | FUNCTIONS                                   |
-|-------------|---------------------------------------------|
-| INSTALL.EXE | Installs the EV kit files on your computer  |
-| MAX1162.EXE | Application program                         |
+| PROGRAM | FUNCTIONS |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX1162.EXE | Application program |
 | KIT1162.C16 | Software loaded into 68HC16 microcontroller |
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                       |
-|--------------------|-------|-------------------------------------------------------------------|
-| C1, C4             |     2 | 10µF ±20%, 16V X5R ceramic capacitors (1210) TDK C3225X5R1C106M   |
-| C2, C3, C5, C7, C8 |     5 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104KT |
-| C6                 |     1 | 4.7µF ±20%, 16V X5R ceramic capacitor (1206) TDK C3216X5R1C475M   |
-| C9                 |     1 | 4700pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1603X7R1H472KT |
-| FB1, FB2           |     2 | Surface-mount ferrite beads (0603) TDK MMZ1608B601C               |
-| J1                 |     1 | 2 x 20 right-angle female connector                               |
-| R1                 |     1 | 200 Ω ±1% resistor (0603)                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4 | 2 | 10µF ±20%, 16V X5R ceramic capacitors (1210) TDK C3225X5R1C106M |
+| C2, C3, C5, C7, C8 | 5 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104KT |
+| C6 | 1 | 4.7µF ±20%, 16V X5R ceramic capacitor (1206) TDK C3216X5R1C475M |
+| C9 | 1 | 4700pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1603X7R1H472KT |
+| FB1, FB2 | 2 | Surface-mount ferrite beads (0603) TDK MMZ1608B601C |
+| J1 | 1 | 2 x 20 right-angle female connector |
+| R1 | 1 | 200 Ω ±1% resistor (0603) |
 
 - ♦ Proven PCB Layout
 - ♦ Convenient On-Board Test Points
@@ -39,34 +39,34 @@ To evaluate the MAX1062, request a MAX1062AEUB free sample when ordering this EV
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | INTERFACE        |
-|--------------|--------------|------------------|
-| MAX1162EVKIT | 0°C to +70°C | User supplied    |
+| PART | TEMP RANGE | INTERFACE |
+| - | - | - |
+| MAX1162EVKIT | 0°C to +70°C | User supplied |
 | MAX1162EVC16 | 0°C to +70°C | Windows software |
 
 Note: The MAX1162 software is designed for use with the complete EV system. It includes both a µC module and the EV kit. If the Windows software will not be used, the EV kit board can be purchased by itself, without the µC module.
 
 ## MAX1162EVC16 System
 
-| PART             |   QTY | DESCRIPTION                   |
-|------------------|-------|-------------------------------|
-| MAX1162EVKIT     |     1 | MAX1162 EV kit                |
-| 68HC16MODULE-DIP |     1 | 68HC16 µC module              |
-| USBTO232+        |     1 | USB-to-COM port adapter board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1162EVKIT | 1 | MAX1162 EV kit |
+| 68HC16MODULE-DIP | 1 | 68HC16 µC module |
+| USBTO232+ | 1 | USB-to-COM port adapter board |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| TB0           |     1 | 2-circuit terminal block                                     |
-| TP1           |     1 | 5-pin header                                                 |
-| U1            |     1 | 16-bit ADC (10-pin µMAX) MAX1162BCUB                         |
-| U2            |     1 | Logic buffer (5-pin SOT23) Fairchild Semiconductor NC7SZ125  |
-| U3            |     1 | Op amp (5-pin SOT23) MAX4430EUK                              |
-| -             |     1 | MAX1162 EV kit data sheet (includes 68HC16MODULE-DIP manual) |
-| -             |     1 | PCB: MAX1162EVKIT                                            |
-| -             |     1 | 3.5in software disk, MAX1162 evaluation kit                  |
-| -             |     1 | MAX1162 data sheet                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| TB0 | 1 | 2-circuit terminal block |
+| TP1 | 1 | 5-pin header |
+| U1 | 1 | 16-bit ADC (10-pin µMAX) MAX1162BCUB |
+| U2 | 1 | Logic buffer (5-pin SOT23) Fairchild Semiconductor NC7SZ125 |
+| U3 | 1 | Op amp (5-pin SOT23) MAX4430EUK |
+| - | 1 | MAX1162 EV kit data sheet (includes 68HC16MODULE-DIP manual) |
+| - | 1 | PCB: MAX1162EVKIT |
+| - | 1 | 3.5in software disk, MAX1162 evaluation kit |
+| - | 1 | MAX1162 data sheet |
 
 Windows is a registered trademark of Microsoft Corp.
 
@@ -82,10 +82,10 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
-| TDK Corp.               | 847-803-6100 | www.component.tdk.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX1162 when contacting these component suppliers.
 

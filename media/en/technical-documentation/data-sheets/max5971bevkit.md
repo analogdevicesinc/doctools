@@ -49,20 +49,20 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                                                                   |
-|-----------------------------|-------|-----------------------------------------------------------------------------------------------|
-| C1                          |     1 | 47 F F Q 20%, 100V electrolytic capacitor (12.5mm x 13.5mm) Panasonic EEEFK2A470Q             |
-| C2                          |     1 | 1 F F Q 10%, 100V X7R ceramic capacitor (1210) AVX 12101C105KAT9A                             |
-| C3, C5, C7                  |     3 | 0.1 F F Q 10%, 100V X7R ceramic capacitors (0603) Murata GRM188R72A104KA35B                   |
-| C4                          |     1 | 0.47 F F Q 10%, 100V X7R ceramic capacitor (0805) Murata GRM21BR72A474KA73B                   |
-| C6, C9, C10                 |     3 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K or TDK C1608X7R1C104K  |
-| C8                          |     1 | 10 F F Q 20%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J106M or TDK C2012X5R0J106M   |
-| C11                         |     1 | 1.0 F F Q 10%, 6.3V X5R ceramic capacitor (0603) AVX 06036D105KA or Taiyo Yuden JMK107BJ105KA |
-| C12                         |     1 | 1000pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K                          |
-| C201, C203-C210, C217, C221 |    11 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K or TDK C1608X7R1C104K  |
-| C202, C213, C215            |     3 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106M or TDK C2012X5R0J106M  |
-| C211, C212                  |     2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J or TDK C1608C0G1H100J      |
-| C214                        |     1 | 1 F F Q 10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A105K or TDK C1608X5R1A105K     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 47 F F Q 20%, 100V electrolytic capacitor (12.5mm x 13.5mm) Panasonic EEEFK2A470Q |
+| C2 | 1 | 1 F F Q 10%, 100V X7R ceramic capacitor (1210) AVX 12101C105KAT9A |
+| C3, C5, C7 | 3 | 0.1 F F Q 10%, 100V X7R ceramic capacitors (0603) Murata GRM188R72A104KA35B |
+| C4 | 1 | 0.47 F F Q 10%, 100V X7R ceramic capacitor (0805) Murata GRM21BR72A474KA73B |
+| C6, C9, C10 | 3 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K or TDK C1608X7R1C104K |
+| C8 | 1 | 10 F F Q 20%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J106M or TDK C2012X5R0J106M |
+| C11 | 1 | 1.0 F F Q 10%, 6.3V X5R ceramic capacitor (0603) AVX 06036D105KA or Taiyo Yuden JMK107BJ105KA |
+| C12 | 1 | 1000pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K |
+| C201, C203-C210, C217, C221 | 11 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K or TDK C1608X7R1C104K |
+| C202, C213, C215 | 3 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106M or TDK C2012X5R0J106M |
+| C211, C212 | 2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J or TDK C1608C0G1H100J |
+| C214 | 1 | 1 F F Q 10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A105K or TDK C1608X5R1A105K |
 
 <!-- image -->
 
@@ -72,54 +72,54 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                                                                           |
-|--------------------|-------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| C216               |     1 | 2.2 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J225K or TDK C1608X5R0J225K                                                          |
-| C218, C219         |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J or TDK C1608C0G1H220J                                                              |
-| C220               |     1 | 3300pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K or TDK C1608X7R1H332K                                                            |
-| D1, D3             |     2 | 150mA, 100V small-signal diodes (SOD323) Fairchild 1N4148WS (Top Mark: S1)                                                                            |
-| D2                 |     1 | 58V, 600W transient voltage suppressor (SMB) Vishay SMBJ58A (Top Mark: NG-with a single cathode band at one end; band aligns with band on silkscreen) |
-| D4                 |     1 | 1A, 100V general-purpose diode (SMA) Diodes Inc. S1B                                                                                                  |
-| D5                 |     1 | 6.2A, 60V transient voltage suppressor diode (SMB) Diodes Inc. SMBJ60A-13-F                                                                           |
-| D6                 |     1 | 100mA, 30V Schottky diode (SOD323) Diodes Inc. CMDSH-3 (Top Mark: S1)                                                                                 |
-| D201               |     1 | Green LED (0603) Panasonic LNJ314G8TRA                                                                                                                |
-| FB201              |     0 | Not installed, ferrite-bead inductor-short (PC trace) (0603)                                                                                          |
-| GND (x2), RTN, VEE |     4 | Uninsulated banana jacks                                                                                                                              |
-| J1                 |     1 | RJ45 connector module jack (8-8)                                                                                                                      |
-| J2                 |     1 | RJ45 1x1Gb MagJack, 1000 Base-T, 1 x 1 port, voice-over-IP magnetics (700mA DC) Bel Fuse Inc. 0826-1X1T-GH-F                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C216 | 1 | 2.2 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J225K or TDK C1608X5R0J225K |
+| C218, C219 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J or TDK C1608C0G1H220J |
+| C220 | 1 | 3300pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K or TDK C1608X7R1H332K |
+| D1, D3 | 2 | 150mA, 100V small-signal diodes (SOD323) Fairchild 1N4148WS (Top Mark: S1) |
+| D2 | 1 | 58V, 600W transient voltage suppressor (SMB) Vishay SMBJ58A (Top Mark: NG-with a single cathode band at one end; band aligns with band on silkscreen) |
+| D4 | 1 | 1A, 100V general-purpose diode (SMA) Diodes Inc. S1B |
+| D5 | 1 | 6.2A, 60V transient voltage suppressor diode (SMB) Diodes Inc. SMBJ60A-13-F |
+| D6 | 1 | 100mA, 30V Schottky diode (SOD323) Diodes Inc. CMDSH-3 (Top Mark: S1) |
+| D201 | 1 | Green LED (0603) Panasonic LNJ314G8TRA |
+| FB201 | 0 | Not installed, ferrite-bead inductor-short (PC trace) (0603) |
+| GND (x2), RTN, VEE | 4 | Uninsulated banana jacks |
+| J1 | 1 | RJ45 connector module jack (8-8) |
+| J2 | 1 | RJ45 1x1Gb MagJack, 1000 Base-T, 1 x 1 port, voice-over-IP magnetics (700mA DC) Bel Fuse Inc. 0826-1X1T-GH-F |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION                                     |   QTY | DESCRIPTION                                                                   |
-|-------------------------------------------------|-------|-------------------------------------------------------------------------------|
-| JU1-JU6                                         |     6 | 2-pin headers                                                                 |
-| JU7                                             |     1 | 5-pin header                                                                  |
-| JU8                                             |     0 | Not installed, 8-pin (2 x 4) header                                           |
-| JU9-JU12                                        |     0 | Not installed, 2-pin headers- short (PC trace)                                |
-| L1                                              |     1 | 10mH, 17mA inductor Coilcraft DS1608C-106                                     |
-| P201                                            |     1 | -20V, -2.4A, p-channel MOSFET (3 SuperSOT) Fairchild FDN304P (Top Mark: 304)  |
-| R1                                              |     1 | 9.09k I Q 1% 1/2W resistor (2010) Panasonic ERJ-12SF9091U                     |
-| R2, R14, R18, R19, R20, R22, R23, R24, R26, R28 |    10 | 3k I Q 5% resistors (0603)                                                    |
-| R3, R10-R13, R15, R16                           |     7 | 1k I Q 5% resistors (0402)                                                    |
-| R4                                              |     1 | 2.2M I Q 5% resistor (0805)                                                   |
-| R5, R6                                          |     0 | Not installed, resistors (1206)                                               |
-| R7, R8                                          |     2 | 0 I Q 5% resistors (1206)                                                     |
-| R9                                              |     0 | Not installed, resistor (0402)                                                |
-| R17, R21, R25, R27                              |     4 | 180 I Q 5% resistors (0603)                                                   |
-| R29                                             |     1 | 5.1k I Q 5% resistor (0603)                                                   |
-| R30, R31, R32                                   |     0 | Not installed, resistors (0805) R30 is open; R31 and R32 are short (PC trace) |
-| R201                                            |     1 | 0 I Q 5% resistor (0603)                                                      |
-| R202                                            |     1 | 220 I Q 5% resistor (0603)                                                    |
-| R203                                            |     1 | 10k I Q 5% resistor (0603)                                                    |
-| R204                                            |     1 | 2.2k I Q 5% resistor (0603)                                                   |
-| R205                                            |     1 | 1.5k I Q 5% resistor (0603)                                                   |
-| R206, R207                                      |     2 | 27 I Q 5% resistors (0603)                                                    |
-| R208                                            |     1 | 1k I Q 5% resistor (0603)                                                     |
-| SW1                                             |     1 | Microminiature pushbutton switch                                              |
-| TP1, TP3-TP10, TP12                             |    10 | Miniature PC test points, yellow                                              |
-| TP2                                             |     1 | Miniature PC test point, red                                                  |
-| TP11, TP13                                      |     2 | Miniature PC test points, black                                               |
-| U1                                              |     1 | Single-port PSE controller (28 TQFN-EP) Maxim MAX5971BETI+                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1-JU6 | 6 | 2-pin headers |
+| JU7 | 1 | 5-pin header |
+| JU8 | 0 | Not installed, 8-pin (2 x 4) header |
+| JU9-JU12 | 0 | Not installed, 2-pin headers- short (PC trace) |
+| L1 | 1 | 10mH, 17mA inductor Coilcraft DS1608C-106 |
+| P201 | 1 | -20V, -2.4A, p-channel MOSFET (3 SuperSOT) Fairchild FDN304P (Top Mark: 304) |
+| R1 | 1 | 9.09k I Q 1% 1/2W resistor (2010) Panasonic ERJ-12SF9091U |
+| R2, R14, R18, R19, R20, R22, R23, R24, R26, R28 | 10 | 3k I Q 5% resistors (0603) |
+| R3, R10-R13, R15, R16 | 7 | 1k I Q 5% resistors (0402) |
+| R4 | 1 | 2.2M I Q 5% resistor (0805) |
+| R5, R6 | 0 | Not installed, resistors (1206) |
+| R7, R8 | 2 | 0 I Q 5% resistors (1206) |
+| R9 | 0 | Not installed, resistor (0402) |
+| R17, R21, R25, R27 | 4 | 180 I Q 5% resistors (0603) |
+| R29 | 1 | 5.1k I Q 5% resistor (0603) |
+| R30, R31, R32 | 0 | Not installed, resistors (0805) R30 is open; R31 and R32 are short (PC trace) |
+| R201 | 1 | 0 I Q 5% resistor (0603) |
+| R202 | 1 | 220 I Q 5% resistor (0603) |
+| R203 | 1 | 10k I Q 5% resistor (0603) |
+| R204 | 1 | 2.2k I Q 5% resistor (0603) |
+| R205 | 1 | 1.5k I Q 5% resistor (0603) |
+| R206, R207 | 2 | 27 I Q 5% resistors (0603) |
+| R208 | 1 | 1k I Q 5% resistor (0603) |
+| SW1 | 1 | Microminiature pushbutton switch |
+| TP1, TP3-TP10, TP12 | 10 | Miniature PC test points, yellow |
+| TP2 | 1 | Miniature PC test point, red |
+| TP11, TP13 | 2 | Miniature PC test points, black |
+| U1 | 1 | Single-port PSE controller (28 TQFN-EP) Maxim MAX5971BETI+ |
 
 TinyLogic is a registered trademark of Fairchild Semiconductor.
 
@@ -131,24 +131,24 @@ TinyLogic is a registered trademark of Fairchild Semiconductor.
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                           |
-|---------------|-------|-------------------------------------------------------------------------------------------------------|
-| U2            |     1 | High-voltage linear regulator (6 TDFN-EP) Maxim MAX6765TTSD2+T                                        |
-| U3, U4        |     2 | High-speed, 15Mbps logic gate optocouplers (8 SO) CEL/NEC PS9821-2-A                                  |
-| U5            |     1 | TinyLogic M UHS dual buffer with Schmitt trigger inputs (6 SC70) Fairchild NC7WZ17P6X (Top Mark: Z17) |
-| U6            |     1 | TinyLogic UHS dual buffer with open-drain outputs (6 SC70) Fairchild NC7WZ07P6X (Top Mark: Z07)       |
-| U201          |     1 | 32-bit microcontroller (68 QFN-EP) Maxim MAXQ2000-RAX+                                                |
-| U202          |     1 | 93C46-type 2-wire EEPROM (8 SO) Atmel AT93C46EN-SH-B                                                  |
-| U203          |     1 | UART-to-USB converter (32 TQFP, 7mm x 7mm) FTDI FT232BL                                               |
-| U204          |     1 | 3.3V, 300mA regulator (5 SOT23) Maxim MAX8888EZK33+T (Top Mark: ADQC)                                 |
-| U205          |     1 | 2.5V, 120mA regulator (5 SC70) Maxim MAX8511EXK25+T (Top Mark: ADV)                                   |
-| USB           |     1 | USB type-B right-angle female connector                                                               |
-| Y201          |     1 | 16MHz crystal Hong Kong X'tals SSM1600000E18FAF                                                       |
-| Y202          |     1 | 6MHz crystal Hong Kong X'tals SSL6000000E18FAF                                                        |
-| -             |     4 | Rubber bumpers                                                                                        |
-| -             |     1 | USB-A male to USB-B male cable, 6ft                                                                   |
-| -             |     7 | Shunts ( JU1-JU7)                                                                                     |
-| -             |     1 | PCB: MAX5971B EVALUATION KIT                                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U2 | 1 | High-voltage linear regulator (6 TDFN-EP) Maxim MAX6765TTSD2+T |
+| U3, U4 | 2 | High-speed, 15Mbps logic gate optocouplers (8 SO) CEL/NEC PS9821-2-A |
+| U5 | 1 | TinyLogic M UHS dual buffer with Schmitt trigger inputs (6 SC70) Fairchild NC7WZ17P6X (Top Mark: Z17) |
+| U6 | 1 | TinyLogic UHS dual buffer with open-drain outputs (6 SC70) Fairchild NC7WZ07P6X (Top Mark: Z07) |
+| U201 | 1 | 32-bit microcontroller (68 QFN-EP) Maxim MAXQ2000-RAX+ |
+| U202 | 1 | 93C46-type 2-wire EEPROM (8 SO) Atmel AT93C46EN-SH-B |
+| U203 | 1 | UART-to-USB converter (32 TQFP, 7mm x 7mm) FTDI FT232BL |
+| U204 | 1 | 3.3V, 300mA regulator (5 SOT23) Maxim MAX8888EZK33+T (Top Mark: ADQC) |
+| U205 | 1 | 2.5V, 120mA regulator (5 SC70) Maxim MAX8511EXK25+T (Top Mark: ADV) |
+| USB | 1 | USB type-B right-angle female connector |
+| Y201 | 1 | 16MHz crystal Hong Kong X'tals SSM1600000E18FAF |
+| Y202 | 1 | 6MHz crystal Hong Kong X'tals SSL6000000E18FAF |
+| - | 4 | Rubber bumpers |
+| - | 1 | USB-A male to USB-B male cable, 6ft |
+| - | 7 | Shunts ( JU1-JU7) |
+| - | 1 | PCB: MAX5971B EVALUATION KIT |
 
 ## MAX5971B Evaluation Kit
 
@@ -156,36 +156,36 @@ TinyLogic is a registered trademark of Fairchild Semiconductor.
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corporation                        | 843-946-0238 | www.avxcorp.com             |
-| Bel Fuse Inc.                          | 201-432-0463 | www.belfuse.com             |
-| CEL/NEC                                | 408588-2247  | www.cel.com                 |
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
+| Bel Fuse Inc. | 201-432-0463 | www.belfuse.com |
+| CEL/NEC | 408588-2247 | www.cel.com |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX5971B when contacting these component suppliers.
 
 ## MAX5971B EV Kit Files
 
-| FILE                     | DESCRIPTION                                |
-|--------------------------|--------------------------------------------|
-| INSTALL.EXE              | Installs the EV kit files on your computer |
-| MAX5971B.EXE             | Application program                        |
-| FTD2XX.INF               | USB device driver file                     |
-| POWER_ON.SMB             | Bitmap macro routine                       |
-| TEST#1_MANUAL_MODE.SMB   | Bitmap macro routine                       |
-| TEST#2_AUTO_MODE_DC.SMB  | Bitmap macro routine                       |
-| TEST#3_AUTO_MODE_AC.SMB  | Bitmap macro routine                       |
-| TEST#4_SEMIAUTO_MODE.SMB | Bitmap macro routine                       |
-| UNINST.INI               | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF      | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX5971B.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| POWER_ON.SMB | Bitmap macro routine |
+| TEST#1_MANUAL_MODE.SMB | Bitmap macro routine |
+| TEST#2_AUTO_MODE_DC.SMB | Bitmap macro routine |
+| TEST#3_AUTO_MODE_AC.SMB | Bitmap macro routine |
+| TEST#4_SEMIAUTO_MODE.SMB | Bitmap macro routine |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -424,63 +424,63 @@ The EV kit features a 2-pin jumper (JU5) to set the IC's initial startup legacy 
 
 Table 1. ILIM1/ILIM2 Functions (JU1, JU2)
 
-| IC CLASSIFICATION   | ILIM1 PIN (JU1)   | ILIM2 PIN (JU2)   | OVERCURRENT THRESHOLD (mA)   | CURRENT LIMIT (mA)   |
-|---------------------|-------------------|-------------------|------------------------------|----------------------|
-| Class 0-Class 4*    | Not installed     | Not installed     | Class 5 disabled             | Class 5 disabled     |
-| Class 5             | Installed         | Not installed     | 748                          | 850                  |
-| Class 5             | Not installed     | Installed         | 792                          | 900                  |
-| Class 5             | Installed         | Installed         | 836                          | 950                  |
+| IC CLASSIFICATION | ILIM1 PIN (JU1) | ILIM2 PIN (JU2) | OVERCURRENT THRESHOLD (mA) | CURRENT LIMIT (mA) |
+| - | - | - | - | - |
+| Class 0-Class 4* | Not installed | Not installed | Class 5 disabled | Class 5 disabled |
+| Class 5 | Installed | Not installed | 748 | 850 |
+| Class 5 | Not installed | Installed | 792 | 900 |
+| Class 5 | Installed | Installed | 836 | 950 |
 
 Table 2. PWMEN Functions (JU3)
 
-| SHUNT POSITION   | PWMEN PIN                             | LED PWM OPERATION   |
-|------------------|---------------------------------------|---------------------|
-| Not installed*   | Internally pulled high                | Enabled             |
-| Installed        | Connected to VEE through resistor R12 | Shutdown            |
+| SHUNT POSITION | PWMEN PIN | LED PWM OPERATION |
+| - | - | - |
+| Not installed* | Internally pulled high | Enabled |
+| Installed | Connected to VEE through resistor R12 | Shutdown |
 
 ## Table 4. Midspan Functions (JU4)
 
-| SHUNT POSITION   | MIDSPAN PIN                           | PSE CONFIGURATION   |
-|------------------|---------------------------------------|---------------------|
-| Not installed*   | Internally pulled high                | Midspan             |
-| Installed        | Connected to VEE through resistor R13 | End point           |
+| SHUNT POSITION | MIDSPAN PIN | PSE CONFIGURATION |
+| - | - | - |
+| Not installed* | Internally pulled high | Midspan |
+| Installed | Connected to VEE through resistor R13 | End point |
 
 ## Table 5. PSE Circuit Changes for Midspan/End-Point Configuration
 
-|               | RESISTOR      | RESISTOR      | RESISTOR      | RESISTOR      |
-|---------------|---------------|---------------|---------------|---------------|
-| CONFIGURATION | R5            | R6            | R7            | R8            |
-| Midspan*      | Not installed | Not installed | Installed     | Installed     |
-| End point     | Installed     | Installed     | Not installed | Not installed |
+|  | RESISTOR | RESISTOR | RESISTOR | RESISTOR |
+| - | - | - | - | - |
+| CONFIGURATION | R5 | R6 | R7 | R8 |
+| Midspan* | Not installed | Not installed | Installed | Installed |
+| End point | Installed | Installed | Not installed | Not installed |
 
 * Default position.
 
 ## Table 6. Legacy Modes (JU5)
 
-| SHUNT POSITION   | LEGACY PIN                            | LEGACY MODE                      |
-|------------------|---------------------------------------|----------------------------------|
-| Not installed    | Internally pulled high                | Enabled, detect high capacitance |
-| Installed*       | Connected to VEE through resistor R15 | Disabled                         |
+| SHUNT POSITION | LEGACY PIN | LEGACY MODE |
+| - | - | - |
+| Not installed | Internally pulled high | Enabled, detect high capacitance |
+| Installed* | Connected to VEE through resistor R15 | Disabled |
 
 * Default position.
 
 Table 7. OSC and AC-/DC-Disconnect-Detection Functions (JU6)
 
-|                |                                       | RESISTOR      | RESISTOR      | DISCONNECT-DETECTION MODE                              |
-|----------------|---------------------------------------|---------------|---------------|--------------------------------------------------------|
-| SHUNT POSITION | OSC PIN                               | R3            | R9            |                                                        |
-| Installed      | Connected to VEE                      | Not installed | Installed     | DC-disconnect detection                                |
-| Not installed* | Connected to VEE through capacitor C6 | Installed     | Not installed | AC-disconnect detection, uses IC's internal oscillator |
+|  |  | RESISTOR | RESISTOR | DISCONNECT-DETECTION MODE |
+| - | - | - | - | - |
+| SHUNT POSITION | OSC PIN | R3 | R9 |  |
+| Installed | Connected to VEE | Not installed | Installed | DC-disconnect detection |
+| Not installed* | Connected to VEE through capacitor C6 | Installed | Not installed | AC-disconnect detection, uses IC's internal oscillator |
 
 <!-- image -->
 
 Table 3. Green LED Status (J2)
 
-| GREEN LED          | J2 PORT STATUS                                            |
-|--------------------|-----------------------------------------------------------|
-| Off                | Not powered or disconnected                               |
-| On                 | Powered, valid PD                                         |
-| Blinking 2 flashes | Overcurrent fault during power-on                         |
+| GREEN LED | J2 PORT STATUS |
+| - | - |
+| Off | Not powered or disconnected |
+| On | Powered, valid PD |
+| Blinking 2 flashes | Overcurrent fault during power-on |
 | Blinking 5 flashes | Detected invalid low-/high-discovery signature resistance |
 
 ## MAX5971B Evaluation Kit Evaluates: MAX5971B
@@ -542,38 +542,38 @@ The  EV  kit's  J2  port  green  LED  status  indicator  is configured to operat
 
 Table 8. EN Operational Modes (SW1)
 
-| SWITCH POSITION   | EN PIN                                | EV Kit OPERATION MODE   |
-|-------------------|---------------------------------------|-------------------------|
-| Not pressed       | Internally pulled high                | Automatic               |
-| Pressed           | Connected to VEE through resistor R16 | Reset or shutdown       |
+| SWITCH POSITION | EN PIN | EV Kit OPERATION MODE |
+| - | - | - |
+| Not pressed | Internally pulled high | Automatic |
+| Pressed | Connected to VEE through resistor R16 | Reset or shutdown |
 
 Table 9. AD0 Slave Address Selection (JU7)
 
-| SHUNT POSITION (AD0 BIT)   | AD0 PIN           | SLAVE ADDRESS   | READ/WRITE   |
-|----------------------------|-------------------|-----------------|--------------|
-| 1-5*                       | Connected to VEE  | 0x40            | Read         |
-| 1-5*                       | Connected to VEE  | 0x41            | Write        |
-| 1-3                        | Connected to 3_3V | 0x42            | Read         |
-| 1-3                        | Connected to 3_3V | 0x43            | Write        |
-| 1-2                        | Connected to SCL  | 0x44            | Read         |
-| 1-2                        | Connected to SCL  | 0x45            | Write        |
-| 1-4                        | Connected to SDA  | 0x46            | Read         |
-| 1-4                        | Connected to SDA  | 0x47            | Write        |
+| SHUNT POSITION (AD0 BIT) | AD0 PIN | SLAVE ADDRESS | READ/WRITE |
+| - | - | - | - |
+| 1-5* | Connected to VEE | 0x40 | Read |
+| 1-5* | Connected to VEE | 0x41 | Write |
+| 1-3 | Connected to 3_3V | 0x42 | Read |
+| 1-3 | Connected to 3_3V | 0x43 | Write |
+| 1-2 | Connected to SCL | 0x44 | Read |
+| 1-2 | Connected to SCL | 0x45 | Write |
+| 1-4 | Connected to SDA | 0x46 | Read |
+| 1-4 | Connected to SDA | 0x47 | Write |
 
 Table 10. Jumper JU8 and Microcontroller PCB Pads Function
 
-| JU8 PIN NUMBER SHORT POSITION   | ISOLATION MODE   | EV KIT PCB PAD TO MICROCONTROLLER CONNECTION                           |
-|---------------------------------|------------------|------------------------------------------------------------------------|
-| 1-2 (Shorted)*                  | Isolated         | OPTO_VCC PCB pad connects to the microcontroller +3.3V power supply.   |
-| 3-4 (Shorted)*                  | Isolated         | OPTO_SCL PCB pad connects to the microcontroller serial-clock line.    |
-| 5-6 (Shorted)*                  | Isolated         | OPTO_SDA PCB pad connects to the microcontroller SDA data line.        |
-| 7-8 (Shorted)*                  | Isolated         | OPTO_ INT PCB pad connects to the microcontroller interrupt pin.       |
-| -                               | Isolated         | OPTO_GND PCB pad connects to the microcontroller power-supply ground.  |
-| 1-2 (Cut open)**                | Nonisolated      | JU8-2: 3_3V pin receives power from the microcontroller supply.        |
-| 3-4 (Cut open)                  | Nonisolated      | JU8-4: SCL pin connects to the microcontroller serial-clock line.      |
-| 5-6 (Cut open)                  | Nonisolated      | JU8-6: SDA pin connects to the microcontroller SDA data line.          |
-| 7-8 (Cut open)                  | Nonisolated      | JU8-8: INT pin connects to the microcontroller interrupt pin.          |
-| **                              | Nonisolated      | TP11 or TP13: VEE connects to the microcontroller power-supply ground. |
+| JU8 PIN NUMBER SHORT POSITION | ISOLATION MODE | EV KIT PCB PAD TO MICROCONTROLLER CONNECTION |
+| - | - | - |
+| 1-2 (Shorted)* | Isolated | OPTO_VCC PCB pad connects to the microcontroller +3.3V power supply. |
+| 3-4 (Shorted)* | Isolated | OPTO_SCL PCB pad connects to the microcontroller serial-clock line. |
+| 5-6 (Shorted)* | Isolated | OPTO_SDA PCB pad connects to the microcontroller SDA data line. |
+| 7-8 (Shorted)* | Isolated | OPTO_ INT PCB pad connects to the microcontroller interrupt pin. |
+| - | Isolated | OPTO_GND PCB pad connects to the microcontroller power-supply ground. |
+| 1-2 (Cut open)** | Nonisolated | JU8-2: 3_3V pin receives power from the microcontroller supply. |
+| 3-4 (Cut open) | Nonisolated | JU8-4: SCL pin connects to the microcontroller serial-clock line. |
+| 5-6 (Cut open) | Nonisolated | JU8-6: SDA pin connects to the microcontroller SDA data line. |
+| 7-8 (Cut open) | Nonisolated | JU8-8: INT pin connects to the microcontroller interrupt pin. |
+| ** | Nonisolated | TP11 or TP13: VEE connects to the microcontroller power-supply ground. |
 
 <!-- image -->
 
@@ -657,8 +657,8 @@ Figure 8. MAX5971B EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5971BEVKIT# | EV KIT |
 
 # Denotes RoHS compliant.
@@ -669,8 +669,8 @@ Figure 8. MAX5971B EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

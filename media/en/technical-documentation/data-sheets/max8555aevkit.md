@@ -7,15 +7,15 @@ The MAX8555A evaluation kit (EV kit) demonstrates the functionality of the MAX85
 
 During startup, the EV kit monitors the voltage difference between the power supplies VIN1 or VIN2 and a system power bus VOUT. Once the voltage difference is less than 50mV (typ), the MAX8555A turns on the two associated ORing MOSFETs, connecting the power supply to the system power bus. Once the MOSFETs are fully on, the EV kit circuit monitors the supply current and voltages to protect against undervoltage (UVP), overvoltage (OVP), and reverse-current fault conditions. PC board pads for fault output signals are provided for circuit monitoring.
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                                    |
-|-----------------|-------|------------------------------------------------------------------------------------------------|
-| C1, C6          |     0 | Not installed, ceramic capacitors (0603)                                                       |
-| C2, C7          |     2 | 0.01µF ± 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H103K or Taiyo Yuden UMK107B103KZ |
-| C3, C8          |     2 | 0.1µF ± 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K or Taiyo Yuden UMK107BJ104KA |
-| C4, C5, C9, C10 |     4 | 1000pF ± 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H102K or Taiyo Yuden UMK107B102KZ |
-| C11, C12, C13   |     3 | 1000µF ± 20%, 6.3V electrolytic capacitors (8 x 10.2) SANYO 6CV1000AX                          |
-| C14, C15, C16   |     3 | 1µF ± 10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K                                |
-| C17, C18        |     2 | 150pF ± 5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H151J                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C6 | 0 | Not installed, ceramic capacitors (0603) |
+| C2, C7 | 2 | 0.01µF ± 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H103K or Taiyo Yuden UMK107B103KZ |
+| C3, C8 | 2 | 0.1µF ± 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K or Taiyo Yuden UMK107BJ104KA |
+| C4, C5, C9, C10 | 4 | 1000pF ± 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H102K or Taiyo Yuden UMK107B102KZ |
+| C11, C12, C13 | 3 | 1000µF ± 20%, 6.3V electrolytic capacitors (8 x 10.2) SANYO 6CV1000AX |
+| C14, C15, C16 | 3 | 1µF ± 10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K |
+| C17, C18 | 2 | 150pF ± 5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H151J |
 
 ## MAXIM
 
@@ -34,30 +34,30 @@ During startup, the EV kit monitors the voltage difference between the power sup
 
 ## Ordering Information
 
-| PART          | TEMP RANGE       | IC PACKAGE   |
-|---------------|------------------|--------------|
-| MAX8555AEVKIT | 0 ° C to +70 ° C | 10 µMax      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX8555AEVKIT | 0 ° C to +70 ° C | 10 µMax |
 
 ## Component List
 
-| DESIGNATION                     |   QTY | DESCRIPTION                                                                    |
-|---------------------------------|-------|--------------------------------------------------------------------------------|
-| JU1, JU2                        |     2 | 2-pin headers                                                                  |
-| N1-N4                           |     4 | 30V, 75A, N-channel MOSFETs (D 2 PAK) Vishay SUB75N03-04 or Fairchild FDB7045L |
-| R1, R9                          |     2 | 2.2 Ω ± 5% resistors (0603)                                                    |
-| R2, R10                         |     2 | 47.5k Ω ± 1% resistors (0603)                                                  |
-| R3, R11                         |     2 | 4.99k Ω ± 1% resistors (0603)                                                  |
-| R4, R12                         |     2 | 10k Ω ± 1% resistors (0603)                                                    |
-| R5                              |     1 | 3.01k Ω ± 1% resistor (0603)                                                   |
-| R6                              |     1 | 1k Ω ± 1% resistor (0603)                                                      |
-| R7, R15                         |     2 | 24.9k Ω ± 1% resistors (0603)                                                  |
-| R8, R16, R17, R18               |     0 | Not installed, resistors (0603)                                                |
-| R13, R14                        |     2 | 6.04k Ω ± 1% resistors (0603)                                                  |
-| TP1, TP2                        |     2 | PC test points (red)                                                           |
-| U1, U2                          |     2 | MAX8555AEUB (10-pin µMAX)                                                      |
-| VIN1, VIN2, VOUT, GND, GND, GND |     6 | Noninsulated banana jack connectors                                            |
-| None                            |     2 | Shunts (JU1, JU2)                                                              |
-| None                            |     1 | MAX8555A PC board                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2 | 2 | 2-pin headers |
+| N1-N4 | 4 | 30V, 75A, N-channel MOSFETs (D 2 PAK) Vishay SUB75N03-04 or Fairchild FDB7045L |
+| R1, R9 | 2 | 2.2 Ω ± 5% resistors (0603) |
+| R2, R10 | 2 | 47.5k Ω ± 1% resistors (0603) |
+| R3, R11 | 2 | 4.99k Ω ± 1% resistors (0603) |
+| R4, R12 | 2 | 10k Ω ± 1% resistors (0603) |
+| R5 | 1 | 3.01k Ω ± 1% resistor (0603) |
+| R6 | 1 | 1k Ω ± 1% resistor (0603) |
+| R7, R15 | 2 | 24.9k Ω ± 1% resistors (0603) |
+| R8, R16, R17, R18 | 0 | Not installed, resistors (0603) |
+| R13, R14 | 2 | 6.04k Ω ± 1% resistors (0603) |
+| TP1, TP2 | 2 | PC test points (red) |
+| U1, U2 | 2 | MAX8555AEUB (10-pin µMAX) |
+| VIN1, VIN2, VOUT, GND, GND, GND | 6 | Noninsulated banana jack connectors |
+| None | 2 | Shunts (JU1, JU2) |
+| None | 1 | MAX8555A PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -67,13 +67,13 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| Fairchild   | 888-522-5372 | -            | www.fairchildsemi.com |
-| Sanyo       | 619-661-6835 | 619-661-1055 | www.sanyo.com         |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Vishay      | 203-268-6261 | 203-452-5670 | www.vishay.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Fairchild | 888-522-5372 | - | www.fairchildsemi.com |
+| Sanyo | 619-661-6835 | 619-661-1055 | www.sanyo.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Vishay | 203-268-6261 | 203-452-5670 | www.vishay.com |
 
 Note: Please indicate that you are using the MAX8555A when contacting these component suppliers.
 
@@ -162,19 +162,19 @@ The MAX8555A controller features a dual-purpose TIMER input that sets the charge
 
 Table 1. MAX8555A FAULT MODES
 
-| FAULT MODE                 | EV KIT CONDITIONS                                                                                                         | MOSFETs   | FAULT1 AND FAULT2 OUTPUT   | LATCHING   |
-|----------------------------|---------------------------------------------------------------------------------------------------------------------------|-----------|----------------------------|------------|
-| V DD OVP                   | V DD > 14.4V (typ)                                                                                                        | Off       | Low                        | No         |
-| Undervoltage Protection    | V IN 1 or V IN 2 < 0.75V                                                                                                  | Off       | Low                        | No         |
-| Overvoltage Protection     | V OUT > 2V and V IN 1 or V IN 2 > V OUT + 0.01V                                                                           | Off       | Low                        | Yes        |
-| Reverse-Current Protection | V IN 1 or V IN 2 < V OUT - 0.02V and MOSFETs are ON for t > 4.1ms (when shunts are connected across JU1 or JU2 t > 8.2ms) | Off       | Low                        | Yes        |
+| FAULT MODE | EV KIT CONDITIONS | MOSFETs | FAULT1 AND FAULT2 OUTPUT | LATCHING |
+| - | - | - | - | - |
+| V DD OVP | V DD > 14.4V (typ) | Off | Low | No |
+| Undervoltage Protection | V IN 1 or V IN 2 < 0.75V | Off | Low | No |
+| Overvoltage Protection | V OUT > 2V and V IN 1 or V IN 2 > V OUT + 0.01V | Off | Low | Yes |
+| Reverse-Current Protection | V IN 1 or V IN 2 < V OUT - 0.02V and MOSFETs are ON for t > 4.1ms (when shunts are connected across JU1 or JU2 t > 8.2ms) | Off | Low | Yes |
 
 Table 2. Jumpers JU1 and JU2
 
-| SHUNT LOCATION   | TIMER PIN                                   | EV KIT FUNCTION                                                                  |
-|------------------|---------------------------------------------|----------------------------------------------------------------------------------|
-| Installed        | Connected to ground through resistor R7/R15 | Normal operation, charge-pump frequency programmed to 250kHz, blank time = 8.2ms |
-| Not installed    | Floating (connected to the TIMER PC pad*)   | Normal operation, charge-pump frequency defaults to 500kHz, blank time = 4.1ms   |
+| SHUNT LOCATION | TIMER PIN | EV KIT FUNCTION |
+| - | - | - |
+| Installed | Connected to ground through resistor R7/R15 | Normal operation, charge-pump frequency programmed to 250kHz, blank time = 8.2ms |
+| Not installed | Floating (connected to the TIMER PC pad*) | Normal operation, charge-pump frequency defaults to 500kHz, blank time = 4.1ms |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

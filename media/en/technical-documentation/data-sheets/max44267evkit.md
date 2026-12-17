@@ -128,18 +128,18 @@ VOS is the input offset voltage of the op amp
 
 ## Table 1. MAX44267 EV Kit Jumper Description
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                    |
-|----------|------------------|----------------------------------------------------------------|
-| JU1      | Not Installed    | Disconnects INAM from GND                                      |
-| JU1      | Installed*       | Connects INA- to GND through R1 for noninverting configuration |
-| JU2      | Not Installed*   | Disconnects INAP from GND                                      |
-| JU2      | Installed        | Connects INA+ to GND through R2                                |
-| JU3      | Not Installed    | Disconnects INBM from GND                                      |
-| JU3      | Installed*       | Connects INB- to GND through R9 for noninverting configuration |
-| JU4      | Not Installed*   | Disconnects INBP from GND                                      |
-| JU4      | Installed        | Connects INB+ to GND through R10                               |
-| JU5      | Not Installed    | Disconnects CPVDD from VDD                                     |
-| JU5      | Installed*       | Connects CPVDD to VDD                                          |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Not Installed | Disconnects INAM from GND |
+| JU1 | Installed* | Connects INA- to GND through R1 for noninverting configuration |
+| JU2 | Not Installed* | Disconnects INAP from GND |
+| JU2 | Installed | Connects INA+ to GND through R2 |
+| JU3 | Not Installed | Disconnects INBM from GND |
+| JU3 | Installed* | Connects INB- to GND through R9 for noninverting configuration |
+| JU4 | Not Installed* | Disconnects INBP from GND |
+| JU4 | Installed | Connects INB+ to GND through R10 |
+| JU5 | Not Installed | Disconnects CPVDD from VDD |
+| JU5 | Installed* | Connects CPVDD to VDD |
 
 *Default position.
 
@@ -177,8 +177,8 @@ Evaluates: MAX44267
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX44267EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -187,9 +187,9 @@ Evaluates: MAX44267
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

@@ -92,8 +92,8 @@ A  low-impedance  ground  connection  to  the  device  and its  associated  comp
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20074EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -102,20 +102,20 @@ A  low-impedance  ground  connection  to  the  device  and its  associated  comp
 
 ## MAX20074 EV Kit Bill of Materials
 
-|   ITEM |   QTY | REFERENCE   | VALUE    | DESCRIPTION                                       | MANUFACTURER PART NUMBER   |
-|--------|-------|-------------|----------|---------------------------------------------------|----------------------------|
-|      1 |     1 | C1          | 4.7u     | Capacitor, ceramic, 4.7μF, 10V, X7R, 1206 size    | Murata GCM31CR71C475KA37L  |
-|      2 |     1 | C2          | 1.0u     | Capacitor, ceramic, 1.0μF, 10V, X7S, 0402 size    | Murata GCM155C71A105KE38D  |
-|      3 |     1 | C3          | 22p      | Capacitor, ceramic, 22pF, 50V, C0G/NP0, 0402 size | TDK CGA2B2C0G1H220J050BA   |
-|      4 |     1 | C4          | 47u      | Capacitor, ceramic, 47μF, 6.3V, X6S, 1206, size   | Murata GRT31CC80J476KE13L  |
-|      5 |     2 | C5, C6      | N.C.     |                                                   |                            |
-|      6 |     1 | C7          | 47u      | Capacitor, ceramic, 47μF, 10V, X6S, 1210, size    | Murata GRT32EC81A476KE13L  |
-|      7 |     1 | L1          | 0.68u    | Inductor, thin - film, 0.68μH, 2.5mm x 2.0mm      | TDK TFM252010ALMAR68M      |
-|      8 |     2 | R1, R3      | 10       | Resistor, 10Ω, 1%, 0402 size                      | any                        |
-|      9 |     1 | R2          | 10k      | Resistor, 20kΩ, 1%, 0402 size                     | any                        |
-|     10 |     1 | R4          | 39.2k    | Resistor, 39.2kΩ, 1%, 0402 size                   | any                        |
-|     11 |     1 | R5          | 15k      | Resistor, 15kΩ, 1%, 0402 size                     | any                        |
-|     12 |     1 | U1          | MAX20074 | Step - down regulator, low - voltage, 3A          | MAX20074ATBA/V+            |
+| ITEM | QTY | REFERENCE | VALUE | DESCRIPTION | MANUFACTURER PART NUMBER |
+| - | - | - | - | - | - |
+| 1 | 1 | C1 | 4.7u | Capacitor, ceramic, 4.7μF, 10V, X7R, 1206 size | Murata GCM31CR71C475KA37L |
+| 2 | 1 | C2 | 1.0u | Capacitor, ceramic, 1.0μF, 10V, X7S, 0402 size | Murata GCM155C71A105KE38D |
+| 3 | 1 | C3 | 22p | Capacitor, ceramic, 22pF, 50V, C0G/NP0, 0402 size | TDK CGA2B2C0G1H220J050BA |
+| 4 | 1 | C4 | 47u | Capacitor, ceramic, 47μF, 6.3V, X6S, 1206, size | Murata GRT31CC80J476KE13L |
+| 5 | 2 | C5, C6 | N.C. |  |  |
+| 6 | 1 | C7 | 47u | Capacitor, ceramic, 47μF, 10V, X6S, 1210, size | Murata GRT32EC81A476KE13L |
+| 7 | 1 | L1 | 0.68u | Inductor, thin - film, 0.68μH, 2.5mm x 2.0mm | TDK TFM252010ALMAR68M |
+| 8 | 2 | R1, R3 | 10 | Resistor, 10Ω, 1%, 0402 size | any |
+| 9 | 1 | R2 | 10k | Resistor, 20kΩ, 1%, 0402 size | any |
+| 10 | 1 | R4 | 39.2k | Resistor, 39.2kΩ, 1%, 0402 size | any |
+| 11 | 1 | R5 | 15k | Resistor, 15kΩ, 1%, 0402 size | any |
+| 12 | 1 | U1 | MAX20074 | Step - down regulator, low - voltage, 3A | MAX20074ATBA/V+ |
 
 ## MAX20074 EV Kit Schematic
 
@@ -165,10 +165,10 @@ MAX2074
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                    | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------|-----------------|
-|                 0 | 10/16           | Initial release                | -               |
-|                 1 | 12/22           | Updated Evaluates part numbers | All             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/16 | Initial release | - |
+| 1 | 12/22 | Updated Evaluates part numbers | All |
 
 <!-- image -->
 

@@ -9,15 +9,15 @@ The EV kit eases evaluation of the MAX16820 dedicated pulse-width-modulation (PW
 
 The MAX16820 EV kit comes with the MAX16820 installed.  The  MAX16820 EV kit can also be used to evaluate the MAX16819. Contact the factory for free samples of the pin-compatible MAX16819 to evaluate this part.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C1            |     0 | Not installed, capacitor (2220)                                                        |
-| C2            |     1 | 1µF ±10%, 50V X7R ceramic capacitor (1210) Murata GRM32RR71H105K or TDK C3225X7R1H105K |
-| C3            |     0 | Not installed, capacitor (1206)                                                        |
-| C4            |     1 | 1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C105K or TDK C1608X7R1C105K |
-| D1            |     1 | 30V, 1A Schottky diode (SOD-123) Fairchild Semiconductor FBR130                        |
-| JU1           |     1 | 2-pin header                                                                           |
-| L1            |     1 | 56µH, 940mA inductor (7.3mm x 8.1mm) Sumida CR75NP-560KC                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 0 | Not installed, capacitor (2220) |
+| C2 | 1 | 1µF ±10%, 50V X7R ceramic capacitor (1210) Murata GRM32RR71H105K or TDK C3225X7R1H105K |
+| C3 | 0 | Not installed, capacitor (1206) |
+| C4 | 1 | 1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C105K or TDK C1608X7R1C105K |
+| D1 | 1 | 30V, 1A Schottky diode (SOD-123) Fairchild Semiconductor FBR130 |
+| JU1 | 1 | 2-pin header |
+| L1 | 1 | 56µH, 940mA inductor (7.3mm x 8.1mm) Sumida CR75NP-560KC |
 
 Features
 
@@ -29,32 +29,32 @@ Features
 
 ## Ordering Information
 
-| PART           | TEMP RANGE    | IC PACKAGE   |
-|----------------|---------------|--------------|
-| MAX16820EVKIT+ | 0°C to +70°C* | 6 TDFN-EP**  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX16820EVKIT+ | 0°C to +70°C* | 6 TDFN-EP** |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| N1            |     1 | 30V, 2.7A n-channel MOSFET (SOT23) Fairchild Semiconductor FDN359BN |
-| R1            |     1 | 0.2 Ω ±1%, 0.5W sense resistor (1206) IRC LRC-LR1206LF-01-R200-F    |
-| R2            |     1 | 100k Ω ±5% resistor (0603)                                          |
-| U1            |     1 | MAX16820ATT+ (6-pin TDFN-EP, 3mm x 3mm x 0.8mm)                     |
-| -             |     1 | Shunt (JU1)                                                         |
-| -             |     1 | PCB: MAX16820 Evaluation Kit+                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| N1 | 1 | 30V, 2.7A n-channel MOSFET (SOT23) Fairchild Semiconductor FDN359BN |
+| R1 | 1 | 0.2 Ω ±1%, 0.5W sense resistor (1206) IRC LRC-LR1206LF-01-R200-F |
+| R2 | 1 | 100k Ω ±5% resistor (0603) |
+| U1 | 1 | MAX16820ATT+ (6-pin TDFN-EP, 3mm x 3mm x 0.8mm) |
+| - | 1 | Shunt (JU1) |
+| - | 1 | PCB: MAX16820 Evaluation Kit+ |
 
 ## MAX16820 Evaluation Kit
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
-| IRC                     | 361-992-7900 | www.irctt.com         |
-| Murata Mfg. Co., Ltd.   | 770-436-1300 | www.murata.com        |
-| Sumida Corp.            | 847-545-6700 | www.sumida.com        |
-| TDK Corp.               | 847-803-6100 | www.component.tdk.com |
+| IRC | 361-992-7900 | www.irctt.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX16820 when contacting these component suppliers.
 
@@ -94,10 +94,10 @@ EV kit jumper JU1 enables the MAX16820. See Table 1 for JU1 configuration.
 
 ## Table 1. MAX16820 Enable (Jumper JU1)
 
-| SHUNT POSITION   | DIM PIN                           | EV KIT FUNCTION                                        |
-|------------------|-----------------------------------|--------------------------------------------------------|
-| Installed        | Connected to GND                  | MAX16820 disabled                                      |
-| Not installed    | Pulled to VCC through resistor R2 | MAX16820 enabled (DIM pin can be used for PWM dimming) |
+| SHUNT POSITION | DIM PIN | EV KIT FUNCTION |
+| - | - | - |
+| Installed | Connected to GND | MAX16820 disabled |
+| Not installed | Pulled to VCC through resistor R2 | MAX16820 enabled (DIM pin can be used for PWM dimming) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

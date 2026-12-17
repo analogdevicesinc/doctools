@@ -14,19 +14,19 @@ The MAX2612-MAX2616  evaluation kits (EV kits) simplify the evaluation of the MA
 
 ## MAX2612-MAX2616 EV Kit Files
 
-| FILE                    | DECRIPTION       |
-|-------------------------|------------------|
-| MAX2612-MAX2616_sch.pdf | Schematic        |
-| PR_2612_revA.pdf        | PCB - All layers |
-| PR_2613_revA.pdf        | PCB - All layers |
-| PR_2614_revA.pdf        | PCB - All layers |
-| PR_2615_revA.pdf        | PCB - All layers |
-| PR_2616_revA.pdf        | PCB - All layers |
-| MAX2612_BOM_A.xls       | BOM              |
-| MAX2613_BOM_A.xls       | BOM              |
-| MAX2614_BOM_A.xls       | BOM              |
-| MAX2615_BOM_A.xls       | BOM              |
-| MAX2616_BOM_A.xls       | BOM              |
+| FILE | DECRIPTION |
+| - | - |
+| MAX2612-MAX2616_sch.pdf | Schematic |
+| PR_2612_revA.pdf | PCB - All layers |
+| PR_2613_revA.pdf | PCB - All layers |
+| PR_2614_revA.pdf | PCB - All layers |
+| PR_2615_revA.pdf | PCB - All layers |
+| PR_2616_revA.pdf | PCB - All layers |
+| MAX2612_BOM_A.xls | BOM |
+| MAX2613_BOM_A.xls | BOM |
+| MAX2614_BOM_A.xls | BOM |
+| MAX2615_BOM_A.xls | BOM |
+| MAX2616_BOM_A.xls | BOM |
 
 Ordering Information appears at end of data sheet.
 
@@ -102,13 +102,13 @@ Figure 5. MAX2612-MAX2616 EV Kit PCB Layout-Secondary Side
 
 ## Component Suppliers
 
-| SUPPLIER                               | WEBSITE                   |
-|----------------------------------------|---------------------------|
-| AVX/Kyocera                            | www.avx.com               |
-| Maxim Integrated                       | www.maximintegrated.com   |
+| SUPPLIER | WEBSITE |
+| - | - |
+| AVX/Kyocera | www.avx.com |
+| Maxim Integrated | www.maximintegrated.com |
 | Johnson / Cinch Connectivity Solutions | www.johnsoncomponents.com |
-| Keystone                               | www.keyelco.com           |
-| Sullins                                | www.sullinscorp.com       |
+| Keystone | www.keyelco.com |
+| Sullins | www.sullinscorp.com |
 
 Note: Indicate that you are using the MAX2612-MAX2616 when contacting these component suppliers.
 
@@ -116,8 +116,8 @@ Evaluates: MAX2612-MAX2616
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX2612EVKIT# | EV Kit |
 | MAX2613EVKIT# | EV Kit |
 | MAX2614EVKIT# | EV Kit |
@@ -132,85 +132,85 @@ Evaluates: MAX2612-MAX2616
 
 ## Evaluates: MAX2612-MAX2616
 
-| ASSEMBLY NOTES       |                |                |                             |                   |                    |                |               |             |                                      |                                       | Leave Site Open                       |                |                           |                               |                            |                           |                  |
-|----------------------|----------------|----------------|-----------------------------|-------------------|--------------------|----------------|---------------|-------------|--------------------------------------|---------------------------------------|---------------------------------------|----------------|---------------------------|-------------------------------|----------------------------|---------------------------|------------------|
-| PART NUMBER          | GRM155R71E103K | GRM1555C1HR20B | TAJR106K006                 | GRM1885C1H471JA01 | Use Lead-Free Only | 0603HP-R22XJLU | 5001          | 5000        | MAX2612ETA+                          | 142-0701-851                          | 142-0701-851                          | PEC36SAAN      | STC02SYAN                 |                               |                            |                           |                  |
-| MANUFACTURER         | Murata         | Murata         | AVX                         | Murata            |                    | Coilcraft      | Keystone      | Keystone    | Maxim                                | Johnson                               | Johnson                               | Sullins        | Sullins                   |                               |                            |                           |                  |
-| DESCRIPTION          | 0402 Capacitor | 0402 Capacitor | Tantalum Capacitor 'R' Case | 0603 Capacitor    | 0402 Resistor      | 0603 Inductor  | PC Mini Black | PC Mini Red | High Performance Wide Band Amplifier | SMA End Launch Jack Receptacle 0.062" | SMA End Launch Jack Receptacle 0.062" | 3 pin header   | Shorting Jumper           | Brown Box 9 3/16" x 7" x 7/8" | ESD Bag 4" x 6" w/ESD Logo | Pink Foam 12" x 12" x 5MM | Web Instructions |
-| TOL                  | 10%            | 0.1pF          | 10%                         | 5%                | 1%                 | 5%             |               |             |                                      |                                       |                                       |                |                           |                               |                            |                           |                  |
-| VALUE                | 0.01uF         | 0.2pF          | 10uF                        | 470pF             | 21.5K              | 220nH          | Test Point    | Test Point  | MAX2612                              | Connector                             | Connector Do Not Install              | 1X3 Pin Header | Shunt                     |                               |                            |                           |                  |
-| QTY                  | 3              | 3              | 1                           | 1                 | 1                  | 1              | 1             | 1           | 1                                    | 2                                     | 0                                     | 1              | 1                         | 1                             | 1                          | 1                         | 1                |
-| REFERENCE DESIGNATOR | C1 C2 C6       | C3 C7 C8       | C4                          | C5                | R1                 | L0             | GND           | VCC         | U1                                   | RFIN RFOUT                            | CALIN CALOUT                          | J1             | J1 Install on Pin 2 and 3 | Pack Out                      |                            |                           |                  |
-| ITEM                 | C1 C2 C6       | 2              | 3                           | 4                 | 5                  | 6              | 7             | 8           | 9                                    | 10                                    | 11                                    | 12             | 13                        |                               |                            |                           |                  |
+| ASSEMBLY NOTES |  |  |  |  |  |  |  |  |  |  | Leave Site Open |  |  |  |  |  |  |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| PART NUMBER | GRM155R71E103K | GRM1555C1HR20B | TAJR106K006 | GRM1885C1H471JA01 | Use Lead-Free Only | 0603HP-R22XJLU | 5001 | 5000 | MAX2612ETA+ | 142-0701-851 | 142-0701-851 | PEC36SAAN | STC02SYAN |  |  |  |  |
+| MANUFACTURER | Murata | Murata | AVX | Murata |  | Coilcraft | Keystone | Keystone | Maxim | Johnson | Johnson | Sullins | Sullins |  |  |  |  |
+| DESCRIPTION | 0402 Capacitor | 0402 Capacitor | Tantalum Capacitor 'R' Case | 0603 Capacitor | 0402 Resistor | 0603 Inductor | PC Mini Black | PC Mini Red | High Performance Wide Band Amplifier | SMA End Launch Jack Receptacle 0.062" | SMA End Launch Jack Receptacle 0.062" | 3 pin header | Shorting Jumper | Brown Box 9 3/16" x 7" x 7/8" | ESD Bag 4" x 6" w/ESD Logo | Pink Foam 12" x 12" x 5MM | Web Instructions |
+| TOL | 10% | 0.1pF | 10% | 5% | 1% | 5% |  |  |  |  |  |  |  |  |  |  |  |
+| VALUE | 0.01uF | 0.2pF | 10uF | 470pF | 21.5K | 220nH | Test Point | Test Point | MAX2612 | Connector | Connector Do Not Install | 1X3 Pin Header | Shunt |  |  |  |  |
+| QTY | 3 | 3 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 0 | 1 | 1 | 1 | 1 | 1 | 1 |
+| REFERENCE DESIGNATOR | C1 C2 C6 | C3 C7 C8 | C4 | C5 | R1 | L0 | GND | VCC | U1 | RFIN RFOUT | CALIN CALOUT | J1 | J1 Install on Pin 2 and 3 | Pack Out |  |  |  |
+| ITEM | C1 C2 C6 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 |  |  |  |  |
 
 ## MAX2613EV Bill of Materials
 
 ## Evaluates: MAX2612-MAX2616
 
-| ASSEMBLY NOTES       |                |                |                             |                   |                    |                |               |             |                                      |                                       | Leave Site Open                       |                |                           |                               |                            |                           |                  |
-|----------------------|----------------|----------------|-----------------------------|-------------------|--------------------|----------------|---------------|-------------|--------------------------------------|---------------------------------------|---------------------------------------|----------------|---------------------------|-------------------------------|----------------------------|---------------------------|------------------|
-| PART NUMBER          | GRM155R71E103K | GRM1555C1HR20B | TAJR106K006                 | GRM1885C1H471JA01 | Use Lead-Free Only | 0603HP-R22XJLU | 5001          | 5000        | MAX2613ETA+                          | 142-0701-851                          | 142-0701-851                          | PEC36SAAN      | STC02SYAN                 |                               |                            |                           |                  |
-| MANUFACTURER         | Murata         | Murata         | AVX                         | Murata            |                    | Coilcraft      | Keystone      | Keystone    | Maxim                                | Johnson                               | Johnson                               | Sullins        | Sullins                   |                               |                            |                           |                  |
-| DESCRIPTION          | 0402 Capacitor | 0402 Capacitor | Tantalum Capacitor 'R' Case | 0603 Capacitor    | 0402 Resistor      | 0603 Inductor  | PC Mini Black | PC Mini Red | High Performance Wide Band Amplifier | SMA End Launch Jack Receptacle 0.062" | SMA End Launch Jack Receptacle 0.062" | 3 pin header   | Shorting Jumper           | Brown Box 9 3/16" x 7" x 7/8" | ESD Bag 4" x 6" w/ESD Logo | Pink Foam 12" x 12" x 5MM | Web Instructions |
-| TOL                  | 10%            | 0.1pF          | 10%                         | 5%                | 1%                 | 5%             |               |             |                                      |                                       |                                       |                |                           |                               |                            |                           |                  |
-| VALUE                | 0.01uF         | 0.2pF          | 10uF                        | 470pF             | 21.5K              | 220nH          | Test Point    | Test Point  | MAX2613                              | Connector                             | Connector Do Not Install              | 1X3 Pin Header | Shunt                     |                               |                            |                           |                  |
-| QTY                  | 3              | 3              | 1                           | 1                 | 1                  | 1              | 1             | 1           | 1                                    | 2                                     | 0                                     | 1              | 1                         | 1                             | 1                          | 1                         | 1                |
-| REFERENCE DESIGNATOR | C1 C2 C6       | C3 C7 C8       | C4                          | C5                | R1                 | L0             | GND           | VCC         | U1                                   | RFIN RFOUT                            | CALIN CALOUT                          | J1             | J1 Install on Pin 2 and 3 | Pack Out                      |                            |                           |                  |
-| ITEM                 | C1 C2 C6       | 2              | 3                           | 4                 | 5                  | 6              | 7             | 8           | 9                                    | 10                                    | 11                                    | 12             | 13                        |                               |                            |                           |                  |
+| ASSEMBLY NOTES |  |  |  |  |  |  |  |  |  |  | Leave Site Open |  |  |  |  |  |  |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| PART NUMBER | GRM155R71E103K | GRM1555C1HR20B | TAJR106K006 | GRM1885C1H471JA01 | Use Lead-Free Only | 0603HP-R22XJLU | 5001 | 5000 | MAX2613ETA+ | 142-0701-851 | 142-0701-851 | PEC36SAAN | STC02SYAN |  |  |  |  |
+| MANUFACTURER | Murata | Murata | AVX | Murata |  | Coilcraft | Keystone | Keystone | Maxim | Johnson | Johnson | Sullins | Sullins |  |  |  |  |
+| DESCRIPTION | 0402 Capacitor | 0402 Capacitor | Tantalum Capacitor 'R' Case | 0603 Capacitor | 0402 Resistor | 0603 Inductor | PC Mini Black | PC Mini Red | High Performance Wide Band Amplifier | SMA End Launch Jack Receptacle 0.062" | SMA End Launch Jack Receptacle 0.062" | 3 pin header | Shorting Jumper | Brown Box 9 3/16" x 7" x 7/8" | ESD Bag 4" x 6" w/ESD Logo | Pink Foam 12" x 12" x 5MM | Web Instructions |
+| TOL | 10% | 0.1pF | 10% | 5% | 1% | 5% |  |  |  |  |  |  |  |  |  |  |  |
+| VALUE | 0.01uF | 0.2pF | 10uF | 470pF | 21.5K | 220nH | Test Point | Test Point | MAX2613 | Connector | Connector Do Not Install | 1X3 Pin Header | Shunt |  |  |  |  |
+| QTY | 3 | 3 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 0 | 1 | 1 | 1 | 1 | 1 | 1 |
+| REFERENCE DESIGNATOR | C1 C2 C6 | C3 C7 C8 | C4 | C5 | R1 | L0 | GND | VCC | U1 | RFIN RFOUT | CALIN CALOUT | J1 | J1 Install on Pin 2 and 3 | Pack Out |  |  |  |
+| ITEM | C1 C2 C6 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 |  |  |  |  |
 
 ## MAX2614EV Bill of Materials
 
 ## Evaluates: MAX2612-MAX2616
 
-| ASSEMBLY NOTES       |                |                |                             |                   |                    |                |               |             |                                      |                                       | Leave Site Open                       |                |                           |                               |                            |                           |                  |
-|----------------------|----------------|----------------|-----------------------------|-------------------|--------------------|----------------|---------------|-------------|--------------------------------------|---------------------------------------|---------------------------------------|----------------|---------------------------|-------------------------------|----------------------------|---------------------------|------------------|
-| PART NUMBER          | GRM155R71E103K | GRM1555C1HR20B | TAJR106K006                 | GRM1885C1H471JA01 | Use Lead-Free Only | 0603HP-R22XJLU | 5001          | 5000        | MAX2614ETA+                          | 142-0701-851                          | 142-0701-851                          | PEC36SAAN      | STC02SYAN                 |                               |                            |                           |                  |
-| MANUFACTURER         | Murata         | Murata         | AVX                         | Murata            |                    | Coilcraft      | Keystone      | Keystone    | Maxim                                | Johnson                               | Johnson                               | Sullins        | Sullins                   |                               |                            |                           |                  |
-| DESCRIPTION          | 0402 Capacitor | 0402 Capacitor | Tantalum Capacitor 'R' Case | 0603 Capacitor    | 0402 Resistor      | 0603 Inductor  | PC Mini Black | PC Mini Red | High Performance Wide Band Amplifier | SMA End Launch Jack Receptacle 0.062" | SMA End Launch Jack Receptacle 0.062" | 3 pin header   | Shorting Jumper           | Brown Box 9 3/16" x 7" x 7/8" | ESD Bag 4" x 6" w/ESD Logo | Pink Foam 12" x 12" x 5MM | Web Instructions |
-| TOL                  | 10%            | 0.1pF          | 10%                         | 5%                | 1%                 | 5%             |               |             |                                      |                                       |                                       |                |                           |                               |                            |                           |                  |
-| VALUE                | 0.01uF         | 0.2pF          | 10uF                        | 470pF             | 21.5K              | 220nH          | Test Point    | Test Point  | MAX2614                              | Connector                             | Connector Do Not Install              | 1X3 Pin Header | Shunt                     |                               |                            |                           |                  |
-| QTY                  | 3              | 3              | 1                           | 1                 | 1                  | 1              | 1             | 1           | 1                                    | 2                                     | 0                                     | 1              | 1                         | 1                             | 1                          | 1                         | 1                |
-| REFERENCE DESIGNATOR | C1 C2 C6       | C3 C7 C8       | C4                          | C5                | R1                 | L0             | GND           | VCC         | U1                                   | RFIN RFOUT                            | CALIN CALOUT                          | J1             | J1 Install on Pin 2 and 3 | Pack Out                      |                            |                           |                  |
-| ITEM                 | C1 C2 C6       | 2              | 3                           | 4                 | 5                  | 6              | 7             | 8           | 9                                    | 10                                    | 11                                    | 12             | 13                        |                               |                            |                           |                  |
+| ASSEMBLY NOTES |  |  |  |  |  |  |  |  |  |  | Leave Site Open |  |  |  |  |  |  |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| PART NUMBER | GRM155R71E103K | GRM1555C1HR20B | TAJR106K006 | GRM1885C1H471JA01 | Use Lead-Free Only | 0603HP-R22XJLU | 5001 | 5000 | MAX2614ETA+ | 142-0701-851 | 142-0701-851 | PEC36SAAN | STC02SYAN |  |  |  |  |
+| MANUFACTURER | Murata | Murata | AVX | Murata |  | Coilcraft | Keystone | Keystone | Maxim | Johnson | Johnson | Sullins | Sullins |  |  |  |  |
+| DESCRIPTION | 0402 Capacitor | 0402 Capacitor | Tantalum Capacitor 'R' Case | 0603 Capacitor | 0402 Resistor | 0603 Inductor | PC Mini Black | PC Mini Red | High Performance Wide Band Amplifier | SMA End Launch Jack Receptacle 0.062" | SMA End Launch Jack Receptacle 0.062" | 3 pin header | Shorting Jumper | Brown Box 9 3/16" x 7" x 7/8" | ESD Bag 4" x 6" w/ESD Logo | Pink Foam 12" x 12" x 5MM | Web Instructions |
+| TOL | 10% | 0.1pF | 10% | 5% | 1% | 5% |  |  |  |  |  |  |  |  |  |  |  |
+| VALUE | 0.01uF | 0.2pF | 10uF | 470pF | 21.5K | 220nH | Test Point | Test Point | MAX2614 | Connector | Connector Do Not Install | 1X3 Pin Header | Shunt |  |  |  |  |
+| QTY | 3 | 3 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 0 | 1 | 1 | 1 | 1 | 1 | 1 |
+| REFERENCE DESIGNATOR | C1 C2 C6 | C3 C7 C8 | C4 | C5 | R1 | L0 | GND | VCC | U1 | RFIN RFOUT | CALIN CALOUT | J1 | J1 Install on Pin 2 and 3 | Pack Out |  |  |  |
+| ITEM | C1 C2 C6 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 |  |  |  |  |
 
 ## MAX2615EV Bill of Materials
 
 ## Evaluates: MAX2612-MAX2616
 
-| ASSEMBLY NOTES       |                |                |                             |                   |                    |                |               |             |                                      |                                       | Leave Site Open                       |                |                           |                               |                                                      |                  |
-|----------------------|----------------|----------------|-----------------------------|-------------------|--------------------|----------------|---------------|-------------|--------------------------------------|---------------------------------------|---------------------------------------|----------------|---------------------------|-------------------------------|------------------------------------------------------|------------------|
-| PART NUMBER          | GRM155R71E103K | GRM1555C1HR20B | TAJR106K006                 | GRM1885C1H471JA01 | Use Lead-Free Only | 0603HP-R22XJLU | 5001          | 5000        | MAX2615ETA+                          | 142-0701-851                          | 142-0701-851                          | PEC36SAAN      | STC02SYAN                 |                               |                                                      |                  |
-| MANUFACTURER         | Murata         | Murata         | AVX                         | Murata            |                    | Coilcraft      | Keystone      | Keystone    | Maxim                                | Johnson                               | Johnson                               | Sullins        | Sullins                   |                               |                                                      |                  |
-| DESCRIPTION          | 0402 Capacitor | 0402 Capacitor | Tantalum Capacitor 'R' Case | 0603 Capacitor    | 0402 Resistor      | 0603 Inductor  | PC Mini Black | PC Mini Red | High Performance Wide Band Amplifier | SMA End Launch Jack Receptacle 0.062" | SMA End Launch Jack Receptacle 0.062" | 3 pin header   | Shorting Jumper           | Brown Box 9 3/16" x 7" x 7/8" | ESD Bag 4" x 6" w/ESD Logo Pink Foam 12" x 12" x 5MM | Web Instructions |
-| TOL                  | 10%            | 0.1pF          | 10%                         | 5%                | 1%                 | 5%             |               |             |                                      |                                       |                                       |                |                           |                               |                                                      |                  |
-| VALUE                | 0.01uF         | 0.2pF          | 10uF                        | 470pF             | 21.5K              | 220nH          | Test Point    | Test Point  | MAX2615                              | Connector                             | Connector Do Not Install              | 1X3 Pin Header | Shunt                     |                               |                                                      |                  |
-| QTY                  | 3              | 3              | 1                           | 1                 | 1                  | 1              | 1             | 1           | 1                                    | 2                                     | 0                                     | 1              | 1                         | 1                             | 1 1                                                  | 1                |
-| REFERENCE DESIGNATOR | C1 C2 C6       | C3 C7 C8       | C4                          | C5                | R1                 | L0             | GND           | VCC         | U1                                   | RFIN RFOUT                            | CALIN CALOUT                          | J1             | J1 Install on Pin 2 and 3 | Pack Out                      |                                                      |                  |
-| ITEM                 | C1 C2 C6       | 2              | 3                           | 4                 | 5                  | 6              | 7             | 8           | 9                                    | 10                                    | 11                                    | 12             | 13                        |                               |                                                      |                  |
+| ASSEMBLY NOTES |  |  |  |  |  |  |  |  |  |  | Leave Site Open |  |  |  |  |  |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| PART NUMBER | GRM155R71E103K | GRM1555C1HR20B | TAJR106K006 | GRM1885C1H471JA01 | Use Lead-Free Only | 0603HP-R22XJLU | 5001 | 5000 | MAX2615ETA+ | 142-0701-851 | 142-0701-851 | PEC36SAAN | STC02SYAN |  |  |  |
+| MANUFACTURER | Murata | Murata | AVX | Murata |  | Coilcraft | Keystone | Keystone | Maxim | Johnson | Johnson | Sullins | Sullins |  |  |  |
+| DESCRIPTION | 0402 Capacitor | 0402 Capacitor | Tantalum Capacitor 'R' Case | 0603 Capacitor | 0402 Resistor | 0603 Inductor | PC Mini Black | PC Mini Red | High Performance Wide Band Amplifier | SMA End Launch Jack Receptacle 0.062" | SMA End Launch Jack Receptacle 0.062" | 3 pin header | Shorting Jumper | Brown Box 9 3/16" x 7" x 7/8" | ESD Bag 4" x 6" w/ESD Logo Pink Foam 12" x 12" x 5MM | Web Instructions |
+| TOL | 10% | 0.1pF | 10% | 5% | 1% | 5% |  |  |  |  |  |  |  |  |  |  |
+| VALUE | 0.01uF | 0.2pF | 10uF | 470pF | 21.5K | 220nH | Test Point | Test Point | MAX2615 | Connector | Connector Do Not Install | 1X3 Pin Header | Shunt |  |  |  |
+| QTY | 3 | 3 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 0 | 1 | 1 | 1 | 1 1 | 1 |
+| REFERENCE DESIGNATOR | C1 C2 C6 | C3 C7 C8 | C4 | C5 | R1 | L0 | GND | VCC | U1 | RFIN RFOUT | CALIN CALOUT | J1 | J1 Install on Pin 2 and 3 | Pack Out |  |  |
+| ITEM | C1 C2 C6 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 |  |  |  |
 
 ## MAX2616EV Bill of Materials
 
 ## Evaluates: MAX2612-MAX2616
 
-| ASSEMBLY NOTES       |                |                |                             |                   |                    |                |               |             |                                      |                                       | Leave Site Open                       |                |                           |                               |                            |                           |                  |
-|----------------------|----------------|----------------|-----------------------------|-------------------|--------------------|----------------|---------------|-------------|--------------------------------------|---------------------------------------|---------------------------------------|----------------|---------------------------|-------------------------------|----------------------------|---------------------------|------------------|
-| PART NUMBER          | GRM155R71E103K | GRM1555C1HR20B | TAJR106K006                 | GRM1885C1H471JA01 | Use Lead-Free Only | 0603HP-R22XJLU | 5001          | 5000        | MAX2616ETA+                          | 142-0701-851                          | 142-0701-851                          | PEC36SAAN      | STC02SYAN                 |                               |                            |                           |                  |
-| MANUFACTURER         | Murata         | Murata         | AVX                         | Murata            |                    | Coilcraft      | Keystone      | Keystone    | Maxim                                | Johnson                               | Johnson                               | Sullins        | Sullins                   |                               |                            |                           |                  |
-| DESCRIPTION          | 0402 Capacitor | 0402 Capacitor | Tantalum Capacitor 'R' Case | 0603 Capacitor    | 0402 Resistor      | 0603 Inductor  | PC Mini Black | PC Mini Red | High Performance Wide Band Amplifier | SMA End Launch Jack Receptacle 0.062" | SMA End Launch Jack Receptacle 0.062" | 3 pin header   | Shorting Jumper           | Brown Box 9 3/16" x 7" x 7/8" | ESD Bag 4" x 6" w/ESD Logo | Pink Foam 12" x 12" x 5MM | Web Instructions |
-| TOL                  | 10%            | 0.1pF          | 10%                         | 5%                | 1%                 | 5%             |               |             |                                      |                                       |                                       |                |                           |                               |                            |                           |                  |
-| VALUE                | 0.01uF         | 0.2pF          | 10uF                        | 470pF             | 21.5K              | 220nH          | Test Point    | Test Point  | MAX2616                              | Connector                             | Connector Do Not Install              | 1X3 Pin Header | Shunt                     |                               |                            |                           |                  |
-| QTY                  | 3              | 3              | 1                           | 1                 | 1                  | 1              | 1             | 1           | 1                                    | 2                                     | 0                                     | 1              | 1                         | 1                             | 1                          | 1                         | 1                |
-| REFERENCE DESIGNATOR | C1 C2 C6       | C3 C7 C8       | C4                          | C5                | R1                 | L0             | GND           | VCC         | U1                                   | RFIN RFOUT                            | CALIN CALOUT                          | J1             | J1 Install on Pin 2 and 3 | Pack Out                      |                            |                           |                  |
-| ITEM                 | C1 C2 C6       | 2              | 3                           | 4                 | 5                  | 6              | 7             | 8           | 9                                    | 10                                    | 11                                    | 12             | 13                        |                               |                            |                           |                  |
+| ASSEMBLY NOTES |  |  |  |  |  |  |  |  |  |  | Leave Site Open |  |  |  |  |  |  |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| PART NUMBER | GRM155R71E103K | GRM1555C1HR20B | TAJR106K006 | GRM1885C1H471JA01 | Use Lead-Free Only | 0603HP-R22XJLU | 5001 | 5000 | MAX2616ETA+ | 142-0701-851 | 142-0701-851 | PEC36SAAN | STC02SYAN |  |  |  |  |
+| MANUFACTURER | Murata | Murata | AVX | Murata |  | Coilcraft | Keystone | Keystone | Maxim | Johnson | Johnson | Sullins | Sullins |  |  |  |  |
+| DESCRIPTION | 0402 Capacitor | 0402 Capacitor | Tantalum Capacitor 'R' Case | 0603 Capacitor | 0402 Resistor | 0603 Inductor | PC Mini Black | PC Mini Red | High Performance Wide Band Amplifier | SMA End Launch Jack Receptacle 0.062" | SMA End Launch Jack Receptacle 0.062" | 3 pin header | Shorting Jumper | Brown Box 9 3/16" x 7" x 7/8" | ESD Bag 4" x 6" w/ESD Logo | Pink Foam 12" x 12" x 5MM | Web Instructions |
+| TOL | 10% | 0.1pF | 10% | 5% | 1% | 5% |  |  |  |  |  |  |  |  |  |  |  |
+| VALUE | 0.01uF | 0.2pF | 10uF | 470pF | 21.5K | 220nH | Test Point | Test Point | MAX2616 | Connector | Connector Do Not Install | 1X3 Pin Header | Shunt |  |  |  |  |
+| QTY | 3 | 3 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 0 | 1 | 1 | 1 | 1 | 1 | 1 |
+| REFERENCE DESIGNATOR | C1 C2 C6 | C3 C7 C8 | C4 | C5 | R1 | L0 | GND | VCC | U1 | RFIN RFOUT | CALIN CALOUT | J1 | J1 Install on Pin 2 and 3 | Pack Out |  |  |  |
+| ITEM | C1 C2 C6 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 |  |  |  |  |
 
 ## MAX2612-MAX2616 Evaluation Kit
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                  | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------|-----------------|
-|                 0 | 9/16            | Initial release              | -               |
-|                 1 | 10/17           | Updated Ordering Information | 7               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/16 | Initial release | - |
+| 1 | 10/17 | Updated Ordering Information | 7 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

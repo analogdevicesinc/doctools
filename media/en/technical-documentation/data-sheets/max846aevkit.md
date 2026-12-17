@@ -7,28 +7,28 @@ The MAX846A EV kit is a fully assembled and tested surface-mount printed circuit
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                      |
-|---------------|-------|--------------------------------------------------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 22µF, 35V electrolytic capacitor Sanyo 35CV22GX                                                                                                  |
-| C2            |     1 | 0.1µF ceramic capacitors                                                                                                                         |
-| C3            |     1 | 4.7µF, 16V tantalum capacitor Sprague 595D475X0016A2B                                                                                            |
-| C4, C5, C6    |     3 | 0.01µF ceramic capacitors                                                                                                                        |
-| C7            |     1 | 4.7µF, 35V electrolytic capacitor Sanyo 35CV4.7GX                                                                                                |
-| D1            |     1 | 1A, 100V fast-recovery diode Nihon EC10DS1                                                                                                       |
-| Q1            |     1 | PNP power transistor (SOT-223) Zetex FZT749                                                                                                      |
-| R1, R6        |     2 | 0.400 Ω , 1%, 1/2W resistors Dale WSL-2010-R400-F or IRC LR2010-01-R400-F                                                                        |
-| R2            |     1 | 680 Ω , 5% resistor                                                                                                                              |
-| R3            |     1 | 10k Ω , 5% resistor                                                                                                                              |
-| R4            |     1 | 100k Ω , 5% resistor                                                                                                                             |
-| R5            |     1 | 825k Ω , 1% resistor                                                                                                                             |
-| U1            |     1 | Maxim MAX846AEEE                                                                                                                                 |
-| J1            |     1 | PC mount jack RDI Electronics DJ-005                                                                                                             |
-| J2            |     1 | 2-pin term connector                                                                                                                             |
-| JU1-JU4       |     4 | 3-pin headers                                                                                                                                    |
-| JU5           |     1 | 2-pin header                                                                                                                                     |
-| None          |     0 | 6.0V at 800mA AC adapter (1 cell) James Electronics 14311 (not supplied) 9V at 830mA AC adapter (2 cells) James Electronics 14323 (not supplied) |
-| None          |     4 | Shunts                                                                                                                                           |
-| None          |     1 | MAX846A PC board                                                                                                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 22µF, 35V electrolytic capacitor Sanyo 35CV22GX |
+| C2 | 1 | 0.1µF ceramic capacitors |
+| C3 | 1 | 4.7µF, 16V tantalum capacitor Sprague 595D475X0016A2B |
+| C4, C5, C6 | 3 | 0.01µF ceramic capacitors |
+| C7 | 1 | 4.7µF, 35V electrolytic capacitor Sanyo 35CV4.7GX |
+| D1 | 1 | 1A, 100V fast-recovery diode Nihon EC10DS1 |
+| Q1 | 1 | PNP power transistor (SOT-223) Zetex FZT749 |
+| R1, R6 | 2 | 0.400 Ω , 1%, 1/2W resistors Dale WSL-2010-R400-F or IRC LR2010-01-R400-F |
+| R2 | 1 | 680 Ω , 5% resistor |
+| R3 | 1 | 10k Ω , 5% resistor |
+| R4 | 1 | 100k Ω , 5% resistor |
+| R5 | 1 | 825k Ω , 1% resistor |
+| U1 | 1 | Maxim MAX846AEEE |
+| J1 | 1 | PC mount jack RDI Electronics DJ-005 |
+| J2 | 1 | 2-pin term connector |
+| JU1-JU4 | 4 | 3-pin headers |
+| JU5 | 1 | 2-pin header |
+| None | 0 | 6.0V at 800mA AC adapter (1 cell) James Electronics 14311 (not supplied) 9V at 830mA AC adapter (2 cells) James Electronics 14323 (not supplied) |
+| None | 4 | Shunts |
+| None | 1 | MAX846A PC board |
 
 <!-- image -->
 
@@ -45,26 +45,26 @@ The MAX846A EV kit is a fully assembled and tested surface-mount printed circuit
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART        | TEMP. RANGE   | BOARD TYPE    |
-|-------------|---------------|---------------|
-| MAX846EVKIT | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX846EVKIT | 0°C to +70°C | Surface Mount |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER          | PHONE                         | FAX            |
-|-------------------|-------------------------------|----------------|
-| AVX               | (803) 946-0690 (800) 282-4975 | (803) 626-3123 |
-| Dale-Vishay       | (402) 564-3131                | (402) 563-6418 |
-| IRC               | (512) 992-7900                | (512) 992-3377 |
-| James Electronics | (312) 463-6500                | (312) 463-1504 |
-| Motorola          | (602) 303-5454                | (602) 994-6430 |
-| Nichicon          | (847) 843-7500                | (847) 843-2798 |
-| Nihon             | (805) 867-2555                | (805) 867-2698 |
-| Sanyo             | (619) 661-6835                | (619) 661-1055 |
-| Sprague           | (603) 224-1961                | (603) 224-1430 |
-| RDI Electronics   | (914) 773-1000                | (914) 773-1111 |
-| Vishay/Vitramon   | (203) 268-6261                | (203) 452-5670 |
-| Zetex             | (516) 543-7100                | (516) 864-7630 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | (803) 946-0690 (800) 282-4975 | (803) 626-3123 |
+| Dale-Vishay | (402) 564-3131 | (402) 563-6418 |
+| IRC | (512) 992-7900 | (512) 992-3377 |
+| James Electronics | (312) 463-6500 | (312) 463-1504 |
+| Motorola | (602) 303-5454 | (602) 994-6430 |
+| Nichicon | (847) 843-7500 | (847) 843-2798 |
+| Nihon | (805) 867-2555 | (805) 867-2698 |
+| Sanyo | (619) 661-6835 | (619) 661-1055 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
+| RDI Electronics | (914) 773-1000 | (914) 773-1111 |
+| Vishay/Vitramon | (203) 268-6261 | (203) 452-5670 |
+| Zetex | (516) 543-7100 | (516) 864-7630 |
 
 1
 
@@ -90,10 +90,10 @@ Selecting the Number of Li-Ion Cells Jumper JU2 selects the number of battery-pa
 
 Table 1.  Jumper JU2 Functions
 
-| SHUNT LOCATION   | CELL2 PIN        |   NUMBER OF CELLS |
-|------------------|------------------|-------------------|
-| 1 & 2            | Connected to VL  |                 2 |
-| 2 & 3            | Connected to GND |                 1 |
+| SHUNT LOCATION | CELL2 PIN | NUMBER OF CELLS |
+| - | - | - |
+| 1 & 2 | Connected to VL | 2 |
+| 2 & 3 | Connected to GND | 1 |
 
 Jumper Selection
 
@@ -101,29 +101,29 @@ The three-pin header JU1 selects shutdown mode. Table 2 lists the selectable jum
 
 ## Table 2.  Jumper JU1 Functions
 
-| SHUNT LOCATION   | ON PIN             | MAX846A OUTPUT              |
-|------------------|--------------------|-----------------------------|
-| 1 & 2            | Connected to PWROK | Enabled                     |
-| 2 & 3            | Connected to GND   | Shutdown mode, I BATT < 1µA |
+| SHUNT LOCATION | ON PIN | MAX846A OUTPUT |
+| - | - | - |
+| 1 & 2 | Connected to PWROK | Enabled |
+| 2 & 3 | Connected to GND | Shutdown mode, I BATT < 1µA |
 
 The three-pin header JU3 disables the voltage-regulation loop. Table 3 lists the selectable jumper options. The MAX846A EV kit is shipped configured for two Li-Ion cells with the voltage-regulation loop enabled.
 
 Table 3.  Jumper JU3 Functions
 
-| SHUNT LOCATION   | OFFV PIN         | CHARGER STATUS        |
-|------------------|------------------|-----------------------|
-| 1 & 2            | Connected to VL  | Voltage loop disabled |
-| 2 & 3            | Connected to GND | Voltage loop enabled  |
+| SHUNT LOCATION | OFFV PIN | CHARGER STATUS |
+| - | - | - |
+| 1 & 2 | Connected to VL | Voltage loop disabled |
+| 2 & 3 | Connected to GND | Voltage loop enabled |
 
 The three-pin header JU4 selects the float-voltage reference. An 825k Ω , 1% resistor is provided for adjusting the float voltage. Table 4 lists the selectable jumper options. The MAX846A EV kit is shipped configured for two Li-Ion cells with the default float voltage reference at 8.4V.
 
 ## Table 4.  Jumper JU4 Functions
 
-| SHUNT LOCATION   | VSET PIN         | FLOAT VOLTAGE                                   |
-|------------------|------------------|-------------------------------------------------|
-| 1 & 2            | Connected to VL  | Adjust up                                       |
-| 2 & 3            | Connected to GND | Adjust down                                     |
-| Open             | Floating         | 8.4V for 2 Li-Ion cells, 4.2V for 1 Li-Ion cell |
+| SHUNT LOCATION | VSET PIN | FLOAT VOLTAGE |
+| - | - | - |
+| 1 & 2 | Connected to VL | Adjust up |
+| 2 & 3 | Connected to GND | Adjust down |
+| Open | Floating | 8.4V for 2 Li-Ion cells, 4.2V for 1 Li-Ion cell |
 
 The two-pin header JU5 enables adjustment of the current-regulation point. When shorted, a 10k Ω ,  5% resistor  (R3)  connects the ISET pin to GND, and the charging current is determined by R1 and R6. During float  charge,  the  charging current can be monitored at the ISET pin. When open, an external voltage source must be connected between ICNTRL and GND to adjust the charging current. Refer to the Detailed Description in the MAX846A data sheet for more information.
 

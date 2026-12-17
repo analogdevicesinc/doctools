@@ -9,14 +9,14 @@ The EV kit features selectable jumpers to enable/disable (JU2) the device, as we
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| BIAS, RESET   |     2 | Test points                                                         |
-| C1            |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K  |
-| C2, C6        |     2 | 22µF ±10%, 10V X7R ceramic capacitors (1206) Murata GRM31CR71A226K  |
-| C3            |     1 | 1µF ±10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A105K    |
-| C5            |     1 | 2.2µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31CR71H225K  |
-| C7            |     1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H103K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| BIAS, RESET | 2 | Test points |
+| C1 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K |
+| C2, C6 | 2 | 22µF ±10%, 10V X7R ceramic capacitors (1206) Murata GRM31CR71A226K |
+| C3 | 1 | 1µF ±10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A105K |
+| C5 | 1 | 2.2µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31CR71H225K |
+| C7 | 1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H103K |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -35,17 +35,17 @@ Ordering Information appears at end of data sheet.
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                              |
-|---------------|-------|--------------------------------------------------------------------------|
-| C8            |     0 | Not installed, capacitor (0402)                                          |
-| JU1, JU2      |     2 | 3-pin headers                                                            |
-| L1            |     1 | 10µH, 1.2A inductor Coilcraft LPS4018-103MLB                             |
-| L2            |     1 | 0Ω ±5% resistor (1206) Panasonic ERJ-8GEY0R00V                           |
-| R1, R2, R4    |     0 | Not installed, resistors (0402) R1, R4 are short (PCB trace); R2 is open |
-| R3            |     1 | 100kΩ ±5% resistor (0402)                                                |
-| U1            |     1 | Automotive mini buck converter (10 µMAX ® -EP*) Maxim MAX16956AUBB/V+    |
-| -             |     2 | Shunts                                                                   |
-| -             |     1 | PCB: MAX16956 EV KIT                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C8 | 0 | Not installed, capacitor (0402) |
+| JU1, JU2 | 2 | 3-pin headers |
+| L1 | 1 | 10µH, 1.2A inductor Coilcraft LPS4018-103MLB |
+| L2 | 1 | 0Ω ±5% resistor (1206) Panasonic ERJ-8GEY0R00V |
+| R1, R2, R4 | 0 | Not installed, resistors (0402) R1, R4 are short (PCB trace); R2 is open |
+| R3 | 1 | 100kΩ ±5% resistor (0402) |
+| U1 | 1 | Automotive mini buck converter (10 µMAX ® -EP*) Maxim MAX16956AUBB/V+ |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX16956 EV KIT |
 
 Evaluates: MAX1695
 
@@ -53,13 +53,13 @@ Evaluates: MAX1695
 
 ## Component Suppliers
 
-| SUPPLIER                       | PHONE        | WEBSITE                |
-|--------------------------------|--------------|------------------------|
-| Coilcraft, Inc.                | 847-639-6400 | www.coilcraft.com      |
-| Murata Americas                | 800-241-6574 | www.murataamericas.com |
-| Panasonic Corp.                | 800-344-2112 | www.panasonic.com      |
-| TDK Corp.                      | 847-803-6100 | www.component.tdk.com  |
-| Würth Electronik GmbH & Co. KG | 201-785-8800 | www.we-online.com      |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Murata Americas | 800-241-6574 | www.murataamericas.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Würth Electronik GmbH & Co. KG | 201-785-8800 | www.we-online.com |
 
 Note:
 
@@ -122,10 +122,10 @@ The EV kit features jumper JU2 to control the enable (EN) input.	 Connect	the	EN
 
 Table 1. Mode of Operation (JU1)
 
-| SHUNT POSITION   | MODE PIN          | MODE            |
-|------------------|-------------------|-----------------|
-| 1-2*             | Connected to BIAS | Forced-PWM mode |
-| 2-3              | Connected to PGND | Skip mode       |
+| SHUNT POSITION | MODE PIN | MODE |
+| - | - | - |
+| 1-2* | Connected to BIAS | Forced-PWM mode |
+| 2-3 | Connected to PGND | Skip mode |
 
 * Default position.
 
@@ -139,11 +139,11 @@ The  EV  kit  provides  a RESET test  point  to  monitor the  status  of  the  d
 
 Table 2. Enable Control (JU2)
 
-| SHUNT POSITION   | EN1 PIN                         | VOUT                                                         |
-|------------------|---------------------------------|--------------------------------------------------------------|
-| 1-2*             | Connected to SUP                | Enabled                                                      |
-| 2-3              | Connected to PGND               | Disabled                                                     |
-| Not installed    | Connected to an external source | Enabled with logic-high on EN; Disabled with logic-low on EN |
+| SHUNT POSITION | EN1 PIN | VOUT |
+| - | - | - |
+| 1-2* | Connected to SUP | Enabled |
+| 2-3 | Connected to PGND | Disabled |
+| Not installed | Connected to an external source | Enabled with logic-high on EN; Disabled with logic-low on EN |
 
 * Default position.
 
@@ -171,8 +171,8 @@ Figure 5. MAX16956 EV Kit Component Placement GuideSolder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16956EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -183,9 +183,9 @@ Evaluates: MAX1695
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/13 | Initial release | - |
 
 For information on other Maxim Integrated products, visit Maxim Integrated's website at www.maximintegrated.com.
 

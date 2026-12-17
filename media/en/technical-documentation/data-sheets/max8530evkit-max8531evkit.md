@@ -11,19 +11,19 @@ The MAX8530/MAX8531 EV kit features on-board shutdown control and a jumper-selec
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| A1            |     1 | MAX8530ETT 6-pin QFN (Note 1)                                             |
-| C1, C4        |     2 | 2.2µF ±20%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A225M (Note 2) |
-| C2, C5        |     2 | 2.2µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK 1608X5R0J225M          |
-| C3, C6        |     2 | 1.0µF ±20%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105M          |
-| C7            |     1 | 0.01µF ±20%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E103M          |
-| JU1, JU2, JU3 |     3 | Jumpers, 3-pin headers                                                    |
-| R1            |     1 | 100k Ω ±5% resistor (0402)                                                |
-| U1            |     1 | MAX8530EBTJO (2 x 3 UCSP)                                                 |
-| U2            |     1 | MAX8531EBTJJ (2 x 3 UCSP)                                                 |
-| None          |     3 | Shunts                                                                    |
-| None          |     1 | MAX8530/MAX8531 EV kit PC board                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| A1 | 1 | MAX8530ETT 6-pin QFN (Note 1) |
+| C1, C4 | 2 | 2.2µF ±20%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A225M (Note 2) |
+| C2, C5 | 2 | 2.2µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK 1608X5R0J225M |
+| C3, C6 | 2 | 1.0µF ±20%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105M |
+| C7 | 1 | 0.01µF ±20%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E103M |
+| JU1, JU2, JU3 | 3 | Jumpers, 3-pin headers |
+| R1 | 1 | 100k Ω ±5% resistor (0402) |
+| U1 | 1 | MAX8530EBTJO (2 x 3 UCSP) |
+| U2 | 1 | MAX8531EBTJJ (2 x 3 UCSP) |
+| None | 3 | Shunts |
+| None | 1 | MAX8530/MAX8531 EV kit PC board |
 
 Note 1: A1 is for display purposes only (not a functional component).
 
@@ -61,9 +61,9 @@ MAX8531: 2.85V at 200mA, 2.85V at 150mA
 
 ## Ordering Information
 
-| PART                 | TEMP RANGE   | IC PACKAGE   |
-|----------------------|--------------|--------------|
-| MAX8530/MAX8531EVKIT | 0°C to +70°C | 2 x 3 UCSP   |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX8530/MAX8531EVKIT | 0°C to +70°C | 2 x 3 UCSP |
 
 ## Quick Start
 
@@ -76,9 +76,9 @@ MAX8531: 2.85V at 200mA, 2.85V at 150mA
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| TDK        | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Please indicate that you are using the MAX8530 or MAX8531 when contacting this component supplier.
 
@@ -103,10 +103,10 @@ The MAX8530/MAX8531 EV kit is fully assembled and tested. Follow the steps below
 
 ## Table 1. Shutdown Selection
 
-| JUMPER   | SHUNT POSITION   | SHDN PIN         | DESCRIPTION                                                                                            |
-|----------|------------------|------------------|--------------------------------------------------------------------------------------------------------|
-| JU1/JU3  | 1 and 2*         | Connected to IN  | MAX8530/MAX8531 Outputs Enabled. RESET is high impedance when all outputs are in regulation (MAX8530). |
-| JU1/JU3  | 2 and 3          | Connected to GND | MAX8530/MAX8531 Outputs Disabled. RESET is low impedance (MAX8530).                                    |
+| JUMPER | SHUNT POSITION | SHDN PIN | DESCRIPTION |
+| - | - | - | - |
+| JU1/JU3 | 1 and 2* | Connected to IN | MAX8530/MAX8531 Outputs Enabled. RESET is high impedance when all outputs are in regulation (MAX8530). |
+| JU1/JU3 | 2 and 3 | Connected to GND | MAX8530/MAX8531 Outputs Disabled. RESET is low impedance (MAX8530). |
 
 * Default configuration: JU1/JU3 (1 and 2).
 
@@ -136,10 +136,10 @@ The RESET pin of the MAX8530 indicates the status of the voltage at OUT1 only. M
 
 ## Table 2. RESET Output Selection
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                         |
-|----------|------------------|-------------------------------------|
-| JU2      | 1 and 2*         | RESET pin pulled up to OUT1 (2.85V) |
-| JU2      | 2 and 3          | RESET pin pulled up to OUT2 (2.60V) |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 | 1 and 2* | RESET pin pulled up to OUT1 (2.85V) |
+| JU2 | 2 and 3 | RESET pin pulled up to OUT2 (2.60V) |
 
 <!-- image -->
 

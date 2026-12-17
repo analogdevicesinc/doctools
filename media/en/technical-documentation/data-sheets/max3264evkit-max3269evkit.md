@@ -11,12 +11,12 @@ These EV kits allow easy programming of the loss-ofsignal (LOS) threshold and pr
 
 Note: Please indicate that you are using the MAX3264 or MAX3265 EV kit when contacting these component suppliers.
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 803-649-0690 | 803-626-3123 |
-| Murata     | 814-237-1431 | 814-238-0490 |
-| Sprague    | 516-435-1110 | 516-435-1824 |
-| Zetex USA  | 516-543-7100 | 516-864-7630 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-649-0690 | 803-626-3123 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| Sprague | 516-435-1110 | 516-435-1824 |
+| Zetex USA | 516-543-7100 | 516-864-7630 |
 
 Figure 1. Overview of Layout Topographies
 
@@ -37,29 +37,29 @@ For free samples &amp; the latest literature: http://www.maxim-ic.com, or phone 
 
 ## Ordering Information
 
-| PART             | TEMP. RANGE   | IC PACKAGE                              |
-|------------------|---------------|-----------------------------------------|
-| MAX3264 EVKIT-SO | 0°C to +70°C  | 16 TSSOP* (MAX3264), 10 µMAX* (MAX3268) |
-| MAX3265 EVKIT-SO | 0°C to +70°C  | 16 TSSOP* (MAX3265), 10 µMAX* (MAX3269) |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3264 EVKIT-SO | 0°C to +70°C | 16 TSSOP* (MAX3264), 10 µMAX* (MAX3268) |
+| MAX3265 EVKIT-SO | 0°C to +70°C | 16 TSSOP* (MAX3265), 10 µMAX* (MAX3269) |
 
 *Exposed pad packages
 
 ## MAX3264/MAX3265 Evaluation Kits
 
-| DESIGNATION                              |   QTY | DESCRIPTION                                  |
-|------------------------------------------|-------|----------------------------------------------|
-| C1, C4, C6, C9-C11, C14-C17,C19, C30-C32 |    14 | 1000pF ±10%, 10V ceramic capacitors (0603)   |
-| C2, C3, C7, C8, C12, C13                 |     6 | 0.01µF ±10%, 10V ceramic capacitors (0603)   |
-| C5, C26, C27                             |     3 | 0.1µF ±10%, 10V ceramic capacitors           |
-| C18, C20, C21, C28, C29, C33, C34        |     7 | Not installed                                |
-| C22, C23                                 |     2 | 33µF ±10%, 16V tantalum caps AVX TAJC336K016 |
-| C24, C25                                 |     2 | 2.2µF ±10%, 10V ceramic capacitors (1206)    |
-| R1, R2                                   |     2 | 100 Ω ±1% resistors (0603)                   |
-| R3, R12                                  |     2 | 50k Ω variable resistors                     |
-| R4, R13                                  |     2 | 5k Ω variable resistors                      |
-| R5, R8, R9, R15, R16, R17                |     6 | Not installed                                |
-| R7, R14                                  |     2 | 330 Ω ±5% resistors (0603)                   |
-| R10, R11                                 |     2 | 0 Ω resistors (0603)                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4, C6, C9-C11, C14-C17,C19, C30-C32 | 14 | 1000pF ±10%, 10V ceramic capacitors (0603) |
+| C2, C3, C7, C8, C12, C13 | 6 | 0.01µF ±10%, 10V ceramic capacitors (0603) |
+| C5, C26, C27 | 3 | 0.1µF ±10%, 10V ceramic capacitors |
+| C18, C20, C21, C28, C29, C33, C34 | 7 | Not installed |
+| C22, C23 | 2 | 33µF ±10%, 16V tantalum caps AVX TAJC336K016 |
+| C24, C25 | 2 | 2.2µF ±10%, 10V ceramic capacitors (1206) |
+| R1, R2 | 2 | 100 Ω ±1% resistors (0603) |
+| R3, R12 | 2 | 50k Ω variable resistors |
+| R4, R13 | 2 | 5k Ω variable resistors |
+| R5, R8, R9, R15, R16, R17 | 6 | Not installed |
+| R7, R14 | 2 | 330 Ω ±5% resistors (0603) |
+| R10, R11 | 2 | 0 Ω resistors (0603) |
 
 ## Quick Start
 
@@ -81,24 +81,24 @@ For free samples &amp; the latest literature: http://www.maxim-ic.com, or phone 
 
 ## Component List
 
-| DESIGNATION             |   QTY | DESCRIPTION                                     |
-|-------------------------|-------|-------------------------------------------------|
-| L1, L2                  |     2 | Ferrite beads Murata BLM21A102S (0603)          |
-| L3                      |     1 | Not installed                                   |
-| J2-J5, J7, J8, J10, J11 |     8 | SMA connectors (edge mount)                     |
-| J6, J18-J20             |     4 | 2-pin headers (0.1in centers)                   |
-| J13, J14                |       | Not placed                                      |
-| J22                     |     1 | 3-pin header (0.1in centers)                    |
-| D1, D2                  |     2 | Red LEDs                                        |
-| D3                      |     1 | Not installed                                   |
-| U1                      |     1 | MAX3264CUE (MAX3264EVKIT)                       |
-| U1                      |     1 | MAX3265CUE (MAX3265EVKIT)                       |
-| U2                      |     1 | MAX3268CUB (MAX3264EVKIT)                       |
-| U2                      |     1 | MAX3269CUB (MAX3265EVKIT)                       |
-| U3                      |       | Not installed                                   |
-| None                    |     3 | Shunts for J6, J22, and J18 or J19 or J20       |
-| None                    |     1 | MAX3264 or MAX3265 EV kit circuit board, Rev. B |
-| None                    |     1 | MAX3264/MAX3265/MAX3268/ MAX3269 data sheet     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1, L2 | 2 | Ferrite beads Murata BLM21A102S (0603) |
+| L3 | 1 | Not installed |
+| J2-J5, J7, J8, J10, J11 | 8 | SMA connectors (edge mount) |
+| J6, J18-J20 | 4 | 2-pin headers (0.1in centers) |
+| J13, J14 |  | Not placed |
+| J22 | 1 | 3-pin header (0.1in centers) |
+| D1, D2 | 2 | Red LEDs |
+| D3 | 1 | Not installed |
+| U1 | 1 | MAX3264CUE (MAX3264EVKIT) |
+| U1 | 1 | MAX3265CUE (MAX3265EVKIT) |
+| U2 | 1 | MAX3268CUB (MAX3264EVKIT) |
+| U2 | 1 | MAX3269CUB (MAX3265EVKIT) |
+| U3 |  | Not installed |
+| None | 3 | Shunts for J6, J22, and J18 or J19 or J20 |
+| None | 1 | MAX3264 or MAX3265 EV kit circuit board, Rev. B |
+| None | 1 | MAX3264/MAX3265/MAX3268/ MAX3269 data sheet |
 
 - 3) Connect OUT+ and OUT- to a 50 Ω terminated oscilloscope.
 - 4) Apply 2V to VCC, ground to GND, and a -1.0V to -3.5V power supply to VEE.
@@ -140,23 +140,23 @@ Figure 4. MAX3264/MAX3265 EV Kits Schematic (µMAX Package with Optical Input)
 
 ## Table 1.  Jumpers and Potentiometers
 
-| NAME           | FUNCTION                                       |
-|----------------|------------------------------------------------|
-| J18            | Applies power to U1                            |
-| J19            | Applies power to U2                            |
-| J20            | Applies power to U3                            |
-| J22 (Pins 1-2) | Disables squelch                               |
-| J22 (Pins 2-3) | Enables squelch                                |
-| R3, R4         | Adjusts LOS threshold of U1 (0 Ω is clockwise) |
-| R12, R13       | Adjusts LOS threshold of U2 (0 Ω is clockwise) |
+| NAME | FUNCTION |
+| - | - |
+| J18 | Applies power to U1 |
+| J19 | Applies power to U2 |
+| J20 | Applies power to U3 |
+| J22 (Pins 1-2) | Disables squelch |
+| J22 (Pins 2-3) | Enables squelch |
+| R3, R4 | Adjusts LOS threshold of U1 (0 Ω is clockwise) |
+| R12, R13 | Adjusts LOS threshold of U2 (0 Ω is clockwise) |
 
-| NAME   | FUNCTION                                           |
-|--------|----------------------------------------------------|
-| SP1    | Solder jumper for alternate terminations (Table 3) |
-| SP2    | Solder jumper for alternate terminations (Table 3) |
-| SP3    | Solder jumper for alternate terminations (Table 2) |
-| SP4    | Solder jumper for alternate terminations (Table 2) |
-| SP7    | Normally shorted                                   |
+| NAME | FUNCTION |
+| - | - |
+| SP1 | Solder jumper for alternate terminations (Table 3) |
+| SP2 | Solder jumper for alternate terminations (Table 3) |
+| SP3 | Solder jumper for alternate terminations (Table 2) |
+| SP4 | Solder jumper for alternate terminations (Table 2) |
+| SP7 | Normally shorted |
 
 ## Table 2. Output Terminations for Electrical Input (U2)
 

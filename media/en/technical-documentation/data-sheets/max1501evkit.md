@@ -3,11 +3,11 @@
 
 The MAX1501 evaluation kit (EV kit) is a complete, fully assembled and tested circuit board that demonstrates the highly integrated MAX1501 linear battery charger for a single-cell lithium-ion (Li+) or a 3-cell NiMH/NiCd battery. The EV kit safely charges a single Li+ battery to 4.1V or 4.2V or a 3-cell NiMH/NiCd to 4.5V or 4.95V (4.95V must collaborate with the microprocessor control). The EV kit accepts a power-supply input of 4.5V to 13V, but disables charging when the input voltage exceeds 6.5V. Jumpers on the EV kit allow adjustments to the total charging time, battery voltage levels, top-off current, die temperature regulation levels, and charging modes. LEDs on the board indicate the status of the charging cycle.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                    |
-|---------------|-------|------------------------------------------------------------------------------------------------|
-| C1            |     1 | 1µF ± 10%, 16V X7R ceramic capacitor (0805) TDK C2012X7R1C105KT or Taiyo Yuden EMK212BJ105KG   |
-| C2            |     1 | 10µF ± 20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106MT or Taiyo Yuden JMK212BJ106MG |
-| D1            |     1 | Red surface-mount LED (0603) Panasonic LNJ208R8ARA                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ± 10%, 16V X7R ceramic capacitor (0805) TDK C2012X7R1C105KT or Taiyo Yuden EMK212BJ105KG |
+| C2 | 1 | 10µF ± 20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106MT or Taiyo Yuden JMK212BJ106MG |
+| D1 | 1 | Red surface-mount LED (0603) Panasonic LNJ208R8ARA |
 
 <!-- image -->
 
@@ -26,30 +26,30 @@ The MAX1501 evaluation kit (EV kit) is a complete, fully assembled and tested ci
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX1501EVKIT | 0 ° C to +70 ° C | 16 Thin QFN  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1501EVKIT | 0 ° C to +70 ° C | 16 Thin QFN |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                          |
-|---------------|-------|------------------------------------------------------|
-| D2            |     1 | Green surface-mount LED (0603) Panasonic LNJ308G84RA |
-| JU1-JU6       |     6 | 3-pin headers                                        |
-| R1            |     1 | 2.8k Ω ± 1% resistor (0603)                          |
-| R2            |     1 | 100k Ω ± 5% resistor (0603)                          |
-| R3, R4        |     0 | Not installed, resistors (0603)                      |
-| U1            |     1 | MAX1501ETE (16-pin thin QFN)                         |
-| None          |     6 | Shunts (JU1-JU6)                                     |
-| None          |     1 | MAX1501 PC board                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D2 | 1 | Green surface-mount LED (0603) Panasonic LNJ308G84RA |
+| JU1-JU6 | 6 | 3-pin headers |
+| R1 | 1 | 2.8k Ω ± 1% resistor (0603) |
+| R2 | 1 | 100k Ω ± 5% resistor (0603) |
+| R3, R4 | 0 | Not installed, resistors (0603) |
+| U1 | 1 | MAX1501ETE (16-pin thin QFN) |
+| None | 6 | Shunts (JU1-JU6) |
+| None | 1 | MAX1501 PC board |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| Panasonic   | 714-373-7366 | 714-737-7323 | www.panasonic.com     |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | 847-390-4498 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Panasonic | 714-373-7366 | 714-737-7323 | www.panasonic.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4498 | www.component.tdk.com |
 
 Note:
 
@@ -96,11 +96,11 @@ The MAX1501 EV kit provides access to timer pin TMAX through jumper JU1. Configu
 
 ## Table 1.  Jumper JU1 (TMAX)
 
-| SHUNT LOCATION   | TMAX PIN         |   MAXIMUM CHARGE TIME (hr) |
-|------------------|------------------|----------------------------|
-| 1 and 2          | Connected to VL  |                          6 |
-| None             | Floating         |                        4.5 |
-| 2 and 3          | Connected to GND |                          3 |
+| SHUNT LOCATION | TMAX PIN | MAXIMUM CHARGE TIME (hr) |
+| - | - | - |
+| 1 and 2 | Connected to VL | 6 |
+| None | Floating | 4.5 |
+| 2 and 3 | Connected to GND | 3 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -108,19 +108,19 @@ The MAX1501 EV kit provides access to timer pin TMAX through jumper JU1. Configu
 
 Table 2.  Jumper JU2 (FULLI)
 
-| SHUNT LOCATION   | FULLI PIN        | TOP-OFF CURRENT            |
-|------------------|------------------|----------------------------|
-| 1 and 2          | Connected to VL  | 20% of fast-charge current |
-| None             | Floating         | 30% of fast-charge current |
-| 2 and 3          | Connected to GND | 10% of fast-charge current |
+| SHUNT LOCATION | FULLI PIN | TOP-OFF CURRENT |
+| - | - | - |
+| 1 and 2 | Connected to VL | 20% of fast-charge current |
+| None | Floating | 30% of fast-charge current |
+| 2 and 3 | Connected to GND | 10% of fast-charge current |
 
 Table 3. Jumper JU3 (TEMP)
 
-| SHUNT LOCATION   | TEMP PIN         |   MAXIMUM DIE TEMPERATURE (°C) |
-|------------------|------------------|--------------------------------|
-| 1 and 2          | Connected to VL  |                           +135 |
-| None             | Floating         |                           +115 |
-| 2 and 3          | Connected to GND |                            +95 |
+| SHUNT LOCATION | TEMP PIN | MAXIMUM DIE TEMPERATURE (°C) |
+| - | - | - |
+| 1 and 2 | Connected to VL | +135 |
+| None | Floating | +115 |
+| 2 and 3 | Connected to GND | +95 |
 
 ## Top-Off Current Threshold
 
@@ -140,14 +140,14 @@ The MAX1501 charger can be programmed to operate in  several different modes by 
 
 Table 4. Programming Charging Modes and Regulation Voltage
 
-| CHGEN (JU5)   | MODE (JU4)   | CHARGING MODE    | SELV (JU6)   | BATT+ VOLTAGE (V)   |
-|---------------|--------------|------------------|--------------|---------------------|
-| L*            | L*           | Li+ charge       | L            | 4.1                 |
-| L*            | L*           | Li+ charge       | H*           | 4.2                 |
-| L*            | H            | NiMH/NiCd charge | L            | 4.5                 |
-| L*            | H            | NiMH/NiCd charge | H*           | 4.95                |
-| H             | L*           | Disable          | X            | N/A                 |
-| H             | H            | No-battery mode  | X            | 4.0                 |
+| CHGEN (JU5) | MODE (JU4) | CHARGING MODE | SELV (JU6) | BATT+ VOLTAGE (V) |
+| - | - | - | - | - |
+| L* | L* | Li+ charge | L | 4.1 |
+| L* | L* | Li+ charge | H* | 4.2 |
+| L* | H | NiMH/NiCd charge | L | 4.5 |
+| L* | H | NiMH/NiCd charge | H* | 4.95 |
+| H | L* | Disable | X | N/A |
+| H | H | No-battery mode | X | 4.0 |
 
 *Does not require shunt on jumper
 
@@ -181,12 +181,12 @@ Disable mode disables the charger and terminates the charging cycle. However, th
 
 ## Table 5. LED States
 
-| CHARGE MODE           | GREEN LED   | RED LED   | CONDITIONS                       |
-|-----------------------|-------------|-----------|----------------------------------|
-| Li+ mode or NiMH/NiCd | OFF         | ON        | • Prequalification • Fast charge |
-| mode                  | ON          | OFF       | • Top-off charge • Timeout       |
-| Disable mode          | OFF         | OFF       | • Charger is off                 |
-| No-battery mode       | OFF         | OFF       | • V BATT+ = 4.0V                 |
+| CHARGE MODE | GREEN LED | RED LED | CONDITIONS |
+| - | - | - | - |
+| Li+ mode or NiMH/NiCd | OFF | ON | • Prequalification • Fast charge |
+| mode | ON | OFF | • Top-off charge • Timeout |
+| Disable mode | OFF | OFF | • Charger is off |
+| No-battery mode | OFF | OFF | • V BATT+ = 4.0V |
 
 ## No-Battery Mode
 

@@ -17,11 +17,11 @@ The MAX38904A TDFN evaluation kit (EV kit) evaluates the MAX38904A in a TDFN pac
 
 ## MAX38904A TDFN EV Kit Files
 
-| FILE                            | DECRIPTION              |
-|---------------------------------|-------------------------|
-| MAX38904ATDFN EV Kit BOM        | EV Kit Bill of Material |
-| MAX38904ATDFN EV Kit PCB Layout | EV Kit Layout           |
-| MAX38904ATDFN EV Kit Schematic  | EV Kit Schematic        |
+| FILE | DECRIPTION |
+| - | - |
+| MAX38904ATDFN EV Kit BOM | EV Kit Bill of Material |
+| MAX38904ATDFN EV Kit PCB Layout | EV Kit Layout |
+| MAX38904ATDFN EV Kit Schematic | EV Kit Schematic |
 
 Ordering Information appears at end of data sheet.
 
@@ -63,25 +63,25 @@ The  MAX38904A  TDFN  EV  kit  operates  over  an  input range  of  1.7V  to  5.
 
 ## Table 1. EN (JU101)
 
-| SHUNT POSITION   | DESCRIPTION        |
-|------------------|--------------------|
-| 1-2*             | Enabled. EN = IN*  |
-| 2-3              | Disabled. EN = GND |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2* | Enabled. EN = IN* |
+| 2-3 | Disabled. EN = GND |
 
 ## Table 2. Output Selection (SELA and SELB)
 
-| SELA           | SELA            | SELB           | SELB            | OUTPUT   |
-|----------------|-----------------|----------------|-----------------|----------|
-| SHUNT POSITION | SELA CONNECTION | SHUNT POSITION | SELB CONNECTION | VOLTAGE  |
-| Not Installed  | Hi-Z            | 1-2            | IN              | 1.2V     |
-| 1-2            | IN              | Not Installed  | Hi-Z            | 1.5V     |
-| Not Installed  | Hi-Z            | 2-3            | GND             | 1.8V     |
-| Not Installed  | Hi-Z            | Not Installed  | Hi-Z            | 2.5V     |
-| 2-3            | GND             | 2-3            | GND             | 3.0V     |
-| 2-3            | GND             | 1-2            | IN              | 3.1V     |
-| 2-3*           | GND*            | Not Installed* | Hi-Z*           | 3.3V*    |
-| 1-2            | IN              | 2-3            | GND             | 4.0V     |
-| 1-2            | IN              | 1-2            | IN              | 5.0V     |
+| SELA | SELA | SELB | SELB | OUTPUT |
+| - | - | - | - | - |
+| SHUNT POSITION | SELA CONNECTION | SHUNT POSITION | SELB CONNECTION | VOLTAGE |
+| Not Installed | Hi-Z | 1-2 | IN | 1.2V |
+| 1-2 | IN | Not Installed | Hi-Z | 1.5V |
+| Not Installed | Hi-Z | 2-3 | GND | 1.8V |
+| Not Installed | Hi-Z | Not Installed | Hi-Z | 2.5V |
+| 2-3 | GND | 2-3 | GND | 3.0V |
+| 2-3 | GND | 1-2 | IN | 3.1V |
+| 2-3* | GND* | Not Installed* | Hi-Z* | 3.3V* |
+| 1-2 | IN | 2-3 | GND | 4.0V |
+| 1-2 | IN | 1-2 | IN | 5.0V |
 
 ## EN (Enable)
 
@@ -97,37 +97,37 @@ Evaluates: MAX38904A
 
 ## Component Suppliers
 
-| SUPPLIER                                | WEBSITE            |
-|-----------------------------------------|--------------------|
-| Kemet                                   | www.kemet.com      |
-| Murata/TOKO                             | www.murata.com     |
-| TDK                                     | www.tdk.com        |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Kemet | www.kemet.com |
+| Murata/TOKO | www.murata.com |
+| TDK | www.tdk.com |
 | Samsung Electro-Mechanics America. Inc. | www.samsungsem.com |
 
 Note: Indicate that you are using the MAX38904A when contacting these component suppliers.
 
 ## MAX38904A TDFN EV Kit Bill of Materials
 
-| ITEM   | REF_DES                  | DNI/DNP   |   QTY | MFG PART #                                                                 | MANUFACTURER              | VALUE          | DESCRIPTION                                                                                                                                             |
-|--------|--------------------------|-----------|-------|----------------------------------------------------------------------------|---------------------------|----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1      | C101                     | -         |     1 | C0603C473K5RAC; GRM188R71H473KA61; GCM188R71H473KA55; CGA3E2X7R1H473K080AA | KEMET;MURATA; MURATA;TDK  | 0.047µF        | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.047µF; 50V; TOL = 10%; MODEL = X7R; TG = -55°C TO +125°C; TC = X7R                                               |
-| 2      | C102, C103               | -         |     2 | GRM31CR70J226K                                                             | MURATA                    | 22µF           | CAPACITOR; SMT (1206); CERAMIC CHIP; 22µF; 6.3V; TOL = 10%; MODEL= GRM SERIES; TG = -55°C TO +125°C; TC = X7R                                           |
-| 3      | GND, IN, OUT             | -         |     3 | 108-0740-001                                                               | EMERSON NETWORK POWER     | 108-0740-001   | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN                                                                                                |
-| 4      | JU101, SELA, SELB        | -         |     3 | PEC03SAAN                                                                  | SULLINS                   | PEC03SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                                               |
-| 5      | SU1-SU3                  | -         |     3 | STC02SYAN                                                                  | SULLINS ELECTRONICS CORP. | STC02SYAN      | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.256IN; BLACK; INSULATION = PBT CONTACT = PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL                           |
-| 6      | U1                       | -         |     1 | MAX38904A-ATD+                                                             | MAXIM                     | MAX38904A-ATD+ | EVKIT PART - IC; 1.7V-5.5VIN; 2A; PIN-SELECTABLE OUTPUT VOLTAGE; ENABLE LOW NOISE LDO LINEAR REGULATOR; PACKAGE OUTLINE: 21-0137; LAND PATTERN: 90-0063 |
-| 7      | PCB                      | -         |     1 | MAX38904ATDFN                                                              | MAXIM                     | PCB            | PCB:MAX38904ATDFN                                                                                                                                       |
-| 8      | GND_PAD, IN_PAD, OUT_PAD | DNP       |     0 | 9020 BUSS                                                                  | WEICO WIRE                | MAXIMPAD       | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                                                                |
-| 9      | C104                     | DNP       |     0 | N/A                                                                        | N/A                       | OPEN           | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                                                                                                                |
-| 10     | R105                     | DNP       |     0 | N/A                                                                        | N/A                       | SHORT          | PACKAGE OUTLINE 0603 RESISTOR                                                                                                                           |
-| TOTAL  |                          |           |    14 |                                                                            |                           |                |                                                                                                                                                         |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C101 | - | 1 | C0603C473K5RAC; GRM188R71H473KA61; GCM188R71H473KA55; CGA3E2X7R1H473K080AA | KEMET;MURATA; MURATA;TDK | 0.047µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.047µF; 50V; TOL = 10%; MODEL = X7R; TG = -55°C TO +125°C; TC = X7R |
+| 2 | C102, C103 | - | 2 | GRM31CR70J226K | MURATA | 22µF | CAPACITOR; SMT (1206); CERAMIC CHIP; 22µF; 6.3V; TOL = 10%; MODEL= GRM SERIES; TG = -55°C TO +125°C; TC = X7R |
+| 3 | GND, IN, OUT | - | 3 | 108-0740-001 | EMERSON NETWORK POWER | 108-0740-001 | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN |
+| 4 | JU101, SELA, SELB | - | 3 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 5 | SU1-SU3 | - | 3 | STC02SYAN | SULLINS ELECTRONICS CORP. | STC02SYAN | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.256IN; BLACK; INSULATION = PBT CONTACT = PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
+| 6 | U1 | - | 1 | MAX38904A-ATD+ | MAXIM | MAX38904A-ATD+ | EVKIT PART - IC; 1.7V-5.5VIN; 2A; PIN-SELECTABLE OUTPUT VOLTAGE; ENABLE LOW NOISE LDO LINEAR REGULATOR; PACKAGE OUTLINE: 21-0137; LAND PATTERN: 90-0063 |
+| 7 | PCB | - | 1 | MAX38904ATDFN | MAXIM | PCB | PCB:MAX38904ATDFN |
+| 8 | GND_PAD, IN_PAD, OUT_PAD | DNP | 0 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |
+| 9 | C104 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR |
+| 10 | R105 | DNP | 0 | N/A | N/A | SHORT | PACKAGE OUTLINE 0603 RESISTOR |
+| TOTAL |  |  | 14 |  |  |  |  |
 
 Evaluates: MAX38904A
 
 ## Ordering Information
 
-| PART              | TYPE   |
-|-------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX38904AEVK#TDFN | EV Kit |
 
 #Denotes RoHS
@@ -160,9 +160,9 @@ MAX38904A TDFN EV Kit PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/19            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

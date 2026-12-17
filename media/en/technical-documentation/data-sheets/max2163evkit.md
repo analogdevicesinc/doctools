@@ -5,16 +5,16 @@ The MAX2163 evaluation kit (EV kit) simplifies the testing and evaluation of the
 
 This document provides a list of equipment required to evaluate the device, a straightforward test procedure to verify functionality, a description of the EV kit circuit, the circuit  schematic,  a  bill  of  materials  (BOM)  for  the  kit, and artwork for each layer of the PCB.
 
-| DESIGNATION                                        |   QTY | DESCRIPTION                                                 |
-|----------------------------------------------------|-------|-------------------------------------------------------------|
-| C1, C18, C26, C41-C44, C67, C68                    |     0 | Not installed, capacitors                                   |
-| C2, C4                                             |     2 | 1000pF ±10% ceramic capacitors (0402) Murata GRM1555C1H102J |
-| C3, C6, C8, C23, C24, C34, C35, C36, C46           |     9 | 10nF ±10% ceramic capacitors (0402) Murata GRM155R71C103K   |
-| C5, C10, C16, C17, C19, C22, C29, C40, C45         |     9 | 100nF ±10% ceramic capacitors (0402) Murata GRM155R61C104K  |
-| C9, C47, C48, C50-C54, C56-C59, C61, C62, C63, C65 |    16 | 100pF ±5% ceramic capacitors (0402) Murata GRM1555C1H101J   |
-| C25                                                |     1 | 1.0µF ±10% ceramic capacitor (0402) Murata GRM155R60J105K   |
-| C28                                                |     1 | 220pF ±10% ceramic capacitor (0402) Murata GRM155R71H221K   |
-| C30                                                |     1 | 51pF ±10% ceramic capacitor (0402) Murata GRM1555C1H510J    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C18, C26, C41-C44, C67, C68 | 0 | Not installed, capacitors |
+| C2, C4 | 2 | 1000pF ±10% ceramic capacitors (0402) Murata GRM1555C1H102J |
+| C3, C6, C8, C23, C24, C34, C35, C36, C46 | 9 | 10nF ±10% ceramic capacitors (0402) Murata GRM155R71C103K |
+| C5, C10, C16, C17, C19, C22, C29, C40, C45 | 9 | 100nF ±10% ceramic capacitors (0402) Murata GRM155R61C104K |
+| C9, C47, C48, C50-C54, C56-C59, C61, C62, C63, C65 | 16 | 100pF ±5% ceramic capacitors (0402) Murata GRM1555C1H101J |
+| C25 | 1 | 1.0µF ±10% ceramic capacitor (0402) Murata GRM155R60J105K |
+| C28 | 1 | 220pF ±10% ceramic capacitor (0402) Murata GRM155R71H221K |
+| C30 | 1 | 51pF ±10% ceramic capacitor (0402) Murata GRM1555C1H510J |
 
 <!-- image -->
 
@@ -30,64 +30,64 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX2163EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                                     |   QTY | DESCRIPTION                                                              |
-|-------------------------------------------------|-------|--------------------------------------------------------------------------|
-| C31, C32, C33                                   |     3 | 10µF ±10% tantalum capacitors (C-case) AVX TAJC106K016                   |
-| C66                                             |     1 | 470nF ±10% ceramic capacitor (0402) Murata GRM155R60J474K                |
-| J2, J3, J8                                      |     3 | 1 x 2 headers, 2-pin headers, 0.1in centers-cut to fit Sullins PEC36SAAN |
-| J4                                              |     1 | Connector, DB25 M PCB connector HD-20 series amp 5747238-4               |
-| L2                                              |     1 | 18nH ±2% inductor (0402) Murata LQW15AN18NG00                            |
-| L3, L4                                          |     0 | Not installed, inductors                                                 |
-| R1, R2, R4-R8, R43, R45-R48, R50, R51, R52, R54 |    16 | 100 Ω ±5% resistors (0402)                                               |
-| R14, R25, R36, R37                              |     4 | 0 Ω resistors (0402)                                                     |
-| R15                                             |     1 | 20k Ω potentiometer Bourns 3296W-1-203LF                                 |
-| R16                                             |     0 | Not installed                                                            |
-| R20                                             |     1 | 4.02k Ω ±5% resistor (0402)                                              |
-| R21                                             |     1 | 4.7k Ω ±5% resistor (0402)                                               |
-| R22                                             |     1 | 21k Ω ±5% resistor (0402)                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C31, C32, C33 | 3 | 10µF ±10% tantalum capacitors (C-case) AVX TAJC106K016 |
+| C66 | 1 | 470nF ±10% ceramic capacitor (0402) Murata GRM155R60J474K |
+| J2, J3, J8 | 3 | 1 x 2 headers, 2-pin headers, 0.1in centers-cut to fit Sullins PEC36SAAN |
+| J4 | 1 | Connector, DB25 M PCB connector HD-20 series amp 5747238-4 |
+| L2 | 1 | 18nH ±2% inductor (0402) Murata LQW15AN18NG00 |
+| L3, L4 | 0 | Not installed, inductors |
+| R1, R2, R4-R8, R43, R45-R48, R50, R51, R52, R54 | 16 | 100 Ω ±5% resistors (0402) |
+| R14, R25, R36, R37 | 4 | 0 Ω resistors (0402) |
+| R15 | 1 | 20k Ω potentiometer Bourns 3296W-1-203LF |
+| R16 | 0 | Not installed |
+| R20 | 1 | 4.02k Ω ±5% resistor (0402) |
+| R21 | 1 | 4.7k Ω ±5% resistor (0402) |
+| R22 | 1 | 21k Ω ±5% resistor (0402) |
 
 ## MAX2163 Evaluation Kit
 
-| DESIGNATION                                          |   QTY | DESCRIPTION                                                               |
-|------------------------------------------------------|-------|---------------------------------------------------------------------------|
-| R23, R38-R41, R55, R57, R58                          |     8 | 10k Ω ±5% resistors (0402)                                                |
-| R29, R61                                             |     2 | 51 Ω ±5% resistors (0402)                                                 |
-| R30, R34, R35, R59, R60                              |     0 | Not installed, resistors                                                  |
-| CAL, MUX, REF, VHF1, VHF2                            |     0 | Not installed                                                             |
-| GND1, GND2, GND3, GND4, J1, J16                      |     6 | Test points, PC mini-black Keystone 5001                                  |
-| GC1, GC2, J13, J15, J17, PWRDET, REFOUT, TEST, VTUNE |     9 | Test points, PC mini-red Keystone                                         |
-| IFOUT, UHFIN                                         |     2 | Connectors, SMA end launch jack receptacles, 0.062in Johnson 142-0701-801 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R23, R38-R41, R55, R57, R58 | 8 | 10k Ω ±5% resistors (0402) |
+| R29, R61 | 2 | 51 Ω ±5% resistors (0402) |
+| R30, R34, R35, R59, R60 | 0 | Not installed, resistors |
+| CAL, MUX, REF, VHF1, VHF2 | 0 | Not installed |
+| GND1, GND2, GND3, GND4, J1, J16 | 6 | Test points, PC mini-black Keystone 5001 |
+| GC1, GC2, J13, J15, J17, PWRDET, REFOUT, TEST, VTUNE | 9 | Test points, PC mini-red Keystone |
+| IFOUT, UHFIN | 2 | Connectors, SMA end launch jack receptacles, 0.062in Johnson 142-0701-801 |
 
 ## Component List (continued)
 
 *EP = Exposed pad.
 
-| DESIGNATION                                                                    |   QTY | DESCRIPTION                                                              |
-|--------------------------------------------------------------------------------|-------|--------------------------------------------------------------------------|
-| SCLCLK, SDADIN, VCCBB, VCCBIAS, VCCCP, VCCDIG, VCCLNA, VCCRF1, VCCVCO, VCCXTAL |     0 | Not installed                                                            |
-| SHDNB, STBY                                                                    |     2 | 1 x 3 headers, 3-pin headers, 0.1in centers-cut to fit Sullins PEC36SAAN |
-| U1                                                                             |     1 | MAX2163ETI+ (28 TQFN-EP*)                                                |
-| U2, U5                                                                         |     2 | SN74LV07AD hex buffers/driversOC Texas Instruments SN74LV07AD            |
-| U3                                                                             |     1 | Buffer Maxim MAX4217EUA+                                                 |
-| U4                                                                             |     0 | Not installed                                                            |
-| Y1                                                                             |     1 | 36MHz crystal River Electec 06F36.000M8R60SJF1B                          |
-| -                                                                              |     1 | PCB: MAX2163 EVALUATION KIT+                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| SCLCLK, SDADIN, VCCBB, VCCBIAS, VCCCP, VCCDIG, VCCLNA, VCCRF1, VCCVCO, VCCXTAL | 0 | Not installed |
+| SHDNB, STBY | 2 | 1 x 3 headers, 3-pin headers, 0.1in centers-cut to fit Sullins PEC36SAAN |
+| U1 | 1 | MAX2163ETI+ (28 TQFN-EP*) |
+| U2, U5 | 2 | SN74LV07AD hex buffers/driversOC Texas Instruments SN74LV07AD |
+| U3 | 1 | Buffer Maxim MAX4217EUA+ |
+| U4 | 0 | Not installed |
+| Y1 | 1 | 36MHz crystal River Electec 06F36.000M8R60SJF1B |
+| - | 1 | PCB: MAX2163 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corporation                        | 803-946-0690 | www.avxcorp.com             |
-| Johnson Components                     | 507-833-8822 | www.johnsoncomponents.com   |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 803-946-0690 | www.avxcorp.com |
+| Johnson Components | 507-833-8822 | www.johnsoncomponents.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| River Eletec Corp.                     | 408-236-7410 | www.river-ele.co.jp         |
-| Texas Instruments Inc.                 | 972-644-5580 | www.ti.com                  |
+| River Eletec Corp. | 408-236-7410 | www.river-ele.co.jp |
+| Texas Instruments Inc. | 972-644-5580 | www.ti.com |
 
 Note: Indicate that you are using the MAX2163 when contacting these component suppliers.
 

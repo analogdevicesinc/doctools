@@ -7,13 +7,13 @@ The MAX5915 IC controls the two separate external Nchannel MOSFETs for the +5V a
 
 The EV kit can also be configured to demonstrate a dual hot-swap design without using the PCI 3.3V/64-bit and 5V/64-bit PCI connectors.
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                             |
-|---------------------|-------|-------------------------------------------------------------------------|
-| C1, C3, C5, C7, C9  |     5 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104KA01  |
-| C2, C4, C6, C8, C10 |     5 | 4.7µF ±20%, 16V X5R ceramic capacitors (1206) Taiyo Yuden EMK316BJ475ML |
-| C11-C16             |     6 | 47µF ±20%, 16V tantalum capacitors (C case) AVX TPSC476M016R0350        |
-| C17-C20             |     4 | 470µF ±10%, 6.3V tantalum capacitors (X case) Kemet T510X477K006AS      |
-| J1, J2              |     2 | 6-pin headers                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C5, C7, C9 | 5 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104KA01 |
+| C2, C4, C6, C8, C10 | 5 | 4.7µF ±20%, 16V X5R ceramic capacitors (1206) Taiyo Yuden EMK316BJ475ML |
+| C11-C16 | 6 | 47µF ±20%, 16V tantalum capacitors (C case) AVX TPSC476M016R0350 |
+| C17-C20 | 4 | 470µF ±10%, 6.3V tantalum capacitors (X case) Kemet T510X477K006AS |
+| J1, J2 | 2 | 6-pin headers |
 
 <!-- image -->
 
@@ -38,20 +38,20 @@ The EV kit can also be configured to demonstrate a dual hot-swap design without 
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX5915EVKIT | 0°C to +70°C | 28 TSSOP     |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX5915EVKIT | 0°C to +70°C | 28 TSSOP |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                    |
-|---------------|-------|--------------------------------------------------------------------------------|
-| J3            |     1 | PCI 5V/64-bit connector Amp 145166-4                                           |
-| J4            |     1 | PCI 3.3V/64-bit connector Amp 145165-4                                         |
-| J5-J8         |     4 | Uninsulated banana jacks                                                       |
-| JU1-JU10      |    10 | 2-pin headers                                                                  |
-| N1-N4         |     4 | 30V, 13A N-channel MOSFETs (8-pin SO) Fairchild FDS6670A                       |
-| R1-R4         |     4 | 0.005 Ω ±1%, 0.25W sense resistors (1206) Dale-Vishay WSL1206 0.005 Ω ± 1% B43 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J3 | 1 | PCI 5V/64-bit connector Amp 145166-4 |
+| J4 | 1 | PCI 3.3V/64-bit connector Amp 145165-4 |
+| J5-J8 | 4 | Uninsulated banana jacks |
+| JU1-JU10 | 10 | 2-pin headers |
+| N1-N4 | 4 | 30V, 13A N-channel MOSFETs (8-pin SO) Fairchild FDS6670A |
+| R1-R4 | 4 | 0.005 Ω ±1%, 0.25W sense resistors (1206) Dale-Vishay WSL1206 0.005 Ω ± 1% B43 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -65,30 +65,30 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| AVX         | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Dale/Vishay | 402-564-3131 | 402-563-6296 | www.vishay.com        |
-| Fairchild   | 888-522-5372 | -            | www.fairchildsemi.com |
-| Kemet       | 864-963-6300 | 864-963-6322 | www.kemet.com         |
-| Murata      | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Dale/Vishay | 402-564-3131 | 402-563-6296 | www.vishay.com |
+| Fairchild | 888-522-5372 | - | www.fairchildsemi.com |
+| Kemet | 864-963-6300 | 864-963-6322 | www.kemet.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
 
 Note: Please indicate that you are using the MAX5915 when contacting these component suppliers.
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                |
-|---------------|-------|----------------------------|
-| R5-R11        |     7 | 10k Ω ±5% resistors (0805) |
-| SW1-SW4       |     4 | SPST DIP switches          |
-| SW5           |     1 | SPDT slide switch          |
-| SW6           |     1 | DPDT toggle switch         |
-| U1            |     1 | MAX5915EUI (28-pin TSSOP)  |
-| None          |    10 | Shunts (JU1-JU10)          |
-| None          |     1 | MAX5915 data sheet         |
-| None          |     1 | MAX5915 EV kit data sheet  |
-| None          |     6 | Rubber bumpers             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R5-R11 | 7 | 10k Ω ±5% resistors (0805) |
+| SW1-SW4 | 4 | SPST DIP switches |
+| SW5 | 1 | SPDT slide switch |
+| SW6 | 1 | DPDT toggle switch |
+| U1 | 1 | MAX5915EUI (28-pin TSSOP) |
+| None | 10 | Shunts (JU1-JU10) |
+| None | 1 | MAX5915 data sheet |
+| None | 1 | MAX5915 EV kit data sheet |
+| None | 6 | Rubber bumpers |
 
 ## Quick Start
 
@@ -146,12 +146,12 @@ If an overcurrent or undervoltage fault persists on either channel, the MAX5915 
 
 ## Table 1. Channel A Switch Functions
 
-| SWITCH   | SWITCH STATE   | MAX5915 PIN CONNECTION   | MAX5915 OPERATION                         |
-|----------|----------------|--------------------------|-------------------------------------------|
-| SW1      | ON (closed)    | ON_A pin pulled high     | Enable channel A main outputs             |
-| SW1      | OFF (open)     | ON_A pin pulled low      | Disable channel A main outputs            |
-| SW2      | ON (closed)    | AUX_ONA pin pulled high  | Enable channel A +3.3V auxiliary outputs  |
-| SW2      | OFF (open)     | AUX_ONA pin pulled low   | Disable channel A +3.3V auxiliary outputs |
+| SWITCH | SWITCH STATE | MAX5915 PIN CONNECTION | MAX5915 OPERATION |
+| - | - | - | - |
+| SW1 | ON (closed) | ON_A pin pulled high | Enable channel A main outputs |
+| SW1 | OFF (open) | ON_A pin pulled low | Disable channel A main outputs |
+| SW2 | ON (closed) | AUX_ONA pin pulled high | Enable channel A +3.3V auxiliary outputs |
+| SW2 | OFF (open) | AUX_ONA pin pulled low | Disable channel A +3.3V auxiliary outputs |
 
 <!-- image -->
 
@@ -191,21 +191,21 @@ The MAX5915 EV kit features several jumpers to select what supplies the 'capacit
 
 Table 2. Channel B Switch Functions
 
-| SWITCH   | SWITCH STATE   | MAX5915 PIN CONNECTION   | MAX5915 OPERATION                         |
-|----------|----------------|--------------------------|-------------------------------------------|
-| SW3      | ON (closed)    | ON_B pin pulled high     | Enable channel B main outputs             |
-| SW3      | OFF (open)     | ON_B pin pulled low      | Disable channel B main outputs            |
-| SW4      | ON (closed)    | AUX_ONB pin pulled high  | Enable channel B +3.3V auxiliary outputs  |
-| SW4      | OFF (open)     | AUX_ONB pin pulled low   | Disable channel B +3.3V auxiliary outputs |
+| SWITCH | SWITCH STATE | MAX5915 PIN CONNECTION | MAX5915 OPERATION |
+| - | - | - | - |
+| SW3 | ON (closed) | ON_B pin pulled high | Enable channel B main outputs |
+| SW3 | OFF (open) | ON_B pin pulled low | Disable channel B main outputs |
+| SW4 | ON (closed) | AUX_ONB pin pulled high | Enable channel B +3.3V auxiliary outputs |
+| SW4 | OFF (open) | AUX_ONB pin pulled low | Disable channel B +3.3V auxiliary outputs |
 
 Table 3. +3.3V Switch Functions
 
-| SWITCH   | SWITCH STATE   | MAX5915 PIN CONNECTION            | MAX5915 OPERATION                           |
-|----------|----------------|-----------------------------------|---------------------------------------------|
-| SW5      | ON (closed)    | +3.3VAUXIN                        | Supply +3.3V to channel A/B auxiliary input |
-| SW5      | OFF (open)     | +3.3VAUXIN                        | 0V at channel A/B auxiliary inputs          |
-| SW6      | ON (closed)    | Supply +3.3V to MOSFETs N2 and N4 | Supply +3.3V to external MOSFETs            |
-| SW6      | OFF (open)     | Supply 0V to MOSFETs N2 and N4    | Disconnect supply to external MOSFETs       |
+| SWITCH | SWITCH STATE | MAX5915 PIN CONNECTION | MAX5915 OPERATION |
+| - | - | - | - |
+| SW5 | ON (closed) | +3.3VAUXIN | Supply +3.3V to channel A/B auxiliary input |
+| SW5 | OFF (open) | +3.3VAUXIN | 0V at channel A/B auxiliary inputs |
+| SW6 | ON (closed) | Supply +3.3V to MOSFETs N2 and N4 | Supply +3.3V to external MOSFETs |
+| SW6 | OFF (open) | Supply 0V to MOSFETs N2 and N4 | Disconnect supply to external MOSFETs |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -219,33 +219,33 @@ The MAX5915 EV kit features several jumpers to select what supplies the 'capacit
 
 Table 4. Channel A Jumpers JU1-JU5 Functions
 
-| JUMPER   | SHUNT LOCATION   | PIN CONNECTION                  | MAX5915 OPERATION                 |
-|----------|------------------|---------------------------------|-----------------------------------|
-| JU1      | Installed        | C11 connected to +3.3VAUXOA pin | C11 provides capacitance          |
-| JU1      | None             | +3.3VAUXOA pin floating         | +5V PCI card supplies capacitance |
-| JU2      | Installed        | C12 connected to +12VOA pin     | C12 provides capacitance          |
-| JU2      | None             | +12VOA pin floating             | +5V PCI card supplies capacitance |
-| JU3      | Installed        | C13 connected to -12VOA pin     | C13 provides capacitance          |
-| JU3      | None             | -12VOA pin floating             | +5V PCI card supplies capacitance |
-| JU4      | Installed        | C17 connected to +5V_A pad      | C17 provides capacitance          |
-| JU4      | None             | +5V_A pad floating              | +5V PCI card supplies capacitance |
-| JU5      | Installed        | C18 connected to +3.3V_A pad    | C18 provides capacitance          |
-| JU5      | None             | +3.3_A pad floating             | +5V PCI card supplies capacitance |
+| JUMPER | SHUNT LOCATION | PIN CONNECTION | MAX5915 OPERATION |
+| - | - | - | - |
+| JU1 | Installed | C11 connected to +3.3VAUXOA pin | C11 provides capacitance |
+| JU1 | None | +3.3VAUXOA pin floating | +5V PCI card supplies capacitance |
+| JU2 | Installed | C12 connected to +12VOA pin | C12 provides capacitance |
+| JU2 | None | +12VOA pin floating | +5V PCI card supplies capacitance |
+| JU3 | Installed | C13 connected to -12VOA pin | C13 provides capacitance |
+| JU3 | None | -12VOA pin floating | +5V PCI card supplies capacitance |
+| JU4 | Installed | C17 connected to +5V_A pad | C17 provides capacitance |
+| JU4 | None | +5V_A pad floating | +5V PCI card supplies capacitance |
+| JU5 | Installed | C18 connected to +3.3V_A pad | C18 provides capacitance |
+| JU5 | None | +3.3_A pad floating | +5V PCI card supplies capacitance |
 
 Table 5. Channel B Jumpers JU6-JU10 Functions
 
-| JUMPER   | SHUNT LOCATION   | PIN CONNECTION                  | MAX5915 OPERATION                   |
-|----------|------------------|---------------------------------|-------------------------------------|
-| JU6      | Installed        | C14 connected to +3.3VAUXOB pin | C14 provides capacitance            |
-| JU6      | None             | +3.3VAUXOB pin floating         | +3.3V PCI card supplies capacitance |
-| JU7      | Installed        | C15 connected to +12VOB pin     | C15 provides capacitance            |
-| JU7      | None             | +12VOB pin floating             | +3.3V PCI card supplies capacitance |
-| JU8      | Installed        | C16 connected to -12VOB pin     | C16 provides capacitance            |
-| JU8      | None             | -12VOB pin floating             | +3.3V PCI card supplies capacitance |
-| JU9      | Installed        | C19 connected to +5V_B pad      | C19 provides capacitance            |
-| JU9      | None             | +5V_B pad floating              | +3.3V PCI card supplies capacitance |
-| JU10     | Installed        | C20 connected to +3.3V_B pad    | C20 provides card capacitance       |
-| JU10     | None             | +3.3_B pad floating             | +3.3V PCI card supplies capacitance |
+| JUMPER | SHUNT LOCATION | PIN CONNECTION | MAX5915 OPERATION |
+| - | - | - | - |
+| JU6 | Installed | C14 connected to +3.3VAUXOB pin | C14 provides capacitance |
+| JU6 | None | +3.3VAUXOB pin floating | +3.3V PCI card supplies capacitance |
+| JU7 | Installed | C15 connected to +12VOB pin | C15 provides capacitance |
+| JU7 | None | +12VOB pin floating | +3.3V PCI card supplies capacitance |
+| JU8 | Installed | C16 connected to -12VOB pin | C16 provides capacitance |
+| JU8 | None | -12VOB pin floating | +3.3V PCI card supplies capacitance |
+| JU9 | Installed | C19 connected to +5V_B pad | C19 provides capacitance |
+| JU9 | None | +5V_B pad floating | +3.3V PCI card supplies capacitance |
+| JU10 | Installed | C20 connected to +3.3V_B pad | C20 provides card capacitance |
+| JU10 | None | +3.3_B pad floating | +3.3V PCI card supplies capacitance |
 
 ## Control Modes
 

@@ -37,8 +37,8 @@ Evaluates: MAX31760
 
 ## MAX31760 EV Kit Files
 
-| FILE                   | DESCRIPTION         |
-|------------------------|---------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX31760EVKitSetup.EXE | Application Program |
 
 Note:
@@ -153,32 +153,32 @@ Remove all  power  to  the  PCB  by  disconnecting  the  USB and  VFAN  power.  
 
 Table 1. Slave Address Selection
 
-| J8 (A2)   | J7 (A1)   | J6 (A0)   | SLAVE ADDRESS (HEX)   |
-|-----------|-----------|-----------|-----------------------|
-| GND       | GND       | GND       | A0h*                  |
-| GND       | GND       | VDUT      | A2h                   |
-| GND       | VDUT      | GND       | A4h                   |
-| GND       | VDUT      | VDUT      | A6h                   |
-| VDUT      | GND       | GND       | A8h                   |
-| VDUT      | GND       | VDUT      | AAh                   |
-| VDUT      | VDUT      | GND       | ACh                   |
-| VDUT      | VDUT      | VDUT      | AEh                   |
+| J8 (A2) | J7 (A1) | J6 (A0) | SLAVE ADDRESS (HEX) |
+| - | - | - | - |
+| GND | GND | GND | A0h* |
+| GND | GND | VDUT | A2h |
+| GND | VDUT | GND | A4h |
+| GND | VDUT | VDUT | A6h |
+| VDUT | GND | GND | A8h |
+| VDUT | GND | VDUT | AAh |
+| VDUT | VDUT | GND | ACh |
+| VDUT | VDUT | VDUT | AEh |
 
 *Default slave address.
 
 ## Table 2. Description of Jumpers (J6-J11)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                |
-|----------|------------------|----------------------------------------------------------------------------|
-| J6       | 1-2              | Connects address pin A0 to VDUT.                                           |
-| J6       | 2-3*             | Connects address pin A0 to GND.                                            |
-| J7       | 1-2              | Connects address pin A1 to VDUT.                                           |
-| J7       | 2-3*             | Connects address pin A1 to GND.                                            |
-| J8       | 1-2              | Connects address pin A2 to VDUT.                                           |
-| J8       | 2-3*             | Connects address pin A2 to GND.                                            |
-| J9       | 1-2*             | Connects the device's VDUT to the on-board 3.3V supply.                    |
-| J10      | 1-2*             | Connects the device's PWM pin to the NMOS (N1) for 3-wire and 2-wire fans. |
-| J11      | 1-2*             | Connects the device's DXP pin to the on-board remote diode (Q1).           |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J6 | 1-2 | Connects address pin A0 to VDUT. |
+| J6 | 2-3* | Connects address pin A0 to GND. |
+| J7 | 1-2 | Connects address pin A1 to VDUT. |
+| J7 | 2-3* | Connects address pin A1 to GND. |
+| J8 | 1-2 | Connects address pin A2 to VDUT. |
+| J8 | 2-3* | Connects address pin A2 to GND. |
+| J9 | 1-2* | Connects the device's VDUT to the on-board 3.3V supply. |
+| J10 | 1-2* | Connects the device's PWM pin to the NMOS (N1) for 3-wire and 2-wire fans. |
+| J11 | 1-2* | Connects the device's DXP pin to the on-board remote diode (Q1). |
 
 *Default position.
 
@@ -206,27 +206,27 @@ The EV kit should work on the first try directly out of the box. In the rare occ
 
 ## Table 3. Description of LEDs (D1-D5)
 
-| LED   | COLOR   | DESCRIPTION                                                                                                            |
-|-------|---------|------------------------------------------------------------------------------------------------------------------------|
-| D1    | Red     | Fault:AUSB power fault occurred due to an undervoltage limit, a current limit, or a thermal limit.                     |
-| D2    | Red     | Communication: After the software has initialized the hardware, the LED flashes red when an I 2 C command is received. |
-| D2    | Green   | Initialized: Hardware has been initialized by the software.                                                            |
-| D3    | Red     | Alert : The Alert pin is asserted low due to a local or remote high-temperature threshold being exceeded.              |
-| D4    | Red     | FF/FS : The FF/FS pin is asserted low due to a fan failure or to the full-speed fan drive input being pulled low.      |
-| D5    | Red     | SHDN : The SHDN pin is asserted low due to the local or remote OT threshold being exceeded.                            |
+| LED | COLOR | DESCRIPTION |
+| - | - | - |
+| D1 | Red | Fault:AUSB power fault occurred due to an undervoltage limit, a current limit, or a thermal limit. |
+| D2 | Red | Communication: After the software has initialized the hardware, the LED flashes red when an I 2 C command is received. |
+| D2 | Green | Initialized: Hardware has been initialized by the software. |
+| D3 | Red | Alert : The Alert pin is asserted low due to a local or remote high-temperature threshold being exceeded. |
+| D4 | Red | FF/FS : The FF/FS pin is asserted low due to a fan failure or to the full-speed fan drive input being pulled low. |
+| D5 | Red | SHDN : The SHDN pin is asserted low due to the local or remote OT threshold being exceeded. |
 
 ## Table 4. Troubleshooting
 
-| SYMPTOM                         | CHECK                                                     | SOLUTION                                                                                                                                                                                                                                                                          |
-|---------------------------------|-----------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| GUI says hardware not found     | Is the fault LED (D1) on?                                 | If yes, the current-limit switch is in a fault state. Inspect for electrical shorts on the PCB and make sure the PCB is not sitting on a conductive surface.                                                                                                                      |
-| GUI says hardware not found     | Does the COM LED (D2) turn green when the GUI is running? | If not, exit the GUI and try running it again. If the COM LED still does not turn green, then exit the GUI and try connecting the USB cable to a different USB port on the PC and wait for a Windows message that indicates that the hardware is ready to use. Run the GUI again. |
-| GUI says hardware not found     | Are any LEDs on?                                          | If not, the PCB may not be getting power from USB. Try a different USB cable or a different USB port.                                                                                                                                                                             |
-| All reads are failing           | J9                                                        | Make sure jumper J9 is installed for the device to be powered.                                                                                                                                                                                                                    |
-| All reads are failing           | J6-J8                                                     | Make sure the slave address selected with jumpers J6-J8 matches the GUI slave address on the User EEPROM and I2C Commands tab. See Table 1.                                                                                                                                       |
-| Remote diode fault is always on | J11                                                       | Make sure jumper J11 is installed for the on-board remote diode to be connected.                                                                                                                                                                                                  |
-| Fan is not working properly     | J10                                                       | For 3-wire and 2-wire fans, make sure jumper J10 is installed.                                                                                                                                                                                                                    |
-| Fan is not working properly     | Fan header                                                | Make sure the pins on the fan header are connected properly to the fan.                                                                                                                                                                                                           |
+| SYMPTOM | CHECK | SOLUTION |
+| - | - | - |
+| GUI says hardware not found | Is the fault LED (D1) on? | If yes, the current-limit switch is in a fault state. Inspect for electrical shorts on the PCB and make sure the PCB is not sitting on a conductive surface. |
+| GUI says hardware not found | Does the COM LED (D2) turn green when the GUI is running? | If not, exit the GUI and try running it again. If the COM LED still does not turn green, then exit the GUI and try connecting the USB cable to a different USB port on the PC and wait for a Windows message that indicates that the hardware is ready to use. Run the GUI again. |
+| GUI says hardware not found | Are any LEDs on? | If not, the PCB may not be getting power from USB. Try a different USB cable or a different USB port. |
+| All reads are failing | J9 | Make sure jumper J9 is installed for the device to be powered. |
+| All reads are failing | J6-J8 | Make sure the slave address selected with jumpers J6-J8 matches the GUI slave address on the User EEPROM and I2C Commands tab. See Table 1. |
+| Remote diode fault is always on | J11 | Make sure jumper J11 is installed for the on-board remote diode to be connected. |
+| Fan is not working properly | J10 | For 3-wire and 2-wire fans, make sure jumper J10 is installed. |
+| Fan is not working properly | Fan header | Make sure the pins on the fan header are connected properly to the fan. |
 
 │
 
@@ -236,57 +236,57 @@ Evaluates: MAX31760
 
 ## Component List
 
-| DESIGNATION         |   QTY | DESCRIPTION                                 |
-|---------------------|-------|---------------------------------------------|
-| B1                  |     1 | Red banana jack (VFAN)                      |
-| B2                  |     1 | Black banana jack (GND)                     |
-| C1, C17             |     2 | 1.0μF, X7R ceramic capacitors (0805)        |
-| C2, C13, C15        |     3 | 0.01μF, X7R ceramic capacitors (0805)       |
-| C3                  |     1 | 2200pF, X7R ceramic capacitor (0805)        |
-| C4                  |     1 | 10μF, X7R ceramic capacitor (0805)          |
-| C5-C7, C9, C11, C18 |     6 | 0.1μF, X7R ceramic capacitors (0805)        |
-| C10, C12            |     2 | 4.7μF, X7R ceramic capacitors (0805)        |
-| C16                 |     1 | 220nF, X7R ceramic capacitor (0805)         |
-| D1, D3-D5           |     4 | Red LEDs (1206)                             |
-| D2                  |     1 | Red/green dual LED                          |
-| D6-D8               |     0 | Do not populate, zener diodes               |
-| F1, F2              |     2 | 4-pin headers, 2.54mm pitch                 |
-| J1                  |     1 | 5-pin female Mini-USB connector             |
-| J2, J4, J6-J8       |     5 | 3-pin headers, 2.54mm pitch                 |
-| J3, J5, J9-J11      |     5 | 2-pin headers, 2.54mm pitch                 |
-| J12                 |     0 | Do not populate, header                     |
-| N1                  |     1 | N-channel MOSFET (SOT23) Fairchild NDS351AN |
-| Q1                  |     1 | Bipolar BJT PNP (SOT23) Fairchild MMBT3906  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| B1 | 1 | Red banana jack (VFAN) |
+| B2 | 1 | Black banana jack (GND) |
+| C1, C17 | 2 | 1.0μF, X7R ceramic capacitors (0805) |
+| C2, C13, C15 | 3 | 0.01μF, X7R ceramic capacitors (0805) |
+| C3 | 1 | 2200pF, X7R ceramic capacitor (0805) |
+| C4 | 1 | 10μF, X7R ceramic capacitor (0805) |
+| C5-C7, C9, C11, C18 | 6 | 0.1μF, X7R ceramic capacitors (0805) |
+| C10, C12 | 2 | 4.7μF, X7R ceramic capacitors (0805) |
+| C16 | 1 | 220nF, X7R ceramic capacitor (0805) |
+| D1, D3-D5 | 4 | Red LEDs (1206) |
+| D2 | 1 | Red/green dual LED |
+| D6-D8 | 0 | Do not populate, zener diodes |
+| F1, F2 | 2 | 4-pin headers, 2.54mm pitch |
+| J1 | 1 | 5-pin female Mini-USB connector |
+| J2, J4, J6-J8 | 5 | 3-pin headers, 2.54mm pitch |
+| J3, J5, J9-J11 | 5 | 2-pin headers, 2.54mm pitch |
+| J12 | 0 | Do not populate, header |
+| N1 | 1 | N-channel MOSFET (SOT23) Fairchild NDS351AN |
+| Q1 | 1 | Bipolar BJT PNP (SOT23) Fairchild MMBT3906 |
 
 ## Component Supplier
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Fairchild Semiconductor | 408-822-2000 | www.fairchildsemi.com |
 
 │
 
 Evaluates: MAX31760
 
-| DESIGNATION                       |   QTY | DESCRIPTION                                                 |
-|-----------------------------------|-------|-------------------------------------------------------------|
-| R1, R2, R4, R6, R8, R12, R20, R23 |     8 | 4.7kΩ ±1% resistors (0805)                                  |
-| R3, R5, R7, R19, R21, R22         |     6 | 330Ω ±1% resistors (0805)                                   |
-| R9, R15, R24                      |     0 | Do not populate, resistors (0805)                           |
-| R10, R14                          |     2 | 10Ω ±1% resistors (0805)                                    |
-| R11, R13                          |     2 | 1kΩ ±1% resistors (0805)                                    |
-| R16-R18, R25, R26, R27            |     6 | 0Ω ±1% resistors (0805)                                     |
-| TP1-TP5, TP9-TP11, TP13,TP14      |    10 | White test points                                           |
-| TP6, TP8, TP12                    |     3 | Red test points                                             |
-| TP15-TP20                         |     6 | Black test points                                           |
-| U1                                |     1 | Precision fan-speed controller (16 QSOP) Maxim MAX31760AEE+ |
-| U2                                |     1 | Microcontroller (28 SO) Microchip PIC18LF2550-I/SO          |
-| U3                                |     1 | 150mA, 3.3V linear regulator (5 SOT23) Maxim MAX8868EUK33+  |
-| U4                                |     1 | 100mA current-limit switch (5 SC70) Maxim MAX4787EXK+       |
-| X1                                |     1 | 48MHz, 3.3V oscillator (SMD)                                |
-| -                                 |     6 | Jumper/shunt                                                |
-| -                                 |     1 | Mini-USB cable                                              |
-| -                                 |     1 | PCB: MAX31760 EV Kit                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R2, R4, R6, R8, R12, R20, R23 | 8 | 4.7kΩ ±1% resistors (0805) |
+| R3, R5, R7, R19, R21, R22 | 6 | 330Ω ±1% resistors (0805) |
+| R9, R15, R24 | 0 | Do not populate, resistors (0805) |
+| R10, R14 | 2 | 10Ω ±1% resistors (0805) |
+| R11, R13 | 2 | 1kΩ ±1% resistors (0805) |
+| R16-R18, R25, R26, R27 | 6 | 0Ω ±1% resistors (0805) |
+| TP1-TP5, TP9-TP11, TP13,TP14 | 10 | White test points |
+| TP6, TP8, TP12 | 3 | Red test points |
+| TP15-TP20 | 6 | Black test points |
+| U1 | 1 | Precision fan-speed controller (16 QSOP) Maxim MAX31760AEE+ |
+| U2 | 1 | Microcontroller (28 SO) Microchip PIC18LF2550-I/SO |
+| U3 | 1 | 150mA, 3.3V linear regulator (5 SOT23) Maxim MAX8868EUK33+ |
+| U4 | 1 | 100mA current-limit switch (5 SC70) Maxim MAX4787EXK+ |
+| X1 | 1 | 48MHz, 3.3V oscillator (SMD) |
+| - | 6 | Jumper/shunt |
+| - | 1 | Mini-USB cable |
+| - | 1 | PCB: MAX31760 EV Kit |
 
 Evaluates: MAX31760
 
@@ -322,8 +322,8 @@ Figure 7. MAX31760 EV Kit PCB Layout-Bottom
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX31760EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -336,9 +336,9 @@ Evaluates: MAX31760
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/14            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/14 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

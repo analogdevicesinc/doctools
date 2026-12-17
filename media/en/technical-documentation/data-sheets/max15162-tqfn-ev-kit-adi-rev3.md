@@ -104,32 +104,32 @@ IOUT (A) = V IMON (V) x C IRATIO /R IMON (Ω)
 
 ## Table 1. Operating Mode Setting
 
-| CONFIG RESISTOR   | SHUNT POSITION   | FUNCTION                           |
-|-------------------|------------------|------------------------------------|
-| R11               | 0 Ω              | Parallel mode: tie EN1 and EN2     |
-| R11               | Open             | Independent mode                   |
-| R20               | 0 Ω              | Parallel mode: tie IMON1 and IMON2 |
-| R20               | Open             | Independent mode                   |
-| R33               | 0 Ω              | Parallel mode: tie OUT1 and OUT2   |
-| R33               | Open             | Independent mode                   |
+| CONFIG RESISTOR | SHUNT POSITION | FUNCTION |
+| - | - | - |
+| R11 | 0 Ω | Parallel mode: tie EN1 and EN2 |
+| R11 | Open | Independent mode |
+| R20 | 0 Ω | Parallel mode: tie IMON1 and IMON2 |
+| R20 | Open | Independent mode |
+| R33 | 0 Ω | Parallel mode: tie OUT1 and OUT2 |
+| R33 | Open | Independent mode |
 
 ## Table 2. Overcurrent Limit Resistor Selection in Independent Mode
 
-| CONFIG RESISTOR   |   RESISTOR VALUE (k Ω) |   OVERCURRENT LIMIT/ CHANNEL (A) |   FAST OCP LIMIT/ CHANNEL (A) |
-|-------------------|------------------------|----------------------------------|-------------------------------|
-| R19, R23          |                   9.09 |                             0.5  |                          0.66 |
-| R19, R23          |                   6.04 |                             0.75 |                          0.99 |
-| R19, R23          |                   4.53 |                             0.99 |                          1.32 |
-| R19, R23          |                   3.01 |                             1.5  |                          1.99 |
+| CONFIG RESISTOR | RESISTOR VALUE (k Ω) | OVERCURRENT LIMIT/ CHANNEL (A) | FAST OCP LIMIT/ CHANNEL (A) |
+| - | - | - | - |
+| R19, R23 | 9.09 | 0.5 | 0.66 |
+| R19, R23 | 6.04 | 0.75 | 0.99 |
+| R19, R23 | 4.53 | 0.99 | 1.32 |
+| R19, R23 | 3.01 | 1.5 | 1.99 |
 
 ## Table 3. Overcurrent Limit Resistor Selection in Parallel Mode
 
-| CONFIG RESISTOR   |   RESISTOR VALUE (k Ω) |   OVERCURRENT LIMIT/ CHANNEL (A) |   FAST OCP LIMIT/ CHANNEL (A) |
-|-------------------|------------------------|----------------------------------|-------------------------------|
-| R19, R23          |                   4.53 |                             0.5  |                          0.66 |
-| R19, R23          |                   3.01 |                             0.75 |                          1    |
-| R19, R23          |                   2.26 |                             0.99 |                          1.33 |
-| R19, R23          |                   1.5  |                             1.5  |                          2    |
+| CONFIG RESISTOR | RESISTOR VALUE (k Ω) | OVERCURRENT LIMIT/ CHANNEL (A) | FAST OCP LIMIT/ CHANNEL (A) |
+| - | - | - | - |
+| R19, R23 | 4.53 | 0.5 | 0.66 |
+| R19, R23 | 3.01 | 0.75 | 1 |
+| R19, R23 | 2.26 | 0.99 | 1.33 |
+| R19, R23 | 1.5 | 1.5 | 2 |
 
 │
 
@@ -145,12 +145,12 @@ The EV kit configures the overcurrent protection response delay time by connecti
 
 ## Table 4. DLY Pin-Strap Configuration
 
-|   R14 (k Ω) | DELAY TIME   | AUTORETRY TIME   |
-|-------------|--------------|------------------|
-|           0 | 12µs         | 0.6ms            |
-|          27 | 100µs        | 6ms              |
-|          47 | 1ms          | 60ms             |
-|          68 | 10ms         | 600ms            |
+| R14 (k Ω) | DELAY TIME | AUTORETRY TIME |
+| - | - | - |
+| 0 | 12µs | 0.6ms |
+| 27 | 100µs | 6ms |
+| 47 | 1ms | 60ms |
+| 68 | 10ms | 600ms |
 
 │
 
@@ -171,31 +171,31 @@ The EV kit indicates fault status through the ALRTB pin in each channel. ALRTB i
 
 ## Component Suppliers
 
-| SUPPLIER                 | WEBSITE                  |
-|--------------------------|--------------------------|
-| Analog Devices           | www.analog.com           |
-| CoilCraft                | www.coilcraft.com        |
-| Comchip                  | www.comchiptech.com      |
-| Diodes Incorporated      | www. diodes.com          |
-| Emerson Network Power    | www.vertivco.com         |
-| Fairchild Semiconductor  | www.onsemi.com           |
-| Kemet                    | www.ir.kemet.com         |
-| Keystone                 | www.keyelco.com          |
-| Lite-On Electronics      | www. us.liteon.com       |
-| Murata                   | www.murata .com          |
-| On Semiconductor         | www.onsemi.com           |
-| Panasonic                | www.panasonic.com        |
-| Pulse Electronics        | www.pulseelectronics.com |
-| Renesas Technology Group | www.renesas.com          |
-| Samsung Electronics      | www.samsung.com          |
-| Stackpole Electronics    | www.seielect.com         |
-| Sumida                   | www.sumida.com           |
-| Taiyo Yuden              | www.yuden.co.jp          |
-| TDK                      | www.us.tdk.com           |
-| TE Connectivity          | www.te.com               |
-| Texas Instruments        | www.ti.com               |
-| Vishay Dale              | www.vishay.com           |
-| Wurth Elektronik         | www.we-online.com        |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Analog Devices | www.analog.com |
+| CoilCraft | www.coilcraft.com |
+| Comchip | www.comchiptech.com |
+| Diodes Incorporated | www. diodes.com |
+| Emerson Network Power | www.vertivco.com |
+| Fairchild Semiconductor | www.onsemi.com |
+| Kemet | www.ir.kemet.com |
+| Keystone | www.keyelco.com |
+| Lite-On Electronics | www. us.liteon.com |
+| Murata | www.murata .com |
+| On Semiconductor | www.onsemi.com |
+| Panasonic | www.panasonic.com |
+| Pulse Electronics | www.pulseelectronics.com |
+| Renesas Technology Group | www.renesas.com |
+| Samsung Electronics | www.samsung.com |
+| Stackpole Electronics | www.seielect.com |
+| Sumida | www.sumida.com |
+| Taiyo Yuden | www.yuden.co.jp |
+| TDK | www.us.tdk.com |
+| TE Connectivity | www.te.com |
+| Texas Instruments | www.ti.com |
+| Vishay Dale | www.vishay.com |
+| Wurth Elektronik | www.we-online.com |
 
 Note:
 
@@ -203,9 +203,9 @@ Indicate that you are using the MAXxxxx when contacting these component supplier
 
 ## Ordering Information
 
-| PART             | TYPE                        |
-|------------------|-----------------------------|
-| MAX15162TAEVKIT# | MAX15162 TQFN (Autoretry)   |
+| PART | TYPE |
+| - | - |
+| MAX15162TAEVKIT# | MAX15162 TQFN (Autoretry) |
 | MAX15162TLEVKIT# | MAX15162 TQFN (Latched off) |
 
 Evaluates: MAX15162
@@ -214,21 +214,21 @@ Evaluates: MAX15162
 
 ## MAX15162ATG EV Kit Bill of Materials
 
-| PART                                 | QTY   | DESCRIPTION                                                                                         |
-|--------------------------------------|-------|-----------------------------------------------------------------------------------------------------|
-| C1                                   | 1     | 47ΜF ±20%, 100V;ALUMINUM ELECTROLYTIC CAPACITOR (CASE H13) PANASONIC EEE-FK2A470AQ                  |
-| C10-C17                              | 8     | 4.7ΜF ±10%, 100V X7S CERAMIC CAPACITOR (1210) TDK C3225X7S2A475K200AB                               |
-| C3                                   | 1     | 1ΜF ±10%, 100V X7R CERAMIC CAPACITOR (1206) MURATAGRM31CR72A - 105KA01                              |
-| GND, OUT1+, OUT1-, OUT2+, OUT2-, VIN | 6     | SOFT DRAWN BUS TYPE-S, 20AWG, WEICO WIRE, 9020 BUSS                                                 |
-| IMON1, IMON2                         | 2     | TEST POINT; PIN DIA = 0.1 INCH; TOTAL LENGTH = 0.3 INCH; BOARD HOLE = 0.04 INCH; RED; KEYSTONE 5000 |
-| J5, J8, J9                           | 3     | BREAKAWAY CONNECTOR, MALE, THROUGH HOLE, 3 PINS, SULLINS, PBC03SAAN                                 |
-| R14                                  | 1     | 68KΩ ±1% RESISTOR (0402) VISHAY CRCW040268K0FK                                                      |
-| R19, R23                             | 2     | 3.01KΩ ±1% RESISTOR (0402) VISHAY CRCW04023K01FK                                                    |
-| U1                                   | 1     | INTEGRATED DUAL-CHANNEL CIRCUIT BREAKER, TQFN-24, MAX15162/MAX15162AATG+                            |
-| PCB                                  | 1     | PCB:MAX15162ATG+/MAX15162AATG+ EVKITB#                                                              |
-| C4-C8                                | DNP   | 1ΜF ±10%, 100V X7R CERAMIC CAPACITOR (1206) MURATA GRM31CR72A105KA01                                |
-| R11, R20                             | DNP   | 0Ω ±0% RESISTOR (0402) VISHAY CRCW04020000Z0EDHP                                                    |
-| R33                                  | DNP   | 0Ω ±0% RESISTOR (2512) VISHAY CRCW25120000Z0EGHP                                                    |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 47ΜF ±20%, 100V;ALUMINUM ELECTROLYTIC CAPACITOR (CASE H13) PANASONIC EEE-FK2A470AQ |
+| C10-C17 | 8 | 4.7ΜF ±10%, 100V X7S CERAMIC CAPACITOR (1210) TDK C3225X7S2A475K200AB |
+| C3 | 1 | 1ΜF ±10%, 100V X7R CERAMIC CAPACITOR (1206) MURATAGRM31CR72A - 105KA01 |
+| GND, OUT1+, OUT1-, OUT2+, OUT2-, VIN | 6 | SOFT DRAWN BUS TYPE-S, 20AWG, WEICO WIRE, 9020 BUSS |
+| IMON1, IMON2 | 2 | TEST POINT; PIN DIA = 0.1 INCH; TOTAL LENGTH = 0.3 INCH; BOARD HOLE = 0.04 INCH; RED; KEYSTONE 5000 |
+| J5, J8, J9 | 3 | BREAKAWAY CONNECTOR, MALE, THROUGH HOLE, 3 PINS, SULLINS, PBC03SAAN |
+| R14 | 1 | 68KΩ ±1% RESISTOR (0402) VISHAY CRCW040268K0FK |
+| R19, R23 | 2 | 3.01KΩ ±1% RESISTOR (0402) VISHAY CRCW04023K01FK |
+| U1 | 1 | INTEGRATED DUAL-CHANNEL CIRCUIT BREAKER, TQFN-24, MAX15162/MAX15162AATG+ |
+| PCB | 1 | PCB:MAX15162ATG+/MAX15162AATG+ EVKITB# |
+| C4-C8 | DNP | 1ΜF ±10%, 100V X7R CERAMIC CAPACITOR (1206) MURATA GRM31CR72A105KA01 |
+| R11, R20 | DNP | 0Ω ±0% RESISTOR (0402) VISHAY CRCW04020000Z0EDHP |
+| R33 | DNP | 0Ω ±0% RESISTOR (2512) VISHAY CRCW25120000Z0EGHP |
 
 │
 
@@ -310,12 +310,12 @@ MAX15162ATG EV Kit PCB - Silkscreen Bottom Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                     | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------------|-----------------|
-|                 0 | 1/20            | Initial release                                 | -               |
-|                 1 | 10/20           | Change to Rev B EV kit                          | 2-13            |
-|                 2 | 10/21           | Changed title to indicate TQFN                  | All             |
-|                 3 | 11/22           | Updated resistors and jumpers to match hardware | 2-4, 6          |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/20 | Initial release | - |
+| 1 | 10/20 | Change to Rev B EV kit | 2-13 |
+| 2 | 10/21 | Changed title to indicate TQFN | All |
+| 3 | 11/22 | Updated resistors and jumpers to match hardware | 2-4, 6 |
 
 <!-- image -->
 

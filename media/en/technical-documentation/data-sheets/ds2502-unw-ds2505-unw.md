@@ -33,13 +33,13 @@ UniqueWare Add-Only Memories are only available preprogrammed with customer-spec
 
 ## PIN ASSIGNMENT
 
-|             | TO-92   | TSOC   | SOIC   |
-|-------------|---------|--------|--------|
-| Pin 1       | Ground  | Ground | NC     |
-| Pin 2       | Data    | Data   | NC     |
-| Pin 3       | NC      | NC     | Data   |
-| Pin 4       | -----   | NC     | Ground |
-| Pins 5 to 8 | -----   | NC     | NC     |
+|  | TO-92 | TSOC | SOIC |
+| - | - | - | - |
+| Pin 1 | Ground | Ground | NC |
+| Pin 2 | Data | Data | NC |
+| Pin 3 | NC | NC | Data |
+| Pin 4 | ----- | NC | Ground |
+| Pins 5 to 8 | ----- | NC | NC |
 
 <!-- image -->
 
@@ -99,9 +99,9 @@ UniqueWare devices are only available to existing customers. New data patterns a
 
 SAMPLE 1: ETHERNET NODE ADDRESS Figure 1a
 
-| (unused)     | CRC16 MSB LSB   | Company ID Value MSB LSB          | Extension ID Value MSB LSB   | Project ID MSB LSB   | Length     |
-|--------------|-----------------|-----------------------------------|------------------------------|----------------------|------------|
-| 19 bytes FFh | 2 bytes         | 3 bytes constant assigned by IEEE | 3 bytes serialization        | 4 bytes constant     | 1 byte 0Ah |
+| (unused) | CRC16 MSB LSB | Company ID Value MSB LSB | Extension ID Value MSB LSB | Project ID MSB LSB | Length |
+| - | - | - | - | - | - |
+| 19 bytes FFh | 2 bytes | 3 bytes constant assigned by IEEE | 3 bytes serialization | 4 bytes constant | 1 byte 0Ah |
 
 high address
 
@@ -109,9 +109,9 @@ high address
 
 low address
 
-| ADDRESS   | 0C   | 0B   | 0A   | 09   | 08   | 07   | 06   | 05   |   04 |   03 | 02   | 01   | 00   |
-|-----------|------|------|------|------|------|------|------|------|------|------|------|------|------|
-| DATA      | xx   | xx   | ch   | cm   | cl   | hh   | mm   | ll   |   00 |   00 | pp   | pp   | 0A   |
+| ADDRESS | 0C | 0B | 0A | 09 | 08 | 07 | 06 | 05 | 04 | 03 | 02 | 01 | 00 |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| DATA | xx | xx | ch | cm | cl | hh | mm | ll | 00 | 00 | pp | pp | 0A |
 
 xx xx = inverted CRC16, value depends on actual data
 
@@ -129,14 +129,14 @@ high address
 
 low address
 
-| (unused)     | CRC16   | Company ID Value LSB              | Extension ID Value MSB   | Project ID MSB LSB   | Length     |
-|--------------|---------|-----------------------------------|--------------------------|----------------------|------------|
-|              | MSB LSB | MSB                               | LSB                      |                      |            |
-| 17 bytes FFh | 2 bytes | 3 bytes constant assigned by IEEE | 5 bytes serialization    | 4 bytes constant     | 1 byte 0Ch |
+| (unused) | CRC16 | Company ID Value LSB | Extension ID Value MSB | Project ID MSB LSB | Length |
+| - | - | - | - | - | - |
+|  | MSB LSB | MSB | LSB |  |  |
+| 17 bytes FFh | 2 bytes | 3 bytes constant assigned by IEEE | 5 bytes serialization | 4 bytes constant | 1 byte 0Ch |
 
-| ADDRESS   | 0E   | 0D   | 0C   | 0B   | 0A   | 09   | 08   | 07   | 06   | 05   |   04 |   03 | 02   | 01   | 00   |
-|-----------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|
-| DATA      | xx   | xx   | ch   | cm   | cl   | hh   | hm   | mm   | ml   | ll   |   00 |   00 | pp   | pp   | 0C   |
+| ADDRESS | 0E | 0D | 0C | 0B | 0A | 09 | 08 | 07 | 06 | 05 | 04 | 03 | 02 | 01 | 00 |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| DATA | xx | xx | ch | cm | cl | hh | hm | mm | ml | ll | 00 | 00 | pp | pp | 0C |
 
 xx xx = inverted CRC16, value depends on actual data
 
@@ -150,12 +150,12 @@ FireWire TM is a trademark of Apple Computer, Inc.
 
 ## REVISION HISTORY
 
-| REVISION DATE   | DESCRIPTION                                                                   | PAGES CHANGED   |
-|-----------------|-------------------------------------------------------------------------------|-----------------|
-| 12/09           | Changed the Ordering Information to lead free.                                | 2               |
-| 12/09           | Removed the DS2506U.                                                          | 1, 2            |
-| 12/09           | Removed instructions on how to set up a UniqueWare project (no new projects). | 2               |
-| 12/09           | Added MOQ, tape and reel size, and shipment quantity information.             | 2               |
-| 12/09           | Emphasized that the 16-bit CRC is inverted.                                   | 2, 3            |
-| 12/09           | Included an explanation of 'Default Data Structure.'                          | 3               |
-| 12/09           | Changed notation of hexadecimal numbers from H to h.                          | 1, 2, 3         |
+| REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - |
+| 12/09 | Changed the Ordering Information to lead free. | 2 |
+| 12/09 | Removed the DS2506U. | 1, 2 |
+| 12/09 | Removed instructions on how to set up a UniqueWare project (no new projects). | 2 |
+| 12/09 | Added MOQ, tape and reel size, and shipment quantity information. | 2 |
+| 12/09 | Emphasized that the 16-bit CRC is inverted. | 2, 3 |
+| 12/09 | Included an explanation of 'Default Data Structure.' | 3 |
+| 12/09 | Changed notation of hexadecimal numbers from H to h. | 1, 2, 3 |

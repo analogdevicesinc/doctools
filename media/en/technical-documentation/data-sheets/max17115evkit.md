@@ -25,28 +25,28 @@ The MAX17115 evaluation kit (EV kit) is a fully assembled and tested surface-mou
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17115EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                |   QTY | DESCRIPTION                                                                               |
-|----------------------------|-------|-------------------------------------------------------------------------------------------|
-| C1, C2                     |     2 | 10 F F Q 10%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106K                    |
-| C3, C4                     |     2 | 10 F F Q 20%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106K TDK C3216X5R1E106M  |
-| C5                         |     0 | Not installed, through-hole capacitor (OSCON-B)                                           |
-| C6                         |     0 | Not installed, capacitor (1206)                                                           |
-| C7, C8, C11, C14, C19, C20 |     6 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
-| C9, C10                    |     2 | 1 F F Q 10%, 25V X5R ceramic capacitors (0805) Murata GRM216R61E105K TDK C2012X5R1E105K   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 10 F F Q 10%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106K |
+| C3, C4 | 2 | 10 F F Q 20%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106K TDK C3216X5R1E106M |
+| C5 | 0 | Not installed, through-hole capacitor (OSCON-B) |
+| C6 | 0 | Not installed, capacitor (1206) |
+| C7, C8, C11, C14, C19, C20 | 6 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| C9, C10 | 2 | 1 F F Q 10%, 25V X5R ceramic capacitors (0805) Murata GRM216R61E105K TDK C2012X5R1E105K |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                |
-|---------------|-------|--------------------------------------------------------------------------------------------|
-| C12, C18      |     2 | .033 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H333K TDK C1608X7R1H333K |
-| C13           |     1 | 2.2 F F Q 10%, 25V X5R ceramic capacitor (0805) Murata GRM219R61E225K TDK C2012X5R1E225K   |
-| C15           |     0 | Not installed, capacitor (0603)                                                            |
-| C16           |     1 | 1 F F Q 10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C105K TDK C1608X5R1C105K     |
-| C17           |     1 | 560pF Q 5%, 50V X7R ceramic capacitor (0603) Murata GRM1885C1H561J TDK C1608C0G1H561J      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C12, C18 | 2 | .033 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H333K TDK C1608X7R1H333K |
+| C13 | 1 | 2.2 F F Q 10%, 25V X5R ceramic capacitor (0805) Murata GRM219R61E225K TDK C2012X5R1E225K |
+| C15 | 0 | Not installed, capacitor (0603) |
+| C16 | 1 | 1 F F Q 10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C105K TDK C1608X5R1C105K |
+| C17 | 1 | 560pF Q 5%, 50V X7R ceramic capacitor (0603) Murata GRM1885C1H561J TDK C1608C0G1H561J |
 
 \_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -58,46 +58,46 @@ The MAX17115 evaluation kit (EV kit) is a fully assembled and tested surface-mou
 
 *EP = Exposed pad.
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                                                                         |
-|------------------------|-------|---------------------------------------------------------------------------------------------------------------------|
-| D1                     |     1 | 3A, 30V Schottky diode (M-Flat) Toshiba CMS01 Toshiba CMS02                                                         |
-| D2, D3                 |     2 | 200mA, 100V dual diodes (SOT23) Fairchild MMBD4148SE (Top Mark: D4) Central Semi CMPD7000 Lead Free (Top Mark: C5C) |
-| D5                     |     1 | 6.8V zener diode (SOT23) Diodes, Inc BZX84C6V8 (Top Mark: KZ5)                                                      |
-| EN, FREQ, HVS_EN, VDET |     4 | PCB mini test points                                                                                                |
-| JU1-JU4                |     4 | 2-pin headers                                                                                                       |
-| L1                     |     1 | 3 F H, 3A inductor Sumida CDRH6D28-3R0                                                                              |
-| Q1                     |     1 | -20V, 0.063 I p-channel MOSFET (SC70 PowerPAK) Vishay SiA443DJ Vishay SiA411DJ                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | 3A, 30V Schottky diode (M-Flat) Toshiba CMS01 Toshiba CMS02 |
+| D2, D3 | 2 | 200mA, 100V dual diodes (SOT23) Fairchild MMBD4148SE (Top Mark: D4) Central Semi CMPD7000 Lead Free (Top Mark: C5C) |
+| D5 | 1 | 6.8V zener diode (SOT23) Diodes, Inc BZX84C6V8 (Top Mark: KZ5) |
+| EN, FREQ, HVS_EN, VDET | 4 | PCB mini test points |
+| JU1-JU4 | 4 | 2-pin headers |
+| L1 | 1 | 3 F H, 3A inductor Sumida CDRH6D28-3R0 |
+| Q1 | 1 | -20V, 0.063 I p-channel MOSFET (SC70 PowerPAK) Vishay SiA443DJ Vishay SiA411DJ |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                      |
-|---------------|-------|------------------------------------------------------------------|
-| R1, R7        |     2 | 150k I Q 1% resistors (0603)                                     |
-| R2, R9, R12   |     3 | 100k I Q 1% resistors (0603)                                     |
-| R3-R6         |     4 | 100k I Q 5% resistors (0603)                                     |
-| R8            |     1 | 20k I Q 5% resistor (0603)                                       |
-| R9, R11       |     2 | 110k I Q 1% resistors (0603)                                     |
-| R10           |     1 | 10k I Q 1% resistor (0603)                                       |
-| R13           |     1 | 137k I Q 1% resistor (0603)                                      |
-| R14           |     1 | 11.5k I Q 1% resistor (0603)                                     |
-| R15           |     1 | 1k I Q 5% resistor (0603)                                        |
-| R16           |     1 | 47.5k I Q 1% resistor (0603)                                     |
-| R17           |     1 | 5.6 I Q 5% resistor (0603)                                       |
-| R18           |     1 | 390 I Q 5% resistor (0603)                                       |
-| U1            |     1 | Internal switch boost regulator (32 TQFN-EP*) Maxim MAX17115ETM+ |
-| -             |     4 | Shunts (see Tables 1-4)                                          |
-| -             |     1 | PCB: MAX17115 EVALUATION KIT+                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R7 | 2 | 150k I Q 1% resistors (0603) |
+| R2, R9, R12 | 3 | 100k I Q 1% resistors (0603) |
+| R3-R6 | 4 | 100k I Q 5% resistors (0603) |
+| R8 | 1 | 20k I Q 5% resistor (0603) |
+| R9, R11 | 2 | 110k I Q 1% resistors (0603) |
+| R10 | 1 | 10k I Q 1% resistor (0603) |
+| R13 | 1 | 137k I Q 1% resistor (0603) |
+| R14 | 1 | 11.5k I Q 1% resistor (0603) |
+| R15 | 1 | 1k I Q 5% resistor (0603) |
+| R16 | 1 | 47.5k I Q 1% resistor (0603) |
+| R17 | 1 | 5.6 I Q 5% resistor (0603) |
+| R18 | 1 | 390 I Q 5% resistor (0603) |
+| U1 | 1 | Internal switch boost regulator (32 TQFN-EP*) Maxim MAX17115ETM+ |
+| - | 4 | Shunts (see Tables 1-4) |
+| - | 1 | PCB: MAX17115 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                                    | PHONE        | WEBSITE                     |
-|---------------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.                 | 631-435-1110 | www.centralsemi.com         |
-| Diodes, Inc.                                | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                     | 888-522-5372 | www.fairchildsemi.com       |
-| Murata Electronics North America, Inc.      | 770-436-1300 | www.murata-northamerica.com |
-| Sumida Corp.                                | 847-545-6700 | www.sumida.com              |
-| TDK Corp.                                   | 847-803-6100 | www.component.tdk.com       |
-| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec        |
-| Vishay                                      | 402-563-6866 | www.vishay.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Diodes, Inc. | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -178,17 +178,17 @@ Connect  FREQ  to  AGND  to  select  the  step-up  regulator's  640kHz  operatin
 
 Table 1. Jumper JU1 Functions
 
-| SHUNT POSITION   | EN PIN                         | EV KIT OUTPUTS                |
-|------------------|--------------------------------|-------------------------------|
-| Installed        | EN connected to AGND           | Outputs disabled (VMAIN = 0V) |
-| Not installed*   | EN connected to VIN through R3 | Outputs enabled (VMAIN = 16V) |
+| SHUNT POSITION | EN PIN | EV KIT OUTPUTS |
+| - | - | - |
+| Installed | EN connected to AGND | Outputs disabled (VMAIN = 0V) |
+| Not installed* | EN connected to VIN through R3 | Outputs enabled (VMAIN = 16V) |
 
 Table 2. Jumper JU2 Functions
 
-| SHUNT POSITION   | FREQ PIN                         | OPERATION OF FREQUENCY   |
-|------------------|----------------------------------|--------------------------|
-| Installed        | FREQ connected to AGND           | 640kHz                   |
-| Not installed*   | FREQ connected to VIN through R4 | 1.2MHz                   |
+| SHUNT POSITION | FREQ PIN | OPERATION OF FREQUENCY |
+| - | - | - |
+| Installed | FREQ connected to AGND | 640kHz |
+| Not installed* | FREQ connected to VIN through R4 | 1.2MHz |
 
 4    \_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -202,17 +202,17 @@ When VFLK is connected to VIN, the high-voltage switch between  VGH  and  VGHM  
 
 Table 3. Jumper JU3 Functions
 
-| SHUNT POSITION   | HVS_EN PIN                          | RHVS                   |
-|------------------|-------------------------------------|------------------------|
-| Installed        | HVS_EN connected to VIN             | RHVS connected to AGND |
-| Not installed*   | HVS_EN connected to AGND through R5 | RHVS at high impedance |
+| SHUNT POSITION | HVS_EN PIN | RHVS |
+| - | - | - |
+| Installed | HVS_EN connected to VIN | RHVS connected to AGND |
+| Not installed* | HVS_EN connected to AGND through R5 | RHVS at high impedance |
 
 Table 4. Jumper JU4 Functions
 
-| SHUNT POSITION   | VFLK                              | VGHM        |
-|------------------|-----------------------------------|-------------|
-| Installed*       | VFLK connected to VIN             | VGHM = VGON |
-| Not installed    | VFLK connected to AGND through R6 | VGHM = VDRN |
+| SHUNT POSITION | VFLK | VGHM |
+| - | - | - |
+| Installed* | VFLK connected to VIN | VGHM = VGON |
+| Not installed | VFLK connected to AGND through R6 | VGHM = VDRN |
 
 <!-- image -->
 

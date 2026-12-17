@@ -7,11 +7,11 @@ The MAX38650A WLP evaluation kit (EV kit) evaluates the MAX38650A IC in a WLP pa
 
 ## MAX38650A EV Kit Files
 
-| FILE                        | DESCRIPTION             |
-|-----------------------------|-------------------------|
-| MAX38650A WLP EV BOM        | EV Kit Bill of Material |
-| MAX38650A WLP EV PCB Layout | EV Kit Layout           |
-| MAX38650A WLP EV Schematic  | EV Kit Schematic        |
+| FILE | DESCRIPTION |
+| - | - |
+| MAX38650A WLP EV BOM | EV Kit Bill of Material |
+| MAX38650A WLP EV PCB Layout | EV Kit Layout |
+| MAX38650A WLP EV Schematic | EV Kit Schematic |
 
 319-100637; Rev 1; 1/21
 
@@ -62,11 +62,11 @@ The MAX38650A WLP EV kit provides a jumper JU1 to enable or disable the MAX38650
 
 ## Table 1. EN (JU1)
 
-| SHUNT POSITION   | DESCRIPTION                                                    |
-|------------------|----------------------------------------------------------------|
-| 1-2*             | EV kit enabled                                                 |
-| 1-3              | EV kit controlled by external (TTL) source connected to EXT_EN |
-| 1-4              | EV kit disabled                                                |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2* | EV kit enabled |
+| 1-3 | EV kit controlled by external (TTL) source connected to EXT_EN |
+| 1-4 | EV kit disabled |
 
 Evaluates: MAX38650
 
@@ -76,22 +76,22 @@ The MAX38650A WLP EV kit provides a jumper JU2 to configure the RSEL pin of the 
 
 ## Table 2. RSEL (JU2)
 
-| SHUNT POSITION   | DESCRIPTION   |
-|------------------|---------------|
-| 1-2*             | OUT = 1.2V    |
-| 1-3              | OUT = 1.5V    |
-| 1-4              | OUT = 1.8V    |
-| 1-5              | OUT = 3.3V    |
-| OPEN             | OUT = 2.5V    |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2* | OUT = 1.2V |
+| 1-3 | OUT = 1.5V |
+| 1-4 | OUT = 1.8V |
+| 1-5 | OUT = 3.3V |
+| OPEN | OUT = 2.5V |
 
 ## Component Suppliers
 
-| SUPPLIER          | WEBSITE                              |
-|-------------------|--------------------------------------|
-| Panasonic         | https://na.industrial.panasonic.com/ |
-| Taiyo Yuden       | www.ty-top.com                       |
-| TDK               | www.tdk-electronics.tdk.com/         |
-| Wurth Electronics | www.we-online.com                    |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Panasonic | https://na.industrial.panasonic.com/ |
+| Taiyo Yuden | www.ty-top.com |
+| TDK | www.tdk-electronics.tdk.com/ |
+| Wurth Electronics | www.we-online.com |
 
 Note:
 
@@ -99,8 +99,8 @@ Indicate that you are using the MAX38650A when contacting these component suppli
 
 ## Ordering Information
 
-| PART             | TYPE   |
-|------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX38650AEVK#WLP | EV Kit |
 
 #Denotes RoHS compliance .
@@ -109,28 +109,28 @@ Evaluates: MAX38650
 
 ## MAX38650A EV Kit Bill of Materials
 
-| ITEM   | REF_DES   | DNI/DNP   |   QTY | MFG PART #                                                | MANUFACTURER                    | VALUE         | DESCRIPTION                                                                                                                                                                            |
-|--------|-----------|-----------|-------|-----------------------------------------------------------|---------------------------------|---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1      | C1        | -         |     1 | GRM31CR71C106KAC7; GRM31CR71C106KA12; C3216X7R1C106K160AC | MURATA; TDK                     | 10µF          | CAPACITOR (1206); CERAMIC CHIP; 10µF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                                                   |
-| 2      | C2        | -         |     1 | EMK316BB7226ML                                            | TAIYO YUDEN                     | 22µF          | CAPACITOR (1206); CERAMIC CHIP; 22µF; 16V; TOL=20%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                                                   |
-| 3      | C5        | -         |     1 | 25SVPF100M                                                | PANASONIC                       | 100µF         | CAPACITOR (CASE_E7); 100µF; 20%; 25V; ALUMINUM-ORGANIC                                                                                                                                 |
-| 4      | J1-J4     | -         |     4 | 108-0740-001                                              | EMERSON NETWORK POWER           | 108-0740-001  | CONNECTOR; FEMALE; PCB MOUNT; BANANA JACK; STRAIGHT; 1PIN                                                                                                                              |
-| 5      | JU1       | -         |     1 | PEC04SAAN                                                 | SULLINS ELECTRONICS CORP        | PEC04SAAN     | HEADER; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS 0.100' (2.54mm)                                                                                                                 |
-| 6      | JU2       | -         |     1 | PBC05SAAN                                                 | SULLINS ELECTRONICS CORP        | PBC05SAAN     | HEADER; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 5PINS 0.100' (2.54mm)                                                                                                                 |
-| 7      | L1        | -         |     1 | 74479276222C                                              | WURTH ELECTRONICS INC.          | 2.2µH         | INDUCTOR (0806) MOLDED CHIP; 2.2µH; 20%; 1.60A                                                                                                                                         |
-| 8      | R2        | -         |     1 | CRCW0603383KFK                                            | VISHAY DALE                     | 383kΩ         | RESISTOR (0603) 383kΩ; 1%; 100PPM; 0.1W; THICK FILM                                                                                                                                    |
-| 9      | R3        | -         |     1 | ERJ-3EKF6343                                              | PANASONIC                       | 634kΩ         | RESISTOR (0603) 634kΩ; 1%; +/ -100PPM/DEGC; 0.1W                                                                                                                                       |
-| 10     | R4        | -         |     1 | CRCW0603768KFK                                            | VISHAY DALE                     | 768kΩ         | RESISTOR (0603) 768kΩ; 1%; 100PPM; 0.1W; THICK FILM                                                                                                                                    |
-| 11     | R5        | -         |     1 | CRCW060356K2FK; ERJ-3EKF5622                              | VISHAY; PANASONIC               | 56.2kΩ        | RESISTOR (0603) 56.2kΩ; 1%; 100PPM; 0.10W; METAL FILM                                                                                                                                  |
-| 12     | R7        | -         |     1 | ERJ-2GE0R00                                               | PANASONIC                       | 0             | RESISTOR (0402) 0Ω; 0%; JUMPER; 0.10W; THICK FILM                                                                                                                                      |
-| 13     | SU1, SU2  | -         |     2 | SX1100-B; STC02SYAN                                       | KYCON; SULLINS ELECTRONICS CORP | SX1100-B      | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT; PHOSPHOR BRONZE CONTACT=GOLD PLATED                                                                               |
-| 14     | TP5       | -         |     1 | 5002                                                      | KEYSTONE                        | N/A           | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER;                                                                                  |
-| 15     | TP8, TP9  | -         |     2 | 131-4353-00                                               | TEKTRONICS                      | 131-4353-00   | CONNECTOR; WIREMOUNT; CIRCUIT BOARD TEST POINT MINIATURE PROBE; STRAIGHT; 4PINS                                                                                                        |
-| 16     | U1        | -         |     1 | MAX38650AANT+                                             | MAXIM                           | MAX38650AANT+ | EVKIT PART - IC; VCON; TINY 1.8V-5.5V INPUT; 390nA I Q ; 100mA NANOPOWER BUCK CONVERTER WITH 100% DUTY CYCLE OPERATION; PACKAGE CODE: N60R1+1; PACKAGE OUTLINE NUMBER: 21-100464; WLP6 |
-| 17     | PCB       | -         |     1 | MAX38650AWLP                                              | MAXIM                           | PCB           | PCB:MAX38650AWLP                                                                                                                                                                       |
-| 18     | C3        | DNP       |     0 | N/A                                                       | N/A                             | OPEN          | CAPACITOR (1210) OPEN                                                                                                                                                                  |
-| 19     | R1        | DNP       |     0 | N/A                                                       | N/A                             | OPEN          | RESISTOR (0402) OPEN                                                                                                                                                                   |
-| TOTAL  |           |           |    22 |                                                           |                                 |               |                                                                                                                                                                                        |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1 | - | 1 | GRM31CR71C106KAC7; GRM31CR71C106KA12; C3216X7R1C106K160AC | MURATA; TDK | 10µF | CAPACITOR (1206); CERAMIC CHIP; 10µF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 2 | C2 | - | 1 | EMK316BB7226ML | TAIYO YUDEN | 22µF | CAPACITOR (1206); CERAMIC CHIP; 22µF; 16V; TOL=20%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 3 | C5 | - | 1 | 25SVPF100M | PANASONIC | 100µF | CAPACITOR (CASE_E7); 100µF; 20%; 25V; ALUMINUM-ORGANIC |
+| 4 | J1-J4 | - | 4 | 108-0740-001 | EMERSON NETWORK POWER | 108-0740-001 | CONNECTOR; FEMALE; PCB MOUNT; BANANA JACK; STRAIGHT; 1PIN |
+| 5 | JU1 | - | 1 | PEC04SAAN | SULLINS ELECTRONICS CORP | PEC04SAAN | HEADER; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS 0.100' (2.54mm) |
+| 6 | JU2 | - | 1 | PBC05SAAN | SULLINS ELECTRONICS CORP | PBC05SAAN | HEADER; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 5PINS 0.100' (2.54mm) |
+| 7 | L1 | - | 1 | 74479276222C | WURTH ELECTRONICS INC. | 2.2µH | INDUCTOR (0806) MOLDED CHIP; 2.2µH; 20%; 1.60A |
+| 8 | R2 | - | 1 | CRCW0603383KFK | VISHAY DALE | 383kΩ | RESISTOR (0603) 383kΩ; 1%; 100PPM; 0.1W; THICK FILM |
+| 9 | R3 | - | 1 | ERJ-3EKF6343 | PANASONIC | 634kΩ | RESISTOR (0603) 634kΩ; 1%; +/ -100PPM/DEGC; 0.1W |
+| 10 | R4 | - | 1 | CRCW0603768KFK | VISHAY DALE | 768kΩ | RESISTOR (0603) 768kΩ; 1%; 100PPM; 0.1W; THICK FILM |
+| 11 | R5 | - | 1 | CRCW060356K2FK; ERJ-3EKF5622 | VISHAY; PANASONIC | 56.2kΩ | RESISTOR (0603) 56.2kΩ; 1%; 100PPM; 0.10W; METAL FILM |
+| 12 | R7 | - | 1 | ERJ-2GE0R00 | PANASONIC | 0 | RESISTOR (0402) 0Ω; 0%; JUMPER; 0.10W; THICK FILM |
+| 13 | SU1, SU2 | - | 2 | SX1100-B; STC02SYAN | KYCON; SULLINS ELECTRONICS CORP | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT; PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| 14 | TP5 | - | 1 | 5002 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; |
+| 15 | TP8, TP9 | - | 2 | 131-4353-00 | TEKTRONICS | 131-4353-00 | CONNECTOR; WIREMOUNT; CIRCUIT BOARD TEST POINT MINIATURE PROBE; STRAIGHT; 4PINS |
+| 16 | U1 | - | 1 | MAX38650AANT+ | MAXIM | MAX38650AANT+ | EVKIT PART - IC; VCON; TINY 1.8V-5.5V INPUT; 390nA I Q ; 100mA NANOPOWER BUCK CONVERTER WITH 100% DUTY CYCLE OPERATION; PACKAGE CODE: N60R1+1; PACKAGE OUTLINE NUMBER: 21-100464; WLP6 |
+| 17 | PCB | - | 1 | MAX38650AWLP | MAXIM | PCB | PCB:MAX38650AWLP |
+| 18 | C3 | DNP | 0 | N/A | N/A | OPEN | CAPACITOR (1210) OPEN |
+| 19 | R1 | DNP | 0 | N/A | N/A | OPEN | RESISTOR (0402) OPEN |
+| TOTAL |  |  | 22 |  |  |  |  |
 
 Evaluates: MAX38650
 
@@ -166,10 +166,10 @@ MAX38650A EV Kit PCB Layout-Silk Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                        | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------------|-----------------|
-|                 0 | 11/20           | Release for Market Intro                                           | -               |
-|                 1 | 1/21            | Changed the title from Evaluates: MAX38650A to Evaluates: MAX38650 | 1-7             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/20 | Release for Market Intro | - |
+| 1 | 1/21 | Changed the title from Evaluates: MAX38650A to Evaluates: MAX38650 | 1-7 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

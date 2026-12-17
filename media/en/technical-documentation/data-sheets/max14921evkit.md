@@ -29,15 +29,15 @@ Ordering Information appears at end of data sheet. Block Diagram appears at end 
 
 ## Component List
 
-| DESIGNATION                                 |   QTY | DESCRIPTION                                                             |
-|---------------------------------------------|-------|-------------------------------------------------------------------------|
-| C1-C16                                      |    16 | 1.2µF ±10%, 16V X7R ceramic capacitors (0805) KEMET C0805C125K4RACTU    |
-| C17                                         |     1 | 10µF ±10%, 10V X5R ceramic capacitor (0805) KEMET C0805C106K8PAC        |
-| C18-C22, C30, C107, C126-C129, C135, C138   |    13 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K     |
-| C23, C31, C108-C111, C115, C130, C131, C136 |    10 | 1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K       |
-| C24                                         |     1 | 0.1µF ±10%, 100V X7R ceramic capacitor (0603) Murata GRM188R72A104KA35D |
-| C25, C29                                    |     2 | 100pF ±10%, 16V X7R ceramic capacitors (0603) AVX 0603YC101KAT2A        |
-| C27, C28                                    |     2 | 0.01µF ±5%, 16V X7R ceramic capacitors (0603) AVX 0603YC103JAT2A        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C16 | 16 | 1.2µF ±10%, 16V X7R ceramic capacitors (0805) KEMET C0805C125K4RACTU |
+| C17 | 1 | 10µF ±10%, 10V X5R ceramic capacitor (0805) KEMET C0805C106K8PAC |
+| C18-C22, C30, C107, C126-C129, C135, C138 | 13 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C23, C31, C108-C111, C115, C130, C131, C136 | 10 | 1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K |
+| C24 | 1 | 0.1µF ±10%, 100V X7R ceramic capacitor (0603) Murata GRM188R72A104KA35D |
+| C25, C29 | 2 | 100pF ±10%, 16V X7R ceramic capacitors (0603) AVX 0603YC101KAT2A |
+| C27, C28 | 2 | 0.01µF ±5%, 16V X7R ceramic capacitors (0603) AVX 0603YC103JAT2A |
 
 <!-- image -->
 
@@ -45,90 +45,90 @@ Ordering Information appears at end of data sheet. Block Diagram appears at end 
 
 ## Component List (continued)
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                                                      |
-|------------------------------|-------|----------------------------------------------------------------------------------|
-| C101, C103, C104, C132, C137 |     5 | 4.7µF +80%/-20%, 10V Y5V ceramic capacitors (0603) Murata GRM188F51A475ZE20D     |
-| C105, C106                   |     2 | 18pF ±5%, 50V NP0 ceramic capacitors (0603) Murata GRM1885C1H180JA01D            |
-| C112-C114, C116-C119         |     0 | Not installed, ceramic capacitors (0603)                                         |
-| C133                         |     1 | 4.7µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM21BR71C475KA73L           |
-| C134                         |     1 | 0.47µF ±10%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C474K                 |
-| D1, D101, D102               |     3 | 100V, 200mW Schottky diodes (SOD123) Diodes Inc. BAT46W-7-F                      |
-| D2                           |     1 | 68V, 500mW zener diode (SOD123) ON Semi MMSZ5266BT1G                             |
-| D3                           |     0 | Not installed, diode (SOD123)                                                    |
-| L101                         |     1 | 600Ω, 200mA ferrite chip (0805) Murata BLM21AG601SN1                             |
-| LED101, LED103               |     2 | Red LEDs Lite-On LTST-C150CKT                                                    |
-| LED102                       |     1 | Green LED Lite-On LTST-C150GKT                                                   |
-| P2                           |     1 | 24-pin power connector Weidmuller 1841850000                                     |
-| P101                         |     0 | Not installed, 72-pin dual-row connector header, 0.1in centers Sullins PEC36DAAN |
-| P102, P105                   |     2 | USB micro-B connectors Hirose ZX62-B-5PA(11)                                     |
-| P103                         |     0 | Not installed, USB type-A connector Mill-Max 896-43-004-00-000000                |
-| P104                         |     0 | Not installed, 9-pin header, 0.1in centers Samtec TSW-150-07-T-S                 |
-| P106-P113                    |     0 | Not installed, test points                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C101, C103, C104, C132, C137 | 5 | 4.7µF +80%/-20%, 10V Y5V ceramic capacitors (0603) Murata GRM188F51A475ZE20D |
+| C105, C106 | 2 | 18pF ±5%, 50V NP0 ceramic capacitors (0603) Murata GRM1885C1H180JA01D |
+| C112-C114, C116-C119 | 0 | Not installed, ceramic capacitors (0603) |
+| C133 | 1 | 4.7µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM21BR71C475KA73L |
+| C134 | 1 | 0.47µF ±10%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C474K |
+| D1, D101, D102 | 3 | 100V, 200mW Schottky diodes (SOD123) Diodes Inc. BAT46W-7-F |
+| D2 | 1 | 68V, 500mW zener diode (SOD123) ON Semi MMSZ5266BT1G |
+| D3 | 0 | Not installed, diode (SOD123) |
+| L101 | 1 | 600Ω, 200mA ferrite chip (0805) Murata BLM21AG601SN1 |
+| LED101, LED103 | 2 | Red LEDs Lite-On LTST-C150CKT |
+| LED102 | 1 | Green LED Lite-On LTST-C150GKT |
+| P2 | 1 | 24-pin power connector Weidmuller 1841850000 |
+| P101 | 0 | Not installed, 72-pin dual-row connector header, 0.1in centers Sullins PEC36DAAN |
+| P102, P105 | 2 | USB micro-B connectors Hirose ZX62-B-5PA(11) |
+| P103 | 0 | Not installed, USB type-A connector Mill-Max 896-43-004-00-000000 |
+| P104 | 0 | Not installed, 9-pin header, 0.1in centers Samtec TSW-150-07-T-S |
+| P106-P113 | 0 | Not installed, test points |
 
 Evaluates: MAX14921
 
-| DESIGNATION                                |   QTY | DESCRIPTION                                                        |
-|--------------------------------------------|-------|--------------------------------------------------------------------|
-| Q1-Q16                                     |    16 | 30V n-channel FETs (SOT23) ON Semi NTR4170NT1G or NXP 2N7002BK,215 |
-| Q101-Q103                                  |     3 | 40V npn bipolar transistors (SOT23) ON Semi MMBT3904LT3G           |
-| R1, R40-R54                                |    16 | 100Ω ±5% resistors (0603)                                          |
-| R2, R58                                    |     2 | 220Ω ±1% resistors (0603)                                          |
-| R3, R4, R101, R108, R131, R133, R135, R140 |     8 | 10kΩ ±1% resistors (0603)                                          |
-| R7-R22                                     |    16 | 3.3kΩ ±5% resistors (0603)                                         |
-| R23-R38                                    |    16 | 33Ω ±5%, 1W resistors (2512)                                       |
-| R39                                        |     1 | 100Ω ±5% resistor (0805)                                           |
-| R56, R57                                   |     2 | 1kΩ ±1% resistors (0603)                                           |
-| R59, R60, R126, R129                       |     4 | 10kΩ ±1% resistors (0603)                                          |
-| R61, R106, R107, R109, R110, R116-R128     |     0 | Not installed, resistors (0603)                                    |
-| R102, R103                                 |     2 | 137Ω ±1% resistors (0805)                                          |
-| R111                                       |     1 | 332Ω ±1% resistor (0603)                                           |
-| R112                                       |     1 | 39.2kΩ ±1% resistor (0603)                                         |
-| R113                                       |     1 | 102kΩ ±1% resistor (0603)                                          |
-| R114                                       |     1 | 3.92kΩ ±1% resistor (0603)                                         |
-| R115                                       |     1 | 1.5kΩ ±1% resistor (0603)                                          |
-| R130                                       |     1 | 1kΩ ±5% resistor (0805)                                            |
-| R132                                       |     1 | 6.04kΩ ±1% resistor (0603)                                         |
-| R134                                       |     1 | 3.32kΩ ±1% resistor (0603)                                         |
-| R136, R137                                 |     2 | 301kΩ ±1% resistors (0603)                                         |
-| R138, R139                                 |     2 | 20kΩ ±1% resistors (0603)                                          |
-| R141                                       |     1 | 28kΩ ±1% resistor (0603)                                           |
-| S101, S102                                 |     2 | Momentary pushbutton switches OMRON B3FS-1000P                     |
-| S103-S106                                  |     0 | Not installed, momentary pushbutton switches                       |
-| T101                                       |     1 | 1:1:2.6:2.6 1.5kV RMS isolation module HALO Electronics TGM-H281NF |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q1-Q16 | 16 | 30V n-channel FETs (SOT23) ON Semi NTR4170NT1G or NXP 2N7002BK,215 |
+| Q101-Q103 | 3 | 40V npn bipolar transistors (SOT23) ON Semi MMBT3904LT3G |
+| R1, R40-R54 | 16 | 100Ω ±5% resistors (0603) |
+| R2, R58 | 2 | 220Ω ±1% resistors (0603) |
+| R3, R4, R101, R108, R131, R133, R135, R140 | 8 | 10kΩ ±1% resistors (0603) |
+| R7-R22 | 16 | 3.3kΩ ±5% resistors (0603) |
+| R23-R38 | 16 | 33Ω ±5%, 1W resistors (2512) |
+| R39 | 1 | 100Ω ±5% resistor (0805) |
+| R56, R57 | 2 | 1kΩ ±1% resistors (0603) |
+| R59, R60, R126, R129 | 4 | 10kΩ ±1% resistors (0603) |
+| R61, R106, R107, R109, R110, R116-R128 | 0 | Not installed, resistors (0603) |
+| R102, R103 | 2 | 137Ω ±1% resistors (0805) |
+| R111 | 1 | 332Ω ±1% resistor (0603) |
+| R112 | 1 | 39.2kΩ ±1% resistor (0603) |
+| R113 | 1 | 102kΩ ±1% resistor (0603) |
+| R114 | 1 | 3.92kΩ ±1% resistor (0603) |
+| R115 | 1 | 1.5kΩ ±1% resistor (0603) |
+| R130 | 1 | 1kΩ ±5% resistor (0805) |
+| R132 | 1 | 6.04kΩ ±1% resistor (0603) |
+| R134 | 1 | 3.32kΩ ±1% resistor (0603) |
+| R136, R137 | 2 | 301kΩ ±1% resistors (0603) |
+| R138, R139 | 2 | 20kΩ ±1% resistors (0603) |
+| R141 | 1 | 28kΩ ±1% resistor (0603) |
+| S101, S102 | 2 | Momentary pushbutton switches OMRON B3FS-1000P |
+| S103-S106 | 0 | Not installed, momentary pushbutton switches |
+| T101 | 1 | 1:1:2.6:2.6 1.5kV RMS isolation module HALO Electronics TGM-H281NF |
 
 ## MAX14921 Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                   |
-|---------------|-------|-----------------------------------------------------------------------------------------------|
-| U1            |     1 | High-accuracy 16-cell measurement AFEs (80 TQFP) Maxim MAX14921ECS+                           |
-| U2            |     1 | 4.096V voltage reference (8 SO) Maxim MAX6126AASA41+                                          |
-| U3            |     1 | 16-bit analog-to-digital converter (10 MSOP) Maxim MAX11163EUB+                               |
-| U4            |     1 | Op amp (5 SC70) Maxim MAX9620AXK+                                                             |
-| U101          |     1 | ARM-based 32-bit microcontroller (64 LQFP) STMicro STM32F101RET6                              |
-| U102          |     0 | Not installed, quad 6Mbps level translator (12 TQFN) Maxim MAX3395EETC+                       |
-| U103, U105    |     0 | Not installed, 1.5A current-limit switches (8 TDFN-EP*) Maxim MAX14523AATA+                   |
-| U104          |     0 | Not installed, USB peripheral/host controller with SPI interface (32 TQFP) Maxim MAX3421EETJ+ |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | High-accuracy 16-cell measurement AFEs (80 TQFP) Maxim MAX14921ECS+ |
+| U2 | 1 | 4.096V voltage reference (8 SO) Maxim MAX6126AASA41+ |
+| U3 | 1 | 16-bit analog-to-digital converter (10 MSOP) Maxim MAX11163EUB+ |
+| U4 | 1 | Op amp (5 SC70) Maxim MAX9620AXK+ |
+| U101 | 1 | ARM-based 32-bit microcontroller (64 LQFP) STMicro STM32F101RET6 |
+| U102 | 0 | Not installed, quad 6Mbps level translator (12 TQFN) Maxim MAX3395EETC+ |
+| U103, U105 | 0 | Not installed, 1.5A current-limit switches (8 TDFN-EP*) Maxim MAX14523AATA+ |
+| U104 | 0 | Not installed, USB peripheral/host controller with SPI interface (32 TQFP) Maxim MAX3421EETJ+ |
 
 ## Component Suppliers
 
-| SUPPLIER                  | PHONE          | WEBSITE                    |
-|---------------------------|----------------|----------------------------|
-| AVX North America         | 864-967-2150   | www.avx.com                |
-| Citizen America Corp.     | 310-781-1460   | www.citizencrystal.com     |
-| Diodes Incorporated       | 805-446-4800   | www.diodes.com             |
-| HALO Electronics, Inc.    | 650-903-3800   | www.haloelectronics.com    |
-| Hirose Electric Co., Ltd. | 81-3-3491-9741 | www.hirose.com             |
-| KEMET Corp.               | 864-963-6300   | www.kemet.com              |
-| Lite-On, Inc.             | 408-946-4873   | www.us.liteon.com          |
-| Murata Americas           | 800-241-6574   | www.murataamericas.com     |
-| OMRON Corp.               | -              | www.omron.com              |
-| ON Semiconductor          | 602-244-6600   | www.onsemi.com             |
-| Samtec, Inc.              | 800-726-8329   | www.samtec.com             |
-| STMicroelectronics        | 408-452-8585   | www.us.st.com              |
-| Sullins Electronics Corp. | 760-744-0125   | www.sullinselectronics.com |
-| TDK Corp.                 | 847-803-6100   | www.component.tdk.com      |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX North America | 864-967-2150 | www.avx.com |
+| Citizen America Corp. | 310-781-1460 | www.citizencrystal.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| HALO Electronics, Inc. | 650-903-3800 | www.haloelectronics.com |
+| Hirose Electric Co., Ltd. | 81-3-3491-9741 | www.hirose.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
+| Lite-On, Inc. | 408-946-4873 | www.us.liteon.com |
+| Murata Americas | 800-241-6574 | www.murataamericas.com |
+| OMRON Corp. | - | www.omron.com |
+| ON Semiconductor | 602-244-6600 | www.onsemi.com |
+| Samtec, Inc. | 800-726-8329 | www.samtec.com |
+| STMicroelectronics | 408-452-8585 | www.us.st.com |
+| Sullins Electronics Corp. | 760-744-0125 | www.sullinselectronics.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX14921 when contacting these component suppliers.
 
@@ -136,16 +136,16 @@ Evaluates: MAX14921
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| U107, U108    |     2 | 6-channel 600V RMS digital isolators (16 SO) Maxim MAX14850ASE+     |
-| U109, U110    |     2 | 12V adjustable LDOs (6 TDFN-EP*) Maxim MAX8880ETT+                  |
-| U111          |     1 | 3W primary-side transformer H-bridge driver (8 SO) Maxim MAX256ASA+ |
-| U112          |     1 | USB to serial UART (28 SSOP) FTDI FT232RL-REEL                      |
-| U113, U114    |     2 | 1.5A current-limit switches (8 TDFN-EP*) Maxim MAX14523AATA+        |
-| Y101          |     1 | 8MHz, 18pF crystal (HC49/US) Citizen HCM49-8.000MABJ-UT             |
-| Y102          |     0 | Not installed, 12MHz 18pF crystal (4 SMD) CTS 406C35D12M00000       |
-| -             |     1 | PCB: MAX14921ADVANCED EVAL PCB                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U107, U108 | 2 | 6-channel 600V RMS digital isolators (16 SO) Maxim MAX14850ASE+ |
+| U109, U110 | 2 | 12V adjustable LDOs (6 TDFN-EP*) Maxim MAX8880ETT+ |
+| U111 | 1 | 3W primary-side transformer H-bridge driver (8 SO) Maxim MAX256ASA+ |
+| U112 | 1 | USB to serial UART (28 SSOP) FTDI FT232RL-REEL |
+| U113, U114 | 2 | 1.5A current-limit switches (8 TDFN-EP*) Maxim MAX14523AATA+ |
+| Y101 | 1 | 8MHz, 18pF crystal (HC49/US) Citizen HCM49-8.000MABJ-UT |
+| Y102 | 0 | Not installed, 12MHz 18pF crystal (4 SMD) CTS 406C35D12M00000 |
+| - | 1 | PCB: MAX14921ADVANCED EVAL PCB |
 
 ## Quick Start
 
@@ -268,14 +268,14 @@ Figure 5. Status Section
 
 ## Table 1. EV Kit Status Labels
 
-| LABEL      | DESCRIPTION                                                                                                                                    |
-|------------|------------------------------------------------------------------------------------------------------------------------------------------------|
-| Idling     | The application has made one measurement, and continues measuring once the user has clicked either the 'Measure' or the 'Measure Once' button. |
-| Measuring  | The application is capturing data continuously and presenting it in the application window.                                                    |
-| Offset Cal | The device is performing an offset calibration, as detailed in the MAX14920/MAX14921 IC data sheet.                                            |
-| Open Chk   | The device is performing an opens check, as detailed in the MAX14920/MAX14921 IC data sheet.                                                   |
-| Streaming  | The application is capturing data at speed from the device, and is writing it to a disc file.                                                  |
-| Waiting    | The application is waiting for an EV kit to be attached to the PC through a USB port.                                                          |
+| LABEL | DESCRIPTION |
+| - | - |
+| Idling | The application has made one measurement, and continues measuring once the user has clicked either the 'Measure' or the 'Measure Once' button. |
+| Measuring | The application is capturing data continuously and presenting it in the application window. |
+| Offset Cal | The device is performing an offset calibration, as detailed in the MAX14920/MAX14921 IC data sheet. |
+| Open Chk | The device is performing an opens check, as detailed in the MAX14920/MAX14921 IC data sheet. |
+| Streaming | The application is capturing data at speed from the device, and is writing it to a disc file. |
+| Waiting | The application is waiting for an EV kit to be attached to the PC through a USB port. |
 
 ## Evaluates: MAX14921
 
@@ -285,28 +285,28 @@ Figure 6. Control Section
 
 ## Table 2. EV Kit Control Section Details (Figure 6)
 
-|   ITEM | LABEL           | READ/WRITE   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-|--------|-----------------|--------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1 | Number of Cells | Write        | Enter the number of cells in the battery stack here, from 3-16 cells. This affects how many cell voltages display in the application window, as well as how many cell voltages are recorded when streaming data to a file.                                                                                                                                                                                                                                                                                                               |
-|      2 | Sample Time     | Write        | Sets the sample time, from 1ms to 1,000ms. This refers to the t SAMPL specification in the MAX14920/MAX14921 IC data sheet. This is the length of time that the device stays in sample phase. Setting this too low affects how accurately the cell voltages are measured. Setting it too high limits how often the cell voltages can be read. Refer to Figure 5 in the MAX14920/MAX14921 IC data sheet for more details. The default value of 4ms is optimized to work with the 1.2µF sampling capacitors and the 100Ω series resistors. |
-|      3 | Settling Time   | Write        | Sets the delay from when the device provides a cell voltage sample to when the ADC starts conversion, from 1µs to 10,000µs. This refers to the t SET specification in Figure 5 in the MAX14920/MAX14921 IC data sheet. Leave at the default of 50µs.                                                                                                                                                                                                                                                                                     |
+| ITEM | LABEL | READ/WRITE | DESCRIPTION |
+| - | - | - | - |
+| 1 | Number of Cells | Write | Enter the number of cells in the battery stack here, from 3-16 cells. This affects how many cell voltages display in the application window, as well as how many cell voltages are recorded when streaming data to a file. |
+| 2 | Sample Time | Write | Sets the sample time, from 1ms to 1,000ms. This refers to the t SAMPL specification in the MAX14920/MAX14921 IC data sheet. This is the length of time that the device stays in sample phase. Setting this too low affects how accurately the cell voltages are measured. Setting it too high limits how often the cell voltages can be read. Refer to Figure 5 in the MAX14920/MAX14921 IC data sheet for more details. The default value of 4ms is optimized to work with the 1.2µF sampling capacitors and the 100Ω series resistors. |
+| 3 | Settling Time | Write | Sets the delay from when the device provides a cell voltage sample to when the ADC starts conversion, from 1µs to 10,000µs. This refers to the t SET specification in Figure 5 in the MAX14920/MAX14921 IC data sheet. Leave at the default of 50µs. |
 
 Table 2. EV Kit Control Section Details (Figure 6) (continued)
 
-|   ITEM | LABEL                  | READ/WRITE   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
-|--------|------------------------|--------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      4 | Repeat Time            | Write        | Sets the delay between acquisitions of a set of cell voltages. For example, at the default 10ms, the device samples cell voltages 100 times per second. This entry is ignored by the application when it updates the cell voltages directly on the window. However, when streaming data to a file, this parameter sets how often a new data set is written to the file. The repeat time must be at least 1ms greater than the sample time. If not, the repeat time is about 1ms greater than the sample time. |
-|      5 | Product                | Read         | This value is obtained from the device when the EV kit is attached to the PC.                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-|      6 | Die Revision           | Read         | This value is obtained from the device when the EV kit is attached to the PC.                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-|      7 | VAUV                   | Read         | This status indicator is updated regularly once the EV kit is attached to the PC. A red indicator means that the internal 5V LDO is unable to provide the correct voltage to the device or to the attached external circuitry.                                                                                                                                                                                                                                                                                |
-|      8 | Ready to Operate       | Read         | This status bit is updated regularly from the device when the EV kit is attached to the PC. A red indicator means that there is something wrong with the device.                                                                                                                                                                                                                                                                                                                                              |
-|      9 | Thermal Shutdown       | Read         | This status bit is updated continuously from the device when the EV kit is attached to the PC. A red indicator means that the device is too hot.                                                                                                                                                                                                                                                                                                                                                              |
-|     10 | Power Down             | Action       | Click this control button to toggle the EN pin on the device and enable or disable the IC.                                                                                                                                                                                                                                                                                                                                                                                                                    |
-|     11 | Detect Open Wires      | Action       | Click this control button to implement open-wire detection as detailed in the First Method of Open-Wire Detection section in the MAX14920/MAX14921 IC data sheet. This detection is not continuous and happens once each time this control is pushed. It updates the open-wire (OW) indicators in the cell voltage readout section of the application window. Indicators are dimmed green or red when this information is considered stale.                                                                   |
-|     12 | Offset Cal             | Action       | Click this control button to implement the offset calibration feature, as detailed in the Buffer Amplifier Offset Calibration section in the MAX14920/MAX14921 IC data sheet. The output buffer offset is minimized once calibration is complete.                                                                                                                                                                                                                                                             |
-|     13 | Measure                | Action       | Click this control button to enable continuous reading of the cell voltages, the cell U/OV bits, and the T1-T3 voltages. The application updates 6 to 7 times per second unless the sample time is set too high.                                                                                                                                                                                                                                                                                              |
-|     14 | Measure Once           | Action       | Click this control button to disable continuous reading. Only one set of data is measured and presented in the application window when this button is pushed.                                                                                                                                                                                                                                                                                                                                                 |
-|     15 | Balance Enable/Disable | Selection    | This global control either disables or enables cell balancing for all cells whose balance checkboxes are checked. Cell balancing can be individually enabled with the balance checkboxes.                                                                                                                                                                                                                                                                                                                     |
+| ITEM | LABEL | READ/WRITE | DESCRIPTION |
+| - | - | - | - |
+| 4 | Repeat Time | Write | Sets the delay between acquisitions of a set of cell voltages. For example, at the default 10ms, the device samples cell voltages 100 times per second. This entry is ignored by the application when it updates the cell voltages directly on the window. However, when streaming data to a file, this parameter sets how often a new data set is written to the file. The repeat time must be at least 1ms greater than the sample time. If not, the repeat time is about 1ms greater than the sample time. |
+| 5 | Product | Read | This value is obtained from the device when the EV kit is attached to the PC. |
+| 6 | Die Revision | Read | This value is obtained from the device when the EV kit is attached to the PC. |
+| 7 | VAUV | Read | This status indicator is updated regularly once the EV kit is attached to the PC. A red indicator means that the internal 5V LDO is unable to provide the correct voltage to the device or to the attached external circuitry. |
+| 8 | Ready to Operate | Read | This status bit is updated regularly from the device when the EV kit is attached to the PC. A red indicator means that there is something wrong with the device. |
+| 9 | Thermal Shutdown | Read | This status bit is updated continuously from the device when the EV kit is attached to the PC. A red indicator means that the device is too hot. |
+| 10 | Power Down | Action | Click this control button to toggle the EN pin on the device and enable or disable the IC. |
+| 11 | Detect Open Wires | Action | Click this control button to implement open-wire detection as detailed in the First Method of Open-Wire Detection section in the MAX14920/MAX14921 IC data sheet. This detection is not continuous and happens once each time this control is pushed. It updates the open-wire (OW) indicators in the cell voltage readout section of the application window. Indicators are dimmed green or red when this information is considered stale. |
+| 12 | Offset Cal | Action | Click this control button to implement the offset calibration feature, as detailed in the Buffer Amplifier Offset Calibration section in the MAX14920/MAX14921 IC data sheet. The output buffer offset is minimized once calibration is complete. |
+| 13 | Measure | Action | Click this control button to enable continuous reading of the cell voltages, the cell U/OV bits, and the T1-T3 voltages. The application updates 6 to 7 times per second unless the sample time is set too high. |
+| 14 | Measure Once | Action | Click this control button to disable continuous reading. Only one set of data is measured and presented in the application window when this button is pushed. |
+| 15 | Balance Enable/Disable | Selection | This global control either disables or enables cell balancing for all cells whose balance checkboxes are checked. Cell balancing can be individually enabled with the balance checkboxes. |
 
 Evaluates: MAX14921
 
@@ -320,13 +320,13 @@ Figure 7. Cell Readout Section
 
 ## Table 3. EV Kit Cell Readout Section Details (Figure 7)
 
-|   ITEM | LABEL   | READ/WRITE   | DESCRIPTION                                                                                                                                                                                                                                                                          |
-|--------|---------|--------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1 | Voltage | Read         | These are the cell voltages. Cell voltages are reported individually with 0.1mV resolution.                                                                                                                                                                                          |
-|      2 | U/OV    | Read         | These indicators are updated each time cell voltages are reported. A red indicator means that the cell voltage is either too high (> 5V) or too low (< 1.5V).                                                                                                                        |
-|      3 | OW      | Read         | These indicators report the result of the most recent open-wire detection. Gray boxes indicate no open-wire detection has yet been requested. Refer to the MAX14920/MAX14921 IC data sheet for details regarding how to use the status indicators to determine open-wire conditions. |
-|      4 | Balance | Write        | Check these boxes to enable/disable cell balancing for individual cells. When the global cell-balance control is enabled, each checked box activates the cell- balancing switch for that corresponding cell. See the Detailed Description of Hardware section for more details.      |
-|      5 | Pack    | Read         | This field reports the mathematical sum of the individual cell voltages. It is the voltage of the entire cell stack.                                                                                                                                                                 |
+| ITEM | LABEL | READ/WRITE | DESCRIPTION |
+| - | - | - | - |
+| 1 | Voltage | Read | These are the cell voltages. Cell voltages are reported individually with 0.1mV resolution. |
+| 2 | U/OV | Read | These indicators are updated each time cell voltages are reported. A red indicator means that the cell voltage is either too high (> 5V) or too low (< 1.5V). |
+| 3 | OW | Read | These indicators report the result of the most recent open-wire detection. Gray boxes indicate no open-wire detection has yet been requested. Refer to the MAX14920/MAX14921 IC data sheet for details regarding how to use the status indicators to determine open-wire conditions. |
+| 4 | Balance | Write | Check these boxes to enable/disable cell balancing for individual cells. When the global cell-balance control is enabled, each checked box activates the cell- balancing switch for that corresponding cell. See the Detailed Description of Hardware section for more details. |
+| 5 | Pack | Read | This field reports the mathematical sum of the individual cell voltages. It is the voltage of the entire cell stack. |
 
 Evaluates: MAX14921
 
@@ -352,12 +352,12 @@ For	example,	in	Figure	10,	the	first	line	of	the	file	indicates that all 16 cell
 
 Table 4. EV Kit Auxiliary Input Section Details (Figure 8)
 
-|   ITEM | LABEL          | READ/WRITE   | DESCRIPTION                                                                                                                                                                                                                                                                                             |
-|--------|----------------|--------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1 | Voltage        | Read         | These are the voltages read from the corresponding T_ input. Each T_ input must be enabled for its voltage to be acquired and displayed.                                                                                                                                                                |
-|      2 | Enable         | Write        | Check the box to enable or disable the corresponding T_ input. When enabled, the T_ input voltage is read and converted at the same repetition rate as the cell voltages.                                                                                                                               |
-|      3 | Buffer         | Write        | Check the box to enable or disable the optional buffer for each T_ input. When unchecked, the corresponding T_ input connects directly to the ADC. Use this setting for high-drive analog sources. When checked, the T_ input is unity-gain buffered to the ADC. Use this for low-drive analog signals. |
-|      4 | Settling Delay | Write        | This is the delay time, in microseconds, from when the device presents a T_ signal to when theADC conversion begins.                                                                                                                                                                                    |
+| ITEM | LABEL | READ/WRITE | DESCRIPTION |
+| - | - | - | - |
+| 1 | Voltage | Read | These are the voltages read from the corresponding T_ input. Each T_ input must be enabled for its voltage to be acquired and displayed. |
+| 2 | Enable | Write | Check the box to enable or disable the corresponding T_ input. When enabled, the T_ input voltage is read and converted at the same repetition rate as the cell voltages. |
+| 3 | Buffer | Write | Check the box to enable or disable the optional buffer for each T_ input. When unchecked, the corresponding T_ input connects directly to the ADC. Use this setting for high-drive analog sources. When checked, the T_ input is unity-gain buffered to the ADC. Use this for low-drive analog signals. |
+| 4 | Settling Delay | Write | This is the delay time, in microseconds, from when the device presents a T_ signal to when theADC conversion begins. |
 
 Evaluates: MAX14921
 
@@ -441,8 +441,8 @@ Evaluates: MAX14921
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14921EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -451,9 +451,9 @@ Evaluates: MAX14921
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

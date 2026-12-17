@@ -131,21 +131,21 @@ The MAXM17761 EV kit PCB provides an optional electrolytic  capacitor  (C 1 ,  2
 
 ## Table 1. UVLO Enable/Disable Configuration (J1)
 
-| POSITION      | EN/UVLO PIN                                                | MAXM17761 OUTPUT                                                      |
-|---------------|------------------------------------------------------------|-----------------------------------------------------------------------|
-| Not Installed | Floating                                                   | Enabled                                                               |
-| 2-3*          | Connected to the center node of resistor-divider R1 and R2 | Programmed to startup at desired input voltage level set by R1 and R2 |
-| 1-2           | Connected to PGND                                          | Disabled                                                              |
+| POSITION | EN/UVLO PIN | MAXM17761 OUTPUT |
+| - | - | - |
+| Not Installed | Floating | Enabled |
+| 2-3* | Connected to the center node of resistor-divider R1 and R2 | Programmed to startup at desired input voltage level set by R1 and R2 |
+| 1-2 | Connected to PGND | Disabled |
 
 * Default position.
 
 ## Table 2. Adjusting the Output Voltage (J2)
 
-| POSITION      | FB PIN                                                                               |
-|---------------|--------------------------------------------------------------------------------------|
-| 1-2*          | Connected to the center node of resistor- divider R7 and internal feedback resistor. |
-| 2-3           | Connected to the center node of resistor- divider R7 and R9                          |
-| Not Installed | Results in V OUT = 0.8V                                                              |
+| POSITION | FB PIN |
+| - | - |
+| 1-2* | Connected to the center node of resistor- divider R7 and internal feedback resistor. |
+| 2-3 | Connected to the center node of resistor- divider R7 and R9 |
+| Not Installed | Results in V OUT = 0.8V |
 
 * Default position.
 
@@ -187,14 +187,14 @@ CONDITIONS: V IN = 24V, V OUT = 5V, LOAD = 1A
 
 ## Component Suppliers
 
-| SUPPLIER                 | WEBSITE                  |
-|--------------------------|--------------------------|
-| Murata Americas          | www.murata.com           |
-| NEC TOKIN America, Inc.  | www.nec-tokinamerica.com |
-| Panasonic Corp.          | www.panasonic.com        |
-| SANYO Electric Co., Ltd. | www.sanyodevice.com      |
-| TDK Corp.                | www.component.tdk.com    |
-| TOKOAmerica, Inc.        | www.tokoam.com           |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
+| NEC TOKIN America, Inc. | www.nec-tokinamerica.com |
+| Panasonic Corp. | www.panasonic.com |
+| SANYO Electric Co., Ltd. | www.sanyodevice.com |
+| TDK Corp. | www.component.tdk.com |
+| TOKOAmerica, Inc. | www.tokoam.com |
 
 Note: Indicate that you are using the MAXM17761 when contacting these component suppliers.
 
@@ -208,8 +208,8 @@ CONDITIONS: V IN = 24V, V OUT = 5V, LOAD = 1A
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXM17761EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -228,20 +228,20 @@ Evaluates: MAXM17761
 
 ## 5V Output-Voltage Application
 
-| MANUFACTURER PARTNUMBER-2   |                                       |                                                   |                                                          | Yageo CC0603KRX7R0BB104                                     |    |              |              |              |              |              |                                              |                         |                                                          |                                                    | YAGEO RC0402FR-0710K                                   |                          |                             |                                     |      |                                  |                                 |                                                      |                   |    |    |
-|-----------------------------|---------------------------------------|---------------------------------------------------|----------------------------------------------------------|-------------------------------------------------------------|----|--------------|--------------|--------------|--------------|--------------|----------------------------------------------|-------------------------|----------------------------------------------------------|----------------------------------------------------|--------------------------------------------------------|--------------------------|-----------------------------|-------------------------------------|------|----------------------------------|---------------------------------|------------------------------------------------------|-------------------|----|----|
-| MANUFACTURER PARTNUMBER-1   | PANASONIC EEE-FK2A220P                | MURATA GRM31CR72A225KA73 MURATA GRM1555C1E470JA01 | OPEN MURATA GRM188R72A104KA35                            | OPEN                                                        |    | OPEN         | OPEN         | OPEN         | OPEN         | OPEN         | MURATA GRM32ER61A476KE20                     | OPEN OPEN               | VISHAY DALE CRCW0402806KFK VISHAY DALE CRCW040230K1FK    | PANASONIC ERJ-2RKF6982X VISHAY DALE CRCW040210K0FK | VISHAY DALE CRCW0402243KFK PANASONIC ERJ-2GE0R00X      |                          | PANASONIC ERJ-2RKF1183      | PANASONIC ERJ-2GE0R00X OPEN         | OPEN | Vishay Dale (IHLP2020BZER6R8M01) | MAXM17761                       | KEYSTONE (24384)                                     | KEYSTONE(29300)   |    |    |
-| DESCRIPTION                 | 1 22µF±20%,100V, Aluminimum Capacitor | 1 2.2µF±10%,100V, X7R ceramic capacitor (1206)    | 1 47PF±5%,25V, X7R ceramic capacitor (0402) 1 OPEN(0603) | 1 0.1UF±10%,100V, X7R ceramic capacitor (0603) 1 OPEN(1206) |    | 1 OPEN(1206) | 1 OPEN(2220) | 1 OPEN(2220) | 1 OPEN(0402) | 1 OPEN(1210) | 1 47UF±10%,10V, X5R ceramic capacitor (1210) | 1 OPEN(0603) OPEN(DSN2) | 1 806kΩ ±1% resistor (0402) 1 95.3kΩ ±1% resistor (0402) | 1 69.8kΩ ±1% resistor (0402)                       | 1 10kΩ ±1% resistor (0402) 1 243kΩ ±1% resistor (0402) | 1 0R ±0% resistor (0402) | 1 118kΩ ±1% resistor (0402) | 0R ±0% resistor (0402) 1 OPEN(0603) |      | OPEN(1206)                       | 1 OPEN(6.8µH±20%,2.4A Inductor) | 1 MAXM17761, 28-pin SIP Power Module 02-SOM25012H-00 | 4 02-MSM25004S-00 |    |    |
-| QTY                         |                                       |                                                   |                                                          |                                                             |    |              |              |              |              |              |                                              | 1                       |                                                          |                                                    |                                                        |                          |                             | 1                                   |      | 1                                |                                 | 4                                                    |                   |    |    |
-| DESIGNATION                 | C1                                    | C2                                                | C3 C4                                                    | C5 C6                                                       |    | C7           | C8           | C9           | C10          | C11          | C12                                          | C13                     | R1                                                       | R2 R3                                              | R4 R5                                                  | R6                       | R7                          | R8                                  | R9   | FB1                              | L1                              | MECH1-MECH4                                          | SCREW1-SCREW4     |    |    |
-| S NO                        |                                       | 2                                                 |                                                          | 5                                                           |  7 |              | 8            | 9            | 10           | 11           | 12                                           |                         |                                                          | 17                                                 | 19                                                     | 20                       |                             | 21                                  | 22   | 24                               | 25                              |                                                      | 28                |    |    |
-|                             |                                       |                                                   |                                                          |                                                             |    |              |              |              |              |              |                                              | 13                      |                                                          |                                                    |                                                        |                          |                             |                                     | 23   |                                  |                                 |                                                      |                   |    |    |
-|                             |                                       |                                                   |                                                          |                                                             |    |              |              |              |              |              |                                              |                         | 15                                                       | 16                                                 |                                                        |                          |                             |                                     |      |                                  |                                 |                                                      |                   |    |    |
-|                             |                                       |                                                   |                                                          |                                                             |  6 |              |              |              |              |              |                                              |                         |                                                          |                                                    |                                                        |                          |                             |                                     |      |                                  |                                 | 26                                                   | 27                | 14 |    |
-|                             |                                       |                                                   | 3                                                        |                                                             |    |              |              |              |              |              |                                              |                         |                                                          |                                                    |                                                        |                          |                             |                                     |      |                                  |                                 |                                                      |                   |    |    |
-|                             |                                       |                                                   |                                                          |                                                             |    |              |              |              |              |              |                                              |                         |                                                          |                                                    |                                                        |                          |                             |                                     |      |                                  |                                 |                                                      | 18                |    |    |
-|                             |                                       |                                                   |                                                          | 4                                                           |    |              |              |              |              |              |                                              | D1                      |                                                          |                                                    |                                                        |                          |                             |                                     |      |                                  |                                 |                                                      |                   |    | U1 |
-|                             | 1                                     |                                                   |                                                          |                                                             |    |              |              |              |              |              |                                              |                         |                                                          |                                                    |                                                        |                          |                             |                                     |      |                                  |                                 |                                                      |                   |    |    |
+| MANUFACTURER PARTNUMBER-2 |  |  |  | Yageo CC0603KRX7R0BB104 |  |  |  |  |  |  |  |  |  |  | YAGEO RC0402FR-0710K |  |  |  |  |  |  |  |  |  |  |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| MANUFACTURER PARTNUMBER-1 | PANASONIC EEE-FK2A220P | MURATA GRM31CR72A225KA73 MURATA GRM1555C1E470JA01 | OPEN MURATA GRM188R72A104KA35 | OPEN |  | OPEN | OPEN | OPEN | OPEN | OPEN | MURATA GRM32ER61A476KE20 | OPEN OPEN | VISHAY DALE CRCW0402806KFK VISHAY DALE CRCW040230K1FK | PANASONIC ERJ-2RKF6982X VISHAY DALE CRCW040210K0FK | VISHAY DALE CRCW0402243KFK PANASONIC ERJ-2GE0R00X |  | PANASONIC ERJ-2RKF1183 | PANASONIC ERJ-2GE0R00X OPEN | OPEN | Vishay Dale (IHLP2020BZER6R8M01) | MAXM17761 | KEYSTONE (24384) | KEYSTONE(29300) |  |  |
+| DESCRIPTION | 1 22µF±20%,100V, Aluminimum Capacitor | 1 2.2µF±10%,100V, X7R ceramic capacitor (1206) | 1 47PF±5%,25V, X7R ceramic capacitor (0402) 1 OPEN(0603) | 1 0.1UF±10%,100V, X7R ceramic capacitor (0603) 1 OPEN(1206) |  | 1 OPEN(1206) | 1 OPEN(2220) | 1 OPEN(2220) | 1 OPEN(0402) | 1 OPEN(1210) | 1 47UF±10%,10V, X5R ceramic capacitor (1210) | 1 OPEN(0603) OPEN(DSN2) | 1 806kΩ ±1% resistor (0402) 1 95.3kΩ ±1% resistor (0402) | 1 69.8kΩ ±1% resistor (0402) | 1 10kΩ ±1% resistor (0402) 1 243kΩ ±1% resistor (0402) | 1 0R ±0% resistor (0402) | 1 118kΩ ±1% resistor (0402) | 0R ±0% resistor (0402) 1 OPEN(0603) |  | OPEN(1206) | 1 OPEN(6.8µH±20%,2.4A Inductor) | 1 MAXM17761, 28-pin SIP Power Module 02-SOM25012H-00 | 4 02-MSM25004S-00 |  |  |
+| QTY |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  | 1 |  | 1 |  | 4 |  |  |  |
+| DESIGNATION | C1 | C2 | C3 C4 | C5 C6 |  | C7 | C8 | C9 | C10 | C11 | C12 | C13 | R1 | R2 R3 | R4 R5 | R6 | R7 | R8 | R9 | FB1 | L1 | MECH1-MECH4 | SCREW1-SCREW4 |  |  |
+| S NO |  | 2 |  | 5 | 7 |  | 8 | 9 | 10 | 11 | 12 |  |  | 17 | 19 | 20 |  | 21 | 22 | 24 | 25 |  | 28 |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | 13 |  |  |  |  |  |  | 23 |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  | 15 | 16 |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | 6 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 26 | 27 | 14 |  |
+|  |  |  | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 18 |  |  |
+|  |  |  |  | 4 |  |  |  |  |  |  |  | D1 |  |  |  |  |  |  |  |  |  |  |  |  | U1 |
+|  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 │
 
@@ -301,10 +301,10 @@ Silk Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/17            | Initial release | -               |
-|               0.5 |                 | Corrected typos | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/17 | Initial release | - |
+| 0.5 |  | Corrected typos | 1 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

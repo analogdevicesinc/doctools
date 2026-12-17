@@ -9,16 +9,16 @@ The MAX15023 EV kit requires a 9V to 16V DC power supply, which provides up to 5
 
 The converters' switching frequency is programmed to 500kHz. The EV kit includes individual enable control PCB pads for each converter and power-good outputs for  both  converters  that  can  be  configured  for  powersupply sequencing of the outputs.
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                  |
-|-----------------|-------|------------------------------------------------------------------------------|
-| C1              |     1 | 330µF ±20%, 25V electrolytic capacitor (10mm x 10.2mm) Panasonic EEEFC1E331P |
-| C2-C5, C13, C29 |     0 | Not installed, ceramic capacitors (0603)                                     |
-| C6              |     1 | 22pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H220J             |
-| C7, C9          |     2 | 3300pF ± 5%, 50V C0G ceramic capacitors (0805) Murata GRM2165C1H332J         |
-| C8              |     1 | 1µF ±10%, 25V X5R ceramic capacitor (0603) Murata GRM188R61E105K             |
-| C10             |     1 | 390pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H391J            |
-| C11             |     1 | 33pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H330J             |
-| C12             |     1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 330µF ±20%, 25V electrolytic capacitor (10mm x 10.2mm) Panasonic EEEFC1E331P |
+| C2-C5, C13, C29 | 0 | Not installed, ceramic capacitors (0603) |
+| C6 | 1 | 22pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H220J |
+| C7, C9 | 2 | 3300pF ± 5%, 50V C0G ceramic capacitors (0805) Murata GRM2165C1H332J |
+| C8 | 1 | 1µF ±10%, 25V X5R ceramic capacitor (0603) Murata GRM188R61E105K |
+| C10 | 1 | 390pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H391J |
+| C11 | 1 | 33pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H330J |
+| C12 | 1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
 
 Features
 
@@ -35,23 +35,23 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX15023EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                 |
-|--------------------|-------|---------------------------------------------------------------------------------------------|
-| C14, C25, C26      |     3 | 10µF ±10%, 25V X5R ceramic capacitors (1206) Murata GRM31CR6E106K                           |
-| C15, C23           |     0 | Not installed, ceramic capacitors (0805)                                                    |
-| C16, C17, C18, C22 |     4 | 22µF ±20%, 6.3V X5R ceramic capacitors (1206) Murata GRM31CR0J226M                          |
-| C19, C20           |     2 | 0.22µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C224K                        |
-| C21                |     1 | 1500µF ±20%, 2.5V aluminum electrolytic capacitor (10.3mm x 10.3mm) Nichicon PCF0E152MCL1GS |
-| C24, C27           |     2 | 2200pF ±5%, 50V C0G ceramic capacitors (0805) Murata GRM2165C1H222JA                        |
-| C28                |     0 | Not installed, capacitor (1206)                                                             |
-| JU1, JU2, JU3      |     3 | 3-pin headers                                                                               |
-| L1                 |     1 | 0.8µH, 12A inductor Coilcraft MSS1048-801NL                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C14, C25, C26 | 3 | 10µF ±10%, 25V X5R ceramic capacitors (1206) Murata GRM31CR6E106K |
+| C15, C23 | 0 | Not installed, ceramic capacitors (0805) |
+| C16, C17, C18, C22 | 4 | 22µF ±20%, 6.3V X5R ceramic capacitors (1206) Murata GRM31CR0J226M |
+| C19, C20 | 2 | 0.22µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C224K |
+| C21 | 1 | 1500µF ±20%, 2.5V aluminum electrolytic capacitor (10.3mm x 10.3mm) Nichicon PCF0E152MCL1GS |
+| C24, C27 | 2 | 2200pF ±5%, 50V C0G ceramic capacitors (0805) Murata GRM2165C1H222JA |
+| C28 | 0 | Not installed, capacitor (1206) |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| L1 | 1 | 0.8µH, 12A inductor Coilcraft MSS1048-801NL |
 
 1
 
@@ -59,24 +59,24 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                                |
-|------------------------------|-------|------------------------------------------------------------|
-| L2                           |     1 | 3.3µH, 6.3A inductor Coilcraft MSS1048-332NL               |
-| N1, N2, N3                   |     3 | 30V, 11.6A n-channel MOSFETs (8 SO) Fairchild FDS8880      |
-| N4                           |     1 | 30V, 8.6A/6.3A n-channel MOSFET (8 SO) Fairchild FDS6982AS |
-| PGND (x3), VIN, VOUT1, VOUT2 |     6 | Uninsulated banana jacks                                   |
-| R1, R6                       |     2 | 10 Ω ±5% resistors (0603)                                  |
-| R2, R7, R11                  |     0 | Not installed, resistors (0603)                            |
-| R3, R8                       |     2 | 200k Ω ±1% resistors (0603)                                |
-| R4, R5                       |     2 | 47k Ω ±5% resistors (0603)                                 |
-| R9, R10                      |     2 | 12.1k Ω ±1% resistors (0603)                               |
-| R13                          |     1 | 30.1k Ω ±1% resistor (0603)                                |
-| R14                          |     1 | 16.2k Ω ±1% resistor (0603)                                |
-| R15                          |     1 | 22.1k Ω ±1% resistor (0603)                                |
-| R17                          |     1 | 33k Ω ±1% resistor (0603)                                  |
-| R18                          |     1 | 1.62k Ω ±1% resistor (0603)                                |
-| R19                          |     1 | 20k Ω ±1% resistor (0603)                                  |
-| R20                          |     1 | 45.3k Ω ±1% resistor (0603)                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L2 | 1 | 3.3µH, 6.3A inductor Coilcraft MSS1048-332NL |
+| N1, N2, N3 | 3 | 30V, 11.6A n-channel MOSFETs (8 SO) Fairchild FDS8880 |
+| N4 | 1 | 30V, 8.6A/6.3A n-channel MOSFET (8 SO) Fairchild FDS6982AS |
+| PGND (x3), VIN, VOUT1, VOUT2 | 6 | Uninsulated banana jacks |
+| R1, R6 | 2 | 10 Ω ±5% resistors (0603) |
+| R2, R7, R11 | 0 | Not installed, resistors (0603) |
+| R3, R8 | 2 | 200k Ω ±1% resistors (0603) |
+| R4, R5 | 2 | 47k Ω ±5% resistors (0603) |
+| R9, R10 | 2 | 12.1k Ω ±1% resistors (0603) |
+| R13 | 1 | 30.1k Ω ±1% resistor (0603) |
+| R14 | 1 | 16.2k Ω ±1% resistor (0603) |
+| R15 | 1 | 22.1k Ω ±1% resistor (0603) |
+| R17 | 1 | 33k Ω ±1% resistor (0603) |
+| R18 | 1 | 1.62k Ω ±1% resistor (0603) |
+| R19 | 1 | 20k Ω ±1% resistor (0603) |
+| R20 | 1 | 45.3k Ω ±1% resistor (0603) |
 
 ## Quick Start
 
@@ -91,13 +91,13 @@ Before beginning, the following equipment is needed:
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Nichicon USA                           | 858-824-1515 | www.nichicon-us.com         |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
+| Nichicon USA | 858-824-1515 | www.nichicon-us.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
 
 Note: Indicate that you are using the MAX15023 when contacting these component suppliers.
 
@@ -114,15 +114,15 @@ Note: Indicate that you are using the MAX15023 when contacting these component s
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| R21           |     1 | 10k Ω ±1% resistor (0603)                                               |
-| R24, R25      |     2 | 1.5 Ω 5% resistors (1210) Panasonic ERJ-P14J1R5U                        |
-| R28, R29      |     2 | 49.9 Ω ±1% resistors (0805)                                             |
-| TP1-TP6       |     6 | PC mini red test points                                                 |
-| U1            |     1 | Dual, synchronous step-down controller (24 TQFN-EP*) Maxim MAX15023ETG+ |
-| -             |     3 | Shunts (JU1, JU2, JU3)                                                  |
-| -             |     1 | PCB: MAX15023 Evaluation Kit+                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R21 | 1 | 10k Ω ±1% resistor (0603) |
+| R24, R25 | 2 | 1.5 Ω 5% resistors (1210) Panasonic ERJ-P14J1R5U |
+| R28, R29 | 2 | 49.9 Ω ±1% resistors (0805) |
+| TP1-TP6 | 6 | PC mini red test points |
+| U1 | 1 | Dual, synchronous step-down controller (24 TQFN-EP*) Maxim MAX15023ETG+ |
+| - | 3 | Shunts (JU1, JU2, JU3) |
+| - | 1 | PCB: MAX15023 Evaluation Kit+ |
 
 ## Procedure
 
@@ -158,10 +158,10 @@ input using the power source applied at the VCC and SGND PCB pads. Note that the
 
 ## Table 1. MAX15023 Bias Input Configuration
 
-| SHUNT POSITION   | IN PIN           | MAX15023 IC INPUT RANGE (V)   |
-|------------------|------------------|-------------------------------|
-| 1-2              | Connected to VIN | 9 to 16                       |
-| 2-3              | Connected to VCC | 4.5 to 5.5                    |
+| SHUNT POSITION | IN PIN | MAX15023 IC INPUT RANGE (V) |
+| - | - | - |
+| 1-2 | Connected to VIN | 9 to 16 |
+| 2-3 | Connected to VCC | 4.5 to 5.5 |
 
 ## Configuring the Output Voltages (VOUT1, VOUT2)
 
@@ -211,19 +211,19 @@ The outputs can also be externally controlled, by placing  independent voltage s
 
 Table 2. JU1 Jumper Selection (EN1)
 
-| SHUNT POSITION   | EN1 PIN                       | VOUT1 OUTPUT                       |
-|------------------|-------------------------------|------------------------------------|
-| 1-2              | Connected to VCC              | Enabled                            |
-| 2-3*             | Connected to PGOOD2           | Enabled (power- supply sequencing) |
-| Not installed    | Pulled down to GND through R8 | Disabled                           |
+| SHUNT POSITION | EN1 PIN | VOUT1 OUTPUT |
+| - | - | - |
+| 1-2 | Connected to VCC | Enabled |
+| 2-3* | Connected to PGOOD2 | Enabled (power- supply sequencing) |
+| Not installed | Pulled down to GND through R8 | Disabled |
 
 Table 3. JU2 Jumper Selection (EN2)
 
-| SHUNT POSITION   | EN2 PIN                       | VOUT2 OUTPUT                       |
-|------------------|-------------------------------|------------------------------------|
-| 1-2              | Connected to VCC              | Enabled                            |
-| 2-3*             | Connected to PGOOD1           | Enabled (power- supply sequencing) |
-| Not installed    | Pulled down to GND through R3 | Disabled                           |
+| SHUNT POSITION | EN2 PIN | VOUT2 OUTPUT |
+| - | - | - |
+| 1-2 | Connected to VCC | Enabled |
+| 2-3* | Connected to PGOOD1 | Enabled (power- supply sequencing) |
+| Not installed | Pulled down to GND through R3 | Disabled |
 
 *See the Power-Supply Sequencing section.
 
@@ -233,11 +233,11 @@ The MAX15023 EV kit outputs can be configured for power-supply sequencing by uti
 
 Table 4. Power-Supply Sequencing (JU1, JU2)
 
-| SHUNT POSITION   | SHUNT POSITION   | OUTPUT SEQUENCE OPERATION   |
-|------------------|------------------|-----------------------------|
-| JU1              | JU2              | OUTPUT SEQUENCE OPERATION   |
-| 1-2              | 2-3              | VOUT1, VOUT2                |
-| 2-3              | 1-2              | VOUT2, VOUT1                |
+| SHUNT POSITION | SHUNT POSITION | OUTPUT SEQUENCE OPERATION |
+| - | - | - |
+| JU1 | JU2 | OUTPUT SEQUENCE OPERATION |
+| 1-2 | 2-3 | VOUT1, VOUT2 |
+| 2-3 | 1-2 | VOUT2, VOUT1 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

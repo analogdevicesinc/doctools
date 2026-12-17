@@ -11,15 +11,15 @@ Caution: Do not power up the MAX16831 EV kit without connecting a load to the LE
 
 Warning: Voltages exceeding 42V may exist on the LED+ and LED- output pads.
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                                    |
-|---------------------|-------|--------------------------------------------------------------------------------|
-| C1, C3, C4, C5, C15 |     5 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K            |
-| C2                  |     1 | 1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C105K               |
-| C6, C14             |     2 | 1000pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H102K           |
-| C7                  |     1 | 10µF ±10%, 16V X7R ceramic capacitor (1206) Murata GRM31CR71C106K              |
-| C8                  |     1 | 100µF ±20%, 50V electrolytic capacitor (10.3mm x 10.3mm) Panasonic EEVFCIH101P |
-| C9                  |     1 | 10µF ±10%, 50V X7S ceramic capacitor (1210) Taiyo Yuden UMK325C7106KM          |
-| C10, C11, C12       |     3 | 4.7µF ±10%, 100V X7R ceramic capacitors (2220) Murata GRM55DR61H106K           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C4, C5, C15 | 5 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K |
+| C2 | 1 | 1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C105K |
+| C6, C14 | 2 | 1000pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H102K |
+| C7 | 1 | 10µF ±10%, 16V X7R ceramic capacitor (1206) Murata GRM31CR71C106K |
+| C8 | 1 | 100µF ±20%, 50V electrolytic capacitor (10.3mm x 10.3mm) Panasonic EEVFCIH101P |
+| C9 | 1 | 10µF ±10%, 50V X7S ceramic capacitor (1210) Taiyo Yuden UMK325C7106KM |
+| C10, C11, C12 | 3 | 4.7µF ±10%, 100V X7R ceramic capacitors (2220) Murata GRM55DR61H106K |
 
 Features
 
@@ -34,24 +34,24 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16831EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| C13           |     1 | 0.047µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H473K  |
-| C16, C17      |     2 | 100pF ±5%, 50V C0G ceramic capacitors (0603) Murata GQM1885C1H101J |
-| D1            |     1 | 300mA, 100V diode (SOD123) Diodes Inc. 1N4148W-7-F                 |
-| D2            |     0 | Not installed, diode (SOD123)                                      |
-| D3            |     1 | 3A, 100V Schottky diode (PowerDI) Diodes Inc. PDS3100              |
-| D4            |     1 | 1A, 100V Schottky diode (SMA) Diodes Inc. B1100-13-F               |
-| JU1           |     1 | 2-pin header                                                       |
-| L1            |     0 | Not installed, inductor                                            |
-| L2            |     1 | 10µH, 9.2A inductor Sumida CDEP147NP-100MC-95                      |
-| N1            |     1 | 60V, 3.2An-channelMOSFET(6-pinTSOP) Vishay Si3458DV-E3             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C13 | 1 | 0.047µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H473K |
+| C16, C17 | 2 | 100pF ±5%, 50V C0G ceramic capacitors (0603) Murata GQM1885C1H101J |
+| D1 | 1 | 300mA, 100V diode (SOD123) Diodes Inc. 1N4148W-7-F |
+| D2 | 0 | Not installed, diode (SOD123) |
+| D3 | 1 | 3A, 100V Schottky diode (PowerDI) Diodes Inc. PDS3100 |
+| D4 | 1 | 1A, 100V Schottky diode (SMA) Diodes Inc. B1100-13-F |
+| JU1 | 1 | 2-pin header |
+| L1 | 0 | Not installed, inductor |
+| L2 | 1 | 10µH, 9.2A inductor Sumida CDEP147NP-100MC-95 |
+| N1 | 1 | 60V, 3.2An-channelMOSFET(6-pinTSOP) Vishay Si3458DV-E3 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 
@@ -65,42 +65,42 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|
-| N2            |     1 | 100V, 42A n-channel MOSFET (D-Pak) International Rectifier IRLR3110Z  |
-| N3            |     0 | Not installed, MOSFET (D-Pak)                                         |
-| R1            |     1 | 73.2k Ω ±1% resistor (0603)                                           |
-| R2            |     1 | 12.4k Ω ±1% resistor (0603)                                           |
-| R3            |     1 | 0.1 Ω ±1%, 500mW sense resistor (1206) IRC/TT LRC-LR-1206LF-01-R100-F |
-| R4            |     1 | 100 Ω ±5% resistor (0603)                                             |
-| R5            |     1 | 1 Ω ±5% resistor (0603)                                               |
-| R6, R7        |     2 | 0.04 Ω ±1%,2W sense resistors (2512) IRC/TT LRC-LR-2512LF-01-R040-F   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| N2 | 1 | 100V, 42A n-channel MOSFET (D-Pak) International Rectifier IRLR3110Z |
+| N3 | 0 | Not installed, MOSFET (D-Pak) |
+| R1 | 1 | 73.2k Ω ±1% resistor (0603) |
+| R2 | 1 | 12.4k Ω ±1% resistor (0603) |
+| R3 | 1 | 0.1 Ω ±1%, 500mW sense resistor (1206) IRC/TT LRC-LR-1206LF-01-R100-F |
+| R4 | 1 | 100 Ω ±5% resistor (0603) |
+| R5 | 1 | 1 Ω ±5% resistor (0603) |
+| R6, R7 | 2 | 0.04 Ω ±1%,2W sense resistors (2512) IRC/TT LRC-LR-2512LF-01-R040-F |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                |
-|---------------|-------|------------------------------------------------------------|
-| R8            |     0 | Not installed, resistor (0805)                             |
-| R9            |     1 | 280k Ω ±1% resistor (0603)                                 |
-| R10, R15      |     2 | 4.99k Ω ±1% resistors (0603)                               |
-| R11           |     1 | 1k Ω ±1% resistor (0603)                                   |
-| R12           |     1 | 3.32k Ω ±1% resistor (0603)                                |
-| R13           |     1 | 42.2k Ω ±1% resistor (0603)                                |
-| R14           |     1 | 100k Ω potentiometer (single turn)                         |
-| U1            |     1 | Current-mode HBLED driver (32 TQFN-EP*) Maxim MAX16831ATJ+ |
-| -             |     1 | Shunt (JU1)                                                |
-| -             |     1 | PCB: MAX16831 Evaluation Kit+                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R8 | 0 | Not installed, resistor (0805) |
+| R9 | 1 | 280k Ω ±1% resistor (0603) |
+| R10, R15 | 2 | 4.99k Ω ±1% resistors (0603) |
+| R11 | 1 | 1k Ω ±1% resistor (0603) |
+| R12 | 1 | 3.32k Ω ±1% resistor (0603) |
+| R13 | 1 | 42.2k Ω ±1% resistor (0603) |
+| R14 | 1 | 100k Ω potentiometer (single turn) |
+| U1 | 1 | Current-mode HBLED driver (32 TQFN-EP*) Maxim MAX16831ATJ+ |
+| - | 1 | Shunt (JU1) |
+| - | 1 | PCB: MAX16831 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Diodes, Inc.                           | 805-446-4800 | www.diodes.com              |
-| International Rectifier                | 310-322-3331 | www.irf.com                 |
-| IRC, Inc.                              | 361-992-7900 | www.irctt.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes, Inc. | 805-446-4800 | www.diodes.com |
+| International Rectifier | 310-322-3331 | www.irf.com |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| Sumida Corp.                           | 847-545-6700 | www.sumida.com              |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX16831 when contacting these component suppliers.
 
@@ -186,10 +186,10 @@ Remove the shunt at jumper JU1 to control LED dimming using a digital PWM signal
 
 ## Table 1. MAX16831 LED Dimming Operation (Jumper JU1)
 
-| SHUNT POSITION   | EV KIT DIMMING OPERATION             |
-|------------------|--------------------------------------|
-| Not installed    | PWM signal applied at DIM PCB pad    |
-| Installed        | Analog DC voltage adjusted using R14 |
+| SHUNT POSITION | EV KIT DIMMING OPERATION |
+| - | - |
+| Not installed | PWM signal applied at DIM PCB pad |
+| Installed | Analog DC voltage adjusted using R14 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -257,10 +257,10 @@ Figure 6. MAX16831 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                      | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------|-----------------|
-|                 0 | 11/07           | Initial Release                  | -               |
-|                 1 | 10/08           | Component C9 part number change. | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/07 | Initial Release | - |
+| 1 | 10/08 | Component C9 part number change. | 1 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

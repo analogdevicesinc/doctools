@@ -5,16 +5,16 @@ The MAX8576 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C1, C2        |     2 | 470µF, 35V aluminum electrolytic capacitors Sanyo 35MV470WX             |
-| C3            |     1 | 10µF ±10%, 25V X5S ceramic capacitor (1206) Taiyo Yuden TMK316C106KL    |
-| C4            |     1 | 0.01µF ±20%, 10V X7R ceramic capacitor (0603) Kemet C0603C103M8RAC      |
-| C5            |     1 | 1µF ±20%, 35V X7R ceramic capacitor (1206) Taiyo Yuden GMK316BJ105ML    |
-| C6            |     1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ475MG |
-| C7, C12       |     1 | 0.1µF ±20%, 10V X7R ceramic capacitors (0603) Kemet C0603C104M8RAC      |
-| C8            |     1 | 0.027µF ±10%, 50V X7R ceramic capacitor (0603) Kemet C0603C273K5RAC     |
-| C9, C10       |     2 | 2200µF, 6.3V aluminum electrolytic capacitors Rubycon 6.3MBZ2200M10X20  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 470µF, 35V aluminum electrolytic capacitors Sanyo 35MV470WX |
+| C3 | 1 | 10µF ±10%, 25V X5S ceramic capacitor (1206) Taiyo Yuden TMK316C106KL |
+| C4 | 1 | 0.01µF ±20%, 10V X7R ceramic capacitor (0603) Kemet C0603C103M8RAC |
+| C5 | 1 | 1µF ±20%, 35V X7R ceramic capacitor (1206) Taiyo Yuden GMK316BJ105ML |
+| C6 | 1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ475MG |
+| C7, C12 | 1 | 0.1µF ±20%, 10V X7R ceramic capacitors (0603) Kemet C0603C104M8RAC |
+| C8 | 1 | 0.027µF ±10%, 50V X7R ceramic capacitor (0603) Kemet C0603C273K5RAC |
+| C9, C10 | 2 | 2200µF, 6.3V aluminum electrolytic capacitors Rubycon 6.3MBZ2200M10X20 |
 
 <!-- image -->
 
@@ -32,26 +32,26 @@ The MAX8576 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX8576EVKIT | 0°C to +70°C | 10 µMAX®     |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX8576EVKIT | 0°C to +70°C | 10 µMAX® |
 
 ## MAX8576 Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                |
-|---------------|-------|----------------------------------------------------------------------------|
-| C11           |     1 | 0.01µF ±20%, 25V X5R ceramic capacitor (0603) Kemet C0603C103M3PAC         |
-| C13           |     1 | 3300pF ±20%, 6.3V X7R ceramic capacitor (0603) Kemet C0603C332M9RAC        |
-| D1            |     1 | 100V, 250mA high-speed diode Philips BAS316 (SOD-323)                      |
-| JU1           |     1 | 3-pin header                                                               |
-| L1            |     1 | 1.8µH, 14A, 3.48m Ω inductor Panasonic ETQP2H1R8BFA                        |
-| N1            |     1 | 30V, 12.5m Ω (max) n-channel MOSFET (SO-8) International Rectifier IRF7821 |
-| N2            |     1 | 30V, 3.7m Ω (max) n-channel MOSFET (SO-8) International Rectifier IRF7832  |
-| N3            |     1 | n-channel MOSFET, 2N7002 (SOT23)                                           |
-| R1            |     1 | 6.04k Ω ±1% resistor (0603)                                                |
-| R2            |     1 | 5.11k Ω ±1% resistor (0603)                                                |
-| R3            |     1 | 12.4k Ω ±1% resistor (0603)                                                |
-| R4            |     1 | 1k Ω ±5% resistor (0603)                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C11 | 1 | 0.01µF ±20%, 25V X5R ceramic capacitor (0603) Kemet C0603C103M3PAC |
+| C13 | 1 | 3300pF ±20%, 6.3V X7R ceramic capacitor (0603) Kemet C0603C332M9RAC |
+| D1 | 1 | 100V, 250mA high-speed diode Philips BAS316 (SOD-323) |
+| JU1 | 1 | 3-pin header |
+| L1 | 1 | 1.8µH, 14A, 3.48m Ω inductor Panasonic ETQP2H1R8BFA |
+| N1 | 1 | 30V, 12.5m Ω (max) n-channel MOSFET (SO-8) International Rectifier IRF7821 |
+| N2 | 1 | 30V, 3.7m Ω (max) n-channel MOSFET (SO-8) International Rectifier IRF7832 |
+| N3 | 1 | n-channel MOSFET, 2N7002 (SOT23) |
+| R1 | 1 | 6.04k Ω ±1% resistor (0603) |
+| R2 | 1 | 5.11k Ω ±1% resistor (0603) |
+| R3 | 1 | 12.4k Ω ±1% resistor (0603) |
+| R4 | 1 | 1k Ω ±5% resistor (0603) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -63,32 +63,32 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## MAX8576 Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                               |
-|---------------|-------|-------------------------------------------|
-| R5            |     1 | 20k Ω ±5% resistor (0603)                 |
-| R6            |     1 | 2 Ω ±5% resistor (0603)                   |
-| R7            |     1 | 10 Ω ±5% resistor (0402)                  |
-| R8            |     0 | Not installed, shorted on PC board (0402) |
-| U1            |     1 | MAX8576EUB (10-pin µMAX)                  |
-| None          |     1 | Shunt (position 2)                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R5 | 1 | 20k Ω ±5% resistor (0603) |
+| R6 | 1 | 2 Ω ±5% resistor (0603) |
+| R7 | 1 | 10 Ω ±5% resistor (0402) |
+| R8 | 0 | Not installed, shorted on PC board (0402) |
+| U1 | 1 | MAX8576EUB (10-pin µMAX) |
+| None | 1 | Shunt (position 2) |
 
 ## MAX8578 Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                    |
-|---------------|-------|----------------------------------------------------------------------------------------------------------------|
-| C14           |     1 | 10µF ±20%, 25V X5R ceramic capacitor (1210) Taiyo Yuden TMK325BJ106MM                                          |
-| C15           |     1 | 1µF ±20%, 25V X7R ceramic capacitor (1206) TDK C3216X7R1E105M                                                  |
-| C16           |     1 | 4700pF ±20%, 10V X7R ceramic capacitor (0603) Kemet C0603C472M8RAC                                             |
-| C17           |     1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ475MG                                        |
-| C18           |     1 | 0.1µF ±20%, 10V X7R ceramic capacitor (0603) Kemet C0603C104M8RAC                                              |
-| C19           |     1 | 0.01µF ±20%, 25V X7R ceramic capacitor (0603) Kemet C0603C103M3RAC                                             |
-| C20           |     1 | 47µF ±20%, 6.3V, ESR = 5m Ω , X5R ceramic capacitor (1812) Taiyo Yuden JMK432BJ476MM                           |
-| C21           |     1 | 0.01µF ±20%, 25V X5R ceramic capacitor (0603) Kemet C0603C103M3PAC                                             |
-| C22           |     0 | Not installed (optional, 47µF ±20%, 6.3V, ESR = 5m Ω , X5R ceramic capacitor) (1812) Taiyo Yuden JMK432BJ476MM |
-| C23           |     1 | 1000pF ±20%, 25V X5R ceramic capacitor (0603) Kemet C0603C102M3PAC                                             |
-| D2            |     1 | 100V, 250mA high-speed diode Philips BAS316 (SOD-323)                                                          |
-| JU2           |     1 | 3-pin header                                                                                                   |
-| L2            |     1 | 2.2µH, 7.3A, 9.8m Ω inductor Sumida CDEP104L-2R2                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C14 | 1 | 10µF ±20%, 25V X5R ceramic capacitor (1210) Taiyo Yuden TMK325BJ106MM |
+| C15 | 1 | 1µF ±20%, 25V X7R ceramic capacitor (1206) TDK C3216X7R1E105M |
+| C16 | 1 | 4700pF ±20%, 10V X7R ceramic capacitor (0603) Kemet C0603C472M8RAC |
+| C17 | 1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ475MG |
+| C18 | 1 | 0.1µF ±20%, 10V X7R ceramic capacitor (0603) Kemet C0603C104M8RAC |
+| C19 | 1 | 0.01µF ±20%, 25V X7R ceramic capacitor (0603) Kemet C0603C103M3RAC |
+| C20 | 1 | 47µF ±20%, 6.3V, ESR = 5m Ω , X5R ceramic capacitor (1812) Taiyo Yuden JMK432BJ476MM |
+| C21 | 1 | 0.01µF ±20%, 25V X5R ceramic capacitor (0603) Kemet C0603C103M3PAC |
+| C22 | 0 | Not installed (optional, 47µF ±20%, 6.3V, ESR = 5m Ω , X5R ceramic capacitor) (1812) Taiyo Yuden JMK432BJ476MM |
+| C23 | 1 | 1000pF ±20%, 25V X5R ceramic capacitor (0603) Kemet C0603C102M3PAC |
+| D2 | 1 | 100V, 250mA high-speed diode Philips BAS316 (SOD-323) |
+| JU2 | 1 | 3-pin header |
+| L2 | 1 | 2.2µH, 7.3A, 9.8m Ω inductor Sumida CDEP104L-2R2 |
 
 ## Procedure (MAX8576)
 
@@ -108,18 +108,18 @@ The MAX8576 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## MAX8578 Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                |
-|---------------|-------|----------------------------------------------------------------------------|
-| N4            |     1 | 30V, 18m Ω (max) n-channel MOSFET (SO-8) International Rectifier IRF7807Z  |
-| N5            |     1 | 30V, 12.5m Ω (max) n-channel MOSFET (SO-8) International Rectifier IRF7821 |
-| R9            |     1 | 6.04k Ω ±1% resistor (0603)                                                |
-| R10           |     1 | 2.49k Ω ±1% resistor (0603)                                                |
-| R11           |     1 | 12.4k Ω ±1% resistor (0603)                                                |
-| R12           |     1 | 2 Ω ±5% resistor (0603)                                                    |
-| R13           |     0 | Not installed, shorted on PC board, resistor (0402)                        |
-| U2            |     1 | MAX8578EUB (10-pin µMAX)                                                   |
-| None          |     1 | Shunt (position 2)                                                         |
-| None          |     1 | MAX8576 EV kit PC board                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| N4 | 1 | 30V, 18m Ω (max) n-channel MOSFET (SO-8) International Rectifier IRF7807Z |
+| N5 | 1 | 30V, 12.5m Ω (max) n-channel MOSFET (SO-8) International Rectifier IRF7821 |
+| R9 | 1 | 6.04k Ω ±1% resistor (0603) |
+| R10 | 1 | 2.49k Ω ±1% resistor (0603) |
+| R11 | 1 | 12.4k Ω ±1% resistor (0603) |
+| R12 | 1 | 2 Ω ±5% resistor (0603) |
+| R13 | 0 | Not installed, shorted on PC board, resistor (0402) |
+| U2 | 1 | MAX8578EUB (10-pin µMAX) |
+| None | 1 | Shunt (position 2) |
+| None | 1 | MAX8576 EV kit PC board |
 
 ## Quick Start
 
@@ -136,18 +136,18 @@ The MAX8576 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE                        |
-|-------------------------|--------------|--------------------------------|
-| Central Semiconductor   | 631-435-1110 | www.centralsemi.com            |
-| International Rectifier | 800-341-0392 | www.irf.com                    |
-| Kemet                   | 864-963-6300 | www.kemet.com                  |
-| Panasonic               | 402-564-3131 | www.panasonic.com              |
-| Philips                 | 800-447-1500 | www.semiconductors.philips.com |
-| Rubycon                 | 408-467-3864 | www.rubycon.com                |
-| Sanyo                   | 619-661-6835 | www.sanyo.com                  |
-| Sumida                  | 847-956-0666 | www.sumida.com                 |
-| Taiyo Yuden             | 408-573-4150 | www.t-yuden.com                |
-| TDK                     | 888-835-6646 | www.component.tdk.com          |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| International Rectifier | 800-341-0392 | www.irf.com |
+| Kemet | 864-963-6300 | www.kemet.com |
+| Panasonic | 402-564-3131 | www.panasonic.com |
+| Philips | 800-447-1500 | www.semiconductors.philips.com |
+| Rubycon | 408-467-3864 | www.rubycon.com |
+| Sanyo | 619-661-6835 | www.sanyo.com |
+| Sumida | 847-956-0666 | www.sumida.com |
+| Taiyo Yuden | 408-573-4150 | www.t-yuden.com |
+| TDK | 888-835-6646 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX8576 when contacting these suppliers.
 

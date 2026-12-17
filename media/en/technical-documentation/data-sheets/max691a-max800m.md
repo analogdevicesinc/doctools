@@ -33,17 +33,17 @@ MaxCap is a registered trademark of Kanthal Globar, Inc.
 
 ## Ordering Information
 
-| PART        | TEMP RANGE     | PIN- PACKAGE   |
-|-------------|----------------|----------------|
-| MAX691 ACUE | -0°C to +70°C  | 16 TSSOP       |
-| MAX691ACSE  | -0°C to +70°C  | 16 Narrow SO   |
-| MAX691ACWE  | -0°C to +70°C  | 16 Wide SO     |
-| MAX691ACPE  | -0°C to +70°C  | 16 Plastic DIP |
-| MAX691AC/D  | -0°C to +70°C  | Dice*          |
-| MAX691AEUE  | -0°C to +70°C  | 16 TSSOP       |
-| MAX691AESE  | -40°C to +85°C | 16 Narrow SO   |
-| MAX691AEWE  | -40°C to +85°C | 16 Wide SO     |
-| MAX691AEPE  | -40°C to +85°C | 16 Plastic DIP |
+| PART | TEMP RANGE | PIN- PACKAGE |
+| - | - | - |
+| MAX691 ACUE | -0°C to +70°C | 16 TSSOP |
+| MAX691ACSE | -0°C to +70°C | 16 Narrow SO |
+| MAX691ACWE | -0°C to +70°C | 16 Wide SO |
+| MAX691ACPE | -0°C to +70°C | 16 Plastic DIP |
+| MAX691AC/D | -0°C to +70°C | Dice* |
+| MAX691AEUE | -0°C to +70°C | 16 TSSOP |
+| MAX691AESE | -40°C to +85°C | 16 Narrow SO |
+| MAX691AEWE | -40°C to +85°C | 16 Wide SO |
+| MAX691AEPE | -40°C to +85°C | 16 Plastic DIP |
 
 Ordering Information continued at end of data sheet. * Dice are specified at T A  = +25°C, DC parameters only. Devices in PDIP, SO, and TSSOP packages are available in both leaded and lead-free packaging. Specify lead free by adding the + symbol at the end of the part number when ordering. Lead free not available for CERDIP package.
 
@@ -57,19 +57,19 @@ Ordering Information continued at end of data sheet. * Dice are specified at T A
 
 ## Absolute Maximum Ratings
 
-| Terminal Voltage (with respect to GND) V CC ......................................................................-0.3V to +6V V VBATT .................................................................-0.3V to All Other Inputs....................................-0.3V to (V OUT + Input Current V CC V CC VBATT VBATT GND, BATT All Other Outputs ............................................................25mA   | Continuous Power Dissipation (T A = +70°C)                                |
-|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
-|                                                                                                                                                                                                                                                                                                                                                                                                                           | TSSOP (derate 6.70mW/°C above +70°C)..................533mW               |
-| +6V                                                                                                                                                                                                                                                                                                                                                                                                                       | Narrow SO (derate 8.70mW/°C above +70°C) ...........696mW                 |
-| 0.3V)                                                                                                                                                                                                                                                                                                                                                                                                                     | Wide SO (derate 9.52mW/°C above +70°C)...............762mW                |
-|                                                                                                                                                                                                                                                                                                                                                                                                                           | Plastic DIP (derate 10.53mW/°C above +70°C) ..........842mW               |
-| Peak..........................................................................1.0A                                                                                                                                                                                                                                                                                                                                        | CERDIP (derate 10.00mW/°C above +70°C)..............800mW                 |
-| Continuous............................................................250mA                                                                                                                                                                                                                                                                                                                                               | Operating Temperature Ranges                                              |
-| Peak..................................................................250mA                                                                                                                                                                                                                                                                                                                                               | MAX69_AC_ _/MAX800_C_ _............................0°C to +70°C           |
-| Continuous..........................................................25mA                                                                                                                                                                                                                                                                                                                                                  | MAX69_AE_ _/MAX800_E_ _.........................-40°C to +85°C            |
-| ON.............................................................100mA                                                                                                                                                                                                                                                                                                                                                      | MAX69_AMJE................................................-55°C to +125°C |
-|                                                                                                                                                                                                                                                                                                                                                                                                                           | Storage Temperature Range .............................-65°C to +160°C    |
-|                                                                                                                                                                                                                                                                                                                                                                                                                           | Lead Temperature (soldering, 10s) .................................+300°C |
+| Terminal Voltage (with respect to GND) V CC ......................................................................-0.3V to +6V V VBATT .................................................................-0.3V to All Other Inputs....................................-0.3V to (V OUT + Input Current V CC V CC VBATT VBATT GND, BATT All Other Outputs ............................................................25mA | Continuous Power Dissipation (T A = +70°C) |
+| - | - |
+|  | TSSOP (derate 6.70mW/°C above +70°C)..................533mW |
+| +6V | Narrow SO (derate 8.70mW/°C above +70°C) ...........696mW |
+| 0.3V) | Wide SO (derate 9.52mW/°C above +70°C)...............762mW |
+|  | Plastic DIP (derate 10.53mW/°C above +70°C) ..........842mW |
+| Peak..........................................................................1.0A | CERDIP (derate 10.00mW/°C above +70°C)..............800mW |
+| Continuous............................................................250mA | Operating Temperature Ranges |
+| Peak..................................................................250mA | MAX69_AC_ _/MAX800_C_ _............................0°C to +70°C |
+| Continuous..........................................................25mA | MAX69_AE_ _/MAX800_E_ _.........................-40°C to +85°C |
+| ON.............................................................100mA | MAX69_AMJE................................................-55°C to +125°C |
+|  | Storage Temperature Range .............................-65°C to +160°C |
+|  | Lead Temperature (soldering, 10s) .................................+300°C |
 
 Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanent damage to the device. These are stress ratings only, and functional operation of the device at these or any other conditions beyond those indicated in the operational sections of the specifications is not implied. Exposure to absolute maximum rating conditions for extended periods may affect device reliability.
 
@@ -77,30 +77,30 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (MAX691A, MAX800L: V CC  = +4.75V to +5.5V; MAX693A, MAX800M: V CC  = +4.5V to +5.5V; V VBATT  = 2.8V, T A  = T MIN  to T MAX , unless otherwise noted.
 
-| PARAMETER                                                         | CONDITIONS                             | CONDITIONS                             | CONDITIONS                             | MIN            | TYP            | MAX           | UNITS   |
-|-------------------------------------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|----------------|----------------|---------------|---------|
-| Operating Voltage Range, V CC , V VBATT (Note 1)                  |                                        |                                        |                                        | 0              | 0              | 5.5           | V       |
-| V OUT Output                                                      |                                        | I OUT = 25mA                           | I OUT = 25mA                           | V CC - 0.05    | V CC - 0.02    |               | V       |
-| V OUT Output                                                      |                                        | I OUT = 250mA                          | MAX69_AC                               | V CC - 0.3     | V CC - 0.2     |               | V       |
-| V OUT Output                                                      |                                        | I OUT = 250mA                          | MAX69_AE, MAX800_C/E                   | V CC - 0.35    | V CC - 0.2     |               | V       |
-| V OUT Output                                                      |                                        | I OUT = 250mA                          | MAX69_A/M                              | V CC - 0.40    | V CC - 0.40    | V CC - 0.40   | V       |
-| V OUT Output                                                      |                                        | I OUT = 210mA                          | MAX69_AC/AE, MAX800_C/E                | V CC - 0.3V    | V CC - 0.17    |               | V       |
-| V CC -to-V OUT On-Resistance                                      |                                        | MAX69_AC, MAX800_C                     | MAX69_AC, MAX800_C                     |                | 0.8            | 1.2           |         |
-| V CC -to-V OUT On-Resistance                                      |                                        | MAX69_AE, MAX800_E                     | MAX69_AE, MAX800_E                     |                | 0.8            | 1.4           | Ω       |
-| V CC -to-V OUT On-Resistance                                      |                                        | MAX69_A/M                              | MAX69_A/M                              |                | 0.8            | 1.6           |         |
-| V OUT in Battery-Backup Mode                                      |                                        |                                        |                                        | V VBATT - 0.3  | V VBATT - 0.3  |               | V       |
-| V OUT in Battery-Backup Mode                                      | VBATT OUT V VBATT = 2.8V, I OUT = 10mA | VBATT OUT V VBATT = 2.8V, I OUT = 10mA | VBATT OUT V VBATT = 2.8V, I OUT = 10mA | V VBATT - 0.25 | V VBATT - 0.25 |               | V       |
-| V OUT in Battery-Backup Mode                                      | V VBATT = 2.0V, I OUT = 5mA            | V VBATT = 2.0V, I OUT = 5mA            | V VBATT = 2.0V, I OUT = 5mA            | V VBATT - 0.15 | V VBATT - 0.15 |               | V       |
-| VBATT-to-V OUT                                                    |                                        |                                        |                                        |                |                | 15            | Ω       |
-| VBATT-to-V OUT                                                    | V VBATT = 2.8V                         | V VBATT = 2.8V                         | V VBATT = 2.8V                         |                |                | 25            | Ω       |
-| On-Resistance                                                     |                                        |                                        |                                        |                |                | 30            |         |
-| Supply Current in Normal Operating Mode (excludes I OUT )         |                                        | 1V                                     |                                        |                | 30             | 100           | µA      |
-| Supply Current in Battery- Backup Mode (excludes I OUT ) (Note 2) |                                        | T A = +25°C                            | T A = +25°C                            |                | 0.04           | 1             | µA      |
-| Supply Current in Battery- Backup Mode (excludes I OUT ) (Note 2) |                                        | T A = T MIN + T MIN                    | T A = T MIN + T MIN                    |                |                | 5             | µA      |
-| VBATT Standby Current (Note 3)                                    |                                        | ≤ T A = +25°C                          | ≤ T A = +25°C                          | -0.1           | -0.1           | 0.02          | µA      |
-| VBATT Standby Current (Note 3)                                    |                                        | T A = T MIN + T MIN                    | T A = T MIN + T MIN                    | -1.0           | -1.0           | 0.02          |         |
-| Battery Switchover Threshold                                      |                                        |                                        |                                        | V VBATT + 0.3  | V VBATT + 0.3  | V VBATT + 0.3 | V       |
-| Battery Switchover Threshold                                      | Power-down                             | Power-down                             | Power-down                             | V VBATT - 0.3  | V VBATT - 0.3  | V VBATT - 0.3 | V       |
+| PARAMETER | CONDITIONS | CONDITIONS | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| Operating Voltage Range, V CC , V VBATT (Note 1) |  |  |  | 0 | 0 | 5.5 | V |
+| V OUT Output |  | I OUT = 25mA | I OUT = 25mA | V CC - 0.05 | V CC - 0.02 |  | V |
+| V OUT Output |  | I OUT = 250mA | MAX69_AC | V CC - 0.3 | V CC - 0.2 |  | V |
+| V OUT Output |  | I OUT = 250mA | MAX69_AE, MAX800_C/E | V CC - 0.35 | V CC - 0.2 |  | V |
+| V OUT Output |  | I OUT = 250mA | MAX69_A/M | V CC - 0.40 | V CC - 0.40 | V CC - 0.40 | V |
+| V OUT Output |  | I OUT = 210mA | MAX69_AC/AE, MAX800_C/E | V CC - 0.3V | V CC - 0.17 |  | V |
+| V CC -to-V OUT On-Resistance |  | MAX69_AC, MAX800_C | MAX69_AC, MAX800_C |  | 0.8 | 1.2 |  |
+| V CC -to-V OUT On-Resistance |  | MAX69_AE, MAX800_E | MAX69_AE, MAX800_E |  | 0.8 | 1.4 | Ω |
+| V CC -to-V OUT On-Resistance |  | MAX69_A/M | MAX69_A/M |  | 0.8 | 1.6 |  |
+| V OUT in Battery-Backup Mode |  |  |  | V VBATT - 0.3 | V VBATT - 0.3 |  | V |
+| V OUT in Battery-Backup Mode | VBATT OUT V VBATT = 2.8V, I OUT = 10mA | VBATT OUT V VBATT = 2.8V, I OUT = 10mA | VBATT OUT V VBATT = 2.8V, I OUT = 10mA | V VBATT - 0.25 | V VBATT - 0.25 |  | V |
+| V OUT in Battery-Backup Mode | V VBATT = 2.0V, I OUT = 5mA | V VBATT = 2.0V, I OUT = 5mA | V VBATT = 2.0V, I OUT = 5mA | V VBATT - 0.15 | V VBATT - 0.15 |  | V |
+| VBATT-to-V OUT |  |  |  |  |  | 15 | Ω |
+| VBATT-to-V OUT | V VBATT = 2.8V | V VBATT = 2.8V | V VBATT = 2.8V |  |  | 25 | Ω |
+| On-Resistance |  |  |  |  |  | 30 |  |
+| Supply Current in Normal Operating Mode (excludes I OUT ) |  | 1V |  |  | 30 | 100 | µA |
+| Supply Current in Battery- Backup Mode (excludes I OUT ) (Note 2) |  | T A = +25°C | T A = +25°C |  | 0.04 | 1 | µA |
+| Supply Current in Battery- Backup Mode (excludes I OUT ) (Note 2) |  | T A = T MIN + T MIN | T A = T MIN + T MIN |  |  | 5 | µA |
+| VBATT Standby Current (Note 3) |  | ≤ T A = +25°C | ≤ T A = +25°C | -0.1 | -0.1 | 0.02 | µA |
+| VBATT Standby Current (Note 3) |  | T A = T MIN + T MIN | T A = T MIN + T MIN | -1.0 | -1.0 | 0.02 |  |
+| Battery Switchover Threshold |  |  |  | V VBATT + 0.3 | V VBATT + 0.3 | V VBATT + 0.3 | V |
+| Battery Switchover Threshold | Power-down | Power-down | Power-down | V VBATT - 0.3 | V VBATT - 0.3 | V VBATT - 0.3 | V |
 
 ## Microprocessor Supervisory Circuits
 
@@ -110,43 +110,43 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (MAX691A, MAX800L: V CC  = +4.75V to +5.5V; MAX693A, MAX800M: V CC  = +4.5V to +5.5V; V VBATT  = 2.8V, T A  = T MIN  to T MAX , unless otherwise noted.
 
-| PARAMETER                                            | CONDITIONS                                         | MIN         |   TYP |   MAX | UNITS        |
-|------------------------------------------------------|----------------------------------------------------|-------------|-------|-------|--------------|
-| Battery Switchover Hysteresis                        |                                                    |             |    60 |       | mV           |
-| BATT ON Output Low                                   | I SINK = 3.2mA                                     |             |   0.1 |   0.4 | V            |
-| Voltage                                              | I SINK = 25mA                                      |             |   0.7 |   1.5 | V            |
-| BATT ON Output                                       | Sink current                                       |             |    60 |   100 | mA           |
-| Short-Circuit Current                                | Source current                                     | 1           |    15 |   100 | µA           |
-| RESET AND WATCHDOG TIMER                             | RESET AND WATCHDOG TIMER                           |             |       |       |              |
-| Reset Threshold Voltage                              | MAX691A, MAX800L                                   | 4.50        |  4.65 |  4.75 | V            |
-| Reset Threshold Voltage                              | MAX693A, MAX800M                                   | 4.25        |  4.40 |  4.50 | V            |
-| Reset Threshold Voltage                              | MAX800L, T A = +25°C, V CC falling                 | 4.55        |       |  4.70 | V            |
-| Reset Threshold Voltage                              | MAX800M, T A = +25°C, V CC falling                 | 4.30        |       |  4.45 | V            |
-| Reset Threshold Hysteresis                           |                                                    |             |    15 |       | mV           |
-| V CC to RESET Delay                                  | Power-down                                         |             |    80 |       | µs           |
-| LOW LINE -to- RESET Delay                            |                                                    |             |   800 |       | ns           |
-| Reset Active Timeout Period, Internal Oscillator     | Power-up                                           | 140         |   200 |   280 | ms           |
-| Reset Active Timeout Period, External Clock (Note 4) | Power-up                                           |             |  2048 |       | Clock Cycles |
-| Watchdog Timeout Period, Internal Oscillator         | Long period                                        | 1.0         |   1.6 |  2.25 | sec          |
-| Watchdog Timeout Period, Internal Oscillator         | Short period                                       | 70          |   100 |   140 | ms           |
-| Watchdog Timeout Period,                             | Long period                                        |             |  4096 |       | Clock        |
-| External Clock (Note 4)                              | Short period                                       |             |  1024 |       | Cycles       |
-| Minimum Watchdog Input Pulse Width                   | V IL = 0.8V, V IH = 0.75 x V CC                    | 100         |       |       | ns           |
-| RESET Output Voltage                                 | I SINK = 50μA, V CC = 1V, VBATT = 0V, V CC falling |             | 0.004 |   0.3 | V            |
-| RESET Output Voltage                                 | I SINK = 3.2mA, V CC = 4.25V                       |             |   0.1 |   0.4 | V            |
-| RESET Output Voltage                                 | I SOURCE = 1.6mA, V CC = 5V                        | 3.5         |       |       | V            |
-| RESET Output Short-Circuit Current                   | Output source current                              |             |     7 |    20 | mA           |
-| RESET Output Voltage Low (Note 5)                    | I SINK = 3.2mA                                     | 0.1         |   0.4 |       | V            |
-| LOW LINE Output Voltage                              | I SINK = 3.2mA, V CC = 4.25V                       |             |       |   0.4 | V            |
-| LOW LINE Output Voltage                              | I SOURCE = 1μA, V CC = 5V                          | 3.5         |       |       |              |
-| LOW LINE Output Short-Circuit Current                | Output source current                              | 1           |    15 |   100 | µA           |
-|                                                      | I SINK = 3.2mA                                     |             |       |   0.4 |              |
-| WDO Output Voltage                                   | I SOURCE = 500μA, V CC = 5V                        | 3.5         |       |       |              |
-| WDO Output Short-Circuit Current                     | Output source current                              |             |     3 |    10 | mA           |
-| WDI Threshold Voltage                                | V IH                                               | 0.75 x V CC |       |       |              |
-| (Note 6)                                             | V IL                                               |             |       |   0.8 | V            |
-| WDI Input Current                                    | WDI = 0V                                           | -50         |   -10 |       |              |
-|                                                      | WDI = V OUT                                        |             |    20 |    50 | µA           |
+| PARAMETER | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - |
+| Battery Switchover Hysteresis |  |  | 60 |  | mV |
+| BATT ON Output Low | I SINK = 3.2mA |  | 0.1 | 0.4 | V |
+| Voltage | I SINK = 25mA |  | 0.7 | 1.5 | V |
+| BATT ON Output | Sink current |  | 60 | 100 | mA |
+| Short-Circuit Current | Source current | 1 | 15 | 100 | µA |
+| RESET AND WATCHDOG TIMER | RESET AND WATCHDOG TIMER |  |  |  |  |
+| Reset Threshold Voltage | MAX691A, MAX800L | 4.50 | 4.65 | 4.75 | V |
+| Reset Threshold Voltage | MAX693A, MAX800M | 4.25 | 4.40 | 4.50 | V |
+| Reset Threshold Voltage | MAX800L, T A = +25°C, V CC falling | 4.55 |  | 4.70 | V |
+| Reset Threshold Voltage | MAX800M, T A = +25°C, V CC falling | 4.30 |  | 4.45 | V |
+| Reset Threshold Hysteresis |  |  | 15 |  | mV |
+| V CC to RESET Delay | Power-down |  | 80 |  | µs |
+| LOW LINE -to- RESET Delay |  |  | 800 |  | ns |
+| Reset Active Timeout Period, Internal Oscillator | Power-up | 140 | 200 | 280 | ms |
+| Reset Active Timeout Period, External Clock (Note 4) | Power-up |  | 2048 |  | Clock Cycles |
+| Watchdog Timeout Period, Internal Oscillator | Long period | 1.0 | 1.6 | 2.25 | sec |
+| Watchdog Timeout Period, Internal Oscillator | Short period | 70 | 100 | 140 | ms |
+| Watchdog Timeout Period, | Long period |  | 4096 |  | Clock |
+| External Clock (Note 4) | Short period |  | 1024 |  | Cycles |
+| Minimum Watchdog Input Pulse Width | V IL = 0.8V, V IH = 0.75 x V CC | 100 |  |  | ns |
+| RESET Output Voltage | I SINK = 50μA, V CC = 1V, VBATT = 0V, V CC falling |  | 0.004 | 0.3 | V |
+| RESET Output Voltage | I SINK = 3.2mA, V CC = 4.25V |  | 0.1 | 0.4 | V |
+| RESET Output Voltage | I SOURCE = 1.6mA, V CC = 5V | 3.5 |  |  | V |
+| RESET Output Short-Circuit Current | Output source current |  | 7 | 20 | mA |
+| RESET Output Voltage Low (Note 5) | I SINK = 3.2mA | 0.1 | 0.4 |  | V |
+| LOW LINE Output Voltage | I SINK = 3.2mA, V CC = 4.25V |  |  | 0.4 | V |
+| LOW LINE Output Voltage | I SOURCE = 1μA, V CC = 5V | 3.5 |  |  |  |
+| LOW LINE Output Short-Circuit Current | Output source current | 1 | 15 | 100 | µA |
+|  | I SINK = 3.2mA |  |  | 0.4 |  |
+| WDO Output Voltage | I SOURCE = 500μA, V CC = 5V | 3.5 |  |  |  |
+| WDO Output Short-Circuit Current | Output source current |  | 3 | 10 | mA |
+| WDI Threshold Voltage | V IH | 0.75 x V CC |  |  |  |
+| (Note 6) | V IL |  |  | 0.8 | V |
+| WDI Input Current | WDI = 0V | -50 | -10 |  |  |
+|  | WDI = V OUT |  | 20 | 50 | µA |
 
 ## Microprocessor Supervisory Circuits
 
@@ -156,33 +156,33 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (MAX691A, MAX800L: V CC  = +4.75V to +5.5V; MAX693A, MAX800M: V CC  = +4.5V to +5.5V; V VBATT  = 2.8V, T A  = T MIN  to T MAX , unless otherwise noted.
 
-| PARAMETER                                   | CONDITIONS                                 | MIN         | TYP         | MAX   | UNITS   |
-|---------------------------------------------|--------------------------------------------|-------------|-------------|-------|---------|
-| POWER-FAIL COMPARATOR                       | POWER-FAIL COMPARATOR                      |             |             |       |         |
-| PFI Input Threshold                         | MAX69_AC/AE/AM, V CC = 5V                  | 1.2         | 1.25        | 1.3   | V       |
-| PFI Input Threshold                         | MAX800_C/E, V CC = 5V                      | 1.225       | 1.25        | 1.275 | V       |
-| PFI Leakage Current                         |                                            |             | ±0.01       | ±25   | nA      |
-| PFO Output Voltage                          | I SINK = 3.2mA                             |             |             | 0.4   | V       |
-| PFO Output Voltage                          | I SOURCE = 1μA, V CC = 5V                  | 3.5         |             |       | V       |
-| PFO Output Short-Circuit Current            | Output source current                      | 1           | 15          | 100   | µA      |
-| PFI-to-PFO Delay                            | V IN = -20mV, V OD = 15mV                  |             | 25          |       | µs      |
-| PFI-to-PFO Delay                            | V IN = 20mV, V OD = 15mV                   |             | 60          |       | µs      |
-| CHIP-ENABLE GATING                          | CHIP-ENABLE GATING                         |             |             |       |         |
-| CE IN Leakage Current                       | Disable mode                               |             | ±0.005      | ±1    | μA      |
-| CE IN-to- CE OUT Resistance (Note 7)        | Enable mode                                |             | 75          | 150   | Ω       |
-| CE OUT Short-Circuit Current (Reset Active) | Disable mode, CE OUT = 0V                  | 0.1         | 0.75        | 2.0   | mA      |
-| CE IN-to- CE OUT Propagation Delay (Note 8) | 50Ω source impedance driver, C LOAD = 50pF |             | 6           | 10    | ns      |
-| CE OUT Output-Voltage                       | V CC = 5V, I OUT = -100μA                  | 3.5         |             |       | V       |
-| High (Reset Active)                         | V CC = 0V, VBATT = 2.8V, I OUT = 1μA       | 2.7         |             |       | V       |
-| RESET-to- CE OUT Delay                      | Power-down                                 |             | 12          |       | µs      |
-| INTERNAL OSCILLATOR                         | INTERNAL OSCILLATOR                        |             |             |       |         |
-| OSC IN Leakage Current                      | OSC SEL = 0V                               |             | 0.10        | ±5    | µA      |
-| OSC IN Input Pullup Current                 | OSC SEL = V OUT or floating, OSC IN = 0V   |             | 10          | 100   | μA      |
-| OSC SEL Input Pullup Current                | OSC SEL = 0V                               |             | 10          | 100   | μA      |
-| OSC IN Frequency Range                      | OSC SEL = 0V                               |             | 50          |       | kHz     |
-| OSC IN External Oscillator                  | V IH                                       | V OUT - 0.3 | V OUT - 0.6 |       | V       |
-| Threshold Voltage                           | V IL                                       |             | 3.65        | 2.00  | V       |
-| OSC IN Frequency with External Capacitor    | OSC SEL = 0V, COSC = 47pF                  |             | 100         |       | kHz     |
+| PARAMETER | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - |
+| POWER-FAIL COMPARATOR | POWER-FAIL COMPARATOR |  |  |  |  |
+| PFI Input Threshold | MAX69_AC/AE/AM, V CC = 5V | 1.2 | 1.25 | 1.3 | V |
+| PFI Input Threshold | MAX800_C/E, V CC = 5V | 1.225 | 1.25 | 1.275 | V |
+| PFI Leakage Current |  |  | ±0.01 | ±25 | nA |
+| PFO Output Voltage | I SINK = 3.2mA |  |  | 0.4 | V |
+| PFO Output Voltage | I SOURCE = 1μA, V CC = 5V | 3.5 |  |  | V |
+| PFO Output Short-Circuit Current | Output source current | 1 | 15 | 100 | µA |
+| PFI-to-PFO Delay | V IN = -20mV, V OD = 15mV |  | 25 |  | µs |
+| PFI-to-PFO Delay | V IN = 20mV, V OD = 15mV |  | 60 |  | µs |
+| CHIP-ENABLE GATING | CHIP-ENABLE GATING |  |  |  |  |
+| CE IN Leakage Current | Disable mode |  | ±0.005 | ±1 | μA |
+| CE IN-to- CE OUT Resistance (Note 7) | Enable mode |  | 75 | 150 | Ω |
+| CE OUT Short-Circuit Current (Reset Active) | Disable mode, CE OUT = 0V | 0.1 | 0.75 | 2.0 | mA |
+| CE IN-to- CE OUT Propagation Delay (Note 8) | 50Ω source impedance driver, C LOAD = 50pF |  | 6 | 10 | ns |
+| CE OUT Output-Voltage | V CC = 5V, I OUT = -100μA | 3.5 |  |  | V |
+| High (Reset Active) | V CC = 0V, VBATT = 2.8V, I OUT = 1μA | 2.7 |  |  | V |
+| RESET-to- CE OUT Delay | Power-down |  | 12 |  | µs |
+| INTERNAL OSCILLATOR | INTERNAL OSCILLATOR |  |  |  |  |
+| OSC IN Leakage Current | OSC SEL = 0V |  | 0.10 | ±5 | µA |
+| OSC IN Input Pullup Current | OSC SEL = V OUT or floating, OSC IN = 0V |  | 10 | 100 | μA |
+| OSC SEL Input Pullup Current | OSC SEL = 0V |  | 10 | 100 | μA |
+| OSC IN Frequency Range | OSC SEL = 0V |  | 50 |  | kHz |
+| OSC IN External Oscillator | V IH | V OUT - 0.3 | V OUT - 0.6 |  | V |
+| Threshold Voltage | V IL |  | 3.65 | 2.00 | V |
+| OSC IN Frequency with External Capacitor | OSC SEL = 0V, COSC = 47pF |  | 100 |  | kHz |
 
 Note 1: Either V CC  or VBATT can go to 0V, if the other is greater than 2.0V.
 
@@ -226,24 +226,24 @@ Note 7: The chip-enable resistance is tested with V CC  = +4.75V for the MAX691A
 
 ## Pin Description
 
-|   PIN | NAME     | FUNCTION                                                                                                                                                                                                                                                                                                                                                                                                                             |
-|-------|----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     1 | VBATT    | Battery-Backup Input. Connect to external battery or capacitor and charging circuit. If backup battery is not used, connect to GND.                                                                                                                                                                                                                                                                                                  |
-|     2 | V OUT    | Output Supply Voltage. When V CC is greater than VBATT and above the reset threshold, V OUT connects to V CC . When V CC falls below VBATT and is below the reset threshold, V OUT connects to VBATT. Connect a 0.1µF capacitor from V OUT to GND. Connect V OUT to V CC if no backup battery is used.                                                                                                                               |
-|     3 | V CC     | Input Supply Voltage, 5V Input.                                                                                                                                                                                                                                                                                                                                                                                                      |
-|     4 | GND      | Ground. 0V reference for all signals.                                                                                                                                                                                                                                                                                                                                                                                                |
-|     5 | BATT ON  | Battery-On Output. When V OUT switches to VBATT, BATT ON goes high. When V OUT switches to V CC, BATT ON goes low. Connect the base of a PNP through a current-limiting resistor to BATT ON for V OUT current require- ments greater than 250mA.                                                                                                                                                                                     |
-|     6 | LOW LINE | LOW LINE output goes low when V CC falls below the reset threshold. It returns high as soon as V CC rises above the reset threshold.                                                                                                                                                                                                                                                                                                 |
-|     7 | OSC IN   | External Oscillator Input. When OSC SEL is unconnected or driven high, a 10µA pull-up connects from V OUT to OSC IN, the internal oscillator sets the reset and watchdog timeout periods, and OSC IN selects between fast and slow watchdog timeout periods. When OSC SEL is driven low, the reset and watchdog timeout periods may be set either by a capacitor from OSC IN to ground or by an external clock at OSC IN (Figure 3). |
-|     8 | OSC SEL  | Oscillator Select. When OSC SEL is unconnected or driven high, the internal oscillator sets the reset delay and watchdog timeout period. When OSC SEL is low, the external oscillator input (OSC IN) is enabled (Table 1). OSC SEL has a 10µA internal pull-up.                                                                                                                                                                      |
-|     9 | PFI      | Power-Fail Input. This is the noninverting input to the power-fail comparator. When PFI is less than 1.25V, PFO goes low. When PFI is not used, connect PFI to GND or V OUT .                                                                                                                                                                                                                                                        |
-|    10 | PFO      | Power-Fail Output. This is the output of the power-fail comparator. PFO goes low when PFI is less than 1.25V. This is an uncommitted comparator, and has no effect on any other internal circuitry.                                                                                                                                                                                                                                  |
-|    11 | WDI      | Watchdog Input. WDI is a three-level input. If WDI remains either high or low for longer than the watchdog time- out period, WDO goes low and reset is asserted for the reset timeout period. WDO remains low until the next tran- sition at WDI. Leaving WDI unconnected disables the watchdog function. WDI connects to an internal voltage divider between V OUT and GND, which sets it to mid-supply when left unconnected.      |
-|    12 | CE OUT   | Chip-Enable Output. CE OUT goes low only when CE IN is low and V CC is above the reset threshold. If CE IN is low when reset is asserted, CE OUT will stay low for 15µs or until CE IN goes high, whichever occurs first.                                                                                                                                                                                                            |
-|    13 | CE IN    | Chip-Enable Input. The input to chip-enable gating circuit. If CE IN is not used, connect CE IN to GND or V OUT.                                                                                                                                                                                                                                                                                                                     |
-|    14 | WDO      | Watchdog Output. If WDI remains high or low longer than the watchdog timeout period, WDO goes low and reset is asserted for the reset timeout period. WDO returns high on the next transition at WDI. WDO remains high if WDI is unconnected.                                                                                                                                                                                        |
-|    15 | RESET    | RESET Output goes low whenever V CC falls below the reset threshold. RESET will remain low typically for 200ms after VCC crosses the reset threshold on power-up.                                                                                                                                                                                                                                                                    |
-|    16 | RESET    | RESET is an active-high output. It is open drain, and the inverse of RESET .                                                                                                                                                                                                                                                                                                                                                         |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | VBATT | Battery-Backup Input. Connect to external battery or capacitor and charging circuit. If backup battery is not used, connect to GND. |
+| 2 | V OUT | Output Supply Voltage. When V CC is greater than VBATT and above the reset threshold, V OUT connects to V CC . When V CC falls below VBATT and is below the reset threshold, V OUT connects to VBATT. Connect a 0.1µF capacitor from V OUT to GND. Connect V OUT to V CC if no backup battery is used. |
+| 3 | V CC | Input Supply Voltage, 5V Input. |
+| 4 | GND | Ground. 0V reference for all signals. |
+| 5 | BATT ON | Battery-On Output. When V OUT switches to VBATT, BATT ON goes high. When V OUT switches to V CC, BATT ON goes low. Connect the base of a PNP through a current-limiting resistor to BATT ON for V OUT current require- ments greater than 250mA. |
+| 6 | LOW LINE | LOW LINE output goes low when V CC falls below the reset threshold. It returns high as soon as V CC rises above the reset threshold. |
+| 7 | OSC IN | External Oscillator Input. When OSC SEL is unconnected or driven high, a 10µA pull-up connects from V OUT to OSC IN, the internal oscillator sets the reset and watchdog timeout periods, and OSC IN selects between fast and slow watchdog timeout periods. When OSC SEL is driven low, the reset and watchdog timeout periods may be set either by a capacitor from OSC IN to ground or by an external clock at OSC IN (Figure 3). |
+| 8 | OSC SEL | Oscillator Select. When OSC SEL is unconnected or driven high, the internal oscillator sets the reset delay and watchdog timeout period. When OSC SEL is low, the external oscillator input (OSC IN) is enabled (Table 1). OSC SEL has a 10µA internal pull-up. |
+| 9 | PFI | Power-Fail Input. This is the noninverting input to the power-fail comparator. When PFI is less than 1.25V, PFO goes low. When PFI is not used, connect PFI to GND or V OUT . |
+| 10 | PFO | Power-Fail Output. This is the output of the power-fail comparator. PFO goes low when PFI is less than 1.25V. This is an uncommitted comparator, and has no effect on any other internal circuitry. |
+| 11 | WDI | Watchdog Input. WDI is a three-level input. If WDI remains either high or low for longer than the watchdog time- out period, WDO goes low and reset is asserted for the reset timeout period. WDO remains low until the next tran- sition at WDI. Leaving WDI unconnected disables the watchdog function. WDI connects to an internal voltage divider between V OUT and GND, which sets it to mid-supply when left unconnected. |
+| 12 | CE OUT | Chip-Enable Output. CE OUT goes low only when CE IN is low and V CC is above the reset threshold. If CE IN is low when reset is asserted, CE OUT will stay low for 15µs or until CE IN goes high, whichever occurs first. |
+| 13 | CE IN | Chip-Enable Input. The input to chip-enable gating circuit. If CE IN is not used, connect CE IN to GND or V OUT. |
+| 14 | WDO | Watchdog Output. If WDI remains high or low longer than the watchdog timeout period, WDO goes low and reset is asserted for the reset timeout period. WDO returns high on the next transition at WDI. WDO remains high if WDI is unconnected. |
+| 15 | RESET | RESET Output goes low whenever V CC falls below the reset threshold. RESET will remain low typically for 200ms after VCC crosses the reset threshold on power-up. |
+| 16 | RESET | RESET is an active-high output. It is open drain, and the inverse of RESET . |
 
 ## Detailed Description
 
@@ -297,13 +297,13 @@ The OSC SEL and OSC IN inputs control the watchdog and  reset  timeout  periods.
 
 ## Table 1. Reset Pulse Width and Watchdog Timeout Selections
 
-| OSC SEL   | OSC IN               | WATCHDOG TIMEOUT PERIOD   | WATCHDOG TIMEOUT PERIOD   | RESET TIMEOUT PERIOD   |
-|-----------|----------------------|---------------------------|---------------------------|------------------------|
-| OSC SEL   | OSC IN               | NORMAL                    | IMMEDIATELY AFTER RESET   | RESET TIMEOUT PERIOD   |
-| Low       | External Clock Input | 1024 clks                 | 4096 clks                 | 2048 clks              |
-| Low       | External Capacitor   | (600/47pF x C)ms          | (2.4/47pF x C)sec         | (1200/47pF x C)ms      |
-| Floating  | Low                  | 100ms                     | 1.6s                      | 200ms                  |
-| Floating  | Floating             | 1.6s                      | 1.6s                      | 200ms                  |
+| OSC SEL | OSC IN | WATCHDOG TIMEOUT PERIOD | WATCHDOG TIMEOUT PERIOD | RESET TIMEOUT PERIOD |
+| - | - | - | - | - |
+| OSC SEL | OSC IN | NORMAL | IMMEDIATELY AFTER RESET | RESET TIMEOUT PERIOD |
+| Low | External Clock Input | 1024 clks | 4096 clks | 2048 clks |
+| Low | External Capacitor | (600/47pF x C)ms | (2.4/47pF x C)sec | (1200/47pF x C)ms |
+| Floating | Low | 100ms | 1.6s | 200ms |
+| Floating | Floating | 1.6s | 1.6s | 200ms |
 
 Figure 3. Oscillator Circuits
 
@@ -363,24 +363,24 @@ Figure 6. CE Propagation Delay Test Circuit
 
 *V CC  must be below the reset threshold to enter battery-backup mode.
 
-|   PIN | NAME    | STATUS                                                                                                                                    |
-|-------|---------|-------------------------------------------------------------------------------------------------------------------------------------------|
-|     1 | VBATT   | Supply current is 1µA max.                                                                                                                |
-|     2 | V OUT   | V OUT is connected to VBATT through an internal PMOS switch.                                                                              |
-|     3 | V CC    | Battery switchover comparator monitors V CC for active switchover.                                                                        |
-|     4 | GND     | GND 0V, 0V reference for all signals.                                                                                                     |
-|     5 | BATT ON | Logic high. The open-circuit output is equal to V OUT .                                                                                   |
-|     6 | LOWLINE | Logic low*                                                                                                                                |
-|     7 | OSC IN  | OSC IN is ignored.                                                                                                                        |
-|     8 | OSC SEL | OSC SEL is ignored.                                                                                                                       |
-|     9 | PFI     | The power-fail comparator remains active in the battery-backup mode for V CC ≥ VBATT - 1.2V typ.                                          |
-|    10 | PFO     | The power-fail comparator remains active in the battery-backup mode for V CC ≥ VBATT - 1.2V typ. Below this volt- age, PFO is forced low. |
-|    11 | WDI     | Watchdog is ignored.                                                                                                                      |
-|    12 | CE OUT  | Logic high. The open-circuit voltage is equal to V OUT .                                                                                  |
-|    13 | CE IN   | High impedance                                                                                                                            |
-|    14 | WDO     | Logic high. The open-circuit voltage is equal to V OUT .                                                                                  |
-|    15 | RESET   | Logic low*                                                                                                                                |
-|    16 | RESET   | High impedance*                                                                                                                           |
+| PIN | NAME | STATUS |
+| - | - | - |
+| 1 | VBATT | Supply current is 1µA max. |
+| 2 | V OUT | V OUT is connected to VBATT through an internal PMOS switch. |
+| 3 | V CC | Battery switchover comparator monitors V CC for active switchover. |
+| 4 | GND | GND 0V, 0V reference for all signals. |
+| 5 | BATT ON | Logic high. The open-circuit output is equal to V OUT . |
+| 6 | LOWLINE | Logic low* |
+| 7 | OSC IN | OSC IN is ignored. |
+| 8 | OSC SEL | OSC SEL is ignored. |
+| 9 | PFI | The power-fail comparator remains active in the battery-backup mode for V CC ≥ VBATT - 1.2V typ. |
+| 10 | PFO | The power-fail comparator remains active in the battery-backup mode for V CC ≥ VBATT - 1.2V typ. Below this volt- age, PFO is forced low. |
+| 11 | WDI | Watchdog is ignored. |
+| 12 | CE OUT | Logic high. The open-circuit voltage is equal to V OUT . |
+| 13 | CE IN | High impedance |
+| 14 | WDO | Logic high. The open-circuit voltage is equal to V OUT . |
+| 15 | RESET | Logic low* |
+| 16 | RESET | High impedance* |
 
 ## Microprocessor Supervisory Circuits
 
@@ -532,35 +532,35 @@ Figure 14. Watchdog Flow Diagram
 
 ## Ordering Information (continued)
 
-| PART            | TEMP RANGE      | PIN- PACKAGE   |
-|-----------------|-----------------|----------------|
-| MAX691AEJE      | -40°C to +85°C  | 16 CERDIP      |
-| MAX691AMJE      | -55°C to +125°C | 16 CERDIP**    |
-| MAX691AMSE/PR   | -55°C to +125°C | 16 Narrow SO** |
+| PART | TEMP RANGE | PIN- PACKAGE |
+| - | - | - |
+| MAX691AEJE | -40°C to +85°C | 16 CERDIP |
+| MAX691AMJE | -55°C to +125°C | 16 CERDIP** |
+| MAX691AMSE/PR | -55°C to +125°C | 16 Narrow SO** |
 | MAX691AMSE/PR-T | -55°C to +125°C | 16 Narrow SO** |
-| MAX693A CUE     | -0°C to +70°C   | 16 TSSOP       |
-| MAX693ACSE      | -0°C to +70°C   | 16 Narrow SO   |
-| MAX693ACWE      | -0°C to +70°C   | 16 Wide SO     |
-| MAX693ACPE      | -0°C to +70°C   | 16 Plastic DIP |
-| MAX693AC/D      | -0°C to +70°C   | Dice*          |
-| MAX693AEUE      | -40°C to +85°C  | 16 TSSOP       |
-| MAX693AESE      | -40°C to +85°C  | 16 Narrow SO   |
-| MAX693AEWE      | -40°C to +85°C  | 16 Wide SO     |
-| MAX693AEPE      | -40°C to +85°C  | 16 Plastic DIP |
-| MAX693AEJE      | -40°C to +85°C  | 16 CERDIP      |
-| MAX693AMJE      | -55°C to +125°C | 16 CERDIP      |
-| MAX800L CUE     | -0°C to +70°C   | 16 TSSOP       |
-| MAX800LCSE      | -0°C to +70°C   | 16 Narrow SO   |
-| MAX800LCPE      | -0°C to +70°C   | 16 Plastic DIP |
-| MAX800LEUE      | -40°C to +85°C  | 16 TSSOP       |
-| MAX800LESE      | -40°C to +85°C  | 16 Narrow SO   |
-| MAX800LEPE      | -40°C to +85°C  | 16 Plastic DIP |
-| MAX800M CUE     | -0°C to +70°C   | 16 TSSOP       |
-| MAX800MCSE      | -0°C to +70°C   | 16 Narrow SO   |
-| MAX800MCPE      | -0°C to +70°C   | 16 Plastic DIP |
-| MAX800MEUE      | -40°C to +85°C  | 16 TSSOP       |
-| MAX800MESE      | -40°C to +85°C  | 16 Narrow SO   |
-| MAX800MEPE      | -40°C to +85°C  | 16 Plastic DIP |
+| MAX693A CUE | -0°C to +70°C | 16 TSSOP |
+| MAX693ACSE | -0°C to +70°C | 16 Narrow SO |
+| MAX693ACWE | -0°C to +70°C | 16 Wide SO |
+| MAX693ACPE | -0°C to +70°C | 16 Plastic DIP |
+| MAX693AC/D | -0°C to +70°C | Dice* |
+| MAX693AEUE | -40°C to +85°C | 16 TSSOP |
+| MAX693AESE | -40°C to +85°C | 16 Narrow SO |
+| MAX693AEWE | -40°C to +85°C | 16 Wide SO |
+| MAX693AEPE | -40°C to +85°C | 16 Plastic DIP |
+| MAX693AEJE | -40°C to +85°C | 16 CERDIP |
+| MAX693AMJE | -55°C to +125°C | 16 CERDIP |
+| MAX800L CUE | -0°C to +70°C | 16 TSSOP |
+| MAX800LCSE | -0°C to +70°C | 16 Narrow SO |
+| MAX800LCPE | -0°C to +70°C | 16 Plastic DIP |
+| MAX800LEUE | -40°C to +85°C | 16 TSSOP |
+| MAX800LESE | -40°C to +85°C | 16 Narrow SO |
+| MAX800LEPE | -40°C to +85°C | 16 Plastic DIP |
+| MAX800M CUE | -0°C to +70°C | 16 TSSOP |
+| MAX800MCSE | -0°C to +70°C | 16 Narrow SO |
+| MAX800MCPE | -0°C to +70°C | 16 Plastic DIP |
+| MAX800MEUE | -40°C to +85°C | 16 TSSOP |
+| MAX800MESE | -40°C to +85°C | 16 Narrow SO |
+| MAX800MEPE | -40°C to +85°C | 16 Plastic DIP |
 
 ## Microprocessor Supervisory Circuits
 
@@ -572,35 +572,35 @@ Figure 14. Watchdog Flow Diagram
 
 For  the  latest  package  outline  information  and  land  patterns (footprints), go to www.maximintegrated.com/packages . Note that a '+', '#', or '-' in the package code indicates RoHS status only. Package drawings may show a different suffix character, but the drawing pertains to the package regardless of RoHS status.
 
-| PACKAGE TYPE   | PKG CODE   | OUTLINE NO.   | LAND PATTERN NO.   |
-|----------------|------------|---------------|--------------------|
-| 16 TSSOP       | U16-1      | 21-0066       | 90-0117            |
-| 16 CERDIP      | J16-3      | 21-0045       | -                  |
-| 16 Narrow SO   | S16-3      | 21-0041       | 90-0097            |
-| 16 Plastic DIP | P16-1      | 21-0043       | -                  |
-| 16 Wide SO     | W16-1      | 21-0042       | 90-0107            |
+| PACKAGE TYPE | PKG CODE | OUTLINE NO. | LAND PATTERN NO. |
+| - | - | - | - |
+| 16 TSSOP | U16-1 | 21-0066 | 90-0117 |
+| 16 CERDIP | J16-3 | 21-0045 | - |
+| 16 Narrow SO | S16-3 | 21-0041 | 90-0097 |
+| 16 Plastic DIP | P16-1 | 21-0043 | - |
+| 16 Wide SO | W16-1 | 21-0042 | 90-0107 |
 
 ## MAX691A/MAX693A/ MAX800L/MAX800M
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                             | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 09/92           | Initial release                                                                                         | -               |
-|                 1 | 12/92           | Update Electrical Characteristics table.                                                                | 2, 3, 4         |
-|                 2 | 5/93            | Update Electrical Characteristics table, Tables 1 and 2.                                                | 2, 3, 4, 9, 11  |
-|                 3 | 12/93           | Update Electrical Characteristics table.                                                                | 2, 3, 4         |
-|                 4 | 3/94            | Update Electrical Characteristics table.                                                                | 2, 3, 4         |
-|                 5 | 8/94            | Correction to Figure 4.                                                                                 | 10              |
-|                 6 | 1/95            | Update to new revision and correct errors.                                                              | -               |
-|                 7 | 12/96           | Update Electrical Characteristics table.                                                                | 2, 3, 4         |
-|                 8 | 12/99           | Updated Ordering Information , Pin Configuration , Absolute Maximum Ratings , and Package Information . | 1, 2, 16        |
-|                 9 | 4/02            | Corrected Ordering Information .                                                                        | 1               |
-|                10 | 11/05           | Added lead-free information.                                                                            | 1, 16           |
-|                11 | 8/08            | Updated Ordering Information .                                                                          | 1, 16           |
-|                12 | 9/14            | No /V OPNs; removed automotive reference from Applications section; updated Package Information table   | 1, 16           |
-|                13 | 11/17           | Updated Electrical Characteristics table                                                                | 2               |
-|                14 | 4/18            | Updated Ordering Information table                                                                      | 16              |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 09/92 | Initial release | - |
+| 1 | 12/92 | Update Electrical Characteristics table. | 2, 3, 4 |
+| 2 | 5/93 | Update Electrical Characteristics table, Tables 1 and 2. | 2, 3, 4, 9, 11 |
+| 3 | 12/93 | Update Electrical Characteristics table. | 2, 3, 4 |
+| 4 | 3/94 | Update Electrical Characteristics table. | 2, 3, 4 |
+| 5 | 8/94 | Correction to Figure 4. | 10 |
+| 6 | 1/95 | Update to new revision and correct errors. | - |
+| 7 | 12/96 | Update Electrical Characteristics table. | 2, 3, 4 |
+| 8 | 12/99 | Updated Ordering Information , Pin Configuration , Absolute Maximum Ratings , and Package Information . | 1, 2, 16 |
+| 9 | 4/02 | Corrected Ordering Information . | 1 |
+| 10 | 11/05 | Added lead-free information. | 1, 16 |
+| 11 | 8/08 | Updated Ordering Information . | 1, 16 |
+| 12 | 9/14 | No /V OPNs; removed automotive reference from Applications section; updated Package Information table | 1, 16 |
+| 13 | 11/17 | Updated Electrical Characteristics table | 2 |
+| 14 | 4/18 | Updated Ordering Information table | 16 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

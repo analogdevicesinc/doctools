@@ -24,28 +24,28 @@ The MAX17113 EV kit operates from a DC supply voltage of +10.8V to +13.2V, as co
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17113EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                     |   QTY | DESCRIPTION                                                                               |
-|---------------------------------|-------|-------------------------------------------------------------------------------------------|
-| C1, C2, C5                      |     3 | 22 F F Q 20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C226M                     |
-| C3                              |     1 | 10 F F Q 20%, 16V X5R ceramic capacitor (1206) Murata GRM31CR61C106K TDK C3216X5R1C106M   |
-| C4, C7, C11, C14, C23, C24, C25 |     7 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
-| C6                              |     0 | Not installed, capacitor (1210)                                                           |
-| C8, C15                         |     2 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R71C105K TDK C1608X5R1C105K   |
-| C9                              |     1 | 220pF Q 10%, 50V X7R ceram- ic capacitor (0603) Murata GRM188R71H221K TDK C1608X7R1H221K  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C5 | 3 | 22 F F Q 20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C226M |
+| C3 | 1 | 10 F F Q 20%, 16V X5R ceramic capacitor (1206) Murata GRM31CR61C106K TDK C3216X5R1C106M |
+| C4, C7, C11, C14, C23, C24, C25 | 7 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| C6 | 0 | Not installed, capacitor (1210) |
+| C8, C15 | 2 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R71C105K TDK C1608X5R1C105K |
+| C9 | 1 | 220pF Q 10%, 50V X7R ceram- ic capacitor (0603) Murata GRM188R71H221K TDK C1608X7R1H221K |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                      |
-|---------------|-------|--------------------------------------------------------------------------------------------------|
-| C10           |     1 | 0.22 F F Q 10%, 10V X7R ceramic capacitor (0603) Taiyo Yuden LMK107BJ224KA TDK C1608X7R1A224K    |
-| C12, C13      |     2 | 0.15 F F Q 10%, 16V X7R ceram- ic capacitors (0603) Taiyo Yuden EMK107BJ154KA TDK C1608X7R1E154K |
-| C16           |     1 | 10 F F Q 20%, 25V X5R ceramic capacitor (1210) Taiyo Yuden TMK325BJ106MM TDK C3225X5R1E106M      |
-| C17           |     1 | 10nF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H103K TDK C1608X7R1H103K            |
-| C18, C19      |     2 | 22 F F Q 10%, 25V X5R ceramic capacitors (1210) Murata GRM32ER61E226K                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C10 | 1 | 0.22 F F Q 10%, 10V X7R ceramic capacitor (0603) Taiyo Yuden LMK107BJ224KA TDK C1608X7R1A224K |
+| C12, C13 | 2 | 0.15 F F Q 10%, 16V X7R ceram- ic capacitors (0603) Taiyo Yuden EMK107BJ154KA TDK C1608X7R1E154K |
+| C16 | 1 | 10 F F Q 20%, 25V X5R ceramic capacitor (1210) Taiyo Yuden TMK325BJ106MM TDK C3225X5R1E106M |
+| C17 | 1 | 10nF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H103K TDK C1608X7R1H103K |
+| C18, C19 | 2 | 22 F F Q 10%, 25V X5R ceramic capacitors (1210) Murata GRM32ER61E226K |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -57,39 +57,39 @@ Maxim Integrated Products 1
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                     |
-|---------------|-------|---------------------------------------------------------------------------------------------------------------------------------|
-| C20           |     1 | 330pF Q 10%, 50V X7R ceram- ic capacitor (0603) Murata GRM188R71H331K TDK C1608X7R1H331K                                        |
-| C21           |     1 | 2200pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H222K TDK C1608X7R1H222K                                         |
-| C26           |     1 | 1 F F Q 10%, 50V X7R ceramic capacitor (1206) Murata GRM31MR71H105KA TDK C3216X7R1H105K                                         |
-| C27-C31       |     0 | Not installed, capacitors (0603)                                                                                                |
-| C32           |     0 | Not installed, capacitor (1210)                                                                                                 |
-| D1, D2        |     2 | 3A, 30V Schottky diodes (M-Flat) Toshiba CMS02(TE12L,Q)                                                                         |
-| D3, D4, D5    |     3 | 200mA, 100V dual ultra-fast diodes (SOT23) Fairchild MMBD4148SE (Top Mark: D4) Central Semi CMPD1001S Lead Free (Top Mark: L21) |
-| D6            |     1 | 200mA, 100V single ultra-fast diode (SOT23) Fairchild MMBD4148 (Top Mark: 5H) Central Semi CMPD1001 Lead Free (Top Mark: L20)   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C20 | 1 | 330pF Q 10%, 50V X7R ceram- ic capacitor (0603) Murata GRM188R71H331K TDK C1608X7R1H331K |
+| C21 | 1 | 2200pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H222K TDK C1608X7R1H222K |
+| C26 | 1 | 1 F F Q 10%, 50V X7R ceramic capacitor (1206) Murata GRM31MR71H105KA TDK C3216X7R1H105K |
+| C27-C31 | 0 | Not installed, capacitors (0603) |
+| C32 | 0 | Not installed, capacitor (1210) |
+| D1, D2 | 2 | 3A, 30V Schottky diodes (M-Flat) Toshiba CMS02(TE12L,Q) |
+| D3, D4, D5 | 3 | 200mA, 100V dual ultra-fast diodes (SOT23) Fairchild MMBD4148SE (Top Mark: D4) Central Semi CMPD1001S Lead Free (Top Mark: L21) |
+| D6 | 1 | 200mA, 100V single ultra-fast diode (SOT23) Fairchild MMBD4148 (Top Mark: 5H) Central Semi CMPD1001 Lead Free (Top Mark: L20) |
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                                      |
-|-------------------------|-------|----------------------------------------------------------------------------------|
-| EN1, EN2, MODE, REF, VL |     5 | Test points                                                                      |
-| JU1, JU3, JU4, JU5, JU8 |     5 | 2-pin headers                                                                    |
-| JU2, JU6, JU7           |     3 | 3-pin headers                                                                    |
-| L1                      |     1 | 10 F H, 3A inductor (4mm height) Würth 744066100 Sumida CDRHD38                  |
-| L2                      |     1 | Low-profile 4.7 F H, 3A inductor (2mm height) Würth 7440700047 TOKO FDV0620-4R7M |
-| R1                      |     1 | 150k I Q 1% resistor (0603)                                                      |
-| R2                      |     1 | 23.7k I Q 1% resistor (0603)                                                     |
-| R3                      |     1 | 158k I Q 1% resistor (0603)                                                      |
-| R4, R17                 |     2 | 13.3k I Q 1% resistors (0603)                                                    |
-| R5                      |     1 | 82.5k I Q 1% resistor (0603)                                                     |
-| R6                      |     1 | 33.2k I Q 1% resistor (0603)                                                     |
-| R7                      |     1 | 2.2k I Q 1% resistor (0603)                                                      |
-| R8, R14                 |     2 | 100k I Q 5% resistors (0603)                                                     |
-| R15                     |     1 | 1k I Q 5% resistor (0603)                                                        |
-| R16                     |     1 | 357k I Q 1% resistor (0603)                                                      |
-| R18                     |     0 | Not installed, resistor (0603)                                                   |
-| R19                     |     1 | 20k I Q 1% resistor (0603)                                                       |
-| R20                     |     1 | 0 I Q 5% resistor (0603)                                                         |
-| U1                      |     1 | Low-cost TFT-LCD power sup- ply (40 TQFN-EP*) Maxim MAX17113ETL+                 |
-| -                       |     1 | PCB: MAX17113 EVALUATION KIT+                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| EN1, EN2, MODE, REF, VL | 5 | Test points |
+| JU1, JU3, JU4, JU5, JU8 | 5 | 2-pin headers |
+| JU2, JU6, JU7 | 3 | 3-pin headers |
+| L1 | 1 | 10 F H, 3A inductor (4mm height) Würth 744066100 Sumida CDRHD38 |
+| L2 | 1 | Low-profile 4.7 F H, 3A inductor (2mm height) Würth 7440700047 TOKO FDV0620-4R7M |
+| R1 | 1 | 150k I Q 1% resistor (0603) |
+| R2 | 1 | 23.7k I Q 1% resistor (0603) |
+| R3 | 1 | 158k I Q 1% resistor (0603) |
+| R4, R17 | 2 | 13.3k I Q 1% resistors (0603) |
+| R5 | 1 | 82.5k I Q 1% resistor (0603) |
+| R6 | 1 | 33.2k I Q 1% resistor (0603) |
+| R7 | 1 | 2.2k I Q 1% resistor (0603) |
+| R8, R14 | 2 | 100k I Q 5% resistors (0603) |
+| R15 | 1 | 1k I Q 5% resistor (0603) |
+| R16 | 1 | 357k I Q 1% resistor (0603) |
+| R18 | 0 | Not installed, resistor (0603) |
+| R19 | 1 | 20k I Q 1% resistor (0603) |
+| R20 | 1 | 0 I Q 5% resistor (0603) |
+| U1 | 1 | Low-cost TFT-LCD power sup- ply (40 TQFN-EP*) Maxim MAX17113ETL+ |
+| - | 1 | PCB: MAX17113 EVALUATION KIT+ |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -99,31 +99,31 @@ Maxim Integrated Products 1
 
 ## Component Suppliers
 
-| SUPPLIER                                    | PHONE        | WEBSITE                     |
-|---------------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.                 | 631-435-1110 | www.centralsemi.com         |
-| Fairchild Semiconductor                     | 888-522-5372 | www.fairchildsemi.com       |
-| Murata Electronics North America, Inc.      | 770-436-1300 | www.murata-northamerica.com |
-| Sumida Corp.                                | 847-545-6700 | www.sumida.com              |
-| Taiyo Yuden                                 | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                                   | 847-390-4373 | www.component.tdk.com       |
-| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec        |
-| Würth Electronik GmbH & Co. KG              | 201-785-8800 | www.we-online.com           |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-390-4373 | www.component.tdk.com |
+| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec |
+| Würth Electronik GmbH & Co. KG | 201-785-8800 | www.we-online.com |
 
 Note: Indicate that you are using the MAX17113 when contacting these component suppliers.
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER   | SHUNT POSITION            |
-|----------|---------------------------|
-| JU1      | Installed on one pin only |
-| JU2      | 2-3                       |
-| JU3      | Installed                 |
-| JU4      | Installed                 |
-| JU5      | Installed                 |
-| JU6      | 1-2                       |
-| JU7      | 2-3                       |
-| JU8      | Installed on one pin only |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| JU1 | Installed on one pin only |
+| JU2 | 2-3 |
+| JU3 | Installed |
+| JU4 | Installed |
+| JU5 | Installed |
+| JU6 | 1-2 |
+| JU7 | 2-3 |
+| JU8 | Installed on one pin only |
 
 ## Quick Start
 
@@ -183,21 +183,21 @@ The negative charge-pump output (VGOFF) is set to -6V by  voltage-divider  resis
 
 Table 2. Jumper JU1 Functions
 
-| SHUNT POSITION   | FSEL PIN                                                    |   OPERATION OF FREQUENCY (kHz) |
-|------------------|-------------------------------------------------------------|--------------------------------|
-| Installed        | Connected to VL                                             |                            600 |
-| Not installed*   | Connected to AGND (through internal 1M I pulldown resistor) |                            450 |
+| SHUNT POSITION | FSEL PIN | OPERATION OF FREQUENCY (kHz) |
+| - | - | - |
+| Installed | Connected to VL | 600 |
+| Not installed* | Connected to AGND (through internal 1M I pulldown resistor) | 450 |
 
 * Default position.
 
 Table 4. Jumper JU3 and JU4 Functions
 
-| SHUNT POSITION   | SHUNT POSITION   | STEP-DOWN AND NEGATIVE CHARGE-PUMP REGULATOR   | STEP-UP AND POSITIVE CHARGE-PUMP REGULATOR   |
-|------------------|------------------|------------------------------------------------|----------------------------------------------|
-| JU3              | JU4              | STEP-DOWN AND NEGATIVE CHARGE-PUMP REGULATOR   | STEP-UP AND POSITIVE CHARGE-PUMP REGULATOR   |
-| Installed*       | Installed*       | Enabled                                        | Enabled                                      |
-| Installed        | Not installed    | Enabled                                        | Disabled                                     |
-| Not installed    | X                | Disabled                                       | Disabled                                     |
+| SHUNT POSITION | SHUNT POSITION | STEP-DOWN AND NEGATIVE CHARGE-PUMP REGULATOR | STEP-UP AND POSITIVE CHARGE-PUMP REGULATOR |
+| - | - | - | - |
+| JU3 | JU4 | STEP-DOWN AND NEGATIVE CHARGE-PUMP REGULATOR | STEP-UP AND POSITIVE CHARGE-PUMP REGULATOR |
+| Installed* | Installed* | Enabled | Enabled |
+| Installed | Not installed | Enabled | Disabled |
+| Not installed | X | Disabled | Disabled |
 
 4      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -217,11 +217,11 @@ The  MAX17113  EV  kit  features  an  option  to  select  the operating mode (de
 
 Table 3. Jumper JU2 Functions
 
-| SHUNT POSITION   | MODE PIN        | HIGH-VOLTAGE SWITCH MODE   |
-|------------------|-----------------|----------------------------|
-| 1-2              | Connected to C9 | Delay set by C9            |
-| 2-3*             | Connected to VL | No delay                   |
-| Not installed    | Unconnected     | Not allowed                |
+| SHUNT POSITION | MODE PIN | HIGH-VOLTAGE SWITCH MODE |
+| - | - | - |
+| 1-2 | Connected to C9 | Delay set by C9 |
+| 2-3* | Connected to VL | No delay |
+| Not installed | Unconnected | Not allowed |
 
 <!-- image -->
 
@@ -235,11 +235,11 @@ High-Voltage Switch-Control Input (CTL) Jumper JU5 configures the setting to con
 
 Table 5. Jumper JU5 Functions
 
-| SHUNT POSITION                                                 | CTL PIN                                  | MAX17113 HIGH- VOLTAGE SWITCH CONFIGURATION                                                  |
-|----------------------------------------------------------------|------------------------------------------|----------------------------------------------------------------------------------------------|
-| Installed*                                                     | Connected to VL                          | GON connected to SRC                                                                         |
-| Not installed                                                  | Connected to AGND (through resistor R14) | GON connected to DRN                                                                         |
-| Not Installed (external logic controller connected to CTL pad) | External logic controller                | GON pin connected to SRC pin (CTL driven high) GON pin connected to DRN pin (CTL driven low) |
+| SHUNT POSITION | CTL PIN | MAX17113 HIGH- VOLTAGE SWITCH CONFIGURATION |
+| - | - | - |
+| Installed* | Connected to VL | GON connected to SRC |
+| Not installed | Connected to AGND (through resistor R14) | GON connected to DRN |
+| Not Installed (external logic controller connected to CTL pad) | External logic controller | GON pin connected to SRC pin (CTL driven high) GON pin connected to DRN pin (CTL driven low) |
 
 <!-- image -->
 
@@ -255,28 +255,28 @@ Jumper  JU8  is  provided  to  connect  or  disconnect  a bypass  capacitor  to 
 
 Table 6. Jumper JU6 Functions
 
-| SHUNT POSITION   | DRN PIN                                               | VGON DISCHARGED TOWARDS   |
-|------------------|-------------------------------------------------------|---------------------------|
-| 1-2*             | Connected to AVDD (through resistor R15 and diode D6) | AVDD                      |
-| 2-3              | Connected to PGND (through resistor R15 )             | PGND                      |
+| SHUNT POSITION | DRN PIN | VGON DISCHARGED TOWARDS |
+| - | - | - |
+| 1-2* | Connected to AVDD (through resistor R15 and diode D6) | AVDD |
+| 2-3 | Connected to PGND (through resistor R15 ) | PGND |
 
 * Default position.
 
 Table 7. Jumper JU7 Functions
 
-| SHUNT POSITION   | POSITIVE CHARGE PUMP     |
-|------------------|--------------------------|
-| 1-2              | Single-stage charge pump |
-| 2-3*             | Dual-stage charge pump   |
+| SHUNT POSITION | POSITIVE CHARGE PUMP |
+| - | - |
+| 1-2 | Single-stage charge pump |
+| 2-3* | Dual-stage charge pump |
 
 * Default position.
 
 Table 8. Jumper JU8 Functions
 
-| SHUNT POSITION   | C21 BYPASS CAPACITOR   |
-|------------------|------------------------|
-| Installed        | Enabled                |
-| Not installed*   | Disabled               |
+| SHUNT POSITION | C21 BYPASS CAPACITOR |
+| - | - |
+| Installed | Enabled |
+| Not installed* | Disabled |
 
 * Default position.
 

@@ -32,26 +32,26 @@ LED Current (Binning) External MOSFET Gate Driver Supply Voltage Leading-Edge Bl
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16816EVKIT+ | EV Kit |
 
 1-Wire is a registered trademark of Maxim Integrated Products, Inc. Windows and Windows Vista are registered trademarks of Microsoft Corp.
 
-| DESIGNATION                       |   QTY | DESCRIPTION                                                         |
-|-----------------------------------|-------|---------------------------------------------------------------------|
-| C1, C3, C4, C5, C15, C18, C20-C25 |    12 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K |
-| C2                                |     1 | 1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C105K    |
-| C6                                |     0 | Not installed, capacitor (0603)                                     |
-| C7, C19                           |     2 | 10µF ±10%, 16V X7R ceramic capacitors (1206) Murata GRM31CR71C106K  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C4, C5, C15, C18, C20-C25 | 12 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K |
+| C2 | 1 | 1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C105K |
+| C6 | 0 | Not installed, capacitor (0603) |
+| C7, C19 | 2 | 10µF ±10%, 16V X7R ceramic capacitors (1206) Murata GRM31CR71C106K |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                    |
-|---------------|-------|--------------------------------------------------------------------------------|
-| C8            |     1 | 100µF ±20%, 50V electrolytic capacitor (10.3mm x 10.3mm) Panasonic EEEFC1H101P |
-| C9            |     1 | 10µF ±10%, 50V X7S ceramic capacitor (1210) Taiyo Yuden UMK325BJ106KM          |
-| C10, C11, C12 |     3 | 4.7µF ±10%, 100V X7R ceramic capacitors (2220) Murata GRM55ER72A475K           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C8 | 1 | 100µF ±20%, 50V electrolytic capacitor (10.3mm x 10.3mm) Panasonic EEEFC1H101P |
+| C9 | 1 | 10µF ±10%, 50V X7S ceramic capacitor (1210) Taiyo Yuden UMK325BJ106KM |
+| C10, C11, C12 | 3 | 4.7µF ±10%, 100V X7R ceramic capacitors (2220) Murata GRM55ER72A475K |
 
 1
 
@@ -61,58 +61,58 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| R1            |     1 | 73.2k Ω ±1% resistor (0603)                                        |
-| R2            |     1 | 12.4k Ω ±1% resistor (0603)                                        |
-| R3            |     1 | 0.1 Ω ±1%, 500mW sense resistor (1206) IRC LRC-LR-1206LF-01-R100-F |
-| R4            |     1 | 100 Ω ±5% resistor (0603)                                          |
-| R5            |     1 | 1 Ω ±5% resistor (0805)                                            |
-| R6, R7        |     2 | 0.04 Ω ±1%, 2W sense resistors (2512) IRC LRC-LR-2512LF-01-R040-F  |
-| R8            |     0 | Not installed, resistor (0805)                                     |
-| R9            |     1 | 280k Ω ±1% resistor (0603)                                         |
-| R10, R15      |     2 | 4.99k Ω ±1% resistors (0603)                                       |
-| R11, R28      |     2 | 1k Ω ±1% resistors (0603)                                          |
-| R12           |     1 | 3.32k Ω ±1% resistor (0603)                                        |
-| R13           |     1 | 42.2k Ω ±1% resistor (0603)                                        |
-| R14           |     1 | 100k Ω single-turn potentiometer                                   |
-| R16, R17      |     2 | 27 Ω ±5% resistors (0603)                                          |
-| R18           |     1 | 1.5k Ω ±5% resistor (0603)                                         |
-| R19           |     1 | 470 Ω ±5% resistor (0603)                                          |
-| R20, R21      |     2 | 10k Ω ±5% resistors (0603)                                         |
-| R22           |     1 | 3.24k Ω ±5% resistor (0603)                                        |
-| R23           |     1 | 2.2k Ω ±5% resistor (0603)                                         |
-| R25, R26, R27 |     3 | 0 Ω ±5% resistors (0603)                                           |
-| TP1           |     0 | Not installed, small PCB test point                                |
-| U1            |     1 | Current-mode HBLED driver (32 TQFN-EP*) Maxim MAX16816ATJ+         |
-| U2            |     1 | UART- to-USB converter (32 TQFP)                                   |
-| U3            |     1 | 93C46 3-wire 16-bit EEPROM (8 SO)                                  |
-| USB           |     1 | USB type-B right-angle female receptacle                           |
-| Y1            |     1 | 6MHz crystal                                                       |
-| -             |     1 | Shunt (JU1)                                                        |
-| -             |     1 | USB high-speed A-to-B cable, 6ft                                   |
-| -             |     1 | PCB: MAX16816 Evaluation Kit+                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 73.2k Ω ±1% resistor (0603) |
+| R2 | 1 | 12.4k Ω ±1% resistor (0603) |
+| R3 | 1 | 0.1 Ω ±1%, 500mW sense resistor (1206) IRC LRC-LR-1206LF-01-R100-F |
+| R4 | 1 | 100 Ω ±5% resistor (0603) |
+| R5 | 1 | 1 Ω ±5% resistor (0805) |
+| R6, R7 | 2 | 0.04 Ω ±1%, 2W sense resistors (2512) IRC LRC-LR-2512LF-01-R040-F |
+| R8 | 0 | Not installed, resistor (0805) |
+| R9 | 1 | 280k Ω ±1% resistor (0603) |
+| R10, R15 | 2 | 4.99k Ω ±1% resistors (0603) |
+| R11, R28 | 2 | 1k Ω ±1% resistors (0603) |
+| R12 | 1 | 3.32k Ω ±1% resistor (0603) |
+| R13 | 1 | 42.2k Ω ±1% resistor (0603) |
+| R14 | 1 | 100k Ω single-turn potentiometer |
+| R16, R17 | 2 | 27 Ω ±5% resistors (0603) |
+| R18 | 1 | 1.5k Ω ±5% resistor (0603) |
+| R19 | 1 | 470 Ω ±5% resistor (0603) |
+| R20, R21 | 2 | 10k Ω ±5% resistors (0603) |
+| R22 | 1 | 3.24k Ω ±5% resistor (0603) |
+| R23 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R25, R26, R27 | 3 | 0 Ω ±5% resistors (0603) |
+| TP1 | 0 | Not installed, small PCB test point |
+| U1 | 1 | Current-mode HBLED driver (32 TQFN-EP*) Maxim MAX16816ATJ+ |
+| U2 | 1 | UART- to-USB converter (32 TQFP) |
+| U3 | 1 | 93C46 3-wire 16-bit EEPROM (8 SO) |
+| USB | 1 | USB type-B right-angle female receptacle |
+| Y1 | 1 | 6MHz crystal |
+| - | 1 | Shunt (JU1) |
+| - | 1 | USB high-speed A-to-B cable, 6ft |
+| - | 1 | PCB: MAX16816 Evaluation Kit+ |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                 |
-|---------------|-------|---------------------------------------------------------------------------------------------|
-| C13           |     1 | 0.047µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H473K                           |
-| C14           |     1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K                         |
-| C16, C17      |     2 | 100pF ±5%, 50V C0G ceramic capacitors (0603) Murata GQM1885C1H101J                          |
-| C26, C27      |     2 | 27pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H270J or Panasonic ECJ0EC1H270J |
-| C28           |     1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H332K                            |
-| C29, C30      |     2 | 470pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H471J                          |
-| D1            |     1 | 100V, 300mA diode (SOD123) Diodes Inc. 1N4148W-7-F (Top Mark: T4)                           |
-| D2            |     0 | Not installed, diode (SOD123)                                                               |
-| D3            |     1 | 100V, 3A Schottky diode (PowerDI 5) Diodes Inc. PDS3100                                     |
-| D4            |     1 | 100V, 1A Schottky diode (SMA) Diodes Inc. B1100-13-F                                        |
-| FB1           |     0 | Not installed, ferrite-bead inductor (0603)                                                 |
-| JU1           |     1 | 2-pin header                                                                                |
-| L1            |     0 | Not installed, inductor (14.9mm x 14.9mm)                                                   |
-| L2            |     1 | 10µH, 9.2A inductor (14.9mm x 14.9mm) Sumida CDEP147NP-100MC-125                            |
-| N1            |     1 | 60V, 3.2A n-channel MOSFET (6 TSOP) Vishay Si3458DV-T1-E3 (Top Mark: 58)                    |
-| N2            |     1 | 100V, 42A n-channel MOSFET (D-Pak) International Rectifier IRLR3110ZPBF                     |
-| N3            |     0 | Not installed, MOSFET (D-Pak)                                                               |
-| N4, N5        |     2 | 60V, 115mA n-channel MOSFET (SOT23) Fairchild 2N7002                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C13 | 1 | 0.047µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H473K |
+| C14 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K |
+| C16, C17 | 2 | 100pF ±5%, 50V C0G ceramic capacitors (0603) Murata GQM1885C1H101J |
+| C26, C27 | 2 | 27pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H270J or Panasonic ECJ0EC1H270J |
+| C28 | 1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H332K |
+| C29, C30 | 2 | 470pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H471J |
+| D1 | 1 | 100V, 300mA diode (SOD123) Diodes Inc. 1N4148W-7-F (Top Mark: T4) |
+| D2 | 0 | Not installed, diode (SOD123) |
+| D3 | 1 | 100V, 3A Schottky diode (PowerDI 5) Diodes Inc. PDS3100 |
+| D4 | 1 | 100V, 1A Schottky diode (SMA) Diodes Inc. B1100-13-F |
+| FB1 | 0 | Not installed, ferrite-bead inductor (0603) |
+| JU1 | 1 | 2-pin header |
+| L1 | 0 | Not installed, inductor (14.9mm x 14.9mm) |
+| L2 | 1 | 10µH, 9.2A inductor (14.9mm x 14.9mm) Sumida CDEP147NP-100MC-125 |
+| N1 | 1 | 60V, 3.2A n-channel MOSFET (6 TSOP) Vishay Si3458DV-T1-E3 (Top Mark: 58) |
+| N2 | 1 | 100V, 42A n-channel MOSFET (D-Pak) International Rectifier IRLR3110ZPBF |
+| N3 | 0 | Not installed, MOSFET (D-Pak) |
+| N4, N5 | 2 | 60V, 115mA n-channel MOSFET (SOT23) Fairchild 2N7002 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -120,29 +120,29 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Diodes Inc.                            | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| International Rectifier                | 310-322-3331 | www.irf.com                 |
-| IRC, Inc.                              | 361-992-7900 | www.irctt.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Inc. | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| International Rectifier | 310-322-3331 | www.irf.com |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| Sumida Corp.                           | 847-545-6700 | www.sumida.com              |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX16816 when contacting these component suppliers.
 
 ## MAX16816 EV Kit Files
 
-| FILE         | DESCRIPTION                                |
-|--------------|--------------------------------------------|
-| INSTALL.EXE  | Installs the EV kit files on your computer |
-| MAX16816.EXE | Application program                        |
-| FTD2XX.DLL   | USB device driver file                     |
-| UNINST.INI   | Uninstalls the EV kit software             |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX16816.EXE | Application program |
+| FTD2XX.DLL | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
 
 ## Quick Start
 
@@ -297,10 +297,10 @@ Remove the shunt at jumper JU1 to control LED dimming using a digital PWM signal
 
 ## Table 1. MAX16816 LED Dimming Operation (Jumper JU1)
 
-| SHUNT POSITION   | DIM PIN CONNECTED TO     | EV KIT DIMMING OPERATION                  |
-|------------------|--------------------------|-------------------------------------------|
-| Not installed    | DIM PCB pad              | Digital PWM signal applied at DIM PCB pad |
-| Installed        | Potentiometer R14, pin 2 | Analog DC voltage adjusted using R14      |
+| SHUNT POSITION | DIM PIN CONNECTED TO | EV KIT DIMMING OPERATION |
+| - | - | - |
+| Not installed | DIM PCB pad | Digital PWM signal applied at DIM PCB pad |
+| Installed | Potentiometer R14, pin 2 | Analog DC voltage adjusted using R14 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

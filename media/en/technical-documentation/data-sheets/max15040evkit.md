@@ -19,40 +19,40 @@ The MAX15040 EV kit PCB comes with a MAX15040EWE+ installed.
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX15040EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| C1            |     0 | Not installed, ceramic capacitor (0805)                                |
-| C2, C9        |     2 | 22 F F Q 20%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J226M |
-| C3, C8        |     2 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K    |
-| C4            |     1 | 1 F F Q 10%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C105K       |
-| C5            |     1 | 820pF Q 10%, 16V ceramic capaci- tor (0603) AVX 0603YC821KAT2A         |
-| C6            |     1 | 33pF Q 5%, 16V COG ceramic capacitor (0603) TDK C1608C0G1H330J         |
-| C7            |     1 | 0.033 F F Q 10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E333K   |
-| C10           |     1 | 470pF Q 10%, 50V, X7R ceramic capacitor (0603) Murata GRM188R71H471K   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 0 | Not installed, ceramic capacitor (0805) |
+| C2, C9 | 2 | 22 F F Q 20%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J226M |
+| C3, C8 | 2 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C4 | 1 | 1 F F Q 10%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C105K |
+| C5 | 1 | 820pF Q 10%, 16V ceramic capaci- tor (0603) AVX 0603YC821KAT2A |
+| C6 | 1 | 33pF Q 5%, 16V COG ceramic capacitor (0603) TDK C1608C0G1H330J |
+| C7 | 1 | 0.033 F F Q 10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E333K |
+| C10 | 1 | 470pF Q 10%, 50V, X7R ceramic capacitor (0603) Murata GRM188R71H471K |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                   |
-|---------------|-------|-------------------------------------------------------------------------------|
-| C11           |     0 | Not installed, ceramic capacitor (0805)                                       |
-| C12           |     0 | Not installed, ceramic capacitor (0603)                                       |
-| JU1           |     1 | 2-pin header                                                                  |
-| L1            |     1 | 0.47 F H, 17.5A inductor (6.86mm x 6.47mm x 3.00mm) Vishay IHLP2525CZERR47M06 |
-| R1            |     1 | 10 I Q 5% resistor (0603)                                                     |
-| R2            |     1 | 100k I Q 1% resistor (0603)                                                   |
-| R3            |     1 | 20k I Q 5% resistor (0603)                                                    |
-| R4            |     1 | 432 I Q 1% resistor (0603)                                                    |
-| R5            |     1 | 8.06k I Q 1% resistor (0603)                                                  |
-| R6            |     1 | 4.02k I Q 1% resistor (0603)                                                  |
-| R7            |     1 | 4.99k I Q 1% resistor (0603)                                                  |
-| R8            |     0 | Not installed, resistor (0603)                                                |
-| U1            |     1 | Step-down regulator (16 WLP) Maxim MAX15040EWE+                               |
-| -             |     1 | Shunt                                                                         |
-| -             |     1 | PCB: MAX15040 EVALUATION KIT+                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C11 | 0 | Not installed, ceramic capacitor (0805) |
+| C12 | 0 | Not installed, ceramic capacitor (0603) |
+| JU1 | 1 | 2-pin header |
+| L1 | 1 | 0.47 F H, 17.5A inductor (6.86mm x 6.47mm x 3.00mm) Vishay IHLP2525CZERR47M06 |
+| R1 | 1 | 10 I Q 5% resistor (0603) |
+| R2 | 1 | 100k I Q 1% resistor (0603) |
+| R3 | 1 | 20k I Q 5% resistor (0603) |
+| R4 | 1 | 432 I Q 1% resistor (0603) |
+| R5 | 1 | 8.06k I Q 1% resistor (0603) |
+| R6 | 1 | 4.02k I Q 1% resistor (0603) |
+| R7 | 1 | 4.99k I Q 1% resistor (0603) |
+| R8 | 0 | Not installed, resistor (0603) |
+| U1 | 1 | Step-down regulator (16 WLP) Maxim MAX15040EWE+ |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX15040 EVALUATION KIT+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -60,12 +60,12 @@ The MAX15040 EV kit PCB comes with a MAX15040EWE+ installed.
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corporation                        | 843-946-0238 | www.avxcorp.com             |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX15040 when contacting these component suppliers.
 
@@ -128,10 +128,10 @@ To  shut  down  the  converter,  install  a  shunt  on  jumper JU1. For normal o
 
 Table 1. Regulator Enable (EN) Jumper JU1 Description
 
-| SHUNT POSITION   | DESCRIPTION           |
-|------------------|-----------------------|
-| 1-2              | Disables the MAX15040 |
-| Open*            | Normal operation      |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2 | Disables the MAX15040 |
+| Open* | Normal operation |
 
 <!-- image -->
 

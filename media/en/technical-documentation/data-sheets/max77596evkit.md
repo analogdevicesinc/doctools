@@ -73,11 +73,11 @@ where V FB  = 1V.
 
 ## Table 1. Enable Control (J1)
 
-| SHUNT POSITION   | EN PIN                          | VOUT                                            |
-|------------------|---------------------------------|-------------------------------------------------|
-| 1-2              | Connected to VIN (SUP)          | Enabled                                         |
-| 2-3              | Connected to GND (PGND)         | Disabled                                        |
-| Not installed    | Connected to an external source | Enabled with logic-high Disabled with logic-low |
+| SHUNT POSITION | EN PIN | VOUT |
+| - | - | - |
+| 1-2 | Connected to VIN (SUP) | Enabled |
+| 2-3 | Connected to GND (PGND) | Disabled |
+| Not installed | Connected to an external source | Enabled with logic-high Disabled with logic-low |
 
 ## Evaluates: MAX7596
 
@@ -97,18 +97,18 @@ The  EV  kit  provides  a  RESETB  test  point  to  monitor the  status  of  the
 
 ## Table 2. Mode Control (J2)
 
-| SHUNT POSITION   | MODE PIN          | MODE                                     |
-|------------------|-------------------|------------------------------------------|
-| 1-2              | Connected to BIAS | Forced-PWM mode                          |
-| 2-3              | Connected to GND  | Skip mode                                |
-| Not installed    | Floating          | Internally pulled down to GND, skip mode |
+| SHUNT POSITION | MODE PIN | MODE |
+| - | - | - |
+| 1-2 | Connected to BIAS | Forced-PWM mode |
+| 2-3 | Connected to GND | Skip mode |
+| Not installed | Floating | Internally pulled down to GND, skip mode |
 
 ## Component Suppliers
 
-| SUPPLIER        | PHONE        | WEBSITE                |
-|-----------------|--------------|------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Americas | 800-241-6574 | www.murataamericas.com |
-| TOKO, Inc.      | 847-297-0070 | www.toko.co.jp         |
+| TOKO, Inc. | 847-297-0070 | www.toko.co.jp |
 
 Note:
 
@@ -116,8 +116,8 @@ Indicate that you are using the MAX77596 when contacting these component supplie
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX77596EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -128,22 +128,22 @@ Evaluates: MAX7596
 
 ## MAX77596 BOM
 
-| PART   |   QTY | DESCRIPTION                                                            |
-|--------|-------|------------------------------------------------------------------------|
-| C1     |     1 | 4.7µF ±10%, 35V X5R ceramic capacitor (0603) Murata GRM188R6YA475KE15D |
-| C2     |     1 | 1µF ±10%, 25V X5R ceramic capacitor (0603) Murata GRM188R61A105KA61D   |
-| C3     |     1 | 0.1µF ±10%, 10V X5R ceramic capacitor (0402) Murata GRM155R61A104KA01D |
-| C4-C6  |     3 | 22µF ±20%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A226ME15D |
-| C8     |     1 | 5.6pF ±20%, 50V X5R ceramic capacitor (0603) Murata GRM1555C1H5R6BA01D |
-| J1, J2 |     2 | 3-pin headers                                                          |
-| L1     |     1 | 10µH ±30%, 1.4A inductor (2520) TOKO DFE252012F-100M                   |
-| R1     |     1 | 100kΩ ±5% resistor (0402)                                              |
-| R3     |     0 | Not installed, resistor (0402)                                         |
-| R4     |     1 | 0Ω resistor (0402)                                                     |
-| C7     |     0 | 22µF± 10%, 35V tantalum capacitor (7343), not installed                |
-| U1     |     1 | MAX77596ETBB+ (10 TDFN-EP)                                             |
-| -      |     2 | Shunts                                                                 |
-| -      |     1 | PCB: MAX77596 EV KIT                                                   |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 4.7µF ±10%, 35V X5R ceramic capacitor (0603) Murata GRM188R6YA475KE15D |
+| C2 | 1 | 1µF ±10%, 25V X5R ceramic capacitor (0603) Murata GRM188R61A105KA61D |
+| C3 | 1 | 0.1µF ±10%, 10V X5R ceramic capacitor (0402) Murata GRM155R61A104KA01D |
+| C4-C6 | 3 | 22µF ±20%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A226ME15D |
+| C8 | 1 | 5.6pF ±20%, 50V X5R ceramic capacitor (0603) Murata GRM1555C1H5R6BA01D |
+| J1, J2 | 2 | 3-pin headers |
+| L1 | 1 | 10µH ±30%, 1.4A inductor (2520) TOKO DFE252012F-100M |
+| R1 | 1 | 100kΩ ±5% resistor (0402) |
+| R3 | 0 | Not installed, resistor (0402) |
+| R4 | 1 | 0Ω resistor (0402) |
+| C7 | 0 | 22µF± 10%, 35V tantalum capacitor (7343), not installed |
+| U1 | 1 | MAX77596ETBB+ (10 TDFN-EP) |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX77596 EV KIT |
 
 Evaluates: MAX7596
 
@@ -165,10 +165,10 @@ Evaluates: MAX7596
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                   | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 9/15            | Initial release                                                                               | -               |
-|                 1 | 3/16            | Updated General Description , Features , and Configuring the Output Voltage (V OUT ) sections | 1, 2            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/15 | Initial release | - |
+| 1 | 3/16 | Updated General Description , Features , and Configuring the Output Voltage (V OUT ) sections | 1, 2 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

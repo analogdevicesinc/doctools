@@ -52,34 +52,34 @@ Evaluates: MAX14829
 
 ## Table 1. Jumper Descriptions
 
-| JUMPER   | SHUNT POSITON   | DESCRIPTION                                                                   |
-|----------|-----------------|-------------------------------------------------------------------------------|
-| J1       | 1-2*            | TXEN is connected to V L . The C/Q driver is enabled when TXEN = CQEN = V L . |
-| J1       | 2-3             | TXEN is connected ground.                                                     |
-| J2       | 1-2*            | CQEN is connected to V L .                                                    |
-| J2       | 2-3             | CQEN is connected to ground.                                                  |
-| J3       | 1-2             | CL0 is connected to V L . CL0 is high.                                        |
-| J3       | 2-3*            | CL0 is connected to ground. CL0 is low.                                       |
-| J4       | 1-2             | V L is connected to V 5 .                                                     |
-| J4       | 2-3*            | V L is connected to V 33 .                                                    |
-| J5       | 1-2*            | DOEN is connected to V L . The DO driver is enabled.                          |
-| J5       | 2-3             | DOEN is connected to ground. The DO driver is disabled.                       |
-| J6       | 1-2*            | AR is connected to V L . Autoretry is enabled.                                |
-| J6       | 2-3             | AR is connected to ground. Autoretryis disabled.                              |
-| J7       | 1-2             | CL1 is connected to V L . CL1 is high.                                        |
-| J7       | 2-3*            | CL1 is connected to ground. CL1 is low.                                       |
-| J9       | Open            | DI is not connected to pin 2 of the M12 connector (J8).                       |
-| J9       | Closed*         | DI is connected to pin 2 of the M12 connector (J8).                           |
-| J10      | Open            | DO is not connected to pin 2 of the M12 connector (J8).                       |
-| J10      | Closed*         | DO is connected to pin 2 of the M12 connector (J8).                           |
-| J11      | Open            | CQOL is not connected to the DS1 LED circuit.                                 |
-| J11      | Closed*         | CQOL is connected to the DS1 LED circuit.                                     |
-| J12      | Open            | DOOL is not connected to the DS2 LED circuit.                                 |
-| J12      | Closed*         | DOOL is connected to the DS2 LED circuit.                                     |
-| J13      | Open            | UV24 is not connected to the DS3 LED circuit.                                 |
-| J13      | Closed*         | UV24 is connected ot the DS3 LED circuit.                                     |
-| J14      | Open            | LOW24 is not connected to the DS4 LED circuit.                                |
-| J14      | Closed*         | LOW24 is connected to the DS4 LED circuit.                                    |
+| JUMPER | SHUNT POSITON | DESCRIPTION |
+| - | - | - |
+| J1 | 1-2* | TXEN is connected to V L . The C/Q driver is enabled when TXEN = CQEN = V L . |
+| J1 | 2-3 | TXEN is connected ground. |
+| J2 | 1-2* | CQEN is connected to V L . |
+| J2 | 2-3 | CQEN is connected to ground. |
+| J3 | 1-2 | CL0 is connected to V L . CL0 is high. |
+| J3 | 2-3* | CL0 is connected to ground. CL0 is low. |
+| J4 | 1-2 | V L is connected to V 5 . |
+| J4 | 2-3* | V L is connected to V 33 . |
+| J5 | 1-2* | DOEN is connected to V L . The DO driver is enabled. |
+| J5 | 2-3 | DOEN is connected to ground. The DO driver is disabled. |
+| J6 | 1-2* | AR is connected to V L . Autoretry is enabled. |
+| J6 | 2-3 | AR is connected to ground. Autoretryis disabled. |
+| J7 | 1-2 | CL1 is connected to V L . CL1 is high. |
+| J7 | 2-3* | CL1 is connected to ground. CL1 is low. |
+| J9 | Open | DI is not connected to pin 2 of the M12 connector (J8). |
+| J9 | Closed* | DI is connected to pin 2 of the M12 connector (J8). |
+| J10 | Open | DO is not connected to pin 2 of the M12 connector (J8). |
+| J10 | Closed* | DO is connected to pin 2 of the M12 connector (J8). |
+| J11 | Open | CQOL is not connected to the DS1 LED circuit. |
+| J11 | Closed* | CQOL is connected to the DS1 LED circuit. |
+| J12 | Open | DOOL is not connected to the DS2 LED circuit. |
+| J12 | Closed* | DOOL is connected to the DS2 LED circuit. |
+| J13 | Open | UV24 is not connected to the DS3 LED circuit. |
+| J13 | Closed* | UV24 is connected ot the DS3 LED circuit. |
+| J14 | Open | LOW24 is not connected to the DS4 LED circuit. |
+| J14 | Closed* | LOW24 is connected to the DS4 LED circuit. |
 
 * Default position.
 
@@ -105,12 +105,12 @@ Use jumper J4 to set the logic supply voltage. Connect J4 to 1-2 to set V L  = V
 
 ## Table 2. Setting the C/Q and DO Current Limit
 
-| CL1   | CL0   | MAXIMUM DRIVER CURRENT LIMIT   |
-|-------|-------|--------------------------------|
-| L     | L     | 155mA                          |
-| L     | H     | 295mA                          |
-| H     | L     | 365mA                          |
-| H     | H     | 430mA                          |
+| CL1 | CL0 | MAXIMUM DRIVER CURRENT LIMIT |
+| - | - | - |
+| L | L | 155mA |
+| L | H | 295mA |
+| H | L | 365mA |
+| H | H | 430mA |
 
 ## Setting the Driver Current (C/Q and DO)
 
@@ -142,8 +142,8 @@ The MAX14829 EV kit includes on-board TVS diodes to protect the C/Q, DO, and DI 
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14829EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -152,36 +152,36 @@ The MAX14829 EV kit includes on-board TVS diodes to protect the C/Q, DO, and DI 
 
 ## MAX14829 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                       | DNI/DNP   |   QTY | MFG PART #                                                                             | MANUFACTURER                          | VALUE                                                       | DESCRIPTION                                                                                                                                                               |
-|--------|-------------------------------|-----------|-------|----------------------------------------------------------------------------------------|---------------------------------------|-------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1 | C1, C2                        | -         |     2 | C0402C105K8PAC; CC0402KRX5R6BB105                                                      | KEMET;YAGEO                           | 1UF                                                         | CAPACITOR; SMT (0402); CERAMIC CHIP;1UF;10V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R                                                                                     |
-|      2 | C3                            | -         |     1 | CC0603KRX7R0BB104; GRM188R72A104KA35; GCJ188R72A104KA01; HMK107B7104KA; 06031C104KAT2A | YAGEO;MURATA;MURATA; TAIYO YUDEN;AVX  | 0.1UF                                                       | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                               |
-|      3 | C4                            | -         |     1 | C0402C104J4RAC; GCM155R71C104JA55                                                      | KEMET;MURATA                          | 0.1UF                                                       | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 16V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                         |
-|      4 | C5-C8                         | -         |     4 | C0402C331J5GAC; GRM1555C1H331JA01                                                      | KEMET;MURATA                          | 330PF                                                       | CAPACITOR; SMT (0402); CERAMIC CHIP;330PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G                                                                                  |
-|      5 | D1, D3                        | -         |     2 | SPT02-236DDB                                                                           | ST MICROELECTRONICS                   | SPT02-236DDB                                                | DIODE; TVS; UQFN-2L; PIV=38V; IF=0.3A                                                                                                                                     |
-|      6 | D2                            | -         |     1 | SPT01-335DEE                                                                           | ST MICROELECTRONICS                   | SPT01-335DEE                                                | DIODE; TVS; QFN6; PIV=38V; IF=0.3A                                                                                                                                        |
-|      7 | D5                            | -         |     1 | ZHCS506                                                                                | DIODES INCORPORATED                   | ZHCS506TA                                                   | DIODE; SCH; SMT (SOT-23); PIV=60V; IF=0.5A                                                                                                                                |
-|      8 | DS1-DS4                       | -         |     4 | SML-311UT                                                                              | ROHM                                  | SML-311UTT86                                                | DIODE; LED; LOW CURRENT; SMT (0603); VF=1.8V; IF=0.02A; -30 DEGC TO +85 DEGC; RED                                                                                         |
-|      9 | J1-J7                         | -         |     7 | TSW-103-07-T-S                                                                         | SAMTEC                                | TSW-103-07-T-S                                              | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 3PINS                                                                                                          |
-|     10 | J8                            | -         |     1 | 09 0431 212 04                                                                         | BINDER                                | 09 0431 212 04                                              | CONNECTOR; MALE; TH; MALE RECEPTACLE; THREADED; PCB SOLDER; STRAIGHT; 4PINS;                                                                                              |
-|     11 | J9-J14                        | -         |     6 | TSW-102-07-T-S                                                                         | SAMTEC                                | TSW-102-07-T-S                                              | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 2PINS; -55 DEGC TO +105 DEGC                                                                                   |
-|     12 | Q1                            | -         |     1 | BCP56TA                                                                                | DIODES INCORPORATED                   | BCP56TA                                                     | TRAN; NPN SILICON PLANAR MEDUIM POWER TRANSISTOR; NPN; SOT-223; PD-(2.0W); I-(1A); V-(80V)                                                                                |
-|     13 | R1, R12-R14                   | -         |     4 | CRCW0402560RFK; RC0402FR-07560RL                                                       | VISHAY DALE; YAGEO PHICOMP            | 560 RESISTOR; 0402; 560 OHM; 1%; 100PPM; 0.063W; THICK FILM | 560 RESISTOR; 0402; 560 OHM; 1%; 100PPM; 0.063W; THICK FILM                                                                                                               |
-|     14 | R2-R6, R16-R21                | -         |    11 | RC0402JR-070RL; CR0402-16W-000RJT                                                      | YAGEO PHYCOMP; VENKEL LTD.            |                                                             | 0 RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM                                                                                                                   |
-|     15 | R7                            | -         |     1 | CRCW04021K00FK; RC0402FR-071KL; MCR01MZPF1001                                          | VISHAY DALE; YAGEO PHICOMP; ROHM SEMI | 1K                                                          | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM                                                                                                                       |
-|     16 | R9, R10                       | -         |     2 | CRCW040210K0FK; RC0402FR-0710KL                                                        | VISHAY DALE; YAGEO PHICOMP            | 10K                                                         | RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM                                                                                                                      |
-|     17 | SU1-SU13                      | -         |    13 | QPC02SXGN-RC                                                                           | SULLINS ELECTRONICS CORP.             | QPC02SXGN-RC                                                | CONNECTOR; FEMALE; 0.100IN CC; OPEN TOP; JUMPER; STRAIGHT; 2PINS                                                                                                          |
-|     18 | SW1                           | -         |     1 | MHS231                                                                                 | COPAL ELECTRONICS INC                 | MHS231                                                      | SWITCH; DP3T; THROUGH HOLE; STRAIGHT;12V; 0.2A; MHS SERIES; HYPER-MINIATURE SLIDE SWITCH; RCOIL=0 OHM; RINSULATION=100M OHM                                               |
-|     19 | TP1                           | -         |     1 | 5010                                                                                   | KEYSTONE                              | N/A                                                         | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                                                                     |
-|     20 | TP2, TP12, TP18, TP24, TP26   | -         |     5 | 5011                                                                                   | KEYSTONE                              | N/A                                                         | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                   |
-|     21 | TP3                           | -         |     1 | 571-0500                                                                               | DELTRON                               | 571-0500                                                    | CONNECTOR; FEMALE; THROUGH HOLE; BANANA 4MMSOCKET; RIGHT ANGLE; 2PINS                                                                                                     |
-|     22 | TP4                           | -         |     1 | 571-0100                                                                               | DELTRON                               | 571-0100                                                    | CONNECTOR; FEMALE; THROUGH HOLE; BANANA 4MMSOCKET; RIGHT ANGLE; 2PINS                                                                                                     |
-|     23 | TP7-TP9, TP13-TP15, TP19-TP21 | -         |     9 | 5014                                                                                   | KEYSTONE                              | N/A                                                         | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                  |
-|     24 | U1                            | -         |     1 | MAX14829ATG+                                                                           | MAXIM                                 | MAX14829ATG+                                                | IC; TXRX; MAX14829ATG+; LOW-POWER DUAL DRIVER IO-LINK DEVICE TRANSCEIVER; PACKAGE CODE: T2444+4; PACKAGE OUTLINE NUMBER: 21-0139; LAND PATTERN NUMBER: 90-0022; TQFN24-EP |
-|     25 | PCB                           | -         |     1 | MAX14829                                                                               | MAXIM                                 | PCB                                                         | PCB:MAX14829                                                                                                                                                              |
-|     26 | D4, D6-D9                     | DNP       |     0 |                                                                                        | ST MICROELECTRONICS                   |                                                             |                                                                                                                                                                           |
-|     27 | U2                            |           |       | SMBJ33A                                                                                |                                       | 33V                                                         | DIODE; TVS; SMB (DO-214AA); VRM=33V; IPP=11.8A                                                                                                                            |
-|        |                               | DNP       |     0 | ARDUINO_UNO_R3                                                                         | ARDUINO                               | ARDUINO_UNO_R3                                              | MODULE; ARDUINO_UNO_R3                                                                                                                                                    |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1, C2 | - | 2 | C0402C105K8PAC; CC0402KRX5R6BB105 | KEMET;YAGEO | 1UF | CAPACITOR; SMT (0402); CERAMIC CHIP;1UF;10V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| 2 | C3 | - | 1 | CC0603KRX7R0BB104; GRM188R72A104KA35; GCJ188R72A104KA01; HMK107B7104KA; 06031C104KAT2A | YAGEO;MURATA;MURATA; TAIYO YUDEN;AVX | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 3 | C4 | - | 1 | C0402C104J4RAC; GCM155R71C104JA55 | KEMET;MURATA | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 16V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 4 | C5-C8 | - | 4 | C0402C331J5GAC; GRM1555C1H331JA01 | KEMET;MURATA | 330PF | CAPACITOR; SMT (0402); CERAMIC CHIP;330PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G |
+| 5 | D1, D3 | - | 2 | SPT02-236DDB | ST MICROELECTRONICS | SPT02-236DDB | DIODE; TVS; UQFN-2L; PIV=38V; IF=0.3A |
+| 6 | D2 | - | 1 | SPT01-335DEE | ST MICROELECTRONICS | SPT01-335DEE | DIODE; TVS; QFN6; PIV=38V; IF=0.3A |
+| 7 | D5 | - | 1 | ZHCS506 | DIODES INCORPORATED | ZHCS506TA | DIODE; SCH; SMT (SOT-23); PIV=60V; IF=0.5A |
+| 8 | DS1-DS4 | - | 4 | SML-311UT | ROHM | SML-311UTT86 | DIODE; LED; LOW CURRENT; SMT (0603); VF=1.8V; IF=0.02A; -30 DEGC TO +85 DEGC; RED |
+| 9 | J1-J7 | - | 7 | TSW-103-07-T-S | SAMTEC | TSW-103-07-T-S | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 3PINS |
+| 10 | J8 | - | 1 | 09 0431 212 04 | BINDER | 09 0431 212 04 | CONNECTOR; MALE; TH; MALE RECEPTACLE; THREADED; PCB SOLDER; STRAIGHT; 4PINS; |
+| 11 | J9-J14 | - | 6 | TSW-102-07-T-S | SAMTEC | TSW-102-07-T-S | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 2PINS; -55 DEGC TO +105 DEGC |
+| 12 | Q1 | - | 1 | BCP56TA | DIODES INCORPORATED | BCP56TA | TRAN; NPN SILICON PLANAR MEDUIM POWER TRANSISTOR; NPN; SOT-223; PD-(2.0W); I-(1A); V-(80V) |
+| 13 | R1, R12-R14 | - | 4 | CRCW0402560RFK; RC0402FR-07560RL | VISHAY DALE; YAGEO PHICOMP | 560 RESISTOR; 0402; 560 OHM; 1%; 100PPM; 0.063W; THICK FILM | 560 RESISTOR; 0402; 560 OHM; 1%; 100PPM; 0.063W; THICK FILM |
+| 14 | R2-R6, R16-R21 | - | 11 | RC0402JR-070RL; CR0402-16W-000RJT | YAGEO PHYCOMP; VENKEL LTD. |  | 0 RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM |
+| 15 | R7 | - | 1 | CRCW04021K00FK; RC0402FR-071KL; MCR01MZPF1001 | VISHAY DALE; YAGEO PHICOMP; ROHM SEMI | 1K | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM |
+| 16 | R9, R10 | - | 2 | CRCW040210K0FK; RC0402FR-0710KL | VISHAY DALE; YAGEO PHICOMP | 10K | RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM |
+| 17 | SU1-SU13 | - | 13 | QPC02SXGN-RC | SULLINS ELECTRONICS CORP. | QPC02SXGN-RC | CONNECTOR; FEMALE; 0.100IN CC; OPEN TOP; JUMPER; STRAIGHT; 2PINS |
+| 18 | SW1 | - | 1 | MHS231 | COPAL ELECTRONICS INC | MHS231 | SWITCH; DP3T; THROUGH HOLE; STRAIGHT;12V; 0.2A; MHS SERIES; HYPER-MINIATURE SLIDE SWITCH; RCOIL=0 OHM; RINSULATION=100M OHM |
+| 19 | TP1 | - | 1 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| 20 | TP2, TP12, TP18, TP24, TP26 | - | 5 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 21 | TP3 | - | 1 | 571-0500 | DELTRON | 571-0500 | CONNECTOR; FEMALE; THROUGH HOLE; BANANA 4MMSOCKET; RIGHT ANGLE; 2PINS |
+| 22 | TP4 | - | 1 | 571-0100 | DELTRON | 571-0100 | CONNECTOR; FEMALE; THROUGH HOLE; BANANA 4MMSOCKET; RIGHT ANGLE; 2PINS |
+| 23 | TP7-TP9, TP13-TP15, TP19-TP21 | - | 9 | 5014 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 24 | U1 | - | 1 | MAX14829ATG+ | MAXIM | MAX14829ATG+ | IC; TXRX; MAX14829ATG+; LOW-POWER DUAL DRIVER IO-LINK DEVICE TRANSCEIVER; PACKAGE CODE: T2444+4; PACKAGE OUTLINE NUMBER: 21-0139; LAND PATTERN NUMBER: 90-0022; TQFN24-EP |
+| 25 | PCB | - | 1 | MAX14829 | MAXIM | PCB | PCB:MAX14829 |
+| 26 | D4, D6-D9 | DNP | 0 |  | ST MICROELECTRONICS |  |  |
+| 27 | U2 |  |  | SMBJ33A |  | 33V | DIODE; TVS; SMB (DO-214AA); VRM=33V; IPP=11.8A |
+|  |  | DNP | 0 | ARDUINO_UNO_R3 | ARDUINO | ARDUINO_UNO_R3 | MODULE; ARDUINO_UNO_R3 |
 
 Evaluates: MAX14829
 
@@ -225,9 +225,9 @@ MAX14829 EV Kit-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/19           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

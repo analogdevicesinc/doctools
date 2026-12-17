@@ -11,27 +11,27 @@ Order the complete EV System (MAX1117EVL11) for comprehensive evaluation of the 
 
 ## MAX1117EVL11 System
 
-| PART         |   QTY | DESCRIPTION       |
-|--------------|-------|-------------------|
-| MAX1117EVKIT |     1 | MAX1117 EV Kit    |
-| 68L11DMODULE |     1 | 68HC11 µ C Module |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1117EVKIT | 1 | MAX1117 EV Kit |
+| 68L11DMODULE | 1 | 68HC11 µ C Module |
 
 ## MAX1117EVKIT
 
-| REFERENCE   |   QTY | DESCRIPTION                           |
-|-------------|-------|---------------------------------------|
-| C1          |     1 | 0.1µF ceramic capacitor               |
-| C2, C3      |     2 | 100pF ceramic capacitors              |
-| C4          |     0 | Open                                  |
-| J1          |     1 | 2 ✕ 20 right angle socket             |
-| JU1, JU2    |     2 | 2-pin headers                         |
-| TP1         |     1 | 5-pin header                          |
-| U1          |     1 | Maxim MAX1117EKA                      |
-| U2          |     1 | Maxim MAX6025BEUR-T                   |
-| None        |     1 | PC Board, MAX1117 EV Kit              |
-| None        |     1 | 3 1/2in software disk, MAX1117 EV kit |
-| None        |     1 | MAX1117 EV kit data sheet             |
-| None        |     1 | MAX1117 data sheet                    |
+| REFERENCE | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ceramic capacitor |
+| C2, C3 | 2 | 100pF ceramic capacitors |
+| C4 | 0 | Open |
+| J1 | 1 | 2 ✕ 20 right angle socket |
+| JU1, JU2 | 2 | 2-pin headers |
+| TP1 | 1 | 5-pin header |
+| U1 | 1 | Maxim MAX1117EKA |
+| U2 | 1 | Maxim MAX6025BEUR-T |
+| None | 1 | PC Board, MAX1117 EV Kit |
+| None | 1 | 3 1/2in software disk, MAX1117 EV kit |
+| None | 1 | MAX1117 EV kit data sheet |
+| None | 1 | MAX1117 data sheet |
 
 Windows 95/98 is a registered trademark of Microsoft Corp.
 
@@ -42,10 +42,10 @@ Windows 95/98 is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART NUMBER   | TEMP. RANGE   | INTERFACE TYPE   |
-|---------------|---------------|------------------|
-| MAX1117EVKIT  | 0°C to +70°C  | User-Supplied    |
-| MAX1117EVL11  | 0°C to +70°C  | Windows Software |
+| PART NUMBER | TEMP. RANGE | INTERFACE TYPE |
+| - | - | - |
+| MAX1117EVKIT | 0°C to +70°C | User-Supplied |
+| MAX1117EVL11 | 0°C to +70°C | Windows Software |
 
 Note: The MAX1117 software is designed for use with the complete EV system MAX1117EVL11 (includes 68L11DMODULE module together with MAX1117EVKIT). If the MAX1117 evaluation software will not be used, the MAX1117EVKIT board can be purchased separately without the microcontroller.
 
@@ -84,10 +84,10 @@ straight-through, 9-pin female-to-male cable. If the only available serial port 
 
 ## MAX1117 EV Kit Files
 
-| INSTALL.EXE   | Installs the EV Kit files on your computer   |
-|---------------|----------------------------------------------|
-| MAX1117.EXE   | Application program                          |
-| KIT1117.L11   | Software loaded into 68HC11 microcontroller  |
+| INSTALL.EXE | Installs the EV Kit files on your computer |
+| - | - |
+| MAX1117.EXE | Application program |
+| KIT1117.L11 | Software loaded into 68HC11 microcontroller |
 
 - 7) The program will prompt you to connect the µC module and turn its power on. Slide SW1 to the ON position. Select the correct serial port, and click OK. The program will automatically download KIT1117.L11 to the module.
 - 8) Apply an input signal between CH0 and GND. Observe the readout on the screen.
@@ -152,12 +152,12 @@ All of the devices in the MAX1115-MAX1119 family are software-compatible. The MA
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | POSITION   | FUNCTION                             |
-|----------|------------|--------------------------------------|
-| JU1      | * open     | Use internal reference               |
-| JU1      | closed     | Connect REF to VDD                   |
-| JU2      | * open     | Use internal reference               |
-| JU2      | closed     | Connect REF to external reference U2 |
+| JUMPER | POSITION | FUNCTION |
+| - | - | - |
+| JU1 | * open | Use internal reference |
+| JU1 | closed | Connect REF to VDD |
+| JU2 | * open | Use internal reference |
+| JU2 | closed | Connect REF to external reference U2 |
 
 ## Troubleshooting
 

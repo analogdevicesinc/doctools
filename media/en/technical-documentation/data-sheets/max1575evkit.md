@@ -5,21 +5,21 @@ The MAX1575 evaluation kit (EV kit) is a fully assembled and tested circuit for 
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                |
-|---------------|-------|------------------------------------------------------------------------------------------------------------|
-| C1-C4         |     4 | 1µF ± 20%, 6.3V X5R ceramic capacitors (0402) Panasonic ECJ0EB0J105M or TDK C1005X5R0J105M or equivalent   |
-| C5, C8        |     2 | 2.2µF ± 10%, 6.3V X5R ceramic capacitors (0603) Panasonic ECJ1VB0J225K or TDK C1608X5R0J225K or equivalent |
-| C6, C7        |     2 | 0.01µF ± 10%, X7R ceramic capacitors (0402) TDK C1005X7R1E103K or equivalent                               |
-| D1-D6         |     6 | White surface-mount right-angle LEDs Nichia NSCW215T                                                       |
-| D7, D8        |     2 | Diodes (SOD-323) Central CMDD4448                                                                          |
-| JU1           |     0 | Not installed, PC board short                                                                              |
-| JU2, JU3      |     2 | 3-pin headers                                                                                              |
-| R1            |     1 | 6.81k Ω ± 1% resistor (0402)                                                                               |
-| R2, R3        |     2 | 10k Ω ± 5% resistors (0402)                                                                                |
-| S1, S2        |     2 | Momentary pushbutton switches Panasonic EVQ-PHP03T                                                         |
-| U1            |     1 | Maxim MAX1575ETE (16 thin QFN 4mm x 4mm)                                                                   |
-| U2, U3        |     2 | MAX6818EUS-T (4-pin SOT143)                                                                                |
-| -             |     2 | Shunt, 2 position                                                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 1µF ± 20%, 6.3V X5R ceramic capacitors (0402) Panasonic ECJ0EB0J105M or TDK C1005X5R0J105M or equivalent |
+| C5, C8 | 2 | 2.2µF ± 10%, 6.3V X5R ceramic capacitors (0603) Panasonic ECJ1VB0J225K or TDK C1608X5R0J225K or equivalent |
+| C6, C7 | 2 | 0.01µF ± 10%, X7R ceramic capacitors (0402) TDK C1005X7R1E103K or equivalent |
+| D1-D6 | 6 | White surface-mount right-angle LEDs Nichia NSCW215T |
+| D7, D8 | 2 | Diodes (SOD-323) Central CMDD4448 |
+| JU1 | 0 | Not installed, PC board short |
+| JU2, JU3 | 2 | 3-pin headers |
+| R1 | 1 | 6.81k Ω ± 1% resistor (0402) |
+| R2, R3 | 2 | 10k Ω ± 5% resistors (0402) |
+| S1, S2 | 2 | Momentary pushbutton switches Panasonic EVQ-PHP03T |
+| U1 | 1 | Maxim MAX1575ETE (16 thin QFN 4mm x 4mm) |
+| U2, U3 | 2 | MAX6818EUS-T (4-pin SOT143) |
+| - | 2 | Shunt, 2 position |
 
 <!-- image -->
 
@@ -37,8 +37,8 @@ The MAX1575 evaluation kit (EV kit) is a fully assembled and tested circuit for 
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE              |
-|--------------|------------------|-------------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1575EVKIT | 0 ° C to +70 ° C | 16 Thin QFN (4mm x 4mm) |
 
 ## Quick Start
@@ -70,16 +70,16 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| Central Semiconductor | 631-435-1110 | www.centralsemi.com   |
-| Kamaya                | 260-489-1533 | www.kamaya.com        |
-| Murata                | 814-237-1431 | www.murata.com        |
-| Nichia                | 248-352-6575 | www.nichia.com        |
-| Panasonic             | 714-373-7939 | www.panasonic.com     |
-| Taiyo Yuden           | 408-573-4150 | www.t-yuden.com       |
-| TDK                   | 847-803-6100 | www.component.tdk.com |
-| Vishay                | 402-563-6866 | www.vishay.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| Kamaya | 260-489-1533 | www.kamaya.com |
+| Murata | 814-237-1431 | www.murata.com |
+| Nichia | 248-352-6575 | www.nichia.com |
+| Panasonic | 714-373-7939 | www.panasonic.com |
+| Taiyo Yuden | 408-573-4150 | www.t-yuden.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note:
 

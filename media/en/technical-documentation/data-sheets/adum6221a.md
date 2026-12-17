@@ -45,12 +45,12 @@ TECHNICAL SUPPORT
 
 ## Table 1. ADuM6221A Output Current Levels
 
-|             |           | ISO Current, I ISO (mA)   | ISO Current, I ISO (mA)   | ISO Current, I ISO (mA)   |
-|-------------|-----------|---------------------------|---------------------------|---------------------------|
-| V DDP (V) 1 | V ISO (V) | 85°C                      | 105°C                     | 125°C                     |
-| 5           | 5         | 100                       | 65                        | 30                        |
-| 5           | 3.3       | 100                       | 65                        | 30                        |
-| 3.3         | 3.3       | 60                        | 60                        | 20                        |
+|  |  | ISO Current, I ISO (mA) | ISO Current, I ISO (mA) | ISO Current, I ISO (mA) |
+| - | - | - | - | - |
+| V DDP (V) 1 | V ISO (V) | 85°C | 105°C | 125°C |
+| 5 | 5 | 100 | 65 | 30 |
+| 5 | 3.3 | 100 | 65 | 30 |
+| 3.3 | 3.3 | 60 | 60 | 20 |
 
 - 1 The ADUM6221ABRNZ3 is to be used in the 3.3 V to 3.3. V configuration. The ADuM6221ABRNZ5 is to be used in the 5 V to 3.3 V and 5 V to 5 V configurations.
 
@@ -62,38 +62,38 @@ Figure 1. Functional Block Diagram
 
 ## TABLE OF CONTENTS
 
-| Features................................................................ 1                                                                                                                                                                                                                                                        | Package Characteristics...................................10                                                                                                                                                                                                                                                                      |                                                                                                                                                                                                                                                                                                                                   |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Applications........................................................... 1                                                                                                                                                                                                                                                         | Regulatory Approvals.......................................10                                                                                                                                                                                                                                                                     |                                                                                                                                                                                                                                                                                                                                   |
-| General Description...............................................1                                                                                                                                                                                                                                                               | Insulation and Safety Related Specifications...                                                                                                                                                                                                                                                                                   | 11                                                                                                                                                                                                                                                                                                                                |
-| Functional Block Diagram......................................1                                                                                                                                                                                                                                                                   | DIN EN IEC 60747-17 (VDE 0884-17)                                                                                                                                                                                                                                                                                                 |                                                                                                                                                                                                                                                                                                                                   |
-| Specifications........................................................ 3                                                                                                                                                                                                                                                          | Insulation Characteristics...............................                                                                                                                                                                                                                                                                         | 11                                                                                                                                                                                                                                                                                                                                |
-| Electrical Characteristics-5 V Primary                                                                                                                                                                                                                                                                                            | Absolute Maximum Ratings.................................13                                                                                                                                                                                                                                                                       |                                                                                                                                                                                                                                                                                                                                   |
-| Input Supply/5 V Secondary Isolated                                                                                                                                                                                                                                                                                               | ESD Caution.....................................................13                                                                                                                                                                                                                                                                |                                                                                                                                                                                                                                                                                                                                   |
-| Supply.............................................................. 3                                                                                                                                                                                                                                                            | Maximum Continuous Working Voltage...........                                                                                                                                                                                                                                                                                     | 13                                                                                                                                                                                                                                                                                                                                |
-| Electrical Characteristics-5 V Primary                                                                                                                                                                                                                                                                                            | Pin Configurations and Function Descriptions.....14                                                                                                                                                                                                                                                                               |                                                                                                                                                                                                                                                                                                                                   |
-| Input Supply/3.3 V Secondary Isolated                                                                                                                                                                                                                                                                                             | Truth Table.......................................................                                                                                                                                                                                                                                                                | 15                                                                                                                                                                                                                                                                                                                                |
-| Supply.............................................................. 3                                                                                                                                                                                                                                                            | Typical Performance Characteristics...................16                                                                                                                                                                                                                                                                          |                                                                                                                                                                                                                                                                                                                                   |
-| Electrical Characteristics-3.3 V Primary                                                                                                                                                                                                                                                                                          | Terminology.........................................................                                                                                                                                                                                                                                                              | 19                                                                                                                                                                                                                                                                                                                                |
-| Input Supply/3.3 V Secondary Isolated                                                                                                                                                                                                                                                                                             | Theory of Operation ............................................20                                                                                                                                                                                                                                                                |                                                                                                                                                                                                                                                                                                                                   |
-| Supply.............................................................. 4                                                                                                                                                                                                                                                            | Applications Information......................................                                                                                                                                                                                                                                                                    | 21                                                                                                                                                                                                                                                                                                                                |
-| Electrical Characteristics-5.0 V Operation                                                                                                                                                                                                                                                                                        | PCB Layout......................................................21                                                                                                                                                                                                                                                                |                                                                                                                                                                                                                                                                                                                                   |
-| Digital Isolator Channels Only..........................4                                                                                                                                                                                                                                                                         | Thermal Analysis..............................................22                                                                                                                                                                                                                                                                  |                                                                                                                                                                                                                                                                                                                                   |
-| Electrical Characteristics-3.3 V Operation                                                                                                                                                                                                                                                                                        | Propagation Delay Related Parameters...........22                                                                                                                                                                                                                                                                                 |                                                                                                                                                                                                                                                                                                                                   |
-| Digital Isolator Channels Only..........................6                                                                                                                                                                                                                                                                         | Electromagnetic Compatibility..........................22                                                                                                                                                                                                                                                                         |                                                                                                                                                                                                                                                                                                                                   |
-| Electrical Characteristics-2.5 V Operation                                                                                                                                                                                                                                                                                        | Power Consumption.........................................22                                                                                                                                                                                                                                                                      |                                                                                                                                                                                                                                                                                                                                   |
-| Digital Isolator Channels Only..........................7                                                                                                                                                                                                                                                                         | Outline Dimensions.............................................                                                                                                                                                                                                                                                                   | 23                                                                                                                                                                                                                                                                                                                                |
-| Electrical Characteristics-1.8 V Operation                                                                                                                                                                                                                                                                                        | Ordering Guide.................................................23                                                                                                                                                                                                                                                                 |                                                                                                                                                                                                                                                                                                                                   |
-| Digital Isolator Channels Only..........................8                                                                                                                                                                                                                                                                         | Evaluation Boards............................................23                                                                                                                                                                                                                                                                   |                                                                                                                                                                                                                                                                                                                                   |
-| REVISION HISTORY                                                                                                                                                                                                                                                                                                                  | REVISION HISTORY                                                                                                                                                                                                                                                                                                                  | REVISION HISTORY                                                                                                                                                                                                                                                                                                                  |
-| 9/2025-Rev. A to Rev. B                                                                                                                                                                                                                                                                                                           | 9/2025-Rev. A to Rev. B                                                                                                                                                                                                                                                                                                           | 9/2025-Rev. A to Rev. B                                                                                                                                                                                                                                                                                                           |
-| Changes to Features Section.......................................................................................................................... 1 Changes to Table 18......................................................................................................................................10               | Changes to Features Section.......................................................................................................................... 1 Changes to Table 18......................................................................................................................................10               | Changes to Features Section.......................................................................................................................... 1 Changes to Table 18......................................................................................................................................10               |
-| Changes to Features Section.......................................................................................................................... 1                                                                                                                                                                           | Changes to Features Section.......................................................................................................................... 1                                                                                                                                                                           | Changes to Features Section.......................................................................................................................... 1                                                                                                                                                                           |
-| Changes to Regulatory Approvals Section and Table 18...............................................................................10                                                                                                                                                                                             | Changes to Regulatory Approvals Section and Table 18...............................................................................10                                                                                                                                                                                             | Changes to Regulatory Approvals Section and Table 18...............................................................................10                                                                                                                                                                                             |
-| Changes to Table 19...................................................................................................................................... 11                                                                                                                                                                      | Changes to Table 19...................................................................................................................................... 11                                                                                                                                                                      | Changes to Table 19...................................................................................................................................... 11                                                                                                                                                                      |
-| Changed IEC 60747-17 Insulation Characteristics Section to DIN EN IEC 60747-17 (VDE 0884-17) Insulation Characteristics Section................................................................................................................11                                                                                 | Changed IEC 60747-17 Insulation Characteristics Section to DIN EN IEC 60747-17 (VDE 0884-17) Insulation Characteristics Section................................................................................................................11                                                                                 | Changed IEC 60747-17 Insulation Characteristics Section to DIN EN IEC 60747-17 (VDE 0884-17) Insulation Characteristics Section................................................................................................................11                                                                                 |
-| Changes to DIN EN IEC 60747-17 (VDE 0884-17) Insulation Characteristics Section, Table 20, and                                                                                                                                                                                                                                    | Changes to DIN EN IEC 60747-17 (VDE 0884-17) Insulation Characteristics Section, Table 20, and                                                                                                                                                                                                                                    | Changes to DIN EN IEC 60747-17 (VDE 0884-17) Insulation Characteristics Section, Table 20, and                                                                                                                                                                                                                                    |
-| Figure 2 Caption...........................................................................................................................................11                                                                                                                                                                     | Figure 2 Caption...........................................................................................................................................11                                                                                                                                                                     | Figure 2 Caption...........................................................................................................................................11                                                                                                                                                                     |
+| Features................................................................ 1 | Package Characteristics...................................10 |  |
+| - | - | - |
+| Applications........................................................... 1 | Regulatory Approvals.......................................10 |  |
+| General Description...............................................1 | Insulation and Safety Related Specifications... | 11 |
+| Functional Block Diagram......................................1 | DIN EN IEC 60747-17 (VDE 0884-17) |  |
+| Specifications........................................................ 3 | Insulation Characteristics............................... | 11 |
+| Electrical Characteristics-5 V Primary | Absolute Maximum Ratings.................................13 |  |
+| Input Supply/5 V Secondary Isolated | ESD Caution.....................................................13 |  |
+| Supply.............................................................. 3 | Maximum Continuous Working Voltage........... | 13 |
+| Electrical Characteristics-5 V Primary | Pin Configurations and Function Descriptions.....14 |  |
+| Input Supply/3.3 V Secondary Isolated | Truth Table....................................................... | 15 |
+| Supply.............................................................. 3 | Typical Performance Characteristics...................16 |  |
+| Electrical Characteristics-3.3 V Primary | Terminology......................................................... | 19 |
+| Input Supply/3.3 V Secondary Isolated | Theory of Operation ............................................20 |  |
+| Supply.............................................................. 4 | Applications Information...................................... | 21 |
+| Electrical Characteristics-5.0 V Operation | PCB Layout......................................................21 |  |
+| Digital Isolator Channels Only..........................4 | Thermal Analysis..............................................22 |  |
+| Electrical Characteristics-3.3 V Operation | Propagation Delay Related Parameters...........22 |  |
+| Digital Isolator Channels Only..........................6 | Electromagnetic Compatibility..........................22 |  |
+| Electrical Characteristics-2.5 V Operation | Power Consumption.........................................22 |  |
+| Digital Isolator Channels Only..........................7 | Outline Dimensions............................................. | 23 |
+| Electrical Characteristics-1.8 V Operation | Ordering Guide.................................................23 |  |
+| Digital Isolator Channels Only..........................8 | Evaluation Boards............................................23 |  |
+| REVISION HISTORY | REVISION HISTORY | REVISION HISTORY |
+| 9/2025-Rev. A to Rev. B | 9/2025-Rev. A to Rev. B | 9/2025-Rev. A to Rev. B |
+| Changes to Features Section.......................................................................................................................... 1 Changes to Table 18......................................................................................................................................10 | Changes to Features Section.......................................................................................................................... 1 Changes to Table 18......................................................................................................................................10 | Changes to Features Section.......................................................................................................................... 1 Changes to Table 18......................................................................................................................................10 |
+| Changes to Features Section.......................................................................................................................... 1 | Changes to Features Section.......................................................................................................................... 1 | Changes to Features Section.......................................................................................................................... 1 |
+| Changes to Regulatory Approvals Section and Table 18...............................................................................10 | Changes to Regulatory Approvals Section and Table 18...............................................................................10 | Changes to Regulatory Approvals Section and Table 18...............................................................................10 |
+| Changes to Table 19...................................................................................................................................... 11 | Changes to Table 19...................................................................................................................................... 11 | Changes to Table 19...................................................................................................................................... 11 |
+| Changed IEC 60747-17 Insulation Characteristics Section to DIN EN IEC 60747-17 (VDE 0884-17) Insulation Characteristics Section................................................................................................................11 | Changed IEC 60747-17 Insulation Characteristics Section to DIN EN IEC 60747-17 (VDE 0884-17) Insulation Characteristics Section................................................................................................................11 | Changed IEC 60747-17 Insulation Characteristics Section to DIN EN IEC 60747-17 (VDE 0884-17) Insulation Characteristics Section................................................................................................................11 |
+| Changes to DIN EN IEC 60747-17 (VDE 0884-17) Insulation Characteristics Section, Table 20, and | Changes to DIN EN IEC 60747-17 (VDE 0884-17) Insulation Characteristics Section, Table 20, and | Changes to DIN EN IEC 60747-17 (VDE 0884-17) Insulation Characteristics Section, Table 20, and |
+| Figure 2 Caption...........................................................................................................................................11 | Figure 2 Caption...........................................................................................................................................11 | Figure 2 Caption...........................................................................................................................................11 |
 | Added Maximum Continuous Working Voltage Section and Table 22; Renumbered Sequentially................13 Deleted Insulation Lifetime Section, Surface Tracking Section, Insulation Wear Out Section, Calculation and Use of Parameters Example Section, and Figure 23; Renumbered Sequentially................................ 22 | Added Maximum Continuous Working Voltage Section and Table 22; Renumbered Sequentially................13 Deleted Insulation Lifetime Section, Surface Tracking Section, Insulation Wear Out Section, Calculation and Use of Parameters Example Section, and Figure 23; Renumbered Sequentially................................ 22 | Added Maximum Continuous Working Voltage Section and Table 22; Renumbered Sequentially................13 Deleted Insulation Lifetime Section, Surface Tracking Section, Insulation Wear Out Section, Calculation and Use of Parameters Example Section, and Figure 23; Renumbered Sequentially................................ 22 |
 
 3/2024-Revision 0: Initial Version
@@ -106,24 +106,24 @@ All typical specifications are at T A = 25°C, V DDP = V ISO = 5 V. Minimum and 
 
 Table 2. DC-to-DC Converters Static Specifications
 
-| Parameter                              | Symbol        | Min    | Typ   | Max   | Unit   | Test Conditions/Comments                                                                   |
-|----------------------------------------|---------------|--------|-------|-------|--------|--------------------------------------------------------------------------------------------|
-| DC-TO-DC CONVERTERS SUPPLY             |               |        |       |       |        |                                                                                            |
-| Set Point                              | V ISO         | 4.75   | 5.0   | 5.25  | V      | ISO current (I ISO ) = 10 mA                                                               |
-| Line Regulation                        | V ISO (LINE)  |        | 20    |       | mV/V   | I ISO = 50 mA, V DDP = 4.5 V to 5.5 V                                                      |
-| Load Regulation                        | V ISO (LOAD)  |        | 1     | 5     | %      | I ISO = 10 mA to 90 mA                                                                     |
-| Output Ripple                          | V ISO (RIP)   |        | 75    |       | mV p-p | 20 MHz bandwidth, bulk output capacitance (C BO ) = 0.1 µF&#124;&#124;10 µF, I ISO = 90 mA |
-| Output Noise                           | V ISO (NOISE) |        | 200   |       | mV p-p | C BO = 0.1 µF&#124;&#124;10 µF, I ISO = 90 mA                                              |
-| Switching Frequency                    | f OSC         |        | 180   |       | MHz    |                                                                                            |
-| Pulse-Width Modulation (PWM) Frequency | f PWM         |        | 625   |       | kHz    |                                                                                            |
-| Output Supply 1                        | I ISO (MAX)   | 100 50 |       |       | mA mA  | 4.5 V < V ISO < 5.25 V 4.75 V < V ISO < 5.25 V                                             |
-| Efficiency at I ISO (MAX) 1            |               |        | 33    |       | %      | I ISO = 100 mA                                                                             |
-| V DD1 Supply Current                   |               |        |       |       |        |                                                                                            |
-| No V ISO Load                          | I DDP (Q)     |        | 14    | 25    | mA     |                                                                                            |
-| Full V ISO Load                        | I DDP (MAX)   |        | 310   |       | mA     |                                                                                            |
-| Thermal Shutdown                       |               |        |       |       |        |                                                                                            |
-| Shutdown Temperature                   |               |        | 154   |       | °C     |                                                                                            |
-| Thermal Hysteresis                     |               |        | 10    |       | °C     |                                                                                            |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| DC-TO-DC CONVERTERS SUPPLY |  |  |  |  |  |  |
+| Set Point | V ISO | 4.75 | 5.0 | 5.25 | V | ISO current (I ISO ) = 10 mA |
+| Line Regulation | V ISO (LINE) |  | 20 |  | mV/V | I ISO = 50 mA, V DDP = 4.5 V to 5.5 V |
+| Load Regulation | V ISO (LOAD) |  | 1 | 5 | % | I ISO = 10 mA to 90 mA |
+| Output Ripple | V ISO (RIP) |  | 75 |  | mV p-p | 20 MHz bandwidth, bulk output capacitance (C BO ) = 0.1 µF&#124;&#124;10 µF, I ISO = 90 mA |
+| Output Noise | V ISO (NOISE) |  | 200 |  | mV p-p | C BO = 0.1 µF&#124;&#124;10 µF, I ISO = 90 mA |
+| Switching Frequency | f OSC |  | 180 |  | MHz |  |
+| Pulse-Width Modulation (PWM) Frequency | f PWM |  | 625 |  | kHz |  |
+| Output Supply 1 | I ISO (MAX) | 100 50 |  |  | mA mA | 4.5 V < V ISO < 5.25 V 4.75 V < V ISO < 5.25 V |
+| Efficiency at I ISO (MAX) 1 |  |  | 33 |  | % | I ISO = 100 mA |
+| V DD1 Supply Current |  |  |  |  |  |  |
+| No V ISO Load | I DDP (Q) |  | 14 | 25 | mA |  |
+| Full V ISO Load | I DDP (MAX) |  | 310 |  | mA |  |
+| Thermal Shutdown |  |  |  |  |  |  |
+| Shutdown Temperature |  |  | 154 |  | °C |  |
+| Thermal Hysteresis |  |  | 10 |  | °C |  |
 
 ## ELECTRICAL CHARACTERISTICS-5 V PRIMARY INPUT SUPPLY/3.3 V SECONDARY ISOLATED SUPPLY
 
@@ -131,32 +131,32 @@ All typical specifications are at T A = 25°C, V DDP = 5.0 V, V ISO = 3.3 V. Min
 
 Table 3. DC-to-DC Converters Static Specifications
 
-| Parameter                   | Symbol        | Min   | Typ   | Max   | Unit   | Test Conditions/Comments                                        |
-|-----------------------------|---------------|-------|-------|-------|--------|-----------------------------------------------------------------|
-| DC-TO-DC CONVERTERS SUPPLY  |               |       |       |       |        |                                                                 |
-| Set Point                   | V ISO         | 3.135 | 3.3   | 3.465 | V      | I ISO = 10 mA                                                   |
-| Line Regulation             | V ISO (LINE)  |       | 20    |       | mV/V   | I ISO = 50 mA, V DDP = 3.0 V to 3.6 V                           |
-| Load Regulation             | V ISO (LOAD)  |       | 1     | 5     | %      | I ISO = 10 mA to 90 mA                                          |
-| Output Ripple               | V ISO (RIP)   |       | 50    |       | mV p-p | 20 MHz bandwidth, C BO = 0.1 µF&#124;&#124;10 µF, I ISO = 90 mA |
-| Output Noise                | V ISO (NOISE) |       | 130   |       | mV p-p | C BO = 0.1 µF&#124;&#124;10 µF, I ISO = 90 mA                   |
-| Switching Frequency         | f OSC         |       | 180   |       | MHz    |                                                                 |
-| PWM Frequency               | f PWM         |       | 625   |       | kHz    |                                                                 |
-| Output Supply 1             | I ISO (MAX)   | 100   |       |       | mA     | 3.0 V < V ISO < 3.4 V                                           |
-|                             |               | 50    |       |       | mA     | 3.135 V < V ISO < 3.465 V                                       |
-| Efficiency at I ISO (MAX) 1 |               |       | 27    |       | %      | I ISO = 100 mA                                                  |
-| V DDP Supply Current        |               |       |       |       |        |                                                                 |
-| No V ISO Load               | I DDP (Q)     |       | 14    | 20    | mA     |                                                                 |
-| Full V ISO Load             | I DDP (MAX)   |       | 250   |       | mA     |                                                                 |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| DC-TO-DC CONVERTERS SUPPLY |  |  |  |  |  |  |
+| Set Point | V ISO | 3.135 | 3.3 | 3.465 | V | I ISO = 10 mA |
+| Line Regulation | V ISO (LINE) |  | 20 |  | mV/V | I ISO = 50 mA, V DDP = 3.0 V to 3.6 V |
+| Load Regulation | V ISO (LOAD) |  | 1 | 5 | % | I ISO = 10 mA to 90 mA |
+| Output Ripple | V ISO (RIP) |  | 50 |  | mV p-p | 20 MHz bandwidth, C BO = 0.1 µF&#124;&#124;10 µF, I ISO = 90 mA |
+| Output Noise | V ISO (NOISE) |  | 130 |  | mV p-p | C BO = 0.1 µF&#124;&#124;10 µF, I ISO = 90 mA |
+| Switching Frequency | f OSC |  | 180 |  | MHz |  |
+| PWM Frequency | f PWM |  | 625 |  | kHz |  |
+| Output Supply 1 | I ISO (MAX) | 100 |  |  | mA | 3.0 V < V ISO < 3.4 V |
+|  |  | 50 |  |  | mA | 3.135 V < V ISO < 3.465 V |
+| Efficiency at I ISO (MAX) 1 |  |  | 27 |  | % | I ISO = 100 mA |
+| V DDP Supply Current |  |  |  |  |  |  |
+| No V ISO Load | I DDP (Q) |  | 14 | 20 | mA |  |
+| Full V ISO Load | I DDP (MAX) |  | 250 |  | mA |  |
 
 ## SPECIFICATIONS
 
 Table 3. DC-to-DC Converters Static Specifications (Continued)
 
-| Parameter            | Symbol   | Min   | Typ   | Max   | Unit   | Test Conditions/Comments   |
-|----------------------|----------|-------|-------|-------|--------|----------------------------|
-| Thermal Shutdown     |          |       |       |       |        |                            |
-| Shutdown Temperature |          |       | 154   |       | °C     |                            |
-| Thermal Hysteresis   |          |       | 10    |       | °C     |                            |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| Thermal Shutdown |  |  |  |  |  |  |
+| Shutdown Temperature |  |  | 154 |  | °C |  |
+| Thermal Hysteresis |  |  | 10 |  | °C |  |
 
 ## ELECTRICAL CHARACTERISTICS-3.3 V PRIMARY INPUT SUPPLY/3.3 V SECONDARY ISOLATED SUPPLY
 
@@ -164,24 +164,24 @@ All typical specifications are at T A = 25°C, V DDP = V ISO = 3.3 V. Minimum an
 
 Table 4. DC-to-DC Converters Static Specifications
 
-| Parameter                   | Symbol                     | Min                        | Typ                        | Max                        | Unit                       | Test Conditions/Comments                                        |
-|-----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|-----------------------------------------------------------------|
-| DC-TO-DC CONVERTERS SUPPLY  | DC-TO-DC CONVERTERS SUPPLY | DC-TO-DC CONVERTERS SUPPLY | DC-TO-DC CONVERTERS SUPPLY | DC-TO-DC CONVERTERS SUPPLY | DC-TO-DC CONVERTERS SUPPLY | DC-TO-DC CONVERTERS SUPPLY                                      |
-| Set Point                   | V ISO                      | 3.135                      | 3.3                        | 3.465                      | V                          | I ISO = 10 mA                                                   |
-| Line Regulation             | V ISO (LINE)               |                            | 20                         |                            | mV/V                       | I ISO = 30 mA, V DDP = 3.0 V to 3.6 V                           |
-| Load Regulation             | V ISO (LOAD)               |                            | 1                          | 5                          | %                          | I ISO = 6 mA to 54 mA                                           |
-| Output Ripple               | V ISO (RIP)                |                            | 50                         |                            | mV p-p                     | 20 MHz bandwidth, C BO = 0.1 µF&#124;&#124;10 µF, I ISO = 60 mA |
-| Output Noise                | V ISO (NOISE)              |                            | 130                        |                            | mV p-p                     | C BO = 0.1 µF&#124;&#124;10 µF, I ISO = 60 mA                   |
-| Switching Frequency         | f OSC                      |                            | 180                        |                            | MHz                        |                                                                 |
-| PWM Frequency               | f PWM                      |                            | 625                        |                            | kHz                        |                                                                 |
-| Output Supply 1             | I ISO (MAX)                | 60                         |                            |                            | mA                         | 3.0 V < V ISO < 3.465 V                                         |
-| Efficiency at I ISO (MAX) 1 |                            |                            | 34                         |                            | %                          | I ISO = 60 mA                                                   |
-| V DDP Supply Current        |                            |                            |                            |                            |                            |                                                                 |
-| No V ISO Load               | I DDP (Q)                  |                            | 14                         | 20                         | mA                         |                                                                 |
-| Full V ISO Load             | I DDP (MAX)                |                            | 190                        |                            | mA                         |                                                                 |
-| Thermal Shutdown            | Thermal Shutdown           | Thermal Shutdown           | Thermal Shutdown           | Thermal Shutdown           | Thermal Shutdown           | Thermal Shutdown                                                |
-| Shutdown Temperature        |                            |                            | 154                        |                            | °C                         |                                                                 |
-| Thermal Hysteresis          |                            |                            | 10                         |                            | °C                         |                                                                 |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| DC-TO-DC CONVERTERS SUPPLY | DC-TO-DC CONVERTERS SUPPLY | DC-TO-DC CONVERTERS SUPPLY | DC-TO-DC CONVERTERS SUPPLY | DC-TO-DC CONVERTERS SUPPLY | DC-TO-DC CONVERTERS SUPPLY | DC-TO-DC CONVERTERS SUPPLY |
+| Set Point | V ISO | 3.135 | 3.3 | 3.465 | V | I ISO = 10 mA |
+| Line Regulation | V ISO (LINE) |  | 20 |  | mV/V | I ISO = 30 mA, V DDP = 3.0 V to 3.6 V |
+| Load Regulation | V ISO (LOAD) |  | 1 | 5 | % | I ISO = 6 mA to 54 mA |
+| Output Ripple | V ISO (RIP) |  | 50 |  | mV p-p | 20 MHz bandwidth, C BO = 0.1 µF&#124;&#124;10 µF, I ISO = 60 mA |
+| Output Noise | V ISO (NOISE) |  | 130 |  | mV p-p | C BO = 0.1 µF&#124;&#124;10 µF, I ISO = 60 mA |
+| Switching Frequency | f OSC |  | 180 |  | MHz |  |
+| PWM Frequency | f PWM |  | 625 |  | kHz |  |
+| Output Supply 1 | I ISO (MAX) | 60 |  |  | mA | 3.0 V < V ISO < 3.465 V |
+| Efficiency at I ISO (MAX) 1 |  |  | 34 |  | % | I ISO = 60 mA |
+| V DDP Supply Current |  |  |  |  |  |  |
+| No V ISO Load | I DDP (Q) |  | 14 | 20 | mA |  |
+| Full V ISO Load | I DDP (MAX) |  | 190 |  | mA |  |
+| Thermal Shutdown | Thermal Shutdown | Thermal Shutdown | Thermal Shutdown | Thermal Shutdown | Thermal Shutdown | Thermal Shutdown |
+| Shutdown Temperature |  |  | 154 |  | °C |  |
+| Thermal Hysteresis |  |  | 10 |  | °C |  |
 
 ## ELECTRICAL CHARACTERISTICS-5.0 V OPERATION DIGITAL ISOLATOR CHANNELS ONLY
 
@@ -189,57 +189,57 @@ All typical specifications are at T A = 25°C, V DD1 = V DD2 = 5.0 V. Minimum an
 
 Table 5. Data Channel Supply Current Specifications
 
-|                               |        | 1 Mbps   | 1 Mbps   | 1 Mbps   | 10 Mbps   | 10 Mbps   | 10 Mbps   | 100 Mbps   | 100 Mbps   | 100 Mbps   |      |                          |
-|-------------------------------|--------|----------|----------|----------|-----------|-----------|-----------|------------|------------|------------|------|--------------------------|
-| Parameter                     | Symbol | Min      | Typ      | Max      | Min       | Typ       | Max       | Min        | Typ        | Max        | Unit | Test Conditions/Comments |
-| SUPPLY CURRENT ADuM6221ABRNZ5 |        |          |          |          |           |           |           |            |            |            |      | C L = 0 pF               |
-|                               | I DD1  |          | 4.2      | 8.4      |           | 4.5       | 8.5       |            | 8.0        | 12.0       | mA   |                          |
-|                               | I DD2  |          | 2.3      | 4.5      |           | 2.8       | 5.7       |            | 8.8        | 12.0       | mA   |                          |
-| ADuM6221ABRNZ3                |        |          |          |          |           |           |           |            |            |            |      |                          |
-|                               | I DD1  |          | 4.2      | 8.4      |           | 4.5       | 8.5       |            | 8.0        | 12.0       | mA   |                          |
-|                               | I DD2  |          | 2.3      | 4.5      |           | 2.8       | 5.7       |            | 9.4        | 15.0       | mA   |                          |
+|  |  | 1 Mbps | 1 Mbps | 1 Mbps | 10 Mbps | 10 Mbps | 10 Mbps | 100 Mbps | 100 Mbps | 100 Mbps |  |  |
+| - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Parameter | Symbol | Min | Typ | Max | Min | Typ | Max | Min | Typ | Max | Unit | Test Conditions/Comments |
+| SUPPLY CURRENT ADuM6221ABRNZ5 |  |  |  |  |  |  |  |  |  |  |  | C L = 0 pF |
+|  | I DD1 |  | 4.2 | 8.4 |  | 4.5 | 8.5 |  | 8.0 | 12.0 | mA |  |
+|  | I DD2 |  | 2.3 | 4.5 |  | 2.8 | 5.7 |  | 8.8 | 12.0 | mA |  |
+| ADuM6221ABRNZ3 |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | I DD1 |  | 4.2 | 8.4 |  | 4.5 | 8.5 |  | 8.0 | 12.0 | mA |  |
+|  | I DD2 |  | 2.3 | 4.5 |  | 2.8 | 5.7 |  | 9.4 | 15.0 | mA |  |
 
 ## SPECIFICATIONS
 
 ## Table 6. Switching Specifications
 
-| Parameter                | Symbol        | Min   | Typ   | Max   | Unit   | Test Conditions/Comments                                         |
-|--------------------------|---------------|-------|-------|-------|--------|------------------------------------------------------------------|
-| SWITCHING SPECIFICATIONS |               |       |       |       |        |                                                                  |
-| Pulse Width              | PW            | 10    |       |       | ns     | Within pulse-width distortion (PWD) limit                        |
-| Data Rate                |               |       |       | 100   | Mbps   | Within PWD limit                                                 |
-| Propagation Delay        | t PHL , t PLH | 7.0   | 10    | 15    | ns     | 50% input to 50% output                                          |
-| Pulse-Width Distortion   | PWD           |       | 1     | 5     | ns     | &#124;t PLH - t PHL &#124;                                       |
-| Change vs. Temperature   |               |       | 1.5   |       | ps/°C  |                                                                  |
-| Propagation Delay Skew   | t PSK         |       |       | 8.0   | ns     | Between any two units at the same temperature, voltage, and load |
-| Channel Matching         |               |       | 1     | 5.0   | ns     |                                                                  |
-| Jitter                   |               |       | 816   |       | ps p-p |                                                                  |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| SWITCHING SPECIFICATIONS |  |  |  |  |  |  |
+| Pulse Width | PW | 10 |  |  | ns | Within pulse-width distortion (PWD) limit |
+| Data Rate |  |  |  | 100 | Mbps | Within PWD limit |
+| Propagation Delay | t PHL , t PLH | 7.0 | 10 | 15 | ns | 50% input to 50% output |
+| Pulse-Width Distortion | PWD |  | 1 | 5 | ns | &#124;t PLH - t PHL &#124; |
+| Change vs. Temperature |  |  | 1.5 |  | ps/°C |  |
+| Propagation Delay Skew | t PSK |  |  | 8.0 | ns | Between any two units at the same temperature, voltage, and load |
+| Channel Matching |  |  | 1 | 5.0 | ns |  |
+| Jitter |  |  | 816 |  | ps p-p |  |
 
 ## Table 7. Input and Output Characteristics
 
-| Parameter                                                                     | Symbol            | Min                     | Typ               | Max         | Unit    | Test Conditions/Comments                                         |
-|-------------------------------------------------------------------------------|-------------------|-------------------------|-------------------|-------------|---------|------------------------------------------------------------------|
-| DC SPECIFICATIONS                                                             |                   |                         |                   |             |         |                                                                  |
-| Logic High                                                                    | V IH              | 0.7 × V DDx             |                   |             | V       |                                                                  |
-| Logic Low                                                                     | V IL              |                         |                   | 0.3 × V DDx | V       |                                                                  |
-| Output Voltage                                                                |                   |                         |                   |             |         |                                                                  |
-| Logic High                                                                    | V OH              | V DDx - 0.2 V DDx - 0.5 | V DDx V DDx - 0.2 |             | V V     | I Ox 1 = -20 µA, V Ix = V IxH 2 I Ox 1 = -3.2 mA, V Ix = V IxH 2 |
-| Logic Low                                                                     | V OL              |                         | 0.0               | 0.1         | V       | I Ox 1 = 20 µA, V Ix = V IxL 3                                   |
-|                                                                               |                   |                         | 0.0               | 0.4         | V       | I Ox 1 = 3.2 mA, V Ix = V IxL 3                                  |
-| Undervoltage Lockout                                                          | UVLO              |                         |                   |             |         | V DD1 , V DD2 , and V DDP supply                                 |
-| Positive Going Threshold                                                      | V UV+             |                         | 1.6               |             | V       |                                                                  |
-| Negative Going Threshold                                                      | V UV-             |                         | 1.5               |             | V       |                                                                  |
-| Hysteresis                                                                    | V UVH             |                         | 0.1               |             | V       |                                                                  |
-| Input Current per Channel                                                     | I I               | -10                     | +0.01             | +10         | µA      | 0 V ≤ V Ix ≤ V DDx                                               |
-| Quiescent Supply Current                                                      |                   |                         |                   |             |         |                                                                  |
-|                                                                               | I DD1 (Q)         |                         | 0.5               | 1.4         | mA      | V Ix = Logic 0                                                   |
-|                                                                               | I DD2 (Q)         |                         | 0.9               | 1.5         | mA      | V Ix = Logic 0                                                   |
-|                                                                               | I DD1 (Q)         |                         | 7.5               | 14          | mA      | V Ix = Logic 1                                                   |
-|                                                                               | I DD2 (Q)         |                         | 3.3               | 6.2         | mA      | V Ix = Logic 1                                                   |
-| Dynamic Supply Current                                                        |                   |                         |                   |             |         |                                                                  |
-| Input                                                                         | I DDI (D)         |                         | 0.01              |             | mA/Mbps | Inputs switching, 50% duty cycle                                 |
-| Output                                                                        | I DDO (D)         |                         | 0.02              |             | mA/Mbps | Inputs switching, 50% duty cycle                                 |
-| AC SPECIFICATIONS Output Rise Time/Fall Time Common-Mode Transient Immunity 4 | &#124;CM L &#124; | 75                      | 100               |             | kV/µs   | V CM = 1000 V V Ix = 0 V, V CM = 1000 V                          |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| DC SPECIFICATIONS |  |  |  |  |  |  |
+| Logic High | V IH | 0.7 × V DDx |  |  | V |  |
+| Logic Low | V IL |  |  | 0.3 × V DDx | V |  |
+| Output Voltage |  |  |  |  |  |  |
+| Logic High | V OH | V DDx - 0.2 V DDx - 0.5 | V DDx V DDx - 0.2 |  | V V | I Ox 1 = -20 µA, V Ix = V IxH 2 I Ox 1 = -3.2 mA, V Ix = V IxH 2 |
+| Logic Low | V OL |  | 0.0 | 0.1 | V | I Ox 1 = 20 µA, V Ix = V IxL 3 |
+|  |  |  | 0.0 | 0.4 | V | I Ox 1 = 3.2 mA, V Ix = V IxL 3 |
+| Undervoltage Lockout | UVLO |  |  |  |  | V DD1 , V DD2 , and V DDP supply |
+| Positive Going Threshold | V UV+ |  | 1.6 |  | V |  |
+| Negative Going Threshold | V UV- |  | 1.5 |  | V |  |
+| Hysteresis | V UVH |  | 0.1 |  | V |  |
+| Input Current per Channel | I I | -10 | +0.01 | +10 | µA | 0 V ≤ V Ix ≤ V DDx |
+| Quiescent Supply Current |  |  |  |  |  |  |
+|  | I DD1 (Q) |  | 0.5 | 1.4 | mA | V Ix = Logic 0 |
+|  | I DD2 (Q) |  | 0.9 | 1.5 | mA | V Ix = Logic 0 |
+|  | I DD1 (Q) |  | 7.5 | 14 | mA | V Ix = Logic 1 |
+|  | I DD2 (Q) |  | 3.3 | 6.2 | mA | V Ix = Logic 1 |
+| Dynamic Supply Current |  |  |  |  |  |  |
+| Input | I DDI (D) |  | 0.01 |  | mA/Mbps | Inputs switching, 50% duty cycle |
+| Output | I DDO (D) |  | 0.02 |  | mA/Mbps | Inputs switching, 50% duty cycle |
+| AC SPECIFICATIONS Output Rise Time/Fall Time Common-Mode Transient Immunity 4 | &#124;CM L &#124; | 75 | 100 |  | kV/µs | V CM = 1000 V V Ix = 0 V, V CM = 1000 V |
 
 ## SPECIFICATIONS
 
@@ -249,61 +249,61 @@ All typical specifications are at T A = 25°C, V DD1 = V DD2 = 3.3 V. Minimum an
 
 ## Table 8. Data Channel Supply Current Specifications
 
-|                               |        | 1 Mbps   | 1 Mbps   | 1 Mbps   | 10 Mbps   | 10 Mbps   | 10 Mbps   | 100 Mbps   | 100 Mbps   | 100 Mbps   |      |                          |
-|-------------------------------|--------|----------|----------|----------|-----------|-----------|-----------|------------|------------|------------|------|--------------------------|
-| Parameter                     | Symbol | Min      | Typ      | Max      | Min       | Typ       | Max       | Min        | Typ        | Max        | Unit | Test Conditions/Comments |
-| SUPPLY CURRENT ADuM6221ABRNZ5 | I DD1  |          | 4.0      | 8.3      |           | 4.3       | 8.4       |            | 7.1        | 11.6       | mA   | C L = 0 pF               |
-| ADuM6221ABRNZ3                | I DD2  |          | 2.1      | 4.4      |           | 2.7       | 5.6       |            | 8.0        | 11.6       | mA   |                          |
-|                               | I DD1  |          | 4.0      | 8.3      |           | 4.3       | 8.4       |            | 7.1        | 11.6       | mA   |                          |
-|                               | I DD2  |          | 2.1      | 4.4      |           | 2.7       | 5.6       |            | 8.0        | 12.0       | mA   |                          |
+|  |  | 1 Mbps | 1 Mbps | 1 Mbps | 10 Mbps | 10 Mbps | 10 Mbps | 100 Mbps | 100 Mbps | 100 Mbps |  |  |
+| - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Parameter | Symbol | Min | Typ | Max | Min | Typ | Max | Min | Typ | Max | Unit | Test Conditions/Comments |
+| SUPPLY CURRENT ADuM6221ABRNZ5 | I DD1 |  | 4.0 | 8.3 |  | 4.3 | 8.4 |  | 7.1 | 11.6 | mA | C L = 0 pF |
+| ADuM6221ABRNZ3 | I DD2 |  | 2.1 | 4.4 |  | 2.7 | 5.6 |  | 8.0 | 11.6 | mA |  |
+|  | I DD1 |  | 4.0 | 8.3 |  | 4.3 | 8.4 |  | 7.1 | 11.6 | mA |  |
+|  | I DD2 |  | 2.1 | 4.4 |  | 2.7 | 5.6 |  | 8.0 | 12.0 | mA |  |
 
 ## Table 9. Switching Specifications
 
-| Parameter                | Symbol        | Min   | Typ   | Max   | Unit   | Test Conditions/Comments                                         |
-|--------------------------|---------------|-------|-------|-------|--------|------------------------------------------------------------------|
-| SWITCHING SPECIFICATIONS |               |       |       |       |        |                                                                  |
-| Pulse Width              | PW            | 10    |       |       | ns     | Within PWD limit                                                 |
-| Data Rate                |               |       |       | 100   | Mbps   | Within PWD limit                                                 |
-| Propagation Delay        | t PHL , t PLH | 7.0   | 10    | 16    | ns     | 50% input to 50% output                                          |
-| Pulse-Width Distortion   | PWD           |       | 1.0   | 5.0   | ns     | &#124;t PLH - t PHL &#124;                                       |
-| Change vs. Temperature   |               |       | 1.5   |       | ps/°C  |                                                                  |
-| Propagation Delay Skew   | t PSK         |       |       | 8.0   | ns     | Between any two units at the same temperature, voltage, and load |
-| Channel Matching         |               |       | 1     | 5.0   | ns     |                                                                  |
-| Jitter                   |               |       | 816   |       | ps p-p |                                                                  |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| SWITCHING SPECIFICATIONS |  |  |  |  |  |  |
+| Pulse Width | PW | 10 |  |  | ns | Within PWD limit |
+| Data Rate |  |  |  | 100 | Mbps | Within PWD limit |
+| Propagation Delay | t PHL , t PLH | 7.0 | 10 | 16 | ns | 50% input to 50% output |
+| Pulse-Width Distortion | PWD |  | 1.0 | 5.0 | ns | &#124;t PLH - t PHL &#124; |
+| Change vs. Temperature |  |  | 1.5 |  | ps/°C |  |
+| Propagation Delay Skew | t PSK |  |  | 8.0 | ns | Between any two units at the same temperature, voltage, and load |
+| Channel Matching |  |  | 1 | 5.0 | ns |  |
+| Jitter |  |  | 816 |  | ps p-p |  |
 
 ## Table 10. Input and Output Characteristics
 
-| Parameter                         | Symbol    | Min                     | Typ               | Max         | Unit   | Test Conditions/Comments                                         |
-|-----------------------------------|-----------|-------------------------|-------------------|-------------|--------|------------------------------------------------------------------|
-| DC SPECIFICATIONS Input Threshold |           |                         |                   |             |        |                                                                  |
-| Logic High                        | V IH      | 0.7 × V DDx             |                   |             | V      |                                                                  |
-| Logic Low                         | V IL      |                         |                   | 0.3 × V DDx | V      |                                                                  |
-| Output Voltage                    |           |                         |                   |             |        |                                                                  |
-| Logic High                        | V OH      | V DDx - 0.2 V DDx - 0.5 | V DDx V DDx - 0.2 |             | V V    | I Ox 1 = -20 µA, V Ix = V IxH 2 I Ox 1 = -3.2 mA, V Ix = V IxH 2 |
-| Logic Low                         | V OL      |                         | 0.0 0.0           | 0.1 0.4     | V V    | I Ox 1 = 20 µA, V Ix = V IxL 3 I Ox 1 = 3.2 mA, V Ix = V IxL 3   |
-| Undervoltage Lockout              | UVLO      |                         |                   |             |        | V DD1 , V DD2 , and V DDP supply                                 |
-| Positive Going Threshold          | V UV+     |                         | 1.6               |             | V      |                                                                  |
-| Negative Going Threshold          | V UV-     |                         | 1.5               |             | V      |                                                                  |
-| Hysteresis                        | V UVH     |                         | 0.1               |             | V      |                                                                  |
-| Input Current per Channel         | I I       | -10                     | +0.01             | +10         | µA     | 0 V ≤ V Ix ≤ V DDx                                               |
-| Quiescent Supply Current          | I DD1 (Q) |                         | 0.48              | 1.1         | mA     | V Ix = Logic 0                                                   |
-| Quiescent Supply Current          | I DD2 (Q) |                         | 0.8               | 1.5         | mA     | V Ix = Logic 0                                                   |
-| Quiescent Supply Current          | I DD1 (Q) |                         | 7.4               | 13.5        | mA     | V Ix = Logic 1                                                   |
-| Quiescent Supply Current          | I DD2 (Q) |                         | 3.2               | 6.2         | mA     | V Ix = Logic 1                                                   |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| DC SPECIFICATIONS Input Threshold |  |  |  |  |  |  |
+| Logic High | V IH | 0.7 × V DDx |  |  | V |  |
+| Logic Low | V IL |  |  | 0.3 × V DDx | V |  |
+| Output Voltage |  |  |  |  |  |  |
+| Logic High | V OH | V DDx - 0.2 V DDx - 0.5 | V DDx V DDx - 0.2 |  | V V | I Ox 1 = -20 µA, V Ix = V IxH 2 I Ox 1 = -3.2 mA, V Ix = V IxH 2 |
+| Logic Low | V OL |  | 0.0 0.0 | 0.1 0.4 | V V | I Ox 1 = 20 µA, V Ix = V IxL 3 I Ox 1 = 3.2 mA, V Ix = V IxL 3 |
+| Undervoltage Lockout | UVLO |  |  |  |  | V DD1 , V DD2 , and V DDP supply |
+| Positive Going Threshold | V UV+ |  | 1.6 |  | V |  |
+| Negative Going Threshold | V UV- |  | 1.5 |  | V |  |
+| Hysteresis | V UVH |  | 0.1 |  | V |  |
+| Input Current per Channel | I I | -10 | +0.01 | +10 | µA | 0 V ≤ V Ix ≤ V DDx |
+| Quiescent Supply Current | I DD1 (Q) |  | 0.48 | 1.1 | mA | V Ix = Logic 0 |
+| Quiescent Supply Current | I DD2 (Q) |  | 0.8 | 1.5 | mA | V Ix = Logic 0 |
+| Quiescent Supply Current | I DD1 (Q) |  | 7.4 | 13.5 | mA | V Ix = Logic 1 |
+| Quiescent Supply Current | I DD2 (Q) |  | 3.2 | 6.2 | mA | V Ix = Logic 1 |
 
 ## SPECIFICATIONS
 
 ## Table 10. Input and Output Characteristics (Continued)
 
-| Parameter                        | Symbol            | Min   | Typ   | Max   | Unit    | Test Conditions/Comments              |
-|----------------------------------|-------------------|-------|-------|-------|---------|---------------------------------------|
-| Dynamic Supply Current           |                   |       |       |       |         |                                       |
-| Dynamic Input                    | I DDI (D)         |       | 0.01  |       | mA/Mbps | Inputs switching, 50% duty cycle      |
-| Dynamic Output                   | I DDO (D)         |       | 0.01  |       | mA/Mbps | Inputs switching, 50% duty cycle      |
-| AC SPECIFICATIONS                |                   |       |       |       |         |                                       |
-| Output Rise/Fall Time            | t R /t F          |       | 2.5   |       | ns      | 10% to 90%                            |
-| Common-Mode Transient Immunity 4 | &#124;CM H &#124; | 75    | 100   |       | kV/µs   | V Ix = V DD1 or V ISO , V CM = 1000 V |
-| Common-Mode Transient Immunity 4 | &#124;CM L &#124; | 75    | 100   |       | kV/µs   | V Ix = 0 V, V CM = 1000 V             |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| Dynamic Supply Current |  |  |  |  |  |  |
+| Dynamic Input | I DDI (D) |  | 0.01 |  | mA/Mbps | Inputs switching, 50% duty cycle |
+| Dynamic Output | I DDO (D) |  | 0.01 |  | mA/Mbps | Inputs switching, 50% duty cycle |
+| AC SPECIFICATIONS |  |  |  |  |  |  |
+| Output Rise/Fall Time | t R /t F |  | 2.5 |  | ns | 10% to 90% |
+| Common-Mode Transient Immunity 4 | &#124;CM H &#124; | 75 | 100 |  | kV/µs | V Ix = V DD1 or V ISO , V CM = 1000 V |
+| Common-Mode Transient Immunity 4 | &#124;CM L &#124; | 75 | 100 |  | kV/µs | V Ix = 0 V, V CM = 1000 V |
 
 ## ELECTRICAL CHARACTERISTICS-2.5 V OPERATION DIGITAL ISOLATOR CHANNELS ONLY
 
@@ -311,55 +311,55 @@ All typical specifications are at T A = 25°C, V DD1 = V DD2 = 2.5 V. Minimum an
 
 ## Table 11. Data Channel Supply Current Specifications
 
-|                                                  |        | 1 Mbps   | 1 Mbps   | 1 Mbps   | 10 Mbps   | 10 Mbps   | 10 Mbps   | 100 Mbps   | 100 Mbps   | 100 Mbps   |      |                          |
-|--------------------------------------------------|--------|----------|----------|----------|-----------|-----------|-----------|------------|------------|------------|------|--------------------------|
-| Parameter                                        | Symbol | Min      | Typ      | Max      | Min       | Typ       | Max       | Min        | Typ        | Max        | Unit | Test Conditions/Comments |
-| SUPPLY CURRENT ADuM6221ABRNZ5 and ADuM6221ABRNZ3 | I DD1  |          | 4.2      | 8.0      |           | 4.4       | 8.2       |            | 6.7        | 11.5       | mA   | C L = 0 pF               |
-|                                                  | I DD2  |          | 2.3      | 4.4      |           | 2.4       | 5.4       |            | 6.5        | 10.0       | mA   |                          |
+|  |  | 1 Mbps | 1 Mbps | 1 Mbps | 10 Mbps | 10 Mbps | 10 Mbps | 100 Mbps | 100 Mbps | 100 Mbps |  |  |
+| - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Parameter | Symbol | Min | Typ | Max | Min | Typ | Max | Min | Typ | Max | Unit | Test Conditions/Comments |
+| SUPPLY CURRENT ADuM6221ABRNZ5 and ADuM6221ABRNZ3 | I DD1 |  | 4.2 | 8.0 |  | 4.4 | 8.2 |  | 6.7 | 11.5 | mA | C L = 0 pF |
+|  | I DD2 |  | 2.3 | 4.4 |  | 2.4 | 5.4 |  | 6.5 | 10.0 | mA |  |
 
 ## Table 12. Switching Specifications
 
-| Parameter                | Symbol        | Min   | Typ   | Max   | Unit   | Test Conditions/Comments                                         |
-|--------------------------|---------------|-------|-------|-------|--------|------------------------------------------------------------------|
-| SWITCHING SPECIFICATIONS |               |       |       |       |        |                                                                  |
-| Pulse Width              | PW            | 10    |       |       | ns     | Within PWD limit                                                 |
-| Data Rate                |               |       |       | 100   | Mbps   | Within PWD limit                                                 |
-| Propagation Delay        | t PHL , t PLH | 8.0   | 11    | 16    | ns     | 50% input to 50% output                                          |
-| Pulse-Width Distortion   | PWD           |       | 1.0   | 5.0   | ns     | &#124;t PLH - t PHL &#124;                                       |
-| Change vs. Temperature   |               |       | 1.5   |       | ps/°C  |                                                                  |
-| Propagation Delay Skew   | t PSK         |       |       | 8.0   | ns     | Between any two units at the same temperature, voltage, and load |
-| Channel Matching         |               |       | 1     | 5.0   | ns     |                                                                  |
-| Jitter                   |               |       | 816   |       | ps p-p |                                                                  |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| SWITCHING SPECIFICATIONS |  |  |  |  |  |  |
+| Pulse Width | PW | 10 |  |  | ns | Within PWD limit |
+| Data Rate |  |  |  | 100 | Mbps | Within PWD limit |
+| Propagation Delay | t PHL , t PLH | 8.0 | 11 | 16 | ns | 50% input to 50% output |
+| Pulse-Width Distortion | PWD |  | 1.0 | 5.0 | ns | &#124;t PLH - t PHL &#124; |
+| Change vs. Temperature |  |  | 1.5 |  | ps/°C |  |
+| Propagation Delay Skew | t PSK |  |  | 8.0 | ns | Between any two units at the same temperature, voltage, and load |
+| Channel Matching |  |  | 1 | 5.0 | ns |  |
+| Jitter |  |  | 816 |  | ps p-p |  |
 
 ## Table 13. Input and Output Characteristics
 
-| Parameter                                              | Symbol   | Min         | Typ   | Max         | Unit   | Test Conditions/Comments   |
-|--------------------------------------------------------|----------|-------------|-------|-------------|--------|----------------------------|
-| DC SPECIFICATIONS Input Threshold Logic High Logic Low | V IH     | 0.7 × V DDx |       |             | V      |                            |
-|                                                        | V IL     |             |       | 0.3 × V DDx | V      |                            |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| DC SPECIFICATIONS Input Threshold Logic High Logic Low | V IH | 0.7 × V DDx |  |  | V |  |
+|  | V IL |  |  | 0.3 × V DDx | V |  |
 
 ## SPECIFICATIONS
 
 Table 13. Input and Output Characteristics (Continued)
 
-| Parameter                 | Symbol            | Min                     | Typ               | Max     | Unit    | Test Conditions/Comments                                         |
-|---------------------------|-------------------|-------------------------|-------------------|---------|---------|------------------------------------------------------------------|
-| Output Voltage            |                   |                         |                   |         |         |                                                                  |
-| Logic High                | V OH              | V DDx - 0.2 V DDx - 0.5 | V DDx V DDx - 0.2 |         | V V     | I Ox 1 = -20 µA, V Ix = V IxH 2 I Ox 1 = -3.2 mA, V Ix = V IxH 2 |
-| Logic Low                 | V OL              |                         | 0.0 0.0           | 0.1 0.4 | V V     | I Ox 1 = 20 µA, V Ix = V IxL 3 I Ox 1 = 3.2 mA, V Ix = V IxL 3   |
-| Undervoltage Lockout      | UVLO              |                         |                   |         |         | V DD1 , V DD2 , and V DDP supply                                 |
-| Positive Going Threshold  | V UV+             |                         | 1.6               |         | V       |                                                                  |
-| Negative Going Threshold  | V UV-             |                         | 1.5               |         | V       |                                                                  |
-| Hysteresis                | V UVH             |                         | 0.1               |         | V       |                                                                  |
-| Input Current per Channel | I I               | -10                     | +0.01             | +10     | µA      | 0 V ≤ V Ix ≤ V DDx                                               |
-| Quiescent Supply Current  | I DD1 (Q)         |                         | 0.5               | 1.0     | mA      | V Ix = Logic 0                                                   |
-|                           | I DD2 (Q)         |                         | 0.9               | 1.5     | mA      | V Ix = Logic 0                                                   |
-|                           | I DD1 (Q)         |                         | 7.4               | 13.5    | mA      | V Ix = Logic 1                                                   |
-|                           | I DD2 (Q)         |                         | 3.2               | 6.2     | mA      | V Ix = Logic 1                                                   |
-| Dynamic Supply Current    |                   |                         |                   |         |         |                                                                  |
-| Dynamic Input             | I DDI (D)         |                         | 0.01              |         | mA/Mbps | Inputs switching, 50% duty cycle                                 |
-| Dynamic Output            | I DDO (D)         |                         | 0.01              |         | mA/Mbps | Inputs switching, 50% duty cycle                                 |
-|                           | &#124;CM L &#124; | 75                      | 100               |         | kV/µs   | V Ix = 0 V, V CM = 1000 V                                        |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| Output Voltage |  |  |  |  |  |  |
+| Logic High | V OH | V DDx - 0.2 V DDx - 0.5 | V DDx V DDx - 0.2 |  | V V | I Ox 1 = -20 µA, V Ix = V IxH 2 I Ox 1 = -3.2 mA, V Ix = V IxH 2 |
+| Logic Low | V OL |  | 0.0 0.0 | 0.1 0.4 | V V | I Ox 1 = 20 µA, V Ix = V IxL 3 I Ox 1 = 3.2 mA, V Ix = V IxL 3 |
+| Undervoltage Lockout | UVLO |  |  |  |  | V DD1 , V DD2 , and V DDP supply |
+| Positive Going Threshold | V UV+ |  | 1.6 |  | V |  |
+| Negative Going Threshold | V UV- |  | 1.5 |  | V |  |
+| Hysteresis | V UVH |  | 0.1 |  | V |  |
+| Input Current per Channel | I I | -10 | +0.01 | +10 | µA | 0 V ≤ V Ix ≤ V DDx |
+| Quiescent Supply Current | I DD1 (Q) |  | 0.5 | 1.0 | mA | V Ix = Logic 0 |
+|  | I DD2 (Q) |  | 0.9 | 1.5 | mA | V Ix = Logic 0 |
+|  | I DD1 (Q) |  | 7.4 | 13.5 | mA | V Ix = Logic 1 |
+|  | I DD2 (Q) |  | 3.2 | 6.2 | mA | V Ix = Logic 1 |
+| Dynamic Supply Current |  |  |  |  |  |  |
+| Dynamic Input | I DDI (D) |  | 0.01 |  | mA/Mbps | Inputs switching, 50% duty cycle |
+| Dynamic Output | I DDO (D) |  | 0.01 |  | mA/Mbps | Inputs switching, 50% duty cycle |
+|  | &#124;CM L &#124; | 75 | 100 |  | kV/µs | V Ix = 0 V, V CM = 1000 V |
 
 ## ELECTRICAL CHARACTERISTICS-1.8 V OPERATION DIGITAL ISOLATOR CHANNELS ONLY
 
@@ -367,57 +367,57 @@ All typical specifications are at T A = 25°C, V DD1 = V DD2 = 1.8 V. Minimum an
 
 Table 14. Data Channel Supply Current Specifications
 
-|                                                  |        | 1 Mbps   | 1 Mbps   | 1 Mbps   | 10 Mbps   | 10 Mbps   | 10 Mbps   | 100 Mbps   | 100 Mbps   | 100 Mbps   |      |                          |
-|--------------------------------------------------|--------|----------|----------|----------|-----------|-----------|-----------|------------|------------|------------|------|--------------------------|
-| Parameter                                        | Symbol | Min      | Typ      | Max      | Min       | Typ       | Max       | Min        | Typ        | Max        | Unit | Test Conditions/Comments |
-| SUPPLY CURRENT ADuM6221ABRNZ5 and ADuM6221ABRNZ3 | I DD1  |          | 4.1      | 8.0      |           | 4.4       | 8.0       |            | 6.7        | 11.5       | mA   | C L = 0 pF               |
-| SUPPLY CURRENT ADuM6221ABRNZ5 and ADuM6221ABRNZ3 | I DD2  |          | 2.3      | 4.4      |           | 2.6       | 5.3       |            | 6.5        | 9.5        | mA   |                          |
+|  |  | 1 Mbps | 1 Mbps | 1 Mbps | 10 Mbps | 10 Mbps | 10 Mbps | 100 Mbps | 100 Mbps | 100 Mbps |  |  |
+| - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Parameter | Symbol | Min | Typ | Max | Min | Typ | Max | Min | Typ | Max | Unit | Test Conditions/Comments |
+| SUPPLY CURRENT ADuM6221ABRNZ5 and ADuM6221ABRNZ3 | I DD1 |  | 4.1 | 8.0 |  | 4.4 | 8.0 |  | 6.7 | 11.5 | mA | C L = 0 pF |
+| SUPPLY CURRENT ADuM6221ABRNZ5 and ADuM6221ABRNZ3 | I DD2 |  | 2.3 | 4.4 |  | 2.6 | 5.3 |  | 6.5 | 9.5 | mA |  |
 
 ## SPECIFICATIONS
 
 ## Table 15. Switching Specifications
 
-| Parameter                | Symbol        | Min   | Typ   | Max   | Unit   | Test Conditions/Comments                                         |
-|--------------------------|---------------|-------|-------|-------|--------|------------------------------------------------------------------|
-| SWITCHING SPECIFICATIONS |               |       |       |       |        |                                                                  |
-| Pulse Width              | PW            | 10    |       |       | ns     | Within PWD limit                                                 |
-| Data Rate                |               |       |       | 100   | Mbps   | Within PWD limit                                                 |
-| Propagation Delay        | t PHL , t PLH | 8.0   | 12    | 17    | ns     | 50% input to 50% output                                          |
-| Pulse-Width Distortion   | PWD           |       | 1.0   | 5.0   | ns     | &#124;t PLH - t PHL &#124;                                       |
-| Change vs. Temperature   |               |       | 1.5   |       | ps/°C  |                                                                  |
-| Propagation Delay Skew   | t PSK         |       |       | 8.0   | ns     | Between any two units at the same temperature, voltage, and load |
-| Channel Matching         |               |       | 1     | 5.0   | ns     |                                                                  |
-| Jitter                   |               |       | 816   |       | ps p-p |                                                                  |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| SWITCHING SPECIFICATIONS |  |  |  |  |  |  |
+| Pulse Width | PW | 10 |  |  | ns | Within PWD limit |
+| Data Rate |  |  |  | 100 | Mbps | Within PWD limit |
+| Propagation Delay | t PHL , t PLH | 8.0 | 12 | 17 | ns | 50% input to 50% output |
+| Pulse-Width Distortion | PWD |  | 1.0 | 5.0 | ns | &#124;t PLH - t PHL &#124; |
+| Change vs. Temperature |  |  | 1.5 |  | ps/°C |  |
+| Propagation Delay Skew | t PSK |  |  | 8.0 | ns | Between any two units at the same temperature, voltage, and load |
+| Channel Matching |  |  | 1 | 5.0 | ns |  |
+| Jitter |  |  | 816 |  | ps p-p |  |
 
 ## Table 16. Input and Output Characteristics
 
-| Parameter                        | Symbol            | Min                     | Typ               | Max         | Unit    | Test Conditions/Comments                                         |
-|----------------------------------|-------------------|-------------------------|-------------------|-------------|---------|------------------------------------------------------------------|
-| DC SPECIFICATIONS                |                   |                         |                   |             |         |                                                                  |
-| Input Threshold                  |                   |                         |                   |             |         |                                                                  |
-| Logic High                       | V IH              | 0.7 × V DDx             |                   |             | V       |                                                                  |
-| Logic Low                        | V IL              |                         |                   | 0.3 × V DDx | V       |                                                                  |
-| Output Voltages                  |                   |                         |                   |             |         |                                                                  |
-| Logic High                       | V OH              | V DDx - 0.1 V DDx - 0.4 | V DDx V DDx - 0.2 |             | V V     | I Ox 1 = -20 µA, V Ix = V IxH 2 I Ox 1 = -3.2 mA, V Ix = V IxH 2 |
-| Logic Low                        | V OL              |                         | 0.0               | 0.1         | V       | I Ox 1 = 20 µA, V Ix = V IxL 3                                   |
-|                                  |                   |                         | 0.2               | 0.4         | V       | I Ox 1 = 3.2 mA, V Ix = V IxL 3                                  |
-| Undervoltage Lockout             | UVLO              |                         |                   |             |         | V DD1 , V DD2 , and V DDP supply                                 |
-| Positive Going Threshold         | V UV+             |                         | 1.6               |             | V       |                                                                  |
-| Negative Going Threshold         | V UV-             |                         | 1.5               |             | V       |                                                                  |
-| Hysteresis                       | V UVH             |                         | 0.1               |             | V       |                                                                  |
-| Input Current per Channel        | I I               | -10                     | +0.01             | +10         | µA      | 0 V ≤ V Ix ≤ V DDx                                               |
-| Quiescent Supply Current         |                   |                         |                   |             |         |                                                                  |
-| Quiescent Supply Current         | I DD1 (Q)         |                         | 0.5               | 1.0         | mA      | V Ix = Logic 0                                                   |
-| Quiescent Supply Current         | I DD2 (Q)         |                         | 0.9               | 1.4         | mA      | V Ix = Logic 0                                                   |
-| Quiescent Supply Current         | I DD1 (Q)         |                         | 7.5               | 13.5        | mA      | V Ix = Logic 1                                                   |
-| Quiescent Supply Current         | I DD2 (Q)         |                         | 3.2               | 6.2         | mA      | V Ix = Logic 1                                                   |
-| Dynamic Supply Current           |                   |                         |                   |             |         |                                                                  |
-| Input                            | I DDI (D)         |                         | 0.01              |             | mA/Mbps | Inputs switching, 50% duty cycle                                 |
-| Output                           | I DDO (D)         |                         | 0.01              |             | mA/Mbps | Inputs switching, 50% duty cycle                                 |
-| AC SPECIFICATIONS                |                   |                         |                   |             |         |                                                                  |
-| Output Rise/Fall Time            | t R /t F          |                         | 2.5               |             | ns      | 10% to 90%                                                       |
-| Common-Mode Transient Immunity 4 | &#124;CM H &#124; | 75                      | 100               |             | kV/µs   | V Ix = V DD1 or V ISO , V CM = 1000 V                            |
-| Common-Mode Transient Immunity 4 | &#124;CM L &#124; | 75                      | 100               |             | kV/µs   | V Ix = 0 V, V CM = 1000 V                                        |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| DC SPECIFICATIONS |  |  |  |  |  |  |
+| Input Threshold |  |  |  |  |  |  |
+| Logic High | V IH | 0.7 × V DDx |  |  | V |  |
+| Logic Low | V IL |  |  | 0.3 × V DDx | V |  |
+| Output Voltages |  |  |  |  |  |  |
+| Logic High | V OH | V DDx - 0.1 V DDx - 0.4 | V DDx V DDx - 0.2 |  | V V | I Ox 1 = -20 µA, V Ix = V IxH 2 I Ox 1 = -3.2 mA, V Ix = V IxH 2 |
+| Logic Low | V OL |  | 0.0 | 0.1 | V | I Ox 1 = 20 µA, V Ix = V IxL 3 |
+|  |  |  | 0.2 | 0.4 | V | I Ox 1 = 3.2 mA, V Ix = V IxL 3 |
+| Undervoltage Lockout | UVLO |  |  |  |  | V DD1 , V DD2 , and V DDP supply |
+| Positive Going Threshold | V UV+ |  | 1.6 |  | V |  |
+| Negative Going Threshold | V UV- |  | 1.5 |  | V |  |
+| Hysteresis | V UVH |  | 0.1 |  | V |  |
+| Input Current per Channel | I I | -10 | +0.01 | +10 | µA | 0 V ≤ V Ix ≤ V DDx |
+| Quiescent Supply Current |  |  |  |  |  |  |
+| Quiescent Supply Current | I DD1 (Q) |  | 0.5 | 1.0 | mA | V Ix = Logic 0 |
+| Quiescent Supply Current | I DD2 (Q) |  | 0.9 | 1.4 | mA | V Ix = Logic 0 |
+| Quiescent Supply Current | I DD1 (Q) |  | 7.5 | 13.5 | mA | V Ix = Logic 1 |
+| Quiescent Supply Current | I DD2 (Q) |  | 3.2 | 6.2 | mA | V Ix = Logic 1 |
+| Dynamic Supply Current |  |  |  |  |  |  |
+| Input | I DDI (D) |  | 0.01 |  | mA/Mbps | Inputs switching, 50% duty cycle |
+| Output | I DDO (D) |  | 0.01 |  | mA/Mbps | Inputs switching, 50% duty cycle |
+| AC SPECIFICATIONS |  |  |  |  |  |  |
+| Output Rise/Fall Time | t R /t F |  | 2.5 |  | ns | 10% to 90% |
+| Common-Mode Transient Immunity 4 | &#124;CM H &#124; | 75 | 100 |  | kV/µs | V Ix = V DD1 or V ISO , V CM = 1000 V |
+| Common-Mode Transient Immunity 4 | &#124;CM L &#124; | 75 | 100 |  | kV/µs | V Ix = 0 V, V CM = 1000 V |
 
 ## SPECIFICATIONS
 
@@ -425,12 +425,12 @@ Table 14. Data Channel Supply Current Specifications
 
 Table 17. Thermal and Isolation Characteristics
 
-| Parameter                                 | Symbol   | Min   | Typ   | Max   | Unit   | Test Conditions/Comments                                                                                |
-|-------------------------------------------|----------|-------|-------|-------|--------|---------------------------------------------------------------------------------------------------------|
-| Resistance (Input to Output) 1            | R I-O    |       | 10 13 |       | Ω      |                                                                                                         |
-| Capacitance (Input to Output) 1           | C I-O    |       | 2.2   |       | pF     | Frequency = 1 MHz                                                                                       |
-| Input Capacitance 2                       | C I      |       | 4.0   |       | pF     |                                                                                                         |
-| IC Junction to Ambient Thermal Resistance | θ JA     |       | 45    |       | °C/W   | Thermocouple located at center of package underside, test conducted on 4-layer board with thin traces 3 |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| Resistance (Input to Output) 1 | R I-O |  | 10 13 |  | Ω |  |
+| Capacitance (Input to Output) 1 | C I-O |  | 2.2 |  | pF | Frequency = 1 MHz |
+| Input Capacitance 2 | C I |  | 4.0 |  | pF |  |
+| IC Junction to Ambient Thermal Resistance | θ JA |  | 45 |  | °C/W | Thermocouple located at center of package underside, test conducted on 4-layer board with thin traces 3 |
 
 ## REGULATORY APPROVALS
 
@@ -438,8 +438,8 @@ The ADuM6221A certification approvals are listed in Table 18.
 
 Table 18. Regulatory Approvals
 
-| Regulatory Agency                                      | Standard Certification/Approval                                                                                                                                                                                                                                                                                                                                                                                | File                                                                                     |
-|--------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|
+| Regulatory Agency | Standard Certification/Approval | File |
+| - | - | - |
 | UL VDE (Pending) CSA 3 TÜV Süd (Pending) CQC (Pending) | 1577 Single protection, 5000 V rms 1 DIN EN IEC 60747-17 (VDE 0884-17) Reinforced insulation, V IORM = 596 V peak IEC/EN/CSA 62368-1 Basic insulation, 830 V rms Reinforced insulation, 415 V rms IEC/CSA 61010-1 Basic insulation, 600 V rms Reinforced insulation, 300 V rms IEC/CSA 60601-1 Basic insulation (1 MOPP), 519 V rms Certified as component level device EN 62368-1: 2020+A11:2020 CQC GB4943.1 | E214100 Certificate No. (pending) File No. 205078 Pending Certificate No. CQC22001370855 |
 
 ## SPECIFICATIONS
@@ -448,15 +448,15 @@ Table 18. Regulatory Approvals
 
 Table 19. Critical Safety Related Dimensions and Material Properties
 
-| Parameter                                        | Symbol   | Value   | Unit   | Test Conditions/Comments                                                                                                   |
-|--------------------------------------------------|----------|---------|--------|----------------------------------------------------------------------------------------------------------------------------|
-| Rated Dielectric Insulation Voltage              |          | 5000    | V rms  | 1-minute duration                                                                                                          |
-| Minimum External Air Gap (Clearance) 1, 2        | L(I01)   | 8.3     | mm     | Measured from input terminals to output terminals, shortest distance through air                                           |
-| Minimum External Tracking (Creepage)             | L(I02)   | 8.3     | mm     | Measured from input terminals to output terminals, shortest distance path along body                                       |
-| Minimum Clearance in the Plane of the PCB        | L (PCB)  | 8.3     | mm     | Measured from input terminals to output terminals, shortest distance through air, line of sight, in the PCB mounting plane |
-| Minimum Internal Gap (Internal Clearance)        |          | 21.5    | μm     | Minimum distance through insulation                                                                                        |
-| Tracking Resistance (Comparative Tracking Index) | CTI      | >600    | V      | DIN IEC 112/VDE 0303, Part 1                                                                                               |
-| Material Group                                   |          | I       |        | Material group per IEC 60664-1                                                                                             |
+| Parameter | Symbol | Value | Unit | Test Conditions/Comments |
+| - | - | - | - | - |
+| Rated Dielectric Insulation Voltage |  | 5000 | V rms | 1-minute duration |
+| Minimum External Air Gap (Clearance) 1, 2 | L(I01) | 8.3 | mm | Measured from input terminals to output terminals, shortest distance through air |
+| Minimum External Tracking (Creepage) | L(I02) | 8.3 | mm | Measured from input terminals to output terminals, shortest distance path along body |
+| Minimum Clearance in the Plane of the PCB | L (PCB) | 8.3 | mm | Measured from input terminals to output terminals, shortest distance through air, line of sight, in the PCB mounting plane |
+| Minimum Internal Gap (Internal Clearance) |  | 21.5 | μm | Minimum distance through insulation |
+| Tracking Resistance (Comparative Tracking Index) | CTI | >600 | V | DIN IEC 112/VDE 0303, Part 1 |
+| Material Group |  | I |  | Material group per IEC 60664-1 |
 
 ## DIN EN IEC 60747-17 (VDE 0884-17) INSULATION CHARACTERISTICS
 
@@ -464,30 +464,30 @@ These isolators are suitable for reinforced electrical isolation only within the
 
 ## Table 20. VDE Characteristics
 
-| Description                                              | Test Conditions/Comments                                                               | Symbol   | Characteristic   | Unit   |
-|----------------------------------------------------------|----------------------------------------------------------------------------------------|----------|------------------|--------|
-| Overvoltage Category per IEC 60664-1                     |                                                                                        |          |                  |        |
-| For Rated Mains Voltage ≤ 150 V rms                      |                                                                                        |          | I to IV          |        |
-| For Rated Mains Voltage ≤ 300 V rms                      |                                                                                        |          | I to IV          |        |
-| For Rated Mains Voltage ≤ 400 V rms                      |                                                                                        |          | I to IV          |        |
-| Climatic Classification                                  |                                                                                        |          | 40/125/21        |        |
-| Pollution Degree per DIN VDE 0110, Table 1               |                                                                                        |          | 2                |        |
-| Maximum Repetitive Isolation Voltage                     |                                                                                        | V IORM   | 596              | V peak |
-| Maximum Working Insulation Voltage                       |                                                                                        | V IOWM   | 421              | V rms  |
-| Input to Output Test Voltage, Method b1                  | V IORM × 1.875 = V pd(m) , 100% production test, t m = 1 sec, partial discharge < 5 pC | V pd(m)  | 1118             | V peak |
-| Input to Output Test Voltage, Method a                   |                                                                                        |          |                  |        |
-| After Environmental Tests Subgroup 1                     | V IORM × 1.6 = V pd(m) , t ini = 60 sec, t m = 10 sec, partial discharge 5 pC          | V pd(m)  | 954              | V peak |
-| After Input and/or Safety Test Subgroup 2 and Subgroup 3 | V IORM × 1.2 = V pd(m) , t ini = 60 sec, t m = 10 sec, partial discharge 5 pC          | V pd(m)  | 715              | V peak |
-| Maximum Transient Isolation Voltage                      | V TEST = 1.2 × V IOTM , t = 1 sec (100% production)                                    | V IOTM   | 8000             | V peak |
-| Maximum Impulse Voltage                                  | Surge voltage in air, waveform per IEC 61000-4-5                                       | V IMP    | 8000             | V peak |
-| Withstand Isolation Voltage                              | 1-minute withstand rating                                                              | V ISO    | 5000             | V rms  |
-| Maximum Surge Isolation Voltage                          | V TEST ≥ 1.3 × V IMP (sample test), tested in oil, waveform per IEC 61000-4-5          | V IOSM   | 12,800           | V peak |
-| Safety Limiting Values                                   |                                                                                        |          |                  |        |
-|                                                          | Maximum value allowed in the event of a failure 2)                                     |          |                  |        |
-|                                                          | (see Figure                                                                            |          |                  |        |
-| Case Temperature                                         |                                                                                        | T S      | 150              | °C     |
-| Total Power Dissipation at 25°C                          |                                                                                        | P S1     | 2.78             | W      |
-| Insulation Resistance at T S                             | V IO = 500 V                                                                           | R S      | >10 9            | Ω      |
+| Description | Test Conditions/Comments | Symbol | Characteristic | Unit |
+| - | - | - | - | - |
+| Overvoltage Category per IEC 60664-1 |  |  |  |  |
+| For Rated Mains Voltage ≤ 150 V rms |  |  | I to IV |  |
+| For Rated Mains Voltage ≤ 300 V rms |  |  | I to IV |  |
+| For Rated Mains Voltage ≤ 400 V rms |  |  | I to IV |  |
+| Climatic Classification |  |  | 40/125/21 |  |
+| Pollution Degree per DIN VDE 0110, Table 1 |  |  | 2 |  |
+| Maximum Repetitive Isolation Voltage |  | V IORM | 596 | V peak |
+| Maximum Working Insulation Voltage |  | V IOWM | 421 | V rms |
+| Input to Output Test Voltage, Method b1 | V IORM × 1.875 = V pd(m) , 100% production test, t m = 1 sec, partial discharge < 5 pC | V pd(m) | 1118 | V peak |
+| Input to Output Test Voltage, Method a |  |  |  |  |
+| After Environmental Tests Subgroup 1 | V IORM × 1.6 = V pd(m) , t ini = 60 sec, t m = 10 sec, partial discharge 5 pC | V pd(m) | 954 | V peak |
+| After Input and/or Safety Test Subgroup 2 and Subgroup 3 | V IORM × 1.2 = V pd(m) , t ini = 60 sec, t m = 10 sec, partial discharge 5 pC | V pd(m) | 715 | V peak |
+| Maximum Transient Isolation Voltage | V TEST = 1.2 × V IOTM , t = 1 sec (100% production) | V IOTM | 8000 | V peak |
+| Maximum Impulse Voltage | Surge voltage in air, waveform per IEC 61000-4-5 | V IMP | 8000 | V peak |
+| Withstand Isolation Voltage | 1-minute withstand rating | V ISO | 5000 | V rms |
+| Maximum Surge Isolation Voltage | V TEST ≥ 1.3 × V IMP (sample test), tested in oil, waveform per IEC 61000-4-5 | V IOSM | 12,800 | V peak |
+| Safety Limiting Values |  |  |  |  |
+|  | Maximum value allowed in the event of a failure 2) |  |  |  |
+|  | (see Figure |  |  |  |
+| Case Temperature |  | T S | 150 | °C |
+| Total Power Dissipation at 25°C |  | P S1 | 2.78 | W |
+| Insulation Resistance at T S | V IO = 500 V | R S | >10 9 | Ω |
 
 ## SPECIFICATIONS
 
@@ -501,17 +501,17 @@ TA = 25°C, unless otherwise noted.
 
 Table 21. Absolute Maximum Ratings
 
-| Parameter                                          | Rating                   |
-|----------------------------------------------------|--------------------------|
-| Supply Voltages (V DD1 , V DDP , V DD2 , V ISO ) 1 | -0.5 V to +7.0 V         |
-| V ISO Supply Current 2                             | 100 mA                   |
-| Input Voltage (V IA , V IB ,V SEL , PDIS) 1, 3     | -0.5 V to V DDI + 0.5 V  |
-| Output Voltage (V OA , V OB ) 1, 3                 | -0.5 V to V DDO + 0.5 V  |
-| Average Output Current Per Data Output Pin 4       | -10 mA to +10 mA         |
-| Common-Mode Transients 5                           | -200 kV/µs to +200 kV/µs |
-| Temperature                                        |                          |
-| Storage (T ST )                                    | -55°C to +150°C          |
-| Ambient Operating                                  | -40°C to +125°C          |
+| Parameter | Rating |
+| - | - |
+| Supply Voltages (V DD1 , V DDP , V DD2 , V ISO ) 1 | -0.5 V to +7.0 V |
+| V ISO Supply Current 2 | 100 mA |
+| Input Voltage (V IA , V IB ,V SEL , PDIS) 1, 3 | -0.5 V to V DDI + 0.5 V |
+| Output Voltage (V OA , V OB ) 1, 3 | -0.5 V to V DDO + 0.5 V |
+| Average Output Current Per Data Output Pin 4 | -10 mA to +10 mA |
+| Common-Mode Transients 5 | -200 kV/µs to +200 kV/µs |
+| Temperature |  |
+| Storage (T ST ) | -55°C to +150°C |
+| Ambient Operating | -40°C to +125°C |
 
 - 2 The V ISO pin may provide current for DC and dynamic loads when connected to V DD2 . This current must be included when determining the total V ISO supply current. For ambient temperatures between 85°C and 125°C, the maximum allowed current is reduced.
 - 3 VDDI and V DDO refer to the supply voltages on the input and output sides of a given channel, respectively. For more details, see the PCB Layout section.
@@ -524,9 +524,9 @@ Stresses at or above those listed under Absolute Maximum Ratings may cause perma
 
 Table 22. ADuM6221A Maximum Continuous Working Voltage 1
 
-| Parameter                   |   Rating | Unit   | Applicable Certification                                    |
-|-----------------------------|----------|--------|-------------------------------------------------------------|
-| AC Voltage Bipolar Waveform |      596 | V peak | Reinforced insulation rating per IEC 60747-17 (VDE 0884-17) |
+| Parameter | Rating | Unit | Applicable Certification |
+| - | - | - | - |
+| AC Voltage Bipolar Waveform | 596 | V peak | Reinforced insulation rating per IEC 60747-17 (VDE 0884-17) |
 
 ## ESD CAUTION
 
@@ -542,23 +542,23 @@ Figure 3. ADuM6221A Pin Configuration
 
 Table 23. ADuM6221A Pin Function Descriptions
 
-| Pin Number                | Mnemonic   | Description                                                                                                                                                                                                                                                                                                                         |
-|---------------------------|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1                         | V DD1      | Power Supply for the Side 1 Logic Circuits of the Device. V DD1 requires a 0.10 µF bypass capacitor to GND 1 . V DD1 is independent of V DDP and can operate with power supply voltages between 1.7 V and 5.5 V.                                                                                                                    |
-| 2, 3, 4, 5, 8, 10, 12, 14 | GND 1      | Ground 1. Ground references for the primary isolator. Pin 2, Pin 3, Pin 4, Pin 5, Pin 8, Pin 10, Pin 12, and Pin 14 are internally connected, and it is recommended to connect the GND 1 pins to a common ground.                                                                                                                   |
-| 6                         | V IA       | Logic Input A.                                                                                                                                                                                                                                                                                                                      |
-| 7                         | V OB       | Logic Output B.                                                                                                                                                                                                                                                                                                                     |
-| 9                         | PDIS       | Power Disable. When PDIS is connected to GND 1 , the power converter is active. When a logic high voltage is applied to PDIS, the power supply enters low power standby mode.                                                                                                                                                       |
-| 11                        | V DDP      | DC-to-DC Converter Supply Voltage. 3.0 V to 5.5 V. V DDP requires 0.10 µF and 10 µF bypass capacitors to GND 1 . ADuM6221ABRNZ3 is to be used in the 3.3 V to 3.3 V configuration. ADuM6221ABRNZ5 is to be used in the 5 V to 3.3 V and 5 V to 5 V configuration.                                                                   |
-| 13, 16                    | NIC        | Not Internally Connected. These pins are not connected internally.                                                                                                                                                                                                                                                                  |
-| 15, 17, 19                | GND ISO    | Grounds for the Isolated DC-to-DC Converter. For low EMI, see recommendations listed under PCB layout. The GND ISO pins are internally isolated from GND 2 .                                                                                                                                                                        |
-| 18                        | V ISO      | Secondary Supply Voltage Output for External Loads. V ISO requires 0.10 µF and 10 µF capacitors to GND ISO . For low EMI, see the recommendations shown in the PCB Layout section. ADuM6221ABRNZ3 is to be used in the 3.3 V to 3.3 V configuration. ADuM6221ABRNZ5 is to be used in the 5 V to 3.3 V and 5 V to 5 V configuration. |
-| 20                        | V SEL      | Output Voltage Select Input. Connect V SEL to V ISO for a 5 V output or to GND ISO for a 3.3 V output.                                                                                                                                                                                                                              |
-| 21, 26, 27                | GND 2      | Ground References for V DD2 on Side 2. It is recommended that the GND 2 pins be connected together. The GND 2 pins are internally isolated from GND ISO .                                                                                                                                                                           |
-| 22                        | V IB       | Logic Input B.                                                                                                                                                                                                                                                                                                                      |
-| 23                        | V OA       | Logic Output A.                                                                                                                                                                                                                                                                                                                     |
-| 24, 25                    | NC         | No Connect.                                                                                                                                                                                                                                                                                                                         |
-| 28                        | V DD2      | Power Supply for the Side 2 Logic Circuits of the Device. V DD2 requires a 100 nF bypass capacitor. V DD2 is independent of V ISO and can operate with power supply voltages between 1.7 V and 5.5 V.                                                                                                                               |
+| Pin Number | Mnemonic | Description |
+| - | - | - |
+| 1 | V DD1 | Power Supply for the Side 1 Logic Circuits of the Device. V DD1 requires a 0.10 µF bypass capacitor to GND 1 . V DD1 is independent of V DDP and can operate with power supply voltages between 1.7 V and 5.5 V. |
+| 2, 3, 4, 5, 8, 10, 12, 14 | GND 1 | Ground 1. Ground references for the primary isolator. Pin 2, Pin 3, Pin 4, Pin 5, Pin 8, Pin 10, Pin 12, and Pin 14 are internally connected, and it is recommended to connect the GND 1 pins to a common ground. |
+| 6 | V IA | Logic Input A. |
+| 7 | V OB | Logic Output B. |
+| 9 | PDIS | Power Disable. When PDIS is connected to GND 1 , the power converter is active. When a logic high voltage is applied to PDIS, the power supply enters low power standby mode. |
+| 11 | V DDP | DC-to-DC Converter Supply Voltage. 3.0 V to 5.5 V. V DDP requires 0.10 µF and 10 µF bypass capacitors to GND 1 . ADuM6221ABRNZ3 is to be used in the 3.3 V to 3.3 V configuration. ADuM6221ABRNZ5 is to be used in the 5 V to 3.3 V and 5 V to 5 V configuration. |
+| 13, 16 | NIC | Not Internally Connected. These pins are not connected internally. |
+| 15, 17, 19 | GND ISO | Grounds for the Isolated DC-to-DC Converter. For low EMI, see recommendations listed under PCB layout. The GND ISO pins are internally isolated from GND 2 . |
+| 18 | V ISO | Secondary Supply Voltage Output for External Loads. V ISO requires 0.10 µF and 10 µF capacitors to GND ISO . For low EMI, see the recommendations shown in the PCB Layout section. ADuM6221ABRNZ3 is to be used in the 3.3 V to 3.3 V configuration. ADuM6221ABRNZ5 is to be used in the 5 V to 3.3 V and 5 V to 5 V configuration. |
+| 20 | V SEL | Output Voltage Select Input. Connect V SEL to V ISO for a 5 V output or to GND ISO for a 3.3 V output. |
+| 21, 26, 27 | GND 2 | Ground References for V DD2 on Side 2. It is recommended that the GND 2 pins be connected together. The GND 2 pins are internally isolated from GND ISO . |
+| 22 | V IB | Logic Input B. |
+| 23 | V OA | Logic Output A. |
+| 24, 25 | NC | No Connect. |
+| 28 | V DD2 | Power Supply for the Side 2 Logic Circuits of the Device. V DD2 requires a 100 nF bypass capacitor. V DD2 is independent of V ISO and can operate with power supply voltages between 1.7 V and 5.5 V. |
 
 ## PIN CONFIGURATIONS AND FUNCTION DESCRIPTIONS
 
@@ -566,24 +566,24 @@ Table 23. ADuM6221A Pin Function Descriptions
 
 Table 24. Data Section Truth Table (Positive Logic)
 
-| V DDI State 1   | V Ix Input 1   | V DDO State 1   | V Ox Output 1   | Notes                                                                                                                                                        |
-|-----------------|----------------|-----------------|-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Powered         | High           | Powered         | High            | Normal operation, data is high.                                                                                                                              |
-| Powered         | Low            | Powered         | Low             | Normal operation, data is low.                                                                                                                               |
-| Do not care     | Do not care    | Unpowered       | High-Z          | Output is off.                                                                                                                                               |
-| Unpowered       | Low            | Powered         | Low             | Output default low.                                                                                                                                          |
-| Unpowered       | High           | Powered         | Indeterminate   | If a high level is applied to an input when no supply is present, the input can parasitically power the input side, which may cause unpredictable operation. |
+| V DDI State 1 | V Ix Input 1 | V DDO State 1 | V Ox Output 1 | Notes |
+| - | - | - | - | - |
+| Powered | High | Powered | High | Normal operation, data is high. |
+| Powered | Low | Powered | Low | Normal operation, data is low. |
+| Do not care | Do not care | Unpowered | High-Z | Output is off. |
+| Unpowered | Low | Powered | Low | Output default low. |
+| Unpowered | High | Powered | Indeterminate | If a high level is applied to an input when no supply is present, the input can parasitically power the input side, which may cause unpredictable operation. |
 
 ## Table 25. Power Section Truth Table (Positive Logic)
 
-|   V DDP (V) | V SEL Input   | PDIS Input   | V ISO (V)               |
-|-------------|---------------|--------------|-------------------------|
-|         5   | High          | Low          | 5                       |
-|         5   | Do not care   | High         | 0                       |
-|         5   | Low           | Low          | 3.3                     |
-|         3.3 | Low           | Low          | 3.3                     |
-|         3.3 | High          | Low          | Condition not supported |
-|         3.3 | Do not care   | High         | 0                       |
+| V DDP (V) | V SEL Input | PDIS Input | V ISO (V) |
+| - | - | - | - |
+| 5 | High | Low | 5 |
+| 5 | Do not care | High | 0 |
+| 5 | Low | Low | 3.3 |
+| 3.3 | Low | Low | 3.3 |
+| 3.3 | High | Low | Condition not supported |
+| 3.3 | Do not care | High | 0 |
 
 ## TYPICAL PERFORMANCE CHARACTERISTICS
 
@@ -719,11 +719,11 @@ To reduce the level of electromagnetic radiation, the impedance to high frequenc
 
 Table 26. Surface-Mount Ferrite Bead Examples
 
-| Manufacturer       | Part Number    |   Size |   DCR (Ω) |
-|--------------------|----------------|--------|-----------|
-| Taiyo Yuden        | BKH1005LM182-T |   0402 |       2   |
-| Murata Electronics | BLM15HD182SN1  |   0402 |       2.2 |
-| Murata Electronics | BLM18HE152SN1  |   0603 |       0.5 |
+| Manufacturer | Part Number | Size | DCR (Ω) |
+| - | - | - | - |
+| Taiyo Yuden | BKH1005LM182-T | 0402 | 2 |
+| Murata Electronics | BLM15HD182SN1 | 0402 | 2.2 |
+| Murata Electronics | BLM18HE152SN1 | 0603 | 0.5 |
 
 Figure 21. Recommended PCB Layout
 
@@ -765,25 +765,25 @@ The V DD1 and V DD2 supply current and the total supply currents as a function o
 
 ## OUTLINE DIMENSIONS
 
-| Package Drawing (Option)   | Package Type   | Package Description                                         |
-|----------------------------|----------------|-------------------------------------------------------------|
-| RN-28-1                    | SOIC_W_FP      | 28-Lead Standard Small Outline, Wide Body, with Finer Pitch |
+| Package Drawing (Option) | Package Type | Package Description |
+| - | - | - |
+| RN-28-1 | SOIC_W_FP | 28-Lead Standard Small Outline, Wide Body, with Finer Pitch |
 
 For the latest package outline information and land patterns (footprints), go to Package Index.
 
 ## ORDERING GUIDE
 
-| Model 1           | Temperature Range   | Package Description   | Packing Quantity   | Package Option   |
-|-------------------|---------------------|-----------------------|--------------------|------------------|
-| ADuM6221ABRNZ3    | -40°C to +125°C     | 28-Lead SOIC_W_FP     |                    | RN-28-1          |
-| ADuM6221ABRNZ3-RL | -40°C to +125°C     | 28-Lead SOIC_W_FP     | Reel, 1000         | RN-28-1          |
-| ADuM6221ABRNZ5    | -40°C to +125°C     | 28-Lead SOIC_W_FP     |                    | RN-28-1          |
-| ADuM6221ABRNZ5-RL | -40°C to +125°C     | 28-Lead SOIC_W_FP     | Reel, 1000         | RN-28-1          |
+| Model 1 | Temperature Range | Package Description | Packing Quantity | Package Option |
+| - | - | - | - | - |
+| ADuM6221ABRNZ3 | -40°C to +125°C | 28-Lead SOIC_W_FP |  | RN-28-1 |
+| ADuM6221ABRNZ3-RL | -40°C to +125°C | 28-Lead SOIC_W_FP | Reel, 1000 | RN-28-1 |
+| ADuM6221ABRNZ5 | -40°C to +125°C | 28-Lead SOIC_W_FP |  | RN-28-1 |
+| ADuM6221ABRNZ5-RL | -40°C to +125°C | 28-Lead SOIC_W_FP | Reel, 1000 | RN-28-1 |
 
 ## EVALUATION BOARDS
 
-| Model 1, 2         | Description      |
-|--------------------|------------------|
+| Model 1, 2 | Description |
+| - | - |
 | EVAL-ADuM6421AURNZ | Evaluation Board |
 
 <!-- image -->

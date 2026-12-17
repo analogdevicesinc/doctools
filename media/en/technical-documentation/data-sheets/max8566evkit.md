@@ -7,18 +7,18 @@ The MAX8566 EV kit comes fully assembled and tested
 
 ## Ordering Information
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8566EVKIT | EV Kit |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                           |
-|---------------|-------|---------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 47µF ±20%, 6.3V X7R ceramic capacitors (1210) Taiyo Yuden JMK325BJ476MM or equivalent |
-| C3            |     1 | 0.22µF ±10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1A224K or equivalent        |
-| C4            |     1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475K or equivalent        |
-| C5            |     1 | 0.047µF, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E473K or equivalent            |
-| C6, C7        |     2 | 22µF ±20%, 6.3V X5R ceramic capacitors (1206) TDK C3216X5R0J226M or equivalent        |
-| C8, C9        |     2 | 2200pF ±10%, 50V X7R ceramic capacitors (0402) TDK C1005X7R1H222K or equivalent       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 47µF ±20%, 6.3V X7R ceramic capacitors (1210) Taiyo Yuden JMK325BJ476MM or equivalent |
+| C3 | 1 | 0.22µF ±10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1A224K or equivalent |
+| C4 | 1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475K or equivalent |
+| C5 | 1 | 0.047µF, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E473K or equivalent |
+| C6, C7 | 2 | 22µF ±20%, 6.3V X5R ceramic capacitors (1206) TDK C3216X5R0J226M or equivalent |
+| C8, C9 | 2 | 2200pF ±10%, 50V X7R ceramic capacitors (0402) TDK C1005X7R1H222K or equivalent |
 
 <!-- image -->
 
@@ -42,15 +42,15 @@ The MAX8566 EV kit comes fully assembled and tested
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                      |
-|---------------|-------|--------------------------------------------------------------------------------------------------|
-| C10           |     1 | 120pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRM36C0G121J50D50 or equivalent               |
-| C11           |     1 | 0.022µF ±10%, 16V X7R ceramic capacitor (0402) TDK C1005X7R1C223K or equivalent                  |
-| C12           |     0 | Not installed, ceramic capacitor                                                                 |
-| C13           |     1 | 3300pF ±10%, 50V X7R ceramic capacitor (0402) TDK C1005X7R1H332K or equivalent                   |
-| C14           |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0805) Taiyo Yuden UMK212BJ104KG or equivalent             |
-| JU1           |     1 | 2-pin header 36-pin header, 0.01in center (comes in 36-pin strips, cut to fit) Sullins PTC36SAAN |
-| L1            |     1 | 0.39µH, 2.51m Ω , 16.3A inductor 7.6mm x 6.8mm x 5mm TOKO FDU0650-0R39                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C10 | 1 | 120pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRM36C0G121J50D50 or equivalent |
+| C11 | 1 | 0.022µF ±10%, 16V X7R ceramic capacitor (0402) TDK C1005X7R1C223K or equivalent |
+| C12 | 0 | Not installed, ceramic capacitor |
+| C13 | 1 | 3300pF ±10%, 50V X7R ceramic capacitor (0402) TDK C1005X7R1H332K or equivalent |
+| C14 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0805) Taiyo Yuden UMK212BJ104KG or equivalent |
+| JU1 | 1 | 2-pin header 36-pin header, 0.01in center (comes in 36-pin strips, cut to fit) Sullins PTC36SAAN |
+| L1 | 1 | 0.39µH, 2.51m Ω , 16.3A inductor 7.6mm x 6.8mm x 5mm TOKO FDU0650-0R39 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -60,17 +60,17 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## MAX8566 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                     |
-|---------------|-------|---------------------------------|
-| R1            |     1 | 10 Ω ±5% resistor (0402)        |
-| R2            |     1 | 20k Ω ±5% resistor (0402)       |
-| R3            |     1 | 49.9k Ω ±1% resistor (0402)     |
-| R4            |     1 | 100 Ω ±5% resistor (0402)       |
-| R5            |     1 | 4.02k Ω ±1% resistor (0402)     |
-| R6            |     1 | 2.00k Ω ±1% resistor (0402)     |
-| R7            |     1 | 2.49k Ω ±1% resistor (0402)     |
-| R8            |     1 | 2.4 Ω ±5% resistor (0603)       |
-| R9, R10       |     0 | Not installed, resistors (0402) |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 10 Ω ±5% resistor (0402) |
+| R2 | 1 | 20k Ω ±5% resistor (0402) |
+| R3 | 1 | 49.9k Ω ±1% resistor (0402) |
+| R4 | 1 | 100 Ω ±5% resistor (0402) |
+| R5 | 1 | 4.02k Ω ±1% resistor (0402) |
+| R6 | 1 | 2.00k Ω ±1% resistor (0402) |
+| R7 | 1 | 2.49k Ω ±1% resistor (0402) |
+| R8 | 1 | 2.4 Ω ±5% resistor (0603) |
+| R9, R10 | 0 | Not installed, resistors (0402) |
 
 ## Procedure
 
@@ -82,24 +82,24 @@ The MAX8566 application circuit is fully assembled and tested. Follow the steps 
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                         |
-|---------------|-------|-----------------------------------------------------|
-| R11           |     1 | 10k Ω ±5% resistor (0402)                           |
-| R12           |     1 | 100k Ω ±5% resistor (0402)                          |
-| U1            |     1 | 10A step-down converter (32 TQFN) Maxim MAX8566ETJ+ |
-| -             |     1 | Shunt Sullins STC02SYAN Digi-Key S9000-ND           |
-| -             |     1 | PCB: MAX8566 Evaluation Kit                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R11 | 1 | 10k Ω ±5% resistor (0402) |
+| R12 | 1 | 100k Ω ±5% resistor (0402) |
+| U1 | 1 | 10A step-down converter (32 TQFN) Maxim MAX8566ETJ+ |
+| - | 1 | Shunt Sullins STC02SYAN Digi-Key S9000-ND |
+| - | 1 | PCB: MAX8566 Evaluation Kit |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Digi-Key Corp.                         | 800-344-4539 | www.digikey.com             |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Digi-Key Corp. | 800-344-4539 | www.digikey.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Sullins Electronics Corp.              | 760-744-0125 | www.sullinselectronics.com  |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| TOKO America, Inc.                     | 847-297-0070 | www.tokoam.com              |
+| Sullins Electronics Corp. | 760-744-0125 | www.sullinselectronics.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate you are using the MAX8566 when contacting these component suppliers.
 
@@ -212,10 +212,10 @@ Figure 6. MAX8566 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                              | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------|-----------------|
-|                 0 | -               | Initial release                          | -               |
-|                 1 | 6/08            | Changed value of compensation capacitor. | 1, 4            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | - | Initial release | - |
+| 1 | 6/08 | Changed value of compensation capacitor. | 1, 4 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

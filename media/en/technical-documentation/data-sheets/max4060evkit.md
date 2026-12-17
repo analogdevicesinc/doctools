@@ -7,21 +7,21 @@ The MAX4060 EV kit has low quiescent current and high power-supply rejection. Th
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                      |
-|---------------|-------|------------------------------------------------------------------|
-| C1            |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C104K  |
-| C2            |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106MT |
-| C3, C4, C5    |     3 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105KT  |
-| C6            |     1 | 1µF ±10%, 6.3V tantalum capacitor (0603) AVX TACL105K006R        |
-| AUX_IN        |     1 | 3.5mm stereo jack                                                |
-| OUT           |     1 | Non-switched, PC-mount jack, red                                 |
-| R1            |     1 | 100k Ω ±5% resistor (0603)                                       |
-| JU1           |     1 | 3-pin header                                                     |
-| None          |     1 | Shunt (JU1)                                                      |
-| None          |     1 | MAX4060 PC board                                                 |
-| None          |     1 | MAX4060-MAX4063 data sheet                                       |
-| None          |     1 | MAX4060 EV kit data sheet                                        |
-| U1            |     1 | MAX4060EGA (8-pin QFN)                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C104K |
+| C2 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106MT |
+| C3, C4, C5 | 3 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105KT |
+| C6 | 1 | 1µF ±10%, 6.3V tantalum capacitor (0603) AVX TACL105K006R |
+| AUX_IN | 1 | 3.5mm stereo jack |
+| OUT | 1 | Non-switched, PC-mount jack, red |
+| R1 | 1 | 100k Ω ±5% resistor (0603) |
+| JU1 | 1 | 3-pin header |
+| None | 1 | Shunt (JU1) |
+| None | 1 | MAX4060 PC board |
+| None | 1 | MAX4060-MAX4063 data sheet |
+| None | 1 | MAX4060 EV kit data sheet |
+| U1 | 1 | MAX4060EGA (8-pin QFN) |
 
 <!-- image -->
 
@@ -38,9 +38,9 @@ The MAX4060 EV kit has low quiescent current and high power-supply rejection. Th
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX4060EVKIT | 0°C to +70°C | 8 QFN        |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX4060EVKIT | 0°C to +70°C | 8 QFN |
 
 ## Quick Start
 
@@ -59,10 +59,10 @@ tions are completed.
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| AVX        | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| TDK        | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note:
 
@@ -105,10 +105,10 @@ Jumper JU1 provides an option to select between single-ended mode (AUX) and diff
 
 ## Table 1. JU1 Jumper Selection
 
-| SHUNT POSITION                                      | INT /AUX PIN              | EV KIT INPUT              |
-|-----------------------------------------------------|---------------------------|---------------------------|
-| 1-2 (AUX)                                           | Pulled up to V CC         | Single ended              |
-| 2-3 ( INT )                                         | Pulled down to GND        | Differential              |
+| SHUNT POSITION | INT /AUX PIN | EV KIT INPUT |
+| - | - | - |
+| 1-2 (AUX) | Pulled up to V CC | Single ended |
+| 2-3 ( INT ) | Pulled down to GND | Differential |
 | None. External controller connected to INT /AUX pad | Driven by external source | Driven by external source |
 
 <!-- image -->

@@ -9,13 +9,13 @@ The MAX1513 EV kit demonstrates low-quiescent current  and  high  efficiency  (9
 
 The MAX1513 EV kit can be also used to evaluate the MAX1514, which is a MAX1513 without a gamma linearregulator controller and a buffer amplifier.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                   |
-|---------------|-------|-----------------------------------------------------------------------------------------------|
-| C1, C7        |     2 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) Taiyo Yuden JMK212BJ106MG or TDK C2012X5R0J106M |
-| C2            |     1 | 10µF ±20%, 16V POSCAP (D10) Sanyo 16AQU10M                                                    |
-| C3            |     1 | 0.22µF ±10%, 50V X7R ceramic capacitor (0805) TDK C2012X7R1H224K                              |
-| C4, C5        |     0 | Not installed, capacitor (0603)                                                               |
-| C6            |     1 | 2.2µF ±10%, 6.3V X5R ceramic capacitor (0603) Taiyo Yuden JMK107BJ225KA or TDK C1608X5R0J225K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C7 | 2 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) Taiyo Yuden JMK212BJ106MG or TDK C2012X5R0J106M |
+| C2 | 1 | 10µF ±20%, 16V POSCAP (D10) Sanyo 16AQU10M |
+| C3 | 1 | 0.22µF ±10%, 50V X7R ceramic capacitor (0805) TDK C2012X7R1H224K |
+| C4, C5 | 0 | Not installed, capacitor (0603) |
+| C6 | 1 | 2.2µF ±10%, 6.3V X5R ceramic capacitor (0603) Taiyo Yuden JMK107BJ225KA or TDK C1608X5R0J225K |
 
 - ♦ +4.5V to +5.5V Input Range
 - ♦ Output Voltages
@@ -31,20 +31,20 @@ The MAX1513 EV kit can be also used to evaluate the MAX1514, which is a MAX1513 
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE        |
-|--------------|--------------|-------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1513EVKIT | 0°C to +70°C | 20 TQFN 4mm × 4mm |
 
 Note: To evaluate the MAX1514, request a MAX1514ETP free sample with the MAX1513 EV kit.
 
 ## Component List
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                             |
-|-----------------|-------|-----------------------------------------------------------------------------------------|
-| C8              |     1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) Taiyo Yuden LMK107BJ105KA TDK C1608X5R1A105K |
-| C9-C12, C17-C21 |     9 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K                        |
-| C13, C14        |     2 | 0.47µF ±20%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C474M                       |
-| C15             |     1 | 0.47µF ±10%, 25V X7R ceramic capacitor (0805) TDK C2012X7R1E474K                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C8 | 1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) Taiyo Yuden LMK107BJ105KA TDK C1608X5R1A105K |
+| C9-C12, C17-C21 | 9 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K |
+| C13, C14 | 2 | 0.47µF ±20%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C474M |
+| C15 | 1 | 0.47µF ±10%, 25V X7R ceramic capacitor (0805) TDK C2012X7R1E474K |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -54,60 +54,60 @@ Features
 
 ## MAX1513 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                         |
-|---------------|-------|---------------------------------------------------------------------------------------------------------------------|
-| C16           |     1 | 0.22µF ±10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A224K                                                    |
-| C22           |     1 | 100µF ±20%, 16V aluminum electrolytic capacitor (6.3mm x 5mm) Sanyo 16MV100UAX                                      |
-| D1            |     1 | 1.0A, 30V Schottky diode (S-flat) Nihon EP10QY03 (top mark Y9k) or Toshiba CRS02 (top mark S2)                      |
-| D2, D3, D4    |     3 | 200mA, 100V dual diodes (SOT23) Fairchild MMBT4148SE (top mark D4) or Central Semiconductor CMPD7000 (top mark C5C) |
-| D5            |     0 | Not installed, diode (SOT23)                                                                                        |
-| JU1           |     1 | 2-pin header                                                                                                        |
-| JU2           |     0 | Not installed, 2-pin header (shorted by PC trace)                                                                   |
-| JU3           |     0 | Not installed, 3-pin header                                                                                         |
-| JU4           |     0 | Not installed, 3-pin header (pins 1 and 2 are shorted by PC trace)                                                  |
-| JU5           |     1 | 3-pin header                                                                                                        |
-| L1            |     1 | 2.2µH, 3.3A power inductor Sumida CLS7D16-2R2NC                                                                     |
-| N1            |     1 | 3A, 20V n-channel MOSFET (SOT23) Fairchild FDN339AN (top mark 339)                                                  |
-| Q1            |     1 | 3A, 60V pnp bipolar transistor (SOT-223) Fairchild NZT660                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C16 | 1 | 0.22µF ±10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A224K |
+| C22 | 1 | 100µF ±20%, 16V aluminum electrolytic capacitor (6.3mm x 5mm) Sanyo 16MV100UAX |
+| D1 | 1 | 1.0A, 30V Schottky diode (S-flat) Nihon EP10QY03 (top mark Y9k) or Toshiba CRS02 (top mark S2) |
+| D2, D3, D4 | 3 | 200mA, 100V dual diodes (SOT23) Fairchild MMBT4148SE (top mark D4) or Central Semiconductor CMPD7000 (top mark C5C) |
+| D5 | 0 | Not installed, diode (SOT23) |
+| JU1 | 1 | 2-pin header |
+| JU2 | 0 | Not installed, 2-pin header (shorted by PC trace) |
+| JU3 | 0 | Not installed, 3-pin header |
+| JU4 | 0 | Not installed, 3-pin header (pins 1 and 2 are shorted by PC trace) |
+| JU5 | 1 | 3-pin header |
+| L1 | 1 | 2.2µH, 3.3A power inductor Sumida CLS7D16-2R2NC |
+| N1 | 1 | 3A, 20V n-channel MOSFET (SOT23) Fairchild FDN339AN (top mark 339) |
+| Q1 | 1 | 3A, 60V pnp bipolar transistor (SOT-223) Fairchild NZT660 |
 
 ## Component List (continued)
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                                                                  |
-|-----------------|-------|------------------------------------------------------------------------------------------------------------------------------|
-| Q2, Q3          |     2 | 200mA, 40V pnp bipolar transistors (SOT23) Fairchild MMBT3906 (top mark 2A) or Central Semiconductor CMPT3906 (top mark C2A) |
-| Q4, Q5          |     2 | 200mA, 40V npn bipolar transistors (SOT23) Fairchild MMBT3904 (top mark 1A) or Central Semiconductor CMPT3904 (top mark C14) |
-| R1              |     1 | 110k Ω ± 1% resistor (0603)                                                                                                  |
-| R2, R6, R8, R10 |     4 | 10k Ω ± 1% resistors (0603)                                                                                                  |
-| R3              |     1 | 249k Ω ±1% resistor (0603)                                                                                                   |
-| R4              |     1 | 24.3k Ω ±1% resistor (0603)                                                                                                  |
-| R5              |     1 | 191k Ω ±1% resistor (0603)                                                                                                   |
-| R7              |     1 | 107k Ω ±1% resistor (0603)                                                                                                   |
-| R9              |     1 | 16.5k Ω ±1% resistor (0603)                                                                                                  |
-| R11             |     1 | 120k Ω ±5% resistor (0603)                                                                                                   |
-| R12, R23        |     2 | 100k Ω ±5% resistors (0603)                                                                                                  |
-| R13             |     1 | 10 Ω ±5% resistor (0603)                                                                                                     |
-| R14, R20        |     0 | Not installed, resistors (0603)                                                                                              |
-| R15             |     1 | 680 Ω ±5% resistor (0603)                                                                                                    |
-| R16             |     1 | 1.5k Ω ±5% resistor (0603)                                                                                                   |
-| R17             |     1 | 3.6k Ω ±5% resistor (0603)                                                                                                   |
-| R18             |     1 | 6.80k Ω ±5% resistor (0603)                                                                                                  |
-| R19             |     1 | 909 Ω ±1% resistor (0603)                                                                                                    |
-| R21             |     1 | 182k Ω ±1% resistor (0603)                                                                                                   |
-| R22             |     1 | 1M Ω ±1% resistor (0603)                                                                                                     |
-| None            |     2 | Shunts                                                                                                                       |
-| None            |     1 | MAX1513 PC board                                                                                                             |
-| U1              |     1 | MAX1513ETJ (4mm x 4mm 20-pin thin QFN)                                                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q2, Q3 | 2 | 200mA, 40V pnp bipolar transistors (SOT23) Fairchild MMBT3906 (top mark 2A) or Central Semiconductor CMPT3906 (top mark C2A) |
+| Q4, Q5 | 2 | 200mA, 40V npn bipolar transistors (SOT23) Fairchild MMBT3904 (top mark 1A) or Central Semiconductor CMPT3904 (top mark C14) |
+| R1 | 1 | 110k Ω ± 1% resistor (0603) |
+| R2, R6, R8, R10 | 4 | 10k Ω ± 1% resistors (0603) |
+| R3 | 1 | 249k Ω ±1% resistor (0603) |
+| R4 | 1 | 24.3k Ω ±1% resistor (0603) |
+| R5 | 1 | 191k Ω ±1% resistor (0603) |
+| R7 | 1 | 107k Ω ±1% resistor (0603) |
+| R9 | 1 | 16.5k Ω ±1% resistor (0603) |
+| R11 | 1 | 120k Ω ±5% resistor (0603) |
+| R12, R23 | 2 | 100k Ω ±5% resistors (0603) |
+| R13 | 1 | 10 Ω ±5% resistor (0603) |
+| R14, R20 | 0 | Not installed, resistors (0603) |
+| R15 | 1 | 680 Ω ±5% resistor (0603) |
+| R16 | 1 | 1.5k Ω ±5% resistor (0603) |
+| R17 | 1 | 3.6k Ω ±5% resistor (0603) |
+| R18 | 1 | 6.80k Ω ±5% resistor (0603) |
+| R19 | 1 | 909 Ω ±1% resistor (0603) |
+| R21 | 1 | 182k Ω ±1% resistor (0603) |
+| R22 | 1 | 1M Ω ±1% resistor (0603) |
+| None | 2 | Shunts |
+| None | 1 | MAX1513 PC board |
+| U1 | 1 | MAX1513ETJ (4mm x 4mm 20-pin thin QFN) |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE               |
-|-----------------------|--------------|--------------|-----------------------|
-| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Fairchild             | 888-522-5372 | -            | www.fairchildsemi.com |
-| Sanyo                 | 619-661-6322 | 619-661-1055 | www.sanyovideo.com    |
-| Sumida                | 847-545-6700 | 847-545-6720 | www.sumida.com        |
-| TDK                   | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Toshiba               | 949-455-2000 | 949-859-3963 | www.toshiba.com/taec  |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Fairchild | 888-522-5372 | - | www.fairchildsemi.com |
+| Sanyo | 619-661-6322 | 619-661-1055 | www.sanyovideo.com |
+| Sumida | 847-545-6700 | 847-545-6720 | www.sumida.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Toshiba | 949-455-2000 | 949-859-3963 | www.toshiba.com/taec |
 
 Note: Indicate that you are using the MAX1513 when contacting these component suppliers.
 
@@ -141,12 +141,12 @@ The MAX1513 EV kit contains a step-up switching regulator,  a  positive  two-sta
 
 ## Table 1. Jumpers JU1 and JU5 Functions
 
-| JU5 SHUNT LOCATION     | JU1 SHUNT LOCATION      | SDFR PIN                         | MAX1513 EV KIT OUTPUT                           |
-|------------------------|-------------------------|----------------------------------|-------------------------------------------------|
-| Pins 1 and 2 (default) | Not installed (default) | Connected to PIN through R23     | MAX1513 enabled with 1.5MHz switching frequency |
-| Pins 2 and 3           | Not installed           | Connected to REF pin through R23 | MAX1513 enabled with 750kHz switching frequency |
-| Not installed          | Not installed           | Floating                         | MAX1513 enabled with 430kHz switching frequency |
-| Don't care             | Installed               | Connected to GND                 | MAX1513 disabled                                |
+| JU5 SHUNT LOCATION | JU1 SHUNT LOCATION | SDFR PIN | MAX1513 EV KIT OUTPUT |
+| - | - | - | - |
+| Pins 1 and 2 (default) | Not installed (default) | Connected to PIN through R23 | MAX1513 enabled with 1.5MHz switching frequency |
+| Pins 2 and 3 | Not installed | Connected to REF pin through R23 | MAX1513 enabled with 750kHz switching frequency |
+| Not installed | Not installed | Floating | MAX1513 enabled with 430kHz switching frequency |
+| Don't care | Installed | Connected to GND | MAX1513 disabled |
 
 Note: For switching frequencies other than 1.5MHz, adjust inductor L1, output capacitor C2, and the current-sense components R20, C11, and R19. Refer to the Design Procedure section of the MAX1513/MAX1514 IC data sheet.
 
@@ -174,11 +174,11 @@ The positive charge pump of the MAX1513 EV kit features an option to cascade up 
 
 ## Table 2. Jumpers JU2 and JU3 Functions
 
-| JU3 SHUNT LOCATION      | JU2 SHUNT LOCATION      | GON RANGE                           |
-|-------------------------|-------------------------|-------------------------------------|
-| Not installed (default) | Shorted by PC trace     | Up to 2 x VMAIN-voltage drops       |
-| Pins 1 and 2            | Not installed; PC trace | Up to 3 x VMAIN-voltage drops       |
-| Pins 2 and 3            | Not installed; PC trace | Up to PIN + 2 x VMAIN-voltage drops |
+| JU3 SHUNT LOCATION | JU2 SHUNT LOCATION | GON RANGE |
+| - | - | - |
+| Not installed (default) | Shorted by PC trace | Up to 2 x VMAIN-voltage drops |
+| Pins 1 and 2 | Not installed; PC trace | Up to 3 x VMAIN-voltage drops |
+| Pins 2 and 3 | Not installed; PC trace | Up to PIN + 2 x VMAIN-voltage drops |
 
 charge pumps of the MAX1513 EV kit is a single charge pump powered from VMAIN. Refer to the Charge Pumps section of the MAX1513/MAX1514 IC data sheet for information on selecting a charge-pump configuration.
 

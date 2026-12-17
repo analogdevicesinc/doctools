@@ -109,21 +109,21 @@ Audio  analyzers  typically  cannot  accept  the  Class  D amplifier's pulse-wid
 
 ## Table 1. JU5 Jumper Selection (GAIN)
 
-| SHUNT POSITION   | GAIN PIN                                   |   MAXIMUM GAIN (dB) |
-|------------------|--------------------------------------------|---------------------|
-| 1-2              | Connected to VDD through 100kΩ resistor R1 |                   3 |
-| 1-3              | Connected to VDD                           |                   6 |
-| 1-4              | Connected to GND through 100kΩ resistor R2 |                  15 |
-| 1-5*             | Connected to GND                           |                  12 |
-| Not installed    | Unconnected                                |                   9 |
+| SHUNT POSITION | GAIN PIN | MAXIMUM GAIN (dB) |
+| - | - | - |
+| 1-2 | Connected to VDD through 100kΩ resistor R1 | 3 |
+| 1-3 | Connected to VDD | 6 |
+| 1-4 | Connected to GND through 100kΩ resistor R2 | 15 |
+| 1-5* | Connected to GND | 12 |
+| Not installed | Unconnected | 9 |
 
 ## Table 2. JU2 Jumper Selection ( SD\_MODE )
 
-| SHUNT POSITION   | SD_MODE PIN                                    | AUDIO CHANNEL             |
-|------------------|------------------------------------------------|---------------------------|
-| 1-2              | Connected to VDDIO through R3 (small resistor) | Right                     |
-| 1-3*             | Connected to VDDIO through a 2kΩ resistor      | Left                      |
-| 1-4              | Connected to VDDIO through R4 (large resistor) | Mono mix (left + right)/2 |
+| SHUNT POSITION | SD_MODE PIN | AUDIO CHANNEL |
+| - | - | - |
+| 1-2 | Connected to VDDIO through R3 (small resistor) | Right |
+| 1-3* | Connected to VDDIO through a 2kΩ resistor | Left |
+| 1-4 | Connected to VDDIO through R4 (large resistor) | Mono mix (left + right)/2 |
 
 Evaluates: MAX98358
 
@@ -161,24 +161,24 @@ The  device  can  accept  an  input  supply  from  +2.5V  to +5.5V.  This  volta
 
 ## Table 3. SW1 Jumper Selection
 
-| SHUNT POSITION   | VDDIO VOLTAGE                           | DEVICE OPERATION                                    |
-|------------------|-----------------------------------------|-----------------------------------------------------|
-| 1-2*             | VDDIO determined by JU4 jumper position | Normal (input channel selected through JU2 setting) |
-| 2-3              | Connected to GND                        | Shutdown                                            |
+| SHUNT POSITION | VDDIO VOLTAGE | DEVICE OPERATION |
+| - | - | - |
+| 1-2* | VDDIO determined by JU4 jumper position | Normal (input channel selected through JU2 setting) |
+| 2-3 | Connected to GND | Shutdown |
 
 ## Table 4. JU4 Jumper Selection
 
-| SHUNT POSITION   | LOGIC VOLTAGE (VDDIO)                                                |
-|------------------|----------------------------------------------------------------------|
-| 1-2*             | 3.3V supplied by AUDINT board connected to the J1 header.            |
-| 2-3              | User-supplied external power supply applied at the VDDIO test point. |
+| SHUNT POSITION | LOGIC VOLTAGE (VDDIO) |
+| - | - |
+| 1-2* | 3.3V supplied by AUDINT board connected to the J1 header. |
+| 2-3 | User-supplied external power supply applied at the VDDIO test point. |
 
 ## Table 5. JU6 Jumper Selection
 
-| SHUNT POSITION   | INPUT VOLTAGE (VIN)                                             |
-|------------------|-----------------------------------------------------------------|
-| Installed*       | VDD supplied from the AUDINT board connected to J1 header.      |
-| Not installed    | User-supplied external power supply applied at the VIN PCB pad. |
+| SHUNT POSITION | INPUT VOLTAGE (VIN) |
+| - | - |
+| Installed* | VDD supplied from the AUDINT board connected to J1 header. |
+| Not installed | User-supplied external power supply applied at the VIN PCB pad. |
 
 Evaluates: MAX98358
 
@@ -198,47 +198,47 @@ To drive PDM directly, make sure that the sliders (SW300 and SW301) are in the d
 
 ## Ordering Information
 
-| PART               | TYPE                                    |
-|--------------------|-----------------------------------------|
-| MAX98358DEV#TQFN   | Development Board (DEV board only)      |
+| PART | TYPE |
+| - | - |
+| MAX98358DEV#TQFN | Development Board (DEV board only) |
 | MAX98358EVSYS#TQFN | Evaluation System (DEV + AUDINT boards) |
-| MAX98358DEV#WLP    | Development Board (DEV board only)      |
-| MAX98358EVSYS#WLP  | Evaluation System (DEV + AUDINT boards) |
+| MAX98358DEV#WLP | Development Board (DEV board only) |
+| MAX98358EVSYS#WLP | Evaluation System (DEV + AUDINT boards) |
 
 # Denotes RoHS compliant.
 
 ## MAX98358 EV Kit Bill of Materials (TQFN)
 
-|   ITEM | COMPONENT DESIGNATOR                 | DNI   |   QTY | MFG.                | MFG. PART NO.     | DESCRIPTION                                                     |
-|--------|--------------------------------------|-------|-------|---------------------|-------------------|-----------------------------------------------------------------|
-|      1 | C1                                   |       |     1 | Murata              | GRM188R60J106K    | 10uF ±10%, 6.3V X5R ceramic capacitor (0603)                    |
-|      2 | C2                                   |       |     1 | Murata              | GRM155R71C104K    | 0.1uF ±10%, 16V X7R ceramic capacitor (0402)                    |
-|      3 | C3, C4, C5, C6, C7, C8, C9, C10, C11 | DNI   |     9 |                     |                   | OPEN, ceramic capacitor (0402)                                  |
-|      4 | FB1, FB2                             |       |     2 |                     |                   | 0 ohms ±5% resistor (0603)                                      |
-|      5 | J1                                   |       |     1 | Samec               | TSW-113-08-S-D-RA | 26-pin (2x13) dual row right-angle header, 0.1in centers        |
-|      6 | J3                                   |       |     1 | Sullins             | PEC36DAAN         | 4-pin header, 0.1in centers                                     |
-|      7 | JU2                                  |       |     1 | Sullins             | PEC36SAAN         | 4-pin header, 0.1in centers                                     |
-|      8 | JU4, JU6                             |       |     2 | Sullins             | PEC36SAAN         | 3-pin header, 0.1in centers                                     |
-|      9 | JU5                                  |       |     1 | Sullins             | PEC36SAAN         | 5-pin header, 0.1in centers                                     |
-|     10 | L1, L2                               | DNI   |     2 | Toko                | A916CY-220M       | PC SHORT, inductor (6.2mm x 6.3mm)                              |
-|     11 | R1, R2                               |       |     2 |                     |                   | 100k Ohm ±5% resistor (0603)                                    |
-|     12 | R3                                   |       |     1 |                     |                   | 226k Ohm ±1% resistor (0603)                                    |
-|     13 | R4                                   |       |     1 |                     |                   | 634k Ohm ±1% resistor (0603)                                    |
-|     14 | R5, R6                               | DNI   |     2 |                     |                   | OPEN, resistor (0402)                                           |
-|     15 | R7, R8                               |       |     2 |                     |                   | 0 ohms ±5% resistor (0402)                                      |
-|     16 | R10                                  |       |     1 |                     |                   | 2k Ohm ±1% resistor (0603)                                      |
-|     17 | SW1                                  |       |     1 | ITW Pancon          | JSC416G0          | 3-pin header switch, 0.1in centers                              |
-|     18 | U1                                   |       |     1 | MAXIM               | MAX98358ETE+      | PDM Input Class D Audio Power Amplifier (16 pin TQFN)           |
-|     19 | OUTP                                 |       |     1 | Keystone            | 5012              | Multi-purpose test point (White)                                |
-|     20 | OUTN, GND, GND, GND, GND, GND, GND   |       |     7 | Keystone            | 5011              | Multi-purpose test point (Black)                                |
-|     21 | GND, VIN, FOUTP, FOUTN               |       |     4 | Johnson             | 111-2223-001      | Binding Posts                                                   |
-|     22 | PDMINDAT, PDMINCLK                   |       |     2 | Keystone            | 5013              | Multi-purpose test point (Orange)                               |
-|     23 | VDDIO                                |       |     1 | Keystone            | 5010              | Multi-purpose test point (Red)                                  |
-|     24 | MAX98358 TQFN DEVELOPMENT BOARD      |       |     1 |                     |                   | PCB                                                             |
-|     25 | VIN, GND, OUTP, OUTN, GND            |       |     5 | Weico Wire          | 9020 Buss         | Wire, Buss, 20G plated solid copper 0.25 inch U-shape wire loop |
-|     26 |                                      |       |     4 | Keystone            | 2203              | Aluminum standoff, round, 4-40 thread, 0.187" OD, 0.5"L         |
-|     27 |                                      |       |     4 | B&F Fastener Supply | PMSSS4400038PH    | Machine screw, philips, 4-40, 3/8" length                       |
-|     28 |                                      |       |     4 |                     |                   | Shunt                                                           |
+| ITEM | COMPONENT DESIGNATOR | DNI | QTY | MFG. | MFG. PART NO. | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 | C1 |  | 1 | Murata | GRM188R60J106K | 10uF ±10%, 6.3V X5R ceramic capacitor (0603) |
+| 2 | C2 |  | 1 | Murata | GRM155R71C104K | 0.1uF ±10%, 16V X7R ceramic capacitor (0402) |
+| 3 | C3, C4, C5, C6, C7, C8, C9, C10, C11 | DNI | 9 |  |  | OPEN, ceramic capacitor (0402) |
+| 4 | FB1, FB2 |  | 2 |  |  | 0 ohms ±5% resistor (0603) |
+| 5 | J1 |  | 1 | Samec | TSW-113-08-S-D-RA | 26-pin (2x13) dual row right-angle header, 0.1in centers |
+| 6 | J3 |  | 1 | Sullins | PEC36DAAN | 4-pin header, 0.1in centers |
+| 7 | JU2 |  | 1 | Sullins | PEC36SAAN | 4-pin header, 0.1in centers |
+| 8 | JU4, JU6 |  | 2 | Sullins | PEC36SAAN | 3-pin header, 0.1in centers |
+| 9 | JU5 |  | 1 | Sullins | PEC36SAAN | 5-pin header, 0.1in centers |
+| 10 | L1, L2 | DNI | 2 | Toko | A916CY-220M | PC SHORT, inductor (6.2mm x 6.3mm) |
+| 11 | R1, R2 |  | 2 |  |  | 100k Ohm ±5% resistor (0603) |
+| 12 | R3 |  | 1 |  |  | 226k Ohm ±1% resistor (0603) |
+| 13 | R4 |  | 1 |  |  | 634k Ohm ±1% resistor (0603) |
+| 14 | R5, R6 | DNI | 2 |  |  | OPEN, resistor (0402) |
+| 15 | R7, R8 |  | 2 |  |  | 0 ohms ±5% resistor (0402) |
+| 16 | R10 |  | 1 |  |  | 2k Ohm ±1% resistor (0603) |
+| 17 | SW1 |  | 1 | ITW Pancon | JSC416G0 | 3-pin header switch, 0.1in centers |
+| 18 | U1 |  | 1 | MAXIM | MAX98358ETE+ | PDM Input Class D Audio Power Amplifier (16 pin TQFN) |
+| 19 | OUTP |  | 1 | Keystone | 5012 | Multi-purpose test point (White) |
+| 20 | OUTN, GND, GND, GND, GND, GND, GND |  | 7 | Keystone | 5011 | Multi-purpose test point (Black) |
+| 21 | GND, VIN, FOUTP, FOUTN |  | 4 | Johnson | 111-2223-001 | Binding Posts |
+| 22 | PDMINDAT, PDMINCLK |  | 2 | Keystone | 5013 | Multi-purpose test point (Orange) |
+| 23 | VDDIO |  | 1 | Keystone | 5010 | Multi-purpose test point (Red) |
+| 24 | MAX98358 TQFN DEVELOPMENT BOARD |  | 1 |  |  | PCB |
+| 25 | VIN, GND, OUTP, OUTN, GND |  | 5 | Weico Wire | 9020 Buss | Wire, Buss, 20G plated solid copper 0.25 inch U-shape wire loop |
+| 26 |  |  | 4 | Keystone | 2203 | Aluminum standoff, round, 4-40 thread, 0.187" OD, 0.5"L |
+| 27 |  |  | 4 | B&F Fastener Supply | PMSSS4400038PH | Machine screw, philips, 4-40, 3/8" length |
+| 28 |  |  | 4 |  |  | Shunt |
 
 *DNI = DO NOT INSTALL
 
@@ -286,36 +286,36 @@ MAX98358 EV Kit PCB (TQFN) Solder Side
 
 *DNI = DO NOT INSTALL
 
-|   ITEM | COMPONENT DESIGNATOR                 | DNI   |   QTY | MFG.                | MFG. PART NO.     | DESCRIPTION                                                     |
-|--------|--------------------------------------|-------|-------|---------------------|-------------------|-----------------------------------------------------------------|
-|      1 | C1                                   |       |     1 | Murata              | GRM188R60J106K    | 10uF ±10%, 6.3V X5R ceramic capacitor (0603)                    |
-|      2 | C2                                   |       |     1 | Murata              | GRM155R71C104K    | 0.1uF ±10%, 16V X7R ceramic capacitor (0402)                    |
-|      3 | C3, C4, C5, C6, C7, C8, C9, C10, C11 | DNI   |     9 |                     |                   | OPEN, ceramic capacitor (0402)                                  |
-|      4 | FB1, FB2                             |       |     2 |                     |                   | 0 ohms ±5% resistor (0603)                                      |
-|      5 | J1                                   |       |     1 | Samec               | TSW-113-08-S-D-RA | 26-pin (2x13) dual row right-angle header, 0.1in centers        |
-|      6 | J3                                   |       |     1 | Sullins             | PEC36DAAN         | 4-pin header, 0.1in centers                                     |
-|      7 | JU2                                  |       |     1 | Sullins             | PEC36SAAN         | 4-pin header, 0.1in centers                                     |
-|      8 | JU4, JU6                             |       |     2 | Sullins             | PEC36SAAN         | 3-pin header, 0.1in centers                                     |
-|      9 | JU5                                  |       |     1 | Sullins             | PEC36SAAN         | 5-pin header, 0.1in centers                                     |
-|     10 | L1, L2                               | DNI   |     2 | Toko                | A916CY-220M       | PC SHORT, inductor (6.2mm x 6.3mm)                              |
-|     11 | R1, R2                               |       |     2 |                     |                   | 100k Ohm ±5% resistor (0603)                                    |
-|     12 | R3                                   |       |     1 |                     |                   | 226k Ohm ±1% resistor (0603)                                    |
-|     13 | R4                                   |       |     1 |                     |                   | 634k Ohm ±1% resistor (0603)                                    |
-|     14 | R5, R6                               | DNI   |     2 |                     |                   | OPEN, resistor (0402)                                           |
-|     15 | R7, R8                               |       |     2 |                     |                   | 0 ohms ±5% resistor (0402)                                      |
-|     16 | R10                                  |       |     1 |                     |                   | 2k Ohm ±1% resistor (0603)                                      |
-|     17 | SW1                                  |       |     1 | ITW Pancon          | JSC416G0          | 3-pin header switch, 0.1in centers                              |
-|     18 | U1                                   |       |     1 | MAXIM               | MAX98358EWL+      | PDM Input Class D Audio Power Amplifier (9 bump WLP)            |
-|     19 | OUTP                                 |       |     1 | Keystone            | 5012              | Multi-purpose test point (White)                                |
-|     20 | OUTN, GND, GND, GND, GND, GND, GND   |       |     7 | Keystone            | 5011              | Multi-purpose test point (Black)                                |
-|     21 | GND, VIN, FOUTP, FOUTN               |       |     4 | Johnson             | 111-2223-001      | Binding Posts                                                   |
-|     22 | PDMINDAT, PDMINCLK                   |       |     2 | Keystone            | 5013              | Multi-purpose test point (Orange)                               |
-|     23 | VDDIO                                |       |     1 | Keystone            | 5010              | Multi-purpose test point (Red)                                  |
-|     24 |                                      |       |     4 |                     |                   | Shunt                                                           |
-|     25 | MAX98358 WLP DEVELOPMENT BOARD       |       |     1 |                     |                   | PCB                                                             |
-|     26 | VIN, GND, OUTP, OUTN, GND            |       |     5 | Weico Wire          | 9020 Buss         | Wire, Buss, 20G plated solid copper 0.25 inch U-shape wire loop |
-|     27 |                                      |       |     4 | Keystone            | 2203              | Aluminum standoff, round, 4-40 thread, 0.187" OD, 0.5"L         |
-|     28 |                                      |       |     4 | B&F Fastener Supply | PMSSS4400038PH    | Machine screw, philips, 4-40, 3/8" length                       |
+| ITEM | COMPONENT DESIGNATOR | DNI | QTY | MFG. | MFG. PART NO. | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 | C1 |  | 1 | Murata | GRM188R60J106K | 10uF ±10%, 6.3V X5R ceramic capacitor (0603) |
+| 2 | C2 |  | 1 | Murata | GRM155R71C104K | 0.1uF ±10%, 16V X7R ceramic capacitor (0402) |
+| 3 | C3, C4, C5, C6, C7, C8, C9, C10, C11 | DNI | 9 |  |  | OPEN, ceramic capacitor (0402) |
+| 4 | FB1, FB2 |  | 2 |  |  | 0 ohms ±5% resistor (0603) |
+| 5 | J1 |  | 1 | Samec | TSW-113-08-S-D-RA | 26-pin (2x13) dual row right-angle header, 0.1in centers |
+| 6 | J3 |  | 1 | Sullins | PEC36DAAN | 4-pin header, 0.1in centers |
+| 7 | JU2 |  | 1 | Sullins | PEC36SAAN | 4-pin header, 0.1in centers |
+| 8 | JU4, JU6 |  | 2 | Sullins | PEC36SAAN | 3-pin header, 0.1in centers |
+| 9 | JU5 |  | 1 | Sullins | PEC36SAAN | 5-pin header, 0.1in centers |
+| 10 | L1, L2 | DNI | 2 | Toko | A916CY-220M | PC SHORT, inductor (6.2mm x 6.3mm) |
+| 11 | R1, R2 |  | 2 |  |  | 100k Ohm ±5% resistor (0603) |
+| 12 | R3 |  | 1 |  |  | 226k Ohm ±1% resistor (0603) |
+| 13 | R4 |  | 1 |  |  | 634k Ohm ±1% resistor (0603) |
+| 14 | R5, R6 | DNI | 2 |  |  | OPEN, resistor (0402) |
+| 15 | R7, R8 |  | 2 |  |  | 0 ohms ±5% resistor (0402) |
+| 16 | R10 |  | 1 |  |  | 2k Ohm ±1% resistor (0603) |
+| 17 | SW1 |  | 1 | ITW Pancon | JSC416G0 | 3-pin header switch, 0.1in centers |
+| 18 | U1 |  | 1 | MAXIM | MAX98358EWL+ | PDM Input Class D Audio Power Amplifier (9 bump WLP) |
+| 19 | OUTP |  | 1 | Keystone | 5012 | Multi-purpose test point (White) |
+| 20 | OUTN, GND, GND, GND, GND, GND, GND |  | 7 | Keystone | 5011 | Multi-purpose test point (Black) |
+| 21 | GND, VIN, FOUTP, FOUTN |  | 4 | Johnson | 111-2223-001 | Binding Posts |
+| 22 | PDMINDAT, PDMINCLK |  | 2 | Keystone | 5013 | Multi-purpose test point (Orange) |
+| 23 | VDDIO |  | 1 | Keystone | 5010 | Multi-purpose test point (Red) |
+| 24 |  |  | 4 |  |  | Shunt |
+| 25 | MAX98358 WLP DEVELOPMENT BOARD |  | 1 |  |  | PCB |
+| 26 | VIN, GND, OUTP, OUTN, GND |  | 5 | Weico Wire | 9020 Buss | Wire, Buss, 20G plated solid copper 0.25 inch U-shape wire loop |
+| 27 |  |  | 4 | Keystone | 2203 | Aluminum standoff, round, 4-40 thread, 0.187" OD, 0.5"L |
+| 28 |  |  | 4 | B&F Fastener Supply | PMSSS4400038PH | Machine screw, philips, 4-40, 3/8" length |
 
 Evaluates: MAX98358
 
@@ -363,9 +363,9 @@ MAX98358 EV Kit PCB (WLP) Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/17            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

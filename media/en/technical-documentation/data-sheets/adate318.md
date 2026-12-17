@@ -56,48 +56,48 @@ The ADATE318 uses a serial programmable interface (SPI) bus to program all funct
 
 ## TABLE OF CONTENTS
 
-| Features................................................................                                                                                                                                                                             | 1                                                                                                                                                                                                                                                    | ESD Caution.....................................................27                                                                                                                                                                                   |                                                                                                                     |
-|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------|
-| Applications........................................................... 1                                                                                                                                                                            | Applications........................................................... 1                                                                                                                                                                            | Pin Configuration and Function Descriptions......                                                                                                                                                                                                    | 28                                                                                                                  |
-| General Description...............................................1                                                                                                                                                                                  | General Description...............................................1                                                                                                                                                                                  | Typical Performance Characteristics...................31                                                                                                                                                                                             |                                                                                                                     |
-| Functional Block Diagram......................................3                                                                                                                                                                                      | Functional Block Diagram......................................3                                                                                                                                                                                      | SPI Interconnect Details......................................49                                                                                                                                                                                     |                                                                                                                     |
-| Specifications........................................................ 4                                                                                                                                                                             | Specifications........................................................ 4                                                                                                                                                                             | Use of the SPI BUSY Pin....................................                                                                                                                                                                                          | 50                                                                                                                  |
-| Electrical Specifications......................................4                                                                                                                                                                                     | Electrical Specifications......................................4                                                                                                                                                                                     | Reset Sequence and the RST Pin.......................51                                                                                                                                                                                              |                                                                                                                     |
-| Driver Specifications...........................................5                                                                                                                                                                                    | Driver Specifications...........................................5                                                                                                                                                                                    | SPI Register Definitions and Memory Map..........52                                                                                                                                                                                                  |                                                                                                                     |
-| Reflection Clamp Specifications.........................7                                                                                                                                                                                            | Reflection Clamp Specifications.........................7                                                                                                                                                                                            | Control Register Details.......................................55                                                                                                                                                                                    |                                                                                                                     |
-| Normal Window Comparator (NWC)                                                                                                                                                                                                                       | Normal Window Comparator (NWC)                                                                                                                                                                                                                       | Level Setting DACs.............................................                                                                                                                                                                                      | 63                                                                                                                  |
-| Specifications...................................................8                                                                                                                                                                                   | Specifications...................................................8                                                                                                                                                                                   | DAC Update Modes.........................................                                                                                                                                                                                            | 63                                                                                                                  |
-| Differential Mode Comparator (DMC)                                                                                                                                                                                                                   | Differential Mode Comparator (DMC)                                                                                                                                                                                                                   | DAC Transfer Functions...................................68                                                                                                                                                                                          |                                                                                                                     |
-| Specifications.................................................10                                                                                                                                                                                    | Specifications.................................................10                                                                                                                                                                                    | Gain and Offset Correction...............................69                                                                                                                                                                                          |                                                                                                                     |
-| Active Load Specifications............................... 12                                                                                                                                                                                         | Active Load Specifications............................... 12                                                                                                                                                                                         | X 2 Registers.....................................................                                                                                                                                                                                   | 69                                                                                                                  |
-| PPMU Specifications........................................13                                                                                                                                                                                        | PPMU Specifications........................................13                                                                                                                                                                                        | Sample Calculations of m and c.......................69                                                                                                                                                                                              |                                                                                                                     |
-| PPMU_Go/No-Go Comparators                                                                                                                                                                                                                            | PPMU_Go/No-Go Comparators                                                                                                                                                                                                                            | Power Supply, Grounding, and Decoupling                                                                                                                                                                                                              | Power Supply, Grounding, and Decoupling                                                                             |
-| Specifications.................................................19                                                                                                                                                                                    | Specifications.................................................19                                                                                                                                                                                    | Strategy.............................................................                                                                                                                                                                                | 71                                                                                                                  |
-| PPMU_Sense Pin Specifications..................... 19                                                                                                                                                                                                | PPMU_Sense Pin Specifications..................... 19                                                                                                                                                                                                | User Information and Truth Tables......................                                                                                                                                                                                              | 72                                                                                                                  |
-| Serial Programmable Interface (SPI) (SDI,                                                                                                                                                                                                            | Serial Programmable Interface (SPI) (SDI,                                                                                                                                                                                                            | Alarm Functions...............................................                                                                                                                                                                                       | 73                                                                                                                  |
-| RST, CS, SCLK, SDO, BUSY)                                                                                                                                                                                                                            | RST, CS, SCLK, SDO, BUSY)                                                                                                                                                                                                                            | PPMU External Capacitors...............................74                                                                                                                                                                                            |                                                                                                                     |
-| Specifications.................................................20                                                                                                                                                                                    | Specifications.................................................20                                                                                                                                                                                    | Temperature Sensor.........................................74                                                                                                                                                                                        |                                                                                                                     |
-| VHH Driver Specifications................................20                                                                                                                                                                                          | VHH Driver Specifications................................20                                                                                                                                                                                          | Default Test Conditions....................................                                                                                                                                                                                          | 74                                                                                                                  |
-| Alarm Functions Specifications........................21                                                                                                                                                                                             | Alarm Functions Specifications........................21                                                                                                                                                                                             | Detailed Functional Block Diagrams....................76                                                                                                                                                                                             |                                                                                                                     |
-| SPI Timing Details............................................22                                                                                                                                                                                     | SPI Timing Details............................................22                                                                                                                                                                                     | Outline Dimensions.............................................                                                                                                                                                                                      | 82                                                                                                                  |
-| Absolute Maximum Ratings.................................27                                                                                                                                                                                          | Absolute Maximum Ratings.................................27                                                                                                                                                                                          | Ordering Guide.................................................82                                                                                                                                                                                    |                                                                                                                     |
-| Thermal Resistance......................................... 27                                                                                                                                                                                       | Thermal Resistance......................................... 27                                                                                                                                                                                       | Evaluation Boards............................................82                                                                                                                                                                                      |                                                                                                                     |
-| REVISION HISTORY                                                                                                                                                                                                                                     | REVISION HISTORY                                                                                                                                                                                                                                     |                                                                                                                                                                                                                                                      |                                                                                                                     |
-| 4/2024-Rev. C to Rev. D                                                                                                                                                                                                                              | 4/2024-Rev. C to Rev. D                                                                                                                                                                                                                              |                                                                                                                                                                                                                                                      |                                                                                                                     |
-| Updated Outline Dimensions.........................................................................................................................82                                                                                                | Updated Outline Dimensions.........................................................................................................................82                                                                                                | Updated Outline Dimensions.........................................................................................................................82                                                                                                |                                                                                                                     |
-| Added Evaluation Boards.............................................................................................................................. Added Electrical Specifications                                                                | Added Evaluation Boards.............................................................................................................................. Added Electrical Specifications                                                                | Added Evaluation Boards.............................................................................................................................. Added Electrical Specifications                                                                | Section...........................................................................................................4 |
-| Added Driver Specifications Section................................................................................................................5                                                                                                 | Added Driver Specifications Section................................................................................................................5                                                                                                 | Added Driver Specifications Section................................................................................................................5                                                                                                 |                                                                                                                     |
-| Added Reflection Clamp Specifications Section..............................................................................................7                                                                                                         | Added Reflection Clamp Specifications Section..............................................................................................7                                                                                                         | Added Reflection Clamp Specifications Section..............................................................................................7                                                                                                         |                                                                                                                     |
-| Added Normal Window Comparator (NWC) Specifications Section................................................................8                                                                                                                         | Added Normal Window Comparator (NWC) Specifications Section................................................................8                                                                                                                         | Added Normal Window Comparator (NWC) Specifications Section................................................................8                                                                                                                         |                                                                                                                     |
-| Added Differential Mode Comparator (DMC) Specifications Section.............................................................10                                                                                                                       | Added Differential Mode Comparator (DMC) Specifications Section.............................................................10                                                                                                                       | Added Differential Mode Comparator (DMC) Specifications Section.............................................................10                                                                                                                       |                                                                                                                     |
-| Added Active Load Specifications Section.....................................................................................................12                                                                                                      | Added Active Load Specifications Section.....................................................................................................12                                                                                                      | Added Active Load Specifications Section.....................................................................................................12                                                                                                      |                                                                                                                     |
-| Added PPMU Specifications Section.............................................................................................................13                                                                                                     | Added PPMU Specifications Section.............................................................................................................13                                                                                                     | Added PPMU Specifications Section.............................................................................................................13                                                                                                     |                                                                                                                     |
-| Added PPMU_Go/No-Go Comparators Specifications Section ....................................................................19                                                                                                                        | Added PPMU_Go/No-Go Comparators Specifications Section ....................................................................19                                                                                                                        | Added PPMU_Go/No-Go Comparators Specifications Section ....................................................................19                                                                                                                        |                                                                                                                     |
-| Added PPMU_Sense Pin Specifications Section...........................................................................................19                                                                                                             | Added PPMU_Sense Pin Specifications Section...........................................................................................19                                                                                                             | Added PPMU_Sense Pin Specifications Section...........................................................................................19                                                                                                             |                                                                                                                     |
-| Added Serial Programmable Interface (SPI) (SDI, RST, CS, SCLK, SDO, BUSY) Specifications Section...20 Added VHH Driver Specifications Section.....................................................................................................20 | Added Serial Programmable Interface (SPI) (SDI, RST, CS, SCLK, SDO, BUSY) Specifications Section...20 Added VHH Driver Specifications Section.....................................................................................................20 | Added Serial Programmable Interface (SPI) (SDI, RST, CS, SCLK, SDO, BUSY) Specifications Section...20 Added VHH Driver Specifications Section.....................................................................................................20 | 21                                                                                                                  |
-| Added Alarm Functions Specifications Section.............................................................................................                                                                                                            | Added Alarm Functions Specifications Section.............................................................................................                                                                                                            | Added Alarm Functions Specifications Section.............................................................................................                                                                                                            |                                                                                                                     |
-| Changes to Figure 127..................................................................................................................................                                                                                              | Changes to Figure 127..................................................................................................................................                                                                                              | Changes to Figure 127..................................................................................................................................                                                                                              | 76                                                                                                                  |
-| Deleted Figure 128; Renumbered Sequentially.............................................................................................76                                                                                                           | Deleted Figure 128; Renumbered Sequentially.............................................................................................76                                                                                                           | Deleted Figure 128; Renumbered Sequentially.............................................................................................76                                                                                                           |                                                                                                                     |
+| Features................................................................ | 1 | ESD Caution.....................................................27 |  |
+| - | - | - | - |
+| Applications........................................................... 1 | Applications........................................................... 1 | Pin Configuration and Function Descriptions...... | 28 |
+| General Description...............................................1 | General Description...............................................1 | Typical Performance Characteristics...................31 |  |
+| Functional Block Diagram......................................3 | Functional Block Diagram......................................3 | SPI Interconnect Details......................................49 |  |
+| Specifications........................................................ 4 | Specifications........................................................ 4 | Use of the SPI BUSY Pin.................................... | 50 |
+| Electrical Specifications......................................4 | Electrical Specifications......................................4 | Reset Sequence and the RST Pin.......................51 |  |
+| Driver Specifications...........................................5 | Driver Specifications...........................................5 | SPI Register Definitions and Memory Map..........52 |  |
+| Reflection Clamp Specifications.........................7 | Reflection Clamp Specifications.........................7 | Control Register Details.......................................55 |  |
+| Normal Window Comparator (NWC) | Normal Window Comparator (NWC) | Level Setting DACs............................................. | 63 |
+| Specifications...................................................8 | Specifications...................................................8 | DAC Update Modes......................................... | 63 |
+| Differential Mode Comparator (DMC) | Differential Mode Comparator (DMC) | DAC Transfer Functions...................................68 |  |
+| Specifications.................................................10 | Specifications.................................................10 | Gain and Offset Correction...............................69 |  |
+| Active Load Specifications............................... 12 | Active Load Specifications............................... 12 | X 2 Registers..................................................... | 69 |
+| PPMU Specifications........................................13 | PPMU Specifications........................................13 | Sample Calculations of m and c.......................69 |  |
+| PPMU_Go/No-Go Comparators | PPMU_Go/No-Go Comparators | Power Supply, Grounding, and Decoupling | Power Supply, Grounding, and Decoupling |
+| Specifications.................................................19 | Specifications.................................................19 | Strategy............................................................. | 71 |
+| PPMU_Sense Pin Specifications..................... 19 | PPMU_Sense Pin Specifications..................... 19 | User Information and Truth Tables...................... | 72 |
+| Serial Programmable Interface (SPI) (SDI, | Serial Programmable Interface (SPI) (SDI, | Alarm Functions............................................... | 73 |
+| RST, CS, SCLK, SDO, BUSY) | RST, CS, SCLK, SDO, BUSY) | PPMU External Capacitors...............................74 |  |
+| Specifications.................................................20 | Specifications.................................................20 | Temperature Sensor.........................................74 |  |
+| VHH Driver Specifications................................20 | VHH Driver Specifications................................20 | Default Test Conditions.................................... | 74 |
+| Alarm Functions Specifications........................21 | Alarm Functions Specifications........................21 | Detailed Functional Block Diagrams....................76 |  |
+| SPI Timing Details............................................22 | SPI Timing Details............................................22 | Outline Dimensions............................................. | 82 |
+| Absolute Maximum Ratings.................................27 | Absolute Maximum Ratings.................................27 | Ordering Guide.................................................82 |  |
+| Thermal Resistance......................................... 27 | Thermal Resistance......................................... 27 | Evaluation Boards............................................82 |  |
+| REVISION HISTORY | REVISION HISTORY |  |  |
+| 4/2024-Rev. C to Rev. D | 4/2024-Rev. C to Rev. D |  |  |
+| Updated Outline Dimensions.........................................................................................................................82 | Updated Outline Dimensions.........................................................................................................................82 | Updated Outline Dimensions.........................................................................................................................82 |  |
+| Added Evaluation Boards.............................................................................................................................. Added Electrical Specifications | Added Evaluation Boards.............................................................................................................................. Added Electrical Specifications | Added Evaluation Boards.............................................................................................................................. Added Electrical Specifications | Section...........................................................................................................4 |
+| Added Driver Specifications Section................................................................................................................5 | Added Driver Specifications Section................................................................................................................5 | Added Driver Specifications Section................................................................................................................5 |  |
+| Added Reflection Clamp Specifications Section..............................................................................................7 | Added Reflection Clamp Specifications Section..............................................................................................7 | Added Reflection Clamp Specifications Section..............................................................................................7 |  |
+| Added Normal Window Comparator (NWC) Specifications Section................................................................8 | Added Normal Window Comparator (NWC) Specifications Section................................................................8 | Added Normal Window Comparator (NWC) Specifications Section................................................................8 |  |
+| Added Differential Mode Comparator (DMC) Specifications Section.............................................................10 | Added Differential Mode Comparator (DMC) Specifications Section.............................................................10 | Added Differential Mode Comparator (DMC) Specifications Section.............................................................10 |  |
+| Added Active Load Specifications Section.....................................................................................................12 | Added Active Load Specifications Section.....................................................................................................12 | Added Active Load Specifications Section.....................................................................................................12 |  |
+| Added PPMU Specifications Section.............................................................................................................13 | Added PPMU Specifications Section.............................................................................................................13 | Added PPMU Specifications Section.............................................................................................................13 |  |
+| Added PPMU_Go/No-Go Comparators Specifications Section ....................................................................19 | Added PPMU_Go/No-Go Comparators Specifications Section ....................................................................19 | Added PPMU_Go/No-Go Comparators Specifications Section ....................................................................19 |  |
+| Added PPMU_Sense Pin Specifications Section...........................................................................................19 | Added PPMU_Sense Pin Specifications Section...........................................................................................19 | Added PPMU_Sense Pin Specifications Section...........................................................................................19 |  |
+| Added Serial Programmable Interface (SPI) (SDI, RST, CS, SCLK, SDO, BUSY) Specifications Section...20 Added VHH Driver Specifications Section.....................................................................................................20 | Added Serial Programmable Interface (SPI) (SDI, RST, CS, SCLK, SDO, BUSY) Specifications Section...20 Added VHH Driver Specifications Section.....................................................................................................20 | Added Serial Programmable Interface (SPI) (SDI, RST, CS, SCLK, SDO, BUSY) Specifications Section...20 Added VHH Driver Specifications Section.....................................................................................................20 | 21 |
+| Added Alarm Functions Specifications Section............................................................................................. | Added Alarm Functions Specifications Section............................................................................................. | Added Alarm Functions Specifications Section............................................................................................. |  |
+| Changes to Figure 127.................................................................................................................................. | Changes to Figure 127.................................................................................................................................. | Changes to Figure 127.................................................................................................................................. | 76 |
+| Deleted Figure 128; Renumbered Sequentially.............................................................................................76 | Deleted Figure 128; Renumbered Sequentially.............................................................................................76 | Deleted Figure 128; Renumbered Sequentially.............................................................................................76 |  |
 
 ## FUNCTIONAL BLOCK DIAGRAM
 
@@ -113,57 +113,57 @@ VDD = +10.0 V, VCC = +2.5 V, VSS = -6.0 V, VPLUS = +16.75 V, VTTCx = +1.2 V, VRE
 
 Table 1.
 
-| Parameter                                        | Min   | Typ   | Max     | Unit   | Test Level   | Test Conditions/Comments                                                                                            |
-|--------------------------------------------------|-------|-------|---------|--------|--------------|---------------------------------------------------------------------------------------------------------------------|
-| TOTAL FUNCTION                                   |       |       |         |        |              |                                                                                                                     |
-| Output Leakage Current, DCL Disable PPMU Range E | -10.0 | ±4.0  | +10.0   | nA     | P            | -2.0 V < VDUTx < +6.5 V, PPMU and DCL disabled, PPMU Range E, VCL = -2.5 V, VCH = +7.5 V                            |
-| PPMU Range A, Range B, Range C, and Range D      |       | ±4.0  |         | nA     | C T          | -2.0 V < VDUTx < +6.5 V, PPMU and DCL disabled, PPMU Range A, Range B, Range C, Range D, VCL = -2.5 V, VCH = +7.5 V |
-| Output Leakage Current, Driver High-Z Mode       | -2    |       | +2      | μA     | P            | -2.0 V < VDUTx < +7.0 V, PPMU disabled and DCL enabled, RCVx active, VCL = -2.5 V, VCH = +7.5 V                     |
-| DUTx Pin Capacitance                             |       |       |         |        |              |                                                                                                                     |
-|                                                  |       | 1.2   |         | pF     | S            | Drive VIT = 0.0 V                                                                                                   |
-| DUTx Pin Voltage Range                           |       |       | +7.0    |        |              |                                                                                                                     |
-|                                                  | -2.0  |       |         | V      | D            |                                                                                                                     |
-| POWER SUPPLIES                                   |       |       |         |        |              |                                                                                                                     |
-| Total Supply Range, VPLUS to VSS                 |       | 22.75 | 23.55   | V      | D            |                                                                                                                     |
-| VPLUS Supply, VPLUS                              | 15.90 | 16.75 | 17.60   | V      | D            | Defines dc PSR conditions                                                                                           |
-| Positive Supply, VDD                             | 9.5   | 10.0  | 10.5    | V      | D            | Defines dc PSR conditions                                                                                           |
-| Negative Supply, VSS                             | -6.3  | -6.0  | -5.7    | V      | D            | Defines dc PSR conditions                                                                                           |
-| Logic Supply, VCC                                | 2.3   | 2.5   | 3.5     | V      | D            | Defines dc PSR conditions                                                                                           |
-| Comparator Output Termination, VTTCx             | 0.5   | 1.2   | 3.3 2.5 | V mA   | D            |                                                                                                                     |
-| VPLUS Supply Current, VPLUS                      |       | 1.1   |         |        | P P          | VHH pin disabled VHH pin enabled, RCVx active, no load, VHH programmed level =                                      |
-|                                                  | 4.75  | 13.28 | 16.25   | mA     |              | 13.0 V                                                                                                              |
-| Logic Supply Current, VCC                        | -125  | +1    | +125    | μA     | P            | Quiescent (SPI is static); VCC = 2.5 V                                                                              |
-|                                                  |       | 7.5   |         | mA     | S            | Current drawn during clocked portion of device reset sequence                                                       |
-| Termination Supply Current, VTTCx                | 30    | 45    | 50      | mA     | P            |                                                                                                                     |
-| Positive Supply Current, VDD                     | 90    | 99    | 115     | mA     | P            | Load power-down (IOH = IOL = 0 mA)                                                                                  |
-| Negative Supply Current, VSS                     | 155   | 172   | 185     | mA     | P            | Load power-down (IOH = IOL = 0 mA)                                                                                  |
-| Total Power Dissipation                          | 1.9   | 2.1   | 2.3     | W      | P            | Load power-down (IOH = IOL = 0 mA)                                                                                  |
-| Positive Supply Current, VDD                     | 145   | 174   | 210     | mA     | P            | Load active off (IOH = IOL = 25 mA)                                                                                 |
-| Negative Supply Current, VSS                     | 210   | 246   | 280     | mA     | P            | Load active off (IOH = IOL = 25 mA)                                                                                 |
-| Total Power Dissipation                          | 3.0   | 3.3   | 3.6     | W      | P            | Load active off (IOH = IOL = 25 mA)                                                                                 |
-| Positive Supply Current, VDD                     |       | 167   |         | mA     | C T          | Load active off (IOH = IOL = 25 mA), calibrated                                                                     |
-| Negative Supply Current, VSS                     |       | 238   |         | mA     | C T          | Load active off (IOH = IOL = 25 mA), calibrated                                                                     |
-| Total Power Dissipation                          |       | 3.2   |         | W      | C T          | Load active off (IOH = IOL = 25 mA), calibrated                                                                     |
-| Positive Supply Current, VDD                     |       | 109   |         | mA     | C T          | Load power-down, PPMU standby                                                                                       |
-| Negative Supply Current, VSS                     |       | 183   |         | mA     | C T          | Load power-down, PPMU standby                                                                                       |
-| Total Power Dissipation                          |       | 2.3   |         | W      | C T          | Load power-down, PPMU standby                                                                                       |
-| TEMPERATURE MONITOR                              |       |       |         |        |              |                                                                                                                     |
-| Temperature Sensor Gain                          |       | 10    |         | mV/K   | D            |                                                                                                                     |
-| Temperature Sensor Accuracy over                 |       | ±6    |         | K      | C T          |                                                                                                                     |
-| Temperature Range                                |       |       |         |        |              |                                                                                                                     |
-| VREF INPUT REFERENCE                             |       |       |         |        |              |                                                                                                                     |
-| DAC Reference Input Voltage Range (VREF Pin)     | 4.950 | 5.000 | 5.050   | V      | D            | Provided externally: VREF pin = +5.000 V                                                                            |
+| Parameter | Min | Typ | Max | Unit | Test Level | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| TOTAL FUNCTION |  |  |  |  |  |  |
+| Output Leakage Current, DCL Disable PPMU Range E | -10.0 | ±4.0 | +10.0 | nA | P | -2.0 V < VDUTx < +6.5 V, PPMU and DCL disabled, PPMU Range E, VCL = -2.5 V, VCH = +7.5 V |
+| PPMU Range A, Range B, Range C, and Range D |  | ±4.0 |  | nA | C T | -2.0 V < VDUTx < +6.5 V, PPMU and DCL disabled, PPMU Range A, Range B, Range C, Range D, VCL = -2.5 V, VCH = +7.5 V |
+| Output Leakage Current, Driver High-Z Mode | -2 |  | +2 | μA | P | -2.0 V < VDUTx < +7.0 V, PPMU disabled and DCL enabled, RCVx active, VCL = -2.5 V, VCH = +7.5 V |
+| DUTx Pin Capacitance |  |  |  |  |  |  |
+|  |  | 1.2 |  | pF | S | Drive VIT = 0.0 V |
+| DUTx Pin Voltage Range |  |  | +7.0 |  |  |  |
+|  | -2.0 |  |  | V | D |  |
+| POWER SUPPLIES |  |  |  |  |  |  |
+| Total Supply Range, VPLUS to VSS |  | 22.75 | 23.55 | V | D |  |
+| VPLUS Supply, VPLUS | 15.90 | 16.75 | 17.60 | V | D | Defines dc PSR conditions |
+| Positive Supply, VDD | 9.5 | 10.0 | 10.5 | V | D | Defines dc PSR conditions |
+| Negative Supply, VSS | -6.3 | -6.0 | -5.7 | V | D | Defines dc PSR conditions |
+| Logic Supply, VCC | 2.3 | 2.5 | 3.5 | V | D | Defines dc PSR conditions |
+| Comparator Output Termination, VTTCx | 0.5 | 1.2 | 3.3 2.5 | V mA | D |  |
+| VPLUS Supply Current, VPLUS |  | 1.1 |  |  | P P | VHH pin disabled VHH pin enabled, RCVx active, no load, VHH programmed level = |
+|  | 4.75 | 13.28 | 16.25 | mA |  | 13.0 V |
+| Logic Supply Current, VCC | -125 | +1 | +125 | μA | P | Quiescent (SPI is static); VCC = 2.5 V |
+|  |  | 7.5 |  | mA | S | Current drawn during clocked portion of device reset sequence |
+| Termination Supply Current, VTTCx | 30 | 45 | 50 | mA | P |  |
+| Positive Supply Current, VDD | 90 | 99 | 115 | mA | P | Load power-down (IOH = IOL = 0 mA) |
+| Negative Supply Current, VSS | 155 | 172 | 185 | mA | P | Load power-down (IOH = IOL = 0 mA) |
+| Total Power Dissipation | 1.9 | 2.1 | 2.3 | W | P | Load power-down (IOH = IOL = 0 mA) |
+| Positive Supply Current, VDD | 145 | 174 | 210 | mA | P | Load active off (IOH = IOL = 25 mA) |
+| Negative Supply Current, VSS | 210 | 246 | 280 | mA | P | Load active off (IOH = IOL = 25 mA) |
+| Total Power Dissipation | 3.0 | 3.3 | 3.6 | W | P | Load active off (IOH = IOL = 25 mA) |
+| Positive Supply Current, VDD |  | 167 |  | mA | C T | Load active off (IOH = IOL = 25 mA), calibrated |
+| Negative Supply Current, VSS |  | 238 |  | mA | C T | Load active off (IOH = IOL = 25 mA), calibrated |
+| Total Power Dissipation |  | 3.2 |  | W | C T | Load active off (IOH = IOL = 25 mA), calibrated |
+| Positive Supply Current, VDD |  | 109 |  | mA | C T | Load power-down, PPMU standby |
+| Negative Supply Current, VSS |  | 183 |  | mA | C T | Load power-down, PPMU standby |
+| Total Power Dissipation |  | 2.3 |  | W | C T | Load power-down, PPMU standby |
+| TEMPERATURE MONITOR |  |  |  |  |  |  |
+| Temperature Sensor Gain |  | 10 |  | mV/K | D |  |
+| Temperature Sensor Accuracy over |  | ±6 |  | K | C T |  |
+| Temperature Range |  |  |  |  |  |  |
+| VREF INPUT REFERENCE |  |  |  |  |  |  |
+| DAC Reference Input Voltage Range (VREF Pin) | 4.950 | 5.000 | 5.050 | V | D | Provided externally: VREF pin = +5.000 V |
 
 ## SPECIFICATIONS
 
 Table 1. (Continued)
 
-| Parameter                               | Min   | Typ   | Max   | Unit   | Test Level   | Test Conditions/Comments      |
-|-----------------------------------------|-------|-------|-------|--------|--------------|-------------------------------|
-| Input Bias Current                      |       |       | 100   | μA     | P            | Tested with 5.000 V applied   |
-| DUTGND INPUT                            |       |       |       |        |              |                               |
-| Input Voltage Range, Referenced to AGND | -0.1  |       | +0.1  | V      | D            |                               |
-| Input Bias Current                      | -100  |       | +100  | μA     | P            | Tested at -100 mV and +100 mV |
+| Parameter | Min | Typ | Max | Unit | Test Level | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| Input Bias Current |  |  | 100 | μA | P | Tested with 5.000 V applied |
+| DUTGND INPUT |  |  |  |  |  |  |
+| Input Voltage Range, Referenced to AGND | -0.1 |  | +0.1 | V | D |  |
+| Input Bias Current | -100 |  | +100 | μA | P | Tested at -100 mV and +100 mV |
 
 ## DRIVER SPECIFICATIONS
 
@@ -171,110 +171,110 @@ VIH - VIL ≥ 100 mV to meet dc and ac performance specifications.
 
 Table 2.
 
-| Parameter                                           | Min   | Typ   | Max   | Unit   | Test Level   | Test Conditions/Comments                                                                                                                                                |
-|-----------------------------------------------------|-------|-------|-------|--------|--------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| DC SPECIFICATIONS                                   |       |       |       |        |              |                                                                                                                                                                         |
-| High-Speed Differential Input Characteristics       |       |       |       |        |              |                                                                                                                                                                         |
-| High Speed Input Termination Resistance: DATx, RCVx | 92    | 100   | 108   | Ω      | P            | Impedance between each pair of DATx and RCVx pins; push 4 mA into positive pin, force 0.8 V on negative pin, measure voltage between pins; calculate resistance (ΔV/ΔI) |
-| Input Voltage Differential: DATx, RCVx              | 0.2   | 0.4   | 1.0   | V      | D            | 0.2 V < V DM < 1.0 V                                                                                                                                                    |
-| Input Voltage Range: DATx, RCVx                     | 0.0   |       | 3.3   | V      | D            | 0.0 V < (V CM ± V DM /2) < 3.3 V                                                                                                                                        |
-| Output Characteristics                              |       |       |       |        |              |                                                                                                                                                                         |
-| Output High Range, VIH                              | -1.4  |       | +6.5  | V      | D            |                                                                                                                                                                         |
-| Output Low Range, VIL                               | -1.5  |       | +6.4  | V      | D            |                                                                                                                                                                         |
-| Output Term Range, VIT                              | -1.5  |       | +6.5  | V      | D            |                                                                                                                                                                         |
-| Functional Amplitude (VIH - VIL)                    | 0.0   | 8.0   |       | V      | D            |                                                                                                                                                                         |
-| DC Output Current Limit Source                      | 75    |       | 130   | mA     | P            | Drive high, VIH = +6.5 V, short DUTx pin to -1.5 V, measure current                                                                                                     |
-| DC Output Current Limit Sink                        | -130  |       | -75   | mA     | P            | Drive low, VIL = -1.5 V, short DUTx pin to +6.5 V, measure current                                                                                                      |
-| Output Resistance, ±40 mA                           | 46    | 48.6  | 51    | Ω      | P            | ΔVDUT/ΔIDUT; source: VIH = 3.0 V, IDUT = +1 mA, +40 mA; sink: VIL = 0.0 V, IDUT = -1 mA, -40 mA                                                                         |
-| DC ACCURACY                                         |       |       |       |        |              | VIH tests with VIL = -2.5 V, VIT = -2.5 V                                                                                                                               |
-| VIH, VIL, VIT Offset Error                          | -500  |       | +500  | mV     | P            | VIT tests with VIL = -2.5 V, VIH = +7.5 V, unless otherwise specified Measured at DAC Code 0x4000 (0 V), uncalibrated                                                   |
-| VIH, VIL, VIT Offset Tempco                         |       | ±625  |       | μV/°C  | C T          |                                                                                                                                                                         |
-| VIH, VIL, VIT Gain                                  | 1.0   |       | 1.1   | V/V    | P            | Gain derived from measurements at DAC Code 0x4000 (0 V) and DAC Code 0xC000 (5 V); based on ideal DAC transfer functions (see Table 21)                                 |
-| VIH, VIL, VIT Gain Tempco                           |       | ±40   |       | ppm/°C | C T          |                                                                                                                                                                         |
-| VIH, VIL, VIT DNL                                   |       | ±1    |       | mV     | C T          | After two point gain/offset calibration; calibration points at 0x4000 (0 V) output; 0xC000 (+5 V) output; measured over full specified output range                     |
-| VIH, VIL, VIT INL                                   | -7    |       | +7    | mV     | P            | After two point gain/offset calibration; applies to nominal VDD = +10.0 V supply case only                                                                              |
-| VIH, VIL, VIT Resolution                            |       | 153   |       | µV     | D            |                                                                                                                                                                         |
-| DUTGND Voltage Accuracy                             | -7    | ±2    | +7    | mV     | P            | Over ±0.1 V range; measured at end points of VIH, VIL, and VIT functional range                                                                                         |
-| DC Levels Interaction                               |       |       |       |        |              | DC interaction on VIL, VIH, and VIT output level while other driver DAC levels are varied                                                                               |
-| VIH vs. VIL                                         |       | ±0.2  |       | mV     | C T          | Monitor interaction on VIH = +6.5 V; sweep VIL = -1.5 V to +6.4 V, VIT = +1.0 V                                                                                         |
+| Parameter | Min | Typ | Max | Unit | Test Level | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| DC SPECIFICATIONS |  |  |  |  |  |  |
+| High-Speed Differential Input Characteristics |  |  |  |  |  |  |
+| High Speed Input Termination Resistance: DATx, RCVx | 92 | 100 | 108 | Ω | P | Impedance between each pair of DATx and RCVx pins; push 4 mA into positive pin, force 0.8 V on negative pin, measure voltage between pins; calculate resistance (ΔV/ΔI) |
+| Input Voltage Differential: DATx, RCVx | 0.2 | 0.4 | 1.0 | V | D | 0.2 V < V DM < 1.0 V |
+| Input Voltage Range: DATx, RCVx | 0.0 |  | 3.3 | V | D | 0.0 V < (V CM ± V DM /2) < 3.3 V |
+| Output Characteristics |  |  |  |  |  |  |
+| Output High Range, VIH | -1.4 |  | +6.5 | V | D |  |
+| Output Low Range, VIL | -1.5 |  | +6.4 | V | D |  |
+| Output Term Range, VIT | -1.5 |  | +6.5 | V | D |  |
+| Functional Amplitude (VIH - VIL) | 0.0 | 8.0 |  | V | D |  |
+| DC Output Current Limit Source | 75 |  | 130 | mA | P | Drive high, VIH = +6.5 V, short DUTx pin to -1.5 V, measure current |
+| DC Output Current Limit Sink | -130 |  | -75 | mA | P | Drive low, VIL = -1.5 V, short DUTx pin to +6.5 V, measure current |
+| Output Resistance, ±40 mA | 46 | 48.6 | 51 | Ω | P | ΔVDUT/ΔIDUT; source: VIH = 3.0 V, IDUT = +1 mA, +40 mA; sink: VIL = 0.0 V, IDUT = -1 mA, -40 mA |
+| DC ACCURACY |  |  |  |  |  | VIH tests with VIL = -2.5 V, VIT = -2.5 V |
+| VIH, VIL, VIT Offset Error | -500 |  | +500 | mV | P | VIT tests with VIL = -2.5 V, VIH = +7.5 V, unless otherwise specified Measured at DAC Code 0x4000 (0 V), uncalibrated |
+| VIH, VIL, VIT Offset Tempco |  | ±625 |  | μV/°C | C T |  |
+| VIH, VIL, VIT Gain | 1.0 |  | 1.1 | V/V | P | Gain derived from measurements at DAC Code 0x4000 (0 V) and DAC Code 0xC000 (5 V); based on ideal DAC transfer functions (see Table 21) |
+| VIH, VIL, VIT Gain Tempco |  | ±40 |  | ppm/°C | C T |  |
+| VIH, VIL, VIT DNL |  | ±1 |  | mV | C T | After two point gain/offset calibration; calibration points at 0x4000 (0 V) output; 0xC000 (+5 V) output; measured over full specified output range |
+| VIH, VIL, VIT INL | -7 |  | +7 | mV | P | After two point gain/offset calibration; applies to nominal VDD = +10.0 V supply case only |
+| VIH, VIL, VIT Resolution |  | 153 |  | µV | D |  |
+| DUTGND Voltage Accuracy | -7 | ±2 | +7 | mV | P | Over ±0.1 V range; measured at end points of VIH, VIL, and VIT functional range |
+| DC Levels Interaction |  |  |  |  |  | DC interaction on VIL, VIH, and VIT output level while other driver DAC levels are varied |
+| VIH vs. VIL |  | ±0.2 |  | mV | C T | Monitor interaction on VIH = +6.5 V; sweep VIL = -1.5 V to +6.4 V, VIT = +1.0 V |
 
 ## SPECIFICATIONS
 
 Table 2. (Continued)
 
-| Parameter                               | Min   | Typ      | Max   | Unit    | Test Level   | Test Conditions/Comments                                                                                                                               |
-|-----------------------------------------|-------|----------|-------|---------|--------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
-| VIH vs. VIT                             |       | ±1       |       | mV      | C T          | Monitor interaction on VIH = +6.5 V; sweep VIT = -1.5 V to +6.5 V, VIL = 0.0 V                                                                         |
-| VIL vs. VIH                             |       | ±0.2     |       | mV      | C T          | Monitor interaction on VIL = -1.5 V; sweep VIH = -1.4 V to +6.5 V, VIT = +1.0 V                                                                        |
-| VIL vs. VIT                             |       | ±1       |       | mV      | C T          | Monitor interaction on VIL = -1.5 V; sweep VIT = -1.5 V to +6.5 V, VIH = +2.0 V                                                                        |
-| VIT vs. VIH                             |       | ±1       |       | mV      | C T          | Monitor interaction on VIT = +1.0 V; sweep VIH = -1.4 V to +6.5 V, VIL = -1.5 V                                                                        |
-| VIT vs. VIL                             |       | ±1       |       | mV      | C T          | Monitor interaction on VIT = +1.0 V; sweep VIL = -1.5 V to +6.4 V, VIH = +6.5 V                                                                        |
-| Overall Voltage Accuracy                |       | ±8       |       | mV      | C T          | VIH - VIL ≥ 100 mV; sum of INL, dc interaction, DUTGND, and tempco errors over ±5°C, after calibration                                                 |
-| VIH, VIL, VIT DC PSRR                   |       | ±10      |       | mV/V    | C T          | Measured at calibration points                                                                                                                         |
-| AC SPECIFICATIONS                       |       |          |       |         |              | All ac specifications performed after calibration                                                                                                      |
-| Rise/Fall Times                         |       |          |       |         |              | Toggle DATx                                                                                                                                            |
-| 0.2 V Programmed Swing, T RISE          |       | 215      |       | ps      | C B          | 20% to 80%, VIH = 0.2 V, VIL = 0.0 V, terminated                                                                                                       |
-| 0.2 V Programmed Swing, T FALL          |       | 277      |       | ps      | C B          | 20% to 80%, VIH = 0.2 V, VIL = 0.0 V, terminated                                                                                                       |
-| 0.5 V Programmed Swing, T RISE          |       | 218      |       | ps      | C B          | 20% to 80%, VIH = 0.5 V, VIL = 0.0 V, terminated                                                                                                       |
-| 0.5 V Programmed Swing, T FALL          |       | 274      |       | ps      | C B          | 20% to 80%, VIH = 0.5 V, VIL = 0.0 V, terminated                                                                                                       |
-| 1.0 V Programmed Swing, T RISE          | 150   | 222      | 320   | ps      | P            | 20% to 80%, VIH = 1.0 V, VIL = 0.0 V, terminated                                                                                                       |
-| 1.0 V Programmed Swing, T FALL          | 150   | 283      | 320   | ps      | P            | 20% to 80%, VIH = 1.0 V, VIL = 0.0 V, terminated                                                                                                       |
-| 2.0 V Programmed Swing, T RISE          |       | 297      |       | ps      | C B          | 20% to 80%, VIH = 2.0 V, VIL = 0.0 V, terminated                                                                                                       |
-| 2.0 V Programmed Swing, T FALL          |       | 322      |       | ps      | C B          | 20% to 80%, VIH = 2.0 V, VIL = 0.0 V, terminated                                                                                                       |
-| 3.0 V Programmed Swing, T RISE          |       | 447      |       | ps      | C B          | 20% to 80%, VIH = 3.0 V, VIL = 0.0 V, terminated                                                                                                       |
-| 3.0 V Programmed Swing, T FALL          |       | 397      |       | ps      | C B          | 20% to 80%, VIH = 3.0 V, VIL = 0.0 V, terminated                                                                                                       |
-| 5.0 V Programmed Swing, T RISE          |       | 1117     |       | ps      | C B          | 10% to 90%, VIH = 5.0 V, VIL = 0.0 V, unterminated                                                                                                     |
-| 5.0 V Programmed Swing, T FALL          |       | 798      |       | ps      | C B          | 10% to 90%, VIH = 5.0 V, VIL = 0.0 V, unterminated                                                                                                     |
-| Rise to Fall Matching                   |       | -25      |       | ps      | C B          | Rise to fall within one channel, VIH = 2.0 V, VIL = 0.0 V, terminated                                                                                  |
-| Minimum Pulse Width                     |       | -61      |       | ps      | C B          | Rise to fall within one channel; VIH = 1.0 V, VIL = 0.0 V, terminated Toggle DATx VIH = 0.5 V, VIL = 0.0 V, terminated, timing error less than +69/-33 |
-| 0.5 V Programmed Swing                  |       | 725 725  |       | ps ps   | C B C        | ps VIH = 0.5 V, VIL = 0.0 V, terminated, less than 10% amplitude loss                                                                                  |
-| Maximum Toggle Rate                     |       | 2040     |       | Mbps    | B C B        | VIH = 0.5 V, VIL = 0.0 V, terminated, less than 10% loss at 50% duty                                                                                   |
-| 1.0 V Programmed Swing                  |       | 725      |       | ps      | C B          | VIH = 1.0 V, VIL = 0.0 V, terminated, timing error less than +58/-35 ps                                                                                |
-| Maximum Toggle Rate                     |       | 725 2040 |       | ps Mbps | C B C B      | VIH = 1.0 V, VIL = 0.0 V, terminated, less than 10% amplitude loss VIH = 1.0 V, VIL = 0.0 V, terminated, less than 10% loss at 50% duty                |
-| 2.0 V Programmed Swing                  |       | 725      |       | ps      | C B          | VIH = 2.0 V, VIL = 0.0 V, terminated, timing error less than +80/-48 ps                                                                                |
-|                                         |       | 725      |       | ps      | C B          | VIH = 2.0 V, VIL = 0.0 V, terminated, less than 10% amplitude loss                                                                                     |
-| Maximum Toggle Rate                     |       | 1400     |       | Mbps    | C B          | VIH = 2.0 V, VIL = 0.0 V, terminated, less than 10% loss at 50% duty                                                                                   |
-| 3.0 V Programmed Swing                  |       | 900      |       | ps      | C B          | VIH = 3.0 V, VIL = 0.0 V, terminated, timing error less than +50/-83 ps                                                                                |
-| Maximum Toggle Rate                     |       | 900      |       | ps      | C B          | VIH = 3.0 V, VIL = 0.0 V, terminated, less than 10% amplitude loss VIH = 3.0 V, VIL = 0.0 V, terminated, less than 10% amplitude loss                  |
-| Dynamic Performance, Drive (VIH to VIL) |       | 1100     |       | Mbps    | C B          | at 50% duty cycle                                                                                                                                      |
-|                                         |       |          |       |         |              | Toggle DATx                                                                                                                                            |
+| Parameter | Min | Typ | Max | Unit | Test Level | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| VIH vs. VIT |  | ±1 |  | mV | C T | Monitor interaction on VIH = +6.5 V; sweep VIT = -1.5 V to +6.5 V, VIL = 0.0 V |
+| VIL vs. VIH |  | ±0.2 |  | mV | C T | Monitor interaction on VIL = -1.5 V; sweep VIH = -1.4 V to +6.5 V, VIT = +1.0 V |
+| VIL vs. VIT |  | ±1 |  | mV | C T | Monitor interaction on VIL = -1.5 V; sweep VIT = -1.5 V to +6.5 V, VIH = +2.0 V |
+| VIT vs. VIH |  | ±1 |  | mV | C T | Monitor interaction on VIT = +1.0 V; sweep VIH = -1.4 V to +6.5 V, VIL = -1.5 V |
+| VIT vs. VIL |  | ±1 |  | mV | C T | Monitor interaction on VIT = +1.0 V; sweep VIL = -1.5 V to +6.4 V, VIH = +6.5 V |
+| Overall Voltage Accuracy |  | ±8 |  | mV | C T | VIH - VIL ≥ 100 mV; sum of INL, dc interaction, DUTGND, and tempco errors over ±5°C, after calibration |
+| VIH, VIL, VIT DC PSRR |  | ±10 |  | mV/V | C T | Measured at calibration points |
+| AC SPECIFICATIONS |  |  |  |  |  | All ac specifications performed after calibration |
+| Rise/Fall Times |  |  |  |  |  | Toggle DATx |
+| 0.2 V Programmed Swing, T RISE |  | 215 |  | ps | C B | 20% to 80%, VIH = 0.2 V, VIL = 0.0 V, terminated |
+| 0.2 V Programmed Swing, T FALL |  | 277 |  | ps | C B | 20% to 80%, VIH = 0.2 V, VIL = 0.0 V, terminated |
+| 0.5 V Programmed Swing, T RISE |  | 218 |  | ps | C B | 20% to 80%, VIH = 0.5 V, VIL = 0.0 V, terminated |
+| 0.5 V Programmed Swing, T FALL |  | 274 |  | ps | C B | 20% to 80%, VIH = 0.5 V, VIL = 0.0 V, terminated |
+| 1.0 V Programmed Swing, T RISE | 150 | 222 | 320 | ps | P | 20% to 80%, VIH = 1.0 V, VIL = 0.0 V, terminated |
+| 1.0 V Programmed Swing, T FALL | 150 | 283 | 320 | ps | P | 20% to 80%, VIH = 1.0 V, VIL = 0.0 V, terminated |
+| 2.0 V Programmed Swing, T RISE |  | 297 |  | ps | C B | 20% to 80%, VIH = 2.0 V, VIL = 0.0 V, terminated |
+| 2.0 V Programmed Swing, T FALL |  | 322 |  | ps | C B | 20% to 80%, VIH = 2.0 V, VIL = 0.0 V, terminated |
+| 3.0 V Programmed Swing, T RISE |  | 447 |  | ps | C B | 20% to 80%, VIH = 3.0 V, VIL = 0.0 V, terminated |
+| 3.0 V Programmed Swing, T FALL |  | 397 |  | ps | C B | 20% to 80%, VIH = 3.0 V, VIL = 0.0 V, terminated |
+| 5.0 V Programmed Swing, T RISE |  | 1117 |  | ps | C B | 10% to 90%, VIH = 5.0 V, VIL = 0.0 V, unterminated |
+| 5.0 V Programmed Swing, T FALL |  | 798 |  | ps | C B | 10% to 90%, VIH = 5.0 V, VIL = 0.0 V, unterminated |
+| Rise to Fall Matching |  | -25 |  | ps | C B | Rise to fall within one channel, VIH = 2.0 V, VIL = 0.0 V, terminated |
+| Minimum Pulse Width |  | -61 |  | ps | C B | Rise to fall within one channel; VIH = 1.0 V, VIL = 0.0 V, terminated Toggle DATx VIH = 0.5 V, VIL = 0.0 V, terminated, timing error less than +69/-33 |
+| 0.5 V Programmed Swing |  | 725 725 |  | ps ps | C B C | ps VIH = 0.5 V, VIL = 0.0 V, terminated, less than 10% amplitude loss |
+| Maximum Toggle Rate |  | 2040 |  | Mbps | B C B | VIH = 0.5 V, VIL = 0.0 V, terminated, less than 10% loss at 50% duty |
+| 1.0 V Programmed Swing |  | 725 |  | ps | C B | VIH = 1.0 V, VIL = 0.0 V, terminated, timing error less than +58/-35 ps |
+| Maximum Toggle Rate |  | 725 2040 |  | ps Mbps | C B C B | VIH = 1.0 V, VIL = 0.0 V, terminated, less than 10% amplitude loss VIH = 1.0 V, VIL = 0.0 V, terminated, less than 10% loss at 50% duty |
+| 2.0 V Programmed Swing |  | 725 |  | ps | C B | VIH = 2.0 V, VIL = 0.0 V, terminated, timing error less than +80/-48 ps |
+|  |  | 725 |  | ps | C B | VIH = 2.0 V, VIL = 0.0 V, terminated, less than 10% amplitude loss |
+| Maximum Toggle Rate |  | 1400 |  | Mbps | C B | VIH = 2.0 V, VIL = 0.0 V, terminated, less than 10% loss at 50% duty |
+| 3.0 V Programmed Swing |  | 900 |  | ps | C B | VIH = 3.0 V, VIL = 0.0 V, terminated, timing error less than +50/-83 ps |
+| Maximum Toggle Rate |  | 900 |  | ps | C B | VIH = 3.0 V, VIL = 0.0 V, terminated, less than 10% amplitude loss VIH = 3.0 V, VIL = 0.0 V, terminated, less than 10% amplitude loss |
+| Dynamic Performance, Drive (VIH to VIL) |  | 1100 |  | Mbps | C B | at 50% duty cycle |
+|  |  |  |  |  |  | Toggle DATx |
 
 ## SPECIFICATIONS
 
 Table 2. (Continued)
 
-| Parameter                                                 | Min                       | Typ                       | Max                       | Unit                      | Test Level                | Test Conditions/Comments                                                                         |
-|-----------------------------------------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|--------------------------------------------------------------------------------------------------|
-| Propagation Delay Time                                    |                           | 1.26                      |                           | ns                        | C B                       | VIH = 2.0 V, VIL = 0.0 V, terminated                                                             |
-| Propagation Delay Tempco                                  |                           | 1.4                       |                           | ps/°C                     | C B                       | VIH = 2.0 V, VIL = 0.0 V, terminated                                                             |
-| Delay Matching, Edge to Edge                              |                           | 43                        |                           | ps                        | C B                       | VIH = 2.0 V, VIL = 0.0 V, terminated, rising vs. falling                                         |
-| Delay Matching, Channel to Channel                        |                           | 32                        |                           | ps                        | C B                       | VIH = 2.0 V, VIL = 0.0 V, terminated, rising vs. rising, falling vs. falling                     |
-| Delay Change vs. Duty Cycle                               |                           | -28                       |                           | ps                        | C B                       | VIH = 2.0 V, VIL = 0.0 V, terminated, 5% to 95% duty cycle                                       |
-| Overshoot and Undershoot                                  |                           | -116                      |                           | mV                        | C B                       | VIH = 2.0 V, VIL = 0.0 V, terminated, driver CLC set to 0                                        |
-| Settling Time (VIH to VIL)                                |                           |                           |                           |                           |                           | Toggle DATx                                                                                      |
-| To Within 3% of Final Value                               |                           | 1.7                       |                           | ns                        | C B                       | VIH = 2.0 V, VIL= 0.0 V, terminated                                                              |
-| To Within 1% of Final Value                               |                           | 45                        |                           | ns                        | C B                       | VIH = 2.0 V, VIL= 0.0 V, terminated                                                              |
-| Dynamic Performance, VTerm (VIH or VIL to/from VIT)       |                           |                           |                           |                           |                           | Toggle RCVx                                                                                      |
-| Propagation Delay Time                                    |                           | 1.39                      |                           | ns                        | C B                       | VIH = 2.0 V, VIT = 1.0 V, VIL = 0.0 V, terminated                                                |
-| Propagation Delay Tempco                                  |                           | 2.3                       |                           | ps/°C                     | C B                       | VIH = 2.0 V, VIT = 1.0 V, VIL = 0.0 V, terminated                                                |
-| Transition Time, Active to VIT                            |                           | 310                       |                           | ps                        | C B                       | 20% to 80%, VIH = 2.0 V, VIT = 1.0 V, VIL = 0.0 V, terminated                                    |
-| Transition Time, VIT to Active                            |                           | 329                       |                           | ps                        | C B                       | 20% to 80%, VIH = 2.0 V, VIT = 1.0 V, VIL = 0.0 V, terminated                                    |
-| Dynamic Performance, Inhibit (VIH or VIL to/from Inhibit) |                           |                           |                           |                           |                           | Toggle RCVx                                                                                      |
-| Transition Time, Inhibit to Active                        |                           | 357                       |                           | ps                        | C B                       | 20% to 80%, VIH = +1.0 V, VIL = -1.0 V, terminated                                               |
-| Transition Time, Active to Inhibit                        |                           | 1.34                      |                           | ns                        | C B                       | 20% to 80%, VIH = +1.0 V, VIL = -1.0 V, terminated                                               |
-| Prop Delay, Inhibit to VIH                                |                           | 2.6                       |                           | ns                        | C B                       | VIH = +1.0 V, VIL = -1.0 V, terminated; measured from RCVx input crossing to DUTx pin output 50% |
-| Prop Delay, Inhibit to VIL                                |                           | 2.8                       |                           | ns                        | C B                       | VIH = +1.0 V, VIL = -1.0 V, terminated                                                           |
-| Prop Delay Matching, Inhibit to VIL vs. Inhibit to VIH    |                           | 52                        |                           | ps                        | C B                       | VIH = +1.0 V, VIL = -1.0 V, terminated                                                           |
-| Prop Delay, VIH to Inhibit                                |                           | 2.29                      |                           | ns                        | C B                       | VIH = +1.0 V, VIL = -1.0 V, terminated, measured from RCVx input crossing to DUTx pin output 50% |
-| Prop Delay, VIL to Inhibit                                |                           | 2.02                      |                           | ns                        | C B                       | VIH = +1.0 V, VIL = -1.0 V, terminated                                                           |
-| I/O Spike                                                 |                           | 24                        |                           | mV pk-pk                  | C B                       | VIH = 0.0 V, VIL = 0.0 V, terminated                                                             |
-| Driver Pre-Emphasis (CLC)                                 | Driver Pre-Emphasis (CLC) | Driver Pre-Emphasis (CLC) | Driver Pre-Emphasis (CLC) | Driver Pre-Emphasis (CLC) | Driver Pre-Emphasis (CLC) |                                                                                                  |
-| Pre-Emphasis Amplitude Rising                             |                           | 35                        |                           | %                         | C B                       | VIH = 2.0 V, VIL = 0.0 V, terminated, DRV_CLC_x[15:13] = 7                                       |
-|                                                           |                           | 14                        |                           | %                         | C B                       | VIH = 2.0 V, VIL = 0.0 V, terminated, DRV_CLC_x[15:13] = 0                                       |
-| Pre-Emphasis Amplitude Falling                            |                           | 24                        |                           | %                         | C B                       | VIH = 2.0 V, VIL = 0.0 V, terminated, DRV_CLC_x[15:13] = 7                                       |
-|                                                           |                           | 16                        |                           | %                         | C B                       | VIH = 2.0 V, VIL = 0.0 V, terminated, DRV_CLC_x[15:13] = 0                                       |
-| Pre-Emphasis Resolution                                   |                           | 2                         |                           | %                         | D                         |                                                                                                  |
-| Pre-Emphasis Time Constant                                |                           | 0.8                       |                           | ns                        | C B                       | VIH = 2.0 V, VIL = 0.0 V, terminated                                                             |
+| Parameter | Min | Typ | Max | Unit | Test Level | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| Propagation Delay Time |  | 1.26 |  | ns | C B | VIH = 2.0 V, VIL = 0.0 V, terminated |
+| Propagation Delay Tempco |  | 1.4 |  | ps/°C | C B | VIH = 2.0 V, VIL = 0.0 V, terminated |
+| Delay Matching, Edge to Edge |  | 43 |  | ps | C B | VIH = 2.0 V, VIL = 0.0 V, terminated, rising vs. falling |
+| Delay Matching, Channel to Channel |  | 32 |  | ps | C B | VIH = 2.0 V, VIL = 0.0 V, terminated, rising vs. rising, falling vs. falling |
+| Delay Change vs. Duty Cycle |  | -28 |  | ps | C B | VIH = 2.0 V, VIL = 0.0 V, terminated, 5% to 95% duty cycle |
+| Overshoot and Undershoot |  | -116 |  | mV | C B | VIH = 2.0 V, VIL = 0.0 V, terminated, driver CLC set to 0 |
+| Settling Time (VIH to VIL) |  |  |  |  |  | Toggle DATx |
+| To Within 3% of Final Value |  | 1.7 |  | ns | C B | VIH = 2.0 V, VIL= 0.0 V, terminated |
+| To Within 1% of Final Value |  | 45 |  | ns | C B | VIH = 2.0 V, VIL= 0.0 V, terminated |
+| Dynamic Performance, VTerm (VIH or VIL to/from VIT) |  |  |  |  |  | Toggle RCVx |
+| Propagation Delay Time |  | 1.39 |  | ns | C B | VIH = 2.0 V, VIT = 1.0 V, VIL = 0.0 V, terminated |
+| Propagation Delay Tempco |  | 2.3 |  | ps/°C | C B | VIH = 2.0 V, VIT = 1.0 V, VIL = 0.0 V, terminated |
+| Transition Time, Active to VIT |  | 310 |  | ps | C B | 20% to 80%, VIH = 2.0 V, VIT = 1.0 V, VIL = 0.0 V, terminated |
+| Transition Time, VIT to Active |  | 329 |  | ps | C B | 20% to 80%, VIH = 2.0 V, VIT = 1.0 V, VIL = 0.0 V, terminated |
+| Dynamic Performance, Inhibit (VIH or VIL to/from Inhibit) |  |  |  |  |  | Toggle RCVx |
+| Transition Time, Inhibit to Active |  | 357 |  | ps | C B | 20% to 80%, VIH = +1.0 V, VIL = -1.0 V, terminated |
+| Transition Time, Active to Inhibit |  | 1.34 |  | ns | C B | 20% to 80%, VIH = +1.0 V, VIL = -1.0 V, terminated |
+| Prop Delay, Inhibit to VIH |  | 2.6 |  | ns | C B | VIH = +1.0 V, VIL = -1.0 V, terminated; measured from RCVx input crossing to DUTx pin output 50% |
+| Prop Delay, Inhibit to VIL |  | 2.8 |  | ns | C B | VIH = +1.0 V, VIL = -1.0 V, terminated |
+| Prop Delay Matching, Inhibit to VIL vs. Inhibit to VIH |  | 52 |  | ps | C B | VIH = +1.0 V, VIL = -1.0 V, terminated |
+| Prop Delay, VIH to Inhibit |  | 2.29 |  | ns | C B | VIH = +1.0 V, VIL = -1.0 V, terminated, measured from RCVx input crossing to DUTx pin output 50% |
+| Prop Delay, VIL to Inhibit |  | 2.02 |  | ns | C B | VIH = +1.0 V, VIL = -1.0 V, terminated |
+| I/O Spike |  | 24 |  | mV pk-pk | C B | VIH = 0.0 V, VIL = 0.0 V, terminated |
+| Driver Pre-Emphasis (CLC) | Driver Pre-Emphasis (CLC) | Driver Pre-Emphasis (CLC) | Driver Pre-Emphasis (CLC) | Driver Pre-Emphasis (CLC) | Driver Pre-Emphasis (CLC) |  |
+| Pre-Emphasis Amplitude Rising |  | 35 |  | % | C B | VIH = 2.0 V, VIL = 0.0 V, terminated, DRV_CLC_x[15:13] = 7 |
+|  |  | 14 |  | % | C B | VIH = 2.0 V, VIL = 0.0 V, terminated, DRV_CLC_x[15:13] = 0 |
+| Pre-Emphasis Amplitude Falling |  | 24 |  | % | C B | VIH = 2.0 V, VIL = 0.0 V, terminated, DRV_CLC_x[15:13] = 7 |
+|  |  | 16 |  | % | C B | VIH = 2.0 V, VIL = 0.0 V, terminated, DRV_CLC_x[15:13] = 0 |
+| Pre-Emphasis Resolution |  | 2 |  | % | D |  |
+| Pre-Emphasis Time Constant |  | 0.8 |  | ns | C B | VIH = 2.0 V, VIL = 0.0 V, terminated |
 
 ## REFLECTION CLAMP SPECIFICATIONS
 
@@ -282,90 +282,90 @@ Clamp accuracy specifications apply only when VCH - VCL &gt; 0.8 V.
 
 ## Table 3.
 
-| Parameter                      | Min   | Typ   | Max   | Unit   | Test Level   | Test Conditions/Comments                                               |
-|--------------------------------|-------|-------|-------|--------|--------------|------------------------------------------------------------------------|
-| VCH/VCL PROGRAMMABLE RANGE VCH | -2.5  |       | +7.5  | V      | D            | DC specifications apply over full functional range unless noted        |
-| VCH Functional Range           | -1.2  |       | +7.0  | V      | D            |                                                                        |
-| VCH Offset Error               | -300  |       | +300  | mV     | P            | Driver high-Z, sinking 1 mA, measured at DAC Code 0x4000, uncalibrated |
-| VCH Offset Tempco              |       | ±0.5  |       | mV/°C  | C T          |                                                                        |
+| Parameter | Min | Typ | Max | Unit | Test Level | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| VCH/VCL PROGRAMMABLE RANGE VCH | -2.5 |  | +7.5 | V | D | DC specifications apply over full functional range unless noted |
+| VCH Functional Range | -1.2 |  | +7.0 | V | D |  |
+| VCH Offset Error | -300 |  | +300 | mV | P | Driver high-Z, sinking 1 mA, measured at DAC Code 0x4000, uncalibrated |
+| VCH Offset Tempco |  | ±0.5 |  | mV/°C | C T |  |
 
 ## SPECIFICATIONS
 
 Table 3. (Continued)
 
-| Parameter                   | Min   | Typ   | Max   | Unit   | Test Level   | Test Conditions/Comments                                                                                                                                                          |
-|-----------------------------|-------|-------|-------|--------|--------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| VCH Gain                    | 1.0   |       | 1.1   | V/V    | P            | Driver high-Z, sinking 1 mA, gain derived from measurements at DAC Code 0x4000 (0 V) and DAC Code 0xC000 (5 V), based on ideal DAC transfer function (see Table 21)               |
-| VCH Gain Tempco             |       | ±30   |       | ppm/°C | C T          |                                                                                                                                                                                   |
-| VCH Resolution              |       | 153   |       | µV     | D            |                                                                                                                                                                                   |
-| VCH DNL                     |       | ±1    |       | mV     | C T          | Driver high-Z, sinking 1 mA, after two point gain/offset calibration; calibration points at DAC Code 0x4000 (0 V) and DAC Code 0xC000 (5 V), measured over functional clamp range |
-| VCH INL                     | -20   |       | +20   | mV     | P            | Driver high-Z, sinking 1 mA, after two point gain/offset calibration; calibration points at 0x4000 (0 V) and 0xC000 (5 V), measured over functional clamp range                   |
-| VCL                         |       |       |       |        |              |                                                                                                                                                                                   |
-| VCL Functional Range        | -2    |       | +6.2  | V      | D            |                                                                                                                                                                                   |
-| VCL Offset Error            | -300  |       | +300  | mV     | P            | Driver high-Z, sourcing 1 mA, measured at DAC Code 0x4000, uncalibrated                                                                                                           |
-| VCL Offset Tempco           |       | ±0.5  |       | mV/°C  | C T          |                                                                                                                                                                                   |
-| VCL Gain                    | 1.0   |       | 1.1   | V/V    | P            | Drive high-Z, sourcing 1 mA, gain derived from measurements at DAC Code 0x4000 (0 V) and DAC Code 0xC000 (5 V), based on ideal DAC transfer function (see Table 21)               |
-| VCL Gain Tempco             |       | ±30   |       | ppm/°C | C T          |                                                                                                                                                                                   |
-| VCL Resolution              |       | 153   |       | µV     | D            |                                                                                                                                                                                   |
-| VCL DNL                     |       | ±1    |       | mV     | C T          | Driver high-Z, sourcing 1 mA, after two point gain/offset calibra- tion; calibration points at 0x4000 (0 V) and 0xC000 (+5 V), measured over functional clamp range               |
-| VCL INL                     | -20   |       | +20   | mV     | P            | Driver high-Z, sourcing 1 mA, after two point gain/offset calibra- tion; calibration points at 0x4000 (0 V) and 0xC000 (+5 V), measured over functional clamp range               |
-| DC Clamp Current Limit, VCH | -120  |       | -75   | mA     | P            | Driver high-Z, VCH = 0 V, VCL = -2.0 V, VDUTx = +5.0 V                                                                                                                            |
-| DC Clamp Current Limit, VCL | +75   |       | +120  | mA     | P            | Driver high-Z, VCH = +6.0 V, VCL = +5.0 V, VDUTx = 0.0 V                                                                                                                          |
-| DUTGND Voltage Accuracy     | -7    | ±2    | +7    | mV     | P            | Over ±0.1 V range, measured at end points of VCH and VCL functional range                                                                                                         |
+| Parameter | Min | Typ | Max | Unit | Test Level | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| VCH Gain | 1.0 |  | 1.1 | V/V | P | Driver high-Z, sinking 1 mA, gain derived from measurements at DAC Code 0x4000 (0 V) and DAC Code 0xC000 (5 V), based on ideal DAC transfer function (see Table 21) |
+| VCH Gain Tempco |  | ±30 |  | ppm/°C | C T |  |
+| VCH Resolution |  | 153 |  | µV | D |  |
+| VCH DNL |  | ±1 |  | mV | C T | Driver high-Z, sinking 1 mA, after two point gain/offset calibration; calibration points at DAC Code 0x4000 (0 V) and DAC Code 0xC000 (5 V), measured over functional clamp range |
+| VCH INL | -20 |  | +20 | mV | P | Driver high-Z, sinking 1 mA, after two point gain/offset calibration; calibration points at 0x4000 (0 V) and 0xC000 (5 V), measured over functional clamp range |
+| VCL |  |  |  |  |  |  |
+| VCL Functional Range | -2 |  | +6.2 | V | D |  |
+| VCL Offset Error | -300 |  | +300 | mV | P | Driver high-Z, sourcing 1 mA, measured at DAC Code 0x4000, uncalibrated |
+| VCL Offset Tempco |  | ±0.5 |  | mV/°C | C T |  |
+| VCL Gain | 1.0 |  | 1.1 | V/V | P | Drive high-Z, sourcing 1 mA, gain derived from measurements at DAC Code 0x4000 (0 V) and DAC Code 0xC000 (5 V), based on ideal DAC transfer function (see Table 21) |
+| VCL Gain Tempco |  | ±30 |  | ppm/°C | C T |  |
+| VCL Resolution |  | 153 |  | µV | D |  |
+| VCL DNL |  | ±1 |  | mV | C T | Driver high-Z, sourcing 1 mA, after two point gain/offset calibra- tion; calibration points at 0x4000 (0 V) and 0xC000 (+5 V), measured over functional clamp range |
+| VCL INL | -20 |  | +20 | mV | P | Driver high-Z, sourcing 1 mA, after two point gain/offset calibra- tion; calibration points at 0x4000 (0 V) and 0xC000 (+5 V), measured over functional clamp range |
+| DC Clamp Current Limit, VCH | -120 |  | -75 | mA | P | Driver high-Z, VCH = 0 V, VCL = -2.0 V, VDUTx = +5.0 V |
+| DC Clamp Current Limit, VCL | +75 |  | +120 | mA | P | Driver high-Z, VCH = +6.0 V, VCL = +5.0 V, VDUTx = 0.0 V |
+| DUTGND Voltage Accuracy | -7 | ±2 | +7 | mV | P | Over ±0.1 V range, measured at end points of VCH and VCL functional range |
 
 ## NORMAL WINDOW COMPARATOR (NWC) SPECIFICATIONS
 
 VOH tests at VOL = -1.5 V, VOL tests at VOH = +6.5 V, specifications apply to both comparators, unless otherwise specified.
 
-| Table 4. Parameter              | Min   | Typ   | Max   | Unit   | Test Level   | Test Conditions/Comments                                                                                                               |
-|---------------------------------|-------|-------|-------|--------|--------------|----------------------------------------------------------------------------------------------------------------------------------------|
-| DC SPECIFICATIONS               |       |       |       |        |              |                                                                                                                                        |
-| Input Voltage Range             | -1.5  |       | +6.5  | V      | D            |                                                                                                                                        |
-| Differential Voltage Range      | ±0.1  |       | ±8.0  | V      | D            |                                                                                                                                        |
-| Comparator Input Offset Voltage | -250  |       | +250  | mV     | P            | Measured at DAC Code 0x4000 (0V), uncalibrated                                                                                         |
-| Input Offset Voltage Tempco     |       | ±100  |       | µV/°C  | C T          |                                                                                                                                        |
-| Gain                            | 1.0   |       | 1.1   | V/V    | P            | Gain derived from measurements at DAC Code 0x4000 (0 V) and DAC Code 0xC000 (5 V); based on ideal DAC transfer function (see Table 21) |
-| Gain Tempco                     |       | ±25   |       | ppm/°C | C T          |                                                                                                                                        |
-| Threshold Resolution            |       | 153   |       | µV     | D            |                                                                                                                                        |
+| Table 4. Parameter | Min | Typ | Max | Unit | Test Level | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| DC SPECIFICATIONS |  |  |  |  |  |  |
+| Input Voltage Range | -1.5 |  | +6.5 | V | D |  |
+| Differential Voltage Range | ±0.1 |  | ±8.0 | V | D |  |
+| Comparator Input Offset Voltage | -250 |  | +250 | mV | P | Measured at DAC Code 0x4000 (0V), uncalibrated |
+| Input Offset Voltage Tempco |  | ±100 |  | µV/°C | C T |  |
+| Gain | 1.0 |  | 1.1 | V/V | P | Gain derived from measurements at DAC Code 0x4000 (0 V) and DAC Code 0xC000 (5 V); based on ideal DAC transfer function (see Table 21) |
+| Gain Tempco |  | ±25 |  | ppm/°C | C T |  |
+| Threshold Resolution |  | 153 |  | µV | D |  |
 
 ## SPECIFICATIONS
 
 Table 4. (Continued)
 
-| Parameter                                                                        | Min      | Typ            | Max      | Unit       | Test Level   | Test Conditions/Comments                                                                                                                                                                                                                                                          |
-|----------------------------------------------------------------------------------|----------|----------------|----------|------------|--------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Threshold DNL                                                                    |          | ±1             |          | mV         | C T          | Measured over -1.5 V to +6.5 V functional range after two point gain/offset calibration; calibration points at 0x4000 (0 V) and 0xC000 (5 V)                                                                                                                                      |
-| Threshold INL                                                                    | -7       |                | +7       | mV         | P            | Measured over -1.5 V to +6.5 V functional range after two point gain/offset calibration; calibration points at 0x4000 (0 V) and 0xC000 (5 V)                                                                                                                                      |
-| DUTGND Voltage Accuracy                                                          | -7       | ±2             | +7       | mV         | P            | Over ±0.1 V range; measured at end points of VOH and VOL functional range                                                                                                                                                                                                         |
-| Uncertainty Band                                                                 |          | 5              |          | mV         | C B          | VDUTx = 0 V, sweep comparator threshold to determine the uncertainty band                                                                                                                                                                                                         |
-| Maximum Programmable Hysteresis Hysteresis Resolution DC PSRR                    |          | 96 5 ±5        |          | mV mV mV/V | C B D C T    | Calculated over hysteresis control Code 10 to Code 31 Measured at calibration points                                                                                                                                                                                              |
-| Digital Output Characteristics Internal Pull-Up Resistance to Compa- rator, VTTC | 46       | 50             | 54       | Ω          | P            | Pull 1 mA and 10 mA from Logic 1 leg and measure ∆V to calculate resistance; measured ∆V/9 mA; done for both comparator logic states                                                                                                                                              |
-| Comparator Termination Voltage, VTTC Common Mode Voltage                         | 0.5 VTTC | 1.2 VTTC - 0.3 | 3.3 VTTC | V V V      | D C T P      | Measured with 100 Ω differential termination Measured with no external termination                                                                                                                                                                                                |
-| Differential Voltage                                                             | 0.5 450  | 250 500        | 550      | mV mV      | C T P        | Measured with 100 Ω differential termination Measured with no external termination                                                                                                                                                                                                |
-| Rise/Fall Times, 20% to 80% AC SPECIFICATIONS                                    |          | 166            |          | ps         | C B          | Measured with 50 Ω to external termination voltage (VTTC) All ac specifications performed after dc level calibration, input transition time of ~200 ps, 20% to 80%, measured with 50 Ω to external termination voltage (VTTC); peaking set to CLC = 2, unless otherwise specified |
-| Propagation Delay, Input to Output                                               |          | 0.93           |          | ns         | C B          | VDUTx: 0 V to 1.0 V swing, driver term mode, VIT = 0.0 V, comparator threshold = 0.5 V                                                                                                                                                                                            |
-| Propagation Delay Tempco                                                         |          | 1.6            |          | ps/°C      | C B          | VDUTx: 0 V to 1.0 V swing, driver term mode, VIT = 0.0 V, comparator threshold = 0.5 V                                                                                                                                                                                            |
-| Propagation Delay Matching High Transition to Low Transition                     |          | 7              |          | ps         | C B          | VDUTx: 0 V to 1.0 V swing, driver term mode, VIT = 0.0 V, comparator threshold = 0.5 V                                                                                                                                                                                            |
-| Propagation Delay Matching High to Low Comparator                                |          | 7              |          | ps         | C B          | VDUTx: 0 V to 1.0 V swing, driver term mode, VIT = 0.0 V, comparator threshold = 0.5 V                                                                                                                                                                                            |
-| Propagation Delay Dispersion Slew Rate                                           |          | 19             |          | ps         | C B          | VDUTx: 0 V to 0.5 V swing, driver term mode, VIT = 0.0 V, comparator threshold = 0.25 V                                                                                                                                                                                           |
-| 400 ps vs. 1 ns (20% to 80%) Overdrive 250 mV vs. 1.0 V                          |          | 40             |          | ps         | C B          | For 250 mV, VDUTx: 0 V to 0.5 V swing; for 1.0 V, VDUTx: 0 V to 1.25 V swing, driver term mode, VIT = 0.0 V, comparator threshold = 0.25 V                                                                                                                                        |
-| 1 V Pulse Width 0.7 ns, 1 ns, 5 ns, 10                                           |          | +2/- 17        |          | ps         | C            | VDUTx: 0 V to 1.0 V swing at ~32.0 MHz; driver term                                                                                                                                                                                                                               |
-| ns 0.5 V Pulse Width                                                             |          | +3/- 24        |          | ps         | B            | mode, VIT = 0.0 V, comparator threshold = 0.5 V VDUTx: 0 V to 0.5 V swing at ~32.0 MHz, driver term                                                                                                                                                                               |
-| 0.6 ns, 1 ns, 5 ns, 10 ns Duty Cycle 5% to 95%                                   |          | 21             |          | ps         | C B C B      | mode, VIT = 0.0 V; comparator threshold = 0.25 V VDUTx: 0 V to 1.0 V swing at ~32.0 MHz; driver term mode, VIT = 0.0 V, comparator threshold = 0.5 V                                                                                                                              |
+| Parameter | Min | Typ | Max | Unit | Test Level | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| Threshold DNL |  | ±1 |  | mV | C T | Measured over -1.5 V to +6.5 V functional range after two point gain/offset calibration; calibration points at 0x4000 (0 V) and 0xC000 (5 V) |
+| Threshold INL | -7 |  | +7 | mV | P | Measured over -1.5 V to +6.5 V functional range after two point gain/offset calibration; calibration points at 0x4000 (0 V) and 0xC000 (5 V) |
+| DUTGND Voltage Accuracy | -7 | ±2 | +7 | mV | P | Over ±0.1 V range; measured at end points of VOH and VOL functional range |
+| Uncertainty Band |  | 5 |  | mV | C B | VDUTx = 0 V, sweep comparator threshold to determine the uncertainty band |
+| Maximum Programmable Hysteresis Hysteresis Resolution DC PSRR |  | 96 5 ±5 |  | mV mV mV/V | C B D C T | Calculated over hysteresis control Code 10 to Code 31 Measured at calibration points |
+| Digital Output Characteristics Internal Pull-Up Resistance to Compa- rator, VTTC | 46 | 50 | 54 | Ω | P | Pull 1 mA and 10 mA from Logic 1 leg and measure ∆V to calculate resistance; measured ∆V/9 mA; done for both comparator logic states |
+| Comparator Termination Voltage, VTTC Common Mode Voltage | 0.5 VTTC | 1.2 VTTC - 0.3 | 3.3 VTTC | V V V | D C T P | Measured with 100 Ω differential termination Measured with no external termination |
+| Differential Voltage | 0.5 450 | 250 500 | 550 | mV mV | C T P | Measured with 100 Ω differential termination Measured with no external termination |
+| Rise/Fall Times, 20% to 80% AC SPECIFICATIONS |  | 166 |  | ps | C B | Measured with 50 Ω to external termination voltage (VTTC) All ac specifications performed after dc level calibration, input transition time of ~200 ps, 20% to 80%, measured with 50 Ω to external termination voltage (VTTC); peaking set to CLC = 2, unless otherwise specified |
+| Propagation Delay, Input to Output |  | 0.93 |  | ns | C B | VDUTx: 0 V to 1.0 V swing, driver term mode, VIT = 0.0 V, comparator threshold = 0.5 V |
+| Propagation Delay Tempco |  | 1.6 |  | ps/°C | C B | VDUTx: 0 V to 1.0 V swing, driver term mode, VIT = 0.0 V, comparator threshold = 0.5 V |
+| Propagation Delay Matching High Transition to Low Transition |  | 7 |  | ps | C B | VDUTx: 0 V to 1.0 V swing, driver term mode, VIT = 0.0 V, comparator threshold = 0.5 V |
+| Propagation Delay Matching High to Low Comparator |  | 7 |  | ps | C B | VDUTx: 0 V to 1.0 V swing, driver term mode, VIT = 0.0 V, comparator threshold = 0.5 V |
+| Propagation Delay Dispersion Slew Rate |  | 19 |  | ps | C B | VDUTx: 0 V to 0.5 V swing, driver term mode, VIT = 0.0 V, comparator threshold = 0.25 V |
+| 400 ps vs. 1 ns (20% to 80%) Overdrive 250 mV vs. 1.0 V |  | 40 |  | ps | C B | For 250 mV, VDUTx: 0 V to 0.5 V swing; for 1.0 V, VDUTx: 0 V to 1.25 V swing, driver term mode, VIT = 0.0 V, comparator threshold = 0.25 V |
+| 1 V Pulse Width 0.7 ns, 1 ns, 5 ns, 10 |  | +2/- 17 |  | ps | C | VDUTx: 0 V to 1.0 V swing at ~32.0 MHz; driver term |
+| ns 0.5 V Pulse Width |  | +3/- 24 |  | ps | B | mode, VIT = 0.0 V, comparator threshold = 0.5 V VDUTx: 0 V to 0.5 V swing at ~32.0 MHz, driver term |
+| 0.6 ns, 1 ns, 5 ns, 10 ns Duty Cycle 5% to 95% |  | 21 |  | ps | C B C B | mode, VIT = 0.0 V; comparator threshold = 0.25 V VDUTx: 0 V to 1.0 V swing at ~32.0 MHz; driver term mode, VIT = 0.0 V, comparator threshold = 0.5 V |
 
 ## SPECIFICATIONS
 
 Table 4. (Continued)
 
-| Parameter                              | Min   | Typ   | Unit     | Test Level   | Test Conditions/Comments                                                                                                             |
-|----------------------------------------|-------|-------|----------|--------------|--------------------------------------------------------------------------------------------------------------------------------------|
-| Minimum Detectable Pulse Width         |       | 0.5   | ns       | C B          | VDUTx: 0 V to 1.0 V swing at 32.0 MHz, driver term mode, VIT = 0.0 V; greater than 50% output differential amplitude                 |
-| Input Equivalent Bandwidth, Terminated |       | 1520  | MHz      | C B          | VDUTx: 0 V to 1.0 V swing; driver term mode, VIT = 0.0 V, CLC = 2; as measured by shmoo plot; f EQUIV = 0.22/√ (t MEAS 2 - t DUT 2 ) |
-| ERT High-Z Mode, 3 V, 20% to 80%       |       | 721   | ps       | C B          | VDUTx: 0 V to 3.0 V swing, driver high-Z as measured by shmoo plot; f EQUIV = 0.22/√(t MEAS 2 - t DUT 2 )                            |
-| Comparator Pre-Emphasis (CLC)          |       |       |          |              |                                                                                                                                      |
-| CLC Amplitude Range                    |       | 16    | %        | C B          | VDUTx: 0 V to 1.0 V swing, driver term mode, VIT = 0.0 V, comparator pre-emphasis set to maximum                                     |
-| CLC Resolution                         |       | 2.3   | %per bit | C B          | 3-bit amplitude control                                                                                                              |
-| Pre-Emphasis Time Constant             |       | 4.3   | ns       | C B          | VDUTx: 0 V to 1.0 V swing, driver term mode, VIT = 0.0 V, comparator pre-emphasis set to maximum                                     |
+| Parameter | Min | Typ | Unit | Test Level | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| Minimum Detectable Pulse Width |  | 0.5 | ns | C B | VDUTx: 0 V to 1.0 V swing at 32.0 MHz, driver term mode, VIT = 0.0 V; greater than 50% output differential amplitude |
+| Input Equivalent Bandwidth, Terminated |  | 1520 | MHz | C B | VDUTx: 0 V to 1.0 V swing; driver term mode, VIT = 0.0 V, CLC = 2; as measured by shmoo plot; f EQUIV = 0.22/√ (t MEAS 2 - t DUT 2 ) |
+| ERT High-Z Mode, 3 V, 20% to 80% |  | 721 | ps | C B | VDUTx: 0 V to 3.0 V swing, driver high-Z as measured by shmoo plot; f EQUIV = 0.22/√(t MEAS 2 - t DUT 2 ) |
+| Comparator Pre-Emphasis (CLC) |  |  |  |  |  |
+| CLC Amplitude Range |  | 16 | % | C B | VDUTx: 0 V to 1.0 V swing, driver term mode, VIT = 0.0 V, comparator pre-emphasis set to maximum |
+| CLC Resolution |  | 2.3 | %per bit | C B | 3-bit amplitude control |
+| Pre-Emphasis Time Constant |  | 4.3 | ns | C B | VDUTx: 0 V to 1.0 V swing, driver term mode, VIT = 0.0 V, comparator pre-emphasis set to maximum |
 
 ## DIFFERENTIAL MODE COMPARATOR (DMC) SPECIFICATIONS
 
@@ -373,48 +373,48 @@ VOH tests at VOL = -1.1 V, VOL tests at VOH = +1.1 V, unless otherwise specified
 
 ## Table 5.
 
-| Parameter                       | Min   | Typ   | Max   | Unit   | Test Level   | Test Conditions/Comments                                                                                                                                                                                                           |
-|---------------------------------|-------|-------|-------|--------|--------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| DC SPECIFICATIONS               |       |       |       |        |              |                                                                                                                                                                                                                                    |
-| Input Voltage Range             | -1.5  |       | +6.5  | V      | D            |                                                                                                                                                                                                                                    |
-| Functional Differential Range   | ±0.05 |       | ±1.1  | V      | D            |                                                                                                                                                                                                                                    |
-| Maximum Differential Input      |       |       | ±8    | V      | D            |                                                                                                                                                                                                                                    |
-| Input Offset Voltage            | -250  |       | +250  | mV     | P            | Offset extrapolated from measurements at DAC Code 0x2666 (-1 V) and DAC Code 0x599A (+1 V), with V CM = 0 V                                                                                                                        |
-| Offset Voltage Tempco           |       | ±150  |       | µV/°C  | C T          |                                                                                                                                                                                                                                    |
-| Gain                            | 1.0   |       | 1.1   | V/V    | P            | Gain derived from measurements at DAC Code 0x2666 (-1 V) and DAC Code 0x599A (+1 V), based on ideal DAC transfer function (see Table 21)                                                                                           |
-| Gain Tempco                     |       | ±25   |       | ppm/°C | C T          |                                                                                                                                                                                                                                    |
-| VOH, VOL Resolution             |       | 153   |       | µV     | D            |                                                                                                                                                                                                                                    |
-| VOH, VOL DNL                    |       | ±1    |       | mV     | C T          | After two point gain/offset calibration, V CM = 0.0 V, calibration points at 0x2666 (-1 V) and 0x599A (+1 V)                                                                                                                       |
-| VOH, VOL INL                    | -7    |       | +7    | mV     | P            | After two point gain/offset calibration, measured over VOH/VOL range of -1.1 V to +1.1 V, V CM = 0.0 V; calibration points at 0x2666 (-1 V) and 0x599A (+1 V)                                                                      |
-| Uncertainty Band                |       | 7     |       | mV     | C B          | VDUTx = 0 V; sweep comparator threshold to determine the uncertainty band                                                                                                                                                          |
-| Maximum Programmable Hysteresis |       | 117   |       | mV     | C B          |                                                                                                                                                                                                                                    |
-| Hysteresis Resolution           |       | 5.6   |       | mV     | D            | Calculated over hysteresis control Code 10 to Code 31                                                                                                                                                                              |
-| CMRR                            | -1    |       | +1    | mV/V   | P            | Offset measured at V CM = -1.5 V and +6.5 V with V DM = 0.0 V, offset error change                                                                                                                                                 |
-| DC PSRR                         |       | ±5    |       | mV/V   | C T          | Measured at calibration points                                                                                                                                                                                                     |
-| AC SPECIFICATIONS               |       |       |       |        |              | All ac specifications performed after dc level calibration, unless noted; input transition time ~200 ps, 20% to 80%, measured with 50 Ω to external termination voltage (VTTC), peaking set to CLC = 2, unless otherwise specified |
+| Parameter | Min | Typ | Max | Unit | Test Level | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| DC SPECIFICATIONS |  |  |  |  |  |  |
+| Input Voltage Range | -1.5 |  | +6.5 | V | D |  |
+| Functional Differential Range | ±0.05 |  | ±1.1 | V | D |  |
+| Maximum Differential Input |  |  | ±8 | V | D |  |
+| Input Offset Voltage | -250 |  | +250 | mV | P | Offset extrapolated from measurements at DAC Code 0x2666 (-1 V) and DAC Code 0x599A (+1 V), with V CM = 0 V |
+| Offset Voltage Tempco |  | ±150 |  | µV/°C | C T |  |
+| Gain | 1.0 |  | 1.1 | V/V | P | Gain derived from measurements at DAC Code 0x2666 (-1 V) and DAC Code 0x599A (+1 V), based on ideal DAC transfer function (see Table 21) |
+| Gain Tempco |  | ±25 |  | ppm/°C | C T |  |
+| VOH, VOL Resolution |  | 153 |  | µV | D |  |
+| VOH, VOL DNL |  | ±1 |  | mV | C T | After two point gain/offset calibration, V CM = 0.0 V, calibration points at 0x2666 (-1 V) and 0x599A (+1 V) |
+| VOH, VOL INL | -7 |  | +7 | mV | P | After two point gain/offset calibration, measured over VOH/VOL range of -1.1 V to +1.1 V, V CM = 0.0 V; calibration points at 0x2666 (-1 V) and 0x599A (+1 V) |
+| Uncertainty Band |  | 7 |  | mV | C B | VDUTx = 0 V; sweep comparator threshold to determine the uncertainty band |
+| Maximum Programmable Hysteresis |  | 117 |  | mV | C B |  |
+| Hysteresis Resolution |  | 5.6 |  | mV | D | Calculated over hysteresis control Code 10 to Code 31 |
+| CMRR | -1 |  | +1 | mV/V | P | Offset measured at V CM = -1.5 V and +6.5 V with V DM = 0.0 V, offset error change |
+| DC PSRR |  | ±5 |  | mV/V | C T | Measured at calibration points |
+| AC SPECIFICATIONS |  |  |  |  |  | All ac specifications performed after dc level calibration, unless noted; input transition time ~200 ps, 20% to 80%, measured with 50 Ω to external termination voltage (VTTC), peaking set to CLC = 2, unless otherwise specified |
 
 ## SPECIFICATIONS
 
 Table 5. (Continued)
 
-| Parameter                                                       | Min   | Typ    | Max   | Unit     | Test Level   | Test Conditions/Comments                                                                                                                                                                                                 |
-|-----------------------------------------------------------------|-------|--------|-------|----------|--------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Propagation Delay, Input to Output                              |       | 0.83   |       | ns       | C B          | VDUT0 = 0 V, VDUT1: -0.5 V to +0.5 V swing, driver term mode, VIT = 0.0 V, comparator threshold = 0.0 V, repeat for other channel                                                                                        |
-| Propagation Delay Tempco                                        |       | 2.6    |       | ps/°C    | C B          | VDUT0 = 0 V, VDUT1: -0.5 V to +0.5 V swing, driver term mode, VIT = 0.0 V, comparator threshold = 0.0 V, repeat for other channel                                                                                        |
-| Propagation Delay Matching, High Tran- sition to Low Transition |       | 15     |       | ps       | C B          | VDUT0 = 0 V, VDUT1: -0.5 V to +0.5 V swing, driver term mode, VIT = 0.0 V, comparator threshold = 0.0 V, repeat for other channel                                                                                        |
-| Propagation Delay Matching, High to Low Comparator              |       | 17     |       | ps       | C B          | VDUT0 = 0 V, VDUT1: -0.5 V to +0.5 V swing, driver term mode, VIT = 0.0 V, comparator threshold = 0.0 V, repeat for other channel                                                                                        |
-| Propagation Delay Change (Dispersion) With Respect To           |       |        |       |          |              |                                                                                                                                                                                                                          |
-| Slew Rate: 400 ps and 1 ns (20% to 80%)                         |       | 31     |       | ps       | C B          | VDUT0 = 0.0 V; VDUT1: -0.5 V to +0.5 V swing; driver term mode, VIT = 0.0 V; comparator threshold = 0.0 V, repeat for other channel                                                                                      |
-| Overdrive: 250 mV and 750 mV                                    |       | 32     |       | ps       | C B          | VDUT0 = 0.0 V; for 250 mV: VDUT1: 0 V to 0.5 V swing; for 750 mV: VDUT1: 0 V to 1.0 V swing; driver term mode, VIT = 0.0 V; comparator threshold = -0.25 V; repeat for other channel with comparator threshold = +0.25 V |
-| 1 V Pulse Width: 0.7 ns, 1 ns, 5 ns, 10 ns                      |       | +1/-21 |       | ps       | C B          | VDUT0 = 0.0 V; VDUT1: -0.5 V to +0.5 V swing at 32 MHz; driver term mode, VIT = 0.0 V; comparator threshold = 0.0 V; repeat for other channel                                                                            |
-| 0.5 V Pulse Width: 0.6 ns, 1 ns, 5 ns, 10 ns                    |       | +1/-31 |       | ps       | C B          | VDUT0 = 0.0 V; VDUT1: -0.25 V to +0.25 V swing at 32 MHz; driver term mode, VIT = 0.0 V; comparator threshold = 0.0 V; repeat for other channel                                                                          |
-| Duty Cycle: 5% to 95%                                           |       | 18     |       | ps       | C B          | VDUT0 = 0.0 V; VDUT1: -0.5 V to +0.5 V swing at 32 MHz; driver term mode, VIT = 0.0 V; comparator threshold = 0.0 V; repeat for other channel                                                                            |
-| Minimum Detectable Pulse Width                                  |       | 0.5    |       | ns       | C B          | VDUT0 = 0.0 V; VDUT1: -0.5 V to +0.5 V swing at 32 MHz; driver term mode, VIT = 0.0 V; comparator threshold = 0.0 V; greater than 50% output differential amplitude; repeat for other channel                            |
-| Input Equivalent Bandwidth, Terminated                          |       | 1038   |       | MHz      | C B          | VDUT0 = 0.0 V; VDUT1: -0.5 V to +0.5 V swing; driver term mode, VIT = 0.0 V; comparator threshold = 0.0 V, CLC = 2 as measured by shmoo; repeat for other channel                                                        |
-| Comparator Pre-Emphasis (CLC)                                   |       |        |       |          |              |                                                                                                                                                                                                                          |
-| CLC Amplitude Range                                             |       | 11     |       | %        | C B          | VDUT0 = 0.0 V; VDUT1: -0.8 V to +0.8 V swing, driver term mode, VIT = 0.0 V; comparator threshold = 0.0 V; comparator CLC set to maximum; repeat for other channel                                                       |
-| CLC Resolution                                                  |       | 1.6    |       | %per bit | C B          | 3-bit amplitude control                                                                                                                                                                                                  |
-| Pre-Emphasis Time Constant                                      |       | 4.8    |       | ns       | C B          | VDUT0 = 0.0 V; VDUT1: -0.8 V to +0.8 V swing, driver term mode, VIT = 0.0 V; comparator threshold = 0.0 V; comparator CLC set to maximum; repeat for other channel                                                       |
+| Parameter | Min | Typ | Max | Unit | Test Level | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| Propagation Delay, Input to Output |  | 0.83 |  | ns | C B | VDUT0 = 0 V, VDUT1: -0.5 V to +0.5 V swing, driver term mode, VIT = 0.0 V, comparator threshold = 0.0 V, repeat for other channel |
+| Propagation Delay Tempco |  | 2.6 |  | ps/°C | C B | VDUT0 = 0 V, VDUT1: -0.5 V to +0.5 V swing, driver term mode, VIT = 0.0 V, comparator threshold = 0.0 V, repeat for other channel |
+| Propagation Delay Matching, High Tran- sition to Low Transition |  | 15 |  | ps | C B | VDUT0 = 0 V, VDUT1: -0.5 V to +0.5 V swing, driver term mode, VIT = 0.0 V, comparator threshold = 0.0 V, repeat for other channel |
+| Propagation Delay Matching, High to Low Comparator |  | 17 |  | ps | C B | VDUT0 = 0 V, VDUT1: -0.5 V to +0.5 V swing, driver term mode, VIT = 0.0 V, comparator threshold = 0.0 V, repeat for other channel |
+| Propagation Delay Change (Dispersion) With Respect To |  |  |  |  |  |  |
+| Slew Rate: 400 ps and 1 ns (20% to 80%) |  | 31 |  | ps | C B | VDUT0 = 0.0 V; VDUT1: -0.5 V to +0.5 V swing; driver term mode, VIT = 0.0 V; comparator threshold = 0.0 V, repeat for other channel |
+| Overdrive: 250 mV and 750 mV |  | 32 |  | ps | C B | VDUT0 = 0.0 V; for 250 mV: VDUT1: 0 V to 0.5 V swing; for 750 mV: VDUT1: 0 V to 1.0 V swing; driver term mode, VIT = 0.0 V; comparator threshold = -0.25 V; repeat for other channel with comparator threshold = +0.25 V |
+| 1 V Pulse Width: 0.7 ns, 1 ns, 5 ns, 10 ns |  | +1/-21 |  | ps | C B | VDUT0 = 0.0 V; VDUT1: -0.5 V to +0.5 V swing at 32 MHz; driver term mode, VIT = 0.0 V; comparator threshold = 0.0 V; repeat for other channel |
+| 0.5 V Pulse Width: 0.6 ns, 1 ns, 5 ns, 10 ns |  | +1/-31 |  | ps | C B | VDUT0 = 0.0 V; VDUT1: -0.25 V to +0.25 V swing at 32 MHz; driver term mode, VIT = 0.0 V; comparator threshold = 0.0 V; repeat for other channel |
+| Duty Cycle: 5% to 95% |  | 18 |  | ps | C B | VDUT0 = 0.0 V; VDUT1: -0.5 V to +0.5 V swing at 32 MHz; driver term mode, VIT = 0.0 V; comparator threshold = 0.0 V; repeat for other channel |
+| Minimum Detectable Pulse Width |  | 0.5 |  | ns | C B | VDUT0 = 0.0 V; VDUT1: -0.5 V to +0.5 V swing at 32 MHz; driver term mode, VIT = 0.0 V; comparator threshold = 0.0 V; greater than 50% output differential amplitude; repeat for other channel |
+| Input Equivalent Bandwidth, Terminated |  | 1038 |  | MHz | C B | VDUT0 = 0.0 V; VDUT1: -0.5 V to +0.5 V swing; driver term mode, VIT = 0.0 V; comparator threshold = 0.0 V, CLC = 2 as measured by shmoo; repeat for other channel |
+| Comparator Pre-Emphasis (CLC) |  |  |  |  |  |  |
+| CLC Amplitude Range |  | 11 |  | % | C B | VDUT0 = 0.0 V; VDUT1: -0.8 V to +0.8 V swing, driver term mode, VIT = 0.0 V; comparator threshold = 0.0 V; comparator CLC set to maximum; repeat for other channel |
+| CLC Resolution |  | 1.6 |  | %per bit | C B | 3-bit amplitude control |
+| Pre-Emphasis Time Constant |  | 4.8 |  | ns | C B | VDUT0 = 0.0 V; VDUT1: -0.8 V to +0.8 V swing, driver term mode, VIT = 0.0 V; comparator threshold = 0.0 V; comparator CLC set to maximum; repeat for other channel |
 
 ## SPECIFICATIONS
 
@@ -422,52 +422,52 @@ Table 5. (Continued)
 
 Table 6.
 
-| Parameter                                     | Min   | Typ     | Max   | Unit      | Test Level   | Test Conditions/Comments                                                                                                                                                                           |
-|-----------------------------------------------|-------|---------|-------|-----------|--------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| DC SPECIFICATIONS Input Characteristics       |       |         |       |           |              | Load active on, RCVx active, unless otherwise noted                                                                                                                                                |
-| VCOM Voltage Range                            | -1.5  |         | +6.5  | V         | D            | &#124; IOL and IOH &#124; ≤ 1 mA                                                                                                                                                                   |
-|                                               | -1.0  |         | +5.5  | V         | D            | &#124; IOL and IOH &#124; ≤ 25 mA                                                                                                                                                                  |
-| VCOM Offset                                   | -200  |         | +200  | mV        | P            | Measured at DAC Code 0x4000, uncalibrated                                                                                                                                                          |
-| VCOM Offset Tempco VCOM Gain                  | 1.0   | ±25     | 1.1   | µV/°C V/V | C T P        | Gain derived from measurements at DAC Code 0x4000 (0 V) and DAC Code 0xC000 (+5 V), based on ideal DAC transfer function (see Table 21)                                                            |
-| VCOM Gain Tempco                              |       | ±25 153 |       | ppm/°C µV | C T          |                                                                                                                                                                                                    |
-| VCOM Resolution                               |       |         |       |           | D            |                                                                                                                                                                                                    |
-| VCOM DNL                                      |       | ±1      |       | mV        | C T          | IOH = IOL = 12.5 mA; after two point gain/offset calibration; measured over VCOM range of -1.5 V to +6.5 V; calibration points at 0x4000 (0 V) and 0xC000 (+5 V)                                   |
-| VCOM INL                                      | -7    |         | +7    | mV        | P            | IOH = IOL = 12.5 mA; after two point gain/offset calibration; measured at end points of VCOM functional range                                                                                      |
-| DUTGND Voltage Accuracy                       | -7    | ±2      | +7    | mV        | P            | Over ±0.1 V range                                                                                                                                                                                  |
-| Output Characteristics Maximum Source Current | 25    |         |       | mA        | D            | -1.5 V to +5.5 V DUT range                                                                                                                                                                         |
-| IOL Offset                                    | -600  |         | +600  | µA        | P            | IOH = -2.5 mA, VCOM = 1.5 V, VDUTx = 0.0 V; offset extrapolated from measurements at DAC Code 0x451F (1 mA) and DAC Code 0xA666 (20 mA)                                                            |
-| IOL Offset Tempco                             |       | ±1      |       | µA/°C     | C T          |                                                                                                                                                                                                    |
-| IOL Gain Error                                | 0     |         | 25    | %         | P            | IOH = -2.5 mA, VCOM = 1.5 V, VDUTx = 0.0 V; gain derived from measurements at DAC Code 0x451F (1 mA) and DAC Code 0xA666 (20 mA); based on ideal DAC transfer function (see Table 21 and Table 22) |
-| IOL Gain Tempco                               |       | ±25     |       | ppm/°C    | C T          |                                                                                                                                                                                                    |
-| IOL Resolution IOL DNL                        |       | 763 ±4  |       | nA µA     | D C T        | IOH = -2.5 mA, VCOM = 1.5 V, VDUTx = 0.0 V; after two point gain/ offset calibration; measured over IOL range, 0 mA to 25 mA; calibrated                                                           |
-| IOL INL                                       | -100  | ±20     | +100  | µA        | P            | at Code 0x451F (1 mA) and Code 0xA666 (20 mA) IOH = -2.5 mA, VCOM = 1.5 V, VDUTx = 0.0 V; after two point gain/offset calibration                                                                  |
-| IOL 90% Commutation Voltage                   |       | 0.25    | 0.4   | V         | P            | IOH = IOL = 25 mA, VCOM = 2.0 V; measure IOL reference at VDUTx = -1.0 V; measure IOL current at VDUTx = 1.6 V; check >90% of                                                                      |
-|                                               |       |         |       |           |              | reference current IOH = IOL = 1 mA, VCOM = 2.0 V; measure IOL reference at VDUTx                                                                                                                   |
-| IOL 90% Commutation Voltage                   |       | 0.1     |       | V         | C T          | = -1.0 V; measure IOL current at VDUTx = 1.9 V; check >90% of reference current                                                                                                                    |
-| Maximum Sink Current                          | 25    |         |       | mA        | D            | -1.0 V to +6.5 V output range                                                                                                                                                                      |
-| IOH Offset                                    | -600  |         | +600  | µA        | P            | IOL = -2.5 mA, VCOM = 1.5 V, VDUTx = 3.0 V; offset extrapolated from measurements at DAC Code 0x451F (1 mA) and DAC Code 0xA666 (20 mA)                                                            |
-| IOH Offset Tempco                             |       | ±1      |       | µA/°C     | C T          |                                                                                                                                                                                                    |
+| Parameter | Min | Typ | Max | Unit | Test Level | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| DC SPECIFICATIONS Input Characteristics |  |  |  |  |  | Load active on, RCVx active, unless otherwise noted |
+| VCOM Voltage Range | -1.5 |  | +6.5 | V | D | &#124; IOL and IOH &#124; ≤ 1 mA |
+|  | -1.0 |  | +5.5 | V | D | &#124; IOL and IOH &#124; ≤ 25 mA |
+| VCOM Offset | -200 |  | +200 | mV | P | Measured at DAC Code 0x4000, uncalibrated |
+| VCOM Offset Tempco VCOM Gain | 1.0 | ±25 | 1.1 | µV/°C V/V | C T P | Gain derived from measurements at DAC Code 0x4000 (0 V) and DAC Code 0xC000 (+5 V), based on ideal DAC transfer function (see Table 21) |
+| VCOM Gain Tempco |  | ±25 153 |  | ppm/°C µV | C T |  |
+| VCOM Resolution |  |  |  |  | D |  |
+| VCOM DNL |  | ±1 |  | mV | C T | IOH = IOL = 12.5 mA; after two point gain/offset calibration; measured over VCOM range of -1.5 V to +6.5 V; calibration points at 0x4000 (0 V) and 0xC000 (+5 V) |
+| VCOM INL | -7 |  | +7 | mV | P | IOH = IOL = 12.5 mA; after two point gain/offset calibration; measured at end points of VCOM functional range |
+| DUTGND Voltage Accuracy | -7 | ±2 | +7 | mV | P | Over ±0.1 V range |
+| Output Characteristics Maximum Source Current | 25 |  |  | mA | D | -1.5 V to +5.5 V DUT range |
+| IOL Offset | -600 |  | +600 | µA | P | IOH = -2.5 mA, VCOM = 1.5 V, VDUTx = 0.0 V; offset extrapolated from measurements at DAC Code 0x451F (1 mA) and DAC Code 0xA666 (20 mA) |
+| IOL Offset Tempco |  | ±1 |  | µA/°C | C T |  |
+| IOL Gain Error | 0 |  | 25 | % | P | IOH = -2.5 mA, VCOM = 1.5 V, VDUTx = 0.0 V; gain derived from measurements at DAC Code 0x451F (1 mA) and DAC Code 0xA666 (20 mA); based on ideal DAC transfer function (see Table 21 and Table 22) |
+| IOL Gain Tempco |  | ±25 |  | ppm/°C | C T |  |
+| IOL Resolution IOL DNL |  | 763 ±4 |  | nA µA | D C T | IOH = -2.5 mA, VCOM = 1.5 V, VDUTx = 0.0 V; after two point gain/ offset calibration; measured over IOL range, 0 mA to 25 mA; calibrated |
+| IOL INL | -100 | ±20 | +100 | µA | P | at Code 0x451F (1 mA) and Code 0xA666 (20 mA) IOH = -2.5 mA, VCOM = 1.5 V, VDUTx = 0.0 V; after two point gain/offset calibration |
+| IOL 90% Commutation Voltage |  | 0.25 | 0.4 | V | P | IOH = IOL = 25 mA, VCOM = 2.0 V; measure IOL reference at VDUTx = -1.0 V; measure IOL current at VDUTx = 1.6 V; check >90% of |
+|  |  |  |  |  |  | reference current IOH = IOL = 1 mA, VCOM = 2.0 V; measure IOL reference at VDUTx |
+| IOL 90% Commutation Voltage |  | 0.1 |  | V | C T | = -1.0 V; measure IOL current at VDUTx = 1.9 V; check >90% of reference current |
+| Maximum Sink Current | 25 |  |  | mA | D | -1.0 V to +6.5 V output range |
+| IOH Offset | -600 |  | +600 | µA | P | IOL = -2.5 mA, VCOM = 1.5 V, VDUTx = 3.0 V; offset extrapolated from measurements at DAC Code 0x451F (1 mA) and DAC Code 0xA666 (20 mA) |
+| IOH Offset Tempco |  | ±1 |  | µA/°C | C T |  |
 
 ## SPECIFICATIONS
 
 Table 6. (Continued)
 
-| Parameter                                                      | Typ   | Max   | Unit     | Test Level   | Test Conditions/Comments                                                                                                                                                                                                         |
-|----------------------------------------------------------------|-------|-------|----------|--------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| IOH Gain Error                                                 |       | 25    | %        | P            | IOL = -2.5 mA, VCOM = 1.5 V, VDUTx = 3.0 V; gain derived from measurements at DAC Code 0x451F (1 mA) and DAC Code 0xA666 (20 mA); based on ideal DAC transfer function (see Table 21 and Table 22)                               |
-| IOH Gain Tempco                                                | ±25   |       | ppm/°C   | C T          |                                                                                                                                                                                                                                  |
-| IOH Resolution                                                 | 763   |       | nA       | D            |                                                                                                                                                                                                                                  |
-| IOH DNL                                                        | ±4    |       | µA       | C T          | IOL = -2.5 mA, VCOM = 1.5 V, VDUTx = 3.0 V; after two point gain/ offset calibration; measured over IOH range, 0 mA to 25 mA; calibrated at Code 0x451F (1 mA) and Code 0xA666 (20 mA)                                           |
-| IOH INL                                                        | ±25   | +100  | µA       | P            | IOL = -2.5 mA, VCOM = 1.5 V, VDUTx = 3.0 V; after two point gain/offset calibration                                                                                                                                              |
-| IOH 90% Commutation Voltage                                    | 0.25  | 0.4   | V        | P            | IOH = IOL = 25 mA, VCOM = 2.0 V; measure IOH reference at VDUTx = 5.0 V; measure IOH current at VDUTx = 2.4 V; ensure >90% of reference current                                                                                  |
-|                                                                | 0.1   |       | V        | C T          | IOH = IOL = 1 mA, VCOM = 2.0 V; measure IOH reference at VDUTx = 5.0 V; measure IOH current at VDUTx = 2.1 V; ensure >90% of reference current                                                                                   |
-| AC SPECIFICATIONS                                              |       |       |          |              | All ac specifications performed after dc level calibration unless noted; load active on                                                                                                                                          |
-| Dynamic Performance                                            |       |       |          |              |                                                                                                                                                                                                                                  |
-| Propagation Delay, Load Active On to Load Active Off; 50%, 90% | 3.1   |       | ns       | C B          | Toggle RCVx; DUTx terminated 50 Ω to GND; IOL = IOH = 20 mA, VIH = VIL = 0 V; VCOM = +1.5 V for IOL and -1.5 V for IOH; measured from 50% point of RCVx - RCVx to 90% point of final output; repeat for drive low and drive high |
-| Propagation Delay, Load Active Off to Load Active On; 50%, 90% | 4.1   |       | ns       | C B          | Toggle RCVx; DUTx terminated 50 Ω to GND; IOL = IOH = 20 mA, VIH = VIL = 0 V; VCOM = +1.5 V for IOL and -1.5 V for IOH; measured from 50% point of RCVx - RCVx to 90% point of final output; repeat for drive low and drive high |
-| Propagation Delay Matching                                     | 1.0   |       | ns       | C B          | Toggle RCVx; DUTx terminated 50 Ω to GND; IOL = IOH = 20 mA, VIH = VIL = 0 V; VCOM = +1.5 V for IOL and -1.5 V for IOH; active on vs. active off; repeat for drive low and drive high                                            |
-| Load Spike                                                     | 106   |       | mV pk-pk | C B          | Toggle RCVx; DUTx terminated 50 Ω to GND; IOL = IOH = 0 mA, VIH = VIL = 0 V; VCOM = +1.5 V for IOL and -1.5 V for IOH; repeat for drive low and drive high                                                                       |
-| Settling Time to 90%                                           | 1.6   |       | ns       | C B          | Toggle RCVx; DUTx terminated 50 Ω to GND; IOL = IOH = 20 mA, VIH = VIL = 0 V; VCOM = +1.5 V for IOL and -1.5 V for IOH; measured at 90% of final value                                                                           |
+| Parameter | Typ | Max | Unit | Test Level | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| IOH Gain Error |  | 25 | % | P | IOL = -2.5 mA, VCOM = 1.5 V, VDUTx = 3.0 V; gain derived from measurements at DAC Code 0x451F (1 mA) and DAC Code 0xA666 (20 mA); based on ideal DAC transfer function (see Table 21 and Table 22) |
+| IOH Gain Tempco | ±25 |  | ppm/°C | C T |  |
+| IOH Resolution | 763 |  | nA | D |  |
+| IOH DNL | ±4 |  | µA | C T | IOL = -2.5 mA, VCOM = 1.5 V, VDUTx = 3.0 V; after two point gain/ offset calibration; measured over IOH range, 0 mA to 25 mA; calibrated at Code 0x451F (1 mA) and Code 0xA666 (20 mA) |
+| IOH INL | ±25 | +100 | µA | P | IOL = -2.5 mA, VCOM = 1.5 V, VDUTx = 3.0 V; after two point gain/offset calibration |
+| IOH 90% Commutation Voltage | 0.25 | 0.4 | V | P | IOH = IOL = 25 mA, VCOM = 2.0 V; measure IOH reference at VDUTx = 5.0 V; measure IOH current at VDUTx = 2.4 V; ensure >90% of reference current |
+|  | 0.1 |  | V | C T | IOH = IOL = 1 mA, VCOM = 2.0 V; measure IOH reference at VDUTx = 5.0 V; measure IOH current at VDUTx = 2.1 V; ensure >90% of reference current |
+| AC SPECIFICATIONS |  |  |  |  | All ac specifications performed after dc level calibration unless noted; load active on |
+| Dynamic Performance |  |  |  |  |  |
+| Propagation Delay, Load Active On to Load Active Off; 50%, 90% | 3.1 |  | ns | C B | Toggle RCVx; DUTx terminated 50 Ω to GND; IOL = IOH = 20 mA, VIH = VIL = 0 V; VCOM = +1.5 V for IOL and -1.5 V for IOH; measured from 50% point of RCVx - RCVx to 90% point of final output; repeat for drive low and drive high |
+| Propagation Delay, Load Active Off to Load Active On; 50%, 90% | 4.1 |  | ns | C B | Toggle RCVx; DUTx terminated 50 Ω to GND; IOL = IOH = 20 mA, VIH = VIL = 0 V; VCOM = +1.5 V for IOL and -1.5 V for IOH; measured from 50% point of RCVx - RCVx to 90% point of final output; repeat for drive low and drive high |
+| Propagation Delay Matching | 1.0 |  | ns | C B | Toggle RCVx; DUTx terminated 50 Ω to GND; IOL = IOH = 20 mA, VIH = VIL = 0 V; VCOM = +1.5 V for IOL and -1.5 V for IOH; active on vs. active off; repeat for drive low and drive high |
+| Load Spike | 106 |  | mV pk-pk | C B | Toggle RCVx; DUTx terminated 50 Ω to GND; IOL = IOH = 0 mA, VIH = VIL = 0 V; VCOM = +1.5 V for IOL and -1.5 V for IOH; repeat for drive low and drive high |
+| Settling Time to 90% | 1.6 |  | ns | C B | Toggle RCVx; DUTx terminated 50 Ω to GND; IOL = IOH = 20 mA, VIH = VIL = 0 V; VCOM = +1.5 V for IOL and -1.5 V for IOH; measured at 90% of final value |
 
 ## PPMU SPECIFICATIONS
 
@@ -475,206 +475,206 @@ PPMU enabled in FV, DCL disabled.
 
 Table 7.
 
-| Parameter       | Min   | Typ   | Max   | Unit   | Test Level   | Test Conditions/Comments   |
-|-----------------|-------|-------|-------|--------|--------------|----------------------------|
-| FORCE VOLTAGE   |       |       |       |        |              |                            |
-| Current Range A | -40   |       | +40   | mA     | D            |                            |
-| Current Range B | -1    |       | +1    | mA     | D            |                            |
-| Current Range C | -100  |       | +100  | µA     | D            |                            |
-| Current Range D | -10   |       | +10   | µA     | D            |                            |
-| Current Range E | -2    |       | +2    | µA     | D            |                            |
+| Parameter | Min | Typ | Max | Unit | Test Level | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| FORCE VOLTAGE |  |  |  |  |  |  |
+| Current Range A | -40 |  | +40 | mA | D |  |
+| Current Range B | -1 |  | +1 | mA | D |  |
+| Current Range C | -100 |  | +100 | µA | D |  |
+| Current Range D | -10 |  | +10 | µA | D |  |
+| Current Range E | -2 |  | +2 | µA | D |  |
 
 ## SPECIFICATIONS
 
 Table 7. (Continued)
 
-| Parameter                                 | Min       | Typ   | Max      | Unit   | Test Level   | Test Conditions/Comments                                                                                                                                                    |
-|-------------------------------------------|-----------|-------|----------|--------|--------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Voltage Range at Output                   |           |       |          |        |              |                                                                                                                                                                             |
-| Range A                                   | -2.0 -2.0 |       | +5.75 +6 | V V    | D D          | Output range for full-scale source and sink Output range for ±25 mA                                                                                                         |
-| Range B, Range C, Range D, and Range E    | -2.0      |       | +6.5     | V      | D            | Output range for full-scale source and sink                                                                                                                                 |
-| Offset                                    |           |       |          |        |              |                                                                                                                                                                             |
-| Range C                                   | -100      |       | +100     | mV     | P            | Measured at DAC Code 0x4000 (0 V)                                                                                                                                           |
-| All Ranges                                |           | ±10   |          | mV     | C T          | Measured at DAC Code 0x4000 (0 V)                                                                                                                                           |
-| Offset Tempco, All Ranges                 |           | ±25   |          | µV/°C  | C T          |                                                                                                                                                                             |
-| Gain                                      |           |       |          |        |              |                                                                                                                                                                             |
-| Range C                                   | 1.0       |       | 1.1      | V/V    | P            | Gain derived from measurements at DAC Code 0x4000 (0 V) and DAC Code 0xC000 (5 V); based on ideal DAC transfer function (see Table 21 and Table 23)                         |
-| All Ranges                                |           | 1.05  |          | V/V    | C T          | Gain derived from measurements at DAC Code 0x4000 (0 V) and DAC Code 0xC000 (5 V); based on ideal DAC transfer function (see Table 21 and Table 23)                         |
-| Gain Tempco, All Ranges                   |           | ±25   |          | ppm/°C | C T          | Gain derived from measurements at DAC Code 0x4000 (0 V) and DAC Code 0xC000 (5 V); calibration point 0x4000 (0 V) and 0xC000 (+5 V) output                                  |
-| INL                                       |           |       |          |        |              |                                                                                                                                                                             |
-| Range A                                   |           | ±1    |          | mV     | CT           | After two point gain/offset calibration, output range of -2.0 V to +5.75 V, PPMU Current Range A only                                                                       |
-| Range C                                   | -1.7      |       | +1.7     | mV     | P            | After two point gain/offset calibration; output range of -2.0 V to +6.5 V                                                                                                   |
-| Range B, Range D, and Range E             |           | ±1    |          | mV     | C T          | After two point gain/offset calibration, output range of -2.0 V to +6.5 V                                                                                                   |
-| Compliance vs. Current Load               |           |       |          |        |              |                                                                                                                                                                             |
-| Range A                                   |           | ±40   |          | mV     | C T          | Force -2.0 V; measure voltage while sinking zero and full-scale current; measure ΔV; force +5.75 V; measure voltage while sourcing zero and full-scale current; measure ΔV. |
-|                                           |           | ±25   |          | mV     | C T          | Force -2.0 V; measure voltage while sinking zero and 25 mA current; measure ΔV; force +6 V; measure voltage while sourcing zero and 25 mA current; measure ΔV.              |
-| Range B, Range C, Range D, and Range E    |           | ±1    |          | mV     | C T          | Force -2.0 V; measure voltage while sinking zero and full-scale current; measure ΔV; force +6.5 V; measure voltage while sourcing zero and full-scale current; measure ΔV   |
-| Current Limit, Source and Sink All Ranges | 120       | 140   | 180      | %FS    | P            | Sink: force -2.0 V, short DUTx to +6.5 V; source: force +6.5 V, short DUTx to -2.0 V;repeat for each current range; example: Range A FS = 40 mA, 120% FS = 48 mA            |
-| DUTGND Voltage Accuracy                   | -7        | ±2    | +7       | mV     | P            | Over ±0.1 V range; measured at endpoints of PPMU_VINFV functional range (see Figure 135)                                                                                    |
+| Parameter | Min | Typ | Max | Unit | Test Level | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| Voltage Range at Output |  |  |  |  |  |  |
+| Range A | -2.0 -2.0 |  | +5.75 +6 | V V | D D | Output range for full-scale source and sink Output range for ±25 mA |
+| Range B, Range C, Range D, and Range E | -2.0 |  | +6.5 | V | D | Output range for full-scale source and sink |
+| Offset |  |  |  |  |  |  |
+| Range C | -100 |  | +100 | mV | P | Measured at DAC Code 0x4000 (0 V) |
+| All Ranges |  | ±10 |  | mV | C T | Measured at DAC Code 0x4000 (0 V) |
+| Offset Tempco, All Ranges |  | ±25 |  | µV/°C | C T |  |
+| Gain |  |  |  |  |  |  |
+| Range C | 1.0 |  | 1.1 | V/V | P | Gain derived from measurements at DAC Code 0x4000 (0 V) and DAC Code 0xC000 (5 V); based on ideal DAC transfer function (see Table 21 and Table 23) |
+| All Ranges |  | 1.05 |  | V/V | C T | Gain derived from measurements at DAC Code 0x4000 (0 V) and DAC Code 0xC000 (5 V); based on ideal DAC transfer function (see Table 21 and Table 23) |
+| Gain Tempco, All Ranges |  | ±25 |  | ppm/°C | C T | Gain derived from measurements at DAC Code 0x4000 (0 V) and DAC Code 0xC000 (5 V); calibration point 0x4000 (0 V) and 0xC000 (+5 V) output |
+| INL |  |  |  |  |  |  |
+| Range A |  | ±1 |  | mV | CT | After two point gain/offset calibration, output range of -2.0 V to +5.75 V, PPMU Current Range A only |
+| Range C | -1.7 |  | +1.7 | mV | P | After two point gain/offset calibration; output range of -2.0 V to +6.5 V |
+| Range B, Range D, and Range E |  | ±1 |  | mV | C T | After two point gain/offset calibration, output range of -2.0 V to +6.5 V |
+| Compliance vs. Current Load |  |  |  |  |  |  |
+| Range A |  | ±40 |  | mV | C T | Force -2.0 V; measure voltage while sinking zero and full-scale current; measure ΔV; force +5.75 V; measure voltage while sourcing zero and full-scale current; measure ΔV. |
+|  |  | ±25 |  | mV | C T | Force -2.0 V; measure voltage while sinking zero and 25 mA current; measure ΔV; force +6 V; measure voltage while sourcing zero and 25 mA current; measure ΔV. |
+| Range B, Range C, Range D, and Range E |  | ±1 |  | mV | C T | Force -2.0 V; measure voltage while sinking zero and full-scale current; measure ΔV; force +6.5 V; measure voltage while sourcing zero and full-scale current; measure ΔV |
+| Current Limit, Source and Sink All Ranges | 120 | 140 | 180 | %FS | P | Sink: force -2.0 V, short DUTx to +6.5 V; source: force +6.5 V, short DUTx to -2.0 V;repeat for each current range; example: Range A FS = 40 mA, 120% FS = 48 mA |
+| DUTGND Voltage Accuracy | -7 | ±2 | +7 | mV | P | Over ±0.1 V range; measured at endpoints of PPMU_VINFV functional range (see Figure 135) |
 
 ## SPECIFICATIONS
 
 Table 7. (Continued)
 
-| Parameter                                                                      | Min    | Typ     | Max   | Unit    | Test Level   | Test Conditions/Comments                                                                                                                                                                                       |
-|--------------------------------------------------------------------------------|--------|---------|-------|---------|--------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MEASURE CURRENT                                                                |        |         |       |         |              | PPMU enabled in FIMI, DCL disabled                                                                                                                                                                             |
-| DUTx Pin Voltage Range at Full Current                                         |        |         |       |         |              |                                                                                                                                                                                                                |
-| Range A                                                                        | -2.0   |         | +5.75 | V       | D            |                                                                                                                                                                                                                |
-| Range B, Range C, Range D, and Range E                                         | -2.0   |         | +6.5  | V       | D            |                                                                                                                                                                                                                |
-| Zero-Current Offset, Range B                                                   | -2     |         | +2    | %FSR    | P            | Interpolated from measurements sourcing and sinking 80% FSR current each range; FSR = 80 mA for Range A, 2 mA for Range B, 200 µA for Range C, 20 µA for Range D, 4 µA for Range E (see Table 21 and Table 23) |
-| All Ranges                                                                     |        | ±0.5    |       | %FSR    | C T          | See Table 21 and Table 23                                                                                                                                                                                      |
-| Zero-Current Offset Tempco, Range A                                            |        | ±0.001  |       | %FSR/°C | C T          | See Table 21 and Table 23                                                                                                                                                                                      |
-| Range B, Range C, and Range D                                                  |        | ±0.001  |       | %FSR/°C | C T          |                                                                                                                                                                                                                |
-| Range E                                                                        |        | ±0.002  |       | %FSR/°C | C T          |                                                                                                                                                                                                                |
-| Gain Error                                                                     |        |         |       |         |              |                                                                                                                                                                                                                |
-| Range B                                                                        | -30    |         | +5    | %       | P            | Based on measurements sourcing and sinking, 80% FSR current                                                                                                                                                    |
-| All Ranges                                                                     |        | -10     |       | %       | C T          | Based on measurements sourcing and sinking, 80% FSR current                                                                                                                                                    |
-| Gain Tempco                                                                    |        |         |       |         |              |                                                                                                                                                                                                                |
-| Range A                                                                        |        | ±50     |       | ppm/°C  | C T          |                                                                                                                                                                                                                |
-| Range B, Range C, Range D, and Range E                                         |        | ±25     |       | ppm/°C  | C T          |                                                                                                                                                                                                                |
-| INL                                                                            |        |         |       |         |              |                                                                                                                                                                                                                |
-| Range A                                                                        |        | ±0.0125 |       | %FSR    | C T          | Range A, after two point gain/offset calibration at ±80% FSR current; measured over FSR output of -40 mA to +40 mA                                                                                             |
-| Range B                                                                        | -0.03  |         | +0.03 | %FSR    | P            | After two point gain/offset calibration at ±80% FSR current; measured over FSR output of -1 mA to +1 mA                                                                                                        |
-| Range C, Range D, and Range E                                                  |        | ±0.01   |       | %FSR    | C T          | After two point gain/offset calibration at ±80% FSR current; measured over each FSR output for Range C, Range D, and Range E                                                                                   |
-| DUTx Pin Voltage Rejection                                                     | -1.2   |         | +1.2  | µA      | P            | Range B, FVMI, force -1 V and +5 V into load of 0.5 mA, measure ΔI reported at PPMU_MEASx pin                                                                                                                  |
-| DUTGND Voltage Accuracy                                                        | -7     | ±2      | +7    | mV      | P            | Over ±0.1 V range (see Figure 135)                                                                                                                                                                             |
-| FORCE CURRENT                                                                  |        |         |       |         |              | PPMU enabled in FIMI, DCL disabled                                                                                                                                                                             |
-| DUTx Pin Voltage Range in Range A                                              | -2.0   |         | +5.75 | V       | D            | At full-scale source and sink current                                                                                                                                                                          |
-| DUTx Pin Voltage Range in Range A                                              | -2.0   |         | +6    | V       | D            | At 25 mA source and sink current                                                                                                                                                                               |
-| DUTx Pin Voltage Range at Full Current, Range B, Range C, Range D, and Range E | -2.0   |         | +6.5  | V       | D            |                                                                                                                                                                                                                |
-| Zero-Current Offset, All Ranges                                                | -14.5  |         | +14.5 | %FSR    | P            | Extrapolated from measurements at Code 0x4CCC and Code 0xB333 for each range (see Table 21 and Table 23)                                                                                                       |
-| Zero-Current Offset Tempco                                                     | ±0.002 | ±0.002  |       | %FSR/°C | C T          |                                                                                                                                                                                                                |
+| Parameter | Min | Typ | Max | Unit | Test Level | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| MEASURE CURRENT |  |  |  |  |  | PPMU enabled in FIMI, DCL disabled |
+| DUTx Pin Voltage Range at Full Current |  |  |  |  |  |  |
+| Range A | -2.0 |  | +5.75 | V | D |  |
+| Range B, Range C, Range D, and Range E | -2.0 |  | +6.5 | V | D |  |
+| Zero-Current Offset, Range B | -2 |  | +2 | %FSR | P | Interpolated from measurements sourcing and sinking 80% FSR current each range; FSR = 80 mA for Range A, 2 mA for Range B, 200 µA for Range C, 20 µA for Range D, 4 µA for Range E (see Table 21 and Table 23) |
+| All Ranges |  | ±0.5 |  | %FSR | C T | See Table 21 and Table 23 |
+| Zero-Current Offset Tempco, Range A |  | ±0.001 |  | %FSR/°C | C T | See Table 21 and Table 23 |
+| Range B, Range C, and Range D |  | ±0.001 |  | %FSR/°C | C T |  |
+| Range E |  | ±0.002 |  | %FSR/°C | C T |  |
+| Gain Error |  |  |  |  |  |  |
+| Range B | -30 |  | +5 | % | P | Based on measurements sourcing and sinking, 80% FSR current |
+| All Ranges |  | -10 |  | % | C T | Based on measurements sourcing and sinking, 80% FSR current |
+| Gain Tempco |  |  |  |  |  |  |
+| Range A |  | ±50 |  | ppm/°C | C T |  |
+| Range B, Range C, Range D, and Range E |  | ±25 |  | ppm/°C | C T |  |
+| INL |  |  |  |  |  |  |
+| Range A |  | ±0.0125 |  | %FSR | C T | Range A, after two point gain/offset calibration at ±80% FSR current; measured over FSR output of -40 mA to +40 mA |
+| Range B | -0.03 |  | +0.03 | %FSR | P | After two point gain/offset calibration at ±80% FSR current; measured over FSR output of -1 mA to +1 mA |
+| Range C, Range D, and Range E |  | ±0.01 |  | %FSR | C T | After two point gain/offset calibration at ±80% FSR current; measured over each FSR output for Range C, Range D, and Range E |
+| DUTx Pin Voltage Rejection | -1.2 |  | +1.2 | µA | P | Range B, FVMI, force -1 V and +5 V into load of 0.5 mA, measure ΔI reported at PPMU_MEASx pin |
+| DUTGND Voltage Accuracy | -7 | ±2 | +7 | mV | P | Over ±0.1 V range (see Figure 135) |
+| FORCE CURRENT |  |  |  |  |  | PPMU enabled in FIMI, DCL disabled |
+| DUTx Pin Voltage Range in Range A | -2.0 |  | +5.75 | V | D | At full-scale source and sink current |
+| DUTx Pin Voltage Range in Range A | -2.0 |  | +6 | V | D | At 25 mA source and sink current |
+| DUTx Pin Voltage Range at Full Current, Range B, Range C, Range D, and Range E | -2.0 |  | +6.5 | V | D |  |
+| Zero-Current Offset, All Ranges | -14.5 |  | +14.5 | %FSR | P | Extrapolated from measurements at Code 0x4CCC and Code 0xB333 for each range (see Table 21 and Table 23) |
+| Zero-Current Offset Tempco | ±0.002 | ±0.002 |  | %FSR/°C | C T |  |
 
 ## SPECIFICATIONS
 
 Table 7. (Continued)
 
-| Parameter                                 | Min    | Typ   | Max    | Unit   | Test Level   | Test Conditions/Comments                                                                                                                                                                                        |
-|-------------------------------------------|--------|-------|--------|--------|--------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Gain Error, All Ranges                    | -5     |       | +25    | %      | P            | Derived from measurements at Code 0x4CCC and Code 0xB333 for each range (see Table 21 and Table 23)                                                                                                             |
-| Gain Tempco                               |        |       |        |        |              |                                                                                                                                                                                                                 |
-| Range A                                   |        | ±50   |        | ppm/°C | C T          | Significant PPMU self-heating effects in Range A can influence gain drift/tempco measurements                                                                                                                   |
-| Range B, Range C, Range D, and Range E    |        | ±25   |        | ppm/°C | C T          |                                                                                                                                                                                                                 |
-| INL                                       |        |       |        |        |              |                                                                                                                                                                                                                 |
-| Range A                                   | -0.12  | ±0.02 | +0.12  | %FSR   | P            | After two point gain/offset calibration; measured over FSR output of -40 mA to +40 mA                                                                                                                           |
-| Range B, Range C, and Range D             | -0.03  |       | +0.03  | %FSR   | P            | After two point gain/offset calibration; measured over FSR output; repeat for Range B, Range C, and Range D                                                                                                     |
-| Range E                                   | -0.045 |       | +0.045 | %FSR   | P            | After two point gain/offset calibration; measured over FSR output                                                                                                                                               |
-| Force Current Compliance vs. Voltage Load |        |       |        |        |              |                                                                                                                                                                                                                 |
-| Range A                                   | -0.3   |       | +0.3   | %FSR   | P            | Force positive full-scale current driving -2.0 V and +5.75 V; measure ΔI at DUTx pin; force negative full-scale current driving -2.0 V and +5.75 V; measure ΔI at DUTx pin                                      |
-|                                           | -0.3   |       | +0.3   | %FSR   | P            | Force +25 mA driving -2.0 V and +6.0 V; measure ΔI at DUTx pin; force -25 mA driving -2.0 V and +6.0 V; measure ΔI at DUTx pin                                                                                  |
-|                                           | -0.06  |       | +0.06  | %FSR   | P            | Force positive full-scale current driving 0.0 V and +4.0 V; measure ΔI at DUTx pin; force negative full-scale current driving 0.0 V and +4.0 V; measure ΔI at DUTx pin                                          |
-| Range B and Range C                       | -0.3   |       | +0.3   | %FSR   | P            | Force positive full-scale current driving -2.0 V and +6.5 V; measure ΔI at DUTx pin; force negative full- scale current driving -2.0 V and +6.5 V; measure ΔI at DUTx pin                                       |
-|                                           | -0.06  |       | +0.06  | %FSR   | P            | Force positive full-scale current driving 0.0 V and +4.0 V; measure ΔI at DUTx pin; force negative full-scale current driving 0.0 V and +4.0 V; measure ΔI at DUTx pin                                          |
-| Range D                                   | -0.3   |       | +0.3   | %FSR   | P            | Force positive full-scale current driving -2.0 V and +6.5 V; measure ΔI at DUTx pin; force negative full- scale current driving -2.0 V and +6.5 V; measure ΔI at DUTx pin; allows for 10 nA of DUTx pin leakage |
-| Range E                                   | -0.85  |       | +0.85  | %FSR   | P            | Force positive full-scale current driving -2.0 V and +6.5 V; measure ΔI at DUTx pin; force negative full- scale current driving -2.0 V and +6.5 V; measure ΔI at DUTx pin; allows for 10 nA of DUTx pin leakage |
-| MEASURE VOLTAGE                           |        |       |        |        |              | PPMU enabled, FVMV, DCL disabled                                                                                                                                                                                |
-| Voltage Range                             | -2.0   |       | +6.5   | V      | D            |                                                                                                                                                                                                                 |
-| Offset                                    | -25    |       | +25    | mV     | P            | Range B, VDUTx = 0 V; offset = (PPMU_MEAS - VDUTx)                                                                                                                                                              |
-| Offset Tempco                             | ±10    | ±10   | ±10    | µV/°C  | C T          |                                                                                                                                                                                                                 |
+| Parameter | Min | Typ | Max | Unit | Test Level | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| Gain Error, All Ranges | -5 |  | +25 | % | P | Derived from measurements at Code 0x4CCC and Code 0xB333 for each range (see Table 21 and Table 23) |
+| Gain Tempco |  |  |  |  |  |  |
+| Range A |  | ±50 |  | ppm/°C | C T | Significant PPMU self-heating effects in Range A can influence gain drift/tempco measurements |
+| Range B, Range C, Range D, and Range E |  | ±25 |  | ppm/°C | C T |  |
+| INL |  |  |  |  |  |  |
+| Range A | -0.12 | ±0.02 | +0.12 | %FSR | P | After two point gain/offset calibration; measured over FSR output of -40 mA to +40 mA |
+| Range B, Range C, and Range D | -0.03 |  | +0.03 | %FSR | P | After two point gain/offset calibration; measured over FSR output; repeat for Range B, Range C, and Range D |
+| Range E | -0.045 |  | +0.045 | %FSR | P | After two point gain/offset calibration; measured over FSR output |
+| Force Current Compliance vs. Voltage Load |  |  |  |  |  |  |
+| Range A | -0.3 |  | +0.3 | %FSR | P | Force positive full-scale current driving -2.0 V and +5.75 V; measure ΔI at DUTx pin; force negative full-scale current driving -2.0 V and +5.75 V; measure ΔI at DUTx pin |
+|  | -0.3 |  | +0.3 | %FSR | P | Force +25 mA driving -2.0 V and +6.0 V; measure ΔI at DUTx pin; force -25 mA driving -2.0 V and +6.0 V; measure ΔI at DUTx pin |
+|  | -0.06 |  | +0.06 | %FSR | P | Force positive full-scale current driving 0.0 V and +4.0 V; measure ΔI at DUTx pin; force negative full-scale current driving 0.0 V and +4.0 V; measure ΔI at DUTx pin |
+| Range B and Range C | -0.3 |  | +0.3 | %FSR | P | Force positive full-scale current driving -2.0 V and +6.5 V; measure ΔI at DUTx pin; force negative full- scale current driving -2.0 V and +6.5 V; measure ΔI at DUTx pin |
+|  | -0.06 |  | +0.06 | %FSR | P | Force positive full-scale current driving 0.0 V and +4.0 V; measure ΔI at DUTx pin; force negative full-scale current driving 0.0 V and +4.0 V; measure ΔI at DUTx pin |
+| Range D | -0.3 |  | +0.3 | %FSR | P | Force positive full-scale current driving -2.0 V and +6.5 V; measure ΔI at DUTx pin; force negative full- scale current driving -2.0 V and +6.5 V; measure ΔI at DUTx pin; allows for 10 nA of DUTx pin leakage |
+| Range E | -0.85 |  | +0.85 | %FSR | P | Force positive full-scale current driving -2.0 V and +6.5 V; measure ΔI at DUTx pin; force negative full- scale current driving -2.0 V and +6.5 V; measure ΔI at DUTx pin; allows for 10 nA of DUTx pin leakage |
+| MEASURE VOLTAGE |  |  |  |  |  | PPMU enabled, FVMV, DCL disabled |
+| Voltage Range | -2.0 |  | +6.5 | V | D |  |
+| Offset | -25 |  | +25 | mV | P | Range B, VDUTx = 0 V; offset = (PPMU_MEAS - VDUTx) |
+| Offset Tempco | ±10 | ±10 | ±10 | µV/°C | C T |  |
 
 ## SPECIFICATIONS
 
 Table 7. (Continued)
 
-| Parameter                             | Min   | Typ   | Max   | Unit   | Test Level   | Test Conditions/Comments                                                                                                                                                                                                                                                               |
-|---------------------------------------|-------|-------|-------|--------|--------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Gain                                  | 0.98  |       | 1.02  | V/V    | P            | Range B, gain derived from measurements at VDUTx = 0.0 V and +5.0 V                                                                                                                                                                                                                    |
-| Gain Tempco                           |       | ±1    |       | ppm/°C | C T          |                                                                                                                                                                                                                                                                                        |
-| INL                                   | -1.7  |       | +1.7  | mV     | P            | Range B, measured over -2.0 V to +6.5 V                                                                                                                                                                                                                                                |
-| Measure Pin DC Characteristics        |       |       |       |        |              |                                                                                                                                                                                                                                                                                        |
-| Output Range                          | -2.0  |       | +6.5  | V      | D            |                                                                                                                                                                                                                                                                                        |
-| DC Output Current                     |       |       | 4     | mA     | D            |                                                                                                                                                                                                                                                                                        |
-| Output Impedance                      |       |       | 200   | Ω      | P            | PPMU enabled in FVMV, DCL disabled; Source resistance: PPMU force +6.5 V with 0 mA, +4 mA load Sink resistance: PPMU force -2.0 V with 0 mA, -4 mA load Resistance = ΔV/ΔI at PPMU_MEAS pin                                                                                            |
-| Output Leakage Current When Tristated | -1    |       | +1    | µA     | P            | Tested at -2.0 V and +6.5 V                                                                                                                                                                                                                                                            |
-| Output Short-Circuit Current          | -25   |       | +25   | mA     | P            | PPMU enabled in FVMV, DCL disabled; Source: PPMU force +6.5 V, PPMU_MEAS to -2.0 V Sink: PPMU force -2.0 V, PPMU_MEAS to +6.5 V                                                                                                                                                        |
-| PPMU_MEASx Pin, Output Capaci- tance  |       | 2     |       | pF     | S            |                                                                                                                                                                                                                                                                                        |
-| PPMU_MEASx Pin, Load Capaci- tance    |       | 100   |       | pF     | S            | Maximum load capacitance                                                                                                                                                                                                                                                               |
-| VOLTAGE CLAMPS                        |       |       |       |        |              | PPMU enabled in FIMI, DCL disabled, PPMU clamps enabled; clamp accuracy specifications ap- ply only when VCH > VCL                                                                                                                                                                     |
-| Low Clamp Range (VCL)                 | -2.0  |       | +4.0  | V      | D            |                                                                                                                                                                                                                                                                                        |
-| High Clamp Range (VCH)                | 0.0   |       | +6.5  | V      | D            |                                                                                                                                                                                                                                                                                        |
-| Positive Clamp Voltage Droop          | -300  | ±1    | +300  | mV     | P            | ΔV seen at DUTx pin, Range A, VCH = +5.0 V, VCL = -1 V; PPMU force 5 mA and 40 mA into open                                                                                                                                                                                            |
-| Negative Clamp Voltage Droop          | -300  | ±1    | +300  | mV     | P            | ΔV seen at DUTx pin, Range A, VCH = +5.0 V, VCL = -1 V, PPMU force -5 mA and +40 mA into open                                                                                                                                                                                          |
-| Offset, PPMU Clamp VCH/VCL            | -300  |       | +300  | mV     | P            | Range B, PPMU force ±0.5 mA into open; VCH measured at DAC Code 0x4000 (0 V) with VCL at Code 0x0000 (-2.5 V); VCL measured at DAC Code 0x4000 (0 V) with VCH at 0xFFFF (+7.5 V)                                                                                                       |
-| Offset Tempco, PPMU Clamp VCH/VCL     |       | ±0.5  |       | mV/°C  | C T          |                                                                                                                                                                                                                                                                                        |
-| Gain, PPMU Clamp VCH/VCL              | 1.0   |       | 1.2   | V/V    | P            | Range B, PPMU force ±0.5 mA into open; VCH gain derived from measurements at DAC Code 0x4000 (0 V) and DAC Code 0xC000 (+5.0 V) with VCL at Code 0x0000 (-2.5 V); VCL gain derived from measurements at DAC Code 0x4000 (0 V) and DAC Code 0xA666 (+4.0 V) with VCH at 0xFFFF (+7.5 V) |
-| Gain Tempco, PPMU Clamp VCH/VCL       |       | ±25   |       | ppm/°C | C T          |                                                                                                                                                                                                                                                                                        |
-| INL, PPMU Clamp VCH/VCL               | -20   |       | +20   | mV     | P            | Range B, PPMU force ±0.5 mA into open, after two point gain/offset calibration; measured over PPMU clamp functional range                                                                                                                                                              |
+| Parameter | Min | Typ | Max | Unit | Test Level | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| Gain | 0.98 |  | 1.02 | V/V | P | Range B, gain derived from measurements at VDUTx = 0.0 V and +5.0 V |
+| Gain Tempco |  | ±1 |  | ppm/°C | C T |  |
+| INL | -1.7 |  | +1.7 | mV | P | Range B, measured over -2.0 V to +6.5 V |
+| Measure Pin DC Characteristics |  |  |  |  |  |  |
+| Output Range | -2.0 |  | +6.5 | V | D |  |
+| DC Output Current |  |  | 4 | mA | D |  |
+| Output Impedance |  |  | 200 | Ω | P | PPMU enabled in FVMV, DCL disabled; Source resistance: PPMU force +6.5 V with 0 mA, +4 mA load Sink resistance: PPMU force -2.0 V with 0 mA, -4 mA load Resistance = ΔV/ΔI at PPMU_MEAS pin |
+| Output Leakage Current When Tristated | -1 |  | +1 | µA | P | Tested at -2.0 V and +6.5 V |
+| Output Short-Circuit Current | -25 |  | +25 | mA | P | PPMU enabled in FVMV, DCL disabled; Source: PPMU force +6.5 V, PPMU_MEAS to -2.0 V Sink: PPMU force -2.0 V, PPMU_MEAS to +6.5 V |
+| PPMU_MEASx Pin, Output Capaci- tance |  | 2 |  | pF | S |  |
+| PPMU_MEASx Pin, Load Capaci- tance |  | 100 |  | pF | S | Maximum load capacitance |
+| VOLTAGE CLAMPS |  |  |  |  |  | PPMU enabled in FIMI, DCL disabled, PPMU clamps enabled; clamp accuracy specifications ap- ply only when VCH > VCL |
+| Low Clamp Range (VCL) | -2.0 |  | +4.0 | V | D |  |
+| High Clamp Range (VCH) | 0.0 |  | +6.5 | V | D |  |
+| Positive Clamp Voltage Droop | -300 | ±1 | +300 | mV | P | ΔV seen at DUTx pin, Range A, VCH = +5.0 V, VCL = -1 V; PPMU force 5 mA and 40 mA into open |
+| Negative Clamp Voltage Droop | -300 | ±1 | +300 | mV | P | ΔV seen at DUTx pin, Range A, VCH = +5.0 V, VCL = -1 V, PPMU force -5 mA and +40 mA into open |
+| Offset, PPMU Clamp VCH/VCL | -300 |  | +300 | mV | P | Range B, PPMU force ±0.5 mA into open; VCH measured at DAC Code 0x4000 (0 V) with VCL at Code 0x0000 (-2.5 V); VCL measured at DAC Code 0x4000 (0 V) with VCH at 0xFFFF (+7.5 V) |
+| Offset Tempco, PPMU Clamp VCH/VCL |  | ±0.5 |  | mV/°C | C T |  |
+| Gain, PPMU Clamp VCH/VCL | 1.0 |  | 1.2 | V/V | P | Range B, PPMU force ±0.5 mA into open; VCH gain derived from measurements at DAC Code 0x4000 (0 V) and DAC Code 0xC000 (+5.0 V) with VCL at Code 0x0000 (-2.5 V); VCL gain derived from measurements at DAC Code 0x4000 (0 V) and DAC Code 0xA666 (+4.0 V) with VCH at 0xFFFF (+7.5 V) |
+| Gain Tempco, PPMU Clamp VCH/VCL |  | ±25 |  | ppm/°C | C T |  |
+| INL, PPMU Clamp VCH/VCL | -20 |  | +20 | mV | P | Range B, PPMU force ±0.5 mA into open, after two point gain/offset calibration; measured over PPMU clamp functional range |
 
 ## SPECIFICATIONS
 
 Table 7. (Continued)
 
-| Parameter                                                                   | Min   | Typ   | Max   | Unit   | Test Level   | Test Conditions/Comments                                                                                                                                                                                            |
-|-----------------------------------------------------------------------------|-------|-------|-------|--------|--------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| DUTGND Voltage Accuracy                                                     | -7    | ±2    | +7    | mV     | P            | Over ±0.1 V range; measured at end points of clamp functional range                                                                                                                                                 |
-| SETTLING/SWITCHING TIMES Force Voltage Settling Time to 0.1% of Final Value |       |       |       |        |              |                                                                                                                                                                                                                     |
-| Range A, 200 pF and 2000 pF Load                                            |       | 10    |       | µs     | S            | PPMU enabled in FV, Range A, DCL disabled; pro- gram VIN steps from 0 V to 0.5 V and 5.0 V                                                                                                                          |
-| Range B, 200 pF and 2000 pF Load                                            |       | 12    |       | µs     | S            | PPMU enabled in FV, Range B, DCL disabled; pro- gram VIN steps from 0 V to 0.5 V and 5.0 V                                                                                                                          |
-| Range C, 200 pF and 2000 pF Load                                            |       | 32    |       | µs     | S            | PPMU enabled in FV, Range C, DCL disabled; pro- gram VIN steps from 0 V to 0.5 V and 5.0 V                                                                                                                          |
-| Force Voltage Settling Time to 1.0% of Final Value                          |       |       |       |        |              |                                                                                                                                                                                                                     |
-| Range A, 200 pF and 2000 pF Load                                            |       | 8.1   |       | µs     | C B          | PPMU enabled in FV, Range A, DCL disabled; pro- gram VIN steps from 0 V to 5.0 V                                                                                                                                    |
-| Range B, 200 pF and 2000 pF Load                                            |       | 8.1   |       | µs     | C B          | PPMU enabled in FV, Range B, DCL disabled; pro- gram VIN steps from 0 V to 5.0 V                                                                                                                                    |
-| Range C, 200 pF and 2000 pF Load                                            |       | 8.1   |       | µs     | C B          | PPMU enabled in FV, Range C, DCL disabled; pro- gram VIN steps from 0 V to 5.0 V                                                                                                                                    |
-| Range A, 200 pF and 2000 pF Load                                            |       | 2.5   |       | µs     | C B          | PPMU enabled in FV, Range A, DCL disabled; pro- gram VIN steps from 0 V to 0.5 V                                                                                                                                    |
-| Range B, 200 pF and 2000 pF Load                                            |       | 6.3   |       | µs     | C B          | PPMU enabled in FV, Range B, DCL disabled; pro- gram VIN steps from 0 V to 0.5 V                                                                                                                                    |
-| Range C, 200 pF and 2000 pF Load                                            |       | 8.1   |       | µs     | C B          | PPMU enabled in FV, Range C, DCL disabled; pro- gram VIN steps from 0 V to 0.5 V                                                                                                                                    |
-| Force Current Settling Time to 0.1% of Final Value                          |       |       |       |        |              |                                                                                                                                                                                                                     |
-| Range A, 200 pF in Parallel with 120 Ω                                      |       | 16    |       | µs     | S            | PPMU enabled in FI, Range A, DCL disabled; pro- gram VIN step of 0 mA to 40 mA                                                                                                                                      |
-| Range B, 200 pF in Parallel with 1.5 kΩ                                     |       | 10    |       | µs     | S            | PPMU enabled in FI, Range B, DCL disabled; pro- gram VIN step of 0 mA to 1 mA                                                                                                                                       |
-| Range C, 200 pF in Parallel with 15.0 kΩ                                    |       | 40    |       | µs     | S            | PPMU enabled in FI, Range C, DCL disabled; pro- gram VIN step of 0 mA to 100 μA                                                                                                                                     |
-| Force Current Settling Time to 1.0% of Final Value                          |       |       |       |        |              |                                                                                                                                                                                                                     |
-| Range A, 200 pF in Parallel with 120 Ω                                      |       | 8.1   |       | µs     | C B          | PPMU enabled in FI, Range A, DCL disabled; pro- gram VIN step of 0 mA to 40 mA                                                                                                                                      |
-| Range B, 200 pF in Parallel with 1.5 kΩ                                     |       | 7.5   |       | µs     | C B          | PPMU enabled in FI, Range B, DCL disabled; pro- gram VIN step of 0 mA to 1 mA                                                                                                                                       |
-| Range C, 200 pF in Parallel with 15.0 kΩ                                    |       | 8.1   |       | µs     | C B          | PPMU enabled in FI, Range C, DCL disabled; pro- gram VIN step of 0 mA to 100 μA                                                                                                                                     |
-| INTERACTION and CROSSTALK                                                   |       |       |       |        |              |                                                                                                                                                                                                                     |
-| Measure Voltage Channel-to-Channel Crosstalk                                |       | ±0.01 |       | %FSR   | C T          | 0.01% × 8.5 V = 0.85 mV, PPMU enabled in FIMV, DCL disabled; CHx under test: Range B, forcing 0 mA into 0 V load; other channel: Range A, sweep 0 mA to 40 mA into 0 V load; report ΔV of PPMU_MEASx pin under test |
+| Parameter | Min | Typ | Max | Unit | Test Level | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| DUTGND Voltage Accuracy | -7 | ±2 | +7 | mV | P | Over ±0.1 V range; measured at end points of clamp functional range |
+| SETTLING/SWITCHING TIMES Force Voltage Settling Time to 0.1% of Final Value |  |  |  |  |  |  |
+| Range A, 200 pF and 2000 pF Load |  | 10 |  | µs | S | PPMU enabled in FV, Range A, DCL disabled; pro- gram VIN steps from 0 V to 0.5 V and 5.0 V |
+| Range B, 200 pF and 2000 pF Load |  | 12 |  | µs | S | PPMU enabled in FV, Range B, DCL disabled; pro- gram VIN steps from 0 V to 0.5 V and 5.0 V |
+| Range C, 200 pF and 2000 pF Load |  | 32 |  | µs | S | PPMU enabled in FV, Range C, DCL disabled; pro- gram VIN steps from 0 V to 0.5 V and 5.0 V |
+| Force Voltage Settling Time to 1.0% of Final Value |  |  |  |  |  |  |
+| Range A, 200 pF and 2000 pF Load |  | 8.1 |  | µs | C B | PPMU enabled in FV, Range A, DCL disabled; pro- gram VIN steps from 0 V to 5.0 V |
+| Range B, 200 pF and 2000 pF Load |  | 8.1 |  | µs | C B | PPMU enabled in FV, Range B, DCL disabled; pro- gram VIN steps from 0 V to 5.0 V |
+| Range C, 200 pF and 2000 pF Load |  | 8.1 |  | µs | C B | PPMU enabled in FV, Range C, DCL disabled; pro- gram VIN steps from 0 V to 5.0 V |
+| Range A, 200 pF and 2000 pF Load |  | 2.5 |  | µs | C B | PPMU enabled in FV, Range A, DCL disabled; pro- gram VIN steps from 0 V to 0.5 V |
+| Range B, 200 pF and 2000 pF Load |  | 6.3 |  | µs | C B | PPMU enabled in FV, Range B, DCL disabled; pro- gram VIN steps from 0 V to 0.5 V |
+| Range C, 200 pF and 2000 pF Load |  | 8.1 |  | µs | C B | PPMU enabled in FV, Range C, DCL disabled; pro- gram VIN steps from 0 V to 0.5 V |
+| Force Current Settling Time to 0.1% of Final Value |  |  |  |  |  |  |
+| Range A, 200 pF in Parallel with 120 Ω |  | 16 |  | µs | S | PPMU enabled in FI, Range A, DCL disabled; pro- gram VIN step of 0 mA to 40 mA |
+| Range B, 200 pF in Parallel with 1.5 kΩ |  | 10 |  | µs | S | PPMU enabled in FI, Range B, DCL disabled; pro- gram VIN step of 0 mA to 1 mA |
+| Range C, 200 pF in Parallel with 15.0 kΩ |  | 40 |  | µs | S | PPMU enabled in FI, Range C, DCL disabled; pro- gram VIN step of 0 mA to 100 μA |
+| Force Current Settling Time to 1.0% of Final Value |  |  |  |  |  |  |
+| Range A, 200 pF in Parallel with 120 Ω |  | 8.1 |  | µs | C B | PPMU enabled in FI, Range A, DCL disabled; pro- gram VIN step of 0 mA to 40 mA |
+| Range B, 200 pF in Parallel with 1.5 kΩ |  | 7.5 |  | µs | C B | PPMU enabled in FI, Range B, DCL disabled; pro- gram VIN step of 0 mA to 1 mA |
+| Range C, 200 pF in Parallel with 15.0 kΩ |  | 8.1 |  | µs | C B | PPMU enabled in FI, Range C, DCL disabled; pro- gram VIN step of 0 mA to 100 μA |
+| INTERACTION and CROSSTALK |  |  |  |  |  |  |
+| Measure Voltage Channel-to-Channel Crosstalk |  | ±0.01 |  | %FSR | C T | 0.01% × 8.5 V = 0.85 mV, PPMU enabled in FIMV, DCL disabled; CHx under test: Range B, forcing 0 mA into 0 V load; other channel: Range A, sweep 0 mA to 40 mA into 0 V load; report ΔV of PPMU_MEASx pin under test |
 
 ## SPECIFICATIONS
 
 Table 7. (Continued)
 
-| Parameter                                    | Min   | Typ   | Max   | Unit   | Test Conditions/Comments                                                                                                                                                                                                               |
-|----------------------------------------------|-------|-------|-------|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Measure Current Channel-to-Channel Crosstalk | ±0.01 |       | %FSR  |        | 0.01% × 5.0 V = 0.5 mV, PPMU enabled in FVMI, DCL disabled; CHx under test: Range E, forcing 0 V into 0 mA current load; other channel: Range E, sweep -2.0 V to +6.5 V into 0 mA current load; report ΔV of PPMU_MEASx pin under test |
+| Parameter | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| Measure Current Channel-to-Channel Crosstalk | ±0.01 |  | %FSR |  | 0.01% × 5.0 V = 0.5 mV, PPMU enabled in FVMI, DCL disabled; CHx under test: Range E, forcing 0 V into 0 mA current load; other channel: Range E, sweep -2.0 V to +6.5 V into 0 mA current load; report ΔV of PPMU_MEASx pin under test |
 
 ## PPMU\_GO/NO-GO COMPARATORS SPECIFICATIONS
 
 ## Table 8.
 
-| Parameter                       | Min         | Typ   | Max         | Unit   | Test Level   | Test Conditions/Comments                                                                                                                    |
-|---------------------------------|-------------|-------|-------------|--------|--------------|---------------------------------------------------------------------------------------------------------------------------------------------|
-| DC SPECIFICATIONS               |             |       |             |        |              |                                                                                                                                             |
-| Compare Voltage Range           | -2.0        |       | +6.5        | V      | D            |                                                                                                                                             |
-| Input Offset Voltage            | -250        |       | +250        | mV     | P            | Measured at DAC Code 0x4000 (0 V)                                                                                                           |
-| Input Offset Voltage Tempco     |             | ±50   |             | μV/°C  | C T          |                                                                                                                                             |
-| Gain                            | 1.0         |       | 1.1         | V/V    | P            | Gain derived from measurements at DAC Code 0x4000 (0 V) and DAC Code 0xC000 (+5.0 V)                                                        |
-| Gain Tempco                     |             | ±25   |             | ppm/°C | C T          | Applies at m = 1.0 and c = 0.0                                                                                                              |
-| Comparator Threshold Resolution |             | 153   |             | µV     | D            |                                                                                                                                             |
-| Comparator Threshold DNL        |             | ±1    |             | mV     | C T          | After two point gain/offset calibration; measured over VOH/VOL range -2.0 V to +6.5 V; calibration points at 0x4000 (0 V) and 0xC000 (+5 V) |
-| Comparator Threshold INL        | -7          |       | +7          | mV     | P            | After two point gain/offset calibration; measured at end points of VOH and VOL functional range                                             |
-| DUTGND Voltage Accuracy         | -7          | ±2    | +7          | mV     | P            | Over ±0.1 V range                                                                                                                           |
-| Comparator Uncertainty Band     |             | 1.6   |             | mV     | C B          | Sweep comparator threshold to determine uncertainty (oscillation) band                                                                      |
-| DC Hysteresis                   |             | <1    |             | mV     | C B          | Sweep comparator threshold                                                                                                                  |
-| COMPARATOR OUTPUTS              |             |       |             |        |              | PPMU_CMPHx, PPMU_CMPLx                                                                                                                      |
-| Output Logic High               | VDD/4 - 0.5 |       | VDD/4 + 0.5 | V      | P F          | Sourcing 100 μA                                                                                                                             |
-| Output Logic Low                | 0           |       | 0.5         | V      | P F          | Sinking 100 μA                                                                                                                              |
+| Parameter | Min | Typ | Max | Unit | Test Level | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| DC SPECIFICATIONS |  |  |  |  |  |  |
+| Compare Voltage Range | -2.0 |  | +6.5 | V | D |  |
+| Input Offset Voltage | -250 |  | +250 | mV | P | Measured at DAC Code 0x4000 (0 V) |
+| Input Offset Voltage Tempco |  | ±50 |  | μV/°C | C T |  |
+| Gain | 1.0 |  | 1.1 | V/V | P | Gain derived from measurements at DAC Code 0x4000 (0 V) and DAC Code 0xC000 (+5.0 V) |
+| Gain Tempco |  | ±25 |  | ppm/°C | C T | Applies at m = 1.0 and c = 0.0 |
+| Comparator Threshold Resolution |  | 153 |  | µV | D |  |
+| Comparator Threshold DNL |  | ±1 |  | mV | C T | After two point gain/offset calibration; measured over VOH/VOL range -2.0 V to +6.5 V; calibration points at 0x4000 (0 V) and 0xC000 (+5 V) |
+| Comparator Threshold INL | -7 |  | +7 | mV | P | After two point gain/offset calibration; measured at end points of VOH and VOL functional range |
+| DUTGND Voltage Accuracy | -7 | ±2 | +7 | mV | P | Over ±0.1 V range |
+| Comparator Uncertainty Band |  | 1.6 |  | mV | C B | Sweep comparator threshold to determine uncertainty (oscillation) band |
+| DC Hysteresis |  | <1 |  | mV | C B | Sweep comparator threshold |
+| COMPARATOR OUTPUTS |  |  |  |  |  | PPMU_CMPHx, PPMU_CMPLx |
+| Output Logic High | VDD/4 - 0.5 |  | VDD/4 + 0.5 | V | P F | Sourcing 100 μA |
+| Output Logic Low | 0 |  | 0.5 | V | P F | Sinking 100 μA |
 
 ## PPMU\_SENSE PIN SPECIFICATIONS
 
 Table 9.
 
-| Parameter                                         | Min   | Typ   | Max   | Unit   | Test Level   | Test Conditions/Comments                                                               |
-|---------------------------------------------------|-------|-------|-------|--------|--------------|----------------------------------------------------------------------------------------|
-| PMU_Sx (SYSTEM PMU) SENSE PIN CHARACTERISTICS     |       |       |       |        |              |                                                                                        |
-| Voltage Range                                     | -2.0  |       | +7.0  | V      | D            | DCL high-Z compliance range is -2.0 V to +7.0 V                                        |
-| Ext Sense Switch R ON                             |       |       | 2.5   | kΩ     | P            | Push 0.5 mA into PMU_Sx with switch closed and DUTx pin at 0 V; calculate R = V/0.0005 |
-| Leakage                                           | -2    |       | +2    | nA     | P            | Tested at -2.0 V and +7.0 V, switch open                                               |
-| Pin Capacitance (PMU_Sx)                          |       | 0.5   |       | pF     | S            | Switch open                                                                            |
-| PPMU_Sx (INTERNAL PPMU) SENSE PIN CHARACTERISTICS |       |       |       |        |              |                                                                                        |
-| Voltage Range                                     | -2.0  |       | +6.5  | V      | D            | PPMU input select in all states                                                        |
-| Leakage                                           | -2    |       | +2    | nA     | P            | Tested at -2.0 V and +6.5 V                                                            |
-| Max Load Capacitance                              |       | 2     |       | nF     | S            |                                                                                        |
+| Parameter | Min | Typ | Max | Unit | Test Level | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| PMU_Sx (SYSTEM PMU) SENSE PIN CHARACTERISTICS |  |  |  |  |  |  |
+| Voltage Range | -2.0 |  | +7.0 | V | D | DCL high-Z compliance range is -2.0 V to +7.0 V |
+| Ext Sense Switch R ON |  |  | 2.5 | kΩ | P | Push 0.5 mA into PMU_Sx with switch closed and DUTx pin at 0 V; calculate R = V/0.0005 |
+| Leakage | -2 |  | +2 | nA | P | Tested at -2.0 V and +7.0 V, switch open |
+| Pin Capacitance (PMU_Sx) |  | 0.5 |  | pF | S | Switch open |
+| PPMU_Sx (INTERNAL PPMU) SENSE PIN CHARACTERISTICS |  |  |  |  |  |  |
+| Voltage Range | -2.0 |  | +6.5 | V | D | PPMU input select in all states |
+| Leakage | -2 |  | +2 | nA | P | Tested at -2.0 V and +6.5 V |
+| Max Load Capacitance |  | 2 |  | nF | S |  |
 
 ## SPECIFICATIONS
 
@@ -682,18 +682,18 @@ Table 9.
 
 Table 10.
 
-| Parameter                  | Min       | Typ   | Max   | Unit   | Test Level   | Test Conditions/Comments                                                                 |
-|----------------------------|-----------|-------|-------|--------|--------------|------------------------------------------------------------------------------------------|
-| Input Logic High           | 1.8       |       | VCC   | V      | P F          | SDI, RST, CS, SCLK                                                                       |
-| Input Logic Low            | 0         |       | 0.7   | V      | P F          |                                                                                          |
-| Input Bias Current         | -10       | ±1    | +10   | µA     | P            | Tested at 0.0 V and VCC volts                                                            |
-| SCLK Clock Rate            | 0.5       |       | 50    | MHz    | D            |                                                                                          |
-| SCLK Pulse Width, Minimum  |           | 9     |       | ns     | C T          |                                                                                          |
-| SCLK Crosstalk on DUTx Pin |           | 30    |       | mV     | C B          | DCL disabled; PPMU FV enabled and forcing 0.0 V                                          |
-| Serial Output Logic High   | VCC - 0.5 |       | VCC   | V      | P F          | SDO; sourcing 2 mA                                                                       |
-| Serial Output Logic Low    | 0         |       | 0.5   | V      | P F          | Sinking 2 mA                                                                             |
-| BUSY Pull-Up Voltage       | 2.3       | 2.5   | 3.5   | V      | D            | BUSY is an open drain output that pulls low when the SPI requires additional SCLK cycles |
-| BUSY Active Voltage        |           | 0.2   | 0.8   | V      | P F          | BUSY active, sinking 2 mA                                                                |
+| Parameter | Min | Typ | Max | Unit | Test Level | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| Input Logic High | 1.8 |  | VCC | V | P F | SDI, RST, CS, SCLK |
+| Input Logic Low | 0 |  | 0.7 | V | P F |  |
+| Input Bias Current | -10 | ±1 | +10 | µA | P | Tested at 0.0 V and VCC volts |
+| SCLK Clock Rate | 0.5 |  | 50 | MHz | D |  |
+| SCLK Pulse Width, Minimum |  | 9 |  | ns | C T |  |
+| SCLK Crosstalk on DUTx Pin |  | 30 |  | mV | C B | DCL disabled; PPMU FV enabled and forcing 0.0 V |
+| Serial Output Logic High | VCC - 0.5 |  | VCC | V | P F | SDO; sourcing 2 mA |
+| Serial Output Logic Low | 0 |  | 0.5 | V | P F | Sinking 2 mA |
+| BUSY Pull-Up Voltage | 2.3 | 2.5 | 3.5 | V | D | BUSY is an open drain output that pulls low when the SPI requires additional SCLK cycles |
+| BUSY Active Voltage |  | 0.2 | 0.8 | V | P F | BUSY active, sinking 2 mA |
 
 ## VHH DRIVER SPECIFICATIONS
 
@@ -701,77 +701,77 @@ VHH mode enabled, RCV active.
 
 Table 11.
 
-| Parameter                              | Min   | Typ   | Max   | Unit   | Test Level   | Conditions                                                                                                                                                       |
-|----------------------------------------|-------|-------|-------|--------|--------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| VHH BUFFER                             |       |       |       |        |              | VHH mode enabled, RCVx active                                                                                                                                    |
-| Voltage Range                          | 0.0   |       | 13.5  | V      | D            |                                                                                                                                                                  |
-| Output High                            | 13.5  |       |       | V      | P            | VHH level = full scale, sourcing 15 mA                                                                                                                           |
-| Output Low                             |       |       | 5.9   | V      | P            | VHH level = zero-scale, sinking 15 mA                                                                                                                            |
-| Extrapolated Offset                    | -500  |       | +500  | mV     | P            | Extrapolated from measurements at DAC Code 0x8000 (+7 V) and DAC Code 0xC000 (+12 V)                                                                             |
-| Extrapolated Offset Tempco             |       | ±0.5  |       | mV/°C  | C T          |                                                                                                                                                                  |
-| Gain                                   | 2     |       | 2.2   | V/V    | P            | Gain derived from measurements at DAC Code 0x8000 (+7 V) and DAC Code 0xC000 (+12 V); based on ideal DAC transfer function (see Table 21)                        |
-| Gain Tempco                            |       | ±25   |       | ppm/°C | C T          |                                                                                                                                                                  |
-| Resolution                             |       | 305   |       | µV     | D            |                                                                                                                                                                  |
-| INL                                    | -25   |       | +25   | mV     | P            | VHH mode enabled, RCVx active; after two point gain/offset calibration; measured over +5.9 V to +13.5 V; calibrate at Code 0x8000 (+7 V) and Code 0xC000 (+12 V) |
-| DUTGND Voltage Accuracy                |       | ±4    |       | mV     | C T          | Over ±0.1 V range; measured at end points of VHH functional range                                                                                                |
-| Output Resistance                      |       |       | 10    | Ω      | P            | ΔV/ΔI; VHH mode enabled, RCVx active; Source: VHH = +10.0 V, I = 0 mA, +15 mA Sink: VHH = +6.5 V, I = 0 mA, -15 mA                                               |
-| DC Output Current Limit Source         | +60   |       | +100  | mA     | P            | VHH mode enabled, RCVx active; VHH = +13.5 V, short HVOUT pin to +5.9 V, measure current                                                                         |
-| DC Output Current Limit Sink           | -100  |       | -60   | mA     | P            | VHH mode enabled, RCVx active, VHH = 5.9 V, short HVOUT pin to 13.5 V, measure current                                                                           |
-| VHH Rise Time (from VIL or VIH to VHH) | 163   | 163   |       | ns     | C B          | 20% to 80%, VHH mode enabled, toggle RCVx: VHH = 13.5 V, VIL = 0.0 V, VIH = 3.0 V, DATx = high; VHH = 13.5 V, VIL = 3.0 V, VIH = 4.0 V, DATx = low               |
+| Parameter | Min | Typ | Max | Unit | Test Level | Conditions |
+| - | - | - | - | - | - | - |
+| VHH BUFFER |  |  |  |  |  | VHH mode enabled, RCVx active |
+| Voltage Range | 0.0 |  | 13.5 | V | D |  |
+| Output High | 13.5 |  |  | V | P | VHH level = full scale, sourcing 15 mA |
+| Output Low |  |  | 5.9 | V | P | VHH level = zero-scale, sinking 15 mA |
+| Extrapolated Offset | -500 |  | +500 | mV | P | Extrapolated from measurements at DAC Code 0x8000 (+7 V) and DAC Code 0xC000 (+12 V) |
+| Extrapolated Offset Tempco |  | ±0.5 |  | mV/°C | C T |  |
+| Gain | 2 |  | 2.2 | V/V | P | Gain derived from measurements at DAC Code 0x8000 (+7 V) and DAC Code 0xC000 (+12 V); based on ideal DAC transfer function (see Table 21) |
+| Gain Tempco |  | ±25 |  | ppm/°C | C T |  |
+| Resolution |  | 305 |  | µV | D |  |
+| INL | -25 |  | +25 | mV | P | VHH mode enabled, RCVx active; after two point gain/offset calibration; measured over +5.9 V to +13.5 V; calibrate at Code 0x8000 (+7 V) and Code 0xC000 (+12 V) |
+| DUTGND Voltage Accuracy |  | ±4 |  | mV | C T | Over ±0.1 V range; measured at end points of VHH functional range |
+| Output Resistance |  |  | 10 | Ω | P | ΔV/ΔI; VHH mode enabled, RCVx active; Source: VHH = +10.0 V, I = 0 mA, +15 mA Sink: VHH = +6.5 V, I = 0 mA, -15 mA |
+| DC Output Current Limit Source | +60 |  | +100 | mA | P | VHH mode enabled, RCVx active; VHH = +13.5 V, short HVOUT pin to +5.9 V, measure current |
+| DC Output Current Limit Sink | -100 |  | -60 | mA | P | VHH mode enabled, RCVx active, VHH = 5.9 V, short HVOUT pin to 13.5 V, measure current |
+| VHH Rise Time (from VIL or VIH to VHH) | 163 | 163 |  | ns | C B | 20% to 80%, VHH mode enabled, toggle RCVx: VHH = 13.5 V, VIL = 0.0 V, VIH = 3.0 V, DATx = high; VHH = 13.5 V, VIL = 3.0 V, VIH = 4.0 V, DATx = low |
 
 ## SPECIFICATIONS
 
 Table 11. (Continued)
 
-| Parameter                              | Min   | Typ   | Max   | Unit   | Test Level   | Conditions                                                                                                                                                        |
-|----------------------------------------|-------|-------|-------|--------|--------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| VHH Fall Time (from VHH to VIL or VIH) |       | 30    |       | ns     | C B          | 20% to 80%, VHH mode enabled, toggle RCVx; VHH = 13.5 V, VIL = 0.0 V, VIH = 3.0 V, DATx = high; VHH = 13.5 V, VIL = 3.0 V, VIH = 4.0 V, DATx = low                |
-| Preshoot, Overshoot, and Undershoot    |       | ±40.0 |       | mV     | C B          | VHH mode enabled, toggle RCVx; VHH = 13.5 V, VIL = 0.0 V, VIH = 3.0 V, DATx = high; VHH = 13.5 V, VIL = 3.0 V, VIH = 4.0 V, DATx = low                            |
-| VIL/VIH DRIVE FUNCTION                 |       |       |       |        |              | VHH mode enabled, RCVx inactive                                                                                                                                   |
-| Voltage Range                          | -0.1  |       | +6.5  | V      | D            |                                                                                                                                                                   |
-| Offset Voltage                         | -500  |       | +500  | mV     | P            | Measured at DAC Code 0x4000 (0 V), for DATx = high and DATx = low                                                                                                 |
-| Offset Voltage Tempco                  |       | 1     |       | mV/°C  | C T          |                                                                                                                                                                   |
-| Gain                                   | 1.0   |       | 1.1   | V/V    | P            | Gain derived from measurements at DAC Code 0x4000 (0 V) and DAC Code 0xC000 (5 V); based on ideal DAC transfer function (see Table 21)                            |
-| Gain Tempco                            |       | ±75   |       | ppm/°C | C T          |                                                                                                                                                                   |
-| Resolution                             |       | 153   |       | µV     | D            |                                                                                                                                                                   |
-| INL                                    | -20   |       | +20   | mV     | P            | VHH mode enabled, RCVx inactive; after two point gain/offset calibration; measured over -0.1 V to +6.0 V; calibrate at Code 0x4000 (0 V) and Code 0xC000 (+5.0 V) |
-| DUTGND Voltage Accuracy                |       | ±2    |       | mV     | C T          | Over ±0.1 V range; measured at end points of VIH and VIL functional range                                                                                         |
-| Output Resistance                      | 46    | 48    | 50    | Ω      | P            | ΔV/ΔI; VHH mode enabled, RCVx inactive; Source: VIH = +3.0 V, I = +1 mA, +50 mA; Sink: VIL = +2.0 V; I = -1 mA, -50 mA                                            |
-| DC Output Current Limit Source         | 60    |       | 100   | mA     | P            | VHH mode enabled, RCVx inactive, VIH = +6.0 V, short HVOUT pin to -0.1 V, DATx high, measure current                                                              |
-| DC Output Current Limit Sink           | -100  |       | -60   | mA     | P            | VHH mode enabled, RCVx inactive, VIL = -0.1 V, short HVOUT pin to +6.0 V, DATx low, measure current                                                               |
-| Rise Time, VIL to VIH                  |       | 6.4   |       | ns     | C B          | 20% to 80%, VHH mode enabled, RCVx inactive, VIL = 0.0 V, VIH = 3.0 V, R LOAD > 500 Ω, toggle DATx                                                                |
-| Fall Time, VIH to VIL                  |       | 7.3   |       | ns     | C B          | 20% to 80%, VHH mode enabled, RCVx inactive, VIL = 0.0 V, VIH = 3.0 V, R LOAD > 500 Ω, toggle DATx                                                                |
-| Preshoot, Overshoot, and Undershoot    |       | ±30   |       | mV     | C B          | VHH mode enabled, RCVx inactive, VIL = 0.0 V, VIH = 3.0 V, R LOAD > 500 Ω, toggle DATx                                                                            |
+| Parameter | Min | Typ | Max | Unit | Test Level | Conditions |
+| - | - | - | - | - | - | - |
+| VHH Fall Time (from VHH to VIL or VIH) |  | 30 |  | ns | C B | 20% to 80%, VHH mode enabled, toggle RCVx; VHH = 13.5 V, VIL = 0.0 V, VIH = 3.0 V, DATx = high; VHH = 13.5 V, VIL = 3.0 V, VIH = 4.0 V, DATx = low |
+| Preshoot, Overshoot, and Undershoot |  | ±40.0 |  | mV | C B | VHH mode enabled, toggle RCVx; VHH = 13.5 V, VIL = 0.0 V, VIH = 3.0 V, DATx = high; VHH = 13.5 V, VIL = 3.0 V, VIH = 4.0 V, DATx = low |
+| VIL/VIH DRIVE FUNCTION |  |  |  |  |  | VHH mode enabled, RCVx inactive |
+| Voltage Range | -0.1 |  | +6.5 | V | D |  |
+| Offset Voltage | -500 |  | +500 | mV | P | Measured at DAC Code 0x4000 (0 V), for DATx = high and DATx = low |
+| Offset Voltage Tempco |  | 1 |  | mV/°C | C T |  |
+| Gain | 1.0 |  | 1.1 | V/V | P | Gain derived from measurements at DAC Code 0x4000 (0 V) and DAC Code 0xC000 (5 V); based on ideal DAC transfer function (see Table 21) |
+| Gain Tempco |  | ±75 |  | ppm/°C | C T |  |
+| Resolution |  | 153 |  | µV | D |  |
+| INL | -20 |  | +20 | mV | P | VHH mode enabled, RCVx inactive; after two point gain/offset calibration; measured over -0.1 V to +6.0 V; calibrate at Code 0x4000 (0 V) and Code 0xC000 (+5.0 V) |
+| DUTGND Voltage Accuracy |  | ±2 |  | mV | C T | Over ±0.1 V range; measured at end points of VIH and VIL functional range |
+| Output Resistance | 46 | 48 | 50 | Ω | P | ΔV/ΔI; VHH mode enabled, RCVx inactive; Source: VIH = +3.0 V, I = +1 mA, +50 mA; Sink: VIL = +2.0 V; I = -1 mA, -50 mA |
+| DC Output Current Limit Source | 60 |  | 100 | mA | P | VHH mode enabled, RCVx inactive, VIH = +6.0 V, short HVOUT pin to -0.1 V, DATx high, measure current |
+| DC Output Current Limit Sink | -100 |  | -60 | mA | P | VHH mode enabled, RCVx inactive, VIL = -0.1 V, short HVOUT pin to +6.0 V, DATx low, measure current |
+| Rise Time, VIL to VIH |  | 6.4 |  | ns | C B | 20% to 80%, VHH mode enabled, RCVx inactive, VIL = 0.0 V, VIH = 3.0 V, R LOAD > 500 Ω, toggle DATx |
+| Fall Time, VIH to VIL |  | 7.3 |  | ns | C B | 20% to 80%, VHH mode enabled, RCVx inactive, VIL = 0.0 V, VIH = 3.0 V, R LOAD > 500 Ω, toggle DATx |
+| Preshoot, Overshoot, and Undershoot |  | ±30 |  | mV | C B | VHH mode enabled, RCVx inactive, VIL = 0.0 V, VIH = 3.0 V, R LOAD > 500 Ω, toggle DATx |
 
 ## ALARM FUNCTIONS SPECIFICATIONS
 
 Table 12.
 
-| Parameter                    | Min   | Typ   | Max   | Unit   | Test Level   | Test Conditions/Comments                                                                                                                         |
-|------------------------------|-------|-------|-------|--------|--------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
-| DC CHARACTERISTICS           |       |       |       |        |              |                                                                                                                                                  |
-| Overvoltage Detect (OVD)     |       |       |       |        |              | See Figure 136                                                                                                                                   |
-| Programmable Voltage Range   | -2.5  |       | +7.5  | V      | D            |                                                                                                                                                  |
-| Uncalibrated Error at -2.0 V | -200  |       | +200  | mV     | P            | Measured at DAC Code 0x0CCC (-2.0 V); OVD comparators not guaranteed to function as specified if VDUTx is outside absolute maximum voltage range |
-| Uncalibrated Error at +7.0 V | -450  |       | +450  | mV     | P            | Measured at DAC Code 0xF333 (+7.0 V)                                                                                                             |
+| Parameter | Min | Typ | Max | Unit | Test Level | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| DC CHARACTERISTICS |  |  |  |  |  |  |
+| Overvoltage Detect (OVD) |  |  |  |  |  | See Figure 136 |
+| Programmable Voltage Range | -2.5 |  | +7.5 | V | D |  |
+| Uncalibrated Error at -2.0 V | -200 |  | +200 | mV | P | Measured at DAC Code 0x0CCC (-2.0 V); OVD comparators not guaranteed to function as specified if VDUTx is outside absolute maximum voltage range |
+| Uncalibrated Error at +7.0 V | -450 |  | +450 | mV | P | Measured at DAC Code 0xF333 (+7.0 V) |
 
 ## SPECIFICATIONS
 
 ## Table 12. (Continued)
 
-| Parameter                    | Min   | Typ   | Max   | Unit   | Test Level   | Test Conditions/Comments                                                                                                           |
-|------------------------------|-------|-------|-------|--------|--------------|------------------------------------------------------------------------------------------------------------------------------------|
-| Offset Voltage Tempco        |       | ±0.5  |       | mV/°C  | C T          | Gain derived from measurements at DAC Code 0x4000 and DAC Code 0xC000                                                              |
-| Gain                         |       | 1.045 |       | V/V    | C T          |                                                                                                                                    |
-| Hysteresis                   |       | 125   |       | mV     | C T          |                                                                                                                                    |
-| Thermal Alarm                |       |       |       |        |              | See Figure 136                                                                                                                     |
-| Setpoint Error               |       | ±10   |       | °C     | C T          | Relative to default value, 100°C                                                                                                   |
-| Thermal Hysteresis           |       | -15   |       | °C     | C T          |                                                                                                                                    |
-| PPMU Clamp Alarm             |       |       |       |        |              | See Figure 136 and Table 29 for electrical characteristics                                                                         |
-| ALARM Output Characteristics |       |       |       |        |              |                                                                                                                                    |
-| Off State Leakage            |       | 10    | 500   | nA     | P            | Disable alarm, apply 2.5 V to ALARM pin, measure leakage current                                                                   |
-| Max On Voltage at100 µA      |       | 0.1   | 0.7   | V      | P            | Activate alarm, force 100 µA into ALARM pin, measure active alarm voltage                                                          |
-| Propagation Delay            |       | 1.5   |       | µs     | C B          | For OVD_HI: VDUTx: 0 V to 6 V swing, OVDH = +3.0 V, OVDL = -1.0 V For OVD_LO: VDUTx: 0 V to 6 V swing, OVDH = +7.0 V, OVDL= +3.0 V |
+| Parameter | Min | Typ | Max | Unit | Test Level | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| Offset Voltage Tempco |  | ±0.5 |  | mV/°C | C T | Gain derived from measurements at DAC Code 0x4000 and DAC Code 0xC000 |
+| Gain |  | 1.045 |  | V/V | C T |  |
+| Hysteresis |  | 125 |  | mV | C T |  |
+| Thermal Alarm |  |  |  |  |  | See Figure 136 |
+| Setpoint Error |  | ±10 |  | °C | C T | Relative to default value, 100°C |
+| Thermal Hysteresis |  | -15 |  | °C | C T |  |
+| PPMU Clamp Alarm |  |  |  |  |  | See Figure 136 and Table 29 for electrical characteristics |
+| ALARM Output Characteristics |  |  |  |  |  |  |
+| Off State Leakage |  | 10 | 500 | nA | P | Disable alarm, apply 2.5 V to ALARM pin, measure leakage current |
+| Max On Voltage at100 µA |  | 0.1 | 0.7 | V | P | Activate alarm, force 100 µA into ALARM pin, measure active alarm voltage |
+| Propagation Delay |  | 1.5 |  | µs | C B | For OVD_HI: VDUTx: 0 V to 6 V swing, OVDH = +3.0 V, OVDL = -1.0 V For OVD_LO: VDUTx: 0 V to 6 V swing, OVDH = +7.0 V, OVDL= +3.0 V |
 
 ## SPI TIMING DETAILS
 
@@ -803,61 +803,61 @@ Figure 7. SPI Readout Instruction (Subsequent to Read Request)
 
 Table 13. SPI Detailed Timing Requirements
 
-| Parameter   | Min   | Max   | Unit   | Test Level   | Description                                                                                                                                                                                                                                                                                                                                                                          |
-|-------------|-------|-------|--------|--------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| f CLK       | 0.5   | 50    | MHz    | C T          | SCLK operating frequency.                                                                                                                                                                                                                                                                                                                                                            |
-| t CH        | 9     |       | ns     | C T          | SCLK high time.                                                                                                                                                                                                                                                                                                                                                                      |
-| t CL        | 9     |       | ns     | C T          | SCLK low time.                                                                                                                                                                                                                                                                                                                                                                       |
-| t CSAS      | 3     |       | ns     | C T          | Setup of CS to rising SCLK at assert.                                                                                                                                                                                                                                                                                                                                                |
-| t CSAH      | 3     |       | ns     | C T          | Hold of CS to rising SCLK at assert.                                                                                                                                                                                                                                                                                                                                                 |
-| t CSRS      | 3     |       | ns     | C T          | Setup of CS to rising SCLK at release.                                                                                                                                                                                                                                                                                                                                               |
-| t CSRH      | 3     |       | ns     | C T          | Hold of CS to rising SCLK at release.                                                                                                                                                                                                                                                                                                                                                |
-|             | 4     |       | ns     | C T          | Hold of CS release prior to rising SCLK. This parameter is critical only if the number of SCLK cycles from the previous release of CS is the minimum specified by the t CSAM parameter.                                                                                                                                                                                              |
-| t CSO       |       | 6     | ns     | C T          | Delay from CS assert to SDO active.                                                                                                                                                                                                                                                                                                                                                  |
-| t CSZ       |       | 10    | ns     | C T          | Delay from CS release to SDO high-Z, depends greatly on external pin loading.                                                                                                                                                                                                                                                                                                        |
-| t CSAM      | 3     |       | Cycles | C T          | Width of CS release between consecutive assertions of CS. This parameter is specified in units of SCLK cycles, more specifically in terms of rising edges of the SCLK input.                                                                                                                                                                                                         |
-| t DS        | 3     |       | ns     | C T          | Setup of SDI data prior to rising SCLK.                                                                                                                                                                                                                                                                                                                                              |
-| t DH        | 4     |       | ns     | C T          | Hold of SDI data following rising SCLK.                                                                                                                                                                                                                                                                                                                                              |
-| t DO        |       | 12    | ns     | C T          | Delay of SDO data from rising SCLK.                                                                                                                                                                                                                                                                                                                                                  |
-| t BUSA      |       | 12    | ns     | C T          | Delay of BUSY assert from first rising SCLK following a valid CS release or an asynchronous RSTb release.                                                                                                                                                                                                                                                                            |
-| t BUSW      | 3     | 26    | Cycles | C T          | Width of BUSY assert. To ensure proper SPI operation, the SCLK must be provided for as long as BUSY remains asserted. Note that the number of SCLK cycles within any BUSY period is variable but deterministic and is based on the previous SPI write instruction type. See the Use of the SPI BUSY Pin section and Figure 2, Figure 4, Figure 5, and Table 18 for more information. |
-| t BUSR      |       | 12    | ns     | C T          | Delay of BUSY release from first rising SCLK, satisfying the requirements detailed in the Use of the SPI BUSY Pin section.                                                                                                                                                                                                                                                           |
-| t RMIN      | 10    |       | ns     | C T          | Width of asynchronous RST assert.                                                                                                                                                                                                                                                                                                                                                    |
-| t RS        | 3     |       | ns     | C T          | Setup of RST to rising SCLK at release.                                                                                                                                                                                                                                                                                                                                              |
+| Parameter | Min | Max | Unit | Test Level | Description |
+| - | - | - | - | - | - |
+| f CLK | 0.5 | 50 | MHz | C T | SCLK operating frequency. |
+| t CH | 9 |  | ns | C T | SCLK high time. |
+| t CL | 9 |  | ns | C T | SCLK low time. |
+| t CSAS | 3 |  | ns | C T | Setup of CS to rising SCLK at assert. |
+| t CSAH | 3 |  | ns | C T | Hold of CS to rising SCLK at assert. |
+| t CSRS | 3 |  | ns | C T | Setup of CS to rising SCLK at release. |
+| t CSRH | 3 |  | ns | C T | Hold of CS to rising SCLK at release. |
+|  | 4 |  | ns | C T | Hold of CS release prior to rising SCLK. This parameter is critical only if the number of SCLK cycles from the previous release of CS is the minimum specified by the t CSAM parameter. |
+| t CSO |  | 6 | ns | C T | Delay from CS assert to SDO active. |
+| t CSZ |  | 10 | ns | C T | Delay from CS release to SDO high-Z, depends greatly on external pin loading. |
+| t CSAM | 3 |  | Cycles | C T | Width of CS release between consecutive assertions of CS. This parameter is specified in units of SCLK cycles, more specifically in terms of rising edges of the SCLK input. |
+| t DS | 3 |  | ns | C T | Setup of SDI data prior to rising SCLK. |
+| t DH | 4 |  | ns | C T | Hold of SDI data following rising SCLK. |
+| t DO |  | 12 | ns | C T | Delay of SDO data from rising SCLK. |
+| t BUSA |  | 12 | ns | C T | Delay of BUSY assert from first rising SCLK following a valid CS release or an asynchronous RSTb release. |
+| t BUSW | 3 | 26 | Cycles | C T | Width of BUSY assert. To ensure proper SPI operation, the SCLK must be provided for as long as BUSY remains asserted. Note that the number of SCLK cycles within any BUSY period is variable but deterministic and is based on the previous SPI write instruction type. See the Use of the SPI BUSY Pin section and Figure 2, Figure 4, Figure 5, and Table 18 for more information. |
+| t BUSR |  | 12 | ns | C T | Delay of BUSY release from first rising SCLK, satisfying the requirements detailed in the Use of the SPI BUSY Pin section. |
+| t RMIN | 10 |  | ns | C T | Width of asynchronous RST assert. |
+| t RS | 3 |  | ns | C T | Setup of RST to rising SCLK at release. |
 
 ## SPECIFICATIONS
 
 Table 13. SPI Detailed Timing Requirements (Continued)
 
-| Parameter   |   Min | Max   | Unit   | Test Level   | Description                                                                                                                                                                                                                                                                                                            |
-|-------------|-------|-------|--------|--------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| t SPI       |    29 |       | Cycles | C T          | Number of SCLK rising edge cycles per SPI word write plus the additional t CSAM requirement.                                                                                                                                                                                                                           |
-| t DAC       |     5 | 10    | μs     | S            | Settling time of analog DAC levels to ±0.5 LSB relative to the beginning of the DAC deglitch period, which begins x SCLK cycles following the release of CS and four SCLK cycles prior to the release of the BUSY pin. The number of SCLK cycles, x, is defined by Table 18. Also see Figure 126 for more information. |
+| Parameter | Min | Max | Unit | Test Level | Description |
+| - | - | - | - | - | - |
+| t SPI | 29 |  | Cycles | C T | Number of SCLK rising edge cycles per SPI word write plus the additional t CSAM requirement. |
+| t DAC | 5 | 10 | μs | S | Settling time of analog DAC levels to ±0.5 LSB relative to the beginning of the DAC deglitch period, which begins x SCLK cycles following the release of CS and four SCLK cycles prior to the release of the BUSY pin. The number of SCLK cycles, x, is defined by Table 18. Also see Figure 126 for more information. |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
 Table 14. Absolute Maximum Ratings
 
-| Parameter                                 | Rating                 |
-|-------------------------------------------|------------------------|
-| Supply Voltages                           |                        |
-| Positive Supply Voltage (VDD to PGND)     | -0.5 V to +11.0 V      |
-| Positive VCC Supply Voltage (VCC to DGND) | -0.5 V to +4.0 V       |
-| Negative Supply Voltage (VSS to PGND)     | -6.5 V to +0.5 V       |
-| Supply Voltage Difference (VDD to VSS)    | -1.0 V to +17.0 V      |
-| Reference Ground (DUTGND to AGND)         | -0.5 V to +0.5 V       |
-| VPLUS Supply Voltage (VPLUS to PGND)      | -0.5 V to +19.0 V      |
-| Supply Sequence or Dropout Condition 1    |                        |
-| Input/Output Voltages                     |                        |
-| Analog Input Common-Mode Voltage          | VSS to VDD             |
-| DUTx Output Short Circuit Voltage 2       | -3.0 V to +8.0 V       |
+| Parameter | Rating |
+| - | - |
+| Supply Voltages |  |
+| Positive Supply Voltage (VDD to PGND) | -0.5 V to +11.0 V |
+| Positive VCC Supply Voltage (VCC to DGND) | -0.5 V to +4.0 V |
+| Negative Supply Voltage (VSS to PGND) | -6.5 V to +0.5 V |
+| Supply Voltage Difference (VDD to VSS) | -1.0 V to +17.0 V |
+| Reference Ground (DUTGND to AGND) | -0.5 V to +0.5 V |
+| VPLUS Supply Voltage (VPLUS to PGND) | -0.5 V to +19.0 V |
+| Supply Sequence or Dropout Condition 1 |  |
+| Input/Output Voltages |  |
+| Analog Input Common-Mode Voltage | VSS to VDD |
+| DUTx Output Short Circuit Voltage 2 | -3.0 V to +8.0 V |
 | High Speed Input Voltage Absolute Range 3 | -0.5 V to VTTC + 0.5 V |
-| High Speed Differential Input Voltage 3   | -1.0 V to +1.0 V       |
-| DUTx I/O Pin Current                      |                        |
-| DCL Maximum Short-Circuit Current 4       | ±140 mA                |
-| Temperature                               |                        |
-| Operating Temperature, Junction           | 125°C                  |
-| Storage Temperature Range                 | -65°C to +150°C        |
+| High Speed Differential Input Voltage 3 | -1.0 V to +1.0 V |
+| DUTx I/O Pin Current |  |
+| DCL Maximum Short-Circuit Current 4 | ±140 mA |
+| Temperature |  |
+| Operating Temperature, Junction | 125°C |
+| Storage Temperature Range | -65°C to +150°C |
 
 - 2 RLOAD = 0 Ω, VDUTx continuous short-circuit condition (VIH, VIL, VIT), high-Z, VCOM, and clamp modes).
 - 3 DAT, DAT, RCV, RCV, RSOURCE = 0 Ω.
@@ -871,21 +871,21 @@ Stresses at or above those listed under Absolute Maximum Ratings may cause perma
 
 Table 15. Thermal Resistance
 
-| Package Type   |    |   θ JA |    | θ JC   | Unit   |
-|----------------|----|--------|----|--------|--------|
-| Airflow        |  0 |      1 |  2 |        | m/s    |
-| LFCSP          | 45 |     40 | 37 | 1      | °C/W   |
+| Package Type |  | θ JA |  | θ JC | Unit |
+| - | - | - | - | - | - |
+| Airflow | 0 | 1 | 2 |  | m/s |
+| LFCSP | 45 | 40 | 37 | 1 | °C/W |
 
 ## Table 16. Explanation of Test Levels
 
-| Test Level   | Description                                 |
-|--------------|---------------------------------------------|
-| D            | Definition                                  |
-| S            | Design verification simulation              |
-| P            | 100% production tested                      |
-| P F          | Functionally checked during production test |
-| C T          | Characterized on tester                     |
-| C B          | Characterized on bench                      |
+| Test Level | Description |
+| - | - |
+| D | Definition |
+| S | Design verification simulation |
+| P | 100% production tested |
+| P F | Functionally checked during production test |
+| C T | Characterized on tester |
+| C B | Characterized on bench |
 
 ## ESD CAUTION
 
@@ -901,107 +901,107 @@ Figure 8. LFCSP Pin Configuration
 
 Table 17. Pin Function Descriptions
 
-| Pin   | Mnemonic       | Description                                                                   |
-|-------|----------------|-------------------------------------------------------------------------------|
-| EP    | Exposed Paddle | Exposed paddle is internally connected via high impedance to VSS (substrate). |
-| 1     | VDD_THERM      | Temperature Sensor VDD Supply.                                                |
-| 2     | PPMU_S1        | PPMU External Sense Connect, Channel 1.                                       |
-| 3     | THERM          | Temperature Sensor Analog Output.                                             |
-| 4     | DAT1           | High Speed Data Input, Channel 1.                                             |
-| 5     | DAT1           | High Speed Data Input Complement, Channel 1.                                  |
-| 6     | NC             | This pin is open. No internal connection.                                     |
-| 7     | RCV1           | High Speed Receive Input, Channel 1.                                          |
-| 8     | RCV            | High Speed Receive Input Complement, Channel 1.                               |
-| 9     | SCAP1          | PPMU External Compensation Capacitor, Channel 1.                              |
-| 10    | FFCAPB1        | PPMU External Feed Forward Capacitor Pin B, Channel 1.                        |
-| 11    | FFCAPA1        | PPMU External Feed Forward Capacitor Pin A, Channel 1.                        |
-| 12    | CMPL1          | High Speed Comparator Low Output, Channel 1.                                  |
-| 13    | CMPL1          | High Speed Comparator Low Output Complement, Channel 1.                       |
-| 14    | VTTC1          | Comparator Supply Termination, Channel 1.                                     |
-| 15    | CMPH1          | High Speed Comparator High Output Complement, Channel 1.                      |
-| 16    | CMPH1          | High Speed Comparator High Output, Channel 1.                                 |
-| 17    | PGND           | Power Ground.                                                                 |
-| 18    | VDD            | VDD Supply.                                                                   |
-| 19    | VSS            | VSS Supply.                                                                   |
-| 20    | PPMU_CMPH1     | PPMU Go/No-Go Comparator High Output, Channel 1.                              |
-| 21    | AGND           | Analog Ground.                                                                |
-| 22    | AGND           | Analog Ground.                                                                |
-| 23    | PPMU_CMPL1     | PPMU Go/No-Go Comparator Low Output, Channel 1.                               |
-| 24    | PPMU_MEAS1     | PPMU Analog Measure Output, Channel 1.                                        |
-| 25    | DGND           | Digital Logic Ground.                                                         |
-| 26    | DUTGND         | DUT Ground Sense Input.                                                       |
+| Pin | Mnemonic | Description |
+| - | - | - |
+| EP | Exposed Paddle | Exposed paddle is internally connected via high impedance to VSS (substrate). |
+| 1 | VDD_THERM | Temperature Sensor VDD Supply. |
+| 2 | PPMU_S1 | PPMU External Sense Connect, Channel 1. |
+| 3 | THERM | Temperature Sensor Analog Output. |
+| 4 | DAT1 | High Speed Data Input, Channel 1. |
+| 5 | DAT1 | High Speed Data Input Complement, Channel 1. |
+| 6 | NC | This pin is open. No internal connection. |
+| 7 | RCV1 | High Speed Receive Input, Channel 1. |
+| 8 | RCV | High Speed Receive Input Complement, Channel 1. |
+| 9 | SCAP1 | PPMU External Compensation Capacitor, Channel 1. |
+| 10 | FFCAPB1 | PPMU External Feed Forward Capacitor Pin B, Channel 1. |
+| 11 | FFCAPA1 | PPMU External Feed Forward Capacitor Pin A, Channel 1. |
+| 12 | CMPL1 | High Speed Comparator Low Output, Channel 1. |
+| 13 | CMPL1 | High Speed Comparator Low Output Complement, Channel 1. |
+| 14 | VTTC1 | Comparator Supply Termination, Channel 1. |
+| 15 | CMPH1 | High Speed Comparator High Output Complement, Channel 1. |
+| 16 | CMPH1 | High Speed Comparator High Output, Channel 1. |
+| 17 | PGND | Power Ground. |
+| 18 | VDD | VDD Supply. |
+| 19 | VSS | VSS Supply. |
+| 20 | PPMU_CMPH1 | PPMU Go/No-Go Comparator High Output, Channel 1. |
+| 21 | AGND | Analog Ground. |
+| 22 | AGND | Analog Ground. |
+| 23 | PPMU_CMPL1 | PPMU Go/No-Go Comparator Low Output, Channel 1. |
+| 24 | PPMU_MEAS1 | PPMU Analog Measure Output, Channel 1. |
+| 25 | DGND | Digital Logic Ground. |
+| 26 | DUTGND | DUT Ground Sense Input. |
 
 ## PIN CONFIGURATION AND FUNCTION DESCRIPTIONS
 
 Table 17. Pin Function Descriptions (Continued)
 
-|   Pin | Mnemonic   | Description                                                         |
-|-------|------------|---------------------------------------------------------------------|
-|    27 | ALARM      | Fault Alarm Open Drain Output.                                      |
-|    28 | VSS        | VSS Supply.                                                         |
-|    29 | DGND       | Digital Logic Ground.                                               |
-|    30 | CS         | Serial Programmable Interface (SPI) Chip Select Input (Active Low). |
-|    31 | BUSY       | Serial Programmable Interface (SPI) Busy Output (Active Low).       |
-|    32 | SDO        | Serial Programmable Interface (SPI) Serial Data Output.             |
-|    33 | SCLK       | Serial Programmable Interface (SPI) Clock Input.                    |
-|    34 | SDI        | Serial Programmable Interface (SPI) Serial Data Input.              |
-|    35 | VCC        | VCC Supply.                                                         |
-|    36 | VDD        | VDD Supply.                                                         |
-|    37 | RST        | Reset Input (Active Low).                                           |
-|    38 | VREF       | DAC Precision +5.0 V Reference Input.                               |
-|    39 | VREFGND    | DAC Precision +0.0 V Reference Input.                               |
-|    40 | PPMU_MEAS0 | PPMU Analog Measure Output, Channel 0.                              |
-|    41 | PPMU_CMPL0 | PPMU Go/No-Go Comparator Low Output, Channel 0.                     |
-|    42 | AGND       | Analog Ground.                                                      |
-|    43 | AGND       | Analog Ground.                                                      |
-|    44 | PPMU_CMPH0 | PPMU Go/No-go Comparator High Output, Channel 0.                    |
-|    45 | VSS        | VSS Supply.                                                         |
-|    46 | VDD        | VDD Supply.                                                         |
-|    47 | PGND       | Power Ground.                                                       |
-|    48 | CMPH0      | High Speed Comparator High Output, Channel 0.                       |
-|    49 | CMPH0      | High Speed Comparator High Output Complement, Channel 0.            |
-|    50 | VTTC0      | Comparator Supply Termination, Channel 0.                           |
-|    51 | CMPL0      | High Speed Comparator Low Output Complement, Channel 0.             |
-|    52 | CMPL0      | High Speed Comparator Low Output, Channel 0.                        |
-|    53 | FFCAPA0    | PPMU External Feed Forward Capacitor Pin A, Channel 0.              |
-|    54 | FFCAPB0    | PPMU External Feed Forward Capacitor Pin B, Channel 0.              |
-|    55 | SCAP0      | PPMU External Compensation Capacitor, Channel 0.                    |
-|    56 | RCV0       | High Speed Receive Input Complement, Channel 0.                     |
-|    57 | RCV0       | High Speed Receive Input, Channel 0.                                |
-|    58 | NC         | This pin is open. No internal connection.                           |
-|    59 | DAT0       | High Speed Data Input Complement, Channel 0.                        |
-|    60 | DAT0       | High Speed Data Input, Channel 0.                                   |
-|    61 | HVOUT      | VHH Output Pin.                                                     |
-|    62 | PPMU_S0    | PPMU External Sense Connect, Channel 0.                             |
-|    63 | VPLUS      | VPLUS Supply.                                                       |
-|    64 | VSS        | VSS Supply.                                                         |
-|    65 | PMU_S0     | System PMU Sense Input, Channel 0.                                  |
-|    66 | VDD        | VDD Supply.                                                         |
-|    67 | VDDO0      | VDD Supply, Driver Output Stage, Channel 0.                         |
-|    68 | DUT0       | DUT Pin, Channel 0.                                                 |
-|    69 | VSSO0 VSS  | VSS Supply, Driver Output Stage, Channel 0. VSS Supply.             |
-|    70 |            |                                                                     |
+| Pin | Mnemonic | Description |
+| - | - | - |
+| 27 | ALARM | Fault Alarm Open Drain Output. |
+| 28 | VSS | VSS Supply. |
+| 29 | DGND | Digital Logic Ground. |
+| 30 | CS | Serial Programmable Interface (SPI) Chip Select Input (Active Low). |
+| 31 | BUSY | Serial Programmable Interface (SPI) Busy Output (Active Low). |
+| 32 | SDO | Serial Programmable Interface (SPI) Serial Data Output. |
+| 33 | SCLK | Serial Programmable Interface (SPI) Clock Input. |
+| 34 | SDI | Serial Programmable Interface (SPI) Serial Data Input. |
+| 35 | VCC | VCC Supply. |
+| 36 | VDD | VDD Supply. |
+| 37 | RST | Reset Input (Active Low). |
+| 38 | VREF | DAC Precision +5.0 V Reference Input. |
+| 39 | VREFGND | DAC Precision +0.0 V Reference Input. |
+| 40 | PPMU_MEAS0 | PPMU Analog Measure Output, Channel 0. |
+| 41 | PPMU_CMPL0 | PPMU Go/No-Go Comparator Low Output, Channel 0. |
+| 42 | AGND | Analog Ground. |
+| 43 | AGND | Analog Ground. |
+| 44 | PPMU_CMPH0 | PPMU Go/No-go Comparator High Output, Channel 0. |
+| 45 | VSS | VSS Supply. |
+| 46 | VDD | VDD Supply. |
+| 47 | PGND | Power Ground. |
+| 48 | CMPH0 | High Speed Comparator High Output, Channel 0. |
+| 49 | CMPH0 | High Speed Comparator High Output Complement, Channel 0. |
+| 50 | VTTC0 | Comparator Supply Termination, Channel 0. |
+| 51 | CMPL0 | High Speed Comparator Low Output Complement, Channel 0. |
+| 52 | CMPL0 | High Speed Comparator Low Output, Channel 0. |
+| 53 | FFCAPA0 | PPMU External Feed Forward Capacitor Pin A, Channel 0. |
+| 54 | FFCAPB0 | PPMU External Feed Forward Capacitor Pin B, Channel 0. |
+| 55 | SCAP0 | PPMU External Compensation Capacitor, Channel 0. |
+| 56 | RCV0 | High Speed Receive Input Complement, Channel 0. |
+| 57 | RCV0 | High Speed Receive Input, Channel 0. |
+| 58 | NC | This pin is open. No internal connection. |
+| 59 | DAT0 | High Speed Data Input Complement, Channel 0. |
+| 60 | DAT0 | High Speed Data Input, Channel 0. |
+| 61 | HVOUT | VHH Output Pin. |
+| 62 | PPMU_S0 | PPMU External Sense Connect, Channel 0. |
+| 63 | VPLUS | VPLUS Supply. |
+| 64 | VSS | VSS Supply. |
+| 65 | PMU_S0 | System PMU Sense Input, Channel 0. |
+| 66 | VDD | VDD Supply. |
+| 67 | VDDO0 | VDD Supply, Driver Output Stage, Channel 0. |
+| 68 | DUT0 | DUT Pin, Channel 0. |
+| 69 | VSSO0 VSS | VSS Supply, Driver Output Stage, Channel 0. VSS Supply. |
+| 70 |  |  |
 
 ## PIN CONFIGURATION AND FUNCTION DESCRIPTIONS
 
 Table 17. Pin Function Descriptions (Continued)
 
-|   Pin | Mnemonic   | Description                                 |
-|-------|------------|---------------------------------------------|
-|    71 | PGND       | Power Ground.                               |
-|    72 | VDD        | VDD Supply.                                 |
-|    73 | VSS        | VSS Supply.                                 |
-|    74 | AGND       | Analog Ground.                              |
-|    75 | VSS        | VSS Supply.                                 |
-|    76 | VDD        | VDD Supply.                                 |
-|    77 | PGND       | Power Ground.                               |
-|    78 | VSS        | VSS Supply.                                 |
-|    79 | VSSO1      | VSS Supply, Driver Output Stage, Channel 1. |
-|    80 | DUT1       | DUT Pin, Channel 1.                         |
-|    81 | VDDO1      | VDD Supply, Driver Output Stage, Channel 1. |
-|    82 | VDD        | VDD Supply.                                 |
-|    83 | PMU_S1     | System PMU Sense Input, Channel 1.          |
-|    84 | VSS        | VSS Supply.                                 |
+| Pin | Mnemonic | Description |
+| - | - | - |
+| 71 | PGND | Power Ground. |
+| 72 | VDD | VDD Supply. |
+| 73 | VSS | VSS Supply. |
+| 74 | AGND | Analog Ground. |
+| 75 | VSS | VSS Supply. |
+| 76 | VDD | VDD Supply. |
+| 77 | PGND | Power Ground. |
+| 78 | VSS | VSS Supply. |
+| 79 | VSSO1 | VSS Supply, Driver Output Stage, Channel 1. |
+| 80 | DUT1 | DUT Pin, Channel 1. |
+| 81 | VDDO1 | VDD Supply, Driver Output Stage, Channel 1. |
+| 82 | VDD | VDD Supply. |
+| 83 | PMU_S1 | System PMU Sense Input, Channel 1. |
+| 84 | VSS | VSS Supply. |
 
 ## TYPICAL PERFORMANCE CHARACTERISTICS
 
@@ -1471,17 +1471,17 @@ After the ADATE318 releases the BUSY pin, the SCLK may again be stopped to preve
 
 ## Table 18. BUSY Minimum SCLK Cycle Requirements
 
-| SPI Instruction Type                                                     | Calibration Engine 1   |   Maximum t BUSW (SCLK Cycles) |
-|--------------------------------------------------------------------------|------------------------|--------------------------------|
-| Following the Release of the Asynchronous Reset Pin (Hardware Reset)     | X                      |                             64 |
-| Following Assertion of the SPI_RESET Control Bit (Software Reset)        | X                      |                             64 |
-| No Operation (NOP) Instruction                                           | X                      |                              3 |
-| Read Request to Any Valid ADATE318 Address and/or Channel (0x00 - 0x7F)  | X                      |                              3 |
-| Single/Double Channel Write Request to Any Valid ADATE318 Address ≥ 0x10 | X                      |                              3 |
-| Single Channel Write Request to Any DAC (ADDR 0x01 - ADDR 0x0E)          | Disabled               |                             10 |
-| Double Channel Write Request to Any DAC (ADDR 0x01 - ADDR 0x0E)          | Disabled               |                             16 |
-| Single Channel Write Request to Any DAC (ADDR 0x01 - ADDR 0x0E)          | Enabled                |                             20 |
-| Double Channel Write Request to Any DAC (ADDR 0x01 - ADDR 0x0E)          | Enabled                |                             26 |
+| SPI Instruction Type | Calibration Engine 1 | Maximum t BUSW (SCLK Cycles) |
+| - | - | - |
+| Following the Release of the Asynchronous Reset Pin (Hardware Reset) | X | 64 |
+| Following Assertion of the SPI_RESET Control Bit (Software Reset) | X | 64 |
+| No Operation (NOP) Instruction | X | 3 |
+| Read Request to Any Valid ADATE318 Address and/or Channel (0x00 - 0x7F) | X | 3 |
+| Single/Double Channel Write Request to Any Valid ADATE318 Address ≥ 0x10 | X | 3 |
+| Single Channel Write Request to Any DAC (ADDR 0x01 - ADDR 0x0E) | Disabled | 10 |
+| Double Channel Write Request to Any DAC (ADDR 0x01 - ADDR 0x0E) | Disabled | 16 |
+| Single Channel Write Request to Any DAC (ADDR 0x01 - ADDR 0x0E) | Enabled | 20 |
+| Double Channel Write Request to Any DAC (ADDR 0x01 - ADDR 0x0E) | Enabled | 26 |
 
 1 X = don't care.
 
@@ -1526,122 +1526,122 @@ Figure 115. SPI Word Definition
 
 Table 19. SPI Register Memory Map
 
-| CH[1:0] 1, 2   | ADDR[6:0]    | R/W 1   | DATA[15:0] 1, 3   | Register Description                     | Reset Value 1   |
-|----------------|--------------|---------|-------------------|------------------------------------------|-----------------|
-| XX             | 0x00         | X       | XXXX              | No operation (NOP)                       | XXXX            |
-| CC             | 0x01         | R/W     | DDDD              | VIH DAC level (reset value = 0.0 V)      | 0x4000          |
-| CC             | 0x02         | R/W     | DDDD              | VIT/VCOM DAC level (reset value = 0.0 V) | 0x4000          |
-| CC             | 0x03         | R/W     | DDDD              | VIL DAC level (reset value = 0.0 V)      | 0x4000          |
-| CC             | 0x04         | R/W     | DDDD              | VOH DAC level (reset value = +0.5 V))    | 0x4CCC          |
-| CC             | 0x05         | R/W     | DDDD              | VOL DAC level (reset value = -0.5 V)     | 0x3333          |
-| CC             | 0x06         | R/W     | DDDD              | VCH DAC level (reset value = +7.5 V)     | 0xFFFF          |
-| CC             | 0x07         | R/W     | DDDD              | VCL DAC level (reset value = -2.5 V)     | 0x0000          |
-| CC             | 0x08         | R/W     | DDDD              | VIOH DAC level (reset value = 50 μA)     | 0x4040          |
-| CC             | 0x09         | R/W     | DDDD              | VIOL DAC level (reset value = 50 μA)     | 0x4040          |
-| CC             | 0x0A         | R/W     | DDDD              | PPMU DAC level (reset value = 0.0 V)     | 0x4000          |
-| 01             | 0x0B         | R/W     | DDDD              | VHH DAC level (reset value = 0.0 V)      | 0x2666          |
-| 01             | 0x0C         | R/W     | DDDD              | OVDH DAC level (reset value = +7.5 V)    | 0xFFFF          |
-| 01             | 0x0D         | R/W     | DDDD              | OVDL DAC level (reset value = -2.5 V)    | 0x0000          |
-| 01             | 0x0E         | R/W     | DDDD              | Spare DAC level (reset value = 0.0 V)    | 0x4000          |
-| XX             | 0x0F         | X       | XXXX              | Reserved                                 | XXXX            |
-| XX             | 0x10         | X       | XXXX              | No operation (NOP)                       | XXXX            |
-| CC             | 0x11         | R/W     | DDDD              | DAC control register                     | 0x0000          |
-| 01             | 0x12         | R/W     | DDDD              | SPI control register                     | 0x0000          |
-| XX             | 0x13 to 0x17 | X       | XXXX              | Reserved                                 | XXXX            |
-| 01             | 0x18         | R/W     | DDDD              | VHH control register                     | 0x0000          |
-| CC             | 0x19         | R/W     | DDDD              | DCL control register                     | 0x0080          |
-| CC             | 0x1A         | R/W     | DDDD              | PPMU control register                    | 0x0000          |
-| CC             | 0x1B         | R/W     | DDDD              | PPMU MEAS control register               | 0x0000          |
-| CC             | 0x1C         | R/W     | DDDD              | CMP control register                     | 0x07FE          |
-| CC             | 0x1D         | R/W     | DDDD              | ALARM mask register                      | 0x0045          |
-| CC             | 0x1E         | R       | DDDD              | ALARM state register                     | 0x0000          |
+| CH[1:0] 1, 2 | ADDR[6:0] | R/W 1 | DATA[15:0] 1, 3 | Register Description | Reset Value 1 |
+| - | - | - | - | - | - |
+| XX | 0x00 | X | XXXX | No operation (NOP) | XXXX |
+| CC | 0x01 | R/W | DDDD | VIH DAC level (reset value = 0.0 V) | 0x4000 |
+| CC | 0x02 | R/W | DDDD | VIT/VCOM DAC level (reset value = 0.0 V) | 0x4000 |
+| CC | 0x03 | R/W | DDDD | VIL DAC level (reset value = 0.0 V) | 0x4000 |
+| CC | 0x04 | R/W | DDDD | VOH DAC level (reset value = +0.5 V)) | 0x4CCC |
+| CC | 0x05 | R/W | DDDD | VOL DAC level (reset value = -0.5 V) | 0x3333 |
+| CC | 0x06 | R/W | DDDD | VCH DAC level (reset value = +7.5 V) | 0xFFFF |
+| CC | 0x07 | R/W | DDDD | VCL DAC level (reset value = -2.5 V) | 0x0000 |
+| CC | 0x08 | R/W | DDDD | VIOH DAC level (reset value = 50 μA) | 0x4040 |
+| CC | 0x09 | R/W | DDDD | VIOL DAC level (reset value = 50 μA) | 0x4040 |
+| CC | 0x0A | R/W | DDDD | PPMU DAC level (reset value = 0.0 V) | 0x4000 |
+| 01 | 0x0B | R/W | DDDD | VHH DAC level (reset value = 0.0 V) | 0x2666 |
+| 01 | 0x0C | R/W | DDDD | OVDH DAC level (reset value = +7.5 V) | 0xFFFF |
+| 01 | 0x0D | R/W | DDDD | OVDL DAC level (reset value = -2.5 V) | 0x0000 |
+| 01 | 0x0E | R/W | DDDD | Spare DAC level (reset value = 0.0 V) | 0x4000 |
+| XX | 0x0F | X | XXXX | Reserved | XXXX |
+| XX | 0x10 | X | XXXX | No operation (NOP) | XXXX |
+| CC | 0x11 | R/W | DDDD | DAC control register | 0x0000 |
+| 01 | 0x12 | R/W | DDDD | SPI control register | 0x0000 |
+| XX | 0x13 to 0x17 | X | XXXX | Reserved | XXXX |
+| 01 | 0x18 | R/W | DDDD | VHH control register | 0x0000 |
+| CC | 0x19 | R/W | DDDD | DCL control register | 0x0080 |
+| CC | 0x1A | R/W | DDDD | PPMU control register | 0x0000 |
+| CC | 0x1B | R/W | DDDD | PPMU MEAS control register | 0x0000 |
+| CC | 0x1C | R/W | DDDD | CMP control register | 0x07FE |
+| CC | 0x1D | R/W | DDDD | ALARM mask register | 0x0045 |
+| CC | 0x1E | R | DDDD | ALARM state register | 0x0000 |
 
 ## SPI REGISTER DEFINITIONS AND MEMORY MAP
 
 Table 19. SPI Register Memory Map (Continued)
 
-| CH[1:0] 1, 2   | ADDR[6:0]   | R/W 1   | DATA[15:0] 1, 3   | Register Description                              | Reset Value 1   |
-|----------------|-------------|---------|-------------------|---------------------------------------------------|-----------------|
-| CC             | 0x1F        | R/W     | DDDD              | CLC control register                              | 0x0000          |
-| XX             | 0x20        | X       | XXXX              | No operation (NOP)                                | XXXX            |
-| CC             | 0x21        | R/W     | DDDD              | VIH (driver) m-coefficient                        | 0xFFFF          |
-| CC             | 0x22        | R/W     | DDDD              | VIT (driver) m-coefficient                        | 0xFFFF          |
-| CC             | 0x23        | R/W     | DDDD              | VIL (driver) m-coefficient                        | 0xFFFF          |
-| CC             | 0x24        | R/W     | DDDD              | VOH (normal window comparator) m-coefficient      | 0xFFFF          |
-| CC             | 0x25        | R/W     | DDDD              | VOL (normal window comparator) m-coefficient      | 0xFFFF          |
-| CC             | 0x26        | R/W     | DDDD              | VCH (reflection clamp) m-coefficient              | 0xFFFF          |
-| CC             | 0x27        | R/W     | DDDD              | VCL (reflection clamp) m-coefficient              | 0xFFFF          |
-| CC             | 0x28        | R/W     | DDDD              | VIOH (active load) m-coefficient                  | 0xFFFF          |
-| CC             | 0x29        | R/W     | DDDD              | VIOL (active load) m-coefficient                  | 0xFFFF          |
-| CC             | 0x2A        | R/W     | DDDD              | PPMU (PPMU force-voltage) m-coefficient           | 0xFFFF          |
-| 01             | 0x2B        | R/W     | DDDD              | VHH (HVOUT) m-coefficient                         | 0xFFFF          |
-| 01             | 0x2C        | R/W     | DDDD              | OVDH (overvoltage) m-coefficient                  | 0xFFFF          |
-| 01             | 0x2D        | R/W     | DDDD              | OVDL (overvoltage) m-coefficient                  | 0xFFFF          |
-| 01             | 0x2E        | R/W     | DDDD              | Spare DAC m-coefficient                           | 0xFFFF          |
-| XX             | 0x2F        | X       | XXXX              | Reserved                                          | XXXX            |
-| XX             | 0x30        | X       | XXXX              | No operation (NOP)                                | XXXX            |
-| CC             | 0x31        | R/W     | DDDD              | VIH (driver) c-coefficient                        | 0x8000          |
-| CC             | 0x32        | R/W     | DDDD              | VIT (driver) c-coefficient                        | 0x8000          |
-| CC             | 0x33        | R/W     | DDDD              | VIL (driver) c-coefficient                        | 0x8000          |
-| CC             | 0x34        | R/W     | DDDD              | VOH (normal window comparator) c-coefficient      | 0x8000          |
-| CC             | 0x35        | R/W     | DDDD              | VOL (normal window comparator) c-coefficient      | 0x8000          |
-| CC             | 0x36        | R/W     | DDDD              | VCH (reflection clamp) c-coefficient              | 0x8000          |
-| CC             | 0x37        | R/W     | DDDD              | VCL (reflection clamp) c-coefficient              | 0x8000          |
-| CC             | 0x38        | R/W     | DDDD              | VIOH (active load) c-coefficient                  | 0x8000          |
-| CC             | 0x39        | R/W     | DDDD              | VIOL (active load) c-coefficient                  | 0x8000          |
-| CC             | 0x3A        | R/W     | DDDD              | PPMU (PPMU force voltage) c-coefficient           | 0x8000          |
-| 01             | 0x3B        | R/W     | DDDD              | VHH (HVOUT) c-coefficient                         | 0x8000          |
-| 01             | 0x3C        | R/W     | DDDD              | OVDH (overvoltage) c-coefficient                  | 0x8000          |
-| 01             | 0x3D        | R/W     | DDDD              | OVDL (overvoltage) c-coefficient                  | 0x8000          |
-| 01             | 0x3E        | R/W     | DDDD              | Spare DAC c-coefficient                           | 0x8000          |
-| XX             | 0x3F        | X       | XXXX              | Reserved                                          | XXXX            |
-| XX             | 0x40        | X       | XXXX              | No operation (NOP)                                | XXXX            |
-| 01             | 0x41        | R/W     | DDDD              | VIH (HVOUT) m-coefficient                         | 0xFFFF          |
-| CC             | 0x42        | R/W     | DDDD              | VCOM (active load) m-coefficient                  | 0xFFFF          |
-| 01             | 0x43        | R/W     | DDDD              | VIL (HVOUT) m-coefficient                         | 0xFFFF          |
-| 01             | 0x44        | R/W     | DDDD              | VOH (differential comparator) m-coefficient       | 0xFFFF          |
-| CC             | 0x45        | R/W     | DDDD              | VOH (PPMU measure voltage) m-coefficient          | 0xFFFF          |
-| CC             | 0x46        | R/W     | DDDD              | VOH (PPMU measure current, Range A) m-coefficient | 0xFFFF          |
-| CC             | 0x47        | R/W     | DDDD              | VOH (PPMU measure current Range B) m-coefficient  | 0xFFFF          |
-| CC             | 0x48        | R/W     | DDDD              | VOH (PPMU measure current, Range C) m-coefficient | 0xFFFF          |
-| CC             | 0x49        | R/W     | DDDD              | VOH (PPMU measure current, Range D) m-coefficient | 0xFFFF          |
-| CC             | 0x4A        | R/W     | DDDD              | VOH (PPMU measure current, Range E) m-coefficient | 0xFFFF          |
+| CH[1:0] 1, 2 | ADDR[6:0] | R/W 1 | DATA[15:0] 1, 3 | Register Description | Reset Value 1 |
+| - | - | - | - | - | - |
+| CC | 0x1F | R/W | DDDD | CLC control register | 0x0000 |
+| XX | 0x20 | X | XXXX | No operation (NOP) | XXXX |
+| CC | 0x21 | R/W | DDDD | VIH (driver) m-coefficient | 0xFFFF |
+| CC | 0x22 | R/W | DDDD | VIT (driver) m-coefficient | 0xFFFF |
+| CC | 0x23 | R/W | DDDD | VIL (driver) m-coefficient | 0xFFFF |
+| CC | 0x24 | R/W | DDDD | VOH (normal window comparator) m-coefficient | 0xFFFF |
+| CC | 0x25 | R/W | DDDD | VOL (normal window comparator) m-coefficient | 0xFFFF |
+| CC | 0x26 | R/W | DDDD | VCH (reflection clamp) m-coefficient | 0xFFFF |
+| CC | 0x27 | R/W | DDDD | VCL (reflection clamp) m-coefficient | 0xFFFF |
+| CC | 0x28 | R/W | DDDD | VIOH (active load) m-coefficient | 0xFFFF |
+| CC | 0x29 | R/W | DDDD | VIOL (active load) m-coefficient | 0xFFFF |
+| CC | 0x2A | R/W | DDDD | PPMU (PPMU force-voltage) m-coefficient | 0xFFFF |
+| 01 | 0x2B | R/W | DDDD | VHH (HVOUT) m-coefficient | 0xFFFF |
+| 01 | 0x2C | R/W | DDDD | OVDH (overvoltage) m-coefficient | 0xFFFF |
+| 01 | 0x2D | R/W | DDDD | OVDL (overvoltage) m-coefficient | 0xFFFF |
+| 01 | 0x2E | R/W | DDDD | Spare DAC m-coefficient | 0xFFFF |
+| XX | 0x2F | X | XXXX | Reserved | XXXX |
+| XX | 0x30 | X | XXXX | No operation (NOP) | XXXX |
+| CC | 0x31 | R/W | DDDD | VIH (driver) c-coefficient | 0x8000 |
+| CC | 0x32 | R/W | DDDD | VIT (driver) c-coefficient | 0x8000 |
+| CC | 0x33 | R/W | DDDD | VIL (driver) c-coefficient | 0x8000 |
+| CC | 0x34 | R/W | DDDD | VOH (normal window comparator) c-coefficient | 0x8000 |
+| CC | 0x35 | R/W | DDDD | VOL (normal window comparator) c-coefficient | 0x8000 |
+| CC | 0x36 | R/W | DDDD | VCH (reflection clamp) c-coefficient | 0x8000 |
+| CC | 0x37 | R/W | DDDD | VCL (reflection clamp) c-coefficient | 0x8000 |
+| CC | 0x38 | R/W | DDDD | VIOH (active load) c-coefficient | 0x8000 |
+| CC | 0x39 | R/W | DDDD | VIOL (active load) c-coefficient | 0x8000 |
+| CC | 0x3A | R/W | DDDD | PPMU (PPMU force voltage) c-coefficient | 0x8000 |
+| 01 | 0x3B | R/W | DDDD | VHH (HVOUT) c-coefficient | 0x8000 |
+| 01 | 0x3C | R/W | DDDD | OVDH (overvoltage) c-coefficient | 0x8000 |
+| 01 | 0x3D | R/W | DDDD | OVDL (overvoltage) c-coefficient | 0x8000 |
+| 01 | 0x3E | R/W | DDDD | Spare DAC c-coefficient | 0x8000 |
+| XX | 0x3F | X | XXXX | Reserved | XXXX |
+| XX | 0x40 | X | XXXX | No operation (NOP) | XXXX |
+| 01 | 0x41 | R/W | DDDD | VIH (HVOUT) m-coefficient | 0xFFFF |
+| CC | 0x42 | R/W | DDDD | VCOM (active load) m-coefficient | 0xFFFF |
+| 01 | 0x43 | R/W | DDDD | VIL (HVOUT) m-coefficient | 0xFFFF |
+| 01 | 0x44 | R/W | DDDD | VOH (differential comparator) m-coefficient | 0xFFFF |
+| CC | 0x45 | R/W | DDDD | VOH (PPMU measure voltage) m-coefficient | 0xFFFF |
+| CC | 0x46 | R/W | DDDD | VOH (PPMU measure current, Range A) m-coefficient | 0xFFFF |
+| CC | 0x47 | R/W | DDDD | VOH (PPMU measure current Range B) m-coefficient | 0xFFFF |
+| CC | 0x48 | R/W | DDDD | VOH (PPMU measure current, Range C) m-coefficient | 0xFFFF |
+| CC | 0x49 | R/W | DDDD | VOH (PPMU measure current, Range D) m-coefficient | 0xFFFF |
+| CC | 0x4A | R/W | DDDD | VOH (PPMU measure current, Range E) m-coefficient | 0xFFFF |
 
 ## SPI REGISTER DEFINITIONS AND MEMORY MAP
 
 Table 19. SPI Register Memory Map (Continued)
 
-| CH[1:0] 1, 2   | ADDR[6:0]    | R/W 1   | DATA[15:0] 1, 3   | Register Description                              | Reset Value 1   |
-|----------------|--------------|---------|-------------------|---------------------------------------------------|-----------------|
-| 01             | 0x4B         | R/W     | DDDD              | VOL (differential comparator) m-coefficient       | 0xFFFF          |
-| CC             | 0x4C         | R/W     | DDDD              | VOL (PPMU measure voltage) m-coefficient          | 0xFFFF          |
-| CC             | 0x4D         | R/W     | DDDD              | VOL (PPMU measure current, Range A) m-coefficient | 0xFFFF          |
-| CC             | 0x4E         | R/W     | DDDD              | VOL (PPMU measure current, Range B) m-coefficient | 0xFFFF          |
-| CC             | 0x4F         | R/W     | DDDD              | VOL (PPMU measure current, Range C) m-coefficient | 0xFFFF          |
-| CC             | 0x50         | R/W     | DDDD              | VOL (PPMU measure current, Range D) m-coefficient | 0xFFFF          |
-| CC             | 0x51         | R/W     | DDDD              | VOL (PPMU measure current, Range E) m-coefficient | 0xFFFF          |
-| CC             | 0x52         | R/W     | DDDD              | VCH (PPMU) m-coefficient                          | 0xFFFF          |
-| CC             | 0x53         | R/W     | DDDD              | VCL (PPMU) m-coefficient                          | 0xFFFF          |
-| CC             | 0x54         | R/W     | DDDD              | PPMU force current, Range A m-coefficient         | 0xFFFF          |
-| CC             | 0x55         | R/W     | DDDD              | PPMU force current, Range B m-coefficient         | 0xFFFF          |
-| CC             | 0x56         | R/W     | DDDD              | PPMU force current, Range C m-coefficient         | 0xFFFF          |
-| CC             | 0x57         | R/W     | DDDD              | PPMU force current Range D m-coefficient          | 0xFFFF          |
-| CC             | 0x58         | R/W     | DDDD              | PPMU force current, Range E m-coefficient         | 0xFFFF          |
-| 01             | 0x59         | R/W     | DDDD              | VIH (HVOUT) c-coefficient                         | 0x8000          |
-| CC             | 0x5A         | R/W     | DDDD              | VCOM (active load) c-coefficient                  | 0x8000          |
-| 01             | 0x5B         | R/W     | DDDD              | VIL (HVOUT) c-coefficient                         | 0x8000          |
-| 01             | 0x5C         | R/W     | DDDD              | VOH (differential comparator) c-coefficient       | 0x8000          |
-| CC             | 0x5D         | R/W     | DDDD              | VOH (PPMU measure voltage) c-coefficient          | 0x8000          |
-| CC             | 0x5E         | R/W     | DDDD              | VOH (PPMU measure current) c-coefficient          | 0x8000          |
-| XX             | 0x5F to 0x62 | X       | XXXX              | Reserved                                          | XXXX            |
-| 01             | 0x63         | R/W     | DDDD              | VOL (differential comparator) c-coefficient       | 0x8000          |
-| CC             | 0x64         | R/W     | DDDD              | VOL (PPMU measure voltage) c-coefficient          | 0x8000          |
-| CC             | 0x65         | R/W     | DDDD              | VOL (PPMU measure current) c-coefficient          | 0x8000          |
-| XX             | 0x66 to 0x69 | X       | XXXX              | Reserved                                          | XXXX            |
-| CC             | 0x6A         | R/W     | DDDD              | VCH (PPMU) c-coefficient                          | 0x8000          |
-| CC             | 0x6B         | R/W     | DDDD              | VCL (PPMU) c-coefficient                          | 0x8000          |
-| CC             | 0x6C         | R/W     | DDDD              | PPMU force current c-coefficient                  | 0x8000          |
-| XX             | 0x6D to 0x70 | X       | XXXX              | Reserved                                          | XXXX            |
+| CH[1:0] 1, 2 | ADDR[6:0] | R/W 1 | DATA[15:0] 1, 3 | Register Description | Reset Value 1 |
+| - | - | - | - | - | - |
+| 01 | 0x4B | R/W | DDDD | VOL (differential comparator) m-coefficient | 0xFFFF |
+| CC | 0x4C | R/W | DDDD | VOL (PPMU measure voltage) m-coefficient | 0xFFFF |
+| CC | 0x4D | R/W | DDDD | VOL (PPMU measure current, Range A) m-coefficient | 0xFFFF |
+| CC | 0x4E | R/W | DDDD | VOL (PPMU measure current, Range B) m-coefficient | 0xFFFF |
+| CC | 0x4F | R/W | DDDD | VOL (PPMU measure current, Range C) m-coefficient | 0xFFFF |
+| CC | 0x50 | R/W | DDDD | VOL (PPMU measure current, Range D) m-coefficient | 0xFFFF |
+| CC | 0x51 | R/W | DDDD | VOL (PPMU measure current, Range E) m-coefficient | 0xFFFF |
+| CC | 0x52 | R/W | DDDD | VCH (PPMU) m-coefficient | 0xFFFF |
+| CC | 0x53 | R/W | DDDD | VCL (PPMU) m-coefficient | 0xFFFF |
+| CC | 0x54 | R/W | DDDD | PPMU force current, Range A m-coefficient | 0xFFFF |
+| CC | 0x55 | R/W | DDDD | PPMU force current, Range B m-coefficient | 0xFFFF |
+| CC | 0x56 | R/W | DDDD | PPMU force current, Range C m-coefficient | 0xFFFF |
+| CC | 0x57 | R/W | DDDD | PPMU force current Range D m-coefficient | 0xFFFF |
+| CC | 0x58 | R/W | DDDD | PPMU force current, Range E m-coefficient | 0xFFFF |
+| 01 | 0x59 | R/W | DDDD | VIH (HVOUT) c-coefficient | 0x8000 |
+| CC | 0x5A | R/W | DDDD | VCOM (active load) c-coefficient | 0x8000 |
+| 01 | 0x5B | R/W | DDDD | VIL (HVOUT) c-coefficient | 0x8000 |
+| 01 | 0x5C | R/W | DDDD | VOH (differential comparator) c-coefficient | 0x8000 |
+| CC | 0x5D | R/W | DDDD | VOH (PPMU measure voltage) c-coefficient | 0x8000 |
+| CC | 0x5E | R/W | DDDD | VOH (PPMU measure current) c-coefficient | 0x8000 |
+| XX | 0x5F to 0x62 | X | XXXX | Reserved | XXXX |
+| 01 | 0x63 | R/W | DDDD | VOL (differential comparator) c-coefficient | 0x8000 |
+| CC | 0x64 | R/W | DDDD | VOL (PPMU measure voltage) c-coefficient | 0x8000 |
+| CC | 0x65 | R/W | DDDD | VOL (PPMU measure current) c-coefficient | 0x8000 |
+| XX | 0x66 to 0x69 | X | XXXX | Reserved | XXXX |
+| CC | 0x6A | R/W | DDDD | VCH (PPMU) c-coefficient | 0x8000 |
+| CC | 0x6B | R/W | DDDD | VCL (PPMU) c-coefficient | 0x8000 |
+| CC | 0x6C | R/W | DDDD | PPMU force current c-coefficient | 0x8000 |
+| XX | 0x6D to 0x70 | X | XXXX | Reserved | XXXX |
 
 ## CONTROL REGISTER DETAILS
 
@@ -1733,154 +1733,154 @@ Some DACs have pairs of m/c-coefficients that are controlled depending on other 
 
 ## Table 20. M- and C-Register Mapping
 
-| SPI Address (Channel)   | DAC Name   | Functional (DAC Usage) Description             | m-register   | c-register   | VHH_ ENABLE 0x18[0]   | DMC_ ENABLE 0x1C[0]   | LOAD_ ENABLEx 0x19[5]   | PPMU_ POWERx 0x1A[15]   | PPMU_ MEAS_ VIx 0x1A[5]   | PPMU_FORCE _VIx 0x1A[4]   | PPMU_ RANGEx (0x1A[3:1])   |
-|-------------------------|------------|------------------------------------------------|--------------|--------------|-----------------------|-----------------------|-------------------------|-------------------------|---------------------------|---------------------------|----------------------------|
-| 0x0D[0]                 | OVDL       | Overvoltage detect low                         | 0x2D[0]      | 0x3D[0]      | X                     | X                     | X                       | X                       | X                         | X                         | XXX                        |
-| 0x04[0]                 | VOH0       | NWC high level, Chan- nel 0                    | 0x24[0]      | 0x34[0]      | X                     | 0                     | X                       | 0                       | X                         | X                         | XXX                        |
-|                         |            | DMC high level                                 | 0x44[0]      | 0x5C[0]      | X                     | 1                     | X                       | 0                       | X                         | X                         | XXX                        |
-|                         |            | PPMU go/no-go MV high level, Channel 0         | 0x45[0]      | 0x5D[0]      | X                     | X                     | X                       | 1                       | 0                         | X                         | XXX                        |
-|                         |            | PPMU go/no-go MI Range A high level, Channel 0 | 0x46[0]      | 0x5E[0]      | X                     | X                     | X                       | 1                       | 1                         | X                         | 111                        |
+| SPI Address (Channel) | DAC Name | Functional (DAC Usage) Description | m-register | c-register | VHH_ ENABLE 0x18[0] | DMC_ ENABLE 0x1C[0] | LOAD_ ENABLEx 0x19[5] | PPMU_ POWERx 0x1A[15] | PPMU_ MEAS_ VIx 0x1A[5] | PPMU_FORCE _VIx 0x1A[4] | PPMU_ RANGEx (0x1A[3:1]) |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| 0x0D[0] | OVDL | Overvoltage detect low | 0x2D[0] | 0x3D[0] | X | X | X | X | X | X | XXX |
+| 0x04[0] | VOH0 | NWC high level, Chan- nel 0 | 0x24[0] | 0x34[0] | X | 0 | X | 0 | X | X | XXX |
+|  |  | DMC high level | 0x44[0] | 0x5C[0] | X | 1 | X | 0 | X | X | XXX |
+|  |  | PPMU go/no-go MV high level, Channel 0 | 0x45[0] | 0x5D[0] | X | X | X | 1 | 0 | X | XXX |
+|  |  | PPMU go/no-go MI Range A high level, Channel 0 | 0x46[0] | 0x5E[0] | X | X | X | 1 | 1 | X | 111 |
 
 ## LEVEL SETTING DACS
 
 Table 20. M- and C-Register Mapping (Continued)
 
-| SPI Address (Channel)   | DAC Name    | Functional (DAC Usage) Description             | m-register   | c-register   | VHH_ ENABLE 0x18[0]   | DMC_ ENABLE 0x1C[0]   | LOAD_ ENABLEx 0x19[5]   | PPMU_ POWERx 0x1A[15]   | PPMU_ MEAS_ VIx 0x1A[5]   | PPMU_FORCE _VIx 0x1A[4]   | PPMU_ RANGEx (0x1A[3:1])   |
-|-------------------------|-------------|------------------------------------------------|--------------|--------------|-----------------------|-----------------------|-------------------------|-------------------------|---------------------------|---------------------------|----------------------------|
-|                         |             | PPMU go/no-go MI Range B high level, Channel 0 | 0x47[0]      | 0x5E[0]      | X                     | X                     | X                       | 1                       | 1                         | X                         | 110                        |
-|                         |             | PPMU go/no-go MI Range C high level, Channel 0 | 0x48[0]      | 0x5E[0]      | X                     | X                     | X                       | 1                       | 1                         | X                         | 101                        |
-|                         |             | PPMU go/no-go MI Range D high level, Channel 0 | 0x49[0]      | 0x5E[0]      | X                     | X                     | X                       | 1                       | 1                         | X                         | 100                        |
-|                         |             | PPMU go/no-go MI Range E high level, Channel 0 | 0x4A[0]      | 0x5E[0]      | X                     | X                     | X                       | 1                       | 1                         | X                         | 0XX                        |
-| 0x05[0]                 | VOL0        | NWC low level, Channel 0                       | 0x25[0]      | 0x35[0]      | X                     | 0                     | X                       | 0                       | X                         | X                         | XXX                        |
-|                         |             | DMC low level                                  | 0x4B[0]      | 0x63[0]      | X                     | 1                     | X                       | 0                       | X                         | X                         | XXX                        |
-|                         |             | PPMU go/no-go MV low level, Channel 0          | 0x4C[0]      | 0x64[0]      | X                     | X                     | X                       | 1                       | 0                         | X                         | XXX                        |
-|                         |             | PPMU go/no-go MI Range A low level, Channel 0  | 0x4D[0]      | 0x65[0]      | X                     | X                     | X                       | 1                       | 1                         | X                         | 111                        |
-|                         |             | PPMU go/no-go MI Range B low level, Channel 0  | 0x4E[0]      | 0x65[0]      | X                     | X                     | X                       | 1                       | 1                         | X                         | 110                        |
-|                         |             | PPMU go/no-go MI Range C low level, Channel 0  | 0x4F[0]      | 0x65[0]      | X                     | X                     | X                       | 1                       | 1                         | X                         | 101                        |
-|                         |             | PPMU go/no-go MI Range D low level, Channel 0  | 0x50[0]      | 0x65[0]      | X                     | X                     | X                       | 1                       | 1                         | X                         | 100                        |
-|                         |             | PPMU go/no-go MI Range E low level, Channel 0  | 0x51[0]      | 0x65[0]      | X                     | X                     | X                       | 1                       | 1                         | X                         | 0XX                        |
-| 0x08[0]                 | VIOH0       | Load IOH level, Channel 0                      | 0x28[0]      | 0x38[0]      | X                     | X                     | X                       | X                       | X                         | X                         | XXX                        |
-| 0x09[0]                 | VIOL0       | Load IOL level, Channel 0                      | 0x29[0]      | 0x39[0]      | X                     | X                     | X                       | X                       | X                         | X                         | XXX                        |
-| 0x02[0]                 | VIT0/ VCOM0 | Drive term level, Chan- nel 0                  | 0x22[0]      | 0x32[0]      | X                     | X                     | 0                       | X                       | X                         | X                         | XXX                        |
-|                         |             | Load commutation volt- age, Channel 0          | 0x42[0]      | 0x5A[0]      | X                     | X                     | 1                       | X                       | X                         | X                         | XXX                        |
-| 0x01[0]                 | VIH0        | Drive high level, Chan- nel 0                  | 0x21[0]      | 0x31[0]      | 0                     | X                     | X                       | X                       | X                         | X                         | XXX                        |
-|                         |             | HVOUT drive high level, Channel 0              | 0x41[0]      | 0x59[0]      | 1                     | X                     | X                       | X                       | X                         | X                         | XXX                        |
-| 0x03[0]                 | VIL0        | Drive low level, Channel 0                     | 0x23[0]      | 0x33[0]      | 0                     | X                     | X                       | X                       | X                         | X                         | XXX                        |
+| SPI Address (Channel) | DAC Name | Functional (DAC Usage) Description | m-register | c-register | VHH_ ENABLE 0x18[0] | DMC_ ENABLE 0x1C[0] | LOAD_ ENABLEx 0x19[5] | PPMU_ POWERx 0x1A[15] | PPMU_ MEAS_ VIx 0x1A[5] | PPMU_FORCE _VIx 0x1A[4] | PPMU_ RANGEx (0x1A[3:1]) |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+|  |  | PPMU go/no-go MI Range B high level, Channel 0 | 0x47[0] | 0x5E[0] | X | X | X | 1 | 1 | X | 110 |
+|  |  | PPMU go/no-go MI Range C high level, Channel 0 | 0x48[0] | 0x5E[0] | X | X | X | 1 | 1 | X | 101 |
+|  |  | PPMU go/no-go MI Range D high level, Channel 0 | 0x49[0] | 0x5E[0] | X | X | X | 1 | 1 | X | 100 |
+|  |  | PPMU go/no-go MI Range E high level, Channel 0 | 0x4A[0] | 0x5E[0] | X | X | X | 1 | 1 | X | 0XX |
+| 0x05[0] | VOL0 | NWC low level, Channel 0 | 0x25[0] | 0x35[0] | X | 0 | X | 0 | X | X | XXX |
+|  |  | DMC low level | 0x4B[0] | 0x63[0] | X | 1 | X | 0 | X | X | XXX |
+|  |  | PPMU go/no-go MV low level, Channel 0 | 0x4C[0] | 0x64[0] | X | X | X | 1 | 0 | X | XXX |
+|  |  | PPMU go/no-go MI Range A low level, Channel 0 | 0x4D[0] | 0x65[0] | X | X | X | 1 | 1 | X | 111 |
+|  |  | PPMU go/no-go MI Range B low level, Channel 0 | 0x4E[0] | 0x65[0] | X | X | X | 1 | 1 | X | 110 |
+|  |  | PPMU go/no-go MI Range C low level, Channel 0 | 0x4F[0] | 0x65[0] | X | X | X | 1 | 1 | X | 101 |
+|  |  | PPMU go/no-go MI Range D low level, Channel 0 | 0x50[0] | 0x65[0] | X | X | X | 1 | 1 | X | 100 |
+|  |  | PPMU go/no-go MI Range E low level, Channel 0 | 0x51[0] | 0x65[0] | X | X | X | 1 | 1 | X | 0XX |
+| 0x08[0] | VIOH0 | Load IOH level, Channel 0 | 0x28[0] | 0x38[0] | X | X | X | X | X | X | XXX |
+| 0x09[0] | VIOL0 | Load IOL level, Channel 0 | 0x29[0] | 0x39[0] | X | X | X | X | X | X | XXX |
+| 0x02[0] | VIT0/ VCOM0 | Drive term level, Chan- nel 0 | 0x22[0] | 0x32[0] | X | X | 0 | X | X | X | XXX |
+|  |  | Load commutation volt- age, Channel 0 | 0x42[0] | 0x5A[0] | X | X | 1 | X | X | X | XXX |
+| 0x01[0] | VIH0 | Drive high level, Chan- nel 0 | 0x21[0] | 0x31[0] | 0 | X | X | X | X | X | XXX |
+|  |  | HVOUT drive high level, Channel 0 | 0x41[0] | 0x59[0] | 1 | X | X | X | X | X | XXX |
+| 0x03[0] | VIL0 | Drive low level, Channel 0 | 0x23[0] | 0x33[0] | 0 | X | X | X | X | X | XXX |
 
 ## LEVEL SETTING DACS
 
 Table 20. M- and C-Register Mapping (Continued)
 
-| SPI Address (Channel)   | DAC Name   | Functional (DAC Usage) Description                    | m-register   | c-register   | VHH_ ENABLE 0x18[0]   | DMC_ ENABLE 0x1C[0]   | LOAD_ ENABLEx 0x19[5]   | PPMU_ POWERx 0x1A[15]   | PPMU_ MEAS_ VIx 0x1A[5]   | PPMU_FORCE _VIx 0x1A[4]   | PPMU_ RANGEx (0x1A[3:1])   |
-|-------------------------|------------|-------------------------------------------------------|--------------|--------------|-----------------------|-----------------------|-------------------------|-------------------------|---------------------------|---------------------------|----------------------------|
-|                         |            | HVOUT drive low level, Channel 0                      | 0x43[0]      | 0x5B[0]      | 1                     | X                     | X                       | X                       | X                         | X                         | XXX                        |
-| 0x06[0]                 | VCH0       | Ref clamp high level, Channel 0 PPMU clamp high       | 0x26[0]      | 0x36[0]      | X                     | X                     | X                       | 0                       | X                         | X                         | XXX                        |
-|                         |            | level, Channel 0                                      | 0x52[0]      | 0x6A[0]      | X                     | X                     | X                       | 1                       | X                         | X                         | XXX                        |
-| 0x07[0]                 | VCL0       | Ref clamp low level, Channel 0                        | 0x27[0]      | 0x37[0]      | X                     | X                     | X                       | 0                       | X                         | X                         | XXX                        |
-|                         |            | PPMU clamp low level, Channel 0                       | 0x53[0]      | 0x6B[0]      | X                     | X                     | X                       | 1                       | X                         | X                         | XXX                        |
-| 0x0A[0]                 | PPMU0      | PPMU VIN FV level, Channel 0                          | 0x2A[0]      | 0x3A[0]      | X                     | X                     | X                       | X                       | X                         | 0                         | XXX                        |
-|                         |            | PPMU VIN FI Range A level, Channel 0                  | 0x54[0]      | 0x6C[0]      | X                     | X                     | X                       | X                       | X                         | 1                         | 111                        |
-|                         |            | PPMU VIN FI Range B                                   | 0x55[0]      | 0x6C[0]      | X                     | X                     | X                       | X                       | X                         | 1                         | 110                        |
-|                         |            | level, Channel 0 PPMU VIN FI Range C level, Channel 0 | 0x56[0]      | 0x6C[0]      | X                     | X                     | X                       | X                       | X                         | 1                         | 101                        |
-|                         |            | PPMU VIN FI Range D Level, Channel 0                  | 0x57[0]      | 0x6C[0]      | X                     | X                     | X                       | X                       | X                         | 1                         | 100                        |
-|                         |            | PPMU VIN FI Range E level, Channel 0                  | 0x58[0]      | 0x6C[0]      | X                     | X                     | X                       | X                       | X                         | 1                         | 0XX                        |
-| 0x0B[0]                 | VHH        | VHH level                                             | 0x2B[0]      | 0x3B[0]      | X                     | X                     | X                       | X                       | X                         | X                         | XXX                        |
-| 0x0C[0]                 | OVDH       | Overvoltage detect high                               | 0x2C[0]      | 0x3C[0]      | X                     | X                     | X                       | X                       | X                         | X                         | XXX                        |
-| 0x04[1]                 | VOH1       | NWC high level, Chan- nel 1                           | 0x24[1]      | 0x34[1]      | X                     | X                     | X                       | 0                       | X                         | X                         | XXX                        |
-|                         |            | PPMU go/no-go MV high level, Channel 1                | 0x45[1]      | 0x5D[1]      | X                     | X                     | X                       | 1                       | 0                         | X                         | XXX                        |
-|                         |            | PPMU go/no-go MI Range A high level, Channel 1        | 0x46[1]      | 0x5E[1]      | X                     | X                     | X                       | 1                       | 1                         | X                         | 111                        |
-|                         |            | PPMU go/no-go MI Range B high level, Channel 1        | 0x47[1]      | 0x5E[1]      | X                     | X                     | X                       | 1                       | 1                         | X                         | 110                        |
-|                         |            | PPMU go/no-go MI Range C high level, Channel 1        | 0x48[1]      | 0x5E[1]      | X                     | X                     | X                       | 1                       | 1                         | X                         | 101                        |
-|                         |            | PPMU go/no-go MI Range D high level, Channel 1        | 0x49[1]      | 0x5E[1]      | X                     | X                     | X                       | 1                       | 1                         | X                         | 100                        |
-|                         |            | PPMU go/no-go MI Range E high level, Channel 1        | 0x4A[1]      | 0x5E[1]      | X                     | X                     | X                       | 1                       | 1                         | X                         | 0XX                        |
-| 0x05[1]                 | VOL1       | NWC low level, Channel 1                              | 0x25[1]      | 0x35[1]      | X                     | X                     | X                       | 0                       | X                         | X                         | XXX                        |
+| SPI Address (Channel) | DAC Name | Functional (DAC Usage) Description | m-register | c-register | VHH_ ENABLE 0x18[0] | DMC_ ENABLE 0x1C[0] | LOAD_ ENABLEx 0x19[5] | PPMU_ POWERx 0x1A[15] | PPMU_ MEAS_ VIx 0x1A[5] | PPMU_FORCE _VIx 0x1A[4] | PPMU_ RANGEx (0x1A[3:1]) |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+|  |  | HVOUT drive low level, Channel 0 | 0x43[0] | 0x5B[0] | 1 | X | X | X | X | X | XXX |
+| 0x06[0] | VCH0 | Ref clamp high level, Channel 0 PPMU clamp high | 0x26[0] | 0x36[0] | X | X | X | 0 | X | X | XXX |
+|  |  | level, Channel 0 | 0x52[0] | 0x6A[0] | X | X | X | 1 | X | X | XXX |
+| 0x07[0] | VCL0 | Ref clamp low level, Channel 0 | 0x27[0] | 0x37[0] | X | X | X | 0 | X | X | XXX |
+|  |  | PPMU clamp low level, Channel 0 | 0x53[0] | 0x6B[0] | X | X | X | 1 | X | X | XXX |
+| 0x0A[0] | PPMU0 | PPMU VIN FV level, Channel 0 | 0x2A[0] | 0x3A[0] | X | X | X | X | X | 0 | XXX |
+|  |  | PPMU VIN FI Range A level, Channel 0 | 0x54[0] | 0x6C[0] | X | X | X | X | X | 1 | 111 |
+|  |  | PPMU VIN FI Range B | 0x55[0] | 0x6C[0] | X | X | X | X | X | 1 | 110 |
+|  |  | level, Channel 0 PPMU VIN FI Range C level, Channel 0 | 0x56[0] | 0x6C[0] | X | X | X | X | X | 1 | 101 |
+|  |  | PPMU VIN FI Range D Level, Channel 0 | 0x57[0] | 0x6C[0] | X | X | X | X | X | 1 | 100 |
+|  |  | PPMU VIN FI Range E level, Channel 0 | 0x58[0] | 0x6C[0] | X | X | X | X | X | 1 | 0XX |
+| 0x0B[0] | VHH | VHH level | 0x2B[0] | 0x3B[0] | X | X | X | X | X | X | XXX |
+| 0x0C[0] | OVDH | Overvoltage detect high | 0x2C[0] | 0x3C[0] | X | X | X | X | X | X | XXX |
+| 0x04[1] | VOH1 | NWC high level, Chan- nel 1 | 0x24[1] | 0x34[1] | X | X | X | 0 | X | X | XXX |
+|  |  | PPMU go/no-go MV high level, Channel 1 | 0x45[1] | 0x5D[1] | X | X | X | 1 | 0 | X | XXX |
+|  |  | PPMU go/no-go MI Range A high level, Channel 1 | 0x46[1] | 0x5E[1] | X | X | X | 1 | 1 | X | 111 |
+|  |  | PPMU go/no-go MI Range B high level, Channel 1 | 0x47[1] | 0x5E[1] | X | X | X | 1 | 1 | X | 110 |
+|  |  | PPMU go/no-go MI Range C high level, Channel 1 | 0x48[1] | 0x5E[1] | X | X | X | 1 | 1 | X | 101 |
+|  |  | PPMU go/no-go MI Range D high level, Channel 1 | 0x49[1] | 0x5E[1] | X | X | X | 1 | 1 | X | 100 |
+|  |  | PPMU go/no-go MI Range E high level, Channel 1 | 0x4A[1] | 0x5E[1] | X | X | X | 1 | 1 | X | 0XX |
+| 0x05[1] | VOL1 | NWC low level, Channel 1 | 0x25[1] | 0x35[1] | X | X | X | 0 | X | X | XXX |
 
 ## LEVEL SETTING DACS
 
 Table 20. M- and C-Register Mapping (Continued)
 
-| SPI Address (Channel)   | DAC Name    | Functional (DAC Usage) Description             | m-register   | c-register   | VHH_ ENABLE 0x18[0]   | DMC_ ENABLE 0x1C[0]   | LOAD_ ENABLEx 0x19[5]   | PPMU_ POWERx 0x1A[15]   | PPMU_ MEAS_ VIx 0x1A[5]   | PPMU_FORCE _VIx 0x1A[4]   | PPMU_ RANGEx (0x1A[3:1])   |
-|-------------------------|-------------|------------------------------------------------|--------------|--------------|-----------------------|-----------------------|-------------------------|-------------------------|---------------------------|---------------------------|----------------------------|
-|                         |             | PPMU go/no-go MV low level, Channel 1          | 0x4C[1]      | 0x64[1]      | X                     | X                     | X                       | 1                       | 0                         | X                         | XXX                        |
-|                         |             | PPMU go/no-go MI Range A low level, Channel 1  | 0x4D[1]      | 0x65[1]      | X                     | X                     | X                       | 1                       | 1                         | X                         | 111                        |
-|                         |             | PPMU go/no-go MI Range B low level, Channel 1  | 0x4E[1]      | 0x65[1]      | X                     | X                     | X                       | 1                       | 1                         | X                         | 110                        |
-|                         |             | PPMU go/no-go MI Range C low level, Channel 1  | 0x4F[1]      | 0x65[1]      | X                     | X                     | X                       | 1                       | 1                         | X                         | 101                        |
-|                         |             | PPMU go/no-go MI Range D low level, Channel 1  | 0x50[1]      | 0x65[1]      | X                     | X                     | X                       | 1                       | 1                         | X                         | 100                        |
-|                         |             | PPMU go/no-go MI Range E low level, Channel 1  | 0x51[1]      | 0x65[1]      | X                     | X                     | X                       | 1                       | 1                         | X                         | 0XX                        |
-| 0x08[1]                 | VIOH1       | Load IOH level, Channel 1                      | 0x28[1]      | 0x38[1]      | X                     | X                     | X                       | X                       | X                         | X                         | XXX                        |
-| 0x09[1]                 | VIOL1       | Load IOL level, Channel 1                      | 0x29[1]      | 0x39[1]      | X                     | X                     | X                       | X                       | X                         | X                         | XXX                        |
-| 0x02[1]                 | VIT1/ VCOM1 | Drive term level, Chan- nel 0                  | 0x22[1]      | 0x32[1]      | X                     | X                     | 0                       | X                       | X                         | X                         | XXX                        |
-|                         |             | Load commutation volt- age, Channel 1          | 0x42[1]      | 0x5A[1]      | X                     | X                     | 1                       | X                       | X                         | X                         | XXX                        |
-| 0x01[1]                 | VIH1        | Drive high level, Chan- nel 1                  | 0x21[1]      | 0x31[1]      | X                     | X                     | X                       | X                       | X                         | X                         | XXX                        |
-| 0x03[1]                 | VIL1        | Drive low level, Channel 1                     | 0x23[1]      | 0x33[1]      | X                     | X                     | X                       | X                       | X                         | X                         | XXX                        |
-| 0x06[1]                 | VCH1        | Ref clamp high level, Channel 1                | 0x26[1]      | 0x36[1]      | X                     | X                     | X                       | 0                       | X                         | X                         | XXX                        |
-|                         |             | PPMU clamp high level, Channel 1               | 0x52[1]      | 0x6A[1]      | X                     | X                     | X                       | 1                       | X                         | X                         | XXX                        |
-| 0x07[1]                 | VCL1        | Ref clamp low level, Channel 1                 | 0x27[1]      | 0x37[1]      | X                     | X                     | X                       | 0                       | X                         | X                         | XXX                        |
-|                         |             | PPMU clamp low level, Channel 1                | 0x53[1]      | 0x6B[1]      | X                     | X                     | X                       | 1                       | X                         | X                         | XXX                        |
-| 0x0A[1]                 | PPMU1       | PPMU VIN FV level,                             | 0x2A[1]      | 0x3A[1]      | X                     | X                     | X                       | X                       | X                         | 0                         | XXX                        |
-|                         |             | Channel 1 PPMU VIN FI Range A level, Channel 1 | 0x54[1]      | 0x6C[1]      | X                     | X                     | X                       | X                       | X                         | 1                         | 111                        |
-|                         |             | PPMU VIN FI Range B level, Channel 1           | 0x55[1]      | 0x6C[1]      | X                     | X                     | X                       | X                       | X                         | 1                         | 110                        |
-|                         |             | PPMU VIN FI Range C level, Channel 1           | 0x56[1]      | 0x6C[1]      | X                     | X                     | X                       | X                       | X                         | 1                         | 101                        |
+| SPI Address (Channel) | DAC Name | Functional (DAC Usage) Description | m-register | c-register | VHH_ ENABLE 0x18[0] | DMC_ ENABLE 0x1C[0] | LOAD_ ENABLEx 0x19[5] | PPMU_ POWERx 0x1A[15] | PPMU_ MEAS_ VIx 0x1A[5] | PPMU_FORCE _VIx 0x1A[4] | PPMU_ RANGEx (0x1A[3:1]) |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+|  |  | PPMU go/no-go MV low level, Channel 1 | 0x4C[1] | 0x64[1] | X | X | X | 1 | 0 | X | XXX |
+|  |  | PPMU go/no-go MI Range A low level, Channel 1 | 0x4D[1] | 0x65[1] | X | X | X | 1 | 1 | X | 111 |
+|  |  | PPMU go/no-go MI Range B low level, Channel 1 | 0x4E[1] | 0x65[1] | X | X | X | 1 | 1 | X | 110 |
+|  |  | PPMU go/no-go MI Range C low level, Channel 1 | 0x4F[1] | 0x65[1] | X | X | X | 1 | 1 | X | 101 |
+|  |  | PPMU go/no-go MI Range D low level, Channel 1 | 0x50[1] | 0x65[1] | X | X | X | 1 | 1 | X | 100 |
+|  |  | PPMU go/no-go MI Range E low level, Channel 1 | 0x51[1] | 0x65[1] | X | X | X | 1 | 1 | X | 0XX |
+| 0x08[1] | VIOH1 | Load IOH level, Channel 1 | 0x28[1] | 0x38[1] | X | X | X | X | X | X | XXX |
+| 0x09[1] | VIOL1 | Load IOL level, Channel 1 | 0x29[1] | 0x39[1] | X | X | X | X | X | X | XXX |
+| 0x02[1] | VIT1/ VCOM1 | Drive term level, Chan- nel 0 | 0x22[1] | 0x32[1] | X | X | 0 | X | X | X | XXX |
+|  |  | Load commutation volt- age, Channel 1 | 0x42[1] | 0x5A[1] | X | X | 1 | X | X | X | XXX |
+| 0x01[1] | VIH1 | Drive high level, Chan- nel 1 | 0x21[1] | 0x31[1] | X | X | X | X | X | X | XXX |
+| 0x03[1] | VIL1 | Drive low level, Channel 1 | 0x23[1] | 0x33[1] | X | X | X | X | X | X | XXX |
+| 0x06[1] | VCH1 | Ref clamp high level, Channel 1 | 0x26[1] | 0x36[1] | X | X | X | 0 | X | X | XXX |
+|  |  | PPMU clamp high level, Channel 1 | 0x52[1] | 0x6A[1] | X | X | X | 1 | X | X | XXX |
+| 0x07[1] | VCL1 | Ref clamp low level, Channel 1 | 0x27[1] | 0x37[1] | X | X | X | 0 | X | X | XXX |
+|  |  | PPMU clamp low level, Channel 1 | 0x53[1] | 0x6B[1] | X | X | X | 1 | X | X | XXX |
+| 0x0A[1] | PPMU1 | PPMU VIN FV level, | 0x2A[1] | 0x3A[1] | X | X | X | X | X | 0 | XXX |
+|  |  | Channel 1 PPMU VIN FI Range A level, Channel 1 | 0x54[1] | 0x6C[1] | X | X | X | X | X | 1 | 111 |
+|  |  | PPMU VIN FI Range B level, Channel 1 | 0x55[1] | 0x6C[1] | X | X | X | X | X | 1 | 110 |
+|  |  | PPMU VIN FI Range C level, Channel 1 | 0x56[1] | 0x6C[1] | X | X | X | X | X | 1 | 101 |
 
 ## LEVEL SETTING DACS
 
 Table 20. M- and C-Register Mapping (Continued)
 
-| SPI Address (Channel)   | DAC Name   | Functional (DAC Usage) Description   | m-register   | c-register   | VHH_ ENABLE 0x18[0]   | DMC_ ENABLE 0x1C[0]   | LOAD_ ENABLEx 0x19[5]   | PPMU_ POWERx 0x1A[15]   | PPMU_ MEAS_ VIx 0x1A[5]   | PPMU_FORCE _VIx 0x1A[4]   | PPMU_ RANGEx (0x1A[3:1])   |
-|-------------------------|------------|--------------------------------------|--------------|--------------|-----------------------|-----------------------|-------------------------|-------------------------|---------------------------|---------------------------|----------------------------|
-|                         |            | PPMU VIN FI Range D level, Channel 1 | 0x57[1]      | 0x6C[1]      | X                     | X                     | X                       | X                       | X                         | 1                         | 100                        |
-|                         |            | PPMU VIN FI Range E level, Channel 1 | 0x58[1]      | 0x6C[1]      | X                     | X                     | X                       | X                       | X                         | 1                         | 0XX                        |
-| 0x0E[0]                 | Spare      | Spare level                          | 0x2E[0]      | 0x3E[1]      | X                     | X                     | X                       | X                       | X                         | X                         | XXX                        |
+| SPI Address (Channel) | DAC Name | Functional (DAC Usage) Description | m-register | c-register | VHH_ ENABLE 0x18[0] | DMC_ ENABLE 0x1C[0] | LOAD_ ENABLEx 0x19[5] | PPMU_ POWERx 0x1A[15] | PPMU_ MEAS_ VIx 0x1A[5] | PPMU_FORCE _VIx 0x1A[4] | PPMU_ RANGEx (0x1A[3:1]) |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+|  |  | PPMU VIN FI Range D level, Channel 1 | 0x57[1] | 0x6C[1] | X | X | X | X | X | 1 | 100 |
+|  |  | PPMU VIN FI Range E level, Channel 1 | 0x58[1] | 0x6C[1] | X | X | X | X | X | 1 | 0XX |
+| 0x0E[0] | Spare | Spare level | 0x2E[0] | 0x3E[1] | X | X | X | X | X | X | XXX |
 
 ## DAC TRANSFER FUNCTIONS
 
 ## Table 21. Detailed DAC Code to Voltage Level Transfer Functions
 
-| Levels                                                       | Programmable DAC Range, 1 0x0000 to 0xFFFF   | DAC-to-Level and Level-to-DAC Transfer Functions                                                                                                                                      |
-|--------------------------------------------------------------|----------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| VIHx, VILx, VITx/VCOMx, VOLx, VOHx, VCHx, VCLx, OVDHx, OVDLx | -2.5 V to +7.5 V                             | V OUT = 2 × (VREF - VREFGND) × (DAC/2 16 ) - 0.5 × (VREF - VREFGND) + V DUTGND DAC = [V OUT - V DUTGND + 0.5 × (VREF - VREFGND)] × [(2 16 )/(2 × (VREF - VREFGND))]                   |
-| VHH                                                          | -3.0 V to +17.0 V                            | V OUT = 4 × (VREF - VREFGND) × (DAC/2 16 ) - 0.6 × (VREF - VREFGND) + V DUTGND DAC = [V OUT - V DUTGND + 0.6 × (VREF - VREFGND)] × [2 16 /(4 × (VREF - VREFGND))]                     |
-| IOHx, IOLx                                                   | -12.5 mA to +37.5 mA                         | I OUT = [2 × (VREF - VREFGND) × (DAC/2 16 ) - 0.5 × (VREF - VREFGND)] × (25 mA/5) DAC = [(I OUT × (5/25 mA)) + 0.5 × (VREF - VREFGND)] × [2 16 /(2 × (VREF - VREFGND))]               |
-| PPMU_VINx (FV)                                               | -2.5 V to +7.5 V                             | V OUT = 2 × (VREF - VREFGND) × (DAC/2 16 ) - 0.5 × (VREF - VREFGND) + V DUTGND DAC = [V OUT - V DUTGND + 0.5 × (VREF - VREFGND)] × [2 16 /(2 × (VREF - VREFGND))]                     |
-| PPMU_VINx (FI, Range A)                                      | -80 mA to +80 mA                             | I OUT = [2 × (VREF - VREFGND) × (DAC/2 16 ) - 0.5 × (VREF - VREFGND) - 2.5] × (80 mA/5) DAC = [(I OUT × (5/80 mA)) + 2.5 + 0.5 × (VREF - VREFGND)] × [2 16 /(2 × (VREF - VREFGND))]   |
-| PPMU_VINx (FI, Range B)                                      | -2 mA to +2 mA                               | I OUT = [2 × (VREF - VREFGND) × (DAC/2 16 ) - 0.5 × (VREF - VREFGND) - 2.5] × (2 mA/5) DAC = [(I OUT × (5/2 mA)) + 2.5 + 0.5 × (VREF - VREFGND)] × [2 16 /(2 × (VREF - VREFGND))]     |
-| PPMU_VINx (FI, Range C)                                      | -200 µA to +200 µA                           | I OUT = [2 × (VREF - VREFGND) × (DAC/2 16 ) - 0.5 × (VREF - VREFGND) - 2.5] × (200 µA/5) DAC = [(I OUT × (5/200 µA)) + 2.5 + 0.5 × (VREF - VREFGND)] × [2 16 /(2 × (VREF - VREFGND))] |
-| PPMU_VINx (FI, Range D)                                      | -20 µA to +20 µA                             | I OUT = [2 × (VREF - VREFGND) × (DAC/2 16 ) - 0.5 × (VREF - VREFGND) - 2.5] × (20 µA/5) DAC = [(I OUT × (5/20 µA)) + 2.5 + 0.5 × (VREF - VREFGND)] × [2 16 /(2 × (VREF - VREFGND))]   |
-| PPMU_VINx (FI, Range E)                                      | -4 µA to +4 µA                               | I OUT = [2 × (VREF - VREFGND) × (DAC/2 16 ) - 0.5 × (VREF - VREFGND) - 2.5] × (4 µA/5) DAC = [(I OUT × (5/4 µA)) + 2.5 + 0.5 × (VREF - VREFGND)] × [2 16 /(2 × (VREF - VREFGND))]     |
+| Levels | Programmable DAC Range, 1 0x0000 to 0xFFFF | DAC-to-Level and Level-to-DAC Transfer Functions |
+| - | - | - |
+| VIHx, VILx, VITx/VCOMx, VOLx, VOHx, VCHx, VCLx, OVDHx, OVDLx | -2.5 V to +7.5 V | V OUT = 2 × (VREF - VREFGND) × (DAC/2 16 ) - 0.5 × (VREF - VREFGND) + V DUTGND DAC = [V OUT - V DUTGND + 0.5 × (VREF - VREFGND)] × [(2 16 )/(2 × (VREF - VREFGND))] |
+| VHH | -3.0 V to +17.0 V | V OUT = 4 × (VREF - VREFGND) × (DAC/2 16 ) - 0.6 × (VREF - VREFGND) + V DUTGND DAC = [V OUT - V DUTGND + 0.6 × (VREF - VREFGND)] × [2 16 /(4 × (VREF - VREFGND))] |
+| IOHx, IOLx | -12.5 mA to +37.5 mA | I OUT = [2 × (VREF - VREFGND) × (DAC/2 16 ) - 0.5 × (VREF - VREFGND)] × (25 mA/5) DAC = [(I OUT × (5/25 mA)) + 0.5 × (VREF - VREFGND)] × [2 16 /(2 × (VREF - VREFGND))] |
+| PPMU_VINx (FV) | -2.5 V to +7.5 V | V OUT = 2 × (VREF - VREFGND) × (DAC/2 16 ) - 0.5 × (VREF - VREFGND) + V DUTGND DAC = [V OUT - V DUTGND + 0.5 × (VREF - VREFGND)] × [2 16 /(2 × (VREF - VREFGND))] |
+| PPMU_VINx (FI, Range A) | -80 mA to +80 mA | I OUT = [2 × (VREF - VREFGND) × (DAC/2 16 ) - 0.5 × (VREF - VREFGND) - 2.5] × (80 mA/5) DAC = [(I OUT × (5/80 mA)) + 2.5 + 0.5 × (VREF - VREFGND)] × [2 16 /(2 × (VREF - VREFGND))] |
+| PPMU_VINx (FI, Range B) | -2 mA to +2 mA | I OUT = [2 × (VREF - VREFGND) × (DAC/2 16 ) - 0.5 × (VREF - VREFGND) - 2.5] × (2 mA/5) DAC = [(I OUT × (5/2 mA)) + 2.5 + 0.5 × (VREF - VREFGND)] × [2 16 /(2 × (VREF - VREFGND))] |
+| PPMU_VINx (FI, Range C) | -200 µA to +200 µA | I OUT = [2 × (VREF - VREFGND) × (DAC/2 16 ) - 0.5 × (VREF - VREFGND) - 2.5] × (200 µA/5) DAC = [(I OUT × (5/200 µA)) + 2.5 + 0.5 × (VREF - VREFGND)] × [2 16 /(2 × (VREF - VREFGND))] |
+| PPMU_VINx (FI, Range D) | -20 µA to +20 µA | I OUT = [2 × (VREF - VREFGND) × (DAC/2 16 ) - 0.5 × (VREF - VREFGND) - 2.5] × (20 µA/5) DAC = [(I OUT × (5/20 µA)) + 2.5 + 0.5 × (VREF - VREFGND)] × [2 16 /(2 × (VREF - VREFGND))] |
+| PPMU_VINx (FI, Range E) | -4 µA to +4 µA | I OUT = [2 × (VREF - VREFGND) × (DAC/2 16 ) - 0.5 × (VREF - VREFGND) - 2.5] × (4 µA/5) DAC = [(I OUT × (5/4 µA)) + 2.5 + 0.5 × (VREF - VREFGND)] × [2 16 /(2 × (VREF - VREFGND))] |
 
 ## Table 22. Load Transfer Functions
 
-| Load Level   | Transfer Functions              | Notes                                                       |
-|--------------|---------------------------------|-------------------------------------------------------------|
-| IOLx         | VIOLx/( VREF - VREFGND) × 25 mA | VIOLx and VIOHx DAC levels are not referenced to V DUTGND . |
-| IOHx         | VIOHx/( VREF - VREFGND) × 25 mA |                                                             |
+| Load Level | Transfer Functions | Notes |
+| - | - | - |
+| IOLx | VIOLx/( VREF - VREFGND) × 25 mA | VIOLx and VIOHx DAC levels are not referenced to V DUTGND . |
+| IOHx | VIOHx/( VREF - VREFGND) × 25 mA |  |
 
 ## Table 23. PPMU Transfer Functions
 
-| PPMU Mode   | Transfer Functions 1                                | Uncalibrated PPMU_VIN DAC Settings to Achieve Specified PPMU Range   |
-|-------------|-----------------------------------------------------|----------------------------------------------------------------------|
-| FV          | VOUT = PPMU_VINx                                    | -2.0 V < PPMU_VINx < +6.5 V                                          |
-| MV          | VPPMU_MEASx = VDUTx (internal sense path)           | N/A                                                                  |
-| MV          | VPPMU_MEASx = VPPMU_Sx (external sense path)        | N/A                                                                  |
-| FI          | IOUT = [PPMU_VINx - (VREF - VREFGND)/2]/(5 × RPPMU) | 0.0 V < PPMU_VINx < 5.0 V                                            |
+| PPMU Mode | Transfer Functions 1 | Uncalibrated PPMU_VIN DAC Settings to Achieve Specified PPMU Range |
+| - | - | - |
+| FV | VOUT = PPMU_VINx | -2.0 V < PPMU_VINx < +6.5 V |
+| MV | VPPMU_MEASx = VDUTx (internal sense path) | N/A |
+| MV | VPPMU_MEASx = VPPMU_Sx (external sense path) | N/A |
+| FI | IOUT = [PPMU_VINx - (VREF - VREFGND)/2]/(5 × RPPMU) | 0.0 V < PPMU_VINx < 5.0 V |
 
 ## LEVEL SETTING DACS
 
 Table 23. PPMU Transfer Functions (Continued)
 
-| PPMU Mode   | Transfer Functions 1                                              | Uncalibrated PPMU_VIN DAC Settings to Achieve Specified PPMU Range   |
-|-------------|-------------------------------------------------------------------|----------------------------------------------------------------------|
-| MI          | VPPMU_MEASx = [VREF - VREFGND)/2] + (5 × IOUT × RPPMU) + V DUTGND | N/A                                                                  |
+| PPMU Mode | Transfer Functions 1 | Uncalibrated PPMU_VIN DAC Settings to Achieve Specified PPMU Range |
+| - | - | - |
+| MI | VPPMU_MEASx = [VREF - VREFGND)/2] + (5 × IOUT × RPPMU) + V DUTGND | N/A |
 
 1 RPPMU = 12.5 Ω for Range A, 500 Ω for Range B, 5.0 kΩ for Range C, 50 kΩ for Range D, and 250 kΩ for Range E.
 
 Table 24. VHH Transfer Functions
 
-| VHH Mode   | Transfer Functions                                |
-|------------|---------------------------------------------------|
-| VHH        | HVOUT = 2 × [VHH + (VREF - VREFGND)/5] + V DUTGND |
-| VIL        | HVOUT = VIL 0 + V DUTGND                          |
-| VIH        | HVOUT = VIH 0 + V DUTGND                          |
+| VHH Mode | Transfer Functions |
+| - | - |
+| VHH | HVOUT = 2 × [VHH + (VREF - VREFGND)/5] + V DUTGND |
+| VIL | HVOUT = VIL 0 + V DUTGND |
+| VIH | HVOUT = VIH 0 + V DUTGND |
 
 ## GAIN AND OFFSET CORRECTION
 
@@ -1972,54 +1972,54 @@ Digital lines running under the device should be avoided because these couple no
 
 ## Table 25. Driver Truth Table
 
-|                         | DCL Control Register Bits (0x19)   | DCL Control Register Bits (0x19)   | DCL Control Register Bits (0x19)   | DCL Control Register Bits (0x19)   | High Speed Inputs         | High Speed Inputs   | High Speed Inputs   |             |
-|-------------------------|------------------------------------|------------------------------------|------------------------------------|------------------------------------|---------------------------|---------------------|---------------------|-------------|
-| DCL Enable ADDR 0x19[0] | Force Load ADDR 0x19[2] 1          | Force Drive ADDR 0x19[1] 1         | Force State ADDR 0x19[4:3] 1       | Load Enable ADDR 0x19[5] 1         | DRV_VT_HIZ ADDR 0x19[6] 1 | RCVx 1              | DATx 1              | Driver      |
-| 0                       | X                                  | X                                  | XX                                 | X                                  | X                         | X                   | X                   | Low leakage |
-| 1                       | X                                  | 1                                  | 00                                 | X                                  | X                         | X                   | X                   | VIL         |
-| 1                       | X                                  | 1                                  | 01                                 | X                                  | X                         | X                   | X                   | VIH         |
-| 1                       | X                                  | 1                                  | 10                                 | X                                  | X                         | X                   | X                   | High-Z      |
-| 1                       | X                                  | 1                                  | 11                                 | X                                  | X                         | X                   | X                   | VIT         |
-| 1                       | X                                  | 0                                  | XX                                 | X                                  | X                         | 0                   | 0                   | VIL         |
-| 1                       | X                                  | 0                                  | XX                                 | X                                  | X                         | 0                   | 1                   | VIH         |
-| 1                       | X                                  | 0                                  | XX                                 | X                                  | 0                         | 1                   | X                   | High-Z      |
-| 1                       | X                                  | 0                                  | XX                                 | X                                  | 1                         | 1                   | X                   | VIT         |
+|  | DCL Control Register Bits (0x19) | DCL Control Register Bits (0x19) | DCL Control Register Bits (0x19) | DCL Control Register Bits (0x19) | High Speed Inputs | High Speed Inputs | High Speed Inputs |  |
+| - | - | - | - | - | - | - | - | - |
+| DCL Enable ADDR 0x19[0] | Force Load ADDR 0x19[2] 1 | Force Drive ADDR 0x19[1] 1 | Force State ADDR 0x19[4:3] 1 | Load Enable ADDR 0x19[5] 1 | DRV_VT_HIZ ADDR 0x19[6] 1 | RCVx 1 | DATx 1 | Driver |
+| 0 | X | X | XX | X | X | X | X | Low leakage |
+| 1 | X | 1 | 00 | X | X | X | X | VIL |
+| 1 | X | 1 | 01 | X | X | X | X | VIH |
+| 1 | X | 1 | 10 | X | X | X | X | High-Z |
+| 1 | X | 1 | 11 | X | X | X | X | VIT |
+| 1 | X | 0 | XX | X | X | 0 | 0 | VIL |
+| 1 | X | 0 | XX | X | X | 0 | 1 | VIH |
+| 1 | X | 0 | XX | X | 0 | 1 | X | High-Z |
+| 1 | X | 0 | XX | X | 1 | 1 | X | VIT |
 
 Table 26. Active Load Truth Table
 
-|                         | DCL Control Register Bits (0x19)   | DCL Control Register Bits (0x19)   | DCL Control Register Bits (0x19)   | DCL Control Register Bits (0x19)   | High Speed Inputs         | High Speed Inputs   | High Speed Inputs   |             |
-|-------------------------|------------------------------------|------------------------------------|------------------------------------|------------------------------------|---------------------------|---------------------|---------------------|-------------|
-| DCL Enable ADDR 0x19[0] | Force Load ADDR 0x19[2] 1          | Force Drive ADDR 0x19[1] 1         | Force State ADDR 0x19[4:3] 1       | Load Enable ADDR 0x19[5] 1         | DRV_VT_HIZ ADDR 0x19[6] 1 | RCVx 1              | DATx 1              | Load        |
-| 0                       | X                                  | X                                  | XX                                 | X                                  | X                         | X                   | X                   | Low leakage |
-| 1                       | 1                                  | X                                  | XX                                 | X                                  | X                         | X                   | X                   | Active on   |
-| 1                       | 0                                  | X                                  | XX                                 | 0                                  | X                         | X                   | X                   | Low leakage |
-| 1                       | 0                                  | X                                  | XX                                 | 1                                  | X                         | 0                   | X                   | Active off  |
-| 1                       | 0                                  | X                                  | XX                                 | 1                                  | 0                         | 1                   | X                   | Active on   |
-| 1                       | 0                                  | X                                  | XX                                 | 1                                  | 1                         | 1                   | X                   | Active off  |
+|  | DCL Control Register Bits (0x19) | DCL Control Register Bits (0x19) | DCL Control Register Bits (0x19) | DCL Control Register Bits (0x19) | High Speed Inputs | High Speed Inputs | High Speed Inputs |  |
+| - | - | - | - | - | - | - | - | - |
+| DCL Enable ADDR 0x19[0] | Force Load ADDR 0x19[2] 1 | Force Drive ADDR 0x19[1] 1 | Force State ADDR 0x19[4:3] 1 | Load Enable ADDR 0x19[5] 1 | DRV_VT_HIZ ADDR 0x19[6] 1 | RCVx 1 | DATx 1 | Load |
+| 0 | X | X | XX | X | X | X | X | Low leakage |
+| 1 | 1 | X | XX | X | X | X | X | Active on |
+| 1 | 0 | X | XX | 0 | X | X | X | Low leakage |
+| 1 | 0 | X | XX | 1 | X | 0 | X | Active off |
+| 1 | 0 | X | XX | 1 | 0 | 1 | X | Active on |
+| 1 | 0 | X | XX | 1 | 1 | 1 | X | Active off |
 
 ## Table 27. VHH and VIH/VIL Driver Truth Table
 
-|   VHH_ENABLE ADDR 0x18[0] | CH0 RCV (RCV0) 1   | CH0 DAT (DAT0) 1   | Output of VHH Driver                                            |
-|---------------------------|--------------------|--------------------|-----------------------------------------------------------------|
-|                         1 | 0                  | 0                  | VIL (Channel 0, VIL DAC)                                        |
-|                         1 | 0                  | 1                  | VIH (Channel 0, VIH DAC)                                        |
-|                         1 | 1                  | X                  | VHH                                                             |
-|                         0 | X                  | X                  | Disabled (HVOUT pin set to 0.0 V, approximately 50 Ω impedance) |
+| VHH_ENABLE ADDR 0x18[0] | CH0 RCV (RCV0) 1 | CH0 DAT (DAT0) 1 | Output of VHH Driver |
+| - | - | - | - |
+| 1 | 0 | 0 | VIL (Channel 0, VIL DAC) |
+| 1 | 0 | 1 | VIH (Channel 0, VIH DAC) |
+| 1 | 1 | X | VHH |
+| 0 | X | X | Disabled (HVOUT pin set to 0.0 V, approximately 50 Ω impedance) |
 
 ## Table 28. Comparator Truth Table
 
-|   DMC ENABLE ADDR 0x1C[0] | CMPH0                                                                       | CMPL0                                                                       | CMPH1                                                                       | CMPL1                                                                       |
-|---------------------------|-----------------------------------------------------------------------------|-----------------------------------------------------------------------------|-----------------------------------------------------------------------------|-----------------------------------------------------------------------------|
-|                         0 | Normal window compare mode Logic high: VOH0 < VDUT0 Logic low: VOH0 > VDUT0 | Normal window compare mode Logic high: VOL0 < VDUT0 Logic low: VOL0 > VDUT0 | Normal window compare mode Logic high: VOH1 < VDUT1 Logic low: VOH1 > VDUT1 | Normal window compare mode Logic high: VOL1 < VDUT1 Logic low: VOL1 > VDUT1 |
-|                         1 | Differential compare mode Logic high: VOH0 < VDUT0 - VDUT1                  | Differential compare mode Logic high: VOL0 < VDUT0 - VDUT1                  | Normal window compare mode Logic high: VOH1 < VDUT1 Logic low: VOH1 > VDUT1 | Normal window compare mode Logic high: VOL1 < VDUT1 Logic low: VOL1 > VDUT1 |
+| DMC ENABLE ADDR 0x1C[0] | CMPH0 | CMPL0 | CMPH1 | CMPL1 |
+| - | - | - | - | - |
+| 0 | Normal window compare mode Logic high: VOH0 < VDUT0 Logic low: VOH0 > VDUT0 | Normal window compare mode Logic high: VOL0 < VDUT0 Logic low: VOL0 > VDUT0 | Normal window compare mode Logic high: VOH1 < VDUT1 Logic low: VOH1 > VDUT1 | Normal window compare mode Logic high: VOL1 < VDUT1 Logic low: VOL1 > VDUT1 |
+| 1 | Differential compare mode Logic high: VOH0 < VDUT0 - VDUT1 | Differential compare mode Logic high: VOL0 < VDUT0 - VDUT1 | Normal window compare mode Logic high: VOH1 < VDUT1 Logic low: VOH1 > VDUT1 | Normal window compare mode Logic high: VOL1 < VDUT1 Logic low: VOL1 > VDUT1 |
 
 ## USER INFORMATION AND TRUTH TABLES
 
 Table 28. Comparator Truth Table (Continued)
 
-| DMC ENABLE ADDR 0x1C[0]   | CMPH0                           | CMPL0                           | CMPH1   | CMPL1   |
-|---------------------------|---------------------------------|---------------------------------|---------|---------|
-|                           | Logic low: VOH0 > VDUT0 - VDUT1 | Logic low: VOL0 > VDUT0 - VDUT1 |         |         |
+| DMC ENABLE ADDR 0x1C[0] | CMPH0 | CMPL0 | CMPH1 | CMPL1 |
+| - | - | - | - | - |
+|  | Logic low: VOH0 > VDUT0 - VDUT1 | Logic low: VOL0 > VDUT0 - VDUT1 |  |  |
 
 ## ALARM FUNCTIONS
 
@@ -2035,68 +2035,68 @@ The only function of the alarm circuits is to detect and signal the presence of 
 
 Table 29. PPMU External Compensation and Feedforward Capacitors
 
-| External Components   | Location                    |
-|-----------------------|-----------------------------|
-| 220 pF                | Between FFCAPB0 and FFCAPA0 |
-| 220 pF                | Between FFCAPB1 and FFCAPA1 |
-| 1000 pF               | Between AGND and SCAP0      |
-| 1000 pF               | Between AGND and SCAP1      |
+| External Components | Location |
+| - | - |
+| 220 pF | Between FFCAPB0 and FFCAPA0 |
+| 220 pF | Between FFCAPB1 and FFCAPA1 |
+| 1000 pF | Between AGND and SCAP0 |
+| 1000 pF | Between AGND and SCAP1 |
 
 ## Table 30. Other External Components
 
-| External Components   | Location             |
-|-----------------------|----------------------|
-| 10 kΩ                 | ALARM pull-up to VCC |
-| 1 kΩ                  | BUSY pull-up to VCC  |
+| External Components | Location |
+| - | - |
+| 10 kΩ | ALARM pull-up to VCC |
+| 1 kΩ | BUSY pull-up to VCC |
 
 ## TEMPERATURE SENSOR
 
 Table 31.
 
-| Temperature   | Output                         |
-|---------------|--------------------------------|
-| 0 K           | 0.00 V                         |
-| 300 K         | 3.00 V                         |
-| T KELVIN      | 0.00 V + (T KELVIN ) × 10 mV/K |
+| Temperature | Output |
+| - | - |
+| 0 K | 0.00 V |
+| 300 K | 3.00 V |
+| T KELVIN | 0.00 V + (T KELVIN ) × 10 mV/K |
 
 ## DEFAULT TEST CONDITIONS
 
 ## Table 32.
 
-| Name                       | Default Test Condition                                                                                                                                         |
-|----------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| VIHx DAC Levels            | 2.0 V                                                                                                                                                          |
-| VITx/VCOMx DAC Levels      | 1.0 V                                                                                                                                                          |
-| VILx DAC Levels            | 0.0 V                                                                                                                                                          |
-| VOHx DAC Levels            | 6.5 V                                                                                                                                                          |
-| VOLx DAC Levels            | -1.5 V                                                                                                                                                         |
-| VCHx DAC Levels            | 7.5 V                                                                                                                                                          |
-| VCLxDAC Levels             | -2.5 V                                                                                                                                                         |
-| VIOHxDAC Levels            | 0.0 mA                                                                                                                                                         |
-| VIOLx DAC Levels           | 0.0 mA                                                                                                                                                         |
-| PPMU_VINx DAC Levels       | 0.0 V                                                                                                                                                          |
-| VHH DAC Level              | 13.0 V                                                                                                                                                         |
-| OVDH DAC Levels            | 7.0 V                                                                                                                                                          |
-| OVDL DAC Levels            | -2.0 V                                                                                                                                                         |
-| DAC_CONTROL                | 0x0000: DAC calibration disabled, DAC load mode is immediate                                                                                                   |
-| VHH_CONTROL                | 0x0000: HVOUT (VHH) disabled                                                                                                                                   |
-| DCL_CONTROL                | 0x0001: DCL enabled, load disabled, high-Z for RCVx = 1, force drive = 0 (to VIL state)                                                                        |
-| PPMU_CONTROL               | 0x0000: PPMU disabled, PPMU Range E, Force-V 1 /Measure-V 2 , input to V DUTGND , internal sense path, clamps disabled, external PPMU_S open, PPMU_POWER_x off |
-| PPMU_MEAS_CONTROL          | 0x0000: PPMU_MEASx high-Z                                                                                                                                      |
-| COMPARATOR_CONTROL         | 0x0000: normal window comparator mode, comparator hysteresis disabled                                                                                          |
-| ALARM_MASK                 | 0x0045: disable alarm functions                                                                                                                                |
-| PRE_EMPHASIS_CONTROL       | 0x0000: disable driver CLC, differential comparator CLC, and normal window comparator CLC                                                                      |
-| Calibration m-Coefficients | 1.0 (0xFFFF)                                                                                                                                                   |
-| Calibration c-Coefficients | 0.0 (0x8000)                                                                                                                                                   |
+| Name | Default Test Condition |
+| - | - |
+| VIHx DAC Levels | 2.0 V |
+| VITx/VCOMx DAC Levels | 1.0 V |
+| VILx DAC Levels | 0.0 V |
+| VOHx DAC Levels | 6.5 V |
+| VOLx DAC Levels | -1.5 V |
+| VCHx DAC Levels | 7.5 V |
+| VCLxDAC Levels | -2.5 V |
+| VIOHxDAC Levels | 0.0 mA |
+| VIOLx DAC Levels | 0.0 mA |
+| PPMU_VINx DAC Levels | 0.0 V |
+| VHH DAC Level | 13.0 V |
+| OVDH DAC Levels | 7.0 V |
+| OVDL DAC Levels | -2.0 V |
+| DAC_CONTROL | 0x0000: DAC calibration disabled, DAC load mode is immediate |
+| VHH_CONTROL | 0x0000: HVOUT (VHH) disabled |
+| DCL_CONTROL | 0x0001: DCL enabled, load disabled, high-Z for RCVx = 1, force drive = 0 (to VIL state) |
+| PPMU_CONTROL | 0x0000: PPMU disabled, PPMU Range E, Force-V 1 /Measure-V 2 , input to V DUTGND , internal sense path, clamps disabled, external PPMU_S open, PPMU_POWER_x off |
+| PPMU_MEAS_CONTROL | 0x0000: PPMU_MEASx high-Z |
+| COMPARATOR_CONTROL | 0x0000: normal window comparator mode, comparator hysteresis disabled |
+| ALARM_MASK | 0x0045: disable alarm functions |
+| PRE_EMPHASIS_CONTROL | 0x0000: disable driver CLC, differential comparator CLC, and normal window comparator CLC |
+| Calibration m-Coefficients | 1.0 (0xFFFF) |
+| Calibration c-Coefficients | 0.0 (0x8000) |
 
 ## USER INFORMATION AND TRUTH TABLES
 
-| Table 32. (Continued)   | Default Test Condition   |
-|-------------------------|--------------------------|
-| DATx, RCVx Inputs       | Logic low                |
-| DUTx Pins               | Unterminated             |
-| CMPHx, CMPLx Outputs    | Unterminated             |
-| V DUTGND                | 0.0 V                    |
+| Table 32. (Continued) | Default Test Condition |
+| - | - |
+| DATx, RCVx Inputs | Logic low |
+| DUTx Pins | Unterminated |
+| CMPHx, CMPLx Outputs | Unterminated |
+| V DUTGND | 0.0 V |
 
 ## DETAILED FUNCTIONAL BLOCK DIAGRAMS
 
@@ -2164,14 +2164,14 @@ Updated: August 09, 2023
 
 ## ORDERING GUIDE
 
-| Model 1      | Temperature Range   | Package Description               | Package Option   |
-|--------------|---------------------|-----------------------------------|------------------|
-| ADATE318BCPZ | +25°C to +70°C      | 84-Lead LFCSP (10mm x 10mm w/ EP) | CP-84-2          |
+| Model 1 | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| ADATE318BCPZ | +25°C to +70°C | 84-Lead LFCSP (10mm x 10mm w/ EP) | CP-84-2 |
 
 ## EVALUATION BOARDS
 
-| Model 1           | Description      |
-|-------------------|------------------|
+| Model 1 | Description |
+| - | - |
 | EVAL-ADATE318BCPZ | Evaluation Board |
 
 <!-- image -->

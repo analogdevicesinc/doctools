@@ -26,9 +26,9 @@ Demo PC Board 3.5 in. Floppy Disk
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART              | TEMP. RANGE   | BOARD TYPE    |
-|-------------------|---------------|---------------|
-| MAX1617EVKIT-QSOP | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX1617EVKIT-QSOP | 0°C to +70°C | Surface Mount |
 
 Windows is a trademark of Microsoft Corp. SMBus is a trademark of Intel Corp.
 
@@ -68,19 +68,19 @@ Note that in places where the slave address asks for an 8-bit  value,  it  must 
 
 Table 1.  Troubleshooting Guide
 
-| SYMPTOM                                                                                                           | POSSIBLE PROBLEM                                           | SOLUTION                                                                                                                             |
-|-------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|
-| No SMBus Hardware Detected message                                                                                | Bad connections                                            | Check the parallel cable. If it is a straight-through type, try a different cable or connect directly to the port with no cable.     |
-| No SMBus Hardware Detected message                                                                                | Power supply                                               | Check the supply voltage setting for correct polarity. Use a DMMto check the voltage directly at the board.                          |
-| Question marks displayed in status and temperature data fields                                                    | No MAX1617 connected                                       | Check the connections to the device. The SMBus interface is working, but the MAX1617 is not. Check the position of the slide switch. |
-| SMB Clock Stuck Low or SMB Data Stuck Low message                                                                 | Short circuit                                              | Use a DMMto monitor the SMBCLK and SMBDATA terminals. They may be accidentally shorted.                                              |
-| Both channels always read 0°C, or new limits are not accepted, or ALERT inter- rupts are not seen by the program. | Bad power supply                                           | Check the +9V supply. The board may be parasitically deriving power from the parallel-port logic signals.                            |
-| The supply voltage at V CC is too low (<4.5V) but is higher than 1V.                                              | Bad power supply                                           | Check the +9V supply. The board may be parasitically deriving power from the parallel-port logic signals.                            |
-| Remote diode always reads 0°C.                                                                                    | DXP and DXN are shorted together, or DXP is shorted to GND | Check remote diode connections.                                                                                                      |
-| Remote diode always reads +127°C.                                                                                 | DXP open                                                   | Check remote diode connections.                                                                                                      |
-| Remote diode reads a value that is too high.                                                                      | Excess resistance                                          | Check resistance in diode path.                                                                                                      |
-| Remote diode reads a value that is too high.                                                                      | Excess capacitance                                         | Check capacitance from DXP to DXN.                                                                                                   |
-| Remote diode reads a value that is too high.                                                                      | Poor-quality diode                                         | Use a good-quality, diode-connected, small-signal transistor.                                                                        |
+| SYMPTOM | POSSIBLE PROBLEM | SOLUTION |
+| - | - | - |
+| No SMBus Hardware Detected message | Bad connections | Check the parallel cable. If it is a straight-through type, try a different cable or connect directly to the port with no cable. |
+| No SMBus Hardware Detected message | Power supply | Check the supply voltage setting for correct polarity. Use a DMMto check the voltage directly at the board. |
+| Question marks displayed in status and temperature data fields | No MAX1617 connected | Check the connections to the device. The SMBus interface is working, but the MAX1617 is not. Check the position of the slide switch. |
+| SMB Clock Stuck Low or SMB Data Stuck Low message | Short circuit | Use a DMMto monitor the SMBCLK and SMBDATA terminals. They may be accidentally shorted. |
+| Both channels always read 0°C, or new limits are not accepted, or ALERT inter- rupts are not seen by the program. | Bad power supply | Check the +9V supply. The board may be parasitically deriving power from the parallel-port logic signals. |
+| The supply voltage at V CC is too low (<4.5V) but is higher than 1V. | Bad power supply | Check the +9V supply. The board may be parasitically deriving power from the parallel-port logic signals. |
+| Remote diode always reads 0°C. | DXP and DXN are shorted together, or DXP is shorted to GND | Check remote diode connections. |
+| Remote diode always reads +127°C. | DXP open | Check remote diode connections. |
+| Remote diode reads a value that is too high. | Excess resistance | Check resistance in diode path. |
+| Remote diode reads a value that is too high. | Excess capacitance | Check capacitance from DXP to DXN. |
+| Remote diode reads a value that is too high. | Poor-quality diode | Use a good-quality, diode-connected, small-signal transistor. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

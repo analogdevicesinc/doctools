@@ -21,8 +21,8 @@ The MAX17201G/MAX17201X/MAX17211G/MAX17211X EV kits include the Maxim DS91230+ U
 
 ## MAX17201G/MAX17201X/ MAX17211G/MAX17211X EV Kit Files
 
-| FILE                                     | DECRIPTION                                 |
-|------------------------------------------|--------------------------------------------|
+| FILE | DECRIPTION |
+| - | - |
 | MAX17201_05_11_15K_ V2_0_0_0_Install.exe | Installs all EV kit files on your computer |
 
 Ordering Information appears at end of data sheet.
@@ -82,11 +82,11 @@ Figure 1. MAX17201/MAX17211 Board Connections
 
 ## Table 1. Communication Line Solder Points
 
-| COMMUNICATION MODE   | MAX17201 J7   | MAX17201 J8   | MAX17211 J7   | MAX17211 J8   |
-|----------------------|---------------|---------------|---------------|---------------|
-| I 2 C                | SCL           | SDA           | N/A           | N/A           |
-| 1-Wire               | N/A           | N/A           | Logic-low     | DQ            |
-| 1-Wire Overdrive     | N/A           | N/A           | Logic-high    | DQ            |
+| COMMUNICATION MODE | MAX17201 J7 | MAX17201 J8 | MAX17211 J7 | MAX17211 J8 |
+| - | - | - | - | - |
+| I 2 C | SCL | SDA | N/A | N/A |
+| 1-Wire | N/A | N/A | Logic-low | DQ |
+| 1-Wire Overdrive | N/A | N/A | Logic-high | DQ |
 
 │
 
@@ -100,12 +100,12 @@ All  EV kit  boards are shipped with an 0805 size 0.010Ω chip  sense  resistor
 
 Figure 2. EV Kit Splash Screen
 
-| COMPONENT   | VALUE FOR CHIP SENSE   | VALUE FOR BOARD TRACE SENSE   |
-|-------------|------------------------|-------------------------------|
-| R13         | 0Ω                     | Not populated                 |
-| R14         | Not populated          | 0Ω                            |
-| R15         | Desired sense value    | Not populated                 |
-| R16         | Not populated          | 0Ω (R17 is trace resistor)    |
+| COMPONENT | VALUE FOR CHIP SENSE | VALUE FOR BOARD TRACE SENSE |
+| - | - | - |
+| R13 | 0Ω | Not populated |
+| R14 | Not populated | 0Ω |
+| R15 | Desired sense value | Not populated |
+| R16 | Not populated | 0Ω (R17 is trace resistor) |
 
 <!-- image -->
 
@@ -486,18 +486,18 @@ Evaluate: MAX17201/MAX17211
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE               |
-|----------------------------------------|--------------|-----------------------|
-| Murata Electronics North America, Inc. | 770-436-1300 | www.murata.com/en-us  |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com |
-| Vishay                                 | 402-563-6866 | www.vishay.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata.com/en-us |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX17201/MAX17205/MAX17211/MAX17215 when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17201GEVKIT# | EV Kit |
 | MAX17201XEVKIT# | EV Kit |
 | MAX17211GEVKIT# | EV Kit |
@@ -511,30 +511,30 @@ Evaluate: MAX17201/MAX17211
 
 ## MAX17201G/MAX17211G Bill of Materials
 
-| PART                  |   QTY | DESCRIPTION                                                  |
-|-----------------------|-------|--------------------------------------------------------------|
-| C1                    |     1 | 0.1uF ±10%, 50V X7R ceramic capacitor (0402)                 |
-| C2                    |     1 | 1000pF ±10%, 50V X7R ceramic capacitor (0402), not populated |
-| C3                    |     1 | 1000pF ±10%, 50V X7R ceramic capacitor (0402)                |
-| C4                    |     1 | 0.47uF ±10%, 25V X5R ceramic capacitor (0402)                |
-| R1                    |     1 | 10Ω ±1%, resistor (0402)                                     |
-| R2                    |     1 | 51.1KΩ ±1%, resistor (0402)                                  |
-| R4, R5                |     2 | 1KΩ ±1%, resistor (0402)                                     |
-| R6-R10                |     5 | 150Ω ±1%, resistor (0402)                                    |
-| R11, R12              |     2 | 10kΩ ±1%, resistor (0402)                                    |
-| R13                   |     1 | 0Ω resistor (0402)                                           |
-| R14                   |     1 | 0Ω resistor (0402), not populated                            |
-| R15                   |     1 | 0.010Ω ±1%, resistor (0805)                                  |
-| R16                   |     1 | 0Ω resistor (0805), not populated                            |
-| RT1, RT2              |     2 | Thermistor 10K NTC (0402) Murata NCP15XH103F03               |
-| D2-D4                 |     2 | 5.6V Zener Diode (SOD323)                                    |
-| J1-J2, J4-J8, J10-J14 |    12 | Plated through hole solder pad (16g wire)                    |
-| J9                    |     1 | RJ-11,R/A,6-POSITION/6-CONTACTS                              |
-| J15                   |     1 | Exposed copper trace jumper                                  |
-| U1                    |     1 | MAX17201G/MAX17211G Li+ fuel gauge IC 3x3 TDFN 14 pin        |
-|                       |     1 | PCB: MAX17201EVKIT/MAX17211EVKIT                             |
-|                       |     1 | USB-to-RJ11 board DS91230+                                   |
-|                       |     1 | RJ11 6pos-6pos reverse modular cord 6ft.                     |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1uF ±10%, 50V X7R ceramic capacitor (0402) |
+| C2 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0402), not populated |
+| C3 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0402) |
+| C4 | 1 | 0.47uF ±10%, 25V X5R ceramic capacitor (0402) |
+| R1 | 1 | 10Ω ±1%, resistor (0402) |
+| R2 | 1 | 51.1KΩ ±1%, resistor (0402) |
+| R4, R5 | 2 | 1KΩ ±1%, resistor (0402) |
+| R6-R10 | 5 | 150Ω ±1%, resistor (0402) |
+| R11, R12 | 2 | 10kΩ ±1%, resistor (0402) |
+| R13 | 1 | 0Ω resistor (0402) |
+| R14 | 1 | 0Ω resistor (0402), not populated |
+| R15 | 1 | 0.010Ω ±1%, resistor (0805) |
+| R16 | 1 | 0Ω resistor (0805), not populated |
+| RT1, RT2 | 2 | Thermistor 10K NTC (0402) Murata NCP15XH103F03 |
+| D2-D4 | 2 | 5.6V Zener Diode (SOD323) |
+| J1-J2, J4-J8, J10-J14 | 12 | Plated through hole solder pad (16g wire) |
+| J9 | 1 | RJ-11,R/A,6-POSITION/6-CONTACTS |
+| J15 | 1 | Exposed copper trace jumper |
+| U1 | 1 | MAX17201G/MAX17211G Li+ fuel gauge IC 3x3 TDFN 14 pin |
+|  | 1 | PCB: MAX17201EVKIT/MAX17211EVKIT |
+|  | 1 | USB-to-RJ11 board DS91230+ |
+|  | 1 | RJ11 6pos-6pos reverse modular cord 6ft. |
 
 │
 
@@ -580,30 +580,30 @@ Top Layout
 
 ## MAX17201X/MAX17211X Bill of Materials
 
-| PART                  |   QTY | DESCRIPTION                                                  |
-|-----------------------|-------|--------------------------------------------------------------|
-| C1                    |     1 | 0.1uF ±10%, 50V X7R ceramic capacitor (0402)                 |
-| C2                    |     1 | 1000pF ±10%, 50V X7R ceramic capacitor (0402), not populated |
-| C3                    |     1 | 1000pF ±10%, 50V X7R ceramic capacitor (0402)                |
-| C4                    |     1 | 0.47uF ±10%, 25V X5R ceramic capacitor (0402)                |
-| R1                    |     1 | 10Ω ±1%, resistor (0402)                                     |
-| R2                    |     1 | 51.1KΩ ±1%, resistor (0402)                                  |
-| R4, R5                |     2 | 1KΩ ±1%, resistor (0402)                                     |
-| R6-R10                |     5 | 150Ω ±1%, resistor (0402)                                    |
-| R11, R12              |     2 | 10kΩ ±1%, resistor (0402)                                    |
-| R13                   |     1 | 0Ω resistor (0402)                                           |
-| R14                   |     1 | 0Ω resistor (0402), not populated                            |
-| R15                   |     1 | 0.010Ω ±1%, resistor (0805)                                  |
-| R16                   |     1 | 0Ω resistor (0805), not populated                            |
-| RT1, RT2              |     2 | Thermistor 10K NTC (0402) Murata NCP15XH103F03               |
-| D2-D4                 |     2 | 5.6V Zener Diode (SOD323)                                    |
-| J1-J2, J4-J8, J10-J14 |    12 | Plated through hole solder pad (16g wire)                    |
-| J9                    |     1 | RJ-11,R/A,6-POSITION/6-CONTACTS                              |
-| J15                   |     1 | Exposed copper trace jumper                                  |
-| U1                    |     1 | MAX17201X/MAX17211X Li+ fuel gauge WLP 15 pin                |
-|                       |     1 | PCB: MAX17201XEVKIT/MAX17211XEVKIT                           |
-|                       |     1 | USB-to-RJ11 board DS91230+                                   |
-|                       |     1 | RJ11 6pos-6pos reverse modular cord 6ft.                     |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1uF ±10%, 50V X7R ceramic capacitor (0402) |
+| C2 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0402), not populated |
+| C3 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0402) |
+| C4 | 1 | 0.47uF ±10%, 25V X5R ceramic capacitor (0402) |
+| R1 | 1 | 10Ω ±1%, resistor (0402) |
+| R2 | 1 | 51.1KΩ ±1%, resistor (0402) |
+| R4, R5 | 2 | 1KΩ ±1%, resistor (0402) |
+| R6-R10 | 5 | 150Ω ±1%, resistor (0402) |
+| R11, R12 | 2 | 10kΩ ±1%, resistor (0402) |
+| R13 | 1 | 0Ω resistor (0402) |
+| R14 | 1 | 0Ω resistor (0402), not populated |
+| R15 | 1 | 0.010Ω ±1%, resistor (0805) |
+| R16 | 1 | 0Ω resistor (0805), not populated |
+| RT1, RT2 | 2 | Thermistor 10K NTC (0402) Murata NCP15XH103F03 |
+| D2-D4 | 2 | 5.6V Zener Diode (SOD323) |
+| J1-J2, J4-J8, J10-J14 | 12 | Plated through hole solder pad (16g wire) |
+| J9 | 1 | RJ-11,R/A,6-POSITION/6-CONTACTS |
+| J15 | 1 | Exposed copper trace jumper |
+| U1 | 1 | MAX17201X/MAX17211X Li+ fuel gauge WLP 15 pin |
+|  | 1 | PCB: MAX17201XEVKIT/MAX17211XEVKIT |
+|  | 1 | USB-to-RJ11 board DS91230+ |
+|  | 1 | RJ11 6pos-6pos reverse modular cord 6ft. |
 
 │
 
@@ -651,10 +651,10 @@ Top Layout
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                           | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------|-----------------|
-|                 0 | 3/16            | Initial release                       | -               |
-|                 1 | 4/16            | Removed MAX17205/MAX17215 from EV kit | 1-24            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/16 | Initial release | - |
+| 1 | 4/16 | Removed MAX17205/MAX17215 from EV kit | 1-24 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

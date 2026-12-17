@@ -9,14 +9,14 @@ The switch-mode power-supply (SMPS) regulator, which operates at 300kHz switchin
 
 The EV kit requires an input voltage source of 7V to 20V (IN) and a low-power 5V (VDD) biasing supply.
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                                                                                                                                        |
-|---------------------|-------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| C1, C2              |     2 | 10µF ±20%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106M TDK C3216X5R1E106M                                                                                              |
-| C3                  |     0 | Not installed, ceramic capacitor (1206)                                                                                                                                            |
-| C4, C5              |     2 | 330µF ±20%, 2.5V, 12m Ω polymer capacitors SANYO 2R5TPE330MCC2 (1.8mm, 12m Ω , C2 case) NEC/TOKIN PSLV0E337M (1.8mm, 12m Ω , D case) Panasonic EEFCX0E331R (1.9mm, 15m Ω , D case) |
-| C6                  |     1 | 0.33µF ±10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A334K TDK C1608X5R1A334K                                                                                             |
-| C7, C8, C9, C13-C17 |     8 | 10µF ±20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M TDK C1608X5R0J106M                                                                                             |
-| C10, C18            |     2 | 1µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J105K TDK C1608X5R0J105K                                                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 10µF ±20%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106M TDK C3216X5R1E106M |
+| C3 | 0 | Not installed, ceramic capacitor (1206) |
+| C4, C5 | 2 | 330µF ±20%, 2.5V, 12m Ω polymer capacitors SANYO 2R5TPE330MCC2 (1.8mm, 12m Ω , C2 case) NEC/TOKIN PSLV0E337M (1.8mm, 12m Ω , D case) Panasonic EEFCX0E331R (1.9mm, 15m Ω , D case) |
+| C6 | 1 | 0.33µF ±10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A334K TDK C1608X5R1A334K |
+| C7, C8, C9, C13-C17 | 8 | 10µF ±20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M TDK C1608X5R0J106M |
+| C10, C18 | 2 | 1µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J105K TDK C1608X5R0J105K |
 
 ## Features
 
@@ -31,22 +31,22 @@ The EV kit requires an input voltage source of 7V to 20V (IN) and a low-power 5V
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17000EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                                                                                            |
-|-------------------------|-------|----------------------------------------------------------------------------------------------------------------------------------------|
-| C11                     |     1 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K TDK C1608X7R1E104K                                                 |
-| C12, C19, C20, C21, C23 |     0 | Not installed, ceramic capacitors (0603)                                                                                               |
-| C22                     |     1 | 1000pF ±10%, 50V X7R ceramic (0603) Murata GRM188R71H102K TDK C1608X7R1H102K                                                           |
-| D1                      |     0 | Not installed, Schottky diode (SMA) 3A, 30V Schottky diode Nihon EC31QS03L Central CMSH3-40M LEAD FREE                                 |
-| D2, D3                  |     2 | Green surface-mount LEDs (0603) Lite-On LTST-C190GKT                                                                                   |
-| JU1, JU3-JU6            |     5 | 2-pin headers                                                                                                                          |
-| JU2                     |     1 | 3-pin header                                                                                                                           |
-| L1                      |     1 | 1.4µH ±30%, 12A, 3.4m Ω (typ) power inductor Sumida CDEP105(L)NP-1R4 or 1.5µH ± 30%, 14A, 5.1m Ω (typ) power inductor Würth 7443552150 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C11 | 1 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K TDK C1608X7R1E104K |
+| C12, C19, C20, C21, C23 | 0 | Not installed, ceramic capacitors (0603) |
+| C22 | 1 | 1000pF ±10%, 50V X7R ceramic (0603) Murata GRM188R71H102K TDK C1608X7R1H102K |
+| D1 | 0 | Not installed, Schottky diode (SMA) 3A, 30V Schottky diode Nihon EC31QS03L Central CMSH3-40M LEAD FREE |
+| D2, D3 | 2 | Green surface-mount LEDs (0603) Lite-On LTST-C190GKT |
+| JU1, JU3-JU6 | 5 | 2-pin headers |
+| JU2 | 1 | 3-pin header |
+| L1 | 1 | 1.4µH ±30%, 12A, 3.4m Ω (typ) power inductor Sumida CDEP105(L)NP-1R4 or 1.5µH ± 30%, 14A, 5.1m Ω (typ) power inductor Würth 7443552150 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 
@@ -58,22 +58,22 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component List (continued)
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                      |
-|-----------------|-------|----------------------------------------------------------------------------------|
-| N1              |     1 | 30V, 20A n-channel MOSFET (PowerPAK 8 SO) Fairchild FDMS8690                     |
-| N2              |     1 | 30V, 40A n-channel MOSFET (PowerPAK 8 SO) Fairchild FDMS8660S                    |
-| N3              |     0 | Not installed, dual MOSFET (8 SO) Fairchild FDS6982S                             |
-| PGOOD1, PGOOD2  |     0 | Not installed, test points                                                       |
-| R1              |     1 | 0.002 Ω ±1%, 1/2 Wcurrent-sense resistor (2010) Vishay WSL20102L000FEA           |
-| R2, R3          |     2 | 1k Ω ±5% resistors (0603)                                                        |
-| R4-R7           |     4 | 100k Ω ±5% resistors (0603)                                                      |
-| R8              |     1 | 200k Ω ±1% resistor (0603)                                                       |
-| R9-R12, R14-R20 |     0 | Not installed, resistors (0603) R9-R12 are shorted by PC trace; R14-R20 are open |
-| R13             |     1 | 10 Ω ±5% resistor (0603)                                                         |
-| TP1, TP2        |     2 | Test points                                                                      |
-| U1              |     1 | DDR memory power solution (24 TQFN) Maxim MAX17000ETG+                           |
-| -               |     6 | Shunts, 0.1in centers                                                            |
-| -               |     1 | PCB: MAX17000 Evaluation Kit+                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| N1 | 1 | 30V, 20A n-channel MOSFET (PowerPAK 8 SO) Fairchild FDMS8690 |
+| N2 | 1 | 30V, 40A n-channel MOSFET (PowerPAK 8 SO) Fairchild FDMS8660S |
+| N3 | 0 | Not installed, dual MOSFET (8 SO) Fairchild FDS6982S |
+| PGOOD1, PGOOD2 | 0 | Not installed, test points |
+| R1 | 1 | 0.002 Ω ±1%, 1/2 Wcurrent-sense resistor (2010) Vishay WSL20102L000FEA |
+| R2, R3 | 2 | 1k Ω ±5% resistors (0603) |
+| R4-R7 | 4 | 100k Ω ±5% resistors (0603) |
+| R8 | 1 | 200k Ω ±1% resistor (0603) |
+| R9-R12, R14-R20 | 0 | Not installed, resistors (0603) R9-R12 are shorted by PC trace; R14-R20 are open |
+| R13 | 1 | 10 Ω ±5% resistor (0603) |
+| TP1, TP2 | 2 | Test points |
+| U1 | 1 | DDR memory power solution (24 TQFN) Maxim MAX17000ETG+ |
+| - | 6 | Shunts, 0.1in centers |
+| - | 1 | PCB: MAX17000 Evaluation Kit+ |
 
 ## Quick Start
 
@@ -101,17 +101,17 @@ The MAX17000 EV kit is fully assembled and tested. Follow the steps below to ver
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| NEC TOKIN Corp.                        | 408-324-1790 | www.nec-tokinamerica.com    |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| SANYO Electric Co., Ltd.               | 619-661-6835 | www.sanyodevice.com         |
-| Sumida Corp.                           | 847-545-6700 | www.sumida.com              |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
-| Würth Electronik GmbH & Co. KG         | 201-785-8800 | www.we-online.com           |
+| NEC TOKIN Corp. | 408-324-1790 | www.nec-tokinamerica.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| SANYO Electric Co., Ltd. | 619-661-6835 | www.sanyodevice.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
+| Würth Electronik GmbH & Co. KG | 201-785-8800 | www.we-online.com |
 
 Note: Indicate that you are using the MAX17000 when contacting these component suppliers.
 
@@ -121,14 +121,14 @@ Note: Indicate that you are using the MAX17000 when contacting these component s
 
 Table 1. Default Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | FUNCTION                      |
-|----------|------------------|-------------------------------|
-| JU1      | Not installed    | OVP enabled                   |
-| JU2      | 1-2              | OUT fixed 1.8V                |
-| JU3      | Not installed    | Normal operation              |
-| JU4      | Not installed    | Forced-PWM operation          |
-| JU5      | Not installed    | Normal operation              |
-| JU6      | Installed        | V VTT , V VTTR track V CSL /2 |
+| JUMPER | SHUNT POSITION | FUNCTION |
+| - | - | - |
+| JU1 | Not installed | OVP enabled |
+| JU2 | 1-2 | OUT fixed 1.8V |
+| JU3 | Not installed | Normal operation |
+| JU4 | Not installed | Forced-PWM operation |
+| JU5 | Not installed | Normal operation |
+| JU6 | Installed | V VTT , V VTTR track V CSL /2 |
 
 ## Detailed Description of Hardware
 
@@ -142,10 +142,10 @@ The MAX17000 EV kit features a 2-pin jumper (JU1) to enable or disable the SMPS 
 
 Table 2. Jumper JU1 Functions (OVP)
 
-| SHUNT POSITION   | OVP PIN           | OVERVOLTAGE PROTECTION   |
-|------------------|-------------------|--------------------------|
-| Installed        | Connected to AGND | Disables OVP             |
-| Not installed*   | Connected to VDD  | Enables OVP              |
+| SHUNT POSITION | OVP PIN | OVERVOLTAGE PROTECTION |
+| - | - | - |
+| Installed | Connected to AGND | Disables OVP |
+| Not installed* | Connected to VDD | Enables OVP |
 
 <!-- image -->
 
@@ -159,11 +159,11 @@ where VFB = 1V. Use 10k Ω for R15, and calculate R14 for  the  desired  output
 
 Table 3. Jumper JU2 Functions (FB)
 
-| SHUNT POSITION   | FB PIN            | V DDQ (OUT)                  |
-|------------------|-------------------|------------------------------|
-| 1-2*             | Connected to VDD  | V OUT = 1.8V                 |
-| 2-3              | Connected to AGND | V OUT = 1.5V                 |
-| Not installed    | Regulates to 1V   | V OUT = V FB (1 + (R14/R15)) |
+| SHUNT POSITION | FB PIN | V DDQ (OUT) |
+| - | - | - |
+| 1-2* | Connected to VDD | V OUT = 1.8V |
+| 2-3 | Connected to AGND | V OUT = 1.5V |
+| Not installed | Regulates to 1V | V OUT = V FB (1 + (R14/R15)) |
 
 *Default position.
 
@@ -173,12 +173,12 @@ The EV kit features independent standby and shutdown controls by implementing ju
 
 ## Table 4. Jumper JU3 ( STDBY ) and JU5 ( SHDN ) Functions
 
-| SHUNT POSITION   | SHUNT POSITION   | V DDQ OUTPUT (OUT)   |          |          |
-|------------------|------------------|----------------------|----------|----------|
-| JU3 ( STDBY )    | JU5 ( SHDN )     |                      | VTT      | VTTR     |
-| X                | Installed        | Disabled             | Disabled | Disabled |
-| Not installed*   | Not installed*   | Enabled              | Enabled  | Enabled  |
-| Installed        | Not installed    | Enabled              | Disabled | Enabled  |
+| SHUNT POSITION | SHUNT POSITION | V DDQ OUTPUT (OUT) |  |  |
+| - | - | - | - | - |
+| JU3 ( STDBY ) | JU5 ( SHDN ) |  | VTT | VTTR |
+| X | Installed | Disabled | Disabled | Disabled |
+| Not installed* | Not installed* | Enabled | Enabled | Enabled |
+| Installed | Not installed | Enabled | Disabled | Enabled |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -190,10 +190,10 @@ The EV kit features a 2-pin jumper (JU4) for pulseskipping control input. This i
 
 ## Table 5. Jumper JU4 Functions ( SKIP )
 
-| SHUNT POSITION   | SKIP PIN          | OPERATIONAL MODE                                            |
-|------------------|-------------------|-------------------------------------------------------------|
-| Installed        | Connected to AGND | Pulse-skipping mode (without forced-PWM during transitions) |
-| Not installed*   | Connected to VDD  | Forced-PWM operation                                        |
+| SHUNT POSITION | SKIP PIN | OPERATIONAL MODE |
+| - | - | - |
+| Installed | Connected to AGND | Pulse-skipping mode (without forced-PWM during transitions) |
+| Not installed* | Connected to VDD | Forced-PWM operation |
 
 *Default position.
 
@@ -211,11 +211,11 @@ Table 6 summarizes the JU6 functions.
 
 ## Table 6. Jumper JU6 Functions (Reference Input)
 
-| SHUNT POSITION   | REFIN                                                      | V VTT AND V VTTR VOLTAGE                        |
-|------------------|------------------------------------------------------------|-------------------------------------------------|
-| Installed*       | Connected to VDD                                           | V CSL /2                                        |
-| Not installed    | Connected to REFIN pad (must be driven by external source) | V REFIN (0.5V to 1.5V applied to the REFIN pad) |
-| Not installed    | V REFIN connected to resistive dividers R19 and R20        | V OUT (R20/(R19 + R20))                         |
+| SHUNT POSITION | REFIN | V VTT AND V VTTR VOLTAGE |
+| - | - | - |
+| Installed* | Connected to VDD | V CSL /2 |
+| Not installed | Connected to REFIN pad (must be driven by external source) | V REFIN (0.5V to 1.5V applied to the REFIN pad) |
+| Not installed | V REFIN connected to resistive dividers R19 and R20 | V OUT (R20/(R19 + R20)) |
 
 ## Dual-MOSFET Operation
 

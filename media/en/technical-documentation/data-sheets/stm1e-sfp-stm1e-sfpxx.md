@@ -106,28 +106,28 @@ Bottom of Board (as viewed thru top of board)
 
 ## Host Interface Pinout
 
-|   Pin | Name        | Description                                                                                                                                                                                                                             | Notes   |
-|-------|-------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
-|     1 | VeeT        | Transmitter ground.                                                                                                                                                                                                                     | Note 1  |
-|     2 | Tx Fault    | Not supported in STM1E-SFPxx. Grounded internally.                                                                                                                                                                                      |         |
-|     3 | Tx Disable  | Transmit Disable. When pin is high or open, the transmitter is powered down and tri-stated.                                                                                                                                             |         |
-|     4 | MOD-DEF2    | Module Definition 2. Bi-directional data pin of two wire serial ID interface. This pin is open-drain and may be wired-ORed with other open-drain or open-collector devices.                                                             |         |
-|     5 | MOD-DEF1    | Module Definition 1. Clock pin of two wire serial ID interface. Data is clocked into EEPROM device on the positive edge and clocked out on the negative edge.                                                                           |         |
-|     6 | MOD-DEF0    | Module Definition 0. Grounded internally. Used to notify host system that an SFP is present.                                                                                                                                            |         |
-|     7 | Rate Select | Not supported in STM1E-SFPxx. Floating internally.                                                                                                                                                                                      |         |
-|     8 | RLOS        | Receive Loss of Signal. Asserted when the received signal is less than approximately 19dB below nominal for 110 UI. The RLOS condition is cleared when the received signal is greater than approximately 18dB below nominal for 110 UI. | Note 2  |
-|     9 | VeeR        | Receiver ground.                                                                                                                                                                                                                        | Note 1  |
-|    10 | VeeR        | Receiver ground.                                                                                                                                                                                                                        | Note 1  |
-|    11 | VeeR        | Receiver ground.                                                                                                                                                                                                                        | Note 1  |
-|    12 | RD-         | Recovered receive NRZdata output (inverted).                                                                                                                                                                                            |         |
-|    13 | RD+         | Recovered receive NRZdata output.                                                                                                                                                                                                       |         |
-|    14 | VeeR        | Receiver ground.                                                                                                                                                                                                                        | Note 1  |
-|    15 | VccR        | Receiver power supply (+3.3V).                                                                                                                                                                                                          | Note 3  |
-|    16 | VccT        | Transmitter power supply (+3.3V).                                                                                                                                                                                                       | Note 3  |
-|    17 | VeeT        | Transmitter ground.                                                                                                                                                                                                                     | Note 1  |
-|    18 | TD+         | Transmit NRZ data input.                                                                                                                                                                                                                |         |
-|    19 | TD-         | Transmit NRZ data input (inverted).                                                                                                                                                                                                     |         |
-|    20 | VeeT        | Transmitter ground.                                                                                                                                                                                                                     | Note 1  |
+| Pin | Name | Description | Notes |
+| - | - | - | - |
+| 1 | VeeT | Transmitter ground. | Note 1 |
+| 2 | Tx Fault | Not supported in STM1E-SFPxx. Grounded internally. |  |
+| 3 | Tx Disable | Transmit Disable. When pin is high or open, the transmitter is powered down and tri-stated. |  |
+| 4 | MOD-DEF2 | Module Definition 2. Bi-directional data pin of two wire serial ID interface. This pin is open-drain and may be wired-ORed with other open-drain or open-collector devices. |  |
+| 5 | MOD-DEF1 | Module Definition 1. Clock pin of two wire serial ID interface. Data is clocked into EEPROM device on the positive edge and clocked out on the negative edge. |  |
+| 6 | MOD-DEF0 | Module Definition 0. Grounded internally. Used to notify host system that an SFP is present. |  |
+| 7 | Rate Select | Not supported in STM1E-SFPxx. Floating internally. |  |
+| 8 | RLOS | Receive Loss of Signal. Asserted when the received signal is less than approximately 19dB below nominal for 110 UI. The RLOS condition is cleared when the received signal is greater than approximately 18dB below nominal for 110 UI. | Note 2 |
+| 9 | VeeR | Receiver ground. | Note 1 |
+| 10 | VeeR | Receiver ground. | Note 1 |
+| 11 | VeeR | Receiver ground. | Note 1 |
+| 12 | RD- | Recovered receive NRZdata output (inverted). |  |
+| 13 | RD+ | Recovered receive NRZdata output. |  |
+| 14 | VeeR | Receiver ground. | Note 1 |
+| 15 | VccR | Receiver power supply (+3.3V). | Note 3 |
+| 16 | VccT | Transmitter power supply (+3.3V). | Note 3 |
+| 17 | VeeT | Transmitter ground. | Note 1 |
+| 18 | TD+ | Transmit NRZ data input. |  |
+| 19 | TD- | Transmit NRZ data input (inverted). |  |
+| 20 | VeeT | Transmitter ground. | Note 1 |
 
 ## Notes:
 
@@ -145,55 +145,55 @@ Bottom of Board (as viewed thru top of board)
 
 Operation beyond these limits may permanently damage the device.
 
-| PARAMETER                   | RATING          |
-|-----------------------------|-----------------|
+| PARAMETER | RATING |
+| - | - |
 | Supply Voltage (VccT, VccR) | -0.5 to 3.6 VDC |
-| Storage Temperature         | -65 to 150 °C   |
+| Storage Temperature | -65 to 150 °C |
 
 ## RECOMMENDED OPERATING CONDITIONS
 
 Unless otherwise noted all specifications are valid over these temperatures and supply voltage ranges.
 
-| PARAMETER                      | RATING           |
-|--------------------------------|------------------|
+| PARAMETER | RATING |
+| - | - |
 | DC Voltage Supply (VccT, VccR) | 3.15 to 3.45 VDC |
-| Ambient Operating Temperature  | -20 to 85°C      |
+| Ambient Operating Temperature | -20 to 85°C |
 
 ## DC CHARACTERISTICS:
 
-| PARAMETER                   | SYMBOL   | CONDITIONS           | MIN   |   NOM |   MAX | UNIT   |
-|-----------------------------|----------|----------------------|-------|-------|-------|--------|
-| Supply Current              | Idd      | Max cable length     |       |   170 |   190 | mA     |
-| Receive-only Supply Current | Iddr     | Transmitter disabled |       |   100 |       | mA     |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | NOM | MAX | UNIT |
+| - | - | - | - | - | - | - |
+| Supply Current | Idd | Max cable length |  | 170 | 190 | mA |
+| Receive-only Supply Current | Iddr | Transmitter disabled |  | 100 |  | mA |
 
 ## DIGITAL I/O CHARACTERISTICS:
 
 Tx Disable input:
 
-| PARAMETER          | SYMBOL   | CONDITIONS   |   MIN | NOM   |   MAX | UNIT   |
-|--------------------|----------|--------------|-------|-------|-------|--------|
-| Input Voltage Low  | Vil      |              |       |       |   0.8 | V      |
-| Input Voltage High | Vih      |              |   2.0 |       |       | V      |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | NOM | MAX | UNIT |
+| - | - | - | - | - | - | - |
+| Input Voltage Low | Vil |  |  |  | 0.8 | V |
+| Input Voltage High | Vih |  | 2.0 |  |  | V |
 
 ## TD+/- data inputs:
 
-| PARAMETER                 | SYMBOL   | CONDITIONS   |   MIN | NOM   |   MAX | UNIT   |
-|---------------------------|----------|--------------|-------|-------|-------|--------|
-| Single-ended Signal Swing | Vpki     |              |   0.3 |       |   1.2 | V      |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | NOM | MAX | UNIT |
+| - | - | - | - | - | - | - |
+| Single-ended Signal Swing | Vpki |  | 0.3 |  | 1.2 | V |
 
 ## RD+/- data outputs:
 
-| PARAMETER                 | SYMBOL   | CONDITIONS                          |   MIN |   NOM |   MAX | UNIT   |
-|---------------------------|----------|-------------------------------------|-------|-------|-------|--------|
-| Single-ended Signal Swing | Vpk      | Differentially terminated with100 Ω |   0.5 |   0.7 |   1.0 | V      |
-| Rise & Fall Time          | Tf       | 10-90%                              |       |   0.8 |   1.2 | ns     |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | NOM | MAX | UNIT |
+| - | - | - | - | - | - | - |
+| Single-ended Signal Swing | Vpk | Differentially terminated with100 Ω | 0.5 | 0.7 | 1.0 | V |
+| Rise & Fall Time | Tf | 10-90% |  | 0.8 | 1.2 | ns |
 
 ## RxLOS output:
 
-| PARAMETER          | SYMBOL   | CONDITIONS   | MIN   |   NOM |   MAX | UNIT   |
-|--------------------|----------|--------------|-------|-------|-------|--------|
-| Output Voltage Low | Vol      | Iol = 8mA    |       |       |   0.4 | V      |
-| Pull-up Resistor   | Rpu      |              |       |   4.7 |       | k Ω    |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | NOM | MAX | UNIT |
+| - | - | - | - | - | - | - |
+| Output Voltage Low | Vol | Iol = 8mA |  |  | 0.4 | V |
+| Pull-up Resistor | Rpu |  |  | 4.7 |  | k Ω |
 
 <!-- image -->
 
@@ -209,14 +209,14 @@ Relevant Specification: ITU-T G.703, ANSI T1.102, Telcordia GR-253-CORE
 
 With the coaxial output port driving a 75 Ω load, the output pulses conform to the templates in ITU-T G.703 and G.783. These specifications are tested during production test.
 
-| PARAMETER                   | CONDITION                                   |   MIN | NOM   |   MAX | UNIT   |
-|-----------------------------|---------------------------------------------|-------|-------|-------|--------|
-| Peak-to-peak Output Voltage | Template, steady state                      |   0.9 |       |   1.1 | V      |
-| Rise/ Fall Time             | 10-90%                                      |       |       |     2 | ns     |
-| Transition Timing Tolerance | Negative Transitions                        |  -0.1 |       |   0.1 | Ns     |
-| Transition Timing Tolerance | Positive Transitions at Interval Boundaries |  -0.5 |       |   0.5 | Ns     |
-| Transition Timing Tolerance | Positive Transitions at mid- interval       | -0.35 |       |  0.35 | Ns     |
-| Return Loss                 | 7MHz to 240MHz                              |    15 |       |       | dB     |
+| PARAMETER | CONDITION | MIN | NOM | MAX | UNIT |
+| - | - | - | - | - | - |
+| Peak-to-peak Output Voltage | Template, steady state | 0.9 |  | 1.1 | V |
+| Rise/ Fall Time | 10-90% |  |  | 2 | ns |
+| Transition Timing Tolerance | Negative Transitions | -0.1 |  | 0.1 | Ns |
+| Transition Timing Tolerance | Positive Transitions at Interval Boundaries | -0.5 |  | 0.5 | Ns |
+| Transition Timing Tolerance | Positive Transitions at mid- interval | -0.35 |  | 0.35 | Ns |
+| Return Loss | 7MHz to 240MHz | 15 |  |  | dB |
 
 ## TRANSMITTER OUTPUT JITTER
 
@@ -224,9 +224,9 @@ The  transmit  jitter  specification  ensures  compliance  with  ITU-T  G.813,  
 
 <!-- image -->
 
-| PARAMETER                 | CONDITION                                                 | MIN   |   NOM |   MAX | UNIT   |
-|---------------------------|-----------------------------------------------------------|-------|-------|-------|--------|
-| Transmitter Output Jitter | 200 Hz to 3.5 MHz, measured with respect to CKREF for 60s |       | 0.055 | 0.075 | UIpp   |
+| PARAMETER | CONDITION | MIN | NOM | MAX | UNIT |
+| - | - | - | - | - | - |
+| Transmitter Output Jitter | 200 Hz to 3.5 MHz, measured with respect to CKREF for 60s |  | 0.055 | 0.075 | UIpp |
 
 <!-- image -->
 
@@ -236,12 +236,12 @@ The  transmit  jitter  specification  ensures  compliance  with  ITU-T  G.813,  
 
 The input signal is assumed compliant with ITU-T G.703 and can be attenuated by the dispersive loss of a cable. The minimum cable loss is 0dB and the maximum is -12.7dB at 78MHz.
 
-| PARAMETER           | CONDITION                            |   MIN |   TYP |   MAX | UNIT   |
-|---------------------|--------------------------------------|-------|-------|-------|--------|
-| Flat-loss Tolerance | 0 to 12.7dB cable (loss) attenuation |    -2 |       |     4 | dB     |
-| Latency             |                                      |       |     5 |    10 | UI     |
-| DLL Lock Time       |                                      |       |     1 |    10 | µ s    |
-| Return Loss         | 7MHz to 240MHz                       |    15 |       |       | dB     |
+| PARAMETER | CONDITION | MIN | TYP | MAX | UNIT |
+| - | - | - | - | - | - |
+| Flat-loss Tolerance | 0 to 12.7dB cable (loss) attenuation | -2 |  | 4 | dB |
+| Latency |  |  | 5 | 10 | UI |
+| DLL Lock Time |  |  | 1 | 10 | µ s |
+| Return Loss | 7MHz to 240MHz | 15 |  |  | dB |
 
 ## RECEIVER JITTER TOLERANCE
 
@@ -253,13 +253,13 @@ Jitter Frequency
 
 Figure 10: Jitter Tolerance - electrical (CMI) interfaces
 
-| PARAMETER               | CONDITION       |   MIN | NOM      | MAX   | UNIT   |
-|-------------------------|-----------------|-------|----------|-------|--------|
-| STM-1e Jitter Tolerance | 10Hz to 19.3Hz  |  38.9 |          |       | UIpp   |
-| STM-1e Jitter Tolerance | 19.3Hz to 500Hz |       | 750 f-1  |       | µ s    |
-| STM-1e Jitter Tolerance | 500Hz to 6.5kHz |   1.5 |          |       | UIpp   |
-| STM-1e Jitter Tolerance | 6.5kHz to 65kHz |       | 9800 f-1 |       | µ s    |
-| STM-1e Jitter Tolerance | 65kHz to 1.3MHz |  0.15 | 0.30     |       | UIpp   |
+| PARAMETER | CONDITION | MIN | NOM | MAX | UNIT |
+| - | - | - | - | - | - |
+| STM-1e Jitter Tolerance | 10Hz to 19.3Hz | 38.9 |  |  | UIpp |
+| STM-1e Jitter Tolerance | 19.3Hz to 500Hz |  | 750 f-1 |  | µ s |
+| STM-1e Jitter Tolerance | 500Hz to 6.5kHz | 1.5 |  |  | UIpp |
+| STM-1e Jitter Tolerance | 6.5kHz to 65kHz |  | 9800 f-1 |  | µ s |
+| STM-1e Jitter Tolerance | 65kHz to 1.3MHz | 0.15 | 0.30 |  | UIpp |
 
 <!-- image -->
 
@@ -273,10 +273,10 @@ The receiver clock recovery loop filter characteristics such that the receiver h
 
 Figure 11: Jitter Transfer
 
-| PARAMETER                         | CONDITION     | MIN   |   NOM |   MAX | UNIT          |
-|-----------------------------------|---------------|-------|-------|-------|---------------|
-| Receiver Jitter transfer function | below 120 kHz |       |       |   0.1 | dB            |
-| Jitter transfer function roll-off |               |       |    20 |       | dB per decade |
+| PARAMETER | CONDITION | MIN | NOM | MAX | UNIT |
+| - | - | - | - | - | - |
+| Receiver Jitter transfer function | below 120 kHz |  |  | 0.1 | dB |
+| Jitter transfer function roll-off |  |  | 20 |  | dB per decade |
 
 <!-- image -->
 
@@ -284,10 +284,10 @@ Figure 11: Jitter Transfer
 
 ## Receiver Loss of Signal Condition
 
-| PARAMETER     | CONDITION   |   MIN |   TYP |   MAX | UNIT   |
-|---------------|-------------|-------|-------|-------|--------|
-| LOS threshold |             |   -35 |   -19 |   -15 | dB     |
-| LOS timing    |             |    10 |   110 |   255 | UI     |
+| PARAMETER | CONDITION | MIN | TYP | MAX | UNIT |
+| - | - | - | - | - | - |
+| LOS threshold |  | -35 | -19 | -15 | dB |
+| LOS timing |  | 10 | 110 | 255 | UI |
 
 <!-- image -->
 
@@ -297,15 +297,15 @@ Figure 11: Jitter Transfer
 
 ## ENVIRONMENTAL &amp; REGULATORY COMPLIANCE
 
-| Description                        | Test Method                               | STM1E-SFPxx Result      |
-|------------------------------------|-------------------------------------------|-------------------------|
-| ESD threshold (at electrical pins) | Human Body Model MIL-STD-883              | Class 2 ( ≥ 2000 Volts) |
-| *ESD Immunity at faceplate         | IEC-61000-4-2 Contact Discharge           | A/B                     |
-| *ESD Immunity at faceplate         | IEC-61000-4-2 Air Discharge               | A                       |
-| Surge Immunity, 1.0kV              | ITU-T K.41 IEC-61000-4-5                  | B                       |
-| Radiated Emission                  | FCC Part 15 Class B EN55022 CISPR 22      | Pass > 6dB Margin       |
-| Radiated Immunity                  | IEC-801-3 EN55082-1 IEC-61000-4-3 GR-1089 | A                       |
-| Component Recognition              | CSA C22.2 UL 60950-1                      | Pass / UL File# E143101 |
+| Description | Test Method | STM1E-SFPxx Result |
+| - | - | - |
+| ESD threshold (at electrical pins) | Human Body Model MIL-STD-883 | Class 2 ( ≥ 2000 Volts) |
+| *ESD Immunity at faceplate | IEC-61000-4-2 Contact Discharge | A/B |
+| *ESD Immunity at faceplate | IEC-61000-4-2 Air Discharge | A |
+| Surge Immunity, 1.0kV | ITU-T K.41 IEC-61000-4-5 | B |
+| Radiated Emission | FCC Part 15 Class B EN55022 CISPR 22 | Pass > 6dB Margin |
+| Radiated Immunity | IEC-801-3 EN55082-1 IEC-61000-4-3 GR-1089 | A |
+| Component Recognition | CSA C22.2 UL 60950-1 | Pass / UL File# E143101 |
 
 <!-- image -->
 
@@ -355,47 +355,47 @@ The STM1E-SFPxx complies with RoHS directive 2002/95/EC (RoHS-6) and is UL94-V0 
 
 The MOD-DEF interface of the STM1E-SFPxx provides access to serial ID information per MSA guidelines.  The data is stored in a write-protected EEPROM at device address A0h.  Contact Teridian for availability of custom EEPROM maps.
 
-|   Address | Hex   | ASCII   |   Address | Hex    | ASCII   |   Address | Hex    | ASCII   |   Address |   Hex | ASCII   |
-|-----------|-------|---------|-----------|--------|---------|-----------|--------|---------|-----------|-------|---------|
-|         0 | 03    |         |        39 | 39     |         |        78 |        |         |       117 |    00 |         |
-|         1 | 04    |         |        40 | 53     | S       |        79 |        |         |       118 |    00 |         |
-|         2 | FE    |         |        41 | 54     | T       |        80 |        |         |       119 |    00 |         |
-|         3 | 00    |         |        42 | 4D     | M       |        81 | Note 3 |         |       120 |    00 |         |
-|         4 | 00    |         |        43 | 31     | 1       |        82 |        |         |       121 |    00 |         |
-|         5 | 00    |         |        44 | 45     | E       |        83 |        |         |       122 |    00 |         |
-|         6 | 00    |         |        45 | 2D     | -       |        84 |        |         |       123 |    00 |         |
-|         7 | 00    |         |        46 | 53     | S       |        85 | Note 4 |         |       124 |    00 |         |
-|         8 | 00    |         |        47 | 46     | F       |        86 |        |         |       125 |    00 |         |
-|         9 | 00    |         |        48 | 50     | P       |        87 |        |         |       126 |    00 |         |
-|        10 | 00    |         |        49 | 30     | 0       |        88 | 20     |         |       127 |    00 |         |
-|        11 | 05    |         |        50 | Note 1 |         |        89 | 20     |         |           |       |         |
-|        12 | 02    |         |        51 | 20     |         |        90 | 20     |         |           |       |         |
-|        13 | 00    |         |        52 | 20     |         |        91 | 20     |         |           |       |         |
-|        14 | 00    |         |        53 | 20     |         |        92 | 00     |         |           |       |         |
-|        15 | 00    |         |        54 | 20     |         |        93 | 00     |         |           |       |         |
-|        16 | 00    |         |        55 | 20     |         |        94 | 00     |         |           |       |         |
-|        17 | 00    |         |        56 |        |         |        95 | Note 5 |         |           |       |         |
-|        18 | 78    |         |        57 | Note 2 |         |        96 | 00     |         |           |       |         |
-|        19 | 00    |         |        58 | 20     |         |        97 | 00     |         |           |       |         |
-|        20 | 54    | T       |        59 | 20     |         |        98 | 00     |         |           |       |         |
-|        21 | 45    | E       |        60 | 00     |         |        99 | 00     |         |           |       |         |
-|        22 | 52    | R       |        61 | 00     |         |       100 | 00     |         |           |       |         |
-|        23 | 49    | I       |        62 | 00     |         |       101 | 00     |         |           |       |         |
-|        24 | 44    | D       |        63 | Note 5 |         |       102 | 00     |         |           |       |         |
-|        25 | 49    | I       |        64 | 00     |         |       103 | 00     |         |           |       |         |
-|        26 | 41    | A       |        65 | 12     |         |       104 | 00     |         |           |       |         |
-|        27 | 4E    | N       |        66 | 00     |         |       105 | 00     |         |           |       |         |
-|        28 | 20    |         |        67 | 00     |         |       106 | 00     |         |           |       |         |
-|        29 | 20    |         |        68 |        |         |       107 | 00     |         |           |       |         |
-|        30 | 20    |         |        69 |        |         |       108 | 00     |         |           |       |         |
-|        31 | 20    |         |        70 |        |         |       109 | 00     |         |           |       |         |
-|        32 | 20    |         |        71 |        |         |       110 | 00     |         |           |       |         |
-|        33 | 20    |         |        72 |        |         |       111 | 00     |         |           |       |         |
-|        34 | 20    |         |        73 | Note 3 |         |       112 | 00     |         |           |       |         |
-|        35 | 20    |         |        74 |        |         |       113 | 00     |         |           |       |         |
-|        36 | 00    |         |        75 |        |         |       114 | 00     |         |           |       |         |
-|        37 | 00    |         |        76 |        |         |       115 | 00     |         |           |       |         |
-|        38 | C0    |         |        77 |        |         |       116 | 00     |         |           |       |         |
+| Address | Hex | ASCII | Address | Hex | ASCII | Address | Hex | ASCII | Address | Hex | ASCII |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| 0 | 03 |  | 39 | 39 |  | 78 |  |  | 117 | 00 |  |
+| 1 | 04 |  | 40 | 53 | S | 79 |  |  | 118 | 00 |  |
+| 2 | FE |  | 41 | 54 | T | 80 |  |  | 119 | 00 |  |
+| 3 | 00 |  | 42 | 4D | M | 81 | Note 3 |  | 120 | 00 |  |
+| 4 | 00 |  | 43 | 31 | 1 | 82 |  |  | 121 | 00 |  |
+| 5 | 00 |  | 44 | 45 | E | 83 |  |  | 122 | 00 |  |
+| 6 | 00 |  | 45 | 2D | - | 84 |  |  | 123 | 00 |  |
+| 7 | 00 |  | 46 | 53 | S | 85 | Note 4 |  | 124 | 00 |  |
+| 8 | 00 |  | 47 | 46 | F | 86 |  |  | 125 | 00 |  |
+| 9 | 00 |  | 48 | 50 | P | 87 |  |  | 126 | 00 |  |
+| 10 | 00 |  | 49 | 30 | 0 | 88 | 20 |  | 127 | 00 |  |
+| 11 | 05 |  | 50 | Note 1 |  | 89 | 20 |  |  |  |  |
+| 12 | 02 |  | 51 | 20 |  | 90 | 20 |  |  |  |  |
+| 13 | 00 |  | 52 | 20 |  | 91 | 20 |  |  |  |  |
+| 14 | 00 |  | 53 | 20 |  | 92 | 00 |  |  |  |  |
+| 15 | 00 |  | 54 | 20 |  | 93 | 00 |  |  |  |  |
+| 16 | 00 |  | 55 | 20 |  | 94 | 00 |  |  |  |  |
+| 17 | 00 |  | 56 |  |  | 95 | Note 5 |  |  |  |  |
+| 18 | 78 |  | 57 | Note 2 |  | 96 | 00 |  |  |  |  |
+| 19 | 00 |  | 58 | 20 |  | 97 | 00 |  |  |  |  |
+| 20 | 54 | T | 59 | 20 |  | 98 | 00 |  |  |  |  |
+| 21 | 45 | E | 60 | 00 |  | 99 | 00 |  |  |  |  |
+| 22 | 52 | R | 61 | 00 |  | 100 | 00 |  |  |  |  |
+| 23 | 49 | I | 62 | 00 |  | 101 | 00 |  |  |  |  |
+| 24 | 44 | D | 63 | Note 5 |  | 102 | 00 |  |  |  |  |
+| 25 | 49 | I | 64 | 00 |  | 103 | 00 |  |  |  |  |
+| 26 | 41 | A | 65 | 12 |  | 104 | 00 |  |  |  |  |
+| 27 | 4E | N | 66 | 00 |  | 105 | 00 |  |  |  |  |
+| 28 | 20 |  | 67 | 00 |  | 106 | 00 |  |  |  |  |
+| 29 | 20 |  | 68 |  |  | 107 | 00 |  |  |  |  |
+| 30 | 20 |  | 69 |  |  | 108 | 00 |  |  |  |  |
+| 31 | 20 |  | 70 |  |  | 109 | 00 |  |  |  |  |
+| 32 | 20 |  | 71 |  |  | 110 | 00 |  |  |  |  |
+| 33 | 20 |  | 72 |  |  | 111 | 00 |  |  |  |  |
+| 34 | 20 |  | 73 | Note 3 |  | 112 | 00 |  |  |  |  |
+| 35 | 20 |  | 74 |  |  | 113 | 00 |  |  |  |  |
+| 36 | 00 |  | 75 |  |  | 114 | 00 |  |  |  |  |
+| 37 | 00 |  | 76 |  |  | 115 | 00 |  |  |  |  |
+| 38 | C0 |  | 77 |  |  | 116 | 00 |  |  |  |  |
 
 ## Notes:
 
@@ -424,17 +424,17 @@ STM1E-SFP02 :  Frame (left) and supply (right) grounds isolated at transformer.
 
 ## ORDERING INFORMATION
 
-| PART DESCRIPTION                                           | ORDER NUMBER   | LABEL MARKING   |
-|------------------------------------------------------------|----------------|-----------------|
-| STM-1e (ES1) SFP Transceiver; Grounds Isolated; Lead-free  | STM1E-SFP02    |                 |
-| STM-1e (ES1) SFP Transceiver; Grounds Connected; Lead-free | STM1E-SFP08    |                 |
+| PART DESCRIPTION | ORDER NUMBER | LABEL MARKING |
+| - | - | - |
+| STM-1e (ES1) SFP Transceiver; Grounds Isolated; Lead-free | STM1E-SFP02 |  |
+| STM-1e (ES1) SFP Transceiver; Grounds Connected; Lead-free | STM1E-SFP08 |  |
 
 ## REVISION HISTORY
 
-| v2-0   | February 22, 2006: Final Datasheet Initial Release              |
-|--------|-----------------------------------------------------------------|
-| v2-1   | February 7, 2007  Added 6/6 RoHS compliant feature (lead-free) |
-| v2-2   | August 2008  Updated the product label with UL logo            |
+| v2-0 | February 22, 2006: Final Datasheet Initial Release |
+| - | - |
+| v2-1 | February 7, 2007  Added 6/6 RoHS compliant feature (lead-free) |
+| v2-2 | August 2008  Updated the product label with UL logo |
 
 This product is sold subject to the terms and conditions of sale supplied at the time of order acknowledgment, including those pertaining to warranty, patent infringement and limitation of liability.   Teridian Semiconductor Corporation (TSC) reserves the right to make changes in specifications at any time without notice. Accordingly, the reader is cautioned to verify that a data sheet is current before placing orders. TSC assumes no liability for applications assistance.
 

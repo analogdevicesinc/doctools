@@ -5,23 +5,23 @@ The MAX5312 evaluation kit (EV kit) provides a proven design to evaluate the MAX
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5312EVKIT+ | EV Kit |
 
 +Denotes lead-free and RoHS-compliant.
 
-| DESIGNATION                                         |   QTY | DESCRIPTION                                                              |
-|-----------------------------------------------------|-------|--------------------------------------------------------------------------|
-| C1, C12, C14, C25                                   |     4 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M       |
-| C2, C3                                              |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J        |
-| C4                                                  |     1 | 0.033µF ±10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
-| C5-C10, C17, C18, C19, C21, C24, C26, C28, C29, C31 |    15 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K         |
-| C11, C13, C22, C23, C27, C30                        |     6 | 1µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K           |
-| C15, C16                                            |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J        |
-| C20                                                 |     0 | Not installed, capacitor (0603)                                          |
-| J1                                                  |     1 | USB series-B right-angle PC-mount receptacle                             |
-| JU1-JU8, JU10                                       |     9 | 3-pin headers                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C12, C14, C25 | 4 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M |
+| C2, C3 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C4 | 1 | 0.033µF ±10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
+| C5-C10, C17, C18, C19, C21, C24, C26, C28, C29, C31 | 15 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C11, C13, C22, C23, C27, C30 | 6 | 1µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K |
+| C15, C16 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| C20 | 0 | Not installed, capacitor (0603) |
+| J1 | 1 | USB series-B right-angle PC-mount receptacle |
+| JU1-JU8, JU10 | 9 | 3-pin headers |
 
 Windows Vista is registered trademark of Microsoft Corp.
 
@@ -43,21 +43,21 @@ Windows Vista is registered trademark of Microsoft Corp.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| L1            |     1 | Ferrite bead                                                           |
-| R1, R2        |     2 | 27 Ω ±5% resistors (0603)                                              |
-| R3            |     1 | 1.5k Ω ±5% resistor (0603)                                             |
-| R4            |     1 | 470 Ω ±5% resistor (0603)                                              |
-| R5            |     1 | 2.2k Ω ±5% resistor (0603)                                             |
-| R6            |     1 | 10k Ω ±5% resistor (0603)                                              |
-| R10           |     1 | 169k Ω ±1% resistor (0603)                                             |
-| R11           |     1 | 100k Ω ±1% resistor (0603)                                             |
-| R12-R16, R19  |     0 | Not installed, resistors-short (PC trace) (0603)                       |
-| U1            |     1 | ±10V, 12-bit, serial voltage-outputDAC (16-pin SSOP) Maxim MAX5312EAE+ |
-| U2            |     1 | Adjustable output LDO regulator (5-pin SC70) Maxim MAX8512EXK+T        |
-| U3            |     1 | LDO regulator (5-pin SC70) Maxim MAX8511EXK25+T                        |
-| U4            |     1 | USB UART (32-pinTQFP,7mm x7mm) FTDI FT232BL                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | Ferrite bead |
+| R1, R2 | 2 | 27 Ω ±5% resistors (0603) |
+| R3 | 1 | 1.5k Ω ±5% resistor (0603) |
+| R4 | 1 | 470 Ω ±5% resistor (0603) |
+| R5 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R6 | 1 | 10k Ω ±5% resistor (0603) |
+| R10 | 1 | 169k Ω ±1% resistor (0603) |
+| R11 | 1 | 100k Ω ±1% resistor (0603) |
+| R12-R16, R19 | 0 | Not installed, resistors-short (PC trace) (0603) |
+| U1 | 1 | ±10V, 12-bit, serial voltage-outputDAC (16-pin SSOP) Maxim MAX5312EAE+ |
+| U2 | 1 | Adjustable output LDO regulator (5-pin SC70) Maxim MAX8512EXK+T |
+| U3 | 1 | LDO regulator (5-pin SC70) Maxim MAX8511EXK25+T |
+| U4 | 1 | USB UART (32-pinTQFP,7mm x7mm) FTDI FT232BL |
 
 SPI is a trademark of Motorola, Inc.
 
@@ -67,19 +67,19 @@ SPI is a trademark of Motorola, Inc.
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| U5            |     1 | 93C46 type 3-wire EEPROM(8-pin SO) Atmel AT93C46A-10SU-2.7        |
-| U6            |     1 | Microcontroller (68-pin QFN EP*, 10mm x 10mm) Maxim MAXQ2000-RAX+ |
-| U7            |     1 | 5.0V voltage reference (8-pin SO) Maxim MAX6126BASA50+            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U5 | 1 | 93C46 type 3-wire EEPROM(8-pin SO) Atmel AT93C46A-10SU-2.7 |
+| U6 | 1 | Microcontroller (68-pin QFN EP*, 10mm x 10mm) Maxim MAXQ2000-RAX+ |
+| U7 | 1 | 5.0V voltage reference (8-pin SO) Maxim MAX6126BASA50+ |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEB SITE              |
-|-----------------------|--------------|-----------------------|
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com        |
-| Taiyo Yuden           | 800-348-2496 | www.t-yuden.com       |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEB SITE |
+| - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5312 when contacting these component suppliers.
 
@@ -108,24 +108,24 @@ The MAX5312 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                       |
-|---------------|-------|-----------------------------------|
-| Y1            |     1 | 16MHz crystal                     |
-| Y2            |     1 | 6MHz crystal                      |
-| Y3            |     0 | Not installed, crystal            |
-| -             |     9 | Shunts                            |
-| -             |     1 | USB high-speed A-to-B cables, 6ft |
-| -             |     1 | PCB: MAX5312 Evaluation Kit+      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Y1 | 1 | 16MHz crystal |
+| Y2 | 1 | 6MHz crystal |
+| Y3 | 0 | Not installed, crystal |
+| - | 9 | Shunts |
+| - | 1 | USB high-speed A-to-B cables, 6ft |
+| - | 1 | PCB: MAX5312 Evaluation Kit+ |
 
 ## MAX5312 EV Kit Files
 
-| FILE                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX5312.EXE         | Application program                        |
-| FTD2XX.INF          | USB device driver file                     |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX5312.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 - folder.  The  program files are copied and icons are created in the Windows Start | Programs menu.
 - 3) Verify that all jumpers are in their default positions, as shown in Table 1.
@@ -211,26 +211,26 @@ To have the optimal measurements of the DAC output voltage, use an external powe
 
 Table 1. MAX5312 EV Kit Jumper Descriptions (JU1-JU8, JU10)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                   |
-|----------|------------------|---------------------------------------------------------------|
-| JU1      | 1-2*             | VCC connected to on-board digital supply                      |
-| JU1      | 2-3              | Connects the external VCC to the VCC pad                      |
-| JU2      | 1-2*             | SHDN signal connected to on-board microcontroller             |
-| JU2      | 2-3              | Connect external SHDN signal to the on-board SHDN pad         |
-| JU3      | 1-2*             | UNI/ BIP signal connected to on-board microcontroller         |
-| JU3      | 2-3              | Connect external UNI/ BIP signal to the on-board UNI/ BIP pad |
-| JU4      | 1-2*             | SCLK signal connected to on-board microcontroller             |
-| JU4      | 2-3              | Connect external SCLK signal to the on-board SCLK pad         |
-| JU5      | 1-2*             | DIN signal connected to on-board microcontroller              |
-| JU5      | 2-3              | Connect external DIN signal to the on-board DIN pad           |
-| JU6      | 1-2*             | CS signal connected to on-board microcontroller               |
-| JU6      | 2-3              | Connect external CS signal to the on-board CS pad             |
-| JU7      | 1-2*             | CLR signal connected to on-board microcontroller              |
-| JU7      | 2-3              | Connect external CLR signal to the on-board CLR               |
-| JU8      | 1-2*             | LDAC signal connected to on-board microcontroller             |
-| JU8      | 2-3              | Connect external LDAC signal to the on-board LDAC pad         |
-| JU10     | 1-2*             | REF connected to on-board +5V reference                       |
-| JU10     | 2-3              | Connect external reference to the on-board REF pad            |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | VCC connected to on-board digital supply |
+| JU1 | 2-3 | Connects the external VCC to the VCC pad |
+| JU2 | 1-2* | SHDN signal connected to on-board microcontroller |
+| JU2 | 2-3 | Connect external SHDN signal to the on-board SHDN pad |
+| JU3 | 1-2* | UNI/ BIP signal connected to on-board microcontroller |
+| JU3 | 2-3 | Connect external UNI/ BIP signal to the on-board UNI/ BIP pad |
+| JU4 | 1-2* | SCLK signal connected to on-board microcontroller |
+| JU4 | 2-3 | Connect external SCLK signal to the on-board SCLK pad |
+| JU5 | 1-2* | DIN signal connected to on-board microcontroller |
+| JU5 | 2-3 | Connect external DIN signal to the on-board DIN pad |
+| JU6 | 1-2* | CS signal connected to on-board microcontroller |
+| JU6 | 2-3 | Connect external CS signal to the on-board CS pad |
+| JU7 | 1-2* | CLR signal connected to on-board microcontroller |
+| JU7 | 2-3 | Connect external CLR signal to the on-board CLR |
+| JU8 | 1-2* | LDAC signal connected to on-board microcontroller |
+| JU8 | 2-3 | Connect external LDAC signal to the on-board LDAC pad |
+| JU10 | 1-2* | REF connected to on-board +5V reference |
+| JU10 | 2-3 | Connect external reference to the on-board REF pad |
 
 *Default position.
 

@@ -22,18 +22,18 @@ L , L T , L TC, L TM, Linear Technology and the Linear logo are registered trade
 
 ## DICE/DWF ELECTRICAL TEST LIMITS VS = ±15V , V CM  = 0V , T A  = 25°C.
 
-| SYMBOL   | PARAMETER                    | CONDITIONS                                | MIN         | MAX   | UNITS     |
-|----------|------------------------------|-------------------------------------------|-------------|-------|-----------|
-| V OS     | Input Offset Voltage         | (Note 1)                                  |             | 60    | µV        |
-| I OS     | Input Offset Current         |                                           |             | 50    | nA        |
-| I B      | Input Bias Current           |                                           |             | ±55   | nA        |
-|          | Input Voltage Range          |                                           | ±11.0       |       | V         |
-| CMRR     | Common Mode Rejection Ratio  | V CM = ±11                                | 110         |       | dB        |
-| PSRR     | Power Supply Rejection Ratio | V S = ±4V to ±18V                         | 106         |       | dB        |
-| A VOL    | Large-Signal Voltage Gain    | R L ≥ 2k, V O = ±12V R L ≥ 1k, V O = ±10V | 5 3.5       |       | V/µV V/µV |
-| V OUT    | Maximum Output Voltage Swing | R L ≥ 2k R L ≥ 600Ω                       | ±12.5 ±10.5 |       | V V       |
-| SR       | Slew Rate                    | R L ≥ 2k                                  | 1.7         |       | V/µs      |
-| I S      | Supply Current               |                                           | 4.7         |       | mA        |
+| SYMBOL | PARAMETER | CONDITIONS | MIN | MAX | UNITS |
+| - | - | - | - | - | - |
+| V OS | Input Offset Voltage | (Note 1) |  | 60 | µV |
+| I OS | Input Offset Current |  |  | 50 | nA |
+| I B | Input Bias Current |  |  | ±55 | nA |
+|  | Input Voltage Range |  | ±11.0 |  | V |
+| CMRR | Common Mode Rejection Ratio | V CM = ±11 | 110 |  | dB |
+| PSRR | Power Supply Rejection Ratio | V S = ±4V to ±18V | 106 |  | dB |
+| A VOL | Large-Signal Voltage Gain | R L ≥ 2k, V O = ±12V R L ≥ 1k, V O = ±10V | 5 3.5 |  | V/µV V/µV |
+| V OUT | Maximum Output Voltage Swing | R L ≥ 2k R L ≥ 600Ω | ±12.5 ±10.5 |  | V V |
+| SR | Slew Rate | R L ≥ 2k | 1.7 |  | V/µs |
+| I S | Supply Current |  | 4.7 |  | mA |
 
 Note 1: Input offset voltage measurements are performed by automatic equipment, approximately 0.5 seconds after application of power .
 
@@ -47,10 +47,10 @@ Note 1: Input offset voltage measurements are performed by automatic equipment, 
 
 ## DIE CROSS REFERENCE
 
-| LTC Finished Part Number   | Order Part Number   |
-|----------------------------|---------------------|
-| LT1007C                    | LT1007CDICE         |
-| LT1007C                    | LT1007CDWF*         |
+| LTC Finished Part Number | Order Part Number |
+| - | - |
+| LT1007C | LT1007CDICE |
+| LT1007C | LT1007CDWF* |
 
 Please refer to LTC standard product data sheet for other applicable product information.
 

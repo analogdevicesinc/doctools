@@ -31,9 +31,9 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART   | TEMP RANGE   | PIN-PACKAGE   |
-|--------|--------------|---------------|
-| DCEP   | 0°C to +35°C | Board         |
+| PART | TEMP RANGE | PIN-PACKAGE |
+| - | - | - |
+| DCEP | 0°C to +35°C | Board |
 
 MATLAB is a registered trademark of The MathWorks, Inc.
 
@@ -61,16 +61,16 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (5VDC = 5V, TA = +25°C.)
 
-| PARAMETER               | SYMBOL   | CONDITIONS                 |   MIN |   TYP | MAX   | UNITS   |
-|-------------------------|----------|----------------------------|-------|-------|-------|---------|
-| Minimum Clock Rate      |          |                            |       |     1 |       | MHz     |
-| Maximum Clock Rate      |          |                            |       |   400 |       | MHz     |
-| Maximum Input Word Rate |          |                            |       |   800 |       | Mwps    |
-| Input Bus Width         |          | (Note 1)                   |     1 |       | 64    | Bits    |
-| Data Record Length      |          | Per input channel (Note 1) |   256 |       | 4M    | Words   |
-| Record Block Resolution |          | (Note 1)                   |   256 |       |       | Words   |
-| Supply Voltage Range    | 5V DC    |                            |       |     5 |       | V       |
-| Supply Current          |          | (Note 2)                   |       |   1.4 |       | A       |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Minimum Clock Rate |  |  |  | 1 |  | MHz |
+| Maximum Clock Rate |  |  |  | 400 |  | MHz |
+| Maximum Input Word Rate |  |  |  | 800 |  | Mwps |
+| Input Bus Width |  | (Note 1) | 1 |  | 64 | Bits |
+| Data Record Length |  | Per input channel (Note 1) | 256 |  | 4M | Words |
+| Record Block Resolution |  | (Note 1) | 256 |  |  | Words |
+| Supply Voltage Range | 5V DC |  |  | 5 |  | V |
+| Supply Current |  | (Note 2) |  | 1.4 |  | A |
 
 Note 1: Defined or constrained by software and firmware.
 
@@ -78,16 +78,16 @@ Note 2: Based on typical ADC configuration.
 
 ## Table 1. DCEP Connector Definitions
 
-| NAME    | DESCRIPTION                                                                                       |
-|---------|---------------------------------------------------------------------------------------------------|
-| J1      | USB 2.0 Port, Type B Connector                                                                    |
-| J2, J12 | Do Not Connect (for future use)                                                                   |
-| J3      | JTAG FPGA Programming Port                                                                        |
-| J4      | External 5V Power-Supply Connection. Connect the supplied 5V/4A power supply to this connector.   |
-| J5/J6   | High-Speed Input Bus Connectors. The pinout of this connector is EV kit/FPGA firmware-specific.   |
-| J7      | DDR-II (PC2-3200) DRAM Connector                                                                  |
-| J11     | Clock Input. Optional external capture clock input, AC-coupled with adjustable threshold.         |
-| J10     | Trigger Input. Optional external trigger input, DC-coupled logic input with adjustable threshold. |
+| NAME | DESCRIPTION |
+| - | - |
+| J1 | USB 2.0 Port, Type B Connector |
+| J2, J12 | Do Not Connect (for future use) |
+| J3 | JTAG FPGA Programming Port |
+| J4 | External 5V Power-Supply Connection. Connect the supplied 5V/4A power supply to this connector. |
+| J5/J6 | High-Speed Input Bus Connectors. The pinout of this connector is EV kit/FPGA firmware-specific. |
+| J7 | DDR-II (PC2-3200) DRAM Connector |
+| J11 | Clock Input. Optional external capture clock input, AC-coupled with adjustable threshold. |
+| J10 | Trigger Input. Optional external trigger input, DC-coupled logic input with adjustable threshold. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -147,18 +147,18 @@ The DCEP communicates through the PC USB 2.0 port for high-speed data transport.
 
 ## Table 2. Indicator LED Definitions
 
-| LED LABEL   | FUNCTION                                                                                                              | TYPICAL OPERATING STATE   |
-|-------------|-----------------------------------------------------------------------------------------------------------------------|---------------------------|
-| VINTCTL1    | Combined with VINTCTL2; indicates programmed level of the FPGA internal supply (see Table 3 for adjustment settings)  | On                        |
-| VINTCTL2    | Combined with VINTCTL1; indicates programmed level of the FPGA internal supply (see Table 3 for adjustment settings)  | On                        |
-| SHDN_I2C    | Indicates I 2 C bus has been disabled                                                                                 | Off                       |
-| SPI_FS      | Indicates SPI bus voltage is forced from on-board supply                                                              | Off                       |
-| VU3.3V      | Indicates USB-powered 3.3V bus is active                                                                              | On                        |
-| VF3.3V      | Indicates main 3.3V power bus is active                                                                               | On                        |
-| VAUXCTL1    | Combined with VAUXCTL2; indicates programmed level of the FPGA auxiliary supply (see Table 3 for adjustment settings) | On                        |
-| VAUXCTL2    | Combined with VAUXCTL1; indicates programmed level of the FPGA auxiliary supply (see Table 3 for adjustment settings) | On                        |
-| VIOCTL1     | Combined with VIOCTL2; indicates programmed level of the FPGA I/O supply (see Table 3 for adjustment settings)        | On                        |
-| VIOCTL2     | Combined with VIOCTL1; indicates programmed level of the FPGA I/O supply (see Table 3 for adjustment settings)        | On                        |
+| LED LABEL | FUNCTION | TYPICAL OPERATING STATE |
+| - | - | - |
+| VINTCTL1 | Combined with VINTCTL2; indicates programmed level of the FPGA internal supply (see Table 3 for adjustment settings) | On |
+| VINTCTL2 | Combined with VINTCTL1; indicates programmed level of the FPGA internal supply (see Table 3 for adjustment settings) | On |
+| SHDN_I2C | Indicates I 2 C bus has been disabled | Off |
+| SPI_FS | Indicates SPI bus voltage is forced from on-board supply | Off |
+| VU3.3V | Indicates USB-powered 3.3V bus is active | On |
+| VF3.3V | Indicates main 3.3V power bus is active | On |
+| VAUXCTL1 | Combined with VAUXCTL2; indicates programmed level of the FPGA auxiliary supply (see Table 3 for adjustment settings) | On |
+| VAUXCTL2 | Combined with VAUXCTL1; indicates programmed level of the FPGA auxiliary supply (see Table 3 for adjustment settings) | On |
+| VIOCTL1 | Combined with VIOCTL2; indicates programmed level of the FPGA I/O supply (see Table 3 for adjustment settings) | On |
+| VIOCTL2 | Combined with VIOCTL1; indicates programmed level of the FPGA I/O supply (see Table 3 for adjustment settings) | On |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -182,12 +182,12 @@ SPI is a trademark of Motorola Inc.
 
 ## Table 3. Supply Margin Adjustments
 
-|   CTL2 |   CTL1 | SUPPLY OUTPUT   |
-|--------|--------|-----------------|
-|      0 |      0 | Off             |
-|      0 |      1 | Nominal - 4%    |
-|      1 |      0 | Nominal + 4%    |
-|      1 |      1 | Nominal         |
+| CTL2 | CTL1 | SUPPLY OUTPUT |
+| - | - | - |
+| 0 | 0 | Off |
+| 0 | 1 | Nominal - 4% |
+| 1 | 0 | Nominal + 4% |
+| 1 | 1 | Nominal |
 
 Note: Software default is nominal for all supplies. The user can alter this setting if required.
 

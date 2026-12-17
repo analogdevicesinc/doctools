@@ -15,13 +15,13 @@ Warning: The MAX15000A EV kit is designed to operate with high voltages. Dangero
 
 Under severe fault or failure conditions, this EV kit may dissipate large amounts of power, which could result in the mechanical ejection of a component or of component debris at high velocity. Operate this kit with care to avoid possible personal injury.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|---------------|-------|------------------------------------------------------------------------------|
-| C1, C2        |     2 | 1µF ±10%, 100V X7R ceramic capacitors (1812) TDK C4532X7R2A105K              |
-| C3            |     1 | 68µF, 6.3V electrolytic capacitor (V) Kemet A700V686M006ATE028               |
-| C4            |     1 | 22µF ±20%, 6.3V X5R ceramic capacitor (1206) TDK C3216X5R0J226M              |
-| C5            |     1 | 47µF, 25V electrolytic capacitor (6.3mm x 5.8mm) Panasonic EEVFK1E470P       |
-| C6            |     1 | 0.0047µF ±10%, 250VAC X7R ceramic capacitor (1825) Murata GA355DR7GC472KY02L |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 1µF ±10%, 100V X7R ceramic capacitors (1812) TDK C4532X7R2A105K |
+| C3 | 1 | 68µF, 6.3V electrolytic capacitor (V) Kemet A700V686M006ATE028 |
+| C4 | 1 | 22µF ±20%, 6.3V X5R ceramic capacitor (1206) TDK C3216X5R0J226M |
+| C5 | 1 | 47µF, 25V electrolytic capacitor (6.3mm x 5.8mm) Panasonic EEVFK1E470P |
+| C6 | 1 | 0.0047µF ±10%, 250VAC X7R ceramic capacitor (1825) Murata GA355DR7GC472KY02L |
 
 ## Features
 
@@ -44,21 +44,21 @@ VOUT2: +15V Provides Up to 100mA
 
 ## Ordering Information
 
-| PART           | TEMP RANGE   | IC PACKAGE   |
-|----------------|--------------|--------------|
-| MAX15000AEVKIT | 0°C to +70°C | 10 µMAX ®    |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX15000AEVKIT | 0°C to +70°C | 10 µMAX ® |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                              |
-|---------------|-------|--------------------------------------------------------------------------|
-| C7, C11       |     2 | 0.22µF ±10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H224KA01B |
-| C8, C10, C19  |     0 | Not installed, ceramic capacitors (0603)                                 |
-| C9            |     1 | 100pF ±2%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101G        |
-| C12           |     1 | 15µF ±10%, 35V tantalum capacitor (D) Kemet T491D156K035AS               |
-| C13           |     1 | 1µF ±10%, 16V X7R ceramic capacitor (0805) TDK C2012X7R1C105KT           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C7, C11 | 2 | 0.22µF ±10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H224KA01B |
+| C8, C10, C19 | 0 | Not installed, ceramic capacitors (0603) |
+| C9 | 1 | 100pF ±2%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101G |
+| C12 | 1 | 15µF ±10%, 35V tantalum capacitor (D) Kemet T491D156K035AS |
+| C13 | 1 | 1µF ±10%, 16V X7R ceramic capacitor (0805) TDK C2012X7R1C105KT |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -70,47 +70,47 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                         |
-|---------------|-------|-----------------------------------------------------------------------------------------------------|
-| D8            |     1 | 40V, 0.5A Schottky diode (SOT23) Zetex ZHCS500                                                      |
-| JU1           |     1 | 2-pin header                                                                                        |
-| L1            |     1 | 3A ferrite bead inductor (1806) Fair-Rite 2518066007Y3                                              |
-| L2            |     1 | 100mA ferrite bead inductor (0805) Fair-Rite 2508051027Y0                                           |
-| N1            |     1 | 200V, 1.2A n-channel MOSFET (SO-8) IR IRF7464                                                       |
-| R1            |     1 | 22.6k Ω ±1% resistor (0603)                                                                         |
-| R2            |     1 | 2.49k Ω ±1% resistor (0603)                                                                         |
-| R3            |     1 | 1.37M Ω ±1% resistor (0805)                                                                         |
-| R4            |     1 | 51.1k Ω ±1% resistor (0805)                                                                         |
-| R5            |     1 | 0.600 Ω ±1% power resistor (1206) IRC LRC-LR1206-01-R600-F                                          |
-| R6            |     1 | 33k Ω ±5% resistor (1206)                                                                           |
-| R7, R12       |     2 | 1.2k Ω ±5% resistors (1206)                                                                         |
-| R8            |     0 | Not installed, resistor (1206)                                                                      |
-| R9            |     1 | 75k Ω ±1% resistor (0603)                                                                           |
-| R10           |     1 | 4.7 Ω ±5% resistor (0805)                                                                           |
-| R11           |     1 | 100 Ω ±5% resistor (0603)                                                                           |
-| R13           |     1 | 10k Ω ±5% resistor (0805)                                                                           |
-| R14           |     1 | 14.3k Ω ±1% resistor (0805)                                                                         |
-| R15           |     1 | 750 Ω ±5% resistor (0603)                                                                           |
-| T1            |     1 | 28µH, 10W, 1:0.536:0.214:0.429 turn 350kHz transformer (10-pin gull wing) Coiltronics CTX03-17492-R |
-| U1            |     1 | MAX15000AEUB+ (10-pin µMAX)                                                                         |
-| -             |     1 | Shunt, JU1                                                                                          |
-| -             |     4 | Rubber bumpers                                                                                      |
-| -             |     1 | MAX15000A EV kit PC board                                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D8 | 1 | 40V, 0.5A Schottky diode (SOT23) Zetex ZHCS500 |
+| JU1 | 1 | 2-pin header |
+| L1 | 1 | 3A ferrite bead inductor (1806) Fair-Rite 2518066007Y3 |
+| L2 | 1 | 100mA ferrite bead inductor (0805) Fair-Rite 2508051027Y0 |
+| N1 | 1 | 200V, 1.2A n-channel MOSFET (SO-8) IR IRF7464 |
+| R1 | 1 | 22.6k Ω ±1% resistor (0603) |
+| R2 | 1 | 2.49k Ω ±1% resistor (0603) |
+| R3 | 1 | 1.37M Ω ±1% resistor (0805) |
+| R4 | 1 | 51.1k Ω ±1% resistor (0805) |
+| R5 | 1 | 0.600 Ω ±1% power resistor (1206) IRC LRC-LR1206-01-R600-F |
+| R6 | 1 | 33k Ω ±5% resistor (1206) |
+| R7, R12 | 2 | 1.2k Ω ±5% resistors (1206) |
+| R8 | 0 | Not installed, resistor (1206) |
+| R9 | 1 | 75k Ω ±1% resistor (0603) |
+| R10 | 1 | 4.7 Ω ±5% resistor (0805) |
+| R11 | 1 | 100 Ω ±5% resistor (0603) |
+| R13 | 1 | 10k Ω ±5% resistor (0805) |
+| R14 | 1 | 14.3k Ω ±1% resistor (0805) |
+| R15 | 1 | 750 Ω ±5% resistor (0603) |
+| T1 | 1 | 28µH, 10W, 1:0.536:0.214:0.429 turn 350kHz transformer (10-pin gull wing) Coiltronics CTX03-17492-R |
+| U1 | 1 | MAX15000AEUB+ (10-pin µMAX) |
+| - | 1 | Shunt, JU1 |
+| - | 4 | Rubber bumpers |
+| - | 1 | MAX15000A EV kit PC board |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                   |
-|---------------|-------|---------------------------------------------------------------------------------------------------------------|
-| C14           |     1 | 3900pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H392K                                           |
-| C15           |     1 | 1µF ±10%, 25V X7R ceramic capacitor (0805) TDK C2012X7R1E105KT                                                |
-| C16           |     1 | 1µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31MR71H105K                                              |
-| C17           |     0 | Not installed, ceramic capacitor (0805)                                                                       |
-| C18           |     1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E104K                                            |
-| D1            |     1 | 40V, 10A Schottky diode (POWERMITE 3) Diodes Inc. SBM1040                                                     |
-| D2            |     1 | 200V, 1.5A super-fast diode (SMD) Vishay BYG20D                                                               |
-| D3            |     0 | Not installed, 250V, 250mA high- voltage switching diode (SOD-123) Central Semiconductor CMHD2003 recommended |
-| D4            |     1 | 5.6V, 0.5W zener diode (SOD-123) Diodes Inc. BZT52C5V6                                                        |
-| D5            |     1 | 18V, 0.5W zener diode (SOD-123) Diodes Inc. BZT52C18                                                          |
-| D6            |     1 | 75V, 250mA high-speed diode (SOT23) Central Semiconductor CMPD914                                             |
-| D7            |     0 | Not installed, 14V, 250mW zener diode (SOD-323) Central Semiconductor CMDZ5244B recommended                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C14 | 1 | 3900pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H392K |
+| C15 | 1 | 1µF ±10%, 25V X7R ceramic capacitor (0805) TDK C2012X7R1E105KT |
+| C16 | 1 | 1µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31MR71H105K |
+| C17 | 0 | Not installed, ceramic capacitor (0805) |
+| C18 | 1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E104K |
+| D1 | 1 | 40V, 10A Schottky diode (POWERMITE 3) Diodes Inc. SBM1040 |
+| D2 | 1 | 200V, 1.5A super-fast diode (SMD) Vishay BYG20D |
+| D3 | 0 | Not installed, 250V, 250mA high- voltage switching diode (SOD-123) Central Semiconductor CMHD2003 recommended |
+| D4 | 1 | 5.6V, 0.5W zener diode (SOD-123) Diodes Inc. BZT52C5V6 |
+| D5 | 1 | 18V, 0.5W zener diode (SOD-123) Diodes Inc. BZT52C18 |
+| D6 | 1 | 75V, 250mA high-speed diode (SOT23) Central Semiconductor CMPD914 |
+| D7 | 0 | Not installed, 14V, 250mW zener diode (SOD-323) Central Semiconductor CMDZ5244B recommended |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -118,21 +118,21 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
-| Central Semiconductor   | 631-435-1110 | www.centralsemi.com   |
-| Cooper-Coiltronics      | 561-752-5000 | www.cooperet.com      |
-| Dale-Vishay             | 402-564-3131 | www.vishay.com        |
-| Diodes Inc.             | 805-446-4800 | www.diodes.com        |
-| Fair-Rite Products      | 845-895-2055 | www.fair-rite.com     |
-| International Rectifier | 310-322-3331 | www.irf.com           |
-| IRC                     | 361-992-7900 | www.irctt.com         |
-| Kemet                   | 864-963-6300 | www.kemet.com         |
-| Murata                  | 770-436-1300 | www.murata.com        |
-| Panasonic               | 714-373-7366 | www.panasonic.com     |
-| TDK                     | 847-803-6100 | www.component.tdk.com |
-| Vishay                  | 402-563-6325 | www.vishay.com        |
-| Zetex USA               | 631-543-7100 | www.zetex.com         |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| Cooper-Coiltronics | 561-752-5000 | www.cooperet.com |
+| Dale-Vishay | 402-564-3131 | www.vishay.com |
+| Diodes Inc. | 805-446-4800 | www.diodes.com |
+| Fair-Rite Products | 845-895-2055 | www.fair-rite.com |
+| International Rectifier | 310-322-3331 | www.irf.com |
+| IRC | 361-992-7900 | www.irctt.com |
+| Kemet | 864-963-6300 | www.kemet.com |
+| Murata | 770-436-1300 | www.murata.com |
+| Panasonic | 714-373-7366 | www.panasonic.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6325 | www.vishay.com |
+| Zetex USA | 631-543-7100 | www.zetex.com |
 
 Note: Indicate that you are using the MAX15000A when contacting these component suppliers.
 
@@ -184,10 +184,10 @@ The MAX15000A EV kit features two methods to shut down the flyback DC-DC convert
 
 Table 1. Jumper JU1 Shutdown Mode
 
-| SHUNT LOCATION   | MAX15000A UVLO/EN PIN                              | MAX15000A OUTPUT   |
-|------------------|----------------------------------------------------|--------------------|
-| Open             | UVLO resistors R3 and R4 determine startup voltage | MAX15000A enabled  |
-| Installed        | Pulled low to -VIN                                 | Shutdown mode      |
+| SHUNT LOCATION | MAX15000A UVLO/EN PIN | MAX15000A OUTPUT |
+| - | - | - |
+| Open | UVLO resistors R3 and R4 determine startup voltage | MAX15000A enabled |
+| Installed | Pulled low to -VIN | Shutdown mode |
 
 ## Evaluating Other Output Voltages, Current Limits, and Undervoltage Lockouts
 

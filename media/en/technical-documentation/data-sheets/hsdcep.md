@@ -55,30 +55,30 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (5V DC1  = 5V, data output word rate = 4.6Gwps.)
 
-| PARAMETER                | SYMBOL   | COnDITIOnS   |   MIn |   TYP | MAx   | UnITS   |
-|--------------------------|----------|--------------|-------|-------|-------|---------|
-| Minimum DATACLK Rate     |          |              |       |       | 120   | MHz     |
-| Maximum DATACLK Rate     |          |              |   625 |       |       | MHz     |
-| Maximum Output Word Rate |          | 4 port       |   5.0 |       |       | Gwps    |
-| Output Bus Width         |          |              |       |    16 |       | Bits    |
-| Pattern Length           |          |              |   256 |       | 64M   | Words   |
-| Pattern Block Resolution |          |              |       |   256 |       | Words   |
-| Output Data Jitter       |          |              |       |   200 |       | ps P-P  |
-| Supply Voltage Range     | 5V DC1   |              |  4.75 |   5.0 | 5.25  | V       |
-| Supply Current           |          | (Note 1)     |       |   5.2 |       | A       |
+| PARAMETER | SYMBOL | COnDITIOnS | MIn | TYP | MAx | UnITS |
+| - | - | - | - | - | - | - |
+| Minimum DATACLK Rate |  |  |  |  | 120 | MHz |
+| Maximum DATACLK Rate |  |  | 625 |  |  | MHz |
+| Maximum Output Word Rate |  | 4 port | 5.0 |  |  | Gwps |
+| Output Bus Width |  |  |  | 16 |  | Bits |
+| Pattern Length |  |  | 256 |  | 64M | Words |
+| Pattern Block Resolution |  |  |  | 256 |  | Words |
+| Output Data Jitter |  |  |  | 200 |  | ps P-P |
+| Supply Voltage Range | 5V DC1 |  | 4.75 | 5.0 | 5.25 | V |
+| Supply Current |  | (Note 1) |  | 5.2 |  | A |
 
 note 1: HSDCEP-powered, Maxim-supplied FPGA firmware loaded, and active heat sink operating.
 
 ## Table 1. Board Connector and Switch Description
 
-| DESIGnATIOn    | DESCRIPTIOn                                                                                     |
-|----------------|-------------------------------------------------------------------------------------------------|
-| 5V DC1         | External 5.0V power-supply connection. Connect a 5V, 6A power supply to this connector.         |
-| J1             | USB 2.0 port.                                                                                   |
-| J2, J3, J8-J13 | Do not connect-for future use.                                                                  |
-| J5, J6         | High-speed output bus connector. The pinout of this connector is EV Kit/FPGA-firmware specific. |
-| SW1            | USB communications reset.                                                                       |
-| SW4            | FPGA reset. Memory patterns must be reloaded after reset.                                       |
+| DESIGnATIOn | DESCRIPTIOn |
+| - | - |
+| 5V DC1 | External 5.0V power-supply connection. Connect a 5V, 6A power supply to this connector. |
+| J1 | USB 2.0 port. |
+| J2, J3, J8-J13 | Do not connect-for future use. |
+| J5, J6 | High-speed output bus connector. The pinout of this connector is EV Kit/FPGA-firmware specific. |
+| SW1 | USB communications reset. |
+| SW4 | FPGA reset. Memory patterns must be reloaded after reset. |
 
 ## High-Speed Data Converter Evaluation
 
@@ -170,16 +170,16 @@ The HSDCEP contains two sets of LEDs that are used to indicate the status of the
 
 ## Table 2. Basic LED Definitions
 
-| LED LABEL    | FUnCTIOn                                                                                                                                          | FUnCTIOn                                                                                                                                          | FUnCTIOn                                                                                                                                          |
-|--------------|---------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
-| DIAG1        | Vector-done status (normally on), except when the patterns are being loaded into memory.                                                          | Vector-done status (normally on), except when the patterns are being loaded into memory.                                                          | Vector-done status (normally on), except when the patterns are being loaded into memory.                                                          |
-| DIAG2        | Data destination.                                                                                                                                 | Data destination.                                                                                                                                 | Data destination.                                                                                                                                 |
-| DIAG3, DIAG4 | DIAG3                                                                                                                                             | DIAG4                                                                                                                                             | DRAM STATUS                                                                                                                                       |
-| DIAG3, DIAG4 | Off                                                                                                                                               | Off                                                                                                                                               | NOP                                                                                                                                               |
-| DIAG3, DIAG4 | Off                                                                                                                                               | On                                                                                                                                                | FPGA write mode                                                                                                                                   |
-| DIAG3, DIAG4 | On                                                                                                                                                | Off                                                                                                                                               | FPGA read mode                                                                                                                                    |
-| DIAG5        | DAC clock error. The FPGA's DCM has not locked to the DAC data clock. Stop and restart the data pattern after verification of data clock to FPGA. | DAC clock error. The FPGA's DCM has not locked to the DAC data clock. Stop and restart the data pattern after verification of data clock to FPGA. | DAC clock error. The FPGA's DCM has not locked to the DAC data clock. Stop and restart the data pattern after verification of data clock to FPGA. |
-| DIAG6-DIAG8  | Internal FPGA error. Reset FPGA with SW4 and reload data pattern.                                                                                 | Internal FPGA error. Reset FPGA with SW4 and reload data pattern.                                                                                 | Internal FPGA error. Reset FPGA with SW4 and reload data pattern.                                                                                 |
+| LED LABEL | FUnCTIOn | FUnCTIOn | FUnCTIOn |
+| - | - | - | - |
+| DIAG1 | Vector-done status (normally on), except when the patterns are being loaded into memory. | Vector-done status (normally on), except when the patterns are being loaded into memory. | Vector-done status (normally on), except when the patterns are being loaded into memory. |
+| DIAG2 | Data destination. | Data destination. | Data destination. |
+| DIAG3, DIAG4 | DIAG3 | DIAG4 | DRAM STATUS |
+| DIAG3, DIAG4 | Off | Off | NOP |
+| DIAG3, DIAG4 | Off | On | FPGA write mode |
+| DIAG3, DIAG4 | On | Off | FPGA read mode |
+| DIAG5 | DAC clock error. The FPGA's DCM has not locked to the DAC data clock. Stop and restart the data pattern after verification of data clock to FPGA. | DAC clock error. The FPGA's DCM has not locked to the DAC data clock. Stop and restart the data pattern after verification of data clock to FPGA. | DAC clock error. The FPGA's DCM has not locked to the DAC data clock. Stop and restart the data pattern after verification of data clock to FPGA. |
+| DIAG6-DIAG8 | Internal FPGA error. Reset FPGA with SW4 and reload data pattern. | Internal FPGA error. Reset FPGA with SW4 and reload data pattern. | Internal FPGA error. Reset FPGA with SW4 and reload data pattern. |
 
 ## Detailed Description of Software
 
@@ -253,21 +253,21 @@ hSDCEP /start
 
 ## Table 3. hSDCEP Programming Commands
 
-| COMMAnD               | FUnCTIOn                                                                                                                                                                                                                                                                                                                                                              |
-|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| /powerup              | Powers on the HSDCEP board.                                                                                                                                                                                                                                                                                                                                           |
-| /lfpga fw_file        | Loads the FPGA firmware file. This allows the user to specify which configuration to download the FPGA. fw_file is the name of the file that contains the FPGA configuration. The status/success                                                                                                                                                                      |
-| /lm pattern_file      | which must be in the current directory or include the path to the file. For example, pattern_file can be MyTestPattern.txt or C:/MyTestPattern.txt , or similar. The pattern length must be an integer multiple of 256 16-bit words. The maximum pattern length is 64Mvectors. See the Data Pattern File Format section for details on the pattern file requirements. |
-| /start                | Starts the playback of the pattern to the DAC.                                                                                                                                                                                                                                                                                                                        |
-| /stop                 | Stops the playback of the pattern to the DAC.                                                                                                                                                                                                                                                                                                                         |
-| /lopowerdown          | Powers down only the output interface. Use this command when switching DUTs.                                                                                                                                                                                                                                                                                          |
-| /lopowerup            | Powers up only the output interface. Use this command when switching DUTs.                                                                                                                                                                                                                                                                                            |
-| /powerdown            | Powers down the FPGA and DRAM supplies on the HSDCEP.                                                                                                                                                                                                                                                                                                                 |
-| /powerupset VIOSupply | Sets the FPGA I/O supply level to VIOSupply . Valid values for VIOSupply are 1.5, 1.8, 2.5, and 3.3. LVDS interfaces require 2.5V, which is the default ( VIOSupply = 2.5 ). Typical CMOS levels use 1.8V.                                                                                                                                                            |
-| /dm output_file       | Reads from the HSDCEP the contents of the DRAM and writes the value in decimal format to output_file . The first line of the file contains the number of words downloaded. The status/success of the command is written to status.txt.                                                                                                                                |
-| /swreset              | Executes the FPGA's software reset. The /lm command must be executed after this command prior to executing a /start command.                                                                                                                                                                                                                                          |
-| /status               | Reads the status of the HSDCEP and writes the results to the local file status.txt.                                                                                                                                                                                                                                                                                   |
-| /setreg RegAdd RegVal | Sets the contents of register address RegAdd to RegVal .                                                                                                                                                                                                                                                                                                              |
+| COMMAnD | FUnCTIOn |
+| - | - |
+| /powerup | Powers on the HSDCEP board. |
+| /lfpga fw_file | Loads the FPGA firmware file. This allows the user to specify which configuration to download the FPGA. fw_file is the name of the file that contains the FPGA configuration. The status/success |
+| /lm pattern_file | which must be in the current directory or include the path to the file. For example, pattern_file can be MyTestPattern.txt or C:/MyTestPattern.txt , or similar. The pattern length must be an integer multiple of 256 16-bit words. The maximum pattern length is 64Mvectors. See the Data Pattern File Format section for details on the pattern file requirements. |
+| /start | Starts the playback of the pattern to the DAC. |
+| /stop | Stops the playback of the pattern to the DAC. |
+| /lopowerdown | Powers down only the output interface. Use this command when switching DUTs. |
+| /lopowerup | Powers up only the output interface. Use this command when switching DUTs. |
+| /powerdown | Powers down the FPGA and DRAM supplies on the HSDCEP. |
+| /powerupset VIOSupply | Sets the FPGA I/O supply level to VIOSupply . Valid values for VIOSupply are 1.5, 1.8, 2.5, and 3.3. LVDS interfaces require 2.5V, which is the default ( VIOSupply = 2.5 ). Typical CMOS levels use 1.8V. |
+| /dm output_file | Reads from the HSDCEP the contents of the DRAM and writes the value in decimal format to output_file . The first line of the file contains the number of words downloaded. The status/success of the command is written to status.txt. |
+| /swreset | Executes the FPGA's software reset. The /lm command must be executed after this command prior to executing a /start command. |
+| /status | Reads the status of the HSDCEP and writes the results to the local file status.txt. |
+| /setreg RegAdd RegVal | Sets the contents of register address RegAdd to RegVal . |
 
 ## High-Speed Data Converter Evaluation Platform (HSDCEP) User Guide &gt; 1.5Gsps) and DUCs
 
@@ -277,16 +277,16 @@ hSDCEP /start
 
 The first line of the pattern file used for loading and downloading the memory contains the number of words in the file. The number of words written to the memory must be an  integer  multiple  of  256.  The  subsequent  lines  after the first line are the individual integer words for the pattern. Each word is an integer representation of the offset binary value of the desired bit pattern (MSB justified for 16-bit  word  width),  so  when  the  HSDCEP  is  used  with a 12-bit device, each data word is shifted left by 4 bits (multiplied by 16). Each line must also be terminated with a carriage return and linefeed.
 
-| DATA In FILE   | FILE LInE nO. (Line numbers are not part of file)   |
-|----------------|-----------------------------------------------------|
-| 4096           | 1 (number of words)                                 |
-| 0              | 2                                                   |
-| 16             | 3                                                   |
-| 32             | 4                                                   |
-| .              | .                                                   |
-| .              | .                                                   |
-| .              | .                                                   |
-| 16,520         | 4097 (last line of file)                            |
+| DATA In FILE | FILE LInE nO. (Line numbers are not part of file) |
+| - | - |
+| 4096 | 1 (number of words) |
+| 0 | 2 |
+| 16 | 3 |
+| 32 | 4 |
+| . | . |
+| . | . |
+| . | . |
+| 16,520 | 4097 (last line of file) |
 
 Example of a file containing ramp data for a 12-bit MSBjustified output:
 
@@ -311,9 +311,9 @@ success=0; fid=fopen(filename,'w'); dataLen=length(data); if (mod(dataLen,256) =
 
 ## Ordering Information
 
-| PART   | TEMP RAnGE   | PIn-PACKAGE   |
-|--------|--------------|---------------|
-| HSDCEP | 0°C to +35°C | BOARD         |
+| PART | TEMP RAnGE | PIn-PACKAGE |
+| - | - | - |
+| HSDCEP | 0°C to +35°C | BOARD |
 
 ## High-Speed Data Converter Evaluation
 
@@ -325,9 +325,9 @@ success=0; fid=fopen(filename,'w'); dataLen=length(data); if (mod(dataLen,256) =
 
 ## Revision History
 
-|   REVISIOn nUMBER | REVISIOn DATE   | DESCRIPTIOn     | PAGES ChAnGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 12/12           | Initial release | -               |
+| REVISIOn nUMBER | REVISIOn DATE | DESCRIPTIOn | PAGES ChAnGED |
+| - | - | - | - |
+| 0 | 12/12 | Initial release | - |
 
 <!-- image -->
 

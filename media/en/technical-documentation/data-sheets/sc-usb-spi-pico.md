@@ -13,22 +13,22 @@ RFPAL GUI installation package installs necessary drivers in order to work on Wi
 
 J1- RFPAL Interface
 
-|   PIN | DESCRIPTIONS            | CONNECTION TO RFPAL   |
-|-------|-------------------------|-----------------------|
-|     1 | WDT (Watch Dog Timer) * | J1-1 (TESTSEL2)**     |
-|     2 | Spare**                 | J1-2 (TESTSEL1)**     |
-|     3 | TESTSEL0                | J1-3 (TESTSEL0)       |
-|     4 | STATO                   | J1-4 (STATO_B)        |
-|     5 | TXENB                   | J1-5 (TXENB)          |
-|     6 | RESETN                  | J1-6 (RESETN)         |
-|     7 | GND                     | J1-7 (GND)            |
-|     8 | SSN                     | J1-8 (SSN)            |
-|     9 | GND                     | J1-9 (GND)            |
-|    10 | SDO                     | J1-10 (SDI)           |
-|    11 | GND                     | J1-11 (GND)           |
-|    12 | SDI                     | J1-12 (SDO_B)         |
-|    13 | GND                     | J1-13 (GND)           |
-|    14 | SCK                     | J1-14 (SCLK)          |
+| PIN | DESCRIPTIONS | CONNECTION TO RFPAL |
+| - | - | - |
+| 1 | WDT (Watch Dog Timer) * | J1-1 (TESTSEL2)** |
+| 2 | Spare** | J1-2 (TESTSEL1)** |
+| 3 | TESTSEL0 | J1-3 (TESTSEL0) |
+| 4 | STATO | J1-4 (STATO_B) |
+| 5 | TXENB | J1-5 (TXENB) |
+| 6 | RESETN | J1-6 (RESETN) |
+| 7 | GND | J1-7 (GND) |
+| 8 | SSN | J1-8 (SSN) |
+| 9 | GND | J1-9 (GND) |
+| 10 | SDO | J1-10 (SDI) |
+| 11 | GND | J1-11 (GND) |
+| 12 | SDI | J1-12 (SDO_B) |
+| 13 | GND | J1-13 (GND) |
+| 14 | SCK | J1-14 (SCLK) |
 
 Windows is a registered trademark and registered service mark of Microsoft Corporation.
 
@@ -44,8 +44,8 @@ Windows is a registered trademark and registered service mark of Microsoft Corpo
 
 ## Adapter Ordering Information
 
-| PART NUMBER     | DESCRIPTION                                                                      |
-|-----------------|----------------------------------------------------------------------------------|
+| PART NUMBER | DESCRIPTION |
+| - | - |
 | SC-USB-SPI-PICO | Adapter from USB to interface to the SC1905 and SC1894 serial parallel interface |
 
 <!-- image -->
@@ -54,9 +54,9 @@ Windows is a registered trademark and registered service mark of Microsoft Corpo
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 12/18           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

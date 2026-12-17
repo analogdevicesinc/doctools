@@ -7,12 +7,12 @@ The MAX14778 evaluation kit (EV kit) provides a proven design to evaluate the MA
 
 The EV kit PCB comes with a MAX14778ETP+ installed. Contact the factory for free samples.
 
-| DESIGNATIO N                  |   QTY | DESCRIPTION                                                         |
-|-------------------------------|-------|---------------------------------------------------------------------|
-| A0-A3, ACOM, B0-B3, BCOM, VDD |    11 | Small red test points                                               |
-| C1                            |     1 | 1 F F Q 10%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C105K    |
-| C2, C3                        |     2 | 0.1 F F Q 10%, 50V X5R ceramic capacitors (0603) TDK C1608X5R1H104K |
-| C4, C5                        |     0 | Not installed, ceramic capacitors (0603)                            |
+| DESIGNATIO N | QTY | DESCRIPTION |
+| - | - | - |
+| A0-A3, ACOM, B0-B3, BCOM, VDD | 11 | Small red test points |
+| C1 | 1 | 1 F F Q 10%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C105K |
+| C2, C3 | 2 | 0.1 F F Q 10%, 50V X5R ceramic capacitors (0603) TDK C1608X5R1H104K |
+| C4, C5 | 0 | Not installed, ceramic capacitors (0603) |
 
 ## MAX14778 Evaluation Kit
 
@@ -33,20 +33,20 @@ Ordering Information appears at end of data sheet.
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| GND           |     4 | Black test points                                                  |
-| JU1-JU6       |     6 | 3-pin headers                                                      |
-| R1, R2        |     0 | Not installed, resistors (2512)                                    |
-| U1            |     1 | Dual Q 25V 4:1 analog multiplexer (20 TQFN-EP*) Maxim MAX14778ETP+ |
-| -             |     6 | Shunts                                                             |
-| -             |     1 | PCB: MAX14778 EVALUATION KIT                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| GND | 4 | Black test points |
+| JU1-JU6 | 6 | 3-pin headers |
+| R1, R2 | 0 | Not installed, resistors (2512) |
+| U1 | 1 | Dual Q 25V 4:1 analog multiplexer (20 TQFN-EP*) Maxim MAX14778ETP+ |
+| - | 6 | Shunts |
+| - | 1 | PCB: MAX14778 EVALUATION KIT |
 
 ## Component Supplier
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| TDK Corp.  | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -84,20 +84,20 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Table 1. Jumper Descriptions (JU1-JU6)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                   |
-|----------|------------------|-------------------------------|
-| JU1      | 1-2              | MUX B enabled                 |
-| JU1      | 2-3*             | MUX B disabled                |
-| JU2      | 1-2              | B_ connects to BCOM (Table 3) |
-| JU2      | 2-3*             | B_ connects to BCOM (Table 3) |
-| JU3      | 1-2              | B_ connects to BCOM (Table 3) |
-| JU3      | 2-3*             | B_ connects to BCOM (Table 3) |
-| JU4      | 1-2              | MUX A enabled                 |
-| JU4      | 2-3*             | MUX A disabled                |
-| JU5      | 1-2              | A_ connects to ACOM (Table 2) |
-| JU5      | 2-3*             | A_ connects to ACOM (Table 2) |
-| JU6      | 1-2              | A_ connects to ACOM (Table 2) |
-| JU6      | 2-3*             | A_ connects to ACOM (Table 2) |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | MUX B enabled |
+| JU1 | 2-3* | MUX B disabled |
+| JU2 | 1-2 | B_ connects to BCOM (Table 3) |
+| JU2 | 2-3* | B_ connects to BCOM (Table 3) |
+| JU3 | 1-2 | B_ connects to BCOM (Table 3) |
+| JU3 | 2-3* | B_ connects to BCOM (Table 3) |
+| JU4 | 1-2 | MUX A enabled |
+| JU4 | 2-3* | MUX A disabled |
+| JU5 | 1-2 | A_ connects to ACOM (Table 2) |
+| JU5 | 2-3* | A_ connects to ACOM (Table 2) |
+| JU6 | 1-2 | A_ connects to ACOM (Table 2) |
+| JU6 | 2-3* | A_ connects to ACOM (Table 2) |
 
 <!-- image -->
 
@@ -131,23 +131,23 @@ Jumpers  JU1,  JU2,  and  JU3  control  the  operation  for MUX B. JU1 enables/d
 
 ## Table 3. MUX B Routing Configuration (JU1, JU2, JU3)
 
-| SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | ACOM CONNECTED TO   |
-|------------------|------------------|------------------|---------------------|
-| JU4 (ENA)        | JU5 (SA1)        | JU6 (SA0)        | ACOM CONNECTED TO   |
-| 1-2              | 2-3              | 2-3              | A0                  |
-| 1-2              | 2-3              | 1-2              | A1                  |
-| 1-2              | 1-2              | 2-3              | A2                  |
-| 1-2              | 1-2              | 1-2              | A3                  |
-| 2-3              | X                | X                | Switch is open      |
+| SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | ACOM CONNECTED TO |
+| - | - | - | - |
+| JU4 (ENA) | JU5 (SA1) | JU6 (SA0) | ACOM CONNECTED TO |
+| 1-2 | 2-3 | 2-3 | A0 |
+| 1-2 | 2-3 | 1-2 | A1 |
+| 1-2 | 1-2 | 2-3 | A2 |
+| 1-2 | 1-2 | 1-2 | A3 |
+| 2-3 | X | X | Switch is open |
 
-| SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | BCOM CONNECTED TO   |
-|------------------|------------------|------------------|---------------------|
-| JU1 (ENB)        | JU2 (SB1)        | JU3 (SB0)        | BCOM CONNECTED TO   |
-| 1-2              | 2-3              | 2-3              | B0                  |
-| 1-2              | 2-3              | 1-2              | B1                  |
-| 1-2              | 1-2              | 2-3              | B2                  |
-| 1-2              | 1-2              | 1-2              | B3                  |
-| 2-3              | X                | X                | Switch is open      |
+| SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | BCOM CONNECTED TO |
+| - | - | - | - |
+| JU1 (ENB) | JU2 (SB1) | JU3 (SB0) | BCOM CONNECTED TO |
+| 1-2 | 2-3 | 2-3 | B0 |
+| 1-2 | 2-3 | 1-2 | B1 |
+| 1-2 | 1-2 | 2-3 | B2 |
+| 1-2 | 1-2 | 1-2 | B3 |
+| 2-3 | X | X | Switch is open |
 
 X = Don't care. X = Don't care.
 
@@ -197,8 +197,8 @@ Figure 5. MAX14778 EV Kit Component Placement-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14778EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -207,9 +207,9 @@ Figure 5. MAX14778 EV Kit Component Placement-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/12 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

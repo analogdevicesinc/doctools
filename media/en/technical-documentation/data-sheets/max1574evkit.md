@@ -5,18 +5,18 @@ The MAX1574 evaluation kit (EV kit) is a fully assembled and tested circuit for 
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE          |
-|--------------|------------------|---------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1574EVKIT | 0 ° C to +70 ° C | 10 TDFN (3mm x 3mm) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                |
-|---------------|-------|------------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 0.22µF ± 10%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J224K Taiyo Yuden JMK105BJ224KV or equivalent |
-| C2, C3        |     2 | 1µF ± 20%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105M Panasonic ECJ0EB0J105M or equivalent      |
-| C4            |     1 | 2.2µF ± 10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225K Panasonic ECJ1VB0J225K or equivalent     |
-| C5            |     1 | 1000pF ± 10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E102K or equivalent                            |
-| C6            |     1 | 0.15µF ± 10%, X7R ceramic capacitor (0402) TDK C1005X5R0J154K or equivalent                                |
-| D1, D2, D3    |     3 | White surface-mount right-angle LEDs Nichia NSCW215T                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.22µF ± 10%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J224K Taiyo Yuden JMK105BJ224KV or equivalent |
+| C2, C3 | 2 | 1µF ± 20%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105M Panasonic ECJ0EB0J105M or equivalent |
+| C4 | 1 | 2.2µF ± 10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225K Panasonic ECJ1VB0J225K or equivalent |
+| C5 | 1 | 1000pF ± 10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E102K or equivalent |
+| C6 | 1 | 0.15µF ± 10%, X7R ceramic capacitor (0402) TDK C1005X5R0J154K or equivalent |
+| D1, D2, D3 | 3 | White surface-mount right-angle LEDs Nichia NSCW215T |
 
 <!-- image -->
 
@@ -35,23 +35,23 @@ The MAX1574 evaluation kit (EV kit) is a fully assembled and tested circuit for 
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                 |
-|---------------|-------|-------------------------------------------------------------|
-| D4            |     1 | Diode (SOD-323) Central Semiconductor CMDD4448              |
-| JU1           |     1 | 3-pin header                                                |
-| JU2           |     1 | Not installed, PC board short                               |
-| JU3           |     0 | Not installed, PC board open                                |
-| R1            |     1 | 13.7k Ω ± 1% resistor (0402)                                |
-| R2            |     1 | 4.42k Ω ± 1% resistor (0402)                                |
-| R3            |     1 | 10k Ω ± 5% resistor (0402)                                  |
-| R4            |     1 | 1 Ω ± 5% resistor (0805)                                    |
-| S1            |     1 | Momentary pushbutton switch Panasonic EVQ-PHP03T            |
-| S2            |     1 | DPDT, vertical 9mm x 3.5mm slide switch Panasonic ESD11V220 |
-| U1            |     1 | Maxim MAX1574ETB (10 TDFN 3mm x 3mm)                        |
-| U2            |     1 | MAX6816EUS-T (4-pin SOT143)                                 |
-| U3            |     1 | MAX6422XS23-T (4-pin SC70)                                  |
-| -             |     1 | MAX1574 EV kit PC board                                     |
-| -             |     1 | Shunt, 2 position                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D4 | 1 | Diode (SOD-323) Central Semiconductor CMDD4448 |
+| JU1 | 1 | 3-pin header |
+| JU2 | 1 | Not installed, PC board short |
+| JU3 | 0 | Not installed, PC board open |
+| R1 | 1 | 13.7k Ω ± 1% resistor (0402) |
+| R2 | 1 | 4.42k Ω ± 1% resistor (0402) |
+| R3 | 1 | 10k Ω ± 5% resistor (0402) |
+| R4 | 1 | 1 Ω ± 5% resistor (0805) |
+| S1 | 1 | Momentary pushbutton switch Panasonic EVQ-PHP03T |
+| S2 | 1 | DPDT, vertical 9mm x 3.5mm slide switch Panasonic ESD11V220 |
+| U1 | 1 | Maxim MAX1574ETB (10 TDFN 3mm x 3mm) |
+| U2 | 1 | MAX6816EUS-T (4-pin SOT143) |
+| U3 | 1 | MAX6422XS23-T (4-pin SC70) |
+| - | 1 | MAX1574 EV kit PC board |
+| - | 1 | Shunt, 2 position |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -63,16 +63,16 @@ Maxim Integrated Products
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | WEBSITE               |
-|-------------|--------------|-----------------------|
-| Central     | 631-435-1110 | www.centralsemi.com   |
-| Kamaya      | 260-489-1533 | www.kamaya.com        |
-| Murata      | 814-237-1431 | www.murata.com        |
-| Nichia      | 248-352-6575 | www.nichia.com        |
-| Panasonic   | 714-373-7939 | www.panasonic.com     |
-| Taiyo Yuden | 408-573-4150 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | www.component.tdk.com |
-| Vishay      | 402-563-6866 | www.vishay.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central | 631-435-1110 | www.centralsemi.com |
+| Kamaya | 260-489-1533 | www.kamaya.com |
+| Murata | 814-237-1431 | www.murata.com |
+| Nichia | 248-352-6575 | www.nichia.com |
+| Panasonic | 714-373-7939 | www.panasonic.com |
+| Taiyo Yuden | 408-573-4150 | www.t-yuden.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX1574 when contacting these component suppliers.
 

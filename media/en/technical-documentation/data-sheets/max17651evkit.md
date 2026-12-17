@@ -110,20 +110,20 @@ Example: T A\_MAX = +70°C, V IN  = 24V, V OUT = 5V.
 
 ## Table 1. Enable Control (EN)
 
-| JU1 SHUNT POSITION   | EN PIN           | OUTPUT   |
-|----------------------|------------------|----------|
-| 1-2*                 | Connected to VIN | Enabled  |
-| 2-3                  | Connected to GND | Disabled |
+| JU1 SHUNT POSITION | EN PIN | OUTPUT |
+| - | - | - |
+| 1-2* | Connected to VIN | Enabled |
+| 2-3 | Connected to GND | Disabled |
 
 *Default position.
 
 ## Table 2. Output Voltage
 
-| OUTPUT VOLTAGE                 | PLACE SHUNT ON   |
-|--------------------------------|------------------|
-| V OUT = 5V                     | JU2*             |
-| V OUT = 3.3V                   | JU3              |
-| V OUT = Other than 5V and 3.3V | JU4              |
+| OUTPUT VOLTAGE | PLACE SHUNT ON |
+| - | - |
+| V OUT = 5V | JU2* |
+| V OUT = 3.3V | JU3 |
+| V OUT = Other than 5V and 3.3V | JU4 |
 
 *Default position.
 
@@ -167,37 +167,37 @@ Figure 6. Input Voltage Step (6V to 14V) Response
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE                      |
-|-----------------|------------------------------|
-| Murata Americas | www.murata.com               |
-| Panasonic       | www.industrial.panasonic.com |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
+| Panasonic | www.industrial.panasonic.com |
 
 ## MAX17651 EV Kit Bill of Materials
 
-|   Serial No. | Description                                                            |   Quantity | Designator       | Part Number             |
-|--------------|------------------------------------------------------------------------|------------|------------------|-------------------------|
-|            1 | 10 μ F, 80V electroly�c capacitor (6.6mm x 6.6mm)                      |          1 | C1*              | PANASONIC EEE-FK1K100XP |
-|            2 | 0.1 μ F ±10%, 100V X7R ceramic capacitor (0603)                        |          1 | C2               | MURATA GRM188R72A104K   |
-|            3 | 4.7 μ F ±10%, 10V X7R ceramic capacitor (0805)                         |          1 | C3               | Murata GRM21BR71A475K   |
-|            4 | Not installed, OPEN (0805)                                             |          0 | C4               |                         |
-|            5 | 3-pin headers                                                          |          1 | JU1              | Sullins:GRPB031VWVN-RC  |
-|            6 | 2-pin headers                                                          |          3 | JU2-JU4          | Sullins: GRPB021VWVN-RC |
-|            7 | 432k ohm ±1%, resistor (0402)                                          |          1 | R1               |                         |
-|            8 | 59k ohm ±1%, resistor (0402)                                           |          1 | R2               |                         |
-|            9 | 267k ohm ±1%, resistor (0402)                                          |          1 | R3               |                         |
-|           10 | Not installed                                                          |          1 | R4               |                         |
-|           11 | 100k ohm ±1%, resistor (0402)                                          |          1 | R5               |                         |
-|           12 | Not installed                                                          |          1 | R6               |                         |
-|           13 | 60V, 100mA, ultra-low quiescent current, Linear regulator MAX17651AZT+ |          1 | U1               | MAX17651AZT+            |
-|           14 | Shunt                                                                  |          4 | See Jumper Table | SULLINS NPB02SVAN-RC    |
+| Serial No. | Description | Quantity | Designator | Part Number |
+| - | - | - | - | - |
+| 1 | 10 μ F, 80V electroly�c capacitor (6.6mm x 6.6mm) | 1 | C1* | PANASONIC EEE-FK1K100XP |
+| 2 | 0.1 μ F ±10%, 100V X7R ceramic capacitor (0603) | 1 | C2 | MURATA GRM188R72A104K |
+| 3 | 4.7 μ F ±10%, 10V X7R ceramic capacitor (0805) | 1 | C3 | Murata GRM21BR71A475K |
+| 4 | Not installed, OPEN (0805) | 0 | C4 |  |
+| 5 | 3-pin headers | 1 | JU1 | Sullins:GRPB031VWVN-RC |
+| 6 | 2-pin headers | 3 | JU2-JU4 | Sullins: GRPB021VWVN-RC |
+| 7 | 432k ohm ±1%, resistor (0402) | 1 | R1 |  |
+| 8 | 59k ohm ±1%, resistor (0402) | 1 | R2 |  |
+| 9 | 267k ohm ±1%, resistor (0402) | 1 | R3 |  |
+| 10 | Not installed | 1 | R4 |  |
+| 11 | 100k ohm ±1%, resistor (0402) | 1 | R5 |  |
+| 12 | Not installed | 1 | R6 |  |
+| 13 | 60V, 100mA, ultra-low quiescent current, Linear regulator MAX17651AZT+ | 1 | U1 | MAX17651AZT+ |
+| 14 | Shunt | 4 | See Jumper Table | SULLINS NPB02SVAN-RC |
 
-| Jumper Table   | Jumper Table   |
-|----------------|----------------|
-| JUMPER         | SHUNT POSITION |
-| JU1            | 1 -2           |
-| JU2            | 1 -2           |
-| JU3            | OPEN           |
-| JU4            | OPEN           |
+| Jumper Table | Jumper Table |
+| - | - |
+| JUMPER | SHUNT POSITION |
+| JU1 | 1 -2 |
+| JU2 | 1 -2 |
+| JU3 | OPEN |
+| JU4 | OPEN |
 
 │
 
@@ -205,8 +205,8 @@ Evaluates: MAX17651
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17651EVKIT# | EV KIT |
 
 #Denotes RoHS compliant.
@@ -253,10 +253,10 @@ MAX17651 EV Kit PCB Layout-Bottom Mask
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                 | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 2/16            | Initial release                                                                                                             | -               |
-|                 1 | 7/21            | Updated Available Output Current Calculation section and Table 2; added Bill of Materials, Schematic, and PCB layout images | 2, 5-8          |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/16 | Initial release | - |
+| 1 | 7/21 | Updated Available Output Current Calculation section and Table 2; added Bill of Materials, Schematic, and PCB layout images | 2, 5-8 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

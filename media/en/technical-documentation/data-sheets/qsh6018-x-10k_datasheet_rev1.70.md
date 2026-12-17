@@ -34,45 +34,45 @@ QSH6018-x-10k is a NEMA24 (60mm) 2-phase stepper motor including a small size op
 
 ## Contents
 
-| 1 Order Codes                                                                                                                                                  | 1 Order Codes                                                                                                                                                  | 1 Order Codes                                                                                                                                                  | 3     |
-|----------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|
-| 2 Motor Speci/uniFB01cations and Characteristics 2.1 Technical and Mechanical Parameters                                                                       | 2 Motor Speci/uniFB01cations and Characteristics 2.1 Technical and Mechanical Parameters                                                                       | 2 Motor Speci/uniFB01cations and Characteristics 2.1 Technical and Mechanical Parameters                                                                       | 4     |
-|                                                                                                                                                                | . .                                                                                                                                                            | . .                                                                                                                                                            | 4     |
-| 2.2                                                                                                                                                            | . Torque-Speed Diagrams . . . . . . . . . . . . . . . . .                                                                                                      | . Torque-Speed Diagrams . . . . . . . . . . . . . . . . .                                                                                                      | 5     |
-|                                                                                                                                                                | 2.2.1                                                                                                                                                          | QSH6018-65-28-210-10k                                                                                                                                          | 5 6   |
-| 2.2.2 QSH6018-86-28-310-10k . . . 2.2.3 QSH6018-86-90-300-10k . . . 3 Technical Speci/uniFB01cations of the Encoders 3.1 Electrical Encoder Parameters . . . . | 2.2.2 QSH6018-86-28-310-10k . . . 2.2.3 QSH6018-86-90-300-10k . . . 3 Technical Speci/uniFB01cations of the Encoders 3.1 Electrical Encoder Parameters . . . . | 2.2.2 QSH6018-86-28-310-10k . . . 2.2.3 QSH6018-86-90-300-10k . . . 3 Technical Speci/uniFB01cations of the Encoders 3.1 Electrical Encoder Parameters . . . . | 7     |
-|                                                                                                                                                                |                                                                                                                                                                |                                                                                                                                                                | 6     |
-|                                                                                                                                                                |                                                                                                                                                                |                                                                                                                                                                | 7     |
-| 3.2 3.3                                                                                                                                                        | Mechanical Encoder Parameters . . Environmental Encoder Parameters                                                                                             | Mechanical Encoder Parameters . . Environmental Encoder Parameters                                                                                             | 7     |
-|                                                                                                                                                                |                                                                                                                                                                |                                                                                                                                                                | 7     |
-|                                                                                                                                                                | . . . . . . . . . . . . . . . . . .                                                                                                                            | . . . . . . . . . . . . . . . . . .                                                                                                                            |       |
-| 4 Connectors and Signals .                                                                                                                                     | 4 Connectors and Signals .                                                                                                                                     | 4 Connectors and Signals .                                                                                                                                     | 8     |
-| 4.1                                                                                                                                                            | Motor Connector . . . . .                                                                                                                                      | Motor Connector . . . . .                                                                                                                                      | 8 9   |
-| 4.2 4.3                                                                                                                                                        | . . . . . . . . . . . . . . . . . Encoder Connector . . . . . . . . . . . . . . . . . . . . . .                                                                | . . . . . . . . . . . . . . . . . Encoder Connector . . . . . . . . . . . . . . . . . . . . . .                                                                |       |
-|                                                                                                                                                                | . . . . . . . Wave Form . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                    | . . . . . . . Wave Form . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                    | 10    |
-|                                                                                                                                                                |                                                                                                                                                                |                                                                                                                                                                | 10    |
-| 5 Mechanical Drawings                                                                                                                                          | 5 Mechanical Drawings                                                                                                                                          | 5 Mechanical Drawings                                                                                                                                          |       |
-| 6 Considerations for Operation                                                                                                                                 | 6 Considerations for Operation                                                                                                                                 | 6 Considerations for Operation                                                                                                                                 | 12 12 |
-| 6.1                                                                                                                                                            | Choosing the best Fitting Motor for an Application . . . . . . . . . 6.1.1 Determining the Maximum Torque Required . . . . . . .                               | Choosing the best Fitting Motor for an Application . . . . . . . . . 6.1.1 Determining the Maximum Torque Required . . . . . . .                               | 12    |
-| 6.2                                                                                                                                                            | Motor Current Settings . . . . . . . . . . . . . . . .                                                                                                         | Motor Current Settings . . . . . . . . . . . . . . . .                                                                                                         | 12    |
-|                                                                                                                                                                | . . . 6.2.1 Choosing the Optimum Current Setting . . . . . . . .                                                                                               | . . . 6.2.1 Choosing the Optimum Current Setting . . . . . . . .                                                                                               | 13    |
-|                                                                                                                                                                | 6.2.2 Choosing the Standby Current Setting Motor Driver Supply Voltage . . . . . . . . . . .                                                                   | 6.2.2 Choosing the Standby Current Setting Motor Driver Supply Voltage . . . . . . . . . . .                                                                   | 13    |
-| 6.3                                                                                                                                                            |                                                                                                                                                                |                                                                                                                                                                | 14    |
-| 6.4                                                                                                                                                            | 6.3.1 Determining if the Given Driver Voltage Back EMF (BEMF) . . . . . . . . . . . . . . . . . . .                                                            | 6.3.1 Determining if the Given Driver Voltage Back EMF (BEMF) . . . . . . . . . . . . . . . . . . .                                                            | 14 15 |
-| 6.5                                                                                                                                                            | Scheme . . . . .                                                                                                                                               | Scheme . . . . .                                                                                                                                               | 15    |
-|                                                                                                                                                                | Choosing the Commutation 6.5.1 Fullstepping . . . . .                                                                                                          | Choosing the Commutation 6.5.1 Fullstepping . . . . .                                                                                                          | 16    |
-| 7                                                                                                                                                              | Figures Index                                                                                                                                                  | Figures Index                                                                                                                                                  | 17    |
-| 8 Tables 9                                                                                                                                                     | Index Supplemental Directives Producer Information . . . . .                                                                                                   | Index Supplemental Directives Producer Information . . . . .                                                                                                   | 18 19 |
-| 9.1 9.2 9.3                                                                                                                                                    | Copyright                                                                                                                                                      | Copyright                                                                                                                                                      | 19 19 |
-|                                                                                                                                                                | Trademark Designations and Symbols . . . . . . . . . . . . . .                                                                                                 | Trademark Designations and Symbols . . . . . . . . . . . . . .                                                                                                 |       |
-| 9.4 9.5                                                                                                                                                        | . . . . . Systems . . . . .                                                                                                                                    | . . . . . Systems . . . . .                                                                                                                                    | 19    |
-|                                                                                                                                                                | . . . . . . . . . . . . . .                                                                                                                                    | . . . . . . . . . . . . . .                                                                                                                                    | 19    |
-|                                                                                                                                                                | Target User . . . . . . . . . Disclaimer: Life Support                                                                                                         | Target User . . . . . . . . . Disclaimer: Life Support                                                                                                         | 19    |
-| 9.6                                                                                                                                                            | . .                                                                                                                                                            | . .                                                                                                                                                            | 19    |
-| 9.7                                                                                                                                                            | Disclaimer: Intended Use . . Tools                                                                                                                             | .                                                                                                                                                              | 20    |
-|                                                                                                                                                                | Collateral Documents & . . . . .                                                                                                                               | Collateral Documents & . . . . .                                                                                                                               | 21 21 |
-| 10 Revision History                                                                                                                                            | 10 Revision History                                                                                                                                            | 10 Revision History                                                                                                                                            | 21    |
-| 10.1 Hardware Revision 10.2 Document Revision                                                                                                                  | 10.1 Hardware Revision 10.2 Document Revision                                                                                                                  | . . . . . . . . . . .                                                                                                                                          |       |
+| 1 Order Codes | 1 Order Codes | 1 Order Codes | 3 |
+| - | - | - | - |
+| 2 Motor Speci/uniFB01cations and Characteristics 2.1 Technical and Mechanical Parameters | 2 Motor Speci/uniFB01cations and Characteristics 2.1 Technical and Mechanical Parameters | 2 Motor Speci/uniFB01cations and Characteristics 2.1 Technical and Mechanical Parameters | 4 |
+|  | . . | . . | 4 |
+| 2.2 | . Torque-Speed Diagrams . . . . . . . . . . . . . . . . . | . Torque-Speed Diagrams . . . . . . . . . . . . . . . . . | 5 |
+|  | 2.2.1 | QSH6018-65-28-210-10k | 5 6 |
+| 2.2.2 QSH6018-86-28-310-10k . . . 2.2.3 QSH6018-86-90-300-10k . . . 3 Technical Speci/uniFB01cations of the Encoders 3.1 Electrical Encoder Parameters . . . . | 2.2.2 QSH6018-86-28-310-10k . . . 2.2.3 QSH6018-86-90-300-10k . . . 3 Technical Speci/uniFB01cations of the Encoders 3.1 Electrical Encoder Parameters . . . . | 2.2.2 QSH6018-86-28-310-10k . . . 2.2.3 QSH6018-86-90-300-10k . . . 3 Technical Speci/uniFB01cations of the Encoders 3.1 Electrical Encoder Parameters . . . . | 7 |
+|  |  |  | 6 |
+|  |  |  | 7 |
+| 3.2 3.3 | Mechanical Encoder Parameters . . Environmental Encoder Parameters | Mechanical Encoder Parameters . . Environmental Encoder Parameters | 7 |
+|  |  |  | 7 |
+|  | . . . . . . . . . . . . . . . . . . | . . . . . . . . . . . . . . . . . . |  |
+| 4 Connectors and Signals . | 4 Connectors and Signals . | 4 Connectors and Signals . | 8 |
+| 4.1 | Motor Connector . . . . . | Motor Connector . . . . . | 8 9 |
+| 4.2 4.3 | . . . . . . . . . . . . . . . . . Encoder Connector . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . . . . . . . . . Encoder Connector . . . . . . . . . . . . . . . . . . . . . . |  |
+|  | . . . . . . . Wave Form . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . Wave Form . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 10 |
+|  |  |  | 10 |
+| 5 Mechanical Drawings | 5 Mechanical Drawings | 5 Mechanical Drawings |  |
+| 6 Considerations for Operation | 6 Considerations for Operation | 6 Considerations for Operation | 12 12 |
+| 6.1 | Choosing the best Fitting Motor for an Application . . . . . . . . . 6.1.1 Determining the Maximum Torque Required . . . . . . . | Choosing the best Fitting Motor for an Application . . . . . . . . . 6.1.1 Determining the Maximum Torque Required . . . . . . . | 12 |
+| 6.2 | Motor Current Settings . . . . . . . . . . . . . . . . | Motor Current Settings . . . . . . . . . . . . . . . . | 12 |
+|  | . . . 6.2.1 Choosing the Optimum Current Setting . . . . . . . . | . . . 6.2.1 Choosing the Optimum Current Setting . . . . . . . . | 13 |
+|  | 6.2.2 Choosing the Standby Current Setting Motor Driver Supply Voltage . . . . . . . . . . . | 6.2.2 Choosing the Standby Current Setting Motor Driver Supply Voltage . . . . . . . . . . . | 13 |
+| 6.3 |  |  | 14 |
+| 6.4 | 6.3.1 Determining if the Given Driver Voltage Back EMF (BEMF) . . . . . . . . . . . . . . . . . . . | 6.3.1 Determining if the Given Driver Voltage Back EMF (BEMF) . . . . . . . . . . . . . . . . . . . | 14 15 |
+| 6.5 | Scheme . . . . . | Scheme . . . . . | 15 |
+|  | Choosing the Commutation 6.5.1 Fullstepping . . . . . | Choosing the Commutation 6.5.1 Fullstepping . . . . . | 16 |
+| 7 | Figures Index | Figures Index | 17 |
+| 8 Tables 9 | Index Supplemental Directives Producer Information . . . . . | Index Supplemental Directives Producer Information . . . . . | 18 19 |
+| 9.1 9.2 9.3 | Copyright | Copyright | 19 19 |
+|  | Trademark Designations and Symbols . . . . . . . . . . . . . . | Trademark Designations and Symbols . . . . . . . . . . . . . . |  |
+| 9.4 9.5 | . . . . . Systems . . . . . | . . . . . Systems . . . . . | 19 |
+|  | . . . . . . . . . . . . . . | . . . . . . . . . . . . . . | 19 |
+|  | Target User . . . . . . . . . Disclaimer: Life Support | Target User . . . . . . . . . Disclaimer: Life Support | 19 |
+| 9.6 | . . | . . | 19 |
+| 9.7 | Disclaimer: Intended Use . . Tools | . | 20 |
+|  | Collateral Documents & . . . . . | Collateral Documents & . . . . . | 21 21 |
+| 10 Revision History | 10 Revision History | 10 Revision History | 21 |
+| 10.1 Hardware Revision 10.2 Document Revision | 10.1 Hardware Revision 10.2 Document Revision | . . . . . . . . . . . |  |
 
 <!-- image -->
 
@@ -80,10 +80,10 @@ QSH6018-x-10k is a NEMA24 (60mm) 2-phase stepper motor including a small size op
 
 Order Code
 
-| QSH6018-65-28-210-10k   | QSH6018-65-28-210-10000-AT   | Motor + Encoder Module, NEMA24 2- phase stepper motor (2.8A / 2.1Nm) with incremental encoder kit, resolution of 625lpr (40.000cpr), ABN, TTL                              | 60x60x87.6   |
-|-------------------------|------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------|
-| QSH6018-86-28-310-10k   | QSH6018-86-28-310-10000-AT   | Motor + Encoder Module, NEMA24 2- phase stepper motor (2.8A / 3.1Nm) with incremental encoder kit, resolution of 625lpr (40.000cpr), ABN, TTL                              | 60x60x108.6  |
-| QSH6018-86-90-300-10k   | QSH6018-86-90-300-10000-AT   | Motor + Encoder Module, NEMA24 2- phase stepper motor (9.0A / 3.0Nm) with high current winding, with incremental en- coder kit, resolution of 625lpr (40.000cpr), ABN, TTL | 60x60x108.6  |
+| QSH6018-65-28-210-10k | QSH6018-65-28-210-10000-AT | Motor + Encoder Module, NEMA24 2- phase stepper motor (2.8A / 2.1Nm) with incremental encoder kit, resolution of 625lpr (40.000cpr), ABN, TTL | 60x60x87.6 |
+| - | - | - | - |
+| QSH6018-86-28-310-10k | QSH6018-86-28-310-10000-AT | Motor + Encoder Module, NEMA24 2- phase stepper motor (2.8A / 3.1Nm) with incremental encoder kit, resolution of 625lpr (40.000cpr), ABN, TTL | 60x60x108.6 |
+| QSH6018-86-90-300-10k | QSH6018-86-90-300-10000-AT | Motor + Encoder Module, NEMA24 2- phase stepper motor (9.0A / 3.0Nm) with high current winding, with incremental en- coder kit, resolution of 625lpr (40.000cpr), ABN, TTL | 60x60x108.6 |
 
 Old Order Code
 
@@ -115,28 +115,28 @@ The main characteristics are:
 
 Speci/uniFB01cations
 
-|                                      |           | 65-28-210   | 86-28-310   | 86-90-300   |
-|--------------------------------------|-----------|-------------|-------------|-------------|
-| Rated Voltage                        | V         | 3.36        | 4.17        | 2.1         |
-| Rated Phase Current (nominal)        | A         | 2.8         | 2.8         | 9.0         |
-| Rated Phase Current (max. continues) | A         | 3.0         | 3.0         | 9.0         |
-| Phase Resistance at 20°C             | Ω         | 1.2         | 1.5         | 0.15        |
-| Phase Inductance (typ.)              | mH        | 4.6         | 6.8         | 0.6         |
-| Holding Torque                       | Nm(oz in) | 2.1 (297)   | 3.1 (439)   | 3.0         |
-| Rotor Inertia                        | g cm 2    | 570         | 840         | 840         |
-| Weight (Mass)                        | Kg        | 1.2         | 1.4         | 1.4         |
-| Insulation Class (130°)              |           | B           | B           | B           |
-| Insulation Resistance                | Ω         | 100M        | 100M        | 100M        |
-| Dialectic Strength (for one minute)  | VAC       | 500         | 500         | 500         |
-| Max applicable Voltage               | V         | 75          | 75          | 75          |
-| Step Angle                           | °         | 1.8         | 1.8         | 1.8         |
-| Step angle Accuracy (max.)           | %         | 5           | 5           | 5           |
-| Flange Size (max.)                   | mm        | 60.5        | 60.5        | 60.5        |
-| Motor Length (max.)                  | mm        | 65          | 86          | 86          |
-| Axis Diameter                        | mm        | 7.5         | 7.5         | 7.5         |
-| Axis Length (typ.)                   | mm        | 22.4        | 22.4        | 22.4        |
-| Axis D-cut (0.5mm depth)             | mm        | 20.0        | 20.0        | 20.0        |
-| Shaft Radial Play (450g load)        | mm        | 0.02        | 0.02        | 0.02        |
+|  |  | 65-28-210 | 86-28-310 | 86-90-300 |
+| - | - | - | - | - |
+| Rated Voltage | V | 3.36 | 4.17 | 2.1 |
+| Rated Phase Current (nominal) | A | 2.8 | 2.8 | 9.0 |
+| Rated Phase Current (max. continues) | A | 3.0 | 3.0 | 9.0 |
+| Phase Resistance at 20°C | Ω | 1.2 | 1.5 | 0.15 |
+| Phase Inductance (typ.) | mH | 4.6 | 6.8 | 0.6 |
+| Holding Torque | Nm(oz in) | 2.1 (297) | 3.1 (439) | 3.0 |
+| Rotor Inertia | g cm 2 | 570 | 840 | 840 |
+| Weight (Mass) | Kg | 1.2 | 1.4 | 1.4 |
+| Insulation Class (130°) |  | B | B | B |
+| Insulation Resistance | Ω | 100M | 100M | 100M |
+| Dialectic Strength (for one minute) | VAC | 500 | 500 | 500 |
+| Max applicable Voltage | V | 75 | 75 | 75 |
+| Step Angle | ° | 1.8 | 1.8 | 1.8 |
+| Step angle Accuracy (max.) | % | 5 | 5 | 5 |
+| Flange Size (max.) | mm | 60.5 | 60.5 | 60.5 |
+| Motor Length (max.) | mm | 65 | 86 | 86 |
+| Axis Diameter | mm | 7.5 | 7.5 | 7.5 |
+| Axis Length (typ.) | mm | 22.4 | 22.4 | 22.4 |
+| Axis D-cut (0.5mm depth) | mm | 20.0 | 20.0 | 20.0 |
+| Shaft Radial Play (450g load) | mm | 0.02 | 0.02 | 0.02 |
 
 <!-- image -->
 
@@ -152,12 +152,12 @@ mm
 
 Table 2: Electrical and Mechanical Characteristics of Motor QSH6018XX-XX-XXX -10k
 
-| Maximum Radial Force (20mm off front)   | N       | 75        | 75        | 75        |
-|-----------------------------------------|---------|-----------|-----------|-----------|
-| Maximum Axial Force                     | N       | 15        | 15        | 15        |
-| Ambient Temperature                     | °C      | -20...+50 | -20...+50 | -20...+50 |
-| Temp Rise (rated current, 2phase on)    | °C max. | 80        | 80        | 80        |
-| Winding/Surface Thermal Time Constant   | min     | 34/40     | 40/47     | -         |
+| Maximum Radial Force (20mm off front) | N | 75 | 75 | 75 |
+| - | - | - | - | - |
+| Maximum Axial Force | N | 15 | 15 | 15 |
+| Ambient Temperature | °C | -20...+50 | -20...+50 | -20...+50 |
+| Temp Rise (rated current, 2phase on) | °C max. | 80 | 80 | 80 |
+| Winding/Surface Thermal Time Constant | min | 34/40 | 40/47 | - |
 
 ## 2.2 Torque-Speed Diagrams
 
@@ -199,16 +199,16 @@ Figure 3: QSH6018-86-90-300-10k velocity vs. torque characteristics
 
 Parameter
 
-| Supply voltage       | 4.5    | 5      | 5.5   | V          |
-|----------------------|--------|--------|-------|------------|
-| Supply current       |        |        | 110   | mA         |
-| Rise/fall time       |        |        | 10    | ns         |
-| Frequency            |        |        | 1500  | kHz        |
-| Output Voltage "'H"' | VCC-2V |        |       | V          |
-| Input Voltage "'L"'  |        |        | 0.5   | V          |
-| Max. output current  |        |        | 20    | mA         |
-| Disc lines           |        | 625    |       | lines      |
-| Resolution           |        | 40.000 |       | increments |
+| Supply voltage | 4.5 | 5 | 5.5 | V |
+| - | - | - | - | - |
+| Supply current |  |  | 110 | mA |
+| Rise/fall time |  |  | 10 | ns |
+| Frequency |  |  | 1500 | kHz |
+| Output Voltage "'H"' | VCC-2V |  |  | V |
+| Input Voltage "'L"' |  |  | 0.5 | V |
+| Max. output current |  |  | 20 | mA |
+| Disc lines |  | 625 |  | lines |
+| Resolution |  | 40.000 |  | increments |
 
 Min
 
@@ -220,24 +220,24 @@ Parameter
 
 Table 4: Mechanical Speci/uniFB01cations
 
-| Hollow Diameter (Symbol D in drawings)   | 6.35   |      | mm   |
-|------------------------------------------|--------|------|------|
-| Shaft Loading Axial                      |        | 50   | N    |
-| Shaft Loading Radial                     |        | 80   | N    |
-| Max. RPM                                 |        | 7500 | rpm  |
-| Net weight                               | 60     |      | g    |
+| Hollow Diameter (Symbol D in drawings) | 6.35 |  | mm |
+| - | - | - | - |
+| Shaft Loading Axial |  | 50 | N |
+| Shaft Loading Radial |  | 80 | N |
+| Max. RPM |  | 7500 | rpm |
+| Net weight | 60 |  | g |
 
 ## 3.3 Environmental Encoder Parameters
 
 Parameter
 
-| Operating Temperature   | -20 - +85°C                |
-|-------------------------|----------------------------|
-| Storage Temperature     | -20 - +85°C                |
-| Operating Humidityl     | RH 85% max, non collecting |
-| Shock                   | 490 m/s 2 , 3Dx2 times     |
-| Vibration               | 1.2mm, 10-55kHz, 3Dx30min  |
-| Protection              | IP40                       |
+| Operating Temperature | -20 - +85°C |
+| - | - |
+| Storage Temperature | -20 - +85°C |
+| Operating Humidityl | RH 85% max, non collecting |
+| Shock | 490 m/s 2 , 3Dx2 times |
+| Vibration | 1.2mm, 10-55kHz, 3Dx30min |
+| Protection | IP40 |
 
 Typ
 
@@ -269,11 +269,11 @@ Wire Type
 
 Signal Name
 
-| Black   | UL1430 AWG22   | Coil A / Motor coil A pin 1   |
-|---------|----------------|-------------------------------|
-| Green   | UL1430 AWG22   | Coil -A / Motor coil A pin 2  |
-| Red     | UL1430 AWG22   | Coil B / Motor coil B pin 1   |
-| Blue    | UL1430 AWG22   | Coil -B / Motor coil B pin 2  |
+| Black | UL1430 AWG22 | Coil A / Motor coil A pin 1 |
+| - | - | - |
+| Green | UL1430 AWG22 | Coil -A / Motor coil A pin 2 |
+| Red | UL1430 AWG22 | Coil B / Motor coil B pin 1 |
+| Blue | UL1430 AWG22 | Coil -B / Motor coil B pin 2 |
 
 Table 7: Connector and signals of motor
 
@@ -295,16 +295,16 @@ Signal Name
 
 Table 9: Connector and signals of the encoder
 
-|   1 | Red          | UL2517 AWG28      | VCC    |
-|-----|--------------|-------------------|--------|
-|   2 | Black        | UL2517 AWG28      | GND    |
-|   3 | White        | UL2517 AWG28      | A+     |
-|   4 | White/Black  | UL2517 AWG28Black | A-     |
-|   5 | Green        | UL2517 AWG28      | B+     |
-|   6 | Green/Black  | UL2517 AWG28      | B-     |
-|   7 | Yellow       | UL2517 AWG28      | Z+     |
-|   8 | Yellow/Black | UL2517 AWG28      | Z-     |
-|   9 | Blue         | UL2517 AWG28      | Shield |
+| 1 | Red | UL2517 AWG28 | VCC |
+| - | - | - | - |
+| 2 | Black | UL2517 AWG28 | GND |
+| 3 | White | UL2517 AWG28 | A+ |
+| 4 | White/Black | UL2517 AWG28Black | A- |
+| 5 | Green | UL2517 AWG28 | B+ |
+| 6 | Green/Black | UL2517 AWG28 | B- |
+| 7 | Yellow | UL2517 AWG28 | Z+ |
+| 8 | Yellow/Black | UL2517 AWG28 | Z- |
+| 9 | Blue | UL2517 AWG28 | Shield |
 
 The required encoder cable connector is a Molex type 5023800900 CLIK-MATE™crimp housing using Molex type 5023810000 CLIK-MATE™crimp terminals.
 
@@ -330,10 +330,10 @@ Motor Type
 
 Body Length
 
-| QSH6018-65-28-210-10k   | 65mm   |
-|-------------------------|--------|
-| QSH6018-86-28-310-10k   | 86mm   |
-| QSH6018-86-90-300-10k   | 86mm   |
+| QSH6018-65-28-210-10k | 65mm |
+| - | - |
+| QSH6018-86-28-310-10k | 86mm |
+| QSH6018-86-90-300-10k | 86mm |
 
 Table 11: Motor length
 
@@ -371,17 +371,17 @@ rated
 
 Percentage
 
-| current   | torque            | motor power dissipa- tion      |                                                                                          |
-|-----------|-------------------|--------------------------------|------------------------------------------------------------------------------------------|
-| 150%      | ≤ 150%            | 225%                           | Limit operation to a few seconds                                                         |
-| 125%      | 125%              | 156%                           | Operation possible for a limited time                                                    |
-| 100%      | 100%              | 100% = 2 ∗ I RMSRATED ∗ R COIL | Normal operation                                                                         |
-| 85%       | 85%               | 72%                            | Normal operation                                                                         |
-| 75%       | 75%               | 56%                            | Normal operation                                                                         |
-| 50%       | 50%               | 25%                            | Reduced microstep ex- actness due to torque reducing in the magni- tude of detent torque |
-| 38%       | 38%               | 14%                            | see above                                                                                |
-| 25%       | 25%               | 6%                             | see above                                                                                |
-| 0%        | see detent torque | 0%                             | Motor might lose posi- tion if the application's friction is too low                     |
+| current | torque | motor power dissipa- tion |  |
+| - | - | - | - |
+| 150% | ≤ 150% | 225% | Limit operation to a few seconds |
+| 125% | 125% | 156% | Operation possible for a limited time |
+| 100% | 100% | 100% = 2 ∗ I RMSRATED ∗ R COIL | Normal operation |
+| 85% | 85% | 72% | Normal operation |
+| 75% | 75% | 56% | Normal operation |
+| 50% | 50% | 25% | Reduced microstep ex- actness due to torque reducing in the magni- tude of detent torque |
+| 38% | 38% | 14% | see above |
+| 25% | 25% | 6% | see above |
+| 0% | see detent torque | 0% | Motor might lose posi- tion if the application's friction is too low |
 
 of motor
 
@@ -427,10 +427,10 @@ Comment
 
 Table 15: Driver supply voltage considerations
 
-| Minimum driver supply voltage       | 2 ∗ U COILNOM                        | Very limited motorvelocity. Only slow movement without torque reduction. Chopper noise might become audible.                                                                                                           |
-|-------------------------------------|--------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Optimum driver supply voltage       | ≥ 4 ∗ U COILNOM and ≤ 22 ∗ U COILNOM | Choose the best /uniFB01tting voltage in this range using the mo- tor torque curve and the driver data. You can scale the torque curve proportionally to the ac- tual driver supply voltage.                           |
-| Maximum rated driver supply voltage | 25 ∗ U COILNOM                       | When exceeding this value, the magnetic switching losses in the motor reach a relevant magni- tude and the motor might get too hot at nominal current. Thus there is nobene/uniFB01t in further rais- ing the voltage. |
+| Minimum driver supply voltage | 2 ∗ U COILNOM | Very limited motorvelocity. Only slow movement without torque reduction. Chopper noise might become audible. |
+| - | - | - |
+| Optimum driver supply voltage | ≥ 4 ∗ U COILNOM and ≤ 22 ∗ U COILNOM | Choose the best /uniFB01tting voltage in this range using the mo- tor torque curve and the driver data. You can scale the torque curve proportionally to the ac- tual driver supply voltage. |
+| Maximum rated driver supply voltage | 25 ∗ U COILNOM | When exceeding this value, the magnetic switching losses in the motor reach a relevant magni- tude and the motor might get too hot at nominal current. Thus there is nobene/uniFB01t in further rais- ing the voltage. |
 
 ## 6.3.1 Determining if the Given Driver Voltage is Su/uniFB03cient
 
@@ -472,11 +472,11 @@ Torque
 
 Table 17: Comparing microstepping and fullstepping
 
-| Fullstepping                                                    | 200steps per rota- tion                   | Low to very high. Skip resonance areas in low to medium velocity range   | Full torque if dampener used, otherwise re- duced torque in resonance area   | Audible noise and vibrations especially at low velocities             |
-|-----------------------------------------------------------------|-------------------------------------------|--------------------------------------------------------------------------|------------------------------------------------------------------------------|-----------------------------------------------------------------------|
-| Halfstepping                                                    | 200steps per rota- tion * 2               | Low to very high. Skip resonance areas in low to medium velocity range   | Full torque if dampener used, otherwise re- duced torque in resonance area   | Audible noise and vibrations especially at low velocities             |
-| Microstepping                                                   | 200 * (number of microsteps) per rotation | Low to high                                                              | Reduced torque at very high velocity                                         | Low noise, smooth motor behavior                                      |
-| Mixed: Microstep- ping and fullstep- ping for high ve- locities | 200 * (number of microsteps) per rotation | Low to very high                                                         | Full torque                                                                  | At high velocities, there is no audi- ble difference for fullstepping |
+| Fullstepping | 200steps per rota- tion | Low to very high. Skip resonance areas in low to medium velocity range | Full torque if dampener used, otherwise re- duced torque in resonance area | Audible noise and vibrations especially at low velocities |
+| - | - | - | - | - |
+| Halfstepping | 200steps per rota- tion * 2 | Low to very high. Skip resonance areas in low to medium velocity range | Full torque if dampener used, otherwise re- duced torque in resonance area | Audible noise and vibrations especially at low velocities |
+| Microstepping | 200 * (number of microsteps) per rotation | Low to high | Reduced torque at very high velocity | Low noise, smooth motor behavior |
+| Mixed: Microstep- ping and fullstep- ping for high ve- locities | 200 * (number of microsteps) per rotation | Low to very high | Full torque | At high velocities, there is no audi- ble difference for fullstepping |
 
 Microstepping gives the best performance for most applications and can be considered as state-of-the art. However, fullstepping allows some ten percent higher motor velocities, when compared to microstepping. Acombination of microstepping at low and medium velocities and fullstepping at high velocities gives best performance at all velocities and is most universal. Most Trinamic driver modules support all three modes.
 
@@ -496,11 +496,11 @@ Comment
 
 ## 7 Figures Index
 
-|    | torque characteristic . . . . . . . . . . vs.                                                                           | 5   |                                                                                                                        | the line driver outputs . . . . . . . . .   |
-|----|-------------------------------------------------------------------------------------------------------------------------|-----|------------------------------------------------------------------------------------------------------------------------|---------------------------------------------|
-|  2 | QSH6018-86-28-310-10k velocity torque characteristics . . . . . . . . .                                                 | 6   | Example wave form for CCW rotation Dimensions of motor & encoder kit                                                   | 9 10                                        |
-|  3 | QSH6018-86-90-300-10k velocity vs. torque characteristics . . . . . . . . . Lead wire con/uniFB01guration . . . . . . . | 6 8 | (all units = mm) . . . . . . . . . . . . . Length of motor wires/cables (all units = mm) . . . . . . . . . . . . . . . | 10                                          |
-|  4 | .                                                                                                                       |     |                                                                                                                        | 11                                          |
+|  | torque characteristic . . . . . . . . . . vs. | 5 |  | the line driver outputs . . . . . . . . . |
+| - | - | - | - | - |
+| 2 | QSH6018-86-28-310-10k velocity torque characteristics . . . . . . . . . | 6 | Example wave form for CCW rotation Dimensions of motor & encoder kit | 9 10 |
+| 3 | QSH6018-86-90-300-10k velocity vs. torque characteristics . . . . . . . . . Lead wire con/uniFB01guration . . . . . . . | 6 8 | (all units = mm) . . . . . . . . . . . . . Length of motor wires/cables (all units = mm) . . . . . . . . . . . . . . . | 10 |
+| 4 | . |  |  | 11 |
 
 and circuit diagram for
 
@@ -518,14 +518,14 @@ Connection
 
 ## 8 Tables Index
 
-|     |                                                                                  |       | 13 . . . . . . . .                                                     |    |
-|-----|----------------------------------------------------------------------------------|-------|------------------------------------------------------------------------|----|
-| 2   | Electrical and Mechanical Characteris- tics of Motor QSH6018- XX-XX-XXX -10k . . |       | Motor current settings . 15                                            | 13 |
-| 3   | Electrical Characteristics Encoder . Mechanical Speci/uniFB01cations . . . . .   | 5 7 7 | Driver supply voltage considerations 17 full-                          | 14 |
-| 4   | . .                                                                              | 8     | Comparing microstepping and stepping . . . . . . . . . . . . . . . . . | 16 |
-| 5 7 | Environmental Speci/uniFB01cations . . .                                         |       | Hardware Revision . .                                                  | 21 |
-|     | . . Connector and signals of motor Connector and signals of the                  | 8     | 18 . . . . . . . . . .                                                 |    |
-| 9   | . . . encoder                                                                    | 9     | 19 Document Revision . . . . . . . . . .                               | 21 |
+|  |  |  | 13 . . . . . . . . |  |
+| - | - | - | - | - |
+| 2 | Electrical and Mechanical Characteris- tics of Motor QSH6018- XX-XX-XXX -10k . . |  | Motor current settings . 15 | 13 |
+| 3 | Electrical Characteristics Encoder . Mechanical Speci/uniFB01cations . . . . . | 5 7 7 | Driver supply voltage considerations 17 full- | 14 |
+| 4 | . . | 8 | Comparing microstepping and stepping . . . . . . . . . . . . . . . . . | 16 |
+| 5 7 | Environmental Speci/uniFB01cations . . . |  | Hardware Revision . . | 21 |
+|  | . . Connector and signals of motor Connector and signals of the | 8 | 18 . . . . . . . . . . |  |
+| 9 | . . . encoder | 9 | 19 Document Revision . . . . . . . . . . | 21 |
 
 .
 
@@ -665,22 +665,22 @@ Date
 
 Author
 
-|   1.00 | 22.02.2019   | SK   | Initial release.                                                                                               |
-|--------|--------------|------|----------------------------------------------------------------------------------------------------------------|
-|    1.1 | 01.07.2019   | SK   | Added QSH6018-86-90-300-10000-AT. Removed starting torque from encoder parameters. Encoder kit has no bearing. |
-|    1.2 | 11.12.2019   | SK   | Motor wires type update to UL1430.                                                                             |
-|    1.3 | 23.04.2020   | SK   | Motor parameter table typo /uniFB01xed.                                                                        |
-|    1.4 | 11.08.2020   | SK   | Lpr parameter updated. Motor cable length information added. Thermal time constant added.                      |
-|    1.5 | 16.04.2021   | SK   | Order codes updated.                                                                                           |
-|    1.6 | 20.05.2021   | SK   | Torque test conditions updated.                                                                                |
-|    1.7 | 24.04.2023   | SK   | Typos and layout corrected.                                                                                    |
+| 1.00 | 22.02.2019 | SK | Initial release. |
+| - | - | - | - |
+| 1.1 | 01.07.2019 | SK | Added QSH6018-86-90-300-10000-AT. Removed starting torque from encoder parameters. Encoder kit has no bearing. |
+| 1.2 | 11.12.2019 | SK | Motor wires type update to UL1430. |
+| 1.3 | 23.04.2020 | SK | Motor parameter table typo /uniFB01xed. |
+| 1.4 | 11.08.2020 | SK | Lpr parameter updated. Motor cable length information added. Thermal time constant added. |
+| 1.5 | 16.04.2021 | SK | Order codes updated. |
+| 1.6 | 20.05.2021 | SK | Torque test conditions updated. |
+| 1.7 | 24.04.2023 | SK | Typos and layout corrected. |
 
 Description
 
 Table 18: Hardware Revision
 
-| 1.00   | 07.02.2019   | TMC   | Initial release   |
-|--------|--------------|-------|-------------------|
+| 1.00 | 07.02.2019 | TMC | Initial release |
+| - | - | - | - |
 
 Description
 

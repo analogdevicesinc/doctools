@@ -11,9 +11,9 @@ The MAX5065 also features a clock input (CLKIN) for synchronization to an extern
 
 ## Ordering Information
 
-| PART         | TEMP RANGE    | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX5065EVKIT | 0°C to +70°C* | 28 SSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX5065EVKIT | 0°C to +70°C* | 28 SSOP |
 
 - ♦ 10A Output Current
 - ♦ 250kHz Switching Frequency/Phase
@@ -23,17 +23,17 @@ The MAX5065 also features a clock input (CLKIN) for synchronization to an extern
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------|
-| C1            |     1 | 1µF ±10%, 16V X7R ceramic capacitor (0805) Kemet C0805C105K4RAC Murata GRM21BR71C105K     |
-| C2, C3, C13   |     3 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) Kemet C0402C104K8PAC Murata GRP155R61A104K  |
-| C4            |     1 | 470pF ±10%, 50V X7R ceramic capacitor (0402) Kemet C0402C471K5RAC Murata GRP155R71H471K   |
-| C5, C6        |     2 | 100pF ±5%, 50V C0G ceramic capacitors (0402) Kemet C0402C101J5GAC Murata GRP1555C1H101J   |
-| C7            |     1 | 4700pF ±10%, 50V X7R ceramic capacitor (0402) Kemet C0402C472K5RAC Murata GRP155R71H472K  |
-| C8, C9        |     2 | 0.01µF ±10%, 25V X7R ceramic capacitors (0402) Kemet C0402C103K3RAC Murata GRP155R71E103K |
-| C10           |     1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K                       |
-| C11           |     1 | 330µF ±20%, 2.5V, 9m Ω POSCAP Sanyo 2R5TPE330M9                                           |
-| C12           |     1 | 1000pF ±10%, 50V X7R ceramic capacitor (0402) Kemet C0402C102K5RAC Murata GRP155R71H102K  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ±10%, 16V X7R ceramic capacitor (0805) Kemet C0805C105K4RAC Murata GRM21BR71C105K |
+| C2, C3, C13 | 3 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) Kemet C0402C104K8PAC Murata GRP155R61A104K |
+| C4 | 1 | 470pF ±10%, 50V X7R ceramic capacitor (0402) Kemet C0402C471K5RAC Murata GRP155R71H471K |
+| C5, C6 | 2 | 100pF ±5%, 50V C0G ceramic capacitors (0402) Kemet C0402C101J5GAC Murata GRP1555C1H101J |
+| C7 | 1 | 4700pF ±10%, 50V X7R ceramic capacitor (0402) Kemet C0402C472K5RAC Murata GRP155R71H472K |
+| C8, C9 | 2 | 0.01µF ±10%, 25V X7R ceramic capacitors (0402) Kemet C0402C103K3RAC Murata GRP155R71E103K |
+| C10 | 1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
+| C11 | 1 | 330µF ±20%, 2.5V, 9m Ω POSCAP Sanyo 2R5TPE330M9 |
+| C12 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0402) Kemet C0402C102K5RAC Murata GRP155R71H102K |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -45,48 +45,48 @@ Features
 
 ## MAX5065 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                            |
-|---------------|-------|--------------------------------------------------------------------------------------------------------|
-| C14           |     1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) Kemet C0603C104K3RAC Murata GRM188R71E104K                |
-| C15           |     1 | 10µF ±20%, 16V X5R ceramic capacitor (1206) Kemet C1206C106M4PAC Murata GRM31CR61C106M                 |
-| D1            |     1 | 0.2A, 30V SOT-323 dual Schottky diode, common anode Central Semiconductor CMSSH-3A Diodes Inc. BAT54AW |
-| D2, D3        |     1 | 1A, 30V, SOD-123 Schottky diodes Diodes Inc. 1N5819HW Toshiba CRS01                                    |
-| J1            |     1 | 5-pin header, single row, right angle                                                                  |
-| J2            |     1 | 6-pin header, 0.1in center                                                                             |
-| L1, L2        |     2 | 1µH, 8A inductors TOKO FDV0630-1R0M                                                                    |
-| N1, N2        |     2 | 30V, 20A, 4m Ω , 8-pin SO, n-channel MOSFETs International Rectifier IRF7832                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C14 | 1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) Kemet C0603C104K3RAC Murata GRM188R71E104K |
+| C15 | 1 | 10µF ±20%, 16V X5R ceramic capacitor (1206) Kemet C1206C106M4PAC Murata GRM31CR61C106M |
+| D1 | 1 | 0.2A, 30V SOT-323 dual Schottky diode, common anode Central Semiconductor CMSSH-3A Diodes Inc. BAT54AW |
+| D2, D3 | 1 | 1A, 30V, SOD-123 Schottky diodes Diodes Inc. 1N5819HW Toshiba CRS01 |
+| J1 | 1 | 5-pin header, single row, right angle |
+| J2 | 1 | 6-pin header, 0.1in center |
+| L1, L2 | 2 | 1µH, 8A inductors TOKO FDV0630-1R0M |
+| N1, N2 | 2 | 30V, 20A, 4m Ω , 8-pin SO, n-channel MOSFETs International Rectifier IRF7832 |
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                               |
-|---------------|-------|-----------------------------------------------------------------------------------------------------------|
-| N3, N4        |     2 | 30V, 13.6A, 9.1m Ω , 8-pin SO, n-channel MOSFETs International Rectifier IRF7821                          |
-| R1, R2        |     2 | 0.007 Ω ±1%, 0.5W current-sense resistors (2010) IRC LRC-LRF2010-01-R007-F Vishay Dale WSL2010 0.007 1.0% |
-| R3            |     1 | 97.6k Ω ±1% resistor (0402)                                                                               |
-| R4            |     1 | 5.62k Ω ±1% resistor (0402)                                                                               |
-| R5            |     1 | 4.99k Ω ±1% resistor (0402)                                                                               |
-| R6            |     1 | 7.5k Ω ±5% resistor (0402)                                                                                |
-| R7, R8        |     2 | 1.8k Ω ±5% resistors (0402)                                                                               |
-| R9            |     1 | 25.5k Ω ±1% resistor (0402)                                                                               |
-| R10           |     1 | 4.02k Ω ±1% resistor (0402)                                                                               |
-| R11, R12      |     0 | Not installed, resistors (0603)                                                                           |
-| R13           |     1 | 10 Ω ±5% resistor (0402)                                                                                  |
-| R14           |     1 | 10k Ω ±5% resistor (0603)                                                                                 |
-| U1            |     1 | MAX5065EAI, 28-pin SSOP                                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| N3, N4 | 2 | 30V, 13.6A, 9.1m Ω , 8-pin SO, n-channel MOSFETs International Rectifier IRF7821 |
+| R1, R2 | 2 | 0.007 Ω ±1%, 0.5W current-sense resistors (2010) IRC LRC-LRF2010-01-R007-F Vishay Dale WSL2010 0.007 1.0% |
+| R3 | 1 | 97.6k Ω ±1% resistor (0402) |
+| R4 | 1 | 5.62k Ω ±1% resistor (0402) |
+| R5 | 1 | 4.99k Ω ±1% resistor (0402) |
+| R6 | 1 | 7.5k Ω ±5% resistor (0402) |
+| R7, R8 | 2 | 1.8k Ω ±5% resistors (0402) |
+| R9 | 1 | 25.5k Ω ±1% resistor (0402) |
+| R10 | 1 | 4.02k Ω ±1% resistor (0402) |
+| R11, R12 | 0 | Not installed, resistors (0603) |
+| R13 | 1 | 10 Ω ±5% resistor (0402) |
+| R14 | 1 | 10k Ω ±5% resistor (0603) |
+| U1 | 1 | MAX5065EAI, 28-pin SSOP |
 
 ## Component Suppliers
 
-| SUPPLIER                          | PHONE        | FAX          | WEBSITE              |
-|-----------------------------------|--------------|--------------|----------------------|
-| Central Semiconductor             | 631-435-1110 | 631-435-1824 | www.centralsemi.com  |
-| Diodes Inc.                       | 805-446-4800 | 805-446-4850 | www.diodes.com       |
-| International Resistive Co. (IRC) | 361-992-7900 | 361-992-3377 | www.irctt.com        |
-| Kemet                             | 864-963-6300 | 864-963-6322 | www.kemet.com        |
-| Murata                            | 770-436-1300 | 770-436-3030 | www.murata.com       |
-| Sanyo                             | 619-661-6835 | 619-661-1055 | www.sanyovideo.com   |
-| TOKO                              | 847-297-0070 | 847-699-1194 | www.tokoam.com       |
-| Toshiba                           | 949-455-2000 | 949-859-3963 | www.toshiba.com/taec |
-| Vishay Dale                       | 402-564-3131 | 402-563-6296 | www.vishay.com       |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Diodes Inc. | 805-446-4800 | 805-446-4850 | www.diodes.com |
+| International Resistive Co. (IRC) | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Kemet | 864-963-6300 | 864-963-6322 | www.kemet.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Sanyo | 619-661-6835 | 619-661-1055 | www.sanyovideo.com |
+| TOKO | 847-297-0070 | 847-699-1194 | www.tokoam.com |
+| Toshiba | 949-455-2000 | 949-859-3963 | www.toshiba.com/taec |
+| Vishay Dale | 402-564-3131 | 402-563-6296 | www.vishay.com |
 
 Note: Indicate you are using the MAX5065 when contacting these manufacturers.
 
@@ -144,19 +144,19 @@ Use ±1% resistors between 1k Ω and 10k Ω for R5.
 
 ## Table 1. MAX5065 EV Kit Pinout
 
-| CONNECTOR   |   PIN | NAME         | DESCRIPTION                           |
-|-------------|-------|--------------|---------------------------------------|
-| J1          |     1 | V OUT        | Voltage output                        |
-| J1          |     2 | V OUT        | Voltage output                        |
-| J1          |     3 | Remote Sense | High-side, remote voltage-sense input |
-| J1          |     4 | V OUT        | Voltage output                        |
-| J1          |     5 | PGND         | Power ground                          |
-| J2          |     1 | PGND         | Power ground                          |
-| J2          |     2 | V IN         | Voltage input                         |
-| J2          |     3 | V IN         | Voltage input                         |
-| J2          |     4 | N.C.         | No connection                         |
-| J2          |     5 | N.C.         | No connection                         |
-| J2          |     6 | EN           | Enable                                |
+| CONNECTOR | PIN | NAME | DESCRIPTION |
+| - | - | - | - |
+| J1 | 1 | V OUT | Voltage output |
+| J1 | 2 | V OUT | Voltage output |
+| J1 | 3 | Remote Sense | High-side, remote voltage-sense input |
+| J1 | 4 | V OUT | Voltage output |
+| J1 | 5 | PGND | Power ground |
+| J2 | 1 | PGND | Power ground |
+| J2 | 2 | V IN | Voltage input |
+| J2 | 3 | V IN | Voltage input |
+| J2 | 4 | N.C. | No connection |
+| J2 | 5 | N.C. | No connection |
+| J2 | 6 | EN | Enable |
 
 <!-- image -->
 

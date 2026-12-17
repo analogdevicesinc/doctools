@@ -11,16 +11,16 @@ The MAX17048/MAX17049  evaluation  kits  (EV kits) consist of the MAX17048/MAX17
 
 The EV kits are fully assembled and tested surface-mount PCBs  that  evaluate  the  MAX17048/MAX17049  host  or battery-side fuel gauge for 1-cell/2-cell lithium-ion (LI+) batteries  in  handheld  and  portable  equipment.  The  EV kits  can be powered from a single battery (MAX17048) and can be configured to evaluate a single lithium cell (MAX17048) or two lithium cells in series (MAX17049).
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                              |
-|---------------|-------|------------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K TDK C1608X7R1C105K  |
-| C3            |     1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K TDK C1005X7R1C104K |
-| C4            |     0 | Not installed, ceramic capacitor (0603)                                                  |
-| D1, D2, D3    |     3 | 5.6V zener diodes (SOD323) ON Semi MM3Z5V6ST1G                                           |
-| J1            |     1 | RJ11 6p6c right-angle, through-hole jack                                                 |
-| J2            |     1 | 6-pin straight-row header                                                                |
-| JU1           |     1 | 3-pin header, 0.1in centers                                                              |
-| JU2           |     1 | 2-pin header, 0.1in centers                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K TDK C1608X7R1C105K |
+| C3 | 1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K TDK C1005X7R1C104K |
+| C4 | 0 | Not installed, ceramic capacitor (0603) |
+| D1, D2, D3 | 3 | 5.6V zener diodes (SOD323) ON Semi MM3Z5V6ST1G |
+| J1 | 1 | RJ11 6p6c right-angle, through-hole jack |
+| J2 | 1 | 6-pin straight-row header |
+| JU1 | 1 | 3-pin header, 0.1in centers |
+| JU2 | 1 | 2-pin header, 0.1in centers |
 
 Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -44,18 +44,18 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                      |
-|---------------|-------|--------------------------------------------------|
-| R1, R4, R5    |     3 | 150 I Q 5% resistors (0603)                      |
-| R3            |     0 | Not installed, resistors-short (PC trace) (0603) |
-| R6            |     1 | 10k I Q 5% resistor (0603)                       |
-| R7            |     1 | 1M I Q 5% resistor (0603)                        |
-| U1            |     1 | See the EV Kit-Specific Component List           |
-| U2            |     1 | 3.3V LDO (5 SOT23) Maxim MAX1726EUK33-T          |
-| -             |     1 | USB-to-RJ11 PicBrick board Maxim DS91230+        |
-| -             |     1 | RJ12 6pos-6pos reverse modular cord, 7in         |
-| -             |     2 | Shunts                                           |
-| -             |     1 | PCB: MAX17048/MAX17049 EVALUATION KIT            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R4, R5 | 3 | 150 I Q 5% resistors (0603) |
+| R3 | 0 | Not installed, resistors-short (PC trace) (0603) |
+| R6 | 1 | 10k I Q 5% resistor (0603) |
+| R7 | 1 | 1M I Q 5% resistor (0603) |
+| U1 | 1 | See the EV Kit-Specific Component List |
+| U2 | 1 | 3.3V LDO (5 SOT23) Maxim MAX1726EUK33-T |
+| - | 1 | USB-to-RJ11 PicBrick board Maxim DS91230+ |
+| - | 1 | RJ12 6pos-6pos reverse modular cord, 7in |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX17048/MAX17049 EVALUATION KIT |
 
 ## MAX17048/MAX17049 Evaluation Kits
 
@@ -63,28 +63,28 @@ Ordering Information appears at end of data sheet.
 
 ## EV Kit-Specific Component List
 
-| PART           | DESIGNATION   | DESCRIPTION                                                                  |
-|----------------|---------------|------------------------------------------------------------------------------|
-| MAX17048EVKIT# | U1            | Micropower 1-cell Li+ ModelGauge™ IC (8 TDFN, 2mm x 2mm) Maxim MAX17048G+T10 |
-| MAX17049EVKIT# | U1            | Micropower 2-cell Li+ ModelGauge IC (8 TDFN, 2mm x 2mm) Maxim MAX17049G+T10  |
+| PART | DESIGNATION | DESCRIPTION |
+| - | - | - |
+| MAX17048EVKIT# | U1 | Micropower 1-cell Li+ ModelGauge™ IC (8 TDFN, 2mm x 2mm) Maxim MAX17048G+T10 |
+| MAX17049EVKIT# | U1 | Micropower 2-cell Li+ ModelGauge IC (8 TDFN, 2mm x 2mm) Maxim MAX17049G+T10 |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| ON Semiconductor                       | 602-244-6600 | www.onsemi.com              |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| ON Semiconductor | 602-244-6600 | www.onsemi.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX17048/MAX17049 when contacting these component suppliers.
 
 ## MAX17048 EV Kit Files
 
-| FILE          | DESCRIPTION                                |
-|---------------|--------------------------------------------|
-| SETUP.EXE     | Installs the EV kit files on your computer |
-| MAX17048k.EXE | Application program                        |
-| README.HTML   | Help File                                  |
+| FILE | DESCRIPTION |
+| - | - |
+| SETUP.EXE | Installs the EV kit files on your computer |
+| MAX17048k.EXE | Application program |
+| README.HTML | Help File |
 
 ## Quick Start
 
@@ -116,19 +116,19 @@ ModelGauge is a trademark of Maxim Integrated Products, Inc.
 
 ## MAX17049 EV Kit Files
 
-| FILE          | DESCRIPTION                                |
-|---------------|--------------------------------------------|
-| SETUP.EXE     | Installs the EV kit files on your computer |
-| MAX17049k.EXE | Application program                        |
-| README.HTML   | Help File                                  |
+| FILE | DESCRIPTION |
+| - | - |
+| SETUP.EXE | Installs the EV kit files on your computer |
+| MAX17049k.EXE | Application program |
+| README.HTML | Help File |
 
 ## Table 1. Default Jumper Positions
 
-| JUMPER   | DEFAULT SHUNT POSITION   | DEFAULT SHUNT POSITION   |
-|----------|--------------------------|--------------------------|
-| JUMPER   | MAX17048                 | MAX17049                 |
-| JU1      | 1-2                      | 2-3                      |
-| JU2      | Open                     | Installed                |
+| JUMPER | DEFAULT SHUNT POSITION | DEFAULT SHUNT POSITION |
+| - | - | - |
+| JUMPER | MAX17048 | MAX17049 |
+| JU1 | 1-2 | 2-3 |
+| JU2 | Open | Installed |
 
 the  negative  terminal  of  the  power  supply  to  the BAT- PCB pad on the EV kit.
 
@@ -153,17 +153,17 @@ When evaluating the MAX17048, set jumper JU1 to pins 1-2 and remove any shunt in
 
 ## Table 2. Power-Supply Input (JU1)
 
-| SHUNT POSITION   | VDD PIN                                                           | EV KIT CONFIGURATION   |
-|------------------|-------------------------------------------------------------------|------------------------|
-| 1-2*             | Powered from a battery applied between the BAT+ and BAT- PCB pads | MAX17048               |
-| 2-3              | Powered from the +5V output of LDO U2                             | MAX17049               |
+| SHUNT POSITION | VDD PIN | EV KIT CONFIGURATION |
+| - | - | - |
+| 1-2* | Powered from a battery applied between the BAT+ and BAT- PCB pads | MAX17048 |
+| 2-3 | Powered from the +5V output of LDO U2 | MAX17049 |
 
 ## Table 3. LDO U2 Input Settings (JU2)
 
-| SHUNT POSITION   | U2 INPUT                  | U2 OUTPUT   | EV KIT CONFIGURATION   |
-|------------------|---------------------------|-------------|------------------------|
-| Installed        | Connected to BAT+ PCB pad | Enabled     | MAX17048               |
-| Not installed*   | Unconnected               | Disabled    | MAX17049               |
+| SHUNT POSITION | U2 INPUT | U2 OUTPUT | EV KIT CONFIGURATION |
+| - | - | - | - |
+| Installed | Connected to BAT+ PCB pad | Enabled | MAX17048 |
+| Not installed* | Unconnected | Disabled | MAX17049 |
 
 <!-- image -->
 
@@ -303,8 +303,8 @@ Figure 7. MAX17048/MAX17049 EV Kit Component Placement Guide-Solder Side
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17048EVKIT # | EV Kit |
 | MAX17049EVKIT # | EV Kit |
 
@@ -316,8 +316,8 @@ Figure 7. MAX17048/MAX17049 EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/12 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

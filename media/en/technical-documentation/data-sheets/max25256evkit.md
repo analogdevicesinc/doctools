@@ -92,38 +92,38 @@ For  VDD  greater  than  27V,  use  a  simple  RC  snubber circuit  on ST1 and S
 
 ## Table 1. EN (JU3)
 
-| SHUNT POSITION   | EN PIN          | DEVICE OPERATION    |
-|------------------|-----------------|---------------------|
-| 1-2              | Connects to 5V  | Disables the device |
-| 2-3*             | Connects to GND | Enables the device  |
+| SHUNT POSITION | EN PIN | DEVICE OPERATION |
+| - | - | - |
+| 1-2 | Connects to 5V | Disables the device |
+| 2-3* | Connects to GND | Enables the device |
 
 ## Table 2. Clock Mode (JU2)
 
-| SHUNT POSITION   | CLK PIN          | OSCILLATOR/CLOCK OPERATION                                            |
-|------------------|------------------|-----------------------------------------------------------------------|
-| Installed*       | Connected to GND | Internal oscillator                                                   |
-| Not installed    | Not connected    | External clock; apply a clock signal to the CLK PCB pad on the EV kit |
+| SHUNT POSITION | CLK PIN | OSCILLATOR/CLOCK OPERATION |
+| - | - | - |
+| Installed* | Connected to GND | Internal oscillator |
+| Not installed | Not connected | External clock; apply a clock signal to the CLK PCB pad on the EV kit |
 
 ## Table 3. Output Configurations
 
-| CONFIGURATION        | C7            | C9            | D1            | D2        | D3            | D4            | R5            | R6            | R7            | R9   |
-|----------------------|---------------|---------------|---------------|-----------|---------------|---------------|---------------|---------------|---------------|------|
-| Full-wave rectifier* | Not installed | Not installed | Installed     | Installed | Installed     | Installed     | 0Ω            | Not installed | Not installed | 0Ω   |
-| Half-wave rectifier  | Not installed | Not installed | Not installed | Installed | Not installed | Not installed | 0Ω            | Not installed | 0Ω            | 0Ω   |
-| Voltage doubler      | Installed     | Not installed | Installed     | Installed | Not installed | Not installed | Not installed | Not installed | 0Ω            | 0Ω   |
-| Bipolar outputs      | Not installed | 1µF           | Installed     | Installed | Installed     | Installed     | 0Ω            | Installed     | Not installed | 10kΩ |
-| Push-pull rectifier  | Not installed | Not installed | Not installed | Installed | Not installed | Installed     | 0Ω            | 0Ω            | Not installed | 0Ω   |
+| CONFIGURATION | C7 | C9 | D1 | D2 | D3 | D4 | R5 | R6 | R7 | R9 |
+| - | - | - | - | - | - | - | - | - | - | - |
+| Full-wave rectifier* | Not installed | Not installed | Installed | Installed | Installed | Installed | 0Ω | Not installed | Not installed | 0Ω |
+| Half-wave rectifier | Not installed | Not installed | Not installed | Installed | Not installed | Not installed | 0Ω | Not installed | 0Ω | 0Ω |
+| Voltage doubler | Installed | Not installed | Installed | Installed | Not installed | Not installed | Not installed | Not installed | 0Ω | 0Ω |
+| Bipolar outputs | Not installed | 1µF | Installed | Installed | Installed | Installed | 0Ω | Installed | Not installed | 10kΩ |
+| Push-pull rectifier | Not installed | Not installed | Not installed | Installed | Not installed | Installed | 0Ω | 0Ω | Not installed | 0Ω |
 
 ## Component Suppliers
 
-| SUPPLIER                               | WEBSITE                      |
-|----------------------------------------|------------------------------|
-| Fairchild Semiconductor                | www.fairchildsemi.com        |
-| HALO Electronics, Inc.                 | www.haloelectronics.com      |
-| Murata Electronics North America, Inc. | www.murata-northamerica.com  |
-| Panasonic                              | www.industrial.panasonic.com |
-| TDK Corporation                        | www.tdk.com                  |
-| Vishay Intertechnology                 | www.vishay.com               |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Fairchild Semiconductor | www.fairchildsemi.com |
+| HALO Electronics, Inc. | www.haloelectronics.com |
+| Murata Electronics North America, Inc. | www.murata-northamerica.com |
+| Panasonic | www.industrial.panasonic.com |
+| TDK Corporation | www.tdk.com |
+| Vishay Intertechnology | www.vishay.com |
 
 Note:
 
@@ -131,8 +131,8 @@ Indicate that you are using the MAX25256 when contacting these component supplie
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX25256EVKIT# | EV Kit |
 
 # Denotes RoHS compliance.
@@ -143,30 +143,30 @@ Evaluates: MAX25256
 
 ## MAX25256 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                          |     |   QTY | MFG PART #                                                           | MANUFACTURER                               | VALUE            | DESCRIPTION                                                                                                                                                                                    |
-|--------|----------------------------------|-----|-------|----------------------------------------------------------------------|--------------------------------------------|------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1 | +5V, CLK, FAULT, GND2, ITH, SGND |     |     6 | 5012                                                                 | KEYSTONE                                   | N/A              | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                                        |
-|      2 | +VOUT, -VOUT, GND1, SGND1, VDD   |     |     5 | 575-4                                                                | KEYSTONE                                   | 575-4            | RECEPTACLE; JACK; BANANA; 0.203IN [5.2MM] DIA X 0.218IN [5.5MM] L; 0.203D/0.218L; NICKEL PLATED BRASS                                                                                          |
-|      3 | C1                               |     |     1 | GCM21BR71H104KA37                                                    | MURATA                                     | 0.1UF            | CAP; SMT (0805); 0.1UF; 10%; 50V; X7R; CERAMIC                                                                                                                                                 |
-|      4 | C2                               |     |     1 | CGA4J3X7R1H105M125AB                                                 | TDK                                        | 1UF              | CAP; SMT (0805); 1UF; 20%; 50V; X7R; CERAMIC                                                                                                                                                   |
-|      5 | C3                               |     |     1 | EEE-FK1H470P                                                         | PANASONIC                                  | 47UF             | CAP; SMT (CASE_E); 47UF; 20%; 50V; ALUMINUM-ELECTROLYTIC                                                                                                                                       |
-|      6 | C4                               |     |     1 | 08053C225KAT2A;TMK212B7225KG; GRM21BR71E225KA73;GRT21BR71E2 25KE13   | AVX;TAIYO YUDEN;MURATA;MURATA              | 2.2UF            | CAP; SMT (0805); 2.2UF; 10%; 25V; X7R; CERAMIC                                                                                                                                                 |
-|      7 | C8                               |     |     1 | GRM21BR71H105KA12;CL21B105KBF NNN;C2012X7R1H105K085AC;UMK21 2B7105KG | MURATA;SAMSUNG ELECTRONICS;TDK;TAIYO YUDEN | 1UF              | CAP; SMT (0805); 1UF; 10%; 50V; X7R; CERAMIC                                                                                                                                                   |
-|      8 | D1-D4                            |     |     4 | BYS10-45HE3_A                                                        | VISHAY                                     | BYS10-45HE3_A    | DIODE; SCH; SMA (DO-214AC); PIV=45V; IF=1.5A                                                                                                                                                   |
-|      9 | D5                               |     |     1 | SML-LXT0805GW                                                        | LUMEX OPTOCOMPONENTS INC.                  | SML-LXT0805GW-TR | DIODE; LIGHT EMITTING GREEN; SMT (0805); IF(PEAK)=0.15A; I(STEADY)=0.025A; PD=0.105W; VF=2.0V                                                                                                  |
-|     10 | JU1, JU2, JU4                    |     |     3 | PEC02SAAN                                                            | SULLINS                                    | PEC02SAAN        | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                                                                                                      |
-|     11 | JU3                              |     |     1 | PEC03SAAN                                                            | SULLINS                                    | PEC03SAAN        | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                                                                                      |
-|     12 | MH1-MH4                          |     |     4 | 9032                                                                 | KEYSTONE                                   | 9032             | MACHINE FABRICATED; ROUND-THRU HOLE SPACER;NO THREAD; M3.5; 5/8IN; NYLON                                                                                                                       |
-|     13 | R1                               |     |     1 | RNCP0603FTD2K00                                                      | STACKPOLE ELECTRONICS INC.                 | 2K               | RES; SMT (0603); 2K; 1%; +/-100PPM/DEGC; 0.1250W                                                                                                                                               |
-|     14 | R2                               |     |     1 | CRCW08053K01FK                                                       | VISHAY DALE                                | 3.01K            | RES; SMT (0805); 3.01K; 1%; +/-100PPM/DEGC; 0.1250W                                                                                                                                            |
-|     15 | R5, R9                           |     |     2 | CRCW08050000ZS;RC2012J000                                            | VISHAY;SAMSUNG ELECTRONICS                 | 0                | RES; SMT (0805); 0; JUMPER; JUMPER; 0.1250W                                                                                                                                                    |
-|     16 | R8                               |     |     1 | ERJ-6GEYJ103;RMCF0805JG10K0                                          | PANASONIC;STACKPOLE ELECTRONICS            | 10K              | RES; SMT (0805); 10K; 5%; +/-200PPM/DEGC; 0.1250W                                                                                                                                              |
-|     17 | SU1-SU4                          |     |     4 | SNT-100-BK-G                                                         | SAMTEC                                     | SNT-100-BK-G     | TEST POINT; SHUNT AND JUMPER; STR; TOTAL LENGTH=6.10MM; BLACK; INSULATION=GLASS FILLED POLYESTER; CONTACT=PHOSPHOR BRONZE                                                                      |
-|     18 | T1                               |     |     1 | TGMR-511V6LF                                                         | HALO ELECTRONICS, INC                      | TGMR-511V6LF     | TRANSFORMER; SMT; 1:1CT; POWER TRANSFORMER                                                                                                                                                     |
-|     19 | U1                               |     |     1 | MAX25256ATBA/V+                                                      | MAXIM                                      | MAX25256ATBA/V+  | EVKIT PART - IC; DRV; AUTOMOTIVE; 36V H- BRIDGE TRANSFORMER DRIVER FOR ISOLATED SUPPLIES; PACKAGE CODE: T1033Y+1C; PACKAGE OUTLINE DRAWING; 21-0137; PACKAGE LAND PATTERN: 90- 0003; TDFN10-EP |
-|     20 | PCB                              |     |     1 | MAX25256                                                             | MAXIM                                      | PCB              | PCB:MAX25256                                                                                                                                                                                   |
-|     21 | R3, R4, R6, R7                   | DNP |     0 | N/A                                                                  | N/A                                        | OPEN             | RESISTOR; 0603; OPEN; FORMFACTOR                                                                                                                                                               |
-|     22 | C5-C7, C9                        | DNP |     0 | N/A                                                                  | N/A                                        | OPEN             | CAPACITOR; SMT (0603); OPEN; FORMFACTOR                                                                                                                                                        |
+| ITEM | REF_DES |  | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | +5V, CLK, FAULT, GND2, ITH, SGND |  | 6 | 5012 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 2 | +VOUT, -VOUT, GND1, SGND1, VDD |  | 5 | 575-4 | KEYSTONE | 575-4 | RECEPTACLE; JACK; BANANA; 0.203IN [5.2MM] DIA X 0.218IN [5.5MM] L; 0.203D/0.218L; NICKEL PLATED BRASS |
+| 3 | C1 |  | 1 | GCM21BR71H104KA37 | MURATA | 0.1UF | CAP; SMT (0805); 0.1UF; 10%; 50V; X7R; CERAMIC |
+| 4 | C2 |  | 1 | CGA4J3X7R1H105M125AB | TDK | 1UF | CAP; SMT (0805); 1UF; 20%; 50V; X7R; CERAMIC |
+| 5 | C3 |  | 1 | EEE-FK1H470P | PANASONIC | 47UF | CAP; SMT (CASE_E); 47UF; 20%; 50V; ALUMINUM-ELECTROLYTIC |
+| 6 | C4 |  | 1 | 08053C225KAT2A;TMK212B7225KG; GRM21BR71E225KA73;GRT21BR71E2 25KE13 | AVX;TAIYO YUDEN;MURATA;MURATA | 2.2UF | CAP; SMT (0805); 2.2UF; 10%; 25V; X7R; CERAMIC |
+| 7 | C8 |  | 1 | GRM21BR71H105KA12;CL21B105KBF NNN;C2012X7R1H105K085AC;UMK21 2B7105KG | MURATA;SAMSUNG ELECTRONICS;TDK;TAIYO YUDEN | 1UF | CAP; SMT (0805); 1UF; 10%; 50V; X7R; CERAMIC |
+| 8 | D1-D4 |  | 4 | BYS10-45HE3_A | VISHAY | BYS10-45HE3_A | DIODE; SCH; SMA (DO-214AC); PIV=45V; IF=1.5A |
+| 9 | D5 |  | 1 | SML-LXT0805GW | LUMEX OPTOCOMPONENTS INC. | SML-LXT0805GW-TR | DIODE; LIGHT EMITTING GREEN; SMT (0805); IF(PEAK)=0.15A; I(STEADY)=0.025A; PD=0.105W; VF=2.0V |
+| 10 | JU1, JU2, JU4 |  | 3 | PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| 11 | JU3 |  | 1 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 12 | MH1-MH4 |  | 4 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER;NO THREAD; M3.5; 5/8IN; NYLON |
+| 13 | R1 |  | 1 | RNCP0603FTD2K00 | STACKPOLE ELECTRONICS INC. | 2K | RES; SMT (0603); 2K; 1%; +/-100PPM/DEGC; 0.1250W |
+| 14 | R2 |  | 1 | CRCW08053K01FK | VISHAY DALE | 3.01K | RES; SMT (0805); 3.01K; 1%; +/-100PPM/DEGC; 0.1250W |
+| 15 | R5, R9 |  | 2 | CRCW08050000ZS;RC2012J000 | VISHAY;SAMSUNG ELECTRONICS | 0 | RES; SMT (0805); 0; JUMPER; JUMPER; 0.1250W |
+| 16 | R8 |  | 1 | ERJ-6GEYJ103;RMCF0805JG10K0 | PANASONIC;STACKPOLE ELECTRONICS | 10K | RES; SMT (0805); 10K; 5%; +/-200PPM/DEGC; 0.1250W |
+| 17 | SU1-SU4 |  | 4 | SNT-100-BK-G | SAMTEC | SNT-100-BK-G | TEST POINT; SHUNT AND JUMPER; STR; TOTAL LENGTH=6.10MM; BLACK; INSULATION=GLASS FILLED POLYESTER; CONTACT=PHOSPHOR BRONZE |
+| 18 | T1 |  | 1 | TGMR-511V6LF | HALO ELECTRONICS, INC | TGMR-511V6LF | TRANSFORMER; SMT; 1:1CT; POWER TRANSFORMER |
+| 19 | U1 |  | 1 | MAX25256ATBA/V+ | MAXIM | MAX25256ATBA/V+ | EVKIT PART - IC; DRV; AUTOMOTIVE; 36V H- BRIDGE TRANSFORMER DRIVER FOR ISOLATED SUPPLIES; PACKAGE CODE: T1033Y+1C; PACKAGE OUTLINE DRAWING; 21-0137; PACKAGE LAND PATTERN: 90- 0003; TDFN10-EP |
+| 20 | PCB |  | 1 | MAX25256 | MAXIM | PCB | PCB:MAX25256 |
+| 21 | R3, R4, R6, R7 | DNP | 0 | N/A | N/A | OPEN | RESISTOR; 0603; OPEN; FORMFACTOR |
+| 22 | C5-C7, C9 | DNP | 0 | N/A | N/A | OPEN | CAPACITOR; SMT (0603); OPEN; FORMFACTOR |
 
 TOTAL
 
@@ -226,13 +226,13 @@ MAX25256 EV Kit PCB Layout-Bottom View
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 10/20           | Initial release                                                                                                                                                                                                                                                                                                                                                                                                                                                                | -               |
-|                 1 | 4/21            | General Description - removed paragraph reference to HALO's transformer; Fea- tures and Detailed Description - removed reference to 1500V RMS Isolation; removed section On-Board LDO for Disabling the MAX25256; Table 3 renumbered the column headers (C7 to C9; C8 to C7, R8 to R6, R10 to R5); Component Suppliers table - added suppliers; MAX25256 EV Kit Bill of Materials - corrected line 2, added line 3; MAX25256 EV Kit PCB Layout Diagrams - replaced all layouts | 1-4, 6, 7       |
-|                 2 | 5/21            | MAX25256 EV Kit Bill of Materials updated                                                                                                                                                                                                                                                                                                                                                                                                                                      | 4               |
-|                 3 | 5/21            | Replaced Bill of Materials                                                                                                                                                                                                                                                                                                                                                                                                                                                     | 4               |
-|                 4 | 6/21            | Updated General Description , Quick Start , and Detailed Description                                                                                                                                                                                                                                                                                                                                                                                                           | 1, 2            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/20 | Initial release | - |
+| 1 | 4/21 | General Description - removed paragraph reference to HALO's transformer; Fea- tures and Detailed Description - removed reference to 1500V RMS Isolation; removed section On-Board LDO for Disabling the MAX25256; Table 3 renumbered the column headers (C7 to C9; C8 to C7, R8 to R6, R10 to R5); Component Suppliers table - added suppliers; MAX25256 EV Kit Bill of Materials - corrected line 2, added line 3; MAX25256 EV Kit PCB Layout Diagrams - replaced all layouts | 1-4, 6, 7 |
+| 2 | 5/21 | MAX25256 EV Kit Bill of Materials updated | 4 |
+| 3 | 5/21 | Replaced Bill of Materials | 4 |
+| 4 | 6/21 | Updated General Description , Quick Start , and Detailed Description | 1, 2 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

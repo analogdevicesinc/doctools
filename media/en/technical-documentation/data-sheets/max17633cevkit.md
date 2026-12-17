@@ -88,21 +88,21 @@ The  EV  kit  provides  a  jumper  (JU2)  that  allows  the MAX17633 to operate 
 
 ## Table 1. Converter EN/UVLO Jumper (JU1) Settings
 
-| SHUNT POSITION   | EN/UVLO PIN                                                | MAX17633C EV KIT OUTPUT                                 |
-|------------------|------------------------------------------------------------|---------------------------------------------------------|
-| 1-2              | Connected to VIN                                           | Enabled                                                 |
-| Not Installed*   | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
-| 2-3              | Connected to SGND                                          | Disabled                                                |
+| SHUNT POSITION | EN/UVLO PIN | MAX17633C EV KIT OUTPUT |
+| - | - | - |
+| 1-2 | Connected to VIN | Enabled |
+| Not Installed* | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
+| 2-3 | Connected to SGND | Disabled |
 
 *Default position
 
 ## Table 2. MODE Selection Jumper (JU2) Settings
 
-| SHUNT POSITION   | MODE/SYNC PIN       | MAX17633C EV KIT OUTPUT   |
-|------------------|---------------------|---------------------------|
-| 1-2              | Connected to INTVCC | DCM mode of operation     |
-| 2-3*             | Connected to SGND   | PWM mode of operation     |
-| Not Installed    | Unconnected         | PFM model of operation    |
+| SHUNT POSITION | MODE/SYNC PIN | MAX17633C EV KIT OUTPUT |
+| - | - | - |
+| 1-2 | Connected to INTVCC | DCM mode of operation |
+| 2-3* | Connected to SGND | PWM mode of operation |
+| Not Installed | Unconnected | PFM model of operation |
 
 *Default position
 
@@ -204,8 +204,8 @@ Final\_ScanV
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17633CEVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -216,16 +216,16 @@ Evaluates: MAX17633
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE               |
-|-----------------|-----------------------|
-| Coilcraft, Inc. | www.coilcraft.com     |
-| Murata Americas | www.murata.com        |
-| Panasonic Corp. | www.panasonic.com     |
-| TDK Corp.       | www.component.tdk.com |
-| Venkel Ltd.     | www.venkel.com        |
-| SullinsCorp     | www.sullinscorp.com   |
-| Taiyo Yuden     | www.t-yuden.com       |
-| Vishay Dale     | www.vishay.com        |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft, Inc. | www.coilcraft.com |
+| Murata Americas | www.murata.com |
+| Panasonic Corp. | www.panasonic.com |
+| TDK Corp. | www.component.tdk.com |
+| Venkel Ltd. | www.venkel.com |
+| SullinsCorp | www.sullinscorp.com |
+| Taiyo Yuden | www.t-yuden.com |
+| Vishay Dale | www.vishay.com |
 
 Note: Indicate that you are using the MAX17633C IC when contacting these component suppliers.
 
@@ -233,33 +233,33 @@ Note: Indicate that you are using the MAX17633C IC when contacting these compone
 
 ## MAX17633C EV Kit Bill of Materials
 
-|   S.NO | Ref Designator    | Value         | Description                       | Package             | Manufacturer Part No.   | Manufacturer     |   Qty |
-|--------|-------------------|---------------|-----------------------------------|---------------------|-------------------------|------------------|-------|
-|      1 | C1, C10           | 4.7µF         | SMT Capacitor-X7R/50V             | 1206                | GRM31CR71H475KA12       | Murata           |     2 |
-|      2 | C2                | 2.2µF         | SMT Capacitor-X7R/6.3V            | 0603                | CGA3E1X7R0J225K080      | TDK              |     1 |
-|      3 | C3                | 5600PF        | SMT Capacitor-X7R/25V             | 0402                | GRM155R71E562KA01       | Murata           |     1 |
-|      4 | C4, C7            | 22µF          | SMT Capacitor-X7R/10V             | 1210                | GRM32ER71A226K          | Murata           |     2 |
-|      5 | C5                | 0.1µF         | SMT Capacitor-X7R/16V             | 0402                | EMK105B7104KV           | Taiyo Yuden      |     1 |
-|      6 | C6                | 10µF          | SMT Aluminum-Electrolytic-X7R/50V | 6.6mmx6.6mmx6.1mm   | EEE-FK1H100P            | Panasonic        |     1 |
-|      7 | C8, C11, C16, C17 | 150pF         | SMT Capacitor-X7R/50V             | 0402                | C1005C0G2A151J050BA     | TDK              |     4 |
-|      8 | C9                | 0.1µF         | SMT Capacitor-X7R/50V             | 0402                | C1005X7R1H104K050BE     | TDK              |     1 |
-|      9 | JU1,JU2           | -             | 3-pin header                      | -                   | GRPB031VWVN-RC          | SULLINS          |     2 |
-|     10 | L1                | 6.8µH         | SMT Inductor                      | 5.48mmx5.28mmx5.1mm | XAL5050-682ME           | Coilcraft        |     1 |
-|     11 | R1                | 3.32M         | SMT Resistor                      | 0402                | Generic                 | Generic          |     1 |
-|     12 | R2                | 787K          | SMT Resistor                      | 0402                | Generic                 | Generic          |     1 |
-|     13 | R3                | 133k          | SMT Resistor                      | 0402                | Generic                 | Generic          |     1 |
-|     14 | R4                | 28.7k         | SMT Resistor                      | 0402                | Generic                 | Generic          |     1 |
-|     15 | R6                | 10K           | SMT Resistor                      | 0402                | Generic                 | Generic          |     1 |
-|     16 | R7                | 0R            | SMT Resistor                      | 0402                | Generic                 | Generic          |     1 |
-|     17 | U1                | 4.5V-36V,3.5A | Buck Converter                    | 20-Pin TQFN4mmx4mm  | MAX17633CATP+           | MAXIM INTEGRATED |     1 |
+| S.NO | Ref Designator | Value | Description | Package | Manufacturer Part No. | Manufacturer | Qty |
+| - | - | - | - | - | - | - | - |
+| 1 | C1, C10 | 4.7µF | SMT Capacitor-X7R/50V | 1206 | GRM31CR71H475KA12 | Murata | 2 |
+| 2 | C2 | 2.2µF | SMT Capacitor-X7R/6.3V | 0603 | CGA3E1X7R0J225K080 | TDK | 1 |
+| 3 | C3 | 5600PF | SMT Capacitor-X7R/25V | 0402 | GRM155R71E562KA01 | Murata | 1 |
+| 4 | C4, C7 | 22µF | SMT Capacitor-X7R/10V | 1210 | GRM32ER71A226K | Murata | 2 |
+| 5 | C5 | 0.1µF | SMT Capacitor-X7R/16V | 0402 | EMK105B7104KV | Taiyo Yuden | 1 |
+| 6 | C6 | 10µF | SMT Aluminum-Electrolytic-X7R/50V | 6.6mmx6.6mmx6.1mm | EEE-FK1H100P | Panasonic | 1 |
+| 7 | C8, C11, C16, C17 | 150pF | SMT Capacitor-X7R/50V | 0402 | C1005C0G2A151J050BA | TDK | 4 |
+| 8 | C9 | 0.1µF | SMT Capacitor-X7R/50V | 0402 | C1005X7R1H104K050BE | TDK | 1 |
+| 9 | JU1,JU2 | - | 3-pin header | - | GRPB031VWVN-RC | SULLINS | 2 |
+| 10 | L1 | 6.8µH | SMT Inductor | 5.48mmx5.28mmx5.1mm | XAL5050-682ME | Coilcraft | 1 |
+| 11 | R1 | 3.32M | SMT Resistor | 0402 | Generic | Generic | 1 |
+| 12 | R2 | 787K | SMT Resistor | 0402 | Generic | Generic | 1 |
+| 13 | R3 | 133k | SMT Resistor | 0402 | Generic | Generic | 1 |
+| 14 | R4 | 28.7k | SMT Resistor | 0402 | Generic | Generic | 1 |
+| 15 | R6 | 10K | SMT Resistor | 0402 | Generic | Generic | 1 |
+| 16 | R7 | 0R | SMT Resistor | 0402 | Generic | Generic | 1 |
+| 17 | U1 | 4.5V-36V,3.5A | Buck Converter | 20-Pin TQFN4mmx4mm | MAX17633CATP+ | MAXIM INTEGRATED | 1 |
 
-| CONDUCTED EMI FILTER COMPONENT DETAILS (OPTIONAL)   | CONDUCTED EMI FILTER COMPONENT DETAILS (OPTIONAL)   | CONDUCTED EMI FILTER COMPONENT DETAILS (OPTIONAL)   | CONDUCTED EMI FILTER COMPONENT DETAILS (OPTIONAL)   | CONDUCTED EMI FILTER COMPONENT DETAILS (OPTIONAL)   | CONDUCTED EMI FILTER COMPONENT DETAILS (OPTIONAL)   | CONDUCTED EMI FILTER COMPONENT DETAILS (OPTIONAL)   | CONDUCTED EMI FILTER COMPONENT DETAILS (OPTIONAL)   |
-|-----------------------------------------------------|-----------------------------------------------------|-----------------------------------------------------|-----------------------------------------------------|-----------------------------------------------------|-----------------------------------------------------|-----------------------------------------------------|-----------------------------------------------------|
-| S.NO                                                | Ref Designator                                      | Value                                               | Description                                         | Package                                             | Manufacturer Part No.                               | Manufacturer                                        | Qty                                                 |
-| 1                                                   | L2                                                  | 15µH                                                | SMT Inductor                                        | 4mmx4mm                                             | XAL4040-153                                         | Coilcraft                                           | 1                                                   |
-| 2                                                   | C12                                                 | 1µF                                                 | SMT Capacitor-X7R/100V                              | 1206                                                | HMK316B7105KLHT                                     | Taiyo Yuden                                         | 1                                                   |
-| 3                                                   | C13                                                 | 4.7µF                                               | SMT Capacitor-X7R/50V                               | 1206                                                | GRM31CR71H475KA12                                   | Murata                                              | 1                                                   |
-| 4                                                   | C14                                                 | 10µF                                                | SMT Capacitor-X7R/50V                               | 1210                                                | GRM32ER71H106KA12                                   | Murata                                              | 1                                                   |
+| CONDUCTED EMI FILTER COMPONENT DETAILS (OPTIONAL) | CONDUCTED EMI FILTER COMPONENT DETAILS (OPTIONAL) | CONDUCTED EMI FILTER COMPONENT DETAILS (OPTIONAL) | CONDUCTED EMI FILTER COMPONENT DETAILS (OPTIONAL) | CONDUCTED EMI FILTER COMPONENT DETAILS (OPTIONAL) | CONDUCTED EMI FILTER COMPONENT DETAILS (OPTIONAL) | CONDUCTED EMI FILTER COMPONENT DETAILS (OPTIONAL) | CONDUCTED EMI FILTER COMPONENT DETAILS (OPTIONAL) |
+| - | - | - | - | - | - | - | - |
+| S.NO | Ref Designator | Value | Description | Package | Manufacturer Part No. | Manufacturer | Qty |
+| 1 | L2 | 15µH | SMT Inductor | 4mmx4mm | XAL4040-153 | Coilcraft | 1 |
+| 2 | C12 | 1µF | SMT Capacitor-X7R/100V | 1206 | HMK316B7105KLHT | Taiyo Yuden | 1 |
+| 3 | C13 | 4.7µF | SMT Capacitor-X7R/50V | 1206 | GRM31CR71H475KA12 | Murata | 1 |
+| 4 | C14 | 10µF | SMT Capacitor-X7R/50V | 1210 | GRM32ER71H106KA12 | Murata | 1 |
 
 Evaluates: MAX17633
 
@@ -331,13 +331,13 @@ MAX17633C EV Kit - Bottom Silkcreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 3/18            | Initial release                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  | -               |
-|                 1 | 5/18            | Updated TOC10-TOC11, Bill of Materials , and corrected typo in captions.                                                                                                                                                                                                                                                                                                                                                                                                                                                         | 5, 7, 9-14      |
-|                 2 | 8/18            | Updated part number to MAX17633CEVKIT# and Bill of Materials .                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | 1-15            |
-|               2.1 |                 | Corrected typo by adding overbar to RESET .                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | 1               |
-|                 3 | 2/19            | Updated General Description, Features, Soft-Start Programming, and Hot Plug-In and Long Input Cables sections, and Table 1 and Table 2; added TOC17 and TOC18, and the Enable/Undervoltage-Lockout (EN/UVLO) Programming, Mode Selection (MODE), External Clock Synchronization (SYNC), Active-Low, Open- Drain, Reset Output ( RESET ), and Electromagnetic Interference (EMI) sections; removed the Setting the Switching Frequency , and Adjusting the Output Voltage sections; replaced the Bill of Materials and Schematics | 1-3, 5, 7-8     |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/18 | Initial release | - |
+| 1 | 5/18 | Updated TOC10-TOC11, Bill of Materials , and corrected typo in captions. | 5, 7, 9-14 |
+| 2 | 8/18 | Updated part number to MAX17633CEVKIT# and Bill of Materials . | 1-15 |
+| 2.1 |  | Corrected typo by adding overbar to RESET . | 1 |
+| 3 | 2/19 | Updated General Description, Features, Soft-Start Programming, and Hot Plug-In and Long Input Cables sections, and Table 1 and Table 2; added TOC17 and TOC18, and the Enable/Undervoltage-Lockout (EN/UVLO) Programming, Mode Selection (MODE), External Clock Synchronization (SYNC), Active-Low, Open- Drain, Reset Output ( RESET ), and Electromagnetic Interference (EMI) sections; removed the Setting the Switching Frequency , and Adjusting the Output Voltage sections; replaced the Bill of Materials and Schematics | 1-3, 5, 7-8 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html .
 

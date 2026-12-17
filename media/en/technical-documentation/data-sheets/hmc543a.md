@@ -38,18 +38,18 @@ The  HMC543ALC4B  is  a  4-bit  digital  phase  shifter which is rated from 8 to
 
 ## Electrical Specifications, T A = +25° C, 50 Ohm System, Control Voltage = 0/-3V
 
-| Parameter                        | Parameter                      |   Min. | Typ.      | Max.   | Units   |
-|----------------------------------|--------------------------------|--------|-----------|--------|---------|
-| Frequency Range                  | Frequency Range                |      8 |           | 12     | GHz     |
-| Insertion Loss*                  | 8.0 - 11.0 GHZ 11.0 - 12.0 GHZ |        | 6.5 7.5   | 8 9.5  | dB dB   |
-| Input Return Loss*               | 8.0 - 12.0 GHZ                 |        | 10        |        | dB      |
-| Output Return Loss*              | 8.0 - 12.0 GHZ                 |        | 10        |        | dB      |
-| Phase Error*                     | 8.0 - 12.0 GHZ                 |        | +5/-10    | ±15    | deg     |
-| RMS Phase Error                  | 8.0 - 12.0 GHZ                 |        | 4         |        | deg     |
-| Gain Variation*                  | 8.0 - 11.0 GHZ 11.0 - 12.0 GHZ |        | ±0.8 ±1.5 |        | dB dB   |
-| Input Power for 1 dB Compression | 8.0 - 12.0 GHZ                 |     21 | 24.5      |        | dBm     |
-| Input Third Order Intercept      | 8.0 - 12.0 GHZ                 |        | 40        |        | dBm     |
-| Control Voltage Current          | 8.0 - 12.0 GHZ                 |        | 0.4       |        | µA      |
+| Parameter | Parameter | Min. | Typ. | Max. | Units |
+| - | - | - | - | - | - |
+| Frequency Range | Frequency Range | 8 |  | 12 | GHz |
+| Insertion Loss* | 8.0 - 11.0 GHZ 11.0 - 12.0 GHZ |  | 6.5 7.5 | 8 9.5 | dB dB |
+| Input Return Loss* | 8.0 - 12.0 GHZ |  | 10 |  | dB |
+| Output Return Loss* | 8.0 - 12.0 GHZ |  | 10 |  | dB |
+| Phase Error* | 8.0 - 12.0 GHZ |  | +5/-10 | ±15 | deg |
+| RMS Phase Error | 8.0 - 12.0 GHZ |  | 4 |  | deg |
+| Gain Variation* | 8.0 - 11.0 GHZ 11.0 - 12.0 GHZ |  | ±0.8 ±1.5 |  | dB dB |
+| Input Power for 1 dB Compression | 8.0 - 12.0 GHZ | 21 | 24.5 |  | dBm |
+| Input Third Order Intercept | 8.0 - 12.0 GHZ |  | 40 |  | dBm |
+| Control Voltage Current | 8.0 - 12.0 GHZ |  | 0.4 |  | µA |
 
 *Note: All States Shown
 
@@ -125,15 +125,15 @@ STATE (degrees)
 
 ## Truth Table
 
-| Control Voltage Input   | Control Voltage Input   | Control Voltage Input   | Control Voltage Input   | Control Voltage Input   | Control Voltage Input   | Control Voltage Input   | Control Voltage Input   | Phase Shift (Degree) RFIN - RFOUT   |
-|-------------------------|-------------------------|-------------------------|-------------------------|-------------------------|-------------------------|-------------------------|-------------------------|-------------------------------------|
-| Bit 1                   | Bit 1                   | Bit 2                   | Bit 2                   | Bit 3                   | Bit 3                   | Bit 4                   | Bit 4                   | Phase Shift (Degree) RFIN - RFOUT   |
-| 0                       | 1                       | 0                       | 1                       | 0                       | 1                       | 0                       | 1                       | Reference                           |
-| 1                       | 0                       | 0                       | 1                       | 0                       | 1                       | 0                       | 1                       | 22.5                                |
-| 0                       | 1                       | 1                       | 0                       | 0                       | 1                       | 0                       | 1                       | 45.0                                |
-| 0                       | 1                       | 0                       | 1                       | 1                       | 0                       | 0                       | 1                       | 90.0                                |
-| 0                       | 1                       | 0                       | 1                       | 0                       | 1                       | 1                       | 0                       | 180.0                               |
-| 1                       | 0                       | 1                       | 0                       | 1                       | 0                       | 1                       | 0                       | 337.5                               |
+| Control Voltage Input | Control Voltage Input | Control Voltage Input | Control Voltage Input | Control Voltage Input | Control Voltage Input | Control Voltage Input | Control Voltage Input | Phase Shift (Degree) RFIN - RFOUT |
+| - | - | - | - | - | - | - | - | - |
+| Bit 1 | Bit 1 | Bit 2 | Bit 2 | Bit 3 | Bit 3 | Bit 4 | Bit 4 | Phase Shift (Degree) RFIN - RFOUT |
+| 0 | 1 | 0 | 1 | 0 | 1 | 0 | 1 | Reference |
+| 1 | 0 | 0 | 1 | 0 | 1 | 0 | 1 | 22.5 |
+| 0 | 1 | 1 | 0 | 0 | 1 | 0 | 1 | 45.0 |
+| 0 | 1 | 0 | 1 | 1 | 0 | 0 | 1 | 90.0 |
+| 0 | 1 | 0 | 1 | 0 | 1 | 1 | 0 | 180.0 |
+| 1 | 0 | 1 | 0 | 1 | 0 | 1 | 0 | 337.5 |
 
 ## HMC543ALC4B
 
@@ -147,20 +147,20 @@ v07.0322
 
 ## Absolute Maximum Ratings
 
-| Input Power (RFin) (8-11 GHz)                 | +27 dBm (T= +85 °C)   |
-|-----------------------------------------------|-----------------------|
-| Channel Temperature (Tc)                      | 150 °C                |
-| Thermal Resistance (channel to ground paddle) | 130 °C/W              |
-| Storage Temperature                           | -65 to +150 °C        |
-| Operating Temperature                         | -40 to +85 °C         |
-| ESD sensitivity(HBM)                          | Class 0 Passed 100V   |
+| Input Power (RFin) (8-11 GHz) | +27 dBm (T= +85 °C) |
+| - | - |
+| Channel Temperature (Tc) | 150 °C |
+| Thermal Resistance (channel to ground paddle) | 130 °C/W |
+| Storage Temperature | -65 to +150 °C |
+| Operating Temperature | -40 to +85 °C |
+| ESD sensitivity(HBM) | Class 0 Passed 100V |
 
 ## Control Voltage
 
-| State    | Bias Condition             |
-|----------|----------------------------|
-| Low (0)  | -2.5 to -3.5V @0.4 µA Typ. |
-| High (1) | 0 to +0.3V @0.4 µA Typ.    |
+| State | Bias Condition |
+| - | - |
+| Low (0) | -2.5 to -3.5V @0.4 µA Typ. |
+| High (1) | 0 to +0.3V @0.4 µA Typ. |
 
 <!-- image -->
 
@@ -190,10 +190,10 @@ Dimensions shown in millimeters.
 
 ## Package Information
 
-| Part Number   | Package Body Material   | Lead Finish      | MSL Rating   | Package Marking [2]   |
-|---------------|-------------------------|------------------|--------------|-----------------------|
-| HMC543ALC4B   | Alumina, White          | Gold over Nickel | MSL3 [1]     | H543A XXXX            |
-| HMC543ALC4BTR | Alumina, White          | Gold over Nickel | MSL3 [1]     | H543A XXXX            |
+| Part Number | Package Body Material | Lead Finish | MSL Rating | Package Marking [2] |
+| - | - | - | - | - |
+| HMC543ALC4B | Alumina, White | Gold over Nickel | MSL3 [1] | H543A XXXX |
+| HMC543ALC4BTR | Alumina, White | Gold over Nickel | MSL3 [1] | H543A XXXX |
 
 [2] 4-Digit lot number XXXX
 
@@ -203,14 +203,14 @@ Dimensions shown in millimeters.
 
 ## Pin Descriptions
 
-| Pin Number    | Function               | Description                                                                                        | Interface Schematic   |
-|---------------|------------------------|----------------------------------------------------------------------------------------------------|-----------------------|
-| 1, 2, 17 - 24 | N/C                    | No connection required. These pins may be connected to RF/DC ground without affecting performance. |                       |
-| 3, 5, 14, 16  | GND                    | These pins and exposed ground paddle must be connected to RF/DC ground.                            |                       |
-| 4             | RFIN                   | This port is matched to 50 Ohms.                                                                   |                       |
-| 6, 9, 11, 13  | BIT3, BIT1, BIT2, BIT4 | Non-Inverted Control Input. See truth table and control voltage tables.                            |                       |
-| 7, 8, 10, 12  | BIT3, BIT1 BIT2, BIT4  | Inverted Control Input. See truth table and control voltage tables.                                |                       |
-| 15            | RFOUT                  | This port is matched to 50 Ohms.                                                                   |                       |
+| Pin Number | Function | Description | Interface Schematic |
+| - | - | - | - |
+| 1, 2, 17 - 24 | N/C | No connection required. These pins may be connected to RF/DC ground without affecting performance. |  |
+| 3, 5, 14, 16 | GND | These pins and exposed ground paddle must be connected to RF/DC ground. |  |
+| 4 | RFIN | This port is matched to 50 Ohms. |  |
+| 6, 9, 11, 13 | BIT3, BIT1, BIT2, BIT4 | Non-Inverted Control Input. See truth table and control voltage tables. |  |
+| 7, 8, 10, 12 | BIT3, BIT1 BIT2, BIT4 | Inverted Control Input. See truth table and control voltage tables. |  |
+| 15 | RFOUT | This port is matched to 50 Ohms. |  |
 
 ## Application Circuit
 
@@ -232,12 +232,12 @@ v07.0322
 
 ## List of Materials for Evaluation PCB EV1HMC543ALC4B  [1][3]
 
-| Item    | Description                             |
-|---------|-----------------------------------------|
-| J1 - J2 | PCB Mount SMA RF Connector              |
-| J3 - J4 | Molex Header 2mm                        |
-| U1      | HMC543ALC4B 4-Bit Digital Phase Shifter |
-| PCB [2] | 116253 Evaluation PCB                   |
+| Item | Description |
+| - | - |
+| J1 - J2 | PCB Mount SMA RF Connector |
+| J3 - J4 | Molex Header 2mm |
+| U1 | HMC543ALC4B 4-Bit Digital Phase Shifter |
+| PCB [2] | 116253 Evaluation PCB |
 
 - [1] Reference this number when ordering complete evaluation PCB
 

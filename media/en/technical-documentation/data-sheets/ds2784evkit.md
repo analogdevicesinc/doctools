@@ -393,10 +393,10 @@ Figure 28. DS2784 EV Kit Schematic
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                               | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------|-----------------|
-|                 0 | 7/07            | Initial release.                                          | -               |
-|                 1 | 10/09           | Changed the part number to DS2784EVKIT+; added Figure 28. | 1, 15           |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/07 | Initial release. | - |
+| 1 | 10/09 | Changed the part number to DS2784EVKIT+; added Figure 28. | 1, 15 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

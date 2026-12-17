@@ -11,22 +11,22 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                        |
-|---------------|-------|----------------------------------------------------------------------------------------------------|
-| C1            |     1 | 33µF ±20%, 10V X5R electrolytic capacitors (B case) Panasonic EEEFK1A330UR                         |
-| C2            |     1 | 22µF ±20%, 10V X5R ceramic capacitors (1206) TDK C3216X5R1A226M160AC                               |
-| C3            |     1 | 220µF, 2.5V, 13mΩ ESR POS capacitor (B2 case) Panasonic 2R5TPE220MFGB                              |
-| C4            |     0 | Not installed, 1µF ±20%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C105K TDK C1608X7R1C105K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 33µF ±20%, 10V X5R electrolytic capacitors (B case) Panasonic EEEFK1A330UR |
+| C2 | 1 | 22µF ±20%, 10V X5R ceramic capacitors (1206) TDK C3216X5R1A226M160AC |
+| C3 | 1 | 220µF, 2.5V, 13mΩ ESR POS capacitor (B2 case) Panasonic 2R5TPE220MFGB |
+| C4 | 0 | Not installed, 1µF ±20%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C105K TDK C1608X7R1C105K |
 
 ## Component Suppliers
 
-| SUPPLIER                   | PHONE        | WEBSITE                |
-|----------------------------|--------------|------------------------|
-| Keystone Electronics Corp. | 800-221-5510 | www.keyelco.com        |
-| Lite-On, Inc.              | 408-946-4873 | www.liteon.com         |
-| Murata Americas            | 800-241-6574 | www.murataamericas.com |
-| Panasonic Corp.            | 800-344-2112 | www.panasonic.com      |
-| TDK Corp.                  | 847-803-6100 | www.component.tdk.com  |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Keystone Electronics Corp. | 800-221-5510 | www.keyelco.com |
+| Lite-On, Inc. | 408-946-4873 | www.liteon.com |
+| Murata Americas | 800-241-6574 | www.murataamericas.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -47,15 +47,15 @@ Indicate that you are using the MAX17515 when contacting these component supplie
 - Proven PCB Layout
 - Fully Assembled and Tested
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| D1            |     1 | Green LED, clear (0805) Lite-On LTST-C170GKT                           |
-| JU1           |     1 | 2-pin headers                                                          |
-| R1, R2        |     2 | 47.5kΩ ±1% resistor (0603)                                             |
-| R3            |     1 | 1kΩ ±5% resistor (0603)                                                |
-| U1            |     1 | 5A, 2.4V to 5.5V input, high-efficiency power module Maxim MAX17515LI+ |
-| -             |     1 | Shunt                                                                  |
-| -             |     1 | PCB: MAX17515 EVKIT                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | Green LED, clear (0805) Lite-On LTST-C170GKT |
+| JU1 | 1 | 2-pin headers |
+| R1, R2 | 2 | 47.5kΩ ±1% resistor (0603) |
+| R3 | 1 | 1kΩ ±5% resistor (0603) |
+| U1 | 1 | 5A, 2.4V to 5.5V input, high-efficiency power module Maxim MAX17515LI+ |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX17515 EVKIT |
 
 Evaluates: MAX17515,
 
@@ -111,11 +111,11 @@ where V FB   =  0.75V.  Output  capacitance  value  changes are required for an 
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT (JU1) POSITION   | V IN /V CC RANGE                                              | REGULATOR OUTPUT   |
-|------------------------|---------------------------------------------------------------|--------------------|
-| Installed              | V IN = 4.5V to 5.5V V CC = V IN                               | Enabled            |
-| Installed              | V IN = 2.4V to 5.5V Require an additional V CC = 4.5V to 5.5V | Enabled            |
-| Not installed*         | V IN = 2.4V to 5.5V V CC = V IN                               | Disabled           |
+| SHUNT (JU1) POSITION | V IN /V CC RANGE | REGULATOR OUTPUT |
+| - | - | - |
+| Installed | V IN = 4.5V to 5.5V V CC = V IN | Enabled |
+| Installed | V IN = 2.4V to 5.5V Require an additional V CC = 4.5V to 5.5V | Enabled |
+| Not installed* | V IN = 2.4V to 5.5V V CC = V IN | Disabled |
 
 │
 
@@ -189,8 +189,8 @@ Figure 7. MAX17515 EV Kit PCB Layout-Bottom Silk Screen
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17515EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -205,10 +205,10 @@ Module
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                          | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 5/13            | Initial release                                                                                      | -               |
-|                 1 | 9/13            | Various changes including EV kit layout with multiple outputs to compact layout with a single output | 1-6             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/13 | Initial release | - |
+| 1 | 9/13 | Various changes including EV kit layout with multiple outputs to compact layout with a single output | 1-6 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

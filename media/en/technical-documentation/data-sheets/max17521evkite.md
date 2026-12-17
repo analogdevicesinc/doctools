@@ -87,21 +87,21 @@ For more details about Setting the Enable and Undervoltage Lockout Level ,  refe
 
 Table 1. Converter 1 EN/UVLO1 Jumper (JU1) Settings
 
-| SHUNT POSITION   | EN/UVLO1 PIN                                               | MAX17521 CONVERTER 1                                    |
-|------------------|------------------------------------------------------------|---------------------------------------------------------|
-| Not Installed*   | Connected to the center node of resistor divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
-| 1-2              | Connected to VIN1                                          | Enabled                                                 |
-| 2-3              | Connected to SGND                                          | Disabled                                                |
+| SHUNT POSITION | EN/UVLO1 PIN | MAX17521 CONVERTER 1 |
+| - | - | - |
+| Not Installed* | Connected to the center node of resistor divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
+| 1-2 | Connected to VIN1 | Enabled |
+| 2-3 | Connected to SGND | Disabled |
 
 *Default position
 
 Table 2. Converter 2 EN/UVLO2 Jumper (JU2) Settings
 
-| SHUNT POSITION   | EN/UVLO2 PIN                                                | MAX17521 CONVERTER 2                                     |
-|------------------|-------------------------------------------------------------|----------------------------------------------------------|
-| Not Installed*   | Connected to the center node of resistor divider R9 and R10 | Enabled, UVLO level set through the R9 and R10 resistors |
-| 1-2              | Connected to VIN2                                           | Enabled                                                  |
-| 2-3              | Connected to SGND                                           | Disabled                                                 |
+| SHUNT POSITION | EN/UVLO2 PIN | MAX17521 CONVERTER 2 |
+| - | - | - |
+| Not Installed* | Connected to the center node of resistor divider R9 and R10 | Enabled, UVLO level set through the R9 and R10 resistors |
+| 1-2 | Connected to VIN2 | Enabled |
+| 2-3 | Connected to SGND | Disabled |
 
 *Default position
 
@@ -133,28 +133,28 @@ The EV kit provides SYNC PCB pad to synchronize the MAX17521  converters  to  an
 
 ## Table 3. Converter 1 MODE1 Jumper (JU3) Settings
 
-| SHUNT POSITION   | MODE1 PIN         | MAX17521 CONVERTER 1 MODE   |
-|------------------|-------------------|-----------------------------|
-| 1-2              | Connected to SGND | PWM                         |
-| Not installed*   | Unconnected       | PFM                         |
+| SHUNT POSITION | MODE1 PIN | MAX17521 CONVERTER 1 MODE |
+| - | - | - |
+| 1-2 | Connected to SGND | PWM |
+| Not installed* | Unconnected | PFM |
 
 *Default position
 
 ## Table 4. Converter 2 MODE2 Jumper (JU4) Settings
 
-| SHUNT POSITION   | MODE2 PIN         | MAX17521 CONVERTER 2 MODE   |
-|------------------|-------------------|-----------------------------|
-| 1-2              | Connected to SGND | PWM                         |
-| Not installed*   | Unconnected       | PFM                         |
+| SHUNT POSITION | MODE2 PIN | MAX17521 CONVERTER 2 MODE |
+| - | - | - |
+| 1-2 | Connected to SGND | PWM |
+| Not installed* | Unconnected | PFM |
 
 *Default position
 
 ## Table 5. External Clock Synchronization Jumper (JU5) Settings
 
-| SHUNT POSITION   | SYNC PIN                      | MAX17521 CONVERTERS                                  |
-|------------------|-------------------------------|------------------------------------------------------|
-| 1-2              | Connected to test loop on PCB | Frequency can be synchronized with an external clock |
-| 2-3*             | Connected to SGND             | SYNC feature unused                                  |
+| SHUNT POSITION | SYNC PIN | MAX17521 CONVERTERS |
+| - | - | - |
+| 1-2 | Connected to test loop on PCB | Frequency can be synchronized with an external clock |
+| 2-3* | Connected to SGND | SYNC feature unused |
 
 *Default position
 
@@ -186,10 +186,10 @@ The MAX17521EVKITE# PCB has designated footprints on  the  EV  kit  for  placeme
 
 ## Table 6. Converter 2 Input (VIN2) Connection Settings
 
-| RIN1 CONNECTION   | RIN2 CONNECTION   | CONVERTER 2 INPUT (VIN2) CONNECTION        |
-|-------------------|-------------------|--------------------------------------------|
-| Jumper Resistor*  | Open*             | Derived from VIN1                          |
-| Open              | Jumper Resistor   | Through a supply connected at VIN2 PCB Pad |
+| RIN1 CONNECTION | RIN2 CONNECTION | CONVERTER 2 INPUT (VIN2) CONNECTION |
+| - | - | - |
+| Jumper Resistor* | Open* | Derived from VIN1 |
+| Open | Jumper Resistor | Through a supply connected at VIN2 PCB Pad |
 
 *Default position
 
@@ -307,20 +307,20 @@ RE 30MHz-1GHz\_0-360deg\_90deg step\_1-4mtr height\_Quick Scan\_Test5.TIL
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE                |
-|-----------------|------------------------|
-| Coilcraft, Inc. | www.coilcraft.com      |
-| MurataAmericas  | www.murataamericas.com |
-| Panasonic Corp. | www.panasonic.com      |
-| SullinsCorp     | www.sullinscorp.com    |
-| TDK             | www.tdk.com            |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft, Inc. | www.coilcraft.com |
+| MurataAmericas | www.murataamericas.com |
+| Panasonic Corp. | www.panasonic.com |
+| SullinsCorp | www.sullinscorp.com |
+| TDK | www.tdk.com |
 
 Note: Indicate that you are using the MAX17521 when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17521EVKITE# | EV Kit |
 
 #Denotes RoHs compliance.
@@ -333,48 +333,48 @@ Evaluates: MAX17521 in 5V and
 
 ## MAX17521EVKITE# Bill of Materials
 
-|   S. No | DESIGNATOR       | DESCRIPTION                                                                    |   QUANTITY | MANUFACTURER PART NUMBER    |
-|---------|------------------|--------------------------------------------------------------------------------|------------|-----------------------------|
-|       1 | C1, C11, C24     | 0.1µF, 10%, 100V, X7R, Ceramic capacitor (0603)                                |          3 | MURATA GRM188R72A104KA35    |
-|       2 | C2               | 220pF, 5%, 100V, COG, Ceramic capacitor (0603)                                 |          1 | TDK C1608C0G2A221J080AA     |
-|       3 | C8               | 22uF, 20%, 100V, Electrolytic capacitor                                        |          1 | PANASONIC EEE-TG2A220UP     |
-|       4 | C10, C25         | 4.7µF, 10%, 100V, X7R, Ceramic capacitor (1206)                                |          2 | MURATA GRM31CZ72A475KE11    |
-|       5 | C12, C23         | 0.1µF, 10%, 16V, X7R, Ceramic capacitor (0402)                                 |          2 | MURATA GRM155R71C104KA88    |
-|       6 | C15, C20         | 22µF, 20%, 25V, X7R, Ceramic capacitor (1210)                                  |          2 | MURATA GRM32ER71E226ME15    |
-|       7 | C16, C27         | 1µF, 10%, 16V, X7R, Ceramic capacitor (0603)                                   |          2 | MURATA GRM188R71C105KA12    |
-|       8 | C17, C26         | 3300pF, 2%, 50V, COG, Ceramic capacitor (0402)                                 |          2 | MURATA GRM1555C1H332GE01    |
-|       9 | C18              | 15pF, 5%, 50V, COG, Ceramic capacitor (0402)                                   |          1 | MURATA GRM1555C1H150JA01    |
-|      10 | C19, C28         | 2700pF, 2%, 50V, COG, Ceramic capacitor (0402)                                 |          2 | MURATA GRM1555C1H272GE01    |
-|      11 | C29              | 22pF, 5%, 50V, COG, Ceramic capacitor (0402)                                   |          1 | MURATA GRM1555C1H220JA01    |
-|      12 | L1               | Inductor, 22µH, 3.6A (5.3mm x 5.5mm)                                           |          1 | COILCRAFT XAL5050-223ME     |
-|      13 | L2               | Inductor, 15µH, 2.8A (4mm x 4mm)                                               |          1 | COILCRAFT XAL4040-153ME     |
-|      14 | R1, R9           | 3.3MΩ, 1%, 1/10W, Resistor (0603)                                              |          2 |                             |
-|      15 | R2, R10          | 750kΩ, 1%, 1/10W, Resistor (0603)                                              |          2 |                             |
-|      16 | R3               | 82.5K Ω, 1%, 1/16W, Resistor (0402)                                            |          1 |                             |
-|      17 | R4               | 18.2K Ω, 1%, 1/16W, Resistor (0402)                                            |          1 |                             |
-|      18 | R5               | 23.7K Ω, 1%, 1/16W, Resistor (0402)                                            |          1 |                             |
-|      19 | R6, R7           | 10K Ω, 1%, 1/16W, Resistor (0402)                                              |          2 |                             |
-|      20 | R8               | 16.9K Ω, 1%, 1/16W, Resistor (0402)                                            |          1 |                             |
-|      21 | R11              | 54.9K Ω, 1%, 1/16W, Resistor (0402)                                            |          1 |                             |
-|      22 | R12              | 20.5K Ω, 1%, 1/16W, Resistor (0402)                                            |          1 |                             |
-|      23 | RIN1             | 0Ω, ±5%, 1/2W, Resistor (0805)                                                 |          1 |                             |
-|      24 | U1               | High-Efficiency Synchronous Step-Down Dual DC-DC Converter (TQFN24-EP 4mmx5mm) |          1 | MAX17521ATG+                |
-|      25 | JU1, JU2, JU5    | 3-pin header (36-pin header 0.1' centers )                                     |          3 | Sullins PEC03SAAN           |
-|      26 | JU3, JU4         | 2-pin header (36-pin header 0.1' centers )                                     |          2 | Sullins PEC02SAAN           |
-|      27 | C5, C7           | OPTIONAL: 4.7μF, 10%, 100V, X7R, Ceramic capacitor (1206)                      |          2 | MURATA GRM31CZ72A475KE11    |
-|      28 | L3               | OPTIONAL: INDUCTOR, 10µH, 1A (2.8mm x 2.8mm)                                   |          1 | WURTH ELECTRONICS 744025100 |
-|      29 | C3, C9, C13, C22 | OPEN: Capacitor (0603)                                                         |          0 |                             |
-|      30 | C4, C14, C21     | OPEN: Capacitor (0402)                                                         |          0 |                             |
-|      31 | C6               | OPEN: Capacitor (1206)                                                         |          0 |                             |
-|      32 | R13              | OPEN: Resistor (0603)                                                          |          0 |                             |
-|      33 | RIN2             | OPEN: Resistor (0805)                                                          |          0 |                             |
+| S. No | DESIGNATOR | DESCRIPTION | QUANTITY | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | C1, C11, C24 | 0.1µF, 10%, 100V, X7R, Ceramic capacitor (0603) | 3 | MURATA GRM188R72A104KA35 |
+| 2 | C2 | 220pF, 5%, 100V, COG, Ceramic capacitor (0603) | 1 | TDK C1608C0G2A221J080AA |
+| 3 | C8 | 22uF, 20%, 100V, Electrolytic capacitor | 1 | PANASONIC EEE-TG2A220UP |
+| 4 | C10, C25 | 4.7µF, 10%, 100V, X7R, Ceramic capacitor (1206) | 2 | MURATA GRM31CZ72A475KE11 |
+| 5 | C12, C23 | 0.1µF, 10%, 16V, X7R, Ceramic capacitor (0402) | 2 | MURATA GRM155R71C104KA88 |
+| 6 | C15, C20 | 22µF, 20%, 25V, X7R, Ceramic capacitor (1210) | 2 | MURATA GRM32ER71E226ME15 |
+| 7 | C16, C27 | 1µF, 10%, 16V, X7R, Ceramic capacitor (0603) | 2 | MURATA GRM188R71C105KA12 |
+| 8 | C17, C26 | 3300pF, 2%, 50V, COG, Ceramic capacitor (0402) | 2 | MURATA GRM1555C1H332GE01 |
+| 9 | C18 | 15pF, 5%, 50V, COG, Ceramic capacitor (0402) | 1 | MURATA GRM1555C1H150JA01 |
+| 10 | C19, C28 | 2700pF, 2%, 50V, COG, Ceramic capacitor (0402) | 2 | MURATA GRM1555C1H272GE01 |
+| 11 | C29 | 22pF, 5%, 50V, COG, Ceramic capacitor (0402) | 1 | MURATA GRM1555C1H220JA01 |
+| 12 | L1 | Inductor, 22µH, 3.6A (5.3mm x 5.5mm) | 1 | COILCRAFT XAL5050-223ME |
+| 13 | L2 | Inductor, 15µH, 2.8A (4mm x 4mm) | 1 | COILCRAFT XAL4040-153ME |
+| 14 | R1, R9 | 3.3MΩ, 1%, 1/10W, Resistor (0603) | 2 |  |
+| 15 | R2, R10 | 750kΩ, 1%, 1/10W, Resistor (0603) | 2 |  |
+| 16 | R3 | 82.5K Ω, 1%, 1/16W, Resistor (0402) | 1 |  |
+| 17 | R4 | 18.2K Ω, 1%, 1/16W, Resistor (0402) | 1 |  |
+| 18 | R5 | 23.7K Ω, 1%, 1/16W, Resistor (0402) | 1 |  |
+| 19 | R6, R7 | 10K Ω, 1%, 1/16W, Resistor (0402) | 2 |  |
+| 20 | R8 | 16.9K Ω, 1%, 1/16W, Resistor (0402) | 1 |  |
+| 21 | R11 | 54.9K Ω, 1%, 1/16W, Resistor (0402) | 1 |  |
+| 22 | R12 | 20.5K Ω, 1%, 1/16W, Resistor (0402) | 1 |  |
+| 23 | RIN1 | 0Ω, ±5%, 1/2W, Resistor (0805) | 1 |  |
+| 24 | U1 | High-Efficiency Synchronous Step-Down Dual DC-DC Converter (TQFN24-EP 4mmx5mm) | 1 | MAX17521ATG+ |
+| 25 | JU1, JU2, JU5 | 3-pin header (36-pin header 0.1' centers ) | 3 | Sullins PEC03SAAN |
+| 26 | JU3, JU4 | 2-pin header (36-pin header 0.1' centers ) | 2 | Sullins PEC02SAAN |
+| 27 | C5, C7 | OPTIONAL: 4.7μF, 10%, 100V, X7R, Ceramic capacitor (1206) | 2 | MURATA GRM31CZ72A475KE11 |
+| 28 | L3 | OPTIONAL: INDUCTOR, 10µH, 1A (2.8mm x 2.8mm) | 1 | WURTH ELECTRONICS 744025100 |
+| 29 | C3, C9, C13, C22 | OPEN: Capacitor (0603) | 0 |  |
+| 30 | C4, C14, C21 | OPEN: Capacitor (0402) | 0 |  |
+| 31 | C6 | OPEN: Capacitor (1206) | 0 |  |
+| 32 | R13 | OPEN: Resistor (0603) | 0 |  |
+| 33 | RIN2 | OPEN: Resistor (0805) | 0 |  |
 
-| DEFAULT JUMPER TABLE   | DEFAULT JUMPER TABLE   |
-|------------------------|------------------------|
-| JUMPER                 | SHUNT POSITION         |
-| JU1, JU2               | Not Installed          |
-| JU3, JU4               | Not Installed          |
-| JU5                    | 2-3                    |
+| DEFAULT JUMPER TABLE | DEFAULT JUMPER TABLE |
+| - | - |
+| JUMPER | SHUNT POSITION |
+| JU1, JU2 | Not Installed |
+| JU3, JU4 | Not Installed |
+| JU5 | 2-3 |
 
 ## MAX17521EVKITE# Schematic
 
@@ -422,9 +422,9 @@ Evaluates: MAX17521 in 5V and
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/20            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

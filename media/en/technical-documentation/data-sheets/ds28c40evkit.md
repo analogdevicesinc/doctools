@@ -33,12 +33,12 @@ Evaluates: DS28C40
 
 ## EV Kit Contents
 
-|   QTY | DESCRIPTION                                             |
-|-------|---------------------------------------------------------|
-|     5 | DS28C40ATB/VY+ DeepCover secure authenticator (10 TDFN) |
-|     1 | DS9121ATB+ socket board (10 TDFN)                       |
-|     1 | DS9481P-300# USB to 1W/I 2 CAdapter                     |
-|     1 | USB Type-A to USB Mini Type-B cable                     |
+| QTY | DESCRIPTION |
+| - | - |
+| 5 | DS28C40ATB/VY+ DeepCover secure authenticator (10 TDFN) |
+| 1 | DS9121ATB+ socket board (10 TDFN) |
+| 1 | DS9481P-300# USB to 1W/I 2 CAdapter |
+| 1 | USB Type-A to USB Mini Type-B cable |
 
 Ordering Information appears at end of data sheet.
 
@@ -145,11 +145,11 @@ The DS28C40 EV kit program is designed as a usage example. The GUI optionally di
 
 ## Table 1. GUI Setup and Usage Flows Supported
 
-| FLOW                    | DESCRIPTION                                                                                                                                                                      |
-|-------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Generic Commands        | Generic DS28C40 commands without SHAor ECDSAencryption, authentication or protection. (e.g., Read Device, Read and Write Memory, Set and Read Protection and RNG function)       |
-| ECDSAFunctions*         | Examples to set up device for ECDSAauthentication, certificate generation and verification. Examples for ECDSAencryption, authentication, signature generation and verification. |
-| HMAC SHA-256 Functions* | Examples provided to setup device for HMAC authentication and verification and for HMAC encryption, authentication and the SHA-256 Generator.                                    |
+| FLOW | DESCRIPTION |
+| - | - |
+| Generic Commands | Generic DS28C40 commands without SHAor ECDSAencryption, authentication or protection. (e.g., Read Device, Read and Write Memory, Set and Read Protection and RNG function) |
+| ECDSAFunctions* | Examples to set up device for ECDSAauthentication, certificate generation and verification. Examples for ECDSAencryption, authentication, signature generation and verification. |
+| HMAC SHA-256 Functions* | Examples provided to setup device for HMAC authentication and verification and for HMAC encryption, authentication and the SHA-256 Generator. |
 
 * Available only in full EV Kit Version.
 
@@ -176,8 +176,8 @@ Select the DS28C40 to start hardware interface by selecting Settings  Select 
 
 ## Ordering Information
 
-| PART          | TYPE      |
-|---------------|-----------|
+| PART | TYPE |
+| - | - |
 | DS28C40EVKIT# | EV System |
 
 #Denotes RoHS compliance.
@@ -186,32 +186,32 @@ Select the DS28C40 to start hardware interface by selecting Settings  Select 
 
 ## DS28C40 EV Kit Bill of Materials
 
-| DESIGNATION    |   QTY | DESCRIPTION                                          |
-|----------------|-------|------------------------------------------------------|
-| Pack-Out       |     1 | I2C AUTHENTICATOR AUTO, EV KIT DS28C40EVKIT#         |
-| Pack-Out       |     5 | AUTOMOTIVE I2C AUTHENTICATOR, 6Kb DS28C40ATB/VY+     |
-| Pack-Out       |     1 | CABLE, USBA-TO-MICRO-B CABLE (1M) 68784-0001         |
-| Pack-Out       |     1 | 1W/I2C 3x3MM TDFN SOCKET BOARD DS9121ATB+            |
-| Pack-Out       |     1 | DS9481P-300 EVAL KIT# DS9481P-300#                   |
-| DS9121ATB+ PCB |     1 | PCB+, DS9121ATB+                                     |
-| J4             |     1 | CONN HEADER VERT 10POS 2.54MM 22284103               |
-| J2             |   0.1 | CONN+,HEADER,50PS, 100 SGL, R/A,AU TSW-150-08-G-S-RA |
-| J1             |     1 | CONN+, RCPT, 100' 6POS, R/AGOLD PPPC061LGBN-RC       |
-| U1             |     1 | SOCKET+, IC, TDFN10, 3x3MM, CLAMSHELL 10QH50A13030   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Pack-Out | 1 | I2C AUTHENTICATOR AUTO, EV KIT DS28C40EVKIT# |
+| Pack-Out | 5 | AUTOMOTIVE I2C AUTHENTICATOR, 6Kb DS28C40ATB/VY+ |
+| Pack-Out | 1 | CABLE, USBA-TO-MICRO-B CABLE (1M) 68784-0001 |
+| Pack-Out | 1 | 1W/I2C 3x3MM TDFN SOCKET BOARD DS9121ATB+ |
+| Pack-Out | 1 | DS9481P-300 EVAL KIT# DS9481P-300# |
+| DS9121ATB+ PCB | 1 | PCB+, DS9121ATB+ |
+| J4 | 1 | CONN HEADER VERT 10POS 2.54MM 22284103 |
+| J2 | 0.1 | CONN+,HEADER,50PS, 100 SGL, R/A,AU TSW-150-08-G-S-RA |
+| J1 | 1 | CONN+, RCPT, 100' 6POS, R/AGOLD PPPC061LGBN-RC |
+| U1 | 1 | SOCKET+, IC, TDFN10, 3x3MM, CLAMSHELL 10QH50A13030 |
 
 Evaluates: DS28C40
 
-| DESIGNATION     |   QTY | DESCRIPTION                                          |
-|-----------------|-------|------------------------------------------------------|
-| PACK-OUT        |     1 | LABEL BLANK THT-1-423 0.75 X 0.25                    |
-| PACK-OUT        |     1 | BAG, STATIC SHIELDZIP4X6, W/ESD LO                   |
-| C1              |     1 | CAP+, 1.5µF, 10%, 10V, X7R, 0603 C1005X5R1A155K050BC |
-| D1              |     1 | LED+,GREEN CLEAR, 3.2V,20MA,0603 598-8081-107F       |
-| JB1             |   0.1 | HEADER 36-40 PINS (CUT TO FIT) 22-28-4363            |
-| Populate to JB1 |     1 | SHUNT+, LP W/HANDLE 2 POS 30AU 881545-2              |
-| Q1              |     1 | MOSFET, N-CH ENHANCEMENT BSS138LT1G                  |
-| R3              |     1 | 3.3KΩ 1% RESISTOR (0603 PB FREE) ERJ-3EKF3301V       |
-| R1, R5          |     2 | RES,10KΩ 1% 0603 ERJ-3EKF1002V                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| PACK-OUT | 1 | LABEL BLANK THT-1-423 0.75 X 0.25 |
+| PACK-OUT | 1 | BAG, STATIC SHIELDZIP4X6, W/ESD LO |
+| C1 | 1 | CAP+, 1.5µF, 10%, 10V, X7R, 0603 C1005X5R1A155K050BC |
+| D1 | 1 | LED+,GREEN CLEAR, 3.2V,20MA,0603 598-8081-107F |
+| JB1 | 0.1 | HEADER 36-40 PINS (CUT TO FIT) 22-28-4363 |
+| Populate to JB1 | 1 | SHUNT+, LP W/HANDLE 2 POS 30AU 881545-2 |
+| Q1 | 1 | MOSFET, N-CH ENHANCEMENT BSS138LT1G |
+| R3 | 1 | 3.3KΩ 1% RESISTOR (0603 PB FREE) ERJ-3EKF3301V |
+| R1, R5 | 2 | RES,10KΩ 1% 0603 ERJ-3EKF1002V |
 
 │
 
@@ -273,12 +273,12 @@ Evaluates: DS28C40
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                          | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 6/19            | Initial release                                                                                                                                                                                                      | -               |
-|                 1 | 7/20            | Initial release                                                                                                                                                                                                      | -               |
-|                 2 | 2/21            | Updated part number from DS28C40G/V+ to DS28C40ATB/VY+, replaced EV system photo and figure 7, updated DS28C40 EV Kit Bill of Materials , DS28C40 EV Kit Schematic , and DS28C40 EV Kit PCB Layout Diagrams sections | 1, 2, 5, 8-12   |
-|                 3 | 3/21            | Updated Quick Start , Figure 1 , Figure 6 , and Figure 8                                                                                                                                                             | 2, 5, 6         |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/19 | Initial release | - |
+| 1 | 7/20 | Initial release | - |
+| 2 | 2/21 | Updated part number from DS28C40G/V+ to DS28C40ATB/VY+, replaced EV system photo and figure 7, updated DS28C40 EV Kit Bill of Materials , DS28C40 EV Kit Schematic , and DS28C40 EV Kit PCB Layout Diagrams sections | 1, 2, 5, 8-12 |
+| 3 | 3/21 | Updated Quick Start , Figure 1 , Figure 6 , and Figure 8 | 2, 5, 6 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

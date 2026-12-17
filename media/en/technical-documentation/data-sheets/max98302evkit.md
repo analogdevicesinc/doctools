@@ -19,43 +19,43 @@ The MAX98302 evaluation kit (EV kit) is a fully assembled and  tested  PCB  that
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX98302EVKIT+ | EV Kit |
 
 ## Component List
 
 * EP = Exposed pad.
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                             |
-|------------------|-------|-------------------------------------------------------------------------|
-| C1               |     1 | 10 F F Q 20%, 10V X7R ceramic capacitor (0805) Murata GRM21BR71A106K    |
-| C2               |     1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104K   |
-| C3, C4, C17, C18 |     4 | 1 F F Q 10%, 10V X7R ceramic capacitors (0603) Murata GRM188R61A105K    |
-| C5, C6, C20, C21 |     0 | Not Installed, capacitors (0603)                                        |
-| C7-C16           |    10 | 0.22 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E224K |
-| FB1-FB4          |     4 | 0 I Q 5% resistors (0603)                                               |
-| JU1, JU4         |     2 | 2-pin headers                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10 F F Q 20%, 10V X7R ceramic capacitor (0805) Murata GRM21BR71A106K |
+| C2 | 1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104K |
+| C3, C4, C17, C18 | 4 | 1 F F Q 10%, 10V X7R ceramic capacitors (0603) Murata GRM188R61A105K |
+| C5, C6, C20, C21 | 0 | Not Installed, capacitors (0603) |
+| C7-C16 | 10 | 0.22 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E224K |
+| FB1-FB4 | 4 | 0 I Q 5% resistors (0603) |
+| JU1, JU4 | 2 | 2-pin headers |
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                          |
-|----------------|-------|--------------------------------------------------------------------------------------|
-| JU2            |     1 | 3-pin header                                                                         |
-| JU3            |     1 | 5-pin header                                                                         |
-| L1-L4          |     0 | Not installed, 22 F H Q 20%, 1.29A inductors TOKO A916CY-220M (provided with EV kit) |
-| OUTL+, OUTR+   |     2 | Red multipurpose test points                                                         |
-| OUTL-, OUTR-   |     2 | White multipurpose test points                                                       |
-| R1, R2         |     2 | 100k I Q 5% resistors (0603)                                                         |
-| R3, R4, R7, R8 |     4 | 22 I Q 5% resistors (0603)                                                           |
-| U1             |     1 | 2W Class D amplifier (14 TDFN-EP*) Maxim MAX98302ETD+                                |
-| -              |     4 | Shunts                                                                               |
-| -              |     1 | PCB: MAX98302 EVALUATION KIT+                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU2 | 1 | 3-pin header |
+| JU3 | 1 | 5-pin header |
+| L1-L4 | 0 | Not installed, 22 F H Q 20%, 1.29A inductors TOKO A916CY-220M (provided with EV kit) |
+| OUTL+, OUTR+ | 2 | Red multipurpose test points |
+| OUTL-, OUTR- | 2 | White multipurpose test points |
+| R1, R2 | 2 | 100k I Q 5% resistors (0603) |
+| R3, R4, R7, R8 | 4 | 22 I Q 5% resistors (0603) |
+| U1 | 1 | 2W Class D amplifier (14 TDFN-EP*) Maxim MAX98302ETD+ |
+| - | 4 | Shunts |
+| - | 1 | PCB: MAX98302 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TOKO America, Inc.                     | 847-297-0070 | www.tokoam.com              |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX98302 when contacting these component suppliers.
 
@@ -89,10 +89,10 @@ The  EV  kit  features  jumpers  JU1  and  JU4  to  select between a differentia
 
 ## Table 1. JU1 and JU4 Jumper Selection
 
-| SHUNT POSITION   | IN_- PIN                                                 | DEVICE OPERATION   |
-|------------------|----------------------------------------------------------|--------------------|
-| Installed*       | AC-grounded                                              | Single-ended input |
-| Not installed    | AC-coupled to user- supplied negative differential input | Differential input |
+| SHUNT POSITION | IN_- PIN | DEVICE OPERATION |
+| - | - | - |
+| Installed* | AC-grounded | Single-ended input |
+| Not installed | AC-coupled to user- supplied negative differential input | Differential input |
 
 ## Procedure
 
@@ -129,10 +129,10 @@ The  EV  kit  features  3-pin  jumper  JU2  to  control  the active-low shutdown
 
 ## Table 2. JU2 Jumper Selection ( SHDN )
 
-| SHUNT POSITION   | SHDN PIN          | DEVICE OPERATION   |
-|------------------|-------------------|--------------------|
-| 1-2*             | Connected to PVDD | Normal operation   |
-| 2-3              | Connected to PGND | Shutdown mode      |
+| SHUNT POSITION | SHDN PIN | DEVICE OPERATION |
+| - | - | - |
+| 1-2* | Connected to PVDD | Normal operation |
+| 2-3 | Connected to PGND | Shutdown mode |
 
 <!-- image -->
 
@@ -142,13 +142,13 @@ The  EV  kit features 5-pin jumper  JU3  to control the  MAX98302's five  progra
 
 Table 3. JU3 Jumper Selection (GAIN)
 
-| SHUNT POSITION   | GAIN PIN                                     |   MAxIMUM GAIN (dB) |
-|------------------|----------------------------------------------|---------------------|
-| 1-2              | Connected to PVDD through 100k I resistor R1 |                   9 |
-| 1-3*             | Connected to PVDD                            |                  12 |
-| 1-4              | Connected to PGND through 100k I resistor R2 |                  15 |
-| 1-5              | Connected to PGND                            |                  18 |
-| Not installed    | Unconnected                                  |                   6 |
+| SHUNT POSITION | GAIN PIN | MAxIMUM GAIN (dB) |
+| - | - | - |
+| 1-2 | Connected to PVDD through 100k I resistor R1 | 9 |
+| 1-3* | Connected to PVDD | 12 |
+| 1-4 | Connected to PGND through 100k I resistor R2 | 15 |
+| 1-5 | Connected to PGND | 18 |
+| Not installed | Unconnected | 6 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    3
 
@@ -184,9 +184,9 @@ Figure 4. MAX98302 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/10            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

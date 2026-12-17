@@ -7,17 +7,17 @@ The MAX9568 is a stand-alone device that requires no external components for tim
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| CVID_IN       |     1 | 50 Ω BNC PCB-mount jack connector                                   |
-| CVIDIN        |     0 | Not installed, test point                                           |
-| C1, C3        |     2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
-| C2            |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106M  |
-| C4            |     0 | Not installed, capacitor (0603)                                     |
-| R1            |     1 | 75 Ω ±1% resistor (0603)                                            |
-| R2            |     0 | Not installed, resistor-short (PC trace) (0603)                     |
-| U1            |     1 | Video sync separator (16 QSOP) Maxim MAX9568EEE+                    |
-| -             |     1 | PCB: MAX9568 Evaluation Kit+                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| CVID_IN | 1 | 50 Ω BNC PCB-mount jack connector |
+| CVIDIN | 0 | Not installed, test point |
+| C1, C3 | 2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C2 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106M |
+| C4 | 0 | Not installed, capacitor (0603) |
+| R1 | 1 | 75 Ω ±1% resistor (0603) |
+| R2 | 0 | Not installed, resistor-short (PC trace) (0603) |
+| U1 | 1 | Video sync separator (16 QSOP) Maxim MAX9568EEE+ |
+| - | 1 | PCB: MAX9568 Evaluation Kit+ |
 
 <!-- image -->
 
@@ -37,16 +37,16 @@ The MAX9568 is a stand-alone device that requires no external components for tim
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9568EVKIT+ | EV Kit |
 
 ## MAX9568 Evaluation Kit
 
 ## Component Supplier
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX9568 when contacting this component supplier.
@@ -107,16 +107,16 @@ The HL PCB pad outputs a logic-high to indicate 625i, 625p/576p, and 1080i stand
 
 Table 1. Video Standard Output Decoding
 
-| TV STANDARD   | CLASSIFICATION   | MAX9568 EV KIT OUTPUT PADS   | MAX9568 EV KIT OUTPUT PADS   | MAX9568 EV KIT OUTPUT PADS   | MAX9568 EV KIT OUTPUT PADS   |
-|---------------|------------------|------------------------------|------------------------------|------------------------------|------------------------------|
-|               |                  | FR                           | SDTV                         | HDTV                         | HL                           |
-| 525i          | SDTV             | High                         | High                         | Low                          | Low                          |
-| 625i          | SDTV             | Low                          | High                         | Low                          | High                         |
-| 525p/480p     | EDTV             | High                         | Low                          | Low                          | Low                          |
-| 625p/576p     | EDTV             | Low                          | Low                          | Low                          | High                         |
-| 720p          | HDTV             | High                         | Low                          | High                         | Low                          |
-| 1080i/60      | HDTV             | High                         | Low                          | High                         | High                         |
-| 1080i/50      | HDTV             | Low                          | Low                          | High                         | High                         |
+| TV STANDARD | CLASSIFICATION | MAX9568 EV KIT OUTPUT PADS | MAX9568 EV KIT OUTPUT PADS | MAX9568 EV KIT OUTPUT PADS | MAX9568 EV KIT OUTPUT PADS |
+| - | - | - | - | - | - |
+|  |  | FR | SDTV | HDTV | HL |
+| 525i | SDTV | High | High | Low | Low |
+| 625i | SDTV | Low | High | Low | High |
+| 525p/480p | EDTV | High | Low | Low | Low |
+| 625p/576p | EDTV | Low | Low | Low | High |
+| 720p | HDTV | High | Low | High | Low |
+| 1080i/60 | HDTV | High | Low | High | High |
+| 1080i/50 | HDTV | Low | Low | High | High |
 
 ## Frame Rate Output (FR)
 

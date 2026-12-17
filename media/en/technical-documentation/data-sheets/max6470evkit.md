@@ -5,21 +5,21 @@ The MAX6470 evaluation kit (EV kit) circuit features the MAX6470 low-dropout lin
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                                    |
-|----------------|-------|------------------------------------------------------------------------------------------------|
-| C1             |     1 | 1µF ± 10%, 6.3V X5R ceramic capacitor (0603) Taiyo Yuden JMK107BJ105KA or TDK C1608X5R1A105K   |
-| C2             |     1 | 3.3µF ± 10%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ335KG or TDK C2012X5R1A335K |
-| C3             |     0 | Not installed, capacitor (0603)                                                                |
-| C4             |     0 | Not installed, capacitor (0805)                                                                |
-| R1, R2, R4, R5 |     0 | Not installed, resistors (0603)                                                                |
-| R3             |     1 | 100k Ω ± 5% resistor (0603)                                                                    |
-| U1             |     1 | MAX6470UT33BD3 (6-pin SOT23), top mark ABFG                                                    |
-| U2             |     0 | Not installed (8-pin QFN)                                                                      |
-| JU1, JU2       |     2 | 3-pin headers                                                                                  |
-| None           |     2 | Shunts (JU1, JU2)                                                                              |
-| None           |     1 | MAX6470 PC board                                                                               |
-| None           |     1 | MAX6470 data sheet                                                                             |
-| None           |     1 | MAX6470 EV kit data sheet                                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ± 10%, 6.3V X5R ceramic capacitor (0603) Taiyo Yuden JMK107BJ105KA or TDK C1608X5R1A105K |
+| C2 | 1 | 3.3µF ± 10%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ335KG or TDK C2012X5R1A335K |
+| C3 | 0 | Not installed, capacitor (0603) |
+| C4 | 0 | Not installed, capacitor (0805) |
+| R1, R2, R4, R5 | 0 | Not installed, resistors (0603) |
+| R3 | 1 | 100k Ω ± 5% resistor (0603) |
+| U1 | 1 | MAX6470UT33BD3 (6-pin SOT23), top mark ABFG |
+| U2 | 0 | Not installed (8-pin QFN) |
+| JU1, JU2 | 2 | 3-pin headers |
+| None | 2 | Shunts (JU1, JU2) |
+| None | 1 | MAX6470 PC board |
+| None | 1 | MAX6470 data sheet |
+| None | 1 | MAX6470 EV kit data sheet |
 
 <!-- image -->
 
@@ -35,9 +35,9 @@ The MAX6470 evaluation kit (EV kit) circuit features the MAX6470 low-dropout lin
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX6470EVKIT | 0°C to +70°C | 6 SOT23      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX6470EVKIT | 0°C to +70°C | 6 SOT23 |
 
 ## Quick Start
 
@@ -53,10 +53,10 @@ The MAX6470 EV kit is fully assembled and tested. Follow these steps to verify b
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note:
 
@@ -88,11 +88,11 @@ The EV kit features a logic SHDN input that allows the regulator to shut down, t
 
 ## Table 1. Jumper JU1
 
-| SHUNT LOCATION   | SHDN PIN                         | EV KIT OPERATION              |
-|------------------|----------------------------------|-------------------------------|
-| 1 and 2          | Connected to VIN                 | U1 enabled                    |
-| 2 and 3          | Connected to GND                 | Shutdown mode                 |
-| None             | Connected to external controller | External controller sets mode |
+| SHUNT LOCATION | SHDN PIN | EV KIT OPERATION |
+| - | - | - |
+| 1 and 2 | Connected to VIN | U1 enabled |
+| 2 and 3 | Connected to GND | Shutdown mode |
+| None | Connected to external controller | External controller sets mode |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -102,10 +102,10 @@ The microprocessor supervisory reset circuitry is fully integrated into the MAX6
 
 ## Table 2. Jumper JU2
 
-| SHUNT LOCATION   | EV KIT OPERATION                  |
-|------------------|-----------------------------------|
-| 1 and 2          | RESET logic high = V OUT          |
-| 2 and 3          | RESET logic high = external V REF |
+| SHUNT LOCATION | EV KIT OPERATION |
+| - | - |
+| 1 and 2 | RESET logic high = V OUT |
+| 2 and 3 | RESET logic high = external V REF |
 
 ## PC Board Dual Circuitry
 

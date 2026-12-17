@@ -5,10 +5,10 @@ The MAX1127 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Part Selection Table
 
-| PART       |   SPEED (Msps) |
-|------------|----------------|
-| MAX1126EGK |             40 |
-| MAX1127EGK |             65 |
+| PART | SPEED (Msps) |
+| - | - |
+| MAX1126EGK | 40 |
+| MAX1127EGK | 65 |
 
 <!-- image -->
 
@@ -26,23 +26,23 @@ The MAX1127 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX1127EVKIT | 0 ° C to +70 ° C | 68 QFN       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1127EVKIT | 0 ° C to +70 ° C | 68 QFN |
 
 Note: To evaluate the MAX1126, request a free MAX1126EGK sample with the MAX1127EVKIT.
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE               |
-|-----------------------|--------------|--------------|-----------------------|
-| AVX                   | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Diodes Inc            | 805-446-4800 | 805-446-4850 | www.diodes.com        |
-| Panasonic             | 714-373-7366 | 714-737-7323 | www.panasonic.com     |
-| TDK                   | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Vishay/Vitramon       | 203-268-6261 | 203-452-5670 | www.vishay.com        |
-| Zetex USA             | 631-543-7100 | 631-864-7630 | www.zetex.com         |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Diodes Inc | 805-446-4800 | 805-446-4850 | www.diodes.com |
+| Panasonic | 714-373-7366 | 714-737-7323 | www.panasonic.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Vishay/Vitramon | 203-268-6261 | 203-452-5670 | www.vishay.com |
+| Zetex USA | 631-543-7100 | 631-864-7630 | www.zetex.com |
 
 Note:
 
@@ -54,57 +54,57 @@ Indicate that you are using the MAX1127 when contacting these component supplier
 
 ## MAX1127 Evaluation Kit
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                                                                                    |
-|------------------------------|-------|----------------------------------------------------------------------------------------------------------------|
-| C1-C12, C59-C64, C81-C85     |    23 | 0.1µF ± 20%, X5R 10V ceramic capacitors (0402) TDK C1005X5R1A104M                                              |
-| C13-C20                      |     0 | Not installed (0603)                                                                                           |
-| C21-C28                      |     8 | 39pF ± 5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H390J                                                |
-| C29-C44, C77-C80, C92, C93   |    20 | 1.0µF ± 20%, X5R 6.3V ceramic capacitors (0402) TDK C1005X5R0J105M                                             |
-| C45, C46, C47, C55, C86-C89  |     8 | 220µF ± 20%, 6.3V tantalum capacitors (C case) AVX TPSC227M006R0250                                            |
-| C48, C49, C50, C56           |     0 | Not installed (C case)                                                                                         |
-| C51, C52, C53, C57, C90, C91 |     6 | 10µF ± 20%, X5R 10V ceramic capacitors (1210) TDK C3225X5R1A106M                                               |
-| C54                          |     1 | 2.2 µ F ± 20%, X5R 6.3V ceramic capacitor (0603) TDK C1608X5R0J225M                                            |
-| C58, C65-C76                 |    13 | 0.01µF ± 5%, 25V C0G ceramic capacitors (0603) TDK C1608C0G1E103J                                              |
-| C94-C121                     |    28 | 0.1µF ± 20%, X5R 6.3V ceramic capacitors (0201) TDK C0603X5R0J104M                                             |
-| D1                           |     1 | Dual Schottky diode (SOT23) Zetex BAS70-04 Central Semiconductor CMPD6263S Vishay BAS70-04 Diodes Inc BAS70-04 |
-| D2, D3                       |     2 | Green surface-mount LEDs (SS) Panasonic LNJ308G8LRA                                                            |
-| J1-J5                        |     5 | SMA PC-mount connectors                                                                                        |
-| J6, J7, J12-J15              |     6 | Dual row, 40-pin headers                                                                                       |
-| J8-J11                       |     4 | 2-pin headers                                                                                                  |
-| J16                          |     0 | Not installed                                                                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C12, C59-C64, C81-C85 | 23 | 0.1µF ± 20%, X5R 10V ceramic capacitors (0402) TDK C1005X5R1A104M |
+| C13-C20 | 0 | Not installed (0603) |
+| C21-C28 | 8 | 39pF ± 5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H390J |
+| C29-C44, C77-C80, C92, C93 | 20 | 1.0µF ± 20%, X5R 6.3V ceramic capacitors (0402) TDK C1005X5R0J105M |
+| C45, C46, C47, C55, C86-C89 | 8 | 220µF ± 20%, 6.3V tantalum capacitors (C case) AVX TPSC227M006R0250 |
+| C48, C49, C50, C56 | 0 | Not installed (C case) |
+| C51, C52, C53, C57, C90, C91 | 6 | 10µF ± 20%, X5R 10V ceramic capacitors (1210) TDK C3225X5R1A106M |
+| C54 | 1 | 2.2 µ F ± 20%, X5R 6.3V ceramic capacitor (0603) TDK C1608X5R0J225M |
+| C58, C65-C76 | 13 | 0.01µF ± 5%, 25V C0G ceramic capacitors (0603) TDK C1608C0G1E103J |
+| C94-C121 | 28 | 0.1µF ± 20%, X5R 6.3V ceramic capacitors (0201) TDK C0603X5R0J104M |
+| D1 | 1 | Dual Schottky diode (SOT23) Zetex BAS70-04 Central Semiconductor CMPD6263S Vishay BAS70-04 Diodes Inc BAS70-04 |
+| D2, D3 | 2 | Green surface-mount LEDs (SS) Panasonic LNJ308G8LRA |
+| J1-J5 | 5 | SMA PC-mount connectors |
+| J6, J7, J12-J15 | 6 | Dual row, 40-pin headers |
+| J8-J11 | 4 | 2-pin headers |
+| J16 | 0 | Not installed |
 
 ## Component List
 
-| DESIGNATION                     |   QTY | DESCRIPTION                                                                         |
-|---------------------------------|-------|-------------------------------------------------------------------------------------|
-| JU1-JU9, JU11, JU12, JU15- JU18 |    15 | Jumper, 3-pin headers                                                               |
-| JU10                            |     0 | Not installed (SIP-3)                                                               |
-| JU13                            |     1 | Jumper, dual row, 8-pin header                                                      |
-| N1                              |     1 | Digital logic n-channel MOSFET (SOT23), top mark = 702 Central Semiconductor 2N7002 |
-| R1-R16, R22-R25, R82-R93        |     0 | Not installed (0603)                                                                |
-| R17-R21, R58-R75                |    23 | 49.9 Ω ± 1% resistors (0603)                                                        |
-| R26-R36, R76-R81                |     0 | Not installed (0402)                                                                |
-| R37-R44                         |     8 | 10 Ω ± 1% resistors (0402)                                                          |
-| R45-R50                         |     6 | 100 Ω ± 1% resistors (0603)                                                         |
-| R51                             |     1 | 100k Ω potentiometer, 19 turn, 3/8in                                                |
-| R52, R53, R56                   |     3 | 4.02k Ω ± 1% resistors (0603)                                                       |
-| R54                             |     1 | 5k Ω potentiometer, 19 turn, 3/8in                                                  |
-| R55                             |     1 | 2k Ω ± 1% resistor (0603)                                                           |
-| R57                             |     1 | 13.0k Ω ± 1% resistor (0603)                                                        |
-| R94, R95                        |     2 | 4.7k Ω ± 5% resistors (0603)                                                        |
-| R96, R97                        |     2 | 330 Ω ± 5% resistors (1206)                                                         |
-| R98                             |     1 | 10k Ω ± 5% resistor (0603)                                                          |
-| SW1                             |     1 | Momentary pushbutton switch                                                         |
-| T1-T4                           |     4 | 1:1 800MHz RF transformers Mini-Circuits ADT1-1WT                                   |
-| TP1-TP9                         |     9 | Test points (black)                                                                 |
-| TP10-TP12                       |     0 | Not installed                                                                       |
-| U1                              |     1 | Maxim MAX1127EGK (68-pin QFN)                                                       |
-| U2                              |     1 | Maxim MAX9111ESA (8-pin SO)                                                         |
-| U3-U8                           |     6 | Maxim MAX9375EUA(8-pin µMAX)                                                        |
-| U9                              |     1 | Xilinx XC2V80-5FG256C (FGBGA-256) or Xilinx XC2V80-5FG256I (FGBGA-256)              |
-| U10                             |     1 | Xilinx XC18V01SO20C (20-pin SO)                                                     |
-| None                            |    16 | Shunts                                                                              |
-| None                            |     1 | MAX1127 PC board                                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1-JU9, JU11, JU12, JU15- JU18 | 15 | Jumper, 3-pin headers |
+| JU10 | 0 | Not installed (SIP-3) |
+| JU13 | 1 | Jumper, dual row, 8-pin header |
+| N1 | 1 | Digital logic n-channel MOSFET (SOT23), top mark = 702 Central Semiconductor 2N7002 |
+| R1-R16, R22-R25, R82-R93 | 0 | Not installed (0603) |
+| R17-R21, R58-R75 | 23 | 49.9 Ω ± 1% resistors (0603) |
+| R26-R36, R76-R81 | 0 | Not installed (0402) |
+| R37-R44 | 8 | 10 Ω ± 1% resistors (0402) |
+| R45-R50 | 6 | 100 Ω ± 1% resistors (0603) |
+| R51 | 1 | 100k Ω potentiometer, 19 turn, 3/8in |
+| R52, R53, R56 | 3 | 4.02k Ω ± 1% resistors (0603) |
+| R54 | 1 | 5k Ω potentiometer, 19 turn, 3/8in |
+| R55 | 1 | 2k Ω ± 1% resistor (0603) |
+| R57 | 1 | 13.0k Ω ± 1% resistor (0603) |
+| R94, R95 | 2 | 4.7k Ω ± 5% resistors (0603) |
+| R96, R97 | 2 | 330 Ω ± 5% resistors (1206) |
+| R98 | 1 | 10k Ω ± 5% resistor (0603) |
+| SW1 | 1 | Momentary pushbutton switch |
+| T1-T4 | 4 | 1:1 800MHz RF transformers Mini-Circuits ADT1-1WT |
+| TP1-TP9 | 9 | Test points (black) |
+| TP10-TP12 | 0 | Not installed |
+| U1 | 1 | Maxim MAX1127EGK (68-pin QFN) |
+| U2 | 1 | Maxim MAX9111ESA (8-pin SO) |
+| U3-U8 | 6 | Maxim MAX9375EUA(8-pin µMAX) |
+| U9 | 1 | Xilinx XC2V80-5FG256C (FGBGA-256) or Xilinx XC2V80-5FG256I (FGBGA-256) |
+| U10 | 1 | Xilinx XC18V01SO20C (20-pin SO) |
+| None | 16 | Shunts |
+| None | 1 | MAX1127 PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -214,18 +214,18 @@ When driving the MAX1127 EV kit with anything other than the default 65MHz clock
 
 Table 1. Power-Down Shunt Settings (JU1-JU5)
 
-| JUMPER      | SHUNT POSITION   | POWER-DOWN CONNECTIONS   | CHANNEL      | DESCRIPTION           |
-|-------------|------------------|--------------------------|--------------|-----------------------|
-| JU1 (PD0)   | 1-2              | AVDD                     | 0            | Channel 0 disabled    |
-| JU1 (PD0)   | 2-3*             | GND                      | 0            | Channel 0 enabled     |
-| JU2 (PD1)   | 1-2              | AVDD                     | 1            | Channel 1 disabled    |
-| JU2 (PD1)   | 2-3*             | GND                      | 1            | Channel 1 enabled     |
-| JU3 (PD2)   | 1-2              | AVDD                     | 2            | Channel 2 disabled    |
-| JU3 (PD2)   | 2-3*             | GND                      | 2            | Channel 2 enabled     |
-| JU4 (PD3)   | 1-2              | AVDD                     | 3            | Channel 3 disabled    |
-| JU4 (PD3)   | 2-3*             | GND                      | 3            | Channel 3 enabled     |
-| JU5 (PDALL) | 1-2              | AVDD                     | ALL CHANNELS | All channels disabled |
-| JU5 (PDALL) | 2-3*             | GND                      | ALL CHANNELS | All channels enabled  |
+| JUMPER | SHUNT POSITION | POWER-DOWN CONNECTIONS | CHANNEL | DESCRIPTION |
+| - | - | - | - | - |
+| JU1 (PD0) | 1-2 | AVDD | 0 | Channel 0 disabled |
+| JU1 (PD0) | 2-3* | GND | 0 | Channel 0 enabled |
+| JU2 (PD1) | 1-2 | AVDD | 1 | Channel 1 disabled |
+| JU2 (PD1) | 2-3* | GND | 1 | Channel 1 enabled |
+| JU3 (PD2) | 1-2 | AVDD | 2 | Channel 2 disabled |
+| JU3 (PD2) | 2-3* | GND | 2 | Channel 2 enabled |
+| JU4 (PD3) | 1-2 | AVDD | 3 | Channel 3 disabled |
+| JU4 (PD3) | 2-3* | GND | 3 | Channel 3 enabled |
+| JU5 (PDALL) | 1-2 | AVDD | ALL CHANNELS | All channels disabled |
+| JU5 (PDALL) | 2-3* | GND | ALL CHANNELS | All channels enabled |
 
 *Default configuration: JU1-JU5 (2-3).
 
@@ -239,13 +239,13 @@ Ensure that the desired clock frequency falls between the min/max limits in Tabl
 
 Table 2. PLL Shunt Settings (JU10-JU12)
 
-|                | JUMPER   | JUMPER   | INPUT CLOCK RANGE (MHz)   | INPUT CLOCK RANGE (MHz)   |
-|----------------|----------|----------|---------------------------|---------------------------|
-|                | JU11     | JU12     | MIN                       | MAX                       |
-| SHUNT POSITION | 2-3*     | 2-3*     | 48.750                    | 65.000                    |
-|                | 2-3      | 1-2      | 32.500                    | 48.750                    |
-|                | 1-2      | 2-3      | 24.375                    | 32.500                    |
-|                | 1-2      | 1-2      | 16.000                    | 24.375                    |
+|  | JUMPER | JUMPER | INPUT CLOCK RANGE (MHz) | INPUT CLOCK RANGE (MHz) |
+| - | - | - | - | - |
+|  | JU11 | JU12 | MIN | MAX |
+| SHUNT POSITION | 2-3* | 2-3* | 48.750 | 65.000 |
+|  | 2-3 | 1-2 | 32.500 | 48.750 |
+|  | 1-2 | 2-3 | 24.375 | 32.500 |
+|  | 1-2 | 1-2 | 16.000 | 24.375 |
 
 ## Input Signal
 
@@ -257,12 +257,12 @@ The MAX1127 EV kit can be configured to use the MAX1127's internal reference, or
 
 Table 3. Reference Shunt Settings (JU13)
 
-| SHUNT POSITION   | DESCRIPTION                                                                        |
-|------------------|------------------------------------------------------------------------------------|
-| 1-2              | Internal reference disabled. Apply an external reference voltage at the REFIO pad. |
-| 3-4*             | Internal reference enabled.                                                        |
-| 5-6              | RESERVED. DO NOT USE.                                                              |
-| 7-8              | RESERVED. DO NOT USE.                                                              |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2 | Internal reference disabled. Apply an external reference voltage at the REFIO pad. |
+| 3-4* | Internal reference enabled. |
+| 5-6 | RESERVED. DO NOT USE. |
+| 7-8 | RESERVED. DO NOT USE. |
 
 ## Output Signal
 
@@ -286,10 +286,10 @@ The digital output coding can be chosen to be either two's complement or straigh
 
 ## Table 4. Output Format Shunt Settings (JU8)
 
-| SHUNT POSITION   | T /B PIN   | DESCRIPTION                                                                       |
-|------------------|------------|-----------------------------------------------------------------------------------|
-| 1-2*             | AV DD      | Straight offset binary selected. Digital output in straight offset binary format. |
-| 2-3              | GND        | Two's complement selected. Digital output in two's complement format.             |
+| SHUNT POSITION | T /B PIN | DESCRIPTION |
+| - | - | - |
+| 1-2* | AV DD | Straight offset binary selected. Digital output in straight offset binary format. |
+| 2-3 | GND | Two's complement selected. Digital output in two's complement format. |
 
 ## Double-Termination Settings
 
@@ -297,19 +297,19 @@ The MAX1127 features trimmed, internal 100 Ω termination  resistors  between  
 
 Table 5. Double Termination Shunt Settings (JU6)
 
-| SHUNT POSITION   | DT PIN   | DESCRIPTION                                                 |
-|------------------|----------|-------------------------------------------------------------|
-| 1-2              | AV DD    | Double termination selected. Outputs are double terminated. |
-| 2-3*             | GND      | Single termination selected. Outputs are single terminated. |
+| SHUNT POSITION | DT PIN | DESCRIPTION |
+| - | - | - |
+| 1-2 | AV DD | Double termination selected. Outputs are double terminated. |
+| 2-3* | GND | Single termination selected. Outputs are single terminated. |
 
 ## MAX1127 Evaluation Kit
 
 ## Table 6. SLVS Shunt Settings (JU7)
 
-| SHUNT POSITION   | SLVS/ LVDS PIN   | DESCRIPTION   |
-|------------------|------------------|---------------|
-| 1-2              | AV DD            | SLVS outputs  |
-| 2-3*             | GND              | LVDS outputs  |
+| SHUNT POSITION | SLVS/ LVDS PIN | DESCRIPTION |
+| - | - | - |
+| 1-2 | AV DD | SLVS outputs |
+| 2-3* | GND | LVDS outputs |
 
 ## LVDS Test Pattern
 
@@ -317,29 +317,29 @@ To debug signal integrity problems, the MAX1127 can generate a factory-default t
 
 ## Table 7. LVDS Test Pattern Shunt Settings (JU9)
 
-| SHUNT POSITION   | LVDSTEST PIN   | DESCRIPTION                                                                    |
-|------------------|----------------|--------------------------------------------------------------------------------|
-| 1-2              | AV DD          | Test pattern (0000 1011 1101) transmitted, LSB first, on all SLVS/LVDS outputs |
-| 2-3*             | GND            | Normal operation                                                               |
+| SHUNT POSITION | LVDSTEST PIN | DESCRIPTION |
+| - | - | - |
+| 1-2 | AV DD | Test pattern (0000 1011 1101) transmitted, LSB first, on all SLVS/LVDS outputs |
+| 2-3* | GND | Normal operation |
 
 * Default configuration: JU9 (2-3).
 
 ## Table 8. Output Bit Locations
 
-| SIGNAL   | SIGNAL   | UNBUFFERED (LVDS OR SLVS)   | BUFFERED (LVPECL)   | DESCRIPTION   |
-|----------|----------|-----------------------------|---------------------|---------------|
-| CH0      | P        | J6-5                        | J7-5                | Channel 0     |
-| CH0      | N        | J6-6                        | J7-6                | Channel 0     |
-| CH1      | P        | J6-11                       | J7-11               | Channel 1     |
-| CH1      | N        | J6-12                       | J7-12               | Channel 1     |
-| CLKOUT   | P        | J6-17                       | J7-17               | Clock         |
-| CLKOUT   | N        | J6-18                       | J7-18               | Clock         |
-| FRAME    | P        | J6-23                       | J7-23               | Frame         |
-| FRAME    | N        | J6-24                       | J7-24               | Frame         |
-| CH2      | P        | J6-29                       | J7-29               | Channel 2     |
-| CH2      | N        | J6-30                       | J7-30               | Channel 2     |
-| CH3      | P        | J6-35                       | J7-35               | Channel 3     |
-| CH3      | N        | J6-36                       | J7-36               | Channel 3     |
+| SIGNAL | SIGNAL | UNBUFFERED (LVDS OR SLVS) | BUFFERED (LVPECL) | DESCRIPTION |
+| - | - | - | - | - |
+| CH0 | P | J6-5 | J7-5 | Channel 0 |
+| CH0 | N | J6-6 | J7-6 | Channel 0 |
+| CH1 | P | J6-11 | J7-11 | Channel 1 |
+| CH1 | N | J6-12 | J7-12 | Channel 1 |
+| CLKOUT | P | J6-17 | J7-17 | Clock |
+| CLKOUT | N | J6-18 | J7-18 | Clock |
+| FRAME | P | J6-23 | J7-23 | Frame |
+| FRAME | N | J6-24 | J7-24 | Frame |
+| CH2 | P | J6-29 | J7-29 | Channel 2 |
+| CH2 | N | J6-30 | J7-30 | Channel 2 |
+| CH3 | P | J6-35 | J7-35 | Channel 3 |
+| CH3 | N | J6-36 | J7-36 | Channel 3 |
 
 P: True
 
@@ -361,22 +361,22 @@ Channel 0 through channel 3 data is captured on headers J12 through J15. See Tab
 
 Table 9. Output Bit Locations (J12-J15)
 
-| BIT   | POSITION   | POSITION   | POSITION   | POSITION   |
-|-------|------------|------------|------------|------------|
-| BIT   | CH0        | CH1        | CH2        | CH3        |
-| CLK   | J12-38     | J13-38     | J14-38     | J15-38     |
-| D11   | J12-26     | J13-26     | J14-26     | J15-26     |
-| D10   | J12-24     | J13-24     | J14-24     | J15-24     |
-| D9    | J12-22     | J13-22     | J14-22     | J15-22     |
-| D8    | J12-20     | J13-20     | J14-20     | J15-20     |
-| D7    | J12-18     | J13-18     | J14-18     | J15-18     |
-| D6    | J12-16     | J13-16     | J14-16     | J15-16     |
-| D5    | J12-14     | J13-14     | J14-14     | J15-14     |
-| D4    | J12-12     | J13-12     | J14-12     | J15-12     |
-| D3    | J12-10     | J13-10     | J14-10     | J15-10     |
-| D2    | J12-8      | J13-8      | J14-8      | J15-8      |
-| D1    | J12-6      | J13-6      | J14-6      | J15-6      |
-| D0    | J12-4      | J13-4      | J14-4      | J15-4      |
+| BIT | POSITION | POSITION | POSITION | POSITION |
+| - | - | - | - | - |
+| BIT | CH0 | CH1 | CH2 | CH3 |
+| CLK | J12-38 | J13-38 | J14-38 | J15-38 |
+| D11 | J12-26 | J13-26 | J14-26 | J15-26 |
+| D10 | J12-24 | J13-24 | J14-24 | J15-24 |
+| D9 | J12-22 | J13-22 | J14-22 | J15-22 |
+| D8 | J12-20 | J13-20 | J14-20 | J15-20 |
+| D7 | J12-18 | J13-18 | J14-18 | J15-18 |
+| D6 | J12-16 | J13-16 | J14-16 | J15-16 |
+| D5 | J12-14 | J13-14 | J14-14 | J15-14 |
+| D4 | J12-12 | J13-12 | J14-12 | J15-12 |
+| D3 | J12-10 | J13-10 | J14-10 | J15-10 |
+| D2 | J12-8 | J13-8 | J14-8 | J15-8 |
+| D1 | J12-6 | J13-6 | J14-6 | J15-6 |
+| D0 | J12-4 | J13-4 | J14-4 | J15-4 |
 
 Note: Odd-numbered pins are connected to ground. Remaining pins are No Connects.
 
@@ -396,10 +396,10 @@ The MAX1127 EV kit can also be used to verify the MAX1126 performance. To evalua
 
 Table 10. Deserializer Output Enables (JU15-JU18)
 
-| SHUNT POSITION   | DESCRIPTION                  |
-|------------------|------------------------------|
-| 1-2              | Deserializer output disabled |
-| 2-3*             | Deserializer output enabled  |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2 | Deserializer output disabled |
+| 2-3* | Deserializer output enabled |
 
 ## MAX1127 Evaluation Kit
 

@@ -33,8 +33,8 @@ Windows and Windows XP are registered trademarks and registered service marks of
 
 ## MA31850/MAX31851 EV Kit Files
 
-| FILE                      | DESCRIPTION         |
-|---------------------------|---------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX31850_51EVKitSetup.EXE | Application Program |
 
 Note: The .EXE is downloaded as a .ZIP file.
@@ -49,35 +49,35 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION            |   QTY | DESCRIPTION                                |
-|------------------------|-------|--------------------------------------------|
-| C1, C5, C203, C214     |     4 | 0.01µF ceramic capacitors (0805)           |
-| C2, C3, C6, C7, C215   |     0 | Do not populate, ceramic capacitors (0805) |
-| C4, C8, C212           |     3 | 0.1µF ceramic capacitors (0805)            |
-| C201, C202, C204       |     3 | 10µF ceramic capacitors (0805)             |
-| C211                   |     1 | 1.0µF ceramic capacitor (0805)             |
-| C213                   |     1 | 0.22µF ceramic capacitor (0805)            |
-| D20, D21               |     2 | Red/green dual LEDs                        |
-| D22                    |     1 | Schottky diode                             |
-| J20                    |     1 | 5-pin female Micro-USB connector           |
-| J21                    |     0 | Do not populate, 2-pin header              |
-| JP1-JP12               |    12 | 3-pin (1 x 3) headers, 2.54mm pitch        |
-| L1-L4                  |     4 | 470Ω ferrite beads (0603) BLM18PG471SN1D   |
-| M200                   |     1 | 30V, 1.2ApMOS (3 SC70)                     |
-| R201, R202, R214, R218 |     4 | 0Ω ±1% resistors (0805)                    |
-| R203, R205             |     1 | 560Ω ±1% resistors (0805)                  |
-| R204                   |     1 | 100kΩ ±1% resistor (0805)                  |
-| R206                   |     1 | 45.3kΩ ±1% resistor (0805)                 |
-| R207                   |     1 | 10kΩ ±1% resistor (0805)                   |
-| R210, R217             |     2 | 4.7kΩ ±1% resistors (0805)                 |
-| R211, R212             |     2 | 330Ω ±1% resistors (0805)                  |
-| R213                   |     1 | 2.2kΩ ±1% resistor (0805)                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C5, C203, C214 | 4 | 0.01µF ceramic capacitors (0805) |
+| C2, C3, C6, C7, C215 | 0 | Do not populate, ceramic capacitors (0805) |
+| C4, C8, C212 | 3 | 0.1µF ceramic capacitors (0805) |
+| C201, C202, C204 | 3 | 10µF ceramic capacitors (0805) |
+| C211 | 1 | 1.0µF ceramic capacitor (0805) |
+| C213 | 1 | 0.22µF ceramic capacitor (0805) |
+| D20, D21 | 2 | Red/green dual LEDs |
+| D22 | 1 | Schottky diode |
+| J20 | 1 | 5-pin female Micro-USB connector |
+| J21 | 0 | Do not populate, 2-pin header |
+| JP1-JP12 | 12 | 3-pin (1 x 3) headers, 2.54mm pitch |
+| L1-L4 | 4 | 470Ω ferrite beads (0603) BLM18PG471SN1D |
+| M200 | 1 | 30V, 1.2ApMOS (3 SC70) |
+| R201, R202, R214, R218 | 4 | 0Ω ±1% resistors (0805) |
+| R203, R205 | 1 | 560Ω ±1% resistors (0805) |
+| R204 | 1 | 100kΩ ±1% resistor (0805) |
+| R206 | 1 | 45.3kΩ ±1% resistor (0805) |
+| R207 | 1 | 10kΩ ±1% resistor (0805) |
+| R210, R217 | 2 | 4.7kΩ ±1% resistors (0805) |
+| R211, R212 | 2 | 330Ω ±1% resistors (0805) |
+| R213 | 1 | 2.2kΩ ±1% resistor (0805) |
 
 ## Component Suppliers
 
-| SUPPLIER               | PHONE        | WEBSITE       |
-|------------------------|--------------|---------------|
-| AVX North America      | 864-967-2150 | www.avx.com   |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX North America | 864-967-2150 | www.avx.com |
 | Omega Engineering, Inc | 888-826-6342 | www.omega.com |
 
 Note:
@@ -88,24 +88,24 @@ Indicate that you are using the MAX31850/MAX31851 when contacting these componen
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| TH1           |     1 | K-type thermocouple socket Omega PCC-SMP-K-5-ROHS                   |
-| TH2           |     0 | Do not populate, thermocouple socket                                |
-| TP1           |     1 | White test point                                                    |
-| TP2, TP3      |     2 | Black test points                                                   |
-| TP6           |     1 | Red test point                                                      |
-| U1            |     1 | Thermocouple-to-digital converter (10 TDFN-EP*) Maxim MAX31850KATB+ |
-| U3            |     0 | Do not populate, MAX31850/ MAX31851                                 |
-| U2, U4        |     2 | TVS diode arrays (3 SOT) NUP2105LT1G                                |
-| U20           |     1 | Microcontroller (28 SO) Microchip PIC18LF2550-I/SO                  |
-| U21           |     1 | 50mA to 600mA current-limit switch (6 SOT23) Maxim MAX4995AAUT+     |
-| U22           |     1 | 500mALDO regulator Maxim MAX8902BATA+                               |
-| X1            |     1 | 48MHz, 3.3V oscillator (SMD) AVX KC3225A48.0000C30E00               |
-| -             |     1 | Micro-USB cable                                                     |
-| -             |     1 | K-type thermocouple Omega 5SRTC-GG-K-24-36-ROHS                     |
-| -             |    12 | Jumpers/shunts                                                      |
-| -             |     1 | PCB: MAX31850/51 EV Kit                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| TH1 | 1 | K-type thermocouple socket Omega PCC-SMP-K-5-ROHS |
+| TH2 | 0 | Do not populate, thermocouple socket |
+| TP1 | 1 | White test point |
+| TP2, TP3 | 2 | Black test points |
+| TP6 | 1 | Red test point |
+| U1 | 1 | Thermocouple-to-digital converter (10 TDFN-EP*) Maxim MAX31850KATB+ |
+| U3 | 0 | Do not populate, MAX31850/ MAX31851 |
+| U2, U4 | 2 | TVS diode arrays (3 SOT) NUP2105LT1G |
+| U20 | 1 | Microcontroller (28 SO) Microchip PIC18LF2550-I/SO |
+| U21 | 1 | 50mA to 600mA current-limit switch (6 SOT23) Maxim MAX4995AAUT+ |
+| U22 | 1 | 500mALDO regulator Maxim MAX8902BATA+ |
+| X1 | 1 | 48MHz, 3.3V oscillator (SMD) AVX KC3225A48.0000C30E00 |
+| - | 1 | Micro-USB cable |
+| - | 1 | K-type thermocouple Omega 5SRTC-GG-K-24-36-ROHS |
+| - | 12 | Jumpers/shunts |
+| - | 1 | PCB: MAX31850/51 EV Kit |
 
 ## Quick Start
 
@@ -152,15 +152,15 @@ Figure 1. MAX31850/MAX31851 EV Kit GUI (Read Data Tab)
 
 ## Table 1. Sensitivity of Thermocouples
 
-| TYPE   |   SENSITIVITY ( μ V/ºC) |
-|--------|-------------------------|
-| K*     |                  41.276 |
-| J      |                  57.953 |
-| N      |                  36.256 |
-| R      |                  10.506 |
-| S      |                   9.587 |
-| T      |                   52.18 |
-| E      |                  76.373 |
+| TYPE | SENSITIVITY ( μ V/ºC) |
+| - | - |
+| K* | 41.276 |
+| J | 57.953 |
+| N | 36.256 |
+| R | 10.506 |
+| S | 9.587 |
+| T | 52.18 |
+| E | 76.373 |
 
 *Default setting.
 
@@ -222,34 +222,34 @@ To power the device externally with 3.3V, move both jumpers on JP1 and JP2 to th
 
 ## Table 2. Items for Other Thermocouple Types
 
-| TYPE   | PART           | THERMOCOUPLE*             | SOCKET*     |
-|--------|----------------|---------------------------|-------------|
-| K      | MAX31850 KATB+ | 5SRTC-GG-K-24-36          | PCC-SMP-K-5 |
-| J      | MAX31850JATB+  | 5SRTC-GG-J-24-36          | PCC-SMP-J-5 |
-| N      | MAX31850NATB+  | NMQIN-010E-6 (unverified) | PCC-SMP-N-5 |
-| T      | MAX31850TATB+  | 5SRTC-GG-T-24-36          | PCC-SMP-T-5 |
-| E      | MAX31850EATB+  | 5SRTC-GG-E-24-36          | PCC-SMP-E-5 |
-| S      | MAX31851 SATB+ | -                         | -           |
-| R      | MAX31851RATB+  | -                         | -           |
+| TYPE | PART | THERMOCOUPLE* | SOCKET* |
+| - | - | - | - |
+| K | MAX31850 KATB+ | 5SRTC-GG-K-24-36 | PCC-SMP-K-5 |
+| J | MAX31850JATB+ | 5SRTC-GG-J-24-36 | PCC-SMP-J-5 |
+| N | MAX31850NATB+ | NMQIN-010E-6 (unverified) | PCC-SMP-N-5 |
+| T | MAX31850TATB+ | 5SRTC-GG-T-24-36 | PCC-SMP-T-5 |
+| E | MAX31850EATB+ | 5SRTC-GG-E-24-36 | PCC-SMP-E-5 |
+| S | MAX31851 SATB+ | - | - |
+| R | MAX31851RATB+ | - | - |
 
 ## MAX31850/MAX31851 Evaluation Kit
 
 Table 3. Description of Jumpers (JP1 -JP6)
 
-| JUMPER   | JUMPER POSITION   | DESCRIPTION                                                         |
-|----------|-------------------|---------------------------------------------------------------------|
-| JP1      | 3.3V              | Connects the VDD pin of the device to 3.3V for external power mode  |
-| JP1      | GND               | Connects the VDD pin of the device to GND for parasite power mode   |
-| JP2      | 3.3V              | Connects theAD pin's high reference to 3.3V for external power mode |
-| JP2      | DQ                | Connects theAD pin's high reference to DQ for parasite power mode   |
-| JP3      | High              | Connects AD3 to a high reference                                    |
-| JP3      | Low               | Connects AD3 to GND                                                 |
-| JP4      | High              | Connects AD2 to a high reference                                    |
-| JP4      | Low               | Connects AD2 to GND                                                 |
-| JP5      | High              | Connects AD1 to a high reference                                    |
-| JP5      | Low               | Connects AD1 to GND                                                 |
-| JP6      | High              | Connects AD0 to a high reference                                    |
-| JP6      | Low               | Connects AD0 to GND                                                 |
+| JUMPER | JUMPER POSITION | DESCRIPTION |
+| - | - | - |
+| JP1 | 3.3V | Connects the VDD pin of the device to 3.3V for external power mode |
+| JP1 | GND | Connects the VDD pin of the device to GND for parasite power mode |
+| JP2 | 3.3V | Connects theAD pin's high reference to 3.3V for external power mode |
+| JP2 | DQ | Connects theAD pin's high reference to DQ for parasite power mode |
+| JP3 | High | Connects AD3 to a high reference |
+| JP3 | Low | Connects AD3 to GND |
+| JP4 | High | Connects AD2 to a high reference |
+| JP4 | Low | Connects AD2 to GND |
+| JP5 | High | Connects AD1 to a high reference |
+| JP5 | Low | Connects AD1 to GND |
+| JP6 | High | Connects AD0 to a high reference |
+| JP6 | Low | Connects AD0 to GND |
 
 ## Troubleshooting
 
@@ -257,13 +257,13 @@ The EV kit should work on the first try directly out of the box. In the rare occ
 
 ## Table 4. Troubleshooting
 
-| SYMPTOM                                                 | CHECK                                                      | SOLUTION                                                                                                                                                                                                                                                                    |
-|---------------------------------------------------------|------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| GUI says hardware not found                             | Is the power LED (D20) red?                                | If yes, then the electronic fuse is in a fault state. Inspect for electrical shorts on the PCB and make sure that the PCB is not sitting on a conductive surface.                                                                                                           |
-| GUI says hardware not found                             | Does the com LED (D21) turn green when the GUI is running? | If not, then exit the GUI and try running it again. If the com LED still does not turn green, then exit the GUI and try connecting the USB cable to a different USB port on the PC. Wait for a Windows message that states the hardware is ready to use. Run the GUI again. |
-| GUI says hardware not found                             | Are any of the LEDs illuminated?                           | If not, then the PCB may not be getting power from the USB. Try a dif- ferent USB cable or a different USB port.                                                                                                                                                            |
-| The data temperature and power-supply data is incorrect | JP1 (VDD pin)                                              | The VDD pin cannot be left unconnected. Populate a jumper to the right (3.3V) position for external power or to the left (GND) position for parasite power.                                                                                                                 |
-| GUI says 'No ROM Codes found'                           | R218                                                       | Make sure R218 is populated. This connects the DQ pin to the USB to 1-Wire interface.                                                                                                                                                                                       |
+| SYMPTOM | CHECK | SOLUTION |
+| - | - | - |
+| GUI says hardware not found | Is the power LED (D20) red? | If yes, then the electronic fuse is in a fault state. Inspect for electrical shorts on the PCB and make sure that the PCB is not sitting on a conductive surface. |
+| GUI says hardware not found | Does the com LED (D21) turn green when the GUI is running? | If not, then exit the GUI and try running it again. If the com LED still does not turn green, then exit the GUI and try connecting the USB cable to a different USB port on the PC. Wait for a Windows message that states the hardware is ready to use. Run the GUI again. |
+| GUI says hardware not found | Are any of the LEDs illuminated? | If not, then the PCB may not be getting power from the USB. Try a dif- ferent USB cable or a different USB port. |
+| The data temperature and power-supply data is incorrect | JP1 (VDD pin) | The VDD pin cannot be left unconnected. Populate a jumper to the right (3.3V) position for external power or to the left (GND) position for parasite power. |
+| GUI says 'No ROM Codes found' | R218 | Make sure R218 is populated. This connects the DQ pin to the USB to 1-Wire interface. |
 
 ## MAX31850/MAX31851 Evaluation Kit
 
@@ -293,8 +293,8 @@ Figure 6. MAX31850/MAX31851 EV Kit PCB Layout -Bottom Layer
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX31850EVKIT# | EV Kit |
 
 # Denotes an RoHS-compliant device that may include lead(Pb), which is exempt under the RoHS requirements.
@@ -303,8 +303,8 @@ Figure 6. MAX31850/MAX31851 EV Kit PCB Layout -Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/13 | Initial release | - |
 
 Maxim Integrated cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim Integrated product. No circuit patent licenses are iPSOied. Ma[iP InteJrated reserves tKe riJKt to FKanJe tKe FirFuitr\ and sSeFifiFations ZitKout notiFe at an\ tiPe. 7Ke SaraPetriF vaOues (Pin an sKoZn in tKe EOeFtriFaO &amp;KaraFteristiFs tabOe are Juaranteed. Other parametric values quoted in this data sheet are provided for guidance.

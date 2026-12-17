@@ -9,12 +9,12 @@ The EV system software consists of the OneWireViewer (a  Java ®   program)  tha
 
 ## EV System Contents
 
-|   QTY | PART     | DESCRIPTION                                           |
-|-------|----------|-------------------------------------------------------|
-|     1 | DS9120P+ | Socket board (Dual TSOC and TO92)                     |
-|     1 | DS9490R# | 1-Wire USB adapter with RJ11                          |
-|     3 | DS2401P+ | 64-bit silicon serial number (3 TO92)                 |
-|     3 | DS2406P+ | 1-Wire, dual-addressable switch plus 1Kb EPROM memory |
+| QTY | PART | DESCRIPTION |
+| - | - | - |
+| 1 | DS9120P+ | Socket board (Dual TSOC and TO92) |
+| 1 | DS9490R# | 1-Wire USB adapter with RJ11 |
+| 3 | DS2401P+ | 64-bit silicon serial number (3 TO92) |
+| 3 | DS2406P+ | 1-Wire, dual-addressable switch plus 1Kb EPROM memory |
 
 Windows, Windows Vista, and Windows XP are registered trademarks and registered service marks of Microsoft Corp.
 
@@ -32,14 +32,14 @@ DS2413, DS2431, DS24B33, DS28E07
 - Free Download of 1-Wire Drivers and OneWireViewer Demonstration Software
 - Compatible with Other 1-Wire Devices Purchased Separately
 
-|   QTY | PART      | DESCRIPTION                            |
-|-------|-----------|----------------------------------------|
-|     3 | DS2411P+  | Silicon serial number with V CC input  |
-|     3 | DS2413P+  | 1-Wire dual-channel addressable switch |
-|     3 | DS2431P+  | 1024-bit 1-Wire EEPROM                 |
-|     3 | DS24B33+  | 1-Wire 4Kb EEPROM                      |
-|     3 | DS28E07P+ | 1024-bit 1-Wire EEPROM                 |
-|     1 | Cable     | RJ11 male to RJ11 male cable           |
+| QTY | PART | DESCRIPTION |
+| - | - | - |
+| 3 | DS2411P+ | Silicon serial number with V CC input |
+| 3 | DS2413P+ | 1-Wire dual-channel addressable switch |
+| 3 | DS2431P+ | 1024-bit 1-Wire EEPROM |
+| 3 | DS24B33+ | 1-Wire 4Kb EEPROM |
+| 3 | DS28E07P+ | 1024-bit 1-Wire EEPROM |
+| 1 | Cable | RJ11 male to RJ11 male cable |
 
 Ordering Information appears at end of data sheet.
 
@@ -69,8 +69,8 @@ Evaluates: DS2401, DS2406, DS2411, DS2413, DS2431, DS24B33, DS28E07
 
 ## DS9090EVKIT EV System Files
 
-| FILE                   | DESCRIPTION                       |
-|------------------------|-----------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | OneWireDrivers_xXX.msi | OneWireViewer (Installation file) |
 
 ## Quick Start
@@ -151,13 +151,13 @@ The OneWireViewer presents  a Device  List window located on the left-hand side 
 
 ## Troubleshooting Guide
 
-| SYMPTOM                                                           | POSSIBLE CAUSE                                                              | CORRECTIVE ACTION                                                                                                                                                                   |
-|-------------------------------------------------------------------|-----------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Operating system prompt giving installation error.                | The 1-Wire adapter's device driver did not get installed properly.          | Refer to Application Note 1740: White Paper 6: 1-Wire Drivers Installation Guide for Windows , specifically the 'Appendix A: 1-Wire USBAdapter (DS9490) Installation Help' section. |
-| Cannot communicate through 1-Wire adapter.                        | The PC port hardware is not functioning properly.                           | Does the port work with other applications, such as a keyboard or mouse? If not, contact the motherboard vendor for BIOS updates or new drivers.                                    |
-| Cannot communicate through 1-Wire adapter.                        | The 1-Wire adapter is not functioning.                                      | Try the 1-Wire adapter on another PC. If the problem persists, use a different 1-Wire adapter or order a new adapter of this type.                                                  |
-| Cannot communicate through 1-Wire adapter.                        | The adapter type selected is not what is connected.                         | Run the Default 1-Wire Net application and select the correct adapter type and/or port number.                                                                                      |
-| Software finds 1-Wire adapter, but does not read a 1-Wire device. | Possible broken wire in the RJ11 cable or the USB connector of the DS9490R. | Check the cable for broken wires.                                                                                                                                                   |
+| SYMPTOM | POSSIBLE CAUSE | CORRECTIVE ACTION |
+| - | - | - |
+| Operating system prompt giving installation error. | The 1-Wire adapter's device driver did not get installed properly. | Refer to Application Note 1740: White Paper 6: 1-Wire Drivers Installation Guide for Windows , specifically the 'Appendix A: 1-Wire USBAdapter (DS9490) Installation Help' section. |
+| Cannot communicate through 1-Wire adapter. | The PC port hardware is not functioning properly. | Does the port work with other applications, such as a keyboard or mouse? If not, contact the motherboard vendor for BIOS updates or new drivers. |
+| Cannot communicate through 1-Wire adapter. | The 1-Wire adapter is not functioning. | Try the 1-Wire adapter on another PC. If the problem persists, use a different 1-Wire adapter or order a new adapter of this type. |
+| Cannot communicate through 1-Wire adapter. | The adapter type selected is not what is connected. | Run the Default 1-Wire Net application and select the correct adapter type and/or port number. |
+| Software finds 1-Wire adapter, but does not read a 1-Wire device. | Possible broken wire in the RJ11 cable or the USB connector of the DS9490R. | Check the cable for broken wires. |
 
 ## Evaluates: DS2401, DS2406, DS2411, DS2413, DS2431, DS24B33, DS28E07
 
@@ -176,14 +176,14 @@ Table  1  shows  the  pin  assignment  at  RJ11  on  the DS9120P+  socket  board
 
 ## Table 1. 1-Wire RJ11 Pinout
 
-|   PIN NUMBER | SIGNAL NAME   | DESCRIPTION              |
-|--------------|---------------|--------------------------|
-|            1 | 3.3V          | Used only for DS2411     |
-|            2 | GND           | Not used for this EV kit |
-|            3 | 1W            | 1-Wire Data              |
-|            4 | GND           | 1-Wire Ground Reference  |
-|            5 | PULSE         | Not used for this EV kit |
-|            6 | (Reserved)    | Not used for this EV kit |
+| PIN NUMBER | SIGNAL NAME | DESCRIPTION |
+| - | - | - |
+| 1 | 3.3V | Used only for DS2411 |
+| 2 | GND | Not used for this EV kit |
+| 3 | 1W | 1-Wire Data |
+| 4 | GND | 1-Wire Ground Reference |
+| 5 | PULSE | Not used for this EV kit |
+| 6 | (Reserved) | Not used for this EV kit |
 
 ## DS9090EVKIT Evaluation System
 
@@ -223,8 +223,8 @@ Figure 10. DS9120P+ Socket Board Composite Layout
 
 ## Ordering Information
 
-| PART         | TYPE      |
-|--------------|-----------|
+| PART | TYPE |
+| - | - |
 | DS9090EVKIT# | EV System |
 
 #Denotes RoHS compliant.
@@ -235,10 +235,10 @@ Figure 10. DS9120P+ Socket Board Composite Layout
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                      | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------|-----------------|
-|                 0 | 4/15            | Initial release                                  | -               |
-|                 1 | 4/16            | Included part (DS28E07) that system can evaluate | 1-9             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/15 | Initial release | - |
+| 1 | 4/16 | Included part (DS28E07) that system can evaluate | 1-9 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

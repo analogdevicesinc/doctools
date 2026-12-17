@@ -5,11 +5,11 @@ The MAX9938 evaluation kit (EV kit) provides a proven design to evaluate the MAX
 
 The MAX9938 EV kit PCB comes with a MAX9938FEBS+ installed,  which is  the  50V/V  gain  version.  Contact the factory  for  free  samples  of  the  pin-compatible MAX9938TEBS+ and MAX9938HEBS+, which are 25V/V and 100V/V gain versions, respectively.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                     |
-|---------------|-------|---------------------------------------------------------------------------------|
-| C1            |     1 | 1µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31MR71H105KA               |
-| C2            |     0 | Not installed, ceramic capacitor (0603)                                         |
-| R1            |     1 | 0.05 Ω ±0.5%, 0.5W 4-terminal current-sense resistor (1206) Ohmite LVK12R050DER |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31MR71H105KA |
+| C2 | 0 | Not installed, ceramic capacitor (0603) |
+| R1 | 1 | 0.05 Ω ±0.5%, 0.5W 4-terminal current-sense resistor (1206) Ohmite LVK12R050DER |
 
 <!-- image -->
 
@@ -27,24 +27,24 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9938EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                           |
-|---------------|-------|---------------------------------------------------------------------------------------|
-| TP1, TP2      |     2 | Test points                                                                           |
-| U1            |     1 | Precision current-sense amplifier (4 UCSP) M axi m M AX 9938FE BS + ( Gai n: 50V /V ) |
-| -             |     1 | PCB: MAX9938 Evaluation Kit+                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| TP1, TP2 | 2 | Test points |
+| U1 | 1 | Precision current-sense amplifier (4 UCSP) M axi m M AX 9938FE BS + ( Gai n: 50V /V ) |
+| - | 1 | PCB: MAX9938 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Ohmite Mfg. Co.                        | 866-964-6483 | www.ohmite.com              |
+| Ohmite Mfg. Co. | 866-964-6483 | www.ohmite.com |
 
 Note: Indicate that you are using the MAX9938 when contacting these component suppliers.
 

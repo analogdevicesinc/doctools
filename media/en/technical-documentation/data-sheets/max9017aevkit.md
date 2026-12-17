@@ -72,19 +72,19 @@ A window detector application is useful in cases when a battery voltage needs to
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                            |
-|----------|------------------|--------------------------------------------------------|
-| J1       | Installed        | Positive feedback for external hysteresis              |
-| J1       | Not Installed*   | No feedback is connected                               |
-| J2       | Installed        | Inbuilt voltage reference connected to INB+            |
-| J2       | Not Installed*   | Inbuilt voltage reference is not used for driving INB+ |
-| J3       | Installed*       | Single-supply operation                                |
-| J3       | Not Installed    | Split-supply operation enabled                         |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J1 | Installed | Positive feedback for external hysteresis |
+| J1 | Not Installed* | No feedback is connected |
+| J2 | Installed | Inbuilt voltage reference connected to INB+ |
+| J2 | Not Installed* | Inbuilt voltage reference is not used for driving INB+ |
+| J3 | Installed* | Single-supply operation |
+| J3 | Not Installed | Split-supply operation enabled |
 
 ## Component Suppliers
 
-| SUPPLIER                              | WEBSITE                     |
-|---------------------------------------|-----------------------------|
+| SUPPLIER | WEBSITE |
+| - | - |
 | Murata Electronics North America Inc. | http://www.murata.com/en-us |
 
 Note: Indicate that you are using the MAX40088EVKIT when contacting these component suppliers.
@@ -101,8 +101,8 @@ To configure the EV kit in the window detector application, install jumper J2 an
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9017AEVKIT# | EV Kit |
 
 # RoHS compliant.
@@ -115,19 +115,19 @@ TITLE: Bill of Materials
 
 ## MAX9017A EV Kit Bill of Materials DATE: 03/22/2016 DESIGN: max9017a\_evkit\_a
 
-| ITEM   |   QTY | REF DES                                | VAR STATUS   | MAXINV              | MFG PART #                                     | MANUFACTURER                         | VALUE        | DESCRIPTION                                                                                                                                                                   | COMMENTS   |
-|--------|-------|----------------------------------------|--------------|---------------------|------------------------------------------------|--------------------------------------|--------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
-| 1      |     2 | A1, A2                                 | Pref         | 02-TPMINI5001-00    | 5001                                           | KEYSTONE                             | N/A          | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |            |
-| 2      |     1 | C2                                     | Pref         | 20-000U1-P6B        | C1608X7R1E104K080AA                            | TDK                                  | 0.1UF        | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                    |            |
-| 3      |     1 | C3                                     | Pref         | 20-0001U-P6         | GRM188R71E105KA12D; CGA3E1X7R1E105K            | MURATA                               | 1UF          | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 25V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                    |            |
-| 4      |     6 | INA+, INB+, INB-, OUTA, OUTB, REF/INA- | Pref         | 02-TPMINI5002-00    | 5002                                           | KEYSTONE                             | N/A          | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; NOT FOR COLD TEST                                                       |            |
-| 5      |     3 | J1-J3                                  | Pref         | 01-PBC02SAAN2P-21   | PBC02SAAN                                      | SULLINS ELECTRONICS CORP.            | PBC02SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; -65 DEGC TO +125 DEGC                                                                                              |            |
-| 6      |     2 | R3, R4                                 | Pref         | 80-0000R-27A        | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL | SAMSUNG ELECTRONICS/ BOURNS/YAGEO PH |              | 0 RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM                                                                                                                        |            |
-| 7      |     3 | SU1-SU3                                | Pref         | 02-JMPFSTC02SYAN-00 | STC02SYAN                                      | SULLINS ELECTRONICS CORP.            | STC02SYAN    | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL                                                       |            |
-| 8      |     1 | U1                                     | Pref         | MAX9017AEKA/V+      | MAX9017AEKA/V+                                 | MAXIM                                | MAX9017AEKA+ | IC; COMP; DUAL; PRECISION; 1.8V; NANOPOWER COMPARATOR; WITH REFERENCE; SOT23-8                                                                                                |            |
-| 9      |     2 | VCC, VEE                               | Pref         | 02-TPMINI5000-00    | 5000                                           | KEYSTONE                             | N/A          | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST   |            |
-| 10     |     1 |                                        | Pref         | EPCB9017A           | MAX9017A                                       | MAXIM                                | PCB          | PCB: MAX9017A                                                                                                                                                                 |            |
-| TOTAL  |    22 |                                        |              |                     |                                                |                                      |              |                                                                                                                                                                               |            |
+| ITEM | QTY | REF DES | VAR STATUS | MAXINV | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - | - |
+| 1 | 2 | A1, A2 | Pref | 02-TPMINI5001-00 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |  |
+| 2 | 1 | C2 | Pref | 20-000U1-P6B | C1608X7R1E104K080AA | TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 3 | 1 | C3 | Pref | 20-0001U-P6 | GRM188R71E105KA12D; CGA3E1X7R1E105K | MURATA | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 25V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 4 | 6 | INA+, INB+, INB-, OUTA, OUTB, REF/INA- | Pref | 02-TPMINI5002-00 | 5002 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; NOT FOR COLD TEST |  |
+| 5 | 3 | J1-J3 | Pref | 01-PBC02SAAN2P-21 | PBC02SAAN | SULLINS ELECTRONICS CORP. | PBC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; -65 DEGC TO +125 DEGC |  |
+| 6 | 2 | R3, R4 | Pref | 80-0000R-27A | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL | SAMSUNG ELECTRONICS/ BOURNS/YAGEO PH |  | 0 RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM |  |
+| 7 | 3 | SU1-SU3 | Pref | 02-JMPFSTC02SYAN-00 | STC02SYAN | SULLINS ELECTRONICS CORP. | STC02SYAN | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |  |
+| 8 | 1 | U1 | Pref | MAX9017AEKA/V+ | MAX9017AEKA/V+ | MAXIM | MAX9017AEKA+ | IC; COMP; DUAL; PRECISION; 1.8V; NANOPOWER COMPARATOR; WITH REFERENCE; SOT23-8 |  |
+| 9 | 2 | VCC, VEE | Pref | 02-TPMINI5000-00 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |  |
+| 10 | 1 |  | Pref | EPCB9017A | MAX9017A | MAXIM | PCB | PCB: MAX9017A |  |
+| TOTAL | 22 |  |  |  |  |  |  |  |  |
 
 DO NOT PURCHASE(DNP)
 
@@ -339,9 +339,9 @@ MAX9017A EV Kit-Top Paste
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/17           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

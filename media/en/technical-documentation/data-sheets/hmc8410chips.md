@@ -71,24 +71,24 @@ Updated Outline Dimensions  ....................................................
 
 Updated Outline Dimensions  ....................................................... 17
 
-| Pin Configuration and Function Descriptions .............................6                                                                  |                        |
-|---------------------------------------------------------------------------------------------------------------------------------------------|------------------------|
-| Interface Schematics.....................................................................6                                                  |                        |
-| Typical Performance Characteristics .............................................7                                                          |                        |
-| Theory of Operation......................................................................                                                   | 13                     |
-| Applications Information .............................................................                                                      | 14                     |
-| Recommended Bias Sequencing ..............................................                                                                  | 14                     |
-| Mounting and Bonding Techniques for Millimeterwave GaAs MMICs.............................................................................. | 14                     |
-| Application Circuit ........................................................................                                                | 16                     |
-| Assembly Diagram.....................................................................                                                       | 16                     |
-| Outline Dimensions.......................................................................                                                   | 17                     |
-| Ordering Guide ..........................................................................                                                   | 17                     |
-| 1/2018-Rev. 0 to Rev.A Added Output Second Order Intercept Parameter, and Output Second Order Intercept Parameter, Table                    | Table 1 2............3 |
-| Change to Noise Figure Parameter Test Conditions, Table 1 ....3 Added Output Second Order Parameter, Table 3........................4       |                        |
-| Changes to Table 6............................................................................6                                             |                        |
-| Change to Figure 33.......................................................................                                                  | 11                     |
-| Moved Figure 35.............................................................................                                                | 12                     |
-| Added Figure 36; Renumbered Sequentially..............................                                                                      | 12                     |
+| Pin Configuration and Function Descriptions .............................6 |  |
+| - | - |
+| Interface Schematics.....................................................................6 |  |
+| Typical Performance Characteristics .............................................7 |  |
+| Theory of Operation...................................................................... | 13 |
+| Applications Information ............................................................. | 14 |
+| Recommended Bias Sequencing .............................................. | 14 |
+| Mounting and Bonding Techniques for Millimeterwave GaAs MMICs.............................................................................. | 14 |
+| Application Circuit ........................................................................ | 16 |
+| Assembly Diagram..................................................................... | 16 |
+| Outline Dimensions....................................................................... | 17 |
+| Ordering Guide .......................................................................... | 17 |
+| 1/2018-Rev. 0 to Rev.A Added Output Second Order Intercept Parameter, and Output Second Order Intercept Parameter, Table | Table 1 2............3 |
+| Change to Noise Figure Parameter Test Conditions, Table 1 ....3 Added Output Second Order Parameter, Table 3........................4 |  |
+| Changes to Table 6............................................................................6 |  |
+| Change to Figure 33....................................................................... | 11 |
+| Moved Figure 35............................................................................. | 12 |
+| Added Figure 36; Renumbered Sequentially.............................. | 12 |
 
 10/2016-Revision 0: Initial Version
 
@@ -100,23 +100,23 @@ TA = 25°C, VDD = 5 V, and IDQ = 65 mA, unless otherwise noted.
 
 ## Table 1.
 
-| Parameter                         | Symbol   |   Min |   Typ |   Max | Unit   | Test Conditions/Comments                    |
-|-----------------------------------|----------|-------|-------|-------|--------|---------------------------------------------|
-| FREQUENCY RANGE                   |          |  0.01 |       |     3 | GHz    |                                             |
-| GAIN                              |          |  17.5 |  19.5 |       | dB     |                                             |
-| Gain Variation Over Temperature   |          |       |  0.01 |       | dB/°C  |                                             |
-| NOISE FIGURE                      |          |       |   1.1 |   1.6 | dB     | 0.3 GHz to 3 GHz                            |
-| RETURN LOSS                       |          |       |       |       |        |                                             |
-| Input                             |          |       |    15 |       | dB     |                                             |
-| Output                            |          |       |    24 |       | dB     |                                             |
-| OUTPUT                            |          |       |       |       |        |                                             |
-| Output Power for 1 dB Compression | P1dB     |  19.0 |  21.0 |       | dBm    |                                             |
-| Saturated Output Power            | P SAT    |       |  22.5 |       | dBm    |                                             |
-| Output Third Order Intercept      | IP3      |       |    33 |       | dBm    |                                             |
-| Output Second Order Intercept     | IP2      |       |    37 |       | dBm    |                                             |
-| SUPPLY                            |          |       |       |       |        |                                             |
-| Current                           | I DQ     |       |    65 |    80 | mA     | Adjust V GG1 to achieve I DQ = 65 mAtypical |
-| Voltage                           | V DD     |     2 |     5 |     6 | V      |                                             |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| FREQUENCY RANGE |  | 0.01 |  | 3 | GHz |  |
+| GAIN |  | 17.5 | 19.5 |  | dB |  |
+| Gain Variation Over Temperature |  |  | 0.01 |  | dB/°C |  |
+| NOISE FIGURE |  |  | 1.1 | 1.6 | dB | 0.3 GHz to 3 GHz |
+| RETURN LOSS |  |  |  |  |  |  |
+| Input |  |  | 15 |  | dB |  |
+| Output |  |  | 24 |  | dB |  |
+| OUTPUT |  |  |  |  |  |  |
+| Output Power for 1 dB Compression | P1dB | 19.0 | 21.0 |  | dBm |  |
+| Saturated Output Power | P SAT |  | 22.5 |  | dBm |  |
+| Output Third Order Intercept | IP3 |  | 33 |  | dBm |  |
+| Output Second Order Intercept | IP2 |  | 37 |  | dBm |  |
+| SUPPLY |  |  |  |  |  |  |
+| Current | I DQ |  | 65 | 80 | mA | Adjust V GG1 to achieve I DQ = 65 mAtypical |
+| Voltage | V DD | 2 | 5 | 6 | V |  |
 
 ## 3 GHz TO 8 GHz FREQUENCY RANGE
 
@@ -124,23 +124,23 @@ TA = 25°C, VDD = 5 V, and IDQ = 65 mA, unless otherwise noted.
 
 ## Table 2.
 
-| Parameter                         | Symbol   |   Min |   Typ |   Max | Unit   | Test Conditions/Comments                    |
-|-----------------------------------|----------|-------|-------|-------|--------|---------------------------------------------|
-| FREQUENCY RANGE                   |          |     3 |       |     8 | GHz    |                                             |
-| GAIN                              |          |  15.5 |    18 |       | dB     |                                             |
-| Gain Variation Over Temperature   |          |       |  0.01 |       | dB/°C  |                                             |
-| NOISE FIGURE                      |          |       |   1.4 |   1.9 | dB     |                                             |
-| RETURN LOSS                       |          |       |       |       |        |                                             |
-| Input                             |          |       |    12 |       | dB     |                                             |
-| Output                            |          |       |    12 |       | dB     |                                             |
-| OUTPUT                            |          |       |       |       |        |                                             |
-| Output Power for 1 dB Compression | P1dB     |  17.5 |  20.5 |       | dBm    |                                             |
-| Saturated Output Power            | P SAT    |       |  22.5 |       | dBm    |                                             |
-| Output Third Order Intercept      | IP3      |       |  31.5 |       | dBm    |                                             |
-| Output Second Order Intercept     | IP2      |       |    33 |       | dBm    |                                             |
-| SUPPLY                            |          |       |       |       |        |                                             |
-| Current                           | I DQ     |       |    65 |    80 | mA     | Adjust V GG1 to achieve I DQ = 65 mAtypical |
-| Voltage                           | V DD     |     2 |     5 |     6 | V      |                                             |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| FREQUENCY RANGE |  | 3 |  | 8 | GHz |  |
+| GAIN |  | 15.5 | 18 |  | dB |  |
+| Gain Variation Over Temperature |  |  | 0.01 |  | dB/°C |  |
+| NOISE FIGURE |  |  | 1.4 | 1.9 | dB |  |
+| RETURN LOSS |  |  |  |  |  |  |
+| Input |  |  | 12 |  | dB |  |
+| Output |  |  | 12 |  | dB |  |
+| OUTPUT |  |  |  |  |  |  |
+| Output Power for 1 dB Compression | P1dB | 17.5 | 20.5 |  | dBm |  |
+| Saturated Output Power | P SAT |  | 22.5 |  | dBm |  |
+| Output Third Order Intercept | IP3 |  | 31.5 |  | dBm |  |
+| Output Second Order Intercept | IP2 |  | 33 |  | dBm |  |
+| SUPPLY |  |  |  |  |  |  |
+| Current | I DQ |  | 65 | 80 | mA | Adjust V GG1 to achieve I DQ = 65 mAtypical |
+| Voltage | V DD | 2 | 5 | 6 | V |  |
 
 <!-- image -->
 
@@ -152,37 +152,37 @@ TA = 25°C, VDD = 5 V, and IDQ = 65 mA, unless otherwise noted.
 
 ## Table 3.
 
-| Parameter                         | Symbol   |   Min |   Typ |   Max | Unit   | Test Conditions/Comments                    |
-|-----------------------------------|----------|-------|-------|-------|--------|---------------------------------------------|
-| FREQUENCY RANGE                   |          |     8 |       |    10 | GHz    |                                             |
-| GAIN                              |          |    13 |    16 |       | dB     |                                             |
-| Gain Variation Over Temperature   |          |       |  0.01 |       | dB/°C  |                                             |
-| NOISE FIGURE                      |          |       |   1.7 |   2.2 | dB     |                                             |
-| RETURN LOSS                       |          |       |       |       |        |                                             |
-| Input                             |          |       |     6 |       | dB     |                                             |
-| Output                            |          |       |    10 |       | dB     |                                             |
-| OUTPUT                            |          |       |       |       |        |                                             |
-| Output Power for 1 dB Compression | P1dB     |  17.5 |  19.5 |       | dBm    |                                             |
-| Saturated Output Power            | P SAT    |       |  21.5 |       | dBm    |                                             |
-| Output Third Order Intercept      | IP3      |       |    33 |       | dBm    |                                             |
-| Output Second Order Intercept     | IP2      |       |    33 |       | dBm    |                                             |
-| SUPPLY                            |          |       |       |       |        |                                             |
-| Current                           | I DQ     |       |    65 |    80 | mA     | Adjust V GG1 to achieve I DQ = 65 mAtypical |
-| Voltage                           | V DD     |     2 |     5 |     6 | V      |                                             |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| FREQUENCY RANGE |  | 8 |  | 10 | GHz |  |
+| GAIN |  | 13 | 16 |  | dB |  |
+| Gain Variation Over Temperature |  |  | 0.01 |  | dB/°C |  |
+| NOISE FIGURE |  |  | 1.7 | 2.2 | dB |  |
+| RETURN LOSS |  |  |  |  |  |  |
+| Input |  |  | 6 |  | dB |  |
+| Output |  |  | 10 |  | dB |  |
+| OUTPUT |  |  |  |  |  |  |
+| Output Power for 1 dB Compression | P1dB | 17.5 | 19.5 |  | dBm |  |
+| Saturated Output Power | P SAT |  | 21.5 |  | dBm |  |
+| Output Third Order Intercept | IP3 |  | 33 |  | dBm |  |
+| Output Second Order Intercept | IP2 |  | 33 |  | dBm |  |
+| SUPPLY |  |  |  |  |  |  |
+| Current | I DQ |  | 65 | 80 | mA | Adjust V GG1 to achieve I DQ = 65 mAtypical |
+| Voltage | V DD | 2 | 5 | 6 | V |  |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
 Table 4.
 
-| Parameter 1                                                                | Rating                |
-|----------------------------------------------------------------------------|-----------------------|
-| Drain Bias Voltage (V DD )                                                 | 7 V dc                |
-| Radio Frequency (RF) Input Power (RFIN)                                    | 20 dBm                |
-| ContinuousPower Dissipation (P DISS ),T=85°C (Derate 8.0 mW/°C Above 85°C) | 0.72W                 |
-| Channel Temperature                                                        | 175°C                 |
-| Storage Temperature Range                                                  | -65°C to +150°C       |
-| Operating Temperature Range                                                | -55°C to +85°C        |
-| ESD Sensitivity Human Body Model (HBM)                                     | Class 1B passed 500 V |
+| Parameter 1 | Rating |
+| - | - |
+| Drain Bias Voltage (V DD ) | 7 V dc |
+| Radio Frequency (RF) Input Power (RFIN) | 20 dBm |
+| ContinuousPower Dissipation (P DISS ),T=85°C (Derate 8.0 mW/°C Above 85°C) | 0.72W |
+| Channel Temperature | 175°C |
+| Storage Temperature Range | -65°C to +150°C |
+| Operating Temperature Range | -55°C to +85°C |
+| ESD Sensitivity Human Body Model (HBM) | Class 1B passed 500 V |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -192,9 +192,9 @@ Stresses at or above those listed under Absolute Maximum Ratings may cause perma
 
 ## Table 5. Thermal Resistance
 
-| Package Type   |   θ JC | Unit   |
-|----------------|--------|--------|
-| C-2-3          | 125.85 | °C/W   |
+| Package Type | θ JC | Unit |
+| - | - | - |
+| C-2-3 | 125.85 | °C/W |
 
 ## ESD CAUTION
 
@@ -206,11 +206,11 @@ Stresses at or above those listed under Absolute Maximum Ratings may cause perma
 
 Table 6. Pad Function Descriptions
 
-| Pin No.    | Mnemonic    | Description                                                                                                                                                                                                                       |
-|------------|-------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1          | RFIN/V GG 1 | RF Input (RFIN). This pin is dc-coupled and matched to 50 Ω. See Figure 4 for the interface schematic. Gate Bias of the Amplifier (V GG 1). This pin is dc-coupled and matched to 50 Ω. See Figure 4 for the interface schematic. |
-| 2          | RFOUT/V DD  | RF Output (RFOUT). This pin is dc-coupled and matched to 50 Ω. See Figure 5 for the interface schematic. Drain Bias for Amplifier (V DD ). This pin is dc-coupled and matched to 50 Ω. See Figure 5 for the interface schematic.  |
-| Die Bottom | GND         | Ground. Die Bottom. This pin must be connected to RF/dc ground.                                                                                                                                                                   |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1 | RFIN/V GG 1 | RF Input (RFIN). This pin is dc-coupled and matched to 50 Ω. See Figure 4 for the interface schematic. Gate Bias of the Amplifier (V GG 1). This pin is dc-coupled and matched to 50 Ω. See Figure 4 for the interface schematic. |
+| 2 | RFOUT/V DD | RF Output (RFOUT). This pin is dc-coupled and matched to 50 Ω. See Figure 5 for the interface schematic. Drain Bias for Amplifier (V DD ). This pin is dc-coupled and matched to 50 Ω. See Figure 5 for the interface schematic. |
+| Die Bottom | GND | Ground. Die Bottom. This pin must be connected to RF/dc ground. |
 
 ## INTERFACE SCHEMATICS
 
@@ -456,10 +456,10 @@ Figure 42. 2-Pad Bare Die [CHIP] (C-2-3)
 
 Dimensions shown in millimeters
 
-| Model 1         | Temperature Range   | Package Description   | Package Option   |
-|-----------------|---------------------|-----------------------|------------------|
-| HMC8410CHIPS    | -55°C to +85°C      | 2-Pad Bare Die [CHIP] | C-2-3            |
-| HMC8410CHIPS-SX | -55°C to +85°C      | 2-Pad Bare Die [CHIP] | C-2-3            |
+| Model 1 | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| HMC8410CHIPS | -55°C to +85°C | 2-Pad Bare Die [CHIP] | C-2-3 |
+| HMC8410CHIPS-SX | -55°C to +85°C | 2-Pad Bare Die [CHIP] | C-2-3 |
 
 ## ORDERING GUIDE
 

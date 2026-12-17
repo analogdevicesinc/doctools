@@ -13,24 +13,24 @@ Contact MaximDirect sales at 888-629-4642 to check on pricing and availability f
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | WEBSITE                   |
-|------------|--------------|---------------------------|
-| Johnson    | 507-833-8822 | www.johnsoncomponents.com |
-| Murata     | 770-436-1300 | www.murata.com            |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Johnson | 507-833-8822 | www.johnsoncomponents.com |
+| Murata | 770-436-1300 | www.murata.com |
 
 ## Component List (MAX9989)
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                                                  |
-|-----------------------------|-------|------------------------------------------------------------------------------|
-| C1, C2, C4, C6, C8, C9, C10 |     7 | 47pF ±5%, 50V C0G-type ceramic capacitors (0603) Murata GRM1885C1H470J       |
-| C3, C7, C11                 |     3 | 0.1µF ±10%, 16V X7R-type ceramic capacitors (0603) Murata GRM188R71C104K     |
-| C5                          |     1 | 5pF ±0.25pF, 50V C0G-type ceramic capacitor (0603) Murata GRM1885C1H5R0C     |
-| J1, J2, J3                  |     3 | PC board edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
-| R1                          |     1 | 100 Ω ±5% resistor (0603)                                                    |
-| R2-R5                       |     4 | Not installed                                                                |
-| TP1                         |     1 | Large test point for 0.062in PC board (red) Mouser 151-107 or equivalent     |
-| TP2                         |     1 | Large test point for 0.062in PC board (black) Mouser 151-103 or equivalent   |
-| U1                          |     1 | MAX9989ETP-T                                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C4, C6, C8, C9, C10 | 7 | 47pF ±5%, 50V C0G-type ceramic capacitors (0603) Murata GRM1885C1H470J |
+| C3, C7, C11 | 3 | 0.1µF ±10%, 16V X7R-type ceramic capacitors (0603) Murata GRM188R71C104K |
+| C5 | 1 | 5pF ±0.25pF, 50V C0G-type ceramic capacitor (0603) Murata GRM1885C1H5R0C |
+| J1, J2, J3 | 3 | PC board edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
+| R1 | 1 | 100 Ω ±5% resistor (0603) |
+| R2-R5 | 4 | Not installed |
+| TP1 | 1 | Large test point for 0.062in PC board (red) Mouser 151-107 or equivalent |
+| TP2 | 1 | Large test point for 0.062in PC board (black) Mouser 151-103 or equivalent |
+| U1 | 1 | MAX9989ETP-T |
 
 ## Features
 
@@ -46,23 +46,23 @@ Contact MaximDirect sales at 888-629-4642 to check on pricing and availability f
 
 ## Ordering Information
 
-| PART TEMP RANGE   | IC PACKAGE              | FREQUENCY RANGE (MHz)   |
-|-------------------|-------------------------|-------------------------|
-| -40°C to +85°C    | Thin QFN-EP* 700 to     | MAX9989EVKIT 20 1100    |
-| -40°C to +85°C    | 20 Thin QFN-EP* 1500 to | MAX9990EVKIT 2200       |
+| PART TEMP RANGE | IC PACKAGE | FREQUENCY RANGE (MHz) |
+| - | - | - |
+| -40°C to +85°C | Thin QFN-EP* 700 to | MAX9989EVKIT 20 1100 |
+| -40°C to +85°C | 20 Thin QFN-EP* 1500 to | MAX9990EVKIT 2200 |
 
 ## Component List (MAX9990)
 
-| DESIGNATION                     |   QTY | DESCRIPTION                                                                  |
-|---------------------------------|-------|------------------------------------------------------------------------------|
-| C1, C2, C4, C5, C6, C8, C9, C10 |     8 | 22pF ±5%, 50V C0G-type ceramic capacitors (0603) Murata GRM1885C1H220J       |
-| C3, C7, C11                     |     3 | 0.1µF ±10%, 16V X7R-type ceramic capacitors (0603) Murata GRM188R71C104K     |
-| J1, J2, J3                      |     3 | PC board edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
-| R1                              |     1 | 100 Ω ±5% resistor (0603)                                                    |
-| R2-R5                           |     4 | Not installed                                                                |
-| TP1                             |     1 | Large test point for 0.062in PC board (red) Mouser 151-107 or equivalent     |
-| TP2                             |     1 | Large test point for 0.062in PC board (black) Mouser 151-103 or equivalent   |
-| U1                              |     1 | MAX9990ETP-T                                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C4, C5, C6, C8, C9, C10 | 8 | 22pF ±5%, 50V C0G-type ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C3, C7, C11 | 3 | 0.1µF ±10%, 16V X7R-type ceramic capacitors (0603) Murata GRM188R71C104K |
+| J1, J2, J3 | 3 | PC board edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
+| R1 | 1 | 100 Ω ±5% resistor (0603) |
+| R2-R5 | 4 | Not installed |
+| TP1 | 1 | Large test point for 0.062in PC board (red) Mouser 151-107 or equivalent |
+| TP2 | 1 | Large test point for 0.062in PC board (black) Mouser 151-103 or equivalent |
+| U1 | 1 | MAX9990ETP-T |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -108,16 +108,16 @@ A properly designed PC board is an essential part of any RF/microwave circuit. K
 
 ## Table 1. List of Required Equipment
 
-| EQUIPMENT          |   QTY | DESCRIPTION                    |
-|--------------------|-------|--------------------------------|
-| HP E3631A          |     1 | DC power supply                |
-| Fluke 75 series II |     1 | Digital multimeter             |
-| HP/Agilent 8648B   |     1 | RF signal generator            |
-| HP 437B            |     1 | RF power meter                 |
-| HP 8482A           |     1 | High-power sensor (power head) |
-| 20dB pad           |     1 | 20dB (1W) attenuator           |
-| 3dB pad            |     1 | 3dB attenuator                 |
-| 50 Ω termination   |     1 | 50 Ω (1W) termination          |
+| EQUIPMENT | QTY | DESCRIPTION |
+| - | - | - |
+| HP E3631A | 1 | DC power supply |
+| Fluke 75 series II | 1 | Digital multimeter |
+| HP/Agilent 8648B | 1 | RF signal generator |
+| HP 437B | 1 | RF power meter |
+| HP 8482A | 1 | High-power sensor (power head) |
+| 20dB pad | 1 | 20dB (1W) attenuator |
+| 3dB pad | 1 | 3dB attenuator |
+| 50 Ω termination | 1 | 50 Ω (1W) termination |
 
 <!-- image -->
 

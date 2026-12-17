@@ -16,50 +16,50 @@ The MAX3558 evaluation kit (EV kit) simplifies evaluation of the broadband LNA. 
 
 ## Ordering Information
 
-| PART         | TEMP RANGE IC PACKAGE                   |
-|--------------|-----------------------------------------|
+| PART | TEMP RANGE IC PACKAGE |
+| - | - |
 | MAX3558EVKIT | 0 ° C to +70 ° C 28 QFN-EP* (5mm x 5mm) |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE           |
-|-------------|--------------|--------------|-------------------|
-| AVX         | 843-448-9411 | 803-626-3123 | www.avxcorp.com   |
-| Coilcraft   | 847-639-6400 | 803-639-1469 | www.coilcraft.com |
-| Murata      | 770-436-1300 | 770-436-3030 | www.murata.com    |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com   |
-| TOKO        | 847-297-0070 | 847-699-7864 | www.toko.com      |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-448-9411 | 803-626-3123 | www.avxcorp.com |
+| Coilcraft | 847-639-6400 | 803-639-1469 | www.coilcraft.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TOKO | 847-297-0070 | 847-699-7864 | www.toko.com |
 
 Note: Please indicate that you are using the MAX3558 when contacting these component suppliers.
 
-| DESIGNATION                          |   QTY | DESCRIPTION                                 |
-|--------------------------------------|-------|---------------------------------------------|
-| C1N-C4N, C1P-C4P, CINP, CPD, CA1-CA4 |    14 | 0.01µF capacitors (0603)                    |
-| CM                                   |     1 | Not installed                               |
-| CINN                                 |     1 | 0.01µF capacitor (0402)                     |
-| C1-C4                                |     4 | 1000nF capacitors (0603)                    |
-| C6                                   |     1 | 33µF tantalum capacitor                     |
-| C7                                   |     1 | 2.2µF tantalum capacitor                    |
-| C8                                   |     1 | 0.1µF tantalum capacitor                    |
-| R1, R4, R21, R31, R41                |     5 | 86.6 Ω ±1% resistors (0603) (not installed) |
-| R2, R3, R22, R32, R42                |     5 | 0 Ω 0603 resistors                          |
-| RA1                                  |     1 | 1k Ω ±1% 0603 resistor                      |
-| RA10                                 |     1 | 10k Ω ±1% 0603 resistor                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1N-C4N, C1P-C4P, CINP, CPD, CA1-CA4 | 14 | 0.01µF capacitors (0603) |
+| CM | 1 | Not installed |
+| CINN | 1 | 0.01µF capacitor (0402) |
+| C1-C4 | 4 | 1000nF capacitors (0603) |
+| C6 | 1 | 33µF tantalum capacitor |
+| C7 | 1 | 2.2µF tantalum capacitor |
+| C8 | 1 | 0.1µF tantalum capacitor |
+| R1, R4, R21, R31, R41 | 5 | 86.6 Ω ±1% resistors (0603) (not installed) |
+| R2, R3, R22, R32, R42 | 5 | 0 Ω 0603 resistors |
+| RA1 | 1 | 1k Ω ±1% 0603 resistor |
+| RA10 | 1 | 10k Ω ±1% 0603 resistor |
 
 ## Component List
 
-| DESIGNATION     |   QTY | DESCRIPTION                                  |
-|-----------------|-------|----------------------------------------------|
-| RB              |     1 | 1.1k Ω ±1% resistor (0603)                   |
-| LINP            |     1 | 5.1nH inductor (0603)                        |
-| LB              |     1 | 82nH inductor (0603)                         |
-| FL1             |     1 | 470 Ω EMI filter Murata BLM21AG471S          |
-| T1-T4           |     4 | Balun transformers Pulse CX2038              |
-| U1              |     1 | MAX3558CGI                                   |
-| JPA1-JPA4, JPPD |     5 | 2-pin headers                                |
-| JPRA, JPS1-JPS4 |     5 | 3-pin headers                                |
-| TP1, GND, VCC   |     3 | Test points                                  |
-| OUT1-OUT4, RFIN |     5 | F-connectors Duplex CSA, Ltd. F-P225GD/D-DPX |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| RB | 1 | 1.1k Ω ±1% resistor (0603) |
+| LINP | 1 | 5.1nH inductor (0603) |
+| LB | 1 | 82nH inductor (0603) |
+| FL1 | 1 | 470 Ω EMI filter Murata BLM21AG471S |
+| T1-T4 | 4 | Balun transformers Pulse CX2038 |
+| U1 | 1 | MAX3558CGI |
+| JPA1-JPA4, JPPD | 5 | 2-pin headers |
+| JPRA, JPS1-JPS4 | 5 | 3-pin headers |
+| TP1, GND, VCC | 3 | Test points |
+| OUT1-OUT4, RFIN | 5 | F-connectors Duplex CSA, Ltd. F-P225GD/D-DPX |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

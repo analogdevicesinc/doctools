@@ -38,22 +38,22 @@ TA = 25°C, V S = 5V, and power-down voltage (V PD ) = 5V, unless otherwise note
 
 Table 1. Electrical Specifications
 
-| Parameter                               | Test Conditions/ Comments   | Min   | Typ   | Max   | Unit   |
-|-----------------------------------------|-----------------------------|-------|-------|-------|--------|
-| FREQUENCY RANGE                         |                             | 3.0   |       | 4.5   | GHz    |
-| GAIN                                    |                             | 18    | 21    |       | dB     |
-| Variation Over Temperature              |                             |       | 0.025 | 0.035 | dB/°C  |
-| RETURN LOSS                             |                             |       |       |       |        |
-| Input                                   |                             |       | 12    |       | dB     |
-| Output                                  |                             |       | 7     |       | dB     |
-| OUTPUT POWER FOR 1dB COMPRESSION (P1dB) |                             | 21    | 23.5  |       | dBm    |
-| P SAT                                   |                             |       | 26    |       | dBm    |
-| OUTPUT THIRD-ORDER INTERCEPT (IP3)      |                             | 32    | 36    |       | dBm    |
-| NOISE FIGURE                            |                             |       | 5     |       | dB     |
-| CURRENT                                 |                             |       |       |       |        |
-| Supply (I CC )                          | V PD = 0V                   |       | 1     |       | μA     |
-| Control (I PD )                         | V PD = 5V                   | 110   | 130 7 | 160   | mA mA  |
-| SWITCHING SPEED                         | t ON /t OFF                 |       | 10    |       | ns     |
+| Parameter | Test Conditions/ Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| FREQUENCY RANGE |  | 3.0 |  | 4.5 | GHz |
+| GAIN |  | 18 | 21 |  | dB |
+| Variation Over Temperature |  |  | 0.025 | 0.035 | dB/°C |
+| RETURN LOSS |  |  |  |  |  |
+| Input |  |  | 12 |  | dB |
+| Output |  |  | 7 |  | dB |
+| OUTPUT POWER FOR 1dB COMPRESSION (P1dB) |  | 21 | 23.5 |  | dBm |
+| P SAT |  |  | 26 |  | dBm |
+| OUTPUT THIRD-ORDER INTERCEPT (IP3) |  | 32 | 36 |  | dBm |
+| NOISE FIGURE |  |  | 5 |  | dB |
+| CURRENT |  |  |  |  |  |
+| Supply (I CC ) | V PD = 0V |  | 1 |  | μA |
+| Control (I PD ) | V PD = 5V | 110 | 130 7 | 160 | mA mA |
+| SWITCHING SPEED | t ON /t OFF |  | 10 |  | ns |
 
 ## PIN CONFIGURATION AND FUNCTION DESCRIPTIONS
 
@@ -63,19 +63,19 @@ Figure 2. Pin Configuration
 
 Table 2. Pin Function Descriptions
 
-| Pin No.    | Mnemonic   | Description                                                                                   |
-|------------|------------|-----------------------------------------------------------------------------------------------|
-| 1          | VPD        | Power Down Pin.                                                                               |
-| 2, 4, 5, 7 | GND        | Ground. Connect the GND pins to a ground plane that has low electrical and thermal impedance. |
-| 3          | RFIN       | RF Input.                                                                                     |
-| 6          | RFOUT      | RF Output.                                                                                    |
-| 8          | VCC        | Connect the VCC pin to positive supply voltage.                                               |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1 | VPD | Power Down Pin. |
+| 2, 4, 5, 7 | GND | Ground. Connect the GND pins to a ground plane that has low electrical and thermal impedance. |
+| 3 | RFIN | RF Input. |
+| 6 | RFOUT | RF Output. |
+| 8 | VCC | Connect the VCC pin to positive supply voltage. |
 
 ## OUTLINE DIMENSIONS
 
-| Package Drawing Option   | Package Type   | Package Description                                |
-|--------------------------|----------------|----------------------------------------------------|
-| RH-8-1                   | MINI_SO_EP     | 8-Lead Mini Small Outline Package with Exposed Pad |
+| Package Drawing Option | Package Type | Package Description |
+| - | - | - |
+| RH-8-1 | MINI_SO_EP | 8-Lead Mini Small Outline Package with Exposed Pad |
 
 For the latest package outline information and land patterns (footprints), go to Package Index.
 

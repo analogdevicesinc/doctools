@@ -15,8 +15,8 @@ The MAX3523 evaluation kit (EV kit) provides the hardware and  software  graphic
 
 ## MAX3523 EV Kit Files
 
-| FILE                                                | DECRIPTION          |
-|-----------------------------------------------------|---------------------|
+| FILE | DECRIPTION |
+| - | - |
 | MAX3523 Programmable Gain Amplifier EV Kit Software | Application program |
 
 Windows is a registered trademark and registered service mark of Microsoft Corporation.
@@ -114,10 +114,10 @@ MAX3523 Voltage Gain = VOUT @ last matching component (C9) - V IN @ MAX3523 In±
 
 ## Component Suppliers
 
-| SUPPLIER   | WEBSITE                    |
-|------------|----------------------------|
-| MURATA     | https://www.murata.com/    |
-| LAIRD      | https://www.lairdtech.com/ |
+| SUPPLIER | WEBSITE |
+| - | - |
+| MURATA | https://www.murata.com/ |
+| LAIRD | https://www.lairdtech.com/ |
 
 Note: Indicate that you are using the MAX3523 when contacting these component suppliers.
 
@@ -125,50 +125,50 @@ Evaluates: MAX3523
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX3523EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
 
 ## MAX3523 EV Kit Bill of Materials
 
-| COMPONENT      | DESCRIPTION                          | VALUE / PART NUMBER   | SUPPLIER   |
-|----------------|--------------------------------------|-----------------------|------------|
-|                | Components in TYP operation Circuit  |                       |            |
-| B1, B2         | FERRITE-BEAD, 600                    | BLM21AG601SN1D        | MURATA     |
-| C2, C5, C7     | CAPACITOR; SMT (0603)                | 0.01 uF               |            |
-| C4             | CAPACITOR; SMT (0402)                | 2.7 pF                |            |
-| C8             | CAPACITOR; SMT (0402)                | 3.9 pF                |            |
-| C14            | CAPACITOR; SMT (0402)                | 1000pF                |            |
-| L1             | FERRITE-BEAD, 1K                     | MI0805J102R-10        | LAIRD      |
-| L2             | INDUCTOR; SMT (0402)                 | 5.1 nH                |            |
-| R1, R12        | RESISTOR; SMT (0603)                 | 100 Ohm               |            |
-| R3             | RESISTOR; (0402) 1%                  | 6.2 Ohm               |            |
-| R7             | RESISTOR; (0603)                     | 95.3 Ohm              |            |
-| U2             | DOCSIS 3.1 PGA                       | MAX3523               | MAXIM      |
-| T1             | TRANSFORMER, Impedance ratio: 50:75  | 617PT-2290            | MURATA     |
-|                | Components used only in this EV kit  |                       |            |
-| R8             | Place holder                         | OPEN                  |            |
-| C3             | Place holder                         | OPEN                  |            |
-| C9             | Place holder                         | OPEN                  |            |
-| C1             | CAPACITOR; SMT (0603)                | 0.01UF                |            |
-| C6             | CAPACITOR; SMT (0805)                | 10UF                  |            |
-| C16, C17       | Place holder                         | OPEN                  |            |
-| C18            | Place holder                         | OPEN                  |            |
-| J1, J2         | SMA                                  | SMA                   |            |
-| JP3, TP3, JP30 | Test Point                           | Red Test Point        |            |
-| JP4, TP4, TP5  | Test Point                           | Black Test Point      |            |
-| L3, L4         | Place holder,AC coupling Cap         | 0.01uF                |            |
-| R2, R4, R13    | RESISTOR; 0402                       | 10K                   |            |
-| R5             | RESISTOR; 1206 75-50 MLP             | 43.2                  |            |
-| R6             | RESISTOR; 1206 75-50 MLP             | 86.6                  |            |
-| R9             | RESISTOR; 0603                       | 0                     |            |
-| R10            | RESISTOR; 0402;                      | 20K                   |            |
-| R11, R14       | RESISTOR; 0402;                      | 100K                  |            |
-| T3             | TRANSFORMER, Impedance ratio: 50:100 | MABA-009250-CT0068    |            |
-| TP1, TP2, TP8  | Test Point                           | Yellow Test Point     |            |
-| U1             | USB-SPI communication module         | MAX32630FTHR          | MAXIM      |
+| COMPONENT | DESCRIPTION | VALUE / PART NUMBER | SUPPLIER |
+| - | - | - | - |
+|  | Components in TYP operation Circuit |  |  |
+| B1, B2 | FERRITE-BEAD, 600 | BLM21AG601SN1D | MURATA |
+| C2, C5, C7 | CAPACITOR; SMT (0603) | 0.01 uF |  |
+| C4 | CAPACITOR; SMT (0402) | 2.7 pF |  |
+| C8 | CAPACITOR; SMT (0402) | 3.9 pF |  |
+| C14 | CAPACITOR; SMT (0402) | 1000pF |  |
+| L1 | FERRITE-BEAD, 1K | MI0805J102R-10 | LAIRD |
+| L2 | INDUCTOR; SMT (0402) | 5.1 nH |  |
+| R1, R12 | RESISTOR; SMT (0603) | 100 Ohm |  |
+| R3 | RESISTOR; (0402) 1% | 6.2 Ohm |  |
+| R7 | RESISTOR; (0603) | 95.3 Ohm |  |
+| U2 | DOCSIS 3.1 PGA | MAX3523 | MAXIM |
+| T1 | TRANSFORMER, Impedance ratio: 50:75 | 617PT-2290 | MURATA |
+|  | Components used only in this EV kit |  |  |
+| R8 | Place holder | OPEN |  |
+| C3 | Place holder | OPEN |  |
+| C9 | Place holder | OPEN |  |
+| C1 | CAPACITOR; SMT (0603) | 0.01UF |  |
+| C6 | CAPACITOR; SMT (0805) | 10UF |  |
+| C16, C17 | Place holder | OPEN |  |
+| C18 | Place holder | OPEN |  |
+| J1, J2 | SMA | SMA |  |
+| JP3, TP3, JP30 | Test Point | Red Test Point |  |
+| JP4, TP4, TP5 | Test Point | Black Test Point |  |
+| L3, L4 | Place holder,AC coupling Cap | 0.01uF |  |
+| R2, R4, R13 | RESISTOR; 0402 | 10K |  |
+| R5 | RESISTOR; 1206 75-50 MLP | 43.2 |  |
+| R6 | RESISTOR; 1206 75-50 MLP | 86.6 |  |
+| R9 | RESISTOR; 0603 | 0 |  |
+| R10 | RESISTOR; 0402; | 20K |  |
+| R11, R14 | RESISTOR; 0402; | 100K |  |
+| T3 | TRANSFORMER, Impedance ratio: 50:100 | MABA-009250-CT0068 |  |
+| TP1, TP2, TP8 | Test Point | Yellow Test Point |  |
+| U1 | USB-SPI communication module | MAX32630FTHR | MAXIM |
 
 Evaluates: MAX3523
 
@@ -206,9 +206,9 @@ MAX3523 EV Kit-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/18           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

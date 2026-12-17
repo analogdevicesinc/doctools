@@ -109,13 +109,13 @@ Figure 2. Optional Ferrite Bead Filter
 
 ## Table 1. JU5 Jumper Selection (GAIN\_SLOT)
 
-| SHUNT POSITION   | GAIN_SLOT PIN                              |   MAXIMUM GAIN_SLOT (dB) |
-|------------------|--------------------------------------------|--------------------------|
-| 1-2              | Connected to VDD through 100kΩ resistor R1 |                        3 |
-| 1-3              | Connected to VDD                           |                        6 |
-| 1-4              | Connected to GND through 100kΩ resistor R2 |                       15 |
-| 1-5*             | Connected to GND                           |                       12 |
-| Not installed    | Unconnected                                |                        9 |
+| SHUNT POSITION | GAIN_SLOT PIN | MAXIMUM GAIN_SLOT (dB) |
+| - | - | - |
+| 1-2 | Connected to VDD through 100kΩ resistor R1 | 3 |
+| 1-3 | Connected to VDD | 6 |
+| 1-4 | Connected to GND through 100kΩ resistor R2 | 15 |
+| 1-5* | Connected to GND | 12 |
+| Not installed | Unconnected | 9 |
 
 ## Evaluates: MAX98357A/MAX98357B (WLP)
 
@@ -129,25 +129,25 @@ In TDM mode, the device has a fixed gain of 12dB and the GAIN\_SLOT pin becomes 
 
 ## Table 2. JU2 Jumper Selection ( SD\_MODE )
 
-| SHUNT POSITION   | SD_MODE PIN                                    | AUDIO CHANNEL             |
-|------------------|------------------------------------------------|---------------------------|
-| 1-2              | Connected to VDDIO through R3 (small resistor) | Right                     |
-| 1-3*             | Connected to VDDIO through a 2kΩ resistor      | Left                      |
-| 1-4              | Connected to VDDIO through R4 (large resistor) | Mono mix (left + right)/2 |
+| SHUNT POSITION | SD_MODE PIN | AUDIO CHANNEL |
+| - | - | - |
+| 1-2 | Connected to VDDIO through R3 (small resistor) | Right |
+| 1-3* | Connected to VDDIO through a 2kΩ resistor | Left |
+| 1-4 | Connected to VDDIO through R4 (large resistor) | Mono mix (left + right)/2 |
 
 ## Table 3. TDM Mode Channel Selection (JU2, JU5)
 
-| JU2           | JU5   | CHANNEL   | BITS     |
-|---------------|-------|-----------|----------|
-| Connected low | X     | OFF       | N/A      |
-| 1-3           | 1-5   | 0         | 16 or 32 |
-| 1-3           | 1-3   | 1         | 16 or 32 |
-| 1-3           | OPEN  | 2         | 16 or 32 |
-| 1-3           | 1-2   | 3         | 16 or 32 |
-| 1-3           | 1-4   | 4         | 16 or 32 |
-| 1-4           | 1-5   | 5         | 16 or 32 |
-| 1-4           | OPEN  | 6         | 16 or 32 |
-| 1-4           | 1-3   | 7         | 16 or 32 |
+| JU2 | JU5 | CHANNEL | BITS |
+| - | - | - | - |
+| Connected low | X | OFF | N/A |
+| 1-3 | 1-5 | 0 | 16 or 32 |
+| 1-3 | 1-3 | 1 | 16 or 32 |
+| 1-3 | OPEN | 2 | 16 or 32 |
+| 1-3 | 1-2 | 3 | 16 or 32 |
+| 1-3 | 1-4 | 4 | 16 or 32 |
+| 1-4 | 1-5 | 5 | 16 or 32 |
+| 1-4 | OPEN | 6 | 16 or 32 |
+| 1-4 | 1-3 | 7 | 16 or 32 |
 
 │
 
@@ -183,26 +183,26 @@ The  MAX98357  DEV  board  comes  with  a  MAX98357A populated on the board, but
 
 ## Table 4. SW1 Jumper Selection
 
-| SWITCH POSITION   | VDDIO VOLTAGE                           | DEVICE OPERATION                                    |
-|-------------------|-----------------------------------------|-----------------------------------------------------|
-| 1-2*              | VDDIO determined by JU4 jumper position | Normal (input channel selected through JU2 setting) |
-| 2-3               | Connected to GND                        | Shutdown                                            |
+| SWITCH POSITION | VDDIO VOLTAGE | DEVICE OPERATION |
+| - | - | - |
+| 1-2* | VDDIO determined by JU4 jumper position | Normal (input channel selected through JU2 setting) |
+| 2-3 | Connected to GND | Shutdown |
 
 ## Table 5. JU4 Jumper Selection (VDDIO)
 
-| SHUNT POSITION   | LOGIC VOLTAGE (VDDIO)                                                |
-|------------------|----------------------------------------------------------------------|
-| 1-2*             | 3.3V supplied by the MAXAUDINT001# board connected to J1 header.     |
-| 2-3              | User-supplied external power supply applied at the VDDIO test point. |
+| SHUNT POSITION | LOGIC VOLTAGE (VDDIO) |
+| - | - |
+| 1-2* | 3.3V supplied by the MAXAUDINT001# board connected to J1 header. |
+| 2-3 | User-supplied external power supply applied at the VDDIO test point. |
 
 * Default position.
 
 ## Table 6. JU6 Jumper Selection (VDD)
 
-| SHUNT POSITION   | INPUT VOLTAGE (VDD)                                                   |
-|------------------|-----------------------------------------------------------------------|
-| 1-2*             | VDD supplied from the MAXAUDINT001# board connected to the J1 header. |
-| 2-3              | User-supplied external power supply applied at the VIN PCB pad.       |
+| SHUNT POSITION | INPUT VOLTAGE (VDD) |
+| - | - |
+| 1-2* | VDD supplied from the MAXAUDINT001# board connected to the J1 header. |
+| 2-3 | User-supplied external power supply applied at the VIN PCB pad. |
 
 │
 
@@ -210,33 +210,33 @@ The  MAX98357  DEV  board  comes  with  a  MAX98357A populated on the board, but
 
 ## Component List
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                                                                           |
-|-----------------------------|-------|-------------------------------------------------------------------------------------------------------|
-| BCLK, DIN, LRCLK            |     3 | Orange multipurpose test points                                                                       |
-| C1                          |     1 | 10µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106K                                    |
-| C2                          |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K                                    |
-| C3-C12                      |     0 | Not installed, ceramic capacitors (0402)                                                              |
-| FB1, FB2                    |     2 | 0Ω ±5% resistors (0603)                                                                               |
-| FOUTN, FOUTP, GND, VIN      |     4 | Binding posts                                                                                         |
-| FOUTN, FOUTP, GND (x2), VDD |     5 | 20G plated solid copper bus wire, 0.25in U-shaped wire loop                                           |
-| GND (x4), OUTN              |     5 | Black multipurpose test points (63 mil drill size)                                                    |
-| J1                          |     1 | 26-pin (2 x 13) dual-row right- angle header, 0.1in centers                                           |
-| J3                          |     1 | 6-pin header                                                                                          |
-| JU2                         |     1 | 4-pin header, 0.1 in centers                                                                          |
-| JU4, JU6                    |     2 | 3-pin headers, 0.1 in centers                                                                         |
-| JU5                         |     1 | 5-pin header, 0.1 in centers                                                                          |
-| L1, L2                      |     0 | Not installed, 22µH inductors (6.2mm x 6.3mm)-short (PC trace) TOKO D63CB series part TOKOA916CY-220M |
-| OUTP                        |     1 | White multipurpose test point (63 mil drill size)                                                     |
-| R1, R2                      |     2 | 100kΩ ±5% resistors (0603)                                                                            |
-| R3                          |     1 | 226kΩ ±1% resistor (0603)                                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| BCLK, DIN, LRCLK | 3 | Orange multipurpose test points |
+| C1 | 1 | 10µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106K |
+| C2 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K |
+| C3-C12 | 0 | Not installed, ceramic capacitors (0402) |
+| FB1, FB2 | 2 | 0Ω ±5% resistors (0603) |
+| FOUTN, FOUTP, GND, VIN | 4 | Binding posts |
+| FOUTN, FOUTP, GND (x2), VDD | 5 | 20G plated solid copper bus wire, 0.25in U-shaped wire loop |
+| GND (x4), OUTN | 5 | Black multipurpose test points (63 mil drill size) |
+| J1 | 1 | 26-pin (2 x 13) dual-row right- angle header, 0.1in centers |
+| J3 | 1 | 6-pin header |
+| JU2 | 1 | 4-pin header, 0.1 in centers |
+| JU4, JU6 | 2 | 3-pin headers, 0.1 in centers |
+| JU5 | 1 | 5-pin header, 0.1 in centers |
+| L1, L2 | 0 | Not installed, 22µH inductors (6.2mm x 6.3mm)-short (PC trace) TOKO D63CB series part TOKOA916CY-220M |
+| OUTP | 1 | White multipurpose test point (63 mil drill size) |
+| R1, R2 | 2 | 100kΩ ±5% resistors (0603) |
+| R3 | 1 | 226kΩ ±1% resistor (0603) |
 
 ## Component Suppliers
 
-| SUPPLIER          | PHONE        | WEBSITE                |
-|-------------------|--------------|------------------------|
-| Murata Americas   | 770-436-1300 | www.murataamericas.com |
-| TDK Corp.         | 847-803-6100 | www.component.tdk.com  |
-| TOKOAmerica, Inc. | 847-297-0070 | www.tokoam.com         |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Americas | 770-436-1300 | www.murataamericas.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKOAmerica, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note:
 
@@ -246,26 +246,26 @@ Evaluates: MAX98357A/MAX98357B
 
 (WLP)
 
-| DESIGNATION                            | QTY                                    | DESCRIPTION                                                           |
-|----------------------------------------|----------------------------------------|-----------------------------------------------------------------------|
-| R4                                     | 1                                      | 634kΩ ±1% resistor (0603)                                             |
-| R5, R6                                 | 0                                      | Not installed, resistors (0402)                                       |
-| R7-R9                                  | 3                                      | 0Ω ±5% resistors (0603)                                               |
-| U1                                     | 1                                      | I 2 S input Class D audio amplifier (16 WLP) Maxim MAX98357AEWL+      |
-| VDDIO                                  | 1                                      | Red multipurpose test point (63 mil drill size)                       |
-| SW1                                    | 1                                      | SPDT jumper switch, 0.1in centers                                     |
-| -                                      | 4                                      | Shunts                                                                |
-| -                                      | 1                                      | PCB: MAX98357 WLP EVKIT DEVELOPMENT BOARD                             |
-| OPTIONAL CLASS D FILTER COMPONENTS     | OPTIONAL CLASS D FILTER COMPONENTS     | OPTIONAL CLASS D FILTER COMPONENTS                                    |
-| C3-C7                                  | 7                                      | 0.22µF ±10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J224K    |
-| L1, L2                                 | 2                                      | 22µH, 1A inductors (6.2mm x 6.3mm) TOKOA916CY-220M                    |
-| R5, R6                                 | 2                                      | 22Ω ±5% resistors (0402)                                              |
-| OPTIONAL I 2 S CONDITIONING COMPONENTS | OPTIONAL I 2 S CONDITIONING COMPONENTS | OPTIONAL I 2 S CONDITIONING COMPONENTS                                |
-| R7-R9                                  | 3                                      | 51Ω ±5% resistors (0402)                                              |
-| C10-C12                                | 3                                      | 18pF ±5%, 50V, C0G ceramic capacitors (0402)                          |
-| OPTIONAL EMI FILTERING COMPONENTS      | OPTIONAL EMI FILTERING COMPONENTS      | OPTIONAL EMI FILTERING COMPONENTS                                     |
-| C8, C9                                 | 2                                      | 680pF ±10% 50V X54 ceramic capacitors (0402) TDK CGA2B1C0G2A681J050BE |
-| FB1, FB2                               | 2                                      | Murata BLM18SG331TN1 (0603)                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R4 | 1 | 634kΩ ±1% resistor (0603) |
+| R5, R6 | 0 | Not installed, resistors (0402) |
+| R7-R9 | 3 | 0Ω ±5% resistors (0603) |
+| U1 | 1 | I 2 S input Class D audio amplifier (16 WLP) Maxim MAX98357AEWL+ |
+| VDDIO | 1 | Red multipurpose test point (63 mil drill size) |
+| SW1 | 1 | SPDT jumper switch, 0.1in centers |
+| - | 4 | Shunts |
+| - | 1 | PCB: MAX98357 WLP EVKIT DEVELOPMENT BOARD |
+| OPTIONAL CLASS D FILTER COMPONENTS | OPTIONAL CLASS D FILTER COMPONENTS | OPTIONAL CLASS D FILTER COMPONENTS |
+| C3-C7 | 7 | 0.22µF ±10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J224K |
+| L1, L2 | 2 | 22µH, 1A inductors (6.2mm x 6.3mm) TOKOA916CY-220M |
+| R5, R6 | 2 | 22Ω ±5% resistors (0402) |
+| OPTIONAL I 2 S CONDITIONING COMPONENTS | OPTIONAL I 2 S CONDITIONING COMPONENTS | OPTIONAL I 2 S CONDITIONING COMPONENTS |
+| R7-R9 | 3 | 51Ω ±5% resistors (0402) |
+| C10-C12 | 3 | 18pF ±5%, 50V, C0G ceramic capacitors (0402) |
+| OPTIONAL EMI FILTERING COMPONENTS | OPTIONAL EMI FILTERING COMPONENTS | OPTIONAL EMI FILTERING COMPONENTS |
+| C8, C9 | 2 | 680pF ±10% 50V X54 ceramic capacitors (0402) TDK CGA2B1C0G2A681J050BE |
+| FB1, FB2 | 2 | Murata BLM18SG331TN1 (0603) |
 
 │
 
@@ -315,9 +315,9 @@ MAX98357 DEV Board PCB Layout-Solder Side
 
 # Denotes RoHS compliant.
 
-| PART              | TYPE                                               |
-|-------------------|----------------------------------------------------|
-| MAX98357DEV#WLP   | Development Board (DEV Board only)                 |
+| PART | TYPE |
+| - | - |
+| MAX98357DEV#WLP | Development Board (DEV Board only) |
 | MAX98357EVSYS#WLP | Evaluation System Kit (DEV + MAXAUDINT001# Boards) |
 
 │
@@ -326,11 +326,11 @@ MAX98357 DEV Board PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                             | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 10/13           | Initial release                                                                                                                         | -               |
-|                 1 | 4/14            | Added Evaluating the MAX98357B section and updated Figures 2 and 7                                                                      | 4-6, 8          |
-|                 2 | 9/18            | Changed all instances of 'AUDINT001' to 'MAXAUDINT001#,' added EMI filtering information and new Figure 2, updated Component List table | 1-9             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/13 | Initial release | - |
+| 1 | 4/14 | Added Evaluating the MAX98357B section and updated Figures 2 and 7 | 4-6, 8 |
+| 2 | 9/18 | Changed all instances of 'AUDINT001' to 'MAXAUDINT001#,' added EMI filtering information and new Figure 2, updated Component List table | 1-9 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

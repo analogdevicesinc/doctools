@@ -24,31 +24,31 @@ The EV kit is a fully assembled and tested PCB. It also allows the evaluation of
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX15035EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                                                                                                              |
-|------------------|-------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| C1, C2           |     2 | 1 F F Q 10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105K Taiyo Yuden LMK105BJ105KV                                                                             |
-| C3               |     1 | 1000pF Q 10%, 50V ceramic capacitor (0402) TDK C1005X7R1H102K Murata GRM155R71H102K                                                                                      |
-| C4, C5, C20, C21 |     4 | 10 F F Q 20%, 25V X5R ceramic capacitors (1210) TDK C3225X5R1E106M Taiyo Yuden TMK325BJ106MM                                                                             |
-| C6               |     0 | Not installed, 1000 F F, 50V aluminum electrolytic capacitor                                                                                                             |
-| C7               |     1 | 0.1 F F Q 10%, 25V X7R ceramic capacitor (0603) KEMET C0603C104K3RAC Murata GRM188R71E104K                                                                               |
-| C8, C9, C13      |     0 | Not installed, capacitors (0603)                                                                                                                                         |
-| C10, C11         |     2 | 330 F F, 2.5V, 9m I polymer capacitors (D case) SANYO 2R5TPE330M9 (1.8mm) Panasonic EEFSX0D331XR (6m I ESR, 1.9mm height) NEC TOKIN PSGD0E337M7 (7m I ESR, 2.8mm height) |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 1 F F Q 10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105K Taiyo Yuden LMK105BJ105KV |
+| C3 | 1 | 1000pF Q 10%, 50V ceramic capacitor (0402) TDK C1005X7R1H102K Murata GRM155R71H102K |
+| C4, C5, C20, C21 | 4 | 10 F F Q 20%, 25V X5R ceramic capacitors (1210) TDK C3225X5R1E106M Taiyo Yuden TMK325BJ106MM |
+| C6 | 0 | Not installed, 1000 F F, 50V aluminum electrolytic capacitor |
+| C7 | 1 | 0.1 F F Q 10%, 25V X7R ceramic capacitor (0603) KEMET C0603C104K3RAC Murata GRM188R71E104K |
+| C8, C9, C13 | 0 | Not installed, capacitors (0603) |
+| C10, C11 | 2 | 330 F F, 2.5V, 9m I polymer capacitors (D case) SANYO 2R5TPE330M9 (1.8mm) Panasonic EEFSX0D331XR (6m I ESR, 1.9mm height) NEC TOKIN PSGD0E337M7 (7m I ESR, 2.8mm height) |
 
-| DESIGNATION                           |   QTY | DESCRIPTION                                                                                   |
-|---------------------------------------|-------|-----------------------------------------------------------------------------------------------|
-| C12, C15-C19                          |     6 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M Murata GRM21BR61A106K     |
-| C14                                   |     1 | 1 F F Q 10%, 25V X5R ceramic capacitor (0603) Murata GRM188R61E105K Taiyo Yuden GDK107BJ105KA |
-| C22                                   |     1 | 680pF Q 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H681J                               |
-| D1                                    |     0 | Not installed, 5.6V zener diode (SOT23)                                                       |
-| D2                                    |     1 | Green surface-mount LED (0805) Kingbright APHCM2012VGC/Z-F01                                  |
-| EN, FBSENSE, GATE, PGOOD, REFIN, SKIP |     6 | Test points Keystone 5000                                                                     |
-| JU1                                   |     1 | 3-pin header Sullins PEC36SAAN Digi-Key S1012E-02-ND or equivalent                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C12, C15-C19 | 6 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M Murata GRM21BR61A106K |
+| C14 | 1 | 1 F F Q 10%, 25V X5R ceramic capacitor (0603) Murata GRM188R61E105K Taiyo Yuden GDK107BJ105KA |
+| C22 | 1 | 680pF Q 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H681J |
+| D1 | 0 | Not installed, 5.6V zener diode (SOT23) |
+| D2 | 1 | Green surface-mount LED (0805) Kingbright APHCM2012VGC/Z-F01 |
+| EN, FBSENSE, GATE, PGOOD, REFIN, SKIP | 6 | Test points Keystone 5000 |
+| JU1 | 1 | 3-pin header Sullins PEC36SAAN Digi-Key S1012E-02-ND or equivalent |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -58,52 +58,52 @@ The EV kit is a fully assembled and tested PCB. It also allows the evaluation of
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                   |
-|---------------|-------|-------------------------------------------------------------------------------|
-| JU2           |     1 | 4-pin header Sullins PEC36SAAN Digi-Key S1012E-02-ND or equivalent            |
-| JU3           |     1 | Single-row 2-pin header Sullins PEC36SAAN Digi-Key S1012E-02-ND or equivalent |
-| L1            |     1 | 1 F H, 3.7m I , 17.5A power inductor Vishay/Dale IHLP4040DZER1R0M01           |
-| N1            |     1 | n-channel, logic-level MOSFET (SOT23)                                         |
-| N2            |     0 | Not installed, n-channel MOSFET (DPAK)                                        |
-| Q1            |     0 | Not installed, transistor (SOT23)                                             |
-| R1            |     1 | 49.9k I Q 1% resistor (0603)                                                  |
-| R2            |     1 | 54.9k I Q 1% resistor (0603)                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU2 | 1 | 4-pin header Sullins PEC36SAAN Digi-Key S1012E-02-ND or equivalent |
+| JU3 | 1 | Single-row 2-pin header Sullins PEC36SAAN Digi-Key S1012E-02-ND or equivalent |
+| L1 | 1 | 1 F H, 3.7m I , 17.5A power inductor Vishay/Dale IHLP4040DZER1R0M01 |
+| N1 | 1 | n-channel, logic-level MOSFET (SOT23) |
+| N2 | 0 | Not installed, n-channel MOSFET (DPAK) |
+| Q1 | 0 | Not installed, transistor (SOT23) |
+| R1 | 1 | 49.9k I Q 1% resistor (0603) |
+| R2 | 1 | 54.9k I Q 1% resistor (0603) |
 
-| DESIGNATION     |   QTY | DESCRIPTION                                              |
-|-----------------|-------|----------------------------------------------------------|
-| R3              |     1 | 97.6k I Q 1% resistor (0603)                             |
-| R4              |     1 | 1k I Q 5% resistor (0603)                                |
-| R5              |     1 | 200k I Q 1% resistor (0603)                              |
-| R6              |     1 | 4.7 I Q 5% resistor (0603)                               |
-| R7, R9, R15-R18 |     0 | Not installed, resistors (0603)                          |
-| R8              |     1 | 0 I Q 5% resistor (0603)                                 |
-| R10             |     1 | 40.2k I Q 1% resistor (0603)                             |
-| R11             |     1 | 100k I Q 1% resistor (0603)                              |
-| R12             |     1 | 10k I Q 1% NTC resistor (0603) Murata NCP18XH103F03RB    |
-| R13             |     1 | 100k I Q 5% resistor (0603)                              |
-| R14             |     0 | Not installed, 1W resistor (2512)                        |
-| R19             |     1 | 3.3 I Q 5% resistor (0805)                               |
-| U1              |     1 | 15A step-down regulator (40 TQFN-EP*) Maxim MAX15035ETL+ |
-| -               |     2 | Shunts                                                   |
-| -               |     1 | PCB: MAX15035 EVALUATION KIT+                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R3 | 1 | 97.6k I Q 1% resistor (0603) |
+| R4 | 1 | 1k I Q 5% resistor (0603) |
+| R5 | 1 | 200k I Q 1% resistor (0603) |
+| R6 | 1 | 4.7 I Q 5% resistor (0603) |
+| R7, R9, R15-R18 | 0 | Not installed, resistors (0603) |
+| R8 | 1 | 0 I Q 5% resistor (0603) |
+| R10 | 1 | 40.2k I Q 1% resistor (0603) |
+| R11 | 1 | 100k I Q 1% resistor (0603) |
+| R12 | 1 | 10k I Q 1% NTC resistor (0603) Murata NCP18XH103F03RB |
+| R13 | 1 | 100k I Q 5% resistor (0603) |
+| R14 | 0 | Not installed, 1W resistor (2512) |
+| R19 | 1 | 3.3 I Q 5% resistor (0805) |
+| U1 | 1 | 15A step-down regulator (40 TQFN-EP*) Maxim MAX15035ETL+ |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX15035 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
-| Digi-Key Corp.                         | 800-344-4539 | www.digikey.com             |
-| KEMET Corp.                            | 864-963-6300 | www.kemet.com               |
-| Keystone Electronics Corp.             | 209-796-2032 | www.keyelco.com             |
-| Kingbright Corporation                 | 909-468-0500 | www.kingbrightusa.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Digi-Key Corp. | 800-344-4539 | www.digikey.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
+| Keystone Electronics Corp. | 209-796-2032 | www.keyelco.com |
+| Kingbright Corporation | 909-468-0500 | www.kingbrightusa.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| NEC TOKIN America, Inc.                | 408-324-1790 | www.nec-tokin.com/america   |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| SANYO Electric Co., Ltd.               | 619-661-6835 | www.sanyodevice.com         |
-| Sullins Electronics Corp.              | 760-744-0125 | www.sullinselectronics.com  |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| NEC TOKIN America, Inc. | 408-324-1790 | www.nec-tokin.com/america |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| SANYO Electric Co., Ltd. | 619-661-6835 | www.sanyodevice.com |
+| Sullins Electronics Corp. | 760-744-0125 | www.sullinselectronics.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -145,11 +145,11 @@ The  EV  kit  features  a  2-pin  jumper  (JU3)  that  controls the  gate  of  t
 
 ## Table 2. Jumper JU1 Functions
 
-| SHUNT POSITION   | EN PIN                                                                 | MAX15035 OUTPUT                                    |
-|------------------|------------------------------------------------------------------------|----------------------------------------------------|
-| 1-2*             | Connected to VDD                                                       | Enabled (V OUT = 1.5V/1.05V)                       |
-| 2-3              | Connected to GND                                                       | Shutdown mode (V OUT = 0V)                         |
-| Not installed    | EN must be driven by an external signal connected to the EN test point | Operation depends on the external EN signal levels |
+| SHUNT POSITION | EN PIN | MAX15035 OUTPUT |
+| - | - | - |
+| 1-2* | Connected to VDD | Enabled (V OUT = 1.5V/1.05V) |
+| 2-3 | Connected to GND | Shutdown mode (V OUT = 0V) |
+| Not installed | EN must be driven by an external signal connected to the EN test point | Operation depends on the external EN signal levels |
 
 ## Procedure
 
@@ -169,11 +169,11 @@ The  MAX15035  EV  kit  is  fully  assembled  and  tested.  Follow  the  steps  
 
 ## Table 1. Default Shunt Positions
 
-| JUMPER   | SHUNT POSITION   | FUNCTION    |
-|----------|------------------|-------------|
-| JU1      | 1-2              | EN high     |
-| JU2      | 1-2              | Forced PWM  |
-| JU3      | One pin only     | 1.5V output |
+| JUMPER | SHUNT POSITION | FUNCTION |
+| - | - | - |
+| JU1 | 1-2 | EN high |
+| JU2 | 1-2 | Forced PWM |
+| JU3 | One pin only | 1.5V output |
 
 <!-- image -->
 
@@ -183,19 +183,19 @@ The  MAX15035  EV  kit  is  fully  assembled  and  tested.  Follow  the  steps  
 
 ## Table 3. Jumper JU2 Functions
 
-| SHUNT POSITION   | SKIP PIN         | OPERATIONAL MODE                                          |
-|------------------|------------------|-----------------------------------------------------------|
-| 1-2*             | Connected to VDD | Low-noise mode, forced-PWM operation                      |
-| 1-3              | Connected to REF | Pulse-skipping mode with forced-PWM during transitions    |
-| 1-4              | Connected to GND | Pulse-skipping mode without forced-PWM during transitions |
-| Not installed    | Open             | Ultrasonic mode without forced-PWM during transitions     |
+| SHUNT POSITION | SKIP PIN | OPERATIONAL MODE |
+| - | - | - |
+| 1-2* | Connected to VDD | Low-noise mode, forced-PWM operation |
+| 1-3 | Connected to REF | Pulse-skipping mode with forced-PWM during transitions |
+| 1-4 | Connected to GND | Pulse-skipping mode without forced-PWM during transitions |
+| Not installed | Open | Ultrasonic mode without forced-PWM during transitions |
 
 ## Table 4. Jumper JU3 Functions
 
-| SHUNT POSITION   | EXTERNAL GATE        | MAX15035 OUTPUT                                                                                                                 |
-|------------------|----------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| Installed        | Connected to VDD     | A logic-high on gate turns on the external MOSFET, effectively shorting R3 (V OUT = 1.05V through resistor-dividers R1 and R2). |
-| Not installed*   | Pulled to GND by R13 | A logic-low on gate turns off the external MOSFET (V OUT = 1.5V through resistor-dividers R1 and R2 + R3).                      |
+| SHUNT POSITION | EXTERNAL GATE | MAX15035 OUTPUT |
+| - | - | - |
+| Installed | Connected to VDD | A logic-high on gate turns on the external MOSFET, effectively shorting R3 (V OUT = 1.05V through resistor-dividers R1 and R2). |
+| Not installed* | Pulled to GND by R13 | A logic-low on gate turns off the external MOSFET (V OUT = 1.5V through resistor-dividers R1 and R2 + R3). |
 
 * Default position.
 
@@ -283,9 +283,9 @@ Figure 7. MAX15035 EV Kit Component Placement GuideSolder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 6/10            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

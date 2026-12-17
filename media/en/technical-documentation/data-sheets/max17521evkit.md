@@ -70,11 +70,11 @@ For example, to program a 1ms soft-start time, a 5.6nF capacitor should be conne
 
 Table 1. Regulator Enable (EN/UVLO1) Description (J1)
 
-| SHUNT POSITION   | EN/UVLO1 PIN                                               | MAX17521_ OUTPUT1                                       |
-|------------------|------------------------------------------------------------|---------------------------------------------------------|
-| 1-2*             | Connected to VIN1                                          | Enabled                                                 |
-| Not installed    | Connected to the center node of resistor-divider R3 and R4 | Enabled, UVLO level set through the R3 and R4 resistors |
-| 2-3              | Connected to SGND                                          | Disabled                                                |
+| SHUNT POSITION | EN/UVLO1 PIN | MAX17521_ OUTPUT1 |
+| - | - | - |
+| 1-2* | Connected to VIN1 | Enabled |
+| Not installed | Connected to the center node of resistor-divider R3 and R4 | Enabled, UVLO level set through the R3 and R4 resistors |
+| 2-3 | Connected to SGND | Disabled |
 
 * Default position.
 
@@ -92,11 +92,11 @@ Where  V INU   is  the  input  voltage  at  which  a  particular converter is re
 
 Table 2. Regulator Enable (EN/UVLO2) Description (J2)
 
-| SHUNT POSITION   | EN/UVLO2 PIN                                                 | MAX17521_ OUTPUT2                                         |
-|------------------|--------------------------------------------------------------|-----------------------------------------------------------|
-| 1-2*             | Connected to VIN2                                            | Enabled                                                   |
-| Not installed    | Connected to the center node of resistor-divider R11 and R12 | Enabled, UVLO level set through the R11 and R12 resistors |
-| 2-3              | Connected to SGND                                            | Disabled                                                  |
+| SHUNT POSITION | EN/UVLO2 PIN | MAX17521_ OUTPUT2 |
+| - | - | - |
+| 1-2* | Connected to VIN2 | Enabled |
+| Not installed | Connected to the center node of resistor-divider R11 and R12 | Enabled, UVLO level set through the R11 and R12 resistors |
+| 2-3 | Connected to SGND | Disabled |
 
 ## MAX17521 Evaluation Kit
 
@@ -114,17 +114,17 @@ Table 5 shows EV kit jumper settings that can be used to configure the switching
 
 ## Table 3. MODE1 Description (J6)
 
-| SHUNT POSITION   | MODE1 PIN         | MAX17521_ MODE1       |
-|------------------|-------------------|-----------------------|
-| Not installed*   | Unconnected       | PFM mode of operation |
-| 1-2              | Connected to SGND | PWM mode of operation |
+| SHUNT POSITION | MODE1 PIN | MAX17521_ MODE1 |
+| - | - | - |
+| Not installed* | Unconnected | PFM mode of operation |
+| 1-2 | Connected to SGND | PWM mode of operation |
 
 ## Table 4. MODE2 Description (J5)
 
-| SHUNT POSITION   | MODE2 PIN         | MAX17521_ MODE2       |
-|------------------|-------------------|-----------------------|
-| Not installed*   | Unconnected       | PFM mode of operation |
-| 1-2              | Connected to SGND | PWM mode of operation |
+| SHUNT POSITION | MODE2 PIN | MAX17521_ MODE2 |
+| - | - | - |
+| Not installed* | Unconnected | PFM mode of operation |
+| 1-2 | Connected to SGND | PWM mode of operation |
 
 ## Evaluates: MAX17521 in 3.3V and 5V Output-Voltage Application
 
@@ -134,17 +134,17 @@ The internal oscillator of the device can be synchronized to an external clock s
 
 ## Table 5. FSEL Description (J4)
 
-| SHUNT POSITION   | FSEL PIN          | Switching Frequency   |
-|------------------|-------------------|-----------------------|
-| Not installed*   | Unconnected       | 560kHz                |
-| 1-2              | Connected to SGND | 300kHz                |
+| SHUNT POSITION | FSEL PIN | Switching Frequency |
+| - | - | - |
+| Not installed* | Unconnected | 560kHz |
+| 1-2 | Connected to SGND | 300kHz |
 
 ## Table 6. SYNC Description (J7)
 
-| SHUNT POSITION   | FSEL PIN                      | SYNC                                                 |
-|------------------|-------------------------------|------------------------------------------------------|
-| 1-2              | Connected to test loop on PCB | Frequency can be synchronized with an external clock |
-| 2-3*             | Connected to SGND             | SYNC feature unused                                  |
+| SHUNT POSITION | FSEL PIN | SYNC |
+| - | - | - |
+| 1-2 | Connected to test loop on PCB | Frequency can be synchronized with an external clock |
+| 2-3* | Connected to SGND | SYNC feature unused |
 
 ## MAX17521 Evaluation Kit
 
@@ -188,37 +188,37 @@ The internal oscillator of the device can be synchronized to an external clock s
 
 ## MAX17521 EV Kit Bill of Materials
 
-| Designator   | Value               | Description             | Part Number        | Manufacturer   |   Quantity |
-|--------------|---------------------|-------------------------|--------------------|----------------|------------|
-| C1, C2       | 2.2μF/X7R/100V/1210 | Input Capacitor         | GRM32ER72A225KA35L | Murata         |          2 |
-| C3           | 10μF/X7R/10V/1210   | Output Capacitor        | GRM32DR71A106KA01  | Murata         |          1 |
-| C4           | 22μF/X7R/10V/1210   | Output Capacitor        | GRM32ER71A226ME20  | Murata         |          1 |
-| C5, C6       | 1μF/X7R/6.3V/0603   | VCC Bypass Capacitor    | GRM188R70J105KA01  | Murata         |          2 |
-| C7, C8       | 3300pF/X7R/50V/0402 | Soft-start Capacitor    | GRM155R71H332KA01  | Murata         |          2 |
-| C9, C11      | 2700pF/X7R/50V/0402 | Compensation Capacitor  | GRM155R71H272KA01J | Murata         |          2 |
-| C10          | 33pF                | Compensation Capacitor  | GRM1555C1H330JA01D | Murata         |          1 |
-| C12          | 22pF                | Compensation Capacitor  | GRM1555C1H220JA01D | Murata         |          1 |
-| L1           | 22μH                | Inductor                | XAL5050-223        | Coilcraft      |          1 |
-| L2           | 15μH                | Inductor                | XAL4040-153        | Coilcraft      |          1 |
-| R1           | 82.5kΩ±1%, 0402     | FB divider Resistor     |                    | Vishay Dale    |          1 |
-| R2           | 18.2kΩ±1%, 0402     | FB divider Resistor     |                    | Vishay Dale    |          1 |
-| R3, R11      | 3.3MΩ±1%, 0603      | EN divider Resistor     |                    | Vishay Dale    |          2 |
-| R4           | 750kΩ±1%, 0603      | EN divider Resistor     |                    | Vishay Dale    |          1 |
-| R5           | 15.8kΩ±1%, 0402     | Compensation Resistor   |                    | Vishay Dale    |          1 |
-| R6, R7       | 10kΩ±1%, 0402       | RESET\ pull-up Resistor |                    | Vishay Dale    |          2 |
-| R8           | 22.1kΩ±1%, 0402     | Compensation Resistor   |                    | Vishay Dale    |          1 |
-| R9           | 54.9kΩ±1%, 0402     | FB divider Resistor     |                    | Vishay Dale    |          1 |
-| R10          | 20.5kΩ±1%, 0402     | FB divider Resistor     |                    | Vishay Dale    |          1 |
-| R12          | 1MΩ±1%, 0603        | EN divider Resistor     |                    | Vishay Dale    |          1 |
-| U1           | MAX17521            | DC-DC Converter         | MAX17521ATG+       | Maxim          |          1 |
+| Designator | Value | Description | Part Number | Manufacturer | Quantity |
+| - | - | - | - | - | - |
+| C1, C2 | 2.2μF/X7R/100V/1210 | Input Capacitor | GRM32ER72A225KA35L | Murata | 2 |
+| C3 | 10μF/X7R/10V/1210 | Output Capacitor | GRM32DR71A106KA01 | Murata | 1 |
+| C4 | 22μF/X7R/10V/1210 | Output Capacitor | GRM32ER71A226ME20 | Murata | 1 |
+| C5, C6 | 1μF/X7R/6.3V/0603 | VCC Bypass Capacitor | GRM188R70J105KA01 | Murata | 2 |
+| C7, C8 | 3300pF/X7R/50V/0402 | Soft-start Capacitor | GRM155R71H332KA01 | Murata | 2 |
+| C9, C11 | 2700pF/X7R/50V/0402 | Compensation Capacitor | GRM155R71H272KA01J | Murata | 2 |
+| C10 | 33pF | Compensation Capacitor | GRM1555C1H330JA01D | Murata | 1 |
+| C12 | 22pF | Compensation Capacitor | GRM1555C1H220JA01D | Murata | 1 |
+| L1 | 22μH | Inductor | XAL5050-223 | Coilcraft | 1 |
+| L2 | 15μH | Inductor | XAL4040-153 | Coilcraft | 1 |
+| R1 | 82.5kΩ±1%, 0402 | FB divider Resistor |  | Vishay Dale | 1 |
+| R2 | 18.2kΩ±1%, 0402 | FB divider Resistor |  | Vishay Dale | 1 |
+| R3, R11 | 3.3MΩ±1%, 0603 | EN divider Resistor |  | Vishay Dale | 2 |
+| R4 | 750kΩ±1%, 0603 | EN divider Resistor |  | Vishay Dale | 1 |
+| R5 | 15.8kΩ±1%, 0402 | Compensation Resistor |  | Vishay Dale | 1 |
+| R6, R7 | 10kΩ±1%, 0402 | RESET\ pull-up Resistor |  | Vishay Dale | 2 |
+| R8 | 22.1kΩ±1%, 0402 | Compensation Resistor |  | Vishay Dale | 1 |
+| R9 | 54.9kΩ±1%, 0402 | FB divider Resistor |  | Vishay Dale | 1 |
+| R10 | 20.5kΩ±1%, 0402 | FB divider Resistor |  | Vishay Dale | 1 |
+| R12 | 1MΩ±1%, 0603 | EN divider Resistor |  | Vishay Dale | 1 |
+| U1 | MAX17521 | DC-DC Converter | MAX17521ATG+ | Maxim | 1 |
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE           |
-|-----------------|-------------------|
+| SUPPLIER | WEBSITE |
+| - | - |
 | Coilcraft, Inc. | www.coilcraft.com |
-| MurataAmericas  | www.murata.com    |
-| Vishay          | www.vishay.com    |
+| MurataAmericas | www.murata.com |
+| Vishay | www.vishay.com |
 
 Note:
 
@@ -226,8 +226,8 @@ Indicate that you are using the MAX17521 when contacting these component supplie
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17521EVKITA# | EV kit |
 
 #Denotes RoHS-compliant.
@@ -276,10 +276,10 @@ PCB Layout: Component Placement Guide: Bottom Solder Mask
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                      | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 6/15            | Initial release                                                                                                                                                                                                  | -               |
-|                 1 | 7/17            | Corrected symbols in equations in the Soft-Start Input (SS) and Regulator Enable/Undervoltage-Lockout Level (EN/UVLO1, EN/UVLO2) sections. Updated part number in Ordering Information table to MAX17521EVKITA#. | 2, 6            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/15 | Initial release | - |
+| 1 | 7/17 | Corrected symbols in equations in the Soft-Start Input (SS) and Regulator Enable/Undervoltage-Lockout Level (EN/UVLO1, EN/UVLO2) sections. Updated part number in Ordering Information table to MAX17521EVKITA#. | 2, 6 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at w.maximintegrated.com.
 

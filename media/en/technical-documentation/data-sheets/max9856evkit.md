@@ -22,9 +22,9 @@ The MAX9856 EV kit includes Windows ® 2000-, Windows XP ® - ,  and Windows Vis
 
 ## Ordering Information
 
-| PART          | TYPE   | PC INTERFACE   |
-|---------------|--------|----------------|
-| MAX9856EVKIT+ | EV Kit | USB            |
+| PART | TYPE | PC INTERFACE |
+| - | - | - |
+| MAX9856EVKIT+ | EV Kit | USB |
 
 ## System Diagram
 
@@ -40,76 +40,76 @@ For pricing, delivery, and ordering information, please contact Maxim Direct 1-8
 
 ## MAX9856 Evaluation Kit
 
-| DESIGNATION                                                     | QTY                 | DESCRIPTION                                                       |
-|-----------------------------------------------------------------|---------------------|-------------------------------------------------------------------|
-| REQUIRED COMPONENTS                                             | REQUIRED COMPONENTS | REQUIRED COMPONENTS                                               |
-| C27, C31                                                        | 2                   | 10µF ±10%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A106K   |
-| C28, C32                                                        | 2                   | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K  |
-| C29, C30                                                        | 2                   | 4.7µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475M |
-| C33-C36, C38, C39, C40, C43, C44, C45, C74, C78, C81, C85       | 14                  | 1µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K    |
-| R13                                                             | 1                   | 10k Ω ±5% resistor (0603)                                         |
-| SUPPORT COMPONENTS                                              | SUPPORT COMPONENTS  | SUPPORT COMPONENTS                                                |
-| C1, C12, C14, C42, C75, C79, C83, C86, C88                      | 9                   | 10µF ±10%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A106K   |
-| C2, C3                                                          | 2                   | 22pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J    |
-| C4                                                              | 1                   | 0.033µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E333K |
-| C5-C10, C17, C18, C46, C48, C51, C53, C56, C59, C77             | 15                  | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K  |
-| C11, C47, C50, C52, C55, C57, C58, C66, C67, C73, C87           | 11                  | 0.01µF ±5%, 25V C0G ceramic capacitors (0603) TDK C1608C0G1E103J  |
-| C13, C37, C41, C64, C65, C68, C71, C72, C76, C80, C82, C84, C89 | 13                  | 1µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K    |
-| C15, C16                                                        | 2                   | 10pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J    |
-| C49                                                             | 0                   | Not installed, ceramic capacitor (0603)                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| REQUIRED COMPONENTS | REQUIRED COMPONENTS | REQUIRED COMPONENTS |
+| C27, C31 | 2 | 10µF ±10%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A106K |
+| C28, C32 | 2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C29, C30 | 2 | 4.7µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475M |
+| C33-C36, C38, C39, C40, C43, C44, C45, C74, C78, C81, C85 | 14 | 1µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K |
+| R13 | 1 | 10k Ω ±5% resistor (0603) |
+| SUPPORT COMPONENTS | SUPPORT COMPONENTS | SUPPORT COMPONENTS |
+| C1, C12, C14, C42, C75, C79, C83, C86, C88 | 9 | 10µF ±10%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A106K |
+| C2, C3 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J |
+| C4 | 1 | 0.033µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E333K |
+| C5-C10, C17, C18, C46, C48, C51, C53, C56, C59, C77 | 15 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C11, C47, C50, C52, C55, C57, C58, C66, C67, C73, C87 | 11 | 0.01µF ±5%, 25V C0G ceramic capacitors (0603) TDK C1608C0G1E103J |
+| C13, C37, C41, C64, C65, C68, C71, C72, C76, C80, C82, C84, C89 | 13 | 1µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K |
+| C15, C16 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J |
+| C49 | 0 | Not installed, ceramic capacitor (0603) |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| C54           |     1 | 0.22µF ±10%, X7R 10V ceramic capacitor (0603) TDK C1608X7R1A224K  |
-| C69           |     1 | 1000pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H102J   |
-| C70           |     1 | 0.022µF ±5%, 50V C0G ceramic capacitor (1206) TDK C3216C0G1H223J  |
-| D1            |     1 | Green LED (0603)                                                  |
-| D2            |     1 | Red LED (0603)                                                    |
-| FB1           |     1 | Ferrite bead TDK MMZ1608R301A (0603) or equivalent                |
-| J1            |     1 | USB type-B right-angle PCB mount receptacle                       |
-| J2            |     0 | Not installed, 10-pin dual-row header (2 x 5)                     |
-| J3            |     1 | Switched stereo headphone jack (3.5mm)                            |
-| J4, J6        |     2 | White phono jacks (side-entry PCB mount)                          |
-| J5, J7        |     2 | Red phono jacks (side-entry PCB mount)                            |
-| J8            |     1 | Stereo headphone jack (3.5mm)                                     |
-| J9            |     0 | Not installed, 6-pin single-row header (1 x 6)                    |
-| J10           |     1 | SMA PC-mount connector                                            |
-| J11, J12      |     2 | Black phono jacks (side-entry PCB mount)                          |
-| J13           |     0 | Not installed, digital audio optical receiver Toshiba TORX147L    |
-| J14           |     0 | Not installed, digital audio optical transmitter Toshiba TOTX147L |
-| JU1           |     1 | 27-pin, three-row header (3 x 9)                                  |
-| JU2           |     1 | 3-pin header                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C54 | 1 | 0.22µF ±10%, X7R 10V ceramic capacitor (0603) TDK C1608X7R1A224K |
+| C69 | 1 | 1000pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H102J |
+| C70 | 1 | 0.022µF ±5%, 50V C0G ceramic capacitor (1206) TDK C3216C0G1H223J |
+| D1 | 1 | Green LED (0603) |
+| D2 | 1 | Red LED (0603) |
+| FB1 | 1 | Ferrite bead TDK MMZ1608R301A (0603) or equivalent |
+| J1 | 1 | USB type-B right-angle PCB mount receptacle |
+| J2 | 0 | Not installed, 10-pin dual-row header (2 x 5) |
+| J3 | 1 | Switched stereo headphone jack (3.5mm) |
+| J4, J6 | 2 | White phono jacks (side-entry PCB mount) |
+| J5, J7 | 2 | Red phono jacks (side-entry PCB mount) |
+| J8 | 1 | Stereo headphone jack (3.5mm) |
+| J9 | 0 | Not installed, 6-pin single-row header (1 x 6) |
+| J10 | 1 | SMA PC-mount connector |
+| J11, J12 | 2 | Black phono jacks (side-entry PCB mount) |
+| J13 | 0 | Not installed, digital audio optical receiver Toshiba TORX147L |
+| J14 | 0 | Not installed, digital audio optical transmitter Toshiba TOTX147L |
+| JU1 | 1 | 27-pin, three-row header (3 x 9) |
+| JU2 | 1 | 3-pin header |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                      |
-|------------------------|-------|------------------------------------------------------------------|
-| JU4-JU10               |     7 | 2-pin headers                                                    |
-| L1                     |     1 | 3.3µH ±5%, 270mA inductor (1812) Coilcraft 1812CS-332XJLB        |
-| L2                     |     1 | 47µH ±5% 200mA inductor (1812) Coilcraft 1812LS-473XJLB          |
-| R1, R2                 |     2 | 27 Ω ±5% resistors (0603)                                        |
-| R3, R11, R12           |     3 | 1.5k Ω ±5% resistors (0603)                                      |
-| R4                     |     1 | 470 Ω ±5% resistor (0603)                                        |
-| R5, R16, R17, R22, R44 |     5 | 2.2k Ω ±5% resistors (0603)                                      |
-| R6, R23, R28-R34       |     9 | 10k Ω ±5% resistors (0603)                                       |
-| R7, R8                 |     2 | 220 Ω ±5% resistors (0603)                                       |
-| R9                     |     1 | 0 Ω ±5% resistor (0603)                                          |
-| R10                    |     1 | 3.01k Ω ±1% resistor (0603)                                      |
-| R14, R18, R19, R24     |     4 | 75 Ω ±5% resistors (0603)                                        |
-| R15                    |     1 | 1k Ω ±5% resistor (0603)                                         |
-| R20, R21               |     0 | Not installed, resistors (0603)                                  |
-| R25, R26               |     2 | 100k Ω ±5% resistors (0603)                                      |
-| R27, R37, R38, R40     |     4 | 47k Ω ±5% resistors (0603)                                       |
-| R35                    |     1 | 107 Ω ±1% resistor (0603)                                        |
-| R36                    |     1 | 243 Ω ±1% resistor (0603)                                        |
-| R39                    |     1 | 510 Ω ±5% resistor (0603)                                        |
-| R41                    |     1 | 75 Ω ±1% resistor (0603)                                         |
-| R42                    |     1 | 2.4k Ω ±5% resistor (0603)                                       |
-| T1                     |     1 | Digital audio transformer Scientific Conversion, Inc. SC979-03LF |
-| TP1                    |     0 | Not installed, test point                                        |
-| U1                     |     1 | Stereo audio CODEC (40 TQFN-EP*) Maxim MAX9856ETL+               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU4-JU10 | 7 | 2-pin headers |
+| L1 | 1 | 3.3µH ±5%, 270mA inductor (1812) Coilcraft 1812CS-332XJLB |
+| L2 | 1 | 47µH ±5% 200mA inductor (1812) Coilcraft 1812LS-473XJLB |
+| R1, R2 | 2 | 27 Ω ±5% resistors (0603) |
+| R3, R11, R12 | 3 | 1.5k Ω ±5% resistors (0603) |
+| R4 | 1 | 470 Ω ±5% resistor (0603) |
+| R5, R16, R17, R22, R44 | 5 | 2.2k Ω ±5% resistors (0603) |
+| R6, R23, R28-R34 | 9 | 10k Ω ±5% resistors (0603) |
+| R7, R8 | 2 | 220 Ω ±5% resistors (0603) |
+| R9 | 1 | 0 Ω ±5% resistor (0603) |
+| R10 | 1 | 3.01k Ω ±1% resistor (0603) |
+| R14, R18, R19, R24 | 4 | 75 Ω ±5% resistors (0603) |
+| R15 | 1 | 1k Ω ±5% resistor (0603) |
+| R20, R21 | 0 | Not installed, resistors (0603) |
+| R25, R26 | 2 | 100k Ω ±5% resistors (0603) |
+| R27, R37, R38, R40 | 4 | 47k Ω ±5% resistors (0603) |
+| R35 | 1 | 107 Ω ±1% resistor (0603) |
+| R36 | 1 | 243 Ω ±1% resistor (0603) |
+| R39 | 1 | 510 Ω ±5% resistor (0603) |
+| R41 | 1 | 75 Ω ±1% resistor (0603) |
+| R42 | 1 | 2.4k Ω ±5% resistor (0603) |
+| T1 | 1 | Digital audio transformer Scientific Conversion, Inc. SC979-03LF |
+| TP1 | 0 | Not installed, test point |
+| U1 | 1 | Stereo audio CODEC (40 TQFN-EP*) Maxim MAX9856ETL+ |
 
 ## MAX9856 Evaluation Kit
 
@@ -117,31 +117,31 @@ For pricing, delivery, and ordering information, please contact Maxim Direct 1-8
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| U2            |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX                     |
-| U3            |     1 | Power management IC (20 TQFN) Maxim MAX1799ETP+                     |
-| U4            |     1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+                          |
-| U5            |     1 | USB-to-UART converter FTDI FT232BL                                  |
-| U6            |     1 | 93C46 type 3-wire EEPROM Atmel AT93C46A-10SU-2.7                    |
-| U11           |     1 | I 2 C-to-parallel converter (16 QSOP) Maxim MAX1609EEE+             |
-| U13           |     1 | Phase-locked loop                                                   |
-| U15           |     1 | 192kHz digital audio transmitter Cirrus Logic CS8406-CZZ            |
-| U16           |     1 | 192kHz digital audio receiver Cirrus Logic CS8416-CZZ               |
-| U17           |     1 | CPLD Xilinx XC9536XL-7VGQ44C                                        |
-| Y1            |     1 | 16MHz crystal Citizen HCM49-16.000MABJ-UT                           |
-| Y2            |     1 | 6MHz crystal Citizen HCM49-6.000MABJ-UT                             |
-| Y3            |     0 | Not installed, 32.768kHz crystal                                    |
-| Y4            |     1 | 3.3V, 12MHz crystal clock oscillator Citizen CSX750FBC12.000000M-UT |
-| -             |    17 | Shunts                                                              |
-| -             |     1 | PCB: MAX9856 EVALUATION KIT+                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U2 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX |
+| U3 | 1 | Power management IC (20 TQFN) Maxim MAX1799ETP+ |
+| U4 | 1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+ |
+| U5 | 1 | USB-to-UART converter FTDI FT232BL |
+| U6 | 1 | 93C46 type 3-wire EEPROM Atmel AT93C46A-10SU-2.7 |
+| U11 | 1 | I 2 C-to-parallel converter (16 QSOP) Maxim MAX1609EEE+ |
+| U13 | 1 | Phase-locked loop |
+| U15 | 1 | 192kHz digital audio transmitter Cirrus Logic CS8406-CZZ |
+| U16 | 1 | 192kHz digital audio receiver Cirrus Logic CS8416-CZZ |
+| U17 | 1 | CPLD Xilinx XC9536XL-7VGQ44C |
+| Y1 | 1 | 16MHz crystal Citizen HCM49-16.000MABJ-UT |
+| Y2 | 1 | 6MHz crystal Citizen HCM49-6.000MABJ-UT |
+| Y3 | 0 | Not installed, 32.768kHz crystal |
+| Y4 | 1 | 3.3V, 12MHz crystal clock oscillator Citizen CSX750FBC12.000000M-UT |
+| - | 17 | Shunts |
+| - | 1 | PCB: MAX9856 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER        | PHONE        | WEBSITE               |
-|-----------------|--------------|-----------------------|
-| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com     |
-| TDK Corp.       | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9856 when contacting these component suppliers.
 
@@ -153,13 +153,13 @@ Note: Indicate that you are using the MAX9856 when contacting these component su
 
 ## MAX9856 EV Kit Files
 
-| FILE                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX9856.EXE         | Application program                        |
-| FTD2XX.INF          | USB device driver file                     |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX9856.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -311,15 +311,15 @@ Table 1. EV Kit Preset Configurations
 
 <!-- image -->
 
-| SETTING                                                            | DESCRIPTION                                                                                                                                                                                                                                                             |
-|--------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 48kHz digital audio playback                                       | Inputs: Digital audio on S/PDIF IN Outputs: Stereo headphones and line outputs                                                                                                                                                                                          |
-| 48kHz digital and analog audio playback                            | Inputs: Digital audio on S/PDIF IN and analog line inputs Outputs: Stereo headphones and line outputs                                                                                                                                                                   |
-| 32kHz microphone record                                            | Inputs: Stereo external microphones Outputs: Digital audio on S/PDIF OUT                                                                                                                                                                                                |
-| Analog playback                                                    | Inputs: Analog line inputs Outputs: Stereo headphones and line outputs                                                                                                                                                                                                  |
-| 48kHz digital audio loopback through on-board jumper JU1           | Inputs: Analog line inputs Loopback: I 2 S digital audio output connected to I 2 S input operating at 48kHz stereo audio mode Outputs: Stereo headphones and line outputs (on JU1, remove the shunts on row 6 and row 7 and connect pin 17 to pin 20 directly)          |
-| 32kHz microphone digital loopback                                  | Inputs: Stereo external microphones Loopback: I 2 S digital audio output connected to I 2 S input operating at 32kHz stereo audio mode Outputs: Stereo headphones and line outputs (on JU1, remove the shunts on row 6 and row 7 and connect pin 17 to pin 20 directly) |
-| 48kHz digital audio loopback through on- board S/PDIF transceivers | Inputs: Analog line inputs Loopback: I 2 S digital audio output transmitted and received through on-board S/PDIF transceivers operating at 48kHz stereo audio mode Outputs: Stereo headphones and line outputs                                                          |
+| SETTING | DESCRIPTION |
+| - | - |
+| 48kHz digital audio playback | Inputs: Digital audio on S/PDIF IN Outputs: Stereo headphones and line outputs |
+| 48kHz digital and analog audio playback | Inputs: Digital audio on S/PDIF IN and analog line inputs Outputs: Stereo headphones and line outputs |
+| 32kHz microphone record | Inputs: Stereo external microphones Outputs: Digital audio on S/PDIF OUT |
+| Analog playback | Inputs: Analog line inputs Outputs: Stereo headphones and line outputs |
+| 48kHz digital audio loopback through on-board jumper JU1 | Inputs: Analog line inputs Loopback: I 2 S digital audio output connected to I 2 S input operating at 48kHz stereo audio mode Outputs: Stereo headphones and line outputs (on JU1, remove the shunts on row 6 and row 7 and connect pin 17 to pin 20 directly) |
+| 32kHz microphone digital loopback | Inputs: Stereo external microphones Loopback: I 2 S digital audio output connected to I 2 S input operating at 32kHz stereo audio mode Outputs: Stereo headphones and line outputs (on JU1, remove the shunts on row 6 and row 7 and connect pin 17 to pin 20 directly) |
+| 48kHz digital audio loopback through on- board S/PDIF transceivers | Inputs: Analog line inputs Loopback: I 2 S digital audio output transmitted and received through on-board S/PDIF transceivers operating at 48kHz stereo audio mode Outputs: Stereo headphones and line outputs |
 
 ## Launch Wizard Menu
 
@@ -531,24 +531,24 @@ Figure 20. Minimum Required EV Kit Components
 
 Table 2. EV Kit Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                      |
-|----------|------------------|------------------------------------------------------------------|
-| JU1      | 1-2* (all rows)  | On-board I 2 S interface and I 2 C interface                     |
-| JU1      | Open (all rows)  | External I 2 S interface and I 2 C interface                     |
-| JU2      | 2-3*             | LRCLK_A used as GPIO                                             |
-| JU2      | 1-2              | LRCLK_A used as ADC LRCLK                                        |
-| JU4      | Connected*       | JACKSNS pin connected to the headphone jack pin 4                |
-| JU4      | Open             | JACKSNS pin has no connection                                    |
-| JU5      | Connected*       | DC-coupled AUXIN                                                 |
-| JU5      | Open             | AC-coupled AUXIN                                                 |
-| JU6, JU7 | Connected*       | Internal microphone biased by MICBIAS                            |
-| JU6, JU7 | Open             | No bias applied on internal microphone inputs                    |
-| JU8      | Connected*       | DVDD connected to the MAX1799 OUT2 DVDD ranges from 1.8V to 3.3V |
-| JU8      | Open             | External DVDD can be applied on the DVDD pad                     |
-| JU9      | Connected*       | AVDD connected to the MAX1799 OUT3 AVDD ranges from 1.8V to 3.3V |
-| JU9      | Open             | External AVDD can be applied on the DVDD pad                     |
-| JU10     | Connected*       | DVDDS2 connected to the MAX1799 OUT1 DVDDS2 is fixed at 3.3V     |
-| JU10     | Open             | External DVDDS2 can be applied on the DVDDS2 pad                 |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* (all rows) | On-board I 2 S interface and I 2 C interface |
+| JU1 | Open (all rows) | External I 2 S interface and I 2 C interface |
+| JU2 | 2-3* | LRCLK_A used as GPIO |
+| JU2 | 1-2 | LRCLK_A used as ADC LRCLK |
+| JU4 | Connected* | JACKSNS pin connected to the headphone jack pin 4 |
+| JU4 | Open | JACKSNS pin has no connection |
+| JU5 | Connected* | DC-coupled AUXIN |
+| JU5 | Open | AC-coupled AUXIN |
+| JU6, JU7 | Connected* | Internal microphone biased by MICBIAS |
+| JU6, JU7 | Open | No bias applied on internal microphone inputs |
+| JU8 | Connected* | DVDD connected to the MAX1799 OUT2 DVDD ranges from 1.8V to 3.3V |
+| JU8 | Open | External DVDD can be applied on the DVDD pad |
+| JU9 | Connected* | AVDD connected to the MAX1799 OUT3 AVDD ranges from 1.8V to 3.3V |
+| JU9 | Open | External AVDD can be applied on the DVDD pad |
+| JU10 | Connected* | DVDDS2 connected to the MAX1799 OUT1 DVDDS2 is fixed at 3.3V |
+| JU10 | Open | External DVDDS2 can be applied on the DVDDS2 pad |
 
 Access the analog line inputs through RCA connectors at  J6  and  J7.  Access  the  analog  line  outputs  through RCA connectors at J4 and J5.
 
@@ -572,13 +572,13 @@ See Table 3 for a listing of each EV kit supply.
 
 ## Table 3. EV Kit Power Supplies
 
-| EV KIT SUPPLY   | DESCRIPTION                                                   |
-|-----------------|---------------------------------------------------------------|
-| MAX1799 PMIC    | Input: VUSB from USB host Output: VMOD, VVCO, DVDD, AVDD      |
-| VMOD, VVCO      | 3.3V supply that powers every IC except the MAX9856           |
-| DVDD            | 1.8V to 3.3V supply that powers DVDD on the MAX9856           |
-| AVDD            | 1.8V to 3.3V supply that powers AVDD and CPVDD on the MAX9856 |
-| DVDDS2          | Digital audio interface I/O power supply for the MAX9856      |
+| EV KIT SUPPLY | DESCRIPTION |
+| - | - |
+| MAX1799 PMIC | Input: VUSB from USB host Output: VMOD, VVCO, DVDD, AVDD |
+| VMOD, VVCO | 3.3V supply that powers every IC except the MAX9856 |
+| DVDD | 1.8V to 3.3V supply that powers DVDD on the MAX9856 |
+| AVDD | 1.8V to 3.3V supply that powers AVDD and CPVDD on the MAX9856 |
+| DVDDS2 | Digital audio interface I/O power supply for the MAX9856 |
 
 ## MAX9856 Evaluation Kit
 
@@ -622,13 +622,13 @@ See Table 4 to determine the I 2 C address of each device on the EV kit. All I 2
 
 ## Table 4. I 2 C Addresses
 
-| DEVICE        | I 2 C ADDRESS   |
-|---------------|-----------------|
-| MAX9856 (U1)  | 0010 000        |
-| MAX1799 (U3)  | 0111 111        |
-| MAX1609 (U11) | 0100 100        |
-| CS8406 (U15)  | 0010 011        |
-| CS8416 (U16)  | 0010 100        |
+| DEVICE | I 2 C ADDRESS |
+| - | - |
+| MAX9856 (U1) | 0010 000 |
+| MAX1799 (U3) | 0111 111 |
+| MAX1609 (U11) | 0100 100 |
+| CS8406 (U15) | 0010 011 |
+| CS8416 (U16) | 0010 100 |
 
 <!-- image -->
 
@@ -744,9 +744,9 @@ Figure 27. MAX9856 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION        | PAGES CHANGED   |
-|-------------------|-----------------|--------------------|-----------------|
-|                 0 | 6/08            | Initial release    | -               |
-|                 1 | 3/10            | Replaced Figure 17 | 16              |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/08 | Initial release | - |
+| 1 | 3/10 | Replaced Figure 17 | 16 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

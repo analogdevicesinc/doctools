@@ -5,24 +5,24 @@ The MAX3766 evaluation kit (EV kit) is an assembled, surface-mount demonstration
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE    | PIN-PACKAGE   |
-|--------------|----------------|---------------|
-| MAX3766EVKIT | -40°C to +85°C | MAX3766EEP    |
+| PART | TEMP. RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX3766EVKIT | -40°C to +85°C | MAX3766EEP |
 
-| DESIGNATION                |   QTY | DESCRIPTION                                                               |
-|----------------------------|-------|---------------------------------------------------------------------------|
-| B1                         |     1 | Ferrite bead Murata BLM11A601S                                            |
-| C1                         |     1 | 10µF ±10%, 16V min tantalum cap AVX TAJC106K016                           |
-| C2, C12, C14               |     3 | 0.01µF 10%, 25V min ceramic capacitors                                    |
-| C4, C7, C10, C11, C15, C18 |     6 | 0.1µF 10%, 25V min ceramic capacitors                                     |
-| C8, C9                     |     2 | DO NOT INSTALL                                                            |
-| C16                        |     1 | 15pF 10%, 25V min ceramic capacitor                                       |
-| C17                        |     1 | 1µF 10%, 10V min ceramic AVX0805ZC105k                                    |
-| D1 SOCKETS                 |     4 | Pin sockets Digi-Key ED5042-ND                                            |
-| JU5                        |     1 | 2-pin header (0.1" center) Digi-Key S1012-36-ND                           |
-| IN+, IN-, IOUT-            |     3 | SMA connectors (edge mount) E.F. Johnson 142-0701-801 or Digi-Key J502-ND |
-| JU1, JU3, JU4              |     3 | 3-pin headers (0.1" centers) Digi-Key S1012-36-ND                         |
-| JU1, JU3, JU4, JU5         |     4 | Shunts Digi-Key S9000-ND                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| B1 | 1 | Ferrite bead Murata BLM11A601S |
+| C1 | 1 | 10µF ±10%, 16V min tantalum cap AVX TAJC106K016 |
+| C2, C12, C14 | 3 | 0.01µF 10%, 25V min ceramic capacitors |
+| C4, C7, C10, C11, C15, C18 | 6 | 0.1µF 10%, 25V min ceramic capacitors |
+| C8, C9 | 2 | DO NOT INSTALL |
+| C16 | 1 | 15pF 10%, 25V min ceramic capacitor |
+| C17 | 1 | 1µF 10%, 10V min ceramic AVX0805ZC105k |
+| D1 SOCKETS | 4 | Pin sockets Digi-Key ED5042-ND |
+| JU5 | 1 | 2-pin header (0.1" center) Digi-Key S1012-36-ND |
+| IN+, IN-, IOUT- | 3 | SMA connectors (edge mount) E.F. Johnson 142-0701-801 or Digi-Key J502-ND |
+| JU1, JU3, JU4 | 3 | 3-pin headers (0.1" centers) Digi-Key S1012-36-ND |
+| JU1, JU3, JU4, JU5 | 4 | Shunts Digi-Key S9000-ND |
 
 <!-- image -->
 
@@ -36,29 +36,29 @@ The MAX3766 evaluation kit (EV kit) is an assembled, surface-mount demonstration
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                           |
-|---------------|-------|---------------------------------------|
-| L1            |     1 | DO NOT INSTALL                        |
-| Q1            |     1 | PNP transistor Zetex FMMT591, SOT23   |
-| R1            |     1 | 0 Ω jumper                            |
-| R2, R6, R9    |     3 | 50k Ω variable resistors Bourns 3296  |
-| R3, R12       |     2 | 221 Ω , 1% resistors                  |
-| R4            |     1 | 20 Ω , 5% resistor                    |
-| R5, R7        |     2 | 100k Ω variable resistors Bourns 3296 |
-| R8, R20       |     2 | 5.1k Ω , 5% resistors                 |
-| R10, R11      |     2 | 68.1 Ω , 1% resistors                 |
-| R13           |     1 | 10 Ω , 5% resistor                    |
-| R14           |     1 | 24.9 Ω , 1% resistor                  |
-| R15, R16      |     2 | 182 Ω , 1% resistors                  |
-| R17           |     1 | 33.2 Ω , 1% resistor                  |
-| R18           |     1 | 100k Ω , 5% resistor                  |
-| R21           |     1 | 49.9 Ω , 1% resistor                  |
-| U1            |     1 | MAX3766EEP, QSOP-20                   |
-| U2            |     1 | MAX495ESA, SOIC-8                     |
-| U3            |     1 | MAX809MEUR-T                          |
-| +5V, GND      |     2 | Test points Mouser 151-203            |
-| None          |     1 | MAX3766 circuit board (rev. C)        |
-| None          |     1 | MAX3766 data sheet                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | DO NOT INSTALL |
+| Q1 | 1 | PNP transistor Zetex FMMT591, SOT23 |
+| R1 | 1 | 0 Ω jumper |
+| R2, R6, R9 | 3 | 50k Ω variable resistors Bourns 3296 |
+| R3, R12 | 2 | 221 Ω , 1% resistors |
+| R4 | 1 | 20 Ω , 5% resistor |
+| R5, R7 | 2 | 100k Ω variable resistors Bourns 3296 |
+| R8, R20 | 2 | 5.1k Ω , 5% resistors |
+| R10, R11 | 2 | 68.1 Ω , 1% resistors |
+| R13 | 1 | 10 Ω , 5% resistor |
+| R14 | 1 | 24.9 Ω , 1% resistor |
+| R15, R16 | 2 | 182 Ω , 1% resistors |
+| R17 | 1 | 33.2 Ω , 1% resistor |
+| R18 | 1 | 100k Ω , 5% resistor |
+| R21 | 1 | 49.9 Ω , 1% resistor |
+| U1 | 1 | MAX3766EEP, QSOP-20 |
+| U2 | 1 | MAX495ESA, SOIC-8 |
+| U3 | 1 | MAX809MEUR-T |
+| +5V, GND | 2 | Test points Mouser 151-203 |
+| None | 1 | MAX3766 circuit board (rev. C) |
+| None | 1 | MAX3766 data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 
@@ -66,11 +66,11 @@ The MAX3766 evaluation kit (EV kit) is an assembled, surface-mount demonstration
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE          | FAX            |
-|------------|----------------|----------------|
-| AVX        | (806) 946-0690 | (803) 626-3123 |
-| Murata     | (770) 436-1300 | (770) 436-3030 |
-| Zetex      | (516) 543-7100 | (516) 864-7630 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | (806) 946-0690 | (803) 626-3123 |
+| Murata | (770) 436-1300 | (770) 436-3030 |
+| Zetex | (516) 543-7100 | (516) 864-7630 |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Electrical Quick Start
 
@@ -116,21 +116,21 @@ Using the MAX3766 laser driver alone does not ensure that a transmitter design i
 
 Table 1.  Adjustment and Control Descriptions (review Quick Start first)
 
-| CONTROL   | NAME        | FUNCTION                                                                                                                                                                                                                                                                                                                                      |
-|-----------|-------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| D1        | Laser Diode | This is a socket for a laser in a TO-46 header (customer supplied).                                                                                                                                                                                                                                                                           |
-| JU1       | SAFETY      | When the JU1 shunt is placed on pins 1 and 2, the MAX3766's safety features are enabled. The MAX809M ensures that failures at start-up are ignored until the voltage level set by the MAX809M is detected on V CC . This allows the MAX3766 to power up without generating a safety shutdown. Shunting pins 2 and 3 disables safety shutdown. |
-| JU2       | -           | This solder bridge should be shorted only for electrical evaluation when using automatic power control.                                                                                                                                                                                                                                       |
-| JU3       | VCC/VCCA    | Selects which EV kit layout to supply with power. Shunt pins 1 and 2 to power up U1 (larger layout). Shunt pins 2 and 3 to power up U4 (compact layout).                                                                                                                                                                                      |
-| JU4       | MD          | Allows board to switch between optical monitor diode current (shunt pins 2 and 3) and electrically-emulated monitor diode current (shunt pins 1 and 2).                                                                                                                                                                                       |
-| JU5       | ENABLE      | Enables and disables the MAX3766. When shunted, the part is enabled.                                                                                                                                                                                                                                                                          |
-| JU6       | -           | This solder bridge should be shorted.                                                                                                                                                                                                                                                                                                         |
-| JU7       | -           | This solder bridge should be open for optical evaluation and shorted for electrical evaluation.                                                                                                                                                                                                                                               |
-| R2        | COUPLING    | When using the electrically emulated monitor diode current, R2 sets the ratio of laser current to monitor diode current.                                                                                                                                                                                                                      |
-| R5        | RTC         | RTC sets the modulation current temperature compensation, 0k Ω = minimum tempco (0ppm/°C) to 100k Ω = maximum tempco (~5600ppm/°C).                                                                                                                                                                                                           |
-| R6        | RBIASMAX    | When in open-loop mode (automatic power control not used), this resistance sets the laser bias current (0k Ω = maximum bias). When in closed-loop mode, it sets the maximum bias current available with automatic power control.                                                                                                              |
-| R7        | RPOWERSET   | Sets the monitor diode reference current in a closed-loop condition (automatic power control engaged). See MAX3766 data sheet for selection of RPOWERSET.                                                                                                                                                                                     |
-| R9        | RMODSET     | Sets modulation current. 0k Ω = maximum modulation current.                                                                                                                                                                                                                                                                                   |
+| CONTROL | NAME | FUNCTION |
+| - | - | - |
+| D1 | Laser Diode | This is a socket for a laser in a TO-46 header (customer supplied). |
+| JU1 | SAFETY | When the JU1 shunt is placed on pins 1 and 2, the MAX3766's safety features are enabled. The MAX809M ensures that failures at start-up are ignored until the voltage level set by the MAX809M is detected on V CC . This allows the MAX3766 to power up without generating a safety shutdown. Shunting pins 2 and 3 disables safety shutdown. |
+| JU2 | - | This solder bridge should be shorted only for electrical evaluation when using automatic power control. |
+| JU3 | VCC/VCCA | Selects which EV kit layout to supply with power. Shunt pins 1 and 2 to power up U1 (larger layout). Shunt pins 2 and 3 to power up U4 (compact layout). |
+| JU4 | MD | Allows board to switch between optical monitor diode current (shunt pins 2 and 3) and electrically-emulated monitor diode current (shunt pins 1 and 2). |
+| JU5 | ENABLE | Enables and disables the MAX3766. When shunted, the part is enabled. |
+| JU6 | - | This solder bridge should be shorted. |
+| JU7 | - | This solder bridge should be open for optical evaluation and shorted for electrical evaluation. |
+| R2 | COUPLING | When using the electrically emulated monitor diode current, R2 sets the ratio of laser current to monitor diode current. |
+| R5 | RTC | RTC sets the modulation current temperature compensation, 0k Ω = minimum tempco (0ppm/°C) to 100k Ω = maximum tempco (~5600ppm/°C). |
+| R6 | RBIASMAX | When in open-loop mode (automatic power control not used), this resistance sets the laser bias current (0k Ω = maximum bias). When in closed-loop mode, it sets the maximum bias current available with automatic power control. |
+| R7 | RPOWERSET | Sets the monitor diode reference current in a closed-loop condition (automatic power control engaged). See MAX3766 data sheet for selection of RPOWERSET. |
+| R9 | RMODSET | Sets modulation current. 0k Ω = maximum modulation current. |
 
 <!-- image -->
 
@@ -152,26 +152,26 @@ Figure 2.  MAX3766 EV Kit Compact Layout (components not supplied, values are fo
 
 <!-- image -->
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                              |
-|---------------|-------|--------------------------------------------------------------------------|
-| B2            |     1 | Ferrite bead Murata BLM11A601S                                           |
-| C13, C21      |     2 | 0.01µF capacitors                                                        |
-| C19           |     1 | 1µF capacitor                                                            |
-| C20           |     1 | 15pF capacitor                                                           |
-| C22, C23      |     2 | 0.1µF capacitors                                                         |
-| C24           |     0 | DO NOT INSTALL                                                           |
-| D2 SOCKET     |     4 | Pin sockets Digi Key ED5042-ND                                           |
-| IN+           |     1 | SMA connector (edge mount) E.F. Johnson 142-0701-801 or Digi Key J502-ND |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| B2 | 1 | Ferrite bead Murata BLM11A601S |
+| C13, C21 | 2 | 0.01µF capacitors |
+| C19 | 1 | 1µF capacitor |
+| C20 | 1 | 15pF capacitor |
+| C22, C23 | 2 | 0.1µF capacitors |
+| C24 | 0 | DO NOT INSTALL |
+| D2 SOCKET | 4 | Pin sockets Digi Key ED5042-ND |
+| IN+ | 1 | SMA connector (edge mount) E.F. Johnson 142-0701-801 or Digi Key J502-ND |
 
-| DESIGNATION        |   QTY | DESCRIPTION                        |
-|--------------------|-------|------------------------------------|
-| R19, R22, R23, R24 |     4 | Resistors see (MAX3766 data sheet) |
-| R25, R27           |     2 | 68.1 Ω , 1% resistors              |
-| R26, R28           |     2 | 182 Ω , 1% resistors               |
-| R29                |     1 | 5.1k, 5% resistor                  |
-| R30                |     1 | 10 Ω , 5% resistor                 |
-| R31, R32           |     2 | 24.9, 1% resistors                 |
-| U4                 |     1 | MAX3766EEP QSOP-20                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R19, R22, R23, R24 | 4 | Resistors see (MAX3766 data sheet) |
+| R25, R27 | 2 | 68.1 Ω , 1% resistors |
+| R26, R28 | 2 | 182 Ω , 1% resistors |
+| R29 | 1 | 5.1k, 5% resistor |
+| R30 | 1 | 10 Ω , 5% resistor |
+| R31, R32 | 2 | 24.9, 1% resistors |
+| U4 | 1 | MAX3766EEP QSOP-20 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

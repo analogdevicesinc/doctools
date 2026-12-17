@@ -47,10 +47,10 @@ Four RJ-45 10/100 Base-TX Ethernet Network Input Ports
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   | SMBus INTERFACE TYPE   |
-|--------------|--------------|--------------|------------------------|
-| MAX5945EVKIT | 0°C to +70°C | 36 SSOP      | Not included           |
-| MAX5945EVSYS | 0°C to +70°C | 36 SSOP      | MAXSMBus               |
+| PART | TEMP RANGE | IC PACKAGE | SMBus INTERFACE TYPE |
+| - | - | - | - |
+| MAX5945EVKIT | 0°C to +70°C | 36 SSOP | Not included |
+| MAX5945EVSYS | 0°C to +70°C | 36 SSOP | MAXSMBus |
 
 Note: The MAX5945EV kit software is provided with the MAX5945EVKIT. However, the MAXSMBUS interface board is required to interface the EV kit to the computer when using the software.
 
@@ -62,43 +62,43 @@ Maxim Integrated Products
 
 ## MAX5945EVSYS (MAX5945 EV System) Component List
 
-| PART         |   QTY | DESCRIPTION            |
-|--------------|-------|------------------------|
-| MAX5945EVKIT |     1 | MAX5945 evaluation kit |
-| MAXSMBus     |     1 | SMBus interface board  |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX5945EVKIT | 1 | MAX5945 evaluation kit |
+| MAXSMBus | 1 | SMBus interface board |
 
-| DESIGNATION                                   |   QTY | DESCRIPTION                                                                                                        |
-|-----------------------------------------------|-------|--------------------------------------------------------------------------------------------------------------------|
-| C1                                            |     1 | 220µF ± 20%, 100V electrolytic capacitor (18mm x 16.5mm) Panasonic EEVFK2A221M                                     |
-| C2, C3                                        |     2 | 1.0µF ± 10%, 6.3V X5R ceramic capacitors (0603) Taiyo Yuden JMK107BJ105KA                                          |
-| C4                                            |     1 | 10µF ± 20%, 6.3V X5R ceramic capacitor (1206) Taiyo Yuden JMK316BJ106ML                                            |
-| C5, C8, C13, C15                              |     4 | 0.47µF ± 10%, 100V X7R ceramic capacitors (1210) Vishay VJ1210Y474KXBAB                                            |
-| C6                                            |     1 | 1.0µF ± 20%, 100V X7R ceramic capacitor (1210) TDK C3225X7R2A105M                                                  |
-| C7, C9, C16, C23, C30, C31, C33-C36, C38, C39 |    12 | 0.1µF ± 10%, 16V X5R ceramic capacitors (0603) Taiyo Yuden EMK107BJ104KA                                           |
-| C10, C11, C12, C17                            |     0 | Not installed ceramic capacitors (0805) 3300pF ± 10%, 50V X7R ceramic capacitors Murata GRM219R71H333K recommended |
-| C14                                           |     1 | 4.7µF ± 10%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ475KG                                           |
-| C18, C26-C29, C47-C52, C54-C63                |    21 | 0.1µF ± 10%, 100V X7R ceramic capacitors (0805) TDK C2012X7R2A104K                                                 |
-| C19, C20, C21, C22, C24, C25                  |     6 | 1000pF ± 10%, 250VAC X7R UL ceramic capacitors (2010) Murata GA352QR7GF102K                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 220µF ± 20%, 100V electrolytic capacitor (18mm x 16.5mm) Panasonic EEVFK2A221M |
+| C2, C3 | 2 | 1.0µF ± 10%, 6.3V X5R ceramic capacitors (0603) Taiyo Yuden JMK107BJ105KA |
+| C4 | 1 | 10µF ± 20%, 6.3V X5R ceramic capacitor (1206) Taiyo Yuden JMK316BJ106ML |
+| C5, C8, C13, C15 | 4 | 0.47µF ± 10%, 100V X7R ceramic capacitors (1210) Vishay VJ1210Y474KXBAB |
+| C6 | 1 | 1.0µF ± 20%, 100V X7R ceramic capacitor (1210) TDK C3225X7R2A105M |
+| C7, C9, C16, C23, C30, C31, C33-C36, C38, C39 | 12 | 0.1µF ± 10%, 16V X5R ceramic capacitors (0603) Taiyo Yuden EMK107BJ104KA |
+| C10, C11, C12, C17 | 0 | Not installed ceramic capacitors (0805) 3300pF ± 10%, 50V X7R ceramic capacitors Murata GRM219R71H333K recommended |
+| C14 | 1 | 4.7µF ± 10%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ475KG |
+| C18, C26-C29, C47-C52, C54-C63 | 21 | 0.1µF ± 10%, 100V X7R ceramic capacitors (0805) TDK C2012X7R2A104K |
+| C19, C20, C21, C22, C24, C25 | 6 | 1000pF ± 10%, 250VAC X7R UL ceramic capacitors (2010) Murata GA352QR7GF102K |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------|
-| C32           |     1 | 3.3µF ± 10%, 10V X5R ceramic capacitor (0805) Taiyo Yuden LMK212BJ335KG                   |
-| D1-D4         |     4 | 1A, 200V rectifier diodes (SMA) Central Semiconductor CMR1-02M or Diodes Incorporated S1B |
-| D5-D8         |     4 | 250mA, 75V high-speed switching diodes (SOT23) Central Semiconductor CMPMD4448            |
-| D9-D12        |     4 | 56.7V, 600W transient voltage suppressors (SMB) Diodes Incorporated SMBJ51A               |
-| D13-D16       |     4 | Green-leaded LEDs (T 1-3/4) Panasonic LN31GPHL                                            |
-| D17-D20       |     4 | 5.6V, 500mW ± 5% low-noise zener diodes (SOD-123) Central Semiconductor CMHZ4626          |
-| J1            |     1 | 2 x 10 right-angle female receptacle                                                      |
-| J2            |     1 | 6-pin header                                                                              |
-| J3-J10        |     8 | RJ-45 black through-hole connectors, 8P-8C                                                |
-| JU1-JU8       |     8 | 3-pin headers                                                                             |
-| JU9           |     1 | 2 x 5-pin header                                                                          |
-| JU11-JU14     |     4 | 2 x 3-pin headers                                                                         |
-| JU15-JU30     |    16 | 2-pin headers                                                                             |
-| N1-N4         |     4 | 100V, 3.7A n-channel MOSFETs (SOT-223) Fairchild FDT3612                                  |
-| N5-N8         |     4 | 100V, 0.17A n-channel MOSFETs (SOT23) Fairchild BSS123                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C32 | 1 | 3.3µF ± 10%, 10V X5R ceramic capacitor (0805) Taiyo Yuden LMK212BJ335KG |
+| D1-D4 | 4 | 1A, 200V rectifier diodes (SMA) Central Semiconductor CMR1-02M or Diodes Incorporated S1B |
+| D5-D8 | 4 | 250mA, 75V high-speed switching diodes (SOT23) Central Semiconductor CMPMD4448 |
+| D9-D12 | 4 | 56.7V, 600W transient voltage suppressors (SMB) Diodes Incorporated SMBJ51A |
+| D13-D16 | 4 | Green-leaded LEDs (T 1-3/4) Panasonic LN31GPHL |
+| D17-D20 | 4 | 5.6V, 500mW ± 5% low-noise zener diodes (SOD-123) Central Semiconductor CMHZ4626 |
+| J1 | 1 | 2 x 10 right-angle female receptacle |
+| J2 | 1 | 6-pin header |
+| J3-J10 | 8 | RJ-45 black through-hole connectors, 8P-8C |
+| JU1-JU8 | 8 | 3-pin headers |
+| JU9 | 1 | 2 x 5-pin header |
+| JU11-JU14 | 4 | 2 x 3-pin headers |
+| JU15-JU30 | 16 | 2-pin headers |
+| N1-N4 | 4 | 100V, 3.7A n-channel MOSFETs (SOT-223) Fairchild FDT3612 |
+| N5-N8 | 4 | 100V, 0.17A n-channel MOSFETs (SOT23) Fairchild BSS123 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -108,52 +108,52 @@ Maxim Integrated Products
 
 ## Component List (continued)
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                                                                     |
-|----------------------|-------|-----------------------------------------------------------------------------------------------------------------|
-| U1-Socket            |     1 | 36-pin IC socket                                                                                                |
-| U1                   |     1 | MAX5945EAX (36-pin SSOP)                                                                                        |
-| U2                   |     1 | SPDT analog switch (6-pin SC70) Maxim MAX4599EXT-T                                                              |
-| U3                   |     1 | Dual-output op amp (8-pin SOT23) Maxim LMX358AKA                                                                |
-| U4                   |     1 | Dual universal switched-capacitor filter (16-pin QSOP) Maxim MAX7491EEE                                         |
-| U5                   |     1 | 3V EconOscillator ™ /divider (8-pin µSOP) Dallas Semiconductor/Maxim DS1077LU-40                                |
-| U6                   |     1 | 2.048V voltage reference (3-pin SOT23) MAX6106EUR                                                               |
-| U7, U8               |     2 | High-speed, 10Mbps logic gate optocouplers (8-pin surface- mount lead bend) Fairchild Semiconductor HCPL- 2630S |
-| U9                   |     1 | TinyLogic UHS dual buffer with Schmitt trigger inputs (SC70-6) Fairchild NC7WZ17P6X                             |
-| OSC_INPUT            |     1 | BNC connector                                                                                                   |
-| TP3                  |     1 | PC test point red                                                                                               |
-| GND                  |     4 | PC test points black                                                                                            |
-| VDIG, DGND, VEE, GND |     4 | Uninsulated banana jacks                                                                                        |
-| -                    |    15 | Shunts (JU1-JU8, JU15-JU22)                                                                                     |
-| -                    |     5 | Rubber bumpers                                                                                                  |
-| -                    |     1 | MAX5945 PC board                                                                                                |
-| -                    |     1 | Software disk (CD-ROM) 'MAX5945 Evaluation Kit'                                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1-Socket | 1 | 36-pin IC socket |
+| U1 | 1 | MAX5945EAX (36-pin SSOP) |
+| U2 | 1 | SPDT analog switch (6-pin SC70) Maxim MAX4599EXT-T |
+| U3 | 1 | Dual-output op amp (8-pin SOT23) Maxim LMX358AKA |
+| U4 | 1 | Dual universal switched-capacitor filter (16-pin QSOP) Maxim MAX7491EEE |
+| U5 | 1 | 3V EconOscillator ™ /divider (8-pin µSOP) Dallas Semiconductor/Maxim DS1077LU-40 |
+| U6 | 1 | 2.048V voltage reference (3-pin SOT23) MAX6106EUR |
+| U7, U8 | 2 | High-speed, 10Mbps logic gate optocouplers (8-pin surface- mount lead bend) Fairchild Semiconductor HCPL- 2630S |
+| U9 | 1 | TinyLogic UHS dual buffer with Schmitt trigger inputs (SC70-6) Fairchild NC7WZ17P6X |
+| OSC_INPUT | 1 | BNC connector |
+| TP3 | 1 | PC test point red |
+| GND | 4 | PC test points black |
+| VDIG, DGND, VEE, GND | 4 | Uninsulated banana jacks |
+| - | 15 | Shunts (JU1-JU8, JU15-JU22) |
+| - | 5 | Rubber bumpers |
+| - | 1 | MAX5945 PC board |
+| - | 1 | Software disk (CD-ROM) 'MAX5945 Evaluation Kit' |
 
-| DESIGNATION                                               |   QTY | DESCRIPTION                                                           |
-|-----------------------------------------------------------|-------|-----------------------------------------------------------------------|
-| R1-R4                                                     |     4 | 0.500 Ω ± 1% resistors (1206) IRC LR1206-01-R500-F                    |
-| R5, R8, R56, R71                                          |     4 | 180 Ω ± 5% resistors (0603)                                           |
-| R6, R7, R9, R29, R30, R53, R54, R77                       |     8 | 3k Ω ± 5% resistors (0603)                                            |
-| R10-R22, R26, R28, R31, R34, R35, R62, R63, R65, R66, R67 |    23 | 1k Ω ± 5% resistors (0603)                                            |
-| R23                                                       |     1 | 51 Ω ± 5% resistor (0805)                                             |
-| R24, R27, R32, R64                                        |     4 | 10 Ω ± 5% resistors (0603)                                            |
-| R25, R33, R36, R57                                        |     0 | Not installed resistors (0603) 2k Ω ± 5% recommended                  |
-| R37-R52                                                   |    16 | 75 Ω ± 5% resistors (0805)                                            |
-| R55                                                       |     1 | 0.56 Ω ± 5% resistor (0603)                                           |
-| R58-R61                                                   |     4 | 5.1k Ω ± 5% resistors (0603)                                          |
-| R68                                                       |     1 | 0 Ω ± 5% resistor (0805)                                              |
-| R69, R70                                                  |     2 | 40.2k Ω ± 1% resistors (0603)                                         |
-| R72                                                       |     0 | Not installed resistor (1206) 0 Ω ± 5% resistor recommended           |
-| R73-R76                                                   |     4 | 301k Ω ± 1% resistors (0603)                                          |
-| R78, R80                                                  |     2 | 10k Ω ± 1% resistors (0603)                                           |
-| R79, R91                                                  |     2 | 100 Ω ± 1% resistors (0603)                                           |
-| R81                                                       |     1 | 32.4k Ω ± 1% resistor (0603)                                          |
-| R82, R86                                                  |     2 | 20k Ω ± 1% resistors (0603)                                           |
-| R83                                                       |     1 | 46.4k Ω ± 1% resistor (0603)                                          |
-| R84                                                       |     1 | 226k Ω ± 1% resistor (0603)                                           |
-| R85                                                       |     1 | 200k Ω ± 1% resistor (0603)                                           |
-| R87-R90                                                   |     4 | 2.2M Ω ±5% resistor (0805)                                            |
-| S1-S5                                                     |     5 | Micro miniature pushbutton switches                                   |
-| T1, T2                                                    |     2 | 10/100BASE-TX voice-over-IP magnetic modules Pulse Engineering H2005A |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1-R4 | 4 | 0.500 Ω ± 1% resistors (1206) IRC LR1206-01-R500-F |
+| R5, R8, R56, R71 | 4 | 180 Ω ± 5% resistors (0603) |
+| R6, R7, R9, R29, R30, R53, R54, R77 | 8 | 3k Ω ± 5% resistors (0603) |
+| R10-R22, R26, R28, R31, R34, R35, R62, R63, R65, R66, R67 | 23 | 1k Ω ± 5% resistors (0603) |
+| R23 | 1 | 51 Ω ± 5% resistor (0805) |
+| R24, R27, R32, R64 | 4 | 10 Ω ± 5% resistors (0603) |
+| R25, R33, R36, R57 | 0 | Not installed resistors (0603) 2k Ω ± 5% recommended |
+| R37-R52 | 16 | 75 Ω ± 5% resistors (0805) |
+| R55 | 1 | 0.56 Ω ± 5% resistor (0603) |
+| R58-R61 | 4 | 5.1k Ω ± 5% resistors (0603) |
+| R68 | 1 | 0 Ω ± 5% resistor (0805) |
+| R69, R70 | 2 | 40.2k Ω ± 1% resistors (0603) |
+| R72 | 0 | Not installed resistor (1206) 0 Ω ± 5% resistor recommended |
+| R73-R76 | 4 | 301k Ω ± 1% resistors (0603) |
+| R78, R80 | 2 | 10k Ω ± 1% resistors (0603) |
+| R79, R91 | 2 | 100 Ω ± 1% resistors (0603) |
+| R81 | 1 | 32.4k Ω ± 1% resistor (0603) |
+| R82, R86 | 2 | 20k Ω ± 1% resistors (0603) |
+| R83 | 1 | 46.4k Ω ± 1% resistor (0603) |
+| R84 | 1 | 226k Ω ± 1% resistor (0603) |
+| R85 | 1 | 200k Ω ± 1% resistor (0603) |
+| R87-R90 | 4 | 2.2M Ω ±5% resistor (0805) |
+| S1-S5 | 5 | Micro miniature pushbutton switches |
+| T1, T2 | 2 | 10/100BASE-TX voice-over-IP magnetic modules Pulse Engineering H2005A |
 
 EconOscillator is a trademark of Dallas Semiconductor.
 
@@ -165,18 +165,18 @@ EconOscillator is a trademark of Dallas Semiconductor.
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE               |
-|-----------------------|--------------|--------------|-----------------------|
-| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Diodes Incorperated   | 805-446-4800 | 805-446-4850 | www.diodes.com        |
-| Fairchild             | 888-522-5372 | -            | www.fairchildsemi.com |
-| IRC                   | 361-992-7900 | 361-992-3377 | www.irctt.com         |
-| Murata                | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Panasonic             | 714-373-7366 | 714-737-7323 | www.panasonic.com     |
-| Pulse Engineering     | 858-674-8100 | 858-674-8262 | www.pulseeng.com      |
-| Taiyo Yuden           | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK                   | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Vishay                | -            | -            | www.vishay.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Diodes Incorperated | 805-446-4800 | 805-446-4850 | www.diodes.com |
+| Fairchild | 888-522-5372 | - | www.fairchildsemi.com |
+| IRC | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Panasonic | 714-373-7366 | 714-737-7323 | www.panasonic.com |
+| Pulse Engineering | 858-674-8100 | 858-674-8262 | www.pulseeng.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Vishay | - | - | www.vishay.com |
 
 Note: Indicate that you are using the MAX5945 when contacting these component suppliers.
 
@@ -293,26 +293,26 @@ The MAX5945 slave address is configured by four jumpers (JU1-JU4) and can be con
 
 Table 1. MAX5945 Slave Address Selection
 
-| JU4 (BIT A3) SHUNT   | JU3 (BIT A2) SHUNT   | JU2 (BIT A1) SHUNT   | JU1 (BIT A0) SHUNT   | MAX5945 SLAVE ADDRESS   | READ/WRITE      |
-|----------------------|----------------------|----------------------|----------------------|-------------------------|-----------------|
-| 2-3                  | 2-3                  | 2-3                  | 2-3                  | 0x40 0x41               | Read Write      |
-| 2-3                  | 2-3                  | 2-3                  | 1-2                  | 0x42 0x43               | Read Write      |
-| 2-3                  | 2-3                  | 1-2                  | 2-3                  | 0x44 0x45               | Read Write      |
-| 2-3                  | 2-3                  | 1-2                  | 1-2                  | 0x46 0x47               | Read Write      |
-| 2-3                  | 1-2                  | 2-3                  | 2-3                  | 0x48 0x49               | Read Write      |
-| 2-3                  | 1-2                  | 2-3                  | 1-2                  | 0x4A 0x4B 0x4C          | Read Write Read |
-| 2-3                  | 1-2                  | 1-2                  | 2-3                  | 0x4D                    | Write           |
-| 2-3                  | 1-2                  | 1-2                  | 1-2                  | 0X4E 0x4F               | Read Write      |
-| 1-2                  | 2-3                  | 2-3                  | 2-3                  | 0x50 0x51               | Read Write      |
-| 1-2                  | 2-3                  | 2-3                  | 1-2                  | 0x52 0x53               | Read Write      |
-| 1-2                  | 2-3                  | 1-2                  | 2-3                  | 0x54 0x55               | Read Write      |
-| 1-2                  | 2-3                  | 1-2                  | 1-2                  | 0x56 0x57               | Read Write      |
-| 1-2                  | 1-2                  | 2-3                  | 2-3                  | 0x58 0x59               | Read Write      |
-| 1-2                  | 1-2                  | 2-3                  | 1-2                  | 0x5A 0x5B               | Read Write      |
-| 1-2                  | 1-2                  | 1-2                  | 2-3                  | 0x5C 0x5D               | Read Write      |
-| 1-2                  | 1-2                  | 1-2                  | 1-2                  | 0X5E                    | Read Write      |
-| X                    | X                    | X                    | X                    | 0x5F                    | Read            |
-|                      |                      |                      |                      | 0x60* 0x61*             | Write           |
+| JU4 (BIT A3) SHUNT | JU3 (BIT A2) SHUNT | JU2 (BIT A1) SHUNT | JU1 (BIT A0) SHUNT | MAX5945 SLAVE ADDRESS | READ/WRITE |
+| - | - | - | - | - | - |
+| 2-3 | 2-3 | 2-3 | 2-3 | 0x40 0x41 | Read Write |
+| 2-3 | 2-3 | 2-3 | 1-2 | 0x42 0x43 | Read Write |
+| 2-3 | 2-3 | 1-2 | 2-3 | 0x44 0x45 | Read Write |
+| 2-3 | 2-3 | 1-2 | 1-2 | 0x46 0x47 | Read Write |
+| 2-3 | 1-2 | 2-3 | 2-3 | 0x48 0x49 | Read Write |
+| 2-3 | 1-2 | 2-3 | 1-2 | 0x4A 0x4B 0x4C | Read Write Read |
+| 2-3 | 1-2 | 1-2 | 2-3 | 0x4D | Write |
+| 2-3 | 1-2 | 1-2 | 1-2 | 0X4E 0x4F | Read Write |
+| 1-2 | 2-3 | 2-3 | 2-3 | 0x50 0x51 | Read Write |
+| 1-2 | 2-3 | 2-3 | 1-2 | 0x52 0x53 | Read Write |
+| 1-2 | 2-3 | 1-2 | 2-3 | 0x54 0x55 | Read Write |
+| 1-2 | 2-3 | 1-2 | 1-2 | 0x56 0x57 | Read Write |
+| 1-2 | 1-2 | 2-3 | 2-3 | 0x58 0x59 | Read Write |
+| 1-2 | 1-2 | 2-3 | 1-2 | 0x5A 0x5B | Read Write |
+| 1-2 | 1-2 | 1-2 | 2-3 | 0x5C 0x5D | Read Write |
+| 1-2 | 1-2 | 1-2 | 1-2 | 0X5E | Read Write |
+| X | X | X | X | 0x5F | Read |
+|  |  |  |  | 0x60* 0x61* | Write |
 
 X = Don't care.
 
@@ -336,10 +336,10 @@ The MAX5945 EV kit features a 3-pin jumper (JU5) to set  the  MAX5945 in midspan
 
 ## Table 2. Jumper JU5 Functions
 
-| SHUNT LOCATION   | MIDSPAN PIN                            | MAX5945 MODE   |
-|------------------|----------------------------------------|----------------|
-| 1 and 2          | Connected to VDIG through resistor R14 | Midspan mode   |
-| 2 and 3          | Connected to DGND through resistor R14 | Signal mode    |
+| SHUNT LOCATION | MIDSPAN PIN | MAX5945 MODE |
+| - | - | - |
+| 1 and 2 | Connected to VDIG through resistor R14 | Midspan mode |
+| 2 and 3 | Connected to DGND through resistor R14 | Signal mode |
 
 ## Operational Modes (Automatic, Shutdown)
 
@@ -347,10 +347,10 @@ The MAX5945 EV kit features a 3-pin jumper JU6 to set the MAX5945's initial star
 
 ## Table 3. Initial Startup Operational Mode
 
-| JU6 SHUNT LOCATION   | AUTO PIN                               | MODE REGISTER (0x12) STATUS BITS   | OPERATION MODE   |
-|----------------------|----------------------------------------|------------------------------------|------------------|
-| 1 and 2              | Connected to VDIG through resistor R15 | 10xff                              | Automatic        |
-| 2 and 3              | Connected to DGND through resistor R14 | 0x00                               | Shutdown         |
+| JU6 SHUNT LOCATION | AUTO PIN | MODE REGISTER (0x12) STATUS BITS | OPERATION MODE |
+| - | - | - | - |
+| 1 and 2 | Connected to VDIG through resistor R15 | 10xff | Automatic |
+| 2 and 3 | Connected to DGND through resistor R14 | 0x00 | Shutdown |
 
 ## AC Disconnect Monitoring Oscillator Input
 
@@ -358,10 +358,10 @@ The MAX5945 EV kit features a 3-pin jumper (JU7) to configure the MAX5945's osci
 
 ## Table 4. Jumper JU7 Functions
 
-| SHUNT LOCATION   | MAX5945 OSC_IN PIN                              | EV KIT MODE                                                    |
-|------------------|-------------------------------------------------|----------------------------------------------------------------|
-| 1 and 2          | Connected to the OSC_INPUT BNC connector        | AC disconnect detection using external 100Hz oscillator        |
-| 2 and 3          | Connected to EV kit's on-board 100Hz oscillator | AC disconnect detection using EV kit on-board 100Hz oscillator |
+| SHUNT LOCATION | MAX5945 OSC_IN PIN | EV KIT MODE |
+| - | - | - |
+| 1 and 2 | Connected to the OSC_INPUT BNC connector | AC disconnect detection using external 100Hz oscillator |
+| 2 and 3 | Connected to EV kit's on-board 100Hz oscillator | AC disconnect detection using EV kit on-board 100Hz oscillator |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -375,10 +375,10 @@ The MAX5945 EV kit features a jumper to set the EV kit's  on-board 100Hz oscilla
 
 Table 5. Jumper JU8 Functions
 
-| SHUNT LOCATION   | U4, SHDN PIN        | 100Hz OSCILLATOR MODE   |
-|------------------|---------------------|-------------------------|
-| 1 and 2          | Connected to VDIG_F | Running                 |
-| 2 and 3*         | Connected to GND    | Shutdown                |
+| SHUNT LOCATION | U4, SHDN PIN | 100Hz OSCILLATOR MODE |
+| - | - | - |
+| 1 and 2 | Connected to VDIG_F | Running |
+| 2 and 3* | Connected to GND | Shutdown |
 
 ## Stand-Alone Microcontroller Interface (Isolated/Nonisolated)
 
@@ -394,20 +394,20 @@ The MAX5945 EV kit features jumpers JU15-JU18 to bypass each port's respective A
 
 Table 6. Jumper JU9 and Microcontroller PC Board Pads Function
 
-| JU9 PIN NUMBER SHORT LOCATION   | ISOLATION MODE   | MAX5945 EV KIT PC PAD TO MICROCONTROLLER CONNECTION                       |
-|---------------------------------|------------------|---------------------------------------------------------------------------|
-| 1 and 2 Shorted*                | Isolated         | VCC PC pad connects to microcontroller +3.3V power supply.                |
-| 3 and 4 Shorted*                | Isolated         | SCL_IN PC pad connects to microcontroller serial clock line.              |
-| 5 and 6 Shorted*                | Isolated         | SDA PC pad connects to microcontroller bidirectional serial data line.    |
-| 7 and 8 Shorted*                | Isolated         | SDA PC pad connects to microcontroller bidirectional serial data line.    |
-| 9 and 10 Shorted*               | Isolated         | INT_OUT PC pad connects to microcontroller interrupt pin.                 |
-| -                               | Isolated         | OPTO_GND PC pad connects to microcontroller power-supply ground.          |
-| 1 and 2 Cut Open                | Nonisolated      | VDIG PC pad supplies power to the microcontroller from VDIG voltage.      |
-| 3 and 4 Cut Open                | Nonisolated      | SCL PC pad connects to microcontroller serial clock line.                 |
-| 5 and 6 Cut Open                | Nonisolated      | SDAIN PC pad connects to microcontroller bidirectional serial data line.  |
-| 7 and 8 Cut Open                | Nonisolated      | SDAOUT PC pad connects to microcontroller bidirectional serial data line. |
-| 9 and 10 Cut Open               | Nonisolated      | INT PC pad connects to microcontroller interrupt pin.                     |
-| -                               | Nonisolated      | DGND PC pad connects to microcontroller power-supply ground.              |
+| JU9 PIN NUMBER SHORT LOCATION | ISOLATION MODE | MAX5945 EV KIT PC PAD TO MICROCONTROLLER CONNECTION |
+| - | - | - |
+| 1 and 2 Shorted* | Isolated | VCC PC pad connects to microcontroller +3.3V power supply. |
+| 3 and 4 Shorted* | Isolated | SCL_IN PC pad connects to microcontroller serial clock line. |
+| 5 and 6 Shorted* | Isolated | SDA PC pad connects to microcontroller bidirectional serial data line. |
+| 7 and 8 Shorted* | Isolated | SDA PC pad connects to microcontroller bidirectional serial data line. |
+| 9 and 10 Shorted* | Isolated | INT_OUT PC pad connects to microcontroller interrupt pin. |
+| - | Isolated | OPTO_GND PC pad connects to microcontroller power-supply ground. |
+| 1 and 2 Cut Open | Nonisolated | VDIG PC pad supplies power to the microcontroller from VDIG voltage. |
+| 3 and 4 Cut Open | Nonisolated | SCL PC pad connects to microcontroller serial clock line. |
+| 5 and 6 Cut Open | Nonisolated | SDAIN PC pad connects to microcontroller bidirectional serial data line. |
+| 7 and 8 Cut Open | Nonisolated | SDAOUT PC pad connects to microcontroller bidirectional serial data line. |
+| 9 and 10 Cut Open | Nonisolated | INT PC pad connects to microcontroller interrupt pin. |
+| - | Nonisolated | DGND PC pad connects to microcontroller power-supply ground. |
 
 <!-- image -->
 
@@ -417,42 +417,42 @@ Table 6. Jumper JU9 and Microcontroller PC Board Pads Function
 
 ## Table 7. AC Disconnect Jumper Functions
 
-| PORT   | JUMPER   | SHUNT POSITION   | AC DISCONNECT RECTIFIER DIODE                                      |
-|--------|----------|------------------|--------------------------------------------------------------------|
-| Port 1 | JU15     | Open             | AC disconnect diode D1 active, AC disconnect function can be used. |
-| Port 1 | JU15     | Installed*       | AC disconnect diode D1 bypassed, no AC disconnect function.        |
-| Port 2 | JU16     | Open             | AC disconnect diode D2 active, AC disconnect function can be used. |
-| Port 2 | JU16     | Installed*       | AC disconnect diode D2 bypassed, no AC disconnect function.        |
-| Port 3 | JU17     | Open             | AC disconnect diode D3 active, AC disconnect function can be used. |
-| Port 3 | JU17     | Installed*       | AC disconnect diode D3 bypassed, no AC disconnect function.        |
-| Port 4 | JU18     | Open             | AC disconnect diode D4 active, AC disconnect function can be used. |
-| Port 4 | JU18     | Installed*       | AC disconnect diode D4 bypassed, no AC disconnect function.        |
+| PORT | JUMPER | SHUNT POSITION | AC DISCONNECT RECTIFIER DIODE |
+| - | - | - | - |
+| Port 1 | JU15 | Open | AC disconnect diode D1 active, AC disconnect function can be used. |
+| Port 1 | JU15 | Installed* | AC disconnect diode D1 bypassed, no AC disconnect function. |
+| Port 2 | JU16 | Open | AC disconnect diode D2 active, AC disconnect function can be used. |
+| Port 2 | JU16 | Installed* | AC disconnect diode D2 bypassed, no AC disconnect function. |
+| Port 3 | JU17 | Open | AC disconnect diode D3 active, AC disconnect function can be used. |
+| Port 3 | JU17 | Installed* | AC disconnect diode D3 bypassed, no AC disconnect function. |
+| Port 4 | JU18 | Open | AC disconnect diode D4 active, AC disconnect function can be used. |
+| Port 4 | JU18 | Installed* | AC disconnect diode D4 bypassed, no AC disconnect function. |
 
 ## Table 8. AC Detection RC Jumper Functions
 
-| PORT   | JUMPER   | SHUNT POSITION   | AC DETECTION RC NETWORK                                        |
-|--------|----------|------------------|----------------------------------------------------------------|
-| Port 1 | JU19     | Open*            | RC network R22/C5 bypassed.                                    |
-| Port 1 | JU19     | Installed        | RC network R22/C5 active, AC disconnect function can be used.  |
-| Port 2 | JU20     | Open*            | RC network R26/C8 bypassed.                                    |
-| Port 2 | JU20     | Installed        | RC network R26/C8 active, AC disconnect function can be used.  |
-| Port 3 | JU21     | Open*            | RC network R34/C13 bypassed.                                   |
-| Port 3 | JU21     | Installed        | RC network R34/C13 active, AC disconnect function can be used. |
-| Port 4 | JU22     | Open*            | RC network R35/C15 bypassed.                                   |
-| Port 4 | JU22     | Installed        | RC network R35/C15 active, AC disconnect function can be used. |
+| PORT | JUMPER | SHUNT POSITION | AC DETECTION RC NETWORK |
+| - | - | - | - |
+| Port 1 | JU19 | Open* | RC network R22/C5 bypassed. |
+| Port 1 | JU19 | Installed | RC network R22/C5 active, AC disconnect function can be used. |
+| Port 2 | JU20 | Open* | RC network R26/C8 bypassed. |
+| Port 2 | JU20 | Installed | RC network R26/C8 active, AC disconnect function can be used. |
+| Port 3 | JU21 | Open* | RC network R34/C13 bypassed. |
+| Port 3 | JU21 | Installed | RC network R34/C13 active, AC disconnect function can be used. |
+| Port 4 | JU22 | Open* | RC network R35/C15 bypassed. |
+| Port 4 | JU22 | Installed | RC network R35/C15 active, AC disconnect function can be used. |
 
 ## Table 9. -48V Port Power Interface Jumper Functions
 
-| PORT   | JUMPER   | PC BOARD TRACE SHORT   | EV KIT OPERATION                       |
-|--------|----------|------------------------|----------------------------------------|
-| Port 1 | JU27     | Shorting trace intact  | Normal operation.                      |
-| Port 1 | JU27     | Cut open               | -48V_1 power available at pin 1* only. |
-| Port 2 | JU28     | Shorting trace intact  | Normal operation.                      |
-| Port 2 | JU28     | Cut open               | -48V_2 power available at pin 1* only. |
-| Port 3 | JU29     | Shorting trace intact  | Normal operation.                      |
-| Port 3 | JU29     | Cut open               | -48V_3 power available at pin 1* only. |
-| Port 4 | JU30     | Shorting trace intact  | Normal operation.                      |
-| Port 4 | JU30     | Cut open               | -48V_4 power available at pin 1* only. |
+| PORT | JUMPER | PC BOARD TRACE SHORT | EV KIT OPERATION |
+| - | - | - | - |
+| Port 1 | JU27 | Shorting trace intact | Normal operation. |
+| Port 1 | JU27 | Cut open | -48V_1 power available at pin 1* only. |
+| Port 2 | JU28 | Shorting trace intact | Normal operation. |
+| Port 2 | JU28 | Cut open | -48V_2 power available at pin 1* only. |
+| Port 3 | JU29 | Shorting trace intact | Normal operation. |
+| Port 3 | JU29 | Cut open | -48V_3 power available at pin 1* only. |
+| Port 4 | JU30 | Shorting trace intact | Normal operation. |
+| Port 4 | JU30 | Cut open | -48V_4 power available at pin 1* only. |
 
 ## AC Detection RC Network
 
@@ -468,14 +468,14 @@ The MAX5945 EV kit features jumpers JU19-JU22 to bypass the AC detection RC netw
 
 ## Table 10. Switch and Header J2 pin signals
 
-| SWITCH   | SIGNAL   |   HEADER J2 PIN |
-|----------|----------|-----------------|
-| S1       | SHDN1    |               1 |
-| S2       | SHDN2    |               2 |
-| S3       | SHDN3    |               3 |
-| S4       | SHDN4    |               4 |
-| S5       | RESET    |               5 |
-| None     | DGND     |               6 |
+| SWITCH | SIGNAL | HEADER J2 PIN |
+| - | - | - |
+| S1 | SHDN1 | 1 |
+| S2 | SHDN2 | 2 |
+| S3 | SHDN3 | 3 |
+| S4 | SHDN4 | 4 |
+| S5 | RESET | 5 |
+| None | DGND | 6 |
 
 ## SHDN and RESET Signals
 

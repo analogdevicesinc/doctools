@@ -5,19 +5,19 @@ The MAX4029 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Component List
 
-| DESIGNATION                                                                             |   QTY | DESCRIPTION                                                         |
-|-----------------------------------------------------------------------------------------|-------|---------------------------------------------------------------------|
-| C1                                                                                      |     1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H103K    |
-| C2, C4-C11*                                                                             |     9 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K    |
-| C3                                                                                      |     1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
-| R1-R12                                                                                  |    12 | 75.0 Ω ±1% resistors (1206) Panasonic ERJ-8ENF75R0V                 |
-| R13                                                                                     |     1 | 2.2k Ω ±5% resistor (0603)                                          |
-| R14                                                                                     |     1 | 10k Ω potentiometer 19 turn, 3/8in                                  |
-| INPUT1A, INPUT1B, INPUT2A, INPUT2B, INPUT3A, INPUT3B, INPUT4A, INPUT4B, OUTPUT1-OUTPUT4 |    12 | 75 Ω BNC PC board-mount jack connectors                             |
-| JU1-JU5                                                                                 |     5 | 3-pin headers                                                       |
-| None                                                                                    |     5 | Shunts                                                              |
-| None                                                                                    |     1 | MAX4029 PC board                                                    |
-| U1                                                                                      |     1 | MAX4029EUP (20-pin TSSOP)                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H103K |
+| C2, C4-C11* | 9 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K |
+| C3 | 1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
+| R1-R12 | 12 | 75.0 Ω ±1% resistors (1206) Panasonic ERJ-8ENF75R0V |
+| R13 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R14 | 1 | 10k Ω potentiometer 19 turn, 3/8in |
+| INPUT1A, INPUT1B, INPUT2A, INPUT2B, INPUT3A, INPUT3B, INPUT4A, INPUT4B, OUTPUT1-OUTPUT4 | 12 | 75 Ω BNC PC board-mount jack connectors |
+| JU1-JU5 | 5 | 3-pin headers |
+| None | 5 | Shunts |
+| None | 1 | MAX4029 PC board |
+| U1 | 1 | MAX4029EUP (20-pin TSSOP) |
 
 <!-- image -->
 
@@ -33,9 +33,9 @@ The MAX4029 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX4029EVKIT | 0 ° C to +70 ° C | 20 TSSOP     |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX4029EVKIT | 0 ° C to +70 ° C | 20 TSSOP |
 
 ## Quick Start
 
@@ -65,11 +65,11 @@ Maxim Integrated Products 1
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| Murata     | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Panasonic  | 714-373-7366 | 714-737-7323 | www.panasonic.com     |
-| TDK        | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Panasonic | 714-373-7366 | 714-737-7323 | www.panasonic.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX4029 when contacting these component suppliers.
 
@@ -116,55 +116,55 @@ Figure 1. Key-Clamp Voltage vs. RKEYREF
 
 ## Table 1. MAX4029 Clamp Settings for Video Formats
 
-|   INPUT | FORMAT   | CLAMP/KEY   |
-|---------|----------|-------------|
-|       1 | Cvbs1    | Clamp       |
-|       2 | Cvbs2    | Clamp       |
-|       3 | Cvbs3    | Clamp       |
-|       4 | Cvbs4    | Clamp       |
+| INPUT | FORMAT | CLAMP/KEY |
+| - | - | - |
+| 1 | Cvbs1 | Clamp |
+| 2 | Cvbs2 | Clamp |
+| 3 | Cvbs3 | Clamp |
+| 4 | Cvbs4 | Clamp |
 
-|   INPUT | FORMAT   | CLAMP/KEY   |
-|---------|----------|-------------|
-|       1 | Gs       | Clamp       |
-|       2 | R        | Key         |
-|       3 | B        | Key         |
-|       4 | Cvbs     | Clamp       |
+| INPUT | FORMAT | CLAMP/KEY |
+| - | - | - |
+| 1 | Gs | Clamp |
+| 2 | R | Key |
+| 3 | B | Key |
+| 4 | Cvbs | Clamp |
 
 Gs, B, R has sync only on green.
 
-|   INPUT | FORMAT   | CLAMP/KEY   |
-|---------|----------|-------------|
-|       1 | Y        | Clamp       |
-|       2 | Pr       | Key         |
-|       3 | Pb       | Key         |
-|       4 | Cvbs     | Clamp       |
+| INPUT | FORMAT | CLAMP/KEY |
+| - | - | - |
+| 1 | Y | Clamp |
+| 2 | Pr | Key |
+| 3 | Pb | Key |
+| 4 | Cvbs | Clamp |
 
-|   INPUT | FORMAT   | CLAMP/KEY   |
-|---------|----------|-------------|
-|       1 | Cvbs     | Clamp       |
-|       2 | G'       | Clamp       |
-|       3 | B'       | Clamp       |
-|       4 | R'       | Clamp       |
+| INPUT | FORMAT | CLAMP/KEY |
+| - | - | - |
+| 1 | Cvbs | Clamp |
+| 2 | G' | Clamp |
+| 3 | B' | Clamp |
+| 4 | R' | Clamp |
 
 R', G', B' has sync on all.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-|   INPUT | FORMAT   | CLAMP/KEY   |
-|---------|----------|-------------|
-|       1 | H-Sync   | Clamp       |
-|       2 | G        | Key         |
-|       3 | B        | Key         |
-|       4 | R        | Key         |
+| INPUT | FORMAT | CLAMP/KEY |
+| - | - | - |
+| 1 | H-Sync | Clamp |
+| 2 | G | Key |
+| 3 | B | Key |
+| 4 | R | Key |
 
 R, G, B has sync on none.
 
-|   INPUT | FORMAT   | CLAMP/KEY   |
-|---------|----------|-------------|
-|       1 | Y        | Clamp       |
-|       2 | C        | Key         |
-|       3 | Cvbs     | Clamp       |
-|       4 | Cvbs     | Clamp       |
+| INPUT | FORMAT | CLAMP/KEY |
+| - | - | - |
+| 1 | Y | Clamp |
+| 2 | C | Key |
+| 3 | Cvbs | Clamp |
+| 4 | Cvbs | Clamp |
 
 <!-- image -->
 
@@ -178,11 +178,11 @@ The MAX4029 EV kit features an option to disable all the video outputs on the EV
 
 ## Table 2. JU1 Jumper Selection
 
-| SHUNT POSITION   | DISABLE PIN                 | EV KIT FUNCTION                                         |
-|------------------|-----------------------------|---------------------------------------------------------|
-| 1-2              | High                        | Enabled                                                 |
-| 2-3              | Low                         | Disabled                                                |
-| None             | Connected to external logic | DISABLE driven by external logic; disable is active low |
+| SHUNT POSITION | DISABLE PIN | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | High | Enabled |
+| 2-3 | Low | Disabled |
+| None | Connected to external logic | DISABLE driven by external logic; disable is active low |
 
 ## Channel Select Input (A/ B )
 
@@ -190,11 +190,11 @@ The MAX4029 EV kit features an option to select between channels A or B inputs. 
 
 ## Table 3. JU2 Jumper Selection
 
-| SHUNT POSITION   | A/ B PIN                    | CHANNEL SELECTED              |
-|------------------|-----------------------------|-------------------------------|
-| 1-2              | High                        | A                             |
-| 2-3              | Low                         | B                             |
-| None             | Connected to external logic | A/ B driven by external logic |
+| SHUNT POSITION | A/ B PIN | CHANNEL SELECTED |
+| - | - | - |
+| 1-2 | High | A |
+| 2-3 | Low | B |
+| None | Connected to external logic | A/ B driven by external logic |
 
 ## Clamp/Key-Clamp Selection for Channel 2 (CLAMP/ KEY \_2)
 
@@ -202,11 +202,11 @@ The MAX4029 EV kit features an option to select between clamp or key clamp for c
 
 Table 4. JU3 Jumper Selection
 
-| SHUNT POSITION   | CLAMP/ KEY _2               | CHANNEL 2 CLAMP FUNCTION               |
-|------------------|-----------------------------|----------------------------------------|
-| 1-2              | High                        | Clamp                                  |
-| 2-3              | Low                         | Key clamp                              |
-| None             | Connected to external logic | CLAMP/ KEY _2 driven by external logic |
+| SHUNT POSITION | CLAMP/ KEY _2 | CHANNEL 2 CLAMP FUNCTION |
+| - | - | - |
+| 1-2 | High | Clamp |
+| 2-3 | Low | Key clamp |
+| None | Connected to external logic | CLAMP/ KEY _2 driven by external logic |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -216,11 +216,11 @@ The MAX4029 EV kit features an option to select between clamp or key clamp for c
 
 ## Table 5. JU4 Jumper Selection
 
-| SHUNT POSITION   | CLAMP/ KEY _3               | CHANNEL 3 CLAMP FUNCTION               |
-|------------------|-----------------------------|----------------------------------------|
-| 1-2              | High                        | Clamp                                  |
-| 2-3              | Low                         | Key clamp                              |
-| None             | Connected to external logic | CLAMP/ KEY _3 driven by external logic |
+| SHUNT POSITION | CLAMP/ KEY _3 | CHANNEL 3 CLAMP FUNCTION |
+| - | - | - |
+| 1-2 | High | Clamp |
+| 2-3 | Low | Key clamp |
+| None | Connected to external logic | CLAMP/ KEY _3 driven by external logic |
 
 ## Clamp/Key-Clamp Selection for Channel 4 (CLAMP/ KEY \_4)
 
@@ -228,11 +228,11 @@ The MAX4029 EV kit features an option to select between clamp or key clamp for c
 
 ## Table 6. JU5 Jumper Selection
 
-| SHUNT POSITION   | CLAMP/ KEY _4               | CHANNEL 4 CLAMP FUNCTION               |
-|------------------|-----------------------------|----------------------------------------|
-| 1-2              | High                        | Clamp                                  |
-| 2-3              | Low                         | Key clamp                              |
-| None             | Connected to external logic | CLAMP/ KEY _4 driven by external logic |
+| SHUNT POSITION | CLAMP/ KEY _4 | CHANNEL 4 CLAMP FUNCTION |
+| - | - | - |
+| 1-2 | High | Clamp |
+| 2-3 | Low | Key clamp |
+| None | Connected to external logic | CLAMP/ KEY _4 driven by external logic |
 
 <!-- image -->
 

@@ -123,8 +123,8 @@ Figure 6. USB2GPIO# Orientation and Pinouts
 
 # Denotes RoHS compliant.
 
-| PART      | TYPE          |
-|-----------|---------------|
+| PART | TYPE |
+| - | - |
 | USB2GPIO# | Adapter Board |
 
 │
@@ -133,50 +133,50 @@ Figure 6. USB2GPIO# Orientation and Pinouts
 
 ## USB2GPIO# Adapter Board Bill of Materials
 
-|   ITEM | REF_DES                        | DNI/DNP   |   QTY | MFG PART #                                                       | MANUFACTURER                             | VALUE          | DESCRIPTION                                                                                                  | COMMENTS   |
-|--------|--------------------------------|-----------|-------|------------------------------------------------------------------|------------------------------------------|----------------|--------------------------------------------------------------------------------------------------------------|------------|
-|      1 | C1                             | -         |     1 | C0603C103K5RAC; GRM188R71H103K;C06 03X7R500-103KNE               | KEMET/MURATA/VENKEL LTD.                 | 0.01UF         | CAPACITOR; SMT; 0603; CERAMIC; 0.01uF; 50V; 10%; X7R; -55degC to + 125degC                                   |            |
-|      2 | C2, C12, C14                   | -         |     3 | GRM21BR71C475KA73                                                | MURATA                                   | 4.7UF          | CAPACITOR; SMT (0805); CERAMIC CHIP; 4.7UF; 16V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |            |
-|      3 | C3, C4, C8, C13, C15-C22, CX3B | -         |    13 | C0603C104K5RAC; C1608X7R1H104K                                   | KEMET; TDK                               | 0.1UF          | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;                  |            |
-|      4 | C5, C6                         | -         |     2 | C0603C330J5GAC; GRM1885C1H330JA01; ECU-V1H330JCV                 | KEMET/MURATA/PANASONIC                   | 33PF           | CAPACITOR; SMT; 0603; CERAMIC; 33pF; 50V; 5%; C0G; -55degC to + 125degC; 0 +/-30PPM/degC                     |            |
-|      5 | C7, CP1, CP5, CX3A             | -         |     4 | CL21A106KOQNNN; GRM21BR61C106KE15; EMK212ABJ106KD                | SAMSUNG ELECTRONICS; MURATA; TAIYO YUDEN | 10UF           | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 16V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R                     |            |
-|      6 | CP2, CP6                       | -         |     2 | C0805C226M9PAC; GRM21BR60J226ME39; JMK212BJ226MG; CL21A226MQCLQN | GENERIC PART                             | 22UF           | CAPACITOR; SMT (0805); CERAMIC CHIP; 22UF; 6.3V; TOL=20%; TG=-55 DEGC TO +125 DEGC; TC=X5R                   |            |
-|      7 | CP3, CP7                       | -         |     2 | C0603C102K5RAC; GRM188R71H102KA01; C0603X7R500-102KNE            | KEMET/MURATA/VENKEL                      | 1000PF         | CAPACITOR; SMT; 0603; CERAMIC; 1000pF; 50V; 10%; X7R; -55degC to + 125degC; +/-15% from - 55degC to +125degC |            |
-|      8 | CP4, CP8                       | -         |     2 | C0603C105K3PAC; GRM188R61E105KA12; 06033D105KAT2A                | KEMET; MURATA; AVX                       | 1UF            | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 25V; TOL=10%; TG=-55 DEGC TO +85 DEGC;                             |            |
-|      9 | FB1-FB3                        | -         |     3 | BLM21PG331SN1                                                    | MURATA                                   |                | 330 INDUCTOR; SMT (0805); FERRITE-BEAD; 330; TOL=+/- 25%; 1.5A                                               |            |
-|     10 | I2C, SPI                       | -         |     2 | 150060VS75000                                                    | WURTH ELECTRONICS INC                    | 150060VS75000  | DIODE; LED; WL-SMCW SMD CHIP LED TOP VIEW MONO-COLOR WATER CLEAR; GREEN; SMT (0603); VF=2V; IF=0.02A         |            |
-|     11 | L1, L2                         | -         |     2 | B82432T1332K                                                     | TDK                                      | 3.3UH          | INDUCTOR; SMT (1812); FERRITE CORE; 3.3UH; TOL=+/-10%; 0.9A                                                  |            |
-|     12 | M1, M3                         | -         |     2 | NTTFS5116PL                                                      | ON SEMICONDUCTOR                         | NTTFS5116PL    | TRAN; POWER MOSFET; PCH; WDFN8; PD-(40W); I-(- 20A); V-(-60V)                                                |            |
-|     13 | M2                             | -         |     1 | SI2319DS-T1-E3                                                   | VISHAY SILICONIX                         | SI2319DS-T1-E3 | TRAN; P-CHANNEL D-S MOSFET; PCH; SOT-23; PD-(0.75W); I-(-2.3A); V-(-40V)                                     |            |
-|     14 | M4, M5                         | -         |     2 | IRLML6346                                                        | INTERNATIONAL RECTIFIER                  | IRLML6346      | TRAN; HEXFET POWER MOSFET; NCH; SOT-23; PD- (1.3W); I-(0.00025A); V-(30V)                                    |            |
-|     15 | MT1-MT4                        | -         |     4 | P440.375                                                         | GENERIC PART                             | N/A            | MACHINE SCREW; SLOTTED; PAN; 4-40IN; 3/8IN; NYLON                                                            |            |
-|     16 | MT1-MT4                        | -         |     4 | 1902B                                                            | GENERIC PART                             | N/A            | STANDOFF; FEMALE- THREADED; HEX; 4-40IN; 3/8IN; NYLON                                                        |            |
-|     17 | Q1                             | -         |     1 | ECS-120-20-33                                                    | ECS INC                                  | 12MHZ          | CRYSTAL; SMT; 20PF; 12MHZ; +/-50PPM; +/-50PPM                                                                |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | C1 | - | 1 | C0603C103K5RAC; GRM188R71H103K;C06 03X7R500-103KNE | KEMET/MURATA/VENKEL LTD. | 0.01UF | CAPACITOR; SMT; 0603; CERAMIC; 0.01uF; 50V; 10%; X7R; -55degC to + 125degC |  |
+| 2 | C2, C12, C14 | - | 3 | GRM21BR71C475KA73 | MURATA | 4.7UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 4.7UF; 16V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 3 | C3, C4, C8, C13, C15-C22, CX3B | - | 13 | C0603C104K5RAC; C1608X7R1H104K | KEMET; TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; |  |
+| 4 | C5, C6 | - | 2 | C0603C330J5GAC; GRM1885C1H330JA01; ECU-V1H330JCV | KEMET/MURATA/PANASONIC | 33PF | CAPACITOR; SMT; 0603; CERAMIC; 33pF; 50V; 5%; C0G; -55degC to + 125degC; 0 +/-30PPM/degC |  |
+| 5 | C7, CP1, CP5, CX3A | - | 4 | CL21A106KOQNNN; GRM21BR61C106KE15; EMK212ABJ106KD | SAMSUNG ELECTRONICS; MURATA; TAIYO YUDEN | 10UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 16V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R |  |
+| 6 | CP2, CP6 | - | 2 | C0805C226M9PAC; GRM21BR60J226ME39; JMK212BJ226MG; CL21A226MQCLQN | GENERIC PART | 22UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 22UF; 6.3V; TOL=20%; TG=-55 DEGC TO +125 DEGC; TC=X5R |  |
+| 7 | CP3, CP7 | - | 2 | C0603C102K5RAC; GRM188R71H102KA01; C0603X7R500-102KNE | KEMET/MURATA/VENKEL | 1000PF | CAPACITOR; SMT; 0603; CERAMIC; 1000pF; 50V; 10%; X7R; -55degC to + 125degC; +/-15% from - 55degC to +125degC |  |
+| 8 | CP4, CP8 | - | 2 | C0603C105K3PAC; GRM188R61E105KA12; 06033D105KAT2A | KEMET; MURATA; AVX | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 25V; TOL=10%; TG=-55 DEGC TO +85 DEGC; |  |
+| 9 | FB1-FB3 | - | 3 | BLM21PG331SN1 | MURATA |  | 330 INDUCTOR; SMT (0805); FERRITE-BEAD; 330; TOL=+/- 25%; 1.5A |  |
+| 10 | I2C, SPI | - | 2 | 150060VS75000 | WURTH ELECTRONICS INC | 150060VS75000 | DIODE; LED; WL-SMCW SMD CHIP LED TOP VIEW MONO-COLOR WATER CLEAR; GREEN; SMT (0603); VF=2V; IF=0.02A |  |
+| 11 | L1, L2 | - | 2 | B82432T1332K | TDK | 3.3UH | INDUCTOR; SMT (1812); FERRITE CORE; 3.3UH; TOL=+/-10%; 0.9A |  |
+| 12 | M1, M3 | - | 2 | NTTFS5116PL | ON SEMICONDUCTOR | NTTFS5116PL | TRAN; POWER MOSFET; PCH; WDFN8; PD-(40W); I-(- 20A); V-(-60V) |  |
+| 13 | M2 | - | 1 | SI2319DS-T1-E3 | VISHAY SILICONIX | SI2319DS-T1-E3 | TRAN; P-CHANNEL D-S MOSFET; PCH; SOT-23; PD-(0.75W); I-(-2.3A); V-(-40V) |  |
+| 14 | M4, M5 | - | 2 | IRLML6346 | INTERNATIONAL RECTIFIER | IRLML6346 | TRAN; HEXFET POWER MOSFET; NCH; SOT-23; PD- (1.3W); I-(0.00025A); V-(30V) |  |
+| 15 | MT1-MT4 | - | 4 | P440.375 | GENERIC PART | N/A | MACHINE SCREW; SLOTTED; PAN; 4-40IN; 3/8IN; NYLON |  |
+| 16 | MT1-MT4 | - | 4 | 1902B | GENERIC PART | N/A | STANDOFF; FEMALE- THREADED; HEX; 4-40IN; 3/8IN; NYLON |  |
+| 17 | Q1 | - | 1 | ECS-120-20-33 | ECS INC | 12MHZ | CRYSTAL; SMT; 20PF; 12MHZ; +/-50PPM; +/-50PPM |  |
 
 Evaluates: USB2GPIO
 
 ## USB2GPIO# Adapter Board Bill of Materials (continued)
 
-| ITEM   | REF_DES                           | DNI/DNP   |   QTY | MFG PART #                      | MANUFACTURER                        | VALUE          | DESCRIPTION                                                                                            | COMMENTS   |
-|--------|-----------------------------------|-----------|-------|---------------------------------|-------------------------------------|----------------|--------------------------------------------------------------------------------------------------------|------------|
-| 18     | Q2, Q3                            | -         |     2 | PMGD280UN                       | NXP                                 | PMGD280UN      | TRAN; DUAL N-CHANNEL UTRENCHMOS ULTRA LOW LEVEL FET; NCH; SOT-363; PD-(0.4W); I-(0.87A); V-(20V)       |            |
-| 19     | R1, R9-R11, R16, R17, RP3, RP4    | -         |     8 | CRCW060310K0FK; ERJ-3EKF1002    | VISHAY DALE; PANASONIC              | 10K            | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM                                                     |            |
-| 20     | R2                                | -         |     1 | CRCW060315K0FK                  | VISHAY DALE                         | 15K            | RESISTOR, 0603, 15K OHM,1%, 100PPM, 0.10W, THICK FILM                                                  |            |
-| 21     | R3                                | -         |     1 | CRCW060312K1FK                  | VISHAY DALE                         | 12.1K          | RESISTOR; 0603; 12.1K OHM; 1%; 100PPM; 0.1W; THICK FILM                                                |            |
-| 22     | R4, R5                            | -         |     2 | CRCW060310R0FK; MCR03EZPFX10R0  | VISHAY DALE/ROHM                    |                | 10 RESISTOR; 0603; 10 OHM; 1%; 100PPM; 0.10W; THICK FILM                                               |            |
-| 23     | R6, R12-R15, R18-R37, RAD9, RAD10 | -         |    27 | CRCW040210K0FK; RC0402FR-0710K  | VISHAY DALE; YAGEO PHICOMP          | 10K            | RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM                                                   |            |
-| 24     | R7                                | -         |     1 | CRCW04022K20FK; RC0402FR-072K2L | VISHAY DALE/YAGEO PHICOMP           | 2.2K           | RESISTOR, 0402, 2.2K OHM, 1%, 100PPM, 0.0625W, THICK FILM                                              |            |
-| 25     | RL1, RL2                          | -         |     2 | ERJ-2GEJ471X                    | PANASONIC                           |                | 470 RESISTOR; 0402; 470 OHM; 5%; 200PPM; 0.10W; THICK FILM                                             |            |
-| 26     | RP1, RP2                          | -         |     2 | CRCW0603100RFK; ERJ-3EKF1000    | VISHAY DALE/PANASONIC               |                | 100 RESISTOR; 0603; 100 OHM; 1%; 100PPM; 0.10W; THICK FILM                                             |            |
-| 27     | U1                                | -         |     1 | FT2232HQ                        | FUTURE TECHNOLOGY DEVICES INTL LTD. | FT2232HQ       | IC; MMRY; DUAL HIGH SPEED USB TO MULTIPURPOSE UART/FIFO; QFN64-EP                                      |            |
-| 28     | U2, U4                            | -         |     2 | MAX4983EEVB+                    | MAXIM                               | MAX4983EEVB+   | IC; ASW; HI-SPEED USB 2.0 SWITCH WITH +/- 15KV ESD; UTQFN10                                            |            |
-| 29     | U3                                | -         |     1 | 93LC66BT-I/OT                   | MICROCHIP                           | 93LC66BT-I/OT  | IC; EPROM; 4K MICROWIRE SERIAL EEPROM; SOT23-6                                                         |            |
-| 30     | U5, U6                            | -         |     2 | MAX1556ETB+                     | MAXIM                               | MAX1556ETB+    | IC; CONV; PWM STEP-DOWN DC-DC CONVERTER; TDFN10-EP 3X3                                                 |            |
-| 31     | X1                                | -         |     1 | ZX62RD-AB-5P8                   | HIROSE ELECTRIC CO LTD.             | ZX62RD-AB-5P8  | CONNECTOR; MALE; SMT; MICRO-USB CONNECTOR MEETING REQUIREMENTS OF USB 2.0 STANDARD; RIGHT ANGLE; 5PINS |            |
-| 32     | X2                                | -         |     1 | PPTC102LJBN-RC                  | SULLINS ELECTRONICS CORP            | PPTC102LJBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; BREAKAWAY HEADER; RIGHT ANGLE; 20PINS                                 |            |
-| 33     | X3                                | -         |     1 | PPPC062LJBN-RC                  | SULLINS ELECTRONICS CORP.           | PPPC062LJBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; 0.1IN CC; HEADER; 2 ROW; RIGHT                                        |            |
-| 34     | PCB                               | -         |     1 | USB2GPIO_APPS_B                 | MAXIM                               | PCB            | PCB:USB2GPIO_APPS_B                                                                                    |            |
-| TOTAL  |                                   |           |   106 |                                 |                                     |                |                                                                                                        |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 18 | Q2, Q3 | - | 2 | PMGD280UN | NXP | PMGD280UN | TRAN; DUAL N-CHANNEL UTRENCHMOS ULTRA LOW LEVEL FET; NCH; SOT-363; PD-(0.4W); I-(0.87A); V-(20V) |  |
+| 19 | R1, R9-R11, R16, R17, RP3, RP4 | - | 8 | CRCW060310K0FK; ERJ-3EKF1002 | VISHAY DALE; PANASONIC | 10K | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 20 | R2 | - | 1 | CRCW060315K0FK | VISHAY DALE | 15K | RESISTOR, 0603, 15K OHM,1%, 100PPM, 0.10W, THICK FILM |  |
+| 21 | R3 | - | 1 | CRCW060312K1FK | VISHAY DALE | 12.1K | RESISTOR; 0603; 12.1K OHM; 1%; 100PPM; 0.1W; THICK FILM |  |
+| 22 | R4, R5 | - | 2 | CRCW060310R0FK; MCR03EZPFX10R0 | VISHAY DALE/ROHM |  | 10 RESISTOR; 0603; 10 OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 23 | R6, R12-R15, R18-R37, RAD9, RAD10 | - | 27 | CRCW040210K0FK; RC0402FR-0710K | VISHAY DALE; YAGEO PHICOMP | 10K | RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM |  |
+| 24 | R7 | - | 1 | CRCW04022K20FK; RC0402FR-072K2L | VISHAY DALE/YAGEO PHICOMP | 2.2K | RESISTOR, 0402, 2.2K OHM, 1%, 100PPM, 0.0625W, THICK FILM |  |
+| 25 | RL1, RL2 | - | 2 | ERJ-2GEJ471X | PANASONIC |  | 470 RESISTOR; 0402; 470 OHM; 5%; 200PPM; 0.10W; THICK FILM |  |
+| 26 | RP1, RP2 | - | 2 | CRCW0603100RFK; ERJ-3EKF1000 | VISHAY DALE/PANASONIC |  | 100 RESISTOR; 0603; 100 OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 27 | U1 | - | 1 | FT2232HQ | FUTURE TECHNOLOGY DEVICES INTL LTD. | FT2232HQ | IC; MMRY; DUAL HIGH SPEED USB TO MULTIPURPOSE UART/FIFO; QFN64-EP |  |
+| 28 | U2, U4 | - | 2 | MAX4983EEVB+ | MAXIM | MAX4983EEVB+ | IC; ASW; HI-SPEED USB 2.0 SWITCH WITH +/- 15KV ESD; UTQFN10 |  |
+| 29 | U3 | - | 1 | 93LC66BT-I/OT | MICROCHIP | 93LC66BT-I/OT | IC; EPROM; 4K MICROWIRE SERIAL EEPROM; SOT23-6 |  |
+| 30 | U5, U6 | - | 2 | MAX1556ETB+ | MAXIM | MAX1556ETB+ | IC; CONV; PWM STEP-DOWN DC-DC CONVERTER; TDFN10-EP 3X3 |  |
+| 31 | X1 | - | 1 | ZX62RD-AB-5P8 | HIROSE ELECTRIC CO LTD. | ZX62RD-AB-5P8 | CONNECTOR; MALE; SMT; MICRO-USB CONNECTOR MEETING REQUIREMENTS OF USB 2.0 STANDARD; RIGHT ANGLE; 5PINS |  |
+| 32 | X2 | - | 1 | PPTC102LJBN-RC | SULLINS ELECTRONICS CORP | PPTC102LJBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; BREAKAWAY HEADER; RIGHT ANGLE; 20PINS |  |
+| 33 | X3 | - | 1 | PPPC062LJBN-RC | SULLINS ELECTRONICS CORP. | PPPC062LJBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; 0.1IN CC; HEADER; 2 ROW; RIGHT |  |
+| 34 | PCB | - | 1 | USB2GPIO_APPS_B | MAXIM | PCB | PCB:USB2GPIO_APPS_B |  |
+| TOTAL |  |  | 106 |  |  |  |  |  |
 
 ## USB2GPIO# Adapter Board Schematic
 
@@ -222,9 +222,9 @@ USB2GPIO# Adapter Board-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 12/17           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

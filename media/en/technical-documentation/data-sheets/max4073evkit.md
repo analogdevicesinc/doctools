@@ -5,16 +5,16 @@ The MAX4073 evaluation kit (EV kit) is an assembled and tested PCB used to evalu
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX4073EVKIT+ | EV Kit |
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                            |
-|----------------|-------|----------------------------------------------------------------------------------------|
-| C1, C5         |     2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
-| C2, C4, C7, C8 |     0 | Not installed, capacitors (0603)                                                       |
-| C3, C6         |     2 | 1µF ±10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H105K TDK C2012X7R1H105K   |
-| RS+, RS-       |     2 | Test points                                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C5 | 2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| C2, C4, C7, C8 | 0 | Not installed, capacitors (0603) |
+| C3, C6 | 2 | 1µF ±10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H105K TDK C2012X7R1H105K |
+| RS+, RS- | 2 | Test points |
 
 <!-- image -->
 
@@ -31,20 +31,20 @@ Features
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| R1            |     1 | 0.07 Ω ±1% current-sense resistor (1206) Vishay/Dale WSL1206R0700FEB |
-| R2, R3        |     0 | Not installed, resistors-short (PC trace) (0603)                     |
-| U1            |     1 | High-side current-sense amplifier (5 SC70) Maxim MAX4073FAXK+        |
-| -             |     1 | PCB: MAX4073 Evaluation Kit+                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 0.07 Ω ±1% current-sense resistor (1206) Vishay/Dale WSL1206R0700FEB |
+| R2, R3 | 0 | Not installed, resistors-short (PC trace) (0603) |
+| U1 | 1 | High-side current-sense amplifier (5 SC70) Maxim MAX4073FAXK+ |
+| - | 1 | PCB: MAX4073 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-564-3131 | www.vishay.com              |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-564-3131 | www.vishay.com |
 
 Note: Indicate that you are using the MAX4073 when contacting these component suppliers.
 

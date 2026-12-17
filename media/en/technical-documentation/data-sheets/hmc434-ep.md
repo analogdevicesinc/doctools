@@ -49,28 +49,28 @@ Additional application and technical information can be found in the HMC434 data
 
 ## TABLE OF CONTENTS
 
-| Features .............................................................................................. 1                                                                           |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Enhanced Product Features ............................................................ 1                                                                                            |
-| Applications....................................................................................... 1                                                                               |
-| Functional Block Diagram .............................................................. 1                                                                                           |
-| General Description......................................................................... 1                                                                                      |
-| Revision History........................................................................... 2                                                                                       |
-| Specifications..................................................................................... 3                                                                               |
-| Absolute Maximum Ratings............................................................ 4                                                                                              |
-| REVISION HISTORY 3/2019-Rev. Ato Rev. B Changes to Figure 11........................................................................ 6                                              |
+| Features .............................................................................................. 1 |
+| - |
+| Enhanced Product Features ............................................................ 1 |
+| Applications....................................................................................... 1 |
+| Functional Block Diagram .............................................................. 1 |
+| General Description......................................................................... 1 |
+| Revision History........................................................................... 2 |
+| Specifications..................................................................................... 3 |
+| Absolute Maximum Ratings............................................................ 4 |
+| REVISION HISTORY 3/2019-Rev. Ato Rev. B Changes to Figure 11........................................................................ 6 |
 | 8/2017-Rev. 0 to Rev.A Changes to Features Section and General Description Section...... 1 Added Endnote 2 to Table 1............................................................ 3 |
 
 3/2017-Revision 0: Initial Version
 
-| Thermal Resistance.......................................................................4      |
-|-------------------------------------------------------------------------------------------------|
+| Thermal Resistance.......................................................................4 |
+| - |
 | ESD Caution...................................................................................4 |
-| Pin Configuration and Function Descriptions..............................5                      |
-| Interface Schematics .....................................................................5     |
-| Typical Performance Characteristics ..............................................6             |
-| Outline Dimensions..........................................................................7   |
-| Ordering Guide .............................................................................7   |
+| Pin Configuration and Function Descriptions..............................5 |
+| Interface Schematics .....................................................................5 |
+| Typical Performance Characteristics ..............................................6 |
+| Outline Dimensions..........................................................................7 |
+| Ordering Guide .............................................................................7 |
 
 ## SPECIFICATIONS
 
@@ -78,36 +78,36 @@ VCC = 3 V, TA = 25°C, 50 Ω system, unless otherwise noted. PIN is input power
 
 ## Table 1.
 
-| Parameter                  |   Min |   Typ |   Max | Unit   | Test Conditions / Comments                       |
-|----------------------------|-------|-------|-------|--------|--------------------------------------------------|
-| RADIO FREQUENCY (RF) INPUT |       |       |       |        |                                                  |
-| Frequency 1, 2             |   0.2 |       |     8 | GHz    | Sine wave input                                  |
-| Power                      |   -10 |     0 |   +10 | dBm    | f IN = 1.0 GHz to 3.0 GHz                        |
-|                            |     0 |     0 |    10 | dBm    | f IN = 3.0 GHz to 8.0 GHz                        |
-| RF OUTPUT                  |       |       |       |        |                                                  |
-| SSB Phase Noise            |       |  -150 |       | dBc/Hz | 100 kHz offset, P IN = 0 dBm, f IN =4.0 GHz      |
-| Power                      |    -5 |    -2 |       | dBm    | f IN = 1.0 GHz to 8.0 GHz                        |
-| REVERSE LEAKAGE            |       |   -25 |       | dBm    | P IN = 0 dBm, f IN = 4.0 GHz , output terminated |
-| SUPPLY                     |       |       |       |        |                                                  |
-| Voltage (V CC )            |  2.85 |     3 |  3.15 | V      |                                                  |
-| Current (I CC )            |       |    62 |    83 | mA     |                                                  |
+| Parameter | Min | Typ | Max | Unit | Test Conditions / Comments |
+| - | - | - | - | - | - |
+| RADIO FREQUENCY (RF) INPUT |  |  |  |  |  |
+| Frequency 1, 2 | 0.2 |  | 8 | GHz | Sine wave input |
+| Power | -10 | 0 | +10 | dBm | f IN = 1.0 GHz to 3.0 GHz |
+|  | 0 | 0 | 10 | dBm | f IN = 3.0 GHz to 8.0 GHz |
+| RF OUTPUT |  |  |  |  |  |
+| SSB Phase Noise |  | -150 |  | dBc/Hz | 100 kHz offset, P IN = 0 dBm, f IN =4.0 GHz |
+| Power | -5 | -2 |  | dBm | f IN = 1.0 GHz to 8.0 GHz |
+| REVERSE LEAKAGE |  | -25 |  | dBm | P IN = 0 dBm, f IN = 4.0 GHz , output terminated |
+| SUPPLY |  |  |  |  |  |
+| Voltage (V CC ) | 2.85 | 3 | 3.15 | V |  |
+| Current (I CC ) |  | 62 | 83 | mA |  |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
 Table 2.
 
-| Parameter                  | Rating          |
-|----------------------------|-----------------|
-| Supply Voltage (V CC )     | -0.3 V to +3.5V |
-| RF Input Power (V CC = 3V) | 13dBm           |
-| Temperature                |                 |
-| Operating                  | -55°C to +105°C |
-| Storage                    | -65°C to +125°C |
-| Junction, T J              | 135°C           |
-| Nominal (T A = 105°C)      | 119°C           |
-| Reflow                     | 260°C           |
-| ESD Sensitivity            |                 |
-| Human Body Model (HBM)     | Class 0         |
+| Parameter | Rating |
+| - | - |
+| Supply Voltage (V CC ) | -0.3 V to +3.5V |
+| RF Input Power (V CC = 3V) | 13dBm |
+| Temperature |  |
+| Operating | -55°C to +105°C |
+| Storage | -65°C to +125°C |
+| Junction, T J | 135°C |
+| Nominal (T A = 105°C) | 119°C |
+| Reflow | 260°C |
+| ESD Sensitivity |  |
+| Human Body Model (HBM) | Class 0 |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -119,9 +119,9 @@ Thermal performance is directly linked to printed circuit board (PCB) design and
 
 ## Table 3. Thermal Resistance
 
-| PackageType   |   θ JA 1 |   θ JC 2 | Unit   |
-|---------------|----------|----------|--------|
-| RJ-6          |      359 |       70 | °C/W   |
+| PackageType | θ JA 1 | θ JC 2 | Unit |
+| - | - | - | - |
+| RJ-6 | 359 | 70 | °C/W |
 
 1  Simulated values per JEDEC JESD51-12 standards.
 
@@ -141,13 +141,13 @@ Figure 2. Pin Configuration
 
 Table 4. Pin Function Descriptions
 
-| Pin No.   | Mnemonic   | Description                                                                                                                                                                                         |
-|-----------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1, 4      | NIC        | Not Internally Connected. These pins can be connected to RF and dc ground without affecting performance. The NIC pins are typically tied to GNDfor enhanced thermal performance (but not required). |
-| 2         | GND        | Ground. This pin must be connected to both RF and dc ground.                                                                                                                                        |
-| 3         | IN         | RF Input. This pin must be dc blocked.                                                                                                                                                              |
-| 5         | VCC        | Supply Voltage (3 V).                                                                                                                                                                               |
-| 6         | OUT        | RF Output. This pin must be dc blocked.                                                                                                                                                             |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1, 4 | NIC | Not Internally Connected. These pins can be connected to RF and dc ground without affecting performance. The NIC pins are typically tied to GNDfor enhanced thermal performance (but not required). |
+| 2 | GND | Ground. This pin must be connected to both RF and dc ground. |
+| 3 | IN | RF Input. This pin must be dc blocked. |
+| 5 | VCC | Supply Voltage (3 V). |
+| 6 | OUT | RF Output. This pin must be dc blocked. |
 
 ## INTERFACE SCHEMATICS
 
@@ -211,9 +211,9 @@ Dimensions shown in millimeters
 
 ## ORDERING GUIDE
 
-| Model 1          | Temperature Range   | Package Description                              | Package Option   | Marking Code   |
-|------------------|---------------------|--------------------------------------------------|------------------|----------------|
-| HMC434SRJZ-EP-PT | -55°C to +105°C     | 6-Lead Small Outline Transistor Package [SOT-23] | RJ-6             | 34P            |
-| HMC434SRJZ-EP-R7 | -55°C to +105°C     | 6-Lead Small Outline Transistor Package [SOT-23] | RJ-6             | 34P            |
+| Model 1 | Temperature Range | Package Description | Package Option | Marking Code |
+| - | - | - | - | - |
+| HMC434SRJZ-EP-PT | -55°C to +105°C | 6-Lead Small Outline Transistor Package [SOT-23] | RJ-6 | 34P |
+| HMC434SRJZ-EP-R7 | -55°C to +105°C | 6-Lead Small Outline Transistor Package [SOT-23] | RJ-6 | 34P |
 
 <!-- image -->

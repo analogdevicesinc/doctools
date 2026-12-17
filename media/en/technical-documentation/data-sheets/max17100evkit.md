@@ -11,11 +11,11 @@ The EV kit operates from a DC supply voltage of 2.5V to 5.5V. The step-up switch
 
 The MAX17100 EV kit provides an on-board I 2 C interface that can be connected to a host computer through the universal serial bus (USB) port. The EV kit includes Windows ® 2000-, Windows XP ®- , and Windows Vista ® compatible software that provides a graphical user interface (GUI) for control of the MAX17100's programmable features.
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                             |
-|-----------------|-------|-----------------------------------------------------------------------------------------|
-| C1, C5          |     2 | 10µF ±20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M TDK C1608X5R0J106K  |
-| C2, C3, C8, C27 |     0 | Not installed, ceramic capacitors (0603)                                                |
-| C4, C6          |     2 | 2.2µF ±20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J225K TDK C1608X5R0J225M |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C5 | 2 | 10µF ±20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M TDK C1608X5R0J106K |
+| C2, C3, C8, C27 | 0 | Not installed, ceramic capacitors (0603) |
+| C4, C6 | 2 | 2.2µF ±20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J225K TDK C1608X5R0J225M |
 
 Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -40,54 +40,54 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17100EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                  |
-|---------------|-------|----------------------------------------------------------------------------------------------|
-| C7, C13       |     2 | 1µF ±10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J105K TDK C1005X5R0J105K        |
-| C9            |     1 | 220pF ±10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H221K Taiyo Yuden UMK105BJ221KW |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C7, C13 | 2 | 1µF ±10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J105K TDK C1005X5R0J105K |
+| C9 | 1 | 220pF ±10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H221K Taiyo Yuden UMK105BJ221KW |
 
 ## MAX17100 Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                                                                                       |
-|--------------------------|-------|-----------------------------------------------------------------------------------------------------------------------------------|
-| C40, C43, C45            |     3 | 10µF ±10%, 16V X5R ceramic capacitors (0805) KEMET C0805C106K4PACTU                                                               |
-| C46, C47                 |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J or TDK C1608C0G1H220J                                           |
-| C54, C55                 |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J TDK C1608C0G1H100J                                              |
-| C66-C71                  |     6 | 4700pF ±10%, 50V X7R ceramic capacitors (0402) Murata GRM155R71H472K TDK C1005X7R1H472K                                           |
-| D1                       |     1 | 3A, 30V Schottky diode (M-Flat) Toshiba CMS01                                                                                     |
-| D2, D3                   |     2 | Toshiba CMS02 200mA, 100V dual diodes (SOT23) Fairchild MMBD4148SE (Top Mark: D4) Central Semi CMPD7000 Lead Free (Top Mark: C5C) |
-| D4                       |     1 | 3A, 30V diode (SMA) Diodes, Inc. B350A-13-F Vishay B350A                                                                          |
-| D5                       |     1 | Not installed, 10V diode (SMA)                                                                                                    |
-| H1                       |     0 | Not installed, 2 x 5-pin JTAG header                                                                                              |
-| JU1                      |     1 | Not installed, 2-pin header-shorted by PCB                                                                                        |
-| JU2, JU6-JU11, JU14-JU19 |    13 | 3-pin headers                                                                                                                     |
-| JU12, JU13               |     0 | Not installed, 2-pin headers                                                                                                      |
-| L1                       |     1 | 3.0µH, 3A inductor Sumida CDRH6D28-3R0                                                                                            |
-| L2                       |     1 | Ferrite bead (0603) TDK MMZ1608R301A Murata BLM18SG700 TN1                                                                        |
-| P1                       |     1 | USB type-B right-angle PC-mount receptacle                                                                                        |
-| Q1                       |     1 | 200mA, 40V pnp transistor (SOT23) Fairchild MMBT3906_NL Diodes, Inc. MMBT3906-7-F                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C40, C43, C45 | 3 | 10µF ±10%, 16V X5R ceramic capacitors (0805) KEMET C0805C106K4PACTU |
+| C46, C47 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J or TDK C1608C0G1H220J |
+| C54, C55 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J TDK C1608C0G1H100J |
+| C66-C71 | 6 | 4700pF ±10%, 50V X7R ceramic capacitors (0402) Murata GRM155R71H472K TDK C1005X7R1H472K |
+| D1 | 1 | 3A, 30V Schottky diode (M-Flat) Toshiba CMS01 |
+| D2, D3 | 2 | Toshiba CMS02 200mA, 100V dual diodes (SOT23) Fairchild MMBD4148SE (Top Mark: D4) Central Semi CMPD7000 Lead Free (Top Mark: C5C) |
+| D4 | 1 | 3A, 30V diode (SMA) Diodes, Inc. B350A-13-F Vishay B350A |
+| D5 | 1 | Not installed, 10V diode (SMA) |
+| H1 | 0 | Not installed, 2 x 5-pin JTAG header |
+| JU1 | 1 | Not installed, 2-pin header-shorted by PCB |
+| JU2, JU6-JU11, JU14-JU19 | 13 | 3-pin headers |
+| JU12, JU13 | 0 | Not installed, 2-pin headers |
+| L1 | 1 | 3.0µH, 3A inductor Sumida CDRH6D28-3R0 |
+| L2 | 1 | Ferrite bead (0603) TDK MMZ1608R301A Murata BLM18SG700 TN1 |
+| P1 | 1 | USB type-B right-angle PC-mount receptacle |
+| Q1 | 1 | 200mA, 40V pnp transistor (SOT23) Fairchild MMBT3906_NL Diodes, Inc. MMBT3906-7-F |
 
-| DESIGNATION                                     |   QTY | DESCRIPTION                                                                                     |
-|-------------------------------------------------|-------|-------------------------------------------------------------------------------------------------|
-| C10, C56                                        |     2 | 0.033µF ±10%, 16V X5R ceramic capacitors (0603) Murata GRM188R71C333K Taiyo Yuden EMK107BJ333KA |
-| C11, C12, C16, C17, C28, C29, C41, C48-C53, C57 |    14 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K          |
-| C14                                             |     1 | 0.22µF ±10%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J224K TDK C1005X5R0J224K         |
-| C15                                             |     1 | 0.22µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E224K TDK C1608X7R1E224K          |
-| C18, C19                                        |     2 | 10µF ±20%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106K TDK C3216X5R1E106M           |
-| C20-C25                                         |     6 | 100pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H101J TDK C1005C0G1H101J           |
-| C26                                             |     0 | Not installed, ceramic capacitor (1206)                                                         |
-| C30                                             |     0 | Not installed, through-hole OSCON capacitor (OSCON-B)                                           |
-| C31                                             |     1 | 0.01µF ±20%, 25V X7R ceramic capacitor (0402) Murata GRM155R71E103K TDK C1005X7R1E103K          |
-| C32                                             |     1 | 0.33µF ±10%, 50V X7R ceramic capacitor (0805) Murata GRM219R71H334K TDK C2012X7R1H334K          |
-| C33                                             |     1 | 0.47µF ±10%, 25V X5R ceramic capacitor (0603) Murata GRM188R71E474K TDK C1608X5R1E474K          |
-| C36-C39, C42, C44                               |     6 | 1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K TDK C1608X5R1C105K            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C10, C56 | 2 | 0.033µF ±10%, 16V X5R ceramic capacitors (0603) Murata GRM188R71C333K Taiyo Yuden EMK107BJ333KA |
+| C11, C12, C16, C17, C28, C29, C41, C48-C53, C57 | 14 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| C14 | 1 | 0.22µF ±10%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J224K TDK C1005X5R0J224K |
+| C15 | 1 | 0.22µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E224K TDK C1608X7R1E224K |
+| C18, C19 | 2 | 10µF ±20%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106K TDK C3216X5R1E106M |
+| C20-C25 | 6 | 100pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H101J TDK C1005C0G1H101J |
+| C26 | 0 | Not installed, ceramic capacitor (1206) |
+| C30 | 0 | Not installed, through-hole OSCON capacitor (OSCON-B) |
+| C31 | 1 | 0.01µF ±20%, 25V X7R ceramic capacitor (0402) Murata GRM155R71E103K TDK C1005X7R1E103K |
+| C32 | 1 | 0.33µF ±10%, 50V X7R ceramic capacitor (0805) Murata GRM219R71H334K TDK C2012X7R1H334K |
+| C33 | 1 | 0.47µF ±10%, 25V X5R ceramic capacitor (0603) Murata GRM188R71E474K TDK C1608X5R1E474K |
+| C36-C39, C42, C44 | 6 | 1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K TDK C1608X5R1C105K |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -97,55 +97,55 @@ Features
 
 *EP = Exposed pad.
 
-| DESIGNATION           |   QTY | DESCRIPTION                                                                                                         |
-|-----------------------|-------|---------------------------------------------------------------------------------------------------------------------|
-| Q2                    |     1 | 200mA, 40V npn transistor (SOT23) Fairchild MMBT3904 (Top Mark: 1A) Central Semi CMPT3094 Lead Free (Top Mark: C14) |
-| Q3                    |     1 | -20V, 0.063 Ω p-channel MOSFET (SC70 PowerPAK) Vishay SiA443DJ Vishay SiA411DJ                                      |
-| R1, R28-R31, R48, R55 |     7 | 100k Ω ±1% resistors (0402)                                                                                         |
-| R2, R8, R32, R33, R34 |     0 | Not installed, resistors (0603)                                                                                     |
-| R3                    |     1 | 180k Ω ±5% resistor (0402)                                                                                          |
-| R4, R7                |     2 | 1k Ω ±5% resistors (0402)                                                                                           |
-| R5, R6, R36           |     3 | 100k Ω ±1% resistors (0603)                                                                                         |
-| R9-R14                |     6 | 100k Ω ±5% resistors (0402)                                                                                         |
-| R15, R16              |     2 | 5.6k Ω ±5% resistors (0603)                                                                                         |
-| R17                   |     1 | 100k Ω ±5% resistor (0603)                                                                                          |
-| R18, R24              |     2 | 6.8k Ω ±5% resistors (0603)                                                                                         |
-| R19                   |     1 | 191k Ω ±1% resistor (0402)                                                                                          |
-| R20                   |     1 | 10k Ω ±1% resistor (0402)                                                                                           |
-| R21                   |     1 | 27k Ω ±5% resistor (0603)                                                                                           |
-| R22                   |       | 31.6k Ω ±1% resistor (0402)                                                                                         |
-| R23                   |     1 | 324k Ω ±1% resistor (0402)                                                                                          |
-| R25                   |     1 | 24.9k Ω ±1% resistor (0402)                                                                                         |
-| R26, R27              |     2 | 200k Ω ±1% resistors (0402)                                                                                         |
-| R35                   |     1 | 169k Ω ±1% resistor (0603)                                                                                          |
-| R37, R38              |     2 | 27 Ω ±5% resistors (0603)                                                                                           |
-| R39                   |     1 | 1.5k Ω ±5% resistor (0603)                                                                                          |
-| R40                   |     1 | 2.2k Ω ±5% resistor (0603)                                                                                          |
-| R41                   |     1 | 470 Ω ±5% resistor (0603)                                                                                           |
-| R42                   |     1 | 10k Ω ±5% resistor (0603)                                                                                           |
-| R43-R47               |     0 | Not installed, resistors-shorted by PCB trace (0402)                                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q2 | 1 | 200mA, 40V npn transistor (SOT23) Fairchild MMBT3904 (Top Mark: 1A) Central Semi CMPT3094 Lead Free (Top Mark: C14) |
+| Q3 | 1 | -20V, 0.063 Ω p-channel MOSFET (SC70 PowerPAK) Vishay SiA443DJ Vishay SiA411DJ |
+| R1, R28-R31, R48, R55 | 7 | 100k Ω ±1% resistors (0402) |
+| R2, R8, R32, R33, R34 | 0 | Not installed, resistors (0603) |
+| R3 | 1 | 180k Ω ±5% resistor (0402) |
+| R4, R7 | 2 | 1k Ω ±5% resistors (0402) |
+| R5, R6, R36 | 3 | 100k Ω ±1% resistors (0603) |
+| R9-R14 | 6 | 100k Ω ±5% resistors (0402) |
+| R15, R16 | 2 | 5.6k Ω ±5% resistors (0603) |
+| R17 | 1 | 100k Ω ±5% resistor (0603) |
+| R18, R24 | 2 | 6.8k Ω ±5% resistors (0603) |
+| R19 | 1 | 191k Ω ±1% resistor (0402) |
+| R20 | 1 | 10k Ω ±1% resistor (0402) |
+| R21 | 1 | 27k Ω ±5% resistor (0603) |
+| R22 |  | 31.6k Ω ±1% resistor (0402) |
+| R23 | 1 | 324k Ω ±1% resistor (0402) |
+| R25 | 1 | 24.9k Ω ±1% resistor (0402) |
+| R26, R27 | 2 | 200k Ω ±1% resistors (0402) |
+| R35 | 1 | 169k Ω ±1% resistor (0603) |
+| R37, R38 | 2 | 27 Ω ±5% resistors (0603) |
+| R39 | 1 | 1.5k Ω ±5% resistor (0603) |
+| R40 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R41 | 1 | 470 Ω ±5% resistor (0603) |
+| R42 | 1 | 10k Ω ±5% resistor (0603) |
+| R43-R47 | 0 | Not installed, resistors-shorted by PCB trace (0402) |
 
 <!-- image -->
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                      |
-|------------------|-------|------------------------------------------------------------------|
-| R49-R54, R61-R66 |    12 | 100 Ω ±5% resistors (1206)                                       |
-| R56              |     1 | 137k Ω ±1% resistor (0402)                                       |
-| R57              |     1 | 13.3k Ω ±1% resistor (0402)                                      |
-| R58, R59, R60    |     3 | 0 Ω resistors (0603)                                             |
-| SW1              |     1 | 6-position low-profile surface-mount DIP switch                  |
-| U1               |     1 | Internal-switch boost regulator (48 TQFN-EP*) Maxim MAX17100ETM+ |
-| U2               |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+                 |
-| U3               |     1 | 2.5V LDO regulator (5 SO70) Maxim MAX8511EXK25+                  |
-| U4               |     1 | Adjustable output LDO regulator (5 SC70) Maxim MAX8512EXK+       |
-| U5               |     1 | UART-to-USB converter (32 TQFP, 7mm x 7mm) FTDI FT232BL          |
-| U6               |     1 | 93C46A type (64k x 16) 3-wire EEPROM (8 SO) Atmel AT93C46EN-SH-B |
-| U7, U8           |     2 | Logic-level translators (10 µMAX ® ) Maxim MAX1840EUB+           |
-| U9               |     1 | 3.3V LDO (5 SOT23) Maxim MAX8887EZK33+ (Top Mark: ADPZ)          |
-| Y1               |     1 | 16MHz crystal                                                    |
-| Y2               |     1 | 6MHz crystal                                                     |
-| -                |    13 | Shunts Digi-Key S9000-ND or equivalent                           |
-| -                |     1 | PCB: MAX17100 EVALUATION KIT+                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R49-R54, R61-R66 | 12 | 100 Ω ±5% resistors (1206) |
+| R56 | 1 | 137k Ω ±1% resistor (0402) |
+| R57 | 1 | 13.3k Ω ±1% resistor (0402) |
+| R58, R59, R60 | 3 | 0 Ω resistors (0603) |
+| SW1 | 1 | 6-position low-profile surface-mount DIP switch |
+| U1 | 1 | Internal-switch boost regulator (48 TQFN-EP*) Maxim MAX17100ETM+ |
+| U2 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U3 | 1 | 2.5V LDO regulator (5 SO70) Maxim MAX8511EXK25+ |
+| U4 | 1 | Adjustable output LDO regulator (5 SC70) Maxim MAX8512EXK+ |
+| U5 | 1 | UART-to-USB converter (32 TQFP, 7mm x 7mm) FTDI FT232BL |
+| U6 | 1 | 93C46A type (64k x 16) 3-wire EEPROM (8 SO) Atmel AT93C46EN-SH-B |
+| U7, U8 | 2 | Logic-level translators (10 µMAX ® ) Maxim MAX1840EUB+ |
+| U9 | 1 | 3.3V LDO (5 SOT23) Maxim MAX8887EZK33+ (Top Mark: ADPZ) |
+| Y1 | 1 | 16MHz crystal |
+| Y2 | 1 | 6MHz crystal |
+| - | 13 | Shunts Digi-Key S9000-ND or equivalent |
+| - | 1 | PCB: MAX17100 EVALUATION KIT+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -153,30 +153,30 @@ Features
 
 ## Component Suppliers
 
-| SUPPLIER                                    | PHONE        | WEBSITE                     |
-|---------------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.                 | 631-435-1110 | www.centralsemi.com         |
-| Diodes, Inc.                                | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                     | 888-522-5372 | www.fairchildsemi.com       |
-| KEMET Corp.                                 | 864-963-6300 | www.kemet.com               |
-| Murata Electronics North America, Inc.      | 770-436-1300 | www.murata-northamerica.com |
-| Sumida Corp.                                | 847-545-6700 | www.sumida.com              |
-| Taiyo Yuden                                 | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                                   | 847-803-6100 | www.component.tdk.com       |
-| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec        |
-| Vishay                                      | 402-563-6866 | www.vishay.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Diodes, Inc. | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX17100 when contacting these component suppliers.
 
 ## MAX17100 EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX17100.EXE            | Application program                        |
-| FTD2XX.INF              | USB device driver file                     |
-| UNINST.INI              | Uninstalls the EV kit software             |
-| TROUBLESHOOTING_USB.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX17100.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| TROUBLESHOOTING_USB.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -254,24 +254,24 @@ The MAX17100 EV kit's step-up switching-regulator output (VMAIN) is set to +14V 
 
 Table 1. Jumper JU2 Functions
 
-| SHUNT POSITION   | IN PIN                            |
-|------------------|-----------------------------------|
-| 1-2              | Powered directly through VS input |
-| 2-3*             | Powered through 3.3V LDO (U9)     |
+| SHUNT POSITION | IN PIN |
+| - | - |
+| 1-2 | Powered directly through VS input |
+| 2-3* | Powered through 3.3V LDO (U9) |
 
 Table 2. Jumper JU6-JU11 Functions
 
-| SHUNT POSITION   | LEVEL-SHIFTER INPUT PINS                                    |
-|------------------|-------------------------------------------------------------|
-| 1-2              | Supplied through external signal applied at the SCAN_IN pad |
-| 2-3*             | Supplied on-board based on SW1 states                       |
+| SHUNT POSITION | LEVEL-SHIFTER INPUT PINS |
+| - | - |
+| 1-2 | Supplied through external signal applied at the SCAN_IN pad |
+| 2-3* | Supplied on-board based on SW1 states |
 
 Table 3. Jumper JU14-JU19 Functions
 
-| SHUNT POSITION   | LEVEL-SHIFTER OUTPUT PINS   |
-|------------------|-----------------------------|
-| 1-2              | Minimum loading             |
-| 2-3*             | Maximum loading             |
+| SHUNT POSITION | LEVEL-SHIFTER OUTPUT PINS |
+| - | - |
+| 1-2 | Minimum loading |
+| 2-3* | Maximum loading |
 
 *Default position.
 
@@ -309,11 +309,11 @@ Figure 2. Command Module Interface Window
 
 ## Table 4. SMBus Commands
 
-| CONTROL       | SMBus COMMAND    | FORMAT                                                                                                                                                               |
-|---------------|------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Load DAC      | SMBusSendByte    | Input the desired 7-bit DAC setting into the Command byte combo box. The 7-bit DAC value should be stored in the upper 7 bits (b7-b1) of the byte, with the LSB = 1. |
-| Read DAC      | SMBusReceiveByte | Receives 8 bits from the device. The upper 7 bits correspond to the current DAC setting and the LSB = 0.                                                             |
-| Device search | SMBusQuick       | Search for device address shown in the Target Device Address combo box. The MAX17100 device address can be 50, 52, 54, or 56.                                        |
+| CONTROL | SMBus COMMAND | FORMAT |
+| - | - | - |
+| Load DAC | SMBusSendByte | Input the desired 7-bit DAC setting into the Command byte combo box. The 7-bit DAC value should be stored in the upper 7 bits (b7-b1) of the byte, with the LSB = 1. |
+| Read DAC | SMBusReceiveByte | Receives 8 bits from the device. The upper 7 bits correspond to the current DAC setting and the LSB = 0. |
+| Device search | SMBusQuick | Search for device address shown in the Target Device Address combo box. The MAX17100 device address can be 50, 52, 54, or 56. |
 
 <!-- image -->
 

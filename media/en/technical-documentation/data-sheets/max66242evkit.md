@@ -70,15 +70,15 @@ The EV kit requires jumpers to be properly placed on the JB1 header for the ener
 
 ## Table 1. Jumper Functions (JB1)
 
-| SHUNT POSITION   | EFFECT                     |
-|------------------|----------------------------|
-| 1-2 (Open*)      | N/A                        |
-| 3-4 (Closed*)    | Connects SDAto the DS7505  |
-| 5-6 (Closed*)    | Connects SCL to the DS7505 |
-| 7-8 (Open*)      | N/A                        |
-| 9-10 (Closed*)   | Connects VCC to the DS7505 |
-| 11-12 (Closed*)  | Connects GND to the DS7505 |
-| 13-14 (Closed*)  | Connects VOUT to the LED   |
+| SHUNT POSITION | EFFECT |
+| - | - |
+| 1-2 (Open*) | N/A |
+| 3-4 (Closed*) | Connects SDAto the DS7505 |
+| 5-6 (Closed*) | Connects SCL to the DS7505 |
+| 7-8 (Open*) | N/A |
+| 9-10 (Closed*) | Connects VCC to the DS7505 |
+| 11-12 (Closed*) | Connects GND to the DS7505 |
+| 13-14 (Closed*) | Connects VOUT to the LED |
 
 * Default position.
 
@@ -188,16 +188,16 @@ Figure 8b. Performing a MAC Compare
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                |
-|---------------|-------|------------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 0.1μF ±10%, 25V X7R ceramic capacitor (0603)                                                               |
-| D1            |     1 | 20mA, 3.2V clear green LED (0603)                                                                          |
-| JB1           |     1 | 14-pin (7 x 2) header                                                                                      |
-| R1-R3         |     3 | 3.2kΩ ±0.1% resistors (0603)                                                                               |
-| U1            |     1 | DeepCover® secure authenticator with ISO 15693, I 2 C, SHA-256, and 4Kb user EEPROM (8 SO) Maxim MAX66242+ |
-| U2            |     1 | High-precision digital thermometer and thermostat (8 SO) Maxim DS7505+                                     |
-| -             |     5 | 2-position shunts, LP w/handle (30AU)                                                                      |
-| -             |     1 | PCB#: Assembled for MAX66242#K00 kit                                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1μF ±10%, 25V X7R ceramic capacitor (0603) |
+| D1 | 1 | 20mA, 3.2V clear green LED (0603) |
+| JB1 | 1 | 14-pin (7 x 2) header |
+| R1-R3 | 3 | 3.2kΩ ±0.1% resistors (0603) |
+| U1 | 1 | DeepCover® secure authenticator with ISO 15693, I 2 C, SHA-256, and 4Kb user EEPROM (8 SO) Maxim MAX66242+ |
+| U2 | 1 | High-precision digital thermometer and thermostat (8 SO) Maxim DS7505+ |
+| - | 5 | 2-position shunts, LP w/handle (30AU) |
+| - | 1 | PCB#: Assembled for MAX66242#K00 kit |
 
 Figure 9. MAX66242 EV Kit Schematic
 
@@ -207,8 +207,8 @@ DeepCover is a registered trademark of Maxim Integrated Products, Inc.
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX66242EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -219,11 +219,11 @@ DeepCover is a registered trademark of Maxim Integrated Products, Inc.
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                               | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------------------------------|-----------------|
-|                 0 | 2/15            | Initial release                                                           | -               |
-|                 1 | 4/17            | Updated software download and Figure numbers and corresponding references | 2-8             |
-|                 2 | 3/23            | Updated Android app link and added iOS app link                           | 2               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/15 | Initial release | - |
+| 1 | 4/17 | Updated software download and Figure numbers and corresponding references | 2-8 |
+| 2 | 3/23 | Updated Android app link and added iOS app link | 2 |
 
 <!-- image -->
 

@@ -38,12 +38,12 @@ UCSP is a trademark of Maxim Integrated Products, Inc. AutoShutdown is a tradema
 
 ## Ordering Information
 
-| PART            | TEMP RANGE               | BUMP-PACKAGE   |
-|-----------------|--------------------------|----------------|
-| MAX3228E EBV-T  | -40°C to +85°C 6 x 5     | UCSP*          |
-| MAX3228AE EWV+T | -40°C to +85°C 6 x 5 WLP |                |
-| MAX3229E EBV-T  | -40°C to +85°C           | 6 x 5 UCSP*    |
-| MAX3229AE EWV+T | -40°C to +85°C           | 6 x 5 WLP      |
+| PART | TEMP RANGE | BUMP-PACKAGE |
+| - | - | - |
+| MAX3228E EBV-T | -40°C to +85°C 6 x 5 | UCSP* |
+| MAX3228AE EWV+T | -40°C to +85°C 6 x 5 WLP |  |
+| MAX3229E EBV-T | -40°C to +85°C | 6 x 5 UCSP* |
+| MAX3229AE EWV+T | -40°C to +85°C | 6 x 5 WLP |
 
 - +Denotes a lead-free/RoHS-compliant package.
 
@@ -65,30 +65,30 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| V CC to GND...........................................................-0.3V to +6.0V               |
-|----------------------------------------------------------------------------------------------------|
-| V+ to GND.............................................................-0.3V to +7.0V               |
-| V- to GND..............................................................+0.3V to -7.0V              |
+| V CC to GND...........................................................-0.3V to +6.0V |
+| - |
+| V+ to GND.............................................................-0.3V to +7.0V |
+| V- to GND..............................................................+0.3V to -7.0V |
 | V+ to &#124;V-&#124; (Note 1) ................................................................+13V |
-| V L to GND..............................................................-0.3V to +6.0V             |
-| Input Voltages                                                                                     |
-| T_IN_, FORCEON, FORCEOFF to GND.....-0.3V to (V L + 0.3V)                                          |
-| R_IN_ to GND...................................................................±25V                |
-| Output Voltages                                                                                    |
-| T_OUT to GND...............................................................±13.2V                  |
-| R_OUT INVALID to GND............................-0.3V to (V L + 0.3V)                              |
-| INVALID to GND..........................................-0.3V to (V CC +0.3V)                      |
+| V L to GND..............................................................-0.3V to +6.0V |
+| Input Voltages |
+| T_IN_, FORCEON, FORCEOFF to GND.....-0.3V to (V L + 0.3V) |
+| R_IN_ to GND...................................................................±25V |
+| Output Voltages |
+| T_OUT to GND...............................................................±13.2V |
+| R_OUT INVALID to GND............................-0.3V to (V L + 0.3V) |
+| INVALID to GND..........................................-0.3V to (V CC +0.3V) |
 
-| Short-Circuit Duration T _ OUT to GND........................Continuous                                                    |
-|----------------------------------------------------------------------------------------------------------------------------|
-| Continuous Power Dissipation (T A = +70°C)                                                                                 |
-| 6 ✕ 5 UCSP (derate 10.1mW/°C above T A = +70°C)...805mW                                                                    |
-| 6 ✕ 5 WLP (derate 20mW/°C above T A = +70°C)............1.6W                                                               |
-| Operating Temperature Range ...........................-40°C to +85°C                                                      |
-| Junction Temperature......................................................+150°C                                           |
-| Storage Temperature Range.............................-65°C to +150°C                                                      |
+| Short-Circuit Duration T _ OUT to GND........................Continuous |
+| - |
+| Continuous Power Dissipation (T A = +70°C) |
+| 6 ✕ 5 UCSP (derate 10.1mW/°C above T A = +70°C)...805mW |
+| 6 ✕ 5 WLP (derate 20mW/°C above T A = +70°C)............1.6W |
+| Operating Temperature Range ...........................-40°C to +85°C |
+| Junction Temperature......................................................+150°C |
+| Storage Temperature Range.............................-65°C to +150°C |
 | Bump Temperature (Soldering) (Note 2) Infrared (15s) ...............................................................+200°C |
-| Vapor Phase (20s) .......................................................+215°C                                            |
+| Vapor Phase (20s) .......................................................+215°C |
 
 Note 1: V+ and V- can have maximum magnitudes of 7V, but their absolute difference cannot exceed 13V.
 
@@ -100,26 +100,26 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = +2.5V to +5.5V, VL = +1.65V to +5.5V, C1-C4 = 0.1µF, tested at +3.3V ±10%, TA = TMIN to TMAX. Typical values are at TA = +25°C, unless otherwise noted.) (Note 3)
 
-| PARAMETER                                  | SYMBOL             | CONDITIONS                                                   | MIN                | TYP                | MAX                | UNITS              |
-|--------------------------------------------|--------------------|--------------------------------------------------------------|--------------------|--------------------|--------------------|--------------------|
-| DC CHARACTERISTICS                         | DC CHARACTERISTICS | DC CHARACTERISTICS                                           | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS |
-| V L Input Voltage Range                    | V L                |                                                              | 1.65               |                    | V CC + 0.3         | V                  |
-| V CC Supply Current, AutoShutdown          | I CC               | FORCEON = GND FORCEOFF = V L , all R IN open                 |                    |                    | 10                 | µA                 |
-| V CC Supply Current, AutoShutdown          | I CC               | FORCEOFF = GND                                               |                    |                    | 10                 | µA                 |
-| V CC Supply Current, AutoShutdown          | I CC               | FORCEON, FORCEOFF floating                                   |                    |                    | 1                  | mA                 |
-| V CC Supply Current, AutoShutdown Disabled | I CC               | FORCEON = FORCEOFF = V L no load                             | 0.3                |                    | 1                  | mA                 |
-| V L Supply Current                         | I L                | FORCEON or FORCEOFF = GND, V CC = V L =+5V                   | 85                 |                    |                    | µA                 |
-| V L Supply Current                         | I L                | FORCEON, FORCEOFF floating                                   |                    | 1                  |                    | µA                 |
-| LOGIC INPUTS                               | LOGIC INPUTS       | LOGIC INPUTS                                                 | LOGIC INPUTS       | LOGIC INPUTS       | LOGIC INPUTS       | LOGIC INPUTS       |
-| Pullup Currents                            |                    | FORCEON, FORCEOFF to V L                                     | 20                 |                    |                    | µA                 |
-| Input Logic Low                            |                    | T_IN, FORCEON, FORCEOFF                                      |                    |                    | 0.4                | V                  |
-| Input Logic High                           |                    | T_IN, FORCEON, FORCEOFF                                      | 0.66 ✕ V           | L                  |                    | V                  |
-| Transmitter Input Hysteresis               |                    |                                                              | 0.5                |                    |                    | V                  |
-| Input Leakage Current                      |                    | T_IN                                                         |                    | ±0.01              | ±1                 | µA                 |
-| RECEIVER OUTPUTS                           | RECEIVER OUTPUTS   | RECEIVER OUTPUTS                                             | RECEIVER OUTPUTS   | RECEIVER OUTPUTS   | RECEIVER OUTPUTS   | RECEIVER OUTPUTS   |
-| Output Leakage Currents                    |                    | R_OUT, receivers disabled, FORCEOFF = GND or in AutoShutdown |                    |                    | ±10                | µA                 |
-| Output Voltage Low                         |                    | I OUT = 0.8mA                                                |                    |                    | 0.4                | V                  |
-| Output Voltage High                        |                    | I OUT = -0.5mA                                               | V L - 0.4 V L      | - 0.1              |                    | V                  |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS |
+| V L Input Voltage Range | V L |  | 1.65 |  | V CC + 0.3 | V |
+| V CC Supply Current, AutoShutdown | I CC | FORCEON = GND FORCEOFF = V L , all R IN open |  |  | 10 | µA |
+| V CC Supply Current, AutoShutdown | I CC | FORCEOFF = GND |  |  | 10 | µA |
+| V CC Supply Current, AutoShutdown | I CC | FORCEON, FORCEOFF floating |  |  | 1 | mA |
+| V CC Supply Current, AutoShutdown Disabled | I CC | FORCEON = FORCEOFF = V L no load | 0.3 |  | 1 | mA |
+| V L Supply Current | I L | FORCEON or FORCEOFF = GND, V CC = V L =+5V | 85 |  |  | µA |
+| V L Supply Current | I L | FORCEON, FORCEOFF floating |  | 1 |  | µA |
+| LOGIC INPUTS | LOGIC INPUTS | LOGIC INPUTS | LOGIC INPUTS | LOGIC INPUTS | LOGIC INPUTS | LOGIC INPUTS |
+| Pullup Currents |  | FORCEON, FORCEOFF to V L | 20 |  |  | µA |
+| Input Logic Low |  | T_IN, FORCEON, FORCEOFF |  |  | 0.4 | V |
+| Input Logic High |  | T_IN, FORCEON, FORCEOFF | 0.66 ✕ V | L |  | V |
+| Transmitter Input Hysteresis |  |  | 0.5 |  |  | V |
+| Input Leakage Current |  | T_IN |  | ±0.01 | ±1 | µA |
+| RECEIVER OUTPUTS | RECEIVER OUTPUTS | RECEIVER OUTPUTS | RECEIVER OUTPUTS | RECEIVER OUTPUTS | RECEIVER OUTPUTS | RECEIVER OUTPUTS |
+| Output Leakage Currents |  | R_OUT, receivers disabled, FORCEOFF = GND or in AutoShutdown |  |  | ±10 | µA |
+| Output Voltage Low |  | I OUT = 0.8mA |  |  | 0.4 | V |
+| Output Voltage High |  | I OUT = -0.5mA | V L - 0.4 V L | - 0.1 |  | V |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -131,38 +131,38 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = +2.5V to +5.5V, VL = +1.65V to +5.5V, C1-C4 = 0.1µF, tested at +3.3V ±10%, TA = TMIN to TMAX. Typical values are at TA = +25°C, unless otherwise noted.) (Note 3)
 
-| PARAMETER                                               | SYMBOL   | CONDITIONS                                          |                                                   | MIN        | TYP   | MAX        | UNITS   |
-|---------------------------------------------------------|----------|-----------------------------------------------------|---------------------------------------------------|------------|-------|------------|---------|
-| RECEIVER INPUTS                                         |          |                                                     |                                                   |            |       |            |         |
-| Input Voltage Range                                     |          |                                                     |                                                   | -25        |       | +25        | V       |
-|                                                         |          | T A = +25°C                                         | V CC = +3.3V                                      | 0.6        | 1.2   |            | V       |
-| Input Threshold Low                                     |          | T A = +25°C                                         | V CC = +5.0V                                      | 0.8        | 1.7   |            | V       |
-| Input Threshold High                                    |          | T A = +25°C                                         | V CC = +3.3V                                      |            | 1.3   | 2.4        | V       |
-|                                                         |          |                                                     | V CC = +5.0V                                      |            | 1.8   | 2.4        |         |
-| Input Hysteresis Input Resistance                       |          |                                                     |                                                   | 3          | 0.5 5 | 7          | V k Ω   |
-| AUTO SHUTDOWN                                           |          |                                                     |                                                   |            |       |            |         |
-| Receiver Input Threshold to INVALID                     |          | Figure 3a                                           | Positive threshold                                |            |       | 2.7        | V       |
-| Output High                                             |          | Figure 3a                                           | Negative threshold                                | -2.7       |       |            | V       |
-| Receiver Input Threshold to INVALID Output Low          |          |                                                     |                                                   | -0.3       |       | 0.3        | V       |
-| Receiver Positive or Negative Threshold to INVALID High | t INVH   | V CC = +5.0V, Figure 3b                             |                                                   |            | 1     |            | µs      |
-| Receiver Positive or Negative Threshold to INVALID Low  | t INVL   | V CC = +5.0V, Figure 3b                             |                                                   |            | 30    |            | µs      |
-| Receiver Edge to Transmitters Enabled                   | t WU     | V CC = +5.0V, Figure 3b                             |                                                   |            | 100   |            | µs      |
-| INVALID OUTPUT                                          |          |                                                     |                                                   |            |       |            |         |
-| Output Voltage Low                                      |          | I OUT = 0.3mA                                       |                                                   |            |       | 0.4        | V       |
-| Output Voltage High                                     |          | I OUT = -0.5mA                                      |                                                   | V CC - 0.4 |       | V CC - 0.1 | V       |
-| TRANSMITTER OUTPUTS                                     |          |                                                     |                                                   |            |       |            |         |
-| V CC Mode Switch Point (V CC Falling)                   |          | T_OUT = ±5.0V to ±3.7V                              |                                                   | 2.85       |       | 3.1        | V       |
-| V CC Mode Switch Point (V CC Rising)                    |          | T_OUT = ±3.7V to ±5.0V                              |                                                   | 3.3        |       | 3.7        | V       |
-| V CC ModeSwitch Point Hysteresis                        |          |                                                     |                                                   |            | 400   |            | mV      |
-| Output Voltage Swing                                    |          | All transmitter outputs loaded with 3k Ω to ground. | V CC = +3.1V to +5.5V, V CC falling (T A = +25°C) | ±5         | ±5.4  |            | V       |
-| Output Voltage Swing                                    |          | All transmitter outputs loaded with 3k Ω to ground. | V CC = +2.5V to +3.1V, V CC rising                | ±3.7       |       |            | V       |
-| Output Resistance                                       |          | V CC = V+ = V- = 0, T_OUT                           | = ±2V                                             | 300        | 10M   |            | Ω       |
-| Output Short-Circuit Current                            |          |                                                     |                                                   |            |       | ±60        | mA      |
-| Output Leakage Current                                  |          | T_OUT = ±12V, transmitters                          | disabled                                          |            |       | ±25        | µA      |
-| ESD PROTECTION                                          |          |                                                     |                                                   |            |       |            |         |
-| R_IN, T_OUT                                             |          | Human Body Model                                    |                                                   |            | ±15   |            |         |
-| R_IN, T_OUT                                             |          | IEC 1000-4-2 Air-Gap                                | Discharge                                         |            | ±15   |            | kV      |
-| R_IN, T_OUT                                             |          | IEC 1000-4-2 Contact Discharge                      |                                                   |            | ±8    |            |         |
+| PARAMETER | SYMBOL | CONDITIONS |  | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| RECEIVER INPUTS |  |  |  |  |  |  |  |
+| Input Voltage Range |  |  |  | -25 |  | +25 | V |
+|  |  | T A = +25°C | V CC = +3.3V | 0.6 | 1.2 |  | V |
+| Input Threshold Low |  | T A = +25°C | V CC = +5.0V | 0.8 | 1.7 |  | V |
+| Input Threshold High |  | T A = +25°C | V CC = +3.3V |  | 1.3 | 2.4 | V |
+|  |  |  | V CC = +5.0V |  | 1.8 | 2.4 |  |
+| Input Hysteresis Input Resistance |  |  |  | 3 | 0.5 5 | 7 | V k Ω |
+| AUTO SHUTDOWN |  |  |  |  |  |  |  |
+| Receiver Input Threshold to INVALID |  | Figure 3a | Positive threshold |  |  | 2.7 | V |
+| Output High |  | Figure 3a | Negative threshold | -2.7 |  |  | V |
+| Receiver Input Threshold to INVALID Output Low |  |  |  | -0.3 |  | 0.3 | V |
+| Receiver Positive or Negative Threshold to INVALID High | t INVH | V CC = +5.0V, Figure 3b |  |  | 1 |  | µs |
+| Receiver Positive or Negative Threshold to INVALID Low | t INVL | V CC = +5.0V, Figure 3b |  |  | 30 |  | µs |
+| Receiver Edge to Transmitters Enabled | t WU | V CC = +5.0V, Figure 3b |  |  | 100 |  | µs |
+| INVALID OUTPUT |  |  |  |  |  |  |  |
+| Output Voltage Low |  | I OUT = 0.3mA |  |  |  | 0.4 | V |
+| Output Voltage High |  | I OUT = -0.5mA |  | V CC - 0.4 |  | V CC - 0.1 | V |
+| TRANSMITTER OUTPUTS |  |  |  |  |  |  |  |
+| V CC Mode Switch Point (V CC Falling) |  | T_OUT = ±5.0V to ±3.7V |  | 2.85 |  | 3.1 | V |
+| V CC Mode Switch Point (V CC Rising) |  | T_OUT = ±3.7V to ±5.0V |  | 3.3 |  | 3.7 | V |
+| V CC ModeSwitch Point Hysteresis |  |  |  |  | 400 |  | mV |
+| Output Voltage Swing |  | All transmitter outputs loaded with 3k Ω to ground. | V CC = +3.1V to +5.5V, V CC falling (T A = +25°C) | ±5 | ±5.4 |  | V |
+| Output Voltage Swing |  | All transmitter outputs loaded with 3k Ω to ground. | V CC = +2.5V to +3.1V, V CC rising | ±3.7 |  |  | V |
+| Output Resistance |  | V CC = V+ = V- = 0, T_OUT | = ±2V | 300 | 10M |  | Ω |
+| Output Short-Circuit Current |  |  |  |  |  | ±60 | mA |
+| Output Leakage Current |  | T_OUT = ±12V, transmitters | disabled |  |  | ±25 | µA |
+| ESD PROTECTION |  |  |  |  |  |  |  |
+| R_IN, T_OUT |  | Human Body Model |  |  | ±15 |  |  |
+| R_IN, T_OUT |  | IEC 1000-4-2 Air-Gap | Discharge |  | ±15 |  | kV |
+| R_IN, T_OUT |  | IEC 1000-4-2 Contact Discharge |  |  | ±8 |  |  |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -172,15 +172,15 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = +2.5V to +5.5V, VL = +1.65V to +5.5V, C1-C4 = 0.1µF, tested at +3.3V ±10%, TA = TMIN to TMAX. Typical values are at TA = +25°C, unless otherwise noted.) (Note 3)
 
-| PARAMETER                    | SYMBOL               | CONDITIONS                                               |   MIN TYP |   MAX | UNITS   |
-|------------------------------|----------------------|----------------------------------------------------------|-----------|-------|---------|
-| Maximum Data Rate            |                      | R L = 3k Ω , CL = 1000pF, one transmitter switching      |       250 |       | kbps    |
-| Receiver Propagation Delay   |                      | Receiver input to receiver output, CL = 150pF            |      0.15 |       | µ s     |
-| Receiver Output Enable-Time  |                      | V CC = V L = +5V                                         |       200 |       | ns      |
-| Receiver Output Disable-Time |                      | V CC = V L = +5V                                         |       200 |       | ns      |
-| Transmitter Skew             | &#124; t PHL - t PLH | &#124;                                                   |       100 |       | ns      |
-| Receiver Skew                | &#124; t PHL - t PLH | &#124;                                                   |        50 |       | ns      |
-| Transition Region Slew Rate  |                      | R L = 3k Ω to 7k Ω , CL = 150pF to 1000pF, T A = +25 ° C |         6 |    30 | V/ µ s  |
+| PARAMETER | SYMBOL | CONDITIONS | MIN TYP | MAX | UNITS |
+| - | - | - | - | - | - |
+| Maximum Data Rate |  | R L = 3k Ω , CL = 1000pF, one transmitter switching | 250 |  | kbps |
+| Receiver Propagation Delay |  | Receiver input to receiver output, CL = 150pF | 0.15 |  | µ s |
+| Receiver Output Enable-Time |  | V CC = V L = +5V | 200 |  | ns |
+| Receiver Output Disable-Time |  | V CC = V L = +5V | 200 |  | ns |
+| Transmitter Skew | &#124; t PHL - t PLH | &#124; | 100 |  | ns |
+| Receiver Skew | &#124; t PHL - t PLH | &#124; | 50 |  | ns |
+| Transition Region Slew Rate |  | R L = 3k Ω to 7k Ω , CL = 150pF to 1000pF, T A = +25 ° C | 6 | 30 | V/ µ s |
 
 Note 3: VCC must be greater than VL.
 
@@ -220,20 +220,20 @@ MAX3228E/28AE/29E/29AE toc05
 
 ## Pin Description
 
-| PIN                                    | PIN                                    |         |                                                                                                                                                                                           |
-|----------------------------------------|----------------------------------------|---------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MAX3228E/ MAX3228AE                    | MAX3229E/ MAX3229AE                    | NAME    | FUNCTION                                                                                                                                                                                  |
-| A1                                     | A1                                     | V CC    | Supply Voltage. +2.5V to +5.5V supply voltage                                                                                                                                             |
-| A2                                     | A2                                     | C2+     | Inverting Charge-Pump Capacitor Positive Terminal                                                                                                                                         |
-| A3                                     | A3                                     | C2-     | Inverting Charge-Pump Capacitor Negative Terminal                                                                                                                                         |
-| A4                                     | A4                                     | V-      | Negative Charge-Pump Output. -5.5V/-4.0V generated by charge pump.                                                                                                                        |
-| A5                                     | A5                                     | V L     | Logic Voltage Input. Logic-level input for receiver outputs and transmitter inputs. Connect V L to the system logic supply voltage or V CC if no logic supply is required.                |
-| A6, B6                                 | A6                                     | T_IN    | Transmitter Input(s)                                                                                                                                                                      |
-| B1                                     | B1                                     | V+      | Positive Charge-Pump Output. +5.5V/+4.0V generated by charge pump. If charge pump is generating +4.0V, the device has switched from RS-232 compliant to RS-232 compatible mode.           |
-| B2, B3, B4, C2, C3, C4, D2, D3, D4, D5 | B2, B3, B4, C2, C3, C4, D2, D3, D4, D5 | N.C.    | No Connection. The MAX3228AE/MAX3229AE are not populated with solder bumps at these locations. The MAX3228AE/MAX3229AE are populated with electrically isolated bumps at these locations. |
-| B5                                     | B5                                     | FORCEON | Active-High FORCEON Input. Drive FORCEON high to override automatic circuitry, keeping transmitters and charge pumps on. Pulls itself high internally if not connected.                   |
-| -                                      | B6, D6, E4, E6                         | N.C.    | No Connection. These locations are populated with solder bumps, but are electrically isolated.                                                                                            |
-| C1                                     | C1                                     | C1+     | Positive Regulated Charge-Pump Capacitor Positive Terminal                                                                                                                                |
+| PIN | PIN |  |  |
+| - | - | - | - |
+| MAX3228E/ MAX3228AE | MAX3229E/ MAX3229AE | NAME | FUNCTION |
+| A1 | A1 | V CC | Supply Voltage. +2.5V to +5.5V supply voltage |
+| A2 | A2 | C2+ | Inverting Charge-Pump Capacitor Positive Terminal |
+| A3 | A3 | C2- | Inverting Charge-Pump Capacitor Negative Terminal |
+| A4 | A4 | V- | Negative Charge-Pump Output. -5.5V/-4.0V generated by charge pump. |
+| A5 | A5 | V L | Logic Voltage Input. Logic-level input for receiver outputs and transmitter inputs. Connect V L to the system logic supply voltage or V CC if no logic supply is required. |
+| A6, B6 | A6 | T_IN | Transmitter Input(s) |
+| B1 | B1 | V+ | Positive Charge-Pump Output. +5.5V/+4.0V generated by charge pump. If charge pump is generating +4.0V, the device has switched from RS-232 compliant to RS-232 compatible mode. |
+| B2, B3, B4, C2, C3, C4, D2, D3, D4, D5 | B2, B3, B4, C2, C3, C4, D2, D3, D4, D5 | N.C. | No Connection. The MAX3228AE/MAX3229AE are not populated with solder bumps at these locations. The MAX3228AE/MAX3229AE are populated with electrically isolated bumps at these locations. |
+| B5 | B5 | FORCEON | Active-High FORCEON Input. Drive FORCEON high to override automatic circuitry, keeping transmitters and charge pumps on. Pulls itself high internally if not connected. |
+| - | B6, D6, E4, E6 | N.C. | No Connection. These locations are populated with solder bumps, but are electrically isolated. |
+| C1 | C1 | C1+ | Positive Regulated Charge-Pump Capacitor Positive Terminal |
 
 <!-- image -->
 
@@ -243,25 +243,25 @@ MAX3228E/28AE/29E/29AE toc05
 
 ## Pin Description (continued)
 
-| PIN                 | PIN                 |          |                                                                                                                                                                                                                  |
-|---------------------|---------------------|----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MAX3228E/ MAX3228AE | MAX3229E/ MAX3229AE | NAME     | FUNCTION                                                                                                                                                                                                         |
-| C5                  | C5                  | FORCEOFF | Active-Low FORCEOFF Input. Drive FORCEOFF low to shut down transmitters, receivers, and on-board charge pump. This overrides all automatic circuitry and FORCEON. Pulls itself high internally if not connected. |
-| C6, D6              | C6                  | R_OUT    | Receiver Output(s)                                                                                                                                                                                               |
-| D1                  | D1                  | C1-      | Positive Regulated Charge-Pump Capacitor Negative Terminal                                                                                                                                                       |
-| E1                  | E1                  | GND      | Ground                                                                                                                                                                                                           |
-| E2                  | E2                  | INVALID  | Valid Signal Detector Output. INVALID is enabled low if no valid RS-232 level is present on any receiver input.                                                                                                  |
-| E3, E4              | E3                  | T_OUT    | RS-232 Transmitter Output(s)                                                                                                                                                                                     |
-| E5, E6              | E5                  | R_IN     | RS-232 Receiver Input(s)                                                                                                                                                                                         |
+| PIN | PIN |  |  |
+| - | - | - | - |
+| MAX3228E/ MAX3228AE | MAX3229E/ MAX3229AE | NAME | FUNCTION |
+| C5 | C5 | FORCEOFF | Active-Low FORCEOFF Input. Drive FORCEOFF low to shut down transmitters, receivers, and on-board charge pump. This overrides all automatic circuitry and FORCEON. Pulls itself high internally if not connected. |
+| C6, D6 | C6 | R_OUT | Receiver Output(s) |
+| D1 | D1 | C1- | Positive Regulated Charge-Pump Capacitor Negative Terminal |
+| E1 | E1 | GND | Ground |
+| E2 | E2 | INVALID | Valid Signal Detector Output. INVALID is enabled low if no valid RS-232 level is present on any receiver input. |
+| E3, E4 | E3 | T_OUT | RS-232 Transmitter Output(s) |
+| E5, E6 | E5 | R_IN | RS-232 Receiver Input(s) |
 
 ## Table 1. Operating Supply Options
 
-| SYSTEM SUPPLY (V)                     | V CC (V)     | V L (V)                  | RS-232 MODE          |
-|---------------------------------------|--------------|--------------------------|----------------------|
-| 1 Li+ Cell                            | +2.4 to +4.2 | Regulated System Voltage | Compliant/Compatible |
-| 3 NiCad/NiMh Cells                    | +2.4 to +3.8 | Regulated System Voltage | Compliant/Compatible |
-| Regulated Voltage Only (V CC falling) | +3.0 to +5.5 | +3.0 to +5.5             | Compliant            |
-| Regulated Voltage Only (V CC falling) | +2.5 to +3.0 | +2.5 to +3.0             | Compatible           |
+| SYSTEM SUPPLY (V) | V CC (V) | V L (V) | RS-232 MODE |
+| - | - | - | - |
+| 1 Li+ Cell | +2.4 to +4.2 | Regulated System Voltage | Compliant/Compatible |
+| 3 NiCad/NiMh Cells | +2.4 to +3.8 | Regulated System Voltage | Compliant/Compatible |
+| Regulated Voltage Only (V CC falling) | +3.0 to +5.5 | +3.0 to +5.5 | Compliant |
+| Regulated Voltage Only (V CC falling) | +2.5 to +3.0 | +2.5 to +3.0 | Compatible |
 
 ## Detailed Description
 
@@ -357,10 +357,10 @@ Unlike other RS-232 interface devices, where the receiver outputs swing between 
 
 ## Table 2. Power-On Default States
 
-| PIN NAME   | POWER-ON DEFAULT   | MECHANISM       |
-|------------|--------------------|-----------------|
-| FORCEON    | High               | Internal pullup |
-| FORCEOFF   | High               | Internal pullup |
+| PIN NAME | POWER-ON DEFAULT | MECHANISM |
+| - | - | - |
+| FORCEON | High | Internal pullup |
+| FORCEOFF | High | Internal pullup |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -368,12 +368,12 @@ Unlike other RS-232 interface devices, where the receiver outputs swing between 
 
 ## Table 3. Output Control Truth Table
 
-| TRANSCEIVER STATUS              | FORCEON   | FORCEOFF   | RECEIVER STATUS   | INVALID   |
-|---------------------------------|-----------|------------|-------------------|-----------|
-| Shutdown (AutoShutdown)         | Low       | High       | High-Z            | L         |
-| Shutdown (Forced Off)           | X         | Low        | High-Z            | †         |
-| Normal Operation (Forced On)    | High      | High       | Active            | †         |
-| Normal Operation (AutoShutdown) | Low       | High       | Active            | H         |
+| TRANSCEIVER STATUS | FORCEON | FORCEOFF | RECEIVER STATUS | INVALID |
+| - | - | - | - | - |
+| Shutdown (AutoShutdown) | Low | High | High-Z | L |
+| Shutdown (Forced Off) | X | Low | High-Z | † |
+| Normal Operation (Forced On) | High | High | Active | † |
+| Normal Operation (AutoShutdown) | Low | High | Active | H |
 
 X = Don't care.
 
@@ -451,12 +451,12 @@ In most circumstances, a 0.1µF VCC bypass capacitor is adequate. In application
 
 ## Table 4. Required Capacitor Values
 
-| V CC (V)   |   C1, CBYPASS (µF) |   C2, C3, C4 (µF) |
-|------------|--------------------|-------------------|
-| 2.5 to 3.0 |               0.22 |              0.22 |
-| 3.0 to 3.6 |                0.1 |               0.1 |
-| 4.5 to 5.5 |              0.047 |              0.33 |
-| 3.0 to 5.5 |               0.22 |                 1 |
+| V CC (V) | C1, CBYPASS (µF) | C2, C3, C4 (µF) |
+| - | - | - |
+| 2.5 to 3.0 | 0.22 | 0.22 |
+| 3.0 to 3.6 | 0.1 | 0.1 |
+| 4.5 to 5.5 | 0.047 | 0.33 |
+| 3.0 to 5.5 | 0.22 | 1 |
 
 <!-- image -->
 
@@ -500,16 +500,16 @@ Figure 10. Loopback Test Result at 250kbps
 
 Table 2. Reliability Test Data
 
-| TEST                            | CONDITIONS                              | DURATION               | NO. OF FAILURES PER SAMPLE SIZE   |
-|---------------------------------|-----------------------------------------|------------------------|-----------------------------------|
-| Temperature Cycle               | -35 ° C to +85 ° C, -40 ° C to +100 ° C | 150 cycles, 900 cycles | 0/10, 0/200                       |
-| Operating Life                  | T A = +70 ° C                           | 240hr                  | 0/10                              |
-| Moisture Resistance             | +20 ° C to +60 ° C, 90% RH              | 240hr                  | 0/10                              |
-| Low-Temperature Storage         | -20 ° C                                 | 240hr                  | 0/10                              |
-| Low-Temperature Operational     | -10 ° C                                 | 24hr                   | 0/10                              |
-| Solderability                   | 8hr steam age                           | -                      | 0/15                              |
-| ESD                             | ± 2000V, Human Body Model               | -                      | 0/5                               |
-| High-Temperature Operating Life | T J = +150 ° C                          | 168hr                  | 0/45                              |
+| TEST | CONDITIONS | DURATION | NO. OF FAILURES PER SAMPLE SIZE |
+| - | - | - | - |
+| Temperature Cycle | -35 ° C to +85 ° C, -40 ° C to +100 ° C | 150 cycles, 900 cycles | 0/10, 0/200 |
+| Operating Life | T A = +70 ° C | 240hr | 0/10 |
+| Moisture Resistance | +20 ° C to +60 ° C, 90% RH | 240hr | 0/10 |
+| Low-Temperature Storage | -20 ° C | 240hr | 0/10 |
+| Low-Temperature Operational | -10 ° C | 24hr | 0/10 |
+| Solderability | 8hr steam age | - | 0/15 |
+| ESD | ± 2000V, Human Body Model | - | 0/5 |
+| High-Temperature Operating Life | T J = +150 ° C | 168hr | 0/45 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -545,10 +545,10 @@ Package Information .
 
 For the latest package outline information and land patterns, go to www.maxim-ic.com/packages
 
-| PACKAGE TYPE   | PACKAGE CODE   | DOCUMENT NO.   |
-|----------------|----------------|----------------|
-| 6 x 5 UCSP     | B30-2          | 21-0123        |
-| 6 x 5 WLP      | W302A3-2       | 21-0016        |
+| PACKAGE TYPE | PACKAGE CODE | DOCUMENT NO. |
+| - | - | - |
+| 6 x 5 UCSP | B30-2 | 21-0123 |
+| 6 x 5 WLP | W302A3-2 | 21-0016 |
 
 15
 
@@ -556,11 +556,11 @@ For the latest package outline information and land patterns, go to www.maxim-ic
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                         | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------|-----------------|
-|                 0 | 8/01            | Initial release                     | -               |
-|                 1 | 5/04            | Changed output voltage swing spec   | 3               |
-|                 2 | 10/08           | Addition of lead-free WLP packaging | 1, 5, 6, 7, 15  |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/01 | Initial release | - |
+| 1 | 5/04 | Changed output voltage swing spec | 3 |
+| 2 | 10/08 | Addition of lead-free WLP packaging | 1, 5, 6, 7, 15 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

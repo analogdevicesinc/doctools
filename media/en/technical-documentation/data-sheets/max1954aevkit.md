@@ -9,17 +9,17 @@ The EV kit comes fully assembled and tested.
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C1            |     1 | 22µF, 16V X5R ceramic capacitor (1210) TDK C3225X5R1C226K               |
-| C2            |     1 | 0.22µF, 10V X7R ceramic capacitor (0603) Kemet C0603C224M8RAC           |
-| C3            |     1 | 1µF, 10V X7R ceramic capacitor (0603) TDK C1608X7R1A105K                |
-| C4            |     1 | 180µF, 2V, 9m Ω SP capacitor Panasonic EEFSX0D181R                      |
-| C5            |     0 | Not installed (0603)                                                    |
-| C6            |     1 | 18pF ± 5%, 50V C0H ceramic capacitor (0402) Taiyo Yuden UMK105CH180JW   |
-| C7            |     1 | 470pF ± 10%, 50V X7R ceramic capacitor (0402) Taiyo Yuden UMK105BJ471KW |
-| C8            |     1 | 0.1µF ± 10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ104KA |
-| C9            |     1 | 1500pF, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H152K             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 22µF, 16V X5R ceramic capacitor (1210) TDK C3225X5R1C226K |
+| C2 | 1 | 0.22µF, 10V X7R ceramic capacitor (0603) Kemet C0603C224M8RAC |
+| C3 | 1 | 1µF, 10V X7R ceramic capacitor (0603) TDK C1608X7R1A105K |
+| C4 | 1 | 180µF, 2V, 9m Ω SP capacitor Panasonic EEFSX0D181R |
+| C5 | 0 | Not installed (0603) |
+| C6 | 1 | 18pF ± 5%, 50V C0H ceramic capacitor (0402) Taiyo Yuden UMK105CH180JW |
+| C7 | 1 | 470pF ± 10%, 50V X7R ceramic capacitor (0402) Taiyo Yuden UMK105BJ471KW |
+| C8 | 1 | 0.1µF ± 10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ104KA |
+| C9 | 1 | 1500pF, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H152K |
 
 - ♦ Current-Mode Controller
 - ♦ 300kHz Fixed-Frequency PWM
@@ -36,26 +36,26 @@ The EV kit comes fully assembled and tested.
 
 ## Ordering Information
 
-| PART          | TEMP RANGE   | IC PACKAGE   |
-|---------------|--------------|--------------|
-| MAX1954AEVKIT | 0°C to +70°C | 10 µMAX      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1954AEVKIT | 0°C to +70°C | 10 µMAX |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|
-| C10           |     0 | Not installed (0603)                                                  |
-| D1            |     1 | Schottky diode (SOT23-F) Central Semiconductor CMPSH1-4               |
-| JU1, JU2      |     2 | 2-pin headers Sullins PTC36SAAN (36-pin strip, cut to size as needed) |
-| L1            |     1 | 2.7µH, 6.6A, 12m Ω inductor Coilcraft DO3316P-272HC                   |
-| N1            |     1 | Dual n-MOSFET 20V, 7.5A, 0.018 Ω (8-pin SO) Fairchild FDS6890A        |
-| R1            |     1 | 7.15k Ω ± 1% resistor (0603)                                          |
-| R2            |     1 | 8.06k Ω ± 1% resistor (0603)                                          |
-| R3            |     1 | 82k Ω ± 5% resistor (0603)                                            |
-| R4            |     1 | 2 Ω ± 5% resistor (0603)                                              |
-| R5            |     0 | Not installed (0603)                                                  |
-| U1            |     1 | MAX1954AEUB                                                           |
-| None          |     2 | Shunts                                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C10 | 0 | Not installed (0603) |
+| D1 | 1 | Schottky diode (SOT23-F) Central Semiconductor CMPSH1-4 |
+| JU1, JU2 | 2 | 2-pin headers Sullins PTC36SAAN (36-pin strip, cut to size as needed) |
+| L1 | 1 | 2.7µH, 6.6A, 12m Ω inductor Coilcraft DO3316P-272HC |
+| N1 | 1 | Dual n-MOSFET 20V, 7.5A, 0.018 Ω (8-pin SO) Fairchild FDS6890A |
+| R1 | 1 | 7.15k Ω ± 1% resistor (0603) |
+| R2 | 1 | 8.06k Ω ± 1% resistor (0603) |
+| R3 | 1 | 82k Ω ± 5% resistor (0603) |
+| R4 | 1 | 2 Ω ± 5% resistor (0603) |
+| R5 | 0 | Not installed (0603) |
+| U1 | 1 | MAX1954AEUB |
+| None | 2 | Shunts |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -83,14 +83,14 @@ The MAX1954A application circuit is fully assembled and tested. Follow these ste
 
 ## Component Suppliers
 
-| SUPPLIER                | COMPONENT   | PHONE NUMBER   | WEBSITE               |
-|-------------------------|-------------|----------------|-----------------------|
-| Central Semiconductor   | Diodes      | 516-435-1110   | www.centralsemi.com   |
-| Coilcraft               | Inductors   | 800-322-2645   | www.coilcraft.com     |
-| Fairchild Semiconductor | MOSFETs     | 408-721-2181   | www.fairchildsemi.com |
-| Kemet                   | Capacitors  | 864-963-6300   | www.kemet.com         |
-| Taiyo Yuden             | Capacitors  | 408-573-4150   | www.t-yuden.com       |
-| TDK                     | Capacitors  | 81-3-5201-7200 | www.component.tdk.com |
+| SUPPLIER | COMPONENT | PHONE NUMBER | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | Diodes | 516-435-1110 | www.centralsemi.com |
+| Coilcraft | Inductors | 800-322-2645 | www.coilcraft.com |
+| Fairchild Semiconductor | MOSFETs | 408-721-2181 | www.fairchildsemi.com |
+| Kemet | Capacitors | 864-963-6300 | www.kemet.com |
+| Taiyo Yuden | Capacitors | 408-573-4150 | www.t-yuden.com |
+| TDK | Capacitors | 81-3-5201-7200 | www.component.tdk.com |
 
 Note: Indicate you are using the MAX1954A when contacting these manufacturers.
 

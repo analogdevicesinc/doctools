@@ -43,32 +43,32 @@ Ordering Information and Typical Operating Circuit appears at end of data sheet.
 
 ## Absolute Maximum Ratings
 
-| (All voltages referenced to GND.)                                                                                          |
-|----------------------------------------------------------------------------------------------------------------------------|
-| IN............................................................................ 0.3V to +30V                                |
-| OUT........................................................... -0.3V to +(IN + 0.3V)                                       |
-| V CC , EN , ACOK , CD+, CD- .................................... -0.3V to +6V                                              |
+| (All voltages referenced to GND.) |
+| - |
+| IN............................................................................ 0.3V to +30V |
+| OUT........................................................... -0.3V to +(IN + 0.3V) |
+| V CC , EN , ACOK , CD+, CD- .................................... -0.3V to +6V |
 | Continuous Power Dissipation (T A = +70°C) for multilayer board: 8-Pin TDFN (derate 16.7mW/°C above +70°C) ........ 1333mW |
 
 ## Overvoltage-Protection Controller with USB ESD Protection
 
-| Operating Temperature Range ........................... -40°C to +85°C           |
-|----------------------------------------------------------------------------------|
+| Operating Temperature Range ........................... -40°C to +85°C |
+| - |
 | Junction Temperature......................................................+150°C |
-| Storage Temperature Range ............................ -65°C to +150°C           |
-| Lead Temperature (soldering) ......................................... +300°C    |
+| Storage Temperature Range ............................ -65°C to +150°C |
+| Lead Temperature (soldering) ......................................... +300°C |
 
 Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanent damage to the device. These are stress ratings only, and functional operation of the device at these or any other conditions beyond those indicated in the operational sections of the specifications is not implied. Exposure to absolute maximum rating conditions for extended periods may affect device reliability.
 
 ## Package Information
 
-| PACKAGE TYPE: 8 TDFN                 | PACKAGE TYPE: 8 TDFN                 |
-|--------------------------------------|--------------------------------------|
-| Package Code                         | T823-1                               |
-| Outline Number                       | 21-0174                              |
+| PACKAGE TYPE: 8 TDFN | PACKAGE TYPE: 8 TDFN |
+| - | - |
+| Package Code | T823-1 |
+| Outline Number | 21-0174 |
 | THERMAL RESISTANCE, FOUR-LAYER BOARD | THERMAL RESISTANCE, FOUR-LAYER BOARD |
-| Junction to Ambient (θ JA )          | 60.0°C/W                             |
-| Junction to Case (θ JC )             | 10.8°C/W                             |
+| Junction to Ambient (θ JA ) | 60.0°C/W |
+| Junction to Case (θ JC ) | 10.8°C/W |
 
 Package thermal resistances were obtained using the method described in JEDEC specification JESD51-7, using a four-layer board. For detailed information on package thermal considerations, refer to www.maximintegrated.com/thermal-tutorial .
 
@@ -78,25 +78,25 @@ For the latest package outline information and land patterns (footprints), go to
 
 (V IN  = +2.2V to +28V, T A = -40°C to +85°C, unless otherwise noted. Typical values are at V IN  = +5V and T A = +25°C.)
 
-| PARAMETER                          | SYMBOL   | CONDITIONS                         | CONDITIONS                         |   MIN |   TYP |   MAX | UNITS   |
-|------------------------------------|----------|------------------------------------|------------------------------------|-------|-------|-------|---------|
-| ANALOG SWITCH                      |          |                                    |                                    |       |       |       |         |
-| Input-Voltage Range                | V IN     |                                    |                                    |   2.2 |       |    28 | V       |
-| V CC Input Voltage                 | V CC     |                                    |                                    |       |       |   5.5 | V       |
-| Input Supply Current               | I IN     | EN = 0V, V IN > V UVLO             | EN = 0V, V IN > V UVLO             |       |    60 |   150 | µA      |
-| Input Supply Current               | I IN     | EN = 5V, V IN > V UVLO             | EN = 5V, V IN > V UVLO             |       |    50 |   100 | µA      |
-| UVLO Supply Current                | I UVLO   | V IN < V UVLO                      | V IN < V UVLO                      |       |       |    40 | µA      |
-| IN Undervoltage Lockout            | V UVLO   | (V IN falling)                     | MAX4987AE                          |   2.3 |       |       | V       |
-| IN Undervoltage Lockout            | V UVLO   | (V IN rising)                      | MAX4987AE                          |  2.35 |  2.55 |  2.75 | V       |
-| IN Undervoltage Lockout Hysteresis |          |                                    |                                    |       |     1 |       | %       |
-| Overvoltage Trip Level             | V OVLO   | (V IN rising)                      | (V IN rising)                      |  5.55 |  6.15 |  6.45 | V       |
-| Overvoltage Trip Level             | V OVLO   | (V IN falling)                     | (V IN falling)                     |   5.5 |       |       | V       |
-| IN Overvoltage Lockout Hysteresis  |          |                                    |                                    |       |     1 |       | %       |
-| Switch On-Resistance               | R ON     | V IN = 5V, I OUT = 500mA           | V IN = 5V, I OUT = 500mA           |       |   100 |   200 | mΩ      |
-| Overcurrent Protection Threshold   | I LIM    |                                    |                                    |   1.5 |       |   4.2 | A       |
-| Maximum Output Capacitance         |          | V IN = 5V, no overcurrent shutdown | V IN = 5V, no overcurrent shutdown |       |  1000 |       | µF      |
-| CD+ and CD- Leakage Current        | I LKG_CD | V CC = 5.5V, V CD_ = 0V, 3.3V      | V CC = 5.5V, V CD_ = 0V, 3.3V      |  -300 |       |  +300 | nA      |
-| CD+ and CD- Capacitance            | C CD     | f = 1MHz, V CD_ = 0.5 P-P          | f = 1MHz, V CD_ = 0.5 P-P          |       |     3 |       | pF      |
+| PARAMETER | SYMBOL | CONDITIONS | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| ANALOG SWITCH |  |  |  |  |  |  |  |
+| Input-Voltage Range | V IN |  |  | 2.2 |  | 28 | V |
+| V CC Input Voltage | V CC |  |  |  |  | 5.5 | V |
+| Input Supply Current | I IN | EN = 0V, V IN > V UVLO | EN = 0V, V IN > V UVLO |  | 60 | 150 | µA |
+| Input Supply Current | I IN | EN = 5V, V IN > V UVLO | EN = 5V, V IN > V UVLO |  | 50 | 100 | µA |
+| UVLO Supply Current | I UVLO | V IN < V UVLO | V IN < V UVLO |  |  | 40 | µA |
+| IN Undervoltage Lockout | V UVLO | (V IN falling) | MAX4987AE | 2.3 |  |  | V |
+| IN Undervoltage Lockout | V UVLO | (V IN rising) | MAX4987AE | 2.35 | 2.55 | 2.75 | V |
+| IN Undervoltage Lockout Hysteresis |  |  |  |  | 1 |  | % |
+| Overvoltage Trip Level | V OVLO | (V IN rising) | (V IN rising) | 5.55 | 6.15 | 6.45 | V |
+| Overvoltage Trip Level | V OVLO | (V IN falling) | (V IN falling) | 5.5 |  |  | V |
+| IN Overvoltage Lockout Hysteresis |  |  |  |  | 1 |  | % |
+| Switch On-Resistance | R ON | V IN = 5V, I OUT = 500mA | V IN = 5V, I OUT = 500mA |  | 100 | 200 | mΩ |
+| Overcurrent Protection Threshold | I LIM |  |  | 1.5 |  | 4.2 | A |
+| Maximum Output Capacitance |  | V IN = 5V, no overcurrent shutdown | V IN = 5V, no overcurrent shutdown |  | 1000 |  | µF |
+| CD+ and CD- Leakage Current | I LKG_CD | V CC = 5.5V, V CD_ = 0V, 3.3V | V CC = 5.5V, V CD_ = 0V, 3.3V | -300 |  | +300 | nA |
+| CD+ and CD- Capacitance | C CD | f = 1MHz, V CD_ = 0.5 P-P | f = 1MHz, V CD_ = 0.5 P-P |  | 3 |  | pF |
 
 │
 
@@ -104,29 +104,29 @@ For the latest package outline information and land patterns (footprints), go to
 
 (V IN  = +2.2V to +28V, T A = -40°C to +85°C, unless otherwise noted. Typical values are at V IN  = +5V and T A = +25°C.)
 
-| PARAMETER                       | SYMBOL                          | CONDITIONS                                                           | MIN TYP   |   MAX | UNITS   |
-|---------------------------------|---------------------------------|----------------------------------------------------------------------|-----------|-------|---------|
-| DIGITAL SIGNALS                 |                                 |                                                                      |           |       |         |
-| ACOK Output Low Voltage         | V OL                            | I SINK = 1mA                                                         |           |   0.4 | V       |
-| ACOK High-Leakage Current       |                                 | V ACOK = 5.5V, flag deasserted                                       |           |     1 | µA      |
-| EN Input-Voltage High           | V IH                            |                                                                      | 1.4       |       | V       |
-| EN Input-Voltage Low            | V IL                            |                                                                      |           |   0.4 | V       |
-| EN Input-Leakage Current        | I LEAK                          | V EN = 5.5V                                                          | -1        |    +1 | µA      |
-| TIMING CHARACTERISTICS (Note 1) | TIMING CHARACTERISTICS (Note 1) |                                                                      |           |       |         |
-| Debounce Time                   | t INDBC                         | Time from V UVLO < V IN < V OVLO to charge-pump enable               | 30        |       | ms      |
-| ACOK Assertion Time             | t ACOK                          | V UVLO < V IN < V OVLO , to ACOK low                                 | 30        |       | ms      |
-| Switch Turn-On Time             | t ON                            | V UVLO < V IN < V OVLO , R LOAD = 100Ω, from 10% to 90% of V OUT     | 3         |       | ms      |
-| Switch Turn-Off Time            | t OFF                           | V IN < V UVLO or V IN > V OVLO to internal switch off, R LOAD = 100Ω |           |    10 | µs      |
-| Current-Limit Turn-Off Time     | t BLANK                         | Overcurrent fault to internal switch off                             | 10        |       | µs      |
-| Autoretry Time                  | t RETRY                         | From overcurrent fault to internal switch turn-on                    | 30        |       | ms      |
-| THERMAL PROTECTION              |                                 |                                                                      |           |       |         |
-| Thermal Shutdown                | T SHDN                          |                                                                      | 150       |       | °C      |
-| Thermal-Shutdown Hysteresis     |                                 |                                                                      | 40        |       | °C      |
-| ESD PROTECTION                  |                                 |                                                                      |           |       |         |
-| CD+ and CD-                     |                                 | Human Body Model                                                     | ±15       |       | kV      |
-| CD+ and CD-                     |                                 | IEC61000-4-2 Air Gap                                                 | ±15       |       | kV      |
-| CD+ and CD-                     |                                 | IEC61000-4-2 Contact                                                 | ±6        |       | kV      |
-| All Other Pins                  |                                 | Human Body Model                                                     | ±12       |       | kV      |
+| PARAMETER | SYMBOL | CONDITIONS | MIN TYP | MAX | UNITS |
+| - | - | - | - | - | - |
+| DIGITAL SIGNALS |  |  |  |  |  |
+| ACOK Output Low Voltage | V OL | I SINK = 1mA |  | 0.4 | V |
+| ACOK High-Leakage Current |  | V ACOK = 5.5V, flag deasserted |  | 1 | µA |
+| EN Input-Voltage High | V IH |  | 1.4 |  | V |
+| EN Input-Voltage Low | V IL |  |  | 0.4 | V |
+| EN Input-Leakage Current | I LEAK | V EN = 5.5V | -1 | +1 | µA |
+| TIMING CHARACTERISTICS (Note 1) | TIMING CHARACTERISTICS (Note 1) |  |  |  |  |
+| Debounce Time | t INDBC | Time from V UVLO < V IN < V OVLO to charge-pump enable | 30 |  | ms |
+| ACOK Assertion Time | t ACOK | V UVLO < V IN < V OVLO , to ACOK low | 30 |  | ms |
+| Switch Turn-On Time | t ON | V UVLO < V IN < V OVLO , R LOAD = 100Ω, from 10% to 90% of V OUT | 3 |  | ms |
+| Switch Turn-Off Time | t OFF | V IN < V UVLO or V IN > V OVLO to internal switch off, R LOAD = 100Ω |  | 10 | µs |
+| Current-Limit Turn-Off Time | t BLANK | Overcurrent fault to internal switch off | 10 |  | µs |
+| Autoretry Time | t RETRY | From overcurrent fault to internal switch turn-on | 30 |  | ms |
+| THERMAL PROTECTION |  |  |  |  |  |
+| Thermal Shutdown | T SHDN |  | 150 |  | °C |
+| Thermal-Shutdown Hysteresis |  |  | 40 |  | °C |
+| ESD PROTECTION |  |  |  |  |  |
+| CD+ and CD- |  | Human Body Model | ±15 |  | kV |
+| CD+ and CD- |  | IEC61000-4-2 Air Gap | ±15 |  | kV |
+| CD+ and CD- |  | IEC61000-4-2 Contact | ±6 |  | kV |
+| All Other Pins |  | Human Body Model | ±12 |  | kV |
 
 Note 1:
 
@@ -166,17 +166,17 @@ NORMALIZED UVLO THRESHOLD vs. TEMPERATURE
 
 ## Pin Description
 
-| PIN   | NAME   | FUNCTION                                                                                                                                                                                                                |
-|-------|--------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1     | IN     | Voltage Input. Bypass IN with a 1μF ceramic capacitor as close to the device as possible to obtain ±15kV HBM ESD protection. No capacitor required to obtain ±2kV HBM ESD protection.                                   |
-| 2     | CD+    | USB Data Line                                                                                                                                                                                                           |
-| 3     | GND    | Ground                                                                                                                                                                                                                  |
-| 4     | CD-    | USB Data Line                                                                                                                                                                                                           |
-| 5     | V CC   | Positive Supply-Voltage Input. V CC is required only when USB signals are present.                                                                                                                                      |
-| 6     | EN     | Enable Active-Low Input. Drive EN low to enable the switch. Drive EN high to disable the switch.                                                                                                                        |
-| 7     | ACOK   | Open-Drain Adapter-Voltage Indicator Output. ACOK is driven low after the V IN voltage is stable between UVLO and OVLO for 30ms (typ). Connect a pullup resistor from ACOK to the logic I/O voltage of the host system. |
-| 8     | OUT    | Output Voltage. Output of internal switch.                                                                                                                                                                              |
-| EP    | EP     | Exposed Pad. Connect exposed pad to ground. Do not use EP as a sole ground connection.                                                                                                                                  |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | IN | Voltage Input. Bypass IN with a 1μF ceramic capacitor as close to the device as possible to obtain ±15kV HBM ESD protection. No capacitor required to obtain ±2kV HBM ESD protection. |
+| 2 | CD+ | USB Data Line |
+| 3 | GND | Ground |
+| 4 | CD- | USB Data Line |
+| 5 | V CC | Positive Supply-Voltage Input. V CC is required only when USB signals are present. |
+| 6 | EN | Enable Active-Low Input. Drive EN low to enable the switch. Drive EN high to disable the switch. |
+| 7 | ACOK | Open-Drain Adapter-Voltage Indicator Output. ACOK is driven low after the V IN voltage is stable between UVLO and OVLO for 30ms (typ). Connect a pullup resistor from ACOK to the logic I/O voltage of the host system. |
+| 8 | OUT | Output Voltage. Output of internal switch. |
+| EP | EP | Exposed Pad. Connect exposed pad to ground. Do not use EP as a sole ground connection. |
 
 │
 
@@ -282,9 +282,9 @@ Figure 5. IEC 61000-4-2 ESD Test Model
 
 ## Ordering Information
 
-| PART           | PIN- PACKAGE   | TOP MARK   | PACKAGE CODE   |   UVLO (V) |   OVLO (V) | OVERCURRENT MODE   |
-|----------------|----------------|------------|----------------|------------|------------|--------------------|
-| MAX4987AE ETA+ | 8 TDFN-EP*     | AAI        | T823-1         |       2.55 |       6.15 | Autoretry          |
+| PART | PIN- PACKAGE | TOP MARK | PACKAGE CODE | UVLO (V) | OVLO (V) | OVERCURRENT MODE |
+| - | - | - | - | - | - | - |
+| MAX4987AE ETA+ | 8 TDFN-EP* | AAI | T823-1 | 2.55 | 6.15 | Autoretry |
 
 Note: All devices are specified over the -40°C to +85°C operating temperature range.
 
@@ -318,10 +318,10 @@ E
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                      | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------|-----------------|
-|                 0 | 11/07           | Initial release                  | -               |
-|                 1 | 4/19            | Removed all MAX4987BE references | 1-9             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/07 | Initial release | - |
+| 1 | 4/19 | Removed all MAX4987BE references | 1-9 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

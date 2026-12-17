@@ -3,13 +3,13 @@
 
 The MAX9485 evaluation kit (EV kit) evaluates the MAX9485, a programmable multiple-output clock generator.  The  EV  kit  provides  a  fixed  27MHz  reference clock output, CLK0, and two buffered clock outputs, CLK1 and CLK2. The output frequency is 256, 384, or 768 times the chosen sampling frequency selected through an I 2 C interface or hardwire pins. The sampling frequencies are 12kHz, 32kHz, 44.1kHz, 48kHz, 64kHz, 88.2kHz, and 96kHz. The EV kit operates from a single 3.3V power supply.
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                                                       |
-|--------------------------|-------|---------------------------------------------------------------------------------------------------|
-| C1, C2, C3               |     3 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) Taiyo Yuden JMK212BJ106MG TDK C2012X5R0J106M        |
-| C4, C5, C6, C9, C10, C11 |     6 | 0.01µF ±10%, 16V X7R ceramic capacitors (0402) Taiyo Yuden EMK105BJ103K or Murata GRM36X7R103K016 |
-| C7, C8, C17, C18, C19    |     0 | Not installed, ceramic capacitors (0402)                                                          |
-| C12, C13, C14            |     3 | 0.001µF ±10%, 50V X7R ceramic capacitors (0402) TDK C1005X7R1H102K                                |
-| C15, C16                 |     2 | 4.0pF ±0.25pF, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H4R0CT                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) Taiyo Yuden JMK212BJ106MG TDK C2012X5R0J106M |
+| C4, C5, C6, C9, C10, C11 | 6 | 0.01µF ±10%, 16V X7R ceramic capacitors (0402) Taiyo Yuden EMK105BJ103K or Murata GRM36X7R103K016 |
+| C7, C8, C17, C18, C19 | 0 | Not installed, ceramic capacitors (0402) |
+| C12, C13, C14 | 3 | 0.001µF ±10%, 50V X7R ceramic capacitors (0402) TDK C1005X7R1H102K |
+| C15, C16 | 2 | 4.0pF ±0.25pF, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H4R0CT |
 
 <!-- image -->
 
@@ -22,33 +22,33 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX9485EVKIT | 0 o C to +70 o C | 20 TSSOP     |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX9485EVKIT | 0 o C to +70 o C | 20 TSSOP |
 
 ## Component List
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                                           |
-|-------------------------|-------|---------------------------------------------------------------------------------------|
-| C20                     |     0 | Not installed, ceramic capacitor (0603)                                               |
-| JU1-JU8                 |     8 | 3-pin headers                                                                         |
-| JU9, JU10, JU11         |     3 | 2-pin headers                                                                         |
-| R1                      |     0 | Not installed, resistor (0402)                                                        |
-| U1                      |     1 | MAX9485EUP (20-pin TSSOP)                                                             |
-| INPUT, CLK0, CLK1, CLK2 |     4 | SMA edge-mount connectors                                                             |
-| Y1                      |     1 | Through-hole crystal resonator (with 14pF load capacitance) Ecliptek ECX-5527-27.000M |
-| Y2                      |     0 | Not installed, SMD crystal resonator                                                  |
-| -                       |     8 | Shunts                                                                                |
-| -                       |     1 | MAX9485 PC board                                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C20 | 0 | Not installed, ceramic capacitor (0603) |
+| JU1-JU8 | 8 | 3-pin headers |
+| JU9, JU10, JU11 | 3 | 2-pin headers |
+| R1 | 0 | Not installed, resistor (0402) |
+| U1 | 1 | MAX9485EUP (20-pin TSSOP) |
+| INPUT, CLK0, CLK1, CLK2 | 4 | SMA edge-mount connectors |
+| Y1 | 1 | Through-hole crystal resonator (with 14pF load capacitance) Ecliptek ECX-5527-27.000M |
+| Y2 | 0 | Not installed, SMD crystal resonator |
+| - | 8 | Shunts |
+| - | 1 | MAX9485 PC board |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| Ecliptek    | 800-433-1280 | 714-433-1234 | www.ecliptek.com      |
-| Murata      | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Ecliptek | 800-433-1280 | 714-433-1234 | www.ecliptek.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note:
 
@@ -104,25 +104,25 @@ To use an external clock as reference input, remove the crystal on the board (Y1
 
 ## Table 1. JU6 Function (MODE)
 
-| SHUNT LOCATION         | MODE PIN          | OPERATING MODE   |
-|------------------------|-------------------|------------------|
-| Pins 1 and 2 (default) | Connected to DVDD | Hardwire mode    |
-| Pins 2 and 3           | Connected to GND  | Software mode    |
+| SHUNT LOCATION | MODE PIN | OPERATING MODE |
+| - | - | - |
+| Pins 1 and 2 (default) | Connected to DVDD | Hardwire mode |
+| Pins 2 and 3 | Connected to GND | Software mode |
 
 ## Table 2. JU7 Function ( RST )
 
-| SHUNT LOCATION         | RST PIN           | CHIP RESET FUNCTION             |
-|------------------------|-------------------|---------------------------------|
+| SHUNT LOCATION | RST PIN | CHIP RESET FUNCTION |
+| - | - | - |
 | Pins 1 and 2 (default) | Connected to DVDD | On-chip internal power-on reset |
-| Pins 2 and 3           | Connected to GND  | External reset                  |
+| Pins 2 and 3 | Connected to GND | External reset |
 
 ## Table 3. JU8 Function (TUN)
 
-| SHUNT LOCATION         | TUN PIN                                                              |
-|------------------------|----------------------------------------------------------------------|
-| Pins 1 and 2 (default) | TUN = DVDD.                                                          |
-| Pins 2 and 3           | TUN = 0.0V.                                                          |
-| Not installed          | To tune VCO frequency, apply a 0.0V to 3.0V power supply to TUN pad. |
+| SHUNT LOCATION | TUN PIN |
+| - | - |
+| Pins 1 and 2 (default) | TUN = DVDD. |
+| Pins 2 and 3 | TUN = 0.0V. |
+| Not installed | To tune VCO frequency, apply a 0.0V to 3.0V power supply to TUN pad. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -130,48 +130,48 @@ To use an external clock as reference input, remove the crystal on the board (Y1
 
 ## Table 4. JU1, JU2, and JU3 Functions
 
-| JU1                     | SAMPLING FREQUENCY   | JU3                    | SAMPLING RATE   | CLK1 AND CLK2 FREQUENCY (MHz)   | CLK1 AND CLK2 FREQUENCY (MHz)   | CLK1 AND CLK2 FREQUENCY (MHz)   | CLK1 AND CLK2 FREQUENCY (MHz)   | CLK1 AND CLK2 FREQUENCY (MHz)   | CLK1 AND CLK2 FREQUENCY (MHz)   |
-|-------------------------|----------------------|------------------------|-----------------|---------------------------------|---------------------------------|---------------------------------|---------------------------------|---------------------------------|---------------------------------|
-| JU1                     | f s (kHz)            |                        |                 | JU2                             | 256 x f s                       | JU2                             | 384 x f s                       | JU2                             | 768 x f s                       |
-| Any Setting             | 12                   | Not installed          | Standard        | Pins 2 and 3                    | 3.072                           | Pins 1 and 2                    | 4.608                           | Not installed                   | 9.126                           |
-| Pins 2 and 3            | 32                   | Pins 2 and 3           | Standard        | Pins 2 and 3                    | 8.1920                          | Pins 1 and 2                    | 12.2880                         | Not installed                   | 24.5760                         |
-| Pins 1 and 2            | 44.1                 | Pins 2 and 3           | Standard        | Pins 2 and 3                    | 11.2896                         | Pins 1 and 2                    | 16.9344                         | Not installed                   | 33.8688                         |
-| Not installed           | 48                   | Pins 2 and 3           | Standard        | Pins 2 and 3                    | 12.2880                         | Pins 1 and 2                    | 18.4320                         | Not installed                   | 36.8640                         |
-| Pins 2 and 3            | 64                   | Pins 1 and 2           | Double          | Pins 2 and 3                    | 16.3840                         | Pins 1 and 2                    | 24.5760                         | Not installed                   | 49.1520                         |
-| Pins 1 and 2            | 88.2                 | Pins 1 and 2           | Double          | Pins 2 and 3                    | 22.5792                         | Pins 1 and 2                    | 33.8688                         | Not installed                   | 67.7376                         |
-| Not installed (default) | 96                   | Pins 1 and 2 (default) | Double          | Pins 2 and 3                    | 24.5760                         | Pins 1 and 2                    | 36.8640                         | Not installed (default)         | 73.7280                         |
+| JU1 | SAMPLING FREQUENCY | JU3 | SAMPLING RATE | CLK1 AND CLK2 FREQUENCY (MHz) | CLK1 AND CLK2 FREQUENCY (MHz) | CLK1 AND CLK2 FREQUENCY (MHz) | CLK1 AND CLK2 FREQUENCY (MHz) | CLK1 AND CLK2 FREQUENCY (MHz) | CLK1 AND CLK2 FREQUENCY (MHz) |
+| - | - | - | - | - | - | - | - | - | - |
+| JU1 | f s (kHz) |  |  | JU2 | 256 x f s | JU2 | 384 x f s | JU2 | 768 x f s |
+| Any Setting | 12 | Not installed | Standard | Pins 2 and 3 | 3.072 | Pins 1 and 2 | 4.608 | Not installed | 9.126 |
+| Pins 2 and 3 | 32 | Pins 2 and 3 | Standard | Pins 2 and 3 | 8.1920 | Pins 1 and 2 | 12.2880 | Not installed | 24.5760 |
+| Pins 1 and 2 | 44.1 | Pins 2 and 3 | Standard | Pins 2 and 3 | 11.2896 | Pins 1 and 2 | 16.9344 | Not installed | 33.8688 |
+| Not installed | 48 | Pins 2 and 3 | Standard | Pins 2 and 3 | 12.2880 | Pins 1 and 2 | 18.4320 | Not installed | 36.8640 |
+| Pins 2 and 3 | 64 | Pins 1 and 2 | Double | Pins 2 and 3 | 16.3840 | Pins 1 and 2 | 24.5760 | Not installed | 49.1520 |
+| Pins 1 and 2 | 88.2 | Pins 1 and 2 | Double | Pins 2 and 3 | 22.5792 | Pins 1 and 2 | 33.8688 | Not installed | 67.7376 |
+| Not installed (default) | 96 | Pins 1 and 2 (default) | Double | Pins 2 and 3 | 24.5760 | Pins 1 and 2 | 36.8640 | Not installed (default) | 73.7280 |
 
 ## Table 5. JU5 Function (SAO1)
 
-| SHUNT LOCATION         | SAO1 PIN          | CLK0     |
-|------------------------|-------------------|----------|
-| Pins 1 and 2 (default) | Connected to DVDD | Enabled  |
-| Pins 2 and 3           | Connected to GND  | Disabled |
-| Not installed          | Open              | Reserved |
+| SHUNT LOCATION | SAO1 PIN | CLK0 |
+| - | - | - |
+| Pins 1 and 2 (default) | Connected to DVDD | Enabled |
+| Pins 2 and 3 | Connected to GND | Disabled |
+| Not installed | Open | Reserved |
 
 ## Table 7. Setting Device Address
 
-| JU5           | SAO1 PIN          | JU4           | SAO2 PIN          | DEVICE ADDRESS   |
-|---------------|-------------------|---------------|-------------------|------------------|
-| Not installed | Open              | Not installed | Open              | 110 0000         |
-| Pins 2 and 3  | Connected to GND  | Not installed | Open              | 110 0011         |
-| Pins 1 and 2  | Connected to DVDD | Not installed | Open              | 110 0010         |
-| Not installed | Open              | Pins 2 and 3  | Connected to GND  | 110 0100         |
-| Pins 2 and 3  | Connected to GND  | Pins 2 and 3  | Connected to GND  | 110 1000         |
-| Pins 1 and 2  | Connected to DVDD | Pins 2 and 3  | Connected to GND  | 111 0000         |
-| Not installed | Open              | Pins 1 and 2  | Connected to DVDD | 111 0001         |
-| Pins 2 and 3  | Connected to GND  | Pins 1 and 2  | Connected to DVDD | 111 0010         |
-| Pins 1 and 2  | Connected to DVDD | Pins 1 and 2  | Connected to DVDD | 111 0100         |
+| JU5 | SAO1 PIN | JU4 | SAO2 PIN | DEVICE ADDRESS |
+| - | - | - | - | - |
+| Not installed | Open | Not installed | Open | 110 0000 |
+| Pins 2 and 3 | Connected to GND | Not installed | Open | 110 0011 |
+| Pins 1 and 2 | Connected to DVDD | Not installed | Open | 110 0010 |
+| Not installed | Open | Pins 2 and 3 | Connected to GND | 110 0100 |
+| Pins 2 and 3 | Connected to GND | Pins 2 and 3 | Connected to GND | 110 1000 |
+| Pins 1 and 2 | Connected to DVDD | Pins 2 and 3 | Connected to GND | 111 0000 |
+| Not installed | Open | Pins 1 and 2 | Connected to DVDD | 111 0001 |
+| Pins 2 and 3 | Connected to GND | Pins 1 and 2 | Connected to DVDD | 111 0010 |
+| Pins 1 and 2 | Connected to DVDD | Pins 1 and 2 | Connected to DVDD | 111 0100 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ## Table 6. JU4 Function (SAO2)
 
-| SHUNT LOCATION   | SAO2 PIN          | CLK1     | CLK2     |
-|------------------|-------------------|----------|----------|
-| Pins 1 and 2     | Connected to DVDD | Disabled | Enabled  |
-| Pins 2 and 3     | Connected to GND  | Enabled  | Disabled |
-| Not installed    | Floating          | Enabled  | Enabled  |
+| SHUNT LOCATION | SAO2 PIN | CLK1 | CLK2 |
+| - | - | - | - |
+| Pins 1 and 2 | Connected to DVDD | Disabled | Enabled |
+| Pins 2 and 3 | Connected to GND | Enabled | Disabled |
+| Not installed | Floating | Enabled | Enabled |
 
 ## MAX9485 Evaluation Kit
 

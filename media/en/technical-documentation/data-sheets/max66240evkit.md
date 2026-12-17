@@ -143,26 +143,26 @@ Figure 7. MAX66240 EV Kit Schematic
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| C1            |     0 | Not populated, ceramic capacitor                                  |
-| D1            |     0 | Not populated, diode                                              |
-| JB1           |     0 | Not populated                                                     |
-| R1-R3         |     0 | Not populated, resistors                                          |
-| U1            |     1 | ISO 15693, SHA-256, and 4Kb user EEPROM Maxim MAX66240ISA+ (8 SO) |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 0 | Not populated, ceramic capacitor |
+| D1 | 0 | Not populated, diode |
+| JB1 | 0 | Not populated |
+| R1-R3 | 0 | Not populated, resistors |
+| U1 | 1 | ISO 15693, SHA-256, and 4Kb user EEPROM Maxim MAX66240ISA+ (8 SO) |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX66240EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
 
-| DESIGNATION   |   QTY | DESCRIPTION                          |
-|---------------|-------|--------------------------------------|
-| U2            |     0 | Not populated                        |
-| -             |     1 | PCB#: Assembled for MAX66240#K00 Kit |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U2 | 0 | Not populated |
+| - | 1 | PCB#: Assembled for MAX66240#K00 Kit |
 
 │
 
@@ -170,10 +170,10 @@ Figure 7. MAX66240 EV Kit Schematic
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                     | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------------|-----------------|
-|                 0 | 10/14           | Initial release                                 | -               |
-|                 1 | 3/23            | Updated Android app link and added iOS app link | 2               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/14 | Initial release | - |
+| 1 | 3/23 | Updated Android app link and added iOS app link | 2 |
 
 For more information, contact Analog Devices customer apps support at: https://support.analog.com/en-US/technical-support/ .
 

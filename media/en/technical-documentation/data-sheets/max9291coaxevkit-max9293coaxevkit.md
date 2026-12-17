@@ -28,17 +28,17 @@ Evaluates: MAX9291/MAX9293
 
 ## Items Included in the EV Kit Package
 
-| DESCRIPTION                                       |   QTY |
-|---------------------------------------------------|-------|
-| MAX9291 coax EV kit or MAX9293 coax EV kit boards |     1 |
-| USB cable                                         |     1 |
+| DESCRIPTION | QTY |
+| - | - |
+| MAX9291 coax EV kit or MAX9293 coax EV kit boards | 1 |
+| USB cable | 1 |
 
 ## MAX9291/MAX9293 EV Kit Files
 
-| FILE                             | DECRIPTION                             |
-|----------------------------------|----------------------------------------|
-| MAXSerDesEV-N_Vxxxx_ Install.EXE | Installs the EV kit files on the PC    |
-| MAXSerDesEV-N.EXE                | Graphical-user interface (GUI) program |
+| FILE | DECRIPTION |
+| - | - |
+| MAXSerDesEV-N_Vxxxx_ Install.EXE | Installs the EV kit files on the PC |
+| MAXSerDesEV-N.EXE | Graphical-user interface (GUI) program |
 
 ## Quick Start
 
@@ -102,103 +102,103 @@ Figure 2. MAXSerDesEV-N EV Kit Software: Warning! (reporting EV Kit with Nuvoton
 
 ## Table 1. Jumper Settings/Descriptions
 
-| JUMPER*      | SIGNAL    | DEFAULT POSITION   | FUNCTION                                                                    |
-|--------------|-----------|--------------------|-----------------------------------------------------------------------------|
-| J1           | HDMI      | -                  | HDMI input connector                                                        |
-| J2 (Note 1)  | LMN1_REM  | Short              | OUT- line-fault function on remote device, deserializer (J4 must be open)   |
-| J2 (Note 1)  | LMN1_REM  | Open**             | OUT- line-fault function is on local device, serializer (J4 must be short)  |
-| J3           | RSVD44    | Short**            | Reserved (keep shunt inserted at all times)                                 |
-| J4 (Note 1)  | LMN1_LOC  | Short**            | OUT- line-fault function on local device, serializer (J2 must be open)      |
-| J4 (Note 1)  | LMN1_LOC  | Open               | OUT- line-fault function on remote device, deserializer (J2 must be short)  |
-| J5           | SCL_PU    | Short**            | TX/SCL line pulled up to IOVDD                                              |
-| J5           | SCL_PU    | Open               | TX/SCL line not pulled up (use external pullups)                            |
-| J6           | I-IOVDD   | Short**            | IOVDD voltage applied to U9                                                 |
-| J6           | I-IOVDD   | Open               | Insert amp meter to measure U1 IOVDD current                                |
-| J7           | +12V      | -                  | AC adapter power input                                                      |
-| J8 (Note 1)  | LMN0_LOC  | Short**            | OUT+ line-fault function is on local device, serializer (J11 must be open)  |
-| J8 (Note 1)  | LMN0_LOC  | Open               | OUT+ line-fault function on remote device, deserializer (J11 must be short) |
-| J9           | ICE-DEBUG | -                  | Connect Nu-Link-Pro dongle to program Nuvoton μC boot loader                |
-| J10          | J10       | -                  | Mini-USB connector                                                          |
-| J11 (Note 1) | LMN0_REM  | Short              | OUT+ line-fault function on remote device, deserializer (J8 must be open)   |
-| J11 (Note 1) | LMN0_REM  | Open**             | OUT+ line-fault function is on local device, serializer (J8 must be short)  |
-| J12          | EXT_UC    | -                  | 4-pin header to connect external μC terminals, I 2 C, or UART               |
-| J13          | DDCSCL    | Short**            | HDMI SCL pulled up                                                          |
-| J13          | DDCSCL    | Open               | HDMI SCL not pulled up                                                      |
-| J16          | SDA_PU    | Short**            | RX/SDA line pulled up to IOVDD                                              |
-| J16          | SDA_PU    | Open               | RX/SDA line not pulled up (use external pullups)                            |
-| J17          | LMN_V     | Short              | Top of LFLT circuit pulled up to AVDD 1.8V                                  |
-| J17          | LMN_V     | Open**             | Insert amp meter to current measurement                                     |
-| J18          | J18       | Short**            | POC circuit powered                                                         |
-| J18          | J18       | Open               | POC circuit not powered                                                     |
+| JUMPER* | SIGNAL | DEFAULT POSITION | FUNCTION |
+| - | - | - | - |
+| J1 | HDMI | - | HDMI input connector |
+| J2 (Note 1) | LMN1_REM | Short | OUT- line-fault function on remote device, deserializer (J4 must be open) |
+| J2 (Note 1) | LMN1_REM | Open** | OUT- line-fault function is on local device, serializer (J4 must be short) |
+| J3 | RSVD44 | Short** | Reserved (keep shunt inserted at all times) |
+| J4 (Note 1) | LMN1_LOC | Short** | OUT- line-fault function on local device, serializer (J2 must be open) |
+| J4 (Note 1) | LMN1_LOC | Open | OUT- line-fault function on remote device, deserializer (J2 must be short) |
+| J5 | SCL_PU | Short** | TX/SCL line pulled up to IOVDD |
+| J5 | SCL_PU | Open | TX/SCL line not pulled up (use external pullups) |
+| J6 | I-IOVDD | Short** | IOVDD voltage applied to U9 |
+| J6 | I-IOVDD | Open | Insert amp meter to measure U1 IOVDD current |
+| J7 | +12V | - | AC adapter power input |
+| J8 (Note 1) | LMN0_LOC | Short** | OUT+ line-fault function is on local device, serializer (J11 must be open) |
+| J8 (Note 1) | LMN0_LOC | Open | OUT+ line-fault function on remote device, deserializer (J11 must be short) |
+| J9 | ICE-DEBUG | - | Connect Nu-Link-Pro dongle to program Nuvoton μC boot loader |
+| J10 | J10 | - | Mini-USB connector |
+| J11 (Note 1) | LMN0_REM | Short | OUT+ line-fault function on remote device, deserializer (J8 must be open) |
+| J11 (Note 1) | LMN0_REM | Open** | OUT+ line-fault function is on local device, serializer (J8 must be short) |
+| J12 | EXT_UC | - | 4-pin header to connect external μC terminals, I 2 C, or UART |
+| J13 | DDCSCL | Short** | HDMI SCL pulled up |
+| J13 | DDCSCL | Open | HDMI SCL not pulled up |
+| J16 | SDA_PU | Short** | RX/SDA line pulled up to IOVDD |
+| J16 | SDA_PU | Open | RX/SDA line not pulled up (use external pullups) |
+| J17 | LMN_V | Short | Top of LFLT circuit pulled up to AVDD 1.8V |
+| J17 | LMN_V | Open** | Insert amp meter to current measurement |
+| J18 | J18 | Short** | POC circuit powered |
+| J18 | J18 | Open | POC circuit not powered |
 
 Table 1. Jumper Settings/Descriptions (continued)
 
-| JUMPER*       | SIGNAL      | DEFAULT POSITION   | FUNCTION                                                |
-|---------------|-------------|--------------------|---------------------------------------------------------|
-| J19           | DDCSDA      | Short**            | HDMI SDA pulled up                                      |
-| J19           | DDCSDA      | Open               | HDMI SDA not pulled up                                  |
-| J21           | VDD_REF     | Short**            | Use internal 3.3V for external μC digital signals       |
-| J21           | VDD_REF     | Open               | External μC digital signals level are applied on J12.1  |
-| JU1           | HS_DRS      | IOVDD              | Select low data-rate mode                               |
-| JU1           | HS_DRS      | GND**              | Select high data-rate mode                              |
-| JU2           | HS_AUTOS    | IOVDD              | Disable serialization                                   |
-| JU2           | HS_AUTOS    | GND**              | Disable serialization                                   |
-| JU3           | VDD         | USB+5V**           | Board powered from USB port                             |
-| JU3           | VDD         | +5VIN              | Board powered from +5VIN terminals                      |
-| JU3           | VDD         | REG                | Board powered from AC adapter                           |
-| JU4           | HS_HIM      | IOVDD**            | Set reverse channel to high-immunity mode               |
-| JU4           | HS_HIM      | GND                | Set reverse channel to legacy mode                      |
-| JU5 (Note 2)  | HS_TX-SCL   | Left (SCL)**       | Communicate in I 2 C mode                               |
-| JU5 (Note 2)  | HS_TX-SCL   | Right (TX)         | Communicate in UART mode                                |
-| JU6 (Note 2)  | HS_RX-SDA   | Left (SDA)**       | Communicate in I 2 C mode                               |
-| JU6 (Note 2)  | HS_RX-SDA   | Right RX)          | Communicate in UART mode                                |
-| JU7           | XVDD        | INT**              | Use on-board 3.3V for XVDD                              |
-| JU7           | XVDD        | EXT                | Use external 3.3V for XVDD                              |
-| JU8           | PLLVDD      | INT**              | Use on-board 3.3V for PLLVDD                            |
-| JU8           | PLLVDD      | EXT                | Use external 3.3V for PLLVDD                            |
-| JU9           | RVDD        | INT**              | Use on-board 1.8V for RVDD                              |
-| JU9           | RVDD        | EXT                | Use external 1.8V for RVDD                              |
-| JU18 (Note 2) | (HS_I2CSEL) | I2C**              | Set communication to I 2 C mode                         |
-| JU18 (Note 2) | (HS_I2CSEL) | UART               | Set communication to UART mode                          |
-| JU19          | HS_ADD1     | H                  | ADD1 = high (see Table 2)                               |
-| JU19          | HS_ADD1     | L**                | ADD1 = low (see Table 2)                                |
-| JU20          | HS_ADD0     | H                  | ADD0 = high (see Table 2)                               |
-| JU20          | HS_ADD0     | L**                | ADD0 = low (see Table 2)                                |
-| JU22          | HS_CNTL1    | H                  | Additional input data bit (fix input bit to high level) |
-| JU22          | HS_CNTL1    | L                  | Additional input data bit (fix input bit to low level)  |
-| JU22          | HS_CNTL1    | Open**             | Apply user data bit to middle pin                       |
-| JU23          | HS_CNTL2    | H                  | Additional input data bit (fix input bit to high level) |
-| JU23          | HS_CNTL2    | L                  | Additional input data bit (fix input bit to low level)  |
-| JU23          | HS_CNTL2    | Open**             | Apply user data bit to middle pin                       |
-| JU24          | HS_SSEN     | H                  | Spread spectrum set to ±0.5%                            |
-| JU24          | HS_SSEN     | L**                | Spread spectrum off                                     |
-| JU25          | HS_MS       | H                  | Select bypass mode                                      |
-| JU25          | HS_MS       | L**                | Select base mode                                        |
+| JUMPER* | SIGNAL | DEFAULT POSITION | FUNCTION |
+| - | - | - | - |
+| J19 | DDCSDA | Short** | HDMI SDA pulled up |
+| J19 | DDCSDA | Open | HDMI SDA not pulled up |
+| J21 | VDD_REF | Short** | Use internal 3.3V for external μC digital signals |
+| J21 | VDD_REF | Open | External μC digital signals level are applied on J12.1 |
+| JU1 | HS_DRS | IOVDD | Select low data-rate mode |
+| JU1 | HS_DRS | GND** | Select high data-rate mode |
+| JU2 | HS_AUTOS | IOVDD | Disable serialization |
+| JU2 | HS_AUTOS | GND** | Disable serialization |
+| JU3 | VDD | USB+5V** | Board powered from USB port |
+| JU3 | VDD | +5VIN | Board powered from +5VIN terminals |
+| JU3 | VDD | REG | Board powered from AC adapter |
+| JU4 | HS_HIM | IOVDD** | Set reverse channel to high-immunity mode |
+| JU4 | HS_HIM | GND | Set reverse channel to legacy mode |
+| JU5 (Note 2) | HS_TX-SCL | Left (SCL)** | Communicate in I 2 C mode |
+| JU5 (Note 2) | HS_TX-SCL | Right (TX) | Communicate in UART mode |
+| JU6 (Note 2) | HS_RX-SDA | Left (SDA)** | Communicate in I 2 C mode |
+| JU6 (Note 2) | HS_RX-SDA | Right RX) | Communicate in UART mode |
+| JU7 | XVDD | INT** | Use on-board 3.3V for XVDD |
+| JU7 | XVDD | EXT | Use external 3.3V for XVDD |
+| JU8 | PLLVDD | INT** | Use on-board 3.3V for PLLVDD |
+| JU8 | PLLVDD | EXT | Use external 3.3V for PLLVDD |
+| JU9 | RVDD | INT** | Use on-board 1.8V for RVDD |
+| JU9 | RVDD | EXT | Use external 1.8V for RVDD |
+| JU18 (Note 2) | (HS_I2CSEL) | I2C** | Set communication to I 2 C mode |
+| JU18 (Note 2) | (HS_I2CSEL) | UART | Set communication to UART mode |
+| JU19 | HS_ADD1 | H | ADD1 = high (see Table 2) |
+| JU19 | HS_ADD1 | L** | ADD1 = low (see Table 2) |
+| JU20 | HS_ADD0 | H | ADD0 = high (see Table 2) |
+| JU20 | HS_ADD0 | L** | ADD0 = low (see Table 2) |
+| JU22 | HS_CNTL1 | H | Additional input data bit (fix input bit to high level) |
+| JU22 | HS_CNTL1 | L | Additional input data bit (fix input bit to low level) |
+| JU22 | HS_CNTL1 | Open** | Apply user data bit to middle pin |
+| JU23 | HS_CNTL2 | H | Additional input data bit (fix input bit to high level) |
+| JU23 | HS_CNTL2 | L | Additional input data bit (fix input bit to low level) |
+| JU23 | HS_CNTL2 | Open** | Apply user data bit to middle pin |
+| JU24 | HS_SSEN | H | Spread spectrum set to ±0.5% |
+| JU24 | HS_SSEN | L** | Spread spectrum off |
+| JU25 | HS_MS | H | Select bypass mode |
+| JU25 | HS_MS | L** | Select base mode |
 
 Evaluates: MAX9291/MAX9293
 
 Table 1. Jumper Settings/Descriptions (continued)
 
-| JUMPER*       | SIGNAL   | DEFAULT POSITION   | FUNCTION                                                   |
-|---------------|----------|--------------------|------------------------------------------------------------|
-| JU26          | HS_CDS   | H                  | Control-channel master µC is connected to the deserializer |
-| JU26          | HS_CDS   | L**                | Control-channel master µC is connected to the serializer   |
-| JU27          | HS_PWDN  | H**                | Serializer is powered down, disabled                       |
-| JU27          | HS_PWDN  | L                  | Serializer is powered up, enabled                          |
-| JU28 (Note 3) | HS_BWS   | H                  | 32-bit mode                                                |
-| JU28 (Note 3) | HS_BWS   | L**                | Does not apply                                             |
-| JU28 (Note 3) | HS_BWS   | Open               | High-bandwidth mode                                        |
-| JU30          | AVDD     | INT**              | Use on-board 1.8V for AVDD                                 |
-| JU30          | AVDD     | EXT                | Use external 1.8V for AVDD                                 |
-| JU31          | DVDD     | INT**              | Use on-board 1.8V for DVDD                                 |
-| JU31          | DVDD     | EXT                | Use external 1.8V for DVDD                                 |
-| JU32          | HVDD     | INT**              | Use on-board 3.3V for HVDD                                 |
-| JU32          | HVDD     | EXT                | Use external 3.3V for HVDD                                 |
-| JU33          | IOVDD    | 4-1.8V             | Set IOVDD to 1.8V                                          |
-| JU33          | IOVDD    | 2-3.3V**           | Set IOVDD to 3.3V                                          |
-| JU33          | IOVDD    | 3-2.5V             | Set IOVDD to 2.5V                                          |
-| JU34          | HS_CX_TP | H**                | Set CX/STP pin for coax cable                              |
-| JU34          | HS_CX_TP | L                  | Set CX/STP pin for STP cable                               |
+| JUMPER* | SIGNAL | DEFAULT POSITION | FUNCTION |
+| - | - | - | - |
+| JU26 | HS_CDS | H | Control-channel master µC is connected to the deserializer |
+| JU26 | HS_CDS | L** | Control-channel master µC is connected to the serializer |
+| JU27 | HS_PWDN | H** | Serializer is powered down, disabled |
+| JU27 | HS_PWDN | L | Serializer is powered up, enabled |
+| JU28 (Note 3) | HS_BWS | H | 32-bit mode |
+| JU28 (Note 3) | HS_BWS | L** | Does not apply |
+| JU28 (Note 3) | HS_BWS | Open | High-bandwidth mode |
+| JU30 | AVDD | INT** | Use on-board 1.8V for AVDD |
+| JU30 | AVDD | EXT | Use external 1.8V for AVDD |
+| JU31 | DVDD | INT** | Use on-board 1.8V for DVDD |
+| JU31 | DVDD | EXT | Use external 1.8V for DVDD |
+| JU32 | HVDD | INT** | Use on-board 3.3V for HVDD |
+| JU32 | HVDD | EXT | Use external 3.3V for HVDD |
+| JU33 | IOVDD | 4-1.8V | Set IOVDD to 1.8V |
+| JU33 | IOVDD | 2-3.3V** | Set IOVDD to 3.3V |
+| JU33 | IOVDD | 3-2.5V | Set IOVDD to 2.5V |
+| JU34 | HS_CX_TP | H** | Set CX/STP pin for coax cable |
+| JU34 | HS_CX_TP | L | Set CX/STP pin for STP cable |
 
 ## Notes:
 
@@ -208,18 +208,18 @@ Table 1. Jumper Settings/Descriptions (continued)
 
 ## Table 2. Device Address Selection
 
-| PIN   | PIN   | DEVICE ADDRESS (binary)   | DEVICE ADDRESS (binary)   | DEVICE ADDRESS (binary)   | DEVICE ADDRESS (binary)   | DEVICE ADDRESS (binary)   | DEVICE ADDRESS (binary)   | DEVICE ADDRESS (binary)   | DEVICE ADDRESS (binary)   | SERIALIZER DEVICE ADDRESS (hex)   | DESERIALIZER DEVICE ADDRESS (hex)   |
-|-------|-------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|-----------------------------------|-------------------------------------|
-| ADD1  | ADD0  | D7                        | D6                        | D5                        | D4                        | D3                        | D2                        | D1                        | D0                        | SERIALIZER DEVICE ADDRESS (hex)   | DESERIALIZER DEVICE ADDRESS (hex)   |
-| Low   | Low   | 1                         | 0                         | 0                         | X*                        | 0                         | 0                         | 0                         | R/W                       | 80                                | 90                                  |
-| Low   | High  | 1                         | 0                         | 0                         | X*                        | 0                         | 1                         | 0                         | R/W                       | 84                                | 94                                  |
-| Low   | Open  | 1                         | 0                         | 0                         | X*                        | 1                         | 0                         | 0                         | R/W                       | 88                                | 98                                  |
-| High  | Low   | 1                         | 1                         | 0                         | X*                        | 0                         | 0                         | 0                         | R/W                       | C0                                | D0                                  |
-| High  | High  | 1                         | 1                         | 0                         | X*                        | 0                         | 1                         | 0                         | R/W                       | C4                                | D4                                  |
-| High  | Open  | 1                         | 1                         | 0                         | X*                        | 1                         | 0                         | 0                         | R/W                       | C8                                | D8                                  |
-| Open  | Low   | 0                         | 1                         | 0                         | X*                        | 0                         | 0                         | 0                         | R/W                       | 40                                | 50                                  |
-| Open  | High  | 0                         | 1                         | 0                         | X*                        | 0                         | 1                         | 0                         | R/W                       | 44                                | 54                                  |
-| Open  | Open  | 0                         | 1                         | 0                         | X*                        | 1                         | 0                         | 0                         | R/W                       | 48                                | 58                                  |
+| PIN | PIN | DEVICE ADDRESS (binary) | DEVICE ADDRESS (binary) | DEVICE ADDRESS (binary) | DEVICE ADDRESS (binary) | DEVICE ADDRESS (binary) | DEVICE ADDRESS (binary) | DEVICE ADDRESS (binary) | DEVICE ADDRESS (binary) | SERIALIZER DEVICE ADDRESS (hex) | DESERIALIZER DEVICE ADDRESS (hex) |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| ADD1 | ADD0 | D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 | SERIALIZER DEVICE ADDRESS (hex) | DESERIALIZER DEVICE ADDRESS (hex) |
+| Low | Low | 1 | 0 | 0 | X* | 0 | 0 | 0 | R/W | 80 | 90 |
+| Low | High | 1 | 0 | 0 | X* | 0 | 1 | 0 | R/W | 84 | 94 |
+| Low | Open | 1 | 0 | 0 | X* | 1 | 0 | 0 | R/W | 88 | 98 |
+| High | Low | 1 | 1 | 0 | X* | 0 | 0 | 0 | R/W | C0 | D0 |
+| High | High | 1 | 1 | 0 | X* | 0 | 1 | 0 | R/W | C4 | D4 |
+| High | Open | 1 | 1 | 0 | X* | 1 | 0 | 0 | R/W | C8 | D8 |
+| Open | Low | 0 | 1 | 0 | X* | 0 | 0 | 0 | R/W | 40 | 50 |
+| Open | High | 0 | 1 | 0 | X* | 0 | 1 | 0 | R/W | 44 | 54 |
+| Open | Open | 0 | 1 | 0 | X* | 1 | 0 | 0 | R/W | 48 | 58 |
 
 Evaluates: MAX9291/MAX9293
 
@@ -418,14 +418,14 @@ Possible causes of board test failure:
 
 ## Component Suppliers
 
-| SUPPLIER                             | PHONE             | WEBSITE                 |
-|--------------------------------------|-------------------|-------------------------|
-| Amphenol RF                          | 800-627-7100      | www.amphenolrf.com      |
-| Hong Kong X'tals Ltd.                | 852-35112388      | www.hongkongcrystal.com |
-| Murata Americas                      | 770-436-1300      | www.murataamericas.com  |
-| ON Semiconductor                     | 602-244-6600      | www.onsemi.com          |
-| Rosenberger Hochfrequenztechnik GmbH | 011-49-86 84-18-0 | www.rosenberger.de      |
-| TDK Corp.                            | 847-803-6100      | www.component.tdk.com   |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Amphenol RF | 800-627-7100 | www.amphenolrf.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
+| Murata Americas | 770-436-1300 | www.murataamericas.com |
+| ON Semiconductor | 602-244-6600 | www.onsemi.com |
+| Rosenberger Hochfrequenztechnik GmbH | 011-49-86 84-18-0 | www.rosenberger.de |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9291 or MAX9293 when contacting these component suppliers.
 
@@ -441,11 +441,11 @@ MAX9291/MAX9293 EV Kit PCB Layout
 
 ## Ordering Information
 
-| PART               | TYPE        |
-|--------------------|-------------|
-| MAX9291 COAXEVKIT# | EV Kit      |
-| MAX9293 COAXEVKIT# | EV Kit      |
-| MAXCOAX2STP-HSD#   | Adapter Kit |
+| PART | TYPE |
+| - | - |
+| MAX9291 COAXEVKIT# | EV Kit |
+| MAX9293 COAXEVKIT# | EV Kit |
+| MAXCOAX2STP-HSD# | Adapter Kit |
 
 # Denotes RoHS compliant.
 
@@ -468,9 +468,9 @@ Note: The MAX9291 and MAX9293 coax EV kits are normally ordered with a companion
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -480,83 +480,83 @@ Maxim Integrated cannot assume responsibility for use of any circuitry other tha
 
 Evaluates: MAX9291/MAX9293
 
-| MAX9291COAXEVKIT# : Rev B 3/30/2015   |     |                                                                                                  |                                |
-|---------------------------------------|-----|--------------------------------------------------------------------------------------------------|--------------------------------|
-| Component                             | QTY | Remarks                                                                                          | Manufacturer                   |
-| Description                           | Per |                                                                                                  | Part Number                    |
-| CAP0603                               | 0   | C12                                                                                              |                                |
-| TPSV108M006R0040,1000uF               | 1   | C38                                                                                              | TPSV108M006R0040               |
-| CAP-CERAMIC-0.1UF-0603,0.1uF          | 23  | C1, C3, C5, C8, C10, C23, C25, C47, C59, C101-C104, C108, C110, C114, C117, C120-C121, C131-C132 | GRM188R71H104KA93D             |
-| CAP-CERAMIC-0.22UF-0603,0.22uF        | 1   | C13                                                                                              | GRM188R71E224KA88D             |
-| CAP-CERAMIC-0.22UF-0805,0.22uF        | 2   | C61, C63                                                                                         | MURATA GRM21BR71H224K          |
-| CAP-CERAMIC-1000PF-0603,0.001uF       | 14  | C24, C27, C30, C33, C37, C65, C72-C79                                                            |                                |
-| CAP-CERAMIC-10UF-0603,10uF            | 7   | C4, C9, C18, C20-C21, C118, C133                                                                 | Murata GRM188R60J106M          |
-| CAP-CERAMIC-10UF-1206,10uF            | 4   | C2, C7 ,C34, C109                                                                                | C3216X7R1C106M160AC            |
-| CAP-CERAMIC-22PF-0603,22pF            | 6   | C6, C11, C106-C107, C122-C123                                                                    | C1608C0G1H220J080AA            |
-| CAP-CERAMIC-3.3UF-0402,3.3uF          | 7   | C29, C32, C36, C42-C43, C53 C64                                                                  | 587-2236-1-ND                  |
-| CAP-CERAMIC-4.7UF-0603,4.7uF          | 20  | C16, C19, C40-C41, C44, C55-C58, C66-C71, C80-C82, C115-C116                                     | ECJ-1VB0J475K                  |
-| CAP-TACL105K006R,1uF                  | 1   | C17                                                                                              | TACL105K006R                   |
-| CAP-TANT-10UF-1210,10uF               | 1   | C96                                                                                              | Murata GRM32DC81E106KA12L      |
-| CAP0402-0.1UF,0.1uF                   | 14  | C22, C26, C28, C31, C35, C45-C46, C48-C52, C54, C62                                              | PCC2146TR-ND                   |
-| CONN-FAKRA-MALE                       | 2   | OUT+, OUT-                                                                                       | PE44651Z                       |
-| CONN-HDMI-47151-0001                  | 1   | J1                                                                                               | 47151-0001                     |
-| CONN-HDMI-47151-0001                  | 2   | J3,J14                                                                                           | 47151-0001                     |
-| CONN_USB-MINI-1734035-1               | 1   | J10                                                                                              | 1734035-1                      |
-| FERRITE-FILTER-CHIP-120-OHM-3A-0603   | 12  | FB1-FB11, FB13                                                                                   | BLM18SG121TN1                  |
-| JUMPER4                               | 2   | J9 ,J12                                                                                          | Molex 22-28-4363               |
-| IND-4242,330nH                        | 1   | L1                                                                                               | MCFT000154                     |
-| IND-POWER,6.8uH                       | 1   | L2                                                                                               | LBC3225T6R8MR                  |
-| IND-POWER,100uH                       | 1   | L3                                                                                               | LQH6PPN101M43                  |
-| JUMPER2                               | 13  | J2-J6, J8, J11, J13, J16-J19, J21                                                                | Molex 22-28-4363               |
-| JUMPER3                               | 22  | JU1-JU2, JU4-JU9, JU18-JU20, JU22-JU28, JU30-JU32, JU34                                          | Molex 22-28-4363               |
-| JUMPER3                               | 0   | JU_USR1-JU_USR3                                                                                  | Molex 22-28-4363               |
-| JUMPER-4WAY                           | 2   | , JU3, JU33                                                                                      | Molex 22-28-4363               |
-| LED-GREEN-0805,GREEN                  | 1   | LED_HPD                                                                                          | SML-210MTT86                   |
-| LED-RED-0805                          | 5   | LED_GOP, LED_INTOUT, LED_LFLT, LED_PWR, LED_UC                                                   | SML-210VTT86                   |
-| N-Channel MOSFET, SOT-23-GDS          | 3   | Q1-3                                                                                             | BSN20-7                        |
-| MAX1792EUA33+                         | 3   | U2-U4                                                                                            | MAX1792EUA33                   |
-| NUC140_LQFP_100,NUC140VE3CN           | 1   | U6                                                                                               | NUC140VE3CN                    |
-| POWER_JACK-PJ-002AH                   | 1   | J7                                                                                               | PJ-002AH                       |
-| MAX3378EEUD+                          | 1   | U8                                                                                               | MAX3378EEUD+                   |
-| MAX9291GTN+                           | 1   | U9                                                                                               | MAX9291GTN+                    |
-| MAX9291GTN/V+                         | 1   | U9                                                                                               | MAX9291GTN/V+                  |
-| FT232BL                               | 1   | U10                                                                                              | FT232BL                        |
-| LM317MP                               | 1   | U36                                                                                              | LM317KTTR                      |
-| MAXIMPAD RES0603,2K                   | 9 3 | +5VIN, AVDD_EXT, DVDD_EXT, HVDD_EXT, IOVDD_EXT, PLLVDD_EXT, RVDD_EXT, XVDD_EXT, GND              | 297 SV005                      |
-|                                       |     | R9, R11, R30 R3, R10, R14, R18, R24,                                                             | ANY                            |
-| RES-1K-0603,1K                        | 18  | R31-R32, R36, R39, R41, R49, R54, R58, R62-R64, R69, R77                                         | CR0603-FX-1001ELF              |
-| RES0603,1M                            | 1   | R8                                                                                               | CR0603-JW-105GLFCT-ND          |
-| RES0603,240 RES0603,31.6K             | 1   | R94                                                                                              | CR0603-FX-2400ELF P31.6KHCT-ND |
-|                                       | 1   |                                                                                                  |                                |
-| RES0603,40.2K                         | 1   | R1 R6                                                                                            | P40.2KHCT-ND                   |
-| RES0603,47K                           | 3   | R95                                                                                              | P47KGTR-ND                     |
-| RES0603,715 RES0603,909               | 1   | R20, R33-R34                                                                                     | CRCW0603715RFKEB P909HCT-ND    |
-|                                       | 1   | R29                                                                                              |                                |
+| MAX9291COAXEVKIT# : Rev B 3/30/2015 |  |  |  |
+| - | - | - | - |
+| Component | QTY | Remarks | Manufacturer |
+| Description | Per |  | Part Number |
+| CAP0603 | 0 | C12 |  |
+| TPSV108M006R0040,1000uF | 1 | C38 | TPSV108M006R0040 |
+| CAP-CERAMIC-0.1UF-0603,0.1uF | 23 | C1, C3, C5, C8, C10, C23, C25, C47, C59, C101-C104, C108, C110, C114, C117, C120-C121, C131-C132 | GRM188R71H104KA93D |
+| CAP-CERAMIC-0.22UF-0603,0.22uF | 1 | C13 | GRM188R71E224KA88D |
+| CAP-CERAMIC-0.22UF-0805,0.22uF | 2 | C61, C63 | MURATA GRM21BR71H224K |
+| CAP-CERAMIC-1000PF-0603,0.001uF | 14 | C24, C27, C30, C33, C37, C65, C72-C79 |  |
+| CAP-CERAMIC-10UF-0603,10uF | 7 | C4, C9, C18, C20-C21, C118, C133 | Murata GRM188R60J106M |
+| CAP-CERAMIC-10UF-1206,10uF | 4 | C2, C7 ,C34, C109 | C3216X7R1C106M160AC |
+| CAP-CERAMIC-22PF-0603,22pF | 6 | C6, C11, C106-C107, C122-C123 | C1608C0G1H220J080AA |
+| CAP-CERAMIC-3.3UF-0402,3.3uF | 7 | C29, C32, C36, C42-C43, C53 C64 | 587-2236-1-ND |
+| CAP-CERAMIC-4.7UF-0603,4.7uF | 20 | C16, C19, C40-C41, C44, C55-C58, C66-C71, C80-C82, C115-C116 | ECJ-1VB0J475K |
+| CAP-TACL105K006R,1uF | 1 | C17 | TACL105K006R |
+| CAP-TANT-10UF-1210,10uF | 1 | C96 | Murata GRM32DC81E106KA12L |
+| CAP0402-0.1UF,0.1uF | 14 | C22, C26, C28, C31, C35, C45-C46, C48-C52, C54, C62 | PCC2146TR-ND |
+| CONN-FAKRA-MALE | 2 | OUT+, OUT- | PE44651Z |
+| CONN-HDMI-47151-0001 | 1 | J1 | 47151-0001 |
+| CONN-HDMI-47151-0001 | 2 | J3,J14 | 47151-0001 |
+| CONN_USB-MINI-1734035-1 | 1 | J10 | 1734035-1 |
+| FERRITE-FILTER-CHIP-120-OHM-3A-0603 | 12 | FB1-FB11, FB13 | BLM18SG121TN1 |
+| JUMPER4 | 2 | J9 ,J12 | Molex 22-28-4363 |
+| IND-4242,330nH | 1 | L1 | MCFT000154 |
+| IND-POWER,6.8uH | 1 | L2 | LBC3225T6R8MR |
+| IND-POWER,100uH | 1 | L3 | LQH6PPN101M43 |
+| JUMPER2 | 13 | J2-J6, J8, J11, J13, J16-J19, J21 | Molex 22-28-4363 |
+| JUMPER3 | 22 | JU1-JU2, JU4-JU9, JU18-JU20, JU22-JU28, JU30-JU32, JU34 | Molex 22-28-4363 |
+| JUMPER3 | 0 | JU_USR1-JU_USR3 | Molex 22-28-4363 |
+| JUMPER-4WAY | 2 | , JU3, JU33 | Molex 22-28-4363 |
+| LED-GREEN-0805,GREEN | 1 | LED_HPD | SML-210MTT86 |
+| LED-RED-0805 | 5 | LED_GOP, LED_INTOUT, LED_LFLT, LED_PWR, LED_UC | SML-210VTT86 |
+| N-Channel MOSFET, SOT-23-GDS | 3 | Q1-3 | BSN20-7 |
+| MAX1792EUA33+ | 3 | U2-U4 | MAX1792EUA33 |
+| NUC140_LQFP_100,NUC140VE3CN | 1 | U6 | NUC140VE3CN |
+| POWER_JACK-PJ-002AH | 1 | J7 | PJ-002AH |
+| MAX3378EEUD+ | 1 | U8 | MAX3378EEUD+ |
+| MAX9291GTN+ | 1 | U9 | MAX9291GTN+ |
+| MAX9291GTN/V+ | 1 | U9 | MAX9291GTN/V+ |
+| FT232BL | 1 | U10 | FT232BL |
+| LM317MP | 1 | U36 | LM317KTTR |
+| MAXIMPAD RES0603,2K | 9 3 | +5VIN, AVDD_EXT, DVDD_EXT, HVDD_EXT, IOVDD_EXT, PLLVDD_EXT, RVDD_EXT, XVDD_EXT, GND | 297 SV005 |
+|  |  | R9, R11, R30 R3, R10, R14, R18, R24, | ANY |
+| RES-1K-0603,1K | 18 | R31-R32, R36, R39, R41, R49, R54, R58, R62-R64, R69, R77 | CR0603-FX-1001ELF |
+| RES0603,1M | 1 | R8 | CR0603-JW-105GLFCT-ND |
+| RES0603,240 RES0603,31.6K | 1 | R94 | CR0603-FX-2400ELF P31.6KHCT-ND |
+|  | 1 |  |  |
+| RES0603,40.2K | 1 | R1 R6 | P40.2KHCT-ND |
+| RES0603,47K | 3 | R95 | P47KGTR-ND |
+| RES0603,715 RES0603,909 | 1 | R20, R33-R34 | CRCW0603715RFKEB P909HCT-ND |
+|  | 1 | R29 |  |
 
-| RES-11K-OHM-1/10W-5%-0603-SMD,11K   |   1 | R23                                                                                     | ANY              |
-|-------------------------------------|-----|-----------------------------------------------------------------------------------------|------------------|
-| RES-1.5K-OHM-1/10W-5%-0603-SMD,1.5K |   1 | R103                                                                                    | ERJ-3GEYJ152V    |
-| RES-10K-OHM-1/10W-5%-0603-SMD,10K   |   6 | R4, R12, R61, R66, R108, R112                                                           | ERJ-3GEYJ103V    |
-| RES-24K9-0603,24K9                  |   3 | R2, R85, R93                                                                            | CRCW060324K9FKEA |
-| RES-24K9-0603,24K9                  |   1 | R59                                                                                     | CRCW060324K9FKEA |
-| RES-27-OHM-0603,27                  |   6 | R5, R22, R37-R38, R101-R102                                                             | ERJ-3GEYJ270V    |
-| RES-0-OHM-0603,DNP                  |   0 | R7                                                                                      | DNP              |
-| RES-30K1-0603,30K1,1%               |   3 | R13, R28, R35                                                                           | ERJ-3EKF3012V    |
-| RES-4.7K-OHM-1/10W-5%-0603-SMD,4K7  |   1 | R17                                                                                     | ERJ-3GEYJ472V    |
-| RES-41K2-0603,41k2                  |   1 | R16                                                                                     | CRCW060341K2FKEA |
-| RES-470-OHM-0603,470                |   1 | R104                                                                                    | ERJ-3GEYJ471V    |
-| RES-49K9-0603,4.99K,1%              |   2 | R21, R27                                                                                | ERJ-3EKF4991V    |
-| RES0603/30K,30K,0.1%                |   1 | R25                                                                                     | TNPW060330K0BEEA |
-| RES0603/45K3,45K3,0.1%              |   2 | R26, R40                                                                                | ERJ-3EKF4532V    |
-| RES0603/49K9,49K9,0.1%              |   2 | R15 ,R19                                                                                | TNPW060349K9BEEA |
-| SMA_EDGE connector                  |   1 | J-CN                                                                                    | 142-0701-801     |
-| SW-EVQ-PAD09K                       |   1 | SW122                                                                                   | EVQ-PAD09K       |
-| TESTPOINT-PC5010 (red)              |  10 | TP_GPO, TP_HPD, TP_INTOUT, TP_J1CEC, TP_J1HPD, TP_LFLT, TP_RSVD32, TP_SCK, TP_SD, TP_WS | 5000K-ND         |
-| XOR                                 |   4 | U7, U22, U25-U26                                                                        | 74LVC1G86GW      |
-| XTAL-FQ1045A-6,6MHZ                 |   1 | Y1                                                                                      | FQ1045A-6        |
-| XTAL-HC-49US,12MHZ                  |   1 | Y2                                                                                      | 300-8548-2-ND    |
-| XTAL-HC-49US,27MHZ                  |   1 | Y3                                                                                      | 300-8571-1-ND    |
-| MAX9291/93 COAX PCB                 |   1 | PCB                                                                                     |                  |
+| RES-11K-OHM-1/10W-5%-0603-SMD,11K | 1 | R23 | ANY |
+| - | - | - | - |
+| RES-1.5K-OHM-1/10W-5%-0603-SMD,1.5K | 1 | R103 | ERJ-3GEYJ152V |
+| RES-10K-OHM-1/10W-5%-0603-SMD,10K | 6 | R4, R12, R61, R66, R108, R112 | ERJ-3GEYJ103V |
+| RES-24K9-0603,24K9 | 3 | R2, R85, R93 | CRCW060324K9FKEA |
+| RES-24K9-0603,24K9 | 1 | R59 | CRCW060324K9FKEA |
+| RES-27-OHM-0603,27 | 6 | R5, R22, R37-R38, R101-R102 | ERJ-3GEYJ270V |
+| RES-0-OHM-0603,DNP | 0 | R7 | DNP |
+| RES-30K1-0603,30K1,1% | 3 | R13, R28, R35 | ERJ-3EKF3012V |
+| RES-4.7K-OHM-1/10W-5%-0603-SMD,4K7 | 1 | R17 | ERJ-3GEYJ472V |
+| RES-41K2-0603,41k2 | 1 | R16 | CRCW060341K2FKEA |
+| RES-470-OHM-0603,470 | 1 | R104 | ERJ-3GEYJ471V |
+| RES-49K9-0603,4.99K,1% | 2 | R21, R27 | ERJ-3EKF4991V |
+| RES0603/30K,30K,0.1% | 1 | R25 | TNPW060330K0BEEA |
+| RES0603/45K3,45K3,0.1% | 2 | R26, R40 | ERJ-3EKF4532V |
+| RES0603/49K9,49K9,0.1% | 2 | R15 ,R19 | TNPW060349K9BEEA |
+| SMA_EDGE connector | 1 | J-CN | 142-0701-801 |
+| SW-EVQ-PAD09K | 1 | SW122 | EVQ-PAD09K |
+| TESTPOINT-PC5010 (red) | 10 | TP_GPO, TP_HPD, TP_INTOUT, TP_J1CEC, TP_J1HPD, TP_LFLT, TP_RSVD32, TP_SCK, TP_SD, TP_WS | 5000K-ND |
+| XOR | 4 | U7, U22, U25-U26 | 74LVC1G86GW |
+| XTAL-FQ1045A-6,6MHZ | 1 | Y1 | FQ1045A-6 |
+| XTAL-HC-49US,12MHZ | 1 | Y2 | 300-8548-2-ND |
+| XTAL-HC-49US,27MHZ | 1 | Y3 | 300-8571-1-ND |
+| MAX9291/93 COAX PCB | 1 | PCB |  |
 
 <!-- image -->
 

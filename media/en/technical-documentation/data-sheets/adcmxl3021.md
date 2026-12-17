@@ -63,114 +63,114 @@ The ADcmXL3021 requires only a single, 3.3 V power supply and supports an operat
 
 ## TABLE OF CONTENTS
 
-| Features ..............................................................................................   | 1                                                                    |
-|-----------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------|
-| Applications.......................................................................................       | 1                                                                    |
-| Functional Block Diagram ..............................................................                   | 1                                                                    |
-| General Description.........................................................................              | 1                                                                    |
-| Revision History ...............................................................................          | 3                                                                    |
-| Specifications.....................................................................................       | 4                                                                    |
-| Timing Specifications                                                                                     | .................................................................. 5 |
-| Absolute Maximum Ratings............................................................                      | 7                                                                    |
-| Thermal Resistance......................................................................                  | 7                                                                    |
-| ESD Caution..................................................................................             | 7                                                                    |
-| Pin Configuration and Function Descriptions.............................                                  | 8                                                                    |
-| Typical Performance Characteristics                                                                       | ............................................. 9                      |
-| Theory of Operation ......................................................................                | 14                                                                   |
-| Core Sensors................................................................................              | 14                                                                   |
-| Signal Processsing ......................................................................                 | 14                                                                   |
-| Modes of Operation...................................................................                     | 15                                                                   |
-| Data Recording Options............................................................                        | 16                                                                   |
-| User Interface..............................................................................              | 19                                                                   |
-| Basic Operation...............................................................................            | 22                                                                   |
-| Device Configuration ................................................................                     | 22                                                                   |
-| Dual Memory Structure ............................................................                        | 22                                                                   |
-| Power-Up Sequence ...................................................................                     | 22                                                                   |
-| Trigger..........................................................................................         | 22                                                                   |
-| Sample Rate.................................................................................              | 23                                                                   |
-| Datapath Processing...................................................................                    | 23                                                                   |
-| Spectral Alarms...........................................................................                | 25                                                                   |
-| Mechanical Mounting Recommendations..............................                                         | 25                                                                   |
-| User Register Memory Map..........................................................                        | 26                                                                   |
-| User Register Details ......................................................................              | 32                                                                   |
-| PAGE_ID (Page Number).........................................................                            | 32                                                                   |
-| TEMP_OUT (Internal Temperature)......................................                                     | 32                                                                   |
-| SUPPLY_OUT (Power Supply Voltage) ..................................                                      | 32                                                                   |
-| FFT_AVG1, Spectral Averaging ...............................................                              | 32                                                                   |
-| FFT_AVG2, Spectral Averaging ...............................................                              | 33                                                                   |
-| BUF_PNTR, Buffer Pointer ......................................................                           | 33                                                                   |
-| REC_PNTR, Record Pointer.....................................................                             | 34                                                                   |
-| X_BUF, Buffer Access Register, X-Axis...................................                                  | 34                                                                   |
-| Y_BUF, Buffer Access Register, Y-Axis...................................                                  | 35                                                                   |
+| Features .............................................................................................. | 1 |
+| - | - |
+| Applications....................................................................................... | 1 |
+| Functional Block Diagram .............................................................. | 1 |
+| General Description......................................................................... | 1 |
+| Revision History ............................................................................... | 3 |
+| Specifications..................................................................................... | 4 |
+| Timing Specifications | .................................................................. 5 |
+| Absolute Maximum Ratings............................................................ | 7 |
+| Thermal Resistance...................................................................... | 7 |
+| ESD Caution.................................................................................. | 7 |
+| Pin Configuration and Function Descriptions............................. | 8 |
+| Typical Performance Characteristics | ............................................. 9 |
+| Theory of Operation ...................................................................... | 14 |
+| Core Sensors................................................................................ | 14 |
+| Signal Processsing ...................................................................... | 14 |
+| Modes of Operation................................................................... | 15 |
+| Data Recording Options............................................................ | 16 |
+| User Interface.............................................................................. | 19 |
+| Basic Operation............................................................................... | 22 |
+| Device Configuration ................................................................ | 22 |
+| Dual Memory Structure ............................................................ | 22 |
+| Power-Up Sequence ................................................................... | 22 |
+| Trigger.......................................................................................... | 22 |
+| Sample Rate................................................................................. | 23 |
+| Datapath Processing................................................................... | 23 |
+| Spectral Alarms........................................................................... | 25 |
+| Mechanical Mounting Recommendations.............................. | 25 |
+| User Register Memory Map.......................................................... | 26 |
+| User Register Details ...................................................................... | 32 |
+| PAGE_ID (Page Number)......................................................... | 32 |
+| TEMP_OUT (Internal Temperature)...................................... | 32 |
+| SUPPLY_OUT (Power Supply Voltage) .................................. | 32 |
+| FFT_AVG1, Spectral Averaging ............................................... | 32 |
+| FFT_AVG2, Spectral Averaging ............................................... | 33 |
+| BUF_PNTR, Buffer Pointer ...................................................... | 33 |
+| REC_PNTR, Record Pointer..................................................... | 34 |
+| X_BUF, Buffer Access Register, X-Axis................................... | 34 |
+| Y_BUF, Buffer Access Register, Y-Axis................................... | 35 |
 
-| Z_BUF/RSS_BUF, Buffer Access Register, Z-Axis.....................                                                                      | 35                                                       |
-|-----------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------|
-| X_ANULL, X-AXIS Bias Calibration Register.......................                                                                        | 36                                                       |
-| Y_ANULL, Y-AXIS Bias Calibration Register.......................                                                                        | 36                                                       |
-| Z_ANULL, Z-AXIS Bias Calibration Register .......................                                                                       | 36                                                       |
-| REC_CTRL, Recording Control                                                                                                             | .............................................. 36        |
-| RT_CTRL, Real TIme Streaming Control                                                                                                    | .............................. 38                        |
-| REC_PRD, Record Period.........................................................                                                         | 38                                                       |
-| ALM_F_LOW, Alarm Frequency Band                                                                                                         | .................................. 38                    |
-| ALM_F_HIGH, Alarm Frequency Band................................                                                                        | 38                                                       |
-| ALM_X_MAG1, Alarm Level 1 X-Axis..................................                                                                      | 39                                                       |
-| ALM_Y_MAG1, Alarm Level 1 Y-Axis..................................                                                                      | 39                                                       |
-| ALM_Z_MAG1, Alarm Level 1 Z-Axis                                                                                                        | .................................. 39                    |
-| ALM_X_MAG2, Alarm Level 2 X-Axis..................................                                                                      | 39                                                       |
-| ALM_Y_MAG2, Alarm Level 2 Y-Axis..................................                                                                      | 40                                                       |
-| ALM_Z_MAG2, Alarm Level 2 Z-Axis                                                                                                        | .................................. 40                    |
-| ALM_PNTR, Alarm Pointer.....................................................                                                            | 40                                                       |
-| ALM_S_MAG Alarm Level ......................................................                                                            | 40                                                       |
-| ALM_CTRL, Alarm Conrol                                                                                                                  | ..................................................... 40 |
-| FILT_CTRL, Filter Control.......................................................                                                        | 41                                                       |
-| AVG_CNT, Decimation Control..............................................                                                               | 41                                                       |
-| DIAG_STAT, Status, and Error Flags.......................................                                                               | 42                                                       |
-| GLOB_CMD, Global Commands............................................                                                                   | 42                                                       |
-| ALM_X_STAT, Alarm Status X-Axis                                                                                                         | ...................................... 42                |
-| ALM_Y_STAT, Alarm Status Y-Axis.......................................                                                                  | 43                                                       |
-| ALM_Z_STAT, Alarm Status Z-axis........................................                                                                 | 43                                                       |
-| ALM_X_PEAK, Alarm Peak Level X-Axis.............................                                                                        | 43                                                       |
-| ALM_Y_PEAK, Alarm Peak LeveL Y-AXIS..........................                                                                           | 43                                                       |
-| ALM_Z_PEAK, Alarm Peak Level Z-AXIS............................                                                                         | 43                                                       |
-| TIME_STAMP_L and TIME_STAMP_H, Data Record Timestamp................................................................................... | 44 44                                                    |
-| DAY_REV, Day and Revision...................................................                                                            |                                                          |
-| YEAR_MON, Year and Month.................................................                                                               | 44                                                       |
-| PROD_ID, Product Identification ...........................................                                                             | 44                                                       |
-| SERIAL_NUM, Serial Number................................................                                                               | 44                                                       |
-| USER_SCRATCH......................................................................                                                      | 44                                                       |
-| REC_FLASH_CNT, Record Flash Endurance                                                                                                   | ....................... 44                               |
-| MISC_CTRL, Miscellaneous Control                                                                                                        | ..................................... 45                 |
-| REC_INFO1, Record Information...........................................                                                                | 45                                                       |
+| Z_BUF/RSS_BUF, Buffer Access Register, Z-Axis..................... | 35 |
+| - | - |
+| X_ANULL, X-AXIS Bias Calibration Register....................... | 36 |
+| Y_ANULL, Y-AXIS Bias Calibration Register....................... | 36 |
+| Z_ANULL, Z-AXIS Bias Calibration Register ....................... | 36 |
+| REC_CTRL, Recording Control | .............................................. 36 |
+| RT_CTRL, Real TIme Streaming Control | .............................. 38 |
+| REC_PRD, Record Period......................................................... | 38 |
+| ALM_F_LOW, Alarm Frequency Band | .................................. 38 |
+| ALM_F_HIGH, Alarm Frequency Band................................ | 38 |
+| ALM_X_MAG1, Alarm Level 1 X-Axis.................................. | 39 |
+| ALM_Y_MAG1, Alarm Level 1 Y-Axis.................................. | 39 |
+| ALM_Z_MAG1, Alarm Level 1 Z-Axis | .................................. 39 |
+| ALM_X_MAG2, Alarm Level 2 X-Axis.................................. | 39 |
+| ALM_Y_MAG2, Alarm Level 2 Y-Axis.................................. | 40 |
+| ALM_Z_MAG2, Alarm Level 2 Z-Axis | .................................. 40 |
+| ALM_PNTR, Alarm Pointer..................................................... | 40 |
+| ALM_S_MAG Alarm Level ...................................................... | 40 |
+| ALM_CTRL, Alarm Conrol | ..................................................... 40 |
+| FILT_CTRL, Filter Control....................................................... | 41 |
+| AVG_CNT, Decimation Control.............................................. | 41 |
+| DIAG_STAT, Status, and Error Flags....................................... | 42 |
+| GLOB_CMD, Global Commands............................................ | 42 |
+| ALM_X_STAT, Alarm Status X-Axis | ...................................... 42 |
+| ALM_Y_STAT, Alarm Status Y-Axis....................................... | 43 |
+| ALM_Z_STAT, Alarm Status Z-axis........................................ | 43 |
+| ALM_X_PEAK, Alarm Peak Level X-Axis............................. | 43 |
+| ALM_Y_PEAK, Alarm Peak LeveL Y-AXIS.......................... | 43 |
+| ALM_Z_PEAK, Alarm Peak Level Z-AXIS............................ | 43 |
+| TIME_STAMP_L and TIME_STAMP_H, Data Record Timestamp................................................................................... | 44 44 |
+| DAY_REV, Day and Revision................................................... |  |
+| YEAR_MON, Year and Month................................................. | 44 |
+| PROD_ID, Product Identification ........................................... | 44 |
+| SERIAL_NUM, Serial Number................................................ | 44 |
+| USER_SCRATCH...................................................................... | 44 |
+| REC_FLASH_CNT, Record Flash Endurance | ....................... 44 |
+| MISC_CTRL, Miscellaneous Control | ..................................... 45 |
+| REC_INFO1, Record Information........................................... | 45 |
 
 ## Data Sheet
 
-| Record Information, REC_INFO2                                                                                                                                                                             | ...........................................45                                 |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------|
-| REC_CNTR, Record Counter...................................................45                                                                                                                             |                                                                               |
-| ALM_X_FREQ, Severe Alarm Frequency...............................45                                                                                                                                       |                                                                               |
-| ALM_Y_FREQ, Severe Alarm Frequency...............................45                                                                                                                                       |                                                                               |
-| ALM_Z_FREQ, Severe Alarm Frequency                                                                                                                                                                        | ...............................46                                             |
-| STAT_PNTR, Statistic Result Pointer                                                                                                                                                                       | ......................................46                                      |
-| X_STAT, Statistic Result X-Axis................................................46                                                                                                                         |                                                                               |
-| Y_STAT, Statistic Result Y-Axis................................................47                                                                                                                         |                                                                               |
-| Z_STAT, Statistic Result Z-Axis ................................................47                                                                                                                        |                                                                               |
-| REVISION HISTORY                                                                                                                                                                                          |                                                                               |
-| 3/2021-Rev. 0 to Rev.A                                                                                                                                                                                    |                                                                               |
-| Changes to Features Section ............................................................1                                                                                                                 |                                                                               |
-| Changed Error Parameter to Error Over Temperature Parameter, Table 1 .............................................................................3                                                       |                                                                               |
-| Changes to Table 2                                                                                                                                                                                        | ............................................................................5 |
-| Changes to Figure 5 Caption ...........................................................6                                                                                                                  |                                                                               |
-| Deleted Figure 19; Renumbered Sequentially                                                                                                                                                                | .............................11                                               |
-| Changes to Figure 19 ......................................................................11                                                                                                             |                                                                               |
-| Changes to MTCData Format Section........................................17                                                                                                                               |                                                                               |
-| Changes to Table 9 and RTS Data Format Section.....................18                                                                                                                                     |                                                                               |
-| Delete Table 10; Renumbered Sequentially                                                                                                                                                                  | .................................18                                           |
-| Changes to Table 20                                                                                                                                                                                       | ........................................................................26    |
-| Changes to Table 21                                                                                                                                                                                       | ........................................................................32    |
-| Changes to REC_PNTR, Record Pointer Section and Table                                                                                                                                                     | 40.....34                                                                     |
-| Changes to X_BUF, Buffer Access Register, X-Axis Section, Table 44, and Table 46.....................................................................35                                                   |                                                                               |
-| Deleted Table 44 ..............................................................................35                                                                                                         |                                                                               |
-| Changes to Real-Time Burst Mode Timeout Enabled Section Added RT_CTRL, Real-Time Streaming Control Section, Table 56, and Table 57.....................................................................38 | .37                                                                           |
+| Record Information, REC_INFO2 | ...........................................45 |
+| - | - |
+| REC_CNTR, Record Counter...................................................45 |  |
+| ALM_X_FREQ, Severe Alarm Frequency...............................45 |  |
+| ALM_Y_FREQ, Severe Alarm Frequency...............................45 |  |
+| ALM_Z_FREQ, Severe Alarm Frequency | ...............................46 |
+| STAT_PNTR, Statistic Result Pointer | ......................................46 |
+| X_STAT, Statistic Result X-Axis................................................46 |  |
+| Y_STAT, Statistic Result Y-Axis................................................47 |  |
+| Z_STAT, Statistic Result Z-Axis ................................................47 |  |
+| REVISION HISTORY |  |
+| 3/2021-Rev. 0 to Rev.A |  |
+| Changes to Features Section ............................................................1 |  |
+| Changed Error Parameter to Error Over Temperature Parameter, Table 1 .............................................................................3 |  |
+| Changes to Table 2 | ............................................................................5 |
+| Changes to Figure 5 Caption ...........................................................6 |  |
+| Deleted Figure 19; Renumbered Sequentially | .............................11 |
+| Changes to Figure 19 ......................................................................11 |  |
+| Changes to MTCData Format Section........................................17 |  |
+| Changes to Table 9 and RTS Data Format Section.....................18 |  |
+| Delete Table 10; Renumbered Sequentially | .................................18 |
+| Changes to Table 20 | ........................................................................26 |
+| Changes to Table 21 | ........................................................................32 |
+| Changes to REC_PNTR, Record Pointer Section and Table | 40.....34 |
+| Changes to X_BUF, Buffer Access Register, X-Axis Section, Table 44, and Table 46.....................................................................35 |  |
+| Deleted Table 44 ..............................................................................35 |  |
+| Changes to Real-Time Burst Mode Timeout Enabled Section Added RT_CTRL, Real-Time Streaming Control Section, Table 56, and Table 57.....................................................................38 | .37 |
 
 ## [ADcmXL3021](https://www.analog.com/ADcmXL3021?doc=ADcmXL3021.pdf)
 
@@ -230,64 +230,64 @@ TA = 25°C, VDD = 3.3 V, unless otherwise noted.
 
 Table 1.
 
-| Parameter                      | Test Conditions/Comments                         |    Min | Typ    | Max   | Unit     |
-|--------------------------------|--------------------------------------------------|--------|--------|-------|----------|
-| ACCELEROMETERS                 |                                                  |        |        |       |          |
-| Measurement Range 1            |                                                  |        | ±50    |       | g        |
-| Sensitivity                    |                                                  |        |        |       |          |
-| FFT                            |                                                  |        | 0.9535 |       | m g /LSB |
-| Time Domain                    |                                                  |        | 1.907  |       | m g /LSB |
-| Error Over Temperature         |                                                  |        | ±5     |       | %        |
-| Nonlinearity                   | Best fit, straight line, full scale (FS) = ±50 g |        | ±0.2   | ±1.25 | %        |
-| Cross Axis Sensitivity         |                                                  |        | 2      |       | %        |
-| Alignment Error                | With respect to package                          |        | 2      |       | Degrees  |
-| Offset Error over Temperature  | T A = -40°C to +105°C                            |        | ±5     |       | g        |
-| Offset Temperature Coefficient | T A = -40°C to +105°C                            |        | 34     |       | m g /°C  |
-| Output Noise                   | Real-time streaming (RTS) mode                   |        | 3.2    |       | m g rms  |
-| Output Noise Density           | 100Hzto10kHz,allaxes,AVG_CNT=0,MTCmode           |        | 26     |       | µ g /√Hz |
-| Output Noise Density           | 1 Hz to 10 kHz, all axes, no filtering, RTS mode |        | 32     |       | µ g /√Hz |
-| 3 dB Bandwidth                 | All axes                                         | 10,000 |        |       | Hz       |
-| Sensor Resonant Frequency      |                                                  |        | 21     |       | kHz      |
-| CONVERSION RATE                |                                                  |        |        | 220   | kSPS     |
-| Clock Accuracy                 |                                                  |        | 3      |       | %        |
-| FUNCTIONALTIMING               |                                                  |        |        |       |          |
-| Factory Reset Time Recovery    |                                                  |        | 130    |       | ms       |
-| Start UpTime                   | Time from supply voltage reaching 3.0V from      |        | 220    |       | ms       |
-| Self Test Time                 |                                                  |        | 93     |       | ms       |
-| LOGIC INPUTS                   |                                                  |        |        |       |          |
-| Input High Voltage,V INH       |                                                  |    2.5 |        |       | V        |
-| Input LowVoltage,V INL         |                                                  |        |        | 0.45  | V        |
-| Logic 1 Input Current, I INH   | V IH = 3.3V                                      |        | 0.01   | 0.2   | µA       |
-| Logic 0 Input Current, I INL   | V IL = 0V                                        |        |        |       |          |
-| All Except RST                 |                                                  |        |        | 100   | µA       |
-| RST                            |                                                  |        | 1      |       | mA       |
-| Input Capacitance, C IN        |                                                  |        | 10     |       | pF       |
-| DIGITAL OUTPUTS                |                                                  |        |        |       |          |
-| Output Voltage                 |                                                  |        |        |       |          |
-| High,V OH                      | I OH =-1mA                                       |    1.4 |        |       | V        |
-| Low,V OL                       | I OL =1mA                                        |        |        | 0.4   | V        |
-| Output Current                 |                                                  |        |        |       |          |
-| High, I OH                     | I OH =-1mA                                       |        |        | 2     | mA       |
-| Low, I OL                      | I OL =1mA                                        |        |        | 2     | mA       |
-| FLASH MEMORY                   |                                                  |        |        |       |          |
-| Endurance 2                    |                                                  | 10,000 |        |       | Cycles   |
-| Data Retention 3               | T J = 85°C, see Figure 52                        |        | 10     |       | Years    |
-| THERMALSHUTDOWN                |                                                  |        |        |       |          |
-| Thermal ShutdownThreshold      | T J rising                                       |        | 125    |       | °C       |
-| Thermal Shutdown Hysteresis    |                                                  |        | 15     |       | °C       |
+| Parameter | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| ACCELEROMETERS |  |  |  |  |  |
+| Measurement Range 1 |  |  | ±50 |  | g |
+| Sensitivity |  |  |  |  |  |
+| FFT |  |  | 0.9535 |  | m g /LSB |
+| Time Domain |  |  | 1.907 |  | m g /LSB |
+| Error Over Temperature |  |  | ±5 |  | % |
+| Nonlinearity | Best fit, straight line, full scale (FS) = ±50 g |  | ±0.2 | ±1.25 | % |
+| Cross Axis Sensitivity |  |  | 2 |  | % |
+| Alignment Error | With respect to package |  | 2 |  | Degrees |
+| Offset Error over Temperature | T A = -40°C to +105°C |  | ±5 |  | g |
+| Offset Temperature Coefficient | T A = -40°C to +105°C |  | 34 |  | m g /°C |
+| Output Noise | Real-time streaming (RTS) mode |  | 3.2 |  | m g rms |
+| Output Noise Density | 100Hzto10kHz,allaxes,AVG_CNT=0,MTCmode |  | 26 |  | µ g /√Hz |
+| Output Noise Density | 1 Hz to 10 kHz, all axes, no filtering, RTS mode |  | 32 |  | µ g /√Hz |
+| 3 dB Bandwidth | All axes | 10,000 |  |  | Hz |
+| Sensor Resonant Frequency |  |  | 21 |  | kHz |
+| CONVERSION RATE |  |  |  | 220 | kSPS |
+| Clock Accuracy |  |  | 3 |  | % |
+| FUNCTIONALTIMING |  |  |  |  |  |
+| Factory Reset Time Recovery |  |  | 130 |  | ms |
+| Start UpTime | Time from supply voltage reaching 3.0V from |  | 220 |  | ms |
+| Self Test Time |  |  | 93 |  | ms |
+| LOGIC INPUTS |  |  |  |  |  |
+| Input High Voltage,V INH |  | 2.5 |  |  | V |
+| Input LowVoltage,V INL |  |  |  | 0.45 | V |
+| Logic 1 Input Current, I INH | V IH = 3.3V |  | 0.01 | 0.2 | µA |
+| Logic 0 Input Current, I INL | V IL = 0V |  |  |  |  |
+| All Except RST |  |  |  | 100 | µA |
+| RST |  |  | 1 |  | mA |
+| Input Capacitance, C IN |  |  | 10 |  | pF |
+| DIGITAL OUTPUTS |  |  |  |  |  |
+| Output Voltage |  |  |  |  |  |
+| High,V OH | I OH =-1mA | 1.4 |  |  | V |
+| Low,V OL | I OL =1mA |  |  | 0.4 | V |
+| Output Current |  |  |  |  |  |
+| High, I OH | I OH =-1mA |  |  | 2 | mA |
+| Low, I OL | I OL =1mA |  |  | 2 | mA |
+| FLASH MEMORY |  |  |  |  |  |
+| Endurance 2 |  | 10,000 |  |  | Cycles |
+| Data Retention 3 | T J = 85°C, see Figure 52 |  | 10 |  | Years |
+| THERMALSHUTDOWN |  |  |  |  |  |
+| Thermal ShutdownThreshold | T J rising |  | 125 |  | °C |
+| Thermal Shutdown Hysteresis |  |  | 15 |  | °C |
 
 ## Data Sheet
 
-| Parameter                                | Test Conditions/Comments                                                                                   |   Min |   Typ |   Max | Unit   |
-|------------------------------------------|------------------------------------------------------------------------------------------------------------|-------|-------|-------|--------|
-| OUT_VDDMMONITOR OUTPUT Output Resistance | Logic output; logic high indicates good condition Logic low when internal temperature exceed allowed range |    90 |   100 |   110 | kΩ     |
-| POWER SUPPLYVOLTAGE                      | Operating voltage range,VDD                                                                                |   3.0 |   3.3 |   3.6 | V      |
-| Power Supply Current                     | Operating mode,VDD = 3.0V                                                                                  |       |  30.2 |       | mA     |
-|                                          | Operating mode,VDD = 3.3V                                                                                  |       |  30.6 |       | mA     |
-|                                          | Operating mode,VDD = 3.6V                                                                                  |       |  31.6 |       | mA     |
-|                                          | Sleep mode,VDD = 3.0V                                                                                      |       |     1 |       | mA     |
-|                                          | Sleep mode,VDD = 3.3V                                                                                      |       |   1.5 |       | mA     |
-|                                          | Sleep mode,VDD = 3.6V                                                                                      |       |   2.3 |       | mA     |
+| Parameter | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| OUT_VDDMMONITOR OUTPUT Output Resistance | Logic output; logic high indicates good condition Logic low when internal temperature exceed allowed range | 90 | 100 | 110 | kΩ |
+| POWER SUPPLYVOLTAGE | Operating voltage range,VDD | 3.0 | 3.3 | 3.6 | V |
+| Power Supply Current | Operating mode,VDD = 3.0V |  | 30.2 |  | mA |
+|  | Operating mode,VDD = 3.3V |  | 30.6 |  | mA |
+|  | Operating mode,VDD = 3.6V |  | 31.6 |  | mA |
+|  | Sleep mode,VDD = 3.0V |  | 1 |  | mA |
+|  | Sleep mode,VDD = 3.3V |  | 1.5 |  | mA |
+|  | Sleep mode,VDD = 3.6V |  | 2.3 |  | mA |
 
 ## TIMING SPECIFICATIONS
 
@@ -295,21 +295,21 @@ TC = 25°C, VDD = 3.3 V, unless otherwise noted.
 
 ## Table 2.
 
-|            |                                                                                               | NormalMode   | NormalMode   | NormalMode   | RTSMode   | RTSMode   | RTSMode   |      |
-|------------|-----------------------------------------------------------------------------------------------|--------------|--------------|--------------|-----------|-----------|-----------|------|
-| Parameter  | Description                                                                                   | Min 1        | Typ          | Max 1        | Min       | Typ       | Max 1     | Unit |
-| f SCLK     | SCLK frequency                                                                                | 0.01         |              | 14           | 12.5 2    |           | 14        | MHz  |
-| t STALL    | Stall period between data bytes                                                               | 16           |              |              |           | N/A 3     |           | µs   |
-| t CLS      | SCLK low period                                                                               | 35.7         |              |              | 35.7      |           |           | ns   |
-| t CHS      | SCLK high period                                                                              | 35.7         |              |              | 35.7      |           |           | ns   |
-| t CS       | CS to SCLK edge                                                                               | 35.7         |              |              | 35.7      |           |           | ns   |
-| t DAV      | DOUT valid after SCLK edge                                                                    |              |              | 20           |           |           | 20        | ns   |
-| t DSU      | DIN setup time before SCLKrisingedge                                                          | 6            |              |              | 6         |           |           | ns   |
-| t DHD      | DIN hold time after SCLK rising edge                                                          | 8            |              |              | 8         |           |           | ns   |
-| t DSOE     | CS assertion to DOUT active                                                                   |              |              | 20           | 0         |           | 20        | ns   |
-| t HD       | SCLK edge to DOUT invalid                                                                     |              |              | 20           |           |           | 20        | ns   |
-| t SFS      | Last SCLK edge to CS deassertion                                                              | 35.7         |              |              | 35.7      |           |           | ns   |
-| t RTS_BUSY | RTS mode only, data out valid burst readout period end before BUSY rising edge for next burst |              | N/A          |              | 5         |           |           | µs   |
+|  |  | NormalMode | NormalMode | NormalMode | RTSMode | RTSMode | RTSMode |  |
+| - | - | - | - | - | - | - | - | - |
+| Parameter | Description | Min 1 | Typ | Max 1 | Min | Typ | Max 1 | Unit |
+| f SCLK | SCLK frequency | 0.01 |  | 14 | 12.5 2 |  | 14 | MHz |
+| t STALL | Stall period between data bytes | 16 |  |  |  | N/A 3 |  | µs |
+| t CLS | SCLK low period | 35.7 |  |  | 35.7 |  |  | ns |
+| t CHS | SCLK high period | 35.7 |  |  | 35.7 |  |  | ns |
+| t CS | CS to SCLK edge | 35.7 |  |  | 35.7 |  |  | ns |
+| t DAV | DOUT valid after SCLK edge |  |  | 20 |  |  | 20 | ns |
+| t DSU | DIN setup time before SCLKrisingedge | 6 |  |  | 6 |  |  | ns |
+| t DHD | DIN hold time after SCLK rising edge | 8 |  |  | 8 |  |  | ns |
+| t DSOE | CS assertion to DOUT active |  |  | 20 | 0 |  | 20 | ns |
+| t HD | SCLK edge to DOUT invalid |  |  | 20 |  |  | 20 | ns |
+| t SFS | Last SCLK edge to CS deassertion | 35.7 |  |  | 35.7 |  |  | ns |
+| t RTS_BUSY | RTS mode only, data out valid burst readout period end before BUSY rising edge for next burst |  | N/A |  | 5 |  |  | µs |
 
 ## Timing Diagrams
 
@@ -333,18 +333,18 @@ Figure 5. RTS Read Function Sequence Diagram, First Five Segments
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| Table 3.                     |                 |
-|------------------------------|-----------------|
-| Parameter                    | Rating          |
-| Acceleration                 |                 |
-| Any Axis, Unpowered          | 2000 g          |
-| Any Axis, Powered            | 2000 g          |
-| VDD toGND                    | -0.3V to +3.6V  |
-| Digital Input Voltage toGND  | -0.3V to +3.6V  |
-| Digital Output Voltage toGND | -0.3V to +3.6V  |
-| Temperature, T A             |                 |
-| Operating Range              | -40°C to +105°C |
-| Storage Range                | -65°C to +150°C |
+| Table 3. |  |
+| - | - |
+| Parameter | Rating |
+| Acceleration |  |
+| Any Axis, Unpowered | 2000 g |
+| Any Axis, Powered | 2000 g |
+| VDD toGND | -0.3V to +3.6V |
+| Digital Input Voltage toGND | -0.3V to +3.6V |
+| Digital Output Voltage toGND | -0.3V to +3.6V |
+| Temperature, T A |  |
+| Operating Range | -40°C to +105°C |
+| Storage Range | -65°C to +150°C |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -374,9 +374,9 @@ where IDD is the current consumption of the device.
 
 ## Table 4. Thermal Resistance
 
-| PackageType   | θ JA     | θ JC     |
-|---------------|----------|----------|
-| ML-14-7 1     | 65.1°C/W | 33.2°C/W |
+| PackageType | θ JA | θ JC |
+| - | - | - |
+| ML-14-7 1 | 65.1°C/W | 33.2°C/W |
 
 1 Thermal impedance simulated values come from a case with four machine screws at a size of M2.5 × 0.4 mm (torque = 25 inch-pounds). Secure the ADcmXL3021 to the PCB.
 
@@ -392,22 +392,22 @@ Figure 6. Pin Configuration
 
 Table 5. Pin Function Descriptions
 
-|   Pin No. | Mnemonic   | Type   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-|-----------|------------|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|         1 | GND        | Supply | Ground.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-|         2 | ALM1       | Output | Digital Output Only, Alarm 1 Output. This pin is configured by the ALM_CTRL register and is not used in real-time streaming mode.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-|         3 | SYNC/RTS   | Input  | Sync Function (SYNC)/RTS Burst Start/Stop (RTS). This pin is an digital input only, and is edge (not level) sensitive. This pin must be enabled in the MISC_CTRL register (Bit 12) before being used as an external trigger.The SYNC pulse width must be at least 50 ns. In MTC and MFFT modes, the SYNC pin acts as a manual trigger, this pin initiates a record capture event when a low to high transition is detected, equivalent to SPI Command 0x0800 to the GLOB_CMD register. In RTS and AFFT mode, when the logic level on this pin is high, conversion is active.When the logic level on this pin is low, conversion is stopped after the current data record is completed.                                                                     |
-|         4 | ALM2       | Output | Digital Output Only, Alarm 2 Output. This pin is configured by the ALM_CTRL register and is not used in real-time streaming mode.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-|         5 | BUSY       | Output | Busy or Data Ready Indicator, Digital Output Only. In RTS mode,this pin is a logical output to indicate that data is ready and available for download. The logical state resets to logic low when data is loading to the output buffers.The pin is set high when data is ready for download. In other capture modes, the busy indicator identifies the state of the module processor and if it is available for external commands.When a command is executing, SPI access is not allowed and the device is in a busy state. After this process completes, whether acommandorarecord,theSPI is released and the BUSYpinis set to logic high state. Note that there is one exception to SPI port access while in the busy state: a capture can be terminated |
-|         6 | OUT_VDDM   | Output | Power Supply Monitor (Digital Output). This pin is logic low when temperature exceeds threshold and automatic shutdown occurs.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-|         7 | RST        | Input  | Hardware Reset, Digital Input Only, Active Low. This pin enters the device in a known state by resetting the microcontroller. This pin also loads the user configurable parameters from flash memory.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-|         8 | VDD        | Supply | Power Supply.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-|         9 | GND        | Supply | Ground.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-|        10 | GND        | Supply | Ground.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-|        11 | DIN        | Input  | SPI, Data Input Line.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-|        12 | DOUT       | Output | SPI, Data Output. DOUT is an output when CS is low.When CS is high, DOUT is in a three-state, high impedance mode.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-|        13 | SCLK       | Input  | SPI, Serial Clock.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-|        14 | CS         | Input  | SPI, Chip Select.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| Pin No. | Mnemonic | Type | Description |
+| - | - | - | - |
+| 1 | GND | Supply | Ground. |
+| 2 | ALM1 | Output | Digital Output Only, Alarm 1 Output. This pin is configured by the ALM_CTRL register and is not used in real-time streaming mode. |
+| 3 | SYNC/RTS | Input | Sync Function (SYNC)/RTS Burst Start/Stop (RTS). This pin is an digital input only, and is edge (not level) sensitive. This pin must be enabled in the MISC_CTRL register (Bit 12) before being used as an external trigger.The SYNC pulse width must be at least 50 ns. In MTC and MFFT modes, the SYNC pin acts as a manual trigger, this pin initiates a record capture event when a low to high transition is detected, equivalent to SPI Command 0x0800 to the GLOB_CMD register. In RTS and AFFT mode, when the logic level on this pin is high, conversion is active.When the logic level on this pin is low, conversion is stopped after the current data record is completed. |
+| 4 | ALM2 | Output | Digital Output Only, Alarm 2 Output. This pin is configured by the ALM_CTRL register and is not used in real-time streaming mode. |
+| 5 | BUSY | Output | Busy or Data Ready Indicator, Digital Output Only. In RTS mode,this pin is a logical output to indicate that data is ready and available for download. The logical state resets to logic low when data is loading to the output buffers.The pin is set high when data is ready for download. In other capture modes, the busy indicator identifies the state of the module processor and if it is available for external commands.When a command is executing, SPI access is not allowed and the device is in a busy state. After this process completes, whether acommandorarecord,theSPI is released and the BUSYpinis set to logic high state. Note that there is one exception to SPI port access while in the busy state: a capture can be terminated |
+| 6 | OUT_VDDM | Output | Power Supply Monitor (Digital Output). This pin is logic low when temperature exceeds threshold and automatic shutdown occurs. |
+| 7 | RST | Input | Hardware Reset, Digital Input Only, Active Low. This pin enters the device in a known state by resetting the microcontroller. This pin also loads the user configurable parameters from flash memory. |
+| 8 | VDD | Supply | Power Supply. |
+| 9 | GND | Supply | Ground. |
+| 10 | GND | Supply | Ground. |
+| 11 | DIN | Input | SPI, Data Input Line. |
+| 12 | DOUT | Output | SPI, Data Output. DOUT is an output when CS is low.When CS is high, DOUT is in a three-state, high impedance mode. |
+| 13 | SCLK | Input | SPI, Serial Clock. |
+| 14 | CS | Input | SPI, Chip Select. |
 
 ## TYPICAL PERFORMANCE CHARACTERISTICS
 
@@ -627,20 +627,20 @@ The ADcmXL3021 samples, processes, and stores vibration data from three axes (x,
 
 Table 6. Output Data Registers
 
-| Register     | Address   | Description                      |
-|--------------|-----------|----------------------------------|
-| TEMP_OUT     | 0x02      | Internal temperature measurement |
-| SUPPLY_OUT   | 0x04      | Internalpower supply measurement |
-| BUF_PNTR     | 0x0A      | Data buffer index pointer        |
-| REC_PNTR     | 0x0C      | FFT record index pointer         |
-| X_BUF        | 0x0E      | X-axis accelerometer buffer      |
-| Y_BUF        | 0x10      | Y-axis accelerometer buffer      |
-| Z_BUF        | 0x12      | Z-axis accelerometer buffer      |
-| GLOB_CMD     | 0x3E      | Global commandregister           |
-| TIME_STAMP_L | 0x4C      | Timestamp, lower word            |
-| TIME_STAMP_H | 0x4E      | Timestamp, upper word            |
-| REC_INFO1    | 0x66      | FFT record header information    |
-| REC_INFO2    | 0x68      | FFT record header information    |
+| Register | Address | Description |
+| - | - | - |
+| TEMP_OUT | 0x02 | Internal temperature measurement |
+| SUPPLY_OUT | 0x04 | Internalpower supply measurement |
+| BUF_PNTR | 0x0A | Data buffer index pointer |
+| REC_PNTR | 0x0C | FFT record index pointer |
+| X_BUF | 0x0E | X-axis accelerometer buffer |
+| Y_BUF | 0x10 | Y-axis accelerometer buffer |
+| Z_BUF | 0x12 | Z-axis accelerometer buffer |
+| GLOB_CMD | 0x3E | Global commandregister |
+| TIME_STAMP_L | 0x4C | Timestamp, lower word |
+| TIME_STAMP_H | 0x4E | Timestamp, upper word |
+| REC_INFO1 | 0x66 | FFT record header information |
+| REC_INFO2 | 0x68 | FFT record header information |
 
 ## Reading Data from the Data Buffer
 
@@ -652,10 +652,10 @@ Figure 38. Data Buffer Structure and Operation
 
 Table 7. BUF\_PNTR (Base Address = 0x0A), Read/Write
 
-| Bits    | Description (Default = 0x0000)                       |
-|---------|------------------------------------------------------|
-| [15:12] | Not used                                             |
-| [11:0]  | Data bits; range = 0 to 2047 (FFT), 0 to 4095 (time) |
+| Bits | Description (Default = 0x0000) |
+| - | - |
+| [15:12] | Not used |
+| [11:0] | Data bits; range = 0 to 2047 (FFT), 0 to 4095 (time) |
 
 ## Accessing FFT Record Data
 
@@ -697,31 +697,31 @@ The scale of all statistics are consistent with the data format selected (for ex
 
 Table 9. MTC Mode, 50 g Range, Data Format Examples
 
-|   Acceleration (m g ) (1.907 mg/LSB) |     LSB | Hex    | Binary              |
-|--------------------------------------|---------|--------|---------------------|
-|                             +62486.7 | +32,767 | 0x7FFF | 0111 1111 1111 1111 |
-|                             +12498.5 |   +6554 | 0x199A | 0001 1001 1001 1010 |
-|                                 +3.9 |      +2 | 0x0002 | 0000 0000 0000 0010 |
-|                                 +1.9 |      +1 | 0x0001 | 0000 0000 0000 0001 |
-|                                    0 |       0 | 0x0000 | 0000 0000 0000 0000 |
-|                                 -1.9 |      -1 | 0xFFFF | 1111 1111 1111 1111 |
-|                                 -3.8 |      -2 | 0xFFFE | 1111 1111 1111 1110 |
-|                             -12498.5 |   -6554 | 0xE666 | 1110 0110 0110 0110 |
-|                             -62488.6 | -32,768 | 0x8000 | 1000 0000 0000 0000 |
+| Acceleration (m g ) (1.907 mg/LSB) | LSB | Hex | Binary |
+| - | - | - | - |
+| +62486.7 | +32,767 | 0x7FFF | 0111 1111 1111 1111 |
+| +12498.5 | +6554 | 0x199A | 0001 1001 1001 1010 |
+| +3.9 | +2 | 0x0002 | 0000 0000 0000 0010 |
+| +1.9 | +1 | 0x0001 | 0000 0000 0000 0001 |
+| 0 | 0 | 0x0000 | 0000 0000 0000 0000 |
+| -1.9 | -1 | 0xFFFF | 1111 1111 1111 1111 |
+| -3.8 | -2 | 0xFFFE | 1111 1111 1111 1110 |
+| -12498.5 | -6554 | 0xE666 | 1110 0110 0110 0110 |
+| -62488.6 | -32,768 | 0x8000 | 1000 0000 0000 0000 |
 
 If RSS calculation is enabled in MTC mode, the RSS of all three axes is placed in the Z\_BUF registers. X and y time domain data is still available in the respective buffers, but the contents of Z\_BUF are replaced with the RSS values. If RSS is enabled, the x-axis and y-axis alarms still apply to the respective axes, but the z-axis alarms apply to the RSS values.
 
 Table 10. X\_BUF (Base Address = 0x0E), Read Only
 
-| Bits                                             | Description (Default = 0x8000)                                                                       |
-|--------------------------------------------------|------------------------------------------------------------------------------------------------------|
-| [15:0]                                           | X-axis acceleration data buffer register. Format = twos complement (time), unsigned integer (FFT).   |
-| Table 11. Y_BUF (Base Address = 0x10), Read Only | Table 11. Y_BUF (Base Address = 0x10), Read Only                                                     |
-| Bits                                             | Description (Default = 0x8000)                                                                       |
-| [15:0]                                           | Y-axis acceleration data buffer register. Format = twos complement (time), unsigned integer (FFT).   |
-| Table 12. Z_BUF (Base Address = 0x12), Read Only | Table 12. Z_BUF (Base Address = 0x12), Read Only                                                     |
-| Bits                                             | Description (Default = 0x8000)                                                                       |
-| [15:0]                                           | Z-acceleration or RSS data buffer register. Format = twos complement (time), unsigned integer (FFT). |
+| Bits | Description (Default = 0x8000) |
+| - | - |
+| [15:0] | X-axis acceleration data buffer register. Format = twos complement (time), unsigned integer (FFT). |
+| Table 11. Y_BUF (Base Address = 0x10), Read Only | Table 11. Y_BUF (Base Address = 0x10), Read Only |
+| Bits | Description (Default = 0x8000) |
+| [15:0] | Y-axis acceleration data buffer register. Format = twos complement (time), unsigned integer (FFT). |
+| Table 12. Z_BUF (Base Address = 0x12), Read Only | Table 12. Z_BUF (Base Address = 0x12), Read Only |
+| Bits | Description (Default = 0x8000) |
+| [15:0] | Z-acceleration or RSS data buffer register. Format = twos complement (time), unsigned integer (FFT). |
 
 ## FFT Data Format (for AFFT and MFFT modes)
 
@@ -737,22 +737,22 @@ When reading the X\_BUF register (as well as Y\_BUF and Z\_BUF), BUF\_PNTR autom
 
 Table 13. FFT Magnitude Conversion from Register Value, Data Format Examples
 
-| FFT Buffer ReadValue (Bits)   |   FFT Averages | Magnitude   |
-|-------------------------------|----------------|-------------|
-| 0x0001                        |              1 | 0.953823m g |
-| 0x0002                        |              1 | 0.954146m g |
-| 0x00FF                        |              1 | 1.039447m g |
-| 0x7D00                        |              1 | 48.18528 g  |
-| 0x0001                        |              2 | 0.476911m g |
-| 0x0002                        |              2 | 0.477073m g |
-| 0x00FF                        |              2 | 0.519724m g |
-| 0x0005                        |              4 | 0.238779m g |
-| 0x05FF                        |              4 | 0.400762m g |
-| 0x7530                        |              4 | 6.121809 g  |
-| 0x00FF                        |              8 | 0.129931m g |
-| 0x7D00                        |              8 | 6.02316 g   |
-| 0x7D00                        |             16 | 3.01158 g   |
-| 0xAFCE                        |            128 | 30.65768 g  |
+| FFT Buffer ReadValue (Bits) | FFT Averages | Magnitude |
+| - | - | - |
+| 0x0001 | 1 | 0.953823m g |
+| 0x0002 | 1 | 0.954146m g |
+| 0x00FF | 1 | 1.039447m g |
+| 0x7D00 | 1 | 48.18528 g |
+| 0x0001 | 2 | 0.476911m g |
+| 0x0002 | 2 | 0.477073m g |
+| 0x00FF | 2 | 0.519724m g |
+| 0x0005 | 4 | 0.238779m g |
+| 0x05FF | 4 | 0.400762m g |
+| 0x7530 | 4 | 6.121809 g |
+| 0x00FF | 8 | 0.129931m g |
+| 0x7D00 | 8 | 6.02316 g |
+| 0x7D00 | 16 | 3.01158 g |
+| 0xAFCE | 128 | 30.65768 g |
 
 ## RTS Data Format
 
@@ -766,17 +766,17 @@ Table 14 shows several examples of how to translate RTS data values, assuming no
 
 Table 14. RTS Mode Data Format Examples
 
-|   Acceleration ( g ) |    LSB | Hex.   | Binary              |
-|----------------------|--------|--------|---------------------|
-|              +62.532 | 65,535 | 0xFFFF | 1111 1111 1111 1111 |
-|                  +50 | 58,967 | 0xE657 | 1110 0110 0101 0111 |
-|            +0.003816 | 32,770 | 0x8002 | 1000 0000 0000 0010 |
-|            +0.001908 | 32,769 | 0x8001 | 1000 0000 0000 0001 |
-|                    0 | 32,768 | 0x8000 | 1000 0000 0000 0000 |
-|            -0.001908 | 32,767 | 0x7FFF | 0111 1111 1111 1111 |
-|            -0.003816 | 32,766 | 0x7FFE | 0111 1111 1111 1110 |
-|                  -50 |   6567 | 0x19A7 | 0001 1001 1010 0111 |
-|              -62.534 |      0 | 0x0000 | 0000 0000 0000 0000 |
+| Acceleration ( g ) | LSB | Hex. | Binary |
+| - | - | - | - |
+| +62.532 | 65,535 | 0xFFFF | 1111 1111 1111 1111 |
+| +50 | 58,967 | 0xE657 | 1110 0110 0101 0111 |
+| +0.003816 | 32,770 | 0x8002 | 1000 0000 0000 0010 |
+| +0.001908 | 32,769 | 0x8001 | 1000 0000 0000 0001 |
+| 0 | 32,768 | 0x8000 | 1000 0000 0000 0000 |
+| -0.001908 | 32,767 | 0x7FFF | 0111 1111 1111 1111 |
+| -0.003816 | 32,766 | 0x7FFE | 0111 1111 1111 1110 |
+| -50 | 6567 | 0x19A7 | 0001 1001 1010 0111 |
+| -62.534 | 0 | 0x0000 | 0000 0000 0000 0000 |
 
 ## USER INTERFACE
 
@@ -800,26 +800,26 @@ The register structure uses a paged addressing scheme that contains seven pages,
 
 Table 15. User Register Page Assignments
 
-|   PageNo. | PAGE_ID   | Function                        |
-|-----------|-----------|---------------------------------|
-|         0 | 0x00      | Configuration, data acquisition |
-|         1 | 0x01      | FIR Filter Bank A               |
-|         2 | 0x02      | FIR Filter Bank B               |
-|         3 | 0x03      | FIR Filter Bank C               |
-|         4 | 0x04      | FIR Filter BankD                |
-|         5 | 0X05      | FIR Filter Bank E               |
-|         6 | 0x06      | FIR Filter Bank F               |
+| PageNo. | PAGE_ID | Function |
+| - | - | - |
+| 0 | 0x00 | Configuration, data acquisition |
+| 1 | 0x01 | FIR Filter Bank A |
+| 2 | 0x02 | FIR Filter Bank B |
+| 3 | 0x03 | FIR Filter Bank C |
+| 4 | 0x04 | FIR Filter BankD |
+| 5 | 0X05 | FIR Filter Bank E |
+| 6 | 0x06 | FIR Filter Bank F |
 
 The factory default configuration for the BUSY pin provides a busy indicator signal that transitions high when an event completes and data is available for user access and remains low during processing.
 
 Table 16. Generic Master Processor Pin Names and Functions
 
-| PinName    | Function                            |
-|------------|-------------------------------------|
-| SS         | Slave select                        |
-| SCLK       | Serial clock                        |
-| MOSI       | Master output, slave input          |
-| MISO       | Master input, slave output          |
+| PinName | Function |
+| - | - |
+| SS | Slave select |
+| SCLK | Serial clock |
+| MOSI | Master output, slave input |
+| MISO | Master input, slave output |
 | IRQ1, IRQ2 | Interrupt request inputs (optional) |
 
 The ADcmXL3021 SPI supports full duplex serial communication (simultaneous transmit and receive) and uses the bit sequence shown in Figure 44. Table 17 shows a list of the most common settings that control the operation of SPI-compatible ports in most embedded processor platforms.
@@ -828,14 +828,14 @@ Embedded processors typically use control registers to configure serial ports fo
 
 Table 17. Generic Master Processor SPI Settings
 
-| Processor Setting   | Description                          |
-|---------------------|--------------------------------------|
-| Master              | ADcmXL3021operates as a slave.       |
-| SCLKRate≤14MHz      | Bit rate setting.                    |
-| SPI Mode 3          | Clock polarity/phase(CPOL=1,CPHA=1). |
-| MSB First           | Bit sequence.                        |
-| 16-Bit Mode         | Shift register/data length.          |
-| Readout Formatting  | Little Endian.                       |
+| Processor Setting | Description |
+| - | - |
+| Master | ADcmXL3021operates as a slave. |
+| SCLKRate≤14MHz | Bit rate setting. |
+| SPI Mode 3 | Clock polarity/phase(CPOL=1,CPHA=1). |
+| MSB First | Bit sequence. |
+| 16-Bit Mode | Shift register/data length. |
+| Readout Formatting | Little Endian. |
 
 Table 20 lists user registers with lower byte addresses. Each register consists of two bytes. Each byte has a unique 7-bit address. Figure 41 relates the bits of each register to the upper and lower addresses.
 
@@ -907,26 +907,26 @@ When first entering RTS mode capture, the first eight samples are all 0s and the
 
 ## Table 18. RTS Data Format
 
-| ByteLocationin OutputDataset   | 2-ByteValueRepresents                                                                                               |
-|--------------------------------|---------------------------------------------------------------------------------------------------------------------|
-| 0                              | Fixed header: 0xccAD; where cc is an incrementing counter value from 0x00 to 0xFF, which returns to 0x00 after 0xFF |
-| 2                              | X-axis data (0) (oldest data from x-axis)                                                                           |
-| 4                              | X-axis data (1)                                                                                                     |
-| 6                              | X-axis data (2)                                                                                                     |
-| …                              | …                                                                                                                   |
-| 64                             | X-axis data (31)                                                                                                    |
-| 66                             | Y-axis data (0) (oldest data from y-axis)                                                                           |
-| 68                             | Y-axis data (1)                                                                                                     |
-| …                              | …                                                                                                                   |
-| 128                            | Y-axis data (31)                                                                                                    |
-| 130                            | Z-axis data (0) (oldest data from z-axis)                                                                           |
-| 132                            | Z-axis data (1)                                                                                                     |
-| 134                            | Z-axis data (2)                                                                                                     |
-| …                              | …                                                                                                                   |
-| 192                            | Z-axis data (31)                                                                                                    |
-| 194                            | Temperature                                                                                                         |
-| 196                            | Status                                                                                                              |
-| 198                            | CRC-16                                                                                                              |
+| ByteLocationin OutputDataset | 2-ByteValueRepresents |
+| - | - |
+| 0 | Fixed header: 0xccAD; where cc is an incrementing counter value from 0x00 to 0xFF, which returns to 0x00 after 0xFF |
+| 2 | X-axis data (0) (oldest data from x-axis) |
+| 4 | X-axis data (1) |
+| 6 | X-axis data (2) |
+| … | … |
+| 64 | X-axis data (31) |
+| 66 | Y-axis data (0) (oldest data from y-axis) |
+| 68 | Y-axis data (1) |
+| … | … |
+| 128 | Y-axis data (31) |
+| 130 | Z-axis data (0) (oldest data from z-axis) |
+| 132 | Z-axis data (1) |
+| 134 | Z-axis data (2) |
+| … | … |
+| 192 | Z-axis data (31) |
+| 194 | Temperature |
+| 196 | Status |
+| 198 | CRC-16 |
 
 ## BASIC OPERATION
 
@@ -976,16 +976,16 @@ Sample Rate = 220 kHz/2 AVG\_CNT[3:0]
 
 Table 19. FFT Bin Sizes, Frequency Limits (Hz)
 
-| AVG_CNT Setting (Averages)   |   Effective Sample Rate, f S (SPS) |   EffectiveFFT BinSize, f _MIN (Hz) |   Effective MaximumFFT Frequency,f _MAX (Hz) |
-|------------------------------|------------------------------------|-------------------------------------|----------------------------------------------|
-| 0(1)                         |                             220000 |                            53.71094 |                                       110000 |
-| 1(2)                         |                             110000 |                            26.85547 |                                        55000 |
-| 2(4)                         |                              55000 |                            13.42773 |                                        27500 |
-| 3(8)                         |                              27500 |                            6.713867 |                                        13750 |
-| 4(16)                        |                              13750 |                            3.356934 |                                         6875 |
-| 5(32)                        |                               6875 |                            1.678467 |                                       3437.5 |
-| 6(64)                        |                             3437.5 |                            0.839233 |                                      1718.75 |
-| 7(128)                       |                            1718.75 |                            0.419617 |                                      859.375 |
+| AVG_CNT Setting (Averages) | Effective Sample Rate, f S (SPS) | EffectiveFFT BinSize, f _MIN (Hz) | Effective MaximumFFT Frequency,f _MAX (Hz) |
+| - | - | - | - |
+| 0(1) | 220000 | 53.71094 | 110000 |
+| 1(2) | 110000 | 26.85547 | 55000 |
+| 2(4) | 55000 | 13.42773 | 27500 |
+| 3(8) | 27500 | 6.713867 | 13750 |
+| 4(16) | 13750 | 3.356934 | 6875 |
+| 5(32) | 6875 | 1.678467 | 3437.5 |
+| 6(64) | 3437.5 | 0.839233 | 1718.75 |
+| 7(128) | 1718.75 | 0.419617 | 859.375 |
 
 In MFFT mode and AFFT mode, each FFT data record starts with a capture of 4096 time domain samples (after decimation, if enabled), as with MTC mode. The data is processed with the null function and FIR filter after the decimation filter, as with MTC mode. An FFT calculation is performed on the data. This data is stored in user accessible buffer, in place of the time domain values, and spectral alarms are checked.
 
@@ -1078,299 +1078,299 @@ In some cases, when permanent mounting is an option, industrial epoxies or adhes
 
 Table 20. User Register Memory Map 1
 
-| RegisterName             | R/W   | FlashBackup   | PAGE_ID   | Address               | Default    | Register Description                                              |
-|--------------------------|-------|---------------|-----------|-----------------------|------------|-------------------------------------------------------------------|
-| PAGE_ID 2                | R/W   | No            | 0x00      | 0x00, 0x01            | 0x0000     | Page identifier                                                   |
-| TEMP_OUT                 | R     | No            | 0x00      | 0x02, 0x03            | 0x8000 3   | Internal temperature                                              |
-| SUPPLY_OUT               | R     | No            | 0x00      | 0x04, 0x05            | 0x8000 3   | Power supply voltage (VDD)                                        |
-| FFT_AVG1                 | R/W   | Yes           | 0x00      | 0x06, 0x07            | 0x0108     | FFT average settings (SR0, SR1)                                   |
-| FFT_AVG2                 | R/W   | Yes           | 0x00      | 0x08, 0x09            | 0x0101     | FFT average settings (SR2, SR3)                                   |
-| BUF_PNTR                 | R/W   | No            | 0x00      | 0x0A, 0x0B            | 0x0000     | Buffer address pointer                                            |
-| REC_PNTR                 | R/W   | No            | 0x00      | 0x0C, 0x0D            | 0x0000     | Data record pointer                                               |
-| X_BUF                    | R     | No            | 0x00      | 0x0E, 0x0F            | 0x8000     | Buffer data, x-axis                                               |
-| Y_BUF                    | R     | No            | 0x00      | 0x10, 0x11            | 0x8000     | Buffer data, y-axis                                               |
-| Z_BUF/RSS_BUF            | R     | No            | 0x00      | 0x12, 0x13            | 0x8000     | Buffer data, z-axis or root sum square (RSS)                      |
-| X_ANULL                  | R/W   | Yes           | 0x00      | 0x14, 0x15            | 0x0000     | Bias correction value (from auto null), x-axis                    |
-| Y_ANULL                  | R/W   | Yes           | 0x00      | 0x16, 0x17            | 0x0000     | Bias correction value (from auto null), y-axis                    |
-| Z_ANULL                  | R/W   | Yes           | 0x00      | 0x18, 0x19            | 0x0000     | Bias correction value (from auto null), z-axis                    |
-| REC_CTRL                 | R/W   | Yes           | 0x00      | 0x1A, 0x1B            | 0x1102     | Record control register (mode of operation)                       |
-| RT_CTRL                  | R/W   | Yes           | 0x00      | 0x1C, 0x1D            | 0x0000     | Real-time streaming control register                              |
-| REC_PRD                  | R/W   | Yes           | 0x00      | 0x1E, 0x1F            | 0x0000     | Record period setting                                             |
-| ALM_F_LOW                | R/W   | Yes 4         | 0x00      | 0x20, 0x21            | 0x0000     | Spectral alarm band, low frequency setting                        |
-| ALM_F_HIGH               | R/W   | Yes 4         | 0x00      | 0x22, 0x23            | 0x0000     | Spectral alarm band, high frequency setting                       |
-| ALM_X_MAG1               | R/W   | Yes 4         | 0x00      | 0x24, 0x25            | 0x0000     | Spectral alarm band, Alarm Magnitude 1, x-axis                    |
-| ALM_Y_MAG1               | R/W   | Yes 4         | 0x00      | 0x26, 0x27            | 0x0000     | Spectral alarm band, Alarm Magnitude 1, y-axis                    |
-| ALM_Z_MAG1/ ALM_RSS1     | R/W   | Yes 4         | 0x00      | 0x28, 0x29            | 0x0000     | Spectral alarm band, Alarm Magnitude 1, z-axis or RSS Magnitude 1 |
-| ALM_X_MAG2               | R/W   | Yes 4         | 0x00      | 0x2A, 0x2B            | 0x0000     | Spectral alarm band, Alarm Magnitude 2, x-axis                    |
-| ALM_Y_MAG2               | R/W   | Yes 4         | 0x00      | 0x2C, 0x2D            | 0x0000     | Spectral alarm band, Alarm Magnitude 2, y-axis                    |
-| ALM_Z_MAG2/ ALM_RSS2     | R/W   | Yes 4         | 0x00      | 0x2E, 0x2F            | 0x0000     | Spectral alarm band, Alarm Magnitude 2, z-axis or RSS Magnitude 2 |
-| ALM_PNTR                 | R/W   | No            | 0x00      | 0x30, 0x31            | 0x0000     | Spectral alarm pointer                                            |
-| ALM_S_MAG                | R/W   | No            | 0x00      | 0x32, 0x33            | 0x0000     | System alarm threshold setting                                    |
-| ALM_CTRL                 | R/W   | Yes           | 0x00      | 0x34, 0x35            | 0x0080     | Alarm control settings                                            |
-| Reserved                 | N/A   | N/A           | N/A       | 0x36, 0x37            | 0x0000     | Not used                                                          |
-| FILT_CTRL                | R/W   | Yes           | 0x00      | 0x38, 0x39            | 0x0000     | Filter control settings                                           |
-| AVG_CNT                  | R/W   | Yes           | 0x00      | 0x3A, 0x3B            | 0x0000     | Sample rate settings (SR0, SR1, SR2, SR3)                         |
-| DIAG_STAT                | R     | No            | 0x00      | 0x3C, 0x3D            | 0x0000     | Diagnostic/status flags                                           |
-| GLOB_CMD                 | W     | No            | 0x00      | 0x3E, 0x3F            | 0x0000     | Global command triggers                                           |
-| ALM_X_STAT               | R     | Yes 5         | 0x00      | 0x40, 0x41            | 0x0000     | Alarm status register, x-axis                                     |
-| ALM_Y_STAT               | R     | Yes 5         | 0x00      | 0x42, 0x43            | 0x0000     | Alarm status register, y-axis                                     |
-| ALM_Z_STAT/ ALM_RSS_STAT | R     | Yes 5         | 0x00      | 0x44, 0x45            | 0x0000     | Alarm status register, z-axis or RSSinstead, if enabled           |
-| ALM_X_PEAK               | R     | Yes 5         | 0x00      | 0x46, 0x47            | 0x0000     | Alarm peak value, x-axis                                          |
-| ALM_Y_PEAK               | R     | Yes 5         | 0x00      | 0x48, 0x49            | 0x0000     | Alarm peak value, y-axis                                          |
-| ALM_Z_PEAK/ ALM_RSS_PEAK | R     | Yes 5         | 0x00      | 0x4A, 0x4B            | 0x0000     | Alarm peak value, z-axis or RSS instead, if enabled               |
-| TIME_STAMP_L             | R     | N/A           | 0x00      | 0x4D                  |            | Time stamp, lower word                                            |
-|                          |       | N/A           |           | 0x4C,                 | 0x0000     |                                                                   |
-| TIME_STAMP_H Reserved    | R N/A | N/A           | 0x00 0x00 | 0x4E, 0x4F 0x50, 0x51 | 0x0000 N/A | Time stamp, upper word Reserved                                   |
-|                          |       |               | 0x00      | 0x52, 0x53            | N/A        |                                                                   |
-| DAY_REV                  | R     | N/A           | 0x00      | 0x54, 0x55            |            | Firmware revision andfirmware day code                            |
-| YEAR_MON                 | R     | N/A           |           |                       | N/A        | Firmware date (month, year)                                       |
+| RegisterName | R/W | FlashBackup | PAGE_ID | Address | Default | Register Description |
+| - | - | - | - | - | - | - |
+| PAGE_ID 2 | R/W | No | 0x00 | 0x00, 0x01 | 0x0000 | Page identifier |
+| TEMP_OUT | R | No | 0x00 | 0x02, 0x03 | 0x8000 3 | Internal temperature |
+| SUPPLY_OUT | R | No | 0x00 | 0x04, 0x05 | 0x8000 3 | Power supply voltage (VDD) |
+| FFT_AVG1 | R/W | Yes | 0x00 | 0x06, 0x07 | 0x0108 | FFT average settings (SR0, SR1) |
+| FFT_AVG2 | R/W | Yes | 0x00 | 0x08, 0x09 | 0x0101 | FFT average settings (SR2, SR3) |
+| BUF_PNTR | R/W | No | 0x00 | 0x0A, 0x0B | 0x0000 | Buffer address pointer |
+| REC_PNTR | R/W | No | 0x00 | 0x0C, 0x0D | 0x0000 | Data record pointer |
+| X_BUF | R | No | 0x00 | 0x0E, 0x0F | 0x8000 | Buffer data, x-axis |
+| Y_BUF | R | No | 0x00 | 0x10, 0x11 | 0x8000 | Buffer data, y-axis |
+| Z_BUF/RSS_BUF | R | No | 0x00 | 0x12, 0x13 | 0x8000 | Buffer data, z-axis or root sum square (RSS) |
+| X_ANULL | R/W | Yes | 0x00 | 0x14, 0x15 | 0x0000 | Bias correction value (from auto null), x-axis |
+| Y_ANULL | R/W | Yes | 0x00 | 0x16, 0x17 | 0x0000 | Bias correction value (from auto null), y-axis |
+| Z_ANULL | R/W | Yes | 0x00 | 0x18, 0x19 | 0x0000 | Bias correction value (from auto null), z-axis |
+| REC_CTRL | R/W | Yes | 0x00 | 0x1A, 0x1B | 0x1102 | Record control register (mode of operation) |
+| RT_CTRL | R/W | Yes | 0x00 | 0x1C, 0x1D | 0x0000 | Real-time streaming control register |
+| REC_PRD | R/W | Yes | 0x00 | 0x1E, 0x1F | 0x0000 | Record period setting |
+| ALM_F_LOW | R/W | Yes 4 | 0x00 | 0x20, 0x21 | 0x0000 | Spectral alarm band, low frequency setting |
+| ALM_F_HIGH | R/W | Yes 4 | 0x00 | 0x22, 0x23 | 0x0000 | Spectral alarm band, high frequency setting |
+| ALM_X_MAG1 | R/W | Yes 4 | 0x00 | 0x24, 0x25 | 0x0000 | Spectral alarm band, Alarm Magnitude 1, x-axis |
+| ALM_Y_MAG1 | R/W | Yes 4 | 0x00 | 0x26, 0x27 | 0x0000 | Spectral alarm band, Alarm Magnitude 1, y-axis |
+| ALM_Z_MAG1/ ALM_RSS1 | R/W | Yes 4 | 0x00 | 0x28, 0x29 | 0x0000 | Spectral alarm band, Alarm Magnitude 1, z-axis or RSS Magnitude 1 |
+| ALM_X_MAG2 | R/W | Yes 4 | 0x00 | 0x2A, 0x2B | 0x0000 | Spectral alarm band, Alarm Magnitude 2, x-axis |
+| ALM_Y_MAG2 | R/W | Yes 4 | 0x00 | 0x2C, 0x2D | 0x0000 | Spectral alarm band, Alarm Magnitude 2, y-axis |
+| ALM_Z_MAG2/ ALM_RSS2 | R/W | Yes 4 | 0x00 | 0x2E, 0x2F | 0x0000 | Spectral alarm band, Alarm Magnitude 2, z-axis or RSS Magnitude 2 |
+| ALM_PNTR | R/W | No | 0x00 | 0x30, 0x31 | 0x0000 | Spectral alarm pointer |
+| ALM_S_MAG | R/W | No | 0x00 | 0x32, 0x33 | 0x0000 | System alarm threshold setting |
+| ALM_CTRL | R/W | Yes | 0x00 | 0x34, 0x35 | 0x0080 | Alarm control settings |
+| Reserved | N/A | N/A | N/A | 0x36, 0x37 | 0x0000 | Not used |
+| FILT_CTRL | R/W | Yes | 0x00 | 0x38, 0x39 | 0x0000 | Filter control settings |
+| AVG_CNT | R/W | Yes | 0x00 | 0x3A, 0x3B | 0x0000 | Sample rate settings (SR0, SR1, SR2, SR3) |
+| DIAG_STAT | R | No | 0x00 | 0x3C, 0x3D | 0x0000 | Diagnostic/status flags |
+| GLOB_CMD | W | No | 0x00 | 0x3E, 0x3F | 0x0000 | Global command triggers |
+| ALM_X_STAT | R | Yes 5 | 0x00 | 0x40, 0x41 | 0x0000 | Alarm status register, x-axis |
+| ALM_Y_STAT | R | Yes 5 | 0x00 | 0x42, 0x43 | 0x0000 | Alarm status register, y-axis |
+| ALM_Z_STAT/ ALM_RSS_STAT | R | Yes 5 | 0x00 | 0x44, 0x45 | 0x0000 | Alarm status register, z-axis or RSSinstead, if enabled |
+| ALM_X_PEAK | R | Yes 5 | 0x00 | 0x46, 0x47 | 0x0000 | Alarm peak value, x-axis |
+| ALM_Y_PEAK | R | Yes 5 | 0x00 | 0x48, 0x49 | 0x0000 | Alarm peak value, y-axis |
+| ALM_Z_PEAK/ ALM_RSS_PEAK | R | Yes 5 | 0x00 | 0x4A, 0x4B | 0x0000 | Alarm peak value, z-axis or RSS instead, if enabled |
+| TIME_STAMP_L | R | N/A | 0x00 | 0x4D |  | Time stamp, lower word |
+|  |  | N/A |  | 0x4C, | 0x0000 |  |
+| TIME_STAMP_H Reserved | R N/A | N/A | 0x00 0x00 | 0x4E, 0x4F 0x50, 0x51 | 0x0000 N/A | Time stamp, upper word Reserved |
+|  |  |  | 0x00 | 0x52, 0x53 | N/A |  |
+| DAY_REV | R | N/A | 0x00 | 0x54, 0x55 |  | Firmware revision andfirmware day code |
+| YEAR_MON | R | N/A |  |  | N/A | Firmware date (month, year) |
 
 ## Data Sheet
 
 ## [ADcmXL3021](https://www.analog.com/ADcmXL3021?doc=ADcmXL3021.pdf)
 
-| RegisterName              | R/W     | FlashBackup   | PAGE_ID   | Address      | Default       | Register Description                                           |
-|---------------------------|---------|---------------|-----------|--------------|---------------|----------------------------------------------------------------|
-| PROD_ID                   | R       | N/A           | 0x00      | 0x56, 0x57   | 0x0BCD        | Product identification forADcmXL3021models,equals decimal 3021 |
-| SERIAL_NUM                | R       | N/A           | 0x00      | 0x58, 0x59   | N/A           | Serial number, lot-specific , unique per device                |
-| USER_SCRATCH              | R/W     | Yes           | 0x00      | 0x5A, 0x5B   | N/A           | Scratch register for user ID option                            |
-| REC_FLASH_CNT             | R       | N/A           | 0x00      | 0x5C, 0x5D   | N/A           | Write counter for data record portion of flash memory          |
-| Reserved                  | N/A     | N/A           | 0x00      | 0x5E to 0x63 | N/A           | Reserved                                                       |
-| MISC_CTRL                 | R/W     | No            | 0x00      | 0x64, 0x65   | N/A           | Miscellaneous control                                          |
-| REC_INFO1                 | R       | Yes 5         | 0x00      | 0x66, 0x67   | 0x0000        | Record Information 1                                           |
-| REC_INFO2                 | R       | Yes 5         | 0x00      | 0x68, 0x69   | 0x0000        | Record Information 2                                           |
-| REC_CNTR                  | R       | Yes           | 0x00      | 0x6A, 0x6B   | 0x0000        | Record counter                                                 |
-| ALM_X_FREQ                | R       | Yes 5         | 0x00      | 0x6C, 0x6D   | 0x0000        | Frequency bin of most severe alarm, x-axis                     |
-| ALM_Y_FREQ                | R       | Yes 5         | 0x00      | 0x6E, 0x6F   | 0x0000        | Frequency bin of most severe alarm, y-axis                     |
-| ALM_Z_FREQ                | R       | Yes 5         | 0x00      | 0x70, 0x71   | 0x0000        | Frequency bin of most severe alarm, z-axis                     |
-| STAT_PNTR                 | R/W     | N/A           | 0x00      | 0x72, 0x73   | 0x0000        | Pointer for time domain statistics                             |
-| X_STAT                    | R       | Yes 5         | 0x00      | 0x74, 0x75   | 0x0000        | Selected statistical value, x-axis                             |
-| Y_STAT                    | R       | Yes 5         | 0x00      | 0x76, 0x77   | 0x0000        | Selected statistical value, y-axis                             |
-| Z_STAT                    | R       | Yes 5         | 0x00      | 0x78, 0x79   | 0x0000        | Selected statistical value, z-axis                             |
-| FUND_FREQ                 | R/W     | Yes           | 0x00      | 0x7A, 0x7B   | 0x0000        | Fundamental frequency setting                                  |
-| FLASH_CNT_L               | R       | N/A           | 0x00      | 0x7C, 0x7D   | N/A           | Flash access counter, lower 16 bits                            |
-| FLASH_CNT_U               | R       | N/A           | 0x00      | 0x7E, 0X7F   | 0x0000        | Flash access counter, upper 16 bits                            |
-| PAGE_ID                   | R/W     | No            | 0x01      | 0x00, 0x01   | 0x0001        | Page identifier                                                |
-| FIR_COEF_A00              | R/W     | Yes           | 0x01      | 0x02, 0x03   | 0x0006        | FIR Filter Bank A, Coefficient 0                               |
-| FIR_COEF_A01              | R/W     | Yes           | 0x01      | 0x04, 0x05   | 0x0015        | FIR Filter Bank A, Coefficient 1                               |
-| FIR_COEF_A02              | R/W     | Yes           | 0x01      | 0x06, 0x07   | 0x0035        | FIR Filter Bank A, Coefficient 2                               |
-| FIR_COEF_A03              | R/W     | Yes           | 0x01      | 0x08, 0x09   | 0x006B        | FIR Filter Bank A, Coefficient 3                               |
-| FIR_COEF_A04              | R/W     | Yes           | 0x01      | 0x0A, 0x0B   | 0x00C1        | FIR Filter Bank A, Coefficient 4                               |
-| FIR_COEF_A05              | R/W     | Yes           | 0x01      | 0x0C, 0x0D   | 0x013C        | FIR Filter Bank A, Coefficient 5                               |
-| FIR_COEF_A06              | R/W     | Yes           | 0x01      | 0x0E, 0x0F   | 0x01E0        | FIR Filter Bank A, Coefficient 6                               |
-| FIR_COEF_A07              | R/W     | Yes           | 0x01      | 0x10, 0x11   | 0x02AE        | FIR Filter Bank A, Coefficient 7                               |
-| FIR_COEF_A08              | R/W     | Yes           | 0x01      | 0x12, 0x13   | 0x03A2        | FIR Filter Bank A, Coefficient 8                               |
-| FIR_COEF_A09              | R/W     | Yes           | 0x01      | 0x14, 0x15   | 0x04B3        | FIR Filter Bank A, Coefficient 9                               |
-| FIR_COEF_A10              | R/W     | Yes           | 0x01      | 0x16, 0x17   | 0x05D2        | FIR Filter Bank A, Coefficient 10                              |
-| FIR_COEF_A11              | R/W     | Yes           | 0x01      | 0x18, 0x19   | 0x06EE        | FIR Filter Bank A, Coefficient 11                              |
-| FIR_COEF_A12              | R/W     | Yes           | 0x01      | 0x1A, 0x1B   | 0x07F2        | FIR Filter Bank A, Coefficient 12                              |
-| FIR_COEF_A13              | R/W     | Yes           | 0x01      | 0x1C, 0x1D   | 0x08CB        | FIR Filter Bank A, Coefficient 13                              |
-| FIR_COEF_A14              | R/W     | Yes           | 0x01      | 0x1E, 0x1F   | 0x0967        | FIR Filter Bank A, Coefficient 14                              |
-| FIR_COEF_A15              | R/W     | Yes           | 0x01      | 0x20, 0x21   | 0x09B9        | FIR Filter Bank A, Coefficient 15                              |
-| FIR_COEF_A16              | R/W     | Yes           | 0x01      | 0x22, 0x23   | 0x09B9        | FIR Filter Bank A, Coefficient 16                              |
-| FIR_COEF_A17              | R/W     | Yes           | 0x01      | 0x24, 0x25   | 0x0967        | FIR Filter Bank A, Coefficient 17                              |
-| FIR_COEF_A18              | R/W     | Yes           | 0x01      | 0x26, 0x27   | 0x08CB        | FIR Filter Bank A, Coefficient 18                              |
-| FIR_COEF_A19              | R/W     | Yes           | 0x01      | 0x28, 0x29   | 0x07F2        | FIR Filter Bank A, Coefficient 19                              |
-| FIR_COEF_A20              | R/W     | Yes           | 0x01      | 0x2A, 0x2B   | 0x06EE        | FIR Filter Bank A, Coefficient 20                              |
-| FIR_COEF_A21              | R/W     | Yes           | 0x01      | 0x2C, 0x2D   | 0x05D2        | FIR Filter Bank A, Coefficient 21                              |
-| FIR_COEF_A22              | R/W     | Yes           | 0x01      | 0x2E, 0x2F   | 0x04B3        | FIR Filter Bank A, Coefficient 22                              |
-| FIR_COEF_A23              | R/W     | Yes           | 0x01      | 0x30, 0x31   | 0x03A2        | FIR Filter Bank A, Coefficient 23                              |
-| FIR_COEF_A24              | R/W     | Yes           | 0x01      | 0x32, 0x33   | 0x02AE        | FIR Filter Bank A, Coefficient 24                              |
-| FIR_COEF_A25              | R/W     | Yes           | 0x01      | 0x34, 0x35   | 0x01E0        | FIR Filter Bank A, Coefficient 25                              |
-| FIR_COEF_A26              | R/W     | Yes           | 0x01      | 0x36, 0x37   | 0x013C        | FIR Filter Bank A, Coefficient 26                              |
-| FIR_COEF_A27 FIR_COEF_A28 | R/W R/W | Yes Yes       | 0x01      | 0x38, 0x39   | 0x00C1 0x006B | FIR Filter Bank A, Coefficient 27                              |
-|                           |         |               | 0x01      | 0x3A, 0x3B   |               | FIR Filter Bank A, Coefficient 28                              |
+| RegisterName | R/W | FlashBackup | PAGE_ID | Address | Default | Register Description |
+| - | - | - | - | - | - | - |
+| PROD_ID | R | N/A | 0x00 | 0x56, 0x57 | 0x0BCD | Product identification forADcmXL3021models,equals decimal 3021 |
+| SERIAL_NUM | R | N/A | 0x00 | 0x58, 0x59 | N/A | Serial number, lot-specific , unique per device |
+| USER_SCRATCH | R/W | Yes | 0x00 | 0x5A, 0x5B | N/A | Scratch register for user ID option |
+| REC_FLASH_CNT | R | N/A | 0x00 | 0x5C, 0x5D | N/A | Write counter for data record portion of flash memory |
+| Reserved | N/A | N/A | 0x00 | 0x5E to 0x63 | N/A | Reserved |
+| MISC_CTRL | R/W | No | 0x00 | 0x64, 0x65 | N/A | Miscellaneous control |
+| REC_INFO1 | R | Yes 5 | 0x00 | 0x66, 0x67 | 0x0000 | Record Information 1 |
+| REC_INFO2 | R | Yes 5 | 0x00 | 0x68, 0x69 | 0x0000 | Record Information 2 |
+| REC_CNTR | R | Yes | 0x00 | 0x6A, 0x6B | 0x0000 | Record counter |
+| ALM_X_FREQ | R | Yes 5 | 0x00 | 0x6C, 0x6D | 0x0000 | Frequency bin of most severe alarm, x-axis |
+| ALM_Y_FREQ | R | Yes 5 | 0x00 | 0x6E, 0x6F | 0x0000 | Frequency bin of most severe alarm, y-axis |
+| ALM_Z_FREQ | R | Yes 5 | 0x00 | 0x70, 0x71 | 0x0000 | Frequency bin of most severe alarm, z-axis |
+| STAT_PNTR | R/W | N/A | 0x00 | 0x72, 0x73 | 0x0000 | Pointer for time domain statistics |
+| X_STAT | R | Yes 5 | 0x00 | 0x74, 0x75 | 0x0000 | Selected statistical value, x-axis |
+| Y_STAT | R | Yes 5 | 0x00 | 0x76, 0x77 | 0x0000 | Selected statistical value, y-axis |
+| Z_STAT | R | Yes 5 | 0x00 | 0x78, 0x79 | 0x0000 | Selected statistical value, z-axis |
+| FUND_FREQ | R/W | Yes | 0x00 | 0x7A, 0x7B | 0x0000 | Fundamental frequency setting |
+| FLASH_CNT_L | R | N/A | 0x00 | 0x7C, 0x7D | N/A | Flash access counter, lower 16 bits |
+| FLASH_CNT_U | R | N/A | 0x00 | 0x7E, 0X7F | 0x0000 | Flash access counter, upper 16 bits |
+| PAGE_ID | R/W | No | 0x01 | 0x00, 0x01 | 0x0001 | Page identifier |
+| FIR_COEF_A00 | R/W | Yes | 0x01 | 0x02, 0x03 | 0x0006 | FIR Filter Bank A, Coefficient 0 |
+| FIR_COEF_A01 | R/W | Yes | 0x01 | 0x04, 0x05 | 0x0015 | FIR Filter Bank A, Coefficient 1 |
+| FIR_COEF_A02 | R/W | Yes | 0x01 | 0x06, 0x07 | 0x0035 | FIR Filter Bank A, Coefficient 2 |
+| FIR_COEF_A03 | R/W | Yes | 0x01 | 0x08, 0x09 | 0x006B | FIR Filter Bank A, Coefficient 3 |
+| FIR_COEF_A04 | R/W | Yes | 0x01 | 0x0A, 0x0B | 0x00C1 | FIR Filter Bank A, Coefficient 4 |
+| FIR_COEF_A05 | R/W | Yes | 0x01 | 0x0C, 0x0D | 0x013C | FIR Filter Bank A, Coefficient 5 |
+| FIR_COEF_A06 | R/W | Yes | 0x01 | 0x0E, 0x0F | 0x01E0 | FIR Filter Bank A, Coefficient 6 |
+| FIR_COEF_A07 | R/W | Yes | 0x01 | 0x10, 0x11 | 0x02AE | FIR Filter Bank A, Coefficient 7 |
+| FIR_COEF_A08 | R/W | Yes | 0x01 | 0x12, 0x13 | 0x03A2 | FIR Filter Bank A, Coefficient 8 |
+| FIR_COEF_A09 | R/W | Yes | 0x01 | 0x14, 0x15 | 0x04B3 | FIR Filter Bank A, Coefficient 9 |
+| FIR_COEF_A10 | R/W | Yes | 0x01 | 0x16, 0x17 | 0x05D2 | FIR Filter Bank A, Coefficient 10 |
+| FIR_COEF_A11 | R/W | Yes | 0x01 | 0x18, 0x19 | 0x06EE | FIR Filter Bank A, Coefficient 11 |
+| FIR_COEF_A12 | R/W | Yes | 0x01 | 0x1A, 0x1B | 0x07F2 | FIR Filter Bank A, Coefficient 12 |
+| FIR_COEF_A13 | R/W | Yes | 0x01 | 0x1C, 0x1D | 0x08CB | FIR Filter Bank A, Coefficient 13 |
+| FIR_COEF_A14 | R/W | Yes | 0x01 | 0x1E, 0x1F | 0x0967 | FIR Filter Bank A, Coefficient 14 |
+| FIR_COEF_A15 | R/W | Yes | 0x01 | 0x20, 0x21 | 0x09B9 | FIR Filter Bank A, Coefficient 15 |
+| FIR_COEF_A16 | R/W | Yes | 0x01 | 0x22, 0x23 | 0x09B9 | FIR Filter Bank A, Coefficient 16 |
+| FIR_COEF_A17 | R/W | Yes | 0x01 | 0x24, 0x25 | 0x0967 | FIR Filter Bank A, Coefficient 17 |
+| FIR_COEF_A18 | R/W | Yes | 0x01 | 0x26, 0x27 | 0x08CB | FIR Filter Bank A, Coefficient 18 |
+| FIR_COEF_A19 | R/W | Yes | 0x01 | 0x28, 0x29 | 0x07F2 | FIR Filter Bank A, Coefficient 19 |
+| FIR_COEF_A20 | R/W | Yes | 0x01 | 0x2A, 0x2B | 0x06EE | FIR Filter Bank A, Coefficient 20 |
+| FIR_COEF_A21 | R/W | Yes | 0x01 | 0x2C, 0x2D | 0x05D2 | FIR Filter Bank A, Coefficient 21 |
+| FIR_COEF_A22 | R/W | Yes | 0x01 | 0x2E, 0x2F | 0x04B3 | FIR Filter Bank A, Coefficient 22 |
+| FIR_COEF_A23 | R/W | Yes | 0x01 | 0x30, 0x31 | 0x03A2 | FIR Filter Bank A, Coefficient 23 |
+| FIR_COEF_A24 | R/W | Yes | 0x01 | 0x32, 0x33 | 0x02AE | FIR Filter Bank A, Coefficient 24 |
+| FIR_COEF_A25 | R/W | Yes | 0x01 | 0x34, 0x35 | 0x01E0 | FIR Filter Bank A, Coefficient 25 |
+| FIR_COEF_A26 | R/W | Yes | 0x01 | 0x36, 0x37 | 0x013C | FIR Filter Bank A, Coefficient 26 |
+| FIR_COEF_A27 FIR_COEF_A28 | R/W R/W | Yes Yes | 0x01 | 0x38, 0x39 | 0x00C1 0x006B | FIR Filter Bank A, Coefficient 27 |
+|  |  |  | 0x01 | 0x3A, 0x3B |  | FIR Filter Bank A, Coefficient 28 |
 
 ## [ADcmXL3021](https://www.analog.com/ADcmXL3021?doc=ADcmXL3021.pdf)
 
-| RegisterName              | R/W     | FlashBackup   | PAGE_ID   | Address               | Default       | Register Description                                              |
-|---------------------------|---------|---------------|-----------|-----------------------|---------------|-------------------------------------------------------------------|
-| FIR_COEF_A29              | R/W     | Yes           | 0x01      | 0x3C, 0x3D            | 0x0035        | FIR Filter Bank A, Coefficient 29                                 |
-| FIR_COEF_A30              | R/W     | Yes           | 0x01      | 0x3E, 0x3F            | 0x0015        | FIR Filter Bank A, Coefficient 30                                 |
-| FIR_COEF_A31              | R/W     | Yes           | 0x01      | 0x40, 0x41            | 0x0006        | FIR Filter Bank A, Coefficient 31                                 |
-| Reserved                  | N/A     | N/A           | 0x01      | 0x42 to 0x7F          | N/A           | Reserved                                                          |
-| PAGE_ID                   | R/W     | No            | 0x02      | 0x00, 0x01            | 0x0002        | Page identifier                                                   |
-| FIR_COEF_B00              | R/W     | Yes           | 0x02      | 0x02, 0x03            | 0x0004        | FIR Filter Bank B, Coefficient 0                                  |
-| FIR_COEF_B01              | R/W     | Yes           | 0x02      | 0x04, 0x05            | 0x0001        | FIR Filter Bank B, Coefficient 1                                  |
-| FIR_COEF_B02              | R/W     | Yes           | 0x02      | 0x06, 0x07            | 0xFFEC        | FIR Filter Bank B, Coefficient 2                                  |
-| FIR_COEF_B03              | R/W     | Yes           | 0x02      | 0x08, 0x09            | 0xFFB9        | FIR Filter Bank B, Coefficient 3                                  |
-| FIR_COEF_B04              | R/W     | Yes           | 0x02      | 0x0A, 0x0B            | 0xFF62        | FIR Filter Bank B, Coefficient 4                                  |
-| FIR_COEF_B05              | R/W     | Yes           | 0x02      | 0x0C, 0x0D            | 0xFEF1        | FIR Filter Bank B, Coefficient 5                                  |
-| FIR_COEF_B06              | R/W     | Yes           | 0x02      | 0x0E, 0x0F            | 0xFE8C        | FIR Filter Bank B, Coefficient 6                                  |
-| FIR_COEF_B07              | R/W     | Yes           | 0x02      | 0x10, 0x11            | 0xFE76        | FIR Filter Bank B, Coefficient 7                                  |
-| FIR_COEF_B08              | R/W     | Yes           | 0x02      | 0x12, 0x13            | 0xFEFE        | FIR Filter Bank B, Coefficient 8                                  |
-| FIR_COEF_B09              | R/W     | Yes           | 0x02      | 0x14, 0x15            | 0x006B        | FIR Filter Bank B, Coefficient 9                                  |
-| FIR_COEF_B10              | R/W     | Yes           | 0x02      | 0x16, 0x17            | 0x02E1        | FIR Filter Bank B, Coefficient 10                                 |
-| FIR_COEF_B11              | R/W     | Yes           | 0x02      | 0x18, 0x19            | 0x0645        | FIR Filter Bank B, Coefficient 11                                 |
-| FIR_COEF_B12              | R/W     | Yes           | 0x02      | 0x1A, 0x1B            | 0x0A34        | FIR Filter Bank B, Coefficient 12                                 |
-| FIR_COEF_B13              | R/W     | Yes           | 0x02      | 0x1C, 0x1D            | 0x0E13        | FIR Filter Bank B, Coefficient 13                                 |
-| FIR_COEF_B14              | R/W     | Yes           | 0x02      | 0x1E, 0x1F            | 0x1130        | FIR Filter Bank B, Coefficient 14                                 |
-| FIR_COEF_B15              | R/W     | Yes           | 0x02      | 0x20, 0x21            | 0x12EC        | FIR Filter Bank B, Coefficient 15                                 |
-| FIR_COEF_B16              | R/W     | Yes           | 0x02      | 0x22, 0x23            | 0x12EC        | FIR Filter Bank B, Coefficient 16                                 |
-| FIR_COEF_B17              | R/W     | Yes           | 0x02      | 0x24, 0x25            | 0x1130        | FIR Filter Bank B, Coefficient 17                                 |
-| FIR_COEF_B18              | R/W     | Yes           | 0x02      | 0x26, 0x27            | 0x0E13        | FIR Filter Bank B, Coefficient 18                                 |
-| FIR_COEF_B19              | R/W     | Yes           | 0x02      | 0x28, 0x29            | 0x0A34        | FIR Filter Bank B, Coefficient 19                                 |
-| FIR_COEF_B20              | R/W     | Yes           | 0x02      | 0x2A, 0x2B            | 0x0645        | FIR Filter Bank B, Coefficient 20                                 |
-| FIR_COEF_B21              | R/W     | Yes           | 0x02      | 0x2C, 0x2D            | 0x02E1        | FIR Filter Bank B, Coefficient 21                                 |
-| FIR_COEF_B22              | R/W     | Yes           | 0x02      | 0x2E, 0x2F            | 0x006B        | FIR Filter Bank B, Coefficient 22                                 |
-| FIR_COEF_B23              | R/W     | Yes           | 0x02      | 0x30, 0x31            | 0XFEFE        | FIR Filter Bank B, Coefficient 23                                 |
-| FIR_COEF_B24              | R/W     | Yes           | 0x02      | 0x32, 0x33            | 0xFE76        | FIR Filter Bank B, Coefficient 24                                 |
-| FIR_COEF_B25              | R/W     | Yes           | 0x02      | 0x34, 0x35            | 0XFE8C        | FIR Filter Bank B, Coefficient 25                                 |
-| FIR_COEF_B26              | R/W     | Yes           | 0x02      | 0x36, 0x37            | 0xFEF1        | FIR Filter Bank B, Coefficient 26                                 |
-| FIR_COEF_B27              | R/W     | Yes           | 0x02      | 0x38, 0x39            | 0xFF62        | FIR Filter Bank B, Coefficient 27                                 |
-| FIR_COEF_B28              | R/W     | Yes           | 0x02      | 0x3A, 0x3B            | 0xFFB9        | FIR Filter Bank B, Coefficient 28                                 |
-| FIR_COEF_B29              | R/W     | Yes           | 0x02      | 0x3C, 0x3D            | 0xFFEC        | FIR Filter Bank B, Coefficient 29 30                              |
-| FIR_COEF_B30              | R/W     | Yes           | 0x02      | 0x3E, 0x3F            | 0x0001        | FIR Filter Bank B, Coefficient                                    |
-| FIR_COEF_B31              | R/W     | Yes           | 0x02      | 0x40, 0x41            | 0x0004        | FIR Filter Bank B, Coefficient 31                                 |
-| Reserved                  | N/A     | N/A           | 0x02      | 0x42 to 0x7F          | N/A           | Reserved                                                          |
-| PAGE_ID                   | R/W     | No            | 0x03      | 0x00, 0x01            | 0x0003        | Page identifier                                                   |
-| FIR_COEF_C00              | R/W     | Yes           | 0x03      | 0x02, 0x03            | 0x0025        | FIR Filter Bank C, Coefficient 0                                  |
-| FIR_COEF_C01              | R/W     | Yes           | 0x03      | 0x04, 0x05            | 0x005A        | FIR Filter Bank C, Coefficient 1                                  |
-| FIR_COEF_C02              | R/W     | Yes           | 0x03      | 0x06, 0x07            | 0x008F        | FIR Filter Bank C, Coefficient 2                                  |
-| FIR_COEF_C03              | R/W     | Yes           | 0x03      | 0x08, 0x09            | 0x009A        | FIR Filter Bank C, Coefficient 3                                  |
-| FIR_COEF_C04              | R/W     | Yes           | 0x03      | 0x0A, 0x0B            | 0x004D        | FIR Filter Bank C, Coefficient 4                                  |
-| FIR_COEF_C05              | R/W     | Yes           | 0x03 0x03 | 0x0C, 0x0D 0x0E, 0x0F | 0xFF8D        | FIR Filter Bank C, Coefficient 5                                  |
-| FIR_COEF_C06              | R/W     | Yes           | 0x03      | 0x10, 0x11            | 0xFE74        | FIR Filter Bank C, Coefficient 6                                  |
-| FIR_COEF_C07              | R/W R/W | Yes Yes       | 0x03      |                       | 0xFD5D        | FIR Filter Bank C, Coefficient 7                                  |
-| FIR_COEF_C08 FIR_COEF_C09 | R/W     | Yes           | 0x03      | 0x12, 0x13 0x14, 0x15 | 0xFCDD 0xFD97 | FIR Filter Bank C, Coefficient 8 FIR Filter Bank C, Coefficient 9 |
-| FIR_COEF_C10              | R/W     | Yes           | 0x03      | 0x16, 0x17            | 0x0003        | FIR Filter Bank C, Coefficient 10                                 |
+| RegisterName | R/W | FlashBackup | PAGE_ID | Address | Default | Register Description |
+| - | - | - | - | - | - | - |
+| FIR_COEF_A29 | R/W | Yes | 0x01 | 0x3C, 0x3D | 0x0035 | FIR Filter Bank A, Coefficient 29 |
+| FIR_COEF_A30 | R/W | Yes | 0x01 | 0x3E, 0x3F | 0x0015 | FIR Filter Bank A, Coefficient 30 |
+| FIR_COEF_A31 | R/W | Yes | 0x01 | 0x40, 0x41 | 0x0006 | FIR Filter Bank A, Coefficient 31 |
+| Reserved | N/A | N/A | 0x01 | 0x42 to 0x7F | N/A | Reserved |
+| PAGE_ID | R/W | No | 0x02 | 0x00, 0x01 | 0x0002 | Page identifier |
+| FIR_COEF_B00 | R/W | Yes | 0x02 | 0x02, 0x03 | 0x0004 | FIR Filter Bank B, Coefficient 0 |
+| FIR_COEF_B01 | R/W | Yes | 0x02 | 0x04, 0x05 | 0x0001 | FIR Filter Bank B, Coefficient 1 |
+| FIR_COEF_B02 | R/W | Yes | 0x02 | 0x06, 0x07 | 0xFFEC | FIR Filter Bank B, Coefficient 2 |
+| FIR_COEF_B03 | R/W | Yes | 0x02 | 0x08, 0x09 | 0xFFB9 | FIR Filter Bank B, Coefficient 3 |
+| FIR_COEF_B04 | R/W | Yes | 0x02 | 0x0A, 0x0B | 0xFF62 | FIR Filter Bank B, Coefficient 4 |
+| FIR_COEF_B05 | R/W | Yes | 0x02 | 0x0C, 0x0D | 0xFEF1 | FIR Filter Bank B, Coefficient 5 |
+| FIR_COEF_B06 | R/W | Yes | 0x02 | 0x0E, 0x0F | 0xFE8C | FIR Filter Bank B, Coefficient 6 |
+| FIR_COEF_B07 | R/W | Yes | 0x02 | 0x10, 0x11 | 0xFE76 | FIR Filter Bank B, Coefficient 7 |
+| FIR_COEF_B08 | R/W | Yes | 0x02 | 0x12, 0x13 | 0xFEFE | FIR Filter Bank B, Coefficient 8 |
+| FIR_COEF_B09 | R/W | Yes | 0x02 | 0x14, 0x15 | 0x006B | FIR Filter Bank B, Coefficient 9 |
+| FIR_COEF_B10 | R/W | Yes | 0x02 | 0x16, 0x17 | 0x02E1 | FIR Filter Bank B, Coefficient 10 |
+| FIR_COEF_B11 | R/W | Yes | 0x02 | 0x18, 0x19 | 0x0645 | FIR Filter Bank B, Coefficient 11 |
+| FIR_COEF_B12 | R/W | Yes | 0x02 | 0x1A, 0x1B | 0x0A34 | FIR Filter Bank B, Coefficient 12 |
+| FIR_COEF_B13 | R/W | Yes | 0x02 | 0x1C, 0x1D | 0x0E13 | FIR Filter Bank B, Coefficient 13 |
+| FIR_COEF_B14 | R/W | Yes | 0x02 | 0x1E, 0x1F | 0x1130 | FIR Filter Bank B, Coefficient 14 |
+| FIR_COEF_B15 | R/W | Yes | 0x02 | 0x20, 0x21 | 0x12EC | FIR Filter Bank B, Coefficient 15 |
+| FIR_COEF_B16 | R/W | Yes | 0x02 | 0x22, 0x23 | 0x12EC | FIR Filter Bank B, Coefficient 16 |
+| FIR_COEF_B17 | R/W | Yes | 0x02 | 0x24, 0x25 | 0x1130 | FIR Filter Bank B, Coefficient 17 |
+| FIR_COEF_B18 | R/W | Yes | 0x02 | 0x26, 0x27 | 0x0E13 | FIR Filter Bank B, Coefficient 18 |
+| FIR_COEF_B19 | R/W | Yes | 0x02 | 0x28, 0x29 | 0x0A34 | FIR Filter Bank B, Coefficient 19 |
+| FIR_COEF_B20 | R/W | Yes | 0x02 | 0x2A, 0x2B | 0x0645 | FIR Filter Bank B, Coefficient 20 |
+| FIR_COEF_B21 | R/W | Yes | 0x02 | 0x2C, 0x2D | 0x02E1 | FIR Filter Bank B, Coefficient 21 |
+| FIR_COEF_B22 | R/W | Yes | 0x02 | 0x2E, 0x2F | 0x006B | FIR Filter Bank B, Coefficient 22 |
+| FIR_COEF_B23 | R/W | Yes | 0x02 | 0x30, 0x31 | 0XFEFE | FIR Filter Bank B, Coefficient 23 |
+| FIR_COEF_B24 | R/W | Yes | 0x02 | 0x32, 0x33 | 0xFE76 | FIR Filter Bank B, Coefficient 24 |
+| FIR_COEF_B25 | R/W | Yes | 0x02 | 0x34, 0x35 | 0XFE8C | FIR Filter Bank B, Coefficient 25 |
+| FIR_COEF_B26 | R/W | Yes | 0x02 | 0x36, 0x37 | 0xFEF1 | FIR Filter Bank B, Coefficient 26 |
+| FIR_COEF_B27 | R/W | Yes | 0x02 | 0x38, 0x39 | 0xFF62 | FIR Filter Bank B, Coefficient 27 |
+| FIR_COEF_B28 | R/W | Yes | 0x02 | 0x3A, 0x3B | 0xFFB9 | FIR Filter Bank B, Coefficient 28 |
+| FIR_COEF_B29 | R/W | Yes | 0x02 | 0x3C, 0x3D | 0xFFEC | FIR Filter Bank B, Coefficient 29 30 |
+| FIR_COEF_B30 | R/W | Yes | 0x02 | 0x3E, 0x3F | 0x0001 | FIR Filter Bank B, Coefficient |
+| FIR_COEF_B31 | R/W | Yes | 0x02 | 0x40, 0x41 | 0x0004 | FIR Filter Bank B, Coefficient 31 |
+| Reserved | N/A | N/A | 0x02 | 0x42 to 0x7F | N/A | Reserved |
+| PAGE_ID | R/W | No | 0x03 | 0x00, 0x01 | 0x0003 | Page identifier |
+| FIR_COEF_C00 | R/W | Yes | 0x03 | 0x02, 0x03 | 0x0025 | FIR Filter Bank C, Coefficient 0 |
+| FIR_COEF_C01 | R/W | Yes | 0x03 | 0x04, 0x05 | 0x005A | FIR Filter Bank C, Coefficient 1 |
+| FIR_COEF_C02 | R/W | Yes | 0x03 | 0x06, 0x07 | 0x008F | FIR Filter Bank C, Coefficient 2 |
+| FIR_COEF_C03 | R/W | Yes | 0x03 | 0x08, 0x09 | 0x009A | FIR Filter Bank C, Coefficient 3 |
+| FIR_COEF_C04 | R/W | Yes | 0x03 | 0x0A, 0x0B | 0x004D | FIR Filter Bank C, Coefficient 4 |
+| FIR_COEF_C05 | R/W | Yes | 0x03 0x03 | 0x0C, 0x0D 0x0E, 0x0F | 0xFF8D | FIR Filter Bank C, Coefficient 5 |
+| FIR_COEF_C06 | R/W | Yes | 0x03 | 0x10, 0x11 | 0xFE74 | FIR Filter Bank C, Coefficient 6 |
+| FIR_COEF_C07 | R/W R/W | Yes Yes | 0x03 |  | 0xFD5D | FIR Filter Bank C, Coefficient 7 |
+| FIR_COEF_C08 FIR_COEF_C09 | R/W | Yes | 0x03 | 0x12, 0x13 0x14, 0x15 | 0xFCDD 0xFD97 | FIR Filter Bank C, Coefficient 8 FIR Filter Bank C, Coefficient 9 |
+| FIR_COEF_C10 | R/W | Yes | 0x03 | 0x16, 0x17 | 0x0003 | FIR Filter Bank C, Coefficient 10 |
 
-| RegisterName              | R/W     | FlashBackup   | PAGE_ID   | Address               | Default       | Register Description                                                |
-|---------------------------|---------|---------------|-----------|-----------------------|---------------|---------------------------------------------------------------------|
-| FIR_COEF_C11              | R/W     | Yes           | 0x03      | 0x18, 0x19            | 0x0430        | FIR Filter Bank C, Coefficient 11                                   |
-| FIR_COEF_C12              | R/W     | Yes           | 0x03      | 0x1A, 0x1B            | 0x09A2        | FIR Filter Bank C, Coefficient 12                                   |
-| FIR_COEF_C13              | R/W     | Yes           | 0x03      | 0x1C, 0x1D            | 0x0F5F        | FIR Filter Bank C, Coefficient 13                                   |
-| FIR_COEF_C14              | R/W     | Yes           | 0x03      | 0x1E, 0x1F            | 0x142C        | FIR Filter Bank C, Coefficient 14                                   |
-| FIR_COEF_C15              | R/W     | Yes           | 0x03      | 0x20, 0x21            | 0x16E8        | FIR Filter Bank C, Coefficient 15                                   |
-| FIR_COEF_C16              | R/W     | Yes           | 0x03      | 0x22, 0x23            | 0x16E8        | FIR Filter Bank C, Coefficient 16                                   |
-| FIR_COEF_C17              | R/W     | Yes           | 0x03      | 0x24, 0x25            | 0x142C        | FIR Filter Bank C, Coefficient 17                                   |
-| FIR_COEF_C18              | R/W     | Yes           | 0x03      | 0x26, 0x27            | 0x0F5F        | FIR Filter Bank C, Coefficient 18                                   |
-| FIR_COEF_C19              | R/W     | Yes           | 0x03      | 0x28, 0x29            | 0x09A2        | FIR Filter Bank C, Coefficient 19                                   |
-| FIR_COEF_C20              | R/W     | Yes           | 0x03      | 0x2A, 0x2B            | 0x0430        | FIR Filter Bank C, Coefficient 20                                   |
-| FIR_COEF_C21              | R/W     | Yes           | 0x03      | 0x2C, 0x2D            | 0x0003        | FIR Filter Bank C, Coefficient 21                                   |
-| FIR_COEF_C22              | R/W     | Yes           | 0x03      | 0x2E, 0x2F            | 0xFD97        | FIR Filter Bank C, Coefficient 22                                   |
-| FIR_COEF_C23              | R/W     | Yes           | 0x03      | 0x30, 0x31            | 0xFCDD        | FIR Filter Bank C, Coefficient 23                                   |
-| FIR_COEF_C24              | R/W     | Yes           | 0x03      | 0x32, 0x33            | 0xFD5D        | FIR Filter Bank C, Coefficient 24                                   |
-| FIR_COEF_C25              | R/W     | Yes           | 0x03      | 0x34, 0x35            | 0xFE74        | FIR Filter Bank C, Coefficient 25                                   |
-| FIR_COEF_C26              | R/W     | Yes           | 0x03      | 0x36, 0x37            | 0xFF8D        | FIR Filter Bank C, Coefficient 26                                   |
-| FIR_COEF_C27              | R/W     | Yes           | 0x03      | 0x38, 0x39            | 0x004D        | FIR Filter Bank C, Coefficient 27                                   |
-| FIR_COEF_C28              | R/W     | Yes           | 0x03      | 0x3A, 0x3B            | 0x009A        | FIR Filter Bank C, Coefficient 28                                   |
-| FIR_COEF_C29              | R/W     | Yes           | 0x03      | 0x3C, 0x3D            | 0x008F        | FIR Filter Bank C, Coefficient 29                                   |
-| FIR_COEF_C30              | R/W     | Yes           | 0x03      | 0x3E, 0x3F            | 0x005A        | FIR Filter Bank C, Coefficient 30                                   |
-| FIR_COEF_C31              | R/W     | Yes           | 0x03      | 0x40, 0x41            | 0x0025        | FIR Filter Bank C, Coefficient 31                                   |
-| Reserved                  | N/A     | N/A           | 0x03      | 0x42 to 0x7F          | N/A           | Reserved                                                            |
-| PAGE_ID                   | R/W     | No            | 0x04      | 0x00, 0x01            | 0x0004        | Page identifier                                                     |
-| FIR_COEF_D00              | R/W     | Yes           | 0x04      | 0x02, 0x03            | 0xFD94        | FIR Filter Bank D, Coefficient 0                                    |
-| FIR_COEF_D01              | R/W     | Yes           | 0x04      | 0x04, 0x05            | 0xFD62        | FIR Filter Bank D, Coefficient 1                                    |
-| FIR_COEF_D02              | R/W     | Yes           | 0x04      | 0x06, 0x07            | 0xFD2A        | FIR Filter Bank D, Coefficient 2                                    |
-| FIR_COEF_D03              | R/W     | Yes           | 0x04      | 0x08, 0x09            | 0xFCE8        | FIR Filter Bank D, Coefficient 3                                    |
-| FIR_COEF_D04              | R/W     | Yes           | 0x04      | 0x0A, 0x0B            | 0xFC9C        | FIR Filter Bank D, Coefficient 4                                    |
-| FIR_COEF_D05              | R/W     | Yes           | 0x04      | 0x0C, 0x0D            | 0xFC43        | FIR Filter Bank D, Coefficient 5                                    |
-| FIR_COEF_D06              | R/W     | Yes           | 0x04      | 0x0E, 0x0F            | 0xFBD7        | FIR Filter Bank D, Coefficient 6                                    |
-| FIR_COEF_D07              | R/W     | Yes           | 0x04      | 0x10, 0x11            | 0xFB52        | FIR Filter Bank D, Coefficient 7                                    |
-| FIR_COEF_D08              | R/W     | Yes           | 0x04      | 0x12, 0x13            | 0xFAAB        | FIR Filter Bank D, Coefficient 8                                    |
-| FIR_COEF_D09              | R/W     | Yes           | 0x04      | 0x14, 0x15            | 0xF9D2        | FIR Filter Bank D, Coefficient 9                                    |
-| FIR_COEF_D10              | R/W     | Yes           | 0x04      | 0x16, 0x17            | 0xF8AB        | FIR Filter Bank D, Coefficient 10                                   |
-| FIR_COEF_D11              | R/W     | Yes           | 0x04      | 0x18, 0x19            | 0xF702        | FIR Filter Bank D, Coefficient 11                                   |
-| FIR_COEF_D12              | R/W     | Yes           | 0x04      | 0x1A, 0x1B            | 0xF468        | FIR Filter Bank D, Coefficient 12                                   |
-| FIR_COEF_D13              | R/W     | Yes           | 0x04      | 0x1C, 0x1D            | 0xEFBC        | FIR Filter Bank D, Coefficient 13                                   |
-| FIR_COEF_D14              | R/W     | Yes           | 0x04      | 0x1E, 0x1F            | 0xE4DC        | FIR Filter Bank D, Coefficient 14                                   |
-| FIR_COEF_D15              | R/W     | Yes           | 0x04      | 0x20, 0x21            | 0xAE85        | FIR Filter Bank D, Coefficient 15                                   |
-| FIR_COEF_D16              | R/W     | Yes           | 0x04      | 0x22, 0x23            | 0x517B        | FIR Filter Bank D, Coefficient 16                                   |
-| FIR_COEF_D17              | R/W     | Yes           | 0x04      | 0x24, 0x25            | 0x1B24        | FIR Filter Bank D, Coefficient 17                                   |
-| FIR_COEF_D18              | R/W     | Yes           | 0x04      | 0x26, 0x27            | 0x1044        | FIR Filter Bank D, Coefficient 18                                   |
-| FIR_COEF_D19              | R/W     | Yes           | 0x04      | 0x28, 0x29            | 0x0B98        | FIR Filter Bank D, Coefficient 19                                   |
-| FIR_COEF_D21              | R/W     |               | 0x04      |                       | 0x0755        |                                                                     |
-|                           |         | Yes           |           | 0x2C, 0x2D            |               | FIR Filter Bank D, Coefficient 21                                   |
-| FIR_COEF_D22              | R/W     | Yes           | 0x04 0x04 | 0x2E, 0x2F 0x30, 0x31 | 0x062E        | FIR Filter Bank D, Coefficient 22 FIR Filter Bank D, Coefficient 23 |
-| FIR_COEF_D23 FIR_COEF_D24 | R/W R/W | Yes Yes       | 0x04      | 0x32, 0x33            | 0x04AE        | FIR Filter Bank D, Coefficient 24                                   |
-| FIR_COEF_D25              | R/W     | Yes           | 0x04      | 0x34, 0x35            | 0x0555 0x0429 | FIR Filter Bank D, Coefficient 25                                   |
-| FIR_COEF_D26              | R/W     | Yes           | 0x04      | 0x36, 0x37            |               | FIR Filter Bank D, Coefficient                                      |
-|                           |         |               |           |                       | 0x03BD        | 26                                                                  |
+| RegisterName | R/W | FlashBackup | PAGE_ID | Address | Default | Register Description |
+| - | - | - | - | - | - | - |
+| FIR_COEF_C11 | R/W | Yes | 0x03 | 0x18, 0x19 | 0x0430 | FIR Filter Bank C, Coefficient 11 |
+| FIR_COEF_C12 | R/W | Yes | 0x03 | 0x1A, 0x1B | 0x09A2 | FIR Filter Bank C, Coefficient 12 |
+| FIR_COEF_C13 | R/W | Yes | 0x03 | 0x1C, 0x1D | 0x0F5F | FIR Filter Bank C, Coefficient 13 |
+| FIR_COEF_C14 | R/W | Yes | 0x03 | 0x1E, 0x1F | 0x142C | FIR Filter Bank C, Coefficient 14 |
+| FIR_COEF_C15 | R/W | Yes | 0x03 | 0x20, 0x21 | 0x16E8 | FIR Filter Bank C, Coefficient 15 |
+| FIR_COEF_C16 | R/W | Yes | 0x03 | 0x22, 0x23 | 0x16E8 | FIR Filter Bank C, Coefficient 16 |
+| FIR_COEF_C17 | R/W | Yes | 0x03 | 0x24, 0x25 | 0x142C | FIR Filter Bank C, Coefficient 17 |
+| FIR_COEF_C18 | R/W | Yes | 0x03 | 0x26, 0x27 | 0x0F5F | FIR Filter Bank C, Coefficient 18 |
+| FIR_COEF_C19 | R/W | Yes | 0x03 | 0x28, 0x29 | 0x09A2 | FIR Filter Bank C, Coefficient 19 |
+| FIR_COEF_C20 | R/W | Yes | 0x03 | 0x2A, 0x2B | 0x0430 | FIR Filter Bank C, Coefficient 20 |
+| FIR_COEF_C21 | R/W | Yes | 0x03 | 0x2C, 0x2D | 0x0003 | FIR Filter Bank C, Coefficient 21 |
+| FIR_COEF_C22 | R/W | Yes | 0x03 | 0x2E, 0x2F | 0xFD97 | FIR Filter Bank C, Coefficient 22 |
+| FIR_COEF_C23 | R/W | Yes | 0x03 | 0x30, 0x31 | 0xFCDD | FIR Filter Bank C, Coefficient 23 |
+| FIR_COEF_C24 | R/W | Yes | 0x03 | 0x32, 0x33 | 0xFD5D | FIR Filter Bank C, Coefficient 24 |
+| FIR_COEF_C25 | R/W | Yes | 0x03 | 0x34, 0x35 | 0xFE74 | FIR Filter Bank C, Coefficient 25 |
+| FIR_COEF_C26 | R/W | Yes | 0x03 | 0x36, 0x37 | 0xFF8D | FIR Filter Bank C, Coefficient 26 |
+| FIR_COEF_C27 | R/W | Yes | 0x03 | 0x38, 0x39 | 0x004D | FIR Filter Bank C, Coefficient 27 |
+| FIR_COEF_C28 | R/W | Yes | 0x03 | 0x3A, 0x3B | 0x009A | FIR Filter Bank C, Coefficient 28 |
+| FIR_COEF_C29 | R/W | Yes | 0x03 | 0x3C, 0x3D | 0x008F | FIR Filter Bank C, Coefficient 29 |
+| FIR_COEF_C30 | R/W | Yes | 0x03 | 0x3E, 0x3F | 0x005A | FIR Filter Bank C, Coefficient 30 |
+| FIR_COEF_C31 | R/W | Yes | 0x03 | 0x40, 0x41 | 0x0025 | FIR Filter Bank C, Coefficient 31 |
+| Reserved | N/A | N/A | 0x03 | 0x42 to 0x7F | N/A | Reserved |
+| PAGE_ID | R/W | No | 0x04 | 0x00, 0x01 | 0x0004 | Page identifier |
+| FIR_COEF_D00 | R/W | Yes | 0x04 | 0x02, 0x03 | 0xFD94 | FIR Filter Bank D, Coefficient 0 |
+| FIR_COEF_D01 | R/W | Yes | 0x04 | 0x04, 0x05 | 0xFD62 | FIR Filter Bank D, Coefficient 1 |
+| FIR_COEF_D02 | R/W | Yes | 0x04 | 0x06, 0x07 | 0xFD2A | FIR Filter Bank D, Coefficient 2 |
+| FIR_COEF_D03 | R/W | Yes | 0x04 | 0x08, 0x09 | 0xFCE8 | FIR Filter Bank D, Coefficient 3 |
+| FIR_COEF_D04 | R/W | Yes | 0x04 | 0x0A, 0x0B | 0xFC9C | FIR Filter Bank D, Coefficient 4 |
+| FIR_COEF_D05 | R/W | Yes | 0x04 | 0x0C, 0x0D | 0xFC43 | FIR Filter Bank D, Coefficient 5 |
+| FIR_COEF_D06 | R/W | Yes | 0x04 | 0x0E, 0x0F | 0xFBD7 | FIR Filter Bank D, Coefficient 6 |
+| FIR_COEF_D07 | R/W | Yes | 0x04 | 0x10, 0x11 | 0xFB52 | FIR Filter Bank D, Coefficient 7 |
+| FIR_COEF_D08 | R/W | Yes | 0x04 | 0x12, 0x13 | 0xFAAB | FIR Filter Bank D, Coefficient 8 |
+| FIR_COEF_D09 | R/W | Yes | 0x04 | 0x14, 0x15 | 0xF9D2 | FIR Filter Bank D, Coefficient 9 |
+| FIR_COEF_D10 | R/W | Yes | 0x04 | 0x16, 0x17 | 0xF8AB | FIR Filter Bank D, Coefficient 10 |
+| FIR_COEF_D11 | R/W | Yes | 0x04 | 0x18, 0x19 | 0xF702 | FIR Filter Bank D, Coefficient 11 |
+| FIR_COEF_D12 | R/W | Yes | 0x04 | 0x1A, 0x1B | 0xF468 | FIR Filter Bank D, Coefficient 12 |
+| FIR_COEF_D13 | R/W | Yes | 0x04 | 0x1C, 0x1D | 0xEFBC | FIR Filter Bank D, Coefficient 13 |
+| FIR_COEF_D14 | R/W | Yes | 0x04 | 0x1E, 0x1F | 0xE4DC | FIR Filter Bank D, Coefficient 14 |
+| FIR_COEF_D15 | R/W | Yes | 0x04 | 0x20, 0x21 | 0xAE85 | FIR Filter Bank D, Coefficient 15 |
+| FIR_COEF_D16 | R/W | Yes | 0x04 | 0x22, 0x23 | 0x517B | FIR Filter Bank D, Coefficient 16 |
+| FIR_COEF_D17 | R/W | Yes | 0x04 | 0x24, 0x25 | 0x1B24 | FIR Filter Bank D, Coefficient 17 |
+| FIR_COEF_D18 | R/W | Yes | 0x04 | 0x26, 0x27 | 0x1044 | FIR Filter Bank D, Coefficient 18 |
+| FIR_COEF_D19 | R/W | Yes | 0x04 | 0x28, 0x29 | 0x0B98 | FIR Filter Bank D, Coefficient 19 |
+| FIR_COEF_D21 | R/W |  | 0x04 |  | 0x0755 |  |
+|  |  | Yes |  | 0x2C, 0x2D |  | FIR Filter Bank D, Coefficient 21 |
+| FIR_COEF_D22 | R/W | Yes | 0x04 0x04 | 0x2E, 0x2F 0x30, 0x31 | 0x062E | FIR Filter Bank D, Coefficient 22 FIR Filter Bank D, Coefficient 23 |
+| FIR_COEF_D23 FIR_COEF_D24 | R/W R/W | Yes Yes | 0x04 | 0x32, 0x33 | 0x04AE | FIR Filter Bank D, Coefficient 24 |
+| FIR_COEF_D25 | R/W | Yes | 0x04 | 0x34, 0x35 | 0x0555 0x0429 | FIR Filter Bank D, Coefficient 25 |
+| FIR_COEF_D26 | R/W | Yes | 0x04 | 0x36, 0x37 |  | FIR Filter Bank D, Coefficient |
+|  |  |  |  |  | 0x03BD | 26 |
 
 ## [ADcmXL3021](https://www.analog.com/ADcmXL3021?doc=ADcmXL3021.pdf)
 
-| RegisterName              | R/W     | FlashBackup   | PAGE_ID   | Address               | Default       | Register Description                                              |
-|---------------------------|---------|---------------|-----------|-----------------------|---------------|-------------------------------------------------------------------|
-| FIR_COEF_D27              | R/W     | Yes           | 0x04      | 0x38, 0x39            | 0x0364        | FIR Filter Bank D, Coefficient                                    |
-| FIR_COEF_D28              | R/W     | Yes           | 0x04      | 0x3A, 0x3B            | 0x0318        | 27 FIR Filter Bank D, Coefficient 28                              |
-| FIR_COEF_D29              | R/W     | Yes           | 0x04      | 0x3C, 0x3D            | 0x02D6        | FIR Filter Bank D, Coefficient 29                                 |
-| FIR_COEF_D30              | R/W     | Yes           | 0x04      | 0x3E, 0x3F            | 0x029E        | FIR Filter Bank D, Coefficient 30                                 |
-| FIR_COEF_D31              | R/W     | Yes           | 0x04      | 0x40, 0x41            | 0x026C        | FIR Filter Bank D, Coefficient 31                                 |
-| Reserved                  | N/A     | N/A           | 0x04      | 0x42 to 0x7F          | N/A           | Reserved                                                          |
-| PAGE_ID                   | R/W     | No            | 0x05      | 0x00, 0x01            | 0x0005        | Page identifier                                                   |
-| FIR_COEF_E00              | R/W     | Yes           | 0x05      | 0x02, 0x03            | 0xFF2B        | FIR Filter Bank E, Coefficient 0                                  |
-| FIR_COEF_E01              | R/W     | Yes           | 0x05      | 0x04, 0x05            | 0xFEF0        | FIR Filter Bank E, Coefficient 1                                  |
-| FIR_COEF_E02              | R/W     | Yes           | 0x05      | 0x06, 0x07            | 0xFEAA        | FIR Filter Bank E, Coefficient 2                                  |
-| FIR_COEF_E03              | R/W     | Yes           | 0x05      | 0x08, 0x09            | 0xFE59        | FIR Filter Bank E, Coefficient 3                                  |
-| FIR_COEF_E04              | R/W     | Yes           | 0x05      | 0x0A, 0x0B            | 0xFDFB        | FIR Filter Bank E, Coefficient 4                                  |
-| FIR_COEF_E05              | R/W     | Yes           | 0x05      | 0x0C, 0x0D            | 0xFD8C        | FIR Filter Bank E, Coefficient 5                                  |
-| FIR_COEF_E06              | R/W     | Yes           | 0x05      | 0x0E, 0x0F            | 0xFD09        | FIR Filter Bank E, Coefficient 6                                  |
-| FIR_COEF_E07              | R/W     | Yes           | 0x05      | 0x10, 0x11            | 0xFC6B        | FIR Filter Bank E, Coefficient 7                                  |
-| FIR_COEF_E08              | R/W     | Yes           | 0x05      | 0x12, 0x13            | 0xFBA8        | FIR Filter Bank E, Coefficient 8                                  |
-| FIR_COEF_E09              | R/W     | Yes           | 0x05      | 0x14, 0x15            | 0xFAB1        | FIR Filter Bank E, Coefficient 9                                  |
-| FIR_COEF_E10              | R/W     | Yes           | 0x05      | 0x16, 0x17            | 0xF96B        | FIR Filter Bank E, Coefficient 10                                 |
-| FIR_COEF_E11              | R/W     | Yes           | 0x05      | 0x18, 0x19            | 0xF7A1        | FIR Filter Bank E, Coefficient 11                                 |
-| FIR_COEF_E12              | R/W     | Yes           | 0x05      | 0x1A, 0x1B            | 0xF4E5        | FIR Filter Bank E, Coefficient 12                                 |
-| FIR_COEF_E13              | R/W     | Yes           | 0x05      | 0x1C, 0x1D            | 0xF017        | FIR Filter Bank E, Coefficient 13                                 |
-| FIR_COEF_E14              | R/W     | Yes           | 0x05      | 0x1E, 0x1F            | 0xE512        | FIR Filter Bank E, Coefficient 14                                 |
-| FIR_COEF_E15              | R/W     | Yes           | 0x05      | 0x20, 0x21            | 0xAE97        | FIR Filter Bank E, Coefficient 15                                 |
-| FIR_COEF_E16              | R/W     | Yes           | 0x05      | 0x22, 0x23            | 0x5169        | FIR Filter Bank E, Coefficient 16                                 |
-| FIR_COEF_E17              | R/W     | Yes           | 0x05      | 0x24, 0x25            | 0x1AEE        | FIR Filter Bank E, Coefficient 17                                 |
-| FIR_COEF_E18              | R/W     | Yes           | 0x05      | 0x26, 0x27            | 0x0FE9        | FIR Filter Bank E, Coefficient 18                                 |
-| FIR_COEF_E19              | R/W     | Yes           | 0x05      | 0x28, 0x29            | 0x0B1B        | FIR Filter Bank E, Coefficient 19                                 |
-| FIR_COEF_E20              | R/W     | Yes           | 0x05      | 0x2A, 0x2B            | 0x085F        | FIR Filter Bank E, Coefficient 20                                 |
-| FIR_COEF_E21              | R/W     | Yes           | 0x05      | 0x2C, 0x2D            | 0x0695        | FIR Filter Bank E, Coefficient 21                                 |
-| FIR_COEF_E22              | R/W     | Yes           | 0x05      | 0x2E, 0x2F            | 0x054F        | FIR Filter Bank E, Coefficient 22                                 |
-| FIR_COEF_E23              | R/W     | Yes           | 0x05      | 0x30, 0x31            | 0x0458        | FIR Filter Bank E, Coefficient 23                                 |
-| FIR_COEF_E24              | R/W     | Yes           | 0x05      | 0x32, 0x33            | 0x0395        | FIR Filter Bank E, Coefficient 24                                 |
-| FIR_COEF_E25              | R/W     | Yes           | 0x05      | 0x34, 0x35            | 0x02F7        | FIR Filter Bank E, Coefficient 25                                 |
-| FIR_COEF_E26              | R/W     | Yes           | 0x05      | 0x36, 0x37            | 0x0274        | FIR Filter Bank E, Coefficient 26                                 |
-| FIR_COEF_E27              | R/W     | Yes           | 0x05      | 0x38, 0x39            | 0x0205        | FIR Filter Bank E, Coefficient 27                                 |
-| FIR_COEF_E28              | R/W     | Yes           | 0x05      | 0x3A, 0x3B            | 0x01A7        | FIR Filter Bank E, Coefficient 28                                 |
-| FIR_COEF_E29              | R/W     | Yes           | 0x05      | 0x3C, 0x3D            | 0x0156        | FIR Filter Bank E, Coefficient 29                                 |
-| FIR_COEF_E30              | R/W     | Yes           | 0x05      | 0x3E, 0x3F            | 0x0110        | FIR Filter Bank E, Coefficient 30                                 |
-| FIR_COEF_E31              | R/W     | Yes           | 0x05      | 0x40, 0x41            | 0x00D5        | FIR Filter Bank E, Coefficient 31                                 |
-| Reserved                  | N/A     | N/A           | 0x05      | 0x42 to 0x7F          | N/A           | Reserved                                                          |
-| PAGE_ID                   | R/W     | No            | 0x06      | 0x00, 0x01            | 0x0006        | Page identifier                                                   |
-| FIR_COEF_F01              | R/W     | Yes           | 0x06      | 0x02, 0x03 0x04, 0x05 | 0xFFD9 0xFFB9 | FIR Filter Bank F, Coefficient 1                                  |
-| FIR_COEF_F00              | R/W     | Yes           | 0x06      |                       |               | FIR Filter Bank F, Coefficient 0                                  |
-| FIR_COEF_F02              | R/W     | Yes           | 0x06      | 0x06, 0x07            | 0xFF8C        | FIR Filter Bank F, Coefficient 2                                  |
-| FIR_COEF_F03              | R/W     | Yes           | 0x06      | 0x08, 0x09            | 0xFF50        | FIR Filter Bank F, Coefficient 3                                  |
-|                           |         |               |           |                       |               | FIR Filter Bank F, Coefficient 4                                  |
-| FIR_COEF_F04              | R/W     | Yes           | 0x06      | 0x0A, 0x0B            | 0xFF02        | FIR Filter Bank F, Coefficient                                    |
-| FIR_COEF_F05              | R/W     | Yes           | 0x06      | 0x0C, 0x0D            | 0xFE9E        | 5                                                                 |
-| FIR_COEF_F06 FIR_COEF_F07 | R/W R/W | Yes Yes       | 0x06 0x06 | 0x0E, 0x0F 0x10, 0x11 | 0xFE1F 0xFD7D | FIR Filter Bank F, Coefficient 6 FIR Filter Bank F, Coefficient 7 |
-| FIR_COEF_F08              | R/W     | Yes           | 0x06      | 0x12, 0x13            | 0xFCB0        | FIR Filter Bank F, Coefficient 8                                  |
+| RegisterName | R/W | FlashBackup | PAGE_ID | Address | Default | Register Description |
+| - | - | - | - | - | - | - |
+| FIR_COEF_D27 | R/W | Yes | 0x04 | 0x38, 0x39 | 0x0364 | FIR Filter Bank D, Coefficient |
+| FIR_COEF_D28 | R/W | Yes | 0x04 | 0x3A, 0x3B | 0x0318 | 27 FIR Filter Bank D, Coefficient 28 |
+| FIR_COEF_D29 | R/W | Yes | 0x04 | 0x3C, 0x3D | 0x02D6 | FIR Filter Bank D, Coefficient 29 |
+| FIR_COEF_D30 | R/W | Yes | 0x04 | 0x3E, 0x3F | 0x029E | FIR Filter Bank D, Coefficient 30 |
+| FIR_COEF_D31 | R/W | Yes | 0x04 | 0x40, 0x41 | 0x026C | FIR Filter Bank D, Coefficient 31 |
+| Reserved | N/A | N/A | 0x04 | 0x42 to 0x7F | N/A | Reserved |
+| PAGE_ID | R/W | No | 0x05 | 0x00, 0x01 | 0x0005 | Page identifier |
+| FIR_COEF_E00 | R/W | Yes | 0x05 | 0x02, 0x03 | 0xFF2B | FIR Filter Bank E, Coefficient 0 |
+| FIR_COEF_E01 | R/W | Yes | 0x05 | 0x04, 0x05 | 0xFEF0 | FIR Filter Bank E, Coefficient 1 |
+| FIR_COEF_E02 | R/W | Yes | 0x05 | 0x06, 0x07 | 0xFEAA | FIR Filter Bank E, Coefficient 2 |
+| FIR_COEF_E03 | R/W | Yes | 0x05 | 0x08, 0x09 | 0xFE59 | FIR Filter Bank E, Coefficient 3 |
+| FIR_COEF_E04 | R/W | Yes | 0x05 | 0x0A, 0x0B | 0xFDFB | FIR Filter Bank E, Coefficient 4 |
+| FIR_COEF_E05 | R/W | Yes | 0x05 | 0x0C, 0x0D | 0xFD8C | FIR Filter Bank E, Coefficient 5 |
+| FIR_COEF_E06 | R/W | Yes | 0x05 | 0x0E, 0x0F | 0xFD09 | FIR Filter Bank E, Coefficient 6 |
+| FIR_COEF_E07 | R/W | Yes | 0x05 | 0x10, 0x11 | 0xFC6B | FIR Filter Bank E, Coefficient 7 |
+| FIR_COEF_E08 | R/W | Yes | 0x05 | 0x12, 0x13 | 0xFBA8 | FIR Filter Bank E, Coefficient 8 |
+| FIR_COEF_E09 | R/W | Yes | 0x05 | 0x14, 0x15 | 0xFAB1 | FIR Filter Bank E, Coefficient 9 |
+| FIR_COEF_E10 | R/W | Yes | 0x05 | 0x16, 0x17 | 0xF96B | FIR Filter Bank E, Coefficient 10 |
+| FIR_COEF_E11 | R/W | Yes | 0x05 | 0x18, 0x19 | 0xF7A1 | FIR Filter Bank E, Coefficient 11 |
+| FIR_COEF_E12 | R/W | Yes | 0x05 | 0x1A, 0x1B | 0xF4E5 | FIR Filter Bank E, Coefficient 12 |
+| FIR_COEF_E13 | R/W | Yes | 0x05 | 0x1C, 0x1D | 0xF017 | FIR Filter Bank E, Coefficient 13 |
+| FIR_COEF_E14 | R/W | Yes | 0x05 | 0x1E, 0x1F | 0xE512 | FIR Filter Bank E, Coefficient 14 |
+| FIR_COEF_E15 | R/W | Yes | 0x05 | 0x20, 0x21 | 0xAE97 | FIR Filter Bank E, Coefficient 15 |
+| FIR_COEF_E16 | R/W | Yes | 0x05 | 0x22, 0x23 | 0x5169 | FIR Filter Bank E, Coefficient 16 |
+| FIR_COEF_E17 | R/W | Yes | 0x05 | 0x24, 0x25 | 0x1AEE | FIR Filter Bank E, Coefficient 17 |
+| FIR_COEF_E18 | R/W | Yes | 0x05 | 0x26, 0x27 | 0x0FE9 | FIR Filter Bank E, Coefficient 18 |
+| FIR_COEF_E19 | R/W | Yes | 0x05 | 0x28, 0x29 | 0x0B1B | FIR Filter Bank E, Coefficient 19 |
+| FIR_COEF_E20 | R/W | Yes | 0x05 | 0x2A, 0x2B | 0x085F | FIR Filter Bank E, Coefficient 20 |
+| FIR_COEF_E21 | R/W | Yes | 0x05 | 0x2C, 0x2D | 0x0695 | FIR Filter Bank E, Coefficient 21 |
+| FIR_COEF_E22 | R/W | Yes | 0x05 | 0x2E, 0x2F | 0x054F | FIR Filter Bank E, Coefficient 22 |
+| FIR_COEF_E23 | R/W | Yes | 0x05 | 0x30, 0x31 | 0x0458 | FIR Filter Bank E, Coefficient 23 |
+| FIR_COEF_E24 | R/W | Yes | 0x05 | 0x32, 0x33 | 0x0395 | FIR Filter Bank E, Coefficient 24 |
+| FIR_COEF_E25 | R/W | Yes | 0x05 | 0x34, 0x35 | 0x02F7 | FIR Filter Bank E, Coefficient 25 |
+| FIR_COEF_E26 | R/W | Yes | 0x05 | 0x36, 0x37 | 0x0274 | FIR Filter Bank E, Coefficient 26 |
+| FIR_COEF_E27 | R/W | Yes | 0x05 | 0x38, 0x39 | 0x0205 | FIR Filter Bank E, Coefficient 27 |
+| FIR_COEF_E28 | R/W | Yes | 0x05 | 0x3A, 0x3B | 0x01A7 | FIR Filter Bank E, Coefficient 28 |
+| FIR_COEF_E29 | R/W | Yes | 0x05 | 0x3C, 0x3D | 0x0156 | FIR Filter Bank E, Coefficient 29 |
+| FIR_COEF_E30 | R/W | Yes | 0x05 | 0x3E, 0x3F | 0x0110 | FIR Filter Bank E, Coefficient 30 |
+| FIR_COEF_E31 | R/W | Yes | 0x05 | 0x40, 0x41 | 0x00D5 | FIR Filter Bank E, Coefficient 31 |
+| Reserved | N/A | N/A | 0x05 | 0x42 to 0x7F | N/A | Reserved |
+| PAGE_ID | R/W | No | 0x06 | 0x00, 0x01 | 0x0006 | Page identifier |
+| FIR_COEF_F01 | R/W | Yes | 0x06 | 0x02, 0x03 0x04, 0x05 | 0xFFD9 0xFFB9 | FIR Filter Bank F, Coefficient 1 |
+| FIR_COEF_F00 | R/W | Yes | 0x06 |  |  | FIR Filter Bank F, Coefficient 0 |
+| FIR_COEF_F02 | R/W | Yes | 0x06 | 0x06, 0x07 | 0xFF8C | FIR Filter Bank F, Coefficient 2 |
+| FIR_COEF_F03 | R/W | Yes | 0x06 | 0x08, 0x09 | 0xFF50 | FIR Filter Bank F, Coefficient 3 |
+|  |  |  |  |  |  | FIR Filter Bank F, Coefficient 4 |
+| FIR_COEF_F04 | R/W | Yes | 0x06 | 0x0A, 0x0B | 0xFF02 | FIR Filter Bank F, Coefficient |
+| FIR_COEF_F05 | R/W | Yes | 0x06 | 0x0C, 0x0D | 0xFE9E | 5 |
+| FIR_COEF_F06 FIR_COEF_F07 | R/W R/W | Yes Yes | 0x06 0x06 | 0x0E, 0x0F 0x10, 0x11 | 0xFE1F 0xFD7D | FIR Filter Bank F, Coefficient 6 FIR Filter Bank F, Coefficient 7 |
+| FIR_COEF_F08 | R/W | Yes | 0x06 | 0x12, 0x13 | 0xFCB0 | FIR Filter Bank F, Coefficient 8 |
 
 <!-- image -->
 
-| RegisterName   | R/W   | FlashBackup   | PAGE_ID   | Address      | Default   | Register Description              |
-|----------------|-------|---------------|-----------|--------------|-----------|-----------------------------------|
-| FIR_COEF_F09   | R/W   | Yes           | 0x06      | 0x14, 0x15   | 0xFBA8    | FIR Filter Bank F, Coefficient 9  |
-| FIR_COEF_F10   | R/W   | Yes           | 0x06      | 0x16, 0x17   | 0xFA49    | FIR Filter Bank F, Coefficient 10 |
-| FIR_COEF_F11   | R/W   | Yes           | 0x06      | 0x18, 0x19   | 0xF861    | FIR Filter Bank F, Coefficient 11 |
-| FIR_COEF_F12   | R/W   | Yes           | 0x06      | 0x1A, 0x1B   | 0xF581    | FIR Filter Bank F, Coefficient 12 |
-| FIR_COEF_F13   | R/W   | Yes           | 0x06      | 0x1C, 0x1D   | 0xF089    | FIR Filter Bank F, Coefficient 13 |
-| FIR_COEF_F14   | R/W   | Yes           | 0x06      | 0x1E, 0x1F   | 0xE558    | FIR Filter Bank F, Coefficient 14 |
-| FIR_COEF_F15   | R/W   | Yes           | 0x06      | 0x20, 0x21   | 0xAEAF    | FIR Filter Bank F, Coefficient 15 |
-| FIR_COEF_F16   | R/W   | Yes           | 0x06      | 0x22, 0x23   | 0x5151    | FIR Filter Bank F, Coefficient 16 |
-| FIR_COEF_F17   | R/W   | Yes           | 0x06      | 0x24, 0x25   | 0x1AA8    | FIR Filter Bank F, Coefficient 17 |
-| FIR_COEF_F18   | R/W   | Yes           | 0x06      | 0x26, 0x27   | 0x0F77    | FIR Filter Bank F, Coefficient 18 |
-| FIR_COEF_F19   | R/W   | Yes           | 0x06      | 0x28, 0x29   | 0x0A7F    | FIR Filter Bank F, Coefficient 19 |
-| FIR_COEF_F20   | R/W   | Yes           | 0x06      | 0x2A, 0x2B   | 0x079F    | FIR Filter Bank F, Coefficient 20 |
-| FIR_COEF_F21   | R/W   | Yes           | 0x06      | 0x2C, 0x2D   | 0x05B7    | FIR Filter Bank F, Coefficient 21 |
-| FIR_COEF_F22   | R/W   | Yes           | 0x06      | 0x2E, 0x2F   | 0x0458    | FIR Filter Bank F, Coefficient 22 |
-| FIR_COEF_F23   | R/W   | Yes           | 0x06      | 0x30, 0x31   | 0x0350    | FIR Filter Bank F, Coefficient 23 |
-| FIR_COEF_F24   | R/W   | Yes           | 0x06      | 0x32, 0x33   | 0x0283    | FIR Filter Bank F, Coefficient 24 |
-| FIR_COEF_F25   | R/W   | Yes           | 0x06      | 0x34, 0x35   | 0x01E1    | FIR Filter Bank F, Coefficient 25 |
-| FIR_COEF_F26   | R/W   | Yes           | 0x06      | 0x36, 0x37   | 0x0162    | FIR Filter Bank F, Coefficient 26 |
-| FIR_COEF_F27   | R/W   | Yes           | 0x06      | 0x38, 0x39   | 0x00FE    | FIR Filter Bank F, Coefficient 27 |
-| FIR_COEF_F28   | R/W   | Yes           | 0x06      | 0x3A, 0x3B   | 0x00B0    | FIR Filter Bank F, Coefficient 28 |
-| FIR_COEF_F29   | R/W   | Yes           | 0x06      | 0x3C, 0x3D   | 0x0074    | FIR Filter Bank F, Coefficient 29 |
-| FIR_COEF_F30   | R/W   | Yes           | 0x06      | 0x3E, 0x3F   | 0x0047    | FIR Filter Bank F, Coefficient 30 |
-| FIR_COEF_F31   | R/W   | Yes           | 0x06      | 0x40, 0x41   | 0x0027    | FIR Filter Bank F, Coefficient 31 |
-| Reserved       | N/A   | N/A           | 0x06      | 0x42 to 0x7F | N/A       | Reserved                          |
+| RegisterName | R/W | FlashBackup | PAGE_ID | Address | Default | Register Description |
+| - | - | - | - | - | - | - |
+| FIR_COEF_F09 | R/W | Yes | 0x06 | 0x14, 0x15 | 0xFBA8 | FIR Filter Bank F, Coefficient 9 |
+| FIR_COEF_F10 | R/W | Yes | 0x06 | 0x16, 0x17 | 0xFA49 | FIR Filter Bank F, Coefficient 10 |
+| FIR_COEF_F11 | R/W | Yes | 0x06 | 0x18, 0x19 | 0xF861 | FIR Filter Bank F, Coefficient 11 |
+| FIR_COEF_F12 | R/W | Yes | 0x06 | 0x1A, 0x1B | 0xF581 | FIR Filter Bank F, Coefficient 12 |
+| FIR_COEF_F13 | R/W | Yes | 0x06 | 0x1C, 0x1D | 0xF089 | FIR Filter Bank F, Coefficient 13 |
+| FIR_COEF_F14 | R/W | Yes | 0x06 | 0x1E, 0x1F | 0xE558 | FIR Filter Bank F, Coefficient 14 |
+| FIR_COEF_F15 | R/W | Yes | 0x06 | 0x20, 0x21 | 0xAEAF | FIR Filter Bank F, Coefficient 15 |
+| FIR_COEF_F16 | R/W | Yes | 0x06 | 0x22, 0x23 | 0x5151 | FIR Filter Bank F, Coefficient 16 |
+| FIR_COEF_F17 | R/W | Yes | 0x06 | 0x24, 0x25 | 0x1AA8 | FIR Filter Bank F, Coefficient 17 |
+| FIR_COEF_F18 | R/W | Yes | 0x06 | 0x26, 0x27 | 0x0F77 | FIR Filter Bank F, Coefficient 18 |
+| FIR_COEF_F19 | R/W | Yes | 0x06 | 0x28, 0x29 | 0x0A7F | FIR Filter Bank F, Coefficient 19 |
+| FIR_COEF_F20 | R/W | Yes | 0x06 | 0x2A, 0x2B | 0x079F | FIR Filter Bank F, Coefficient 20 |
+| FIR_COEF_F21 | R/W | Yes | 0x06 | 0x2C, 0x2D | 0x05B7 | FIR Filter Bank F, Coefficient 21 |
+| FIR_COEF_F22 | R/W | Yes | 0x06 | 0x2E, 0x2F | 0x0458 | FIR Filter Bank F, Coefficient 22 |
+| FIR_COEF_F23 | R/W | Yes | 0x06 | 0x30, 0x31 | 0x0350 | FIR Filter Bank F, Coefficient 23 |
+| FIR_COEF_F24 | R/W | Yes | 0x06 | 0x32, 0x33 | 0x0283 | FIR Filter Bank F, Coefficient 24 |
+| FIR_COEF_F25 | R/W | Yes | 0x06 | 0x34, 0x35 | 0x01E1 | FIR Filter Bank F, Coefficient 25 |
+| FIR_COEF_F26 | R/W | Yes | 0x06 | 0x36, 0x37 | 0x0162 | FIR Filter Bank F, Coefficient 26 |
+| FIR_COEF_F27 | R/W | Yes | 0x06 | 0x38, 0x39 | 0x00FE | FIR Filter Bank F, Coefficient 27 |
+| FIR_COEF_F28 | R/W | Yes | 0x06 | 0x3A, 0x3B | 0x00B0 | FIR Filter Bank F, Coefficient 28 |
+| FIR_COEF_F29 | R/W | Yes | 0x06 | 0x3C, 0x3D | 0x0074 | FIR Filter Bank F, Coefficient 29 |
+| FIR_COEF_F30 | R/W | Yes | 0x06 | 0x3E, 0x3F | 0x0047 | FIR Filter Bank F, Coefficient 30 |
+| FIR_COEF_F31 | R/W | Yes | 0x06 | 0x40, 0x41 | 0x0027 | FIR Filter Bank F, Coefficient 31 |
+| Reserved | N/A | N/A | 0x06 | 0x42 to 0x7F | N/A | Reserved |
 
 ## USER REGISTER DETAILS
 
@@ -1382,16 +1382,16 @@ As an example, write 0x8002 to select Page 2 for SPI-based user access. After th
 
 Table 21. PAGE\_ID Register Definition
 
-| Page 1   | Addresses   | Default   | Access   | Flash Backup   |
-|----------|-------------|-----------|----------|----------------|
-| 0x0000   | 0x00, 0x01  | 0x0000    | R/W      | No             |
+| Page 1 | Addresses | Default | Access | Flash Backup |
+| - | - | - | - | - |
+| 0x0000 | 0x00, 0x01 | 0x0000 | R/W | No |
 
 1 This register is located at Address 0x00 and Address 0x01 of each page.
 
 ## Table 22. PAGE\_ID Bit Descriptions
 
-| Bits   | Description                          |
-|--------|--------------------------------------|
+| Bits | Description |
+| - | - |
 | [15:0] | Page number, binary numerical format |
 
 ## TEMP\_OUT (INTERNAL TEMPERATURE)
@@ -1402,27 +1402,27 @@ TEMP\_OUT = ( Temperature - 460°C)/( -0.46°C/LSB)
 
 Table 23. TEMP\_OUT Register Definition
 
-| Page   | Addresses   | Default   | Access   | Flash Backup   |
-|--------|-------------|-----------|----------|----------------|
-| 0x00   | 0x02, 0x03  | 0x8000 1  | R        | No             |
+| Page | Addresses | Default | Access | Flash Backup |
+| - | - | - | - | - |
+| 0x00 | 0x02, 0x03 | 0x8000 1 | R | No |
 
 1 The default value is valid until the first capture event, when the measurement data replaces the default value.
 
 ## Table 24. TEMP\_OUT Bit Definitions
 
-| Bits   | Description                                                                                                                       |
-|--------|-----------------------------------------------------------------------------------------------------------------------------------|
+| Bits | Description |
+| - | - |
 | [15:0] | Internal temperature data. Offset binary format is twos complement,1LSB=-0.46°C and there isan offset of 460°C, except inRTCmode. |
 
 Table 25. TEMP\_OUT Data Format Examples
 
-| Temperature   |   Decimal | Hex    | Binary              |
-|---------------|-----------|--------|---------------------|
-| +105°C        |       772 | 0x0303 | 0000 0011 0000 0011 |
-| +60°C         |       870 | 0x0365 | 0000 0011 0110 0101 |
-| +20°C         |       957 | 0x03BC | 0000 0011 1011 1100 |
-| +0°C          |      1000 | 0x03E8 | 0000 0011 1110 1000 |
-| -40°C         |      1087 | 0x043F | 0000 0100 0011 1111 |
+| Temperature | Decimal | Hex | Binary |
+| - | - | - | - |
+| +105°C | 772 | 0x0303 | 0000 0011 0000 0011 |
+| +60°C | 870 | 0x0365 | 0000 0011 0110 0101 |
+| +20°C | 957 | 0x03BC | 0000 0011 1011 1100 |
+| +0°C | 1000 | 0x03E8 | 0000 0011 1110 1000 |
+| -40°C | 1087 | 0x043F | 0000 0100 0011 1111 |
 
 ## SUPPLY\_OUT (POWER SUPPLY VOLTAGE)
 
@@ -1430,28 +1430,28 @@ The SUPPLY\_OUT register (see Table 26 and Table 27) provides a measurement (unc
 
 ## Table 26. SUPPLY\_OUT Register Definition
 
-| Page   | Addresses   | Default   | Access   | Flash Backup   |
-|--------|-------------|-----------|----------|----------------|
-| 0x00   | 0x04, 0x05  | 0x8000 1  | R        | No             |
+| Page | Addresses | Default | Access | Flash Backup |
+| - | - | - | - | - |
+| 0x00 | 0x04, 0x05 | 0x8000 1 | R | No |
 
 1 Default value is valid until the first capture event, when the measurement data replaces the default value
 
 ## Table 27. SUPPLY\_OUT Bit Descriptions
 
-| Bits    | Description                                                    |
-|---------|----------------------------------------------------------------|
-| [15:12] | Do not use                                                     |
-| [11:0]  | Voltage betweenVDD and GNDpins. 0x0000 = 0 V, 1 LSB = 3.22 mV. |
+| Bits | Description |
+| - | - |
+| [15:12] | Do not use |
+| [11:0] | Voltage betweenVDD and GNDpins. 0x0000 = 0 V, 1 LSB = 3.22 mV. |
 
 ## Table 28. Power Supply Data Format Examples
 
-| Supply Level (V)   |   LSB | Hex   | Binary         |
-|--------------------|-------|-------|----------------|
-| 3.6                |  1117 | 0x45D | 0100 0101 1101 |
-| 3.3 + 0.003226     |  1025 | 0x401 | 0100 0000 0001 |
-| 3.3                |  1024 | 0x400 | 0100 0000 0000 |
-| 3.3 - 0.003226     |  1023 | 0x3FF | 0011 1111 1111 |
-| 3.0                |   930 | 0x3A2 | 0011 1010 0010 |
+| Supply Level (V) | LSB | Hex | Binary |
+| - | - | - | - |
+| 3.6 | 1117 | 0x45D | 0100 0101 1101 |
+| 3.3 + 0.003226 | 1025 | 0x401 | 0100 0000 0001 |
+| 3.3 | 1024 | 0x400 | 0100 0000 0000 |
+| 3.3 - 0.003226 | 1023 | 0x3FF | 0011 1111 1111 |
+| 3.0 | 930 | 0x3A2 | 0011 1010 0010 |
 
 ## FFT\_AVG1, SPECTRAL AVERAGING
 
@@ -1461,27 +1461,27 @@ Increasing the number of FFT averages increases the overall time for a record to
 
 Table 29. FFT\_AVG1 Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x06, 0x07  | 0x0108    | R/W      | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x06, 0x07 | 0x0108 | R/W | Yes |
 
 ## Table 30. FFT\_AVG1 Bit Descriptions
 
-| Bits   | Description                                                    |
-|--------|----------------------------------------------------------------|
+| Bits | Description |
+| - | - |
 | [15:8] | Number of records, SR1, 8 bit unsigned format, range: 1 to 255 |
-| [7:0]  | Number of records, SR0, 8 bit unsigned format, range: 1 to 255 |
+| [7:0] | Number of records, SR0, 8 bit unsigned format, range: 1 to 255 |
 
 To eliminate averaging on both SR0 and SR1 settings, set FFT\_AVG1 = 0x0101 by using the following codes (in order) for the DIN serial string: 0x8601 and 0x8701. Table 31 shows three more examples of FFT\_AVG1 settings, along with the number of records that each setting corresponds to, that produces each FFT\_AVG1 value.
 
 Table 31. FFT\_AVG1 Formatting Examples
 
-|               | Numberof FFT Records   | Numberof FFT Records   |
-|---------------|------------------------|------------------------|
-| FFT_AVG1Value | SR0                    | SR1                    |
-| 0x040C        | 12                     | 4                      |
-| 0x0E1A        | 26                     | 14                     |
-| 0xFF42        | 66                     | 255                    |
+|  | Numberof FFT Records | Numberof FFT Records |
+| - | - | - |
+| FFT_AVG1Value | SR0 | SR1 |
+| 0x040C | 12 | 4 |
+| 0x0E1A | 26 | 14 |
+| 0xFF42 | 66 | 255 |
 
 ## FFT\_AVG2, SPECTRAL AVERAGING
 
@@ -1489,27 +1489,27 @@ The FFT\_AVG2 register (see Table 32 and Table 33) contains the user-configurabl
 
 Table 32. FFT\_AVG2 Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x08, 0x09  | 0x0101    | R/W      | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x08, 0x09 | 0x0101 | R/W | Yes |
 
 ## Table 33. FFT\_AVG2 Bit Descriptions
 
-| Bits   | Description                                                    |
-|--------|----------------------------------------------------------------|
+| Bits | Description |
+| - | - |
 | [15:8] | Number of records, SR3, 8 bit unsigned format, range: 1 to 255 |
-| [7:0]  | Number of records, SR2, 8 bit unsigned format, range: 1 to 255 |
+| [7:0] | Number of records, SR2, 8 bit unsigned format, range: 1 to 255 |
 
 To configure the ADcmXL3021 to average two FFT records for both SR2 and SR3 settings, set FFT\_AVG2 = 0x0202 by using the following codes (in order) for the DIN serial string: 0x8802 and 0x8702. Table 34 shows three more examples of FFT\_AVG2 settings, along with the number of records that each setting correspond to, along with the DIN code sequence that produces each FFT\_AVG2 value.
 
 ## Table 34. FFT\_AVG2 Formatting Examples
 
-|               | Numberof FFT Records   | Numberof FFT Records   |
-|---------------|------------------------|------------------------|
-| FFT_AVG2Value | SR2                    | SR3                    |
-| 0x0407        | 7                      | 4                      |
-| 0x0D50        | 80                     | 13                     |
-| 0x2FFA        | 250                    | 47                     |
+|  | Numberof FFT Records | Numberof FFT Records |
+| - | - | - |
+| FFT_AVG2Value | SR2 | SR3 |
+| 0x0407 | 7 | 4 |
+| 0x0D50 | 80 | 13 |
+| 0x2FFA | 250 | 47 |
 
 ## BUF\_PNTR, BUFFER POINTER
 
@@ -1517,16 +1517,16 @@ The BUF\_PNTR (see Table 35 and Table 36) controls the data sample that loads to
 
 ## Table 35. BUF\_PNTR Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x0A, 0x0B  | 0x0000    | R/W      | No             |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x0A, 0x0B | 0x0000 | R/W | No |
 
 ## Table 36. BUF\_PNTR Bit Descriptions
 
-| Bits    | Description                                                                                         |
-|---------|-----------------------------------------------------------------------------------------------------|
-| [15:12] | Set these bits to 0, when writing to this register                                                  |
-| [11:0]  | Buffer pointer value. Range = 0 to 2047 (in MFFT mode or AFFT mode. Range = 0 to 4095 (in MTC mode) |
+| Bits | Description |
+| - | - |
+| [15:12] | Set these bits to 0, when writing to this register |
+| [11:0] | Buffer pointer value. Range = 0 to 2047 (in MFFT mode or AFFT mode. Range = 0 to 4095 (in MTC mode) |
 
 Writing a number to the BUF\_PNTR register causes that sample number for each user data buffer (x, y, and z) to load to the X\_BUF register, Y\_BUF register, and Z\_BUF/RSS\_BUF register. For example, using the following code sequence on DIN writes 0x031C to the BUF\_PNTR register: 0x8A1C and 0x8B03. This write causes sample pointer to x (796), y (796) and z (796) from each user data buffer to load to X\_BUF, Y\_BUF, and Z\_BUF/RSS\_BUF (see Figure 51).
 
@@ -1544,26 +1544,26 @@ Each statistical record in the data storage bank has a number from 0 through 31 
 
 Table 37. REC\_PNTR Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x0C, 0x0D  | 0x0000    | R/W      | No             |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x0C, 0x0D | 0x0000 | R/W | No |
 
 ## Table 38. REC\_PNTR Bit Descriptions
 
-| Bits    | Description                                                                         |
-|---------|-------------------------------------------------------------------------------------|
-| [15:12] | Set these bits to 0 when writing to this register                                   |
-| [12:8]  | Record number, statistics(fromMTCmodeonly),range= 0 to 31                           |
-| [7:4]   | Set these bits to 0 when writing to this register                                   |
-| [3:0]   | Record number, spectral records, range = 0 to 9 (from MFFT mode and AFFT mode only) |
+| Bits | Description |
+| - | - |
+| [15:12] | Set these bits to 0 when writing to this register |
+| [12:8] | Record number, statistics(fromMTCmodeonly),range= 0 to 31 |
+| [7:4] | Set these bits to 0 when writing to this register |
+| [3:0] | Record number, spectral records, range = 0 to 9 (from MFFT mode and AFFT mode only) |
 
 ## Table 39. REC\_PNTR Example Use Cases
 
-| DIN Codes      | REC_PNTR Value   | Description                                                                                                 |
-|----------------|------------------|-------------------------------------------------------------------------------------------------------------|
-| 0x8C05         | 0x0005           | Spectral Record 5 loads to user data buffers.                                                               |
-| 0x8D0C         | 0x0C00           | Statistical Record 12 loads to the user statistics buffer                                                   |
-| 0x8C03, 0x8D15 | 0x1503           | Spectral Record 3 loads to user data buffers and Statistical Record 21 loads to the user statistics buffer. |
+| DIN Codes | REC_PNTR Value | Description |
+| - | - | - |
+| 0x8C05 | 0x0005 | Spectral Record 5 loads to user data buffers. |
+| 0x8D0C | 0x0C00 | Statistical Record 12 loads to the user statistics buffer |
+| 0x8C03, 0x8D15 | 0x1503 | Spectral Record 3 loads to user data buffers and Statistical Record 21 loads to the user statistics buffer. |
 
 ## X\_BUF, BUFFER ACCESS REGISTER, X-AXIS
 
@@ -1573,15 +1573,15 @@ In modes other than RTS when data is stored, after a read of the upper byte and 
 
 Table 40. X\_BUF Register Definition
 
-| Addresses   | Default 1      | Access   | Flash Backup   |
-|-------------|----------------|----------|----------------|
-| 0x0E, 0x0F  | Not applicable | R        | No             |
+| Addresses | Default 1 | Access | Flash Backup |
+| - | - | - | - |
+| 0x0E, 0x0F | Not applicable | R | No |
 
 ## Table 41. X\_BUF Bit Descriptions
 
-| Bits   | Description   |
-|--------|---------------|
-| [15:0] | X-axis data   |
+| Bits | Description |
+| - | - |
+| [15:0] | X-axis data |
 
 The numerical format of the data in X\_BUF depends on the mode of operation (see the REC\_CTRL register, Bits[1:0] in Table 55). When operating in MTC mode (REC\_CTRL, Bits[1:0] = 10), the data in the X\_BUF register uses a 16-bit, offset binary format, where 1 LSB represents ~0.001907 g . This format provides enough numerical range to support the measurement range (±50 g ) and the maximum bias/offset from the core sensor. Table 42 shows several examples of how to translate these codes to the acceleration magnitude that they represent for MTC mode, assuming nominal sensitivity and zero bias error.
 
@@ -1591,17 +1591,17 @@ If velocity calculations are enabled using Bit 5 in the REC\_CTRL register, calc
 
 Table 42. MTC Mode Data Format Examples
 
-|   Acceleration ( g ) |     LSB | Hex    | Binary              |
-|----------------------|---------|--------|---------------------|
-|             +62.4867 | +32,767 | 0x7FFF | 0111 1111 1111 1111 |
-|                  +50 | +26,219 | 0x666B | 0110 0110 0110 1011 |
-|            +0.003814 |      +2 | 0x0002 | 0000 0000 0000 0010 |
-|            +0.001907 |      +1 | 0x0001 | 0000 0000 0000 0001 |
-|                    0 |       0 | 0x0000 | 0000 0000 0000 0000 |
-|            -0.001907 |      -1 | 0xFFFF | 1111 1111 1111 1111 |
-|            -0.003814 |      -2 | 0xFFFE | 1111 1111 1111 1110 |
-|                  -50 | -26,220 | 0x9995 | 1001 1001 1001 0101 |
-|             -62.4886 | -32,768 | 0x8000 | 1000 0000 0000 0000 |
+| Acceleration ( g ) | LSB | Hex | Binary |
+| - | - | - | - |
+| +62.4867 | +32,767 | 0x7FFF | 0111 1111 1111 1111 |
+| +50 | +26,219 | 0x666B | 0110 0110 0110 1011 |
+| +0.003814 | +2 | 0x0002 | 0000 0000 0000 0010 |
+| +0.001907 | +1 | 0x0001 | 0000 0000 0000 0001 |
+| 0 | 0 | 0x0000 | 0000 0000 0000 0000 |
+| -0.001907 | -1 | 0xFFFF | 1111 1111 1111 1111 |
+| -0.003814 | -2 | 0xFFFE | 1111 1111 1111 1110 |
+| -50 | -26,220 | 0x9995 | 1001 1001 1001 0101 |
+| -62.4886 | -32,768 | 0x8000 | 1000 0000 0000 0000 |
 
 When operating in the FFT modes, either MFFT mode (REC\_ CTRL1, Bits[1:0] = 00) or AFFT mode (REC\_CTRL, Bits[1:0] = 01), the X\_BUF register uses a 16-bit, unsigned binary format. Due to the increased resolution capability of FFT values because of averaging, converting the X\_BUF value to acceleration is accomplished using the following equation:
 
@@ -1611,17 +1611,17 @@ Table 43 shows the conversion from X\_BUF value to acceleration.
 
 Table 43. Spectral Analysis Data Format Examples
 
-|   Acceleration(m g ) |   X_BUFValue |   Numberof FFT Averages |
-|----------------------|--------------|-------------------------|
-|             62467.43 |        32767 |                       1 |
-|              6766.87 |        26200 |                       1 |
-|                 1.02 |          200 |                       1 |
-|                 0.95 |            1 |                       1 |
-|             64377.71 |        39000 |                       8 |
-|              3060.90 |        30000 |                       8 |
-|                 0.12 |            8 |                       8 |
-|                 0.95 |         2048 |                       2 |
-|                 1.91 |         2048 |                       1 |
+| Acceleration(m g ) | X_BUFValue | Numberof FFT Averages |
+| - | - | - |
+| 62467.43 | 32767 | 1 |
+| 6766.87 | 26200 | 1 |
+| 1.02 | 200 | 1 |
+| 0.95 | 1 | 1 |
+| 64377.71 | 39000 | 8 |
+| 3060.90 | 30000 | 8 |
+| 0.12 | 8 | 8 |
+| 0.95 | 2048 | 2 |
+| 1.91 | 2048 | 1 |
 
 ## Y\_BUF, BUFFER ACCESS REGISTER, Y-AXIS
 
@@ -1629,17 +1629,17 @@ The Y\_BUF register (see Table 44 and Table 45) provides access to y-axis vibrat
 
 Table 44. Y\_BUF Register Definition
 
-| Addresses   | Default 1   | Access   | Flash Backup   |
-|-------------|-------------|----------|----------------|
-| 0x10, 0x11  | 0x0000      | R        | No             |
+| Addresses | Default 1 | Access | Flash Backup |
+| - | - | - | - |
+| 0x10, 0x11 | 0x0000 | R | No |
 
 1 Default value is only valid until completion of the first capture event or commencement of RTS mode.
 
 Table 45. Y\_BUF Bit Descriptions
 
-| Bits   | Description   |
-|--------|---------------|
-| [15:0] | Y-axis data   |
+| Bits | Description |
+| - | - |
+| [15:0] | Y-axis data |
 
 ## Z\_BUF/RSS\_BUF, BUFFER ACCESS REGISTER, Z-AXIS
 
@@ -1649,16 +1649,16 @@ When Bit 4 in the REC\_CTRL register = 1, the register provides access to vibrat
 
 Table 46. Z\_RSS\_BUF Register Definition
 
-| Addresses   | Default 1   | Access   | Flash Backup   |
-|-------------|-------------|----------|----------------|
-| 0x12, 0x13  | 0x0000      | R        | No             |
+| Addresses | Default 1 | Access | Flash Backup |
+| - | - | - | - |
+| 0x12, 0x13 | 0x0000 | R | No |
 
 1 Default value is only valid until completion of the first capture event or commencement of RTS mode.
 
 Table 47. Z\_BUF/RSS\_BUF Bit Descriptions
 
-| Bits   | Description                                |
-|--------|--------------------------------------------|
+| Bits | Description |
+| - | - |
 | [15:0] | Z-axis data or RSS data for all three axes |
 
 The numerical format of the data in Z\_BUF/RSS\_BUF is the same as the format in the X\_BUF register, which depends on the mode of operation (see the REC\_CTRL register, Bits[1:0], in Table 55).
@@ -1669,14 +1669,14 @@ The X\_ANULL register (see Table 48 and Table 49) contains the bias correction v
 
 ## Table 48. X\_ANULL Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x14, 0x15  | 0x0000    | R/W      | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x14, 0x15 | 0x0000 | R/W | Yes |
 
 ## Table 49. X\_ANULL Bit Descriptions
 
-| Bits   | Description                                                          |
-|--------|----------------------------------------------------------------------|
+| Bits | Description |
+| - | - |
 | [15:0] | Bias correction factor, x-axis.Twos complement, 1 LSB = 0.001907 g . |
 
 The register is set to 0 at power-up, unless backed up in flash memory, which then loads the value saved in the flash memory. When an autonull command is issued, the null value for each axis is calculated from data collected from 4096 samples at the full internal data rate of 220 kSPS. The autonull command takes approximately 16 ms for all three axes, including data capture, calculations, and register setting.
@@ -1687,14 +1687,14 @@ The Y\_ANULL register (see Table 50 and Table 51) contains the bias correction v
 
 ## Table 50. Y\_ANULL Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x16, 0x17  | 0x0000    | R/W      | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x16, 0x17 | 0x0000 | R/W | Yes |
 
 ## Table 51. Y\_ANULL Bit Descriptions
 
-| Bits   | Description                                                         |
-|--------|---------------------------------------------------------------------|
+| Bits | Description |
+| - | - |
 | [15:0] | Bias correction factor, y-axis.Twos complement, 1 LSB = 0.001908 g. |
 
 ## Z\_ANULL, Z-AXIS BIAS CALIBRATION REGISTER
@@ -1703,14 +1703,14 @@ The Z\_ANULL register (see Table 52 and Table 53) contains the bias correction v
 
 ## Table 52. Z\_ANULL Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x18, 0x19  | 0x0000    | R/W      | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x18, 0x19 | 0x0000 | R/W | Yes |
 
 ## Table 53. Z\_ANULL Bit Descriptions
 
-| Bits   | Description                                                         |
-|--------|---------------------------------------------------------------------|
+| Bits | Description |
+| - | - |
 | [15:0] | Bias correction factor, z-axis.Twos complement, 1 LSB = 0.001907 g. |
 
 ## REC\_CTRL, RECORDING CONTROL
@@ -1719,32 +1719,32 @@ The REC\_CTRL register (see Table 54 and Table 55) contains the configuration bi
 
 ## Table 54. REC\_CTRL Register Definitions
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x1A, 0x1B  | 0x1102    | R/W      | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x1A, 0x1B | 0x1102 | R/W | Yes |
 
 ## Table 55. REC\_CTRL Bit Descriptions
 
-| Bits    | Description                                                                                                           |
-|---------|-----------------------------------------------------------------------------------------------------------------------|
-| 15      | Real-time streaming timeout enable.                                                                                   |
-| 14      | Not used.                                                                                                             |
+| Bits | Description |
+| - | - |
+| 15 | Real-time streaming timeout enable. |
+| 14 | Not used. |
 | [13:12] | Windowsetting(MFFTmodeandAFFTmodesonly). 00= rectangular. 01 = Hanning (default). 10 = flat top. 11 = not applicable. |
-| 11      | SR3, Sample rate option 3 enable = 1, disable = 0. Sample rate = 220 kSPS ÷ 2 AVG_CNT[15:12] (see Table 86).          |
-| 10      | SR2, Sample rate option 2 enable = 1, disable = 0. Sample rate = 220kSPS ÷ 2 AVG_CNT[11:8] (see Table 86).            |
-| 9       | SR1, Sample rate option 1 enable = 1, disable = 0. Sample rate = 220kSPS ÷ 2 AVG_CNT[7:4] (see Table 86).             |
-| 8       | SR0, Sample rate option 0 enable = 1, disable = 0. Sample rate = 220kSPS ÷ 2 AVG_CNT[3:0] (see Table 86).             |
+| 11 | SR3, Sample rate option 3 enable = 1, disable = 0. Sample rate = 220 kSPS ÷ 2 AVG_CNT[15:12] (see Table 86). |
+| 10 | SR2, Sample rate option 2 enable = 1, disable = 0. Sample rate = 220kSPS ÷ 2 AVG_CNT[11:8] (see Table 86). |
+| 9 | SR1, Sample rate option 1 enable = 1, disable = 0. Sample rate = 220kSPS ÷ 2 AVG_CNT[7:4] (see Table 86). |
+| 8 | SR0, Sample rate option 0 enable = 1, disable = 0. Sample rate = 220kSPS ÷ 2 AVG_CNT[3:0] (see Table 86). |
 
 ## Data Sheet
 
-| Bits   | Description                                                                                                                                                                                                                                                                                                                                                                                                               |
-|--------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 7      | Automatic power-down between recordings (MFFT, AFFT, and MTC mode only). Requires a CS toggle to wake up. 0 = no power-down. 1 = power-down after data collection/processing.                                                                                                                                                                                                                                             |
-| 6      | Enable compute statistics in MTC mode.                                                                                                                                                                                                                                                                                                                                                                                    |
-| 5      | Enable velocity calculations. 0 =acceleration. 1 =calculated velocity.                                                                                                                                                                                                                                                                                                                                                    |
-| 4      | Calculate root sum square (MFFT, AFFT, and MTC modesonly).The z-axis portion of the user data buffers contains a root sum square combination of all axes. 0 = disabled. The z-axis portion of the user data buffers contains only z-axis data. 1 = enabled.                                                                                                                                                               |
-| [3:2]  | Flash memory record storage method (MFFT, AFFT, MTC modes only). 00 = none. No record storage to flash memory, current data is available in SRAM until the next recording event is stored. 01 = alarm triggered. Record storage occurs when the vibration exceeds one of the configurable alarm settings. 10 = all. Record storage happens at the conclusion of each data collection and processing event. 11 = reserved. |
-| [1:0]  | Recording mode. 00 = MFFT mode. 01 = AFFT mode. 10=MTCmode. 11=RTSmode.                                                                                                                                                                                                                                                                                                                                                   |
+| Bits | Description |
+| - | - |
+| 7 | Automatic power-down between recordings (MFFT, AFFT, and MTC mode only). Requires a CS toggle to wake up. 0 = no power-down. 1 = power-down after data collection/processing. |
+| 6 | Enable compute statistics in MTC mode. |
+| 5 | Enable velocity calculations. 0 =acceleration. 1 =calculated velocity. |
+| 4 | Calculate root sum square (MFFT, AFFT, and MTC modesonly).The z-axis portion of the user data buffers contains a root sum square combination of all axes. 0 = disabled. The z-axis portion of the user data buffers contains only z-axis data. 1 = enabled. |
+| [3:2] | Flash memory record storage method (MFFT, AFFT, MTC modes only). 00 = none. No record storage to flash memory, current data is available in SRAM until the next recording event is stored. 01 = alarm triggered. Record storage occurs when the vibration exceeds one of the configurable alarm settings. 10 = all. Record storage happens at the conclusion of each data collection and processing event. 11 = reserved. |
+| [1:0] | Recording mode. 00 = MFFT mode. 01 = AFFT mode. 10=MTCmode. 11=RTSmode. |
 
 ## Real-Time Burst Mode Timeout Enabled
 
@@ -1792,19 +1792,19 @@ The RT\_CTRL register (see Table 56 and Table 57) contains the configuration bit
 
 Table 56. RT\_CTRL Register Definitions
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x1C, 0x1D  | 0x0000    | R/W      | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x1C, 0x1D | 0x0000 | R/W | Yes |
 
 ## Table 57. RT\_CTRL Bit Descriptions
 
-| Bits   | Description                                                                                                                                            |
-|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [15:8] | Not used.                                                                                                                                              |
-| 7      | Sample rate change enabled.                                                                                                                            |
-| [6:4]  | N: sets the decimation setting.The numberofaverages used for decimation can becalculatedby2 N .                                                        |
-| 3      | Not used.                                                                                                                                              |
-| [2:0]  | Sample rates include the following: 000 = 20 kSPS. 001 = 40 kSPS. 010=60 kSPS. 011=80 kSPS. 100 = 100 kSPS. 101 =120 kSPS. 110=140 kSPS. 111=160 kSPS. |
+| Bits | Description |
+| - | - |
+| [15:8] | Not used. |
+| 7 | Sample rate change enabled. |
+| [6:4] | N: sets the decimation setting.The numberofaverages used for decimation can becalculatedby2 N . |
+| 3 | Not used. |
+| [2:0] | Sample rates include the following: 000 = 20 kSPS. 001 = 40 kSPS. 010=60 kSPS. 011=80 kSPS. 100 = 100 kSPS. 101 =120 kSPS. 110=140 kSPS. 111=160 kSPS. |
 
 ## REC\_PRD, RECORD PERIOD
 
@@ -1812,27 +1812,27 @@ The REC\_PRD register (see Table 58 and Table 59) contains the settings for the 
 
 Table 58. REC\_PRD Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x1E, 0x1F  | 0x0000    | R/W      | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x1E, 0x1F | 0x0000 | R/W | Yes |
 
 ## Table 59. REC\_PRD Bit Descriptions
 
-| Bits    | Description                                                                |
-|---------|----------------------------------------------------------------------------|
-| [15:10] | Don't care                                                                 |
-| [9:8]   | Scale for data bits: 00 = 1 second/LSB, 01 = 1 minute/LSB, 10 = 1 hour/LSB |
-| [7:0]   | Data bits, binary format; range = 0 to 255                                 |
+| Bits | Description |
+| - | - |
+| [15:10] | Don't care |
+| [9:8] | Scale for data bits: 00 = 1 second/LSB, 01 = 1 minute/LSB, 10 = 1 hour/LSB |
+| [7:0] | Data bits, binary format; range = 0 to 255 |
 
 Setting REC\_PRD is 0x0005, establishes a 5 sec setting for the time that elapses between the completion of one capture event and the beginning of the next capture event. Table 60 shows several more examples of configuration codes for the REC\_PRD register.
 
 ## Table 60. REC\_PRD Example Use Cases
 
-| REC_PRDValue   | TimerValue   |
-|----------------|--------------|
-| 0x0022         | 34 sec       |
-| 0x010F         | 15 minutes   |
-| 0x0218         | 24 hours     |
+| REC_PRDValue | TimerValue |
+| - | - |
+| 0x0022 | 34 sec |
+| 0x010F | 15 minutes |
+| 0x0218 | 24 hours |
 
 ## ALM\_F\_LOW, ALARM FREQUENCY BAND
 
@@ -1842,16 +1842,16 @@ The value of ALR\_F\_LOW applies to the FFT spectral record. The exact frequency
 
 ## Table 61. ALM\_F\_LOW Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x20, 0x21  | 0x0000    | R/W      | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x20, 0x21 | 0x0000 | R/W | Yes |
 
 ## Table 62. ALM\_F\_LOW Bit Descriptions
 
-| Bits    | Description                                    |
-|---------|------------------------------------------------|
-| [15:12] | Don't care                                     |
-| [11:0]  | Lower frequency, bin number; range = 0 to 2047 |
+| Bits | Description |
+| - | - |
+| [15:12] | Don't care |
+| [11:0] | Lower frequency, bin number; range = 0 to 2047 |
 
 For example, when setting ALR\_F\_LOW = 0x0064, the lower frequency of the alarm band starts at bin 100. For example, if AVG\_CNT = 8, the lower frequency is set to 600 Hz (600 Hz = (100 LSB × 220 kHz/8)/4096).
 
@@ -1863,16 +1863,16 @@ When the ADcmXL3021 is operating in MFFT or AFFT mode, the ALM\_F\_HIGH register
 
 ## Table 63. ALM\_F\_HIGH Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x22, 0x23  | 0x0000    | R/W      | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x22, 0x23 | 0x0000 | R/W | Yes |
 
 ## Table 64. ALM\_F\_HIGH Bit Descriptions
 
-| Bits    | Description                                    |
-|---------|------------------------------------------------|
-| [15:12] | Don't care                                     |
-| [11:0]  | Upper frequency, bin number; range = 0 to 2047 |
+| Bits | Description |
+| - | - |
+| [15:12] | Don't care |
+| [11:0] | Upper frequency, bin number; range = 0 to 2047 |
 
 The value of ALR\_F\_LOW applies to the FFT spectral record. The exact frequency depends on the AVG\_CNT register because this setting reduces the full FFT bandwidth.
 
@@ -1890,14 +1890,14 @@ ALM\_X\_MAG1 can be used as a warning indicator and ALM\_X\_MAG2 as a critical a
 
 Table 65. ALM\_X\_MAG1 Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x24, 0x25  | 0x0000    | R/W      | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x24, 0x25 | 0x0000 | R/W | Yes |
 
 ## Table 66. ALM\_X\_MAG1 Bit Descriptions
 
-| Bits   | Description                |
-|--------|----------------------------|
+| Bits | Description |
+| - | - |
 | [15:0] | X-Axis AlarmTrigger Level1 |
 
 The data format in the ALM\_X\_MAG1 register is the same as the data format in the X\_BUF register. See Table 43 for several examples of this data format.
@@ -1908,14 +1908,14 @@ The setting for the ALM\_Y\_MAG1 register is similar to the ALM\_X\_MAG1 setting
 
 Table 67. ALM\_Y\_MAG1 Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x26, 0x27  | 0x0000    | R/W      | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x26, 0x27 | 0x0000 | R/W | Yes |
 
 ## Table 68. ALM\_Y\_MAG1 Bit Descriptions
 
-| Bits   | Description                |
-|--------|----------------------------|
+| Bits | Description |
+| - | - |
 | [15:0] | Y-axis AlarmTrigger Level1 |
 
 The data format in the ALM\_Y\_MAG1 register is the same as the data format in the Y\_BUF register.
@@ -1928,14 +1928,14 @@ When in MTC mode, this limit applies to the statistics of the time domain captur
 
 Table 69. ALM\_Z\_MAG1 Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x28, 0x29  | 0x0000    | R/W      | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x28, 0x29 | 0x0000 | R/W | Yes |
 
 ## Table 70. ALM\_Z\_MAG1 Bit Descriptions
 
-| Bits   | Description                |
-|--------|----------------------------|
+| Bits | Description |
+| - | - |
 | [15:0] | Z-Axis AlarmTrigger Level1 |
 
 The data format in the ALM\_Z\_MAG1 register is the same as the data format in the X\_BUF register.
@@ -1946,14 +1946,14 @@ When the ADcmXL3021 is operating in MFFT or AFFT mode, the ALM\_X\_MAG2 register
 
 Table 71. ALM\_X\_MAG2 Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x2A, 0x2B  | 0x0000    | R/W      | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x2A, 0x2B | 0x0000 | R/W | Yes |
 
 Table 72. ALM\_X\_MAG2 Bit Descriptions
 
-| Bits   | Description                |
-|--------|----------------------------|
+| Bits | Description |
+| - | - |
 | [15:0] | X-Axis AlarmTrigger Level2 |
 
 The data format in the ALM\_X\_MAG2 register is the same as the data format in the X\_BUF register. See Table 43 for several examples of this data format.
@@ -1966,14 +1966,14 @@ When the ADcmXL3021 is operating in MFFT or AFFT mode, the ALM\_Y\_MAG2 register
 
 Table 73. ALM\_Y\_MAG2 Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x2C, 0x2D  | 0x0000    | R/W      | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x2C, 0x2D | 0x0000 | R/W | Yes |
 
 Table 74. ALM\_Y\_MAG2 Bit Descriptions
 
-| Bits   | Description                |
-|--------|----------------------------|
+| Bits | Description |
+| - | - |
 | [15:0] | Y-Axis AlarmTrigger Level2 |
 
 The data format in the ALM\_Y\_MAG2 register is the same as the data format in the Y\_BUF register. See Table 43 for several examples of this data format.
@@ -1984,14 +1984,14 @@ When the ADcmXL3021 is operating in MFFT or AFFT mode, the ALM\_Z\_MAG2 register
 
 Table 75. ALM\_Z\_MAG2 Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x2E, 0x2F  | 0x0000    | R/W      | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x2E, 0x2F | 0x0000 | R/W | Yes |
 
 Table 76. ALM\_Z\_MAG2 Bit Descriptions
 
-| Bits   | Description                |
-|--------|----------------------------|
+| Bits | Description |
+| - | - |
 | [15:0] | Z-Axis AlarmTrigger Level2 |
 
 The data format in the ALM\_Z\_MAG2 register is the same as the data format in the X\_BUF register See Table 43 for several examples of this data format.
@@ -2004,21 +2004,21 @@ When the ADcmXL3021 is operating in MFFT or AFFT mode, the ALM\_PNTR register (s
 
 Table 77. ALM\_PNTR Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x30, 0x31  | 0x0000    | R/W      | No             |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x30, 0x31 | 0x0000 | R/W | No |
 
 ## Table 78. ALM\_PNTR Bit Descriptions
 
-| Bits    | Description                                                           |
-|---------|-----------------------------------------------------------------------|
-| [15:10] | Don't care                                                            |
-| [9:8]   | Indicates the sample rate setting for which Alarm x is defined 00=SR0 |
-|         | 01=SR1                                                                |
-|         | 02=SR2                                                                |
-|         | 03=SR3                                                                |
-| [7:3]   | Don't care                                                            |
-| [2:0]   | Spectral band number (1, 2, 3, 4, 5, or 6)                            |
+| Bits | Description |
+| - | - |
+| [15:10] | Don't care |
+| [9:8] | Indicates the sample rate setting for which Alarm x is defined 00=SR0 |
+|  | 01=SR1 |
+|  | 02=SR2 |
+|  | 03=SR3 |
+| [7:3] | Don't care |
+| [2:0] | Spectral band number (1, 2, 3, 4, 5, or 6) |
 
 Setting ALM\_PNTR = 0x0203 provides access to the settings for the spectral alarm, which is associated with Sample Rate SR2 and Spectral Band 3. The current attributes from this spectral alarm load to the ALM\_F\_LOW, ALM\_F\_HIGH, ALM\_X\_MAG1, ALM\_Y\_MAG1, ALM\_Z\_MAG1, ALM\_X\_MAG2, ALM\_Y\_MAG2, and ALM\_Z\_MAG2 registers. Writing to these registers changes each setting for the spectral alarm, which is associated with Sample Rate SR2 and Spectral Band 3 as well.
 
@@ -2028,14 +2028,14 @@ The ALM\_S\_MAG register (see Table 79 and Table 80) contains the magnitude of t
 
 Table 79. ALM\_S\_MAG Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x32, 0x33  | 0x0000    | R/W      | No             |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x32, 0x33 | 0x0000 | R/W | No |
 
 ## Table 80. ALM\_S\_MAG Bit Descriptions
 
-| Bits   | Description          |
-|--------|----------------------|
+| Bits | Description |
+| - | - |
 | [15:0] | System alarm setting |
 
 When Bit 4 in the ALM\_CTRL register is equal to zero, the ALM\_S\_MAG register uses the same data format as the SUPPLY\_OUT register (see Table 27 and Table 28). When Bit 4 in the ALM\_CTRL register is equal to one, the ALM\_S\_MAG register uses the same data format as the TEMP\_OUT register (see Table 24 and Table 25).
@@ -2046,25 +2046,25 @@ The ALM\_CTRL register (see Table 81 and Table 82) contains a number of configur
 
 Table 81. ALM\_CTRL Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x34, 0x35  | 0x0080    | R/W      | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x34, 0x35 | 0x0080 | R/W | Yes |
 
 ## Table 82. ALM\_CTRL Bit Descriptions
 
-| Bits    | Description                                                                                                                               |
-|---------|-------------------------------------------------------------------------------------------------------------------------------------------|
-| [15:13] | Don't care.                                                                                                                               |
-| [12]    | Disables automatic clearing of spectral alarm status bits upon a read of the status register.                                             |
-| [11:8]  | Response delay, range =0to15. Represents the number of spectral records for each spectral alarm before a spectral alarm flag is set high. |
-| 7       | Latch DIAG_STAT error flags. Requires a clear status command (GLOB_CMD, Bit 4) to reset the flags to 0. 1 = enabled, 0 = disabled.        |
-| 6       | Enable Alarm 1 and Alarm 2 on ALM1 and ALM2, respectively.                                                                                |
-| 5       | System alarm polarity. 1 = trigger when less than ALM_S_MAG. 0 = trigger when greater than ALM_S_MAG.                                     |
-| 4       | System alarm selection. 1 = temperature, 0 = power supply.                                                                                |
-| 3       | System alarm:1=enabled,0 =disabled.                                                                                                       |
-| 2       | Z-axis alarm: 1 =enabled,0 =disabled.                                                                                                     |
-| 1       | Y-axis alarm: 1 =enabled,0 =disabled.                                                                                                     |
-| 0       | X-axis alarm:1 =enabled,0 =disabled.                                                                                                      |
+| Bits | Description |
+| - | - |
+| [15:13] | Don't care. |
+| [12] | Disables automatic clearing of spectral alarm status bits upon a read of the status register. |
+| [11:8] | Response delay, range =0to15. Represents the number of spectral records for each spectral alarm before a spectral alarm flag is set high. |
+| 7 | Latch DIAG_STAT error flags. Requires a clear status command (GLOB_CMD, Bit 4) to reset the flags to 0. 1 = enabled, 0 = disabled. |
+| 6 | Enable Alarm 1 and Alarm 2 on ALM1 and ALM2, respectively. |
+| 5 | System alarm polarity. 1 = trigger when less than ALM_S_MAG. 0 = trigger when greater than ALM_S_MAG. |
+| 4 | System alarm selection. 1 = temperature, 0 = power supply. |
+| 3 | System alarm:1=enabled,0 =disabled. |
+| 2 | Z-axis alarm: 1 =enabled,0 =disabled. |
+| 1 | Y-axis alarm: 1 =enabled,0 =disabled. |
+| 0 | X-axis alarm:1 =enabled,0 =disabled. |
 
 ## FILT\_CTRL, FILTER CONTROL
 
@@ -2072,23 +2072,23 @@ The FILT\_CTRL register (see Table 83 and Table 84) provides configuration setti
 
 ## Table 83. FILT\_CTRL Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x38, 0x39  | 0x0000    | R/W      | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x38, 0x39 | 0x0000 | R/W | Yes |
 
 ## Table 84. FILT\_CTRL Bit Descriptions
 
-| Bits    | Description                                                                                                                                                                                                                                                                                                                                           |
-|---------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [15:11] | Don't care                                                                                                                                                                                                                                                                                                                                            |
-| [10:8]  | Z-axis FIR filter selection. 110: FIR Filter Bank F (high-pass filter, 10 kHz). 101: FIR Filter Bank E (high-pass filter, 5kHz). 100: FIR Filter Bank D(high-pass filter, 1kHz). 011: FIR Filter Bank C(low-pass filter, 10 kHz). 010: FIR Filter Bank B(low-pass filter,5 kHz). 001: FIR Filter Bank A(low-pass filter, 1kHz). 000: noFIR selection. |
-| 7       | Reserved                                                                                                                                                                                                                                                                                                                                              |
+| Bits | Description |
+| - | - |
+| [15:11] | Don't care |
+| [10:8] | Z-axis FIR filter selection. 110: FIR Filter Bank F (high-pass filter, 10 kHz). 101: FIR Filter Bank E (high-pass filter, 5kHz). 100: FIR Filter Bank D(high-pass filter, 1kHz). 011: FIR Filter Bank C(low-pass filter, 10 kHz). 010: FIR Filter Bank B(low-pass filter,5 kHz). 001: FIR Filter Bank A(low-pass filter, 1kHz). 000: noFIR selection. |
+| 7 | Reserved |
 
-| Bits   | Description                                                                                                                                                                                                                                                                                                                                   |
-|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [6:4]  | Y-axis FIR filter selection 110: FIR Filter Bank F (high-pass filter, 10 kHz) 101: FIR Filter Bank E (high-pass filter, 5kHz) 100: FIR Filter Bank D(high-pass filter, 1kHz) 011: FIR Filter Bank C(low-pass filter, 10 kHz) 010: FIR Filter Bank B(low-pass filter,5 kHz) 001: FIR Filter Bank A(low-pass filter, 1kHz) 000: noFIR selection |
-| 3      | Reserved                                                                                                                                                                                                                                                                                                                                      |
-| [2:0]  | X-axis FIR filter selection 110: FIR Filter Bank F (high-pass filter, 10 kHz) 101: FIR Filter Bank E (high-pass filter, 5kHz) 100: FIR Filter Bank D(high-pass filter, 1kHz) 011: FIR Filter Bank C(low-pass filter, 10 kHz) 010: FIR Filter Bank B(low-pass filter,5 kHz) 001: FIR Filter Bank A(low-pass filter, 1kHz) 000: noFIR selection |
+| Bits | Description |
+| - | - |
+| [6:4] | Y-axis FIR filter selection 110: FIR Filter Bank F (high-pass filter, 10 kHz) 101: FIR Filter Bank E (high-pass filter, 5kHz) 100: FIR Filter Bank D(high-pass filter, 1kHz) 011: FIR Filter Bank C(low-pass filter, 10 kHz) 010: FIR Filter Bank B(low-pass filter,5 kHz) 001: FIR Filter Bank A(low-pass filter, 1kHz) 000: noFIR selection |
+| 3 | Reserved |
+| [2:0] | X-axis FIR filter selection 110: FIR Filter Bank F (high-pass filter, 10 kHz) 101: FIR Filter Bank E (high-pass filter, 5kHz) 100: FIR Filter Bank D(high-pass filter, 1kHz) 011: FIR Filter Bank C(low-pass filter, 10 kHz) 010: FIR Filter Bank B(low-pass filter,5 kHz) 001: FIR Filter Bank A(low-pass filter, 1kHz) 000: noFIR selection |
 
 ## AVG\_CNT, DECIMATION CONTROL
 
@@ -2096,18 +2096,18 @@ The AVG\_CNT register (see Table 85 and Table 86) provides four different sample
 
 ## Table 85. AVG\_CNT Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x3A, 0x3B  | 0x7421    | R/W      | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x3A, 0x3B | 0x7421 | R/W | Yes |
 
 ## Table 86. AVG\_CNT Bit Descriptions
 
-| Bits    | Description                                                                         |
-|---------|-------------------------------------------------------------------------------------|
+| Bits | Description |
+| - | - |
 | [15:12] | SR3 sample rate scale factor (1 to 7), SR3 sample rate = 2200000 ÷ 2 AVG_CNT[15:12] |
-| [11:8]  | SR2 sample rate scale factor (1 to 7), SR2 sample rate = 2200000 ÷ 2 AVG_CNT[11:8]  |
-| [7:4]   | SR1 sample rate scale factor (1 to 7), SR1 sample rate = 2200000 ÷ 2 AVG_CNT[7:4]   |
-| [3:0]   | SR0 sample rate scale factor (1 to 7), SR0 sample rate = 2200000 ÷ 2 AVG_CNT[3:0]   |
+| [11:8] | SR2 sample rate scale factor (1 to 7), SR2 sample rate = 2200000 ÷ 2 AVG_CNT[11:8] |
+| [7:4] | SR1 sample rate scale factor (1 to 7), SR1 sample rate = 2200000 ÷ 2 AVG_CNT[7:4] |
+| [3:0] | SR0 sample rate scale factor (1 to 7), SR0 sample rate = 2200000 ÷ 2 AVG_CNT[3:0] |
 
 Each nibble in the AVG\_CNT register offers a setting for each sample rate setting: SR0, SR1, SR2, and SR3. The following formula demonstrates one of the sample rates (SR1) derived from the factory default value (0x7421) in the AVG\_CNT register:
 
@@ -2121,16 +2121,16 @@ In MMFT and AFFT mode, the sample rate settings in the AVG\_CNT register influen
 
 ## Table 87. SR0 Sample Rate Settings and Bin Widths
 
-| AVG_CNT, Bits[3:0]   | Sample Rate (SPS)   | BinWidth(Hz)   |
-|----------------------|---------------------|----------------|
-| 0                    | Not applicable      | Not applicable |
-| 1 (Default)          | 220000              | 53.8           |
-| 2                    | 110000              | 26.9           |
-| 3                    | 55000               | 13.4           |
-| 4                    | 27500               | 6.71           |
-| 5                    | 13750               | 3.35           |
-| 6                    | 6875                | 1.68           |
-| 7                    | 3438.5              | 0.839          |
+| AVG_CNT, Bits[3:0] | Sample Rate (SPS) | BinWidth(Hz) |
+| - | - | - |
+| 0 | Not applicable | Not applicable |
+| 1 (Default) | 220000 | 53.8 |
+| 2 | 110000 | 26.9 |
+| 3 | 55000 | 13.4 |
+| 4 | 27500 | 6.71 |
+| 5 | 13750 | 3.35 |
+| 6 | 6875 | 1.68 |
+| 7 | 3438.5 | 0.839 |
 
 ## DIAG\_STAT, STATUS, AND ERROR FLAGS
 
@@ -2138,30 +2138,30 @@ The DIAG\_STAT (see Table 88 and Table 89) register contains a number of status 
 
 ## Table 88. DIAG\_STAT Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x3C, 0x3D  | 0x0000    | R        | No             |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x3C, 0x3D | 0x0000 | R | No |
 
 ## Table 89. DIAG\_STAT Bit Descriptions
 
-|   Bits | Description                                                                                                                                                 |
-|--------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     15 | Not used (don't care).                                                                                                                                      |
-|     14 | System alarm flag. The temperature or power supply exceeded the user configured alarm.                                                                      |
-|     13 | Z-axis, Spectral Alarm 2 flag.                                                                                                                              |
-|     12 | Y-axis, Spectral Alarm 2 flag.                                                                                                                              |
-|     11 | X-axis, Spectral Alarm 2 flag.                                                                                                                              |
-|     10 | Z-axis, Spectral Alarm 1 flag.                                                                                                                              |
-|      9 | Y-axis, Spectral Alarm 1 flag.                                                                                                                              |
-|      8 | X-axis, Spectral Alarm 1 flag.                                                                                                                              |
-|      7 | Data ready/busy indicator (0 = busy, 1 = data ready).                                                                                                       |
-|      6 | Flash test result, checksum flag (0 = no error, 1 = error).                                                                                                 |
-|      5 | Self test diagnostic error flag.                                                                                                                            |
-|      4 | Recording escape flag. Indicates use of the SPI driven interruption command, 0x00E8. This flag is reset automatically after the first successful recording. |
-|      3 | SPI communication failure (SCLKs ≠evenmultiple of 16).                                                                                                      |
-|      2 | Flash update failure.                                                                                                                                       |
-|      1 | Power supply > 3.625 V.                                                                                                                                     |
-|      0 | Power supply < 2.975 V.                                                                                                                                     |
+| Bits | Description |
+| - | - |
+| 15 | Not used (don't care). |
+| 14 | System alarm flag. The temperature or power supply exceeded the user configured alarm. |
+| 13 | Z-axis, Spectral Alarm 2 flag. |
+| 12 | Y-axis, Spectral Alarm 2 flag. |
+| 11 | X-axis, Spectral Alarm 2 flag. |
+| 10 | Z-axis, Spectral Alarm 1 flag. |
+| 9 | Y-axis, Spectral Alarm 1 flag. |
+| 8 | X-axis, Spectral Alarm 1 flag. |
+| 7 | Data ready/busy indicator (0 = busy, 1 = data ready). |
+| 6 | Flash test result, checksum flag (0 = no error, 1 = error). |
+| 5 | Self test diagnostic error flag. |
+| 4 | Recording escape flag. Indicates use of the SPI driven interruption command, 0x00E8. This flag is reset automatically after the first successful recording. |
+| 3 | SPI communication failure (SCLKs ≠evenmultiple of 16). |
+| 2 | Flash update failure. |
+| 1 | Power supply > 3.625 V. |
+| 0 | Power supply < 2.975 V. |
 
 ## GLOB\_CMD, GLOBAL COMMANDS
 
@@ -2169,30 +2169,30 @@ The GLOB\_CMD (see Table 90 and Table 91) register contains a number of global c
 
 ## Table 90. GLOB\_CMD Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x3E, 0x3F  | 0x0000    | W        | No             |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x3E, 0x3F | 0x0000 | W | No |
 
 ## Table 91. GLOB\_CMD Bit Descriptions
 
-|   Bits | Description                                                                                                                                                                                                     |
-|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     15 | Clear autonull correction.                                                                                                                                                                                      |
-|     14 | Retrieve spectral alarm bandinformation from the ALM_PNTRsetting.                                                                                                                                               |
-|     13 | Retrieve record data from flash memory.                                                                                                                                                                         |
-|     12 | Save spectral alarm band registers to flash memory.                                                                                                                                                             |
-|     11 | Record start or stop.                                                                                                                                                                                           |
-|     10 | Set BUF_PNTR = 0x0000.                                                                                                                                                                                          |
-|      9 | Clear spectral alarm band registers from flash memory.                                                                                                                                                          |
-|      8 | Clear all records.                                                                                                                                                                                              |
-|      7 | Software reset.                                                                                                                                                                                                 |
-|      6 | Save registers to flash memory.                                                                                                                                                                                 |
-|      5 | Flash test, compare sumofflash memorywithfactory value.                                                                                                                                                         |
-|      4 | Clear DIAG_STAT register once.                                                                                                                                                                                  |
-|      3 | Restore factory register settings and clear the capture buffers.                                                                                                                                                |
-|      2 | Self test. Executes the automatic self test method. If test does not pass, then the self test diagnostic flag is set in the status register (Bit 5).                                                            |
-|      1 | Power-down (wake with CS toggle). Powers down sensor and puts embedded microcontroller in sleep mode.The device wakes up with a toggle of CS or if the automatic timer triggers a new capture (automatic mode). |
-|      0 | Autonull.                                                                                                                                                                                                       |
+| Bits | Description |
+| - | - |
+| 15 | Clear autonull correction. |
+| 14 | Retrieve spectral alarm bandinformation from the ALM_PNTRsetting. |
+| 13 | Retrieve record data from flash memory. |
+| 12 | Save spectral alarm band registers to flash memory. |
+| 11 | Record start or stop. |
+| 10 | Set BUF_PNTR = 0x0000. |
+| 9 | Clear spectral alarm band registers from flash memory. |
+| 8 | Clear all records. |
+| 7 | Software reset. |
+| 6 | Save registers to flash memory. |
+| 5 | Flash test, compare sumofflash memorywithfactory value. |
+| 4 | Clear DIAG_STAT register once. |
+| 3 | Restore factory register settings and clear the capture buffers. |
+| 2 | Self test. Executes the automatic self test method. If test does not pass, then the self test diagnostic flag is set in the status register (Bit 5). |
+| 1 | Power-down (wake with CS toggle). Powers down sensor and puts embedded microcontroller in sleep mode.The device wakes up with a toggle of CS or if the automatic timer triggers a new capture (automatic mode). |
+| 0 | Autonull. |
 
 ## ALM\_X\_STAT, ALARM STATUS X-AXIS
 
@@ -2200,31 +2200,31 @@ The ALM\_X\_STAT (see Table 92 and Table 93) register contains status flags for 
 
 ## Table 92. ALM\_X\_STAT Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x40, 0x41  | 0x0000    | R        | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x40, 0x41 | 0x0000 | R | Yes |
 
 ## Table 93. ALM\_X\_STAT Bit Descriptions
 
-|   Bits | Description                                    |
-|--------|------------------------------------------------|
-|     15 | Alarm 2 on Band 6; 1 = alarm set, 0 = no alarm |
-|     14 | Alarm 1 on Band 6; 1 = alarm set, 0 = no alarm |
-|     13 | Alarm 2 on Band 5; 1 = alarm set, 0 = no alarm |
-|     12 | Alarm 1 on Band 5; 1 = alarm set, 0 = no alarm |
-|     11 | Alarm 2 on Band 4; 1 = alarm set, 0 = no alarm |
-|     10 | Alarm 1 on Band 4; 1 = alarm set, 0 = no alarm |
-|      9 | Alarm 2 on Band 3; 1 = alarm set, 0 = no alarm |
+| Bits | Description |
+| - | - |
+| 15 | Alarm 2 on Band 6; 1 = alarm set, 0 = no alarm |
+| 14 | Alarm 1 on Band 6; 1 = alarm set, 0 = no alarm |
+| 13 | Alarm 2 on Band 5; 1 = alarm set, 0 = no alarm |
+| 12 | Alarm 1 on Band 5; 1 = alarm set, 0 = no alarm |
+| 11 | Alarm 2 on Band 4; 1 = alarm set, 0 = no alarm |
+| 10 | Alarm 1 on Band 4; 1 = alarm set, 0 = no alarm |
+| 9 | Alarm 2 on Band 3; 1 = alarm set, 0 = no alarm |
 
-| Bits   | Description                                                                          |
-|--------|--------------------------------------------------------------------------------------|
-| 8      | Alarm 1 on Band 3; 1 = alarm set, 0 = no alarm                                       |
-| 7      | Alarm 2 on Band 2; 1 = alarm set, 0 = no alarm                                       |
-| 6      | Alarm 1 on Band 2; 1 = alarm set, 0 = no alarm                                       |
-| 5      | Alarm 2 on Band 1; 1 = alarm set, 0 = no alarm                                       |
-| 4      | Alarm 1 on Band 1; 1 = alarm set, 0 = no alarm                                       |
-| 3      | Not used                                                                             |
-| [2:0]  | Alarm bandcontaining the largest alarm delta from the most critical alarm;range=1to6 |
+| Bits | Description |
+| - | - |
+| 8 | Alarm 1 on Band 3; 1 = alarm set, 0 = no alarm |
+| 7 | Alarm 2 on Band 2; 1 = alarm set, 0 = no alarm |
+| 6 | Alarm 1 on Band 2; 1 = alarm set, 0 = no alarm |
+| 5 | Alarm 2 on Band 1; 1 = alarm set, 0 = no alarm |
+| 4 | Alarm 1 on Band 1; 1 = alarm set, 0 = no alarm |
+| 3 | Not used |
+| [2:0] | Alarm bandcontaining the largest alarm delta from the most critical alarm;range=1to6 |
 
 ## ALM\_Y\_STAT, ALARM STATUS Y-AXIS
 
@@ -2232,28 +2232,28 @@ The ALM\_Y\_STAT (see Table 94 and Table 95) register contains status flags for 
 
 ## Table 94. ALM\_Y\_STAT Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x42, 0x43  | 0x0000    | R        | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x42, 0x43 | 0x0000 | R | Yes |
 
 ## Table 95. ALM\_Y\_STAT Bit Descriptions
 
-| Bits   | Description                                            |
-|--------|--------------------------------------------------------|
-| 15     | Alarm 2 on Band 6; 1 = alarm set, 0 = no alarm         |
-| 14     | Alarm 1 on Band 6; 1 = alarm set, 0 = no alarm         |
-| 13     | Alarm 2 on Band 5; 1 = alarm set, 0 = no alarm         |
-| 12     | Alarm 1 on Band 5; 1 = alarm set, 0 = no alarm         |
-| 11     | Alarm 2 on Band 4; 1 = alarm set, 0 = no alarm         |
-| 10     | Alarm 1 on Band 4; 1 = alarm set, 0 = no alarm         |
-| 9      | Alarm 2 on Band 3; 1 = alarm set, 0 = no alarm         |
-| 8      | Alarm 1 on Band 3; 1 = alarm set, 0 = no alarm         |
-| 7      | Alarm 2 on Band 2; 1 = alarm set, 0 = no alarm         |
-| 6      | Alarm 1 on Band 2; 1 = alarm set, 0 = no alarm         |
-| 5      | Alarm 2 on Band 1; 1 = alarm set, 0 = no alarm         |
-| 4      | Alarm 1 on Band 1; 1 = alarm set, 0 = no alarm         |
-| 3      | Not used                                               |
-| [2:0]  | Most critical alarm condition, spectralband;range=1to6 |
+| Bits | Description |
+| - | - |
+| 15 | Alarm 2 on Band 6; 1 = alarm set, 0 = no alarm |
+| 14 | Alarm 1 on Band 6; 1 = alarm set, 0 = no alarm |
+| 13 | Alarm 2 on Band 5; 1 = alarm set, 0 = no alarm |
+| 12 | Alarm 1 on Band 5; 1 = alarm set, 0 = no alarm |
+| 11 | Alarm 2 on Band 4; 1 = alarm set, 0 = no alarm |
+| 10 | Alarm 1 on Band 4; 1 = alarm set, 0 = no alarm |
+| 9 | Alarm 2 on Band 3; 1 = alarm set, 0 = no alarm |
+| 8 | Alarm 1 on Band 3; 1 = alarm set, 0 = no alarm |
+| 7 | Alarm 2 on Band 2; 1 = alarm set, 0 = no alarm |
+| 6 | Alarm 1 on Band 2; 1 = alarm set, 0 = no alarm |
+| 5 | Alarm 2 on Band 1; 1 = alarm set, 0 = no alarm |
+| 4 | Alarm 1 on Band 1; 1 = alarm set, 0 = no alarm |
+| 3 | Not used |
+| [2:0] | Most critical alarm condition, spectralband;range=1to6 |
 
 ## ALM\_Z\_STAT, ALARM STATUS Z-AXIS
 
@@ -2261,31 +2261,31 @@ The ALM\_Z\_STAT (see Table 96 and Table 97) register contains status flags for 
 
 ## Table 96. ALM\_Z\_STAT Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x44, 0x45  | 0x0000    | R        | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x44, 0x45 | 0x0000 | R | Yes |
 
 ## Table 97. ALM\_Z\_STAT Bit Descriptions
 
-|   Bits | Description                                    |
-|--------|------------------------------------------------|
-|     15 | Alarm 2 on Band 6; 1 = alarm set, 0 = no alarm |
-|     14 | Alarm 1 on Band 6; 1 = alarm set, 0 = no alarm |
-|     13 | Alarm 2 on Band 5; 1 = alarm set, 0 = no alarm |
-|     12 | Alarm 1 on Band 5; 1 = alarm set, 0 = no alarm |
-|     11 | Alarm 2 on Band 4; 1 = alarm set, 0 = no alarm |
-|     10 | Alarm 1 on Band 4; 1 = alarm set, 0 = no alarm |
+| Bits | Description |
+| - | - |
+| 15 | Alarm 2 on Band 6; 1 = alarm set, 0 = no alarm |
+| 14 | Alarm 1 on Band 6; 1 = alarm set, 0 = no alarm |
+| 13 | Alarm 2 on Band 5; 1 = alarm set, 0 = no alarm |
+| 12 | Alarm 1 on Band 5; 1 = alarm set, 0 = no alarm |
+| 11 | Alarm 2 on Band 4; 1 = alarm set, 0 = no alarm |
+| 10 | Alarm 1 on Band 4; 1 = alarm set, 0 = no alarm |
 
-| Bits   | Description                                            |
-|--------|--------------------------------------------------------|
-| 9      | Alarm 2 on Band 3; 1 = alarm set, 0 = no alarm         |
-| 8      | Alarm 1 on Band 3; 1 = alarm set, 0 = no alarm         |
-| 7      | Alarm 2 on Band 2; 1 = alarm set, 0 = no alarm         |
-| 6      | Alarm 1 on Band 2; 1 = alarm set, 0 = no alarm         |
-| 5      | Alarm 2 on Band 1; 1 = alarm set, 0 = no alarm         |
-| 4      | Alarm 1 on Band 1; 1 = alarm set, 0 = no alarm         |
-| 3      | Not used                                               |
-| [2:0]  | Most critical alarm condition, spectralband;range=1to6 |
+| Bits | Description |
+| - | - |
+| 9 | Alarm 2 on Band 3; 1 = alarm set, 0 = no alarm |
+| 8 | Alarm 1 on Band 3; 1 = alarm set, 0 = no alarm |
+| 7 | Alarm 2 on Band 2; 1 = alarm set, 0 = no alarm |
+| 6 | Alarm 1 on Band 2; 1 = alarm set, 0 = no alarm |
+| 5 | Alarm 2 on Band 1; 1 = alarm set, 0 = no alarm |
+| 4 | Alarm 1 on Band 1; 1 = alarm set, 0 = no alarm |
+| 3 | Not used |
+| [2:0] | Most critical alarm condition, spectralband;range=1to6 |
 
 ## ALM\_X\_PEAK, ALARM PEAK LEVEL X-AXIS
 
@@ -2293,14 +2293,14 @@ The ALM\_X\_PEAK (see Table 98 and Table 99) register contains the magnitude of 
 
 ## Table 98. ALM\_X\_PEAK Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x46, 0x47  | 0x0000    | R        | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x46, 0x47 | 0x0000 | R | Yes |
 
 ## Table 99. ALM\_X\_PEAK Bit Descriptions
 
-| Bits   | Description                                   |
-|--------|-----------------------------------------------|
+| Bits | Description |
+| - | - |
 | [15:0] | Alarm peak, x-axis, accelerometer data format |
 
 ## ALM\_Y\_PEAK, ALARM PEAK LEVEL Y-AXIS
@@ -2309,14 +2309,14 @@ The ALM\_Y\_PEAK (see Table 100 and Table 101) register contains the magnitude o
 
 ## Table 100. ALM\_Y\_PEAK Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x48, 0x49  | 0x0000    | R        | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x48, 0x49 | 0x0000 | R | Yes |
 
 ## Table 101. ALM\_Y\_PEAK Bit Descriptions
 
-| Bits   | Description                                   |
-|--------|-----------------------------------------------|
+| Bits | Description |
+| - | - |
 | [15:0] | Alarm peak, y-axis, accelerometer data format |
 
 ## ALM\_Z\_PEAK, ALARM PEAK LEVEL Z-AXIS
@@ -2325,14 +2325,14 @@ The ALM\_Z\_PEAK (see Table 102 and Table 103) register contains the magnitude o
 
 ## Table 102. ALM\_Z\_PEAK Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x4A, 0x4B  | 0x0000    | R        | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x4A, 0x4B | 0x0000 | R | Yes |
 
 ## Table 103. ALM\_Z\_PEAK Bit Descriptions
 
-| Bits   | Description                                   |
-|--------|-----------------------------------------------|
+| Bits | Description |
+| - | - |
 | [15:0] | Alarm peak, z-axis, accelerometer data format |
 
 ## [ADcmXL3021](https://www.analog.com/ADcmXL3021?doc=ADcmXL3021.pdf)
@@ -2343,26 +2343,26 @@ The TIME\_STAMP\_L (see Table 104 and Table 105) and TIME\_STAMP\_H (see Table 1
 
 ## Table 104. TIME\_STAMP\_L Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x4C, 0x4D  | 0x0000    | R        | Not applicable |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x4C, 0x4D | 0x0000 | R | Not applicable |
 
 ## Table 105. TIME\_STAMP\_L Bit Descriptions
 
-| Bits   | Description                   |
-|--------|-------------------------------|
+| Bits | Description |
+| - | - |
 | [15:0] | Timestamp, seconds, lowerword |
 
 ## Table 106. TIME\_STAMP\_H Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x4E, 0x4F  | 0x0000    | R        | Not applicable |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x4E, 0x4F | 0x0000 | R | Not applicable |
 
 ## Table 107. TIME\_STAMP\_H Bit Descriptions
 
-| Bits   | Description                  |
-|--------|------------------------------|
+| Bits | Description |
+| - | - |
 | [15:0] | Timestamp, seconds,upperword |
 
 ## DAY\_REV, DAY AND REVISION
@@ -2371,18 +2371,18 @@ The DAY\_REV (see Table 108 and Table 109) contains part of the factory programm
 
 ## Table 108. DAY\_REV Register Definition
 
-| Addresses   | Default        | Access   | Flash Backup   |
-|-------------|----------------|----------|----------------|
-| 0x52, 0x53  | Not applicable | R        | Not applicable |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x52, 0x53 | Not applicable | R | Not applicable |
 
 ## Table 109. DAY\_REV Bit Descriptions
 
-| Bits    | Description                                |
-|---------|--------------------------------------------|
-| [15:12] | Day of the month, most significant digit   |
-| [11:8]  | Dayofthemonth, least significant digit     |
-| [7:4]   | Firmware revision, most significant digit  |
-| [3:0]   | Firmware revision, least significant digit |
+| Bits | Description |
+| - | - |
+| [15:12] | Day of the month, most significant digit |
+| [11:8] | Dayofthemonth, least significant digit |
+| [7:4] | Firmware revision, most significant digit |
+| [3:0] | Firmware revision, least significant digit |
 
 ## YEAR\_MON, YEAR AND MONTH
 
@@ -2390,18 +2390,18 @@ The YEAR\_MON (see Table 110 and Table 111) contains the factory programming dat
 
 ## Table 110. YEAR\_MON Register Definition
 
-| Addresses   | Default        | Access   | Flash Backup   |
-|-------------|----------------|----------|----------------|
-| 0x54, 0x55  | Not applicable | R        | Not applicable |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x54, 0x55 | Not applicable | R | Not applicable |
 
 ## Table 111. YEAR\_MON Bit Descriptions
 
-| Bits    | Description                             |
-|---------|-----------------------------------------|
-| [15:12] | Year, most significant digit            |
-| [11:8]  | Year, least significant digit           |
-| [7:4]   | Monthoftheyear, most significant digit  |
-| [3:0]   | Monthoftheyear, least significant digit |
+| Bits | Description |
+| - | - |
+| [15:12] | Year, most significant digit |
+| [11:8] | Year, least significant digit |
+| [7:4] | Monthoftheyear, most significant digit |
+| [3:0] | Monthoftheyear, least significant digit |
 
 ## PROD\_ID, PRODUCT IDENTIFICATION
 
@@ -2409,14 +2409,14 @@ The PROD\_ID (see Table 112 and Table 113) register contains the numerical porti
 
 ## Table 112. PROD\_ID Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x56, 0x57  | 0x0BCD    | R        | Not applicable |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x56, 0x57 | 0x0BCD | R | Not applicable |
 
 ## Table 113. PROD\_ID Bit Descriptions
 
-| Bits   | Description                                                                     |
-|--------|---------------------------------------------------------------------------------|
+| Bits | Description |
+| - | - |
 | [15:0] | Binary representation of the numerical portion of the modelnumber: 0x0BCD=3,021 |
 
 ## SERIAL\_NUM, SERIAL NUMBER
@@ -2425,14 +2425,14 @@ The SERIAL\_NUM (see Table 114 and Table 115) contains the serial number of the 
 
 ## Table 114. SERIAL\_NUM Register Definition
 
-| Addresses   | Default        | Access   | Flash Backup   |
-|-------------|----------------|----------|----------------|
-| 0x58, 0x59  | Not applicable | R        | Not applicable |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x58, 0x59 | Not applicable | R | Not applicable |
 
 ## Table 115. SERIAL\_NUM Bit Descriptions
 
-| Bits   | Description               |
-|--------|---------------------------|
+| Bits | Description |
+| - | - |
 | [15:0] | Lot specific serialnumber |
 
 ## USER\_SCRATCH
@@ -2441,14 +2441,14 @@ The USER\_SCRATCH register allows end users to store a device number to identify
 
 ## Table 116. USER\_SCRATCH Register Definition
 
-| Addresses   | Default        | Access   | Flash Backup   |
-|-------------|----------------|----------|----------------|
-| 0x5A, 0x5B  | Not applicable | R/W      | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x5A, 0x5B | Not applicable | R/W | Yes |
 
 ## Table 117. USER\_SCRATCH Bit Descriptions
 
-| Bits   | Description      |
-|--------|------------------|
+| Bits | Description |
+| - | - |
 | [15:0] | Optional user ID |
 
 ## REC\_FLASH\_CNT, RECORD FLASH ENDURANCE
@@ -2457,14 +2457,14 @@ The REC\_FLASH\_CNT (see Table 118 and Table 119) provides a tool for tracking t
 
 ## Table 118. REC\_FLASH\_CNT Register Definition
 
-| Addresses   | Default        | Access   | Flash Backup   |
-|-------------|----------------|----------|----------------|
-| 0x5C, 0x5D  | Not applicable | R        | Not applicable |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x5C, 0x5D | Not applicable | R | Not applicable |
 
 ## Table 119. REC\_FLASH\_CNT Bit Descriptions
 
-| Bits   | Description                                  |
-|--------|----------------------------------------------|
+| Bits | Description |
+| - | - |
 | [15:0] | Endurance counter for the record flashmemory |
 
 ## MISC\_CTRL, MISCELLANEOUS CONTROL
@@ -2473,24 +2473,24 @@ The MISC\_CTRL register (see Table 120 and Table 121) enables the saving of MTC 
 
 ## Table 120. MISC\_CTRL Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x64, 0x65  | 0x0000    | R/W      | No             |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x64, 0x65 | 0x0000 | R/W | No |
 
 ## Table 121. MISC\_CTRL Bit Descriptions
 
-| Bits    | Description                                                                                                                 |
-|---------|-----------------------------------------------------------------------------------------------------------------------------|
-| [15:13] | Unused.                                                                                                                     |
-| 12      | Enable sensitivity to SYNCpintostart a capture. Must be enabled for external trigger formanual capture modes.               |
-| 11      | Unused.                                                                                                                     |
-| 10      | Transfers statistics record from flash memory to SRAM. REC_PNTR must point to the appropriate time domain statistic record. |
-| 9       | Transfer statistics from SRAM to flash record.                                                                              |
-| 8       | Clear time domain statistics.                                                                                               |
-| [7:4]   | Unused.                                                                                                                     |
-| 3       | Set self test on.                                                                                                           |
-| 2       | Clear self test.                                                                                                            |
-| [1:0]   | Unused.                                                                                                                     |
+| Bits | Description |
+| - | - |
+| [15:13] | Unused. |
+| 12 | Enable sensitivity to SYNCpintostart a capture. Must be enabled for external trigger formanual capture modes. |
+| 11 | Unused. |
+| 10 | Transfers statistics record from flash memory to SRAM. REC_PNTR must point to the appropriate time domain statistic record. |
+| 9 | Transfer statistics from SRAM to flash record. |
+| 8 | Clear time domain statistics. |
+| [7:4] | Unused. |
+| 3 | Set self test on. |
+| 2 | Clear self test. |
+| [1:0] | Unused. |
 
 ## REC\_INFO1, RECORD INFORMATION
 
@@ -2498,18 +2498,18 @@ The REC\_INFO1 register (see Table 122 and Table 123) contains the sample rate (
 
 ## Table 122. REC\_INFO1 Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x66, 0x67  | 0x0000    | R        | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x66, 0x67 | 0x0000 | R | Yes |
 
 ## Table 123. REC\_INFO1 Bit Descriptions
 
-| Bits    | Description                                                                         |
-|---------|-------------------------------------------------------------------------------------|
-| [15:14] | Sample rate option. 00 = SR0. 01 = SR1. 10 = SR2. 11 = SR3.                         |
+| Bits | Description |
+| - | - |
+| [15:14] | Sample rate option. 00 = SR0. 01 = SR1. 10 = SR2. 11 = SR3. |
 | [13:12] | Window setting. 00 = rectangular. 01 = Hanning. 10 = flat top. 11 = not applicable. |
-| [11:8]  | Not used (don't care).                                                              |
-| [7:0]   | FFT averages; range = 1 to 2047.                                                    |
+| [11:8] | Not used (don't care). |
+| [7:0] | FFT averages; range = 1 to 2047. |
 
 ## RECORD INFORMATION, REC\_INFO2
 
@@ -2517,16 +2517,16 @@ The REC\_INFO2 (see Table 124 and Table 125) register contains the contents of t
 
 ## Table 124. REC\_INFO2 Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x68, 0x69  | 0x0000    | R        | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x68, 0x69 | 0x0000 | R | Yes |
 
 ## Table 125. REC\_INFO2 Bit Descriptions
 
-| Bits   | Description           |
-|--------|-----------------------|
+| Bits | Description |
+| - | - |
 | [15:4] | Not used (don't care) |
-| [3:0]  | AVG_CNT setting       |
+| [3:0] | AVG_CNT setting |
 
 ## REC\_CNTR, RECORD COUNTER
 
@@ -2534,16 +2534,16 @@ The REC\_CNTR (see Table 126 and Table 127) register contains the record counter
 
 ## Table 126. REC\_CNTR Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x6A, 0x6B  | 0x0000    | R        | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x6A, 0x6B | 0x0000 | R | Yes |
 
 ## Table 127. REC\_CNTR Bit Descriptions
 
-| Bits   | Description                    |
-|--------|--------------------------------|
-| [15:4] | Notused                        |
-| [3:0]  | Record counter range:0through9 |
+| Bits | Description |
+| - | - |
+| [15:4] | Notused |
+| [3:0] | Record counter range:0through9 |
 
 ## ALM\_X\_FREQ, SEVERE ALARM FREQUENCY
 
@@ -2551,16 +2551,16 @@ The ALM\_X\_FREQ register (see Table 126 and Table 127) contains the frequency b
 
 ## Table 128. ALM\_X\_FREQ Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x6C, 0x6D  | 0x0000    | R        | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x6C, 0x6D | 0x0000 | R | Yes |
 
 ## Table 129. ALM\_X\_FREQ Bit Descriptions
 
-| Bits    | Description                                                                    |
-|---------|--------------------------------------------------------------------------------|
-| [15:12] | Not used                                                                       |
-| [11:0]  | Alarm frequency for x-axis peak alarm level, FFT bin number; range = 0 to 2047 |
+| Bits | Description |
+| - | - |
+| [15:12] | Not used |
+| [11:0] | Alarm frequency for x-axis peak alarm level, FFT bin number; range = 0 to 2047 |
 
 ## ALM\_Y\_FREQ, SEVERE ALARM FREQUENCY
 
@@ -2568,16 +2568,16 @@ The ALM\_Y\_FREQ register (see Table 130 and Table 131) contains the frequency b
 
 ## Table 130. ALM\_Y\_FREQ Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x6E, 0x6F  | 0x0000    | R        | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x6E, 0x6F | 0x0000 | R | Yes |
 
 ## Table 131. ALM\_Y\_FREQ Bit Descriptions
 
-| Bits    | Description                                                                    |
-|---------|--------------------------------------------------------------------------------|
-| [15:12] | Not used                                                                       |
-| [11:0]  | Alarm frequency for y-axis peak alarm level, FFT bin number; range = 0 to 2047 |
+| Bits | Description |
+| - | - |
+| [15:12] | Not used |
+| [11:0] | Alarm frequency for y-axis peak alarm level, FFT bin number; range = 0 to 2047 |
 
 ## ALM\_Z\_FREQ, SEVERE ALARM FREQUENCY
 
@@ -2585,16 +2585,16 @@ The ALM\_Z\_FREQ register (see Table 132 and Table 132) contains the frequency b
 
 ## Table 132. ALM\_Z\_FREQ Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x70, 0x71  | 0x0000    | R        | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x70, 0x71 | 0x0000 | R | Yes |
 
 ## Table 133. ALM\_Z\_FREQ Bit Descriptions
 
-| Bits    | Description                                                                    |
-|---------|--------------------------------------------------------------------------------|
-| [15:12] | Not used                                                                       |
-| [11:0]  | Alarm frequency for z-axis peak alarm level, FFT bin number; range = 0 to 2047 |
+| Bits | Description |
+| - | - |
+| [15:12] | Not used |
+| [11:0] | Alarm frequency for z-axis peak alarm level, FFT bin number; range = 0 to 2047 |
 
 ## STAT\_PNTR, STATISTIC RESULT POINTER
 
@@ -2602,22 +2602,22 @@ The STAT\_PNTR register (see Table 134 and Table 135) controls which statistic l
 
 ## Table 134. STAT\_PNTR Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x72, 0x73  | 0x0000    | R/W      | Not applicable |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x72, 0x73 | 0x0000 | R/W | Not applicable |
 
 ## Table 135. STAT\_PNTR Bit Descriptions
 
-| Bits   | Description             |
-|--------|-------------------------|
-| [15:3] | Don't care              |
-| [2:0]  | 110 =skewness           |
-|        | 101 =Kurtosis           |
-|        | 100 =crest factor       |
-|        | 011 =peak-to-peak       |
-|        | 010=peak                |
-|        | 001 =standard deviation |
-|        | 000=meanvalue           |
+| Bits | Description |
+| - | - |
+| [15:3] | Don't care |
+| [2:0] | 110 =skewness |
+|  | 101 =Kurtosis |
+|  | 100 =crest factor |
+|  | 011 =peak-to-peak |
+|  | 010=peak |
+|  | 001 =standard deviation |
+|  | 000=meanvalue |
 
 ## X\_STAT, STATISTIC RESULT X-AXIS
 
@@ -2625,33 +2625,33 @@ The X\_STAT register (see Table 136 and Table 137) contains the x-axis statistic
 
 ## Table 136. X\_STAT Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x74, 0x75  | 0x0000    | R        | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x74, 0x75 | 0x0000 | R | Yes |
 
 ## Table 137. X\_STAT Bit Descriptions for Crest Factor, Kurtosis and Skewness results
 
-| Bits   | Description                              |
-|--------|------------------------------------------|
+| Bits | Description |
+| - | - |
 | [15:8] | Integer, offset binary format, 1 LSB = 1 |
-| [7:0]  | Decimal,1LSB=1/256=0.00390625            |
+| [7:0] | Decimal,1LSB=1/256=0.00390625 |
 
 ## Table 138. Statistic Data Format Examples for Crest Factor, Kurtosis and Skewness results
 
-| Hex.   |   Integer | Decimal              | Result       |
-|--------|-----------|----------------------|--------------|
-| 0x0000 |         0 | 0                    | 0            |
-| 0x0001 |         0 | 1/256=0.00390625     | 0.00390625   |
-| 0x0002 |         0 | 2/256 = 0.0078125    | 0.0078125    |
-| 0x000A |         0 | 10/256 = 0.0390625   | 0.0390625    |
-| 0x00FE |         0 | 254/256 = 0.9921875  | 0.9921875    |
-| 0x00FF |         0 | 255/256 = 0.99609375 | 0.99609375   |
-| 0x0100 |         1 | 0                    | 1            |
-| 0x016A |         1 | 106/256 = 0.4140625  | 1.4140625    |
-| 0x020A |         2 | 10/256 = 0.0390625   | 2.0390625    |
-| 0x069A |         6 | 154/256 = 0.6015625  | 6.6015625    |
-| 0x1AF2 |        26 | 242/256 = 0.9453125  | 26. 9453125  |
-| 0xFFFF |       255 | 255/256 = 0.99609375 | 255.99609375 |
+| Hex. | Integer | Decimal | Result |
+| - | - | - | - |
+| 0x0000 | 0 | 0 | 0 |
+| 0x0001 | 0 | 1/256=0.00390625 | 0.00390625 |
+| 0x0002 | 0 | 2/256 = 0.0078125 | 0.0078125 |
+| 0x000A | 0 | 10/256 = 0.0390625 | 0.0390625 |
+| 0x00FE | 0 | 254/256 = 0.9921875 | 0.9921875 |
+| 0x00FF | 0 | 255/256 = 0.99609375 | 0.99609375 |
+| 0x0100 | 1 | 0 | 1 |
+| 0x016A | 1 | 106/256 = 0.4140625 | 1.4140625 |
+| 0x020A | 2 | 10/256 = 0.0390625 | 2.0390625 |
+| 0x069A | 6 | 154/256 = 0.6015625 | 6.6015625 |
+| 0x1AF2 | 26 | 242/256 = 0.9453125 | 26. 9453125 |
+| 0xFFFF | 255 | 255/256 = 0.99609375 | 255.99609375 |
 
 ## Y\_STAT, STATISTIC RESULT Y-AXIS
 
@@ -2659,16 +2659,16 @@ The Y\_STAT register (see Table 139 and Table 140) contains the y-axis statistic
 
 ## Table 139. Y\_STAT Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x74, 0x75  | 0x0000    | R        | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x74, 0x75 | 0x0000 | R | Yes |
 
 ## Table 140. Y\_STAT Bit Descriptions for Crest Factor, Kurtosis and Skewness Results
 
-| Bits   | Description                              |
-|--------|------------------------------------------|
+| Bits | Description |
+| - | - |
 | [15:8] | Integer, offset binary format, 1 LSB = 1 |
-| [7:0]  | Decimal,1LSB=1/256=0.00390625            |
+| [7:0] | Decimal,1LSB=1/256=0.00390625 |
 
 ## Z\_STAT, STATISTIC RESULT Z-AXIS
 
@@ -2676,16 +2676,16 @@ The Z\_STAT register (see Table 141 and Table 142) contains the z-axis statistic
 
 Table 141. Z\_STAT Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x78, 0x79  | 0x0000    | R        | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x78, 0x79 | 0x0000 | R | Yes |
 
 Table 142. Z\_STAT Bit Descriptions for Crest Factor, Kurtosis and Skewness results
 
-| Bits   | Description                              |
-|--------|------------------------------------------|
+| Bits | Description |
+| - | - |
 | [15:8] | Integer, offset binary format, 1 LSB = 1 |
-| [7:0]  | Decimal,1LSB=1/256=0.00390625            |
+| [7:0] | Decimal,1LSB=1/256=0.00390625 |
 
 ## FUND\_FREQ, FUNDAMENTAL FREQUENCY
 
@@ -2693,26 +2693,26 @@ The FUND\_FREQ register (see Table 143 and Table 144) provides a simple way to c
 
 ## Table 143. FUND\_FREQ Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x7A, 0x7B  | 0x0000    | R/W      | Yes            |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x7A, 0x7B | 0x0000 | R/W | Yes |
 
 ## Table 144. FUND\_FREQ Bit Descriptions
 
-| Bits   | Description                                                                                               |
-|--------|-----------------------------------------------------------------------------------------------------------|
+| Bits | Description |
+| - | - |
 | [15:0] | Fundamental frequency setting, f F . Offset binary format, 1 LSB =1Hz.0x0000=noinfluence onalarmsettings. |
 
 ## Table 145. Statistic Data Format Examples
 
-|   Alarm Band | Start Frequency   | Stop Frequency   | Alarm 1 Level   | Alarm 2 Level   |
-|--------------|-------------------|------------------|-----------------|-----------------|
-|            1 | 0.2 × f F         | 0.8× f F         | 20% × 0.5 g     | 0.5 g           |
-|            2 | 0.8 × f F         | 1.8 × f F        | 90% × 0.5 g     | 0.5 g           |
-|            3 | 1.8 × f F         | 2.8 × f F        | 30% × 0.5 g     | 0.5 g           |
-|            4 | 2.8 × f F         | 3.8 × f F        | 25% × 0.5 g     | 0.5 g           |
-|            5 | 3.8 × f F         | 10.2 × f F       | 20% × 0.5 g     | 0.5 g           |
-|            6 | 10.2 × f F        | f MAX            | 15% × 0.5 g     | 0.5 g           |
+| Alarm Band | Start Frequency | Stop Frequency | Alarm 1 Level | Alarm 2 Level |
+| - | - | - | - | - |
+| 1 | 0.2 × f F | 0.8× f F | 20% × 0.5 g | 0.5 g |
+| 2 | 0.8 × f F | 1.8 × f F | 90% × 0.5 g | 0.5 g |
+| 3 | 1.8 × f F | 2.8 × f F | 30% × 0.5 g | 0.5 g |
+| 4 | 2.8 × f F | 3.8 × f F | 25% × 0.5 g | 0.5 g |
+| 5 | 3.8 × f F | 10.2 × f F | 20% × 0.5 g | 0.5 g |
+| 6 | 10.2 × f F | f MAX | 15% × 0.5 g | 0.5 g |
 
 ## FLASH\_CNT\_L, FLASH MEMORY ENDURANCE
 
@@ -2720,14 +2720,14 @@ FLASH\_CNT\_L (see Table 146 and Table 147) contains the lower 16 bits of a 32-b
 
 ## Table 146. FLASH\_CNT\_L Register Definition
 
-| Addresses   | Default        | Access   | Flash Backup   |
-|-------------|----------------|----------|----------------|
-| 0x7C, 0x7D  | Not applicable | R        | Not applicable |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x7C, 0x7D | Not applicable | R | Not applicable |
 
 ## Table 147. FLASH\_CNT\_L Bit Descriptions
 
-| Bits   | Description                     |
-|--------|---------------------------------|
+| Bits | Description |
+| - | - |
 | [15:0] | Flash update counter, lowerword |
 
 ## FLASH\_CNT\_U, FLASH MEMORY ENDURANCE
@@ -2736,16 +2736,16 @@ The FLASH\_CNT\_U register (see Table 148 and Table 149) contains the upper 16 b
 
 Table 148. FLASH\_CNT\_U Register Definition
 
-| Addresses   | Default   | Access   | Flash Backup   |
-|-------------|-----------|----------|----------------|
-| 0x7E, 0x7F  | 0x0000    | R        | Not applicable |
+| Addresses | Default | Access | Flash Backup |
+| - | - | - | - |
+| 0x7E, 0x7F | 0x0000 | R | Not applicable |
 
 ## Table 149. FLASH\_CNT\_U Bit Descriptions
 
 Figure 52. Flash/EE Memory Data Retention
 
-| Bits   | Description                    |
-|--------|--------------------------------|
+| Bits | Description |
+| - | - |
 | [15:0] | Flash update counter,upperword |
 
 <!-- image -->
@@ -2797,9 +2797,9 @@ Figure 53. 14-Lead Module with Integrated Flex Connector [MODULE]
 
 Dimensions shown in millimeters
 
-| Model 1        | Temperature Range   | g Range   | Package Description                                  | Package Option   |
-|----------------|---------------------|-----------|------------------------------------------------------|------------------|
-| ADcmXL3021BMLZ | -40°C to +105°C     | ±50 g     | 14-Lead Modulewith Integrated Flex Connector[MODULE] | ML-14-7          |
+| Model 1 | Temperature Range | g Range | Package Description | Package Option |
+| - | - | - | - | - |
+| ADcmXL3021BMLZ | -40°C to +105°C | ±50 g | 14-Lead Modulewith Integrated Flex Connector[MODULE] | ML-14-7 |
 
 ## ORDERING GUIDE
 

@@ -5,16 +5,16 @@ The MAX1947 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| C1            |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ106ME |
-| C2            |     1 | 22µF ±20%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ226MG |
-| C3            |     0 | Not installed, capacitor (0402)                                        |
-| C4            |     1 | 100µF, 6.3V SP polymer Panasonic EEFUD0J101XR                          |
-| JU1           |     1 | 3-pin header                                                           |
-| L1            |     1 | 2.2µH, 1.2A, 55m Ω inductor Sumida CDRH3D16-2R2                        |
-| U1            |     1 | MAX1947ETA18 (8-pin TDFN)                                              |
-| None          |     1 | Shunt                                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ106ME |
+| C2 | 1 | 22µF ±20%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ226MG |
+| C3 | 0 | Not installed, capacitor (0402) |
+| C4 | 1 | 100µF, 6.3V SP polymer Panasonic EEFUD0J101XR |
+| JU1 | 1 | 3-pin header |
+| L1 | 1 | 2.2µH, 1.2A, 55m Ω inductor Sumida CDRH3D16-2R2 |
+| U1 | 1 | MAX1947ETA18 (8-pin TDFN) |
+| None | 1 | Shunt |
 
 True Shutdown is a trademark of Maxim Integrated Products, Inc.
 
@@ -36,8 +36,8 @@ True Shutdown is a trademark of Maxim Integrated Products, Inc.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE         |
-|--------------|--------------|--------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1947EVKIT | 0°C to +70°C | 8 TDFN (3mm x 3mm) |
 
 Note: To evaluate the MAX1947ETA25, MAX1947ETA30, or MAX1947ETA33, request a free sample with the MAX1947EVKIT.
@@ -59,12 +59,12 @@ The MAX1947 EV kit is fully assembled and tested. Follow these steps to verify b
 
 ## Component Suppliers
 
-| SUPPLIER    | COMPONENT   | PHONE           | WEBSITE                      |
-|-------------|-------------|-----------------|------------------------------|
-| Panasonic   | Capacitors  | 714-373-7366    | www.panasonic.co.jp/maco/en/ |
-| Sumida      | Inductors   | 81-03-3667-3381 | www.sumida.com               |
-| Taiyo Yuden | Capacitors  | 408-573-4150    | www.t-yuden.com              |
-| TDK         | Capacitors  | 888-835-6646    | www.component.tdk.com        |
+| SUPPLIER | COMPONENT | PHONE | WEBSITE |
+| - | - | - | - |
+| Panasonic | Capacitors | 714-373-7366 | www.panasonic.co.jp/maco/en/ |
+| Sumida | Inductors | 81-03-3667-3381 | www.sumida.com |
+| Taiyo Yuden | Capacitors | 408-573-4150 | www.t-yuden.com |
+| TDK | Capacitors | 888-835-6646 | www.component.tdk.com |
 
 Note:
 
@@ -106,10 +106,10 @@ When using long input leads during bench evaluation, some oscillation can occur 
 
 Figure 1. MAX1947 EV Kit Schematic
 
-| SHUNT LOCATION   | SHDN PIN           | OPERATION        |
-|------------------|--------------------|------------------|
-| 1 and 2          | Connected to VBATT | Normal operation |
-| 2 and 3          | Connected to GND   | Shutdown mode    |
+| SHUNT LOCATION | SHDN PIN | OPERATION |
+| - | - | - |
+| 1 and 2 | Connected to VBATT | Normal operation |
+| 2 and 3 | Connected to GND | Shutdown mode |
 
 <!-- image -->
 

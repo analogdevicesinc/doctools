@@ -5,14 +5,14 @@
 
 The MAX8790A evaluation kit (EV kit) is a fully assembled and tested surface-mount PCB that evaluates the high-efficiency MAX8790A white LED (WLED) driver. The MAX8790A EV kit utilizes a step-up DC-DC converter to generate the voltage required to drive up to six strings of eight surface-mount WLEDs. The EV kit is powered by a 7V to 21V input power supply (singlesupply mode) and can be configured to provide a fixed 20mA or adjustable 15mA to 25mA full-scale LED current.  In  addition,  the  MAX8790A  provides LED current control through either analog or digitally adjusted pulse-width modulation (DPWM) dimming modes. As shipped, the MAX8790A EV kit is configured for evaluation with two strings of eight WLEDs.
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                             |
-|-----------------|-------|-----------------------------------------------------------------------------------------|
-| C1, C3, C4      |     3 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K  |
-| C2              |     1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J105K TDK C1608X5R1A105K    |
-| C5              |     1 | 2.2µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31CR71H225K KEMET C1206C225K5RAC |
-| C6, C8, C11-C16 |     0 | Not installed, ceramic capacitors (1206)                                                |
-| C7              |     1 | 10µF ±10%, 25V X5R ceramic capacitor (1206) Murata GRM31CR61E106KA TDK C3216X5R1E106K   |
-| C9, C10, C17    |     0 | Not installed, ceramic capacitors (0603)                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C4 | 3 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| C2 | 1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J105K TDK C1608X5R1A105K |
+| C5 | 1 | 2.2µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31CR71H225K KEMET C1206C225K5RAC |
+| C6, C8, C11-C16 | 0 | Not installed, ceramic capacitors (1206) |
+| C7 | 1 | 10µF ±10%, 25V X5R ceramic capacitor (1206) Murata GRM31CR61E106KA TDK C3216X5R1E106K |
+| C9, C10, C17 | 0 | Not installed, ceramic capacitors (0603) |
 
 Features
 
@@ -27,22 +27,22 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8790AEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                                                                                    |
-|---------------------|-------|--------------------------------------------------------------------------------------------------------------------------------|
-| D1                  |     1 | 2A, 40V Schottky diode (M-Flat) Toshiba CMS11 (TE12L, Q) Nihon EC21QS04                                                        |
-| D2-D17              |    16 | White LEDs Nichia NSSW008C OPTEK OVSRWACR6                                                                                     |
-| D18-D49             |     0 | Not installed, white LEDs                                                                                                      |
-| JU1, JU3, JU6, JU7  |     4 | 3-pin headers                                                                                                                  |
-| JU2, JU4, JU5, JU12 |     4 | 2-pin headers                                                                                                                  |
-| JU8-JU11, JU13      |     0 | Not installed, 3-pin headers                                                                                                   |
-| L1                  |     1 | 4.7µH, 2.15A, 64.1m Ω power inductor TDK LTF5022T-4R7N2R0 Sumida CDRH5D16-4R7 (1.8mm)                                          |
-| N1                  |     1 | 60V, 2.8A n-channel MOSFET (6 TSOP) SANYO Semiconductor CPH6424 (Top Mark: ZA) Fairchild Semiconductor FDC5612 (Top Mark: 562) |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | 2A, 40V Schottky diode (M-Flat) Toshiba CMS11 (TE12L, Q) Nihon EC21QS04 |
+| D2-D17 | 16 | White LEDs Nichia NSSW008C OPTEK OVSRWACR6 |
+| D18-D49 | 0 | Not installed, white LEDs |
+| JU1, JU3, JU6, JU7 | 4 | 3-pin headers |
+| JU2, JU4, JU5, JU12 | 4 | 2-pin headers |
+| JU8-JU11, JU13 | 0 | Not installed, 3-pin headers |
+| L1 | 1 | 4.7µH, 2.15A, 64.1m Ω power inductor TDK LTF5022T-4R7N2R0 Sumida CDRH5D16-4R7 (1.8mm) |
+| N1 | 1 | 60V, 2.8A n-channel MOSFET (6 TSOP) SANYO Semiconductor CPH6424 (Top Mark: ZA) Fairchild Semiconductor FDC5612 (Top Mark: 562) |
 
 1
 
@@ -50,41 +50,41 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                           |
-|---------------|-------|---------------------------------------------------------------------------------------|
-| R1            |     1 | 51k Ω ±5% resistor (0603)                                                             |
-| R2            |     1 | 100k Ω potentiometer, multiturn                                                       |
-| R3            |     1 | 511k Ω ±1% resistor (0603)                                                            |
-| R4            |     1 | 37.4k Ω ±1% resistor (0603)                                                           |
-| R5            |     1 | 1M Ω ±1% resistor (0603)                                                              |
-| R6            |     1 | 56m Ω ±1%, 0.5W resistor (1206) IRC LRC-LRF-1206LF-01-R056-F Vishay WSL1206R0560FEA18 |
-| R7            |     0 | Not installed, resistor-short (PC trace) (0603)                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 51k Ω ±5% resistor (0603) |
+| R2 | 1 | 100k Ω potentiometer, multiturn |
+| R3 | 1 | 511k Ω ±1% resistor (0603) |
+| R4 | 1 | 37.4k Ω ±1% resistor (0603) |
+| R5 | 1 | 1M Ω ±1% resistor (0603) |
+| R6 | 1 | 56m Ω ±1%, 0.5W resistor (1206) IRC LRC-LRF-1206LF-01-R056-F Vishay WSL1206R0560FEA18 |
+| R7 | 0 | Not installed, resistor-short (PC trace) (0603) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                              |
-|---------------|-------|----------------------------------------------------------|
-| R8            |     1 | 1.2k Ω ±5% resistor (0603)                               |
-| R9, R10       |     2 | 100k Ω ±5% resistors (0603)                              |
-| R11-R16       |     0 | Not installed, resistors (0603)                          |
-| U1            |     1 | Six-string white LED driver (20 TQFN) Maxim MAX8790AETP+ |
-| -             |     8 | Shunts                                                   |
-| -             |     1 | PCB: MAX8790A Evaluation Kit+                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R8 | 1 | 1.2k Ω ±5% resistor (0603) |
+| R9, R10 | 2 | 100k Ω ±5% resistors (0603) |
+| R11-R16 | 0 | Not installed, resistors (0603) |
+| U1 | 1 | Six-string white LED driver (20 TQFN) Maxim MAX8790AETP+ |
+| - | 8 | Shunts |
+| - | 1 | PCB: MAX8790A Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                                    | PHONE        | WEBSITE                     |
-|---------------------------------------------|--------------|-----------------------------|
-| Fairchild Semiconductor                     | 888-522-5372 | www.fairchildsemi.com       |
-| IRC, Inc.                                   | 361-992-7900 | www.irctt.com               |
-| KEMET Corp.                                 | 864-936-6300 | www.kemet.com               |
-| Murata Electronics North America, Inc.      | 770-436-1300 | www.murata-northamerica.com |
-| Nichia Corp.                                | 248-352-6575 | www.nichia.com              |
-| Nihon Inter Electronics Corp.               | 847-843-7500 | www.niec.co.jp              |
-| OPTEK Technologies                          | 972-323-2200 | www.optekinc.com            |
-| SANYO Electric Co., Ltd.                    | 619-661-6835 | www.sanyodevice.com         |
-| Sumida Corp.                                | 847-545-6700 | www.sumida.com              |
-| TDK Corp.                                   | 847-803-6100 | www.component.tdk.com       |
-| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec        |
-| Vishay                                      | 402-564-3131 | www.vishay.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
+| KEMET Corp. | 864-936-6300 | www.kemet.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| Nichia Corp. | 248-352-6575 | www.nichia.com |
+| Nihon Inter Electronics Corp. | 847-843-7500 | www.niec.co.jp |
+| OPTEK Technologies | 972-323-2200 | www.optekinc.com |
+| SANYO Electric Co., Ltd. | 619-661-6835 | www.sanyodevice.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec |
+| Vishay | 402-564-3131 | www.vishay.com |
 
 Note: Indicate that you are using the MAX8790A when contacting these component suppliers.
 
@@ -105,12 +105,12 @@ connections are completed.
 - 3) Set the VIN power supply to 12V and enable its output.
 - 4) Verify that both WLED strings are lit.
 
-| JUMPER        | DEFAULT SHUNT POSITION   |
-|---------------|--------------------------|
-| JU1, JU6, JU7 | 1-2                      |
-| JU2, JU4      | Not installed            |
-| JU3           | 2-3                      |
-| JU5, JU12     | Installed                |
+| JUMPER | DEFAULT SHUNT POSITION |
+| - | - |
+| JU1, JU6, JU7 | 1-2 |
+| JU2, JU4 | Not installed |
+| JU3 | 2-3 |
+| JU5, JU12 | Installed |
 
 ## Detailed Description
 
@@ -140,10 +140,10 @@ The MAX8790A is disabled by connecting SHDN to GND. When in shutdown mode, the I
 
 Table 1. Jumper JU1 Function
 
-| SHUNT POSITION   | INPUT SUPPLY                               |
-|------------------|--------------------------------------------|
-| 1-2*             | Single (7V to 21V)                         |
-| 2-3              | Dual (VIN = 7V to 21V, VCC = 4.5V to 5.5V) |
+| SHUNT POSITION | INPUT SUPPLY |
+| - | - |
+| 1-2* | Single (7V to 21V) |
+| 2-3 | Dual (VIN = 7V to 21V, VCC = 4.5V to 5.5V) |
 
 *Default position.
 
@@ -163,20 +163,20 @@ where R1 is a 51k Ω resistor and R2 is a 100k Ω potentiometer. The ISET pin is
 
 Table 2. Jumper JU2 Function
 
-| SHUNT POSITION   | SHDN PIN                    | MAX8790A   |
-|------------------|-----------------------------|------------|
-| Not installed*   | Connected to VIN through R9 | Enabled    |
-| Installed        | Connected to GND            | Disabled   |
+| SHUNT POSITION | SHDN PIN | MAX8790A |
+| - | - | - |
+| Not installed* | Connected to VIN through R9 | Enabled |
+| Installed | Connected to GND | Disabled |
 
 *Default position.
 
 Table 3. Jumper JU13 Function
 
-| SHUNT POSITION   | OSC PIN          | OPERATING FREQUENCY   |
-|------------------|------------------|-----------------------|
-| 1-2              | Connected to VCC | 1MHz                  |
-| 2-3              | Connected to GND | 500kHz                |
-| Not installed*   | Unconnected      | 750kHz                |
+| SHUNT POSITION | OSC PIN | OPERATING FREQUENCY |
+| - | - | - |
+| 1-2 | Connected to VCC | 1MHz |
+| 2-3 | Connected to GND | 500kHz |
+| Not installed* | Unconnected | 750kHz |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -184,10 +184,10 @@ Table 3. Jumper JU13 Function
 
 ## Table 4. Jumper JU4 Function
 
-| SHUNT POSITION   | ISET PIN                           | ILED(FS)                     |
-|------------------|------------------------------------|------------------------------|
-| Installed        | Connected to VCC                   | 20mA                         |
-| Not installed*   | Connected to GND through R1 and R2 | Adjustable from 15mA to 25mA |
+| SHUNT POSITION | ISET PIN | ILED(FS) |
+| - | - | - |
+| Installed | Connected to VCC | 20mA |
+| Not installed* | Connected to GND through R1 and R2 | Adjustable from 15mA to 25mA |
 
 ## LED Dimming Mode
 
@@ -201,10 +201,10 @@ In  direct  DPWM dimming mode, ILED is a PWM signal whose amplitude is equal to 
 
 ## Table 5. Jumpers JU3, JU5 Function
 
-| JU3   | ENA PIN          | JU5 (FSET)                                  | DIMMING MODE   |
-|-------|------------------|---------------------------------------------|----------------|
-| 1-2   | Connected to VCC | Not installed (connected to GND through R3) | Analog + DPWM  |
-| 2-3*  | Connected to GND | Installed (connected to VCC)                | Direct DPWM    |
+| JU3 | ENA PIN | JU5 (FSET) | DIMMING MODE |
+| - | - | - | - |
+| 1-2 | Connected to VCC | Not installed (connected to GND through R3) | Analog + DPWM |
+| 2-3* | Connected to GND | Installed (connected to VCC) | Direct DPWM |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -234,11 +234,11 @@ Table 6. Jumpers JU6-JU11 Function
 
 Table 7. Jumper JU12 Function
 
-| SHUNT POSITION   | FB_ PIN                             | STRING_                       |
-|------------------|-------------------------------------|-------------------------------|
-| 1-2              | Connected to cathode of WLED string | Enabled                       |
-| 2-3              | Connected to GND                    | Disabled                      |
-| Not installed    | Connect to an external WLED string  | On-board WLED string not used |
+| SHUNT POSITION | FB_ PIN | STRING_ |
+| - | - | - |
+| 1-2 | Connected to cathode of WLED string | Enabled |
+| 2-3 | Connected to GND | Disabled |
+| Not installed | Connect to an external WLED string | On-board WLED string not used |
 
 ## Off-Board White LED String Configuration
 
@@ -246,10 +246,10 @@ The MAX8790A EV kit is also used to drive off-board WLED strings. This allows th
 
 <!-- image -->
 
-| SHUNT POSITION   | VOUT                                         |
-|------------------|----------------------------------------------|
-| Installed*       | Connected to anodes of on-board WLED strings |
-| Not installed    | Connect to anodes of off-board WLED strings  |
+| SHUNT POSITION | VOUT |
+| - | - |
+| Installed* | Connected to anodes of on-board WLED strings |
+| Not installed | Connect to anodes of off-board WLED strings |
 
 Note: When evaluating more than eight WLEDs per string,  ensure  that  at  low  currents  the  forward  voltage drop across the strings is large enough to avoid exceeding the 28V maximum rating of the FB pins [VFB = (VOUT - VF\_WLEDs) &lt; 28V].
 
@@ -305,7 +305,7 @@ Figure 5. MAX8790A EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                          | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------|-----------------|
-|                 0 | 3/07            | Initial release                      | -               |
-|                 1 | 3/08            | IC changed from MAX8790 to MAX8790A. | All pages       |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/07 | Initial release | - |
+| 1 | 3/08 | IC changed from MAX8790 to MAX8790A. | All pages |

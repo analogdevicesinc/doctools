@@ -35,19 +35,19 @@ The  HMC341  chip  is  a  GaAs  MMIC    Low  Noise Amplifier  (LNA)  which  cove
 
 ## Electrical Specifications, T A = +25° C, Vdd = +3V
 
-| Parameter                               | Parameter                               |   Min. | Typ.    | Max.    | Units   |
-|-----------------------------------------|-----------------------------------------|--------|---------|---------|---------|
-| Frequency Range                         | Frequency Range                         |        | 24 - 30 |         | GHz     |
-| Gain                                    | Gain                                    |     10 | 13      | 16      | dB      |
-| Gain Variation Over Temperature         | Gain Variation Over Temperature         |        | 0.03    | 0.04    | dB/°C   |
-| Noise Figure                            | 26 - 30 GHz 24 - 26 GHz                 |        | 2.5 2.9 | 3.5 3.9 | dB dB   |
-| Input Return Loss                       | Input Return Loss                       |      9 | 13      |         | dB      |
-| Output Return Loss                      | Output Return Loss                      |      9 | 13      |         | dB      |
-| Reverse Isolation                       | Reverse Isolation                       |     25 | 30      |         | dB      |
-| Output Power for 1dB Compression (P1dB) | Output Power for 1dB Compression (P1dB) |      2 | 6       |         | dBm     |
-| Saturated Output Power (Psat)           | Saturated Output Power (Psat)           |      6 | 10      |         | dBm     |
-| Output Third Order Intercept (IP3)      | Output Third Order Intercept (IP3)      |     12 | 16      |         | dBm     |
-| Supply Current (Idd)                    | Supply Current (Idd)                    |        | 30      | 40      | mA      |
+| Parameter | Parameter | Min. | Typ. | Max. | Units |
+| - | - | - | - | - | - |
+| Frequency Range | Frequency Range |  | 24 - 30 |  | GHz |
+| Gain | Gain | 10 | 13 | 16 | dB |
+| Gain Variation Over Temperature | Gain Variation Over Temperature |  | 0.03 | 0.04 | dB/°C |
+| Noise Figure | 26 - 30 GHz 24 - 26 GHz |  | 2.5 2.9 | 3.5 3.9 | dB dB |
+| Input Return Loss | Input Return Loss | 9 | 13 |  | dB |
+| Output Return Loss | Output Return Loss | 9 | 13 |  | dB |
+| Reverse Isolation | Reverse Isolation | 25 | 30 |  | dB |
+| Output Power for 1dB Compression (P1dB) | Output Power for 1dB Compression (P1dB) | 2 | 6 |  | dBm |
+| Saturated Output Power (Psat) | Saturated Output Power (Psat) | 6 | 10 |  | dBm |
+| Output Third Order Intercept (IP3) | Output Third Order Intercept (IP3) | 12 | 16 |  | dBm |
+| Supply Current (Idd) | Supply Current (Idd) |  | 30 | 40 | mA |
 
 <!-- image -->
 
@@ -117,15 +117,15 @@ v02.0222
 
 ## Absolute Maximum Ratings
 
-| Drain Bias Voltage (Vdd)                                     | +5.5 Vdc               |
-|--------------------------------------------------------------|------------------------|
-| RF Input Power (RFIN)(Vdd = +3.0 Vdc)                        | +3 dBm                 |
-| Channel Temperature                                          | 175 °C                 |
-| Continuous Pdiss (T = 85 °C) (derate 3.44 mW/°C above 85 °C) | 0.310W                 |
-| Thermal Resistance (channel to die bottom)                   | 290 °C/W               |
-| Storage Temperature                                          | -65 to +150 °C         |
-| Operating Temperature                                        | -55 to +85 °C          |
-| ESD Sensitivity (HBM)                                        | Class 1A (Passed 250V) |
+| Drain Bias Voltage (Vdd) | +5.5 Vdc |
+| - | - |
+| RF Input Power (RFIN)(Vdd = +3.0 Vdc) | +3 dBm |
+| Channel Temperature | 175 °C |
+| Continuous Pdiss (T = 85 °C) (derate 3.44 mW/°C above 85 °C) | 0.310W |
+| Thermal Resistance (channel to die bottom) | 290 °C/W |
+| Storage Temperature | -65 to +150 °C |
+| Operating Temperature | -55 to +85 °C |
+| ESD Sensitivity (HBM) | Class 1A (Passed 250V) |
 
 <!-- image -->
 
@@ -137,9 +137,9 @@ ELECTROSTATIC SENSITIVE DEVICE OBSERVE HANDLING PRECAUTIONS
 
 ## Die Packaging Information [1]
 
-| Standard        | Alternate   |
-|-----------------|-------------|
-| GP-2 (Gel Pack) | [2]         |
+| Standard | Alternate |
+| - | - |
+| GP-2 (Gel Pack) | [2] |
 
 [1] Refer to the 'Packaging Information' section for die packaging dimensions.
 
@@ -171,11 +171,11 @@ v02.0222
 
 ## Pad Descriptions
 
-|   Pad Number | Function   | Description                                                                                                                                                                                                                                         | Interface Schematic   |
-|--------------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------|
-|            1 | RFIN       | This pad is AC coupled and matched to 50 Ohms.                                                                                                                                                                                                      |                       |
-|            2 | RFOUT      | This pad is AC coupled and matched to 50 Ohms.                                                                                                                                                                                                      |                       |
-|            3 | Vdd        | Power Supply for the 2-stage amplifier. An external RF bypass capaci- tor of 100 - 300 pF is required. The bond length to the capacitor should be as short as possible. The ground side of the capacitor should be connected to the housing ground. |                       |
+| Pad Number | Function | Description | Interface Schematic |
+| - | - | - | - |
+| 1 | RFIN | This pad is AC coupled and matched to 50 Ohms. |  |
+| 2 | RFOUT | This pad is AC coupled and matched to 50 Ohms. |  |
+| 3 | Vdd | Power Supply for the 2-stage amplifier. An external RF bypass capaci- tor of 100 - 300 pF is required. The bond length to the capacitor should be as short as possible. The ground side of the capacitor should be connected to the housing ground. |  |
 
 ## Assembly Diagrams
 

@@ -134,8 +134,8 @@ The MAX22007 is factory-calibrated to ensure accurate output given valid input d
 
 ## Ordering Information
 
-| PART         | TYPE              |
-|--------------|-------------------|
+| PART | TYPE |
+| - | - |
 | MAX22007PMB# | Peripheral Module |
 
 # Denotes RoHS compliance.
@@ -144,49 +144,49 @@ Evaluates: MAX22007
 
 ## Table 1. Measured Voltages from Munich GUI and Factory-Calibrated MAX22007PMB#
 
-|   GUI VOLTAGE (V) |   MEASURED VOLTAGE (V) |
-|-------------------|------------------------|
-|             0.000 |                0.00165 |
-|             2.000 |                 1.9990 |
-|             4.000 |                 3.9999 |
-|             6.000 |                 6.0008 |
-|             8.000 |                 8.0054 |
-|            10.000 |                10.0065 |
-|            10.500 |                10.5060 |
+| GUI VOLTAGE (V) | MEASURED VOLTAGE (V) |
+| - | - |
+| 0.000 | 0.00165 |
+| 2.000 | 1.9990 |
+| 4.000 | 3.9999 |
+| 6.000 | 6.0008 |
+| 8.000 | 8.0054 |
+| 10.000 | 10.0065 |
+| 10.500 | 10.5060 |
 
 ## MAX22007 Peripheral Module
 
 ## MAX22007PMB# Bill of Materials
 
-| ITEM   | REF_DES                            |   QTY | MFG PART #                                                                                               | MANUFACTURER                                      | VALUE             | DESCRIPTION                                                                                                                      | COMMENTS   |
-|--------|------------------------------------|-------|----------------------------------------------------------------------------------------------------------|---------------------------------------------------|-------------------|----------------------------------------------------------------------------------------------------------------------------------|------------|
-| 1      | C1, C2                             |     2 | C1210C156K8PAC                                                                                           | KEMET                                             | 15UF              | CAP; SMT (1210); 15UF; 10%; 10V; X5R; CERAMIC                                                                                    |            |
-| 2      | C3-C5                              |     3 | GRM32ER71J106MA12                                                                                        | MURATA                                            | 10UF              | CAP; SMT (1210); 10UF; 20%; 63V; X7R; NO DATA                                                                                    |            |
-| 3      | C6, C8, C10, C12                   |     4 | C1005C0G1H471J050BA                                                                                      | TDK                                               | 470PF             | CAP; SMT (0402); 470PF; 5%; 50V; C0G; CERAMIC                                                                                    |            |
-| 4      | C7, C9, C11, C13                   |     4 | C0402C240J5GAC                                                                                           | KEMET                                             | 24PF              | CAP; SMT (0402); 24PF; 5%; 50V; C0G; CERAMIC                                                                                     |            |
-| 5      | C14                                |     1 | GRM155R71E104KE14; C1005X7R1E104K050BB; TMK105B7104KVH; CGJ2B3X7R1E104K050BB                             | MURATA;TDK;TAIYO YUDEN;TDK                        | 0.1UF             | CAP; SMT (0402); 0.1UF; 10%; 25V; X7R; CERAMIC                                                                                   |            |
-| 6      | C15                                |     1 | GRM188R6YA106MA73                                                                                        | MURATA                                            | 10UF              | CAP; SMT (0603); 10UF; 20%; 35V; X5R; CERAMIC                                                                                    |            |
-| 7      | C16-C20, C22                       |     6 | C0402C105K8PAC; CC0402KRX5R6BB105                                                                        | KEMET;YAGEO                                       | 1UF               | CAP; SMT (0402); 1UF; 10%; 10V; X5R; CERAMIC                                                                                     |            |
-| 8      | C21                                |     1 | C0603C475K8PAC; LMK107BJ475KA; CGB3B1X5R1A475K; C1608X5R1A475K080AC; CL10A475KP8NNN; C1608X5R1A475K080AE | KEMET;TAIYO YUDEN;TDK;TDK;SAMSUNG ELECTRONICS;TDK | 4.7UF             | CAP; SMT (0603); 4.7UF; 10%; 10V; X5R; CERAMIC                                                                                   |            |
-| 9      | CONN1                              |     1 | 250-408                                                                                                  | WAGO                                              | 250-408           | CONNECTOR; FEMALE; THROUGH HOLE; COMPACT TERMINAL STRIP WITH PUSH BUTTON; STRAIGHT; 8PINS                                        |            |
-| 10     | D1, D3, D5, D7                     |     4 | BAT46WJ                                                                                                  | NXP                                               | BAT46WJ,115       | DIODE; SCH; SMT (SOD-323F); PIV=100V; IF=0.25A                                                                                   |            |
-| 11     | D2, D4, D6, D8                     |     4 | SMM4F33A                                                                                                 | ST MICROELECTRONICS                               | 33V               | DIODE; TVS; SMT (DO-216AA); VRM=33V; IPP=7A                                                                                      |            |
-| 12     | D13-D16                            |     4 | APT1608LVBC/D                                                                                            | KINGBRIGHT                                        | APT1608LVBC/D     | DIODE; LED; BLUE WATER CLEAR; BLUE; SMT (0603); VF=2.65V; IF=0.002A                                                              |            |
-| 13     | D17-D20                            |     4 | APT1608LZGCK                                                                                             | KINGBRIGHT                                        | APT1608LZGCK      | DIODE; LED; GREEN WATER CLEAR; GREEN; SMT (0603); VF=2.65V; IF=0.002A                                                            |            |
-| 14     | J1                                 |     1 | TSW-106-08-S-D-RA                                                                                        | SAMTEC                                            | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS;                                                                        |            |
-| 15     | L1                                 |     1 | ASPI-1040HI-100M                                                                                         | ABRACON                                           | 10UH              | INDUCTOR; SMT; WIREWOUND CHIP; 10UH; TOL=+/- 20%; 7.5A                                                                           |            |
-| 16     | R1                                 |     1 | CRCW06034023FK; ERJ-3EKF4023                                                                             | VISHAY;PANASONIC                                  | 402K              | RES; SMT (0603); 402K; 1%; +/-100PPM/DEGC; 0.1000W                                                                               |            |
-| 17     | R2                                 |     1 | CRCW06034M02FK                                                                                           | VISHAY                                            | 4.02M             | RES; SMT (0603); 4.02M; 1%; +/-100PPM/DEGC; 0.1000W                                                                              |            |
-| 18     | R3, R7, R11, R15                   |     4 | ERJ-2RKF3902X; CRCW040239K0FK                                                                            | PANASONIC;VISHAY DALE                             | 39K               | RES; SMT (0402); 39K; 1%; +/-100PPM/DEGC; 0.0630W                                                                                |            |
-| 19     | R4, R5, R8, R9, R12, R13, R16, R17 |     8 | CRCW04024K99FK                                                                                           | VISHAY DALE                                       | 4.99K             | RES; SMT (0402); 4.99K; 1%; +/-100PPM/DEGC; 0.0630W                                                                              |            |
-| 20     | R6, R10, R14, R18                  |     4 | ERJ-2RKF49R9                                                                                             | PANASONIC                                         |                   | 49.9 RES; SMT (0402); 49.9; 1%; +/-100PPM/DEGC; 0.1000W                                                                          |            |
-| 21     | R19-R22                            |     4 | CRCW0402750RFK                                                                                           | VISHAY DALE                                       |                   | 750 RES; SMT (0402); 750; 1%; +/-100PPM/DEGC; 0.0630W                                                                            |            |
-| 22     | R23-R26                            |     4 | CRCW0402910RFK                                                                                           | VISHAY                                            |                   | 910 RES; SMT (0402); 910; 1%; +/-100PPM/DEGK; 0.0630W                                                                            |            |
-| 23     | U1                                 |     1 | MAX17291ATA+                                                                                             | MAXIM                                             | MAX17291ATA+      | EVKIT PART-IC; MAX17291ATA+; HIGH-VOLTAGE MICROPOWER BOOST CONVERTER; PACKAGE OUTLINE: 21-0168; PACKAGE CODE: T822+3C; TDFN8- EP |            |
-| 24     | U2                                 |     1 | MAX22007ETN+                                                                                             | MAXIM                                             | MAX22007ETN+      | IC; DAC; FOUR-CHANNEL 12-BIT CONFIGURABLE ANALOG OUTPUT WITH INTEGRATED VOLTAGE REFERENCE; TQFN56-EP                             |            |
-| 25     | U3                                 |     1 | MAX881REUB+                                                                                              | MAXIM                                             | MAX881REUB+       | IC; ASW; LOW-NOISE BIAS SUPPLY WITH POWER-OK FOR GAASFET PA; UMAX10                                                              |            |
-| 26     | PCB                                |     1 | MAX22007PMB_APPS_B                                                                                       | MAXIM                                             |                   | -                                                                                                                                |            |
-| TOTAL  |                                    |    71 |                                                                                                          |                                                   | PCB               | PCB:MAX22007PMB_APPS_B                                                                                                           |            |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - |
+| 1 | C1, C2 | 2 | C1210C156K8PAC | KEMET | 15UF | CAP; SMT (1210); 15UF; 10%; 10V; X5R; CERAMIC |  |
+| 2 | C3-C5 | 3 | GRM32ER71J106MA12 | MURATA | 10UF | CAP; SMT (1210); 10UF; 20%; 63V; X7R; NO DATA |  |
+| 3 | C6, C8, C10, C12 | 4 | C1005C0G1H471J050BA | TDK | 470PF | CAP; SMT (0402); 470PF; 5%; 50V; C0G; CERAMIC |  |
+| 4 | C7, C9, C11, C13 | 4 | C0402C240J5GAC | KEMET | 24PF | CAP; SMT (0402); 24PF; 5%; 50V; C0G; CERAMIC |  |
+| 5 | C14 | 1 | GRM155R71E104KE14; C1005X7R1E104K050BB; TMK105B7104KVH; CGJ2B3X7R1E104K050BB | MURATA;TDK;TAIYO YUDEN;TDK | 0.1UF | CAP; SMT (0402); 0.1UF; 10%; 25V; X7R; CERAMIC |  |
+| 6 | C15 | 1 | GRM188R6YA106MA73 | MURATA | 10UF | CAP; SMT (0603); 10UF; 20%; 35V; X5R; CERAMIC |  |
+| 7 | C16-C20, C22 | 6 | C0402C105K8PAC; CC0402KRX5R6BB105 | KEMET;YAGEO | 1UF | CAP; SMT (0402); 1UF; 10%; 10V; X5R; CERAMIC |  |
+| 8 | C21 | 1 | C0603C475K8PAC; LMK107BJ475KA; CGB3B1X5R1A475K; C1608X5R1A475K080AC; CL10A475KP8NNN; C1608X5R1A475K080AE | KEMET;TAIYO YUDEN;TDK;TDK;SAMSUNG ELECTRONICS;TDK | 4.7UF | CAP; SMT (0603); 4.7UF; 10%; 10V; X5R; CERAMIC |  |
+| 9 | CONN1 | 1 | 250-408 | WAGO | 250-408 | CONNECTOR; FEMALE; THROUGH HOLE; COMPACT TERMINAL STRIP WITH PUSH BUTTON; STRAIGHT; 8PINS |  |
+| 10 | D1, D3, D5, D7 | 4 | BAT46WJ | NXP | BAT46WJ,115 | DIODE; SCH; SMT (SOD-323F); PIV=100V; IF=0.25A |  |
+| 11 | D2, D4, D6, D8 | 4 | SMM4F33A | ST MICROELECTRONICS | 33V | DIODE; TVS; SMT (DO-216AA); VRM=33V; IPP=7A |  |
+| 12 | D13-D16 | 4 | APT1608LVBC/D | KINGBRIGHT | APT1608LVBC/D | DIODE; LED; BLUE WATER CLEAR; BLUE; SMT (0603); VF=2.65V; IF=0.002A |  |
+| 13 | D17-D20 | 4 | APT1608LZGCK | KINGBRIGHT | APT1608LZGCK | DIODE; LED; GREEN WATER CLEAR; GREEN; SMT (0603); VF=2.65V; IF=0.002A |  |
+| 14 | J1 | 1 | TSW-106-08-S-D-RA | SAMTEC | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS; |  |
+| 15 | L1 | 1 | ASPI-1040HI-100M | ABRACON | 10UH | INDUCTOR; SMT; WIREWOUND CHIP; 10UH; TOL=+/- 20%; 7.5A |  |
+| 16 | R1 | 1 | CRCW06034023FK; ERJ-3EKF4023 | VISHAY;PANASONIC | 402K | RES; SMT (0603); 402K; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 17 | R2 | 1 | CRCW06034M02FK | VISHAY | 4.02M | RES; SMT (0603); 4.02M; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 18 | R3, R7, R11, R15 | 4 | ERJ-2RKF3902X; CRCW040239K0FK | PANASONIC;VISHAY DALE | 39K | RES; SMT (0402); 39K; 1%; +/-100PPM/DEGC; 0.0630W |  |
+| 19 | R4, R5, R8, R9, R12, R13, R16, R17 | 8 | CRCW04024K99FK | VISHAY DALE | 4.99K | RES; SMT (0402); 4.99K; 1%; +/-100PPM/DEGC; 0.0630W |  |
+| 20 | R6, R10, R14, R18 | 4 | ERJ-2RKF49R9 | PANASONIC |  | 49.9 RES; SMT (0402); 49.9; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 21 | R19-R22 | 4 | CRCW0402750RFK | VISHAY DALE |  | 750 RES; SMT (0402); 750; 1%; +/-100PPM/DEGC; 0.0630W |  |
+| 22 | R23-R26 | 4 | CRCW0402910RFK | VISHAY |  | 910 RES; SMT (0402); 910; 1%; +/-100PPM/DEGK; 0.0630W |  |
+| 23 | U1 | 1 | MAX17291ATA+ | MAXIM | MAX17291ATA+ | EVKIT PART-IC; MAX17291ATA+; HIGH-VOLTAGE MICROPOWER BOOST CONVERTER; PACKAGE OUTLINE: 21-0168; PACKAGE CODE: T822+3C; TDFN8- EP |  |
+| 24 | U2 | 1 | MAX22007ETN+ | MAXIM | MAX22007ETN+ | IC; DAC; FOUR-CHANNEL 12-BIT CONFIGURABLE ANALOG OUTPUT WITH INTEGRATED VOLTAGE REFERENCE; TQFN56-EP |  |
+| 25 | U3 | 1 | MAX881REUB+ | MAXIM | MAX881REUB+ | IC; ASW; LOW-NOISE BIAS SUPPLY WITH POWER-OK FOR GAASFET PA; UMAX10 |  |
+| 26 | PCB | 1 | MAX22007PMB_APPS_B | MAXIM |  | - |  |
+| TOTAL |  | 71 |  |  | PCB | PCB:MAX22007PMB_APPS_B |  |
 
 Evaluates: MAX22007
 
@@ -238,9 +238,9 @@ Evaluates: MAX22007
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/22            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/22 | Initial release | - |
 
 <!-- image -->
 

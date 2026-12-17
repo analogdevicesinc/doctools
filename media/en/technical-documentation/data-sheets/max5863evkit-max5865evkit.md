@@ -11,24 +11,24 @@ Windows is a registered trademark and registered service mark of Microsoft Corpo
 
 ## Part Selection Table
 
-| PART       |   MAXIMUM SAMPLING SPEED (Msps) |
-|------------|---------------------------------|
-| MAX5863ETM |                             7.5 |
-| MAX5864ETM |                              22 |
-| MAX5865ETM |                              40 |
-| MAX5866ETM |                              60 |
+| PART | MAXIMUM SAMPLING SPEED (Msps) |
+| - | - |
+| MAX5863ETM | 7.5 |
+| MAX5864ETM | 22 |
+| MAX5865ETM | 40 |
+| MAX5866ETM | 60 |
 
 ## Component Suppliers
 
-| SUPPLIER          | PHONE        | FAX          | WEBSITE               |
-|-------------------|--------------|--------------|-----------------------|
-| AVX               | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Kemet             | 864-963-6300 | 864-963-6322 | www.kemet.com         |
-| Murata            | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Pericom           | 800-435-2336 | 408-435-1100 | www.pericom.com       |
-| Taiyo Yuden       | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK               | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Texas Instruments | 972-644-5580 | 214-480-7800 | www.ti.com            |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Kemet | 864-963-6300 | 864-963-6322 | www.kemet.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Pericom | 800-435-2336 | 408-435-1100 | www.pericom.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Texas Instruments | 972-644-5580 | 214-480-7800 | www.ti.com |
 
 Note:
 
@@ -55,8 +55,8 @@ MAX5865/MAX5866
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5863EVKIT# | EV Kit |
 | MAX5864EVKIT# | EV Kit |
 | MAX5865EVKIT# | EV Kit |
@@ -68,29 +68,29 @@ MAX5865/MAX5866
 
 ## Component List
 
-|   ITEM | REF_DES                                     |   QTY | VALUE            | DESCRIPTION                                                                 |
-|--------|---------------------------------------------|-------|------------------|-----------------------------------------------------------------------------|
-|      1 | +5V, GND                                    |     2 |                  | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN                    |
-|      3 | C1-C8, C28-C31, C43, C66, C67, C79, C81-C89 |    25 | 0.1UF            | 0.1UF CERAMIC CAPACITOR; SMT (0402); 50V; 10%; X7R                          |
-|      4 | C9-C15, C68                                 |     8 | 2.2UF            | 2.2UF CERAMIC CAPACITOR; SMT (0603); 16V; 10%; X7R                          |
-|      5 | C16-C19                                     |     4 | 22PF             | 22PF CERAMIC CAPACITOR; SMT (0402); 50V; 5%; C0G                            |
-|      6 | C20-C22, C26                                |     4 | 1000PF           | 1000PF CERAMIC CAPACITOR; SMT (0402); 50V; 10%; X7R                         |
-|      7 | C23-C25                                     |     3 | 0.33UF           | 0.33UF CERAMIC CAPACITOR; SMT (0603); 25V; 10%; X5R;                        |
-|      8 | C27, C69                                    |     2 | 2.2UF            | 2.2UF CERAMIC CAPACITOR; SMT (0603); 6.3V; 10%; X5R;                        |
-|      9 | C32-C34, C36-C39, C42, C44-C53, C93         |    19 | 0.1UF            | 0.1UF CERAMIC CAPACITOR; SMT (0603); 100V; 10%; X7R                         |
-|     10 | C35, C40                                    |     2 | 4.7UF            | 4.7UF TANTALUM CAPACITOR; SMT (3528); 16V; 20%                              |
-|     11 | C41, C60-C64, C70, C73, C74, C76            |    10 | 10UF             | 10UF CERAMIC CAPACITOR; SMT (0805); 6.3V; 20%; X5R                          |
-|     12 | C54, C65                                    |     2 | 22UF             | 22UF CERAMIC CAPACITOR; SMT (0603); 6.3V; 20%; X5R                          |
-|     13 | C55                                         |     1 | 4.7UF            | 4.7UF CERAMIC CAPACITOR; SMT (1206); 50V; 10%; X5R                          |
-|     14 | C71, C90-C92                                |     4 | 0.01UF           | 0.01UF CERAMIC CAPACITOR; SMT (0603); 50V; 5%; X7R                          |
-|     15 | C72, C75                                    |     2 | 1UF              | 1UF CERAMIC CAPACITOR; SMT (0402); 6.3V; 10%; X7R                           |
-|     16 | C77, C78                                    |     2 | 8PF              | 8PF CERAMIC CAPACITOR; SMT (0402); 50V; +/-0.25PF; C0G;                     |
-|     17 | C80                                         |     1 | 3.3UF            | 3.3UF CERAMIC CAPACITOR; SMT (0402); 6.3V; 20%; X5R                         |
-|     18 | CLOCK, IA, ID, QA,QD                        |     5 | 132322           | CONNECTOR; FEMALE; BOARDMOUNT; SMA END LAUNCH RECEPT. JACK; STRAIGHT; 5PINS |
-|     19 | D1                                          |     1 | B160B-13-F       | B160B-13-F DIODE; SCH; SMB (DO-214AA); PIV=60V; IF=1A                       |
-|     20 | DS1-DS6                                     |     6 | LGL29K-G2J1-24-Z | LGL29K-G2J1-24-Z DIODE; LED; SMARTLED; GREEN; SMT; PIV=1.7V; IF=0.02A       |
-|     21 | J1, J2                                      |     2 | PEC10DAAN        | PEC10DAAN CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 20PINS        |
-|     22 | J3-J5, J13, JU6, JU8-JU10                   |     8 | PEC03SAAN        | PEC03SAAN CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS         |
+| ITEM | REF_DES | QTY | VALUE | DESCRIPTION |
+| - | - | - | - | - |
+| 1 | +5V, GND | 2 |  | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN |
+| 3 | C1-C8, C28-C31, C43, C66, C67, C79, C81-C89 | 25 | 0.1UF | 0.1UF CERAMIC CAPACITOR; SMT (0402); 50V; 10%; X7R |
+| 4 | C9-C15, C68 | 8 | 2.2UF | 2.2UF CERAMIC CAPACITOR; SMT (0603); 16V; 10%; X7R |
+| 5 | C16-C19 | 4 | 22PF | 22PF CERAMIC CAPACITOR; SMT (0402); 50V; 5%; C0G |
+| 6 | C20-C22, C26 | 4 | 1000PF | 1000PF CERAMIC CAPACITOR; SMT (0402); 50V; 10%; X7R |
+| 7 | C23-C25 | 3 | 0.33UF | 0.33UF CERAMIC CAPACITOR; SMT (0603); 25V; 10%; X5R; |
+| 8 | C27, C69 | 2 | 2.2UF | 2.2UF CERAMIC CAPACITOR; SMT (0603); 6.3V; 10%; X5R; |
+| 9 | C32-C34, C36-C39, C42, C44-C53, C93 | 19 | 0.1UF | 0.1UF CERAMIC CAPACITOR; SMT (0603); 100V; 10%; X7R |
+| 10 | C35, C40 | 2 | 4.7UF | 4.7UF TANTALUM CAPACITOR; SMT (3528); 16V; 20% |
+| 11 | C41, C60-C64, C70, C73, C74, C76 | 10 | 10UF | 10UF CERAMIC CAPACITOR; SMT (0805); 6.3V; 20%; X5R |
+| 12 | C54, C65 | 2 | 22UF | 22UF CERAMIC CAPACITOR; SMT (0603); 6.3V; 20%; X5R |
+| 13 | C55 | 1 | 4.7UF | 4.7UF CERAMIC CAPACITOR; SMT (1206); 50V; 10%; X5R |
+| 14 | C71, C90-C92 | 4 | 0.01UF | 0.01UF CERAMIC CAPACITOR; SMT (0603); 50V; 5%; X7R |
+| 15 | C72, C75 | 2 | 1UF | 1UF CERAMIC CAPACITOR; SMT (0402); 6.3V; 10%; X7R |
+| 16 | C77, C78 | 2 | 8PF | 8PF CERAMIC CAPACITOR; SMT (0402); 50V; +/-0.25PF; C0G; |
+| 17 | C80 | 1 | 3.3UF | 3.3UF CERAMIC CAPACITOR; SMT (0402); 6.3V; 20%; X5R |
+| 18 | CLOCK, IA, ID, QA,QD | 5 | 132322 | CONNECTOR; FEMALE; BOARDMOUNT; SMA END LAUNCH RECEPT. JACK; STRAIGHT; 5PINS |
+| 19 | D1 | 1 | B160B-13-F | B160B-13-F DIODE; SCH; SMB (DO-214AA); PIV=60V; IF=1A |
+| 20 | DS1-DS6 | 6 | LGL29K-G2J1-24-Z | LGL29K-G2J1-24-Z DIODE; LED; SMARTLED; GREEN; SMT; PIV=1.7V; IF=0.02A |
+| 21 | J1, J2 | 2 | PEC10DAAN | PEC10DAAN CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 20PINS |
+| 22 | J3-J5, J13, JU6, JU8-JU10 | 8 | PEC03SAAN | PEC03SAAN CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
 
 Evaluates: MAX5863/MAX5864/
 
@@ -100,37 +100,37 @@ MAX5865/MAX5866
 
 ## Component List (continued)
 
-|   ITEM | REF_DES                |   QTY | VALUE                | DESCRIPTION                                                                               |
-|--------|------------------------|-------|----------------------|-------------------------------------------------------------------------------------------|
-|     23 | J6                     |     1 | 897-43-005-00-100001 | CONNECTOR; FEMALE; SMT; USB MINI B-TYPE SMT CONNECTOR WITH DOWEL PINS; RIGHT ANGLE; 9PINS |
-|     24 | J7-J10, J12, J14, JU11 |     7 | PEC02SAAN            | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                 |
-|     25 | J11                    |     1 | PEC08DAAN            | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 16PINS                                |
-|     26 | JU1, JU4               |     2 | TSW-104-07-L-S       | CONNECTOR; MALE; THROUGH HOLE; STRAIGHT; 4PINS                                            |
-|     27 | JU2, JU3, JU5, JU7     |     4 | TSW-103-07-G-S       | CONNECTOR; MALE; THROUGH HOLE; STRAIGHT; 3PINS ;                                          |
-|     28 | L1, L2                 |     2 | 28                   | INDUCTOR; SMT (0603); FERRITE-BEAD; 28; TOL=+/-25%; 4A                                    |
-|     29 | L3                     |     1 | 600                  | INDUCTOR; SMT (0603); FERRITE-BEAD; 600; TOL=+/-; 0.5A                                    |
-|     30 | MH1, SPACER1-SPACER3   |     4 | 9032                 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                 |
-|     31 | R1-R4                  |     4 | 24.9                 | RESISTOR; 0402; 24.9 OHM; 1%; 100PPM; 0.0625W; THICK FILM                                 |
-|     32 | R5-R9                  |     5 | 2K                   | RESISTOR; 0603; 2K OHM; 1%; 100PPM; 0.125W; THICK FILM                                    |
-|     33 | R10, R11               |     2 | 4.02                 | RESISTOR; 0603; 4.02 OHM; 1%; 100PPM; 0.10W; THICK FILM                                   |
-|     34 | R12                    |     1 | 6.04K                | RESISTOR; 0603; 6.04K; 1%; 100PPM; 0.10W; THICK FILM                                      |
-|     35 | R13                    |     1 | 5K                   | RESISTOR; THROUGH HOLE; 3262 SERIES; 5K OHM; 10%; 100PPM; 0.25W                           |
-|     36 | R14-R21                |     8 | 10K                  | RESISTOR; 0603; 10K OHM; 1%; 100PPM; 0.0125W; THICK FILM                                  |
-|     37 | R29, R32, R64          |     3 | 0                    | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM                                      |
-|     38 | R30, R31, R33-R35      |     5 | 49.9                 | RESISTOR; 0603; 49.9 OHM; 1%; 100PPM; 0.10W; THICK FILM                                   |
-|     39 | R37-R44                |     8 | 100                  | RESISTOR; 0603; 100 OHM; 5%; 200PPM; 0.10W; THICK FILM                                    |
-|     40 | R45-R53, R70           |    10 | 51                   | RESISTOR; 0603; 51 OHM; 5%; 200PPM; 0.1W; THICK FILM                                      |
-|     41 | R54-R63                |    10 | 51                   | RESISTOR; 0402; 51 OHM; 1%; 100PPM; 0.063W; THICK FILM                                    |
-|     42 | R65, R86-R88           |     4 | 100                  | RESISTOR; 0603; 100 OHM; 1%; 100PPM; 0.10W; THICK FILM                                    |
-|     43 | R66-R68, R83-R85       |     6 | 10K                  | RESISTOR; 0603; 10K OHM; 5%; 200PPM; 0.10W; THICK FILM                                    |
-|     44 | R69                    |     1 | 2.2K                 | RESISTOR; 0603; 2.2K OHM; 5%; 200PPM; 0.10W; THICK FILM                                   |
-|     45 | R81                    |     1 | 1K                   | RESISTOR; 0603; 1K OHM; 5%; 200PPM; 0.10W; THICK FILM                                     |
-|     46 | R82                    |     1 | 12K                  | RESISTOR, 0603, 12K OHM, 1%, 100PPM, 0.10W, THICK FILM                                    |
-|     47 | R89, R90               |     2 | 270                  | RESISTOR; 0603; 270R; 1%; 100PPM; 0.10W; THICK FILM                                       |
-|     48 | R91                    |     1 | 100K                 | RESISTOR; 0603; 100K OHM; 5%; 200PPM; 0.10W; THICK FILM                                   |
-|     49 | R92                    |     1 | 59K                  | RESISTOR; 0603; 59K OHM; 1%; 100PPM; 0.1W; THICK FILM                                     |
-|     50 | S1                     |     1 | B3S-1000P            | SWITCH; SPST; SMT; 24V; 0.05A; NORMALLY OPEN                                              |
-|     51 | SU1-SU20               |    20 | SX1100-B             | TEST POINT; BLACK                                                                         |
+| ITEM | REF_DES | QTY | VALUE | DESCRIPTION |
+| - | - | - | - | - |
+| 23 | J6 | 1 | 897-43-005-00-100001 | CONNECTOR; FEMALE; SMT; USB MINI B-TYPE SMT CONNECTOR WITH DOWEL PINS; RIGHT ANGLE; 9PINS |
+| 24 | J7-J10, J12, J14, JU11 | 7 | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| 25 | J11 | 1 | PEC08DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 16PINS |
+| 26 | JU1, JU4 | 2 | TSW-104-07-L-S | CONNECTOR; MALE; THROUGH HOLE; STRAIGHT; 4PINS |
+| 27 | JU2, JU3, JU5, JU7 | 4 | TSW-103-07-G-S | CONNECTOR; MALE; THROUGH HOLE; STRAIGHT; 3PINS ; |
+| 28 | L1, L2 | 2 | 28 | INDUCTOR; SMT (0603); FERRITE-BEAD; 28; TOL=+/-25%; 4A |
+| 29 | L3 | 1 | 600 | INDUCTOR; SMT (0603); FERRITE-BEAD; 600; TOL=+/-; 0.5A |
+| 30 | MH1, SPACER1-SPACER3 | 4 | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| 31 | R1-R4 | 4 | 24.9 | RESISTOR; 0402; 24.9 OHM; 1%; 100PPM; 0.0625W; THICK FILM |
+| 32 | R5-R9 | 5 | 2K | RESISTOR; 0603; 2K OHM; 1%; 100PPM; 0.125W; THICK FILM |
+| 33 | R10, R11 | 2 | 4.02 | RESISTOR; 0603; 4.02 OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| 34 | R12 | 1 | 6.04K | RESISTOR; 0603; 6.04K; 1%; 100PPM; 0.10W; THICK FILM |
+| 35 | R13 | 1 | 5K | RESISTOR; THROUGH HOLE; 3262 SERIES; 5K OHM; 10%; 100PPM; 0.25W |
+| 36 | R14-R21 | 8 | 10K | RESISTOR; 0603; 10K OHM; 1%; 100PPM; 0.0125W; THICK FILM |
+| 37 | R29, R32, R64 | 3 | 0 | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM |
+| 38 | R30, R31, R33-R35 | 5 | 49.9 | RESISTOR; 0603; 49.9 OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| 39 | R37-R44 | 8 | 100 | RESISTOR; 0603; 100 OHM; 5%; 200PPM; 0.10W; THICK FILM |
+| 40 | R45-R53, R70 | 10 | 51 | RESISTOR; 0603; 51 OHM; 5%; 200PPM; 0.1W; THICK FILM |
+| 41 | R54-R63 | 10 | 51 | RESISTOR; 0402; 51 OHM; 1%; 100PPM; 0.063W; THICK FILM |
+| 42 | R65, R86-R88 | 4 | 100 | RESISTOR; 0603; 100 OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| 43 | R66-R68, R83-R85 | 6 | 10K | RESISTOR; 0603; 10K OHM; 5%; 200PPM; 0.10W; THICK FILM |
+| 44 | R69 | 1 | 2.2K | RESISTOR; 0603; 2.2K OHM; 5%; 200PPM; 0.10W; THICK FILM |
+| 45 | R81 | 1 | 1K | RESISTOR; 0603; 1K OHM; 5%; 200PPM; 0.10W; THICK FILM |
+| 46 | R82 | 1 | 12K | RESISTOR, 0603, 12K OHM, 1%, 100PPM, 0.10W, THICK FILM |
+| 47 | R89, R90 | 2 | 270 | RESISTOR; 0603; 270R; 1%; 100PPM; 0.10W; THICK FILM |
+| 48 | R91 | 1 | 100K | RESISTOR; 0603; 100K OHM; 5%; 200PPM; 0.10W; THICK FILM |
+| 49 | R92 | 1 | 59K | RESISTOR; 0603; 59K OHM; 1%; 100PPM; 0.1W; THICK FILM |
+| 50 | S1 | 1 | B3S-1000P | SWITCH; SPST; SMT; 24V; 0.05A; NORMALLY OPEN |
+| 51 | SU1-SU20 | 20 | SX1100-B | TEST POINT; BLACK |
 
 Evaluates: MAX5863/MAX5864/
 
@@ -140,28 +140,28 @@ MAX5865/MAX5866
 
 ## Component List (continued)
 
-| ITEM   | REF_DES      |   QTY | VALUE              | DESCRIPTION                                                                                                         |
-|--------|--------------|-------|--------------------|---------------------------------------------------------------------------------------------------------------------|
-| 52     | T1, T2       |     2 | TTWB3010-1L        | TRANSFORMER; SMT; 200MHZ; WIDEBAND RF TRANSFORMER                                                                   |
-| 53     | TP1          |     1 | N/A                | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| 54     | TP2          |     1 | N/A                | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;    |
-| 55     | TP3          |     1 | N/A                | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |
-| 56     | U1           |     1 | MAX586xETM+        | IC; AFEC; ULTRA-LOW-POWER; HIGH-DYNAMIC-PERFORMANCE; ANALOG FRONT END; TQFN48-EP                                    |
-| 57     | U2           |     1 | MAX9113ESA+        | IC; LRX; DUAL LVDS LINE RECEIVER WITH ULTRA-LOW PULSE; NSOIC8 150MIL; -40 DEGC TO +85 DEGC                          |
-| 58     | U3           |     1 | MAX4128ESA+        | IC; OPAMP; DUAL; WIDE-BANDWIDTH; LOW-POWER SINGLE-SUPPLY; RAIL-TO-RAIL I/O OP AMPS; NSOIC8                          |
-| 59     | U4           |     1 | MAX889RESA+        | IC; VREG; 0.5MHZ SWITCHING FREQUENCY; HIGH-FREQUENCY; REGULATED; 0.2A; INVERTING CHARGE PUMP; NSOIC8 150MIL         |
-| 60     | U5           |     1 | SN74ALVCH16244DGGR | IC; BUF; 16-BIT BUFFER WITH 3-STATE OUTPUT; TSSOP48                                                                 |
-| 61     | U6-U8, U13   |     4 | MAX8902AATA+       | IC; VREG; LOW-NOISE LDO REGULATOR PIN-SELECTABLE OUTPUT VOLTAGE; TDFN8 2X2                                          |
-| 62     | U9           |     1 | 93LC56BT-I/SN      | IC; EEPROM; 2K; 16-BIT MICROWIRE COMPATIBLE SERIAL EEPROM; NSOIC8 150MIL                                            |
-| 63     | U10          |     1 | MAX8511EXK33+      | IC; VREG; ULTRA-LOW-NOISE, HIGH PSRR, LOW-DROPOUT, LINEAR REGULATOR; SC70-5                                         |
-| 64     | U11          |     1 | FT4232HL           | IC; USB; QUAD HIGH SPEED USB TO MULTIPURPOSE UART/MPSSE IC; LQFP64 12X12                                            |
-| 65     | U12          |     1 | SN74AVC4T774PW     | IC; TXRX; 4-BIT DUAL-SUPPLY BUS TRANSCEIVER WITH CONFIGURABLE VOLTAGE TRANSLATION AND 3-STATE OUTPUT; TSSOP16       |
-| 66     | Y1           |     1 | 12MHZ              | CRYSTAL; SMT NO DATA; 18PF; 12MHZ; +/-30PPM; +/-50PPM                                                               |
-| 67     | PCB          |     1 | PCB                | PCB:MAX586x                                                                                                         |
-| 68     | C56-C59      |     0 | OPEN               | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR                                                                            |
-| 69     | R22-R26, R27 |     0 | OPEN               | PACKAGE OUTLINE 0402 RESISTOR                                                                                       |
-| 70     | R28, R36     |     0 | SHORT              | PACKAGE OUTLINE 0603 RESISTOR                                                                                       |
-| TOTAL  |              |   266 |                    |                                                                                                                     |
+| ITEM | REF_DES | QTY | VALUE | DESCRIPTION |
+| - | - | - | - | - |
+| 52 | T1, T2 | 2 | TTWB3010-1L | TRANSFORMER; SMT; 200MHZ; WIDEBAND RF TRANSFORMER |
+| 53 | TP1 | 1 | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 54 | TP2 | 1 | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 55 | TP3 | 1 | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 56 | U1 | 1 | MAX586xETM+ | IC; AFEC; ULTRA-LOW-POWER; HIGH-DYNAMIC-PERFORMANCE; ANALOG FRONT END; TQFN48-EP |
+| 57 | U2 | 1 | MAX9113ESA+ | IC; LRX; DUAL LVDS LINE RECEIVER WITH ULTRA-LOW PULSE; NSOIC8 150MIL; -40 DEGC TO +85 DEGC |
+| 58 | U3 | 1 | MAX4128ESA+ | IC; OPAMP; DUAL; WIDE-BANDWIDTH; LOW-POWER SINGLE-SUPPLY; RAIL-TO-RAIL I/O OP AMPS; NSOIC8 |
+| 59 | U4 | 1 | MAX889RESA+ | IC; VREG; 0.5MHZ SWITCHING FREQUENCY; HIGH-FREQUENCY; REGULATED; 0.2A; INVERTING CHARGE PUMP; NSOIC8 150MIL |
+| 60 | U5 | 1 | SN74ALVCH16244DGGR | IC; BUF; 16-BIT BUFFER WITH 3-STATE OUTPUT; TSSOP48 |
+| 61 | U6-U8, U13 | 4 | MAX8902AATA+ | IC; VREG; LOW-NOISE LDO REGULATOR PIN-SELECTABLE OUTPUT VOLTAGE; TDFN8 2X2 |
+| 62 | U9 | 1 | 93LC56BT-I/SN | IC; EEPROM; 2K; 16-BIT MICROWIRE COMPATIBLE SERIAL EEPROM; NSOIC8 150MIL |
+| 63 | U10 | 1 | MAX8511EXK33+ | IC; VREG; ULTRA-LOW-NOISE, HIGH PSRR, LOW-DROPOUT, LINEAR REGULATOR; SC70-5 |
+| 64 | U11 | 1 | FT4232HL | IC; USB; QUAD HIGH SPEED USB TO MULTIPURPOSE UART/MPSSE IC; LQFP64 12X12 |
+| 65 | U12 | 1 | SN74AVC4T774PW | IC; TXRX; 4-BIT DUAL-SUPPLY BUS TRANSCEIVER WITH CONFIGURABLE VOLTAGE TRANSLATION AND 3-STATE OUTPUT; TSSOP16 |
+| 66 | Y1 | 1 | 12MHZ | CRYSTAL; SMT NO DATA; 18PF; 12MHZ; +/-30PPM; +/-50PPM |
+| 67 | PCB | 1 | PCB | PCB:MAX586x |
+| 68 | C56-C59 | 0 | OPEN | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR |
+| 69 | R22-R26, R27 | 0 | OPEN | PACKAGE OUTLINE 0402 RESISTOR |
+| 70 | R28, R36 | 0 | SHORT | PACKAGE OUTLINE 0603 RESISTOR |
+| TOTAL |  | 266 |  |  |
 
 │
 
@@ -173,16 +173,16 @@ MAX5865/MAX5866
 
 ## MAX586x EV Kit Software Files
 
-| FILE           | DESCRIPTION                           |
-|----------------|---------------------------------------|
-| ftd2xx.dll     | FTDI USB interface driver library     |
-| libMPSSE.dll   | USB to Single Ended interface library |
-| MaximStyle.dll | Maxim object library                  |
-| FTD2XX_NET.dll | FTDI USB interface .NET library       |
-| MAX586xGUI.exe | MAX586x application GUI executable    |
-| unins000.exe   | Uninstall executable                  |
-| unins000.dat   | Uninstall data file                   |
-| unins000.msg   | Uninstall support file                |
+| FILE | DESCRIPTION |
+| - | - |
+| ftd2xx.dll | FTDI USB interface driver library |
+| libMPSSE.dll | USB to Single Ended interface library |
+| MaximStyle.dll | Maxim object library |
+| FTD2XX_NET.dll | FTDI USB interface .NET library |
+| MAX586xGUI.exe | MAX586x application GUI executable |
+| unins000.exe | Uninstall executable |
+| unins000.dat | Uninstall data file |
+| unins000.msg | Uninstall support file |
 
 ## Quick Start
 
@@ -262,14 +262,14 @@ Figure 1. MAX586x EV Kit Software Main Window
 
 Table 1. Operational Modes
 
-| MODE               | EV KIT FUNCTION                                                                                                                                                                               | COMMAND BYTE SENT TO MAX586x   |
-|--------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------|
-| Shutdown           | Device shutdown. REF is off, ADCs are off, the ADC bus is tri-stated, and DACs are off. The DAC input bus must be set to zero or OV DD to achieve the lowest shutdown-mode power consumption. | xxxx x000                      |
-| Standby            | REF is on, ADCs are off, the ADC bus is tri-stated, and DACs are off. The DAC input bus must be set to zero or OV DD to achieve the lowest standby-mode power consumption.                    | xxxx x101                      |
-| Idle               | REF is on, ADCs are off, the ADC bus is tri-stated, and DACs are off. The DAC input bus must be set to zero or OV DD to achieve the lowest Idle Mode™ power consumption.                      | xxxx x001                      |
-| RX                 | REF is on, ADCs are on, and DACs are off. The DAC input bus must be set to zero or OV DD to achieve the lowest Rx-mode power consumption.                                                     | xxxx x010                      |
-| TX                 | REF is on, ADCs are off, the ADC bus is tri-stated, and DACs are on.                                                                                                                          | xxxx x011                      |
-| XCVR (Transceiver) | REF is on, ADCs and DACs are on.                                                                                                                                                              | xxxx x100                      |
+| MODE | EV KIT FUNCTION | COMMAND BYTE SENT TO MAX586x |
+| - | - | - |
+| Shutdown | Device shutdown. REF is off, ADCs are off, the ADC bus is tri-stated, and DACs are off. The DAC input bus must be set to zero or OV DD to achieve the lowest shutdown-mode power consumption. | xxxx x000 |
+| Standby | REF is on, ADCs are off, the ADC bus is tri-stated, and DACs are off. The DAC input bus must be set to zero or OV DD to achieve the lowest standby-mode power consumption. | xxxx x101 |
+| Idle | REF is on, ADCs are off, the ADC bus is tri-stated, and DACs are off. The DAC input bus must be set to zero or OV DD to achieve the lowest Idle Mode™ power consumption. | xxxx x001 |
+| RX | REF is on, ADCs are on, and DACs are off. The DAC input bus must be set to zero or OV DD to achieve the lowest Rx-mode power consumption. | xxxx x010 |
+| TX | REF is on, ADCs are off, the ADC bus is tri-stated, and DACs are on. | xxxx x011 |
+| XCVR (Transceiver) | REF is on, ADCs and DACs are on. | xxxx x100 |
 
 x = Don't care
 
@@ -303,10 +303,10 @@ The MAX586x integrates a dual  10-bit  DAC  capable  of operating  with  clock  
 
 Table 2. DAC ID Channel Analog Output Selection
 
-| JU5 POSITION   | JU6 POSITION   | EV KIT FUNCTION                                                                                                                            |
-|----------------|----------------|--------------------------------------------------------------------------------------------------------------------------------------------|
-| open           | open           | ID channel DC-coupled differential output available at the JU5-2 pin (DAC voltage output) and JU6-2 pin (complementary DAC voltage output) |
-| 2-3            | 2-3            | ID channel differential output converted to single-ended signal using operationalamplifier configuration; available at ID SMA connector    |
+| JU5 POSITION | JU6 POSITION | EV KIT FUNCTION |
+| - | - | - |
+| open | open | ID channel DC-coupled differential output available at the JU5-2 pin (DAC voltage output) and JU6-2 pin (complementary DAC voltage output) |
+| 2-3 | 2-3 | ID channel differential output converted to single-ended signal using operationalamplifier configuration; available at ID SMA connector |
 
 ## Evaluates: MAX5863/MAX5864/ MAX5865/MAX5866
 
@@ -316,10 +316,10 @@ The  MAX586x  transmit  DAC  outputs  are  ±400mV P-P full-scale  differential 
 
 Table 3. DAC QD Channel Analog Output Selection
 
-| JU7 POSITION   | JU8 POSITION   | EV KIT FUNCTION                                                                                                                            |
-|----------------|----------------|--------------------------------------------------------------------------------------------------------------------------------------------|
-| open           | open           | QD channel DC-coupled differential output available at the JU7-2 pin (DAC voltage output) and JU8-2 pin (complementary DAC voltage output) |
-| 1-2            | 2-3            | QD channel differential output converted to single-ended signal using operational- amplifier configuration; available at QD SMA connector  |
+| JU7 POSITION | JU8 POSITION | EV KIT FUNCTION |
+| - | - | - |
+| open | open | QD channel DC-coupled differential output available at the JU7-2 pin (DAC voltage output) and JU8-2 pin (complementary DAC voltage output) |
+| 1-2 | 2-3 | QD channel differential output converted to single-ended signal using operational- amplifier configuration; available at QD SMA connector |
 
 │
 
@@ -345,17 +345,17 @@ The MAX586x provides two reference modes of operation that  can  be  selected  b
 
 Table 4. Single-Ended/Differential/AC-Coupled/DC-Coupled Jumper Configuration
 
-| JUMPER   | SHUNT POSITION                                                                         | PIN CONNECTION                                                                                                                                                          | EV KIT OPERATION   |
-|----------|----------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------|
-| JU1 1-4  | IA+ pin assumes the DC offset at REFP and REFN and connects to the IA SMA through C28. | Single-ended input , AC-coupled . Analog input signal is applied to the IA SMA connector, channel IA : • R26 opened (default).                                          | JU2                |
-| 1-2      | IA- pin connected to COM pin through R2 and T1.                                        | Single-ended input , AC-coupled . Analog input signal is applied to the IA SMA connector, channel IA : • R26 opened (default).                                          |                    |
-| JU9 1-2  | IA SMA bypasses the T1 transformer through C28.                                        | Single-ended input , AC-coupled . Analog input signal is applied to the IA SMA connector, channel IA : • R26 opened (default).                                          |                    |
-| 1-4      | IA+ pin connected to the IA SMA through R26.                                           | Single-ended input , DC-coupled . Analog input signal is applied to the IA SMA connector, channel IA : • R26 shorted (0Ω) • C28 opened (removed) • R29 opened (removed) | JU1                |
-| 1-2      | IA- pin connected to COM pin through R2 and T1.                                        | Single-ended input , DC-coupled . Analog input signal is applied to the IA SMA connector, channel IA : • R26 shorted (0Ω) • C28 opened (removed) • R29 opened (removed) | JU2                |
-| 1-2      | IA+ pin assumes the DC offset from the analog input source.                            | Single-ended input , DC-coupled . Analog input signal is applied to the IA SMA connector, channel IA : • R26 shorted (0Ω) • C28 opened (removed) • R29 opened (removed) | JU9                |
-| JU1 1-2* | IA+ pin connected to pin 6 of transformer T1 through R1.                               | Differential input , AC-coupled . Single- ended analog input signal is applied to IA SMA connector, channel IA .                                                        | JU2                |
-| 1-2*     | IA- pin connected to pin 4 of transformer T1 through R2.                               | Differential input , AC-coupled . Single- ended analog input signal is applied to IA SMA connector, channel IA .                                                        |                    |
-| JU9 2-3* | IA+ SMA connector to pin 1 of transformer T1 through C66.                              | Differential input , AC-coupled . Single- ended analog input signal is applied to IA SMA connector, channel IA .                                                        |                    |
+| JUMPER | SHUNT POSITION | PIN CONNECTION | EV KIT OPERATION |
+| - | - | - | - |
+| JU1 1-4 | IA+ pin assumes the DC offset at REFP and REFN and connects to the IA SMA through C28. | Single-ended input , AC-coupled . Analog input signal is applied to the IA SMA connector, channel IA : • R26 opened (default). | JU2 |
+| 1-2 | IA- pin connected to COM pin through R2 and T1. | Single-ended input , AC-coupled . Analog input signal is applied to the IA SMA connector, channel IA : • R26 opened (default). |  |
+| JU9 1-2 | IA SMA bypasses the T1 transformer through C28. | Single-ended input , AC-coupled . Analog input signal is applied to the IA SMA connector, channel IA : • R26 opened (default). |  |
+| 1-4 | IA+ pin connected to the IA SMA through R26. | Single-ended input , DC-coupled . Analog input signal is applied to the IA SMA connector, channel IA : • R26 shorted (0Ω) • C28 opened (removed) • R29 opened (removed) | JU1 |
+| 1-2 | IA- pin connected to COM pin through R2 and T1. | Single-ended input , DC-coupled . Analog input signal is applied to the IA SMA connector, channel IA : • R26 shorted (0Ω) • C28 opened (removed) • R29 opened (removed) | JU2 |
+| 1-2 | IA+ pin assumes the DC offset from the analog input source. | Single-ended input , DC-coupled . Analog input signal is applied to the IA SMA connector, channel IA : • R26 shorted (0Ω) • C28 opened (removed) • R29 opened (removed) | JU9 |
+| JU1 1-2* | IA+ pin connected to pin 6 of transformer T1 through R1. | Differential input , AC-coupled . Single- ended analog input signal is applied to IA SMA connector, channel IA . | JU2 |
+| 1-2* | IA- pin connected to pin 4 of transformer T1 through R2. | Differential input , AC-coupled . Single- ended analog input signal is applied to IA SMA connector, channel IA . |  |
+| JU9 2-3* | IA+ SMA connector to pin 1 of transformer T1 through C66. | Differential input , AC-coupled . Single- ended analog input signal is applied to IA SMA connector, channel IA . |  |
 
 │
 
@@ -367,32 +367,32 @@ MAX5865/MAX5866
 
 Table 4. Single-Ended/Differential/AC-Coupled/DC-Coupled Jumper Configuration (continued)
 
-| JUMPER    | SHUNT POSITION                                                                         | PIN CONNECTION                                                                                                                                                          | EV KIT OPERATION                                                                                                  |
-|-----------|----------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
-| JU1 open  | IA+ pin DC-coupled to (with JU1-3 as GND)                                              | the JU1-1 pin through R1.                                                                                                                                               | Differential input, DC-coupled. Analog input signals are applied to the JU1-1 pin and the JU2-2 pin, channel IA . |
-| JU2 open  | IA- pin DC-coupled to the JU1-1 (with JU2-3 as GND) through R2.                        | pin                                                                                                                                                                     | Differential input, DC-coupled. Analog input signals are applied to the JU1-1 pin and the JU2-2 pin, channel IA . |
-| JU9 N/A   | IA SMA not used.                                                                       | the JU1-1 pin through R1.                                                                                                                                               | Differential input, DC-coupled. Analog input signals are applied to the JU1-1 pin and the JU2-2 pin, channel IA . |
-| JU3 2-3   | QA- pin connected to COM through R4 and T2.                                            | Single-ended input, AC-coupled . Analog input signal is applied to the QA SMA connector, channel QA : • R27 opened (default)                                            |                                                                                                                   |
-| JU4 1-2   | QA+ pin assumes the DC offset at REFP and REFN and connects to the QA SMA through C30. | Single-ended input, AC-coupled . Analog input signal is applied to the QA SMA connector, channel QA : • R27 opened (default)                                            |                                                                                                                   |
-| JU10 1-2  | QA SMA bypasses the T2 transformer through C30.                                        | Single-ended input, AC-coupled . Analog input signal is applied to the QA SMA connector, channel QA : • R27 opened (default)                                            |                                                                                                                   |
-| JU3 2-3   | QA- pin connected to COM pin through R4 and T2.                                        | Single-ended input , DC-coupled . Analog input signal is applied to the QA SMA connector, channel QA : • R27 shorted (0Ω) • C30 opened (removed) • R31 opened (removed) | JU4 JU10                                                                                                          |
-| 1-2       | QA+ pin connected to the QA SMA through R27.                                           | Single-ended input , DC-coupled . Analog input signal is applied to the QA SMA connector, channel QA : • R27 shorted (0Ω) • C30 opened (removed) • R31 opened (removed) | JU4 JU10                                                                                                          |
-| 1-2       | QA+ pin assumes the DC offset from the analog input source.                            | Single-ended input , DC-coupled . Analog input signal is applied to the QA SMA connector, channel QA : • R27 shorted (0Ω) • C30 opened (removed) • R31 opened (removed) | JU4 JU10                                                                                                          |
-| JU3 1-4*  | QA- pin connected to pin 6 of transformer T2 through R4.                               | Differential input, AC-coupled . Single- ended analog input signal is applied to QA SMA connector, channel QA .                                                         | JU4                                                                                                               |
-| 2-3*      | QA+ pin connected to pin 4 of transformer T2 through R3.                               | Differential input, AC-coupled . Single- ended analog input signal is applied to QA SMA connector, channel QA .                                                         | JU4                                                                                                               |
-| JU10 2-3* | IA+ SMA connector to pin 3 of transformer T2 through C67.                              | Differential input, AC-coupled . Single- ended analog input signal is applied to QA SMA connector, channel QA .                                                         | JU4                                                                                                               |
-| JU3 open  | QA- pin DC-coupled to the JU3-2 (with JU1-3 as GND) through R4.                        | pin Differential input , DC-coupled Analog input signals are applied                                                                                                    | . DC-coupled to the JU4-1 pin as GND) through R3.                                                                 |
-| JU4 open  | QA+ pin (with JU3-4                                                                    | pin Differential input , DC-coupled Analog input signals are applied                                                                                                    | to and the JU4-1 pin,                                                                                             |
-| JU10 N/A  | QA SMA not used.                                                                       | pin Differential input , DC-coupled Analog input signals are applied                                                                                                    | QA .                                                                                                              |
+| JUMPER | SHUNT POSITION | PIN CONNECTION | EV KIT OPERATION |
+| - | - | - | - |
+| JU1 open | IA+ pin DC-coupled to (with JU1-3 as GND) | the JU1-1 pin through R1. | Differential input, DC-coupled. Analog input signals are applied to the JU1-1 pin and the JU2-2 pin, channel IA . |
+| JU2 open | IA- pin DC-coupled to the JU1-1 (with JU2-3 as GND) through R2. | pin | Differential input, DC-coupled. Analog input signals are applied to the JU1-1 pin and the JU2-2 pin, channel IA . |
+| JU9 N/A | IA SMA not used. | the JU1-1 pin through R1. | Differential input, DC-coupled. Analog input signals are applied to the JU1-1 pin and the JU2-2 pin, channel IA . |
+| JU3 2-3 | QA- pin connected to COM through R4 and T2. | Single-ended input, AC-coupled . Analog input signal is applied to the QA SMA connector, channel QA : • R27 opened (default) |  |
+| JU4 1-2 | QA+ pin assumes the DC offset at REFP and REFN and connects to the QA SMA through C30. | Single-ended input, AC-coupled . Analog input signal is applied to the QA SMA connector, channel QA : • R27 opened (default) |  |
+| JU10 1-2 | QA SMA bypasses the T2 transformer through C30. | Single-ended input, AC-coupled . Analog input signal is applied to the QA SMA connector, channel QA : • R27 opened (default) |  |
+| JU3 2-3 | QA- pin connected to COM pin through R4 and T2. | Single-ended input , DC-coupled . Analog input signal is applied to the QA SMA connector, channel QA : • R27 shorted (0Ω) • C30 opened (removed) • R31 opened (removed) | JU4 JU10 |
+| 1-2 | QA+ pin connected to the QA SMA through R27. | Single-ended input , DC-coupled . Analog input signal is applied to the QA SMA connector, channel QA : • R27 shorted (0Ω) • C30 opened (removed) • R31 opened (removed) | JU4 JU10 |
+| 1-2 | QA+ pin assumes the DC offset from the analog input source. | Single-ended input , DC-coupled . Analog input signal is applied to the QA SMA connector, channel QA : • R27 shorted (0Ω) • C30 opened (removed) • R31 opened (removed) | JU4 JU10 |
+| JU3 1-4* | QA- pin connected to pin 6 of transformer T2 through R4. | Differential input, AC-coupled . Single- ended analog input signal is applied to QA SMA connector, channel QA . | JU4 |
+| 2-3* | QA+ pin connected to pin 4 of transformer T2 through R3. | Differential input, AC-coupled . Single- ended analog input signal is applied to QA SMA connector, channel QA . | JU4 |
+| JU10 2-3* | IA+ SMA connector to pin 3 of transformer T2 through C67. | Differential input, AC-coupled . Single- ended analog input signal is applied to QA SMA connector, channel QA . | JU4 |
+| JU3 open | QA- pin DC-coupled to the JU3-2 (with JU1-3 as GND) through R4. | pin Differential input , DC-coupled Analog input signals are applied | . DC-coupled to the JU4-1 pin as GND) through R3. |
+| JU4 open | QA+ pin (with JU3-4 | pin Differential input , DC-coupled Analog input signals are applied | to and the JU4-1 pin, |
+| JU10 N/A | QA SMA not used. | pin Differential input , DC-coupled Analog input signals are applied | QA . |
 
 │
 
 Table 5. Voltage Reference Modes
 
-| REFIN VOLTAGE                                   | REFERENCE MODE                                                                                                                                         |
-|-------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
-| VDD (shunt across jumper JU11)                  | Internal reference mode. Internal reference voltage equal to 0.512V. Sets the full-scale ADC input to 1.024V P-P and DAC output voltage to 400mV P-P . |
-| External 1.024V (remove shunt from jumper JU11) | Buffered external reference mode. ADC full-scale input voltage set to REFIN. DAC full-scale output voltage proportional to REFIN.                      |
+| REFIN VOLTAGE | REFERENCE MODE |
+| - | - |
+| VDD (shunt across jumper JU11) | Internal reference mode. Internal reference voltage equal to 0.512V. Sets the full-scale ADC input to 1.024V P-P and DAC output voltage to 400mV P-P . |
+| External 1.024V (remove shunt from jumper JU11) | Buffered external reference mode. ADC full-scale input voltage set to REFIN. DAC full-scale output voltage proportional to REFIN. |
 
 ## Loopback Test
 
@@ -474,10 +474,10 @@ Figure 12. MAX586x EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 2 | 1/21            | Updated the entire EV Kit.                                                                                                                                                                                                                                                                                                                                                                                      | 1-19            |
-|                 3 | 3/21            | Updated Ordering Information footer with ROHS complaince, Updated the part numbers from MAX5865 to MAX586x, Updated Component List , Updated MAX586x EV Kit Software Files , Updated Procedure section, Updated figure 1, Updated Detailed Description of Hardware section, Updated Power Supplies section, Updated Transmit Dual 10-Bit DAC Input section, and Updated Transmit Dual 10-Bit DAC Input section. | 1, 4-8, 11-22   |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 2 | 1/21 | Updated the entire EV Kit. | 1-19 |
+| 3 | 3/21 | Updated Ordering Information footer with ROHS complaince, Updated the part numbers from MAX5865 to MAX586x, Updated Component List , Updated MAX586x EV Kit Software Files , Updated Procedure section, Updated figure 1, Updated Detailed Description of Hardware section, Updated Power Supplies section, Updated Transmit Dual 10-Bit DAC Input section, and Updated Transmit Dual 10-Bit DAC Input section. | 1, 4-8, 11-22 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

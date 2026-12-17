@@ -5,14 +5,14 @@ The MAX1396 evaluation kit (EV kit) is a fully assembled and tested PC board tha
 
 The EV kit comes with the MAX1396ETB installed. The MAX1396 EV kit can also be used to evaluate the  MAX1391-MAX1395. Order free samples of MAX1391ETB, MAX1392ETB, MAX1393ETB, MAX1394ETB, and MAX1395ETB through Maxim's website to evaluate these parts.
 
-| DESIGNATION                                       |   QTY | DESCRIPTION                                                       |
-|---------------------------------------------------|-------|-------------------------------------------------------------------|
-| C1, C2                                            |     2 | 0.22µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C224K |
-| C3, C9, C10, C12-C15, C20, C21, C23, C26, C29-C32 |    15 | 100nF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K  |
-| C4, C5                                            |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J    |
-| C6                                                |     1 | 33nF ±10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1H333K    |
-| C7, C8                                            |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J    |
-| C11, C22                                          |     2 | 10µF ±10%, 10V X5R ceramic capacitors (1210) TDK C3225X5R1A106K   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 0.22µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C224K |
+| C3, C9, C10, C12-C15, C20, C21, C23, C26, C29-C32 | 15 | 100nF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C4, C5 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J |
+| C6 | 1 | 33nF ±10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1H333K |
+| C7, C8 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J |
+| C11, C22 | 2 | 10µF ±10%, 10V X5R ceramic capacitors (1210) TDK C3225X5R1A106K |
 
 Windows is a registered trademark of Microsoft Corp. SPI is a trademark of Motorola, Inc.
 
@@ -36,62 +36,62 @@ Features
 
 ## Ordering Information
 
-| PART         | TYPE   | INTERFACE       |
-|--------------|--------|-----------------|
+| PART | TYPE | INTERFACE |
+| - | - | - |
 | MAX1396EVKIT | EV kit | USB/SPI™ 3-wire |
 
 ## Component List
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                                    |
-|-----------------------------|-------|----------------------------------------------------------------|
-| C16-C19, C24, C25, C27, C28 |     8 | 1µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1C105K |
-| J1                          |     1 | USB series B right-angle PC mount receptacle connector         |
-| J2                          |     0 | Not installed                                                  |
-| JU1-JU7                     |     7 | 3-pin headers                                                  |
-| L1                          |     1 | Ferrite bead (0603) TDK MMZ1608R301A                           |
-| LED1                        |     1 | Red LED (0603)                                                 |
-| R1, R2                      |     2 | 5.1 Ω ±5% resistors (0603)                                     |
-| R3                          |     1 | 220 Ω ±5% resistor (0603)                                      |
-| R4                          |     1 | 2.2k Ω ±5% resistor (0603)                                     |
-| R5                          |     1 | 1.5k Ω ±5% resistor (0603)                                     |
-| R6, R7                      |     2 | 27 Ω ±5% resistors (0603)                                      |
-| R8                          |     1 | 470 Ω ±5% resistor (0603)                                      |
-| R9                          |     1 | 100k Ω ±5% resistor (0603)                                     |
-| R10                         |     1 | 7.5k Ω ±1% resistor (0603)                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C16-C19, C24, C25, C27, C28 | 8 | 1µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1C105K |
+| J1 | 1 | USB series B right-angle PC mount receptacle connector |
+| J2 | 0 | Not installed |
+| JU1-JU7 | 7 | 3-pin headers |
+| L1 | 1 | Ferrite bead (0603) TDK MMZ1608R301A |
+| LED1 | 1 | Red LED (0603) |
+| R1, R2 | 2 | 5.1 Ω ±5% resistors (0603) |
+| R3 | 1 | 220 Ω ±5% resistor (0603) |
+| R4 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R5 | 1 | 1.5k Ω ±5% resistor (0603) |
+| R6, R7 | 2 | 27 Ω ±5% resistors (0603) |
+| R8 | 1 | 470 Ω ±5% resistor (0603) |
+| R9 | 1 | 100k Ω ±5% resistor (0603) |
+| R10 | 1 | 7.5k Ω ±1% resistor (0603) |
 
 ## MAX1396 Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                               |
-|---------------|-------|-------------------------------------------|
-| R11           |     1 | 102k Ω ±1% resistor (0603)                |
-| R12           |     1 | 54.9k Ω ±1% resistor (0603)               |
-| R13           |     1 | 24k Ω ±1% resistor (0603)                 |
-| R14           |     1 | 93.1k Ω ±1% resistor (0603)               |
-| R15           |     1 | 10k Ω ±5% resistor (0603)                 |
-| U1            |     1 | MAX1396ETB (10-pin TDFN)                  |
-| U2            |     1 | MAXQ2000-RAX (68-pin QFN-EP)              |
-| U3            |     1 | FTDI FT232BL (7mm x 7mm, 32-pin TQFP-L)   |
-| U4            |     1 | AT93C46A 3-wire EEPROM(8-pin SO)          |
-| U5            |     1 | MAX890LESA (8-pin SO)                     |
-| U6            |     1 | MAX8511EXK25-T (5-pin SC70) Top mark: ADV |
-| U7, U8        |     2 | MAX8512EXK-T (5-pin SC70) Top mark: ADW   |
-| U9            |     1 | MAX3376EEKA-T (8-pin SOT23)               |
-| U10           |     1 | MAX3375EEKA-T (8-pin SOT23)               |
-| Y1            |     1 | 20MHz crystal                             |
-| Y2            |     1 | 6MHz crystal                              |
-| -             |     7 | Shunts                                    |
-| -             |     1 | USB cable                                 |
-| -             |     1 | MAX1396 PC board                          |
-| -             |     1 | MAX1396 EV kit software CD-ROM            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R11 | 1 | 102k Ω ±1% resistor (0603) |
+| R12 | 1 | 54.9k Ω ±1% resistor (0603) |
+| R13 | 1 | 24k Ω ±1% resistor (0603) |
+| R14 | 1 | 93.1k Ω ±1% resistor (0603) |
+| R15 | 1 | 10k Ω ±5% resistor (0603) |
+| U1 | 1 | MAX1396ETB (10-pin TDFN) |
+| U2 | 1 | MAXQ2000-RAX (68-pin QFN-EP) |
+| U3 | 1 | FTDI FT232BL (7mm x 7mm, 32-pin TQFP-L) |
+| U4 | 1 | AT93C46A 3-wire EEPROM(8-pin SO) |
+| U5 | 1 | MAX890LESA (8-pin SO) |
+| U6 | 1 | MAX8511EXK25-T (5-pin SC70) Top mark: ADV |
+| U7, U8 | 2 | MAX8512EXK-T (5-pin SC70) Top mark: ADW |
+| U9 | 1 | MAX3376EEKA-T (8-pin SOT23) |
+| U10 | 1 | MAX3375EEKA-T (8-pin SOT23) |
+| Y1 | 1 | 20MHz crystal |
+| Y2 | 1 | 6MHz crystal |
+| - | 7 | Shunts |
+| - | 1 | USB cable |
+| - | 1 | MAX1396 PC board |
+| - | 1 | MAX1396 EV kit software CD-ROM |
 
 ## Component Suppliers
 
-| SUPPLIER                    | PHONE        | WEBSITE                |
-|-----------------------------|--------------|------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Citizen America Corporation | 949-428-3700 | www.citizencrystal.com |
-| TDK                         | 847-803-6100 | www.component.tdk.com  |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate you are using the MAX1391-MAX1396 when contacting these manufacturers.
 
@@ -107,14 +107,14 @@ Note: Indicate you are using the MAX1391-MAX1396 when contacting these manufactu
 
 ## MAX1396EVKIT Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX1396.EXE             | Application program                        |
-| FTDIBUS.INF             | USB device driver file                     |
-| FTDIPORT.INF            | VCP device driver file                     |
-| UNINST.INI              | Uninstalls the EV kit software             |
-| TROUBLESHOOTING_USB.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX1396.EXE | Application program |
+| FTDIBUS.INF | USB device driver file |
+| FTDIPORT.INF | VCP device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| TROUBLESHOOTING_USB.PDF | USB driver installation help file |
 
 ## Procedure
 
@@ -203,10 +203,10 @@ By default, the on-board MAX8512EXK-T, with +1.54V output voltage, is both the p
 
 Table 1. External/On-Board Power-Supply Selection
 
-| JU1 SHUNT POSITION   | VDD (MAX1396 POWER-SUPPLY VOLTAGE INPUT)   |
-|----------------------|--------------------------------------------|
-| 1-2*                 | On-board 1.54V                             |
-| 2-3                  | External power supply attached to VCC pad  |
+| JU1 SHUNT POSITION | VDD (MAX1396 POWER-SUPPLY VOLTAGE INPUT) |
+| - | - |
+| 1-2* | On-board 1.54V |
+| 2-3 | External power supply attached to VCC pad |
 
 <!-- image -->
 
@@ -216,10 +216,10 @@ Table 1. External/On-Board Power-Supply Selection
 
 Table 2. External/On-Board Reference Input Selection
 
-| JU7 SHUNT POSITION   | REF (MAX1396 REFERENCE VOLTAGE INPUT)           |
-|----------------------|-------------------------------------------------|
-| 1-2*                 | Same as VDD (on-board voltage reference)        |
-| 2-3                  | External reference voltage attached to VREF pad |
+| JU7 SHUNT POSITION | REF (MAX1396 REFERENCE VOLTAGE INPUT) |
+| - | - |
+| 1-2* | Same as VDD (on-board voltage reference) |
+| 2-3 | External reference voltage attached to VREF pad |
 
 * Default configuration.
 

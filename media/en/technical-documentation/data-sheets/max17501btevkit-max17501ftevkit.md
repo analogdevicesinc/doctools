@@ -9,13 +9,13 @@
 
 The  MAX17501B/MAX17501F  evaluation  kits  (EV  kits) provide  proven  designs  to  evaluate  the  MAX17501B/ MAX17501F  high-efficiency,  high-voltage,  synchronous step-down  DC-DC  converters.  The  EV  kits  use  these devices  to  generate  a  fixed  5V  at  load  currents  up  to 500mA from a 6V to 60V input supply. The MAX17501B supports  a  PFM  control  scheme  with  high  light-load efficiency,  while  the  MAX17501F  features  a  forcedPWM control scheme that provides constant switchingfrequency operation at all load and line conditions.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                              |
-|---------------|-------|--------------------------------------------------------------------------|
-| C1            |     1 | 1 F F Q 10%, 100V X7R ceramic capacitor (1206) Murata GRM31CR72A105KA01L |
-| C2            |     1 | 1 F F Q 10%, 6.3V X7R ceramic capacitor (0603) Murata GRM188R70J105K     |
-| C3            |     1 | 3300pF Q 10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H332K     |
-| C4            |     1 | 10 F F Q 10%, 10V X7R ceramic capacitor (1206) Murata GRM31CR71A106K     |
-| C7            |     1 | 33 F F, 80V aluminum electrolytic (D = 8mm) Panasonic EEEFK1K330P        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1 F F Q 10%, 100V X7R ceramic capacitor (1206) Murata GRM31CR72A105KA01L |
+| C2 | 1 | 1 F F Q 10%, 6.3V X7R ceramic capacitor (0603) Murata GRM188R70J105K |
+| C3 | 1 | 3300pF Q 10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H332K |
+| C4 | 1 | 10 F F Q 10%, 10V X7R ceramic capacitor (1206) Murata GRM31CR71A106K |
+| C7 | 1 | 33 F F, 80V aluminum electrolytic (D = 8mm) Panasonic EEEFK1K330P |
 
 Features
 
@@ -36,18 +36,18 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| JU1           |     1 | 3-pin header                                                      |
-| L1            |     1 | 47 F H, 1.4A inductor (6mm x 6mm x 3.5mm) Coilcraft LPS6235-473ML |
-| R1            |     1 | 3.32M I Q 1% resistor (0402)                                      |
-| R2            |     1 | 866k I Q 1% resistor (0402)                                       |
-| R4            |     1 | 100 I resistor (0402)                                             |
-| R6            |     1 | 10k I Q 1% resistor (0402)                                        |
-| TP1, TP2      |     0 | Not installed, test points                                        |
-| U1            |     1 | See the EV Kit-Specific Component List                            |
-| -             |     1 | Shunt                                                             |
-| -             |     1 | PCB: See the EV Kit-Specific Component List                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1 | 1 | 3-pin header |
+| L1 | 1 | 47 F H, 1.4A inductor (6mm x 6mm x 3.5mm) Coilcraft LPS6235-473ML |
+| R1 | 1 | 3.32M I Q 1% resistor (0402) |
+| R2 | 1 | 866k I Q 1% resistor (0402) |
+| R4 | 1 | 100 I resistor (0402) |
+| R6 | 1 | 10k I Q 1% resistor (0402) |
+| TP1, TP2 | 0 | Not installed, test points |
+| U1 | 1 | See the EV Kit-Specific Component List |
+| - | 1 | Shunt |
+| - | 1 | PCB: See the EV Kit-Specific Component List |
 
 ## MAX17501B/MAX17501F Evaluation Kits
 
@@ -55,12 +55,12 @@ Ordering Information appears at end of data sheet.
 
 ## EV Kit-Specific Component List
 
-| EV KIT           | DESIGNATION   | DESCRIPTION                                      |
-|------------------|---------------|--------------------------------------------------|
-| MAX17501BTEVKIT# | U1            | Buck converter (10 TDFN-EP*) Maxim MAX17501BATB+ |
-| MAX17501BTEVKIT# | -             | PCB: MAX17501BT EVALUATION KIT                   |
-| MAX17501FTEVKIT# | U1            | Buck converter (10 TDFN-EP*) Maxim MAX17501FATB+ |
-| MAX17501FTEVKIT# | -             | PCB: MAX17501FT EVALUATION KIT                   |
+| EV KIT | DESIGNATION | DESCRIPTION |
+| - | - | - |
+| MAX17501BTEVKIT# | U1 | Buck converter (10 TDFN-EP*) Maxim MAX17501BATB+ |
+| MAX17501BTEVKIT# | - | PCB: MAX17501BT EVALUATION KIT |
+| MAX17501FTEVKIT# | U1 | Buck converter (10 TDFN-EP*) Maxim MAX17501FATB+ |
+| MAX17501FTEVKIT# | - | PCB: MAX17501FT EVALUATION KIT |
 
 ## Procedure
 
@@ -73,11 +73,11 @@ The EV kit is fully assembled and tested. Follow the steps below to verify the b
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
 
 Note:
 
@@ -128,11 +128,11 @@ where t SS  is  the  required  soft-start  time  in  milliseconds and C3 is in n
 
 Table 1. Regulator Enable (EN/UVLO) Jumper JU1 Settings
 
-| SHUNT POSITION   | EN/UVLO PIN                                                | MAX17501_ OUTPUT                                               |
-|------------------|------------------------------------------------------------|----------------------------------------------------------------|
-| 1-2*             | Connected to IN                                            | Enabled                                                        |
-| Not installed    | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistor-divider |
-| 2-3              | Connected to GND                                           | Disabled                                                       |
+| SHUNT POSITION | EN/UVLO PIN | MAX17501_ OUTPUT |
+| - | - | - |
+| 1-2* | Connected to IN | Enabled |
+| Not installed | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistor-divider |
+| 2-3 | Connected to GND | Disabled |
 
 * Default position.
 
@@ -238,8 +238,8 @@ Figure 15. MAX17501B/MAX17501F EV Kits PCB LayoutBottom Solder Mask
 
 ## Ordering Information
 
-| PART              | TYPE   |
-|-------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17501BTEVKIT # | EV Kit |
 | MAX17501FTEVKIT # | EV Kit |
 
@@ -251,10 +251,10 @@ Figure 15. MAX17501B/MAX17501F EV Kits PCB LayoutBottom Solder Mask
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                            | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 8/12            | Initial release                                                                                                                                                                                        | -               |
-|                 1 | 10/13           | Replaced the R4 resistor value from 0 W to 100 W in the Component List and Figure 9 schematic; added new paragraph to the Procedure section about preventing violation of the abs max rating for FB/VO | 1, 2, 6         |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/12 | Initial release | - |
+| 1 | 10/13 | Replaced the R4 resistor value from 0 W to 100 W in the Component List and Figure 9 schematic; added new paragraph to the Procedure section about preventing violation of the abs max rating for FB/VO | 1, 2, 6 |
 
 <!-- image -->
 

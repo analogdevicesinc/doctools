@@ -63,11 +63,11 @@ The soft-start time (t SS) is related to the soft-start capaci -tor C3 by the fo
 
 ## Table 1. Regulator Enable (EN/UVLO) Description (JU1)
 
-| SHUNT POSITION   | EN/UVLO PIN                                                | MAX17632B OUTPUT                                                        |
-|------------------|------------------------------------------------------------|-------------------------------------------------------------------------|
-| 1-2*             | Connected to VIN                                           | Enabled                                                                 |
-| Not installed    | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level is set by the resistor-divider between VIN and SGND |
-| 2-3              | Connected to SGND                                          | Disabled                                                                |
+| SHUNT POSITION | EN/UVLO PIN | MAX17632B OUTPUT |
+| - | - | - |
+| 1-2* | Connected to VIN | Enabled |
+| Not installed | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level is set by the resistor-divider between VIN and SGND |
+| 2-3 | Connected to SGND | Disabled |
 
 * Default position.
 
@@ -101,11 +101,11 @@ Three  key  inductor  parameters  must  be  specified  for operation with the de
 
 ## Table 2. MODE/SYNC Description (JU2)
 
-| SHUNT POSITION   | MODE/SYNC PIN     | MAX17632B OUTPUT      |
-|------------------|-------------------|-----------------------|
-| 1-2              | Connected to V CC | DCM mode of operation |
-| 2-3*             | Connected to SGND | PWM mode of operation |
-| Not installed    | Unconnected       | PFM mode of operation |
+| SHUNT POSITION | MODE/SYNC PIN | MAX17632B OUTPUT |
+| - | - | - |
+| 1-2 | Connected to V CC | DCM mode of operation |
+| 2-3* | Connected to SGND | PWM mode of operation |
+| Not installed | Unconnected | PFM mode of operation |
 
 * Default position.
 
@@ -553,30 +553,30 @@ PWM MODE, f SW
 
 ## Component Suppliers
 
-| SUPPLIER       | WEBSITE             |
-|----------------|---------------------|
-| Coilcraft      | www.coilcraft.com   |
-| MurataAmericas | www.murata.com      |
-| Panasonic      | www.panasonic.com   |
-| Vishay Dale    | www.vishay.com      |
-| TDK Corp.      | www.tdk.com         |
-| SullinsCorp    | www.sullinscorp.com |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft | www.coilcraft.com |
+| MurataAmericas | www.murata.com |
+| Panasonic | www.panasonic.com |
+| Vishay Dale | www.vishay.com |
+| TDK Corp. | www.tdk.com |
+| SullinsCorp | www.sullinscorp.com |
 
 Note: Indicate that you are using the MAX17632B when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
-| MAX17632BEVKIT# | EVKIT  |
+| PART | TYPE |
+| - | - |
+| MAX17632BEVKIT# | EVKIT |
 
 ## MAX17632B EV System Bill of Materials
 
-| JUMPER TABLE   | JUMPER TABLE   |
-|----------------|----------------|
-| JUMPER         | SHUNT POSITION |
-| JU1            | 1, 2 short     |
-| JU2            | 2, 3 short     |
+| JUMPER TABLE | JUMPER TABLE |
+| - | - |
+| JUMPER | SHUNT POSITION |
+| JU1 | 1, 2 short |
+| JU2 | 2, 3 short |
 
 Evaluates: MAX17632
 
@@ -616,9 +616,9 @@ MAX17632B 5V EV Kit-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 12/17           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-8-629-4642, or visit Maxim Integrated's website at w.maximintegrated.com.
 

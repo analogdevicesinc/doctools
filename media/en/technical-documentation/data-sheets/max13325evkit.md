@@ -23,38 +23,38 @@ The MAX13325 EV kit comes with a MAX13325GUI/V+ installed. Contact the factory f
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX13325EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION           |   QTY | DESCRIPTION                                                               |
-|-----------------------|-------|---------------------------------------------------------------------------|
-| C1, C12, C14, C24     |     4 | 10 F F Q 10%, 16V X7R ceramic capacitors (1206) Murata GCM31CR71C106K     |
-| C2, C3                |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J        |
-| C4                    |     1 | 0.033uF Q 10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
-| C5-C10, C17, C18, C19 |     9 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K       |
-| C11, C13, C29-C32     |     6 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K         |
-| C15, C16              |     2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J        |
-| C20-C23               |     4 | 2.2 F F Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C225K    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C12, C14, C24 | 4 | 10 F F Q 10%, 16V X7R ceramic capacitors (1206) Murata GCM31CR71C106K |
+| C2, C3 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C4 | 1 | 0.033uF Q 10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
+| C5-C10, C17, C18, C19 | 9 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C11, C13, C29-C32 | 6 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K |
+| C15, C16 | 2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| C20-C23 | 4 | 2.2 F F Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C225K |
 
 Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Corp.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                              |
-|---------------|-------|--------------------------------------------------------------------------|
-| C25           |     1 | 0.22 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C224K   |
-| C26           |     1 | 0.47 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C474K   |
-| C27, C28      |     2 | 1 F F Q 10%, 35V X7R ceramic capacitors (0805) Taiyo Yuden GMK212B7105KG |
-| C33-C38       |     6 | 1000pF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H102K    |
-| C39-C42       |     0 | Not installed, ceramic capacitors (0603)                                 |
-| D1            |     1 | Zener diode (3 SOT23) Fairchild BZX84C5V6                                |
-| J1            |     1 | USB type-B, right-angle female receptacle                                |
-| JU1, JU4-JU9  |     7 | 3-pin headers                                                            |
-| JU2, JU3      |     2 | 5-pin headers                                                            |
-| L1            |     1 | Ferrite bead (0603)                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C25 | 1 | 0.22 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C224K |
+| C26 | 1 | 0.47 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C474K |
+| C27, C28 | 2 | 1 F F Q 10%, 35V X7R ceramic capacitors (0805) Taiyo Yuden GMK212B7105KG |
+| C33-C38 | 6 | 1000pF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H102K |
+| C39-C42 | 0 | Not installed, ceramic capacitors (0603) |
+| D1 | 1 | Zener diode (3 SOT23) Fairchild BZX84C5V6 |
+| J1 | 1 | USB type-B, right-angle female receptacle |
+| JU1, JU4-JU9 | 7 | 3-pin headers |
+| JU2, JU3 | 2 | 5-pin headers |
+| L1 | 1 | Ferrite bead (0603) |
 
 ## MAX13325 Evaluation Kit
 
@@ -62,61 +62,61 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                         |
-|---------------|-------|-------------------------------------------------------------------------------------|
-| Q1            |     1 | 30V, 1.2A, 250m I n-channel MOSFET (3 SOT23) International Rectifier IRLML2803TRPBF |
-| R1, R2        |     2 | 27 I Q 5% resistors (0603)                                                          |
-| R3            |     1 | 1.5k I Q 5% resistor (0603)                                                         |
-| R4            |     1 | 470 I Q 5% resistor (0603)                                                          |
-| R5            |     1 | 2.2k I Q 5% resistor (0603)                                                         |
-| R6            |     1 | 10k I Q 5% resistor (0603)                                                          |
-| R10           |     1 | 169k I Q 1% resistor (0603)                                                         |
-| R11           |     1 | 100k I Q 1% resistor (0603)                                                         |
-| R12-R16       |     0 | Not installed, resistors-short (PC trace) (0603)                                    |
-| R17, R18, R19 |     3 | 4.7k I Q 5% resistors (0603)                                                        |
-| R20           |     1 | 1k I Q 5% resistor (0603)                                                           |
-| R21-R24       |     4 | 0 I Q 5% resistors (0603)                                                           |
-| U1            |     1 | Dual, audio line driver (28 TSSOP-EP*) Maxim MAX13325GUI/V+                         |
-| U2            |     1 | Adjustable-output LDO regulator (5 SC70) Maxim MAX8512EXK+                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q1 | 1 | 30V, 1.2A, 250m I n-channel MOSFET (3 SOT23) International Rectifier IRLML2803TRPBF |
+| R1, R2 | 2 | 27 I Q 5% resistors (0603) |
+| R3 | 1 | 1.5k I Q 5% resistor (0603) |
+| R4 | 1 | 470 I Q 5% resistor (0603) |
+| R5 | 1 | 2.2k I Q 5% resistor (0603) |
+| R6 | 1 | 10k I Q 5% resistor (0603) |
+| R10 | 1 | 169k I Q 1% resistor (0603) |
+| R11 | 1 | 100k I Q 1% resistor (0603) |
+| R12-R16 | 0 | Not installed, resistors-short (PC trace) (0603) |
+| R17, R18, R19 | 3 | 4.7k I Q 5% resistors (0603) |
+| R20 | 1 | 1k I Q 5% resistor (0603) |
+| R21-R24 | 4 | 0 I Q 5% resistors (0603) |
+| U1 | 1 | Dual, audio line driver (28 TSSOP-EP*) Maxim MAX13325GUI/V+ |
+| U2 | 1 | Adjustable-output LDO regulator (5 SC70) Maxim MAX8512EXK+ |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                         |
-|---------------|-------|-----------------------------------------------------|
-| U3            |     1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+          |
-| U4            |     1 | USB-to-UART converter (32 TQFP)                     |
-| U5            |     1 | 93C46-type 3-wire EEPROM 16-bit architecture (8 SO) |
-| U6            |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+    |
-| U7, U8        |     2 | Level translators (10 F MAX ® ) Maxim MAX1840EUB+   |
-| Y1            |     1 | 16MHz crystal Hong Kong X'tals SSM16000N1HK188F0-0  |
-| Y2            |     1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0   |
-| Y3            |     0 | Not installed, crystal                              |
-| -             |     1 | USB high-speed A-to-B cable, 6ft                    |
-| -             |     9 | Shunts                                              |
-| -             |     1 | PCB: MAX13325 EVALUATION KIT+                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U3 | 1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+ |
+| U4 | 1 | USB-to-UART converter (32 TQFP) |
+| U5 | 1 | 93C46-type 3-wire EEPROM 16-bit architecture (8 SO) |
+| U6 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U7, U8 | 2 | Level translators (10 F MAX ® ) Maxim MAX1840EUB+ |
+| Y1 | 1 | 16MHz crystal Hong Kong X'tals SSM16000N1HK188F0-0 |
+| Y2 | 1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0 |
+| Y3 | 0 | Not installed, crystal |
+| - | 1 | USB high-speed A-to-B cable, 6ft |
+| - | 9 | Shunts |
+| - | 1 | PCB: MAX13325 EVALUATION KIT+ |
 
 / V denotes an automotive qualified part.
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
-| International Rectifier                | 310-322-3331 | www.irf.com                 |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
+| International Rectifier | 310-322-3331 | www.irf.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX13325 when contacting these component suppliers.
 
 ## MAX13325 EV Kit Files
 
-| FILE                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX13325.EXE        | Application program                        |
-| FTD2XX.INF          | USB device driver file                     |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX13325.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -258,30 +258,30 @@ There  are  two  ways  to  supply  the  operating  power  to the MAX13325. By de
 
 Table 1. MAX13325 EV Kit Jumper Descriptions (JU1-JU9)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                            |
-|----------|------------------|------------------------------------------------------------------------|
-| JU1      | 1-2*             | MAX13325 VL is set to the on-board 5V supply powered from the USB port |
-| JU1      | 2-3              | Connects an external 2.7V to 5.5V supply to the VL pad                 |
-| JU2      | 1-2              | ADD1 connected to GND                                                  |
-| JU2      | 1-3              | ADD1 connected to the SDA signal                                       |
-| JU2      | 1-4*             | ADD1 connected to VL                                                   |
-| JU2      | 1-5              | ADD1 connected to the SCL signal                                       |
-| JU3      | 1-2              | ADD0 connected to GND                                                  |
-| JU3      | 1-3              | ADD0 connected to the SDA signal                                       |
-| JU3      | 1-4*             | ADD0 connected to VL                                                   |
-| JU3      | 1-5              | ADD0 connected to the SCL signal                                       |
-| JU4      | 1-2*             | MAX13325 SDA signal connected to the on-board microcontroller          |
-| JU4      | 2-3              | Connects user-supplied SDA signal to the on-board SDA pad              |
-| JU5      | 1-2*             | MAX13325 SCL signal connected to the on-board microcontroller          |
-| JU5      | 2-3              | Connects user-supplied SCL signal to the on-board SCL pad              |
-| JU6      | 1-2*             | MAX13325 FLAG signal connected to the on-board microcontroller         |
-| JU6      | 2-3              | Connects user-supplied FLAG signal to the on-board FLAG pad            |
-| JU7      | 1-2*             | MAX13325 MUTE signal connected to the on-board microcontroller         |
-| JU7      | 2-3              | Connects user-supplied MUTE signal to the on-board MUTE pad            |
-| JU8      | 1-2*             | MAX13325 SHDN signal connected to the on-board microcontroller         |
-| JU8      | 2-3              | Connects user-supplied SHDN signal to the on-board SHDN pad            |
-| JU9      | 1-2*             | VDD powered from the VBAT pad through external n-channel MOSFET Q1     |
-| JU9      | 2-3              | VDD connected to the VDD pad                                           |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | MAX13325 VL is set to the on-board 5V supply powered from the USB port |
+| JU1 | 2-3 | Connects an external 2.7V to 5.5V supply to the VL pad |
+| JU2 | 1-2 | ADD1 connected to GND |
+| JU2 | 1-3 | ADD1 connected to the SDA signal |
+| JU2 | 1-4* | ADD1 connected to VL |
+| JU2 | 1-5 | ADD1 connected to the SCL signal |
+| JU3 | 1-2 | ADD0 connected to GND |
+| JU3 | 1-3 | ADD0 connected to the SDA signal |
+| JU3 | 1-4* | ADD0 connected to VL |
+| JU3 | 1-5 | ADD0 connected to the SCL signal |
+| JU4 | 1-2* | MAX13325 SDA signal connected to the on-board microcontroller |
+| JU4 | 2-3 | Connects user-supplied SDA signal to the on-board SDA pad |
+| JU5 | 1-2* | MAX13325 SCL signal connected to the on-board microcontroller |
+| JU5 | 2-3 | Connects user-supplied SCL signal to the on-board SCL pad |
+| JU6 | 1-2* | MAX13325 FLAG signal connected to the on-board microcontroller |
+| JU6 | 2-3 | Connects user-supplied FLAG signal to the on-board FLAG pad |
+| JU7 | 1-2* | MAX13325 MUTE signal connected to the on-board microcontroller |
+| JU7 | 2-3 | Connects user-supplied MUTE signal to the on-board MUTE pad |
+| JU8 | 1-2* | MAX13325 SHDN signal connected to the on-board microcontroller |
+| JU8 | 2-3 | Connects user-supplied SHDN signal to the on-board SHDN pad |
+| JU9 | 1-2* | VDD powered from the VBAT pad through external n-channel MOSFET Q1 |
+| JU9 | 2-3 | VDD connected to the VDD pad |
 
 8      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

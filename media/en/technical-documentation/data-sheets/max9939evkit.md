@@ -5,13 +5,13 @@ The MAX9939 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 The EV kit also includes Windows ® 2000/XP- and Windows Vista ® -compatible software that provides a simple user interface for exercising the MAX9939 features. The program is menu driven and offers a graphical user interface (GUI) complete with control buttons and status displays. The GUI demonstrates the programmable gains from 0.2V/V to 157V/V and the input offset voltage compensation features of the MAX9939 IC.
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                                                              |
-|------------------------------|-------|------------------------------------------------------------------------------------------|
-| C1, C2, C4-C8, C12, C17, C19 |    10 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K TDK C1608X7R1C104K   |
-| C3                           |     1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K TDK C1608X5R0J475K   |
-| C13, C15                     |     2 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M or TDK C3216X5R1C106M |
-| C9                           |     1 | 0.033µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K TDK C1608X7R1E333K  |
-| C10, C11                     |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J TDK C1608C0G1H220J     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C4-C8, C12, C17, C19 | 10 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K TDK C1608X7R1C104K |
+| C3 | 1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K TDK C1608X5R0J475K |
+| C13, C15 | 2 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M or TDK C3216X5R1C106M |
+| C9 | 1 | 0.033µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K TDK C1608X7R1E333K |
+| C10, C11 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J TDK C1608C0G1H220J |
 
 SPI is a trademark of Motorola, Inc.
 
@@ -32,76 +32,76 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9939EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C14           |     1 | 1µF ±10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C105K TDK C1608X5R1C105K    |
-| C16, C18      |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J TDK C1608C0G1H100J   |
-| C20           |     1 | 4700pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H472K TDK C1608X7R1H472K |
-| C21           |     1 | 220pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H221K TDK C1608X7R1H221K  |
-| C22           |     0 | Not installed, capacitor (0603)                                                        |
-| D1            |     1 | Green LED (0805)                                                                       |
-| FB1           |     1 | 70 Ω , 4A ferrite bead (0603) TDK MMZ1608R301A Murata BLM18SG700 TN1                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C14 | 1 | 1µF ±10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C105K TDK C1608X5R1C105K |
+| C16, C18 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J TDK C1608C0G1H100J |
+| C20 | 1 | 4700pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H472K TDK C1608X7R1H472K |
+| C21 | 1 | 220pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H221K TDK C1608X7R1H221K |
+| C22 | 0 | Not installed, capacitor (0603) |
+| D1 | 1 | Green LED (0805) |
+| FB1 | 1 | 70 Ω , 4A ferrite bead (0603) TDK MMZ1608R301A Murata BLM18SG700 TN1 |
 
 ## MAX9939 Evaluation Kit
 
-| DESIGNATION            |   QTY | DESCRIPTION                                    |
-|------------------------|-------|------------------------------------------------|
-| H1                     |     0 | Not installed, 2 x 5-pin JTAG header           |
-| H2                     |     0 | Not installed, 2 x 6-pin JTAG header           |
-| IN_DIFF, OUT_DIFF      |     2 | 75 Ω BNC PCB-mount connectors                  |
-| JU1                    |     1 | 3-pin header                                   |
-| P1                     |     1 | USB type-B right-angle PC-mount receptacle     |
-| R1, R2                 |     2 | 27 Ω ±5% resistors (0603)                      |
-| R3                     |     1 | 1.5k Ω ±5% resistor (0603)                     |
-| R4, R7                 |     2 | 470 Ω ±5% resistors (0603)                     |
-| R5                     |     1 | 2.2k Ω ±5% resistor (0603)                     |
-| R6                     |     1 | 10k Ω ±5% resistor (0603)                      |
-| R8, R17, R24, R25      |     4 | 0 Ω resistors (0603)                           |
-| R9, R10, R11, R22, R23 |     0 | Not installed, resistors (0603)                |
-| R12-R16                |     0 | Not installed, resistors-short PC trace (0603) |
-| R18, R19               |     2 | 66.5k Ω ±1% resistors (0603)                   |
-| R20                    |     1 | 121k Ω ±1% resistor (0603)                     |
-| R21                    |     1 | 1.21k Ω ±1% resistor (0603)                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| H1 | 0 | Not installed, 2 x 5-pin JTAG header |
+| H2 | 0 | Not installed, 2 x 6-pin JTAG header |
+| IN_DIFF, OUT_DIFF | 2 | 75 Ω BNC PCB-mount connectors |
+| JU1 | 1 | 3-pin header |
+| P1 | 1 | USB type-B right-angle PC-mount receptacle |
+| R1, R2 | 2 | 27 Ω ±5% resistors (0603) |
+| R3 | 1 | 1.5k Ω ±5% resistor (0603) |
+| R4, R7 | 2 | 470 Ω ±5% resistors (0603) |
+| R5 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R6 | 1 | 10k Ω ±5% resistor (0603) |
+| R8, R17, R24, R25 | 4 | 0 Ω resistors (0603) |
+| R9, R10, R11, R22, R23 | 0 | Not installed, resistors (0603) |
+| R12-R16 | 0 | Not installed, resistors-short PC trace (0603) |
+| R18, R19 | 2 | 66.5k Ω ±1% resistors (0603) |
+| R20 | 1 | 121k Ω ±1% resistor (0603) |
+| R21 | 1 | 1.21k Ω ±1% resistor (0603) |
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| U1            |     1 | SPI programmable gain amplifier (10 µMAX ® ) Maxim MAX9939AUB+    |
-| U2            |     1 | Low-voltage level translator (14 TSSOP) Maxim MAX3390EEUD+        |
-| U3            |     1 | Low-power 16-bit microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
-| U4            |     1 | LDO regulator (5 SO70) Maxim MAX8511EXK25+                        |
-| U5            |     1 | UART-to-USB converter (32 TQFP) FTDI FT232BL                      |
-| U6            |     1 | 93C46 3-wire 16-bit EEPROM (8 SO) Atmel AT93C46A-10SU-2.7         |
-| Y1            |     1 | 16MHz crystal                                                     |
-| Y3            |     1 | 6MHz crystal                                                      |
-| -             |     1 | Shunt                                                             |
-| -             |     1 | PCB: MAX9939 Evaluation Kit+                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | SPI programmable gain amplifier (10 µMAX ® ) Maxim MAX9939AUB+ |
+| U2 | 1 | Low-voltage level translator (14 TSSOP) Maxim MAX3390EEUD+ |
+| U3 | 1 | Low-power 16-bit microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U4 | 1 | LDO regulator (5 SO70) Maxim MAX8511EXK25+ |
+| U5 | 1 | UART-to-USB converter (32 TQFP) FTDI FT232BL |
+| U6 | 1 | 93C46 3-wire 16-bit EEPROM (8 SO) Atmel AT93C46A-10SU-2.7 |
+| Y1 | 1 | 16MHz crystal |
+| Y3 | 1 | 6MHz crystal |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX9939 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                       | PHONE        | WEBSITE               |
-|--------------------------------|--------------|-----------------------|
-| Murata Manufacturing Co., Ltd. | 770-436-1300 | www.murata.com        |
-| TDK Corp.                      | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Manufacturing Co., Ltd. | 770-436-1300 | www.murata.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9939 when contacting these component suppliers.
 
 ## MAX9939 EV Kit Files
 
-| PART                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX9939.EXE         | Application program                        |
-| FTD2XX.INF          | USB device driver file                     |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| PART | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX9939.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -188,10 +188,10 @@ The MAX9939 EV kit operates from a single supply VCC between 2.9V to 5.5V. Using
 
 ## Table 1. Jumper JU1 Functions (VCC)
 
-| SHUNT POSITION   | VCC DESCRIPTION                                                 |
-|------------------|-----------------------------------------------------------------|
-| 1-2              | EV kit requires an external power supply applied at the VCC pad |
-| 2-3*             | EV kit is powered through the host PC's USB port (+5VUSB)       |
+| SHUNT POSITION | VCC DESCRIPTION |
+| - | - |
+| 1-2 | EV kit requires an external power supply applied at the VCC pad |
+| 2-3* | EV kit is powered through the host PC's USB port (+5VUSB) |
 
 <!-- image -->
 

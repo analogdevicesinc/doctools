@@ -60,20 +60,20 @@ The EV kits operate from a DC supply voltage of 4.5V (3V in bootstrapped mode) u
 
 ## Table 1. Enable (JU1)
 
-| SHUNT POSITION   | EN PIN                              | EV KIT OPERATION            |
-|------------------|-------------------------------------|-----------------------------|
-| 1-2*             | Connected to SUP                    | Enabled                     |
-| 2-3              | Connected toAGND                    | Disabled                    |
-| Unconnected      | Connected to an external controller | External controller enabled |
+| SHUNT POSITION | EN PIN | EV KIT OPERATION |
+| - | - | - |
+| 1-2* | Connected to SUP | Enabled |
+| 2-3 | Connected toAGND | Disabled |
+| Unconnected | Connected to an external controller | External controller enabled |
 
 * Default position.
 
 ## Table 2. Bootstrap Mode (JU2)
 
-| SHUNT POSITION   | SUP PIN           | EV KIT OPERATION   |
-|------------------|-------------------|--------------------|
-| 1-2*             | Connected to SUP  | Normal             |
-| 2-3              | Connected to VOUT | Bootstrapped       |
+| SHUNT POSITION | SUP PIN | EV KIT OPERATION |
+| - | - | - |
+| 1-2* | Connected to SUP | Normal |
+| 2-3 | Connected to VOUT | Bootstrapped |
 
 * Default position.
 
@@ -113,10 +113,10 @@ To configure the device in two phases, use two EV kits and follow the instructio
 
 ## Table 3. Output-Voltage Adjustment (JU3)
 
-| SHUNT POSITION   | REFIN PIN        | EV KIT OPERATION           |
-|------------------|------------------|----------------------------|
-| Installed        | Connected to PVL | Internal 1V reference      |
-| Not Installed    | Open             | External voltage reference |
+| SHUNT POSITION | REFIN PIN | EV KIT OPERATION |
+| - | - | - |
+| Installed | Connected to PVL | Internal 1V reference |
+| Not Installed | Open | External voltage reference |
 
 Evaluate: MAX16990/MAX16992
 
@@ -145,49 +145,49 @@ Evaluate: MAX16990/MAX16992
 
 ## MAX16990 EV Kit
 
-| DESIGNATION                                      |   QTY | DESCRIPTION                                                            |
-|--------------------------------------------------|-------|------------------------------------------------------------------------|
-| AGND                                             |     1 | Black test point                                                       |
-| C1, C7                                           |     2 | 47µF ±10%, 16V X5R ceramic capacitors (1210) Murata GRM32ER61C476K     |
-| C2                                               |     1 | 0.068µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C683K   |
-| C3                                               |     1 | 150pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H151J      |
-| C4                                               |     1 | 47µF, 50V aluminum electrolytic capacitor (SMD) Panasonic EEE-1HA470XP |
-| C5, C11                                          |     2 | 1µF ±10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H105K      |
-| C6                                               |     1 | 2.2µF ±10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A225K     |
-| C8                                               |     1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K    |
-| C9, C10                                          |     0 | Not installed, ceramic capacitors (0603)                               |
-| C12                                              |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104K     |
-| COMP                                             |     1 | SMAfemale vertical-mount PCB Johnson 142-0701-201                      |
-| D1                                               |     1 | 40V, 5A Schottky diode (SMC) ON Semi MBRS540T3G                        |
-| D2                                               |     1 | 7.5A, 45V Schottky diode (D2PAK) ON Semi MBRB1545CTG                   |
-| D4, D5                                           |     2 | 18V zener diodes (SOT523) Diodes Inc. BZX84C18T-7-F                    |
-| EN, FB, FSET/SYNC, PGOOD, PVL, REFIN, SUP, SYNCO |     8 | Red test points                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| AGND | 1 | Black test point |
+| C1, C7 | 2 | 47µF ±10%, 16V X5R ceramic capacitors (1210) Murata GRM32ER61C476K |
+| C2 | 1 | 0.068µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C683K |
+| C3 | 1 | 150pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H151J |
+| C4 | 1 | 47µF, 50V aluminum electrolytic capacitor (SMD) Panasonic EEE-1HA470XP |
+| C5, C11 | 2 | 1µF ±10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H105K |
+| C6 | 1 | 2.2µF ±10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A225K |
+| C8 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K |
+| C9, C10 | 0 | Not installed, ceramic capacitors (0603) |
+| C12 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104K |
+| COMP | 1 | SMAfemale vertical-mount PCB Johnson 142-0701-201 |
+| D1 | 1 | 40V, 5A Schottky diode (SMC) ON Semi MBRS540T3G |
+| D2 | 1 | 7.5A, 45V Schottky diode (D2PAK) ON Semi MBRB1545CTG |
+| D4, D5 | 2 | 18V zener diodes (SOT523) Diodes Inc. BZX84C18T-7-F |
+| EN, FB, FSET/SYNC, PGOOD, PVL, REFIN, SUP, SYNCO | 8 | Red test points |
 
 Evaluate: MAX16990/MAX16992
 
 * EP = Exposed pad.
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                                  |
-|-------------------|-------|------------------------------------------------------------------------------|
-| JU1, JU2          |     2 | 3-pin headers, 2.54mm Sullins PEC36SAAN                                      |
-| JU3               |     1 | 2-pin header, 2.54mm Sullins PEC36SAAN                                       |
-| L1                |     1 | 4.7µH, 6A inductor (7mm x 6.9mm) Würth 744311470                             |
-| N1                |     1 | 60V, 10A n-channel MOSFET (SO8) Fairchild FDS5670                            |
-| N2, N3            |     2 | 60V, 115mA, n-channel MOSFETs (SOT23) Fairchild 2N7002                       |
-| P1                |     1 | 55V, 80A p-channel MOSFET (D2PAK) STMicroelectronics STB80PF55               |
-| R1                |     1 | 90.9kΩ ±1% resistor (0603)                                                   |
-| R2                |     1 | 13kΩ ±1% resistor (0603)                                                     |
-| R3                |     1 | 0.022Ω, 0.5W ±1% current-sense resistor (1812) Panasonic ERJ-L12KF22MU       |
-| R4                |     1 | 1kΩ ±1% resistor (0603)                                                      |
-| R5                |     1 | 6.81kΩ ±1% resistor (0603)                                                   |
-| R6                |     1 | 10kΩ ±5% resistor (0603)                                                     |
-| R7                |     1 | 68.1kΩ ±1% resistor (0603)                                                   |
-| R8, R11, R14, R15 |     0 | Not installed, resistors (0603)                                              |
-| R9, R12           |     2 | 0Ω ±5% resistors (0603)                                                      |
-| R10               |     1 | 4.7kΩ ±5% resistor (0603)                                                    |
-| R13               |     1 | 1kΩ ±5% resistor (0603)                                                      |
-| U1                |     0 | Automotive current-mode boost controller (12 TQFN-EP*) Maxim MAX16990ATCE/V+ |
-| -                 |     1 | PCB: MAX16990 EVKIT                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2 | 2 | 3-pin headers, 2.54mm Sullins PEC36SAAN |
+| JU3 | 1 | 2-pin header, 2.54mm Sullins PEC36SAAN |
+| L1 | 1 | 4.7µH, 6A inductor (7mm x 6.9mm) Würth 744311470 |
+| N1 | 1 | 60V, 10A n-channel MOSFET (SO8) Fairchild FDS5670 |
+| N2, N3 | 2 | 60V, 115mA, n-channel MOSFETs (SOT23) Fairchild 2N7002 |
+| P1 | 1 | 55V, 80A p-channel MOSFET (D2PAK) STMicroelectronics STB80PF55 |
+| R1 | 1 | 90.9kΩ ±1% resistor (0603) |
+| R2 | 1 | 13kΩ ±1% resistor (0603) |
+| R3 | 1 | 0.022Ω, 0.5W ±1% current-sense resistor (1812) Panasonic ERJ-L12KF22MU |
+| R4 | 1 | 1kΩ ±1% resistor (0603) |
+| R5 | 1 | 6.81kΩ ±1% resistor (0603) |
+| R6 | 1 | 10kΩ ±5% resistor (0603) |
+| R7 | 1 | 68.1kΩ ±1% resistor (0603) |
+| R8, R11, R14, R15 | 0 | Not installed, resistors (0603) |
+| R9, R12 | 2 | 0Ω ±5% resistors (0603) |
+| R10 | 1 | 4.7kΩ ±5% resistor (0603) |
+| R13 | 1 | 1kΩ ±5% resistor (0603) |
+| U1 | 0 | Automotive current-mode boost controller (12 TQFN-EP*) Maxim MAX16990ATCE/V+ |
+| - | 1 | PCB: MAX16990 EVKIT |
 
 │
 
@@ -197,24 +197,24 @@ Evaluate: MAX16990/MAX16992
 
 ## MAX16992 EV Kit**
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| C1, C8        |     0 | Not installed, capacitors                                         |
-| C2            |     1 | 6200pF ±5%, 50V X7R ceramic capacitor (0603) AVX 06035C622JAT2A   |
-| C7            |     1 | 47µF ±10%, 16V X5R ceramic capacitor (1210) Murata GRM32ER61C476K |
-| L1            |     1 | 0.47µH, 18A inductor (7mm x 6.9mm) Würth 744314047                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C8 | 0 | Not installed, capacitors |
+| C2 | 1 | 6200pF ±5%, 50V X7R ceramic capacitor (0603) AVX 06035C622JAT2A |
+| C7 | 1 | 47µF ±10%, 16V X5R ceramic capacitor (1210) Murata GRM32ER61C476K |
+| L1 | 1 | 0.47µH, 18A inductor (7mm x 6.9mm) Würth 744314047 |
 
 ## Component Suppliers
 
-| SUPPLIER                       | WEBSITE                |
-|--------------------------------|------------------------|
-| Diodes Incorporated            | www.diodes.com         |
-| Murata Americas                | www.murataamericas.com |
-| ON Semiconductor               | www.onsemi.com         |
-| Panasonic Corp.                | www.panasonic.com      |
-| STMicroelectronics             | www.us.st.com          |
-| Vishay                         | www.vishay.com         |
-| Würth Electronik GmbH & Co. KG | www.we-online.com      |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Diodes Incorporated | www.diodes.com |
+| Murata Americas | www.murataamericas.com |
+| ON Semiconductor | www.onsemi.com |
+| Panasonic Corp. | www.panasonic.com |
+| STMicroelectronics | www.us.st.com |
+| Vishay | www.vishay.com |
+| Würth Electronik GmbH & Co. KG | www.we-online.com |
 
 Note:
 
@@ -222,11 +222,11 @@ Indicate that you are using the MAX16990 or MAX16992 when contacting these compo
 
 Evaluate: MAX16990/MAX16992
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|---------------|-------|------------------------------------------------------------------------------|
-| R7            |     1 | 12.1kΩ ±1% resistor (0603)                                                   |
-| U1            |     0 | Automotive current-mode boost controller (12 TQFN-EP*) Maxim MAX16992ATCE/V+ |
-| -             |     1 | PCB: MAX16990 EVKIT                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R7 | 1 | 12.1kΩ ±1% resistor (0603) |
+| U1 | 0 | Automotive current-mode boost controller (12 TQFN-EP*) Maxim MAX16992ATCE/V+ |
+| - | 1 | PCB: MAX16990 EVKIT |
 
 │
 
@@ -268,8 +268,8 @@ Figure 6. MAX16990 EV Kit PCB Layout-AGND and PGND Solder Side
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16990 EVKIT# | EV Kit |
 | MAX16992 EVKIT# | EV Kit |
 
@@ -283,9 +283,9 @@ Evaluate: MAX16990/MAX16992
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

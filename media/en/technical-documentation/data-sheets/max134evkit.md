@@ -23,36 +23,36 @@ Warning: For safety reasons, the input voltage is limited to 40V (max). Be sure 
 
 ## Ordering Information
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX134EVKIT# | EV Kit |
 
 # Denotes an RoHS-compliant device that may include lead(Pb) that is exempt under the RoHS requirements.
 
 ## Component List
 
-| DESIGNATION                                                  |   QTY | DESCRIPTION                                                         |
-|--------------------------------------------------------------|-------|---------------------------------------------------------------------|
-| B1                                                           |     1 | 3-cell AA battery holder Keystone 2464                              |
-| C1, C2, C3, C14, C17, C22, C30, C34, C37, C38, C41, C44, C47 |    13 | 1 F F Q 20%, 16V X5R ceramic capacitors (0805) TDK C2012X5R1C105M   |
-| C4                                                           |     0 | Not installed, ceramic capacitor (1206)                             |
-| C5-C8, C18, C36, C39, C43, C53                               |     0 | Not installed, ceramic capacitors (0805)                            |
-| C9                                                           |     1 | 10pF Q 5%, 100V ceramic capacitor (0805)                            |
-| C10, C11, C54                                                |     3 | 0.047 F F Q 10%, 50V ceramic capacitors (0805)                      |
-| C12                                                          |     1 | 4700pF Q 2.5% polypropylene capacitor (radial) WIMA FKP24700/63/2.5 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| B1 | 1 | 3-cell AA battery holder Keystone 2464 |
+| C1, C2, C3, C14, C17, C22, C30, C34, C37, C38, C41, C44, C47 | 13 | 1 F F Q 20%, 16V X5R ceramic capacitors (0805) TDK C2012X5R1C105M |
+| C4 | 0 | Not installed, ceramic capacitor (1206) |
+| C5-C8, C18, C36, C39, C43, C53 | 0 | Not installed, ceramic capacitors (0805) |
+| C9 | 1 | 10pF Q 5%, 100V ceramic capacitor (0805) |
+| C10, C11, C54 | 3 | 0.047 F F Q 10%, 50V ceramic capacitors (0805) |
+| C12 | 1 | 4700pF Q 2.5% polypropylene capacitor (radial) WIMA FKP24700/63/2.5 |
 
 Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Corp.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION                                |   QTY | DESCRIPTION                                                                         |
-|--------------------------------------------|-------|-------------------------------------------------------------------------------------|
-| C13, C19, C20, C23-C27, C32, C33, C49, C50 |    12 | 0.1 F F Q 20%, 25V ceramic capacitors (0805)                                        |
-| C15, C16, C21, C29, C31, C35, C40, C42     |     8 | 0.01 F F Q 10%, 50V ceramic capacitors (0805)                                       |
-| C28, C45, C46, C56                         |     4 | 10 F F Q 20%, 16V ceramic capacitors (1206) KEMET C1206C106M4PAC TDK C3216X5R1C106M |
-| C48                                        |     1 | 100 F F Q 20%, 6.3V ceramic capacitor (1210) TDK C3225X5R0J107M                     |
-| C51, C52                                   |     2 | 10 F F Q 10%, 25V ceramic capacitors (1206) Murata GRM31CR61E106K                   |
-| C55                                        |     1 | 0.22 F F Q 10%, 50V ceramic capacitor (0805) TDK C2012X7R1H224KT                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C13, C19, C20, C23-C27, C32, C33, C49, C50 | 12 | 0.1 F F Q 20%, 25V ceramic capacitors (0805) |
+| C15, C16, C21, C29, C31, C35, C40, C42 | 8 | 0.01 F F Q 10%, 50V ceramic capacitors (0805) |
+| C28, C45, C46, C56 | 4 | 10 F F Q 20%, 16V ceramic capacitors (1206) KEMET C1206C106M4PAC TDK C3216X5R1C106M |
+| C48 | 1 | 100 F F Q 20%, 6.3V ceramic capacitor (1210) TDK C3225X5R0J107M |
+| C51, C52 | 2 | 10 F F Q 10%, 25V ceramic capacitors (1206) Murata GRM31CR61E106K |
+| C55 | 1 | 0.22 F F Q 10%, 50V ceramic capacitor (0805) TDK C2012X7R1H224KT |
 
 1
 
@@ -60,63 +60,63 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## Component List (continued)
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                 |
-|--------------------|-------|-----------------------------------------------------------------------------|
-| D1                 |     1 | 5V shunt reference diode (3 SC70) Maxim LM4050AIX3-5.0                      |
-| D2                 |     1 | Dual signal diode, common cathode (3 SOT23) Central Semi CMPD2838 Lead Free |
-| D3                 |     1 | Signal diode (3 SOT23) Central Semi CMPD4448 Lead Free                      |
-| D4                 |     1 | Dual Schottky diode, series (3 SOT23) Central Semi CMPD6263S Lead Free      |
-| F1                 |     1 | 0.75A PICO fuse (axial) Littelfuse 0263.750MXL                              |
-| J1, J2, J3         |     3 | Red banana jacks                                                            |
-| J4                 |     1 | Black banana jack                                                           |
-| J5                 |     1 | 2 x 5 header (with pin 7 removed)                                           |
-| J6                 |     1 | USB B connector AMP/Tyco 787780-1                                           |
-| JU1, JU4           |     2 | 3-pin headers                                                               |
-| JU2, JU3, JU5, JU6 |     4 | 2-pin headers                                                               |
-| JU7, JU8           |     0 | Not installed, 2-pin headers- shorted (PCB trace)                           |
-| LCD1               |     1 | 4½-digit, 3.3V LCD display                                                  |
-| PT1                |     1 | Peizo audio transducer CUI Inc. CMT-1603                                    |
-| Q1                 |     1 | General-purpose npn transistor (3 SOT23) Central Semi CMPT3904 Lead Free    |
-| R1                 |     1 | 1.6k I PTC thermistor (radial) Vishay 2381 660 93034                        |
-| R2                 |     1 | 64.9k I Q 1% resistor (0805)                                                |
-| R3                 |     1 | 49.9k I Q 1% resistor (0805)                                                |
-| R4                 |     1 | 50k I 11-turn trim potentiometer Murata PVG5H503C01R00                      |
-| R5                 |     0 | Not installed, 1/2W axial resistor                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | 5V shunt reference diode (3 SC70) Maxim LM4050AIX3-5.0 |
+| D2 | 1 | Dual signal diode, common cathode (3 SOT23) Central Semi CMPD2838 Lead Free |
+| D3 | 1 | Signal diode (3 SOT23) Central Semi CMPD4448 Lead Free |
+| D4 | 1 | Dual Schottky diode, series (3 SOT23) Central Semi CMPD6263S Lead Free |
+| F1 | 1 | 0.75A PICO fuse (axial) Littelfuse 0263.750MXL |
+| J1, J2, J3 | 3 | Red banana jacks |
+| J4 | 1 | Black banana jack |
+| J5 | 1 | 2 x 5 header (with pin 7 removed) |
+| J6 | 1 | USB B connector AMP/Tyco 787780-1 |
+| JU1, JU4 | 2 | 3-pin headers |
+| JU2, JU3, JU5, JU6 | 4 | 2-pin headers |
+| JU7, JU8 | 0 | Not installed, 2-pin headers- shorted (PCB trace) |
+| LCD1 | 1 | 4½-digit, 3.3V LCD display |
+| PT1 | 1 | Peizo audio transducer CUI Inc. CMT-1603 |
+| Q1 | 1 | General-purpose npn transistor (3 SOT23) Central Semi CMPT3904 Lead Free |
+| R1 | 1 | 1.6k I PTC thermistor (radial) Vishay 2381 660 93034 |
+| R2 | 1 | 64.9k I Q 1% resistor (0805) |
+| R3 | 1 | 49.9k I Q 1% resistor (0805) |
+| R4 | 1 | 50k I 11-turn trim potentiometer Murata PVG5H503C01R00 |
+| R5 | 0 | Not installed, 1/2W axial resistor |
 
-| DESIGNATION                            |   QTY | DESCRIPTION                                                |
-|----------------------------------------|-------|------------------------------------------------------------|
-| R6                                     |     1 | 10M I Q 1% resistor (1206)                                 |
-| R7                                     |     1 | 1.10M I Q 1% resistor (0805)                               |
-| R8                                     |     1 | 100k I Q 1% resistor (0805)                                |
-| R9                                     |     1 | 10k I Q 1% resistor (0805)                                 |
-| R10                                    |     1 | 1k I Q 1% resistor (0805)                                  |
-| R11, R12, R39                          |     3 | 249k I Q 1% resistors (0805)                               |
-| R13                                    |     1 | 1 I Q 1%, 1/2W resistor (2010)                             |
-| R14                                    |     1 | 1.00M I Q 1% resistor (0805)                               |
-| R15                                    |     1 | 1.20M I Q 1% resistor (0805)                               |
-| R16, R17                               |     2 | 301k I Q 0.1% resistors (1206)                             |
-| R18, R33, R37, R40, R54, R60, R61, R64 |     8 | 10k I Q 5% resistors (0805)                                |
-| R19, R20                               |     2 | 33.2 I Q 1% resistors (0805)                               |
-| R21, R22, R25, R26, R31, R32           |     6 | 1.5k I Q 5% resistors (0805)                               |
-| R23, R24, R46, R52                     |     4 | 1k I Q 5% resistors (0805)                                 |
-| R27, R28, R29, R30, R62, R63           |     6 | 510 I Q 5% resistors (0805)                                |
-| R34                                    |     1 | 169k I Q 1% resistor (0805)                                |
-| R35, R38, R41                          |     3 | 75 I Q 5% resistors (0805)                                 |
-| R36                                    |     1 | 80.6k I Q 1% resistor (0805)                               |
-| R42                                    |     1 | 16k I Q 5% resistor (0805)                                 |
-| R43, R47, R48                          |     3 | 300k I Q 5% resistors (0805)                               |
-| R44, R45                               |     2 | 100k I Q 5% resistors (0805)                               |
-| R49, R58                               |     2 | 51k I Q 5% resistors (0805)                                |
-| R50                                    |     1 | 2.2M I Q 1% resistor (0805)                                |
-| R51, R55, R56                          |     3 | 10k I Q 0.1% resistors (1206) Vishay/Dale TNPW120610K0BEEN |
-| R53                                    |     1 | 390k I Q 5% resistor (0805)                                |
-| R57                                    |     1 | 200k I Q 5% resistor (0805)                                |
-| R59                                    |     1 | 20 I Q 5% resistor (0805)                                  |
-| SW1                                    |     1 | 3-pole, 4-position rotary switch                           |
-| SW2                                    |     1 | Right-angle slide switch                                   |
-| SW3                                    |     1 | Side-mount pushbutton switch (SMD)                         |
-| TP1, TP6                               |     2 | Red test points (through hole)                             |
-| TP2-TP5, TP10-TP21                     |     0 | Not installed, test points                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R6 | 1 | 10M I Q 1% resistor (1206) |
+| R7 | 1 | 1.10M I Q 1% resistor (0805) |
+| R8 | 1 | 100k I Q 1% resistor (0805) |
+| R9 | 1 | 10k I Q 1% resistor (0805) |
+| R10 | 1 | 1k I Q 1% resistor (0805) |
+| R11, R12, R39 | 3 | 249k I Q 1% resistors (0805) |
+| R13 | 1 | 1 I Q 1%, 1/2W resistor (2010) |
+| R14 | 1 | 1.00M I Q 1% resistor (0805) |
+| R15 | 1 | 1.20M I Q 1% resistor (0805) |
+| R16, R17 | 2 | 301k I Q 0.1% resistors (1206) |
+| R18, R33, R37, R40, R54, R60, R61, R64 | 8 | 10k I Q 5% resistors (0805) |
+| R19, R20 | 2 | 33.2 I Q 1% resistors (0805) |
+| R21, R22, R25, R26, R31, R32 | 6 | 1.5k I Q 5% resistors (0805) |
+| R23, R24, R46, R52 | 4 | 1k I Q 5% resistors (0805) |
+| R27, R28, R29, R30, R62, R63 | 6 | 510 I Q 5% resistors (0805) |
+| R34 | 1 | 169k I Q 1% resistor (0805) |
+| R35, R38, R41 | 3 | 75 I Q 5% resistors (0805) |
+| R36 | 1 | 80.6k I Q 1% resistor (0805) |
+| R42 | 1 | 16k I Q 5% resistor (0805) |
+| R43, R47, R48 | 3 | 300k I Q 5% resistors (0805) |
+| R44, R45 | 2 | 100k I Q 5% resistors (0805) |
+| R49, R58 | 2 | 51k I Q 5% resistors (0805) |
+| R50 | 1 | 2.2M I Q 1% resistor (0805) |
+| R51, R55, R56 | 3 | 10k I Q 0.1% resistors (1206) Vishay/Dale TNPW120610K0BEEN |
+| R53 | 1 | 390k I Q 5% resistor (0805) |
+| R57 | 1 | 200k I Q 5% resistor (0805) |
+| R59 | 1 | 20 I Q 5% resistor (0805) |
+| SW1 | 1 | 3-pole, 4-position rotary switch |
+| SW2 | 1 | Right-angle slide switch |
+| SW3 | 1 | Side-mount pushbutton switch (SMD) |
+| TP1, TP6 | 2 | Red test points (through hole) |
+| TP2-TP5, TP10-TP21 | 0 | Not installed, test points |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -126,31 +126,31 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| U1            |     1 | 3¾-digit digital multimeter (44 PLCC) Maxim MAX134CQH+                 |
-| U2            |     1 | 1.25V voltage reference (8 SO) Maxim MAX6190BESA+                      |
-| U3            |     1 | Low-power LCD microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+         |
-| U4            |     0 | Not installed                                                          |
-| U5            |     1 | Octal level translator (20 TSSOP) Maxim MAX3002EUP+                    |
-| U6            |     1 | Quad level translator (14 TSSOP) Maxim MAX3377EEUD+                    |
-| U7            |     1 | 3.3V regulator with reset (6 SOT23) Maxim MAX6349TLUT+                 |
-| U8, U9, U11   |     3 | Dual phototransistor optocouplers (8 SO) Vishay Semiconductors ILD217T |
-| U10           |     1 | USB controller (32 LQFP) Maxim MAX3420EECJ+                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | 3¾-digit digital multimeter (44 PLCC) Maxim MAX134CQH+ |
+| U2 | 1 | 1.25V voltage reference (8 SO) Maxim MAX6190BESA+ |
+| U3 | 1 | Low-power LCD microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U4 | 0 | Not installed |
+| U5 | 1 | Octal level translator (20 TSSOP) Maxim MAX3002EUP+ |
+| U6 | 1 | Quad level translator (14 TSSOP) Maxim MAX3377EEUD+ |
+| U7 | 1 | 3.3V regulator with reset (6 SOT23) Maxim MAX6349TLUT+ |
+| U8, U9, U11 | 3 | Dual phototransistor optocouplers (8 SO) Vishay Semiconductors ILD217T |
+| U10 | 1 | USB controller (32 LQFP) Maxim MAX3420EECJ+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corporation                        | 843-946-0238 | www.avx.com                 |
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
-| CUI Inc.                               | 503-612-2300 | www.cui.com                 |
-| ECS, Inc. International                | 800-237-1401 | www.ecsxtal.com             |
-| KEMET Corp.                            | 864-963-6300 | www.kemet.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avx.com |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| CUI Inc. | 503-612-2300 | www.cui.com |
+| ECS, Inc. International | 800-237-1401 | www.ecsxtal.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
-| WIMA                                   | 914-347-2474 | www.wima.com                |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
+| WIMA | 914-347-2474 | www.wima.com |
 
 Note: Indicate that you are using the MAX134 when contacting these component suppliers.
 
@@ -160,30 +160,30 @@ Note: Indicate that you are using the MAX134 when contacting these component sup
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    3
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                      |
-|---------------|-------|------------------------------------------------------------------|
-| U12           |     1 | Switched capacitor voltage inverter (5 SOT23) Maxim MAX828EUK+   |
-| U13           |     1 | Quad op amp (14 SO) Maxim MAX4164ESD+                            |
-| U14, U15      |     2 | Dual op amp (10 F MAX M ) Maxim MAX9913EUB+                      |
-| Y1            |     1 | 32kHz (12.5pF load) crystal (SMD) ECS, Inc. ECS-.327-12.5-17X-TR |
-| Y2            |     1 | 8MHz resonator (SMD) AVX Corp. PBRC-8.00HR                       |
-| Y3            |     1 | 32kHz (6pF load) crystal (SMD) ECS, Inc. ECS-.327-6-17X-TR       |
-| Y4            |     1 | 12MHz resonator (SMD) AVX Corp. PBRC-12.00HR                     |
-| -             |     6 | Shunts (JU1-JU6)                                                 |
-| -             |     1 | Pointer knob for SW1                                             |
-| -             |     1 | USB high-speed A-to-B cable, 6ft                                 |
-| -             |     1 | PCB: MAX134 EVALUATION KIT#                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U12 | 1 | Switched capacitor voltage inverter (5 SOT23) Maxim MAX828EUK+ |
+| U13 | 1 | Quad op amp (14 SO) Maxim MAX4164ESD+ |
+| U14, U15 | 2 | Dual op amp (10 F MAX M ) Maxim MAX9913EUB+ |
+| Y1 | 1 | 32kHz (12.5pF load) crystal (SMD) ECS, Inc. ECS-.327-12.5-17X-TR |
+| Y2 | 1 | 8MHz resonator (SMD) AVX Corp. PBRC-8.00HR |
+| Y3 | 1 | 32kHz (6pF load) crystal (SMD) ECS, Inc. ECS-.327-6-17X-TR |
+| Y4 | 1 | 12MHz resonator (SMD) AVX Corp. PBRC-12.00HR |
+| - | 6 | Shunts (JU1-JU6) |
+| - | 1 | Pointer knob for SW1 |
+| - | 1 | USB high-speed A-to-B cable, 6ft |
+| - | 1 | PCB: MAX134 EVALUATION KIT# |
 
 ## MAX134 Evaluation Kit
 
 ## MAX134 EV Kit Files
 
-| FILE          | DESCRIPTION                          |
-|---------------|--------------------------------------|
-| INSTALL.EXE   | Installs the EV kit on your computer |
-| MAX134.EXE    | Application program                  |
-| UNINSTALL.INI | Uninstalls the EV kit software       |
-| 134MAXQ.ZIP   | MAXQ2000 source code                 |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit on your computer |
+| MAX134.EXE | Application program |
+| UNINSTALL.INI | Uninstalls the EV kit software |
+| 134MAXQ.ZIP | MAXQ2000 source code |
 
 ## Quick Start
 
@@ -205,20 +205,20 @@ Note: Batteries must be used to power the MAX134 EV kit. Replacing the batteries
 
 ## Table 1. Jumper Functions (JU1-JU6)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                              |
-|----------|------------------|----------------------------------------------------------|
-| JU1      | 1-2*             | MAX134 VREF = 545mV                                      |
-| JU1      | 2-3              | MAX134 VREF is determined by potentiometer R4            |
-| JU2      | 1-2*             | Normal battery connection                                |
-| JU2      | Open             | Place an ammeter across JU2 to measure battery current   |
-| JU3      | 1-2*             | Configuration for 3 AA batteries (MAX828 input to BATT+) |
-| JU3      | Open             | Configuration for 9V battery (MAX828 disconnected)       |
-| JU4      | 1-2*             | Configuration for 3 AA batteries (V- to MAX828 output)   |
-| JU4      | 2-3              | Configuration for 9V battery (V- connected to BATT-)     |
-| JU5      | 1-2*             | Normal operation                                         |
-| JU5      | Open             | Remove when measuring battery current                    |
-| JU6      | 1-2*             | Normal operation                                         |
-| JU6      | Open             | Remove when measuring battery current                    |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | MAX134 VREF = 545mV |
+| JU1 | 2-3 | MAX134 VREF is determined by potentiometer R4 |
+| JU2 | 1-2* | Normal battery connection |
+| JU2 | Open | Place an ammeter across JU2 to measure battery current |
+| JU3 | 1-2* | Configuration for 3 AA batteries (MAX828 input to BATT+) |
+| JU3 | Open | Configuration for 9V battery (MAX828 disconnected) |
+| JU4 | 1-2* | Configuration for 3 AA batteries (V- to MAX828 output) |
+| JU4 | 2-3 | Configuration for 9V battery (V- connected to BATT-) |
+| JU5 | 1-2* | Normal operation |
+| JU5 | Open | Remove when measuring battery current |
+| JU6 | 1-2* | Normal operation |
+| JU6 | Open | Remove when measuring battery current |
 
 4      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -303,11 +303,11 @@ The  last  values  written  to  the  MAX134  input  registers ( Input Register 0
 
 Table 2. Optional Battery Configuration
 
-| BATTERY          | SHUNT POSITION   | SHUNT POSITION   | TYPICAL BATTERY CURRENT (mA)   | TYPICAL BATTERY CURRENT (mA)   |
-|------------------|------------------|------------------|--------------------------------|--------------------------------|
-|                  | JU3              | JU4              | WITHOUT A PC                   | WITH A PC                      |
-| Three 1.5V cells | 1-2              | 1-2              | 8.5                            | 24                             |
-| One 9V cell      | Open             | 2-3              | 4.5                            | 12                             |
+| BATTERY | SHUNT POSITION | SHUNT POSITION | TYPICAL BATTERY CURRENT (mA) | TYPICAL BATTERY CURRENT (mA) |
+| - | - | - | - | - |
+|  | JU3 | JU4 | WITHOUT A PC | WITH A PC |
+| Three 1.5V cells | 1-2 | 1-2 | 8.5 | 24 |
+| One 9V cell | Open | 2-3 | 4.5 | 12 |
 
 6      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -491,8 +491,8 @@ Figure 7. MAX134 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 04/10           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 04/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

@@ -7,25 +7,25 @@ The MAX3863 EV kit contains two circuits, one for electrical evaluation and one 
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-444-2863 | 843-626-3123 |
-| EFJohnson  | 402-474-4800 | 402-474-4858 |
-| Murata     | 415-964-6321 | 415-964-8165 |
-| Venkel     | 800-950-8365 | 512-794-0087 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-444-2863 | 843-626-3123 |
+| EFJohnson | 402-474-4800 | 402-474-4858 |
+| Murata | 415-964-6321 | 415-964-8165 |
+| Venkel | 800-950-8365 | 512-794-0087 |
 
 Note: Please indicate that you are using the MAX3863 when contacting these component suppliers.
 
-| DESIGNATION                                 |   QTY | DESCRIPTION                                                                                                            |
-|---------------------------------------------|-------|------------------------------------------------------------------------------------------------------------------------|
-| C15, C16, C25, C26, C29, C31, C32, C37, C45 |     9 | 0.01µF ± 10%, 10V ceramic capacitors (0402)                                                                            |
-| C18, C21, C23, C24, C27, C28                |     6 | 0.1µF ± 10%, 10V ceramic capacitors (0402)                                                                             |
-| C30                                         |     1 | 470pF ± 10%, 10V ceramic capacitors (0402)                                                                             |
-| C35                                         |     1 | 0.015µF ± 10V, 10% ceramic capacitor (0402)                                                                            |
-| C40                                         |     1 | 10µF ± 10%, 10V tantalum capacitor, case B                                                                             |
-| C41                                         |     1 | 0.01µF ± 10%, 10V ceramic capacitor (0603)                                                                             |
-| D3                                          |     1 | LED red T1 pkg Digi-Key P363-ND                                                                                        |
-| J5-J8                                       |     4 | SMA connectors, edge mount, round contacts EFJohnson 142-0701-801 Note: Cut center pin to approximately 1/16in length. |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C15, C16, C25, C26, C29, C31, C32, C37, C45 | 9 | 0.01µF ± 10%, 10V ceramic capacitors (0402) |
+| C18, C21, C23, C24, C27, C28 | 6 | 0.1µF ± 10%, 10V ceramic capacitors (0402) |
+| C30 | 1 | 470pF ± 10%, 10V ceramic capacitors (0402) |
+| C35 | 1 | 0.015µF ± 10V, 10% ceramic capacitor (0402) |
+| C40 | 1 | 10µF ± 10%, 10V tantalum capacitor, case B |
+| C41 | 1 | 0.01µF ± 10%, 10V ceramic capacitor (0603) |
+| D3 | 1 | LED red T1 pkg Digi-Key P363-ND |
+| J5-J8 | 4 | SMA connectors, edge mount, round contacts EFJohnson 142-0701-801 Note: Cut center pin to approximately 1/16in length. |
 
 - ♦ Fully Assembled and Tested
 - ♦ 3.3V Operation
@@ -35,22 +35,22 @@ Note: Please indicate that you are using the MAX3863 when contacting these compo
 
 ## Ordering Information
 
-| PART         | TEMP RANGE     | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX3863EVKIT | -40°C to +85°C | 32 QFN       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3863EVKIT | -40°C to +85°C | 32 QFN |
 
 ## Electrical Component List
 
-| DESIGNATION                           |   QTY | DESCRIPTION                                                   |
-|---------------------------------------|-------|---------------------------------------------------------------|
-| J9                                    |     1 | SMA connector, edge mount, tab contact EFJohnson 142-0701-851 |
-| JU4                                   |     1 | 4-pin header, 0.1in center Digi-Key S1012-36-ND               |
-| JU4, JU7, JU9, JU10, JU12, JU16, JU19 |     7 | Shunts Digi-Key S9000-ND                                      |
-| JU7, JU12, JU16, JU19                 |     4 | 2-pin headers, 0.1in centers Digi-Key S1012-36-ND             |
-| JU8, JU11, JU13, JU14, JU17, JU18     |     6 | Open                                                          |
-| JU9, JU10                             |     2 | 3-pin headers, 0.1in centers Digi-Key S1012-36-ND             |
-| L7, L12                               |     2 | 33µH inductors (0805) Toko FSLB2520-330K                      |
-| L9                                    |     1 | 1.2µH inductor Coilcraft 1008CS-122XKBC                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J9 | 1 | SMA connector, edge mount, tab contact EFJohnson 142-0701-851 |
+| JU4 | 1 | 4-pin header, 0.1in center Digi-Key S1012-36-ND |
+| JU4, JU7, JU9, JU10, JU12, JU16, JU19 | 7 | Shunts Digi-Key S9000-ND |
+| JU7, JU12, JU16, JU19 | 4 | 2-pin headers, 0.1in centers Digi-Key S1012-36-ND |
+| JU8, JU11, JU13, JU14, JU17, JU18 | 6 | Open |
+| JU9, JU10 | 2 | 3-pin headers, 0.1in centers Digi-Key S1012-36-ND |
+| L7, L12 | 2 | 33µH inductors (0805) Toko FSLB2520-330K |
+| L9 | 1 | 1.2µH inductor Coilcraft 1008CS-122XKBC |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -64,78 +64,78 @@ Features
 
 ## Electrical Component List (continued)
 
-| DESIGNATION                                                 |   QTY | DESCRIPTION                                                                                                                                                   |
-|-------------------------------------------------------------|-------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| L10, L11                                                    |     2 | 2µH inductors (0603) Murata BLM18AG601SN1                                                                                                                     |
-| Q2                                                          |     1 | PNP XSTR Zetex FMMT591                                                                                                                                        |
-| R4, R5, R26, R28, R37, R42                                  |     6 | Open                                                                                                                                                          |
-| R12, R13, R43                                               |     3 | 100k Ω variable resistors Bourns 3296                                                                                                                         |
-| R17                                                         |     1 | 200 Ω ± 1% resistor (0603)                                                                                                                                    |
-| R22                                                         |     1 | 49.9 Ω ± 1% resistor (0402)                                                                                                                                   |
-| R23, R25                                                    |     2 | Open (0402)                                                                                                                                                   |
-| R29                                                         |     1 | 3.92k Ω ± 1% resistor (0402)                                                                                                                                  |
-| R30, R31                                                    |     2 | 100 Ω ± 1% resistors (0603)                                                                                                                                   |
-| R32                                                         |     1 | 499 Ω ± 1% resistor (0402)                                                                                                                                    |
-| R33, R40                                                    |     2 | 0 Ω resistors (0402)                                                                                                                                          |
-| R34                                                         |     1 | 1.5k Ω ± 1% resistor (0402)                                                                                                                                   |
-| R38                                                         |     1 | 10k Ω ± 1% resistor (0402)                                                                                                                                    |
-| R41                                                         |     1 | Open, variable resistor                                                                                                                                       |
-| R46                                                         |     1 | 15 Ω ± 1% resistor (0603)                                                                                                                                     |
-| R47                                                         |     1 | 604 Ω ± 1% resistor (0603)                                                                                                                                    |
-| R51                                                         |     1 | 24.9 Ω ± 1% resistor (0402)                                                                                                                                   |
-| TP2, TP3, TP8, TP10-TP13, TP17, TP18, TP20-TP28, TP31, TP32 |    20 | Test points Digi-Key 5000K-ND                                                                                                                                 |
-| U2                                                          |     1 | MAX3863EGJ 32-pin QFN Note: U1 has an exposed pad, which requires that it be solder attached to the circuit board to ensure proper functionality of the part. |
-| U3                                                          |     1 | MAX495ESA 8-pin SO                                                                                                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L10, L11 | 2 | 2µH inductors (0603) Murata BLM18AG601SN1 |
+| Q2 | 1 | PNP XSTR Zetex FMMT591 |
+| R4, R5, R26, R28, R37, R42 | 6 | Open |
+| R12, R13, R43 | 3 | 100k Ω variable resistors Bourns 3296 |
+| R17 | 1 | 200 Ω ± 1% resistor (0603) |
+| R22 | 1 | 49.9 Ω ± 1% resistor (0402) |
+| R23, R25 | 2 | Open (0402) |
+| R29 | 1 | 3.92k Ω ± 1% resistor (0402) |
+| R30, R31 | 2 | 100 Ω ± 1% resistors (0603) |
+| R32 | 1 | 499 Ω ± 1% resistor (0402) |
+| R33, R40 | 2 | 0 Ω resistors (0402) |
+| R34 | 1 | 1.5k Ω ± 1% resistor (0402) |
+| R38 | 1 | 10k Ω ± 1% resistor (0402) |
+| R41 | 1 | Open, variable resistor |
+| R46 | 1 | 15 Ω ± 1% resistor (0603) |
+| R47 | 1 | 604 Ω ± 1% resistor (0603) |
+| R51 | 1 | 24.9 Ω ± 1% resistor (0402) |
+| TP2, TP3, TP8, TP10-TP13, TP17, TP18, TP20-TP28, TP31, TP32 | 20 | Test points Digi-Key 5000K-ND |
+| U2 | 1 | MAX3863EGJ 32-pin QFN Note: U1 has an exposed pad, which requires that it be solder attached to the circuit board to ensure proper functionality of the part. |
+| U3 | 1 | MAX495ESA 8-pin SO |
 
 ## Optical Component List
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                                                                                         |
-|-------------------------------|-------|---------------------------------------------------------------------------------------------------------------------|
-| C1-C5, C9, C14, C17, C33, C38 |    10 | 0.01µF ± 10%, 10V ceramic capacitors (0402)                                                                         |
-| C6                            |     1 | 0.015µF ± 10%, 10V ceramic capacitor (0402)                                                                         |
-| C7, C10-C13                   |     5 | 0.1µF ± 10%, 10V ceramic capacitors (0402)                                                                          |
-| C8                            |     1 | 470pF ± 10%, 10V ceramic capacitor (0402)                                                                           |
-| C19                           |     1 | 10µF ± 10%, 10V tantalum capacitor, case B                                                                          |
-| C20, C22                      |     2 | 0.01µF ± 10%, 10V ceramic capacitors (0603)                                                                         |
-| C34                           |     1 | 1pF ± 10%, 10V ceramic capacitor (0201)                                                                             |
-| C36                           |     1 | 100pF ± 5%, 10V ceramic capacitor (0603)                                                                            |
-| D1                            |     1 | LED, red T1 pkg Digi-Key 363-ND                                                                                     |
-| D2                            |     1 | Laser diode, not included                                                                                           |
-| J1-J4                         |     4 | SMA connectors, edge mount, round contact EFJohnson 142-0701-801 Note: Cut center pin to approximately 1/16in long. |
-| JU1, JU2                      |     2 | 3-pin headers, 0.1in centers Digi-Key S1012-36-ND                                                                   |
-| JU1, JU2, JU3, JU15           |     4 | Shunts Digi-Key S9000-ND                                                                                            |
-| JU3                           |     1 | 4-pin header, 0.1in center Digi-Key S1012-36-ND                                                                     |
-| JU15                          |     1 | 2-pin header, 0.1in center Digi-Key S1012-36-ND                                                                     |
-| L1                            |     1 | 33µH inductor (0805) Toko FSLB2520-330K                                                                             |
-| L2, L5, L6                    |     3 | 2µH inductors (0603) Murata BLM18HG601SN1                                                                           |
-| L4                            |     1 | 1.2µH inductor (1008) Coilcraft 1008CS-122XKBC                                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C5, C9, C14, C17, C33, C38 | 10 | 0.01µF ± 10%, 10V ceramic capacitors (0402) |
+| C6 | 1 | 0.015µF ± 10%, 10V ceramic capacitor (0402) |
+| C7, C10-C13 | 5 | 0.1µF ± 10%, 10V ceramic capacitors (0402) |
+| C8 | 1 | 470pF ± 10%, 10V ceramic capacitor (0402) |
+| C19 | 1 | 10µF ± 10%, 10V tantalum capacitor, case B |
+| C20, C22 | 2 | 0.01µF ± 10%, 10V ceramic capacitors (0603) |
+| C34 | 1 | 1pF ± 10%, 10V ceramic capacitor (0201) |
+| C36 | 1 | 100pF ± 5%, 10V ceramic capacitor (0603) |
+| D1 | 1 | LED, red T1 pkg Digi-Key 363-ND |
+| D2 | 1 | Laser diode, not included |
+| J1-J4 | 4 | SMA connectors, edge mount, round contact EFJohnson 142-0701-801 Note: Cut center pin to approximately 1/16in long. |
+| JU1, JU2 | 2 | 3-pin headers, 0.1in centers Digi-Key S1012-36-ND |
+| JU1, JU2, JU3, JU15 | 4 | Shunts Digi-Key S9000-ND |
+| JU3 | 1 | 4-pin header, 0.1in center Digi-Key S1012-36-ND |
+| JU15 | 1 | 2-pin header, 0.1in center Digi-Key S1012-36-ND |
+| L1 | 1 | 33µH inductor (0805) Toko FSLB2520-330K |
+| L2, L5, L6 | 3 | 2µH inductors (0603) Murata BLM18HG601SN1 |
+| L4 | 1 | 1.2µH inductor (1008) Coilcraft 1008CS-122XKBC |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ## Optical Component List (continued)
 
-| DESIGNATION                                           |   QTY | DESCRIPTION                                                                                                                                              |
-|-------------------------------------------------------|-------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| R1                                                    |     1 | 499 Ω ± 1% resistor (0402)                                                                                                                               |
-| R2, R3                                                |     2 | 2k Ω ± 1% resistors (0603)                                                                                                                               |
-| R6, R14, R16                                          |     3 | 100k Ω variable resistors Bourns 3296W                                                                                                                   |
-| R7, R15                                               |     2 | 0 Ω resistors (0402)                                                                                                                                     |
-| R8                                                    |     1 | Open, variable resistor                                                                                                                                  |
-| R9                                                    |     1 | 82 Ω ± 5% resistor (0201)                                                                                                                                |
-| R18                                                   |     1 | 200 Ω ± 1% resistor (0603)                                                                                                                               |
-| R19                                                   |     1 | 2k Ω ± 1% resistor (0402)                                                                                                                                |
-| R20                                                   |     1 | 20 Ω ± 1% resistor (0402)                                                                                                                                |
-| R21                                                   |     1 | 10k Ω ± 1% resistor (0402)                                                                                                                               |
-| R24                                                   |     1 | 3.92k Ω ± 1% resistor (0402)                                                                                                                             |
-| R27                                                   |     1 | 24.9 Ω ± 1% resistor (0402)                                                                                                                              |
-| R36                                                   |     1 | Open (0402)                                                                                                                                              |
-| R39, R45                                              |     2 | 100 Ω ± 1% resistors (0603)                                                                                                                              |
-| R48                                                   |     1 | 1.5k Ω ± 1% resistor (0402)                                                                                                                              |
-| TP1, TP4-TP7, TP9, TP14, TP15, TP16, TP19, TP29, TP30 |    12 | Test points Digi-Key 5000K-ND                                                                                                                            |
-| U1                                                    |     1 | MAX3863EGJ 32QFN Note: U1 has an exposed pad, which requires that it be solder attached to the circuit board to ensure proper functionality of the part. |
-| None                                                  |     1 | MAX3863 evaluation circuit board, rev B                                                                                                                  |
-| None                                                  |     1 | MAX3863 EV kit data sheet                                                                                                                                |
-| None                                                  |     1 | MAX3863EGJ data sheet                                                                                                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 499 Ω ± 1% resistor (0402) |
+| R2, R3 | 2 | 2k Ω ± 1% resistors (0603) |
+| R6, R14, R16 | 3 | 100k Ω variable resistors Bourns 3296W |
+| R7, R15 | 2 | 0 Ω resistors (0402) |
+| R8 | 1 | Open, variable resistor |
+| R9 | 1 | 82 Ω ± 5% resistor (0201) |
+| R18 | 1 | 200 Ω ± 1% resistor (0603) |
+| R19 | 1 | 2k Ω ± 1% resistor (0402) |
+| R20 | 1 | 20 Ω ± 1% resistor (0402) |
+| R21 | 1 | 10k Ω ± 1% resistor (0402) |
+| R24 | 1 | 3.92k Ω ± 1% resistor (0402) |
+| R27 | 1 | 24.9 Ω ± 1% resistor (0402) |
+| R36 | 1 | Open (0402) |
+| R39, R45 | 2 | 100 Ω ± 1% resistors (0603) |
+| R48 | 1 | 1.5k Ω ± 1% resistor (0402) |
+| TP1, TP4-TP7, TP9, TP14, TP15, TP16, TP19, TP29, TP30 | 12 | Test points Digi-Key 5000K-ND |
+| U1 | 1 | MAX3863EGJ 32QFN Note: U1 has an exposed pad, which requires that it be solder attached to the circuit board to ensure proper functionality of the part. |
+| None | 1 | MAX3863 evaluation circuit board, rev B |
+| None | 1 | MAX3863 EV kit data sheet |
+| None | 1 | MAX3863EGJ data sheet |
 
 ## Quick Start
 
@@ -158,10 +158,10 @@ The MAX3863 EV kit contains two circuits, one for electrical  evaluation  and on
 - 9) Attach a high-speed oscilloscope with 50 Ω inputs to J9.
 - 10) The bias current can be measured by:
 
-| INPUT VOLTAGE RANGE               | INPUT VOLTAGE RANGE        |
-|-----------------------------------|----------------------------|
-| Peak-to-peak differential voltage | 200mV to 1600mV            |
-| Instantaneous voltage             | V CC - 1.5V to V CC + 0.5V |
+| INPUT VOLTAGE RANGE | INPUT VOLTAGE RANGE |
+| - | - |
+| Peak-to-peak differential voltage | 200mV to 1600mV |
+| Instantaneous voltage | V CC - 1.5V to V CC + 0.5V |
 
 <!-- formula-not-decoded -->
 
@@ -195,10 +195,10 @@ Note: When performing the following resistance checks, manually set the ohmmeter
 - 10) Power up the board with a +3.3V supply.
 - 11) Adjust R16 until the desired optical amplitude is achieved. Optical amplitude can be observed on an oscilloscope connected to an optical/electrical converter. If  the  signal  clips,  the  bias  current  might need  to  be  increased.  Refer  to  the Design Procedure section of the MAX3863 data sheet to set the modulation compensation factor.
 
-| INPUT VOLTAGE RANGE               | INPUT VOLTAGE RANGE        |
-|-----------------------------------|----------------------------|
-| Peak-to-peak differential voltage | 200mV to 1600mV            |
-| Instantaneous voltage             | V CC - 1.5V to V CC + 0.5V |
+| INPUT VOLTAGE RANGE | INPUT VOLTAGE RANGE |
+| - | - |
+| Peak-to-peak differential voltage | 200mV to 1600mV |
+| Instantaneous voltage | V CC - 1.5V to V CC + 0.5V |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -208,17 +208,17 @@ Note: When performing the following resistance checks, manually set the ohmmeter
 
 ## Adjustment and Control Descriptions (see Quick Start first)
 
-| COMPONENT   | COMPONENT   | NAME                    | FUNCTION                                                                                                                                                     |
-|-------------|-------------|-------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ELECTRICAL  | OPTICAL     |                         |                                                                                                                                                              |
-| D3          | D1          | FAIL INDICATOR          | The LED goes out if the monitor diode current is equal to its set point. If I BIAS reaches I BIASMAX before I MD reaches its set point, the LED lights.      |
-| JU4         | JU3         | MODULATION COMPENSATION | Controls the amount of I MOD that is proportional to I BIAS . Remove to make I MOD independent. Refer to the MAX3863 data sheet.                             |
-| JU9         | JU1         | OUTPUT ENABLE           | Enables/disables the current outputs. Shunt to ground for normal operation. Remove to switch modulation and bias outputs off.                                |
-| JU10        | JU2         | RETIMING ENABLE         | Enables/disables data retiming. Shunt to ground to enable data retiming. Remove shunt for direct data transmission.                                          |
-| JU16        | JU15        | APC LOOP ENABLE         | Install to set I BIASMAX . Remove to enable APC loop.                                                                                                        |
-| R12         | R14         | BIAS ADJUST             | Adjusts laser bias current.                                                                                                                                  |
-| R13         | R16         | MOD ADJUST              | Adjusts laser modulation current.                                                                                                                            |
-| R43         | R6          | APC SET POINT ADJUST    | Adjusts monitor diode set-point current. When the APC loop is enabled, the bias current increases until the monitor diode current is equal to its set point. |
+| COMPONENT | COMPONENT | NAME | FUNCTION |
+| - | - | - | - |
+| ELECTRICAL | OPTICAL |  |  |
+| D3 | D1 | FAIL INDICATOR | The LED goes out if the monitor diode current is equal to its set point. If I BIAS reaches I BIASMAX before I MD reaches its set point, the LED lights. |
+| JU4 | JU3 | MODULATION COMPENSATION | Controls the amount of I MOD that is proportional to I BIAS . Remove to make I MOD independent. Refer to the MAX3863 data sheet. |
+| JU9 | JU1 | OUTPUT ENABLE | Enables/disables the current outputs. Shunt to ground for normal operation. Remove to switch modulation and bias outputs off. |
+| JU10 | JU2 | RETIMING ENABLE | Enables/disables data retiming. Shunt to ground to enable data retiming. Remove shunt for direct data transmission. |
+| JU16 | JU15 | APC LOOP ENABLE | Install to set I BIASMAX . Remove to enable APC loop. |
+| R12 | R14 | BIAS ADJUST | Adjusts laser bias current. |
+| R13 | R16 | MOD ADJUST | Adjusts laser modulation current. |
+| R43 | R6 | APC SET POINT ADJUST | Adjusts monitor diode set-point current. When the APC loop is enabled, the bias current increases until the monitor diode current is equal to its set point. |
 
 <!-- image -->
 

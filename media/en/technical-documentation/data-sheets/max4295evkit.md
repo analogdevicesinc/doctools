@@ -7,22 +7,22 @@ The MAX4295 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Component List
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                                              |
-|---------------------|-------|------------------------------------------------------------------------------------------|
-| C1, C8              |     2 | 0.1 µ F, 16V X7R ceramic caps (0603) Taiyo Yuden EMK107BJ104KA or Murata GRM39X7R104K016 |
-| C2                  |     1 | 150pF, 50V NPO ceramic cap (0603)                                                        |
-| C3                  |     1 | 5pF, 50V NPO ceramic cap (0603)                                                          |
-| C4, C12, C13, C14   |     0 | Not installed                                                                            |
-| C5, C6, C7, C9, C10 |     5 | 1 µ F, 10V X7R ceramic caps (0805) Taiyo Yuden LMK212BJ105KG or Murata GRM40X7R105K010   |
-| C11                 |     1 | 330 µ F, 6.3V POSCAP Sanyo 6TPB330M                                                      |
-| J1                  |     1 | 3.5mm stereo jack                                                                        |
-| J2                  |     1 | 2-position terminal block for speaker                                                    |
-| JU1, JU2, JU3       |     3 | 3-pin jumpers                                                                            |
-| L1, L2              |     2 | 15 µ H inductors Coilcraft DO3316P153 or Coiltronics UP2B-150                            |
-| R1                  |     1 | 10k Ω , thumbwheel potentiometer                                                         |
-| R2, R3              |     2 | 51k Ω ± 5% resistors (0603)                                                              |
-| R4                  |     1 | 100k Ω ± 5% resistor (0603)                                                              |
-| U1                  |     1 | MAX4295EEE (16-pin QSOP)                                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C8 | 2 | 0.1 µ F, 16V X7R ceramic caps (0603) Taiyo Yuden EMK107BJ104KA or Murata GRM39X7R104K016 |
+| C2 | 1 | 150pF, 50V NPO ceramic cap (0603) |
+| C3 | 1 | 5pF, 50V NPO ceramic cap (0603) |
+| C4, C12, C13, C14 | 0 | Not installed |
+| C5, C6, C7, C9, C10 | 5 | 1 µ F, 10V X7R ceramic caps (0805) Taiyo Yuden LMK212BJ105KG or Murata GRM40X7R105K010 |
+| C11 | 1 | 330 µ F, 6.3V POSCAP Sanyo 6TPB330M |
+| J1 | 1 | 3.5mm stereo jack |
+| J2 | 1 | 2-position terminal block for speaker |
+| JU1, JU2, JU3 | 3 | 3-pin jumpers |
+| L1, L2 | 2 | 15 µ H inductors Coilcraft DO3316P153 or Coiltronics UP2B-150 |
+| R1 | 1 | 10k Ω , thumbwheel potentiometer |
+| R2, R3 | 2 | 51k Ω ± 5% resistors (0603) |
+| R4 | 1 | 100k Ω ± 5% resistor (0603) |
+| U1 | 1 | MAX4295EEE (16-pin QSOP) |
 
 <!-- image -->
 
@@ -37,18 +37,18 @@ The MAX4295 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE      | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX4295EVKIT | 0 ° C to +70 ° C | 16 QSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX4295EVKIT | 0 ° C to +70 ° C | 16 QSOP |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
-| Coilcraft   | 847-639-6400 | 847-639-1469 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
 | Coiltronics | 561-241-7876 | 561-241-9339 |
-| Murata      | 814-237-1431 | 814-238-0490 |
-| Sanyo       | 619-661-6835 | 619-661-1055 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| Sanyo | 619-661-6835 | 619-661-1055 |
 | Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
@@ -79,15 +79,15 @@ The MAX4295 EV kit is a mono, switch-mode (Class-D) audio power amplifier. The E
 
 ## Table 1. Jumper Selection
 
-| JUMPER   | JUMPER POSITION   | FUNCTION                                |
-|----------|-------------------|-----------------------------------------|
-| JU1      | 1-2               | Frequency select pin FS2 = VCC.         |
-| JU1      | 2-3*              | Frequency select pin FS2 = GND.         |
-| JU2      | 1-2*              | Frequency select pin FS1 = VCC.         |
-| JU2      | 2-3               | Frequency select pin FS1 = GND.         |
-| JU3      | 1-2*              | SHDN = high. MAX4295 enabled.           |
-| JU3      | 2-3               | SHDN = low. MAX4295 disabled.           |
-| JU3      | Open              | Drive pad SHDN with an external signal. |
+| JUMPER | JUMPER POSITION | FUNCTION |
+| - | - | - |
+| JU1 | 1-2 | Frequency select pin FS2 = VCC. |
+| JU1 | 2-3* | Frequency select pin FS2 = GND. |
+| JU2 | 1-2* | Frequency select pin FS1 = VCC. |
+| JU2 | 2-3 | Frequency select pin FS1 = GND. |
+| JU3 | 1-2* | SHDN = high. MAX4295 enabled. |
+| JU3 | 2-3 | SHDN = low. MAX4295 disabled. |
+| JU3 | Open | Drive pad SHDN with an external signal. |
 
 *Default position.
 
@@ -111,12 +111,12 @@ Jumper JU3 controls the shutdown pin ( SHDN )  on  the MAX4295. See Table 1 for 
 
 Table 2. Frequency Selection
 
-| JU1 (FS2)   | JU2 (FS1)   | FREQUENCY   |
-|-------------|-------------|-------------|
-| 2-3 (GND)   | 2-3 (GND)   | 125kHz      |
-| 2-3 (GND)   | 1-2 (VCC)   | 250kHz      |
-| 1-2 (VCC)   | 2-3 (GND)   | 500kHz      |
-| 1-2 (VCC)   | 1-2 (VCC)   | 1MHz        |
+| JU1 (FS2) | JU2 (FS1) | FREQUENCY |
+| - | - | - |
+| 2-3 (GND) | 2-3 (GND) | 125kHz |
+| 2-3 (GND) | 1-2 (VCC) | 250kHz |
+| 1-2 (VCC) | 2-3 (GND) | 500kHz |
+| 1-2 (VCC) | 1-2 (VCC) | 1MHz |
 
 <!-- image -->
 

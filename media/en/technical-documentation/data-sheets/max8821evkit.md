@@ -7,11 +7,11 @@ The EV kit also includes Windows ® 2000/XP/Vista ® -compatible software that p
 
 The MAX8821 also features a mono Class D audio amplifier with adjustable gain, through the I 2 C interface, from -3dB to +24dB in ten 3dB steps. The I 2 C control interface selects the audio amplifier fixed-frequency mode or spread-spectrum mode, in addition to selecting individual LDO output voltages.
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                                                                                     |
-|-----------------------------|-------|-----------------------------------------------------------------------------------------------------------------|
-| C1, C2, C3, C6, C8, C9, C11 |     7 | 1µF ±10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105K Murata GRM155R60J105K Taiyo Yuden LMK105BJ105K  |
-| C4, C12                     |     2 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1C104K Murata GRM155R61A104K Taiyo Yuden LMK105BJ104K |
-| C5, C7, C10                 |     3 | 2.2µF ±20%, 6.3V X5R ceramic capacitors (0402) Taiyo Yuden JMK105BJ225M                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3, C6, C8, C9, C11 | 7 | 1µF ±10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105K Murata GRM155R60J105K Taiyo Yuden LMK105BJ105K |
+| C4, C12 | 2 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1C104K Murata GRM155R61A104K Taiyo Yuden LMK105BJ104K |
+| C5, C7, C10 | 3 | 2.2µF ±20%, 6.3V X5R ceramic capacitors (0402) Taiyo Yuden JMK105BJ225M |
 
 <!-- image -->
 
@@ -29,58 +29,58 @@ The MAX8821 also features a mono Class D audio amplifier with adjustable gain, t
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8821EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                            |
-|---------------|-------|------------------------------------------------------------------------------------------------------------------------|
-| C13, C15      |     2 | 33,000pF ±10%, 10V X7R ceramic capacitors (0402) Murata GRM155R71A333K Taiyo Yuden EMK105B7333K KEMET C0402C333K8RACTU |
-| C14, C16      |     2 | 68,000pF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1C683K Murata GRM155R61A683K                              |
-| C17           |     1 | 0.15µF ±10%, 6.3V X7R ceramic capacitor (0402) TDK C1005X5R0J154K AVX 04026D154KAT2A                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C13, C15 | 2 | 33,000pF ±10%, 10V X7R ceramic capacitors (0402) Murata GRM155R71A333K Taiyo Yuden EMK105B7333K KEMET C0402C333K8RACTU |
+| C14, C16 | 2 | 68,000pF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1C683K Murata GRM155R61A683K |
+| C17 | 1 | 0.15µF ±10%, 6.3V X7R ceramic capacitor (0402) TDK C1005X5R0J154K AVX 04026D154KAT2A |
 
 Windows and Windows Vista are registered trademarks of Microsoft Corp.
 
 ## MAX8821 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                     |
-|---------------|-------|---------------------------------------------------------------------------------------------------------------------------------|
-| D1-D6         |     6 | White LEDs Nichia NSCW215T                                                                                                      |
-| D7            |     1 | Lumex RGB LED SML-LX3632SISUGSBC                                                                                                |
-| J1            |     1 | 2 x 10 right-angle receptacle Methode M65S-R220-11-01W                                                                          |
-| JU1, JU2, JU3 |     3 | 2-pin headers 1 x 36-pin header, 0.1in centers (comes in 1 x 36-pin strips, cut to fit) Sullins PEC36SAAN Digi-Key S1012E-36-ND |
-| JU4, JU5      |     2 | 3-pin headers 1 x 36-pin header, 0.1in centers (comes in 1 x 36-pin strips, cut to fit) Sullins PEC36SAAN Digi-Key S1012E-36-ND |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1-D6 | 6 | White LEDs Nichia NSCW215T |
+| D7 | 1 | Lumex RGB LED SML-LX3632SISUGSBC |
+| J1 | 1 | 2 x 10 right-angle receptacle Methode M65S-R220-11-01W |
+| JU1, JU2, JU3 | 3 | 2-pin headers 1 x 36-pin header, 0.1in centers (comes in 1 x 36-pin strips, cut to fit) Sullins PEC36SAAN Digi-Key S1012E-36-ND |
+| JU4, JU5 | 2 | 3-pin headers 1 x 36-pin header, 0.1in centers (comes in 1 x 36-pin strips, cut to fit) Sullins PEC36SAAN Digi-Key S1012E-36-ND |
 
 ## Component List (continued)
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                     |
-|---------------|-------|---------------------------------------------------------------------------------------------------------------------------------|
-| JU6, JU7      |     2 | 5-pin headers 1 x 36-pin header, 0.1in centers (comes in 1 x 36-pin strips, cut to fit) Sullins PEC36SAAN Digi-Key S1012E-36-ND |
-| L1, L2        |     2 | 15µH inductors TOKO A916CY-150M (D63CB series)                                                                                  |
-| R1, R2        |     2 | 2.21k Ω ±1% resistors (0402) lead-free                                                                                          |
-| R3, R4        |     2 | 22.1 Ω ±1% resistors (0402) lead-free                                                                                           |
-| U1            |     1 | White LED charge pump (28 thin QFN-EP*) Maxim MAX8821ETI+                                                                       |
-| -             |     1 | CMAXQUSB+ interface module including USB high-speed A-to-B cables, 6ft                                                          |
-| -             |     1 | MAX8821EVKIT+ PCB                                                                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU6, JU7 | 2 | 5-pin headers 1 x 36-pin header, 0.1in centers (comes in 1 x 36-pin strips, cut to fit) Sullins PEC36SAAN Digi-Key S1012E-36-ND |
+| L1, L2 | 2 | 15µH inductors TOKO A916CY-150M (D63CB series) |
+| R1, R2 | 2 | 2.21k Ω ±1% resistors (0402) lead-free |
+| R3, R4 | 2 | 22.1 Ω ±1% resistors (0402) lead-free |
+| U1 | 1 | White LED charge pump (28 thin QFN-EP*) Maxim MAX8821ETI+ |
+| - | 1 | CMAXQUSB+ interface module including USB high-speed A-to-B cables, 6ft |
+| - | 1 | MAX8821EVKIT+ PCB |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corp.                              | 843-448-9411 | www.avxcorp.com             |
-| KEMET Corp.                            | 864-963-6300 | www.kemet.com               |
-| Lumex, Inc.                            | 520-877-8456 | www.lumex.com               |
-| Methode Electronics                    | 708-867-6777 | www.methode.com             |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corp. | 843-448-9411 | www.avxcorp.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
+| Lumex, Inc. | 520-877-8456 | www.lumex.com |
+| Methode Electronics | 708-867-6777 | www.methode.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Nichia Corp.                           | 248-349-9800 | www.nichia.com              |
-| Taiyo Yuden                            | 408-573-4150 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| TOKO America, Inc                      | 408-432-8281 | www.tokoam.com              |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Nichia Corp. | 248-349-9800 | www.nichia.com |
+| Taiyo Yuden | 408-573-4150 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO America, Inc | 408-432-8281 | www.tokoam.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -88,13 +88,13 @@ Indicate that you are using the MAX8821 when contacting these component supplier
 
 ## MAX8821 EV Kit Software Files
 
-| FILE                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX8821.EXE         | Application program                        |
-| FTD2XX.INF          | USB device driver file                     |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX8821.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -199,15 +199,15 @@ Figure 2. Status: EV Kit Operational
 
 ## Table 1. Jumper Settings
 
-| JUMPER   | FUNCTION                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-|----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | Shorts VBATT+ (2.7V to 5.5V) to the anodes of all LEDs (D1-D7). Short JU1 to connect all LEDs to the power supply for normal operation. Open JU1 to disconnect all LEDs from the power supply.                                                                                                                                                                                                                                                                                                                               |
-| JU2      | Short JU2 to directly apply a common-mode audio signal (0.5V to V IN3 - 1.2V) to the IC's noninverting input. Open JU2 to remove the DC bias from the audio input with the AC-coupling capacitor (C2).                                                                                                                                                                                                                                                                                                                       |
-| JU3      | Short JU3 to directly apply a common-mode audio signal (0.5V to V IN3 - 1.2V) to the IC's inverting input. Open JU3 to remove the DC bias from the audio input with the AC-coupling capacitor (C1).                                                                                                                                                                                                                                                                                                                          |
-| JU4      | Connect pins 1 and 2 of JU4 to apply a differential signal to AIN- . Connect pins 2 and 3 to connect AIN- to ground to apply a single-ended audio signal to AIN+. ( Note: JU2 must be open when a single-ended audio signal is applied to AIN+.)                                                                                                                                                                                                                                                                             |
-| JU5      | Connect pins 2 and 3 to connect V DD (1.5V to 5.5V), the I 2 C power supply, to VBATT+ (2.7V to 5.5V). Connect pins 1 and 2 to connect V DD (1.5V to 5.5V) to the I 2 C interface supply voltage with J1.                                                                                                                                                                                                                                                                                                                    |
-| JU6      | Connect the center pin of JU6 to the pin labeled Wto connect a white LED (D5) to the internal current regulator. Connect the center pin of JU6 to the pin labeled R to connect the red LED in the RGB diode (D7) to the internal current regulator. Connect the center pin of JU6 to the pin labeled B to connect the blue LED in the RGB diode (D7) to the internal current regulator. Connect the center pin of JU6 to the pin labeled G to connect the green LED in the RGB diode (D7) to the internal current regulator. |
-| JU7      | Connect the center pin of JU7 to the pin labeled Wto connect a white LED (D6) to the internal current regulator. Connect the center pin of JU7 to the pin labeled R to connect the red LED in the RGB diode (D7) to the internal current regulator. Connect the center pin of JU7 to the pin labeled B to connect the blue LED in the RGB diode (D7) to the internal current regulator. Connect the center pin of JU7 to the pin labeled G to connect the green LED in the RGB diode (D7) to the internal current regulator. |
+| JUMPER | FUNCTION |
+| - | - |
+| JU1 | Shorts VBATT+ (2.7V to 5.5V) to the anodes of all LEDs (D1-D7). Short JU1 to connect all LEDs to the power supply for normal operation. Open JU1 to disconnect all LEDs from the power supply. |
+| JU2 | Short JU2 to directly apply a common-mode audio signal (0.5V to V IN3 - 1.2V) to the IC's noninverting input. Open JU2 to remove the DC bias from the audio input with the AC-coupling capacitor (C2). |
+| JU3 | Short JU3 to directly apply a common-mode audio signal (0.5V to V IN3 - 1.2V) to the IC's inverting input. Open JU3 to remove the DC bias from the audio input with the AC-coupling capacitor (C1). |
+| JU4 | Connect pins 1 and 2 of JU4 to apply a differential signal to AIN- . Connect pins 2 and 3 to connect AIN- to ground to apply a single-ended audio signal to AIN+. ( Note: JU2 must be open when a single-ended audio signal is applied to AIN+.) |
+| JU5 | Connect pins 2 and 3 to connect V DD (1.5V to 5.5V), the I 2 C power supply, to VBATT+ (2.7V to 5.5V). Connect pins 1 and 2 to connect V DD (1.5V to 5.5V) to the I 2 C interface supply voltage with J1. |
+| JU6 | Connect the center pin of JU6 to the pin labeled Wto connect a white LED (D5) to the internal current regulator. Connect the center pin of JU6 to the pin labeled R to connect the red LED in the RGB diode (D7) to the internal current regulator. Connect the center pin of JU6 to the pin labeled B to connect the blue LED in the RGB diode (D7) to the internal current regulator. Connect the center pin of JU6 to the pin labeled G to connect the green LED in the RGB diode (D7) to the internal current regulator. |
+| JU7 | Connect the center pin of JU7 to the pin labeled Wto connect a white LED (D6) to the internal current regulator. Connect the center pin of JU7 to the pin labeled R to connect the red LED in the RGB diode (D7) to the internal current regulator. Connect the center pin of JU7 to the pin labeled B to connect the blue LED in the RGB diode (D7) to the internal current regulator. Connect the center pin of JU7 to the pin labeled G to connect the green LED in the RGB diode (D7) to the internal current regulator. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

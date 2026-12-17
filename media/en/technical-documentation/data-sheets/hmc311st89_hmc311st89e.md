@@ -40,16 +40,16 @@ The  HMC311ST89(E)  is  a  GaAs  InGaP  Heterojunction Bipolar Transistor (HBT) 
 
 ## Electrical Specifications, Vs= 5V, Rbias= 22 Ohm, T A = +25° C
 
-| Parameter                                | Parameter                                              | Min.           | Typ.              | Max.              | Units                |
-|------------------------------------------|--------------------------------------------------------|----------------|-------------------|-------------------|----------------------|
-| Gain                                     | DC - 1.0 GHz 1.0 - 4.0 GHz 4.0 - 6.0 GHz               | 14.0 13.0 12.5 | 16.0 15.0 14.5    |                   | dB dB dB             |
-| Gain Variation Over Temperature          | DC - 2.0 GHz 2.0 - 4.0 GHz 4.0 - 6.0 GHz               |                | 0.004 0.007 0.012 | 0.007 0.012 0.016 | dB/ °C dB/ °C dB/ °C |
-| Return Loss Input / Output               | DC - 2.0 GHz 2.0 - 5.0 GHz 5.0 - 6.0 GHz               |                | 8 7 8             |                   | dB dB dB             |
-| Reverse Isolation                        | DC - 6 GHz                                             |                | 20                |                   | dB                   |
-| Output Power for 1 dB Compression (P1dB) | DC - 2.0 GHz 2.0 - 4.0 GHz 4.0 - 6.0 GHz               | 13.5 12.0 10.0 | 15.5 15.0 13.0    |                   | dBm dBm dBm          |
-| Output Third Order Intercept (IP3)       | DC - 1.0 GHz 1.0 - 2.0 GHz 2.0 - 4.0 GHz 4.0 - 6.0 GHz |                | 31.5 30 27 24     |                   | dBm dBm dBm dBm      |
-| Noise Figure                             | DC - 4 GHz 4.0 - 6.0 GHz                               |                | 4.5 5             |                   | dB                   |
-| Supply Current (Icq)                     | Supply Current (Icq)                                   |                | 55                | 74                | mA                   |
+| Parameter | Parameter | Min. | Typ. | Max. | Units |
+| - | - | - | - | - | - |
+| Gain | DC - 1.0 GHz 1.0 - 4.0 GHz 4.0 - 6.0 GHz | 14.0 13.0 12.5 | 16.0 15.0 14.5 |  | dB dB dB |
+| Gain Variation Over Temperature | DC - 2.0 GHz 2.0 - 4.0 GHz 4.0 - 6.0 GHz |  | 0.004 0.007 0.012 | 0.007 0.012 0.016 | dB/ °C dB/ °C dB/ °C |
+| Return Loss Input / Output | DC - 2.0 GHz 2.0 - 5.0 GHz 5.0 - 6.0 GHz |  | 8 7 8 |  | dB dB dB |
+| Reverse Isolation | DC - 6 GHz |  | 20 |  | dB |
+| Output Power for 1 dB Compression (P1dB) | DC - 2.0 GHz 2.0 - 4.0 GHz 4.0 - 6.0 GHz | 13.5 12.0 10.0 | 15.5 15.0 13.0 |  | dBm dBm dBm |
+| Output Third Order Intercept (IP3) | DC - 1.0 GHz 1.0 - 2.0 GHz 2.0 - 4.0 GHz 4.0 - 6.0 GHz |  | 31.5 30 27 24 |  | dBm dBm dBm dBm |
+| Noise Figure | DC - 4 GHz 4.0 - 6.0 GHz |  | 4.5 5 |  | dB |
+| Supply Current (Icq) | Supply Current (Icq) |  | 55 | 74 | mA |
 
 Note:  Data taken with broadband bias tee on device output.
 
@@ -135,15 +135,15 @@ Additive Phase Noise Vs Offset Frequency, RF Frequency = 2 GHz, RF Input Power =
 
 ## Absolute Maximum Ratings
 
-| Collector Bias Voltage (Vcc)                                 | +7V                  |
-|--------------------------------------------------------------|----------------------|
-| RF Input Power (RFIN)(Vcc = +3.9V)                           | +10 dBm              |
-| Junction Temperature                                         | 150 °C               |
-| Continuous Pdiss (T = 85 °C) (derate 5.21 mW/°C above 85 °C) | 0.34W                |
-| Thermal Resistance (junction to lead)                        | 191 °C/W             |
-| Storage Temperature                                          | -65 to +150 °C       |
-| Operating Temperature                                        | -40 to +85 °C        |
-| ESD Sensitivity (HBM)                                        | Class1A, Passed 250V |
+| Collector Bias Voltage (Vcc) | +7V |
+| - | - |
+| RF Input Power (RFIN)(Vcc = +3.9V) | +10 dBm |
+| Junction Temperature | 150 °C |
+| Continuous Pdiss (T = 85 °C) (derate 5.21 mW/°C above 85 °C) | 0.34W |
+| Thermal Resistance (junction to lead) | 191 °C/W |
+| Storage Temperature | -65 to +150 °C |
+| Operating Temperature | -40 to +85 °C |
+| ESD Sensitivity (HBM) | Class1A, Passed 250V |
 
 ## Outline Drawing
 
@@ -151,10 +151,10 @@ Additive Phase Noise Vs Offset Frequency, RF Frequency = 2 GHz, RF Input Power =
 
 ## Package Information
 
-| Part Number   | Package Body Material                              | Lead Finish   | MSL Rating   | Package Marking [3]   |
-|---------------|----------------------------------------------------|---------------|--------------|-----------------------|
-| HMC311ST89    | Low Stress Injection Molded Plastic                | Sn/Pb Solder  | MSL1 [1]     | 311 XXXX              |
-| HMC311ST89E   | RoHS-compliant Low Stress Injection Molded Plastic | 100% matte Sn | MSL1 [2]     | H311 XXXX             |
+| Part Number | Package Body Material | Lead Finish | MSL Rating | Package Marking [3] |
+| - | - | - | - | - |
+| HMC311ST89 | Low Stress Injection Molded Plastic | Sn/Pb Solder | MSL1 [1] | 311 XXXX |
+| HMC311ST89E | RoHS-compliant Low Stress Injection Molded Plastic | 100% matte Sn | MSL1 [2] | H311 XXXX |
 
 - [1] Max peak reflow temperature of 235 °C
 
@@ -192,11 +192,11 @@ MOLDING COMPOUND MP-180S OR EQUIVALENT.
 
 ## Pin Descriptions
 
-| Pin Number   | Function   | Description                                                            | Interface Schematic   |
-|--------------|------------|------------------------------------------------------------------------|-----------------------|
-| 1            | RFIN       | This pin is DC coupled. An off chip DC blocking capacitor is required. |                       |
-| 3            | RFOUT      | RF output and DC Bias for the output stage.                            |                       |
-| 2, 4         | GND        | These pins and package bottom must be connected to RF/ DC ground.      |                       |
+| Pin Number | Function | Description | Interface Schematic |
+| - | - | - | - |
+| 1 | RFIN | This pin is DC coupled. An off chip DC blocking capacitor is required. |  |
+| 3 | RFOUT | RF output and DC Bias for the output stage. |  |
+| 2, 4 | GND | These pins and package bottom must be connected to RF/ DC ground. |  |
 
 ## Application Circuit
 
@@ -208,11 +208,11 @@ Rbias
 
 ## Recommended Component Values
 
-| Component   | Frequency (MHz)   | Frequency (MHz)   | Frequency (MHz)   | Frequency (MHz)   | Frequency (MHz)   | Frequency (MHz)   | Frequency (MHz)   | Frequency (MHz)   |
-|-------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|
-| Component   | 50                | 900               | 1900              | 2200              | 2400              | 3500              | 5200              | 5800              |
-| L1          | 270 nH            | 56 nH             | 18 nH             | 18 nH             | 15 nH             | 8.2 nH            | 3.3 nH            | 3.3 nH            |
-| C1, C2      | 0.01 µF           | 100 pF            | 100 pF            | 100 pF            | 100 pF            | 100 pF            | 100 pF            | 100 pF            |
+| Component | Frequency (MHz) | Frequency (MHz) | Frequency (MHz) | Frequency (MHz) | Frequency (MHz) | Frequency (MHz) | Frequency (MHz) | Frequency (MHz) |
+| - | - | - | - | - | - | - | - | - |
+| Component | 50 | 900 | 1900 | 2200 | 2400 | 3500 | 5200 | 5800 |
+| L1 | 270 nH | 56 nH | 18 nH | 18 nH | 15 nH | 8.2 nH | 3.3 nH | 3.3 nH |
+| C1, C2 | 0.01 µF | 100 pF | 100 pF | 100 pF | 100 pF | 100 pF | 100 pF | 100 pF |
 
 ## HMC311ST89 / 311ST89E
 
@@ -228,18 +228,18 @@ v05.0223
 
 ## List of Materials for Evaluation PCB 108313  [1]
 
-| Item    | Description                  |
-|---------|------------------------------|
-| J1 - J2 | PCB Mount SMA Connector      |
-| J3 - J4 | DC Pin                       |
-| C1, C2  | Capacitor, 0402 Pkg.         |
-| C3      | 100 pF Capacitor, 0402 Pkg.  |
-| C4      | 1000 pF Capacitor, 0603 Pkg. |
-| C5      | 2.2 µF Capacitor, Tantalum   |
-| R1      | Resistor, 0805 Pkg.          |
-| L1      | Inductor, 0603 Pkg.          |
-| U1      | HMC311ST89(E)                |
-| PCB [2] | 107368 Evaluation PCB        |
+| Item | Description |
+| - | - |
+| J1 - J2 | PCB Mount SMA Connector |
+| J3 - J4 | DC Pin |
+| C1, C2 | Capacitor, 0402 Pkg. |
+| C3 | 100 pF Capacitor, 0402 Pkg. |
+| C4 | 1000 pF Capacitor, 0603 Pkg. |
+| C5 | 2.2 µF Capacitor, Tantalum |
+| R1 | Resistor, 0805 Pkg. |
+| L1 | Inductor, 0603 Pkg. |
+| U1 | HMC311ST89(E) |
+| PCB [2] | 107368 Evaluation PCB |
 
 The  circuit board  used  in  the  final application should  use  RF  circuit  design  techniques.  Signal lines  should  have  50  Ohm  impedance  while  the package ground leads and package bottom should be connected directly to the ground plane similar to that shown. A sufficient number of via holes should be  used  to  connect  the  top  and  bottom  ground planes. The evaluation board should be mounted to an appropriate heat sink. The evaluation circuit board shown is available from Analog Devices upon request.
 

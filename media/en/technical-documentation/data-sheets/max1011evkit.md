@@ -7,28 +7,28 @@ Connectors for power supplies, analog inputs, and digital outputs simplify conne
 
 ## Component List
 
-| DESIGNATION     |   QTY | DESCRIPTION                                      |
-|-----------------|-------|--------------------------------------------------|
-| C1, C3, C5      |     3 | 0.01µF, 10V min, 10% ceramic capacitors          |
-| C2, C7, C8      |     3 | 47pF, 10V min, 5% ceramic capacitors             |
-| C4              |     1 | 0.22µF, 10V min, 10% ceramic capacitor           |
-| C6              |     1 | 5pF, 10V min, 10% ceramic capacitor              |
-| C9, C10         |     2 | 0.1µF, 10V min, 10% ceramic capacitors           |
-| C11, C12        |     2 | 10µF, 10V min, 20% tantalum caps AVX TAJC106K016 |
-| D1              |     1 | Varactor diode M/A-COM MA4ST079CK-287, SOT23     |
-| J1              |     1 | 14-pin connector                                 |
-| JU1, JU2, JU6   |     3 | 0 Ω resistors                                    |
-| JU3, JU4        |     2 | 2-pin headers                                    |
-| JU5             |     1 | 3-pin header                                     |
-| L1              |     1 | 220nH inductor Coilcraft 1008CS-221XKB           |
-| R1              |     1 | 10k Ω , 5% resistor                              |
-| R2, R3          |     2 | 47k Ω , 5% resistors                             |
-| R4, R5          |     2 | 49.9 Ω , 1%resistors                             |
-| U1              |     1 | MAX1011CEG                                       |
-| IN+, IN-        |     2 | BNC connectors                                   |
-| Clock Overdrive |     0 | Not Supplied                                     |
-| None            |     1 | MAX1011 circuit board                            |
-| None            |     1 | Shunt for JU5                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C5 | 3 | 0.01µF, 10V min, 10% ceramic capacitors |
+| C2, C7, C8 | 3 | 47pF, 10V min, 5% ceramic capacitors |
+| C4 | 1 | 0.22µF, 10V min, 10% ceramic capacitor |
+| C6 | 1 | 5pF, 10V min, 10% ceramic capacitor |
+| C9, C10 | 2 | 0.1µF, 10V min, 10% ceramic capacitors |
+| C11, C12 | 2 | 10µF, 10V min, 20% tantalum caps AVX TAJC106K016 |
+| D1 | 1 | Varactor diode M/A-COM MA4ST079CK-287, SOT23 |
+| J1 | 1 | 14-pin connector |
+| JU1, JU2, JU6 | 3 | 0 Ω resistors |
+| JU3, JU4 | 2 | 2-pin headers |
+| JU5 | 1 | 3-pin header |
+| L1 | 1 | 220nH inductor Coilcraft 1008CS-221XKB |
+| R1 | 1 | 10k Ω , 5% resistor |
+| R2, R3 | 2 | 47k Ω , 5% resistors |
+| R4, R5 | 2 | 49.9 Ω , 1%resistors |
+| U1 | 1 | MAX1011CEG |
+| IN+, IN- | 2 | BNC connectors |
+| Clock Overdrive | 0 | Not Supplied |
+| None | 1 | MAX1011 circuit board |
+| None | 1 | Shunt for JU5 |
 
 <!-- image -->
 
@@ -43,18 +43,18 @@ Connectors for power supplies, analog inputs, and digital outputs simplify conne
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX1011EVKIT | 0°C to +70°C  | 24 QSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1011EVKIT | 0°C to +70°C | 24 QSOP |
 
 ## Component Suppliers
 
-| SUPPLIER*   | PHONE          | FAX            |
-|-------------|----------------|----------------|
-| AVX         | (803) 946-0690 | (803) 626-3123 |
-| Coilcraft   | (847) 639-6400 | (847) 639-1469 |
-| M/A-COM     | (617) 564-3100 | (617) 564-3050 |
-| Sprague     | (603) 224-1961 | (603) 224-1430 |
+| SUPPLIER* | PHONE | FAX |
+| - | - | - |
+| AVX | (803) 946-0690 | (803) 626-3123 |
+| Coilcraft | (847) 639-6400 | (847) 639-1469 |
+| M/A-COM | (617) 564-3100 | (617) 564-3050 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
 
 ## Quick Start
 
@@ -86,11 +86,11 @@ The MAX1011 EV kit contains several jumpers that control  board and part options
 
 Table 1.  EV Kit Jumpers and Default Positions
 
-| JUMPER(S)     | FUNCTION                            | DEFAULT POSITION           |
-|---------------|-------------------------------------|----------------------------|
-| JU1, JU2, JU6 | Power-supply current- sense ports   | Shorted with 0 Ω resistors |
-| JU3, JU4      | Offset-correction amplifier enabled | Open                       |
-| JU5           | ADC full-scale range selection      | Open                       |
+| JUMPER(S) | FUNCTION | DEFAULT POSITION |
+| - | - | - |
+| JU1, JU2, JU6 | Power-supply current- sense ports | Shorted with 0 Ω resistors |
+| JU3, JU4 | Offset-correction amplifier enabled | Open |
+| JU5 | ADC full-scale range selection | Open |
 
 ## Analog Supply Power Requirements
 
@@ -112,25 +112,25 @@ The analog inputs to the ADC are provided through BNC connectors IN+, and IN-. T
 
 Table 2.  Gain-Selection Jumper JU5 Settings
 
-| JU5 SETTING   | MAX1011 GAIN CONTROL PIN   | ADC GAIN RANGE      |
-|---------------|----------------------------|---------------------|
-| JU5 1 2 3     | GND                        | Low-gain, 500mVp-p  |
-| JU5 1 2 3     | OPEN                       | Mid-gain, 250mVp-p  |
-| JU5 1 2 3     | V CC                       | High-gain, 125mVp-p |
+| JU5 SETTING | MAX1011 GAIN CONTROL PIN | ADC GAIN RANGE |
+| - | - | - |
+| JU5 1 2 3 | GND | Low-gain, 500mVp-p |
+| JU5 1 2 3 | OPEN | Mid-gain, 250mVp-p |
+| JU5 1 2 3 | V CC | High-gain, 125mVp-p |
 
 Table 3.  Typical Input-Drive Requirements for Mid-Gain
 
-| INPUT DRIVE               | IN+          | IN-          |   OUTPUT CODE |
-|---------------------------|--------------|--------------|---------------|
-| Single-Ended Noninverting | +125mV       | Open Circuit |        111111 |
-| Single-Ended Noninverting | 0            | Open Circuit |        100000 |
-| Single-Ended Noninverting | -125mV       | Open Circuit |        000000 |
-| Single-Ended Inverting    | Open Circuit | +125mV       |        000000 |
-| Single-Ended Inverting    | Open Circuit | 0            |        011111 |
-| Single-Ended Inverting    | Open Circuit | -125mV       |        111111 |
-| Differential              | +62.5mV      | -62.5mV      |        111111 |
-| Differential              | 0            | 0            |        100000 |
-| Differential              | -62.5mV      | +62.5mV      |        000000 |
+| INPUT DRIVE | IN+ | IN- | OUTPUT CODE |
+| - | - | - | - |
+| Single-Ended Noninverting | +125mV | Open Circuit | 111111 |
+| Single-Ended Noninverting | 0 | Open Circuit | 100000 |
+| Single-Ended Noninverting | -125mV | Open Circuit | 000000 |
+| Single-Ended Inverting | Open Circuit | +125mV | 000000 |
+| Single-Ended Inverting | Open Circuit | 0 | 011111 |
+| Single-Ended Inverting | Open Circuit | -125mV | 111111 |
+| Differential | +62.5mV | -62.5mV | 111111 |
+| Differential | 0 | 0 | 100000 |
+| Differential | -62.5mV | +62.5mV | 000000 |
 
 You can drive the analog inputs either single-ended or differentially using AC- or DC-coupled inputs. Either the inverting or the noninverting input can be driven singleended. If the inverting input is driven, then the digital output codes are inverted (complemented). Refer to the MAX1011 data sheet for typical circuits.
 
@@ -164,15 +164,15 @@ The EV kit is designed so that a nominal VTUNE control voltage of about 3.7V set
 
 Table 4.  External Clock Source EV Kit Modifications
 
-| COMPONENT            | DESCRIPTION               | MODIFICATION                     |
-|----------------------|---------------------------|----------------------------------|
-| Clock Overdrive (J2) | Clock input BNC connector | Add                              |
-| C6                   | 5pF capacitor             | Remove                           |
-| C7, C8               | 47pF capacitors           | Replace with 0.01µF capaci- tors |
-| L1                   | 220nH inductor            | Remove                           |
-| R1                   | 10k Ω resistor            | Remove                           |
-| R2, R3               | 47k Ω resistors           | Replace with 49.9 Ω resistors    |
-| D1                   | Varactor diode            | Remove                           |
+| COMPONENT | DESCRIPTION | MODIFICATION |
+| - | - | - |
+| Clock Overdrive (J2) | Clock input BNC connector | Add |
+| C6 | 5pF capacitor | Remove |
+| C7, C8 | 47pF capacitors | Replace with 0.01µF capaci- tors |
+| L1 | 220nH inductor | Remove |
+| R1 | 10k Ω resistor | Remove |
+| R2, R3 | 47k Ω resistors | Replace with 49.9 Ω resistors |
+| D1 | Varactor diode | Remove |
 
 ## External Clock Operation
 

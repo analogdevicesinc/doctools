@@ -7,13 +7,13 @@ The EV kit provides greater than 85% overall efficiency at +5V between 250mW and
 
 Operation at 400kHz allows the use of ceramic output capacitors and a small transformer.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| C1            |     1 | 10µF ±10%, 10V X7R ceramic capacitor (1206) Murata GRM31CR71A106K   |
-| C2            |     1 | 0.47µF ±10%, 16V X7R ceramic capacitor (0805) Murata GRM219R71C474K |
-| C3, C4        |     2 | 0.1µF ±10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E104K |
-| D1-D4         |     4 | 30V, 1A Schottky diodes (SOD-123) Diodes Inc. B130LAW               |
-| JU1           |     1 | 3-pin header                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±10%, 10V X7R ceramic capacitor (1206) Murata GRM31CR71A106K |
+| C2 | 1 | 0.47µF ±10%, 16V X7R ceramic capacitor (0805) Murata GRM219R71C474K |
+| C3, C4 | 2 | 0.1µF ±10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E104K |
+| D1-D4 | 4 | 30V, 1A Schottky diodes (SOD-123) Diodes Inc. B130LAW |
+| JU1 | 1 | 3-pin header |
 
 <!-- image -->
 
@@ -33,24 +33,24 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE    | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX256EVKIT+ | 0°C to +70°C* | 8 SO-EP †    |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX256EVKIT+ | 0°C to +70°C* | 8 SO-EP † |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                   |
-|---------------|-------|-------------------------------------------------------------------------------|
-| JU2           |     1 | 2-pin header                                                                  |
-| R1            |     1 | 39.2k Ω ±1% resistor (0603)                                                   |
-| R2            |     1 | 100k Ω ±5% resistor (0603)                                                    |
-| R3, R4        |     0 | Not installed, resistors (0805) (0 Ω ±5% resistors recommended)               |
-| R5            |     1 | 0 Ω ±5% resistor (0805)                                                       |
-| T1            |     1 | 3W 1:1:2.6:2.6 turn transformer (8-pin gull wing) HALO Electronics TGM-H281NF |
-| U1            |     1 | MAX256ASA+ (8-pin SO-EP)                                                      |
-| -             |     2 | Shunts (JU1, JU2)                                                             |
-| -             |     4 | Rubber bumpers                                                                |
-| -             |     1 | PCB: MAX256EVKIT+                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU2 | 1 | 2-pin header |
+| R1 | 1 | 39.2k Ω ±1% resistor (0603) |
+| R2 | 1 | 100k Ω ±5% resistor (0603) |
+| R3, R4 | 0 | Not installed, resistors (0805) (0 Ω ±5% resistors recommended) |
+| R5 | 1 | 0 Ω ±5% resistor (0805) |
+| T1 | 1 | 3W 1:1:2.6:2.6 turn transformer (8-pin gull wing) HALO Electronics TGM-H281NF |
+| U1 | 1 | MAX256ASA+ (8-pin SO-EP) |
+| - | 2 | Shunts (JU1, JU2) |
+| - | 4 | Rubber bumpers |
+| - | 1 | PCB: MAX256EVKIT+ |
 
 ## MAX256 Evaluation Kit
 
@@ -87,11 +87,11 @@ The PCB is designed for 1500VRMS isolation, with 300 mils spacing between the GN
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE                 |
-|-----------------------|--------------|-------------------------|
-| Diodes Inc.           | 805-446-4800 | www.diodes.com          |
-| HALO Electronics      | 650-903-3800 | www.haloelectronics.com |
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com          |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Inc. | 805-446-4800 | www.diodes.com |
+| HALO Electronics | 650-903-3800 | www.haloelectronics.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
 
 Note: Indicate that you are using the MAX256 when contacting these component suppliers.
 
@@ -146,32 +146,32 @@ If  none  of  these  configurations  are  suitable  for  your needs contact your
 
 ## Table 1. Externally Programmable (Default) Mode (400kHz) and Shutdown Control
 
-| JU1 SHUNT LOCATION   | MAX256 CK_RS PIN             | JU2 SHUNT LOCATION   | MAX256 MODE PIN             | OSCILLATOR MODE                         |
-|----------------------|------------------------------|----------------------|-----------------------------|-----------------------------------------|
-| 2-3                  | Connected to GND through R1* | Not installed        | Connected to VCC through R2 | Internal oscillator switching at 400kHz |
-| 2-3                  | Connected to GND through R1* | Installed            | Connected to GND            | Shutdown                                |
+| JU1 SHUNT LOCATION | MAX256 CK_RS PIN | JU2 SHUNT LOCATION | MAX256 MODE PIN | OSCILLATOR MODE |
+| - | - | - | - | - |
+| 2-3 | Connected to GND through R1* | Not installed | Connected to VCC through R2 | Internal oscillator switching at 400kHz |
+| 2-3 | Connected to GND through R1* | Installed | Connected to GND | Shutdown |
 
 ## Table 2. Internal Oscillator Mode (100kHz*) and Shutdown Control
 
-| JU1 SHUNT LOCATION   | MAX256 CK_RS PIN           | JU2 SHUNT LOCATION   | MAX256 MODE PIN             | OSCILLATOR MODE                          |
-|----------------------|----------------------------|----------------------|-----------------------------|------------------------------------------|
-| Not installed*       | Internally connects to GND | Not installed        | Connected to VCC through R2 | Internal oscillator switching at 100kHz* |
-| Not installed        | Internally connects to GND | Installed            | Connected to GND            | Shutdown                                 |
+| JU1 SHUNT LOCATION | MAX256 CK_RS PIN | JU2 SHUNT LOCATION | MAX256 MODE PIN | OSCILLATOR MODE |
+| - | - | - | - | - |
+| Not installed* | Internally connects to GND | Not installed | Connected to VCC through R2 | Internal oscillator switching at 100kHz* |
+| Not installed | Internally connects to GND | Installed | Connected to GND | Shutdown |
 
 ## Table 3. Clock Mode and Shutdown Control
 
-| JU1 SHUNT LOCATION   | MAX256 CK_RS PIN           | JU2 SHUNT LOCATION   | MAX256 MODE PIN   | CLOCK MODE                                  |
-|----------------------|----------------------------|----------------------|-------------------|---------------------------------------------|
-| 1-2                  | Connected to CLOCK PCB pad | Installed*           | Connected to GND  | U1 switches at 1/2 external clock frequency |
-| 1-2                  | Connected to CLOCK PCB pad | Installed*           | Connected to GND  | Shutdown when external clock stops (0Hz)    |
+| JU1 SHUNT LOCATION | MAX256 CK_RS PIN | JU2 SHUNT LOCATION | MAX256 MODE PIN | CLOCK MODE |
+| - | - | - | - | - |
+| 1-2 | Connected to CLOCK PCB pad | Installed* | Connected to GND | U1 switches at 1/2 external clock frequency |
+| 1-2 | Connected to CLOCK PCB pad | Installed* | Connected to GND | Shutdown when external clock stops (0Hz) |
 
 ## Table 4. Transformer Primary Configuration
 
-| PRIMARY CONFIGURATION   | R3   | R4   | R5   | +VOUT AT 1.5W   | -VOUT AT 1.5W   |
-|-------------------------|------|------|------|-----------------|-----------------|
-| Series*                 | Open | Open | 0 Ω  | +6V             | -6V             |
-| -                       | -    | -    | -    | -               | -               |
-| Parallel                | 0 Ω  | 0 Ω  | Open | +12V            | -12V            |
+| PRIMARY CONFIGURATION | R3 | R4 | R5 | +VOUT AT 1.5W | -VOUT AT 1.5W |
+| - | - | - | - | - | - |
+| Series* | Open | Open | 0 Ω | +6V | -6V |
+| - | - | - | - | - | - |
+| Parallel | 0 Ω | 0 Ω | Open | +12V | -12V |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

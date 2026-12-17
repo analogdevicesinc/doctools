@@ -24,51 +24,51 @@ Thermistors are provided for optionally monitoring the battery temperature. The 
 
 ## Ordering Information
 
-| PART            | TEMP RANGE   | BOARD TYPE   |
-|-----------------|--------------|--------------|
+| PART | TEMP RANGE | BOARD TYPE |
+| - | - | - |
 | MAX712EVKIT-DIP | 0°C to +70°C | Through-Hole |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                       |
-|---------------|-------|-----------------------------------|
-| C1, C3        |     2 | 10µF, 35V electrolytic capacitors |
-| C2, C7        |     2 | 1.0µF ceramic capacitors          |
-| C4            |     1 | 0.01µF ceramic capacitor          |
-| C5, C6        |     2 | 0.022µF ceramic capacitors        |
-| C7            |     1 | 0.01µF ceramic capacitor          |
-| D1            |     1 | 1N4001 diode                      |
-| IC1           |     1 | MAX712CPE                         |
-| J1            |     1 | 3-pin jumper header               |
-| LED1, LED2    |     2 | Red LEDs                          |
-| Q1            |     1 | 2N6109 PNP power transistor       |
-| R1            |     1 | 200 Ω , ±5% resistor              |
-| R3, R5        |     2 | 470 Ω , ±5% resistors             |
-| R4            |     1 | 150 Ω , ±5% resistor              |
-| R6, R7        |     2 | 10k Ω multiturn potentiometers    |
-| R8            |     1 | 20k Ω multiturn potentiometer     |
-| R9-R11        |     3 | 1k Ω , ±5% resistors              |
-| R12-R15       |     4 | 1.0k Ω , ±5% 1/2W resistors       |
-| R16           |     1 | 2.0 Ω , ±5% 1/2W resistor         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 10µF, 35V electrolytic capacitors |
+| C2, C7 | 2 | 1.0µF ceramic capacitors |
+| C4 | 1 | 0.01µF ceramic capacitor |
+| C5, C6 | 2 | 0.022µF ceramic capacitors |
+| C7 | 1 | 0.01µF ceramic capacitor |
+| D1 | 1 | 1N4001 diode |
+| IC1 | 1 | MAX712CPE |
+| J1 | 1 | 3-pin jumper header |
+| LED1, LED2 | 2 | Red LEDs |
+| Q1 | 1 | 2N6109 PNP power transistor |
+| R1 | 1 | 200 Ω , ±5% resistor |
+| R3, R5 | 2 | 470 Ω , ±5% resistors |
+| R4 | 1 | 150 Ω , ±5% resistor |
+| R6, R7 | 2 | 10k Ω multiturn potentiometers |
+| R8 | 1 | 20k Ω multiturn potentiometer |
+| R9-R11 | 3 | 1k Ω , ±5% resistors |
+| R12-R15 | 4 | 1.0k Ω , ±5% 1/2W resistors |
+| R16 | 1 | 2.0 Ω , ±5% 1/2W resistor |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|---------------|-------|------------------------------------------------------------------------------|
-| R17           |     1 | 3.9 Ω , ±5% 1/2W resistor                                                    |
-| R18           |     1 | 8.2 Ω, ±5% 1/2W resistor                                                     |
-| R19           |     1 | 16 Ω, ±5% 1/2W resistor                                                      |
-| R20           |     1 | 330 Ω, ± 5% 1/2W resistor                                                    |
-| SWA           |     1 | 12-position DIP switch                                                       |
-| SWB           |     1 | 8-position DIP switch                                                        |
-| TR1-TR3       |     3 | 10k Ω at +25°C thermistors. Alpha Sensors 14A1002 NTC. Phone (858) 549-4660. |
-| None          |     1 | 16-pin IC socket                                                             |
-| None          |     2 | Battery holder for two AA cells                                              |
-| None          |     1 | 2-pin power connector                                                        |
-| None          |     1 | 3-pin power connector                                                        |
-| None          |     1 | Shunt for J1                                                                 |
-| None          |     1 | 4in x 4in" PC board                                                          |
-| None          |     4 | Rubber feet                                                                  |
-| None          |     1 | MAX712/MAX713 data sheet                                                     |
-| None          |     1 | MAX712/MAX713 EV kit manual                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R17 | 1 | 3.9 Ω , ±5% 1/2W resistor |
+| R18 | 1 | 8.2 Ω, ±5% 1/2W resistor |
+| R19 | 1 | 16 Ω, ±5% 1/2W resistor |
+| R20 | 1 | 330 Ω, ± 5% 1/2W resistor |
+| SWA | 1 | 12-position DIP switch |
+| SWB | 1 | 8-position DIP switch |
+| TR1-TR3 | 3 | 10k Ω at +25°C thermistors. Alpha Sensors 14A1002 NTC. Phone (858) 549-4660. |
+| None | 1 | 16-pin IC socket |
+| None | 2 | Battery holder for two AA cells |
+| None | 1 | 2-pin power connector |
+| None | 1 | 3-pin power connector |
+| None | 1 | Shunt for J1 |
+| None | 1 | 4in x 4in" PC board |
+| None | 4 | Rubber feet |
+| None | 1 | MAX712/MAX713 data sheet |
+| None | 1 | MAX712/MAX713 EV kit manual |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -130,16 +130,16 @@ See the MAX712/MAX713 data sheet for complete information on setting the current
 
 Table 1. Switch-Selected Sense-Resistor Values
 
-|   SWITCH |   RESISTOR ( Ω ) |
-|----------|------------------|
-|        1 |              1.0 |
-|        2 |              1.0 |
-|        3 |              1.0 |
-|        4 |              1.0 |
-|        5 |              2.0 |
-|        6 |              3.9 |
-|        7 |              8.2 |
-|        8 |             16.0 |
+| SWITCH | RESISTOR ( Ω ) |
+| - | - |
+| 1 | 1.0 |
+| 2 | 1.0 |
+| 3 | 1.0 |
+| 4 | 1.0 |
+| 5 | 2.0 |
+| 6 | 3.9 |
+| 7 | 8.2 |
+| 8 | 16.0 |
 
 Note: A 330 Ω resistor  (R20)  is  paralleled  across  the sense resistor to prevent the open-sense line condition.
 
@@ -169,12 +169,12 @@ The inputs to the programming pins (PGM0-PGM3) are set with the 12-position DIP 
 
 Table 2. Programming Pin Input Selection
 
-| INPUT   | PGM0   | PGM1   | PGM2   | PGM3   |
-|---------|--------|--------|--------|--------|
-| Open    | -      | -      | -      | -      |
-| REF     | S1     | S4     | S7     | S10    |
-| BATT-   | S2     | S5     | S8     | S11    |
-| V+      | S3     | S6     | S9     | S12    |
+| INPUT | PGM0 | PGM1 | PGM2 | PGM3 |
+| - | - | - | - | - |
+| Open | - | - | - | - |
+| REF | S1 | S4 | S7 | S10 |
+| BATT- | S2 | S5 | S8 | S11 |
+| V+ | S3 | S6 | S9 | S12 |
 
 ## MAX712 Linear-Mode Evaluation Kit
 
@@ -184,24 +184,24 @@ Thermistors TR1 and TR2 detect when the battery temperature exceeds the ambient 
 
 Table 3. Programming the Timing Functions
 
-|   TIMEOUT (min) |   Sample Interval (s) | SLOPE LIMIT   | PGM2 CONNECTION   | PGM3 CONNECTION   | S7, S5, S9   | S10, S11, S12   |   SENSE VOLTAGE IN TRICKLE (mV) |
-|-----------------|-----------------------|---------------|-------------------|-------------------|--------------|-----------------|---------------------------------|
-|              22 |                    21 | Off           | Open              | V+                | -            | S12             |                               4 |
-|              22 |                    21 | On            | REF               | V+                | S7           | S12             |                               4 |
-|              33 |                    21 | Off           | V+                | V+                | S9           | S12             |                               4 |
-|              33 |                    21 | On            | BATT-             | V+                | S8           | S12             |                               4 |
-|              45 |                    42 | Off           | Open              | Open              | -            | -               |                               8 |
-|              45 |                    42 | On            | REF               | Open              | S7           | -               |                               8 |
-|              66 |                    42 | Off           | V+                | Open              | S9           | -               |                               8 |
-|              66 |                    42 | On            | BATT-             | Open              | S8           | -               |                               8 |
-|              90 |                    84 | Off           | Open              | REF               | -            | S10             |                              16 |
-|              90 |                    84 | On            | REF               | REF               | S7           | S10             |                              16 |
-|             132 |                    84 | Off           | V+                | REF               | S9           | S10             |                              16 |
-|             132 |                    84 | On            | BATT-             | REF               | S8           | S10             |                              16 |
-|             180 |                   168 | Off           | Open              | BATT-             | -            | S11             |                              32 |
-|             180 |                   168 | On            | REF               | BATT-             | S7           | S11             |                              32 |
-|             264 |                   168 | Off           | V+                | BATT-             | S9           | S11             |                              32 |
-|             264 |                   168 | On            | BATT-             | BATT-             | S8           | S11             |                              32 |
+| TIMEOUT (min) | Sample Interval (s) | SLOPE LIMIT | PGM2 CONNECTION | PGM3 CONNECTION | S7, S5, S9 | S10, S11, S12 | SENSE VOLTAGE IN TRICKLE (mV) |
+| - | - | - | - | - | - | - | - |
+| 22 | 21 | Off | Open | V+ | - | S12 | 4 |
+| 22 | 21 | On | REF | V+ | S7 | S12 | 4 |
+| 33 | 21 | Off | V+ | V+ | S9 | S12 | 4 |
+| 33 | 21 | On | BATT- | V+ | S8 | S12 | 4 |
+| 45 | 42 | Off | Open | Open | - | - | 8 |
+| 45 | 42 | On | REF | Open | S7 | - | 8 |
+| 66 | 42 | Off | V+ | Open | S9 | - | 8 |
+| 66 | 42 | On | BATT- | Open | S8 | - | 8 |
+| 90 | 84 | Off | Open | REF | - | S10 | 16 |
+| 90 | 84 | On | REF | REF | S7 | S10 | 16 |
+| 132 | 84 | Off | V+ | REF | S9 | S10 | 16 |
+| 132 | 84 | On | BATT- | REF | S8 | S10 | 16 |
+| 180 | 168 | Off | Open | BATT- | - | S11 | 32 |
+| 180 | 168 | On | REF | BATT- | S7 | S11 | 32 |
+| 264 | 168 | Off | V+ | BATT- | S9 | S11 | 32 |
+| 264 | 168 | On | BATT- | BATT- | S8 | S11 | 32 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -215,53 +215,53 @@ If  the  MAX712/MAX713's temperature detection features are not used, do not for
 
 Table 4. Programming the Number of Cells
 
-| NUMBER OF CELLS   | PGM0 CONN               | PGM1 CONN         | S1-S3               | S4-S6      |
-|-------------------|-------------------------|-------------------|---------------------|------------|
-| 1 2 3 4           | V+ V+ V+ V+             | V+ Open REF BATT- | S3 S3 S3 S3         | S6 - S4 S5 |
-| 5 6 7 8           | Open Open Open Open     | V+ Open REF BATT- | Open Open Open Open | S6 - S4 S5 |
-| 9 10 11 12        | REF REF REF REF         | V+ Open REF BATT- | S1 S1 S1 S1         | S6 - S4 S5 |
-| 13 14 15 16       | BATT- BATT- BATT- BATT- | V+ Open REF BATT- | S2 S2 S2 S2         | S6 - S4 S5 |
+| NUMBER OF CELLS | PGM0 CONN | PGM1 CONN | S1-S3 | S4-S6 |
+| - | - | - | - | - |
+| 1 2 3 4 | V+ V+ V+ V+ | V+ Open REF BATT- | S3 S3 S3 S3 | S6 - S4 S5 |
+| 5 6 7 8 | Open Open Open Open | V+ Open REF BATT- | Open Open Open Open | S6 - S4 S5 |
+| 9 10 11 12 | REF REF REF REF | V+ Open REF BATT- | S1 S1 S1 S1 | S6 - S4 S5 |
+| 13 14 15 16 | BATT- BATT- BATT- BATT- | V+ Open REF BATT- | S2 S2 S2 S2 | S6 - S4 S5 |
 
 ## Table 5. Trickle-Charge Sense-Voltage Selection
 
-| PGM3   | S10-S12   |   SENSE VOLTAGE (mV) |
-|--------|-----------|----------------------|
-| V+     | S12       |                    4 |
-| Open   | -         |                    8 |
-| REF    | S10       |                   16 |
-| BATT-  | S11       |                   32 |
+| PGM3 | S10-S12 | SENSE VOLTAGE (mV) |
+| - | - | - |
+| V+ | S12 | 4 |
+| Open | - | 8 |
+| REF | S10 | 16 |
+| BATT- | S11 | 32 |
 
 ## Table 6. Factory Settings Before Shipment
 
-| Number of Cells                 | 2       |
-|---------------------------------|---------|
-| Timeout                         | 264 min |
-| ADC Interval                    | 168 s   |
-| Fast-Charge Current             | 250mA   |
-| Trickle-Charge Current          | 32mA    |
-| Battery Temperature Rise Cutoff | +15°C   |
-| V LIMIT                         | 2.0V    |
+| Number of Cells | 2 |
+| - | - |
+| Timeout | 264 min |
+| ADC Interval | 168 s |
+| Fast-Charge Current | 250mA |
+| Trickle-Charge Current | 32mA |
+| Battery Temperature Rise Cutoff | +15°C |
+| V LIMIT | 2.0V |
 
 ## Table 7. Evaluation Board Switch Settings for Charging Two NiCd AA Cells (Preshipment Settings)
 
-| SWITCH A (SWA)             | ON SWITCHES (ALL OTHERS OFF)   | FUNCTION                                          |
-|----------------------------|--------------------------------|---------------------------------------------------|
-| PGM0 = V+, PGM1 = Open     | S3, -                          | Indicates two cells                               |
-| PGM2 = BATT-, PGM3 = BATT- | S8, S11                        | 264min timeout, 168s ADC interval, slope limit on |
-| SWITCH B (SWB)             | SWITCH B (SWB)                 | SWITCH B (SWB)                                    |
-| S1                         | R SENSE = 1.0 Ω                | Fast-charge current = 250mA                       |
-| JUMPER J1                  | JUMPER J1                      | JUMPER J1                                         |
-| J1                         | 1 & 2                          | Set for charging two AA batteries                 |
+| SWITCH A (SWA) | ON SWITCHES (ALL OTHERS OFF) | FUNCTION |
+| - | - | - |
+| PGM0 = V+, PGM1 = Open | S3, - | Indicates two cells |
+| PGM2 = BATT-, PGM3 = BATT- | S8, S11 | 264min timeout, 168s ADC interval, slope limit on |
+| SWITCH B (SWB) | SWITCH B (SWB) | SWITCH B (SWB) |
+| S1 | R SENSE = 1.0 Ω | Fast-charge current = 250mA |
+| JUMPER J1 | JUMPER J1 | JUMPER J1 |
+| J1 | 1 & 2 | Set for charging two AA batteries |
 
 ## Table 8.  Voltage Values
 
-| VOLTAGE   |   VALUE | FUNCTION                                                                                                                                                                                                                                                                                                                     |
-|-----------|---------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| VREF      |    2.00 | Internal fixed reference voltage                                                                                                                                                                                                                                                                                             |
-| VLIMIT    |    2.00 | Sets maximum charging voltage; R6 is adjusted to set the level. Set VLIMIT to VREF for normal operation.                                                                                                                                                                                                                     |
-| VTHI      |    1.33 | High-temperature trip voltage. Fast charge ceases when the TEMP pin exceeds this voltage. R7 is adjusted to set the level.                                                                                                                                                                                                   |
-| VTLO      |    0.66 | Low-temperature trip voltage. Fast charge will not start when the TEMP pin is below this voltage. R8 is adjusted to set the level.                                                                                                                                                                                           |
-| VTEMP     |    1.00 | This voltage is 1/2 of VREF as long as the two thermistors, TR1 and TR2, are at the same temperature. A Typical Operating Characteristics graph in the MAX712/ MAX713 data sheet shows how this voltage will vary with battery temperature. TR1 must be in contact with the battery casing to sense the battery temperature. |
+| VOLTAGE | VALUE | FUNCTION |
+| - | - | - |
+| VREF | 2.00 | Internal fixed reference voltage |
+| VLIMIT | 2.00 | Sets maximum charging voltage; R6 is adjusted to set the level. Set VLIMIT to VREF for normal operation. |
+| VTHI | 1.33 | High-temperature trip voltage. Fast charge ceases when the TEMP pin exceeds this voltage. R7 is adjusted to set the level. |
+| VTLO | 0.66 | Low-temperature trip voltage. Fast charge will not start when the TEMP pin is below this voltage. R8 is adjusted to set the level. |
+| VTEMP | 1.00 | This voltage is 1/2 of VREF as long as the two thermistors, TR1 and TR2, are at the same temperature. A Typical Operating Characteristics graph in the MAX712/ MAX713 data sheet shows how this voltage will vary with battery temperature. TR1 must be in contact with the battery casing to sense the battery temperature. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

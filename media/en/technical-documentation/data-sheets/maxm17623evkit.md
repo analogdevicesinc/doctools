@@ -71,18 +71,18 @@ The input capacitor  serves  to  reduce  the  current  peaks drawn from the inpu
 
 ## Table 1. Enable/Disable Configuration (J1)
 
-| POSITION   | EN PIN            | MAXM17623 OUTPUT                           |
-|------------|-------------------|--------------------------------------------|
-| 1-2*       | Connected to V IN | Enabled if V IN is greater than V EN-HIGH. |
-| 2-3        | Connected to SGND | Disabled                                   |
+| POSITION | EN PIN | MAXM17623 OUTPUT |
+| - | - | - |
+| 1-2* | Connected to V IN | Enabled if V IN is greater than V EN-HIGH. |
+| 2-3 | Connected to SGND | Disabled |
 
 *Default position
 
 ## Table 2. Mode of Operation (J2)
 
-| POSITION       | MODE PIN                                       |
-|----------------|------------------------------------------------|
-| 1-2            | Operates in PWM mode at all load conditions.   |
+| POSITION | MODE PIN |
+| - | - |
+| 1-2 | Operates in PWM mode at all load conditions. |
 | Not Installed* | Operates in PFM mode at light-load conditions. |
 
 *Default position
@@ -141,29 +141,29 @@ Evaluates: MAXM17623 1.5V
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXM17623EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
 
 ## MAXM17623 1.5V EV Kit Bill of Materials
 
-|   Item |   Quantity | Designation                       | Description                                   | Manufacturer Part No.    |
-|--------|------------|-----------------------------------|-----------------------------------------------|--------------------------|
-|      1 |          2 | C1, C6                            | 0.1µF±10%, 10V, X7R, ceramic capacitor (0402) | TDK C1005X5R1A104K       |
-|      2 |          1 | C2                                | 47µF±20%, 8V, Tantalum capacitor (3528)       | Kemet T520B476M008ATE035 |
-|      3 |          1 | C3                                | 2.2µF±10%, 10V, X7R, ceramic capacitor (0603) | Murata GRM188R71A225KE15 |
-|      4 |          1 | C4                                | 22µF±20%, 6.3V, X7R, ceramic capacitor (0805) | Murata GRM21BZ70J226ME44 |
-|      5 |          1 | R1                                | 33.2k Ω±1% resistor (0402)                    | Yageo RC0402FR-0733K2L   |
-|      6 |          1 | R2                                | 37.4k Ω±1% resistor (0402)                    | Yageo RC0402FR-0737K4L   |
-|      7 |          1 | R3                                | 100k Ω±1% resistor (0402)                     | Panasonic ERJ-2RKF1003X  |
-|      8 |          1 | U1                                | MAXM17623 10pin u-SLIC Power Module           | Maxim MAXM17623AMB+      |
-|      9 |          1 | PCB                               | MAXM17623 EVKIT PCB                           | -                        |
-|     10 |          1 | JU1                               | Jumper pins                                   | Sullins PBC03SAAN        |
-|     11 |          1 | JU2                               | Jumper pins                                   | Sullins PBC02SAAN        |
-|     12 |          2 | SU1, SU2                          | Jumper heads                                  | Sullins NPB02SVAN-RC     |
-|     13 |          6 | EN, VIN, PGND, VOUT, PGND1, PGOOD | Test Loops                                    | Weico Wire 9020 BUSS     |
+| Item | Quantity | Designation | Description | Manufacturer Part No. |
+| - | - | - | - | - |
+| 1 | 2 | C1, C6 | 0.1µF±10%, 10V, X7R, ceramic capacitor (0402) | TDK C1005X5R1A104K |
+| 2 | 1 | C2 | 47µF±20%, 8V, Tantalum capacitor (3528) | Kemet T520B476M008ATE035 |
+| 3 | 1 | C3 | 2.2µF±10%, 10V, X7R, ceramic capacitor (0603) | Murata GRM188R71A225KE15 |
+| 4 | 1 | C4 | 22µF±20%, 6.3V, X7R, ceramic capacitor (0805) | Murata GRM21BZ70J226ME44 |
+| 5 | 1 | R1 | 33.2k Ω±1% resistor (0402) | Yageo RC0402FR-0733K2L |
+| 6 | 1 | R2 | 37.4k Ω±1% resistor (0402) | Yageo RC0402FR-0737K4L |
+| 7 | 1 | R3 | 100k Ω±1% resistor (0402) | Panasonic ERJ-2RKF1003X |
+| 8 | 1 | U1 | MAXM17623 10pin u-SLIC Power Module | Maxim MAXM17623AMB+ |
+| 9 | 1 | PCB | MAXM17623 EVKIT PCB | - |
+| 10 | 1 | JU1 | Jumper pins | Sullins PBC03SAAN |
+| 11 | 1 | JU2 | Jumper pins | Sullins PBC02SAAN |
+| 12 | 2 | SU1, SU2 | Jumper heads | Sullins NPB02SVAN-RC |
+| 13 | 6 | EN, VIN, PGND, VOUT, PGND1, PGOOD | Test Loops | Weico Wire 9020 BUSS |
 
 Evaluates: MAXM17623 1.5V
 
@@ -171,12 +171,12 @@ Output-Voltage Application
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE               |
-|-----------------|-----------------------|
-| Murata Americas | www.murata.com        |
-| Panasonic Corp. | www.panasonic.com     |
-| TDK Corp.       | www.component.tdk.com |
-| Yageo           | www.yageo.com         |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
+| Panasonic Corp. | www.panasonic.com |
+| TDK Corp. | www.component.tdk.com |
+| Yageo | www.yageo.com |
 
 Note: Indicate that you are using the MAXM17623 when contacting these component suppliers.
 
@@ -224,11 +224,11 @@ MAXM17623 EV Kit PCB Layout-Silk Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                 | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 1/19            | Initial release                                                                                                                                                                             | -               |
-|                 1 | 6/19            | Replaced TOC01-TOC02 and TOC12                                                                                                                                                              | 3-4             |
-|                 2 | 1/20            | Updated the Recommended Equipment, Equipment Setup and Test Procedure, Mode of Operation, and MAXM17623 1.5V EV Kit Bill of Materials sections; updated Table 1, and TOC09, TOC11 and TOC12 | 1-2, 4-5        |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/19 | Initial release | - |
+| 1 | 6/19 | Replaced TOC01-TOC02 and TOC12 | 3-4 |
+| 2 | 1/20 | Updated the Recommended Equipment, Equipment Setup and Test Procedure, Mode of Operation, and MAXM17623 1.5V EV Kit Bill of Materials sections; updated Table 1, and TOC09, TOC11 and TOC12 | 1-2, 4-5 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html .
 

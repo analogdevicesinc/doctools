@@ -15,17 +15,17 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## MAX8709EVCMOD2 Component List
 
-| PART         |   QTY | DESCRIPTION                              |
-|--------------|-------|------------------------------------------|
-| MAX8709EVKIT |     1 | MAX8709 evaluation kit                   |
-| CMOD232      |     1 | Interface board                          |
-| AC Adapter   |     1 | 9VDC at 200mA (powers the CMOD232 board) |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX8709EVKIT | 1 | MAX8709 evaluation kit |
+| CMOD232 | 1 | Interface board |
+| AC Adapter | 1 | 9VDC at 200mA (powers the CMOD232 board) |
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                                                                      |
-|---------------------|-------|------------------------------------------------------------------------------------------------------------------|
-| C1                  |     1 | 4.7µF ±20%, 25V X5R (1210) ceramic capacitor Murata GRM32RR61E475K Taiyo Yuden TMK325BJ475MN TDK C3225X7R1E475M  |
-| C2, C4, C8, C9, C14 |     5 | 0.1µF ±10%, 10V X5R (0402) ceramic capacitors Murata GRP155R61A104K Taiyo Yuden LMK105BJ104KV TDK C1005X5R1A104K |
-| C3                  |     1 | 0.47µF ±10%, 10V X5R (0603) ceramic capacitor Taiyo Yuden LMK107BJ474KA TDK C1608X5R1A474K                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 4.7µF ±20%, 25V X5R (1210) ceramic capacitor Murata GRM32RR61E475K Taiyo Yuden TMK325BJ475MN TDK C3225X7R1E475M |
+| C2, C4, C8, C9, C14 | 5 | 0.1µF ±10%, 10V X5R (0402) ceramic capacitors Murata GRP155R61A104K Taiyo Yuden LMK105BJ104KV TDK C1005X5R1A104K |
+| C3 | 1 | 0.47µF ±10%, 10V X5R (0603) ceramic capacitor Taiyo Yuden LMK107BJ474KA TDK C1608X5R1A474K |
 
 - ♦ +7V to +24V Input Range
 - ♦ Wide Brightness Adjustment Range
@@ -42,20 +42,20 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART           | TEMP RANGE   | SMBus INTERFACE TYPE   |
-|----------------|--------------|------------------------|
-| MAX8709EVKIT   | 0°C to +70°C | Not included           |
-| MAX8709EVCMOD2 | 0°C to +70°C | CMOD232                |
+| PART | TEMP RANGE | SMBus INTERFACE TYPE |
+| - | - | - |
+| MAX8709EVKIT | 0°C to +70°C | Not included |
+| MAX8709EVCMOD2 | 0°C to +70°C | CMOD232 |
 
 Note: The MAX8709 EV kit software is provided with the MAX8709EVKIT. However, to use the software, the CMOD232 board is required to interface the EV kit to the computer.
 
 ## MAX8709EVKIT Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                      |
-|---------------|-------|------------------------------------------------------------------------------------------------------------------|
-| C5            |     1 | 0.01µF ±10%, 50V X7R (0603) ceramic capacitor Murata GRM188R71H103K TDK C1608X7R1H103K                           |
-| C6, C7        |     2 | 0.1µF ±10%, 25V X7R (0603) ceramic capacitors Murata GRM188R71E104K Taiyo Yuden TMK107BJ104KA TDK C1608X7R1E104K |
-| C10           |     1 | 15pF ±10%, 3kV (1808) HV ceramic capacitor TDK C4520C0G3F150K                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C5 | 1 | 0.01µF ±10%, 50V X7R (0603) ceramic capacitor Murata GRM188R71H103K TDK C1608X7R1H103K |
+| C6, C7 | 2 | 0.1µF ±10%, 25V X7R (0603) ceramic capacitors Murata GRM188R71E104K Taiyo Yuden TMK107BJ104KA TDK C1608X7R1E104K |
+| C10 | 1 | 15pF ±10%, 3kV (1808) HV ceramic capacitor TDK C4520C0G3F150K |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -71,48 +71,48 @@ Features
 
 ## MAX8709EVKIT Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                       |
-|---------------|-------|-------------------------------------------------------------------------------------------------------------------|
-| C11           |     1 | 0.022µF ±10%, 16V X7R (0402) ceramic capacitor Murata GRP155R71C223K Taiyo Yuden EMK105BJ223KV TDK C1005X7R1C223K |
-| C12           |     1 | 1µF ±10%, 25V X7R (1206) ceramic capacitor Murata GRM31MR71E105K Taiyo Yuden TMK316BJ105KL TDK C3216X7R1E105K     |
-| C13           |     0 | Not installed (0603)                                                                                              |
-| CN1           |     1 | Shrouded header for CCFL lamp connection, 3.5mm pin spacing, PC board mount JST SM02B-BHSS-1-TB                   |
-| D1            |     1 | Dual silicon switching diode, common anode, SOT323 Central Semiconductor CMSD2836 Diodes Incorporated BAW56W      |
-| D2            |     1 | Silicon switching diode, SOD-323 Diodes Incorporated 1N4148WS                                                     |
-| F1            |     1 | Fuse, 1A, 32V (1206) AVX F1206A1R00FWTR                                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C11 | 1 | 0.022µF ±10%, 16V X7R (0402) ceramic capacitor Murata GRP155R71C223K Taiyo Yuden EMK105BJ223KV TDK C1005X7R1C223K |
+| C12 | 1 | 1µF ±10%, 25V X7R (1206) ceramic capacitor Murata GRM31MR71E105K Taiyo Yuden TMK316BJ105KL TDK C3216X7R1E105K |
+| C13 | 0 | Not installed (0603) |
+| CN1 | 1 | Shrouded header for CCFL lamp connection, 3.5mm pin spacing, PC board mount JST SM02B-BHSS-1-TB |
+| D1 | 1 | Dual silicon switching diode, common anode, SOT323 Central Semiconductor CMSD2836 Diodes Incorporated BAW56W |
+| D2 | 1 | Silicon switching diode, SOD-323 Diodes Incorporated 1N4148WS |
+| F1 | 1 | Fuse, 1A, 32V (1206) AVX F1206A1R00FWTR |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                    |
-|---------------|-------|------------------------------------------------------------------------------------------------|
-| J1            |     1 | 2 x 10 right-angle female receptacle                                                           |
-| N1A/B, N2A/B  |     2 | Dual n-channel MOSFETs, 30V, 0.095, 6-pin SOT23 Fairchild Semiconductor FDC6561AN              |
-| R1, R2, R3    |     3 | 100k Ω ±1% (0402) resistors                                                                    |
-| R4            |     0 | Not installed (0402)                                                                           |
-| R5, R6, R7    |     3 | 10k Ω ±5% (0603) resistors                                                                     |
-| R8            |     1 | 2k Ω ±5% (0402) resistor                                                                       |
-| R9            |     1 | 150 Ω ±1% (0402) resistor                                                                      |
-| R10           |     1 | 40.2 Ω ±1% (0603) resistor                                                                     |
-| R11           |     1 | 1M Ω ±5% (0402) resistor                                                                       |
-| R12           |     1 | 10k Ω ±5% (0402) resistor                                                                      |
-| R13           |     1 | 510 Ω ±5% (0402) resistor                                                                      |
-| T1            |     1 | CCFL transformer, 93:1 Sumida 5371-400-W1423 (CIUH8D42 style) TOKO T912MG-1018 (BLC103B style) |
-| U1            |     1 | MAX8709ETI (28-lead thin QFN, 5mmx5mm)                                                         |
-| U2            |     1 | Dual inverter, SC70 Fairchild Semiconductor NC7WZ04P6X                                         |
-| None          |     1 | MAX8709 EV kit software CD                                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | 2 x 10 right-angle female receptacle |
+| N1A/B, N2A/B | 2 | Dual n-channel MOSFETs, 30V, 0.095, 6-pin SOT23 Fairchild Semiconductor FDC6561AN |
+| R1, R2, R3 | 3 | 100k Ω ±1% (0402) resistors |
+| R4 | 0 | Not installed (0402) |
+| R5, R6, R7 | 3 | 10k Ω ±5% (0603) resistors |
+| R8 | 1 | 2k Ω ±5% (0402) resistor |
+| R9 | 1 | 150 Ω ±1% (0402) resistor |
+| R10 | 1 | 40.2 Ω ±1% (0603) resistor |
+| R11 | 1 | 1M Ω ±5% (0402) resistor |
+| R12 | 1 | 10k Ω ±5% (0402) resistor |
+| R13 | 1 | 510 Ω ±5% (0402) resistor |
+| T1 | 1 | CCFL transformer, 93:1 Sumida 5371-400-W1423 (CIUH8D42 style) TOKO T912MG-1018 (BLC103B style) |
+| U1 | 1 | MAX8709ETI (28-lead thin QFN, 5mmx5mm) |
+| U2 | 1 | Dual inverter, SC70 Fairchild Semiconductor NC7WZ04P6X |
+| None | 1 | MAX8709 EV kit software CD |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | FAX          | WEBSITE               |
-|-------------------------|--------------|--------------|-----------------------|
-| AVX                     | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Central Semiconductor   | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Diodes Incorporated     | 805-446-4800 | 805-446-4850 | www.diodes.com        |
-| Fairchild Semiconductor | 888-522-5372 | -            | www.fairchildsemi.com |
-| JST                     | 847-473-1957 | 847-473-0144 | www.jst.com           |
-| Murata                  | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Sumida                  | 847-545-6700 | 847-545-6720 | www.sumida.com        |
-| Taiyo Yuden             | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK                     | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| TOKO                    | 847-297-0070 | 847-699-1194 | www.tokoam.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Diodes Incorporated | 805-446-4800 | 805-446-4850 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | - | www.fairchildsemi.com |
+| JST | 847-473-1957 | 847-473-0144 | www.jst.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Sumida | 847-545-6700 | 847-545-6720 | www.sumida.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| TOKO | 847-297-0070 | 847-699-1194 | www.tokoam.com |
 
 Note: Please indicate you are using the MAX8709 when contacting these manufacturers.
 
@@ -168,13 +168,13 @@ The RESET button sets the MAX8709 and software to the POR state. If in doubt, cl
 
 ## Table 1. SUS and SHMD Register Truth Table
 
-| SUS   |   SHMD2 | SHMD1   | SHMD0   | OPERATING MODE        |
-|-------|---------|---------|---------|-----------------------|
-| 0     |       0 | X       | 0       | Operate               |
-| 0     |       0 | X       | 1       | Shutdown, STATUS1 set |
-| 1     |       0 | 0       | X       | Operate               |
-| 1     |       0 | 1       | X       | Shutdown, STATUS1 set |
-| X     |       1 | X       | X       | Shutdown, STATUS1 set |
+| SUS | SHMD2 | SHMD1 | SHMD0 | OPERATING MODE |
+| - | - | - | - | - |
+| 0 | 0 | X | 0 | Operate |
+| 0 | 0 | X | 1 | Shutdown, STATUS1 set |
+| 1 | 0 | 0 | X | Operate |
+| 1 | 0 | 1 | X | Shutdown, STATUS1 set |
+| X | 1 | X | X | Shutdown, STATUS1 set |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

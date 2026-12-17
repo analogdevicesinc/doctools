@@ -31,8 +31,8 @@ Ordering Information appears at end of data sheet.
 
 ## MAX31855 EV Kit Files
 
-| FILE              | DESCRIPTION         |
-|-------------------|---------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX31855EVkit.EXE | Application program |
 
 Note:
@@ -88,15 +88,15 @@ The drop-down box in this section is used to select the thermocouple type instal
 
 ## Table 1. Thermocouple Types and Sensitivities
 
-| TYPE   |   SENSITIVITY (µV/ N C) |
-|--------|-------------------------|
-| K*     |                  41.276 |
-| J      |                  57.953 |
-| N      |                  36.256 |
-| S      |                   9.587 |
-| T      |                   52.18 |
-| E      |                  76.373 |
-| R      |                  10.506 |
+| TYPE | SENSITIVITY (µV/ N C) |
+| - | - |
+| K* | 41.276 |
+| J | 57.953 |
+| N | 36.256 |
+| S | 9.587 |
+| T | 52.18 |
+| E | 76.373 |
+| R | 10.506 |
 
 * Default setting.
 
@@ -138,22 +138,22 @@ Description of Channel Selection Jumper The jumper,  J4,  is  used  to  select  
 
 Table 2. Items Required to Evaluate Other Thermocouple Types
 
-| TYPE   | MAXIM PART    | THERMOCOUPLE*             | SOCKET*     |
-|--------|---------------|---------------------------|-------------|
-| K      | MAX31855KASA+ | 5SRTC-GG-K-24-36          | PCC-SMP-K-5 |
-| J      | MAX31855JASA+ | 5SRTC-GG-J-24-36          | PCC-SMP-J-5 |
-| N      | MAX31855NASA+ | NMQIN-010E-6 (unverified) | PCC-SMP-N-5 |
-| S      | MAX31855SASA+ | -                         | -           |
-| T      | MAX31855TASA+ | 5SRTC-GG-T-24-36          | PCC-SMP-T-5 |
-| E      | MAX31855EASA+ | 5SRTC-GG-E-24-36          | PCC-SMP-E-5 |
-| R      | MAX31855RASA+ | -                         | -           |
+| TYPE | MAXIM PART | THERMOCOUPLE* | SOCKET* |
+| - | - | - | - |
+| K | MAX31855KASA+ | 5SRTC-GG-K-24-36 | PCC-SMP-K-5 |
+| J | MAX31855JASA+ | 5SRTC-GG-J-24-36 | PCC-SMP-J-5 |
+| N | MAX31855NASA+ | NMQIN-010E-6 (unverified) | PCC-SMP-N-5 |
+| S | MAX31855SASA+ | - | - |
+| T | MAX31855TASA+ | 5SRTC-GG-T-24-36 | PCC-SMP-T-5 |
+| E | MAX31855EASA+ | 5SRTC-GG-E-24-36 | PCC-SMP-E-5 |
+| R | MAX31855RASA+ | - | - |
 
 Table 3. MAX31855 EV Kit Jumper Description (J4)
 
-| JUMPER   | JUMPER POSITION   | DESCRIPTION                                                                                               |
-|----------|-------------------|-----------------------------------------------------------------------------------------------------------|
-| J4       | 1-2*              | Selects Channel 1. The SO (serial out) pin of the Channel 1 MAX31855 is connected to the USB PC Interface |
-| J4       | 2-3               | Selects Channel 2. The SO (serial out) pin of the Channel 2 MAX31855 is connected to the USB PC Interface |
+| JUMPER | JUMPER POSITION | DESCRIPTION |
+| - | - | - |
+| J4 | 1-2* | Selects Channel 1. The SO (serial out) pin of the Channel 1 MAX31855 is connected to the USB PC Interface |
+| J4 | 2-3 | Selects Channel 2. The SO (serial out) pin of the Channel 2 MAX31855 is connected to the USB PC Interface |
 
 ## MAX31855 Evaluation Kit Evaluates: MAX31855
 
@@ -161,12 +161,12 @@ Table 3. MAX31855 EV Kit Jumper Description (J4)
 
 All effort was made to ensure that each EV kit works on the first try directly out of the box. In the rare occasion that a problem is suspected, see the table below to help troubleshoot the issue.
 
-| SYMPTOM                                                                                   | CHECK                            | SOLUTION                                                                                                                                                               |
-|-------------------------------------------------------------------------------------------|----------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| GUI says hardware not found.                                                              | Is the LED labeled D1 on?        | If yes, then the electronic fuse, U7, is in a fault state. Inspect for electrical shorts on the PCB and make sure that the PCB is not sitting on a conductive surface. |
-| GUI says hardware not found.                                                              | Are any of the LEDs illuminated? | If not, then the PCB may not be getting power from USB. Try a different USB cable or a different USB port.                                                             |
-| GUI appears to work, but the raw data is all zeros.                                       | Jumper (J4)                      | Make sure jumper, J4, is installed and connected to the correct channel.                                                                                               |
-| The 'Fault' and 'Open Circuit' indicators are red in the Alarm Status section of the GUI. | Is the thermocouple connected?   | Verify that the thermocouple is connected (to the cor- rect channel).                                                                                                  |
+| SYMPTOM | CHECK | SOLUTION |
+| - | - | - |
+| GUI says hardware not found. | Is the LED labeled D1 on? | If yes, then the electronic fuse, U7, is in a fault state. Inspect for electrical shorts on the PCB and make sure that the PCB is not sitting on a conductive surface. |
+| GUI says hardware not found. | Are any of the LEDs illuminated? | If not, then the PCB may not be getting power from USB. Try a different USB cable or a different USB port. |
+| GUI appears to work, but the raw data is all zeros. | Jumper (J4) | Make sure jumper, J4, is installed and connected to the correct channel. |
+| The 'Fault' and 'Open Circuit' indicators are red in the Alarm Status section of the GUI. | Is the thermocouple connected? | Verify that the thermocouple is connected (to the cor- rect channel). |
 
 ## MAX31855 Evaluation Kit Evaluates: MAX31855
 
@@ -190,23 +190,23 @@ Figure 5. MAX31855 EV Kit PCB Layout-Bottom
 
 <!-- image -->
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                      |
-|----------------------|-------|------------------------------------------------------------------|
-| C1, C5, C9, C10, C19 |     5 | 0.1 F F X7R ceramic capacitors (0805) Venkel C0805X7R160-104KNE  |
-| C2, C6, C13          |     3 | 0.01 F F X7R ceramic capacitors (0805) Venkel C0805X7R250-103KNE |
-| C3, C4, C7, C8, C14  |     0 | Do not populate (0805)                                           |
-| C11, C12, C17, C18   |     4 | 1 F F X7R ceramic capacitors (0805) Venkel C0805X7R250-105KNE    |
-| C15, C16             |     2 | 22pF ceramic capacitors (0805) Venkel C0805COG101-220KNP         |
-| D1                   |     1 | Red LED (1206) Kingbright APT3216SURCK                           |
-| D2                   |     1 | Red/green dual LED Kingbright BM2012SURKCGKC                     |
-| J1                   |     1 | 5-pin, female Mini-USB 54819-0519                                |
-| J2                   |     1 | K-type thermocouple socket Omega PCC-SMP-K-5-ROHS                |
-| J3                   |     0 | Thermocouple socket Do not populate                              |
-| J4                   |     1 | 1 x 2 header, 2.54mm pitch 22-28-4360                            |
-| L1 - L4              |     4 | 470 I ferrite beads (0603) BLM18PG471SN1D                        |
-| R1, R2, R3           |     3 | 24.9 I Q 1% resistors (0805) Venkel CR0805-10W-24R9FT            |
-| R4, R8, R12          |     3 | 4.7k I Q 1% resistors (0805) Venkel CR0805-10W-4701FT            |
-| R6, R7, R16          |     3 | 330 I Q 1% resistors (0805) Venkel CR0805-10W-3300FT             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C5, C9, C10, C19 | 5 | 0.1 F F X7R ceramic capacitors (0805) Venkel C0805X7R160-104KNE |
+| C2, C6, C13 | 3 | 0.01 F F X7R ceramic capacitors (0805) Venkel C0805X7R250-103KNE |
+| C3, C4, C7, C8, C14 | 0 | Do not populate (0805) |
+| C11, C12, C17, C18 | 4 | 1 F F X7R ceramic capacitors (0805) Venkel C0805X7R250-105KNE |
+| C15, C16 | 2 | 22pF ceramic capacitors (0805) Venkel C0805COG101-220KNP |
+| D1 | 1 | Red LED (1206) Kingbright APT3216SURCK |
+| D2 | 1 | Red/green dual LED Kingbright BM2012SURKCGKC |
+| J1 | 1 | 5-pin, female Mini-USB 54819-0519 |
+| J2 | 1 | K-type thermocouple socket Omega PCC-SMP-K-5-ROHS |
+| J3 | 0 | Thermocouple socket Do not populate |
+| J4 | 1 | 1 x 2 header, 2.54mm pitch 22-28-4360 |
+| L1 - L4 | 4 | 470 I ferrite beads (0603) BLM18PG471SN1D |
+| R1, R2, R3 | 3 | 24.9 I Q 1% resistors (0805) Venkel CR0805-10W-24R9FT |
+| R4, R8, R12 | 3 | 4.7k I Q 1% resistors (0805) Venkel CR0805-10W-4701FT |
+| R6, R7, R16 | 3 | 330 I Q 1% resistors (0805) Venkel CR0805-10W-3300FT |
 
 ## MAX31855 Evaluation Kit
 
@@ -214,40 +214,40 @@ Figure 5. MAX31855 EV Kit PCB Layout-Bottom
 
 ## Component List
 
-| DESIGNATION        | QTY   | DESCRIPTION                                                  |
-|--------------------|-------|--------------------------------------------------------------|
-| R10                | 1     | 1M I Q 1% resistor (0805) Venkel CR0805-10W-1004FT           |
-| R11, R13, R14, R15 | 4     | 0 I Q 1% resistor (0805) Venkel CR0805-10W-000FT             |
-| R5, R9             | 0     | Do not populate (0805)                                       |
-| TP1, TP2, TP3      | 3     | White test points Keystone 5012                              |
-| TP4 - TP8          | 5     | Black test points Keystone 5011                              |
-| TP9, TP10          | 2     | Red test points Keystone 5010                                |
-| TP11, TP12         | -     | Do not populate                                              |
-| U1                 | 1     | Thermocouple-to-digital converter (8 SO) Maxim MAX31855KASA+ |
-| U2, U4             | 2     | TVS diode (SOT-3) NUP2105TL1G                                |
-| U3                 | 0     | MAX31855 Do not populate                                     |
-| U5                 | 1     | PIC18LF2550-I/SO (28 SO)                                     |
-| U6                 | 1     | Linear regulator (5 SOT23) Maxim MAX8868EUK33+               |
-| U7                 | 1     | Current-limit switch (5 SC70) Maxim MAX4787EXK+              |
-| X1                 | 1     | 20MHz, 20pF SMT crystal 403I35E20M00000                      |
-| -                  | 1     | Jumper/shunt                                                 |
-| -                  | 1     | Mini-USB cable                                               |
-| -                  | 1     | K-type thermocouple Omega 5SRTC-GG-K-24-36-ROHS              |
-| -                  | 1     | PCB: MAX31855 EV Kit                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R10 | 1 | 1M I Q 1% resistor (0805) Venkel CR0805-10W-1004FT |
+| R11, R13, R14, R15 | 4 | 0 I Q 1% resistor (0805) Venkel CR0805-10W-000FT |
+| R5, R9 | 0 | Do not populate (0805) |
+| TP1, TP2, TP3 | 3 | White test points Keystone 5012 |
+| TP4 - TP8 | 5 | Black test points Keystone 5011 |
+| TP9, TP10 | 2 | Red test points Keystone 5010 |
+| TP11, TP12 | - | Do not populate |
+| U1 | 1 | Thermocouple-to-digital converter (8 SO) Maxim MAX31855KASA+ |
+| U2, U4 | 2 | TVS diode (SOT-3) NUP2105TL1G |
+| U3 | 0 | MAX31855 Do not populate |
+| U5 | 1 | PIC18LF2550-I/SO (28 SO) |
+| U6 | 1 | Linear regulator (5 SOT23) Maxim MAX8868EUK33+ |
+| U7 | 1 | Current-limit switch (5 SC70) Maxim MAX4787EXK+ |
+| X1 | 1 | 20MHz, 20pF SMT crystal 403I35E20M00000 |
+| - | 1 | Jumper/shunt |
+| - | 1 | Mini-USB cable |
+| - | 1 | K-type thermocouple Omega 5SRTC-GG-K-24-36-ROHS |
+| - | 1 | PCB: MAX31855 EV Kit |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE        |
-|-------------------------|--------------|----------------|
-| Omega Engineering, Inc. | 888-826-6342 | www.omega.com  |
-| Venkel Ltd.             | 800-950-8365 | www.venkel.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Omega Engineering, Inc. | 888-826-6342 | www.omega.com |
+| Venkel Ltd. | 800-950-8365 | www.venkel.com |
 
 Note: Indicate that you are using the MAX31855 when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX31855EVKIT# | EV Kit |
 
 #Denotes a RoHS-compliant device that may include lead that is exempt under the RoHS requirements.
@@ -258,9 +258,9 @@ Note: Indicate that you are using the MAX31855 when contacting these component s
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/11           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/11 | Initial release | - |
 
 <!-- image -->
 

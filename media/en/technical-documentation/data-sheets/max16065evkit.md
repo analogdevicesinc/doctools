@@ -9,15 +9,15 @@ The  EV  kit  includes  an  on-board  USB-to-JTAG  and SMBus  interface,  facili
 
 This EV kit data sheet assumes basic familiarity with the device. Refer to the MAX16065/MAX16066 IC data sheet for more detailed information.
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                          |
-|---------------------|-------|----------------------------------------------------------------------|
-| C1, C2, C3, C16-C19 |     7 | 0.1 F F Q 10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K  |
-| C4, C13, C15        |     3 | 1 F F Q 10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J105K   |
-| C5-C8               |     4 | 18pF Q 5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H180J      |
-| C9, C10             |     2 | 2.2 F F Q 10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J225K |
-| C11                 |     1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475K  |
-| C12                 |     1 | 0.01 F F Q 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H103K  |
-| C14                 |     1 | 10 F F Q 20%, 16V X5R ceramic capacitor (1206) TDK C3216X5R1C106M    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3, C16-C19 | 7 | 0.1 F F Q 10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K |
+| C4, C13, C15 | 3 | 1 F F Q 10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J105K |
+| C5-C8 | 4 | 18pF Q 5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H180J |
+| C9, C10 | 2 | 2.2 F F Q 10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J225K |
+| C11 | 1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475K |
+| C12 | 1 | 0.01 F F Q 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H103K |
+| C14 | 1 | 10 F F Q 20%, 16V X5R ceramic capacitor (1206) TDK C3216X5R1C106M |
 
 - S USB Interface to Host PC
 - S Easy-to-Use GUI Software
@@ -31,32 +31,32 @@ Ordering Information appears at end of data sheet.
 
 ## EV Kit Contents List
 
-|   QTY | DESCRIPTION                                  |
-|-------|----------------------------------------------|
-|     1 | Circuit board assembly: MAX16065EVKIT+       |
-|     1 | USB high-speed A-to-mini B cable, 5ft (1.5m) |
+| QTY | DESCRIPTION |
+| - | - |
+| 1 | Circuit board assembly: MAX16065EVKIT+ |
+| 1 | USB high-speed A-to-mini B cable, 5ft (1.5m) |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                      |
-|---------------|-------|------------------------------------------------------------------|
-| C20           |     1 | 1 F F Q 20%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C105K |
-| D1, D2        |     2 | 17.1V zener diodes (3 SOT23) Central Semi CMPZ5248B+             |
-| EXT PWR       |     1 | Red PC-mount test point                                          |
-| F1            |     1 | 500mA fuse (2405)                                                |
-| GND           |     1 | Black PC-mount test point                                        |
-| J1            |     1 | 6-pin header                                                     |
-| J2            |     1 | 2-pin header                                                     |
-| J3            |     1 | 8-pin header                                                     |
-| J4            |     1 | 3-pin header                                                     |
-| LED1-LED13    |    13 | Green LEDs                                                       |
-| P1            |     1 | USB mini-B connector                                             |
-| P2            |     0 | Not installed, 8-pin header                                      |
-| P3            |     0 | Not installed, 10-pin header                                     |
-| P4            |     1 | Dual-row, 10-pin protected header                                |
-| P5            |     1 | 5-pin header                                                     |
-| P6            |     1 | 15-pin header                                                    |
-| P7            |     1 | 12-pin header                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C20 | 1 | 1 F F Q 20%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C105K |
+| D1, D2 | 2 | 17.1V zener diodes (3 SOT23) Central Semi CMPZ5248B+ |
+| EXT PWR | 1 | Red PC-mount test point |
+| F1 | 1 | 500mA fuse (2405) |
+| GND | 1 | Black PC-mount test point |
+| J1 | 1 | 6-pin header |
+| J2 | 1 | 2-pin header |
+| J3 | 1 | 8-pin header |
+| J4 | 1 | 3-pin header |
+| LED1-LED13 | 13 | Green LEDs |
+| P1 | 1 | USB mini-B connector |
+| P2 | 0 | Not installed, 8-pin header |
+| P3 | 0 | Not installed, 10-pin header |
+| P4 | 1 | Dual-row, 10-pin protected header |
+| P5 | 1 | 5-pin header |
+| P6 | 1 | 15-pin header |
+| P7 | 1 | 12-pin header |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -70,23 +70,23 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Features
 
-| DESIGNATION          |   QTY | DESCRIPTION                         |
-|----------------------|-------|-------------------------------------|
-| P8                   |     1 | 13-pin header                       |
-| Q1, Q2               |     2 | n-channel MOSFETs Fairchild FDC5612 |
-| R1, R2, R3           |     3 | 4.75k I Q 1% resistors (0603)       |
-| R4, R5, R6, R10, R12 |     5 | 221 I Q 1% resistors (0603)         |
-| R7, R13              |     2 | 10k I Q 1% resistors (0603)         |
-| R8, R9               |     2 | 33.2 I Q 1% resistors (0603)        |
-| R11                  |     0 | Not installed, resistor (2512)      |
-| R14                  |     1 | 11k I Q 1% resistor (0805)          |
-| R15, R16             |     2 | 5k I slide potentiometers, 30mm     |
-| R17, R18, R19        |     3 | 10k I Q 1% resistors (0805)         |
-| RP1                  |     1 | 8 x 220 I Q 5% resistor array       |
-| RP2                  |     1 | 8 x 10k I Q 5% resistor array       |
-| S1-S6                |     6 | 8-position DIP switches             |
-| S7                   |     1 | SPST pushbutton switch              |
-| S8, S9               |     2 | SPDT slide switches                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| P8 | 1 | 13-pin header |
+| Q1, Q2 | 2 | n-channel MOSFETs Fairchild FDC5612 |
+| R1, R2, R3 | 3 | 4.75k I Q 1% resistors (0603) |
+| R4, R5, R6, R10, R12 | 5 | 221 I Q 1% resistors (0603) |
+| R7, R13 | 2 | 10k I Q 1% resistors (0603) |
+| R8, R9 | 2 | 33.2 I Q 1% resistors (0603) |
+| R11 | 0 | Not installed, resistor (2512) |
+| R14 | 1 | 11k I Q 1% resistor (0805) |
+| R15, R16 | 2 | 5k I slide potentiometers, 30mm |
+| R17, R18, R19 | 3 | 10k I Q 1% resistors (0805) |
+| RP1 | 1 | 8 x 220 I Q 5% resistor array |
+| RP2 | 1 | 8 x 10k I Q 5% resistor array |
+| S1-S6 | 6 | 8-position DIP switches |
+| S7 | 1 | SPST pushbutton switch |
+| S8, S9 | 2 | SPDT slide switches |
 
 ## MAX16065 Evaluation Kit
 
@@ -94,24 +94,24 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                   |
-|---------------|-------|---------------------------------------------------------------------------------------------------------------|
-| U1            |     1 | Microcontroller (56 TQFN-EP) Maxim MAXQ2000-RBX+                                                              |
-| U2            |     1 | USB peripheral controller (24 TQFN-EP) Maxim MAX3420EETG+                                                     |
-| U3            |     1 | Dual, low-noise, LDO linear regulator (6 SOT23) Maxim MAX8882EUTAQ+                                           |
-| U4            |     1 | 12-channel flash-configurable system manager with nonvolatile fault registers (48 TQFN-EP) Maxim MAX16065ETM+ |
-| Y1            |     1 | 12MHz crystal (HCM49)                                                                                         |
-| Y2            |     1 | 20MHz crystal (HCM49)                                                                                         |
-| -             |     4 | Shunts                                                                                                        |
-| -             |     1 | MAX16065 EVALUATION KIT+                                                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | Microcontroller (56 TQFN-EP) Maxim MAXQ2000-RBX+ |
+| U2 | 1 | USB peripheral controller (24 TQFN-EP) Maxim MAX3420EETG+ |
+| U3 | 1 | Dual, low-noise, LDO linear regulator (6 SOT23) Maxim MAX8882EUTAQ+ |
+| U4 | 1 | 12-channel flash-configurable system manager with nonvolatile fault registers (48 TQFN-EP) Maxim MAX16065ETM+ |
+| Y1 | 1 | 12MHz crystal (HCM49) |
+| Y2 | 1 | 20MHz crystal (HCM49) |
+| - | 4 | Shunts |
+| - | 1 | MAX16065 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
-| Central Semiconductor   | 631-435-1110 | www.centralsemi.com   |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
 | Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
-| TDK Corp.               | 847-803-6100 | www.component.tdk.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Indicate that you are using the MAX16065 when contacting these component suppliers.
 
@@ -230,22 +230,22 @@ During a fault condition, the device can either shut off or try to sequence agai
 
 Table 1. GPIO Configuration Settings
 
-| NAME          | AVAILABLE ON GPIO   | DESCRIPTION                                                                                                                        |
-|---------------|---------------------|------------------------------------------------------------------------------------------------------------------------------------|
-| GPIO In Port  | GPIO1-GPIO8         | General-purpose input.                                                                                                             |
-| GPIO Out Port | GPIO1-GPIO8         | General-purpose output (open-drain or push-pull). The output state is controlled by the Output column.                             |
-| Fault2        | GPIO1-GPIO8         | Configurable fault outputs (open-drain or push-pull). These are configured with                                                    |
-| Fault1        | GPIO1, 2, 4-7       | the Fault Pin Dependencies control.                                                                                                |
-| FAULTPU       | GPIO3, 8            | Power-up fault. Asserts if a tracking fault occurs during power-up.                                                                |
-| Any_Fault     | GPIO1, 3, 4, 5, 7   | Fault output (open-drain or push-pull). Asserts low during any fault condition.                                                    |
-| RESET2        | GPIO2, 6, 8         | Secondary sequence reset output.                                                                                                   |
-| OVERC         | GPIO1-GPIO8         | Primary overcurrent comparator output. Asserts low when the voltage between CSP and CSM exceeds the primary overcurrent threshold. |
-| Manual Reset  | GPIO1, 3, 5, 7      | Manual reset input. When asserted low externally, this triggers a reset pulse on RESET.                                            |
-| WDO           | GPIO2, 4, 6, 8      | Watchdog output. Dedicated watchdog timer output.                                                                                  |
-| WDI           | GPIO1               | Watchdog input. Input to the internal watchdog timer.                                                                              |
-| EXTFAULT      | GPIO4, 8            | External fault input/output.                                                                                                       |
-| EN2           | GPIO5, 7            | Secondary sequence-enable input.                                                                                                   |
-| MarginB       | GPIO6               | Margining control input. When pulled low externally, this disables threshold monitoring so margining can be performed.             |
+| NAME | AVAILABLE ON GPIO | DESCRIPTION |
+| - | - | - |
+| GPIO In Port | GPIO1-GPIO8 | General-purpose input. |
+| GPIO Out Port | GPIO1-GPIO8 | General-purpose output (open-drain or push-pull). The output state is controlled by the Output column. |
+| Fault2 | GPIO1-GPIO8 | Configurable fault outputs (open-drain or push-pull). These are configured with |
+| Fault1 | GPIO1, 2, 4-7 | the Fault Pin Dependencies control. |
+| FAULTPU | GPIO3, 8 | Power-up fault. Asserts if a tracking fault occurs during power-up. |
+| Any_Fault | GPIO1, 3, 4, 5, 7 | Fault output (open-drain or push-pull). Asserts low during any fault condition. |
+| RESET2 | GPIO2, 6, 8 | Secondary sequence reset output. |
+| OVERC | GPIO1-GPIO8 | Primary overcurrent comparator output. Asserts low when the voltage between CSP and CSM exceeds the primary overcurrent threshold. |
+| Manual Reset | GPIO1, 3, 5, 7 | Manual reset input. When asserted low externally, this triggers a reset pulse on RESET. |
+| WDO | GPIO2, 4, 6, 8 | Watchdog output. Dedicated watchdog timer output. |
+| WDI | GPIO1 | Watchdog input. Input to the internal watchdog timer. |
+| EXTFAULT | GPIO4, 8 | External fault input/output. |
+| EN2 | GPIO5, 7 | Secondary sequence-enable input. |
+| MarginB | GPIO6 | Margining control input. When pulled low externally, this disables threshold monitoring so margining can be performed. |
 
 <!-- image -->
 
@@ -589,68 +589,68 @@ The manual reset button can also be used to evaluate the watchdog timer by conne
 
 ## Table 2. Jumper Functions (J1, J2, J4, S1-S6)
 
-| JUMPER   | POSITION   | FUNCTION                                                         |
-|----------|------------|------------------------------------------------------------------|
-| J1       | 5V         | Device powered from the USB voltage.                             |
-| J1       | 3.3V       | Device powered from on-board 3.3V LDO.                           |
-| J1       | EXT        | Device powered externally.                                       |
-| J2       | Open       | Biased externally (3V to 14V range).                             |
-| J2       | Closed*    | Biased to V CC.                                                  |
-| J4       | 1-2        | Single-ended mode.                                               |
-| J4       | 2-3        | Differential mode (POT1 and POT2 both controlled by EN_OUT1).    |
-| S1       | 1-8        | Loopback control.                                                |
-| S2       | 1-4        | Loopback control.                                                |
-| S2       | 5-6        | Connects POT1 to MON1/EN_OUT1.                                   |
-| S2       | 7-8        | Connects POT2 to MON2/EN_OUT2.                                   |
-| S3       | 1-3        | SMBus connects to part.                                          |
-| S3       | 4-7        | JTAG connects to part.                                           |
-| S3       | 8          | GPIO pulled up to 3.3V when on.                                  |
-| S4       | 1-3        | SMBus connects to host interface.                                |
-| S4       | 4-7        | JTAG connects to host interface.                                 |
-| S4       | 8          | GPIO LED indicators on.                                          |
-| S5       | 1-8        | Connects individual pullup resistors to GPIO.                    |
-| S6       | 1          | Connects ENABLE switch to EN pin.                                |
-| S6       | 2-3        | Connects secondary enable (EN2) switch to either GPIO5 or GPIO7. |
-| S6       | 4-7        | Connects manual reset switch (S7) to GPIO1, 3, 5, or 7.          |
-| S6       | 8          | Connects pullup resistor to RESET output.                        |
+| JUMPER | POSITION | FUNCTION |
+| - | - | - |
+| J1 | 5V | Device powered from the USB voltage. |
+| J1 | 3.3V | Device powered from on-board 3.3V LDO. |
+| J1 | EXT | Device powered externally. |
+| J2 | Open | Biased externally (3V to 14V range). |
+| J2 | Closed* | Biased to V CC. |
+| J4 | 1-2 | Single-ended mode. |
+| J4 | 2-3 | Differential mode (POT1 and POT2 both controlled by EN_OUT1). |
+| S1 | 1-8 | Loopback control. |
+| S2 | 1-4 | Loopback control. |
+| S2 | 5-6 | Connects POT1 to MON1/EN_OUT1. |
+| S2 | 7-8 | Connects POT2 to MON2/EN_OUT2. |
+| S3 | 1-3 | SMBus connects to part. |
+| S3 | 4-7 | JTAG connects to part. |
+| S3 | 8 | GPIO pulled up to 3.3V when on. |
+| S4 | 1-3 | SMBus connects to host interface. |
+| S4 | 4-7 | JTAG connects to host interface. |
+| S4 | 8 | GPIO LED indicators on. |
+| S5 | 1-8 | Connects individual pullup resistors to GPIO. |
+| S6 | 1 | Connects ENABLE switch to EN pin. |
+| S6 | 2-3 | Connects secondary enable (EN2) switch to either GPIO5 or GPIO7. |
+| S6 | 4-7 | Connects manual reset switch (S7) to GPIO1, 3, 5, or 7. |
+| S6 | 8 | Connects pullup resistor to RESET output. |
 
 ## Table 3. Jumper Function (J3)
 
-| SHUNT POSITION   | SMBus SLAVE ADDRESS   |
-|------------------|-----------------------|
-| Low*             | 1010 00XR (A0h)       |
-| High             | 1010 01XR (A4h)       |
-| SCL              | 1010 10XR (A8h)       |
-| SDA              | 1010 11XR (ACh)       |
+| SHUNT POSITION | SMBus SLAVE ADDRESS |
+| - | - |
+| Low* | 1010 00XR (A0h) |
+| High | 1010 01XR (A4h) |
+| SCL | 1010 10XR (A8h) |
+| SDA | 1010 11XR (ACh) |
 
 X = Don't care, R = Read/write select bit.
 
 ## Table 4. SMBus Connector Pinout (P5)
 
-|   PIN | FUNCTION                           |
-|-------|------------------------------------|
-|     1 | 3.3V (output only)                 |
-|     2 | SDA                                |
-|     3 | Ground                             |
-|     4 | SCL                                |
-|     5 | SMBALERT# (not used by the device) |
+| PIN | FUNCTION |
+| - | - |
+| 1 | 3.3V (output only) |
+| 2 | SDA |
+| 3 | Ground |
+| 4 | SCL |
+| 5 | SMBALERT# (not used by the device) |
 
 <!-- image -->
 
 ## Table 5. JTAG Connector Pinout (P4)
 
-|   PIN | FUNCTION           |
-|-------|--------------------|
-|     1 | TCK                |
-|     2 | Ground             |
-|     3 | TDO                |
-|     4 | 3.3V (output only) |
-|     5 | TMS                |
-|     6 | -                  |
-|     7 | -(key)             |
-|     8 | -                  |
-|     9 | TDI                |
-|    10 | Ground             |
+| PIN | FUNCTION |
+| - | - |
+| 1 | TCK |
+| 2 | Ground |
+| 3 | TDO |
+| 4 | 3.3V (output only) |
+| 5 | TMS |
+| 6 | - |
+| 7 | -(key) |
+| 8 | - |
+| 9 | TDI |
+| 10 | Ground |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -700,8 +700,8 @@ Figure 18. MAX16065EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16065EVKIT+ | EV Kit |
 
 + Denotes lead(Pb)-free and RoHS compliant.
@@ -712,8 +712,8 @@ Figure 18. MAX16065EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

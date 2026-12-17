@@ -17,10 +17,10 @@ Order the MAX5946LEVCMODU for a complete PCbased  evaluation  of  the  MAX5946L.
 
 ## Ordering Information
 
-| PART            | TEMP RANGE   | IC PACKAGE      | SMBus INTERFACE TYPE   |
-|-----------------|--------------|-----------------|------------------------|
-| MAX5946LEVKIT   | 0°C to +70°C | 36-Thin QFN-EP* | Not Included           |
-| MAX5946LEVCMODU | 0°C to +70°C | 36-Thin QFN-EP* | CMODUSB                |
+| PART | TEMP RANGE | IC PACKAGE | SMBus INTERFACE TYPE |
+| - | - | - | - |
+| MAX5946LEVKIT | 0°C to +70°C | 36-Thin QFN-EP* | Not Included |
+| MAX5946LEVCMODU | 0°C to +70°C | 36-Thin QFN-EP* | CMODUSB |
 
 Note: The MAX5946L EV kit software is provided with the MAX5946LEVKIT. However, the CMODUSB interface board is required to interface the EV kit to the computer when using the software.
 
@@ -51,55 +51,55 @@ PCI Express is a trademark of PCI-SIG Corp. SMBus is a trademark of Intel Corp. 
 
 ## MAX5946LEVCMODU (MAX5946L EV System) Component List
 
-| PART          |   QTY | DESCRIPTION             |
-|---------------|-------|-------------------------|
-| MAX5946LEVKIT |     1 | MAX5946L evaluation kit |
-| CMODUSB       |     1 | SBMus interface board   |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX5946LEVKIT | 1 | MAX5946L evaluation kit |
+| CMODUSB | 1 | SBMus interface board |
 
 ## MAX5946L Evaluation Kit/Evaluation System
 
 ## Component List
 
-| DESIGNATION                              |   QTY | DESCRIPTION                                                        |
-|------------------------------------------|-------|--------------------------------------------------------------------|
-| R3, R4                                   |     2 | 0.005 Ω ±1%, 0.5W sense resistors (2010) Vishay WSL2010R005F       |
-| R5, R8, R19, R20, R21, R26, R27, R34-R37 |     0 | Not installed, resistors (0805)                                    |
-| R6, R7, R9-R12, R15, R16, R22, R23, R24  |    11 | 10k Ω ±5% resistors (0603)                                         |
-| R13, R14, R17, R18, R28, R29, R32, R33   |     8 | 150 Ω ±5% resistors (0603)                                         |
-| R25                                      |     1 | 750 Ω ±1% resistor (1210)                                          |
-| R30, R31                                 |     2 | 1k Ω ±5% resistors (1206)                                          |
-| R38-R41                                  |     4 | 51k Ω ±5% resistors (0603)                                         |
-| R42, R43                                 |     2 | 3.3k Ω ±5% resistors (0603)                                        |
-| SW1, SW2                                 |     2 | SPST momentary-contact switches                                    |
-| SW3-SW6                                  |     4 | SPDT slide switches                                                |
-| TP1-TP4, TP6-TP10, TP21, TP22, TP27,TP28 |    13 | PC test points, red                                                |
-| TP5, TP11, TP12, TP15-TP20, TP29, TP30   |    11 | PC test points, black                                              |
-| TP13, TP14, TP23-TP26                    |     6 | PC test points, miniature, red                                     |
-| U1                                       |     1 | MAX5946LETX (36-pin thin QFN, 6mm x 6mm)                           |
-| U2                                       |     1 | 16-port I/O expander (24-pin thin QFN, 4mm x 4mm) Maxim MAX7313ATG |
-| VIN1, VIN2, VIN3, GND,GND                |     5 | Uninsulated banana jacks                                           |
-| None                                     |     8 | Shunts (JU1-JU8)                                                   |
-| None                                     |     5 | Rubber bumpers                                                     |
-| None                                     |     1 | MAX5946L evaluation kit software CD-ROM                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R3, R4 | 2 | 0.005 Ω ±1%, 0.5W sense resistors (2010) Vishay WSL2010R005F |
+| R5, R8, R19, R20, R21, R26, R27, R34-R37 | 0 | Not installed, resistors (0805) |
+| R6, R7, R9-R12, R15, R16, R22, R23, R24 | 11 | 10k Ω ±5% resistors (0603) |
+| R13, R14, R17, R18, R28, R29, R32, R33 | 8 | 150 Ω ±5% resistors (0603) |
+| R25 | 1 | 750 Ω ±1% resistor (1210) |
+| R30, R31 | 2 | 1k Ω ±5% resistors (1206) |
+| R38-R41 | 4 | 51k Ω ±5% resistors (0603) |
+| R42, R43 | 2 | 3.3k Ω ±5% resistors (0603) |
+| SW1, SW2 | 2 | SPST momentary-contact switches |
+| SW3-SW6 | 4 | SPDT slide switches |
+| TP1-TP4, TP6-TP10, TP21, TP22, TP27,TP28 | 13 | PC test points, red |
+| TP5, TP11, TP12, TP15-TP20, TP29, TP30 | 11 | PC test points, black |
+| TP13, TP14, TP23-TP26 | 6 | PC test points, miniature, red |
+| U1 | 1 | MAX5946LETX (36-pin thin QFN, 6mm x 6mm) |
+| U2 | 1 | 16-port I/O expander (24-pin thin QFN, 4mm x 4mm) Maxim MAX7313ATG |
+| VIN1, VIN2, VIN3, GND,GND | 5 | Uninsulated banana jacks |
+| None | 8 | Shunts (JU1-JU8) |
+| None | 5 | Rubber bumpers |
+| None | 1 | MAX5946L evaluation kit software CD-ROM |
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                |
-|--------------------|-------|--------------------------------------------------------------------------------------------|
-| C1                 |     1 | 1500µF, 16V electrolytic capacitor (12.5mm x 13.5mm case) Panasonic EEVFK1C152Q            |
-| C2                 |     1 | 3300µF, 6.3V low-Z electrolytic capacitor (12.5mm x 13.5mm case) Sanyo 6.3CV3300KX         |
-| C3, C7, C8         |     3 | 10µF ±20%, 25V X7R ceramic capacitors (1812) TDK 4532X7R1E106M                             |
-| C4, C13-C18        |     7 | 1µF ±10%, 16V X7R ceramic capacitors (0805) Murata GRM21BR71C105K                          |
-| C5, C6             |     2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K                        |
-| C9-C12             |     0 | Not installed, ceramic capacitors (0805)                                                   |
-| D1, D2, D3, D6-D10 |     8 | Green surface-mount LEDs (1206)                                                            |
-| D4, D5             |     2 | Yellow surface-mount LEDs (1206)                                                           |
-| D11                |     1 | 1A, 40V Schottky diode (SOD-123) Diodes Inc. 1N5819HW                                      |
-| J1, J2             |     2 | PCI Express-16 connectors Molex 87715-3305                                                 |
-| J3                 |     1 | 16-pin header                                                                              |
-| J4                 |     1 | 2 x 10 right-angle female receptacle                                                       |
-| JU1-JU4            |     4 | 2-pin headers                                                                              |
-| JU5-JU8            |     4 | 3-pin headers                                                                              |
-| N1-N4              |     4 | 20V, 13.4A n-channel MOSFETs(SO-8) Vishay Si7448DP-T1                                      |
-| R1, R2             |     2 | 0.008 Ω ±2%, 0.5W sense resistors (2010) IRC LRC-LRF2010-01-R008-G or Vishay WSL20108L600F |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1500µF, 16V electrolytic capacitor (12.5mm x 13.5mm case) Panasonic EEVFK1C152Q |
+| C2 | 1 | 3300µF, 6.3V low-Z electrolytic capacitor (12.5mm x 13.5mm case) Sanyo 6.3CV3300KX |
+| C3, C7, C8 | 3 | 10µF ±20%, 25V X7R ceramic capacitors (1812) TDK 4532X7R1E106M |
+| C4, C13-C18 | 7 | 1µF ±10%, 16V X7R ceramic capacitors (0805) Murata GRM21BR71C105K |
+| C5, C6 | 2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C9-C12 | 0 | Not installed, ceramic capacitors (0805) |
+| D1, D2, D3, D6-D10 | 8 | Green surface-mount LEDs (1206) |
+| D4, D5 | 2 | Yellow surface-mount LEDs (1206) |
+| D11 | 1 | 1A, 40V Schottky diode (SOD-123) Diodes Inc. 1N5819HW |
+| J1, J2 | 2 | PCI Express-16 connectors Molex 87715-3305 |
+| J3 | 1 | 16-pin header |
+| J4 | 1 | 2 x 10 right-angle female receptacle |
+| JU1-JU4 | 4 | 2-pin headers |
+| JU5-JU8 | 4 | 3-pin headers |
+| N1-N4 | 4 | 20V, 13.4A n-channel MOSFETs(SO-8) Vishay Si7448DP-T1 |
+| R1, R2 | 2 | 0.008 Ω ±2%, 0.5W sense resistors (2010) IRC LRC-LRF2010-01-R008-G or Vishay WSL20108L600F |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -109,15 +109,15 @@ PCI Express is a trademark of PCI-SIG Corp. SMBus is a trademark of Intel Corp. 
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | FAX          | WEBSITE               |
-|-------------------------|--------------|--------------|-----------------------|
-| Diodes Inc.             | 805-446-4800 | 805-446-4850 | www.diodes.com        |
-| IRC                     | 361-992-7900 | 361-992-3377 | www.irctt.com         |
-| Murata                  | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Panasonic               | 714-373-7366 | 714-737-7323 | www.panasonic.com     |
-| Sanyo Electronic Device | 619-661-6835 | 619-661-1055 | www.sanyodevice.com   |
-| TDK                     | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Vishay                  | -            | -            | www.vishay.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Diodes Inc. | 805-446-4800 | 805-446-4850 | www.diodes.com |
+| IRC | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Panasonic | 714-373-7366 | 714-737-7323 | www.panasonic.com |
+| Sanyo Electronic Device | 619-661-6835 | 619-661-1055 | www.sanyodevice.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Vishay | - | - | www.vishay.com |
 
 Note: Indicate that you are using the MAX5946L when contacting these component suppliers.
 
@@ -197,12 +197,12 @@ The EV kit also features PC board pads for installing external resistors and cap
 
 ## Table 1. Channel A and B Presence-Detection Functions
 
-| JUMPER   | SHUNT     | MAX5946L PIN CONNECTION   | EV KIT OPERATION SIMULATED             |
-|----------|-----------|---------------------------|----------------------------------------|
-| JU1      | Installed | PRES-DETA pin pulled low  | PCI Express card inserted in channel A |
-| JU1      | None *    | PRES-DETA pin pulled high | No PCI Express card in channel A       |
-| JU2      | Installed | PRES-DETB pin pulled low  | PCI Express card inserted in channel B |
-| JU2      | None *    | PRES-DETB pin pulled high | No PCI Express card in channel B       |
+| JUMPER | SHUNT | MAX5946L PIN CONNECTION | EV KIT OPERATION SIMULATED |
+| - | - | - | - |
+| JU1 | Installed | PRES-DETA pin pulled low | PCI Express card inserted in channel A |
+| JU1 | None * | PRES-DETA pin pulled high | No PCI Express card in channel A |
+| JU2 | Installed | PRES-DETB pin pulled low | PCI Express card inserted in channel B |
+| JU2 | None * | PRES-DETB pin pulled high | No PCI Express card in channel B |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -212,21 +212,21 @@ The EV kit also features PC board pads for installing external resistors and cap
 
 ## Table 2. Channel A Switch Functions
 
-| SWITCH   | SWITCH STATE   | MAX5946L PIN CONNECTION   | MAX5946L OPERATION                       |
-|----------|----------------|---------------------------|------------------------------------------|
-| SW5      | On             | ONA pin pulled high       | Enable channel A main outputs            |
-| SW5      | Off            | ONA pin pulled low        | Disable channel A main outputs           |
-| SW6      | On             | AUXONA pin pulled high    | Enable channel A +3.3V auxiliary output  |
-| SW6      | Off            | AUXONA pin pulled low     | Disable channel A +3.3V auxiliary output |
+| SWITCH | SWITCH STATE | MAX5946L PIN CONNECTION | MAX5946L OPERATION |
+| - | - | - | - |
+| SW5 | On | ONA pin pulled high | Enable channel A main outputs |
+| SW5 | Off | ONA pin pulled low | Disable channel A main outputs |
+| SW6 | On | AUXONA pin pulled high | Enable channel A +3.3V auxiliary output |
+| SW6 | Off | AUXONA pin pulled low | Disable channel A +3.3V auxiliary output |
 
 ## Table 3. Channel B Switch Functions
 
-| SWITCH   | SWITCH STATE   | MAX5946L PIN CONNECTION   | MAX5946L OPERATION                       |
-|----------|----------------|---------------------------|------------------------------------------|
-| SW3      | On             | ONB pin pulled high       | Enable channel B main outputs            |
-| SW3      | Off            | ONB pin pulled low        | Disable channel B main outputs           |
-| SW4      | On             | AUXONB pin pulled high    | Enable channel B +3.3V auxiliary output  |
-| SW4      | Off            | AUXONB pin pulled low     | Disable channel B +3.3V auxiliary output |
+| SWITCH | SWITCH STATE | MAX5946L PIN CONNECTION | MAX5946L OPERATION |
+| - | - | - | - |
+| SW3 | On | ONB pin pulled high | Enable channel B main outputs |
+| SW3 | Off | ONB pin pulled low | Disable channel B main outputs |
+| SW4 | On | AUXONB pin pulled high | Enable channel B +3.3V auxiliary output |
+| SW4 | Off | AUXONB pin pulled low | Disable channel B +3.3V auxiliary output |
 
 ## Channel A Enable/Disable Switches
 
@@ -268,16 +268,16 @@ Evaluating Other MAX5946 Hot-Plug Controllers The MAX5946L EV kit can be used to
 
 ## Table 4. MAX5946L Channel A and B On Signals Configuration
 
-| JUMPER   | SHUNT LOCATION   | MAX5946L PIN CONNECTION                        | EV KIT OPERATION          |
-|----------|------------------|------------------------------------------------|---------------------------|
-| JU5      | 1 and 2          | AUXONA controlled by SW6                       | Local switch control      |
-| JU6      | 1 and 2          | ONA controlled by SW5                          | Local switch control      |
-| JU7      | 1 and 2          | ONB controlled by SW3                          | Local switch control      |
-| JU8      | 1 and 2          | AUXONB controlled by SW4                       | Local switch control      |
-| JU5      | 2 and 3          | AUXONA controlled by U2, MAX7313 through SMBus | SMBus or computer control |
-| JU6      | 2 and 3          | ONA controlled by U2, MAX7313 through SMBus    | SMBus or computer control |
-| JU7      | 2 and 3          | ONB controlled by U2, MAX7313 through SMBus    | SMBus or computer control |
-| JU8      | 2 and 3          | AUXONB controlled by U2, MAX7313 through SMBus | SMBus or computer control |
+| JUMPER | SHUNT LOCATION | MAX5946L PIN CONNECTION | EV KIT OPERATION |
+| - | - | - | - |
+| JU5 | 1 and 2 | AUXONA controlled by SW6 | Local switch control |
+| JU6 | 1 and 2 | ONA controlled by SW5 | Local switch control |
+| JU7 | 1 and 2 | ONB controlled by SW3 | Local switch control |
+| JU8 | 1 and 2 | AUXONB controlled by SW4 | Local switch control |
+| JU5 | 2 and 3 | AUXONA controlled by U2, MAX7313 through SMBus | SMBus or computer control |
+| JU6 | 2 and 3 | ONA controlled by U2, MAX7313 through SMBus | SMBus or computer control |
+| JU7 | 2 and 3 | ONB controlled by U2, MAX7313 through SMBus | SMBus or computer control |
+| JU8 | 2 and 3 | AUXONB controlled by U2, MAX7313 through SMBus | SMBus or computer control |
 
 ## MAX7313 Input/Output Expander and SMBus Interface
 
@@ -301,19 +301,19 @@ A mouse or the tab key is used to navigate the Main Window items. Upon starting 
 
 Table 5. MAX7313 Port Configuration/Function for Channel A
 
-| MAX7313 PORT (REGISTER)   | PORT P7 (BIT D7)   | PORT P6 (BIT D6)   | PORT P5 (BIT D5)   | PORT P4 (BIT D4)   | PORT P3 (BIT D3)   | PORT P2 (BIT D2)   | PORT P1 (BIT D1)   | PORT P0 (BIT D0)   |
-|---------------------------|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|
-| Port Configuration        | Output             | Output             | Input              | Input              | Output             | Output             | Input              | Input              |
-| EV Kit Function           | YELLOW LED (D4)    | GREEN LED (D3)     | PRES- DETA\        | FAULTA             | AUXONA             | ONA                | OUT1               | MRLA               |
+| MAX7313 PORT (REGISTER) | PORT P7 (BIT D7) | PORT P6 (BIT D6) | PORT P5 (BIT D5) | PORT P4 (BIT D4) | PORT P3 (BIT D3) | PORT P2 (BIT D2) | PORT P1 (BIT D1) | PORT P0 (BIT D0) |
+| - | - | - | - | - | - | - | - | - |
+| Port Configuration | Output | Output | Input | Input | Output | Output | Input | Input |
+| EV Kit Function | YELLOW LED (D4) | GREEN LED (D3) | PRES- DETA\ | FAULTA | AUXONA | ONA | OUT1 | MRLA |
 
 Table 6. MAX7313 Port Configuration/Function for Channel B
 
 Figure 2. The two-wire interface window provides direct, low-level access to the MAX5946L through the SMBus 2-wire interface.
 
-| MAX7313PORT (REGISTER)   | PORT P15 (BIT D7)   | PORT P14 (BIT D6)   | PORT P13 (BIT D5)   | PORT P12 (BIT D4)   | PORT P11 (BIT D3)   | PORT P10 (BIT D2)   | PORT P9 (BIT D1)   | PORT P8 (BIT D0)   |
-|--------------------------|---------------------|---------------------|---------------------|---------------------|---------------------|---------------------|--------------------|--------------------|
-| Port Configuration       | Output              | Output              | Input               | Input               | Output              | Output              | Input              | Input              |
-| EV Kit Function          | YELLOW LED (D5)     | GREEN LED (D6)      | PRES-DETB\          | FAULTB              | AUXONB              | ONB                 | OUT2               | MRLB               |
+| MAX7313PORT (REGISTER) | PORT P15 (BIT D7) | PORT P14 (BIT D6) | PORT P13 (BIT D5) | PORT P12 (BIT D4) | PORT P11 (BIT D3) | PORT P10 (BIT D2) | PORT P9 (BIT D1) | PORT P8 (BIT D0) |
+| - | - | - | - | - | - | - | - | - |
+| Port Configuration | Output | Output | Input | Input | Output | Output | Input | Input |
+| EV Kit Function | YELLOW LED (D5) | GREEN LED (D6) | PRES-DETB\ | FAULTB | AUXONB | ONB | OUT2 | MRLB |
 
 <!-- image -->
 

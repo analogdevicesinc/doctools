@@ -3,18 +3,18 @@
 
 The MAX2838 evaluation kit (EV kit) simplifies testing of the MAX2838 receive and transmit performance in WiMAX™ applications operating in the 3.3GHz to 3.9GHz ISM band. The EV kit provides 50 Ω SMA connectors for all RF and baseband inputs and outputs. Differential to single-ended and single-ended to differential line drivers are provided to convert the differential I/Q baseband inputs and outputs to single ended.
 
-| DESIGNATION                                             |   QTY | DESCRIPTION                                                   |
-|---------------------------------------------------------|-------|---------------------------------------------------------------|
-| C3, C8, C24, C28, C30, C33, C38, C41-C44, C47, C75, C77 |     0 | Not installed, capacitors                                     |
-| C4-C7, C10, C13, C17, C18, C40, C45, C46, C59, C60, C67 |    14 | 0.1µF ± 10% ceramic capacitors (0402) Murata GRM155R61A104K   |
-| C9, C16, C31, C70, C74, C86, C89                        |     7 | 0.033µF ± 10% ceramic capacitors (0402) Murata GRM155R71A333K |
-| C11, C23, C26, C32                                      |     4 | 0.01µF ± 10% ceramic capacitors (0402) Murata GRM155R71E103K  |
-| C12, C53, C55, C66                                      |     4 | 10µF ± 10% tantalum capacitors- R-case AVX TAJR106K006R       |
-| C14                                                     |     1 | 2200pF ± 10% ceramic capacitor (0402) Murata GRM155R71H222K   |
-| C19, C88                                                |     2 | 0.15µF ± 10% ceramic capacitors (0402) Murata GRM155R61A154K  |
-| C20, C29, C35                                           |     3 | 1.0µF ± 10% ceramic capacitors (0805) Murata GRM155R60J105K   |
-| C25                                                     |     1 | 1000pF ± 5% ceramic capacitor (0402) Murata GRM1555C1H102J    |
-| C27                                                     |     1 | 2.2µF ± 10% tantalum capacitor- R-case AVX TAJR225K006R       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C3, C8, C24, C28, C30, C33, C38, C41-C44, C47, C75, C77 | 0 | Not installed, capacitors |
+| C4-C7, C10, C13, C17, C18, C40, C45, C46, C59, C60, C67 | 14 | 0.1µF ± 10% ceramic capacitors (0402) Murata GRM155R61A104K |
+| C9, C16, C31, C70, C74, C86, C89 | 7 | 0.033µF ± 10% ceramic capacitors (0402) Murata GRM155R71A333K |
+| C11, C23, C26, C32 | 4 | 0.01µF ± 10% ceramic capacitors (0402) Murata GRM155R71E103K |
+| C12, C53, C55, C66 | 4 | 10µF ± 10% tantalum capacitors- R-case AVX TAJR106K006R |
+| C14 | 1 | 2200pF ± 10% ceramic capacitor (0402) Murata GRM155R71H222K |
+| C19, C88 | 2 | 0.15µF ± 10% ceramic capacitors (0402) Murata GRM155R61A154K |
+| C20, C29, C35 | 3 | 1.0µF ± 10% ceramic capacitors (0805) Murata GRM155R60J105K |
+| C25 | 1 | 1000pF ± 5% ceramic capacitor (0402) Murata GRM1555C1H102J |
+| C27 | 1 | 2.2µF ± 10% tantalum capacitor- R-case AVX TAJR225K006R |
 
 WiMAX is a trademark of WiMAX forum.
 
@@ -30,28 +30,28 @@ WiMAX is a trademark of WiMAX forum.
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX2838EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                   |
-|-----------------|-------|---------------------------------------------------------------|
-| C37, C39        |     2 | 2.2µF ± 10% ceramic capacitors (0603) Murata GRM188R61A225K   |
-| C48, C49        |     2 | 3.3pF ± 0.1pF ceramic capacitors (0402) Murata GRM1555C1H3R3B |
-| C68, C69        |     2 | 4.7pF ± 0.1pF ceramic capacitors (0402) Murata GRM1555C1H4R7B |
-| C79             |     1 | 120pF ± 5% ceramic capacitor (0402) Murata GRM1555C1H121J     |
-| C81, C83        |     2 | 2.4pF ± 0.1pF ceramic capacitors (0402) Murata GRM1555C1H2R4B |
-| J17             |     0 | Not installed, 2 x 13-pin header                              |
-| J18             |     1 | DB25 horizontal male PCB connector AMP 5747238-4              |
-| L1              |     1 | 2.2nH ±0.1nH inductor (0402) Murata LQP15MN2N2B02             |
-| L2, L4, L5      |     0 | Not installed, inductors                                      |
-| L7              |     1 | 4.7nH ±0.1nH inductor (0402) Murata LQP15MN4R7B02             |
-| R1, R7          |     2 | 200 Ω ±1% resistors (0402)                                    |
-| R2, R5, R6, R38 |     4 | 205 Ω ± 1% resistors (0402)                                   |
-| R3, R10         |     2 | 226 Ω ± 1% resistors (0402)                                   |
-| R4, R26         |     2 | 49.9 Ω ± 1% resistors (0402)                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C37, C39 | 2 | 2.2µF ± 10% ceramic capacitors (0603) Murata GRM188R61A225K |
+| C48, C49 | 2 | 3.3pF ± 0.1pF ceramic capacitors (0402) Murata GRM1555C1H3R3B |
+| C68, C69 | 2 | 4.7pF ± 0.1pF ceramic capacitors (0402) Murata GRM1555C1H4R7B |
+| C79 | 1 | 120pF ± 5% ceramic capacitor (0402) Murata GRM1555C1H121J |
+| C81, C83 | 2 | 2.4pF ± 0.1pF ceramic capacitors (0402) Murata GRM1555C1H2R4B |
+| J17 | 0 | Not installed, 2 x 13-pin header |
+| J18 | 1 | DB25 horizontal male PCB connector AMP 5747238-4 |
+| L1 | 1 | 2.2nH ±0.1nH inductor (0402) Murata LQP15MN2N2B02 |
+| L2, L4, L5 | 0 | Not installed, inductors |
+| L7 | 1 | 4.7nH ±0.1nH inductor (0402) Murata LQP15MN4R7B02 |
+| R1, R7 | 2 | 200 Ω ±1% resistors (0402) |
+| R2, R5, R6, R38 | 4 | 205 Ω ± 1% resistors (0402) |
+| R3, R10 | 2 | 226 Ω ± 1% resistors (0402) |
+| R4, R26 | 2 | 49.9 Ω ± 1% resistors (0402) |
 
 1
 
@@ -59,43 +59,43 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## MAX2838 Evaluation Kit
 
-| DESIGNATION                                                                                |   QTY | DESCRIPTION                                                |
-|--------------------------------------------------------------------------------------------|-------|------------------------------------------------------------|
-| R8, R11, R15, R19, R23, R24, R25, R27, R28, R30, R35, R39, R41, R43, R45-R50, R52-R64, R66 |     0 | Not installed, resistors                                   |
-| R12, R31, R40, R42, R65, R67                                                               |     0 | Not installed, resistors                                   |
-| R20, R51                                                                                   |     2 | 750 Ω ±5% resistors (0402)                                 |
-| R21, R22                                                                                   |     2 | 61.9 Ω ±1% resistors (0402)                                |
-| R33, R36                                                                                   |     2 | 1k Ω trimmer potentiometers Bourns 3296W-1-102LF           |
-| R34                                                                                        |     1 | 620 Ω ±5% resistor (0402)                                  |
-| R37                                                                                        |     1 | 301 Ω ±1% resistor (0402)                                  |
-| R44                                                                                        |     1 | 10 Ω ±5% resistor (0402)                                   |
-| R68                                                                                        |     1 | 0 Ω ±5% resistor (0402)                                    |
-| T1, T2                                                                                     |     2 | 3.6GHz RF baluns Murata LDB213G6010C-001                   |
-| T3                                                                                         |     1 | 4.5GHz RF balun Murata LDB184G5010C-110                    |
-| U1, U3                                                                                     |     2 | Low-noise differential ADC drivers ADI AD8139ARDZ          |
-| U2, U6                                                                                     |     2 | Maxim MAX4444ESE+ (16 narrow SO)                           |
-| U4                                                                                         |     1 | Maxim MAX2838ETM+ (48 Thin QFN-EP, 6mm x 6mm x 0.8mm)      |
-| U7                                                                                         |     1 | Low-dropout linear regulator Maxim MAX8887EZK29+ (5 SOT23) |
-| U8, U9                                                                                     |     2 | SN74LVTH244ADB Texas Instruments SN74LVTH244ADBR           |
-| U10                                                                                        |     1 | Low-dropout voltage reference Maxim MAX6062AEUR+ (3 SOT23) |
-| U11                                                                                        |     1 | 40MHz TCXO Kyocera KT3225N40000ECV28ZAA                    |
-| U13                                                                                        |     1 | Ultra-low-noise LDO Maxim MAX8510EXK29+ (5 SC70)           |
-| U14                                                                                        |     0 | Not installed, ultra-low-noise LDO                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R8, R11, R15, R19, R23, R24, R25, R27, R28, R30, R35, R39, R41, R43, R45-R50, R52-R64, R66 | 0 | Not installed, resistors |
+| R12, R31, R40, R42, R65, R67 | 0 | Not installed, resistors |
+| R20, R51 | 2 | 750 Ω ±5% resistors (0402) |
+| R21, R22 | 2 | 61.9 Ω ±1% resistors (0402) |
+| R33, R36 | 2 | 1k Ω trimmer potentiometers Bourns 3296W-1-102LF |
+| R34 | 1 | 620 Ω ±5% resistor (0402) |
+| R37 | 1 | 301 Ω ±1% resistor (0402) |
+| R44 | 1 | 10 Ω ±5% resistor (0402) |
+| R68 | 1 | 0 Ω ±5% resistor (0402) |
+| T1, T2 | 2 | 3.6GHz RF baluns Murata LDB213G6010C-001 |
+| T3 | 1 | 4.5GHz RF balun Murata LDB184G5010C-110 |
+| U1, U3 | 2 | Low-noise differential ADC drivers ADI AD8139ARDZ |
+| U2, U6 | 2 | Maxim MAX4444ESE+ (16 narrow SO) |
+| U4 | 1 | Maxim MAX2838ETM+ (48 Thin QFN-EP, 6mm x 6mm x 0.8mm) |
+| U7 | 1 | Low-dropout linear regulator Maxim MAX8887EZK29+ (5 SOT23) |
+| U8, U9 | 2 | SN74LVTH244ADB Texas Instruments SN74LVTH244ADBR |
+| U10 | 1 | Low-dropout voltage reference Maxim MAX6062AEUR+ (3 SOT23) |
+| U11 | 1 | 40MHz TCXO Kyocera KT3225N40000ECV28ZAA |
+| U13 | 1 | Ultra-low-noise LDO Maxim MAX8510EXK29+ (5 SC70) |
+| U14 | 0 | Not installed, ultra-low-noise LDO |
 
 ## Component List (continued)
 
-| DESIGNATION                                                                                                                                                                 |   QTY | DESCRIPTION                                           |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------------------------------------------------------|
-| B1-B7, CSB, DIN, DOUT, ENABLE, PABIAS, RXHP, RXTX, SCLK, TPCLKOUT, TPSPIDOUT, TXENOUT/RSSI, VCM                                                                             |    19 | Test points, PCB mini-red Keystone 5000               |
-| CLKCOUT, RXBBI, RXBBQ, RXRF, TXBBI, TXBBQ, TXRF, VCOIO                                                                                                                      |     8 | SMA edge-mount connectors, round Johnson 142-0701-801 |
-| FREF                                                                                                                                                                        |     0 | Not installed, SMA edge-mount connector               |
-| GND1, GND2                                                                                                                                                                  |     2 | Test points, PCB black Keystone 5011                  |
-| JPB1-JPB7, JPSHDNB, RXBBBUF                                                                                                                                                 |     9 | 1 x 3-pin headers Sullins PEC36SAAN                   |
-| JP2CSB, JPENABLE, JPRXHP, JPRXTX, JPSHDNB, JPSPICLK, JPSPIDIN                                                                                                               |     0 | Not installed, 1 x 3-pin headers                      |
-| VCCCP,VCCDB, VCCDIG,VCCLNA, VCCLO,VCCPAD, VCCREF,VCCRXFL, VCCRXMX, VCCRXVGA, VCCTCXO, VCCTXMX, VCCVCO, JPRXBBI+, JPRXBBI-, JPRXBBQ+, JPRXBBQ-, JPTXBBI+,JPTXBBI-, JPTXBBQ+, |     0 | Not installed, 1 x 2-pin headers                      |
-| +5V, -5V, VBAT, VCCAUX                                                                                                                                                      |     4 | Test points, PCB red Keystone 5010                    |
-| -                                                                                                                                                                           |     8 | Shunts (JPB1-JPB7, RXBBBUF) Sullins SSC02SYAN         |
-| -                                                                                                                                                                           |     1 | MAX2838 EV Kit+ PCB                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| B1-B7, CSB, DIN, DOUT, ENABLE, PABIAS, RXHP, RXTX, SCLK, TPCLKOUT, TPSPIDOUT, TXENOUT/RSSI, VCM | 19 | Test points, PCB mini-red Keystone 5000 |
+| CLKCOUT, RXBBI, RXBBQ, RXRF, TXBBI, TXBBQ, TXRF, VCOIO | 8 | SMA edge-mount connectors, round Johnson 142-0701-801 |
+| FREF | 0 | Not installed, SMA edge-mount connector |
+| GND1, GND2 | 2 | Test points, PCB black Keystone 5011 |
+| JPB1-JPB7, JPSHDNB, RXBBBUF | 9 | 1 x 3-pin headers Sullins PEC36SAAN |
+| JP2CSB, JPENABLE, JPRXHP, JPRXTX, JPSHDNB, JPSPICLK, JPSPIDIN | 0 | Not installed, 1 x 3-pin headers |
+| VCCCP,VCCDB, VCCDIG,VCCLNA, VCCLO,VCCPAD, VCCREF,VCCRXFL, VCCRXMX, VCCRXVGA, VCCTCXO, VCCTXMX, VCCVCO, JPRXBBI+, JPRXBBI-, JPRXBBQ+, JPRXBBQ-, JPTXBBI+,JPTXBBI-, JPTXBBQ+, | 0 | Not installed, 1 x 2-pin headers |
+| +5V, -5V, VBAT, VCCAUX | 4 | Test points, PCB red Keystone 5010 |
+| - | 8 | Shunts (JPB1-JPB7, RXBBBUF) Sullins SSC02SYAN |
+| - | 1 | MAX2838 EV Kit+ PCB |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -103,12 +103,12 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component Suppliers
 
-| SUPPLIER                   | PHONE        | WEBSITE                     |
-|----------------------------|--------------|-----------------------------|
-| Analog Device              | 800-262-5643 | www.analog.com              |
-| Digi-Key Corp.             | 800-344-4539 | www.digikey.com             |
-| Keystone Electronics Corp. | 800-221-5510 | www.keyelco.com             |
-| Murata Mfg. Co., Ltd.      | 770-436-1300 | www.murata-northamerica.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Analog Device | 800-262-5643 | www.analog.com |
+| Digi-Key Corp. | 800-344-4539 | www.digikey.com |
+| Keystone Electronics Corp. | 800-221-5510 | www.keyelco.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX2838 when contacting these component suppliers.
 

@@ -53,11 +53,11 @@ This section is a step-by-step guide to operating the EV kits and their function
 
 ## Component Suppliers
 
-| SUPPLIER                             | WEBSITE                   |
-|--------------------------------------|---------------------------|
-| Digi-Key                             | www.digikey.com           |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Digi-Key | www.digikey.com |
 | Johnson/Cinch Connectivity Solutions | www.johnsoncomponents.com |
-| Keystone                             | www.keyelco.com           |
+| Keystone | www.keyelco.com |
 
 ## Component Information, PCB Layout, and Schematics
 
@@ -71,8 +71,8 @@ See the following links for component information, PCB layout diagrams, and sche
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX2686EVKIT+ | EV Kit |
 | MAX2688EVKIT+ | EV Kit |
 
@@ -84,9 +84,9 @@ A good printed-circuit board (PCB) is an essential part of RF circuit design.  T
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/16            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at w.maximintegrated.com.
 
@@ -94,44 +94,44 @@ Maxim Integrated cannot assume responsibility for use of any circuitry other tha
 
 Evaluates: MAX2686/MAX2688
 
-| MAX2686EVKIT+, Rev A, 08 April 2010   | MAX2686EVKIT+, Rev A, 08 April 2010   | MAX2686EVKIT+, Rev A, 08 April 2010        | MAX2686EVKIT+, Rev A, 08 April 2010   |
-|---------------------------------------|---------------------------------------|--------------------------------------------|---------------------------------------|
-| Reference Designators                 | Part Number                           | Description                                | Per                                   |
-| C1                                    | GRM1555C1H390J                        | 0402 Capacitor 39pF 5%                     | 1                                     |
-| C3                                    | GRM1555C1H100J                        | 5% 10pF Capacitor 0402                     | 1                                     |
-| C2                                    | GRM155R71C104K                        | 10% 100nF Capacitor 0402                   | 1                                     |
-| C4                                    | TAJC106K016                           | TANTALUM CAPACITORS, STANDARD RANGE        | 1                                     |
-| C13                                   | GRM1555C1H101J                        | 5% 100pF Capacitor 0402                    | 1                                     |
-| L1                                    | LQW15AN6N8H00B                        | 5% 6.8nH Inductor 0402                     | 1                                     |
-| R6                                    | Use Lead-Free Parts Only              | 1% ohm 24.9k Resistor 0402                 | 1                                     |
-| U1                                    | MAX2686EWS+                           | LNA GPS                                    | 1                                     |
-| RFIN RFOUT                            | Johnson: 142-0701-801                 | SMA End Launch Jack Receptacle 0.062"      | 2                                     |
-| SHDNB                                 | Sullins: PEC36SAAN                    | 1x3 Header, 100 mil centers                | 1                                     |
-| GND VCC                               | Key 5000 stone                        | Mini-Red PC                                | 2                                     |
-|                                       |                                       | 7/8 x 7 x 3/16 9 Brown Small Box           | 1                                     |
-|                                       |                                       | ESD Bag, Static Shield Zip 4x6 w/esd logo  | 1                                     |
-|                                       |                                       | 5 x 12 x 12 static anti Foam Pink          | 1                                     |
-|                                       |                                       | WEB instructions for Maxim Data Sheet      |                                       |
-|                                       |                                       | MAX2686 Evaluation Kit Circuit Board Rev 3 | 1                                     |
-| MAX2688EVKIT+, Rev 3A, 08 April 2010  | MAX2688EVKIT+, Rev 3A, 08 April 2010  | MAX2688EVKIT+, Rev 3A, 08 April 2010       | MAX2688EVKIT+, Rev 3A, 08 April 2010  |
-| Reference                             |                                       |                                            |                                       |
-| Designators                           | Part Number                           | Description                                | Per                                   |
-| C1                                    | GRM1555C1H390J                        | 5% 39pF Capacitor 0402                     | 1                                     |
-| C3                                    | GRM1555C1H100J                        | 0402 Capacitor 10pF 5%                     | 1                                     |
-| C2                                    | GRM155R71C104K                        | 0402 Capacitor 100nF 10%                   | 1                                     |
-| C4                                    | TAJC106K016                           | TANTALUM CAPACITORS, STANDARD RANGE        | 1                                     |
-| C13                                   | GRM1555C1H101J                        | 0402 Capacitor 100pF 5%                    | 1                                     |
-| L1                                    | LQW15AN6N2C00                         | 0402 Inductor 6.2nH 0.2nH                  | 1                                     |
-| R6                                    | Use Lead-Free Parts Only              | 0402 Resistor 24.9k ohm 1%                 | 1                                     |
-| U1                                    | MAX2688EWS+                           | GPS LNA                                    | 1                                     |
-| RFIN RFOUT                            | Johnson: 142-0701-801                 | SMA End Launch Jack Receptacle 0.062"      | 2                                     |
-| SHDNB                                 | Sullins: PEC36SAAN                    | 1x3 Header, 100 mil centers                | 1                                     |
-| GND VCC                               | Keystone 5000                         | PC Mini-Red                                | 2                                     |
-|                                       |                                       | Box Small Brown 9 3/16 x 7 x 7/8           | 1                                     |
-|                                       |                                       | ESD Bag, Static Shield Zip 4x6 w/esd logo  | 1                                     |
-|                                       |                                       | Pink Foam anti static 12 x 12 x 5          | 1                                     |
-|                                       |                                       | WEB instructions for Maxim Data Sheet      |                                       |
-|                                       |                                       | MAX2688 Evaluation Kit Circuit Board Rev 3 | 1                                     |
+| MAX2686EVKIT+, Rev A, 08 April 2010 | MAX2686EVKIT+, Rev A, 08 April 2010 | MAX2686EVKIT+, Rev A, 08 April 2010 | MAX2686EVKIT+, Rev A, 08 April 2010 |
+| - | - | - | - |
+| Reference Designators | Part Number | Description | Per |
+| C1 | GRM1555C1H390J | 0402 Capacitor 39pF 5% | 1 |
+| C3 | GRM1555C1H100J | 5% 10pF Capacitor 0402 | 1 |
+| C2 | GRM155R71C104K | 10% 100nF Capacitor 0402 | 1 |
+| C4 | TAJC106K016 | TANTALUM CAPACITORS, STANDARD RANGE | 1 |
+| C13 | GRM1555C1H101J | 5% 100pF Capacitor 0402 | 1 |
+| L1 | LQW15AN6N8H00B | 5% 6.8nH Inductor 0402 | 1 |
+| R6 | Use Lead-Free Parts Only | 1% ohm 24.9k Resistor 0402 | 1 |
+| U1 | MAX2686EWS+ | LNA GPS | 1 |
+| RFIN RFOUT | Johnson: 142-0701-801 | SMA End Launch Jack Receptacle 0.062" | 2 |
+| SHDNB | Sullins: PEC36SAAN | 1x3 Header, 100 mil centers | 1 |
+| GND VCC | Key 5000 stone | Mini-Red PC | 2 |
+|  |  | 7/8 x 7 x 3/16 9 Brown Small Box | 1 |
+|  |  | ESD Bag, Static Shield Zip 4x6 w/esd logo | 1 |
+|  |  | 5 x 12 x 12 static anti Foam Pink | 1 |
+|  |  | WEB instructions for Maxim Data Sheet |  |
+|  |  | MAX2686 Evaluation Kit Circuit Board Rev 3 | 1 |
+| MAX2688EVKIT+, Rev 3A, 08 April 2010 | MAX2688EVKIT+, Rev 3A, 08 April 2010 | MAX2688EVKIT+, Rev 3A, 08 April 2010 | MAX2688EVKIT+, Rev 3A, 08 April 2010 |
+| Reference |  |  |  |
+| Designators | Part Number | Description | Per |
+| C1 | GRM1555C1H390J | 5% 39pF Capacitor 0402 | 1 |
+| C3 | GRM1555C1H100J | 0402 Capacitor 10pF 5% | 1 |
+| C2 | GRM155R71C104K | 0402 Capacitor 100nF 10% | 1 |
+| C4 | TAJC106K016 | TANTALUM CAPACITORS, STANDARD RANGE | 1 |
+| C13 | GRM1555C1H101J | 0402 Capacitor 100pF 5% | 1 |
+| L1 | LQW15AN6N2C00 | 0402 Inductor 6.2nH 0.2nH | 1 |
+| R6 | Use Lead-Free Parts Only | 0402 Resistor 24.9k ohm 1% | 1 |
+| U1 | MAX2688EWS+ | GPS LNA | 1 |
+| RFIN RFOUT | Johnson: 142-0701-801 | SMA End Launch Jack Receptacle 0.062" | 2 |
+| SHDNB | Sullins: PEC36SAAN | 1x3 Header, 100 mil centers | 1 |
+| GND VCC | Keystone 5000 | PC Mini-Red | 2 |
+|  |  | Box Small Brown 9 3/16 x 7 x 7/8 | 1 |
+|  |  | ESD Bag, Static Shield Zip 4x6 w/esd logo | 1 |
+|  |  | Pink Foam anti static 12 x 12 x 5 | 1 |
+|  |  | WEB instructions for Maxim Data Sheet |  |
+|  |  | MAX2688 Evaluation Kit Circuit Board Rev 3 | 1 |
 
 Component Replacement Guide-Component Side
 

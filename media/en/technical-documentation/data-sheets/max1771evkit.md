@@ -7,21 +7,21 @@ This EV kit is a fully assembled and tested surfacemount circuit board. Addition
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C1, C2, C3    |     3 | 68µF, 20V tantalum capacitors AVX TPSE686M020R0150                      |
-| C4, C5        |     2 | 0.1µF ceramic capacitors                                                |
-| D1            |     1 | 3A, 30V Schottky diode Nihon NSQ03A03 or Motorola MBRU340T3             |
-| L1            |     1 | 22µH, 2.8A inductor Sumida CDRH125-220                                  |
-| N1            |     1 | N-channel MOSFET (SO-8) Siliconix Si9410DY or Motorola MMSF5N03HD       |
-| R1            |     1 | 0.04 Ω , 1% resistor (SMT) Dale WSL-2010-R040-F or IRC LR2010-01-R040-F |
-| R2, R3        |     0 | Open                                                                    |
-| C6            |     0 | Open                                                                    |
-| U1            |     1 | Maxim MAX1771CSA (SO-8)                                                 |
-| JU1, JU2      |     2 | 3-pin headers                                                           |
-| None          |     2 | Shunt                                                                   |
-| None          |     1 | Printed circuit board                                                   |
-| None          |     1 | MAX1771 data sheet                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 68µF, 20V tantalum capacitors AVX TPSE686M020R0150 |
+| C4, C5 | 2 | 0.1µF ceramic capacitors |
+| D1 | 1 | 3A, 30V Schottky diode Nihon NSQ03A03 or Motorola MBRU340T3 |
+| L1 | 1 | 22µH, 2.8A inductor Sumida CDRH125-220 |
+| N1 | 1 | N-channel MOSFET (SO-8) Siliconix Si9410DY or Motorola MMSF5N03HD |
+| R1 | 1 | 0.04 Ω , 1% resistor (SMT) Dale WSL-2010-R040-F or IRC LR2010-01-R040-F |
+| R2, R3 | 0 | Open |
+| C6 | 0 | Open |
+| U1 | 1 | Maxim MAX1771CSA (SO-8) |
+| JU1, JU2 | 2 | 3-pin headers |
+| None | 2 | Shunt |
+| None | 1 | Printed circuit board |
+| None | 1 | MAX1771 data sheet |
 
 <!-- image -->
 
@@ -40,23 +40,23 @@ This EV kit is a fully assembled and tested surfacemount circuit board. Addition
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART            | TEMP. RANGE   | PIN-PACKAGE   |
-|-----------------|---------------|---------------|
-| MAX1771EVKIT-SO | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX1771EVKIT-SO | 0°C to +70°C | Surface Mount |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER   | PHONE          | FAX            |
-|------------|----------------|----------------|
-| AVX        | (800) 282-4975 | (207) 283-1941 |
-| Coilcraft  | (708) 639-6400 | (708) 639-1469 |
-| Dale       | (402) 564-3131 | (402) 563-6418 |
-| IRC        | (512) 992-7900 | (512) 992-3377 |
-| Motorola   | (602) 244-3576 | (602) 244-4015 |
-| Nihon      | (805) 867-2555 | (805) 867-2556 |
-| Siliconix  | (408) 988-8000 | (408) 970-3950 |
-| Sprague    | (603) 224-1961 | (603) 224-1430 |
-| Sumida     | (708) 956-0666 | (708) 956-0702 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | (800) 282-4975 | (207) 283-1941 |
+| Coilcraft | (708) 639-6400 | (708) 639-1469 |
+| Dale | (402) 564-3131 | (402) 563-6418 |
+| IRC | (512) 992-7900 | (512) 992-3377 |
+| Motorola | (602) 244-3576 | (602) 244-4015 |
+| Nihon | (805) 867-2555 | (805) 867-2556 |
+| Siliconix | (408) 988-8000 | (408) 970-3950 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
+| Sumida | (708) 956-0666 | (708) 956-0702 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -74,10 +74,10 @@ The MAX1771 EV kit is a fully assembled and tested surface-mount printed circuit
 
 ## Table 1.  Jumper JU1 Functions
 
-| SHUNT LOCATION   | SHDN PIN         | MAX1771 OUTPUT                     |
-|------------------|------------------|------------------------------------|
-| 2 & 3            | Connected to V+  | Shutdown mode, V OUT = V IN - 0.4V |
-| 1 & 2            | Connected to GND | MAX1771 enabled, V OUT = 12.0V     |
+| SHUNT LOCATION | SHDN PIN | MAX1771 OUTPUT |
+| - | - | - |
+| 2 & 3 | Connected to V+ | Shutdown mode, V OUT = V IN - 0.4V |
+| 1 & 2 | Connected to GND | MAX1771 enabled, V OUT = 12.0V |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Detailed Description
 
@@ -93,10 +93,10 @@ The 22µH Sumida CDRH125-220 inductor that comes mounted on the EV kit board is 
 
 ## Table 2.  Jumper JU2 Functions
 
-| SHUNT LOCATION   | V+ PIN            | MAX1771 MODE          |
-|------------------|-------------------|-----------------------|
-| 2 & 3            | Connected to VOUT | Bootstrapped mode     |
-| 1 & 2            | Connected to VIN  | Non-bootstrapped mode |
+| SHUNT LOCATION | V+ PIN | MAX1771 MODE |
+| - | - | - |
+| 2 & 3 | Connected to VOUT | Bootstrapped mode |
+| 1 & 2 | Connected to VIN | Non-bootstrapped mode |
 
 Figure 1.  MAX1771 EV Kit Schematic Diagram
 

@@ -9,17 +9,17 @@ The MAX4210E EV kit is a fully assembled and tested surface-mount printed circui
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                              |
-|---------------|-------|------------------------------------------------------------------------------------------|
-| C1, C3, C4    |     0 | Not installed, ceramic capacitors (0603)                                                 |
-| C2            |     1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104K or Murata GRM188R71E104K |
-| R1*           |     1 | 0.010 Ω ±1%, 1W sense resistor (2512) IRC LRC-LRF2512-01-R010-F                          |
-| R2            |     1 | 2.37M Ω ±1% resistor (0805)                                                              |
-| R3            |     1 | 97.6k Ω ±1% resistor (0805)                                                              |
-| JU1           |     1 | 3-pin header                                                                             |
-| U1            |     1 | MAX4210EETT (6-pin TDFN, 3mm x 3mm) (Top Mark: AHJ)                                      |
-| None          |     1 | Shunt                                                                                    |
-| None          |     1 | MAX4210E EV Kit PC board                                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C4 | 0 | Not installed, ceramic capacitors (0603) |
+| C2 | 1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104K or Murata GRM188R71E104K |
+| R1* | 1 | 0.010 Ω ±1%, 1W sense resistor (2512) IRC LRC-LRF2512-01-R010-F |
+| R2 | 1 | 2.37M Ω ±1% resistor (0805) |
+| R3 | 1 | 97.6k Ω ±1% resistor (0805) |
+| JU1 | 1 | 3-pin header |
+| U1 | 1 | MAX4210EETT (6-pin TDFN, 3mm x 3mm) (Top Mark: AHJ) |
+| None | 1 | Shunt |
+| None | 1 | MAX4210E EV Kit PC board |
 
 Features
 
@@ -32,8 +32,8 @@ Features
 
 ## Ordering Information
 
-| PART           | TEMP RANGE   | IC PACKAGE         |
-|----------------|--------------|--------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX4210E EVKIT | 0°C to +70°C | 6 TDFN (3mm x 3mm) |
 
 Note: To  evaluate  the  MAX4210A/B/C/D/F,  request  a MAX4210AETT, MAX4210BETT, MAX4210CETT, MAX4210DETT, or MAX4210FETT free sample with the MAX4210E EV kit.
@@ -55,11 +55,11 @@ The MAX4210E EV kit is fully assembled and tested. Follow these steps to verify 
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| IRC        | 361-992-7900 | 361-992-3377 | www.irctt.com         |
-| Murata     | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| TDK        | 847-390-4373 | 847-390-4428 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| IRC | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| TDK | 847-390-4373 | 847-390-4428 | www.component.tdk.com |
 
 Note:
 
@@ -87,10 +87,10 @@ Jumper JU1 determines how the source voltage is to be applied. Place the shunt a
 
 ## Table 1. JU1 Function
 
-| SHUNT LOCATION   | IN PIN                                    |
-|------------------|-------------------------------------------|
-| 1-2 (default)    | Connected to an external resistor-divider |
-| 2-3              | Connected to the VIN pad                  |
+| SHUNT LOCATION | IN PIN |
+| - | - |
+| 1-2 (default) | Connected to an external resistor-divider |
+| 2-3 | Connected to the VIN pad |
 
 ## Measuring the Load Current
 

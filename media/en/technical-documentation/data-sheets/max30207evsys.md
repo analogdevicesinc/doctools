@@ -18,8 +18,8 @@ The MAX30207 evaluation (EV) system provides a single platform to evaluate the M
 
 ## MA30207 EV Kit Files
 
-| FILE                  | DECRIPTION     |
-|-----------------------|----------------|
+| FILE | DECRIPTION |
+| - | - |
 | MAX30207EVKitTool.exe | PC GUI Program |
 
 Ordering Information appears at end of data sheet.
@@ -168,34 +168,34 @@ The  EV  system  utilizes  the  MAX32630FTHR  CortexM4F  Microcontroller  for  w
 
 ## Table 1. Description of Jumpers
 
-| JUMPER       | DESCRIPTION                                                                                                                                                           |
-|--------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J3-1 to J3-2 | Connect V CC to 1.8V of the MAX32630FTHR.                                                                                                                             |
-| J5-1 to J5-2 | Connects GPIO0_INTB to 4.7kΩ pullup (optional).                                                                                                                       |
-| J6-1 to J6-2 | Connect SCL to 4.7kΩ pullup.                                                                                                                                          |
-| J7-1 to J7-2 | Connect SDA to 4.7kΩ pullup.                                                                                                                                          |
-| J8-1 to J8-2 | Select the 1-Wire communication protocol by connecting 'DS2484'.                                                                                                      |
-| J9           | Connects each signal from the interface board to the flex module connector and the J10 terminal block. Ground (pin 1 and 2) and DQ (pin 11 and 12) must be connected. |
+| JUMPER | DESCRIPTION |
+| - | - |
+| J3-1 to J3-2 | Connect V CC to 1.8V of the MAX32630FTHR. |
+| J5-1 to J5-2 | Connects GPIO0_INTB to 4.7kΩ pullup (optional). |
+| J6-1 to J6-2 | Connect SCL to 4.7kΩ pullup. |
+| J7-1 to J7-2 | Connect SDA to 4.7kΩ pullup. |
+| J8-1 to J8-2 | Select the 1-Wire communication protocol by connecting 'DS2484'. |
+| J9 | Connects each signal from the interface board to the flex module connector and the J10 terminal block. Ground (pin 1 and 2) and DQ (pin 11 and 12) must be connected. |
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE                      |
-|-----------------|------------------------------|
-| Keystone        | www.keyelco.com              |
-| Analog Devices  | www.analog.com               |
-| Molex           | www.molex.com                |
-| Murata          | www.murata.com               |
-| Panasonic       | www.industrial.panasonic.com |
-| Samtec          | www.samtec.com               |
-| Sullins         | www.sullinscorp.com          |
-| TE Connectivity | www.te.com                   |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Keystone | www.keyelco.com |
+| Analog Devices | www.analog.com |
+| Molex | www.molex.com |
+| Murata | www.murata.com |
+| Panasonic | www.industrial.panasonic.com |
+| Samtec | www.samtec.com |
+| Sullins | www.sullinscorp.com |
+| TE Connectivity | www.te.com |
 
 Note: Indicates using the MAX30207 when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX30207EVSYS# | EV Kit |
 
 Evaluates: MAX3027
@@ -208,29 +208,29 @@ The  MAX30207  EV  kit  is  powered  directly  from  the MAX32630FTHR through  e
 
 ## MAX30207 Flex PCB Bill of Materials (BOM)
 
-|   ITEM | REF_DES   | DNI/DNP   |   QTY | MFG PART #         | MANUFACTURER   | VALUE            | DESCRIPTION                                                                                             |
-|--------|-----------|-----------|-------|--------------------|----------------|------------------|---------------------------------------------------------------------------------------------------------|
-|      1 | C1        | -         |     1 | GRM033C81E104KE14  | MURATA         | 0.1UF            | CAPACITOR; SMT (0201); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; TG=-55 DEGC TO +105 DEGC; TC=X6S              |
-|      2 | U1        | -         |     1 | MAX30207           | ANALOG DEVICES | MAX30207         | EVKIT PART - IC; MAX30207; 1-WIRE DIGITAL TEMPERATURE SENSOR; PACKAGE OUTLINE DRAWING: 21-100265; LGA10 |
-|      3 | PCB       | -         |     1 | MAX30207SENSORFLEX | ANALOG DEVICES | PCB              | PCB:MAX30207SENS ORFLEX                                                                                 |
-|      4 | J1        | DNP       |     0 | 5051100692_EDGE    | MOLEX          | 5051100692 _EDGE | CONNECTOR; FEMALE; SMT; FD19 SERIES; RIGHT ANGLE; 6PINS                                                 |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1 | - | 1 | GRM033C81E104KE14 | MURATA | 0.1UF | CAPACITOR; SMT (0201); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; TG=-55 DEGC TO +105 DEGC; TC=X6S |
+| 2 | U1 | - | 1 | MAX30207 | ANALOG DEVICES | MAX30207 | EVKIT PART - IC; MAX30207; 1-WIRE DIGITAL TEMPERATURE SENSOR; PACKAGE OUTLINE DRAWING: 21-100265; LGA10 |
+| 3 | PCB | - | 1 | MAX30207SENSORFLEX | ANALOG DEVICES | PCB | PCB:MAX30207SENS ORFLEX |
+| 4 | J1 | DNP | 0 | 5051100692_EDGE | MOLEX | 5051100692 _EDGE | CONNECTOR; FEMALE; SMT; FD19 SERIES; RIGHT ANGLE; 6PINS |
 
 Evaluates: MAX3027
 
 ## MAX30207 Interface Board Bill of Materials (BOM)
 
-|   ITEM | REF_DES               | DNI/DNP   |   QTY | MFG PART #     | MANUFACTURER              | VALUE          | DESCRIPTION                                                                                                           |
-|--------|-----------------------|-----------|-------|----------------|---------------------------|----------------|-----------------------------------------------------------------------------------------------------------------------|
-|      1 | DQ, GND, GPIO0, GPIO1 | -         |     4 | 5006           | KEYSTONE                  | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
-|      2 | J1                    | -         |     1 | PPPC161LFBN-RC | SULLINS ELECTRONICS CORP. | PPPC161LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; LFB SERIES; 2.54MM CONTACT CENTER; STRAIGHT; 16PINS                                  |
-|      3 | J2                    | -         |     1 | PPPC121LFBN-RC | SULLINS ELECTRONICS CORP. | PPPC121LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; HEADER FEMALE; STRAIGHT; 12PINS                                                      |
-|      4 | J3, J5-J7             | -         |     4 | TSW-103-07-L-S | SAMTEC                    | TSW-103-07-L-S | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 3PINS                                                                  |
-|      5 | J4                    | -         |     1 | TSW-102-07-T-S | SAMTEC                    | TSW-102-07-T-S | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 2PINS; - 55 DEGC TO +105 DEGC                              |
-|      6 | J8                    | -         |     1 | TSW-102-07-L-D | SAMTEC                    | TSW-102-07-L-D | CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; STRAIGHT; 4PINS                                                            |
-|      7 | J9                    | -         |     1 | TSW-106-07-L-D | SAMTEC                    | TSW-106-07-L-D | CONNECTOR; MALE; THROUGH-HOLE .025 IN SQ POST HEADER; STRAIGHT; 12PINS                                                |
-|      8 | J10                   | -         |     1 | 282834-6       | TE CONNECTIVITY           | 282834-6       | CONNECTOR; FEMALE; THROUGH HOLE; TERMINAL BLOCK PCB MOUNT SIDE WIRE ENTRY STACKING; STRAIGHT; 6PINS                   |
-|      9 | J11                   | -         |     1 | 5051100692     | MOLEX                     | 5051100692     | CONNECTOR; FEMALE; SMT; FD19 SERIES; RIGHT ANGLE; 6PINS                                                               |
-|     10 | R1-R3                 | -         |     3 | ERJ-2RKF4701   | PANASONIC                 | 4.7K           | RESISTOR; 0402; 4.7K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                               |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | DQ, GND, GPIO0, GPIO1 | - | 4 | 5006 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
+| 2 | J1 | - | 1 | PPPC161LFBN-RC | SULLINS ELECTRONICS CORP. | PPPC161LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; LFB SERIES; 2.54MM CONTACT CENTER; STRAIGHT; 16PINS |
+| 3 | J2 | - | 1 | PPPC121LFBN-RC | SULLINS ELECTRONICS CORP. | PPPC121LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; HEADER FEMALE; STRAIGHT; 12PINS |
+| 4 | J3, J5-J7 | - | 4 | TSW-103-07-L-S | SAMTEC | TSW-103-07-L-S | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 3PINS |
+| 5 | J4 | - | 1 | TSW-102-07-T-S | SAMTEC | TSW-102-07-T-S | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 2PINS; - 55 DEGC TO +105 DEGC |
+| 6 | J8 | - | 1 | TSW-102-07-L-D | SAMTEC | TSW-102-07-L-D | CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; STRAIGHT; 4PINS |
+| 7 | J9 | - | 1 | TSW-106-07-L-D | SAMTEC | TSW-106-07-L-D | CONNECTOR; MALE; THROUGH-HOLE .025 IN SQ POST HEADER; STRAIGHT; 12PINS |
+| 8 | J10 | - | 1 | 282834-6 | TE CONNECTIVITY | 282834-6 | CONNECTOR; FEMALE; THROUGH HOLE; TERMINAL BLOCK PCB MOUNT SIDE WIRE ENTRY STACKING; STRAIGHT; 6PINS |
+| 9 | J11 | - | 1 | 5051100692 | MOLEX | 5051100692 | CONNECTOR; FEMALE; SMT; FD19 SERIES; RIGHT ANGLE; 6PINS |
+| 10 | R1-R3 | - | 3 | ERJ-2RKF4701 | PANASONIC | 4.7K | RESISTOR; 0402; 4.7K OHM; 1%; 100PPM; 0.10W; THICK FILM |
 
 Evaluates: MAX3027
 
@@ -238,11 +238,11 @@ Evaluates: MAX3027
 
 ## MAX30207 Interface Board Bill of Materials (BOM) (continued)
 
-|   ITEM | REF_DES    | DNI/DNP   |   QTY | MFG PART #        | MANUFACTURER   | VALUE    | DESCRIPTION                                                                                                         |
-|--------|------------|-----------|-------|-------------------|----------------|----------|---------------------------------------------------------------------------------------------------------------------|
-|     11 | U1         | -         |     1 | DS2484R+          | ANALOG DEVICES | DS2484R+ | IC; INFC; SINGLE- CHANNEL 1-WIRE MASTER WITH ADJUSTABLE TIMING AND SLEEP MODE; SOT23-6                              |
-|     12 | V1P8, V3P3 | -         |     2 | 5005              | KEYSTONE       | N/A      | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
-|     13 | PCB        |           |     1 | MAX30207INTERFACE | ANALOG DEVICES | PCB      | PCB:MAX30207INTER FACE                                                                                              |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 11 | U1 | - | 1 | DS2484R+ | ANALOG DEVICES | DS2484R+ | IC; INFC; SINGLE- CHANNEL 1-WIRE MASTER WITH ADJUSTABLE TIMING AND SLEEP MODE; SOT23-6 |
+| 12 | V1P8, V3P3 | - | 2 | 5005 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
+| 13 | PCB |  | 1 | MAX30207INTERFACE | ANALOG DEVICES | PCB | PCB:MAX30207INTER FACE |
 
 ## MAX30207 Evaluation Kit
 
@@ -298,10 +298,10 @@ MAX30207EV Interface - Silk Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                       | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 8/21            | Initial release                                                                                                   | -               |
-|                 1 | 4/24            | Added notes under Quick Start section and updated web hyperlink, replaced references to Maxim with Analog Devices | 1, 2, 8-11      |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/21 | Initial release | - |
+| 1 | 4/24 | Added notes under Quick Start section and updated web hyperlink, replaced references to Maxim with Analog Devices | 1, 2, 8-11 |
 
 <!-- image -->
 

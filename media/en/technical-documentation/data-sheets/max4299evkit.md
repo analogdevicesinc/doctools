@@ -7,22 +7,22 @@ The EV kit's headphone driver is capable of driving 1.2VRMS into a 32 Ω headph
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          |
-|-----------------------|--------------|--------------|
-| AVX                   | 843-448-9411 | 843-448-1943 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-448-9411 | 843-448-1943 |
 | Central Semiconductor | 631-435-1110 | 631-435-1824 |
-| Taiyo Yuden           | 800-348-2496 | 847-925-0899 |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 |
 
 Note: Please indicate that you are using the MAX4299 when contacting these component suppliers.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                   |
-|---------------|-------|-------------------------------------------------------------------------------|
-| C1, C10       |     2 | 10µF, 6.3V X5R ceramic capacitors (1206) Taiyo Yuden JMK316BJ106ML            |
-| C2, C3, C6    |     3 | 0.33µF, 10V X5R ceramic capacitors (0603) Taiyo Yuden LMK107BJ334KA           |
-| C4, C5, C12   |     3 | 1µF, 6.3V X5R ceramic capacitors (0603) Taiyo Yuden JMK107BJ105KA             |
-| C7, C8, C9    |     3 | 220µF, 6.3V tantalum capacitors (Case C) AVX TAJC227K006                      |
-| C11           |     1 | 0.1µF, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107BJ104KA             |
-| D1            |     1 | 0.2A, 30V super-mini Schottky- diode (SOD-323) Central Semiconductor CMDSH2-3 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C10 | 2 | 10µF, 6.3V X5R ceramic capacitors (1206) Taiyo Yuden JMK316BJ106ML |
+| C2, C3, C6 | 3 | 0.33µF, 10V X5R ceramic capacitors (0603) Taiyo Yuden LMK107BJ334KA |
+| C4, C5, C12 | 3 | 1µF, 6.3V X5R ceramic capacitors (0603) Taiyo Yuden JMK107BJ105KA |
+| C7, C8, C9 | 3 | 220µF, 6.3V tantalum capacitors (Case C) AVX TAJC227K006 |
+| C11 | 1 | 0.1µF, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107BJ104KA |
+| D1 | 1 | 0.2A, 30V super-mini Schottky- diode (SOD-323) Central Semiconductor CMDSH2-3 |
 
 <!-- image -->
 
@@ -37,30 +37,30 @@ Note: Please indicate that you are using the MAX4299 when contacting these compo
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX4299EVKIT | 0°C to +70°C | 16 TSSOP     |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX4299EVKIT | 0°C to +70°C | 16 TSSOP |
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                     |
-|--------------------|-------|---------------------------------|
-| J1                 |     1 | Right-angle phono jack (white)  |
-| J2                 |     1 | Right-angle phono jack (red)    |
-| J3                 |     1 | Right-angle phono jack (yellow) |
-| J4, J5             |     2 | 3.5mm stereo jacks              |
-| R1, R4, R5, R6, R8 |     5 | 20k Ω ±1% resistors (0805)      |
-| R2, R3             |     0 | Not installed (0805)            |
-| R7                 |     1 | 200k Ω ±1% resistor (0805)      |
-| R9                 |     1 | 2k Ω ±1% resistor (0805)        |
-| R10, R11, R12      |     3 | 100k Ω ±5% resistors (0805)     |
-| JU1                |     1 | 2-pin header                    |
-| JU2                |     1 | 3-pin header                    |
-| None               |     2 | Shunts (JU1, JU2)               |
-| None               |     1 | MAX4299 PC board                |
-| None               |     1 | MAX4299 data sheet              |
-| None               |     1 | MAX4299 EV kit data sheet       |
-| U1                 |     1 | MAX4299EUE, 16-pin TSSOP        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | Right-angle phono jack (white) |
+| J2 | 1 | Right-angle phono jack (red) |
+| J3 | 1 | Right-angle phono jack (yellow) |
+| J4, J5 | 2 | 3.5mm stereo jacks |
+| R1, R4, R5, R6, R8 | 5 | 20k Ω ±1% resistors (0805) |
+| R2, R3 | 0 | Not installed (0805) |
+| R7 | 1 | 200k Ω ±1% resistor (0805) |
+| R9 | 1 | 2k Ω ±1% resistor (0805) |
+| R10, R11, R12 | 3 | 100k Ω ±5% resistors (0805) |
+| JU1 | 1 | 2-pin header |
+| JU2 | 1 | 3-pin header |
+| None | 2 | Shunts (JU1, JU2) |
+| None | 1 | MAX4299 PC board |
+| None | 1 | MAX4299 data sheet |
+| None | 1 | MAX4299 EV kit data sheet |
+| U1 | 1 | MAX4299EUE, 16-pin TSSOP |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -131,11 +131,11 @@ Jumper JU2 selects between an external standby power supply (SVCC) or the on-boa
 
 Table 1. JU1 Jumper Selection
 
-| JUMPER   | JUMPER POSITION                              | EV KIT FUNCTION                                      |
-|----------|----------------------------------------------|------------------------------------------------------|
-| JU1      | Installed (MUTE = high)                      | Mute enabled                                         |
-| JU1      | None (MUTE = low)                            | Mute disabled                                        |
-| JU1      | None. External source connected to MUTE pad. | MUTE driven by external source. Mute is active high. |
+| JUMPER | JUMPER POSITION | EV KIT FUNCTION |
+| - | - | - |
+| JU1 | Installed (MUTE = high) | Mute enabled |
+| JU1 | None (MUTE = low) | Mute disabled |
+| JU1 | None. External source connected to MUTE pad. | MUTE driven by external source. Mute is active high. |
 
 <!-- image -->
 
@@ -143,11 +143,11 @@ Table 1. JU1 Jumper Selection
 
 Table 2. JU2 Jumper Selection
 
-| JUMPER   | JUMPER POSITION   | EV KIT FUNCTION                                   |
-|----------|-------------------|---------------------------------------------------|
-| JU2      | 1-2               | SVCCpin powered by external source (4.5V to 5.5V) |
-| JU2      | 2-3               | SVCCpin powered by VCC pad through D1             |
-| JU2      | None              | SVCCis not powered. Clickless/Popless disabled.   |
+| JUMPER | JUMPER POSITION | EV KIT FUNCTION |
+| - | - | - |
+| JU2 | 1-2 | SVCCpin powered by external source (4.5V to 5.5V) |
+| JU2 | 2-3 | SVCCpin powered by VCC pad through D1 |
+| JU2 | None | SVCCis not powered. Clickless/Popless disabled. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

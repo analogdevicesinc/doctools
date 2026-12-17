@@ -9,12 +9,12 @@ The EV kit also features an LDO linear regulator circuit, which is configured fo
 
 The MAX1778 EV kit demonstrates low quiescent current  and high efficiency (over 91%). High-frequency operation (500kHz/1MHz) allows the use of tiny surfacemount components and fast transient response. The MAX1778 TSSOP package (1.1mm max) with low-profile  external  components allows this circuit to be less than 1.2mm in height. A built-in transient load tester facilitates transient load tests. The MAX1778 EV kit can also be used to evaluate the MAX1880, MAX1881, and MAX1882 ICs.
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                              |
-|------------------------|-------|--------------------------------------------------------------------------|
-| C1, C16, C17, C18, C21 |     5 | 3.3µF ± 10%, 10V X7R ceramic capacitors (1210) Taiyo Yuden LMK325BJ335KD |
-| C2                     |     1 | 0.47µF ± 10%, 10V X7R ceramic capacitor (0603) Taiyo Yuden LMK107BJ474KA |
-| C3, C14                |     2 | 0.01µF ± 10%, 50V X7R ceramic capacitors (0603) Murata GRM39X7R103K050AD |
-| C4, C6, C10, C22       |     4 | 0.1µF ± 20%, 16V X7R ceramic capacitors (0603) Taiyo Yuden EMK107BJ104MA |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C16, C17, C18, C21 | 5 | 3.3µF ± 10%, 10V X7R ceramic capacitors (1210) Taiyo Yuden LMK325BJ335KD |
+| C2 | 1 | 0.47µF ± 10%, 10V X7R ceramic capacitor (0603) Taiyo Yuden LMK107BJ474KA |
+| C3, C14 | 2 | 0.01µF ± 10%, 50V X7R ceramic capacitors (0603) Murata GRM39X7R103K050AD |
+| C4, C6, C10, C22 | 4 | 0.1µF ± 20%, 16V X7R ceramic capacitors (0603) Taiyo Yuden EMK107BJ104MA |
 
 - ♦ +2.7V to +5.5V Input Range
 - ♦ Output Voltages
@@ -42,18 +42,18 @@ The MAX1778 EV kit demonstrates low quiescent current  and high efficiency (over
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE      | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX1778EVKIT | 0 ° C to +70 ° C | 24 TSSOP     |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1778EVKIT | 0 ° C to +70 ° C | 24 TSSOP |
 
 ## Component List
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                                              |
-|-----------------------------|-------|--------------------------------------------------------------------------|
-| C5, C7, C11, C13, C25 - C29 |     9 | 1µF ± 10%, 16V X7R ceramic capacitors (1206) Murata GRM42-6X7R105K016    |
-| C8                          |     1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM39X7R102K050AD   |
-| C9                          |     1 | 0.22µF ± 10%, 10V X7R ceramic capacitor (0603) Taiyo Yuden LMK107BJ224KA |
-| C12, C20, C24               |     0 | Not installed (0603)                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C5, C7, C11, C13, C25 - C29 | 9 | 1µF ± 10%, 16V X7R ceramic capacitors (1206) Murata GRM42-6X7R105K016 |
+| C8 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM39X7R102K050AD |
+| C9 | 1 | 0.22µF ± 10%, 10V X7R ceramic capacitor (0603) Taiyo Yuden LMK107BJ224KA |
+| C12, C20, C24 | 0 | Not installed (0603) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -69,47 +69,47 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|
-| C19           |     1 | 470pF ±5%, 50V COH ceramic capacitor (0603) Taiyo Yuden UMK107CH4715Z |
-| D1            |     1 | 3A, 30V Schottky diode (M-flat) Toshiba CMS02                         |
-| D2, D3, D4    |     3 | 200mA, 25V Schottky diodes (SOT23) Fairchild BAT54S                   |
-| D5            |     1 | 200mA, 75V ultra-fast diode (SOT23) Fairchild MMBD4148                |
-| L1            |     1 | 6.8µH inductor Coilcraft LPO25061B-682                                |
-| N1            |     1 | 30V, 11.5A, N-channel MOSFET (SOT223) Fairchild Semiconductor NDT455N |
-| Q1            |     1 | 40V, 600mA, NPN transistor (SOT23) Central Semiconductor CMPT2222A    |
-| R1            |     1 | 274k Ω ± 1% resistor (0805)                                           |
-| R2, R4, R6    |     3 | 49.9k Ω ± 1% resistors (0805)                                         |
-| R3            |     1 | 750k Ω ± 1% resistor (0805)                                           |
-| R5            |     1 | 200k Ω ± 1% resistor (0805)                                           |
-| R7            |     1 | 24k Ω ± 5% resistor (0805)                                            |
-| R8, R10, R12  |     3 | 100k Ω ± 1% resistors (0805)                                          |
-| R9            |     1 | 1M Ω ± 5% resistor (0805)                                             |
-| R11, R13, R16 |     0 | Not installed (0805)                                                  |
-| R14, R15      |     2 | 10k Ω ± 1% resistors (0805)                                           |
-| R17           |     1 | 51 Ω ± 5% resistor (0805)                                             |
-| R18           |     1 | 1.0 Ω ± 1%, 1W resistor (2010) IRC LRC-LR 2010-01-1R00-F              |
-| R19           |     1 | 1.5k Ω ±5% resistor (0805)                                            |
-| R20           |     1 | 10 Ω ± 5% resistor (0805)                                             |
-| R21           |     1 | 10k Ω ± 5% resistor (0805)                                            |
-| U1            |     1 | MAX1778EUG (24-pin TSSOP)                                             |
-| JU1           |     1 | 2-pin header                                                          |
-| None          |     1 | Shunt (JU1)                                                           |
-| None          |     1 | MAX1778 PC board                                                      |
-| None          |     1 | MAX1778 data sheet                                                    |
-| None          |     1 | MAX1778 EV kit data sheet                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C19 | 1 | 470pF ±5%, 50V COH ceramic capacitor (0603) Taiyo Yuden UMK107CH4715Z |
+| D1 | 1 | 3A, 30V Schottky diode (M-flat) Toshiba CMS02 |
+| D2, D3, D4 | 3 | 200mA, 25V Schottky diodes (SOT23) Fairchild BAT54S |
+| D5 | 1 | 200mA, 75V ultra-fast diode (SOT23) Fairchild MMBD4148 |
+| L1 | 1 | 6.8µH inductor Coilcraft LPO25061B-682 |
+| N1 | 1 | 30V, 11.5A, N-channel MOSFET (SOT223) Fairchild Semiconductor NDT455N |
+| Q1 | 1 | 40V, 600mA, NPN transistor (SOT23) Central Semiconductor CMPT2222A |
+| R1 | 1 | 274k Ω ± 1% resistor (0805) |
+| R2, R4, R6 | 3 | 49.9k Ω ± 1% resistors (0805) |
+| R3 | 1 | 750k Ω ± 1% resistor (0805) |
+| R5 | 1 | 200k Ω ± 1% resistor (0805) |
+| R7 | 1 | 24k Ω ± 5% resistor (0805) |
+| R8, R10, R12 | 3 | 100k Ω ± 1% resistors (0805) |
+| R9 | 1 | 1M Ω ± 5% resistor (0805) |
+| R11, R13, R16 | 0 | Not installed (0805) |
+| R14, R15 | 2 | 10k Ω ± 1% resistors (0805) |
+| R17 | 1 | 51 Ω ± 5% resistor (0805) |
+| R18 | 1 | 1.0 Ω ± 1%, 1W resistor (2010) IRC LRC-LR 2010-01-1R00-F |
+| R19 | 1 | 1.5k Ω ±5% resistor (0805) |
+| R20 | 1 | 10 Ω ± 5% resistor (0805) |
+| R21 | 1 | 10k Ω ± 5% resistor (0805) |
+| U1 | 1 | MAX1778EUG (24-pin TSSOP) |
+| JU1 | 1 | 2-pin header |
+| None | 1 | Shunt (JU1) |
+| None | 1 | MAX1778 PC board |
+| None | 1 | MAX1778 data sheet |
+| None | 1 | MAX1778 EV kit data sheet |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          |
-|-----------------------|--------------|--------------|
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
 | Central Semiconductor | 516-435-1110 | 516-435-1824 |
-| Coilcraft             | 847-639-6400 | 847-639-1469 |
-| Fairchild             | 408-822-2000 | 408-822-2102 |
-| IRC                   | 512-992-7900 | 512-992-3377 |
-| Murata                | 814-237-1431 | 814-238-0490 |
-| Taiyo Yuden           | 408-573-4150 | 408-573-4159 |
-| Toshiba               | 949-455-2000 | 949-859-3963 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Fairchild | 408-822-2000 | 408-822-2102 |
+| IRC | 512-992-7900 | 512-992-3377 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
+| Toshiba | 949-455-2000 | 949-859-3963 |
 
 Note: Please indicate that you are using the MAX1778, MAX1880, MAX1881, or MAX1882 when contacting these component suppliers.
 
@@ -166,10 +166,10 @@ The MAX1778 EV kit's step-up switching-regulator output is set to +8V by feedbac
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | SHDN PIN                    | MAX1778 OUTPUT   |
-|------------------|-----------------------------|------------------|
-| None             | Connected to PIN through R8 | Enabled          |
-| Installed        | Connected to GND            | Shutdown         |
+| SHUNT LOCATION | SHDN PIN | MAX1778 OUTPUT |
+| - | - | - |
+| None | Connected to PIN through R8 | Enabled |
+| Installed | Connected to GND | Shutdown |
 
 to  +10V, so replace them with higher voltage-rated capacitors for output voltages over 10V. Refer to the Output Voltage Selection section in the MAX1778 data sheet for instructions on selecting the resistors.
 
@@ -219,19 +219,19 @@ The MAX1778 EV kit can be reconfigured for evaluating other linear regulator vol
 
 ## Table 2. Component List for Evaluating Other Linear Regulators
 
-| DESIGNATOR                  | CASE 1               | CASE 2                        | CASE 3         | CASE 4          |
-|-----------------------------|----------------------|-------------------------------|----------------|-----------------|
-| LDO Output Voltage (LDOOUT) | +7.6V (V1 set to 8V) | +9V to +12.4V (V1 set to 13V) | +3.3V          | +2.5V           |
-| LDO Output Current (LDOOUT) | 40mA                 | 40mA                          | 300mA to 500mA | 200mA           |
-| Q1 (external NPN)           | Not installed        | Not installed                 | D-PAK (MJD31)  | SOT23 (2N2222A) |
-| C3                          | Not installed        | Not installed                 | 0.01 µ F       | 0.01 µ F        |
-| C14                         | Not installed        | Not installed                 | 0.01 µ F       | 0.01 µ F        |
-| C27                         | 3.3 µ F              | 2.2 µ F                       | 1.0 µ F        | 1.0 µ F         |
-| C29                         | Not installed        | Not installed                 | 1.0 µ F        | 1.0 µ F         |
-| R14                         | 10k Ω                | 10k Ω                         | 10k Ω          | 10k Ω           |
-| R15                         | 51.1k Ω              | 60k Ω to 89k Ω                | 16.5k Ω        | 10k Ω           |
-| R16                         | 0 Ω                  | 0 Ω                           | Not installed  | Not installed   |
-| R19                         | 13k Ω                | 13k Ω                         | 4.02k Ω        | 3.01k Ω         |
+| DESIGNATOR | CASE 1 | CASE 2 | CASE 3 | CASE 4 |
+| - | - | - | - | - |
+| LDO Output Voltage (LDOOUT) | +7.6V (V1 set to 8V) | +9V to +12.4V (V1 set to 13V) | +3.3V | +2.5V |
+| LDO Output Current (LDOOUT) | 40mA | 40mA | 300mA to 500mA | 200mA |
+| Q1 (external NPN) | Not installed | Not installed | D-PAK (MJD31) | SOT23 (2N2222A) |
+| C3 | Not installed | Not installed | 0.01 µ F | 0.01 µ F |
+| C14 | Not installed | Not installed | 0.01 µ F | 0.01 µ F |
+| C27 | 3.3 µ F | 2.2 µ F | 1.0 µ F | 1.0 µ F |
+| C29 | Not installed | Not installed | 1.0 µ F | 1.0 µ F |
+| R14 | 10k Ω | 10k Ω | 10k Ω | 10k Ω |
+| R15 | 51.1k Ω | 60k Ω to 89k Ω | 16.5k Ω | 10k Ω |
+| R16 | 0 Ω | 0 Ω | Not installed | Not installed |
+| R19 | 13k Ω | 13k Ω | 4.02k Ω | 3.01k Ω |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

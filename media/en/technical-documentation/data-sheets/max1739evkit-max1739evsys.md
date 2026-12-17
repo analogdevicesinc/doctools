@@ -15,19 +15,19 @@ Order the MAX1739EVSYS for a complete PC-based evaluation of the MAX1739. Order 
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          |
-|-----------------------|--------------|--------------|
-| Fairchild             | 408-822-2000 | 408-822-2102 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Fairchild | 408-822-2000 | 408-822-2102 |
 | General Semiconductor | 631-847-3000 | 631-847-3236 |
-| Motorola              | 303-675-2140 | 303-675-2150 |
-| Murata                | 814-237-1431 | 814-238-0490 |
-| Nihon                 | 805-867-2555 | 805-867-2698 |
-| Panasonic             | 201-392-7522 | 201-392-4441 |
-| Sumida                | 847-956-0666 | 847-956-0702 |
-| Taiyo Yuden           | 408-573-4150 | 408-573-4159 |
-| Toshiba               | 949-455-2000 | 949-859-3963 |
-| Diodes Inc.           | 805-446-4800 | 805-446-4850 |
-| WIMA                  | 914-347-2474 | 914-347-7230 |
+| Motorola | 303-675-2140 | 303-675-2150 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| Nihon | 805-867-2555 | 805-867-2698 |
+| Panasonic | 201-392-7522 | 201-392-4441 |
+| Sumida | 847-956-0666 | 847-956-0702 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
+| Toshiba | 949-455-2000 | 949-859-3963 |
+| Diodes Inc. | 805-446-4800 | 805-446-4850 |
+| WIMA | 914-347-2474 | 914-347-7230 |
 
 Note: Please indicate you are using the MAX1739 when contacting these component suppliers.
 
@@ -48,19 +48,19 @@ Demo PC Board
 
 ## Ordering Information
 
-| PART         | SMBUS INTERFACE TYPE   | IC PACKAGE   |
-|--------------|------------------------|--------------|
-| MAX1739EVKIT | 20 QSOP                | Not included |
-| MAXSMBus     | 20 QSOP                | MAX1739EVSYS |
+| PART | SMBUS INTERFACE TYPE | IC PACKAGE |
+| - | - | - |
+| MAX1739EVKIT | 20 QSOP | Not included |
+| MAXSMBus | 20 QSOP | MAX1739EVSYS |
 
 Note: The MAX1739 EV kit software is provided with the MAX1739EVKIT. However, to use the software, the MAXSMBUS board is required to interface the EV kit to the computer.
 
 ## MAX1739EVSYSComponent List
 
-| PART         |   QTY | DESCRIPTION           |
-|--------------|-------|-----------------------|
-| MAX1739EVKIT |     1 | MAX1739 EV kit        |
-| MAXSMBUS     |     1 | SMBus interface board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1739EVKIT | 1 | MAX1739 EV kit |
+| MAXSMBUS | 1 | SMBus interface board |
 
 SMBus is a trademark of Intel Corp. Windows is a registered trademark of Microsoft Corp. I 2 C is a trademark of Philips Corp.
 
@@ -72,22 +72,22 @@ SMBus is a trademark of Intel Corp. Windows is a registered trademark of Microso
 
 Figure 1. Main Display for the MAX1739 EV Kit
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                            |
-|-----------------|-------|------------------------------------------------------------------------|
-| N1              |     1 | N-channel MOSFET (30V, 0.10) Fairchild FDN361AN                        |
-| N2              |     1 | Dual N-channel MOSFET (30V, 0.095) Fairchild FDC6561AN Toshiba TPC6201 |
-| R1, R2          |     2 | 49.9k Ω ± 1% resistors                                                 |
-| R3, R7, R9, R10 |     4 | 10k Ω ± 5% resistors                                                   |
-| R4              |     1 | 150k Ω ± 1% resistor                                                   |
-| R5              |     1 | 12.1k Ω ± 1% resistor                                                  |
-| R6              |     0 | Not installed                                                          |
-| R8              |     1 | 10k Ω multiturn potentiometer                                          |
-| R11             |     1 | 2k Ω ± 5% resistor                                                     |
-| R13             |     1 | 85 Ω ± 1% resistor                                                     |
-| T1              |     1 | 8.7µH, transformer (180:1) Sumida 5371-T001 (CIUH8D42 Style)           |
-| U1              |     1 | MAX1739EUP                                                             |
-| None            |     1 | MAX1739 data sheet                                                     |
-| None            |     1 | MAX1739 EV kit data sheet                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| N1 | 1 | N-channel MOSFET (30V, 0.10) Fairchild FDN361AN |
+| N2 | 1 | Dual N-channel MOSFET (30V, 0.095) Fairchild FDC6561AN Toshiba TPC6201 |
+| R1, R2 | 2 | 49.9k Ω ± 1% resistors |
+| R3, R7, R9, R10 | 4 | 10k Ω ± 5% resistors |
+| R4 | 1 | 150k Ω ± 1% resistor |
+| R5 | 1 | 12.1k Ω ± 1% resistor |
+| R6 | 0 | Not installed |
+| R8 | 1 | 10k Ω multiturn potentiometer |
+| R11 | 1 | 2k Ω ± 5% resistor |
+| R13 | 1 | 85 Ω ± 1% resistor |
+| T1 | 1 | 8.7µH, transformer (180:1) Sumida 5371-T001 (CIUH8D42 Style) |
+| U1 | 1 | MAX1739EUP |
+| None | 1 | MAX1739 data sheet |
+| None | 1 | MAX1739 EV kit data sheet |
 
 <!-- image -->
 
@@ -95,23 +95,23 @@ Figure 1. Main Display for the MAX1739 EV Kit
 
 <!-- image -->
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                        |
-|---------------|-------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-| C1, C2, C5    |     3 | 0.1µF, 16V X7R ceramic capacitors Taiyo Yuden EMK107BJ104KA Murata GRM39X7R104K016                                                                 |
-| C3            |     1 | 3300pF, 50V X7R ceramic capacitor                                                                                                                  |
-| C4            |     1 | 0.47µF, 16V X7R ceramic capacitor Taiyo Yuden EMK212BJ474KG Murata GRM40X7R474K016                                                                 |
-| C6            |     1 | 22pF, 3.1kV ceramic high-voltage capacitor Murata GHM1038-SL-220J-3K                                                                               |
-| C7            |     1 | 0.1µF, 50V, low-dissipation cap Panasonic ECHU1H104JC9 Panasonic ECHU1H104JB9 Cornell Dubilier FCP1913H104J-E2 Panasonic ECWU1H104JC9 WIMA SMD1812 |
-| C8            |     1 | 100pF ceramic capacitor                                                                                                                            |
-| C9            |     1 | 4.7µF, 25V X5R ceramic capacitor Taiyo Yuden TMK325BJ475MN                                                                                         |
-| D1            |     1 | 30V, 1A Schottky diode Toshiba CRS02 Nihon EP10QY03                                                                                                |
-| D2            |     1 | 100mA Schottky diode Fairchild BAT54 General Semiconductor BAT54 Diodes Inc. BAT54                                                                 |
-| D5            |     1 | 100mA dual-series diode Fairchild Semiconductor MMBD4148SE General Semiconductor MMBD7000 Diodes Inc. MMBD7000                                     |
-| JU1, JU3      |     2 | 4-pin headers                                                                                                                                      |
-| JU2, JU4, JU6 |     3 | 3-pin headers                                                                                                                                      |
-| JU5           |     1 | 2-pin header                                                                                                                                       |
-| L1            |     1 | 47µH, 1.1A inductor Sumida CD104-470                                                                                                               |
-| J1            |     1 | 2 ✕ 10 right angle female receptacle                                                                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C5 | 3 | 0.1µF, 16V X7R ceramic capacitors Taiyo Yuden EMK107BJ104KA Murata GRM39X7R104K016 |
+| C3 | 1 | 3300pF, 50V X7R ceramic capacitor |
+| C4 | 1 | 0.47µF, 16V X7R ceramic capacitor Taiyo Yuden EMK212BJ474KG Murata GRM40X7R474K016 |
+| C6 | 1 | 22pF, 3.1kV ceramic high-voltage capacitor Murata GHM1038-SL-220J-3K |
+| C7 | 1 | 0.1µF, 50V, low-dissipation cap Panasonic ECHU1H104JC9 Panasonic ECHU1H104JB9 Cornell Dubilier FCP1913H104J-E2 Panasonic ECWU1H104JC9 WIMA SMD1812 |
+| C8 | 1 | 100pF ceramic capacitor |
+| C9 | 1 | 4.7µF, 25V X5R ceramic capacitor Taiyo Yuden TMK325BJ475MN |
+| D1 | 1 | 30V, 1A Schottky diode Toshiba CRS02 Nihon EP10QY03 |
+| D2 | 1 | 100mA Schottky diode Fairchild BAT54 General Semiconductor BAT54 Diodes Inc. BAT54 |
+| D5 | 1 | 100mA dual-series diode Fairchild Semiconductor MMBD4148SE General Semiconductor MMBD7000 Diodes Inc. MMBD7000 |
+| JU1, JU3 | 2 | 4-pin headers |
+| JU2, JU4, JU6 | 3 | 3-pin headers |
+| JU5 | 1 | 2-pin header |
+| L1 | 1 | 47µH, 1.1A inductor Sumida CD104-470 |
+| J1 | 1 | 2 ✕ 10 right angle female receptacle |
 
 ## MAX1739 Evaluation System/ Evaluation Kit
 
@@ -190,13 +190,13 @@ The Reset button sets the MAX1739 and software to the POR state. If in doubt, cl
 
 ## Table 1. SH/ SUS and SHMD Register Truth Table
 
-| SH /SUS   |   SHMD2 | SHMD1   | SHMD0   | OPERATING MODE       |
-|-----------|---------|---------|---------|----------------------|
-| 0         |       0 | X       | 0       | Operate              |
-| 0         |       0 | X       | 1       | Shutdown Status1 set |
-| 1         |       0 | 0       | X       | Operate              |
-| 1         |       0 | 1       | X       | Shutdown Status1 set |
-| X         |       1 | X       | X       | Shutdown Status1 set |
+| SH /SUS | SHMD2 | SHMD1 | SHMD0 | OPERATING MODE |
+| - | - | - | - | - |
+| 0 | 0 | X | 0 | Operate |
+| 0 | 0 | X | 1 | Shutdown Status1 set |
+| 1 | 0 | 0 | X | Operate |
+| 1 | 0 | 1 | X | Shutdown Status1 set |
+| X | 1 | X | X | Shutdown Status1 set |
 
 ## Simple SMBus Commands
 
@@ -254,30 +254,30 @@ Table 2 lists the jumper settings.
 
 ## Table 2. Jumper Settings Description
 
-| JUMPER   | SHUNT LOCATION   | FUNCTION                                                                                                                                                                            |
-|----------|------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2              | MODE = REF (negative-scale ADC mode), CTL/SCL = 0 results in maximum brightness.                                                                                                    |
-| JU1      | 1-3              | MODE = GND (positive-scale ADC mode), CTL/SCL = 0 results in minimum brightness.                                                                                                    |
-| JU1      | 1-4              | MODE = V L . Enable SMBus interface.                                                                                                                                                |
-| JU2      | Open             | Used for ADC mode. Drive CRF/SDA with an external voltage. The external voltage is the reference input voltage for the ADC. (JU1 must be in the 1-2 or 1-3 position. JU5 = closed.) |
-| JU2      | 1-2              | Used for ADC mode. CRF/SDA = VL. VL is the reference input voltage for the ADC. (JU1 must be in the 1-2 or 1-3 position. JU5 = closed.)                                             |
-| JU2      | 2-3              | Used for SMBus mode: CRF/SDA connected to VL through a 10k Ω pullup resistor.                                                                                                       |
-| JU3      | 1-2              | MINDAC = VL. Disables the DPWM chopping function.                                                                                                                                   |
-| JU3      | 1-3              | MINDAC ≅ 1V. MINDAC is connected to REF through a voltage-divider formed by R1 and R2. This voltage sets the DAC's minimum scale output voltage.                                    |
-| JU3      | 1-4              | MINDAC = 2V. MINDAC is connected to REF. This voltage sets the DAC's minimum scale output voltage.                                                                                  |
-| JU4      | 1-2              | Used for SMBus mode. SH /SUS is connected to VL through a 10k Ω pullup resistor.                                                                                                    |
-| JU4      | 2-3              | Places the MAX1739 into shutdown.                                                                                                                                                   |
-| JU5      | Open             | Used for SMBus mode. Drive CRF/SDA with SMBus data.                                                                                                                                 |
-| JU5      | Closed           | Used for ADC mode. Drive CRF/SDA with analog voltage. (Connect JU2 to the 1-2 position to use VL as the analog voltage.)                                                            |
-| JU6      | 1-2              | Used for ADC mode. CTL/SCL connected to the ADC reference input voltage (CRF/SDA) through potentiometer R8. Adjusting R8 changes the brightness.                                    |
-| JU6      | 2-3              | Used for SMBus mode. CTL/SCL connected to VL through a 10k Ω pullup resistor.                                                                                                       |
+| JUMPER | SHUNT LOCATION | FUNCTION |
+| - | - | - |
+| JU1 | 1-2 | MODE = REF (negative-scale ADC mode), CTL/SCL = 0 results in maximum brightness. |
+| JU1 | 1-3 | MODE = GND (positive-scale ADC mode), CTL/SCL = 0 results in minimum brightness. |
+| JU1 | 1-4 | MODE = V L . Enable SMBus interface. |
+| JU2 | Open | Used for ADC mode. Drive CRF/SDA with an external voltage. The external voltage is the reference input voltage for the ADC. (JU1 must be in the 1-2 or 1-3 position. JU5 = closed.) |
+| JU2 | 1-2 | Used for ADC mode. CRF/SDA = VL. VL is the reference input voltage for the ADC. (JU1 must be in the 1-2 or 1-3 position. JU5 = closed.) |
+| JU2 | 2-3 | Used for SMBus mode: CRF/SDA connected to VL through a 10k Ω pullup resistor. |
+| JU3 | 1-2 | MINDAC = VL. Disables the DPWM chopping function. |
+| JU3 | 1-3 | MINDAC ≅ 1V. MINDAC is connected to REF through a voltage-divider formed by R1 and R2. This voltage sets the DAC's minimum scale output voltage. |
+| JU3 | 1-4 | MINDAC = 2V. MINDAC is connected to REF. This voltage sets the DAC's minimum scale output voltage. |
+| JU4 | 1-2 | Used for SMBus mode. SH /SUS is connected to VL through a 10k Ω pullup resistor. |
+| JU4 | 2-3 | Places the MAX1739 into shutdown. |
+| JU5 | Open | Used for SMBus mode. Drive CRF/SDA with SMBus data. |
+| JU5 | Closed | Used for ADC mode. Drive CRF/SDA with analog voltage. (Connect JU2 to the 1-2 position to use VL as the analog voltage.) |
+| JU6 | 1-2 | Used for ADC mode. CTL/SCL connected to the ADC reference input voltage (CRF/SDA) through potentiometer R8. Adjusting R8 changes the brightness. |
+| JU6 | 2-3 | Used for SMBus mode. CTL/SCL connected to VL through a 10k Ω pullup resistor. |
 
 ## Transformer Suppliers Other Transformer Supplies
 
-| Coiltronics   | 561-241-7876   | 561-241-9339   |
-|---------------|----------------|----------------|
-| TDK           | 847-803-6100   | 847-803-6296   |
-| Toko          | 847-297-0070   | 847-699-7864   |
+| Coiltronics | 561-241-7876 | 561-241-9339 |
+| - | - | - |
+| TDK | 847-803-6100 | 847-803-6296 |
+| Toko | 847-297-0070 | 847-699-7864 |
 
 ## Lamp Current
 
@@ -291,14 +291,14 @@ In order to achieve the narrow form factor required by many of today's notebook 
 
 ## Table 3. Jumper Settings Quick Reference
 
-| JUMPER   | SMBUS MODE   | ADC MODE   |
-|----------|--------------|------------|
-| JU1      | 1-4          | 1-2 or 1-3 |
-| JU2      | 2-3          | 1-2        |
-| JU3      | X            | X          |
-| JU4      | 1-2          | 1-2        |
-| JU5      | Open         | Closed     |
-| JU6      | 2-3          | 1-2        |
+| JUMPER | SMBUS MODE | ADC MODE |
+| - | - | - |
+| JU1 | 1-4 | 1-2 or 1-3 |
+| JU2 | 2-3 | 1-2 |
+| JU3 | X | X |
+| JU4 | 1-2 | 1-2 |
+| JU5 | Open | Closed |
+| JU6 | 2-3 | 1-2 |
 
 uses a small inductor. However, a 200µH inductor with the same saturation current rating improves the input transient response of the circuit.
 

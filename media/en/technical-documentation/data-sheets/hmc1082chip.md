@@ -35,36 +35,36 @@ The HMC1082CHIP is an ideal driver amplifier for a wide range of applications in
 
 ## [HMC1082CHIP](http://www.analog.com/HMC1082CHIP?doc=HMC1082CHIP.pdf)
 
-| TABLE OF CONTENTS                                                                                            |
-|--------------------------------------------------------------------------------------------------------------|
-| Features.............................................................................................. 1     |
-| Applications ...................................................................................... 1        |
-| Functional Block Diagram.............................................................. 1                     |
-| General Description......................................................................... 1               |
-| Revision History ............................................................................... 2           |
-| Specifications .................................................................................... 3        |
-| 5.5 GHz to 7 GHz Frequency Range ......................................... 3                                 |
-| 7 GHz to 15.5 GHz Frequency Range ....................................... 3                                  |
-| 15.5 GHz to 18 GHz Frequency Range ..................................... 4                                   |
-| Absolute Maximum Ratings ........................................................... 5                       |
-| Thermal Resistance...................................................................... 5                   |
-| ESD Caution.................................................................................. 5              |
-| Pin Configuration and Function Descriptions ............................ 6                                   |
-| REVISION HISTORY                                                                                             |
-| Change to Features Section............................................................. 1                    |
+| TABLE OF CONTENTS |
+| - |
+| Features.............................................................................................. 1 |
+| Applications ...................................................................................... 1 |
+| Functional Block Diagram.............................................................. 1 |
+| General Description......................................................................... 1 |
+| Revision History ............................................................................... 2 |
+| Specifications .................................................................................... 3 |
+| 5.5 GHz to 7 GHz Frequency Range ......................................... 3 |
+| 7 GHz to 15.5 GHz Frequency Range ....................................... 3 |
+| 15.5 GHz to 18 GHz Frequency Range ..................................... 4 |
+| Absolute Maximum Ratings ........................................................... 5 |
+| Thermal Resistance...................................................................... 5 |
+| ESD Caution.................................................................................. 5 |
+| Pin Configuration and Function Descriptions ............................ 6 |
+| REVISION HISTORY |
+| Change to Features Section............................................................. 1 |
 | 3/2020-Rev. 0 to Rev.A Changes to General Description .................................................... 1 |
 
-| Interface Schematics.....................................................................6                                                     |
-|------------------------------------------------------------------------------------------------------------------------------------------------|
-| Typical Performance Characteristics .............................................7                                                             |
-| Theory of Operation...................................................................... 12                                                   |
-| Applications Information ............................................................. 13                                                      |
-| Recommended Bias Sequencing .............................................. 13                                                                  |
+| Interface Schematics.....................................................................6 |
+| - |
+| Typical Performance Characteristics .............................................7 |
+| Theory of Operation...................................................................... 12 |
+| Applications Information ............................................................. 13 |
+| Recommended Bias Sequencing .............................................. 13 |
 | Mounting and Bonding Techniques for Millimeterwave GaAs MMICs.............................................................................. 13 |
-| Application Circuit ........................................................................ 14                                                |
-| Assembly Diagram..................................................................... 14                                                       |
-| Outline Dimensions....................................................................... 15                                                   |
-| Ordering Guide .......................................................................... 15                                                   |
+| Application Circuit ........................................................................ 14 |
+| Assembly Diagram..................................................................... 14 |
+| Outline Dimensions....................................................................... 15 |
+| Ordering Guide .......................................................................... 15 |
 
 6/2019-Revision 0: Initial Version
 
@@ -76,21 +76,21 @@ TA = 25°C, drain bias voltage (VDD) = 5 V, and IDQ = 220 mA, unless otherwise n
 
 ## Table 1.
 
-| Parameter                         | Symbol   |   Min |   Typ |   Max | Unit   | Test Conditions/Comments                               |
-|-----------------------------------|----------|-------|-------|-------|--------|--------------------------------------------------------|
-| FREQUENCY RANGE                   |          |   5.5 |       |     7 | GHz    |                                                        |
-| GAIN                              |          |    22 |    24 |       | dB     |                                                        |
-| Gain Variation Over Temperature   |          |       | 0.006 |       | dB/°C  |                                                        |
-| RETURN LOSS                       |          |       |       |       |        |                                                        |
-| Input                             |          |       |    14 |       | dB     |                                                        |
-| Output                            |          |       |    11 |       | dB     |                                                        |
-| OUTPUT                            |          |       |       |       |        |                                                        |
-| Output Power for 1 dB Compression | P1dB     |    23 |    25 |       | dBm    |                                                        |
-| Saturated Output Power            | P SAT    |       |  25.5 |       | dBm    |                                                        |
-| Output Third-Order Intercept      | IP3      |       |  37.5 |       | dBm    | Measurement taken at output power(P OUT )pertone=12dBm |
-| SUPPLY                            |          |       |       |       |        |                                                        |
-| Current                           | I DQ     |       |   220 |       | mA     | Adjust V GG to achieve I DQ = 220 mAtypical            |
-| Voltage                           | V DD     |     4 |     5 |       | V      |                                                        |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| FREQUENCY RANGE |  | 5.5 |  | 7 | GHz |  |
+| GAIN |  | 22 | 24 |  | dB |  |
+| Gain Variation Over Temperature |  |  | 0.006 |  | dB/°C |  |
+| RETURN LOSS |  |  |  |  |  |  |
+| Input |  |  | 14 |  | dB |  |
+| Output |  |  | 11 |  | dB |  |
+| OUTPUT |  |  |  |  |  |  |
+| Output Power for 1 dB Compression | P1dB | 23 | 25 |  | dBm |  |
+| Saturated Output Power | P SAT |  | 25.5 |  | dBm |  |
+| Output Third-Order Intercept | IP3 |  | 37.5 |  | dBm | Measurement taken at output power(P OUT )pertone=12dBm |
+| SUPPLY |  |  |  |  |  |  |
+| Current | I DQ |  | 220 |  | mA | Adjust V GG to achieve I DQ = 220 mAtypical |
+| Voltage | V DD | 4 | 5 |  | V |  |
 
 ## 7 GHz TO 15.5 GHz FREQUENCY RANGE
 
@@ -98,21 +98,21 @@ TA = 25°C, VDD = 5 V, and IDQ = 220 mA, unless otherwise noted.
 
 ## Table 2.
 
-| Parameter                         | Symbol   |   Min |   Typ |   Max | Unit   | Test Conditions/Comments                    |
-|-----------------------------------|----------|-------|-------|-------|--------|---------------------------------------------|
-| FREQUENCY RANGE                   |          |     7 |       |  15.5 | GHz    |                                             |
-| GAIN                              |          |    22 |    24 |       | dB     |                                             |
-| Gain Variation Over Temperature   |          |       | 0.008 |       | dB/°C  |                                             |
-| RETURN LOSS                       |          |       |       |       |        |                                             |
-| Input                             |          |       |  11.5 |       | dB     |                                             |
-| Output                            |          |       |    13 |       | dB     |                                             |
-| OUTPUT                            |          |       |       |       |        |                                             |
-| Output Power for 1 dB Compression | P1dB     |  23.5 |  25.5 |       | dBm    |                                             |
-| Saturated Output Power            | P SAT    |       |    26 |       | dBm    | With 24% PAE                                |
-| Output Third-Order Intercept      | IP3      |       |    36 |       | dBm    | Measurement taken at P OUT per tone = 12dBm |
-| SUPPLY                            |          |       |       |       |        |                                             |
-| Current                           | I DQ     |       |   220 |       | mA     | Adjust V GG to achieve I DQ = 220 mAtypical |
-| Voltage                           | V DD     |     4 |     5 |       | V      |                                             |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| FREQUENCY RANGE |  | 7 |  | 15.5 | GHz |  |
+| GAIN |  | 22 | 24 |  | dB |  |
+| Gain Variation Over Temperature |  |  | 0.008 |  | dB/°C |  |
+| RETURN LOSS |  |  |  |  |  |  |
+| Input |  |  | 11.5 |  | dB |  |
+| Output |  |  | 13 |  | dB |  |
+| OUTPUT |  |  |  |  |  |  |
+| Output Power for 1 dB Compression | P1dB | 23.5 | 25.5 |  | dBm |  |
+| Saturated Output Power | P SAT |  | 26 |  | dBm | With 24% PAE |
+| Output Third-Order Intercept | IP3 |  | 36 |  | dBm | Measurement taken at P OUT per tone = 12dBm |
+| SUPPLY |  |  |  |  |  |  |
+| Current | I DQ |  | 220 |  | mA | Adjust V GG to achieve I DQ = 220 mAtypical |
+| Voltage | V DD | 4 | 5 |  | V |  |
 
 ## [HMC1082CHIP](http://www.analog.com/HMC1082CHIP?doc=HMC1082CHIP.pdf)
 
@@ -122,37 +122,37 @@ TA = 25°C, VDD = 5 V, and IDQ = 220 mA, unless otherwise noted.
 
 ## Table 3.
 
-| Parameter                         | Symbol   |   Min |   Typ |   Max | Unit   | Test Conditions/Comments                    |
-|-----------------------------------|----------|-------|-------|-------|--------|---------------------------------------------|
-| FREQUENCY RANGE                   |          |  15.5 |       |    18 | GHz    |                                             |
-| GAIN                              |          |    23 |    25 |       | dB     |                                             |
-| Gain Variation Over Temperature   |          |       | 0.009 |       | dB/°C  |                                             |
-| RETURN LOSS                       |          |       |       |       |        |                                             |
-| Input                             |          |       |  14.5 |       | dB     |                                             |
-| Output                            |          |       |    20 |       | dB     |                                             |
-| OUTPUT                            |          |       |       |       |        |                                             |
-| Output Power for 1 dB Compression | P1dB     |    22 |    24 |       | dBm    |                                             |
-| Saturated Output Power            | P SAT    |       |  24.5 |       | dBm    |                                             |
-| Output Third-Order Intercept      | IP3      |       |  35.5 |       | dBm    | Measurement taken at P OUT per tone = 12dBm |
-| SUPPLY                            |          |       |       |       |        |                                             |
-| Current                           | I DQ     |       |   220 |       | mA     | Adjust V GG to achieve I DQ = 220 mAtypical |
-| Voltage                           | V DD     |     4 |     5 |       | V      |                                             |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| FREQUENCY RANGE |  | 15.5 |  | 18 | GHz |  |
+| GAIN |  | 23 | 25 |  | dB |  |
+| Gain Variation Over Temperature |  |  | 0.009 |  | dB/°C |  |
+| RETURN LOSS |  |  |  |  |  |  |
+| Input |  |  | 14.5 |  | dB |  |
+| Output |  |  | 20 |  | dB |  |
+| OUTPUT |  |  |  |  |  |  |
+| Output Power for 1 dB Compression | P1dB | 22 | 24 |  | dBm |  |
+| Saturated Output Power | P SAT |  | 24.5 |  | dBm |  |
+| Output Third-Order Intercept | IP3 |  | 35.5 |  | dBm | Measurement taken at P OUT per tone = 12dBm |
+| SUPPLY |  |  |  |  |  |  |
+| Current | I DQ |  | 220 |  | mA | Adjust V GG to achieve I DQ = 220 mAtypical |
+| Voltage | V DD | 4 | 5 |  | V |  |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
 Table 4.
 
-| Parameter                                                                    | Rating                  |
-|------------------------------------------------------------------------------|-------------------------|
-| Drain Bias Voltage (V DD )                                                   | 5.5 V dc                |
-| Radio Frequency (RF) Input Power (RFIN)                                      | 20 dBm                  |
-| ContinuousPower Dissipation (P DISS ),T= 85°C (Derate 20.4 mW/°C Above 85°C) | 1.84W                   |
-| Channel Temperature                                                          | 175°C                   |
-| Storage Temperature Range                                                    | -65°C to +150°C         |
-| Operating Temperature Range                                                  | -55°C to +85°C          |
-| Junction Temperature to Maintain 1,000,000 Hour Mean Time to Failure (MTTF)  | 175°C                   |
-| Nominal Junction Temperature (T = 85°C, V DD = 5 V, I DQ = 220 mA)           | 138.8°C                 |
-| ESD Sensitivity Human Body Model (HBM)                                       | Class 1A (passed 250 V) |
+| Parameter | Rating |
+| - | - |
+| Drain Bias Voltage (V DD ) | 5.5 V dc |
+| Radio Frequency (RF) Input Power (RFIN) | 20 dBm |
+| ContinuousPower Dissipation (P DISS ),T= 85°C (Derate 20.4 mW/°C Above 85°C) | 1.84W |
+| Channel Temperature | 175°C |
+| Storage Temperature Range | -65°C to +150°C |
+| Operating Temperature Range | -55°C to +85°C |
+| Junction Temperature to Maintain 1,000,000 Hour Mean Time to Failure (MTTF) | 175°C |
+| Nominal Junction Temperature (T = 85°C, V DD = 5 V, I DQ = 220 mA) | 138.8°C |
+| ESD Sensitivity Human Body Model (HBM) | Class 1A (passed 250 V) |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -162,9 +162,9 @@ Stresses at or above those listed under Absolute Maximum Ratings may cause perma
 
 ## Table 5. Thermal Resistance
 
-| Package Type   |   θ JC | Unit   |
-|----------------|--------|--------|
-| C-6-13         |   48.9 | °C/W   |
+| Package Type | θ JC | Unit |
+| - | - | - |
+| C-6-13 | 48.9 | °C/W |
 
 ## ESD CAUTION
 
@@ -180,13 +180,13 @@ Figure 2. Pad Configuration
 
 Table 6. Pad Function Descriptions
 
-| Pin No.    | Mnemonic              | Description                                                   |
-|------------|-----------------------|---------------------------------------------------------------|
-| 1          | RFIN                  | RF Signal Input. This pad is dc-coupled and matched to 50 Ω.  |
-| 2, 3, 4    | V DD1 , V DD2 , V DD3 | Drain Bias for the Amplifier.                                 |
-| 5          | RFOUT                 | RF Signal Output. This pad is dc-coupled and matched to 50 Ω. |
-| 6          | V GG                  | Amplifier Gate Control.                                       |
-| Die Bottom | GND                   | Ground. Die bottom must be connected to RF and dc ground.     |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1 | RFIN | RF Signal Input. This pad is dc-coupled and matched to 50 Ω. |
+| 2, 3, 4 | V DD1 , V DD2 , V DD3 | Drain Bias for the Amplifier. |
+| 5 | RFOUT | RF Signal Output. This pad is dc-coupled and matched to 50 Ω. |
+| 6 | V GG | Amplifier Gate Control. |
+| Die Bottom | GND | Ground. Die bottom must be connected to RF and dc ground. |
 
 ## INTERFACE SCHEMATICS
 
@@ -419,10 +419,10 @@ Figure 40. 6-Pad Bare Die [CHIP] (C-6-13)
 
 Dimensions shown in millimeters
 
-| Model 1      | Temperature Range   | Package Description   | Package Option   |
-|--------------|---------------------|-----------------------|------------------|
-| HMC1082C-KIT | -55°C to +85°C      | 6-Pad Bare Die [CHIP] | C-6-13           |
-| HMC1082CHIP  | -55°C to +85°C      | 6-Pad Bare Die [CHIP] | C-6-13           |
+| Model 1 | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| HMC1082C-KIT | -55°C to +85°C | 6-Pad Bare Die [CHIP] | C-6-13 |
+| HMC1082CHIP | -55°C to +85°C | 6-Pad Bare Die [CHIP] | C-6-13 |
 
 ## ORDERING GUIDE
 

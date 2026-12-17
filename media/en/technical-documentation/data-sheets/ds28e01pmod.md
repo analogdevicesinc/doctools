@@ -29,9 +29,9 @@ Note: The DS28E01PMOD is designed to plug in componentside up of the upper row p
 
 ## Ordering Information
 
-| PART             | TYPE           |
-|------------------|----------------|
-| DS28E01PMOD+     | Module         |
+| PART | TYPE |
+| - | - |
+| DS28E01PMOD+ | Module |
 | AES-S6EV-LX16-G* | Evaluation Kit |
 
 + Denotes lead(Pb)-free and RoHS compliant.
@@ -55,9 +55,9 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/11 | Initial release | - |
 
 <!-- image -->
 

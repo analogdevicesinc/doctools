@@ -7,25 +7,25 @@ The EV kit comes with the MAX4313 installed. To evaluate the MAX4310, simply ord
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| C1, C3        |     2 | 0.1µF, 10% ceramic capacitors                                               |
-| C2, C4        |     2 | 10µF, 10V, 20% tantalum capacitors AVX TAJB106M010 or Sprague 293D106X0010B |
-| R1-R3         |     3 | 49.9 Ω , 1% resistors                                                       |
-| R G           |     1 | 0 Ω resistor                                                                |
-| R F           |     0 | Not installed                                                               |
-| IN0, IN1, OUT |     3 | SMA connectors                                                              |
-| JU1, JU2      |     2 | 3-pin headers                                                               |
-| U1            |     1 | MAX4313ESA                                                                  |
-| None          |     2 | Shunts for JU1, JU2                                                         |
-| None          |     1 | MAX4313 EV kit PC board                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 0.1µF, 10% ceramic capacitors |
+| C2, C4 | 2 | 10µF, 10V, 20% tantalum capacitors AVX TAJB106M010 or Sprague 293D106X0010B |
+| R1-R3 | 3 | 49.9 Ω , 1% resistors |
+| R G | 1 | 0 Ω resistor |
+| R F | 0 | Not installed |
+| IN0, IN1, OUT | 3 | SMA connectors |
+| JU1, JU2 | 2 | 3-pin headers |
+| U1 | 1 | MAX4313ESA |
+| None | 2 | Shunts for JU1, JU2 |
+| None | 1 | MAX4313 EV kit PC board |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 803-946-0690 | 803-626-3123 |
-| Sprague    | 603-224-1961 | 603-224-1430 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Sprague | 603-224-1961 | 603-224-1430 |
 
 Note: Please indicate that you are using the MAX4313 when contacting these component suppliers.
 
@@ -44,9 +44,9 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE    | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX4313EVKIT | -40°C to +85°C | 8 SO         |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX4313EVKIT | -40°C to +85°C | 8 SO |
 
 Note: To evaluate the MAX4310, request a MAX4310ESA free sample.
 
@@ -78,14 +78,14 @@ The PC board layout has been optimized for high-speed signals and low distortion
 
 Table 1.  Jumper Selection
 
-| JUMPER   | JUMPER POSITION   | FUNCTION                             |
-|----------|-------------------|--------------------------------------|
-| JU1      | 1-2               | Select IN1.                          |
-| JU1      | 2-3               | Select IN0.                          |
-| JU1      | Open              | Drive pad A0 with external signal.   |
-| JU2      | 1-2               | Disable output.                      |
-| JU2      | 2-3               | Enable output.                       |
-| JU2      | Open              | Drive pad SHDN with external signal. |
+| JUMPER | JUMPER POSITION | FUNCTION |
+| - | - | - |
+| JU1 | 1-2 | Select IN1. |
+| JU1 | 2-3 | Select IN0. |
+| JU1 | Open | Drive pad A0 with external signal. |
+| JU2 | 1-2 | Disable output. |
+| JU2 | 2-3 | Enable output. |
+| JU2 | Open | Drive pad SHDN with external signal. |
 
 Figure 1.  MAX4313 EV Kit Schematic
 

@@ -86,10 +86,10 @@ The MAX17527A has internal pullup to 1.45V when the EN pin is left floating. Use
 
 ## Table 1. EN (JU3) Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION             | SWITCH STATUS   |
-|----------|------------------|-------------------------|-----------------|
-| JU3      | Not installed*   | EN pin unconnected      | ON              |
-|          | 1-2              | EN pin connected to GND | OFF             |
+| JUMPER | SHUNT POSITION | DESCRIPTION | SWITCH STATUS |
+| - | - | - | - |
+| JU3 | Not installed* | EN pin unconnected | ON |
+|  | 1-2 | EN pin connected to GND | OFF |
 
 *Default position
 
@@ -109,13 +109,13 @@ VUVLO = Input supply voltage at which the device exits the UVLO condition.
 
 ## Table 2. UVLO Threshold Jumper Settings (JU4 and JU5)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                              |
-|----------|------------------|--------------------------------------------------------------------------------------------------------------------------|
-| JU5      | Installed*       | UVLO is connected to ground; Internal UVLO threshold is used (Do not install JU4)                                        |
-| JU5      | Not installed    | UVLO is programmable                                                                                                     |
-| JU4      | 1-2              | UVLO is connected to V SN with external voltage-divider; Use either R1 or R2/R3 to set UV threshold (Do not install JU5) |
-| JU4      | 2-3              | UVLO is connected to V IN with external voltage-divider; Use either R1 or R2/R3 to set UV threshold (Do not install JU5) |
-| JU4      | Not installed*   | Internal UVLO is selected through JU5                                                                                    |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU5 | Installed* | UVLO is connected to ground; Internal UVLO threshold is used (Do not install JU4) |
+| JU5 | Not installed | UVLO is programmable |
+| JU4 | 1-2 | UVLO is connected to V SN with external voltage-divider; Use either R1 or R2/R3 to set UV threshold (Do not install JU5) |
+| JU4 | 2-3 | UVLO is connected to V IN with external voltage-divider; Use either R1 or R2/R3 to set UV threshold (Do not install JU5) |
+| JU4 | Not installed* | Internal UVLO is selected through JU5 |
 
 *Default position
 
@@ -139,13 +139,13 @@ VOVLO = Input supply voltage at which the device enters the OVLO condition.
 
 Table 3. OVLO Threshold Jumper Settings (JU6 and JU7)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                              |
-|----------|------------------|--------------------------------------------------------------------------------------------------------------------------|
-| JU7      | Installed*       | OVLO is connected to ground; Internal OVLO threshold is used (Do not install JU6)                                        |
-| JU7      | Not installed    | OVLO is programmable                                                                                                     |
-| JU6      | 1-2              | OVLO is connected to V SN with external voltage-divider; Use either R4 or R5/R6 to set OV threshold (Do not install JU7) |
-| JU6      | 2-3              | OVLO is connected to V IN with external voltage-divider; Use either R4 or R5/R6 to set OV threshold (Do not install JU7) |
-| JU6      | Not installed*   | Internal OVLO is selected through JU7                                                                                    |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU7 | Installed* | OVLO is connected to ground; Internal OVLO threshold is used (Do not install JU6) |
+| JU7 | Not installed | OVLO is programmable |
+| JU6 | 1-2 | OVLO is connected to V SN with external voltage-divider; Use either R4 or R5/R6 to set OV threshold (Do not install JU7) |
+| JU6 | 2-3 | OVLO is connected to V IN with external voltage-divider; Use either R4 or R5/R6 to set OV threshold (Do not install JU7) |
+| JU6 | Not installed* | Internal OVLO is selected through JU7 |
 
 *Default position
 
@@ -155,13 +155,13 @@ The  EV  kit  features  configuration  settings  to  demonstrate  the  unique  p
 
 Table 4. PLIM Threshold Jumper Settings (JU8 and JU9)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                     |
-|----------|------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| JU9      | Installed*       | PLIM pin is connected to ground; PLIM is disabled (Do not install JU8)                                                          |
-| JU9      | Not installed    | PLIM is programmable                                                                                                            |
-| JU8      | 1-2              | PLIM pin is connected to V OUT with external voltage-divider; Use either R7 or R8/R9 to set PLIM threshold (Do not install JU9) |
-| JU8      | 2-3              | PLIM pin is connected to V IN with external voltage-divider; Use either R7 or R8/R9 to set PLIM threshold (Do not install JU9)  |
-| JU8      | Not installed*   | PLIM is disabled                                                                                                                |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU9 | Installed* | PLIM pin is connected to ground; PLIM is disabled (Do not install JU8) |
+| JU9 | Not installed | PLIM is programmable |
+| JU8 | 1-2 | PLIM pin is connected to V OUT with external voltage-divider; Use either R7 or R8/R9 to set PLIM threshold (Do not install JU9) |
+| JU8 | 2-3 | PLIM pin is connected to V IN with external voltage-divider; Use either R7 or R8/R9 to set PLIM threshold (Do not install JU9) |
+| JU8 | Not installed* | PLIM is disabled |
 
 *Default position
 
@@ -175,16 +175,16 @@ The EV kit features jumpers JU10 -JU13 to use different resistors to program cur
 
 ## Table 5. Current-Limit Threshold (JU10 -JU13)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                        |
-|----------|------------------|------------------------------------|
-| JU10     | Installed        | Current limit 0.6A                 |
-| JU10     | Not installed*   | SETI open. Part is disabled        |
-| JU11     | Installed        | Current limit 2.9A                 |
-| JU11     | Not installed*   | SETI open. Part is disabled        |
-| JU12     | Installed*       | Current limit 6.0A                 |
-| JU12     | Not installed    | SETI open. Part is disabled        |
-| JU13     | Installed        | Current limit adjustable using R13 |
-| JU13     | Not installed*   | SETI open. Part is disabled        |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU10 | Installed | Current limit 0.6A |
+| JU10 | Not installed* | SETI open. Part is disabled |
+| JU11 | Installed | Current limit 2.9A |
+| JU11 | Not installed* | SETI open. Part is disabled |
+| JU12 | Installed* | Current limit 6.0A |
+| JU12 | Not installed | SETI open. Part is disabled |
+| JU13 | Installed | Current limit adjustable using R13 |
+| JU13 | Not installed* | SETI open. Part is disabled |
 
 ## Current-Limit Type Select
 
@@ -192,11 +192,11 @@ The EV kit features Jumper JU2 to select different current-limit responses. See 
 
 ## Table 6. Current-Limit Type Select (JU2)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION   |
-|----------|------------------|---------------|
-| JU2      | 1-2*             | Autoretry     |
-| JU2      | 2-3              | Latch-off     |
-| JU2      | Open             | Continuous    |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 | 1-2* | Autoretry |
+| JU2 | 2-3 | Latch-off |
+| JU2 | Open | Continuous |
 
 ## MAX17527A Evaluation Kit
 
@@ -232,18 +232,18 @@ The EV kit features Jumper JU2 to select different current-limit responses. See 
 
 ## Component Suppliers
 
-| SUPPLIER                        | WEBSITE               |
-|---------------------------------|-----------------------|
-| Bourns, Inc.                    | www.bourns.com        |
-| Infineon                        | www.infineon.com      |
-| Murata Americas                 | www.murata.com        |
-| Panasonic Corp.                 | www.panasonic.com     |
-| TDK Corp.                       | www.component.tdk.com |
-| ON Semiconductor                | www.onsemi.com        |
-| SullinsCorp Connector Solutions | www.sullinscorp.com   |
-| Keystone Electronics Corp.      | www.keyelco.com       |
-| Littlefuse                      | www.littelfuse.com    |
-| Diodes Incorporated             | www.diodes.com        |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Bourns, Inc. | www.bourns.com |
+| Infineon | www.infineon.com |
+| Murata Americas | www.murata.com |
+| Panasonic Corp. | www.panasonic.com |
+| TDK Corp. | www.component.tdk.com |
+| ON Semiconductor | www.onsemi.com |
+| SullinsCorp Connector Solutions | www.sullinscorp.com |
+| Keystone Electronics Corp. | www.keyelco.com |
+| Littlefuse | www.littelfuse.com |
+| Diodes Incorporated | www.diodes.com |
 
 Note: Indicate that you are using the MAX17527A when contacting these component suppliers.
 
@@ -259,38 +259,38 @@ Note: Indicate that you are using the MAX17527A when contacting these component 
 
 ## MAX17527A EV Kit Bill of Materials
 
-| PART REFERENCE             |   QTY | DESCRIPTION                                                                                       | MANUFACTURER PART NUMBER                          |
-|----------------------------|-------|---------------------------------------------------------------------------------------------------|---------------------------------------------------|
-| C1, C7                     |     2 | 1µF 10%, 100V X7R Ceramic Capacitors (1206)                                                       | Murata GCH31CR72A105KE01; TDK C3216X7R2A105K160AA |
-| C2, C8                     |     2 | 10µF 20%, 63V Aluminium Electrolytic (5mm)                                                        | Panasonic ECA-1JHG100                             |
-| C4                         |     1 | 1µF 10%, 6.3V X7R Ceramic Capacitors (0603)                                                       | Murata GRM188R60J105KA01                          |
-| D1                         |     1 | TVS Diode, 1500W (SMC)                                                                            | Littlefuse SMCJ40CA                               |
-| D3                         |     1 | Power Schottky Diode, 100V, 3A (SMC)                                                              | ON Semiconductor NRVBS3100T3G Vishay SS3H10-M3    |
-| D4                         |     1 | TVS Diode, 1500W (SMC)                                                                            | Littlefuse 1.5SMC30A                              |
-| Q1                         |     1 | N-CH MOSFET 100V 40A                                                                              | Infineon BSZ150N10LS3 G Infineon BSZ146N10LS5     |
-| R1, R4, R7                 |     3 | 1MΩ, 0.5W, Trimmer Potentiometers 10%, 100PPM                                                     | Murata PV36W105C01                                |
-| R10                        |     1 | 62k Ω 1% Resistor (0603)                                                                          | -                                                 |
-| R11                        |     1 | 13k Ω 1% Resistors (0603)                                                                         | -                                                 |
-| R12                        |     1 | 6.2k Ω 1% Resistors (0603)                                                                        | -                                                 |
-| R13                        |     1 | 100k Ω Trimmer Potentiometers                                                                     | Bourns Inc. 3296W-1-104LF                         |
-| R16                        |     1 | 499k Ω 1% Resistors (0603)                                                                        | -                                                 |
-| R23                        |     1 | 220k Ω 1% Resistors (0603)                                                                        | -                                                 |
-| IN, OUT_1, SN              |     3 | Red Banana Connector                                                                              | Keystone Electronics Corp 7006                    |
-| GND                        |     2 | Black Banana Connector                                                                            | Keystone Electronics Corp 7007                    |
-| GN, OUT, TP8, TP9          |     4 | Red Test Point                                                                                    | Keystone Electronics Corp 5000                    |
-| TP1, TP7, TP22, TP23       |     4 | Black Test Point                                                                                  | Keystone Electronics Corp 5001                    |
-| FLAG                       |     1 | White Test Point                                                                                  | Keystone Electronics Corp 5002                    |
-| VIO                        |     1 | Orange Test Point                                                                                 | Keystone Electronics Corp 5003                    |
-| EN, OVLO, PLIM, SETI, UVLO |     5 | Yellow Test Point                                                                                 | Keystone Electronics Corp 5004                    |
-| U1                         |     1 | 5.5V to 60V, 6A Power Limiter with OV, UV, Reverse Polarity Protection (20-Pin TQFN-EP 5mm x 5mm) | MAX17527AATP+                                     |
-| JU1, JU14                  |     2 | 4-Pins Two-Row Header, 0.1in Centers, cut to fit                                                  | Sullins Connector PEC02DAAN                       |
-| JU2, JU4, JU6, JU8         |     4 | 3-Pins Single-Row Header, 0.1in Centers, cut to fit                                               | Sullins Connector PEC03SAAN                       |
-| JU3, JU5, JU7, JU9- JU13   |     9 | 2-Pins Single-Row Header, 0.1in Centers, cut to fit                                               | Sullins Connector PEC02SAAN                       |
-| C11                        |     0 | 1µF 10%, 100V X7R Ceramic Capacitors (1206)                                                       | Murata GRM31CR72A105KA01; TDK C3216X7R2A105K160AA |
-| D5                         |     0 | 40V, 5A Diode (SMC)                                                                               | Diode Incorporated B540CQ-13-F                    |
-| D9-D11                     |     0 | Power Schottky Diode, 50V, 1A (SMA)                                                               | ON Semiconductor MURA105T3G                       |
-| R2, R3, R5, R6, R8, R9     |     0 | 0603 Resistors (Open)                                                                             | -                                                 |
-| PCB                        |     1 | PCB: MAX17527A Evaluation Kit                                                                     | -                                                 |
+| PART REFERENCE | QTY | DESCRIPTION | MANUFACTURER PART NUMBER |
+| - | - | - | - |
+| C1, C7 | 2 | 1µF 10%, 100V X7R Ceramic Capacitors (1206) | Murata GCH31CR72A105KE01; TDK C3216X7R2A105K160AA |
+| C2, C8 | 2 | 10µF 20%, 63V Aluminium Electrolytic (5mm) | Panasonic ECA-1JHG100 |
+| C4 | 1 | 1µF 10%, 6.3V X7R Ceramic Capacitors (0603) | Murata GRM188R60J105KA01 |
+| D1 | 1 | TVS Diode, 1500W (SMC) | Littlefuse SMCJ40CA |
+| D3 | 1 | Power Schottky Diode, 100V, 3A (SMC) | ON Semiconductor NRVBS3100T3G Vishay SS3H10-M3 |
+| D4 | 1 | TVS Diode, 1500W (SMC) | Littlefuse 1.5SMC30A |
+| Q1 | 1 | N-CH MOSFET 100V 40A | Infineon BSZ150N10LS3 G Infineon BSZ146N10LS5 |
+| R1, R4, R7 | 3 | 1MΩ, 0.5W, Trimmer Potentiometers 10%, 100PPM | Murata PV36W105C01 |
+| R10 | 1 | 62k Ω 1% Resistor (0603) | - |
+| R11 | 1 | 13k Ω 1% Resistors (0603) | - |
+| R12 | 1 | 6.2k Ω 1% Resistors (0603) | - |
+| R13 | 1 | 100k Ω Trimmer Potentiometers | Bourns Inc. 3296W-1-104LF |
+| R16 | 1 | 499k Ω 1% Resistors (0603) | - |
+| R23 | 1 | 220k Ω 1% Resistors (0603) | - |
+| IN, OUT_1, SN | 3 | Red Banana Connector | Keystone Electronics Corp 7006 |
+| GND | 2 | Black Banana Connector | Keystone Electronics Corp 7007 |
+| GN, OUT, TP8, TP9 | 4 | Red Test Point | Keystone Electronics Corp 5000 |
+| TP1, TP7, TP22, TP23 | 4 | Black Test Point | Keystone Electronics Corp 5001 |
+| FLAG | 1 | White Test Point | Keystone Electronics Corp 5002 |
+| VIO | 1 | Orange Test Point | Keystone Electronics Corp 5003 |
+| EN, OVLO, PLIM, SETI, UVLO | 5 | Yellow Test Point | Keystone Electronics Corp 5004 |
+| U1 | 1 | 5.5V to 60V, 6A Power Limiter with OV, UV, Reverse Polarity Protection (20-Pin TQFN-EP 5mm x 5mm) | MAX17527AATP+ |
+| JU1, JU14 | 2 | 4-Pins Two-Row Header, 0.1in Centers, cut to fit | Sullins Connector PEC02DAAN |
+| JU2, JU4, JU6, JU8 | 4 | 3-Pins Single-Row Header, 0.1in Centers, cut to fit | Sullins Connector PEC03SAAN |
+| JU3, JU5, JU7, JU9- JU13 | 9 | 2-Pins Single-Row Header, 0.1in Centers, cut to fit | Sullins Connector PEC02SAAN |
+| C11 | 0 | 1µF 10%, 100V X7R Ceramic Capacitors (1206) | Murata GRM31CR72A105KA01; TDK C3216X7R2A105K160AA |
+| D5 | 0 | 40V, 5A Diode (SMC) | Diode Incorporated B540CQ-13-F |
+| D9-D11 | 0 | Power Schottky Diode, 50V, 1A (SMA) | ON Semiconductor MURA105T3G |
+| R2, R3, R5, R6, R8, R9 | 0 | 0603 Resistors (Open) | - |
+| PCB | 1 | PCB: MAX17527A Evaluation Kit | - |
 
 ## MAX17527A Evaluation Kit
 
@@ -314,8 +314,8 @@ Note: Indicate that you are using the MAX17527A when contacting these component 
 
 ## Ordering Information
 
-| PART             | TYPE   |
-|------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17527AEVKITB# | EV Kit |
 
 #Denotes RoHS compliance.
@@ -324,9 +324,9 @@ Note: Indicate that you are using the MAX17527A when contacting these component 
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 12/22           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/22 | Initial release | - |
 
 <!-- image -->
 

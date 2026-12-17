@@ -43,10 +43,10 @@ PMBus is a trademark of SMIF, Inc.
 
 The following files are required to set up and evaluate the MAX34441 or the MAX34440 using the MAX34441 EV kit. These files are included on the CD that is provided with the MAX34441 EV kit. For the latest version of these files, go to www.maxim-ic.com/evkitsoftware .
 
-| FILE                   | DESCRIPTION         |
-|------------------------|---------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX3444x EVKit GUI.EXE | Application program |
-| ds3900c.INF            | USB driver file     |
+| ds3900c.INF | USB driver file |
 
 ## Equipment Needed
 
@@ -162,14 +162,14 @@ Figure 6. MAX34441 EV Kit Schematics (Sheet 3 of 3)
 
 ## Table 1. Jumper Descriptions
 
-| NAME   | FUNCTION                                                                                                                                                                                                           |
-|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J1     | Allows users to connect their remote diode.                                                                                                                                                                        |
-| Jn01   | Connects the channel n MAX15029 output to MAX34441 ADC when soldered.                                                                                                                                              |
-| Jn02   | Connects the filtered PWMn signal to the channel n MAX15029 FB node when soldered.                                                                                                                                 |
-| Jn03   | Connects the PSENn signal to the channel n MAX15029 EN signal when soldered.                                                                                                                                       |
-| Jn04   | Connects the 10 W load to the respective power supply.                                                                                                                                                             |
-| Jn05   | Provides access to each channel's ADC, PWM, and PSEN signals to connect to a user's power supply if the MAX15029 is not used. If using a different power supply, then Jn01, Jn02, and Jn03 should be disconnected. |
+| NAME | FUNCTION |
+| - | - |
+| J1 | Allows users to connect their remote diode. |
+| Jn01 | Connects the channel n MAX15029 output to MAX34441 ADC when soldered. |
+| Jn02 | Connects the filtered PWMn signal to the channel n MAX15029 FB node when soldered. |
+| Jn03 | Connects the PSENn signal to the channel n MAX15029 EN signal when soldered. |
+| Jn04 | Connects the 10 W load to the respective power supply. |
+| Jn05 | Provides access to each channel's ADC, PWM, and PSEN signals to connect to a user's power supply if the MAX15029 is not used. If using a different power supply, then Jn01, Jn02, and Jn03 should be disconnected. |
 
 <!-- image -->
 
@@ -179,60 +179,60 @@ Figure 6. MAX34441 EV Kit Schematics (Sheet 3 of 3)
 
 ## Component List
 
-| DESIGNATOR                                                                   | QTY   | DESCRIPTION                                                          |
-|------------------------------------------------------------------------------|-------|----------------------------------------------------------------------|
-| R3, R4, R005, R5, R15, R16, R33, R105, R205, R305, R405                      | 11    | 100k I resistors                                                     |
-| R004, R6, R7, R8, R9, R10, R11, R12, R25, R28, R29, R104,R204,R304,R401,R404 | 16    | 0 I resistors                                                        |
-| R006, R009, R106, R109, R206, R209, R306, R309, R402, R406, R409             | 11    | 10k I resistors                                                      |
-| R008, R108, R208, R308, R408                                                 | 5     | 33k I resistors                                                      |
-| R010, R110, R210, R310, R410                                                 | 5     | 10 I , 3W resistors                                                  |
-| R011, R27, R111, R211, R311, R411                                            | 6     | 10 I resistors                                                       |
-| R013, R30, R31, R113, R213, R313, R413                                       | 7     | 1.2k I resistors                                                     |
-| R17                                                                          | 1     | 100 I resistor                                                       |
-| R26                                                                          | 1     | 1k I resistor                                                        |
-| R34                                                                          | 1     | 453k I resistor                                                      |
-| R101                                                                         | 1     | 8.06k I resistor                                                     |
-| R102                                                                         | 1     | 26.1k I resistor                                                     |
-| R201                                                                         | 1     | 4.99k I resistor                                                     |
-| R202                                                                         | 1     | 20k I resistor                                                       |
-| R301                                                                         | 1     | 2k I resistor                                                        |
-| R302                                                                         | 1     | 14k I resistor                                                       |
-| S1                                                                           | 1     | Switch                                                               |
-| TESTPOINTS                                                                   | 52    | Testpoints                                                           |
-| U001, U101, U201, U301, U401                                                 | 5     | Current-sense amp (5 SOT23) Maxim MAX9938FEUK+                       |
-| U1                                                                           | 1     | Power-supply manager and fan controller (40 TQFN) Maxim MAX34441ETL+ |
-| U002, U102, U202, U302, U402                                                 | 5     | SPDT analog switch (6 SC70) Maxim MAX4599EXT+                        |
-| U3                                                                           | 1     | Serial communications module for EV kits Maxim DS3900K#              |
-| U003, U103, U203, U303, U403                                                 | 5     | Low dropout regulator (10 TDFN-EP) Maxim MAX15029ATB+                |
-| U4                                                                           | 1     | Digital thermometer and thermostat (8 SO) Maxim DS75LVS+             |
-| -                                                                            | -     | PCB: MAX3441 EV KIT, REV A                                           |
+| DESIGNATOR | QTY | DESCRIPTION |
+| - | - | - |
+| R3, R4, R005, R5, R15, R16, R33, R105, R205, R305, R405 | 11 | 100k I resistors |
+| R004, R6, R7, R8, R9, R10, R11, R12, R25, R28, R29, R104,R204,R304,R401,R404 | 16 | 0 I resistors |
+| R006, R009, R106, R109, R206, R209, R306, R309, R402, R406, R409 | 11 | 10k I resistors |
+| R008, R108, R208, R308, R408 | 5 | 33k I resistors |
+| R010, R110, R210, R310, R410 | 5 | 10 I , 3W resistors |
+| R011, R27, R111, R211, R311, R411 | 6 | 10 I resistors |
+| R013, R30, R31, R113, R213, R313, R413 | 7 | 1.2k I resistors |
+| R17 | 1 | 100 I resistor |
+| R26 | 1 | 1k I resistor |
+| R34 | 1 | 453k I resistor |
+| R101 | 1 | 8.06k I resistor |
+| R102 | 1 | 26.1k I resistor |
+| R201 | 1 | 4.99k I resistor |
+| R202 | 1 | 20k I resistor |
+| R301 | 1 | 2k I resistor |
+| R302 | 1 | 14k I resistor |
+| S1 | 1 | Switch |
+| TESTPOINTS | 52 | Testpoints |
+| U001, U101, U201, U301, U401 | 5 | Current-sense amp (5 SOT23) Maxim MAX9938FEUK+ |
+| U1 | 1 | Power-supply manager and fan controller (40 TQFN) Maxim MAX34441ETL+ |
+| U002, U102, U202, U302, U402 | 5 | SPDT analog switch (6 SC70) Maxim MAX4599EXT+ |
+| U3 | 1 | Serial communications module for EV kits Maxim DS3900K# |
+| U003, U103, U203, U303, U403 | 5 | Low dropout regulator (10 TDFN-EP) Maxim MAX15029ATB+ |
+| U4 | 1 | Digital thermometer and thermostat (8 SO) Maxim DS75LVS+ |
+| - | - | PCB: MAX3441 EV KIT, REV A |
 
-| DESIGNATION                                                                                                                                        |   QTY | DESCRIPTION          |
-|----------------------------------------------------------------------------------------------------------------------------------------------------|-------|----------------------|
-| C1, C002, C3, C005, C007, C008, C12, C13, C17, C20, C102, C105, C107, C108, C202, C205, C207, C208, C302, C305, C307, C308, C402, C405, C407, C408 |    26 | 0.1µF capacitors     |
-| C001, C004, C009, C9, C101, C104, C109, C201, C204, C209, C301, C304, C309, C401, C404, C409, R13, R24, R32                                        |    19 | Do not populate      |
-| C003, C5, C006, C7, C22, C23, C103, C106, C203, C206, C303, C306, C403, C406                                                                       |    14 | 1.0µF capacitors     |
-| C6, C8, C11, C16, C18, C21, C24                                                                                                                    |     7 | 0.01µF capacitors    |
-| C10                                                                                                                                                |     1 | 2.2nF capacitor      |
-| C14, C15, C19                                                                                                                                      |     3 | 10µF capacitors      |
-| C25                                                                                                                                                |     1 | 47µF capacitor       |
-| C26, C27, C28, C29                                                                                                                                 |     4 | Do not populate      |
-| D1                                                                                                                                                 |     1 | FAULT                |
-| D001, D3, D101, D201, D301, D401                                                                                                                   |     6 | LEDs                 |
-| D2                                                                                                                                                 |     1 | ALERT                |
-| J1, J5                                                                                                                                             |     2 | CON2                 |
-| J001, J002, J003, J101, J102, J103, J201, J202, J203, J301, J302, J303, J401, J402, J403                                                           |    15 | SOLDER_BRIDGE2       |
-| J2                                                                                                                                                 |     1 | +12V                 |
-| J3                                                                                                                                                 |     1 | +3.3V                |
-| J004, J104, J204, J304, J404                                                                                                                       |     5 | 1X2_JMPR             |
-| J4                                                                                                                                                 |     1 | GND                  |
-| J005, J105, J205, J305, J405                                                                                                                       |     5 | CON3                 |
-| M1                                                                                                                                                 |     1 | 4WIRE_FAN            |
-| Q1                                                                                                                                                 |     1 | MMBT3904             |
-| R1, R2, R007, R012, R14, R19, R20, R21, R22, R23, R107, R112, R207, R212, R307, R312, R407, R412                                                   |    18 | 4.7k I resistors     |
-| R001                                                                                                                                               |     1 | 15k I resistor       |
-| R002                                                                                                                                               |     1 | 40.2k I resistors    |
-| R003, R103, R203, R303, R403                                                                                                                       |     5 | 20m I ± 1% resistors |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C002, C3, C005, C007, C008, C12, C13, C17, C20, C102, C105, C107, C108, C202, C205, C207, C208, C302, C305, C307, C308, C402, C405, C407, C408 | 26 | 0.1µF capacitors |
+| C001, C004, C009, C9, C101, C104, C109, C201, C204, C209, C301, C304, C309, C401, C404, C409, R13, R24, R32 | 19 | Do not populate |
+| C003, C5, C006, C7, C22, C23, C103, C106, C203, C206, C303, C306, C403, C406 | 14 | 1.0µF capacitors |
+| C6, C8, C11, C16, C18, C21, C24 | 7 | 0.01µF capacitors |
+| C10 | 1 | 2.2nF capacitor |
+| C14, C15, C19 | 3 | 10µF capacitors |
+| C25 | 1 | 47µF capacitor |
+| C26, C27, C28, C29 | 4 | Do not populate |
+| D1 | 1 | FAULT |
+| D001, D3, D101, D201, D301, D401 | 6 | LEDs |
+| D2 | 1 | ALERT |
+| J1, J5 | 2 | CON2 |
+| J001, J002, J003, J101, J102, J103, J201, J202, J203, J301, J302, J303, J401, J402, J403 | 15 | SOLDER_BRIDGE2 |
+| J2 | 1 | +12V |
+| J3 | 1 | +3.3V |
+| J004, J104, J204, J304, J404 | 5 | 1X2_JMPR |
+| J4 | 1 | GND |
+| J005, J105, J205, J305, J405 | 5 | CON3 |
+| M1 | 1 | 4WIRE_FAN |
+| Q1 | 1 | MMBT3904 |
+| R1, R2, R007, R012, R14, R19, R20, R21, R22, R23, R107, R112, R207, R212, R307, R312, R407, R412 | 18 | 4.7k I resistors |
+| R001 | 1 | 15k I resistor |
+| R002 | 1 | 40.2k I resistors |
+| R003, R103, R203, R303, R403 | 5 | 20m I ± 1% resistors |
 
 <!-- image -->
 
@@ -288,8 +288,8 @@ Figure 10. MAX34441 EV Kit Bottom Electrical Layout
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX34441EVKIT# | EV Kit |
 
 # Denotes a RoHS-compliant device that may include lead(Pb) that is exempt under the RoHS requirements.
@@ -300,8 +300,8 @@ Figure 10. MAX34441 EV Kit Bottom Electrical Layout
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/11           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

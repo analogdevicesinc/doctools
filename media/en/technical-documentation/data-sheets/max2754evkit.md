@@ -5,25 +5,25 @@ The MAX2754 evaluation kit (EV kit) simplifies evaluation of the MAX2754 VCO. Th
 
 ## Component List
 
-| DESIGNATION           |   QTY | DESCRIPTION                                                        |
-|-----------------------|-------|--------------------------------------------------------------------|
-| C1                    |     1 | 0.33µF ±10% ceramic capacitor (0603) Murata GRM36 334K016          |
-| C2, C4                |     2 | 1000pF ±10% ceramic capacitors (0402) Murata GRM36X7R102K050       |
-| C3, C5                |     0 | Not installed                                                      |
-| C6                    |     1 | 330pF ±10% ceramic capacitor (0402) Murata GRM36X7R331K050         |
-| C7                    |     1 | 0.1µF ±10% ceramic capacitor (0603) Murata GRM39X7R104K016         |
-| R1, R2                |     2 | 1k Ω ±5% resistors (0402)                                          |
-| R4                    |     1 | 0 Ω ±5% resistor (0402)                                            |
-| MOD, OUT              |     2 | SMA connectors ( ge-mount) EFJohnson 142-0701-801 Digi-Key J502-ND |
-| GND, SHDN, TUNE, V CC |     4 | Test points, 1-pin header Mouser 151-203 or equivalent             |
-| JU1                   |     1 | Jumper, SIP3, 3-pin header Digi-Key S9000-ND or equivalent         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.33µF ±10% ceramic capacitor (0603) Murata GRM36 334K016 |
+| C2, C4 | 2 | 1000pF ±10% ceramic capacitors (0402) Murata GRM36X7R102K050 |
+| C3, C5 | 0 | Not installed |
+| C6 | 1 | 330pF ±10% ceramic capacitor (0402) Murata GRM36X7R331K050 |
+| C7 | 1 | 0.1µF ±10% ceramic capacitor (0603) Murata GRM39X7R104K016 |
+| R1, R2 | 2 | 1k Ω ±5% resistors (0402) |
+| R4 | 1 | 0 Ω ±5% resistor (0402) |
+| MOD, OUT | 2 | SMA connectors ( ge-mount) EFJohnson 142-0701-801 Digi-Key J502-ND |
+| GND, SHDN, TUNE, V CC | 4 | Test points, 1-pin header Mouser 151-203 or equivalent |
+| JU1 | 1 | Jumper, SIP3, 3-pin header Digi-Key S9000-ND or equivalent |
 
 ## Component Suppliers
 
-| SUPPLIER           | PHONE        | FAX          |
-|--------------------|--------------|--------------|
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
 | Murata Electronics | 800-831-9172 | 814-238-0490 |
-| Taiyo Yuden        | 408-573-4150 | 408-573-4159 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 
 Note: Please indicate that you are using the MAX2754 when contacting these component suppliers.
 
@@ -42,9 +42,9 @@ Features
 
 ## Ordering Information
 
-| PART          | TEMP. RANGE        | IC PACKAGE   |
-|---------------|--------------------|--------------|
-| MAX2754 EVKIT | -40 ° C to +85 ° C | 8 µMAX       |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2754 EVKIT | -40 ° C to +85 ° C | 8 µMAX |
 
 ## Test Equipment Required
 

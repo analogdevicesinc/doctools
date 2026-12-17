@@ -11,18 +11,18 @@ The MAX14585 evaluation kit (EV kit) provides a proven design  to  evaluate  the
 
 The EV kit PCB comes with a MAX14585EVB+ installed and can also be used to evaluate the MAX14585A.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                    |
-|---------------|-------|--------------------------------------------------------------------------------|
-| C1, C2, C9    |     3 | 0.1 F F Q 10%, 50V X5R ceramic capacitors (0603) Murata GRM188R71H104K         |
-| C3, C10       |     2 | 1 F F Q 10%, 35V X5R ceramic capacitors (0603) Taiyo Yuden GMK107BJ105K        |
-| C4            |     1 | 10 F F Q 10%, 35V X7R ceramic capacitor (1206) Taiyo Yuden GMK316BJ106K        |
-| C5            |     0 | Not installed, ceramic capacitor (0805)                                        |
-| C6, C7        |     2 | 220 F F Q 10%, 6.3V low-ESR tantalum capacitors (Case D) KEMET B45197A1227K409 |
-| C8            |     1 | 2.2 F F Q 10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225K            |
-| D1            |     1 | Red LED (0603)                                                                 |
-| FB1, FB2, FB3 |     3 | Ferrite beads (0603) Murata BLM18AG221SN1D                                     |
-| GND           |     2 | Black test points                                                              |
-| J1            |     1 | USB micro-B right-angle connector                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C9 | 3 | 0.1 F F Q 10%, 50V X5R ceramic capacitors (0603) Murata GRM188R71H104K |
+| C3, C10 | 2 | 1 F F Q 10%, 35V X5R ceramic capacitors (0603) Taiyo Yuden GMK107BJ105K |
+| C4 | 1 | 10 F F Q 10%, 35V X7R ceramic capacitor (1206) Taiyo Yuden GMK316BJ106K |
+| C5 | 0 | Not installed, ceramic capacitor (0805) |
+| C6, C7 | 2 | 220 F F Q 10%, 6.3V low-ESR tantalum capacitors (Case D) KEMET B45197A1227K409 |
+| C8 | 1 | 2.2 F F Q 10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225K |
+| D1 | 1 | Red LED (0603) |
+| FB1, FB2, FB3 | 3 | Ferrite beads (0603) Murata BLM18AG221SN1D |
+| GND | 2 | Black test points |
+| J1 | 1 | USB micro-B right-angle connector |
 
 <!-- image -->
 
@@ -39,22 +39,22 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                             |
-|-------------------------|-------|-------------------------------------------------------------------------|
-| J2, J4                  |     2 | USB type-A right-angle connectors                                       |
-| J3                      |     1 | 3.5mm audio jack connector                                              |
-| JU1, JU2, JU4, JU5, JU6 |     5 | 3-pin headers                                                           |
-| JU3                     |     1 | 4-pin header                                                            |
-| R1                      |     1 | 270 I Q 5% resistor (0805)                                              |
-| R2, R3                  |     0 | Not installed, resistors (0603)                                         |
-| R4, R5                  |     2 | 0 I Q 5% resistors (0805)                                               |
-| TP1                     |     1 | Red test point                                                          |
-| TP2                     |     1 | White test point                                                        |
-| U1                      |     1 | DPDT negative-rail switch (10 UTQFN) Maxim MAX14585EVB+ (Top Mark: AAY) |
-| U2                      |     1 | 3.3V LDO regulator (8 SO-EP) Maxim MAX15006AASA+                        |
-| -                       |     1 | USB type-A male cable to USB micro-B cable                              |
-| -                       |     6 | Shunts (JU1-JU6)                                                        |
-| -                       |     1 | PCB: MAX14585 EVALUATION KIT                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J2, J4 | 2 | USB type-A right-angle connectors |
+| J3 | 1 | 3.5mm audio jack connector |
+| JU1, JU2, JU4, JU5, JU6 | 5 | 3-pin headers |
+| JU3 | 1 | 4-pin header |
+| R1 | 1 | 270 I Q 5% resistor (0805) |
+| R2, R3 | 0 | Not installed, resistors (0603) |
+| R4, R5 | 2 | 0 I Q 5% resistors (0805) |
+| TP1 | 1 | Red test point |
+| TP2 | 1 | White test point |
+| U1 | 1 | DPDT negative-rail switch (10 UTQFN) Maxim MAX14585EVB+ (Top Mark: AAY) |
+| U2 | 1 | 3.3V LDO regulator (8 SO-EP) Maxim MAX15006AASA+ |
+| - | 1 | USB type-A male cable to USB micro-B cable |
+| - | 6 | Shunts (JU1-JU6) |
+| - | 1 | PCB: MAX14585 EVALUATION KIT |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -76,11 +76,11 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 Table 1. Default Jumper Settings
 
-| JUMPER             | SHUNT POSITION   |
-|--------------------|------------------|
-| JU1, JU2, JU5, JU6 | 1-2              |
-| JU3                | 1-3              |
-| JU4                | 2-3              |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| JU1, JU2, JU5, JU6 | 1-2 |
+| JU3 | 1-3 |
+| JU4 | 2-3 |
 
 <!-- image -->
 
@@ -90,12 +90,12 @@ Table 1. Default Jumper Settings
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| KEMET Corp.                            | 864-963-6300 | www.kemet.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX14585 when contacting these component suppliers.
 
@@ -144,32 +144,32 @@ Jumpers JU5 and JU6 select the bus power source for the J2 and J4 USB ports, res
 
 Table 2. Input Power Configuration (JU1)
 
-| SHUNT POSITION   | INPUT POWER SOURCE   | EV KIT POWERED BY                                                       |
-|------------------|----------------------|-------------------------------------------------------------------------|
-| 1-2*             | VBUS                 | USB port J1.                                                            |
-| 2-3              | EXT_5V               | User-supplied 5V power supply connected to the EXT_5V and GND PCB pads. |
+| SHUNT POSITION | INPUT POWER SOURCE | EV KIT POWERED BY |
+| - | - | - |
+| 1-2* | VBUS | USB port J1. |
+| 2-3 | EXT_5V | User-supplied 5V power supply connected to the EXT_5V and GND PCB pads. |
 
 Table 3. VCC Input Selection (JU2)
 
-| SHUNT POSITION   | VCC PIN                | VCC POWERED BY                                                                                 |
-|------------------|------------------------|------------------------------------------------------------------------------------------------|
-| 1-2*             | Connected to U2 output | On-board 3.3V LDO regulator.                                                                   |
-| 2-3              | Connected to EXT_VCC   | User-supplied 2.7V to 5.5V power supply connected to the EXT_ VCC and GND PCB pads.            |
-| Not installed    | Disconnected           | Device powered by J2 bus voltage; shunt installed across pins 1-3 of jumper JU3 (see Table 6). |
+| SHUNT POSITION | VCC PIN | VCC POWERED BY |
+| - | - | - |
+| 1-2* | Connected to U2 output | On-board 3.3V LDO regulator. |
+| 2-3 | Connected to EXT_VCC | User-supplied 2.7V to 5.5V power supply connected to the EXT_ VCC and GND PCB pads. |
+| Not installed | Disconnected | Device powered by J2 bus voltage; shunt installed across pins 1-3 of jumper JU3 (see Table 6). |
 
 ## Table 4. Port J2 VBUS Power Source (JU5)
 
-| SHUNT POSITION   | J2 VBUS PIN                    | PORT J2 POWERED BY                                                      |
-|------------------|--------------------------------|-------------------------------------------------------------------------|
-| 1-2*             | Connected to port J1 power bus | Port J1.                                                                |
-| 2-3              | Connected to EXT_5V            | User-supplied 5V power supply connected to the EXT_5V and GND PCB pads. |
+| SHUNT POSITION | J2 VBUS PIN | PORT J2 POWERED BY |
+| - | - | - |
+| 1-2* | Connected to port J1 power bus | Port J1. |
+| 2-3 | Connected to EXT_5V | User-supplied 5V power supply connected to the EXT_5V and GND PCB pads. |
 
 ## Table 5. Port J4 VBUS Power Source (JU6)
 
-| SHUNT POSITION   | J4 VBUS PIN                    | PORT J4 POWERED BY                                                      |
-|------------------|--------------------------------|-------------------------------------------------------------------------|
-| 1-2*             | Connected to port J1 power bus | Port J1.                                                                |
-| 2-3              | Connected to EXT_5V            | User-supplied 5V power supply connected to the EXT_5V and GND PCB pads. |
+| SHUNT POSITION | J4 VBUS PIN | PORT J4 POWERED BY |
+| - | - | - |
+| 1-2* | Connected to port J1 power bus | Port J1. |
+| 2-3 | Connected to EXT_5V | User-supplied 5V power supply connected to the EXT_5V and GND PCB pads. |
 
 * Default position.
 
@@ -203,14 +203,14 @@ The device features a VBUS detection input (VB), which connects the signal at J4
 
 Table 6. USB and Audio Signal Routing (JU3, JU4)
 
-| SHUNT POSITION         | SHUNT POSITION   | USB AND AUDIO SIGNAL ROUTING                                                            |
-|------------------------|------------------|-----------------------------------------------------------------------------------------|
-| JU3 (VB)               | JU4 (AOR)        | USB AND AUDIO SIGNAL ROUTING                                                            |
-| 1-2                    | 1-2              | J4 data signal routed to J1 or J3 audio signal routed to test points TP1, TP2, and GND. |
-| 1-2                    | 2-3              | J2 signal routed to J1.                                                                 |
-| 1-3* See Table 3 (JU2) | 1-2              | J4 data signal routed to J1 or J3 audio signal routed to test points TP1, TP2, and GND. |
-| 1-3* See Table 3 (JU2) | 2-3*             | J2 signal routed to J1.                                                                 |
-| 1-4                    | X                | J4 data signal routed to J1 or J3 audio signal routed to test points TP1, TP2, and GND. |
+| SHUNT POSITION | SHUNT POSITION | USB AND AUDIO SIGNAL ROUTING |
+| - | - | - |
+| JU3 (VB) | JU4 (AOR) | USB AND AUDIO SIGNAL ROUTING |
+| 1-2 | 1-2 | J4 data signal routed to J1 or J3 audio signal routed to test points TP1, TP2, and GND. |
+| 1-2 | 2-3 | J2 signal routed to J1. |
+| 1-3* See Table 3 (JU2) | 1-2 | J4 data signal routed to J1 or J3 audio signal routed to test points TP1, TP2, and GND. |
+| 1-3* See Table 3 (JU2) | 2-3* | J2 signal routed to J1. |
+| 1-4 | X | J4 data signal routed to J1 or J3 audio signal routed to test points TP1, TP2, and GND. |
 
 ## MAX14585 Evaluation Kit
 
@@ -262,8 +262,8 @@ Figure 6. MAX14585 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14585EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -274,9 +274,9 @@ Figure 6. MAX14585 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 6/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

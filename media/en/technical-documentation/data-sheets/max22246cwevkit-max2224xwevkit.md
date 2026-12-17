@@ -19,11 +19,11 @@ The  MAX2229XSEVKIT#  comes  with  U1  unpopulated  and supports the following d
 
 ## Table 1. EV Kit Options
 
-| EV KIT PART NUMBER   | TARGET DEVICE   | PACKAGE TYPE       | COMMENT                                     |
-|----------------------|-----------------|--------------------|---------------------------------------------|
-| MAX22246CWEVKIT#     | MAX22246CAWA+   | 8-SOIC Wide Body   | 200Mbps IC Populated                        |
-| MAX2224XWEVKIT#      | Not populated   | 8-SOIC Wide Body   | Request Samples of Target Device from Maxim |
-| MAX2229XSEVKIT#      | Not populated   | 8-SOIC Narrow Body | Request Samples of Target Device from Maxim |
+| EV KIT PART NUMBER | TARGET DEVICE | PACKAGE TYPE | COMMENT |
+| - | - | - | - |
+| MAX22246CWEVKIT# | MAX22246CAWA+ | 8-SOIC Wide Body | 200Mbps IC Populated |
+| MAX2224XWEVKIT# | Not populated | 8-SOIC Wide Body | Request Samples of Target Device from Maxim |
+| MAX2229XSEVKIT# | Not populated | 8-SOIC Narrow Body | Request Samples of Target Device from Maxim |
 
 ©
 
@@ -99,23 +99,23 @@ Note: It is also possible to power the EV kit from a single power supply to test
 
 ## Table 2. MAX2224XW and MAX2229XS EV Kit Connector Configurations
 
-| CONNECTOR   | U1 DEVICE             | U1 DEVICE             |
-|-------------|-----------------------|-----------------------|
-|             | MAX22245, MAX22290    | MAX22246, MAX22291    |
-| SIDE A      |                       |                       |
-| VDDA        | VDDAtest point        | VDDAtest point        |
-| GNDA        | GNDAtest point        | GNDAtest point        |
-| A1          | SMAconnector for IN1  | SMAconnector for OUT1 |
-| A2          | SMAconnector for IN2  | SMAconnector for IN2  |
-| REFA1       | I/O on side A         | I/O on side A         |
-| REFA2       | I/O on side A         | I/O on side A         |
-| SIDE B      |                       |                       |
-| VDDB        | VDDB test point       | VDDB test point       |
-| GNDB        | GNDB test point       | GNDB test point       |
-| B1          | SMAconnector for OUT1 | SMAconnector for IN1  |
-| B2          | SMAconnector for OUT2 | SMAconnector for OUT2 |
-| REFB1       | I/O on side B         | I/O on side B         |
-| REFB2       | I/O on side B         | I/O on side B         |
+| CONNECTOR | U1 DEVICE | U1 DEVICE |
+| - | - | - |
+|  | MAX22245, MAX22290 | MAX22246, MAX22291 |
+| SIDE A |  |  |
+| VDDA | VDDAtest point | VDDAtest point |
+| GNDA | GNDAtest point | GNDAtest point |
+| A1 | SMAconnector for IN1 | SMAconnector for OUT1 |
+| A2 | SMAconnector for IN2 | SMAconnector for IN2 |
+| REFA1 | I/O on side A | I/O on side A |
+| REFA2 | I/O on side A | I/O on side A |
+| SIDE B |  |  |
+| VDDB | VDDB test point | VDDB test point |
+| GNDB | GNDB test point | GNDB test point |
+| B1 | SMAconnector for OUT1 | SMAconnector for IN1 |
+| B2 | SMAconnector for OUT2 | SMAconnector for OUT2 |
+| REFB1 | I/O on side B | I/O on side B |
+| REFB2 | I/O on side B | I/O on side B |
 
 ## MAX22245/MAX22246/ MAX22290/MAX22291 Evaluation Kits
 
@@ -163,11 +163,11 @@ U1 on the MAX2224XWEVKIT# and MAX2229XSEVKIT# is  not  installed. The user can i
 
 ## Ordering Information
 
-| PART             | TYPE                                |
-|------------------|-------------------------------------|
+| PART | TYPE |
+| - | - |
 | MAX22246CWEVKIT# | EV Kit with installed MAX22246CAWA+ |
-| MAX2224XWEVKIT#  | EV Kit for Wide Body SOIC Package   |
-| MAX2229XSEVKIT#  | EV Kit for Narrow Body SOIC Package |
+| MAX2224XWEVKIT# | EV Kit for Wide Body SOIC Package |
+| MAX2229XSEVKIT# | EV Kit for Narrow Body SOIC Package |
 
 #Denotes RoHS compliance.
 
@@ -181,20 +181,20 @@ When  installing  U1,  make  sure  pin  1  of  the  device  is mounted onto pin 
 
 ## MAX22245/MAX22246 EV Kit Bill of Materials
 
-| ITEM   | REF_DES                                    | DNI/DNP   |   QTY | MFG PART #                                                                                             | MANUFACTURER                                  | VALUE        | DESCRIPTION                                                                                                                    |
-|--------|--------------------------------------------|-----------|-------|--------------------------------------------------------------------------------------------------------|-----------------------------------------------|--------------|--------------------------------------------------------------------------------------------------------------------------------|
-| 1      | A1, A2, B1, B2, REFA1, REFA2, REFB1, REFB2 | -         |     8 | 142-0701-851                                                                                           | JOHNSON COMPONENTS                            | 142-0701-851 | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS;                                                    |
-| 2      | C1, C2                                     | -         |     2 | CC0603KRX7R0BB104; GRM188R72A104KA35; GCJ188R72A104KA01; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K | YAGEO;MURATA; MURATA; TAIYO YUDEN; AVX;MURATA | 0.1µF        | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 100V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R                                    |
-| 3      | C3, C4                                     | -         |     2 | GRM21BR71H105KA12; CL21B105KBFNNN; C2012X7R1H105K085AC; UMK212B7105KG; CGA4J3X7R1H105K125AB            | MURATA; SAMSUNG ELECTRONICS; TDK;TAIY         | 1µF          | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R                                       |
-| 4      | GNDA, GNDB                                 | -         |     2 | 5011                                                                                                   | KEYSTONE                                      | N/A          | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |
-| 5      | MTH1-MTH4                                  | -         |     4 | 9032                                                                                                   | KEYSTONE                                      | 9032         | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                                      |
-| 6      | R1-R4                                      | -         |     4 | CRCW040220R0FK                                                                                         | VISHAY DALE                                   | 20           | RESISTOR; 0402; 20 Ω ; 1%; 100PPM; 0.063W; THICK FILM                                                                          |
-| 7      | U1                                         | -         |     1 | MAX2224X                                                                                               | MAXIM                                         | MAX2224X     | EVKIT PART - IC; MAX2224X SERIES; COMBINED SCHEMATIC SYMBOL FOR MAX22245 AND MAX22246; PACKAGE LAND PATTERN: 90-100146; WSOIC8 |
-| 8      | VDDA, VDDB                                 | -         |     2 | 5010                                                                                                   | KEYSTONE                                      | N/A          | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                        |
-| 9      | PCB                                        | -         |     1 | MAX                                                                                                    | MAXIM                                         | PCB          | PCB:MAX                                                                                                                        |
-| 10     | CA1, CA2, CB1, CB2                         | DNP       |     0 | N/A                                                                                                    | N/A                                           | OPEN         | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR                                                                                       |
-| 11     | RA1, RA2, RB1, RB2                         | DNP       |     0 | N/A                                                                                                    | N/A                                           | OPEN         | PACKAGE OUTLINE 0402 RESISTOR                                                                                                  |
-| TOTAL  | TOTAL                                      |           |    26 |                                                                                                        |                                               |              |                                                                                                                                |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | A1, A2, B1, B2, REFA1, REFA2, REFB1, REFB2 | - | 8 | 142-0701-851 | JOHNSON COMPONENTS | 142-0701-851 | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS; |
+| 2 | C1, C2 | - | 2 | CC0603KRX7R0BB104; GRM188R72A104KA35; GCJ188R72A104KA01; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K | YAGEO;MURATA; MURATA; TAIYO YUDEN; AVX;MURATA | 0.1µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 100V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R |
+| 3 | C3, C4 | - | 2 | GRM21BR71H105KA12; CL21B105KBFNNN; C2012X7R1H105K085AC; UMK212B7105KG; CGA4J3X7R1H105K125AB | MURATA; SAMSUNG ELECTRONICS; TDK;TAIY | 1µF | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R |
+| 4 | GNDA, GNDB | - | 2 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 5 | MTH1-MTH4 | - | 4 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| 6 | R1-R4 | - | 4 | CRCW040220R0FK | VISHAY DALE | 20 | RESISTOR; 0402; 20 Ω ; 1%; 100PPM; 0.063W; THICK FILM |
+| 7 | U1 | - | 1 | MAX2224X | MAXIM | MAX2224X | EVKIT PART - IC; MAX2224X SERIES; COMBINED SCHEMATIC SYMBOL FOR MAX22245 AND MAX22246; PACKAGE LAND PATTERN: 90-100146; WSOIC8 |
+| 8 | VDDA, VDDB | - | 2 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| 9 | PCB | - | 1 | MAX | MAXIM | PCB | PCB:MAX |
+| 10 | CA1, CA2, CB1, CB2 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR |
+| 11 | RA1, RA2, RB1, RB2 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0402 RESISTOR |
+| TOTAL | TOTAL |  | 26 |  |  |  |  |
 
 │
 
@@ -252,21 +252,21 @@ MAX22245/MAX22246 EV Kit -Bottom Silkscreen
 
 ## MAX22290/MAX22291 EV Kit Bill of Materials
 
-| ITEM   | REF_DES                                    | DNI/DNP   |   QTY | MFG PART #                                                                          | MANUFACTURER                        | VALUE             | DESCRIPTION                                                                                                             | COMMENTS   |
-|--------|--------------------------------------------|-----------|-------|-------------------------------------------------------------------------------------|-------------------------------------|-------------------|-------------------------------------------------------------------------------------------------------------------------|------------|
-| 1      | A1, A2, B1, B2, REFA1, REFA2, REFB1, REFB2 |           |     8 | 142-0701-851                                                                        | JOHNSON COMPONENTS                  | 142-0701-851      | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS;                                             |            |
-| 2      | C1, C2                                     |           |     2 | CC0603KRX7R0BB104; GRM188R72A104KA35; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K | YAGEO;MURATA;TAIYO YUDEN;AVX;MURATA | 0.1UF             | CAP; SMT (0603); 0.1UF; 10%; 100V; X7R; CERAMIC                                                                         |            |
-| 3      | C3, C4                                     |           |     2 | GRM21BR71H105KA12; CL21B105KBFNNN; C2012X7R1H105K085AC; UMK212B7105KG               | MURATA;SAMSUNG ELECTRONICS;TDK      | 1UF               | CAP; SMT (0805); 1UF; 10%; 50V; X7R; CERAMIC                                                                            |            |
-| 4      | GNDA, GNDB                                 |           |     2 | 5011                                                                                | KEYSTONE                            | N/A               | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |            |
-| 5      | J1, J2                                     |           |     2 | 5-146128-2                                                                          | TE CONNECTIVITY                     | 5-146128-2        | CONNECTOR; HEADER ASSEMBLY; BREAKAWAY MALE; SMT; STRAIGHT; 4PINS                                                        |            |
-| 6      | MTH1-MTH4                                  |           |     4 | 9032                                                                                | KEYSTONE                            |                   | 9032 MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                          |            |
-| 7      | R1-R4                                      |           |     4 | CRCW040220R0FK                                                                      | VISHAY DALE                         |                   | 20 RES; SMT (0402); 20; 1%; +/-100PPM/DEGC; 0.0630W                                                                     |            |
-| 8      | VDDA, VDDB                                 |           |     2 | 5010                                                                                | KEYSTONE                            | N/A               | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                   |            |
-| 9      | PCB                                        |           |     1 | MAX2229X                                                                            | MAXIM                               | PCB               | PCB:MAX2229X                                                                                                            | -          |
-| 10     | U1                                         | DNP       |     0 | MAX22290/MAX22291                                                                   | MAXIM                               | MAX22290/MAX22291 | EVKIT PART - IC; REINFORCED; FAST; LOW-POWER; TWO CHANNEL DIGITAL ISOLATOR;                                             |            |
-| 11     | CA1, CA2, CB1, CB2                         | DNP       |     0 | N/A                                                                                 | N/A                                 | OPEN              | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR                                                                                |            |
-| 12     | RA1, RA2, RB1, RB2                         | DNP       |     0 | N/A                                                                                 | N/A                                 | OPEN              | PACKAGE OUTLINE 0402 RESISTOR                                                                                           |            |
-| TOTAL  |                                            |           |    27 |                                                                                     |                                     |                   |                                                                                                                         |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | A1, A2, B1, B2, REFA1, REFA2, REFB1, REFB2 |  | 8 | 142-0701-851 | JOHNSON COMPONENTS | 142-0701-851 | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS; |  |
+| 2 | C1, C2 |  | 2 | CC0603KRX7R0BB104; GRM188R72A104KA35; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K | YAGEO;MURATA;TAIYO YUDEN;AVX;MURATA | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 100V; X7R; CERAMIC |  |
+| 3 | C3, C4 |  | 2 | GRM21BR71H105KA12; CL21B105KBFNNN; C2012X7R1H105K085AC; UMK212B7105KG | MURATA;SAMSUNG ELECTRONICS;TDK | 1UF | CAP; SMT (0805); 1UF; 10%; 50V; X7R; CERAMIC |  |
+| 4 | GNDA, GNDB |  | 2 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 5 | J1, J2 |  | 2 | 5-146128-2 | TE CONNECTIVITY | 5-146128-2 | CONNECTOR; HEADER ASSEMBLY; BREAKAWAY MALE; SMT; STRAIGHT; 4PINS |  |
+| 6 | MTH1-MTH4 |  | 4 | 9032 | KEYSTONE |  | 9032 MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |  |
+| 7 | R1-R4 |  | 4 | CRCW040220R0FK | VISHAY DALE |  | 20 RES; SMT (0402); 20; 1%; +/-100PPM/DEGC; 0.0630W |  |
+| 8 | VDDA, VDDB |  | 2 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |  |
+| 9 | PCB |  | 1 | MAX2229X | MAXIM | PCB | PCB:MAX2229X | - |
+| 10 | U1 | DNP | 0 | MAX22290/MAX22291 | MAXIM | MAX22290/MAX22291 | EVKIT PART - IC; REINFORCED; FAST; LOW-POWER; TWO CHANNEL DIGITAL ISOLATOR; |  |
+| 11 | CA1, CA2, CB1, CB2 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR |  |
+| 12 | RA1, RA2, RB1, RB2 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0402 RESISTOR |  |
+| TOTAL |  |  | 27 |  |  |  |  |  |
 
 │
 
@@ -320,10 +320,10 @@ MAX22290/MAX22291 EV Kit -Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                       | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 5/20            | Initial Release                                                                                                                                                                                                                                                                                                                                                   | -               |
-|                 1 | 8/21            | Updated General Description , Benefits and Features , Table 1, Quick Start section, Table 2, Detailed Description , External Power Supplies section, Calibration Channels section, and Ordering Information table; Added Figure 3, U1 on the MAX2224XW and MAX2229XS EV Kits section, and MAX22290/1 EV Kit Bill of Materials, Schematic, and PCB Layout Diagrams | 1-5, 11-15      |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/20 | Initial Release | - |
+| 1 | 8/21 | Updated General Description , Benefits and Features , Table 1, Quick Start section, Table 2, Detailed Description , External Power Supplies section, Calibration Channels section, and Ordering Information table; Added Figure 3, U1 on the MAX2224XW and MAX2229XS EV Kits section, and MAX22290/1 EV Kit Bill of Materials, Schematic, and PCB Layout Diagrams | 1-5, 11-15 |
 
 <!-- image -->
 

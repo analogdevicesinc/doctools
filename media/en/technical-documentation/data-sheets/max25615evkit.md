@@ -57,20 +57,20 @@ The  MAX25615  drives  a  standard  pinout  N-channel MOSFET. The MOSFET's drain
 
 ## Table 1. Input Configuration Options
 
-| COMPONENT          | INVERTING INPUT   | NONINVERTING INPUT   | DIFFERENTIAL INPUT   |
-|--------------------|-------------------|----------------------|----------------------|
-| Function Generator | LD4               | LD3                  | LD3 and LD4          |
-| R1                 | Open              | 50Ω                  | 50Ω                  |
-| R2                 | 50Ω               | 0Ω                   | 50Ω                  |
-| R3                 | 0Ω                | Open                 | Open                 |
-| C5                 | Open              | Optional             | Optional             |
-| C12                | Optional          | Open                 | Open                 |
-| Q1                 | NFET              | NFET                 | NFET                 |
+| COMPONENT | INVERTING INPUT | NONINVERTING INPUT | DIFFERENTIAL INPUT |
+| - | - | - | - |
+| Function Generator | LD4 | LD3 | LD3 and LD4 |
+| R1 | Open | 50Ω | 50Ω |
+| R2 | 50Ω | 0Ω | 50Ω |
+| R3 | 0Ω | Open | Open |
+| C5 | Open | Optional | Optional |
+| C12 | Optional | Open | Open |
+| Q1 | NFET | NFET | NFET |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX25615EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -83,27 +83,27 @@ The  MAX25615  EV  kit  has  additional  components  that allow adjustment of th
 
 ## MAX25615 EV Kit Bill of Materials
 
-| PART           |   QTY | DESCRIPTION                                   |
-|----------------|-------|-----------------------------------------------|
-| C1, C2, C3, C4 |     4 | 47µ F 10V tantalum c apacitor s               |
-| C6, C8         |     2 | 0.1 µ F 25V X7R ceramic c apacitor s (0402)   |
-| C9             |     1 | 1µ F 10V X5R ceramic c apacitor (0402)        |
-| C10, C13       |     2 | 4.7µ F 25V X5R ceramic c apacitor s (0603)    |
-| C11            |     1 | 0.01 µ F 50V X7R ceramic c apacitor (0402)    |
-| C14            |     1 | 0.001 µ F 100V X7R ceramic c apacitor (0603)  |
-| C16, C18       |     2 | 22µF 400V aluminum ca pacitor s               |
-| C5, C12        |     2 | Optional filter c apacitors                   |
-| L1             |     1 | 1A ferrite bead (0603)                        |
-| LD3, LD4       |     2 | BNC female connectors                         |
-| Q1             |     1 | N-channel MOSFET                              |
-| R1             |     1 | 49.9 Ω 0.1% resistor (2512)                   |
-| R2             |     1 | 0.001 Ω 1% resistor (2512)                    |
-| R4             |     1 | 49.9 Ω 0.1% resistor (2512)                   |
-| R5, R6         |     2 | 0 Ω 0% resistors (0201)                       |
-| R7             |     1 | Optional load resistor ( 1206 )               |
-| TAL1           |     1 | Pin r eceptacle                               |
-| U1             |     1 | 7A sink, 3A source, 12ns, SOT23 MOSFET driver |
-| ---            |     1 | PCB: MAX25615 EV kit                          |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3, C4 | 4 | 47µ F 10V tantalum c apacitor s |
+| C6, C8 | 2 | 0.1 µ F 25V X7R ceramic c apacitor s (0402) |
+| C9 | 1 | 1µ F 10V X5R ceramic c apacitor (0402) |
+| C10, C13 | 2 | 4.7µ F 25V X5R ceramic c apacitor s (0603) |
+| C11 | 1 | 0.01 µ F 50V X7R ceramic c apacitor (0402) |
+| C14 | 1 | 0.001 µ F 100V X7R ceramic c apacitor (0603) |
+| C16, C18 | 2 | 22µF 400V aluminum ca pacitor s |
+| C5, C12 | 2 | Optional filter c apacitors |
+| L1 | 1 | 1A ferrite bead (0603) |
+| LD3, LD4 | 2 | BNC female connectors |
+| Q1 | 1 | N-channel MOSFET |
+| R1 | 1 | 49.9 Ω 0.1% resistor (2512) |
+| R2 | 1 | 0.001 Ω 1% resistor (2512) |
+| R4 | 1 | 49.9 Ω 0.1% resistor (2512) |
+| R5, R6 | 2 | 0 Ω 0% resistors (0201) |
+| R7 | 1 | Optional load resistor ( 1206 ) |
+| TAL1 | 1 | Pin r eceptacle |
+| U1 | 1 | 7A sink, 3A source, 12ns, SOT23 MOSFET driver |
+| --- | 1 | PCB: MAX25615 EV kit |
 
 Evaluates: MAX25615
 
@@ -149,9 +149,9 @@ MAX25615 EV Kit PCB Layout-Internal 3
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/19            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://w.maximintegrated.com/en/storefront/storefront.html.
 

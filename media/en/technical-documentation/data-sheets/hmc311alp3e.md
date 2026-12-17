@@ -44,27 +44,27 @@ Data taken with broadband bias tee on device output.
 
 Table 1. Electrical Specifications
 
-| Parameter                               | Test Conditions/Comments   | Min   | Typ   | Max   | Unit   |
-|-----------------------------------------|----------------------------|-------|-------|-------|--------|
-| GAIN                                    | DC to 1.0 GHz              | 13.0  | 14.5  |       | dB     |
-|                                         | 1.0GHz to 4.0GHz           | 12.5  | 14.3  |       | dB     |
-|                                         | 4.0GHz to 6.0GHz           | 12.0  | 14.0  |       | dB     |
-| GAIN VARIATION OVER TEMPERTURE          | DC to 2.0GHz               |       | 0.005 | 0.008 | dB/°C  |
-|                                         | 2.0GHz to 4.0GHz           |       | 0.008 | 0.012 | dB/°C  |
-|                                         | 4.0GHz to 6.0GHz           |       | 0.012 | 0.016 | dB/°C  |
-| RETURN LOSS INPUT AND OUTPUT            | DC to 1.0GHz               |       | 13    |       | dB     |
-|                                         | 1.0GHz to 3.0GHz           |       | 11    |       | dB     |
-|                                         | 3.0GHz to 6.0GHz           |       | 15    |       | dB     |
-| REVERSE ISOLATION                       | DC to 6GHz                 |       | 18    |       | dB     |
-| OUTPUT POWER FOR 1dB COMPRESSION (P1dB) | DC to 2.0GHz               | 13.5  | 15.5  |       | dBm    |
-|                                         | 2.0GHz to 4.0GHz           | 12.0  | 15.0  |       | dBm    |
-|                                         | 4.0GHz to 6.0GHz           | 10.0  | 13.0  |       | dBm    |
-| OUTPUT THIRD-ORDER INTERCEPT (IP3)      | DC to 1.0GHz               |       | 32    |       | dBm    |
-|                                         | 1.0GHz to 2.0GHz           |       | 30    |       | dBm    |
-|                                         | 2.0GHz to 4.0GHz           |       | 28    |       | dBm    |
-|                                         | 4.0GHz to 6.0GHz           |       | 24    |       | dBm    |
-| NOISE FIGURE                            | DC to 6GHz                 |       | 4.5   |       | dB     |
-| SUPPLY CURRENT (I CQ )                  |                            | 55    |       | 74    | mA     |
+| Parameter | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| GAIN | DC to 1.0 GHz | 13.0 | 14.5 |  | dB |
+|  | 1.0GHz to 4.0GHz | 12.5 | 14.3 |  | dB |
+|  | 4.0GHz to 6.0GHz | 12.0 | 14.0 |  | dB |
+| GAIN VARIATION OVER TEMPERTURE | DC to 2.0GHz |  | 0.005 | 0.008 | dB/°C |
+|  | 2.0GHz to 4.0GHz |  | 0.008 | 0.012 | dB/°C |
+|  | 4.0GHz to 6.0GHz |  | 0.012 | 0.016 | dB/°C |
+| RETURN LOSS INPUT AND OUTPUT | DC to 1.0GHz |  | 13 |  | dB |
+|  | 1.0GHz to 3.0GHz |  | 11 |  | dB |
+|  | 3.0GHz to 6.0GHz |  | 15 |  | dB |
+| REVERSE ISOLATION | DC to 6GHz |  | 18 |  | dB |
+| OUTPUT POWER FOR 1dB COMPRESSION (P1dB) | DC to 2.0GHz | 13.5 | 15.5 |  | dBm |
+|  | 2.0GHz to 4.0GHz | 12.0 | 15.0 |  | dBm |
+|  | 4.0GHz to 6.0GHz | 10.0 | 13.0 |  | dBm |
+| OUTPUT THIRD-ORDER INTERCEPT (IP3) | DC to 1.0GHz |  | 32 |  | dBm |
+|  | 1.0GHz to 2.0GHz |  | 30 |  | dBm |
+|  | 2.0GHz to 4.0GHz |  | 28 |  | dBm |
+|  | 4.0GHz to 6.0GHz |  | 24 |  | dBm |
+| NOISE FIGURE | DC to 6GHz |  | 4.5 |  | dB |
+| SUPPLY CURRENT (I CQ ) |  | 55 |  | 74 | mA |
 
 ## PIN CONFIGURATION AND FUNCTION DESCRIPTIONS
 
@@ -72,20 +72,20 @@ Table 1. Electrical Specifications
 
 Figure 2. Pin Configuration
 
-| Pin Number             | Mnemonic   | Description                                                                          |
-|------------------------|------------|--------------------------------------------------------------------------------------|
-| 1, 2, 4 to 9, 11 to 16 | N/C        | No Connect. The N/C pin may be connected to RF ground.                               |
-| 3                      | RFIN       | RF Input. The RFIN pin is DC-coupled. An off-chip DC blocking capacitor is required. |
-| 10                     | RFOUT      | RF Output and DC Bias for the Output Stage.                                          |
-|                        | GND        | Package bottom must be connected to RF and DC ground.                                |
+| Pin Number | Mnemonic | Description |
+| - | - | - |
+| 1, 2, 4 to 9, 11 to 16 | N/C | No Connect. The N/C pin may be connected to RF ground. |
+| 3 | RFIN | RF Input. The RFIN pin is DC-coupled. An off-chip DC blocking capacitor is required. |
+| 10 | RFOUT | RF Output and DC Bias for the Output Stage. |
+|  | GND | Package bottom must be connected to RF and DC ground. |
 
 ## Table 2. Pin Function Descriptions
 
 ## OUTLINE DIMENSIONS
 
-| Package Drawing Option   | Package Type   | Package Description                   |
-|--------------------------|----------------|---------------------------------------|
-| CP-16-50                 | LFCSP          | 16-Lead Lead Frame Chip Scale Package |
+| Package Drawing Option | Package Type | Package Description |
+| - | - | - |
+| CP-16-50 | LFCSP | 16-Lead Lead Frame Chip Scale Package |
 
 For the latest package outline information and land patterns (footprints), go to Package Index.
 

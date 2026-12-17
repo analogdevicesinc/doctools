@@ -35,27 +35,27 @@ The ADPA7004CHIPS is a gallium arsenide (GaAs), pseudomorphic high electron mobi
 
 ## TABLE OF CONTENTS
 
-| Features................................................................ 1 Applications...........................................................    | Theory                  | Typical Performance Characteristics.....................8 of                                                                                 |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
-|                                                                                                                                                       | 1                       | Operation.............................................14                                                                                     |
-| Functional Block Diagram......................................1                                                                                       |                         | Applications Information...................................... 15                                                                            |
-| General Description...............................................1                                                                                   | Power-Up and Power-Down | Sequencing.........15                                                                                                                        |
-| Specifications........................................................                                                                                | 3                       | Power-Up Sequence........................................15                                                                                  |
-| 40 GHz to 45 GHz Frequency Range................                                                                                                      | 3                       | Power-Down Sequence....................................15                                                                                    |
-| 45 GHz to 75 GHz Frequency Range................                                                                                                      | 3                       | RF Detector Operation.....................................15                                                                                 |
-| 75 GHz to 80 GHz Frequency Range................                                                                                                      | 3                       | Assembly Diagram...........................................16                                                                                |
-| Absolute Maximum Ratings...................................5                                                                                          |                         | Mounting and Bonding Techniques for                                                                                                          |
-| Thermal Resistance........................................... 5                                                                                       | Millimeterwave GaAs     | MMICs.........................17                                                                                                             |
-| Electrostatic Discharge (ESD) Ratings...............5                                                                                                 |                         | Handling Precautions.......................................17                                                                                |
-| ESD Ratings for ADPA7004CHIPS....................5                                                                                                    |                         | Mounting...........................................................18                                                                        |
-| ESD Caution.......................................................5                                                                                   |                         | Wire Bonding....................................................18                                                                           |
-| Pin Configuration and Function Descriptions........ 6                                                                                                 | Outline                 | Dimensions............................................. 19                                                                                   |
-| Interface Schematics..........................................6                                                                                       |                         | Ordering Guide.................................................19                                                                            |
-| REVISION HISTORY                                                                                                                                      |                         |                                                                                                                                              |
-| 8/2023-Rev. A to Rev. B                                                                                                                               |                         |                                                                                                                                              |
-| Changes to Table                                                                                                                                      |                         | 4..........................................................................................................................................5 |
-| 11/2022-Rev. 0 to Rev. A                                                                                                                              |                         |                                                                                                                                              |
-| Updated Outline Dimensions.........................................................................................................................19 |                         |                                                                                                                                              |
+| Features................................................................ 1 Applications........................................................... | Theory | Typical Performance Characteristics.....................8 of |
+| - | - | - |
+|  | 1 | Operation.............................................14 |
+| Functional Block Diagram......................................1 |  | Applications Information...................................... 15 |
+| General Description...............................................1 | Power-Up and Power-Down | Sequencing.........15 |
+| Specifications........................................................ | 3 | Power-Up Sequence........................................15 |
+| 40 GHz to 45 GHz Frequency Range................ | 3 | Power-Down Sequence....................................15 |
+| 45 GHz to 75 GHz Frequency Range................ | 3 | RF Detector Operation.....................................15 |
+| 75 GHz to 80 GHz Frequency Range................ | 3 | Assembly Diagram...........................................16 |
+| Absolute Maximum Ratings...................................5 |  | Mounting and Bonding Techniques for |
+| Thermal Resistance........................................... 5 | Millimeterwave GaAs | MMICs.........................17 |
+| Electrostatic Discharge (ESD) Ratings...............5 |  | Handling Precautions.......................................17 |
+| ESD Ratings for ADPA7004CHIPS....................5 |  | Mounting...........................................................18 |
+| ESD Caution.......................................................5 |  | Wire Bonding....................................................18 |
+| Pin Configuration and Function Descriptions........ 6 | Outline | Dimensions............................................. 19 |
+| Interface Schematics..........................................6 |  | Ordering Guide.................................................19 |
+| REVISION HISTORY |  |  |
+| 8/2023-Rev. A to Rev. B |  |  |
+| Changes to Table |  | 4..........................................................................................................................................5 |
+| 11/2022-Rev. 0 to Rev. A |  |  |
+| Updated Outline Dimensions.........................................................................................................................19 |  |  |
 
 1/2021-Revision 0: Initial Version
 
@@ -69,21 +69,21 @@ Die bottom temperature (T DIE BOTTOM ) = 25°C, drain bias voltage (V DD ) = V D
 
 Table 1.
 
-| Parameter                         | Symbol   | Min   | Typ   | Max   | Unit   | Test Conditions/Comments                                        |
-|-----------------------------------|----------|-------|-------|-------|--------|-----------------------------------------------------------------|
-| FREQUENCY RANGE                   |          | 40    |       | 45    | GHz    |                                                                 |
-| GAIN                              |          |       | 17    |       | dB     |                                                                 |
-| Gain Variation over Temperature   |          |       | 0.023 |       | dB/°C  |                                                                 |
-| RETURN LOSS                       |          |       |       |       |        |                                                                 |
-| Input                             | S11      |       | 18    |       | dB     |                                                                 |
-| Output                            | S22      |       | 23    |       | dB     |                                                                 |
-| OUTPUT                            |          |       |       |       |        |                                                                 |
-| Output Power for 1 dB Compression | P1dB     |       | 21.5  |       | dBm    |                                                                 |
-| Saturated Output Power            | P SAT    |       | 23.5  |       | dBm    |                                                                 |
-| Output Third-Order Intercept      | IP3      |       | 30.5  |       | dBm    | Output power (P OUT ) per tone = 12 dBm with 1 MHz tone spacing |
-| SUPPLY                            |          |       |       |       |        |                                                                 |
-| Current                           | I DQ     |       | 550   |       | mA     | Adjust V GG to achieve I DQ = 550 mA typical                    |
-| Voltage                           | V DD     | 3     | 3.5   | 4     | V      |                                                                 |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| FREQUENCY RANGE |  | 40 |  | 45 | GHz |  |
+| GAIN |  |  | 17 |  | dB |  |
+| Gain Variation over Temperature |  |  | 0.023 |  | dB/°C |  |
+| RETURN LOSS |  |  |  |  |  |  |
+| Input | S11 |  | 18 |  | dB |  |
+| Output | S22 |  | 23 |  | dB |  |
+| OUTPUT |  |  |  |  |  |  |
+| Output Power for 1 dB Compression | P1dB |  | 21.5 |  | dBm |  |
+| Saturated Output Power | P SAT |  | 23.5 |  | dBm |  |
+| Output Third-Order Intercept | IP3 |  | 30.5 |  | dBm | Output power (P OUT ) per tone = 12 dBm with 1 MHz tone spacing |
+| SUPPLY |  |  |  |  |  |  |
+| Current | I DQ |  | 550 |  | mA | Adjust V GG to achieve I DQ = 550 mA typical |
+| Voltage | V DD | 3 | 3.5 | 4 | V |  |
 
 ## 45 GHZ TO 75 GHZ FREQUENCY RANGE
 
@@ -91,20 +91,20 @@ TDIE BOTTOM = 25°C, V DD = V DD 1A and V DD 1B = V DD 2A and V DD 2B = V DD 3A 
 
 Table 2.
 
-| Parameter                         | Symbol   | Min   | Typ   | Max   | Unit   | Test Conditions/Comments                        |
-|-----------------------------------|----------|-------|-------|-------|--------|-------------------------------------------------|
-| FREQUENCY RANGE                   |          | 45    |       | 75    | GHz    |                                                 |
-| GAIN                              |          | 15    | 18.5  |       | dB     |                                                 |
-| Gain Variation over Temperature   |          |       | 0.023 |       | dB/°C  |                                                 |
-| RETURN LOSS                       |          |       |       |       |        |                                                 |
-| Input                             | S11      |       | 20.0  |       | dB     |                                                 |
-| Output                            | S22      |       | 22.0  |       | dB     |                                                 |
-| OUTPUT                            |          |       |       |       |        |                                                 |
-| Output Power for 1 dB Compression | P1dB     | 20    | 22.0  |       | dBm    |                                                 |
-| Saturated Output Power            | P SAT    |       | 24.0  |       | dBm    |                                                 |
-| Output Third-Order Intercept      | IP3      |       | 31.0  |       | dBm    | P OUT per tone = 12 dBm with 1 MHz tone spacing |
-| Current                           | I DQ     |       | 550   |       | mA     | Adjust V GG to achieve I DQ = 550 mA typical    |
-| Voltage                           | V DD     | 3     | 3.5   | 4     | V      |                                                 |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| FREQUENCY RANGE |  | 45 |  | 75 | GHz |  |
+| GAIN |  | 15 | 18.5 |  | dB |  |
+| Gain Variation over Temperature |  |  | 0.023 |  | dB/°C |  |
+| RETURN LOSS |  |  |  |  |  |  |
+| Input | S11 |  | 20.0 |  | dB |  |
+| Output | S22 |  | 22.0 |  | dB |  |
+| OUTPUT |  |  |  |  |  |  |
+| Output Power for 1 dB Compression | P1dB | 20 | 22.0 |  | dBm |  |
+| Saturated Output Power | P SAT |  | 24.0 |  | dBm |  |
+| Output Third-Order Intercept | IP3 |  | 31.0 |  | dBm | P OUT per tone = 12 dBm with 1 MHz tone spacing |
+| Current | I DQ |  | 550 |  | mA | Adjust V GG to achieve I DQ = 550 mA typical |
+| Voltage | V DD | 3 | 3.5 | 4 | V |  |
 
 ## 75 GHZ TO 80 GHZ FREQUENCY RANGE
 
@@ -114,34 +114,34 @@ TDIE BOTTOM = 25°C, V DD = V DD 1A and V DD 1B = V DD 2A and V DD 2B = V DD 3A 
 
 ## Table 3.
 
-| Parameter                         | Symbol   | Min   | Typ   | Max   | Unit   | Test Conditions/Comments                        |
-|-----------------------------------|----------|-------|-------|-------|--------|-------------------------------------------------|
-| FREQUENCY RANGE                   |          | 75    |       | 80    | GHz    |                                                 |
-| GAIN                              |          | 13    | 16    |       | dB     |                                                 |
-| Gain Variation over Temperature   |          |       | 0.023 |       | dB/°C  |                                                 |
-| RETURN LOSS                       |          |       |       |       |        |                                                 |
-| Input                             | S11      |       | 25.0  |       | dB     |                                                 |
-| Output                            | S22      |       | 21.0  |       | dB     |                                                 |
-| OUTPUT                            |          |       |       |       |        |                                                 |
-| Output Power for 1 dB Compression | P1dB     | 18    | 20.5  |       | dBm    |                                                 |
-| Saturated Output Power            | P SAT    |       | 22.0  |       | dBm    |                                                 |
-| Output Third-Order Intercept      | IP3      |       | 31.5  |       | dBm    | P OUT per tone = 12 dBm with 1 MHz tone spacing |
-| SUPPLY                            |          |       |       |       |        |                                                 |
-| Current                           | I DQ     |       | 550   |       | mA     | Adjust V GG to achieve I DQ = 550 mA typical    |
-| Voltage                           | V DD     | 3     | 3.5   | 4     | V      |                                                 |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| FREQUENCY RANGE |  | 75 |  | 80 | GHz |  |
+| GAIN |  | 13 | 16 |  | dB |  |
+| Gain Variation over Temperature |  |  | 0.023 |  | dB/°C |  |
+| RETURN LOSS |  |  |  |  |  |  |
+| Input | S11 |  | 25.0 |  | dB |  |
+| Output | S22 |  | 21.0 |  | dB |  |
+| OUTPUT |  |  |  |  |  |  |
+| Output Power for 1 dB Compression | P1dB | 18 | 20.5 |  | dBm |  |
+| Saturated Output Power | P SAT |  | 22.0 |  | dBm |  |
+| Output Third-Order Intercept | IP3 |  | 31.5 |  | dBm | P OUT per tone = 12 dBm with 1 MHz tone spacing |
+| SUPPLY |  |  |  |  |  |  |
+| Current | I DQ |  | 550 |  | mA | Adjust V GG to achieve I DQ = 550 mA typical |
+| Voltage | V DD | 3 | 3.5 | 4 | V |  |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| Table 4.                                                                                      | Rating                  |
-|-----------------------------------------------------------------------------------------------|-------------------------|
-| V DD V GG                                                                                     | 4.5 V -2 V DC to 0 V DC |
-| RF Input Power (RFIN)                                                                         | 18 dBm                  |
-| Continuous Power Dissipation (P DISS ), at T DIE BOTTOM = 85°C (Derate 33.3 mW/°C Above 85°C) | 3.04W                   |
-| Temperature                                                                                   |                         |
-| Storage Range (Ambient)                                                                       | -65°C to +150°C         |
-| Operating Range (Die Bottom)                                                                  | -55°C to +85°C          |
-| Maximum Channel Temperature                                                                   | 175°C                   |
-| Nominal Channel Temperature (T DIE BOTTOM = 85°C, V DD = 3.5 V, I DQ = 550 mA)                | 142°C                   |
+| Table 4. | Rating |
+| - | - |
+| V DD V GG | 4.5 V -2 V DC to 0 V DC |
+| RF Input Power (RFIN) | 18 dBm |
+| Continuous Power Dissipation (P DISS ), at T DIE BOTTOM = 85°C (Derate 33.3 mW/°C Above 85°C) | 3.04W |
+| Temperature |  |
+| Storage Range (Ambient) | -65°C to +150°C |
+| Operating Range (Die Bottom) | -55°C to +85°C |
+| Maximum Channel Temperature | 175°C |
+| Nominal Channel Temperature (T DIE BOTTOM = 85°C, V DD = 3.5 V, I DQ = 550 mA) | 142°C |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -151,9 +151,9 @@ Thermal performance is directly linked to system design and operating environmen
 
 θ JC is the channel to case thermal resistance, channel to bottom of die attach epoxy.
 
-| Table 5. Package   |   θ JC | Unit   |
-|--------------------|--------|--------|
-| C-16-4             |   29.6 | °C/W   |
+| Table 5. Package | θ JC | Unit |
+| - | - | - |
+| C-16-4 | 29.6 | °C/W |
 
 ## ELECTROSTATIC DISCHARGE (ESD) RATINGS
 
@@ -165,9 +165,9 @@ Human body model (HBM) per ANSI/ESDA/JEDDEC JS-001.
 
 ## Table 6. ADPA7004CHIPS, 16-Pad CHIP
 
-| ESD Model   | Withstand Threshold (V)   |   Class |
-|-------------|---------------------------|---------|
-| HBM         | ±125                      |       0 |
+| ESD Model | Withstand Threshold (V) | Class |
+| - | - | - |
+| HBM | ±125 | 0 |
 
 ## ESD CAUTION
 
@@ -181,17 +181,17 @@ ESD (electrostatic discharge) sensitive device . Charged devices and circuit boa
 
 Figure 2. Pad Configuration
 
-| Pad No.        | Mnemonic                           | Description                                                                                                                                                                                                                                                           |
-|----------------|------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1              | RFIN                               | RF Input. This pad is ac-coupled and matched to 50 Ω. See Figure 3 for the interface schematic.                                                                                                                                                                       |
-| 2, 6           | V GG 1234A                         | Gate Bias Voltage Pads for the First, Second, Third, and Fourth Stage Amplifiers. See Figure 4 for the interface schematic.                                                                                                                                           |
-| 3, 4, 5, 7     | V DD 1A, V DD 2A, V DD 3A, V DD 4A | Top Edge Drain Bias Voltage Pads for the Amplifiers. External bypass capacitors are required on the V DD 1A, V DD 2A, V DD 3A, and V DD 4A pads. Connect the V DD 1A, V DD 2A, V DD 3A, and V DD 4A pads to a 3.5 V supply. See Figure 5 for the interface schematic. |
-| 8              | RFOUT                              | RF Output. This pad is ac-coupled and matched to 50 Ω. See Figure 9 for the interface schematic.                                                                                                                                                                      |
-| 9              | V DET                              | DC Voltage Representing the RF Output Power. The voltage is rectified by the diode that is biased through external resistor. See Figure 9 for the interface schematic.                                                                                                |
-| 10             | V REF                              | Reference DC Voltage for the Temperature Compensation of the V DET diode. See Figure 10 for the interface schematic.                                                                                                                                                  |
-| 11, 13, 14, 15 | V DD 4B, V DD 3B, V DD 2B, V DD 1B | Bottom Edge Drain Bias Voltage Pads for Amplifiers. External bypass capacitors are required on the V DD 4B, V DD 3B, V DD 2B, and V DD 1B pads. Connect the V DD 4B, V DD 3B, V DD 2B, and V DD 1B pads to a 3.5 V supply. See Figure 7 for the interface schematic.  |
-| 12, 16         | V GG 1234B                         | Gate Bias Voltage Pads for the First, Second, Third, and Fourth Stage Amplifiers, Alternative Bias Configuration. See Figure 8 for the interface schematic.                                                                                                           |
-| Die Bottom     | GND                                | Ground. Die bottom must be connected to RF and DC ground. See Figure 6 for the interface schematic.                                                                                                                                                                   |
+| Pad No. | Mnemonic | Description |
+| - | - | - |
+| 1 | RFIN | RF Input. This pad is ac-coupled and matched to 50 Ω. See Figure 3 for the interface schematic. |
+| 2, 6 | V GG 1234A | Gate Bias Voltage Pads for the First, Second, Third, and Fourth Stage Amplifiers. See Figure 4 for the interface schematic. |
+| 3, 4, 5, 7 | V DD 1A, V DD 2A, V DD 3A, V DD 4A | Top Edge Drain Bias Voltage Pads for the Amplifiers. External bypass capacitors are required on the V DD 1A, V DD 2A, V DD 3A, and V DD 4A pads. Connect the V DD 1A, V DD 2A, V DD 3A, and V DD 4A pads to a 3.5 V supply. See Figure 5 for the interface schematic. |
+| 8 | RFOUT | RF Output. This pad is ac-coupled and matched to 50 Ω. See Figure 9 for the interface schematic. |
+| 9 | V DET | DC Voltage Representing the RF Output Power. The voltage is rectified by the diode that is biased through external resistor. See Figure 9 for the interface schematic. |
+| 10 | V REF | Reference DC Voltage for the Temperature Compensation of the V DET diode. See Figure 10 for the interface schematic. |
+| 11, 13, 14, 15 | V DD 4B, V DD 3B, V DD 2B, V DD 1B | Bottom Edge Drain Bias Voltage Pads for Amplifiers. External bypass capacitors are required on the V DD 4B, V DD 3B, V DD 2B, and V DD 1B pads. Connect the V DD 4B, V DD 3B, V DD 2B, and V DD 1B pads to a 3.5 V supply. See Figure 7 for the interface schematic. |
+| 12, 16 | V GG 1234B | Gate Bias Voltage Pads for the First, Second, Third, and Fourth Stage Amplifiers, Alternative Bias Configuration. See Figure 8 for the interface schematic. |
+| Die Bottom | GND | Ground. Die bottom must be connected to RF and DC ground. See Figure 6 for the interface schematic. |
 
 Table 7. Pad Function Descriptions
 
@@ -404,11 +404,11 @@ The V DD = 3.5 V and I DQ = 550 mA bias conditions are recommended to optimize o
 
 To achieve a temperature stable RF detector output voltage (V OUT ), subtract the voltage on the V DET pad from the voltage on the V REF pad, which can be done by using the differential op-amp circuit shown in Figure 46 and Figure 47.
 
-|   I DQ (mA) 1, 2 |   Gain (dB) |   Output P1dB (dBm) |   Output IP3 (dBm) |   P DISS (W) |   V GG (V) |
-|------------------|-------------|---------------------|--------------------|--------------|------------|
-|              450 |        16.4 |                22   |               30.1 |          1.6 |       -0.5 |
-|              550 |        18   |                22.2 |               31   |          1.9 |       -0.4 |
-|              650 |        19.5 |                22.2 |               31.9 |          2.3 |       -0.3 |
+| I DQ (mA) 1, 2 | Gain (dB) | Output P1dB (dBm) | Output IP3 (dBm) | P DISS (W) | V GG (V) |
+| - | - | - | - | - | - |
+| 450 | 16.4 | 22 | 30.1 | 1.6 | -0.5 |
+| 550 | 18 | 22.2 | 31 | 1.9 | -0.4 |
+| 650 | 19.5 | 22.2 | 31.9 | 2.3 | -0.3 |
 
 ## APPLICATIONS INFORMATION
 
@@ -473,10 +473,10 @@ Alternatively, short (≤3 mil) RF bonds made with two 1 mil wires can be used.
 
 ## ORDERING GUIDE
 
-| Model 1         | Temperature Range   | Package Description   | Package Option   |
-|-----------------|---------------------|-----------------------|------------------|
-| ADPA7004CHIPS   | -55°C to +85°C      | CHIPS OR DIE          | C-16-4           |
-| ADPA7004CHIP-SX | -55°C to +85°C      | CHIPS OR DIE          | C-16-4           |
+| Model 1 | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| ADPA7004CHIPS | -55°C to +85°C | CHIPS OR DIE | C-16-4 |
+| ADPA7004CHIP-SX | -55°C to +85°C | CHIPS OR DIE | C-16-4 |
 
 <!-- image -->
 

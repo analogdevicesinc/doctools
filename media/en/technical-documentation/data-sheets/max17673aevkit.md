@@ -128,38 +128,38 @@ The MAX17673A EV kit PCB provides an optional electrolytic  capacitor  (C1,  10�
 
 ## Table 1. Input Selection for LV Buck Converters (JU2 and JU3)
 
-| POSITION   | INA/INB PIN                    |
-|------------|--------------------------------|
-| 2-3*       | Connected to HV buck output    |
-| 1-2        | Connected to INA/INB terminals |
+| POSITION | INA/INB PIN |
+| - | - |
+| 2-3* | Connected to HV buck output |
+| 1-2 | Connected to INA/INB terminals |
 
 * Default position.
 
 ## Table 2. Mode of Operation (JU1)
 
-| POSITION      | MODE PIN              |
-|---------------|-----------------------|
-| 1-2*          | PWM mode of operation |
+| POSITION | MODE PIN |
+| - | - |
+| 1-2* | PWM mode of operation |
 | Not Installed | PFM mode of operation |
 
 * Default position.
 
 ## Table 3. HV Buck Enable (ENH) Description (JU4)
 
-| POSITION       | ENH PIN                                                       | MAX17673A HV BUCK OUTPUT                                  |
-|----------------|---------------------------------------------------------------|-----------------------------------------------------------|
-| 1-2            | Connected to VIN                                              | Enabled                                                   |
+| POSITION | ENH PIN | MAX17673A HV BUCK OUTPUT |
+| - | - | - |
+| 1-2 | Connected to VIN | Enabled |
 | Not Installed* | Connected to the center node of resistor-dividers R18 and R19 | Enabled, UVLO level set through the R18 and R19 resistors |
-| 2-3            | Connected to SGND                                             | Disabled                                                  |
+| 2-3 | Connected to SGND | Disabled |
 
 * Default position.
 
 ## Table 4. LV Buck Enable (ENA/ENB) Description (JU5/JU6)
 
-| POSITION   | ENA/ENB PIN          | MAX17673A LV BUCK OUTPUT   |
-|------------|----------------------|----------------------------|
-| 1-2*       | Connected to INA/INB | Enabled                    |
-| 2-3        | Connected to SGND    | Disabled                   |
+| POSITION | ENA/ENB PIN | MAX17673A LV BUCK OUTPUT |
+| - | - | - |
+| 1-2* | Connected to INA/INB | Enabled |
+| 2-3 | Connected to SGND | Disabled |
 
 * Default position.
 
@@ -485,19 +485,19 @@ toc32
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE               |
-|-----------------|-----------------------|
-| Murata Americas | www.murata.com        |
-| Coilcraft       | www.coilcraft.com     |
-| Vishay          | www.vishay.com        |
-| TDK Corp.       | www.component.tdk.com |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
+| Coilcraft | www.coilcraft.com |
+| Vishay | www.vishay.com |
+| TDK Corp. | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX17673/MAX17673A when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17673AEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -514,32 +514,32 @@ Evaluates: MAX17673A 5V, 3.3V, 1.8V
 
 ## MAX17673A EV Kit Bill of Materials
 
-|   ITEM |   QTY | REF DES       | DESCRIPTION                                   | MANUFACTURER PART NUMBER -1    | MANUFACTURER PART NUMBER -2         |
-|--------|-------|---------------|-----------------------------------------------|--------------------------------|-------------------------------------|
-|      1 |     1 | C1            | 10µF±20%,100V, Aluminum Capacitor             | EEE-TG2A100P                   |                                     |
-|      2 |     3 | C6, C7, C16   | 2.2uF±10%, 10V, X7R Ceramic Capacitor (0603)  | MURATA GRM188R71A225KE15;      | TDK C1608X7R1A225K080AC             |
-|      3 |     2 | C9, C11       | 22uF±20%, 6.3V, X7R Ceramic Capacitor (0805)  | MURATA GRM21BZ70J226ME44       |                                     |
-|      4 |     1 | C13           | 5600pF±10%, 25V, X7R Ceramic Capacitor (0402) | MURATA GRM155R71E562KA01       | VENKEL LTD C0402X7R250-562KNE       |
-|      5 |     2 | C14, C22      | 0.1uF±10%, 100V, X7R Ceramic Capacitor (0603) | MURATA GCJ188R72A104KA01       | YAGEO CC0603KRX7R0BB104             |
-|      6 |     1 | C17           | 0.1uF±10%, 16V, X7R Ceramic Capacitor (0402)  | TDK C1005X7R1C104K050BC        | AVX 0402YC104KAT2A                  |
-|      7 |     1 | C18           | 1uF±10%, 6.3V, X7R Ceramic Capacitor (0402)   | MURATA GRM155R70J105KA12       | SAMSUNG ELECTRONICS CL05B105KQ5NQNC |
-|      8 |     1 | C23           | 47uF±10%, 10V, X7R Ceramic Capacitor (1210)   | MURATA GRM32ER71A476KE15       |                                     |
-|      9 |     1 | C24           | 4.7uF±10%, 100V, X7R Ceramic Capacitor (1206) | MURATA GRM31CZ72A475KE11       |                                     |
-|     11 |     1 | L1            | 1.5uH±20%, SMD Inductor, 2.43A                | VISHAY DALE IHHP1008ABER1R5M01 |                                     |
-|     12 |     1 | L2            | 2.2uH±20%, SMD Inductor, 2.0A                 | VISHAY DALE IHHP1008ABER2R2M01 |                                     |
-|     13 |     1 | L4            | 22uH±20%, SMD Inductor, 5.0A                  | COILCRAFT XAL6060-223ME        |                                     |
-|     14 |     1 | R1            | 12.1kΩ ±1%, Resistor (0402)                   | Generic                        |                                     |
-|     15 |     3 | R2-R4         | 100kΩ ±1%, Resistor (0402)                    | Generic                        |                                     |
-|     16 |     1 | R6            | 8.66kΩ ±1%, Resistor (0402)                   | Generic                        |                                     |
-|     17 |     1 | R7            | 9.76kΩ ±1%, Resistor (0402)                   | Generic                        |                                     |
-|     18 |     1 | R8            | 2.87kΩ ±1%, Resistor (0402)                   | Generic                        |                                     |
-|     19 |     3 | R10, R12, R13 | 0Ω, Resistor (0402)                           | Generic                        |                                     |
-|     20 |     1 | R14           | 54.9kΩ ±1%, Resistor (0402)                   | Generic                        |                                     |
-|     21 |     1 | R16           | 249kΩ ±1%, Resistor (0402)                    | Generic                        |                                     |
-|     22 |     1 | R17           | 1Ω ±1%, Resistor (0402)                       | Generic                        |                                     |
-|     23 |     1 | R18           | 3.3MΩ ±1%, Resistor (0603)                    | Generic                        |                                     |
-|     24 |     1 | R19           | 715kΩ ±1%, Resistor (0402)                    | Generic                        |                                     |
-|     26 |     1 | U1            | MAX17673AATI+, 28 pin TQFN, 5mm x5mm          | MAX17673AATI+                  |                                     |
+| ITEM | QTY | REF DES | DESCRIPTION | MANUFACTURER PART NUMBER -1 | MANUFACTURER PART NUMBER -2 |
+| - | - | - | - | - | - |
+| 1 | 1 | C1 | 10µF±20%,100V, Aluminum Capacitor | EEE-TG2A100P |  |
+| 2 | 3 | C6, C7, C16 | 2.2uF±10%, 10V, X7R Ceramic Capacitor (0603) | MURATA GRM188R71A225KE15; | TDK C1608X7R1A225K080AC |
+| 3 | 2 | C9, C11 | 22uF±20%, 6.3V, X7R Ceramic Capacitor (0805) | MURATA GRM21BZ70J226ME44 |  |
+| 4 | 1 | C13 | 5600pF±10%, 25V, X7R Ceramic Capacitor (0402) | MURATA GRM155R71E562KA01 | VENKEL LTD C0402X7R250-562KNE |
+| 5 | 2 | C14, C22 | 0.1uF±10%, 100V, X7R Ceramic Capacitor (0603) | MURATA GCJ188R72A104KA01 | YAGEO CC0603KRX7R0BB104 |
+| 6 | 1 | C17 | 0.1uF±10%, 16V, X7R Ceramic Capacitor (0402) | TDK C1005X7R1C104K050BC | AVX 0402YC104KAT2A |
+| 7 | 1 | C18 | 1uF±10%, 6.3V, X7R Ceramic Capacitor (0402) | MURATA GRM155R70J105KA12 | SAMSUNG ELECTRONICS CL05B105KQ5NQNC |
+| 8 | 1 | C23 | 47uF±10%, 10V, X7R Ceramic Capacitor (1210) | MURATA GRM32ER71A476KE15 |  |
+| 9 | 1 | C24 | 4.7uF±10%, 100V, X7R Ceramic Capacitor (1206) | MURATA GRM31CZ72A475KE11 |  |
+| 11 | 1 | L1 | 1.5uH±20%, SMD Inductor, 2.43A | VISHAY DALE IHHP1008ABER1R5M01 |  |
+| 12 | 1 | L2 | 2.2uH±20%, SMD Inductor, 2.0A | VISHAY DALE IHHP1008ABER2R2M01 |  |
+| 13 | 1 | L4 | 22uH±20%, SMD Inductor, 5.0A | COILCRAFT XAL6060-223ME |  |
+| 14 | 1 | R1 | 12.1kΩ ±1%, Resistor (0402) | Generic |  |
+| 15 | 3 | R2-R4 | 100kΩ ±1%, Resistor (0402) | Generic |  |
+| 16 | 1 | R6 | 8.66kΩ ±1%, Resistor (0402) | Generic |  |
+| 17 | 1 | R7 | 9.76kΩ ±1%, Resistor (0402) | Generic |  |
+| 18 | 1 | R8 | 2.87kΩ ±1%, Resistor (0402) | Generic |  |
+| 19 | 3 | R10, R12, R13 | 0Ω, Resistor (0402) | Generic |  |
+| 20 | 1 | R14 | 54.9kΩ ±1%, Resistor (0402) | Generic |  |
+| 21 | 1 | R16 | 249kΩ ±1%, Resistor (0402) | Generic |  |
+| 22 | 1 | R17 | 1Ω ±1%, Resistor (0402) | Generic |  |
+| 23 | 1 | R18 | 3.3MΩ ±1%, Resistor (0603) | Generic |  |
+| 24 | 1 | R19 | 715kΩ ±1%, Resistor (0402) | Generic |  |
+| 26 | 1 | U1 | MAX17673AATI+, 28 pin TQFN, 5mm x5mm | MAX17673AATI+ |  |
 
 ## MAX17673A EV Kit Schematic
 
@@ -583,9 +583,9 @@ MAX17673A EV Kit-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/20            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://w.maximintegrated.com/en/storefront/storefront.html.
 

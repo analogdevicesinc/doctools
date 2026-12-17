@@ -52,17 +52,17 @@ DOCUMENT FEEDBACK
 
 ## TABLE OF CONTENTS
 
-| Features................................................................   | 1   |
-|----------------------------------------------------------------------------|-----|
-| Commercial Space Features.................................1                |     |
-| Applications...........................................................    | 1   |
-| General Description...............................................1        |     |
-| Functional Block Diagram......................................1            |     |
-| Specifications........................................................     | 3   |
-| 0.01 GHz to 7 GHz Frequency Range...............                           | 3   |
-| 7 GHz to 9 GHz Frequency Range....................                         | 3   |
-| Radiation Test and Limit Specifications..............4                     |     |
-| Absolute Maximum Ratings...................................5               |     |
+| Features................................................................ | 1 |
+| - | - |
+| Commercial Space Features.................................1 |  |
+| Applications........................................................... | 1 |
+| General Description...............................................1 |  |
+| Functional Block Diagram......................................1 |  |
+| Specifications........................................................ | 3 |
+| 0.01 GHz to 7 GHz Frequency Range............... | 3 |
+| 7 GHz to 9 GHz Frequency Range.................... | 3 |
+| Radiation Test and Limit Specifications..............4 |  |
+| Absolute Maximum Ratings...................................5 |  |
 
 ## REVISION HISTORY
 
@@ -94,24 +94,24 @@ Supply voltage (V DD ) = 5 V, supply current (I DQ ) = 95 mA, bias resistance (R
 
 Table 1.
 
-| Parameter                                 | Min   | Typ   | Max   | Unit   | Test Conditions/Comments                                    |
-|-------------------------------------------|-------|-------|-------|--------|-------------------------------------------------------------|
-| FREQUENCY RANGE                           | 0.01  |       | 7     | GHz    |                                                             |
-| GAIN                                      | 17.5  | 19.5  |       | dB     |                                                             |
-| Gain Variation over Temperature           |       | 0.013 |       | dB/°C  |                                                             |
-| NOISE FIGURE                              |       | 1.9   |       | dB     |                                                             |
-| RETURN LOSS                               |       |       |       |        |                                                             |
-| Input                                     |       | 15    |       | dB     |                                                             |
-| Output                                    |       | 18    |       | dB     |                                                             |
-| OUTPUT                                    |       |       |       |        |                                                             |
-| Output Power for 1 dB Compression (OP1dB) | 19    | 21.5  |       | dBm    |                                                             |
-| P SAT                                     |       | 22    |       | dBm    |                                                             |
-| OIP3                                      |       | 35    |       | dBm    | Measurement taken at output power (P OUT ) per tone = 5 dBm |
-| Output Second-Order Intercept (OIP2)      |       | 39    |       | dBm    | Measurement taken at P OUT per tone = 5 dBm                 |
-|                                           |       | 37    |       | %      | Measured at P SAT                                           |
-| POWER ADDED EFFICIENCY (PAE)              |       |       |       |        |                                                             |
-| I DQ                                      |       | 95    |       | mA     |                                                             |
-| V DD                                      | 2     | 5     | 6     | V      |                                                             |
+| Parameter | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| FREQUENCY RANGE | 0.01 |  | 7 | GHz |  |
+| GAIN | 17.5 | 19.5 |  | dB |  |
+| Gain Variation over Temperature |  | 0.013 |  | dB/°C |  |
+| NOISE FIGURE |  | 1.9 |  | dB |  |
+| RETURN LOSS |  |  |  |  |  |
+| Input |  | 15 |  | dB |  |
+| Output |  | 18 |  | dB |  |
+| OUTPUT |  |  |  |  |  |
+| Output Power for 1 dB Compression (OP1dB) | 19 | 21.5 |  | dBm |  |
+| P SAT |  | 22 |  | dBm |  |
+| OIP3 |  | 35 |  | dBm | Measurement taken at output power (P OUT ) per tone = 5 dBm |
+| Output Second-Order Intercept (OIP2) |  | 39 |  | dBm | Measurement taken at P OUT per tone = 5 dBm |
+|  |  | 37 |  | % | Measured at P SAT |
+| POWER ADDED EFFICIENCY (PAE) |  |  |  |  |  |
+| I DQ |  | 95 |  | mA |  |
+| V DD | 2 | 5 | 6 | V |  |
 
 ## 7 GHZ TO 9 GHZ FREQUENCY RANGE
 
@@ -119,24 +119,24 @@ VDD  = 5 V, I DQ = 95 mA, R BIAS = 787 Ω, and T A = 25°C, unless otherwise not
 
 ## Table 2.
 
-| Parameter                       | Min   | Typ   | Max   | Unit   | Test Conditions/Comments                    |
-|---------------------------------|-------|-------|-------|--------|---------------------------------------------|
-| FREQUENCY RANGE                 | 7     |       | 9     | GHz    |                                             |
-| GAIN                            | 17    | 19    |       | dB     |                                             |
-| Gain Variation over Temperature |       | 0.02  |       | dB/°C  |                                             |
-| NOISE FIGURE                    |       | 2.8   |       | dB     |                                             |
-| RETURN LOSS                     |       |       |       |        |                                             |
-| Input                           |       | 12    |       | dB     |                                             |
-| Output                          |       | 15    |       | dB     |                                             |
-| OUTPUT                          |       |       |       |        |                                             |
-| OP1dB                           | 16.5  | 19    |       | dBm    |                                             |
-| P SAT                           |       | 21    |       | dBm    |                                             |
-| OIP3                            |       | 33    |       | dBm    | Measurement taken at P OUT per tone = 5 dBm |
-| OIP2                            |       | 45    |       | dBm    | Measurement taken at P OUT per tone = 5 dBm |
-| PAE                             |       | 22    |       | %      | Measured at P SAT                           |
-| SUPPLY                          |       |       |       |        |                                             |
-| I DQ                            |       | 95    |       | mA     |                                             |
-| V DD                            | 2     | 5     | 6     | V      |                                             |
+| Parameter | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| FREQUENCY RANGE | 7 |  | 9 | GHz |  |
+| GAIN | 17 | 19 |  | dB |  |
+| Gain Variation over Temperature |  | 0.02 |  | dB/°C |  |
+| NOISE FIGURE |  | 2.8 |  | dB |  |
+| RETURN LOSS |  |  |  |  |  |
+| Input |  | 12 |  | dB |  |
+| Output |  | 15 |  | dB |  |
+| OUTPUT |  |  |  |  |  |
+| OP1dB | 16.5 | 19 |  | dBm |  |
+| P SAT |  | 21 |  | dBm |  |
+| OIP3 |  | 33 |  | dBm | Measurement taken at P OUT per tone = 5 dBm |
+| OIP2 |  | 45 |  | dBm | Measurement taken at P OUT per tone = 5 dBm |
+| PAE |  | 22 |  | % | Measured at P SAT |
+| SUPPLY |  |  |  |  |  |
+| I DQ |  | 95 |  | mA |  |
+| V DD | 2 | 5 | 6 | V |  |
 
 ## SPECIFICATIONS
 
@@ -146,26 +146,26 @@ Electrical characteristics at V DD = 5 V, I DQ = 95 mA, R BIAS = 787 Ω, and T A
 
 Table 3.
 
-| Parameter              | Min   | Typ   | Max   | Unit   |
-|------------------------|-------|-------|-------|--------|
-| FREQUENCY RANGE        | 7     |       | 9     | GHz    |
-| GAIN                   | 17    | 19    |       | dB     |
-| OUTPUT OP1dB           | 16.5  | 19    |       | dBm    |
-| SUPPLY CURRENT (I DQ ) |       | 95    |       | mA     |
-| SUPPLY VOLTAGE V DD    | 2     | 5     | 6     | V      |
+| Parameter | Min | Typ | Max | Unit |
+| - | - | - | - | - |
+| FREQUENCY RANGE | 7 |  | 9 | GHz |
+| GAIN | 17 | 19 |  | dB |
+| OUTPUT OP1dB | 16.5 | 19 |  | dBm |
+| SUPPLY CURRENT (I DQ ) |  | 95 |  | mA |
+| SUPPLY VOLTAGE V DD | 2 | 5 | 6 | V |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| Table 4.                                                                           |                 |
-|------------------------------------------------------------------------------------|-----------------|
-| V DD                                                                               | 7 V             |
-| RF IN Power                                                                        | 25 dBm          |
-| Continuous Power Dissipation (P DISS ), T A = 105°C (Derate 13.9 mW/°C Above 85°C) | 0.973W          |
-| Temperature                                                                        |                 |
-| Storage Range                                                                      | -65°C to +150°C |
-| Operating Range                                                                    | -55°C to +105°C |
-| Nominal Junction (T A = 105°C, V DD = 5 V, I DQ = 95 mA)                           | 139.2°C         |
-| Maximum Junction                                                                   | 175°C           |
+| Table 4. |  |
+| - | - |
+| V DD | 7 V |
+| RF IN Power | 25 dBm |
+| Continuous Power Dissipation (P DISS ), T A = 105°C (Derate 13.9 mW/°C Above 85°C) | 0.973W |
+| Temperature |  |
+| Storage Range | -65°C to +150°C |
+| Operating Range | -55°C to +105°C |
+| Nominal Junction (T A = 105°C, V DD = 5 V, I DQ = 95 mA) | 139.2°C |
+| Maximum Junction | 175°C |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -177,9 +177,9 @@ Thermal performance is directly linked to printed circuit board (PCB) design and
 
 ## Table 5. Thermal Resistance
 
-| Package Type   |   θ JC | Unit   |
-|----------------|--------|--------|
-| CP-6-12        |     72 | °C/W   |
+| Package Type | θ JC | Unit |
+| - | - | - |
+| CP-6-12 | 72 | °C/W |
 
 ## OUTGAS TESTING
 
@@ -187,20 +187,20 @@ The criteria used for the acceptance and rejection of materials must be determin
 
 ## Table 6. Outgas Testing
 
-| Specification (Tested per ASTM E595 -15)   | Value   | Unit   |
-|--------------------------------------------|---------|--------|
-| Total Mass Lost                            | 0.08    | %      |
-| Collected Volatile Condensable Material    | <0.01   | %      |
-| Water Vapor Recovered                      | 0.04    | %      |
+| Specification (Tested per ASTM E595 -15) | Value | Unit |
+| - | - | - |
+| Total Mass Lost | 0.08 | % |
+| Collected Volatile Condensable Material | <0.01 | % |
+| Water Vapor Recovered | 0.04 | % |
 
 ## RADIATION TESTING
 
 Table 7. Radiation Testing
 
-| Specifications                                                                    | Value   | Unit         |
-|-----------------------------------------------------------------------------------|---------|--------------|
-| Maximum Total Dose Available (dose rate = 50 to 300 rads (Si)/sec) 1              | 30      | krads (Si)   |
-| No Single Event Latch-Up (SEL) Occurs at Effective Linear Energy Transfer (LET) 2 | ≤62.4   | MeV-cm 2 /mg |
+| Specifications | Value | Unit |
+| - | - | - |
+| Maximum Total Dose Available (dose rate = 50 to 300 rads (Si)/sec) 1 | 30 | krads (Si) |
+| No Single Event Latch-Up (SEL) Occurs at Effective Linear Energy Transfer (LET) 2 | ≤62.4 | MeV-cm 2 /mg |
 
 - 1 Guaranteed by device and process characterization. Contact Analog Devices for data available up to 30 krads.
 - 2 Limits are characterized at initial qualification and after any design or process changes that may affect the SEL characteristics, but are not production lot tested unless specified by the customer through the purchase order or contract. For more information on single event effect (SEE) test results, contact Analog Devices for further data beyond published report on the Analog Devices website.
@@ -215,9 +215,9 @@ Human body model (HBM) per ANSI/ESDA/JEDEC JS-001.
 
 Table 8. HMC8413-CSL, 6-Lead LFCSP
 
-| ESD Model   | Withstand Threshold (V)   | Class   |
-|-------------|---------------------------|---------|
-| HBM         | ±500                      | 1B      |
+| ESD Model | Withstand Threshold (V) | Class |
+| - | - | - |
+| HBM | ±500 | 1B |
 
 ## ESD CAUTION
 
@@ -233,14 +233,14 @@ Figure 2. Pin Configuration
 
 Table 9. Pin Function Descriptions
 
-| Pin No.   | Mnemonic     | Description                                                                                                                                |
-|-----------|--------------|--------------------------------------------------------------------------------------------------------------------------------------------|
-| 1         | R BIAS       | Current Mirror Bias Resistor. Use the R BIAS pin via the external resistor (R2, see Figure 1) to set the current to the internal resistor. |
-| 2         | RF IN        | RF Input. The RF IN pin is DC-coupled and matched to 50 Ω.                                                                                 |
-| 3, 4      | GND          | Ground. This pin must be connected to the RF and DC ground.                                                                                |
-| 5         | RF OUT /V DD | RF Output/Drain Bias for the Amplifier. The RF OUT /V DD pin is DC-coupled and matched to 50 Ω.                                            |
-| 6         | NC           | No Connect. This pin is not connected internally. This pin must be connected to the RF and DC ground.                                      |
-|           | EPAD         | Exposed Pad. The exposed pad must be connected to the RF and DC ground.                                                                    |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1 | R BIAS | Current Mirror Bias Resistor. Use the R BIAS pin via the external resistor (R2, see Figure 1) to set the current to the internal resistor. |
+| 2 | RF IN | RF Input. The RF IN pin is DC-coupled and matched to 50 Ω. |
+| 3, 4 | GND | Ground. This pin must be connected to the RF and DC ground. |
+| 5 | RF OUT /V DD | RF Output/Drain Bias for the Amplifier. The RF OUT /V DD pin is DC-coupled and matched to 50 Ω. |
+| 6 | NC | No Connect. This pin is not connected internally. This pin must be connected to the RF and DC ground. |
+|  | EPAD | Exposed Pad. The exposed pad must be connected to the RF and DC ground. |
 
 ## TYPICAL PERFORMANCE CHARACTERISTICS
 
@@ -526,9 +526,9 @@ Figure 66. 6-Lead Lead Frame Chip Scale Package [LFCSP] 2 mm × 2 mm Body and 0.
 
 ## ORDERING GUIDE
 
-| Model 1            | Temperature Range   | Package Description                          | Package Option   |
-|--------------------|---------------------|----------------------------------------------|------------------|
-| HMC8413LP2FE-CSL   | -55°C to +105°C     | 6-Lead Lead Frame Chip Scale Package [LFCSP] | CP-6-12          |
-| HMC8413LP2FETR-CSL | -55°C to +105°C     | 6-Lead Lead Frame Chip Scale Package [LFCSP] | CP-6-12          |
+| Model 1 | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| HMC8413LP2FE-CSL | -55°C to +105°C | 6-Lead Lead Frame Chip Scale Package [LFCSP] | CP-6-12 |
+| HMC8413LP2FETR-CSL | -55°C to +105°C | 6-Lead Lead Frame Chip Scale Package [LFCSP] | CP-6-12 |
 
 <!-- image -->

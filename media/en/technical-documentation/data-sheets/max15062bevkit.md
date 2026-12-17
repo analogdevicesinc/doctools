@@ -9,21 +9,21 @@ The  EV  kit  comes  installed  with  the  MAX15062BATA+ in an 8-pin (2mm x 2mm)
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C1            |     1 | 22µF, 100V electrolytic capacitor (8mm x 10.2mm) Panasonic EEEHA2A220UP |
-| C2            |     1 | 1µF ±10%, 100V X7R ceramic capacitor (1206) Murata GRM31CR72A105KA      |
-| C3            |     1 | 1µF ±10%, 6.3V X7R ceramic capacitor (0603) Murata GRM188R70J105K       |
-| C4            |     1 | 10µF ±10%, 6.3V X7R ceramic capacitor (1206) Murata GRM31CR70J106K      |
-| JU1-JU3       |     3 | 2-pin headers                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 22µF, 100V electrolytic capacitor (8mm x 10.2mm) Panasonic EEEHA2A220UP |
+| C2 | 1 | 1µF ±10%, 100V X7R ceramic capacitor (1206) Murata GRM31CR72A105KA |
+| C3 | 1 | 1µF ±10%, 6.3V X7R ceramic capacitor (0603) Murata GRM188R70J105K |
+| C4 | 1 | 10µF ±10%, 6.3V X7R ceramic capacitor (1206) Murata GRM31CR70J106K |
+| JU1-JU3 | 3 | 2-pin headers |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
 
 Note: Indicate that you are using the MAX15062B when contacting these component suppliers.
 
@@ -44,15 +44,15 @@ Note: Indicate that you are using the MAX15062B when contacting these component 
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                    |
-|---------------|-------|----------------------------------------------------------------------------------------------------------------|
-| L1            |     1 | 47µH, 560mA inductor Coilcraft, Inc. LPS4018-473ML                                                             |
-| R1            |     1 | 3.32MΩ ±1% resistor (0402)                                                                                     |
-| R2            |     1 | 768kΩ ±1% resistor (0402)                                                                                      |
-| R3            |     1 | 100kΩ ±1% resistor (0402)                                                                                      |
-| U1            |     1 | 60V, 300mA, ultra-small, high- efficiency, synchronous step- down DC-DC converter (8 TDFN) Maxim MAX15062BATA+ |
-| -             |     3 | Shunts                                                                                                         |
-| -             |     1 | PCB: MAX15062B EVALUATION KIT                                                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 47µH, 560mA inductor Coilcraft, Inc. LPS4018-473ML |
+| R1 | 1 | 3.32MΩ ±1% resistor (0402) |
+| R2 | 1 | 768kΩ ±1% resistor (0402) |
+| R3 | 1 | 100kΩ ±1% resistor (0402) |
+| U1 | 1 | 60V, 300mA, ultra-small, high- efficiency, synchronous step- down DC-DC converter (8 TDFN) Maxim MAX15062BATA+ |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX15062B EVALUATION KIT |
 
 Evaluates: MAX15062B
 
@@ -83,12 +83,12 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Table 1. Enable Control (EN/UVLO)
 
-| SHUNT POSITION   | SHUNT POSITION   | EN/UVLO PIN                                          | VOUT OUTPUT           |
-|------------------|------------------|------------------------------------------------------|-----------------------|
-| JU1              | JU2              | EN/UVLO PIN                                          | VOUT OUTPUT           |
-| 1-2              | Open             | Connected to VIN                                     | Enabled               |
-| Open             | 1-2              | Connected to GND                                     | Disabled              |
-| 1-2*             | 1-2              | Connected to midpoint of the R1, R2 resistor-divider | Enabled at VIN ≥ 6.5V |
+| SHUNT POSITION | SHUNT POSITION | EN/UVLO PIN | VOUT OUTPUT |
+| - | - | - | - |
+| JU1 | JU2 | EN/UVLO PIN | VOUT OUTPUT |
+| 1-2 | Open | Connected to VIN | Enabled |
+| Open | 1-2 | Connected to GND | Disabled |
+| 1-2* | 1-2 | Connected to midpoint of the R1, R2 resistor-divider | Enabled at VIN ≥ 6.5V |
 
 *Default position.
 
@@ -130,10 +130,10 @@ operation.	Keep	JU3	open	to	enable	the	light-load	PFM operation.	See	Table	2	for
 
 Table 2. Mode Control (JU3)
 
-| SHUNT POSITION   | MODE PIN         | MODE OF OPERATION   |
-|------------------|------------------|---------------------|
-| 1-2              | Connected to GND | Forced PWM          |
-| Open*            | Unconnected      | PFM                 |
+| SHUNT POSITION | MODE PIN | MODE OF OPERATION |
+| - | - | - |
+| 1-2 | Connected to GND | Forced PWM |
+| Open* | Unconnected | PFM |
 
 *Default position.
 
@@ -167,9 +167,9 @@ Figure 4. MAX15062B EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
-| MAX15062BEVKIT# | EVKIT  |
+| PART | TYPE |
+| - | - |
+| MAX15062BEVKIT# | EVKIT |
 
 # Denotes RoHS compliant.
 
@@ -177,9 +177,9 @@ Evaluates: MAX15062B
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

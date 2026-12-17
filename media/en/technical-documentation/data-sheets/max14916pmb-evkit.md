@@ -39,8 +39,8 @@ Pmod is a registered trademark of Digilent Inc.
 
 ## MAX14916PMB EV Kit Files
 
-| FILE                              | DESCRIPTION                                                         |
-|-----------------------------------|---------------------------------------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | Munich GUISetupV2.26.exe or later | Munich GUI software for use with the USB2PMB2# or USB2GPIO# adapter |
 
 ## MAX14916PMB
@@ -156,12 +156,12 @@ The MAX14916 supports addressable SPI, allowing direct communication  with  up  
 
 ## Table 1. MAX14916PMB# LED Channel Assignments
 
-|   CHANNEL NUMBER | STATUS LED (GREEN)   | FAULT LED (RED)   |
-|------------------|----------------------|-------------------|
-|                1 | DS2                  | DS6               |
-|                2 | DS4                  | DS8               |
-|                3 | DS1                  | DS5               |
-|                4 | DS3                  | DS7               |
+| CHANNEL NUMBER | STATUS LED (GREEN) | FAULT LED (RED) |
+| - | - | - |
+| 1 | DS2 | DS6 |
+| 2 | DS4 | DS8 |
+| 3 | DS1 | DS5 |
+| 4 | DS3 | DS7 |
 
 ## Evaluates: MAX14916
 
@@ -215,36 +215,36 @@ Figure 7. Pulse Generation
 
 <!-- image -->
 
-| PART         | TYPE              |
-|--------------|-------------------|
+| PART | TYPE |
+| - | - |
 | MAX14916PMB# | Peripheral Module |
 
 ## MAX14916PMB Bill of Materials
 
-| NOTE: DNI --> DO NOT INSTALL (PACKOUT); DNP --> DO NOT PROCURE   | NOTE: DNI --> DO NOT INSTALL (PACKOUT); DNP --> DO NOT PROCURE   | NOTE: DNI --> DO NOT INSTALL (PACKOUT); DNP --> DO NOT PROCURE   | NOTE: DNI --> DO NOT INSTALL (PACKOUT); DNP --> DO NOT PROCURE                      | NOTE: DNI --> DO NOT INSTALL (PACKOUT); DNP --> DO NOT PROCURE   | NOTE: DNI --> DO NOT INSTALL (PACKOUT); DNP --> DO NOT PROCURE   | NOTE: DNI --> DO NOT INSTALL (PACKOUT); DNP --> DO NOT PROCURE                                  |
-|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|-------------------------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|
-| ITEM                                                             | REF_DES                                                          | QTY                                                              | MFG PART #                                                                          | MANUFACTURER                                                     | VALUE                                                            | DESCRIPTION                                                                                     |
-| 1                                                                | C1                                                               | 1                                                                | C3225X7S1H106K250AB; CGA6P3X7S1H106K250AB; GCM32EC71H106K; CGA6P3X7S1H106K250AE     | TDK;TDK;MURATA;TDK                                               | 10µF                                                             | CAP; SMT (1210); 10µF; 10%; 50V; X7S; CERAMIC                                                   |
-| 2                                                                | C2                                                               | 1                                                                | GMK107B7104KAH                                                                      | TAIYO YUDEN                                                      | 0.1µF                                                            | CAP; SMT (0603); 0.1µF; 10%; 35V; X7R; CERAMIC                                                  |
-| 3                                                                | C3                                                               | 1                                                                | GRM155R62A104KE14                                                                   | MURATA                                                           | 0.1µF                                                            | CAP; SMT (0402); 0.1µF; 10%; 100V; X5R; CERAMIC                                                 |
-| 4                                                                | C4                                                               | 1                                                                | CGA4J1X7S1C106K125; GCM21BC71C106KE35                                               | TDK;MURATA                                                       | 10µF                                                             | CAP; SMT (0805); 10µF; 10%; 16V; X7S; CERAMIC                                                   |
-| 5                                                                | C5, C6                                                           | 2                                                                | UMK107AB7105KA; CC0603KRX7R9BB105                                                   | TAIYO YUDEN;YAGEO                                                | 1µF                                                              | CAP; SMT (0603); 1µF; 10%; 50V; X7R; CERAMIC                                                    |
-| 6                                                                | C7                                                               | 1                                                                | CC0603KRX7R0BB104; GRM188R72A104KA35; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K | YAGEO;MURATA;TAIYO YUDEN;AVX;MURATA                              | 0.1µF                                                            | CAP; SMT (0603); 0.1µF; 10%; 100V; X7R; CERAMIC                                                 |
-| 7                                                                | C8-C11                                                           | 4                                                                | CGA3EANP02A103J080AC                                                                | TDK                                                              | 0.01µF                                                           | CAP; SMT (0603); 0.01µF; 5%; 100V; C0G; CERAMIC                                                 |
-| 8                                                                | D1                                                               | 1                                                                | SMBJ36A-E3                                                                          | VISHAY GENERAL SEMICONDUCTOR                                     | 36V                                                              | DIODE; TVS; SMB (DO-214AA); VRM = 36V; IPP = 10.3A                                              |
-| 9                                                                | DS1-DS4, DS9                                                     | 5                                                                | LGL29K-F2J1-24-Z                                                                    | OSRAM                                                            | LGL29K-F2J1-24-Z                                                 | DIODE; LED; SMARTLED; GREEN; SMT; PIV = 1.7V; IF =0.02A                                         |
-| 10                                                               | DS5-DS8                                                          | 4                                                                | LS L29K-G1J2-1-Z                                                                    | OSRAM                                                            | LS L29K-G1J2-1-Z                                                 | DIODE; LED; SMART; RED; SMT (0603); PIV = 1.8V; IF =0.02A; -40 DEGC TO +100 DEGC                |
-| 11                                                               | J1                                                               | 1                                                                | TSW-106-08-S-D-RA                                                                   | SAMTEC                                                           | TSW-106-08-S-D-RA                                                | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12 PINS;                                      |
-| 12                                                               | J2                                                               | 1                                                                | PJ-202AH                                                                            | CUI INC.                                                         | PJ-202AH                                                         | CONNECTOR; MALE; THROUGH HOLE; DC POWER JACK; RIGHT ANGLE; 3PINS                                |
-| 13                                                               | J3                                                               | 1                                                                | 250-408                                                                             | WAGO                                                             | 250-408                                                          | CONNECTOR; FEMALE; THROUGH HOLE; COMPACT TERMINAL STRIP WITH PUSH BUTTON; STRAIGHT; 8 PINS      |
-| 14                                                               | R1, R2                                                           | 2                                                                | CRCW060310K0FK; ERJ-3EKF1002; AC0603FR-0710KL; RMCF0603FT10K0                       | VISHAY;PANASONIC; YAGEO;STACKPOLE                                | 10K                                                              | RES; SMT (0603); 10K; 1%; +/-100PPM/DEGC; 0.1000W                                               |
-| 15                                                               | R3                                                               | 1                                                                | CRCW0603162KFK                                                                      | VISHAY DALE                                                      | 162K                                                             | RES; SMT (0603); 162K; 1%; +/-100PPM/DEGC; 0.1000W                                              |
-| 16                                                               | R4-R6, R12, R13                                                  | 5                                                                | CRCW06031K50FK                                                                      | VISHAY DALE                                                      | 1.5K                                                             | RES; SMT (0603); 1.5K; 1%; +/-100PPM/DEGC; 0.1000W                                              |
-| 17                                                               | R7-R11                                                           | 5                                                                | ERJ-2GEJ102                                                                         | PANASONIC                                                        | 1K                                                               | RES; SMT (0402); 1K; 5%; +/-200PPM/DEGC; 0.1000W                                                |
-| 18                                                               | R14-R17                                                          | 4                                                                | CRCW0603499KFK; ERJ-3EKF4993; RC0603FR-07499KL                                      | VISHAY DALE;PANASONIC; YAGEO                                     | 499K                                                             | RES; SMT (0603); 499K; 1%; +/-100PPM/DEGC; 0.1000W                                              |
-| 19                                                               | U1                                                               | 1                                                                | MAX14916AFM+                                                                        | MAXIM                                                            | MAX14916AFM+                                                     | IC; HSSWTCH; COMPACT INDUSTRIAL OCTAL 1A/QUAD 2A; HIGH-SIDE SWITCH WITH DIAGNOSTICS; FCQFN48-EP |
-| 20                                                               | PCB                                                              | 1                                                                | MAX14916PMB                                                                         | MAXIM                                                            | PCB                                                              | PCB:MAX14916PMB                                                                                 |
-| TOTAL                                                            |                                                                  | 43                                                               |                                                                                     |                                                                  |                                                                  |                                                                                                 |
+| NOTE: DNI --> DO NOT INSTALL (PACKOUT); DNP --> DO NOT PROCURE | NOTE: DNI --> DO NOT INSTALL (PACKOUT); DNP --> DO NOT PROCURE | NOTE: DNI --> DO NOT INSTALL (PACKOUT); DNP --> DO NOT PROCURE | NOTE: DNI --> DO NOT INSTALL (PACKOUT); DNP --> DO NOT PROCURE | NOTE: DNI --> DO NOT INSTALL (PACKOUT); DNP --> DO NOT PROCURE | NOTE: DNI --> DO NOT INSTALL (PACKOUT); DNP --> DO NOT PROCURE | NOTE: DNI --> DO NOT INSTALL (PACKOUT); DNP --> DO NOT PROCURE |
+| - | - | - | - | - | - | - |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| 1 | C1 | 1 | C3225X7S1H106K250AB; CGA6P3X7S1H106K250AB; GCM32EC71H106K; CGA6P3X7S1H106K250AE | TDK;TDK;MURATA;TDK | 10µF | CAP; SMT (1210); 10µF; 10%; 50V; X7S; CERAMIC |
+| 2 | C2 | 1 | GMK107B7104KAH | TAIYO YUDEN | 0.1µF | CAP; SMT (0603); 0.1µF; 10%; 35V; X7R; CERAMIC |
+| 3 | C3 | 1 | GRM155R62A104KE14 | MURATA | 0.1µF | CAP; SMT (0402); 0.1µF; 10%; 100V; X5R; CERAMIC |
+| 4 | C4 | 1 | CGA4J1X7S1C106K125; GCM21BC71C106KE35 | TDK;MURATA | 10µF | CAP; SMT (0805); 10µF; 10%; 16V; X7S; CERAMIC |
+| 5 | C5, C6 | 2 | UMK107AB7105KA; CC0603KRX7R9BB105 | TAIYO YUDEN;YAGEO | 1µF | CAP; SMT (0603); 1µF; 10%; 50V; X7R; CERAMIC |
+| 6 | C7 | 1 | CC0603KRX7R0BB104; GRM188R72A104KA35; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K | YAGEO;MURATA;TAIYO YUDEN;AVX;MURATA | 0.1µF | CAP; SMT (0603); 0.1µF; 10%; 100V; X7R; CERAMIC |
+| 7 | C8-C11 | 4 | CGA3EANP02A103J080AC | TDK | 0.01µF | CAP; SMT (0603); 0.01µF; 5%; 100V; C0G; CERAMIC |
+| 8 | D1 | 1 | SMBJ36A-E3 | VISHAY GENERAL SEMICONDUCTOR | 36V | DIODE; TVS; SMB (DO-214AA); VRM = 36V; IPP = 10.3A |
+| 9 | DS1-DS4, DS9 | 5 | LGL29K-F2J1-24-Z | OSRAM | LGL29K-F2J1-24-Z | DIODE; LED; SMARTLED; GREEN; SMT; PIV = 1.7V; IF =0.02A |
+| 10 | DS5-DS8 | 4 | LS L29K-G1J2-1-Z | OSRAM | LS L29K-G1J2-1-Z | DIODE; LED; SMART; RED; SMT (0603); PIV = 1.8V; IF =0.02A; -40 DEGC TO +100 DEGC |
+| 11 | J1 | 1 | TSW-106-08-S-D-RA | SAMTEC | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12 PINS; |
+| 12 | J2 | 1 | PJ-202AH | CUI INC. | PJ-202AH | CONNECTOR; MALE; THROUGH HOLE; DC POWER JACK; RIGHT ANGLE; 3PINS |
+| 13 | J3 | 1 | 250-408 | WAGO | 250-408 | CONNECTOR; FEMALE; THROUGH HOLE; COMPACT TERMINAL STRIP WITH PUSH BUTTON; STRAIGHT; 8 PINS |
+| 14 | R1, R2 | 2 | CRCW060310K0FK; ERJ-3EKF1002; AC0603FR-0710KL; RMCF0603FT10K0 | VISHAY;PANASONIC; YAGEO;STACKPOLE | 10K | RES; SMT (0603); 10K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 15 | R3 | 1 | CRCW0603162KFK | VISHAY DALE | 162K | RES; SMT (0603); 162K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 16 | R4-R6, R12, R13 | 5 | CRCW06031K50FK | VISHAY DALE | 1.5K | RES; SMT (0603); 1.5K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 17 | R7-R11 | 5 | ERJ-2GEJ102 | PANASONIC | 1K | RES; SMT (0402); 1K; 5%; +/-200PPM/DEGC; 0.1000W |
+| 18 | R14-R17 | 4 | CRCW0603499KFK; ERJ-3EKF4993; RC0603FR-07499KL | VISHAY DALE;PANASONIC; YAGEO | 499K | RES; SMT (0603); 499K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 19 | U1 | 1 | MAX14916AFM+ | MAXIM | MAX14916AFM+ | IC; HSSWTCH; COMPACT INDUSTRIAL OCTAL 1A/QUAD 2A; HIGH-SIDE SWITCH WITH DIAGNOSTICS; FCQFN48-EP |
+| 20 | PCB | 1 | MAX14916PMB | MAXIM | PCB | PCB:MAX14916PMB |
+| TOTAL |  | 43 |  |  |  |  |
 
 Evaluates: MAX14916
 
@@ -290,9 +290,9 @@ MAX14916PMB-Silk Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10 /22          | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10 /22 | Initial release | - |
 
 <!-- image -->
 

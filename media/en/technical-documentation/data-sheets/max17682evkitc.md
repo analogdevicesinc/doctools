@@ -77,21 +77,21 @@ The SYNC pin on the device allows synchronization to an external clock. Jumper J
 
 ## Table 1. Enable Control (EN/UVLO) (J1) Jumper Settings
 
-| SHUNT POSITION   | EN/UVLO PIN                                      | V OUT OUTPUT             |
-|------------------|--------------------------------------------------|--------------------------|
-| 1-2              | Connected to V IN                                | Always Enabled           |
-| 2-3              | Connected to GND                                 | Always Disabled          |
-| Open*            | Connected to midpoint of R1, R2 resistor-divider | Enabled at V IN ≥ 15.85V |
+| SHUNT POSITION | EN/UVLO PIN | V OUT OUTPUT |
+| - | - | - |
+| 1-2 | Connected to V IN | Always Enabled |
+| 2-3 | Connected to GND | Always Disabled |
+| Open* | Connected to midpoint of R1, R2 resistor-divider | Enabled at V IN ≥ 15.85V |
 
 * Default position.
 
 ## Table 2. External Synchroniztaion (SYNC) (J2) Jumper Settings
 
-| SHUNT POSITION   | SYNC PIN          | CLOCK FREQUENCY                                  |
-|------------------|-------------------|--------------------------------------------------|
-| 1-2              | Connected to SYNC | Uses external clock                              |
-| 2-3*             | Connected to GND  | Uses internal clock set according to RT resistor |
-| Open             | Unconnected       | Not recommended                                  |
+| SHUNT POSITION | SYNC PIN | CLOCK FREQUENCY |
+| - | - | - |
+| 1-2 | Connected to SYNC | Uses external clock |
+| 2-3* | Connected to GND | Uses internal clock set according to RT resistor |
+| Open | Unconnected | Not recommended |
 
 * Default position.
 
@@ -121,46 +121,46 @@ Note 1: The secondary output diodes are rated to carry short-circuit current onl
 
 ## Component Suppliers
 
-| SUPPLIER         | WEBSITE                |
-|------------------|------------------------|
-| Wurth Electronik | www.we-online.com      |
-| Murata Americas  | www.murataamericas.com |
-| Panasonic Corp.  | www.panasonic.com      |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Wurth Electronik | www.we-online.com |
+| Murata Americas | www.murataamericas.com |
+| Panasonic Corp. | www.panasonic.com |
 
 Note: Indicate that you are using the MAX17682 when contacting these component suppliers.
 
 ## MAX17682 EV Kit C Bill of Materials
 
-|   S. No. | Designation                                                                                            |   Qty | Manufacturer Part #1             | Manufacturer Part #2                       | Description                                                 |
-|----------|--------------------------------------------------------------------------------------------------------|-------|----------------------------------|--------------------------------------------|-------------------------------------------------------------|
-|        1 | C1                                                                                                     |     1 | MURATA GRM32ER71H106KA12         | SAMSUNG ELECTRONICS CL32B106KBJNNN         | 10µF±10%, 50V X7R ceramic capacitor(1210)                   |
-|        2 | C2, C25-C32                                                                                            |     9 | PANASONIC ECJ-1VB1H104K          | MURATA GRM188R71H104KA93                   | 0.1µF±10%, 50V X7R ceramic capacitor(0603)                  |
-|        3 | C3                                                                                                     |     1 | PANASONIC EEE-TG1H470UP          |                                            | 47µF±20%, 50V X7R Aluminium electrolytic capacitor(CASE_F)  |
-|        4 | C4, C5                                                                                                 |     2 | MURATA GRM155R71E333KA88         |                                            | 0.033µF±10%, 25V X7R ceramic capacitor(0402)                |
-|        5 | C6                                                                                                     |     1 | MURATA GRM155R71H182JA01         |                                            | 1800pF±5%, 50V X7R ceramic capacitor(0402)                  |
-|        6 | C7, C8                                                                                                 |     2 | MURATA GRJ32ER71A226KE11         |                                            | 22µF±10%, 10V X7R ceramic capacitor(1210)                   |
-|        7 | C9                                                                                                     |     1 | MURATA GRM188R71A225ME15         |                                            | 2.2µF±20%, 10V X7R ceramic capacitor(0603)                  |
-|        8 | C10                                                                                                    |     1 | TDK C1005X7R1C104K050BC          | AMERICAN TECHNICAL CERAMICS ATC530L104KT16 | 0.1µF±10%, 16V X7R ceramic capacitor(0402)                  |
-|        9 | C11-C13                                                                                                |     3 | MURATA GRM31CR71H225KA88         | TAIYO YUDEN UMK316B7225K                   | 2.2µF±10%, 50V X7R ceramic capacitor(1206)                  |
-|       10 | C14                                                                                                    |     1 | MURATA GRM31CR71H475KA12         |                                            | 4.7µF±10%, 50V X7R ceramic capacitor(1206)                  |
-|       11 | C15-C24                                                                                                |    10 | MURATA GRM32ER71E226KE15         | SAMSUNG ELECTRO-MECHANICS CL32B226KAJNFN   | 22µF±10%, 25V X7R ceramic capacitor(1210)                   |
-|       12 | C37                                                                                                    |     1 | AVX 1812HC272KAZ1A               |                                            | 2700pF±10%, 3kV X7R ceramic capacitor(1812)                 |
-|       13 | D1-D4                                                                                                  |     4 | VISHAY SEMICONDUCTORS ES07D-M    |                                            | Diode 200V/1A, SMT                                          |
-|       14 | D5-D8                                                                                                  |     4 | NEXPERIA TDZ15J                  |                                            | Diode Zener, 15V, SMT                                       |
-|       15 | R1                                                                                                     |     1 | SAMSUNG ELECTRONICS RC1005F335   |                                            | 3.3MΩ±1% resistor(0402)                                     |
-|       16 | R2                                                                                                     |     1 | PANASONIC ERJ-2RKF2743           |                                            | 274kΩ±1% resistor(0402)                                     |
-|       17 | R3                                                                                                     |     1 | VISHAY DALE CRCW040210K0FK       | YAGEO PHICOMP RC0402FR-0710K               | 10kΩ±1% resistor(0402)                                      |
-|       18 | R4                                                                                                     |     1 | PANASONIC ERJ-2RKF6801X          | SAMSUNG ELECTRONICS RC1005F682             | 6.8kΩ±1% resistor(0402)                                     |
-|       19 | R5                                                                                                     |     1 | PANASONIC ERJ-2GEJ183            |                                            | 18kΩ±1% resistor(0402)                                      |
-|       20 | R6                                                                                                     |     1 | VISHAY DALE CRCW0402154KFK       |                                            | 154kΩ±1% resistor(0402)                                     |
-|       21 | R7                                                                                                     |     1 | VISHAY DALE CRCW0402102KFK       |                                            | 102kΩ±1% resistor(0402)                                     |
-|       22 | R8-R11                                                                                                 |     4 | VISHAY DALE CRCW08052K00JN       |                                            | 2kΩ±1% resistor(0805)                                       |
-|       23 | T1                                                                                                     |     1 | WURTH ELECTRONICS INC. 750343646 |                                            | EVKit Part Transformer; Through Hole; 1:2.75:2.75:2.75:2.75 |
-|       24 | U1                                                                                                     |     1 | MAXIM MAX17682                   |                                            | MAX17682 TQFN10 4*4mm Iso buck DC-DC converter              |
-|       25 | VCC, VPRI                                                                                              |     2 | KEYSTONE 5000                    |                                            |                                                             |
-|       26 | PCB                                                                                                    |     1 | MAXIM MAX17682C                  |                                            |                                                             |
-|       27 | J1, J2                                                                                                 |     2 | SULLINS PEC03SAAN                | Jumper Headers                             |                                                             |
-|       28 | IN, -8A, -8B, -8C, -8D, +15A, +15B, +15C+B2, +15D, PGND, REFA, REFB, REFC, REFD, SYNC, RESETB, EN/UVLO |    17 | WEICO WIRE 9020 BUSS             | Test Loops                                 |                                                             |
+| S. No. | Designation | Qty | Manufacturer Part #1 | Manufacturer Part #2 | Description |
+| - | - | - | - | - | - |
+| 1 | C1 | 1 | MURATA GRM32ER71H106KA12 | SAMSUNG ELECTRONICS CL32B106KBJNNN | 10µF±10%, 50V X7R ceramic capacitor(1210) |
+| 2 | C2, C25-C32 | 9 | PANASONIC ECJ-1VB1H104K | MURATA GRM188R71H104KA93 | 0.1µF±10%, 50V X7R ceramic capacitor(0603) |
+| 3 | C3 | 1 | PANASONIC EEE-TG1H470UP |  | 47µF±20%, 50V X7R Aluminium electrolytic capacitor(CASE_F) |
+| 4 | C4, C5 | 2 | MURATA GRM155R71E333KA88 |  | 0.033µF±10%, 25V X7R ceramic capacitor(0402) |
+| 5 | C6 | 1 | MURATA GRM155R71H182JA01 |  | 1800pF±5%, 50V X7R ceramic capacitor(0402) |
+| 6 | C7, C8 | 2 | MURATA GRJ32ER71A226KE11 |  | 22µF±10%, 10V X7R ceramic capacitor(1210) |
+| 7 | C9 | 1 | MURATA GRM188R71A225ME15 |  | 2.2µF±20%, 10V X7R ceramic capacitor(0603) |
+| 8 | C10 | 1 | TDK C1005X7R1C104K050BC | AMERICAN TECHNICAL CERAMICS ATC530L104KT16 | 0.1µF±10%, 16V X7R ceramic capacitor(0402) |
+| 9 | C11-C13 | 3 | MURATA GRM31CR71H225KA88 | TAIYO YUDEN UMK316B7225K | 2.2µF±10%, 50V X7R ceramic capacitor(1206) |
+| 10 | C14 | 1 | MURATA GRM31CR71H475KA12 |  | 4.7µF±10%, 50V X7R ceramic capacitor(1206) |
+| 11 | C15-C24 | 10 | MURATA GRM32ER71E226KE15 | SAMSUNG ELECTRO-MECHANICS CL32B226KAJNFN | 22µF±10%, 25V X7R ceramic capacitor(1210) |
+| 12 | C37 | 1 | AVX 1812HC272KAZ1A |  | 2700pF±10%, 3kV X7R ceramic capacitor(1812) |
+| 13 | D1-D4 | 4 | VISHAY SEMICONDUCTORS ES07D-M |  | Diode 200V/1A, SMT |
+| 14 | D5-D8 | 4 | NEXPERIA TDZ15J |  | Diode Zener, 15V, SMT |
+| 15 | R1 | 1 | SAMSUNG ELECTRONICS RC1005F335 |  | 3.3MΩ±1% resistor(0402) |
+| 16 | R2 | 1 | PANASONIC ERJ-2RKF2743 |  | 274kΩ±1% resistor(0402) |
+| 17 | R3 | 1 | VISHAY DALE CRCW040210K0FK | YAGEO PHICOMP RC0402FR-0710K | 10kΩ±1% resistor(0402) |
+| 18 | R4 | 1 | PANASONIC ERJ-2RKF6801X | SAMSUNG ELECTRONICS RC1005F682 | 6.8kΩ±1% resistor(0402) |
+| 19 | R5 | 1 | PANASONIC ERJ-2GEJ183 |  | 18kΩ±1% resistor(0402) |
+| 20 | R6 | 1 | VISHAY DALE CRCW0402154KFK |  | 154kΩ±1% resistor(0402) |
+| 21 | R7 | 1 | VISHAY DALE CRCW0402102KFK |  | 102kΩ±1% resistor(0402) |
+| 22 | R8-R11 | 4 | VISHAY DALE CRCW08052K00JN |  | 2kΩ±1% resistor(0805) |
+| 23 | T1 | 1 | WURTH ELECTRONICS INC. 750343646 |  | EVKit Part Transformer; Through Hole; 1:2.75:2.75:2.75:2.75 |
+| 24 | U1 | 1 | MAXIM MAX17682 |  | MAX17682 TQFN10 4*4mm Iso buck DC-DC converter |
+| 25 | VCC, VPRI | 2 | KEYSTONE 5000 |  |  |
+| 26 | PCB | 1 | MAXIM MAX17682C |  |  |
+| 27 | J1, J2 | 2 | SULLINS PEC03SAAN | Jumper Headers |  |
+| 28 | IN, -8A, -8B, -8C, -8D, +15A, +15B, +15C+B2, +15D, PGND, REFA, REFB, REFC, REFD, SYNC, RESETB, EN/UVLO | 17 | WEICO WIRE 9020 BUSS | Test Loops |  |
 
 ## MAX17682 EV Kit C Schematics
 
@@ -200,9 +200,9 @@ MAX17682EV Kit C-Bottom
 
 # Denotes RoHS compliant.
 
-| PART            | TYPE   |
-|-----------------|--------|
-| MAX17682EVKITC# | EVKIT  |
+| PART | TYPE |
+| - | - |
+| MAX17682EVKITC# | EVKIT |
 
 │
 
@@ -210,9 +210,9 @@ MAX17682EV Kit C-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

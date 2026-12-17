@@ -17,24 +17,24 @@ J1 SC2200 Interface = J112 Connector on SC2200 Board 3, 4
 
 Note 1. Signal can be left unconnected.
 
-|   PIN | DESCRIPTION   |
-|-------|---------------|
-|     1 | GND           |
-|     2 | INTRN 2       |
-|     3 | DVDDIO        |
-|     4 | SSCLK         |
-|     5 | RESETN        |
-|     6 | SSDO          |
-|     7 | MSO           |
-|     8 | SSDI          |
-|     9 | MS1 2         |
-|    10 | SSSN0         |
-|    11 | DVDDIO 1      |
-|    12 | GND 1         |
-|    13 | GND           |
-|    14 | GND           |
-|    15 | GND           |
-|    16 | GND           |
+| PIN | DESCRIPTION |
+| - | - |
+| 1 | GND |
+| 2 | INTRN 2 |
+| 3 | DVDDIO |
+| 4 | SSCLK |
+| 5 | RESETN |
+| 6 | SSDO |
+| 7 | MSO |
+| 8 | SSDI |
+| 9 | MS1 2 |
+| 10 | SSSN0 |
+| 11 | DVDDIO 1 |
+| 12 | GND 1 |
+| 13 | GND |
+| 14 | GND |
+| 15 | GND |
+| 16 | GND |
 
 Note 2. Signal not used with SC2200 (can be left unconnected).
 
@@ -54,9 +54,9 @@ Figure 1. Connection Diagram
 
 ## Adapter Ordering Information
 
-| PART NUMBER   | DESCRIPTION                                                     |
-|---------------|-----------------------------------------------------------------|
-| SC-USB-SPI2#  | Adapter from USB interface to SC2200 serial parallel interface* |
+| PART NUMBER | DESCRIPTION |
+| - | - |
+| SC-USB-SPI2# | Adapter from USB interface to SC2200 serial parallel interface* |
 
 <!-- image -->
 
@@ -64,9 +64,9 @@ Figure 1. Connection Diagram
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/16            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

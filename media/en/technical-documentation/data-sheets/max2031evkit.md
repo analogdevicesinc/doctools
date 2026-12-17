@@ -7,23 +7,23 @@ This document provides a list of test equipment required to evaluate the device,
 
 ## Ordering Information
 
-| PART         | TEMP RANGE     | IC PACKAGE      |
-|--------------|----------------|-----------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX2031EVKIT | -40°C to +85°C | 20 Thin QFN-EP* |
 
 WiMAX is a service mark of Broadband.com, Inc.
 
 cdma2000is a registered trademark of Telecommunications Industry Association.
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                                                                                             |
-|-------------------------------|-------|-------------------------------------------------------------------------------------------------------------------------|
-| C1, C2, C7, C8, C10, C11, C12 |     7 | 82pF ±5% 50V C0G ceramic capacitors (0603) Murata GRM1885C1H820J                                                        |
-| C3, C6, C9                    |     3 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K                                                    |
-| C4                            |     1 | 6.0pF ±0.25pF, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H6R0C (used for upconverter operation)                  |
-| C5                            |     0 | 2.0pF ±0.1pF, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H2R0B ( not installed -used for downconverter operation) |
-| J1-J4                         |     4 | PC board edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856                                            |
-| L1                            |     1 | 4.7nH ±0.3nH inductor (0603) TOKO LL1608-FS4N7S (used for upconverter operation)                                        |
-| R1                            |     1 | 523 Ω ±1% resistor (0603)                                                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C7, C8, C10, C11, C12 | 7 | 82pF ±5% 50V C0G ceramic capacitors (0603) Murata GRM1885C1H820J |
+| C3, C6, C9 | 3 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K |
+| C4 | 1 | 6.0pF ±0.25pF, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H6R0C (used for upconverter operation) |
+| C5 | 0 | 2.0pF ±0.1pF, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H2R0B ( not installed -used for downconverter operation) |
+| J1-J4 | 4 | PC board edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
+| L1 | 1 | 4.7nH ±0.3nH inductor (0603) TOKO LL1608-FS4N7S (used for upconverter operation) |
+| R1 | 1 | 523 Ω ±1% resistor (0603) |
 
 <!-- image -->
 
@@ -46,14 +46,14 @@ cdma2000is a registered trademark of Telecommunications Industry Association.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                                                                                                                      |
-|---------------|-------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| R2            |     1 | 47k Ω ±5% resistor (0603)                                                                                                                                                                                                                        |
-| T1            |     1 | 1:1 transformer (50:50) M/A-COM MABAES0029                                                                                                                                                                                                       |
-| TP1           |     1 | Large test point for 0.062in PC board (red) Mouser 151-107 or equivalent                                                                                                                                                                         |
-| TP2           |     1 | Large test point for 0.062in PC board (black) Mouser 151-103 or equivalent                                                                                                                                                                       |
-| TP3           |     1 | Large test point for 0.062in PC board (white) Mouser 51-101 or equivalent                                                                                                                                                                        |
-| U1            |     1 | Active mixer IC (5mm x 5mm 20-pin thin QFN exposed paddle) Maxim MAX2031ETP NOTE: U1 HAS AN EXPOSED PADDLE CONDUCTOR THAT REQUIRES IT TO BE SOLDER ATTACHED TO A GROUNDED PAD ON THE CIRCUIT BOARD TO ENSURE A PROPER ELECTRICAL/THERMAL DESIGN. |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2 | 1 | 47k Ω ±5% resistor (0603) |
+| T1 | 1 | 1:1 transformer (50:50) M/A-COM MABAES0029 |
+| TP1 | 1 | Large test point for 0.062in PC board (red) Mouser 151-107 or equivalent |
+| TP2 | 1 | Large test point for 0.062in PC board (black) Mouser 151-103 or equivalent |
+| TP3 | 1 | Large test point for 0.062in PC board (white) Mouser 51-101 or equivalent |
+| U1 | 1 | Active mixer IC (5mm x 5mm 20-pin thin QFN exposed paddle) Maxim MAX2031ETP NOTE: U1 HAS AN EXPOSED PADDLE CONDUCTOR THAT REQUIRES IT TO BE SOLDER ATTACHED TO A GROUNDED PAD ON THE CIRCUIT BOARD TO ENSURE A PROPER ELECTRICAL/THERMAL DESIGN. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -65,11 +65,11 @@ Maxim Integrated Products
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE          | WEBSITE                   |
-|------------|----------------|---------------------------|
-| Johnson    | 507-833-8822   | www.johnsoncomponents.com |
-| M/A-Com    | 1-800-366-2266 | www.macom.com             |
-| Murata     | 770-436-1300   | www.murata.com            |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Johnson | 507-833-8822 | www.johnsoncomponents.com |
+| M/A-Com | 1-800-366-2266 | www.macom.com |
+| Murata | 770-436-1300 | www.murata.com |
 
 Note: Indicate that you are using the MAX2031 when contacting these manufacturers.
 

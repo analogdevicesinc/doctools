@@ -5,22 +5,22 @@ The MAX662A evaluation kit (EV kit) is an assembled surface-mount board that all
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART            | TEMP. RANGE   | BOARD TYPE    |
-|-----------------|---------------|---------------|
-| MAX662AEVKIT-SO | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX662AEVKIT-SO | 0°C to +70°C | Surface Mount |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                    |
-|---------------|-------|------------------------------------------------|
-| C1, C2        |     2 | 0.22µF ceramic SMD chip capacitors             |
-| C3            |     1 | 0.1µF ceramic SMD chip capacitor (MAX662 only) |
-| C4, C5        |     2 | 4.7µF low-ESR tantalum capacitors              |
-| J1            |     1 | 3-pin jumper                                   |
-| None          |     1 | Shunt                                          |
-| U1            |     1 | MAX662ACSA                                     |
-| None          |     1 | MAX662A data sheet                             |
-| None          |     1 | 1.5" x 1.1" PC board                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 0.22µF ceramic SMD chip capacitors |
+| C3 | 1 | 0.1µF ceramic SMD chip capacitor (MAX662 only) |
+| C4, C5 | 2 | 4.7µF low-ESR tantalum capacitors |
+| J1 | 1 | 3-pin jumper |
+| None | 1 | Shunt |
+| U1 | 1 | MAX662ACSA |
+| None | 1 | MAX662A data sheet |
+| None | 1 | 1.5" x 1.1" PC board |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_Operating Instructions
 

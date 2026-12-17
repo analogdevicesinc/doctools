@@ -7,25 +7,25 @@ This EV kit may also be used to evaluate the MAX4215 high-speed, rail-to-rail bu
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| U1            |     1 | MAX4213ESA                                                                  |
-| C1, C2        |     2 | 0.1µF, 10% ceramic capacitors                                               |
-| C3, C4        |     2 | 10µF, 10V, 20% tantalum capacitors AVX TAJB106M010 or Sprague 293D106X0010B |
-| R1, R2        |     2 | 49.9 Ω , 1% resistors                                                       |
-| R3            |     0 | Short (PC trace)                                                            |
-| R F           |     1 | 24 Ω , 5% resistor                                                          |
-| R G           |     0 | Open                                                                        |
-| IN, OUT       |     2 | SMA connectors                                                              |
-| None          |     1 | MAX4213 EV kit PC board                                                     |
-| None          |     1 | MAX4213 data sheet                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | MAX4213ESA |
+| C1, C2 | 2 | 0.1µF, 10% ceramic capacitors |
+| C3, C4 | 2 | 10µF, 10V, 20% tantalum capacitors AVX TAJB106M010 or Sprague 293D106X0010B |
+| R1, R2 | 2 | 49.9 Ω , 1% resistors |
+| R3 | 0 | Short (PC trace) |
+| R F | 1 | 24 Ω , 5% resistor |
+| R G | 0 | Open |
+| IN, OUT | 2 | SMA connectors |
+| None | 1 | MAX4213 EV kit PC board |
+| None | 1 | MAX4213 data sheet |
 
 ## Component Suppliers
 
-| SUPPLIER*   | PHONE          | FAX            |
-|-------------|----------------|----------------|
-| AVX         | (803) 946-0690 | (803) 626-3123 |
-| Sprague     | (603) 224-1961 | (603) 224-1430 |
+| SUPPLIER* | PHONE | FAX |
+| - | - | - |
+| AVX | (803) 946-0690 | (803) 626-3123 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
 
 Rail-to-Rail is a registered trademark of Nippon Motorola Ltd.
 
@@ -41,8 +41,8 @@ Features
 
 ## Ordering Information
 
-| PART            | TEMP. RANGE    | BOARD TYPE    |
-|-----------------|----------------|---------------|
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
 | MAX4213EVKIT-SO | -40°C to +85°C | Surface Mount |
 
 Note: To evaluate the MAX4215, request a MAX4215ESA free sample.
@@ -75,10 +75,10 @@ The MAX4213 provides an enable pin (EN) to enable or disable the output. Table 1
 
 ## Table 1.  Jumper JU1 Functions
 
-| SHUNT LOCATION   | ENABLE PIN        | MAX4213 OUTPUT   |
-|------------------|-------------------|------------------|
-| 1 and 2          | Connected to V CC | Enabled          |
-| 2 and 3          | Connected to GND  | Disabled         |
+| SHUNT LOCATION | ENABLE PIN | MAX4213 OUTPUT |
+| - | - | - |
+| 1 and 2 | Connected to V CC | Enabled |
+| 2 and 3 | Connected to GND | Disabled |
 
 ## Enable Logic-Low Input Current
 

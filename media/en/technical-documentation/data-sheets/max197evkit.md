@@ -9,10 +9,10 @@ The MAX197 EV kit and EV system evaluate both the MAX197 and the MAX199.  To eva
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_MAX197 EVC16 System \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-|   QTY | DESCRIPTION                             |
-|-------|-----------------------------------------|
-|     1 | MAX197 Evaluation Kit (MAX197EVKIT-DIP) |
-|     1 | 68HC16 µC Module (68HC16MODULE-DIP)     |
+| QTY | DESCRIPTION |
+| - | - |
+| 1 | MAX197 Evaluation Kit (MAX197EVKIT-DIP) |
+| 1 | 68HC16 µC Module (68HC16MODULE-DIP) |
 
 <!-- image -->
 
@@ -28,18 +28,18 @@ The MAX197 EV kit and EV system evaluate both the MAX197 and the MAX199.  To eva
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART            | TEMP. RANGE   | BOARD TYPE   |
-|-----------------|---------------|--------------|
-| MAX197EVKIT-DIP | 0°C to +70°C  | Through-Hole |
-| MAX197EVC16-DIP | 0°C to +70°C  | Through-Hole |
-| MAX197EVC32-DIP | 0°C to +70°C  | Through-Hole |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX197EVKIT-DIP | 0°C to +70°C | Through-Hole |
+| MAX197EVC16-DIP | 0°C to +70°C | Through-Hole |
+| MAX197EVC32-DIP | 0°C to +70°C | Through-Hole |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_MAX197 EVC32 System \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-|   QTY | DESCRIPTION                             |
-|-------|-----------------------------------------|
-|     1 | MAX197 Evaluation Kit (MAX197EVKIT-DIP) |
-|     1 | 80C32 µC Module (80C32MODULE-DIP)       |
+| QTY | DESCRIPTION |
+| - | - |
+| 1 | MAX197 Evaluation Kit (MAX197EVKIT-DIP) |
+| 1 | 80C32 µC Module (80C32MODULE-DIP) |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_MAX197 EVC16 System
 
@@ -53,21 +53,21 @@ Call toll free 1-800-998-8800 for free samples or literature.
 
 ## \_\_\_MAX197 EV Kit Component List
 
-| DESIGNATION           |   QTY | DESCRIPTION                |
-|-----------------------|-------|----------------------------|
-| C1, C8, C15, C16, C17 |     5 | 0.1µF ceramic capacitors   |
-| C2-C7, C9, C12, C13   |     0 | Open                       |
-| C10, C14, C18         |     3 | 10µF tantalum capacitors   |
-| C11                   |     1 | 100pF ceramic capacitor    |
-| J11                   |     1 | 2 x 20 header              |
-| J15, J16              |     2 | 8-pin headers              |
-| JU1                   |     1 | 2-pin header               |
-| JU2                   |     1 | 3-pin header               |
-| JU3, JU4              |     0 | Open                       |
-| R1, R2, R3            |     0 | Open                       |
-| U1                    |     1 | MAX197BCNI                 |
-| U2                    |     1 | MAX874CPA 4.096V reference |
-| U3, U4                |     2 | MXL1014CN quad op amps     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C8, C15, C16, C17 | 5 | 0.1µF ceramic capacitors |
+| C2-C7, C9, C12, C13 | 0 | Open |
+| C10, C14, C18 | 3 | 10µF tantalum capacitors |
+| C11 | 1 | 100pF ceramic capacitor |
+| J11 | 1 | 2 x 20 header |
+| J15, J16 | 2 | 8-pin headers |
+| JU1 | 1 | 2-pin header |
+| JU2 | 1 | 3-pin header |
+| JU3, JU4 | 0 | Open |
+| R1, R2, R3 | 0 | Open |
+| U1 | 1 | MAX197BCNI |
+| U2 | 1 | MAX874CPA 4.096V reference |
+| U3, U4 | 2 | MXL1014CN quad op amps |
 
 ## \_\_\_\_\_\_\_MAX197 Stand-Alone EV Kit
 
@@ -266,26 +266,26 @@ Refer to the Changing the Reference Voltage section for an explanation of how RE
 
 Table 1.  MAX197 EV Kit Commands
 
-| KEY    | FUNCTION                                                                                                                                                                                                                                                               |
-|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| F1     | Choose input scale (bipolar 10V, unipolar 10V, bipolar 5V, unipolar 5V). The currently active scale is shown underneath the bar-graph display.                                                                                                                         |
-| 0-7    | Enable or disable the corresponding input channel 0, 1, 2, 3, 4, 5, 6, or 7. The EV kit software scans all selected channels.                                                                                                                                          |
-| C      | Display the input codes in decimal.                                                                                                                                                                                                                                    |
-| V      | Display the input voltages.                                                                                                                                                                                                                                            |
-| D      | Delay between samples. Delays longer than one second are handled by the IBM PC; otherwise, the µC module handles the delay. Timing is approximate and should be verified with an oscilloscope.                                                                         |
-| ›, fl  | Select standby, fast power-down, SHDN power-down, or no power-down.                                                                                                                                                                                                    |
-| P      | Power-up delay. Timing is approximate and should be verified with an oscilloscope. Power-up delay is used regardless of which power-cycling mode is selected. In standby mode, power-up delay is not necessary and should be set to zero.                              |
-| A      | External acquisition time for use with slow op amps. Timing is approximate and should be verified with an oscillo- scope. The MAX197 is placed in standby mode during acquisition time.                                                                                |
-| F7     | Internal clock mode. Timing is controlled by capacitor C11. JU4 should be closed when using this mode.                                                                                                                                                                 |
-| F8     | External clock mode. Clock must be provided at EXTCLK input pad. JU4 should be cut apart when using this mode.                                                                                                                                                         |
-| O      | Oscilloscope demo. Samples are collected and discarded as fast as possible. Observe waveforms and timing with an oscilloscope.                                                                                                                                         |
-| S      | Sample one of the eight inputs at high speed and upload to a user-specified file. The sampling rate is controlled by the P, A, and D delays. Due to program overhead, the O and S commands operate at different rates. Timing should be verified with an oscilloscope. |
-| T      | Tare (offset voltage null). Assumes that channel 0 is connected to AGND. Measures the code at channel 0 and subtracts that value from all subsequent readings.                                                                                                         |
-| CTRL+T | Cancel the Tare (T) function.                                                                                                                                                                                                                                          |
-| L      | Enable or disable data logging. If the -L command line option is not specified, the L command prompts for a log file name.                                                                                                                                             |
-| F3     | Write a marker into the data log file. (See the Low-Speed Data Logging section.)                                                                                                                                                                                       |
-| ALT+T  | Switch back to terminal mode.                                                                                                                                                                                                                                          |
-| ALT+X  | Exit to DOS.                                                                                                                                                                                                                                                           |
+| KEY | FUNCTION |
+| - | - |
+| F1 | Choose input scale (bipolar 10V, unipolar 10V, bipolar 5V, unipolar 5V). The currently active scale is shown underneath the bar-graph display. |
+| 0-7 | Enable or disable the corresponding input channel 0, 1, 2, 3, 4, 5, 6, or 7. The EV kit software scans all selected channels. |
+| C | Display the input codes in decimal. |
+| V | Display the input voltages. |
+| D | Delay between samples. Delays longer than one second are handled by the IBM PC; otherwise, the µC module handles the delay. Timing is approximate and should be verified with an oscilloscope. |
+| ›, fl | Select standby, fast power-down, SHDN power-down, or no power-down. |
+| P | Power-up delay. Timing is approximate and should be verified with an oscilloscope. Power-up delay is used regardless of which power-cycling mode is selected. In standby mode, power-up delay is not necessary and should be set to zero. |
+| A | External acquisition time for use with slow op amps. Timing is approximate and should be verified with an oscillo- scope. The MAX197 is placed in standby mode during acquisition time. |
+| F7 | Internal clock mode. Timing is controlled by capacitor C11. JU4 should be closed when using this mode. |
+| F8 | External clock mode. Clock must be provided at EXTCLK input pad. JU4 should be cut apart when using this mode. |
+| O | Oscilloscope demo. Samples are collected and discarded as fast as possible. Observe waveforms and timing with an oscilloscope. |
+| S | Sample one of the eight inputs at high speed and upload to a user-specified file. The sampling rate is controlled by the P, A, and D delays. Due to program overhead, the O and S commands operate at different rates. Timing should be verified with an oscilloscope. |
+| T | Tare (offset voltage null). Assumes that channel 0 is connected to AGND. Measures the code at channel 0 and subtracts that value from all subsequent readings. |
+| CTRL+T | Cancel the Tare (T) function. |
+| L | Enable or disable data logging. If the -L command line option is not specified, the L command prompts for a log file name. |
+| F3 | Write a marker into the data log file. (See the Low-Speed Data Logging section.) |
+| ALT+T | Switch back to terminal mode. |
+| ALT+X | Exit to DOS. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -297,29 +297,29 @@ Table 1.  MAX197 EV Kit Commands
 
 Table 2.  Command-Line Options when Starting MAX197 Software
 
-| COMMAND    | FUNCTION                                                                                                                                                                 |
-|------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1          | Default to COM1 part of the PC.                                                                                                                                          |
-| 2          | Default to COM2 part of the PC.                                                                                                                                          |
-| MONO       | For use with monochrome or LCD display.                                                                                                                                  |
-| -Lfilename | Open file 'filename' for data logging, and enable the data-logging commands.                                                                                             |
-| REF vvv    | Specify the voltage at the REF pin (nominally 4.096V). Note that REF is an input or an output, depending on the state of the REFADJ pin. Refer to the MAX197 data sheet. |
-| REFADJ vvv | Specify the voltage at the REFADJ pin (nominally 2.5V).                                                                                                                  |
-| 199        | Interprets the output codes for a MAX199 instead of a MAX197. Refer to the MAX199 data sheet.                                                                            |
+| COMMAND | FUNCTION |
+| - | - |
+| 1 | Default to COM1 part of the PC. |
+| 2 | Default to COM2 part of the PC. |
+| MONO | For use with monochrome or LCD display. |
+| -Lfilename | Open file 'filename' for data logging, and enable the data-logging commands. |
+| REF vvv | Specify the voltage at the REF pin (nominally 4.096V). Note that REF is an input or an output, depending on the state of the REFADJ pin. Refer to the MAX197 data sheet. |
+| REFADJ vvv | Specify the voltage at the REFADJ pin (nominally 2.5V). |
+| 199 | Interprets the output codes for a MAX199 instead of a MAX197. Refer to the MAX199 data sheet. |
 
 Table 3.  Jumper Settings on MAX197 EV Kit
 
-| JUMPER   | STATE   | FUNCTION                                                                                  |
-|----------|---------|-------------------------------------------------------------------------------------------|
-| JU1      | closed  | (Default) Disable internal bandgap reference; REF pin is an input.                        |
-| JU1      | open    | Enable internal bandgap reference; REF pin is 4.096V output.                              |
-| JU2      | 1-2     | (Default) Connects external 4.096V reference (MAX874) to REF pin; JU1 must be closed.     |
-| JU2      | 2-3     | Connects external reference to REFADJ pin.                                                |
-| JU2      | open    | REF = 4.096V output and REFADJ = 2.5V output (internal reference)                         |
-| JU3      | closed  | (Default Trace) Current-sense jumper. The MAX197 draws its +5V supply through this trace. |
-| JU3      | open    | Do not operate kit with JU3 open.                                                         |
-| JU4      | closed  | (Default Trace) Use C11 as the timing capacitor for the MAX197 internal clock mode.       |
-| JU4      | open    | Use the EXTCLK input pad as clock input.                                                  |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| JU1 | closed | (Default) Disable internal bandgap reference; REF pin is an input. |
+| JU1 | open | Enable internal bandgap reference; REF pin is 4.096V output. |
+| JU2 | 1-2 | (Default) Connects external 4.096V reference (MAX874) to REF pin; JU1 must be closed. |
+| JU2 | 2-3 | Connects external reference to REFADJ pin. |
+| JU2 | open | REF = 4.096V output and REFADJ = 2.5V output (internal reference) |
+| JU3 | closed | (Default Trace) Current-sense jumper. The MAX197 draws its +5V supply through this trace. |
+| JU3 | open | Do not operate kit with JU3 open. |
+| JU4 | closed | (Default Trace) Use C11 as the timing capacitor for the MAX197 internal clock mode. |
+| JU4 | open | Use the EXTCLK input pad as clock input. |
 
 <!-- image -->
 

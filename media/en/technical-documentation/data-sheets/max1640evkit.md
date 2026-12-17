@@ -21,40 +21,40 @@ The MAX1640 EV kit is a fully assembled and tested surface-mount printed circuit
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART         | TEMP. RANGE   | BOARD TYPE    |
-|--------------|---------------|---------------|
-| MAX1640EVKIT | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX1640EVKIT | 0°C to +70°C | Surface Mount |
 
 Note: To evaluate the MAX1641, request a MAX1641EEE free sample with the MAX1640 EV kit.
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                           |
-|---------------|-------|---------------------------------------------------------------------------------------|
-| C1, C8        |     2 | 47µF, 35V electrolytic capacitors Sanyo 35CV47GX                                      |
-| C2            |     1 | 0.33µF ceramic capacitor                                                              |
-| C3, C6, C7    |     3 | 0.1µF ceramic capacitors                                                              |
-| C4            |     1 | 0.01µF ceramic capacitor                                                              |
-| C5            |     1 | 4.7µF, 16V tantalum capacitor Sprague 595D475X0016A2T                                 |
-| C9            |     0 | Open                                                                                  |
-| D1 (optional) |     0 | 1A, 30V Schottky diode Motorola MBRS130LT3 or Nihon EC10QS03                          |
-| J1, J2        |     2 | 2-pin term connectors                                                                 |
-| J3            |     1 | 6-pin header                                                                          |
-| L1            |     1 | 47µH power inductor Sumida CDRH125-470, Coilcraft DO3316P-473, or Coiltronics UP2-470 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C8 | 2 | 47µF, 35V electrolytic capacitors Sanyo 35CV47GX |
+| C2 | 1 | 0.33µF ceramic capacitor |
+| C3, C6, C7 | 3 | 0.1µF ceramic capacitors |
+| C4 | 1 | 0.01µF ceramic capacitor |
+| C5 | 1 | 4.7µF, 16V tantalum capacitor Sprague 595D475X0016A2T |
+| C9 | 0 | Open |
+| D1 (optional) | 0 | 1A, 30V Schottky diode Motorola MBRS130LT3 or Nihon EC10QS03 |
+| J1, J2 | 2 | 2-pin term connectors |
+| J3 | 1 | 6-pin header |
+| L1 | 1 | 47µH power inductor Sumida CDRH125-470, Coilcraft DO3316P-473, or Coiltronics UP2-470 |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------|
-| R1, R2        |     2 | 0.100 W , 1% 1/2W resistors Dale WSL-2010-R100-F or IRC LR2010-01-R100-F                  |
-| R3, R5        |     2 | 68k W , 5% resistors                                                                      |
-| R4, R7, R10   |     3 | 200k W , 5% resistors                                                                     |
-| R6, R8, R9    |     3 | 1M W , 5% resistors                                                                       |
-| R11           |     0 | Open                                                                                      |
-| SW1           |     1 | 4-position dip switch                                                                     |
-| U1            |     1 | MAX1640EEE (QSOP-16)                                                                      |
-| U2            |     1 | Dual P- and N-channel MOSFET (SO-8) International Rectifier IRF7309 or Siliconix Si4539DY |
-| None          |     1 | MAX1640/MAX1641 data sheet                                                                |
-| None          |     1 | MAX1640/MAX1641 PC board                                                                  |
-| None          |     1 | Shunt                                                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R2 | 2 | 0.100 W , 1% 1/2W resistors Dale WSL-2010-R100-F or IRC LR2010-01-R100-F |
+| R3, R5 | 2 | 68k W , 5% resistors |
+| R4, R7, R10 | 3 | 200k W , 5% resistors |
+| R6, R8, R9 | 3 | 1M W , 5% resistors |
+| R11 | 0 | Open |
+| SW1 | 1 | 4-position dip switch |
+| U1 | 1 | MAX1640EEE (QSOP-16) |
+| U2 | 1 | Dual P- and N-channel MOSFET (SO-8) International Rectifier IRF7309 or Siliconix Si4539DY |
+| None | 1 | MAX1640/MAX1641 data sheet |
+| None | 1 | MAX1640/MAX1641 PC board |
+| None | 1 | Shunt |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 
@@ -66,21 +66,21 @@ For free samples &amp; the latest literature: http://www.maxim-ic.com, or phone 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER                | PHONE          | FAX            |
-|-------------------------|----------------|----------------|
-| AVX                     | (803) 946-0690 | (803) 626-3123 |
-| Coilcraft               | (847) 639-6400 | (847) 639-1469 |
-| Coiltronics             | (561) 241-7876 | (561) 241-9339 |
-| Dale-Vishay             | (402) 564-3131 | (402) 563-6418 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | (803) 946-0690 | (803) 626-3123 |
+| Coilcraft | (847) 639-6400 | (847) 639-1469 |
+| Coiltronics | (561) 241-7876 | (561) 241-9339 |
+| Dale-Vishay | (402) 564-3131 | (402) 563-6418 |
 | International Rectifier | (310) 322-3331 | (310) 322-3332 |
-| IRC                     | (512) 992-7900 | (512) 992-3377 |
-| Motorola                | (602) 303-5454 | (602) 994-6430 |
-| Nihon                   | (805) 867-2555 | (805) 867-2698 |
-| Sanyo                   | (619) 661-6835 | (619) 661-1055 |
-| Siliconix               | (408) 988-8000 | (408) 970-3950 |
-| Sprague                 | (603) 224-1961 | (603) 224-1430 |
-| Sumida                  | (847) 956-0666 | (847) 956-0702 |
-| Vishay/Vitramon         | (203) 268-6261 | (203) 452-5670 |
+| IRC | (512) 992-7900 | (512) 992-3377 |
+| Motorola | (602) 303-5454 | (602) 994-6430 |
+| Nihon | (805) 867-2555 | (805) 867-2698 |
+| Sanyo | (619) 661-6835 | (619) 661-1055 |
+| Siliconix | (408) 988-8000 | (408) 970-3950 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
+| Sumida | (847) 956-0666 | (847) 956-0702 |
+| Vishay/Vitramon | (203) 268-6261 | (203) 452-5670 |
 
 Note: Please indicate that you are using the MAX1640 when contacting these component suppliers.
 
@@ -109,20 +109,20 @@ Selection of the maximum charge voltage (number of cells)  in  the  MAX1640 EV k
 
 ## Table 1.  Charge-Current Levels (SW1)
 
-|   D1 |   D0 | OUTPUT CURRENT                           |
-|------|------|------------------------------------------|
-|    0 |    0 | 0A, current off                          |
-|    0 |    1 | 0.375A, top-off charge                   |
-|    1 |    0 | 0.5A at 12.5% duty cycle, trickle charge |
-|    1 |    1 | 1.5A, fast charge                        |
+| D1 | D0 | OUTPUT CURRENT |
+| - | - | - |
+| 0 | 0 | 0A, current off |
+| 0 | 1 | 0.375A, top-off charge |
+| 1 | 0 | 0.5A at 12.5% duty cycle, trickle charge |
+| 1 | 1 | 1.5A, fast charge |
 
 ## Table 2.  Jumper J3 Functions
 
-| SHUNT LOCATION   | NUMBER OF CELLS    |
-|------------------|--------------------|
-| 1 and 6          | 6 (12V)            |
-| 2 and 5          | 2 (4V)             |
-| 3 and 4          | (User-defined R11) |
+| SHUNT LOCATION | NUMBER OF CELLS |
+| - | - |
+| 1 and 6 | 6 (12V) |
+| 2 and 5 | 2 (4V) |
+| 3 and 4 | (User-defined R11) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -134,12 +134,12 @@ The MAX1640 EV kit can also be used to evaluate the MAX1641. Replace the MAX1640
 
 ## Table 3.  Jumper JU1-JU4 Functions
 
-| JUMPER   | MAX1641 LOW-SIDE SENSE   | MAX1640 HIGH-SIDE SENSE   |
-|----------|--------------------------|---------------------------|
-| JU1      | Short                    | Open                      |
-| JU2      | Open                     | Short                     |
-| JU3      | Short                    | Open                      |
-| JU4      | Open                     | Short                     |
+| JUMPER | MAX1641 LOW-SIDE SENSE | MAX1640 HIGH-SIDE SENSE |
+| - | - | - |
+| JU1 | Short | Open |
+| JU2 | Open | Short |
+| JU3 | Short | Open |
+| JU4 | Open | Short |
 
 <!-- image -->
 

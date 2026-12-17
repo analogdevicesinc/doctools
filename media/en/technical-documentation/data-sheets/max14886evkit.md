@@ -28,8 +28,8 @@ The calibration traces match the length and shape of the input traces in the cha
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14886EVKIT+ | EV Kit |
 
 HDMI is a trademark of HDMI Licensing, LLC.
@@ -40,27 +40,27 @@ Association (VESA).
 
 ## Component List
 
-| DESIGNATION                                     |   QTY | DESCRIPTION                                                           |
-|-------------------------------------------------|-------|-----------------------------------------------------------------------|
-| C1-C4, C9-C24, C26, C29, C30, C35, C36, C38-C44 |    32 | 0.1µF Q 10%, 16V X5R ceramic capacitors (0402) Murata GRM155R61C104K  |
-| C5-C8, C31-C34                                  |     8 | 4.7µF Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J475K |
-| C25, C27, C37                                   |     3 | 10µF Q 10%, 16V X5R ceramic capacitors (0805) Murata GRM21BR61C106K   |
-| C28                                             |     1 | 1µF Q 10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C105K     |
-| D1                                              |     1 | 30V, 200mA Schottky diode (3 SOT23) Fairchild BAT54                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4, C9-C24, C26, C29, C30, C35, C36, C38-C44 | 32 | 0.1µF Q 10%, 16V X5R ceramic capacitors (0402) Murata GRM155R61C104K |
+| C5-C8, C31-C34 | 8 | 4.7µF Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J475K |
+| C25, C27, C37 | 3 | 10µF Q 10%, 16V X5R ceramic capacitors (0805) Murata GRM21BR61C106K |
+| C28 | 1 | 1µF Q 10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C105K |
+| D1 | 1 | 30V, 200mA Schottky diode (3 SOT23) Fairchild BAT54 |
 
-| DESIGNATION     |   QTY | DESCRIPTION                                       |
-|-----------------|-------|---------------------------------------------------|
-| D2              |     1 | Green LED (0603)                                  |
-| D3              |     1 | 75V, 300mA diode (3 SOT23) Diodes Inc. BAS16-7-F  |
-| JU1-JU5         |     5 | 3-pin headers                                     |
-| L1, L2          |     2 | 470nH, 75mA inductors (0603) Murata LQW18ANR47J00 |
-| P1, P2          |     2 | DisplayPort video connectors Molex 47272-0001     |
-| P3              |     1 | HDMI type-A receptacle connector                  |
-| P4-P9           |     6 | 50 I SMA edge-mount receptacles                   |
-| R1, R4, R15     |     3 | 100k I Q 1% resistors (0402)                      |
-| R2, R5          |     2 | 27k I Q 5% resistors (0402)                       |
-| R3, R6, R29     |     0 | Not installed, resistors (0402)                   |
-| R7, R9-R12, R18 |     6 | 3.3k I Q 1% resistors (0402)                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D2 | 1 | Green LED (0603) |
+| D3 | 1 | 75V, 300mA diode (3 SOT23) Diodes Inc. BAS16-7-F |
+| JU1-JU5 | 5 | 3-pin headers |
+| L1, L2 | 2 | 470nH, 75mA inductors (0603) Murata LQW18ANR47J00 |
+| P1, P2 | 2 | DisplayPort video connectors Molex 47272-0001 |
+| P3 | 1 | HDMI type-A receptacle connector |
+| P4-P9 | 6 | 50 I SMA edge-mount receptacles |
+| R1, R4, R15 | 3 | 100k I Q 1% resistors (0402) |
+| R2, R5 | 2 | 27k I Q 5% resistors (0402) |
+| R3, R6, R29 | 0 | Not installed, resistors (0402) |
+| R7, R9-R12, R18 | 6 | 3.3k I Q 1% resistors (0402) |
 
 \_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -68,29 +68,29 @@ Association (VESA).
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| R8            |     1 | 1.5 I Q 5% resistor (0402)                                   |
-| R13, R14      |     2 | 2k I Q 1% resistors (0402)                                   |
-| R16           |     1 | 10k I Q 1% resistor (0402)                                   |
-| R17           |     1 | 220 I Q 5% resistor (0402)                                   |
-| R19-R28       |    10 | 49.9 I Q 1% resistors (0402)                                 |
-| U1, U4        |     2 | DisplayPort to HDMI switches (40 TQFN-EP) Maxim MAX14886CTL+ |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R8 | 1 | 1.5 I Q 5% resistor (0402) |
+| R13, R14 | 2 | 2k I Q 1% resistors (0402) |
+| R16 | 1 | 10k I Q 1% resistor (0402) |
+| R17 | 1 | 220 I Q 5% resistor (0402) |
+| R19-R28 | 10 | 49.9 I Q 1% resistors (0402) |
+| U1, U4 | 2 | DisplayPort to HDMI switches (40 TQFN-EP) Maxim MAX14886CTL+ |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                          |
-|---------------|-------|------------------------------------------------------|
-| U2            |     1 | 3.3V LDO (6 SOT23) Maxim MAX6329TPUT+                |
-| U3            |     1 | Quad 2:1 multiplexer/ demultiplexer switch (16 VQFN) |
-| USB1          |     1 | Mini-USB type-B receptacle connector                 |
-| -             |     5 | Shunts (JU1-JU5)                                     |
-| -             |     1 | PCB: MAX14886 EVALUATION KIT+                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U2 | 1 | 3.3V LDO (6 SOT23) Maxim MAX6329TPUT+ |
+| U3 | 1 | Quad 2:1 multiplexer/ demultiplexer switch (16 VQFN) |
+| USB1 | 1 | Mini-USB type-B receptacle connector |
+| - | 5 | Shunts (JU1-JU5) |
+| - | 1 | PCB: MAX14886 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX14886 when contacting these component suppliers.
@@ -137,18 +137,18 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 Table 1. Jumper Descriptions (JU1-JU5)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                          |
-|----------|------------------|------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Connects the SEL pin of the U1 device to VCC, which selects the D_B_ and CKB_ signals of the device. |
-| JU1      | 2-3              | Connects the SEL pin of the U1 device to GND, which selects the D_A_ and CKA_ signals of the device. |
-| JU2      | 1-2              | Connects the EN1 pin of the U1 device to VCC for normal operation.                                   |
-| JU2      | 2-3*             | Connects the EN1 pin of the U1 device to GND for shutdown.                                           |
-| JU3      | 1-2*             | Uses the supply of the +3.3V LDO regulator (U2) to power the U1 device.                              |
-| JU3      | 2-3              | Uses the supply applied at the VCC and GND PCB pads on the EV kit to power the U1 device.            |
-| JU4      | 1-2              | Connects the EN1 pin of the U4 device to VCC1 for normal operation.                                  |
-| JU4      | 2-3*             | Connects the EN1 pin of the U4 device to GND for shutdown.                                           |
-| JU5      | 1-2*             | Uses the USB supply to power the LDO regulator (U2).                                                 |
-| JU5      | 2-3              | Uses the supply applied at the VCC5V and GND PCB pads on the EV kit to power the LDO regulator (U2). |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connects the SEL pin of the U1 device to VCC, which selects the D_B_ and CKB_ signals of the device. |
+| JU1 | 2-3 | Connects the SEL pin of the U1 device to GND, which selects the D_A_ and CKA_ signals of the device. |
+| JU2 | 1-2 | Connects the EN1 pin of the U1 device to VCC for normal operation. |
+| JU2 | 2-3* | Connects the EN1 pin of the U1 device to GND for shutdown. |
+| JU3 | 1-2* | Uses the supply of the +3.3V LDO regulator (U2) to power the U1 device. |
+| JU3 | 2-3 | Uses the supply applied at the VCC and GND PCB pads on the EV kit to power the U1 device. |
+| JU4 | 1-2 | Connects the EN1 pin of the U4 device to VCC1 for normal operation. |
+| JU4 | 2-3* | Connects the EN1 pin of the U4 device to GND for shutdown. |
+| JU5 | 1-2* | Uses the USB supply to power the LDO regulator (U2). |
+| JU5 | 2-3 | Uses the supply applied at the VCC5V and GND PCB pads on the EV kit to power the LDO regulator (U2). |
 
 ## Application Circuit
 
@@ -280,8 +280,8 @@ Figure 7. MAX14886 EV Kit Component Placement GuideSolder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

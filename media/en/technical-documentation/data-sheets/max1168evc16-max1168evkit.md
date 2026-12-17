@@ -11,21 +11,21 @@ Order the complete EV system (MAX1168EVC16) for a comprehensive evaluation of th
 
 ## MAX1168 EV System
 
-| PART             |   QTY | DESCRIPTION                   |
-|------------------|-------|-------------------------------|
-| MAX1168EVKIT     |     1 | MAX1168 EV Kit                |
-| 68HC16MODULE-DIP |     1 | 68HC16 µC Module              |
-| USBTO232+        |     1 | USB-to-COM Port Adapter Board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1168EVKIT | 1 | MAX1168 EV Kit |
+| 68HC16MODULE-DIP | 1 | 68HC16 µC Module |
+| USBTO232+ | 1 | USB-to-COM Port Adapter Board |
 
 ## MAX1168 EV Kit
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                       |
-|------------------|-------|-------------------------------------------------------------------|
-| C1-C18, C21, C22 |    20 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104KT |
-| C19, C20         |     2 | 10µF ±20%, 16V X5R ceramic capacitors (1210) TDK C3225X5R1C106M   |
-| C23              |     1 | 1µF ±20%, 10V X5R ceramic capacitor (0805) TDK C2012X5R1A105M     |
-| C24-C31          |     8 | 100pF ceramic capacitors (0603) TDK C1608C0G1H101J                |
-| C32-C39          |     8 | 0.22µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A224K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C18, C21, C22 | 20 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104KT |
+| C19, C20 | 2 | 10µF ±20%, 16V X5R ceramic capacitors (1210) TDK C3225X5R1C106M |
+| C23 | 1 | 1µF ±20%, 10V X5R ceramic capacitor (0805) TDK C2012X5R1A105M |
+| C24-C31 | 8 | 100pF ceramic capacitors (0603) TDK C1608C0G1H101J |
+| C32-C39 | 8 | 0.22µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A224K |
 
 - ♦ Proven PCB Layout
 - ♦ Convenient On-Board Test Points
@@ -37,10 +37,10 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART         | IC PACKAGE   | INTERFACE TYPE   |
-|--------------|--------------|------------------|
-| MAX1168EVKIT | 24 QSOP      | User-supplied    |
-| MAX1168EVC16 | 24 QSOP      | Windows software |
+| PART | IC PACKAGE | INTERFACE TYPE |
+| - | - | - |
+| MAX1168EVKIT | 24 QSOP | User-supplied |
+| MAX1168EVC16 | 24 QSOP | Windows software |
 
 Note: The MAX1168 software is included with the MAX1168 EV kit, but is designed for use with the complete EV system. The EV system includes a µC module, USBT0232, and the EV kit. If the Windows software is not required, the EV kit board can be purchased by itself, without the µC module.
 
@@ -48,22 +48,22 @@ Note: To evaluate the MAX1068, request a free sample of the MAX1068\_CEG when or
 
 ## Component Lists
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| FB1, FB2      |     2 | Surface-mount ferrite beads (0603) TDK MMZ1608B601C          |
-| J1            |     1 | 2 x 20 right-angle female connector Samtec SSW-120-02-S-D-RA |
-| JU1           |     1 | 2-pin header                                                 |
-| JU2           |     1 | 3-pin header                                                 |
-| R1-R8         |     8 | 100 Ω ±5% resistors (0603)                                   |
-| R9-R16        |     8 | 4.7k Ω ±5% resistors (0603)                                  |
-| R17-R24       |     8 | 10 Ω ±5% resistors (0603)                                    |
-| TB0           |     1 | 2-circuit terminal block                                     |
-| U1            |     1 | 16-bit ADC (24-pin QSOP) Maxim MAX1168CCEG                   |
-| U2            |     1 | Logic buffer (5-pin SOT23) Fairchild Semiconductor NC7SZ125  |
-| U3-U10        |     8 | Op amps (5-pin SOT23) Maxim MAX4430EUK                       |
-| -             |     2 | Shunts                                                       |
-| -             |     1 | PCB: MAX1168 Evaluation Kit                                  |
-| -             |     1 | MAX1168 EV kit software, CD-ROM                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| FB1, FB2 | 2 | Surface-mount ferrite beads (0603) TDK MMZ1608B601C |
+| J1 | 1 | 2 x 20 right-angle female connector Samtec SSW-120-02-S-D-RA |
+| JU1 | 1 | 2-pin header |
+| JU2 | 1 | 3-pin header |
+| R1-R8 | 8 | 100 Ω ±5% resistors (0603) |
+| R9-R16 | 8 | 4.7k Ω ±5% resistors (0603) |
+| R17-R24 | 8 | 10 Ω ±5% resistors (0603) |
+| TB0 | 1 | 2-circuit terminal block |
+| U1 | 1 | 16-bit ADC (24-pin QSOP) Maxim MAX1168CCEG |
+| U2 | 1 | Logic buffer (5-pin SOT23) Fairchild Semiconductor NC7SZ125 |
+| U3-U10 | 8 | Op amps (5-pin SOT23) Maxim MAX4430EUK |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX1168 Evaluation Kit |
+| - | 1 | MAX1168 EV kit software, CD-ROM |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -73,20 +73,20 @@ Features
 
 ## MAX1168 EV Kit Files
 
-| FILE NAME    | FUNCTION                                   |
-|--------------|--------------------------------------------|
-| INSTALL.EXE  | Installs the EV kit files on your computer |
-| MAX1168.EXE  | Application program                        |
-| HELPFILE.HTM | MAX1168 EV kit help file                   |
-| UNINST.INI   | Uninstalls the EV kit software             |
-| KIT1168.C16  | Software loaded into the 68HC16 µC         |
+| FILE NAME | FUNCTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX1168.EXE | Application program |
+| HELPFILE.HTM | MAX1168 EV kit help file |
+| UNINST.INI | Uninstalls the EV kit software |
+| KIT1168.C16 | Software loaded into the 68HC16 µC |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
-| TDK Corp.               | 847-803-6100 | www.component.tdk.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX1168 when contacting these component suppliers.
 
@@ -176,18 +176,18 @@ The MAX1168 EV system is a complete 8-channel, 16bit data-acquisition system con
 
 ## Table 1. Software Control Descriptions
 
-| DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                 |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| The View menu makes the COM port (virtual COM port) debug form visible                                                                                                                                                                                                                                                                                                      |
+| DESCRIPTION |
+| - |
+| The View menu makes the COM port (virtual COM port) debug form visible |
 | The BlockSample menu is an EV kit software feature that allows a single channel to be sampled and stored. The data block length is selectable and the data can be saved to a file. Block sampling is limited to single-channel read modes only. SCAN[1:0] = 01 or 11 modes are not supported. For multiple-channel reads, use the Read ADC button or the AutoRead checkbox. |
-| The Device menu allows the user to evaluate either the MAX1168 or MAX1068                                                                                                                                                                                                                                                                                                   |
-| The Help menu allows the user to view the help file or the software's about box                                                                                                                                                                                                                                                                                             |
-| The Control Byte label shows the current control byte setting in hexadecimal                                                                                                                                                                                                                                                                                                |
-| The CS[2:0] combobox selects the channel below: 000 CS2 CS1 CS0 = Channel 0 001 CS2 CS1 CS0 = Channel 1 010 CS2 CS1 CS0 = Channel 2 011 CS2 CS1 CS0 = Channel 3 100 CS2 CS1 CS0 = Channel 4 101 CS2 CS1 CS0 = Channel 5 110 CS2 CS1 CS0 = Channel 6 111 CS2 CS1 CS0 = Channel 7                                                                                             |
-| The SCAN[1:0] combobox selects the scan mode below: 00 SCAN1 SCAN0 = Single channel, no scan 01 SCAN1 SCAN0 = Sequentially scans channel 0 to CS[2:0] 10 SCAN1 SCAN0 = Sequentially scans channel 4 to CS[2:0]; CS[2:0] ≥ 4 11 SCAN1 SCAN0 = Scan channel CS[2:0] eight times                                                                                               |
-| The SEL[1:0] combobox selects the reference mode below: 00 SEL1 SEL0 = Internal reference mode 01 SEL1 SEL0 = EV kit software does not support this mode 10 SEL1 SEL0 = EV kit software does not support this mode 11 SEL1 SEL0 = External reference mode                                                                                                                   |
-| The CLK combobox selects the clock mode below: 0 EXT CLK 1 INT CLK                                                                                                                                                                                                                                                                                                          |
-| The SPI SCLK Frequency combobox selections are: 02: 4.19MHz 04: 2.10MHz . . . FF: 33kHz                                                                                                                                                                                                                                                                                     |
+| The Device menu allows the user to evaluate either the MAX1168 or MAX1068 |
+| The Help menu allows the user to view the help file or the software's about box |
+| The Control Byte label shows the current control byte setting in hexadecimal |
+| The CS[2:0] combobox selects the channel below: 000 CS2 CS1 CS0 = Channel 0 001 CS2 CS1 CS0 = Channel 1 010 CS2 CS1 CS0 = Channel 2 011 CS2 CS1 CS0 = Channel 3 100 CS2 CS1 CS0 = Channel 4 101 CS2 CS1 CS0 = Channel 5 110 CS2 CS1 CS0 = Channel 6 111 CS2 CS1 CS0 = Channel 7 |
+| The SCAN[1:0] combobox selects the scan mode below: 00 SCAN1 SCAN0 = Single channel, no scan 01 SCAN1 SCAN0 = Sequentially scans channel 0 to CS[2:0] 10 SCAN1 SCAN0 = Sequentially scans channel 4 to CS[2:0]; CS[2:0] ≥ 4 11 SCAN1 SCAN0 = Scan channel CS[2:0] eight times |
+| The SEL[1:0] combobox selects the reference mode below: 00 SEL1 SEL0 = Internal reference mode 01 SEL1 SEL0 = EV kit software does not support this mode 10 SEL1 SEL0 = EV kit software does not support this mode 11 SEL1 SEL0 = External reference mode |
+| The CLK combobox selects the clock mode below: 0 EXT CLK 1 INT CLK |
+| The SPI SCLK Frequency combobox selections are: 02: 4.19MHz 04: 2.10MHz . . . FF: 33kHz |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -195,13 +195,13 @@ The MAX1168 EV system is a complete 8-channel, 16bit data-acquisition system con
 
 Table 1. Software Control Descriptions (continued)
 
-| CONTROL   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                         |
-|-----------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|           | The Set Vref button allows the user to specify the actual reference voltage. The evaluation software assumes a +4.096V reference voltage, unless otherwise specified. To override the default +4.096V software reference value, measure the actual reference voltage at the terminal block (TB0) on the MAX1168 EV kit board and enter the new reference voltage, without the volt unit. Finally, press the Set Vref button. The EV |
-|           | kit software uses the value typed in the Vref field to translate the digital code to a voltage.                                                                                                                                                                                                                                                                                                                                     |
-|           | Pressing the Read ADC button performs the conversion(s) specified by the control byte and reads back the result(s).                                                                                                                                                                                                                                                                                                                 |
-|           | Checking the AutoRead checkbox performs the conversion(s) specified by the control byte and reads back the result(s) every 500ms. A blinking asterisk indicates AutoRead is active.                                                                                                                                                                                                                                                 |
-|           | The Exit button closes the program                                                                                                                                                                                                                                                                                                                                                                                                  |
+| CONTROL | DESCRIPTION |
+| - | - |
+|  | The Set Vref button allows the user to specify the actual reference voltage. The evaluation software assumes a +4.096V reference voltage, unless otherwise specified. To override the default +4.096V software reference value, measure the actual reference voltage at the terminal block (TB0) on the MAX1168 EV kit board and enter the new reference voltage, without the volt unit. Finally, press the Set Vref button. The EV |
+|  | kit software uses the value typed in the Vref field to translate the digital code to a voltage. |
+|  | Pressing the Read ADC button performs the conversion(s) specified by the control byte and reads back the result(s). |
+|  | Checking the AutoRead checkbox performs the conversion(s) specified by the control byte and reads back the result(s) every 500ms. A blinking asterisk indicates AutoRead is active. |
+|  | The Exit button closes the program |
 
 ## MAX1168 EV Kit
 
@@ -213,19 +213,19 @@ The MAX1168 and MAX1168 EV kit board support DSP and 16-bit-wide data-transfer m
 
 Table 2. DSP Frame Sync Receive Input (DSPR)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                |
-|----------|------------------|----------------------------------------------------------------------------|
-| JU1      | ON*              | DSP mode disable                                                           |
-| JU1      | OFF              | DSP mode enable (the supplied Windows software does not support this mode) |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | ON* | DSP mode disable |
+| JU1 | OFF | DSP mode enable (the supplied Windows software does not support this mode) |
 
 * Default configuration.
 
 Table 3. Data Bit Transfer Select Input (DSEL)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                               |
-|----------|------------------|-------------------------------------------------------------------------------------------|
-| JU2      | 1-2              | 16-bit-wide data-transfer mode (the supplied Windows software does not support this mode) |
-| JU2      | 2-3*             | 8-bit-wide data-transfer mode                                                             |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 | 1-2 | 16-bit-wide data-transfer mode (the supplied Windows software does not support this mode) |
+| JU2 | 2-3* | 8-bit-wide data-transfer mode |
 
 * Default configuration.
 

@@ -9,15 +9,15 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                             |
-|---------------|-------|-----------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 1µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E105K TDK C1608X5R1E105M    |
-| C3            |     1 | 5600pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H562K TDK C1608C0G1H562J  |
-| C4            |     1 | 0.047µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E473K TDK C1608X7R1E473K |
-| C5            |     1 | 0.22µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E224K TDK C1608X7R1E224K  |
-| C6-C11        |     6 | 10µF ±10%, 25V X7R ceramic capacitors (1206) Murata GRM31CR71E106K TDK C3216X5R1E106M   |
-| C12           |     0 | Not installed, ceramic capacitor (1206)                                                 |
-| C13           |     0 | Not installed, electrolytic capacitor (D = 11mm)                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 1µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E105K TDK C1608X5R1E105M |
+| C3 | 1 | 5600pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H562K TDK C1608C0G1H562J |
+| C4 | 1 | 0.047µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E473K TDK C1608X7R1E473K |
+| C5 | 1 | 0.22µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E224K TDK C1608X7R1E224K |
+| C6-C11 | 6 | 10µF ±10%, 25V X7R ceramic capacitors (1206) Murata GRM31CR71E106K TDK C3216X5R1E106M |
+| C12 | 0 | Not installed, ceramic capacitor (1206) |
+| C13 | 0 | Not installed, electrolytic capacitor (D = 11mm) |
 
 Evaluate: MAX15090B/MAX15090C
 
@@ -35,23 +35,23 @@ Evaluate: MAX15090B/MAX15090C
 - Proven	PCB	Layout
 - Fully	Assembled	and	Tested
 
-| DESIGNATION                    |   QTY | DESCRIPTION                                                    |
-|--------------------------------|-------|----------------------------------------------------------------|
-| C14                            |     0 | Not installed, ceramic capacitor (0805)                        |
-| CDLY, GATE, GDRV, REG, UV, VCC |     6 | Red test points                                                |
-| D1                             |     1 | 18V, 600W transient voltage suppressor (SMB) Fairchild SMBJ18A |
-| D2                             |     0 | Not installed, Schottky diode (SMA)                            |
-| D3                             |     0 | Not installed, Schottky diode (SOD523)                         |
-| GND (x2), IN, OUT              |     4 | Banana jacks                                                   |
-| JU1                            |     1 | 3-pin header                                                   |
-| JU2                            |     1 | 2-pin header                                                   |
-| Q1                             |     1 | 30V, 58A, 9mΩ n-channel MOSFET (DPAK) IRF FDD8880              |
-| R1                             |     1 | 178kΩ ±1% resistor (0603)                                      |
-| R2                             |     1 | 5.23kΩ ±1% resistor (0603)                                     |
-| R3                             |     1 | 17.8kΩ ±1% resistor (0603)                                     |
-| R4                             |     1 | 10Ω ±5% resistor (0603)                                        |
-| R5                             |     1 | 40.2kΩ ±5% resistor (0603)                                     |
-| R6                             |     1 | 787Ω ±1% resistor (0603)                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C14 | 0 | Not installed, ceramic capacitor (0805) |
+| CDLY, GATE, GDRV, REG, UV, VCC | 6 | Red test points |
+| D1 | 1 | 18V, 600W transient voltage suppressor (SMB) Fairchild SMBJ18A |
+| D2 | 0 | Not installed, Schottky diode (SMA) |
+| D3 | 0 | Not installed, Schottky diode (SOD523) |
+| GND (x2), IN, OUT | 4 | Banana jacks |
+| JU1 | 1 | 3-pin header |
+| JU2 | 1 | 2-pin header |
+| Q1 | 1 | 30V, 58A, 9mΩ n-channel MOSFET (DPAK) IRF FDD8880 |
+| R1 | 1 | 178kΩ ±1% resistor (0603) |
+| R2 | 1 | 5.23kΩ ±1% resistor (0603) |
+| R3 | 1 | 17.8kΩ ±1% resistor (0603) |
+| R4 | 1 | 10Ω ±5% resistor (0603) |
+| R5 | 1 | 40.2kΩ ±5% resistor (0603) |
+| R6 | 1 | 787Ω ±1% resistor (0603) |
 
 <!-- image -->
 
@@ -59,21 +59,21 @@ Evaluate: MAX15090B/MAX15090C
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| R7-R9         |     3 | 100kΩ ±5% resistors (0603)                                                |
-| R10           |     1 | 49.9Ω ±1% resistor (0603)                                                 |
-| R11           |     1 | 50kΩ potentiometer                                                        |
-| R12           |     1 | 0Ω resistor (0603)                                                        |
-| U1            |     1 | 12A hot-swap solution (28 WLP) Maxim MAX15090BEWI+ or Maxim MAX15090CEWI+ |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R7-R9 | 3 | 100kΩ ±5% resistors (0603) |
+| R10 | 1 | 49.9Ω ±1% resistor (0603) |
+| R11 | 1 | 50kΩ potentiometer |
+| R12 | 1 | 0Ω resistor (0603) |
+| U1 | 1 | 12A hot-swap solution (28 WLP) Maxim MAX15090BEWI+ or Maxim MAX15090CEWI+ |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE                |
-|-------------------------|--------------|------------------------|
-| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com  |
-| Murata Americas         | 770-436-1300 | www.murataamericas.com |
-| TDK Corp.               | 847-803-6100 | www.component.tdk.com  |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Murata Americas | 770-436-1300 | www.murataamericas.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX15090B/MAX15090C when contacting these component suppliers.
 
@@ -117,29 +117,29 @@ where I CB is	in	A	and	R CB (the resistor between CB and ground)	is	in	Ω.
 
 ## Table 1. JU1 Jumper Selection (CB)
 
-| SHUNT POSITION   | CB PIN CONNECTED TO   | CURRENT LIMIT   |
-|------------------|-----------------------|-----------------|
-| 1-2*             | R5                    | 12A             |
-| 2-3              | R11                   | Adjustable      |
+| SHUNT POSITION | CB PIN CONNECTED TO | CURRENT LIMIT |
+| - | - | - |
+| 1-2* | R5 | 12A |
+| 2-3 | R11 | Adjustable |
 
 *Default position.
 
 Evaluate: MAX15090B/MAX15090C
 
-| DESIGNATION   |   QTY | DESCRIPTION                                   |
-|---------------|-------|-----------------------------------------------|
-| U2            |     1 | General-purpose timer (8 SO) Maxim ICM7555ISA |
-| -             |     2 | Shunts                                        |
-| -             |     1 | PCB: MAX15090B EVALUATION KIT                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U2 | 1 | General-purpose timer (8 SO) Maxim ICM7555ISA |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX15090B EVALUATION KIT |
 
 │
 
 ## Table 2. JU2 Jumper Selection ( EN )
 
-| SHUNT POSITION   | EN PIN                                                          | TIMEOUT DELAY    |
-|------------------|-----------------------------------------------------------------|------------------|
-| Installed        | Forced to GND                                                   | Bypassed         |
-| Not installed*   | Set low when C5 is charged to 2/3 x OUT; timing is set by R7/C5 | 47ms (set by C4) |
+| SHUNT POSITION | EN PIN | TIMEOUT DELAY |
+| - | - | - |
+| Installed | Forced to GND | Bypassed |
+| Not installed* | Set low when C5 is charged to 2/3 x OUT; timing is set by R7/C5 | 47ms (set by C4) |
 
 *Default position.
 
@@ -211,8 +211,8 @@ Figure 6. MAX15090B EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART             | TYPE   |
-|------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX15090B EVKIT# | EV Kit |
 | MAX15090C EVKIT# | EV Kit |
 
@@ -226,9 +226,9 @@ Evaluate: MAX15090B/MAX15090C
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/16            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/16 | Initial release | - |
 
 For information on other Maxim Integrated products, visit Maxim Integrated's website at www.maximintegrated.com.
 

@@ -3,17 +3,17 @@
 
 The MAX3524 evaluation kit (EV kit) enables RF evaluation  of  the  MAX3524 low-noise, high-linearity broadband amplifier and the closed-loop DC gain of the operational amplifier (op amp) without any additional support circuitry. The MAX3524 EV kit is assembled with  the  MAX3524 and incorporates input and output components that facilitate testing from 44MHz to 880MHz. The EV kit provides 50 Ω SMA connectors for the RF input and output signals. Figure 1 shows the MAX3524 EV kit schematic diagram. For more information  about the MAX3524, consult the MAX3524 data sheet.
 
-| DESIGNATION                           |   QTY | DESCRIPTION                                                     |
-|---------------------------------------|-------|-----------------------------------------------------------------|
-| C1                                    |     1 | 47pF ± 5% ceramic capacitor (0603) Murata GRM39COG470J050A      |
-| C2, C14                               |       | Not installed                                                   |
-| C3, C19, C20                          |     3 | 10 µ F, 16V ± 10% tantalum capacitors AVX TAJC106K016           |
-| C10, C11, C12, C13, C15, C16          |     6 | 0.1 µ F ± 10% ceramic capacitors (0603) Murata GRM39X7R104K016A |
-| D1, D2                                |     2 | Diodes Central Semiconductor CMDSH-3 (SOD323)                   |
-| J1, J7                                |     2 | SMA edge mount connectors EF Johnson 142-0701-801               |
-| J2, J3, J4, J5, J6, J9, TP1, TP4, TP5 |     9 | Test points                                                     |
-| L5                                    |     1 | 680nH inductor Coilcraft 1206CS-681XJBC                         |
-| R1                                    |     1 | 43.2 Ω ± 1% resistor (0603) Kamaya RMC16-43R2FT                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 47pF ± 5% ceramic capacitor (0603) Murata GRM39COG470J050A |
+| C2, C14 |  | Not installed |
+| C3, C19, C20 | 3 | 10 µ F, 16V ± 10% tantalum capacitors AVX TAJC106K016 |
+| C10, C11, C12, C13, C15, C16 | 6 | 0.1 µ F ± 10% ceramic capacitors (0603) Murata GRM39X7R104K016A |
+| D1, D2 | 2 | Diodes Central Semiconductor CMDSH-3 (SOD323) |
+| J1, J7 | 2 | SMA edge mount connectors EF Johnson 142-0701-801 |
+| J2, J3, J4, J5, J6, J9, TP1, TP4, TP5 | 9 | Test points |
+| L5 | 1 | 680nH inductor Coilcraft 1206CS-681XJBC |
+| R1 | 1 | 43.2 Ω ± 1% resistor (0603) Kamaya RMC16-43R2FT |
 
 ## MAXIM
 
@@ -29,24 +29,24 @@ The MAX3524 evaluation kit (EV kit) enables RF evaluation  of  the  MAX3524 low-
 
 ## Ordering Information
 
-| PART         | TEMP RANGE         | IC-PACKAGE   |
-|--------------|--------------------|--------------|
-| MAX3524EVKIT | -40 ° C to +85 ° C | 10 µMAX-EP   |
+| PART | TEMP RANGE | IC-PACKAGE |
+| - | - | - |
+| MAX3524EVKIT | -40 ° C to +85 ° C | 10 µMAX-EP |
 
 ## Component List
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                                                                                |
-|------------------|-------|--------------------------------------------------------------------------------------------------------------------------------------------|
-| R2               |     1 | 86.6 Ω ± 1% resistor (0603) Kamaya RMC16-86R6FT                                                                                            |
-| R3, R7           |       | Not installed                                                                                                                              |
-| R4               |     1 | 49.9k Ω ± 1% resistor (0603) Kamaya RMC16-4992FT                                                                                           |
-| R5, R6, R10, R11 |     4 | 3k Ω ± 5% resistors (0603) Kamaya RMC16-302JB                                                                                              |
-| R9               |     1 | 100 Ω ± 5% resistor (0603) Kamaya RMC16-101JB                                                                                              |
-| R12              |     1 | 6.19 Ω ± 1% resistor (0603) RMC16-6R20FT                                                                                                   |
-| T2               |     1 | Balun transformer M/A COM ETC1-1-13                                                                                                        |
-| U1               |     1 | MAX3524EUB, 10-pin µ MAX-EP NOTE: U1 has an exposed paddle requiring soldering to the circuit board to insure proper function of the part. |
-| None             |     1 | MAX3524 EV kit data sheet                                                                                                                  |
-| None             |     1 | MAX3524 Rev C EV kit circuit board                                                                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2 | 1 | 86.6 Ω ± 1% resistor (0603) Kamaya RMC16-86R6FT |
+| R3, R7 |  | Not installed |
+| R4 | 1 | 49.9k Ω ± 1% resistor (0603) Kamaya RMC16-4992FT |
+| R5, R6, R10, R11 | 4 | 3k Ω ± 5% resistors (0603) Kamaya RMC16-302JB |
+| R9 | 1 | 100 Ω ± 5% resistor (0603) Kamaya RMC16-101JB |
+| R12 | 1 | 6.19 Ω ± 1% resistor (0603) RMC16-6R20FT |
+| T2 | 1 | Balun transformer M/A COM ETC1-1-13 |
+| U1 | 1 | MAX3524EUB, 10-pin µ MAX-EP NOTE: U1 has an exposed paddle requiring soldering to the circuit board to insure proper function of the part. |
+| None | 1 | MAX3524 EV kit data sheet |
+| None | 1 | MAX3524 Rev C EV kit circuit board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -62,13 +62,13 @@ The MAX3524 EV kit is fully assembled and factory tested. Follow the instruction
 
 ## Recommended Test Equipment
 
-| Two Power Supplies or a Dual Voltage Power Supply   | One supply capable of providing at least 200mA at +4.75V to +5.25V to bias the RF amplifier and the op amp. The other supply to test the closed-loop gain of the op amp.   |
-|-----------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Network Analyzer                                    | HP8753D or equivalent for measuring RF power gain.                                                                                                                         |
-| Cables (50 Ω )                                      | Two 50 Ω cables with SMA connectors.                                                                                                                                       |
-| Voltmeter                                           | To measure op amp output.                                                                                                                                                  |
-| Ammeter (optional)                                  | For measuring supply current.                                                                                                                                              |
-| Noise Figure Meter (optional)                       | HP8970B or equivalent for measuring the noise figure of the RF amplifier.                                                                                                  |
+| Two Power Supplies or a Dual Voltage Power Supply | One supply capable of providing at least 200mA at +4.75V to +5.25V to bias the RF amplifier and the op amp. The other supply to test the closed-loop gain of the op amp. |
+| - | - |
+| Network Analyzer | HP8753D or equivalent for measuring RF power gain. |
+| Cables (50 Ω ) | Two 50 Ω cables with SMA connectors. |
+| Voltmeter | To measure op amp output. |
+| Ammeter (optional) | For measuring supply current. |
+| Noise Figure Meter (optional) | HP8970B or equivalent for measuring the noise figure of the RF amplifier. |
 
 ## Connections and Setup
 
@@ -123,14 +123,14 @@ Figure 1. MAX3524 EV Kit Schematic
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE          | FAX            | WEB ADDRESS       |
-|------------|----------------|----------------|-------------------|
-| AVX        | 803-946-0690   | 803-626-3123   | www.avxcorp.com   |
-| Coilcraft  | 847-639-6400   | 847-639-1469   | www.coilcraft.com |
-| EF Johnson | 402-474-4800   | 402-474-4858   | www.efjohnson.com |
-| Kamaya     | 219-489-1533   | 219-489-2261   | www.kamaya.com    |
-| M/A COM    | 1-800-366-2266 | 1-800-618-8883 | www.macom.com     |
-| Murata     | 949-852-2001   | 949-852-2002   | www.murata.com    |
+| SUPPLIER | PHONE | FAX | WEB ADDRESS |
+| - | - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 | www.avxcorp.com |
+| Coilcraft | 847-639-6400 | 847-639-1469 | www.coilcraft.com |
+| EF Johnson | 402-474-4800 | 402-474-4858 | www.efjohnson.com |
+| Kamaya | 219-489-1533 | 219-489-2261 | www.kamaya.com |
+| M/A COM | 1-800-366-2266 | 1-800-618-8883 | www.macom.com |
+| Murata | 949-852-2001 | 949-852-2002 | www.murata.com |
 
 Figure 2. MAX3524 EV Kit Component Placement GuideComponent Side
 

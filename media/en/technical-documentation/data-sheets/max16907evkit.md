@@ -7,17 +7,17 @@ The MAX16907 evaluation kit (EV kit) demonstrates the MAX16907 3A, current-mode 
 
 The EV kit comes with the spread spectrum enabled for enhanced EMI reduction.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------|
-| C1            |     1 | 47 F F Q 20%, 50V aluminum electrolytic capacitor (8mm x 10.20mm) Panasonic EEE-TG1H470UP |
-| C2, C4        |     2 | 4.7 F F Q 10%, 50V X7R ceramic capacitors (1210) Murata GRM32ER71H475K                    |
-| C3, C5        |     2 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K                    |
-| C6            |     1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K                     |
-| C7            |     1 | 22 F F Q 10%, 10V X7R ceramic capacitors (1210) Murata GRM32ER71A226K                     |
-| C8            |     0 | Not installed, ceramic capacitor (1210)                                                   |
-| C10           |     1 | 1 F F Q 10%, 10V X7R ceramic capacitor (0402) TDK C1005X5R1A105K                          |
-| C12           |     1 | 1000pF Q 10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H102K                      |
-| C13           |     1 | 12pF Q 5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H120J                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 47 F F Q 20%, 50V aluminum electrolytic capacitor (8mm x 10.20mm) Panasonic EEE-TG1H470UP |
+| C2, C4 | 2 | 4.7 F F Q 10%, 50V X7R ceramic capacitors (1210) Murata GRM32ER71H475K |
+| C3, C5 | 2 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K |
+| C6 | 1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K |
+| C7 | 1 | 22 F F Q 10%, 10V X7R ceramic capacitors (1210) Murata GRM32ER71A226K |
+| C8 | 0 | Not installed, ceramic capacitor (1210) |
+| C10 | 1 | 1 F F Q 10%, 10V X7R ceramic capacitor (0402) TDK C1005X5R1A105K |
+| C12 | 1 | 1000pF Q 10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H102K |
+| C13 | 1 | 12pF Q 5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H120J |
 
 <!-- image -->
 
@@ -35,25 +35,25 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION                              |   QTY | DESCRIPTION                                             |
-|------------------------------------------|-------|---------------------------------------------------------|
-| C14, C15                                 |     0 | Not installed, ceramic capacitors (0402)                |
-| D1                                       |     1 | 3A, 60V Schottky diode (SMB) Diodes Inc. B360B-13-F     |
-| EXT_SUP, EXT_VBAT, FSYNC, LX, OUT, PGOOD |     6 | Red test points                                         |
-| GND                                      |     4 | Black test points                                       |
-| JU1                                      |     1 | 3-pin header                                            |
-| L1                                       |     1 | 2.2 F H, 13A inductor Würth 744311220                   |
-| R1, R9                                   |     2 | 20k I Q 1% resistors (0402)                             |
-| R2                                       |     1 | 12.1k I Q 1% resistor (0402)                            |
-| R3                                       |     1 | 10k I Q 5% resistor (0402)                              |
-| R4                                       |     1 | 232k I Q 1% resistor (0402)                             |
-| R6                                       |     1 | 100k I Q 1% resistor (0402)                             |
-| R7, R12                                  |     0 | Not installed, resistors (0402)                         |
-| R8                                       |     1 | 0 I Q 5% resistor (1210)                                |
-| R10                                      |     1 | 0 I Q 5% resistor (0402)                                |
-| U1                                       |     1 | Automotive buck converter (16 TSSOP-EP) MAX16907SAUE/V+ |
-| -                                        |     1 | Shunt                                                   |
-| -                                        |     1 | PCB: MAX16907 EVALUATION KIT                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C14, C15 | 0 | Not installed, ceramic capacitors (0402) |
+| D1 | 1 | 3A, 60V Schottky diode (SMB) Diodes Inc. B360B-13-F |
+| EXT_SUP, EXT_VBAT, FSYNC, LX, OUT, PGOOD | 6 | Red test points |
+| GND | 4 | Black test points |
+| JU1 | 1 | 3-pin header |
+| L1 | 1 | 2.2 F H, 13A inductor Würth 744311220 |
+| R1, R9 | 2 | 20k I Q 1% resistors (0402) |
+| R2 | 1 | 12.1k I Q 1% resistor (0402) |
+| R3 | 1 | 10k I Q 5% resistor (0402) |
+| R4 | 1 | 232k I Q 1% resistor (0402) |
+| R6 | 1 | 100k I Q 1% resistor (0402) |
+| R7, R12 | 0 | Not installed, resistors (0402) |
+| R8 | 1 | 0 I Q 5% resistor (1210) |
+| R10 | 1 | 0 I Q 5% resistor (0402) |
+| U1 | 1 | Automotive buck converter (16 TSSOP-EP) MAX16907SAUE/V+ |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX16907 EVALUATION KIT |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -122,22 +122,22 @@ Refer to Figure 2. Switching Frequency vs. R FOSC in the MAX16907  IC  data  she
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| TDK Corp.                              | 948-803-6100 | www.component.tdk.com       |
-| Würth Electronik GmbH & Co. KG         | 201-785-8800 | www.we-online.com           |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| TDK Corp. | 948-803-6100 | www.component.tdk.com |
+| Würth Electronik GmbH & Co. KG | 201-785-8800 | www.we-online.com |
 
 Note: Indicate that you are using the MAX16907 when contacting these component suppliers.
 
 ## Table 1. EN Configuration (JU1)
 
-| SHUNT POSITION   | DESCRIPTION                                                               |
-|------------------|---------------------------------------------------------------------------|
-| 1-2*             | Connects the device's EN pin to the voltage at VSUP for normal operation. |
-| 2-3              | Connects the device's EN pin to GND to enter shutdown mode.               |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2* | Connects the device's EN pin to the voltage at VSUP for normal operation. |
+| 2-3 | Connects the device's EN pin to GND to enter shutdown mode. |
 
 ## MAX16907 Evaluation Kit
 
@@ -193,8 +193,8 @@ Figure 7. MAX16907 EV Kit Component Placement GuideSolder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16907EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -205,8 +205,8 @@ Figure 7. MAX16907 EV Kit Component Placement GuideSolder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

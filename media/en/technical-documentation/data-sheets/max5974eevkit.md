@@ -50,23 +50,23 @@ Ordering Information appears at end of data sheet.
 
 1
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                   |
-|---------------|-------|-------------------------------------------------------------------------------|
-| C1            |     0 | Not installed, ceramic capacitor (0805)                                       |
-| C2, C18       |     2 | 0.1µF Q 10%, 100V X7R ceramic capacitors (0805) TDK C2012X7R2A104K            |
-| C3, C12       |     2 | 0.1µF Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104k          |
-| C4            |     1 | 10µF Q 10%, 25V X7R ceramic capacitor (1206) Murata GRM31CR61E106K            |
-| C5            |     1 | 10µF Q 20%, 16V X5R ceramic capacitor (0603) Murata GRM188R60J106M            |
-| C6, C13       |     2 | 1µF Q 10%, 100V X7R ceramic capacitors (1206) TDK C3216X7R2A105K              |
-| C7            |     1 | 22µF Q 20%, 63V electrolytic capacitor (6.6mm x 6.6mm) Panasonic EEEFK1J220XP |
-| C8            |     1 | 1000pF Q 10%, 1500V X7R ceramic capacitor (1808) AVX 1808SC102KAT1A           |
-| C9            |     1 | 330pF Q 20%, 50V X7R ceramic capacitor (0603) Murata GRM188R72A331M           |
-| C10, C11      |     2 | 100µF Q 20%, 6.3V X5R ceramic capacitors (1210) Murata GRM32ER60J0J107M       |
-| C14           |     1 | 0.01µF Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E103K          |
-| C15           |     1 | 0.047µF, 10V X7R ceramic capacitor (0603) AVX 0603ZG473ZAT2A                  |
-| C16           |     1 | 100pF, 25V X7R ceramic capacitor (0603) AVX 06033C102MAT2A                    |
-| C17           |     1 | 0.1µF, 25V X5R ceramic capacitor (0603) Murata GRM188R61E104K                 |
-| C19           |     1 | 1000pF, 25V X5R ceramic capacitor (0603) Murata GRM188R61H102K                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 0 | Not installed, ceramic capacitor (0805) |
+| C2, C18 | 2 | 0.1µF Q 10%, 100V X7R ceramic capacitors (0805) TDK C2012X7R2A104K |
+| C3, C12 | 2 | 0.1µF Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104k |
+| C4 | 1 | 10µF Q 10%, 25V X7R ceramic capacitor (1206) Murata GRM31CR61E106K |
+| C5 | 1 | 10µF Q 20%, 16V X5R ceramic capacitor (0603) Murata GRM188R60J106M |
+| C6, C13 | 2 | 1µF Q 10%, 100V X7R ceramic capacitors (1206) TDK C3216X7R2A105K |
+| C7 | 1 | 22µF Q 20%, 63V electrolytic capacitor (6.6mm x 6.6mm) Panasonic EEEFK1J220XP |
+| C8 | 1 | 1000pF Q 10%, 1500V X7R ceramic capacitor (1808) AVX 1808SC102KAT1A |
+| C9 | 1 | 330pF Q 20%, 50V X7R ceramic capacitor (0603) Murata GRM188R72A331M |
+| C10, C11 | 2 | 100µF Q 20%, 6.3V X5R ceramic capacitors (1210) Murata GRM32ER60J0J107M |
+| C14 | 1 | 0.01µF Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E103K |
+| C15 | 1 | 0.047µF, 10V X7R ceramic capacitor (0603) AVX 0603ZG473ZAT2A |
+| C16 | 1 | 100pF, 25V X7R ceramic capacitor (0603) AVX 06033C102MAT2A |
+| C17 | 1 | 0.1µF, 25V X5R ceramic capacitor (0603) Murata GRM188R61E104K |
+| C19 | 1 | 1000pF, 25V X5R ceramic capacitor (0603) Murata GRM188R61H102K |
 
 <!-- image -->
 
@@ -76,52 +76,52 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                |
-|---------------|-------|----------------------------------------------------------------------------|
-| C20, C22      |     2 | 2200pF, 100V X5R ceramic capacitors (0603) Murata GRM188R72A222K           |
-| C21           |     1 | 0.22µF, 25V X5R ceramic capacitor (0603) Murata GRM188R61E224KA88B         |
-| C23           |     0 | Not installed, ceramic capacitor (0603)                                    |
-| D1, D2        |     2 | 100V, 0.8A bridge rectifiers (MiniDIP) Diodes Inc. HD01-T                  |
-| D3            |     1 | Transient voltage suppressor (SMB) Diodes Inc. SMBJ58A-13-F (Top Mark: NG) |
-| D4            |     1 | 60V, 500mA Schottky diode (SOD123)                                         |
-| D6            |     0 | Not installed, TVS diode (SMA)                                             |
-| D7            |     0 | Not installed, diode (SMA)                                                 |
-| D8            |     1 | 100V, 2A Schottky diode (SMB) Diodes Inc. ES2B-13-F                        |
-| D10           |     1 | 80V, 100mA switching diode (SOD323) Diodes Inc. 1N4148WS                   |
-| D11           |     0 | Not installed, zener diode (SOT23)                                         |
-| J1            |     1 | Modular 8-position, side-entry jack assembly                               |
-| L1            |     1 | 80V, 2A common-mode choke TDK ZJYS81R5-2P24 or Sumida CPFC74NP-4251-T11    |
-| L2            |     1 | 3.3µH, 2.6A inductor Cooper Bussmann SD53-3R3-R                            |
-| L3            |     1 | 50V, 2A common-mode choke TDK ZJYS51R5-2P-01 or Sumida CPFC74NP-PS02H2A20  |
-| N1            |     1 | 30V, 5.3A n-channel MOSFET (SOT23), International Rectifier IRLML0030TRPbF |
-| N2            |     1 | 150V, 1.6 A, 261m I n-channel MOSFET (3 SuperSOT) Fairchild FDN86246       |
-| Q1            |     0 | Not installed, npn transistor (SOT23)                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C20, C22 | 2 | 2200pF, 100V X5R ceramic capacitors (0603) Murata GRM188R72A222K |
+| C21 | 1 | 0.22µF, 25V X5R ceramic capacitor (0603) Murata GRM188R61E224KA88B |
+| C23 | 0 | Not installed, ceramic capacitor (0603) |
+| D1, D2 | 2 | 100V, 0.8A bridge rectifiers (MiniDIP) Diodes Inc. HD01-T |
+| D3 | 1 | Transient voltage suppressor (SMB) Diodes Inc. SMBJ58A-13-F (Top Mark: NG) |
+| D4 | 1 | 60V, 500mA Schottky diode (SOD123) |
+| D6 | 0 | Not installed, TVS diode (SMA) |
+| D7 | 0 | Not installed, diode (SMA) |
+| D8 | 1 | 100V, 2A Schottky diode (SMB) Diodes Inc. ES2B-13-F |
+| D10 | 1 | 80V, 100mA switching diode (SOD323) Diodes Inc. 1N4148WS |
+| D11 | 0 | Not installed, zener diode (SOT23) |
+| J1 | 1 | Modular 8-position, side-entry jack assembly |
+| L1 | 1 | 80V, 2A common-mode choke TDK ZJYS81R5-2P24 or Sumida CPFC74NP-4251-T11 |
+| L2 | 1 | 3.3µH, 2.6A inductor Cooper Bussmann SD53-3R3-R |
+| L3 | 1 | 50V, 2A common-mode choke TDK ZJYS51R5-2P-01 or Sumida CPFC74NP-PS02H2A20 |
+| N1 | 1 | 30V, 5.3A n-channel MOSFET (SOT23), International Rectifier IRLML0030TRPbF |
+| N2 | 1 | 150V, 1.6 A, 261m I n-channel MOSFET (3 SuperSOT) Fairchild FDN86246 |
+| Q1 | 0 | Not installed, npn transistor (SOT23) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION                       |   QTY | DESCRIPTION                           |
-|-----------------------------------|-------|---------------------------------------|
-| Q2                                |     0 | Not installed, pnp transistor (SOT23) |
-| R1                                |     1 | 24.9k I Q 1% resistor (0603)          |
-| R2 , R19                          |     2 | 10 I Q 5% resistors (0603)            |
-| R3                                |     1 | 49.9 I Q 1% resistor (0603)           |
-| R4                                |     1 | 66.5 I Q 1% resistor (0805)           |
-| R5                                |     1 | 59k I Q 1% resistor (0603)            |
-| R6                                |     1 | 22.1k I Q 1% resistor (0603)          |
-| R7                                |     1 | 34k I Q 1% resistor (0603)            |
-| R8                                |     1 | 1.5M I Q 1% resistor (0603)           |
-| R9, R13, R27                      |     3 | 100k I Q 1% resistors (0603)          |
-| R10                               |     1 | 1k I Q 1% resistor (0603)             |
-| R11, R12, R34, R37, R38, R41, R42 |     0 | Not installed, resistors (0603)       |
-| R14                               |     1 | 100 I Q 1% resistor (0603)            |
-| R15                               |     1 | 43.2k I Q 1% resistor (0603)          |
-| R16, R46                          |     2 | 0 I Q 5% resistors (0603)             |
-| R17                               |     1 | 1M I Q 5% resistor (0603)             |
-| R18                               |     1 | 4.02k I Q 1% resistor (0603)          |
-| R20, R23, R24, R40                |     0 | Not installed, resistors (0805)       |
-| R21                               |     1 | 0.43 I Q 1%, 1/4W resistor (1206)     |
-| R22                               |     1 | 10 I Q 5% resistor (0805)             |
-| R25                               |     0 | Not installed, resistor (1206)        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q2 | 0 | Not installed, pnp transistor (SOT23) |
+| R1 | 1 | 24.9k I Q 1% resistor (0603) |
+| R2 , R19 | 2 | 10 I Q 5% resistors (0603) |
+| R3 | 1 | 49.9 I Q 1% resistor (0603) |
+| R4 | 1 | 66.5 I Q 1% resistor (0805) |
+| R5 | 1 | 59k I Q 1% resistor (0603) |
+| R6 | 1 | 22.1k I Q 1% resistor (0603) |
+| R7 | 1 | 34k I Q 1% resistor (0603) |
+| R8 | 1 | 1.5M I Q 1% resistor (0603) |
+| R9, R13, R27 | 3 | 100k I Q 1% resistors (0603) |
+| R10 | 1 | 1k I Q 1% resistor (0603) |
+| R11, R12, R34, R37, R38, R41, R42 | 0 | Not installed, resistors (0603) |
+| R14 | 1 | 100 I Q 1% resistor (0603) |
+| R15 | 1 | 43.2k I Q 1% resistor (0603) |
+| R16, R46 | 2 | 0 I Q 5% resistors (0603) |
+| R17 | 1 | 1M I Q 5% resistor (0603) |
+| R18 | 1 | 4.02k I Q 1% resistor (0603) |
+| R20, R23, R24, R40 | 0 | Not installed, resistors (0805) |
+| R21 | 1 | 0.43 I Q 1%, 1/4W resistor (1206) |
+| R22 | 1 | 10 I Q 5% resistor (0805) |
+| R25 | 0 | Not installed, resistor (1206) |
 
 ## MAX5974E Evaluation Kit
 
@@ -129,38 +129,38 @@ Ordering Information appears at end of data sheet.
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                        |
-|---------------|-------|------------------------------------------------------------------------------------|
-| R26           |     1 | 499 I Q 5% resistor (0603)                                                         |
-| R28           |     1 | 49.9k I Q 1% resistor (0603)                                                       |
-| R30-R33       |     4 | 75 I Q 5% resistors (0805)                                                         |
-| R35           |     1 | 4.12k I Q 1% resistor (0603)                                                       |
-| R36           |     1 | 2.43k I Q 1% resistor (0603)                                                       |
-| R39           |     1 | 10 I Q 1% resistor (0603)                                                          |
-| RJ45          |     1 | RJ45 MagJack 1G Ethernet, 802.3af/at standard Bel Fuse Inc. 0826-1X1T-GH-F         |
-| T1            |     1 | 7.5W flyback transformer (8 EP10) Sumida CEP1110-PS10-200 or Coilcraft P0E70P-50L_ |
-| TP1           |     1 | Small red test point                                                               |
-| TP2           |     1 | Small black test point                                                             |
-| U1            |     1 | Current-mode PWM controller (16 TQFN-EP) Maxim MAX5974EETE+                        |
-| U2            |     1 | IEEE 802.3af/at-compliant PD interface (10 TDFN-EP) Maxim MAX5969BETB+             |
-| -             |     4 | Rubber bumpers                                                                     |
-| -             |     1 | PCB: MAX5974E EVALUATION KIT                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R26 | 1 | 499 I Q 5% resistor (0603) |
+| R28 | 1 | 49.9k I Q 1% resistor (0603) |
+| R30-R33 | 4 | 75 I Q 5% resistors (0805) |
+| R35 | 1 | 4.12k I Q 1% resistor (0603) |
+| R36 | 1 | 2.43k I Q 1% resistor (0603) |
+| R39 | 1 | 10 I Q 1% resistor (0603) |
+| RJ45 | 1 | RJ45 MagJack 1G Ethernet, 802.3af/at standard Bel Fuse Inc. 0826-1X1T-GH-F |
+| T1 | 1 | 7.5W flyback transformer (8 EP10) Sumida CEP1110-PS10-200 or Coilcraft P0E70P-50L_ |
+| TP1 | 1 | Small red test point |
+| TP2 | 1 | Small black test point |
+| U1 | 1 | Current-mode PWM controller (16 TQFN-EP) Maxim MAX5974EETE+ |
+| U2 | 1 | IEEE 802.3af/at-compliant PD interface (10 TDFN-EP) Maxim MAX5969BETB+ |
+| - | 4 | Rubber bumpers |
+| - | 1 | PCB: MAX5974E EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corporation                        | 843-946-0238 | www.avx.com                 |
-| Bel Fuse Inc.                          | 201-432-0463 | www.belfuse.com             |
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
-| Cooper Bussmann                        | 916-941-1117 | www.cooperet.com            |
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| International Rectifier                | 310-322-3331 | www.irf.com                 |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avx.com |
+| Bel Fuse Inc. | 201-432-0463 | www.belfuse.com |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Cooper Bussmann | 916-941-1117 | www.cooperet.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| International Rectifier | 310-322-3331 | www.irf.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp                         | 800-344-2112 | www.panasonic.com           |
-| Sumida                                 | 847-545-6700 | www.sumida.com              |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Panasonic Corp | 800-344-2112 | www.panasonic.com |
+| Sumida | 847-545-6700 | www.sumida.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5974E when contacting these component suppliers.
 
@@ -211,14 +211,14 @@ The EV kit is configured for a Class 2 (3.84W to 6.49W) PD  classified  by  resi
 
 ## Table 1. PD Classification Signature Selection
 
-|   CLASS | MAXIMUM POWER USED BY PD (W)   |   RESISTOR R4 ( I ) |
-|---------|--------------------------------|---------------------|
-|       0 | 0.44 to 12.95                  |                 615 |
-|       1 | 0.44 to 3.84                   |                 117 |
-|       2 | 3.84 to 6.49                   |                66.5 |
-|       3 | 6.49 to 12.95                  |                43.7 |
-|       4 | 12.95 to 25.5                  |                30.9 |
-|       5 | > 25.5                         |                21.3 |
+| CLASS | MAXIMUM POWER USED BY PD (W) | RESISTOR R4 ( I ) |
+| - | - | - |
+| 0 | 0.44 to 12.95 | 615 |
+| 1 | 0.44 to 3.84 | 117 |
+| 2 | 3.84 to 6.49 | 66.5 |
+| 3 | 6.49 to 12.95 | 43.7 |
+| 4 | 12.95 to 25.5 | 30.9 |
+| 5 | > 25.5 | 21.3 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -294,8 +294,8 @@ Figure 7. MAX5974E EV Kit Component Placement GuideSolder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5974EEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -306,8 +306,8 @@ Figure 7. MAX5974E EV Kit Component Placement GuideSolder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

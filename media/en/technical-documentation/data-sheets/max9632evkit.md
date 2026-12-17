@@ -18,35 +18,35 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9632EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------|
-| C1, C3        |     2 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H104K TDK C2012X7R1H104K |
-| C2, C4        |     2 | 4.7 F F Q 10%, 50V X5R ceramic capacitors (1210) Murata GRM32ER71H475M TDK C3225X7R1H475M |
-| C5, C6, C7    |     0 | Not installed, ceramic capacitors (0805)                                                  |
-| JU1, JU2      |     2 | 2-pin headers                                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H104K TDK C2012X7R1H104K |
+| C2, C4 | 2 | 4.7 F F Q 10%, 50V X5R ceramic capacitors (1210) Murata GRM32ER71H475M TDK C3225X7R1H475M |
+| C5, C6, C7 | 0 | Not installed, ceramic capacitors (0805) |
+| JU1, JU2 | 2 | 2-pin headers |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                           |
-|---------------|-------|-------------------------------------------------------|
-| JU3           |     1 | 3-pin header                                          |
-| R1            |     0 | Not installed, resistor (0805)                        |
-| R2, R4        |     2 | 100 I Q 1% resistors (0805)                           |
-| R3, R5        |     2 | 0 I resistors (0805)                                  |
-| U1            |     1 | Single high-voltage op amp (8 TDFN) Maxim MAX9632ATA+ |
-| -             |     3 | Shunts                                                |
-| -             |     1 | PCB: MAX9632 EVALUATION KIT+                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU3 | 1 | 3-pin header |
+| R1 | 0 | Not installed, resistor (0805) |
+| R2, R4 | 2 | 100 I Q 1% resistors (0805) |
+| R3, R5 | 2 | 0 I resistors (0805) |
+| U1 | 1 | Single high-voltage op amp (8 TDFN) Maxim MAX9632ATA+ |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX9632 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -89,17 +89,17 @@ Jumper JU3 controls the shutdown mode (SHDN) of the device. When SHDN is pulled 
 
 ## Table 1. JU1/JU2 Jumper Selection
 
-| SHUNT POSITION   | IN-/IN+ INPUT                 |
-|------------------|-------------------------------|
-| Installed        | Connected to GND              |
-| Not installed*   | Signal applied at IN-/IN+ pad |
+| SHUNT POSITION | IN-/IN+ INPUT |
+| - | - |
+| Installed | Connected to GND |
+| Not installed* | Signal applied at IN-/IN+ pad |
 
 ## Table 2. JU3 Jumper Selection
 
-| SHUNT POSITION   | SHDN PIN         | EV KIT FUNCTION   |
-|------------------|------------------|-------------------|
-| 1-2              | Connected to VCC | Disabled          |
-| 2-3*             | Connected to GND | Enabled           |
+| SHUNT POSITION | SHDN PIN | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | Connected to VCC | Disabled |
+| 2-3* | Connected to GND | Enabled |
 
 ## Op-Amp Configuration
 
@@ -163,10 +163,10 @@ Figure 4. MAX9632 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                            | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------|-----------------|
-|                 0 | 10/10           | Initial release                                        | -               |
-|                 1 | 2/14            | Corrected equations and descriptions of configurations | 3               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/10 | Initial release | - |
+| 1 | 2/14 | Corrected equations and descriptions of configurations | 3 |
 
 <!-- image -->
 

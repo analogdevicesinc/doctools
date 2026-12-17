@@ -27,8 +27,8 @@ Before beginning, the following equipment is needed:
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9937EVKIT+ | EV Kit |
 
 ## Procedure
@@ -76,24 +76,24 @@ The  MAX9937  EV  kit  provides  two  uninstalled  capacitor pads (C2 and C4), w
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                             |
-|---------------|-------|-----------------------------------------------------------------------------------------|
-| C1            |     1 | 1µF ± 10%, 50V X7R ceramic capacitor (1206) Murata GRM31MR71H105KA TDK C3216X7R1H105K   |
-| C2, C4        |     0 | Not installed, capacitors (0603)                                                        |
-| C3            |     1 | 0.01µF ± 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H103K TDK C1608X7R1H103K |
-| R1            |     1 | 0.05Ω ± 1%, 0.5W current-sense resistor (1206) IRC LRC-LR1206LF-01-R050-F               |
-| R2            |     1 | 20kΩ ± 1% resistor (0603)                                                               |
-| R3, R4        |     2 | 1kΩ ± 1% resistor (1206)                                                                |
-| U1            |     1 | Current-sense amplifier (5 SC70) Maxim MAX9937AXK+                                      |
-| -             |     1 | PCB: MAX9937 EVALUATION KIT+                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ± 10%, 50V X7R ceramic capacitor (1206) Murata GRM31MR71H105KA TDK C3216X7R1H105K |
+| C2, C4 | 0 | Not installed, capacitors (0603) |
+| C3 | 1 | 0.01µF ± 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H103K TDK C1608X7R1H103K |
+| R1 | 1 | 0.05Ω ± 1%, 0.5W current-sense resistor (1206) IRC LRC-LR1206LF-01-R050-F |
+| R2 | 1 | 20kΩ ± 1% resistor (0603) |
+| R3, R4 | 2 | 1kΩ ± 1% resistor (1206) |
+| U1 | 1 | Current-sense amplifier (5 SC70) Maxim MAX9937AXK+ |
+| - | 1 | PCB: MAX9937 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER        | PHONE        | WEBSITE                |
-|-----------------|--------------|------------------------|
-| IRC, Inc.       | 361-992-7900 | www.irctt.com          |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
 | Murata Americas | 770-436-1300 | www.murataamericas.com |
-| TDK Corp.       | 847-803-6100 | www.component.tdk.com  |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9937 when contacting these component suppliers.
 
@@ -121,10 +121,10 @@ Figure 4. MAX9937 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                         | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 1/09            | Initial release                                                                                                                                     | -               |
-|                 1 | 5/15            | Deleted automotive references in General Description , Component List , and Detailed Description of Hardware sections; added Revision History table | 1, 2, 6         |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/09 | Initial release | - |
+| 1 | 5/15 | Deleted automotive references in General Description , Component List , and Detailed Description of Hardware sections; added Revision History table | 1, 2, 6 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

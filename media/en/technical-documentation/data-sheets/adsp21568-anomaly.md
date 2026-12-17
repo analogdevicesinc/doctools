@@ -17,10 +17,10 @@ These anomalies represent the currently known differences between revisions of t
 
 A silicon revision number with the form "-x.x" is branded on all parts. The REVID bits &lt;31:28&gt; of the TAPC0\_IDCODE register can be used to differentiate the revisions as shown below.
 
-|   Silicon REVISION | TAPC0_IDCODE.REVID   |
-|--------------------|----------------------|
-|                0.1 | b#0001               |
-|                0   | b#0000               |
+| Silicon REVISION | TAPC0_IDCODE.REVID |
+| - | - |
+| 0.1 | b#0001 |
+| 0 | b#0000 |
 
 ## APPLICABILITY
 
@@ -30,10 +30,10 @@ Peripheral- and core-specific anomalies may not apply to all processors. See the
 
 The following revision history lists the anomaly list revisions and major changes for each anomaly list revision.
 
-| Date       | Anomaly List Revision   | Data Sheet Revision   | Additions and Changes                        |
-|------------|-------------------------|-----------------------|----------------------------------------------|
-| 03/11/2025 | B                       | PrD                   | Added Anomalies 20000131, 20000132, 20000133 |
-| 05/16/2023 | A                       | PrA                   | Initial Version                              |
+| Date | Anomaly List Revision | Data Sheet Revision | Additions and Changes |
+| - | - | - | - |
+| 03/11/2025 | B | PrD | Added Anomalies 20000131, 20000132, 20000133 |
+| 05/16/2023 | A | PrA | Initial Version |
 
 SHARC+ and SHARC are registered trademarks of Analog Devices, Inc.
 
@@ -45,21 +45,21 @@ Information  furnished  by  Analog  Devices  is  believed  to  be  accurate  and
 
 The following table provides a summary of ADSP-21560/21561/21564/21568 anomalies and the applicable silicon revision(s) for each anomaly.
 
-|   No. |       ID | Description                                                                      | Rev 0.0   | Rev 0.1   |
-|-------|----------|----------------------------------------------------------------------------------|-----------|-----------|
-|     1 | 20000002 | Data Forwarding from Rn/Sn to DAG Register May Fail in Presence of Stalls        | x         | x         |
-|     2 | 20000003 | Transactions on SPU and SMPU MMRRegions May Cause Errors                         | x         | x         |
-|     3 | 20000031 | GP Timer Generates First Interrupt/Trigger One Edge Late in EXTCLK Mode          | x         | x         |
-|     4 | 20000062 | Writes to the SPI_SLVSEL Register Do Not Take Effect                             | x         | x         |
-|     5 | 20000069 | PCSTK and MODE1STK Loads Do Not Occur If Next Instruction Is L2 or L3 Access     | x         | x         |
-|     6 | 20000072 | Floating-Point Computes Targeting F0 Register Can Cause Pipeline Stalls          | x         | x         |
-|     7 | 20000096 | Type 18a USTAT Instructions Fail When Following Specific Code Sequence           | x         | x         |
-|     8 | 20000097 | SMPU11 Does Not Block Write Accesses From Core or DMARequester                   | x         | x         |
-|     9 | 20000103 | Unreliable SPDIF Receiver Clock Output Pulse Width at Sample Rates Above 96KHz   | x         | x         |
-|    10 | 20000128 | IRPTL Writes Erroneously Clear Pending FIRx/IIRx Accelerator Interrupts          | x         | x         |
-|    11 | 20000131 | xSPI Boot OTP Initialization Requires Byte Masking for Writes                    | x         | x         |
-|    12 | 20000132 | Invalid Device Number Programmed in OTP Error Code May Be Misreported by BootROM | x         | x         |
-|    13 | 20000133 | Boot ROMMayEncounter Error When CRC Protection Is Enabled with Page Mode Enabled | x         | x         |
+| No. | ID | Description | Rev 0.0 | Rev 0.1 |
+| - | - | - | - | - |
+| 1 | 20000002 | Data Forwarding from Rn/Sn to DAG Register May Fail in Presence of Stalls | x | x |
+| 2 | 20000003 | Transactions on SPU and SMPU MMRRegions May Cause Errors | x | x |
+| 3 | 20000031 | GP Timer Generates First Interrupt/Trigger One Edge Late in EXTCLK Mode | x | x |
+| 4 | 20000062 | Writes to the SPI_SLVSEL Register Do Not Take Effect | x | x |
+| 5 | 20000069 | PCSTK and MODE1STK Loads Do Not Occur If Next Instruction Is L2 or L3 Access | x | x |
+| 6 | 20000072 | Floating-Point Computes Targeting F0 Register Can Cause Pipeline Stalls | x | x |
+| 7 | 20000096 | Type 18a USTAT Instructions Fail When Following Specific Code Sequence | x | x |
+| 8 | 20000097 | SMPU11 Does Not Block Write Accesses From Core or DMARequester | x | x |
+| 9 | 20000103 | Unreliable SPDIF Receiver Clock Output Pulse Width at Sample Rates Above 96KHz | x | x |
+| 10 | 20000128 | IRPTL Writes Erroneously Clear Pending FIRx/IIRx Accelerator Interrupts | x | x |
+| 11 | 20000131 | xSPI Boot OTP Initialization Requires Byte Masking for Writes | x | x |
+| 12 | 20000132 | Invalid Device Number Programmed in OTP Error Code May Be Misreported by BootROM | x | x |
+| 13 | 20000133 | Boot ROMMayEncounter Error When CRC Protection Is Enabled with Page Mode Enabled | x | x |
 
 Key: x = anomaly exists in revision
 

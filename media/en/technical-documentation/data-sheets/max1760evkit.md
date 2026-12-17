@@ -7,22 +7,22 @@ The MAX1760 features an internal n-channel MOSFET switch, a synchronous rectifie
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                        |
-|----------------|-------|--------------------------------------------------------------------|
-| C1             |     1 | 33µF, 16V, low-ESR electrolytic cap Sanyo 16TPC33M                 |
-| C2             |     1 | 100µF, 6.3V, low-ESR electrolytic cap Sanyo 6TPC100M               |
-| C3             |     1 | 1µF ±20%, 10V, X5R ceramic cap (0805) Taiyo Yuden LMK212BJ105MG    |
-| C4             |     1 | 0.68µF ±10%, 10V, X5R ceramic cap (0805) Panasonic ECJ-2FB1A684K   |
-| C5             |     1 | 0.22µF ±10%, 25V, X7R ceramic cap (1206) Taiyo Yuden TMK316BJ224KF |
-| C6             |     0 | Not installed, capacitor (0805)                                    |
-| D1             |     1 | Not installed, Schottky diode Nihon EP10QY03                       |
-| JU1, JU2       |     2 | 3-pin headers                                                      |
-| L1             |     1 | 3.3µH, 1.4A inductor Coilcraft DO1606T-332                         |
-| R3             |     1 | 4.7 Ω ±5% resistor (0805)                                          |
-| R1, R2, R4, R5 |     0 | Not installed, resistor (0805)                                     |
-| U1             |     1 | Maxim MAX1760EUB (10-pin µMAX)                                     |
-| -              |     2 | Shunts (JU1, JU2)                                                  |
-| -              |     1 | MAX1760 PC board                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 33µF, 16V, low-ESR electrolytic cap Sanyo 16TPC33M |
+| C2 | 1 | 100µF, 6.3V, low-ESR electrolytic cap Sanyo 6TPC100M |
+| C3 | 1 | 1µF ±20%, 10V, X5R ceramic cap (0805) Taiyo Yuden LMK212BJ105MG |
+| C4 | 1 | 0.68µF ±10%, 10V, X5R ceramic cap (0805) Panasonic ECJ-2FB1A684K |
+| C5 | 1 | 0.22µF ±10%, 25V, X7R ceramic cap (1206) Taiyo Yuden TMK316BJ224KF |
+| C6 | 0 | Not installed, capacitor (0805) |
+| D1 | 1 | Not installed, Schottky diode Nihon EP10QY03 |
+| JU1, JU2 | 2 | 3-pin headers |
+| L1 | 1 | 3.3µH, 1.4A inductor Coilcraft DO1606T-332 |
+| R3 | 1 | 4.7 Ω ±5% resistor (0805) |
+| R1, R2, R4, R5 | 0 | Not installed, resistor (0805) |
+| U1 | 1 | Maxim MAX1760EUB (10-pin µMAX) |
+| - | 2 | Shunts (JU1, JU2) |
+| - | 1 | MAX1760 PC board |
 
 ## MAXIM
 
@@ -40,21 +40,21 @@ The MAX1760 features an internal n-channel MOSFET switch, a synchronous rectifie
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX1760EVKIT | 0°C to +70°C | 10 µMAX ®    |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1760EVKIT | 0°C to +70°C | 10 µMAX ® |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE         | WEBSITE             |
-|-------------------------|---------------|---------------------|
-| Coilcraft               | 847-639-6400  | www.coilcraft.com   |
-| Nihon                   | 81-33343-3411 | www.niec.co.jp      |
-| Panasonic               | 714-373-7366  | www.panasonic.com   |
-| Sanyo Electronic Device | 619-661-6835  | www.sanyodevice.com |
-| Taiyo Yuden             | 800-348-2496  | www-t-yuden.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft | 847-639-6400 | www.coilcraft.com |
+| Nihon | 81-33343-3411 | www.niec.co.jp |
+| Panasonic | 714-373-7366 | www.panasonic.com |
+| Sanyo Electronic Device | 619-661-6835 | www.sanyodevice.com |
+| Taiyo Yuden | 800-348-2496 | www-t-yuden.com |
 
 Note: Indicate that you are using the MAX1760 when contacting these component suppliers.
 
@@ -81,10 +81,10 @@ Features
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | ON PIN            | MAX1760 OUTPUT                        |
-|------------------|-------------------|---------------------------------------|
-| 1-2              | Connected to VOUT | Shutdown mode, V OUT = V IN - V DIODE |
-| 2-3              | Connected to GND  | MAX1760 enabled, V OUT = +3.3V        |
+| SHUNT LOCATION | ON PIN | MAX1760 OUTPUT |
+| - | - | - |
+| 1-2 | Connected to VOUT | Shutdown mode, V OUT = V IN - V DIODE |
+| 2-3 | Connected to GND | MAX1760 enabled, V OUT = +3.3V |
 
 ## Detailed Description
 
@@ -112,11 +112,11 @@ The MAX1760 EV kit can operate from DC supply voltages down to +0.7V. Install Sc
 
 ## Table 2. Jumper JU2 Functions
 
-| SHUNT LOCATION   | CLK/SEL PIN                    | OPERATING MODE                                                    |
-|------------------|--------------------------------|-------------------------------------------------------------------|
-| 1-2              | Connected to VOUT              | Forced PWM mode: PWM operation at all loads                       |
-| 2-3              | Connected to GND               | Normal mode: PFM at light load and PWM at medium to heavy load    |
-| None             | Clock connected to CLK/SEL pad | PWM mode synchro- nized to external 500kHz to 1200kHz range clock |
+| SHUNT LOCATION | CLK/SEL PIN | OPERATING MODE |
+| - | - | - |
+| 1-2 | Connected to VOUT | Forced PWM mode: PWM operation at all loads |
+| 2-3 | Connected to GND | Normal mode: PFM at light load and PWM at medium to heavy load |
+| None | Clock connected to CLK/SEL pad | PWM mode synchro- nized to external 500kHz to 1200kHz range clock |
 
 ## Evaluating Other Output Voltages
 

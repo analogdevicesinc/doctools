@@ -5,27 +5,27 @@ The MAX2338 evaluation kit (EV kit) simplifies evaluation  of  the  MAX2338 dual
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEB           |
-|------------|--------------|--------------|---------------|
-| AVX        | 803-946-0690 | 803-626-3123 | avx-corp.com  |
-| EFJohnson  | 402-474-4800 | 402-474-4858 | efjohnson.com |
-| Kamaya     | 219-489-1533 | 219-489-2261 | kamaya.com    |
-| Murata     | 949-852-2001 | 949-852-2002 | murata.com    |
-| Toko       | 708-297-0070 | 708-699-1194 | toko.com      |
+| SUPPLIER | PHONE | FAX | WEB |
+| - | - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 | avx-corp.com |
+| EFJohnson | 402-474-4800 | 402-474-4858 | efjohnson.com |
+| Kamaya | 219-489-1533 | 219-489-2261 | kamaya.com |
+| Murata | 949-852-2001 | 949-852-2002 | murata.com |
+| Toko | 708-297-0070 | 708-699-1194 | toko.com |
 
 Note: When contacting these suppliers, please specify that you are using the MAX2338.
 
-| DESIGNATION                           |   QTY | DESCRIPTION                                                     |
-|---------------------------------------|-------|-----------------------------------------------------------------|
-| C1, C4, C9                            |     3 | 0.1µF ± 10% ceramic capacitors (0402) Murata GRM39X7R103K016A   |
-| C2, C3, C24, C27                      |     6 | 100pF ± 5% ceramic capacitors (0402) Murata GRM36COG101J050A    |
-| C5 , C14, C16                         |     3 | 6800pF ± 10% ceramic capacitors (0402) Murata GRM36X7R682025A   |
-| C6 , C13, C15, C17, C21               |     3 | Not Installed                                                   |
-| C7                                    |     1 | 2.7pF ± 0.1pF ceramic capacitor (0402) Murata GRM36COG2R7B050A  |
-| C8                                    |     1 | 0.75pF ± 0.1pF ceramic capacitor (0402) Murata GRM36COGR75B050A |
-| C10                                   |     1 | 7pF ± 0.1pF ceramic capacitor (0402) Murata GRM36COG070B050A    |
-| C11 , C18 , C19 , C20, C26 , C28, C33 |     7 | 1000pF ± 10% ceramic capacitors (0402) Murata GRM36X7R102050A   |
-| C12                                   |     1 | 0 Ω resistor (0402)                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4, C9 | 3 | 0.1µF ± 10% ceramic capacitors (0402) Murata GRM39X7R103K016A |
+| C2, C3, C24, C27 | 6 | 100pF ± 5% ceramic capacitors (0402) Murata GRM36COG101J050A |
+| C5 , C14, C16 | 3 | 6800pF ± 10% ceramic capacitors (0402) Murata GRM36X7R682025A |
+| C6 , C13, C15, C17, C21 | 3 | Not Installed |
+| C7 | 1 | 2.7pF ± 0.1pF ceramic capacitor (0402) Murata GRM36COG2R7B050A |
+| C8 | 1 | 0.75pF ± 0.1pF ceramic capacitor (0402) Murata GRM36COGR75B050A |
+| C10 | 1 | 7pF ± 0.1pF ceramic capacitor (0402) Murata GRM36COG070B050A |
+| C11 , C18 , C19 , C20, C26 , C28, C33 | 7 | 1000pF ± 10% ceramic capacitors (0402) Murata GRM36X7R102050A |
+| C12 | 1 | 0 Ω resistor (0402) |
 
 Note:
 
@@ -47,27 +47,27 @@ Components in bold text are on the backside of the PC board.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE     | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX2338EVKIT | -40°C to +85°C | 28 QFN       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2338EVKIT | -40°C to +85°C | 28 QFN |
 
 ## Component List
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                     |
-|------------------------|-------|-----------------------------------------------------------------|
-| C22                    |     1 | 22pF ± 5% ceramic capacitor (0402) Murata GRM36COG220J050A      |
-| C23, C25               |     2 | 4.0pF ± 0.1pF ceramic capacitors (0402) Murata GRM36COG040B050A |
-| C29                    |     1 | 22µF, 10V min tantalum capacitor AVX TAJC226K010                |
-| C30                    |     1 | 15pF ± 5% ceramic capacitor (0603) Murata GRM39COG150J050A      |
-| C31                    |     1 | 4.7pF ± 0.1pF ceramic capacitors (0402) Murata GRM36COG4R7B050  |
-| R1 , R4 , R5 , R6 , R8 |     5 | 1k Ω ± 5% resistors (0402)                                      |
-| R2, R3                 |     2 | 24.3 Ω ± 1% resistors (0402)                                    |
-| R7                     |     1 | 3.3k Ω ± 1% resistor (0402)                                     |
-| R9, R10                |     2 | 0 Ω resistors (0402)                                            |
-| R11                    |     1 | 8.25k Ω ± 5% resistor (0402)                                    |
-| R12, R13               |     2 | Not installed                                                   |
-| R14                    |     1 | 20 Ω ± 1% resistor (0402)                                       |
-| L1                     |     1 | 8.2nH inductor Toko LL1608-FS8N2J                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C22 | 1 | 22pF ± 5% ceramic capacitor (0402) Murata GRM36COG220J050A |
+| C23, C25 | 2 | 4.0pF ± 0.1pF ceramic capacitors (0402) Murata GRM36COG040B050A |
+| C29 | 1 | 22µF, 10V min tantalum capacitor AVX TAJC226K010 |
+| C30 | 1 | 15pF ± 5% ceramic capacitor (0603) Murata GRM39COG150J050A |
+| C31 | 1 | 4.7pF ± 0.1pF ceramic capacitors (0402) Murata GRM36COG4R7B050 |
+| R1 , R4 , R5 , R6 , R8 | 5 | 1k Ω ± 5% resistors (0402) |
+| R2, R3 | 2 | 24.3 Ω ± 1% resistors (0402) |
+| R7 | 1 | 3.3k Ω ± 1% resistor (0402) |
+| R9, R10 | 2 | 0 Ω resistors (0402) |
+| R11 | 1 | 8.25k Ω ± 5% resistor (0402) |
+| R12, R13 | 2 | Not installed |
+| R14 | 1 | 20 Ω ± 1% resistor (0402) |
+| L1 | 1 | 8.2nH inductor Toko LL1608-FS8N2J |
 
 Maxim Integrated Products 1
 
@@ -75,43 +75,43 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## MAX2338 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                           |
-|---------------|-------|-------------------------------------------------------------------------------------------------------|
-| L2, L12       |     2 | 2.7nH inductors Toko LL1608-FS2N7S                                                                    |
-| L3            |     1 | 0 Ω resistor (0603)                                                                                   |
-| L4            |     1 | 2.2nH inductor Toko LL1608-FS2N2S                                                                     |
-| L5            |     1 | 3.9nH inductor Toko LL1608-FS2N9J                                                                     |
-| L6            |     1 | 15nH inductor Toko LL1608-FS15J                                                                       |
-| L7, L8, L11   |     3 | 120nH inductors Toko LL1608-FS15J                                                                     |
-| L10           |     1 | Not installed                                                                                         |
-| T1            |     1 | Balun transformer Toko B5F 458Db-1011                                                                 |
-| U1            |     1 | MAX2338EGI 44-pin QFN NOTE: U1 HASAN EXPOSED PADDLEWHICHIS SOLDERED TOTHE CIRCUIT BOARD GROUND PLANE. |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L2, L12 | 2 | 2.7nH inductors Toko LL1608-FS2N7S |
+| L3 | 1 | 0 Ω resistor (0603) |
+| L4 | 1 | 2.2nH inductor Toko LL1608-FS2N2S |
+| L5 | 1 | 3.9nH inductor Toko LL1608-FS2N9J |
+| L6 | 1 | 15nH inductor Toko LL1608-FS15J |
+| L7, L8, L11 | 3 | 120nH inductors Toko LL1608-FS15J |
+| L10 | 1 | Not installed |
+| T1 | 1 | Balun transformer Toko B5F 458Db-1011 |
+| U1 | 1 | MAX2338EGI 44-pin QFN NOTE: U1 HASAN EXPOSED PADDLEWHICHIS SOLDERED TOTHE CIRCUIT BOARD GROUND PLANE. |
 
 ## Component List (continued)
 
-| DESIGNATION                                                  |   QTY | DESCRIPTION                                        |
-|--------------------------------------------------------------|-------|----------------------------------------------------|
-| JU2                                                          |     1 | 20 Ω ± 1% resistor (0603)                          |
-| JU6, JU8, JU10                                               |     3 | 1 ✕ 2 headers (0.1 inch centers)                   |
-| JU1, JU3, JU4, JU5, JU7                                      |     5 | 1 ✕ 3 headers (0.1 inch centers)                   |
-| JU1, JU3, JU4, JU5, JU6, JU7, JU8, JU10                      |     8 | Shunts                                             |
-| PMIXIN, CMIXIN, CLOOUT                                       |     3 | SMA connectors ( PC mount ) Johnson 142-0701-201   |
-| CLNAOUT, IFOUT, PLNAOUT, PLNAIN, CLNAIN, LOIN, PLOOUT, FMOUT |     8 | SMA connectors ( edge mount ) Johnson 142-0701-801 |
-| VCC, GND                                                     |     2 | Test points                                        |
-| None                                                         |     1 | MAX2338 data sheet                                 |
-| None                                                         |     1 | MAX2338 EV kit data sheet                          |
-| None                                                         |     1 | MAX2338 Rev A EV kit circuit board                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU2 | 1 | 20 Ω ± 1% resistor (0603) |
+| JU6, JU8, JU10 | 3 | 1 ✕ 2 headers (0.1 inch centers) |
+| JU1, JU3, JU4, JU5, JU7 | 5 | 1 ✕ 3 headers (0.1 inch centers) |
+| JU1, JU3, JU4, JU5, JU6, JU7, JU8, JU10 | 8 | Shunts |
+| PMIXIN, CMIXIN, CLOOUT | 3 | SMA connectors ( PC mount ) Johnson 142-0701-201 |
+| CLNAOUT, IFOUT, PLNAOUT, PLNAIN, CLNAIN, LOIN, PLOOUT, FMOUT | 8 | SMA connectors ( edge mount ) Johnson 142-0701-801 |
+| VCC, GND | 2 | Test points |
+| None | 1 | MAX2338 data sheet |
+| None | 1 | MAX2338 EV kit data sheet |
+| None | 1 | MAX2338 Rev A EV kit circuit board |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Recommended Test Equipment
 
-| Power Supply                  | Capable of providing at least 100mA at +2.7V to +3.3V.                                                 |
-|-------------------------------|--------------------------------------------------------------------------------------------------------|
-| RF Signal Generators (2)      | HP 8648C or equivalent, capable of delivering -50dBm to -10dBm of output power from 800MHz to 2500MHz. |
-| Network Analyzer              | HP8753 or equivalent, covering the MAX2338 operating frequency range.                                  |
-| Spectrum Analyzer             | HP8561E or equivalent, covering MAX2338 operating frequency range.                                     |
-| Cables (50 Ω )                | Three 50 Ω cables with SMA connectors.                                                                 |
-| Ammeter (optional)            | For measuring supply current.                                                                          |
-| Noise Figure Meter (optional) | HP8970B or equivalent, for measuring the noise figure of the LNA and downconverters.                   |
+| Power Supply | Capable of providing at least 100mA at +2.7V to +3.3V. |
+| - | - |
+| RF Signal Generators (2) | HP 8648C or equivalent, capable of delivering -50dBm to -10dBm of output power from 800MHz to 2500MHz. |
+| Network Analyzer | HP8753 or equivalent, covering the MAX2338 operating frequency range. |
+| Spectrum Analyzer | HP8561E or equivalent, covering MAX2338 operating frequency range. |
+| Cables (50 Ω ) | Three 50 Ω cables with SMA connectors. |
+| Ammeter (optional) | For measuring supply current. |
+| Noise Figure Meter (optional) | HP8970B or equivalent, for measuring the noise figure of the LNA and downconverters. |
 
 ## Quick Start
 

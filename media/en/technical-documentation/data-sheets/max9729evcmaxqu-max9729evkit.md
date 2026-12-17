@@ -30,49 +30,49 @@ SMBus is a trademark of Intel Corp. Windows is a registered trademark of Microso
 
 ## Ordering Information
 
-| PART              | TEMP RANGE    | IC PACKAGE                           | COMMAND MODULE   |
-|-------------------|---------------|--------------------------------------|------------------|
-| MAX9729EVKIT +    | 0°C to +70°C* | 28 Thin QFN-EP † (5mm x 5mm x 0.8mm) | Not included     |
-| MAX9729EVCMAXQU + | 0°C to +70°C* | 28 Thin QFN-EP † (5mm x 5mm x 0.8mm) | CMAXQUSB+        |
+| PART | TEMP RANGE | IC PACKAGE | COMMAND MODULE |
+| - | - | - | - |
+| MAX9729EVKIT + | 0°C to +70°C* | 28 Thin QFN-EP † (5mm x 5mm x 0.8mm) | Not included |
+| MAX9729EVCMAXQU + | 0°C to +70°C* | 28 Thin QFN-EP † (5mm x 5mm x 0.8mm) | CMAXQUSB+ |
 
 Note: The Maxim CMAXQUSB+ command module is required when using the MAX9729 EV kit software.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                           |
-|---------------|-------|---------------------------------------------------------------------------------------|
-| C14           |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104K TDK C1608X7R1C104K |
-| J1            |     1 | 2 x 10 right-angle receptacle                                                         |
-| JU1, JU2, JU3 |     3 | 3-pin headers                                                                         |
-| OUT           |     1 | 3.5mm stereo headphone jack                                                           |
-| R1, R3        |     2 | 47k Ω ±5% resistors (0603)                                                            |
-| R2, R4        |     2 | 22k Ω ±5% resistors (0603)                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C14 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104K TDK C1608X7R1C104K |
+| J1 | 1 | 2 x 10 right-angle receptacle |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| OUT | 1 | 3.5mm stereo headphone jack |
+| R1, R3 | 2 | 47k Ω ±5% resistors (0603) |
+| R2, R4 | 2 | 22k Ω ±5% resistors (0603) |
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                     |
-|--------------------|-------|-------------------------------------------------------------------------------------------------|
-| C1-C5, C8, C10-C13 |    10 | 1.0µF ±10%, 10V X7R ceramic capacitors (0603) Taiyo Yuden LMK107BJ105KA Murata GRM188R71A105K   |
-| C6, C7             |     2 | 0.068µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C683K Taiyo Yuden EMK107BJ683KA |
-| C9                 |     1 | 10µF ±10%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ106KD Murata GRM219R60J106K    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C5, C8, C10-C13 | 10 | 1.0µF ±10%, 10V X7R ceramic capacitors (0603) Taiyo Yuden LMK107BJ105KA Murata GRM188R71A105K |
+| C6, C7 | 2 | 0.068µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C683K Taiyo Yuden EMK107BJ683KA |
+| C9 | 1 | 10µF ±10%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ106KD Murata GRM219R60J106K |
 
 ## MAX9729 Evaluation Kit/Evaluation System
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                         |
-|---------------|-------|---------------------------------------------------------------------------------------------------------------------|
-| R5, R6        |     0 | Not installed, resistors (0603)                                                                                     |
-| SCL, SDA      |     0 | Not installed, test points                                                                                          |
-| U1            |     1 | Stereo headphone amplifier with BassMax, volume control, and input mux MAX9729ETI+ (28-pin TQFN, 5mm x 5mm x 0.8mm) |
-| -             |     3 | Shunts                                                                                                              |
-| -             |     1 | PCB: MAX9729 Evaluation Kit+                                                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R5, R6 | 0 | Not installed, resistors (0603) |
+| SCL, SDA | 0 | Not installed, test points |
+| U1 | 1 | Stereo headphone amplifier with BassMax, volume control, and input mux MAX9729ETI+ (28-pin TQFN, 5mm x 5mm x 0.8mm) |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX9729 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com        |
-| Taiyo Yuden           | 408-573-4150 | www.t-yuden.com       |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Taiyo Yuden | 408-573-4150 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9729 when contacting these component suppliers.
 
@@ -202,10 +202,10 @@ The MAX9729's beep enable function enables/disables the BEEP signal's path to th
 
 Table 1. Jumper JU1 Functions
 
-| SHUNT POSITION   | BEEP_EN PIN      | BEEP FUNCTION   |
-|------------------|------------------|-----------------|
-| 1-2              | Connected to VDD | Enabled         |
-| 2-3*             | Connected to GND | Disabled        |
+| SHUNT POSITION | BEEP_EN PIN | BEEP FUNCTION |
+| - | - | - |
+| 1-2 | Connected to VDD | Enabled |
+| 2-3* | Connected to GND | Disabled |
 
 ## Bass Boost Configuration
 
@@ -219,10 +219,10 @@ The MAX9729 can also be placed in a low-power shutdown mode through jumper JU2 (
 
 Table 2. Jumper JU2 Functions
 
-| SHUNT POSITION   | SHDN PIN         | MAX9729 OUTPUT   |
-|------------------|------------------|------------------|
-| 1-2*             | Connected to VDD | Enabled          |
-| 2-3              | Connected to GND | Disabled         |
+| SHUNT POSITION | SHDN PIN | MAX9729 OUTPUT |
+| - | - | - |
+| 1-2* | Connected to VDD | Enabled |
+| 2-3 | Connected to GND | Disabled |
 
 ## I 2 C Slave Address Selection
 
@@ -230,10 +230,10 @@ The MAX9729 is programmable to one of two I 2 C slave addresses through jumper J
 
 Table 3. Jumper JU3 Functions
 
-| SHUNT POSITION   | ADD PIN          | ADDRESS   |
-|------------------|------------------|-----------|
-| 1-2              | Connected to VDD | 0xA2      |
-| 2-3*             | Connected to GND | 0xA0      |
+| SHUNT POSITION | ADD PIN | ADDRESS |
+| - | - | - |
+| 1-2 | Connected to VDD | 0xA2 |
+| 2-3* | Connected to GND | 0xA0 |
 
 *Default position.
 

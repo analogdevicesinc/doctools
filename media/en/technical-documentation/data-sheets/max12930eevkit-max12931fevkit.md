@@ -11,13 +11,13 @@ The  MAX1293XEVKIT#  comes  with  U1  populated  and supports the following digi
 
 ## Table 1. EV Kit Options
 
-| EVKIT PART #     | TARGET DEVICE   | PACKAGE TYPE       | COMMENT                   |
-|------------------|-----------------|--------------------|---------------------------|
-| MAX12930FEVKIT#  | MAX12930FASA+   | 8-SOIC Narrow-Body | 2 channel, 2/0,150Mbps IC |
-| MAX12930EEVKIT#  | MAX12930EASA+   | 8-SOIC Narrow-Body | 2 channel, 2/0, 25Mbps IC |
-| MAX12931FEVKIT#  | MAX12931FASA+   | 8-SOIC Narrow-Body | 2 channel, 1/1,150Mbps IC |
-| MAX12931EEVKIT#  | MAX12931EASA+   | 8-SOIC Narrow-Body | 2 channel, 1/1, 25Mbps IC |
-| MAX12931BWEVKIT# | MAX12931BAWE+   | 16-SOIC Wide-Body  | 2 channel, 1/1, 25Mbps IC |
+| EVKIT PART # | TARGET DEVICE | PACKAGE TYPE | COMMENT |
+| - | - | - | - |
+| MAX12930FEVKIT# | MAX12930FASA+ | 8-SOIC Narrow-Body | 2 channel, 2/0,150Mbps IC |
+| MAX12930EEVKIT# | MAX12930EASA+ | 8-SOIC Narrow-Body | 2 channel, 2/0, 25Mbps IC |
+| MAX12931FEVKIT# | MAX12931FASA+ | 8-SOIC Narrow-Body | 2 channel, 1/1,150Mbps IC |
+| MAX12931EEVKIT# | MAX12931EASA+ | 8-SOIC Narrow-Body | 2 channel, 1/1, 25Mbps IC |
+| MAX12931BWEVKIT# | MAX12931BAWE+ | 16-SOIC Wide-Body | 2 channel, 1/1, 25Mbps IC |
 
 <!-- image -->
 
@@ -63,39 +63,39 @@ The MAX12930xS, MAX12931xS, and MAX12931BW EV kits are fully assembled and ready
 
 ## Table 2. MAX12930xS, MAX12931xS, and MAX12931BW Board Connectors and Shunt Positions
 
-| CONNECTOR   | SHUNT POSITION   | DESCIPTION                                         |
-|-------------|------------------|----------------------------------------------------|
-| J1          | 1                | Test point or input header for V DDA               |
-| J1          | 2                | Test point or input header for I/O; same as J2 SMA |
-| J1          | 3                | Test point or input header for I/O; same as J3 SMA |
-| J1          | 4                | Test point or input header for GNDA                |
-| J2 (SMA)    | n/a              | I/O on side A                                      |
-| J3 (SMA)    | n/a              | I/O on side A                                      |
-| J4          | Open             | Use ampere meter to measure current of side A      |
-| J4          | 1-2*             | Connect power supply to V DDA                      |
-| J5          | Open             | Use ampere meter to measure current of side B      |
-| J5          | 1-2*             | Connect power supply to V DDB                      |
-| J6 (SMA)    | n/a              | I/O on side B                                      |
-| J7 (SMA)    | n/a              | I/O on side B                                      |
-| J8          | 1                | Test point or input header for V DDB               |
-| J8          | 2                | Test point or input header for I/O; same as J6 SMA |
-| J8          | 3                | Test point or input header for I/O; same as J7 SMA |
-| J8          | 4                | Test point or input header for GNDB                |
+| CONNECTOR | SHUNT POSITION | DESCIPTION |
+| - | - | - |
+| J1 | 1 | Test point or input header for V DDA |
+| J1 | 2 | Test point or input header for I/O; same as J2 SMA |
+| J1 | 3 | Test point or input header for I/O; same as J3 SMA |
+| J1 | 4 | Test point or input header for GNDA |
+| J2 (SMA) | n/a | I/O on side A |
+| J3 (SMA) | n/a | I/O on side A |
+| J4 | Open | Use ampere meter to measure current of side A |
+| J4 | 1-2* | Connect power supply to V DDA |
+| J5 | Open | Use ampere meter to measure current of side B |
+| J5 | 1-2* | Connect power supply to V DDB |
+| J6 (SMA) | n/a | I/O on side B |
+| J7 (SMA) | n/a | I/O on side B |
+| J8 | 1 | Test point or input header for V DDB |
+| J8 | 2 | Test point or input header for I/O; same as J6 SMA |
+| J8 | 3 | Test point or input header for I/O; same as J7 SMA |
+| J8 | 4 | Test point or input header for GNDB |
 
 *Default configuration
 
 ## Table 3. MAX12930xS, MAX12931xS, and MAX12931BW Test Points
 
-| TEST POINT   | DESCIPTION                     |
-|--------------|--------------------------------|
-| TP1          | Test point for V DDA           |
-| TP1A         | Test point for SMAconnector J2 |
-| TP1B         | Test point for SMAconnector J6 |
-| TP2, TP3     | Test point for GNDA            |
-| TP2A         | Test point for SMAconnector J3 |
-| TP2B         | Test point for SMAconnector J7 |
-| TP4, TP5     | Test point for GNDB            |
-| TP6          | Test point for V DDB           |
+| TEST POINT | DESCIPTION |
+| - | - |
+| TP1 | Test point for V DDA |
+| TP1A | Test point for SMAconnector J2 |
+| TP1B | Test point for SMAconnector J6 |
+| TP2, TP3 | Test point for GNDA |
+| TP2A | Test point for SMAconnector J3 |
+| TP2B | Test point for SMAconnector J7 |
+| TP4, TP5 | Test point for GNDB |
+| TP6 | Test point for V DDB |
 
 │
 
@@ -133,12 +133,12 @@ Figure 3. Typical Application Diagram
 
 ## Ordering Information
 
-| PART             | TYPE                                |
-|------------------|-------------------------------------|
-| MAX12930FEVKIT#  | EV Kit with installed MAX12930FASA+ |
-| MAX12930EEVKIT#  | EV Kit with installed MAX12930EASA+ |
-| MAX12931FEVKIT#  | EV Kit with installed MAX12931FASA+ |
-| MAX12931EEVKIT#  | EV Kit with installed MAX12931EASA+ |
+| PART | TYPE |
+| - | - |
+| MAX12930FEVKIT# | EV Kit with installed MAX12930FASA+ |
+| MAX12930EEVKIT# | EV Kit with installed MAX12930EASA+ |
+| MAX12931FEVKIT# | EV Kit with installed MAX12931FASA+ |
+| MAX12931EEVKIT# | EV Kit with installed MAX12931EASA+ |
 | MAX12931BWEVKIT# | EV Kit with installed MAX12931BAWE+ |
 
 │
@@ -237,11 +237,11 @@ MAX12931BW EV Kit -Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                            | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 6/16            | Initial release                                                                                                                                                                                                        | -               |
-|                 1 | 6/17            | Updated General Description , Features , Table 1, Required Equipment , Procedure , Table 2, Table 3, Detailed Description of Hardware , Component Information , PCB Layout , and Schematics , and Ordering Information | 1, 3-18         |
-|                 2 | 11/20           | Removed future part designation from MAX12930EEVKIT#, MAX12931FEVKIT#, MAX12931EEVKIT# in the Ordering Information                                                                                                     | 4               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/16 | Initial release | - |
+| 1 | 6/17 | Updated General Description , Features , Table 1, Required Equipment , Procedure , Table 2, Table 3, Detailed Description of Hardware , Component Information , PCB Layout , and Schematics , and Ordering Information | 1, 3-18 |
+| 2 | 11/20 | Removed future part designation from MAX12930EEVKIT#, MAX12931FEVKIT#, MAX12931EEVKIT# in the Ordering Information | 4 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

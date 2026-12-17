@@ -5,14 +5,14 @@ The MAX9985 evaluation kit (EV kit) simplifies the evaluation of the MAX9985 dua
 
 This  document provides a component list for the EV kit, a list of equipment required to evaluate the device, a straightforward test procedure to verify functionality, a description of the EV kit circuit, the circuit schematic,  and  artwork  for  each  layer  of  the  printed-circuit board (PCB).
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                                           |
-|------------------------------|-------|-----------------------------------------------------------------------|
-| C1, C2, C7, C8               |     4 | 39pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H390J     |
-| C3, C6                       |     2 | 0.033µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E333K |
-| C4, C5                       |     0 | Not installed, capacitors                                             |
-| C9, C13, C15, C17, C18       |     5 | 0.01µF ±10%, 25V X7R ceramic capacitors (0402) Murata GRM155R71E103K  |
-| C10, C11, C12, C19, C20, C21 |     6 | 150pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H151J    |
-| C14, C16                     |     2 | 82pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H820J     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C7, C8 | 4 | 39pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H390J |
+| C3, C6 | 2 | 0.033µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E333K |
+| C4, C5 | 0 | Not installed, capacitors |
+| C9, C13, C15, C17, C18 | 5 | 0.01µF ±10%, 25V X7R ceramic capacitors (0402) Murata GRM155R71E103K |
+| C10, C11, C12, C19, C20, C21 | 6 | 150pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H151J |
+| C14, C16 | 2 | 82pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H820J |
 
 cdma2000 is a registered trademark of Telecommunications Industry Association.
 
@@ -39,8 +39,8 @@ iDEN is a registered trademark of Motorola, Inc.
 
 ## Ordering Information
 
-| PART          | TEMP RANGE     | IC PACKAGE      |
-|---------------|----------------|-----------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX9985EVKIT# | -40°C to +85°C | 36 Thin QFN-EP* |
 
 #Denotes an RoHS-compliant EV kit.
@@ -49,41 +49,41 @@ iDEN is a registered trademark of Motorola, Inc.
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                             |
-|----------------|-------|-------------------------------------------------------------------------|
-| J1-J6          |     6 | PCB edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
-| L1, L2, L4, L5 |     4 | 560nH ±5% wire-wound inductors (0805) Coilcraft 0805CS-561XJLC          |
-| L3, L6         |     2 | 30nH ±5% wire-wound inductors (0603) Coilcraft 0603CS-30NXJLW           |
-| R1, R4         |     2 | 1.07k Ω ±1% resistors (0402)                                            |
-| R2, R5         |     2 | 1.1k Ω ±1% resistors (0402)                                             |
-| R3, R6         |     2 | 0 Ω resistors (1206)                                                    |
-| R7             |     1 | 47k Ω ±5% resistor (0603)                                               |
-| T1, T2         |     2 | 4:1 transformers (200:50) Mini-Circuits TC4-1W-7A+                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1-J6 | 6 | PCB edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
+| L1, L2, L4, L5 | 4 | 560nH ±5% wire-wound inductors (0805) Coilcraft 0805CS-561XJLC |
+| L3, L6 | 2 | 30nH ±5% wire-wound inductors (0603) Coilcraft 0603CS-30NXJLW |
+| R1, R4 | 2 | 1.07k Ω ±1% resistors (0402) |
+| R2, R5 | 2 | 1.1k Ω ±1% resistors (0402) |
+| R3, R6 | 2 | 0 Ω resistors (1206) |
+| R7 | 1 | 47k Ω ±5% resistor (0603) |
+| T1, T2 | 2 | 4:1 transformers (200:50) Mini-Circuits TC4-1W-7A+ |
 
 ## MAX9985 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                               |
-|---------------|-------|-----------------------------------------------------------|
-| TP1           |     1 | Large test point (red) for 0.062inPCB Mouser 151-107-RC   |
-| TP2           |     1 | Large test point (black) for 0.062inPCB Mouser 151-103-RC |
-| TP3           |     1 | Large test point (white) for 0.062inPCB Mouser 151-101-RC |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| TP1 | 1 | Large test point (red) for 0.062inPCB Mouser 151-107-RC |
+| TP2 | 1 | Large test point (black) for 0.062inPCB Mouser 151-103-RC |
+| TP3 | 1 | Large test point (white) for 0.062inPCB Mouser 151-101-RC |
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                                                                              |
-|---------------|-------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| U1            |     1 | MAX9985ETX+ (36-pin thin QFN-EP, 6mm x 6mm) Note: U1 has an exposed paddle conductor, which requires it to be solder-attached to a grounded pad on the PCB to ensure a proper electrical/thermal design. |
-| -             |     1 | PCB: MAX9985 Evaluation Kit#                                                                                                                                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | MAX9985ETX+ (36-pin thin QFN-EP, 6mm x 6mm) Note: U1 has an exposed paddle conductor, which requires it to be solder-attached to a grounded pad on the PCB to ensure a proper electrical/thermal design. |
+| - | 1 | PCB: MAX9985 Evaluation Kit# |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE                   |
-|-----------------------|--------------|---------------------------|
-| Coilcraft, Inc.       | 800-322-2645 | www.coilcraft.com         |
-| Digi-Key Corp.        | 800-344-4539 | www.digikey.com           |
-| Johnson Components    | 507-833-8822 | www.johnsoncomponents.com |
-| Mini-Circuits         | 718-934-4500 | www.minicircuits.com      |
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com            |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft, Inc. | 800-322-2645 | www.coilcraft.com |
+| Digi-Key Corp. | 800-344-4539 | www.digikey.com |
+| Johnson Components | 507-833-8822 | www.johnsoncomponents.com |
+| Mini-Circuits | 718-934-4500 | www.minicircuits.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
 
 Note: Indicate that you are using the MAX9985 when contacting these component suppliers.
 

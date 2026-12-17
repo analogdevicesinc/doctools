@@ -11,16 +11,16 @@ The  MAX3785UTT  evaluation  board  and  kit  (EV  kit) simplifies  evaluation  
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                |
-|---------------|-------|------------------------------------------------------------|
-| C2,C3         |     2 | 0.1 µ F, 10V minimum, 10% Ceramic Capacitor (0402)         |
-| C1            |     1 | 33 µ F Tantalum Capacitor +/-10% B CASE AVX TAJB336M010R   |
-| L1            |     1 | 4.7 µ H Coilcraft 1008CT-040XJBC                           |
-| J3-8          |     6 | SMA Connector EDGE MOUNT (TAB CONTACT)JOHNSON 142-0701-851 |
-| J1-J2         |     2 | Test Point Digi-Key 5000K-ND                               |
-| U1            |     1 | MAX3785UTT                                                 |
-|               |     1 | MAX3785UTT REV A Evaluation Circuit Board                  |
-|               |     1 | MAX3785UTT DATA SHEET                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C2,C3 | 2 | 0.1 µ F, 10V minimum, 10% Ceramic Capacitor (0402) |
+| C1 | 1 | 33 µ F Tantalum Capacitor +/-10% B CASE AVX TAJB336M010R |
+| L1 | 1 | 4.7 µ H Coilcraft 1008CT-040XJBC |
+| J3-8 | 6 | SMA Connector EDGE MOUNT (TAB CONTACT)JOHNSON 142-0701-851 |
+| J1-J2 | 2 | Test Point Digi-Key 5000K-ND |
+| U1 | 1 | MAX3785UTT |
+|  | 1 | MAX3785UTT REV A Evaluation Circuit Board |
+|  | 1 | MAX3785UTT DATA SHEET |
 
 Features
 
@@ -30,17 +30,17 @@ Features
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_ Ordering Information
 
-| PART TEMP. RANGE IC PACKAGE                |
-|--------------------------------------------|
+| PART TEMP. RANGE IC PACKAGE |
+| - |
 | MAX3785UTTEVKIT -40 ° C to +85 ° C 16 TDFN |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-444-2863 | 843-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Murata     | 415-964-6321 | 415-964-8165 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-444-2863 | 843-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Murata | 415-964-6321 | 415-964-8165 |
 
 Note:  Please  indicate  that  you  are  using  the  MAX3785 when ordering from these suppliers.
 

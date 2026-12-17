@@ -7,25 +7,25 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| AVX        | 843-946-0238 | www.avxcorp.com       |
-| TDK        | 847-803-6100 | www.component.tdk.com |
-| TOKO       | 847-297-0070 | www.tokoam.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX | 843-946-0238 | www.avxcorp.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| TOKO | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX9776 when contacting these component suppliers.
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                                        |
-|-----------------------------|-------|--------------------------------------------------------------------|
-| C1-C6                       |     6 | 100pF ±5%, 10V C0G ceramic capacitors (0603) TDK C1608C0G1H101K    |
-| C11                         |     1 | 0.01µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1H103J   |
-| C12, C28, C29, C41-C48, C58 |    12 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104J   |
-| C13-C23, C49, C50           |    13 | 1.0µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105M   |
-| C24, C25                    |     2 | 33µF ±10%, 10V tantalum capacitors (C-case) AVX TAJC336K010R       |
-| C26                         |     1 | 0.47µF ±10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1C474K   |
-| C32, C33                    |     2 | 0.033µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1H333K |
-| C36, C37                    |     0 | Not installed (0603)                                               |
-| C40                         |     1 | 3300pF ±10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1H332K   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C6 | 6 | 100pF ±5%, 10V C0G ceramic capacitors (0603) TDK C1608C0G1H101K |
+| C11 | 1 | 0.01µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1H103J |
+| C12, C28, C29, C41-C48, C58 | 12 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104J |
+| C13-C23, C49, C50 | 13 | 1.0µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105M |
+| C24, C25 | 2 | 33µF ±10%, 10V tantalum capacitors (C-case) AVX TAJC336K010R |
+| C26 | 1 | 0.47µF ±10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1C474K |
+| C32, C33 | 2 | 0.033µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1H333K |
+| C36, C37 | 0 | Not installed (0603) |
+| C40 | 1 | 3300pF ±10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1H332K |
 
 <!-- image -->
 
@@ -41,29 +41,29 @@ Note: Indicate that you are using the MAX9776 when contacting these component su
 
 ## Ordering Information
 
-| PART          | TYPE   | INTERFACE     |
-|---------------|--------|---------------|
+| PART | TYPE | INTERFACE |
+| - | - | - |
 | MAX9776EVKIT+ | EV kit | USB interface |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| C51, C52, C53 |     3 | 10µF ±10%, 16V X5R ceramic capacitors (1206) TDK C3216X5R1C106M |
-| C54, C55      |     2 | 22pF ±5%, 10V C0G ceramic capacitors (0603) TDK C1608C0G1H220J  |
-| C56, C57      |     2 | 10pF ±5%, 10V C0G ceramic capacitors (0603) TDK C1608C0G1H100J  |
-| D1            |     1 | Green LED (0603)                                                |
-| D2            |     0 | Not installed (0603)                                            |
-| D3            |     1 | Red LED (0603)                                                  |
-| FB1-FB6, FB13 |     7 | 0 Ω resistors (0603)                                            |
-| FB7, FB8      |     2 | 0 Ω resistors (1206)                                            |
-| FB11, FB12    |     2 | Ferrite beads, 3A (1206)                                        |
-| HPJK          |     1 | 3.5mm surface-mount stereo headphone jack                       |
-| J1            |     1 | USB series 'B' right-angle PC mount receptacle                  |
-| J2            |     0 | Not installed                                                   |
-| JU1-JU5       |     5 | 2-pin single-row headers                                        |
-| JU6           |     1 | 3-pin single-row header                                         |
-| L1, L2        |     2 | 33µH ±20%, 1.4A inductors TOKO B1000AS-330M                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C51, C52, C53 | 3 | 10µF ±10%, 16V X5R ceramic capacitors (1206) TDK C3216X5R1C106M |
+| C54, C55 | 2 | 22pF ±5%, 10V C0G ceramic capacitors (0603) TDK C1608C0G1H220J |
+| C56, C57 | 2 | 10pF ±5%, 10V C0G ceramic capacitors (0603) TDK C1608C0G1H100J |
+| D1 | 1 | Green LED (0603) |
+| D2 | 0 | Not installed (0603) |
+| D3 | 1 | Red LED (0603) |
+| FB1-FB6, FB13 | 7 | 0 Ω resistors (0603) |
+| FB7, FB8 | 2 | 0 Ω resistors (1206) |
+| FB11, FB12 | 2 | Ferrite beads, 3A (1206) |
+| HPJK | 1 | 3.5mm surface-mount stereo headphone jack |
+| J1 | 1 | USB series 'B' right-angle PC mount receptacle |
+| J2 | 0 | Not installed |
+| JU1-JU5 | 5 | 2-pin single-row headers |
+| JU6 | 1 | 3-pin single-row header |
+| L1, L2 | 2 | 33µH ±20%, 1.4A inductors TOKO B1000AS-330M |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products 1
 
@@ -73,29 +73,29 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                              |
-|---------------|-------|------------------------------------------|
-| R1, R2, R18   |     0 | Not installed, resistors                 |
-| R3, R4        |     2 | 22 Ω ±5% resistors (0603)                |
-| R7-R10        |     4 | 27 Ω ±5% resistors (0603)                |
-| R11           |     1 | 220 Ω ±5% resistor (0603)                |
-| R12           |     1 | 470 Ω ±5% resistor (0603)                |
-| R13, R14, R15 |     3 | 1.5k Ω ±5% resistors (0603)              |
-| R16           |     1 | 2.2k Ω ±5% resistor (0603)               |
-| R17           |     1 | 10k Ω ±5% resistor (0603)                |
-| R19           |     1 | 1k Ω ±5% resistor (0603)                 |
-| U1            |     1 | MAX9776ETJ+ (32 TQFN, 5mm x 5mm x 0.8mm) |
-| U2            |     1 | MAXQ2000-RAX+ (68-pin QFN-EP)            |
-| U3            |     1 | 93C46 type 3-wire EEPROM (8-pin SO)      |
-| U4            |     1 | FTDI FT232BL (TQFP-32L, 7mm x 7mm)       |
-| U5            |     1 | MAX8511EXK33+T (SC70-5)                  |
-| U6            |     1 | MAX8511EXK25+T (SC70-5)                  |
-| Y1            |     1 | 16MHz crystal                            |
-| Y2            |     1 | 6MHz crystal                             |
-| Y3            |     0 | Not installed                            |
-| -             |     6 | Shunts                                   |
-| -             |     1 | PCB: MAX9776 Evaluation Kit+             |
-| -             |     1 | USB high-speed A-to-B cable (1.5m)       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R2, R18 | 0 | Not installed, resistors |
+| R3, R4 | 2 | 22 Ω ±5% resistors (0603) |
+| R7-R10 | 4 | 27 Ω ±5% resistors (0603) |
+| R11 | 1 | 220 Ω ±5% resistor (0603) |
+| R12 | 1 | 470 Ω ±5% resistor (0603) |
+| R13, R14, R15 | 3 | 1.5k Ω ±5% resistors (0603) |
+| R16 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R17 | 1 | 10k Ω ±5% resistor (0603) |
+| R19 | 1 | 1k Ω ±5% resistor (0603) |
+| U1 | 1 | MAX9776ETJ+ (32 TQFN, 5mm x 5mm x 0.8mm) |
+| U2 | 1 | MAXQ2000-RAX+ (68-pin QFN-EP) |
+| U3 | 1 | 93C46 type 3-wire EEPROM (8-pin SO) |
+| U4 | 1 | FTDI FT232BL (TQFP-32L, 7mm x 7mm) |
+| U5 | 1 | MAX8511EXK33+T (SC70-5) |
+| U6 | 1 | MAX8511EXK25+T (SC70-5) |
+| Y1 | 1 | 16MHz crystal |
+| Y2 | 1 | 6MHz crystal |
+| Y3 | 0 | Not installed |
+| - | 6 | Shunts |
+| - | 1 | PCB: MAX9776 Evaluation Kit+ |
+| - | 1 | USB high-speed A-to-B cable (1.5m) |
 
 ## Quick Start
 
@@ -241,10 +241,10 @@ Jumper JU6 controls the hardware shutdown function of  the  MAX9776 EV kit. This
 
 ## Table 1. Hardware Shutdown Selection (JU6)
 
-| POSITION   | FUNCTION         |
-|------------|------------------|
-| 1-2*       | Normal operation |
-| 2-3        | Power-down mode  |
+| POSITION | FUNCTION |
+| - | - |
+| 1-2* | Normal operation |
+| 2-3 | Power-down mode |
 
 ## User-Supplied I 2 C Interface
 

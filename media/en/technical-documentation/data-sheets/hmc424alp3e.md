@@ -35,37 +35,37 @@ The HMC424ALP3E comes in a RoHS compliant, compact, 3 mm × 3 mm, 16-lead lead f
 
 ## [HMC424ALP3E](https://www.analog.com/hmc424alp3e?doc=hmc424alp3e.pdf)
 
-| TABLE OF CONTENTS Features .............................................................................................. 1                                                            | Insertion Loss, Return Loss, State Error, Step Error, and                                                                                   |
-|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
-| Applications....................................................................................... 1                                                                                  | Relative Phase ................................................................................6                                            |
-| Functional Block Diagram .............................................................. 1                                                                                              | Input Power Compression and Third-Order Intercept............8                                                                              |
-| General Description......................................................................... 1                                                                                         | Theory of Operation ...................................................................... 10                                               |
-| Revision History ............................................................................... 2                                                                                     | Power Supply............................................................................... 10                                              |
-| Specifications..................................................................................... 3                                                                                  | RF Input and Output ................................................................. 10                                                    |
-| Absolute Maximum Ratings............................................................ 4                                                                                                 | Applications Information.............................................................. 11                                                   |
-| Thermal Resistance...................................................................... 4                                                                                             | Evaluation Board........................................................................ 11                                                 |
-| ESD Caution.................................................................................. 4                                                                                        | Outline Dimensions....................................................................... 13                                                |
-| Pin Configuration and Function Descriptions............................. 5                                                                                                             | Ordering Guide .......................................................................... 13                                                |
-| Interface Schematics..................................................................... 5                                                                                            |                                                                                                                                             |
-| Typical Performance Characteristics ............................................. 6                                                                                                    |                                                                                                                                             |
-| REVISION HISTORY                                                                                                                                                                       |                                                                                                                                             |
-| 9 /2020-Rev. 00.1113 to Rev.A                                                                                                                                                          | Added Figure 13 and Figure 14 .......................................................7                                                      |
-| This Hittite Microwave Products data sheet has been reformatted to                                                                                                                     | Changes to Figure 15 and Figure 16 ...............................................7 Added Input Power Compression and Third-Order Intercept |
-| meet the styles and standards of Analog Devices, Inc.                                                                                                                                  | Section.................................................................................................8                                   |
-| Changed N/C to NIC....................................................Throughout                                                                                                       | Added Figure 17 to Figure 22 ..........................................................8                                                    |
-| Changes to Title, Features Section, Applications Section, and                                                                                                                          | Added Figure 23 to Figure 28 ..........................................................9                                                    |
-| General Description Section........................................................... 1                                                                                               | Added Theory of Operation Section, Power Supply Section, and                                                                                |
-| Changes to Table 1............................................................................ 3                                                                                       | RF Input and Output Section........................................................ 10                                                      |
-| Deleted Bias Voltage &Current Table and Control Voltage                                                                                                                                | Changes to Figure 29 and Table 5 ................................................ 10                                                        |
-| Table; Renumbered Sequentially .................................................... 3 Changes to Table 2............................................................................ 4 | Added Applications Information Section ................................... 11                                                               |
-| Added Figure 2, Thermal Resistance Section, and Table 3;                                                                                                                               | Changed Evaluation PCBSection to Evaluation Board Section ... 11                                                                            |
-|                                                                                                                                                                                        | Changes to Evaluation Board Section.......................................... 11                                                            |
-| Renumbered Sequentially................................................................ 4                                                                                              | Added Figure 31 ............................................................................. 12                                            |
-| Added Figure 3 and Figure 4........................................................... 5                                                                                               | Changes to Table 6.......................................................................... 12                                             |
-| Deleted GNDInterface Schematic and N/CInterface Schematic... 5                                                                                                                         | Updated Outline Dimensions....................................................... 13                                                        |
-| Changes to Table 4 and Figure 5..................................................... 5                                                                                                 | Changes to Ordering Guide.......................................................... 13                                                      |
-| Added Insertion Loss, Return Loss, State Error, Step Error, and                                                                                                                        |                                                                                                                                             |
-| Changes to Figure 7 to Figure 12.................................................... 6                                                                                                 |                                                                                                                                             |
+| TABLE OF CONTENTS Features .............................................................................................. 1 | Insertion Loss, Return Loss, State Error, Step Error, and |
+| - | - |
+| Applications....................................................................................... 1 | Relative Phase ................................................................................6 |
+| Functional Block Diagram .............................................................. 1 | Input Power Compression and Third-Order Intercept............8 |
+| General Description......................................................................... 1 | Theory of Operation ...................................................................... 10 |
+| Revision History ............................................................................... 2 | Power Supply............................................................................... 10 |
+| Specifications..................................................................................... 3 | RF Input and Output ................................................................. 10 |
+| Absolute Maximum Ratings............................................................ 4 | Applications Information.............................................................. 11 |
+| Thermal Resistance...................................................................... 4 | Evaluation Board........................................................................ 11 |
+| ESD Caution.................................................................................. 4 | Outline Dimensions....................................................................... 13 |
+| Pin Configuration and Function Descriptions............................. 5 | Ordering Guide .......................................................................... 13 |
+| Interface Schematics..................................................................... 5 |  |
+| Typical Performance Characteristics ............................................. 6 |  |
+| REVISION HISTORY |  |
+| 9 /2020-Rev. 00.1113 to Rev.A | Added Figure 13 and Figure 14 .......................................................7 |
+| This Hittite Microwave Products data sheet has been reformatted to | Changes to Figure 15 and Figure 16 ...............................................7 Added Input Power Compression and Third-Order Intercept |
+| meet the styles and standards of Analog Devices, Inc. | Section.................................................................................................8 |
+| Changed N/C to NIC....................................................Throughout | Added Figure 17 to Figure 22 ..........................................................8 |
+| Changes to Title, Features Section, Applications Section, and | Added Figure 23 to Figure 28 ..........................................................9 |
+| General Description Section........................................................... 1 | Added Theory of Operation Section, Power Supply Section, and |
+| Changes to Table 1............................................................................ 3 | RF Input and Output Section........................................................ 10 |
+| Deleted Bias Voltage &Current Table and Control Voltage | Changes to Figure 29 and Table 5 ................................................ 10 |
+| Table; Renumbered Sequentially .................................................... 3 Changes to Table 2............................................................................ 4 | Added Applications Information Section ................................... 11 |
+| Added Figure 2, Thermal Resistance Section, and Table 3; | Changed Evaluation PCBSection to Evaluation Board Section ... 11 |
+|  | Changes to Evaluation Board Section.......................................... 11 |
+| Renumbered Sequentially................................................................ 4 | Added Figure 31 ............................................................................. 12 |
+| Added Figure 3 and Figure 4........................................................... 5 | Changes to Table 6.......................................................................... 12 |
+| Deleted GNDInterface Schematic and N/CInterface Schematic... 5 | Updated Outline Dimensions....................................................... 13 |
+| Changes to Table 4 and Figure 5..................................................... 5 | Changes to Ordering Guide.......................................................... 13 |
+| Added Insertion Loss, Return Loss, State Error, Step Error, and |  |
+| Changes to Figure 7 to Figure 12.................................................... 6 |  |
 
 ## SPECIFICATIONS
 
@@ -73,39 +73,39 @@ Supply voltage (VEE) = -3 V to -5 V , control input voltage (VCTL) = 0 V or VEE,
 
 Table 1.
 
-| Parameter                                    | Symbol          | Test Conditions/Comments                                          | Min                             | Typ   | Max                             | Unit    |
-|----------------------------------------------|-----------------|-------------------------------------------------------------------|---------------------------------|-------|---------------------------------|---------|
-| FREQUENCY RANGE                              |                 |                                                                   | 0.1                             |       | 13.0                            | GHz     |
-| INSERTION LOSS                               | IL              | 0.1 GHz to 4.0 GHz                                                |                                 | 2.8   | 3.3                             | dB      |
-|                                              |                 | 4.0 GHz to 8.0 GHz                                                |                                 | 3.3   | 3.8                             |         |
-|                                              |                 | 8.0 GHz to 13.0 GHz                                               |                                 | 3.9   | 4.4                             | dB      |
-| ATTENUATION                                  |                 | 0.1 GHz to 13.0 GHz                                               |                                 |       |                                 |         |
-| Range                                        |                 | Between minimum and maximum attenuation states                    |                                 | 31.5  |                                 | dB      |
-| Step Size                                    |                 | Between any successive attenuation states                         |                                 | 0.5   |                                 | dB      |
-| Step Error                                   |                 | Between any successive attenuation states                         |                                 | ±0.5  |                                 | dB      |
-| State Error                                  |                 | All attenuation states, referenced to insertion loss state        |                                 |       |                                 |         |
-|                                              |                 | 0.1 GHz to 8.0 GHz                                                | -(0.2 + 4%of attenuation state) |       | +(0.2 + 4%of attenuation state) | dB      |
-|                                              |                 | 8.0 GHz to 13.0 GHz                                               | -(0.3 + 5%of attenuation state) |       | +(0.3 + 5%of attenuation state) | dB      |
-| RETURNLOSS (RFINandRFOUT)                    |                 | All attenuation states, 0.1 GHz to 13.0 GHz                       |                                 | 13    |                                 | dB      |
-| RELATIVE PHASE                               |                 | Between minimum and maximum attenuation states 0.1 GHz to 6.0 GHz |                                 |       |                                 |         |
-|                                              |                 |                                                                   |                                 | 30    |                                 | Degrees |
-|                                              |                 | 6.0 GHz to 13.0 GHz                                               |                                 | 70    |                                 | Degrees |
-| SWITCHING CHARACTERISTICS Rise and Fall Time | t RISE , t FALL | Between all attenuation states 10% to 90% of RF output            |                                 | 30    |                                 | ns      |
-| On and Off Time                              | t ON , t OFF    | 50%V CTL to 90% of RF output                                      |                                 | 50    |                                 | ns      |
-| INPUT LINEARITY 1                            |                 | All attenuation states, 500 MHz to 6.0 GHz                        |                                 |       |                                 |         |
-| 0.1 dB Compression                           | P0.1dB          | V EE = -3V                                                        |                                 | 22    |                                 | dBm     |
-|                                              |                 | V EE = -5V                                                        |                                 | 23    |                                 | dBm     |
-| Third-Order Intercept                        | IP3             | V EE = -3V to -5V,10dBmper tone,1 MHz spacing                     |                                 | 45    |                                 | dBm     |
-| SUPPLY CURRENT                               | I DD            | V EE = -3V to -5V                                                 |                                 | 2     | 5                               | mA      |
-| DIGITAL CONTROL INPUTS                       |                 | V1 toV6                                                           |                                 |       |                                 |         |
-| Voltage                                      |                 |                                                                   |                                 |       |                                 |         |
-| Low                                          | V INL           | V EE = -3V                                                        | -1.0                            |       | 0                               | V       |
-|                                              |                 | V EE = -5V                                                        | -3.0                            |       | 0                               | V       |
-| High                                         | V INH           | V EE = -3V                                                        | -3.0                            |       | -2.2                            | V       |
-|                                              |                 | V EE = -5V                                                        | -5.0                            |       | -4.2                            | V       |
-| Current                                      |                 | V EE = -3V to -5V                                                 |                                 |       |                                 |         |
-| Low                                          | I INL           |                                                                   |                                 | 35    |                                 | µA      |
-| High                                         | I INH           |                                                                   |                                 | 1     |                                 | µA      |
+| Parameter | Symbol | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| FREQUENCY RANGE |  |  | 0.1 |  | 13.0 | GHz |
+| INSERTION LOSS | IL | 0.1 GHz to 4.0 GHz |  | 2.8 | 3.3 | dB |
+|  |  | 4.0 GHz to 8.0 GHz |  | 3.3 | 3.8 |  |
+|  |  | 8.0 GHz to 13.0 GHz |  | 3.9 | 4.4 | dB |
+| ATTENUATION |  | 0.1 GHz to 13.0 GHz |  |  |  |  |
+| Range |  | Between minimum and maximum attenuation states |  | 31.5 |  | dB |
+| Step Size |  | Between any successive attenuation states |  | 0.5 |  | dB |
+| Step Error |  | Between any successive attenuation states |  | ±0.5 |  | dB |
+| State Error |  | All attenuation states, referenced to insertion loss state |  |  |  |  |
+|  |  | 0.1 GHz to 8.0 GHz | -(0.2 + 4%of attenuation state) |  | +(0.2 + 4%of attenuation state) | dB |
+|  |  | 8.0 GHz to 13.0 GHz | -(0.3 + 5%of attenuation state) |  | +(0.3 + 5%of attenuation state) | dB |
+| RETURNLOSS (RFINandRFOUT) |  | All attenuation states, 0.1 GHz to 13.0 GHz |  | 13 |  | dB |
+| RELATIVE PHASE |  | Between minimum and maximum attenuation states 0.1 GHz to 6.0 GHz |  |  |  |  |
+|  |  |  |  | 30 |  | Degrees |
+|  |  | 6.0 GHz to 13.0 GHz |  | 70 |  | Degrees |
+| SWITCHING CHARACTERISTICS Rise and Fall Time | t RISE , t FALL | Between all attenuation states 10% to 90% of RF output |  | 30 |  | ns |
+| On and Off Time | t ON , t OFF | 50%V CTL to 90% of RF output |  | 50 |  | ns |
+| INPUT LINEARITY 1 |  | All attenuation states, 500 MHz to 6.0 GHz |  |  |  |  |
+| 0.1 dB Compression | P0.1dB | V EE = -3V |  | 22 |  | dBm |
+|  |  | V EE = -5V |  | 23 |  | dBm |
+| Third-Order Intercept | IP3 | V EE = -3V to -5V,10dBmper tone,1 MHz spacing |  | 45 |  | dBm |
+| SUPPLY CURRENT | I DD | V EE = -3V to -5V |  | 2 | 5 | mA |
+| DIGITAL CONTROL INPUTS |  | V1 toV6 |  |  |  |  |
+| Voltage |  |  |  |  |  |  |
+| Low | V INL | V EE = -3V | -1.0 |  | 0 | V |
+|  |  | V EE = -5V | -3.0 |  | 0 | V |
+| High | V INH | V EE = -3V | -3.0 |  | -2.2 | V |
+|  |  | V EE = -5V | -5.0 |  | -4.2 | V |
+| Current |  | V EE = -3V to -5V |  |  |  |  |
+| Low | I INL |  |  | 35 |  | µA |
+| High | I INH |  |  | 1 |  | µA |
 
 1  Input linearity performance degrades at frequencies less than 250 MHz; see Figure 17 to Figure 28.
 
@@ -115,18 +115,18 @@ Table 1.
 
 Table 2.
 
-| Parameter                                                                                            | Rating          |
-|------------------------------------------------------------------------------------------------------|-----------------|
-| Supply Voltage, V EE                                                                                 | -7V             |
-| Digital Control Input Voltage                                                                        | V EE - 0.5V     |
-| RF Input Power 1 (All Attenuation States, f = 800 MHz to 13.0 GHz, T CASE = 85°C, V EE = -3V to -5V) | 25dBm           |
-| Continuous Power Dissipation, P DISS (T CASE = 85°C)                                                 | 0.56W           |
-| Temperature                                                                                          |                 |
-| Junction, T J                                                                                        | 150°C           |
-| Storage                                                                                              | -65°C to +150°C |
-| Reflow 2 ((Moisture Sensitivity Level 3 (MSL3) Rating)                                               | 260°C           |
-| ESD Sensitivity                                                                                      |                 |
-| Human Body Model (HBM)                                                                               | 250V (Class 1A) |
+| Parameter | Rating |
+| - | - |
+| Supply Voltage, V EE | -7V |
+| Digital Control Input Voltage | V EE - 0.5V |
+| RF Input Power 1 (All Attenuation States, f = 800 MHz to 13.0 GHz, T CASE = 85°C, V EE = -3V to -5V) | 25dBm |
+| Continuous Power Dissipation, P DISS (T CASE = 85°C) | 0.56W |
+| Temperature |  |
+| Junction, T J | 150°C |
+| Storage | -65°C to +150°C |
+| Reflow 2 ((Moisture Sensitivity Level 3 (MSL3) Rating) | 260°C |
+| ESD Sensitivity |  |
+| Human Body Model (HBM) | 250V (Class 1A) |
 
 - 1 For power derating at frequencies less than 800 MHz, see Figure 2.
 
@@ -148,9 +148,9 @@ Thermal performance is directly linked to printed circuit board (PCB) design and
 
 ## Table 3. Thermal Resistance
 
-| PackageType   |   θ JC | Unit   |
-|---------------|--------|--------|
-| CP-16-50 1    |    330 | °C/W   |
+| PackageType | θ JC | Unit |
+| - | - | - |
+| CP-16-50 1 | 330 | °C/W |
 
 - 1  Thermal impedance simulated values are based on a JEDEC 2S2P thermal test board with nine thermal vias. See JEDEC JESD51.
 
@@ -166,15 +166,15 @@ HMC424ALP3E
 
 Table 4. Pin Function Descriptions
 
-| Pin No.      | Mnemonic   | Description                                                                                                                                                     |
-|--------------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1, 3, 10, 12 | GND        | Ground. These pins must be connected to ground.                                                                                                                 |
-| 2            | RFIN       | Attenuator RF Input. This pin is dc-coupled and ac matched to 50 Ω. An external dc blocking capacitor is required if the RF line potential is not equal to 0 V. |
-| 4 to 9       | V1 toV6    | Parallel Control Voltage Inputs. These pins select the required attenuation (see Table 5). There is an internal pull-down resistor on these pins toV EE .       |
-| 11           | RFOUT      | Attenuator RF Output. This pin is dc-coupled and ac matched to 50 Ω. An external dc blocking capacitor is required if the RF line potential is not equal to 0V. |
-| 13, 14, 16   | NIC        | Not Internally Connected. NIC can be connected to ground.                                                                                                       |
-| 15           | VEE        | Power Supply.                                                                                                                                                   |
-|              | EPAD       | Exposed Pad. The EPAD must be connected to ground.                                                                                                              |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1, 3, 10, 12 | GND | Ground. These pins must be connected to ground. |
+| 2 | RFIN | Attenuator RF Input. This pin is dc-coupled and ac matched to 50 Ω. An external dc blocking capacitor is required if the RF line potential is not equal to 0 V. |
+| 4 to 9 | V1 toV6 | Parallel Control Voltage Inputs. These pins select the required attenuation (see Table 5). There is an internal pull-down resistor on these pins toV EE . |
+| 11 | RFOUT | Attenuator RF Output. This pin is dc-coupled and ac matched to 50 Ω. An external dc blocking capacitor is required if the RF line potential is not equal to 0V. |
+| 13, 14, 16 | NIC | Not Internally Connected. NIC can be connected to ground. |
+| 15 | VEE | Power Supply. |
+|  | EPAD | Exposed Pad. The EPAD must be connected to ground. |
 
 ## INTERFACE SCHEMATICS
 
@@ -316,17 +316,17 @@ The power-down sequence is the reverse of the power-up sequence.
 
 Table 5. V1 to V6 Truth Table
 
-| Control Voltage Input 1   | Control Voltage Input 1   | Control Voltage Input 1   | Control Voltage Input 1   | Control Voltage Input 1   | Control Voltage Input 1   |                                  |
-|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|----------------------------------|
-| V1 (16 dB)                | V2 (8 dB)                 | V3 (4 dB)                 | V4 (2 dB)                 | V5 (1 dB)                 | V6 (0.5 dB)               | Attenuation State, RFIN to RFOUT |
-| Low                       | Low                       | Low                       | Low                       | Low                       | Low                       | Reference insertion loss         |
-| Low                       | Low                       | Low                       | Low                       | Low                       | High                      | 0.5 dB                           |
-| Low                       | Low                       | Low                       | Low                       | High                      | Low                       | 1 dB                             |
-| Low                       | Low                       | Low                       | High                      | Low                       | Low                       | 2 dB                             |
-| Low                       | Low                       | High                      | Low                       | Low                       | Low                       | 4 dB                             |
-| Low                       | High                      | Low                       | Low                       | Low                       | Low                       | 8 dB                             |
-| High                      | Low                       | Low                       | Low                       | Low                       | Low                       | 16 dB                            |
-| High                      | High                      | High                      | High                      | High                      | High                      | 31.5 dB                          |
+| Control Voltage Input 1 | Control Voltage Input 1 | Control Voltage Input 1 | Control Voltage Input 1 | Control Voltage Input 1 | Control Voltage Input 1 |  |
+| - | - | - | - | - | - | - |
+| V1 (16 dB) | V2 (8 dB) | V3 (4 dB) | V4 (2 dB) | V5 (1 dB) | V6 (0.5 dB) | Attenuation State, RFIN to RFOUT |
+| Low | Low | Low | Low | Low | Low | Reference insertion loss |
+| Low | Low | Low | Low | Low | High | 0.5 dB |
+| Low | Low | Low | Low | High | Low | 1 dB |
+| Low | Low | Low | High | Low | Low | 2 dB |
+| Low | Low | High | Low | Low | Low | 4 dB |
+| Low | High | Low | Low | Low | Low | 8 dB |
+| High | Low | Low | Low | Low | Low | 16 dB |
+| High | High | High | High | High | High | 31.5 dB |
 
 ## RF INPUT AND OUTPUT
 
@@ -362,14 +362,14 @@ Figure 31. Evaluation Board Schematic
 
 Table 6. Evaluation Board Bill of Materials
 
-| Reference Designator   | Description                    |
-|------------------------|--------------------------------|
-| J1, J2                 | PCB mount SMAconnector         |
-| J3                     | 8-pin dc connector             |
-| C1                     | 0.1 µF capacitor, 0603 package |
-| R1 to R6               | 100 Ωresistors, 0603 package   |
-| U1                     | HMC424ALP3E digital attenuator |
-| PCB 1                  | EV1HMC424ALP3 evaluation PCB   |
+| Reference Designator | Description |
+| - | - |
+| J1, J2 | PCB mount SMAconnector |
+| J3 | 8-pin dc connector |
+| C1 | 0.1 µF capacitor, 0603 package |
+| R1 to R6 | 100 Ωresistors, 0603 package |
+| U1 | HMC424ALP3E digital attenuator |
+| PCB 1 | EV1HMC424ALP3 evaluation PCB |
 
 ## OUTLINE DIMENSIONS
 
@@ -383,11 +383,11 @@ Figure 32. 16-Lead Lead Frame Chip Scale Package [LFCSP] 3 mm × 3 mm Body and 0
 
 Dimensions shown in millimeters
 
-| Model 1       | Temperature Range   | MSLRating 2   | Package Description                           | Package Option   | Marking Code 3   |
-|---------------|---------------------|---------------|-----------------------------------------------|------------------|------------------|
-| HMC424ALP3E   | -40°C to +85°C      | MSL3          | 16-Lead Lead Frame Chip Scale Package [LFCSP] | CP-16-50         | H424A XXXX       |
-| HMC424ALP3ETR | -40°C to +85°C      | MSL3          | 16-Lead Lead Frame Chip Scale Package [LFCSP] | CP-16-50         | H424A XXXX       |
-| EV1HMC424ALP3 |                     |               | Evaluation Board                              |                  |                  |
+| Model 1 | Temperature Range | MSLRating 2 | Package Description | Package Option | Marking Code 3 |
+| - | - | - | - | - | - |
+| HMC424ALP3E | -40°C to +85°C | MSL3 | 16-Lead Lead Frame Chip Scale Package [LFCSP] | CP-16-50 | H424A XXXX |
+| HMC424ALP3ETR | -40°C to +85°C | MSL3 | 16-Lead Lead Frame Chip Scale Package [LFCSP] | CP-16-50 | H424A XXXX |
+| EV1HMC424ALP3 |  |  | Evaluation Board |  |  |
 
 ## ORDERING GUIDE
 

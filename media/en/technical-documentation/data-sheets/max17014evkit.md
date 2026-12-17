@@ -9,14 +9,14 @@ The EV kit operates from a DC supply voltage of +10.8V to +13.2V, as configured.
 
 The EV kit features two high-performance operational amplifiers (op amps) designed to drive the LCD backplane (VCOM). Power to the VCOM amplifiers comes from the step-up switching regulator output.
 
-| DESIGNATION                         |   QTY | DESCRIPTION                                                                                  |
-|-------------------------------------|-------|----------------------------------------------------------------------------------------------|
-| C1, C2, C3                          |     3 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106K TDK C3216X5R1C106M        |
-| C4, C7, C11, C14, C17, C21, C22-C25 |    10 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K       |
-| C5                                  |     1 | 22µF ±10%, 6.3V X5R ceramic capacitor (1206) Taiyo Yuden EMK316BJ226ML Murata GRM31CR60J226M |
-| C6                                  |     0 | Not installed, capacitor (1206)                                                              |
-| C8, C15                             |     2 | 1µF ±10%, 16V X5R ceramic capacitors (0603) Murata GRM188R71C105K TDK C1608X5R1C105K         |
-| C9                                  |     1 | 220pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H221K TDK C1608X7R1H221K        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106K TDK C3216X5R1C106M |
+| C4, C7, C11, C14, C17, C21, C22-C25 | 10 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| C5 | 1 | 22µF ±10%, 6.3V X5R ceramic capacitor (1206) Taiyo Yuden EMK316BJ226ML Murata GRM31CR60J226M |
+| C6 | 0 | Not installed, capacitor (1206) |
+| C8, C15 | 2 | 1µF ±10%, 16V X5R ceramic capacitors (0603) Murata GRM188R71C105K TDK C1608X5R1C105K |
+| C9 | 1 | 220pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H221K TDK C1608X7R1H221K |
 
 - ♦ +10.8V to +13.2V Input Range
 - ♦ Output Voltages
@@ -32,19 +32,19 @@ The EV kit features two high-performance operational amplifiers (op amps) design
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17014EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                 |
-|---------------|-------|---------------------------------------------------------------------------------------------|
-| C10           |     1 | 0.22µF ±10%, 10V X7R ceramic capacitor (0603) Taiyo Yuden LMK107BJ224KA TDK C1608X7R1A224K  |
-| C12, C13      |     2 | 0.15µF ±10%, 16V X7R ceramic capacitors (0603) Taiyo Yuden EMK107BJ154KA TDK C1608X7R1E154K |
-| C16, C18, C19 |     3 | 10µF ±20%, 25V X5R ceramic capacitors (1210) Taiyo Yuden TMK325BJ106MM TDK C3225X5R1E106M   |
-| C20           |     1 | 330pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H331K TDK C1608X7R1H331K       |
-| C26           |     1 | 1µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31MR71H105KA TDK C3216X7R1H105K        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C10 | 1 | 0.22µF ±10%, 10V X7R ceramic capacitor (0603) Taiyo Yuden LMK107BJ224KA TDK C1608X7R1A224K |
+| C12, C13 | 2 | 0.15µF ±10%, 16V X7R ceramic capacitors (0603) Taiyo Yuden EMK107BJ154KA TDK C1608X7R1E154K |
+| C16, C18, C19 | 3 | 10µF ±20%, 25V X5R ceramic capacitors (1210) Taiyo Yuden TMK325BJ106MM TDK C3225X5R1E106M |
+| C20 | 1 | 330pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H331K TDK C1608X7R1H331K |
+| C26 | 1 | 1µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31MR71H105KA TDK C3216X7R1H105K |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim's website at www.maxim-ic.com.
 
@@ -54,50 +54,50 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                                                                                             |
-|-------------------------|-------|-----------------------------------------------------------------------------------------------------------------------------------------|
-| C27, C29, C30, C31      |     0 | Not installed, capacitors (0603)                                                                                                        |
-| C28                     |     1 | 100pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J TDK C1608C0G1H101J                                                    |
-| C32                     |     0 | Not installed, capacitor (1210)                                                                                                         |
-| D1, D2                  |     2 | 30V, 3A Schottky diodes (M-flat) Toshiba CMS02 (TE12L,Q)                                                                                |
-| D3, D4, D5              |     3 | 100V, 200mAdual ultra-fast diodes (SOT23) Fairchild MMBD4148SE (Top Mark: D4) Central Semiconductor CMPD1001S Lead Free (Top Mark: L21) |
-| D6                      |     1 | 100V, 200mA single ultra-fast diode (SOT23) Fairchild MMBD4148 (Top Mark: 5H) Central Semiconductor CMPD1001 Lead Free (Top Mark: L20)  |
-| EN1, EN2, MODE, REF, VL |     5 | Test points Keystone 5000                                                                                                               |
-| JU1, JU3, JU4, JU5      |     4 | 2-pin headers                                                                                                                           |
-| JU2, JU6                |     2 | 3-pin headers                                                                                                                           |
-| L1                      |     1 | Low-profile 4.7µH, 3.5A inductor (2mm height) TOKO FDV0620-4R7M Würth S06100032                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C27, C29, C30, C31 | 0 | Not installed, capacitors (0603) |
+| C28 | 1 | 100pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J TDK C1608C0G1H101J |
+| C32 | 0 | Not installed, capacitor (1210) |
+| D1, D2 | 2 | 30V, 3A Schottky diodes (M-flat) Toshiba CMS02 (TE12L,Q) |
+| D3, D4, D5 | 3 | 100V, 200mAdual ultra-fast diodes (SOT23) Fairchild MMBD4148SE (Top Mark: D4) Central Semiconductor CMPD1001S Lead Free (Top Mark: L21) |
+| D6 | 1 | 100V, 200mA single ultra-fast diode (SOT23) Fairchild MMBD4148 (Top Mark: 5H) Central Semiconductor CMPD1001 Lead Free (Top Mark: L20) |
+| EN1, EN2, MODE, REF, VL | 5 | Test points Keystone 5000 |
+| JU1, JU3, JU4, JU5 | 4 | 2-pin headers |
+| JU2, JU6 | 2 | 3-pin headers |
+| L1 | 1 | Low-profile 4.7µH, 3.5A inductor (2mm height) TOKO FDV0620-4R7M Würth S06100032 |
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                       |
-|--------------------|-------|---------------------------------------------------------------------------------------------------|
-| L2                 |     1 | Low-profile 2.4µH, 2.6A inductor (1.8mm height) TOKO 1124BS-2R4M (2.4µH) Würth 744052002 (2.5µH)  |
-| R1                 |     1 | 150k Ω ±1% resistor (0603)                                                                        |
-| R2                 |     1 | 23.7k Ω ±1% resistor (0603)                                                                       |
-| R3                 |     1 | 158k Ω ±1% resistor (0603)                                                                        |
-| R4, R6, R17        |     3 | 13.3k Ω ±1% resistors (0603)                                                                      |
-| R5                 |     1 | 82.5k Ω ±5% resistor (0603)                                                                       |
-| R7                 |     1 | 2.2k Ω ±1% resistors (0603)                                                                       |
-| R8-R11, R19        |     5 | 20k Ω ±1% resistors (0603)                                                                        |
-| R12, R13, R20      |     3 | 0 Ω ±5% resistors (0603)                                                                          |
-| R14, R21, R22, R23 |     4 | 100k Ω ±5% resistors (0603)                                                                       |
-| R15                |     1 | 1k Ω ±5% resistor (0603)                                                                          |
-| R16                |     1 | 357k Ω ±1% resistor (0603)                                                                        |
-| R18                |     0 | Not Installed, resistor (0603)                                                                    |
-| U1                 |     1 | Low-cost multiple-output power supply for LCD TVs (48-pin thin QFN, 7mm x 7mm) Maxim MAX17014ETM+ |
-| -                  |     5 | Shunts, 0.1in centers                                                                             |
-| -                  |     1 | PCB: MAX17014 Evaluation Kit+                                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L2 | 1 | Low-profile 2.4µH, 2.6A inductor (1.8mm height) TOKO 1124BS-2R4M (2.4µH) Würth 744052002 (2.5µH) |
+| R1 | 1 | 150k Ω ±1% resistor (0603) |
+| R2 | 1 | 23.7k Ω ±1% resistor (0603) |
+| R3 | 1 | 158k Ω ±1% resistor (0603) |
+| R4, R6, R17 | 3 | 13.3k Ω ±1% resistors (0603) |
+| R5 | 1 | 82.5k Ω ±5% resistor (0603) |
+| R7 | 1 | 2.2k Ω ±1% resistors (0603) |
+| R8-R11, R19 | 5 | 20k Ω ±1% resistors (0603) |
+| R12, R13, R20 | 3 | 0 Ω ±5% resistors (0603) |
+| R14, R21, R22, R23 | 4 | 100k Ω ±5% resistors (0603) |
+| R15 | 1 | 1k Ω ±5% resistor (0603) |
+| R16 | 1 | 357k Ω ±1% resistor (0603) |
+| R18 | 0 | Not Installed, resistor (0603) |
+| U1 | 1 | Low-cost multiple-output power supply for LCD TVs (48-pin thin QFN, 7mm x 7mm) Maxim MAX17014ETM+ |
+| - | 5 | Shunts, 0.1in centers |
+| - | 1 | PCB: MAX17014 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                                    | PHONE        | WEBSITE               |
-|---------------------------------------------|--------------|-----------------------|
-| Central Semiconductor                       | 516-435-1110 | www.centralsemi.com   |
-| Fairchild Semiconductor                     | 408-822-2000 | www.fairchildsemi.com |
-| Murata Mfg. Co., Ltd.                       | 770-436-1300 | www.murata.com        |
-| Taiyo Yuden                                 | 800-348-2496 | www.t-yuden.com       |
-| TDK Corp.                                   | 847-390-4373 | www.component.tdk.com |
-| TOKO America, Inc.                          | 847-297-0070 | www.tokoam.com        |
-| Toshiba America Electronic Components, Inc. | 949-455-2000 | www.toshiba.com/taec  |
-| Würth Electronik GmbH & Co. KG              | 201-785-8800 | www.we-online.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 516-435-1110 | www.centralsemi.com |
+| Fairchild Semiconductor | 408-822-2000 | www.fairchildsemi.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-390-4373 | www.component.tdk.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
+| Toshiba America Electronic Components, Inc. | 949-455-2000 | www.toshiba.com/taec |
+| Würth Electronik GmbH & Co. KG | 201-785-8800 | www.we-online.com |
 
 Note:
 
@@ -128,10 +128,10 @@ The step-down and step-up regulators on the MAX17014 EV kit switch at the same f
 
 Table 2. Jumper JU1 Functions
 
-| SHUNT POSITION   | FSEL PIN CONNECTED TO            | EV KIT FREQUENCY   |
-|------------------|----------------------------------|--------------------|
-| Not installed*   | VL (through pullup resistor R21) | 1.2MHz             |
-| Installed        | GND                              | 600kHz             |
+| SHUNT POSITION | FSEL PIN CONNECTED TO | EV KIT FREQUENCY |
+| - | - | - |
+| Not installed* | VL (through pullup resistor R21) | 1.2MHz |
+| Installed | GND | 600kHz |
 
 *Default position.
 
@@ -141,11 +141,11 @@ The MAX17014 EV kit features an option to select the operating mode (delay or no
 
 Table 3. Jumper JU2 Functions
 
-| SHUNT POSITION   | MODE PIN CONNECTED TO   | HIGH-VOLTAGE SWITCH MODE   |
-|------------------|-------------------------|----------------------------|
-| 1-2              | C9                      | Delay set by C9            |
-| 2-3*             | VL                      | No delay                   |
-| Not installed    | Unconnected             | Not allowed                |
+| SHUNT POSITION | MODE PIN CONNECTED TO | HIGH-VOLTAGE SWITCH MODE |
+| - | - | - |
+| 1-2 | C9 | Delay set by C9 |
+| 2-3* | VL | No delay |
+| Not installed | Unconnected | Not allowed |
 
 *Default position.
 
@@ -169,14 +169,14 @@ The MAX17014 EV kit is fully assembled and tested. Follow the steps below to ver
 
 Table 1. Default Jumper Settings
 
-| JUMPER   | SHUNT POSITION   |
-|----------|------------------|
-| JU1      | Not installed    |
-| JU2      | 2-3              |
-| JU3      | Installed        |
-| JU4      | Installed        |
-| JU5      | Installed        |
-| JU6      | 1-2              |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| JU1 | Not installed |
+| JU2 | 2-3 |
+| JU3 | Installed |
+| JU4 | Installed |
+| JU5 | Installed |
+| JU6 | 1-2 |
 
 ## Detailed Description
 
@@ -190,12 +190,12 @@ The MAX17014 EV kit evaluates the MAX17014 multipleoutput power-supply IC, which
 
 ## Table 4. Jumpers JU3 and JU4 Functions
 
-| SHUNT POSITION   | SHUNT POSITION   | STEP-DOWN AND NEGATIVE CHARGE-PUMP REGULATOR   | STEP-UP AND POSITIVE CHARGE-PUMP REGULATOR   |
-|------------------|------------------|------------------------------------------------|----------------------------------------------|
-| JU3              | JU4              | STEP-DOWN AND NEGATIVE CHARGE-PUMP REGULATOR   | STEP-UP AND POSITIVE CHARGE-PUMP REGULATOR   |
-| Installed*       | Installed*       | Enabled                                        | Enabled                                      |
-| Installed        | Not installed    | Enabled                                        | Disabled                                     |
-| Not installed    | X                | Disabled                                       | Disabled                                     |
+| SHUNT POSITION | SHUNT POSITION | STEP-DOWN AND NEGATIVE CHARGE-PUMP REGULATOR | STEP-UP AND POSITIVE CHARGE-PUMP REGULATOR |
+| - | - | - | - |
+| JU3 | JU4 | STEP-DOWN AND NEGATIVE CHARGE-PUMP REGULATOR | STEP-UP AND POSITIVE CHARGE-PUMP REGULATOR |
+| Installed* | Installed* | Enabled | Enabled |
+| Installed | Not installed | Enabled | Disabled |
+| Not installed | X | Disabled | Disabled |
 
 *Default position.
 
@@ -203,11 +203,11 @@ X = Don't care.
 
 ## Table 5. Jumper JU5 Functions
 
-| SHUNT POSITION                                                 | CTL PIN CONNECTED TO       | MAX17014 HIGH-VOLTAGE SWITCH CONFIGURATION                                                   |
-|----------------------------------------------------------------|----------------------------|----------------------------------------------------------------------------------------------|
-| Installed*                                                     | VL                         | GON pin connected to SRC pin                                                                 |
-| Not installed                                                  | GND (through resistor R14) | GON pin connected to DRN pin                                                                 |
-| Not installed (external logic controller connected to CTL pad) | External logic controller  | GON pin connected to SRC pin (CTL driven high) GON pin connected to DRN pin (CTL driven low) |
+| SHUNT POSITION | CTL PIN CONNECTED TO | MAX17014 HIGH-VOLTAGE SWITCH CONFIGURATION |
+| - | - | - |
+| Installed* | VL | GON pin connected to SRC pin |
+| Not installed | GND (through resistor R14) | GON pin connected to DRN pin |
+| Not installed (external logic controller connected to CTL pad) | External logic controller | GON pin connected to SRC pin (CTL driven high) GON pin connected to DRN pin (CTL driven low) |
 
 *Default position.
 
@@ -231,10 +231,10 @@ jumper JU6. When CTL is low, GON may be connected to  DRN, allowing VGON to disc
 
 ## Table 6. Jumper JU6 Functions
 
-| SHUNT POSITION   | DRN PIN CONNECTED TO                     | VGON DISCHARGED TOWARD   |
-|------------------|------------------------------------------|--------------------------|
-| 1-2*             | AVDD (through resistor R15 and diode D6) | AVDD                     |
-| 2-3              | PGND (through resistor R15)              | PGND                     |
+| SHUNT POSITION | DRN PIN CONNECTED TO | VGON DISCHARGED TOWARD |
+| - | - | - |
+| 1-2* | AVDD (through resistor R15 and diode D6) | AVDD |
+| 2-3 | PGND (through resistor R15) | PGND |
 
 *Default position.
 

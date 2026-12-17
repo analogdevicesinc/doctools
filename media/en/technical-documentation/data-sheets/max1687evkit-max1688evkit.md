@@ -7,33 +7,33 @@ The MAX1688 EV kit provides low quiescent current and high efficiency for maximu
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|---------------|-------|------------------------------------------------------------------------------|
-| C1            |     1 | 47µF, 16V tantalum capacitor AVX TPSC476M016R0350 or Sprague 595D476X0016C2T |
-| C2            |     1 | 0.1µF ceramic capacitor                                                      |
-| C3, C4        |     2 | 1000µF, 6.3V electrolytic capacitors* Sanyo 6CV1000AX                        |
-| C5            |     0 | Not installed                                                                |
-| L1            |     1 | 10µH inductor Sumida CLS62B-100 or Coiltronics TP2-100                       |
-| R1            |     1 | 60.4k Ω 1% resistor                                                          |
-| R2, R3        |     2 | 20.0k Ω 1% resistors                                                         |
-| R4            |     1 | 1M Ω 5% resistor                                                             |
-| R5            |     0 | Not installed (for MAX1687 only)                                             |
-| U1            |     1 | MAX1688EUE                                                                   |
-| None          |     1 | MAX1688 PC board                                                             |
-| None          |     1 | MAX1688 data sheet                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 47µF, 16V tantalum capacitor AVX TPSC476M016R0350 or Sprague 595D476X0016C2T |
+| C2 | 1 | 0.1µF ceramic capacitor |
+| C3, C4 | 2 | 1000µF, 6.3V electrolytic capacitors* Sanyo 6CV1000AX |
+| C5 | 0 | Not installed |
+| L1 | 1 | 10µH inductor Sumida CLS62B-100 or Coiltronics TP2-100 |
+| R1 | 1 | 60.4k Ω 1% resistor |
+| R2, R3 | 2 | 20.0k Ω 1% resistors |
+| R4 | 1 | 1M Ω 5% resistor |
+| R5 | 0 | Not installed (for MAX1687 only) |
+| U1 | 1 | MAX1688EUE |
+| None | 1 | MAX1688 PC board |
+| None | 1 | MAX1688 data sheet |
 
 *For low-profile applications, use Sprague tantalum 595108X06R3R2.
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
-| AVX         | 803-946-0690 | 803-626-3123 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
 | Coiltronics | 561-241-7876 | 561-241-9339 |
 | Dale-Vishay | 402-564-3131 | 402-563-6418 |
-| Sanyo       | 619-661-6835 | 619-661-1055 |
-| Sprague     | 603-224-1961 | 603-224-1430 |
-| Sumida      | 708-956-0666 | 708-956-0702 |
+| Sanyo | 619-661-6835 | 619-661-1055 |
+| Sprague | 603-224-1961 | 603-224-1430 |
+| Sumida | 708-956-0666 | 708-956-0702 |
 
 - ♦ 2.7V to 6V Input Voltage Range
 - ♦ 5V Output Voltage
@@ -48,9 +48,9 @@ The MAX1688 EV kit provides low quiescent current and high efficiency for maximu
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX1688EVKIT | 0°C to +70°C  | 16 TSSOP     |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1688EVKIT | 0°C to +70°C | 16 TSSOP |
 
 Note: To evaluate the MAX1687, order a MAX1687EUE sample with the MAX1688 EV kit.
 

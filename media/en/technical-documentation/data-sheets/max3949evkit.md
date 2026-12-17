@@ -7,25 +7,25 @@ The  MAX3949  evaluation  kit  (EV  kit)  is  a  fully  tested  and  assembled  
 
 ## Component List
 
-| DESIGNATION                |   QTY | DESCRIPTION                                  |
-|----------------------------|-------|----------------------------------------------|
-| C1, C3-C5, C8, C16         |     6 | 0.01µF ±10% ceramic capacitors (0402)        |
-| C2, C10, C14, C28          |     0 | Not installed, ceramic capacitors (0201)     |
-| C6, C9                     |     0 | 0.5pF ±0.1pF ceramic capacitors (0402)       |
-| C7, C12, C24, C29, C33     |     5 | 0.1µF ±20% ceramic capacitors (0204)         |
-| C11, C13, C15              |     3 | 10µF ±10% ceramic capacitors (0805)          |
-| C21, C22                   |     2 | 33pF ±10% ceramic capacitors (0402)          |
-| C25-C27, C49, C52          |     5 | 0.1µF ±10% ceramic capacitors (0402)         |
-| C34, C55                   |     2 | 1µF ±10% ceramic capacitors (0603)           |
-| C35, C37, C38              |     3 | 4.7µF ±10% ceramic capacitors (0805)         |
-| D6                         |     1 | Green LED                                    |
-| J1, J2                     |     2 | Edge-mount SMAconnectors                     |
-| J3, J4, TP1- TP4, TP6-TP15 |    16 | Test points                                  |
-| J5-J7, J9, J10             |     5 | 2-pin headers, 0.1in centers                 |
-| J8                         |     1 | Mini-USB, type B connector                   |
-| L1                         |     1 | 22µF, ±20% inductor Taiyo Yuden CBC3225T220M |
-| L2, L3                     |     2 | 18nH ±2% inductors (0402)                    |
-| L4, L6                     |     2 | Ferrite beads (0402) Murata BLM15GG471       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3-C5, C8, C16 | 6 | 0.01µF ±10% ceramic capacitors (0402) |
+| C2, C10, C14, C28 | 0 | Not installed, ceramic capacitors (0201) |
+| C6, C9 | 0 | 0.5pF ±0.1pF ceramic capacitors (0402) |
+| C7, C12, C24, C29, C33 | 5 | 0.1µF ±20% ceramic capacitors (0204) |
+| C11, C13, C15 | 3 | 10µF ±10% ceramic capacitors (0805) |
+| C21, C22 | 2 | 33pF ±10% ceramic capacitors (0402) |
+| C25-C27, C49, C52 | 5 | 0.1µF ±10% ceramic capacitors (0402) |
+| C34, C55 | 2 | 1µF ±10% ceramic capacitors (0603) |
+| C35, C37, C38 | 3 | 4.7µF ±10% ceramic capacitors (0805) |
+| D6 | 1 | Green LED |
+| J1, J2 | 2 | Edge-mount SMAconnectors |
+| J3, J4, TP1- TP4, TP6-TP15 | 16 | Test points |
+| J5-J7, J9, J10 | 5 | 2-pin headers, 0.1in centers |
+| J8 | 1 | Mini-USB, type B connector |
+| L1 | 1 | 22µF, ±20% inductor Taiyo Yuden CBC3225T220M |
+| L2, L3 | 2 | 18nH ±2% inductors (0402) |
+| L4, L6 | 2 | Ferrite beads (0402) Murata BLM15GG471 |
 
 ## Features
 
@@ -39,25 +39,25 @@ Ordering Information appears at end of data sheet.
 
 *EP = Exposed pad.
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                          |
-|-------------------------|-------|----------------------------------------------------------------------|
-| L5, L10, L14            |     3 | 10µH ±10% inductors (0603)                                           |
-| R1                      |     1 | 1.00kΩ ±1% resistor (0402)                                           |
-| R2, R7, R8, R12         |     0 | Not installed, resistors (0201)                                      |
-| R3                      |     1 | 680Ω ±5% resistor (0402)                                             |
-| R4, R31, R51, R53       |     4 | 10kΩ ±5% resistors (0402)                                            |
-| R5, R6                  |     2 | 20Ω ±5% resistors (0402)                                             |
-| R10                     |     1 | 100Ω ±5% resistor (0402)                                             |
-| R15, R50                |     2 | 4.7kΩ ±5% resistors (0402)                                           |
-| R18, R52, R55, R66, R73 |     5 | 51Ω ±5% resistors (0402)                                             |
-| R24                     |     1 | 1.5kΩ ±5% resistor (0402)                                            |
-| SW1                     |     1 | SPDT switch                                                          |
-| U1                      |     1 | 1Gbps to 11.3Gbps, SFP+ laser driver (16 TQFN-EP*) Maxim MAX3949ETE+ |
-| U2                      |     1 | Low-noise LDO regulator (8 TDFN) Maxim MAX8902AATA+                  |
-| U6                      |     0 | Not installed, user-supplied TOSA                                    |
-| U10                     |     1 | Microcontroller (28 SO) Microchip PIC16C745-I/SO                     |
-| Y2                      |     1 | 6MHz crystal ECS Inc. ECS-60-32-5PXDN                                |
-| -                       |     1 | PCB: MAX3949 EVALUATION BOARD REVA                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L5, L10, L14 | 3 | 10µH ±10% inductors (0603) |
+| R1 | 1 | 1.00kΩ ±1% resistor (0402) |
+| R2, R7, R8, R12 | 0 | Not installed, resistors (0201) |
+| R3 | 1 | 680Ω ±5% resistor (0402) |
+| R4, R31, R51, R53 | 4 | 10kΩ ±5% resistors (0402) |
+| R5, R6 | 2 | 20Ω ±5% resistors (0402) |
+| R10 | 1 | 100Ω ±5% resistor (0402) |
+| R15, R50 | 2 | 4.7kΩ ±5% resistors (0402) |
+| R18, R52, R55, R66, R73 | 5 | 51Ω ±5% resistors (0402) |
+| R24 | 1 | 1.5kΩ ±5% resistor (0402) |
+| SW1 | 1 | SPDT switch |
+| U1 | 1 | 1Gbps to 11.3Gbps, SFP+ laser driver (16 TQFN-EP*) Maxim MAX3949ETE+ |
+| U2 | 1 | Low-noise LDO regulator (8 TDFN) Maxim MAX8902AATA+ |
+| U6 | 0 | Not installed, user-supplied TOSA |
+| U10 | 1 | Microcontroller (28 SO) Microchip PIC16C745-I/SO |
+| Y2 | 1 | 6MHz crystal ECS Inc. ECS-60-32-5PXDN |
+| - | 1 | PCB: MAX3949 EVALUATION BOARD REVA |
 
 Evaluates: MAX3949
 
@@ -157,9 +157,9 @@ Figure 9. MAX3949 EV Kit Component Placement Guide-Solder Side
 
 ## Ordering Information
 
-| PART          | TITLE   |
-|---------------|---------|
-| MAX3949EVKIT# | EV Kit  |
+| PART | TITLE |
+| - | - |
+| MAX3949EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
 
@@ -167,9 +167,9 @@ Figure 9. MAX3949 EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 12/12           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/12 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

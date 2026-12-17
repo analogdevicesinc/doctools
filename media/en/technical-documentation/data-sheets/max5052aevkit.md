@@ -31,28 +31,28 @@ VOUT2: +15V Provides Up to 100mA
 
 ## Ordering Information
 
-| PART          | TEMP RANGE   | IC PACKAGE   |
-|---------------|--------------|--------------|
-| MAX5052AEVKIT | 0°C to +70°C | 8 µMAX®      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX5052AEVKIT | 0°C to +70°C | 8 µMAX® |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | FAX          | WEBSITE               |
-|-------------------------|--------------|--------------|-----------------------|
-| Central Semiconductor   | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Cooper-Coiltronics      | 561-752-5000 | 561-742-1178 | www.cooperet.com      |
-| Dale-Vishay             | 402-564-3131 | 402-563-6296 | www.vishay.com        |
-| Diodes Inc.             | 805-446-4800 | 805-446-4850 | www.diodes.com        |
-| Fair-Rite Products      | 845-895-2055 | 845-895-2629 | www.fair-rite.com     |
-| International Rectifier | 310-322-3331 | 310-726-8721 | www.irf.com           |
-| Kemet                   | 864-963-6300 | 864-963-6322 | www.kemet.com         |
-| Murata                  | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Panasonic               | 714-373-7366 | 714-737-7323 | www.panasonic.com     |
-| TDK                     | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Telefunken-Vishay       | 402-563-6325 | -            | www.vishay.com        |
-| Zetex USA               | 631-543-7100 | 631-864-7630 | www.zetex.com         |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Cooper-Coiltronics | 561-752-5000 | 561-742-1178 | www.cooperet.com |
+| Dale-Vishay | 402-564-3131 | 402-563-6296 | www.vishay.com |
+| Diodes Inc. | 805-446-4800 | 805-446-4850 | www.diodes.com |
+| Fair-Rite Products | 845-895-2055 | 845-895-2629 | www.fair-rite.com |
+| International Rectifier | 310-322-3331 | 310-726-8721 | www.irf.com |
+| Kemet | 864-963-6300 | 864-963-6322 | www.kemet.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Panasonic | 714-373-7366 | 714-737-7323 | www.panasonic.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Telefunken-Vishay | 402-563-6325 | - | www.vishay.com |
+| Zetex USA | 631-543-7100 | 631-864-7630 | www.zetex.com |
 
 Note: Indicate that you are using the MAX5052A when contacting these component suppliers.
 
@@ -60,49 +60,49 @@ Note: Indicate that you are using the MAX5052A when contacting these component s
 
 ## MAX5052A Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|---------------|-------|------------------------------------------------------------------------------|
-| C1, C2        |     2 | 1µF ±10%, 100V X7R ceramic capacitors (1812) TDK C4532X7R2A105K              |
-| C3            |     1 | 68µF, 6.3V electrolytic capacitor (V case) Kemet A700V686M006ATE028          |
-| C4            |     1 | 22µF ±20%, 6.3V X5R ceramic capacitor (1206) TDK C3216X5R0J226M              |
-| C5            |     1 | 47µF, 25V electrolytic capacitor (6.3 x 5.8) Panasonic EEVFK1E470P           |
-| C6            |     1 | 0.0047µF ±10%, 250VAC X7R ceramic capacitor (2220) Murata GA355DR7GC472KY02L |
-| C7, C11, C12  |     3 | 0.22µF ±10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H224KA01B     |
-| C8, C10       |     0 | Not installed, ceramic capacitors (0603)                                     |
-| C9            |     1 | 2200pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H222K             |
-| C13           |     1 | 1µF ±10%, 16V X7R ceramic capacitor (0805) TDK C2012X7R1C105KT               |
-| C14           |     1 | 0.022µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H223KT           |
-| C15           |     1 | 1µF ±10%, 25V X7R ceramic capacitor (0805) TDK C2012X7R1E105KT               |
-| C16           |     1 | 15µF ±10%, 35V tantalum capacitor (D case) Kemet T491D156K035AS              |
-| C17           |     0 | Not installed, ceramic capacitor (0805)                                      |
-| D1            |     1 | 40V, 10A Schottky diode (POWERMITE 3) Diodes Inc. SBM1040                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 1µF ±10%, 100V X7R ceramic capacitors (1812) TDK C4532X7R2A105K |
+| C3 | 1 | 68µF, 6.3V electrolytic capacitor (V case) Kemet A700V686M006ATE028 |
+| C4 | 1 | 22µF ±20%, 6.3V X5R ceramic capacitor (1206) TDK C3216X5R0J226M |
+| C5 | 1 | 47µF, 25V electrolytic capacitor (6.3 x 5.8) Panasonic EEVFK1E470P |
+| C6 | 1 | 0.0047µF ±10%, 250VAC X7R ceramic capacitor (2220) Murata GA355DR7GC472KY02L |
+| C7, C11, C12 | 3 | 0.22µF ±10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H224KA01B |
+| C8, C10 | 0 | Not installed, ceramic capacitors (0603) |
+| C9 | 1 | 2200pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H222K |
+| C13 | 1 | 1µF ±10%, 16V X7R ceramic capacitor (0805) TDK C2012X7R1C105KT |
+| C14 | 1 | 0.022µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H223KT |
+| C15 | 1 | 1µF ±10%, 25V X7R ceramic capacitor (0805) TDK C2012X7R1E105KT |
+| C16 | 1 | 15µF ±10%, 35V tantalum capacitor (D case) Kemet T491D156K035AS |
+| C17 | 0 | Not installed, ceramic capacitor (0805) |
+| D1 | 1 | 40V, 10A Schottky diode (POWERMITE 3) Diodes Inc. SBM1040 |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                   |
-|---------------|-------|---------------------------------------------------------------------------------------------------------------|
-| D2            |     1 | 200V, 1.5A super-fast diode (SMD) Vishay/Telefunken BYG20D                                                    |
-| D3            |     0 | Not installed; 250V, 250mA high- voltage switching diode (SOD-123) Central Semiconductor CMHD2003 (when used) |
-| D4            |     1 | 5.6V, 0.5W zener diode (SOD-123) Diodes Inc. BZT52C5V6                                                        |
-| D5            |     1 | 18V, 0.5W zener diode (SOD-123) Diodes Inc. BZT52C18                                                          |
-| D6            |     1 | 75V, 250mA high-speed diode (SOT23) Central Semiconductor CMPD914                                             |
-| D7            |     0 | Not installed; 14V, 250mW zener diode (SOD-323) Central Semiconductor CMDZ5244B (when used)                   |
-| D8            |     1 | 40V 0.5A Schottky diode (SOT23) Zetex ZHCS500                                                                 |
-| JU1           |     1 | 2-pin header                                                                                                  |
-| L1            |     1 | 3A ferrite bead inductor (1806) Fair-Rite 2518066007Y3                                                        |
-| L2            |     1 | 100mA ferrite bead inductor (0805) Fair-Rite 2508051027Y0                                                     |
-| N1            |     1 | 200V, 1.2A N-channel MOSFET (8-pin SO) International Rectifier IRF7464                                        |
-| R1            |     1 | 22.6k Ω ±1% resistor (0603)                                                                                   |
-| R2            |     1 | 2.49k Ω ±1% resistor (0603)                                                                                   |
-| R3            |     1 | 1M Ω ±1% resistor (0805)                                                                                      |
-| R4            |     1 | 42.2k Ω 1% resistor (0805)                                                                                    |
-| R5            |     1 | 0.170 Ω ±1% power resistor (1206) Dale-Vishay WSL-12060.170 Ω ±1%                                             |
-| R6            |     1 | 33k Ω ±5% resistor (1206)                                                                                     |
-| R7, R12       |     2 | 1.2k Ω ±5% resistors (1206)                                                                                   |
-| R8            |     0 | Not installed                                                                                                 |
-| R9            |     1 | 14.3k Ω ±1% resistor (0603)                                                                                   |
-| R10           |     1 | 0 Ω ±5% resistor (0805)                                                                                       |
-| R11           |     1 | 100 Ω ±5% resistor (0603)                                                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D2 | 1 | 200V, 1.5A super-fast diode (SMD) Vishay/Telefunken BYG20D |
+| D3 | 0 | Not installed; 250V, 250mA high- voltage switching diode (SOD-123) Central Semiconductor CMHD2003 (when used) |
+| D4 | 1 | 5.6V, 0.5W zener diode (SOD-123) Diodes Inc. BZT52C5V6 |
+| D5 | 1 | 18V, 0.5W zener diode (SOD-123) Diodes Inc. BZT52C18 |
+| D6 | 1 | 75V, 250mA high-speed diode (SOT23) Central Semiconductor CMPD914 |
+| D7 | 0 | Not installed; 14V, 250mW zener diode (SOD-323) Central Semiconductor CMDZ5244B (when used) |
+| D8 | 1 | 40V 0.5A Schottky diode (SOT23) Zetex ZHCS500 |
+| JU1 | 1 | 2-pin header |
+| L1 | 1 | 3A ferrite bead inductor (1806) Fair-Rite 2518066007Y3 |
+| L2 | 1 | 100mA ferrite bead inductor (0805) Fair-Rite 2508051027Y0 |
+| N1 | 1 | 200V, 1.2A N-channel MOSFET (8-pin SO) International Rectifier IRF7464 |
+| R1 | 1 | 22.6k Ω ±1% resistor (0603) |
+| R2 | 1 | 2.49k Ω ±1% resistor (0603) |
+| R3 | 1 | 1M Ω ±1% resistor (0805) |
+| R4 | 1 | 42.2k Ω 1% resistor (0805) |
+| R5 | 1 | 0.170 Ω ±1% power resistor (1206) Dale-Vishay WSL-12060.170 Ω ±1% |
+| R6 | 1 | 33k Ω ±5% resistor (1206) |
+| R7, R12 | 2 | 1.2k Ω ±5% resistors (1206) |
+| R8 | 0 | Not installed |
+| R9 | 1 | 14.3k Ω ±1% resistor (0603) |
+| R10 | 1 | 0 Ω ±5% resistor (0805) |
+| R11 | 1 | 100 Ω ±5% resistor (0603) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -110,12 +110,12 @@ Note: Indicate that you are using the MAX5052A when contacting these component s
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| T1            |     1 | 35µH, 10W transformer (10-pin Gull Wing) Cooper-Coiltronics CTX03-16034 |
-| U1            |     1 | MAX5052AEUA (8-pin µMAX)                                                |
-| -             |     1 | Shunt (JU1)                                                             |
-| -             |     1 | MAX5052A PC board                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| T1 | 1 | 35µH, 10W transformer (10-pin Gull Wing) Cooper-Coiltronics CTX03-16034 |
+| U1 | 1 | MAX5052AEUA (8-pin µMAX) |
+| - | 1 | Shunt (JU1) |
+| - | 1 | MAX5052A PC board |
 
 ## Quick Start
 
@@ -149,10 +149,10 @@ Primary-side regulation through feedback resistors R1, R2, rectifier D6, and the
 
 ## Table 1. Jumper JU1 Shutdown Mode
 
-| SHUNT LOCATION   | MAX5052A UVLO/EN Pin                               | MAX5052A OUTPUT                            |
-|------------------|----------------------------------------------------|--------------------------------------------|
-| None             | UVLO resistors R3 and R4 determine startup voltage | MAX5052A enabled: VOUT1 = +5V VOUT2 = +15V |
-| Installed        | Pulled low to -VIN                                 | Shutdown mode                              |
+| SHUNT LOCATION | MAX5052A UVLO/EN Pin | MAX5052A OUTPUT |
+| - | - | - |
+| None | UVLO resistors R3 and R4 determine startup voltage | MAX5052A enabled: VOUT1 = +5V VOUT2 = +15V |
+| Installed | Pulled low to -VIN | Shutdown mode |
 
 ## Shutdown Mode and Remote-Control Method
 

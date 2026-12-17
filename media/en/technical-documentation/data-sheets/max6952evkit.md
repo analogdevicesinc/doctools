@@ -5,16 +5,16 @@ The MAX6952 evaluation kit (EV kit) is an assembled and tested printed circuit b
 
 Windows® 95/98/2000-compatible software provides a user-friendly interface to demonstrate the features of the MAX6952 IC. The program is menu driven and offers a graphic interface with control buttons.
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                               |
-|----------------|-------|---------------------------------------------------------------------------|
-| C1, C7, C9     |     3 | 47µF, 10V low-ESR POSCAPs (C) Sanyo 10TPB47MC                             |
-| C2             |     1 | 1µF ± 20%, 10V X7R ceramic capacitor (0805) Taiyo Yuden LMK212BJ105MG     |
-| C3-C6, C8, C10 |     6 | 0.1µF ± 10%, 16V X7R ceramic capacitors (0603) Murata GRM39X7R104K016AD   |
-| D1-D8          |     8 | Red 0.7in 5 x 7 LED dot-matrix, cathode-row displays                      |
-| D9, D10        |     2 | 200mA, 25V Schottky diodes (SOT23) Diodes Inc. BAT54C-7-F or Zetex BAT54C |
-| D11            |     1 | 200mA, 75V ultra-fast diode (SOD-123) Fairchild MMSD4148                  |
-| J1             |     1 | DB-25 male right-angle connector                                          |
-| J2             |     1 | 6-pin header                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C7, C9 | 3 | 47µF, 10V low-ESR POSCAPs (C) Sanyo 10TPB47MC |
+| C2 | 1 | 1µF ± 20%, 10V X7R ceramic capacitor (0805) Taiyo Yuden LMK212BJ105MG |
+| C3-C6, C8, C10 | 6 | 0.1µF ± 10%, 16V X7R ceramic capacitors (0603) Murata GRM39X7R104K016AD |
+| D1-D8 | 8 | Red 0.7in 5 x 7 LED dot-matrix, cathode-row displays |
+| D9, D10 | 2 | 200mA, 25V Schottky diodes (SOT23) Diodes Inc. BAT54C-7-F or Zetex BAT54C |
+| D11 | 1 | 200mA, 75V ultra-fast diode (SOD-123) Fairchild MMSD4148 |
+| J1 | 1 | DB-25 male right-angle connector |
+| J2 | 1 | 6-pin header |
 
 Windows is a registered trademark of Microsoft Corp. SPI is a trademark of Motorola, Inc.
 
@@ -34,27 +34,27 @@ Windows is a registered trademark of Microsoft Corp. SPI is a trademark of Motor
 
 ## Ordering Information
 
-| PART          | TEMP RANGE   | IC PACKAGE   |
-|---------------|--------------|--------------|
-| MAX6952EVKIT+ | 0°C to +70°C | 36 SSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX6952EVKIT+ | 0°C to +70°C | 36 SSOP |
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                   |
-|----------------|-------|---------------------------------------------------------------|
-| JU9            |     1 | 3-pin header                                                  |
-| R1-R4, R9, R10 |     6 | 10k Ω ± 5% resistors (0805)                                   |
-| R5, R6         |     2 | 61.9k Ω ± 1% resistors (0805)                                 |
-| R7             |     1 | 1M Ω ± 5% resistor (0805)                                     |
-| R8             |     1 | 680 Ω ± 5% resistor (0805)                                    |
-| EXT_CLK        |     1 | BNC connector                                                 |
-| U1, U2         |     2 | MAX6952EAX+ (36-pin SSOPs)                                    |
-| U3             |     1 | MAX1841EUB+ (10-pin µMAX)                                     |
-| U4, U6         |     2 | MAX3370EXK+ (5-pin SC70s)                                     |
-| U5             |     1 | Unbuffered hex inverter (14-pin SO) TI SN74HCU04D E4          |
-| Y1             |     1 | 4MHz ceramic resonator with capacitors Murata CSTCR4M00G53-R0 |
-| -              |     1 | Shunt (JU9)                                                   |
-| -              |     1 | PCB: MAX6952 evaluation kit+                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU9 | 1 | 3-pin header |
+| R1-R4, R9, R10 | 6 | 10k Ω ± 5% resistors (0805) |
+| R5, R6 | 2 | 61.9k Ω ± 1% resistors (0805) |
+| R7 | 1 | 1M Ω ± 5% resistor (0805) |
+| R8 | 1 | 680 Ω ± 5% resistor (0805) |
+| EXT_CLK | 1 | BNC connector |
+| U1, U2 | 2 | MAX6952EAX+ (36-pin SSOPs) |
+| U3 | 1 | MAX1841EUB+ (10-pin µMAX) |
+| U4, U6 | 2 | MAX3370EXK+ (5-pin SC70s) |
+| U5 | 1 | Unbuffered hex inverter (14-pin SO) TI SN74HCU04D E4 |
+| Y1 | 1 | 4MHz ceramic resonator with capacitors Murata CSTCR4M00G53-R0 |
+| - | 1 | Shunt (JU9) |
+| - | 1 | PCB: MAX6952 evaluation kit+ |
 
 1
 
@@ -62,15 +62,15 @@ Windows is a registered trademark of Microsoft Corp. SPI is a trademark of Motor
 
 ## Component Suppliers
 
-| SUPPLIER                  | PHONE        | WEBSITE               |
-|---------------------------|--------------|-----------------------|
-| Diodes Inc.               | 805-446-4800 | www.diodes.com        |
-| Fairchild Semiconductor   | 888-522-5372 | www.fairchildsemi.com |
-| Murata Mfg. Co., Ltd.     | 770-436-1300 | www.murata.com        |
-| SANYO North America Corp. | 619-661-6835 | www.sanyovideo.com    |
-| Taiyo Yuden               | 800-348-2496 | www.t-yuden.com       |
-| TDK Corp.                 | 847-803-6100 | www.component.tdk.com |
-| Zetex USA                 | 631-543-7100 | www.zetex.com         |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Inc. | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| SANYO North America Corp. | 619-661-6835 | www.sanyovideo.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Zetex USA | 631-543-7100 | www.zetex.com |
 
 Note: Indicate that you are using the MAX6952 when contacting these component suppliers.
 
@@ -180,29 +180,29 @@ Figure 4. MAX6952 EV Kit Level-Translation Block Diagram
 
 ## Table 1. Standalone Mode
 
-| JUMPER   | JUMPER, PCB TRACE   | JUMPER FUNCTION                                       | EV KIT MODE                                             |
-|----------|---------------------|-------------------------------------------------------|---------------------------------------------------------|
-| JU1      | Cut open            | U6 level-translator BLINK signal isolated from EV kit | Standalone , external controller connected to BLINK pad |
-| JU2      | Cut open            | U3 level-translator CLK signal isolated from EV kit   | Standalone , external controller connected to CLK pad   |
-| JU3      | Cut open            | U3 level-translator CS signal isolated from EV kit    | Standalone , external controller connected to CS pad    |
-| JU4      | Cut open            | U3 level-translator DIN signal isolated from EV kit   | Standalone , external controller connected to DIN pad   |
-| JU5      | Cut open            | U3 level-translator VCCpin isolated                   | U3 power disconnected                                   |
-| JU6      | Cut open            | U4 level-translator DOUT signal isolated from EV kit  | Standalone , external controller connected to DOUT pad  |
-| JU7      | Cut open            | U4 level-translator VCC pin isolated                  | U4 power disconnected                                   |
-| JU8      | Cut open            | U6 level-translator VCC pin isolated                  | U6 power disconnected                                   |
+| JUMPER | JUMPER, PCB TRACE | JUMPER FUNCTION | EV KIT MODE |
+| - | - | - | - |
+| JU1 | Cut open | U6 level-translator BLINK signal isolated from EV kit | Standalone , external controller connected to BLINK pad |
+| JU2 | Cut open | U3 level-translator CLK signal isolated from EV kit | Standalone , external controller connected to CLK pad |
+| JU3 | Cut open | U3 level-translator CS signal isolated from EV kit | Standalone , external controller connected to CS pad |
+| JU4 | Cut open | U3 level-translator DIN signal isolated from EV kit | Standalone , external controller connected to DIN pad |
+| JU5 | Cut open | U3 level-translator VCCpin isolated | U3 power disconnected |
+| JU6 | Cut open | U4 level-translator DOUT signal isolated from EV kit | Standalone , external controller connected to DOUT pad |
+| JU7 | Cut open | U4 level-translator VCC pin isolated | U4 power disconnected |
+| JU8 | Cut open | U6 level-translator VCC pin isolated | U6 power disconnected |
 
 ## Table 2. PC/Software Control Mode
 
-| JUMPER   | JUMPER, PCB TRACE   | JUMPER FUNCTION                           | EV KIT MODE                               |
-|----------|---------------------|-------------------------------------------|-------------------------------------------|
-| JU1      | Shorted             | U6 level translator provides BLINK signal | PC/software control through parallel port |
-| JU2      | Shorted             | U3 level translator provides CLK signal   | PC/software control through parallel port |
-| JU3      | Shorted             | U3 level translator provides CS signal    | PC/software control through parallel port |
-| JU4      | Shorted             | U3 level translator provides DIN signal   | PC/software control through parallel port |
-| JU5      | Shorted             | U3 level translator powered from VCC rail | U3 power connected                        |
-| JU6      | Shorted             | U4 level translator provides DOUT signal  | PC/software control through parallel port |
-| JU7      | Shorted             | U4 level translator powered from VCC rail | U4 power connected                        |
-| JU8      | Shorted             | U6 level translator powered from VCC rail | U6 power connected                        |
+| JUMPER | JUMPER, PCB TRACE | JUMPER FUNCTION | EV KIT MODE |
+| - | - | - | - |
+| JU1 | Shorted | U6 level translator provides BLINK signal | PC/software control through parallel port |
+| JU2 | Shorted | U3 level translator provides CLK signal | PC/software control through parallel port |
+| JU3 | Shorted | U3 level translator provides CS signal | PC/software control through parallel port |
+| JU4 | Shorted | U3 level translator provides DIN signal | PC/software control through parallel port |
+| JU5 | Shorted | U3 level translator powered from VCC rail | U3 power connected |
+| JU6 | Shorted | U4 level translator provides DOUT signal | PC/software control through parallel port |
+| JU7 | Shorted | U4 level translator powered from VCC rail | U4 power connected |
+| JU8 | Shorted | U6 level translator powered from VCC rail | U6 power connected |
 
 <!-- image -->
 
@@ -248,10 +248,10 @@ Ensure that the I/O extension cable is connected to a parallel port, and not a S
 
 Table 3. Jumper JU9 Functions
 
-| SHUNT LOCATION   | OSCILLATOR SOURCE                                   | OSCILLATOR FREQUENCY                                                     |
-|------------------|-----------------------------------------------------|--------------------------------------------------------------------------|
-| 1 and 2          | Inverter U5-C                                       | 4MHz, set by EV kit oscillator                                           |
-| 2 and 3          | EXT_CLK pad, D11, and U5-F provide V CC level clock | External TTL/CMOS clock range (1MHz to 8MHz) for the external oscillator |
+| SHUNT LOCATION | OSCILLATOR SOURCE | OSCILLATOR FREQUENCY |
+| - | - | - |
+| 1 and 2 | Inverter U5-C | 4MHz, set by EV kit oscillator |
+| 2 and 3 | EXT_CLK pad, D11, and U5-F provide V CC level clock | External TTL/CMOS clock range (1MHz to 8MHz) for the external oscillator |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

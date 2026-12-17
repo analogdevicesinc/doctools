@@ -5,18 +5,18 @@ The MAX1765 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 The MAX1765 features an internal N-channel MOSFET switch and a P-channel synchronous rectifier, and a pin-selectable forced pulse-width modulation (PWM) mode. The MAX1765 EV kit demonstrates low quiescent current and high efficiency (up to 96%) for maximum battery life. Operation at 1MHz allows the use of tiny surface-mount components.
 
-| DESIGNATION                |   QTY* | DESCRIPTION                                                        |
-|----------------------------|--------|--------------------------------------------------------------------|
-| C1, C11                    |      2 | 33µF, 16V low-ESR electrolytic caps (POSCAP) Sanyo 16TPC33M        |
-| C2, C12                    |      2 | 100µF, 6.3V low-ESR electrolytic caps (POSCAP) Sanyo 6TPC100M      |
-| C3, C7, C13, C17, C21, C22 |      6 | 1µF, 10V X5R ceramic caps (0805) Taiyo Yuden LMK212BJ105MG         |
-| C4, C14                    |      2 | 0.1µF, 50V X5R ceramic caps (0805) Taiyo Yuden UMK212BJ104KG       |
-| C5, C15                    |      2 | 0.68µF, 10V X5R ceramic caps (0805) Taiyo Yuden LMK212BJ684KG      |
-| C6, C16                    |      2 | 4.7µF, 6.3V X5R ceramic caps (0805) Taiyo Yuden JMK212BJ475KG      |
-| C8, C18                    |      2 | 0.22µF, 25V X7R ceramic caps (1206) Taiyo Yuden TMK316BJ224KF      |
-| C9, C19                    |      0 | Not installed (0805)                                               |
-| C10, C20                   |      0 | Not installed (POSCAP D2)                                          |
-| D1                         |      0 | Not installed Nihon EP10QY03 (recommended for low-voltage startup) |
+| DESIGNATION | QTY* | DESCRIPTION |
+| - | - | - |
+| C1, C11 | 2 | 33µF, 16V low-ESR electrolytic caps (POSCAP) Sanyo 16TPC33M |
+| C2, C12 | 2 | 100µF, 6.3V low-ESR electrolytic caps (POSCAP) Sanyo 6TPC100M |
+| C3, C7, C13, C17, C21, C22 | 6 | 1µF, 10V X5R ceramic caps (0805) Taiyo Yuden LMK212BJ105MG |
+| C4, C14 | 2 | 0.1µF, 50V X5R ceramic caps (0805) Taiyo Yuden UMK212BJ104KG |
+| C5, C15 | 2 | 0.68µF, 10V X5R ceramic caps (0805) Taiyo Yuden LMK212BJ684KG |
+| C6, C16 | 2 | 4.7µF, 6.3V X5R ceramic caps (0805) Taiyo Yuden JMK212BJ475KG |
+| C8, C18 | 2 | 0.22µF, 25V X7R ceramic caps (1206) Taiyo Yuden TMK316BJ224KF |
+| C9, C19 | 0 | Not installed (0805) |
+| C10, C20 | 0 | Not installed (POSCAP D2) |
+| D1 | 0 | Not installed Nihon EP10QY03 (recommended for low-voltage startup) |
 
 <!-- image -->
 
@@ -35,30 +35,30 @@ The MAX1765 features an internal N-channel MOSFET switch and a P-channel synchro
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE            |
-|--------------|---------------|-----------------------|
-| MAX1765EVKIT | 0°C to +70°C  | 16 QSOP, 16 TSSOP-EP* |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1765EVKIT | 0°C to +70°C | 16 QSOP, 16 TSSOP-EP* |
 
 *Exposed paddle
 
 ## Component List
 
-| DESIGNATION                        |   QTY* | DESCRIPTION                           |
-|------------------------------------|--------|---------------------------------------|
-| D2                                 |      1 | 1A, 30V Schottky diode Nihon EP10QY03 |
-| JU1-JU4, JU7-JU10                  |      8 | 3-pin headers                         |
-| JU5, JU11                          |      2 | 2-pin headers                         |
-| L1, L2                             |      2 | 3.3µH inductors Coilcraft DO1606T-332 |
-| R1, R9                             |      2 | 165k Ω ±1% resistors (0805)           |
-| R2, R8                             |      2 | 100k Ω ±1% resistors (0805)           |
-| R3, R4, R6, R7, R10, R11, R13, R14 |      0 | Not installed (0805)                  |
-| R5, R12                            |      2 | 4.7 Ω ±5% resistors (0805)            |
-| U1                                 |      1 | MAX1765EEE (16 QSOP)                  |
-| U2                                 |      1 | MAX1765EUE (16 TSSOP-EP)              |
-| None                               |     10 | Shunts (JU1-JU5, JU7-JU11)            |
-| None                               |      1 | MAX1765 PC board                      |
-| None                               |      1 | MAX1765 data sheet                    |
-| None                               |      1 | MAX1765 EV kit data sheet             |
+| DESIGNATION | QTY* | DESCRIPTION |
+| - | - | - |
+| D2 | 1 | 1A, 30V Schottky diode Nihon EP10QY03 |
+| JU1-JU4, JU7-JU10 | 8 | 3-pin headers |
+| JU5, JU11 | 2 | 2-pin headers |
+| L1, L2 | 2 | 3.3µH inductors Coilcraft DO1606T-332 |
+| R1, R9 | 2 | 165k Ω ±1% resistors (0805) |
+| R2, R8 | 2 | 100k Ω ±1% resistors (0805) |
+| R3, R4, R6, R7, R10, R11, R13, R14 | 0 | Not installed (0805) |
+| R5, R12 | 2 | 4.7 Ω ±5% resistors (0805) |
+| U1 | 1 | MAX1765EEE (16 QSOP) |
+| U2 | 1 | MAX1765EUE (16 TSSOP-EP) |
+| None | 10 | Shunts (JU1-JU5, JU7-JU11) |
+| None | 1 | MAX1765 PC board |
+| None | 1 | MAX1765 data sheet |
+| None | 1 | MAX1765 EV kit data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -72,11 +72,11 @@ For price, delivery, and to place orders, please contact Maxim Distribution at 1
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
-| Coilcraft   | 847-639-6400 | 847-639-1469 |
-| Nihon USA   | 661-867-2555 | 661-867-2698 |
-| Sanyo USA   | 619-661-6835 | 619-661-1055 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Nihon USA | 661-867-2555 | 661-867-2698 |
+| Sanyo USA | 619-661-6835 | 619-661-1055 |
 | Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 
 Note: Please indicate that you are using the MAX1765 when contacting these component suppliers.
@@ -127,18 +127,18 @@ Jumpers JU2 and JU8 control the CLK/SEL pin operating mode for the left and righ
 
 ## Table 1. Jumper JU1, JU7  Functions
 
-| SHUNT LOCATION   | ONA PIN           | MAX1765 OUTPUT                      |
-|------------------|-------------------|-------------------------------------|
-| 1, 2             | Connected to POUT | MAX1765 enabled, POUT = +3.3V       |
-| 2, 3             | Connected to GND  | Shutdown mode, POUT = PIN - V DIODE |
+| SHUNT LOCATION | ONA PIN | MAX1765 OUTPUT |
+| - | - | - |
+| 1, 2 | Connected to POUT | MAX1765 enabled, POUT = +3.3V |
+| 2, 3 | Connected to GND | Shutdown mode, POUT = PIN - V DIODE |
 
 ## Table 2. Jumper JU2, JU8 Functions
 
-| SHUNT LOCATION   | CLK/SEL PIN                    | OPERATING MODE                                                    |
-|------------------|--------------------------------|-------------------------------------------------------------------|
-| 1, 2             | Connected to POUT              | Forced PWM mode: PWM operation at all loads                       |
-| 2, 3             | Connected to GND               | Normal mode: PFM at light load and PWM at heavy load              |
-| None             | Clock connected to CLK/SEL pad | PWM mode synchro- nized to external 500kHz to 1200kHz range clock |
+| SHUNT LOCATION | CLK/SEL PIN | OPERATING MODE |
+| - | - | - |
+| 1, 2 | Connected to POUT | Forced PWM mode: PWM operation at all loads |
+| 2, 3 | Connected to GND | Normal mode: PFM at light load and PWM at heavy load |
+| None | Clock connected to CLK/SEL pad | PWM mode synchro- nized to external 500kHz to 1200kHz range clock |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -158,24 +158,24 @@ The MAX1765 EV kit allows each built-in LDO linear regulator to be powered from 
 
 Table 3. Jumper JU3, JU9 Functions
 
-| SHUNT LOCATION   | TRACK PIN         | OPERATING MODE     |
-|------------------|-------------------|--------------------|
-| 1, 2             | Connected to POUT | Track mode enabled |
-| 2, 3             | Connected to GND  | Normal operation   |
+| SHUNT LOCATION | TRACK PIN | OPERATING MODE |
+| - | - | - |
+| 1, 2 | Connected to POUT | Track mode enabled |
+| 2, 3 | Connected to GND | Normal operation |
 
 Table 4. Jumper JU4, JU10 Functions
 
-| SHUNT LOCATION   | ONL PIN           | LDO OPERATING MODE          |
-|------------------|-------------------|-----------------------------|
-| 1, 2             | Connected to POUT | Linear regulator enabled    |
-| 2, 3             | Connected to GND  | Linear regulator dis- abled |
+| SHUNT LOCATION | ONL PIN | LDO OPERATING MODE |
+| - | - | - |
+| 1, 2 | Connected to POUT | Linear regulator enabled |
+| 2, 3 | Connected to GND | Linear regulator dis- abled |
 
 Table 5. Jumper JU5, JU11 Functions
 
-| LOCATION   | INL PIN                         | LDO POWER SOURCE                                          |
-|------------|---------------------------------|-----------------------------------------------------------|
-| Installed  | Connected to POUT               | POUT supplies the LDO linear regulator power              |
-| None       | Connected to external DC source | External source sup- plies the LDO linear regulator power |
+| LOCATION | INL PIN | LDO POWER SOURCE |
+| - | - | - |
+| Installed | Connected to POUT | POUT supplies the LDO linear regulator power |
+| None | Connected to external DC source | External source sup- plies the LDO linear regulator power |
 
 Note: INL must be powered to use the boost switching regulator circuit. If the LDO linear regulator is not used, INL must be connected to POUT (JU5 or JU11 installed) or a higher external source applied to the INL pad.
 

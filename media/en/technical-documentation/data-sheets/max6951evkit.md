@@ -9,14 +9,14 @@ Note: The MAX6951 EV kit software can be downloaded from the Maxim website at ww
 
 SPI is a trademark of Motorola, Inc. Windows is a registered trademark of Microsoft Corp.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| C1            |     1 | 10µF ± 20%, 16V X7R ceramic capacitor (1812) TDK C4532X7R1C106M      |
-| C2            |     1 | 10µF ± 10%, 10V tantalum capacitor (A) Kemet T494A106K010AT          |
-| C3, C4        |     2 | 0.1µF ± 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
-| C5            |     1 | 47µF, 6.3V low-ESR POSCAP (C) capacitor Sanyo 6TPA47M                |
-| C6            |     1 | 18pF ± 5%, 50V C0G ceramic capacitor (0603) Murata GRM39C0G180J050AD |
-| C7            |     1 | 1µF, 16V X7R ceramic capacitor (1206) Murata GRM42-6X7R105K016       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ± 20%, 16V X7R ceramic capacitor (1812) TDK C4532X7R1C106M |
+| C2 | 1 | 10µF ± 10%, 10V tantalum capacitor (A) Kemet T494A106K010AT |
+| C3, C4 | 2 | 0.1µF ± 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C5 | 1 | 47µF, 6.3V low-ESR POSCAP (C) capacitor Sanyo 6TPA47M |
+| C6 | 1 | 18pF ± 5%, 50V C0G ceramic capacitor (0603) Murata GRM39C0G180J050AD |
+| C7 | 1 | 1µF, 16V X7R ceramic capacitor (1206) Murata GRM42-6X7R105K016 |
 
 <!-- image -->
 
@@ -32,26 +32,26 @@ SPI is a trademark of Motorola, Inc. Windows is a registered trademark of Micros
 
 ## Ordering Information
 
-| PART           | TEMP RANGE    | IC PACKAGE   |
-|----------------|---------------|--------------|
-| MAX6951EVKIT   | 0°C to +70°C* | 16 QSOP-EP** |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX6951EVKIT | 0°C to +70°C* | 16 QSOP-EP** |
 | MAX6951EVKIT + | 0°C to +70°C* | 16 QSOP-EP** |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                       |
-|---------------|-------|-----------------------------------------------------------------------------------|
-| D1-D4         |     4 | Red, two-digit, 7-segment common-cathode LED displays (0.560in) Fairchild MAN6940 |
-| D5, D6        |     2 | 200mA, 25V Schottky diodes (SOT23) Fairchild BAT54C                               |
-| J1            |     1 | DB25 male right-angle connector                                                   |
-| J2            |     1 | 5-pin header                                                                      |
-| R1, R2, R3    |     3 | 10k Ω ± 5% resistors (0805)                                                       |
-| R4            |     1 | 93.1k Ω ± 1% resistor (0805)                                                      |
-| R5, R6        |     2 | Not installed (0805)                                                              |
-| U1            |     1 | MAX6951EEE+ (16-pin QSOP-EP)                                                      |
-| U2            |     1 | MAX604ESA+ (8-pin SO)                                                             |
-| U3            |     1 | MAX1841EUB+ (10-pin µMAX ® )                                                      |
-| -             |     1 | PCB: MAX6951 Evaluation Kit+                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1-D4 | 4 | Red, two-digit, 7-segment common-cathode LED displays (0.560in) Fairchild MAN6940 |
+| D5, D6 | 2 | 200mA, 25V Schottky diodes (SOT23) Fairchild BAT54C |
+| J1 | 1 | DB25 male right-angle connector |
+| J2 | 1 | 5-pin header |
+| R1, R2, R3 | 3 | 10k Ω ± 5% resistors (0805) |
+| R4 | 1 | 93.1k Ω ± 1% resistor (0805) |
+| R5, R6 | 2 | Not installed (0805) |
+| U1 | 1 | MAX6951EEE+ (16-pin QSOP-EP) |
+| U2 | 1 | MAX604ESA+ (8-pin SO) |
+| U3 | 1 | MAX1841EUB+ (10-pin µMAX ® ) |
+| - | 1 | PCB: MAX6951 Evaluation Kit+ |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -67,13 +67,13 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
-| KEMET Corp.             | 864-963-6300 | www.kemet.com         |
-| Murata Mfg. Co., Ltd.   | 770-436-1300 | www.murata.com        |
-| SANYO NA Corp.          | 619-661-6835 | www.sanyodevice.com   |
-| TDK Corp.               | 847-803-6100 | www.component.tdk.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| SANYO NA Corp. | 619-661-6835 | www.sanyodevice.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX6951 when contacting these component suppliers.
 
@@ -200,23 +200,23 @@ The MAX6951 EV kit features several jumpers to reconfigure  the  EV  kit  for  s
 
 Table 1. JU1 Functions
 
-| JUMPER   | JUMPER, PCB TRACE   | JUMPER FUNCTION                                                 | EV KIT MODE                                             |
-|----------|---------------------|-----------------------------------------------------------------|---------------------------------------------------------|
-| JU1      | Shorted             | LDO linear regulator U2 supplies power                          | LDO supplies +3.3V or user-selectable voltage*          |
-| JU1      | Cut open            | LDO linear regulator U2 output isolated from EV kit's V CC pins | EXT_VCC pad supplies EV kit power, range +2.7V to +5.5V |
+| JUMPER | JUMPER, PCB TRACE | JUMPER FUNCTION | EV KIT MODE |
+| - | - | - | - |
+| JU1 | Shorted | LDO linear regulator U2 supplies power | LDO supplies +3.3V or user-selectable voltage* |
+| JU1 | Cut open | LDO linear regulator U2 output isolated from EV kit's V CC pins | EXT_VCC pad supplies EV kit power, range +2.7V to +5.5V |
 
 Table 2. JU2 to JU5 Functions
 
-| JUMPER   | JUMPER, PCB TRACE   | JUMPER FUNCTION                                     | EV KIT MODE                                             |
-|----------|---------------------|-----------------------------------------------------|---------------------------------------------------------|
-| JU2      | Cut open            | U3 level translator CLK signal isolated from EV kit | Stand-alone , external controller connected to CLK pad* |
-| JU3      | Cut open            | U3 level translator CS signal isolated from EV kit  | Stand-alone , external controller connected to CS pad*  |
-| JU4      | Cut open            | U3 level translator DIN signal isolated from EV kit | Stand-alone , external controller connected to DIN pad* |
-| JU5      | Cut open            | U3 level translator V CC pin isolated               | U3 power disconnected, translator not required          |
-| JU2      | Shorted             | U3 level translator provides CLK signal             | PC/software control through parallel port               |
-| JU3      | Shorted             | U3 level translator provides CS signal              | PC/software control through parallel port               |
-| JU4      | Shorted             | U3 level translator provides DIN signal             | PC/software control through parallel port               |
-| JU5      | Shorted             | U3 level translator powered from V CC rail          | U3 power connected, translator required                 |
+| JUMPER | JUMPER, PCB TRACE | JUMPER FUNCTION | EV KIT MODE |
+| - | - | - | - |
+| JU2 | Cut open | U3 level translator CLK signal isolated from EV kit | Stand-alone , external controller connected to CLK pad* |
+| JU3 | Cut open | U3 level translator CS signal isolated from EV kit | Stand-alone , external controller connected to CS pad* |
+| JU4 | Cut open | U3 level translator DIN signal isolated from EV kit | Stand-alone , external controller connected to DIN pad* |
+| JU5 | Cut open | U3 level translator V CC pin isolated | U3 power disconnected, translator not required |
+| JU2 | Shorted | U3 level translator provides CLK signal | PC/software control through parallel port |
+| JU3 | Shorted | U3 level translator provides CS signal | PC/software control through parallel port |
+| JU4 | Shorted | U3 level translator provides DIN signal | PC/software control through parallel port |
+| JU5 | Shorted | U3 level translator powered from V CC rail | U3 power connected, translator required |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -242,16 +242,16 @@ Ensure that the I/O extension cable is connected to a parallel port, and not a S
 
 ## Table 3. JU6 Functions
 
-| SHORT LOCATION    | MAX604 SET PIN                   | EV KIT MODE                                                                    |
-|-------------------|----------------------------------|--------------------------------------------------------------------------------|
-| 1 and 2           | Connected to resistors R5 and R6 | User-selected voltage, +2.7V to +5.5V range, VIN range +5.5V to +6.5V at 500mA |
-| 2 and 3 (default) | Connected to GND                 | +3.3V mode, VIN range +4.0V to +6.5V at 500mA                                  |
+| SHORT LOCATION | MAX604 SET PIN | EV KIT MODE |
+| - | - | - |
+| 1 and 2 | Connected to resistors R5 and R6 | User-selected voltage, +2.7V to +5.5V range, VIN range +5.5V to +6.5V at 500mA |
+| 2 and 3 (default) | Connected to GND | +3.3V mode, VIN range +4.0V to +6.5V at 500mA |
 
 ## Table 4. JU7 Functions
 
-| JUMPER/SHORT LOCATION                                               | MAX6951 OSC PIN                             | OSCILLATOR FREQUENCY                                                     |
-|---------------------------------------------------------------------|---------------------------------------------|--------------------------------------------------------------------------|
-| 1 and 2 (PC trace shorts pins 1 and 2)                              | Connected to capacitor C6                   | 4MHz, set by capacitor C6 and resistor R4                                |
+| JUMPER/SHORT LOCATION | MAX6951 OSC PIN | OSCILLATOR FREQUENCY |
+| - | - | - |
+| 1 and 2 (PC trace shorts pins 1 and 2) | Connected to capacitor C6 | 4MHz, set by capacitor C6 and resistor R4 |
 | 2 and 3 (PC shorting trace cut open, wire soldered to pins 2 and 3) | Connected to EXT_OSC pad and TTL/CMOS clock | External TTL/CMOS clock range (1MHz to 8MHz) for the external oscillator |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_

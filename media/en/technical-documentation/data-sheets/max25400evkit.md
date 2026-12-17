@@ -70,38 +70,38 @@ Jumper JU1 on the EV kit selects the reference voltage for the device's IN pin. 
 
 ## Table 1. MAX25400 IN Reference Voltage Selection (J1)
 
-| SHUNT POSITION   | IN PIN                     |
-|------------------|----------------------------|
-| 1-2              | Connected to on-board LDO  |
-| 2-3              | Connected to IN test point |
-| Not installed    | Unconnected                |
+| SHUNT POSITION | IN PIN |
+| - | - |
+| 1-2 | Connected to on-board LDO |
+| 2-3 | Connected to IN test point |
+| Not installed | Unconnected |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX25400EVKIT# | EV Kit |
 
 # Denotes RoHS compliance.
 
 ## MAX25400 EV Bill of Materials
 
-| REF DES                    | MFG PART #         | MANUFACTURER                    | DESCRIPTION                                                                                                                                                                            |
-|----------------------------|--------------------|---------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| BUMPER1-BUMPER4            | SJ-5306(CLEAR)     | 3MELECTRONIC SOLUTIONS DIVISION | BUMPER; CLEAR-HEMISPHERICAL SHAPE EVKIT EH0875; 0.375D/0.15BH; RESILIENT ELASTOMER POLYURETHANE                                                                                        |
-| C3, C5                     | CC0402KRX5R6BB105  | YAGEO                           | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 10V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R                                                                                                |
-| C4                         | GCM21BC71C106KE35  | MURATA                          | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S; AUTO                                                                                        |
-| C6                         | GCM219R71C105KA37  | MURATA                          | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                                               |
-| EXT_IN, FAULTB, GND1, GND2 | 5020               | KEYSTONE                        | EVKIT PART - MAXIM PAD; TEST POINT; PIN DIA=0.094IN; TOTAL LENGTH=0.350IN; BOARD HOLE=0.040IN; NONE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN |
-| J1                         | TSW-103-23-G-S     | SAMTEC                          | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 3PINS; -55 DEGC TO +125 DEGC                                                                                                            |
-| J2                         | KUSBX-SMT2AP5S-B   | KYCON                           | CONNECTOR; MALE; SMT; USB A-TYPE PLUG; RIGHT ANGLE; 4PINS                                                                                                                              |
-| J3                         | KUSBX-SMT-AS1N-W30 | KYCON                           | CONNECTOR; FEMALE; SMT; USB A-TYPE RECEPTACLE; RIGHT ANGLE; 4PINS                                                                                                                      |
-| R2                         | ERJ-2RKF1002       | PANASONIC                       | RESISTOR; 0402; 10K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                                 |
-| SHUNT_J1                   | QPC02SXGN-RC       | SULLINS ELECTRONICS CORP.       | CONNECTOR; FEMALE; 0.100IN CC; OPEN TOP; JUMPER; STRAIGHT; 2PINS                                                                                                                       |
-| U1                         | MAX25400GTCA/V+    | MAXIM                           | EVKIT PART - IC; AUTOMOTIVE HI-SPEED USB 2.0 PROTECTOR; PACKAGE OUTLINE DRAWING: 21-0136; LAND PATTERN NUMBER: 90-0019; PACKAGE CODE: T1233+5C                                         |
-| U2                         | MAX15007AATT+      | MAXIM                           | IC; VREG; ULTRA-LOW QUIESCENT-CURRENT LINEAR REGULATOR; TDFN6-EP 3X3                                                                                                                   |
-| VBUS                       | 5008               | KEYSTONE                        | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST     |
-| VDD                        | 5005               | N/A                             | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISHED                                                                  |
+| REF DES | MFG PART # | MANUFACTURER | DESCRIPTION |
+| - | - | - | - |
+| BUMPER1-BUMPER4 | SJ-5306(CLEAR) | 3MELECTRONIC SOLUTIONS DIVISION | BUMPER; CLEAR-HEMISPHERICAL SHAPE EVKIT EH0875; 0.375D/0.15BH; RESILIENT ELASTOMER POLYURETHANE |
+| C3, C5 | CC0402KRX5R6BB105 | YAGEO | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 10V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| C4 | GCM21BC71C106KE35 | MURATA | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S; AUTO |
+| C6 | GCM219R71C105KA37 | MURATA | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| EXT_IN, FAULTB, GND1, GND2 | 5020 | KEYSTONE | EVKIT PART - MAXIM PAD; TEST POINT; PIN DIA=0.094IN; TOTAL LENGTH=0.350IN; BOARD HOLE=0.040IN; NONE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN |
+| J1 | TSW-103-23-G-S | SAMTEC | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 3PINS; -55 DEGC TO +125 DEGC |
+| J2 | KUSBX-SMT2AP5S-B | KYCON | CONNECTOR; MALE; SMT; USB A-TYPE PLUG; RIGHT ANGLE; 4PINS |
+| J3 | KUSBX-SMT-AS1N-W30 | KYCON | CONNECTOR; FEMALE; SMT; USB A-TYPE RECEPTACLE; RIGHT ANGLE; 4PINS |
+| R2 | ERJ-2RKF1002 | PANASONIC | RESISTOR; 0402; 10K OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| SHUNT_J1 | QPC02SXGN-RC | SULLINS ELECTRONICS CORP. | CONNECTOR; FEMALE; 0.100IN CC; OPEN TOP; JUMPER; STRAIGHT; 2PINS |
+| U1 | MAX25400GTCA/V+ | MAXIM | EVKIT PART - IC; AUTOMOTIVE HI-SPEED USB 2.0 PROTECTOR; PACKAGE OUTLINE DRAWING: 21-0136; LAND PATTERN NUMBER: 90-0019; PACKAGE CODE: T1233+5C |
+| U2 | MAX15007AATT+ | MAXIM | IC; VREG; ULTRA-LOW QUIESCENT-CURRENT LINEAR REGULATOR; TDFN6-EP 3X3 |
+| VBUS | 5008 | KEYSTONE | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
+| VDD | 5005 | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISHED |
 
 Evaluates: MAX25400
 
@@ -139,9 +139,9 @@ MAX25400 EV Kit PCB Layout-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 6/20            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

@@ -7,22 +7,22 @@ The EV kit, as configured, provides the following outputs from a +10VDC to +13.2
 
 The MAX8728 switches at 1.5MHz, allowing the use of tiny  surface-mount components. The EV kit can also operate at a lower frequency with component changes. The MAX8728 TQFN package (0.8mm maximum height) with low-profile external components allows this circuit to be less than 2mm high.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| C1            |     1 | 1µF ± 10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105K     |
-| C2, C13       |     2 | 0.22µF ± 20%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C224M |
-| C3-C7         |     5 | 10µF ± 20%, 16V X5R ceramic capacitors (1206) TDK C3216X5R1C106M   |
-| C8            |     1 | 0.01µF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H103K  |
-| C9            |     1 | 22µF ± 20%, 6.3V X7R ceramic capacitor (1206) TDK C3216X7R0J226M   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ± 10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105K |
+| C2, C13 | 2 | 0.22µF ± 20%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C224M |
+| C3-C7 | 5 | 10µF ± 20%, 16V X5R ceramic capacitors (1206) TDK C3216X5R1C106M |
+| C8 | 1 | 0.01µF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H103K |
+| C9 | 1 | 22µF ± 20%, 6.3V X7R ceramic capacitor (1206) TDK C3216X7R0J226M |
 
 ## Component List
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                       |
-|------------------------|-------|-------------------------------------------------------------------|
-| C10, C11, C14, C19-C22 |     7 | 0.1µF ± 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K |
-| C12                    |     1 | 47pF ± 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H470J    |
-| C15                    |     1 | 10µF ± 20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M  |
-| C16                    |     1 | 100pF ± 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H101J   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C10, C11, C14, C19-C22 | 7 | 0.1µF ± 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K |
+| C12 | 1 | 47pF ± 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H470J |
+| C15 | 1 | 10µF ± 20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M |
+| C16 | 1 | 100pF ± 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H101J |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -45,61 +45,61 @@ The MAX8728 switches at 1.5MHz, allowing the use of tiny  surface-mount componen
 
 ## Ordering Information
 
-| PART         | TEMP RANGE    | IC PACKAGE   |
-|--------------|---------------|--------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8728EVKIT | 0°C to +70°C* | 32 TQFN-EP** |
 
 ## MAX8728 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|---------------|-------|------------------------------------------------------------------------------|
-| C17           |     1 | 220pF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H221K             |
-| C18           |     1 | 1µF ± 10%, 50V X7R ceramic capacitor (1206) TDK C3216X7R1H105K               |
-| C23           |     1 | 1500pF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H152K            |
-| C24           |     1 | 1000pF ± 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H102J             |
-| C25, C26      |     0 | Not installed, capacitors (1206)                                             |
-| C27           |     0 | Not installed, capacitor (0603)                                              |
-| C28           |     1 | 10pF ± 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H100J               |
-| D1, D2        |     2 | 3A, 30V Schottky diodes (M-flat) Toshiba CMS02                               |
-| D3            |     1 | 250mA, 75V high-speed silicon diode (SOD-523) Central Semiconductor CMOD4448 |
-| D4, D5, D6    |     3 | 220mA, 100V dual diodes (SOT23) Fairchild MMBD4148SE                         |
-| JU1, JU3      |     2 | 2-pin headers                                                                |
-| JU2, JU4, JU5 |     3 | 3-pin headers                                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C17 | 1 | 220pF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H221K |
+| C18 | 1 | 1µF ± 10%, 50V X7R ceramic capacitor (1206) TDK C3216X7R1H105K |
+| C23 | 1 | 1500pF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H152K |
+| C24 | 1 | 1000pF ± 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H102J |
+| C25, C26 | 0 | Not installed, capacitors (1206) |
+| C27 | 0 | Not installed, capacitor (0603) |
+| C28 | 1 | 10pF ± 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H100J |
+| D1, D2 | 2 | 3A, 30V Schottky diodes (M-flat) Toshiba CMS02 |
+| D3 | 1 | 250mA, 75V high-speed silicon diode (SOD-523) Central Semiconductor CMOD4448 |
+| D4, D5, D6 | 3 | 220mA, 100V dual diodes (SOT23) Fairchild MMBD4148SE |
+| JU1, JU3 | 2 | 2-pin headers |
+| JU2, JU4, JU5 | 3 | 3-pin headers |
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                    |
-|---------------|-------|----------------------------------------------------------------|
-| JU6           |     0 | Not installed three-way jumper (four pins)                     |
-| L1            |     1 | 6.4µH, 1.5ADC inductor Sumida CDRH6D12-6R4                     |
-| L2            |     1 | 2.6µH, 2.6ADC inductor Sumida CDRH6D12-2R6                     |
-| P1            |     1 | 2.4A, -20V p-channel MOSFET (3-pin SuperSOT) Fairchild FDN304P |
-| R1            |     1 | 6.49k Ω ± 1% resistor (0805)                                   |
-| R2, R16       |     2 | 10k Ω ± 1% resistors (0805)                                    |
-| R3, R10       |     2 | 100k Ω ± 5% resistors (0805)                                   |
-| R4            |     1 | 10 Ω ± 5% resistor (0805)                                      |
-| R5            |     1 | 44.2k Ω ± 1% resistor (0805)                                   |
-| R6            |     1 | 158k Ω ± 1% resistor (0805)                                    |
-| R7            |     1 | 115k Ω ± 1% resistor (0805)                                    |
-| R8            |     1 | 20k Ω ± 1% resistor (0805)                                     |
-| R9            |     1 | 160k Ω ± 5% resistor (0805)                                    |
-| R11           |     1 | 127k Ω ± 1% resistor (0805)                                    |
-| R12, R15      |     2 | 22.1k Ω ± 1% resistors (0805)                                  |
-| R13           |     1 | 2k Ω ± 5% resistor (0805)                                      |
-| R14           |     1 | 287k Ω ± 1% resistor (0805)                                    |
-| U1            |     1 | MAX8728ETJ+ (32-pin TQFN-EP 5mm x 5mm x 0.8mm)                 |
-| -             |     5 | Shunts                                                         |
-| -             |     1 | MAX8728 EV kit PC board                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU6 | 0 | Not installed three-way jumper (four pins) |
+| L1 | 1 | 6.4µH, 1.5ADC inductor Sumida CDRH6D12-6R4 |
+| L2 | 1 | 2.6µH, 2.6ADC inductor Sumida CDRH6D12-2R6 |
+| P1 | 1 | 2.4A, -20V p-channel MOSFET (3-pin SuperSOT) Fairchild FDN304P |
+| R1 | 1 | 6.49k Ω ± 1% resistor (0805) |
+| R2, R16 | 2 | 10k Ω ± 1% resistors (0805) |
+| R3, R10 | 2 | 100k Ω ± 5% resistors (0805) |
+| R4 | 1 | 10 Ω ± 5% resistor (0805) |
+| R5 | 1 | 44.2k Ω ± 1% resistor (0805) |
+| R6 | 1 | 158k Ω ± 1% resistor (0805) |
+| R7 | 1 | 115k Ω ± 1% resistor (0805) |
+| R8 | 1 | 20k Ω ± 1% resistor (0805) |
+| R9 | 1 | 160k Ω ± 5% resistor (0805) |
+| R11 | 1 | 127k Ω ± 1% resistor (0805) |
+| R12, R15 | 2 | 22.1k Ω ± 1% resistors (0805) |
+| R13 | 1 | 2k Ω ± 5% resistor (0805) |
+| R14 | 1 | 287k Ω ± 1% resistor (0805) |
+| U1 | 1 | MAX8728ETJ+ (32-pin TQFN-EP 5mm x 5mm x 0.8mm) |
+| - | 5 | Shunts |
+| - | 1 | MAX8728 EV kit PC board |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
-| Central Semiconductor   | 631-435-1110 | www.centralsemi.com   |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
 | Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
-| Sumida                  | 847-545-6700 | www.sumida.com        |
-| TDK                     | 847-803-6100 | www.component.tdk.com |
-| Toshiba                 | 949-455-2000 | www.toshiba.com/taec  |
+| Sumida | 847-545-6700 | www.sumida.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| Toshiba | 949-455-2000 | www.toshiba.com/taec |
 
 Note:
 
@@ -175,12 +175,12 @@ The MAX8728 EV kit features an enable input (EN). When EN is low, the step-up re
 
 Table 2. Jumper JU2 Functions (EN)
 
-| SHUNT LOCATION                                                | EN PIN CONNECTED TO                 | DELAY      | EV KIT'S STEP-DOWN REGULATOR            | EV KIT'S STEP-UP REGULATOR, POSITIVE AND NEGATIVE CHARGE- PUMP REGULATORS, HIGH-VOLTAGE SWITCH   |
-|---------------------------------------------------------------|-------------------------------------|------------|-----------------------------------------|--------------------------------------------------------------------------------------------------|
-| 1-2 (default)                                                 | C10                                 | Set by C10 | Fixed-frequency mode (after delay)      | Enabled (after delay)                                                                            |
-| 2-3                                                           | GND                                 | -          | Skip mode                               | Disabled                                                                                         |
-| Not installed                                                 | Unconnected; pulled high internally | No delay   | Fixed-frequency mode                    | Enabled                                                                                          |
-| Not installed (external logic controller connected to EN pad) | External logic controller           | No delay   | Controlled by external logic controller | Controlled by external logic controller                                                          |
+| SHUNT LOCATION | EN PIN CONNECTED TO | DELAY | EV KIT'S STEP-DOWN REGULATOR | EV KIT'S STEP-UP REGULATOR, POSITIVE AND NEGATIVE CHARGE- PUMP REGULATORS, HIGH-VOLTAGE SWITCH |
+| - | - | - | - | - |
+| 1-2 (default) | C10 | Set by C10 | Fixed-frequency mode (after delay) | Enabled (after delay) |
+| 2-3 | GND | - | Skip mode | Disabled |
+| Not installed | Unconnected; pulled high internally | No delay | Fixed-frequency mode | Enabled |
+| Not installed (external logic controller connected to EN pad) | External logic controller | No delay | Controlled by external logic controller | Controlled by external logic controller |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -188,10 +188,10 @@ Table 2. Jumper JU2 Functions (EN)
 
 ## Table 1. JU1 Jumper Selection ( SHDN )
 
-| SHUNT POSITION                                                  | SHDN PIN CONNECTED TO     | EV KIT FUNCTION                                                  |
-|-----------------------------------------------------------------|---------------------------|------------------------------------------------------------------|
-| Installed (default)                                             | VL                        | Enabled                                                          |
-| Not installed                                                   | GND (through resistor R3) | Shutdown mode                                                    |
+| SHUNT POSITION | SHDN PIN CONNECTED TO | EV KIT FUNCTION |
+| - | - | - |
+| Installed (default) | VL | Enabled |
+| Not installed | GND (through resistor R3) | Shutdown mode |
 | Not installed (external logic controller connected to SHDN pad) | External logic controller | SHDN driven by external logic controller, shutdown is active low |
 
 and the step-down regulator operates in its power-saving skip mode.
@@ -208,10 +208,10 @@ The MAX8728 EV kit features a capacitive dummy load of 1500pF (C23) at the VGON 
 
 ## Table 3. Jumper JU3 Functions (LOAD)
 
-| SHUNT LOCATION          | DUMMY LOAD (C23)   | EV KIT FUNCTION               |
-|-------------------------|--------------------|-------------------------------|
-| Installed               | Connected to VGON  | Testing mode (no panel)       |
-| Not installed (default) | Unconnected        | Normal operation (panel load) |
+| SHUNT LOCATION | DUMMY LOAD (C23) | EV KIT FUNCTION |
+| - | - | - |
+| Installed | Connected to VGON | Testing mode (no panel) |
+| Not installed (default) | Unconnected | Normal operation (panel load) |
 
 ## VGON Discharge Path
 
@@ -219,10 +219,10 @@ The MAX8728 EV kit features a method to configure the VGON discharge path using 
 
 ## Table 4. Jumper JU4 Functions (VGON Discharge)
 
-| SHUNT LOCATION   | DRN PIN CONNECTED TO                   | VGON DISCHARGED TOWARD   |
-|------------------|----------------------------------------|--------------------------|
-| 1-2 (default)    | AVDD through resistor R13 and diode D3 | AVDD                     |
-| 2-3              | PGND through resistor R13              | PGND                     |
+| SHUNT LOCATION | DRN PIN CONNECTED TO | VGON DISCHARGED TOWARD |
+| - | - | - |
+| 1-2 (default) | AVDD through resistor R13 and diode D3 | AVDD |
+| 2-3 | PGND through resistor R13 | PGND |
 
 ## High-Voltage Switch Mode (MODE)
 
@@ -234,11 +234,11 @@ The MAX8728 EV kit features an option to select the operating mode (delay or no 
 
 ## Table 5. Jumper JU5 Functions (MODE)
 
-| SHUNT LOCATION   | MODE PIN CONNECTED TO      | HIGH-VOLTAGE SWITCH MODE   |
-|------------------|----------------------------|----------------------------|
-| 1-2 (default)    | REF (through resistor R16) | No delay                   |
-| 2-3              | C17                        | Delay set by C17           |
-| Not installed    | Unconnected                | Not allowed                |
+| SHUNT LOCATION | MODE PIN CONNECTED TO | HIGH-VOLTAGE SWITCH MODE |
+| - | - | - |
+| 1-2 (default) | REF (through resistor R16) | No delay |
+| 2-3 | C17 | Delay set by C17 |
+| Not installed | Unconnected | Not allowed |
 
 ## Switching Frequency Selection (FSEL)
 
@@ -246,11 +246,11 @@ The step-down and step-up regulators on the MAX8728 EV kit switch at the same fr
 
 ## Table 6. Jumper JU6 Functions (FSEL)
 
-| SHORT LOCATION         | FSEL PIN CONNECTED TO   | EV KIT FREQUENCY   |
-|------------------------|-------------------------|--------------------|
-| 1-4 (shorted, default) | GND                     | 1.5MHz             |
-| 1-3                    | REF                     | 500kHz             |
-| 1-2                    | VL                      | 1MHz               |
+| SHORT LOCATION | FSEL PIN CONNECTED TO | EV KIT FREQUENCY |
+| - | - | - |
+| 1-4 (shorted, default) | GND | 1.5MHz |
+| 1-3 | REF | 500kHz |
+| 1-2 | VL | 1MHz |
 
 Note that jumper JU6 is not installed and is shorted between pin holes 1 and 4 by a PC board trace. To utilize jumper JU6, cut open the PC board trace between pin holes 1 and 4, and install a shorting wire between pin holes 1 and 2 for 1MHz operation, or pin holes 1 and 3 for 500kHz operation.
 

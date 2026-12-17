@@ -54,12 +54,12 @@ The EV kit is fully assembled and tested. Follow the steps below to activate the
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER   | DEFAULT SHUNT POSITION   | FUNCTION                                             |
-|----------|--------------------------|------------------------------------------------------|
-| JU1, JU2 | 1-2                      | Buck outputs enabled.                                |
-| JU6      | 1-2                      | Forced-PWM mode.                                     |
-| JU7      | 1-2                      | Switches to EXTVCC. Internal regulator disabled.     |
-| JU8, JU9 | Installed                | PGOOD_ pulls up to VBIAS when OUT_ is in regulation. |
+| JUMPER | DEFAULT SHUNT POSITION | FUNCTION |
+| - | - | - |
+| JU1, JU2 | 1-2 | Buck outputs enabled. |
+| JU6 | 1-2 | Forced-PWM mode. |
+| JU7 | 1-2 | Switches to EXTVCC. Internal regulator disabled. |
+| JU8, JU9 | Installed | PGOOD_ pulls up to VBIAS when OUT_ is in regulation. |
 
 ## Detailed Description of Hardware
 
@@ -83,27 +83,27 @@ The  internal  linear  regulator  can  be  bypassed  by  connecting  an  externa
 
 ## Table 2. Enable Control (JU1, JU2)
 
-| SHUNT POSITION   | EN_ PIN           | VOUT_    |
-|------------------|-------------------|----------|
-| 1-2*             | Connected to VBAT | Enabled  |
-| 2-3              | Connected to PGND | Disabled |
+| SHUNT POSITION | EN_ PIN | VOUT_ |
+| - | - | - |
+| 1-2* | Connected to VBAT | Enabled |
+| 2-3 | Connected to PGND | Disabled |
 
 * Default configuration.
 
 ## Table 3. Mode of Operation (JU6)
 
-| SHUNT POSITION   | FSYNC PIN         | MODE            |
-|------------------|-------------------|-----------------|
-| 1-2*             | Connected to BIAS | Forced-PWM mode |
-| 2-3              | Connected toAGND  | Skip mode       |
+| SHUNT POSITION | FSYNC PIN | MODE |
+| - | - | - |
+| 1-2* | Connected to BIAS | Forced-PWM mode |
+| 2-3 | Connected toAGND | Skip mode |
 
 ## Table 4. EXTVCC (JU7)
 
-| SHUNT POSITION   | EXTVCC PIN         | BIAS                                             |
-|------------------|--------------------|--------------------------------------------------|
-| 1-2              | Connected to VOUT1 | Switches to EXTVCC. Internal regulator disabled. |
-| 1-3*             | Connected to PGND  | Internal regulator enabled.                      |
-| 1-4              | Connected to VOUT2 | Switches to EXTVCC. Internal regulator disabled. |
+| SHUNT POSITION | EXTVCC PIN | BIAS |
+| - | - | - |
+| 1-2 | Connected to VOUT1 | Switches to EXTVCC. Internal regulator disabled. |
+| 1-3* | Connected to PGND | Internal regulator enabled. |
+| 1-4 | Connected to VOUT2 | Switches to EXTVCC. Internal regulator disabled. |
 
 Evaluates: MAX16932, MAX16933
 
@@ -147,62 +147,62 @@ Contact  Technical  Support  at www.maximintegrated. com/support for any further
 
 ## Component List
 
-| DESIGNATION                                          |   QTY | DESCRIPTION                                                             |
-|------------------------------------------------------|-------|-------------------------------------------------------------------------|
-| C1, C2, C3, C75, C83                                 |     5 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K     |
-| C4, C5, C100-C103, C105-C108, C111, C112, C119, C120 |     0 | Not installed, ceramic capacitors (0603)                                |
-| C76, C77, C84, C85                                   |     4 | 47µF ±20%, 16V X7R ceramic capacitor (2220) TDK CGA9N3X7R1C476M         |
-| C78, C86                                             |     2 | 4700pF ±10%, 50V X7R ceramic capacitors (0402) Murata GRM155R71H472K    |
-| C79                                                  |     1 | 22pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H220J        |
-| C81                                                  |     1 | 6.8µF ±10%, 16V X7R ceramic capacitor (1206) TDK C3216X7R1C685K         |
-| C82                                                  |     1 | 2.2µF ±10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A225K      |
-| C87                                                  |     1 | 33pF ±5% 50V C0G ceramic capacitor (0402) Murata GRM1555C1H330J         |
-| C88                                                  |     1 | 47µF, 50V aluminum electrolytic capacitor (E) Panasonic EEE-FK1H470P    |
-| C90-C93, C97, C116                                   |     6 | 4.7µF ±10%, 50V X7R ceramic capacitors (1210) Murata GCM32ER71H475KA55L |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3, C75, C83 | 5 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K |
+| C4, C5, C100-C103, C105-C108, C111, C112, C119, C120 | 0 | Not installed, ceramic capacitors (0603) |
+| C76, C77, C84, C85 | 4 | 47µF ±20%, 16V X7R ceramic capacitor (2220) TDK CGA9N3X7R1C476M |
+| C78, C86 | 2 | 4700pF ±10%, 50V X7R ceramic capacitors (0402) Murata GRM155R71H472K |
+| C79 | 1 | 22pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H220J |
+| C81 | 1 | 6.8µF ±10%, 16V X7R ceramic capacitor (1206) TDK C3216X7R1C685K |
+| C82 | 1 | 2.2µF ±10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A225K |
+| C87 | 1 | 33pF ±5% 50V C0G ceramic capacitor (0402) Murata GRM1555C1H330J |
+| C88 | 1 | 47µF, 50V aluminum electrolytic capacitor (E) Panasonic EEE-FK1H470P |
+| C90-C93, C97, C116 | 6 | 4.7µF ±10%, 50V X7R ceramic capacitors (1210) Murata GCM32ER71H475KA55L |
 
 Evaluates: MAX16932, MAX16933
 
-| DESIGNATION                                                                        |   QTY | DESCRIPTION                                                                             |
-|------------------------------------------------------------------------------------|-------|-----------------------------------------------------------------------------------------|
-| C117, C118                                                                         |     0 | Not installed, ceramic capacitors (2220)                                                |
-| D20, D21                                                                           |     2 | 200mA, 30V diodes (SOT23) Fairchild BAT54                                               |
-| D22, D23                                                                           |     2 | 3A, 60V Schottky diodes (SMB) Diodes B360B-13-F                                         |
-| FSYNC                                                                              |     0 | Not installed, test point                                                               |
-| JU1, JU2, JU6                                                                      |     3 | 3-pin headers                                                                           |
-| JU7                                                                                |     1 | 4-pin header                                                                            |
-| JU8, JU9                                                                           |     2 | 2-pin headers                                                                           |
-| L7, L8                                                                             |     2 | 2.2µH, 12A power inductors Vishay IHLP4040DZER2R2M01                                    |
-| PGOOD1, PGOOD2                                                                     |     2 | Test points                                                                             |
-| Q13-Q16                                                                            |     4 | 40V, 7.6A n-channel MOSFETs (8 SO) Fairchild FDS8449                                    |
-| R1, R2                                                                             |     2 | 1kΩ ±5% resistors (0603)                                                                |
-| R113, R114, R115, R117, R118, R122, R125, R126, R127, R129, R130, R134, R162, R166 |    14 | 0Ω ±5% resistors (0603)                                                                 |
-| R116, R128                                                                         |     2 | 0.015Ω ±1%, 0.5W sense resistors (1206) Panasonic ERJ-8BWFR015V IRC LRF1206LF-01-R015-F |
-| R119, R120, R121, R131, R132, R133, R146, R147, R161, R165                         |     0 | Not installed, resistors (0603)                                                         |
-| R123                                                                               |     1 | 22.1kΩ ±1% resistor (0603)                                                              |
-| R124                                                                               |     1 | 1Ω ±5% resistor (0603)                                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C117, C118 | 0 | Not installed, ceramic capacitors (2220) |
+| D20, D21 | 2 | 200mA, 30V diodes (SOT23) Fairchild BAT54 |
+| D22, D23 | 2 | 3A, 60V Schottky diodes (SMB) Diodes B360B-13-F |
+| FSYNC | 0 | Not installed, test point |
+| JU1, JU2, JU6 | 3 | 3-pin headers |
+| JU7 | 1 | 4-pin header |
+| JU8, JU9 | 2 | 2-pin headers |
+| L7, L8 | 2 | 2.2µH, 12A power inductors Vishay IHLP4040DZER2R2M01 |
+| PGOOD1, PGOOD2 | 2 | Test points |
+| Q13-Q16 | 4 | 40V, 7.6A n-channel MOSFETs (8 SO) Fairchild FDS8449 |
+| R1, R2 | 2 | 1kΩ ±5% resistors (0603) |
+| R113, R114, R115, R117, R118, R122, R125, R126, R127, R129, R130, R134, R162, R166 | 14 | 0Ω ±5% resistors (0603) |
+| R116, R128 | 2 | 0.015Ω ±1%, 0.5W sense resistors (1206) Panasonic ERJ-8BWFR015V IRC LRF1206LF-01-R015-F |
+| R119, R120, R121, R131, R132, R133, R146, R147, R161, R165 | 0 | Not installed, resistors (0603) |
+| R123 | 1 | 22.1kΩ ±1% resistor (0603) |
+| R124 | 1 | 1Ω ±5% resistor (0603) |
 
 │
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                 |
-|---------------|-------|-----------------------------|
-| R135          |     1 | 14kΩ ±1% resistor (0603)    |
-| R136          |     1 | 13.7kΩ ±1% resistor (0603)  |
-| R137          |     1 | 100kΩ ±1% resistor (0603)   |
-| R156, R157    |     2 | 51.1kΩ ±5% resistors (0603) |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R135 | 1 | 14kΩ ±1% resistor (0603) |
+| R136 | 1 | 13.7kΩ ±1% resistor (0603) |
+| R137 | 1 | 100kΩ ±1% resistor (0603) |
+| R156, R157 | 2 | 51.1kΩ ±5% resistors (0603) |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Diodes, Inc.                           | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| IRC, Inc.                              | 361-992-7900 | www.irctt.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes, Inc. | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -212,11 +212,11 @@ Evaluates: MAX16932, MAX16933
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                              |
-|---------------|-------|----------------------------------------------------------|
-| U1            |     1 | Automotive dual buck (28 TQFN-EP*) Maxim MAX16932ATIR/V+ |
-| -             |     6 | Shunts                                                   |
-| -             |     1 | PCB: MAX16932 EVKIT                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | Automotive dual buck (28 TQFN-EP*) Maxim MAX16932ATIR/V+ |
+| - | 6 | Shunts |
+| - | 1 | PCB: MAX16932 EVKIT |
 
 │
 
@@ -252,8 +252,8 @@ Figure 7. MAX16932 EV Kit Component Placement Guide-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16932EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -262,9 +262,9 @@ Figure 7. MAX16932 EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

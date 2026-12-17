@@ -1707,10 +1707,10 @@ C
 
 2 Elizabeth Drive Chelmsford, MA 01824 PH: 1-800-ANALOGD
 
-| Title ADSP-SC594 System on Module Non-Mux Ports   | Title ADSP-SC594 System on Module Non-Mux Ports   | Title ADSP-SC594 System on Module Non-Mux Ports   |
-|---------------------------------------------------|---------------------------------------------------|---------------------------------------------------|
-| Size C                                            | Board No.                                         | Rev B                                             |
-| Date 09/30/2020                                   | Date 09/30/2020                                   | of 15                                             |
+| Title ADSP-SC594 System on Module Non-Mux Ports | Title ADSP-SC594 System on Module Non-Mux Ports | Title ADSP-SC594 System on Module Non-Mux Ports |
+| - | - | - |
+| Size C | Board No. | Rev B |
+| Date 09/30/2020 | Date 09/30/2020 | of 15 |
 
 D
 
@@ -2338,10 +2338,10 @@ Chelmsford, MA 01824
 
 PH: 1-800-ANALOGD
 
-| Title Mux PortsPA-PF ADSP-SC594 System on Module   | Title Mux PortsPA-PF ADSP-SC594 System on Module   | Title Mux PortsPA-PF ADSP-SC594 System on Module   |
-|----------------------------------------------------|----------------------------------------------------|----------------------------------------------------|
-| Size C                                             | Board No.                                          | Rev B                                              |
-| Date 09/30/2020                                    | Date 09/30/2020                                    | of 15                                              |
+| Title Mux PortsPA-PF ADSP-SC594 System on Module | Title Mux PortsPA-PF ADSP-SC594 System on Module | Title Mux PortsPA-PF ADSP-SC594 System on Module |
+| - | - | - |
+| Size C | Board No. | Rev B |
+| Date 09/30/2020 | Date 09/30/2020 | of 15 |
 
 D
 
@@ -3491,17 +3491,17 @@ when using the optional circuit
 
 B
 
-| SW1: Boot mode selection switch   | SW1: Boot mode selection switch   |
-|-----------------------------------|-----------------------------------|
-| BMODE[2:0]                        | Boot Source                       |
-| 000                               | No boot/Custom ROM                |
-| 001                               | SPI2 master boot                  |
-| 010                               | SPI2 slave boot                   |
-| 011                               | UART0 slave boot                  |
-| 100                               | LP0 slave boot                    |
-| 101                               | OSPI Boot                         |
-| 110                               | Reserved                          |
-| 111                               | Reserved                          |
+| SW1: Boot mode selection switch | SW1: Boot mode selection switch |
+| - | - |
+| BMODE[2:0] | Boot Source |
+| 000 | No boot/Custom ROM |
+| 001 | SPI2 master boot |
+| 010 | SPI2 slave boot |
+| 011 | UART0 slave boot |
+| 100 | LP0 slave boot |
+| 101 | OSPI Boot |
+| 110 | Reserved |
+| 111 | Reserved |
 
 <!-- image -->
 
@@ -3525,10 +3525,10 @@ Chelmsford, MA 01824
 
 PH: 1-800-ANALOGD
 
-| Title ADSP-SC594 System on Module Clocks/Boot Mode   | Title ADSP-SC594 System on Module Clocks/Boot Mode   | Title ADSP-SC594 System on Module Clocks/Boot Mode   |
-|------------------------------------------------------|------------------------------------------------------|------------------------------------------------------|
-| Size C                                               | Board No.                                            | Rev B                                                |
-| Date 09/30/2020                                      | Date 09/30/2020                                      | of 15                                                |
+| Title ADSP-SC594 System on Module Clocks/Boot Mode | Title ADSP-SC594 System on Module Clocks/Boot Mode | Title ADSP-SC594 System on Module Clocks/Boot Mode |
+| - | - | - |
+| Size C | Board No. | Rev B |
+| Date 09/30/2020 | Date 09/30/2020 | of 15 |
 
 D
 

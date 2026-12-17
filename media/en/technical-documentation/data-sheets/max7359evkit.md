@@ -3,14 +3,14 @@
 
 The MAX7359 evaluation kit (EV kit) is an assembled and tested printed-circuit board (PCB) that demonstrates the MAX7359 2-wire interfaced low-EMI key switch controller. Windows ® 2000/XP/Vista-compatible software provides a handy user interface to exercise the features of the MAX7359.
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                                                                                       |
-|--------------------------|-------|-----------------------------------------------------------------------------------------------------------------------------------|
-| C1, C5-C9, C17, C18, C37 |     9 | 0.1µF ±10%, 10V (min) X7R ceramic capacitors (0603) TDK C1608X7R1C104K Taiyo Yuden EMK107BJ104KA Murata GRM188R71C104K            |
-| C2                       |     0 | Not installed, capacitor (0603)                                                                                                   |
-| C4                       |     1 | 0.033µF ±10%, 6.3V (min) X7R ceramic capacitor (0603) TDK C1608X7R1E333K Murata GRM188R71E333K Taiyo Yuden EMK107BJ333KA          |
-| C10, C39                 |     2 | 1µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K Murata GRM188R61C105K AVX 0603YD105MAT KEMET C0603C105K4PAC        |
-| C11, C12, C38, C40       |     4 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M TDK C3216X5R1C106M Panasonic ECJ3YB1C106M KEMET C1206C106M4PAC |
-| C15, C16                 |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J TDK C1608C0G1H100J Taiyo Yuden UMK107CG100DZ                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C5-C9, C17, C18, C37 | 9 | 0.1µF ±10%, 10V (min) X7R ceramic capacitors (0603) TDK C1608X7R1C104K Taiyo Yuden EMK107BJ104KA Murata GRM188R71C104K |
+| C2 | 0 | Not installed, capacitor (0603) |
+| C4 | 1 | 0.033µF ±10%, 6.3V (min) X7R ceramic capacitor (0603) TDK C1608X7R1E333K Murata GRM188R71E333K Taiyo Yuden EMK107BJ333KA |
+| C10, C39 | 2 | 1µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K Murata GRM188R61C105K AVX 0603YD105MAT KEMET C0603C105K4PAC |
+| C11, C12, C38, C40 | 4 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M TDK C3216X5R1C106M Panasonic ECJ3YB1C106M KEMET C1206C106M4PAC |
+| C15, C16 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J TDK C1608C0G1H100J Taiyo Yuden UMK107CG100DZ |
 
 Windows is a registered trademark of Microsoft Corp.
 
@@ -29,31 +29,31 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX7359EVKIT+ | EV kit |
 
 +Denotes lead-free and RoHS-compliant.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                    |
-|---------------|-------|----------------------------------------------------------------------------------------------------------------|
-| C30, C31      |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J TDK C1608C0G1H220J Taiyo Yuden UMK107CG220KZ |
-| H1-H4         |     4 | 6-pin headers                                                                                                  |
-| J1            |     1 | USB series type-B right-angle PC- mount receptacle                                                             |
-| J3 (JTAG)     |     1 | Vertical header, 2 x 5 pins (keyed pin 7)                                                                      |
-| JU1           |     1 | Dual-row vertical header, 2 x 4 pins                                                                           |
-| JU2           |     1 | 3-pin header                                                                                                   |
-| JU3-JU8       |     6 | 2-pin headers                                                                                                  |
-| JU9-JU13      |     0 | Not installed, 2-pin headers-PCB shorted trace                                                                 |
-| KEY0-KEY63    |    64 | Momentary 6mm pushbutton switches OMRON B3F1000                                                                |
-| L1            |     1 | Ferrite bead (0603) TDK MMZ1608R301A Murata BLM18SG700 TN1                                                     |
-| LED1-LED8     |     8 | Red LEDs (T1-3/4)                                                                                              |
-| R1, R2        |     2 | 27 Ω ±5% resistors (0603)                                                                                      |
-| R3, R7, R8    |     3 | 1.5k Ω ±5% resistors (0603)                                                                                    |
-| R4            |     1 | 470 Ω ±5% resistor (0603)                                                                                      |
-| R5            |     1 | 2.2k Ω ±5% resistor (0603)                                                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C30, C31 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J TDK C1608C0G1H220J Taiyo Yuden UMK107CG220KZ |
+| H1-H4 | 4 | 6-pin headers |
+| J1 | 1 | USB series type-B right-angle PC- mount receptacle |
+| J3 (JTAG) | 1 | Vertical header, 2 x 5 pins (keyed pin 7) |
+| JU1 | 1 | Dual-row vertical header, 2 x 4 pins |
+| JU2 | 1 | 3-pin header |
+| JU3-JU8 | 6 | 2-pin headers |
+| JU9-JU13 | 0 | Not installed, 2-pin headers-PCB shorted trace |
+| KEY0-KEY63 | 64 | Momentary 6mm pushbutton switches OMRON B3F1000 |
+| L1 | 1 | Ferrite bead (0603) TDK MMZ1608R301A Murata BLM18SG700 TN1 |
+| LED1-LED8 | 8 | Red LEDs (T1-3/4) |
+| R1, R2 | 2 | 27 Ω ±5% resistors (0603) |
+| R3, R7, R8 | 3 | 1.5k Ω ±5% resistors (0603) |
+| R4 | 1 | 470 Ω ±5% resistor (0603) |
+| R5 | 1 | 2.2k Ω ±5% resistor (0603) |
 
 1
 
@@ -61,40 +61,40 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## MAX7359 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                   |
-|---------------|-------|-------------------------------------------------------------------------------|
-| R6            |     1 | 10k Ω ±5% resistor (0603)                                                     |
-| R9            |     1 | 33k Ω ±5% resistor (0603)                                                     |
-| R10-R17       |     8 | 330 Ω ±5% resistors (0603)                                                    |
-| R18           |     1 | 0 Ω resistor (0603)                                                           |
-| R19-R23       |     0 | Not installed, resistors-PCB shorted trace (0402)                             |
-| U1            |     1 | Maxim I 2 C interfaced peripheral MAX7359ETG+ (24-pin TQFN-EP, 3.5mm x 3.5mm) |
-| U2            |     1 | Maxim LDO linear regulator MAX8511EXK25+ (5-pin SC70) (Top Mark: ADV)         |
-| U3            |     1 | Maxim LDO linear regulator MAX8511EXK33+ (5-pin SC70) (Top Mark: AEI)         |
-| U4            |     1 | Maxim RISC microcontroller MAXQ2000-RAX+ (68-pin QFN)                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R6 | 1 | 10k Ω ±5% resistor (0603) |
+| R9 | 1 | 33k Ω ±5% resistor (0603) |
+| R10-R17 | 8 | 330 Ω ±5% resistors (0603) |
+| R18 | 1 | 0 Ω resistor (0603) |
+| R19-R23 | 0 | Not installed, resistors-PCB shorted trace (0402) |
+| U1 | 1 | Maxim I 2 C interfaced peripheral MAX7359ETG+ (24-pin TQFN-EP, 3.5mm x 3.5mm) |
+| U2 | 1 | Maxim LDO linear regulator MAX8511EXK25+ (5-pin SC70) (Top Mark: ADV) |
+| U3 | 1 | Maxim LDO linear regulator MAX8511EXK33+ (5-pin SC70) (Top Mark: AEI) |
+| U4 | 1 | Maxim RISC microcontroller MAXQ2000-RAX+ (68-pin QFN) |
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                       |
-|---------------|-------|---------------------------------------------------------------------------------------------------|
-| U5            |     1 | FTDI FT232BL (32-pin TQFP, 7mm x 7mm)                                                             |
-| U6            |     1 | 93C46 type 3-wire EEPROM (8-pin SO)                                                               |
-| Y2            |     1 | 16MHz crystal (parallel resonant, 20pF load) Citizen HCM49-16.000MABJUT Suntsu SCD20B-16.000MHZ-I |
-| Y3            |     0 | Not installed, 32.768kHz watch crystal                                                            |
-| Y4            |     1 | 6MHz crystal                                                                                      |
-| -             |     8 | Shunts                                                                                            |
-| -             |     1 | PCB: MAX7359 Evaluation Kit+                                                                      |
-| -             |     4 | Rubber bumpers, 0.100in H x 0.400in Wsquare                                                       |
-| -             |     1 | USB high-speed A-to-B cable, 5ft (1.5m)                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U5 | 1 | FTDI FT232BL (32-pin TQFP, 7mm x 7mm) |
+| U6 | 1 | 93C46 type 3-wire EEPROM (8-pin SO) |
+| Y2 | 1 | 16MHz crystal (parallel resonant, 20pF load) Citizen HCM49-16.000MABJUT Suntsu SCD20B-16.000MHZ-I |
+| Y3 | 0 | Not installed, 32.768kHz watch crystal |
+| Y4 | 1 | 6MHz crystal |
+| - | 8 | Shunts |
+| - | 1 | PCB: MAX7359 Evaluation Kit+ |
+| - | 4 | Rubber bumpers, 0.100in H x 0.400in Wsquare |
+| - | 1 | USB high-speed A-to-B cable, 5ft (1.5m) |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com        |
-| Panasonic Corp.       | 714-373-7366 | www.panasonic.com     |
-| Taiyo Yuden           | 800-348-2496 | www.t-yuden.com       |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Panasonic Corp. | 714-373-7366 | www.panasonic.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX7359 when contacting these component suppliers.
 
@@ -200,36 +200,36 @@ Jumpers JU10 and JU11 optionally disconnect the MAX7359 SCL/SDA, allowing the us
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | SIGNAL     | SHUNT POSITION     | EXPLANATION                                     |
-|----------|------------|--------------------|-------------------------------------------------|
-| JU1      | AD0        | 1-2*               | AD0 = GND; I 2 C address 0x70 / 0x72            |
-| JU1      | AD0        | 3-4                | AD0 = SCL; I 2 C address 0x7C / 0x7E            |
-| JU1      | AD0        | 5-6                | AD0 = V CC ; I 2 C address 0x74 / 0x76          |
-| JU1      | AD0        | 7-8                | AD0 = SDA; I 2 C address 0x78 / 0x7A            |
-| JU2      | VCC        | 1-2                | U1 V CC = V DDIO (3.3V)                         |
-| JU2      | VCC        | 2-3                | U1 V CC = external user-provided power          |
-| JU3      | COL2/PORT2 | 1 only*            | Use COL2 for key scan                           |
-| JU3      | COL2/PORT2 | 1-2                | Use PORT2 to drive LED2                         |
-| JU4      | COL3/PORT3 | 1 only*            | Use COL3 for key scan                           |
-| JU4      | COL3/PORT3 | 1-2                | Use PORT3 to drive LED3                         |
-| JU5      | COL4/PORT4 | 1 only*            | Use COL4 for key scan                           |
-| JU5      | COL4/PORT4 | 1 and 2            | Use PORT4 to drive LED4                         |
-| JU6      | COL5/PORT5 | 1 only*            | Use COL5 for key scan                           |
-| JU6      | COL5/PORT5 | 1 and 2            | Use PORT5 to drive LED5                         |
-| JU7      | COL6/PORT6 | 1 only*            | Use COL6 for key scan                           |
-| JU7      | COL6/PORT6 | 1 and 2            | Use PORT6 to drive LED6                         |
-| JU8      | COL7/PORT7 | 1 only*            | Use COL7 for key scan                           |
-| JU8      | COL7/PORT7 | 1 and 2            | Use PORT7 to drive LED7                         |
-| JU9      | INT        | Not installed*     | INT connected to MAXQ2000                       |
-| JU9      | INT        | PCB trace cut open | INT connected to user-supplied microcontroller  |
-| JU10     | SDA        | Not installed*     | SDA connected to on-board I 2 C bus             |
-| JU10     | SDA        | PCB trace cut open | SDA must be connected to an external I 2 C bus  |
-| JU11     | SCL        | Not installed*     | SCL connected to on-board I 2 C bus             |
-| JU11     | SCL        | PCB trace cut open | SCL must be connected to an external I 2 C bus  |
-| JU12     | SDA        | Not installed*     | SDA connected to on-board pullup resistor       |
-| JU12     | SDA        | PCB trace cut open | SDA pullup resistor must be provided externally |
-| JU13     | SCL        | Not installed*     | SCL connected to on-board pullup resistor       |
-| JU13     | SCL        | PCB trace cut open | SCL pullup resistor must be provided externally |
+| JUMPER | SIGNAL | SHUNT POSITION | EXPLANATION |
+| - | - | - | - |
+| JU1 | AD0 | 1-2* | AD0 = GND; I 2 C address 0x70 / 0x72 |
+| JU1 | AD0 | 3-4 | AD0 = SCL; I 2 C address 0x7C / 0x7E |
+| JU1 | AD0 | 5-6 | AD0 = V CC ; I 2 C address 0x74 / 0x76 |
+| JU1 | AD0 | 7-8 | AD0 = SDA; I 2 C address 0x78 / 0x7A |
+| JU2 | VCC | 1-2 | U1 V CC = V DDIO (3.3V) |
+| JU2 | VCC | 2-3 | U1 V CC = external user-provided power |
+| JU3 | COL2/PORT2 | 1 only* | Use COL2 for key scan |
+| JU3 | COL2/PORT2 | 1-2 | Use PORT2 to drive LED2 |
+| JU4 | COL3/PORT3 | 1 only* | Use COL3 for key scan |
+| JU4 | COL3/PORT3 | 1-2 | Use PORT3 to drive LED3 |
+| JU5 | COL4/PORT4 | 1 only* | Use COL4 for key scan |
+| JU5 | COL4/PORT4 | 1 and 2 | Use PORT4 to drive LED4 |
+| JU6 | COL5/PORT5 | 1 only* | Use COL5 for key scan |
+| JU6 | COL5/PORT5 | 1 and 2 | Use PORT5 to drive LED5 |
+| JU7 | COL6/PORT6 | 1 only* | Use COL6 for key scan |
+| JU7 | COL6/PORT6 | 1 and 2 | Use PORT6 to drive LED6 |
+| JU8 | COL7/PORT7 | 1 only* | Use COL7 for key scan |
+| JU8 | COL7/PORT7 | 1 and 2 | Use PORT7 to drive LED7 |
+| JU9 | INT | Not installed* | INT connected to MAXQ2000 |
+| JU9 | INT | PCB trace cut open | INT connected to user-supplied microcontroller |
+| JU10 | SDA | Not installed* | SDA connected to on-board I 2 C bus |
+| JU10 | SDA | PCB trace cut open | SDA must be connected to an external I 2 C bus |
+| JU11 | SCL | Not installed* | SCL connected to on-board I 2 C bus |
+| JU11 | SCL | PCB trace cut open | SCL must be connected to an external I 2 C bus |
+| JU12 | SDA | Not installed* | SDA connected to on-board pullup resistor |
+| JU12 | SDA | PCB trace cut open | SDA pullup resistor must be provided externally |
+| JU13 | SCL | Not installed* | SCL connected to on-board pullup resistor |
+| JU13 | SCL | PCB trace cut open | SCL pullup resistor must be provided externally |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

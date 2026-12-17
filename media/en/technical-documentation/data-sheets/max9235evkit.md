@@ -5,13 +5,13 @@ The MAX9235 evaluation kit (EV kit) is a fully assembled and tested printed-circ
 
 The EV kit requires a single 3.3V supply and two reference clock inputs with a 16MHz to 40MHz range to operate. The 10-bit parallel input data is connected to a 24-pin header and the output data is sampled at a separate 24-pin header. The EV kit circuit can be modified to  isolate  and  evaluate  the  MAX9235 and MAX9206 independently.
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                        |
-|----------------|-------|--------------------------------------------------------------------|
-| C1, C3, C5, C8 |     4 | 10nF ±10%, 50V X5R ceramic capacitors (0603) TDK C1608X5R1H103K    |
-| C2, C4, C6, C7 |     4 | 100nF ±10%, 50V X5R ceramic capacitors (0603) TDK C1608X5R1H104K   |
-| C9             |     1 | 10µF ±10%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106K    |
-| FB1, FB2, FB3  |     3 | 470 Ω at 100MHz, 1000mA ferrite beads (0603) Murata BLM18PG471SH1B |
-| J1, J4         |     2 | 2 x 12-pin headers                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C5, C8 | 4 | 10nF ±10%, 50V X5R ceramic capacitors (0603) TDK C1608X5R1H103K |
+| C2, C4, C6, C7 | 4 | 100nF ±10%, 50V X5R ceramic capacitors (0603) TDK C1608X5R1H104K |
+| C9 | 1 | 10µF ±10%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106K |
+| FB1, FB2, FB3 | 3 | 470 Ω at 100MHz, 1000mA ferrite beads (0603) Murata BLM18PG471SH1B |
+| J1, J4 | 2 | 2 x 12-pin headers |
 
 <!-- image -->
 
@@ -26,31 +26,31 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9235EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| J2, J3        |     2 | 50 Ω SMA PC-mount receptacles                                          |
-| J5            |     1 | 2-pin header                                                           |
-| JU1-JU4       |     4 | 3-pin headers                                                          |
-| R1-R4, R7     |     5 | 100 Ω ±1% resistors (0603)                                             |
-| R5, R6        |     2 | 49.9 Ω ±1% resistors (0603)                                            |
-| TP1           |     1 | Test point                                                             |
-| U1            |     1 | 10-bit LVDS serializer (16-pin thin QFN-EP*,3mmx3mm) Maxim MAX9235ETE+ |
-| U2            |     1 | 10-bit LVDS deserializer (28-pin SSOP) Maxim MAX9206EAI+               |
-| -             |     4 | Shunts                                                                 |
-| -             |     1 | PCB: MAX9235 Evaluation Kit+                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J2, J3 | 2 | 50 Ω SMA PC-mount receptacles |
+| J5 | 1 | 2-pin header |
+| JU1-JU4 | 4 | 3-pin headers |
+| R1-R4, R7 | 5 | 100 Ω ±1% resistors (0603) |
+| R5, R6 | 2 | 49.9 Ω ±1% resistors (0603) |
+| TP1 | 1 | Test point |
+| U1 | 1 | 10-bit LVDS serializer (16-pin thin QFN-EP*,3mmx3mm) Maxim MAX9235ETE+ |
+| U2 | 1 | 10-bit LVDS deserializer (28-pin SSOP) Maxim MAX9206EAI+ |
+| - | 4 | Shunts |
+| - | 1 | PCB: MAX9235 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com        |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9235 or MAX9206 when contacting these component suppliers.
 
@@ -116,23 +116,23 @@ The MAX9235 EV kit allows the MAX9235 to accept an input clock from either a dat
 
 ## Table 1. EV Kit Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                      |
-|----------|------------------|----------------------------------------------------------------------------------|
-| JU1      | 1-2              | TCLK connected to a clock applied on J1-22                                       |
-| JU1      | 2-3*             | TCLK connected to an external clock applied on J2                                |
-| JU2      | 1-2*             | Deserializer output data on RCLK rising edge                                     |
-| JU2      | 2-3              | Deserializer output data on RCLK falling edge                                    |
-| JU3      | 1-2*             | Deserializer in normal operation                                                 |
-| JU3      | 2-3              | Deserializer in sleep mode, outputs in high-Z                                    |
-| JU4      | 1-2*             | Deserializer parallel outputs enabled                                            |
-| JU4      | 2-3              | Deserializer ROUT0-ROUT9 and RCLK pins in high-Z mode, LOCK pin is still working |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | TCLK connected to a clock applied on J1-22 |
+| JU1 | 2-3* | TCLK connected to an external clock applied on J2 |
+| JU2 | 1-2* | Deserializer output data on RCLK rising edge |
+| JU2 | 2-3 | Deserializer output data on RCLK falling edge |
+| JU3 | 1-2* | Deserializer in normal operation |
+| JU3 | 2-3 | Deserializer in sleep mode, outputs in high-Z |
+| JU4 | 1-2* | Deserializer parallel outputs enabled |
+| JU4 | 2-3 | Deserializer ROUT0-ROUT9 and RCLK pins in high-Z mode, LOCK pin is still working |
 
 ## Table 2. Input/Output Bit Locations
 
-| SIGNAL      | BIT0   | BIT1   | BIT2   | BIT3   | BIT4   | BIT5   | BIT6   | BIT7   | BIT8   | BIT9   |
-|-------------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|
-| Input (J1)  | J1-2   | J1-4   | J1-6   | J1-8   | J1-10  | J1-12  | J1-14  | J1-16  | J1-18  | J1-20  |
-| Output (J4) | J4-1   | J4-3   | J4-5   | J4-7   | J4-9   | J4-11  | J4-13  | J4-15  | J4-17  | J4-19  |
+| SIGNAL | BIT0 | BIT1 | BIT2 | BIT3 | BIT4 | BIT5 | BIT6 | BIT7 | BIT8 | BIT9 |
+| - | - | - | - | - | - | - | - | - | - | - |
+| Input (J1) | J1-2 | J1-4 | J1-6 | J1-8 | J1-10 | J1-12 | J1-14 | J1-16 | J1-18 | J1-20 |
+| Output (J4) | J4-1 | J4-3 | J4-5 | J4-7 | J4-9 | J4-11 | J4-13 | J4-15 | J4-17 | J4-19 |
 
 <!-- image -->
 

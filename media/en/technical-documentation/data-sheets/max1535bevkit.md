@@ -26,26 +26,26 @@ The MAX1535B evaluation system (EV system) consists of a MAX1535B EV kit and the
 
 ## Ordering Information
 
-| PART         | TEMP RANGE              | IC PACKAGE   | SMBus INTERFACE TYPE   |
-|--------------|-------------------------|--------------|------------------------|
-| 0°C to +70°C | 32 Thin QFN (5mm x 5mm) | -            | MA 535BEVKIT           |
-| 0°C to +70°C | 32 Thin QFN (5mm x 5mm) | SMBUSMON     | MAX1535BEVSYS          |
+| PART | TEMP RANGE | IC PACKAGE | SMBus INTERFACE TYPE |
+| - | - | - | - |
+| 0°C to +70°C | 32 Thin QFN (5mm x 5mm) | - | MA 535BEVKIT |
+| 0°C to +70°C | 32 Thin QFN (5mm x 5mm) | SMBUSMON | MAX1535BEVSYS |
 
 ## Component Suppliers
 
-| SUPPLIER                          | PHONE        | FAX          | WEBSITE               |
-|-----------------------------------|--------------|--------------|-----------------------|
-| AVX                               | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Diodes Inc.                       | 805-446-4800 | 805-446-4850 | www.diodes.com        |
-| General Semiconductor             | 760-804-9258 | 760-804-9259 | www.gensemi.com       |
-| International Resistive Co. (IRC) | 361-992-7900 | 361-992-3377 | www.irctt.com         |
-| Kemet                             | 864-963-6300 | 864-963-6322 | www.kemet.com         |
-| Murata                            | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| On Semiconductor                  | 602-244-6600 | 602-244-4545 | www.onsemi.com        |
-| Sumida                            | 847-545-6700 | 847-545-6720 | www.sumida.com        |
-| Taiyo Yuden                       | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK                               | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Vishay Dale                       | 402-564-3131 | 402-563-6296 | www.vishay.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Diodes Inc. | 805-446-4800 | 805-446-4850 | www.diodes.com |
+| General Semiconductor | 760-804-9258 | 760-804-9259 | www.gensemi.com |
+| International Resistive Co. (IRC) | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Kemet | 864-963-6300 | 864-963-6322 | www.kemet.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| On Semiconductor | 602-244-6600 | 602-244-4545 | www.onsemi.com |
+| Sumida | 847-545-6700 | 847-545-6720 | www.sumida.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Vishay Dale | 402-564-3131 | 402-563-6296 | www.vishay.com |
 
 Note: Indicate you are using the MAX1535B when contacting these manufacturers.
 
@@ -61,46 +61,46 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## MAX1535B Evaluation Kit/ MAX1535B Evaluation System
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                                      |
-|--------------------|-------|------------------------------------------------------------------------------------------------------------------|
-| C1                 |     1 | 2.2µF ±20%, 35V B-size tantalum capacitor AVX TAJB225M035 Kemet T491B225M035AS                                   |
-| C2                 |     1 | 1µF ±10%, 25V X7R ceramic capacitor (1206) Murata GRM31MR71E105K Taiyo Yuden TMK316BJ105KL TDK C3216X7R1E105K    |
-| C3, C4, C5         |     3 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K Taiyo Yuden UMK107B103KZ TDK C1608X7R1H103K |
-| C6, C8, C10        |     3 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K TDK C1608X7R1E104K                           |
-| C7, C9             |     2 | 1µF ±10%, 16V X7R ceramic capacitors (0805) Murata GRM21BR71C105K Taiyo Yuden EMK212BJ105KG TDK C2012X7R1C105K   |
-| C11, C12, C15, C16 |     0 | Not installed (2220)                                                                                             |
-| C13, C14, C17, C18 |     4 | 22µF ±20%, 25V X5R ceramic capacitors (2220) TDK C5750X5R1E226M                                                  |
-| C19-C22            |     0 | Not installed (0805)                                                                                             |
-| C24                |     1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K Taiyo Yuden UMK107B332KZ TDK C1608X7R1H332K  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 2.2µF ±20%, 35V B-size tantalum capacitor AVX TAJB225M035 Kemet T491B225M035AS |
+| C2 | 1 | 1µF ±10%, 25V X7R ceramic capacitor (1206) Murata GRM31MR71E105K Taiyo Yuden TMK316BJ105KL TDK C3216X7R1E105K |
+| C3, C4, C5 | 3 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K Taiyo Yuden UMK107B103KZ TDK C1608X7R1H103K |
+| C6, C8, C10 | 3 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K TDK C1608X7R1E104K |
+| C7, C9 | 2 | 1µF ±10%, 16V X7R ceramic capacitors (0805) Murata GRM21BR71C105K Taiyo Yuden EMK212BJ105KG TDK C2012X7R1C105K |
+| C11, C12, C15, C16 | 0 | Not installed (2220) |
+| C13, C14, C17, C18 | 4 | 22µF ±20%, 25V X5R ceramic capacitors (2220) TDK C5750X5R1E226M |
+| C19-C22 | 0 | Not installed (0805) |
+| C24 | 1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K Taiyo Yuden UMK107B332KZ TDK C1608X7R1H332K |
 
 ## Component List
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                                                 |
-|-----------------|-------|-------------------------------------------------------------------------------------------------------------|
-| D1              |     1 | 0.5A, 30V Schottky diode (SOD123) Diodes Inc. B0530W General Semiconductor MBR0530 On Semiconductor MBR0530 |
-| D2              |     0 | Not installed                                                                                               |
-| J1              |     1 | 2 x 10 right-angle female receptacle                                                                        |
-| J2              |     1 | Smart-battery header assembly, right angle, keyless, five position                                          |
-| JU1, JU2, JU3   |     0 | Not installed                                                                                               |
-| L1              |     1 | 4.3µH, 11A, 11.4m Ω inductor Sumida CEP125-4R3MC-U                                                          |
-| N1              |     1 | 13.5A, 30V N-channel MOSFET (SO8) Fairchild FDS6670S                                                        |
-| P1-P8           |     8 | -13A, -30V P-channel MOSFETs(SO8) Fairchild FDS6679Z                                                        |
-| R1, R2          |     2 | 0.01 Ω ±1%,1W sense resistors (2512) Vishay Dale WSL2512 0.010 1.0% IRC LRC-LRF2512-01-R010-F               |
-| R3              |     1 | 365k Ω ±1% resistor (0805)                                                                                  |
-| R4              |     1 | 49.9k Ω ±1% resistor (0805)                                                                                 |
-| R5              |     1 | 1M Ω ±5% resistor (0805)                                                                                    |
-| R6, R7, R16-R19 |     0 | Not installed (0603)                                                                                        |
-| R8              |     1 | 20k Ω ±5% resistor (0603)                                                                                   |
-| R9-R12          |     4 | 10k Ω ±5% resistors (0805)                                                                                  |
-| R13             |     1 | 33 Ω ±5% resistor (0805)                                                                                    |
-| R14, R15        |     0 | Not installed                                                                                               |
-| R20             |     1 | 5.1 Ω ±5% resistor (0603)                                                                                   |
-| R21             |     1 | 69.8k Ω ±1% resistor (0603)                                                                                 |
-| R22             |     1 | 49.9k Ω ±1% resistor (0603)                                                                                 |
-| R23             |     1 | 14.7k Ω ±1% resistor (0603)                                                                                 |
-| R24             |     1 | 100k Ω ±1% resistor (0603)                                                                                  |
-| R25             |     1 | 10 Ω ±5% resistor (0603)                                                                                    |
-| U1              |     1 | MAX1535BETJ, 32-pin, 5mm x 5mm, thin QFN                                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | 0.5A, 30V Schottky diode (SOD123) Diodes Inc. B0530W General Semiconductor MBR0530 On Semiconductor MBR0530 |
+| D2 | 0 | Not installed |
+| J1 | 1 | 2 x 10 right-angle female receptacle |
+| J2 | 1 | Smart-battery header assembly, right angle, keyless, five position |
+| JU1, JU2, JU3 | 0 | Not installed |
+| L1 | 1 | 4.3µH, 11A, 11.4m Ω inductor Sumida CEP125-4R3MC-U |
+| N1 | 1 | 13.5A, 30V N-channel MOSFET (SO8) Fairchild FDS6670S |
+| P1-P8 | 8 | -13A, -30V P-channel MOSFETs(SO8) Fairchild FDS6679Z |
+| R1, R2 | 2 | 0.01 Ω ±1%,1W sense resistors (2512) Vishay Dale WSL2512 0.010 1.0% IRC LRC-LRF2512-01-R010-F |
+| R3 | 1 | 365k Ω ±1% resistor (0805) |
+| R4 | 1 | 49.9k Ω ±1% resistor (0805) |
+| R5 | 1 | 1M Ω ±5% resistor (0805) |
+| R6, R7, R16-R19 | 0 | Not installed (0603) |
+| R8 | 1 | 20k Ω ±5% resistor (0603) |
+| R9-R12 | 4 | 10k Ω ±5% resistors (0805) |
+| R13 | 1 | 33 Ω ±5% resistor (0805) |
+| R14, R15 | 0 | Not installed |
+| R20 | 1 | 5.1 Ω ±5% resistor (0603) |
+| R21 | 1 | 69.8k Ω ±1% resistor (0603) |
+| R22 | 1 | 49.9k Ω ±1% resistor (0603) |
+| R23 | 1 | 14.7k Ω ±1% resistor (0603) |
+| R24 | 1 | 100k Ω ±1% resistor (0603) |
+| R25 | 1 | 10 Ω ±5% resistor (0603) |
+| U1 | 1 | MAX1535BETJ, 32-pin, 5mm x 5mm, thin QFN |
 
 ## MAX1535B Evaluation Kit/ MAX1535B Evaluation System
 

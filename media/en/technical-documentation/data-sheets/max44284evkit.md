@@ -80,10 +80,10 @@ To place the device into shutdown mode, install a shunt in the 2-3 position on j
 
 ## Table 1. SHDN Jumper Description (JU1)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                         |
-|----------|------------------|-------------------------------------|
-| JU1      | 1-2*             | Normal operation                    |
-| JU1      | 2-3              | SHDN , MAX44284 is in shutdown mode |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Normal operation |
+| JU1 | 2-3 | SHDN , MAX44284 is in shutdown mode |
 
 * Default position.
 
@@ -105,8 +105,8 @@ Figure 4. MAX44284 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX44284EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -115,9 +115,9 @@ Evaluates: MAX44284
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/14            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/14 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

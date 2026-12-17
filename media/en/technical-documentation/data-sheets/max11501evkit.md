@@ -7,16 +7,16 @@ The MAX11501 evaluation kit (EV kit) is a fully assembled and tested surface-mou
 
 The video input and output signals on the EV kit can be AC- or DC-coupled. The MAX11501 video input terminals are terminated at 75 Ω and the output terminals are 75 Ω back-terminated. The EV kit operates from a single 5V DC power supply. The MAX11501 EV kit can also evaluate the MAX11502 IC. Request a free sample from the factory when ordering the MAX11501 EV kit.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| C1            |     1 | 1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C105K    |
-| C2-C5         |     4 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
-| C6-C9         |     4 | 220µF ±20%, 6.3V OS-CON capacitors (8mm x 6.9mm) SANYO 6SVPA220MAA  |
-| JU1-JU12      |    12 | 2-pin headers                                                       |
-| R1-R7         |     7 | 75 Ω ±1% resistors (0603)                                           |
-| R8, R9        |     2 | 150 Ω ±1% resistors (0603)                                          |
-| R10, R11, R12 |     3 | 820k Ω ±5% resistors (0603)                                         |
-| R13, R14, R15 |     3 | 120k Ω ±5% resistors (0603)                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C105K |
+| C2-C5 | 4 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C6-C9 | 4 | 220µF ±20%, 6.3V OS-CON capacitors (8mm x 6.9mm) SANYO 6SVPA220MAA |
+| JU1-JU12 | 12 | 2-pin headers |
+| R1-R7 | 7 | 75 Ω ±1% resistors (0603) |
+| R8, R9 | 2 | 150 Ω ±1% resistors (0603) |
+| R10, R11, R12 | 3 | 820k Ω ±5% resistors (0603) |
+| R13, R14, R15 | 3 | 120k Ω ±5% resistors (0603) |
 
 <!-- image -->
 
@@ -33,27 +33,27 @@ The video input and output signals on the EV kit can be AC- or DC-coupled. The M
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX11501EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                                      |   QTY | DESCRIPTION                                                                         |
-|--------------------------------------------------|-------|-------------------------------------------------------------------------------------|
-| U1                                               |     1 | Maxim low-cost, 3-channel, standard-definition video filter MAX11501USA+ (8-pin SO) |
-| CIN, COUT, CVBSIN, CVBSOUT1, CVBSOUT2, YIN, YOUT |     7 | 75 Ω BNC PCB mount connectors                                                       |
-| GND                                              |     2 | Black PC mini test points                                                           |
-| IN1, IN2, IN3, OUT1, OUT2, OUT3                  |     6 | Red PC mini test points                                                             |
-| -                                                |    12 | Shunts                                                                              |
-| -                                                |     1 | PCB: MAX11501 Evaluation Kit+                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | Maxim low-cost, 3-channel, standard-definition video filter MAX11501USA+ (8-pin SO) |
+| CIN, COUT, CVBSIN, CVBSOUT1, CVBSOUT2, YIN, YOUT | 7 | 75 Ω BNC PCB mount connectors |
+| GND | 2 | Black PC mini test points |
+| IN1, IN2, IN3, OUT1, OUT2, OUT3 | 6 | Red PC mini test points |
+| - | 12 | Shunts |
+| - | 1 | PCB: MAX11501 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE             |
-|-----------------------|--------------|---------------------|
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com      |
-| SANYO NA Corp.        | 619-661-6835 | www.sanyodevice.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| SANYO NA Corp. | 619-661-6835 | www.sanyodevice.com |
 
 Note: Indicate that you are using the MAX11501 when contacting these component suppliers.
 
@@ -103,10 +103,10 @@ The MAX11501 EV kit provides an option to configure the MAX11501 inputs to AC- o
 
 ## Table 1. JU1, JU2, and JU3 Jumper Selection (CVBSIN, YIN, and CIN)
 
-| SHUNT POSITION   | COUPLING CONFIGURATION   |
-|------------------|--------------------------|
-| Installed        | DC-coupling              |
-| Not installed*   | AC-coupling              |
+| SHUNT POSITION | COUPLING CONFIGURATION |
+| - | - |
+| Installed | DC-coupling |
+| Not installed* | AC-coupling |
 
 *Default position.
 
@@ -116,10 +116,10 @@ The MAX11501 EV kit provides an option to configure the MAX11501 outputs to AC- 
 
 ## Table 2. JU4-JU7 Jumper Selection (CVBSOUT1, CVBSOUT2, YOUT, and COUT)
 
-| SHUNT POSITION   | COUPLING CONFIGURATION   |
-|------------------|--------------------------|
-| Installed        | DC-coupling              |
-| Not installed*   | AC-coupling              |
+| SHUNT POSITION | COUPLING CONFIGURATION |
+| - | - |
+| Installed | DC-coupling |
+| Not installed* | AC-coupling |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -135,17 +135,17 @@ has to be applied after the AC-coupling capacitor to ensure that the clamp never
 
 Table 3. JU8 and JU9 Jumper Selection (OUT2 and OUT3)
 
-| SHUNT POSITION   | OUTPUT LOAD   |
-|------------------|---------------|
-| Installed        | 75 Ω *        |
-| Not installed**  | 150 Ω         |
+| SHUNT POSITION | OUTPUT LOAD |
+| - | - |
+| Installed | 75 Ω * |
+| Not installed** | 150 Ω |
 
 ## Table 4. JU10, JU11, and JU12 Jumper Selection (IN1, IN2, and IN3)
 
-| SHUNT POSITION   | DC BIAS LEVEL                               |
-|------------------|---------------------------------------------|
-| Installed        | DC bias enabled (use for bipolar signals)   |
-| Not installed*   | DC bias disabled (use for unipolar signals) |
+| SHUNT POSITION | DC BIAS LEVEL |
+| - | - |
+| Installed | DC bias enabled (use for bipolar signals) |
+| Not installed* | DC bias disabled (use for unipolar signals) |
 
 ## MAX11502 Evaluation
 

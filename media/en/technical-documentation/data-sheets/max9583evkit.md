@@ -5,24 +5,24 @@ The MAX9583 evaluation kit (EV kit) is an assembled and tested PCB that demonstr
 
 ## Component List
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                                                              |
-|--------------------------|-------|----------------------------------------------------------------------------------------------------------|
-| C1                       |     1 | 10µF ±20%, 6.3V X7R ceramic capacitor (0805) Murata GRM21BR70J106K                                       |
-| C2                       |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107BJ104KA TDK C1608X7R1C104KT or equivalent |
-| C3, C4                   |     0 | Not installed, aluminum electrolytic capacitors (6.3mm x 6.0mm)                                          |
-| IN_A, IN_B, OUT_A, OUT_B |     4 | 75 Ω BNC PCB-mount jack connectors                                                                       |
-| R1-R4                    |     4 | 75 Ω ±1% resistors (0603)                                                                                |
-| R5, R6                   |     2 | 0 Ω ± 5% resistors (0603)                                                                                |
-| U1                       |     1 | MAX9583AZT+T (6-pin Thin SOT23) Top Mark: AADJ                                                           |
-| -                        |     1 | PCB: MAX9583 Evaluation Kit+                                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±20%, 6.3V X7R ceramic capacitor (0805) Murata GRM21BR70J106K |
+| C2 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107BJ104KA TDK C1608X7R1C104KT or equivalent |
+| C3, C4 | 0 | Not installed, aluminum electrolytic capacitors (6.3mm x 6.0mm) |
+| IN_A, IN_B, OUT_A, OUT_B | 4 | 75 Ω BNC PCB-mount jack connectors |
+| R1-R4 | 4 | 75 Ω ±1% resistors (0603) |
+| R5, R6 | 2 | 0 Ω ± 5% resistors (0603) |
+| U1 | 1 | MAX9583AZT+T (6-pin Thin SOT23) Top Mark: AADJ |
+| - | 1 | PCB: MAX9583 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com        |
-| Taiyo Yuden           | 800-348-2496 | www.t-yuden.com       |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9583 when contacting these component suppliers.
 
@@ -37,8 +37,8 @@ Note: Indicate that you are using the MAX9583 when contacting these component su
 
 ## Ordering Information
 
-| PART          | TEMP RANGE    | IC PACKAGE   |
-|---------------|---------------|--------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX9583EVKIT+ | 0°C to +70°C* | 6 Thin SOT23 |
 
 ## Quick Start

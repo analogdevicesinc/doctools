@@ -5,28 +5,28 @@ The MAX1579 evaluation kit (EV kit) is a fully assembled and tested circuit  for
 
 ## Component List
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                         |
-|----------------------|-------|---------------------------------------------------------------------|
-| C1, C6               |     2 | 4.7µF, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J475KE19  |
-| C2                   |     1 | 0.1µF, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K          |
-| C3                   |     1 | 0.1µF, 10V X7R ceramic capacitor (0402) TDK C1005X7R1A104K          |
-| C4, C5               |     2 | 2.2µF, 6.3V X5R ceramic capacitors (0603) Taiyo Yuden JMK107BJ225KA |
-| C7, C8, C9, C12, C13 |     5 | 1µF, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J105KE19    |
-| C10, C11, C14        |     3 | 1µF, 16V X7R, ceramic capacitors (0805) TDK C2012X7R1C105K          |
-| C15                  |     0 | Not installed                                                       |
-| D1                   |     1 | CMOSH-4E, 40V, 200mA Central Semiconductor (SOD-523)                |
-| D2, D3               |     0 | Shorted LED footprint                                               |
-| D4-D9                |     6 | White LEDs Nichia NSCW215T                                          |
-| JU1                  |     1 | 2-pin header                                                        |
-| JU2                  |     1 | 3-pin header                                                        |
-| L1                   |     1 | 22µH, 250mA inductor (1210) Murata LQH32CN220K53                    |
-| R1                   |     1 | 22.1 Ω ±1% resistor (0402)                                          |
-| R2                   |     1 | 100k Ω ±5% resistor (0402)                                          |
-| R3, R4               |     2 | 200 Ω ±5% resistors (0402)                                          |
-| R5                   |     0 | Not installed, PC board short                                       |
-| U1                   |     1 | MAX1579ETG                                                          |
-| None                 |     2 | Shunt, 2 position                                                   |
-| None                 |     1 | MAX1579 EV kit PC board                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C6 | 2 | 4.7µF, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J475KE19 |
+| C2 | 1 | 0.1µF, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K |
+| C3 | 1 | 0.1µF, 10V X7R ceramic capacitor (0402) TDK C1005X7R1A104K |
+| C4, C5 | 2 | 2.2µF, 6.3V X5R ceramic capacitors (0603) Taiyo Yuden JMK107BJ225KA |
+| C7, C8, C9, C12, C13 | 5 | 1µF, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J105KE19 |
+| C10, C11, C14 | 3 | 1µF, 16V X7R, ceramic capacitors (0805) TDK C2012X7R1C105K |
+| C15 | 0 | Not installed |
+| D1 | 1 | CMOSH-4E, 40V, 200mA Central Semiconductor (SOD-523) |
+| D2, D3 | 0 | Shorted LED footprint |
+| D4-D9 | 6 | White LEDs Nichia NSCW215T |
+| JU1 | 1 | 2-pin header |
+| JU2 | 1 | 3-pin header |
+| L1 | 1 | 22µH, 250mA inductor (1210) Murata LQH32CN220K53 |
+| R1 | 1 | 22.1 Ω ±1% resistor (0402) |
+| R2 | 1 | 100k Ω ±5% resistor (0402) |
+| R3, R4 | 2 | 200 Ω ±5% resistors (0402) |
+| R5 | 0 | Not installed, PC board short |
+| U1 | 1 | MAX1579ETG |
+| None | 2 | Shunt, 2 position |
+| None | 1 | MAX1579 EV kit PC board |
 
 ## Procedure
 
@@ -62,8 +62,8 @@ Bias: 83% (5.0V at 25mA, 15V/-10V at 100µA) LED: 84% (6 LEDs at 20mA)
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE            |
-|--------------|--------------|-----------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1579EVKIT | 0°C to +70°C | 24 Thin QFN 4mm x 4mm |
 
 ## Quick Start
@@ -77,14 +77,14 @@ Bias: 83% (5.0V at 25mA, 15V/-10V at 100µA) LED: 84% (6 LEDs at 20mA)
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| Central Semiconductor | 631-435-1110 | www.centralsemi.com   |
-| Murata                | 814-237-1431 | www.murata.com        |
-| Nichia                | 248-352-6575 | www.nichia.com        |
-| Taiyo Yuden           | 408-573-4150 | www.t-yuden.com       |
-| TDK                   | 847-803-6100 | www.component.tdk.com |
-| Vishay                | 402-563-6866 | www.vishay.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| Murata | 814-237-1431 | www.murata.com |
+| Nichia | 248-352-6575 | www.nichia.com |
+| Taiyo Yuden | 408-573-4150 | www.t-yuden.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX1579 when contacting these component suppliers.
 

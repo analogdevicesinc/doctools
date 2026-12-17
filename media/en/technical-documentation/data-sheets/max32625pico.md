@@ -98,48 +98,48 @@ The  MAX32625  contains  all  the  resources  needed  to implement the DAPLink i
 
 ## Table 1. DAPLink Signals
 
-| SWD HEADER   | SWD HEADER   | DIP PINS   | DIP PINS   | DESCRIPTION            |
-|--------------|--------------|------------|------------|------------------------|
-| NO.          | PORT         | NO.        | PORT       | DESCRIPTION            |
-| 1            | VDDIOH       | 1          | VDDIOH     | Target VCC             |
-| 2            | P3_3         | 17         | P0_3       | Target SWDIO           |
-| 3            | GND          | 10         | GND        | Ground                 |
-| 4            | P3_2         | 18         | P0_2       | Target SWDCLK          |
-| 5            | GND          | 10         | GND        | Ground                 |
-| 6            | P3_0         | 20         | P0_0       | Target Tx              |
-| 7            | NC           | NA         |            | Key                    |
-| 8            | P3_1         | 19         | P0_1       | Target Rx              |
-| 9            | P4_0         | 2          | P4_0       | Board ID/Ground Detect |
-| 10           | P3_7         | 16         | P0_4       | Target RESET           |
+| SWD HEADER | SWD HEADER | DIP PINS | DIP PINS | DESCRIPTION |
+| - | - | - | - | - |
+| NO. | PORT | NO. | PORT | DESCRIPTION |
+| 1 | VDDIOH | 1 | VDDIOH | Target VCC |
+| 2 | P3_3 | 17 | P0_3 | Target SWDIO |
+| 3 | GND | 10 | GND | Ground |
+| 4 | P3_2 | 18 | P0_2 | Target SWDCLK |
+| 5 | GND | 10 | GND | Ground |
+| 6 | P3_0 | 20 | P0_0 | Target Tx |
+| 7 | NC | NA |  | Key |
+| 8 | P3_1 | 19 | P0_1 | Target Rx |
+| 9 | P4_0 | 2 | P4_0 | Board ID/Ground Detect |
+| 10 | P3_7 | 16 | P0_4 | Target RESET |
 
 ## Table 2. VDDIOH/1-Wire Configuration
 
-|   P3_6 |   P2_2 | P2_3   | DIP(1,2)   | SWD(1,9)   | VDDIOH   | DESCRIPTION           |
-|--------|--------|--------|------------|------------|----------|-----------------------|
-|      0 |      0 | X      | AIN(0,2)   | AIN(1,3)   | Off      | No VDDIOH             |
-|      0 |      1 | 0      | IOH,1W     | AIN(1,3)   | External | VDDIOH from DIP pin 1 |
-|      0 |      1 | 1      | AIN(0,2)   | IOH,1W     | External | VDDIOH from SWD pin 1 |
-|      1 |      0 | X      | AIN(0,2)   | AIN(1,3)   | +3.3V    | Onboard +3.3V         |
-|      1 |      1 | 0      | +3.3V,1W   | AIN(1,3)   | +3.3V    | +3.3V out DIP pin 1   |
-|      1 |      1 | 1      | AIN(0,2)   | +3.3V,1W   | +3.3V    | +3.3V out SWD pin 1   |
+| P3_6 | P2_2 | P2_3 | DIP(1,2) | SWD(1,9) | VDDIOH | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 0 | 0 | X | AIN(0,2) | AIN(1,3) | Off | No VDDIOH |
+| 0 | 1 | 0 | IOH,1W | AIN(1,3) | External | VDDIOH from DIP pin 1 |
+| 0 | 1 | 1 | AIN(0,2) | IOH,1W | External | VDDIOH from SWD pin 1 |
+| 1 | 0 | X | AIN(0,2) | AIN(1,3) | +3.3V | Onboard +3.3V |
+| 1 | 1 | 0 | +3.3V,1W | AIN(1,3) | +3.3V | +3.3V out DIP pin 1 |
+| 1 | 1 | 1 | AIN(0,2) | +3.3V,1W | +3.3V | +3.3V out SWD pin 1 |
 
 ## Table 3. DIP Header Pinout
 
-|   PIN | NAME   | DESCRIPTION                                                  |
-|-------|--------|--------------------------------------------------------------|
-|     1 | AIN_0  | Analog Input 0. Can also be enabled as VDDIOH input/output.  |
-|     2 | AIN_2  | Analog Input 2. Can also be enabled as 1-Wire master (P4_0). |
-|     3 | P1_6   | Port 1 Bit 6, I 2 C Master 0 SDA                             |
-|     4 | P1_7   | Port 1 Bit 7, I 2 C Master 0 SCL                             |
-|     5 | P4_4   | Port 4 Bit 4, SPI Slave SCK                                  |
-|     6 | P4_5   | Port 4 Bit 5, SPI Slave MOSI                                 |
-|     7 | P4_6   | Port 4 Bit 6, SPI Slave MISO                                 |
-|     8 | P4_7   | Port 4 Bit 7, SPI Slave SSEL                                 |
-|     9 | 5V     | +5V Input/Output (up to 350mA)                               |
-|    10 | GND    | Ground                                                       |
-|    11 | 1.8V   | +1.8V Output (up to 150mA)                                   |
-|    12 | 3.3V   | +3.3V Output (up to 75mA)                                    |
-|    13 | P0_7   | Port 0 Bit 7, SPI Master 0 SCK                               |
+| PIN | NAME | DESCRIPTION |
+| - | - | - |
+| 1 | AIN_0 | Analog Input 0. Can also be enabled as VDDIOH input/output. |
+| 2 | AIN_2 | Analog Input 2. Can also be enabled as 1-Wire master (P4_0). |
+| 3 | P1_6 | Port 1 Bit 6, I 2 C Master 0 SDA |
+| 4 | P1_7 | Port 1 Bit 7, I 2 C Master 0 SCL |
+| 5 | P4_4 | Port 4 Bit 4, SPI Slave SCK |
+| 6 | P4_5 | Port 4 Bit 5, SPI Slave MOSI |
+| 7 | P4_6 | Port 4 Bit 6, SPI Slave MISO |
+| 8 | P4_7 | Port 4 Bit 7, SPI Slave SSEL |
+| 9 | 5V | +5V Input/Output (up to 350mA) |
+| 10 | GND | Ground |
+| 11 | 1.8V | +1.8V Output (up to 150mA) |
+| 12 | 3.3V | +3.3V Output (up to 75mA) |
+| 13 | P0_7 | Port 0 Bit 7, SPI Master 0 SCK |
 
 │
 
@@ -149,42 +149,42 @@ Evaluates: MAX32625, MAX14750
 
 ## Table 3. DIP Header Pinout (continued)
 
-|   PIN | NAME   | DESCRIPTION                     |
-|-------|--------|---------------------------------|
-|    14 | P0_6   | Port 0 Bit 6, SPI Master 0 SSEL |
-|    15 | P0_5   | Port 0 Bit 5, SPI Master 0 MISO |
-|    16 | P0_4   | Port 0 Bit 4, SPI Master 0 MOSI |
-|    17 | P0_3   | Port 0 Bit 3, UART 0 RTS        |
-|    18 | P0_2   | Port 0 Bit 2, UART 0 CTS        |
-|    19 | P0_1   | Port 0 Bit 1, UART 0 Tx         |
-|    20 | P0_0   | Port 0 Bit 0, UART 0 Rx         |
+| PIN | NAME | DESCRIPTION |
+| - | - | - |
+| 14 | P0_6 | Port 0 Bit 6, SPI Master 0 SSEL |
+| 15 | P0_5 | Port 0 Bit 5, SPI Master 0 MISO |
+| 16 | P0_4 | Port 0 Bit 4, SPI Master 0 MOSI |
+| 17 | P0_3 | Port 0 Bit 3, UART 0 RTS |
+| 18 | P0_2 | Port 0 Bit 2, UART 0 CTS |
+| 19 | P0_1 | Port 0 Bit 1, UART 0 Tx |
+| 20 | P0_0 | Port 0 Bit 0, UART 0 Rx |
 
 ## Table 4. Edge Surface Mount Contacts
 
-|   PIN | NAME   | DESCRIPTION                                         |
-|-------|--------|-----------------------------------------------------|
-|    21 | RST    | System Reset (This pad is grounded on early units.) |
-|    22 | SWC    | SWD Clock                                           |
-|    23 | GND    | Ground                                              |
-|    24 | SWD    | SWD Data I/O                                        |
-|    25 | 1.8V   | +1.8V Output                                        |
-|    26 | DM     | USB D- (This pad is not present on early units.)    |
-|    27 | DP     | USB D+ (This pad is not present on early units.)    |
+| PIN | NAME | DESCRIPTION |
+| - | - | - |
+| 21 | RST | System Reset (This pad is grounded on early units.) |
+| 22 | SWC | SWD Clock |
+| 23 | GND | Ground |
+| 24 | SWD | SWD Data I/O |
+| 25 | 1.8V | +1.8V Output |
+| 26 | DM | USB D- (This pad is not present on early units.) |
+| 27 | DP | USB D+ (This pad is not present on early units.) |
 
 ## Table 5. SWD Header Pinout
 
-|   PIN | NAME   | DESCRIPTION                                                  |
-|-------|--------|--------------------------------------------------------------|
-|     1 | VIO    | Analog Input 1. Can also be enabled as VDDIOH input/output.  |
-|     2 | DIO    | Port 3 Bit 3. For SWDIO.                                     |
-|     3 | GND    | Ground                                                       |
-|     4 | CLK    | Port 3 Bit 2. For SWDCLK.                                    |
-|     5 | GND    | Ground                                                       |
-|     6 | TGT_TX | Port 3 Bit 0, UART 2 Rx for Debug Console                    |
-|     7 | N.C.   | Key                                                          |
-|     8 | TGT_RX | Port 3 Bit 1, UART 2 Tx for Debug Console T                  |
-|     9 | DETECT | Analog Input 3. Can also be enabled as 1-Wire master (P4_0). |
-|    10 | RST    | Port 3 Bit 7. For SRST#.                                     |
+| PIN | NAME | DESCRIPTION |
+| - | - | - |
+| 1 | VIO | Analog Input 1. Can also be enabled as VDDIOH input/output. |
+| 2 | DIO | Port 3 Bit 3. For SWDIO. |
+| 3 | GND | Ground |
+| 4 | CLK | Port 3 Bit 2. For SWDCLK. |
+| 5 | GND | Ground |
+| 6 | TGT_TX | Port 3 Bit 0, UART 2 Rx for Debug Console |
+| 7 | N.C. | Key |
+| 8 | TGT_RX | Port 3 Bit 1, UART 2 Tx for Debug Console T |
+| 9 | DETECT | Analog Input 3. Can also be enabled as 1-Wire master (P4_0). |
+| 10 | RST | Port 3 Bit 7. For SRST#. |
 
 │
 
@@ -194,19 +194,19 @@ Evaluates: MAX32625, MAX14750
 
 ## Table 6. On-Board Resources
 
-| PORT   | NAME         | DESCRIPTION                                                                                                                                           |
-|--------|--------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| P2_0   | DBG_RX       | Debug Console Rx                                                                                                                                      |
-| P2_1   | DBG_TX       | Debug Console Tx                                                                                                                                      |
-| P2_2   | IOH_1W_EN    | Enables IOH/1-Wire Mux                                                                                                                                |
-| P2_3   | SWD_DIP_ SEL | Selects IOH/1-Wire between the SWD header (0) or DIP header (1)                                                                                       |
-| P2_4   | LED1         | Red LED                                                                                                                                               |
-| P2_5   | LED2         | Green LED                                                                                                                                             |
-| P2_6   | LED3         | Blue LED                                                                                                                                              |
-| P2_7   | BUTTON       | Button Input. Requires internal pullup to be enabled.                                                                                                 |
-| P3_6   | 3V3_IOH_EN   | Enables Power Switch Connecting +3.3V Supply to VDDIOH. Enables +3.3V I/O option and turns IOH into a +3.3V output if mux is enabled (IOH_1W_EN = 1). |
-| P4_0   | OWM_IO       | 1-Wire Master I/O                                                                                                                                     |
-| P4_1   | OWM_PUPEN    | 1-Wire Master Pullup Enable                                                                                                                           |
+| PORT | NAME | DESCRIPTION |
+| - | - | - |
+| P2_0 | DBG_RX | Debug Console Rx |
+| P2_1 | DBG_TX | Debug Console Tx |
+| P2_2 | IOH_1W_EN | Enables IOH/1-Wire Mux |
+| P2_3 | SWD_DIP_ SEL | Selects IOH/1-Wire between the SWD header (0) or DIP header (1) |
+| P2_4 | LED1 | Red LED |
+| P2_5 | LED2 | Green LED |
+| P2_6 | LED3 | Blue LED |
+| P2_7 | BUTTON | Button Input. Requires internal pullup to be enabled. |
+| P3_6 | 3V3_IOH_EN | Enables Power Switch Connecting +3.3V Supply to VDDIOH. Enables +3.3V I/O option and turns IOH into a +3.3V output if mux is enabled (IOH_1W_EN = 1). |
+| P4_0 | OWM_IO | 1-Wire Master I/O |
+| P4_1 | OWM_PUPEN | 1-Wire Master Pullup Enable |
 
 ## Surface Mount Footprints
 
@@ -244,35 +244,35 @@ Evaluates: MAX32625, MAX14750
 
 ## MAX32625PICO EV Bill of Materials
 
-|   QTY | SCHEMATIC REFERENCE           | DESCRIPTION                                      | MANUFACTURER      | MPN                      |
-|-------|-------------------------------|--------------------------------------------------|-------------------|--------------------------|
-|     2 | C1, C9                        | Capacitors, 0402, X5R, 10V, 10µF                 | Samsung           | CL05A106MP5NUNC          |
-|     2 | C2, C6                        | Capacitors, 0402, X5R, 6.3V, 22µF                | Samsung           | CL05A226MQ5QUNC          |
-|     7 | C3, C4, C5, C7, C10, C11, C12 | Capacitors, 0402, X5R, 6.3V, 1µF                 | TDK               | C1005X5R0J105K050BB      |
-|     1 | C8                            | Capacitor, 0402, X5R, 10V, 0.1µF                 | TDK               | C1005X5R1A104K050BA      |
-|     1 | D2                            | RGB LED, common anode                            | Lumex             | SML-LX0404SIUPGUSB       |
-|     1 | D3                            | Schottky diode                                   | Panasonic         | DB2G32600L1              |
-|     1 | F1                            | Resettable fuse PTC                              | Bourns            | MF-FSMF035X-2            |
-|     1 | J1                            | CONN USB MICRO B RECPT SMT R/A                   | FCI               | 10118193-0001LF          |
-|     1 | J3                            | Cortex debug connector                           | Samtec            | FTSH-105-01-F-DV-K- P-TR |
-|     1 | L1                            | Inductor, 2016, 4.7µH                            | TDK               | VLS201612CX-4R7M         |
-|     1 | L2                            | Inductor, 2016, 2.2µH                            | TDK               | VLS201612CX-2R2M         |
-|     1 | Q1                            | 32.768kHz crystal                                | ECS International | ECS-.327-6-12-TR         |
-|     1 | Q2                            | MOSFET, P-CH, DFN1006, 0.5Ω                      | Diodes Inc.       | DMP21D0UFB4-7B           |
-|     2 | R2, R3                        | Resistors, thick film, 0402, 0.1W, 1%, 3.09kΩ    | Panasonic         | ERJ-2RKF3091X            |
-|     1 | R4                            | Resistor, thick film, 0402, 0.1W, 1%, 1.1kΩ      | Panasonic         | ERJ-2RKF1101X            |
-|     1 | R5                            | Resistor, thick film, 0402, 0.1W, 1%, 1.4kΩ      | Panasonic         | ERJ-2RKF1401X            |
-|     1 | R6                            | Resistor, thick film, 0402, 0.1W, 1%, 10Ω        | Panasonic         | ERJ-2RKF10R0X            |
-|     1 | R7                            | Resistor, thick film, 0402, 0.1W, 1%, 100kΩ      | Panasonic         | ERJ-2RKF1003X            |
-|     1 | SW1                           | SWITCH TACTILE SPST-NO 0.05A 12V                 | OMRON             | B3U-1000P                |
-|     1 | U1                            | PMIC, MAX14750B                                  |                   |                          |
-|     1 | U4                            | Analog switch, DPDT, MAX14689                    | Maxim Integrated  | MAX14689EWL+T            |
-|     1 | U5                            | ARM Cortex-M4 microcontroller with FPU, MAX32625 | Maxim Integrated  | MAX32625IWY+             |
+| QTY | SCHEMATIC REFERENCE | DESCRIPTION | MANUFACTURER | MPN |
+| - | - | - | - | - |
+| 2 | C1, C9 | Capacitors, 0402, X5R, 10V, 10µF | Samsung | CL05A106MP5NUNC |
+| 2 | C2, C6 | Capacitors, 0402, X5R, 6.3V, 22µF | Samsung | CL05A226MQ5QUNC |
+| 7 | C3, C4, C5, C7, C10, C11, C12 | Capacitors, 0402, X5R, 6.3V, 1µF | TDK | C1005X5R0J105K050BB |
+| 1 | C8 | Capacitor, 0402, X5R, 10V, 0.1µF | TDK | C1005X5R1A104K050BA |
+| 1 | D2 | RGB LED, common anode | Lumex | SML-LX0404SIUPGUSB |
+| 1 | D3 | Schottky diode | Panasonic | DB2G32600L1 |
+| 1 | F1 | Resettable fuse PTC | Bourns | MF-FSMF035X-2 |
+| 1 | J1 | CONN USB MICRO B RECPT SMT R/A | FCI | 10118193-0001LF |
+| 1 | J3 | Cortex debug connector | Samtec | FTSH-105-01-F-DV-K- P-TR |
+| 1 | L1 | Inductor, 2016, 4.7µH | TDK | VLS201612CX-4R7M |
+| 1 | L2 | Inductor, 2016, 2.2µH | TDK | VLS201612CX-2R2M |
+| 1 | Q1 | 32.768kHz crystal | ECS International | ECS-.327-6-12-TR |
+| 1 | Q2 | MOSFET, P-CH, DFN1006, 0.5Ω | Diodes Inc. | DMP21D0UFB4-7B |
+| 2 | R2, R3 | Resistors, thick film, 0402, 0.1W, 1%, 3.09kΩ | Panasonic | ERJ-2RKF3091X |
+| 1 | R4 | Resistor, thick film, 0402, 0.1W, 1%, 1.1kΩ | Panasonic | ERJ-2RKF1101X |
+| 1 | R5 | Resistor, thick film, 0402, 0.1W, 1%, 1.4kΩ | Panasonic | ERJ-2RKF1401X |
+| 1 | R6 | Resistor, thick film, 0402, 0.1W, 1%, 10Ω | Panasonic | ERJ-2RKF10R0X |
+| 1 | R7 | Resistor, thick film, 0402, 0.1W, 1%, 100kΩ | Panasonic | ERJ-2RKF1003X |
+| 1 | SW1 | SWITCH TACTILE SPST-NO 0.05A 12V | OMRON | B3U-1000P |
+| 1 | U1 | PMIC, MAX14750B |  |  |
+| 1 | U4 | Analog switch, DPDT, MAX14689 | Maxim Integrated | MAX14689EWL+T |
+| 1 | U5 | ARM Cortex-M4 microcontroller with FPU, MAX32625 | Maxim Integrated | MAX32625IWY+ |
 
 ## Ordering Information
 
-| PART          | TYPE             |
-|---------------|------------------|
+| PART | TYPE |
+| - | - |
 | MAX32625PICO# | Adapter Platform |
 
 # Denotes RoHS compliant.
@@ -285,9 +285,9 @@ Evaluates: MAX32625, MAX14750
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/17            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

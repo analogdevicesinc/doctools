@@ -7,11 +7,11 @@ The MAX5086 EV kit supplies an output current of up to 250mA at a 3.3V or 5.0V o
 
 Warning: The MAX5086 EV kit operates with high voltages. Dangerous voltages are present on this EV kit and on equipment connected to it. Users who power up this EV kit or power the sources connected to it must be careful to follow safety procedures appropriate to working with high-voltage electrical equipment. Under severe fault or failure conditions, this EV kit may dissipate large amounts of power, which could result in the mechanical ejection of a component or of component debris at high velocity. Operate this EV kit with care to avoid possible personal injury.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                 |
-|---------------|-------|---------------------------------------------------------------------------------------------|
-| C1            |     1 | 47µF, 63V, +105°C electrolytic capacitor Panasonic EEEFK1J470P                              |
-| C2            |     1 | 0.1µF, 50V X7R ceramic capacitor (1206) Murata GRM319R71H104KA01D or KEMET C1206C104M5RACTU |
-| C3            |     1 | 22µF, 10V X7R ceramic capacitor (1812) Murata GRM43ER71A226KE01L or TDK C4532X7R1C226M      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 47µF, 63V, +105°C electrolytic capacitor Panasonic EEEFK1J470P |
+| C2 | 1 | 0.1µF, 50V X7R ceramic capacitor (1206) Murata GRM319R71H104KA01D or KEMET C1206C104M5RACTU |
+| C3 | 1 | 22µF, 10V X7R ceramic capacitor (1812) Murata GRM43ER71A226KE01L or TDK C4532X7R1C226M |
 
 <!-- image -->
 
@@ -26,34 +26,34 @@ Warning: The MAX5086 EV kit operates with high voltages. Dangerous voltages are 
 
 ## Ordering Information
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5086EVKIT | EV Kit |
 
 ## Component List
 
 *EP = Exposed pad.
 
-| DESIGNATION                    |   QTY | DESCRIPTION                                                   |
-|--------------------------------|-------|---------------------------------------------------------------|
-| EN, GND (2), RESET , VIN, VOUT |     6 | Wire loops                                                    |
-| J1                             |     1 | 3-pin through-hole header, 0.1in                              |
-| J2, J3                         |     2 | 2-pin through-hole headers, 0.1in                             |
-| R1                             |     1 | 0.39 ±1% resistor (0805)                                      |
-| R2                             |     1 | 309k ±1% resistor (0805)                                      |
-| R3                             |     1 | 102k ±1% resistor (0805)                                      |
-| R4                             |     1 | 10k ±1% resistor (0805)                                       |
-| U1                             |     1 | High-voltage linear regulator (16 TQFN-EP*) Maxim MAX5086AATE |
-| -                              |     1 | PCB: MAX 5086 Evaluation Kit                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| EN, GND (2), RESET , VIN, VOUT | 6 | Wire loops |
+| J1 | 1 | 3-pin through-hole header, 0.1in |
+| J2, J3 | 2 | 2-pin through-hole headers, 0.1in |
+| R1 | 1 | 0.39 ±1% resistor (0805) |
+| R2 | 1 | 309k ±1% resistor (0805) |
+| R3 | 1 | 102k ±1% resistor (0805) |
+| R4 | 1 | 10k ±1% resistor (0805) |
+| U1 | 1 | High-voltage linear regulator (16 TQFN-EP*) Maxim MAX5086AATE |
+| - | 1 | PCB: MAX 5086 Evaluation Kit |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| KEMET Corp.                            | 864-963-6300 | www.kemet.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate you are using the MAX5086 when contacting component suppliers.
 
@@ -134,12 +134,12 @@ where TJ is the maximum junction temperature, TA is the ambient temperature, VIN
 
 ## Table 1. Jumper J1, J2, and J3 Functions
 
-| JUMPER   | SHUNT POSITION AND FUNCTION                                                                            | SHUNT POSITION AND FUNCTION                                                                            |
-|----------|--------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
-|          | 1-2                                                                                                    | 2-3                                                                                                    |
-| J1       | U1 is enabled                                                                                          | U1 is disabled                                                                                         |
-| J2       | Open: R1 is enabled to introduce a voltage drop in the output line to evaluate remote sensing          | Open: R1 is enabled to introduce a voltage drop in the output line to evaluate remote sensing          |
-| J3       | Close: External feedback for 5.0V output is enabled Open: Internal feedback for 3.3V output is enabled | Close: External feedback for 5.0V output is enabled Open: Internal feedback for 3.3V output is enabled |
+| JUMPER | SHUNT POSITION AND FUNCTION | SHUNT POSITION AND FUNCTION |
+| - | - | - |
+|  | 1-2 | 2-3 |
+| J1 | U1 is enabled | U1 is disabled |
+| J2 | Open: R1 is enabled to introduce a voltage drop in the output line to evaluate remote sensing | Open: R1 is enabled to introduce a voltage drop in the output line to evaluate remote sensing |
+| J3 | Close: External feedback for 5.0V output is enabled Open: Internal feedback for 3.3V output is enabled | Close: External feedback for 5.0V output is enabled Open: Internal feedback for 3.3V output is enabled |
 
 <!-- image -->
 
@@ -193,10 +193,10 @@ Figure 6. MAX5086 EV Kit PCB Layout Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 3/07            | Initial release                                                                                                 | -               |
-|                 1 | 3/08            | Changed maximum input voltage range from 65V to 45V and increased capacitor C1 value from 10µF/80V to 47µF/63V. | 1, 3            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/07 | Initial release | - |
+| 1 | 3/08 | Changed maximum input voltage range from 65V to 45V and increased capacitor C1 value from 10µF/80V to 47µF/63V. | 1, 3 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

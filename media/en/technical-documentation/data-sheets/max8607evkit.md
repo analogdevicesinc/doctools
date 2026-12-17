@@ -5,13 +5,13 @@ The MAX8607 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 Caution: The MAX8607 EV kit is capable of driving the LED at very high brightness. Use caution when observing LED illumination.
 
-| DESIGNATION                | QTY                        | DESCRIPTION                                                                                |
-|----------------------------|----------------------------|--------------------------------------------------------------------------------------------|
-| MAX8607 CIRCUIT COMPONENTS | MAX8607 CIRCUIT COMPONENTS | MAX8607 CIRCUIT COMPONENTS                                                                 |
-| C1, C2                     | 2                          | 10µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J106M                           |
-| C3                         | 1                          | 0.1µF ±10%, 16V X5R ceramic capacitor (0402) TDK C1005X5R1C104K                            |
-| D1                         | 1                          | White LED, DS49 series (1.64mm x 2.04mm) Lumileds LXCL-PWF1                                |
-| JU2                        | 1                          | 5-pin header Sullins PEC36SAAN (36-pin strip, cut to size as needed) Digi-Key S1012E-02-ND |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| MAX8607 CIRCUIT COMPONENTS | MAX8607 CIRCUIT COMPONENTS | MAX8607 CIRCUIT COMPONENTS |
+| C1, C2 | 2 | 10µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J106M |
+| C3 | 1 | 0.1µF ±10%, 16V X5R ceramic capacitor (0402) TDK C1005X5R1C104K |
+| D1 | 1 | White LED, DS49 series (1.64mm x 2.04mm) Lumileds LXCL-PWF1 |
+| JU2 | 1 | 5-pin header Sullins PEC36SAAN (36-pin strip, cut to size as needed) Digi-Key S1012E-02-ND |
 
 <!-- image -->
 
@@ -37,33 +37,33 @@ Movie-Mode LED Current up to 360mA (Preset to 200mA)
 
 ## Ordering Information
 
-| PART          | TEMP RANGE    | IC PACKAGE          |
-|---------------|---------------|---------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8607EVKIT+ | 0°C to +70°C* | 14 TDFN (3mm x 3mm) |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                               |
-|---------------|-------|-----------------------------------------------------------------------------------------------------------|
-| JU3           |     0 | Not installed, 2-pin header Sullins PEC36SAAN (36-pin strip, cut to size as needed) Digi-Key S1012E-02-ND |
-| L1            |     1 | 2.2µH, 140m Ω , 2.3A inductor (3mm x 3mm x 1.2mm) TOKO FDSE0312-2R2M                                      |
-| R1            |     1 | 4.22k Ω ±1% resistor (0402)                                                                               |
-| R2            |     1 | 3.57k Ω ±1% resistor (0402)                                                                               |
-| R3, R4        |     2 | 100k Ω ±5% resistors (0402)                                                                               |
-| U1            |     1 | MAX8607ETD+ (14-pin TDFN, 3mm x 3mm) (Top Mark: ABA)                                                      |
-| -             |     1 | Shunt Sullins STC02SYAN                                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU3 | 0 | Not installed, 2-pin header Sullins PEC36SAAN (36-pin strip, cut to size as needed) Digi-Key S1012E-02-ND |
+| L1 | 1 | 2.2µH, 140m Ω , 2.3A inductor (3mm x 3mm x 1.2mm) TOKO FDSE0312-2R2M |
+| R1 | 1 | 4.22k Ω ±1% resistor (0402) |
+| R2 | 1 | 3.57k Ω ±1% resistor (0402) |
+| R3, R4 | 2 | 100k Ω ±5% resistors (0402) |
+| U1 | 1 | MAX8607ETD+ (14-pin TDFN, 3mm x 3mm) (Top Mark: ABA) |
+| - | 1 | Shunt Sullins STC02SYAN |
 
 1
 
 ## MAX8607 Evaluation Kit
 
-| DESIGNATION                | QTY                        | DESCRIPTION                                                                                |
-|----------------------------|----------------------------|--------------------------------------------------------------------------------------------|
-| PULSE-GENERATOR COMPONENTS | PULSE-GENERATOR COMPONENTS | PULSE-GENERATOR COMPONENTS                                                                 |
-| C4                         | 1                          | 0.22µF ±10%, 10V X5R ceramic capacitor (0402) TDK C1005X5R1A224K                           |
-| C5                         | 1                          | 0.022µF ±10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E223K                          |
-| D2                         | 1                          | 100V, 250mA diode (SOD523) Central Semiconductor CMOD4448, lead free                       |
-| JU1                        | 1                          | 2-pin header Sullins PEC36SAAN (36-pin strip, cut to size as needed) Digi-Key S1012E-02-ND |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| PULSE-GENERATOR COMPONENTS | PULSE-GENERATOR COMPONENTS | PULSE-GENERATOR COMPONENTS |
+| C4 | 1 | 0.22µF ±10%, 10V X5R ceramic capacitor (0402) TDK C1005X5R1A224K |
+| C5 | 1 | 0.022µF ±10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E223K |
+| D2 | 1 | 100V, 250mA diode (SOD523) Central Semiconductor CMOD4448, lead free |
+| JU1 | 1 | 2-pin header Sullins PEC36SAAN (36-pin strip, cut to size as needed) Digi-Key S1012E-02-ND |
 
 ## Quick Start
 
@@ -83,14 +83,14 @@ The MAX8607 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                      |
-|---------------|-------|--------------------------------------------------|
-| R5            |     1 | 100k Ω ±5% resistor (0402)                       |
-| R6            |     1 | 4.99k Ω ±1% resistor (0402)                      |
-| SW1           |     1 | Momentary pushbutton switch Panasonic EVQ-PHP03T |
-| U2            |     1 | MAX6422XS22+ (4-pin SC70)                        |
-| -             |     3 | Shunts Sullins STC02SYAN                         |
-| -             |     1 | PCB: MAX8607 Evaluation Kit+                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R5 | 1 | 100k Ω ±5% resistor (0402) |
+| R6 | 1 | 4.99k Ω ±1% resistor (0402) |
+| SW1 | 1 | Momentary pushbutton switch Panasonic EVQ-PHP03T |
+| U2 | 1 | MAX6422XS22+ (4-pin SC70) |
+| - | 3 | Shunts Sullins STC02SYAN |
+| - | 1 | PCB: MAX8607 Evaluation Kit+ |
 
 - 4) Connect the positive terminal of the power supply to the VIN pad on the EV kit. Connect the negative terminal of the power supply to the GND pad on the EV kit.
 - 5) Connect the positive terminal of a DVM to the VIN pad on the EV kit, and connect the negative terminal of that DVM to the GND pad on the EV kit. This DVM measures the voltage at VIN (VVIN).
@@ -100,17 +100,17 @@ The MAX8607 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Component Suppliers
 
-| SUPPLIER                    | COMPONENT          | PHONE        | WEBSITE                    |
-|-----------------------------|--------------------|--------------|----------------------------|
-| Central Semiconductor Corp. | Schottky diodes    | 631-435-1110 | www.centralsemi.com        |
-| Digi-Key Corp.              | Headers            | 800-344-4539 | www.digikey.com            |
-| Lumiled.com                 | LEDs               | 408-964-2900 | www.lumiled.com            |
-| Murata Mfg. Co. Ltd.        | Capacitors         | 770-436-1300 | www.murata.com             |
-| Panasonic Corp.             | Resistors/Switches | 714-373-7366 | www.maco.panasonic.co.jp   |
-| Sullins Electronics Corp.   | Headers            | 760-744-0125 | www.sullinselectronics.com |
-| Taiyo Yuden                 | Capacitors         | 408-573-4150 | www.t-yuden.com            |
-| TDK Corp.                   | Capacitors         | 888-835-6646 | www.component.tdk.com      |
-| TOKO                        | Inductors          | 408-432-8281 | www.toko.com               |
+| SUPPLIER | COMPONENT | PHONE | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor Corp. | Schottky diodes | 631-435-1110 | www.centralsemi.com |
+| Digi-Key Corp. | Headers | 800-344-4539 | www.digikey.com |
+| Lumiled.com | LEDs | 408-964-2900 | www.lumiled.com |
+| Murata Mfg. Co. Ltd. | Capacitors | 770-436-1300 | www.murata.com |
+| Panasonic Corp. | Resistors/Switches | 714-373-7366 | www.maco.panasonic.co.jp |
+| Sullins Electronics Corp. | Headers | 760-744-0125 | www.sullinselectronics.com |
+| Taiyo Yuden | Capacitors | 408-573-4150 | www.t-yuden.com |
+| TDK Corp. | Capacitors | 888-835-6646 | www.component.tdk.com |
+| TOKO | Inductors | 408-432-8281 | www.toko.com |
 
 Note: Indicate that you are using the MAX8607 when contacting these component suppliers.
 
@@ -135,12 +135,12 @@ Note: Indicate that you are using the MAX8607 when contacting these component su
 
 ## Table 1. JU1 and JU2 Jumper Configurations*
 
-| JU1 SHUNT POSITION   | JU2 SHUNT POSITION   | EN1 STATE                                | EN2 STATE                                | MAX8607 OUTPUT MODE   |
-|----------------------|----------------------|------------------------------------------|------------------------------------------|-----------------------|
-| Not installed        | Not installed        | Low (connected to GND)                   | Low (connected to GND)                   | Shutdown mode         |
-| Not installed        | 2-3                  | High (connected to VIN)                  | Low (connected to GND)                   | Movie mode            |
-| Not installed        | 3-4                  | Low (connected to GND)                   | High (connected to VIN)                  | Disco mode            |
-| Installed            | 1-2 and 4-5          | Connected to pulse generator through JU1 | Connected to pulse generator through JU1 | Flash mode            |
+| JU1 SHUNT POSITION | JU2 SHUNT POSITION | EN1 STATE | EN2 STATE | MAX8607 OUTPUT MODE |
+| - | - | - | - | - |
+| Not installed | Not installed | Low (connected to GND) | Low (connected to GND) | Shutdown mode |
+| Not installed | 2-3 | High (connected to VIN) | Low (connected to GND) | Movie mode |
+| Not installed | 3-4 | Low (connected to GND) | High (connected to VIN) | Disco mode |
+| Installed | 1-2 and 4-5 | Connected to pulse generator through JU1 | Connected to pulse generator through JU1 | Flash mode |
 
 <!-- image -->
 
